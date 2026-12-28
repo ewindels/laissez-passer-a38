@@ -38,7 +38,6 @@ politiques de financement. En particulier, la structure du financement de la sé
 -Garantir la viabilité financière des régimes de base. - Veiller à l’équité du prélèvement social. - Concilier le financement de la sécurité sociale et la politique de l’emploi. - Simplifier les procédures de financement. - Améliorer l’efficience de la gestion financière et du recouvrement. Les résultats obtenus au regard de ces cinq objectifs seront successivement examinés, et seront complétés par quelques données complémentaires permettant d’apprécier la performance d’ensemble de la branche chargée du recouvrement des ressources des régimes de sécurité sociale.
 
 <!-- p. 4 -->
-<!-- pied-page: 4 -->
 
 Objectif n°1 : garantir la viabilité financière des régimes de base Pour apprécier la distance qui sépare la situation financière des régimes de sécurité sociale de l’équilibre, l’indicateur n°1-1 retient, plutôt que le solde courant des régimes de sécurité sociale, le taux d’adéquation des dépenses aux recettes, soit le ratio entre les secondes et les premières. En 2007, 97,8 % des dépenses de l’ensemble des régimes de base de sécurité sociale sont couvertes par les recettes. Pour le seul régime général, ce ratio est revenu à 96,8 %. Si l’année 2007 a été marquée par une simple consolidation du résultat de 2006, en raison d’une évolution plus dynamique que prévu des dépenses d’assurance maladie et d’une conjoncture économique moins favorable, l’année 2008 devrait se conclure sur une amélioration du taux d’adéquation des recettes aux dépenses, qui selon la prévision pour 2009 devrait se confirmer l’année prochaine. Cette approche instantanée de la soutenabilité financière du système doit être relativisée, et rapprochée des conditions économiques générales et de leur évolution prévisible, comme l’indique expressément la loi organique du 2 août 2005 relative aux lois de financement de la Sécurité sociale. A cet égard, l’indicateur de cadrage n°2 propose une mesure du solde structurel des régimes de base, abstraction faite des fluctuations de la conjoncture. Selon cet indicateur, les administrations de sécurité sociale seraient redevenues légèrement excédentaires en 2007, une fois neutralisés les facteurs conjoncturels qui ont affecté au cours de l’année les dépenses et les recettes sociales. En ce qui concerne le seul régime général, l’équilibre structurel n’a pas été atteint en 2007. Cependant, le solde structurel s’est amélioré de 0,2 point par rapport à 2005, pour atteindre -0,4 point de PIB. Ces tendances favorables doivent être confirmées
 
@@ -53,7 +52,6 @@ Objectif n°1 : garantir la viabilité financière des régimes de base Pour app
 Au delà de l’équilibre annuel des régimes de sécurité sociale, une attention particulière doit être prêtée à l’évolution de la dette courante des organismes de sécurité sociale ainsi qu’à celle qui bénéficie d’un portage par la Caisse d’amortissement de la dette sociale (CADES). L’ensemble de ces deux dettes représente en effet un risque global de report sur les générations futures de dépenses sociales courantes qui devraient, au nom de l’équité inter-générationnelle, être financées par les générations présentes d’assurés. La dette portée par la CADES est restée stable en 2007. Compte tenu des remboursements effectués par la CADES, la dette restant à rembourser s’établissait en fin d’année à 73 Mds€, soit 3,9 % du PIB (indicateur n°1-3). La loi organique relative aux lois de financement de la Sécurité sociale prévoit que « tout nouveau transfert de dette à la Caisse d’amortissement de la dette sociale (CADES) est accompagné d’une augmentation des recettes de la caisse pour ne pas accroître la durée d’amortissement de la dette sociale ». L’indicateur n°1-2 fait état d’une augmentation sensible de la dette courante du régime général (16,0 Mds€ au 31 décembre 2007, contre 6,5 Mds€ un an plus tôt), du fait de l’augmentation du déficit du régime général et de la fin de la reprise par la CADES des déficits de la branche maladie, prévue par la réforme de l’assurance maladie de 2004. L’endettement des principaux fonds de financement des régimes de sécurité sociale, le Fonds de solidarité vieillesse (FSV), et le Fonds de financement des prestations sociales agricoles (FFIPSA), atteint des niveaux importants à fin 2007 – respectivement 4,8 et 4,9 Mds€ -, celui du FFIPSA ayant connu une augmentation importante. Aussi le Gouvernement a-t-il décidé de prendre, dans le cadre du projet de loi de finances et du projet de loi de financement de la sécurité sociale pour 2009, des mesures fortes permettant d’apurer ces déficits cumulés : l’Etat reprendra à sa charge les déficits cumulés du FFIPSA à fin 2008 (7,5 Mds€) ; les déficits du régime général et du FSV seront transférés à la CADES sans allongement de la durée d’amortissement et sans augmentation des prélèvements obligatoires, en utilisant les ressources du FSV revenu à l’excédent depuis 2007. La clarification des comptes concerne aussi le règlement des sommes dues par l’Etat à la sécurité sociale : en 2007, l’ensemble des créances du régime général sur l’Etat s’est réduit en fin d’année à 1,7 Md€, contre 5,1 Mds€ en 2006. C’est là la conséquence de l’opération d’apurement intervenue en octobre 2007 avec la mobilisation de la caisse de la dette publique qui a bénéficié de recettes de privatisations (indicateur n°1-4). Objectif n°2 : veiller à l’équité du prélèvement social La structure du prélèvement social doit s’efforcer de concilier une exigence de rendement permettant de couvrir les dépenses, avec l’équité entre ménages ou groupes de cotisants, ce afin de préserver la légitimité et l’acceptabilité de ce prélèvement. D’une manière générale, le financement de la sécurité sociale repose de façon importante sur des taux de prélèvement proportionnels aux assiettes déclarées par les cotisants, qui se justifient par la proportionnalité de certaines prestations (pensions de retraite, indemnités journalières…) aux revenus. Ce principe est cependant tempéré pour le combiner avec des objectifs de soutien de la compétitivité de l’économie et de promotion de l’emploi. Au total, le taux de prélèvement social apparaît donc réduit sur les bas revenus, croissant sur la première moitié de la distribution des revenus et proportionnel au niveau de vie au-delà (indicateur n°2-1). Il apparaît souhaitable que le prélèvement social porte sur l’assiette la plus large possible, de manière à neutraliser ses effets sur l’activité. Tel a été l’objectif des politiques menées depuis de nombreuses années, notamment avec les opérations de déplafonnement des cotisations des années 1960 à 1980, la création de prélèvements portant principalement sur les revenus du capital des ménages ou sur les produits des jeux et de la contribution sociale généralisée (CSG) au début des années 1990. Un certain nombre de dérogations d’assiette des cotisations sociales sont cependant consenties, en faveur notamment des sommes versées au titre de la participation et de l’intéressement des salariés, de la protection sociale complémentaire en entreprise, de diverses aides aux salariés (titres restaurants, chèques vacances, avantages accordés par les comités d’entreprise, CESU préfinancé), des indemnités en cas de licenciement ou de mise à la retraite. L’annexe 5 au projet de loi de financement de la sécurité sociale énumère la liste de ces dérogations. La perte d’assiette consécutive aux exemptions de cotisations sociales
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 dont bénéficient ces versements a été évaluée à 39,2 Mds€ en 2006 (indicateur n°2-2), sachant de plus qu’ils bénéficient d’une variété de régimes favorables d’assujettissement à la CSG et à la CRDS. Le Gouvernement est déterminé à sécuriser les Objectif n°3 : concilier le financement de la sécurité sociale et la politique de l’emploi La structure du financement de la sécurité sociale a été adaptée de manière à être plus incitative à l’emploi, en particulier au niveau des faibles rémunérations que perçoivent les personnes potentiellement les plus exposées au chômage. Les cotisations patronales de sécurité sociale ont été en quasi-totalité exonérées au niveau du SMIC : les mesures générales d’exonération allègent le taux de prélèvement au titre des cotisations de sécurité sociale de 26 à 28,1 points selon la taille de l’entreprise, le ramenant en 2008 à un taux effectif compris entre 2,28 % et 4,38 % au niveau du SMIC (indicateur n°3-1). À ce niveau de rémunération, le prélèvement total supporté par les employeurs
 
@@ -65,14 +63,12 @@ dont bénéficient ces versements a été évaluée à 39,2 Mds€ en 2006 (indi
 <!-- /tableau -->
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 compris entre 14 % à 20 % des salaires bruts est donc constitué aux quatre cinquièmes environ de cotisations qui visent à financer d’autres dispositifs ne relevant pas des régimes de base de la sécurité sociale : assurance chômage, retraites complémentaires… Cette politique d’allègement de charges menée depuis le début des années 1990 a également permis de contenir les évolutions du coût du travail induites par les « coups de pouce » sur le montant du SMIC et la réduction du temps de travail. Au-delà des mesures générales d’abaissement du coût du travail pour l’ensemble des bas salaires, des exonérations ont également été mises en place en faveur de certains publics fragiles, de secteurs d’activité ou de zones géographiques déterminées (ZFU, ZRU…). La loi sur le travail, l’emploi et le pouvoir d’achat (TEPA) a permis d’alléger les charges sociales sur les heures supplémentaires. Le nombre d’heures supplémentaires ayant bénéficié de cet allégement a connu une progression appréciable tout au long de l’année 2008. Afin de ne pas pénaliser financièrement la sécurité sociale, cette politique donne lieu à des compensations financières de la part de l’État qui se sont généralisées à partir de la loi du 25 juillet 1994 et dont le principe a été réaffirmé dans le cadre de la loi du 13 août 2004 réformant l’assurance maladie. Seules quelques exonérations ciblées ne donnent pas lieu à compensation, soit parce qu’elles sont antérieures à 1994, soit parce que le Parlement a explicitement décidé que la compensation n’avait pas lieu d’être, et leur montant évolue peu. En 2007, si le taux de couverture des mesures ciblées d’exonération a diminué, les exonérations correspondant aux dispositifs généraux ont été intégralement compensées, et au total les exonérations pour lesquels un mécanisme de compensation est prévu ont donné lieu à des versements de recettes fiscales à la sécurité sociale à hauteur de 95 % de leur montant (indicateur n°3-2). Objectif n°4 : simplifier les procédures de financement Le recouvrement des prélèvements sociaux constitue un ensemble de formalités fréquemment décrites comme pesantes pour les chefs d’entreprise. Un objectif important des politiques menées en matière de financement de la sécurité
 
 sociale est la simplification des procédures en la matière. La convention d’objectifs et de gestion (COG) entre l’ACOSS et l’État comporte plusieurs engagements visant à réaliser cette simplification, qu’il s’agisse de procédures allégées en faveur de certains cotisants, ou de mise à disposition de procédures dématérialisées. L’indicateur n°4-1 montre une progression rapide depuis le début de la présente décennie de tous les dispositifs de déclaration simplifiée, notamment pour la prestation d’accueil du jeune enfant et le chèque emploi service universel (CESU). En matière de dématérialisation, la proportion d’entreprises du secteur privé qui y recourent pour leurs déclarations de cotisations sociales est proche d’un tiers en 2007. En ce qui concerne les paiements de cotisations, 85 % des montants sont encaissés par voie dématérialisée. Simplifier effectivement les procédures suppose également de garantir une certaine stabilité et une lisibilité en matière de calcul et de recouvrement des cotisations et des contributions sociales, en limitant au maximum sa complexité. La mesure de la complexité de la législation sur les prélèvements sociaux et de son évolution n’est cependant pas évidente : un des indicateurs peut être le montant des remboursements réalisés par les Urssaf en faveur des entreprises à la suite de contrôles. A cet égard, l’indicateur n°4-2 montre que l’année 2007 a vu une augmentation importante du nombre d’entreprises qui ont bénéficié d’un remboursement de la part des Urssaf. Objectif n°5 : améliorer l’efficience de la gestion financière et du recouvrement Le dernier axe majeur structurant le programme est l’amélioration de l’efficience du recouvrement et de la gestion financière effectuée par les opérateurs du financement de la sécurité sociale dont le plus important est l’ACOSS. Des actions très importantes sont menées par l’ACOSS pour recouvrer dans les meilleurs délais et le plus complètement possible les sommes dues (indicateur n°5-3). Les taux de recouvrement au titre de l’année écoulée mesurés au 31 mars de l’année en cours par l’Agence atteignent ainsi des niveaux très élevés, supérieurs à 99 %. De plus, l’opération d’apurement de la dette de l’Etat réalisée en 2007 permettra de réduire significativement l’impact sur la trésorerie des relations financières de l’ACOSS avec ses principaux partenaires en 2008 (indicateur n°5-1). Parmi ses domaines de compétence, l’ACOSS mène de nombreuses actions qui visent à lutter contre la fraude (indicateurs n°5-5 et 5-6) et le travail dissimulé (indicateur n°5-7). Alors que tous les contrôles devraient s’intensifier dans les prochaines années - il est prévu un taux de couverture du fichier des URSSAF par les contrôles de 11,5 % pour 2009, contre 8,8 % en 2007 -, la lutte contre le travail dissimulé a vocation à rester ciblée sur les fraudeurs potentiels de telle sorte que le taux de redressement des personnes contrôlées se maintienne à un niveau supérieur à 30 % à l’horizon 2009. Au total, il faut souligner le faible coût des opérations de recouvrement et de contrôle menées par l’ACOSS, ramené à 34 centimes pour 100 euros en 2006 (indicateur n°5-4), ce qui signifie que la quasi-totalité des sommes recouvrées sont effectivement consacrées aux missions essentielles de la sécurité sociale. Enfin, en matière de gestion financière, des efforts importants sont entrepris par l’ACOSS pour réduire le coût de la dette, l’écart entre le taux d’intérêt auquel la dette sociale est refinancée et le taux du marché étant particulièrement faible : 6,5 points de base en 2007 (indicateur n°5-2), et ce malgré les fortes variations ayant affecté les marchés financiers.
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 * * * Synthèse Le tableau suivant présente le bilan des indicateurs décrits dans le programme de qualité et d’efficience « Financement » auxquels une cible quantifiée ou une trajectoire d’évolution ont été assignés.
 
@@ -92,7 +88,6 @@ sociale est la simplification des procédures en la matière. La convention d’
 * * * Les responsables administratifs portant à titre principal les politiques sous-jacentes au programme « financement » sont les suivants (par ordre alphabétique des institutions concernées) : - Monsieur Pierre Ricordeau, Directeur de l’agence centrale des organismes de la sécurité sociale (ACOSS) ; - Monsieur Patrice Ract Madoux, Président du comité de surveillance de la caisse d’amortissement de la dette sociale (CADES) ; - Monsieur Dominique Libault, Directeur de la sécurité sociale (DSS).
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 ## LISTE DES INDICATEURS DE CADRAGE
 
@@ -116,7 +111,6 @@ sociale est la simplification des procédures en la matière. La convention d’
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 ## LISTE DES OBJECTIFS ET INDICATEURS DU PROGRAMME DE QUALITÉ ET D’EFFICIENCE « FINANCEMENT »
 
@@ -165,17 +159,14 @@ sociale est la simplification des procédures en la matière. La convention d’
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 # PROGRAMME DE QUALITÉ ET D’EFFICIENCE « FINANCEMENT»
 
 # PARTIE I DONNEES DE CADRAGE
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 ### Programme « financement» - Partie I Données de cadrage
 
@@ -267,12 +258,10 @@ Source : comptes nationaux, base 2000, INSEE.
 Les dépenses des administrations de sécurité sociale (ASSO), qui concernent non seulement les régimes de sécurité sociale, mais aussi l’assurance chômage, les régimes obligatoires de retraite complémentaire et les hôpitaux (cf. ci-dessous, Précisions méthodologiques), s’élèvent à 460 milliards d’euros en 2007, soit 24,3 % du PIB. Elles ont progressé de 0,2 point de PIB par rapport à 2006, année où elles atteignaient 436 milliards d’euros. En 2007, les comptes des ASSO sont toutefois marqués par l’opération d’apurement de la dette de l’État vis-à-vis du régime général de sécurité sociale (voir encadré), qui est neutre sur le solde mais qui s’est traduite par une augmentation de 5,1 milliards d’euros des recettes et des dépenses. En neutralisant cette opération, la part des dépenses des ASSO dans le PIB aurait diminué de 0,1 point entre 2006 et 2007, atteignant 24 % du PIB. Depuis trente ans, les dépenses des ASSO ont fortement augmenté : elles s’élevaient à 18,9 % du PIB en 1978. La principale composante de ces dépenses est constituée des prestations sociales, qui représentent 75 % des dépenses totales des ASSO en 2007, le reste relevant de dépenses de personnel, essentiellement dans les hôpitaux. En 2007, les prestations croissent de 4,1 %, soit une accélération de plus d’un point par rapport à 2006. En leur sein, ce sont les dépenses d’assurance maladie qui ont augmenté plus rapidement qu’en 2006, alors que les prestations de chômage continuent de décroître fortement. D’autre part, les recettes des administrations de sécurité sociale s’élèvent à 458 milliards d’euros en 2007, soit 24,2 % du PIB (+ 0,3 point de PIB par rapport à 2006). Hors effet lié à l’opération de rachat de dette, la part des recettes dans le PIB serait stable en 2007, atteignant 23,9 % du PIB. Elles ont fortement augmenté depuis 1978, où elles s’élevaient à 18,8 % du PIB. L’augmentation des dépenses en 2007 - + 4,3 % hors opération de rachat de dette - s’est accompagnée d’une progression des recettes de + 4,7 % (hors opération de rachat de dette). En 2007, la hausse des recettes s’explique par une augmentation des cotisations perçues, qui ont bénéficié de la forte progression de la masse salariale privée, même si celle-ci a toutefois été limitée par la croissance dynamique des exonérations. Elle s’explique aussi plus particulièrement par la hausse des recettes fiscales affectées aux ASSO, due à la compensation des exonérations par des recettes fiscales ainsi qu’à la croissance de la contribution sociale généralisée (elle aussi tirée par le dynamisme de la masse salariale). En 2007, environ 65 % des recettes des administrations de sécurité sociale proviennent de cotisations sociales et 26 % d’impôts et taxes affectés. Le solde des ASSO marque ainsi une amélioration en 2007, même s’il reste négatif pour la sixième année consécutive : il est de - 1,6 milliards d’euros en 2007, soit - 0,1 % du PIB contre - 0,2 % en 2006 et - 0,9 % en 2004. Cette amélioration est largement due au redressement financier de l’assurance chômage (le résultat financier de l’assurance chômage est passé de + 0,3 milliards d’euros en 2006 à + 3,5 milliards d’euros en 2007 selon l’UNEDIC), tandis que le déficit du régime général de sécurité sociale s’est accru. Par comparaison, les dépenses des administrations publiques centrales (APUC, c’est-à-dire l’Etat et les organismes divers d’administration centrale - ODAC) s’élèvent à 411 milliards d’euros en 2007. Depuis le début des années quatre-vingt, elles ont progressé de manière relativement parallèle au PIB et oscillent autour de 24 % du PIB, avec des pics en 1985 et 1993 à 26 % du PIB. Depuis quelques années toutefois, la part des dépenses des APUC dans le PIB semble être en léger repli : elle s’élève en 2007 à 21,7 % du PIB contre 22,0 % en 2006 et 23,8 % en 2004. Par ailleurs, les recettes des APUC s’élèvent à 370 milliards d’euros en 2007. Entre 1978 et 2007, les recettes ont légèrement diminué en part du PIB, passant de 21,8 % du PIB à 19,5 % du PIB. Aussi les APUC connaissent-elles depuis le début des années quatre-vingt un déficit récurrent. En part du PIB, le solde des APUC a atteint ses plus bas niveaux entre 1993 et 1995 (entre – 5,2 % à – 4,6 % du PIB). Depuis quelques années, le déficit s’est réduit : de 57 milliards d’euros en 2003 (3,6 % du PIB) il est passé à 37 milliards d’euros en 2006 (2,0 % du PIB) mais il s’est creusé à nouveau en 2007 pour atteindre 42 milliards d’euros (2,2 % du PIB). La dégradation du déficit en 2007 proviendrait d’une moindre progression des recettes (en particulier les recettes ont été réduites par les allègements d’impôts), alors que l’évolution des dépenses de l’État a été conforme à l’objectif de la loi de finances pour 2007. Les dépenses des administrations locales (APUL, c’est-à-dire les collectivités locales et les organismes divers d’administration locale) sont moins élevées que celles des deux autres sous-secteurs des administrations publiques : elles atteignent 212 milliards d’euros en 2007, soit 11,2 % du PIB. Elles sont en progression de 0,2 point de PIB par rapport à 2006. Depuis 1978 où elles atteignaient 7,7 % du PIB, l’augmentation des dépenses des APUL en part du PIB est importante et quasiment constante. Cette croissance s’explique par l’élargissement progressif des compétences des collectivités locales dans le cadre des lois de décentralisation (les principales étant la loi Defferre de 1982-1983 et la réforme constitutionnelle de 2003). Les recettes des administrations locales ont aussi fortement progressé sur cette période. Elles atteignent 205 milliards d’euros en 2007, soit 10,8 points de PIB, contre 6,6 points de PIB en 1978. Elles proviennent pour la moitié d’impôts mais aussi pour près d’un quart de transferts des autres administrations publiques. Le solde des APUL a connu une amélioration jusqu’à la fin des années quatre-vingt-dix : fortement négatif en 1978 (- 1,2 % du PIB), il s’est progressivement amélioré au fil des années pour être positif à partir de 1996. Toutefois, depuis 1999, le solde s’est de nouveau progressivement dégradé. En 2007, les APUL connaissent un déficit de 0,4 % de PIB, contre 0,2 % en 2006. Au total, le déficit public atteint 2,7 % du PIB en 2007 (après 2,4 % en 2006), soit un niveau légèrement plus dégradé que le déficit annoncé pour 2007 dans la loi de finances pour 2008 (2,4 % du PIB). Le déficit public est constitué pour plus de 80 % du déficit des administrations centrales (de l’État essentiellement). Le projet de loi de programmation des finances publiques pour les années 2009 à 2012 retient l’objectif d’une limitation à 0,5 % du PIB du solde de l’ensemble des administrations publiques, à l’intérieur duquel le solde des administrations de sécurité sociale serait excédentaire à hauteur de 0,3 % du PIB.
 
 <!-- p. 16 -->
-<!-- pied-page: 16 -->
 
 Encadré : l’opération d’apurement de la dette de l’État vis-à-vis du régime général de sécurité sociale En 2007, la Caisse de la dette publique (CDP, classée en Odac), qui détenait 5,1 milliards d'euros de titres émis par l'Acoss, a abandonné cette créance en contrepartie de l'abandon de créances du même montant détenues par le régime général de sécurité sociale sur l'État au titre de retards accumulés dans la prise en charge de certains dispositifs (compensation d'exonérations de cotisations sociales, aide médicale d'État, allocation de parent isolé, etc.). Cette opération avait commencé en 2006 : la CDP avait alors reçu une dotation de l'État de 5,0 milliards pour acheter des titres émis par l'Acoss. Pour les administrations publiques dans leur ensemble, comme pour les seules administrations de sécurité sociale, les deux abandons de créance de 2007 se neutralisent ; en revanche, ils contribuent à améliorer le besoin de financement de l'État et à dégrader celui des Odac. Pour les administrations de sécurité sociale, cette opération s’est traduite par une hausse des dépenses et une hausse des recettes à hauteur de 5,1 milliards d’euros.
 
 <!-- p. 18 -->
-<!-- pied-page: 18 -->
 
 ### Programme « financement» - Partie I Données de cadrage
 
@@ -280,8 +269,9 @@ Indicateur n°1 : Montants et évolutions comparées des dépenses et des recett
 
 2ème sous-indicateur : part des dépenses consacrées à la protection sociale et la santé dans les dépenses des administrations publiques
 
-<!-- tableau id=p018-t237 pages=18 unite="(en milliards d'euros)" -->
-Dépenses des administrations publiques consacrées à la santé et à la protection sociale en 2007
+<!-- tableau id=p018-t237 pages=18 -->
+- **Titre** : Dépenses des administrations publiques consacrées à la santé et à la protection sociale en 2007
+- **Unité** : (en milliards d'euros)
 
 |  | ensemble des administrations publiques › Dépenses consolidées * | État › Dépenses non consolidées* | ODAC › Dépenses non consolidées* | APUL › Dépenses non consolidées* | ASSO › Dépenses non consolidées* |
 | --- | --- | --- | --- | --- | --- |
@@ -289,11 +279,10 @@ Dépenses des administrations publiques consacrées à la santé et à la protec
 | dont protection sociale | 420,8 | 69,3 | 24,5 | 33,4 | 323,0 |
 | dont santé | 136,0 | 2,1 | 1,4 | 1,5 | 131,6 |
 
-* : Pour l’ensemble des administrations publiques, les transferts internes aux administrations publiques sont neutralisés. Par contre, dans les dépenses par sous-secteurs, on exclut les transferts internes au sous-secteur considéré mais pas les transferts entre ces différents sous-secteurs. Ainsi, la somme des dépenses des sous-secteurs, n’est pas égale au total des dépenses des APU. Source : comptes nationaux, base 2000, INSEE. En 2007, les dépenses pour la protection sociale représentent le plus gros poste de dépenses des administrations publiques, avec 421 milliards d’euros qui y sont consacrés, soit 42 % des dépenses. En y ajoutant les dépenses de santé, la couverture des risques sociaux représentent 56 % des dépenses des APU. Ce sont bien évidemment les administrations de sécurité sociale qui assurent l’essentiel des dépenses de protection sociale et de santé. La quasi-totalité de leurs dépenses y sont consacrées : 29 % pour la santé et 70 % pour la protection sociale. La part des dépenses de santé était de 27 % en 1995 et a donc légèrement progressé en douze ans. Les autres administrations consacrent également une partie de leurs dépenses à la protection sociale et à la santé, en particulier l’Etat, dont 18 % des dépenses servent à la protection sociale. Les dépenses sociales de l’Etat sont pour les trois quarts des prestations sociales correspondant principalement aux dépenses de protection sociale des salariés de l’Etat que celui-ci prend directement à sa charge (retraites des fonctionnaires par exemple) mais aussi à des allocations (notamment l’allocation aux adultes handicapés et l’allocation de parent isolé). Le quart restant correspond à des transferts vers des fonds publics comme le fond de solidarité qui verse l’allocation spécifique de solidarité (ASS) ou à des transferts vers les autres administrations (ASSO, ODAC ou APUL) destinés à la couverture de risques sociaux. Les organismes divers d’administration centrale ont à leur charge des prestations sociales comme les prestations logement versées par le Fonds nationale d’aide au logement (FNAL). Les administrations locales utilisent également une part de leurs dépenses à la protection sociale : 33 milliards d’euros en 2007, soit 16 % des dépenses. La part de ces dépenses dans celles des collectivités locales a notamment fortement augmenté depuis 2001 (de 5 points) suite à la création de l’allocation personnalisée d’autonomie (APA) en 2002 et la prise en charge par les départements du financement du Revenu minimum d’insertion (RMI) en 2004 en conséquence de l’entrée en vigueur de la loi du 18 décembre 2003 portant sur la décentralisation du RMI.
+- **Note** : * : Pour l’ensemble des administrations publiques, les transferts internes aux administrations publiques sont neutralisés. Par contre, dans les dépenses par sous-secteurs, on exclut les transferts internes au sous-secteur considéré mais pas les transferts entre ces différents sous-secteurs. Ainsi, la somme des dépenses des sous-secteurs, n’est pas égale au total des dépenses des APU. Source : comptes nationaux, base 2000, INSEE. En 2007, les dépenses pour la protection sociale représentent le plus gros poste de dépenses des administrations publiques, avec 421 milliards d’euros qui y sont consacrés, soit 42 % des dépenses. En y ajoutant les dépenses de santé, la couverture des risques sociaux représentent 56 % des dépenses des APU. Ce sont bien évidemment les administrations de sécurité sociale qui assurent l’essentiel des dépenses de protection sociale et de santé. La quasi-totalité de leurs dépenses y sont consacrées : 29 % pour la santé et 70 % pour la protection sociale. La part des dépenses de santé était de 27 % en 1995 et a donc légèrement progressé en douze ans. Les autres administrations consacrent également une partie de leurs dépenses à la protection sociale et à la santé, en particulier l’Etat, dont 18 % des dépenses servent à la protection sociale. Les dépenses sociales de l’Etat sont pour les trois quarts des prestations sociales correspondant principalement aux dépenses de protection sociale des salariés de l’Etat que celui-ci prend directement à sa charge (retraites des fonctionnaires par exemple) mais aussi à des allocations (notamment l’allocation aux adultes handicapés et l’allocation de parent isolé). Le quart restant correspond à des transferts vers des fonds publics comme le fond de solidarité qui verse l’allocation spécifique de solidarité (ASS) ou à des transferts vers les autres administrations (ASSO, ODAC ou APUL) destinés à la couverture de risques sociaux. Les organismes divers d’administration centrale ont à leur charge des prestations sociales comme les prestations logement versées par le Fonds nationale d’aide au logement (FNAL). Les administrations locales utilisent également une part de leurs dépenses à la protection sociale : 33 milliards d’euros en 2007, soit 16 % des dépenses. La part de ces dépenses dans celles des collectivités locales a notamment fortement augmenté depuis 2001 (de 5 points) suite à la création de l’allocation personnalisée d’autonomie (APA) en 2002 et la prise en charge par les départements du financement du Revenu minimum d’insertion (RMI) en 2004 en conséquence de l’entrée en vigueur de la loi du 18 décembre 2003 portant sur la décentralisation du RMI.
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
 
 Dépenses des administrations publiques en % du PIB dans l’Union européenne
 
@@ -366,7 +355,6 @@ Estonie
 Source : Eurostat. La France se situe parmi les pays de l’Union européenne dont la part des dépenses publiques dans le PIB est la plus élevée. Elle se situe en effet au deuxième rang, juste derrière la Suède. En termes de poids des dépenses sociales (dépenses de santé et de protection sociale) dans le PIB, la France se situe également au deuxième rang derrière la Suède, avec des dépenses sociales atteignant 29,4 % du PIB en 2007. On observe de grands écarts entre les États membres en termes de poids des dépenses sociales dans le PIB : en effet, celles-ci avoisinent les 30 % du PIB en France, en Suède, au Danemark, en Allemagne, en Autriche et en Finlande, alors qu’elles sont inférieures à 15 % du PIB en Lettonie, en Estonie, à Chypre et en Lituanie. On remarque que les nouveaux entrants dans l’Union européenne se distinguent en général par un niveau de dépenses sociales plus faibles (excepté pour la Hongrie). Toutefois, cette différence provient davantage de l’importance de la dépense publique totale, qui est aussi plus faible dans ces pays. En effet, au sein des pays de l’Union européenne, la structure des dépenses par fonction est relativement proche. En particulier, les dépenses publiques sociales sont partout prépondérantes, représentant pour la plupart des pays environ la moitié des dépenses publiques.
 
 <!-- p. 20 -->
-<!-- pied-page: 20 -->
 
 Précisions méthodologiques sur le premier sous-indicateur : Le secteur des administrations publiques des comptes nationaux comprend :
 
@@ -377,7 +365,6 @@ Précisions méthodologiques sur le premier sous-indicateur : Le secteur des adm
 - les administrations de sécurité sociale (ASSO), c’est-à-dire les régimes d’assurance sociale (les régimes de base de sécurité sociale, l’assurance chômage, les régimes de retraite complémentaire ainsi que certains fonds spéciaux concourant au financement des dépenses sociales) et les organismes dépendants des assurances sociales (essentiellement les hôpitaux). Les comptes présentés par sous-secteur ne sont pas consolidés, cela signifie qu’ils intègrent les transferts entre les différentes administrations publiques (en dehors des transferts internes au sous-secteur). Lorsqu’on considère l’ensemble des administrations publiques, ces transferts sont bien sûr neutralisés. Pour plus de précisions, voir « Les comptes des administrations publiques en 2007 », Insee Première n°1190, INSEE, mai 2008. Précisions méthodologiques sur le deuxième sous-indicateur : Les dépenses des administrations publiques sont ventilées suivant une nomenclature internationale : la Classification des fonctions des administrations publiques (CFAP). Cette nomenclature répartit les dépenses des administrations publiques en dix catégories selon leur finalité : services généraux des administrations publiques, défense, ordre et sécurité publique, affaires économiques, protection de l’environnement, logement et équipements collectifs, santé, loisirs culture et culte, enseignement, protection sociale. Au sein des dépenses sociales, le partage entre la santé et la protection sociale peut être délicat. Dans les chiffres français, les dépenses de protection sociale correspondent aux risques maladie-invalidité, vieillesse-survie, famille-maternité, chômage, logement, exclusion, tandis que les dépenses de santé désignent les dépenses concernant la prise en charge des soins de santé (incluant les dépenses des hôpitaux publics et les prestations de santé en dehors des indemnités journalières qui sont considérées comme des dépenses en protection sociale).
 
 <!-- p. 22 -->
-<!-- pied-page: 22 -->
 
 ### Programme « financement» - Partie I Données de cadrage
 
@@ -408,7 +395,6 @@ solde structurel hors soultes
 1982 1984 1986 1988 1990 1992 1994 1996 1998 2000 2002 2004 2006
 
 <!-- p. 23 -->
-<!-- pied-page: 23 -->
 
 Solde structurel des ASSO (en milliards d’euros)
 
@@ -553,7 +539,6 @@ solde effectif RG solde structurel RG
 Source : comptes de la sécurité sociale.
 
 <!-- p. 24 -->
-<!-- pied-page: 24 -->
 
 Solde structurel du régime général de la sécurité sociale (en milliards d’euros)
 
@@ -604,14 +589,12 @@ solde structurel
 Source : comptes de la sécurité sociale. Durant la première partie des années quatre-vingt, le solde structurel est positif et supérieur au solde effectif. À partir de 1987, il se dégrade d’année en année, et ceci jusqu'au début des années quatre-vingt-dix. La dégradation du solde structurel des ASSO au cours de cette période semble notamment liée à la forte progression des dépenses de santé. En effet, la part de la consommation de soins et de biens médicaux dans le PIB augmente d’un point entre 1987 et 1993 (de 7,1 % à 8,1 % du PIB) et se stabilise ensuite (jusqu’en 2000). La bonne conjoncture des années 1988-1992 permet toutefois d’amortir la dégradation structurelle. À partir de 1993 et jusqu’en 1999, le solde structurel connaît une amélioration progressive alors que le solde effectif des ASSO est fortement dégradé du fait de la conjoncture défavorable. Sur le champ des ASSO, l’amélioration du solde structurel observée en 1993-1994 est notamment due aux réformes de l’assurance chômage mises en œuvre en 1993 pour améliorer les comptes de l’Unedic, alors fortement déficitaires. Sur le champ restreint au régime général, il faut attendre 1995 pour observer une amélioration du solde structurel. Les surplus enregistrés en 2000 et 2001 ont pour une large part une nature conjoncturelle. Sur le champ du régime général, ils sont même totalement conjoncturels car le solde structurel du régime général est de nouveau négatif dès 2000. De 2001 à 2004, la dégradation des comptes sociaux est essentiellement de nature structurelle. En effet, certaines dépenses sociales largement indépendantes de la conjoncture ont fortement progressé. Tout d’abord, les dépenses de santé : la consommation de soins de santé est passée de 8 % du PIB en 2000 à 8,7 % du PIB en 2004 ; mais aussi les dépenses de retraite, avec notamment la création de la possibilité de retraite anticipée pour carrière longue. Depuis 2005, la croissance du PIB étant inférieure à la croissance potentielle, le solde effectif est inférieur au solde structurel ; ces deux soldes montrent cependant une nette amélioration. En 2005, cette amélioration est pour partie liée à la soulte de 8,4 milliards d’euros versée par les industries électriques et gazières (IEG) en contrepartie de leur adossement au régime de droit commun. Hors soulte, le solde structurel des ASSO s’établirait toutefois à - 0,6 point de PIB en 2005, soit en amélioration de 0,3 point de PIB par rapport à 2004. Entre 2005 et 2006, l’amélioration hors soulte serait de 0,5 point et entre 2006 et 2007 de 0,1 point de PIB. Le solde structurel atteint ainsi l’équilibre en 2007. Sur le champ du régime général, le solde structurel s’améliore depuis 2004, mais reste encore largement négatif en 2007 (dans les données présentées ici, les comptes du régime général n’incluent pas la soulte IEG, car ils sont issus des comptes de la sécurité sociale).
 
 <!-- p. 25 -->
-<!-- pied-page: 25 -->
 
 Sur la période récente, l’amélioration du solde des ASSO est donc essentiellement de nature structurelle. Cette amélioration est due notamment à une bonne tenue des recettes. En 2007, la progression des recettes est liée d’une part au dynamisme de la masse salariale, dynamisme qui s’explique davantage par des facteurs structurels que conjoncturels (des créations d’emplois exceptionnelles en 2007 qui se sont accompagnées d’une progression de la productivité apparente du travail nettement inférieure à son niveau potentiel). Elle est liée d’autre part à une hausse des impôts et taxes affectés au financement de la sécurité sociale. En ce qui concerne les dépenses, après des taux de croissance très élevés enregistrés en 2002 et 2003 (7,1 % et 6,4 %), l’augmentation des dépenses d’assurance maladie s’est ralentie jusqu’en 2006 (+ 3,1 % en 2006) sous l’effet de la réforme de l’assurance maladie de 2004. En 2007, toutefois, les dépenses de santé repartent légèrement à la hausse (+ 4,2 %). Par ailleurs, la baisse du taux de chômage observée depuis la mi-2005 entraîne une nette diminution des dépenses d’indemnisation de l’assurance chômage (– 8,5 % en 2006 et – 7,3 % en 2007). Inversement, la progression de l’emploi a un impact à la hausse sur les dépenses d’indemnités journalières, impact qui reste cependant assez marginal.
 
 Précisions méthodologiques sur l’indicateur n°2 : Pour le calcul du solde structurel, la première étape consiste à identifier les recettes et dépenses dont le niveau, toutes choses égales par ailleurs, est sensible à la conjoncture. On retient ici les prélèvements obligatoires, les dépenses d’indemnisation du chômage mais aussi les dépenses d’indemnités journalières qui sont directement liées à l’emploi et dont une partie des variations est donc pro-cyclique. La deuxième étape consiste à déterminer l’impact de la conjoncture sur ces variables, impact mesuré par l’élasticité de ces dépenses à l’écart du PIB au PIB potentiel. Ainsi, à long terme, les prélèvements obligatoires réagissent avec une élasticité 1 au PIB. A court terme, les estimations économétriques de l’OCDE suggèrent que les cotisations sociales sont plus inertes, avec une élasticité de l’ordre de 0,8. On suppose que les prélèvements obligatoires hors cotisations sociales réagissent avec une élasticité unitaire. On utilise les estimations de l’OCDE pour l’élasticité des dépenses d’indemnisations chômage égale à - 3,3, tandis que l’élasticité des dépenses d’indemnités journalières a été estimée avec un décalage d’une année à + 3,1. Ainsi, on en déduit la proportion des recettes et dépenses observées qui est due à la conjoncture : quand le PIB est supérieur au PIB potentiel, le montant des prélèvements est plus élevé que son niveau structurel, le montant des dépenses chômage plus faible et celui des indemnités journalières relativement plus élevé. Cette composante conjoncturelle dépend de l’écart du PIB réalisé au PIB potentiel (l’output gap) et de l’élasticité de la variable au PIB. Ayant mesuré la composante conjoncturelle des dépenses et recettes, on en déduit le solde structurel par différence au solde observé. D’autres dépenses sociales pouvant présenter une composante conjoncturelle n’ont pas pu être prises en compte. Il s’agit par exemple des dépenses des prestations logement et famille sous conditions de ressources (qui croissent dans les périodes de basse conjoncture), pour lesquelles il n’a pas été statistiquement possible de déterminer une élasticité entre leurs évolutions et le PIB.
 
 <!-- p. 26 -->
-<!-- pied-page: 26 -->
 
 ### Programme « financement» - Partie I Données de cadrage
 
@@ -668,7 +651,6 @@ cotisations sociales contributions publiques ITAF transferts autres
 Source : Drees, Comptes de la protection sociale – Champ : régimes d’assurances sociales des ASSO. Les cotisations sociales sont la première composante des ressources des régimes d’assurances sociales des ASSO. Elles représentent en 2007 68,2 % des ressources (hors transferts internes aux administrations de sécurité sociale). En leur sein, les cotisations sociales à la charge des employeurs tiennent la première place (46,9 % des ressources) suivies par les cotisations sociales à la charge des salariés (16,2 %). Les impôts et taxes affectés sont des prélèvements obligatoires explicitement affectés au financement de la sécurité sociale. Il s’agit principalement de la contribution sociale généralisée (CSG), mais aussi des impôts et taxes directement affectés depuis 2006 aux caisses de sécurité sociale pour compenser les exonérations de cotisations sociales patronales (taxe sur les salaires, taxes sur les alcools…). En 2007, les impôts et taxes affectés représentent ainsi 27,3 % des ressources des ASSO, tandis que les contributions publiques en représentent 2,7 %. La structure des recettes de la sécurité sociale a connu de profondes transformations depuis le début des années 1990, avec en particulier une forte augmentation de la part des impôts et taxes affectés et une diminution en contrepartie de celle des cotisations sociales. Les évolutions de la structure des recettes sur le champ du régime général ou sur le champ plus large des régimes d’assurance sociale des ASSO sont très proches. En effet, les mesures qui ont affecté le financement des ASSO se sont principalement concentrées sur le régime général. En plus du régime général et des autres régimes de base de sécurité sociale, le champ des régimes d’assurance sociale recouvre essentiellement les régimes de chômage et de retraites complémentaires qui sont financés par des cotisations sociales et n’ont pas connu de changement dans l’origine de leurs recettes sur cette période. La progression de la part des impôts dans les recettes des régimes d’assurance sociale durant les années quatre-vingt dix s’explique par l’instauration de la CSG en 1991 et l’augmentation à plusieurs reprises de son taux (1993, 1996, 1998, 2005). La CSG représente en effet la majeure partie des ressources fiscales. Elle fut introduite en contrepartie d’une baisse des cotisations salariales puis connut sa plus forte progression en 1997-1998 en se substituant en deux étapes à la quasi-totalité des cotisations salariales maladie et à une part équivalente des cotisations maladie des non salariés. Ceci explique en partie la forte diminution de la part des cotisations sociales dans le financement des régimes d’assurance sociale des ASSO au cours de cette période. La baisse de la part des cotisations sociales s’explique également par les mesures d’exonération de cotisations patronales mises en place durant ces années, notamment par l’application des politiques générales d’exonérations sur les bas salaires à partir de 1993 et par la mise en place de la réduction du temps de travail à partir de 1998. Ces exonérations ont été financées par l’État jusqu’en 1999 au moyen de dotations budgétaires augmentant ainsi la part des contributions publiques, puis par des impôts et taxes affectés à partir de 2000. A compter de cette date, il a été en effet décidé d’affecter des recettes fiscales aux régimes de sécurité sociale pour la compensation des exonérations, dans un premier temps par l’intermédiaire du Fonds de financement de la réforme des cotisations patronales de Sécurité sociale (FOREC) de 2000 à 2003, puis de manière directe à partir de 2006. En 2004 et 2005 les compensations s’effectuent de nouveau au moyen de transferts budgétaires, ce qui explique la baisse temporaire de la part des impôts et taxes affectés durant ces années. Depuis 2006, un panier de recettes fiscales est affecté aux organismes de base de sécurité sociale pour compenser les allègements généraux de cotisations. Il a été complété en 2007 pour la compensation des exonérations des heures supplémentaires suite à la loi TEPA (travail, emploi et pouvoir d’achat) entrée en vigueur le 1er octobre 2007. En 2007, le rendement total du panier fiscal pour les allégements "Fillon" s’élève à 21,8 Md€ en droits constatés, et celui pour les exonérations des heures supplémentaires à 0,6 Md€. Les principales recettes sont la taxe sur les salaires, une partie des taxes sur le tabac, les taxes sur l’alcool et les taxes sur les produits pharmaceutiques. Sur ces dernières années, l’élément le plus remarquable dans l’évolution de la structure des recettes de la sécurité sociale est l’importance croissante des impôts. Toutefois, au delà de l’aspect purement juridique de la nature du prélèvement, ce changement mérite d’être relativisé puisque la CSG, principale recette fiscale, est aussi pour une large part prélevée sur les salaires. Précisions méthodologiques sur l’indicateur n°3 (1er sous-indicateur) : Les régimes d’assurances sociales au sens de la comptabilité nationale correspondent à l’ensemble des régimes de base de sécurité sociale, l’assurance chômage et les régimes de retraite complémentaire, ainsi que certains fonds spéciaux concourant au financement des dépenses sociales comme par exemple le Fonds d’indemnisation des victimes de l’amiante (FIVA), le Fonds de solidarité vieillesse (FSV) et depuis 2005 le Fonds de financement des prestations sociales des non salariés agricoles (FFIPSA) et la Caisse nationale de solidarité pour l’autonomie (CNSA). L’ensemble des régimes d’assurance sociale et des organismes dépendant des assurances sociales (ODASS), c’est-à-dire principalement les hôpitaux, constitue le sous-secteur des administrations sociales (ASSO).
 
 <!-- p. 28 -->
-<!-- pied-page: 28 -->
 
 ### Programme « financement» - Partie I Données de cadrage
 
@@ -691,7 +673,6 @@ Contributions publiques Transferts reçus Autres produits
 Source : annexe C au PLFSS pour 2009. En fonction de la nature des risques couverts, la structure des recettes des branches du régime général de la sécurité sociale diffère assez fortement. Les branches accidents du travail – maladies professionnelles et vieillesse couvrent des risques étroitement liés à l’exercice d’une activité professionnelle, et sont donc majoritairement financés par des cotisations assises sur les salaires : la part des cotisations dans les ressources de ces deux branches est, respectivement, de 74 % et 70 %. Dans le cas des accidents du travail – maladies professionnelles, les cotisations sont intégralement à la charge des employeurs, et dépendent plus ou moins directement de leur taille, de la sinistralité observée au niveau de chaque entreprise et de celle de leur branche professionnelle (cf. indicateur de cadrage n°10 du programme AT-MP). S’agissant des branches maladie et famille, si à l’origine elles se sont construites selon une logique professionnelle – le droit aux prestations étant conditionné à l’exercice d’une activité professionnelle -, elles ont progressivement évolué vers une logique de droits fondés sur la seule résidence. De ce fait, il a paru logique de faire reposer leur financement sur des ressources basées sur des assiettes plus larges que les salaires. En particulier, la contribution sociale généralisée (CSG), instaurée en 1991, a été dès l’origine affectée à la branche famille, puis étendue à la branche maladie en 1997. Elle finance également les avantages non contributifs de retraite via le Fonds de solidarité vieillesse (FSV), et la prise en charge de la perte d’autonomie via la Caisse nationale de solidarité pour l’autonomie (CNSA). La CSG représente environ un tiers des ressources de la branche maladie, et un cinquième de celles de la branche famille. Par ailleurs, la CNAF sert un certain nombre de prestations (AAH, API…) pour le compte de l’Etat qui sont financées par des contributions publiques (7,5 % des recettes en 2007). En outre, toutes les branches du régime général bénéficient depuis 2006 de recettes fiscales affectées en compensation des exonérations de cotisations sociales dont bénéficient les entreprises au titre de l’allégement du coût du travail ou de l’encouragement à l’embauche de publics particuliers ou dans des zones géographiques défavorisées. Ces compensations se sont élevées à 25,9 milliards d’euros en 2007 (cf. l’indicateur de cadrage n°8 – 2ème sous-indicateur), et ont été réalisées au moyen d’un panier de recettes dont les principales sont la taxe sur les salaires et les droits de consommation sur les alcools. La CNAMTS reçoit en outre des recettes fiscales spécifiques au financement du risque maladie, tels que les droits de consommation sur les tabacs ou des taxes à la charge de l’industrie pharmaceutique. De son côté, la CNAF est destinataire d’une fraction du prélèvement de 2 % sur les revenus du patrimoine et des placements. Certaines bénéficient enfin de transferts versés par d’autres branches ou régimes. En particulier, la CNAMTS reçoit des versements de la CNSA au titre des dépenses médico-sociales, qui représentent près de 8 % de ses ressources. La CNAV bénéficie de transferts du FSV, au titre des avantages non contributifs de retraite, et de la CNAF au titre de l’assurance vieillesse des parents au foyer, à hauteur de près de 20 % de ses ressources. Précisions méthodologiques sur l’indicateur n°3 (2ème sous-indicateur) : Les contributions publiques correspondent aux cotisations prises en charge par l’Etat ou d’autres régimes de protection sociale, ainsi que les versements du budget de l’État au régime général. Les autres produits comprennent principalement les produits des capitaux et les montants recouvrés au moyen des procédures de recours contre tiers.
 
 <!-- p. 30 -->
-<!-- pied-page: 30 -->
 
 ### Programme « financement» - Partie I Données de cadrage
 
@@ -718,7 +699,6 @@ Indicateur n°4 : Évolution de la part des principaux financeurs du régime gé
 Source : Commission des comptes de la Sécurité sociale. L’analyse des ressources du régime général selon leur structure juridique (cotisations sociales, contributions publiques, ressources de nature fiscale et transferts en provenance d’autres régimes et de fonds) peut être complétée par une approche par financeur, les acteurs économiques retenus ici étant les secteurs institutionnels au sens de la comptabilité nationale : ménages (y compris travailleurs indépendants), entreprises et administrations publiques (État, collectivités locales, hôpitaux). Cependant, compte tenu des conventions sous-jacentes, cet exercice ne doit être considéré que comme une évaluation approchée (cf. précisions méthodologiques). Une fois les différents types de recettes du régime général répartis, il apparaît que la part des ménages dans son financement s’est progressivement accrue depuis la fin des années 1980. La forte augmentation du taux de cotisation salariale d’assurance vieillesse en début de cette période, puis l’instauration et la montée en charge de la CSG, assise sur une assiette plus large que celle des cotisations sociales, constituent les principaux facteurs explicatifs de cette tendance. L’augmentation de la part des ménages dans le financement du régime général s’accompagne d’une baisse de près de 17 points de la contribution relative des entreprises entre 1983 et 2007. Le poids grandissant des exonérations de cotisations sociales patronales depuis le début des années 1990 permet ainsi d’expliquer une baisse de la contribution des entreprises de près de 11 points depuis 1992, qui se fait aux dépens de celle de l’État jusqu’en 1999 et en 2004 et 2005 et de celle des ménages entre 2000 et 2003 et depuis 2006. Il convient de rappeler que les mesures générales d’exonération, qui concentrent de loin la plus grande partie des allègements, ont été financées par le budget de l’État jusqu’en 1999, puis en 2004 et 2005, après une période de prise en charge par le Fonds de financement de la réforme des cotisations patronales de sécurité sociale (FOREC). Depuis fin 2005, de nouveaux impôts et taxes ont été affectés au régime général, en substitution des dotations budgétaires, pour le financement de ces exonérations. Ainsi, principal financeur du régime général encore récemment, les entreprises y contribuent aujourd’hui à hauteur de 44 %, soit autant que les ménages et trois fois plus que les administrations publiques.
 
 <!-- p. 31 -->
-<!-- pied-page: 31 -->
 
 2ème sous-indicateur : évolution de la part des principaux financeurs des régimes d’assurance sociale des administrations de sécurité sociale
 
@@ -747,7 +727,6 @@ Entreprises Administrations publiques Ménages
 Source : Drees, Comptes de la protection sociale – régimes d’assurances sociales des ASSO. Une analyse identique peut être menée dans le champ plus large des régimes d’assurances sociales des administrations de sécurité sociale, soit l’ensemble de ce dernier sous-secteur des administrations publiques à l’exclusion des hôpitaux publics et privés participant au service public hospitalier. Elle dégage des tendances identiques à celles mises en évidence ci-dessus dans le seul régime général, mais avec une amplitude moindre compte tenu des structures particulières de financement de l’UNEDIC et des régimes complémentaires de retraite, marquées par un partage équilibré et stable au cours du temps des charges entre salariés et employeurs. En 2007, les régimes d’assurances sociales des administrations de sécurité sociale sont financés pour près de moitié par des prélèvements sur les ménages (46 %), correspondant essentiellement aux impôts et taxes affectés supportés par les ménages (23 %) et aux cotisations sociales des assurés (22 %). Les entreprises ont également une part prépondérante dans le financement : en 2007, 42 % des recettes sont des prélèvements sur les entreprises. Il s’agit essentiellement de cotisations sociales patronales (38 %) et aussi, pour un montant bien moindre, d’impôts et taxes affectés prélevés sur les entreprises (3 %, principalement la taxe sur les salaires). Les administrations publiques financent quant-à-elles 12 % des ressources des régimes d’assurances sociales. Le financement par les administrations publiques correspond aux cotisations patronales qu’elles versent en tant qu’employeurs (8 %), ainsi qu’aux contributions publiques, soit les dotations budgétaires versées par l‘État ou les collectivités locales aux administrations de sécurité sociale. Entre 1990 et 2007, la part de la contribution des ménages au financement des régimes d’assurances sociales des ASSO s’est fortement accrue (passant de 34 % à 46 %) en contrepartie d’une forte diminution de la contribution des entreprises (passant de 49 % à 42 %) et, dans une moindre mesure, de celle des administrations publiques (passant de 16 % à 12 %), sous les effets précédemment évoqués de la montée en charge de la CSG et de la croissance des exonérations de cotisations sociales compensées à la sécurité sociale par l’affectation de recettes fiscales.
 
 <!-- p. 32 -->
-<!-- pied-page: 32 -->
 
 Précisions méthodologiques sur l’indicateur n°4 : La répartition des recettes du régime général et des régimes d’assurance sociale des ASSO est effectuée à partir, respectivement, des comptes des régimes de sécurité sociale présentés à la commission des comptes de la sécurité sociale, et des comptes de la protection sociale établis par la Drees. Les principales hypothèses retenues sont les suivantes :
 
@@ -758,7 +737,6 @@ Précisions méthodologiques sur l’indicateur n°4 : La répartition des recet
 - Les impôts et taxes affectés sont principalement payés par les ménages, en particulier ceux prélevés sur la consommation (tabac, alcool…), les taxes de type TVA et les impôts sur le revenu et le patrimoine (CSG, prélèvement social de 2 %...). Les impôts liés à la production sont toutefois à la charge des entreprises, ainsi que les taxes sur les médicaments (sur la publicité pharmaceutique et sur les grossistes répartiteurs). En outre, la taxe sur les salaires est financée à hauteur de 60 % par les entreprises (part payée par les banques, les assurances, les cliniques et laboratoires…) et à hauteur de 40 % par les administrations publiques (part payée par les caisses de sécurité sociale, les hôpitaux…). Compte tenu des conventions sous-jacentes, cet exercice ne doit être considéré que comme une évaluation approchée. D’une part, cette répartition se base sur l’observation du financement direct, sans chercher à remonter à celui du deuxième ou troisième ordre. Par exemple, on considère que les contributions publiques relèvent de l’État en tant que puissance publique, et on ne cherche pas ici à remonter plus haut dans les financeurs de l’État. D’autre part, on ne cherche pas à évaluer les impacts économiques ou les conséquences indirectes des prélèvements : ainsi on considérera par exemple que les taxes sur la consommation (alcool, tabac…) sont payées par les ménages, alors que ces taxes peuvent également se traduire par une baisse de la marge des entreprises.
 
 <!-- p. 34 -->
-<!-- pied-page: 34 -->
 
 Programme « financement» - Partie I Données de cadrage Indicateur n°5 : Évolution de la part des salaires dans la valeur ajoutée.
 
@@ -787,7 +765,6 @@ en pourcentage
 1959 1961 1963 1965 1967 1969 1971 1973 1975 1977 1979 1981 1983 1985 1987 1989 1991 1993 1995 1997 1999 2001 2003 2005 2007 Champ : sociétés non financières. Source : comptes nationaux base 2000, INSEE. En 2007, la rémunération des salariés, soit les salaires « super-bruts » incluant les cotisations employeurs, constitue 65,1% de la valeur ajoutée des sociétés non financières. Sur la période récente, ce ratio est relativement stable. Toutefois, si l’on regarde sur une période plus longue, la part des salaires dans la valeur ajoutée a connu en France des évolutions très contrastées qui peuvent s’analyser en quatre périodes différentes. Elle est relativement stable jusqu’au premier choc pétrolier, puis connaît une période de forte croissante jusqu’en 1984. Depuis, elle a diminué de près de 10 points, et est de nouveau relativement stable depuis la fin de l’année 1988, autour de 65 %. De 1960 à 1973, la France connaît une période de très forte croissance. Avec un taux de chômage faible, les salaires augmentent et les gains de productivité permettent de maintenir les bénéfices des entreprises : la part des salaires dans la valeur ajoutée augmente au tout début des années 60 pour se stabiliser ensuite autour de 70 %. A partir de 1973, les chocs pétroliers altèrent cet équilibre. La forte hausse des prix qui se développe alors entraîne un accroissement de la rémunération du facteur travail, les salaires étant indexés à l’inflation. Durant les huit années qui suivent, ce phénomène, conjugué au ralentissement économique lié à la crise, contribue à accroître fortement la part des salaires dans la valeur ajoutée de 68,8 % à 74,2 %. L’année 1982 marque une rupture : le chômage augmente et une politique de modération salariale est mise en œuvre. La lutte contre l’inflation se traduit par un affaiblissement des mécanismes d’indexation des salaires sur les prix. La rigueur salariale observée jusqu’en 1988 se traduit donc par une réallocation de la valeur ajoutée au profit du facteur capital. Le partage de la valeur ajoutée a été fortement marqué par cette politique et la part des salaires dans la valeur ajoutée perd 9 points en six ans. Enfin, à partir des années 1990, la répartition de la valeur ajoutée reste relativement stable. La part des salaires se situe autour de 65 %, soit un niveau inférieur aux années antérieures aux chocs pétroliers. Toutefois, cette stabilité apparente est le fruit de deux évolutions contraires : une baisse des cotisations sociales employeurs, d’environ 2 points de la valeur ajoutée, et une légère augmentation de la part des rémunérations brutes, d’environ 2 points de valeur ajoutée également.
 
 <!-- p. 35 -->
-<!-- pied-page: 35 -->
 
 Part des salaires dans la valeur ajoutée dans les pays de l’Union Européenne
 
@@ -852,7 +829,6 @@ Bulgarie (2005)
 Source : Eurostat. Dans l’Union européenne, les salaires représentent en moyenne 60 % de la valeur ajoutée brute des entreprises non financières. La France se situe parmi les pays pour lesquels la part des salaires dans la valeur ajoutée est la plus élevée, derrière la Slovénie et le Portugal et juste devant la Suède. Toutefois la comparaison entre les niveaux présente des limites : en effet, la valeur ajoutée brute est calculée hors taxes (TVA…) et l’importance de celles-ci diffère selon les pays. De plus, un financement de la protection sociale basé sur des cotisations sociales fait gonfler la part des rémunérations. Une comparaison internationale est plus particulièrement pertinente sur les évolutions du partage de la valeur ajoutée depuis les années soixante. Les données disponibles sur le champ des sociétés non financières ne permettent cependant pas de remonter assez loin pour observer ces évolutions dans la plupart des pays européens. Toutefois, de nombreuses analyses descriptives et comparatives des évolutions du partage de la valeur ajoutée en France et dans d’autres grands pays industrialisés ont été réalisées en mobilisant d’autres indicateurs (cf. précisions méthodologiques). Elles dégagent l’enseignement que les grandes évolutions observées en France ont concerné la plupart des pays avancés : une part salariale à peu près stable dans les années 1960 et jusqu’à la crise du milieu des années 1970 qui la fait brusquement augmenter, puis un retournement de tendance au début des années 1980 qui conduit à une baisse régulière puis à une relative stabilisation. Ce profil d’évolution s’observe plus particulièrement sur les pays d’Europe continentale tandis que les pays anglo-saxons (États-Unis, Royaume-Uni, Canada) ont connu au cours de cette même période des fluctuations de plus faible ampleur, autour d’un niveau relativement stable.
 
 <!-- p. 36 -->
-<!-- pied-page: 36 -->
 
 Précisions méthodologiques sur l’indicateur n°5 : Le champ étudié est celui des sociétés non financières. Il exclut ainsi les entrepreneurs individuels, qui ne perçoivent pas de salaires, et les entreprises financières et administrations publiques pour lesquelles ce ratio s’interprète de façon différente. Il inclut en revanche les sommes relatives à l’intéressement et à la participation. Les évolutions observées sont assez voisines des évolutions d’un autre indicateur calculé par la Commission européenne, la part salariale de l’économie totale, corrigée des entrepreneurs individuels. L’INSEE a choisi de se limiter à une série relative aux sociétés non financières afin de neutraliser :
 
@@ -861,7 +837,6 @@ Précisions méthodologiques sur l’indicateur n°5 : Le champ étudié est cel
 - l’augmentation notable de la part des rémunérations dans la valeur ajoutée du secteur marchand, consécutive à une progression de la salarisation durant les années 1970 et 1980. Pour des analyses complémentaires sur l’évolution du partage de la valeur ajoutée en France et à l’étranger, on pourra se référer à : M. Baghli, G. Cette et A. Sylvain, 2003, « Les déterminants du taux de marge en France et quelques autres grands pays industrialisés : Analyse empirique sur la période 1970-2000 », Banque de France, note d’étude et de recherche n°99 , ainsi qu’à P. Askenazy, 2003, « Partage de la valeur ajoutée et rentabilité du capital en France et aux Etats-Unis : une réévaluation », INSEE, Economie et Statistique n°363-364-365.
 
 <!-- p. 38 -->
-<!-- pied-page: 38 -->
 
 ### Programme « financement» - Partie I Données de cadrage
 
@@ -906,24 +881,22 @@ Dans le cas d’un salarié passé aux 35 heures au 1er janvier 2000 et travaill
 - La période 1991-1999 se caractérise par une croissance plus prononcée du coût du travail pour les salariés rémunérés à un ou deux plafonds (respectivement 2 % et 2,5 % de croissance moyenne annuelle), tandis que le coût du travail au niveau du SMIC reste parfaitement stable. Les revalorisations salariales moins prononcées s’accompagnent en effet d’une inflation maitrisée, tandis que les taux de charges patronales ont évolué différemment selon le niveau de rémunération. A deux plafonds, le taux de charges patronales passe de 36,42 % à 45,54 % sur la période, notamment du fait de l’augmentation des taux de retraite complémentaire au-dessus du plafond (AGIRC), ce qui explique qu’à ce niveau de rémunération le coût salarial (+2,5 % l’an) a progressé plus rapidement que le salaire brut (+1,7 % l’an). Au niveau du plafond, l’augmentation des charges patronales a été beaucoup moins sensible ; celles-ci n’ont augmenté que d’environ 2 points entre 1990 et 1999 : l’augmentation du coût du travail à 1P sur la période (+2 %) est donc très proche de celle du montant du plafond (+1,7 %). L’évolution du coût salarial au niveau du SMIC est en revanche très inférieure à celle du salaire minimum (0 % contre 1,4 %), grâce aux allègements généraux de cotisations sociales. Ces mesures d’allègement ont été mises progressivement en place à partir de 1993 avec une exonération de 5,4 points des cotisations d’allocations familiales, remplacée en 1996 par une réduction dégressive des cotisations patronales de 12,8 points au niveau du SMIC (ristourne « Juppé »). En 1999, le taux d’exonération pour les entreprises qui n’avaient pas réduit leur durée du travail atteignait 18,2 % au niveau du SMIC.
 
 <!-- p. 39 -->
-<!-- pied-page: 39 -->
 
 - La période 1999 - 2008 est marquée par l’abaissement de la durée légale du travail à 35 heures hebdomadaires au 1er janvier 2000 pour les entreprises de plus 20 salariés. A cette date, et sans tenir compte des revalorisations légales, la rémunération horaire brute des salariés concernés augmente de 11,3 % à tous les niveaux de revenus. La mesure générale d’exonération dite Aubry II, ouverte aux seuls salariés ayant réduit leur durée du travail, a permis d’atténuer l’effet de la hausse de la rémunération brute sur l’évolution du coût du travail. Toutefois, cette exonération étant dégressive avec le niveau de salaire (voir précisions méthodologiques), les effets de la réduction du temps de travail se sont répercutés plus fortement au niveau des hauts salaires (1P et 2P) qu’au niveau du SMIC. Le coût réel du travail a ainsi augmenté au 1er juillet 2000 de 4,3 % au niveau du SMIC, et de respectivement 9,4 % et 10,4 % à 1P et 2P. Sur l’ensemble de la période 1999-2008, l’écart entre les évolutions du coût réel du travail au niveau du SMIC et de 1 ou 2 plafonds est cependant moins important (1,3 % par an en moyenne au niveau du SMIC, et 1,9 % par an à 1P et 2P). Cela ne résulte pas d’une évolution différente des salaires, puisque le salaire brut réel progresse de manière identique au SMIC, à 1P et 2P (+1,9 % par an en moyenne). La modération salariale qui suit le passage aux 35 heures s’observe en effet à tous les niveaux de rémunération, même si elle est initialement (entre 2001 et 2003) plus visible au niveau du SMIC, du fait des progressions plus lentes des garanties mensuelles de rémunérations (GMR). Entre 2004 et 2006 en revanche, la progression du SMIC est plus rapide que celle du plafond, en raison de l’unification des différentes GMR et du SMIC. L’écart de 0,6 points entre les dynamiques du coût du travail au niveau du SMIC et de 1 et 2P sur la période 1999-2008 s’explique donc par l’abaissement des charges patronales pesant sur les bas salaires. D’une manière générale, au niveau du SMIC, l’augmentation du coût du travail induite par la réduction du temps de travail a donc été tempérée par les mesures d’allégements généraux sur les bas salaires. Il convient néanmoins de préciser que le coût du travail après passage aux 35 heures calculé ici à différents niveaux de rémunération doit être considéré comme un majorant pour plusieurs raisons (législation plus souple en matière de durée du travail pour les cadres, modification du décompte de la durée du travail dans beaucoup d’entreprises, croissance de la productivité induite par la baisse du temps de travail…), et que l’évolution du coût du travail calculée sur données macroéconomiques, qui n’est pas présentée ici, apparaîtrait plus modérée. Précisions méthodologiques sur l’indicateur n°6 : Le coût horaire du travail est ici égal à la somme du salaire brut horaire et de l’ensemble des charges patronales (Sécurité sociale, ASSEDIC, retraite complémentaire, contribution de solidarité pour l’autonomie, ainsi que les taxes diverses – apprentissage, formation continue, versement transport…). Les taux retenus pour le calcul des charges patronales sont applicables pour toute la France métropolitaine, hors Alsace Moselle, et pour toutes les entreprises de plus de 20 salariés. Les taux cadres sont appliqués pour les salaires supérieurs ou égaux à 1P. Du montant de ces charges sont déduites les exonérations accordées au titre des mesures générales d’allègement (un historique de ces mesures est présenté dans la fiche 6-3 du rapport CCSS de septembre 2006). En raison de ce mode de calcul, cet indicateur ne tient pas compte des indemnités diverses et des majorations versées au titre des heures supplémentaires. Le coût salarial est calculé au 1er juillet de chaque année dans une entreprise de plus de 20 salariés, et les séries indicielles déflatées ont été calculées en utilisant l’inflation hors tabac en glissement annuel de juillet à juillet publiée par l’INSEE.
 
 <!-- p. 40 -->
-<!-- pied-page: 40 -->
 
 Le salaire horaire brut au niveau du plafond est égal au montant mensuel réglementaire du plafond (2 773 € en 2008) divisé par la durée légale du travail (169 heures jusqu’en 2000, puis 151,67 par la suite). Il est par conséquent fait l’hypothèse que la durée de travail des cadres est soumise à une convention de forfait en heures (de 151,67 par mois) plutôt qu’en jours. Pour mémoire, la revalorisation du montant du plafond tient compte de l’évolution moyenne des salaires estimée par le projet de loi de finances. Il est fait l’hypothèse d’une réduction du temps de travail à partir du 1er janvier 2000. Par conséquent, entre le 1er juillet 2000 et le 1er juillet 2004 (dernière année avant l’achèvement du processus d’unification des SMIC), l’indicateur tient compte de la garantie mensuelle de rémunération accordée aux salariés dont le temps de travail a été réduit entre le 1er juillet 1999 et le 30 juin 2000 afin de maintenir leur rémunération mensuelle constante en dépit de la diminution de la durée du travail (GMR2 soit 7,02€/h au 1er juillet 2000, revalorisé annuellement jusqu’en juillet 2005). Depuis 2003, les allégements généraux de charges sur les bas salaires (allègement unique de 26 points pour les entreprises de 20 salariés ou plus et de 28,1 points pour celles de moins de 20 salariés au niveau du SMIC s’annulant à 1,6 SMIC) remplacent progressivement les différents dispositifs introduits en 1993.
 
 <!-- p. 42 -->
-<!-- pied-page: 42 -->
 
 Programme « financement» - Partie I Données de cadrage Indicateur n°7 : Taux d'exonération apparent des entreprises du secteur privé…
 
 1er sous-indicateur : … par secteur d'activité
 
-<!-- tableau id=p042-t197 pages=42 unite="(en millions d’euros)" -->
-Montant des cotisations exonérées du secteur concurrentiel par grand groupe de mesures
+<!-- tableau id=p042-t197 pages=42 -->
+- **Titre** : Montant des cotisations exonérées du secteur concurrentiel par grand groupe de mesures
+- **Unité** : (en millions d’euros)
 
 |  | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -933,14 +906,13 @@ Montant des cotisations exonérées du secteur concurrentiel par grand groupe de
 | Mesures zones géographiques | 508 | 895 | 928 | 956 | 1 056 | 1 225 | 1 373 | 1 512 |
 | Mesures « services à la personne » | 135 | 158 | 202 | 278 | 339 | 386 | 522 | 631 |
 | Total | 14 312 | 16 747 | 17 529 | 18 016 | 18 849 | 19 794 | 22 544 | 23 929 |
-<!-- /tableau -->
 
-Source : ACOSS-URSSAF - secteur concurrentiel Les allégements de charges sociales consenties aux entreprises se sont élevés en 2007 à 23,9 milliards d’euros. En leur sein, les allégements généraux représentent près de 83 % de ce montant, et cette proportion est restée stable depuis 2000, année de la mise en place des aides pérennes à la réduction du temps de travail. Les mesures en faveur de certaines catégories de salariés ou de secteurs – hôtels, cafés, restaurants, notamment - représentent près de 8 % de l’ensemble des allégements, contre 6,3 % pour les mesures géographiques – outre mer, Corse, zones de revitalisation rurale… - et 2,6 % pour les mesures visant au développement des services à la personne. En 2007, les allégements généraux incluent le dispositif d’exonération des cotisations salariales et patronales sur les heures supplémentaires et complémentaires effectuées à partir d’octobre, en application de la loi en faveur du travail, de l’emploi et du pouvoir d’Achat (TEPA). Au cours du quatrième trimestre 2007, 36,9 % des entreprises ont recouru aux exonérations de cotisations permises par la loi TEPA pour un montant total déclaré par les entreprises de 149,4 millions d’heures supplémentaires, soit près de 2,8 heures par mois ramené à l’ensemble des salariés et 4,6 heures rapporté aux salariés des entreprises qui font des heures supplémentaires. Les petites entreprises sont proportionnellement moins nombreuses à utiliser ce dispositif (31,6 % des entreprises ayant recouru à ce dispositif employaient moins de 10 salariés, contre 66,4 % des entreprises qui employaient 10 salariés et plus). Le taux d’exonération apparent rapporte le montant total des exonérations à l’assiette des cotisations du régime général. Cet indicateur s’interprète comme étant le taux moyen d’exonération sur l’ensemble des salariés du régime général (champ de l’étude, voir encadré méthodologique). Il s’élève en moyenne sur le secteur concurrentiel à 5,3 % en 2007. En tenant compte des salariés du secteur non concurrentiel (qui n’entrent pas dans le champ des allégements généraux), le taux d’exonération apparent est de 4,6 % en 2007. Le taux d’exonération apparent est très variable selon les secteurs économiques : le secteur « services aux particuliers » affiche un taux élevé (9,8 %). A l’inverse, le taux est plus bas pour le secteur de l’énergie et celui des activités financières. Plusieurs raisons expliquent ces disparités :
+- **Source** : ACOSS-URSSAF - secteur concurrentiel Les allégements de charges sociales consenties aux entreprises se sont élevés en 2007 à 23,9 milliards d’euros. En leur sein, les allégements généraux représentent près de 83 % de ce montant, et cette proportion est restée stable depuis 2000, année de la mise en place des aides pérennes à la réduction du temps de travail. Les mesures en faveur de certaines catégories de salariés ou de secteurs – hôtels, cafés, restaurants, notamment - représentent près de 8 % de l’ensemble des allégements, contre 6,3 % pour les mesures géographiques – outre mer, Corse, zones de revitalisation rurale… - et 2,6 % pour les mesures visant au développement des services à la personne. En 2007, les allégements généraux incluent le dispositif d’exonération des cotisations salariales et patronales sur les heures supplémentaires et complémentaires effectuées à partir d’octobre, en application de la loi en faveur du travail, de l’emploi et du pouvoir d’Achat (TEPA). Au cours du quatrième trimestre 2007, 36,9 % des entreprises ont recouru aux exonérations de cotisations permises par la loi TEPA pour un montant total déclaré par les entreprises de 149,4 millions d’heures supplémentaires, soit près de 2,8 heures par mois ramené à l’ensemble des salariés et 4,6 heures rapporté aux salariés des entreprises qui font des heures supplémentaires. Les petites entreprises sont proportionnellement moins nombreuses à utiliser ce dispositif (31,6 % des entreprises ayant recouru à ce dispositif employaient moins de 10 salariés, contre 66,4 % des entreprises qui employaient 10 salariés et plus). Le taux d’exonération apparent rapporte le montant total des exonérations à l’assiette des cotisations du régime général. Cet indicateur s’interprète comme étant le taux moyen d’exonération sur l’ensemble des salariés du régime général (champ de l’étude, voir encadré méthodologique). Il s’élève en moyenne sur le secteur concurrentiel à 5,3 % en 2007. En tenant compte des salariés du secteur non concurrentiel (qui n’entrent pas dans le champ des allégements généraux), le taux d’exonération apparent est de 4,6 % en 2007. Le taux d’exonération apparent est très variable selon les secteurs économiques : le secteur « services aux particuliers » affiche un taux élevé (9,8 %). A l’inverse, le taux est plus bas pour le secteur de l’énergie et celui des activités financières. Plusieurs raisons expliquent ces disparités :
+<!-- /tableau -->
 
 - les exonérations sont généralement décroissantes avec le niveau de salaire ; ainsi, plus les salaires sont élevés dans un secteur donné, moins ce secteur sera susceptible de bénéficier d’exonérations, et inversement. Dans le secteur des « services aux particuliers », dont le taux d’exonération apparent est important, le salaire brut moyen mensuel est relativement faible ;
 
 <!-- p. 43 -->
-<!-- pied-page: 43 -->
 
 - certains secteurs bénéficient d’allégements particuliers, comme les hôtels, cafés, restaurants ou les « services aux particuliers » ;
 
@@ -971,7 +943,6 @@ Source : ACOSS-URSSAF - secteur concurrentiel Les allégements de charges social
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- pied-page: 44 -->
 
 Programme « financement » - Partie I Données de cadrage Indicateur n°7 : Taux d'exonération apparent des entreprises du secteur privé… 2ème sous-indicateur : … par taille d’établissements
 
@@ -1032,7 +1003,6 @@ Source : ACOSS-URSSAF. Champ : régime général, données arrêtées à fin avr
 Source ACOSS-URSSAF. Le taux d’exonération apparent décroît régulièrement avec la taille de l’établissement et est quasiment nul dans les établissements de plus de 2 000 salariés (0,8 %). La décroissance du taux d’exonération s’explique largement par un effet salaire moyen par tête. Au-delà de 100 salariés, le SMPT augmente progressivement (cf. tableau 1) et, parallèlement, le taux d’exonération diminue.
 
 <!-- p. 45 -->
-<!-- pied-page: 45 -->
 
 Précisions méthodologiques sur l’indicateur n°7 : Les données correspondent aux exonérations de cotisations patronales de Sécurité sociale (maladie, famille, vieillesse, accident du travail) accordées aux employeurs du régime général. Elles sont issues de la base de données ORME de l’ACOSS, et concernent les exonérations relatives à la période d’emploi correspondante. A la différence des données comptables définitives après la clôture de chaque exercice, les données issues de ORME sont révisées, avec l’ajout d’exonérations pouvant être affectées aux périodes antérieures. Ceci explique les révisions des données relatives à 2005 et 2006. 2006 et 2007 feront aussi l’objet de révisons en 2008. Toutefois, la relative instabilité des données du fait de ces corrections permet de mieux appréhender la réalité économique des exonérations. Les données de masse salariale sont issues de la base SEQUOIA de l’ACOSS (système pour l’étude quantitative et l’observation des assiettes), qui centralise les déclarations mensuelles et trimestrielles faites par les employeurs sur les bordereaux récapitulatifs de cotisations. Le secteur concurrentiel comprend tous les secteurs d'activité économique sauf les administrations publiques, l'éducation non marchande (établissements relevant de l'Etat ou des collectivités locales), la santé non marchande et l'emploi par les ménages de salariés à domicile. De ce fait, les mesures « particuliers employeurs de personnel de maison » et les cotisations prises en charge par la CNAF pour la garde à domicile ne sont pas prises en compte dans l’indicateur. Sont également exclues de celui-ci les données concernant les travailleurs indépendants. Les secteurs d’activité sont issus de la nomenclature économique de synthèse (NES 36), dont on peut retrouver une catégorisation sur le site Internet de l’INSEE :
 
@@ -1045,7 +1015,6 @@ Précisions méthodologiques sur l’indicateur n°7 : Les données corresponden
 - le secteur de l’administration comprend les activités associatives non marchandes. Il regroupe également les salariés d’organisations extraterritoriales. Les différents taux calculés (taux d’exonération apparent par tranche de taille ou secteur) correspondent au ratio entre la somme des cotisations exonérées et l’ensemble de l’assiette déplafonnée du secteur considéré.
 
 <!-- p. 46 -->
-<!-- pied-page: 46 -->
 
 ### Programme « financement» - Partie I Données de cadrage
 
@@ -1059,29 +1028,27 @@ Indicateur n°8 : Dispositifs d’exonération. Cet indicateur a pour finalité 
 | Nombre de mesures supprimées au cours de l’année | 5 | 3 | 3 |
 | Nombre de modifications de dispositifs législatifs au cours de l'année | 9 | 8 | 25 |
 | Nombre de mesures au 31 décembre | 53 | 58 | 61 |
+
+- **Source** : PLFSS 2009, annexe 5. Ce premier sous-indicateur a pour objectif d’évaluer l’évolution de la complexité législative et réglementaire engendrée par les différents dispositifs d’exonération. Le nombre de dispositifs d’exonération est passé de 52 à 53 en 2006, de 53 à 58 en 2007 et de 58 à 61 en 2008. L’accroissement du nombre de dispositifs est continu depuis l’apparition de ceux-ci à la fin des années 1970. L’évolution du nombre des mesures ne permet cependant pas de prendre pleinement conscience de la complexité et du caractère particulièrement mouvant des dispositifs. Entre 2007 et 2008, par exemple, le passage de 58 à 61 mesures résulte d’une part de l’entrée en vigueur de 6 nouvelles mesures et, d’autre part, de l’extinction de 3 autres dispositifs. Le nombre de 61 dispositifs pour 2008 devra d’ailleurs être revu pour tenir compte des dispositifs nouveaux qui pourraient encore être adoptés et entrer en vigueur au cours de cet exercice. De plus, parallèlement au nombre d’entrées en vigueur et de suppression de dispositifs, le nombre de modifications diverses (modifications du champ ou de la portée du dispositif notamment) au cours de chacune des années concernées permet d’illustrer de façon plus précise le caractère complexe du domaine des exonérations de cotisations et contributions sociales. Précisions méthodologiques sur l’indicateur n° 8 (1er sous indicateur) : L’indicateur présente le nombre de dispositifs en vigueur au cours de chacune des années sur la période 2006-2008. Il fait également apparaître le nombre d’entrées en vigueur, le nombre de modifications, ainsi que le nombre de fins définitives de dispositifs constatées au cours de ces mêmes années. Les informations utilisées pour alimenter cet indicateur proviennent de l’exploitation de la première partie de l’annexe 5 du PLFSS 2009.
 <!-- /tableau -->
 
-Source : PLFSS 2009, annexe 5. Ce premier sous-indicateur a pour objectif d’évaluer l’évolution de la complexité législative et réglementaire engendrée par les différents dispositifs d’exonération. Le nombre de dispositifs d’exonération est passé de 52 à 53 en 2006, de 53 à 58 en 2007 et de 58 à 61 en 2008. L’accroissement du nombre de dispositifs est continu depuis l’apparition de ceux-ci à la fin des années 1970. L’évolution du nombre des mesures ne permet cependant pas de prendre pleinement conscience de la complexité et du caractère particulièrement mouvant des dispositifs. Entre 2007 et 2008, par exemple, le passage de 58 à 61 mesures résulte d’une part de l’entrée en vigueur de 6 nouvelles mesures et, d’autre part, de l’extinction de 3 autres dispositifs. Le nombre de 61 dispositifs pour 2008 devra d’ailleurs être revu pour tenir compte des dispositifs nouveaux qui pourraient encore être adoptés et entrer en vigueur au cours de cet exercice. De plus, parallèlement au nombre d’entrées en vigueur et de suppression de dispositifs, le nombre de modifications diverses (modifications du champ ou de la portée du dispositif notamment) au cours de chacune des années concernées permet d’illustrer de façon plus précise le caractère complexe du domaine des exonérations de cotisations et contributions sociales. Précisions méthodologiques sur l’indicateur n° 8 (1er sous indicateur) : L’indicateur présente le nombre de dispositifs en vigueur au cours de chacune des années sur la période 2006-2008. Il fait également apparaître le nombre d’entrées en vigueur, le nombre de modifications, ainsi que le nombre de fins définitives de dispositifs constatées au cours de ces mêmes années. Les informations utilisées pour alimenter cet indicateur proviennent de l’exploitation de la première partie de l’annexe 5 du PLFSS 2009.
-
 <!-- p. 47 -->
-<!-- pied-page: 47 -->
 
 #### Programme « financement » - Partie I Données de cadrage
 
 <!-- tableau id=p047-t184 pages=47 -->
-Indicateur n°8 : Dispositifs d’exonération. 2ème sous-indicateur : montants des exonérations compensées et non compensées Montant des exonérations
+- **Titre** : Indicateur n°8 : Dispositifs d’exonération. 2ème sous-indicateur : montants des exonérations compensées et non compensées Montant des exonérations
 
 | En Md€ | 2006 | 2007 | 2008 | Evolution 2007 / 2006 | Evolution 2008 / 2007 |
 | --- | --- | --- | --- | --- | --- |
 | Compensées | 22,9 | 25,9 | 30,4 | 12,9 % | 17,4 % |
 | Non compensées | 2,9 | 3,1 | 3,0 | 7,1 % | -3,7 % |
 | Total | 25,8 | 28,9 | 33,3 | 12,3 % | 15,2 % |
+
+- **Champ** : tous régimes. Source : Annexe 5 au projet de loi de financement de la Sécurité sociale pour 2009. L’objectif de ce deuxième sous-indicateur est d’apprécier l’évolution du coût global des dispositifs d’exonération. Il permet également d’apprécier l’évolution du coût supporté annuellement par les régimes de sécurité sociale au titre des exonérations (mesures non compensées). En 2007, le montant des exonérations de cotisations de sécurité sociale a atteint 28,9 Md€, en hausse de 13,7 % par rapport à 2006. Cette hausse est en grande partie imputable au dynamisme des mesures générales d’allègement, qui représentent plus de 75 % du montant total des exonérations. Elles progressent de 13 % entre 2006 et 2007 et devraient connaître une forte accélération en 2008 en raison de la montée en charge du dispositif d’exonération relatif aux heures supplémentaires. Au cours de l’année 2007, les mesures d’exonération ciblées ont également fortement progressé (21 %) du fait de la croissance soutenue, d’une part, des mesures d’exonérations ciblées sur des zones géographiques (exonérations ZFU et ZRR notamment pour ce qui concerne l’entrée dans le champ de cette dernière mesure des organismes d’intérêt général, exonérations relatives à la loi programme pour l’outre-mer), et, d’autre part, des contrats de professionnalisation et des mesures d’exonération relatives aux services à la personne. Après une progression particulièrement forte, liée à la montée en charge des dispositifs mis en place en 2005 ou 2006 (contrats d’accompagnement dans l’emploi, contrats d’avenir), les mesures non compensées connaissent une évolution plus modérée (7 %). En 2008, le montant total des exonérations devrait atteindre environ 33,8 Md€, soit une hausse de 15 %, résultant d’une augmentation de 17,5 % pour les mesures compensées, liée principalement à la montée en charge des exonérations relatives aux heures supplémentaires, et d’une baisse de près de 4 % pour les mesures non compensées liée notamment à l’impact de la suppression des exonérations sur les cotisations d’accident du travail. Précisions méthodologiques sur l’indicateur n° 8 (2e sous indicateur) : Les montants mentionnés ci-dessus correspondent au montant des exonérations pour l’ensemble des régimes de sécurité sociale (données tous régimes), transmises par l’ACOSS pour le régime général, par la CCMSA, l’ENIM, la CRPCEN… Ils concernent à la fois les exonérations compensées (soit par le budget de l’Etat, soit par transfert de recettes fiscales) et les exonérations non compensées. Les données chiffrées utilisées sont celles transmises par les régimes dans le cadre de l’établissement de l’annexe 5 du projet de loi de financement de la sécurité sociale. Il convient cependant de noter que contrairement à la nomenclature retenue dans les rapports de la commission des comptes de la sécurité sociale, les données sont présentées en encaissements décaissements, et non en droits constatés.
 <!-- /tableau -->
 
-Champ : tous régimes. Source : Annexe 5 au projet de loi de financement de la Sécurité sociale pour 2009. L’objectif de ce deuxième sous-indicateur est d’apprécier l’évolution du coût global des dispositifs d’exonération. Il permet également d’apprécier l’évolution du coût supporté annuellement par les régimes de sécurité sociale au titre des exonérations (mesures non compensées). En 2007, le montant des exonérations de cotisations de sécurité sociale a atteint 28,9 Md€, en hausse de 13,7 % par rapport à 2006. Cette hausse est en grande partie imputable au dynamisme des mesures générales d’allègement, qui représentent plus de 75 % du montant total des exonérations. Elles progressent de 13 % entre 2006 et 2007 et devraient connaître une forte accélération en 2008 en raison de la montée en charge du dispositif d’exonération relatif aux heures supplémentaires. Au cours de l’année 2007, les mesures d’exonération ciblées ont également fortement progressé (21 %) du fait de la croissance soutenue, d’une part, des mesures d’exonérations ciblées sur des zones géographiques (exonérations ZFU et ZRR notamment pour ce qui concerne l’entrée dans le champ de cette dernière mesure des organismes d’intérêt général, exonérations relatives à la loi programme pour l’outre-mer), et, d’autre part, des contrats de professionnalisation et des mesures d’exonération relatives aux services à la personne. Après une progression particulièrement forte, liée à la montée en charge des dispositifs mis en place en 2005 ou 2006 (contrats d’accompagnement dans l’emploi, contrats d’avenir), les mesures non compensées connaissent une évolution plus modérée (7 %). En 2008, le montant total des exonérations devrait atteindre environ 33,8 Md€, soit une hausse de 15 %, résultant d’une augmentation de 17,5 % pour les mesures compensées, liée principalement à la montée en charge des exonérations relatives aux heures supplémentaires, et d’une baisse de près de 4 % pour les mesures non compensées liée notamment à l’impact de la suppression des exonérations sur les cotisations d’accident du travail. Précisions méthodologiques sur l’indicateur n° 8 (2e sous indicateur) : Les montants mentionnés ci-dessus correspondent au montant des exonérations pour l’ensemble des régimes de sécurité sociale (données tous régimes), transmises par l’ACOSS pour le régime général, par la CCMSA, l’ENIM, la CRPCEN… Ils concernent à la fois les exonérations compensées (soit par le budget de l’Etat, soit par transfert de recettes fiscales) et les exonérations non compensées. Les données chiffrées utilisées sont celles transmises par les régimes dans le cadre de l’établissement de l’annexe 5 du projet de loi de financement de la sécurité sociale. Il convient cependant de noter que contrairement à la nomenclature retenue dans les rapports de la commission des comptes de la sécurité sociale, les données sont présentées en encaissements décaissements, et non en droits constatés.
-
 <!-- p. 48 -->
-<!-- pied-page: 48 -->
 
 #### Programme « financement » - Partie I Données de cadrage
 
@@ -1114,12 +1081,10 @@ Source : Annexe 5 au projet de loi de financement de la Sécurité sociale pour 
 - les mesures d’exonération en faveur de secteurs d’activités spécifiques (secteur agricole, hôtel café restaurant, services à la personne, …)
 
 <!-- p. 49 -->
-<!-- pied-page: 49 -->
 
 - les mesures d’exonérations en faveur de secteurs géographiques (zones franches urbaines, zones de revitalisation rurale, Corse, départements d’Outre-mer, …). La répartition est effectuée sur les données de 2007, dernier exercice connu. Précisions méthodologiques sur l’indicateur n°8 (3ème sous-indicateur) : Les montants mentionnés ci-dessus correspondent aux montants des exonérations pour l’ensemble des régimes de sécurité sociale (données tous régimes), transmis par l’ACOSS pour le régime général, la CCMSA pour les régimes agricoles l’ENIM, la CRPCEN… Ils concernent à la fois les exonérations compensées (par le budget de l’Etat ou par transfert de recettes fiscales) et les exonérations non compensées. Les données chiffrées utilisées sont celles transmises par les régimes précités dans le cadre de l’élaboration de l’annexe 5 du projet de loi de financement de la sécurité sociale pour l’année 2009. Il convient cependant de noter que, contrairement à la nomenclature retenue dans les rapports de la commission des comptes de la sécurité sociale, les résultats sont obtenus à partir de données présentées en encaissements décaissements, et non en droits constatés.
 
 <!-- p. 50 -->
-<!-- pied-page: 50 -->
 
 Programme « financement» - Partie I Données de cadrage Indicateur n°9 : Valeurs du point de CSG et des points de cotisation du régime général.
 
@@ -1160,12 +1125,10 @@ Le rendement par point de la CSG est de 10,8 Md€ en 2007. Ce rendement est tr�
 - l’effet lié aux périmètres couverts : la valeur de point de la cotisation famille, qui représente environ 14 % des cotisations de Sécurité sociale (salariales et patronales, hors CSG et CRDS), est calculée sur les revenus d’activité de l’ensemble des ménages y compris les ressortissants des régimes agricoles, des régimes de non salariés et des régimes spéciaux. La valeur de point de la cotisation maladie, qui représente environ 36 % des cotisations de Sécurité sociale, est moins importante dans la mesure où elle ne couvre pas les ressortissants des régimes spéciaux maladie (à l’exception des fonctionnaires civiles et des agents des IEG), des régimes agricoles et des régimes de non salariés. Enfin les valeurs de point des cotisations vieillesse et AT-MP, qui représentent respectivement 44 % et 6 % des cotisations de Sécurité sociale, ne s’appliquent qu’au seul secteur privé.
 
 <!-- p. 51 -->
-<!-- pied-page: 51 -->
 
 Précisions méthodologiques sur l’indicateur n°9 : Les valeurs de point des cotisations et de la CSG sont calculées en rapportant le rendement aux taux en vigueur. Le libellé « autres catégories de cotisants » regroupe les catégories suivantes : - pour la valeur de point de la cotisation maladie : les titulaires des administrations et des collectivités territoriales, certaines grandes entreprises (EDF, La Poste…), les étudiants, les praticiens et auxiliaires médicaux ; - pour la valeur de point de la cotisation famille : les titulaires des administrations et des collectivités territoriales, les travailleurs indépendants, les médecins…
 
 <!-- p. 53 -->
-<!-- pied-page: 53 -->
 
 # PROGRAMME DE QUALITÉ ET D’EFFICIENCE « FINANCEMENT »
 
@@ -1173,7 +1136,6 @@ Précisions méthodologiques sur l’indicateur n°9 : Les valeurs de point des 
 
 <!-- p. 54 -->
 <!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
-<!-- pied-page: 54 -->
 
 Objectif n°1 : Garantir la viabilité financière des régimes de base Indicateur n°1-1 : Taux d'adéquation des dépenses avec les recettes…
 
@@ -1197,7 +1159,6 @@ Résultats : l’équilibre global réalisé et projeté pour le régime génér
 Après avoir connu des déficits importants en 2004 et 2005 (-11,9 Md€ et -11,6 Md€), le régime général voit sa situation financière s’améliorer notablement à partir de 2006, sous l’effet notamment de la réduction du déficit de l’assurance maladie. L’année 2007 a été marquée par une simple consolidation du résultat de 2006, le solde toutes branches confondues atteignant -9,5 Md€, en raison d’une évolution plus dynamique que prévu des dépenses d’assurance maladie et d’une conjoncture économique moins favorable. L’année 2008 devrait se conclure sur une amélioration du taux d’adéquation des recettes aux dépenses (97,1 %, contre 96,8 % en 2007), qui selon la prévision pour 2009 devrait se confirmer l’année prochaine. L’objectif du Gouvernement est le retour à l’équilibre de l’ensemble du régime général à l’horizon 2012, avec dès 2011 un solde positif de l’ensemble constitué des deux branches « maladie » et « accidents du travail – maladies professionnelles ». Atteindre ce résultat requiert de poursuivre les efforts d’amélioration de l’efficience du système de soins et de maîtrise des dépenses d’assurance maladie, afin que celles-ci ne croissent pas plus rapidement que le produit intérieur brut d’ici à la fin du quinquennat. La mise en œuvre de la réforme des retraites doit également être résolument poursuivie. Enfin, des transferts de charges des branches les plus exposées aux conséquences du vieillissement de la population vers celles qui sont confrontées à de moindres difficultés structurelles d’équilibrage de leurs comptes – ou des transferts de ressources des secondes vers les premières – doivent être réalisées afin que chaque branche puisse atteindre son propre équilibre : le transfert de la charge des majorations de pensions de retraite à raison des enfants élevés du Fonds de solidarité vieillesse vers la Caisse nationale des allocations familiales, prévu dans le projet de loi de financement de la sécurité sociale pour 2009, procède de cette orientation. Pour l’ensemble des régimes de base de sécurité sociale, l’équilibre réalisé et projeté se présente ainsi :
 
 <!-- p. 55 -->
-<!-- pied-page: 55 -->
 
 <!-- tableau id=p055-t084 pages=55 -->
 | Année | 2004 | 2005 | 2006 | 2007 | 2008 (p) | 2009 (p) | Objectif 2012 |
@@ -1210,9 +1171,9 @@ Après avoir connu des déficits importants en 2004 et 2005 (-11,9 Md€ et -11,
 | dont vieillesse | \+0,6 | -1,6 | -1,0 | -3,9 | -5,5 | -7,1 |  |
 | dont famille | -0,3 | -1,2 | -0,8 | 0,2 | \+0,5 | -0,2 |  |
 | Recettes / dépenses | 96,7 % | 96,9 % | 98,0 % | 97,8 % | 98,1 % | 97,8 % | Équilibre |
-<!-- /tableau -->
 
-Source : PLFSS pour 2009. Le passage en « tous régimes de base » est porteur d’un effet de champ d’une ampleur variable d’une branche à l’autre : quasi-nul s’agissant des prestations famille, il est de l’ordre de 15 % pour les risques maladie et AT/MP et représente un quasi doublement des charges et produits en jeu s’agissant des prestations de retraite. Les tendances du ratio recettes / dépenses sont cependant parallèles à celles observées pour le régime général - légère dégradation en 2007 (97,8 %, contre 98,0 % en 2006), amélioration probable en 2008 (98,1 %) -, du fait des mécanismes (compensations démographiques, subventions d’équilibre…) qui assurent automatiquement l’équilibre de la plupart des régimes autres que le régime général. Toutefois, la situation moins favorable observée en 2009 tient à la suppression du concours du FFIPSA au régime de retraite des exploitants agricoles.
+- **Source** : PLFSS pour 2009. Le passage en « tous régimes de base » est porteur d’un effet de champ d’une ampleur variable d’une branche à l’autre : quasi-nul s’agissant des prestations famille, il est de l’ordre de 15 % pour les risques maladie et AT/MP et représente un quasi doublement des charges et produits en jeu s’agissant des prestations de retraite. Les tendances du ratio recettes / dépenses sont cependant parallèles à celles observées pour le régime général - légère dégradation en 2007 (97,8 %, contre 98,0 % en 2006), amélioration probable en 2008 (98,1 %) -, du fait des mécanismes (compensations démographiques, subventions d’équilibre…) qui assurent automatiquement l’équilibre de la plupart des régimes autres que le régime général. Toutefois, la situation moins favorable observée en 2009 tient à la suppression du concours du FFIPSA au régime de retraite des exploitants agricoles.
+<!-- /tableau -->
 
 Les résultats de l’année 2007 peuvent s’interpréter à l’aune de l’indicateur de cadrage n°2, qui montre que le solde structurel des administrations de sécurité sociale – soit un champ plus large que les régimes de base, incluant les régimes complémentaires et l’assurance chômage – est redevenu positif, tandis que celui du régime général s’est amélioré sensiblement depuis 2004. Le solde conjoncturel reflète la situation financière des régimes sociaux correction faite de sa composante conjoncturelle. Ces évolutions accréditent l’hypothèse d’un impact durable des politiques de maîtrise des dépenses sociales mises en œuvre au cours des années récentes, notamment en matière d’assurance maladie.
 
@@ -1220,7 +1181,6 @@ Construction des sous-indicateurs : fondé sur les comptes consolidés du régim
 
 <!-- p. 56 -->
 <!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
-<!-- pied-page: 56 -->
 
 #### Objectif n°1 : Garantir la viabilité financière des régimes de base
 
@@ -1229,7 +1189,7 @@ Indicateur n°1-2 : Evolution de la dette « courante » des organismes de Sécu
 Finalité : La dette portée par la CADES ne représente actuellement qu’une partie de l’ensemble de la dette sociale. Le suivi du montant de la dette sociale non reprise par la CADES permet d’apprécier l’évolution du niveau d’endettement de la sécurité sociale pour la part de la dette sociale dont le financement est assuré en recourant à des emprunts de court terme, lesquels avaient pour vocation initiale le financement des décalages en trésorerie entre les recettes et les dépenses.
 
 <!-- tableau id=p056-t270 pages=56 -->
-Résultats : la dette courante des organismes de sécurité sociale évolue comme suit :
+- **Titre** : Résultats : la dette courante des organismes de sécurité sociale évolue comme suit :
 
 | Situation au 31 décembre, en Md€ | 2005 | 2006 | 2007 | 2008 (p) | Objectif |
 | --- | --- | --- | --- | --- | --- |
@@ -1237,9 +1197,9 @@ Résultats : la dette courante des organismes de sécurité sociale évolue comm
 | Solde cumulé du FSV | 3,7 | 5,0 | 4,8 | 3,9 |  |
 | Solde cumulé du FFIPSA | 2,0 | 3,3 | 4,9 | 7,5 |  |
 | Total | 9,3 | 14,8 | 25,7 | 36,3 | Limitation |
-<!-- /tableau -->
 
-Source : DSS. (p) : montant prévisionnel.
+- **Source** : DSS. (p) : montant prévisionnel.
+<!-- /tableau -->
 
 La dernière reprise de « dette » par la CADES, au sens de l’ensemble des soldes comptables cumulés des branches du régime général, date de 1998. Seuls les déficits cumulés de la CNAMTS constatés depuis 1999 ont fait l’objet d’une nouvelle reprise de dette par la CADES en application de la loi relative à l’assurance maladie de 2004. Fin 2006, la dette sociale s’élevait à 14,8 Md€. Elle atteindra plus de 36 Md€ à fin 2008. Sa croissance s’est accélérée en 2006 sous les effets conjugués de déficits du régime général et de la fin des reprises de déficits de l’assurance maladie (dont la dernière est survenue en 2006). On note néanmoins une stabilisation voire même une légère amélioration de la situation entre 2007 (+11,3 Md€) et 2008 (+10,6 Md€). Cette situation résulte d’une part de l’amélioration des comptes du régime général, d’autre part de l’augmentation de l’excédent enregistré par le FSV. Le projet de loi de financement de la sécurité sociale pour 2009 prévoit la reprise par la CADES de la dette cumulée de la CNAMTS, de la CNAV et du FSV. Par ailleurs, le projet de loi de finances pour 2009 prévoit une reprise par l’Etat de la dette du FFIPSA à fin 2008. Construction de l’indicateur : le montant de la dette sociale non reprise par la CADES est constitué de la somme des montants des soldes comptables cumulés du régime général non repris par la CADES et des soldes comptables cumulés du FSV et du FFIPSA.
 
@@ -1247,7 +1207,6 @@ Précisions méthodologiques : Pour le régime général, afin de tenir compte, 
 
 <!-- p. 58 -->
 <!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
-<!-- pied-page: 58 -->
 
 Objectif n°1 : Garantir la viabilité financière des régimes de base Indicateur n°1-3 : Suivi de la dette sociale portée par la CADES.
 
@@ -1256,7 +1215,7 @@ Objectif n°1 : Garantir la viabilité financière des régimes de base Indicate
 Finalité : le suivi du montant de la dette sociale portée par la CADES permet d’apprécier l’évolution du niveau d’endettement de la sécurité sociale, pour la part de la dette sociale dont le financement est assuré en recourant à des emprunts à moyen et long termes.
 
 <!-- tableau id=p058-t275 pages=58 -->
-Résultats :
+- **Titre** : Résultats :
 
 | Année | + | 2004 | 2005 | 2006 | 2007 | 2008 (p) |  | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1271,7 +1230,6 @@ Résultats :
 L’augmentation du montant de la dette reprise par la CADES constatée sur les années 2004 à 2006 résulte des reprises de déficit de la Caisse nationale d’assurance maladie des travailleurs salariés (CNAMTS) prévues par la loi du 13 août 2004 relative à l’assurance maladie (article 76) et qui s’échelonnent sur les années 2004 (35 Md€), 2005 (6,6 Md€) et 2006 (5,7 Md€). La légère diminution constatée en 2007 correspond à une dernière opération destinée à ajuster le montant total des transferts effectués au déficit cumulé de la CNAMTS à fin 2006, qui s’est traduite par un versement de l’ACOSS à la CADES de 65 M€ clôturant les opérations relatives à la loi de 2004. De la même façon et du fait des dispositions de la loi précitée, le montant de la dette restant à rembourser par la CADES est en augmentation sur les années 2004 à 2006. Il décroît ensuite, en raison des amortissements annuels de la dette pratiqués par la CADES et de l’absence de nouvelle reprise de dettes sur la période 2007-2008. Le projet de loi de financement de la sécurité sociale pour 2009 prévoit la reprise par la CADES de la dette cumulée de la CNAMTS, de la CNAV et du FSV, et ce sans allongement de la durée d’amortissement, ni augmentation des prélèvements obligatoires. Construction de l’indicateur : le montant de la dette sociale portée par la CADES est constitué de la somme des montants dont la charge a été transférée à cette caisse par une disposition législative depuis sa création et dont la reprise est effective au dernier jour de l’exercice concerné. Le montant restant à rembourser résulte de la différence entre le montant de la dette sociale transférée à la CADES tel que défini ci-dessus à la fin d’un exercice donné et le montant cumulé des amortissements effectués à la fin de l’exercice concerné. Il correspond à la situation nette de la CADES.
 
 <!-- p. 59 -->
-<!-- pied-page: 59 -->
 
 ### Programme « financement » - Partie II « Objectifs / Résultats »
 
@@ -1282,7 +1240,7 @@ Objectif n°1 : Garantir la viabilité financière des régimes de base Indicate
 Finalité : les ressources propres de la CADES, et en tout premier lieu la CRDS qui lui est intégralement affectée, lui permettent d’une part de payer les intérêts dus sur la dette reprise et, d’autre part, de rembourser progressivement le principal. Cet indicateur a pour objet d’apprécier l’effectivité du remboursement de la dette sociale, en rapprochant les montants amortis au cours d’un exercice et le montant des intérêts versés par la CADES au cours du même exercice.
 
 <!-- tableau id=p059-t276 pages=59 -->
-Résultats :
+- **Titre** : Résultats :
 
 | Année | + | 2004 | 2005 | 2006 | 2007 | 2008 (p) | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1299,7 +1257,6 @@ Résultats :
 (p) : montants prévisionnels. Source : CADES Le montant de la dette amortie chaque année dépend non seulement du rendement de la CRDS, mais aussi du stock de dette figurant au passif de la Caisse et de l’évolution des taux d’intérêt. Le montant d’amortissement annuel décroît entre 2004 et 2007. Inversement, le montant des intérêts annuels augmente sur cette période. Cette situation s’explique par les différentes reprises de déficit effectuées sur la période 2004-2005 financées à taux de CRDS inchangé (0,5 %). Malgré l’importance de la reprise de déficit effectuée en 2004, et en raison du caractère tardif des dates auxquelles elle a été effectuée en cette année-là (quatre opérations de reprises successives entre le 9 octobre et le 9 décembre), son impact sur les intérêts et l’amortissement de l’année 2004 a été relativement faible. Toutefois, l’année 2008 voit une augmentation appréciable du ratio dette amortie sur CRDS, qui traduit un retour progressif à un partage plus équilibré des interventions de la CADES entre paiement des intérêts et remboursement de la dette. Les effets conjugués de la reprise de dettes en 2004 ainsi que des reprises effectuées en 2005 et 2006 se sont fait sentir de façon beaucoup plus importante à partir de l’année 2005 car le coût financier de la reprise de déficit effectuée en 2004 porte sur l’année pleine. Construction de l’indicateur : le montant de l’amortissement effectué par la CADES est représenté par la somme des remboursements effectués au cours de l’exercice concerné. Le montant des intérêts versés par la CADES est constitué du montant effectif des intérêts versés par la Caisse ou d’un montant prévisionnel. Il s’agit des montants réels pour les exercices clos et de montants prévisionnels pour les exercices en cours et futurs. Les montants réels correspondent aux montants versés et comptabilisés par la CADES. Les montants prévisionnels sont calculés sur la base de l’évolution prévisionnelle des conditions du marché financier.
 
 <!-- p. 60 -->
-<!-- pied-page: 60 -->
 
 ### Programme « financement » - Partie II « Objectifs / Résultats »
 
@@ -1313,9 +1270,9 @@ Finalité : ce sous-indicateur permet d’apprécier l’évolution de la durée
 | Probabilité d'extinction de la | avant 2020 | avant 2021 | avant 2023 | Objectif › Non report de la |
 | --- | --- | --- | --- | --- |
 | dette CADES | 5 % | 50 % | 95 % | date d’extinction de la dette CADES |
-<!-- /tableau -->
 
-Source : CADES. La CADES a actuellement une chance sur deux d’avoir intégralement amorti en 2021 la dette dont le refinancement lui a été confié. La probabilité que cette dette ne soit pas remboursée d’ici 2020 est de 95 % ; le risque qu’elle ne le soit pas en 2023 est de 5 %. L’extinction de la CADES dépend essentiellement de deux paramètres : le rendement de la CRDS et l’évolution des taux d’intérêt à long terme. L’article 4 bis de l’ordonnance n°96-50 du 24 janvier 1996 interdit désormais de financer une nouvelle reprise de dette par un allongement de la durée de vie de la CADES. En conséquence, les ressources nouvelles affectées à la Caisse pour financer la reprise envisagée dans le PLFSS pour 2009 ont été fixées de façon à laisser inchangées les perspectives d’amortissement de la CADES, telles qu’elles sont calculées ici. Construction de l’indicateur : La CADES présente au passif de son bilan une dette constituée d’un portefeuille d'instruments financiers souscrits par des investisseurs, et à l'actif de son bilan un prélèvement, la CRDS, dont les recettes lui permettent de verser les intérêts et d’amortir cette dette. L'activité de la CADES la place en situation de risque d'inadéquation entre l’actif et le passif. Elle a donc élaboré un modèle de gestion actif-passif afin de déterminer une stratégie optimale d’amortissement de la dette.
+- **Source** : CADES. La CADES a actuellement une chance sur deux d’avoir intégralement amorti en 2021 la dette dont le refinancement lui a été confié. La probabilité que cette dette ne soit pas remboursée d’ici 2020 est de 95 % ; le risque qu’elle ne le soit pas en 2023 est de 5 %. L’extinction de la CADES dépend essentiellement de deux paramètres : le rendement de la CRDS et l’évolution des taux d’intérêt à long terme. L’article 4 bis de l’ordonnance n°96-50 du 24 janvier 1996 interdit désormais de financer une nouvelle reprise de dette par un allongement de la durée de vie de la CADES. En conséquence, les ressources nouvelles affectées à la Caisse pour financer la reprise envisagée dans le PLFSS pour 2009 ont été fixées de façon à laisser inchangées les perspectives d’amortissement de la CADES, telles qu’elles sont calculées ici. Construction de l’indicateur : La CADES présente au passif de son bilan une dette constituée d’un portefeuille d'instruments financiers souscrits par des investisseurs, et à l'actif de son bilan un prélèvement, la CRDS, dont les recettes lui permettent de verser les intérêts et d’amortir cette dette. L'activité de la CADES la place en situation de risque d'inadéquation entre l’actif et le passif. Elle a donc élaboré un modèle de gestion actif-passif afin de déterminer une stratégie optimale d’amortissement de la dette.
+<!-- /tableau -->
 
 Celui-ci procède en deux étapes : - il modélise les facteurs principaux qui gouvernent l'évolution d’éléments représentant son bilan d’une manière synthétique. Ces facteurs sont le taux de croissance de la CRDS en volume, le taux d'accroissement de l'indice des prix hors tabac, la courbe des taux d'intérêt. Leur évolution est représentée par un système d'équations dynamique. Le modèle peut ainsi générer un grand nombre (8000) de trajectoires de ces facteurs principaux par une méthode de simulation aléatoire dite méthode de Monte-Carlo. ; - - il modélise par ailleurs les éléments synthétiques représentatifs du bilan et leurs évolutions projetées. Ainsi, sont simulés simultanément à l’actif, la chronique des recettes de CRDS dans le futur, et au passif, l’évolution du portefeuille d’endettement, et des charges résultant de l’activité.
 
@@ -1323,7 +1280,6 @@ Le bilan peut ainsi être projeté sur un horizon suffisamment long par la méth
 
 <!-- p. 61 -->
 <!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
-<!-- pied-page: 61 -->
 
 Objectif n°1 : Garantir la viabilité financière des régimes de base Indicateur n°1-4 : Dette de l’Etat vis-à-vis des organismes de sécurité sociale.
 
@@ -1342,14 +1298,13 @@ Finalité : l’indicateur permet de mesurer le volume et l'évolution de la det
 | RSI | 0,3 | 0,4 | 46 % | 0,4 | 2 % |  |
 | Autres | 0,2 | 0,3 | 86 % | 0,3 | 5 % |  |
 | Total | 5,2 | 7,0 | 36 % | 3,0 | -57 % |  |
-<!-- /tableau -->
 
-Source : états semestriels au 31.12.2006 et 31.12.2007 actualisés au 30.06.2007 et au 30.06.08 (situation nette)
+- **Source** : états semestriels au 31.12.2006 et 31.12.2007 actualisés au 30.06.2007 et au 30.06.08 (situation nette)
+<!-- /tableau -->
 
 Au 30 juin 2008, l’Etat restait redevable vis-à-vis des organismes de sécurité sociale de 3 Md€ au titre des exercices 2007 et antérieurs. Par rapport à un an plus tôt, le montant restant dû par l’Etat a diminué de 57 %.Cette évolution découle de plusieurs facteurs : - l’apurement par l’Etat des créances du régime général au 31.12.2006 effectué en octobre 2007 pour un montant de 5,1 Md€, - la reprise auprès du FFIPSA du solde de la dette BAPSA pour 0,62 Md€, - la constitution de dettes nouvelles sur 2007 dont 1,74 Md€ pour le régime général et 0,1 Md€ pour les autres régimes Les sommes restant dues correspondent aux prestations sociales versées pour le compte de l’Etat ou prises en charge par celui-ci (0,4 Md€), à la compensation des dispositifs d’exonérations de cotisations sociales (2,5 Md€) ainsi qu’à divers autres dispositifs dont la prise en charge par l’Etat de certaines pensions (SNCF, CNIEG) ou cotisations (rapatriés) pour 0,1 Md€. Construction de l’indicateur : cet indicateur est construit à partir des éléments figurant dans l'état semestriel des sommes restant dues par l'Etat aux régimes obligatoires de base de sécurité sociale dont la transmission au Parlement est prévu par l’article L.O. 111-10-1 du code de la sécurité sociale (issu de l'article 17 de la loi organique n° 2005-881 du 2 août 2005 relative aux lois de financement de la sécurité sociale). L’indicateur présente, en volume et en taux d'évolution, la "situation nette" actualisée au 30 juin de l’année suivante des dettes de l'Etat envers les organismes de sécurité sociales au 31 décembre de chacun des exercices concernés (le premier état semestriel a été établi au titre des dettes au 31 décembre 2006). La « situation nette » correspond aux sommes restant dues après déduction des versements éventuels de l'Etat intervenus entre le 1 janvier et le 30 juin pour apurer les dettes des exercices précédents, notamment en application de dispositions de loi de finances rectificative.
 
 <!-- p. 62 -->
-<!-- pied-page: 62 -->
 
 ### Programme « financement » - Partie II « Objectifs / Résultats »
 
@@ -1360,7 +1315,7 @@ Au 30 juin 2008, l’Etat restait redevable vis-à-vis des organismes de sécuri
 Finalité : cet indicateur vise à préciser comment les prélèvements sociaux, à savoir d’une part les cotisations patronales et, d’autre part, les prélèvements à la charge des ménages, varient en fonction du niveau de vie des ménages. Des taux de prélèvement proportionnels – éventuellement plafonnés – se justifient par la proportionnalité des prestations aux revenus (prestations de retraite et de chômage, indemnités journalières) et, en maladie, par l’objectif de solidarité excluant une tarification au risque. Toutefois, ce principe de proportionnalité est à combiner avec des objectifs de compétitivité, comme l’abaissement du coût du travail sur les bas salaires, et de solidarité (exonération des minima sociaux, moindre imposition des revenus de remplacement…) qui conduisent à un niveau du prélèvement social réduit au bas de la distribution des revenus. Résultats : sur l’ensemble des ménages, la redistribution organisée par les prélèvements sociaux représente environ la moitié du revenu disponible par unité de consommation (UC), les cotisations patronales y contribuant en moyenne à hauteur de 32 % du revenu disponible par UC et l’ensemble des cotisations salariales et des contributions sociales à hauteur de 18 %.
 
 <!-- tableau id=p062-t353 pages=62 -->
-Rapport des prélèvements sociaux au revenu disponible par UC des ménages
+- **Titre** : Rapport des prélèvements sociaux au revenu disponible par UC des ménages
 
 | En € annuels | Décile de revenu disponible par UC › 1er | Décile de revenu disponible par UC › 2ème | Décile de revenu disponible par UC › 3ème | Décile de revenu disponible par UC › 4ème | Décile de revenu disponible par UC › 5ème | Décile de revenu disponible par UC › 6ème | Décile de revenu disponible par UC › 7ème | Décile de revenu disponible par UC › 8ème | Décile de revenu disponible par UC › 9ème | Décile de revenu disponible par UC › 10ème | Ensemble des ménages | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1372,17 +1327,16 @@ Rapport des prélèvements sociaux au revenu disponible par UC des ménages
 |  |  |  |  |  |  |  |  |  |  |  |  | mais limité sur les bas salaires et les revenus |
 | Total des cotisations et contributions par UC rapporté au revenu disponible | 23 % | 32 % | 38 % | 42 % | 47 % | 52 % | 55 % | 57 % | 56 % | 52 % | 49 % |  |
 |  |  |  |  |  |  |  |  |  |  |  |  | de remplacement |
-<!-- /tableau -->
 
-Champ : personnes appartenant à des ménages dont le revenu déclaré au fisc est positif ou nul et dont la personne de référence n’est pas étudiante. Source : enquête Revenus fiscaux 2005, actualisée 2007, modèle INES, calculs DREES. Lecture : en 2007, les 10 % de la population ayant le revenu disponible moyen par UC le plus faible disposent d’un revenu disponible moyen annuel de 8 317 €. Les charges patronales s’élèvent en moyenne à 14 % de leur revenu disponible moyen. L’ensemble des cotisations salariales et des contributions sociales (CSG, CRDS) représentent en moyenne 9 % de leur niveau de vie disponible moyen.
+- **Champ** : personnes appartenant à des ménages dont le revenu déclaré au fisc est positif ou nul et dont la personne de référence n’est pas étudiante. Source : enquête Revenus fiscaux 2005, actualisée 2007, modèle INES, calculs DREES. Lecture : en 2007, les 10 % de la population ayant le revenu disponible moyen par UC le plus faible disposent d’un revenu disponible moyen annuel de 8 317 €. Les charges patronales s’élèvent en moyenne à 14 % de leur revenu disponible moyen. L’ensemble des cotisations salariales et des contributions sociales (CSG, CRDS) représentent en moyenne 9 % de leur niveau de vie disponible moyen.
+<!-- /tableau -->
 
 Les prélèvements sociaux croissent avec le revenu disponible par UC en raison des allègements de charges patronales sur les bas salaires et d’une plus forte concentration des titulaires de revenus de remplacement au bas de l’échelle des revenus. Ainsi, les cotisations patronales représentent 14 % du niveau de vie des 10 % de personnes les plus modestes et 33 % du niveau de vie des 10 % les plus aisées ; les cotisations salariales et les contributions sociales (CSG et CRDS) s’élèvent, en moyenne, à 9 % du revenu disponible du premier décile et à 19 % du revenu du dixième décile. La légère inflexion observable entre neuvième et dixième déciles en termes de cotisations patronales vient d’un effet de composition du revenu des ménages, constitué notamment en plus forte proportion de revenus du capital dans le dernier décile. A revenu disponible par UC comparable, les ménages dont la personne de référence est active occupée acquittent proportionnellement plus de prélèvements sociaux que ceux dont la personne de référence ne travaille pas : les cotisations patronales représentent ainsi 42 % de leur revenu disponible par UC, contre au maximum 22 % pour les autres. Cela est dû à la nature des revenus perçus et à l’assiette des prélèvements sociaux. D’une part, les cotisations sociales suivent très majoritairement une logique assurancielle (vieillesse, chômage) et ne pèsent que sur les revenus du travail. Les personnes retraitées ayant déjà cotisé durant leur vie active, les cotisations sociales représentent en moyenne 13 % du revenu disponible par UC de leur ménage. D’autre part, les taux de contributions sociales (CSG et CRDS) sont plus faibles pour les revenus de remplacement que pour les revenus d’activité : les personnes au chômage, à la retraite ou inactives sont donc assujetties à des taux réduits, ou sont exonérées, ce qui pèse moins fortement sur leur revenu disponible par UC que pour les personnes qui travaillent.
 
 <!-- p. 63 -->
-<!-- pied-page: 63 -->
 
 <!-- tableau id=p063-t184 pages=63 -->
-Rapport des prélèvements sociaux au niveau de vie des ménages, par statut de la personne de référence
+- **Titre** : Rapport des prélèvements sociaux au niveau de vie des ménages, par statut de la personne de référence
 
 | En euros par an | Statut de la personne de référence du ménage › active occupée | Statut de la personne de référence du ménage › au chômage | Statut de la personne de référence du ménage › à la retraite | Statut de la personne de référence du ménage › autre inactive (hors études) | Statut de la personne de référence du ménage › ensemble |
 | --- | --- | --- | --- | --- | --- |
@@ -1390,15 +1344,14 @@ Rapport des prélèvements sociaux au niveau de vie des ménages, par statut de 
 | Cotisations patronales par UC | 42 % | 21 % | 5 % | 22 % | 32 % |
 | Cotisations salariales et contributions sociales (CSG et CRDS) par UC | 22 % | 12 % | 8 % | 13 % | 18 % |
 | Total des cotisations et contributions par UC rapporté au revenu disponible | 64 % | 34 % | 13 % | 35 % | 49 % |
-<!-- /tableau -->
 
-Champ : personnes appartenant à des ménages dont le revenu déclaré au fisc est positif ou nul et dont la personne de référence n’est pas étudiante. Source : enquête Revenus fiscaux 2003, actualisée 2005, modèle INES, calculs DREES.
+- **Champ** : personnes appartenant à des ménages dont le revenu déclaré au fisc est positif ou nul et dont la personne de référence n’est pas étudiante. Source : enquête Revenus fiscaux 2003, actualisée 2005, modèle INES, calculs DREES.
+<!-- /tableau -->
 
 Construction de l’indicateur : les prélèvements sociaux ont été estimés à l’aide du modèle de microsimulation INES, géré conjointement par la DREES et l’INSEE. Les barèmes de la législation 2007 ont été appliqués à une population représentative, à cette date, des ménages ordinaires en France métropolitaine, dont la personne de référence n’est pas étudiante. Les prélèvements sociaux sont présentés en montant annuel et en proportion du revenu disponible par UC, par décile de revenu disponible par UC de l’ensemble des personnes. On distingue les prélèvements sociaux acquittés par les entreprises (cotisations patronales) de ceux qui sont à la charge des ménages (cotisations salariales et contributions sociales composées de la CSG et de la CRDS). On présente également les résultats en fonction du statut de la personne de référence du ménage, car la structure des prélèvements diffère fortement entre les personnes qui travaillent et les autres. Notamment, les cotisations sociales pèsent presque exclusivement sur les revenus du travail. Précisions méthodologiques : le modèle INES est adossé aux enquêtes Revenus fiscaux (ERF) de l’INSEE et de la DGI qui apparient les caractéristiques socio-démographiques des ménages de l’enquête emploi aux fichiers administratifs de déclarations fiscales. Les enquêtes ERF paraissant généralement dans un délai de 2 ans, il est nécessaire de faire appel à d’autres sources plus rapidement disponibles. On utilise ici l’ERF 2005 actualisée jusqu’en 2007. L’actualisation pour l’année 2007 s’est effectuée en deux temps : d’abord les pondérations des individus sont calées en fonction du recensement de la population et de la structure socio-économique de l’échantillon représentatif de l’enquête Emploi observé au quatrième trimestre 2007 (types de ménage, activité au sens du BIT, catégories socioprofessionnelles, etc.) ; ensuite, les revenus déclarés au fisc sont actualisés suivant les taux d’évolution extraits de diverses sources : états fiscaux de la DGI, enquêtes ACEMO, ASSEDIC, INSEE et DREES. Le revenu disponible d'un ménage comprend les revenus d'activité, les revenus du patrimoine, les transferts en provenance d'autres ménages et les prestations sociales (y compris les pensions de retraite et les indemnités de chômage), nets des impôts directs. Quatre impôts directs sont pris en compte : l'impôt sur le revenu, la taxe d'habitation et les contributions sociales généralisées (CSG) et contribution à la réduction de la dette sociale (CRDS). Le revenu disponible est rapporté au nombre d’unités de consommation afin de le rendre comparable entre des ménages de taille différentes.
 
 <!-- p. 64 -->
 <!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
-<!-- pied-page: 64 -->
 
 #### Objectif n°2 : Veiller à l’équité du prélèvement social
 
@@ -1430,25 +1383,22 @@ Finalité : depuis quelques années, des réflexions sont menées sur l’intér
 | Indemnités de mise à la retraite | 0,3 | 0,10 % |  |
 | V. Divers (Droits à l'image des sportifs) | 0,1 | 0,02 % |  |
 | TOTAL | 39,2 | 8,70 % |  |
+
+- **Source** : DARES – enquête ACEMO-PIPA pour les données sur l’épargne salariale (l'assiette de l'épargne salariale présentée ici est relative aux versements effectués en 2007 au titre de l'exercice comptable 2006). Les données concernant les chèques vacances et les avantages accordés par les comités d’entreprise sont issues du rapport de septembre 2007 de la Cour des comptes, celles concernant les titres restaurant de la Commission nationale des titres restaurant et celles concernant le CESU préfinancé de l’Agence nationale des services à la personne. Estimations DSS à partir des données du centre technique des institutions de prévoyance, de la fédération française des sociétés d’assurance, de la fédération nationale de la mutualité française et de l’autorité de contrôle des assurances et des mutuelles pour les données de protection sociale en entreprises et des données DREES concernant la retraite supplémentaire et la prévoyance complémentaire. Estimations DSS pour les indemnités de rupture à partir des données INSEE (ESS 2002) pour les montants des indemnités, DARES et Acoss pour les licenciements, et CNAV pour les mises à la retraite. Estimations DSS pour les droits à l’image des sportifs. * : hors indemnités décès versées par les mutuelles.
 <!-- /tableau -->
 
-Sources : DARES – enquête ACEMO-PIPA pour les données sur l’épargne salariale (l'assiette de l'épargne salariale présentée ici est relative aux versements effectués en 2007 au titre de l'exercice comptable 2006). Les données concernant les chèques vacances et les avantages accordés par les comités d’entreprise sont issues du rapport de septembre 2007 de la Cour des comptes, celles concernant les titres restaurant de la Commission nationale des titres restaurant et celles concernant le CESU préfinancé de l’Agence nationale des services à la personne. Estimations DSS à partir des données du centre technique des institutions de prévoyance, de la fédération française des sociétés d’assurance, de la fédération nationale de la mutualité française et de l’autorité de contrôle des assurances et des mutuelles pour les données de protection sociale en entreprises et des données DREES concernant la retraite supplémentaire et la prévoyance complémentaire. Estimations DSS pour les indemnités de rupture à partir des données INSEE (ESS 2002) pour les montants des indemnités, DARES et Acoss pour les licenciements, et CNAV pour les mises à la retraite. Estimations DSS pour les droits à l’image des sportifs. * : hors indemnités décès versées par les mutuelles.
-
 <!-- p. 65 -->
-<!-- pied-page: 65 -->
 
 Le montant total des sommes exclues de l’assiette des cotisations sociales est de 39,2 Md€, ce qui représente environ 8,7 % de la masse salariale. Certaines rémunérations sont soumises à la CSG et à la CRDS dès le premier euro (épargne salariale et protection sociale complémentaire), d’autres en sont partiellement exonérées (1,5 Md€ d’exemption pour les indemnités de licenciements). Il existe également des rémunérations soumises à des contributions sociales spécifiques (8 % pour la prévoyance, contribution de 25 % en 2008 puis 50 % en 2009 pour les indemnités de mise à la retraite d’office, contribution sur les régimes de retraite à prestations définies). Enfin, certains dispositifs (titres restaurant, chèques vacances, chèques transport, avantages accordés par les comités d’entreprise, CESU préfinancé) sont totalement exonérés de contributions sociales. Les dispositifs d’épargne salariale constituent la principale source de dérogation à l’assiette des cotisations (17 Md€, soit environ 43 % du total). L’évolution des sommes versées au titre de l’épargne salariale a été très dynamique entre 1999 et 2006, avec une croissance moyenne de 8,9 % par an. Ce dynamisme est lié à la fois aux évolutions de la conjoncture (les abondements des employeurs sont en effet couramment calculés à partir du bénéfice de l’entreprise) et aux modifications de la législation incitant au recours à l’épargne salariale (loi du 19 février 2001 relative à l’épargne salariale et loi du 30 décembre 2006 pour le développement de la participation et de l’actionnariat salarié). La protection sociale complémentaire en entreprise constitue la seconde source de dérogation à l’assiette des cotisations (14 Md€). La réglementation relative aux plafonds régissant l’exonération de cotisations de ces dispositifs a été profondément modifiée par la loi sur les retraites d’août 2003 afin d’encourager les employeurs à développer des régimes de retraite supplémentaire et des régimes de prévoyance complémentaire remplissant des conditions de sécurité financière et d’équité de tous les salariés devant la protection sociale complémentaire (voir annexe 5 du PLFSS 2009). Le montant de la perte d’assiette correspondant aux aides directes consenties aux salariés (notamment les titres restaurant et les avantages accordés par les comités d’entreprise) s’élève à 5,1 Md€, Les indemnités de rupture échappent également largement à l’assiette des cotisations sociales, pour un montant de 3,1 Md€. Les principales indemnités sont exonérées de cotisations sociales dans la limite du plus élevé des deux montants suivants : la moitié du montant de l’indemnité ou deux fois le montant de la rémunération annuelle brute perçue au cours de l’année précédant la rupture du contrat. Cette exonération est toutefois limitée à la part de l’indemnité n’excédant pas 6 fois le plafond annuel de la Sécurité sociale pour les indemnités de licenciement, et 5 fois pour les indemnités de mise à la retraite.
 
 Afin de sécuriser les recettes de la sécurité sociale sans remettre en cause les exemptions d’assiette des cotisations sociales aujourd’hui consenties, le projet de loi de financement de la sécurité sociale pour 2009 institue un forfait social sur certaines « niches sociales » (intéressement, participation, épargne salariale, retraite supplémentaire), au taux de 2 %. L’objectif est de faire en sorte que les nouveaux avantages qui vont être consentis aux salariés et aux employeurs sous forme de revenus exonérés (intéressement, participation) ne se traduisent pas par un manque à gagner supplémentaire pour la sécurité sociale. Une disposition du projet de loi pluriannuelle sur les finances publiques pour 2009 – 2012 prévoit que le Gouvernement fixe chaque année un objectif de coût des exonérations, réductions ou abattements d’assiette des cotisations sociales, et met en place de nouvelles règles de gouvernance : toute création ou extension d’une mesure d’exonération ou de réduction des cotisations sociales devra être compensée par une suppression ou une diminution d’un montant équivalent. Précisions méthodologiques : les sommes indiquées dans la colonne « montants de la perte d’assiette » du tableau ci-dessus correspondent aux montants versés par les employeurs dans le cadre des divers dispositifs répertoriés dans la première colonne du tableau. Les dispositions juridiques réglementant chacun de ces dispositifs sont détaillées dans l’annexe 5 du PLFSS 2009.
 
 <!-- p. 66 -->
-<!-- pied-page: 66 -->
 
 L’estimation de la perte d’assiette relative à la protection sociale complémentaire en entreprises a été calculée à partir des montants versés par les employeurs et les salariés au titre des contrats de prévoyance complémentaire. L’abondement de l’employeur a été estimé en supposant qu’il représente environ 58 % du montant total des cotisations (cette hypothèse est conforme à celle retenue par la Cour des Comptes dans son relevé de constatations sur l’assiette des cotisations sociales et fiscales, et est par ailleurs confirmée par une enquête de l’IRDES sur la participation des employeurs au financement de la prévoyance complémentaire – voir questions d’économie de la santé n°83). De même, l’évaluation de l’assiette liée aux dispositifs de retraite supplémentaire est déduite du montant des cotisations versées par les employeurs au titre des contrats de retraite supplémentaire. Pour 2005, les données relatives au montant des cotisations versées ont été collectées par la DREES dans le cadre du suivi statistique de l’épargne retraite. Il a été supposé que l’abondement de l’employeur à ces dispositifs représente environ 60 % du montant total des cotisations versées. L’estimation de la perte d’assiette relative aux indemnités de licenciement et de mise à la retraite a été réalisée en rapprochant les données de l’enquête sur la structure des salaires de 2002 de l’INSEE des données fournies par la DARES concernant les licenciements, et aux effectifs potentiellement concernés par une dérogation conventionnelle de branche permettant une mise à la retraite d’office avant 65 ans estimés par la CNAV. Il convient de souligner que ces estimations des montants dérogeant à l’assiette des cotisations aux titres des indemnités de rupture sont très fragiles en raison d’une part de l’ancienneté des données relatives aux indemnités versées (2002), et d’autre part du taux élevé de non-réponses à cet item de l’enquête structure des salaires de l’INSEE en 2002. Par ailleurs, des corrections ont été apportées par rapport aux précédentes publications (PLFSS 2008 et rapport du Gouvernement au Parlement). En termes méthodologiques, l’approche en termes d’écart entre l’assiette des cotisations sociales et l’assiette de la CSG/CRDS est remplacée par une approche en termes de niche (assiette exclue des cotisations sociales, quelle que soit l’assujettissement à la CSG). En termes statistiques, les données de l’ANPE, qui étaient utilisées jusqu’ici pour estimer le nombre de licenciements, ont été abandonnées au profit des données issues de la DARES. Les données de l’ANPE conduisaient vraisemblablement à surestimer le nombre des licenciements, et donc le manque à gagner provenant des indemnités de licenciement.
 
 <!-- p. 68 -->
 <!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
-<!-- pied-page: 68 -->
 
 #### Objectif n°3 : Concilier le financement de la sécurité sociale et la politique de l’emploi
 
@@ -1478,12 +1428,11 @@ Finalité : l’indicateur choisi permet de déterminer le niveau des prélèvem
 | y compris UNEDIC | 4,04 | 4 | 4 |  |
 | y compris AGIRC / ARRCO | 5,7 | 5,7 | 5,7 |  |
 | Part du régime général de la sécurité sociale dans les prélèvements sociaux (en % du niveau des prélèvements sociaux) | 65,4 % | 65,7 % | 65,7 % |  |
+
+- **Source** : DSS Depuis 20 ans, le niveau des prélèvements effectifs dont s’acquittent les employeurs au niveau du SMIC diminue régulièrement : de 45,7 % du salaire brut en 1988, il passe à 20,36 % en 2008 pour les entreprises de 20 salariés et plus. Cette diminution résulte principalement de la mise en place, depuis 1993, des mesures d’allégement des cotisations patronales de sécurité sociale sur les bas salaires, qui ne représentent plus que 21,5 % de l’ensemble des prélèvements. Les taux de cotisations patronales de sécurité sociale au niveau du SMIC passent ainsi de 30,4 % en 1992 à 12 % en 1997, puis à 4,38 % en 2006 suite à la mise en place des allégements « Fillon ». Depuis 2006, ce taux n’a pas bougé pour les entreprises de plus de 20 salariés. En revanche, à compter du 1er juillet 2007, le taux de prélèvement effectif au niveau du SMIC diffère selon la taille de l’entreprise :
 <!-- /tableau -->
 
-Source : DSS Depuis 20 ans, le niveau des prélèvements effectifs dont s’acquittent les employeurs au niveau du SMIC diminue régulièrement : de 45,7 % du salaire brut en 1988, il passe à 20,36 % en 2008 pour les entreprises de 20 salariés et plus. Cette diminution résulte principalement de la mise en place, depuis 1993, des mesures d’allégement des cotisations patronales de sécurité sociale sur les bas salaires, qui ne représentent plus que 21,5 % de l’ensemble des prélèvements. Les taux de cotisations patronales de sécurité sociale au niveau du SMIC passent ainsi de 30,4 % en 1992 à 12 % en 1997, puis à 4,38 % en 2006 suite à la mise en place des allégements « Fillon ». Depuis 2006, ce taux n’a pas bougé pour les entreprises de plus de 20 salariés. En revanche, à compter du 1er juillet 2007, le taux de prélèvement effectif au niveau du SMIC diffère selon la taille de l’entreprise :
-
 <!-- p. 69 -->
-<!-- pied-page: 69 -->
 
 - les entreprises de moins de 20 salariés bénéficient de la mesure d’allègement « Fillon » majorée, ouvrant droit à une exonération de 28,1 % au niveau du SMIC. En conséquence, le taux effectif de prélèvement du régime général au niveau du SMIC s’établit à 2,28 % depuis 2007, contre 4,38 % en 2006. La part du régime général sur l’ensemble des prélèvements sociaux se réduit ainsi sensiblement passant à 13,5 % pour les entreprises dont l’effectif est compris entre 10 et 20 salariés et à 16,5 % pour les entreprises de moins de 10 salariés ;
 
@@ -1492,7 +1441,6 @@ Source : DSS Depuis 20 ans, le niveau des prélèvements effectifs dont s’acqu
 Précisions méthodologiques : les cotisations du régime général regroupent les cotisations maladie, vieillesse, famille et AT-MP (en raison de la variabilité des cotisations AT-MP, le taux utilisé dans la construction du tableau précédent est un taux moyen calculé sur l’ensemble des salariés, égal à 2,28 %). Une fois l’exonération appliquée, les cotisations restantes se répartissent entre les différentes branches au prorata des taux de cotisation initiaux, de sorte que la structure des taux soit la même avant et après exonération. La catégorie « autres cotisations » comprend la contribution de solidarité pour l’autonomie, les cotisations ASSEDIC (assurance chômage et fonds national de garantie des salariés) et retraite complémentaire (ARRCO, AGFF) et diverses autres taxes (apprentissage, participation formation et construction, transport, fonds national d’aide au logement). Sauf mention contraire, les taux de cotisation retenus concernent des salariés non cadres des entreprises de plus de 20 employés domiciliées à Paris. L’indicateur est calculé au 1er juillet de chaque année.
 
 <!-- p. 70 -->
-<!-- pied-page: 70 -->
 
 #### Programme « financement » - Partie II « Objectifs / Résultats » Objectif n°3 : Concilier le financement de la sécurité sociale et la politique de l’emploi
 
@@ -1501,7 +1449,7 @@ Indicateur n°3-2 : Suivi des compensations financières à la sécurité social
 Finalité : l’indicateur permet de rendre compte de la mise en œuvre effective du principe de neutralité des flux de trésorerie dans les relations financières entre l’Etat et les régimes obligatoires de base de sécurité sociale (l’article L. 139-2 du code de la sécurité sociale). Ce principe est garanti par les conventions qui régissent ces relations financières. Celles-ci portent essentiellement sur les mécanismes de compensation par l’Etat des exonérations ou réductions de cotisations et contributions sociales et sur les prises en charge de prestations par les régimes pour le compte de l’Etat. 1er sous-indicateur : taux de couverture instantané des exonérations à vocation générales ;
 
 <!-- tableau id=p070-t305 pages=70 -->
-Résultats : le taux de couverture effectif des exonérations compensées est présenté ci-après :
+- **Titre** : Résultats : le taux de couverture effectif des exonérations compensées est présenté ci-après :
 
 | Allègements généraux (en Md€) | 2006 | 2007 | 2008 (p) | Moyenne 2006-2008 | Objectif |
 | --- | --- | --- | --- | --- | --- |
@@ -1512,16 +1460,15 @@ Résultats : le taux de couverture effectif des exonérations compensées est pr
 | Exonérations (*) | - | 0,25 | 2,9 | - |  |
 | Recettes fiscales | - | 0,25 | 2,9 | - |  |
 | Taux de couverture des exonérations heures supplémentaires et complémentaires | - | 100 % | 100 % | - | 100 % |
-<!-- /tableau -->
 
-Source : ACOSS champ régime général, MINEFE (pour les recettes fiscales) (*) : montants d’exonérations comptabilisés au cours de l’exercice et correspondant aux exigibilités de janvier à décembre. (p) : montants prévisionnels.
+- **Source** : ACOSS champ régime général, MINEFE (pour les recettes fiscales) (*) : montants d’exonérations comptabilisés au cours de l’exercice et correspondant aux exigibilités de janvier à décembre. (p) : montants prévisionnels.
+<!-- /tableau -->
 
 Le taux de couverture relatif aux allègements généraux est égal ou légèrement supérieur à 100 % sur l’ensemble des années présentées. Cette situation reflète le bon calibrage des recettes fiscales affectées à la compensation des allègements généraux et notamment une évaluation correcte de l’impact des évolutions législatives sur le coût de ces exonérations. En 2008, les allègements généraux devraient augmenter d’environ 1,4 Md€, en raison de l’impact de la loi TEPA sur le calcul de l’allègement « Fillon » et du basculement progressif de l’exonération spécifique attachée aux contrats de professionnalisation vers cet allègement. En 2007, les recettes fiscales affectées à la compensation des exonérations relatives aux heures supplémentaires et complémentaires ont été quasiment égales, à 3 M€ près, au coût du dispositif pour le régime général. Conformément au principe de compensation intégrale posé par la loi, cet écart a été inscrit en créance sur l’Etat.
 
 Le taux de couverture relatif aux exonérations relatives aux heures supplémentaires et complémentaires est de 100 % en 2008. Le rythme de la montée en charge de ces exonérations, de création très récente (effet au 1er octobre 2007) et qui devraient représenter un montant de 2,9 Md€ en 2008, a été correctement estimé. De plus une disposition sera introduite dans le projet de loi de finance rectificative visant à limiter l’affectation de contribution sociale sur l’impôt sur les sociétés afin que le total des recettes fiscales affectées à la compensation de cette exonération corresponde exactement à la perte de recette constatée par les organismes de sécurité sociale. Construction de l’indicateur : cet indicateur rapproche les montants versés par l’Etat au titre de la compensation des exonérations sur une année donnée aux montants facturés par l’ACOSS au titre de cette même année. Il reflète le niveau de compensation instantané des exonérations atteint (ou prévu pour l’année en cours). Précisions méthodologiques : depuis la réforme de la compensation des allègements généraux (article 56 de la loi de finances pour 2006), la compensation des exonérations à vocation générale est effectuée non plus par des dotations budgétaires mais par des recettes fiscales affectées à ladite compensation. Le schéma de compensation des exonérations relatives aux heures supplémentaires et complémentaires instituées au 1er octobre 2007 est identique, à ceci près que la loi pose dans ce cas un principe de compensation intégrale. Les montants de recettes fiscales indiqués chaque année sont les produits enregistrés par l’ACOSS au cours de l’année considérée ou reçus au cours de la période complémentaires au titre de cette année. S’agissant de l’année en cours, le montant de recettes fiscales indiqué est un montant prévisionnel actualisé. Les montants d’exonération mentionnés pour un exercice donné représentent les pertes de cotisations comptabilisées par l’ACOSS au titre du régime général du 1er janvier au 31 décembre de cet exercice. Les montants 2008 sont des données prévisionnelles.
 
 <!-- p. 72 -->
-<!-- pied-page: 72 -->
 
 #### Programme « financement » - Partie II « Objectifs / Résultats » Objectif n°3 : Concilier le financement de la sécurité sociale et la politique de l’emploi
 
@@ -1530,16 +1477,16 @@ Indicateur n°3-2 : Suivi des compensations financières à la sécurité social
 2ème sous-indicateur : taux de couverture instantané des mesures ciblées d'exonération
 
 <!-- tableau id=p072-t224 pages=72 -->
-Résultats : le taux de couverture instantané des exonérations compensées est présenté ci-dessous :
+- **Titre** : Résultats : le taux de couverture instantané des exonérations compensées est présenté ci-dessous :
 
 | Mesures d'exonérations ciblées (en Md€) | 2006 | 2007 | 2008 (p) | Moyenne 2006-2008 | Objectif |
 | --- | --- | --- | --- | --- | --- |
 | Exonérations (*) | 3,1 | 3,8 | 3,9 | 3,6 |  |
 | Remboursements de l'Etat (**) | 2,1 | 2,3 | 2,7 | 2,4 |  |
 | Taux de couverture | 69% | 61% | 69% | 66% | 100% |
-<!-- /tableau -->
 
-Source : ACOSS. Champ : régime général. (*): Montants d'exonération comptabilisés au cours de l'exercice. (**): Montants des versements effectués par l'Etat au cours de l'exercice ainsi que sur la période complémentaire. (p): Montants prévisionnels.
+- **Source** : ACOSS. Champ : régime général. (*): Montants d'exonération comptabilisés au cours de l'exercice. (**): Montants des versements effectués par l'Etat au cours de l'exercice ainsi que sur la période complémentaire. (p): Montants prévisionnels.
+<!-- /tableau -->
 
 Le taux de couverture instantané est passé de 69 % à 61 % entre 2006 et 2007. Différents facteurs permettent d’expliquer le niveau des taux de compensation instantanée observés :
 
@@ -1548,20 +1495,18 @@ Le taux de couverture instantané est passé de 69 % à 61 % entre 2006 et 2007.
 Construction de l’indicateur : cet indicateur rapproche les montants versés par l’Etat au titre de la compensation des exonérations sur une année donnée aux montants facturés par l’ACOSS au titre de cette même année. Il reflète le niveau de compensation instantané des exonérations atteint (ou prévu pour l’année en cours).
 
 <!-- p. 73 -->
-<!-- pied-page: 73 -->
 
 Précisions méthodologiques : Les versements de l’Etat indiqués au regard de chaque année sont les montants versés au cours de l’année considérée ou pendant la période complémentaire. Ils comprennent d’une part les acomptes versés dans le cadre de la convention financière conclue entre l’Etat et l’ACOSS (prévus dans l’échéancier annexé à la dite convention qui ne concerne que les mesures dont le coût pour l’Etat, en LFI est supérieur à 150 millions d’euros), ainsi que les montants versés dans le cadre des opérations de régularisations des versements de l’Etat effectuées sur la base des factures adressées par l’ACOSS. Les montants d’exonération mentionnés pour un exercice donné représentent les pertes de cotis ations par l’ACOSS au titre du régime général du 1er janvier au 31 décembre de cet exercice.
 
 <!-- p. 74 -->
 <!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
-<!-- pied-page: 74 -->
 
 Objectif n°4 : Simplifier les procédures de financement Indicateur n°4-1 : Usage de procédures facilitant l'embauche.
 
 1er sous-indicateur : nombre de cotisants utilisant des procédures simplifiées de déclaration Finalité : cet indicateur vise à déterminer l’attractivité des procédures simplifiées de déclaration. Résultats : les valeurs de l’indicateur sont présentées dans le tableau ci-dessous :
 
 <!-- tableau id=p074-t248 pages=74 -->
-Nombre de cotisants utilisant des procédures simplifiées de déclaration
+- **Titre** : Nombre de cotisants utilisant des procédures simplifiées de déclaration
 
 |  | 2004 | 2005 | 2006 | 2007 | Objectif |
 | --- | --- | --- | --- | --- | --- |
@@ -1573,14 +1518,13 @@ Nombre de cotisants utilisant des procédures simplifiées de déclaration
 | Garde à domicile : | 8 900 | 24 000 | 40 000 | 54 000 |  |
 | Assistant maternel : | 119 300 | 320 000 | 514 700 | 632 000 |  |
 | Chèque emploi service (CES) - chèque emploi service universel (CESU) préfinancé | 1 081 000 | 1 186 000 | 1 327 000 | 1 445 000 |  |
-<!-- /tableau -->
 
-Source : ACOSS.
+- **Source** : ACOSS.
+<!-- /tableau -->
 
 Les résultats ci-dessus reposent sur les comptes actifs des cotisants au quatrième trimestre de l’année pour les années 2004 à 2007. Au total, plus de 1,5 million de cotisants (entreprises, associations, ou particuliers) utilisent une procédure simplifiée. La plupart des particuliers employeurs utilise les procédures déclaratives simplifiées : sur 1,7 million de particuliers employeurs en 2005 (hors PAJE et AGED), plus de 1 million ont eu recours au chèque emploi service (soit environ 66 %). Les offres aux particuliers et aux associations répondent bien aux attentes de ces publics, le CESU remporte un vrai succès mais sa dématérialisation doit être renforcée. Les offres SEA et CEA sont complémentaires et couvrent bien le secteur associatif et permettent de fiabiliser les déclarations. Le chéquier PAJE constitue une réponse adaptée aux besoins des bénéficiaires de cette prestation d’accueil du jeune enfant, et emporte donc une forte adhésion de ces derniers : plus de 90 % l’utilisent, en cas de garde à domicile comme de recours à un assistant maternel. Les offres aux entreprises affichent des résultats encore modestes en terme de taux de pénétration (utilisation/potentiel). Si le CEA et le CETPE connaissent une progression continue, le TEE OCCA reste un marché limité concentré sur certains secteurs (emplois saisonniers et restauration). Le CETPE s’adresse aux entreprises de 5 salariés et moins (1,1 million d'entreprises au quatrième trimestre 2007). Le TEE OCCA concerne pour sa part l’ensemble des entreprises (1,5 million d'entreprises sur la même période), indépendamment de leur taille. Quand au CEA, il concerne les associations de moins de 3 salariés en équivalent temps plein. Pour information, sur 146 500 associations -en terme d’entreprises-comptabilisées sur l’ensemble du territoire national, 105 700 – soit plus de deux tiers- ont moins de 5 salariés (personnes physiques), et 122 500 ont moins de 10 salariés (seuil retenu pour Impact emploi).
 
 <!-- p. 75 -->
-<!-- pied-page: 75 -->
 
 Construction de l’indicateur : l’indicateur est égal aux effectifs d’utilisateurs des procédures simplifiées suivantes recensées au cours du dernier trimestre. Ces procédures permettent de remplir auprès d’un organisme unique l’ensemble des obligations qui incombent aux employeurs :
 
@@ -1588,7 +1532,6 @@ Construction de l’indicateur : l’indicateur est égal aux effectifs d’util
 
 <!-- p. 76 -->
 <!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
-<!-- pied-page: 76 -->
 
 Objectif n°4 : Simplifier les procédures de financement Indicateur n°4-1 : Usage de procédures facilitant l'embauche.
 
@@ -1604,38 +1547,34 @@ Résultats : fin 2007, plus de 22 % des volets sociaux du CESU ont été déclar
 | CESU | 11,9 % | 16,6 % | 22,4 % | 35 % |
 | › PAJE | 48,9 % | 62,0 % | 72,0 % | 70 % |
 
-* Données révisées au titre de 2005 et 2006 car calculées à partir de 2007 en période d’emploi (cf. précisions méthodologiques).
+- **Note** : * Données révisées au titre de 2005 et 2006 car calculées à partir de 2007 en période d’emploi (cf. précisions méthodologiques).
+- **Source** : ACOSS. Les entreprises peuvent aussi utiliser la télé déclaration. Fin 2007, près d’un tiers d’entre elles utilisaient ce mode de déclaration. Le taux de déclaration dématérialisée atteint, pour les entreprises du secteur privé :
 <!-- /tableau -->
-
-Source : ACOSS. Les entreprises peuvent aussi utiliser la télé déclaration. Fin 2007, près d’un tiers d’entre elles utilisaient ce mode de déclaration. Le taux de déclaration dématérialisée atteint, pour les entreprises du secteur privé :
 
 <!-- tableau id=p076-t410 pages=76 -->
 |  | 2005 | 2006 | 2007 | Objectif 2009 |
 | --- | --- | --- | --- | --- |
 | Entreprises du secteur privé (taux en nombre d’entreprises) | 17,2 % | 23,6 % | 31,5 % | 34 % |
-<!-- /tableau -->
 
-Source : ACOSS.
+- **Source** : ACOSS.
+<!-- /tableau -->
 
 Les entreprises peuvent enfin effectuer le paiement de leurs cotisations et contributions via des procédures dites « dématérialisées ». Le prélèvement, le télé-règlement et le virement font partie de ces dispositifs. Fin 2007, 85 % des encaissements sont issus de ces modes de règlement.
 
-##### Le taux de paiement dématérialisé, pour les entreprises du secteur privé est de :
-
 <!-- tableau id=p076-t528 pages=76 -->
-Le taux de paiement dématérialisé, pour les entreprises du secteur privé est de :
+- **Titre** : Le taux de paiement dématérialisé, pour les entreprises du secteur privé est de :
 
 |  | 2005 | 2006 | 2007 | Objectif 2009 |
 | --- | --- | --- | --- | --- |
 | Entreprises du secteur privé (taux en montant d’encaissements) | 82,0 % | 83,6 % | 85,0 % | 85 % |
-<!-- /tableau -->
 
-Source : ACOSS.
+- **Source** : ACOSS.
+<!-- /tableau -->
 
 Précisions méthodologiques : Le premier tableau mesure la montée en charge de la dématérialisation pour la PAJE et le CES. Il s’agit du nombre de volets sociaux dématérialisés en période d’emploi, c'est-à-dire comptabilisés pour la période au cours de laquelle les heures de travail ont été effectuées. Les données viennent des centres CESU et PAJE. Le deuxième tableau mesure la montée en charge de la dématérialisation des déclarations. Il s’agit du nombre de comptes ayant fait au moins une fois une déclaration dématérialisée dans l’année. Le troisième tableau mesure la montée en charge de la dématérialisation du paiement (en montant). Il s’agit du montant des encaissements sur supports dématérialisés rapporté au total des encaissements. Les objectifs 2009 sont identiques aux cibles fixées par la COG ACOSS.
 
 <!-- p. 78 -->
 <!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
-<!-- pied-page: 78 -->
 
 Objectif n°4 : Simplifier les procédures de financement Indicateur n°4-2 : Indicateurs permettant de mesurer la complexité…
 
@@ -1653,15 +1592,14 @@ Résultats : en 2007, chaque BRC compte en moyenne 4,5 codes-types, dont 1,43 co
 | 2005 | 10,0 | 42,8 | 4,26 | 8,7 | 11,1 | 1,28 | 86,3 | 25,9 | nombre de codes-type |
 | 2006 | 10,6 | 45,4 | 4,29 | 9,2 | 11,3 | 1,23 | 86,6 | 24,8 | par BRC |
 | 2007 | 11,6 | 52,3 | 4,50 | 10,1 | 14,4 | 1,43 | 86,9 | 27,5 |  |
+
+- **Source** : ACOSS-URSSAF.
 <!-- /tableau -->
 
-Source : ACOSS-URSSAF.
-
 <!-- p. 79 -->
-<!-- pied-page: 79 -->
 
 <!-- tableau id=p079-t083 pages=79 -->
-Nombre moyen de codes-types par BRC par les entreprises du secteur concurrentiel
+- **Titre** : Nombre moyen de codes-types par BRC par les entreprises du secteur concurrentiel
 
 | Tranche d’effectifs de l’entreprise | Nb codes-types / BRC › 2005 | Nb codes-types / BRC › 2006 | Nb codes-types / BRC › 2007 | Nombre de codes-types exo/BRC avec exo. › 2005 | Nombre de codes-types exo/BRC avec exo. › 2006 | Nombre de codes-types exo/BRC avec exo. › 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1669,9 +1607,9 @@ Nombre moyen de codes-types par BRC par les entreprises du secteur concurrentiel
 | 10 à 249 salariés | 5,45 | 5,18 | 5,42 | 1,42 | 1,36 | 1,61 |
 | › >= 250 salariés | 5,79 | 5,91 | 6,07 | 1,33 | 1,28 | 1,45 |
 | Total | 4,26 | 4,29 | 4,50 | 1,28 | 1,23 | 1,43 |
-<!-- /tableau -->
 
-Source : ACOSS-URSSAF Le nombre moyen de codes-types utilisé par BRC augmente avec la taille de l’entreprise : en 2007, les entreprises de moins de 10 salariés affichent un ratio de 3,5 codes-types par BRC alors que les entreprises de plus de 250 salariés en ont 6,07. Si l’on se restreint au nombre de codes-types d’exonération par BRC, ce sont les entreprises de taille moyenne (entre 10 et 249 salariés) qui recourent le plus aux codes-types exonérations (1,61 en moyenne), davantage que les petites entreprises (1,3) mais aussi que les plus grandes (1,45). Part des entreprises faisant l’objet d’un remboursement suite à contrôle Le nombre d’entreprises ayant eu au moins un redressement qui a donné lieu à remboursement de la part de l’URSSAF (ce qui signifie que l’entreprise s’est trompée en sa défaveur) ramené au nombre total d’entreprises contrôlées pour une année permet d’obtenir un indicateur qui retrace la complexité du calcul des cotisations sociales. En effet, seule cette complexité peut expliquer l’erreur de l’entreprise en sa défaveur. Un autre indicateur, porté sur le graphique, présente les enjeux financiers. Il s’agit de l’indicateur symétrique calculé en montant, susceptible toutefois d’être affecté par un fort montant de redressement en faveur d’une seule entreprise. L’indicateur en nombre est donc plus pertinent pour mesurer la complexité. Il est disponible pour l’année n à la fin du 3ème mois du 2ème trimestre n+1. Depuis 2000, la part des entreprises bénéficiant d’un remboursement à la suite d’un contrôle (ou dit « en redressement négatif ») est en progression continue. Elle est passée de 8,7 % en 2000 à 27 % en 2007. Deux périodes peuvent être notées : la mise en place du nouvel allègement « Fillon » au 2nd semestre 2003 et l’année 2007. Cette dernière année a été marquée par une accélération de l’augmentation de la part des redressements négatifs, en nombre (+2,7 points) mais surtout en montant (+13,3 points). En 2007, cette part atteint 32 % du montant total des redressements et le montant moyen du redressement négatif a augmenté de 4 %. L’explication principale de cette augmentation est l’instabilité réglementaire des mesures d’exonération, en particulier les modalités de prise en compte des heures rémunérées dans la réduction « Fillon » et dans une moindre mesure les exonérations ZFU ZRU pour les associations d’intérêt général.
+- **Source** : ACOSS-URSSAF Le nombre moyen de codes-types utilisé par BRC augmente avec la taille de l’entreprise : en 2007, les entreprises de moins de 10 salariés affichent un ratio de 3,5 codes-types par BRC alors que les entreprises de plus de 250 salariés en ont 6,07. Si l’on se restreint au nombre de codes-types d’exonération par BRC, ce sont les entreprises de taille moyenne (entre 10 et 249 salariés) qui recourent le plus aux codes-types exonérations (1,61 en moyenne), davantage que les petites entreprises (1,3) mais aussi que les plus grandes (1,45). Part des entreprises faisant l’objet d’un remboursement suite à contrôle Le nombre d’entreprises ayant eu au moins un redressement qui a donné lieu à remboursement de la part de l’URSSAF (ce qui signifie que l’entreprise s’est trompée en sa défaveur) ramené au nombre total d’entreprises contrôlées pour une année permet d’obtenir un indicateur qui retrace la complexité du calcul des cotisations sociales. En effet, seule cette complexité peut expliquer l’erreur de l’entreprise en sa défaveur. Un autre indicateur, porté sur le graphique, présente les enjeux financiers. Il s’agit de l’indicateur symétrique calculé en montant, susceptible toutefois d’être affecté par un fort montant de redressement en faveur d’une seule entreprise. L’indicateur en nombre est donc plus pertinent pour mesurer la complexité. Il est disponible pour l’année n à la fin du 3ème mois du 2ème trimestre n+1. Depuis 2000, la part des entreprises bénéficiant d’un remboursement à la suite d’un contrôle (ou dit « en redressement négatif ») est en progression continue. Elle est passée de 8,7 % en 2000 à 27 % en 2007. Deux périodes peuvent être notées : la mise en place du nouvel allègement « Fillon » au 2nd semestre 2003 et l’année 2007. Cette dernière année a été marquée par une accélération de l’augmentation de la part des redressements négatifs, en nombre (+2,7 points) mais surtout en montant (+13,3 points). En 2007, cette part atteint 32 % du montant total des redressements et le montant moyen du redressement négatif a augmenté de 4 %. L’explication principale de cette augmentation est l’instabilité réglementaire des mesures d’exonération, en particulier les modalités de prise en compte des heures rémunérées dans la réduction « Fillon » et dans une moindre mesure les exonérations ZFU ZRU pour les associations d’intérêt général.
+<!-- /tableau -->
 
 35.0%
 
@@ -1705,7 +1643,6 @@ Source : ACOSS/URSSAF- données arrêtées à fin mai 2008.
 
 <!-- p. 80 -->
 <!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
-<!-- pied-page: 80 -->
 
 Objectif n°4 : Simplifier les procédures de financement Indicateur n°4-2 : Indicateurs permettant de mesurer la complexité…
 
@@ -1714,7 +1651,7 @@ Objectif n°4 : Simplifier les procédures de financement Indicateur n°4-2 : In
 Finalité : les questions relatives à la complexité du financement de la sécurité sociale, c’est-à-dire aux inconvénients liés à l’importance et à la diversité des flux financiers contribuant à en assurer les ressources, sont fréquemment évoquées dans le débat public. Il est donc pertinent pour éclairer ce débat de proposer une « mesure » de la complexité de ce financement. Par ailleurs, les changements de modalités du financement de la sécurité sociale contribuent aussi à augmenter la perception de la complexité de celui-ci. Ceci conduit donc à proposer une mesure de l’importance des changements dans les modalités de financement de la sécurité sociale. Les changements intervenant chaque année sur les plans de comptes de l’ACOSS et le nombre de comptes comptables sont liés à l’évolution de la législation. Ainsi chaque année le nombre de comptes comptables résulte de la création de nouveaux comptes et de la disparition d’anciens comptes. Le taux de rotation (obtenu en calculant la moyenne arithmétique du taux de création et du taux de destruction) peut indiquer la complexité du financement de la sécurité sociale. Depuis 2004, le taux de création du nombre de comptes est en constante augmentation, passant de 12 % à 48 %. De même, le taux de rotation passe de 9 % à 28 % sur la même période. Le taux constaté pour 2006 s’explique par l’évolution des mesures règlementaires, et notamment la mise en place de nouveaux dispositifs d’exonérations compensées (services à la personne), ainsi que les modifications liées au dispositif de compensation des exonérations liées au coût du travail (affectation de recettes fiscales à la place de recettes budgétaires). Par ailleurs, le plan comptable de l’ACOSS a été mis en adéquation avec le Plan comptable annoté inter régime, dans le cadre du travail sur la certification des comptes. En 2007, le taux de création devrait aussi être important, avec la mise en place de l’Interlocuteur Social unique (ISU) et le transfert du recouvrement de la contribution « véhicules terrestres à moteur » (VTM) de l'ACOSS à certaines URSSAF désignées. Les comptes ACOSS ont été mis cette année en conformité avec le Plan comptable unique des Organismes de sécurité sociale (PCUOSS).
 
 <!-- tableau id=p080-t539 pages=80 -->
-Modifications du plan de comptes au cours d’une année
+- **Titre** : Modifications du plan de comptes au cours d’une année
 
 |  | Nombre de modifications du plan comptable durant l'année | Nombre de comptes comptables actifs en fin d'année (A) | Créations entre n-1 et n (B) | Destructions au cours de n+1 (C) | Taux de création (B/A) | Taux de destruction (C/A) | Taux de rotation (Taux de création+taux de destruction)/2 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1722,18 +1659,16 @@ Modifications du plan de comptes au cours d’une année
 | 2005 | 3 | 10 603 | 2 348 | 146 | 22,1 % | 1,4 % | 11,8 % | Diminution |
 | 2006 | 4 | 12 805 | 6255 | 971 | 48,8 % | 7,6 % | 28,2 % | du taux de rotation |
 | 2007 | 7 | 18 089 |  |  |  |  |  |  |
+
+- **Source** : ACOSS. Lecture : fin 2006, 12 805 comptes sont recensés. 6 255 sont créés, 971 sont détruits : 12 805 + 6 255 – 971 = 18 089, soit le nombre de comptes fin 2007.
 <!-- /tableau -->
 
-Source : ACOSS. Lecture : fin 2006, 12 805 comptes sont recensés. 6 255 sont créés, 971 sont détruits : 12 805 + 6 255 – 971 = 18 089, soit le nombre de comptes fin 2007.
-
 <!-- p. 81 -->
-<!-- pied-page: 81 -->
 
 Précisions méthodologiques : la principale limite de cet indicateur tient au fait, que, par construction, il ne retrace la complexité du financement de la sécurité sociale qu’au travers des comptes de la branche du recouvrement (de ce fait, il ne retrace ni la complexité du financement du seul régime général, ni celle de l’ensemble de la sécurité sociale). En effet, les comptes comptables (75XXX) reflètent à la fois la provenance du financement (qui a payé) et sa destination (l’attributaire). Ces comptes (qui distinguent par exemple les produits issus de majoration et pénalités) décrivent les modalités du financement de la sécurité sociale (pour les opérations transitant par la branche du recouvrement).
 
 <!-- p. 82 -->
 <!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
-<!-- pied-page: 82 -->
 
 #### Objectif n°5 : Améliorer l'efficience de la gestion financière et du recouvrement
 
@@ -1749,9 +1684,9 @@ Finalité : L’indicateur permet d’évaluer l’écart à la neutralité fina
 |  |  |  |  |  |  |  |  |  |  | Renforcement de la neutralité |
 | Départements | -9 | 3,2 | -0,1 | -9 | 4,7 | -0,2 | -9 | 6,4 | -0,1 |  |
 | FSV | -99 | 92,4 | -4,0 | -119 | 171,2 | -5,5 | -131 | 271,2 | -6,4 |  |
-<!-- /tableau -->
 
-Source : Acoss. Le tableau est exprimé :
+- **Source** : Acoss. Le tableau est exprimé :
+<!-- /tableau -->
 
 - hors cumul des exonérations non compensées de l’année N-1 et antérieures ;
 
@@ -1762,13 +1697,11 @@ Source : Acoss. Le tableau est exprimé :
 En 2007, les retards de paiement de l’Etat ont entraîné une « surmobilisation » quotidienne par l’ACOSS de 5,4 Md€ en moyenne pour équilibrer sa trésorerie. Cette « surmobilisation » de fonds auprès de la CDC a induit plus de 230 M€ d’intérêts débiteurs supplémentaires. Entre la date de l’exonération de cotisations accordée aux entreprises ou de paiement des prestations par le régime général, et la date de compensation ou remboursement par l’Etat, il s’est en moyenne écoulé 51 jours. Bien que l’Etat ait apuré en 2007 sa dette vis à vis du régime général au titre des exercices 2006 et antérieurs à hauteur de 5,1 Md€, le coût pour l’ACOSS associé à cette dette en 2007 est en augmentation par rapport à 2006 du fait de cet apurement tardif dans l’année (en octobre). Les charges financières induites par ces retards de paiement ont été partiellement compensées en 2007, par l’affectation d’une fraction des droits de consommation sur les tabacs (1,69 %, soit 158 M€). Le coût en charges financières pour la CNAV dû aux retards de versement du FSV a représenté plus de 270 M€ en 2007 entraînant une « surmobilisation » quotidienne par l’ACOSS de 6,4 Md€. Il s’est écoulé en moyenne 131 jours entre les dépenses avancées par la branche vieillesse et les remboursements du FSV. Construction de l’indicateur : il y a neutralité financière quand les dépenses opérées par le régime général au titre d’un tiers ou quand les pertes de cotisations et leur remboursement par ce même tiers ont lieu le même jour pour le même montant. Ce jour est la date de référence ; celle-ci peut différer de la date réglementaire (ou conventionnelle). A titre d’illustration, le cadre juridique définissant les modalités de compensation par les départements des dépenses RMI supportées par les CAF prévoit un remboursement avant le 30 du mois alors que le RMI est principalement versé le 5, générant ainsi mécaniquement un écart à la neutralité qui peut aller jusqu’à 25 jours par mois. Quand la neutralité financière n’est pas strictement respectée, l’ACOSS emprunte auprès de la Caisse des dépôts et consignation (CDC) la somme due par le tiers de façon à ce que son compte bancaire soit équilibré. Cette « surmobilisation » (ou, symétriquement, ce moindre emprunt dans le cas d’anticipation de paiement) de fonds a un impact sur intérêts facturés par la CDC. Le coût en termes d’intérêts d’emprunt, valorisé au taux négocié entre l’ACOSS et la CDC dans le cadre d’une convention financière, est évalué en fonction de la « surmobilisation » de fonds imputable au retard de paiement. Les indicateurs retenus pour mesurer le principe de neutralité financière entre l’ACOSS et chaque partenaire sont les suivants :
 
 <!-- p. 83 -->
-<!-- pied-page: 83 -->
 
 -L’indicateur JDE est le nombre moyen de jours entre les dates de référence et les dates de paiement par le partenaire. Il est négatif quand le paiement a lieu en retard et positif quand le paiement est anticipé. - Le coût pour l’Acoss correspond aux intérêts facturés par la CDC du fait de la « surmobilisation » de fonds. Il est indiqué en millions d’euros. - L’impact sur le profil annuel traduit le montant moyen quotidien des besoins de financement en plus ou en moins induits par le non respect de la neutralité financière par le tiers. Il est indiqué en milliards d’euros.
 
 <!-- p. 84 -->
 <!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
-<!-- pied-page: 84 -->
 
 Objectif n°5 : Améliorer l’efficience de la gestion financière et du recouvrement Indicateur n°5-2 : Ecart entre le taux d’intérêt des emprunts de l’ACOSS et le taux du marché.
 
@@ -1785,13 +1718,12 @@ Finalité : l’indicateur permet de rendre compte du coût du financement des b
 | Taux moyen annuel EONIA pondéré des montants | 2,044 % | 2,122 % | 2,942 % | 3,902 % | 4,235 % |  |
 | Marge moyenne au-dessus de l’Eonia | 8,1 points de base | 13 points de base | 8,7 points de base | 6,5 points de base | 6,5 points de base | 6,5 points de base |
 | Dont marge sur les billets de trésorerie | N.d. | N.d. | 1 point de base | 6,4 points de base | N.d. |  |
-<!-- /tableau -->
 
-Source : ACOSS. Construction de l’indicateur : cet indicateur est déterminé en rapportant les intérêts débiteurs annuels payés par l’ACOSS à la somme des montants empruntés auprès de la CDC ou par le biais des billets de trésorerie. Ce calcul donne le taux moyen annuel de financement de l’ACOSS, qui est comparé au coût moyen annuel de financement du marché financier sur une année civile considérée. Le taux moyen annuel servant de base de comparaison est la moyenne de l’EONIA journalier (European Over Night Interest Average) pondéré des avances mobilisées chaque jour par l’ACOSS. Il est calculé comme la somme des produits des emprunts journaliers par le taux journalier divisé par la somme des emprunts. Les données nécessaires aux calculs de l’indicateur sont fournies par l’ACOSS qui, sur l’ensemble du champ de l’indicateur, est en mesure de calculer le coût moyen de financement de ses besoins de trésorerie.
+- **Source** : ACOSS. Construction de l’indicateur : cet indicateur est déterminé en rapportant les intérêts débiteurs annuels payés par l’ACOSS à la somme des montants empruntés auprès de la CDC ou par le biais des billets de trésorerie. Ce calcul donne le taux moyen annuel de financement de l’ACOSS, qui est comparé au coût moyen annuel de financement du marché financier sur une année civile considérée. Le taux moyen annuel servant de base de comparaison est la moyenne de l’EONIA journalier (European Over Night Interest Average) pondéré des avances mobilisées chaque jour par l’ACOSS. Il est calculé comme la somme des produits des emprunts journaliers par le taux journalier divisé par la somme des emprunts. Les données nécessaires aux calculs de l’indicateur sont fournies par l’ACOSS qui, sur l’ensemble du champ de l’indicateur, est en mesure de calculer le coût moyen de financement de ses besoins de trésorerie.
+<!-- /tableau -->
 
 <!-- p. 86 -->
 <!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
-<!-- pied-page: 86 -->
 
 Objectif n°5 : Améliorer l’efficience de la gestion financière et du recouvrement Indicateur n°5-3 : Taux de reste à recouvrer de l'année n au 31 mars n + 1.
 
@@ -1804,14 +1736,13 @@ Finalité : le taux de reste à recouvrer permet de déterminer la part des coti
 | › |  |  |  |  | 0,75 % |  |  |  |  | 3,2 % |
 | ›› Métropole | 0,75 % | 0,66 % | 0,66 % | 0,60 % | en | 3,66 % | 3,52 % | 3,56 % | 4,37 % | en |
 | › DOM | 7,51 % | 7,11 % | 6,52 % | 6,18 % | métropole | 60,62 % | 52,93 % | 46,60 % | 39,03 % | métropole |
-<!-- /tableau -->
 
-Source : ACOSS. *L’indicateur de la convention d’objectifs et de gestion (COG ACOSS) sur le taux de reste à recouvrer du secteur privé est calculé hors contrôle. La prise en compte du contrôle accroîtrait le taux de reste à recouvrer d’environ 0,03 point. Ainsi, en 2006, le taux y compris contrôle dans le secteur privé est de 0,75 % pour la France entière, de 0,69 % en métropole et de 6,56 % dans les DOM. Le niveau du taux de restes à recouvrer dépend très fortement du statut du cotisant : le taux de reste à recouvrer des employeurs et travailleurs indépendants est en moyenne 6 fois plus élevé que celui des entreprises. L’indicateur varie également fortement en fonction de la zone géographique sur laquelle il est calculé, ainsi son niveau est plus élevé dans les DOM qu’en métropole.
+- **Source** : ACOSS. *L’indicateur de la convention d’objectifs et de gestion (COG ACOSS) sur le taux de reste à recouvrer du secteur privé est calculé hors contrôle. La prise en compte du contrôle accroîtrait le taux de reste à recouvrer d’environ 0,03 point. Ainsi, en 2006, le taux y compris contrôle dans le secteur privé est de 0,75 % pour la France entière, de 0,69 % en métropole et de 6,56 % dans les DOM. Le niveau du taux de restes à recouvrer dépend très fortement du statut du cotisant : le taux de reste à recouvrer des employeurs et travailleurs indépendants est en moyenne 6 fois plus élevé que celui des entreprises. L’indicateur varie également fortement en fonction de la zone géographique sur laquelle il est calculé, ainsi son niveau est plus élevé dans les DOM qu’en métropole.
+<!-- /tableau -->
 
 Le taux de reste à recouvrer du secteur privé en métropole, inférieur à 0,75 % sur les premières années de la COG 2006-2009, maintient ses performances. Le taux de restes à recouvrer des ETI, en nette amélioration au cours de la COG précédente (2002-2005), reste supérieur à 4 %, et n’atteint pas les objectifs fixés à 3,2 %. Entre 2006 et 2007, ce taux s’est légèrement dégradé, du fait de la dégradation du taux de restes à recouvrer des ETI payant leurs cotisations trimestriellement (et n’ayant pas choisi le prélèvement mensuel). Pour cette catégorie, il faut aussi noter l’augmentation des cotisations calculées sur taxations d’office par rapport à 2006. En effet, en cas de non communication des revenus permettant le calcul des cotisations par le travailleur indépendant, l’URSSAF calcule les cotisations sur un revenu « taxé d’office », qui peut aller jusqu’à 5 fois le plafond de la sécurité sociale. Construction de l’indicateur : l’indicateur rapporte le montant des cotisations exigibles au cours de l’année civile n au 31 mars de l’année n + 1, sur le montant total des cotisations liquidées au titre de l’année n.
 
 <!-- p. 87 -->
-<!-- pied-page: 87 -->
 
 Précisions méthodologiques : les données ne tiennent pas compte des redressements effectués au cours des opérations de contrôle. Selon les secteurs, le taux de reste à recouvrer varie de 0,01 % à 4,46 %. Les secteurs pour lesquels les taux de recouvrement sont les meilleurs sont généralement les plus capitalistiques et ceux où la main d’œuvre est fortement qualifiée (combustibles et carburants, activités financières, recherche et développement…). À l’inverse, les taux de recouvrement sont plus faibles dans les secteurs peu concentrés et/ou intensifs en main d’œuvre peu qualifiée (services aux personnes, industries textiles…). À titre d’illustration, est présentée ci-après une ventilation des taux de restes à recouvrer du secteur privé de l’année 2007 au 31 mars 2008, par secteur d’activité. Les résultats sont produits sous la nomenclature économique de synthèse de l'INSEE en 36 secteurs (NES 36).
 
@@ -1856,26 +1787,25 @@ Précisions méthodologiques : les données ne tiennent pas compte des redressem
 | ›› R2 | Activités associatives et extra-territoriales | 0,55 % |
 | ›› Z0 | Activité inconnue | 2,02 % |
 | Total |  | 0,67 % |
+
+- **Source** : AROME (ACOSS)
 <!-- /tableau -->
 
-Source : AROME (ACOSS)
-
 <!-- p. 88 -->
-<!-- pied-page: 88 -->
 
 Programme « financement » - Partie II « Objectifs / Résultats » Objectif n°5 : Améliorer l’efficience de la gestion financière et du recouvrement Indicateur n°5-4 : Coût de 100 euros recouvrés par le régime général.
 
 Finalité : l’indicateur permet de mesurer le coût de l’intervention de la branche du recouvrement du régime général.
 
 <!-- tableau id=p088-t237 pages=88 -->
-Résultats : les valeurs de l’indicateur sont présentées ci-dessous :
+- **Titre** : Résultats : les valeurs de l’indicateur sont présentées ci-dessous :
 
 | En centimes d’euros | 2004 | 2005 | 2006 | 2007 | Objectif |
 | --- | --- | --- | --- | --- | --- |
 | Coût du recouvrement de 100 euros | 36 centimes | 36 centimes | 34 centimes | 34 centimes | Diminution |
-<!-- /tableau -->
 
-Source : ACOSS
+- **Source** : ACOSS
+<!-- /tableau -->
 
 En diminution de 2 centimes en 2006, le coût de 100 euros recouvrés stagne en 2007. Les dépenses sont en hausse de + 2,8 %, un rythme en deçà de celui des encaissements (+ 4,4 %), mais qui ne permet toutefois pas une décrue perceptible du coût de l’euro encaissé. Le total des charges de la branche de recouvrement s’est élevé à 1,12 Md€ en 2007, soit une augmentation de 31 millions d’euros par rapport à 2006. En conséquence de la modification des règles de comptabilisation des amortissements intervenue en 2007, les dotations aux amortissements et provisions augmentent encore fortement en 2007 (+ 28,7 %).
 
@@ -1888,33 +1818,28 @@ Les frais de personnels augmentent modérément en 2007 (+ 2,4 %), par le biais 
 | Autres dépenses de fonctionnement | 242 | -1,4 % | 21,7 % |
 | Dotations aux amortissements et provisions | 67 | \+28,7 % | 6,0 % |
 | Total des charges | 1117 | \+2,8 % | 100 % |
-<!-- /tableau -->
 
-Source : rapport de l’agent comptable sur les comptes combinés de la branche recouvrement
+- **Source** : rapport de l’agent comptable sur les comptes combinés de la branche recouvrement
+<!-- /tableau -->
 
 En 2007, les coûts de gestion des URSSAF représentent 867 millions d’euros. Les coûts locaux, d’un montant de 719 millions d’euros, peuvent être répartis selon les différentes activités des organismes.
 
 <!-- p. 89 -->
-<!-- pied-page: 89 -->
-
-##### Les coûts des URSSAF évoluent comme suit depuis 2005 :
 
 <!-- tableau id=p089-t097 pages=89 -->
-Les coûts des URSSAF évoluent comme suit depuis 2005 :
+- **Titre** : Les coûts des URSSAF évoluent comme suit depuis 2005 :
 
 | En millions d'€ | 2005 | 2006 | 2007 |
 | --- | --- | --- | --- |
 | Local | 732,47 | 707,93 | 719,11 |
 | Régional/Inter-régional/National/Mutualisé | 112,86 | 134,19 | 147,71 |
 | Total | 845,33 | 842,12 | 866,82 |
+
+- **Source** : ACOSS URSSAF
 <!-- /tableau -->
 
-Source : ACOSS URSSAF
-
-##### La répartition des coûts locaux des URSSAF par grande fonction est la suivante :
-
 <!-- tableau id=p089-t196 pages=89 -->
-La répartition des coûts locaux des URSSAF par grande fonction est la suivante :
+- **Titre** : La répartition des coûts locaux des URSSAF par grande fonction est la suivante :
 
 | En millions d'€ | 2005 | 2006 | 2007 |
 | --- | --- | --- | --- |
@@ -1925,9 +1850,9 @@ La répartition des coûts locaux des URSSAF par grande fonction est la suivante
 | Trésorerie et gestion du recouvrement | 41,44 | 38,69 | 39,12 |
 | Accueil | 85,25 | 83,40 | 82,77 |
 | Total | 732,47 | 707,93 | 719,11 |
-<!-- /tableau -->
 
-Source : ACOSS URSSAF
+- **Source** : ACOSS URSSAF
+<!-- /tableau -->
 
 En 2007, les encaissements réalisés par la branche du Recouvrement se sont élevés à 331,2 Mds d’euros (hors reprise de dettes de l’assurance maladie), en hausse de + 4,4 % par rapport à 2006.
 
@@ -1939,7 +1864,6 @@ Construction de l’indicateur : il rapporte les charges de fonctionnement de ge
 
 <!-- p. 90 -->
 <!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
-<!-- pied-page: 90 -->
 
 Objectif n°5 : Améliorer l’efficience de la gestion financière et du recouvrement. Indicateur n° 5-5 : Indicateur permettant d’évaluer l’assiette fraudée.
 
@@ -1949,28 +1873,26 @@ Résultats : à titre d’illustration, le Conseil des prélèvements obligatoir
 
 <!-- p. 91 -->
 <!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
-<!-- pied-page: 91 -->
 
 Objectif n°5 : Améliorer l’efficience de la gestion financière et du recouvrement Indicateur n°5-6 : Taux de couverture du fichier des URSSAF par l'activité de contrôle.
 
 Finalité : le taux de couverture du fichier permet de mesurer l'activité déployée en termes de contrôle au regard du fichier des employeurs, à l’occasion d’une action de contrôle quelle qu’en soit la nature : contrôle comptable d’assiette, action de lutte contre le travail illégal, contrôle partiel sur pièces, action de prévention... L’accroissement du taux de couverture du fichier doit permettre de garantir une meilleure égalité de traitement des cotisants. Le maintien d’un bon niveau de performance sur le taux de contrôle des cotisations implique que les grandes entreprises continuent à être contrôlées régulièrement.
 
 <!-- tableau id=p091-t274 pages=91 -->
-Résultats : les valeurs de l’indicateur sont présentées ci-dessous :
+- **Titre** : Résultats : les valeurs de l’indicateur sont présentées ci-dessous :
 
 |  | 2004 | 2005 | 2006 | 2007 | Objectif 2009 |
 | --- | --- | --- | --- | --- | --- |
 | Taux de couverture du fichier exprimé en personnes | 8,12 % | 8,16 % | 8,46 % | 8,83 % | 11,5 % |
 | › Taux de contrôle des cotisations liquidées | 16,79 % | 16,62 % | 18,84 % | 15,55 % |  |
-<!-- /tableau -->
 
-Source : ACOSS (bilan du contrôle des cotisants 2007)
+- **Source** : ACOSS (bilan du contrôle des cotisants 2007)
+<!-- /tableau -->
 
 En 2007, le taux de couverture du fichier exprimé en personnes s’est établi au plan national à 8,83 %, et le taux de contrôle des cotisations à 15,55 %. Jusqu’en 2006, la progression de ces 2 indicateurs montre que les URSSAF parvenaient, à moyens constants, à accroître le nombre d’actions de contrôle tout en ciblant de grandes structures représentant d’importants enjeux financiers. Dans le contexte de la mise en place de la réforme des Très Grandes Entreprises (TGE), l’année 2007 a connu une baisse du taux de contrôle des cotisations liquidées. En revanche, le taux de couverture du fichier continue de progresser. Le taux de couverture du fichier devrait progresser au cours des prochaines années grâce au développement des contrôles sur pièces (réalisés dans les locaux de l’Urssaf à partir des éléments transmis par les entreprises) pour les petites entreprises, qui seront effectués par des contrôleurs du recouvrement. Les premiers contrôleurs du recouvrement formés (une soixantaine sur les 220 prévus) seront opérationnels à partir de septembre 2008. Construction : le taux de couverture du fichier rapporte l'ensemble des actions de contrôle sur l'ensemble des personnes contrôlables du fichier ; le taux de contrôle des cotisations rapporte le montant des cotisations contrôlées sur l’ensemble des cotisations liquidées. Précisions méthodologiques : les indicateurs sont calculés pour l’ensemble des personnes contrôlables figurant dans les fichiers des Urssaf. Les données sont issues de la « V2 Contrôle » (application informatique nationale de la fonction contrôle au sein duquel l'ensemble des résultats du contrôle sont comptabilisés).
 
 <!-- p. 92 -->
 <!-- entete-page: Programme « financement » - Partie II « Objectifs / Résultats » -->
-<!-- pied-page: 92 -->
 
 #### Objectif n°5 : Améliorer l’efficience de la gestion financière et du recouvrement
 
@@ -1982,9 +1904,9 @@ Finalité : cet indicateur permet de mesurer la qualité du ciblage des activit�
 | Contrôles ciblés de lutte contre le travail dissimulé | 2004 | 2005 | 2006 | 2007 | Objectif 2009 |
 | --- | --- | --- | --- | --- | --- |
 | Taux de redressement des personnes | 20,89 % | 30,04 % | 41,23 % | 51,62 % | 30 % |
-<!-- /tableau -->
 
-Source : ACOSS
+- **Source** : ACOSS
+<!-- /tableau -->
 
 Dans le cadre de la convention d’objectif et de gestion signée en 2006 avec l’ACOSS, l’objectif de taux de redressement des personnes dans le cadre de la lutte contre le travail dissimulé a été fixé à 30 % en 2009. Ce niveau a été déterminé antérieurement aux calculs de l’indicateur pour 2005 (30,04 %), qui s’est révélé être équivalent à l’objectif annoncé. Le taux de redressement augmente de 10 points entre 2006 et 2007, soit pratiquement la même progression annuelle que celle constatée entre 2004 et 2006.
 

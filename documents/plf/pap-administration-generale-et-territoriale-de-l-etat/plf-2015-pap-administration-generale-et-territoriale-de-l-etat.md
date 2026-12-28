@@ -99,10 +99,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### MISSION
 
-### ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT
-
 <!-- tableau id=p007-t331 pages=7 -->
-ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT
+- **Titre** : ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L’ÉTAT
 
 |  |  |
 | --- | --- |
@@ -134,10 +132,9 @@ A travers la mission « Administration générale et territoriale de l'État »,
 
 Enfin le programme « Conduite et pilotage des politiques de l’intérieur » porte les fonctions de pilotage du ministère de l’intérieur et constitue le programme de soutien de cette mission. Il regroupe les moyens de l’administration centrale du ministère et les fonctions transversales nécessaires au fonctionnement des autres programmes du ministère. Pour 2015, le programme est marqué par la fusion en son sein des emplois et de la masse salariale du programme « Sécurité et éducation routières ». Parallèlement, ce programme finance l’effort soutenu de modernisation de la fonction support du ministère, dont les enjeux majeurs  concernent l’amélioration de la prévision et du pilotage des dépenses de contentieux et de protection juridique des fonctionnaires, la poursuite de la rationalisation des implantations immobilières, l’optimisation de la politique ministérielle d’achat et la dynamisation de sa politique de formation.
 
-### ÉVOLUTION DES CRÉDITS POUR 2015-2017
-
-<!-- tableau id=p009-t302 pages=9 unite="(en millions d’euros)" -->
-ÉVOLUTION DES CRÉDITS POUR 2015-2017
+<!-- tableau id=p009-t302 pages=9 -->
+- **Titre** : ÉVOLUTION DES CRÉDITS POUR 2015-2017
+- **Unité** : (en millions d’euros)
 
 |  | LFI 2014 au format 2015 (1) CP | PLF 2015 CP | 2016 CP | 2017 CP |
 | --- | --- | --- | --- | --- |
@@ -157,7 +154,7 @@ S’agissant du premier indicateur (1.3), la prévision du taux d’exercices de
 ### Indicateur P307.1.3 : Niveau de préparation aux crises
 
 <!-- tableau id=p009-t635 pages=9 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -175,7 +172,7 @@ S’agissant du premier indicateur (1.3), la prévision du taux d’exercices de
 ### Indicateur P307.2.2 : Délais moyens de délivrance des titres
 
 <!-- tableau id=p010-t178 pages=10 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -354,7 +351,7 @@ L’indicateur est donc constitué de deux sous-indicateurs :
 ### INDICATEUR 1.1 : Taux d’élaboration des plans communaux de sauvegarde pour les communes soumises à obligation légale
 
 <!-- tableau id=p017-t525 pages=17 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -377,7 +374,7 @@ L'adoption d'un plan communal de sauvegarde (PCS) est formalisée par un arrêt�
 ### INDICATEUR 1.2 : Taux d’établissements recevant du public soumis à obligation de contrôle visités par la commission de sécurité
 
 <!-- tableau id=p018-t160 pages=18 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -472,7 +469,7 @@ Deux indicateurs ont été retenus pour mesurer l’atteinte des objectifs :
 ### INDICATEUR 2.1 : Taux de dossiers de fraude documentaire détectés par les préfectures
 
 <!-- tableau id=p020-t148 pages=20 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -536,7 +533,7 @@ Il s’agit de mesurer le déploiement de cet outil permettant de dématérialis
 ### INDICATEUR 3.1 : Taux de contrôle des actes prioritaires reçus en préfecture
 
 <!-- tableau id=p021-t576 pages=21 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -559,7 +556,7 @@ Il convient de poursuivre des actions entreprises dans le cadre des stratégies 
 ### INDICATEUR 3.2 : Taux d’actes télétransmis par l’application ACTES
 
 <!-- tableau id=p022-t220 pages=22 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -585,7 +582,7 @@ Même si l’action du préfet dans certains domaines se trouve encadrée, notam
 ### INDICATEUR 4.1 : Délai d’instruction des dossiers ICPE et loi sur l’eau
 
 <!-- tableau id=p022-t715 pages=22 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -618,7 +615,7 @@ Au-delà de cet aspect électronique, les modules métiers ont été enrichis po
 ### INDICATEUR 5.1 : Taux de préfectures certifiées ou labellisées Qualipref numérique 2.0
 
 <!-- tableau id=p023-t547 pages=23 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -642,10 +639,8 @@ Pour 2015, l’objectif de 100 % préfectures labellisés Qualipref 2.0 permettr
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p024-t254 pages=24 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -657,10 +652,8 @@ Pour 2015, l’objectif de 100 % préfectures labellisés Qualipref 2.0 permettr
 | Total |  | 1 526 743 434 | 142 152 733 | 49 611 191 | 1 718 507 358 | 63 713 875 |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p024-t462 pages=24 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -677,10 +670,8 @@ Pour 2015, l’objectif de 100 % préfectures labellisés Qualipref 2.0 permettr
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p025-t255 pages=25 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -692,10 +683,8 @@ Pour 2015, l’objectif de 100 % préfectures labellisés Qualipref 2.0 permettr
 | Total |  | 1 530 845 243 | 145 990 973 | 50 107 212 | 8 000 | 1 726 951 428 | 73 140 905 |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p025-t462 pages=25 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -710,10 +699,8 @@ Pour 2015, l’objectif de 100 % préfectures labellisés Qualipref 2.0 permettr
 <!-- p. 26 -->
 <!-- entete-page: 26 Administration territoriale Programme n° 307 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p026-t237 pages=26 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -739,10 +726,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p027-t221 pages=27 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -763,10 +748,8 @@ Les crédits du programme « Administration territoriale » ouverts en 2015, ava
 <!-- p. 28 -->
 <!-- entete-page: 28 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p028-t143 pages=28 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des mesures de périmètre pour 2015 | Emplois (ETPT) › Effet des mesures de transfert pour 2015 | Emplois (ETPT) › Effet des corrections techniques pour 2015 | Emplois (ETPT) › Impact des schémas d’emploi pour 2015 | Emplois (ETPT) › Plafond demandé pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -789,10 +772,8 @@ Le plafond d’emplois du programme « Administration territoriale » est fixé 
 
 - transfert sortant de 30 ETPT au profit du programme 156 au titre du renforcement des services facturiers de la DGFIP.
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p028-t441 pages=28 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | AE = CP |
 | --- | --- |
@@ -822,10 +803,8 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p029-t162 pages=29 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2014 ETPT | PLF 2015 ETPT |
 | --- | --- | --- |
@@ -840,10 +819,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 A l’exception de 74 emplois en administration centrale rattachés au programme en raison de leurs missions, tous les emplois du programme « Administration territoriale » sont rattachés aux services déconcentrés : préfectures, sous-préfectures et représentations de l’État dans les collectivités d’outre-mer. Au sein des préfectures de région, 878 ETPT sont affectés dans les secrétariats généraux pour les affaires régionales (SGAR) et dans les services zonaux de défense. Le périmètre régional devrait connaître des évolutions sensibles à compter de 2015. En effet, les réorganisations liées au plan ministériel de modernisation et de simplification (plates-formes Chorus, plates-formes de naturalisation,…) devraient conduire à la montée en puissance de services à vocation régionale. A l’inverse, les effectifs des SGAR devraient se trouver affectés à compter de 2015 par le transfert du suivi des fonds européens aux régions.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p029-t493 pages=29 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -860,10 +837,8 @@ Les personnels du programme « Administration territoriale » sont répartis ent
 <!-- p. 30 -->
 <!-- entete-page: 30 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p030-t137 pages=30 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 |  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
@@ -891,10 +866,8 @@ La ligne « Rebasage de dépenses au profil atypique – hors GIPA » (17,9 M€
 
 -Le rachat des jours CET (2,90 M€) - Les mesures d’accompagnement des restructurations (1,0 M€) - L’enveloppe de suivi des contractuels infra-annuels (14 ,0 M€)
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p030-t477 pages=30 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (*) | Coût de sortie (*) |
 | --- | --- | --- |
@@ -912,10 +885,8 @@ Le PLF 2015 a été construit avec l’hypothèse d’une valeur du point foncti
 <!-- p. 31 -->
 <!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 307 Administration territoriale 31 -->
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p031-t135 pages=31 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2015 | Coût 2015 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -931,10 +902,8 @@ MESURES CATÉGORIELLES
 
 Le GVT positif (1,8 %) représente une progression de la masse salariale hors CAS pension de 12,93 M€. Le GVT négatif minore la masse salariale de 5,58 M€. Le GVT solde ressort ainsi à  7,36 M€.
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p031-t385 pages=31 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2014 | PLF 2015 |
 | --- | --- | --- |
@@ -961,10 +930,8 @@ Le montant de la contribution au compte d’affectation spéciale des pensions e
 <!-- p. 32 -->
 <!-- entete-page: 32 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p032-t150 pages=32 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2015 |
 | --- | --- | --- |
@@ -987,7 +954,9 @@ La ligne « autres » comprend les subventions individuelles pour séjours d’e
 
 Les crédits d’action sociale au profit des agents relevant du programme « Administration territoriale » sont principalement portés par le programme 216 « Conduite et pilotage des politiques de l’intérieur ». Des crédits à hauteur de 2,5 M€ sont également consacrés à l’action sociale par le programme 307 au titre des subventions aux œuvres et de l’arbre de Noël. SUBVENTIONS AUX OPÉRATEURS
 
-<!-- tableau id=p032-t533 pages=32 unite="(en milliers d’euros)" -->
+<!-- tableau id=p032-t533 pages=32 -->
+- **Unité** : (en milliers d’euros)
+
 | Opérateur(s) financé(s) | AE PLF 2015 | CP PLF 2015 |
 | --- | --- | --- |
 | ANTS - Agence nationale des titres sécurisés (P307) | 26 000 | 26 000 |
@@ -1004,10 +973,8 @@ Le programme 307 ne verse pas de subvention pour charges de service public à l�
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2014
-
 <!-- tableau id=p033-t196 pages=33 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2014
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2014
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | Évaluation des engagements non couverts par des paiements au 31/12/2014 |
 | --- | --- | --- | --- | --- |
@@ -1054,10 +1021,8 @@ au-delà de 2017 sur AE nouvelles en 2015
 
 Totaux 248 684 799 30 406 672 37 608 868
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
-
 <!-- tableau id=p033-t531 pages=33 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
 | CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
@@ -1072,7 +1037,7 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 ### ACTION n° 01 Coordination de la sécurité des personnes et des biens
 
 <!-- tableau id=p034-t213 pages=34 -->
-9,4 %
+- **Titre** : 9,4 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -1085,7 +1050,7 @@ Cette action comprend les fonctions de coordination et de pilotage du préfet da
 -la sécurité intérieure ; - la sécurité civile ; - la sécurité routière ; - la sécurité interne de la préfecture ; - les polices administratives ; - le concours de la force publique ; - les hospitalisations sans consentement. ACTION n° 02 Réglementation générale, garantie de l’identité et de la nationalité et délivrance des titres
 
 <!-- tableau id=p034-t524 pages=34 -->
-37,2 %
+- **Titre** : 37,2 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -1125,7 +1090,7 @@ Les dépenses de fonctionnement de l’action 2 concernent principalement les d�
 - du remboursement par l’ANTS (20 M€) des dépenses supportées par le programme 307 au titre de la production de la CNI (achat de consommables, maintenance). ACTION n° 03 Contrôle de légalité et conseil aux collectivités territoriales
 
 <!-- tableau id=p035-t608 pages=35 -->
-8,7 %
+- **Titre** : 8,7 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -1141,7 +1106,7 @@ Cette action recouvre les missions des préfectures en matière de contrôle de 
 ### ACTION n° 04 Pilotage territorial des politiques gouvernementales
 
 <!-- tableau id=p036-t159 pages=36 -->
-31,5 %
+- **Titre** : 31,5 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -1179,7 +1144,7 @@ Les crédits d’investissement de l’action 4 couvrent les dépenses liées à
 L’action 4 bénéficie du fonds de concours « Participation du FEDER aux dépenses de fonctionnement d’assistance technique » en titre 2 et hors-titre 2, dont le montant pour 2015 est évalué à 9,8 M€ et destiné à financer une partie des dépenses de fonctionnement des missions « Europe » des préfectures de région, ainsi que la rémunération de leurs agents, qui ont en charge la gestion des fonds structurels (comités de suivi, communication, information, formation, programmation, gestion d’opérations…). La prévision de rattachement de fonds de concours a été revue à la baisse en raison du transfert progressif de la gestion des programmes européens en région à compter de 2015. ACTION n° 05 Animation et soutien du réseau
 
 <!-- tableau id=p037-t351 pages=37 -->
-13,1 %
+- **Titre** : 13,1 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -1223,7 +1188,7 @@ Les dépenses de titre 5 se répartissent comme suit :
 <!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 307 Administration territoriale 39 -->
 
 <!-- tableau id=p039-t148 pages=39 -->
-S’agissant plus particulièrement du PNE, la ventilation des crédits par finalité est retracée dans le tableau ci-dessous : LFI 2014 PLF 2015
+- **Titre** : S’agissant plus particulièrement du PNE, la ventilation des crédits par finalité est retracée dans le tableau ci-dessous : LFI 2014 PLF 2015
 
 |  | Ratio en AE | Ratio en CP | AE 2014 en k € | CP 2014 en k € | Ratio en AE | Ratio en CP | AE 2015 en k € | CP 2015 en k € |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1242,10 +1207,9 @@ La politique de mise en sécurité des sites et d’amélioration des conditions
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p040-t234 pages=40 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p040-t234 pages=40 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1257,10 +1221,8 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p040-t428 pages=40 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT rémunérés par ce programme | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2014 › ETPT rémunérés par ce programme | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2015 › ETPT rémunérés par ce programme | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › sous l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › hors l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1273,10 +1235,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 
 (1)  La réalisation 2013 reprend la présentation du RAP 2013. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p040-t609 pages=40 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -1393,16 +1353,15 @@ Les taxes affectées à l’ANTS sont des droits de timbre acquittés lors de la
 | Droit de timbre sur le permis de conduire pour non présentation lors du renouvellement | Loi de finances rectificative pour 2014 | 0 | 0 | 4 | 10 |
 | TOTAL |  | 209,9 | 204,4 | 191,2 | 219,2 |
 
-* : Les sommes perçues par l’établissement en 2012 au titre de la taxe perçue à l’occasion de la délivrance d’une carte de séjour comprennent également les sommes dues au titre de l’année 2011. Elles sont donc supérieures au plafond fixé en LFI 2012 pour cette taxe.
+- **Note** : * : Les sommes perçues par l’établissement en 2012 au titre de la taxe perçue à l’occasion de la délivrance d’une carte de séjour comprennent également les sommes dues au titre de l’année 2011. Elles sont donc supérieures au plafond fixé en LFI 2012 pour cette taxe.
 <!-- /tableau -->
 
 <!-- p. 45 -->
 <!-- entete-page: PLF 2015 OPÉRATEURS Programme n° 307 Administration territoriale 45 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p045-t144 pages=45 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p045-t144 pages=45 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1416,7 +1375,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET PRÉVISIONNEL 2014 DE L’OPÉRATEUR
 
 <!-- tableau id=p045-t322 pages=45 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2013 (1) | Budget prévisionnel 2014 | Produits | Compte financier 2013 (1) | Budget prévisionnel 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -1433,7 +1392,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p045-t512 pages=45 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2013 (1) | Budget prévisionnel 2014 | Ressources | Compte financier 2013 (1) | Budget prévisionnel 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -1449,8 +1408,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2014 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p045-t729 pages=45-46 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p045-t729 pages=45-46 -->
+- **Titre** : Avertissement : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1465,10 +1425,8 @@ Avertissement : Les dépenses 2014 présentées par destination n’incluent pas
 <!-- p. 46 -->
 <!-- entete-page: 46 Administration territoriale Programme n° 307 OPÉRATEURS PLF 2015 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p046-t234 pages=46 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2013 (1) › ETP | Réalisation 2013 (1) › ETPT | LFI 2014 (2) › ETP | LFI 2014 (2) › ETPT | PLF 2015 › ETPT |
 | --- | --- | --- | --- | --- | --- |
@@ -1501,7 +1459,7 @@ Sont reconstitués en comptabilité d’analyse des coûts (CAC) les crédits pr
 P176 Police nationale
 
 <!-- tableau id=p047-t411 pages=47 -->
-P307 Administration territoriale
+- **Titre** : P307 Administration territoriale
 
 |  |
 | --- |
@@ -1517,7 +1475,7 @@ P307 Administration territoriale
 ### MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES
 
 <!-- tableau id=p047-t557 pages=47 -->
-P309 Entretien des bâtiments de l’État
+- **Titre** : P309 Entretien des bâtiments de l’État
 
 |  |
 | --- |
@@ -1537,7 +1495,9 @@ P216 Conduite et pilotage des politiques de l’intérieur
 
 À l’intérieur du programme, les déversements internes sont matérialisés par un trait fin. Les déversements externes (impliquant deux programmes différents au sein du ministère de l’intérieur) et les déversements extérieurs (impliquant d’autres ministères) sont matérialisés par un trait épais. La flèche rouge épaisse « entrante » formalise ici les déversements dont bénéficie le programme 307. En effet, l’activité des programmes 176 « Police nationale » de la mission Sécurités et 216 « Conduite et pilotage des politiques de l’intérieur » de la mission AGTE, ainsi que celles des programmes 333 « Moyens mutualisés des administrations déconcentrées » des services du Premier ministre, et 309 « Entretien des bâtiments de l’État » du ministère de l’économie et des finances, concourent à l’action de l’administration territoriale. La flèche noire épaisse « sortante » formalise ici le déversement dont le programme 307 est à l’origine. En effet, l’activité du programme 307 contribue à l’action du programme  232 « Vie politique, cultuelle et associative » de la mission AGTE. PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-<!-- tableau id=p048-t406 pages=48 unite="(en milliers d’euros)" -->
+<!-- tableau id=p048-t406 pages=48 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Coordination de la sécurité des personnes et des biens | 162 382 | \+25 864 | \+86 482 | 274 728 | \+69,2 % |
@@ -1547,10 +1507,12 @@ P216 Conduite et pilotage des politiques de l’intérieur
 | 05 - Animation et soutien du réseau | 232 968 | -232 968 |  | 0 | -100 % |
 | Total | 1 781 428 | 0 | \+331 526 | 2 112 954 | \+18,6 % |
 
-* Les données de ventilation sont alimentées par CHORUS.
+- **Note** : * Les données de ventilation sont alimentées par CHORUS.
 <!-- /tableau -->
 
-<!-- tableau id=p048-t605 pages=48 unite="(en milliers d’euros)" -->
+<!-- tableau id=p048-t605 pages=48 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) ou en provenance des programmes partenaires contributeurs (−) | -331 526 |
@@ -1570,10 +1532,8 @@ P216 Conduite et pilotage des politiques de l’intérieur
 
 ### OBSERVATIONS
 
-### INTERDÉPENDANCES DU PROGRAMME MIXTE (ÉMETTEUR/RÉCEPTEUR)
-
 <!-- tableau id=p049-t178 pages=49 -->
-INTERDÉPENDANCES DU PROGRAMME MIXTE (ÉMETTEUR/RÉCEPTEUR)
+- **Titre** : INTERDÉPENDANCES DU PROGRAMME MIXTE (ÉMETTEUR/RÉCEPTEUR)
 
 |  |  |
 | --- | --- |
@@ -1582,10 +1542,8 @@ INTERDÉPENDANCES DU PROGRAMME MIXTE (ÉMETTEUR/RÉCEPTEUR)
 | Programmes partenaires d’autres ministères | OUI |
 <!-- /tableau -->
 
-### OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
-
 <!-- tableau id=p049-t262 pages=49 -->
-OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
+- **Titre** : OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
 
 | Objet | Nombre | Observation |
 | --- | --- | --- |
@@ -1679,7 +1637,7 @@ L’indicateur retenu est le coût moyen de l’élection par électeur inscrit 
 ### INDICATEUR 1.1 : Coût moyen de l’élection par électeur inscrit sur les listes électorales
 
 <!-- tableau id=p054-t510 pages=54 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1743,7 +1701,7 @@ L’objectif de la commission nationale des comptes de campagne et des financeme
 ### INDICATEUR 2.1 : Délai de traitement des comptes
 
 <!-- tableau id=p057-t222 pages=57 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1767,10 +1725,8 @@ L’année 2013 a vu l’enregistrement d’un toujours plus grand nombre de nou
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p058-t254 pages=58 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1782,10 +1738,8 @@ L’année 2013 a vu l’enregistrement d’un toujours plus grand nombre de nou
 | Total |  | 24 232 700 | 187 833 049 | 685 000 | 89 568 309 | 302 319 058 |  |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p058-t438 pages=58 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1802,10 +1756,8 @@ L’année 2013 a vu l’enregistrement d’un toujours plus grand nombre de nou
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p059-t255 pages=59 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1817,10 +1769,8 @@ L’année 2013 a vu l’enregistrement d’un toujours plus grand nombre de nou
 | Total |  | 29 546 081 | 191 328 000 | 695 000 | 90 755 371 | 312 324 452 |  |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p059-t438 pages=59 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1835,10 +1785,8 @@ L’année 2013 a vu l’enregistrement d’un toujours plus grand nombre de nou
 <!-- p. 60 -->
 <!-- entete-page: 60 Vie politique, cultuelle et associative Programme n° 232 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p060-t237 pages=60 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -1862,10 +1810,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p061-t221 pages=61 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1900,10 +1846,8 @@ Les crédits hors titre 2 de la CNCCFP connaissent une hausse de 22 %  servant �
 <!-- p. 62 -->
 <!-- entete-page: 62 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p062-t169 pages=62 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2015 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2015 | Emplois (ETPT) › Effet des › corrections techniques pour 2015 | Emplois (ETPT) › Impact des schémas d’emploi pour 2015 | Emplois (ETPT) › Plafond demandé pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1928,10 +1872,8 @@ Précisions méthodologiques
 
 Les ETPT du programme sont rattachés à la Commission nationale des comptes de campagne et des financements politiques (CNCCFP) sur l’action 3, le reste des actions du programme étant conduites par des personnels rattachés aux programme 216  « Conduite et pilotage des politiques de l’intérieur » et 307 « Administration territoriale ». Sur les 4,244 M€ de crédits de personnel (dont le CAS pensions de 350 000 €) ouverts sur l’action 3 « Commission nationale des comptes de campagne et des financements politiques », 3 M€ serviront à rémunérer les ETPT de la CNCCFP et à financer les allocations recherche d’emploi. Le reliquat de crédits demandés, d’un montant de 1,244 M€, est destiné au paiement d’une partie des vacations dues aux rapporteurs et aux membres de la CNCCFP dans le cadre du contrôle des comptes de campagne. En effet, compte tenu du calendrier électoral, tous les comptes de campagne ne pourront être instruits par la Commission en 2015, le paiement d’une partie des vacations liées à ces comptes de campagne sera donc reporté en 2016. Il est par ailleurs prévu 19,9 M€ de crédits de personnel sur l’action 2 « Organisation matérielle des élections » destinés à financer principalement les indemnités pour travaux supplémentaires et les indemnités liées à la mise sous pli dans le cadre de l’organisation des élections départementales (8,1 M€), des élections régionales (11 M€), des élections territoriales en Martinique et en Guyane (0,2 M€) et, le cas échéant, des élections partielles (0,6 M€) qui auront lieu en 2015.
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p062-t668 pages=62 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | AE = CP |
 | --- | --- |
@@ -1950,10 +1892,8 @@ Le programme « Vie politique, cultuelle et associative » prévoit, en 2015, un
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p063-t273 pages=63 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2014 ETPT | PLF 2015 ETPT |
 | --- | --- | --- |
@@ -1974,10 +1914,8 @@ Les 47 ETPT du programme sont rattachés à la Commission nationale des comptes 
 
 - contrôler les comptes de campagne des candidats qui se présenteront aux élections partielles. De plus, la commission doit répondre à une demande croissante de consultation des comptes de campagne et des documents transmis par les partis politiques. Les indicateurs de gestion des ressources humaines sont portés au volet performance du programme 216 « Conduite et pilotage des politiques de l’intérieur ».
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p063-t681 pages=63 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -1988,10 +1926,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- p. 64 -->
 <!-- entete-page: 64 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p064-t137 pages=64 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 |  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
@@ -2016,10 +1952,8 @@ Le montant des  crédits de titre 2 du programme 232 dépend principalement du c
 
 - de l’inscription d’une dépense supplémentaire de 21,5 M€ dans le cadre de l’organisation des élections programmées en 2015 (élections départementales, régionales, territoriales en Martinique et en Guyane et élections partielles) dont 20 M€ au titre d’indemnités pour travaux supplémentaires et d’indemnités de mises sous pli de la propagande électorale, 0,3 M€ pour les 4 ETPT supplémentaires de la CNCCFP et 1,2 M€ de vacations versées aux rapporteurs de la CNCCFP pour l’examen des comptes de campagne des candidats dans les différents scrutins.
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p064-t612 pages=64 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2014 | PLF 2015 |
 | --- | --- | --- |
@@ -2036,10 +1970,8 @@ Les crédits destinés au financement du CAS pensions du programme s’élèvent
 <!-- p. 65 -->
 <!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique, cultuelle et associative 65 -->
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p065-t150 pages=65 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2015 |
 | --- | --- | --- |
@@ -2052,10 +1984,8 @@ PRESTATIONS SOCIALES
 | Total |  | 99 000 |
 <!-- /tableau -->
 
-### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p065-t311 pages=65 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -2071,20 +2001,16 @@ ACTION SOCIALE – HORS TITRE 2
 <!-- p. 66 -->
 <!-- entete-page: 66 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p066-t170 pages=66 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Évaluation des engagements non couverts par des paiements au 31/12/2014 |
 | --- | --- | --- | --- | --- |
 | 8 724 024 |  | 289 131 063 | 289 302 214 | 5 050 853 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p066-t313 pages=66 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2014 | CP 2015 › CP demandés sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP au-delà de 2017 sur AE antérieures à 2015 |
 | --- | --- | --- | --- | --- |
@@ -2095,10 +2021,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Totaux | 278 845 309 | 3 136 951 | 1 154 951 |  |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
-
 <!-- tableau id=p066-t535 pages=66 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
 | CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
@@ -2125,7 +2049,7 @@ En 2015, 2,74 M€ de CP viendront couvrir des AE engagées sur les exercices pr
 ### ACTION n° 01 Financement des partis
 
 <!-- tableau id=p067-t213 pages=67 -->
-19,3 %
+- **Titre** : 19,3 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -2163,7 +2087,7 @@ Le montant inscrit en 2015 au titre de l’aide publique est de 58,3 M€ en AE=
 ### ACTION n° 02 Organisation des élections
 
 <!-- tableau id=p068-t302 pages=68 -->
-78,2 %
+- **Titre** : 78,2 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -2248,7 +2172,7 @@ Le reliquat relatif au remboursement forfaitaire des dépenses de campagne inter
 ### ACTION n° 03 Commission nationale des comptes de campagne et des financements politiques
 
 <!-- tableau id=p070-t196 pages=70 -->
-1,8 %
+- **Titre** : 1,8 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -2288,7 +2212,7 @@ Les crédits inscrits en 2015 s’élèvent à 1,34 M€ en AE et à 2,50 M€ e
 ### ACTION n° 04 Cultes
 
 <!-- tableau id=p071-t159 pages=71 -->
-0,6 %
+- **Titre** : 0,6 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -2319,7 +2243,7 @@ La dotation budgétaire est exclusivement destinée à des travaux de pérennisa
 Les crédits d’intervention d’un montant de 1,3 M€ sont destinés au versement des subventions d’une part aux communes pour la réalisation des travaux sur les édifices cultuels (pour l’essentiel des réfections des toitures) et, d’autre part, aux cultes catholique, protestant et israélite pour leurs frais d’administration. ACTION n° 05 Vie associative
 
 <!-- tableau id=p071-t690 pages=71 -->
-0 %
+- **Titre** : 0 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -2332,10 +2256,8 @@ L’action 5 « Vie associative » regroupe les activités liées au respect de 
 <!-- p. 72 -->
 <!-- entete-page: 72 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p072-t173 pages=72 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2397,7 +2319,9 @@ P 307 Administration territoriale 05- Associations
 
 Le schéma ci-dessus présente les déversements du programme 232 « Vie politique, cultuelle et associative » Les déversements externes (impliquant deux programmes différents au sein du ministère de l’intérieur) et les déversements extérieurs (impliquant d’autres ministères) sont matérialisés par un trait épais. La flèche rouge épaisse « entrante » formalise ici les déversements dont bénéficie le programme 232. En effet, l’activité des programmes 216 « conduite et pilotage des politiques de l’intérieur » et 307 « administration territoriale » de la mission AGTE contribuent à l’action du programme 232. PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-<!-- tableau id=p073-t641 pages=73 unite="(en milliers d’euros)" -->
+<!-- tableau id=p073-t641 pages=73 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Financement des partis | 58 342 |  |  | 58 342 | 0 % |
@@ -2407,13 +2331,15 @@ Le schéma ci-dessus présente les déversements du programme 232 « Vie politiq
 | 05 - Vie associative | 75 |  |  | 75 | 0 % |
 | Total | 303 078 |  | \+91 990 | 395 068 | \+30,4 % |
 
-* Les données de ventilation sont alimentées par CHORUS.
+- **Note** : * Les données de ventilation sont alimentées par CHORUS.
 <!-- /tableau -->
 
 <!-- p. 74 -->
 <!-- entete-page: 74 Vie politique, cultuelle et associative Programme n° 232 ANALYSE DES COÛTS PLF 2015 -->
 
-<!-- tableau id=p074-t134 pages=74 unite="(en milliers d’euros)" -->
+<!-- tableau id=p074-t134 pages=74 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |  |
 | --- | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) | -91 990 |  |
@@ -2425,10 +2351,8 @@ Le schéma ci-dessus présente les déversements du programme 232 « Vie politiq
 
 ### OBSERVATIONS
 
-### INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
-
 <!-- tableau id=p074-t300 pages=74 -->
-INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
+- **Titre** : INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 
 |  |  |
 | --- | --- |
@@ -2437,10 +2361,8 @@ INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 | Programmes partenaires d’autres ministères | NON |
 <!-- /tableau -->
 
-### OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
-
 <!-- tableau id=p074-t384 pages=74 -->
-OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
+- **Titre** : OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
 
 | Objet | Nombre | Observation |
 | --- | --- | --- |
@@ -2613,7 +2535,7 @@ Cet objectif du programme doit mesurer la qualité de gestion des dossiers conte
 ### INDICATEUR 1.1 : Contentieux étrangers : taux de dossiers gagnés (sur nombre de dossiers présentés)
 
 <!-- tableau id=p080-t454 pages=80 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2912,10 +2834,8 @@ DSIC, 2 projets ont fortement contribué aux 17,4 M€ de gains : maintenance en
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p087-t254 pages=87 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2929,10 +2849,8 @@ DSIC, 2 projets ont fortement contribué aux 17,4 M€ de gains : maintenance en
 | Total |  | 441 088 189 | 267 322 587 | 10 483 312 | 718 894 088 | 6 609 206 |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p087-t455 pages=87 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2951,10 +2869,8 @@ DSIC, 2 projets ont fortement contribué aux 17,4 M€ de gains : maintenance en
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p088-t255 pages=88 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2968,10 +2884,8 @@ DSIC, 2 projets ont fortement contribué aux 17,4 M€ de gains : maintenance en
 | Total |  | 472 563 109 | 399 448 214 | 10 517 140 | 882 528 463 | 6 446 956 |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p088-t455 pages=88 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2988,10 +2902,8 @@ DSIC, 2 projets ont fortement contribué aux 17,4 M€ de gains : maintenance en
 <!-- p. 89 -->
 <!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 216 Conduite et pilotage des politiques de l’intérieur 89 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p089-t237 pages=89 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -3015,10 +2927,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p090-t221 pages=90 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3034,10 +2944,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### MODIFICATIONS DE MAQUETTE
-
 <!-- tableau id=p090-t479 pages=90 -->
-MODIFICATIONS DE MAQUETTE
+- **Titre** : MODIFICATIONS DE MAQUETTE
 
 | LFI 2014 sortante › Programmes 2014 | LFI 2014 sortante › Autorisations d’engagement | LFI 2014 sortante › Crédits de paiement | LFI 2014 entrante › Autorisations d’engagement | LFI 2014 entrante › Crédits de paiement | LFI 2014 entrante › Programmes 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -3122,10 +3030,8 @@ Par rapport à la LFI 2014, le plafond d’emplois connaît une diminution de 74
 
 +9 ETPT en provenance du programme 217 « Conduite et pilotage des politiques de l'écologie, de l'énergie, du développement durable et de la mer » au titre des fonctions supports et du chauffeur de la direction de la sécurité et de la circulation routières.
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p092-t462 pages=92 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | AE = CP |
 | --- | --- |
@@ -3135,10 +3041,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 | Prestations sociales et allocations diverses | 9 286 627 |
 <!-- /tableau -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p092-t584 pages=92 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p092-t584 pages=92 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3172,10 +3077,8 @@ Les pyramides des personnels administratifs et  techniques présentent une forte
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p094-t383 pages=94 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2014 ETPT | PLF 2015 ETPT |
 | --- | --- | --- |
@@ -3198,10 +3101,8 @@ La ligne « Autres » comprend  uniquement les personnels des cultes pour 2015. 
 
 La ligne « Opérateurs » regroupe les 18 agents en poste à l’Office français de protection des réfugiés et des apatrides (OFPRA) imputés sur le programme 216. Cet opérateur reste néanmoins rattaché au programme 303 « Immigration et asile ».
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p094-t725 pages=94 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -3214,10 +3115,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- p. 95 -->
 <!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 95 -->
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p095-t162 pages=95 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 |  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
@@ -3245,10 +3144,8 @@ La ligne « Rebasage de dépenses au profil atypique – hors GIPA » (1,3 M€)
 
 La ligne « Autres variations des dépenses de personnel » (-0,5 M€) comprend notamment l’évolution des dépenses de prestations sociales et les dépenses d’accompagnement des restructurations.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p095-t496 pages=95 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (*) | Coût de sortie (*) |
 | --- | --- | --- |
@@ -3278,10 +3175,8 @@ Un montant de 0,33 M€ est prévu au titre des mesures dites « bas salaires »
 
 Un montant de 1,45 M€ est prévu au titre de l’indemnité de garantie individuelle du pouvoir d’achat (GIPA), en application du décret n° 2008-539 du 6 juin 2008.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p096-t244 pages=96 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2015 | Coût 2015 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3303,10 +3198,8 @@ Le GVT négatif (ou effet de noria) résultant de la différence entre la rémun
 
 Le solde des GVT positif et négatif s’élève à + 3,9 M€.
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p096-t591 pages=96 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2014 | PLF 2015 |
 | --- | --- | --- |
@@ -3335,10 +3228,8 @@ Le montant de la contribution employeur au CAS Pensions est de 101,5 M€ (taux 
 
 Les pensions des ministres des cultes sont traitées dans un dispositif spécifique : le CAS Pensions des cultes qui fait l’objet d’une provision de 16 M€ en 2015. Enfin, la subvention versée au titre du fonds spécial des pensions des ouvriers des établissements industriels de l’État (FSPOEIE) est positionnée pour l’ensemble du ministère sur le programme 216 « Conduite et pilotage des politiques de l’intérieur », et s’élève au total à 15,7 M€.
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p097-t225 pages=97 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2015 |
 | --- | --- | --- |
@@ -3361,10 +3252,8 @@ Le montant des prestations d’action sociale est estimé à 5,82 M€. Leur ver
 
 Le montant des prestations sociales (remboursement domicile-travail, capital décès et allocations pour perte d’emploi) est estimée à 3,47 M€. L’allocation pour perte d’emploi est évaluée à hauteur de 1,12 M€ en raison du non renouvellement de contrats de personnels non titulaires en 2014.
 
-### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p097-t574 pages=97 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -3388,10 +3277,9 @@ Concernant le programme 216, les crédits relevant du titre 3 sont consacrés à
 
 ### PARTENARIATS PUBLIC-PRIVÉ
 
-### AOT-LOA / POLE DE RENSEIGNEMENTS DE LEVALLOIS
-
-<!-- tableau id=p098-t559 pages=98 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
-AOT-LOA / POLE DE RENSEIGNEMENTS DE LEVALLOIS
+<!-- tableau id=p098-t559 pages=98 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Titre** : AOT-LOA / POLE DE RENSEIGNEMENTS DE LEVALLOIS
+- **Unité** : (en millions d’euros)
 
 |  |  | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3410,10 +3298,9 @@ En 2014, les montants ont été ajustés pour tenir compte de l’évolution du 
 <!-- p. 99 -->
 <!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 99 -->
 
-### AOT-LOA / POLE DGGN ISSY-LES-MOULINEAUX
-
-<!-- tableau id=p099-t135 pages=99 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
-AOT-LOA / POLE DGGN ISSY-LES-MOULINEAUX
+<!-- tableau id=p099-t135 pages=99 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Titre** : AOT-LOA / POLE DGGN ISSY-LES-MOULINEAUX
+- **Unité** : (en millions d’euros)
 
 |  |  | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3431,10 +3318,9 @@ L’engagement pluriannuel a été effectué en 2011 pour un montant de 160,55 M
 
 Ici aussi, les montants ont été ajustés en 2014 pour tenir compte de l’évolution du taux de TVA.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p099-t431 pages=99 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p099-t431 pages=99 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur(s) financé(s) | AE PLF 2015 | CP PLF 2015 |
 | --- | --- | --- |
@@ -3448,20 +3334,16 @@ SUBVENTIONS AUX OPÉRATEURS
 <!-- p. 100 -->
 <!-- entete-page: 100 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p100-t170 pages=100 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Évaluation des engagements non couverts par des paiements au 31/12/2014 |
 | --- | --- | --- | --- | --- |
 | 582 816 481 |  | 423 819 296 | 318 575 499 | 687 060 278 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p100-t313 pages=100 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2014 | CP 2015 › CP demandés sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP au-delà de 2017 sur AE antérieures à 2015 |
 | --- | --- | --- | --- | --- |
@@ -3474,10 +3356,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Totaux | 323 472 264 | 34 014 129 | 16 031 407 | 597 065 627 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
-
 <!-- tableau id=p100-t535 pages=100 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
 | CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
@@ -3519,7 +3399,7 @@ S’agissant des AE demandées pour 2015, plus de 90% feront l’objet d’une c
 ### ACTION n° 01 État-major et services centraux
 
 <!-- tableau id=p102-t213 pages=102 -->
-47,6 %
+- **Titre** : 47,6 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -3588,10 +3468,8 @@ Les personnels du ministère des outre-mer sont gérés par le programme CPPI po
 <!-- p. 103 -->
 <!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 103 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p103-t173 pages=103 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3616,7 +3494,7 @@ L’action 1 porte également la subvention versée au conseil national des acti
 ### ACTION n° 03 Système d’information et de communication
 
 <!-- tableau id=p103-t493 pages=103 -->
-6,7 %
+- **Titre** : 6,7 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -3642,7 +3520,7 @@ Les crédits inscrits à l’action 3 du programme « Conduite et pilotage des p
 En fonctionnement, les dépenses d’informatique s’établissent pour 2015 à 38,2 M€ en AE et CP. En incluant les crédits d’investissement (9,6 M€ en AE et en CP), ce poste représente 47,8 M€ en AE et CP.
 
 <!-- tableau id=p104-t187 pages=104 -->
-Ces dépenses sont présentées en briques techniques cohérentes intégrant les crédits de fonctionnement et d’investissement dans le tableau ci-après :
+- **Titre** : Ces dépenses sont présentées en briques techniques cohérentes intégrant les crédits de fonctionnement et d’investissement dans le tableau ci-après :
 
 |  | Titre 3 › AE | Titre 3 › CP | Titre 5 › AE | Titre 5 › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3695,7 +3573,7 @@ Cette rubrique vise à accomplir les missions suivantes :
 ### ACTION n° 04 Action sociale et formation
 
 <!-- tableau id=p105-t236 pages=105 -->
-5,1 %
+- **Titre** : 5,1 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -3709,10 +3587,8 @@ La politique de formation s’inscrit dans une gestion qualitative des ressource
 
 L’ensemble des dispositifs d’action sociale (restauration collective, logement, petite enfance, aide aux séjours, secours et prévention des risques psychosociaux) accompagnent la mise en œuvre des actions de modernisation du ministère, dans un contexte de priorité donnée aux questions de santé et de sécurité au travail.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p105-t513 pages=105 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3730,10 +3606,8 @@ Les crédits de titre 3 de l’action 4 « Action sociale et formation » (36,6 
 <!-- p. 106 -->
 <!-- entete-page: 106 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### 1. Formation, concours et promotion professionnelle (5 M€ en AE et CP)
-
 <!-- tableau id=p106-t138 pages=106 -->
-\1. Formation, concours et promotion professionnelle (5 M€ en AE et CP)
+- **Titre** : 1. Formation, concours et promotion professionnelle (5 M€ en AE et CP)
 
 |  | Inducteur de coût | Nombre (1) | Coût unitaire (2) | Observations | Montant (arrondi, en CP) (3) = (1) x (2) |
 | --- | --- | --- | --- | --- | --- |
@@ -3806,7 +3680,7 @@ Les dépenses du secteur « missions transversales », qui concernent notamment 
 ### ACTION n° 05 Affaires immobilières
 
 <!-- tableau id=p108-t159 pages=108 -->
-12 %
+- **Titre** : 12 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -3845,7 +3719,7 @@ Les crédits de titre 5 de l’action 5 « Affaires immobilières » couvrent le
 - de l’administration centrale : 0,5 M€ d’AE et 8,9 M€ de CP.
 
 <!-- tableau id=p108-t666 pages=108 -->
-La ventilation des crédits d’immobilier de l’administration centrale par types d’opérations est retracée dans le tableau ci-dessous :
+- **Titre** : La ventilation des crédits d’immobilier de l’administration centrale par types d’opérations est retracée dans le tableau ci-dessous :
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -3868,7 +3742,7 @@ Il disposera, dans le courant de l’été 2015, d’une nouvelle implantation (
 ### ACTION n° 06 Affaires juridiques et contentieuses
 
 <!-- tableau id=p109-t326 pages=109 -->
-10,8 %
+- **Titre** : 10,8 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -3888,10 +3762,8 @@ Ces crédits permettent de financer deux catégories de dépenses :
 
 - la protection juridique des fonctionnaires, dont 95 % des dépenses concernent des policiers.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p109-t579 pages=109 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3950,7 +3822,7 @@ Le plan d’action évoqué plus haut prévoit aussi des mesures spécifiques po
 ### ACTION n° 08 Immigration, asile et intégration
 
 <!-- tableau id=p111-t159 pages=111 -->
-5,5 %
+- **Titre** : 5,5 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -3969,7 +3841,7 @@ L’action 08 « Immigration, asile et intégration », qui regroupe les effecti
 - 14 personnels techniques. ACTION n° 09 Sécurité et éducation routières
 
 <!-- tableau id=p111-t392 pages=111 -->
-12,4 %
+- **Titre** : 12,4 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -3994,10 +3866,9 @@ L’action 09 « Sécurité et éducation routières », qui regroupe les effect
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p112-t234 pages=112 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p112-t234 pages=112 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4009,10 +3880,8 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p112-t428 pages=112 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT rémunérés par ce programme | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2014 › ETPT rémunérés par ce programme | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2015 › ETPT rémunérés par ce programme | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › sous l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › hors l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4025,10 +3894,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 
 (1)  La réalisation 2013 reprend la présentation du RAP 2013. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p112-t609 pages=112 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -4095,10 +3962,9 @@ Le nouveau contrat d’objectifs et de performance pour la période 2014-2016 es
 
 La lettre de mission du directeur du CNAPS, en accord avec les objectifs du contrat d’objectifs et de performance, a été signée par l’autorité de tutelle le 7 juillet 2014 ; elle fixe le cadre d’évolution du Conseil national des activités privées de sécurité pour l’année à venir.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p114-t478 pages=114 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p114-t478 pages=114 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4115,7 +3981,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET PRÉVISIONNEL 2014 DE L’OPÉRATEUR
 
 <!-- tableau id=p115-t155 pages=115 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2013 (1) | Budget prévisionnel 2014 | Produits | Compte financier 2013 (1) | Budget prévisionnel 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -4132,7 +3998,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p115-t345 pages=115 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2013 (1) | Budget prévisionnel 2014 | Ressources | Compte financier 2013 (1) | Budget prévisionnel 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -4148,8 +4014,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2014 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p115-t553 pages=115 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p115-t553 pages=115 -->
+- **Titre** : Avertissement : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 |  | Destination | Personnel Fonctionnement | Personnel Fonctionnement | Personnel Fonctionnement | Personnel Fonctionnement |  | Intervention | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4244,7 +4111,9 @@ P 138 Emploi outre-mer
 
 Les déversements externes (impliquant deux programmes différents au sein du ministère de l’intérieur) et les déversements extérieurs (impliquant d’autres ministères) sont matérialisés par un trait épais. La flèche rouge épaisse « entrante » formalise ici le déversement dont bénéficie le programme 216. En effet, l’activité du programme 309 « Entretien des bâtiments de l’État » du ministère de l’économie et des finances, contribue à l’action du programme 216. La flèche noire épaisse « sortante » formalise ici les 11 déversements dont le programme 216 est à l’origine. En effet, l’activité du programme 216 concourt à l’action des deux autres programmes de la mission AGTE, des quatre programmes de la mission « Sécurités », du programme 122  de la mission « Relations avec les collectivités territoriales » et des deux programmes de la mission « Immigration, asile et intégration », ainsi qu’à l’activité des deux programmes de la mission « Outre-mer ». PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-<!-- tableau id=p117-t389 pages=117 unite="(en milliers d’euros)" -->
+<!-- tableau id=p117-t389 pages=117 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - État-major et services centraux | 343 157 |  | -343 157 | 0 | -100 % |
@@ -4256,10 +4125,12 @@ Les déversements externes (impliquant deux programmes différents au sein du mi
 | 09 - Sécurité et éducation routières | 89 317 |  | -89 317 | 0 | -100 % |
 | Total | 765 452 |  | -765 452 | 0 | -100 % |
 
-* Les données de ventilation sont alimentées par CHORUS.
+- **Note** : * Les données de ventilation sont alimentées par CHORUS.
 <!-- /tableau -->
 
-<!-- tableau id=p117-t573 pages=117 unite="(en milliers d’euros)" -->
+<!-- tableau id=p117-t573 pages=117 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) | \+765 452 |
@@ -4282,7 +4153,9 @@ Les déversements externes (impliquant deux programmes différents au sein du mi
 <!-- p. 118 -->
 <!-- entete-page: 118 Conduite et pilotage des politiques de l’intérieur Programme n° 216 ANALYSE DES COÛTS PLF 2015 -->
 
-<!-- tableau id=p118-t123 pages=118 unite="(en milliers d’euros)" -->
+<!-- tableau id=p118-t123 pages=118 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |  |
 | --- | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) | \+765 452 |  |
@@ -4296,10 +4169,8 @@ Les déversements externes (impliquant deux programmes différents au sein du mi
 
 ### OBSERVATIONS
 
-### INTERDÉPENDANCES DU PROGRAMME DE SOUTIEN
-
 <!-- tableau id=p118-t314 pages=118 -->
-INTERDÉPENDANCES DU PROGRAMME DE SOUTIEN
+- **Titre** : INTERDÉPENDANCES DU PROGRAMME DE SOUTIEN
 
 |  |  |
 | --- | --- |
@@ -4308,10 +4179,8 @@ INTERDÉPENDANCES DU PROGRAMME DE SOUTIEN
 | Programmes partenaires d’autres ministères | OUI |
 <!-- /tableau -->
 
-### OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
-
 <!-- tableau id=p118-t399 pages=118 -->
-OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
+- **Titre** : OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
 
 | Objet | Nombre | Observation |
 | --- | --- | --- |

@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: le leasing social s’est toujours accompagné du bonus. Sources : SDES (RSVERO) ; ASP -->
 
 L A B T A D A
 

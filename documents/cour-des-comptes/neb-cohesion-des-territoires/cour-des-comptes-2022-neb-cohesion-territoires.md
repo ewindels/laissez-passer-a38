@@ -271,10 +271,8 @@ Source : Cour des comptes
 
 Les crédits inscrits en loi de finances initiale pour 2022 s’élèvent à 17,295 Md€ en autorisation d’engagement et 17,184 Md€ en crédits de paiement soit une hausse de 9 % en AE et 7,8 % en CP.
 
-###### Tableau n° 1 : crédits ouverts en LFI 2021 et 2022 (en M€)
-
 <!-- tableau id=p013-t334 pages=13 -->
-Tableau n° 1 : crédits ouverts en LFI 2021 et 2022 (en M€)
+- **Titre** : Tableau n° 1 : crédits ouverts en LFI 2021 et 2022 (en M€)
 
 |  | LFI 2021 › AE | LFI 2021 › CP | LFI 2022 › AE | LFI 2022 › CP |
 | --- | --- | --- | --- | --- |
@@ -285,9 +283,9 @@ Tableau n° 1 : crédits ouverts en LFI 2021 et 2022 (en M€)
 | 162 | 41 | 40 | 98 | 92 |
 | 177 | 2 175 | 2 200 | 2 786 | 2677 |
 | Mission | 15 866 | 15 946 | 17 295 | 17 184 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données Chorus
+- **Source** : Cour des comptes d’après données Chorus
+<!-- /tableau -->
 
 Les crédits du programme 109 augmentent de 5,2 % en AE et CP (+ 640 M€) par rapport à la LFI 2021, intégrant principalement l’augmentation de la subvention de l’État au Fnal conjointement à la fin de la contribution d’Action Logement. Ils s’établissent à 13 079 M€, en hausse par rapport à l’exécution de 2021 (12 438 M€ en AE et 12 437 M€ en CP).
 
@@ -418,10 +416,8 @@ Cette sous-budgétisation était liée à une construction historiquement mal ca
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
-###### Tableau n° 2 : détail des ouvertures de crédits en cours de gestion entre 2017 et 2021 sur le programme 177
-
 <!-- tableau id=p018-t123 pages=18 -->
-Tableau n° 2 : détail des ouvertures de crédits en cours de gestion entre 2017 et 2021 sur le programme 177
+- **Titre** : Tableau n° 2 : détail des ouvertures de crédits en cours de gestion entre 2017 et 2021 sur le programme 177
 
 | Programme 177 | Crédits prévus en LFI (en AE) | Ouvertures en cours de gestion | TOTAL (en M€) |
 | --- | --- | --- | --- |
@@ -431,9 +427,9 @@ Tableau n° 2 : détail des ouvertures de crédits en cours de gestion entre 201
 | 2020 | 1965 | 449.9 | 2165 |
 | 2021 | 2174 | 700 | 2874 |
 | 2022 | 2786 | 234,33 | 3020,33 |
-<!-- /tableau -->
 
-Source : Cour des Comptes
+- **Source** : Cour des Comptes
+<!-- /tableau -->
 
 La LFI pour 2022 consolide pour la première fois les moyens complémentaires alloués en cours de gestion en 2021. La sincérité de cette programmation est la contrepartie de deux engagements de la Dihal :
 
@@ -469,10 +465,8 @@ Alors que les programmes 109, 147 et 177 sont exécutés de manière globalement
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
 
-###### Tableau n° 3 : part des crédits ouverts en loi de finances initiale (en M€)
-
 <!-- tableau id=p020-t110 pages=20 -->
-Tableau n° 3 : part des crédits ouverts en loi de finances initiale (en M€)
+- **Titre** : Tableau n° 3 : part des crédits ouverts en loi de finances initiale (en M€)
 
 | Mission Cohésion des territoires |  | LFI | Total crédits ouverts | Part LFI |
 | --- | --- | --- | --- | --- |
@@ -490,9 +484,9 @@ Tableau n° 3 : part des crédits ouverts en loi de finances initiale (en M€)
 | › 177 | CP | 2 677,49 | 2 939,51 | 91% |
 |  | AE | 17 295,37 | 18 681,34 | 93% |
 | Total mission | CP | 17 183,68 | 18 826,85 | 91% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données Chorus
+- **Source** : Cour des comptes d’après données Chorus
+<!-- /tableau -->
 
 Les programmes 109 et 147 ont connu des exécutions conformes à la loi de finance initiale. C’est particulièrement notable pour le programme 109, qui a fait l’objet de revalorisations anticipées de plusieurs aides en cours d’année pour un montant de 169 M€. Ces mesures, qui n’avaient pas été anticipées en LFI, ont pu être mises en œuvre sous plafond.
 
@@ -699,10 +693,8 @@ Un décret d’avance a été pris le 7 avril 2022 puis deux lois de finances re
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
-###### Tableau n° 4 : détail par programme des ouvertures et annulation de crédits en LFR1 et LFR 2 en 2022 (en M€)
-
 <!-- tableau id=p027-t133 pages=27 -->
-Tableau n° 4 : détail par programme des ouvertures et annulation de crédits en LFR1 et LFR 2 en 2022 (en M€)
+- **Titre** : Tableau n° 4 : détail par programme des ouvertures et annulation de crédits en LFR1 et LFR 2 en 2022 (en M€)
 
 | Mission › Programmes | En AE › LFR1 | En CP › LFR1 | En AE › LFR2 | En CP › LFR2 |
 | --- | --- | --- | --- | --- |
@@ -713,9 +705,9 @@ Tableau n° 4 : détail par programme des ouvertures et annulation de crédits e
 | 162 | 2,17 | 2,17 | -3,94 | -4,24 |
 | 177 | 134,33 | 134,33 | 0 | 0 |
 | Total général | 229,61 | 214,61 | 31,2 | 16,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données Chorus
+- **Source** : Cour des comptes, d’après données Chorus
+<!-- /tableau -->
 
 Sur le programme 109, la LFR1 a ouvert 38,5 M€ en AE et CP afin de reconstituer des marges de manœuvre pour le programme, à la suite de la diminution de la réserve par décret d’avance au mois d’avril 2022.
 
@@ -744,10 +736,8 @@ Sur le programme 147, le dispositif des quartiers d’été a été reconduit et
 
 L’exercice 2022 est le deuxième et en principe le dernier à porter des engagements au titre du plan de relance. Les transferts représentent 236,56 M€ en AE et 257 M€ en CP au total.
 
-###### Tableau n° 5 : transferts effectués au titre du plan de relance vers la mission Cohésion des territoires (en M€)
-
 <!-- tableau id=p028-t434 pages=28 -->
-Tableau n° 5 : transferts effectués au titre du plan de relance vers la mission Cohésion des territoires (en M€)
+- **Titre** : Tableau n° 5 : transferts effectués au titre du plan de relance vers la mission Cohésion des territoires (en M€)
 
 | Programme d’origine › Programme de destination | 362 « Écologie » › AE | 362 « Écologie » › CP | 364 « Cohésion » › AE | 364 « Cohésion » › CP |
 | --- | --- | --- | --- | --- |
@@ -756,9 +746,9 @@ Tableau n° 5 : transferts effectués au titre du plan de relance vers la missio
 | 162 |  |  | 34,56 | 6,7 |
 | 177 | 8,2 | 8,2 |  |  |
 | Total | 78,2 | 158,2 | 158,36 | 98,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données des ministères gestionnaires
+- **Source** : Cour des comptes, d’après données des ministères gestionnaires
+<!-- /tableau -->
 
 Le programme 112 a reçu des transferts du programme 364 – Cohésion à hauteur de 104,1 M€ en AE et 76,1 M€ en CP, qui ont financé :
 
@@ -978,10 +968,8 @@ Les dépenses d’intervention représentent l’essentiel des dépenses de la m
 
 Le montant des charges à payer au 31 décembre 2022 est de 28,8 M€.
 
-###### Tableau n° 6 : évolution des charges à payer de la mission entre 2019 et 2022 (en M€)
-
 <!-- tableau id=p034-t199 pages=34 -->
-Tableau n° 6 : évolution des charges à payer de la mission entre 2019 et 2022 (en M€)
+- **Titre** : Tableau n° 6 : évolution des charges à payer de la mission entre 2019 et 2022 (en M€)
 
 |  | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- |
@@ -992,9 +980,9 @@ Tableau n° 6 : évolution des charges à payer de la mission entre 2019 et 2022
 | Programme 112 | 8,0 | 1 | 2,6 | 2,4 |
 | Programme 162 | 4,5 | 4,8 | 0,7 | 5,8 |
 | Mission | 21,7 | 22.1 | 28,5 | 28,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les charges à payer du programme 135 s’élèvent à 13,4 M€. Les deux postes de dépenses les plus concernés sont les aides à la pierre et les dépenses liées aux contentieux et commissions de médiation DALO.
 
@@ -1013,10 +1001,8 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
 Au 31 décembre 2022, le montant des restes à payer de la mission s’établit à 3 550 M€.
 
-###### Tableau n° 7 : évolution des restes à payer de la mission depuis 2015 (en M€)
-
 <!-- tableau id=p035-t171 pages=35 -->
-Tableau n° 7 : évolution des restes à payer de la mission depuis 2015 (en M€)
+- **Titre** : Tableau n° 7 : évolution des restes à payer de la mission depuis 2015 (en M€)
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1027,9 +1013,9 @@ Tableau n° 7 : évolution des restes à payer de la mission depuis 2015 (en M�
 | Programme 112 | 461,5 | 408,8 | 516,5 | 428,2 | 381,2 | 338,8 | 347,0 | 390,4 |
 | Programme 162 | 209,1 | 211,5 | 207,7 | 201,2 | 192,3 | 220,5 | 239,6 | 439,7 |
 | Mission | 2678,3 | 2650,4 | 2789,9 | 2680,4 | 2641,9 | 2440,6 | 3156,2 | 3550,0 |
-<!-- /tableau -->
 
-Source : Cour des Comptes
+- **Source** : Cour des Comptes
+<!-- /tableau -->
 
 Les restes à payer du programme 112 sont en augmentation de 44,1 M€, en lien avec la montée en charge de la nouvelle génération de CPER. Ils s’établissent à 390,4 M€. Les restes à payer des CPER 2007-2014 sont résiduels (1,9 M€), ceux de la génération 2015-2020 sont en nette diminution (68,9 M€ contre 178 M€ en 2021).
 
@@ -1052,10 +1038,8 @@ L’augmentation des restes à payer sur l’action 04 - Plans d’investissemen
 
 #### C - Un budget 2023 dont la hausse se poursuit
 
-###### Tableau n° 8 : LFI 2023 : crédits de la mission (en M €)
-
 <!-- tableau id=p036-t182 pages=36 -->
-Tableau n° 8 :  LFI 2023 : crédits de la mission (en M €)
+- **Titre** : Tableau n° 8 :  LFI 2023 : crédits de la mission (en M €)
 
 | En M€ | LFI 2021 › AE | LFI 2021 › CP | Exécution 2021 › AE | Exécution 2021 › CP | LFI 2022 › AE | LFI 2022 › CP | Exécution 2022 › AE | Exécution 2022 › CP | LFI 2023 › AE | LFI 2023 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1066,9 +1050,9 @@ Tableau n° 8 :  LFI 2023 : crédits de la mission (en M €)
 | 162 | 41 | 40 | 87 | 68 | 98 | 92 | 328 | 138 | 86 | 62 |
 | 177 | 2 174 | 2 200 | 2 877 | 2 898 | 2 786 | 2 677 | 2 976 | 2 885 | 2 826 | 2 851 |
 | Mission | 15 866 | 15 946 | 17 622 | 17 151 | 17 295 | 17 184 | 18 279 | 17 884 | 18 013 | 17 924 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 La hausse des crédits consacrés à la mission Cohésion des territoires se poursuit en LFI 2023, avec des crédits en augmentation de 718 M€ en AE et de 740 M€ en CP. Les crédits de la mission, en AE et en CP, ont augmenté de près de 3 Md€ entre 2020 et 2023, soit un peu moins de 20 %, niveau proche de l’exécution 2022.
 
@@ -1241,10 +1225,8 @@ Le programme 112 s’est caractérisé en 2022 par d’importantes évolutions e
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
 
-###### Tableau n° 9 : évolution de l’exécution des dépenses du programme 112 (en €)21
-
 <!-- tableau id=p044-t110 pages=44 -->
-Tableau n° 9 : évolution de l’exécution des dépenses du programme 112 (en €)21
+- **Titre** : Tableau n° 9 : évolution de l’exécution des dépenses du programme 112 (en €)21
 
 |  | Exécution 2021 › AE - HT2 | Exécution 2021 › CP - HT2 | Exécution 2022 | Exécution 2022 |
 | --- | --- | --- | --- | --- |
@@ -1271,9 +1253,9 @@ Tableau n° 9 : évolution de l’exécution des dépenses du programme 112 (en 
 | SCSP de l'ANCT | 61 965 221 | 61 965 221 | 65 084 188 | 65 084 188 |
 | Business France | 4 696 615 | 4 696 615 | 4 685 059 | 4 685 059 |
 | Total | 311 729 414 | 282 475 101 | 410 320 601 | 338 032 265 |
-<!-- /tableau -->
 
-Source : DGCL
+- **Source** : DGCL
+<!-- /tableau -->
 
 [^21]: 21 Les chiffres présentés dans ce tableau sont les chiffres de la DGCL, retraités des annulations d’engagements juridiques. Les totaux présentent des différences avec les cumuls présentés dans la 1ere section de ce rapport, dont les données sont issues de Chorus.
 
@@ -1311,10 +1293,8 @@ Les ressources mobilisées pour ces pactes sur l’action 11 - Fnadt section loc
 
 En 2022, les crédits consacrés aux pactes de développement territoriaux se sont répartis ainsi en programmation initiale :
 
-###### Tableau n° 10 : crédits dédiés aux pactes de développement territoriaux
-
 <!-- tableau id=p046-t307 pages=46 -->
-Tableau n° 10 : crédits dédiés aux pactes de développement territoriaux
+- **Titre** : Tableau n° 10 : crédits dédiés aux pactes de développement territoriaux
 
 | En AE | Délégations initiales | Exécution |
 | --- | --- | --- |
@@ -1323,9 +1303,9 @@ Tableau n° 10 : crédits dédiés aux pactes de développement territoriaux
 | Pacte Sambre-Avesnois-Thiérache | 10 000 000 | 11 595 723 |
 | Maison de la créativité à Toulon | 5 000 000 | 5 000 000 |
 | TOTAL | 46 033 333 | 45 753 144 |
-<!-- /tableau -->
 
-Source : DGCL
+- **Source** : DGCL
+<!-- /tableau -->
 
 Les crédits sont délégués en début d’année aux budgets opérationnels de programme (BOP) régionaux, après constitution d’une réserve de gestion. Les CP, consommés à hauteur de 18,9 M€ en 2022, sont fongibles et peuvent financer des restes à réaliser sur des contrats plus anciens. De plus, certains contrats n’ont été accompagnés d’aucune enveloppe supplémentaire, et doivent émarger sur les crédits des CPER.
 
@@ -1369,10 +1349,8 @@ Le Fnap finance les subventions à la construction de logements sociaux par deux
 
 Comme les années précédentes, les crédits des fonds de concours du Fnap ont été peu consommés en 2022.
 
-###### Tableau n° 11 : exécution des fonds de concours du Fnap en 2022 (en €)
-
 <!-- tableau id=p048-t344 pages=48 -->
-Tableau n° 11 : exécution des fonds de concours du Fnap en 2022 (en €)
+- **Titre** : Tableau n° 11 : exécution des fonds de concours du Fnap en 2022 (en €)
 
 |  | Fdc 479 › AE | Fdc 479 › CP | Fdc 480 › AE | Fdc 480 › CP |
 | --- | --- | --- | --- | --- |
@@ -1382,9 +1360,9 @@ Tableau n° 11 : exécution des fonds de concours du Fnap en 2022 (en €)
 | Total crédits ouverts | 479 457 730 | 750 970 046 | 65 295 820 | 133 414 124 |
 | Consommation2022 | 336 079 445 | 284 790 374 | 43 138 089 | 3 654 200 |
 | Solde | 143 378 285 | 466 179 672 | 22 157 731 | 129 759 924 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données DHUP
+- **Source** : Cour des comptes, d’après données DHUP
+<!-- /tableau -->
 
 En ce qui concerne les autorisations d’engagements, cela est dû à l’écart persistant entre les objectifs de conventionnement de logements sociaux, sur lesquels est basé le budget du Fnap, et les réalisations : en 2022, sur un objectif de 125 000 logements, 95 679 ont été agréés28.De ce fait, seuls 336 M€ d’autorisations d’engagement ont été exécutés sur 479 M€ de crédits ouverts sur le fonds de concours 1-479, dédié aux opérations nouvelles. Sur le fonds de concours 1-480, qui concerne les logements pour les publics les plus fragiles, et en particulier le dispositif des PLAI adaptés, 43 M€ sur 65 M€ ouverts ont été exécutés.
 
@@ -1472,10 +1450,8 @@ La création de 1 514 postes d’adultes-relais supplémentaires avait été ann
 
 La Cour note une sous-budgétisation du dispositif des adultes-relais au regard des objectifs annoncés30 et l’augmentation insuffisante des crédits, qui fait reposer sur la trésorerie de l’ASP la possibilité de procéder à l’ouverture de nouveaux postes.
 
-###### Tableau n° 12 : évolution des dépenses exécutées par thème
-
 <!-- tableau id=p052-t236 pages=52 -->
-Tableau n° 12 : évolution des dépenses exécutées par thème
+- **Titre** : Tableau n° 12 : évolution des dépenses exécutées par thème
 
 | Thème | Consommation 2021 | Consommation2022 | Variation |
 | --- | --- | --- | --- |
@@ -1496,9 +1472,9 @@ Tableau n° 12 : évolution des dépenses exécutées par thème
 | 4-Pilotage, ingénierie, ressources et évaluations | 20 657 250,59 | 20 194 833,03 | -2% |
 | › 4.1- Pilotage, ingénierie, ressources et évaluations | 14 652 931,39 | 14 363 262,31 | -2% |
 | › 4.2-Structures mutualisatrices | 6 004 319,20 | 5 831 570,72 | -3% |
-<!-- /tableau -->
 
-Source : DGCL
+- **Source** : DGCL
+<!-- /tableau -->
 
 [^30]: 30 La direction du budget estime la budgétisation du programme suffisante, mettant en avant le faible écart entre l’exécution et les crédits alloués ainsi que la possibilité pour le responsable de programme d’utiliser la fongibilité en cas de besoin.
 
@@ -1643,7 +1619,7 @@ CP (en M€) LFI 2020 Exécution 2020 LFI 2021 Exécution 2021 * LFI 2022 Exécu
 Allocations et dépenses d’aides sociales 32,00 34,16 34,00 35,12
 
 <!-- tableau id=p058-t163 pages=58 -->
-Action de prévention et accès aux droits 18,36 20,72 18,36 44,33 31,77 49,48
+- **Titre** : Action de prévention et accès aux droits 18,36 20,72 18,36 44,33 31,77 49,48
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1897,15 +1873,15 @@ En 2022, la mission comporte 86 dépenses fiscales à titre principal (85 en 202
 0
 
 <!-- tableau id=p068-t294 pages=68 -->
-P. 162 P. 147 P. 112 P. 177 P. 109 P. 135
+- **Titre** : P. 162 P. 147 P. 112 P. 177 P. 109 P. 135
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses fiscales | 0,00 | 0,26 | 0,77 | 0,02 | 0,06 | 14,68 |
 | Dépenses budgétaires | 0,14 | 0,55 | 0,34 | 2,89 | 13,08 | 0,89 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Après une stabilisation du coût total des dépenses fiscales de la mission à hauteur de 14 Md€ depuis 2016, ce montant progresse depuis 2021 à plus de 15 Md€ en 2022 pour un coût prévisionnel approchant les 16 Md€ en 2023.
 
@@ -1916,19 +1892,17 @@ Sur la base des montants prévisionnels pour 2022 et 2023 dans le Tome 2 des Voi
 
 MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE COHÉSION DES TERRITOIRES
 
-###### Tableau n° 16 : les dix dépenses fiscales les plus couteuses de la mission Cohésion des territoires (en M€)
-
 <!-- tableau id=p069-t132 pages=69 -->
-Tableau n° 16 : les dix dépenses fiscales les plus couteuses de la mission Cohésion des territoires (en M€)
+- **Titre** : Tableau n° 16 : les dix dépenses fiscales les plus couteuses de la mission Cohésion des territoires (en M€)
 
 | Numéro 730213 730223 130201 110261 730216 730210 | Programme 135 135 135 135 135 135 | Catégorie d'impôt Taux de 10 % pour les travaux TVA d’amélioration, de transformation, d’aménagement et d’entretien Taux de 5,5% pour les travaux TVA d'amélioration de la qualité énergétique des locaux à usage d'habitation Déduction des dépenses de réparations IR et d'amélioration Réductions d'impôt sur le revenu en faveur de l'investissement locatif IR intermédiaire (dispositifs DUFLOT et PINEL) Taux de 5,5 % dans le secteur de l’accession sociale à la propriété et dans le secteur du logement locatif social TVA (PLAI), (PLUS) ainsi que pour certains travaux portant sur ces logements ou participant au renouvellement urbain Taux de 10 % dans le secteur du TVA logement locatif social | Catégorie d'impôt Taux de 10 % pour les travaux TVA d’amélioration, de transformation, d’aménagement et d’entretien Taux de 5,5% pour les travaux TVA d'amélioration de la qualité énergétique des locaux à usage d'habitation Déduction des dépenses de réparations IR et d'amélioration Réductions d'impôt sur le revenu en faveur de l'investissement locatif IR intermédiaire (dispositifs DUFLOT et PINEL) Taux de 5,5 % dans le secteur de l’accession sociale à la propriété et dans le secteur du logement locatif social TVA (PLAI), (PLUS) ainsi que pour certains travaux portant sur ces logements ou participant au renouvellement urbain Taux de 10 % dans le secteur du TVA logement locatif social | Réalisation 2018 3 300 1 150 1 840 555 1 460 950 | Réalisation 2019 3 390 1 235 1 650 745 1 160 1 190 | Réalisation 2020 3 330 1 310 1 700 966 1 035 885 | Réalisation 2021 3 990 1 760 1 700 1 117 1 135 990 | Prévision 2022 4 330 1 910 1 700 1 378 1 135 990 | Prévision 2023 4 540 2 000 1 700 1 516 1 135 990 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 210313 | 135 | IR et IS | Crédits d'impôt "Prêt à taux zéro" et "Prêt à taux zéro renforcé PTZ+" Exonération des organismes d'HLM et des offices publics d'aménagement et de construction | 899 | 1 062 | 1 135 | 1 107 | 878 | 779 |
 | 300102 | 135 | IS |  | 1 250 | 1 145 | 960 | 1 075 | 860 | 800 |
 | 220104 110251 | 112 135 | IR et IS IR | Exonération d’impôt sur les bénéfices pour les entreprises créées ou reprises dans les ZRR Réduction d'impôt sur le revenu : Dispositif SCELLIER TOTAL | 144 748 | 178 690 12 445 | 223 551 12 095 | 236 360 13 470 | 294 264 13 739 | 294 200 13 954 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données Voies et moyens Tome II annexés aux PLF 2020 à 2023 (En M€)
+- **Source** : Cour des comptes d’après les données Voies et moyens Tome II annexés aux PLF 2020 à 2023 (En M€)
+<!-- /tableau -->
 
 #### B - Les dispositifs fiscaux ayant fait l’objet de suppressions ou de modifications en 2022
 
@@ -1972,10 +1946,8 @@ Pour chaque dépense fiscale chiffrée, la fiabilité de l’estimation est pré
 
 MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE COHÉSION DES TERRITOIRES
 
-###### Tableau n° 17 : dépenses fiscales avec l’indice de fiabilité « Ordre de grandeur »
-
 <!-- tableau id=p071-t118 pages=71 -->
-Tableau n° 17 : dépenses fiscales avec l’indice de fiabilité « Ordre de grandeur »
+- **Titre** : Tableau n° 17 : dépenses fiscales avec l’indice de fiabilité « Ordre de grandeur »
 
 |  | Numéro Programme | Catégorie d'impôt | Fiabilité | Méthode de chiffrage | Prévision 2022 (M€) |
 | --- | --- | --- | --- | --- | --- |
@@ -2001,9 +1973,9 @@ Tableau n° 17 : dépenses fiscales avec l’indice de fiabilité « Ordre de gr
 | › 180309 | 135 | IR | Ordre de grandeur | taxable à partir de données déclaratives fiscales | 3 |
 | › 130217 | 135 | IR | Ordre de grandeur | Simulation Reconstitution de base taxable à partir de données autres que fiscales TOTAL | 2 |
 | 130209 120203 | 135 177 | IR IR | Ordre de grandeur Ordre de grandeur |  | 1 24 2 751 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données Voies et moyens Tome II PLF 2023 (En M€) Légende : " ε " montant inférieur à 0,5 M€.
+- **Source** : Cour des comptes d’après les données Voies et moyens Tome II PLF 2023 (En M€) Légende : " ε " montant inférieur à 0,5 M€.
+<!-- /tableau -->
 
 La direction de la législation fiscale (DLF)41 précise que si dans certains cas le coût d’une grande partie des dépenses fiscales peut être simulé ou reconstitué à partir de données issues des déclarations fiscales, pour d’autres, l’administration fiscale ne dispose pas de données, ou seulement de données permettant seulement de fournir un ordre de grandeur du coût. Dans ce cas, en l’absence d’obligations déclaratives, la DLF sollicite les autres administrations pour reconstituer les coûts à partir de données autres que fiscales lorsque ces dernières sont disponibles et suffisamment fiables. Lorsqu’aucune donnée disponible ne permet de procéder à une estimation ou à une simulation du coût de la dépense ou lorsque la fiabilité de ces données est insuffisante pour y procéder, le coût de la dépense fiscale est indiqué comme « non chiffrable ». Pour la mission, 17 dépenses fiscales sont « non chiffrables » (cf. tableau ci-après).
 
@@ -2025,10 +1997,8 @@ Dans sa communication précitée à la commission des finances de l’Assemblée
 
 MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE COHÉSION DES TERRITOIRES
 
-###### Tableau n° 18 : dépenses fiscales « non chiffrables »
-
 <!-- tableau id=p073-t118 pages=73 -->
-Tableau n° 18 :  dépenses fiscales « non chiffrables »
+- **Titre** : Tableau n° 18 :  dépenses fiscales « non chiffrables »
 
 |  | Numéro Programme | Catégorie d'impôt | Création | Dernière modification | Fin du fait générateur | Fin d'incidence budgétaire |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2048,9 +2018,9 @@ Tableau n° 18 :  dépenses fiscales « non chiffrables »
 | › 530101 | 135 | Droits d'enregistrement et de timbre | 1963 | 2014 | Non borné | Non borné |
 | › 530202 | 135 | Droits d'enregistrement et de timbre | 1982 | 1996 | Non borné | Non borné |
 | 570202 | 135 | Droits d'enregistrement et de timbre | 1963 | 2006 | Non borné | Non borné |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données Voies et moyens Tome II PLF 2023 (En M€)
+- **Source** : Cour des comptes d’après les données Voies et moyens Tome II PLF 2023 (En M€)
+<!-- /tableau -->
 
 ###### 2 - Près de 12 Md€ de dépenses fiscales non bornées dans le temps
 
@@ -2059,10 +2029,8 @@ Un autre point de fragilité des dépenses fiscales est l’absence de bornage d
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
 
-###### Tableau n° 19 : dépenses fiscales « non bornées » dans le temps
-
 <!-- tableau id=p074-t109 pages=74 -->
-Tableau n° 19 : dépenses fiscales « non bornées » dans le temps
+- **Titre** : Tableau n° 19 : dépenses fiscales « non bornées » dans le temps
 
 | Numéro | Programme | Catégorie d'impôt | Année création | Dernière modification | Fin du fait générateur | Fin d'incidence budgétaire | Prévision 2022 (M€) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2104,9 +2072,9 @@ Tableau n° 19 : dépenses fiscales « non bornées » dans le temps
 | 110266 | 147 |  | 2019 | 2021 | Non borné | Non borné | 8 |
 | 120203 | 177 |  | 1939 | 2016 | Non borné | Non borné | 24 |
 |  |  |  |  |  |  | TOTAL | 11 885 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données Voies et moyens Tome II PLF 2023 (En M€) Légende :" - " (tiret) aucun effet budgétaire, " ε " montant inférieur à 0,5 M€, " nc " montant non calculé
+- **Source** : Cour des comptes d’après les données Voies et moyens Tome II PLF 2023 (En M€) Légende :" - " (tiret) aucun effet budgétaire, " ε " montant inférieur à 0,5 M€, " nc " montant non calculé
+<!-- /tableau -->
 
 La DLF précise que le bornage dans le temps des dépenses fiscales avait pour principal objectif de permettre au Gouvernement d’établir pour la période 2020-2023 un programme d’évaluation des dépenses fiscales, en assurant que ces évaluations interviennent en temps utile afin de permettre au Parlement de se prononcer sur l’opportunité de proroger les dispositifs arrivant à échéance. Cette limite temporelle inciterait à évaluer ces dépenses a minima à échéance pour proposer leur renouvellement au Parlement.
 
@@ -2155,10 +2123,8 @@ Néanmoins, la suppression du dispositif Censi-Bouvard à compter du 1er janvier
 
 MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE COHÉSION DES TERRITOIRES
 
-###### Tableau n° 20 : programme d'évaluation des dépenses fiscales 2020-2023 mission Cohésion des territoires
-
 <!-- tableau id=p077-t132 pages=77 -->
-Tableau n° 20 : programme d'évaluation des dépenses fiscales 2020-2023 mission Cohésion des territoires
+- **Titre** : Tableau n° 20 : programme d'évaluation des dépenses fiscales 2020-2023 mission Cohésion des territoires
 
 | Année d'évaluation Évaluations à conduire Dépenses fiscales concernées 1/ Régimes zonés fiscaux : zones de revitalisation rurale (ZRR), zones franches urbaines de troisième génération (ZFU), zones d'aide à finalité régionale (ZAFR), bassins d'emploi à redynamiser (BER), bassins urbains à dynamiser (BUD), zones de développement prioritaire (ZDP), quartiers prioritaires de la politique de la ville (QPV). 220102, 220104, 230602, 230606, 230609, 040101, 040112, 050106, 050112, 090101, 090111, 090113 2/ Crédit d'impôt pour l'investissement en Corse (CIIC). 210305 2022 2023 Programme d'évaluation des dépenses fiscales 2020-2023 2020 Dépenses fiscales actuellement bornées dans le temps : 2021 |  |  |
 | --- | --- | --- |
@@ -2166,9 +2132,9 @@ Tableau n° 20 : programme d'évaluation des dépenses fiscales 2020-2023 missio
 |  | 2/ Évaluation des crédits d'impôt PTZ+ et éco-PTZ 210313, 210321 Dépenses fiscales actuellement bornées dans le temps : 2/ Régimes fiscaux zonés : exonérations d'impôts locaux 040109, 050110, dans les QPV 090109 Dépenses fiscales actuellement non bornées dans le temps : |  |
 |  | 11/Taux réduits de TVA (5,5% et 10%) pour le logement social (opérations de construction et livraisons) les 730210, 730222, logements en accession sociale à la propriété dans les 730216 zones faisant l'objet de la politique de la ville Dépenses fiscales actuellement non bornées dans le temps : |  |
 |  | 4/ Taux à 5,5% sur les travaux de rénovation énergétique | 730223 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les réponses transmises par la DLF
+- **Source** : Cour des comptes d’après les réponses transmises par la DLF
+<!-- /tableau -->
 
 La DLF précise que les rapports d’évaluation prévus en 2023 et non encore remis à ce jour sont les suivants :
 
@@ -2246,10 +2212,8 @@ Tous les opérateurs de la mission ont le statut d’établissement public admin
 
 MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE COHÉSION DES TERRITOIRES
 
-###### Tableau n° 21 : exécution financière 2021 des cinq opérateurs
-
 <!-- tableau id=p081-t119 pages=81 -->
-Tableau n° 21 : exécution financière 2021 des cinq opérateurs
+- **Titre** : Tableau n° 21 : exécution financière 2021 des cinq opérateurs
 
 | Compte financier 2021 | ANCT | CGLLS | Anah | Fnap | Ancols | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2261,16 +2225,14 @@ Tableau n° 21 : exécution financière 2021 des cinq opérateurs
 | Dépenses (En M€) CP | 90,2 | 410,7 | 1 885,6 | 565,8 | 17,3 | 2 969,6 |
 | Trésorerie (En M€) | 50,4 | 651,8 | 744,5 | 116,8 | 9,7 |  |
 | Emplois en ETPT | 330 | 28 | 207 | 0 | 136 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données des comptes financiers 2021
+- **Source** : Cour des comptes d’après les données des comptes financiers 2021
+<!-- /tableau -->
 
 D’après les comptes financiers 2021, les cinq opérateurs de la mission ont principalement des ressources budgétaires à hauteur de 1 680 M€ avec une prédominance pour le financement de l’Anah (1 561 M€). Néanmoins le financement par des taxes affectées est notable puisque d’une part les montants sont conséquents (1 036 M€) et d’autre part la CGLLS et l’Ancols ne sont financées que par des taxes affectées. En ce qui concerne le volet dépenses, les dépenses de l’Anah concentre 66 % des dépenses de l’ensemble des opérateurs de la mission.
 
-###### Tableau n° 22 : prévisions d’exécution financière 2022 des cinq opérateurs
-
 <!-- tableau id=p081-t432 pages=81 -->
-Tableau n° 22 : prévisions d’exécution financière 2022 des cinq opérateurs
+- **Titre** : Tableau n° 22 : prévisions d’exécution financière 2022 des cinq opérateurs
 
 | Prévision exécution 2022 | + | ANCT (BR2) | CGLLS (BR2) | Anah (BR2) | Fnap (BR1) | Ancols (BI) | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2281,9 +2243,9 @@ Tableau n° 22 : prévisions d’exécution financière 2022 des cinq opérateur
 | Dépenses | (CP) | 161,9 | 418,9 | 2 787,5 | 537,8 | 18,6 | 3 924,8 |
 | Trésorerie au 31/12/2021 (En M€) |  | 29,2 | 693,9 | 575,8 | 107,9 | 8,2 |  |
 | Emplois en ETPT |  | 357 | 28 | 224 | 0 | 136 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données des budgets initiaux 2022
+- **Source** : Cour des comptes d’après les données des budgets initiaux 2022
+<!-- /tableau -->
 
 Les prévisions d’exécution 202257 des cinq opérateurs confirment les constats fait en exécution 2021 avec pour 2022 une forte progression prévisionnelle des ressources budgétaires pour l’Anah (+ 520 M€). Les ressources des cinq opérateurs augmentent de + 23 % soit + 723 M€ essentiellement par les besoins de financement de l’Anah. Les dépenses en CP croissent corrélativement de + 32 % soit + 955 M€ dont 71 % des dépenses totales sont le fait d’un opérateur, l’Anah.
 
@@ -2321,10 +2283,8 @@ Le compte financier 202258 n’était pas encore disponible à la date de l’in
 
 MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE COHÉSION DES TERRITOIRES
 
-###### Tableau n° 23 : budget de l’Ancols
-
 <!-- tableau id=p083-t119 pages=83 -->
-Tableau n° 23 :  budget de l’Ancols
+- **Titre** : Tableau n° 23 :  budget de l’Ancols
 
 | Ressources (En M€) | Ressources (En M€) | Ressources (En M€) | Compte financier 2021 | Compte financier 2021 | Budget initial 2022 | Budget initial 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2359,9 +2319,9 @@ Tableau n° 23 :  budget de l’Ancols
 |  | 2021 | 2022 |
 | --- | --- | --- |
 | Trésorerie (En M€) | 9,70 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
@@ -2401,10 +2361,8 @@ La CGLLS est un acteur central du financement du logement social, tant par ses m
 
 MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE COHÉSION DES TERRITOIRES
 
-###### Tableau n° 24 : budget de la CGLLS
-
 <!-- tableau id=p085-t119 pages=85 -->
-Tableau n° 24 : budget de la CGLLS
+- **Titre** : Tableau n° 24 : budget de la CGLLS
 
 | Ressources (En M€) |  | Compte financier › 2021 | Budget initial 2022 | Budget initial 2022 |  | Budget rectificatif › 1 2022 |  | Budget rectificatif › 2 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2443,9 +2401,9 @@ Tableau n° 24 : budget de la CGLLS
 |  | 2021 | 2022 |
 | --- | --- | --- |
 | Trésorerie (En M€) | 651,85 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
@@ -2479,10 +2437,8 @@ Dans un récent référé62, la Cour avait adressé deux recommandations :
 
 - « orienter l’attribution d’une partie des aides à la pierre vers la production destinés aux ménages en difficulté, à un niveau de loyer minoré, arrêté conjointement dans chaque territoire par l’État et les collectivités compétentes » : cette recommandation n’a pas été mise en œuvre.
 
-###### Tableau n° 25 : budget du Fnap
-
 <!-- tableau id=p087-t375 pages=87 -->
-Tableau n° 25 : budget du Fnap
+- **Titre** : Tableau n° 25 : budget du Fnap
 
 | Ressources (En M€) | Compte financier 2021 | Budget initial 2022 | Budget rectificatif 1 2022 |
 | --- | --- | --- | --- |
@@ -2529,9 +2485,9 @@ Tableau n° 25 : budget du Fnap
 |  | 2021 | 2022 |
 | --- | --- | --- |
 | Trésorerie (En M€) | 116,81 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 #### E - L’Agence nationale pour la cohésion des territoires (ANCT)
 
@@ -2569,10 +2525,8 @@ Le compte financier 2022 n’était pas encore disponible à la date de l’inst
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
 
-###### Tableau n° 26 : b de l’ANCT
-
 <!-- tableau id=p090-t110 pages=90 -->
-Tableau n° 26 : b de l’ANCT
+- **Titre** : Tableau n° 26 : b de l’ANCT
 
 | Ressources (En M€) | Compte financier 2021 | Budget initial 2022 | Budget rectificatif 1 2022 | Budget rectificatif 2 2022 |
 | --- | --- | --- | --- | --- |
@@ -2604,7 +2558,7 @@ Tableau n° 26 : b de l’ANCT
 <!-- entete-page: 91 -->
 
 <!-- tableau id=p091-t095 pages=91 -->
-MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE COHÉSION DES TERRITOIRES
+- **Titre** : MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE COHÉSION DES TERRITOIRES
 
 | Ressources (En M€) | Compte financier 2021 | Budget initial 2022 | Budget rectificatif 1 2022 | Budget rectificatif 2 2022 |
 | --- | --- | --- | --- | --- |
@@ -2639,9 +2593,9 @@ MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE COHÉSION DES TERRITOIRES
 |  | 2021 | 2022 |
 | --- | --- | --- |
 | Trésorerie (En M€) | 50,38 | 19,464 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 [^64]: 64 Prévision de la trésorerie au 31 décembre 2022 lors du budget rectificatif n°2
 
@@ -2689,10 +2643,8 @@ MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE COHÉSION DES TERRITOIRES
 
 les prévisions d’exécution65 des recettes des enchères des « quotas de carbone » pour l’État français s’élèverait en 2022 à un montant très proche de 1 868 M€.
 
-###### Tableau n° 27 : gestion des recettes issues de la mise aux enchères des « quotas carbone »
-
 <!-- tableau id=p093-t180 pages=93 -->
-Tableau n° 27 :  gestion des recettes issues de la mise aux enchères des « quotas carbone »
+- **Titre** : Tableau n° 27 :  gestion des recettes issues de la mise aux enchères des « quotas carbone »
 
 | (En M€) | Recettes France | Plafond | Reversement Budget général |
 | --- | --- | --- | --- |
@@ -2700,9 +2652,9 @@ Tableau n° 27 :  gestion des recettes issues de la mise aux enchères des « qu
 | 2020 | 728,12 | 420,00 | 308,12 |
 | 2021 | 1 469,06 | 420,00 | 1 049,06 |
 | 2022 | 1 868,29 | 481,00 | 1 387,29 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après European Energy Exchange (EEX) EEX EUA Primary Auction Spot - Download
+- **Source** : Cour des comptes d’après European Energy Exchange (EEX) EEX EUA Primary Auction Spot - Download
+<!-- /tableau -->
 
 [^65]: 65 https://www.eex.com/en/market-data/environmental-markets/eua-primary-auction-spot-download
 
@@ -2781,10 +2733,8 @@ L’objectif des ministères de tutelle est de concrétiser cet exercice dans le
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
 
-###### Tableau n° 28 : budget de l’Anah
-
 <!-- tableau id=p096-t110 pages=96 -->
-Tableau n° 28 :  budget de l’Anah
+- **Titre** : Tableau n° 28 :  budget de l’Anah
 
 | Ressources (En M€) | Compte financier 2021 | Budget initial 2022 | Budget rectificatif 1 2022 | Budget rectificatif 2 2022 |
 | --- | --- | --- | --- | --- |
@@ -2826,7 +2776,7 @@ Tableau n° 28 :  budget de l’Anah
 <!-- entete-page: 97 -->
 
 <!-- tableau id=p097-t115 pages=97 -->
-MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE COHÉSION DES TERRITOIRES
+- **Titre** : MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE COHÉSION DES TERRITOIRES
 
 |  |  | Compte financier 2021 | Budget initial 2022 | Budget rectificatif 1 2022 | Budget rectificatif 2 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -2837,9 +2787,9 @@ MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE COHÉSION DES TERRITOIRES
 |  | 2021 | 2022 |
 | --- | --- | --- |
 | Trésorerie (En M€) | 744,50 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ### III - Les fonds sans personnalité juridique
 
@@ -2872,10 +2822,8 @@ Ces fonds peuvent être regroupés en trois catégories.
 
 - le FCAC, abrité par la Caisse centrale de réassurance (CCR), qui constitue à la fois un fonds de garantie et un fonds d’intervention.
 
-###### Tableau n° 29 : ressources et dépenses des FSPJ de la mission Cohésion des territoires pour l’exercice 2022
-
 <!-- tableau id=p098-t161 pages=98 -->
-Tableau n° 29 : ressources et dépenses des FSPJ de la mission Cohésion des territoires pour l’exercice 2022
+- **Titre** : Tableau n° 29 : ressources et dépenses des FSPJ de la mission Cohésion des territoires pour l’exercice 2022
 
 | Fonds | Recettes | Dépenses |
 | --- | --- | --- |
@@ -2899,10 +2847,8 @@ La consommation du programme 109 pour les APL, dont les crédits sont reversés 
 
 MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE COHÉSION DES TERRITOIRES
 
-###### Tableau n° 30 : évolution des recettes et dépenses du Fnal 2021-2023
-
 <!-- tableau id=p099-t119 pages=99 -->
-Tableau n° 30 : évolution des recettes et dépenses du Fnal 2021-2023
+- **Titre** : Tableau n° 30 : évolution des recettes et dépenses du Fnal 2021-2023
 
 | En M€ | En M€ | En M€ |  | 2021 (exécution) |  | 2022 (exécution) | 2023 (prévisions) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2919,16 +2865,14 @@ Tableau n° 30 : évolution des recettes et dépenses du Fnal 2021-2023
 |  | Dotation budgétaire (réserve levée et y compris crédits votés en LFR) |  | 12 427 |  | 13 070 | 13 362 |  |
 |  | Total ressources |  |  | 16 136 |  | 15 818 | 16 315 |
 |  | Besoin de financement du Fnal (hors dette) |  | - 147 |  | - 97 | 0 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 S’agissant des recettes du Fnal, les contributions employeurs augmentent de 2,6 M€ en 2021 à 2,7 M€ en 2022, évolution tendancielle qui devrait se poursuivre en 2023 avec une prévision de 2,9 M€. La part de l’État est en hausse en 2022 du fait de la fin de la contribution exceptionnelle d’Action Logement et de la rebudgétisation du bénéfice de la taxe sur les plus-values immobilières. Elle va poursuivre son augmentation selon les prévisions budgétaires d’environ 300 M€ par an, pour atteindre 13 798 M€ en 2024, afin d’assurer l’équilibre du fond.
 
-###### Tableau n° 31 : répartition des financeurs du Fnal 2018-2023
-
 <!-- tableau id=p099-t550 pages=99 -->
-Tableau n° 31 : répartition des financeurs du Fnal 2018-2023
+- **Titre** : Tableau n° 31 : répartition des financeurs du Fnal 2018-2023
 
 | Financement des différentes aides | 2018 › M€ | 2018 › % | 2019 › M€ | 2019 › % | 2020 › M€ | 2020 › % | 2021 › M€ | 2021 › % | 2022 › M€ | 2022 › % | 2023 (prévision) › M€ | 2023 (prévision) › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2938,9 +2882,9 @@ Tableau n° 31 : répartition des financeurs du Fnal 2018-2023
 | Taxe sur les plus-values immobilières | 43 | 0.2 | 43 | 0,3 | 43 | 0,3 | 43 | 0,3 |  |  |  |  |
 | Taxe sur les bureaux | 116 | 0.7 | 116 | 0,7 | 116 | 0,7 | 66 | 0,4 | 66 | 0,4 | 66 | 0,4 |
 | TOTAL | 17249 | 100 | 16990 | 100 | 17016 | 100 | 16136 | 100 | 15845 | 100 | 16023 | 100 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Le cadre des finances publiques applicable après 2025 ne permettra plus l’affectation au Fnal de la taxe sur les bureaux (66 M€) et de la cotisation des employeurs pour le financement de l’allocation de logement sociale (près de 3 Md€).
 
@@ -2975,7 +2919,7 @@ En 2022, le montant total des délégations s’élève à 64 M€ (37 M€ d’
 <!-- entete-page: 101 -->
 
 <!-- tableau id=p101-t078 pages=101 -->
-MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE COHÉSION DES TERRITOIRES
+- **Titre** : MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE COHÉSION DES TERRITOIRES
 
 |  |
 | --- |
@@ -3143,7 +3087,7 @@ ANNEXES
 ANNEXES
 
 <!-- tableau id=p111-t086 pages=111 -->
-111
+- **Titre** : 111
 
 | Régime | N° dépense | Impôt | Libellé dépense |
 | --- | --- | --- | --- |
@@ -3257,10 +3201,8 @@ Il est à noter que l’Insee, la DGFiP, le CGDD et la DHUP participent à l’�
 <!-- p. 116 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
 
-##### Annexe n° 5 : suivi des recommandations formulées au titre de l’exécution budgétaire 2021
-
 <!-- tableau id=p116-t153 pages=116 -->
-Annexe n° 5 : suivi des recommandations formulées au titre de l’exécution budgétaire 2021
+- **Titre** : Annexe n° 5 : suivi des recommandations formulées au titre de l’exécution budgétaire 2021
 
 | N° |  | Recommandation formulée au sein de la note d’exécution budgétaire 2021 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3272,7 +3214,7 @@ Annexe n° 5 : suivi des recommandations formulées au titre de l’exécution b
 ANNEXES
 
 <!-- tableau id=p117-t086 pages=117 -->
-117
+- **Titre** : 117
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -3294,7 +3236,7 @@ ANNEXES
 ANNEXES
 
 <!-- tableau id=p119-t086 pages=119 -->
-119
+- **Titre** : 119
 
 |  |  |  | exploitations agricoles ont permis d’élargir les territoires dans lesquels les agriculteurs peuvent bénéficier de financements incitatifs pour les pratiques culturales vertueuses pour l’eau : 80 % du territoire régional est désormais éligible contre 30 % auparavant. La recommandation devient sans objet. |  |
 | --- | --- | --- | --- | --- |
@@ -3344,7 +3286,7 @@ ANNEXES
 ANNEXES
 
 <!-- tableau id=p121-t088 pages=121 -->
-121
+- **Titre** : 121
 
 |  |  |
 | --- | --- |
@@ -3372,7 +3314,7 @@ ANNEXES
 ANNEXES
 
 <!-- tableau id=p123-t086 pages=123 -->
-123
+- **Titre** : 123
 
 |  |  |  | d’étayer suffisamment les propositions présentées dans le projet de loi de finances, ni de dépasser les positions de principe. Pour ces raisons, la recommandation n’est pas mise en œuvre. |  |
 | --- | --- | --- | --- | --- |

@@ -35,7 +35,6 @@ errata: []
 ###### Mai 2026
 
 <!-- p. 3 -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Sommaire
 
@@ -73,7 +72,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- sommaire -->
 - LISTE DES ABRÉVIATIONS — p. 45
@@ -81,7 +79,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Procédures et méthodes
 
@@ -103,7 +100,6 @@ Le présent rapport d’observations définitives est issu d’un contrôle cond
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le contrôle a été effectué par la cinquième chambre de la Cour. Il a été notifié le 6 juin 2025
 
@@ -120,7 +116,6 @@ Le comité du rapport public et des programmes de la Cour des comptes, composé 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 
 <!-- p. 7 -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Synthèse
 
@@ -136,7 +131,6 @@ Pour atteindre les objectifs de massification visant à soutenir activement la r
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le parcours accompagné du dispositif MPR a connu un véritable engouement depuis 2024, et l’assistance à la maîtrise d’ouvrage que constitue Mon Accompagnateur Rénov’ est devenue la clé de voûte du soutien public à la rénovation énergétique des particuliers. Ce dispositif est financé à hauteur de 226 M€ sur trois ans (2024-2026) par le programme relatif aux certificats d’économies d’énergie (CEE), afin de permettre 160 600 accompagnements. Or, dès le 30 juin 2025, 152 000 dossiers avaient déjà été déposés dans le cadre du parcours accompagné, dont 80 000 étaient engagés pour un montant de 120 M€. Le nombre de dossiers déposés à mi-parcours devrait donc consommer a priori la totalité de l’enveloppe de crédits prévue jusqu’en 2026. Face à cet emballement et dans une démarche de régulation budgétaire, le gouvernement a décidé en juin 2025 de suspendre le dépôt de dossiers de demande de subvention puis de le rouvrir le 30 septembre dernier, selon des modalités plus contraignantes et des plafonds de travaux subventionnables abaissés.
 
@@ -147,7 +141,6 @@ Les contrôles a posteriori, certes peu nombreux, conduits en 2024 et durant l�
 Afin de maîtriser le risque de fraude du dispositif Mon Accompagnateur Rénov’, qui a été progressivement sécurisé, et d’assurer un suivi fiable et consolidé du dispositif, la Cour formule trois recommandations.
 
 <!-- p. 9 -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Recommandations
 
@@ -156,7 +149,6 @@ Afin de maîtriser le risque de fraude du dispositif Mon Accompagnateur Rénov�
 \2. Tirer, en 2026, les conséquences du bilan de l’expérimentation d’externalisation des contrôles sur place en cours dans deux départements franciliens, dans l’optique d’un nécessaire renforcement des contrôles (Agence nationale de l’habitat).
 
 <!-- p. 11 -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Introduction
 
@@ -172,7 +164,6 @@ Le dispositif Mon Accompagnateur Rénov’ (MAR) correspond à la prise en charg
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les deux dispositifs, Mon Accompagnateur Rénov’ et MaPrimeRénov’ sont donc distincts, notamment au regard des moyens financiers déployés. Financé par l’État à hauteur de 76,7 M€ (AE) et 22,4 M€ (CP) pour l’exercice budgétaire 2024, Mon Accompagnateur Rénov’ est éligible au dispositif des certificats d’économies d’énergie (CEE)8 pour un financement de 226 M€ sur trois ans (2024-2026). Ces financements sont indépendants de ceux du dispositif MaPrimeRénov’ (3,6 Md€ d’engagements dans le budget initial 2025 de l’ANAH) soutenu par l’État via notamment des crédits budgétaires regroupés depuis le 1er janvier 2025 sur le programme budgétaire 135 – Urbanisme, territoires et amélioration de l’habitat de la mission Cohésion des territoires.
 
@@ -185,7 +176,6 @@ Après avoir décrit comment le dispositif Mon Accompagnateur Rénov’ a été 
 [^8]: 8 Arrêté du 5 juillet 2023 relatif à la création d’un programme dans le cadre du dispositif des certificats d’économies d’énergie. 9 Le Monde, juin 2025. 10 Décret n°2025-956 du 8 septembre 2025 modifiant le décret n°2020-26 du 14 janvier 2020 relatif à la prime de transition énergétique. 11 Loi n°2026-103 du 19 février 2026 de finances pour 2026.
 
 <!-- p. 13 -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 INTRODUCTION
 
@@ -216,7 +206,6 @@ Les chiffres clés
 Sources : ANAH, DGCCRF
 
 <!-- p. 15 -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre I
 
@@ -238,7 +227,6 @@ Seul MaPrimeRénov’ parcours accompagné, destiné aux rénovations d’ampleu
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Rénov’ (voir annexe 1). Ce dispositif n’est donc pas un mécanisme de subventionnement des travaux, mais un module technique d’assistance obligatoire pour les demandeurs effectuant une rénovation énergétique d’ampleur de leur logement, et qui conditionne le versement de l’aide MaPrimeRénov’ parcours accompagné.
 
@@ -256,7 +244,6 @@ Pour réaliser les travaux financés dans le cadre de MaPrimeRénov’ y compris
 
 <!-- p. 17 -->
 <!-- entete-page: UN PLAN AMBITIEUX DE RÉNOVATION ÉNERGÉTIQUE MASSIVE COMPORTANT DES RISQUES D’EXÉCUTION 17 -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Par ailleurs, le ménage peut recourir à un mandataire afin de lui déléguer tout ou partie des actions (démarches administratives, perception de fonds) qu’il doit effectuer, même si ce recours n’est pas obligatoire pour pouvoir bénéficier des subventions. Un accompagnateur rénov’ peut être désigné mandataire administratif et/ou mandataire financier. Si l’accompagnateur rénov’ est mandataire financier sans être mandataire administratif, il perçoit les fonds de l’ANAH à la place de l’usager mais n’a pas accès à son dossier ni à ses informations en ligne.
 
@@ -276,7 +263,6 @@ Ce dispositif vise à :
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La mission d’accompagnement du service public de la performance énergétique de l’habitat est définie par le décret du 22 juillet 202226. Il prévoit que l’accompagnement comprendra la réalisation d’un audit énergétique, un appui à la définition du projet de travaux, mais aussi des prestations renforcées destinées aux situations les plus précaires27. La prestation d’accompagnement est encadrée par un contrat conclu entre le ménage et l’accompagnateur agréé retenu, dont les modalités de résiliation sont prévues par le décret du 21 novembre 2025 renforçant la lutte contre la fraude aux dispositifs d’aides gérés par l’ANAH28.
 
@@ -294,7 +280,6 @@ La création du réseau d’acteurs de l’accompagnement dénommés Mon Accompa
 
 <!-- p. 19 -->
 <!-- entete-page: UN PLAN AMBITIEUX DE RÉNOVATION ÉNERGÉTIQUE MASSIVE COMPORTANT DES RISQUES D’EXÉCUTION 19 -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les structures qui assuraient des missions d’accompagnement avant 2024 qui n’ont pas sollicité cet agrément n’ont plus le droit d’accompagner les ménages sur le dispositif MaPrimeRénov’ parcours accompagné. Selon l’ANAH, cette situation marginale concerne certaines structures spécialisées qui n’ont pas souhaité s’orienter vers le domaine de la rénovation énergétique, mais aussi certaines collectivités locales qui proposaient un accompagnement en régie ayant fait le choix de ne pas poursuivre cette activité puisqu’elle s’est ouverte à de nouveaux acteurs.
 
@@ -308,7 +293,6 @@ Depuis la mise en place au 1er janvier 2024 au sein du dispositif MaPrimeRénov�
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les accompagnements ne remplissant pas les conditions de l’accompagnement obligatoire37, par exemple l’accompagnement par un acteur non agréé, ne permettent pas d’obtenir la prime de transition énergétique MaPrimeRénov’. Entre le 1er janvier 2024 et le 30 juin 2025, sur 147 383 accompagnements ayant conduit à un dépôt de demande de subvention38, 78 676 ont été subventionnés (soit 53 %), dans le cadre du dispositif « MPR parcours accompagné », appuyé sur le dispositif Mon Accompagnateur Rénov’. L’écart entre le nombre de subventions demandées et le nombre de subvention octroyées s’explique principalement par les dossiers en stock (+40 %), qui sont en cours d’instruction ou en attente d’instruction, incluant ceux qui sont suspectés de fraude faisant l’objet de contrôles avancés, les dossiers annulés à la demande de l’usager et les dossiers rejetés (incomplétude du dossier, perte d’agrément de l’accompagnateur rénov’, absence d’intérêt du projet sur le plan économique, social environnemental ou technique).
 
@@ -322,7 +306,6 @@ Pour accroître le nombre de structures agréées, le ministère de la transitio
 
 <!-- p. 21 -->
 <!-- entete-page: UN PLAN AMBITIEUX DE RÉNOVATION ÉNERGÉTIQUE MASSIVE COMPORTANT DES RISQUES D’EXÉCUTION 21 -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les modifications règlementaires successives, chaque année, montrent que les modalités d’agrément des acteurs de Mon Accompagnateur Rénov’, ne sont pas encore stabilisées43, d’autant qu’il doit s’articuler avec les évolutions récurrentes de l’outil de financement MaPrimeRénov’ parcours accompagné, auquel il est adossé.
 
@@ -338,7 +321,6 @@ L’agrément Mon Accompagnateur Rénov’ a été conçu avec une portée natio
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 1 : répartition géographique des accompagnateurs rénov’ référencés sur le territoire national
 
@@ -352,7 +334,6 @@ La gouvernance du dispositif Mon Accompagnateur Rénov’ est liée à son mode 
 
 <!-- p. 23 -->
 <!-- entete-page: UN PLAN AMBITIEUX DE RÉNOVATION ÉNERGÉTIQUE MASSIVE COMPORTANT DES RISQUES D’EXÉCUTION 23 -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 CEE45 spécifique qui a donné lieu à une convention d’accompagnement46 entre l’État, l’ADEME et l’ANAH, d’un côté, en tant que porteurs du dispositif, et les fournisseurs d’énergie contributeurs financiers du programme CEE47.
 
@@ -370,7 +351,6 @@ Les procédures d’agrément des accompagnateurs rénov’ et d’instruction d
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Schéma n° 2 : parcours pour les demandes d’agrément
 
@@ -388,7 +368,6 @@ Si l’accompagnement par l’ANAH des services instructeurs est robuste, il s�
 
 <!-- p. 25 -->
 <!-- entete-page: UN PLAN AMBITIEUX DE RÉNOVATION ÉNERGÉTIQUE MASSIVE COMPORTANT DES RISQUES D’EXÉCUTION 25 -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Accompagnement par l’ANAH des services instructeurs
 
@@ -412,7 +391,6 @@ Ainsi, le déploiement du dispositif se révèle complexe à mettre en œuvre et
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### V - Un contrôle des accompagnateurs à consolider
 
@@ -430,28 +408,23 @@ La doctrine actualisée sur la procédure d’agrément précédemment décrite 
 
 <!-- p. 27 -->
 <!-- entete-page: UN PLAN AMBITIEUX DE RÉNOVATION ÉNERGÉTIQUE MASSIVE COMPORTANT DES RISQUES D’EXÉCUTION 27 -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 1 : procédures d’agréments
 
 <!-- tableau id=p027-t136 pages=27 -->
-Tableau n° 1 : procédures d’agréments
+- **Titre** : Tableau n° 1 : procédures d’agréments
 
 |  | Candidats concernés |  | Procédure appliquée |
 | --- | --- | --- | --- |
 | Collectivités territoriales (communes, départements, régions, EPCI ou syndicats mixtes) |  | Procédure simplifiée (6 pièces requises) |  |
 | › Acteurs historiques (Espaces Conseils France Rénov’, opérateurs d’une opération programmée, opérateurs agréés au titre du code de la construction et de l’habitation, opérateurs habilités ANAH) Nouvel acteur : architectes |  | Procédure dérogatoire (15 pièces requises) |  |
 | › Nouveaux acteurs (auditeurs énergétiques, professionnels certifiés RGE, société de tiers-financement) |  | Procédure complète (26 pièces requises) |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après l’arrêté du 21 décembre 2022 modifié
+- **Source** : Cour des comptes d’après l’arrêté du 21 décembre 2022 modifié
+<!-- /tableau -->
 
 La difficulté rencontrée par les services instructeurs a été de répondre au flux croissant des demandes d’agrément qui a majoritairement concerné de nouveaux acteurs et donc nécessité une instruction plus complète. Depuis l’ouverture de la campagne d’agrément, mi-mai 2023, jusqu’au 31 juillet 2025, 2 264 demandes d’agrément ont été instruites nationalement.
 
-###### Tableau n° 2 : répartition des candidats à l’agrément
-
 <!-- tableau id=p027-t388 pages=27 -->
-Tableau n° 2 : répartition des candidats à l’agrément
+- **Titre** : Tableau n° 2 : répartition des candidats à l’agrément
 
 |  |  |  |
 | --- | --- | --- |
@@ -459,9 +432,9 @@ Tableau n° 2 : répartition des candidats à l’agrément
 | › Nouveaux acteurs : architectes | 40 % |  |
 | ›› Nouveaux acteurs : structures labellisée |  | 77 % |
 | › RGE auditeur énergétique | 37 % |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données de l’ANAH
+- **Source** : Cour des comptes d’après données de l’ANAH
+<!-- /tableau -->
 
 Le risque potentiel ayant été principalement considéré sur ces nouveaux acteurs, les services instructeurs se sont progressivement forgés une doctrine dans le cadre de l’examen de ces dossiers, aidés par une procédure plus encadrée dans un premier temps55 (voir chap. I, III). Comme le précise la direction régionale et interdépartementale de l’hébergement et du logement (DRIHL), cette doctrine fondée sur la procédure allégée précédemment évoquée s’est révélée permissive, en lien avec les objectifs de massification. Les critères de sélection initialement retenus par les services instructeurs ne se sont pas révélés les plus adaptés pour garantir le professionnalisme des accompagnateurs. L’ANAH comme la DRIHL confirment que la qualification « RGE » ne garantit ni la compétence ni la probité des accompagnateurs rénov’. Plusieurs cas de sous-évaluation ou surévaluation de performance énergétique dans le cadre des audits de la situation initiale et/ou projetée du logement ont été constatés par l’ANAH. La création de nouvelles structures d’accompagnement candidates à l’agrément, avec de faibles effectifs, peut, par ailleurs, constituer un critère invitant à la vigilance face à d’éventuels effets d’aubaine.
 
@@ -469,7 +442,6 @@ Le risque potentiel ayant été principalement considéré sur ces nouveaux acte
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Concernant la saisine des directions régionales de l’économie, de l’emploi, du travail et des solidarités (DREETS) ou des enquêteurs en directions départementales de l’emploi, du travail, des solidarités et de la protection des populations (DDETSPP), son caractère facultatif, dans le contexte du plan de charge important des services concernés et des délais impartis, aboutit à ce qu’elle demeure plutôt exceptionnelle. En ne prenant en compte que les 1 700 demandes d’agrément déposées par de nouveaux acteurs, seules 33 d’entre elles ont fait l’objet, selon la DGCCRF, d’un avis rendu par les services de la concurrence, de la consommation et de la répression des fraudes (DCCRF), soit moins de 2 %. Trois de ces avis négatifs n’ont pas été suivis par les services instructeurs de l’ANAH. Au-delà, si la saisine des agents de la répression des fraudes permet de détecter les liens d’intérêts entre entreprises et accompagnateurs, elle ne permet pas de déceler les éventuelles rétrocommissions, telles celles versées à l’accompagnateur par l’entreprise qui s’est vue confier les travaux (voir chap. II, III, B). Pour autant, cette saisine devrait être systématisée dans les procédures d’agréments afin de sécuriser le dispositif. L’ANAH, la DGCCRF, la DHUP et la DGEC souscrivent à la nécessité de renforcer la mobilisation des services de la répression des fraudes selon des modalités en cours de réflexion, tout en évoquant leur nécessaire adéquation aux moyens humains disponibles dans les services déconcentrés.
 
@@ -479,7 +451,6 @@ Il ressort de ces éléments qu’au moment du déploiement du dispositif Mon Ac
 
 <!-- p. 29 -->
 <!-- entete-page: UN PLAN AMBITIEUX DE RÉNOVATION ÉNERGÉTIQUE MASSIVE COMPORTANT DES RISQUES D’EXÉCUTION 29 -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### B - Le renforcement des contrôles de l’agrément et de son accompagnement à l’occasion de l’instruction des demandes d’aides
 
@@ -495,7 +466,6 @@ Des contrôles de second niveau sont, par ailleurs, réalisés par l’ANAH à p
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les DD(ETS)PP peuvent également être consultées postérieurement à la délivrance de l’agrément si les services instructeurs disposent d’éléments susceptibles de conduire leurs agents à des investigations sur les opérateurs signalés.
 
@@ -513,7 +483,6 @@ Afin de lutter contre ces risques, une cellule anti-fraude aux aides publiques, 
 
 <!-- p. 31 -->
 <!-- entete-page: UN PLAN AMBITIEUX DE RÉNOVATION ÉNERGÉTIQUE MASSIVE COMPORTANT DES RISQUES D’EXÉCUTION 31 -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### B - Mon Accompagnateur Rénov’ : des risques spécifiques identifiés dès la création du dispositif
 
@@ -529,7 +498,6 @@ Enfin, l’agrément, conçu avec une portée nationale mais un référencement 
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### ___________________ CONCLUSION ET RECOMMANDATIONS __________________
 
@@ -546,7 +514,6 @@ La Cour formule les recommandations suivantes :
 [^69]: 69 Décret n°2025-956 du 8 septembre 2025 modifiant le décret n°2020-26 du 14 janvier 2020 relatif à la prime de transition énergétique.
 
 <!-- p. 33 -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre II
 
@@ -566,12 +533,9 @@ Le dispositif Mon Accompagnateur Rénov’ est en partie financé par le program
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 3 : barème d’intervention
 
 <!-- tableau id=p034-t136 pages=34 -->
-Tableau n° 3 : barème d’intervention
+- **Titre** : Tableau n° 3 : barème d’intervention
 
 | Catégorie | Type de bénéficiaire | Plafond éligible | % de l’aide financière | Aide maximale |  | Contribution maximale des CEE |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -581,44 +545,39 @@ Tableau n° 3 : barème d’intervention
 | ››› | Supérieur |  | 20 % | 400 € |  |  |
 | ›› Propriétaire bailleur | Conventionné ANAH* |  | 80 % | 1 600 € |  |  |
 
-* Ménages sollicitant le dispositif Loc’Avantages Source : Cour des comptes d’après la convention de mise en œuvre du programme PRO-INFO-55
+- **Note** : * Ménages sollicitant le dispositif Loc’Avantages Source : Cour des comptes d’après la convention de mise en œuvre du programme PRO-INFO-55
 <!-- /tableau -->
 
 En juin 2024, l’ANAH a bénéficié d’un premier appel de fonds au titre des CEE, de 75 M€, et devrait bénéficier d’un nouvel appel de fonds de 100 M€ au deuxième semestre 2025.
 
-###### Tableau n° 4 : budget de l’ANAH – financement du dispositif Mon Accompagnateur Rénov’
-
 <!-- tableau id=p034-t412 pages=34 -->
-Tableau n° 4 : budget de l’ANAH – financement du dispositif Mon Accompagnateur Rénov’
+- **Titre** : Tableau n° 4 : budget de l’ANAH – financement du dispositif Mon Accompagnateur Rénov’
 
 |  | Exercice 2024 | Exercice 2025 (1er semestre) |
 | --- | --- | --- |
 | Autorisations d’engagement (AE) | 76,7 M€ | 52,1 M€ |
 | › Crédits de paiement (CP) | 22,4 M€ | 1,4 M€ |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données de l’ANAH
+- **Source** : Cour des comptes d’après données de l’ANAH
+<!-- /tableau -->
 
 Le budget apparaît en sous-consommation, avec un écart important entre les AE et les CP et seulement 23,8 M€ (22,4 M€ 2024 + 1,4 M€ 1er semestre 2025) de CP cumulés à mi-parcours pour le financement des accompagnateurs rénov’. Ces éléments se recoupent avec les données communiquées lors du comité de pilotage du 26 juin 2025 du programme CEE.
 
 ###### Tableau n° 5 : cumul des crédits engagés et soldés pour la période 2024/2025 (en M€)
 
-###### pour le financement du dispositif Mon Accompagnateur Rénov’
-
 <!-- tableau id=p034-t595 pages=34 -->
-pour le financement du dispositif Mon Accompagnateur Rénov’
+- **Titre** : pour le financement du dispositif Mon Accompagnateur Rénov’
 
 |  | Dossiers engagés | Cumul des engagés au 16/06/2025 | Cumul des soldés au 16/06/2025 en M€ |
 | --- | --- | --- | --- |
 | Situation au 16/06/2025 | 79 882 | 120,5 M€ | 19,8 M€ |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données de l’ANAH
+- **Source** : Cour des comptes d’après données de l’ANAH
+<!-- /tableau -->
 
 On observe un écart de plus de 100 M€ entre les dossiers engagés et payés au titre du financement du dispositif Mon Accompagnateur Rénov’, qui s’explique notamment par la globalisation du versement de la subvention liée à l’accompagnement avec celle liée aux travaux, plus importants et plus longs dans le cadre d’une rénovation d’ampleur, avec pour effet le décalage de son versement dans le temps.
 
 <!-- p. 35 -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN DÉPLOIEMENT AUX EFFETS BUDGÉTAIRES MAL MAITRISÉS ; UNE FRAUDE LIMITÉE D’APRÈS LES SERVICES CHARGÉS DU CONTRÔLE
 
@@ -628,18 +587,16 @@ Si le montant engagé de 120,5 M€ observé à mi-parcours, pour le financement
 
 Une même dynamique s’observe sur le budget global, lié au financement des travaux, consacré au dispositif MaPrimeRénov’ parcours accompagné, avec un nombre de dossiers déposés qui s’accélère au deuxième semestre 2024 et un nombre d’aides accordées qui augmente, mais moins vite en raison de la difficulté, pour les services instructeurs, à traiter le flux des demandes.
 
-###### Tableau n° 6 : dossiers déposés / aides accordées, MPR – parcours accompagné et copropriétés
-
 <!-- tableau id=p035-t374 pages=35 -->
-Tableau n° 6 : dossiers déposés / aides accordées, MPR – parcours accompagné et copropriétés
+- **Titre** : Tableau n° 6 : dossiers déposés / aides accordées, MPR – parcours accompagné et copropriétés
 
 |  | 1er sem. 2024 | 2ème sem. 2024 | 1er sem. 2025 |
 | --- | --- | --- | --- |
 | Nombre de dossiers déposés | 34 826 | 106 183 | 95 036 |
 | Nombre d'aides accordées | 20 463 | 70 911 | 53 283 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données de l’ANAH
+- **Source** : Cour des comptes d’après données de l’ANAH
+<!-- /tableau -->
 
 En cumulé, ce sont ainsi 236 045 dossiers MaPrimeRénov’ parcours accompagné et copropriétés qui ont été déposés au 30 juin 2025 pour 144 657 aides accordées au cours de la même période. Les nouvelles aides accordées pour les travaux d’ampleur réalisés au cours du premier semestre 2025, représentent d’ores et déjà un budget total de plus de 1,5 Md€ sur les 2,8 Md€ prévus pour toute l’année 2025 en faveur des parcours de rénovation d’ampleur MaPrimeRénov’, dans le contexte d’une forte augmentation de la proportion des dossiers restant à instruire. Ainsi, le succès du dispositif MaPrimeRénov’ parcours accompagné et la forte accélération des demandes ne manquent pas de se répercuter sur les services instructeurs et de décaler les effets budgétaires dans le temps compte tenu des délais d’instruction, dans le cadre d’un budget prévisionnel 2025 potentiellement déjà consommé au 30 juin 2025.
 
@@ -649,7 +606,6 @@ Les conditions de la réouverture du dispositif MaPrimeRénov’ parcours accomp
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### B - La connaissance incomplète des coûts liés au dispositif Mon Accompagnateur Rénov’
 
@@ -668,7 +624,6 @@ Ainsi, un an et demi après la mise en œuvre de l’accompagnement obligatoire 
 [^74]: 74 Source ANAH.
 
 <!-- p. 37 -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN DÉPLOIEMENT AUX EFFETS BUDGÉTAIRES MAL MAITRISÉS ; UNE FRAUDE LIMITÉE D’APRÈS LES SERVICES CHARGÉS DU CONTRÔLE
 
@@ -692,7 +647,6 @@ Le nombre limité de signalements concernant le dispositif Mon Accompagnateur R�
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### A - Des signalements limités dans le cadre d’un dispositif Mon Accompagnateur Rénov’ encore récent
 
@@ -707,16 +661,13 @@ Au total, depuis le lancement de Mon Accompagnateur Rénov’, 588 signalements 
 [^75]: 75 Dont 249 427 « mono-gestes » et 91 374 rénovations d’ampleur. 76 La DGCCRF n’est pas en mesure, compte-tenu de son système informatique, d’identifier avec précision l’origine des signalements hors sa plateforme.
 
 <!-- p. 39 -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN DÉPLOIEMENT AUX EFFETS BUDGÉTAIRES MAL MAITRISÉS ; UNE FRAUDE LIMITÉE D’APRÈS LES SERVICES CHARGÉS DU CONTRÔLE
 
 39
 
-###### Tableau n° 7 : taux de signalements sur la plate-forme SignalConso par rapport au nombre de rénovations d’ampleur (janvier 2024 – juillet 2025)
-
 <!-- tableau id=p039-t150 pages=39 -->
-Tableau n° 7 : taux de signalements sur la plate-forme SignalConso par rapport au nombre de rénovations d’ampleur (janvier 2024 – juillet 2025)
+- **Titre** : Tableau n° 7 : taux de signalements sur la plate-forme SignalConso par rapport au nombre de rénovations d’ampleur (janvier 2024 – juillet 2025)
 
 |  | Nombre de rénovations d'ampleur | Nombre de signalements |
 | --- | --- | --- |
@@ -729,9 +680,9 @@ Tableau n° 7 : taux de signalements sur la plate-forme SignalConso par rapport 
 | Taux de signalement région parisienne |  | 3,55 % |
 | Total national | 152 785 | 513 |
 | Taux de signalement national |  | 0,34 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après chiffres ANAH et DGCCRF
+- **Source** : Cour des comptes d’après chiffres ANAH et DGCCRF
+<!-- /tableau -->
 
 Toutefois, la répartition spatiale des signalements peut conduire à nuancer ce constat puisque l’Île-de-France présente un taux de signalements bien supérieur au taux national. La région parisienne totalise près de 296 signalements sur un total de 513 depuis le 1er janvier 2024 soit plus de 57 %.
 
@@ -747,7 +698,6 @@ Les principales fraudes détectées sont conformes aux risques initialement iden
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - défaut d’indépendance des accompagnateurs rénov’: les accompagnateurs ont des liens (d’affaires ou familiaux) avec des entreprises qui réalisent des travaux éventuellement de mauvaise qualité, possiblement surfacturés ou ne fournissent pas un conseil éclairé et impartial en ne conduisant pas de comparaisons de devis ;
 
@@ -770,7 +720,6 @@ Par ailleurs, l’analyse des liens d’intérêts entre accompagnateurs rénov�
 [^78]: 78 L’enquête pour l’année 2025 est encore en cours et les chiffres ne sont pas disponibles à la date de rédaction du présent rapport.
 
 <!-- p. 41 -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN DÉPLOIEMENT AUX EFFETS BUDGÉTAIRES MAL MAITRISÉS ; UNE FRAUDE LIMITÉE D’APRÈS LES SERVICES CHARGÉS DU CONTRÔLE
 
@@ -802,7 +751,6 @@ Les services (DGCCRF et ANAH) se heurtent à la difficulté à rassembler des é
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La faiblesse des sanctions pourrait s’expliquer par les difficultés techniques à rassembler des preuves mais aussi par le fait que 2024 constituait l’année de lancement du programme Mon Accompagnateur Rénov’ et que la DGCCRF à ce stade ne dispose pas de pouvoirs de sanctions administratives. Si cette dernière peut mobiliser le levier des poursuites pénales, ces procédures sont nettement plus longues.
 
@@ -839,7 +787,6 @@ Ces dispositions amélioreront les outils à disposition du service de répressi
 [^80]: 80 Sous réserve de travaux techniques à conduire entre les services informatiques de la DGCCRF et de la DGFiP.
 
 <!-- p. 43 -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN DÉPLOIEMENT AUX EFFETS BUDGÉTAIRES MAL MAITRISÉS ; UNE FRAUDE LIMITÉE D’APRÈS LES SERVICES CHARGÉS DU CONTRÔLE
 
@@ -867,21 +814,18 @@ Cette dernière mesure est de nature à faciliter tant les instructions d’agr�
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 _______________________________ CONCLUSION ______________________________
 
 Mon Accompagnateur Rénov’ ne constitue qu’une brique du dispositif MaPrimeRénov’ et ne saurait être isolé de son écosystème. Les éléments disponibles à ce stade ne mettent pas en évidence une fraude massive spécifiquement imputable au périmètre du dispositif Mon Accompagnateur Rénov’, même si des abus ponctuels ont été identifiés. Cette appréciation demeure toutefois prudente, compte tenu du caractère récent du dispositif et du nombre encore limité de contrôles réalisés, qui justifie la poursuite et l’intensification des actions de sécurisation.
 
 <!-- p. 45 -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Liste des abréviations
 
 ADEME............ Agence de l’environnement et de la maîtrise de l’énergie ADIL ................ Agences départementales d’information sur le logement AMO ................ Assistance à maîtrise d’ouvrage ANAH .............. Agence nationale de l’habitat CAUE ............... Conseils d’architecture, d’urbanisme et d’environnement CCH ................. Code de la construction et de l’habitation CCRF ............... Services et agents de la concurrence, de la consommation et de la répression des fraudes CEE .................. Certificats d’économie d’énergie COSAAC.......... Comité de suivi des acteurs de l’accompagnement CRHH ............... Comité régional de l’habitat et de l’hébergement DDETSPP ........ Direction départementale de l'emploi, du travail, des solidarités et de la protection des populations DDT(M) ........... Direction départementale des territoires (et de la mer) DGALN ............ Direction générale de l’aménagement, du logement et de la nature DGCCRF .......... Direction générale de la concurrence, de la consommation et de la répression des fraudes DGFiP .............. Direction générale des finances publiques DREAL ............ Direction régionale de l’environnement, de l’aménagement et du logement DREETS ........... Direction régionale de l’économie, de l’emploi, du travail et des solidarités EIE ................... Espaces Info Énergie ECFR ................ Espace Conseil France Rénov’ ETP ................... Équivalent temps plein MAR ................. Mon Accompagnateur Rénov’ MICAF ............. Mission interministérielle de coordination anti-fraude MPR ................. MaPrimeRénov’ OPAH ............... Opération programmée d’amélioration de l’habitat PIG ................... Programme d’intérêt général RGE .................. Reconnu garant de l’environnement SARE ............... Service d’accompagnement pour la rénovation énergétique SNBC ............... Stratégie nationale bas carbone SPPEEH ........... Service public de la performance énergétique de l’habitat Tracfin .............. Traitement du renseignement et action contre les circuits financiers clandestins
 
 <!-- p. 47 -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Annexes
 
@@ -889,14 +833,12 @@ Annexe n° 1 : intervention de l'accompagnateur Rénov dans le parcours du ména
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 1 : intervention de l'accompagnateur Rénov dans le parcours du ménage au titre de MPR parcours accompagné
 
 Source : ANAH, Mallette pédagogique Mon Accompagnateur Rénov’, juillet 2025
 
 <!-- p. 49 -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -908,14 +850,12 @@ Source : ANAH, Mallette pédagogique Mon Accompagnateur Rénov’, juillet 2025
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 3 : architectures des aides de l’ANAH et accompagnement associé
 
 Source : ANAH, Mallette pédagogique Mon Accompagnateur Rénov’ juillet 2025
 
 <!-- p. 51 -->
-<!-- pied-page: Le dispositif Mon Accompagnateur Rénov' mis en oeuvre par l'Agence nationale de l'habitat (ANAH) - mai 2026 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 

@@ -219,7 +219,7 @@ Les ressources s'élèvent à 330 617 € et correspondent essentiellement aux p
 ## SITUATION D’ENSEMBLE
 
 <!-- tableau id=p021-t254 pages=21 -->
-La dotation budgétaire globale (5.732.000 €) allouée au Conseil constitutionnel pour l’année 2006, a été répartie comme suit :
+- **Titre** : La dotation budgétaire globale (5.732.000 €) allouée au Conseil constitutionnel pour l’année 2006, a été répartie comme suit :
 
 | Action 1 › Action 2 › Action 3 | - Contrôle des normes › - Élections › - Relations extérieures | 1.785.900 € › 1.400.050 € › 1.009.850 € |
 | --- | --- | --- |
@@ -228,7 +228,7 @@ La dotation budgétaire globale (5.732.000 €) allouée au Conseil constitution
 <!-- /tableau -->
 
 <!-- tableau id=p021-t376 pages=21 -->
-Les dépenses constatées au 31 décembre 2006 au titre de chacune de ces actions se sont élevées à 5.446.889,07 €, réparties comme suit :
+- **Titre** : Les dépenses constatées au 31 décembre 2006 au titre de chacune de ces actions se sont élevées à 5.446.889,07 €, réparties comme suit :
 
 | Action 1 | - Contrôle des normes | 1.764.993,71 € |
 | --- | --- | --- |
@@ -285,10 +285,8 @@ Un excédent d’exercice est constaté à 285.110,93 € du fait pour l’essen
 
 # COUR DE JUSTICE DE LA RÉPUBLIQUE
 
-## DOTATION 2006 : PREVISION ET EXECUTION
-
 <!-- tableau id=p024-t228 pages=24 -->
-DOTATION 2006 : PREVISION ET EXECUTION
+- **Titre** : DOTATION 2006 : PREVISION ET EXECUTION
 
 |  | Prévisions | Dépenses | Solde |
 | --- | --- | --- | --- |

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: 1 -->
 
 # FINANCES ET COMPTES PUBLICS ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 2025
 
@@ -72,7 +71,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 SOMMAIRE
 
@@ -112,7 +110,6 @@ Par ailleurs, la forte progression des condamnations de l’OFPRA au versement d
 La LFI 2025 fixait un objectif de réduction du parc et d’économies sur les crédits d’hébergement. L’exécution montre que les fermetures ont été globalement conduites conformément à la trajectoire, en ciblant prioritairement les capacités les plus flexibles (notamment HUDA) et en optimisant le pilotage avec un suivi plus fin de l’occupation, une réduction du nombre de places temporairement indisponibles et une baisse de la présence indue. Malgré la contraction du parc, le taux d’hébergement des demandeurs d’asile est resté globalement stable ; son calcul est néanmoins affecté, depuis plusieurs années, par le fait que les demandeurs qui refusent l’orientation régionale perdent leur droit à hébergement et ne sont
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 SYNTHÈSE
 
@@ -220,7 +217,6 @@ Cette baisse des crédits conduit à une forte contraction du parc d’hébergem
 La Cour avait relevé, dans sa note d’analyse de l’exécution budgétaire 2023, que les dépenses consacrées aux bénéficiaires de la protection temporaire (BPT) ukrainiens n’étaient pas précisées en loi de finances, et avait recommandé à la DGEF et à la DB de les inclure en loi de finances initiale. Le projet de loi de finances 2025 n’applique que partiellement cette recommandation, en consacrant une enveloppe spécifique pour l’allocation de demandeur
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -252,7 +248,6 @@ La budgétisation 2025 est caractérisée par un ralentissement des investisseme
 D’autres dispositifs relatifs à la lutte contre l’immigration irrégulière font l’objet de coupes en loi de finances. Les crédits associés au fonctionnement hôtelier des structures de rétention administrative et aux dispositifs de préparation au retour sont stables en AE et font l’objet d’une baisse significative en CP, passant de 77 à 69 M€. Ces crédits étaient présentés séparément dans le cadre de la programmation 2024, et ont été regroupés en programmation 2025. Les CP associés aux dispositifs de préparation au retour sont globalement stables (et passent de 20 à 19 M€), les coupes portant essentiellement sur le fonctionnement hôtelier des CRA, dont les crédits de paiement sont amputés à hauteur de 12 %.
 
 <!-- p. 17 -->
-<!-- pied-page: 17 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -268,10 +263,8 @@ Cette augmentation des crédits s’explique en partie par des effets de périm�
 
 Les dépenses programmées en 2025 correspondaient principalement à quatre grands programmes informatiques du ministère : le programme « administration numérique pour les étrangers en France » visant à dématérialiser de bout en bout les processus métier relatifs à l’asile, l’immigration et l’accès à la nationalité française, le programme France visa, le Système d’informations Visas et le programme pour des frontières fluides et sécurisées. L’exercice 2025 devait notamment être marqué par le décommissionnement d’AGDREF en vue de la seconde version d’ANEF.
 
-###### Tableau n° 1 : synthèse de l’évolution des crédits du P303 en loi de finances
-
 <!-- tableau id=p017-t604 pages=17-18 -->
-Tableau n° 1 :  synthèse de l’évolution des crédits du P303 en loi de finances
+- **Titre** : Tableau n° 1 :  synthèse de l’évolution des crédits du P303 en loi de finances
 
 |  | LFI 2024 › AE | LFI 2024 › CP | LFI 2025 › AE | LFI 2025 › CP | Progression › AE | Progression › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -305,7 +298,6 @@ Les crédits inscrits en loi de finances au titre du programme 104 sont en forte
 Les coupes pèsent principalement sur l’action 12 « Intégration des étrangers primo-arrivants », dont les financements passent de 174 753 376 € en AE et CP à 98 333 568 € en AE et 95 400 000 € en CP. Cette action porte notamment les crédits du programme d’accompagnement global et individualisé des réfugiés (AGIR) mis en place en 2022, qui a pour objectif de mieux coordonner les acteurs du parcours d’intégration et d’offrir aux réfugiés les plus vulnérables un accompagnement individualisé notamment vers le logement et l’emploi.
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -321,10 +313,8 @@ La loi de finances initiale de 2025 entérine le rattachement de la CILPI, qui d
 
 Ce transfert a un impact important (-5,6 M€ en AE et CP, en base 2025) et conduit, couplé avec les mesures d’économie entérinées en LFI 2025, à réduire considérablement l’envergure de l’action 16 du programme 104 qui ne représente plus que 1,3 M€ en AE et en CP.
 
-###### Tableau n° 2 : synthèse de l’évolution des crédits du P104 en loi de finances
-
 <!-- tableau id=p019-t619 pages=19 -->
-Tableau n° 2 :  synthèse de l’évolution des crédits du P104 en loi de finances
+- **Titre** : Tableau n° 2 :  synthèse de l’évolution des crédits du P104 en loi de finances
 
 |  | AE | LFI 2024 | LFI 2024 › CP | LFI 2024 › FdC attendus | AE | LFI 2025 | LFI 2025 › CP | LFI 2025 › FdC attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -341,9 +331,9 @@ Tableau n° 2 :  synthèse de l’évolution des crédits du P104 en loi de fina
 | Action 14 : Accès à la nationalité française | 1,4 | 1,4 | 0 | 1,4 | 1,4 | 0 |
 | Action 16 : Accompagnement des résidents des foyers de travailleurs migrants | 9,3 | 9,3 | 0 | 1,3 | 1,3 | 0 |
 | Total | 431,4 | 431,3 | 10,7 | 369,4 | 366,4 | 21,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après le PLF et la loi de finances initiale de 2025
+- **Source** : Cour des comptes d’après le PLF et la loi de finances initiale de 2025
+<!-- /tableau -->
 
 ### II - La gestion des crédits et sa régularité
 
@@ -366,7 +356,6 @@ Outre le surgel au titre de la Lopmi (correspondant à la provision pour risques
 La circulaire budgétaire relative au lancement de la gestion 2025 a maintenu en 2025 le niveau de 2024 du taux de mise en réserve (MER), pour les programmes dont les dépenses sont jugées plus modulables, à 5,5 % des AE et des CP hors titre 2 (contre 5 % en 2023 et 4 % en 2022). Le taux de MER applicable aux dépenses de personnel (titre 2) a été mis en œuvre pour la mission IAI sur les crédits de personnel des opérateurs portés par les subventions pour charge de service public (SCSP), soit 0,5 % comme les années précédentes. Comme cela était le cas lors des exercices antérieurs, la circulaire a autorisé une différenciation de ce taux selon les programmes, pour tenir compte du degré de contrainte de leurs dépenses, rappelant aux responsables de programmes que les AE et les CP mis en réserve doivent être considérés comme indisponibles. Il convient de noter qu’au même titre qu’en 2024, aucune catégorie de crédits de la mission n’a été dispensée de gel et aucun transfert de crédits MER n’a eu lieu entre
 
 <!-- p. 21 -->
-<!-- pied-page: 21 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -426,7 +415,6 @@ Exécution 2025 Exécution 2024 Exécution 2023 Moyenne 2019-2024
 Source : Cour des comptes d’après CBCM
 
 <!-- p. 23 -->
-<!-- pied-page: 23 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -444,19 +432,17 @@ La part des bénéficiaires non hébergés s'établit à 19 % pour les demandeur
 
 Des contrôles ont été réalisés tous les mois par la direction de l'asile et l'OFII afin de prévenir les versements indus. 19 620 contrôles ont été réalisés courant 2025, un nombre en légère diminution par rapport à 2024 (-4,5 %). Ces contrôles ont permis de dégager 23,4 M€ de dépenses évitées sur l'exercice, un montant en baisse de 22 % par rapport à 2024.
 
-###### Tableau n° 3 : nombre moyen de bénéficiaires de l’ADA sur l’exercice 2025
-
 <!-- tableau id=p023-t613 pages=23 -->
-Tableau n° 3 :  nombre moyen de bénéficiaires de l’ADA sur l’exercice 2025
+- **Titre** : Tableau n° 3 :  nombre moyen de bénéficiaires de l’ADA sur l’exercice 2025
 
 |  | LFI 2025 | Exécution 2025 |
 | --- | --- | --- |
 | Demandeurs d'asile | 89 803 | 92 042 |
 | Bénéficiaires de la protection temporaire | 43 611 | 40 607 |
 | Total | 133 414 | 132 649 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après DGEF
+- **Source** : Cour des comptes d’après DGEF
+<!-- /tableau -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
@@ -476,7 +462,6 @@ L’exercice a toutefois été caractérisé par une sous-exécution importante 
 Les investissements immobiliers des CRA font l’objet d’une sous-exécution importante, à hauteur de 40 M€ sur un total anticipé de 77,2 M€. Ce retard s’inscrit dans un contexte de sous-exécution récurrente (cf. partie 2.1.5), liée aux difficultés opérationnelles de conduite des projets qui décalent les calendriers et freinent la mise en paiement. À l’inverse, l’exercice a été marqué par une sur-exécution des autorisations d’engagement (141 M€ contre 80,6 M€ ouverts) financée par des redéploiements internes au programme 303, notamment du fait d’une accélération du calendrier de notification du marché du CRA de Nantes, initialement prévue pour 2026, et des engagements significatifs associés aux notifications des marchés des CRA de Dunkerque et Dijon.
 
 <!-- p. 25 -->
-<!-- pied-page: 25 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -488,10 +473,8 @@ Alors que l’exercice 2025 avait été marqué par une forte hausse des crédit
 
 ###### 1 - Une sur-exécution des dépenses de fonctionnement du programme 303
 
-###### Tableau n° 4 : exécution des dépenses de fonctionnement hors fonds de concours
-
 <!-- tableau id=p025-t353 pages=25 -->
-Tableau n° 4 :  exécution des dépenses de fonctionnement hors fonds de concours
+- **Titre** : Tableau n° 4 :  exécution des dépenses de fonctionnement hors fonds de concours
 
 | CP, en M€ | LFI 2024 | Exéc. 2024 | LFI 2025 | Exéc. 2025 |
 | --- | --- | --- | --- | --- |
@@ -501,9 +484,9 @@ Tableau n° 4 :  exécution des dépenses de fonctionnement hors fonds de concou
 | Dépenses de fonctionnement de l'Etat (catégorie 31) | 94 | 49,9 | 47,4 | 55,6 |
 | Subventions pour charges de service public (catégorie 32) | 227 | 221,3 | 249 | 213,9 |
 | Total dépenses de fonctionnement de l'État du programme 104 | 321 | 271 | 296 | 269 (-9,1 %) |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après DGEF
+- **Source** : Cour des comptes d’après DGEF
+<!-- /tableau -->
 
 Le montant de l’exécution des dépenses de fonctionnement de la mission (catégories 31 et 32) était, en crédits de paiement, de 594,4 M€ en 2025. Ce niveau est en légère hausse par rapport à l’exécution 2024 (à hauteur de 1,7 M€), mais les crédits sont sur-exécutés à hauteur de 9 % (+27 M€).
 
@@ -522,25 +505,22 @@ La programmation 2025 prévoyait 133,5 M€ en AE et 121,4 M€ en CP, une cible
 
 L’exercice 2025 est caractérisé, en matière d’investissements, par une sous-exécution des crédits de paiement (CP) concomitante à une sur-exécution des autorisations d’engagement (AE). S'agissant des investissements numériques, l’exécution fait apparaître une sous-consommation en AE et en CP et des redéploiements importants entre projets, en lien avec des ajustements de calendrier et des arbitrages techniques (cf partie 2.1.6).
 
-###### Tableau n° 5 : exécution des dépenses d’investissement de la mission
-
 <!-- tableau id=p026-t500 pages=26 -->
-Tableau n° 5 : exécution des dépenses d’investissement de la mission
+- **Titre** : Tableau n° 5 : exécution des dépenses d’investissement de la mission
 
 | en M€ | LFI 2024 | Exéc. 2024 | LFI 2025 | Exéc. 2025 |
 | --- | --- | --- | --- | --- |
 | Investissements (AE) | 197,3 | 44,5 | 133,5 | 170,3 |
 | Investissements (CP) | 150 | 42 | 121,4 | 66,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après DGEF
+- **Source** : Cour des comptes d’après DGEF
+<!-- /tableau -->
 
 ###### 3 - Des dépenses d’intervention sous-exécutées et dont le suivi apparaît affecté par des conventions d’imputation instables
 
 Les dépenses d’intervention constituent le cœur de la mission et restent majoritaires en 2025. L’exécution s’établit à 1 397 M€ de CP exécutés contre 1 399,6 M€ en LFI. Les dépenses discrétionnaires représentent 567 M€ pour 519,8 M€ programmés, ce qui s’explique notamment par la sur-exécution des dépenses d'intégration des étrangers en situation régulière (+9 M€). La dépense de guichet (ADA) connaît une sous-exécution, avec 314,4 M€ contre 359,6 M€ en LFI (-45,2 M€), en cohérence avec un nombre moyen de demandeurs d’asile et BPT inférieur aux hypothèses, comme déjà évoqué. Enfin, les dotations réglementées
 
 <!-- p. 27 -->
-<!-- pied-page: 27 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -550,10 +530,8 @@ apparaissent globalement tenues (ex. CADA : 394,1 M€ exécutés pour 394,2 M�
 
 Au-delà des écarts d’exécution, des incertitudes affectent l’imputation de certaines dépenses en dépenses d’intervention ou en dépenses de fonctionnement. Les données d’exécution 2025 initialement transmis par la DGEF concernant les dépenses d’intervention ne prenaient pas en compte l’ensemble des dépenses relatives aux fonds de concours, ni des dépenses imputées à tort en fonctionnement, ce qui a été corrigé par la DGEF dans le cadre de la contradiction. Des erreurs de même nature ont été identifiées comme ayant affecté les données d’exécution de 2024, sans avoir pu être entièrement élucidées.
 
-###### Tableau n° 6 : exécution des dépenses d’intervention de la mission
-
 <!-- tableau id=p027-t292 pages=27 -->
-Tableau n° 6 : exécution des dépenses d’intervention de la mission
+- **Titre** : Tableau n° 6 : exécution des dépenses d’intervention de la mission
 
 | CP, en M€ | LFI 2024 | Exéc. 2024 | LFI 2025 | Exéc. 2025 |
 | --- | --- | --- | --- | --- |
@@ -571,9 +549,9 @@ Tableau n° 6 : exécution des dépenses d’intervention de la mission
 | Cada | 389,6 | 393,2 | 394,2 | 395,5 |
 | Centres provisoires d'hébergement | 117,2 | 111,2 | 126 | 112 |
 | Total dépenses d'intervention | 1 423 | 1 555,9 | 1 399,6 | 1 397,3 |
-<!-- /tableau -->
 
-Source : DGEF. Note : certaines dépenses présentées dans le tableau ci-dessus ne sont pas strictement comparables en budgétisation et exécution, dans la mesure où elles peuvent porter sur un périmètre plus large comprenant également des dispositifs relevant de dépenses de fonctionnement, la budgétisation du ministère ne déclinant pas systématiquement ces crédits par titre.
+- **Source** : DGEF. Note : certaines dépenses présentées dans le tableau ci-dessus ne sont pas strictement comparables en budgétisation et exécution, dans la mesure où elles peuvent porter sur un périmètre plus large comprenant également des dispositifs relevant de dépenses de fonctionnement, la budgétisation du ministère ne déclinant pas systématiquement ces crédits par titre.
+<!-- /tableau -->
 
 ### IV - Perspectives associées à la trajectoire budgétaire
 
@@ -598,24 +576,21 @@ Des travaux de correction entrepris en 2025 ont permis de corriger les CAP 2024 
 
 L’évolution des charges à payer entre 2024 et 2025, en diminution de 14 M€, s’explique essentiellement par la baisse des dépenses d’hébergement d’urgence (- 7 M€) et des hausses des dépenses des systèmes d'information de la DGEF (+ 4 M€) et des dépenses de fonctionnement des centres de rétention administrative. (+ 1 M€).
 
-###### Tableau n° 7 : charges à payer par programme (en M€)
-
 <!-- tableau id=p028-t578 pages=28 -->
-Tableau n° 7 :  charges à payer par programme (en M€)
+- **Titre** : Tableau n° 7 :  charges à payer par programme (en M€)
 
 | Programme | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- |
 | 303 | 23 | 291 | 27 | 13,5 |
 | 104 | 1 | 1 | 1 | 0,5 |
 | Total de la mission | 24 | 30 | 28 | 14 |
-<!-- /tableau -->
 
-Source : Cour des comptes, données DGEF
+- **Source** : Cour des comptes, données DGEF
+<!-- /tableau -->
 
 [^1]: 1 Des travaux entrepris par la CBCM ont permis de corriger ce chiffre qui avait auparavant été annoncé à 148 M€.
 
 <!-- p. 29 -->
-<!-- pied-page: 29 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -639,19 +614,17 @@ L’hébergement au titre du programme d’accueil et d’hébergement des deman
 
 Enfin, il convient de noter la stabilité des RAP des dépenses des systèmes d'information de la DGEF qui restent globalement stables à 41 M€ en 2024 et en 2025, après une hausse par rapport à 2023 liée aux nombreux projets informatiques engagés en 2024 (ANEF, France VISAS, SI Visas,..). Ils représentent désormais 11 % des RAP 2025.
 
-###### Tableau n° 8 : restes à payer en fin d’exercice (en M€)
-
 <!-- tableau id=p029-t600 pages=29 -->
-Tableau n° 8 : restes à payer en fin d’exercice (en M€)
+- **Titre** : Tableau n° 8 : restes à payer en fin d’exercice (en M€)
 
 | Programme | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- |
 | 303 | 310 | 356 | 841 | 540 | 368 |
 | 104 | 3 | 7 | 47 | 41 | 42 |
 | Total de la mission | 313 | 363 | 887 | 581 | 410 |
-<!-- /tableau -->
 
-Source : Cour des comptes, données CBCM
+- **Source** : Cour des comptes, données CBCM
+<!-- /tableau -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
@@ -669,7 +642,6 @@ Le PLF 2026 apparaît plus robuste sur le plan du chiffrage des dépenses liées
 Le projet de loi de finances pour 2026 met par ailleurs en œuvre une recommandation de la Cour relative à la transformation d’une part des places d’hébergement d’urgence financées sur le régime de la subvention (notamment, sur le programme 303, les places en HUDA) en places relevant du statut d’établissement social ou médico-social (ESSMS). Cette proposition s’inscrit dans le constat, documenté par le rapport Les relations entre l’État et les gestionnaires de structures d’hébergement, des limites du recours à la subvention, qui s’avère inadapté dans la mesure où ce mode de financement, conçu pour des interventions ponctuelles, est mobilisé
 
 <!-- p. 31 -->
-<!-- pied-page: 31 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -725,10 +697,8 @@ Le financement de ces dépenses, qui n’avaient, comme évoqué, pas été iden
 
 Les dépenses affectées à la prise en charge des bénéficiaires de la protection temporaire ukrainiens ont fortement diminué depuis 2022, à hauteur de deux tiers, et la poursuite de cette trajectoire à la baisse est anticipée en PLF 2026 (cf. partie 1.4.3). Au total, la prise en charge des BPT ukrainiens – qui n’est pas exhaustive, certains ressortissants ukrainiens ayant également le statut de réfugié – a mobilisé près de 1,2 Md€ sur le programme 303 depuis le début du conflit.
 
-###### Tableau n° 9 : dépenses en faveur des BPT ukrainiens depuis 2022
-
 <!-- tableau id=p034-t538 pages=34 -->
-Tableau n° 9 : dépenses en faveur des BPT ukrainiens depuis 2022
+- **Titre** : Tableau n° 9 : dépenses en faveur des BPT ukrainiens depuis 2022
 
 |  | Exéc. 2022 | Exéc. 2023 | Exéc. 2024 | Exéc. 2025 |
 | --- | --- | --- | --- | --- |
@@ -736,12 +706,11 @@ Tableau n° 9 : dépenses en faveur des BPT ukrainiens depuis 2022
 | Dépenses d’hébergement | 253,2 | 145 | 98,3 | 61,9 |
 | Autres dépenses (dont accueil de jour et transport) | 10,2 | 3,4 | 1,1 | 0,6 |
 | Total des dépenses en faveur des BPT ukrainiens | 481,8 | 321,8 | 230,6 | 164,2 |
+
+- **Source** : Cour des comptes, données CBCM
 <!-- /tableau -->
 
-Source : Cour des comptes, données CBCM
-
 <!-- p. 35 -->
-<!-- pied-page: 35 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -755,10 +724,8 @@ Ce plan d'économie a été partiellement exécuté. Pendant l'exercice 2025, 6 
 
 Il convient de noter que l’exécution 2025 comprend des surcoûts liés au passage du cyclone CHIDO à Mayotte. Afin de remettre à niveau le parc suite au cyclone, 500 places pérennes d’HUDA sont ouvertes à Mayotte, représentant 4,7 M€ en AE et en CP. En comprenant les dépenses relatives à la mise à l’abri d’urgence des demandeurs d’asile à Mayotte, l’impact du cyclone CHIDO s’élève à 5,9 M€ en AE et 5,4 M€ en CP. Ces surcoûts sont financés sous enveloppe, la mission IAI ne bénéficiant d’aucun dispositif de soutien à ce titre.
 
-###### Tableau n° 10 : structures d’hébergement du P303, nombre de places et exécution
-
 <!-- tableau id=p035-t522 pages=35 -->
-Tableau n° 10 :  structures d’hébergement du P303, nombre de places et exécution
+- **Titre** : Tableau n° 10 :  structures d’hébergement du P303, nombre de places et exécution
 
 |  | LFI 2025 | Exéc. 2025 | Nb. de places au 31/12/2024 | Nb. de places au 31/12/2025 |
 | --- | --- | --- | --- | --- |
@@ -769,9 +736,9 @@ Tableau n° 10 :  structures d’hébergement du P303, nombre de places et exéc
 | CPH | 126,0 | 120,2 | 11 109 | 11 159 |
 | Héb. Ukraine |  | 55,8 | 9 399 | 3 419 |
 | Total | 944,8 | 985,1 | 128 256 | 117 114 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après DGEF
+- **Source** : Cour des comptes d’après DGEF
+<!-- /tableau -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
@@ -789,7 +756,6 @@ Par ailleurs, comme déjà évoqué, la Direction générale des étrangers en F
 Dans le prolongement des observations formulées par la Cour des comptes dans son rapport de septembre 2024 sur les « relations entre l’État et les gestionnaires des structures d’hébergement », qui relevait le faible nombre de contrôles réalisés et préconisait le déploiement d’une stratégie nationale de contrôle des organisations gestionnaires et de leurs
 
 <!-- p. 37 -->
-<!-- pied-page: 37 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -849,7 +815,6 @@ Le délai moyen de traitement des demandes d’asile a continué à se dégrader
 L’article L.761-1 du code de justice administrative prévoit que toute juridiction administrative peut condamner la partie perdante à payer à l’autre partie une somme au titre des frais exposés et non compris dans les dépens. A ce titre, la Cour nationale du droit d’asile (CNDA) peut condamner l’OFPRA au paiement de frais irrépétibles aux requérants qui contestent une décision de rejet d’une demande d’asile. Le montant des frais irrépétibles prononcés par la CNDA a fortement augmenté ces dernières années, passant de 0,9 M€ en 2019 à 7,95 M€ en 2025. Sur l’exercice 2025, ces condamnations représentaient près de 8 % du budget de l’Office, contre 1 % en 2019.
 
 <!-- p. 39 -->
-<!-- pied-page: 39 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -895,7 +860,6 @@ AE prévus AE exécutés CP prévus CP exécutés
 Source : Cour des comptes d’après les données du ministère de l’intérieur
 
 <!-- p. 41 -->
-<!-- pied-page: 41 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -933,7 +897,6 @@ Cela n’a été possible qu’avec la mise en place en juillet 2024 de mesures 
 [^2]: 2 Ces effectifs ne relèvement pas de la mission mais sont portés par le programme 216 « Conduite et pilotage des politiques de l’intérieur ». 3 Ces critères sont les flux de décision OFPRA/CNDA, le taux de chômage local, le taux de vacance du logement social local ainsi que le taux de présence indue dans le DNA.
 
 <!-- p. 43 -->
-<!-- pied-page: 43 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -969,7 +932,6 @@ La mission bénéficie de crédits du Fonds européen Asile, immigration et int�
 [^4]: 4 Ancien volet « frontières et visas » du FSI.
 
 <!-- p. 45 -->
-<!-- pied-page: 45 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -1010,10 +972,8 @@ Il convient cependant de noter que, concernant le programme 303, les exercices p
 
 Le tableau ci-dessous détaille l’exécution 2025 des fonds européens rattachés à la mission par fonds de concours.
 
-###### Tableau n° 11 : gestion des fonds de concours 2025 pour les programmes 104 et 303 (en M€)
-
 <!-- tableau id=p046-t297 pages=46 -->
-Tableau n° 11 : gestion des fonds de concours 2025 pour les programmes 104 et 303 (en M€)
+- **Titre** : Tableau n° 11 : gestion des fonds de concours 2025 pour les programmes 104 et 303 (en M€)
 
 | Fonds de concours (M€) | 2024* Mission IAI › AE | 2024* Mission IAI › CP | 2025 Mission IAI › AE | 2025 Mission IAI › CP | Écart 2025-2024 › AE | Écart 2025-2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1034,7 +994,6 @@ Tableau n° 11 : gestion des fonds de concours 2025 pour les programmes 104 et 3
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- pied-page: 47 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -1047,9 +1006,9 @@ POINTS D’ATTENTION PAR PROGRAMME
 | dt REM | 0,1 | 0,09 | 0,2 | 0,13 | 0,1 | 0,0 |
 | dt autres | 4,4 | 4,4 | 0,4 | 0,4 | -4,0 | -4,0 |
 | Reports vers N+1 (ou "reports sortants") | 47,8 | 64,2 | 104 | 111 | 56,2 | 46,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des réponses du ministère de l’intérieur
+- **Source** : Cour des comptes à partir des réponses du ministère de l’intérieur
+<!-- /tableau -->
 
 Après une programmation de la mission très volontariste pour l’année 2023 de 179,4 M€ qui n’avait pas été atteinte (les fonds de concours rattachés au cours de l’année 2023 étaient de 59,6 M€, correspondant seulement à 33 % de l’objectif initial), et une nette amélioration en 2024 faisant suite à une recommandation de la Cour, la programmation plus prudente pour 2025, ainsi que les efforts déployés par la DGEF, la DB, la CBCM et le SGAE, ont permis de dépasser les objectifs de rattachement de fonds de concours. Il convient cependant de noter que la consommation reste en-deçà des objectifs.
 
@@ -1075,19 +1034,17 @@ La Cour formule les recommandations suivantes :
 
 L’OFPRA et l’OFII perçoivent une subvention de l’État pour charges de service public pour le financement de leurs dépenses de personnel et de fonctionnement.
 
-###### Tableau n° 12 : subventions pour charges de service public de l’OFPRA et de l’OFII
-
 <!-- tableau id=p049-t447 pages=49 -->
-Tableau n° 12 :  subventions pour charges de service public de l’OFPRA et de l’OFII
+- **Titre** : Tableau n° 12 :  subventions pour charges de service public de l’OFPRA et de l’OFII
 
 | Focus sur la SCSP | LFI 2024 | Mouv. 2024 | Exéc. 2024 | LFI 2025 | Mouv. 2025 | Exéc. 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
 | OFPRA (303) | 108,19 | -6,45 | 101,73 | 96,93 | \+3,87 | 100,8 |
 | OFII (104) | 218 | -4,1 | 213,9 | 230,5 | -14,7 | 213,9 |
 | Total | 326,2 | -10,6 | 315,6 | 327,4 | -10,8 | 314,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après DGEF
+- **Source** : Cour des comptes d’après DGEF
+<!-- /tableau -->
 
 Pour le programme 303, l’OFPRA affiche un excédent budgétaire de 2,62 M€ sur l'exercice 2025, les recettes s’établissant à 112,13 M€ et les dépenses à 109,51 M€. Le taux de consommation des crédits s’élève donc à 99,06 % en CP et la trésorerie nette au 31 décembre 2025 est estimée à 21,71 M€, contre 19,03 M€ fin 2024.
 
@@ -1115,7 +1072,6 @@ L'OFPRA a été sélectionné en cours d'exercice dans le cadre d'un nouvel appe
 S’agissant de l’OFII, le budget initial de l’opérateur prévoit des « autres financements publics » à hauteur de 31,68 M€, dont 23,19 M€ étaient confirmés par un rapport définitif. Les recettes provenant du FAMI sont en forte baisse par rapport à l’exercice précédent, à hauteur de - 54 M€, partiellement compensés par une revalorisation des subventions octroyées par
 
 <!-- p. 51 -->
-<!-- pied-page: 51 -->
 
 MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE L’IMMIGRATION, DE L’ASILE ET DE L’INTÉGRATION
 
@@ -1167,10 +1123,8 @@ En 2025, la consommation d’emplois de l’Office s’établit à 1 064 ETPT, s
 
 Le plafond d’emplois de l’OFPRA fait l’objet d’une nouvelle revalorisation substantielle en 2026, en étant porté de 1 065 ETPT en LFI 2025 à 1 113 ETPT, soit 48 ETPT supplémentaires. Ces renforts sont prioritairement affectés à l’instruction des demandes d’asile, afin d’accélérer le délai moyen de traitement, ainsi qu’à la mise en œuvre du Pacte européen sur la migration et l’asile.
 
-###### Tableau n° 13 : évolution des plafonds et schéma d’emploi de l’OFPRA
-
 <!-- tableau id=p052-t298 pages=52 -->
-Tableau n° 13 : évolution des plafonds et schéma d’emploi de l’OFPRA
+- **Titre** : Tableau n° 13 : évolution des plafonds et schéma d’emploi de l’OFPRA
 
 |  | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1192,16 +1146,13 @@ L’atteinte du plafond d’emplois demeure toutefois tributaire des difficulté
 Sur le plan de l’organisation du travail, le recours au télétravail, fixe ou flottant, a nettement progressé : 65 % des agents peuvent désormais en bénéficier, contre 53,2 % fin 2024.
 
 <!-- p. 53 -->
-<!-- pied-page: 53 -->
 
 MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE L’IMMIGRATION, DE L’ASILE ET DE L’INTÉGRATION
 
 53
 
-###### Tableau n° 14 : évolution des plafonds et schéma d’emploi de l’OFII
-
 <!-- tableau id=p053-t136 pages=53 -->
-Tableau n° 14 : évolution des plafonds et schéma d’emploi de l’OFII
+- **Titre** : Tableau n° 14 : évolution des plafonds et schéma d’emploi de l’OFII
 
 |  | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1311,16 +1262,13 @@ France en 2022, 28 février 2023, disponible sur www.ccomptes.fr - Cour des comp
 d’hébergement, 2 juillet 2024, disponible sur www.ccomptes.fr
 
 <!-- p. 57 -->
-<!-- pied-page: 57 -->
 
 ANNEXES
 
 57
 
-##### Annexe n° 2 : le suivi des recommandations formulées au titre de l’exécution budgétaire 2024
-
 <!-- tableau id=p057-t161 pages=57 -->
-Annexe n° 2 : le suivi des recommandations formulées au titre de l’exécution budgétaire 2024
+- **Titre** : Annexe n° 2 : le suivi des recommandations formulées au titre de l’exécution budgétaire 2024
 
 |  | Recommandation | Réponse de l’administration | Analyse de la Cour |  | Appréciation |
 | --- | --- | --- | --- | --- | --- |
@@ -1357,7 +1305,6 @@ Le plan d’action DGEF-OFII, mis en place fin 2022, pour résorber l’indispon
 Par ailleurs, la vacance frictionnelle de places est faible (environ 1,1 % du parc).
 
 <!-- p. 59 -->
-<!-- pied-page: 59 -->
 
 ANNEXES
 
@@ -1395,7 +1342,6 @@ La démarche de transformation engagée fait également l’objet d’une articu
 Cela se concrétise par la transformation du parc d’hébergement d’urgence pour demandeurs d’asile (HUDA), subventionné, en places de centre d’accueil pour demandeurs d’asile (CADA), autorisées, à  compter de janvier 2026. Cette transformation permettra d’améliorer la gestion financière d’un parc d’hébergement représentant 39 000 places en 2025 (soit 42 % du parc DNA) et de favoriser une relation durable entre l’État et les gestionnaires d’hébergement. En effet, l’extension du régime des établissements et services sociaux et médico-sociaux (ESSMS) renforcera la
 
 <!-- p. 61 -->
-<!-- pied-page: 61 -->
 
 ANNEXES
 

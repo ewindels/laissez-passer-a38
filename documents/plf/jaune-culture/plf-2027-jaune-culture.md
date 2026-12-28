@@ -73,7 +73,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- pied-page: 4 -->
 
 <!-- sommaire -->
   - Chapitre 8. Le ministère de l’Enseignement supérieur et de la Recherche — p. 71
@@ -107,7 +106,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 # Introduction générale
 
@@ -116,14 +114,11 @@ Ce document, annexé au projet de loi de finances pour 2027 (PLF 2027), a pour o
 -Patrimoines ; - Création ; - Transmission des savoirs et démocratisation de la culture ; - Soutien aux politiques du ministère de la Culture, dont les actions culturelles à l’étranger ; - Presse ; - Livre et industries culturelles ; - Programmes du compte de concours financiers « Avances à l’audiovisuel public ». B. Par ministère, mission budgétaire et programme de rattachement. Dans ce cadre, quatre sous-ensembles distincts peuvent être identifiés selon l’origine budgétaire des crédits prévus dans le projet de loi de finances pour 2027 (PLF 2027) : 1. Les crédits du budget général et des budgets annexes de l’État : - les crédits ouverts sur la mission « Culture » (dépenses de personnel, de fonctionnement, d’intervention et d’investissement) : - les crédits ouverts sur la mission « Médias, livre et industries culturelles » (dépenses de fonctionnement, d’intervention et d’investissement) ; - ceux prévus sur d’autres missions (y compris budgets annexes). 2. Le compte de concours financiers intitulé « Avances à l’audiovisuel public ». 3. Le produit de taxes fiscales affectées (dont certaines sont plafonnées) - au Centre national du cinéma et de l’image animée (CNC) ; - à l’Association pour le soutien du théâtre privé (ASTP) ; - au Centre national de la musique (CNM). 4.Les dépenses fiscales, telles qu’elles sont indiquées dans l’annexe au projet de loi de finances « Évaluation des voies et moyens (tome 2) ». Celles-ci sont présentées selon une ventilation par mission et programme, et une ventilation par imputation. Cette dernière tient compte de l’imputation effective de chaque dépense fiscale au budget de la mission dont elle relève.
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 Récapitulatif des dépenses de l’État destinées directement et indirectement à des objets d’ordre culturel En 2027, les dépenses directes de l’Etat (budget général, budgets annexes, comptes spéciaux) dans le domaine de la culture et de la communication sont estimées à 9,6 milliards d’euros. Ce montant recouvre les dépenses des missions budgétaires « Culture » et « Médias, livre et industries culturelles » ainsi que les dépenses des autres missions qui participent à l’une des grandes politiques culturelles de l’Etat (cf. tableaux 1 et 2). En ajoutant les dépenses du comptes spécial « Avances à l’audiovisuel public » (tableau 3), la dépense atteint 13,4 Md€. En outre, le produit des taxes affectées (tableau 4) et les dépenses fiscales (tableau 5), portent l’effort consenti par l’Etat dans le domaine de la culture et de la communication à près de 16,7 Md€ en prévision 2027 (tableau 6). Sur ces 16,7 Md€, 11,5 Md€ sont portés par le ministère de la Culture et près de 5,2 Md€ sont des contributions des autres ministères.
 
-### Tableau 1 : Synthèse des crédits de 2025 à 2027 par grande politique culturelle, en AE et CP et en distinguant les dépenses de personnel (AE=CP)
-
 <!-- tableau id=p006-t344 pages=6 -->
-Tableau 1 : Synthèse des crédits de 2025 à 2027 par grande politique culturelle, en AE et CP et en distinguant les dépenses de personnel (AE=CP)
+- **Titre** : Tableau 1 : Synthèse des crédits de 2025 à 2027 par grande politique culturelle, en AE et CP et en distinguant les dépenses de personnel (AE=CP)
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2025 (crédits exécutés) › dont T2 | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2026 (crédits ouverts en LFI) › dont T2 | 2027 (crédits inscrits en PLF) › AE | 2027 (crédits inscrits en PLF) › CP | 2027 (crédits inscrits en PLF) › dont T2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -136,16 +131,13 @@ Tableau 1 : Synthèse des crédits de 2025 à 2027 par grande politique culturel
 | Livre et industries culturelles | 867,10 | 859,04 | 44,04 | 872,12 | 856,29 | 47,03 | 853,16 | 864,76 | 47,60 |
 | Contribution à l'audiovisuel et à la diversité radiophonique* | 3,10 | 3,13 | 0,00 | 2,79 | 2,74 | 0,00 | 1,69 | 1,59 | 0,00 |
 
-* hors audiovisuel public
+- **Note** : * hors audiovisuel public
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
-
-### Tableau 2 : Synthèse des crédits par ministère et par programme de 2025 à 2027
 
 <!-- tableau id=p007-t109 pages=7 -->
-Tableau 2 : Synthèse des crédits par ministère et par programme de 2025 à 2027
+- **Titre** : Tableau 2 : Synthèse des crédits par ministère et par programme de 2025 à 2027
 
 | Ministère Programme (en millions d’euros) | 2025 (Crédits exécutés) › AE | 2025 (Crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (crédits inscrits en PLF) › AE | 2027 (crédits inscrits en PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -194,7 +186,6 @@ Tableau 2 : Synthèse des crédits par ministère et par programme de 2025 à 20
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 <!-- tableau id=p008-t071 pages=8 -->
 |  |  |  |  |  |  |  |
@@ -213,20 +204,16 @@ Tableau 2 : Synthèse des crédits par ministère et par programme de 2025 à 20
 | › Soutien aux prestations de l’aviation civile (budget annexe) | 0,27 | 0,30 | 0,32 | 0,32 | 0,32 | 0,32 |
 <!-- /tableau -->
 
-### Tableau 3 : Crédits du compte de concours financiers « Avances à l’audiovisuel public », de 2025 à 2027
-
 <!-- tableau id=p008-t286 pages=8 -->
-Tableau 3 : Crédits du compte de concours financiers « Avances à l’audiovisuel public », de 2025 à 2027
+- **Titre** : Tableau 3 : Crédits du compte de concours financiers « Avances à l’audiovisuel public », de 2025 à 2027
 
 | (en millions d’euros TTC) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (crédits inscrits en PLF) › AE | 2027 (crédits inscrits en PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | CCF « Avances à l’audiovisuel public » | 3 949,00 | 3 949,00 | 3 863,40 | 3 863,30 | 3 816,51 | 3 816,51 |
 <!-- /tableau -->
 
-### Tableau 4 : Les taxes fiscales affectées au domaine de la culture et de la communication, pour les personnes morales autres que l'État, de 2025 à 2027
-
 <!-- tableau id=p008-t407 pages=8 -->
-Tableau 4 : Les taxes fiscales affectées au domaine de la culture et de la communication, pour les personnes morales autres que l'État, de 2025 à 2027
+- **Titre** : Tableau 4 : Les taxes fiscales affectées au domaine de la culture et de la communication, pour les personnes morales autres que l'État, de 2025 à 2027
 
 | (en millions d'euros) | Exécution 2025 | Prévisions 2026 | Prévisions 2027 |
 | --- | --- | --- | --- |
@@ -236,10 +223,8 @@ Tableau 4 : Les taxes fiscales affectées au domaine de la culture et de la comm
 | Centre national du cinéma et de l’image animée (CNC) | 887,30 | 839,20 | 846,50 |
 <!-- /tableau -->
 
-### Tableau 5 : Les dépenses fiscales relevant du domaine de la culture et de la communication, par missions et programmes, de 2025 à 2027
-
 <!-- tableau id=p008-t555 pages=8-9 -->
-Tableau 5 : Les dépenses fiscales relevant du domaine de la culture et de la communication, par missions et programmes, de 2025 à 2027
+- **Titre** : Tableau 5 : Les dépenses fiscales relevant du domaine de la culture et de la communication, par missions et programmes, de 2025 à 2027
 
 | (en millions d'euros) | Exécution 2025 | Prévisions 2026 | Prévisions 2027 |
 | --- | --- | --- | --- |
@@ -255,14 +240,11 @@ Tableau 5 : Les dépenses fiscales relevant du domaine de la culture et de la co
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 NB : les dégrèvements de TVA dont bénéficie France Télévisions sont comptabilisés à la fois en tant que dépenses fiscales et au titre du compte de concours financiers « Avances à l’audiovisuel public ». Elles ne sont toutefois retenues qu’au seul titre du compte de concours financiers dans le tableau bilan (tableau 6).
 
-### Tableau 6 : Bilan des dépenses directes et indirectes de l’État, de 2025 à 2027
-
 <!-- tableau id=p009-t298 pages=9 -->
-Tableau 6 : Bilan des dépenses directes et indirectes de l’État, de 2025 à 2027
+- **Titre** : Tableau 6 : Bilan des dépenses directes et indirectes de l’État, de 2025 à 2027
 
 | CP (en millions d'euros) | 2025 (crédits exécutés) | 2026 (crédits ouverts en LFI) | 2027 (crédits inscrits en PLF) |
 | --- | --- | --- | --- |
@@ -274,19 +256,16 @@ Tableau 6 : Bilan des dépenses directes et indirectes de l’État, de 2025 à 
 | Livre et industries culturelles | 3 001,34 | 2 949,59 | 2 888,86 |
 | Contribution à l'audiovisuel et à la diversité radiophonique (hors dépenses fiscales) | 3 952,13 | 3 866,04 | 3 818,10 |
 | Soutien aux politiques du ministère de la Culture | 1 537,01 | 1 526,00 | 1 536,80 |
+
+- **Note** : ce tableau additionne des dépenses budgétaires, des taxes affectées et des dépenses fiscales, qui sont de nature relativement différente. Ce tableau ne comprend pas les crédits de la Mission Relance
 <!-- /tableau -->
 
-NB : ce tableau additionne des dépenses budgétaires, des taxes affectées et des dépenses fiscales, qui sont de nature relativement différente. Ce tableau ne comprend pas les crédits de la Mission Relance
-
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
 
 # Première partie : Les crédits des missions et programmes du budget général et des budgets annexes de l’État – Ventilation par ministère
 
-### Chapitre 1. Le ministère de l’Agriculture et de la Souveraineté Alimentaire
-
 <!-- tableau id=p010-t156 pages=10 -->
-Chapitre 1. Le ministère de l’Agriculture et de la Souveraineté Alimentaire
+- **Titre** : Chapitre 1. Le ministère de l’Agriculture et de la Souveraineté Alimentaire
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -328,10 +307,8 @@ dont titre 2 44,3 44,3 44,8 44,8 45,2 45,2
 
 dont autres titres 0,0 1,4 1,8 1,0
 
-## 1.1. Le programme 143 – Enseignement technique agricole
-
 <!-- tableau id=p010-t532 pages=10 -->
-1.1. Le programme 143 – Enseignement technique agricole
+- **Titre** : 1.1. Le programme 143 – Enseignement technique agricole
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -354,7 +331,6 @@ dont autres titres 0,0 1,4 1,8 1,0
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 L’enseignement agricole est engagé de longue date dans la promotion des valeurs de la République, telles que prescrites dans les principes généraux de l’éducation, et s’attache à faire partager ses fondamentaux à tous les apprenants, dans leur diversité, en tout temps et en tout lieu. La spécificité de l’enseignement technique agricole, outre sa mission de formation initiale et continue, réside dans la mise en œuvre de quatre autres missions, inscrites dans la loi (Code rural et de la pêche maritime) : la participation à l’animation et au développement des territoires ; la contribution à l’insertion scolaire, sociale et professionnelle ; la contribution à l’innovation et à l’expérimentation agricole et alimentaire ; et la participation aux actions de coopération internationale. Ces cinq missions ont été complétées par une sixième, créée par la loi d’orientation agricole du 24 mars 2025, qui vise à assurer le développement des connaissances et des compétences en matière de transitions climatique et environnementale, enjeu fondamental auquel l’enseignement agricole contribue pleinement.
 
@@ -371,7 +347,6 @@ Plus de 540 ETPT d’enseignants sont consacrés à l’éducation socio-culture
 Les actions menées par ces enseignants s’inscrivent dans le cadre de la convention « Alimentation Agri-Culture » signée avec le ministère chargé de la culture depuis 2011 et actuellement en cours de renouvellement, et bénéficient du soutien, au niveau régional et national, du réseau « Cultures, médias, et associations » (CMA) du MAASA, animé par un agent à temps plein. Regroupant les enseignants d’éducation socio-culturelle et les référents culture dans les services du ministère en région, les directions régionales de l’alimentation, de l’agriculture et de la forêt (DRAAF), ce réseau a pour objectif de relayer les grandes orientations nationales, d’offrir un espace de rencontre et de recherche entre enseignants, et de partager les projets culturels emblématiques de l’enseignement agricole. Il porte un coût de 8 000 € en 2025 et 14 000 € en 2026 et 2027.
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
 
 A ce titre, plusieurs projets récents et emblématiques de l’animation socio-culturelle peuvent être cités en exemple :
 
@@ -384,7 +359,6 @@ A ce titre, plusieurs projets récents et emblématiques de l’animation socio-
 En parallèle, le MAASA a piloté, avec l’appui du réseau CMA et de l’École nationale supérieure de formation de l’enseignement agricole (ENSFEA), la réalisation d’une étude statistique et sociologique des pratiques socioculturelles des jeunes de l’enseignement agricole. Soutenue par le ministère de la Culture, cette étude avait pour objectif d’enrichir une connaissance déjà précise de leurs trajectoires (répartition par âge, sexe, filières, etc.) par des éléments plus sensibles relatifs à leurs pratiques sociales et culturelles (goûts, engagements, pratiques artistiques, etc.).
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 Cette étude a notamment fait apparaître : - L’uniformisation et la massification des pratiques culturelles, en particulier numériques et musicales ; - L’importance de la relation au travail (aide en exploitation familiale ou rémunérée), et son impact sur le rapport aux loisirs ; - La prévalence des variables du genre et de la filière, en tant que facteur principal de différenciation des pratiques culturelles, sur celles de l'origine sociale ou de l'âge.
 
@@ -403,10 +377,9 @@ Pour 2026/2027, les montants seront ajustés en alliant la poursuite de cet enga
 Le montant des crédits dédiés par le programme 143 « Enseignement agricole technique » à la politique culturelle est estimé à 44,3 M€ en AE et 45,7 M€ en CP en 2025, de 46,6 M€ en AE et 45,8 M€ en CP en 2026 et d’un prévisionnel hors Pass Culture de 45,2 M€ en AE et CP pour 2027.
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 <!-- tableau id=p014-t071 pages=14 -->
-Chapitre 2. Le ministère des Armées
+- **Titre** : Chapitre 2. Le ministère des Armées
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -442,10 +415,8 @@ Chapitre 2. Le ministère des Armées
 | dont autres titres | 2,8 | 2,3 | 2,0 | 1,8 | 3,8 | 3,8 |
 <!-- /tableau -->
 
-## 2.1. Le programme 178 – Préparation et emploi des forces
-
 <!-- tableau id=p014-t502 pages=14 -->
-2.1. Le programme 178 – Préparation et emploi des forces
+- **Titre** : 2.1. Le programme 178 – Préparation et emploi des forces
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -463,7 +434,6 @@ Chapitre 2. Le ministère des Armées
 Nota : l’ensemble des crédits de titre 2 relève de la gestion du programme 212.
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 ## Les musées de l’armée de Terre
 
@@ -486,7 +456,6 @@ L'Académie de marine est un établissement public national à caractère admini
 Son organisation est fixée par les articles R3413-88 à R3413-115 du Code de la défense. Elle a pour vocation de favoriser le développement des hautes études concernant les questions maritimes et perpétue la mission de l'Académie royale ayant existé à Brest au XVIIIe siècle. D'une manière générale, elle exerce des activités d'ordre scientifique, culturel et administratif concernant l'ensemble des questions maritimes.
 
 <!-- p. 16 -->
-<!-- pied-page: 16 -->
 
 Elle contribue par ses travaux, ses publications, l'organisation de concours, l'attribution de récompenses et par tous autres moyens appropriés, à encourager les recherches, les initiatives, les expériences pouvant intéresser les diverses activités maritimes.
 
@@ -507,7 +476,6 @@ Conseiller du chef d'état-major de la Marine, il le représente dans les instan
 Dans ce cadre, le DPMar dispose de crédits pour le soutien de diverses actions culturelles et patrimoniales de la Marine. Cette allocation contribue notamment à l’entretien des collections issues de l’Hôtel de la marine encore sur place ou non. Ces crédits concernent des tableaux (restauration), des sièges (restauration de boiseries et de tissus voire remplacement dans certains cas), des consoles et buffets (boiserie, vernis, marbre), des lustres (remise en état et mise aux normes) et des tapis. Ils permettent également de financer le matériel nécessaire à la bonne conservation des œuvres et du mobilier (déshumidificateur).
 
 <!-- p. 17 -->
-<!-- pied-page: 17 -->
 
 ## Le musée du Service de santé des armées (MSSA) et la bibliothèque centrale du Service de santé des armées (BCSSA)
 
@@ -536,7 +504,6 @@ La BCSSA conserve un patrimoine documentaire riche et diversifié, constitué de
 En dehors de son fonds contemporain, relatif aux disciplines médicales et paramédicales, la BCSSA dispose d'un fonds ancien très riche. Si elle conserve logiquement des documents sur l'histoire de la médecine en général et l'histoire de la médecine militaire en particulier, elle propose également des livres imprimés avant 1810 en archéologie, architecture, botanique, chimie, géographie, géologie, histoire, histoire de l’art, littérature, physique ou encore zoologie.
 
 <!-- p. 18 -->
-<!-- pied-page: 18 -->
 
 ### La bibliothèque de l'École militaire (BEM)
 
@@ -544,10 +511,8 @@ La BEM est l’une des quatre entités de la Direction de l’enseignement milit
 
 Elle gère un fonds moderne d’actualité composé de 130 000 documents d’étude et de recherche spécialisés en étude sur la guerre et la stratégie (ouvrages, revues, thèses, mémoires, rapports et actes congrès), pour partie issus de collections du Collège interarmées de défense, du Collège de l’enseignement supérieur de l’armée de Terre, du Centre d’enseignement supérieur de la marine, du Centre d’études stratégiques aérospatiales, du Centre des hautes études de l’armement, de l’ex-Délégation aux affaires stratégiques et de l’Institut des hautes études de défense nationale,. Elle donne accès à des ressources électroniques (bases de données, revues électroniques et e-books) dans les mêmes domaines de spécialité. Elle assure également la gestion d’un fonds patrimonial de près de 80 000 documents hérité de l’École supérieure de guerre comprenant des manuscrits, des cartes et plans, des imprimés (monographies et périodiques), des cours, rapports et conférences datant du XVIIe au milieu du XXe siècle.
 
-## 2.2. Le programme 212 - Soutien de la politique de la défense
-
 <!-- tableau id=p018-t393 pages=18 -->
-2.2. Le programme 212 - Soutien de la politique de la défense
+- **Titre** : 2.2. Le programme 212 - Soutien de la politique de la défense
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -574,7 +539,6 @@ Elle gère un fonds moderne d’actualité composé de 130 000 documents d’ét
 L’effort financier est principalement consacré à l’entretien et au soutien des musées d’histoire militaire et du Service historique de la défense (SHD) qui sont les principaux vecteurs de la politique culturelle conduite par le ministère des Armées (MINARM). Il se traduit principalement par le versement de subventions de fonctionnement et d’investissement aux trois musées nationaux ayant le statut d’établissements publics (musée de l’Armée, musée national de la Marine, musée de l'Air et de l'Espace).
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
 
 Ces trois établissements sont en effet engagés dans la conduite d’opérations de conservation des collections et de protection des biens et des personnes. À ce titre, en 2025, une partie de la réserve (à hauteur de 3,9 M€) a été levée et allouée aux trois musées sous tutelle du MINARM sous la forme de subvention pour charges d’investissement (SCI) et de subvention pour charges de service public (SCSP) en vue de renforcer leur dispositif de sécurité.
 
@@ -595,7 +559,6 @@ S’agissant du premier objectif, un programme pluriannuel de restauration d’i
 Les crédits hors titre 2 exécutés en 2025 sont conformes aux prévisions. L’écart constaté en CP résulte de la mise en place de crédits en urgence destinés aux travaux de stabilisation puis de restauration des vitraux de l’église de l’Hôtel national des Invalides (3,19 M€).
 
 <!-- p. 20 -->
-<!-- pied-page: 20 -->
 
 En 2025, 6,9 M€ d’AE et 10,4 M€ de CP ont été versés à l’Opérateur du patrimoine et des projets immobiliers de la culture (OPPIC). Ces crédits ont permis de poursuivre les travaux suivants : - Hôtel national des Invalides : poursuite de la restauration de la façade nord et stabilisation/restauration urgente des vitraux du dôme de l’église et des soldats ; - Château de Vincennes : poursuite de la restauration du pavillon de la Reine ; - École militaire : restauration du clos et couvert du bâtiment 001 ; - Val-de-Grâce : restauration de la façade nord, des vitraux et du baldaquin de l’église.
 
@@ -603,10 +566,8 @@ Dans le cadre de la politique immobilière au service de la politique culturelle
 
 Au titre de la politique immobilière, concourant à la politique culturelle, la programmation 2027 s’élève à 4,25 M€ en AE et 10,85 M€ en CP. Ces crédits permettront notamment la poursuite des travaux de restauration de la façade Nord et de l’église du Dôme de l’hôtel national des Invalides ainsi que la poursuite des travaux de restauration du Pavillon de la Reine au château de Vincennes.
 
-### Chapitre 3. Le ministère de la Transition Ecologique et de la Cohésion des territoires
-
 <!-- tableau id=p020-t320 pages=20 -->
-Chapitre 3. Le ministère de la Transition Ecologique et de la Cohésion des territoires
+- **Titre** : Chapitre 3. Le ministère de la Transition Ecologique et de la Cohésion des territoires
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -653,12 +614,9 @@ Chapitre 3. Le ministère de la Transition Ecologique et de la Cohésion des ter
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- pied-page: 21 -->
-
-## 3.1. Le programme 147 – Politique de la ville
 
 <!-- tableau id=p021-t236 pages=21 -->
-3.1. Le programme 147 – Politique de la ville
+- **Titre** : 3.1. Le programme 147 – Politique de la ville
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -684,7 +642,6 @@ L’intervention dans le champ artistique et culturel doit contribuer à promouv
 Les actions et projets culturels mis en œuvre dans le cadre de la politique de la ville concernent l’ensemble des domaines artistiques et culturels. Elle organise son soutien autour des objectifs suivants : - Réduire les écarts d’accès aux équipements, à l’art comme à la pratique artistique au sein des villes ; - Restaurer l’égalité républicaine dans les quartiers défavorisés ; - Améliorer les conditions de vie des habitants ; - Promouvoir l’expression et la création artistique et culturelle issue des territoires prioritaires.
 
 <!-- p. 22 -->
-<!-- pied-page: 22 -->
 
 En 2025, les subventions versées au titre de la culture et de l’expression artistique au sein des contrats de ville se sont élevées à 20,99 M€, soit 6,29 % du total des subventions territoriales de la politique de la ville, contre 5,94 % en 2024 (+810 000 € en un an).
 
@@ -707,12 +664,9 @@ Le dispositif a fêté ses 20 ans en 2025 (500 000 jeunes bénéficiaires depuis
 En 2025, 82 des 95 départements ayant participé au bilan du dispositif (dont 3 ultramarins) ont retenu la culture parmi les deux thématiques principales de leur programmation. Le dispositif a représenté 6 422 actions pour plus de 1,5 million de bénéficiaires, les jeunes constituant chaque année plus de la moitié d’entre eux.
 
 <!-- p. 23 -->
-<!-- pied-page: 23 -->
-
-## 3.2. Le programme 119 – Concours financiers aux collectivités territoriales et à leurs groupements
 
 <!-- tableau id=p023-t122 pages=23 -->
-3.2. Le programme 119 – Concours financiers aux collectivités territoriales et à leurs groupements
+- **Titre** : 3.2. Le programme 119 – Concours financiers aux collectivités territoriales et à leurs groupements
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -740,7 +694,6 @@ Les mesures en faveur de l’extension des horaires d’ouverture des bibliothè
 Depuis 2024, les crédits de la DGD bibliothèques sont restés stables à 94,92 M€ en AE = CP, montant qui sera reconduit dans le PLF pour 2027.
 
 <!-- p. 24 -->
-<!-- pied-page: 24 -->
 
 Concomitamment à son abondement, les modalités réglementaires de répartition de la DGD bibliothèques ont également été réformées en 2024 afin de flécher prioritairement l’abondement budgétaire de 3,5 M€ aux collectivités ultramarines éligibles, conformément à l’une des conclusions du CIOM de 2023. Depuis, le concours particulier comprend trois fractions :
 
@@ -752,10 +705,8 @@ Concomitamment à son abondement, les modalités réglementaires de répartition
 
 Si ces crédits sont inscrits au budget du ministère de l’aménagement du territoire et de la décentralisation, l’instruction des dossiers est conduite par les services déconcentrés du ministère de la culture, en lien avec les préfectures de région. Les demandes de financement relatives aux trois fractions sont à adresser aux directions régionales des affaires culturelles (DRAC) ou aux directions des affaires culturelles (DAC) qui en assurent l’instruction. La gestion budgétaire des crédits est réalisée par les préfectures de région en lien avec la DGCL.
 
-## 3.3. Le programme 112 – Impulsion et coordination de la politique d’aménagement du territoire
-
 <!-- tableau id=p024-t368 pages=24 -->
-3.3. Le programme 112 – Impulsion et coordination de la politique d’aménagement du territoire
+- **Titre** : 3.3. Le programme 112 – Impulsion et coordination de la politique d’aménagement du territoire
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -779,7 +730,6 @@ Il se caractérise par une forte dimension interministérielle tant dans les ré
 Le programme 112 contribue à la promotion des patrimoines culturel et naturel, au soutien à la création artistique et à la démocratisation de la culture principalement par le biais de la section locale du Fonds National d'Aménagement et de Développement du Territoire (FNADT) (action 11) qui regroupe les engagements contractualisés de l’Etat (contrats de plan Etat – région, pactes de développement territorial et contrats de convergence et de transformation). Ces actions s’inscrivent dans le cadre d’une politique d’aménagement du territoire qui prend en compte les objectifs de développement économique des territoires, via le tourisme patrimonial, et de meilleur accès de la population à la culture, notamment dans les territoires ruraux. La politique nationale d’aménagement du territoire doit jouer pleinement son rôle d’impulsion, d’animation et de coordination dans le but de valoriser le développement équilibré et durable du territoire dans son ensemble.
 
 <!-- p. 25 -->
-<!-- pied-page: 25 -->
 
 Les crédits de la section locale du FNADT intègrent les crédits versés pour des opérations de valorisation du patrimoine telles que la rénovation et la modernisation de l’opéra-théâtre de Metz ou le projet de sauvegarde et renouveau de l'abbaye de Luxeuil-les-Bains ou celui de sauvegarde de « La Florentine » à Buire.
 
@@ -793,10 +743,8 @@ En administration centrale, la DGCL s’attache à coordonner et mettre en place
 
 Par ailleurs, l’Agence nationale de la cohésion des territoires (ANCT), opérateur placé sous la tutelle du ministère chargé de la cohésion des territoires, participe également à la mise en place et au suivi des dispositifs spécifiques de cette politique publique.
 
-## 3.4. Le programme 113 – Paysages, eau et biodiversité
-
 <!-- tableau id=p025-t480 pages=25 -->
-3.4. Le programme 113 – Paysages, eau et biodiversité
+- **Titre** : 3.4. Le programme 113 – Paysages, eau et biodiversité
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -816,7 +764,6 @@ Le ministère de la transition écologique, de la biodiversité, de la forêt, d
 Poussés par la dynamique Fond vert en 2024, les moyens en faveur de la culture ont dû être revus à la baisse depuis.
 
 <!-- p. 26 -->
-<!-- pied-page: 26 -->
 
 ### 1) Sites et patrimoine mondial, paysages, publicité extérieure
 
@@ -841,7 +788,6 @@ La politique des sites vise à préserver des paysages remarquables et monuments
 Complémentaire à la politique de protection des sites classés, la démarche Grands sites qui concerne une soixantaine de sites classés a pour objectif de proposer des réponses opérationnelles aux pressions du tourisme en partenariat avec les collectivités concernées. Près de 40 millions de personnes visitent chaque année ces sites emblématiques qui couvrent 700 000 hectares répartis sur 47 départements. Parmi ces sites, 53 sont engagés dans une démarché Grand Site, parmi lesquels 24 bénéficient du label « Grand Site de France ». En 2026, le label a été attribué à deux Grands sites pour la première fois, trois labels ont été renouvelés et trois nouveaux projets Grand Site de France ont été adoptés.
 
 <!-- p. 27 -->
-<!-- pied-page: 27 -->
 
 Enfin, depuis la ratification par la France en 1975 de la Convention du patrimoine mondial, 54 biens ont été inscrits sur la Liste du patrimoine mondial de l’UNESCO, plaçant la France au 4ème rang mondial par le nombre de biens inscrits. Parmi ceux-ci, 7 sont des biens naturels et 2 des biens mixtes (alliant critères culturels et naturels). En complémentarité avec le ministère chargé de la culture, le ministère de la transition écologique, pilote la mise en œuvre de cette Convention pour ce qui concerne les biens dont la valeur universelle exceptionnelle repose sur des critères naturels.
 
@@ -860,7 +806,6 @@ Enfin, les parcs nationaux gèrent plusieurs sites inscrits au patrimoine mondia
 En 2025, les parcs nationaux ont bénéficié de plus de 7,5 M€ de subventions sur le programme 113, dont 4,9 M€ en lien avec des projets répondant aux mesures de la Stratégie Nationale pour la Biodiversité.
 
 <!-- p. 28 -->
-<!-- pied-page: 28 -->
 
 ### Le Conservatoire du littoral et des rivages lacustres (CELRL)
 
@@ -889,7 +834,6 @@ L’établissement développe également une offre nature croissante, notamment 
 Sur le plan écologique, Chambord s’est fortement engagé dans une dynamique de transition en cohérence avec les recommandations de la Cour des comptes. Plusieurs actions structurantes sont à souligner :
 
 <!-- p. 29 -->
-<!-- pied-page: 29 -->
 
 Projet stratégique 2025-2030 : il repose sur quatre axes majeurs, dont deux prioritaires pour le ministère chargé de l’écologie : l’équilibre sylvo-cynégétique et la transition écologique, avec la création d’une direction forêt-biodiversité distincte de la chasse.
 
@@ -907,10 +851,8 @@ En 2025, afin de mener à bien ces missions, la subvention versée au MNHN par l
 
 Créée en janvier 2017, l’unité d’appui et de recherche (UAR) PatriNat assure des missions d’expertise et de gestion des connaissances pour ses quatre tutelles : l’Office français de la biodiversité (OFB), le Museum national d’histoire naturelle (MNHN), le Centre national de la recherche scientifique (CNRS) et l'Institut de recherche pour le développement (IRD). Elle est issue d’une réorganisation des équipes du MNHN ayant une activité d’expertise et de gestion des connaissances sur la nature.
 
-## 3.5. Le programme 205 – Mer, pêche et aquaculture
-
 <!-- tableau id=p029-t449 pages=29 -->
-3.5. Le programme 205 – Mer, pêche et aquaculture
+- **Titre** : 3.5. Le programme 205 – Mer, pêche et aquaculture
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -932,7 +874,6 @@ Au-delà de la définition d’une politique et du pilotage des services, la DGA
 ### De plus, l’entretien régulier des bâtiments et des sites permet également d’en préserver les caractères culturels et patrimoniaux et de pouvoir, lorsqu’une opportunité se présente, confier ces biens à des
 
 <!-- p. 30 -->
-<!-- pied-page: 30 -->
 
 porteurs de projets susceptibles de les mettre en valeur. Dans cette perspective, la DGAMPA participe à l’animation d’un réseau de gestionnaires de phares et contribue à des actions en faveur du patrimoine des phares. Depuis 2024, un conseiller « culture et patrimoine maritimes » assure une mission de coordination de l’ensemble de ces actions, en lien avec les services déconcentrés, d’autres ministères (Culture), les opérateurs de l’Etat, les collectivités et les associations.
 
@@ -949,12 +890,9 @@ Les crédits de l’action 1 sont consacrés principalement aux travaux de conso
 Concernant le FIM (action 8), le dispositif n’a pas été reconduit en 2025. Aussi, les crédits inscrits tant pour 2026 que 2027 correspondent aux paiements prévus dans les conventions des projets retenus lors des éditions 2022, 2023 et 2024 et dont la mise en œuvre est pluriannuelle.
 
 <!-- p. 31 -->
-<!-- pied-page: 31 -->
-
-## 3.6. Le programme 613 – Soutien aux prestations de l'aviation civile (budget annexe)
 
 <!-- tableau id=p031-t107 pages=31 -->
-3.6. Le programme 613 – Soutien aux prestations de l'aviation civile (budget annexe)
+- **Titre** : 3.6. Le programme 613 – Soutien aux prestations de l'aviation civile (budget annexe)
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -977,10 +915,8 @@ L’édition du magazine Aviation Civile, revue institutionnelle de la DGAC diff
 
 Pour 2027, il est prévu de poursuivre ces actions culturelles en lien avec les partenaires institutionnels, associatifs et éditoriaux de la DGAC, dans une logique de valorisation durable du patrimoine et de la mémoire de l’aviation civile.
 
-### Chapitre 4. Le ministère de la Culture
-
 <!-- tableau id=p031-t548 pages=31 -->
-Chapitre 4. Le ministère de la Culture
+- **Titre** : Chapitre 4. Le ministère de la Culture
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1001,7 +937,6 @@ Chapitre 4. Le ministère de la Culture
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- pied-page: 32 -->
 
 <!-- tableau id=p032-t091 pages=32 -->
 | Par missions et programmes (en millions d’euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
@@ -1032,10 +967,8 @@ Chapitre 4. Le ministère de la Culture
 | dont autres titres | 349,1 | 342,9 | 357,2 | 340,6 | 338,6 | 350,2 |
 <!-- /tableau -->
 
-## 4.1. Le programme 131 – Création
-
 <!-- tableau id=p032-t474 pages=32 -->
-4.1. Le programme 131 – Création
+- **Titre** : 4.1. Le programme 131 – Création
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1055,7 +988,6 @@ Chapitre 4. Le ministère de la Culture
 La Direction générale de la création artistique du ministère de la Culture maintient en 2027 un soutien fort à la création, à la diffusion et à l’emploi artistique. Les priorités sont claires : - Renforcer l’accès à la culture pour tous, y compris dans les territoires fragiles ;
 
 <!-- p. 33 -->
-<!-- pied-page: 33 -->
 
 -Stabiliser les parcours professionnels des artistes et techniciens via des dispositifs comme le FONPEPS ou le plan artistes-auteurs ; - Moderniser les infrastructures et accompagner la transition écologique du secteur.
 
@@ -1092,7 +1024,6 @@ o Aide à l’emploi du plateau artistique (APAJ) : Soutien aux spectacles diffu
 o Aide unique à l’embauche : Incitation à la conclusion de CDD longs ou CDI dans le spectacle vivant et enregistré.
 
 <!-- p. 34 -->
-<!-- pied-page: 34 -->
 
 o Aide à l’édition phonographique (ADEP) : Soutien à l’emploi dans le secteur musical.
 
@@ -1141,7 +1072,6 @@ o Arts visuels : pour des projets comme la relocalisation du CNAP à Pantin, la 
 - Entretien des bâtiments : pour des travaux de mise aux normes (ex. : Vieux-Colombier de la Comédie-Française, Théâtre de la Colline).
 
 <!-- p. 35 -->
-<!-- pied-page: 35 -->
 
 ### Transition écologique du secteur culturel
 
@@ -1176,12 +1106,9 @@ o Créés en 2025, ces pôles (12 établissements leaders et 50 partenaires) ren
 - Bâtiments culturels : Les rénovations intègrent systématiquement des critères de performance énergétique (isolation, chauffage durable, etc.)
 
 <!-- p. 36 -->
-<!-- pied-page: 36 -->
-
-## 4.2. Le programme 175 – Patrimoines
 
 <!-- tableau id=p036-t088 pages=36 -->
-4.2. Le programme 175 – Patrimoines
+- **Titre** : 4.2. Le programme 175 – Patrimoines
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1215,7 +1142,6 @@ Cette deuxième orientation stratégique vise notamment à mieux prendre en comp
 La participation de l’État à la politique patrimoniale répond à un fort enjeu de fierté et de cohésion nationale. Le patrimoine, du fait de sa présence sur l’ensemble du territoire, demeure le domaine culturel le plus accessible à toute la population qui y est fortement attachée. Vecteur essentiel d’accès à la culture sur l’ensemble du territoire, le programme 175 « Patrimoines » s’inscrit pleinement dans la mission « Culture » du budget de l’État.
 
 <!-- p. 37 -->
-<!-- pied-page: 37 -->
 
 Le patrimoine et l’architecture constituent des moteurs économiques majeurs pour les territoires, en particulier dans les zones rurales où les monuments patrimoniaux structurent souvent l’attractivité touristique locale. Les monuments bénéficiant d’une valorisation touristique génèrent en effet des revenus importants pour le tissu économique, de nombreux emplois créés, ainsi qu’un véritable effet d’entraînement sur les territoires, en dynamisant l’artisanat local, les services et l’économie de proximité.
 
@@ -1240,7 +1166,6 @@ Pour le budget de l’État, le programme « Patrimoines » se décline en six a
 - Le budget de cette action pour 2027 s’élève à 403,8 M€ en AE et 454,6 M€ en CP. Il intègre notamment des mesures destinées à accompagner de grands projets d’investissement portés par des opérateurs muséaux, tels que la rénovation technique et le réaménagement du Centre Pompidou, ainsi que le schéma directeur de restauration de l’Établissement public du Palais de la Porte Dorée (EPPPD).
 
 <!-- p. 38 -->
-<!-- pied-page: 38 -->
 
 ### Patrimoine archivistique
 
@@ -1260,10 +1185,8 @@ Pour le budget de l’État, le programme « Patrimoines » se décline en six a
 
 - Le budget consacré au patrimoine archéologique est fixé à 166,7 M€ en AE et 165,0 M€ en CP dans le PLF 2027. Il permet d’accentuer cette année le soutien du programme 175 à la politique publique archéologie sous-marine, en lien avec le service à compétence nationale du Département des recherches archéologiques subaquatiques et sous-marines (DRASSM).
 
-## 4.3. Le programme 361 – Transmission des savoirs et démocratisation de la culture
-
 <!-- tableau id=p038-t546 pages=38 -->
-4.3. Le programme 361 – Transmission des savoirs et démocratisation de la culture
+- **Titre** : 4.3. Le programme 361 – Transmission des savoirs et démocratisation de la culture
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1281,7 +1204,6 @@ Pour le budget de l’État, le programme « Patrimoines » se décline en six a
 ### Le programme n° 361 « Transmission des savoirs et démocratisation de la culture » regroupe l’ensemble des crédits liés aux politiques d’enseignement supérieur Culture, à la démocratisation et à l’éducation
 
 <!-- p. 39 -->
-<!-- pied-page: 39 -->
 
 artistique et culturelle, au soutien à la langue française et aux langues de France ainsi qu’à la recherche culturelle et à la culture scientifique et technique.
 
@@ -1292,19 +1214,16 @@ La stratégie du programme 361 s’articule autour de cinq grandes priorités :
 -311,78 M€ en AE et 310,17 M€ en CP pour les établissements d’enseignement supérieur et l’insertion professionnelle (ces crédits intègrent le soutien apporté par le ministère de la Culture aux établissements d’enseignement spécialisé) ; - 277,81 M€ en AE et 272,34 M€ en CP pour la démocratisation et l’éducation artistique et culturelle ; - 4,03 M€ en AE et en CP pour le développement de la langue française et des langues de France ; - 128,31 M€ en AE et 125,50 M€ en CP pour la recherche culturelle et la culture scientifique et technique. Les actions réalisées ou en cours, couvrent les domaines suivants. L’enseignement supérieur culture (311,78 M€ en AE et 310,17 M€ en CP) L'enseignement supérieur culture (ESC) compte 97 établissements répartis sur le territoire qui accueillent près de 37 000 étudiants dans les secteurs de l’architecture, du patrimoine, des arts plastiques, du spectacle vivant, du cinéma et de l’audiovisuel, au sein de formations à la fois professionnelles et riches en enseignements généraux et théoriques. En 2027, la priorité du ministère de la Culture sera de poursuivre la mise en œuvre de la stratégie ministérielle de l’enseignement supérieur élaborée en 2024. Celle-ci repose sur les axes structurants suivants : - Axe I : Rendre l’enseignement supérieur culture accessible à tous dans les territoires - Axe II : Former des acteurs de la culture aux défis contemporains et à venir, et améliorer leur insertion professionnelle dans les territoires - Axe III : Améliorer la qualité de vie étudiante - Axe IV : Favoriser l’internationalisation et renforcer la visibilité de l’ESC dans les territoires
 
 <!-- p. 40 -->
-<!-- pied-page: 40 -->
 
 -Axe V : Réformer ou améliorer la gestion et le pilotage stratégiques des établissements Cette stratégie ministérielle de l’enseignement supérieur cuture est formalisée dans l’objectif de relever différents défis et de répondre aux 8 enjeux suivants : - Offrir au plus grand nombre la possibilité d’accéder à l’enseignement supérieur culture, avec par exemple l’exonération des frais de scolarité des étudiants boursiers qui sera compensée ; - Améliorer les conditions de vie des étudiants (précarité financière, enjeux de santé, questions liées aux discriminations et à la prévention et la lutte contre toutes les formes de violence) ; - Favoriser une insertion professionnelle adaptée aux métiers de la culture et aux territoires ; - Renforcer l’internationalisation des écoles et des formations ; - Renforcer la reconnaissance des formations publiques de l’enseignement supérieur culture et l’intégration des diplômes dans le schéma licence-master-doctorat (LMD) ; - Inscrire les établissements de l’enseignement supérieur au sein des regroupements universitaires et des schémas régionaux de l’enseignement supérieur, de la recherche et de l’innovation selon les préconisations de l’inspection générale des affaires culturelles (IGAC) ; - Préciser les modèles de gestion des établissements des écoles territoriales ; - Inscrire les enjeux des transitions sociétales, écologiques et numériques au cœur même des pratiques et des enseignements. En 2027 les objectifs prioritaires seront : - de poursuivre la diversification du recrutement dans les écoles notamment en renforçant l’implication des établissements dans les dispositifs d’égalité des chances (cordées de la réussite, Fondation Culture et Diversité, etc.) ; - d’améliorer l’insertion professionnelle, grâce au développement d’incubateurs pour les jeunes diplômés et de plateformes d’alumni ; - d’améliorer la qualité de vie des étudiants en construisant un plan santé à l’échelle de tous les établissements, et en promouvant le développement de l’engagement étudiant et des césures ; - de renforcer la lutte contre toutes les formes de violence et de discrimination, notamment en poursuivant les actions de formation initiées en 2026 à destination des étudiants et des personnels enseignants, agents techniques et agents administratifs ; - de renforcer les dispositions d’inclusion des personnes en situation de handicap, notamment par le déploiement d’un plan de formation. En particulier, des financements seront alloués dans le cadre d’un appel à manifestation d’intérêt « écoles accessibles démonstratrices » (mesure n° 38 annoncée lors de la conférence nationale du handicap (CNH) 2026) ; - de poursuivre la structuration de la recherche au sein des établissements ; - de développer des réflexions en faveur du développement d’une offre de formation continue adaptée aux métiers de la culture ; - de finaliser une réforme des classes préparatoires et des concours d’entrée dans les établissements d’enseignement supérieur Culture ; - d’engager une mise à jour de l’organisation des études en architecture pour tenir compte de l'évolution des métiers de l'architecture et des attentes des étudiants en matière de transition écologique ; - de poursuivre les travaux relatifs aux développements d’outils de gestion pédagogique permettant d’intégrer les dispositifs du ministère de l’enseignement supérieur et de la DGEFP (Insersup, passeport de compétences, carte européenne étudiante, VAE). Le soutien à la démocratisation et à l’éducation artistique et culturelle (277,81 M€ en AE et 272,34 M€ en CP)
 
 La participation à la vie culturelle de l’ensemble de la population, quels que soient les territoires ou les situations de vie, est un objectif prioritaire du ministère, qui s’inscrit désormais dans une démarche de respect des droits culturels, dont il s’agit de favoriser l’exercice effectif. Cette politique se traduit notamment par un renforcement de l’Éducation artistique et culturelle (EAC) à destination de l’enfance et de la jeunesse, afin que 100 % des enfants en bénéficient sur tous leurs temps de vie. Elle repose également sur une politique d’aménagement culturel des territoires, et un dialogue constant avec les collectivités territoriales. Dans le domaine de l’EAC, le ministère de la Culture soutient les pratiques artistiques et culturelles dans leur diversité (musique, théâtre, danse, livre et lecture, arts visuels, architecture, patrimoine, médias et numérique etc.) dès le temps de la toute petite enfance, en lien avec les familles, puis en et hors temps scolaire. La présence artistique est intensifiée dans les établissements scolaires et les lieux d’accueil des enfants et des jeunes, notamment dans les quartiers prioritaires de la politique de la ville, dans les territoires ruraux et dans les territoires ultramarins, et une attention particulière est portée aux jeunes en situation spécifique (handicap, décrochage scolaire, protection judiciaire de la jeunesse, etc.). Le Pass Culture contribue à garantir à chaque jeune un accès autonome aux pratiques artistiques et culturelles de son choix, en encourageant la diversité de ces dernières. Le ministère de la Culture est particulièrement attentif à ce qu’enfants et jeunes puissent s’approprier pleinement leur environnement culturel de proximité, ce qui suppose des stratégies territorialisées, en dialogue étroit avec les collectivités territoriales et tenant compte des enjeux de mobilité. En 2027, face à la montée des usages numériques et à leurs effets sur les enfants et les adolescents, le ministère de la Culture mobilisera l’éducation artistique et culturelle (EAC), tout comme l’éducation aux médias, au numérique et à l’information et la diffusion de la culture scientifique et technique au service d’une stratégie visant à former des jeunes capables de discernement, tout en leur offrant des alternatives concrètes, accessibles et désirables aux écrans. Pour favoriser l’accès et la participation de tous les habitants à la vie culturelle, le ministère de la Culture soutient des initiatives d’envergure nationale favorisant les pratiques artistiques et culturelles, et leur essor en ruralité, à travers notamment le plan en faveur des fanfares et des orchestres d’harmonie qui s’est élargi en 2025 aux arts et traditions populaires. En ce qui concerne la place de la culture dans les dynamiques territoriales, le ministère poursuivra ses efforts en direction des habitants des territoires les plus éloignés de l’offre culturelle, notamment les quartiers prioritaires de la politique de la ville, les territoires ruraux et les territoires ultramarins. Cette politique volontariste passe par une coopération renforcée en interministériel, avec les collectivités territoriales, les réseaux associatifs et les acteurs artistiques et culturels et par la mobilisation de dispositifs (Fonds d’innovation territoriale, Fonds ultramarin de cohésion territoriale, soutien aux tiers-lieux, Micro-Folies par exemple.) En ce qui concerne les quartiers prioritaires de la politique de la ville (QPV), le ministère de la Culture est engagé durablement aux côtés du ministère l’Aménagement du territoire et de la Décentralisation (Ministère délégué à la Ville) et de l’Agence nationale de la cohésion des territoires dans son volet d’action en direction des QPV. Le ministère de la Culture est impliqué dans les QPV depuis de nombreuses années et son action passe par plusieurs canaux :
 
 <!-- p. 41 -->
-<!-- pied-page: 41 -->
 
 -Au niveau national, l’action du ministère à destination des QPV s’inscrit dans les engagements pris au sein du Comité interministériel des villes (CIV) du 6 juin 2025 au sein duquel il porte 4 mesures ; - Au niveau local, les DRAC/DAC interviennent selon plusieurs modalités : contrats de ville, financement de projets, contractualisations, mobilisation des équipements et structures culturelles, notamment labellisées. En ce qui concerne les territoires ruraux, le ministère mobilise à la fois ses services déconcentrés et ses opérateurs. Les DRAC/DAC interviennent principalement dans le cadre de contractualisations avec les collectivités territoriales pour renforcer la présence artistique et culturelle dans les territoires ruraux tandis que les opérateurs nationaux et les structures labellisées déploient des actions- hors-les-murs au plus près des habitants. De plus, avec le Plan culture et ruralité, lancé en 2024, le ministère de la Culture renforce son action culturelle en milieu rural en ’accompagnant les acteurs culturels et les collectivités territoriales dans leurs projets, toutes disciplines confondues (cinéma, spectacle vivant, lecture publique, patrimoines, artothèques, radios …). Par ailleurs, le ministère de la Culture poursuit sa mobilisation dans le cadre du Plan France Ruralités, avec 4 mesures Culture dont le déploiement de 199 Micro-Folies en milieu rural. Il contribue également aux programmes « Petites villes de demain » et « Villages d’Avenir » pilotés par l’Agence nationale de la cohésion des territoires. La relation partenariale avec les collectivités territoriales et les associations et fédérations d’élus est également approfondie, notamment grâce au Conseil national des territoires pour la culture et de sa déclinaison locale, les Conseils locaux des territoires pour la culture qui offrent un cadre d’échange et de débat sur les enjeux et les orientations des politiques culturelles sur les territoires. Afin de proposer une alternative aux écrans pour les enfants et les jeunes, dans le cadre du hors temps scolaire, l’opération « Vacances culturelles » s’est substituée au dispositif de l’« Eté culturel ». Elle vise à offrir aux enfants et aux jeunes des propositions culturelles et artistiques gratuites pendant les vacances scolaires de l’été, de la Toussaint et de Noël.. Cette opération permet de soutenir des actions artistiques et culturelles (stages, ateliers, sensibilisation, séjours) favorisant la pratique artistique des jeunes – en priorité ceux qui ne partent pas en vacances-  sur tout le territoire métropolitain et ultramarin en ciblant notamment les zones prioritaires (ruralité, politique de la ville), Plusieurs opérateurs culturels et de nombreuses associations de proximité sont parties prenantes de cette opération qui valorisera tous les domaines  et en particulier le patrimoine, le livre et la lecture et l’éducation aux médias. Cette opération est complémentaire des opérations Quartiers d’Eté. Dans le prolongement de ces actions, le ministère de la Culture et ses directions régionales (DRAC), en partenariat avec les collectivités territoriales, poursuivront les actions en faveur des territoires prioritaires et des publics empêchés notamment les personnes malades, en situation de handicap et/ou âgées en perte d’autonomie ou dépendantes, à domicile comme dans les EPHAD. Le partenariat avec le ministère de la Santé, des Familles, de l’Autonomie et des Personnes handicapées ainsi qu’avec le ministère du Travail et des Solidarités permet de renforcer la participation à la vie culturelle et les pratiques artistiques dans ce domaine. Les politiques orientées vers les personnes nécessitant un accompagnement particulier sont construites et pilotées en interministériel à travers des conventions et protocoles dédiés (Culture/Santé, médico-social, handicap, Culture/Justice, Culture/Politique de la ville, Culture/Agriculture) et s’appuient sur les établissements publics, les structures culturelles, le monde associatif, notamment les réseaux d’éducation populaire et les associations de solidarité. Les cadres interministériels d’action sont régulièrement renouvelés afin d’être en parfaite adéquation avec les évolutions sociales et professionnelles des secteurs ciblés. Ainsi, une nouvelle convention nationale culture/santé, médico-social et handicap a été signée en juillet 2025 par les trois ministres concernés. Par ailleurs, ces politiques font l’objet de collaborations ambitieuses avec les principales têtes de réseau de l’éducation populaire et de la solidarité avec lesquelles le ministère de la Culture s’engage dans le cadre d’un soutien pluriannuel fixé dans des CPO (conventions pluriannuelles d’objectifs) resignées en 2026 pour une période quadriennale. Ces politiques pilotées, au sein de l’administration centrale, par la Direction générale de la démocratie culturelle, des enseignements et de la recherche, sont mises en œuvre, en région, par les DRAC (Directions régionales des affaires culturelles). En lien avec les services déconcentrés des autres ministères partenaires et avec les collectivités elles accompagnent la structuration de ces politiques sur leurs territoires et soutiennent des projets artistiques et culturels dans les structures sanitaires (notamment les hôpitaux), les établissements sociaux et médicosociaux, de la justice  (établissements pénitentiaires et structures de la protection judiciaire de le jeunesse), et les structures implantées dans les quartiers politique de la ville et les zones rurales.
 
 <!-- p. 43 -->
-<!-- pied-page: 43 -->
 
 Dans ce cadre, l’enjeu de la formation intersectorielle est central afin de sensibiliser et d’outiller les professionnels des champs culturels et sociaux à la mise en œuvre d’actions artistiques et culturels dans leurs établissements respectifs. Ainsi, une nouvelle convention a été signée en mai 2026 entre le ministère de la Culture et l’Ecole nationale de protection judiciaire de la jeunesse (PJJ) afin de renforcer la vie culturelle de l’école et de former, dans le cadre de la formation initiale et contenue, les professionnels de la PJJ, notamment les éducateurs. Le ministère continuera également à soutenir le tourisme culturel comme vecteur de dynamisation et d’attractivité des territoires, grâce notamment au partenariat avec l’union nationale des associations de tourisme (UNAT), l’association tête de réseau du tourisme social et solidaire et à travers le label « Capitale française de la culture », visant à encourager, valoriser et soutenir les nombreuses collectivités qui font le choix de la culture pour dynamiser leur territoire. La convention de partenariat entre le ministère et le groupement d’intérêt économique Atout France, opérateur unique de l’Etat dans le secteur du tourisme, est renouvelée annuellement et comprend un important volet « promotion de l’offre culturelle des territoires » : patrimoines, création artistique, Eté culturel, Mondes nouveaux, Olympiade culturelle, etc. Le ministère a aussi contribué au plan de reconquête et de transformation du tourisme « Destination France » présenté en novembre 2021 par le Premier ministre. Enfin, un projet de renouvellement et d’actualisation de la convention interministérielle Culture-Tourisme est également en cours. Enfin, en matière de numérique, le ministère de la Culture élabore et met en œuvre une stratégie ministérielle orientée vers la diffusion et la valorisation des contenus culturels numériques, en vue d’accroître leur accessibilité au plus grand nombre. Le ministère s’attachera à resserrer les liens entre les acteurs culturels et ceux de l’écosystème de l’innovation numérique en soutenant la structuration du tissu économique culturel. L’emploi et le développement de la langue française et du plurilinguisme (4,03 M€ en AE et en CP) L'action du ministère est portée par la délégation générale à la langue française et aux langues de France (DGLFLF), chargée d’animer et de coordonner la politique linguistique du Gouvernement, selon une vocation transversale et interministérielle. Il s’agit en premier lieu de veiller à l’emploi du français, « langue de la République », dans notre société, élément essentiel de cohésion. Il s’agit également de promouvoir le plurilinguisme, y compris celui de nos langues de France, et de soutenir les solidarités francophones à l’international. Cette politique publique se déploie à travers plusieurs grands chantiers mobilisateurs, comme autant d’axes de travail prioritaires :
 
@@ -1313,7 +1232,6 @@ Dans ce cadre, l’enjeu de la formation intersectorielle est central afin de se
 -Mettre en œuvre une stratégie numérique ambitieuse au service du français et de la diversité linguistique, dans un contexte de développement de l’intelligence artificielle. Le traitement automatique des langues et la « découvrabilité » des contenus francophones en ligne sont au cœur de nos projets, concrétisés par la création d’un centre de référence des technologies des langues à Villers-Cotterêts : sur le plan européen, le consortium ALT-EDIC est lancé ; sur le plan de la francophonie, la coopération France-Québec pour la découvrabilité porte ses fruits.
 
 <!-- p. 44 -->
-<!-- pied-page: 44 -->
 
 -Favoriser l’appropriation et la maîtrise de la langue française, pour améliorer l’insertion dans la vie sociale, professionnelle et culturelle des publics fragiles, et lutter contre l’illettrisme. Le programme « Action culturelle et langue française » reste mis en œuvre de façon déconcentrée avec les DRAC et les acteurs de terrain.
 
@@ -1330,7 +1248,6 @@ Le ministère soutient également la recherche au sein de groupements d’intér
 Le ministère collabore notamment avec l’ANR lors d’appels à projets et apporte son soutien à la réalisation de colloques ou de séminaires tels que les Rencontres recherche et création dans le cadre du Festival d’Avignon.
 
 <!-- p. 45 -->
-<!-- pied-page: 45 -->
 
 En matière de culture scientifique, technique et industrielle, le ministère de la Culture est chargé d’assurer, en coordination avec le ministère de l’enseignement supérieur, de la recherche et de l’espace, la diffusion au plus large public des connaissances scientifiques, techniques et industrielles, ainsi que les enjeux de société liés à leur développement. Cette action est principalement assurée par l’opérateur Universcience, établissement public regroupant le Palais de la découverte et la Cité des sciences et de l’industrie (EPPDCSI) placé sous la tutelle des deux ministères.
 
@@ -1338,10 +1255,8 @@ Grâce à Universcience, qui bénéficiera d’une subvention pour charges de se
 
 Universcience continuera à mettre l’accent sur l’accroissement de son influence et de son rayonnement sur le territoire national et à l’international : meilleure visibilité de ses actions, en continuant à proposer et à promouvoir l’offre culturelle et scientifique française particulièrement diversifiée sur site, hors les murs et dématérialisée (expositions thématiques, activités de médiation et conférences, offre événementielle accrue, activités numériques), intensification de sa mise en réseau et du partage des informations. Par ailleurs, la réouverture du palais de la Découverte prévue en mars 2027 contribuera à l’atteinte de cet objectif.
 
-## 4.4. Le programme 224 – Soutien des politiques du ministère de la Culture
-
 <!-- tableau id=p045-t407 pages=45 -->
-4.4. Le programme 224 – Soutien des politiques du ministère de la Culture
+- **Titre** : 4.4. Le programme 224 – Soutien des politiques du ministère de la Culture
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1367,7 +1282,6 @@ Il renforcera son action pour la diffusion et la projection internationale des a
 Le ministère maintient son engagement en faveur de l’accueil des artistes, journalistes et professionnels de la culture en situation de danger, en mettant en œuvre des actions de formation et d’accompagnement des professionnels ukrainiens pour la sauvegarde du patrimoine en danger, ainsi qu’en assurant l’accueil d’urgence des artistes de Gaza.
 
 <!-- p. 46 -->
-<!-- pied-page: 46 -->
 
 Il a aussi renforcé son action en faveur de la valorisation et la promotion de l’expertise des institutions culturelles publiques françaises, ainsi que l’accompagnement des projets structurants dans les pays prioritaires, en particulier au Moyen-Orient et en Asie. En 2025, une priorité a été accordée à la mise en œuvre du partenariat stratégique avec l’Arabie saoudite, amorcé par la signature de treize accords sectoriels en 2024 et 2025, associant plusieurs établissements publics. Outre la poursuite de projets d’envergure dans les pays du Golfe (Arabie saoudite, Emirats arabes unis, Qatar), le ministère déploie des projets dans d’autres zones géographiques avec des projets en Afrique (Bénin, Cameroun, île Maurice, Djibouti, Maroc), en Europe (Danemark, Macédoine du Nord, Serbie, Slovénie), en Asie (Cambodge, Hong Kong, Indonésie), en Asie centrale (Kazakhstan, Ouzbékistan) et en Amérique du Sud (Chili).
 
@@ -1394,7 +1308,6 @@ Le ministère dispose d’un Plan de lutte contre les violences et harcèlements
 En lien avec le Département des études, de la prospective, des statistiques et de la documentation, l’équipe de la Haute fonctionnaire à l’égalité, la diversité et la prévention des discriminations (HFEDPD) a travaillé sur l’Observatoire de l'égalité femmes/ hommes dans la culture et la communication.
 
 <!-- p. 47 -->
-<!-- pied-page: 47 -->
 
 Le ministère de la Culture a renouvelé en mai 2025 son engagement pour la période 2025 – 2027 en signant la Charte d’engagement LGBT+ de l’association l’Autre Cercle, qui œuvre pour l’inclusion des personnes Lesbiennes, Gay, Bisexuelles ou Transgenres dans le monde du travail.
 
@@ -1423,14 +1336,11 @@ En matière de politique de ressources humaines, le ministère poursuit les effo
 Les mesures catégorielles ont principalement financé la révision des conditions de rémunération des personnels pédagogiques contractuels des écoles nationales supérieures d’art et de design (ENSART), des écoles nationales supérieures d’architecture (ENSA) et des conservatoires nationaux supérieurs de musique et de danse de Paris et de Lyon. Elles ont également permis de poursuivre la montée en charge du régime indemnitaire des enseignants-chercheurs (corps des professeurs et maîtres de conférences) des ENSA et la convergence indemnitaire avec les autres ministères (corps des attachés d’administration).
 
 <!-- p. 48 -->
-<!-- pied-page: 48 -->
 
 Enfin, le ministère a déployé la protection sociale complémentaire à partir du 1er octobre 2025.
 
-## 4.5. Le programme 180 – Presse et médias
-
 <!-- tableau id=p048-t169 pages=48 -->
-4.5. Le programme 180 – Presse et médias
+- **Titre** : 4.5. Le programme 180 – Presse et médias
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1444,7 +1354,7 @@ Enfin, le ministère a déployé la protection sociale complémentaire à partir
 | Contribution à l'audiovisuel et à la diversité radiophonique* |  |  |  |  |  |  |
 | dont titre 2 |  |  |  |  |  |  |
 
-* les crédits relatifs à la diversité radiophonique sont inclus dans la ligne Presse et médias. Les crédits relatifs au financement de l’audiovisuel public sont traités à part, dans la deuxième partie (compte de concours financiers « Avances à l’audiovisuel public »)
+- **Note** : * les crédits relatifs à la diversité radiophonique sont inclus dans la ligne Presse et médias. Les crédits relatifs au financement de l’audiovisuel public sont traités à part, dans la deuxième partie (compte de concours financiers « Avances à l’audiovisuel public »)
 <!-- /tableau -->
 
 La vitalité, le pluralisme et le développement de la presse et des médias sous toutes leurs formes, notamment les médias locaux dont l’ancrage territorial est essentiel, constituent plus que jamais des enjeux majeurs de notre vie démocratique. Le programme 180 « Presse et médias » regroupe, dans cette perspective, les moyens budgétaires permettant de soutenir la presse et les médias dans toute leur diversité d’expression. A cette fin, ce programme comporte cinq actions respectivement consacrées aux relations financières de l’État avec l’Agence France-Presse (AFP) (action 1), aux aides directes à la presse écrite (action 2), au soutien aux médias de proximité (action 5), au soutien à l’expression radiophonique locale (action 6) et au soutien à la Compagnie internationale de radio et télévision (CIRT) (action 7).
@@ -1458,7 +1368,6 @@ Pour demeurer pertinent et efficient, le système des aides à la presse continu
 L’accès de nos concitoyens à une presse pluraliste sur l’ensemble du territoire et dans de bonnes conditions constitue un enjeu démocratique de premier plan. Les aides à la diffusion, qui viennent diminuer les coûts de distribution de la presse supportés par les éditeurs, permettent de réduire le prix de vente final des publications et de favoriser ainsi la plus large diffusion des titres, et donc des courants de pensée et d’opinion qu’ils véhiculent. Dans le cadre du protocole d’accord du 14 février 2022, les aides à la diffusion des titres aux abonnés ont fait l’objet d’une réforme majeure mise en œuvre en 2023, afin de clarifier le soutien public à cette distribution : l’aide à l’exemplaire pour les titres de presse postés ou portés (décret n°2023-132 du 24 février 2023) a été créée, en lieu et place du système précédent reposant sur des tarifs postaux privilégiés pour la presse IPG et une aide au portage. En LFI 2026, ce soutien a été doté à hauteur de 33,7 M€ pour l’aide à l’exemplaire pour les titres de presse portés et de 59,61 M€ pour l’aide à l’exemplaire pour les titres de presse postés. L’ensemble de la presse continue de bénéficier de tarifs postaux privilégiés.
 
 <!-- p. 49 -->
-<!-- pied-page: 49 -->
 
 Par ailleurs, à la suite de la mission confiée aux inspections générales des finances et des affaires culturelles en 2023, dont le rapport a été publié en avril 2024, et de la large concertation du secteur entre 2024 et 2026 par la ministre de la Culture, l’État continue d’apporter son concours à la distribution de la presse dans les points de vente partout en France. Une réforme de l’aide à la distribution de la presse nationale au numéro est ainsi entrée en vigueur en 2026. Dotée à hauteur de 22,5 M€ en 2026, l’aide réformée répond à un double objectif : le renforcement du soutien au pluralisme, par le biais d’un élargissement du périmètre des bénéficiaires aux hebdomadaires nationaux IPG, d’une part, et l’adoption d’une logique industrielle au soutien à la distribution par le soutien de la presse quotidienne nationale non-IPG qui représente 45% des volumes vendus de PQN.
 
@@ -1471,7 +1380,6 @@ Le programme 180 porte également les crédits consacrés par l’État à l’A
 Outre l’existence de tarifs postaux spécifiques, les aides directes à la presse sont complétées par plusieurs dépenses fiscales. Les publications de presse sont assujetties au taux particulier (dit « super réduit ») de TVA de 2,1 % dans l’hexagone (1,05 % en Guadeloupe, en Martinique et à la Réunion). Ce dispositif fiscal a été étendu aux services de presse en ligne. 1 450 entreprises ont ainsi bénéficié du taux super réduit de TVA pour la presse en 2024 qui représente un soutien de 57 M€ au titre du budget de l’Etat (119 M€ toutes APU). Son coût pour l’Etat a été évalué à 58 M€ pour 2025.
 
 <!-- p. 50 -->
-<!-- pied-page: 50 -->
 
 D’autres dépenses fiscales et sociales concourent par ailleurs au soutien du secteur de la presse, telles que l’exonération de contribution économique territoriale, la déduction spéciale sur l’impôt sur les sociétés prévue en faveur des entreprises de presse, ou encore l’exonération des charges patronales pour les vendeurs-colporteurs et porteurs de presse. Le programme 180 compense par ailleurs le manque à gagner découlant de cette exonération à l’Agence centrale des organismes de sécurité sociale (ACOSS), à hauteur de 10,97 M€ en 2025.
 
@@ -1486,12 +1394,9 @@ Les crédits du programme 180 « Presse et médias » apportent également un so
 Enfin, les crédits alloués à la radio franco-marocaine Médi1 par l’intermédiaire de la Compagnie internationale de radio et télévision (CIRT) pour assurer la couverture des coûts salariaux des journalistes français travaillant à Médi1 s’établissent à 1,7 M€ en 2026.
 
 <!-- p. 51 -->
-<!-- pied-page: 51 -->
-
-## 4.6. Le programme 334 – Livre et industries culturelles
 
 <!-- tableau id=p051-t109 pages=51 -->
-4.6. Le programme 334 – Livre et industries culturelles
+- **Titre** : 4.6. Le programme 334 – Livre et industries culturelles
 
 | (en millions d'euros) |  | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1517,7 +1422,6 @@ L’État joue en outre un rôle moteur en matière d’expérimentation et d’
 L’État s’attache parallèlement à la valorisation des collections patrimoniales dont les personnes publiques sont propriétaires, qu’elles soient conservées au sein de la Bibliothèque nationale de France
 
 <!-- p. 52 -->
-<!-- pied-page: 52 -->
 
 (BnF) ou bien dans des bibliothèques relevant de collectivités territoriales. L’État soutient ainsi l’enrichissement, le signalement et la numérisation de ces collections, notamment au travers de la politique de coopération de la BnF, dont Gallica et le catalogue collectif de France constituent les programmes les plus emblématiques.
 
@@ -1534,7 +1438,6 @@ La politique publique en faveur de la filière musicale est notamment déployée
 En 2023, le Gouvernement a lancé une mission parlementaire portant sur le financement du soutien public à la filière musicale, notamment via le CNM, dans un contexte d’extinction des dispositifs de soutien exceptionnel déployés pendant la crise sanitaire et d’incertitude pesant sur les perspectives de financement de l’établissement (baisse du rendement de la taxe sur les billetteries de spectacles du fait de la crise sanitaire, baisse des contributions des organismes de gestion collective). Cette mission a permis d’aboutir à la création d’une taxe sur la location en France de phonogrammes musicaux et de vidéomusiques destinés à l'usage privé du public dans le cadre d'une mise à disposition à la demande sur les réseaux en ligne (dite « taxe streaming »), et dont le produit est affecté au CNM dans la limite d’un plafond fixé à 18 M€ en 2024 et 2025 et relevé à 21 M€ depuis 2026 (+ 3 M€ par rapport à 2025). Le plafond de la taxe billetterie, également affectée au CNM, a quant à lui été relevé à 58 M€ en 2026 (+ 5 M€ par rapport à 2025), un nouveau relèvement de ce plafond de +11 M€ est proposé en projet de loi de finances pour 2027. Le budget du CNM est par ailleurs alimenté par une subvention pour charges de service public, dont le montant a été ramené en 2026 au niveau des charges de personnel et de fonctionnement de l’établissement, soit près 19,8 M€ (contre 26,9 M€ en 2025).
 
 <!-- p. 53 -->
-<!-- pied-page: 53 -->
 
 Enfin, le ministère se consacre au soutien à l’entrepreneuriat culturel à travers un appel à projets dédié à la formation et à l’insertion professionnelle des jeunes entrepreneurs culturels. Cette action se traduit également par l’organisation du Forum Entreprendre dans la culture. Cette manifestation annuelle a pour but d’apporter des informations pratiques aux entrepreneurs des filières culturelles, afin de les aider dans leur professionnalisation et la structuration de leur entreprise, mais aussi aux étudiants ou jeunes diplômés qui souhaitent entreprendre dans ces secteurs et aux institutionnels qui souhaitent transmettre une information fiable à leurs interlocuteurs. Sa 12ème édition s’est déroulée du 7 au 9 juillet 2026, et se prolongera au travers de ses déclinaisons régionales. Le ministère soutient également la découvrabilité en ligne des contenus culturels francophones à l’ère de l’IA, notamment au moyen d’un appel à projet. Ces différentes mesures sont mises en œuvre grâce à un budget de 1,1 M€ en 2026.
 
@@ -1579,12 +1482,9 @@ Plus largement, la stratégie interministérielle d’accélération des industr
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- pied-page: 54 -->
-
-## 5.1. Le programme 134 – Développement des entreprises et régulation
 
 <!-- tableau id=p054-t134 pages=54 -->
-5.1. Le programme 134 – Développement des entreprises et régulation
+- **Titre** : 5.1. Le programme 134 – Développement des entreprises et régulation
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1611,17 +1511,13 @@ Un protocole d’accord entre le secteur de la presse, La Poste et l’Etat a é
 Pour 2025, le versement de la subvention à La Poste pour sa mission de transport et de distribution de la presse s’est élevé à 38,5 M€. La compensation versée par l’Etat en 2026 est le montant arrêté par la loi de finances soit 24,2 M€. Le 5 décembre 2022, la Commission européenne a déclaré compatible avec le marché intérieur l’aide versée par l’Etat à La Poste dans le cadre de la mission de transport et de distribution de la presse. Actions en faveur du commerce, de l’artisanat et des services
 
 <!-- p. 55 -->
-<!-- pied-page: 55 -->
 
 La contribution du ministère en charge de l’artisanat et du commerce dans le domaine culturel, pour le programme 134 (action 23), porte sur des crédits affectés à des opérations « métiers d’art » et « transmission des savoir-faire ». La liste des 281 métiers d’art a été fixée par l’arrêté du 24 décembre 2015. Les métiers d’art font partie du patrimoine vivant (patrimoine culturel immatériel) et nécessitent un accompagnement spécifique des pouvoirs publics. Il s’agit en effet de métiers à petits flux de formation, de haute technicité, nécessitant un temps d’apprentissage long et dont certaines filières de formation ont disparu ou n’ont même jamais existé. En 2023, l’Etat a renforcé son engagement pour soutenir ces métiers d’exception avec le lancement d’une « stratégie nationale en faveur des métiers d’art » qui a été annoncée le 30 mai 2023. Cette stratégie vise à soutenir les métiers d’art, préserver leur excellence, valoriser leur diversité, garantir leur transmission aux futures générations et les accompagner dans leur développement dans les territoires et à l’international. Copiloté par le ministère des Finances de l’Economie et de la Souveraineté industrielle, énergétique et numérique (MEFSIEN) et le ministère de la Culture, la gouvernance de cette stratégie repose sur plusieurs acteurs et notamment Business France, les Manufactures Nationales et CMA France. En 2025, la contribution du MEFSIEN s’est élevée à 0,33 M€ en AE et 0,73 M€ en CP et a permis la mise en œuvre de la Stratégie nationale en faveur des métiers d’art, avec notamment les actions suivantes : - financement, pilotage et exécution du marché public relatif à la gestion et à la valorisation du label EPV : instruction des dossiers, prises en charge d’une partie de la redevance des TPE candidates, actions de communication ; - célébrations gouvernementales des 20 ans du label ; - prolongation du plan de soutien à l’export opéré par Business France et extension aux TPE/PME labellisées « Entreprises du patrimoine vivant » ; - suivi et mise en œuvre du plan d’actions par Entreprise et Découverte afin de développer le tourisme de savoir-faire dans les métiers d’art. La contribution du MESFIEN au titre de la LFI 2026 s’élève à 0,7 M€. La DGE poursuit les actions en faveur de la sauvegarde et du développement des métiers d’art : - financement, pilotage et exécution du marché public relatif à la gestion et à la valorisation du label EPV : instruction des dossiers, prises en charge d’une partie de la redevance des TPE candidates, actions de communication ; - prolongation du plan de soutien à l’export jusqu’au 3 juillet 2026 opéré par Business France et extension aux TPE/PME labellisées « Entreprises du patrimoine vivant » ; - finalisation de la convention avec Entreprise et Découverte visant à développer le tourisme de savoir-faire dans les métiers d’art.
 
 <!-- p. 56 -->
-<!-- pied-page: 56 -->
-
-## 5.2. Le programme 192 – Recherche et enseignement supérieur en matière économique et industrielle
 
 <!-- tableau id=p056-t122 pages=56 -->
-5.2. Le programme 192 – Recherche et enseignement supérieur en matière économique et industrielle
+- **Titre** : 5.2. Le programme 192 – Recherche et enseignement supérieur en matière économique et industrielle
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE |  | 2025 (crédits exécutés) › CP |  | 2026 (crédits ouverts en LFI) › AE |  | 2026 (crédits ouverts en LFI) › CP |  | 2027 (prévision PLF) › AE |  | 2027 (prévision PLF) › CP |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1655,7 +1551,6 @@ Au titre des formations initiales :
 En formation continue : - 22 étudiants en mastère spécialisé « Création et technologie contemporaine » - 53 étudiants en mastère spécialisé « Innovation by design » - 8 étudiants en mastère spécialisé « Nature inspired Design » (Biomimétisme et Design)
 
 <!-- p. 57 -->
-<!-- pied-page: 57 -->
 
 #### Projets et partenariats en cours
 
@@ -1667,10 +1562,8 @@ Les perspectives budgétaires de l’école sont les suivantes : - le coût unit
 
 Les crédits ouverts en LFI 2026 prévoient une subvention pour charges de service public au titre du programme 192 de 1,6 M€ en AE = CP.
 
-## 5.3. Le programme 218 – Conduite et pilotage des politiques économiques et financières
-
 <!-- tableau id=p057-t436 pages=57 -->
-5.3. Le programme 218 – Conduite et pilotage des politiques économiques et financières
+- **Titre** : 5.3. Le programme 218 – Conduite et pilotage des politiques économiques et financières
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits LFI) › AE | 2026 (crédits LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1693,7 +1586,6 @@ Les crédits ouverts en LFI 2026 prévoient une subvention pour charges de servi
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- pied-page: 58 -->
 
 ### Patrimoine
 
@@ -1711,10 +1603,8 @@ Pour l'année 2027 les prévisions sont, en hors titre 2, à 200 K€. Seront no
 
 -Les perspectives 2026-2027 concernent la transformation numérique avec la modernisation des outils informatiques dans le domaine de la documentation et des archives : projets PICSEL, E-veil et SILOG (documentation), projet MARCIA (SI archivistique de gestion des archives papier du ministère), préparation du changement de Système d’archivage électronique avec le projet BercyVitam basé sur la solution interministérielle Vitam (archives).
 
-### Chapitre 6. Le ministère de l’Éducation nationale
-
 <!-- tableau id=p058-t634 pages=58 -->
-Chapitre 6. Le ministère de l’Éducation nationale
+- **Titre** : Chapitre 6. Le ministère de l’Éducation nationale
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1727,7 +1617,6 @@ Chapitre 6. Le ministère de l’Éducation nationale
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- pied-page: 59 -->
 
 <!-- tableau id=p059-t071 pages=59 -->
 | Livre et industries culturelles |  |  |  |  |  |  |
@@ -1769,10 +1658,8 @@ Chapitre 6. Le ministère de l’Éducation nationale
 | dont autres titres | 78,4 | 78,4 | 67,1 | 67,1 | 60,5 | 60,5 |
 <!-- /tableau -->
 
-## 6.1. Le programme 139 – Enseignement privé du premier et du second degrés
-
 <!-- tableau id=p059-t573 pages=59-60 -->
-6.1. Le programme 139 – Enseignement privé du premier et du second degrés
+- **Titre** : 6.1. Le programme 139 – Enseignement privé du premier et du second degrés
 
 | (en millions d’euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1795,7 +1682,6 @@ Chapitre 6. Le ministère de l’Éducation nationale
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- pied-page: 60 -->
 
 ### Contribution du programmes 139 pour le PLF 2027
 
@@ -1805,10 +1691,8 @@ En contrepartie, ces établissements mettent en place les structures pédagogiqu
 
 À ce titre, l’enseignement artistique et culturel obligatoire est dispensé dans les établissements d’enseignement privés sous contrat selon les mêmes modalités que dans les établissements d’enseignement public.
 
-## 6.2. Le programme 140 – Enseignement scolaire public du premier degré
-
 <!-- tableau id=p060-t360 pages=60 -->
-6.2. Le programme 140 – Enseignement scolaire public du premier degré
+- **Titre** : 6.2. Le programme 140 – Enseignement scolaire public du premier degré
 
 | (en millions d’euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1830,10 +1714,8 @@ En contrepartie, ces établissements mettent en place les structures pédagogiqu
 | Contribution à l’audiovisuel public |  |  |  |  |  |  |
 <!-- /tableau -->
 
-## 6.3. Le programme 141 – Enseignement scolaire public du second degré
-
 <!-- tableau id=p060-t630 pages=60 -->
-6.3. Le programme 141 – Enseignement scolaire public du second degré
+- **Titre** : 6.3. Le programme 141 – Enseignement scolaire public du second degré
 
 | (en millions d’euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1846,7 +1728,6 @@ En contrepartie, ces établissements mettent en place les structures pédagogiqu
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- pied-page: 61 -->
 
 <!-- tableau id=p061-t071 pages=61 -->
 | Livre et industries culturelles |  |  |  |  |  |  |
@@ -1862,10 +1743,8 @@ En contrepartie, ces établissements mettent en place les structures pédagogiqu
 | Contribution à l’audiovisuel public |  |  |  |  |  |  |
 <!-- /tableau -->
 
-## 6.4. Le programme 214 – Soutien de la politique de l’éducation nationale
-
 <!-- tableau id=p061-t268 pages=61 -->
-6.4. Le programme 214 – Soutien de la politique de l’éducation nationale
+- **Titre** : 6.4. Le programme 214 – Soutien de la politique de l’éducation nationale
 
 | (en millions d’euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1887,10 +1766,8 @@ En contrepartie, ces établissements mettent en place les structures pédagogiqu
 | Contribution à l’audiovisuel public |  |  |  |  |  |  |
 <!-- /tableau -->
 
-## 6.5. Le programme 230 – Vie de l’élève
-
 <!-- tableau id=p061-t537 pages=61 -->
-6.5. Le programme 230 – Vie de l’élève
+- **Titre** : 6.5. Le programme 230 – Vie de l’élève
 
 | (en millions d’euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1906,7 +1783,6 @@ En contrepartie, ces établissements mettent en place les structures pédagogiqu
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- pied-page: 62 -->
 
 ### Contribution des programmes 140, 141 et 230 pour le PLF 2027
 
@@ -1935,7 +1811,6 @@ L’EAC relève du domaine 1 du socle commun de connaissances, de compétences e
 Les ministères en charge de l'Éducation nationale et de la Culture travaillent conjointement pour renforcer l’EAC afin de garantir un égal accès des élèves à la culture. En 2021, ils ont défini une feuille de route commune intitulée « Réussir le 100 % éducation artistique et culturelle » avec pour objectif d’étendre à tous les élèves le bénéfice d’une éducation artistique et culturelle de qualité durant leur scolarité d’ici fin 2026. En 2025, un emploi de délégué interministériel à l’EAC a été créé pour développer ce caractère interministériel et les relations avec les collectivités territoriales.
 
 <!-- p. 63 -->
-<!-- pied-page: 63 -->
 
 ### II) Déclinaisons opérationnelles de l’EAC dans les écoles et établissements scolaires
 
@@ -1974,7 +1849,6 @@ De plus, le ministère a poursuivi et amplifié certaines actions désormais emb
 o le soutien à de nombreux prix de lecture (« Goncourt des lycéens », « Fauve des lycéens », « Sciences pour tous ») ;
 
 <!-- p. 64 -->
-<!-- pied-page: 64 -->
 
 o le développement de rencontres d’auteurs dans les classes comme les Masterclass ou les Résidences d’auteurs à l’École en lien avec le Centre National du Livre ; o les dispositifs d’encouragement à la lecture avec les concours « Les Petits Champions de la Lecture » et « Si on lisait à voix haute » avec La Grande Librairie, et l’opération « Un livre pour les vacances » consacré en 2026 aux Métamorphoses d’Ovide.
 
@@ -2005,7 +1879,6 @@ Par ailleurs, les élèves, et en particulier les jeunes filles, sont encouragé
 C) La mise en œuvre du pass Culture
 
 <!-- p. 65 -->
-<!-- pied-page: 65 -->
 
 La part collective du pass Culture a été ouverte aux collégiens et aux lycéens pour répondre à l’objectif de « 100 % EAC ».
 
@@ -2023,10 +1896,8 @@ Pour assurer le déploiement du pass Culture dans des conditions optimales, chaq
 
 En juillet 2026, 51 % des élèves éligibles à la part collective ont bénéficié d’au moins une action financée grâce au pass Culture durant l’année scolaire 2025-2026 et 96 % des établissements scolaires ont effectué au moins une réservation sur la même période. Les chiffres de l’année scolaire ont connu une baisse relative par rapport à l’année scolaire précédente, en raison du décalage de l’ouverture des réservations au mois d’octobre 2025 puis, en raison du vote de la loi de finances, au mois de février 2026.
 
-### Chapitre 7. Le ministère des Sports, de la Jeunesse et de la Vie associative
-
 <!-- tableau id=p065-t503 pages=65-66 -->
-Chapitre 7. Le ministère des Sports, de la Jeunesse et de la Vie associative
+- **Titre** : Chapitre 7. Le ministère des Sports, de la Jeunesse et de la Vie associative
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts) › AE | 2026 (crédits ouverts) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2059,12 +1930,9 @@ Chapitre 7. Le ministère des Sports, de la Jeunesse et de la Vie associative
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- pied-page: 66 -->
-
-## 7.1 Le programme 219 – Sport
 
 <!-- tableau id=p066-t230 pages=66 -->
-7.1 Le programme 219 – Sport
+- **Titre** : 7.1 Le programme 219 – Sport
 
 | (en millions d’euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2081,16 +1949,13 @@ Chapitre 7. Le ministère des Sports, de la Jeunesse et de la Vie associative
 Le musée national du sport (MNS), opérateur de l’État, conduit la politique culturelle portée par le programme 219 – Sport, du ministère des Sports, de la Jeunesse et de la Vie associative. À ce titre, il a pour mission : - l'étude et la présentation au public du fait sportif et du patrimoine qui s'y rapporte, considérés dans leurs dimensions historique, scientifique, artistique, sociologique ou technique, et la mise à disposition de la documentation recueillie ; - la conservation, la protection et la restauration, pour le compte de l'État, des biens culturels inscrits sur ses inventaires et dont il a la garde ; - l'enrichissement des collections nationales par l'acquisition de biens culturels pour le compte de l'État, en particulier dans le contexte post Jeux olympiques et paralympiques (JOP) de Paris 2024 ; - la conception et la mise en œuvre des actions d'éducation et de diffusion visant à assurer l'égal accès de tous au fait sportif et au patrimoine qui s'y rapporte ; - la contribution aux progrès de la connaissance et de la recherche sur le fait sportif actuel ainsi qu'à leur diffusion. Labellisé musée de France, le MNS est ainsi le centre de ressources majeur en France sur cette thématique. Le contrat d’objectifs et de performance (COP) et le projet scientifique et culturel (PSC) couvrent la période 2025-2030. La muséographie du MNS se positionne en tête de réseau dans la dynamique de l’héritage des Jeux olympiques et paralympiques de Paris 2024. Le COP et le PSC s’inscrivent également dans la perspective des Jeux olympiques et paralympiques d’hiver des Alpes françaises 2030. Les principaux objectifs du MNS pour la période 2025-2030 sont de : - confirmer le niveau d’excellence en matière d’acquisition, de conservation, de connaissance et de mise en valeur des collections ;
 
 <!-- p. 67 -->
-<!-- pied-page: 67 -->
 
 -pérenniser l’attractivité ; - développer le rayonnement et obtenir une reconnaissance locale, nationale et internationale ; - renforcer les missions supports et transverses de l’établissement. L’année 2025 a été particulièrement marquée par l’exposition temporaire « Action ! Le sport au cinéma » retraçant l’histoire des représentations sportives dans le cinéma et par la préparation de l’exposition semi-pérenne autour de l’Héritage des JOP de Paris 2024. Cette exposition aura vocation à être présentée au public pendant 4 ans. Elle fera du MNS l’unique lieu mémoriel dédié aux JOP de Paris 2024. La subvention pour charges de service public versée au MNS a représenté 3,19 M€ en 2025, ventilée de la façon suivante : 1,53 M€ de masse salariale et 1,66 M€ de fonctionnement.
 
 Il est prévu, au PLF 2027, le transfert du MNS vers un autre gestionnaire. Une enveloppe de 0,5 M€ en AE et en CP subsiste au titre du maintien des conservateurs des collections au sein du plafond d’emplois de l’État.
 
-## 7.2. Le programme 163 – Jeunesse et vie associative
-
 <!-- tableau id=p067-t317 pages=67 -->
-7.2. Le programme 163 – Jeunesse et vie associative
+- **Titre** : 7.2. Le programme 163 – Jeunesse et vie associative
 
 | (en millions d’euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2117,14 +1982,12 @@ Le programme 163 « Jeunesse et vie associative » regroupe une partie des créd
 ### De nombreuses associations agréées jeunesse et éducation populaire (JEP), partenaires du ministère des Sports, de la jeunesse et de la vie associative, œuvrent dans le champ de la culture : accès à la
 
 <!-- p. 68 -->
-<!-- pied-page: 68 -->
 
 culture, notamment pour les publics éloignés et ayant le moins d’opportunités, engagement, notamment des jeunes, en faveur de la préservation et mise en valeur du patrimoine naturel et architectural, sensibilisation et transmission de savoirs artistiques, pratiques culturelles, découverte de la culture scientifique, sensibilisation et accompagnement au plaisir de la lecture.
 
 Les actions soutenues, pour la plupart dans le cadre de conventions pluriannuelles, contribuent au développement d’une société plus inclusive et solidaire tout en renforçant le vivre-ensemble, l’adhésion aux valeurs de la République et l’engagement des jeunes dans une démarche d’éducation populaire. Dans ce cadre, les associations suivantes, soutenues en 2025, ont activement participé à démocratiser les pratiques culturelles : - la confédération des maisons de jeunes et de la culture de France, soutenue à hauteur de 750 000 €, participe de la diffusion et de la promotion des pratiques culturelles pour un public élargi ; - l’association française Les Petits Débrouillards a bénéficié d’une aide de 80 000 € afin de favoriser l’égalité des chances dans l’accès à la culture scientifique et technique ; - l’association Union Rempart bénéficie d’une aide de 80 000 € qui permet aux jeunes d’acquérir des connaissances, de s’engager dans la pratique de restauration des monuments historiques, de développer une expérience interculturelle en France et à l’international ; - l’association Planète Sciences (PLANETE) a bénéficié d’un soutien de 65 000 € pour aider les jeunes à développer des aptitudes naturelles d’observation, de questionnement, de tâtonnement et d’expérimentation, qualités essentielles à la démarche scientifique ; - l’association Confédération des centres musicaux ruraux (CMR) a bénéficié d’une aide de 42 000 € pour renforcer les pratiques amateures des jeunes et diversifier l’offre d’enseignement musical de proximité, développer des actions éducatives en direction des jeunes éloignés (socialement et géographiquement) et promouvoir les usages culturels ; - l’association Mom’ârtre a bénéficié d’une aide de 40 000 € visant l’éducation des enfants et des jeunes à la citoyenneté à travers la médiation artistique ; - l’association A cœur joie a bénéficié d’une aide de 32 000 € visant le développement des chœurs, notamment étudiants, et l’assistance aux projets musicaux dans les territoires, notamment éloignés ; - l’association française d’astronomie a bénéficié d’une aide de 26 000 € visant la sensibilisation scientifique au plus large public (accompagnement des clubs et associations locales) ; - l’association Culture du cœur a bénéficié d’une aide de 30 000 € afin d’animer le dispositif d’accès à une offre culturelle diversifiée, notamment pour les publics fragilisés, notamment des jeunes (billetterie solidaire) ; - l’association Pulsart a bénéficié d’un soutien de 30 000 € portant en partie sur l’organisation d’ateliers artistiques et culturels, notamment pour accompagner les jeunes comme médiateurs culturels de leurs créations en direction du grand public ; - l’association française des ludothèques (ALF) a bénéficié d’un soutien de 25 000 € pour valoriser les dimensions éducative, sociale et culturelle ; - l’association PAQ’ la lune a bénéficié d’un soutien de 25 000 € pour mettre en œuvre des parcours d’éducation artistique et culturelle, particulièrement à destination des jeunes et notamment en QPV ; - l’association Peuple et culture a bénéficié d’une aide de 25 000 € visant notamment développement des offres culturelles et éducatives à destination des enfants et des jeunes qui en sont les plus éloignés ; - l’association Slam Productions a reçu un soutien de 20 000 € pour l’organisation des tournois du Slam de poésie et des ateliers d’écriture auprès de publics jeunes ; - l’association Chantiers histoire et architecture médiévales (CHAM) a été soutenue à hauteur de 20 000 € pour l’organisation de parcours éducatifs et ludiques sur l'histoire et l'architecture médiévales de Paris, des chantiers de jeunes bénévoles et de l’éducation au patrimoine ; - la Fédération des centres sociaux et socio-culturels de France a été soutenue à hauteur de 20 000 € pour permettre notamment l’accès à la culture et relancer une dynamique de réseau autour de la culture comme outil de démocratie, particulièrement dans les territoires prioritaires ;
 
 <!-- p. 69 -->
-<!-- pied-page: 69 -->
 
 -l’association Fédération générale des PEP a été financée à hauteur de 17 500 € pour permettre l’accès de tous à une offre éducative globale, notamment à des offres culturelles.
 
@@ -2149,7 +2012,6 @@ En matière de continuité éducative, le ministère chargé de la jeunesse a in
 Pendant les temps périscolaires, le « Plan mercredi », créé en 2018, a toujours pour ambition, au sein des projets éducatifs territoriaux (PEdT) deuxième génération de construire un cadre de confiance pour les usagers et les organisateurs des accueils collectifs de mineurs. Dans cette perspective, les PEdT de deuxième génération doivent permettre d’aller au-delà d’une logique de marque ou de juxtaposition d’activités, pour structurer une véritable stratégie éducative territoriale. Élargies aux vacances collectives et aux adolescents, ils ont vocation à mieux articuler les offres scolaire, périscolaire et extrascolaire, à renforcer les liens entre les acteurs éducatifs, les collectivités, les associations et les familles, et à favoriser l’accès de tous les enfants à des activités éducatives de qualité.
 
 <!-- p. 70 -->
-<!-- pied-page: 70 -->
 
 Depuis la fin de la crise sanitaire, la DJEPVA a pérennisé des crédits permettant de financer des appels à projets départementaux avec un montant de 3,4 M€ en 2025. En 2026, ces crédits ont été reconduits à hauteur de 3,4 M€ dans le cadre de la politique de continuité éducative. Ces enveloppes visent à accompagner, en partenariat avec les fédérations d’éducation populaire, les collectivités en matière d’ingénierie pédagogique pour la consolidation et le développement des PEdT et du Plan mercredi.
 
@@ -2166,7 +2028,6 @@ En 2022, le FEJ a lancé un appel à projets « Prévenir et lutter contre le d�
 -le projet « Numook, la création collective d’un livre numérique par les adolescents » porté par l’association Lecture Jeunesse. Ce dispositif d’incitation à la lecture et à l’écriture s’appuie sur le levier numérique pour développer l’expression orale et écrite des adolescents et diversifier leurs pratiques artistiques. Les participants sont invités à en concevoir la trame, à rédiger l’histoire, à réaliser des illustrations graphiques et sonores et à en finaliser la réalisation ; - le programme « La radio des mots » porté par Bibliothèque sans frontières vise à lutter contre l'illettrisme des jeunes en Guyane et à Mayotte, à travers un dispositif de médiation et de création artistique autour du média radio. Le programme repose notamment sur la mise à disposition d’une Radiobox, un équipement conçu pour favoriser le déploiement d’activités de médiation conçues spécifiquement pour les jeunes en situation d’illettrisme, pensées pour désamorcer les barrières techniques, linguistiques et sociales face à l’écrit et à la prise de parole ; - le projet « IDEAS BOX » porté par La Croix-Rouge française vise à favoriser l'inclusion sociale en luttant contre l'illettrisme et l'illectronisme. Constituée d’une médiathèque mobile transportable et déployable, ce dispositif est un des outils qui peut être mobilisé au service des jeunes et des familles, des publics fragiles pour rompre l’éloignement culturel, développer des actions intergénérationnelles et participatives favorisant l’accès à la culture pour tous.
 
 <!-- p. 71 -->
-<!-- pied-page: 71 -->
 
 Étant donné que les expérimentations se sont terminées mi-2026, les enseignements de leur mise en œuvre et de l’évaluation feront l’objet d’un rapport à paraître en 2027.
 
@@ -2180,10 +2041,8 @@ L’engagement en service civique permet aux jeunes âgés de 16 à 25 ans (30 a
 
 En 2025, le service civique a mobilisé 136 207 jeunes. 10,2 % des jeunes en mission de service civique au cours de l’année 2025 ont fait le choix de s’engager dans le cadre de missions sur le thème de la culture et des loisirs, dans des domaines variés : création artistique, cinéma, défense du patrimoine, etc. Au cours des six dernières années, le nombre de jeune choisissant cette thématique augmente. La culture et les loisirs est ainsi le quatrième domaine de mission qui mobilise le plus de jeunes. Depuis la création du service civique, 100 000 jeunes ont choisi ce thème pour réaliser leur mission.
 
-### Chapitre 8. Le ministère de l’Enseignement supérieur et de la Recherche
-
 <!-- tableau id=p071-t494 pages=71 -->
-Chapitre 8. Le ministère de l’Enseignement supérieur et de la Recherche
+- **Titre** : Chapitre 8. Le ministère de l’Enseignement supérieur et de la Recherche
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts) › AE | 2026 (crédits ouverts) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2206,7 +2065,6 @@ Chapitre 8. Le ministère de l’Enseignement supérieur et de la Recherche
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- pied-page: 72 -->
 
 <!-- tableau id=p072-t071 pages=72 -->
 | Par missions et programmes (en millions d’euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts) › AE | 2026 (crédits ouverts) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
@@ -2222,10 +2080,8 @@ Chapitre 8. Le ministère de l’Enseignement supérieur et de la Recherche
 | dont autres titres | 9,7 | 9,7 | 13,3 | 13,3 | 12,8 | 12,8 |
 <!-- /tableau -->
 
-## 8.1. Le programme 150 – Formations supérieures et recherche universitaire
-
 <!-- tableau id=p072-t265 pages=72 -->
-8.1. Le programme 150 – Formations supérieures et recherche universitaire
+- **Titre** : 8.1. Le programme 150 – Formations supérieures et recherche universitaire
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (crédits inscrits en PLF) › AE | 2027 (crédits inscrits en PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2251,7 +2107,6 @@ Un nouvel accord a été conclu pour une période de 4 ans (2024-2027), sans év
 10,3 M€ de crédits d’accompagnement sont alloués aux établissements et services de coopération ainsi qu’aux services inter-établissements et à la formation initiale et continue des personnels : Centre technique du livre de l’enseignement supérieur (CTLES), École nationale supérieure des sciences de l’information et des bibliothèques (ENSSIB), Bibliothèque universitaire des langues et civilisations
 
 <!-- p. 73 -->
-<!-- pied-page: 73 -->
 
 (BULAC), Bibliothèque nationale et universitaire de Strasbourg (BNU), Agence bibliographique de l’enseignement supérieur (ABES).
 
@@ -2278,7 +2133,6 @@ Ce dispositif a représenté un effet de levier conséquent. En effet, alors que
 [^3]: 3 Les données sont à pondérer en raison de travaux importants au sein de plusieurs universités qui ont abouti à la fermeture de plusieurs petites unités documentaires qui ont été agrégées au sein d’équipement documentaires offrant
 
 <!-- p. 74 -->
-<!-- pied-page: 74 -->
 
 L’ensemble des subventions des différentes vagues d’appels à projets ont été pérennisées en 2023. Par ailleurs, 0,4 M€ sont destinés à soutenir les ouvertures le dimanche de bibliothèques universitaires dans Paris intramuros, et contribuer ainsi à faire face au déficit des places de lecture.
 
@@ -2305,7 +2159,6 @@ Le MESRE travaille depuis plusieurs années avec le MNHN pour l’accompagner et
 un nombre de place beaucoup plus conséquent (Saclay, Clermont Ferrant, Sorbonne Nouvelle etc.). Si l’on considère l’évolution du nombre de places multiplié par le nombre d’heures d’ouverture, l’accroissement de l’offre de service est beaucoup plus net puisqu’il passe de 368 millions en 2022 à 405 millions en 2025.
 
 <!-- p. 75 -->
-<!-- pied-page: 75 -->
 
 montant total de 512 M€. Compte-tenu de l’importance des travaux, la réflexion est encore en cours quant aux sources de financement à mobiliser.
 
@@ -2334,12 +2187,9 @@ Entre 2024 et 2025, le musée du Quai Branly - Jacques Chirac a ouvert neuf expo
 En 2025, l’appel à projets pour la valorisation des collections publiques scientifiques patrimoniales a été ouvert aux établissements publics à caractère scientifique, culturel et professionnel, aux établissements publics à caractère scientifique et technologique et aux musées de France, 45 dossiers ont été déposés. 18 projets ont été financés pour 0,6 M€ à destination de 10 EPSCP, 1 EPST, et 7 musées de France. Notamment, l’université Pasteur a été financée pour informatiser la collection d’anatomie composée de restes humains et de modèles pédagogiques ; le musée archéologique Théo Desplans de Vaison-la-Romaine a été soutenu afin de valoriser ses collections avec une médiation mobile reliée à l’intelligence artificielle.
 
 <!-- p. 76 -->
-<!-- pied-page: 76 -->
-
-## 8.2. Le programme 172 – Recherches scientifiques et technologiques pluridisciplinaires
 
 <!-- tableau id=p076-t102 pages=76 -->
-8.2. Le programme 172 – Recherches scientifiques et technologiques pluridisciplinaires
+- **Titre** : 8.2. Le programme 172 – Recherches scientifiques et technologiques pluridisciplinaires
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts) › AE | 2026 (crédits ouverts) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2370,7 +2220,6 @@ En lien avec la politique culturelle « Patrimoine », le programme « Recherche
 Grâce aux financements du P172, l’EPPPD développe une politique de recherche qui s’organise en deux axes stratégiques :
 
 <!-- p. 77 -->
-<!-- pied-page: 77 -->
 
 - La recherche et l’appui à la recherche, notamment via la participation à des programmes de recherche, l’accueil de chercheurs en résidence, l’organisation de manifestations scientifiques et la mise à disposition de ressources.
 
@@ -2391,7 +2240,6 @@ Depuis 2020, 221 projets associatifs ont été soutenus à travers un appel à p
 La sélection des projets prend en compte les demandes de subventions au MESRE ainsi qu’au ministère de la culture, en effet un certain nombre d’acteurs sont soutenus par les deux ministères. Parmi ces acteurs, on peut citer notamment le congrès annuel de l'Association des musées et centres pour le développement de la culture scientifique, technique et industrielle (Amcsti), qui regroupe un grand nombre d’acteurs en réseau et favorise l’échange de bonnes pratiques et la réflexion sur les enjeux de la CSTI. En 5 ans, le budget cumulé pour les associations est de 4,1 millions d’euros, dont 702 000 euros en 2026.
 
 <!-- p. 78 -->
-<!-- pied-page: 78 -->
 
 ### La Fête de la science, 1 million de visiteurs
 
@@ -2411,10 +2259,8 @@ La collaboration entre le MESRE et le ministère de la culture se poursuit égal
 
 En 2026, une nouvelle collaboration a été initiée entre le MESRE et le ministère de la culture dans le cadre du dispositif culturel de proximité des Micro-Folies. Cette initiative est destinée à déployer une offre spéciale Fête de la science au plus près des publics. Des ressources spécifiques ont été développées par Universcience, membre fondateur de Micro-Folie, complétées par d’autres établissements culturels. Cette action permet plus globalement d’inciter ces dispositifs culturels de proximité à se saisir des thématiques scientifiques comme objet culturel.
 
-### Chapitre 9. Le ministère de l’Europe et des Affaires étrangères
-
 <!-- tableau id=p078-t593 pages=78 -->
-Chapitre 9. Le ministère de l’Europe et des Affaires étrangères
+- **Titre** : Chapitre 9. Le ministère de l’Europe et des Affaires étrangères
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2430,7 +2276,6 @@ Chapitre 9. Le ministère de l’Europe et des Affaires étrangères
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- pied-page: 79 -->
 
 <!-- tableau id=p079-t071 pages=79 -->
 | Par missions et programmes (en millions d’euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
@@ -2450,10 +2295,8 @@ Chapitre 9. Le ministère de l’Europe et des Affaires étrangères
 | dont autres titres | 21,3 | 21,3 | 7,6 | 7,6 | 3,1 | 3,1 |
 <!-- /tableau -->
 
-## 9.1. Le programme 105 – Action de la France en Europe et dans le monde
-
 <!-- tableau id=p079-t320 pages=79 -->
-9.1. Le programme 105 – Action de la France en Europe et dans le monde
+- **Titre** : 9.1. Le programme 105 – Action de la France en Europe et dans le monde
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2483,12 +2326,9 @@ communication à travers le versement de contributions à des organisations suiv
 programme (555,1M€).
 
 <!-- p. 80 -->
-<!-- pied-page: 80 -->
-
-### Détail des contributions internationales dans le domaine culturel :
 
 <!-- tableau id=p080-t102 pages=80 -->
-Détail des contributions internationales dans le domaine culturel :
+- **Titre** : Détail des contributions internationales dans le domaine culturel :
 
 | Organisations internationales › (en euros) | + | Exécution 2025 (AE=CP) | LFI 2026 (AE = CP) | PLF 2027 (AE = CP) |
 | --- | --- | --- | --- | --- |
@@ -2522,7 +2362,6 @@ Les demandes de subventions étant examinées sur la base de dossiers transmis d
 Associations Exécution 2025 Prévision 2026
 
 <!-- p. 81 -->
-<!-- pied-page: 81 -->
 
 <!-- tableau id=p081-t071 pages=81 -->
 | en euros | + | (AE=CP) | (AE=CP) | (AE = CP) | (AE = CP) |
@@ -2565,12 +2404,9 @@ Associations Exécution 2025 Prévision 2026
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- pied-page: 82 -->
-
-## 9.2. Le programme 185 – Diplomatie culturelle et d’influence
 
 <!-- tableau id=p082-t108 pages=82 -->
-9.2. Le programme 185 – Diplomatie culturelle et d’influence
+- **Titre** : 9.2. Le programme 185 – Diplomatie culturelle et d’influence
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2606,7 +2442,6 @@ La politique de diplomatie culturelle et d’influence s’appuie sur un réseau
 L’Institut français est l’opérateur pivot de la politique culturelle extérieure de la France. Placé sous la double tutelle du ministère de l’Europe et des Affaires étrangères et du ministère de la Culture, il est chargé de la promotion et de l’accompagnement à l’étranger de la culture française ainsi que du développement des échanges avec les cultures européennes, francophones et étrangères. Il soutient la création, le développement et la diffusion des expressions artistiques du Sud et la circulation des écrits, des œuvres et des auteurs francophones. Il participe à la diffusion de la culture littéraire, du patrimoine cinématographique et audiovisuel. Enfin, il assure la promotion et l’accompagnement à l’étranger des idées et des savoirs français, des industries culturelles et créatives (ICC) françaises et de la langue française et de son enseignement. Il constitue ainsi un outil d’influence et de coopération ainsi qu’un pôle d’expertise et de conseil à l’attention des postes diplomatiques et des professionnels. La subvention pour charge de service public (SCSP) de l’opérateur en 2025 s’établit à 25 568 722€ (net de réserve).
 
 <!-- p. 83 -->
-<!-- pied-page: 83 -->
 
 Le document d’orientation stratégique de l’opérateur est le contrat d’objectif et performance (COP) ; pour la période 2025-2027. Le document confie quatre missions à l’opérateur :
 
@@ -2629,7 +2464,6 @@ Un plan d’action pour les ICC à l’international a été adopté le 11 avril
 Depuis 2022, une enveloppe spécifique est dédiée à soutenir les actions de notre réseau culturel en faveur des ICC, via l’appel à projet PICC (« Programme Industries Culturelles et Créatives ») confié à l’Institut français : elle est en augmentation passant de 1,4 M€ en 2023 à un montant exceptionnel de 2,7 M€ en 2024 (réajusté à 2,5 M€ en 2025). Le PICC, qui permet d’accompagner une centaine de projets pour le soutien à l’export des ICC françaises, répond aux objectifs suivants : - contribuer à l’export de nos filières ICC, en cherchant à faire levier dans une logique de retour en matière d’emplois en France, de partenariats et de contrats, et plus largement de courant d’affaires dans les chaînes de valeur et les écosystèmes français de la culture et de la création ; - favoriser la construction de partenariats et d’échanges durables entre professionnels français et internationaux des ICC en permettant au réseau culturel de mobiliser tant les équipes françaises que les partenaires locaux ; - mettre en œuvre des actions structurantes sur le terrain (formation, immersion, professionnalisation, mise en réseau etc.) pour les filières ICC ; - augmenter la visibilité des ICC françaises à l’international pour favoriser leur insertion sur les marchés étrangers.
 
 <!-- p. 84 -->
-<!-- pied-page: 84 -->
 
 Le ministère de l’Europe et des Affaires étrangères est également mobilisé dans un travail interministériel piloté par le ministère de la Culture sur les mesures export de la stratégie nationale d’accélération des ICC dans le cadre du Plan France 2030 : - Cultur’Export, un accélérateur à l’export, porté par Bpifrance avec un focus sur le marché américain pour 2022-2023, un focus sur le marché chinois pour 2024-2025 et le lancement d’un nouveau programme sur la côte Est des Etats-Unis en 2026 ; - ICC Immersion, un dispositif d’immersion d’entreprises culturelles en environnement international, co-piloté par l’Institut français Paris et Business France, associant les postes du réseau : le Canada, la Corée du Sud, Israël le Royaume-Uni, Taiwan, l’Espagne, l’Italie, les Emirats Arabes Unis, l’Arabie Saoudite, la Suède et le Danemark, l’Inde, l’Australie. D’autres destinations internationales pour les ICC françaises sont envisagées pour la suite du programme ou sont en cours comme l’Indonésie et Singapour, les Etats-Unis et l’Allemagne.
 
@@ -2646,7 +2480,6 @@ Le réseau de coopération et d’action culturelle à l’étranger se mobilise
 La tenue, en France en octobre 2024 du XIXème Sommet de la Francophonie a permis des avancées significatives, avec un accent fort porté sur la promotion du français comme langue favorisant l’insertion professionnelle de la jeunesse et son usage au sein des institutions européennes et des instances multilatérales. Engagement phare du Sommet, la création intitulée « Collège international de Villers-Cotterêts, est un nouveau dispositif porté conjointement par le ministère français de l’Europe et des Affaires étrangères, par l’Organisation internationale de la Francophonie, avec le concours et les actions de l’Agence universitaire de la Francophonie, de la Cité internationale de la langue française et de France Education international.  Ce programme déployé en trois filières a pour objectif de servir à la production d’outils innovants au service de l’éducation plurilingue, à la formation des cadres éducatifs de la francophonie et au soutien à la formation des interprètes et des traducteurs littéraires. Des résidences à destination des enseignants chercheurs francophones exerçant dans des contextes multilingues ont été créées : les 20 premiers lauréats seront accueillis en septembre 2025 à la Cité internationale de Villers-Cotterêts.
 
 <!-- p. 85 -->
-<!-- pied-page: 85 -->
 
 La dynamique impulsée par le plan de développement de l’enseignement français à l’étranger (EFE) continue de porter ses fruits. Pour l’année scolaire 2024-2025, près de 398 800 élèves sont scolarisés dans 600 établissements du réseau d’enseignement français ; ils seront 615 à la rentrée 2025 avec une prévision de 402 000 élèves scolarisés. Les deux tiers de ces élèves sont étrangers. Ce réseau est un levier d’influence majeur, qui concourt à l’attractivité de la France dans les domaines éducatif, mais également culturel, scientifique et économique. Il vient également en soutien aux communautés françaises expatriées et à l’implantation d’entreprises françaises à l’international. Il est animé, suivi et accompagné par l’Agence pour l’enseignement français à l’étranger (AEFE), opérateur public sous la tutelle du ministère de l’Europe et des affaires Etrangères. Il contribue, par la scolarisation d’élèves étrangers, au rayonnement de la langue et de la culture françaises. Son développement s’inscrit dans le contexte d’un secteur de l’éducation internationale en pleine expansion dans de nombreux pays et de plus en plus concurrentiel face à une offre anglophone, où la croissance démographique et l’émergence d’une classe moyenne exigeante pour l’éducation de ses enfants, se conjuguent pour créer un potentiel de développement fort, où l’enseignement et la langue française doivent prendre toute leur part. L’attractivité de notre réseau réside dans les valeurs véhiculées par l’enseignement français à l’étranger, l’esprit critique, le plurilinguisme, la tolérance et l’excellence académique. La reconnaissance du baccalauréat et notamment de sa déclinaison Baccalauréat Français international dans l’enseignement supérieur de plus de 140 pays est un atout fondamental.  Depuis la rentrée 2025, le processus d’homologation et ses critères seront régis par un décret. Le réseau des alumni de l’AEFE fait également l’objet d’un politique de développement active comme relai d ‘influence.
 
@@ -2657,12 +2490,9 @@ Parallèlement, le développement rapide et significatif des établissements ou 
 L’Agence pour l’enseignement français à l’étranger (AEFE), établissement public national à caractère administratif, est l’opérateur en charge d’animer le réseau de l’enseignement français à l’étranger et l’épine dorsale du plan de développement. La subvention pour charges de service public (SCSP) qui lui est allouée s’élève en LFI 2026 à 398 millions d’euros. L’AEFE est le plus gros opérateur sous tutelle unique du MEAE, et sa dotation représente plus des 2/3 de la dotation globale du programme 185.  Rapporté au nombre d’élèves scolarisés dans le réseau, et après soustraction des lignes allouées pour des actions opérées par l’AEFE hors enseignement français (vers le bilingue notamment), le coût moyen théorique pour l’Agence est de 1000 euros/an/élève.
 
 <!-- p. 86 -->
-<!-- pied-page: 86 -->
-
-## 9.3. Le programme 209 – Solidarité à l’égard des pays en développement
 
 <!-- tableau id=p086-t161 pages=86 -->
-9.3. Le programme 209 – Solidarité à l’égard des pays en développement
+- **Titre** : 9.3. Le programme 209 – Solidarité à l’égard des pays en développement
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2696,7 +2526,6 @@ L’évolution des crises internationales, notamment la guerre en Ukraine ou au 
 Dans ce contexte, le programme 209 permet de financer des actions de FMM destinées à lutter contre la désinformation, via quatre projets spécifiques :
 
 <!-- p. 87 -->
-<!-- pied-page: 87 -->
 
 - Une rédaction numérique de RFI en ukrainien, basée à Bucarest ;
 
@@ -2725,7 +2554,6 @@ L’avenant au contrat d’objectif 2024-2028, signé par le Ministre Jean-Noël
 - les évolutions rapides du paysage médiatique résultant en particulier du développement de l’intelligence artificielle ;
 
 <!-- p. 88 -->
-<!-- pied-page: 88 -->
 
 - la progression des déserts informationnels, en lien avec la montée des conflits et la résurgence des autoritarismes.
 
@@ -2758,7 +2586,6 @@ En 2025, le dispositif Fonds Équipe France a financé sur l’année 2025, 49 p
 a. Campagne 2026
 
 <!-- p. 89 -->
-<!-- pied-page: 89 -->
 
 Sur l’année 2026, le dispositif Fonds Équipe France a validé 15 projets autour de la thématique culture. En incluant les récurrences des projets validés en 2025, 7 590 629 € de crédits ont été exécutés.
 
@@ -2810,7 +2637,6 @@ Pour l’année 2027, les récurrences des projets culture validés en 2026 sont
 ## 10.1. Le programme 354 – Administration territoriale de l’Etat
 
 <!-- p. 90 -->
-<!-- pied-page: 90 -->
 
 <!-- tableau id=p090-t074 pages=90 -->
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027* (prévision PLF) › AE | 2027* (prévision PLF) › CP |
@@ -2835,12 +2661,9 @@ Quelques nouvelles opérations ont été intégrées à la programmation en 2026
 -Le remplacement des chaudières fioul du bâtiment Dentellière et la rénovation globale du bâtiment Capron de la sous-préfecture de Valenciennes, montant global de 2,93 M€ ; - La restauration et remise aux normes énergétiques des menuiseries de plusieurs étages de la DRAC Dijon, montant global de 1,28 M€ ; - La réfection des façades du palais de la préfecture de Fort-de-France, montant global de 700 k€ ; - La réfection des toitures de la préfecture de Carcassonne, montant global de 1,78 M€. Ainsi, l’exécution 2025 s’établit à 8,14 M€ en AE et à 8,83 M€ en CP. Le budget prévu pour 2026 s’élève à 19,01 M€ en AE et à 18,01 M€ en CP. Le budget prévu pour 2027 s’élève à 22,4 M€ en AE et 49,9 M€ en CP, dont des travaux structurants sur le site de Marseille PEYTRAL (8,6 M€) ainsi qu’à la préfecture de Rouen (2,9 M€, rénovation de toitures).
 
 <!-- p. 91 -->
-<!-- pied-page: 91 -->
-
-## 10.2. Le programme 162 – Interventions territoriales de l'État
 
 <!-- tableau id=p091-t091 pages=91 -->
-10.2. Le programme 162 – Interventions territoriales de l'État
+- **Titre** : 10.2. Le programme 162 – Interventions territoriales de l'État
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027* (prévision PLF) › AE | 2027* (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2888,7 +2711,6 @@ Dans ce cadre, la programmation prévisionnelle pour 2026 retient à ce stade qu
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- pied-page: 92 -->
 
 <!-- tableau id=p092-t140 pages=92 -->
 | Par missions et programmes (en millions d’euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
@@ -2907,10 +2729,8 @@ Dans ce cadre, la programmation prévisionnelle pour 2026 retient à ce stade qu
 | dont autres titres | 34,9 | 35,5 | 13,8 | 28,3 | 13,2 | 54,5 |
 <!-- /tableau -->
 
-## 11.1. Le programme 182 – Protection judiciaire de la jeunesse
-
 <!-- tableau id=p092-t351 pages=92 -->
-11.1. Le programme 182 – Protection judiciaire de la jeunesse
+- **Titre** : 11.1. Le programme 182 – Protection judiciaire de la jeunesse
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2938,7 +2758,6 @@ La DPJJ dispose de 555 établissements, services et lieux de vie et d’accueil,
 [^4]: 4 Tant en ce qui concerne les mineurs délinquants (avec l’entrée en vigueur le 30 septembre 2021, du code de justice pénale des mineurs, qui reprend les grands principes de l'ordonnance de 1945 et favorise l'efficacité des prises en charge au travers d'une refonte de la procédure pénale) que les mineurs en danger (articles 375 et suivants du code civil, articles L226-1 et suivants du code de l’action sociale et des familles).
 
 <!-- p. 93 -->
-<!-- pied-page: 93 -->
 
 - 332 habilités par l’Etat (dont 236 financés exclusivement par l’État), relevant du secteur associatif (SAH). Le partenariat Culture-Justice L’inscription de la culture dans les actions menées par la PJJ est un levier majeur d’inclusion sociale, au cœur de la prise en charge éducative des jeunes qui lui sont confiés. Cette action se fonde sur le partenariat qui lie les ministères de la Justice et de la Culture à travers le protocole culture/justice du 14 mars 2022. Dans la continuité des précédents protocoles signés depuis 1986, celui-ci a notamment pour objectifs :
 
@@ -2965,12 +2784,9 @@ La DPJJ dispose de 555 établissements, services et lieux de vie et d’accueil,
 Ces projets se déploient en complémentarité d’autres actions pérennes telles que : Le site Lecture-justice, géré par la fédération interrégionale du livre et de la lecture (FILL) et créé en 2024 en partenariat avec la DGAP et le ministère de la Culture. Il propose des ressources dédiées au livre et à la lecture au sein des services et établissements du ministère de la Justice ; Les chèques-Lire attribués aux services organisant un évènement inscrit dans le cadre de l’opération nationale « les Nuits de lecture ». Ces chèques sont remis aux jeunes pour l’acquisition de livres ; « Pass culture » : la DPJJ est engagée avec le ministère de la Culture pour en faciliter l’accès aux mineurs et jeunes majeurs dont elle a la charge.
 
 <!-- p. 94 -->
-<!-- pied-page: 94 -->
-
-## 11.2. Le programme 107 – Administration pénitentiaire
 
 <!-- tableau id=p094-t088 pages=94 -->
-11.2. Le programme 107 – Administration pénitentiaire
+- **Titre** : 11.2. Le programme 107 – Administration pénitentiaire
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3008,7 +2824,6 @@ Outre l’administration centrale, 185 établissements pénitentiaires et 103 se
 La DGAP a la responsabilité d’un nombre important de bâtiments répartis sur l’ensemble du territoire : établissements pénitentiaires, sièges des directions interrégionales des services pénitentiaires (DISP) mais aussi des structures destinées à l’insertion et à la probation (SPIP) et à la formation des personnels (École nationale de l’administration pénitentiaire).
 
 <!-- p. 95 -->
-<!-- pied-page: 95 -->
 
 La politique culturelle de l’administration pénitentiaire s’inscrit d’abord dans un cadre national défini conjointement par le ministère de la Justice et le ministère de la Culture depuis 1986 sous forme d’un protocole d’accord interministériel. Ce texte entend développer une programmation culturelle variée, adaptée, fondée sur des partenariats conventionnés avec les institutions culturelles locales, régionales et nationales ainsi que sur l’intervention de professionnels. En 2009, la réactualisation du protocole a permis d’élargir le cadre national commun aux publics suivis par la protection judiciaire de la jeunesse. Le 3 mai 2012, une circulaire d’application du protocole a fixé pour objectif de renforcer et d'étendre sa mise en œuvre à des territoires encore insuffisamment couverts. Le 14 mars 2022, le renforcement de la politique culturelle s’est incarné par la signature du 4ème protocole d’accord interministériel dont l’élaboration était en cours depuis 2018. En concordance avec les évolutions respectives des deux ministères et avec celles de la société, le nouveau protocole permet de mieux identifier les publics visés afin de pouvoir davantage les inclure dans les dispositifs de droit commun et ainsi de favoriser les liens avec la société.
 
@@ -3023,7 +2838,6 @@ Dans le prolongement du protocole national, une convention est signée depuis 20
 Au niveau local, la conception de la programmation culturelle est pilotée par le service pénitentiaire d’insertion et de probation (SPIP), en lien étroit avec les chefs des établissements pénitentiaires du département (article D.414-6-du code pénitentiaire). Cette programmation doit s’inscrire dans le parcours de peine de la personne placée sous-main de justice. Pour qu’elle soit cohérente et adaptée aux besoins de la population pénale, les établissements et les SPIP font appel à des intervenants de structures culturelles reconnues par les DRAC pour la qualité et le professionnalisme de leurs animations. Ils s’appuient également sur le réseau d’artistes, associations, collectivités locales présentes sur le territoire. En effet, au sein des DRAC, des conseillers sectoriels spécialisés par champ artistique/territoire/type de public (dont les personnes placées sous mains de justice - PPSMJ) collaborent régulièrement avec les référents inter-régionaux de la politique culturelle rattachés aux départements des politiques d’insertion, de probation et de prévention de la récidive des directions interrégionales. Cette collaboration permet aux DISP d’être associées aux comités de sélection des projets portés au bénéfice des personnes sous-main de justice suivis par l’AP/PJJ et cofinancés par les DRAC. En outre, les deux entités développent l’offre partenariale, conçoivent des temps de formation et d’échanges permettant de regrouper les coordonnateurs d’activités socio-culturelles, des personnels pénitentiaires, des associations et des opérateurs culturels. La programmation culturelle intègre régulièrement des projets ou des actions qui sont co-portées et coanimées avec les enseignants exerçant dans les établissements pénitentiaires. Les personnes détenues acquièrent en effet de nouvelles compétences à travers leur parcours d’éducation artistique et culturelle.
 
 <!-- p. 96 -->
-<!-- pied-page: 96 -->
 
 La mise en œuvre opérationnelle des projets socio-culturels est assurée par les coordonnateurs d’activités socio-culturelles qui peuvent exercer leurs missions à un échelon départemental. Ceux-ci sont rattachés hiérarchiquement aux SPIP. Ils assurent un rôle essentiel de conseil technique, de planification, de prospection partenariale et de structuration des projets dans les établissements et en milieu ouvert. Ces professionnels diplômés sont soit recrutés directement par les SPIP (T2 : ils sont alors des agents non-titulaires de l’État), soit dans le cadre de marchés inter-régionaux ou par le biais de prestation horaire sur factures (T3), soit mis à disposition par des associations à qui les services pénitentiaires versent une subvention annuelle (T6). Il a été mesuré que la présence de ces personnels dans les établissements pénitentiaires permet d’augmenter, de manière notable, le nombre d’heures d’activités socio-culturelles proposées aux personnes détenues mais aussi leur qualité et leur éclectisme. Leur rôle est essentiel puisqu’ils assurent pleinement les trois missions principales et indispensables pour le développement d’activités adaptées aux besoins de la population pénale détenue et/ou suivie en milieu ouvert :
 
@@ -3040,7 +2854,6 @@ Les services déconcentrés de l’administration pénitentiaire sont régulièr
 - L’état de la consommation annuelle des crédits délégués en début d’année et qui ont été engagés puis consommés pour financer l’action culturelle annuelle programmée sous toutes ses formes ;
 
 <!-- p. 97 -->
-<!-- pied-page: 97 -->
 
 - Les contenus des projets culturels de territoire intégrant éventuellement plusieurs établissements.
 
@@ -3065,12 +2878,9 @@ Ces grands évènements proposés à l’ensemble de la population trouvent natu
 - Le Festival Vis-à-Vis dédié à la valorisation de la création artistique en milieu carcéral depuis 2015. En accueillant ces créations au théâtre, en les encadrant de façon professionnelle et en les présentant au sein de sa programmation ouverte au public, le Théâtre Paris-Villette contribue à leur donner un statut d’œuvre à part entière. Historiquement organisé en Ile de France, le festival a également été décliné en 2023 et 2025 par la DISP de Marseille et sera accueilli par la DISP de Rennes en fin d’année 2026.
 
 <!-- p. 98 -->
-<!-- pied-page: 98 -->
-
-## 11.3. Le programme 166 – Justice judiciaire
 
 <!-- tableau id=p098-t088 pages=98 -->
-11.3. Le programme 166 – Justice judiciaire
+- **Titre** : 11.3. Le programme 166 – Justice judiciaire
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3114,7 +2924,6 @@ Concernant l’exécution et les prévisions budgétaires de ces opérations, ho
 - La réfection des couvertures, du palais de justice d’Arras, ancien palais des États d’Artois (CFE : 4,93 M€), livrée en décembre 2025 ;
 
 <!-- p. 99 -->
-<!-- pied-page: 99 -->
 
 - Les travaux de réfection des menuiseries extérieures du palais de justice d’Amiens (CFE : 3,13 M€), livrés en décembre 2025 ;
 
@@ -3145,7 +2954,6 @@ Concernant l’exécution et les prévisions budgétaires de ces opérations, ho
 - La sécurisation des vitraux du site des Tintelleries, annexe du palais de justice de Boulogne sur Mer (CFE : 600 k€) livraison 2027.
 
 <!-- p. 100 -->
-<!-- pied-page: 100 -->
 
 #### Principales opérations lancées :
 
@@ -3173,10 +2981,8 @@ NB : le financement de cette opération, en ce qui concerne le ministère de la 
 
 En complément des travaux délégués à l’APIJ, les services du ministère de la justice continuent de conduire des travaux de restauration de clos et de couvert (CFE : 4,75 M€).
 
-### Chapitre 12. Le ministère des Outre-mer
-
 <!-- tableau id=p100-t616 pages=100 -->
-Chapitre 12. Le ministère des Outre-mer
+- **Titre** : Chapitre 12. Le ministère des Outre-mer
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3192,7 +2998,6 @@ Chapitre 12. Le ministère des Outre-mer
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- pied-page: 101 -->
 
 <!-- tableau id=p101-t088 pages=101 -->
 | Par missions et programmes (en millions d’euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › AE | 2027 (prévision PLF) › CP | 2027 (prévision PLF) › AE |
@@ -3203,10 +3008,8 @@ Chapitre 12. Le ministère des Outre-mer
 | dont autres titres | 5,4 | 3,8 | 4,3 | 4,1 | 6,0 | 6,1 |
 <!-- /tableau -->
 
-## 12.1 Le programme 123 - Conditions de vie outre-mer
-
 <!-- tableau id=p101-t217 pages=101 -->
-12.1 Le programme 123 - Conditions de vie outre-mer
+- **Titre** : 12.1 Le programme 123 - Conditions de vie outre-mer
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3228,7 +3031,6 @@ L’action n°2 « Aménagement du territoire » du programme 123 se rapporte pr
 - 0,90 M€ en AE pour l‘aménagement des réserves mutualisées des collections du musée Stella Matutina et du Madoi à La Réunion. En LFI 2026, la dotation est estimée à 1,58 M€ en AE et 1,46 M€ en CP. L’action 3 « Continuité territoriale » du programme 123 finance quant à elle le fonds d’échanges à but éducatif, culturel et sportif (FEBECS), créé par la loi n° 2000-1207 du 13 décembre d'orientation pour l'outre-mer (LODEOM). Il est destiné à soutenir le déplacement des jeunes originaires de l’ensemble des territoires ultramarins (DROM et COM). S’il couvre aujourd’hui l’ensemble des outre-mer, son extension a été progressive. Il a d’abord ciblé des jeunes de la Guadeloupe, de Saint-Barthélemy et Saint-Martin, de la Martinique, de la
 
 <!-- p. 102 -->
-<!-- pied-page: 102 -->
 
 Guyane, de La Réunion et de Saint-Pierre-et-Miquelon. Il a été étendu ensuite en 2003 à Wallis-et-Futuna. Mayotte est intégrée au dispositif depuis 2013 et un amendement, adopté au Sénat dans le cadre du PLF 2020, a ramené la Nouvelle-Calédonie et la Polynésie française dans le droit commun et a ajouté explicitement Wallis-et-Futuna. Ce fonds finance les voyages des jeunes ultramarins depuis leur territoire de résidence vers l’hexagone ou vers un environnement géographique différent. Ces déplacements incluent la participation à des compétitions, des manifestations ou des échanges éducatifs, culturels et sportifs. En 2025, à titre d’exemple, on note que ces crédits ont notamment été utilisés pour financer les projets suivants :
 
@@ -3253,7 +3055,6 @@ Guyane, de La Réunion et de Saint-Pierre-et-Miquelon. Il a été étendu ensuit
 - l’association HOI TANGA intitulé « Foire de Paris » qui a permis de présenter en 2025 lors de cette tribune national et internationale, l’identité de la Guyane et de mettre en valeur les productions locales (savoir-faire artisanaux, agricoles et culinaires) : 1000 €. Le montant total exécuté en 2025 au titre du FEBECS, sur le volet culturel, s’établit à 0,64 M€ en AE et 0,61 M€ en CP. En LFI 2026, les crédits alloués pour financer ce dispositif s’élevaient à 0,67 M€ en AE et CP. L’action 4 du programme 123 « Sanitaire, social, culture, jeunesse et sports » finance également des opérations culturelles. Elle regroupe trois enveloppes : Le fonds d’aide aux échanges artistiques et culturels pour l’outre-mer (FEAC) Ce fonds est doté à parité par le ministère des outre-mer (MOM) et le ministère de la Culture (MC). Les décisions sont prises en commission sur avis des directions des affaires culturelles des départements, des directions centrales spécialisées (musique, théâtre, danse, musées, etc.) et du ministère des outre-mer. L’enveloppe budgétaire conjointe MOM/MC dédiée au FEAC s’élève pour 2025 à 1 M€ en AE=CP. L’aide aux documentaires et fictions audiovisuelles Le ministère des outre-mer finance un programme de soutien à la production audiovisuelle ayant pour objectif la valorisation des outre-mer (exécution 2025 : 0,15 M€ en AE et en CP). Les principaux documentaires relèvent des thématiques suivantes : des sujets d'actualité tels que la jeunesse, la biodiversité et durabilité dans les territoires, l’histoire et la mémoire, le patrimoine matériel et immatériel, des portraits de personnalités ultramarines célèbres. Depuis 2024, le fonds audiovisuel soutient la création de podcasts natifs. Les autres interventions Le ministère des outre-mer réserve une enveloppe financière pour soutenir les manifestations culturelles ultramarines dans l’hexagone ou celles se déroulant dans les collectivités d’outre-mer. Depuis 2024, la gestion des subventions a évolué avec la déconcentration d’une partie des crédits. Au total, au niveau local, 15 projets culturels ont été subventionnés pour un montant de 94 000€ (en AE=CP). Au niveau central, 23 projets ont été subventionnés pour un montant total de 0,21 M€ en AE. Les 3 conventions pluriannuelles d’objectifs en cours se sont poursuivies avec 0,21 M€ en CP. Parmi les organismes subventionnés, peuvent être cités :
 
 <!-- p. 103 -->
-<!-- pied-page: 103 -->
 
 - l’association METIS’GWA pour le développement d’un partenariat artistique et culturel entre Caraïbes, Amazonie et Hexagone (6 000 €) ;
 
@@ -3270,7 +3071,6 @@ Guyane, de La Réunion et de Saint-Pierre-et-Miquelon. Il a été étendu ensuit
 - « ERA UMA VOZ » – Lecture théâtralisée et musicalisée en français et portugais de l’ouvrage « Ils me croyaient fragile » de Jeanne Azor, à Fortaleza (Brésil), avec perspectives d’export au Burkina Faso en 2026. Porteur : ATOUMO PROD – Partenaires : Université fédérale du Ceará, Université de l’État du Ceará (montant alloué : 5 000 €) ;
 
 <!-- p. 104 -->
-<!-- pied-page: 104 -->
 
 - « Échos d’Amazonie » – Coopération transfrontalière réunissant de jeunes musiciens de Guyane et du nord-est du Brésil, avec concerts prévus à Cayenne (septembre 2025) et Bélem (novembre-décembre 2025). Porteur : Conservatoire de musique, danse et théâtre de Guyane – Partenaires : Secrétariat d’État à la culture du Pará, Fundacao Carlos Gomes, Theatro da Paz, Escola de Musica UFPA (montant alloué : 8 000 €) ;
 
@@ -3293,7 +3093,6 @@ Guyane, de La Réunion et de Saint-Pierre-et-Miquelon. Il a été étendu ensuit
 - « An ba lanmè : Ce qui nous lie » – Porteur de projet : Waitukubuli Artist Association (montant alloué : 30 000 €). Par ailleurs, la conférence de coopération régionale Antilles-Guyane financée par des crédits FCR a consacré l’un de ses quatre thèmes aux échanges culturels, artistiques et linguistiques. Elle a ainsi permis de présenter et valoriser des projets culturels remarquables. C’est notamment le cas du projet « Interreg CARIFORTS, Route des forts de la Caraïbe », dont la Guadeloupe est chef de file. Au-delà du projet initial, CARIFORTS est devenu un véritable réseau de coopération, mettant en lien un patrimoine architectural et culturel partagé par tant de territoires caribéens tel que Cuba, Antigua et Barbuda, St-Kitts-et-Nevis, Haïti, Porto-Rico et la Martinique. Au-delà de sa vocation patrimoniale et touristique, CARIFORTS permet de construire des ponts entre ces territoires sur des chantiers d’insertion et des perspectives d’échanges de bonnes pratiques. Autre projet guadeloupéen mis en valeur à cette occasion, le déplacement à la seconde édition du Island Music Conférence (IMC) à Kingston (Jamaïque) d’une délégation d’artistes, de musiciens, de vidéastes, de managers, de labels et de maisons de production de la Guadeloupe qui ont eu l’opportunité d’échanger avec d’autres professionnels caribéens et internationaux et le gouvernement de cet Etat. Enfin, l’action 8 « Fonds exceptionnel d’investissement » (FEI) du programme 123 bénéficie aux personnes publiques qui investissent dans des équipements collectifs participant de façon déterminante au développement économique, social ou environnemental. Depuis l’exercice 2024, les crédits de cette action connaisse une baisse significative qui s’inscrit dans les économies souhaitées par le Gouvernement pour respecter ses engagements en matière de déficit public.
 
 <!-- p. 105 -->
-<!-- pied-page: 105 -->
 
 De fait, le montant de l’exécution 2025, concernant les actions culturelles réalisées dans le cadre de ce fonds, s’élève à 0,77 M€ en AE et à 0,25 M€ en CP (contre 5,52 M€ en AE et 1,80 M€ en CP en 2024). Les principales opérations structurantes mises en œuvre au bénéfice des collectivités locales ultramarines au titre du FEI ont concerné :
 
@@ -3304,7 +3103,7 @@ De fait, le montant de l’exécution 2025, concernant les actions culturelles r
 - Pour Saint-Pierre-et-Miquelon : l’acquisition d’un cinéma numérique (0,09 M€ en CP)
 
 <!-- tableau id=p105-t196 pages=105 -->
-Chapitre 13. Les services du Premier ministre
+- **Titre** : Chapitre 13. Les services du Premier ministre
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3336,10 +3135,8 @@ Chapitre 13. Les services du Premier ministre
 | dont autres titres | 0,3 | 0,3 | 0,4 | 0,4 | 0,4 | 0,4 |
 <!-- /tableau -->
 
-## 13.1. Le programme 165 - Conseil d’État et autres juridictions administratives
-
 <!-- tableau id=p105-t612 pages=105 -->
-13.1. Le programme 165 - Conseil d’État et autres juridictions administratives
+- **Titre** : 13.1. Le programme 165 - Conseil d’État et autres juridictions administratives
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3354,7 +3151,6 @@ Chapitre 13. Les services du Premier ministre
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- pied-page: 106 -->
 
 dont titre 2
 
@@ -3379,12 +3175,9 @@ Tribunal administratif de Paris (Hôtel d’Aumont, XVIIe siècle, Classé MH) :
 En 2027, il est prévu d’engager l’opération de reprise en sous-œuvre de l’aile Nord-Ouest du tribunal administratif d’Orléans en suivant les préconisations de l’étude géotechnique (reprise en sous-œuvre par micropieux de type et longrines en béton armé).
 
 <!-- p. 107 -->
-<!-- pied-page: 107 -->
-
-## 13.2. Le programme 137 – Égalité entre les femmes et les hommes
 
 <!-- tableau id=p107-t103 pages=107 -->
-13.2. Le programme 137 – Égalité entre les femmes et les hommes
+- **Titre** : 13.2. Le programme 137 – Égalité entre les femmes et les hommes
 
 | (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3424,7 +3217,6 @@ En matière d’éducation et de transmission d’une culture de l’égalité, 
 - Transmettre une culture de l’égalité et du respect mutuel ;
 
 <!-- p. 108 -->
-<!-- pied-page: 108 -->
 
 - Lutter contre les violences sexistes et sexuelles (nouveauté : attention portée à la prévention et lutte contre et les masculinismes, mesures qui s’attacheront à prévenir et lutter contre cette forme de radicalisation) ;
 
@@ -3451,12 +3243,9 @@ Dans ce cadre, le ministère chargé de l’Egalité co-pilote ou soutient plusi
 Le soutien des projets en faveur de la culture de l’égalité sera poursuivi en 2027 dans le cadre des crédits attribués en LFI.
 
 <!-- p. 109 -->
-<!-- pied-page: 109 -->
-
-# Deuxième partie : Les crédits du compte de concours financiers « Avances à l’audiovisuel public »
 
 <!-- tableau id=p109-t129 pages=109 -->
-Deuxième partie : Les crédits du compte de concours financiers « Avances à l’audiovisuel public »
+- **Titre** : Deuxième partie : Les crédits du compte de concours financiers « Avances à l’audiovisuel public »
 
 | (en millions d'euros TTC) |  | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3500,7 +3289,6 @@ Deuxième partie : Les crédits du compte de concours financiers « Avances à l
 Depuis la suppression de la contribution à l’audiovisuel public, le financement du secteur audiovisuel public est assuré par l’affectation d’une fraction du produit de la taxe sur la valeur ajoutée. Cette modalité avait été retenue en 2023 et 2024 à la suite de la suppression de la contribution à l’audiovisuel public. Elle a été pérennisée grâce à la modification de l’article 2 de la loi organique n°2001-692 du 1er janvier 2001 relative aux lois de finances par la loi organique n°2024-1177 du 13 décembre 2024 portant réforme du financement de l’audiovisuel public. Cette rédaction nouvelle prévoit ainsi « qu’un montant déterminé d’une imposition de toute nature peut […] être directement affecté aux organismes du secteur public de la communication audiovisuelle ». Les programmes « France Télévisions », « ARTE France », « Radio France », « France Médias Monde », « Institut national de l’audiovisuel » et « TV5 Monde » financent les organismes éponymes. Les priorités des politiques publiques de communication et de soutien aux médias s’inscrivent dans le cadre des missions de service public conférées à ces organismes et définies (à l’exception de celles relatives à TV5 Monde) par la loi n° 86-1067 du 30 septembre 1986 modifiée relative à la liberté de communication. En application des dispositions de l’article 43-11 de cette loi, les sociétés nationales de programme (France Télévisions, Radio France et France Médias Monde) sont notamment chargées de présenter au public, pris dans toutes ses composantes, un ensemble de programmes et de services qui se caractérisent par leur diversité et leur pluralisme, leur exigence de qualité et d’innovation, le respect des droits de la personne et des principes démocratiques constitutionnellement définis. Elles favorisent en particulier le débat démocratique, les échanges entre les différentes parties de la population ainsi que l’insertion sociale et la citoyenneté. Elles assurent également la promotion de la langue française et, le cas échéant, des langues régionales et mettent en valeur la diversité du patrimoine culturel et linguistique de la France. Chaque organisme a ses missions propres qui sont définies dans son cahier des charges. En outre, l’article 53 de la loi du 30 septembre 1986, prévoit la signature de contrats d’objectifs et de moyens (COM) entre l’État et chacun des organismes précités (à l’exception de TV5 Monde). Ces contrats fixent les priorités stratégiques dans le cadre des missions définies par la loi, les objectifs dont l’atteinte est mesurée par des indicateurs, et le cadre financier et économique. Des projets de COM couvrant la période 2024-2028 pour France Télévisions, France Médias Monde, Radio France et l’INA avaient été transmis pour avis aux commissions parlementaires compétentes de l’Assemblée nationale et du Sénat ainsi qu’à l’ARCOM à l’été 2024. Le redressement des finances publiques a rendu nécessaire la révision de ces projets, principalement en raison de la trajectoire de concours publics sous-jacente qui n’était plus cohérente avec cet objectif. L’actualisation des projets de COM au nouveau cadre budgétaire et aux inflexions stratégiques que ce dernier implique est actuellement en cours. Chapitre 1. France Télévisions
 
 <!-- p. 110 -->
-<!-- pied-page: 110 -->
 
 Le programme 841 a pour objet le financement de France Télévisions. En application de l’article 44 de la loi n° 86-1067 du 30 septembre 1986 modifiée relative à la liberté de communication, France Télévisions est chargée de concevoir et programmer des émissions de télévision à caractère national, régional et local ainsi que des émissions de radio ultramarines. Le groupe public s’est notamment attaché au cours de la période récente à :
 
@@ -3513,7 +3301,6 @@ Le programme 841 a pour objet le financement de France Télévisions. En applica
 - renforcer son offre audiovisuelle de proximité et poursuivre les rapprochements entre France 3 et Ici (le volume de diffusion régionale atteint 47 227 heures en 2025, en hausse de 14 % par rapport à 2024) ;
 
 <!-- p. 111 -->
-<!-- pied-page: 111 -->
 
 - conforter son offre éducative et reconquérir les jeunes publics (ex : poursuite du développement du média social france.tv Slash dédié aux 18-30 ans, renforcement de la visibilité des contenus éducatifs Lumni etc.) ,
 
@@ -3534,7 +3321,6 @@ ARTE France a mobilisé cette dotation afin de poursuivre la mise en œuvre de s
 Un contrat d’objectifs et de moyens couvrant la période 2026-2028 et actualisant le cadre stratégique et budgétaire d’ARTE France a été présenté au conseil de surveillance de l’entreprise du 1er juin 2026 et doit être prochainement transmis pour avis au Parlement. Le programme 843 a pour objet le financement de la société Radio France. En application de l’article 44 de la loi n° 86-1067 du 30 septembre 1986 modifiée relative à la liberté de communication, Radio France est chargée de concevoir et de programmer des émissions de radio à caractère national et local ; elle favorise l’expression régionale sur ses antennes décentralisées sur l’ensemble du territoire, et valorise le patrimoine et la création artistique. Radio France produit et diffuse sept chaînes généralistes, thématiques et de proximité : France Inter, France Info, France Culture, France Musique, Ici (ex-France Bleu), Mouv’ (qui a engagé en 2025 sa migration intégrale vers le numérique) et FIP. Radio France assure également la gestion et le développement de quatre formations musicales (l’Orchestre national de France, l’Orchestre philarmonique de France, le Chœur et la Maîtrise de Radio France). En 2025, Radio France a perçu une dotation de 652,1 M€, niveau en retrait de 5 M€ par rapport à 2024, effort nécessaire en raison de la situation contrainte des finances publiques.
 
 <!-- p. 112 -->
-<!-- pied-page: 112 -->
 
 Le groupe public a poursuivi la mise en œuvre de sa stratégie axée sur le renforcement de la diversité de son offre globale et de la complémentarité de ses antennes. Il a notamment poursuivi le développement de ses propositions éditoriales en matière d’information, de proximité et d’offre jeunesse ainsi que l’enrichissement de ses offres numériques. Afin de s’adapter à son nouveau cadre budgétaire, Radio France a notamment engagé la transformation de Mouv en une radio entièrement musicale et à terme diffusée exclusivement sur le numérique. En 2025, Radio France conserve sa place de premier groupe radiophonique national et enregistre 25,3% d’audience cumulée avec 14,3 millions d’auditeurs quotidiens. Ses audiences numériques poursuivent leur progression avec une hausse de 1,5% des visites mensuelles tous supports (335 millions) et de 17% des écoutes mensuelles à la demande (280 millions). Un podcast sur deux téléchargé en France est un podcast édité par Radio France. Un contrat d’objectifs et de moyens couvrant la période 2026-2028 et actualisant le cadre stratégique et budgétaire de Radio France a été présenté au conseil d’administration de l’entreprise du 10 juillet 2026 et doit être prochainement transmis pour avis à l’Arcom et au Parlement. Le programme 844 a pour objet le financement de la société France Médias Monde (FMM), est une société nationale de programme dont la mission est, conformément au IV de l’article 44 de la loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication de « contribuer à la diffusion et à la promotion de la langue française, des cultures française et francophone, ainsi qu’au rayonnement de la France dans le monde, notamment par la programmation et la diffusion d’émissions de télévision et de radio ou de services de communication au public en ligne relatifs à l’actualité française, francophone, européenne et internationale ». FMM édite la chaîne de télévision France 24 ainsi que les radios Radio France Internationale (RFI) et la radio arabophone Monte Carlo Doualiya (MCD). En 2025, l’entreprise a perçu une dotation publique de 303,9 M€, en progression de 4,3 M€ par rapport à 2024. Elle s’est attachée à poursuivre la mise en œuvre de ses principaux axes stratégiques, parmi lesquels figurent :
 
@@ -3553,7 +3339,6 @@ Un contrat d’objectifs et de moyens couvrant la période 2026-2028 et actualis
 - l’accompagnement des évolutions du secteur audiovisuel à travers ses activités de recherche, de production et de formation.
 
 <!-- p. 113 -->
-<!-- pied-page: 113 -->
 
 Par ailleurs, en vertu de la loi n° 2006-961 du 1er août 2006 relative au droit d’auteur et aux droits voisins dans la société de l’information (dite loi DADVSI), portant modification des dispositions du code du patrimoine, le dépôt légal du web a été confié « aux organismes dépositaires », chargés de procéder à la collecte « des signes, signaux, écrits, images, sons ou messages de toute nature ». Ainsi, l’INA a été désigné comme l’un des responsables du dépôt légal du web, qu’il gère pour le compte de l’État. En 2025, l’INA a perçu une dotation publique de 105 M€, en retrait de 0,2 M€ par rapport à 2024. L’établissement poursuivra en 2027 la mise en œuvre de ses principaux axes stratégiques, notamment à travers :
 
@@ -3570,16 +3355,13 @@ Le programme 847 a pour objet le financement de TV5 Monde, chaîne multilatéral
 En 2025, l’entreprise a perçu une dotation publique de 84,9 M€, en progression de 1,1 M€ par rapport à 2024.
 
 <!-- p. 114 -->
-<!-- pied-page: 114 -->
 
 # Troisième partie : les taxes fiscales affectées et les dépenses fiscales
 
 ### Chapitre 1. Les taxes fiscales affectées au domaine de la culture
 
-### Tableau récapitulatif des taxes fiscales affectées à des personnes morales autres que l’État
-
 <!-- tableau id=p114-t203 pages=114 -->
-Tableau récapitulatif des taxes fiscales affectées à des personnes morales autres que l’État
+- **Titre** : Tableau récapitulatif des taxes fiscales affectées à des personnes morales autres que l’État
 
 | Programme | Recettes nettes (M€) › Exécution › 2025 | Recettes nettes (M€) › Prévisions › 2026 | Recettes nettes (M€) › Prévisions › 2027 |
 | --- | --- | --- | --- |
@@ -3624,7 +3406,6 @@ Tableau récapitulatif des taxes fiscales affectées à des personnes morales au
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- pied-page: 115 -->
 
 * La taxe sur les spectacles cinématographiques regroupe l’ancienne taxe sur les entrées en salles de spectacles cinématographiques (TSA), correspondant à l’actuel a) de l’article L. 452-1 du CIBS, et l’ancienne cotisation professionnelle exploitant, correspondant à l’actuel b) de l’article L. 452-1 du CIBS. ** Cette taxe étant recouvrée et contrôlée par la DGFiP, la ventilation entre les trois segments de la taxe (vidéo physique, vidéo à la demande par abonnement et transactionnelle, vidéo financée par recettes publicitaires) est indicative. Source : ministère de la Culture / Centre national du cinéma et de l’image animée
 
@@ -3649,7 +3430,6 @@ Les soutiens aux secteurs cinématographique et audiovisuel sont principalement 
 - la taxe due par les distributeurs de services de télévision (dite TST-D) est devenue la taxe sur les services de télévision prévue aux articles L. 453-13 et suivants du CIBS : recouvrée et contrôlée directement par le CNC, elle est assise, d’une part, sur les abonnements et autres sommes acquittés par les usagers en rémunération d’un ou plusieurs services de télévision et, d’autre part, sur les abonnements et autres sommes acquittés par les usagers en rémunération de services souscrits dans le cadre d’offres d'accès à internet, dès lors que cet accès permet de recevoir des services de télévision ;
 
 <!-- p. 116 -->
-<!-- pied-page: 116 -->
 
 - la taxe sur la diffusion en vidéo physique et en ligne de contenus audiovisuels (dite TSV) a été, quant à elle, scindée en trois taxes : la taxe sur les vidéogrammes (dite TSV-V) prévue aux articles L. 452-28 et suivants du CIBS, la taxe sur les services d’accès à des contenus audiovisuels (dite TSV-P) prévue aux articles L. 453-25 et suivants du CIBS et la taxe sur la publicité diffusée au moyen de services d’accès à des contenus audiovisuels à la demande (dite TSV-G) prévue aux articles L. 454-16 et suivants du CIBS. Recouvrées et contrôlées par la DGFiP, qui prélève 2,5 % de leurs produits au titre de ses frais de gestion, elles sont assises, d’une part, sur la vente et la location de vidéo physique et, d’autre part, sur le chiffre d’affaires réalisé par les plateformes de vidéo en ligne, quel que soit leur modèle économique (payant ou gratuit). Le projet de loi de finances pour 2027 prévoit une mesure de réforme de la TSV-G, visant à mieux prendre en compte la place croissante des plateformes de partage de vidéo gratuites et des réseaux sociaux dans l’écosystème audiovisuel et la concurrence qu’ils exercent sur les acteurs traditionnels de la télévision voire des plateformes de vidéo à la demande par abonnement. L’abattement dont ces plateformes gratuites bénéficie sera divisé par deux. Des informations plus détaillées sur l’assiette et les prévisions de rendement de ces taxes figurent dans le document stratégique de performance du CNC, annexé au PLF 2027.
 
@@ -3672,7 +3452,6 @@ Des informations plus détaillées sur l’assiette et les prévisions de rendem
 Une taxe fiscale est due sur les spectacles d’art dramatique, lyrique ou chorégraphique, à savoir les drames, tragédies, comédies, vaudevilles, opéras, comédies musicales traditionnelles du type opérette, les ballets classiques ou modernes, les mimodrames et spectacles de marionnettes. Elle est affectée à l’association pour le soutien au théâtre privé (ASTP). Depuis le 10 septembre 2025, l’ASTP permet à tout entrepreneur du spectacle entrant dans le champ de la taxe fiscale de s’affilier à l’association.
 
 <!-- p. 117 -->
-<!-- pied-page: 117 -->
 
 Les représentations publiques des spectacles sont exonérées de la taxe fiscale dans les cas suivants :
 
@@ -3688,10 +3467,8 @@ L’activité de l’ASTP comprend :
 
 La direction générale de la création artistique accompagne l’ASTP dans le cadre d’un plan pluriannuel d’investissement visant à améliorer la perception de la taxe, notamment par l’appui à la modernisation de ses outils informatiques qui facilitent le travail de l’équipe de perception. Dans ces conditions, le niveau de rendement de la taxe s’améliore. En 2024, le plafond de la taxe, fixé à 8 millions d’euros, a été relevé à 8,5 millions par la loi de finances 2025 pour s’adapter à la hausse de cette ressource, dont le rendement devrait encore progresser sur les prochains exercices.
 
-### Ressources provenant de la perception de la taxe fiscale. Évolutions 2025-2027 (’source ASTP)
-
 <!-- tableau id=p117-t565 pages=117 -->
-Ressources provenant de la perception de la taxe fiscale. Évolutions 2025-2027 (’source ASTP)
+- **Titre** : Ressources provenant de la perception de la taxe fiscale. Évolutions 2025-2027 (’source ASTP)
 
 | Exercice | 2025 | LFI 2026 | PLF 2027 |
 | --- | --- | --- | --- |
@@ -3705,12 +3482,9 @@ Créé par la loi n°2019-1100 du 30 octobre 2019, le CNM est un établissement 
 \1. Soutenir l'ensemble du secteur professionnel, dans toutes ses pratiques et dans toutes ses composantes, et en garantir la diversité, dans le respect de l'égale dignité des répertoires et des droits culturels énoncés par la convention de l'Organisation des Nations unies pour l'éducation, la science et la culture sur la protection et la promotion de la diversité des expressions culturelles du 20 octobre 2005 ; 2. Soutenir l'écriture, la composition, l'interprétation, la production, l'édition, la promotion, la distribution et la diffusion de la musique et des variétés sous toutes leurs formes et auprès de tous les publics, aux niveaux national et territorial, en complémentarité des dispositifs directement déployés par le ministère de la Culture ; 3. Favoriser le développement international du secteur de la musique et des variétés, en accompagnant et en soutenant l'exportation des productions françaises, le rayonnement des œuvres et la mobilité des artistes ; 4. Favoriser un égal accès des femmes et des hommes aux professions musicales ; 5. Favoriser la contribution du secteur de la musique et des variétés à la politique de l'Etat en matière de protection de l'environnement et de développement durable ; 6. Gérer un observatoire de l'économie et des données de l'ensemble du secteur et, à ce titre, recueillir toutes informations utiles, notamment commerciales et financières, et diffuser une information économique et statistique, dans le respect des législations relatives à la protection des données à caractère personnel et au secret des affaires ; 7. Assurer une fonction d'information pédagogique, d'orientation et d'expertise sur le secteur ; 8. Assurer un service de formation professionnelle à destination des entrepreneurs ou des porteurs de projets du secteur ainsi qu'une fonction d'ingénierie en formation professionnelle s'appuyant sur une activité de prospective, d'innovation et de développement des compétences ; 9. Assurer une veille des technologies et des usages et soutenir l'innovation en accompagnant le secteur dans ses transformations ; 10. Valoriser le patrimoine musical ; 11. Participer au développement de l'éducation artistique et culturelle dans son champ de compétences, en complément du rôle joué par l'Etat et les collectivités territoriales en la matière. Le CNM s’est substitué au Centre national de la chanson, des variétés et du jazz (CNV), et bénéficie à ce titre du produit de la taxe sur les spectacles de variétés prévue à l'article 76 de la loi de finances rectificative pour 2003 (n° 2003-1312 du 30 décembre 2003) perçue au titre des spectacles de variétés, précédemment collectée par le CNV. La perception de la taxe sur les spectacles de variétés s’effectue dans la limite instituée par l’article 46 de la loi de finances pour 2012. Celle-ci avait initialement été fixée à 24 M€, avant d’être réévaluée à 28 M€ pour 2014, à 30 M€ pour 2015 et 2016, à 34 M€ en 2017 et à 50 M€ en 2018. Ce plafond a été réévalué de nouveau en 2025, à 53 M€, avant d’être porté à 58 M€ en LFI 2026. Les ressources provenant de la perception de la taxe sur les spectacles de variétés, en constante progression jusqu’en 2019, ont subi un coup d’arrêt en 2020 en raison de la crise sanitaire et de l’interruption d’activité dans les lieux de spectacle qu’elle a occasionnée. Alors que ces recettes avaient approché 36 M€ en 2019, elles ne représentaient que 12,3 M€ en 2020. La perception de la taxe a par ailleurs été annulée pour la période comprise entre le 17 mars 2020 et le 31 décembre 2021. Quoique progressive, la reprise de l’activité dans les grandes jauges a permis de revenir dès 2022 à un niveau de collecte plus important que prévu (33,5 M€). Depuis 2023, le niveau de collecte de la taxe connait une croissance ininterrompue, du fait de la sortie de crise sanitaire, de l’augmentation tendancielle du prix des billets, de la dynamique de l’offre et de la demande de de spectacles vivants musicaux et de variétés ainsi que de l’efficience accrue des procédures de contrôle et de recouvrement de la taxe par les équipes du CNM (49,3 M€ en 2023 ; 55,7 M€ en 2024 et 64,2 M€ en 2025). Les rehaussements successifs de son plafond (53 M€ en LFI 2025 et 58 M€ en LFI 2026) restent décorrélés du rendement dynamique de cette ressources, entrainant un écrêtement de la taxe depuis 2024, justifiant la demande d’augmentation du plafond de +11M€ (de 58 à 69 M€) portée au PLF 2027.
 
 <!-- p. 118 -->
-<!-- pied-page: 118 -->
-
-### Ressources provenant de la perception de la taxe fiscale. Évolutions 2025-2027
 
 <!-- tableau id=p118-t691 pages=118 -->
-Ressources provenant de la perception de la taxe fiscale. Évolutions 2025-2027
+- **Titre** : Ressources provenant de la perception de la taxe fiscale. Évolutions 2025-2027
 
 | Exercice | 2025 | LFI 2026 | PLF 2027 |
 | --- | --- | --- | --- |
@@ -3720,7 +3494,6 @@ Ressources provenant de la perception de la taxe fiscale. Évolutions 2025-2027
 ## 1.3 Les recettes fiscales destinées à financer les actions de soutien à la musique enregistrée
 
 <!-- p. 119 -->
-<!-- pied-page: 119 -->
 
 L’article 53 de la loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024 introduit une taxe sur la location en France de phonogrammes musicaux et de vidéogrammes destinés à l'usage privé du public dans le cadre d'une mise à disposition à la demande sur les réseaux en ligne, codifiée à l’article 1609 sexdecies C du code général des impôts (CGI). Son produit est affecté au Centre national de la musique (CNM). Elle vise donc à la fois, dans leurs volets payants (abonnements) et gratuits (financés par la publicité), les services de streaming ainsi que les plateformes de partage de vidéos intégrant de la musique comme les principaux réseaux sociaux. Cette taxe est constatée, liquidée, recouvrée et contrôlée, depuis le 1er janvier 2024, selon les mêmes procédures que la taxe sur la valeur ajoutée. Sa collecte est assurée par la DGFiP, qui en reverse le produit au Centre national de la musique (CNM). Le montant plafond a initialement été fixé à 18 M€. Le taux de la taxe est fixé à 1,2% ; elle est assise sur le montant hors taxe sur la valeur ajoutée :
 
@@ -3743,14 +3516,11 @@ Ces éléments rendront certainement obsolète dès 2026 le nouveau plafond de l
 Les ressources provenant des deux taxes affectées au CNM étant essentielles pour l’atteinte du niveau d’intervention cible de l’établissement au soutien des acteurs de la filière musicale, il est nécessaire que l’établissement puisse bénéficier de l’effet dynamique de la taxe billetterie et de la taxe streaming.
 
 <!-- p. 120 -->
-<!-- pied-page: 120 -->
 
 Depuis le 1er octobre 2020, conformément à la loi du 30 octobre 2019, le CNM délivre par ailleurs, au nom du ministre chargé de la culture, les agréments prévus pour le bénéfice du crédit d'impôt pour dépenses de production d'œuvres phonographiques mentionné à l'article 220 octies du code général des impôts et du crédit d'impôt pour dépenses de production de spectacles vivants mentionné à l'article 220 quindecies du même code. En complément, il délivre depuis 2023 les agréments prévus pour le bénéfice du crédit d’impôt pour dépenses d’édition musicale introduit par l’article 82 de la loi du 30 décembre 2021 de finances pour 2022 et mentionné à l’article 220 septdecies du code général des impôts. Comme l’a démontré l’évaluation des trois crédits d’impôts conduite par le CNM en 2026, ces dispositifs sont essentiels au soutien à la diversité musicale et au développement de l’emploi artistique en ce qu’ils permettent l’accompagnement des TPE et PME de la musique dans la prise de risques économiques et financiers. Le ministère de la Culture porte au PLF 2027 une demande de prorogation anticipée jusqu’au 31 décembre 2030 de ces dispositifs, actuellement bornés au 31 décembre 2027.
 
-### Chapitre 2. Les dépenses fiscales
-
 <!-- tableau id=p120-t270 pages=120 -->
-Chapitre 2. Les dépenses fiscales
+- **Titre** : Chapitre 2. Les dépenses fiscales
 
 | N° | Dispositif | 2025 (données PAP 2027) | 2026 (données PAP 2027) | 2027 (données PAP 2027) |
 | --- | --- | --- | --- | --- |
@@ -3771,7 +3541,6 @@ Chapitre 2. Les dépenses fiscales
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- pied-page: 121 -->
 
 <!-- tableau id=p121-t071 pages=121-122 -->
 |  |  |  |  |  |  |
@@ -3820,14 +3589,11 @@ Chapitre 2. Les dépenses fiscales
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- pied-page: 122 -->
 
 (1) Ce dispositif relève du programme « Développement des entreprises et régulation » du programme de la mission économie mais il est traditionnellement intégré dans le champ des dépenses fiscales relevant du ministère de la Culture et comptabilisé au titre des dépenses en faveur de la création.
 
-### Synthèse des dépenses fiscales
-
 <!-- tableau id=p122-t536 pages=122 -->
-Synthèse des dépenses fiscales
+- **Titre** : Synthèse des dépenses fiscales
 
 |  | 2025 (données PAP 2027) | 2026 (données PAP 2027) | 2027 (données PAP 2027) |
 | --- | --- | --- | --- |

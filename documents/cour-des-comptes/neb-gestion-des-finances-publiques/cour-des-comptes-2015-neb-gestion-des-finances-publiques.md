@@ -355,7 +355,7 @@ responsabilité de la DGAFP, porte les crédits alloués à la formation des fon
 En 2015, comme les deux années précédentes, les engagements et les paiements sont restés contenus dans l’enveloppe autorisée en LFI. La consommation des crédits de paiement s’est élevée à 11 111,8 M€ pour une autorisation en LFI de 11 213,6 M€ et un montant de crédits disponibles de 11 257,3 M€.
 
 <!-- tableau id=p015-t417 pages=15 -->
-Tableau n° 1 :  Aperçu général de l’exécution 2015
+- **Titre** : Tableau n° 1 :  Aperçu général de l’exécution 2015
 
 | (M€) | AE | CP |
 | --- | --- | --- |
@@ -370,9 +370,9 @@ Tableau n° 1 :  Aperçu général de l’exécution 2015
 | Fonds de concours et attribution de. produits | 70,5 | 70,5 |
 | Total des crédits disponibles | 11 500,0 | 11 257,3 |
 | Crédits consommés | 11 033,1 | 11 111,8 |
-<!-- /tableau -->
 
-Source : Secrétaire général des ministères économiques et financiers
+- **Source** : Secrétaire général des ministères économiques et financiers
+<!-- /tableau -->
 
 Si les reports d’autorisations d’engagement et de crédits de paiement ont continué à augmenter en 2015 comme lors des deux exercices précédents, la mission a fait l’objet de mesures significatives d’annulation de crédits par la voie réglementaire (156,5 M€ en AE, 98,9 M€ en CP) et par la loi de finances rectificative de fin d’année (-2,0 M€ en AE, -71 M€ en CP), ramenant l’enveloppe des crédits disponibles à des montants proches des autorisations de la loi de finances initiale.
 
@@ -388,7 +388,7 @@ Au total, les dépenses ont diminué de 5,4 % en 2015 par rapport à 2011, grâc
 Tableau n° 2 :  Exécutions comparées entre 2011 à 2015 (à périmètre
 
 <!-- tableau id=p016-t417 pages=16 -->
-constant)
+- **Titre** : constant)
 
 | en M€ | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -400,9 +400,9 @@ constant)
 | Titre 2 | 8 605 | 8 699 | 8 739 | 8 774 | 8 704 |
 | Hors titre 2 | 3 142 | 2 904 | 2 656 | 2 489 | 2 409 |
 | Total | 11 747 | 11 603 | 11 396 | 11 263 | 11 112 |
-<!-- /tableau -->
 
-Source : Secrétaire général des ministères économiques et financiers, retraitement Cour des comptes
+- **Source** : Secrétaire général des ministères économiques et financiers, retraitement Cour des comptes
+<!-- /tableau -->
 
 Le fait le plus notable de l’exécution en 2015 est cependant la baisse des dépenses de personnel de la mission, revenues à un montant proche de celui de 2013.
 
@@ -424,7 +424,7 @@ Par rapport à 2014, les crédits alloués à la mission en LFI 2015 sont en bai
 Tableau n° 3 : Variation des crédits ouverts en LFI par rapport à l'année
 
 <!-- tableau id=p017-t479 pages=17 -->
-précédente
+- **Titre** : précédente
 
 | En % | 2014 | 2015 |
 | --- | --- | --- |
@@ -433,9 +433,9 @@ précédente
 | ›› CP hors T2 | -4,26% | -7,61% |
 | › Total AE | -0,26% | -2,16% |
 | Total CP | -1,71% | -2,52% |
-<!-- /tableau -->
 
-Source : Secrétaire général des ministères économiques et financiers, retraitement Cour des comptes
+- **Source** : Secrétaire général des ministères économiques et financiers, retraitement Cour des comptes
+<!-- /tableau -->
 
 Cette diminution des crédits alloués à la mission se situe dans le prolongement de la tendance antérieure. Compte tenu de l’importance des crédits de T2 alloués et exécutés par cette mission, soit plus des trois quarts des AE et des CP, cette réduction de crédits repose notamment sur l’objectif initial d’une diminution de 2 400 ETP rémunérés.
 
@@ -485,7 +485,7 @@ Les reports de crédits de paiement de 2014 sur 2015 augmentent de manière sign
 Ce dispositif a entraîné des conséquences variables selon les programmes, en fonction notamment de la capacité de chacun d’eux à ajuster au mieux ses engagements et paiements aux cibles de dépenses qui leur sont fixées. Le programme 302 est le plus touché, avec un montant de reports de 2014 sur 2015 multiplié par 3,8 par rapport à l’année précédente.
 
 <!-- tableau id=p020-t538 pages=20 -->
-Tableau n° 4 :  Reports de 2014 sur 2015
+- **Titre** : Tableau n° 4 :  Reports de 2014 sur 2015
 
 | Crédits de paiement (HT2) | en M€ | Augmentation par rapport à l’année antérieure |
 | --- | --- | --- |
@@ -506,7 +506,7 @@ Pour les programmes 156, 218, 302 et 309, ces reports n’ont pu intervenir que 
 Concernant les crédits de personnel, la loi de programmation pluriannuelle du 29 décembre 2014 a prévu la mise en réserve de 0,5 % des crédits ouverts, soit 46,3 M€ pour la mission GFPRH en 2015. La totalité des crédits annulés en cours d’exercice, soit par décret (12 M€), soit par la loi de finances rectificatives de fin d’année (2 M€), ont été prélevés sur cette réserve, dont le solde a entièrement fait l’objet de dégels pour besoins de gestion.
 
 <!-- tableau id=p021-t438 pages=21 -->
-Tableau n° 5 :  Gestion des crédits mis en réserve (titre 2)
+- **Titre** : Tableau n° 5 :  Gestion des crédits mis en réserve (titre 2)
 
 | M€ missions/programmes | Titre 2 | Titre 2 › Mission | Titre 2 › P 156 | Titre 2 › P 218 | Titre 2 › P 302 | Titre 2 › P 148 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -516,9 +516,9 @@ Tableau n° 5 :  Gestion des crédits mis en réserve (titre 2)
 | Dégels pour annulations |  | 14,0 | 13,5 | 0,5 |  |  |
 | Dégels pour besoins de gestion |  | 29,6 | 21,9 | 2,1 | 5,7 |  |
 | Réserve résiduelle CP |  | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données de la direction du budget
+- **Source** : Cour des comptes d’après données de la direction du budget
+<!-- /tableau -->
 
 Les autres crédits HT2 ont fait l’objet d’une mise en réserve initiale à hauteur de 8 % des crédits ouverts, soit 199,4 M€ en CP, montant porté à 224,5 M€ par des gels complémentaires en cours d’exercice. Les nombreuses mesures de régulation intervenues en cours d’exercice ont été prises sur cette réserve.
 
@@ -526,7 +526,7 @@ Les autres crédits HT2 ont fait l’objet d’une mise en réserve initiale à 
 <!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t233 pages=22 -->
-Tableau n° 6 :  Gestion des crédits mis en réserve (HT2)
+- **Titre** : Tableau n° 6 :  Gestion des crédits mis en réserve (HT2)
 
 | M€ missions/programmes | Hors titre 2 | Hors titre 2 › Mission | Hors titre 2 › P 156 | Hors titre 2 › P 218 | Hors titre 2 › P 302 | Hors titre 2 › P 309 | Hors titre 2 › P 148 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -536,9 +536,9 @@ Tableau n° 6 :  Gestion des crédits mis en réserve (HT2)
 | Dégels pour annulations |  | 153,5 | 81,4 | 28,4 | 17,0 | 14,6 | 12,1 |
 | Dégels pour besoins de gestion |  | 19,3 |  | 19,3 |  |  |  |
 | Réserve résiduelle CP |  | 51,7 | 25,1 | 1,4 | 19,1 | 0,0 | 6,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données de la direction du budget
+- **Source** : Cour des comptes d’après données de la direction du budget
+<!-- /tableau -->
 
 ###### 1.3.3 Les mouvements de crédits en cours d’exercice
 
@@ -548,16 +548,16 @@ La mission a fait l’objet d’annulations de crédits par un décret d’annul
 <!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 23 -->
 
 <!-- tableau id=p023-t205 pages=23 -->
-Tableau n° 7 :  Décrets d’avance et d’annulation
+- **Titre** : Tableau n° 7 :  Décrets d’avance et d’annulation
 
 | M€ | AE | CP |
 | --- | --- | --- |
 | T2 | -12,0 | -12,0 |
 | HT2 | -144,5 | -86,9 |
 | TOTAL | -156,5 | -98,9 |
-<!-- /tableau -->
 
-Source : Secrétaire général des ministères économiques et financiers, calculs Cour des comptes
+- **Source** : Secrétaire général des ministères économiques et financiers, calculs Cour des comptes
+<!-- /tableau -->
 
 Le programme 302 a bénéficié d’un virement de 5,7 M€ en AE et CP, en provenance des programmes 156 (3,2 M€) et 218 (2,7 M€).
 
@@ -568,7 +568,7 @@ A ces annulations de crédits par la voie réglementaire, se sont ajoutées des 
 Comme en 2014, la mission a fait l’objet en 2015 de cibles de fin de gestion, arbitrées à la suite de conférences de fin de gestion.
 
 <!-- tableau id=p023-t460 pages=23 -->
-Tableau n° 8 : Cibles de fin de gestion (HT2)
+- **Titre** : Tableau n° 8 : Cibles de fin de gestion (HT2)
 
 | M€ | Crédits disponibles HT2 (y compris réserve) › AE | Crédits disponibles HT2 (y compris réserve) › CP | Cible de fin de gestion (HT2) › AE | Cible de fin de gestion (HT2) › CP | Exécution HT2 › AE | Exécution HT2 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -578,9 +578,9 @@ Tableau n° 8 : Cibles de fin de gestion (HT2)
 | 309 | 200,4 | 154,8 | 140,7 | 148,0 | 133,5 | 143,9 |
 | 148 | 227,9 | 201,2 | 225,1 | 198,3 | 202,4 | 193,3 |
 | Total | 2 794,2 | 2 551,4 | 2 595,7 | 2 432,4 | 2 329,8 | 2 408,5 |
-<!-- /tableau -->
 
-Source : Direction du budget
+- **Source** : Direction du budget
+<!-- /tableau -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
@@ -601,7 +601,7 @@ Comme en 2014, la principale mesure de régulation de fin d’exercice intervenu
 Comme en 2013, la consommation des crédits de personnel est inférieure aux montants alloués en LFI, tant en ce qui concerne les crédits CAS que hors CAS.
 
 <!-- tableau id=p025-t356 pages=25 -->
-Tableau n° 9 :  Prévisions et exécutions du titre 2 de la mission GFPRH
+- **Titre** : Tableau n° 9 :  Prévisions et exécutions du titre 2 de la mission GFPRH
 
 | En M€ | + | P 156 | P 218 | P 302 | P 148 | Mission |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -612,9 +612,9 @@ Tableau n° 9 :  Prévisions et exécutions du titre 2 de la mission GFPRH
 | Exécution 2015 | CAS Pens. | 2 212,6 | 147,7 | 345,8 |  | 2 706,1 |
 |  | Hors CAS | 4 846,7 | 359,3 | 791,0 | 0,2 | 5 997,2 |
 |  | Total T2 | 7 059,3 | 507,0 | 1 136,8 | 0,2 | 8 703,3 |
-<!-- /tableau -->
 
-Source : Secrétaire général des ministères économiques et financiers
+- **Source** : Secrétaire général des ministères économiques et financiers
+<!-- /tableau -->
 
 Seul le programme 302 a dépassé, comme les années précédentes, sa dotation en LFI. Son besoin de financement, couvert par un virement de crédits de 5,7 M€ entre les programmes de la mission GFPRH, s’est élevé à 3 M€ au titre des contributions au CAS pensions et à 2,1 M€ au titre des autres dépenses de personnel.
 
@@ -628,16 +628,16 @@ Pour la première fois en 2015, la masse salariale a diminué par rapport à l�
 Tableau n° 10 :  Évolution des dépenses de personnel de la mission
 
 <!-- tableau id=p026-t300 pages=26 -->
-GFPRH
+- **Titre** : GFPRH
 
 | En M€ | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- |
 | Titre 2 | 8 739,1 | 8 774,5 | 8 703,3 |
 | Titre 2 hors CAS Pensions | 6 113,3 | 6 051,9 | 5 997,2 |
 | CAS Pensions | 2 625,7 | 2 722,6 | 2 706,1 |
-<!-- /tableau -->
 
-Source : Secrétaire général des ministères économiques et financiers
+- **Source** : Secrétaire général des ministères économiques et financiers
+<!-- /tableau -->
 
 En tenant compte des effets de périmètres résultant de la fusion des anciens programmes 218 et 221, tous les programmes de la mission sont concernés en 2015 par ce renversement de tendance.
 
@@ -646,7 +646,7 @@ En tenant compte des effets de périmètres résultant de la fusion des anciens 
 Le plafond d’emplois fixé à la mission dans le cadre du plafond d’emplois ministériel est, comme les années précédentes, respecté.
 
 <!-- tableau id=p026-t499 pages=26 -->
-Tableau n° 11 :  Exécution du plafond d’emplois en 2015
+- **Titre** : Tableau n° 11 :  Exécution du plafond d’emplois en 2015
 
 | En ETPT | LFI | Exécuté | Écart | Écart en % |
 | --- | --- | --- | --- | --- |
@@ -654,9 +654,9 @@ Tableau n° 11 :  Exécution du plafond d’emplois en 2015
 | › P. 156 | 110 066 | 107 202 | 2 864 | -2,6% |
 | › P. 218 | 5 740 | 5 457 | 283 | -4,9% |
 | › P. 302 | 16 396 | 16 216 | 180 | -1,1% |
-<!-- /tableau -->
 
-Source : Secrétaire général des ministères économiques et financiers
+- **Source** : Secrétaire général des ministères économiques et financiers
+<!-- /tableau -->
 
 L’écart entre le nombre d’emplois autorisés et l’exécution s’est accru en 2015 : 2,5 %, contre 2,2 % en 2014, 2,1 % en 2013, 1,7 % en 2012, 1,5 % en 2011.
 
@@ -691,14 +691,14 @@ Le schéma d’emplois exécuté dans des conditions modifiées pour les program
 Les dépenses du titre 3 de la mission ont poursuivi leur baisse en 2015. Elles sont inférieures de 2,5 % à celles de l’exercice précédent.
 
 <!-- tableau id=p028-t491 pages=28 -->
-Tableau n° 12 : Évolution des dépenses du titre 3
+- **Titre** : Tableau n° 12 : Évolution des dépenses du titre 3
 
 | M€ | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement à périmètre courant | 2 251,0 | 2 139,0 | 2 027,3 | 1 976,5 |
-<!-- /tableau -->
 
-Source : Secrétaire général des ministères économiques et financiers
+- **Source** : Secrétaire général des ministères économiques et financiers
+<!-- /tableau -->
 
 Les dépenses de fonctionnement de la DGFiP (1 055,5 M€ en CP) sont en baisse de 5,6 %. Leur diminution est de 15,6 % depuis 2012 (19,4 % hors loyers budgétaires). Cette baisse est attribuée à diverses mesures d’économie, notamment sur les frais postaux et d’affranchissement (193,3 M€ en 2015, soit une réduction de 4,9 % par rapport à 2014) et les dépenses immobilières : 61 000 m2 abandonnés en
 
@@ -731,7 +731,7 @@ L’action n° 1 du programme 148 (formation des fonctionnaires et opérateurs) 
 Les dépenses d’intervention de la mission GFPRH (244,3 M€ en AE et CP en 2015) sont portées à hauteur de 91 % par le programme 302, principalement au titre des secours financiers et des aides aux débitants de tabacs. Elles poursuivent leur diminution en 2015. Cette évolution positive doit cependant prendre en compte le report du versement à la Caisse des dépôts et consignations du dernier trimestre annuel de la contribution au régime d’allocation viagère des débitants de tabacs.
 
 <!-- tableau id=p030-t385 pages=30 -->
-Tableau n° 13 :  Dépenses d’intervention par programme
+- **Titre** : Tableau n° 13 :  Dépenses d’intervention par programme
 
 | Montants en M€ | Autorisations d'engagement › 2012 | Autorisations d'engagement › 2013 | Autorisations d'engagement › 2014 | Autorisations d'engagement › 2015 | Crédits de paiement › 2012 | Crédits de paiement › 2013 | Crédits de paiement › 2014 | Crédits de paiement › 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -741,9 +741,9 @@ Tableau n° 13 :  Dépenses d’intervention par programme
 | Prog. 309 | 3,9 | 0,9 | 0,3 | 0,0 | 4,3 | 1,1 | 0,3 | 0,2 |
 | Prog. 148 | 21,4 | 12,8 | 12,4 | 8,1 | 23,7 | 13,5 | 13,2 | 8,4 |
 | Mission | 316,2 | 281,9 | 242,5 | 240,6 | 312,9 | 288,7 | 249,5 | 244,3 |
-<!-- /tableau -->
 
-Source : Secrétaire général des ministères économiques et financiers
+- **Source** : Secrétaire général des ministères économiques et financiers
+<!-- /tableau -->
 
 Ce report mis en place en 2014 dans le cadre de la fixation des cibles de fin de gestion avait fait baisser artificiellement le montant des crédits d’intervention du programme 302 pour cet exercice. Sa reconduction en 2015 aboutit au maintien des dépenses du titre 6 de ce programme à un niveau comparable à celui de l’exercice précédent.
 
@@ -777,7 +777,7 @@ Le financement budgétaire des opérateurs est concentré sur le programme 148, 
 Programme 148 – financement des écoles de formation des
 
 <!-- tableau id=p033-t212 pages=33 -->
-fonctionnaires (CP en exécution)
+- **Titre** : fonctionnaires (CP en exécution)
 
 |  | RAP 2010 | RAP 2011 | RAP 2012 | RAP 2013 | RAP 2014 | RAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -795,9 +795,9 @@ fonctionnaires (CP en exécution)
 | ETP sous plafond | 1 335 | 1 322 | 1 285 | 1 272 | 1 224 | 941 |
 | Subvention (en M€) | 75,5 | 75,9 | 73,5 | 67,7 | 71,9 | 70,3 |
 | Subvention / ETP (en €) | 56 554 | 57 413 | 57 190 | 53 226 | 58 742 | 74 780 |
-<!-- /tableau -->
 
-Source : DGAFP
+- **Source** : DGAFP
+<!-- /tableau -->
 
 #### 2.6 Une des deux dépenses fiscales rattachées à la mission est sans rapport avec son objet
 
@@ -811,7 +811,7 @@ L’objectif de la dépense fiscale DF160302 est d’« inciter les médecins au
 Tableau n° 14 : Coût budgétaire estimé des dépenses fiscales rattachées
 
 <!-- tableau id=p034-t342 pages=34 -->
-à la mission
+- **Titre** : à la mission
 
 |  | Dépense fiscale › DF 160302 Déduction forfaitaire de 3 % | Objectif › Inciter les médecins au conventionnement avec | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -819,9 +819,9 @@ Tableau n° 14 : Coût budgétaire estimé des dépenses fiscales rattachées
 |  | DF110211 Réduction d’impôt pour frais de comptabilité et | Orienter certains |  |  |  |
 |  | d’adhésion à un centre de gestion ou une association agréés | contribuables vers les centres de gestion agréés | 46 | 49 | 52 |
 | TOTAL |  |  | 59 | 62 | 65 |
-<!-- /tableau -->
 
-Source : PLF 2016, fascicules Voies et Moyens II
+- **Source** : PLF 2016, fascicules Voies et Moyens II
+<!-- /tableau -->
 
 Comme elle l’a déjà signalé au titre des exercices précédents, la Cour considère que cette dépense fiscale doit être rattachée au programme 204, afin de regrouper dans un même programme les mesures fiscales incitatives en faveur des médecins conventionnés.
 
@@ -841,15 +841,15 @@ La soutenabilité budgétaire de la programmation initiale n’a pas été total
 Les restes à payer et les autorisations d’engagement affectées non engagées ont baissé à la fin de l’exercice 2015, par rapport aux exercices précédents.
 
 <!-- tableau id=p035-t456 pages=35 -->
-Tableau n° 15 :  Mission GFPRH - restes à payer et AENE
+- **Titre** : Tableau n° 15 :  Mission GFPRH - restes à payer et AENE
 
 | En M€ | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- |
 | Restes à payer en fin d'exercice | 966,7 | 921,2 | 841,1 |
 | AE affectées non engagées | 115,7 | 95,0 | 107,1 |
-<!-- /tableau -->
 
-Source : Secrétaire général des ministères économiques et financiers
+- **Source** : Secrétaire général des ministères économiques et financiers
+<!-- /tableau -->
 
 Il n’a pas été identifié d’autorisations d’engagement affectées non engagées depuis plus de deux ans et n’ayant pas donné lieu à un retrait, conformément aux dispositions de l’article 158 du décret GBCP du 7 novembre 2012.
 

@@ -281,10 +281,8 @@ Ces crédits ont notamment permis à l’OFII d’assurer l’accueil des primo-
 
 ### 1.2 La gestion des crédits
 
-###### Tableau n° 1 : Programmation et exécution des crédits en 2017
-
 <!-- tableau id=p018-t267 pages=18 -->
-Tableau n° 1 : Programmation et exécution des crédits en 2017
+- **Titre** : Tableau n° 1 : Programmation et exécution des crédits en 2017
 
 | En M€ | Programme 303 › AE | Programme 303 › CP | Programme 104 › AE | Programme 104 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -302,9 +300,9 @@ Tableau n° 1 : Programmation et exécution des crédits en 2017
 | › Dégels en gestion | 85,6 | 81,9 |  |  | 85,6 | 81,9 |
 | › Crédits disponibles | 1 428,4 | 1 291,6 | 191,3 | 191.4 | 1 619,7 | 1 482,9 |
 | › Crédits consommés | 1419,1 | 1272,2 | 188,4 | 188,6 | 1607,5 | 1460,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes, février 2018
+- **Source** : Cour des comptes, février 2018
+<!-- /tableau -->
 
 <!-- p. 19 -->
 <!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 19 -->
@@ -411,7 +409,7 @@ MISSION IMMIGRATION, ASILE, INTÉGRATION 23
 ###### COUR DES COMPTES
 
 <!-- tableau id=p024-t176 pages=24 -->
-24
+- **Titre** : 24
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -454,10 +452,8 @@ MISSION IMMIGRATION, ASILE, INTÉGRATION 23
 
 ###### Tableau n° 3 : Comparaison de l’exécution 2017 avec les prévisions
 
-###### du budget triennal 2015-2017
-
 <!-- tableau id=p025-t250 pages=25 -->
-du budget triennal 2015-2017
+- **Titre** : du budget triennal 2015-2017
 
 | En CP (Md€) | 2017 |
 | --- | --- |
@@ -469,9 +465,9 @@ du budget triennal 2015-2017
 | Contribution de la mission au CAS pensions (e) | 0 |
 | Exécution 2017 hors fonds de concours et pensions (II = c-d-e) | 1,41 |
 | Ecart Exécution-LPFP (III=I-II) | \+0.74 |
-<!-- /tableau -->
 
-Source : Cour des comptes, février 2018
+- **Source** : Cour des comptes, février 2018
+<!-- /tableau -->
 
 Le montant total des crédits inscrits en LFI pour 2017 pour la mission « Immigration, asile et intégration » excède de 555,7 M€ en AE et 426 M€ en CP celui prévu par la loi de programmation des finances publiques (LPFP) pour 2015-2017.
 
@@ -501,7 +497,7 @@ Source : Dépafi et DGEF, février 2018
 <!-- p. 27 -->
 
 <!-- tableau id=p027-t177 pages=27 -->
-MISSION IMMIGRATION, ASILE, INTÉGRATION 27
+- **Titre** : MISSION IMMIGRATION, ASILE, INTÉGRATION 27
 
 | Programme 303 - Immigration et Asile | LPFP 2017 retraitée › AE | LPFP 2017 retraitée › CP | LFI 2017 › AE | LFI 2017 › CP | Exécution 2017 › AE | Exécution 2017 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -594,18 +590,16 @@ La France fait face à une augmentation quasiment constante de la demande d’as
 
 ###### Tableau n° 6 : L’augmentation de la demande d’asile enregistrée à
 
-###### l’OFPRA (inclus premières demandes et réexamens)
-
 <!-- tableau id=p030-t489 pages=30 -->
-l’OFPRA (inclus premières demandes et réexamens)
+- **Titre** : l’OFPRA (inclus premières demandes et réexamens)
 
 |  | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de demandes d’asile | 42 599 | 47 686 | 52 762 | 57 337 | 61 468 | 66 251 | 64 811 | 80 075 | 85 244 | 100 412 |
 | % par rapport à l’année précédente | \+19,9% | \+11,9% | \+10,6% | \+8,7% | \+7,2% | \+7,8% | -2,2% | \+22 % | \+6,5 % | \+17 % |
-<!-- /tableau -->
 
-Source : DGEF, février 2018
+- **Source** : DGEF, février 2018
+<!-- /tableau -->
 
 L’augmentation de près de 135 % de la demande d’asile entre 2008 et 2017, soit + 13 % en moyenne annuelle, a eu des conséquences sur les dispositifs de prise en charge des demandeurs d’asile, et plus particulièrement sur le coût de l’allocation perçue par les demandeurs et le financement des structures d’hébergement.
 
@@ -618,10 +612,8 @@ Le tableau ci-après retrace les dépenses relatives à l’ADA et au logement d
 
 ###### Tableau n° 7 : Les dépenses d’hébergement et de prise en charge
 
-###### financière des demandeurs d’asile
-
 <!-- tableau id=p031-t289 pages=31 -->
-financière des demandeurs d’asile
+- **Titre** : financière des demandeurs d’asile
 
 | en M€ › Année | HU › LFI | HU › Exécution | CADA › LFI | CADA › Exécution | ATA › LFI | ATA › Exécution | ADA › LFI | ADA › Exécution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -664,10 +656,8 @@ Comme l’indique le tableau présenté ci-dessous, 100 412 dossiers de demandes
 <!-- p. 33 -->
 <!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 33 -->
 
-###### Tableau n° 8 : Les demandes d’asile enregistrées à l’OFPRA
-
 <!-- tableau id=p033-t194 pages=33 -->
-Tableau n° 8 :  Les demandes d’asile enregistrées à l’OFPRA
+- **Titre** : Tableau n° 8 :  Les demandes d’asile enregistrées à l’OFPRA
 
 |  | 2015 | 2016 | 2017 (provisoire) | Évolution 2017-2016 |
 | --- | --- | --- | --- | --- |
@@ -676,9 +666,9 @@ Tableau n° 8 :  Les demandes d’asile enregistrées à l’OFPRA
 | Total des premières demandes | 74 468 | 77 886 | 92 830 | \+ 18,4 % |
 | Réexamens | 5 607 | 7 355 | 7 442 | \+3,5 % |
 | Total des demandes | 80 075 | 85 726 | 100 412 | \+ 17,1 % |
-<!-- /tableau -->
 
-Source : DGEF, OFPRA, février 2018
+- **Source** : DGEF, OFPRA, février 2018
+<!-- /tableau -->
 
 ###### 1.4.2.2 Les demandes déposées dans les « guichets uniques »
 
@@ -693,10 +683,8 @@ En l’occurrence, le nombre de demandes déposées dans les guichets uniques de
 
 ###### Tableau n° 9 : Premières demandes enregistrées dans le SI asile
 
-###### (hors réexamens)
-
 <!-- tableau id=p034-t211 pages=34 -->
-(hors  réexamens)
+- **Titre** : (hors  réexamens)
 
 | Type de procédure | Majeurs | mineurs accompagnants | Total premières demandes | Augmentation 2017/2016 |
 | --- | --- | --- | --- | --- |
@@ -704,9 +692,9 @@ En l’occurrence, le nombre de demandes déposées dans les guichets uniques de
 | Accélérée | 20 000 | 7 200 | 27 200 | \+ 13,8 % |
 | Dublin | 35 900 | 5 450 | 41 350 | \+ 83,7 % |
 | Total demandes | 94 500 | 20 200 | 114 700 | \+ 17,3 % |
-<!-- /tableau -->
 
-Source : SI Asile, France entière, tous pays, consolidation DSED, calculs Cour des comptes, février 2018
+- **Source** : SI Asile, France entière, tous pays, consolidation DSED, calculs Cour des comptes, février 2018
+<!-- /tableau -->
 
 Il est à noter que les premières demandes sous procédure normale diminuent de 9,33 % alors que les premières demandes relevant de la procédure de Dublin augmentent de 83,7 %. Une nouvelle période s’ouvre, marquée par le dynamisme des demandes relevant de Dublin. Cette évolution perceptible en 2016 avait motivé la recommandation formulée par la Cour en 2017 dans la NEB relative à l’exercice 2016 (recommandation n°1).
 
@@ -757,10 +745,8 @@ Le tableau ci-après retrace les dotations en loi de finances initiale de 2011 �
 
 ###### Tableau n° 10 : Les dotations initiales inscrites en LFI pour
 
-###### l’ATA/ADA
-
 <!-- tableau id=p037-t206 pages=37 -->
-l’ATA/ADA
+- **Titre** : l’ATA/ADA
 
 | En M€ | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | Écart 2017/2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -798,18 +784,16 @@ La programmation et la gestion de la mission avaient connu en 2013 des évolutio
 
 ###### Tableau n° 11 : Les plafonds d’emplois prévus et exécutés pour les
 
-###### deux opérateurs
-
 <!-- tableau id=p038-t431 pages=38 -->
-deux opérateurs
+- **Titre** : deux opérateurs
 
 | OFII en ETPT | 2014 | 2015 | 2016 | 2017 | OFPRA en ETPT | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Plafond d'emplois prévisionnel (LFI) | 801 | 822 | 936 | 1049 | Plafond d'emplois prévisionnel (LFI) | 470 | 525 | 640 | 780 |
 | Plafond d'emplois exécuté | 801 | 799 | 919 | 1024 | Plafond d'emplois exécuté | 463 | 518 | 620 | 774 |
-<!-- /tableau -->
 
-Source : Dépafi et DGEF, février 2018
+- **Source** : Dépafi et DGEF, février 2018
+<!-- /tableau -->
 
 ##### 2.1.2 L’Office français de protection des réfugiés et apatrides
 
@@ -834,10 +818,8 @@ Les 40 emplois ouverts au budget 2017 ont été ventilés de la façon suivante 
 
 -32 postes de catégorie A pour l’instruction des demandes d’asile ; - 2 postes de catégorie B pour l’établissement des actes d’état civil (protection) ; - 6 postes de catégorie C pour le traitement administratif des demandes d’asile.
 
-###### Tableau n° 12 : Répartition des emplois créés à l’OFPRA
-
 <!-- tableau id=p039-t601 pages=39 -->
-Tableau n° 12 :  Répartition des emplois créés à l’OFPRA
+- **Titre** : Tableau n° 12 :  Répartition des emplois créés à l’OFPRA
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -845,9 +827,9 @@ Tableau n° 12 :  Répartition des emplois créés à l’OFPRA
 | Etat civil |  |  | 5 | 32 | 2 |
 | Appui et support |  |  | 11 | 32 | 2 |
 | Total | 10 | 10 | 75 | 195 | 40 |
-<!-- /tableau -->
 
-Source : DEPAFI et DGEF, OFPRA février 2018
+- **Source** : DEPAFI et DGEF, OFPRA février 2018
+<!-- /tableau -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
@@ -873,19 +855,17 @@ Le schéma d’emplois pour 2017 s’est donc élevé à 45 ETP. A ce stade de l
 
 Comme le montre ci-après le tableau des dépenses de fonctionnement depuis 2012, la mission présente un montant d’exécution relativement stable. Toutefois, entre 2016 et 2017, l’exécution des dépenses de fonctionnement de la mission a évolué à la baisse de 3,91 M€ en AE et de 5,3 M€ en CP.
 
-###### Tableau n° 13 : Les dépenses de fonctionnement (catégorie 31 hors SCSP)
-
 <!-- tableau id=p041-t331 pages=41 -->
-Tableau n° 13 : Les dépenses de fonctionnement (catégorie 31 hors SCSP)
+- **Titre** : Tableau n° 13 : Les dépenses de fonctionnement (catégorie 31 hors SCSP)
 
 | Dépenses à périmètre constant | Exec. 2012 › AE | Exec. 2012 › CP | Exec. 2013 › AE | Exec. 2013 › CP | Exec. 2014 › AE | Exec. 2014 › CP | Exec. 2015 › AE | Exec. 2015 › CP | Exec 2016 › AE | Exec 2016 › CP | Exec 2017 › AE | Exec 2017 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 303 | 84,59 | 88,12 | 74,68 | 81,09 | 88,51 | 86,92 | 87,52 | 94,7 | 86,74 | 79,42 | 77,1 | 76,6 |
 | Programme 104 | 1,95 | 2,03 | 6,31 | 1,93 | 1,14 | 1,64 | 1,13 | 1,67 | 1,09 | 0,89 | 0,83 | 0,98 |
 | Total | 86,54 | 90,15 | 80,99 | 83,02 | 89,65 | 88,56 | 88,65 | 96,37 | 87,83 | 80,31 | 82,44 | 77,44 |
-<!-- /tableau -->
 
-Sources : Dépafi et  DGEF, février 2017
+- **Source** : Dépafi et DGEF, février 2017
+<!-- /tableau -->
 
 Sur le programme 303, les dépenses ont évolué à la baisse de 9,63 M€ en AE et de 3,26 M€ en CP. Cette baisse est principalement due à la rectification d’une imputation erronée de crédits informatiques gérés par la DGEF qui ont été basculés en crédits d’investissement. Les dépenses de fonctionnement du programme 104 sont stables.
 
@@ -902,10 +882,8 @@ Le programme 104 présente également une très légère sous-exécution des dé
 
 Le tableau ci-après récapitule les montants des subventions pour charges de service public (SCSP) reçues par les deux opérateurs en exécution depuis 2013.
 
-###### Tableau n° 14 : Les subventions pour charges de service public
-
 <!-- tableau id=p042-t348 pages=42 -->
-Tableau n° 14 :   Les subventions pour charges de service public
+- **Titre** : Tableau n° 14 :   Les subventions pour charges de service public
 
 |  | LFI 2013 | Exec. 2013 | LFI 2014 | Exec. 2014 | LFI 2015 | Exec. 2015 | LFI 2016 | Exec. 2016 | LFI 2017 | Exec. 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -981,10 +959,8 @@ Les bénéficiaires de dépenses d’intervention sont principalement des associ
 
 ###### Tableau n° 15 : répartition des dépenses d’intervention
 
-###### par catégorie de dépense (2014-2017)
-
 <!-- tableau id=p045-t400 pages=45 -->
-par catégorie de dépense (2014-2017)
+- **Titre** : par catégorie de dépense (2014-2017)
 
 | dépenses d'intervention |  | RAP › 2014 › CP | Exec 2015 › CP | Exec 2016 › CP | EXE 2017 hors FDC › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -1004,9 +980,9 @@ par catégorie de dépense (2014-2017)
 | + | 104 |  |  |  |  |
 | + |  | 224,89 | 234,02 | 252,12 | 292,83 |
 | IAI |  | 584,19 | 500,50 | 808,57 | 1 160,13 |
-<!-- /tableau -->
 
-Source : DGEF
+- **Source** : DGEF
+<!-- /tableau -->
 
 Les dépenses de « guichet », systématiquement plus élevées en exécution qu’en programmation, rigidifient de façon importante les dépenses du programme 303 puisqu’elles constituent 45,36 % des dépenses d’intervention exécutées par la mission en CP. L’hébergement est un autre facteur de rigidité.
 
@@ -1070,9 +1046,9 @@ L’augmentation du nombre de places d’hébergement permet de diminuer le mont
 | dépense 2 | 104 | 15 | 5 | Centres provisoires d'hébergement | 11 279 738,00 € | 11 680 128,00 € | 11 365 213,00 € | 15 955 400,00 € | 14 409 224,00 € | 20 955 400,00 € | 19 076 519,14 € |
 | Total |  |  |  |  | 224 886 192,00 € | 232 380 128,00 € | 234 023 068,00 € | 280 969 400,00 € | 252 117 026,00 € | 300 955 400,00 € | 292 834 222,43 € |
 | Total dépenses intervention |  |  |  |  | 584 190 128,00 € | 510 644 551,00 € | 500 496 611,00 € | 619 457 100,00 € | 808 569 557,42 € | 776 294 766,00 € | 1 160 134 165,03 € |
-<!-- /tableau -->
 
-Source : Dépafi et DGEF, février 2018
+- **Source** : Dépafi et DGEF, février 2018
+<!-- /tableau -->
 
 <!-- p. 49 -->
 <!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 49 -->
@@ -1102,17 +1078,15 @@ Entre la LFI 2017 et l’exécution 2017 (hors fonds de concours), les dépenses
 
 Les dépenses d’investissement du programme 303 sont sous-exécutées de 0,8 M€ en AE et 1,4 M€ en CP. Les dépenses d’investissement relatives aux projets informatiques gérés par la DGEF sont en légère sous-exécution de 0,96 M€ en AE et 0,61 M€ en CP. Les autres dépenses d’investissement (immobilier des CRA) sont en quasi équilibre (+ 0,2 M€ en AE et – 0,77 M€ en CP).
 
-###### Tableau n° 17 : Dépenses d’investissement du programme 303 en M€
-
 <!-- tableau id=p050-t339 pages=50 -->
-Tableau n° 17 : Dépenses d’investissement du programme 303 en M€
+- **Titre** : Tableau n° 17 : Dépenses d’investissement du programme 303 en M€
 
 | Excec 2013 › AE | Excec 2013 › CP | LFI 2014 › AE | LFI 2014 › CP | Excec 2014 › AE | Excec 2014 › CP | LFI 2015 › AE | LFI 2015 › CP | Excec 2015 › AE | Excec 2015 › CP | LFI 2016 › AE | LFI 2016 › CP | Exec 2016 › AE | Exec 2016 › CP | LFI 2017 › AE | LFI 2017 › CP | Exec 2017 › AE | Exec 2017 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2,61 | 4,09 | 4,21 | 14,21 | 0,70 | 17,21 | 2,98 | 13,1 | 1,04 | 10,11 | 3,0 | 3,5 | 1,88 | 1,94 | 10,6 | 11 | 9,87 | 9,63 |
-<!-- /tableau -->
 
-Source : Dépafi et DGEF, mars 2018
+- **Source** : Dépafi et DGEF, mars 2018
+<!-- /tableau -->
 
 Une partie des investissements réalisés sur les crédits du programme 303 peut être cofinancée par des crédits des fonds européens.  Ainsi, le Fonds pour le retour (FR) et le Fonds européen pour les frontières extérieures (FFE) du programme européen « SOLID » (Solidarité dans la gestion des flux migratoires) mis en place par la Commission européenne pour la période 2008-2013 puis, depuis la nouvelle programmation 2014-2020 les deux nouveaux fonds européens -le Fonds asile migration et intégration (FAMI) et le Fonds pour la sécurité intérieure (FSI) -  couvrent une partie des dépenses d’investissement.
 
@@ -1135,10 +1109,8 @@ La subvention pour charges de service public versée par le ministère de l’in
 
 ###### COUR DES COMPTES
 
-###### Tableau n° 18 : Recettes des opérateurs OFII et OFPRA 2016-2017
-
 <!-- tableau id=p052-t327 pages=52 -->
-Tableau n° 18 :  Recettes des opérateurs OFII et OFPRA 2016-2017
+- **Titre** : Tableau n° 18 :  Recettes des opérateurs OFII et OFPRA 2016-2017
 
 | OFII › Exécution 2016 | OFII › Budget initial 2017 | OFII › Prévision d’exécution 2017 | OFPRA › Budget initial 2016 | OFPRA › Exécution 2016 | OFPRA › Budget initial 2017 | OFPRA › Prévision d’exécution 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1221,10 +1193,8 @@ La prévision de la dépense ATA pour l’année 2018 est de 11 M€ pour un nom
 
 Les tableaux suivants précisent le coût prévisionnel de l’ATA et le nombre de bénéficiaires pour les années 2018, 2019 et 2020, date de l’extinction programmée de l’allocation.
 
-###### Tableau n° 19 : Prévision de dépenses ATA 2018 à 2020
-
 <!-- tableau id=p056-t327 pages=56 -->
-Tableau n° 19 :  Prévision de dépenses ATA 2018 à 2020
+- **Titre** : Tableau n° 19 :  Prévision de dépenses ATA 2018 à 2020
 
 | ATA groupe 1 2018 | janv-18 févr-18 mars-18 avr-18 mai-18 juin-18 juil-18 août-18 sept-18 oct-18 nov-18 déc-18 p p p p p p p p p p p p | 2018 |
 | --- | --- | --- |
@@ -1241,9 +1211,9 @@ Tableau n° 19 :  Prévision de dépenses ATA 2018 à 2020
 | ATA groupe 1 2020 | janv-20 févr-20 mars-20 avr-20 mai-20 juin-20 juil-20 août-20 sept-20 oct-20 nov-20 déc-20 p p p p p p p p p p p p | 2020 |
 | --- | --- | --- |
 | Nombre de mandatés AJ du mois Allocations journalières Taux moyen journalier (en €) Prestations versées (en M€) | 0 0 0 0 0 0 0 0 0 0 0 0 27,6 28,4 25,7 27,9 27,6 28,2 27,2 29,1 29,2 28,0 27,6 26,5 0 0 0 0 0 0 0 0 0 0 0 0 11,8 11,8 11,8 11,8 11,9 11,9 11,9 11,9 11,9 11,9 11,9 11,9 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 | 0 27,5 0,0 11,8 0,00 |
-<!-- /tableau -->
 
-Source : DGEF et Pôle Emploi, février 2018
+- **Source** : DGEF et Pôle Emploi, février 2018
+<!-- /tableau -->
 
 <!-- p. 57 -->
 <!-- entete-page: MISSION IMMIGRATION, ASILE, INTÉGRATION 57 -->
@@ -1271,10 +1241,8 @@ La démarche de performance est illustrée ci-après par les actions de la direc
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
 
-###### Tableau n° 20 : Indicateurs de performance – exercice 2017
-
 <!-- tableau id=p058-t210 pages=58 -->
-Tableau n° 20 : Indicateurs de performance – exercice 2017
+- **Titre** : Tableau n° 20 : Indicateurs de performance – exercice 2017
 
 | Performance programme 104 › Objectif | Performance programme 104 › Indicateur › N° | Performance programme 104 › Indicateur › Intitulé | Performance programme 104 › Cibles / Prévisions | Performance programme 104 › Cibles / Prévisions › 2012 | Performance programme 104 › Cibles / Prévisions › 2013 | Performance programme 104 › Cibles / Prévisions › 2014 | Performance programme 104 › Cibles / Prévisions › 2015 | Performance programme 104 › Cibles / Prévisions › 2016 | Performance programme 104 › Cibles / Prévisions › 2017 | Performance programme 104 › Résultats › 2012 | Performance programme 104 › Résultats › 2013 | Performance programme 104 › Résultats › 2014 | Performance programme 104 › Résultats › 2015 | Performance programme 104 › Résultats › 2016 | Résultats › 2017* |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1292,10 +1260,9 @@ Tableau n° 20 : Indicateurs de performance – exercice 2017
 | › Améliorer l'efficacité de la lutte contre l'immigration irrégulière | 3.1 | Nombre de mesures de reconduite à la frontière exécutées | Nombre de mesures de reconduite à la frontière exécutées | 28000 | 28000 | ND | ND | ND | ND | 21841 | 20853 | 19942 | 18873 | 15648 | ND |  |
 | › |  |  | Part des retours hors UE | 33 | 33 | ND | 42 | 45 | 45 | 31 | 33 | 37 | 41 | 48 | 45 |  |
 
-* Préciser le statut du chiffre (prévision, exécution)
+- **Note** : * Préciser le statut du chiffre (prévision, exécution)
+- **Source** : DEPAFI, DGEF, février 2018
 <!-- /tableau -->
-
-Source : DEPAFI, DGEF, février 2018
 
 ##### 3.2.1 Les actions menées par la DGEF
 
@@ -1411,10 +1378,8 @@ La performance globale de l’office s’est améliorée : de 79 769 décisions 
 
 Le stock dit « réel » de dossiers en cours d’instruction à l’OFPRA (les dossiers de plus de trois mois) a baissé de 38%, atteignant 13 025 dossiers au 31 décembre 2017 contre 20 993 l’année précédente. La montée en compétence après un temps de formation des nouveaux officiers de protection a permis de « déstocker » de façon importante, notamment à partir de l’été 2017.
 
-###### Tableau n° 21 : Principaux indicateurs relatifs au stock
-
 <!-- tableau id=p064-t437 pages=64 -->
-Tableau n° 21 :  Principaux indicateurs relatifs au stock
+- **Titre** : Tableau n° 21 :  Principaux indicateurs relatifs au stock
 
 |  |  |
 | --- | --- |
@@ -1422,9 +1387,9 @@ Tableau n° 21 :  Principaux indicateurs relatifs au stock
 | Age moyen du stock | 3,7 mois |
 | Age médian du stock | 2,5 mois |
 | Part des dossiers de plus d’un an | 4,80 % |
-<!-- /tableau -->
 
-Source : OFPRA, février 2018
+- **Source** : OFPRA, février 2018
+<!-- /tableau -->
 
 En période de résorption des stocks de dossiers de demandes, situation que connait l’OFPRA depuis 2016, l’indicateur dit de « délai moyen d’instruction », calculé sur la base du nombre de jours écoulés entre les dates d’introduction de la demande à l’office et de décision, est mathématiquement amené à s’accroître. Pour la DGEF il reste à ce jour l’indicateur principal de mesure de la performance de l’OFPRA (inscrit dans le COP). Pour autant, il n’est plus représentatif à lui seul de la performance actuelle de l’office.
 

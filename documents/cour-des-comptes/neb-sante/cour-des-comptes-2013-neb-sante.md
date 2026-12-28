@@ -175,10 +175,8 @@ Hormis la LFR, peu de mouvements de crédit ont affecté la mission au cours de 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
 
-##### Tableau n° 2 : Programmation et exécution comparée 2012-2013
-
 <!-- tableau id=p010-t270 pages=10 -->
-Tableau n° 2 : Programmation et exécution comparée 2012-2013
+- **Titre** : Tableau n° 2 : Programmation et exécution comparée 2012-2013
 
 | Crédits de paiement (CP) en M€ | programme 183 › 2012 | programme 183 › 2013 | programme 204 › 2012 | programme 204 › 2013 | santé › 2012 | santé › 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -189,7 +187,7 @@ Tableau n° 2 : Programmation et exécution comparée 2012-2013
 | ›› Crédits disponibles (a) | 634 707 869 € | 744 000 000 € | 685 988 141 € | 637 496 317 € | 1 320 696 010 € | 1 381 496 317 € |
 | › Crédits consommés | 634 490 506 € | 743 980 404 € | 682 824 383 € | 635 004 396 € | 1 317 314 889 € | 1 378 984 801 € |
 
-Source : Cour des comptes à partir des données du ministère des affaires sociales et
+- **Source** : Cour des comptes à partir des données du ministère des affaires sociales et
 <!-- /tableau -->
 
 de la santé
@@ -220,10 +218,8 @@ La recentralisation de certaines compétences sanitaires (vaccinations, dépista
 
 Alors que la loi de programmation de 2010 stabilisait les dépenses de la mission sur le budget triennal 2011-2013 à 1,22 Md€, la loi de programmation de 2012 a fixé le plafond des crédits à 1,29 Mds€ pour 2013, ce qui correspond à périmètre constant à une réduction de l'enveloppe. La programmation 2013 s’inscrit dans cette maquette budgétaire, puisque les crédits ont diminué de 117,8 M€, soit une baisse de 8 %.
 
-##### Tableau n° 3 : Impact des changements de périmètre sur les crédits
-
 <!-- tableau id=p012-t330 pages=12 -->
-Tableau n° 3 :  Impact des changements de périmètre sur les crédits
+- **Titre** : Tableau n° 3 :  Impact des changements de périmètre sur les crédits
 
 | Etapes | Montant (en M€) |
 | --- | --- |
@@ -234,9 +230,9 @@ Tableau n° 3 :  Impact des changements de périmètre sur les crédits
 | Budgétisation recentralisation sanitaire | 3,3 |
 | LFI 2012 au format LPFP 2012 | 1405,8 |
 | LFI 2013 | 1 288 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir du PAP 2013
+- **Source** : Cour des comptes à partir du PAP 2013
+<!-- /tableau -->
 
 Les crédits du programme 204 s’élèvent à 700 M€ en LFI, soit par rapport à 2012, une baisse de 5 % à périmètre courant et de 8,7 % à périmètre constant, qui doit résulter d’une rationalisation des dépenses d’intervention et des dotations versées aux agences régionales de santé et aux opérateurs de la mission.
 
@@ -273,10 +269,8 @@ Comme en 2011 et à la différence de 2012, les deux programmes de la mission on
 
 #### 1 - Le programme 183
 
-##### Tableau n° 4 : Mouvements de crédits du programme 183
-
 <!-- tableau id=p015-t234 pages=15 -->
-Tableau n° 4 : Mouvements de crédits du programme 183
+- **Titre** : Tableau n° 4 : Mouvements de crédits du programme 183
 
 | En euros | AE | CP |
 | --- | --- | --- |
@@ -287,9 +281,9 @@ Tableau n° 4 : Mouvements de crédits du programme 183
 | Total des crédits disponibles | 744 000 000,00 | 744 000 000,00 |
 | Crédits consommés | 743 980 404,21 | 743 980 404,21 |
 | Taux d'exécution | 99,99 % | 99,99 % |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données du ministère des affaires sociales et de la santé
+- **Source** : Cour des comptes à partir des données du ministère des affaires sociales et de la santé
+<!-- /tableau -->
 
 Conformément à la circulaire DF-1BE-12-3207 du 29 novembre 2012, le taux de mise en réserve a été fixé à 0,5 % des CP et AE ouverts sur le titre des dépenses de personnel et à 6 % sur les autres titres. La réserve de précaution initiale du programme 183, qui s’est donc élevée à 35 280 000 euros en AE et en CP, a porté sur les crédits destinés au financement de l’AME15 qui représentent désormais l’intégralité des crédits du programme 18316. Comme la Cour l’avait présagé lors de l’analyse de l’exécution budgétaire de l’année 2012, les besoins de financement de l’AME de droit commun ont été sous-estimés face à des dépenses qui ont cru de 23 % entre 2012 et 2013, malgré des économies réalisées grâce à la réforme de la tarification supérieures au montant anticipé (d’un montant de 61 M€ sur les neuf mois facturés en 2012, elles sont estimées à 100 M€ en 201317).
 
@@ -298,10 +292,8 @@ Conformément à la circulaire DF-1BE-12-3207 du 29 novembre 2012, le taux de mi
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
 
-##### Tableau n° 5 : Evolution des dépenses d’AME 2011-2013
-
 <!-- tableau id=p016-t197 pages=16 -->
-Tableau n° 5 : Evolution des dépenses d’AME 2011-2013
+- **Titre** : Tableau n° 5 : Evolution des dépenses d’AME 2011-2013
 
 |  | 2011 | 2012 | Evolution 2011/2012 en % | 2013 | Evolution 2012/2013 en % |
 | --- | --- | --- | --- | --- | --- |
@@ -320,9 +312,9 @@ Tableau n° 5 : Evolution des dépenses d’AME 2011-2013
 | Dette de l'Etat / CNAMTS | 21,2 | 32,6 | 53,8 | 13 | -60,1 |
 | Créance de la CNAMTS / l'Etat | 15,1 |  | -100,0 |  |  |
 | Solde | 6,2 | 38,7 | 524,2 | 51,7 | 33,6 |
-<!-- /tableau -->
 
-Source : Ministère des affaires sociales et de la santé
+- **Source** : Ministère des affaires sociales et de la santé
+<!-- /tableau -->
 
 Plusieurs facteurs ont joué. Le PLF 2013 a été élaboré à partir des mêmes prévisions que le PLFR de fin 2012, ce qui explique que le fort ressaut des dépenses de la fin de l'année 2012, dont l’ampleur n’a été connue qu’en 2013 compte tenu du décalage de trois mois dans la transmission des données d’exécution par la CNAMTS18, n'a pas donné lieu à l'ouverture de crédits supplémentaires en fin de gestion et n'a pas été intégré dans la programmation 2013. Les bénéficiaires ont par ailleurs sensiblement augmenté pour atteindre le nombre de 278 262 fin septembre 2013 (+10,2 %), cette hausse se poursuivant au-delà du seul rattrapage de la baisse d’effectifs, lié à l’entrée différée de personnes dans le dispositif à la suite de la suppression par la LFR du 16 août 2012 du droit de timbre et de la procédure d’agrément pour les soins hospitaliers coûteux programmés instaurés par la LFI pour 201119. Le ministère estime en outre que 40 M€ des 133 M€ d'augmentation des dépenses d'AME s'explique par le décalage de trois mois dans le financement par la CNAMTS des dépenses des établissements publics de santé dans le cadre de la réforme20 et par conséquent par un report de deux mois de facturation de 2012 sur 2013.
 
@@ -340,10 +332,8 @@ En plus de cette dette non réglée par l’Etat, la CNAMTS assume un reste à c
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
-##### Tableau n° 6 : Evolution des dépenses et des bénéficiaires d’AME
-
 <!-- tableau id=p018-t197 pages=18 -->
-Tableau n° 6 :  Evolution des dépenses et des bénéficiaires d’AME
+- **Titre** : Tableau n° 6 :  Evolution des dépenses et des bénéficiaires d’AME
 
 | Année | Dépenses › En millions d'euros | Dépenses › Evolution annuelle | Nombre de bénéficiaires au 31 décembre › Effectifs | Nombre de bénéficiaires au 31 décembre › Evolution annuelle |
 | --- | --- | --- | --- | --- |
@@ -359,17 +349,14 @@ Tableau n° 6 :  Evolution des dépenses et des bénéficiaires d’AME
 | › 2012 | 582 | -4,5% | 252 437 | 20,8% |
 | 2013 | 715 | 22,9% | 278262* | 10,2% |
 
-* effectifs à fin septembre 2013
+- **Note** : * effectifs à fin septembre 2013
+- **Source** : Ministère des affaires sociales et de la santé
 <!-- /tableau -->
-
-Source : Ministère des affaires sociales et de la santé
 
 #### 2 - Le programme 204
 
-##### Tableau n° 7 : Mouvement de crédits du programme 204
-
 <!-- tableau id=p018-t457 pages=18 -->
-Tableau n° 7 :  Mouvement de crédits du programme 204
+- **Titre** : Tableau n° 7 :  Mouvement de crédits du programme 204
 
 | En € | AE | CP |
 | --- | --- | --- |
@@ -380,9 +367,9 @@ Tableau n° 7 :  Mouvement de crédits du programme 204
 | Total des crédits disponibles | 634 881 928,00 | 637 496 317,00 |
 | Crédits consommés | 634 514 347,28 | 635 004 396,42 |
 | Taux d'exécution | 99,94 % | 99,60 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données du ministère des affaires sociales et de la santé
+- **Source** : Cour des comptes d’après les données du ministère des affaires sociales et de la santé
+<!-- /tableau -->
 
 La réserve de précaution initiale (34,8 M€ en AE et en CP) a été calculée par application du taux de 6 % ou du taux réduit de 0,5 % pour les dépenses de personnel des opérateurs23 et appliquée uniformément à toutes les unités budgétaires à l'exception des réserves parlementaires. La 23 Même si elle n’est pas encore considérée comme un opérateur, l'Agence de Wallis-et-Futuna s'est vue appliquée les taux prévus pour les opérateurs.
 
@@ -418,10 +405,8 @@ Au-delà des difficultés de l’exercice prévisionnel du fait des réformes su
 
 ## II - Les grandes composantes de la dépense
 
-##### Tableau n° 8 : Dépenses 2013 par titres et catégories (en CP)
-
 <!-- tableau id=p020-t497 pages=20 -->
-Tableau n° 8 :  Dépenses 2013 par titres et catégories (en CP)
+- **Titre** : Tableau n° 8 :  Dépenses 2013 par titres et catégories (en CP)
 
 | Titre | Catégorie | Programme 183 | Programme 204 | Mission |
 | --- | --- | --- | --- | --- |
@@ -433,9 +418,9 @@ Tableau n° 8 :  Dépenses 2013 par titres et catégories (en CP)
 | 6 | 63 transferts aux collectivités territoriales | 0 | 0 | 0 |
 |  | 64 transferts aux autres collectivités | 0 | 329 194 318 | 329 194 318 |
 |  | Total titre 6 | 743 980 404 | 329 763 818 | 1 073 744 222 |
-<!-- /tableau -->
 
-Source : Ministère des affaires sociales et de la santé
+- **Source** : Ministère des affaires sociales et de la santé
+<!-- /tableau -->
 
 <!-- p. 21 -->
 <!-- entete-page: MISSION SANTE 21 -->
@@ -446,18 +431,16 @@ Depuis 2012, la structure de ses dépenses a été modifiée : les 149 M€ de c
 
 Seul le programme 204 comporte des dépenses de fonctionnement de la catégorie 31. Budgétairement peu significatives (moins de 1 % de la mission), ces dépenses, composées pour l'essentiel de frais de justice28, varient fortement d'une année sur l'autre en raison des écarts entre les prévisions de condamnations et les condamnations effectives de l'Etat, dont le montant définitif ne peut être connu qu'en fin d'année.
 
-##### Tableau n° 9 : Evolution des dépenses de fonctionnement de la catégorie 31 (en euros)
-
 <!-- tableau id=p021-t499 pages=21 -->
-Tableau n° 9 : Evolution des dépenses de fonctionnement de la catégorie 31 (en euros)
+- **Titre** : Tableau n° 9 : Evolution des dépenses de fonctionnement de la catégorie 31 (en euros)
 
 |  | Exec. 2011 | Exec. 2012 | LFI 2013 | Exec. 2013 |
 | --- | --- | --- | --- | --- |
 | Dépenses à périmètre courant | 10 392 940 | 17 870 731 | 22 101 000 | 11 569 181 |
 | Dépenses à périmètre constant | 10 392 940 | 17 870 731 | 22 101 000 | 11 569 181 |
-<!-- /tableau -->
 
-Source : Ministère des affaires sociales et de la santé
+- **Source** : Ministère des affaires sociales et de la santé
+<!-- /tableau -->
 
 [^26]: 26 En LFI, l’intégralité des dépenses du programme 183 et plus de la moitié de celles du programme 204 correspondent à des transferts destinés pour l’essentiel, respectivement, à des ménages et à des collectivités, telles que des fonds, associations ou établissements publics. 27 Selon les schémas de déversement analytique du PAP 2013, le programme 124 contribue à hauteur de 187,4 M€ à la mission santé. Ces montants ont toutefois été revus à la baisse dans le PAP 2014 à la suite d’enquêtes d’activité réalisées en administration centrale et en services déconcentrées. Cette contribution est estimée à 70,1 M€ en 2013. 28 Ils représentent 43,8 % du total, le reste résultant d'achats de produits pharmaceutiques (12,9 %), de dépenses de communication (12,4 %) et de dépenses d'enquête ou d'étude (16 %).
 
@@ -472,19 +455,17 @@ Les dépenses d’intervention se répartissent en fonction de leur degré de ri
 
 ##### Tableau n° 10 : Dépenses d’intervention (en CP) par catégorie (en €)
 
-##### en exécution 2013
-
 <!-- tableau id=p022-t460 pages=22 -->
-en exécution 2013
+- **Titre** : en exécution 2013
 
 | Catégorie en CP | Programme 183 | Programme 204 | Total Mission |
 | --- | --- | --- | --- |
 | Dépenses de guichet et autres | 743 099 957 | 300 644 366 | 1 044 624 770 |
 | Dépenses discrétionnaires | 880 447 | 28 549 951 | 29 430 398 |
 | Total des dépenses d’intervention | 743 980 404 | 329 763 818 | 1 073 744 222 |
-<!-- /tableau -->
 
-Source : Ministère des affaires sociales et de la santé
+- **Source** : Ministère des affaires sociales et de la santé
+<!-- /tableau -->
 
 [^29]: 29 A l'exception de l'AME humanitaire.
 
@@ -493,10 +474,8 @@ Source : Ministère des affaires sociales et de la santé
 
 #### 2 - Des dépenses d’intervention en baisse, à l’exception de l’AME et de la formation médicale initiale
 
-##### Tableau n° 11 : Evolution des principaux dispositifs d’intervention
-
 <!-- tableau id=p023-t253 pages=23 -->
-Tableau n° 11 : Evolution des principaux dispositifs d’intervention
+- **Titre** : Tableau n° 11 : Evolution des principaux dispositifs d’intervention
 
 | en euros | 2011 | 2012 | 2013 | Evolution 2011/2013 |
 | --- | --- | --- | --- | --- |
@@ -513,9 +492,9 @@ Tableau n° 11 : Evolution des principaux dispositifs d’intervention
 | VIH/SIDA/Hépatites | 6 344 471 | 6 525 873 | 6 532 013 | 3 % |
 | Pratiques addictives et à risque | 3 762 731 | 2 670 230 | 2 765 780 | - 26 % |
 | Actions pour relayer la politique de santé publique | 4 918 543 | 3 165 189 | 3 139 414 | - 36 % |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de données du ministère des affaires sociales et de la santé
+- **Source** : Cour des comptes à partir de données du ministère des affaires sociales et de la santé
+<!-- /tableau -->
 
 Les principaux dispositifs d’intervention de la mission ont évolué de façon contrastée depuis 2011. Les dépenses d'AME et de formation médicale initiale accusent une augmentation d'environ 18 %, les subventions versées à l’ONIAM ont triplé30, alors que les crédits versés aux opérateurs diminuent ou augmentent de façon très limitée. Les crédits liés aux dispositifs « VIH/Sida/hépatite » et « pratiques addictives et à risques » sont pour leur part restés stables, par rapport à 2012 et 2011, en raison de la poursuite des différents plans nationaux de lutte contre ces pathologies et conduites addictives.
 
@@ -524,19 +503,17 @@ Les principaux dispositifs d’intervention de la mission ont évolué de façon
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-##### Tableau n° 12 : Evolution des dépenses d'intervention à périmètre courant
-
 <!-- tableau id=p024-t209 pages=24 -->
-Tableau n° 12 :  Evolution des dépenses d'intervention à périmètre courant
+- **Titre** : Tableau n° 12 :  Evolution des dépenses d'intervention à périmètre courant
 
 | Catégorie | Exec. 2011 | Exec. 2012 | LFI 2013 | Exec. 2013 |
 | --- | --- | --- | --- | --- |
 | Dépenses de guichet | 798 069 612,0 | 935 140 411,9 | 899 458 230,0 | 1 044 624 770,2 |
 | Dépenses discrétionnaires | 31 650 454,0 | 38 934 946,1 | 36 575 200,0 | 28 549 951,6 |
 | Total des dépenses d'intervention | 829 720 066,0 | 974 075 358,0 | 936 033 430,0 | 1 073 174 721,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données du ministère des affaires sociales et de la santé
+- **Source** : Cour des comptes à partir des données du ministère des affaires sociales et de la santé
+<!-- /tableau -->
 
 La forte augmentation des dépenses d'intervention entre 2011 et 2013 (+ 29,5 %) résulte principalement du transfert en 2011 dans le titre 6 des crédits du FIR et de la croissance des dépenses d'AME en 2013.
 
@@ -576,10 +553,8 @@ Si le ministère indique que la baisse de 10 % des dépenses de fonctionnement c
 
 A la suite de la lettre de cadrage du Premier ministre en date du 28 juin 2012 imposant une réduction des effectifs de l’Etat35 et de ses opérateurs de 2,5 % par an sur la période 2012-2015, le ministère de la santé a prévu une diminution des équivalents temps plein (ETP) des opérateurs de 5,9 % sur trois ans (soit 156 sur 2 651 ETP en 2012). Le budget 2013 affiche une économie globale en emplois de 20 ETP sous plafond et de 7 ETP hors plafond.
 
-##### Tableau n° 13 : Evolution des ETP sous plafond des opérateurs
-
 <!-- tableau id=p026-t460 pages=26 -->
-Tableau n° 13 : Evolution des ETP sous plafond des opérateurs
+- **Titre** : Tableau n° 13 : Evolution des ETP sous plafond des opérateurs
 
 | En ETP | LFI 2010 | LFI 2011 | RAP 2011 | PLF 2012 | RAP 2012 | PLF 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -596,9 +571,9 @@ Tableau n° 13 : Evolution des ETP sous plafond des opérateurs
 | ATIH | 104 | 109 | 104 | 111 | 109 | 114 |
 | CNG | 115 | 120 | 118 | 125 | 116 | 122 |
 | Total | 2663 | 2648 | 2592 | 2651 | 2600 | 2631 |
-<!-- /tableau -->
 
-Source : Ministère des affaires sociales et de la santé 35 Hors des secteurs enseignement, police, gendarmerie et justice.
+- **Source** : Ministère des affaires sociales et de la santé 35 Hors des secteurs enseignement, police, gendarmerie et justice.
+<!-- /tableau -->
 
 <!-- p. 27 -->
 <!-- entete-page: MISSION SANTE 27 -->

@@ -135,10 +135,8 @@ Il convient enfin de noter que les critères de classement des crédits attribu�
 
 Plus de 96 700 versements aux associations au niveau des programmes constituent le périmètre des versements décrit plus haut, qu’il s’agisse de subventions ou d’autres crédits dont notamment les prestations de service. Au total, les versements représentent 7,7 milliards d’euros, soit une moyenne de 79 900 € par versement d’un programme au siège d’une association ou à un de ses établissements. Le montant médian est, quant à lui, égal à 4 500 euros (pour la moitié des versements, le montant est inférieur ou égal à 4 500 euros).
 
-### RÉPARTITION DES VERSEMENTS DES PROGRAMMES AUX SIÈGES DES ASSOCIATIONS OU À LEURS ÉTABLISSEMENTS PAR TYPE DE FLUX FINANCIER
-
 <!-- tableau id=p007-t618 pages=7 -->
-RÉPARTITION DES VERSEMENTS DES PROGRAMMES AUX SIÈGES DES ASSOCIATIONS OU À LEURS ÉTABLISSEMENTS PAR TYPE DE FLUX FINANCIER
+- **Titre** : RÉPARTITION DES VERSEMENTS DES PROGRAMMES AUX SIÈGES DES ASSOCIATIONS OU À LEURS ÉTABLISSEMENTS PAR TYPE DE FLUX FINANCIER
 
 | Type de flux financier | Nombre de versements | Répartition en % | Montant en M€ | Montant en % du total | Montant moyen en € |
 | --- | --- | --- | --- | --- | --- |
@@ -153,10 +151,8 @@ Plus de 60 % des versements aux associations au niveau des programmes sont des s
 <!-- p. 8 -->
 <!-- entete-page: 8 Effort financier de l’État en faveur des associations ORIENTATIONS STRATÉGIQUES PLF 2021 -->
 
-### RÉPARTITION DES VERSEMENTS DES PROGRAMMES AUX SIÈGES DES ASSOCIATIONS OU À LEURS ÉTABLISSEMENTS PAR TRANCHE DE MONTANT VERSÉ
-
 <!-- tableau id=p008-t158 pages=8 -->
-RÉPARTITION DES VERSEMENTS DES PROGRAMMES AUX SIÈGES DES ASSOCIATIONS OU À LEURS ÉTABLISSEMENTS PAR TRANCHE DE MONTANT VERSÉ
+- **Titre** : RÉPARTITION DES VERSEMENTS DES PROGRAMMES AUX SIÈGES DES ASSOCIATIONS OU À LEURS ÉTABLISSEMENTS PAR TRANCHE DE MONTANT VERSÉ
 
 | Montant versé | Nombre de versements › Ensemble | Nombre de versements › dont | Répartition en % › Ensemble | En % cumulé › Ensemble | Montant en M€ › Ensemble | Montant en M€ › dont | Montant en % du total › Ensemble | Montant moyen en K€ › Ensemble | Montant moyen en K€ › Subventions |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -178,10 +174,8 @@ Les trois quarts (75,9 %) de l’ensemble des versements aux associations au niv
 <!-- p. 9 -->
 <!-- entete-page: PLF 2021 Effort financier de l’État en faveur des associations ORIENTATIONS STRATÉGIQUES 9 -->
 
-### RÉPARTITION DES MONTANTS VERSÉS PAR POLITIQUE PUBLIQUE
-
 <!-- tableau id=p009-t390 pages=9-10 -->
-RÉPARTITION DES MONTANTS VERSÉS PAR POLITIQUE PUBLIQUE
+- **Titre** : RÉPARTITION DES MONTANTS VERSÉS PAR POLITIQUE PUBLIQUE
 
 | Missions du budget général | Montant des versements en M€ | Montant des versements en M€ | En % du montant total | Nombre de versements | Nombre de versements | en % du nombre total | Montant moyen en K€ | Montant moyen en K€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -254,7 +248,9 @@ Toutefois, ces résultats doivent être relativisés car la localisation des sub
 
 Les dépenses fiscales relatives aux associations sont celles qui peuvent concerner une association soit comme bénéficiaire de la mesure, soit comme tierce partie pour laquelle le bénéficiaire de la mesure peut bénéficier de la dépense fiscale quand il lui verse des fonds. Les associations ne sont pas forcément exclusivement concernées par les dépenses fiscales de cette liste.
 
-<!-- tableau id=p011-t244 pages=11-13 unite="(en millions d'euros)" -->
+<!-- tableau id=p011-t244 pages=11-13 -->
+- **Unité** : (en millions d'euros)
+
 | Dépense fiscale | Chiffrage 2019 | Chiffrage 2020 | Chiffrage 2021 |
 | --- | --- | --- | --- |
 | 070201 Dégrèvement d'office en faveur des gestionnaires de foyers et des organismes sans but lucratif agréés pour les logements loués à des personnes défavorisées Taxe d'habitation Bénéficiaires 2019 : 42000 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 1998 - Dernière modification : 2020 - Dernière incidence budgétaire : dépense fiscale non bornée - Fin du fait générateur : dépense fiscale non bornée - code général des impôts : 1414-II | 75 | 76 | nc |
@@ -668,7 +664,7 @@ Les établissements situés dans les collectivités des outre-mer et à l’étr
 ### DESCRIPTION DES INFORMATIONS
 
 <!-- tableau id=p029-t162 pages=29 -->
-Interprétation des colonnes dans leur ordre d’apparition de gauche à droite.
+- **Titre** : Interprétation des colonnes dans leur ordre d’apparition de gauche à droite.
 
 | Nom de la colonne | Description du contenu |
 | --- | --- |

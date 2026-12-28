@@ -33,7 +33,6 @@ ET DE LA SANTÉ
 
 <!-- p. 2 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 1 -->
 
 # SOMMAIRE
 
@@ -62,7 +61,6 @@ ET DE LA SANTÉ
 
 <!-- p. 3 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 2 -->
 
 # Introduction
 
@@ -88,7 +86,6 @@ A partir des constats que nous avons dressés et dont nous ne présentons ci-des
 
 <!-- p. 4 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 3 -->
 
 # Constats
 
@@ -106,7 +103,6 @@ Pour répondre à ces défis, la transformation du financement est nécessaire m
 
 <!-- p. 5 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 4 -->
 
 #### Le financement de notre système de santé repose, en majorité, sur une tarification à l’activité
 
@@ -122,7 +118,6 @@ Source : dépenses de santé 2017-DREES
 
 <!-- p. 6 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 5 -->
 
 Ainsi, les soins de ville et les soins de médecine, chirurgie et obstétrique sont financés en très grande majorité à l’activité, quel que soit le statut des professionnels de santé ou des structures de soins. En revanche, les secteurs psychiatrie et soins de suite et rééducation (SSR) sont partagés entre des acteurs rémunérés à la dotation et ceux rémunérés à l’activité. Cette différence explique, pour une grande part, les différences de dynamique de dépenses observées dans chacun d’entre eux.
 
@@ -142,7 +137,6 @@ Enfin, le système actuel de paiement à l'acte et de tarification à l'activit�
 
 <!-- p. 7 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 6 -->
 
 # Vision cible
 
@@ -164,7 +158,6 @@ A un système de financement cloisonné entre les différents champs de la sant�
 
 <!-- p. 8 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 7 -->
 
 Les quatre enjeux principaux auxquels nous devons répondre sont :
 
@@ -188,7 +181,6 @@ Un financement expérimental a donc vocation à être pérennisé, afin de favor
 
 <!-- p. 9 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 8 -->
 
 #### L’ensemble de ces objectifs se retrouve dans le schéma ci-dessous, la proportion de chaque brique étant indicative pour l’ensemble du système et pouvant varier selon les secteurs :
 
@@ -200,7 +192,6 @@ La déclinaison de ces modalités combinées de paiement, qui seront détaillée
 
 <!-- p. 10 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 9 -->
 
 Le paiement au suivi peut prendre la forme de forfaits de prise en charge pour une pathologie chronique, qui sont eux-mêmes assortis d’indicateurs qualité afin de suivre la qualité de la prise en charge des patients. L’objectif de cette modalité est d’inciter les professionnels à se focaliser sur la prévention et sur les résultats de santé obtenus bien plus que sur le nombre d’actes ou de séjours réalisés. Ce type de paiement est particulièrement adapté aux pathologies chroniques.
 
@@ -226,7 +217,6 @@ La combinaison des modalités de paiement viendra modifier, logiquement, les mod
 
 <!-- p. 11 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 10 -->
 
 # 1 - Propositions de la task-force à un horizon de 5 ans pour des paiements combinés
 
@@ -246,7 +236,6 @@ Si ces formes de financement s’inscrivent dans la continuité des bonification
 
 <!-- p. 12 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 11 -->
 
 S’agissant des établissements de santé, le modèle IFAQ devrait être élargi dans son impact financier passant de 50 M€ à 300 M€ et simplifié dans sa mise en œuvre (limitation du nombre d’indicateurs). La loi de financement de la sécurité sociale pour 2019 prévoit également que le modèle IFAQ soit étendu à la psychiatrie en 2020. En cible, ce mode de financement représentera 2 à 3 % des recettes d’assurance maladie des établissements de santé en 2022, soit environ 2 milliards d’euros. En outre, le modèle intégrera un système de malus à partir de 2020, ayant vocation à inciter des établissements ne remplissant pas certains critères minimaux de qualité à rejoindre des niveaux satisfaisants.
 
@@ -264,7 +253,6 @@ Cette extension du modèle de financement à la qualité et à la pertinence sup
 
 <!-- p. 13 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 12 -->
 
 ### La qualité et la pertinence : outil de modulation des dotations forfaitaires et facteur intégré au tarif
 
@@ -282,7 +270,6 @@ La prise en charge d’une personne atteinte d’une pathologie chronique (diab�
 
 <!-- p. 14 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 13 -->
 
 C’est pour pouvoir mieux prendre en charge ces activités que nous préconisons la mise en place de forfaits de prise en charge de situation chronique, qu’il s’agisse de patients atteints d’une pathologie donnée, ou de patients, par exemple, âgés, atteints de plusieurs pathologies.
 
@@ -304,7 +291,6 @@ Avec l’introduction d’un forfait, l’incitation donnée aux acteurs du syst
 
 <!-- p. 15 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 14 -->
 
 ### Un forfait incitatif au regroupement de tous les professionnels autour du patient
 
@@ -328,7 +314,6 @@ Pour les patients atteints d’une maladie chronique, le recours au paiement au 
 
 <!-- p. 16 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 15 -->
 
 Le patient restera en outre libre de choisir son référent médical et pourra en changer, dès lors qu’il ne cumule pas deux forfaits en même temps auprès de deux professionnels ou structures différents.
 
@@ -352,7 +337,6 @@ Les autres patients relèvent d’une prise en charge par la médecine de ville.
 
 <!-- p. 17 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 16 -->
 
 Le versement de l’intégralité du forfait sera soumis à la réalisation d’un nombre minimal d’actes (une consultation avec le diabétologue, une consultation d’éducation thérapeutique, une consultation de diététique). Un recueil d’informations médicales permettant le suivi du patient (taux d’HbA1C ou questionnaire d’autoévaluation de sa maladie par le patient par exemple) sera mis en place. Dès 2020, ces résultats cliniques seront pris en compte pour moduler le forfait au regard du risque de chaque patient afin d’éviter un biais de sélection des patients.
 
@@ -366,7 +350,6 @@ Progressivement, ce mode de prise en charge pourra être étendu à d’autres p
 
 <!-- p. 18 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 17 -->
 
 L’expérimentation d’un paiement en équipe de professionnels de santé en ville (PEPS) propose de tester une rémunération forfaitaire prospective, collective (partagée entre les différents professionnels de santé pour un suivi en ville) et substitutive au paiement à l’acte. Elle a pour objectif de favoriser le travail en équipe, la pertinence des actes et l’organisation intégrée des soins. Le forfait tient compte de la diversité de la patientèle de la structure et sera, en partie, modulé au regard des résultats obtenus sur des indicateurs de qualité de la prise en charge. Suite à un appel à manifestation d’intérêt publié au printemps 2018 dans le cadre de l’article 51, le cahier des charges est en cours de co-construction avec 11 structures d’exercice de soins coordonnées, et portera sur trois thématiques : régulation, personnes atteintes de diabète et patientèle totale5. Il sera mis en œuvre à partir du premier trimestre 2019.
 
@@ -386,7 +369,6 @@ Le mode de détermination du forfait est en règle générale fonction du coût 
 
 <!-- p. 19 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 18 -->
 
 En proposant un forfait global pour une prise en charge déterminée sur une période fixée, ce forfait se substitue au paiement à l’acte et au séjour. Les forfaits sont ajustés au risque du patient pour éviter les effets de sélection des patients.
 
@@ -404,7 +386,6 @@ Le point de vue du patient, son expérience, seront également mesurés. En effe
 
 <!-- p. 20 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 19 -->
 
 In fine, les forfaits feront l’objet d’une modulation en fonction des résultats de ces indicateurs (bonus/malus).
 
@@ -426,7 +407,6 @@ l6 https://solidarites-sante.gouv.fr/systeme-de-sante-et-medico-social/parcours-
 
 <!-- p. 21 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 20 -->
 
 ## 1-4 Un paiement à l’acte et à l’activité toujours pertinent, mais qui doit évoluer
 
@@ -446,7 +426,6 @@ Concernant la partie hospitalière, la T2A a permis de favoriser la réactivité
 
 <!-- p. 22 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 21 -->
 
 - le système doit également devenir davantage réactif et adaptatif en fonction des évolutions des prises en charge ;
 
@@ -476,7 +455,6 @@ Le mode de financement de l’investissement hospitalier ne nous paraît pas à 
 
 <!-- p. 23 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 22 -->
 
 - consacrer un pourcentage plus élevé des subventions attribuées au numérique, à l’intelligence artificielle et aux plateaux techniques et ainsi, de moins financer les structures d’hébergement compte-tenu de l’incertitude actuelle sur les besoins en lits du fait de la prise en charge renouvelée des maladies chroniques ;
 
@@ -498,7 +476,6 @@ Ce mode de financement est fondamental lorsque le volume d’activité de soins 
 
 <!-- p. 24 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 23 -->
 
 ### Psychiatrie
 
@@ -516,7 +493,6 @@ En lien avec les axes stratégiques de la feuille de route santé mentale et psy
 
 <!-- p. 25 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 24 -->
 
 Le financement via une dotation populationnelle a pour objectif de favoriser la réponse aux risques et aux besoins de santé des populations en fonction des territoires ainsi que l’accès aux soins des populations. Cette dotation doit également permettre d’aligner les acteurs sur les objectifs de développement des prises en charge ambulatoires en s’écartant de modes de financement favorisant davantage l’hospitalisation complète (prix de journée).
 
@@ -534,7 +510,6 @@ La mise en place de ce nouveau mode de financement devra être progressive et pr
 
 <!-- p. 26 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 25 -->
 
 ### Urgences
 
@@ -560,7 +535,6 @@ En cohérence avec les enjeux de transformation du système de santé et avec le
 
 <!-- p. 27 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 26 -->
 
 - responsabiliser les acteurs du système de soins sur la qualité et la pertinence de leurs pratiques ;
 
@@ -586,7 +560,6 @@ In fine, il s’agit de faire passer l’incitation à « soigner plus » vers u
 
 <!-- p. 28 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 27 -->
 
 (iii) Un paiement à la qualité et à la pertinence revu.
 
@@ -612,7 +585,6 @@ Pour certaines spécialités techniques à exercice quasi exclusif en établisse
 
 <!-- p. 29 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 28 -->
 
 - pour les masseurs kinésithérapeutes, au-delà de l’introduction d’une rémunération à la qualité, la mise en place de paiements groupés avec l’hôpital pourra être étudiée, ainsi que la forfaitisation de certaines séquences de soins pour lesquelles des référentiels ont été définis par la HAS.
 
@@ -642,7 +614,6 @@ La part de financement à l’activité sera ainsi limitée pour ne représenter
 
 <!-- p. 30 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 29 -->
 
 Figure 4 : Evolution de la répartition des financements
 
@@ -650,7 +621,6 @@ Figure 4 : Evolution de la répartition des financements
 
 <!-- p. 31 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 30 -->
 
 Focus sur les établissements de santé dans les départements d’outre-mer
 
@@ -686,7 +656,6 @@ De la même façon, concernant les équipes médicales il pourrait être envisag
 
 <!-- p. 32 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 31 -->
 
 ## 2.3 L’outil commun à l’ensemble de l’offre de soins : les nomenclatures
 
@@ -706,7 +675,6 @@ Le maintien à jour des nomenclatures est un enjeu dans tous les systèmes de sa
 
 <!-- p. 33 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 32 -->
 
 - Développement insuffisant de prise en charge nouvelle dû à une inscription insuffisante ou retardée des nouvelles techniques ;
 
@@ -730,7 +698,6 @@ Cette révision devra mieux intégrer la gestion de la complexité et éviter l�
 
 <!-- p. 34 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 33 -->
 
 L’objectif global de la révision ne doit pas être de modifier, mécaniquement, les montants financiers dévolus ni à la baisse ni à la hausse mais à répartir ceux-ci différemment afin de mieux financer les actes innovants et les actes les plus utiles aux patients.
 
@@ -756,7 +723,6 @@ Concernant, la pertinence, si le bénéfice clinique de nombreux produits de san
 
 <!-- p. 35 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 34 -->
 
 - les exemples de prescription jugée non pertinente de ces produits sont nombreux. Certaines évolutions positives ont été observées ces dernières années, comme le montrent les données du Panorama de l’OCDE. Néanmoins, des marges de transformation subsistent : la France reste par exemple parmi les trois plus gros consommateurs d’antibiotiques ; le recours à certains psychotropes est très élevé dans notre pays au second niveau européen et quatre fois supérieur aux consommations observées en Allemagne et au Royaume-Uni avec des risques inhérents tels que les chutes pour les personnes âgées ;
 
@@ -782,7 +748,6 @@ Le dispositif de prise en charge des médicaments en établissement de santé es
 
 <!-- p. 36 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 35 -->
 
 Il est nécessaire de faire évoluer les modalités de prise en charge de ces produits onéreux, dans le double objectif d’un plus large accès à la prise en charge en sus de produits onéreux, et celui d’une plus forte implication des acteurs, en faveur de l’efficience et de la pertinence pour ces médicaments, comme cela est déjà le cas pour les médicaments financés à travers les tarifs. Il serait dès lors souhaitable de revoir les critères d’admission sur la liste en sus et les modalités de financement de la liste en sus pour éviter la rupture de financement existant actuellement entre les produits hors listes en sus et les produits sur la liste en sus.
 
@@ -804,7 +769,6 @@ Une part significative des actes et prestations de soins réalisés dans le syst
 
 <!-- p. 37 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 36 -->
 
 C’est pourquoi, l’amélioration de la pertinence des soins doit être une priorité pour l’ensemble des professionnels et structures de santé. Certains pays ont mis en place des dispositifs de financement pour accélérer cette amélioration, comme des objectifs de développement limitatifs de certaines activités, des pénalisations quand certains actes sont trop réalisés, ou des rémunérations spécifiques liées à des objectifs plus ou moins globaux de dépenses.
 
@@ -830,7 +794,6 @@ encourager le renforcement de l’offre ou la structuration du réseau lorsqu’
 
 <!-- p. 38 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 37 -->
 
 - diffusion de comparatifs de dépenses globales par région, par professionnel et par établissement de santé, sur les champs de la biologie, de la radiologie et des produits de santé. Ces comparatifs devront prendre en compte les différences existantes entre les patients traités par ces professionnels et ces établissements, rendant ainsi la comparaison pertinente. L'analyse de ces comparaisons permettra d’identifier certains comportements de prescription particuliers, et pourra également alimenter la révision des nomenclatures de biologie et de radiologie (cf. infra). Ces indicateurs simples pourront également servir de base à l’incitation des professionnels et établissements de santé pour une prescription plus pertinente.
 
@@ -852,7 +815,6 @@ Concrètement, pour l’hospitalisation, les tarifs seront fixés par arrêté s
 
 <!-- p. 39 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 38 -->
 
 Pour les soins de ville, les conventions pourraient proposer des trajectoires pluriannuelles par exemple par groupe d’actes et fondée, à compter de 2022, après la révision globale de la CCAM, sur un programme de révision des nomenclatures.
 
@@ -878,7 +840,6 @@ La mise en œuvre finale des tarifications passera par les procédures existante
 
 <!-- p. 40 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 39 -->
 
 ## Proposition de Calendrier
 
@@ -892,20 +853,18 @@ La mise en place de nouveaux modes de prise en charge nécessitera l’adaptatio
 
 <!-- p. 41 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 40 -->
 
 Il sera important de pouvoir estimer régulièrement les indicateurs, notamment ceux de qualité et de pertinence, nécessaires au financement et de les mettre en disposition plusieurs fois par an aux professionnels pour leur permettre de mieux suivre leurs pratiques.
 
 <!-- p. 42 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 41 -->
 
 #### Annexe
 
 #### Composition de la task force
 
 <!-- tableau id=p042-t210 pages=42 -->
-Responsable : Jean Marc Aubert –Directeur de la DREES
+- **Titre** : Responsable : Jean Marc Aubert –Directeur de la DREES
 
 |  |
 | --- |
@@ -922,7 +881,6 @@ Didier Guidoni est directeur d’hôpital. Détenteur d’un DEA de sciences de 
 
 <!-- p. 43 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 42 -->
 
 Ingénieur des Mines (2013) et docteur en génétique (2015), Edouard Hatton a débuté sa carrière professionnelle au sein de l’industrie avant de rejoindre le ministère de la santé en 2015. Il occupe le poste de chef de bureau des produits de santé à la DSS. Il partage son temps avec la task force
 
@@ -941,7 +899,6 @@ Natacha Lemaire, ENA, ESSEC et maitrise de sociologie, dirige l’équipe de l�
 
 <!-- p. 44 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 43 -->
 
 #### Composition du Conseil Scientifique
 
@@ -1061,10 +1018,8 @@ Les consultations et concertations ont été menées en plusieurs phase : en avr
 
 <!-- p. 46 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 45 -->
 
 <!-- p. 47 -->
 <!-- entete-page: Chantier Financement et Régulation -->
-<!-- pied-page: 46 -->
 
 Parlementaires

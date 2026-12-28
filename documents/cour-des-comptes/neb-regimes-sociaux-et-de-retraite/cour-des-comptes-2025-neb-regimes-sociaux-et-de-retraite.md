@@ -158,10 +158,8 @@ Le périmètre de la mission a évolué en 2024 puis en 2025. En 2024, les régi
 
 De plus, la loi de financement de la sécurité sociale (LFSS) pour 2024 prévoit le principe d’un schéma global de financement des régimes spéciaux fermés à compter de 2025 dont l’une des conséquences est de mettre fin au financement direct par l’État des régimes spéciaux de la SNCF et de la RATP (programme 198), ainsi que des régimes fermés du programme 195 (mines, SEITA, ORTF, etc.). Les régimes sont désormais équilibrés par le régime général, lequel est lui-même bénéficiaire de crédits budgétaires pour assurer la neutralité financière.
 
-###### Tableau n° 1 : crédits ouverts en LFI pour 2025 par programme à périmètre courant
-
 <!-- tableau id=p011-t643 pages=11 -->
-Tableau n° 1 : crédits ouverts en LFI pour 2025 par programme à périmètre courant
+- **Titre** : Tableau n° 1 : crédits ouverts en LFI pour 2025 par programme à périmètre courant
 
 | En M€ | AE | Évolution LFI 2025/LFI 2024 | CP | Évolution LFI 2025/LFI 2024 |
 | --- | --- | --- | --- | --- |
@@ -169,9 +167,9 @@ Tableau n° 1 : crédits ouverts en LFI pour 2025 par programme à périmètre c
 | Programme 197 | 772,1 | - 1,9 % | 772,1 | - 1,9 % |
 | Programme 198 | 4 132,8 | - 5,3% | 4 132,8 | - 5,3% |
 | Mission | 5 991,8 | - 3,8 % | 5 991,8 | - 3,8 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données des responsables de programme
+- **Source** : Cour des comptes d’après les données des responsables de programme
+<!-- /tableau -->
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
@@ -341,10 +339,8 @@ La Cour estime indispensable, dans l’objectif de garantir de respect dans le t
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
-###### Tableau n° 3 : subvention de l’État à la CNAV au titre des principaux régimes en LFI 2025 (M€)
-
 <!-- tableau id=p018-t150 pages=18 -->
-Tableau n° 3 : subvention de l’État à la CNAV au titre des principaux régimes en LFI 2025 (M€)
+- **Titre** : Tableau n° 3 : subvention de l’État à la CNAV au titre des principaux régimes en LFI 2025 (M€)
 
 |  | CPR PF | CRP RATP | Régime des mines |
 | --- | --- | --- | --- |
@@ -356,9 +352,9 @@ Tableau n° 3 : subvention de l’État à la CNAV au titre des principaux régi
 | Total | 3 229 | 891 | 859 |
 | Montant transféré à la CNAV après déduction de la mise en réserve à hauteur de 0,5 % | 3 213 | 886 | 855 |
 | Écart entre le besoin de financement et le montant transféré à la CNAV | 392 | 20 | 223 |
-<!-- /tableau -->
 
-Notes : pour la RATP, une erreur de prise en compte de la compensation démographique dans le besoin de financement initial a conduit à une correction de 5 M€. (1) Le besoin de financement correspond à l’estimation en PLF corrigé de la revalorisation des pensions à hauteur de 2,2 % en année pleine (et non plus 1,8 % en juillet). (2) Une nouvelle prévision budgétaire est intervenue entre le PLF et la LFI, réduisant l’ensemble des crédits de la mission de 193 M€. Sources : Cour des comptes, direction du budget
+- **Note** : pour la RATP, une erreur de prise en compte de la compensation démographique dans le besoin de financement initial a conduit à une correction de 5 M€. (1) Le besoin de financement correspond à l’estimation en PLF corrigé de la revalorisation des pensions à hauteur de 2,2 % en année pleine (et non plus 1,8 % en juillet). (2) Une nouvelle prévision budgétaire est intervenue entre le PLF et la LFI, réduisant l’ensemble des crédits de la mission de 193 M€. Sources : Cour des comptes, direction du budget
+<!-- /tableau -->
 
 Au titre du programme 198, la convention prévoit une compensation à la CNAV de 4 112 M€, portée essentiellement par la CPR PF (3 213 M€) et la CRP RATP (886 M€)11. Ce montant est obtenu en déduisant la mise en réserve de 0,5 % (cf. infra).
 
@@ -388,19 +384,17 @@ Il est souhaitable que le principe de ce financement sur crédits budgétaires, 
 
 Au regard de leur caractère peu pilotable, les trois programmes de la mission Régimes sociaux et de retraite ont été soumis en 2025 à un taux réduit de réserve de précaution, soit 0,5 % (contre 5,5 % en 2024). Ces réserves d’un montant de 5,4 M€ sur le programme 195, de 3,9 M€ sur le programme 197 et de 20,3 M€ sur le programme 198 ont fait l’objet d’un dégel en fin d’année 202512 afin de couvrir les besoins de financement de chaque programme.
 
-###### Tableau n° 4 : évolution de la réserve de précaution par programme au cours de l’exercice 2025
-
 <!-- tableau id=p019-t395 pages=19 -->
-Tableau n° 4 : évolution de la réserve de précaution par programme au cours de l’exercice 2025
+- **Titre** : Tableau n° 4 : évolution de la réserve de précaution par programme au cours de l’exercice 2025
 
 |  | Taux de mise en réserve | Montant mis en réserve (a) | Dégel de la réserve (b) | Dégel en gestion (b)/(a) |
 | --- | --- | --- | --- | --- |
 | P 195 | 0,5 % | 5,4 M€ | 5,4 M€ | 100 % |
 | › P 197 | 0,5 % | 3,9 M€ | 3,9 M€ | 100 % |
 | › P 198 | 0,5 % | 20,3 M€ | 20,3 M€ | 100 % |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données des responsables de programme
+- **Source** : Cour des comptes à partir des données des responsables de programme
+<!-- /tableau -->
 
 Conformément à l’article 5113 de la loi organique relative aux lois de finances (LOLF), cette pratique a pour but de sécuriser l’exécution du budget de l’État en disposant d’un outil de régulation budgétaire représentant des masses financières significatives, mais les possibilités de régulation sur la mission sont quasi-nulles.
 
@@ -437,10 +431,8 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
 Source : Cour des comptes
 
-###### Tableau n° 5 : synthèse des crédits programmés en LFI et consommés (en M€)
-
 <!-- tableau id=p021-t437 pages=21 -->
-Tableau n° 5 : synthèse des crédits programmés en LFI et consommés (en M€)
+- **Titre** : Tableau n° 5 : synthèse des crédits programmés en LFI et consommés (en M€)
 
 |  | Programme 195 › AE | Programme 195 › CP | Programme 197 › AE | Programme 197 › CP | Programme 198 › AE | Programme 198 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -454,17 +446,15 @@ Tableau n° 5 : synthèse des crédits programmés en LFI et consommés (en M€
 | LFFG | 27,3 | 27,3 | 27,0 | 27,0 | 62,8 | 62,8 | 117,1 | 117,1 |
 | LFI+ LFFG | 1 114,1 | 1 114,1 | 799,1 | 799,1 | 4 195,6 | 4 195,6 | 6 108,9 | 6 108,9 |
 | Exécution 2025 | 1 091,4 | 1 091,4 | 799,1 | 799,1 | 4 180,3 | 4 180,3 | 6 070,8 | 6 070,8 |
-<!-- /tableau -->
 
-Source : responsables de programme
+- **Source** : responsables de programme
+<!-- /tableau -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-###### Tableau n° 6 : crédits autorisés et exécutés en 2025, par action (en M€)
-
 <!-- tableau id=p022-t136 pages=22 -->
-Tableau n° 6 : crédits autorisés et exécutés en 2025, par action (en M€)
+- **Titre** : Tableau n° 6 : crédits autorisés et exécutés en 2025, par action (en M€)
 
 |  | LFI 2025 | Exécution 2025 | Exécution -LFI |
 | --- | --- | --- | --- |
@@ -487,9 +477,9 @@ Tableau n° 6 : crédits autorisés et exécutés en 2025, par action (en M€)
 | Total | 5 991,8 | 6 070,8 | 79,0 |
 | titre 3 - dépenses de fonctionnement | 12,9 | 12,9 | 0,0 |
 | titre 6 - dépenses d'intervention | 5 978,8 | 6 057,8 | 79,0 |
-<!-- /tableau -->
 
-Source : responsables de programme
+- **Source** : responsables de programme
+<!-- /tableau -->
 
 <!-- p. 23 -->
 
@@ -552,25 +542,21 @@ La singularité du régime des marins demeure : 75,8 % de ses dépenses de pensi
 
 La part des dépenses couvertes par la subvention a fortement augmenté en 2025 pour le régime des mines. Compte tenu du nouveau schéma de financement, le régime ne bénéficie plus directement des transferts de compensation démographique, mais d’une subvention plus importante versée par la CNAV.
 
-###### Tableau n° 7 : rapport entre la subvention versée et la masse des pensions servies par la CPR PF et la CRP RATP, 2019-2025
-
 <!-- tableau id=p024-t356 pages=24 -->
-Tableau n° 7 : rapport entre la subvention versée et la masse des pensions servies par la CPR PF et la CRP RATP, 2019-2025
+- **Titre** : Tableau n° 7 : rapport entre la subvention versée et la masse des pensions servies par la CPR PF et la CRP RATP, 2019-2025
 
 | Régime | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | CPR PF | 61,2 % | 63,4 % | 62,7 % | 62,2 % | 60,3 % | 59,4 % | 63,9 % |
 | › CRP RATP | 58,2 % | 61,8 % | 61,4 % | 63,8 % | 62,3 % | 63,0 % | 63,5 % |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données fournies par la direction du budget
+- **Source** : Cour des comptes à partir des données fournies par la direction du budget
+<!-- /tableau -->
 
 ###### Tableau n° 8 : subvention de la CNAV (ou de l’État pour la retraite des marins)
 
-###### et cotisations en proportion des dépenses des principaux régimes de la mission en 2025 (en M€)
-
 <!-- tableau id=p024-t502 pages=24 -->
-et cotisations en proportion des dépenses des principaux régimes de la mission en 2025 (en M€)
+- **Titre** : et cotisations en proportion des dépenses des principaux régimes de la mission en 2025 (en M€)
 
 | Régime | Dépenses de la branche vieillesse | Subvention de la CNAV / État | Montant des cotisations | Cotisations / dépenses | Subvention / dépenses |
 | --- | --- | --- | --- | --- | --- |
@@ -579,9 +565,9 @@ et cotisations en proportion des dépenses des principaux régimes de la mission
 | Retraite des marins | 1 053,6 | 799,1 (État) | 124,6 | 11,8 % | 75,8 % |
 | Retraite des mines | 1 100,1 | 1 070,0 | 9,3 | 0,8 % | 97,3 % |
 | Total | 9 206,7 | 6 372,9 | 2 681,6 | 29,1 % | 69,2 % |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données fournies par la direction du budget
+- **Source** : Cour des comptes à partir des données fournies par la direction du budget
+<!-- /tableau -->
 
 [^14]: 14 Cour des comptes, L’Établissement national des invalides de la marine (ÉNIM), septembre 2023.
 
@@ -632,10 +618,8 @@ Les crédits budgétaires se sont élevés à 875,0 M€ en PLF 2025. La seule p
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-###### Tableau n° 9 : compte de résultat du régime de retraite des mines en 2025 (en M€)
-
 <!-- tableau id=p028-t136 pages=28 -->
-Tableau n° 9 : compte de résultat du régime de retraite des mines en 2025 (en M€)
+- **Titre** : Tableau n° 9 : compte de résultat du régime de retraite des mines en 2025 (en M€)
 
 | Charges | Charges › PLF 2025 + correction revalorisation | Charges › Exécution | Charges › Écart | Produits | Produits › PLF 2025 + correction revalorisation | Produits › Exécution | Produits › Écart |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -644,9 +628,9 @@ Tableau n° 9 : compte de résultat du régime de retraite des mines en 2025 (en
 | Charges financières | 23,5 | 20,3 | - 3,2 | Produits financiers | 20,8 | 20,9 | 0,1 |
 | Total | 1 108,9 | 1 100,1 | - 8,8 | Total | 1 108,9 | 1 100,1 | - 8,8 |
 | Résultat | 0 | 0 |  |  |  |  |  |
-<!-- /tableau -->
 
-Note : les chiffres concernant l’exécution sont provisoires en l’attente de l’approbation des comptes définitifs. Source : Cour des comptes, à partir de données de la direction du budget
+- **Note** : les chiffres concernant l’exécution sont provisoires en l’attente de l’approbation des comptes définitifs. Source : Cour des comptes, à partir de données de la direction du budget
+<!-- /tableau -->
 
 #### B - Les autres régimes du programme 195
 
@@ -703,10 +687,8 @@ La prévision de cotisations en LFI était quant à elle de 116,0 M€, alors qu
 
 Ces écarts soulignent la fragilité des prévisions concernant l’ÉNIM. La DGAMPA fait également observer que le passage à la déclaration sociale nominative (DSN) au 1er janvier 2021, qui a fait suite au transfert du recouvrement des cotisations à l’URSSAF Poitou-Charentes au 1er janvier 2020, ne permet plus à l’ÉNIM de disposer de toutes les données liées aux déclarations sociales en temps réel.
 
-###### Tableau n° 10 : compte de résultat simplifié du régime de retraite des marins en 2025 (en M€)
-
 <!-- tableau id=p030-t298 pages=30 -->
-Tableau n° 10 : compte de résultat simplifié du régime de retraite des marins en 2025 (en M€)
+- **Titre** : Tableau n° 10 : compte de résultat simplifié du régime de retraite des marins en 2025 (en M€)
 
 | Charges | Charges › LFI 2025 | Charges › Exécution | Charges › Écart | Produits | Produits › LFI 2025 | Produits › Exécution | Produits › Écart |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -716,9 +698,9 @@ Tableau n° 10 : compte de résultat simplifié du régime de retraite des marin
 | Compensation démo (-) |  |  |  | Compensation démo (+) | 76,9 | 82,0 | 5,1 |
 | Total | 1 075,9 | 1 068,6 | - 7,2 | Total | 1 017,2 | 1 053,6 | 36,4 |
 | Résultat | - 58,6 | - 15,2 |  |  |  |  |  |
-<!-- /tableau -->
 
-Note : les chiffres concernant l’exécution sont provisoires en l’attente de l’approbation des comptes définitifs. Source : DGAMPA, ÉNIM
+- **Note** : les chiffres concernant l’exécution sont provisoires en l’attente de l’approbation des comptes définitifs. Source : DGAMPA, ÉNIM
+<!-- /tableau -->
 
 Au total, la prévision de solde du régime de retraite des marins fait apparaître un déficit de 15,1 M€ pour l’exercice 2025. En exécution, la hausse de la subvention (799,1 M€ contre 772,1 M€ en LFI), les révisions à la hausse des cotisations et à la baisse des pensions ont permis de contenir ce besoin de financement par rapport à ce qui était prévu en LFI (- 58,6 M€) et d’éviter une rupture de trésorerie en fin d’année (cf. 3.2.1).
 
@@ -740,10 +722,8 @@ Le régime de retraite de la SNCF est fermé depuis 2020, ce qui a conduit à me
 
 L’article 25 de la LFSS pour 2020 a instauré une obligation de compensation du régime de la SNCF par les régimes de droit commun, dont le nombre des cotisants est augmenté par l’arrêt des recrutements sous le statut de la SNCF. En outre, il convient d’intégrer le complément financier que le régime reçoit au titre de la compensation démographique entre les régimes de retraite de base. En effet, en fermant le statut de la SNCF, la loi pour un nouveau pacte ferroviaire modifie la structure démographique du régime en accentuant le déséquilibre entre la population cotisante et la population retraitée du régime spécial. Or, ce déséquilibre est pour partie compensé par la compensation démographique inter-régimes.
 
-###### Tableau n° 11 : compensation versée par la CNAV et l’AGIRC-ARRCO à la CPR PF à la suite de la fermeture du statut SNCF (en M€ constants)
-
 <!-- tableau id=p031-t496 pages=31 -->
-Tableau n° 11 : compensation versée par la CNAV et l’AGIRC-ARRCO à la CPR PF à la suite de la fermeture du statut SNCF (en M€ constants)
+- **Titre** : Tableau n° 11 : compensation versée par la CNAV et l’AGIRC-ARRCO à la CPR PF à la suite de la fermeture du statut SNCF (en M€ constants)
 
 |  | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -850,10 +830,8 @@ POINTS D’ATTENTION PAR PROGRAMME
 
 35
 
-###### Tableau n° 12 : compte de résultat simplifié de la CPR PF (en M€)
-
 <!-- tableau id=p035-t136 pages=35 -->
-Tableau n° 12 : compte de résultat simplifié de la CPR PF (en M€)
+- **Titre** : Tableau n° 12 : compte de résultat simplifié de la CPR PF (en M€)
 
 | Charges | Charges › PLF 2025 + correction revalorisation | Charges › Exécution | Charges › Écart | Produits | Produits › PLF 2025 + correction revalorisation | Produits › Exécution | Produits › Écart |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -862,9 +840,9 @@ Tableau n° 12 : compte de résultat simplifié de la CPR PF (en M€)
 | Charges financières | 7,0 | 4,2 | - 2,8 | Produits financiers | 0,2 | 0,6 | 0,4 |
 | Total | 5 647,9 | 5 639,1 | - 8,8 | Total | 5 647,9 | 5 639,1 | - 8,8 |
 | Résultat | 0 | 0 |  |  |  |  |  |
-<!-- /tableau -->
 
-Note : les chiffres concernant l’exécution sont provisoires en l’attente de l’approbation des comptes définitifs. Source : Cour des comptes, à partir de données de la direction du budget
+- **Note** : les chiffres concernant l’exécution sont provisoires en l’attente de l’approbation des comptes définitifs. Source : Cour des comptes, à partir de données de la direction du budget
+<!-- /tableau -->
 
 ###### 3 - Un nouveau dispositif spécifique de cessation anticipée d’activité
 
@@ -893,10 +871,8 @@ Le taux T2 évolue chaque année, sur la base d’un taux à 13,85 % fixé pour 
 
 Le taux des cotisations salariales en 2025 est de 10,68 %, contre 10,41 % en 202421. Cette progression conduit à un surcroît prévisionnel de cotisations de 11 M€ pour cet exercice.
 
-###### Tableau n° 13 : évolution des taux de cotisation retraite à la CPR PF (2022-2025)
-
 <!-- tableau id=p036-t540 pages=36 -->
-Tableau n° 13 : évolution des taux de cotisation retraite à la CPR PF (2022-2025)
+- **Titre** : Tableau n° 13 : évolution des taux de cotisation retraite à la CPR PF (2022-2025)
 
 |  | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- |
@@ -904,7 +880,7 @@ Tableau n° 13 : évolution des taux de cotisation retraite à la CPR PF (2022-2
 | › Taux patronal T2 | 13,99 % | 13,99 % | 14,05 % | 14,05 % |
 | › Taux salarial | 9,87 % | 10,14 % | 10,41 % | 10,68 % |
 
-* taux T1 définitif fixé par l'arrêté du 31 décembre 2025 ; ** taux T1 provisionnel fixé par l'arrêté du 31 décembre 2025. Source : direction du budget
+- **Note** : * taux T1 définitif fixé par l'arrêté du 31 décembre 2025 ; ** taux T1 provisionnel fixé par l'arrêté du 31 décembre 2025. Source : direction du budget
 <!-- /tableau -->
 
 [^21]: 21 Entre 2020 et 2026, ce taux augmente annuellement de 0,27 point de pourcentage.
@@ -936,10 +912,8 @@ Du point de vue de ce régime, l’État a une créance envers la sécurité soc
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
-###### Tableau n° 14 : compte de résultat simplifié de la CRP RATP en 2025 (en M€)
-
 <!-- tableau id=p038-t136 pages=38 -->
-Tableau n° 14 : compte de résultat simplifié de la CRP RATP en 2025 (en M€)
+- **Titre** : Tableau n° 14 : compte de résultat simplifié de la CRP RATP en 2025 (en M€)
 
 |  | Charges | Charges › PLF 2025 + correction revalorisation | Charges › Exécution | Charges › Écart |  | Produits | Produits › PLF 2025 + correction revalorisation | Produits › Exécution | Produits › Écart |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -948,9 +922,9 @@ Tableau n° 14 : compte de résultat simplifié de la CRP RATP en 2025 (en M€)
 | Charges financières |  | 0,3 | 0,1 | - 0,2 | Produits financiers |  | 0,4 | 0,9 | 0,5 |
 | Total |  | 1 431,4 | 1 413,9 | - 17,5 | Total |  | 1 431,4 | 1 413,9 | - 17,5 |
 | Résultat |  | 0 | 0 |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Note : les chiffres concernant l’exécution sont provisoires en l’attente de l’approbation des comptes définitifs. Source : Cour des comptes, à partir de données de la direction du budget
+- **Note** : les chiffres concernant l’exécution sont provisoires en l’attente de l’approbation des comptes définitifs. Source : Cour des comptes, à partir de données de la direction du budget
+<!-- /tableau -->
 
 ### IV - La performance
 
@@ -1046,10 +1020,8 @@ En 2025, les objectifs de la COG pour les dépenses de fonctionnement de l’ÉN
 
 Les pistes d’économies mises en œuvre dans le cadre de la trajectoire fixée par la COG ne peuvent avoir qu’un effet marginal pour le budget de l’État au regard du montant limité de la subvention pour charges de service public.
 
-###### Tableau n° 15 : dépenses de fonctionnement de l’ÉNIM 2020-2025 (en M€)
-
 <!-- tableau id=p042-t197 pages=42 -->
-Tableau n° 15 : dépenses de fonctionnement de l’ÉNIM 2020-2025 (en M€)
+- **Titre** : Tableau n° 15 : dépenses de fonctionnement de l’ÉNIM 2020-2025 (en M€)
 
 |  | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1065,9 +1037,9 @@ Tableau n° 15 : dépenses de fonctionnement de l’ÉNIM 2020-2025 (en M€)
 | Total dépenses de fonctionnement |  |  |  |  |  |  |
 | Objectif de la COG | 26,48 | 27,69 | 26,83 | 26,59 | 26,17 | 25,86 |
 | Exécution | 26,25 | 25,54 | 26,63 | 27,45 | 25,94 | 26,56 |
-<!-- /tableau -->
 
-Note : toutes branches. Sources : DGAMPA, ÉNIM
+- **Note** : toutes branches. Sources : DGAMPA, ÉNIM
+<!-- /tableau -->
 
 Comme pour les années précédentes, le plafond d’emplois de 286 ETPT fixé dans la LFI pour 2025 est sous-exécuté avec 277,9 ETPT. Selon la DGAMPA, le rythme des recrutements a été affecté au 1er janvier 2025 par la période des services votés23 durant laquelle les recrutements ont été gelés. Par ailleurs, l’ÉNIM serait peu attractif du fait de sa grille de rémunérations : n’étant pas un organisme de sécurité sociale mais un établissement public administratif, il n’applique pas la convention collective de l’union des caisses nationale de sécurité sociale.
 
@@ -1079,19 +1051,17 @@ MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DES RÉGIMES SOCIAUX ET DE RETRA
 
 43
 
-###### Tableau n° 16 : plafond d’emplois de l’ÉNIM prévu et exécuté sur 2019-2024 (en ETPT)
-
 <!-- tableau id=p043-t146 pages=43 -->
-Tableau n° 16 : plafond d’emplois de l’ÉNIM prévu et exécuté sur 2019-2024 (en ETPT)
+- **Titre** : Tableau n° 16 : plafond d’emplois de l’ÉNIM prévu et exécuté sur 2019-2024 (en ETPT)
 
 |  | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Plafond d'emplois (LFI) | 294 | 293 | 293 | 290 | 287 | 286 |
 | Exécution du plafond d'emplois | 288 | 278 | 280,6 | 282.6 | 280 | 277,9 |
 | Écart | - 6 | - 15 | - 12,4 | - 7,4 | - 7 | - 8,1 |
-<!-- /tableau -->
 
-Sources : DGAMPA, ÉNIM
+- **Source** : DGAMPA, ÉNIM
+<!-- /tableau -->
 
 Une trajectoire de réduction des coûts de gestion d’environ 1,5 % par an est inscrite dans la COG 2022-2026. Les leviers identifiés pour atteindre cet objectif se limitent au renforcement des partenariats inter-régimes, à la rationalisation du système d’information et à l’adaptation de la gestion du patrimoine immobilier.
 
@@ -1110,18 +1080,16 @@ Par ailleurs, l’État a gelé le paiement de la hausse du montant de la compen
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
 
-###### Tableau n° 17 : résultat et trésorerie de l’ÉNIM branche vieillesse, 2020-2025 (M€ courants)
-
 <!-- tableau id=p044-t217 pages=44 -->
-Tableau n° 17 : résultat et trésorerie de l’ÉNIM branche vieillesse, 2020-2025 (M€ courants)
+- **Titre** : Tableau n° 17 : résultat et trésorerie de l’ÉNIM branche vieillesse, 2020-2025 (M€ courants)
 
 |  | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 (p) | 2026 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Résultat | 12 | 25,4 | 15,26 | 32,54 | -36,76 | - 15,08 | - 10,27 |
 | Trésorerie au 31/12 | 34,37 | 56,62 | 63,11 | 72,33 | 30,61 | 16,26 | 13,36 |
-<!-- /tableau -->
 
-Note : les données 2026 sont provisoires. Sources : DGAMPA, ÉNIM
+- **Note** : les données 2026 sont provisoires. Sources : DGAMPA, ÉNIM
+<!-- /tableau -->
 
 Le niveau final du fonds de roulement de l’ÉNIM au 31 décembre 2024 s’est établi à 217,19 M€ et atteindrait 202,35 M€ au 31 décembre 2025 (- 14,84 M€)24.
 
@@ -1143,10 +1111,8 @@ MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DES RÉGIMES SOCIAUX ET DE RETRA
 
 spéciales de faible montant en moyenne représentent la moitié des pensions liquidées par la caisse, ce qui a un effet négatif sur ses performances de gestion.
 
-###### Tableau n° 18 : coûts (en M€ courants) et ratio de gestion 2020-2025
-
 <!-- tableau id=p045-t178 pages=45 -->
-Tableau n° 18 : coûts (en M€ courants) et ratio de gestion 2020-2025
+- **Titre** : Tableau n° 18 : coûts (en M€ courants) et ratio de gestion 2020-2025
 
 |  |  | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1158,9 +1124,9 @@ Tableau n° 18 : coûts (en M€ courants) et ratio de gestion 2020-2025
 | RATP | Ratio de gestion (€) | 0,41 | 0,42 | 0,45 | 0,41 | 0,41 | 0,36* |
 | Régime de retraite des marins | Coûts de gestion (M€) | 9,5 | 9,7 | 9,6 | 9,9 | 9,9 | 10,3 |
 |  | Ratio de gestion (€) | 0,95 | 0,98 | 0,97 | 0,96 | 0,96 | 0,96* |
-<!-- /tableau -->
 
-Note : la définition des indicateurs est celle des PAP, le ratio correspondant aux frais de gestion pour 100 € de pension. * Il s‘agit des cibles fixées par le PAP. Pour le régime des mines, les cibles de coûts de gestion ne sont pas fixées dans le PAP, la signature de la COG 2025-2027 ne devant être effective qu’au premier trimestre 2026. Source : PAP 2026
+- **Note** : la définition des indicateurs est celle des PAP, le ratio correspondant aux frais de gestion pour 100 € de pension. * Il s‘agit des cibles fixées par le PAP. Pour le régime des mines, les cibles de coûts de gestion ne sont pas fixées dans le PAP, la signature de la COG 2025-2027 ne devant être effective qu’au premier trimestre 2026. Source : PAP 2026
+<!-- /tableau -->
 
 L’atteinte des objectifs de coûts de gestion est retracée dans les bilans des conventions d’objectifs et de gestion de chaque régime. Le bilan 2025 de la COG du régime de la SNCF ne sera disponible qu’au début du second semestre 2026. Celui du régime de la RATP fait état d’une baisse des coûts de gestion par rapport au début de la COG, mais d’un dépassement de l’objectif 2025 (0,37 % au lieu de 0,36 %), notamment lié à la nouvelle classification des salariés relevant de l’union des caisses nationales de sécurité sociale (UCANSS). S’agissant du régime des mines, le bilan de la COG 2022-2024 montre que le régime a atteint son objectif d’économies concernant les coûts de gestion ; le bilan 2025 n’est pas disponible, la signature de la COG suivante ayant été reportée à 2026.
 
@@ -1244,10 +1210,8 @@ ANNEXES
 
 51
 
-##### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2024
-
 <!-- tableau id=p051-t161 pages=51-52 -->
-Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2024
+- **Titre** : Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2024
 
 | N° | Libellé de la recommandation | Observation de l’administration | Observation de la Cour | Appréciation du degré de mise en œuvre |
 | --- | --- | --- | --- | --- |

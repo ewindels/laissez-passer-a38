@@ -138,10 +138,8 @@ Récapitulation des crédits 8
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p012-t255 pages=12 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 |  | Titre 2 Dépenses de personnel | FDC et ADP attendus en 2016 |
 | --- | --- | --- |
@@ -149,10 +147,8 @@ Récapitulation des crédits 8
 | Total | 11 445 751 |  |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p012-t383 pages=12 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 |  | Titre 2 Dépenses de personnel | FDC et ADP attendus en 2016 |
 | --- | --- | --- |
@@ -188,10 +184,8 @@ Total
 <!-- p. 14 -->
 <!-- entete-page: 14 Provision relative aux rémunérations publiques Programme n° 551 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p014-t237 pages=14 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Demandées pour 2016 | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Demandés pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -205,10 +199,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p015-t224 pages=15 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -220,10 +212,8 @@ La dotation « Provision relative aux rémunérations publiques » vise à perme
 
 En PLF pour 2016, le montant de la dotation est fixé à 11,4 M€ en autorisations d’engagement et en crédits de paiement, au titre de l’accompagnement indemnitaire de la réforme territoriale, prévu par le décret n° 2015-1120 du 4 septembre 2015 relatif aux mesures d’accompagnement indemnitaire des réorganisations de service liées à la nouvelle organisation territoriale de l’État. Ces crédits ont vocation à être répartis en gestion par arrêté entre les programmes concernés par cette réforme (périmètre Administration territoriale de l’État), au profit de leurs agents dont le poste est supprimé ou déplacé. Les opérations de restructuration ouvrant droit au bénéfice de la prime d’accompagnement de la réorganisation régionale de l’État (PARRE) et du complément à la mobilité du conjoint seront listés par arrêté interministériel pris en application de l’article 1er du décret n° 2015-1120 du 4 septembre 2015.
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p015-t544 pages=15 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | AE = CP |
 | --- | --- |
@@ -256,10 +246,8 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p018-t255 pages=18 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 |  | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2016 |
 | --- | --- | --- |
@@ -267,10 +255,8 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 | Total | 329 000 000 |  |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p018-t383 pages=18 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 |  | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus en 2016 |
 | --- | --- | --- |
@@ -283,10 +269,8 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p019-t255 pages=19 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 |  | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2015 |
 | --- | --- | --- |
@@ -294,10 +278,8 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 | Total | 314 418 296 |  |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p019-t383 pages=19 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 |  | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2015 |
 | --- | --- | --- |
@@ -308,10 +290,8 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 <!-- p. 20 -->
 <!-- entete-page: 20 Dépenses accidentelles et imprévisibles Programme n° 552 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p020-t237 pages=20 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Demandées pour 2016 | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Demandés pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -325,10 +305,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p021-t224 pages=21 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |

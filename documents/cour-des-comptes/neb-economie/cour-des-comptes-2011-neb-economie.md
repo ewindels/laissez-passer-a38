@@ -218,10 +218,8 @@ Le programme 305-Stratégie économique et fiscale a vocation à aider l’exéc
 
 ### A - APERCU GENERAL DE L’EXECUTION DES
 
-### CREDITS DE LA MISSION EN 2011
-
 <!-- tableau id=p014-t458 pages=14 -->
-CREDITS DE LA MISSION EN 2011
+- **Titre** : CREDITS DE LA MISSION EN 2011
 
 | Programmes | + | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › LFI | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › Crédits ouverts (a) | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |

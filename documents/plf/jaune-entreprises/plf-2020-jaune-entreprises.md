@@ -121,10 +121,8 @@ Le présent chapitre décrit, ministère par ministère, les actions menées en 
 
 Les crédits explicitement et exclusivement destinés aux PME sont distingués de ceux s’adressant à un public plus large, qui comprend les PME, mais sans qu’il soit possible de les isoler.
 
-#### RÉCAPITULATION DES CRÉDITS BUDGÉTAIRES
-
 <!-- tableau id=p007-t217 pages=7 -->
-RÉCAPITULATION DES CRÉDITS BUDGÉTAIRES
+- **Titre** : RÉCAPITULATION DES CRÉDITS BUDGÉTAIRES
 
 | En M€ | + | Exécution 2018 | Exécution 2018 › CP | LFI 2019 | LFI 2019 › AE | LFI 2019 | LFI 2019 › CP | PLF 2020 | PLF 2020 › AE | PLF 2020 | PLF 2020 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -166,8 +164,6 @@ Exécution 2018 LFI 2019 PLF 2020
 AE CP AE CP AE CP
 
 <!-- tableau id=p008-t202 pages=8 -->
-
-
 | AGRICULTURE, AGROALIMENTAIRE ET FORÊT | + |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 149 - Economie et développement durable des entreprises agricoles, agroalimentaires et forestières | 31,70 |  | 25,16 |  | 27,95 |  | 23,35 |  | 26,35 |  | 21,35 |  |
@@ -235,7 +231,7 @@ Exécution 2018 LFI 2019 PLF 2020
 AE CP AE CP AE CP
 
 <!-- tableau id=p011-t193 pages=11 -->
-MINISTERE DE LA COHÉSION DES TERRITOIRES ET DES RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
+- **Titre** : MINISTERE DE LA COHÉSION DES TERRITOIRES ET DES RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
 
 | Mission Politique des territoires | Mission Politique des territoires | Mission Politique des territoires | Mission Politique des territoires | Mission Politique des territoires | Mission Politique des territoires | Mission Politique des territoires |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -300,7 +296,7 @@ Exécution 2018 LFI 2019 PLF 2020
 En M€
 
 <!-- tableau id=p013-t174 pages=13 -->
-AE CP AE CP AE CP
+- **Titre** : AE CP AE CP AE CP
 
 | TRANSITION ECOLOGIQUE ET SOLIDAIRE | TRANSITION ECOLOGIQUE ET SOLIDAIRE | TRANSITION ECOLOGIQUE ET SOLIDAIRE | TRANSITION ECOLOGIQUE ET SOLIDAIRE | TRANSITION ECOLOGIQUE ET SOLIDAIRE | TRANSITION ECOLOGIQUE ET SOLIDAIRE | TRANSITION ECOLOGIQUE ET SOLIDAIRE |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -535,14 +531,14 @@ On notera toutefois que le crédit paraît d’autant plus facile à obtenir que
 | › | Crédit d’investissement | 95 | 95 | 95 |
 | › ETI | Crédit de trésorerie | 91 | 92 | 89 |
 | › | Crédit d’investissement | 94 | 97 | 99 |
-<!-- /tableau -->
 
-Source : Banque de France, enquêtes trimestrielles auprès des entreprises sur leur accès au financement bancaire.
+- **Source** : Banque de France, enquêtes trimestrielles auprès des entreprises sur leur accès au financement bancaire.
+<!-- /tableau -->
 
 L’évolution des encours de crédits bancaires publiés par la Banque de France montre que la croissance du crédit aux PME se poursuit. A fin mars 2019, les crédits mobilisés par les PME atteignent 428,5 Md€, en augmentation de 6,7 % sur un an.
 
 <!-- tableau id=p020-t323 pages=20 -->
-Encours de crédits aux PME*
+- **Titre** : Encours de crédits aux PME*
 
 |  | Déc-17 | Mars-18 | Juin-18 | Sept-18 | Déc-18 | Mars-19 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -659,7 +655,7 @@ Ainsi, les aides individuelles à l’innovation financées par l’État se son
 - la participation française au programme Eurostars, qui soutient les partenariats européens des PME à forte intensité de recherche et d’innovation, orientés vers le marché et à fort potentiel de croissance.
 
 <!-- tableau id=p023-t650 pages=23 -->
-Une fois les coefficients multiplicateurs appliqués, l’évolution en montant des aides depuis 2009 par type de financeur est la suivante :
+- **Titre** : Une fois les coefficients multiplicateurs appliqués, l’évolution en montant des aides depuis 2009 par type de financeur est la suivante :
 
 | Financeur – en M€ | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -695,7 +691,7 @@ La loi de finances pour 2017 a prorogé le dispositif de trois ans, jusqu’au 3
 Le coût de la compensation par l’État, effectué à partir du programme 192, des cotisations sociales exonérées est en croissance. Depuis sa mise en place en 2004, le régime de la JEI connaît, en effet, un véritable succès : le nombre d’entreprises bénéficiaires est ainsi passé de 1 300 à sa création à 3 800 en 2018.
 
 <!-- tableau id=p024-t596 pages=24 -->
-Exonérations de cotisations sociales pour les projets de JEI (en M€)* :
+- **Titre** : Exonérations de cotisations sociales pour les projets de JEI (en M€)* :
 
 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019** |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -808,7 +804,7 @@ Exécution 2018 LFI 2019 PLF 2020
 AE CP AE CP AE CP
 
 <!-- tableau id=p029-t182 pages=29 -->
-ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE
+- **Titre** : ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE
 
 | Mission Recherche et enseignement supérieur | Mission Recherche et enseignement supérieur | Mission Recherche et enseignement supérieur | Mission Recherche et enseignement supérieur | Mission Recherche et enseignement supérieur | Mission Recherche et enseignement supérieur | Mission Recherche et enseignement supérieur |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -914,7 +910,7 @@ Exécution 2018 LFI 2019 PLF 2020
 AE CP AE CP AE CP
 
 <!-- tableau id=p032-t177 pages=32 -->
-TRAVAIL, EMPLOI, FORMATION PROFESSIONNELLE ET DIALOGUE SOCIAL
+- **Titre** : TRAVAIL, EMPLOI, FORMATION PROFESSIONNELLE ET DIALOGUE SOCIAL
 
 | Mission Travail et emploi | Mission Travail et emploi | Mission Travail et emploi | Mission Travail et emploi | Mission Travail et emploi | Mission Travail et emploi | Mission Travail et emploi |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1126,10 +1122,8 @@ Le fonds est doté d’une enveloppe d’environ 2,1 M € en gestion 2019 (1,8 
 <!-- p. 39 -->
 <!-- entete-page: PLF 2020 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 39 -->
 
-### SOLIDARITÉS ET SANTÉ
-
 <!-- tableau id=p039-t154 pages=39 -->
-SOLIDARITÉS ET SANTÉ
+- **Titre** : SOLIDARITÉS ET SANTÉ
 
 |  |  | Exécution 2018 | Exécution 2018 › AE | Exécution 2018 › CP | LFI 2019 | LFI 2019 › AE | LFI 2019 › CP | PLF 2020 | PLF 2020 › AE | PLF 2020 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1162,10 +1156,8 @@ Au niveau local, les associations soutenues sont adhérentes de réseaux nationa
 <!-- p. 40 -->
 <!-- entete-page: 40 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2020 -->
 
-### ARMÉES
-
 <!-- tableau id=p040-t158 pages=40 -->
-ARMÉES
+- **Titre** : ARMÉES
 
 |  |  | Exécution 2018 | Exécution 2018 › AE | Exécution 2018 | Exécution 2018 › CP | LFI 2019 | LFI 2019 › AE | LFI 2019 | LFI 2019 › CP | PLF 2020 | PLF 2020 › AE | PLF 2020 | PLF 2020 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1495,7 +1487,7 @@ Ce plafond est appelé à diminuer de nouveau de 100 M€ en 2021 puis en 2022 p
 (en M€) 2013 2014 2015 2016 2017
 
 <!-- tableau id=p053-t196 pages=53 -->
-Total des dépenses 3 608 3 509 3 217 2 787 2 685
+- **Titre** : Total des dépenses 3 608 3 509 3 217 2 787 2 685
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1513,7 +1505,7 @@ En application des dispositions de l’article 1600 du code général des impôt
 Les frais de personnel représentent 1,3 Md€, soit la moitié des dépenses de fonctionnement.
 
 <!-- tableau id=p053-t432 pages=53 -->
-L’ensemble des chambres du réseau des CCI a dégagé en 2017 un résultat net de 148 M€.
+- **Titre** : L’ensemble des chambres du réseau des CCI a dégagé en 2017 un résultat net de 148 M€.
 
 | en M€ | Exploitation | Financier | Exceptionnel | Impôts sur les sociétés | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1594,7 +1586,7 @@ La structure du budget de chaque composante du réseau est particulière : ainsi
 <!-- entete-page: 56 Effort financier de l’État en faveur des petites et moyennes entreprises AUTRES TYPES DE CONCOURS PLF 2020 -->
 
 <!-- tableau id=p056-t140 pages=56 -->
-Budget consolidé du réseau des chambres de métiers et de l’artisanat (années 2007 à 2017)
+- **Titre** : Budget consolidé du réseau des chambres de métiers et de l’artisanat (années 2007 à 2017)
 
 | (en M€) | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1623,9 +1615,9 @@ Budget consolidé du réseau des chambres de métiers et de l’artisanat (anné
 | FAF national ou |  |  |  |  |  |  |  |  |  |  |  |
 | FAFCEA (11) |  |  |  |  |  |  |  |  |  |  |  |
 | -dont redev. RM | 22,14 | 23,23 | 18,80 | 18,27 | 15,99 | 18,6 | 17,58 | 17,38 | 17,34 | 18,3 | 17,9 |
-<!-- /tableau -->
 
-Sources : Données des budgets exécutés déclarées par les établissements du réseau des CMA. Pour la taxe pour frais de chambres de métiers et les cotisations FAFCEA : données DGFIP.
+- **Source** : Données des budgets exécutés déclarées par les établissements du réseau des CMA. Pour la taxe pour frais de chambres de métiers et les cotisations FAFCEA : données DGFIP.
+<!-- /tableau -->
 
 [^8]: 8 La loi consulaire n° 2010-853 du 23 juillet 2010 a créé à compter du 1er janvier 2011 les CMAR (chambres de métiers et de l’artisanat de région). Les données consolidées de la CMAR de Mayotte sont jointes sur cette ligne.
 
@@ -1712,10 +1704,8 @@ Les taxes fiscales affectées collectées par les CTI et CPDE sont toutes plafon
 <!-- p. 59 -->
 <!-- entete-page: PLF 2020 Effort financier de l’État en faveur des petites et moyennes entreprises AUTRES TYPES DE CONCOURS 59 -->
 
-#### Montants des taxes collectées et reversés
-
 <!-- tableau id=p059-t140 pages=59 -->
-Montants des taxes collectées et reversés
+- **Titre** : Montants des taxes collectées et reversés
 
 | T axes (en M €) | C o llecté 2017 (co nservé après plafo nnement) | R eversé 2017 (écrètement) | C o llecté 2018 (co nservé après plafo nnement) | R eversé 2018 (écrètement) | P lafo nds 2019 |
 | --- | --- | --- | --- | --- | --- |

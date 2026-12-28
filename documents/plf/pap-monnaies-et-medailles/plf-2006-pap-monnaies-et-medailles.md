@@ -73,7 +73,6 @@ Les prévisions de fonds de concours pour 2005, rattachées en exécution selon 
 L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le site Internet du ministère de l’économie, des finances et de l’industrie : http://www.minefi.gouv.fr
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 ## Table des matières
 
@@ -98,12 +97,9 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 <!-- p. 5 -->
 <!-- entete-page: PLF 2006 Mission : Monnaies et médailles -->
-<!-- pied-page: 5 -->
-
-# Tableau d’équilibre
 
 <!-- tableau id=p005-t150 pages=5 -->
-Tableau d’équilibre
+- **Titre** : Tableau d’équilibre
 
 | Dépenses |  | Recettes |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -153,10 +149,8 @@ Tableau d’équilibre
 
 ### Évaluation des recettes
 
-#### Section des opérations courantes
-
 <!-- tableau id=p008-t159 pages=8 -->
-Section des opérations courantes
+- **Titre** : Section des opérations courantes
 
 | Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | Numéro des lignes et désignation des recettes | 2005 | 2005 | 2006 | Différence entre 2006 et 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -173,10 +167,8 @@ Section des opérations courantes
 |  | Totaux recettes de fonctionnement |  |  | 97.822.614 | 92.504.614 | -5.318.000 |
 <!-- /tableau -->
 
-#### Section des opérations en capital
-
 <!-- tableau id=p008-t373 pages=8 -->
-Section des opérations en capital
+- **Titre** : Section des opérations en capital
 
 | Numéro des lignes et désignation des recettes | + | 2005 | 2005 | 2006 | Différence entre 2006 et 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -273,10 +265,8 @@ La recette attendue au titre du remboursement des prêts consentis dans le cadre
 <!-- p. 12 -->
 <!-- entete-page: PLF 2006 Mission : Monnaies et médailles -->
 
-### Récapitulation des crédits et des emplois par programme
-
 <!-- tableau id=p012-t153 pages=12 -->
-Récapitulation des crédits et des emplois par programme
+- **Titre** : Récapitulation des crédits et des emplois par programme
 
 | Programme |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- |
@@ -285,10 +275,8 @@ Récapitulation des crédits et des emplois par programme
 | Totaux hors résultat d’exploitation et hors variation du fonds de roulement | 112.854.614 |  | 112.654.614 |  | 659 |
 <!-- /tableau -->
 
-### Récapitulation des crédits par section et programme
-
 <!-- tableau id=p012-t327 pages=12 -->
-Récapitulation des crédits par section et programme
+- **Titre** : Récapitulation des crédits par section et programme
 
 | Section / programme › Section des opérations courantes | Autorisations d’engagement pour 2006 | Crédits de paiement pour 2006 |
 | --- | --- | --- |
@@ -305,14 +293,11 @@ Récapitulation des crédits par section et programme
 
 <!-- p. 14 -->
 <!-- entete-page: PLF 2006 Mission : Monnaies et médailles -->
-<!-- pied-page: 14 -->
 
 ### Récapitulation des crédits par programme et action
 
-###### Section des opérations courantes
-
 <!-- tableau id=p014-t182 pages=14 -->
-Section des opérations courantes
+- **Titre** : Section des opérations courantes
 
 | Numéro et intitulé du programme ou de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -335,12 +320,9 @@ Section des opérations courantes
 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2006 Mission : Monnaies et médailles -->
-<!-- pied-page: 15 -->
-
-###### Section des opérations en capital
 
 <!-- tableau id=p015-t181 pages=15 -->
-Section des opérations en capital
+- **Titre** : Section des opérations en capital
 
 | Numéro et intitulé du programme ou de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -359,14 +341,11 @@ Section des opérations en capital
 
 <!-- p. 16 -->
 <!-- entete-page: PLF 2006 Mission : Monnaies et médailles -->
-<!-- pied-page: 16 -->
 
 ### Présentation des crédits selon la nomenclature comptable
 
-###### Section des opérations courantes
-
 <!-- tableau id=p016-t193 pages=16 -->
-Section des opérations courantes
+- **Titre** : Section des opérations courantes
 
 | Numéro et intitulé du compte ou du sous-compte | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -386,12 +365,9 @@ Section des opérations courantes
 
 <!-- p. 17 -->
 <!-- entete-page: PLF 2006 Mission : Monnaies et médailles -->
-<!-- pied-page: 17 -->
-
-###### Section des opérations en capital
 
 <!-- tableau id=p017-t192 pages=17 -->
-Section des opérations en capital
+- **Titre** : Section des opérations en capital
 
 | Numéro et intitulé du compte ou du sous-compte | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -406,7 +382,6 @@ Section des opérations en capital
 
 <!-- p. 19 -->
 <!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
-<!-- pied-page: 19 -->
 
 # Programme 631 :
 
@@ -414,16 +389,13 @@ Section des opérations en capital
 
 <!-- p. 20 -->
 <!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
-<!-- pied-page: 20 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p020-t248 pages=20 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions de fonds de concours |
 | --- | --- | --- | --- | --- |
@@ -437,10 +409,8 @@ Autorisations d’engagement
 | Totaux hors résultat d’exploitation et variation du fonds de roulement | 41.354.614 | 7.705.000 | 49.059.614 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p020-t500 pages=20 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions de fonds de concours |
 | --- | --- | --- | --- | --- |
@@ -456,16 +426,13 @@ Crédits de paiement
 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
-<!-- pied-page: 21 -->
 
 #### Présentation des crédits, par action et compte,
 
 #### du PLF 2006, de la LFI 2005 et de l’exécution 2004
 
-#### Action n° 01 : Frappe des monnaies métalliques en euros pour la métropole et les départements d’outre-mer
-
 <!-- tableau id=p021-t226 pages=21 -->
-Action n° 01 : Frappe des monnaies métalliques en euros pour la métropole et les départements d’outre-mer
+- **Titre** : Action n° 01 : Frappe des monnaies métalliques en euros pour la métropole et les départements d’outre-mer
 
 |  |  | Exécution 2004 › Autorisations | Exécution 2004 › Crédits de | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de | PLF 2006 › Autorisations | PLF 2006 | PLF 2006 › Crédits de |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -498,12 +465,9 @@ Action n° 01 : Frappe des monnaies métalliques en euros pour la métropole et 
 
 <!-- p. 22 -->
 <!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
-<!-- pied-page: 22 -->
-
-#### Action n° 02 : Frappe des monnaies métalliques pour les autres collectivités d’outre-mer
 
 <!-- tableau id=p022-t134 pages=22 -->
-Action n° 02 : Frappe des monnaies métalliques pour les autres collectivités d’outre-mer
+- **Titre** : Action n° 02 : Frappe des monnaies métalliques pour les autres collectivités d’outre-mer
 
 |  |  | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de | PLF 2006 › Autorisations | PLF 2006 | PLF 2006 › Crédits de |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -532,12 +496,9 @@ Action n° 02 : Frappe des monnaies métalliques pour les autres collectivités 
 
 <!-- p. 23 -->
 <!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
-<!-- pied-page: 23 -->
-
-#### Action n° 03 : Fabrication de flans utilisés pour la frappe de certaines monnaies
 
 <!-- tableau id=p023-t133 pages=23 -->
-Action n° 03 : Fabrication de flans utilisés pour la frappe de certaines monnaies
+- **Titre** : Action n° 03 : Fabrication de flans utilisés pour la frappe de certaines monnaies
 
 |  | Exécution 2004 | LFI 2005 | PLF 2006 |
 | --- | --- | --- | --- |
@@ -549,12 +510,9 @@ Action n° 03 : Fabrication de flans utilisés pour la frappe de certaines monna
 
 <!-- p. 24 -->
 <!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
-<!-- pied-page: 24 -->
-
-#### Action n° 04 : Prestations de services liées à l’activité monétaire
 
 <!-- tableau id=p024-t134 pages=24 -->
-Action n° 04 : Prestations de services liées à l’activité monétaire
+- **Titre** : Action n° 04 : Prestations de services liées à l’activité monétaire
 
 |  |  | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de | PLF 2006 › Autorisations | PLF 2006 | PLF 2006 › Crédits de |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -584,12 +542,9 @@ Action n° 04 : Prestations de services liées à l’activité monétaire
 
 <!-- p. 25 -->
 <!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
-<!-- pied-page: 25 -->
-
-#### Action n° 05 : Lutte contre la contrefaçon
 
 <!-- tableau id=p025-t134 pages=25 -->
-Action n° 05 : Lutte contre la contrefaçon
+- **Titre** : Action n° 05 : Lutte contre la contrefaçon
 
 |  |  | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de | PLF 2006 › Autorisations | PLF 2006 | PLF 2006 › Crédits de |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -612,12 +567,9 @@ Action n° 05 : Lutte contre la contrefaçon
 
 <!-- p. 26 -->
 <!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
-<!-- pied-page: 26 -->
-
-#### Action n° 06 : Fabrication d’instruments de marque et de garantie
 
 <!-- tableau id=p026-t134 pages=26 -->
-Action n° 06 : Fabrication d’instruments de marque et de garantie
+- **Titre** : Action n° 06 : Fabrication d’instruments de marque et de garantie
 
 |  |  | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de | PLF 2006 › Autorisations | PLF 2006 | PLF 2006 › Crédits de |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -641,12 +593,9 @@ Action n° 06 : Fabrication d’instruments de marque et de garantie
 
 <!-- p. 27 -->
 <!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
-<!-- pied-page: 27 -->
-
-#### Action n° 07 : Conservation des collections du musée et présentations au public
 
 <!-- tableau id=p027-t134 pages=27 -->
-Action n° 07 : Conservation des collections du musée et présentations au public
+- **Titre** : Action n° 07 : Conservation des collections du musée et présentations au public
 
 |  |  | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de | PLF 2006 › Autorisations | PLF 2006 | PLF 2006 › Crédits de |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -670,12 +619,9 @@ Action n° 07 : Conservation des collections du musée et présentations au publ
 
 <!-- p. 28 -->
 <!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
-<!-- pied-page: 28 -->
-
-#### Action n° 08 : Gestion du patrimoine et entretien de l’Hôtel de la monnaie
 
 <!-- tableau id=p028-t134 pages=28 -->
-Action n° 08 : Gestion du patrimoine et entretien de l’Hôtel de la monnaie
+- **Titre** : Action n° 08 : Gestion du patrimoine et entretien de l’Hôtel de la monnaie
 
 |  |  | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de | PLF 2006 › Autorisations | PLF 2006 | PLF 2006 › Crédits de |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -705,14 +651,11 @@ Action n° 08 : Gestion du patrimoine et entretien de l’Hôtel de la monnaie
 
 <!-- p. 29 -->
 <!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
-<!-- pied-page: 29 -->
 
 #### Présentation des crédits selon la nomenclature comptable
 
-###### Section des opérations courantes
-
 <!-- tableau id=p029-t192 pages=29 -->
-Section des opérations courantes
+- **Titre** : Section des opérations courantes
 
 | Nature de dépenses | Autorisations d’engagement › Exécution › 2004 | Autorisations d’engagement | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Exécution › 2004 | Crédits de paiement | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement | Crédits de paiement › Demandés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -733,12 +676,9 @@ Section des opérations courantes
 
 <!-- p. 30 -->
 <!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
-<!-- pied-page: 30 -->
-
-###### Section des opérations en capital
 
 <!-- tableau id=p030-t182 pages=30 -->
-Section des opérations en capital
+- **Titre** : Section des opérations en capital
 
 | Nature de dépenses | Autorisations d’engagement › Exécution › 2004 | Autorisations d’engagement | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Exécution › 2004 | Crédits de paiement | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement | Crédits de paiement › Demandés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -751,14 +691,11 @@ Section des opérations en capital
 
 <!-- p. 31 -->
 <!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
-<!-- pied-page: 31 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p031-t222 pages=31 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -793,7 +730,6 @@ Action n°08 (8,75%)
 
 <!-- p. 32 -->
 <!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
-<!-- pied-page: 32 -->
 
 ### Présentation du programme
 
@@ -859,7 +795,6 @@ Sur la base d’un programme de frappe établi chaque année en fonction de l’
 
 <!-- p. 33 -->
 <!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
-<!-- pied-page: 33 -->
 
 Une fois le cycle de fabrication achevé, la « délivrance » des pièces de monnaie constitue l’acte juridique par lequel la direction des Monnaies et médailles transfère à la direction générale du Trésor et de la politique économique la propriété desdites pièces. Cette facturation des pièces « délivrées » est assise sur les prix de cession déterminés en concertation avec la DGTPE pour chaque coupure sur la base des résultats de la comptabilité analytique de l’établissement monétaire.
 
@@ -915,7 +850,6 @@ Cette action est organisée principalement à la demande de la direction génér
 
 <!-- p. 34 -->
 <!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
-<!-- pied-page: 34 -->
 
 ###### Description des bénéficiaires de l’action
 
@@ -975,7 +909,6 @@ Les collections conservées au sein du musée de la Monnaie sont constituées, p
 
 <!-- p. 35 -->
 <!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
-<!-- pied-page: 35 -->
 
 ###### Les archives monétaires de la Monnaie et la bibliothèque
 
@@ -1027,7 +960,6 @@ Dans le cadre de la modernisation de la direction des monnaies et médailles, la
 
 <!-- p. 36 -->
 <!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
-<!-- pied-page: 36 -->
 
 Accompagnant ces évolutions fondamentales, les orientations stratégiques du programme s’articulent principalement autour des deux composantes de l’activité régalienne de la direction :
 
@@ -1047,10 +979,8 @@ La direction des Monnaies et médailles attache un intérêt tout particulier à
 
 Aussi, s’est-elle attachée depuis plusieurs années à développer la qualité de ses productions qu’elle souhaite évaluer à l’aune des délais de fabrication, dont le respect constitue un élément primordial d’appréciation de la qualité du service rendu.
 
-###### Indicateur n° 1 : Taux de respect des délais de fabrication
-
 <!-- tableau id=p036-t334 pages=36 -->
-Indicateur n° 1 : Taux de respect des délais de fabrication
+- **Titre** : Indicateur n° 1 : Taux de respect des délais de fabrication
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1071,10 +1001,8 @@ Cette qualité de gestion peut s’apprécier, notamment par une diminution des 
 
 Dès lors, la direction des Monnaies et médailles attache un intérêt tout particulier à la réduction du stock de produits finis au regard du carnet de commande et souhaite suivre, via cet indicateur, décliné en deux sous indicateurs par nature de production, l’amélioration de la gestion de sa production.
 
-###### Indicateur n° 1 : Stocks de produits finis par rapport au carnet de commande
-
 <!-- tableau id=p036-t618 pages=36 -->
-Indicateur n° 1 : Stocks de produits finis par rapport au carnet de commande
+- **Titre** : Indicateur n° 1 : Stocks de produits finis par rapport au carnet de commande
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1090,7 +1018,6 @@ Source des données : Monnaie de Paris, outil de gestion de production assistée
 
 <!-- p. 37 -->
 <!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
-<!-- pied-page: 37 -->
 
 ###### Objectif n° 3 (du point de vue du citoyen) : Lutter contre la contrefaçon.
 
@@ -1100,10 +1027,8 @@ Dans ce cadre, la direction des Monnaies et médailles centralise la réception 
 
 L’évolution du volume de ces envois pour analyse permet d’apprécier l’évolution du nombre de pièces de contrefaçon détectées et donc partiellement l’évolution du nombre de ces produits en circulation.
 
-###### Indicateur n° 1 : Nombre total de pièces soumises au contrôle de la direction des Monnaies et médailles
-
 <!-- tableau id=p037-t234 pages=37 -->
-Indicateur n° 1 : Nombre total de pièces soumises au contrôle de la direction des Monnaies et médailles
+- **Titre** : Indicateur n° 1 : Nombre total de pièces soumises au contrôle de la direction des Monnaies et médailles
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1122,10 +1047,8 @@ Garante de l’utilisation des deniers publics, la direction des Monnaies et mé
 
 Cette optimisation des coûts est appréciée par l’évolution du chiffre d’affaires dégagé par l’activité régalienne de la direction, dans le domaine de la frappe de monnaies métalliques en euros destinées à la métropole et aux départements d’outre-mer, rapportée aux effectifs mis en œuvre pour en assurer la production.
 
-###### Indicateur n° 1 : Chiffre d’affaires/effectifs
-
 <!-- tableau id=p037-t470 pages=37 -->
-Indicateur n° 1 : Chiffre d’affaires/effectifs
+- **Titre** : Indicateur n° 1 : Chiffre d’affaires/effectifs
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1140,16 +1063,13 @@ Source des données : Monnaie de Paris, comptabilité analytique.
 
 <!-- p. 38 -->
 <!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
-<!-- pied-page: 38 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p038-t240 pages=38 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 | N° et intitulé de l’action | Autorisations d’engagement › Dépenses de Autres dépenses personnel |  |  | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de Autres dépenses personnels |  |  | Crédits de paiement › Total | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1168,10 +1088,8 @@ Source des données : Monnaie de Paris, comptabilité analytique.
 
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
-#### Emplois exprimés en ETPT et répartis par catégorie
-
 <!-- tableau id=p038-t593 pages=38 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | + | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1181,12 +1099,11 @@ Emplois exprimés en ETPT et répartis par catégorie
 | Catégorie C |  |  | 226 | 221 | -5 | 12.850.904 |
 |  | Total |  | 282 | 282 | 0 | 17.580.850 |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
 
 <!-- p. 39 -->
 <!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
-<!-- pied-page: 39 -->
 
 ##### Éléments sur les effets de structure
 
@@ -1200,10 +1117,8 @@ Les personnels du programme sont gérés en fonction de leurs différents statut
 
 - les ouvriers et les contractuels répartis dans les catégories A, B et C.
 
-##### LES HYPOTHÈSES DE SORTIES
-
 <!-- tableau id=p039-t301 pages=39 -->
-LES HYPOTHÈSES DE SORTIES
+- **Titre** : LES HYPOTHÈSES DE SORTIES
 
 |  | Cat. A + | Cat A | Cat B | Cat C |
 | --- | --- | --- | --- | --- |
@@ -1215,10 +1130,8 @@ LES HYPOTHÈSES DE SORTIES
 
 Au total, les flux de sortie sont donc estimés à 6 (1 fonctionnaire technique de catégorie B et 5 ouvriers de catégorie C).
 
-##### LES HYPOTHÈSES D’ENTREES
-
 <!-- tableau id=p039-t479 pages=39 -->
-LES HYPOTHÈSES D’ENTREES
+- **Titre** : LES HYPOTHÈSES D’ENTREES
 
 |  | Cat. A + | Cat A | Cat B | Cat C |
 | --- | --- | --- | --- | --- |
@@ -1230,7 +1143,7 @@ LES HYPOTHÈSES D’ENTREES
 Au total, les flux d’entrée sont donc estimés à 6 (5 fonctionnaires techniques en provenance du programme « activités commerciales » et 1 agent contractuel).
 
 <!-- tableau id=p039-t649 pages=39 -->
-Les coûts moyens d’entrées et de sorties en année pleine sont estimés comme suit :
+- **Titre** : Les coûts moyens d’entrées et de sorties en année pleine sont estimés comme suit :
 
 |  | Coût moyen d’entrée | Coût moyen de sortie |
 | --- | --- | --- |
@@ -1243,7 +1156,6 @@ Un autre effet de structure a un impact sur l’évolution de la masse salariale
 
 <!-- p. 40 -->
 <!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
-<!-- pied-page: 40 -->
 
 Ainsi la part du GVT positif liée aux avancements d’échelon des agents présents deux années consécutives, est estimé à 0,83 % pour les fonctionnaires techniques et 0,51% pour les ouvriers. L’évolution de la rémunération des agents contractuels étant essentiellement liée aux primes d’atteinte d’objectif, par nature fluctuantes, le GVT n’est pas une notion aisément applicable à cette population.
 
@@ -1265,10 +1177,8 @@ Le PLF 2006 intègre :
 
 - et 5 295 € au titre de l’allocation temporaire d’invalidité. Il n’est pas prévu en 2006 de mesures catégorielles, statutaires et indemnitaires.
 
-##### Effectifs et activité des services
-
 <!-- tableau id=p040-t403 pages=40 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 |  | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action |  |
 | --- | --- | --- | --- |
@@ -1305,7 +1215,6 @@ Les crédits permettent la mise en œuvre de prestations interministérielles à
 
 <!-- p. 41 -->
 <!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
-<!-- pied-page: 41 -->
 
 - allocations à personnes handicapées ;
 
@@ -1355,7 +1264,6 @@ Cette organisation de la comptabilité analytique, liée à la nature industriel
 
 <!-- p. 42 -->
 <!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
-<!-- pied-page: 42 -->
 
 ###### Principales hypothèses transversales d’évolution par natures de charge
 
@@ -1375,10 +1283,8 @@ Le montant des amortissements est la somme des amortissements linéaires des imm
 
 Les investissements 2006 portent sur des immobilisations utilisables sur plusieurs actions au sein d’un même programme. Leurs montants ont donc été déterminés par programme puis répartis par action en fonction de leur dotation aux amortissements. Les investissements seront détaillés sur l’action où leur impact est majeur.
 
-###### PROGRAMME REGALIEN
-
 <!-- tableau id=p042-t382 pages=42 -->
-PROGRAMME REGALIEN
+- **Titre** : PROGRAMME REGALIEN
 
 | Type d’investissement | AE | CP |
 | --- | --- | --- |
@@ -1395,7 +1301,6 @@ PROGRAMME REGALIEN
 
 <!-- p. 43 -->
 <!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
-<!-- pied-page: 43 -->
 
 ###### VARIATIONS DE STOCKS
 
@@ -1420,7 +1325,7 @@ PROGRAMME REGALIEN
 <!-- /tableau -->
 
 <!-- tableau id=p043-t342 pages=43 -->
-VARIATION DES STOCKS – Opérations en capital
+- **Titre** : VARIATION DES STOCKS – Opérations en capital
 
 | 83 - Dépenses | 83 - Dépenses | 93 - Recettes | 93 - Recettes |
 | --- | --- | --- | --- |
@@ -1436,10 +1341,8 @@ Ces montants ont été déterminés par programme puis répartis par action en f
 
 ##### Action n° 01 : Frappe des monnaies métalliques en euros pour la métropole et les départements d’outre- mer
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p043-t620 pages=43 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors dépenses de personnel | Total |
 | --- | --- | --- |
@@ -1449,12 +1352,9 @@ Crédits demandés pour 2006
 
 <!-- p. 44 -->
 <!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
-<!-- pied-page: 44 -->
-
-##### Ventilation des effectifs
 
 <!-- tableau id=p044-t110 pages=44 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 |  | ETPT |
 | --- | --- |
@@ -1476,7 +1376,7 @@ L’augmentation des frais de personnel (+14%) doit être rapportée à l’évo
 ###### Achats
 
 <!-- tableau id=p044-t381 pages=44 -->
-Crédits prévus
+- **Titre** : Crédits prévus
 
 |  |  |
 | --- | --- |
@@ -1501,7 +1401,7 @@ Achats issus des répartitions de la comptabilité analytique : 700 000 €.
 ###### Variation de stocks
 
 <!-- tableau id=p044-t599 pages=44 -->
-Crédits prévus
+- **Titre** : Crédits prévus
 
 |  |  |
 | --- | --- |
@@ -1514,7 +1414,7 @@ Cf. § « variations de stocks », en tête du chapitre « programme 631 – Act
 ###### Autres charges externes
 
 <!-- tableau id=p044-t709 pages=44 -->
-Crédits prévus
+- **Titre** : Crédits prévus
 
 |  |  |
 | --- | --- |
@@ -1524,7 +1424,6 @@ Crédits prévus
 
 <!-- p. 45 -->
 <!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
-<!-- pied-page: 45 -->
 
 Charges pour une part variable : les achats directs de production, qui sont estimés à partir des historiques de coûts de productions ; et pour une autre part moins proportionnelle aux produits fabriqués car issue de la répartition des achats des sections indirectes de production (énergie, eau, outillages, entretien…) ou des sections de soutien (informatique, fournitures diverses..).
 
@@ -1533,7 +1432,7 @@ Achats issus des répartitions de la comptabilité analytique : 3 110 000 €.
 ###### Amortissements
 
 <!-- tableau id=p045-t173 pages=45 -->
-Crédits prévus
+- **Titre** : Crédits prévus
 
 |  |  |
 | --- | --- |
@@ -1548,7 +1447,7 @@ Le montant des amortissements est la somme des amortissements linéaires des imm
 ###### Services extérieurs
 
 <!-- tableau id=p045-t331 pages=45 -->
-Crédits prévus
+- **Titre** : Crédits prévus
 
 |  |  |
 | --- | --- |
@@ -1563,7 +1462,7 @@ Achats issus des répartitions de la comptabilité analytique : 1 088 500 €.
 ###### Autres services extérieurs
 
 <!-- tableau id=p045-t494 pages=45 -->
-Crédits prévus
+- **Titre** : Crédits prévus
 
 |  |  |
 | --- | --- |
@@ -1580,7 +1479,7 @@ Achats issus des répartitions de la comptabilité analytique : 2 021 500 €.
 ###### Investissements
 
 <!-- tableau id=p045-t681 pages=45 -->
-Crédits prévus
+- **Titre** : Crédits prévus
 
 |  |  |
 | --- | --- |
@@ -1592,14 +1491,11 @@ Les principaux investissements prévus pour 2006 portent sur du matériel indust
 
 <!-- p. 46 -->
 <!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
-<!-- pied-page: 46 -->
 
 ##### Action n° 02 : Frappe des monnaies métalliques pour les autres collectivités d’outre-mer
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p046-t147 pages=46 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors dépenses de personnel | Total |
 | --- | --- | --- |
@@ -1607,10 +1503,8 @@ Crédits demandés pour 2006
 | Crédits de paiement | 753.000 | 1.052.000 |
 <!-- /tableau -->
 
-##### Ventilation des effectifs
-
 <!-- tableau id=p046-t258 pages=46 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 |  |  |
 | --- | --- |
@@ -1626,7 +1520,7 @@ Ventilation des effectifs
 ###### Achats
 
 <!-- tableau id=p046-t486 pages=46 -->
-Crédits demandés
+- **Titre** : Crédits demandés
 
 |  |  |
 | --- | --- |
@@ -1646,10 +1540,8 @@ Achats issus des répartitions de la comptabilité analytique : 30 000 €.
 
 ##### Action n° 03 : Fabrication de flans utilisés pour la frappe de certaines monnaies
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p046-t698 pages=46 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors dépenses de personnel | Total |
 | --- | --- | --- |
@@ -1659,14 +1551,11 @@ Crédits demandés pour 2006
 
 <!-- p. 47 -->
 <!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
-<!-- pied-page: 47 -->
 
 ##### Action n° 04 : Prestations de services liées à l’activité monétaire
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p047-t147 pages=47 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors dépenses de personnel | Total |
 | --- | --- | --- |
@@ -1674,10 +1563,8 @@ Crédits demandés pour 2006
 | Crédits de paiement | 982.000 | 1.627.000 |
 <!-- /tableau -->
 
-##### Ventilation des effectifs
-
 <!-- tableau id=p047-t263 pages=47 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 |  | ETPT |
 | --- | --- |
@@ -1697,7 +1584,7 @@ Cette action recouvre des activités diverses. L’activité qui consomme l’es
 ###### Achats
 
 <!-- tableau id=p047-t513 pages=47 -->
-Crédits prévus
+- **Titre** : Crédits prévus
 
 |  |  |
 | --- | --- |
@@ -1710,7 +1597,7 @@ Les principaux éléments constitutifs du titre « achats » sont des achats de 
 ###### Services Extérieurs
 
 <!-- tableau id=p047-t639 pages=47 -->
-Crédits prévus
+- **Titre** : Crédits prévus
 
 |  |  |
 | --- | --- |
@@ -1724,12 +1611,11 @@ Achats issus des répartitions de la comptabilité analytique 112 000 €.
 
 <!-- p. 48 -->
 <!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
-<!-- pied-page: 48 -->
 
 ###### Autres services extérieurs
 
 <!-- tableau id=p048-t107 pages=48 -->
-Crédits prévus
+- **Titre** : Crédits prévus
 
 |  |  |
 | --- | --- |
@@ -1743,10 +1629,8 @@ Achats issus des répartitions de la comptabilité analytique 208 000 €.
 
 ##### Action n° 05 : Lutte contre la contrefaçon
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p048-t297 pages=48 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors dépenses de personnel | Total |
 | --- | --- | --- |
@@ -1754,10 +1638,8 @@ Crédits demandés pour 2006
 | › Crédits de paiement | 42.000 | 245.000 |
 <!-- /tableau -->
 
-##### Ventilation des effectifs
-
 <!-- tableau id=p048-t413 pages=48 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 |  | ETPT |
 | --- | --- |
@@ -1774,10 +1656,8 @@ L’essentiel des charges est constitué de frais de personnel (3 ETPT).
 
 ##### Action n° 06 : Fabrication d’instruments de marque et de garantie
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p048-t647 pages=48 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors dépenses de personnel | Total |
 | --- | --- | --- |
@@ -1787,12 +1667,9 @@ Crédits demandés pour 2006
 
 <!-- p. 49 -->
 <!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
-<!-- pied-page: 49 -->
-
-##### Ventilation des effectifs
 
 <!-- tableau id=p049-t110 pages=49 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 |  | ETPT |
 | --- | --- |
@@ -1813,10 +1690,8 @@ L’essentiel des charges est constitué de frais de personnel. Le nombre d’ET
 
 ##### Action n° 07 : Conservation des collections du musée et présentations au public
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p049-t387 pages=49 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors dépenses de personnel | Total |
 | --- | --- | --- |
@@ -1824,10 +1699,8 @@ Crédits demandés pour 2006
 | › Crédits de paiement | 153.000 | 845.000 |
 <!-- /tableau -->
 
-##### Ventilation des effectifs
-
 <!-- tableau id=p049-t503 pages=49 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 |  | ETPT |
 | --- | --- |
@@ -1844,14 +1717,11 @@ L’essentiel des charges est constitué de frais de personnel (11 ETPT). L’im
 
 <!-- p. 50 -->
 <!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
-<!-- pied-page: 50 -->
 
 ##### Action n° 08 : Gestion du patrimoine et entretien de l’Hôtel de la monnaie
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p050-t147 pages=50 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors dépenses de personnel | Total |
 | --- | --- | --- |
@@ -1859,10 +1729,8 @@ Crédits demandés pour 2006
 | Crédits de paiement | 2.332.000 | 4.293.000 |
 <!-- /tableau -->
 
-##### Ventilation des effectifs
-
 <!-- tableau id=p050-t263 pages=50 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 |  | ETPT |
 | --- | --- |
@@ -1884,7 +1752,7 @@ L’essentiel des charges est constitué de frais de personnel (31 ETPT). Ces pe
 ###### Achats
 
 <!-- tableau id=p050-t523 pages=50 -->
-Crédits prévus
+- **Titre** : Crédits prévus
 
 |  |  |
 | --- | --- |
@@ -1897,7 +1765,7 @@ Les principaux éléments constitutifs du titre « achats » sont des achats de 
 ###### Services extérieurs
 
 <!-- tableau id=p050-t650 pages=50 -->
-Crédits prévus
+- **Titre** : Crédits prévus
 
 |  |  |
 | --- | --- |
@@ -1911,12 +1779,11 @@ Achats issus des répartitions de la comptabilité analytique 105 000 €.
 
 <!-- p. 51 -->
 <!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
-<!-- pied-page: 51 -->
 
 ###### Autres services extérieurs
 
 <!-- tableau id=p051-t107 pages=51 -->
-Crédits prévus
+- **Titre** : Crédits prévus
 
 |  |  |
 | --- | --- |
@@ -1931,7 +1798,7 @@ Achats issus des répartitions de la comptabilité analytique 195 000 €.
 ###### Amortissements
 
 <!-- tableau id=p051-t260 pages=51 -->
-Crédits prévus
+- **Titre** : Crédits prévus
 
 |  |  |
 | --- | --- |
@@ -1948,7 +1815,7 @@ Le montant des amortissements est la somme des amortissements linéaires des imm
 ###### Investissement
 
 <!-- tableau id=p051-t457 pages=51 -->
-Crédits prévus
+- **Titre** : Crédits prévus
 
 |  |  |
 | --- | --- |
@@ -1958,10 +1825,8 @@ Crédits prévus
 
 Les principaux investissements prévus pour 2006 portent sur le bâtiment et leur agencement.
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p051-t594 pages=51 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -1969,12 +1834,11 @@ Les principaux investissements prévus pour 2006 portent sur le bâtiment et leu
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 | 0 |
 |  | Total pour le programme | 49.059.614 |  | 49.059.614 | 0 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 53 -->
 <!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
-<!-- pied-page: 53 -->
 
 # Programme 632 :
 
@@ -1982,16 +1846,13 @@ Les principaux investissements prévus pour 2006 portent sur le bâtiment et leu
 
 <!-- p. 54 -->
 <!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
-<!-- pied-page: 54 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p054-t248 pages=54 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions de fonds de concours |
 | --- | --- | --- | --- | --- |
@@ -2003,10 +1864,8 @@ Autorisations d’engagement
 | Totaux hors résultat d’exploitation et variation du fonds de roulement | 51.150.000 | 12.645.000 | 63.795.000 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p054-t459 pages=54 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions de fonds de concours |
 | --- | --- | --- | --- | --- |
@@ -2020,16 +1879,13 @@ Crédits de paiement
 
 <!-- p. 55 -->
 <!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
-<!-- pied-page: 55 -->
 
 #### Présentation des crédits, par action et compte,
 
 #### du PLF 2006, de la LFI 2005 et de l’exécution 2004
 
-#### Action n° 01 : Frappe de monnaies métalliques pour le compte d’États étrangers
-
 <!-- tableau id=p055-t213 pages=55 -->
-Action n° 01 : Frappe de monnaies métalliques pour le compte d’États étrangers
+- **Titre** : Action n° 01 : Frappe de monnaies métalliques pour le compte d’États étrangers
 
 |  |  | Exécution 2004 › Autorisations | Exécution 2004 › Crédits de | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de | PLF 2006 › Autorisations | PLF 2006 | PLF 2006 › Crédits de |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2064,12 +1920,9 @@ Action n° 01 : Frappe de monnaies métalliques pour le compte d’États étran
 
 <!-- p. 56 -->
 <!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
-<!-- pied-page: 56 -->
-
-#### Action n° 02 : Frappe de monnaies de collection, françaises et étrangères
 
 <!-- tableau id=p056-t134 pages=56 -->
-Action n° 02 : Frappe de monnaies de collection, françaises et étrangères
+- **Titre** : Action n° 02 : Frappe de monnaies de collection, françaises et étrangères
 
 |  |  | Exécution 2004 › Autorisations | Exécution 2004 › Crédits de | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de | PLF 2006 › Autorisations | PLF 2006 | PLF 2006 › Crédits de |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2104,12 +1957,9 @@ Action n° 02 : Frappe de monnaies de collection, françaises et étrangères
 
 <!-- p. 57 -->
 <!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
-<!-- pied-page: 57 -->
-
-#### Action n° 03 : Frappe de jetons
 
 <!-- tableau id=p057-t134 pages=57 -->
-Action n° 03 : Frappe de jetons
+- **Titre** : Action n° 03 : Frappe de jetons
 
 |  |  | Exécution 2004 › Autorisations | Exécution 2004 › Crédits de | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de | PLF 2006 › Autorisations | PLF 2006 | PLF 2006 › Crédits de |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2143,12 +1993,9 @@ Action n° 03 : Frappe de jetons
 
 <!-- p. 58 -->
 <!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
-<!-- pied-page: 58 -->
-
-#### Action n° 04 : Fabrication de médailles, décorations, bronzes d’art, bijoux et autres objets
 
 <!-- tableau id=p058-t134 pages=58 -->
-Action n° 04 : Fabrication de médailles, décorations, bronzes d’art, bijoux et autres objets
+- **Titre** : Action n° 04 : Fabrication de médailles, décorations, bronzes d’art, bijoux et autres objets
 
 |  |  | Exécution 2004 › Autorisations | Exécution 2004 › Crédits de | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de | PLF 2006 › Autorisations | PLF 2006 | PLF 2006 › Crédits de |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2183,12 +2030,9 @@ Action n° 04 : Fabrication de médailles, décorations, bronzes d’art, bijoux
 
 <!-- p. 59 -->
 <!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
-<!-- pied-page: 59 -->
-
-#### Action n° 05 : Fabrication d’instruments de marque et de garantie
 
 <!-- tableau id=p059-t134 pages=59 -->
-Action n° 05 : Fabrication d’instruments de marque et de garantie
+- **Titre** : Action n° 05 : Fabrication d’instruments de marque et de garantie
 
 |  |  | Exécution 2004 › Autorisations | Exécution 2004 › Crédits de | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de | PLF 2006 › Autorisations | PLF 2006 | PLF 2006 › Crédits de |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2215,14 +2059,11 @@ Action n° 05 : Fabrication d’instruments de marque et de garantie
 
 <!-- p. 60 -->
 <!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
-<!-- pied-page: 60 -->
 
 #### Présentation des crédits selon la nomenclature comptable
 
-###### Section des opérations courantes
-
 <!-- tableau id=p060-t192 pages=60 -->
-Section des opérations courantes
+- **Titre** : Section des opérations courantes
 
 | Nature de dépenses | Autorisations d’engagement › Exécution › 2004 | Autorisations d’engagement | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Exécution › 2004 | Crédits de paiement | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement | Crédits de paiement › Demandés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2244,12 +2085,9 @@ Section des opérations courantes
 
 <!-- p. 61 -->
 <!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
-<!-- pied-page: 61 -->
-
-###### Section des opérations en capital
 
 <!-- tableau id=p061-t182 pages=61 -->
-Section des opérations en capital
+- **Titre** : Section des opérations en capital
 
 | Nature de dépenses | Autorisations d’engagement › Exécution › 2004 | Autorisations d’engagement | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Exécution › 2004 | Crédits de paiement | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement | Crédits de paiement › Demandés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2263,14 +2101,11 @@ Section des opérations en capital
 
 <!-- p. 62 -->
 <!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
-<!-- pied-page: 62 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p062-t222 pages=62 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2296,7 +2131,6 @@ Action n°05 (0,43%)
 
 <!-- p. 63 -->
 <!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
-<!-- pied-page: 63 -->
 
 ### Présentation du programme
 
@@ -2360,7 +2194,6 @@ Depuis la fin de la période de production intensive correspondant à la fabrica
 
 <!-- p. 64 -->
 <!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
-<!-- pied-page: 64 -->
 
 ##### Action n° 02 : Frappe de monnaies de collection, françaises et étrangères
 
@@ -2420,7 +2253,6 @@ La variété des graphismes, la face commune, un prix modique et "l'obligation" 
 
 <!-- p. 65 -->
 <!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
-<!-- pied-page: 65 -->
 
 ##### Action n° 04 : Fabrication de médailles, décorations, bronzes d’art, bijoux et autres objets
 
@@ -2500,7 +2332,6 @@ Les modifications réglementaires intervenues depuis 2001 (relèvement du seuil 
 
 <!-- p. 66 -->
 <!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
-<!-- pied-page: 66 -->
 
 ##### Objectifs et indicateurs
 
@@ -2532,10 +2363,8 @@ La direction des Monnaies et médailles attache un intérêt tout particulier à
 
 Aussi, a-t-elle développé depuis plusieurs années la qualité de ses productions qu’elle souhaite évaluer à l’aune des délais de fabrication dont le respect constitue un élément primordial d’appréciation de la qualité du service rendu.
 
-###### Indicateur n° 1 : Taux de respect des délais de fabrication
-
 <!-- tableau id=p066-t694 pages=66 -->
-Indicateur n° 1 : Taux de respect des délais de fabrication
+- **Titre** : Indicateur n° 1 : Taux de respect des délais de fabrication
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2545,7 +2374,6 @@ Indicateur n° 1 : Taux de respect des délais de fabrication
 
 <!-- p. 67 -->
 <!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
-<!-- pied-page: 67 -->
 
 ###### Précisions méthodologiques :
 
@@ -2563,10 +2391,8 @@ Cette qualité de gestion peut s’apprécier, notamment par une diminution des 
 
 Dès lors, la direction attache un intérêt tout particulier à la réduction du stocks de produits finis au regard du carnet de commande et souhaite suivre, via cet indicateur, décliné en deux sous indicateurs par nature de production, l’amélioration de la gestion de sa production.
 
-###### Indicateur n° 1 : Stocks de produits finis par rapport au carnet de commande
-
 <!-- tableau id=p067-t372 pages=67 -->
-Indicateur n° 1 : Stocks de produits finis par rapport au carnet de commande
+- **Titre** : Indicateur n° 1 : Stocks de produits finis par rapport au carnet de commande
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2590,12 +2416,9 @@ Cet objectif fondamental est mesuré par le biais de deux indicateurs qui permet
 
 <!-- p. 68 -->
 <!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
-<!-- pied-page: 68 -->
-
-###### Indicateur n° 1 : Taux de respect des délais de livraisons
 
 <!-- tableau id=p068-t097 pages=68 -->
-Indicateur n° 1 : Taux de respect des délais de livraisons
+- **Titre** : Indicateur n° 1 : Taux de respect des délais de livraisons
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2608,10 +2431,8 @@ moyenne de l’écart, en nombre de jours, entre la date de livraison réelle pa
 
 ###### Source des données : Monnaie de Paris, outil de gestion de production assistée par ordinateur (G.P.A.O.)
 
-###### Indicateur n° 2 : Nombre de retours en quantité et en montant
-
 <!-- tableau id=p068-t243 pages=68 -->
-Indicateur n° 2 : Nombre de retours en quantité et en montant
+- **Titre** : Indicateur n° 2 : Nombre de retours en quantité et en montant
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2633,10 +2454,8 @@ Dans un secteur d’activité soumis à une forte concurrence, la direction des 
 
 Cet indicateur calcule le taux de marge dégagé sur la production des médailles, des décorations, des bronzes d’art, des bijoux et des autres objets commercialisés. Le détail par famille de produits sera calculé dans l’avenir.
 
-###### Indicateur n° 1 : Taux de marge par famille de produits
-
 <!-- tableau id=p068-t545 pages=68 -->
-Indicateur n° 1 : Taux de marge par famille de produits
+- **Titre** : Indicateur n° 1 : Taux de marge par famille de produits
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2657,12 +2476,9 @@ Cette optimisation des coûts est appréciée par l’évolution du chiffre d’
 
 <!-- p. 69 -->
 <!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
-<!-- pied-page: 69 -->
-
-###### Indicateur n° 1 : Chiffre d’affaires/effectif
 
 <!-- tableau id=p069-t097 pages=69 -->
-Indicateur n° 1 : Chiffre d’affaires/effectif
+- **Titre** : Indicateur n° 1 : Chiffre d’affaires/effectif
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2677,16 +2493,13 @@ Source des données : Monnaie de Paris, comptabilité analytique.
 
 <!-- p. 70 -->
 <!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
-<!-- pied-page: 70 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p070-t240 pages=70 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 | N° et intitulé de l’action | Autorisations d’engagement › Dépenses de Autres dépenses personnel |  |  | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de Autres dépenses personnels |  |  | Crédits de paiement › Total | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2702,10 +2515,8 @@ Source des données : Monnaie de Paris, comptabilité analytique.
 
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
-#### Emplois exprimés en ETPT et répartis par catégorie
-
 <!-- tableau id=p070-t523 pages=70 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | + | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2715,7 +2526,7 @@ Emplois exprimés en ETPT et répartis par catégorie
 | Catégorie C |  |  | 303 | 284 | -19 | 16.679.502 |
 |  | Total |  | 408 | 377 | -31 | 24.126.390 |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
 
 ##### Éléments sur les effets de structure
@@ -2724,7 +2535,6 @@ Il faut rappeler qu’en raison du caractère industriel et commercial de la Mon
 
 <!-- p. 71 -->
 <!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
-<!-- pied-page: 71 -->
 
 Les personnels du programme sont gérés en fonction de leurs différents statuts :
 
@@ -2735,7 +2545,7 @@ Les personnels du programme sont gérés en fonction de leurs différents statut
 - les ouvriers et les contractuels répartis dans les catégories A, B et C.
 
 <!-- tableau id=p071-t227 pages=71 -->
-HYPOTHÈSES DE SORTIES
+- **Titre** : HYPOTHÈSES DE SORTIES
 
 |  | Cat. A + | Cat A | Cat B | Cat C |
 | --- | --- | --- | --- | --- |
@@ -2747,10 +2557,8 @@ HYPOTHÈSES DE SORTIES
 
 Au total, les flux de sorties sont donc estimés à 32 (1 contractuel cat. A, 12 fonctionnaires techniques de catégorie B dont 5 vers le programme 631 et 19 ouvriers de catégorie C).
 
-##### HYPOTHÈSES DE D’ENTREES
-
 <!-- tableau id=p071-t405 pages=71 -->
-HYPOTHÈSES DE D’ENTREES
+- **Titre** : HYPOTHÈSES DE D’ENTREES
 
 |  | Cat. A + | Cat A | Cat B | Cat C |
 | --- | --- | --- | --- | --- |
@@ -2762,7 +2570,7 @@ HYPOTHÈSES DE D’ENTREES
 Au total, les flux d’entrée sont donc estimés à 1 (agent contractuel).
 
 <!-- tableau id=p071-t565 pages=71 -->
-Les coûts moyens d’entrées et de sorties en année pleine sont estimés comme suit :
+- **Titre** : Les coûts moyens d’entrées et de sorties en année pleine sont estimés comme suit :
 
 |  | Coût moyen d’entrée | Coût moyen de sortie |
 | --- | --- | --- |
@@ -2775,7 +2583,6 @@ Un autre effet de structure a un impact sur l’évolution de la masse salariale
 
 <!-- p. 72 -->
 <!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
-<!-- pied-page: 72 -->
 
 ##### Éléments salariaux
 
@@ -2795,10 +2602,8 @@ Le PLF 2006 intègre :
 
 Il n’est pas prévu en 2006 de mesures catégorielles, statutaires et indemnitaires.
 
-##### Effectifs et activité des services
-
 <!-- tableau id=p072-t335 pages=72 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 |  | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action |  |
 | --- | --- | --- | --- |
@@ -2836,7 +2641,6 @@ Les crédits permettent la mise en œuvre de prestations interministérielles à
 
 <!-- p. 73 -->
 <!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
-<!-- pied-page: 73 -->
 
 ##### Coûts synthétiques transversaux
 
@@ -2882,7 +2686,6 @@ Cette organisation de la comptabilité analytique, liée à la nature industriel
 
 <!-- p. 74 -->
 <!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
-<!-- pied-page: 74 -->
 
 ###### ANALYSE DES BUDGETS 2006 DES « ACTIONS » DE LA D.M.M.
 
@@ -2904,10 +2707,8 @@ Le montant des amortissements est la somme des amortissements linéaires des imm
 
 Les investissements 2006 portent sur des immobilisations utilisables sur plusieurs actions au sein d’un même programme. Leurs montants ont donc été déterminés par programme puis répartis par action en fonction de leur dotation aux amortissements. Les investissements seront détaillés sur l’action où leur impact est majeur.
 
-###### PROGRAMME COMMERCIAL
-
 <!-- tableau id=p074-t425 pages=74 -->
-PROGRAMME COMMERCIAL
+- **Titre** : PROGRAMME COMMERCIAL
 
 | Type d’investissement | AE | CP |
 | --- | --- | --- |
@@ -2924,7 +2725,6 @@ PROGRAMME COMMERCIAL
 
 <!-- p. 75 -->
 <!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
-<!-- pied-page: 75 -->
 
 ###### VARIATIONS DE STOCKS
 
@@ -2949,7 +2749,7 @@ PROGRAMME COMMERCIAL
 <!-- /tableau -->
 
 <!-- tableau id=p075-t384 pages=75 -->
-VARIATION DES STOCKS – Opérations en capital
+- **Titre** : VARIATION DES STOCKS – Opérations en capital
 
 | 83 - Dépenses | 83 - Dépenses | 93 - Recettes | 93 - Recettes |
 | --- | --- | --- | --- |
@@ -2965,10 +2765,8 @@ Ces montants ont été déterminés par programme puis répartis par action en f
 
 ##### Action n° 01 : Frappe de monnaies métalliques pour le compte d’États étrangers
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p075-t650 pages=75 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors dépenses de personnel | Total |
 | --- | --- | --- |
@@ -2978,12 +2776,9 @@ Crédits demandés pour 2006
 
 <!-- p. 76 -->
 <!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
-<!-- pied-page: 76 -->
-
-##### Ventilation des effectifs
 
 <!-- tableau id=p076-t105 pages=76 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 |  |  |
 | --- | --- |
@@ -3005,7 +2800,7 @@ Le niveau de cette activité est irrégulier d’une année sur l’autre du fai
 ###### Achats
 
 <!-- tableau id=p076-t409 pages=76 -->
-Crédits prévus
+- **Titre** : Crédits prévus
 
 |  |  |
 | --- | --- |
@@ -3030,7 +2825,7 @@ Achats issus des répartitions de la comptabilité analytique : 420 000 €
 ###### Variation de stocks.
 
 <!-- tableau id=p076-t654 pages=76 -->
-Crédits prévus
+- **Titre** : Crédits prévus
 
 |  |  |
 | --- | --- |
@@ -3042,12 +2837,11 @@ Cf. § « variations de stocks », en tête du chapitre « programme 632 – Act
 
 <!-- p. 77 -->
 <!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
-<!-- pied-page: 77 -->
 
 ###### Services Extérieurs
 
 <!-- tableau id=p077-t107 pages=77 -->
-Crédits prévus
+- **Titre** : Crédits prévus
 
 |  |  |
 | --- | --- |
@@ -3062,7 +2856,7 @@ Achats issus des répartitions de la comptabilité analytique 272 143 €.
 ###### Autres services extérieurs
 
 <!-- tableau id=p077-t276 pages=77 -->
-Crédits prévus
+- **Titre** : Crédits prévus
 
 |  |  |
 | --- | --- |
@@ -3077,7 +2871,7 @@ Achats issus des répartitions de la comptabilité analytique 505 408 €.
 ###### Amortissements
 
 <!-- tableau id=p077-t446 pages=77 -->
-Crédits prévus
+- **Titre** : Crédits prévus
 
 |  |  |
 | --- | --- |
@@ -3094,7 +2888,7 @@ Le montant des amortissements est la somme des amortissements linéaires des imm
 ###### Investissements
 
 <!-- tableau id=p077-t643 pages=77 -->
-Crédits demandés
+- **Titre** : Crédits demandés
 
 |  |  |
 | --- | --- |
@@ -3108,12 +2902,11 @@ Les principaux investissements prévus pour 2006 portent sur du matériel indust
 
 <!-- p. 78 -->
 <!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
-<!-- pied-page: 78 -->
 
 ###### Dotation et Reprise sur provisions
 
 <!-- tableau id=p078-t107 pages=78 -->
-Crédits demandés
+- **Titre** : Crédits demandés
 
 |  |  |
 | --- | --- |
@@ -3125,10 +2918,8 @@ Cf. § «Dotations et  Utilisations et reprises de provisions », en tête du ch
 
 ##### Action n° 02 : Frappe de monnaies de collection, françaises et étrangères
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p078-t243 pages=78 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors dépenses de personnel | Total |
 | --- | --- | --- |
@@ -3136,10 +2927,8 @@ Crédits demandés pour 2006
 | Crédits de paiement | 12.958.000 | 22.598.000 |
 <!-- /tableau -->
 
-##### Ventilation des effectifs
-
 <!-- tableau id=p078-t360 pages=78 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 |  | ETPT |
 | --- | --- |
@@ -3165,7 +2954,7 @@ La baisse des quantités produites permet de maintenir la valeur des acquisition
 ###### Achats
 
 <!-- tableau id=p078-t648 pages=78 -->
-Crédits prévus
+- **Titre** : Crédits prévus
 
 |  |  |
 | --- | --- |
@@ -3177,7 +2966,6 @@ Un ratio du coût d’approvisionnement en flans rapporté au chiffre d’affair
 
 <!-- p. 79 -->
 <!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
-<!-- pied-page: 79 -->
 
 Les principaux éléments constitutifs du titre « achats » sont les suivants :
 
@@ -3194,7 +2982,7 @@ Achats issus des répartitions de la comptabilité analytique : 210 000 €.
 ###### Variation de stocks.
 
 <!-- tableau id=p079-t234 pages=79 -->
-Crédits prévus
+- **Titre** : Crédits prévus
 
 |  |  |
 | --- | --- |
@@ -3207,7 +2995,7 @@ Cf. § « variations de stocks », en tête du chapitre « programme 632 – Act
 ###### Services extérieurs
 
 <!-- tableau id=p079-t350 pages=79 -->
-Crédits prévus
+- **Titre** : Crédits prévus
 
 |  |  |
 | --- | --- |
@@ -3222,7 +3010,7 @@ Achats issus des répartitions de la comptabilité analytique 140 000 €.
 ###### Autres services extérieurs
 
 <!-- tableau id=p079-t503 pages=79 -->
-Crédits prévus
+- **Titre** : Crédits prévus
 
 |  |  |
 | --- | --- |
@@ -3237,7 +3025,7 @@ Achats issus des répartitions de la comptabilité analytique 260 000 €.
 ###### Amortissements
 
 <!-- tableau id=p079-t656 pages=79 -->
-Crédits demandés
+- **Titre** : Crédits demandés
 
 |  |  |
 | --- | --- |
@@ -3251,14 +3039,13 @@ Le montant des amortissements est la somme des amortissements linéaires des imm
 
 <!-- p. 80 -->
 <!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
-<!-- pied-page: 80 -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
 ###### Investissements
 
 <!-- tableau id=p080-t160 pages=80 -->
-Crédits demandés
+- **Titre** : Crédits demandés
 
 |  |  |
 | --- | --- |
@@ -3273,7 +3060,7 @@ Les principaux investissements prévus pour 2006 portent sur du matériel indust
 ###### Dotation et Reprise sur provisions
 
 <!-- tableau id=p080-t303 pages=80 -->
-Crédits demandés
+- **Titre** : Crédits demandés
 
 |  |  |
 | --- | --- |
@@ -3285,10 +3072,8 @@ Cf. § « Dotations et Utilisations et reprises de provisions », en tête du ch
 
 ##### Action n° 03 : Frappe de jetons
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p080-t439 pages=80 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors dépenses de personnel | Total |
 | --- | --- | --- |
@@ -3296,10 +3081,8 @@ Crédits demandés pour 2006
 | Crédits de paiement | 1.372.000 | 1.987.000 |
 <!-- /tableau -->
 
-##### Ventilation des effectifs
-
 <!-- tableau id=p080-t555 pages=80 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 |  | ETPT |
 | --- | --- |
@@ -3312,7 +3095,6 @@ Ventilation des effectifs
 
 <!-- p. 81 -->
 <!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
-<!-- pied-page: 81 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -3321,7 +3103,7 @@ Ventilation des effectifs
 ###### Achats
 
 <!-- tableau id=p081-t190 pages=81 -->
-Crédits prévus
+- **Titre** : Crédits prévus
 
 |  |  |
 | --- | --- |
@@ -3346,7 +3128,7 @@ Achats issus des répartitions de la comptabilité analytique : 41 000 €
 ###### Services extérieurs
 
 <!-- tableau id=p081-t414 pages=81 -->
-Crédits prévus
+- **Titre** : Crédits prévus
 
 |  |  |
 | --- | --- |
@@ -3361,7 +3143,7 @@ Achats issus des répartitions de la comptabilité analytique 35 000 €.
 ###### Autres services extérieurs
 
 <!-- tableau id=p081-t567 pages=81 -->
-Crédits prévus
+- **Titre** : Crédits prévus
 
 |  |  |
 | --- | --- |
@@ -3376,7 +3158,7 @@ Achats issus des répartitions de la comptabilité analytique 100 000 €.
 ###### Amortissements
 
 <!-- tableau id=p081-t720 pages=81 -->
-Crédits prévus
+- **Titre** : Crédits prévus
 
 |  |  |
 | --- | --- |
@@ -3386,7 +3168,6 @@ Crédits prévus
 
 <!-- p. 82 -->
 <!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
-<!-- pied-page: 82 -->
 
 L’augmentation des amortissements est liée au programme d’investissements dans la chaîne logistique, la rénovation de la boutique et l’acquisition de presses monétaires pour la production de monnaies courantes et de collection.
 
@@ -3397,7 +3178,7 @@ Le montant des amortissements est la somme des amortissements linéaires des imm
 ###### Dotation et Reprise sur provisions
 
 <!-- tableau id=p082-t221 pages=82 -->
-Crédits demandés
+- **Titre** : Crédits demandés
 
 |  |  |
 | --- | --- |
@@ -3409,10 +3190,8 @@ Cf. § « Dotations et Utilisations et reprises de provisions », en tête du ch
 
 ##### Action n° 04 : Fabrication de médailles, décorations, bronzes d’art, bijoux et autres objets
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p082-t357 pages=82 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors dépenses de personnel | Total |
 | --- | --- | --- |
@@ -3425,7 +3204,7 @@ Crédits demandés pour 2006
 Remarque préliminaire : les fabrications sont suivies analytiquement pour chacune des sous-familles avant d’être regroupées pour constituer cette « action ».
 
 <!-- tableau id=p082-t533 pages=82 -->
-A noter que la structure de coût et l’évolution de l’activité de chacun de ces sous-ensembles n’est pas homogène.
+- **Titre** : A noter que la structure de coût et l’évolution de l’activité de chacun de ces sous-ensembles n’est pas homogène.
 
 |  | ETPT |
 | --- | --- |
@@ -3440,7 +3219,6 @@ L’évolution du nombre d’ETPT (-9%), est corrélée à celui du chiffre d’
 
 <!-- p. 83 -->
 <!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
-<!-- pied-page: 83 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -3449,7 +3227,7 @@ L’évolution du nombre d’ETPT (-9%), est corrélée à celui du chiffre d’
 ###### Achats
 
 <!-- tableau id=p083-t190 pages=83 -->
-Crédits prévus
+- **Titre** : Crédits prévus
 
 |  |  |
 | --- | --- |
@@ -3476,7 +3254,7 @@ Achats issus des répartitions de la comptabilité analytique : 500 000 €
 ###### Variation de stocks
 
 <!-- tableau id=p083-t430 pages=83 -->
-Crédits prévus
+- **Titre** : Crédits prévus
 
 |  |  |
 | --- | --- |
@@ -3489,7 +3267,7 @@ Cf. § « variations de stocks », en tête du chapitre « programme 632 – Act
 ###### Services extérieurs
 
 <!-- tableau id=p083-t546 pages=83 -->
-Crédits prévus
+- **Titre** : Crédits prévus
 
 |  |  |
 | --- | --- |
@@ -3504,7 +3282,7 @@ Achats issus des répartitions de la comptabilité analytique 350 000 €.
 ###### Autres services extérieurs
 
 <!-- tableau id=p083-t699 pages=83 -->
-Crédits prévus
+- **Titre** : Crédits prévus
 
 |  |  |
 | --- | --- |
@@ -3514,7 +3292,6 @@ Crédits prévus
 
 <!-- p. 84 -->
 <!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
-<!-- pied-page: 84 -->
 
 Charges pour une part variable : les achats directs de production, qui sont estimés à partir des historiques de coûts de productions ; et pour une autre part moins proportionnelle aux produits fabriqués car issue de la répartition des achats des sections indirectes de production (énergie, eau, outillages, entretiens…) ou des sections de soutien (informatique, fournitures diverses..).
 
@@ -3523,7 +3300,7 @@ Achats issus des répartitions de la comptabilité analytique 650 000 €.
 ###### Autres Charges de gestion courante
 
 <!-- tableau id=p084-t177 pages=84 -->
-Crédits demandés
+- **Titre** : Crédits demandés
 
 |  |  |
 | --- | --- |
@@ -3536,7 +3313,7 @@ Ces charges correspondent aux brevets et licences et - essentiellement – droit
 ###### Amortissements
 
 <!-- tableau id=p084-t303 pages=84 -->
-Crédits demandés
+- **Titre** : Crédits demandés
 
 |  |  |
 | --- | --- |
@@ -3553,7 +3330,7 @@ Attention : le montant des amortissements est la somme des amortissements linéa
 ###### Investissements
 
 <!-- tableau id=p084-t517 pages=84 -->
-Crédits demandés
+- **Titre** : Crédits demandés
 
 |  |  |
 | --- | --- |
@@ -3568,7 +3345,7 @@ Les principaux investissements prévus pour 2006 portent sur du matériel indust
 ###### Dotation et Reprise sur provisions
 
 <!-- tableau id=p084-t660 pages=84 -->
-Crédits demandés
+- **Titre** : Crédits demandés
 
 |  |  |
 | --- | --- |
@@ -3580,14 +3357,11 @@ Cf. § « Dotations et Utilisations et reprises de provisions », en tête du ch
 
 <!-- p. 85 -->
 <!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
-<!-- pied-page: 85 -->
 
 ##### Action n° 05 : Fabrication d’instruments de marque et de garantie
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p085-t147 pages=85 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors dépenses de personnel | Total |
 | --- | --- | --- |
@@ -3595,10 +3369,8 @@ Crédits demandés pour 2006
 | › Crédits de paiement | 87.000 | 276.000 |
 <!-- /tableau -->
 
-##### Ventilation des effectifs
-
 <!-- tableau id=p085-t263 pages=85 -->
-Ventilation des effectifs
+- **Titre** : Ventilation des effectifs
 
 |  | ETPT |
 | --- | --- |
@@ -3625,12 +3397,9 @@ Les autres charges affectées (achat, autres charges extérieures..) sont le ré
 
 <!-- p. 86 -->
 <!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
-<!-- pied-page: 86 -->
-
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 <!-- tableau id=p086-t125 pages=86 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -3638,5 +3407,5 @@ Les autres charges affectées (achat, autres charges extérieures..) sont le ré
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 | 0 |
 |  | Total pour le programme | 63.795.000 |  | 63.595.000 | 200.000 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. L’écart entre les autorisations d’engagement et les crédits de paiement (soit 200 000€) concerne l’action 02 « Frappe de monnaies de collection, françaises et étrangères ». Cet écart s’explique par le report sur 2006 de la fin des travaux sur les ateliers de fabrication des monnaies de collection engagés précédemment.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959. L’écart entre les autorisations d’engagement et les crédits de paiement (soit 200 000€) concerne l’action 02 « Frappe de monnaies de collection, françaises et étrangères ». Cet écart s’explique par le report sur 2006 de la fin des travaux sur les ateliers de fabrication des monnaies de collection engagés précédemment.
 <!-- /tableau -->

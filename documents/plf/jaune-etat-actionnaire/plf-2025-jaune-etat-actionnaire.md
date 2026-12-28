@@ -644,10 +644,8 @@ Tout d’abord, jusqu’aux élections européennes du 9 juin 2024, les particip
 <!-- p. 31 -->
 <!-- entete-page: Panorama général – Missions et doctrine – PERFORMANCE 35 -->
 
-###### Figure 5. Taille du portefeuille coté et performance globale au 30 juin 2024
-
 <!-- tableau id=p031-t137 pages=31 -->
-Figure 5. Taille du portefeuille coté et performance globale au 30 juin 2024
+- **Titre** : Figure 5. Taille du portefeuille coté et performance globale au 30 juin 2024
 
 |  |  | % du capital détenu par l’État | 30-juin-24 › Valeur de participa­ tion (M€) | % des droits de vote théoriques | déc. 2023 › Variation du titre en % | - juin 2024 › Variation en % du benchmark sectoriel européen* | juin 2023 - juin 2024 › Variation du titre en % | juin 2023 - juin 2024 › Variation en % du benchmark sectoriel européen* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -665,7 +663,7 @@ Figure 5. Taille du portefeuille coté et performance globale au 30 juin 2024
 | TÉLÉCOM | Orange | 13,39% | 3 332 | 21,09% | (9,22%) | \+4,32% | (12,60%) | \+4,08% |
 | SERVICES | FDJ | 21,09% | 1 243 | 28,21% | (3,17%) | (2,83%) | (11,76%) | (6,27%) |
 
-* Les indices sectoriels pris en références sont : le Stoxx Europe 600 Industrial Goods & Services (pour ADP), le Stoxx Europe 600 Aerospace and Defense (Airbus, Safran et Thales), le Stoxx Europe 600 Travel & Leisure (Air France-KLM et FDJ), le Stoxx Europe 600 Utilities (Engie), le Stoxx Europe 600 Basic Resources (Eramet), le Stoxx Europe 600 Telecommunications (Orange) et le Stoxx Europe 600 Automobiles & Parts (Renault).
+- **Note** : * Les indices sectoriels pris en références sont : le Stoxx Europe 600 Industrial Goods & Services (pour ADP), le Stoxx Europe 600 Aerospace and Defense (Airbus, Safran et Thales), le Stoxx Europe 600 Travel & Leisure (Air France-KLM et FDJ), le Stoxx Europe 600 Utilities (Engie), le Stoxx Europe 600 Basic Resources (Eramet), le Stoxx Europe 600 Telecommunications (Orange) et le Stoxx Europe 600 Automobiles & Parts (Renault).
 <!-- /tableau -->
 
 Safran est la meilleure performance du portefeuille sur la période entre le 30 juin 2023 et le 30 juin 2024, avec une hausse globale de 37,6 %, à comparer avec une hausse de 34,6 % pour l’indice de référence européen (Stoxx Europe 600 Aerospace & Defense). L’entreprise a été soutenue par des performances opérationnelles qui sont restées solides, en plus d’un environnement de marché globalement porteur dans le secteur de l’aéronautique civil. La performance de Thales sur un an a également été positive (+9 %). Airbus en revanche enregistre une légère baisse de 3,1 %, le cours ayant été touché négativement par la poursuite des problèmes de chaîne d’approvisionnement que connaît l’entreprise. Celle-ci s’est traduite en juin par l’annonce, par la société, de la révision à la baisse de l’objectif de production d’avions en 2024, ainsi que des charges supplémentaires sur les satellites.
@@ -683,10 +681,8 @@ Renault est la deuxième meilleure performance du portefeuille entre juin 2023 e
 
 ###### L’État actionnaire a continué de promouvoir une politique de dividendes responsable
 
-###### Figure 6. Dividendes perçus par l’État des entreprises cotées et non cotées du portefeuille (Md€)
-
 <!-- tableau id=p032-t174 pages=32 -->
-Figure 6. Dividendes perçus par l’État des entreprises cotées et non cotées du portefeuille (Md€)
+- **Titre** : Figure 6. Dividendes perçus par l’État des entreprises cotées et non cotées du portefeuille (Md€)
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -695,10 +691,8 @@ Figure 6. Dividendes perçus par l’État des entreprises cotées et non cotée
 | TOTAL | 4,6 | 4,4 | 4,1 | 3,9 | 3,5 | 2,8 | 2,4 | 2,3 | 0,3 | 2,1 | 2,3 | 2,3 |
 <!-- /tableau -->
 
-###### Figure 7. Dividendes perçus par l’État des entreprises cotées du portefeuille* (Md€)
-
 <!-- tableau id=p032-t271 pages=32 -->
-Figure 7. Dividendes perçus par l’État des entreprises cotées du portefeuille* (Md€)
+- **Titre** : Figure 7. Dividendes perçus par l’État des entreprises cotées du portefeuille* (Md€)
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -707,10 +701,8 @@ Figure 7. Dividendes perçus par l’État des entreprises cotées du portefeuil
 | TOTAL | 3,9 | 3,8 | 3,6 | 3,4 | 3,2 | 2,5 | 2,0 | 1,8 | 0,2 | 1,8 | 1,6 | 1,6 |
 <!-- /tableau -->
 
-###### Figure 8. Portefeuille coté* de l’APE vs. CAC 40 – dividendes en numéraire (Md€)
-
 <!-- tableau id=p032-t368 pages=32 -->
-Figure 8. Portefeuille coté* de l’APE vs. CAC 40 – dividendes en numéraire (Md€)
+- **Titre** : Figure 8. Portefeuille coté* de l’APE vs. CAC 40 – dividendes en numéraire (Md€)
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -741,10 +733,8 @@ un impact contenu sur les notations des sociétés de portefeuille, même si cel
 
 ###### La dégradation de la notation souveraine de l’État français par S&P Global Ratings (de AA à AA- le 31 mai 2024) a eu à date
 
-###### Figure 9. Prise en compte du soutien de l’État par les agences de notation* pour les participations du portefeuille APE au 30 juin 2024
-
 <!-- tableau id=p033-t288 pages=33 -->
-Figure 9. Prise en compte du soutien de l’État par les agences de notation* pour les participations du portefeuille APE au 30 juin 2024
+- **Titre** : Figure 9. Prise en compte du soutien de l’État par les agences de notation* pour les participations du portefeuille APE au 30 juin 2024
 
 | SNCF | S&P Global Ratings Notation Nombre de crédit de crans sans soutien de soutien BBB 4 | S&P Global Ratings Notation Nombre de crédit de crans sans soutien de soutien BBB 4 | Notation de crédit finale A+ | Notation de crédit sans soutien A3 | Moody’s Nombre de crans de soutien 3 | Notation de crédit finale Aa3 | Notation de crédit sans soutien A- | Fitch Ratings Nombre de crans de soutien 3 | Notation de crédit finale AA- |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -786,10 +776,8 @@ Dans la même lignée, l’État a signé le 26 juin 2024 une promesse d’achat
 
 ###### La performance financière globale du portefeuille de l’État actionnaire a progressé sur l’exercice 2023
 
-###### Figure 10. Indicateurs agrégés de performance financière du portefeuille de l’APE, coté et non-coté à décembre 2023 (Md€)
-
 <!-- tableau id=p035-t180 pages=35 -->
-Figure 10. Indicateurs agrégés de performance financière du portefeuille de l’APE, coté et non-coté à décembre 2023 (Md€)
+- **Titre** : Figure 10. Indicateurs agrégés de performance financière du portefeuille de l’APE, coté et non-coté à décembre 2023 (Md€)
 
 | Chiffre d’affaires | Méthode combinée 206,0 | 2023 Méthode économique 278,5 | Méthode agrégée 570,4 | Méthode combinée 207,5 | 2022 Méthode économique 279,6 | Méthode agrégée 561,5 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -827,10 +815,8 @@ L’exercice 2023 est marqué par les conséquences macro-économiques des tensi
 
 ###### Compte de résultat
 
-###### Figure 11. Compte de résultat des 3 derniers exercices
-
 <!-- tableau id=p036-t398 pages=36 -->
-Figure 11. Compte de résultat des 3 derniers exercices
+- **Titre** : Figure 11. Compte de résultat des 3 derniers exercices
 
 |  | 31/12/2021 | 31/12/2021 pro forma | 31/12/2022 | 31/12/2022 pro forma | 31/12/2023 |
 | --- | --- | --- | --- | --- | --- |
@@ -854,10 +840,8 @@ Au 31 décembre 2023, le chiffre d’affaires a diminué de -1,4 Md€ par rapp
 <!-- p. 37 -->
 <!-- entete-page: Panorama général – Missions et doctrine – PERFORMANCE 41 -->
 
-###### Figure 12. Chiffre d’affaires par secteur
-
 <!-- tableau id=p037-t134 pages=37 -->
-Figure 12. Chiffre d’affaires par secteur
+- **Titre** : Figure 12. Chiffre d’affaires par secteur
 
 |  |  | 31/12/2021 | 31/12/2022 | 31/12/2023 |
 | --- | --- | --- | --- | --- |
@@ -900,10 +884,8 @@ L’EBITDA du périmètre combiné s’élève à 49,4 Md€ au 31 décembre 20
 <!-- p. 38 -->
 <!-- entete-page: 42 Rapport d’activité 2023 – 2024 de l’APE -->
 
-###### Figure 13. Résultat financier des 3 derniers exercices
-
 <!-- tableau id=p038-t144 pages=38 -->
-Figure 13. Résultat financier des 3 derniers exercices
+- **Titre** : Figure 13. Résultat financier des 3 derniers exercices
 
 |  | 31/12/ 2021 | 31/12/ 2022 | 31/12/ 2023 |
 | --- | --- | --- | --- |
@@ -1179,10 +1161,8 @@ SBF 120 Portefeuille APE
 <!-- p. 43 -->
 <!-- entete-page: Panorama général – Missions et doctrine – PERFORMANCE 47 -->
 
-###### Figure 18. Extraits du tableau de bord RSE de l’APE
-
 <!-- tableau id=p043-t142 pages=43 -->
-Figure 18. Extraits du tableau de bord RSE de l’APE
+- **Titre** : Figure 18. Extraits du tableau de bord RSE de l’APE
 
 | Piliers RSE › Thématique | Sous-thématique | Indicateur | Couverture › Périmètre | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3355,10 +3335,8 @@ Outre les aspects financiers, les deux sociétés sont engagées dans des travau
 
 ### Annexe 1 Participations directes de l’État
 
-###### (en M€, en 2023)
-
 <!-- tableau id=p110-t168 pages=110 -->
-(en M€, en 2023)
+- **Titre** : (en M€, en 2023)
 
 | Entreprises Areva | % détenu par l’État 99,88% | Chiffre d’affaires - 2 | Marge opéra­ tionnelle (EBE) 50 | Résultat net part du groupe 67 | Capitaux propres part du groupe 170 | Dettes financières nettes - 402 | Capacité d’autofinan­ cement - 159 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3990,10 +3968,8 @@ administrateurs nommés par l’AG.
 <!-- p. 131 -->
 <!-- entete-page: Annexes 135 -->
 
-### Annexe 4 Rémunérations des dirigeants des entreprises publiques décidées en 2024
-
 <!-- tableau id=p131-t229 pages=131 -->
-Annexe 4 Rémunérations des dirigeants des entreprises publiques décidées en 2024
+- **Titre** : Annexe 4 Rémunérations des dirigeants des entreprises publiques décidées en 2024
 
 | Entreprises Aéroports de Paris (ADP) | Prénom Augustin | Nom De Romanet | Fonction PDG | Rémunération décidée en 2024 Part variable (montant Total maximal Fixe (montant qui pourrait maximal) être versé en 2025) 350 000 100 000 450 000 | Rémunération décidée en 2024 Part variable (montant Total maximal Fixe (montant qui pourrait maximal) être versé en 2025) 350 000 100 000 450 000 | Rémunération décidée en 2024 Part variable (montant Total maximal Fixe (montant qui pourrait maximal) être versé en 2025) 350 000 100 000 450 000 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4168,9 +4144,8 @@ Annexe 4 Rémunérations des dirigeants des entreprises publiques décidées en
 | › |  | – Deux libérations partielles à hauteur d’un montant global de 17,06 M € (juin) au titre de la souscription au Fonds Ace Aéro Partenaires de 82,50 M € de 2020 (6e libération au titre du Compartiment Plateforme et 8e libération au titre du Compartiment Support) |
 |  |  | – Troisième et quatrième libérations à hauteur de 13 M € (mars) et 6 M € (mai) à la souscription au Fonds France Nucléaire de 50 M € intervenue en octobre 2021 |
 
-* À ces montants s’ajoute l’ensemble des frais (frais de centralisation, frais de courtage, frais d’exécution) à hauteur de 4,87 M €.
-
-** Opérations jusqu’au 30 juin 2024.
+- **Note** : * À ces montants s’ajoute l’ensemble des frais (frais de centralisation, frais de courtage, frais d’exécution) à hauteur de 4,87 M €.
+- **Note** : ** Opérations jusqu’au 30 juin 2024.
 <!-- /tableau -->
 
 <!-- p. 137 -->
@@ -4181,10 +4156,8 @@ Annexe 4 Rémunérations des dirigeants des entreprises publiques décidées en
 
 ### Annexe 6 Recettes et emplois du CAS PFE
 
-###### Recettes
-
 <!-- tableau id=p138-t243 pages=138 -->
-Recettes
+- **Titre** : Recettes
 
 | Année 2014 | Produits de cessions, par l'État, de titres, parts ou droits de sociétés détenus directement ou indirectement 1 613 | Reversement de dotations en capital et de produits de réduction de capital ou de liquidation 220 | Remboursement des avances d'actionnaires et créances assimilé 4 | Remboursements de créances liées à d'au­ tres investissements, de l'État de nature patrimoniale 20 | Versement du budget général 5 011 | TOTAL 6 868 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4206,10 +4179,8 @@ Recettes
 <!-- p. 139 -->
 <!-- entete-page: Annexes 143 Rapport d’activité 2022 – 2023 de l’APE 143 -->
 
-###### Emplois
-
 <!-- tableau id=p139-t142 pages=139 -->
-Emplois
+- **Titre** : Emplois
 
 | Année 2014 | Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés 2 135 | Achats ou souscriptions de titres, parts ou droits de société 384 | Autres investissements financiers de nature patrimoniale 3 | Prestations de services : Commissions bancaires frais juridiques et frais liés aux opérations 2 | Versements au profit du Mécanisme européen de stabilité 3 262 | Désendette­ ment de l’État ou d’établisse­ ments publics de l’État 1 500 | TOTAL 7 286 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4271,10 +4242,8 @@ Le tableau ci-dessus met en regard les ressources du CAS PFE et l’ensemble des
 
 ###### Parité dans les conseils d’administration ou de surveillance des entreprises périmètre de l’APE après les AG 2024
 
-###### (Hors administrateurs salariés et censeurs )
-
 <!-- tableau id=p140-t275 pages=140 -->
-(Hors administrateurs salariés et censeurs )
+- **Titre** : (Hors administrateurs salariés et censeurs )
 
 | Taux de féminisation des administrateurs Global – Portefeuille APE 42 % |
 | --- |
@@ -4283,10 +4252,8 @@ Le tableau ci-dessus met en regard les ressources du CAS PFE et l’ensemble des
 
 ###### Parité dans les conseils d’administration ou de surveillance des entreprises cotées du périmètre de l’APE après les AG 2024 (10 entreprises)
 
-###### (Hors administrateurs représentant les salariés et censeurs)
-
 <!-- tableau id=p140-t400 pages=140 -->
-(Hors administrateurs représentant les salariés et censeurs)
+- **Titre** : (Hors administrateurs représentant les salariés et censeurs)
 
 | Entreprises Représentants de l'État (RE/AE) | Taux de féminisation des administrateurs 48 % | Nombre d’administrateurs (hors RS) 27 | Nombre de femmes 13 |
 | --- | --- | --- | --- |
@@ -4314,10 +4281,8 @@ Le tableau ci-dessus met en regard les ressources du CAS PFE et l’ensemble des
 
 ###### Parité dans les conseils d’administration ou de surveillance des entreprises non cotées du périmètre de l’APE après les AG 2024 (49 entreprises)
 
-###### (Hors administrateurs salariés et censeurs)
-
 <!-- tableau id=p141-t179 pages=141 -->
-(Hors administrateurs salariés et censeurs)
+- **Titre** : (Hors administrateurs salariés et censeurs)
 
 |  | Taux de féminisation des administrateurs | Collège parité | Nombre de femmes |
 | --- | --- | --- | --- |

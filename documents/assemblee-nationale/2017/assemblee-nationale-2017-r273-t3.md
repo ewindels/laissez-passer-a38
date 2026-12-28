@@ -343,16 +343,16 @@ L’évolution des crédits du budget général est commentée en détail dans l
 À l’occasion de l’examen des crédits des différentes missions, la commission a adopté trois amendements, constituant des propositions de modification de l’état B.
 
 <!-- tableau id=p010-t172 pages=10 -->
-AMENDEMENTS DE MODIFICATION DE L’ÉTAT B ADOPTÉS PAR LA COMMISSION
+- **Titre** : AMENDEMENTS DE MODIFICATION DE L’ÉTAT B ADOPTÉS PAR LA COMMISSION
 
 | Numéro d’amendement | Auteurs › Joël Giraud, Sarah El Haïry, Perrine Goulet, Jean- | Mission › Sport, jeunesse | Impact budgétaire (en millions d’euros) |
 | --- | --- | --- | --- |
 | II-CF189 | René Cazeneuve, Christophe Jerretie, Jean-Paul Dugrègne, Christine Pires Beaune et Philippe Vigier | et vie associative | 30 |
 | II-CF208 | Olivier Serva | Outre-mer | 10 |
 | II-CF699 | Olivia Gregoire, Xavier Roseren | Économie | 1,9 |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 L’impact des trois amendements adoptés est neutre en autorisations d’engagement et en crédits de paiement sur le total des crédits bruts ouverts sur le budget général.
 
@@ -366,17 +366,18 @@ Le présent article est un article de récapitulation, dont l’adoption tire le
 
 Les crédits correspondants sont présentés à l’état C annexé au présent projet de loi de finances.
 
-<!-- tableau id=p010-t534 pages=10 unite="(en millions d’euros)" -->
-ÉVOLUTION DES CRÉDITS DES BUDGETS ANNEXES
+<!-- tableau id=p010-t534 pages=10 -->
+- **Titre** : ÉVOLUTION DES CRÉDITS DES BUDGETS ANNEXES
+- **Unité** : (en millions d’euros)
 
 | Budget annexe | Loi de finances initiale pour 2017 › Autorisations d’engagement | Loi de finances initiale pour 2017 › Crédits de paiement | Projet de loi de finances pour 2018 › Autorisations d’engagement | Projet de loi de finances pour 2018 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Contrôle et exploitation aériens | 2 135,4 | 2 135,4 | 2 127,1 | 2 127,1 |
 | Publications officielles et information administrative | 187,5 | 177,1 | 183,3 | 173,3 |
 | Total | 2 322,8 | 2 312,5 | 2 310,4 | 2 300,4 |
-<!-- /tableau -->
 
-Source : loi de finances initiale pour 2017 et présent projet de loi de finances.
+- **Source** : loi de finances initiale pour 2017 et présent projet de loi de finances.
+<!-- /tableau -->
 
 <!-- p. 11 -->
 
@@ -402,8 +403,9 @@ Le présent article est un article de récapitulation, dont l’adoption tire le
 
 - 12 —
 
-<!-- tableau id=p012-t098 pages=12 unite="(en millions d’euros)" -->
-ÉVOLUTION DES CRÉDITS DES COMPTES SPÉCIAUX
+<!-- tableau id=p012-t098 pages=12 -->
+- **Titre** : ÉVOLUTION DES CRÉDITS DES COMPTES SPÉCIAUX
+- **Unité** : (en millions d’euros)
 
 | Comptes spéciaux | LFI 2017 › AE | LFI 2017 › CP | PLF 2018 › AE | PLF 2018 › CP | Écart LFI 2017/PLF 2018 › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -427,9 +429,9 @@ Le présent article est un article de récapitulation, dont l’adoption tire le
 | CCF Prêts et avances à des particuliers ou à des organismes privés | 105,5 | 105,5 | 100,3 | 100,3 | – 5,2 |
 | Sous-total CCF | 128 195,4 | 126 893,4 | 129 351,3 | 129 392,4 | 2 499,0 |
 | Total | 204 290,7 | 203 036,1 | 204 856,4 | 204 973,8 | 1 937,7 |
-<!-- /tableau -->
 
-Source : loi de finances initiale pour 2017 et présent projet de loi de finances.
+- **Source** : loi de finances initiale pour 2017 et présent projet de loi de finances.
+<!-- /tableau -->
 
 Les crédits des CAS sont en baisse de 561 millions d’euros par rapport au niveau adopté en loi de finances initiale pour 2017.
 
@@ -453,8 +455,9 @@ Cette augmentation résulte principalement de deux comptes :
 
 En 2018, le solde des comptes spéciaux, qui regroupent également les comptes de commerce et les comptes d’opérations monétaires visés à l’état E annexé au présent projet de loi de finances, s’établirait à 1,4 milliard d’euros, en baisse de 3,8 milliards d’euros par rapport à la prévision révisée pour 2017.
 
-<!-- tableau id=p013-t292 pages=13 unite="(en milliards d’euros)" -->
-ÉVOLUTION DU SOLDE DES PRINCIPAUX COMPTES SPÉCIAUX
+<!-- tableau id=p013-t292 pages=13 -->
+- **Titre** : ÉVOLUTION DU SOLDE DES PRINCIPAUX COMPTES SPÉCIAUX
+- **Unité** : (en milliards d’euros)
 
 | Comptes spéciaux | LFI 2017 | Prévisions exercice 2017 | Écart LFI 2018/ Prévisions exercice 2017 | PLF 2018 |
 | --- | --- | --- | --- | --- |
@@ -466,9 +469,9 @@ En 2018, le solde des comptes spéciaux, qui regroupent également les comptes d
 | CC Soutien financier au commerce extérieur | 4,3 | 3,8 | – 0,5 | 0,0 |
 | Autres comptes | 0,1 | 0,3 | 0,2 | – 0,2 |
 | Total | 5,4 | 5,2 | – 0,2 | 1,4 |
-<!-- /tableau -->
 
-Source : présent projet de loi de finances.
+- **Source** : présent projet de loi de finances.
+<!-- /tableau -->
 
 Les comptes Participations financières de l’État, Transition énergétique et Soutien financier au commerce extérieur seraient de nouveau à l’équilibre en 2018.
 
@@ -520,8 +523,9 @@ La loi de finances initiale pour 2017 avait fixé les autorisations de découver
 
 Conformément à l’article 42 de la LOLF, les découverts sont votés par compte spécial. La décomposition des autorisations de découvert pour 2018 est ainsi prévue :
 
-<!-- tableau id=p015-t168 pages=15 unite="(en millions d’euros)" -->
-DÉCOUVERT DES COMPTES DE COMMERCE
+<!-- tableau id=p015-t168 pages=15 -->
+- **Titre** : DÉCOUVERT DES COMPTES DE COMMERCE
+- **Unité** : (en millions d’euros)
 
 |  |  |
 | --- | --- |
@@ -538,8 +542,9 @@ DÉCOUVERT DES COMPTES DE COMMERCE
 | Total | 19 881 |
 <!-- /tableau -->
 
-<!-- tableau id=p015-t332 pages=15 unite="(en millions d’euros)" -->
-DÉCOUVERTS DES COMPTES D’OPÉRATIONS MONÉTAIRES
+<!-- tableau id=p015-t332 pages=15 -->
+- **Titre** : DÉCOUVERTS DES COMPTES D’OPÉRATIONS MONÉTAIRES
+- **Unité** : (en millions d’euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -574,8 +579,9 @@ En seconde partie, la loi de finances détermine la répartition de ces plafonds
 
 L’évolution des plafonds des autorisations d’emplois par ministère par rapport à la loi de finances initiale pour 2017 est la suivante.
 
-<!-- tableau id=p017-t385 pages=17 unite="(en équivalents temps plein travaillé – ETPT)" -->
-ÉVOLUTION DES PLAFONDS DES AUTORISATIONS D’EMPLOIS PAR MINISTÈRE
+<!-- tableau id=p017-t385 pages=17 -->
+- **Titre** : ÉVOLUTION DES PLAFONDS DES AUTORISATIONS D’EMPLOIS PAR MINISTÈRE
+- **Unité** : (en équivalents temps plein travaillé – ETPT)
 
 | Ministère | Plafond des autorisations d’emplois prévu LFI 2017 | Plafond des autorisations d’emplois prévu PLF 2018 |
 | --- | --- | --- |
@@ -610,9 +616,9 @@ L’évolution des plafonds des autorisations d’emplois par ministère par rap
 | Publications officielles et information administrative | 763 | 704 |
 | Total Budgets annexes | 11 442 | 11 381 |
 | Total général | 1 944 325 | 1 960 333 |
-<!-- /tableau -->
 
-Source : présent projet de loi de finances.
+- **Source** : présent projet de loi de finances.
+<!-- /tableau -->
 
 Au niveau global, le plafond des autorisations d’emplois pour le budget général s’élève à 1 948 952 ETPT, soit une augmentation de 16 069 ETPT par rapport au niveau fixé en loi de finances initiale pour 2017.
 
@@ -641,8 +647,9 @@ Article 34 Plafonds des emplois des opérateurs de l’État
 
 Le présent article arrête les plafonds des autorisations d’emplois des opérateurs de l’État à 404 472 équivalents temps plein travaillé (ETPT) pour 2018 au lieu de 398 680 ETPT en loi de finances initiale pour 2017, soit une augmentation 5 792 emplois.
 
-<!-- tableau id=p019-t191 pages=19 unite="(en ETPT)" -->
-PLAFOND D’EMPLOIS DES OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p019-t191 pages=19 -->
+- **Titre** : PLAFOND D’EMPLOIS DES OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en ETPT)
 
 | Missions (opérateurs de l’État) | Plafond des autorisations d’emplois LFI 2017 | Plafond des autorisations d’emplois PLF 2018 | Écart |
 | --- | --- | --- | --- |
@@ -674,9 +681,9 @@ PLAFOND D’EMPLOIS DES OPÉRATEURS DE L’ÉTAT
 | Contrôle et exploitation aériens | 812 | 812 | 0 |
 | Contrôle de la circulation et du stationnement routiers | 34 | 41 | 7 |
 | Total | 398 680 | 404 472 | 5 792 |
-<!-- /tableau -->
 
-Source : loi de finances initiale pour 2017 et présent projet de loi de finances.
+- **Source** : loi de finances initiale pour 2017 et présent projet de loi de finances.
+<!-- /tableau -->
 
 Cette hausse résulte essentiellement de mesures de périmètre (+ 7 249 ETPT), dont l’entrée dans le champ des opérateurs de l’établissement public chargé de la formation professionnelle des adultes (AFPA), qui représente 7 710 ETPT.
 
@@ -720,15 +727,16 @@ Ces établissements relèvent du ministère de l’Europe et des affaires étran
 
 Le plafond des autorisations d’emplois s’applique uniquement aux agents de droit local recrutés à durée indéterminée.
 
-<!-- tableau id=p021-t236 pages=21 unite="(en équivalents temps plein – ETP)" -->
-PLAFONDS DES EMPLOIS DES ÉTABLISSEMENTS À AUTONOMIE FINANCIÈRE
+<!-- tableau id=p021-t236 pages=21 -->
+- **Titre** : PLAFONDS DES EMPLOIS DES ÉTABLISSEMENTS À AUTONOMIE FINANCIÈRE
+- **Unité** : (en équivalents temps plein – ETP)
 
 | Mission Action extérieure de l’État | Plafond LFI 2012 | Plafond LFI 2013 | Plafond LFI 2014 | Plafond LFI 2015 | Plafond LFI 2016 | Plafond LFI 2017 | Plafond LFI 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme Diplomatie culturelle et d’influence | 3 540 | 3 600 | 3 564 | 3 489 | 3 449 | 3 449 | 3 449 |
-<!-- /tableau -->
 
-Source : lois de finances initiales.
+- **Source** : lois de finances initiales.
+<!-- /tableau -->
 
 Ce plafond, fixé à 3 449 ETP, est stable depuis la loi de finances initiale pour 2016.
 
@@ -753,8 +761,9 @@ Ces dispositions sont de nature à améliorer l’information du Parlement, à r
 
 Les plafonds d’emplois des autorités publiques indépendantes, fixés en loi de finances initiale, sont relativement stables sur moyenne période.
 
-<!-- tableau id=p022-t283 pages=22 unite="(en ETPT)" -->
-ÉVOLUTION DES PLAFONDS D’EMPLOIS DES AUTORITÉS PUBLIQUES INDÉPENDANTES
+<!-- tableau id=p022-t283 pages=22 -->
+- **Titre** : ÉVOLUTION DES PLAFONDS D’EMPLOIS DES AUTORITÉS PUBLIQUES INDÉPENDANTES
+- **Unité** : (en ETPT)
 
 | Autorité | LFI 2012 | LFI 2013 | LFI 2014 | LFI 2015 | LFI 2016 | LFI 2017 | PLF 2018 | Écart entre LFI 2017 et PLF 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -768,9 +777,9 @@ Les plafonds d’emplois des autorités publiques indépendantes, fixés en loi 
 | HAS – Haute Autorité de santé | 409 | 411 | 394 | 395 | 394 | 395 | 395 | 0 |
 | MNE – Médiateur national de l’énergie | 47 | 46 | 41 | 41 | 41 | 41 | 41 | 0 |
 | Total | 2 277 | 2 289 | 2 269 | 2 561 | 2 562 | 2 573 | 2 577 | \+ 4 |
-<!-- /tableau -->
 
-Source : lois de finances initiales, présent projet de loi de finances. (1) Loi précitée, article 106. (2) Loi n° 2017-55 du 20 janvier 2017 portant statut général des autorités administratives indépendantes et des
+- **Source** : lois de finances initiales, présent projet de loi de finances. (1) Loi précitée, article 106. (2) Loi n° 2017-55 du 20 janvier 2017 portant statut général des autorités administratives indépendantes et des
+<!-- /tableau -->
 
 autorités publiques indépendantes. L’article 52 de la présente loi a abrogé l’article 106 de la loi de finances précitée.
 
@@ -811,16 +820,16 @@ Les programmes concernés par la majoration des plafonds de reports de crédits 
 PROGRAMMES CONCERNÉS PAR UNE MAJORATION DE REPORTS
 
 <!-- tableau id=p025-t500 pages=25 -->
-DE CRÉDITS DE PAIEMENT
+- **Titre** : DE CRÉDITS DE PAIEMENT
 
 | Mission | Programme | Motif de report |
 | --- | --- | --- |
 | Aide publique au développement | Aide économique et financière au développement | Report d’une opération de traitement de dette d’un État étranger |
 | › Conseil et contrôle de l’État | Conseil d’État et autres juridictions administratives | Report sur 2018 du financement de travaux immobiliers |
 | ›› Administration générale et territoriale de l’État | Vie politique, cultuelle et associative | Délais de remboursements des dépenses de campagne des candidats aux élections présidentielle, législatives et sénatoriales |
-<!-- /tableau -->
 
-Source : présent projet de loi de finances.
+- **Source** : présent projet de loi de finances.
+<!-- /tableau -->
 
 <!-- p. 26 -->
 <!-- entete-page: — 26 — -->
@@ -886,7 +895,7 @@ A.  CADRAGE GÉNÉRAL SUR LA CSG
 S’agissant des revenus du capital, sont assujetties à la CSG les personnes qui sont domiciliées fiscalement en France. Néanmoins, sont également redevables de la CSG les non-résidents sur leurs revenus fonciers et sur leurs plus-values immobilières de source française, et ce depuis la deuxième loi de finances rectificative pour 2012 (2).
 
 <!-- tableau id=p028-t476 pages=28 -->
-● Le taux de la CSG varie selon les différentes catégories de revenus, comme le retrace le tableau ci-après :
+- **Titre** : ● Le taux de la CSG varie selon les différentes catégories de revenus, comme le retrace le tableau ci-après :
 
 | Catégories de revenus | Taux de CSG |
 | --- | --- |
@@ -914,8 +923,9 @@ S’agissant des revenus du capital, sont assujetties à la CSG les personnes qu
 
 - Ses recettes nettes ont atteint 97 milliards d’euros en 2016, dont environ 69 % au titre de la CSG pesant sur les revenus d’activité, 19,3 % sur les revenus de remplacement et 10,7 % sur les revenus du capital.
 
-<!-- tableau id=p029-t246 pages=29 unite="(en millions d’euros)" -->
-ÉVOLUTION DU MONTANT DE LA CSG DEPUIS 2010
+<!-- tableau id=p029-t246 pages=29 -->
+- **Titre** : ÉVOLUTION DU MONTANT DE LA CSG DEPUIS 2010
+- **Unité** : (en millions d’euros)
 
 | Revenus | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -928,9 +938,9 @@ S’agissant des revenus du capital, sont assujetties à la CSG les personnes qu
 | Jeux | 400 | 349 | 351 | 349 | 346 | 355 | 365 |
 | Majorations et pénalités | 212 | 181 | 238 | 212 | 205 | 183 | 234 |
 | CSG nette (après consolidation et reprises) | 83 054 | 86 551 | 89 906 | 90 483 | 91 702 | 94 258 | 97 004 |
-<!-- /tableau -->
 
-Source : rapports de la commission des comptes de la sécurité sociale.
+- **Source** : rapports de la commission des comptes de la sécurité sociale.
+<!-- /tableau -->
 
 B.  LA DÉDUCTIBILITÉ D’UNE PART MAJORITAIRE DE LA CSG POUR LES
 
@@ -973,7 +983,7 @@ Toutefois, la loi de finances pour 2013 est revenue sur la déductibilité de la
 - En application du I de l’article 154 quinquies du CSG, la part déductible de la CSG pour les revenus d’activité s’élève à 5,1 %. S’agissant des revenus de remplacement, lorsque leurs titulaires relèvent du taux de 6,6 % ou de 6,2 %, la part déductible est de respectivement 4,2 % ou 3,8 %. Pour les personnes relevant du taux réduit à 3,8 %, la totalité de la CSG acquittée est déductible du revenu imposable.
 
 <!-- tableau id=p031-t362 pages=31 -->
-PART DE CSG DÉDUCTIBLE ET NON DÉDUCTIBLE POUR LES DIFFÉRENTES CATÉGORIES DE REVENUS
+- **Titre** : PART DE CSG DÉDUCTIBLE ET NON DÉDUCTIBLE POUR LES DIFFÉRENTES CATÉGORIES DE REVENUS
 
 | Catégories de revenus | CSG déductible | CSG non déductible | Total | Part de CSG déductible |
 | --- | --- | --- | --- | --- |
@@ -1062,7 +1072,7 @@ Si la distinction entre ces deux catégories de revenus du capital semble repose
 Le tableau ci-dessous offre une vision d’ensemble des revenus du capital en fonction du mode de leur mode d’imposition.
 
 <!-- tableau id=p034-t443 pages=34-35 -->
-L’IMPOSITION DES REVENUS DU CAPITAL
+- **Titre** : L’IMPOSITION DES REVENUS DU CAPITAL
 
 | Catégorie de revenus | Modalités d’imposition à l’IR |
 | --- | --- |
@@ -1102,7 +1112,7 @@ Le tableau ci-dessous synthétise l’évolution des prélèvements sociaux sur 
 LES PRÉLÈVEMENTS SOCIAUX SUR LES REVENUS DU CAPITAL
 
 <!-- tableau id=p036-t417 pages=36 -->
-ET LA PART DÉDUCTIBLE DE LA CSG
+- **Titre** : ET LA PART DÉDUCTIBLE DE LA CSG
 
 | Année | Total des prélèvements sociaux | dont CSG | Part de la CSG déductible (en points) | Part de la CSG non déductible (en points) |
 | --- | --- | --- | --- | --- |
@@ -1235,7 +1245,7 @@ En revanche, les autres revenus de remplacement, notamment les allocations chôm
 <!-- entete-page: — 41 — -->
 
 <!-- tableau id=p041-t096 pages=41 -->
-VENTILATION DES RECETTES SUPPLÉMENTAIRES ISSUES DE LA HAUSSE DE 1,7 POINT DE CSG EN 2018
+- **Titre** : VENTILATION DES RECETTES SUPPLÉMENTAIRES ISSUES DE LA HAUSSE DE 1,7 POINT DE CSG EN 2018
 
 | Nature des revenus | Montant de recettes supplémentaires de CSG |
 | --- | --- |
@@ -1247,9 +1257,9 @@ VENTILATION DES RECETTES SUPPLÉMENTAIRES ISSUES DE LA HAUSSE DE 1,7 POINT DE CS
 | Revenus du capital | 2,2 |
 | Jeux | 0,1 |
 | Total | 22,9 |
-<!-- /tableau -->
 
-Source : évaluation préalable du présent article.
+- **Source** : évaluation préalable du présent article.
+<!-- /tableau -->
 
 III.  LE DISPOSITIF PROPOSÉ
 
@@ -1273,7 +1283,7 @@ L’alinéa 8 (III) prévoit que la hausse de la part déductible de CSG s’app
 ÉVOLUTION DE LA PART DE CSG DÉDUCTIBLE ET NON DÉDUCTIBLE POUR LES REVENUS
 
 <!-- tableau id=p042-t134 pages=42 -->
-D’ACTIVITÉ ET DE REMPLACEMENT
+- **Titre** : D’ACTIVITÉ ET DE REMPLACEMENT
 
 | Catégories de revenus | Droit existant › CSG déductibl e | Droit existant › CSG non déductibl e | Droit existant › Tota l | Droit existant › Proportio n de CSG déductible | Droit proposé › CSG déductibl e | Droit proposé › CSG non déductibl e | Droit proposé › Tota l | Droit proposé › Proportio n de CSG déductible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1397,7 +1407,7 @@ Le tableau ci-dessous synthétise les revenus du capital impactés par l’artic
 <!-- entete-page: — 47 — -->
 
 <!-- tableau id=p047-t087 pages=47-48 -->
-LES REVENUS DU CAPITAL IMPACTÉS PAR LA MISE EN PLACE DU PFU
+- **Titre** : LES REVENUS DU CAPITAL IMPACTÉS PAR LA MISE EN PLACE DU PFU
 
 | Dénomination | Modalités d’impositions actuelles | Modalités d’imposition à compter du 1er janvier 2018 |
 | --- | --- | --- |
@@ -1494,8 +1504,9 @@ La hausse de CSG déductible a été décomposée en plusieurs sous-assiettes, �
 
 VENTILATION DES RECETTES SUPPLÉMENTAIRES DE CSG
 
-<!-- tableau id=p051-t106 pages=51 unite="(en milliards d’euros)" -->
-ISSUES DE LA HAUSSE DE 1,7 POINT DE CSG EN 2018
+<!-- tableau id=p051-t106 pages=51 -->
+- **Titre** : ISSUES DE LA HAUSSE DE 1,7 POINT DE CSG EN 2018
+- **Unité** : (en milliards d’euros)
 
 | Nature des revenus | Montant de recettes supplémentaires de CSG | Taux marginal d’imposition moyen | Effet retour au titre de l’IR acquitté en 2019 |
 | --- | --- | --- | --- |
@@ -1508,9 +1519,9 @@ ISSUES DE LA HAUSSE DE 1,7 POINT DE CSG EN 2018
 | Revenus fonciers | 0,7 | 25,6 % | 0,18 |
 | Revenus du capital hors revenus fonciers | 1,6 | – | – |
 | Total | 22,9 | – | 3,9 |
-<!-- /tableau -->
 
-Source : évaluation préalable.
+- **Source** : évaluation préalable.
+<!-- /tableau -->
 
 S’agissant des revenus du capital, il a été retenu pour hypothèse que le retour au titre de l’impôt sur le revenu serait nul pour les revenus se trouvant dans le champ du PFU, puisque les seuls contribuables ayant vocation à opter pour l’imposition au barème seraient les foyers non imposés – et dans ce cas, il n’y aurait pas de retour au titre de l’impôt sur le revenu. En revanche, les revenus fonciers, qui ne se trouvent pas dans le champ du PFU, resteront systématiquement soumis au barème, ce qui devrait se traduire par un des moindres recettes d’impôt sur le revenu de l’ordre de 200 millions d’euros.
 
@@ -1550,8 +1561,9 @@ In fine, la diminution des recettes d’impôt sur le revenu résultant de la ba
 <!-- p. 53 -->
 <!-- entete-page: — 53 — -->
 
-<!-- tableau id=p053-t098 pages=53 unite="(en milliards d’euros)" -->
-EFFET RETOUR DE LA « BASCULE » AU TITRE DE L’IMPÔT SUR LE REVENU EN 2019
+<!-- tableau id=p053-t098 pages=53 -->
+- **Titre** : EFFET RETOUR DE LA « BASCULE » AU TITRE DE L’IMPÔT SUR LE REVENU EN 2019
+- **Unité** : (en milliards d’euros)
 
 | Nature des revenus | Montant de recettes de CSG | Taux marginal d’imposition moyen | Effet retour au titre de l’IR | Gain de pouvoir d’achat résultant des allégements de cotisations et des primes | Taux marginal d’imposition moyen | Effet retour au titre de l’IR | Effet retour au titre de l’IR consolidé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1573,8 +1585,9 @@ De ce fait, l’effet « retour » au titre de l’impôt sur le revenu en 2020 
 <!-- p. 54 -->
 <!-- entete-page: — 54 — -->
 
-<!-- tableau id=p054-t098 pages=54 unite="(en milliards d’euros)" -->
-EFFET RETOUR DE LA « BASCULE » AU TITRE DE L’IMPÔT SUR LE REVENU EN 2020
+<!-- tableau id=p054-t098 pages=54 -->
+- **Titre** : EFFET RETOUR DE LA « BASCULE » AU TITRE DE L’IMPÔT SUR LE REVENU EN 2020
+- **Unité** : (en milliards d’euros)
 
 | Nature des revenus | Montant de recettes de CSG | Taux marginal d’imposition moyen | Effet retour au titre de l’IR | Gain de pouvoir d’achat résultant des allégements de cotisations et des primes | Taux marginal d’imposition moyen | Effet retour au titre de l’IR | Effet retour au titre de l’IR consolidé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1670,7 +1683,7 @@ La réduction d’impôt s’applique aux contribuables domiciliés fiscalement 
 <!-- entete-page: — 58 — -->
 
 <!-- tableau id=p058-t087 pages=58 -->
-TABLEAU RÉCAPITULATIF DES LOGEMENTS OUVRANT DROIT À LA RÉDUCTION D’IMPÔT
+- **Titre** : TABLEAU RÉCAPITULATIF DES LOGEMENTS OUVRANT DROIT À LA RÉDUCTION D’IMPÔT
 
 | Type de logement | Conditions particulières à respecter |
 | --- | --- |
@@ -1725,7 +1738,7 @@ Il en résulte que le contribuable peut s’engager à louer le bien pour une p�
 Enfin, s’agissant des investissements locatifs réalisés outre-mer, le taux de la réduction d’impôt, fixé à 29 % pour un engagement de location de neuf ans, est ramené à 23 % pour un engagement de location de six ans, tandis qu’il s’établit à 32 % pour un engagement de douze ans.
 
 <!-- tableau id=p060-t491 pages=60 -->
-TAUX DE RÉDUCTION D’IMPÔT APPLICABLES EN FONCTION DE LA DURÉE ET DU LIEU DE L’INVESTISSEMENT
+- **Titre** : TAUX DE RÉDUCTION D’IMPÔT APPLICABLES EN FONCTION DE LA DURÉE ET DU LIEU DE L’INVESTISSEMENT
 
 | Taux | Engagement de location de six années | Engagement de location de neuf années | Engagement de location de douze années |
 | --- | --- | --- | --- |
@@ -1833,15 +1846,15 @@ FISCAL EN 2016
 - La réduction d’impôt « Pinel » bénéficiait en 2016 à près de 60 000 foyers fiscaux, pour une dépense fiscale de 191 millions d’euros, tandis que les prévisions de pertes de recettes pour 2017 et 2018 s’établissent à respectivement 354 et 554 millions d’euros.
 
 <!-- tableau id=p063-t289 pages=63 -->
-ÉVOLUTION DE LA DÉPENSE FISCALE ASSOCIÉE AU PINEL-DUFLOT
+- **Titre** : ÉVOLUTION DE LA DÉPENSE FISCALE ASSOCIÉE AU PINEL-DUFLOT
 
 | Année | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Pertes de recettes (en millions d’euros) | – | 20 | 77 | 191 | 354 | 554 |
 | Nombre de foyers fiscaux bénéficiaires | – | 7 016 | 25 307 | 59 044 | – | – |
-<!-- /tableau -->
 
-Source : tome II des Évaluations des voies et moyens annexées aux projets de loi de finances.
+- **Source** : tome II des Évaluations des voies et moyens annexées aux projets de loi de finances.
+<!-- /tableau -->
 
 En l’absence de réponses du Gouvernement aux questions du Rapporteur général, il n’est pas possible de présenter de chiffres plus détaillés et actualisés. En se fondant sur des chiffres transmis en 2016, environ 34 000 foyers fiscaux ont déclaré un investissement au titre de la réduction d’impôt « Duflot » ou « Pinel » au titre de l’imposition de revenus de 2015, pour un montant total d’investissements de 5,922 milliards d’euros – soit un investissement moyen de 173 700 euros. Environ 25 000 foyers fiscaux ont déclaré de tels investissements « Duflot » et « Pinel » en 2013 et 2014.
 
@@ -1864,8 +1877,9 @@ Par ailleurs, l’incidence sur le budget de l’État de ces différentes mesur
 
 ÉVOLUTION DE LA DÉPENSE FISCALE EN FAVEUR DE L’INVESTISSEMENT LOCATIF
 
-<!-- tableau id=p064-t336 pages=64 unite="(en millions d’euros)" -->
-EN MÉTROPOLE
+<!-- tableau id=p064-t336 pages=64 -->
+- **Titre** : EN MÉTROPOLE
+- **Unité** : (en millions d’euros)
 
 | Dispositif | Nombre de bénéficiaires en 2016 | Fin d’incidence budgétaire | Coût 2011 | Coût 2012 | Coût 2013 | Coût 2014 | Coût 2015 | Coût 2016 | Coût 2017 | Coût 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2138,7 +2152,7 @@ La zone C correspond au reste du territoire national.
 VENTILATION DE LA POPULATION, DU NOMBRE DE MÉNAGES ET DU NOMBRE DE
 
 <!-- tableau id=p068-t199 pages=68 -->
-COMMUNES PAR ZONES A BIS, A, B1, B2 ET C
+- **Titre** : COMMUNES PAR ZONES A BIS, A, B1, B2 ET C
 
 | Zone | Population(1) | Nombre de ménages (1) | Nombre de communes (2) |
 | --- | --- | --- | --- |
@@ -2192,7 +2206,7 @@ Sur la base des données de la direction générale des finances publiques (DGFi
 RÉPARTITION DE LA PART DE CHAQUE DISPOSITIF FISCAL
 
 <!-- tableau id=p070-t296 pages=70 -->
-SELON LES ZONES GÉOGRAPHIQUES
+- **Titre** : SELON LES ZONES GÉOGRAPHIQUES
 
 | Zones | « 2013 | « Scellier » 2014 | » 2015 | « Scellier 2013 | » 2014 | intermédiaire 2015 | 2013 | « Duflot » 2014 | 2015 | « Pinel 2014 | » 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2201,9 +2215,9 @@ SELON LES ZONES GÉOGRAPHIQUES
 | ›› B1 | 42,29 % | 40,06 % | 40,84 % | 52,74 % | 52,6 % | 49,17 % | 61,62 % | 61 % | 54,99 % | 63,53 % | 60,92 % |
 | ›› B2 | 15,97 % | 12,16 % | 13,84 % | 15,29 % | 12,56 % | 15,56 % | 18,41 % | 13,88 % | 9,58 % | 12,97 % | 12,94 % |
 | › C | 0,17 % | 0,33 % | 0,58 % | 0,08 % | 0,13 % | 0,22 % | – | – | – | – | – |
-<!-- /tableau -->
 
-Source : DGFiP, retraitement de la Cour des comptes.
+- **Source** : DGFiP, retraitement de la Cour des comptes.
+<!-- /tableau -->
 
 Ces chiffres permettent de constater que les investissements réalisés en zone B2 représentent environ 13 % des opérations dans le cadre du dispositif « Pinel » – cette part étant d’ailleurs relativement constante pour les différents dispositifs incitatifs qui se sont succédé.
 
@@ -2245,16 +2259,17 @@ Ce chiffre est proche de celui constaté pour l’année 2015, pour laquelle le 
 
 - En l’absence de réponses du Gouvernement aux questions du Rapporteur général sur la chronique de coût de la prorogation de quatre années du dispositif « Pinel », il est difficile d’établir une projection de la dépense fiscale associée au dispositif jusqu’à son extinction. Néanmoins, sur la base de chiffres non actualisés, car transmis en 2016 lors de la prorogation d’un an réalisée par la loi de finances pour 2017, ainsi que des données de l’évaluation préalable sur l’effet budgétaire de la présente prorogation en 2019, 2020, 2021 et 2022, il est possible d’établir le tableau suivant :
 
-<!-- tableau id=p072-t262 pages=72 unite="(en millions d’euros)" -->
-PROJECTION DE LA DÉPENSE FISCALE ASSOCIÉE AU DUFLOT-PINEL À PARTIR DE 2014
+<!-- tableau id=p072-t262 pages=72 -->
+- **Titre** : PROJECTION DE LA DÉPENSE FISCALE ASSOCIÉE AU DUFLOT-PINEL À PARTIR DE 2014
+- **Unité** : (en millions d’euros)
 
 | Année | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépense fiscale avant la prorogation LFI 2018 | 20 | 77 | 191 | 354 | 554 | 695 | 756 | 752 | 734 | 677 | 577 | 455 | 333 |
 | Dépense fiscale après la prorogation LFI 2018 | 20 | 77 | 191 | 354 | 554 | 754 | 915 | 1 112 | 1 300 | nc | nc | nc | nc |
-<!-- /tableau -->
 
-Source : tome II des Évaluations des voies et moyens annexées aux projets de loi de finances et DGFiP.
+- **Source** : tome II des Évaluations des voies et moyens annexées aux projets de loi de finances et DGFiP.
+<!-- /tableau -->
 
 Ainsi, la réduction d’impôt « Pinel » devrait occasionner des pertes de recettes de 1,3 milliard d’euros en 2022 ; son coût devrait croître jusqu’en 2024-2025, pour diminuer ensuite.
 
@@ -3077,7 +3092,7 @@ Dans la perspective, d’une part, de simplifier les critères d’éligibilité
 <!-- entete-page: — 106 — -->
 
 <!-- tableau id=p106-t087 pages=106 -->
-ÉVOLUTION DES OPÉRATIONS ÉLIGIBLES AU PTZ
+- **Titre** : ÉVOLUTION DES OPÉRATIONS ÉLIGIBLES AU PTZ
 
 | Loi de finances | Logement neuf | Logement ancien |
 | --- | --- | --- |
@@ -3085,9 +3100,9 @@ Dans la perspective, d’une part, de simplifier les critères d’éligibilité
 | › LFI 2012 | Acquisition ou construction d’un logement justifiant d’un niveau élevé de performances énergétiques | Acquisition d’un logement sous condition de vente du parc social à ses occupants |
 | ›› LFI 2015 | Acquisition ou construction | Acquisition d’un logement, sous condition de vente du parc social à ses occupants ou sous condition de travaux dans 5 920 communes, situées principalement en zone C, répondant à certains critères (moins de 10 000 habitants, taux de vacance supérieur ou égal à 8 %, nombre minimal d’équipements de proximité) |
 | ›› LFI 2016 | Acquisition ou construction | Acquisition d’un logement sous condition de vente du parc social à ses occupants ou sous condition de travaux (élargissement du PTZ à l’ensemble du territoire français) |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 Ainsi, le PTZ permet actuellement de financer la construction ou l’acquisition d’un logement neuf, à savoir :
 
@@ -3140,15 +3155,15 @@ destinées à occuper à titre de résidence principale le logement, divisé par
 COEFFICIENT FAMILIAL APPLICABLE POUR LE CALCUL
 
 <!-- tableau id=p108-t157 pages=108 -->
-DE LA CONDITION DE RESSOURCE
+- **Titre** : DE LA CONDITION DE RESSOURCE
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de personnes | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 et plus |
 | Coefficient familial | 1 | 1,4 | 1,7 | 2 | 2,3 | 2,6 | 2,9 | 3,2 |
-<!-- /tableau -->
 
-Source : article L. 31-10-10 du code de la construction et de l’habitation.
+- **Source** : article L. 31-10-10 du code de la construction et de l’habitation.
+<!-- /tableau -->
 
 L’article L. 31-10-5 du CCH dispose que le montant total des ressources pris en compte pour bénéficier du PTZ est le plus élevé des deux montants suivants :
 
@@ -3167,8 +3182,9 @@ La loi prévoit enfin que le plafond de ressources fixé pour bénéficier du PT
 
 PLAFONDS DE RESSOURCES PAR ZONE GÉOGRAPHIQUE ET PAR COMPOSITION DU
 
-<!-- tableau id=p109-t106 pages=109 unite="(en euros)" -->
-MÉNAGE POUR BÉNÉFICIER DU PTZ
+<!-- tableau id=p109-t106 pages=109 -->
+- **Titre** : MÉNAGE POUR BÉNÉFICIER DU PTZ
+- **Unité** : (en euros)
 
 | Nombre de personnes | Zone A | Zone B1 | Zone B2 | Zone C |
 | --- | --- | --- | --- | --- |
@@ -3180,9 +3196,9 @@ MÉNAGE POUR BÉNÉFICIER DU PTZ
 | 6 | 96 200 | 78 000 | 70 200 | 62 400 |
 | 7 | 107 300 | 87 000 | 78 300 | 69 600 |
 | 8 et plus | 118 400 | 96 000 | 86 400 | 76 800 |
-<!-- /tableau -->
 
-Note : le plafond de ressource pour un ménage de deux personnes situé dans une commune de la zone A (ex. région parisienne) est de 51 800 euros (37 000 euros multipliés par le coefficient familial de 1,4). Source : article R. 31-10-3-1 du code de la construction et de l’habitation.
+- **Note** : le plafond de ressource pour un ménage de deux personnes situé dans une commune de la zone A (ex. région parisienne) est de 51 800 euros (37 000 euros multipliés par le coefficient familial de 1,4). Source : article R. 31-10-3-1 du code de la construction et de l’habitation.
+<!-- /tableau -->
 
 Le zonage géographique du PTZ
 
@@ -3213,8 +3229,9 @@ Le décret du 29 décembre 2015 (1) modifiant l’article R. 31-10-10 du CCH pr�
 
 PLAFONDS DU COÛT DE L’OPÉRATION PAR ZONE GÉOGRAPHIQUE
 
-<!-- tableau id=p110-t257 pages=110 unite="(en euros)" -->
-ET PAR COMPOSITION DU MÉNAGE
+<!-- tableau id=p110-t257 pages=110 -->
+- **Titre** : ET PAR COMPOSITION DU MÉNAGE
+- **Unité** : (en euros)
 
 | Nombre de personnes | Zone A | Zone B1 | Zone B2 | Zone C |
 | --- | --- | --- | --- | --- |
@@ -3223,9 +3240,9 @@ ET PAR COMPOSITION DU MÉNAGE
 | 3 | 255 000 | 230 000 | 187 000 | 170 000 |
 | 4 | 300 000 | 270 000 | 220 000 | 200 000 |
 | 5 et plus | 345 000 | 311 000 | 253 000 | 230 000 |
-<!-- /tableau -->
 
-Note : pour un célibataire et pour un projet immobilier de 150 000 euros en zone B1, le montant pris en compte pour le calcul du prêt est 135 000 euros (plafond atteint) ; à l’inverse, pour un projet immobilier de 100 000 euros en zone B2, le montant pris en compte pour le calcul du prêt est 100 000 euros (plafond non-atteint). Source : article R. 31-10-10 du code de la construction et de l’habitation.
+- **Note** : pour un célibataire et pour un projet immobilier de 150 000 euros en zone B1, le montant pris en compte pour le calcul du prêt est 135 000 euros (plafond atteint) ; à l’inverse, pour un projet immobilier de 100 000 euros en zone B2, le montant pris en compte pour le calcul du prêt est 100 000 euros (plafond non-atteint). Source : article R. 31-10-10 du code de la construction et de l’habitation.
+<!-- /tableau -->
 
 À partir du coût total de l’opération, le cas échéant en tenant compte du plafond, l’article L. 31-10-9 du CCH précise que la quotité du PTZ est fonction, d’une part, de la localisation du logement et, d’autre part, de son caractère neuf ou, pour un logement ancien, du respect de la condition de travaux. Il prévoit également qu’elle ne peut pas être supérieure à 40 % ni inférieure à 10 % du coût total de l’opération. La loi de finances pour 2015 a sensiblement augmenté la borne supérieure de la quotité de 35 % à 40 % afin d’élargir les projets éligibles au PTZ.
 
@@ -3256,17 +3273,18 @@ L’article R. 31-10-11 du CCH précise les plafonds de revenus permettant de d�
 
 PLAFONDS DE REVENUS POUR UNE PERSONNE PERMETTANT DE DÉTERMINER
 
-<!-- tableau id=p111-t499 pages=111 unite="(en euros)" -->
-L’APPARTENANCE À UNE TRANCHE
+<!-- tableau id=p111-t499 pages=111 -->
+- **Titre** : L’APPARTENANCE À UNE TRANCHE
+- **Unité** : (en euros)
 
 | Tranches | Zone A | Zone B1 | Zone B2 | Zone C |
 | --- | --- | --- | --- | --- |
 | 1 | ≤ 22 000 | ≤ 19 500 | ≤ 16 500 | ≤ 14 000 |
 | 2 | ≤ 25 000 | ≤ 21 500 | ≤ 18 000 | ≤ 15 000 |
 | 3 | ≤ 37 000 | ≤ 30 000 | ≤ 27 000 | ≤ 24 000 |
-<!-- /tableau -->
 
-Source : article R. 31-10-11 du code de la construction et de l’habitation.
+- **Source** : article R. 31-10-11 du code de la construction et de l’habitation.
+<!-- /tableau -->
 
 L’appartenance à l’une des tranches mentionnées ci-dessus est déterminée pour les ménages de plus d’une personne par la correspondance entre, d’une part, les limites de tranche et, d’autre part, le montant total des ressources divisé par le coefficient familial présenté précédemment.
 
@@ -3276,7 +3294,7 @@ L’appartenance à l’une des tranches mentionnées ci-dessus est déterminée
 Une fois l’appartenance à une tranche déterminée, la fraction du prêt faisant l’objet d’un différé de remboursement et la durée de chacune des périodes de remboursement sont fixées dans les conditions suivantes :
 
 <!-- tableau id=p112-t137 pages=112 -->
-CONDITIONS DE REMBOURSEMENT DU PTZ EN FONCTION DES TRANCHES
+- **Titre** : CONDITIONS DE REMBOURSEMENT DU PTZ EN FONCTION DES TRANCHES
 
 | Tranches | Capital différé | Durée de la période 1 | Durée de la période 2 |
 | --- | --- | --- | --- |
@@ -3294,7 +3312,7 @@ Par exemple, un couple cherchant à acquérir un logement dans une zone B2 et do
 Enfin, l’article L. 31-10-6 du CCH impose que « le logement doit demeurer la résidence principale de l’emprunteur et ne peut être proposé à la location » pendant une période de six ans suivant la date de versement du prêt. Cette condition de résidence a été assouplie par la loi de finances pour 2016, puisqu’elle courrait auparavant pour l’intégralité de la durée de remboursement du prêt, soit potentiellement pendant vingt-cinq ans.
 
 <!-- tableau id=p112-t507 pages=112 -->
-QUELQUES CAS PRATIQUES D’APPLICATION DU PTZ
+- **Titre** : QUELQUES CAS PRATIQUES D’APPLICATION DU PTZ
 
 | Composition du ménage | Zone | Revenus annuels | Prix de l’achat | Montant PTZ | Période de différé | Durée totale du PTZ | Gain pour le ménage (1) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3309,7 +3327,7 @@ QUELQUES CAS PRATIQUES D’APPLICATION DU PTZ
 <!-- entete-page: — 113 — -->
 
 <!-- tableau id=p113-t087 pages=113 -->
-SYNTHÈSE DES CONDITIONS DU BÉNÉFICE DU PTZ
+- **Titre** : SYNTHÈSE DES CONDITIONS DU BÉNÉFICE DU PTZ
 
 | Critères | PTZ pour les logements anciens | PTZ pour les logements neufs |
 | --- | --- | --- |
@@ -3320,9 +3338,9 @@ SYNTHÈSE DES CONDITIONS DU BÉNÉFICE DU PTZ
 | ›› Condition de ressources | Sous condition de ressource, en fonction de la composition du ménage et de la localisation du logement dans un zonage géographique tenant compte du déséquilibre entre l’offre et la demande de logements (zones A, B1, B2 et C) : pour une personne seule, de 37 000 euros en zone A à 24 000 euros en zone C |  |
 | ›› Montant du prêt | Le montant du PTZ dépend d’une quotité (un pourcentage) appliquée au coût total de l’opération, dans la limite d’un plafond. La quotité est fixée à 40 % pour un logement neuf ou pour un logement ancien respectant la condition de travaux et à 10 % pour un logement ancien respectant la condition de vente du parc social à ses occupants. Le montant total de l’opération pris en compte pour le calcul du prêt ne peut être supérieur à un plafond fixé en fonction de la composition du ménage et de la localisation du logement dans un zonage géographique tenant compte du déséquilibre entre l’offre et la demande de logements (zones A, B1, B2 et C) : pour une personne seule, de 150 000 euros en zone A à 100 000 euros en zone C |  |
 | ›› Modalité de remboursement du prêt | En fonction des revenus et de la composition du ménage, ainsi que de la localisation du logement dans un zonage géographique tenant compte du déséquilibre entre l’offre et la demande de logements (zones A, B1, B2 et C) : durée du prêt de 20 à 25 ans avec une première période sans mensualité de 5 à 15 ans. |  |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 B.  L’EFFORT FINANCIER CONSENTI PAR LES ÉTABLISSEMENTS DE
 
@@ -3361,7 +3379,7 @@ Outre l’effet conjoncturel lié à la baisse des taux d’intérêt, les princ
 - l’augmentation de la quotité du PTZ à 40 % pour toutes les tranches et quelle que soit la zone (impact sur le nombre de prêts non quantifiable).
 
 <!-- tableau id=p115-t169 pages=115 -->
-NOMBRE DE PTZ ÉMIS OU MIS EN FORCE EN FRANCE MÉTROPOLITAINE
+- **Titre** : NOMBRE DE PTZ ÉMIS OU MIS EN FORCE EN FRANCE MÉTROPOLITAINE
 
 | Année | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3381,7 +3399,7 @@ L’augmentation de la quotité du PTZ à 40 % pour toutes les tranches et quell
 RÉPARTITION DES PTZ PAR ZONE GÉOGRAPHIQUE EN FRANCE MÉTROPOLITAINE
 
 <!-- tableau id=p116-t099 pages=116 -->
-EN 2016 ET EN 2015
+- **Titre** : EN 2016 ET EN 2015
 
 | 2016 | Zone A | Zone B1 | Zone B2 | Zone C | Ensemble |
 | --- | --- | --- | --- | --- | --- |
@@ -3396,9 +3414,9 @@ EN 2016 ET EN 2015
 | › Montant moyen de l’opération | 227 103 € | 196 714 € | 186 009 € | 170 144 € | 192 592 € |
 | › Montant moyen du PTZ | 50 080 € | 45 651 € | 33 693 € | 26 501 € | 37 656 € |
 | Quotité du PTZ | 22,3 % | 23,3 % | 18,3 % | 15,8 % | 19,6 % |
-<!-- /tableau -->
 
-Source : SGFGAS.
+- **Source** : SGFGAS.
+<!-- /tableau -->
 
 Du fait de la hausse du nombre de PTZ émis ainsi que du montant moyen du PTZ, le montant prêté a atteint 7,4 milliards d’euros en 2016 (2,2 milliards d’euros en 2015) pour un montant total d’opération de 22 milliards d’euros (11,3 milliards d’euros en 2015), soit une hausse du montant total des opérations de 94 % par rapport à 2015.
 
@@ -3416,7 +3434,7 @@ Ainsi, les PTZ pour les logements neufs représentent 77 % des PTZ émis en 2016
 PRINCIPALES CARACTÉRISTIQUES DES PTZ SELON LE TYPE D’OPÉRATION
 
 <!-- tableau id=p117-t096 pages=117 -->
-EN 2015 ET EN 2016
+- **Titre** : EN 2015 ET EN 2016
 
 | Année | 2015 › Neuf | 2015 › Ancien avec travaux | 2016 › Neuf | 2016 › Anciens avec travaux |
 | --- | --- | --- | --- | --- |
@@ -3443,7 +3461,7 @@ Du fait de la prépondérance du PTZ pour les logements neufs dans les zones ten
 NOMBRE DE PTZ SELON LE TYPE D’OPÉRATION ET LA CATÉGORIE DE COMMUNE
 
 <!-- tableau id=p117-t444 pages=117 -->
-(effectif)
+- **Titre** : (effectif)
 
 | Année | 2015 › Neuf | 2015 › Ancien avec travaux | 2016 › Neuf | 2016 › Anciens avec travaux |
 | --- | --- | --- | --- | --- |
@@ -3456,15 +3474,16 @@ NOMBRE DE PTZ SELON LE TYPE D’OPÉRATION ET LA CATÉGORIE DE COMMUNE
 | Couronnes des petits pôles | 127 | 5 | 191 | 122 |
 | Autres communes multipolarisées | 2 812 | 373 | 4 339 | 2 805 |
 | Communes isolées hors influence des pôles | 1 539 | 314 | 2 462 | 1 936 |
-<!-- /tableau -->
 
-Source : SGFGAS.
+- **Source** : SGFGAS.
+<!-- /tableau -->
 
 <!-- p. 118 -->
 <!-- entete-page: — 118 — -->
 
-<!-- tableau id=p118-t098 pages=118 unite="(en %)" -->
-PART DE PTZ SELON LE TYPE D’OPÉRATION ET LA CATÉGORIE DE COMMUNE
+<!-- tableau id=p118-t098 pages=118 -->
+- **Titre** : PART DE PTZ SELON LE TYPE D’OPÉRATION ET LA CATÉGORIE DE COMMUNE
+- **Unité** : (en %)
 
 | Année | 2015 › Neuf | 2015 › Ancien avec travaux | 2016 › Neuf | 2016 › Anciens avec travaux |
 | --- | --- | --- | --- | --- |
@@ -3478,14 +3497,14 @@ PART DE PTZ SELON LE TYPE D’OPÉRATION ET LA CATÉGORIE DE COMMUNE
 | Autres communes multipolarisées | 4,8 | 0,6 | 3,8 | 2,4 |
 | Communes isolées hors influence des pôles | 2,6 | 0,5 | 2,1 | 1,7 |
 | Ensemble | 94,5 | 5,5 | 77,1 | 22,9 |
-<!-- /tableau -->
 
-Source : SGFGAS.
+- **Source** : SGFGAS.
+<!-- /tableau -->
 
 Enfin, les principales catégories utilisatrices du PTZ en 2016 sont, par ordre décroissant, les employés (34,7 %), les professions intermédiaires (23,9 %), et les ouvriers (22,8 %). Au total, ces trois groupes constituent près de 81,4 % des bénéficiaires du PTZ. Le dispositif vise avant tout les ménages ayant des revenus compris entre 2 et 3 SMIC : ce ciblage n’a rien d’étonnant, dans la mesure où le PTZ ne constitue pas une aide sociale, mais un dispositif d’accession à la propriété centré sur les ménages qui disposent d’un certain niveau de pouvoir d’achat immobilier. Par conséquent, ce prêt a vocation à s’adresser à une gamme de primo-accédants assez large, même s’il est attribué sous conditions de ressources. On observe également une certaine stabilité des revenus des bénéficiaires du PTZ entre 2015 et 2016.
 
 <!-- tableau id=p118-t425 pages=118 -->
-RÉPARTITION DES EMPRUNTEURS SELON LEUR REVENU MENSUEL
+- **Titre** : RÉPARTITION DES EMPRUNTEURS SELON LEUR REVENU MENSUEL
 
 | Niveau de revenu | 2015 › Effectif | 2015 › Part | 2016 › Effectif | 2016 › Part |
 | --- | --- | --- | --- | --- |
@@ -3495,9 +3514,9 @@ RÉPARTITION DES EMPRUNTEURS SELON LEUR REVENU MENSUEL
 | 3 SMIC ≤ Revenu mensuel < 4 SMIC | 11 010 | 20,4 % | 20 520 | 19,6 % |
 | 4 SMIC ≤ Revenu mensuel < 5 SMIC | 2 273 | 4,2 % | 4 659 | 4,5 % |
 | Revenu mensuel ≥ 5 SMIC | 859 | 1,6 % | 1 751 | 1,6 % |
-<!-- /tableau -->
 
-Source : SGFGAS.
+- **Source** : SGFGAS.
+<!-- /tableau -->
 
 Le rapport sur les aides à l’accession à la propriété du comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale souligne que ce ciblage sur les ménages aux revenus modestes et intermédiaires obéit à une logique économique particulière : le PTZ est en effet « un prêt complémentaire, qui permet de « solvabiliser » les opérations d’accession des ménages qui ont du mal à acquérir un logement, en raison des prix élevés de l’immobilier (…) mais qui disposent des ressources pour rembourser les mensualités de deux prêts » (1). Il conclut ainsi que « les équilibres sociaux du dispositif actuel, qui évite de cibler les ménages aux ressources faibles – car ce serait leur faire prendre des risques trop importants – et d’aider les catégories plus aisées, (…) sont satisfaisants » (2).
 
@@ -3510,15 +3529,16 @@ B.  COÛT UNITAIRE MOYEN ET DÉPENSE FISCALE ASSOCIÉE
 
 Le coût unitaire moyen pour l’État d’une génération de PTZ était en 2016 de 13 009 euros par PTZ, soit une augmentation de 54 % par rapport à 2015 où le coût unitaire moyen s’élevait à 8 456 euros par PTZ. Il a ainsi doublé depuis sa mise en place en 2011, où il s’élevait à 6 592 euros.
 
-<!-- tableau id=p119-t348 pages=119 unite="(en euros)" -->
-COÛT UNITAIRE MOYEN POUR L’ÉTAT DU PTZ
+<!-- tableau id=p119-t348 pages=119 -->
+- **Titre** : COÛT UNITAIRE MOYEN POUR L’ÉTAT DU PTZ
+- **Unité** : (en euros)
 
 | Année | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Coût unitaire moyen | 6 592 | 7 769 | 14 127 | 12 900 | 8 456 | 13 009 |
-<!-- /tableau -->
 
-Source : questionnaire budgétaire.
+- **Source** : questionnaire budgétaire.
+<!-- /tableau -->
 
 L’augmentation observée en 2013 résulte du recentrage du dispositif sur les ménages aux revenus modestes et intermédiaires et sur les zones tendues qui s’est traduit, pour un plafond de dépense générationnelle inchangé à 820 millions d’euros, par des effectifs plus réduits mais par un montant moyen du PTZ renforcé pour les ménages bénéficiaires. Puis, le coût unitaire diminue sensiblement en 2015, principalement du fait de la diminution des taux d’intérêt et des modifications significatives apportées au barème. Enfin, en 2016, le coût moyen est en forte augmentation conformément aux effets attendu de la réforme mise en œuvre, en particulier de la hausse de la quotité pour l’ensemble des zones à 40 %.
 
@@ -3528,7 +3548,7 @@ L’augmentation observée en 2013 résulte du recentrage du dispositif sur les 
 <!-- entete-page: — 120 — -->
 
 <!-- tableau id=p120-t088 pages=120 -->
-ÉVOLUTION DU COÛT DU PTZ EN FONCTION DES MODIFICATIONS DU DISPOSITIF
+- **Titre** : ÉVOLUTION DU COÛT DU PTZ EN FONCTION DES MODIFICATIONS DU DISPOSITIF
 
 | Année | Évolution du dispositif | Coût unitaire moyen (en euros) | Coût générationnel (en euros) | Nombre de prêts octroyés |
 | --- | --- | --- | --- | --- |
@@ -3538,16 +3558,17 @@ L’augmentation observée en 2013 résulte du recentrage du dispositif sur les 
 | 2014 | Conditions identiques à celles de 2013 | 12 900 | 605 | 47 192 |
 | 2015 | Modifications apportées au barème (baisse de l’aide aux zones tendues) et extension du PTZ dans l’ancien sous condition de travaux dans 5 920 communes | 8 456 | 506 | 58 800 |
 | 2016 | Élargissement du PTZ (quotité de 40 % et ouverture à l’ancien avec travaux sur tout le territoire) | 13 009 | 1 519 | 114 943 |
-<!-- /tableau -->
 
-Source : Mme Audrey Linkenheld et M. Michel Piron, Rapport d’information du comité d’évaluation et de contrôle des politiques publiques sur l’évaluation des aides à l’accession à la propriété, XIVe législature, n° 4536, 22 février 2017, page 31.
+- **Source** : Mme Audrey Linkenheld et M. Michel Piron, Rapport d’information du comité d’évaluation et de contrôle des politiques publiques sur l’évaluation des aides à l’accession à la propriété, XIVe législature, n° 4536, 22 février 2017, page 31.
+<!-- /tableau -->
 
 La compensation de l’absence d’intérêts sur le montant du prêt fait l’objet d’un crédit d’impôt en faveur des établissements de crédit, étalé sur cinq ans. Il convient de différencier la dépense fiscale par année d’imputation de la dépense fiscale par génération de prêts émis (1).
 
 La dépense générationnelle en 2016 s’élevait à 1,52 milliard d’euros au lieu de 506 millions d’euros en 2015, soit un quasi-triplement du coût générationnel de la dépense fiscale. Elle reste toutefois très inférieure au plafond fixé par l’article 244 quater V du CGI qui dispose que « le montant des crédits d’impôt afférents aux prêts ne portant pas intérêt émis sur une même période de douze mois ne [doit pas dépasser] 2,1 milliards d’euros ».
 
-<!-- tableau id=p120-t432 pages=120 unite="(en millions d’euros)" -->
-CRÉDIT D’IMPÔT DU PTZ PAR GÉNÉRATION ET PAR TYPE D’OPÉRATION
+<!-- tableau id=p120-t432 pages=120 -->
+- **Titre** : CRÉDIT D’IMPÔT DU PTZ PAR GÉNÉRATION ET PAR TYPE D’OPÉRATION
+- **Unité** : (en millions d’euros)
 
 | Année | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3566,15 +3587,16 @@ biais du crédit d’impôt, rembourser aux banques pendant les cinq années sui
 <!-- p. 121 -->
 <!-- entete-page: — 121 — -->
 
-<!-- tableau id=p121-t094 pages=121 unite="(en millions d’euros)" -->
-CRÉDIT D’IMPÔT DU PTZ PAR ANNÉE D’IMPUTATION
+<!-- tableau id=p121-t094 pages=121 -->
+- **Titre** : CRÉDIT D’IMPÔT DU PTZ PAR ANNÉE D’IMPUTATION
+- **Unité** : (en millions d’euros)
 
 | Année | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Crédit d’impôt | 1 562 | 1 726 | 1 618 | 1 433 | 1 249 | 936 |
-<!-- /tableau -->
 
-Source : questionnaire budgétaire.
+- **Source** : questionnaire budgétaire.
+<!-- /tableau -->
 
 III.  LE DISPOSITIF PROPOSÉ
 
@@ -3625,7 +3647,7 @@ Trois critères sont ainsi retenus afin de définir ces zones géographiques, av
 ÉVOLUTION PROPOSÉE PAR LE PROJET DE LOI DES CRITÈRES GÉOGRAPHIQUES
 
 <!-- tableau id=p123-t096 pages=123 -->
-D’ÉLIGIBILITÉ AU PTZ
+- **Titre** : D’ÉLIGIBILITÉ AU PTZ
 
 | Zone | 2015 | 2016-2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- |
@@ -3633,16 +3655,16 @@ D’ÉLIGIBILITÉ AU PTZ
 | › Zone B1 |  |  |  |  |
 | ›› Zone B2 |  |  | PTZ neufs et anciens | PTZ anciens |
 | ››› Zone C |  |  | PTZ anciens |  |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 Le Président de la République a toutefois annoncé, à l’occasion des « 24 heures du bâtiment » de la Fédération française du bâtiment du 6 octobre 2017, le maintien du PTZ dans le neuf en zones B2 et C pendant deux années supplémentaires, soit jusqu’en 2019 inclus, mais avec une quotité de prêt inférieure à la quotité actuelle (20 % au lieu de 40 % du coût de l’opération actuellement). Le Rapporteur général propose dès lors, au stade de la commission, la mise en œuvre de cette annonce présidentielle en prolongeant le PTZ dans le neuf pour toutes les zones pendant deux années supplémentaires, tout en maintenant, indépendamment du zonage, le PTZ neufs pour les communes signataires d’un contrat de redynamisation de sites de défense (CRDS), dans la mesure où de nombreux sites de défense y ont été rasés pour réaliser des logements neufs.
 
 NOUVELLE ÉVOLUTION DES CRITÈRES GÉOGRAPHIQUES D’ÉLIGIBILITÉ AU PTZ
 
 <!-- tableau id=p123-t376 pages=123 -->
-À LA SUITE DE L’ANNONCE DU PRÉSIDENT DE LA RÉPUBLIQUE
+- **Titre** : À LA SUITE DE L’ANNONCE DU PRÉSIDENT DE LA RÉPUBLIQUE
 
 |  | 2015 | 2016-2017 | 2018-2019 | 2020 |
 | --- | --- | --- | --- | --- |
@@ -3650,9 +3672,9 @@ NOUVELLE ÉVOLUTION DES CRITÈRES GÉOGRAPHIQUES D’ÉLIGIBILITÉ AU PTZ
 | › Zone B1 |  |  |  |  |
 | ›› Zone B2 |  |  | PTZ neufs et anciens | PTZ anciens |
 | ››› Zone C |  |  |  |  |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 Enfin, le III du présent article prévoit la remise au Parlement d’un rapport d’évaluation du dispositif du PTZ et de la dépense fiscale associée avant le 31 décembre 2019. Ce rapport serait complémentaire de celui déjà prévu par l’article 244 quater V qui prévoit la remise d’une étude d’impact, jointe au décret fixant les conditions d’attribution et les modalités des PTZ, faisant « apparaître les mesures prises pour que le montant des crédits d’impôt (…) ne dépasse pas 2,1 milliards d’euros ». Le Rapporteur général propose qu’en complément de ce rapport, le Gouvernement remette également au Parlement un rapport d’évaluation des zones géographiques retenues pour l’attribution du PTZ avant le 1er septembre 2018, à la suite de la définition du nouveau zonage qui devrait intervenir en début d’année prochaine.
 
@@ -3882,13 +3904,13 @@ SECOND SE
 EMESTRE 2
 
 <!-- tableau id=p125-t415 pages=125 -->
-2017
+- **Titre** : 2017
 
 |  |  |
 | --- | --- |
 | LOGE EMENTS NEU UFS Zone e C 8227 7 36 % % Zone B B2 398 1 17 % % | Zon ne A 5 676 25 5 % Zone e B1 51 15 22 % |
 
-Source : SGFGAS.
+- **Source** : SGFGAS.
 <!-- /tableau -->
 
 <!-- tableau id=p125-t415-x224 pages=125 -->
@@ -4479,16 +4501,17 @@ Le gain tiré du bénéfice du taux réduit est, par définition, variable selon
 
 COMPARAISON DU GAIN INDUIT PAR LE TAUX RÉDUIT D’IS
 
-<!-- tableau id=p147-t318 pages=147 unite="(en euros)" -->
-EN FONCTION DU TAUX NORMAL
+<!-- tableau id=p147-t318 pages=147 -->
+- **Titre** : EN FONCTION DU TAUX NORMAL
+- **Unité** : (en euros)
 
 | Taux normal d’IS | IS au taux normal sur 38 120 euros | IS au taux réduit sur 38 120 euros | Gain |
 | --- | --- | --- | --- |
 | 33 1/3 % | 12 706,7 | 5 718,0 | 6 988,7 |
 | 28 % | 10 673,6 | 5 718,0 | 4 955,6 |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 L’article 11 de la loi de finances pour 2017 a prévu d’étendre le bénéfice du taux réduit de 15 % aux entreprises dont le chiffre d’affaires n’excède pas 50 millions d’euros (2). Cette extension du champ d’application du taux réduit est censée s’appliquer aux exercices ouverts à compter du 1er janvier 2019 (3).
 
@@ -4529,7 +4552,7 @@ Le tableau suivant dresse la synthèse de la baisse programmée par la loi de fi
 PRÉVU PAR LA LOI DE FINANCES POUR 2017
 
 <!-- tableau id=p149-t105 pages=149 -->
-(2017-2020)
+- **Titre** : (2017-2020)
 
 | Année | Taux d’IS (en %) | Bénéfice imposable (B) (en euros) | Chiffre d’affaires (CA) (en million d’euros) |
 | --- | --- | --- | --- |
@@ -4545,9 +4568,9 @@ PRÉVU PAR LA LOI DE FINANCES POUR 2017
 |  | 33 1/3 | B > 500 000 | si CA > 1 000 |
 | 2020 | 15 | B ≤ 38 120 | et si CA < 50 |
 | + | 28 | Totalité | pas de condition |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 II.  LE CONTEXTE ÉCONOMIQUE ET BUDGÉTAIRE
 
@@ -4591,8 +4614,9 @@ Empirical Research », International Tax and Public Finance, 10, 2003, pages 673
 
 RAPPORT DES PRÉLÈVEMENTS OBLIGATOIRES SUR LES ENTREPRISES
 
-<!-- tableau id=p151-t106 pages=151 unite="(en %)" -->
-AU PROFIT COMMERCIAL (2005-2015)
+<!-- tableau id=p151-t106 pages=151 -->
+- **Titre** : AU PROFIT COMMERCIAL (2005-2015)
+- **Unité** : (en %)
 
 | État | 2005 | 2015 | Variation 2015 / 2005 |
 | --- | --- | --- | --- |
@@ -4603,9 +4627,9 @@ AU PROFIT COMMERCIAL (2005-2015)
 | Italie | 76,7 | 64,8 | − 15,5 % |
 | Pays-Bas | 47,7 | 41 | − 14,0 % |
 | Royaume-Uni | 34,7 | 32 | − 7,8 % |
-<!-- /tableau -->
 
-Source : données Banque mondiale, 2016.
+- **Source** : données Banque mondiale, 2016.
+<!-- /tableau -->
 
 B.  LE POIDS DE L’IMPÔT SUR LES SOCIÉTÉS FRANÇAISES : UN TAUX
 
@@ -4769,15 +4793,16 @@ Malgré son taux élevé, le rendement net de l’IS a diminué de plus de moiti
 
 ÉVOLUTION DU RENDEMENT NET DE L’IS
 
-<!-- tableau id=p153-t391 pages=153 unite="(en milliards d’euros)" -->
-(2007-2017)
+<!-- tableau id=p153-t391 pages=153 -->
+- **Titre** : (2007-2017)
+- **Unité** : (en milliards d’euros)
 
 | Année | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 (p.) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rendement net | 63,3 | 62,6 | 55,1 | 51,4 | 53 | 41,3 | 47,2 | 35,3 | 33,5 | 30 | 28,4 |
-<!-- /tableau -->
 
-N.B. : le rendement 2017 est prévisionnel. Source : commission des finances et exposé des motifs du présent projet de loi de finances.
+- **Note** : le rendement 2017 est prévisionnel. Source : commission des finances et exposé des motifs du présent projet de loi de finances.
+<!-- /tableau -->
 
 (1) M. Pierre-Alain Muet, Rapport d’information sur l’optimisation fiscale des entreprises dans un contexte international, Assemblée nationale, XIVe législature, n° 1243, 10 juillet 2013.
 
@@ -4853,15 +4878,16 @@ La diminution soudaine du rendement net de l’IS à compter de 2014, au-delà d
 
 Le tableau ci-dessous illustre l’évolution de l’impact budgétaire du CICE depuis 2014.
 
-<!-- tableau id=p155-t269 pages=155 unite="(en milliards d’euros)" -->
-COÛT BUDGÉTAIRE DU CICE (2014-2017)
+<!-- tableau id=p155-t269 pages=155 -->
+- **Titre** : COÛT BUDGÉTAIRE DU CICE (2014-2017)
+- **Unité** : (en milliards d’euros)
 
 | Année | 2014 | 2015 | 2016 | 2017 (prév.) | Total |
 | --- | --- | --- | --- | --- | --- |
 | Coût budgétaire | 6,6 | 12,5 | 12,9 | 16,5 | 48,5 |
-<!-- /tableau -->
 
-Source : évaluation préalable ; Comité de suivi du CICE, Rapport 2016, octobre 2016, et Rapport 2017, octobre 2017 ; commission des finances, Rapport sur le projet de loi de finances pour 2017.
+- **Source** : évaluation préalable ; Comité de suivi du CICE, Rapport 2016, octobre 2016, et Rapport 2017, octobre 2017 ; commission des finances, Rapport sur le projet de loi de finances pour 2017.
+<!-- /tableau -->
 
 Le montant total des créances de chaque millésime commence à pouvoir être déterminé avec précision pour les premières années du dispositif, ainsi qu’il ressort du rapport du Comité de suivi du CICE publié en octobre 2017 (1).
 
@@ -4869,15 +4895,16 @@ MONTANT DES CRÉANCES DE CICE DES MILLÉSIMES 2013 À 2016
 
 DES REDEVABLES DE L’IS
 
-<!-- tableau id=p155-t408 pages=155 unite="(en milliards d’euros)" -->
-(situation au 5 août 2017)
+<!-- tableau id=p155-t408 pages=155 -->
+- **Titre** : (situation au 5 août 2017)
+- **Unité** : (en milliards d’euros)
 
 | Millésime | 2013 | 2014 | 2015 | 2016 | Total |
 | --- | --- | --- | --- | --- | --- |
 | Montant des créances | 11,2 | 16,7 | 17,0 | 14,3 | 59,2 |
-<!-- /tableau -->
 
-Source : Comité de suivi du CICE, Rapport 2017, octobre 2017.
+- **Source** : Comité de suivi du CICE, Rapport 2017, octobre 2017.
+<!-- /tableau -->
 
 Les détails des aspects budgétaires du CICE figurent, dans le présent rapport général, dans le commentaire de l’article 42.
 
@@ -5071,7 +5098,7 @@ Le tableau ci-après dresse la synthèse de la trajectoire proposée par le pré
 TAUX D’IS APPLICABLES ENTRE 2018 ET 2022
 
 <!-- tableau id=p162-t136 pages=162 -->
-(Trajectoire proposée)
+- **Titre** : (Trajectoire proposée)
 
 | Année | Entreprises concernées | Part de bénéfice imposable (B) (en euros) | Taux applicable |
 | --- | --- | --- | --- |
@@ -5087,9 +5114,9 @@ TAUX D’IS APPLICABLES ENTRE 2018 ET 2022
 |  | Toutes les entreprises | Intégralité du bénéfice | 26,5 % |
 | 2022 | PME jusqu’à 7,63 millions d’euros de chiffre d’affaires | B ≤ 38 120 | 15 % |
 |  | Toutes les entreprises | Intégralité du bénéfice | 25 % |
-<!-- /tableau -->
 
-N.B. : le tableau fait état du taux réduit de 15 % en plus du taux normal sur lequel la trajectoire de baisse porte. L’application
+- **Note** : le tableau fait état du taux réduit de 15 % en plus du taux normal sur lequel la trajectoire de baisse porte. L’application
+<!-- /tableau -->
 
 du taux normal résultant de la trajectoire ne fait en effet pas obstacle au bénéfice du taux réduit de 15 %.
 
@@ -5230,15 +5257,16 @@ Le tableau suivant dresse l’évolution de l’impact budgétaire de cette bais
 
 IMPACT BUDGÉTAIRE DE LA TRAJECTOIRE DE BAISSE DU TAUX NORMAL D’IS À 25 %
 
-<!-- tableau id=p167-t166 pages=167 unite="(en milliards d’euros)" -->
-(Par rapport à la trajectoire prévue par la loi de finances pour 2017)
+<!-- tableau id=p167-t166 pages=167 -->
+- **Titre** : (Par rapport à la trajectoire prévue par la loi de finances pour 2017)
+- **Unité** : (en milliards d’euros)
 
 | Année | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Perte de recettes | 0 | 0 | \+ 0,5 | \+ 0,2 | – 1,66 | – 3,75 | – 4,1 | – 4,1 |
-<!-- /tableau -->
 
-Source : évaluation préalable.
+- **Source** : évaluation préalable.
+<!-- /tableau -->
 
 La nouvelle trajectoire ne modifiant pas celle prévue par la loi de finances pour 2017 s’agissant de l’année 2017 (non prise en compte) et de l’année 2018, elle n’entraîne aucune perte de recettes supplémentaire.
 
@@ -5251,17 +5279,18 @@ Cette consolidation repose sur les données figurant dans les évaluations préa
 <!-- p. 168 -->
 <!-- entete-page: — 168 — -->
 
-<!-- tableau id=p168-t098 pages=168 unite="(en milliards d’euros)" -->
-IMPACT CONSOLIDÉ DE LA BAISSE DU TAUX NORMAL D’IS À 25 %
+<!-- tableau id=p168-t098 pages=168 -->
+- **Titre** : IMPACT CONSOLIDÉ DE LA BAISSE DU TAUX NORMAL D’IS À 25 %
+- **Unité** : (en milliards d’euros)
 
 | Impact | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impact de la trajectoire du PLF 2018 | 0 | 0 | \+ 0,5 | \+ 0,2 | – 1,66 | – 3,75 | – 4,1 |
 | Impact de la trajectoire de la LFI 2017 | – 0,33 | – 1,45 | – 4,0 | – 6,7 | – 7,10 | – 7,10 | – 7,1 |
 | Impact consolidé de la baisse à 25 % | – 0,33 | – 1,45 | – 3,5 | – 6,5 | – 8,76 | – 10,85 | – 11,2 |
-<!-- /tableau -->
 
-Source : commission des finances et évaluations préalables des projets de loi de finances pour 2017 et 2018.
+- **Source** : commission des finances et évaluations préalables des projets de loi de finances pour 2017 et 2018.
+<!-- /tableau -->
 
 L’impact consolidé d’un passage du taux normal de 33 1/3 % à 25 % serait donc, au regard de cette évaluation, de 11,2 milliards d’euros à compter de 2023.
 
@@ -5272,15 +5301,15 @@ B.  UNE TRAJECTOIRE PLUS AVANTAGEUSE POUR LES ENTREPRISES
 La trajectoire proposée par le présent article s’appuie sur celle prévue par la loi de finances pour 2017, en la prolongeant et l’accentuant après 2020, et en s’en écartant en 2019. Malgré ces différences, elle se révèle nettement plus avantageuse pour toutes les entreprises. Le tableau suivant compare la trajectoire prévue au présent article avec celle figurant dans la loi de finances pour 2017.
 
 <!-- tableau id=p168-t349 pages=168 -->
-COMPARAISON DES TRAJECTOIRES DE BAISSE DU TAUX NORMAL DE L’IS
+- **Titre** : COMPARAISON DES TRAJECTOIRES DE BAISSE DU TAUX NORMAL DE L’IS
 
 | Année › 2017 › 2018 › 2019 › 2020 | Trajectoire LFI 2017 › 28 % sur les 75 000 premiers euros de bénéfice pour les PME › 28 % sur les 500 000 premiers euros de bénéfice pour toutes les entreprises › 28 % sur l’intégralité du bénéfice pour les entreprises dont le CA n’excède pas un milliard d’euros Relèvement du plafond de chiffre d’affaires pour bénéficier du taux réduit PME de 7,63 à 50 millions d’euros › 28 % sur l’intégralité du bénéfice de toutes les entreprises | Trajectoire PLF 2018 › Année non concernée par le PLF 2018 › 28 % sur les 500 000 premiers euros de bénéfice pour toutes les entreprises (Pas de modification) › 31 % sur la part de bénéfice excédant 500 000 euros pour toutes les entreprises Suppression du relèvement du plafond de chiffre d’affaires pour bénéficier du taux réduit PME › 28 % sur l’intégralité du bénéfice de toutes les entreprises (Pas de modification) |
 | --- | --- | --- |
 | 2021 | – | 26,5 % sur l’intégralité du bénéfice de toutes les entreprises |
 | 2022 | – | 25 % sur l’intégralité du bénéfice de toutes les entreprises |
-<!-- /tableau -->
 
-N.B. : le taux réduit de 15 % sur les 38 120 premiers euros continue à s’appliquer à chacune des étapes des deux
+- **Note** : le taux réduit de 15 % sur les 38 120 premiers euros continue à s’appliquer à chacune des étapes des deux
+<!-- /tableau -->
 
 trajectoires.
 
@@ -5369,8 +5398,9 @@ Cette modification au titre de l’année 2019 emporte quatre effets.
 <!-- p. 171 -->
 <!-- entete-page: — 171 — -->
 
-<!-- tableau id=p171-t098 pages=171 unite="(en euros)" -->
-COMPARAISON DE L’IS DÛ EN 2019 SELON LA TRAJECTOIRE APPLICABLE
+<!-- tableau id=p171-t098 pages=171 -->
+- **Titre** : COMPARAISON DE L’IS DÛ EN 2019 SELON LA TRAJECTOIRE APPLICABLE
+- **Unité** : (en euros)
 
 | Entreprise | Chiffre d’affaires | Bénéfice | LFI 2017 | PLF 2018 |
 | --- | --- | --- | --- | --- |
@@ -5378,9 +5408,9 @@ COMPARAISON DE L’IS DÛ EN 2019 SELON LA TRAJECTOIRE APPLICABLE
 | Entreprise B | 1 000 000 001 | 43 892 215,61 | 14 604 072 | 13 606 587,84 |
 | Différence | 1 | 0,04 | 2 314 252 | 0,01 |
 | Variation | 0 % | 0 % | 18,8 % | 0 % |
-<!-- /tableau -->
 
-Source : commission des finances, d’après les ratios bénéfice / chiffre d’affaires des entreprises dont le chiffre d’affaires excède un milliard d’euros fournis par l’administration fiscale en réponse au questionnaire du Rapporteur général sur le premier projet de loi de finances rectificative pour 2017.
+- **Source** : commission des finances, d’après les ratios bénéfice / chiffre d’affaires des entreprises dont le chiffre d’affaires excède un milliard d’euros fournis par l’administration fiscale en réponse au questionnaire du Rapporteur général sur le premier projet de loi de finances rectificative pour 2017.
+<!-- /tableau -->
 
 En application de la loi de finances pour 2017, la charge fiscale de l’entreprise B, dont le chiffre d’affaires n’est supérieur à celui de l’entreprise B que d’un euro, aurait été alourdie de plus de 2,3 millions d’euros, soit un supplément de 18,8 %.
 
@@ -5426,8 +5456,9 @@ de 2019 par la loi de finances pour 2017, le gain tiré de ce taux réduit par r
 
 GAIN RÉSULTANT DU TAUX RÉDUIT POUR LES ENTREPRISES DONT LE CHIFFRE
 
-<!-- tableau id=p173-t144 pages=173 unite="(en euros)" -->
-D’AFFAIRES EST COMPRIS ENTRE 7,63 ET 50 MILLIONS D’EUROS
+<!-- tableau id=p173-t144 pages=173 -->
+- **Titre** : D’AFFAIRES EST COMPRIS ENTRE 7,63 ET 50 MILLIONS D’EUROS
+- **Unité** : (en euros)
 
 | Chiffre d’affaires | Bénéfice imposable | IS sans taux réduit | IS avec taux réduit | Gain au regard de l’IS dû |
 | --- | --- | --- | --- | --- |
@@ -5437,9 +5468,9 @@ D’AFFAIRES EST COMPRIS ENTRE 7,63 ET 50 MILLIONS D’EUROS
 | 30 000 000 | 1 236 000 | 346 080 | 341 124 | 1,43% |
 | 40 000 000 | 1 648 000 | 461 440 | 456 484 | 1,07% |
 | 49 900 000 | 2 055 880 | 575 646 | 570 691 | 0,86% |
-<!-- /tableau -->
 
-Source : commission des finances, d’après les ratios de bénéfice sur chiffre d’affaires fournis par l’administration fiscale.
+- **Source** : commission des finances, d’après les ratios de bénéfice sur chiffre d’affaires fournis par l’administration fiscale.
+<!-- /tableau -->
 
 De façon logique, plus le chiffre d’affaires est grand, plus le bénéfice imposable est important et plus l’impact du taux réduit est marginal. Pour les plus grandes des PME, le bénéfice du taux réduit est de l’ordre de 1 % de l’impôt dû, voire moins.
 
@@ -5456,8 +5487,9 @@ Le tableau suivant dresse la comparaison de la trajectoire prévue par la loi de
 
 COMPARAISON DE LA CHARGE FISCALE DÉCOULANT DES DEUX TRAJECTOIRES POUR
 
-<!-- tableau id=p174-t106 pages=174 unite="(en euros)" -->
-LES PME CONCERNÉES PAR LA MESURE RELATIVE AU TAUX RÉDUIT D’IS
+<!-- tableau id=p174-t106 pages=174 -->
+- **Titre** : LES PME CONCERNÉES PAR LA MESURE RELATIVE AU TAUX RÉDUIT D’IS
+- **Unité** : (en euros)
 
 | Chiffre d’affaires | Bénéfice | LFI 2017 › 2019 à 2022 | PLF 2018 › 2019 | PLF 2018 › 2020 | PLF 2018 › 2021 | PLF 2018 › 2022 | PLF 2018 › Différence 2022 PLF-LFI | PLF 2018 › Variation 2022 PLF/LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5466,9 +5498,9 @@ LES PME CONCERNÉES PAR LA MESURE RELATIVE AU TAUX RÉDUIT D’IS
 | 30 000 000 | 1 236 000 | 341 124,4 | 368 160,0 | 346 080,0 | 327 540,0 | 309 000 | – 32 124,4 | – 10,4% |
 | 40 000 000 | 1 648 000 | 456 484,4 | 495 880,0 | 461 440,0 | 436 720,0 | 412 000 | – 44 484,4 | – 10,8% |
 | 49 900 000 | 2 055 880 | 570 690,8 | 622 322,8 | 575 646,4 | 544 808,2 | 513 970 | – 56 720,8 | – 11,0% |
-<!-- /tableau -->
 
-N.B. : le bénéfice de chaque société a été déterminé au regard des rapports entre bénéfice imposable et chiffre d’affaires communiqués par l’administration fiscale. Source : commission des finances
+- **Note** : le bénéfice de chaque société a été déterminé au regard des rapports entre bénéfice imposable et chiffre d’affaires communiqués par l’administration fiscale. Source : commission des finances
+<!-- /tableau -->
 
 En 2019 et 2020, au titre de la nouvelle trajectoire proposée par le présent projet de loi de finances, les PME dont le chiffre d’affaires est compris entre 7,63 et 50 millions d’euros supporteront une charge fiscale plus élevée que celle qui résulterait de la trajectoire prévue par la loi de finances pour 2017. Cela est dû :
 
@@ -5516,7 +5548,7 @@ PLF 2018
 96 000
 
 <!-- tableau id=p175-t270 pages=175 -->
-2019 2020 2021 2022
+- **Titre** : 2019 2020 2021 2022
 
 |  |  |
 | --- | --- |
@@ -5548,16 +5580,17 @@ Le niveau de bénéfice à partir duquel un taux intégral de 25 % est plus avan
 <!-- p. 176 -->
 <!-- entete-page: — 176 — -->
 
-<!-- tableau id=p176-t098 pages=176 unite="(en euros)" -->
-IS DÛ SELON LE TAUX APPLICABLE
+<!-- tableau id=p176-t098 pages=176 -->
+- **Titre** : IS DÛ SELON LE TAUX APPLICABLE
+- **Unité** : (en euros)
 
 | LFI 2 Bénéfice Taux réduit de 15 % Taux n (sur 38 120 euros) (au-delà | 017 Taux intégral de ormal de 28 % Total 25 % de 38 120 euros) |
 | --- | --- |
 | 165 000 5 718 | 35 526,4 41 244,4 41 250 |
 | 166 000 5 718 | 35 806,4 41 524,4 41 500 |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 Sur la base des ratios bénéfice / chiffre d’affaires transmis par l’administration fiscale, un bénéfice de 166 000 euros correspond à un chiffre d’affaires d’environ 2,8 millions d’euros. Le taux réduit s’appliquant aux entreprises dont le chiffre d’affaires n’excède pas 7,63 millions d’euros, son champ va au-delà du point à partir duquel un taux normal de 25 % sur l’intégralité du bénéfice est plus intéressant. Dès lors, la nouvelle trajectoire est systématiquement plus avantageuse que la précédente. Le graphique suivant illustre cela, sur la base des ratios bénéfice / chiffre d’affaires transmis par l’administration fiscale.
 
@@ -5623,8 +5656,9 @@ La trajectoire proposée par le présent article profitera à toutes les entrepr
 <!-- p. 178 -->
 <!-- entete-page: — 178 — -->
 
-<!-- tableau id=p178-t098 pages=178 unite="(en euros)" -->
-COMPARAISON DE L’IS DÛ EN 2022
+<!-- tableau id=p178-t098 pages=178 -->
+- **Titre** : COMPARAISON DE L’IS DÛ EN 2022
+- **Unité** : (en euros)
 
 | Chiffre d’affaires | Bénéfice | Droit antérieur à 2017 | LFI 2017 | PLF 2018 | Différence PLF-LFI | Variation PLF/LFI | Différence PLF-droit antérieur | Variation PLF-droit antérieur |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5637,9 +5671,9 @@ COMPARAISON DE L’IS DÛ EN 2022
 | › 100 000 000 | 3 410 000 | 1 136 666,7 | 954 800,0 | 852 500,0 | – 102 300,0 | – 11 % | – 284 166,7 | – 25 % |
 | › 500 000 000 | 14 150 000 | 4 716 666,7 | 3 962 000,0 | 3 537 500,0 | – 424 500,0 | – 11 % | – 1 179 166,7 | – 25 % |
 | 2 000 000 000 | 87 784 431 | 29 261 477,1 | 24 579 640,1 | 21 946 107,8 | – 2 633 532,9 | – 11 % | – 7 315 369,3 | – 25 % |
-<!-- /tableau -->
 
-Source : commission des finances, à partir des ratios bénéfice / chiffre d’affaires transmis par l’administration fiscale et, pour les
+- **Source** : commission des finances, à partir des ratios bénéfice / chiffre d’affaires transmis par l’administration fiscale et, pour les
+<!-- /tableau -->
 
 entreprises dont le chiffre d’affaires excède un milliard d’euros, par les réponses au questionnaire du Rapporteur général sur le premier projet de loi de finances rectificative pour 2017.
 
@@ -6039,15 +6073,16 @@ Le tableau et le graphique ci-après font état, pour chaque millésime entre 20
 <!-- p. 187 -->
 <!-- entete-page: — 187 — -->
 
-<!-- tableau id=p187-t098 pages=187 unite="(en milliards d’euros)" -->
-ÉVOLUTION DU MONTANT DES CRÉANCES DE CICE (2013-2016)
+<!-- tableau id=p187-t098 pages=187 -->
+- **Titre** : ÉVOLUTION DU MONTANT DES CRÉANCES DE CICE (2013-2016)
+- **Unité** : (en milliards d’euros)
 
 | Millésime | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- |
 | Montant des créances | 11,6 | 17,5 | 17,9 | 15,1 |
-<!-- /tableau -->
 
-N.B. : les données sont celles à jour au 5 août 2017. Compte tenu du décalage dans le temps du CICE, plus le millésime est proche, moins les données correspondent à l’intégralité des créances au titre de ce millésime. Source : comité de suivi du CICE, Rapport 2017, octobre 2017.
+- **Note** : les données sont celles à jour au 5 août 2017. Compte tenu du décalage dans le temps du CICE, plus le millésime est proche, moins les données correspondent à l’intégralité des créances au titre de ce millésime. Source : comité de suivi du CICE, Rapport 2017, octobre 2017.
+<!-- /tableau -->
 
 Montant des créances de CICE
 
@@ -6092,16 +6127,17 @@ Le tableau ci-après fait état de l’évolution du coût du CICE, distinguant 
 <!-- p. 188 -->
 <!-- entete-page: — 188 — -->
 
-<!-- tableau id=p188-t106 pages=188 unite="(en milliards d’euros)" -->
-ÉVOLUTION DU COÛT DU CICE (HORS MESURES PROJET DE LOI DE FINANCES POUR 2018)
+<!-- tableau id=p188-t106 pages=188 -->
+- **Titre** : ÉVOLUTION DU COÛT DU CICE (HORS MESURES PROJET DE LOI DE FINANCES POUR 2018)
+- **Unité** : (en milliards d’euros)
 
 | Année | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût en comptabilité nationale | 10,2 | 17,6 | 18,4 | 19,2 | 22,8 | 23,6 | 24,5 |
 | Coût en comptabilité budgétaire | 6,6 | 12,5 | 12,9 | 16,5 | 21,0 | 21,4 | 22,3 |
-<!-- /tableau -->
 
-N.B. : les montants indiqués jusqu’en 2018 inclus sont ceux actualisés dans le rapport 2017 du comité de suivi. Ceux des années 2019 et 2020 sont ceux calculés par la commission des finances en 2016, intégrant la hausse du taux du CICE à compter de 2017, produisant un impact à partir de 2018. Source : commission des finances, comité de suivi du CICE, Rapport 2016, octobre 2016, et Rapport 2017, octobre 2017.
+- **Note** : les montants indiqués jusqu’en 2018 inclus sont ceux actualisés dans le rapport 2017 du comité de suivi. Ceux des années 2019 et 2020 sont ceux calculés par la commission des finances en 2016, intégrant la hausse du taux du CICE à compter de 2017, produisant un impact à partir de 2018. Source : commission des finances, comité de suivi du CICE, Rapport 2016, octobre 2016, et Rapport 2017, octobre 2017.
+<!-- /tableau -->
 
 Le graphique ci-après illustre l’évolution du coût du CICE entre 2014 et 2020, intégrant le passage d’un taux de 6 % à 7 % à compter de 2017.
 
@@ -6146,8 +6182,9 @@ Le tableau suivant fait état, pour chaque millésime entre 2013 et 2016, du mon
 
 CONSOMMATION DES CRÉANCES DES CICE 2013 À 2016
 
-<!-- tableau id=p189-t158 pages=189 unite="(en milliards d’euros)" -->
-(situation au 5 août 2017)
+<!-- tableau id=p189-t158 pages=189 -->
+- **Titre** : (situation au 5 août 2017)
+- **Unité** : (en milliards d’euros)
 
 | Millésime | + | Restitutions | Imputations | Total des consommations | Total des créances |
 | --- | --- | --- | --- | --- | --- |
@@ -6164,9 +6201,9 @@ CONSOMMATION DES CRÉANCES DES CICE 2013 À 2016
 | › | IR | 0,173 | 0,610 | 0,783 | 0,787 |
 | › | Total 2017 | 2,775 | 5,576 | 8,351 | 15,111 |
 | Total |  | 16,201 | 26,115 | 42,318 | 62,137 |
-<!-- /tableau -->
 
-Source : comité de suivi du CICE, Rapport 2017, octobre 2017.
+- **Source** : comité de suivi du CICE, Rapport 2017, octobre 2017.
+<!-- /tableau -->
 
 Les imputations assorties d’un report sont systématiquement plus importantes que les restitutions immédiates. Par ailleurs, les données du tableau permettent de constater, au regard du rapport entre les créances consommées et celles déclarées, que les entreprises à l’IR consomment quasiment l’intégralité d’un CICE donné dès la première année.
 
@@ -6182,7 +6219,7 @@ Les entreprises imposées d’après un régime réel d’imposition sont éligi
 RÉPARTITION DES CRÉANCES DE CICE PAR CATÉGORIE DE REDEVABLES
 
 <!-- tableau id=p190-t096 pages=190 -->
-(MILLÉSIMES 2013-2016)
+- **Titre** : (MILLÉSIMES 2013-2016)
 
 | Redevables | Nombre de bénéficiaires › 2013 | Nombre de bénéficiaires › 2014 | Nombre de bénéficiaires › 2015 | Nombre de bénéficiaires › 2016 | Montant des créances (en milliards d’euros) › 2013 | Montant des créances (en milliards d’euros) › 2014 | Montant des créances (en milliards d’euros) › 2015 | Montant des créances (en milliards d’euros) › 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6191,9 +6228,9 @@ RÉPARTITION DES CRÉANCES DE CICE PAR CATÉGORIE DE REDEVABLES
 | Total | 1 054 355 | 1 242 755 | 1 266 344 | 979 399 | 11,591 | 17,541 | 17,887 | 15,110 |
 | Part IS | 73,9 % | 65,1 % | 65,2 % | 58,3 % | 96,8 % | 95,5 % | 95,0 % | 94,8 % |
 | Part IR | 26,1 % | 34,9 % | 34,8 % | 41,7 % | 3,2 % | 4,5 % | 5,0 % | 5,2 % |
-<!-- /tableau -->
 
-N.B. : les données sont celles à jour au 5 août 2017. Compte tenu du décalage dans le temps du CICE, plus le millésime est proche, moins les données correspondent à l’intégralité des créances au titre de ce millésime. Source : comité de suivi du CICE, Rapport 2017, octobre 2017.
+- **Note** : les données sont celles à jour au 5 août 2017. Compte tenu du décalage dans le temps du CICE, plus le millésime est proche, moins les données correspondent à l’intégralité des créances au titre de ce millésime. Source : comité de suivi du CICE, Rapport 2017, octobre 2017.
+<!-- /tableau -->
 
 Si la part des redevables relevant de l’IS a substantiellement décru entre 2013 et 2016, passant de près des trois quarts à un peu plus de la moitié des bénéficiaires du CICE ayant déclaré des créances, ils restent ceux qui concentrent les montants de créances les plus importants (la baisse constatée à ce titre étant marginale). Cela s’explique par le fait que si les redevables à l’IR, souvent des TPE et des PME, sont nombreux dans le tissu entrepreneurial français, ils emploient généralement moins de salariés que les entreprises à l’IS : leur assiette de CICE est donc plus faible, diminuant par conséquent le montant de leurs créances.
 
@@ -6202,7 +6239,7 @@ Le graphique ci-après fait état de l’évolution du nombre de bénéficiaires
 Nombre de bénéficiaires du CICE
 
 <!-- tableau id=p190-t451 pages=190 -->
-(2013-2016)
+- **Titre** : (2013-2016)
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -6249,7 +6286,7 @@ RÉPARTITION DE LA CRÉANCE DE CICE 2016 DES REDEVABLES À L’IS
 SELON LES CATÉGORIES D’ENTREPRISES
 
 <!-- tableau id=p191-t282 pages=191 -->
-(situation au 5 août 2017)
+- **Titre** : (situation au 5 août 2017)
 
 | Catégorie | Bénéficiaires | Montant des créances (en milliards d’euros) |
 | --- | --- | --- |
@@ -6258,9 +6295,9 @@ SELON LES CATÉGORIES D’ENTREPRISES
 | Entreprises de taille intermédiaire | 4 644 | 3,3 |
 | Grandes entreprises | 253 | 4,8 |
 | Total | 571 319 | 14,3 |
-<!-- /tableau -->
 
-Source : comité de suivi du CICE, Rapport 2017, octobre 2017.
+- **Source** : comité de suivi du CICE, Rapport 2017, octobre 2017.
+<!-- /tableau -->
 
 <!-- p. 192 -->
 <!-- entete-page: — 192 — -->
@@ -6294,7 +6331,7 @@ La circonstance que les entreprises de taille intermédiaire (ETI) et les grande
 Le tableau suivant compare, pour chaque catégorie d’entreprises, les effectifs employés et les créances de CICE perçues, en euros.
 
 <!-- tableau id=p192-t420 pages=192 -->
-COMPARAISON DES EFFECTIFS SALARIÉS ET DU MONTANT DE CICE PERÇU
+- **Titre** : COMPARAISON DES EFFECTIFS SALARIÉS ET DU MONTANT DE CICE PERÇU
 
 | Catégorie | Effectifs salariés en 2013 (en milliers) | Part dans l’effectif salarié total | Montant de CICE 2016 perçu (en milliard d’euros) | Part dans le total de CICE 2016 |
 | --- | --- | --- | --- | --- |
@@ -6303,9 +6340,9 @@ COMPARAISON DES EFFECTIFS SALARIÉS ET DU MONTANT DE CICE PERÇU
 | ETI | 3 473 | 23,5 % | 3,3 | 23,1 % |
 | Grandes entreprises | 4 333 | 29,3 % | 4,8 | 33,6 % |
 | Total | 14 782 | 100,0 % | 14,3 | 100,0 % |
-<!-- /tableau -->
 
-N.B. : la somme des arrondis peut différer de l’arrondi de la somme. Source : comité de suivi du CICE, Rapport 2017, octobre 2017 ; INSEE, Les entreprises en France, édition 2016.
+- **Note** : la somme des arrondis peut différer de l’arrondi de la somme. Source : comité de suivi du CICE, Rapport 2017, octobre 2017 ; INSEE, Les entreprises en France, édition 2016.
+<!-- /tableau -->
 
 Il ressort de ces données la part du CICE perçue par les PME est plus importante que la part d’emploi de ces entreprises. Le même constat est tiré s’agissant des grandes entreprises. Les ETI, quant à elles, connaissent une relative constance entre montant de CICE et part dans l’emploi salarié. Les micro-entreprises, elles, perçoivent moins que leur part dans l’emploi. Plutôt qu’un dysfonctionnement dans le ciblage du CICE, ce décalage s’explique probablement par un moindre taux de déclarations tendant à bénéficier du CICE chez ces entreprises.
 
@@ -6743,15 +6780,16 @@ En comptabilité nationale, d’après l’évaluation préalable du présent ar
 
 Le tableau suivant précise, pour la période 2018-2022, l’impact consolidé du dispositif proposé en comptabilité budgétaire.
 
-<!-- tableau id=p201-t298 pages=201 unite="(en milliards d’euros)" -->
-IMPACT DU DISPOSITIF SUR LES RECETTES FISCALES
+<!-- tableau id=p201-t298 pages=201 -->
+- **Titre** : IMPACT DU DISPOSITIF SUR LES RECETTES FISCALES
+- **Unité** : (en milliards d’euros)
 
 | Année | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
 | Impact sur les recettes fiscales | 0 | \+ 1,8 | \+ 11,2 | \+ 13,3 | \+ 18,5 |
-<!-- /tableau -->
 
-Source : évaluation préalable.
+- **Source** : évaluation préalable.
+<!-- /tableau -->
 
 Compte tenu de la répartition des créances entre IR et IS, l’essentiel du gain portera sur les recettes de ce dernier.
 
@@ -6762,8 +6800,9 @@ Les données présentées résultent des calculs de la commission des finances. 
 <!-- p. 202 -->
 <!-- entete-page: — 202 — -->
 
-<!-- tableau id=p202-t098 pages=202 unite="(en milliards d’euros)" -->
-GAIN FISCAL DÛ AU DISPOSITIF PROPOSÉ
+<!-- tableau id=p202-t098 pages=202 -->
+- **Titre** : GAIN FISCAL DÛ AU DISPOSITIF PROPOSÉ
+- **Unité** : (en milliards d’euros)
 
 | Comptabilité | Mesure | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6773,9 +6812,9 @@ GAIN FISCAL DÛ AU DISPOSITIF PROPOSÉ
 | › Comptabilité nationale | Taux à 6 % | 0 | 3,1 | 3,4 | 3,6 | 3,7 |
 | › | Suppression CICE | 0 | 0 | 19,2 | 21,7 | 22,4 |
 | › | Total | 0 | 3,1 | 22,7 | 25,3 | 26,1 |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 Évolution du gain fiscal résultant du dispositif proposé
 
@@ -6814,8 +6853,9 @@ Du fait du rétablissement d’un taux de 6 % en 2018 et de la suppression de l�
 <!-- p. 203 -->
 <!-- entete-page: — 203 — -->
 
-<!-- tableau id=p203-t098 pages=203 unite="(en milliards d’euros)" -->
-ÉVOLUTION DU COÛT DU CICE
+<!-- tableau id=p203-t098 pages=203 -->
+- **Titre** : ÉVOLUTION DU COÛT DU CICE
+- **Unité** : (en milliards d’euros)
 
 | Année | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6825,9 +6865,9 @@ Du fait du rétablissement d’un taux de 6 % en 2018 et de la suppression de l�
 | Coût en comptabilité budgétaire | 6,6 | 12,5 | 12,9 | 16,5 | 21,0 | 19,6 | 10,2 |
 | Dont IS | 6,2 | 11,7 | 12,0 | 15,5 | 19,9 | 18,6 | 10,2 |
 | Dont IR | 0,4 | 0,8 | 0,9 | 0,9 | 1,1 | 1,0 | 0,0 |
-<!-- /tableau -->
 
-N.B. : l’arrondi de la somme peut différer de la somme des arrondis. Source : comité de suivi du CICE, Rapport 2017, octobre 2017.
+- **Note** : l’arrondi de la somme peut différer de la somme des arrondis. Source : comité de suivi du CICE, Rapport 2017, octobre 2017.
+<!-- /tableau -->
 
 En cohérence avec la part que les entreprises à l’IS ont dans les créances de CICE, le coût de ce dernier porte essentiellement sur cet impôt. Par ailleurs, l’absence de décalage entre les coûts en comptabilité nationale et budgétaire, s’agissant de l’IR, s’explique par le fait que les redevables à l’IR sont réputés consommer l’intégralité du CICE d’un millésime N dès l’année suivante.
 
@@ -6866,17 +6906,18 @@ Pour la première fois, en 2020, le coût en comptabilité nationale sera infér
 
 Le tableau suivant fait état de l’évolution des créances de CICE, intégrant les estimations au titre de 2018, dernière année d’existence du dispositif.
 
-<!-- tableau id=p204-t168 pages=204 unite="(en milliards d’euros)" -->
-PRÉVISIONS DE CRÉANCES (MILLÉSIMES 2013-2018)
+<!-- tableau id=p204-t168 pages=204 -->
+- **Titre** : PRÉVISIONS DE CRÉANCES (MILLÉSIMES 2013-2018)
+- **Unité** : (en milliards d’euros)
 
 | Année | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Prévisions de créances | 11,5 | 17,7 | 18,6 | 19,2 | 23,1 | 20,5 |
 | Dont IS | 11,2 | 16,9 | 17,7 | 18,3 | 22,0 | 19,5 |
 | Dont IR | 0,4 | 0,8 | 0,9 | 0,9 | 1,1 | 1,0 |
-<!-- /tableau -->
 
-Source : comité de suivi du CICE, Rapport 2017, octobre 2017.
+- **Source** : comité de suivi du CICE, Rapport 2017, octobre 2017.
+<!-- /tableau -->
 
 C.  L’IMPACT DE LA SUBSTITUTION AU CICE D’ALLÉGEMENTS DE
 
@@ -6917,17 +6958,18 @@ Les seules charges patronales qui subsisteront au niveau du SMIC seront la contr
 
 IMPACT FINANCIER DES ALLÉGEMENTS DE CHARGES PATRONALES
 
-<!-- tableau id=p205-t442 pages=205 unite="(en milliards d’euros)" -->
-(en comptabilité nationale)
+<!-- tableau id=p205-t442 pages=205 -->
+- **Titre** : (en comptabilité nationale)
+- **Unité** : (en milliards d’euros)
 
 | Mesure | Coût annuel |
 | --- | --- |
 | Réduction de 6 points des cotisations maladie | 21,6 |
 | Renforcement de l’allégement général entre 1 et 1,6 SMIC | 3,3 |
 | Total | 24,8 |
-<!-- /tableau -->
 
-N.B. : l’arrondi de la somme peut différer de la somme des arrondis Source : étude d’impact de l’article 8 du projet de loi de financement de la sécurité sociale pour 2018.
+- **Note** : l’arrondi de la somme peut différer de la somme des arrondis Source : étude d’impact de l’article 8 du projet de loi de financement de la sécurité sociale pour 2018.
+<!-- /tableau -->
 
 Le tableau suivant fait état de l’évolution de l’impact financier des allégements de charges entre 2019 et 2021.
 
@@ -6936,15 +6978,16 @@ Le tableau suivant fait état de l’évolution de l’impact financier des all�
 
 ÉVOLUTION DE L’IMPACT FINANCIER DES ALLÉGEMENTS DE CHARGES PATRONALES
 
-<!-- tableau id=p206-t106 pages=206 unite="(en milliards d’euros)" -->
-(en droits constatés)
+<!-- tableau id=p206-t106 pages=206 -->
+- **Titre** : (en droits constatés)
+- **Unité** : (en milliards d’euros)
 
 | Année | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- |
 | Impact | 0 | – 24,8 | – 25,6 | – 26,4 |
-<!-- /tableau -->
 
-Source : étude d’impact de l’article 8 du projet de loi de financement de la sécurité sociale pour 2018.
+- **Source** : étude d’impact de l’article 8 du projet de loi de financement de la sécurité sociale pour 2018.
+<!-- /tableau -->
 
 L’impact de cette mesure fera l’objet d’une neutralisation dans le cadre de transferts entre branches : le dispositif prévoit l’intervention de l’ACOSS, qui reversera à l’Unédic et à l’AGIRC-ARRCO les montants correspondant aux allégements de cotisations chômage et retraite complémentaire. Les branches du régime général assureront l’équilibre financier de l’ACOSS. Ce dispositif, comme l’indique l’exposé des motifs de l’article 8, est destiné notamment à assurer le bon placement de l’extension de l’allégement général en loi de financement de la sécurité sociale, en raison de l’impact qu’il a sur l’équilibre financier des régimes de sécurité sociale.
 
@@ -7023,17 +7066,18 @@ Le tableau suivant présente la chronique de l’évolution du gain pour les ent
 
 CONSOLIDATION DU GAIN POUR LES ENTREPRISES DE LA SUPPRESSION DU CICE À 6 %
 
-<!-- tableau id=p209-t191 pages=209 unite="(en milliards d’euros)" -->
-ET DES ALLÉGEMENTS DE CHARGES
+<!-- tableau id=p209-t191 pages=209 -->
+- **Titre** : ET DES ALLÉGEMENTS DE CHARGES
+- **Unité** : (en milliards d’euros)
 
 | Mesure | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- |
 | Suppression du CICE | – 1,8 | – 11,2 | – 13,3 | – 18,5 |
 | Allégements de charges | \+ 24,8 | \+ 24,8 | \+ 24,8 | \+ 24,8 |
 | Total | \+ 23,0 | \+ 13,6 | \+ 11,5 | \+ 6,3 |
-<!-- /tableau -->
 
-N.B. : le montant des allégements est présenté constant dans un souci de lisibilité et de simplicité. Il ne tient pas compte de la dynamique de la dépense sociale précédemment présentée (faute, notamment, de disposer des données pour 2022). Source : commission des finances, à partir de l’évaluation préalable du présent article et de l’étude d’impact de l’article 8 du projet de loi de financement de la sécurité sociale pour 2018.
+- **Note** : le montant des allégements est présenté constant dans un souci de lisibilité et de simplicité. Il ne tient pas compte de la dynamique de la dépense sociale précédemment présentée (faute, notamment, de disposer des données pour 2022). Source : commission des finances, à partir de l’évaluation préalable du présent article et de l’étude d’impact de l’article 8 du projet de loi de financement de la sécurité sociale pour 2018.
+<!-- /tableau -->
 
 Il ressort de ces données que la transformation du CICE, même à 6 %, en allégements de charges, ne pénalisera pas les entreprises ni en 2019, « année double », ni les années suivantes du fait du décalage temporel de la perception du CICE.
 
@@ -7120,8 +7164,9 @@ Les allégements, quant à eux, sont évalués à 21,6 et 3,3 milliards d’euro
 
 Le tableau suivait fait état du gain pour les entreprises – sur la base des calculs de la commission des finances et de ceux de la commission des affaires sociales, le Rapporteur général n’ayant, là encore, pas reçu de réponses de la part de l’administration.
 
-<!-- tableau id=p212-t436 pages=212 unite="(en milliards d’euros)" -->
-GAIN POUR LES ENTREPRISES À L’HORIZON 2023
+<!-- tableau id=p212-t436 pages=212 -->
+- **Titre** : GAIN POUR LES ENTREPRISES À L’HORIZON 2023
+- **Unité** : (en milliards d’euros)
 
 | Mesure | Impact en 2023 (par rapport à 2017) |
 | --- | --- |
@@ -7490,17 +7535,18 @@ A.  UN GAIN ANNUEL PÉRENNE DE 600 MILLIONS D’EUROS POUR L’ÉTAT
 
 Le produit de la taxe sur les salaires est affecté à la sécurité sociale. La perte de recettes entraînée par le CITS fait l’objet d’une compensation de la part de l’État. En conséquence, la suppression du CITS mettra fin à cette compensation : elle sera neutre pour la sécurité sociale mais permettra à l’État la réalisation d’un gain pérenne annuel de 600 millions d’euros à compter de 2020, ainsi que l’illustre le tableau suivant.
 
-<!-- tableau id=p220-t348 pages=220 unite="(en millions d’euros)" -->
-IMPACT BUDGÉTAIRE DE LA SUPPRESSION DU CITS À COMPTER DE 2019
+<!-- tableau id=p220-t348 pages=220 -->
+- **Titre** : IMPACT BUDGÉTAIRE DE LA SUPPRESSION DU CITS À COMPTER DE 2019
+- **Unité** : (en millions d’euros)
 
 | Bénéficiaire | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
 | État | 0 | 0 | \+ 600 | \+ 600 | \+ 600 |
 | Sécurité sociale | 0 | 0 | 0 | 0 | 0 |
 | Total | 0 | 0 | \+ 600 | \+ 600 | \+ 600 |
-<!-- /tableau -->
 
-Source : évaluation préalable.
+- **Source** : évaluation préalable.
+<!-- /tableau -->
 
 L’impact budgétaire est nul en 2019 dans la mesure où le CITS s’impute l’année suivant celle au cours de laquelle les rémunérations sur lesquelles il est assis sont versées. En conséquence, la suppression du CITS à compter de 2019 ne produira des effets budgétaires qu’à partir de 2020.
 
@@ -7634,7 +7680,7 @@ APPLICABLES
 Impôt progressif, la taxe sur les salaires repose sur un barème applicable aux rémunérations individuelles annuelles comptant quatre tranches, prévu au 2 bis de l’article 231 du CGI. Ce barème est présenté dans le tableau suivant.
 
 <!-- tableau id=p225-t234 pages=225 -->
-BARÈME DE LA TAXE SUR LES SALAIRES
+- **Titre** : BARÈME DE LA TAXE SUR LES SALAIRES
 
 | Fraction de rémunération individuelle annuelle | Taux applicable |
 | --- | --- |
@@ -7642,9 +7688,9 @@ BARÈME DE LA TAXE SUR LES SALAIRES
 | › Supérieure à 7 721 euros et inférieure ou égale à 15 417 euros | 8,50 % |
 | › Supérieure à 15 417 euros et inférieure ou égale à 152 279 euros | 13,60 % |
 | › Supérieure à 152 279 euros | 20,00 % |
-<!-- /tableau -->
 
-N.B. : la lettre du 2 bis de l’article 231 du CGI est imprécise, en ce qu’elle fait état, pour chaque tranche, d’une fraction de
+- **Note** : la lettre du 2 bis de l’article 231 du CGI est imprécise, en ce qu’elle fait état, pour chaque tranche, d’une fraction de
+<!-- /tableau -->
 
 rémunération « comprise entre » deux montants, pouvant conduire à ce que le même montant constitue à la fois la limite supérieure d’une tranche et la limite inférieure de la tranche suivante. La précision de l’articulation des limites de chaque tranche est apportée par le Bulletin officiel des finances publiques (BOI-TPS-TS-30).
 
@@ -7668,7 +7714,7 @@ Une autre présentation du barème de la taxe sur les salaires consiste à soust
 Le barème prévu au 2 bis de l’article 231 s’applique aux rémunérations annuelles. Le barème applicable aux rémunérations mensuelles correspond au précédent, divisé par douze (et arrondi à l’euro supérieur). Il figure dans le tableau suivant.
 
 <!-- tableau id=p226-t169 pages=226 -->
-BARÈME MENSUEL DE LA TAXE SUR LES SALAIRES
+- **Titre** : BARÈME MENSUEL DE LA TAXE SUR LES SALAIRES
 
 | Fraction de rémunération individuelle mensuelle | Taux applicable |
 | --- | --- |
@@ -7788,7 +7834,7 @@ C.  LE PAIEMENT DE LA TAXE SUR LES SALAIRES
 Les modalités de paiement de la taxe sur les salaires varient en fonction du montant total de la taxe sur les salaires due l’année précédente, qui conditionnera la périodicité des versements à effectuer. Le tableau suivant fait état de ces modalités, prévues à l’article 369 de l’annexe III du CGI.
 
 <!-- tableau id=p229-t168 pages=229 -->
-PÉRIODICITÉ DES VERSEMENTS DE TAXE SUR LES SALAIRES
+- **Titre** : PÉRIODICITÉ DES VERSEMENTS DE TAXE SUR LES SALAIRES
 
 | Montant total de la taxe acquittée en N – 1 | Périodicité des versements en N |
 | --- | --- |
@@ -7824,15 +7870,16 @@ Compte tenu de son assiette, qui a tendance à croître d’une année sur l’a
 
 ainsi que l’illustrent le tableau et le graphique suivants, qui font état de l’évolution du produit depuis 2010 et des prévisions 2017 et 2018.
 
-<!-- tableau id=p230-t135 pages=230 unite="(en milliards d’euros)" -->
-ÉVOLUTION DU PRODUIT DE LA TAXE SUR LES SALAIRES (2010-2018)
+<!-- tableau id=p230-t135 pages=230 -->
+- **Titre** : ÉVOLUTION DU PRODUIT DE LA TAXE SUR LES SALAIRES (2010-2018)
+- **Unité** : (en milliards d’euros)
 
 | Année | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 (p.) | 2018 (p.) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Produit | 11,1 | 11,3 | 11,6 | 12,8 | 12,7 | 13,2 | 13,5 | 13,9 | 14,2 |
-<!-- /tableau -->
 
-N.B. : les prévisions 2018 ne tiennent pas compte de la suppression du taux supérieur prévu au présent article. Source : commission des comptes de la sécurité sociale, Résultats 2015 et prévisions 2016 et 2017, septembre 2016 ; Résultats 2016 et prévisions 2017 et 2018, volume 1, septembre 2017.
+- **Note** : les prévisions 2018 ne tiennent pas compte de la suppression du taux supérieur prévu au présent article. Source : commission des comptes de la sécurité sociale, Résultats 2015 et prévisions 2016 et 2017, septembre 2016 ; Résultats 2016 et prévisions 2017 et 2018, volume 1, septembre 2017.
+<!-- /tableau -->
 
 Évolution du produit de la taxe sur les salaires
 
@@ -7888,8 +7935,9 @@ Parmi les activités du premier de ces deux secteurs, ce sont celles de nature s
 <!-- p. 232 -->
 <!-- entete-page: — 232 — -->
 
-<!-- tableau id=p232-t098 pages=232 unite="(en millions d’euros)" -->
-RÉPARTITION DU PRODUIT DE TAXE SUR LES SALAIRES PAR SECTEURS D’ACTIVITÉ
+<!-- tableau id=p232-t098 pages=232 -->
+- **Titre** : RÉPARTITION DU PRODUIT DE TAXE SUR LES SALAIRES PAR SECTEURS D’ACTIVITÉ
+- **Unité** : (en millions d’euros)
 
 | Activités | Activités des | 2011 | 2012 | 2013 | 2014 | Part (2014) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7908,9 +7956,9 @@ RÉPARTITION DU PRODUIT DE TAXE SUR LES SALAIRES PAR SECTEURS D’ACTIVITÉ
 |  | Total | 6 162,3 | 6 366,0 | 6 687,5 | 6 690,8 | 52,8 % |
 | Autres |  | 2 269,7 | 2 280,5 | 2 530,7 | 2 350,2 | 18,6 % |
 | Total |  | 11 292,8 | 11 614,7 | 12 804,8 | 12 667,8 | 100 % |
-<!-- /tableau -->
 
-Source : commission des comptes de la sécurité sociale, Résultats 2015 et prévisions 2016 et 2017, septembre 2016.
+- **Source** : commission des comptes de la sécurité sociale, Résultats 2015 et prévisions 2016 et 2017, septembre 2016.
+<!-- /tableau -->
 
 Si le secteur sanitaire et social reste le plus important contributeur, la dynamique enregistrée par le secteur financier est incontestable. La très importante croissance constatée entre 2012 et 2013 sur ce seul secteur (21 %, contre 10 % sur l’ensemble des secteurs) est due au ciblage des mesures prévues dans la loi de financement de la sécurité sociale pour 2013 : l’élargissement de l’assiette à la participation et à l’intéressement et l’introduction d’un troisième taux majoré frappant les rémunérations très élevées concerne principalement les activités financières et d’assurance.
 
@@ -8124,8 +8172,9 @@ Francfort et HSBC prévoirait de relocaliser 1 000 emplois à Paris. Ce serait t
 
 À cet égard, l’existence du taux supérieur de la taxe sur les salaires est un facteur de handicap pour l’attractivité de la place financière parisienne. Si les choix des établissements ne seront pas exclusivement motivés par des considérations fiscales, la question du coût du travail fera partie des éléments pris en compte. Or, d’après l’évaluation préalable du présent article, la France est, avec le Danemark, le seul pays ayant un impôt du type de la taxe sur les salaires, dont le taux supérieur accentue le coût du travail, ainsi que l’illustre le tableau suivant.
 
-<!-- tableau id=p235-t286 pages=235 unite="(en euros)" -->
-MONTANT DE TAXE SUR LES SALAIRES DÛ SUR DE TRÈS HAUTES RÉMUNÉRATIONS
+<!-- tableau id=p235-t286 pages=235 -->
+- **Titre** : MONTANT DE TAXE SUR LES SALAIRES DÛ SUR DE TRÈS HAUTES RÉMUNÉRATIONS
+- **Unité** : (en euros)
 
 | Rémunération annuelle | Taxe sur les salaires due | Rapport taxe / rémunération |
 | --- | --- | --- |
@@ -8133,9 +8182,9 @@ MONTANT DE TAXE SUR LES SALAIRES DÛ SUR DE TRÈS HAUTES RÉMUNÉRATIONS
 | 250 000 | 39 140 | 15,7 % |
 | 300 000 | 49 140 | 16,4 % |
 | 500 000 | 89 139 | 17,8 % |
-<!-- /tableau -->
 
-Source : commission des finances
+- **Source** : commission des finances
+<!-- /tableau -->
 
 Le taux supérieur de 20 % conduit à augmenter le montant de la taxe de 10 000 euros par tranche de 50 000 euros au-delà du seuil de la dernière tranche du barème progressif.
 
@@ -8166,17 +8215,18 @@ La suppression du troisième taux majoré de la taxe sur les salaires entraîner
 
 IMPACT BUDGÉTAIRE DE LA SUPPRESSION DU TAUX SUPÉRIEUR
 
-<!-- tableau id=p236-t290 pages=236 unite="(en millions d’euros)" -->
-DE LA TAXE SUR LES SALAIRES
+<!-- tableau id=p236-t290 pages=236 -->
+- **Titre** : DE LA TAXE SUR LES SALAIRES
+- **Unité** : (en millions d’euros)
 
 | Bénéficiaire | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
 | État | – | \+ 60 | \+ 30 | \+ 30 | \+ 30 |
 | Sécurité sociale | – 140 | – 140 | – 140 | – 140 | – 140 |
 | Total | – 140 | – 80 | – 110 | – 110 | – 110 |
-<!-- /tableau -->
 
-Source : évaluation préalable.
+- **Source** : évaluation préalable.
+<!-- /tableau -->
 
 La hausse de recettes au titre de l’IS, pour l’État, est évaluée à 30 millions d’euros par an à partir de 2020 en raison de l’augmentation des acomptes d’IS dû au titre de chaque exercice.
 
@@ -8213,8 +8263,9 @@ Sa suppression devrait donc permettre aux entreprises concernées de réaliser d
 
 COMPARAISON DE LA TAXE SUR LES SALAIRES DUE
 
-<!-- tableau id=p237-t494 pages=237 unite="(en euros)" -->
-AVEC ET SANS APPLICATION DU TAUX SUPÉRIEUR
+<!-- tableau id=p237-t494 pages=237 -->
+- **Titre** : AVEC ET SANS APPLICATION DU TAUX SUPÉRIEUR
+- **Unité** : (en euros)
 
 | Rémunération annuelle | Taxe due (droit existant) | Taxe due (droit proposé) | Différence | Rapport taxe / rémunération (droit proposé) |
 | --- | --- | --- | --- | --- |
@@ -8222,9 +8273,9 @@ AVEC ET SANS APPLICATION DU TAUX SUPÉRIEUR
 | 250 000 | 39 140 | 32 886 | 6 254 | 13,15 % |
 | 300 000 | 49 140 | 39 686 | 9 454 | 13,23 % |
 | 500 000 | 89 139 | 66 886 | 22 254 | 13,38 % |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 <!-- p. 238 -->
 <!-- entete-page: — 238 — -->
@@ -8682,8 +8733,9 @@ Lorsque la valeur locative des biens professionnels sur lesquels est assise la C
 
 Cette cotisation minimum repose sur une base fixée par la commune ou l’EPCI, dans le cadre d’une fourchette qui varie selon le chiffre d’affaires réalisé et prévue à l’article 1647 D du CGI. Le tableau suivant reproduit le barème figurant à cet article.
 
-<!-- tableau id=p255-t211 pages=255 unite="(en euros)" -->
-BARÈME 2017 DE LA COTISATION MINIMUM DE CFE
+<!-- tableau id=p255-t211 pages=255 -->
+- **Titre** : BARÈME 2017 DE LA COTISATION MINIMUM DE CFE
+- **Unité** : (en euros)
 
 | Montant du chiffre d’affaires ou des recettes | Montant de la base minimum |
 | --- | --- |
@@ -8764,8 +8816,9 @@ La commune dans laquelle ils exercent retient comme base minimum un montant de 5
 
 COMPARAISON DU MONTANT DE CFE DUE ET DU REVENU IMPOSABLE POUR DES
 
-<!-- tableau id=p258-t106 pages=258 unite="(en euros)" -->
-REDEVABLES RELEVANT DU « MICRO-BIC » AU TITRE DE PRESTATIONS
+<!-- tableau id=p258-t106 pages=258 -->
+- **Titre** : REDEVABLES RELEVANT DU « MICRO-BIC » AU TITRE DE PRESTATIONS
+- **Unité** : (en euros)
 
 | Redevable | Chiffre d’affaires | Cotisation minimum de CFE | Revenu imposable à l’IR | Rapport CFE / revenu imposable |
 | --- | --- | --- | --- | --- |
@@ -8773,9 +8826,9 @@ REDEVABLES RELEVANT DU « MICRO-BIC » AU TITRE DE PRESTATIONS
 | B | 1 000 | 130 | 290 | 45 % |
 | C | 2 500 | 130 | 725 | 18 % |
 | D | 4 500 | 130 | 1 305 | 10 % |
-<!-- /tableau -->
 
-Source : commission des finances
+- **Source** : commission des finances
+<!-- /tableau -->
 
 Par comparaison, un redevable dont le chiffre d’affaires serait de 80 000 euros et qui relèverait du même régime micro-fiscal aurait un revenu imposable de 23 200 euros. À supposer que la commune retienne le montant de base minimum le plus élevé autorisé dans la tranche de chiffre d’affaires pertinente, soit 2 157 euros, la cotisation minimum de CFE due par ce redevable serait de 561 euros (2 157 × 26 %). Cette cotisation correspondrait donc à 2,4 % du revenu imposable, contre 10 % à 90 % pour les redevables à faible chiffre d’affaires.
 
@@ -8875,8 +8928,9 @@ D’après l’évaluation préalable, le présent article entraînera, à compt
 
 IMPACT DES EXONÉRATIONS DE COTISATION MINIMUM DE CFE
 
-<!-- tableau id=p262-t106 pages=262 unite="(en millions d’euros)" -->
-ET DE TAXES CONSULAIRES
+<!-- tableau id=p262-t106 pages=262 -->
+- **Titre** : ET DE TAXES CONSULAIRES
+- **Unité** : (en millions d’euros)
 
 | Bénéficiaire | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -8885,9 +8939,9 @@ ET DE TAXES CONSULAIRES
 | CCI | 0 | – 4 | – 4 | – 4 | – 4 |
 | CMA | 0 | – 24 | – 24 | – 24 | – 24 |
 | Total | 0 | – 85 | – 85 | – 85 | – 85 |
-<!-- /tableau -->
 
-Source : évaluation préalable.
+- **Source** : évaluation préalable.
+<!-- /tableau -->
 
 L’impact est neutre pour les collectivités territoriales (en l’occurrence, le bloc communal, affectataire de la CFE) dans la mesure où est prévue la mise en place d’un prélèvement sur recettes de l’État pour compenser la perte de recettes induites par l’exonération.
 
@@ -9473,8 +9527,9 @@ Reports on the VAT Gap in the EU-28 Member States: 2017 Final Report, 18 septemb
 
 En France, l’écart de TVA est évalué à 20,1 milliards d’euros en 2015 par rapport à un montant théorique de recettes de TVA de 171,7 milliards d’euros, soit un écart de TVA représentant 11,7 % des recettes théoriques, en baisse par rapport à 2014 où il s’élevait à 12,9 % des recettes théoriques, mais en forte hausse par rapport à 2011 où il s’élevait à moins de 7,9 %. Ainsi, l’écart de TVA en France fluctue autour de 12 % depuis la hausse importante de 4 points observée en 2011.
 
-<!-- tableau id=p286-t182 pages=286 unite="(en millions d’euros)" -->
-ÉCART DE TVA EN FRANCE ENTRE 2011 ET 2015
+<!-- tableau id=p286-t182 pages=286 -->
+- **Titre** : ÉCART DE TVA EN FRANCE ENTRE 2011 ET 2015
+- **Unité** : (en millions d’euros)
 
 | TVA | 2011 | 2012 | 2016 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -9482,9 +9537,9 @@ En France, l’écart de TVA est évalué à 20,1 milliards d’euros en 2015 pa
 | TVA collectée | 140 552 | 142 527 | 144 490 | 148 454 | 151 622 |
 | Écart de TVA | 12 115 | 19 853 | 18 218 | 21 981 | 20 113 |
 | Écart de TVA (en %) | 7,94 % | 12,23 % | 11,20 % | 12,90 % | 11,71 % |
-<!-- /tableau -->
 
-Source : Commission européenne, direction générale de la fiscalité et des douanes (DG TAXUD), Study and Reports on the VAT Gap in the EU-28 Member States : 2017 Final Report, 18 septembre 2017.
+- **Source** : Commission européenne, direction générale de la fiscalité et des douanes (DG TAXUD), Study and Reports on the VAT Gap in the EU-28 Member States : 2017 Final Report, 18 septembre 2017.
+<!-- /tableau -->
 
 Toutefois, l’écart de TVA ne doit pas entièrement être assimilé au montant de fraude et d’évasion fiscale à la TVA, puisqu’il peut également être influencé par des faillites ou insolvabilités d’entreprises, des arriérés d’impôts non recouverts ou encore des imprécisions dans les montants ou le périmètre de la comptabilité nationale de chaque État membre.
 
@@ -9891,15 +9946,15 @@ Ces estimations, qui comportent une marge d’erreur importante, figurent dans l
 VENTILATION PAR EMPLOYEUR DES PERSONNES EXONÉRÉES DE CES
 
 <!-- tableau id=p304-t202 pages=304 -->
-DU FAIT DE LEUR NIVEAU DE RÉMUNÉRATION
+- **Titre** : DU FAIT DE LEUR NIVEAU DE RÉMUNÉRATION
 
 | Employeur | État | Opérateurs | Fonction publique territoriale | Fonction publique hospitalière | Total des trois fonctions publiques |
 | --- | --- | --- | --- | --- | --- |
 | Montant des exonérations de CES (en millions d’euros) | 55 | 15 | 130 | 80 | 280 |
 | Nombre de personnes exonérées | 225 000 | 50 000 | 525 000 | 300 000 | 1 100 000 |
-<!-- /tableau -->
 
-Source : direction du budget.
+- **Source** : direction du budget.
+<!-- /tableau -->
 
 B.  UNE CONTRIBUTION DESTINÉE AU FINANCEMENT D’ALLOCATIONS
 
@@ -9941,8 +9996,9 @@ involontairement privés d’emploi.
 <!-- p. 306 -->
 <!-- entete-page: — 306 — -->
 
-<!-- tableau id=p306-t098 pages=306 unite="(en millions d’euros)" -->
-ÉVOLUTION DES RESSOURCES ET DES DÉPENSES DU FONDS DE SOLIDARITÉ
+<!-- tableau id=p306-t098 pages=306 -->
+- **Titre** : ÉVOLUTION DES RESSOURCES ET DES DÉPENSES DU FONDS DE SOLIDARITÉ
+- **Unité** : (en millions d’euros)
 
 | Ressources | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 (prévisions) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9950,9 +10006,9 @@ involontairement privés d’emploi.
 | Subvention d’équilibre versée par l’État (2) | 851,6 | 1 128 | 1 279 | 1 767 | 1 473 | 1 333 |
 | Prélèvements (au profit du FNSA, notamment), frais de gestion et charges, et autres ressources (3) | – 283,4 | – 144 | – 158 | 347,4 | 149,3 | – |
 | Dépenses du fonds au titre des allocations soit (1) + (2) – (3) | 2 493 | 2 606 | 2 790 | 2 820 | 2 743 | 2 806 |
-<!-- /tableau -->
 
-Source : projets annuels de performances de la mission Travail et emploi annexés aux projets de loi de finances successifs.
+- **Source** : projets annuels de performances de la mission Travail et emploi annexés aux projets de loi de finances successifs.
+<!-- /tableau -->
 
 C.  LES DERNIÈRES MODIFICATIONS INTERVENUES : LA SUPPRESSION
 
@@ -10184,9 +10240,9 @@ ci-après :
 | Fonctionnaires titulaires aux revenus supérieurs à 1 467 euros/mois | Non | Oui | 1 % de CES | 0,7 % |
 | Agents contractuels de la fonction publique, ou salariés d’une entreprise relevant de la CES, dont les revenus sont inférieurs à 1 467 euros/mois | Oui | Non | 0,75 % de cotisation maladie | 0,95 % |
 | Agents contractuels de la fonction publique, ou salariés d’une entreprise relevant de la CES, aux revenus supérieurs à 1 467 euros/mois | Oui | Oui | 1 % de CES + 0,75 % de cotisation maladie | Epsilon |
-<!-- /tableau -->
 
-Note de lecture : par souci de simplicité, il est considéré qu’un point de CES = un point de CSG= un point de cotisation maladie ; ce qui n’est pas exact, puisque l’assiette de la CSG est nettement plus large que celle de la CES, mais moins large que celle de la cotisation maladie (du fait de la déduction forfaitaire de 1,75 % sur l’assiette de la CSG au titre des frais professionnels).
+- **Lecture** : par souci de simplicité, il est considéré qu’un point de CES = un point de CSG= un point de cotisation maladie ; ce qui n’est pas exact, puisque l’assiette de la CSG est nettement plus large que celle de la CES, mais moins large que celle de la cotisation maladie (du fait de la déduction forfaitaire de 1,75 % sur l’assiette de la CSG au titre des frais professionnels).
+<!-- /tableau -->
 
 Dans les faits, si les agents publics contractuels, soumis à la cotisation maladie et acquittant effectivement la CES, ne verraient pas leur rémunération évoluer du fait de la hausse de 1,7 point de CSG, les fonctionnaires titulaires dont la rémunération est inférieure à 1 467 euros subiraient, en l’absence d’autres mesures de compensation, une diminution de revenu égale à la hausse de la CSG, soit 1,67 % de leur salaire brut (1).
 
@@ -10205,8 +10261,9 @@ Selon les données figurant dans l’évaluation préalable de l’article 38 du
 
 de l’assiette de l’impôt sur le revenu, les recettes supplémentaires issues de la hausse de CSG se répartissent comme suit :
 
-<!-- tableau id=p315-t144 pages=315 unite="(en milliards d’euros)" -->
-VENTILATION DES RECETTES SUPPLÉMENTAIRES ISSUES DE LA HAUSSE DE 1,7 POINT DE CSG EN 2018
+<!-- tableau id=p315-t144 pages=315 -->
+- **Titre** : VENTILATION DES RECETTES SUPPLÉMENTAIRES ISSUES DE LA HAUSSE DE 1,7 POINT DE CSG EN 2018
+- **Unité** : (en milliards d’euros)
 
 | Nature des revenus | Montant de recettes supplémentaires de CSG |
 | --- | --- |
@@ -10218,9 +10275,9 @@ VENTILATION DES RECETTES SUPPLÉMENTAIRES ISSUES DE LA HAUSSE DE 1,7 POINT DE CS
 | Revenus du capital | 2,2 |
 | Jeux | 0,1 |
 | Total | 22,9 |
-<!-- /tableau -->
 
-Source : évaluation préalable de l’article 38 du présent projet de loi de finances.
+- **Source** : évaluation préalable de l’article 38 du présent projet de loi de finances.
+<!-- /tableau -->
 
 La hausse de 1,7 point de CSG se traduit par un prélèvement supplémentaire de 3 milliards d’euros pour les personnels des fonctions publiques d’État, territoriale et hospitalière (soit un montant moyen de l’ordre de 545 euros).
 
@@ -10312,8 +10369,9 @@ Le décret prévoyant la baisse de ce taux de cotisation a été transmis le 10 
 
 EFFETS DES MESURES D’ALLÉGEMENTS DE COTISATIONS ET DE VERSEMENT DE PRIMES
 
-<!-- tableau id=p319-t328 pages=319 unite="(en milliards d’euros)" -->
-SELON LES CATÉGORIES D’ACTIFS
+<!-- tableau id=p319-t328 pages=319 -->
+- **Titre** : SELON LES CATÉGORIES D’ACTIFS
+- **Unité** : (en milliards d’euros)
 
 | Mesures | 2018 | 2019 |
 | --- | --- | --- |
@@ -10328,9 +10386,9 @@ SELON LES CATÉGORIES D’ACTIFS
 | Dont primes | 1,6 | 1,6 |
 | Total des mesures d’allégements de cotisations et de versement de primes | 19,2 | 23,6 |
 | Recettes totales de CSG | 22,5 | nc |
-<!-- /tableau -->
 
-Note de lecture : le montant des recettes supplémentaires de CSG en 2018 est estimé à 22,5 milliards d’euros dans l’évaluation préalable de l’article 7 du projet de loi de financement de la sécurité sociale, soit 400 millions d’euros de moins que dans l’évaluation préalable de l’article 38 du projet de loi de finances. Le montant des recettes supplémentaires de CSG en 2019, et leur ventilation par catégories de revenus, ne sont pas connus, en l’absence de réponses du Gouvernement aux questions du Rapporteur général ; il en va de même pour l’évolution du coût des mesures de compensation pour les travailleurs indépendants et les fonctionnaires en 2019, ainsi que pour le montant du gain pour les travailleurs indépendants ; par défaut, sont repris les mêmes montants qu’en 2018. Le gain de pouvoir d’achat pour les salariés du secteur privé est établi en déduisant du montant des baisses de cotisations celui des recettes supplémentaires de CSG, estimé à 11 milliards d’euros pour 2018 dans l’évaluation préalable de l’article 38 du présent projet de loi. Ce même montant de 11 milliards d’euros est repris pour le calcul du gain en 2019, en l’absence d’éléments plus précis. Source : commission des finances, sur la base des données figurant dans l’évaluation préalable de l’article 7 du projet de loi de financement de la sécurité sociale.
+- **Lecture** : le montant des recettes supplémentaires de CSG en 2018 est estimé à 22,5 milliards d’euros dans l’évaluation préalable de l’article 7 du projet de loi de financement de la sécurité sociale, soit 400 millions d’euros de moins que dans l’évaluation préalable de l’article 38 du projet de loi de finances. Le montant des recettes supplémentaires de CSG en 2019, et leur ventilation par catégories de revenus, ne sont pas connus, en l’absence de réponses du Gouvernement aux questions du Rapporteur général ; il en va de même pour l’évolution du coût des mesures de compensation pour les travailleurs indépendants et les fonctionnaires en 2019, ainsi que pour le montant du gain pour les travailleurs indépendants ; par défaut, sont repris les mêmes montants qu’en 2018. Le gain de pouvoir d’achat pour les salariés du secteur privé est établi en déduisant du montant des baisses de cotisations celui des recettes supplémentaires de CSG, estimé à 11 milliards d’euros pour 2018 dans l’évaluation préalable de l’article 38 du présent projet de loi. Ce même montant de 11 milliards d’euros est repris pour le calcul du gain en 2019, en l’absence d’éléments plus précis. Source : commission des finances, sur la base des données figurant dans l’évaluation préalable de l’article 7 du projet de loi de financement de la sécurité sociale.
+<!-- /tableau -->
 
 <!-- p. 320 -->
 <!-- entete-page: — 320 — -->
@@ -10531,8 +10589,9 @@ L’article 126 de la loi de finances pour 2014 a abrogé le jour de carence dan
 
 Selon l’évaluation préalable de l’article précité, l’instauration d’un jour de carence appliqué aux fonctionnaires a permis d’économiser 164,3 millions d’euros en 2012 pour l’ensemble de la fonction publique (3).
 
-<!-- tableau id=p326-t449 pages=326 unite="(en millions d’euros)" -->
-ÉCONOMIES GÉNÉRÉES PAR LE JOUR DE CARENCE
+<!-- tableau id=p326-t449 pages=326 -->
+- **Titre** : ÉCONOMIES GÉNÉRÉES PAR LE JOUR DE CARENCE
+- **Unité** : (en millions d’euros)
 
 | Fonction publique | Économies |
 | --- | --- |
@@ -10540,9 +10599,9 @@ Selon l’évaluation préalable de l’article précité, l’instauration d’
 | Hospitalière | 63,5 |
 | Territoriale | 40 |
 | Total | 164,3 |
-<!-- /tableau -->
 
-Source : évaluation préalable du projet de loi de finances pour 2014.
+- **Source** : évaluation préalable du projet de loi de finances pour 2014.
+<!-- /tableau -->
 
 Pour la fonction publique de l’État, il a été possible d’assurer le suivi de la mise en place du jour de carence à partir des fichiers mensuels de paye des agents de l’État, représentant 75 % des effectifs de ce versant de la fonction publique.
 
@@ -10622,8 +10681,9 @@ L’évaluation préalable du présent article a évalué l’effet du renforcem
 <!-- p. 330 -->
 <!-- entete-page: — 330 — -->
 
-<!-- tableau id=p330-t098 pages=330 unite="(en millions d’euros)" -->
-ÉCONOMIES GÉNÉRÉES PAR LE RENFORCEMENT DES SANCTIONS
+<!-- tableau id=p330-t098 pages=330 -->
+- **Titre** : ÉCONOMIES GÉNÉRÉES PAR LE RENFORCEMENT DES SANCTIONS
+- **Unité** : (en millions d’euros)
 
 | Fonction publique | Économies |
 | --- | --- |
@@ -10631,9 +10691,9 @@ L’évaluation préalable du présent article a évalué l’effet du renforcem
 | Hospitalière | 1,6 |
 | Territoriale | 2,9 |
 | Total | 7,7 |
-<!-- /tableau -->
 
-Source : évaluation préalable du projet de loi de finances pour 2014.
+- **Source** : évaluation préalable du projet de loi de finances pour 2014.
+<!-- /tableau -->
 
 Selon les éléments transmis par le Gouvernement de janvier à août 2017, 11,6 agents ont été sanctionnés en moyenne par mois représentant 16,1 arrêts maladie en moyenne par agent et pour un montant mensuel moyen par agent sanctionné de 215 euros, dans le champ de la paie assurée par la DGFiP.
 
@@ -10667,7 +10727,7 @@ Ainsi, les agents titulaires de la fonction publique bénéficient d’une prise
 Cette différence de prise en charge explique la fixation d’un taux de cotisation employeur plus faible pour les agents titulaires et l’absence de cotisation agent au titre de l’assurance maladie.
 
 <!-- tableau id=p331-t269 pages=331 -->
-PRISE EN CHARGE DE LA RÉMUNÉRATION EN CAS DE MALADIE
+- **Titre** : PRISE EN CHARGE DE LA RÉMUNÉRATION EN CAS DE MALADIE
 
 | Agent | 1er jour | 2e jour/3e jour | 4e jour et suivants | Taux de cotisation employeur Assurance maladie | Taux de cotisation salarié / agent |
 | --- | --- | --- | --- | --- | --- |
@@ -10704,8 +10764,9 @@ Il apparaît qu’il n’existe pas de différence fondamentale entre le taux d�
 
 Les rares études sur le sujet ont souligné le niveau équivalent du taux d’absentéisme pour raisons de santé entre le secteur public et le secteur privé. En 2012, le taux d’absentéisme pour raisons de santé s’établissait à 3,8 % pour la fonction publique et 3,6 % pour le secteur privé.
 
-<!-- tableau id=p332-t444 pages=332 unite="(en pourcentage)" -->
-TAUX D’ABSENTÉISME POUR RAISONS DE SANTÉ
+<!-- tableau id=p332-t444 pages=332 -->
+- **Titre** : TAUX D’ABSENTÉISME POUR RAISONS DE SANTÉ
+- **Unité** : (en pourcentage)
 
 | Secteurs | 2011 | 2012 | 2006-2012 |
 | --- | --- | --- | --- |
@@ -10717,9 +10778,9 @@ TAUX D’ABSENTÉISME POUR RAISONS DE SANTÉ
 | Ensemble de la fonction publique | 3,7 | 3,8 | 3,8 |
 | Secteur privé | 3,8 | 3,6 | 3,5 |
 | Ensemble | 3,7 | 3,7 | 3,6 |
-<!-- /tableau -->
 
-Champ : salariés résidant en France métropolitaine (sont exclus les apprentis, les stagiaires, les emplois aidés, les salariés des particuliers employeurs et les salariés travaillant habituellement à domicile). Source : INSEE, enquête emploi 2006 à 2012, calculs DARES-DGAFP.
+- **Champ** : salariés résidant en France métropolitaine (sont exclus les apprentis, les stagiaires, les emplois aidés, les salariés des particuliers employeurs et les salariés travaillant habituellement à domicile). Source : INSEE, enquête emploi 2006 à 2012, calculs DARES-DGAFP.
+<!-- /tableau -->
 
 (1) Catherine Pollak, « L’effet du délai de carence sur le recours aux arrêts maladie des salariés du secteur privé », Dossiers solidarité et santé, DREES, janvier 2015.
 
@@ -10728,8 +10789,9 @@ Champ : salariés résidant en France métropolitaine (sont exclus les apprentis
 
 En 2015, la direction générale de l’administration et de la fonction publique (DGAFP) a publié une étude sur le lien entre absence pour raisons de santé et les conditions de travail dans la fonction publique et le secteur privé (1). Celle-ci relève la proportion d’agents de la fonction publique et de salariés dans le secteur privé ayant eu au moins un arrêt maladie dans l’année.
 
-<!-- tableau id=p333-t167 pages=333 unite="(en pourcentage)" -->
-OCCURRENCE DES ARRÊTS MALADIE
+<!-- tableau id=p333-t167 pages=333 -->
+- **Titre** : OCCURRENCE DES ARRÊTS MALADIE
+- **Unité** : (en pourcentage)
 
 | Secteurs | Au moins un arrêt maladie dans l’année | Arrêts maladie de moins de 8 jours |
 | --- | --- | --- |
@@ -10737,9 +10799,9 @@ OCCURRENCE DES ARRÊTS MALADIE
 | Fonction publique territoriale | 35 | 49 |
 | Fonction publique hospitalière | 33 | 46 |
 | Secteur privé | 28 | 46 |
-<!-- /tableau -->
 
-Source : DGAFP.
+- **Source** : DGAFP.
+<!-- /tableau -->
 
 Si les agents de la fonction publique sont plus souvent en arrêt maladie au cours de l’année, cette étude montre que leur absence est de plus courte durée que dans le secteur privé. En effet, les agents de la fonction publique de l’État et territoriale sont en proportion plus nombreux à avoir des arrêts maladie inférieurs à huit jours par rapport aux salariés du secteur privé.
 
@@ -10752,8 +10814,9 @@ L’INSEE a publié récemment une étude sur le jour de carence dans la fonctio
 <!-- p. 334 -->
 <!-- entete-page: — 334 — -->
 
-<!-- tableau id=p334-t095 pages=334 unite="(en pourcentage)" -->
-PRÉVALENCES DES ABSENCES POUR RAISON DE SANTÉ
+<!-- tableau id=p334-t095 pages=334 -->
+- **Titre** : PRÉVALENCES DES ABSENCES POUR RAISON DE SANTÉ
+- **Unité** : (en pourcentage)
 
 | Année | Fonction publique de l’État | Secteur privé |
 | --- | --- | --- |
@@ -10766,9 +10829,9 @@ PRÉVALENCES DES ABSENCES POUR RAISON DE SANTÉ
 | 2012 | 2,75 | 3,41 |
 | 2013 | 2,78 | 3,58 |
 | 2014 | 2,91 | 3,68 |
-<!-- /tableau -->
 
-Source : INSEE.
+- **Source** : INSEE.
+<!-- /tableau -->
 
 Toutefois, cette différence de prévalence résulte notamment des caractéristiques observées des individus et de leur poste. En effet, une étude de la direction de l’animation de la recherche, des études et des statistiques (DARES) relève que « la probabilité qu’un salarié s’absente pour maladie dépend de variables sociodémographiques comme l’âge, le sexe, la composition du foyer, la catégorie socioprofessionnelle et le secteur d’activité dans lequel il est employé » (1). Ainsi, les salariés en contrat à durée indéterminé (CDI) avec plus d’un an d’ancienneté et les fonctionnaires sont relativement plus souvent absents que les personnes en contrat à durée déterminée (CDD) ou récemment embauchées en CDI (respectivement 3,7 et 3,9 %, contre 2,6 %). Par ailleurs, l’absentéisme augmente fortement avec le niveau d’exposition aux contraintes physiques et psychosociales. Les salariés non exposés aux contraintes psychosociales ont un taux d’absentéisme pour raisons de santé de 2,5 %, contre 7,5 % pour les salariés exposés à trois contraintes psychosociales ou plus. Ces résultats amènent donc à relativiser les taux d’absentéisme bruts et les éventuelles comparaisons entre secteurs d’activité.
 
@@ -10782,16 +10845,16 @@ Toutefois, cette différence de prévalence résulte notamment des caractéristi
 Le nombre moyen de jours d’absence pour maladie ordinaire apparaît différent pour les trois versants de la fonction publique.
 
 <!-- tableau id=p335-t144 pages=335 -->
-NOMBRE MOYEN DE JOURS D’ABSENCE POUR MALADIE ORDINAIRE
+- **Titre** : NOMBRE MOYEN DE JOURS D’ABSENCE POUR MALADIE ORDINAIRE
 
 | Fonction publique | Nombre moyen de jours d’absence |
 | --- | --- |
 | État (2003) | 7 |
 | Hospitalière (2008) | 9,4 |
 | Territoriale (2011) | 11,9 |
-<!-- /tableau -->
 
-Source : enquête sur l’aménagement et la réduction du temps de travail en 2003, DGAFP, département des études et statistiques ; bilans sociaux 2011, DGCL ; enquête « Bilan social 2008 », DGOS.
+- **Source** : enquête sur l’aménagement et la réduction du temps de travail en 2003, DGAFP, département des études et statistiques ; bilans sociaux 2011, DGCL ; enquête « Bilan social 2008 », DGOS.
+<!-- /tableau -->
 
 La Cour des comptes a confirmé ce constat, en relevant que l’absentéisme affectait de manière différenciée les versants de la fonction publique :
 
@@ -10817,7 +10880,7 @@ La direction de la recherche, des études, de l’évaluation et des statistique
 <!-- entete-page: — 336 — -->
 
 <!-- tableau id=p336-t087 pages=336 -->
-RECOURS AUX ARRÊTS MALADIE SELON LA PRISE EN CHARGE DU DÉLAI DE CARENCE
+- **Titre** : RECOURS AUX ARRÊTS MALADIE SELON LA PRISE EN CHARGE DU DÉLAI DE CARENCE
 
 | Prise en charge | Probabilité › Salariés ayant eu au moins un arrêt maladie au cours des 12 derniers mois | Intensité › Durée cumulée des arrêts maladie par salarié ayant eu au moins un arrêt (moyenne) | Sinistralité globale › Durée cumulée des arrêts maladie par salarié (moyenne) |
 | --- | --- | --- | --- |
@@ -10825,9 +10888,9 @@ RECOURS AUX ARRÊTS MALADIE SELON LA PRISE EN CHARGE DU DÉLAI DE CARENCE
 | › Couverts | 29,2 % | 14,5 jours | 4,2 jours |
 | ›› Ensemble | 29 % | 16,9 jours | 4,9 jours |
 | ››› Écart | 0,5 point de % | – 6,8 jours | – 1,9 jour |
-<!-- /tableau -->
 
-Source : DREES.
+- **Source** : DREES.
+<!-- /tableau -->
 
 Celle-ci a conclu que « les salariés couverts durant le délai de carence n’ont pas de probabilité plus élevée d’avoir un arrêt dans l’année, mais ont des durées totales d’arrêt maladie significativement plus courtes ».
 
@@ -10906,8 +10969,9 @@ La Cour des comptes a préconisé à différentes reprises le rétablissement d�
 
 L’évaluation préalable du présent article prévoit une économie budgétaire de 270 millions d’euros, toutes administrations publiques confondues.
 
-<!-- tableau id=p339-t191 pages=339 unite="(en millions d’euros)" -->
-ÉCONOMIES GÉNÉRÉES PAR LE JOUR DE CARENCE
+<!-- tableau id=p339-t191 pages=339 -->
+- **Titre** : ÉCONOMIES GÉNÉRÉES PAR LE JOUR DE CARENCE
+- **Unité** : (en millions d’euros)
 
 | Fonction publique | Économies PLF 2014 | Secteur d’administration | Économies PLF 2018 |
 | --- | --- | --- | --- |
@@ -10916,9 +10980,9 @@ L’évaluation préalable du présent article prévoit une économie budgétair
 | Territoriale | 40 | Collectivités territoriales | 100 |
 | – | – | Opérateurs de droit public | 13 |
 | Total | 164,3 | Total | 270 |
-<!-- /tableau -->
 
-Source : évaluations préalables du présent article et du projet de loi de finances pour 2014.
+- **Source** : évaluations préalables du présent article et du projet de loi de finances pour 2014.
+<!-- /tableau -->
 
 Cette estimation est à rapprocher des économies constatées en 2012 et transmises au Parlement lors de l’évaluation préalable de l’article 67 du projet de loi de finances pour 2014 prévoyant l’abrogation du jour de carence. Celles-ci s’élevaient à 164,3 millions d’euros pour l’ensemble de la fonction publique. À ce stade, le Gouvernement n’a pas précisé les éléments justifiant un tel écart avec les économies anticipées au titre de l’exercice 2018.
 
@@ -12598,7 +12662,7 @@ ANNEXE :
 LISTE DES RAPPORTS SPÉCIAUX ANNEXÉS AU RAPPORT GÉNÉRAL
 
 <!-- tableau id=p409-t155 pages=409-411 -->
-SUR LE PROJET DE LOI DE FINANCES POUR 2018
+- **Titre** : SUR LE PROJET DE LOI DE FINANCES POUR 2018
 
 | Rapports spéciaux | Rapporteurs spéciaux | Date de la réunion de la commission des finances |
 | --- | --- | --- |

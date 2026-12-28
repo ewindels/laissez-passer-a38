@@ -421,7 +421,7 @@ EPA : établissement public administratif ; EPIC : établissement public indu
 Le champ des opérateurs se caractérise par une grande hétérogénéité quant à leur taille, allant de 4 ETPT sous plafond pour l’établissement public du Mont Saint-Michel à 48 847 ETPT sous plafond pour Pôle emploi, opérateur qui dispose des effectifs les plus importants. 50 % des opérateurs comptent moins de 250 emplois.
 
 <!-- tableau id=p016-t614 pages=16 -->
-ETPT sous plafond en fonction dans l’opérateur ou la catégorie d’opérateur
+- **Titre** : ETPT sous plafond en fonction dans l’opérateur ou la catégorie d’opérateur
 
 | Nb et % d’opérateurs | de 0 à 49 | de 49 à 249 | de 250 à 499 | de 500 à 1 999 | de 2 000 à 5 000 | plus de 5 000 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -457,7 +457,7 @@ ETPT sous plafond en fonction dans l’opérateur ou la catégorie d’opérateu
 ##### UNE DIVERSITÉ QUANT AU POIDS DES SUBVENTIONS DE L’ÉTAT
 
 <!-- tableau id=p017-t312 pages=17 -->
-Les 5 opérateurs ou catégories d’opérateurs bénéficiant des montants de SCSP les plus importants représentent 19 986 M€ en crédits de paiements dans le PLF 2023, soit 59 % des crédits de SCSP.
+- **Titre** : Les 5 opérateurs ou catégories d’opérateurs bénéficiant des montants de SCSP les plus importants représentent 19 986 M€ en crédits de paiements dans le PLF 2023, soit 59 % des crédits de SCSP.
 
 | SCSP en CP | LFI 2022 SCSP | PLF 2023 SCSP | Nbre d’opérateurs | Pourcentage du total de SCSP 2023 |
 | --- | --- | --- | --- | --- |
@@ -485,7 +485,7 @@ Certains programmes dépendent très largement des opérateurs pour conduire leu
 Source : PAP 2023 (somme des CP issus du tableau « Récapitulation des crédits alloués par le programme aux opérateurs » / total des crédits du programme y compris le titre 2)
 
 <!-- tableau id=p018-t583 pages=18-20 -->
-Pourcentage des financements aux opérateurs dans les crédits des programmes
+- **Titre** : Pourcentage des financements aux opérateurs dans les crédits des programmes
 
 | Programme | LFI 2022 | PLF 2023 | Opérateur |
 | --- | --- | --- | --- |
@@ -537,7 +537,7 @@ La diversité des missions confiées aux opérateurs est illustrée par la multi
 <!-- entete-page: PLF 2023 Paysage des opérateurs de l’État Opérateurs de l’État 21 -->
 
 <!-- tableau id=p021-t114 pages=21 -->
-Nombre de programmes financeurs
+- **Titre** : Nombre de programmes financeurs
 
 | Nombre d’opérateurs | 0 programme | 1 programme | 2 programme s | 3 programme s | 4 programme s | 5 programme s | 6 programme s | 7 programme s | 8 programmes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -551,9 +551,9 @@ Nombre de programmes financeurs
 | INRAE - Institut national pour la recherche en agriculture, alimentation et environnement |  |  |  |  |  |  |  |  | 5 |
 | ANR - Agence nationale de la recherche |  |  |  |  |  |  |  |  | 4 |
 | BRGM - Bureau de recherches géologiques et minières |  |  |  |  |  |  |  |  | 4 |
-<!-- /tableau -->
 
-Source : PAP 2023
+- **Source** : PAP 2023
+<!-- /tableau -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Opérateurs de l’État Démarches de rationalisation du paysage des opérateurs PLF 2023 -->
@@ -593,9 +593,9 @@ En PLF 2023, les 438 opérateurs de l’État bénéficieront d’un total de 76
 | Total budget général | 48 303 630 741 | 47 777 299 615 | 55 706 268 461 | 57 393 386 874 |
 | Taxes affectées |  | 17 422 199 574 |  | 19 206 372 874 |
 | Total financement public |  | 65 199 499 189 |  | 76 599 759 748 |
-<!-- /tableau -->
 
-Sources : PLF 2023 PAP et Voies et moyens
+- **Source** : PLF 2023 PAP et Voies et moyens
+<!-- /tableau -->
 
 ##### Les subventions pour charges de service public (SCSP)
 
@@ -620,9 +620,9 @@ Depuis le jaune opérateurs de l’État annexé au PLF pour 2022, les modalit�
 | ›› 19 565 708 532 | 15 928 324 000 | 2 143 508 958 | 17 422 199 574 |
 | ››› Prévision 2023 | Plafond 2023 | Prévision de reversement au BG 2023 | Prévision de versements effectifs aux opérateurs en 2023 |
 | ››› 21 668 177 832 | 17 354 707 480 | 2 461 804 958 | 19 206 372 874 |
-<!-- /tableau -->
 
-Sources : PLF 2023 Voies et moyens
+- **Source** : PLF 2023 Voies et moyens
+<!-- /tableau -->
 
 Par rapport à la prévision pour 2022, les prévisions de versement des taxes affectées aux opérateurs augmentent de 1 784 M€ (+3,9 %) et représentent, en PLF 2023, 25 % de l’effort financier de l’État en faveur des opérateurs, soit 19 206 M€.
 
@@ -647,10 +647,8 @@ La création, à compter du PLF 2023, d’une nouvelle catégorie de dépenses -
 
 ##### FINANCEMENT DE L’ÉTAT AUX OPÉRATEURS DE L’ÉTAT À PÉRIMÈTRE CONSTANT
 
-##### CHANGEMENTS DE PÉRIMÈTRE AFFECTANT LES OPÉRATEURS EN PLF 2023
-
 <!-- tableau id=p026-t172 pages=26 -->
-CHANGEMENTS DE PÉRIMÈTRE AFFECTANT LES OPÉRATEURS EN PLF 2023
+- **Titre** : CHANGEMENTS DE PÉRIMÈTRE AFFECTANT LES OPÉRATEURS EN PLF 2023
 
 |  |  | Dotations en fonds propre | SCSP | Transfert s | Taxes affectées plafonnées | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -675,10 +673,8 @@ CHANGEMENTS DE PÉRIMÈTRE AFFECTANT LES OPÉRATEURS EN PLF 2023
 
 En Euros. Sources : PAP 2023 et annexe du PLF 2023 « Évaluations des voies et moyens » - Tome 1 – Les évaluations de recettes
 
-##### ÉVOLUTION DES FINANCEMENTS DE L’ÉTAT À SES OPÉRATEURS EN PLF 2023 À CHAMP CONSTANT
-
 <!-- tableau id=p026-t549 pages=26 -->
-ÉVOLUTION DES FINANCEMENTS DE L’ÉTAT À SES OPÉRATEURS EN PLF 2023 À CHAMP CONSTANT
+- **Titre** : ÉVOLUTION DES FINANCEMENTS DE L’ÉTAT À SES OPÉRATEURS EN PLF 2023 À CHAMP CONSTANT
 
 |  | LFI 2022 | Mesures de périmètre et de transfert PLF 2023 | LFI 2022 au format PLF 2023 | PLF 2023 | Ecarts PLF 2023/LFI 2022 au format PLF 2023 |
 | --- | --- | --- | --- | --- | --- |
@@ -713,9 +709,9 @@ En PLF 2023, le plafond d’emplois des opérateurs s’établit à 406 932 éq
 | Abattements techniques | -845 |
 | Emplois sous plafond en PLF 2023 | 406 932 |
 | Schéma d’emplois 2023 en ETP | \+1 804 |
-<!-- /tableau -->
 
-Source : PAP 2023
+- **Source** : PAP 2023
+<!-- /tableau -->
 
 L’évolution courante des autorisations d’emplois des opérateurs entre la loi de finances initiale pour 2022 et le projet de loi de finances pour 2023 est de +878 emplois, en équivalents temps plein travaillé ( ETPT).
 
@@ -730,7 +726,7 @@ Cette évolution intègre :
 - l’effet en année pleine du schéma d’emploi de l’année 2022 (-1 071 ETPT).
 
 <!-- tableau id=p027-t519 pages=27 -->
-Structure des emplois des opérateurs de l’État
+- **Titre** : Structure des emplois des opérateurs de l’État
 
 | En ETPT | LFI 2022 | PLF 2023 |
 | --- | --- | --- |
@@ -743,9 +739,9 @@ Structure des emplois des opérateurs de l’État
 | Emplois rémunérés par l’État par d’autres programmes | 3 850 | 3 516 |
 | Emplois rémunérés par d’autres collectivités | 285 | 223 |
 | Total des emplois en fonction dans les opérateurs de l’État | 485 077 | 488 735 |
-<!-- /tableau -->
 
-Source : PAP 2023
+- **Source** : PAP 2023
+<!-- /tableau -->
 
 <!-- p. 29 -->
 
@@ -758,10 +754,8 @@ Source : PAP 2023
 
 Pour faciliter la lecture de cette liste, les 438 opérateurs figurant au PLF 2023 sont présentés dans plusieurs tableaux. Le premier récapitule les entités par ordre alphabétique. Leur statut est précisé dans la seconde colonne. Les troisième et quatriéme colonnes mentionnent le programme chef de file et la mission auxquels l’opérateur est rattaché. La dernière colonne a pour simple but de rappeler, pour les opérateurs regroupés dans une catégorie, le nombre d’entités qui appartiennent à cette catégorie. Le second tableau, répertorie pour chaque catégorie d’opérateurs figurant au PLF 2023, le nom des entités qui la composent et leur statut. La liste ci-dessous est téléchargeable en format Excel sur  : https ://www.budget.gouv.fr
 
-##### LISTE DES OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p030-t352 pages=30-38 -->
-LISTE DES OPÉRATEURS DE L’ÉTAT
+- **Titre** : LISTE DES OPÉRATEURS DE L’ÉTAT
 
 | Opérateur ou catégorie d'opérateurs au 01/10/2022 | Statut | Comptabilité budgétaire | Mission et Programme chefs de file | Nombre d'opérateurs de la catégorie |
 | --- | --- | --- | --- | --- |
@@ -967,7 +961,7 @@ LISTE DES OPÉRATEURS DE L’ÉTAT
 ##### CATÉGORIE : Agences de l'eau
 
 <!-- tableau id=p038-t545 pages=38 -->
-(rattachée au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »)
+- **Titre** : (rattachée au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -982,7 +976,7 @@ LISTE DES OPÉRATEURS DE L’ÉTAT
 ##### CATÉGORIE : ARS - Agences régionales de santé
 
 <!-- tableau id=p038-t725 pages=38-39 -->
-(rattachée au programme 124 « Conduite et soutien des politiques sanitaires et sociales » de la mission « Solidarité, insertion et égalité des chances »)
+- **Titre** : (rattachée au programme 124 « Conduite et soutien des politiques sanitaires et sociales » de la mission « Solidarité, insertion et égalité des chances »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1012,7 +1006,7 @@ LISTE DES OPÉRATEURS DE L’ÉTAT
 ##### CATÉGORIE : Associations de coordination technique agricole et des industries agroalimentaires
 
 <!-- tableau id=p039-t402 pages=39 -->
-(rattachée au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1023,7 +1017,7 @@ LISTE DES OPÉRATEURS DE L’ÉTAT
 ##### CATÉGORIE : Autres opérateurs d'enseignement supérieur et de recherche
 
 <!-- tableau id=p039-t528 pages=39-40 -->
-(rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1072,7 +1066,7 @@ LISTE DES OPÉRATEURS DE L’ÉTAT
 ##### CATÉGORIE : Communautés d'universités et d'établissements
 
 <!-- tableau id=p040-t478 pages=40 -->
-(rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1089,7 +1083,7 @@ LISTE DES OPÉRATEURS DE L’ÉTAT
 ##### CATÉGORIE : Ecoles d'architecture - Ecoles nationales supérieures d'architecture
 
 <!-- tableau id=p040-t717 pages=40-41 -->
-(rattachée au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »)
+- **Titre** : (rattachée au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1121,7 +1115,7 @@ LISTE DES OPÉRATEURS DE L’ÉTAT
 ##### CATÉGORIE : Ecoles d'art en Région
 
 <!-- tableau id=p041-t429 pages=41 -->
-(rattachée au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »)
+- **Titre** : (rattachée au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1137,7 +1131,7 @@ LISTE DES OPÉRATEURS DE L’ÉTAT
 ##### CATÉGORIE : Ecoles d'enseignement supérieur agricole et vétérinaire
 
 <!-- tableau id=p041-t623 pages=41 -->
-(rattachée au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1159,7 +1153,7 @@ LISTE DES OPÉRATEURS DE L’ÉTAT
 ##### CATÉGORIE : Ecoles et formations d'ingénieurs
 
 <!-- tableau id=p042-t187 pages=42 -->
-(rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1201,7 +1195,7 @@ LISTE DES OPÉRATEURS DE L’ÉTAT
 ##### CATÉGORIE : Ecoles nationales des sports
 
 <!-- tableau id=p042-t732 pages=42 -->
-(rattachée au programme 219 « Sport » de la mission « Sport, jeunesse et vie associative »)
+- **Titre** : (rattachée au programme 219 « Sport » de la mission « Sport, jeunesse et vie associative »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1215,7 +1209,7 @@ LISTE DES OPÉRATEURS DE L’ÉTAT
 ##### CATÉGORIE : Groupe Mines Télécom
 
 <!-- tableau id=p043-t184 pages=43 -->
-(rattachée au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1226,7 +1220,7 @@ LISTE DES OPÉRATEURS DE L’ÉTAT
 ##### CATÉGORIE : IRA - Instituts régionaux d'administration
 
 <!-- tableau id=p043-t324 pages=43 -->
-(rattachée au programme 148 « Fonction publique » de la mission « Transformation et fonction publiques »)
+- **Titre** : (rattachée au programme 148 « Fonction publique » de la mission « Transformation et fonction publiques »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1240,7 +1234,7 @@ LISTE DES OPÉRATEURS DE L’ÉTAT
 ##### CATÉGORIE : Opérateurs de soutien à l'enseignement supérieur et à la recherche
 
 <!-- tableau id=p043-t502 pages=43 -->
-(rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1264,7 +1258,7 @@ LISTE DES OPÉRATEURS DE L’ÉTAT
 ##### CATÉGORIE : Parcs nationaux
 
 <!-- tableau id=p044-t148 pages=44 -->
-(rattachée au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »)
+- **Titre** : (rattachée au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1284,7 +1278,7 @@ LISTE DES OPÉRATEURS DE L’ÉTAT
 ##### CATÉGORIE : Réseau des œuvres universitaires et scolaires
 
 <!-- tableau id=p044-t396 pages=44 -->
-(rattachée au programme 231 « Vie étudiante » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 231 « Vie étudiante » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1323,7 +1317,7 @@ LISTE DES OPÉRATEURS DE L’ÉTAT
 ##### CATÉGORIE : Universités et assimilés
 
 <!-- tableau id=p045-t174 pages=45-46 -->
-(rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -2466,7 +2460,7 @@ Précisions méthodologiques : les données présentées dans les tableaux suiv
 Opérateur rattaché au programme 181 « Prévention des risques » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p071-t450 pages=71 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2021 |
 | --- | --- | --- |
@@ -2483,7 +2477,7 @@ Engagements hors bilan (en milliers d'euros)
 Opérateur rattaché au programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p071-t667 pages=71 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2496,7 +2490,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: 72 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2023 -->
 
 <!-- tableau id=p072-t130 pages=72 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2021 |
 | --- | --- | --- |
@@ -2510,7 +2504,7 @@ Engagements hors bilan (en milliers d'euros)
 Opérateur rattaché au programme 103 « Accompagnement des mutations économiques et développement de l'emploi » de la mission « Travail et emploi »
 
 <!-- tableau id=p072-t324 pages=72 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2525,7 +2519,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p072-t578 pages=72 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2021 |
 | --- | --- | --- |
@@ -2544,7 +2538,7 @@ Engagements hors bilan (en milliers d'euros)
 Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p073-t165 pages=73 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2556,7 +2550,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p073-t324 pages=73 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2021 |
 | --- | --- | --- |
@@ -2575,7 +2569,7 @@ Engagements hors bilan (en milliers d'euros)
 Opérateur rattaché au programme 111 « Amélioration de la qualité de l'emploi et des relations du travail » de la mission « Travail et emploi »
 
 <!-- tableau id=p073-t608 pages=73 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2595,7 +2589,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioration de l'habitat » de la mission « Cohésion des territoires »
 
 <!-- tableau id=p074-t189 pages=74 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2021 |
 | --- | --- | --- |
@@ -2609,7 +2603,7 @@ Engagements hors bilan (en milliers d'euros)
 Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioration de l'habitat » de la mission « Cohésion des territoires »
 
 <!-- tableau id=p074-t374 pages=74 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2625,7 +2619,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 Opérateur rattaché au programme 112 « Impulsion et coordination de la politique d'aménagement du territoire » de la mission « Cohésion des territoires »
 
 <!-- tableau id=p074-t652 pages=74 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2640,7 +2634,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: PLF 2023 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 75 -->
 
 <!-- tableau id=p075-t130 pages=75 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2021 |
 | --- | --- | --- |
@@ -2654,7 +2648,7 @@ Engagements hors bilan (en milliers d'euros)
 Opérateur rattaché au programme 174 « Énergie, climat et après-mines » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p075-t306 pages=75 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2665,7 +2659,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p075-t468 pages=75 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2021 |
 | --- | --- | --- |
@@ -2686,7 +2680,7 @@ Engagements hors bilan (en milliers d'euros)
 Opérateur rattaché au programme 174 « Énergie, climat et après-mines » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p076-t189 pages=76 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2021 |
 | --- | --- | --- |
@@ -2700,7 +2694,7 @@ Engagements hors bilan (en milliers d'euros)
 Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p076-t400 pages=76 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2714,7 +2708,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p076-t570 pages=76 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2021 |
 | --- | --- | --- |
@@ -2731,7 +2725,7 @@ Engagements hors bilan (en milliers d'euros)
 Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeunesse et vie associative »
 
 <!-- tableau id=p077-t189 pages=77 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2021 |
 | --- | --- | --- |
@@ -2745,7 +2739,7 @@ Engagements hors bilan (en milliers d'euros)
 Opérateur rattaché au programme 206 « Sécurité et qualité sanitaires de l'alimentation » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
 <!-- tableau id=p077-t384 pages=77 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2761,7 +2755,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 Opérateur rattaché au programme 354 « Administration territoriale de l'État » de la mission « Administration générale et territoriale de l'État »
 
 <!-- tableau id=p077-t636 pages=77 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2780,7 +2774,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 Opérateur rattaché au programme 163 « Jeunesse et vie associative » de la mission « Sport, jeunesse et vie associative »
 
 <!-- tableau id=p078-t200 pages=78 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2790,7 +2784,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p078-t325 pages=78 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2021 |
 | --- | --- | --- |
@@ -2804,7 +2798,7 @@ Engagements hors bilan (en milliers d'euros)
 Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
 <!-- tableau id=p078-t584 pages=78 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2826,7 +2820,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 Opérateur rattaché au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p079-t165 pages=79 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2840,7 +2834,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p079-t382 pages=79 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2857,7 +2851,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p079-t673 pages=79 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2870,7 +2864,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: 80 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2023 -->
 
 <!-- tableau id=p080-t130 pages=80 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2021 |
 | --- | --- | --- |
@@ -2886,7 +2880,7 @@ Engagements hors bilan (en milliers d'euros)
 Opérateur rattaché au programme 134 « Développement des entreprises et régulations » de la mission « Économie »
 
 <!-- tableau id=p080-t341 pages=80 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2900,7 +2894,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p080-t584 pages=80 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2915,7 +2909,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: PLF 2023 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 81 -->
 
 <!-- tableau id=p081-t130 pages=81 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2021 |
 | --- | --- | --- |
@@ -2937,7 +2931,7 @@ Engagements hors bilan (en milliers d'euros)
 Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p081-t456 pages=81 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2951,7 +2945,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 Opérateur rattaché au programme 334 « Livre et industries culturelles » de la mission « Médias, livre et industries culturelles »
 
 <!-- tableau id=p081-t673 pages=81 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2965,7 +2959,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: 82 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2023 -->
 
 <!-- tableau id=p082-t130 pages=82 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2021 |
 | --- | --- | --- |
@@ -2984,7 +2978,7 @@ Engagements hors bilan (en milliers d'euros)
 Opérateur rattaché au programme 193 « Recherche spatiale » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p082-t390 pages=82 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2998,7 +2992,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p082-t576 pages=82 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2021 |
 | --- | --- | --- |
@@ -3019,7 +3013,7 @@ Engagements hors bilan (en milliers d'euros)
 Opérateur rattaché au programme 334 « Livre et industries culturelles » de la mission « Médias, livre et industries culturelles »
 
 <!-- tableau id=p083-t165 pages=83 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3035,7 +3029,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
 <!-- tableau id=p083-t427 pages=83 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3049,7 +3043,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p083-t654 pages=83 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3062,7 +3056,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: 84 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2023 -->
 
 <!-- tableau id=p084-t130 pages=84 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2021 |
 | --- | --- | --- |
@@ -3077,7 +3071,7 @@ Engagements hors bilan (en milliers d'euros)
 Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p084-t320 pages=84 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3092,7 +3086,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p084-t558 pages=84 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3111,7 +3105,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 Opérateur rattaché au programme 197 « Régimes de retraite et de sécurité sociale des marins » de la mission « Régimes sociaux et de retraite »
 
 <!-- tableau id=p085-t165 pages=85 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3122,7 +3116,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p085-t399 pages=85 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2021 |
 | --- | --- | --- |
@@ -3137,7 +3131,7 @@ Engagements hors bilan (en milliers d'euros)
 Opérateur rattaché au programme 166 « Justice judiciaire » de la mission « Justice »
 
 <!-- tableau id=p085-t619 pages=85 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3157,7 +3151,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
 <!-- tableau id=p086-t213 pages=86 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3171,7 +3165,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
 <!-- tableau id=p086-t426 pages=86 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3185,7 +3179,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p086-t596 pages=86 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2021 |
 | --- | --- | --- |
@@ -3202,7 +3196,7 @@ Engagements hors bilan (en milliers d'euros)
 Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p087-t189 pages=87 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2021 |
 | --- | --- | --- |
@@ -3216,7 +3210,7 @@ Engagements hors bilan (en milliers d'euros)
 Opérateur rattaché au programme 103 « Accompagnement des mutations économiques et développement de l'emploi » de la mission « Travail et emploi »
 
 <!-- tableau id=p087-t376 pages=87 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3232,7 +3226,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 Opérateur rattaché au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p087-t646 pages=87 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3249,7 +3243,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
 <!-- tableau id=p088-t199 pages=88 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2021 |
 | --- | --- | --- |
@@ -3263,7 +3257,7 @@ Engagements hors bilan (en milliers d'euros)
 Opérateur rattaché au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p088-t410 pages=88 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3285,7 +3279,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: PLF 2023 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 89 -->
 
 <!-- tableau id=p089-t130 pages=89 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2021 |
 | --- | --- | --- |
@@ -3299,7 +3293,7 @@ Engagements hors bilan (en milliers d'euros)
 Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
 <!-- tableau id=p089-t332 pages=89 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3326,7 +3320,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 Opérateur rattaché au programme 190 « Recherche dans les domaines de l'énergie, du développement et de la mobilité durables » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p090-t175 pages=90 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3337,7 +3331,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p090-t320 pages=90 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2021 |
 | --- | --- | --- |
@@ -3355,7 +3349,7 @@ Engagements hors bilan (en milliers d'euros)
 Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p090-t577 pages=90 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3372,7 +3366,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 Opérateur rattaché au programme 204 « Prévention, sécurité sanitaire et offre de soins » de la mission « Santé »
 
 <!-- tableau id=p091-t165 pages=91 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3383,7 +3377,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p091-t302 pages=91 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2021 |
 | --- | --- | --- |
@@ -3397,7 +3391,7 @@ Engagements hors bilan (en milliers d'euros)
 Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p091-t489 pages=91 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3414,7 +3408,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 Opérateur rattaché au programme 215 « Conduite et pilotage des politiques de l'agriculture » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
 <!-- tableau id=p092-t175 pages=92 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3429,7 +3423,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p092-t415 pages=92 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3454,7 +3448,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p093-t175 pages=93 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3466,7 +3460,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p093-t342 pages=93 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2021 |
 | --- | --- | --- |
@@ -3483,7 +3477,7 @@ Engagements hors bilan (en milliers d'euros)
 Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p093-t569 pages=93 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3500,7 +3494,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 Opérateur rattaché au programme 190 « Recherche dans les domaines de l'énergie, du développement et de la mobilité durables » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p094-t175 pages=94 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3514,7 +3508,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p094-t393 pages=94 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2021 |
 | --- | --- | --- |
@@ -3528,7 +3522,7 @@ Engagements hors bilan (en milliers d'euros)
 Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
 <!-- tableau id=p094-t586 pages=94 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3545,7 +3539,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 Opérateur rattaché au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p095-t175 pages=95 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3555,7 +3549,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p095-t291 pages=95 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2021 |
 | --- | --- | --- |
@@ -3569,7 +3563,7 @@ Engagements hors bilan (en milliers d'euros)
 Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
 <!-- tableau id=p095-t477 pages=95 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3591,7 +3585,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p096-t189 pages=96 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2021 |
 | --- | --- | --- |
@@ -3609,7 +3603,7 @@ Engagements hors bilan (en milliers d'euros)
 Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
 <!-- tableau id=p096-t444 pages=96 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3622,7 +3616,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p096-t665 pages=96 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2021 |
 | --- | --- | --- |
@@ -3641,7 +3635,7 @@ Engagements hors bilan (en milliers d'euros)
 Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
 <!-- tableau id=p097-t223 pages=97 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3657,7 +3651,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p097-t517 pages=97 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2021 |
 | --- | --- | --- |
@@ -3678,7 +3672,7 @@ Engagements hors bilan (en milliers d'euros)
 Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p098-t165 pages=98 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3695,7 +3689,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p098-t460 pages=98 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2021 |
 | --- | --- | --- |
@@ -3711,7 +3705,7 @@ Engagements hors bilan (en milliers d'euros)
 Opérateur rattaché au programme 214 « Soutien de la politique de l'éducation nationale » de la mission « Enseignement scolaire »
 
 <!-- tableau id=p098-t680 pages=98 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3728,7 +3722,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 Opérateur rattaché au programme 231 « Vie étudiante » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p099-t213 pages=99 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3740,7 +3734,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p099-t381 pages=99 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2021 |
 | --- | --- | --- |
@@ -3757,7 +3751,7 @@ Engagements hors bilan (en milliers d'euros)
 Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
 <!-- tableau id=p100-t165 pages=100 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3777,7 +3771,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p100-t537 pages=100 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2021 |
 | --- | --- | --- |
@@ -3798,7 +3792,7 @@ Engagements hors bilan (en milliers d'euros)
 Opérateur rattaché au programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p101-t165 pages=101 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3815,7 +3809,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 Opérateur rattaché au programme 350 « Jeux olympiques et paralympiques 2024 » de la mission « Sport, jeunesse et vie associative »
 
 <!-- tableau id=p101-t524 pages=101 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3830,7 +3824,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: 102 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2023 -->
 
 <!-- tableau id=p102-t130 pages=102 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2021 |
 | --- | --- | --- |
@@ -3849,7 +3843,7 @@ Engagements hors bilan (en milliers d'euros)
 Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p102-t398 pages=102 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2021 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -4300,7 +4294,9 @@ P107 - Administration pénitentiaire | P112 - Impulsion et coordination de la po
 <!-- p. 113 -->
 <!-- entete-page: PLF 2023 Financement 2019/2021 des opérateurs par le budget de l'État Opérateurs de l’État 113 -->
 
-<!-- tableau id=p113-t128 pages=113 unite="(en milliers d'euros)" -->
+<!-- tableau id=p113-t128 pages=113 -->
+- **Unité** : (en milliers d'euros)
+
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs | Exécution 2019 › Autorisations d'engagement | Crédits de paiement | Exécution 2020 › Autorisations d'engagement | Crédits de paiement | Exécution 2021 › Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |  |
@@ -4393,7 +4389,9 @@ P103 - Accompagnement des mutations économiques et développement de l'emploi |
 <!-- p. 115 -->
 <!-- entete-page: PLF 2023 Financement 2019/2021 des opérateurs par le budget de l'État Opérateurs de l’État 115 -->
 
-<!-- tableau id=p115-t119 pages=115 unite="(en milliers d'euros)" -->
+<!-- tableau id=p115-t119 pages=115 -->
+- **Unité** : (en milliers d'euros)
+
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | Exécution › Autorisations d'engagement | 2019 › Autorisations d'engagement | 2019 › Crédits de paiement | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | Exécution 2021 › Autorisations d'engagement | Exécution 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Transferts (titre 6) |  | 53 | 53 | 85 | 85 | 99 | 99 |
@@ -4589,7 +4587,9 @@ Subventions pour charges de service public
 <!-- p. 120 -->
 <!-- entete-page: 120 Opérateurs de l’État Financement 2019/2021 des opérateurs par le budget de l'État PLF 2023 -->
 
-<!-- tableau id=p120-t119 pages=120 unite="(en milliers d'euros)" -->
+<!-- tableau id=p120-t119 pages=120 -->
+- **Unité** : (en milliers d'euros)
+
 | Exécution 2019 Exécution 2020 Exécution 2021 |  |
 | --- | --- |
 | Opérateurs ou catégorie d'opérateurs Autorisations Crédits Autorisations Crédits Autorisations Crédits Programmes budgétaires financeurs d'engagement de paiement d'engagement de paiement d'engagement de paiement Titres et catégories de financement |  |
@@ -4944,7 +4944,9 @@ Dotations en fonds propres
 <!-- p. 128 -->
 <!-- entete-page: 128 Opérateurs de l’État Financement 2019/2021 des opérateurs par le budget de l'État PLF 2023 -->
 
-<!-- tableau id=p128-t128 pages=128 unite="(en milliers d'euros)" -->
+<!-- tableau id=p128-t128 pages=128 -->
+- **Unité** : (en milliers d'euros)
+
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs | Exécution 2019 › Autorisations d'engagement | Crédits de paiement | Exécution 2020 › Autorisations d'engagement | Crédits de paiement | Exécution 2021 › Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |  |
@@ -5051,7 +5053,9 @@ Subventions pour charges de service public
 <!-- p. 130 -->
 <!-- entete-page: 130 Opérateurs de l’État Financement 2019/2021 des opérateurs par le budget de l'État PLF 2023 -->
 
-<!-- tableau id=p130-t128 pages=130 unite="(en milliers d'euros)" -->
+<!-- tableau id=p130-t128 pages=130 -->
+- **Unité** : (en milliers d'euros)
+
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs | Exécution 2019 › Autorisations d'engagement | Crédits de paiement | Exécution 2020 › Autorisations d'engagement | Crédits de paiement | Exécution 2021 › Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titres et catégories de financement |  |  |  |  |  |  |
@@ -5096,7 +5100,9 @@ Transferts
 
 ## Financement 2019/2021 des opérateurs par les taxes affectées
 
-<!-- tableau id=p131-t220 pages=131 unite="(en milliers d'euros)" -->
+<!-- tableau id=p131-t220 pages=131 -->
+- **Unité** : (en milliers d'euros)
+
 | Opérateur | Exécution 2019 | Exécution 2020 | Exécution 2021 |
 | --- | --- | --- | --- |
 | AFITF - Agence de financement des infrastructures de transport de France | 1 734 | 2 045 | 1 852 |
@@ -5133,7 +5139,9 @@ Transferts
 
 Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en comptabilité générale (compte de résultat et évolution de la situation patrimoniale) saisis par les responsables des programmes budgétaires rattachés à un ou plusieurs opérateurs à l’occasion de la rédaction des rapports annuels de performance (RAP). Le montant de ressources propres retenu correspond à la somme : des "Autres produits" auxquels sont soustraits les produits calculés (produits de cession d’éléments d’actif, reprises sur amortissements et provision, quote-part des subventions d’investissement virée au résultat de l’exercice) et des "Autres ressources".
 
-<!-- tableau id=p132-t294 pages=132-135 unite="(en milliers d'euros)" -->
+<!-- tableau id=p132-t294 pages=132-135 -->
+- **Unité** : (en milliers d'euros)
+
 | Opérateur | Exécution 2019 | Exécution 2020 | Exécution 2021 |
 | --- | --- | --- | --- |
 | Académie des technologies | 11 | 14 | 11 |
@@ -5317,8 +5325,9 @@ Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en com
 
 ## Emplois 2019/2021 des opérateurs de l'État
 
-<!-- tableau id=p136-t246 pages=136-140 unite="(en ETPT)" -->
-Les données emplois qui figurent ci-dessous ont été saisies par les responsables des programmes de rattachement des opérateurs à l'occasion de la rédaction des rapports annuels de performance (RAP).
+<!-- tableau id=p136-t246 pages=136-140 -->
+- **Titre** : Les données emplois qui figurent ci-dessous ont été saisies par les responsables des programmes de rattachement des opérateurs à l'occasion de la rédaction des rapports annuels de performance (RAP).
+- **Unité** : (en ETPT)
 
 | Opérateur | Exécution 2019 › Sous plafond | Exécution 2019 › Hors plafond | Exécution 2020 › Sous plafond | Exécution 2020 › Hors plafond | Exécution 2021 › Sous plafond | Exécution 2021 › Hors plafond |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5512,7 +5521,9 @@ Les données emplois qui figurent ci-dessous ont été saisies par les responsab
 
 Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en comptabilité générale (compte de résultat) saisis par les responsables des programmes budgétaires rattachés à un ou plusieurs opérateurs à l’occasion de la rédaction des rapports annuels de performance (RAP). Le montant de la masse salariale retenu correspond aux "Charges de personnel".
 
-<!-- tableau id=p141-t270 pages=141-144 unite="(en milliers d'euros)" -->
+<!-- tableau id=p141-t270 pages=141-144 -->
+- **Unité** : (en milliers d'euros)
+
 | Opérateur | Exécution 2019 | Exécution 2020 | Exécution 2021 |
 | --- | --- | --- | --- |
 | Académie des technologies | 484 | 409 | 448 |
@@ -5696,7 +5707,9 @@ Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en com
 
 Les données qui figurent ci-dessous sont présentées telle qu’elles ont été saisies par les responsables des programmes chef de file à l’occasion de la rédaction des rapports annuels de performance (RAP).
 
-<!-- tableau id=p145-t246 pages=145-149 unite="(en milliers d'euros)" -->
+<!-- tableau id=p145-t246 pages=145-149 -->
+- **Unité** : (en milliers d'euros)
+
 | Opérateur | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- |
 | Académie des technologies | 1 519 | 1 946 | 2 009 |
@@ -5894,25 +5907,21 @@ Les données qui figurent ci-dessous sont présentées telle qu’elles ont ét�
 
 ## Données immobilières relatives aux opérateurs de l'État
 
-##### EVOLUTION DE LA SURFACE UTILE BRUTE DES OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p150-t219 pages=150 -->
-EVOLUTION DE LA SURFACE UTILE BRUTE DES OPÉRATEURS DE L’ÉTAT
+- **Titre** : EVOLUTION DE LA SURFACE UTILE BRUTE DES OPÉRATEURS DE L’ÉTAT
 
 |  | Au 31/12/2019 | Au 31/12/2020 | Au 31/12/2021 |
 | --- | --- | --- | --- |
 | m² SUB* (en millions) | 30,60 | 32,26 | 32,41 |
 | Variation n-1 / n | -1,9 % | 5,4 % | 0,5 % |
-<!-- /tableau -->
 
-Source : inventaire immobilier de l’État Chorus RE-Fx au 31 décembre 2020 et 2021
+- **Source** : inventaire immobilier de l’État Chorus RE-Fx au 31 décembre 2020 et 2021
+<!-- /tableau -->
 
 En 2021, 59 % des surfaces occupées par les opérateurs de l’État sont la propriété de l’État, 23  % sont des biens propres et 17 % appartiennent à d’autres propriétaires (collectivités territoriales, multipropriété, autres).
 
-##### EVOLUTION DES SURFACES UTILES DES OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p150-t368 pages=150-151 -->
-EVOLUTION DES SURFACES UTILES DES OPÉRATEURS DE L’ÉTAT
+- **Titre** : EVOLUTION DES SURFACES UTILES DES OPÉRATEURS DE L’ÉTAT
 
 | Ministère | Année | Propriétaire État | Propriétaire opérateur | Propriétaire collectivité territoriale | Propriétaire autre | Total (en m² SUB arrondi à l’unité la plus proche) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5956,11 +5965,9 @@ EVOLUTION DES SURFACES UTILES DES OPÉRATEURS DE L’ÉTAT
 | + | 2020 | 19 165 381 | 8 020 679 | 2 099 580 | 2 971 325 | 32 256 965 |
 | + | 2021 | 19 412 541 | 7 504 359 | 2 065 646 | 3 432 125 | 32 414 671 |
 
-* Fusion à compter de l’année 2019 : « Affaires sociales Travail » = « Travail » + « Santé Sport » + « Logement Ville »
-
-** Fusion à compter de l’année 2019 : « Économie – Finances » = « Économie et Finances » + « Action et comptes publics » + « Pouvoirs publics »
-
-*** Multi-occupation par les opérateurs de l’État : biens dont aucun occupant n’est un service de l’État et dont au moins l’un des occupants est un opérateur
+- **Note** : * Fusion à compter de l’année 2019 : « Affaires sociales Travail » = « Travail » + « Santé Sport » + « Logement Ville »
+- **Note** : ** Fusion à compter de l’année 2019 : « Économie – Finances » = « Économie et Finances » + « Action et comptes publics » + « Pouvoirs publics »
+- **Note** : *** Multi-occupation par les opérateurs de l’État : biens dont aucun occupant n’est un service de l’État et dont au moins l’un des occupants est un opérateur
 <!-- /tableau -->
 
 <!-- p. 151 -->
@@ -8276,10 +8283,9 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 
 Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p198-t415 pages=198 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p198-t415 pages=198 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -8310,10 +8316,9 @@ COMPTE DE RÉSULTAT
 | Total Augmentation du fonds de roulement | 300 | Total des ressources Diminution du fonds de roulement | 300 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p199-t341 pages=199 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p199-t341 pages=199 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -8328,10 +8333,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 300 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p199-t586 pages=199 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p199-t586 pages=199 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -8350,8 +8354,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p200-t170 pages=200 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p200-t170 pages=200 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8365,10 +8370,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 181 « Prévention des risques » de la mission « Écologie, développement et mobilité durables »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p200-t439 pages=200 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p200-t439 pages=200 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -8401,10 +8405,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 53 121 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p201-t341 pages=201 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p201-t341 pages=201 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -8422,10 +8425,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 52 173 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p201-t586 pages=201 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p201-t586 pages=201 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -8444,8 +8446,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p202-t170 pages=202 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p202-t170 pages=202 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8480,10 +8483,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 185 « Diplomatie culturelle et d'influence » de la mission « Action extérieure de l'État »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p203-t233 pages=203 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p203-t233 pages=203 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -8501,10 +8503,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 1 105 083 | Total : équilibre du CR | 1 105 083 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p203-t498 pages=203 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p203-t498 pages=203 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -8520,10 +8521,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 204 -->
 <!-- entete-page: 204 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p204-t150 pages=204 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p204-t150 pages=204 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -8538,10 +8538,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 608 712 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p204-t395 pages=204 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p204-t395 pages=204 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -8557,8 +8556,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p204-t668 pages=204 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p204-t668 pages=204 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8575,10 +8575,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 304 « Inclusion sociale et protection des personnes » de la mission « Solidarité, insertion et égalité des chances »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p205-t233 pages=205 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p205-t233 pages=205 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -8595,10 +8594,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 2 438 | Total : équilibre du CR | 2 438 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p205-t498 pages=205 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p205-t498 pages=205 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -8613,10 +8611,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 206 -->
 <!-- entete-page: 206 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p206-t150 pages=206 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p206-t150 pages=206 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -8631,10 +8628,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 244 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p206-t395 pages=206 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p206-t395 pages=206 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -8650,8 +8646,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p206-t668 pages=206 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p206-t668 pages=206 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8668,10 +8665,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilité durables »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p207-t233 pages=207 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p207-t233 pages=207 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -8686,10 +8682,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 3 576 376 | Total : équilibre du CR | 3 576 376 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p207-t498 pages=207 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p207-t498 pages=207 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -8704,10 +8699,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 208 -->
 <!-- entete-page: 208 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p208-t150 pages=208 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p208-t150 pages=208 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -8722,10 +8716,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 48 536 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p208-t395 pages=208 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p208-t395 pages=208 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -8741,8 +8734,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p208-t668 pages=208 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p208-t668 pages=208 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8757,10 +8751,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 103 « Accompagnement des mutations économiques et développement de l'emploi » de la mission « Travail et emploi »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p209-t243 pages=209 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p209-t243 pages=209 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -8778,10 +8771,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 811 195 | Total : équilibre du CR | 811 195 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p209-t508 pages=209 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p209-t508 pages=209 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -8796,8 +8788,9 @@ COMPTE DE RÉSULTAT
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p209-t719 pages=209 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p209-t719 pages=209 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -8812,10 +8805,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p210-t262 pages=210 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p210-t262 pages=210 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -8833,10 +8825,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 8 115 | Total : équilibre du CR | 8 115 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p210-t528 pages=210 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p210-t528 pages=210 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -8852,10 +8843,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 211 -->
 <!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 211 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p211-t150 pages=211 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p211-t150 pages=211 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -8870,10 +8860,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 333 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p211-t395 pages=211 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p211-t395 pages=211 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -8890,8 +8879,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p211-t668 pages=211 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p211-t668 pages=211 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8909,10 +8899,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p212-t262 pages=212 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p212-t262 pages=212 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges › Personnel dont contributions employeur au CAS pensions | Budget Initial 2022 › 114 563 4 713 | Produits › Subventions de l'Etat - subventions pour charges de service public - crédits d'intervention (transfert) | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -8927,10 +8916,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 2 522 232 | Total : équilibre du CR | 2 522 232 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p212-t528 pages=212 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p212-t528 pages=212 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -8946,10 +8934,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 213 -->
 <!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 213 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p213-t150 pages=213 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p213-t150 pages=213 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -8964,10 +8951,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 218 682 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p213-t395 pages=213 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p213-t395 pages=213 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -8983,8 +8969,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p213-t668 pages=213-214 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p213-t668 pages=213-214 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9006,10 +8993,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 310 « Conduite et pilotage de la politique de la justice » de la mission « Justice »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p214-t438 pages=214 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p214-t438 pages=214 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -9040,10 +9026,9 @@ COMPTE DE RÉSULTAT
 | Total Augmentation du fonds de roulement | 475 | Total des ressources Diminution du fonds de roulement | 475 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p215-t341 pages=215 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p215-t341 pages=215 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9058,10 +9043,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) |  | 1 875 |  |  |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p215-t586 pages=215 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p215-t586 pages=215 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -9080,8 +9064,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p216-t170 pages=216 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p216-t170 pages=216 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9096,10 +9081,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 111 « Amélioration de la qualité de l'emploi et des relations du travail » de la mission « Travail et emploi »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p216-t445 pages=216 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p216-t445 pages=216 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -9132,10 +9116,9 @@ COMPTE DE RÉSULTAT
 | Augmentation du fonds de roulement | 2 104 |  |  |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p217-t341 pages=217 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p217-t341 pages=217 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9150,10 +9133,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) |  | 4 185 |  |  |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p217-t586 pages=217 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p217-t586 pages=217 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -9173,8 +9155,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p218-t170 pages=218 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p218-t170 pages=218 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9191,10 +9174,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioration de l'habitat » de la mission « Cohésion des territoires »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p218-t488 pages=218 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p218-t488 pages=218 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -9223,10 +9205,9 @@ COMPTE DE RÉSULTAT
 | Total Augmentation du fonds de roulement | 126 068 | Total des ressources Diminution du fonds de roulement | 126 068 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p219-t341 pages=219 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p219-t341 pages=219 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9241,10 +9222,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 119 800 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p219-t586 pages=219 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p219-t586 pages=219 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -9263,8 +9243,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p220-t170 pages=220 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p220-t170 pages=220 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9276,10 +9257,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioration de l'habitat » de la mission « Cohésion des territoires »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p220-t404 pages=220 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p220-t404 pages=220 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges › Personnel dont contributions employeur au CAS pensions | Budget Initial 2022 › 14 640 1 819 | Produits › Subventions de l'Etat - subventions pour charges de service public - crédits d'intervention (transfert) | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -9291,10 +9271,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 19 049 | Total : équilibre du CR | 19 049 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p220-t670 pages=220 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p220-t670 pages=220 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -9310,10 +9289,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 221 -->
 <!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 221 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p221-t176 pages=221 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p221-t176 pages=221 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9328,10 +9306,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 795 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p221-t420 pages=221 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p221-t420 pages=221 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -9347,8 +9324,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p221-t694 pages=221 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p221-t694 pages=221 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9365,10 +9343,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 112 « Impulsion et coordination de la politique d'aménagement du territoire » de la mission « Cohésion des territoires »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p222-t272 pages=222 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p222-t272 pages=222 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -9386,10 +9363,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 184 430 | Total : équilibre du CR | 184 430 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p222-t538 pages=222 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p222-t538 pages=222 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -9405,10 +9381,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 223 -->
 <!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 223 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p223-t150 pages=223 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p223-t150 pages=223 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9423,10 +9398,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 29 745 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p223-t395 pages=223 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p223-t395 pages=223 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -9443,8 +9417,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p223-t668 pages=223-224 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p223-t668 pages=223-224 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9467,10 +9442,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 174 « Énergie, climat et après-mines » de la mission « Écologie, développement et mobilité durables »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p224-t376 pages=224 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p224-t376 pages=224 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -9488,10 +9462,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 308 159 | Total : équilibre du CR | 308 159 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p224-t641 pages=224 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p224-t641 pages=224 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -9509,8 +9482,9 @@ COMPTE DE RÉSULTAT
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p225-t170 pages=225 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p225-t170 pages=225 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -9526,10 +9500,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 134 « Développement des entreprises et régulations » de la mission « Économie »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p225-t457 pages=225 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p225-t457 pages=225 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -9562,10 +9535,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 5 835 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p226-t341 pages=226 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p226-t341 pages=226 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9580,10 +9552,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 5 836 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p226-t586 pages=226 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p226-t586 pages=226 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -9602,8 +9573,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p227-t170 pages=227 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p227-t170 pages=227 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9620,10 +9592,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 174 « Énergie, climat et après-mines » de la mission « Écologie, développement et mobilité durables »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p227-t496 pages=227 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p227-t496 pages=227 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -9656,10 +9627,9 @@ COMPTE DE RÉSULTAT
 | Augmentation du fonds de roulement | 3 384 |  |  |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p228-t341 pages=228 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p228-t341 pages=228 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9674,10 +9644,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 598 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p228-t586 pages=228 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p228-t586 pages=228 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -9697,8 +9666,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p229-t170 pages=229 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p229-t170 pages=229 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9716,10 +9686,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p229-t495 pages=229 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p229-t495 pages=229 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -9752,10 +9721,9 @@ COMPTE DE RÉSULTAT
 | Augmentation du fonds de roulement | 245 370 |  |  |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p230-t341 pages=230 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p230-t341 pages=230 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9773,10 +9741,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) |  | 80 319 |  |  |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p230-t586 pages=230 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p230-t586 pages=230 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -9796,8 +9763,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p231-t170 pages=231 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p231-t170 pages=231 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9813,10 +9781,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeunesse et vie associative »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p231-t458 pages=231 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p231-t458 pages=231 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -9847,10 +9814,9 @@ COMPTE DE RÉSULTAT
 | Total Augmentation du fonds de roulement | 141 194 | Total des ressources Diminution du fonds de roulement | 141 194 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p232-t341 pages=232 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p232-t341 pages=232 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9865,10 +9831,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) |  | 9 806 |  |  |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p232-t586 pages=232 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p232-t586 pages=232 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -9888,8 +9853,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p233-t170 pages=233 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p233-t170 pages=233 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9903,10 +9869,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 161 « Sécurité civile » de la mission « Sécurités »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p233-t431 pages=233 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p233-t431 pages=233 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -9938,10 +9903,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 4 860 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p234-t341 pages=234 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p234-t341 pages=234 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9956,10 +9920,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 4 860 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p234-t586 pages=234 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p234-t586 pages=234 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -9978,8 +9941,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p235-t170 pages=235 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p235-t170 pages=235 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9992,10 +9956,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 206 « Sécurité et qualité sanitaires de l'alimentation » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p235-t428 pages=235 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p235-t428 pages=235 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -10028,10 +9991,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 5 789 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p236-t341 pages=236 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p236-t341 pages=236 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10046,10 +10008,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 5 789 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p236-t586 pages=236 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p236-t586 pages=236 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -10068,8 +10029,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p237-t170 pages=237 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p237-t170 pages=237 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10083,10 +10045,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 753 « Contrôle et modernisation de la politique de la circulation et du stationnement routiers » de la mission « Contrôle de la circulation et du stationnement routiers »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p237-t449 pages=237 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p237-t449 pages=237 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -10119,10 +10080,9 @@ COMPTE DE RÉSULTAT
 | Augmentation du fonds de roulement | 589 |  |  |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p238-t341 pages=238 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p238-t341 pages=238 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10137,10 +10097,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) |  | 590 |  |  |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p238-t586 pages=238 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p238-t586 pages=238 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -10159,8 +10118,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p239-t170 pages=239 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p239-t170 pages=239 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10177,10 +10137,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 354 « Administration territoriale de l'État » de la mission « Administration générale et territoriale de l'État »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p239-t472 pages=239 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p239-t472 pages=239 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -10210,10 +10169,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 22 435 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p240-t341 pages=240 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p240-t341 pages=240 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10228,10 +10186,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 22 435 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p240-t586 pages=240 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p240-t586 pages=240 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -10250,8 +10207,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p241-t170 pages=241 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p241-t170 pages=241 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10276,10 +10234,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 310 « Conduite et pilotage de la politique de la justice » de la mission « Justice »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p241-t580 pages=241 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p241-t580 pages=241 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -10310,10 +10267,9 @@ COMPTE DE RÉSULTAT
 | Total Augmentation du fonds de roulement | 969 | Total des ressources Diminution du fonds de roulement | 969 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p242-t341 pages=242 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p242-t341 pages=242 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10328,10 +10284,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 969 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p242-t586 pages=242 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p242-t586 pages=242 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -10350,8 +10305,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p243-t170 pages=243 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p243-t170 pages=243 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10365,10 +10321,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 124 « Conduite et soutien des politiques sanitaires et sociales » de la mission « Solidarité, insertion et égalité des chances »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p243-t441 pages=243 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p243-t441 pages=243 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -10401,10 +10356,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 5 372 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p244-t341 pages=244 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p244-t341 pages=244 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10422,10 +10376,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 5 198 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p244-t586 pages=244 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p244-t586 pages=244 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -10444,8 +10397,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p245-t170 pages=245 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p245-t170 pages=245 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10457,10 +10411,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 163 « Jeunesse et vie associative » de la mission « Sport, jeunesse et vie associative »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p245-t404 pages=245 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p245-t404 pages=245 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -10477,10 +10430,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 814 951 | Total : équilibre du CR | 814 951 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p245-t670 pages=245 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p245-t670 pages=245 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -10495,10 +10447,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 246 -->
 <!-- entete-page: 246 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p246-t176 pages=246 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p246-t176 pages=246 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10516,10 +10467,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 97 312 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p246-t420 pages=246 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p246-t420 pages=246 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -10536,8 +10486,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p246-t694 pages=246-247 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p246-t694 pages=246-247 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10561,10 +10512,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p247-t448 pages=247 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p247-t448 pages=247 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -10597,10 +10547,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 10 989 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p248-t341 pages=248 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p248-t341 pages=248 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10618,10 +10567,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 10 659 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p248-t586 pages=248 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p248-t586 pages=248 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -10641,8 +10589,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p249-t170 pages=249 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p249-t170 pages=249 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10661,10 +10610,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p249-t515 pages=249 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p249-t515 pages=249 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -10697,8 +10645,9 @@ COMPTE DE RÉSULTAT
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p250-t361 pages=250 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p250-t361 pages=250 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -10709,10 +10658,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 134 « Développement des entreprises et régulations » de la mission « Économie »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p250-t580 pages=250 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p250-t580 pages=250 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -10745,8 +10693,9 @@ COMPTE DE RÉSULTAT
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p251-t361 pages=251 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p251-t361 pages=251 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -10767,10 +10716,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p252-t233 pages=252 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p252-t233 pages=252 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -10788,10 +10736,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 1 409 513 | Total : équilibre du CR | 1 409 513 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p252-t498 pages=252 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p252-t498 pages=252 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -10807,10 +10754,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 253 -->
 <!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 253 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p253-t150 pages=253 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p253-t150 pages=253 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10828,10 +10774,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 63 962 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p253-t395 pages=253 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p253-t395 pages=253 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -10848,8 +10793,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p253-t668 pages=253-254 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p253-t668 pages=253-254 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10879,10 +10825,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 334 « Livre et industries culturelles » de la mission « Médias, livre et industries culturelles »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p254-t591 pages=254 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p254-t591 pages=254 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -10915,10 +10860,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 5 779 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p255-t341 pages=255 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p255-t341 pages=255 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10936,10 +10880,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 7 006 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p255-t586 pages=255 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p255-t586 pages=255 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -10959,8 +10902,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p256-t170 pages=256 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p256-t170 pages=256 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10975,10 +10919,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 334 « Livre et industries culturelles » de la mission « Médias, livre et industries culturelles »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p256-t445 pages=256 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p256-t445 pages=256 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -11011,10 +10954,9 @@ COMPTE DE RÉSULTAT
 | Augmentation du fonds de roulement | 6 798 |  |  |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p257-t341 pages=257 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p257-t341 pages=257 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11029,10 +10971,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) |  | 6 598 |  |  |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p257-t586 pages=257 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p257-t586 pages=257 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -11051,8 +10992,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p258-t170 pages=258 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p258-t170 pages=258 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11068,10 +11010,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p258-t468 pages=258 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p258-t468 pages=258 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -11106,8 +11047,9 @@ COMPTE DE RÉSULTAT
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p259-t361 pages=259 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p259-t361 pages=259 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -11118,10 +11060,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 134 « Développement des entreprises et régulations » de la mission « Économie »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p259-t580 pages=259 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p259-t580 pages=259 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -11154,10 +11095,9 @@ COMPTE DE RÉSULTAT
 | Augmentation du fonds de roulement | 6 240 |  |  |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p260-t341 pages=260 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p260-t341 pages=260 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11172,10 +11112,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 26 787 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p260-t586 pages=260 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p260-t586 pages=260 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -11194,8 +11133,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p261-t170 pages=261 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p261-t170 pages=261 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11211,10 +11151,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 185 « Diplomatie culturelle et d'influence » de la mission « Action extérieure de l'État »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p261-t458 pages=261 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p261-t458 pages=261 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -11246,10 +11185,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 838 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p262-t341 pages=262 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p262-t341 pages=262 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11267,10 +11205,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 362 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p262-t586 pages=262 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p262-t586 pages=262 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -11290,8 +11227,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p263-t170 pages=263 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p263-t170 pages=263 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11307,10 +11245,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p263-t482 pages=263 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p263-t482 pages=263 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -11343,10 +11280,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 498 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p264-t341 pages=264 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p264-t341 pages=264 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11361,10 +11297,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 498 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p264-t586 pages=264 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p264-t586 pages=264 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -11384,8 +11319,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p265-t170 pages=265 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p265-t170 pages=265 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11401,10 +11337,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p265-t476 pages=265 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p265-t476 pages=265 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -11439,8 +11374,9 @@ COMPTE DE RÉSULTAT
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p266-t361 pages=266 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p266-t361 pages=266 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -11467,10 +11403,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p267-t233 pages=267 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p267-t233 pages=267 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -11488,10 +11423,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 46 839 | Total : équilibre du CR | 46 839 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p267-t498 pages=267 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p267-t498 pages=267 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -11507,10 +11441,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 268 -->
 <!-- entete-page: 268 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p268-t150 pages=268 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p268-t150 pages=268 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11528,10 +11461,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 563 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p268-t395 pages=268 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p268-t395 pages=268 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -11547,8 +11479,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p268-t668 pages=268 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p268-t668 pages=268 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11566,10 +11499,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 103 « Accompagnement des mutations économiques et développement de l'emploi » de la mission « Travail et emploi »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p269-t260 pages=269 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p269-t260 pages=269 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -11587,10 +11519,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 7 624 | Total : équilibre du CR | 7 624 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p269-t525 pages=269 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p269-t525 pages=269 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -11605,8 +11536,9 @@ COMPTE DE RÉSULTAT
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p269-t735 pages=269 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p269-t735 pages=269 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -11621,10 +11553,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 159 « Expertise, information géographique et météorologie » de la mission « Écologie, développement et mobilité durables »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p270-t284 pages=270 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p270-t284 pages=270 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -11642,10 +11573,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 268 435 | Total : équilibre du CR | 268 435 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p270-t549 pages=270 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p270-t549 pages=270 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -11661,10 +11591,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 271 -->
 <!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 271 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p271-t150 pages=271 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p271-t150 pages=271 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11679,10 +11608,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 4 879 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p271-t395 pages=271 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p271-t395 pages=271 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -11698,8 +11626,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p271-t668 pages=271-272 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p271-t668 pages=271-272 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11726,10 +11655,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 214 « Soutien de la politique de l'éducation nationale » de la mission « Enseignement scolaire »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p272-t454 pages=272 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p272-t454 pages=272 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -11760,10 +11688,9 @@ COMPTE DE RÉSULTAT
 | Total Augmentation du fonds de roulement | 361 | Total des ressources Diminution du fonds de roulement | 361 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p273-t341 pages=273 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p273-t341 pages=273 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11778,10 +11705,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 360 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p273-t586 pages=273 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p273-t586 pages=273 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -11801,8 +11727,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p274-t170 pages=274 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p274-t170 pages=274 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11816,10 +11743,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioration de l'habitat » de la mission « Cohésion des territoires »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p274-t431 pages=274 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p274-t431 pages=274 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -11850,10 +11776,9 @@ COMPTE DE RÉSULTAT
 | Augmentation du fonds de roulement | 25 169 |  |  |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p275-t341 pages=275 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p275-t341 pages=275 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11868,10 +11793,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) |  | 22 634 |  |  |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p275-t586 pages=275 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p275-t586 pages=275 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -11890,8 +11814,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p276-t170 pages=276 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p276-t170 pages=276 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11903,10 +11828,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p276-t404 pages=276 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p276-t404 pages=276 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -11924,10 +11848,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 20 389 | Total : équilibre du CR | 20 389 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p276-t670 pages=276 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p276-t670 pages=276 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -11943,10 +11866,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 277 -->
 <!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 277 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p277-t176 pages=277 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p277-t176 pages=277 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11961,10 +11883,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) |  | 1 717 |  |  |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p277-t420 pages=277 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p277-t420 pages=277 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -11980,8 +11901,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p277-t694 pages=277-278 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p277-t694 pages=277-278 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12000,10 +11922,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 334 « Livre et industries culturelles » de la mission « Médias, livre et industries culturelles »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p278-t349 pages=278 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p278-t349 pages=278 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -12014,10 +11935,9 @@ COMPTE DE RÉSULTAT
 | Total des charges Résultat : bénéfice Total : équilibre du CR |  | Total des produits Résultat : perte Total : équilibre du CR |  |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p278-t614 pages=278 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p278-t614 pages=278 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -12034,8 +11954,9 @@ COMPTE DE RÉSULTAT
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p279-t170 pages=279 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p279-t170 pages=279 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -12046,10 +11967,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p279-t400 pages=279 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p279-t400 pages=279 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -12067,10 +11987,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 210 157 | Total : équilibre du CR | 210 157 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p279-t665 pages=279 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p279-t665 pages=279 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -12088,8 +12007,9 @@ COMPTE DE RÉSULTAT
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p280-t170 pages=280 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p280-t170 pages=280 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -12100,10 +12020,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 174 « Énergie, climat et après-mines » de la mission « Écologie, développement et mobilité durables »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p280-t390 pages=280 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p280-t390 pages=280 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -12120,10 +12039,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 4 430 | Total : équilibre du CR | 4 430 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p280-t655 pages=280 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p280-t655 pages=280 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -12140,8 +12058,9 @@ COMPTE DE RÉSULTAT
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p281-t170 pages=281 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p281-t170 pages=281 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -12157,10 +12076,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p281-t457 pages=281 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p281-t457 pages=281 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -12193,10 +12111,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 50 160 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p282-t341 pages=282 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p282-t341 pages=282 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12214,10 +12131,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 46 723 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p282-t586 pages=282 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p282-t586 pages=282 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -12237,8 +12153,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p283-t170 pages=283 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p283-t170 pages=283 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12253,10 +12170,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p283-t453 pages=283 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p283-t453 pages=283 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -12283,8 +12199,9 @@ COMPTE DE RÉSULTAT
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p284-t361 pages=284 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p284-t361 pages=284 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -12295,10 +12212,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p284-t580 pages=284 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p284-t580 pages=284 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -12331,10 +12247,9 @@ COMPTE DE RÉSULTAT
 | Augmentation du fonds de roulement | 378 |  |  |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p285-t341 pages=285 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p285-t341 pages=285 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12352,10 +12267,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) |  | 1 548 |  |  |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p285-t586 pages=285 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p285-t586 pages=285 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -12374,8 +12288,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p286-t170 pages=286 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p286-t170 pages=286 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12391,10 +12306,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p286-t458 pages=286 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p286-t458 pages=286 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -12427,10 +12341,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 6 913 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p287-t341 pages=287 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p287-t341 pages=287 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12445,10 +12358,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 6 991 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p287-t586 pages=287 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p287-t586 pages=287 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -12468,8 +12380,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p288-t170 pages=288 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p288-t170 pages=288 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12485,10 +12398,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 216 « Conduite et pilotage des politiques de l'intérieur » de la mission « Administration générale et territoriale de l'État »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p288-t484 pages=288 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p288-t484 pages=288 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -12520,10 +12432,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 236 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p289-t341 pages=289 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p289-t341 pages=289 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12538,10 +12449,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 236 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p289-t586 pages=289 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p289-t586 pages=289 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -12560,8 +12470,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p290-t170 pages=290 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p290-t170 pages=290 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12576,10 +12487,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 334 « Livre et industries culturelles » de la mission « Médias, livre et industries culturelles »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p290-t445 pages=290 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p290-t445 pages=290 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -12612,10 +12522,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 95 186 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p291-t341 pages=291 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p291-t341 pages=291 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12630,10 +12539,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 74 572 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p291-t586 pages=291 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p291-t586 pages=291 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -12653,8 +12561,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p292-t170 pages=292 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p292-t170 pages=292 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12672,10 +12581,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p292-t509 pages=292 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p292-t509 pages=292 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -12708,10 +12616,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 947 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p293-t341 pages=293 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p293-t341 pages=293 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12726,10 +12633,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 947 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p293-t586 pages=293 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p293-t586 pages=293 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -12749,8 +12655,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p294-t170 pages=294 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p294-t170 pages=294 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12767,10 +12674,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 214 « Soutien de la politique de l'éducation nationale » de la mission « Enseignement scolaire »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p294-t480 pages=294 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p294-t480 pages=294 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -12803,10 +12709,9 @@ COMPTE DE RÉSULTAT
 | Augmentation du fonds de roulement | 4 144 |  |  |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p295-t341 pages=295 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p295-t341 pages=295 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12821,10 +12726,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) |  | 2 137 |  |  |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p295-t586 pages=295 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p295-t586 pages=295 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -12844,8 +12748,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p296-t170 pages=296 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p296-t170 pages=296 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12862,10 +12767,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 193 « Recherche spatiale » de la mission « Recherche et enseignement supérieur »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p296-t480 pages=296 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p296-t480 pages=296 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -12898,10 +12802,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 9 127 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p297-t341 pages=297 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p297-t341 pages=297 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12916,10 +12819,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 93 400 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p297-t586 pages=297 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p297-t586 pages=297 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -12938,8 +12840,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p298-t170 pages=298 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p298-t170 pages=298 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12958,10 +12861,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 334 « Livre et industries culturelles » de la mission « Médias, livre et industries culturelles »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p298-t499 pages=298 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p298-t499 pages=298 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -12994,10 +12896,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 2 158 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p299-t341 pages=299 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p299-t341 pages=299 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13012,10 +12913,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 106 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p299-t586 pages=299 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p299-t586 pages=299 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -13034,8 +12934,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p300-t170 pages=300 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p300-t170 pages=300 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13050,10 +12951,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 334 « Livre et industries culturelles » de la mission « Médias, livre et industries culturelles »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p300-t445 pages=300 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p300-t445 pages=300 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -13085,10 +12985,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 165 033 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p301-t341 pages=301 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p301-t341 pages=301 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13103,10 +13002,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 148 711 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p301-t586 pages=301 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p301-t586 pages=301 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -13125,8 +13023,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p302-t170 pages=302 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p302-t170 pages=302 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13142,10 +13041,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p302-t468 pages=302 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p302-t468 pages=302 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -13178,10 +13076,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 1 888 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p303-t341 pages=303 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p303-t341 pages=303 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13196,10 +13093,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 793 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p303-t586 pages=303 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p303-t586 pages=303 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -13218,8 +13114,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p304-t170 pages=304 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p304-t170 pages=304 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13234,10 +13131,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p304-t455 pages=304 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p304-t455 pages=304 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -13270,10 +13166,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 29 011 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p305-t341 pages=305 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p305-t341 pages=305 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -13287,10 +13182,9 @@ COMPTE DE RÉSULTAT
 | Total des besoins | 29 011 | Total des financements | 29 011 |
 <!-- /tableau -->
 
-##### DÉPENSES DE L'EPST
-
-<!-- tableau id=p305-t594 pages=305 unite="(en milliers d'euros)" -->
-DÉPENSES DE L'EPST
+<!-- tableau id=p305-t594 pages=305 -->
+- **Titre** : DÉPENSES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13313,10 +13207,9 @@ DÉPENSES DE L'EPST
 <!-- p. 306 -->
 <!-- entete-page: 306 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### RECETTES DE L'EPST
-
-<!-- tableau id=p306-t150 pages=306 unite="(en milliers d'euros)" -->
-RECETTES DE L'EPST
+<!-- tableau id=p306-t150 pages=306 -->
+- **Titre** : RECETTES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Recettes | Budget Initial 2022 |
 | --- | --- |
@@ -13331,10 +13224,9 @@ RECETTES DE L'EPST
 
 Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p306-t452 pages=306 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p306-t452 pages=306 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -13367,10 +13259,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 117 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p307-t341 pages=307 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p307-t341 pages=307 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13388,10 +13279,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 227 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p307-t586 pages=307 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p307-t586 pages=307 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -13411,8 +13301,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p308-t170 pages=308 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p308-t170 pages=308 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13427,10 +13318,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p308-t445 pages=308 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p308-t445 pages=308 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -13463,10 +13353,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 5 752 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p309-t341 pages=309 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p309-t341 pages=309 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13484,10 +13373,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 5 761 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p309-t586 pages=309 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p309-t586 pages=309 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -13507,8 +13395,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p310-t170 pages=310 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p310-t170 pages=310 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13523,10 +13412,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p310-t453 pages=310 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p310-t453 pages=310 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -13559,10 +13447,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 3 591 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p311-t341 pages=311 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p311-t341 pages=311 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13580,10 +13467,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 3 591 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p311-t586 pages=311 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p311-t586 pages=311 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -13603,8 +13489,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p312-t170 pages=312 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p312-t170 pages=312 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13619,10 +13506,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p312-t453 pages=312 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p312-t453 pages=312 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -13655,10 +13541,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 4 872 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p313-t341 pages=313 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p313-t341 pages=313 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13673,10 +13558,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 4 841 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p313-t586 pages=313 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p313-t586 pages=313 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -13695,8 +13579,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p314-t170 pages=314 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p314-t170 pages=314 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13711,10 +13596,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p314-t453 pages=314 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p314-t453 pages=314 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -13747,10 +13631,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 7 600 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p315-t341 pages=315 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p315-t341 pages=315 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13768,10 +13651,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 46 369 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p315-t586 pages=315 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p315-t586 pages=315 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -13791,8 +13673,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p316-t170 pages=316 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p316-t170 pages=316 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13822,10 +13705,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 169 « Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation » de la mission « Anciens combattants, mémoire et liens avec la Nation »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p317-t243 pages=317 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p317-t243 pages=317 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -13843,10 +13725,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 2 753 | Total : équilibre du CR | 2 753 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p317-t508 pages=317 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p317-t508 pages=317 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -13862,10 +13743,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 318 -->
 <!-- entete-page: 318 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p318-t150 pages=318 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p318-t150 pages=318 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13880,10 +13760,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 71 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p318-t395 pages=318 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p318-t395 pages=318 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -13899,8 +13778,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p318-t668 pages=318 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p318-t668 pages=318 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13916,10 +13796,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 178 « Préparation et emploi des forces » de la mission « Défense »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p319-t233 pages=319 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p319-t233 pages=319 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -13936,10 +13815,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 27 419 | Total : équilibre du CR | 27 419 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p319-t498 pages=319 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p319-t498 pages=319 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -13955,10 +13833,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 320 -->
 <!-- entete-page: 320 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p320-t150 pages=320 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p320-t150 pages=320 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13976,10 +13853,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) |  | 58 |  |  |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p320-t395 pages=320 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p320-t395 pages=320 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -13995,8 +13871,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p320-t668 pages=320 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p320-t668 pages=320 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14015,10 +13892,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p321-t274 pages=321 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p321-t274 pages=321 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -14036,10 +13912,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 8 112 | Total : équilibre du CR | 8 112 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p321-t539 pages=321 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p321-t539 pages=321 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -14055,10 +13930,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 322 -->
 <!-- entete-page: 322 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p322-t150 pages=322 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p322-t150 pages=322 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14076,10 +13950,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 598 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p322-t395 pages=322 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p322-t395 pages=322 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -14096,8 +13969,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p322-t668 pages=322 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p322-t668 pages=322 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14115,10 +13989,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 178 « Préparation et emploi des forces » de la mission « Défense »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p323-t262 pages=323 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p323-t262 pages=323 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -14136,10 +14009,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 35 890 | Total : équilibre du CR | 35 890 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p323-t528 pages=323 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p323-t528 pages=323 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -14155,10 +14027,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 324 -->
 <!-- entete-page: 324 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p324-t150 pages=324 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p324-t150 pages=324 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14176,10 +14047,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 486 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p324-t395 pages=324 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p324-t395 pages=324 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -14195,8 +14065,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p324-t668 pages=324-325 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p324-t668 pages=324-325 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14215,10 +14086,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p325-t378 pages=325 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p325-t378 pages=325 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -14236,10 +14106,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 78 739 | Total : équilibre du CR | 78 739 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p325-t644 pages=325 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p325-t644 pages=325 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -14255,10 +14124,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 326 -->
 <!-- entete-page: 326 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p326-t150 pages=326 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p326-t150 pages=326 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14276,10 +14144,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 14 774 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p326-t395 pages=326 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p326-t395 pages=326 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -14295,8 +14162,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p326-t668 pages=326 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p326-t668 pages=326 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14314,10 +14182,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p327-t262 pages=327 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p327-t262 pages=327 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -14335,10 +14202,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 16 797 | Total : équilibre du CR | 16 797 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p327-t528 pages=327 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p327-t528 pages=327 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -14354,10 +14220,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 328 -->
 <!-- entete-page: 328 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p328-t150 pages=328 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p328-t150 pages=328 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14375,10 +14240,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 380 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p328-t395 pages=328 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p328-t395 pages=328 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -14395,8 +14259,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p328-t668 pages=328 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p328-t668 pages=328 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14414,10 +14279,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p329-t262 pages=329 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p329-t262 pages=329 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -14435,10 +14299,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 228 258 | Total : équilibre du CR | 228 258 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p329-t528 pages=329 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p329-t528 pages=329 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -14454,10 +14317,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 330 -->
 <!-- entete-page: 330 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p330-t150 pages=330 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p330-t150 pages=330 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14475,10 +14337,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 38 107 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p330-t395 pages=330 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p330-t395 pages=330 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -14495,8 +14356,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p330-t668 pages=330 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p330-t668 pages=330 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14511,10 +14373,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p331-t233 pages=331 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p331-t233 pages=331 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -14532,10 +14393,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 1 374 102 | Total : équilibre du CR | 1 374 102 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p331-t498 pages=331 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p331-t498 pages=331 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -14551,10 +14411,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 332 -->
 <!-- entete-page: 332 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p332-t150 pages=332 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p332-t150 pages=332 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14572,10 +14431,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 78 404 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p332-t395 pages=332 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p332-t395 pages=332 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -14595,8 +14453,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p333-t170 pages=333 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p333-t170 pages=333 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14627,10 +14486,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeunesse et vie associative »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p334-t233 pages=334 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p334-t233 pages=334 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -14648,10 +14506,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 22 916 | Total : équilibre du CR | 22 916 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p334-t498 pages=334 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p334-t498 pages=334 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -14667,10 +14524,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 335 -->
 <!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 335 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p335-t150 pages=335 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p335-t150 pages=335 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14685,10 +14541,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 3 204 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p335-t395 pages=335 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p335-t395 pages=335 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -14704,8 +14559,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p335-t668 pages=335 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p335-t668 pages=335 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14720,10 +14576,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 212 « Soutien de la politique de la défense » de la mission « Défense »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p336-t233 pages=336 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p336-t233 pages=336 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -14741,10 +14596,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 25 451 | Total : équilibre du CR | 25 451 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p336-t498 pages=336 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p336-t498 pages=336 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -14760,10 +14614,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 337 -->
 <!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 337 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p337-t150 pages=337 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p337-t150 pages=337 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14778,10 +14631,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 5 432 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p337-t395 pages=337 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p337-t395 pages=337 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -14798,8 +14650,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p337-t668 pages=337 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p337-t668 pages=337 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14818,10 +14671,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 613 « Soutien aux prestations de l'aviation civile » de la mission « Contrôle et exploitation aériens »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p338-t274 pages=338 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p338-t274 pages=338 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -14839,10 +14691,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 135 454 | Total : équilibre du CR | 135 454 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p338-t539 pages=338 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p338-t539 pages=338 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -14858,10 +14709,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 339 -->
 <!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 339 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p339-t150 pages=339 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p339-t150 pages=339 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14877,10 +14727,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 6 881 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p339-t395 pages=339 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p339-t395 pages=339 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -14897,8 +14746,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p339-t668 pages=339 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p339-t668 pages=339 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14915,10 +14765,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 107 « Administration pénitentiaire » de la mission « Justice »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p340-t233 pages=340 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p340-t233 pages=340 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -14936,10 +14785,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 34 668 | Total : équilibre du CR | 34 668 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p340-t498 pages=340 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p340-t498 pages=340 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -14954,10 +14802,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 341 -->
 <!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 341 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p341-t150 pages=341 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p341-t150 pages=341 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14972,10 +14819,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 4 087 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p341-t395 pages=341 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p341-t395 pages=341 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -14992,8 +14838,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p341-t668 pages=341 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p341-t668 pages=341 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15011,10 +14858,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 197 « Régimes de retraite et de sécurité sociale des marins » de la mission « Régimes sociaux et de retraite »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p342-t250 pages=342 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p342-t250 pages=342 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -15032,10 +14878,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 1 554 419 | Total : équilibre du CR | 1 554 419 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p342-t515 pages=342 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p342-t515 pages=342 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -15051,10 +14896,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 343 -->
 <!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 343 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p343-t150 pages=343 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p343-t150 pages=343 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -15069,10 +14913,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 176 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p343-t395 pages=343 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p343-t395 pages=343 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -15088,8 +14931,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p343-t668 pages=343 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p343-t668 pages=343 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15109,10 +14953,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 166 « Justice judiciaire » de la mission « Justice »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p344-t284 pages=344 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p344-t284 pages=344 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -15130,10 +14973,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 36 281 | Total : équilibre du CR | 36 281 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p344-t550 pages=344 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p344-t550 pages=344 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -15149,10 +14991,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 345 -->
 <!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 345 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p345-t150 pages=345 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p345-t150 pages=345 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -15167,10 +15008,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 470 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p345-t395 pages=345 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p345-t395 pages=345 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -15186,8 +15026,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p345-t668 pages=345-346 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p345-t668 pages=345-346 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15207,10 +15048,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 217 « Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables » de la mission « Écologie, développement et mobilité durables »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p346-t394 pages=346 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p346-t394 pages=346 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -15228,10 +15068,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 51 099 | Total : équilibre du CR | 51 099 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p346-t659 pages=346 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p346-t659 pages=346 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -15247,10 +15086,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 347 -->
 <!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 347 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p347-t150 pages=347 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p347-t150 pages=347 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -15268,10 +15106,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 4 967 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p347-t395 pages=347 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p347-t395 pages=347 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -15287,8 +15124,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p347-t668 pages=347 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p347-t668 pages=347 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15306,10 +15144,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p348-t250 pages=348 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p348-t250 pages=348 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -15327,10 +15164,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 15 477 | Total : équilibre du CR | 15 477 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p348-t515 pages=348 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p348-t515 pages=348 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -15346,10 +15182,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 349 -->
 <!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 349 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p349-t150 pages=349 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p349-t150 pages=349 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -15367,10 +15202,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 034 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p349-t395 pages=349 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p349-t395 pages=349 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -15386,8 +15220,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p349-t668 pages=349 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p349-t668 pages=349 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15405,10 +15240,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p350-t262 pages=350 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p350-t262 pages=350 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -15426,10 +15260,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 13 283 | Total : équilibre du CR | 13 283 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p350-t528 pages=350 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p350-t528 pages=350 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -15445,10 +15278,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 351 -->
 <!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 351 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p351-t150 pages=351 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p351-t150 pages=351 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -15463,10 +15295,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 3 066 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p351-t395 pages=351 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p351-t395 pages=351 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -15483,8 +15314,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p351-t668 pages=351 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p351-t668 pages=351 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15502,10 +15334,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p352-t250 pages=352 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p352-t250 pages=352 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -15523,10 +15354,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 8 957 | Total : équilibre du CR | 8 957 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p352-t515 pages=352 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p352-t515 pages=352 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -15542,10 +15372,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 353 -->
 <!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 353 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p353-t150 pages=353 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p353-t150 pages=353 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -15563,10 +15392,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 139 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p353-t395 pages=353 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p353-t395 pages=353 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -15582,8 +15410,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p353-t668 pages=353 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p353-t668 pages=353 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15601,10 +15430,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p354-t262 pages=354 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p354-t262 pages=354 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -15615,10 +15443,9 @@ COMPTE DE RÉSULTAT
 | Total des charges Résultat : bénéfice Total : équilibre du CR |  | Total des produits Résultat : perte Total : équilibre du CR |  |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p354-t528 pages=354 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p354-t528 pages=354 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -15632,8 +15459,9 @@ COMPTE DE RÉSULTAT
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p354-t738 pages=354 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p354-t738 pages=354 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -15647,10 +15475,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 205 « Affaires maritimes, pêche et aquaculture » de la mission « Écologie, développement et mobilité durables »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p355-t262 pages=355 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p355-t262 pages=355 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -15668,10 +15495,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 29 409 | Total : équilibre du CR | 29 409 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p355-t528 pages=355 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p355-t528 pages=355 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -15687,10 +15513,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 356 -->
 <!-- entete-page: 356 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p356-t150 pages=356 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p356-t150 pages=356 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -15708,10 +15533,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 363 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p356-t395 pages=356 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p356-t395 pages=356 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -15727,8 +15551,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p356-t668 pages=356 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p356-t668 pages=356 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15744,10 +15569,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p357-t233 pages=357 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p357-t233 pages=357 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -15765,10 +15589,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 12 148 | Total : équilibre du CR | 12 148 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p357-t498 pages=357 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p357-t498 pages=357 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -15784,10 +15607,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 358 -->
 <!-- entete-page: 358 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p358-t150 pages=358 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p358-t150 pages=358 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -15802,10 +15624,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 499 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p358-t395 pages=358 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p358-t395 pages=358 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -15821,8 +15642,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p358-t668 pages=358 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p358-t668 pages=358 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15840,10 +15662,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 176 « Police nationale » de la mission « Sécurités »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p359-t274 pages=359 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p359-t274 pages=359 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -15861,10 +15682,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 30 471 | Total : équilibre du CR | 30 471 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p359-t539 pages=359 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p359-t539 pages=359 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -15879,10 +15699,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 360 -->
 <!-- entete-page: 360 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p360-t150 pages=360 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p360-t150 pages=360 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -15897,10 +15716,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 3 671 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p360-t395 pages=360 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p360-t395 pages=360 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -15917,8 +15735,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p360-t668 pages=360 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p360-t668 pages=360 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15938,10 +15757,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p361-t284 pages=361 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p361-t284 pages=361 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -15959,10 +15777,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 26 280 | Total : équilibre du CR | 26 280 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p361-t550 pages=361 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p361-t550 pages=361 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -15978,10 +15795,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 362 -->
 <!-- entete-page: 362 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p362-t150 pages=362 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p362-t150 pages=362 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -15999,10 +15815,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) |  | 365 |  |  |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p362-t395 pages=362 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p362-t395 pages=362 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -16019,8 +15834,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p362-t668 pages=362 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p362-t668 pages=362 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16038,10 +15854,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p363-t250 pages=363 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p363-t250 pages=363 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -16059,10 +15874,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 28 861 | Total : équilibre du CR | 28 861 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p363-t515 pages=363 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p363-t515 pages=363 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -16078,10 +15892,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 364 -->
 <!-- entete-page: 364 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p364-t150 pages=364 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p364-t150 pages=364 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16096,10 +15909,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 6 504 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p364-t395 pages=364 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p364-t395 pages=364 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -16115,8 +15927,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p364-t668 pages=364 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p364-t668 pages=364 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16134,10 +15947,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 217 « Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables » de la mission « Écologie, développement et mobilité durables »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p365-t260 pages=365 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p365-t260 pages=365 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -16155,10 +15967,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 23 382 | Total : équilibre du CR | 23 382 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p365-t525 pages=365 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p365-t525 pages=365 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -16174,10 +15985,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 366 -->
 <!-- entete-page: 366 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p366-t150 pages=366 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p366-t150 pages=366 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16195,10 +16005,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 3 548 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p366-t395 pages=366 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p366-t395 pages=366 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -16214,8 +16023,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p366-t668 pages=366 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p366-t668 pages=366 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16233,10 +16043,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p367-t250 pages=367 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p367-t250 pages=367 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -16253,10 +16062,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 9 898 | Total : équilibre du CR | 9 898 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p367-t515 pages=367 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p367-t515 pages=367 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -16271,10 +16079,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 368 -->
 <!-- entete-page: 368 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p368-t150 pages=368 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p368-t150 pages=368 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16289,10 +16096,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 258 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p368-t395 pages=368 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p368-t395 pages=368 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -16308,8 +16114,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p368-t668 pages=368 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p368-t668 pages=368 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16327,10 +16134,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p369-t250 pages=369 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p369-t250 pages=369 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -16348,10 +16154,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 8 048 | Total : équilibre du CR | 8 048 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p369-t515 pages=369 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p369-t515 pages=369 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -16367,10 +16172,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 370 -->
 <!-- entete-page: 370 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p370-t150 pages=370 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p370-t150 pages=370 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16385,10 +16189,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 569 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p370-t395 pages=370 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p370-t395 pages=370 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -16405,8 +16208,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p370-t668 pages=370 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p370-t668 pages=370 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16426,10 +16230,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p371-t284 pages=371 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p371-t284 pages=371 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -16447,10 +16250,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 115 523 | Total : équilibre du CR | 115 523 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p371-t550 pages=371 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p371-t550 pages=371 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -16466,10 +16268,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 372 -->
 <!-- entete-page: 372 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p372-t150 pages=372 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p372-t150 pages=372 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16487,10 +16288,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 159 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p372-t393 pages=372 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p372-t393 pages=372 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -16507,8 +16307,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p372-t650 pages=372 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p372-t650 pages=372 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16528,10 +16329,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 102 « Accès et retour à l'emploi » de la mission « Travail et emploi »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p373-t284 pages=373 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p373-t284 pages=373 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -16549,10 +16349,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 136 040 | Total : équilibre du CR | 136 040 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p373-t550 pages=373 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p373-t550 pages=373 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -16568,10 +16367,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 374 -->
 <!-- entete-page: 374 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p374-t150 pages=374 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p374-t150 pages=374 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16586,10 +16384,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 8 253 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p374-t395 pages=374 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p374-t395 pages=374 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -16606,8 +16403,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p374-t668 pages=374 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p374-t668 pages=374 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16626,10 +16424,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p375-t262 pages=375 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p375-t262 pages=375 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -16647,10 +16444,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 64 866 | Total : équilibre du CR | 64 866 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p375-t528 pages=375 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p375-t528 pages=375 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -16666,10 +16462,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 376 -->
 <!-- entete-page: 376 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p376-t150 pages=376 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p376-t150 pages=376 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16687,10 +16482,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 4 668 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p376-t393 pages=376 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p376-t393 pages=376 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -16706,8 +16500,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p376-t650 pages=376 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p376-t650 pages=376 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16728,10 +16523,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p377-t284 pages=377 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p377-t284 pages=377 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -16749,10 +16543,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 11 704 | Total : équilibre du CR | 11 704 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p377-t550 pages=377 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p377-t550 pages=377 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -16768,10 +16561,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 378 -->
 <!-- entete-page: 378 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p378-t150 pages=378 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p378-t150 pages=378 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16786,10 +16578,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 515 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p378-t395 pages=378 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p378-t395 pages=378 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -16805,8 +16596,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p378-t668 pages=378 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p378-t668 pages=378 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16824,10 +16616,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p379-t262 pages=379 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p379-t262 pages=379 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -16845,10 +16636,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 12 647 | Total : équilibre du CR | 12 647 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p379-t528 pages=379 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p379-t528 pages=379 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -16864,10 +16654,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 380 -->
 <!-- entete-page: 380 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p380-t150 pages=380 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p380-t150 pages=380 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16882,10 +16671,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 3 371 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p380-t395 pages=380 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p380-t395 pages=380 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -16902,8 +16690,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p380-t668 pages=380 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p380-t668 pages=380 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16923,10 +16712,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p381-t284 pages=381 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p381-t284 pages=381 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -16944,10 +16732,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 49 574 | Total : équilibre du CR | 49 574 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p381-t550 pages=381 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p381-t550 pages=381 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -16963,10 +16750,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 382 -->
 <!-- entete-page: 382 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p382-t150 pages=382 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p382-t150 pages=382 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16981,10 +16767,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 5 942 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p382-t395 pages=382 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p382-t395 pages=382 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -17001,8 +16786,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p382-t668 pages=382 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p382-t668 pages=382 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17023,10 +16809,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p383-t287 pages=383 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p383-t287 pages=383 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -17042,10 +16827,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 14 847 | Total : équilibre du CR | 14 847 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p383-t552 pages=383 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p383-t552 pages=383 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -17061,10 +16845,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 384 -->
 <!-- entete-page: 384 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p384-t150 pages=384 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p384-t150 pages=384 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -17079,10 +16862,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) |  | 44 066 |  |  |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p384-t395 pages=384 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p384-t395 pages=384 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -17098,8 +16880,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p384-t668 pages=384 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p384-t668 pages=384 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17116,10 +16899,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilité durables »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p385-t262 pages=385 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p385-t262 pages=385 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -17136,10 +16918,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 15 086 | Total : équilibre du CR | 15 086 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p385-t528 pages=385 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p385-t528 pages=385 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -17154,10 +16935,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 386 -->
 <!-- entete-page: 386 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p386-t150 pages=386 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p386-t150 pages=386 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -17172,10 +16952,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 611 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p386-t395 pages=386 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p386-t395 pages=386 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -17191,8 +16970,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p386-t668 pages=386 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p386-t668 pages=386 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17211,10 +16991,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p387-t262 pages=387 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p387-t262 pages=387 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -17232,10 +17011,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 117 243 | Total : équilibre du CR | 117 243 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p387-t528 pages=387 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p387-t528 pages=387 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -17251,10 +17029,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 388 -->
 <!-- entete-page: 388 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p388-t150 pages=388 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p388-t150 pages=388 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -17272,10 +17049,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 5 789 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p388-t395 pages=388 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p388-t395 pages=388 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -17291,8 +17067,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p388-t668 pages=388 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p388-t668 pages=388 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17310,10 +17087,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p389-t262 pages=389 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p389-t262 pages=389 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -17331,10 +17107,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 8 850 | Total : équilibre du CR | 8 850 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p389-t528 pages=389 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p389-t528 pages=389 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -17350,10 +17125,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 390 -->
 <!-- entete-page: 390 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p390-t150 pages=390 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p390-t150 pages=390 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -17371,10 +17145,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 9 488 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p390-t395 pages=390 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p390-t395 pages=390 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -17391,8 +17164,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p390-t668 pages=390 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p390-t668 pages=390 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17411,10 +17185,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p391-t274 pages=391 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p391-t274 pages=391 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -17431,10 +17204,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 2 079 | Total : équilibre du CR | 2 079 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p391-t539 pages=391 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p391-t539 pages=391 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -17449,10 +17221,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 392 -->
 <!-- entete-page: 392 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p392-t150 pages=392 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p392-t150 pages=392 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -17467,10 +17238,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 600 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p392-t395 pages=392 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p392-t395 pages=392 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -17487,8 +17257,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p392-t668 pages=392 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p392-t668 pages=392 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17505,10 +17276,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p393-t233 pages=393 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p393-t233 pages=393 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -17523,10 +17293,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 7 376 | Total : équilibre du CR | 7 376 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p393-t498 pages=393 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p393-t498 pages=393 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois › Insufffisance d'autofinancement | Budget Initial 2022 | Ressources › Capacité d'autofinancement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -17540,10 +17309,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 394 -->
 <!-- entete-page: 394 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p394-t150 pages=394 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p394-t150 pages=394 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -17558,10 +17326,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) |  | 744 |  |  |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p394-t395 pages=394 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p394-t395 pages=394 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -17577,8 +17344,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p394-t668 pages=394 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p394-t668 pages=394 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17597,10 +17365,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 214 « Soutien de la politique de l'éducation nationale » de la mission « Enseignement scolaire »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p395-t262 pages=395 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p395-t262 pages=395 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -17618,10 +17385,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 31 089 | Total : équilibre du CR | 31 089 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p395-t528 pages=395 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p395-t528 pages=395 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -17637,10 +17403,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 396 -->
 <!-- entete-page: 396 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p396-t150 pages=396 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p396-t150 pages=396 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -17655,10 +17420,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 3 289 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p396-t395 pages=396 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p396-t395 pages=396 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -17675,8 +17439,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p396-t668 pages=396 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p396-t668 pages=396 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17695,10 +17460,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioration de l'habitat » de la mission « Cohésion des territoires »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p397-t274 pages=397 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p397-t274 pages=397 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges › Personnel dont contributions employeur au CAS pensions | Budget Initial 2022 | Produits › Subventions de l'Etat - subventions pour charges de service public - crédits d'intervention (transfert) | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -17710,10 +17474,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 636 285 | Total : équilibre du CR | 636 285 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p397-t539 pages=397 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p397-t539 pages=397 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -17728,10 +17491,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 398 -->
 <!-- entete-page: 398 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p398-t150 pages=398 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p398-t150 pages=398 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -17746,10 +17508,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) |  | 159 036 |  |  |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p398-t395 pages=398 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p398-t395 pages=398 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -17765,8 +17526,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p398-t668 pages=398-399 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p398-t668 pages=398-399 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17789,10 +17551,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 103 « Accompagnement des mutations économiques et développement de l'emploi » de la mission « Travail et emploi »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p399-t437 pages=399 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p399-t437 pages=399 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -17823,8 +17584,9 @@ COMPTE DE RÉSULTAT
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p400-t361 pages=400 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p400-t361 pages=400 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -17836,10 +17598,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p400-t604 pages=400 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p400-t604 pages=400 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -17859,10 +17620,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 401 -->
 <!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 401 -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p401-t176 pages=401 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p401-t176 pages=401 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -17875,10 +17635,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 164 741 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p401-t366 pages=401 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p401-t366 pages=401 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -17896,10 +17655,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 164 741 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p401-t611 pages=401 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p401-t611 pages=401 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -17918,8 +17676,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p402-t196 pages=402 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p402-t196 pages=402 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17952,10 +17711,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p403-t243 pages=403 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p403-t243 pages=403 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -17973,10 +17731,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 32 247 | Total : équilibre du CR | 32 247 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p403-t508 pages=403 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p403-t508 pages=403 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -17991,10 +17748,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 404 -->
 <!-- entete-page: 404 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p404-t150 pages=404 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p404-t150 pages=404 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -18008,10 +17764,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Total des dépenses Solde budgétaire (excédent) | 31 104 | 31 034 | Total des recettes Solde budgétaire (déficit) | 31 034 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p404-t395 pages=404 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p404-t395 pages=404 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins › Solde budgétaire (déficit) › Remboursements d'emprunts (capital), nouveaux prêts (capital), dépôts et cautionnements | Budget Initial 2022 | Financement › Solde budgétaire (excédent) › Nouveaux emprunts (capital), remboursements de prêts (capital), dépôts et cautionnements | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -18025,8 +17780,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p404-t668 pages=404 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p404-t668 pages=404 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18045,10 +17801,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p405-t272 pages=405 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p405-t272 pages=405 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -18066,10 +17821,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 15 738 | Total : équilibre du CR | 15 738 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p405-t538 pages=405 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p405-t538 pages=405 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -18084,8 +17838,9 @@ COMPTE DE RÉSULTAT
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p405-t748 pages=405 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p405-t748 pages=405 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -18099,10 +17854,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 181 « Prévention des risques » de la mission « Écologie, développement et mobilité durables »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p406-t260 pages=406 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p406-t260 pages=406 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges › Personnel dont contributions employeur au CAS pensions | Budget Initial 2022 | Produits › Subventions de l'Etat - subventions pour charges de service public - crédits d'intervention (transfert) | Budget Initial 2022 › 5 081 5 081 |
 | --- | --- | --- | --- |
@@ -18116,10 +17870,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 5 150 | Total : équilibre du CR | 5 150 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p406-t526 pages=406 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p406-t526 pages=406 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -18134,8 +17887,9 @@ COMPTE DE RÉSULTAT
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p406-t736 pages=406 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p406-t736 pages=406 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -18150,10 +17904,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p407-t294 pages=407 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p407-t294 pages=407 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -18170,10 +17923,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 15 524 | Total : équilibre du CR | 15 524 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p407-t560 pages=407 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p407-t560 pages=407 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -18189,10 +17941,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 408 -->
 <!-- entete-page: 408 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p408-t150 pages=408 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p408-t150 pages=408 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -18210,10 +17961,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 156 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p408-t395 pages=408 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p408-t395 pages=408 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -18229,8 +17979,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p408-t668 pages=408 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p408-t668 pages=408 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18248,10 +17999,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 103 « Accompagnement des mutations économiques et développement de l'emploi » de la mission « Travail et emploi »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p409-t270 pages=409 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p409-t270 pages=409 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -18262,10 +18012,9 @@ COMPTE DE RÉSULTAT
 | Total des charges Résultat : bénéfice Total : équilibre du CR |  | Total des produits Résultat : perte Total : équilibre du CR |  |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p409-t536 pages=409 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p409-t536 pages=409 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -18279,8 +18028,9 @@ COMPTE DE RÉSULTAT
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p409-t746 pages=409 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p409-t746 pages=409 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -18294,10 +18044,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 102 « Accès et retour à l'emploi » de la mission « Travail et emploi »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p410-t274 pages=410 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p410-t274 pages=410 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -18308,10 +18057,9 @@ COMPTE DE RÉSULTAT
 | Total des charges Résultat : bénéfice Total : équilibre du CR |  | Total des produits Résultat : perte Total : équilibre du CR |  |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p410-t539 pages=410 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p410-t539 pages=410 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -18325,8 +18073,9 @@ COMPTE DE RÉSULTAT
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p410-t750 pages=410 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p410-t750 pages=410 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -18340,10 +18089,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l'action du Gouvernement »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p411-t262 pages=411 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p411-t262 pages=411 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -18361,10 +18109,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 31 862 | Total : équilibre du CR | 31 862 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p411-t538 pages=411 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p411-t538 pages=411 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois › Insufffisance d'autofinancement | Budget Initial 2022 | Ressources › Capacité d'autofinancement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -18377,8 +18124,9 @@ COMPTE DE RÉSULTAT
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p411-t759 pages=411-412 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p411-t759 pages=411-412 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -18396,10 +18144,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p412-t398 pages=412 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p412-t398 pages=412 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -18417,10 +18164,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 448 906 | Total : équilibre du CR | 448 906 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p412-t664 pages=412 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p412-t664 pages=412 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -18436,10 +18182,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 413 -->
 <!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 413 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p413-t150 pages=413 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p413-t150 pages=413 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -18457,10 +18202,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 13 836 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p413-t395 pages=413 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p413-t395 pages=413 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -18477,8 +18221,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p413-t668 pages=413 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p413-t668 pages=413 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18496,10 +18241,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 310 « Conduite et pilotage de la politique de la justice » de la mission « Justice »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p414-t250 pages=414 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p414-t250 pages=414 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -18514,10 +18258,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 1 564 | Total : équilibre du CR | 1 564 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p414-t515 pages=414 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p414-t515 pages=414 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -18531,8 +18274,9 @@ COMPTE DE RÉSULTAT
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p414-t725 pages=414-415 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p414-t725 pages=414-415 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -18552,10 +18296,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p415-t398 pages=415 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p415-t398 pages=415 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -18573,10 +18316,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 67 251 | Total : équilibre du CR | 67 251 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p415-t664 pages=415 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p415-t664 pages=415 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -18592,10 +18334,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 416 -->
 <!-- entete-page: 416 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p416-t150 pages=416 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p416-t150 pages=416 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -18610,10 +18351,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 656 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p416-t395 pages=416 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p416-t395 pages=416 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -18629,8 +18369,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p416-t668 pages=416-417 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p416-t668 pages=416-417 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18657,10 +18398,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 190 « Recherche dans les domaines de l'énergie, du développement et de la mobilité durables » de la mission « Recherche et enseignement supérieur »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p417-t512 pages=417 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p417-t512 pages=417 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -18692,8 +18432,9 @@ COMPTE DE RÉSULTAT
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p418-t361 pages=418 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p418-t361 pages=418 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -18715,10 +18456,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p419-t243 pages=419 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p419-t243 pages=419 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -18736,10 +18476,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 253 393 | Total : équilibre du CR | 253 393 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p419-t508 pages=419 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p419-t508 pages=419 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -18755,10 +18494,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 420 -->
 <!-- entete-page: 420 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p420-t150 pages=420 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p420-t150 pages=420 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -18773,10 +18511,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 40 176 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p420-t395 pages=420 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p420-t395 pages=420 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -18792,8 +18529,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p420-t668 pages=420 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p420-t668 pages=420 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18810,10 +18548,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 159 « Expertise, information géographique et météorologie » de la mission « Écologie, développement et mobilité durables »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p421-t243 pages=421 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p421-t243 pages=421 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -18831,10 +18568,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 194 294 | Total : équilibre du CR | 194 294 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p421-t508 pages=421 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p421-t508 pages=421 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -18850,10 +18586,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 422 -->
 <!-- entete-page: 422 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p422-t150 pages=422 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p422-t150 pages=422 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -18871,10 +18606,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 13 449 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p422-t395 pages=422 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p422-t395 pages=422 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -18890,8 +18624,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p422-t668 pages=422-423 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p422-t668 pages=422-423 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18911,10 +18646,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l'action du Gouvernement »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p423-t362 pages=423 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p423-t362 pages=423 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -18931,10 +18665,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 11 440 | Total : équilibre du CR | 11 440 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p423-t628 pages=423 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p423-t628 pages=423 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -18950,10 +18683,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 424 -->
 <!-- entete-page: 424 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p424-t150 pages=424 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p424-t150 pages=424 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -18968,10 +18700,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 468 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p424-t395 pages=424 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p424-t395 pages=424 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -18987,8 +18718,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p424-t668 pages=424 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p424-t668 pages=424 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19006,10 +18738,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p425-t260 pages=425 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p425-t260 pages=425 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -19026,10 +18757,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 1 988 | Total : équilibre du CR | 1 988 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p425-t525 pages=425 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p425-t525 pages=425 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -19045,10 +18775,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 426 -->
 <!-- entete-page: 426 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p426-t150 pages=426 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p426-t150 pages=426 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -19062,10 +18791,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Total des dépenses Solde budgétaire (excédent) | 1 988 | 1 988 | Total des recettes Solde budgétaire (déficit) | 1 988 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p426-t395 pages=426 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p426-t395 pages=426 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -19078,8 +18806,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p426-t668 pages=426 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p426-t668 pages=426 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19096,10 +18825,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p427-t243 pages=427 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p427-t243 pages=427 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -19117,10 +18845,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 25 488 | Total : équilibre du CR | 25 488 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p427-t508 pages=427 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p427-t508 pages=427 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -19135,10 +18862,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 428 -->
 <!-- entete-page: 428 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p428-t150 pages=428 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p428-t150 pages=428 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -19153,10 +18879,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 814 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p428-t395 pages=428 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p428-t395 pages=428 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -19172,8 +18897,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p428-t668 pages=428-429 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p428-t668 pages=428-429 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19198,10 +18924,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 204 « Prévention, sécurité sanitaire et offre de soins » de la mission « Santé »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p429-t403 pages=429 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p429-t403 pages=429 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -19218,10 +18943,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 128 710 | Total : équilibre du CR | 128 710 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p429-t668 pages=429 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p429-t668 pages=429 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -19236,10 +18960,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 430 -->
 <!-- entete-page: 430 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p430-t150 pages=430 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p430-t150 pages=430 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -19257,10 +18980,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 7 987 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p430-t395 pages=430 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p430-t395 pages=430 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -19276,8 +18998,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p430-t668 pages=430-431 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p430-t668 pages=430-431 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19302,10 +19025,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p431-t440 pages=431 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p431-t440 pages=431 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -19338,10 +19060,9 @@ COMPTE DE RÉSULTAT
 | Augmentation du fonds de roulement | 652 |  |  |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p432-t341 pages=432 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p432-t341 pages=432 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -19356,10 +19077,9 @@ COMPTE DE RÉSULTAT
 |  |  | Total des financements | 4 138 |
 <!-- /tableau -->
 
-##### DÉPENSES DE L'EPST
-
-<!-- tableau id=p432-t594 pages=432 unite="(en milliers d'euros)" -->
-DÉPENSES DE L'EPST
+<!-- tableau id=p432-t594 pages=432 -->
+- **Titre** : DÉPENSES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -19384,10 +19104,9 @@ DÉPENSES DE L'EPST
 <!-- p. 433 -->
 <!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 433 -->
 
-##### RECETTES DE L'EPST
-
-<!-- tableau id=p433-t150 pages=433 unite="(en milliers d'euros)" -->
-RECETTES DE L'EPST
+<!-- tableau id=p433-t150 pages=433 -->
+- **Titre** : RECETTES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Recettes | Budget Initial 2022 |
 | --- | --- |
@@ -19402,10 +19121,9 @@ RECETTES DE L'EPST
 
 Opérateur rattaché au programme 181 « Prévention des risques » de la mission « Écologie, développement et mobilité durables »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p433-t452 pages=433 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p433-t452 pages=433 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -19438,10 +19156,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 3 153 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p434-t341 pages=434 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p434-t341 pages=434 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -19456,10 +19173,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 4 046 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p434-t586 pages=434 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p434-t586 pages=434 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -19478,8 +19194,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p435-t170 pages=435 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p435-t170 pages=435 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19496,10 +19213,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 215 « Conduite et pilotage des politiques de l'agriculture » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p435-t498 pages=435 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p435-t498 pages=435 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -19532,10 +19248,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 103 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p436-t341 pages=436 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p436-t341 pages=436 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -19550,10 +19265,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 103 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p436-t586 pages=436 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p436-t586 pages=436 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -19572,8 +19286,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p437-t170 pages=437 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p437-t170 pages=437 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19588,10 +19303,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 169 « Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation » de la mission « Anciens combattants, mémoire et liens avec la Nation »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p437-t455 pages=437 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p437-t455 pages=437 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -19624,10 +19338,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 10 716 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p438-t341 pages=438 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p438-t341 pages=438 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -19642,10 +19355,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 10 646 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p438-t586 pages=438 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p438-t586 pages=438 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -19665,8 +19377,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p439-t170 pages=439 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p439-t170 pages=439 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19681,10 +19394,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p439-t445 pages=439 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p439-t445 pages=439 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -19717,10 +19429,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 593 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p440-t341 pages=440 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p440-t341 pages=440 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -19735,10 +19446,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 584 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p440-t586 pages=440 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p440-t586 pages=440 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -19757,8 +19467,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p441-t170 pages=441 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p441-t170 pages=441 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19773,10 +19484,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 134 « Développement des entreprises et régulations » de la mission « Économie »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p441-t453 pages=441 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p441-t453 pages=441 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges › Personnel dont contributions employeur au CAS pensions | Budget Initial 2022 › 56 355 1 043 | Produits › Subventions de l'Etat - subventions pour charges de service public - crédits d'intervention (transfert) | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -19805,10 +19515,9 @@ COMPTE DE RÉSULTAT
 | Total Augmentation du fonds de roulement | 43 918 | Total des ressources Diminution du fonds de roulement | 43 918 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p442-t341 pages=442 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p442-t341 pages=442 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -19823,10 +19532,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 37 918 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p442-t586 pages=442 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p442-t586 pages=442 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -19845,8 +19553,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p443-t170 pages=443 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p443-t170 pages=443 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19861,10 +19570,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p443-t471 pages=443 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p443-t471 pages=443 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -19897,10 +19605,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 39 062 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p444-t341 pages=444 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p444-t341 pages=444 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -19914,10 +19621,9 @@ COMPTE DE RÉSULTAT
 | Total des besoins | 125 149 | Total des financements | 125 149 |
 <!-- /tableau -->
 
-##### DÉPENSES DE L'EPST
-
-<!-- tableau id=p444-t594 pages=444 unite="(en milliers d'euros)" -->
-DÉPENSES DE L'EPST
+<!-- tableau id=p444-t594 pages=444 -->
+- **Titre** : DÉPENSES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -19940,10 +19646,9 @@ DÉPENSES DE L'EPST
 <!-- p. 445 -->
 <!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 445 -->
 
-##### RECETTES DE L'EPST
-
-<!-- tableau id=p445-t150 pages=445 unite="(en milliers d'euros)" -->
-RECETTES DE L'EPST
+<!-- tableau id=p445-t150 pages=445 -->
+- **Titre** : RECETTES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Recettes | Budget Initial 2022 |
 | --- | --- |
@@ -19958,10 +19663,9 @@ RECETTES DE L'EPST
 
 Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p445-t452 pages=445 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p445-t452 pages=445 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -19993,10 +19697,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 2 946 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p446-t341 pages=446 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p446-t341 pages=446 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -20011,10 +19714,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 28 917 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p446-t586 pages=446 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p446-t586 pages=446 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -20033,8 +19735,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p447-t170 pages=447 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p447-t170 pages=447 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20049,10 +19752,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p447-t455 pages=447 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p447-t455 pages=447 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -20085,10 +19787,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 19 589 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p448-t341 pages=448 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p448-t341 pages=448 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -20102,10 +19803,9 @@ COMPTE DE RÉSULTAT
 | Total des besoins | 8 739 | Total des financements | 8 739 |
 <!-- /tableau -->
 
-##### DÉPENSES DE L'EPST
-
-<!-- tableau id=p448-t594 pages=448 unite="(en milliers d'euros)" -->
-DÉPENSES DE L'EPST
+<!-- tableau id=p448-t594 pages=448 -->
+- **Titre** : DÉPENSES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -20130,10 +19830,9 @@ DÉPENSES DE L'EPST
 <!-- p. 449 -->
 <!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 449 -->
 
-##### RECETTES DE L'EPST
-
-<!-- tableau id=p449-t150 pages=449 unite="(en milliers d'euros)" -->
-RECETTES DE L'EPST
+<!-- tableau id=p449-t150 pages=449 -->
+- **Titre** : RECETTES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Recettes | Budget Initial 2022 |
 | --- | --- |
@@ -20148,10 +19847,9 @@ RECETTES DE L'EPST
 
 Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeunesse et vie associative »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p449-t452 pages=449 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p449-t452 pages=449 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -20184,10 +19882,9 @@ COMPTE DE RÉSULTAT
 | Augmentation du fonds de roulement | 2 037 |  |  |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p450-t341 pages=450 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p450-t341 pages=450 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -20205,10 +19902,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 389 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p450-t586 pages=450 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p450-t586 pages=450 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -20227,8 +19923,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p451-t170 pages=451 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p451-t170 pages=451 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20255,10 +19952,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p452-t243 pages=452 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p452-t243 pages=452 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -20276,10 +19972,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 1 078 607 | Total : équilibre du CR | 1 078 607 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p452-t508 pages=452 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p452-t508 pages=452 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -20295,10 +19990,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 453 -->
 <!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 453 -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p453-t150 pages=453 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p453-t150 pages=453 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -20313,10 +20007,9 @@ COMPTE DE RÉSULTAT
 |  |  | Total des financements | 182 364 |
 <!-- /tableau -->
 
-##### DÉPENSES DE L'EPST
-
-<!-- tableau id=p453-t404 pages=453 unite="(en milliers d'euros)" -->
-DÉPENSES DE L'EPST
+<!-- tableau id=p453-t404 pages=453 -->
+- **Titre** : DÉPENSES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -20336,10 +20029,9 @@ DÉPENSES DE L'EPST
 | Total des dépenses | 1 104 723 | 1 125 483 |
 <!-- /tableau -->
 
-##### RECETTES DE L'EPST
-
-<!-- tableau id=p453-t668 pages=453 unite="(en milliers d'euros)" -->
-RECETTES DE L'EPST
+<!-- tableau id=p453-t668 pages=453 -->
+- **Titre** : RECETTES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Recettes | Budget Initial 2022 |
 | --- | --- |
@@ -20357,10 +20049,9 @@ RECETTES DE L'EPST
 
 Opérateur rattaché au programme 148 « Fonction publique » de la mission « Transformation et fonction publiques »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p454-t284 pages=454 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p454-t284 pages=454 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -20378,10 +20069,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 46 113 | Total : équilibre du CR | 46 113 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p454-t550 pages=454 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p454-t550 pages=454 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -20397,10 +20087,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 455 -->
 <!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 455 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p455-t150 pages=455 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p455-t150 pages=455 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -20415,10 +20104,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) |  | 184 |  |  |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p455-t393 pages=455 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p455-t393 pages=455 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -20434,8 +20122,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p455-t638 pages=455 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p455-t638 pages=455 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20456,10 +20145,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 185 « Diplomatie culturelle et d'influence » de la mission « Action extérieure de l'État »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p456-t274 pages=456 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p456-t274 pages=456 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -20477,10 +20165,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 40 874 | Total : équilibre du CR | 40 874 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p456-t539 pages=456 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p456-t539 pages=456 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -20495,10 +20182,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 457 -->
 <!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 457 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p457-t150 pages=457 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p457-t150 pages=457 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -20516,10 +20202,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 4 165 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p457-t395 pages=457 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p457-t395 pages=457 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -20535,8 +20220,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p457-t668 pages=457 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p457-t668 pages=457 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20553,10 +20239,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 155 « Conception, gestion et évaluation des politiques de l'emploi et du travail » de la mission « Travail et emploi »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p458-t233 pages=458 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p458-t233 pages=458 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -20574,10 +20259,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 16 469 | Total : équilibre du CR | 16 469 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p458-t498 pages=458 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p458-t498 pages=458 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -20592,10 +20276,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 459 -->
 <!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 459 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p459-t150 pages=459 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p459-t150 pages=459 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -20610,10 +20293,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 211 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p459-t395 pages=459 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p459-t395 pages=459 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -20629,8 +20311,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p459-t668 pages=459 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p459-t668 pages=459 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20645,10 +20328,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p460-t243 pages=460 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p460-t243 pages=460 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -20666,10 +20348,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 21 553 | Total : équilibre du CR | 21 553 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p460-t508 pages=460 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p460-t508 pages=460 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -20685,10 +20366,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 461 -->
 <!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 461 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p461-t150 pages=461 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p461-t150 pages=461 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -20703,10 +20383,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 405 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p461-t395 pages=461 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p461-t395 pages=461 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -20722,8 +20401,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p461-t668 pages=461 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p461-t668 pages=461 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20741,10 +20421,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p462-t262 pages=462 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p462-t262 pages=462 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -20762,10 +20441,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 16 718 | Total : équilibre du CR | 16 718 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p462-t528 pages=462 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p462-t528 pages=462 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -20780,10 +20458,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 463 -->
 <!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 463 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p463-t150 pages=463 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p463-t150 pages=463 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -20801,10 +20478,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 523 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p463-t395 pages=463 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p463-t395 pages=463 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -20821,8 +20497,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p463-t668 pages=463 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p463-t668 pages=463 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20837,10 +20514,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 148 « Fonction publique » de la mission « Transformation et fonction publiques »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p464-t233 pages=464 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p464-t233 pages=464 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -20858,10 +20534,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 47 527 | Total : équilibre du CR | 47 527 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p464-t498 pages=464 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p464-t498 pages=464 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -20876,10 +20551,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 465 -->
 <!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 465 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p465-t150 pages=465 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p465-t150 pages=465 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -20894,10 +20568,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 3 526 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p465-t395 pages=465 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p465-t395 pages=465 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -20913,8 +20586,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p465-t668 pages=465 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p465-t668 pages=465 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20931,10 +20605,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p466-t243 pages=466 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p466-t243 pages=466 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -20951,10 +20624,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 267 533 | Total : équilibre du CR | 267 533 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p466-t508 pages=466 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p466-t508 pages=466 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -20970,10 +20642,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 467 -->
 <!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 467 -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p467-t150 pages=467 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p467-t150 pages=467 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -20988,10 +20659,9 @@ COMPTE DE RÉSULTAT
 |  |  | Total des financements | 29 126 |
 <!-- /tableau -->
 
-##### DÉPENSES DE L'EPST
-
-<!-- tableau id=p467-t404 pages=467 unite="(en milliers d'euros)" -->
-DÉPENSES DE L'EPST
+<!-- tableau id=p467-t404 pages=467 -->
+- **Titre** : DÉPENSES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -21013,10 +20683,9 @@ DÉPENSES DE L'EPST
 | Total des dépenses | 274 482 | 279 560 |
 <!-- /tableau -->
 
-##### RECETTES DE L'EPST
-
-<!-- tableau id=p467-t668 pages=467 unite="(en milliers d'euros)" -->
-RECETTES DE L'EPST
+<!-- tableau id=p467-t668 pages=467 -->
+- **Titre** : RECETTES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Recettes | Budget Initial 2022 |
 | --- | --- |
@@ -21034,10 +20703,9 @@ RECETTES DE L'EPST
 
 Opérateur rattaché au programme 190 « Recherche dans les domaines de l'énergie, du développement et de la mobilité durables » de la mission « Recherche et enseignement supérieur »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p468-t294 pages=468 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p468-t294 pages=468 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -21055,10 +20723,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 305 565 | Total : équilibre du CR | 305 565 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p468-t560 pages=468 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p468-t560 pages=468 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -21074,10 +20741,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 469 -->
 <!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 469 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p469-t150 pages=469 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p469-t150 pages=469 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -21092,10 +20758,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 579 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p469-t395 pages=469 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p469-t395 pages=469 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -21111,8 +20776,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p469-t654 pages=469-470 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p469-t654 pages=469-470 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21138,10 +20804,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p470-t430 pages=470 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p470-t430 pages=470 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -21174,10 +20839,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 367 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p471-t341 pages=471 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p471-t341 pages=471 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -21195,10 +20859,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 13 096 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p471-t586 pages=471 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p471-t586 pages=471 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -21217,8 +20880,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p472-t170 pages=472 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p472-t170 pages=472 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21233,10 +20897,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 138 « Emploi outre-mer » de la mission « Outre-mer »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p472-t445 pages=472 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p472-t445 pages=472 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -21269,10 +20932,9 @@ COMPTE DE RÉSULTAT
 | Augmentation du fonds de roulement | 4 879 |  |  |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p473-t341 pages=473 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p473-t341 pages=473 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -21287,10 +20949,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) |  | 5 305 |  |  |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p473-t586 pages=473 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p473-t586 pages=473 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -21309,8 +20970,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p474-t170 pages=474 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p474-t170 pages=474 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21324,10 +20986,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p474-t441 pages=474 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p474-t441 pages=474 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -21362,8 +21023,9 @@ COMPTE DE RÉSULTAT
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p475-t361 pages=475 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p475-t361 pages=475 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -21374,10 +21036,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 159 « Expertise, information géographique et météorologie » de la mission « Écologie, développement et mobilité durables »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p475-t580 pages=475 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p475-t580 pages=475 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -21410,10 +21071,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 900 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p476-t341 pages=476 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p476-t341 pages=476 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -21428,10 +21088,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 900 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p476-t586 pages=476 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p476-t586 pages=476 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -21450,8 +21109,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p477-t170 pages=477 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p477-t170 pages=477 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21471,10 +21131,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeunesse et vie associative »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p477-t512 pages=477 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p477-t512 pages=477 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -21506,10 +21165,9 @@ COMPTE DE RÉSULTAT
 | Total Augmentation du fonds de roulement | 137 | Total des ressources Diminution du fonds de roulement | 137 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p478-t341 pages=478 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p478-t341 pages=478 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -21523,10 +21181,9 @@ AUTORISATIONS BUDGÉTAIRES
 | Total des dépenses Solde budgétaire (excédent) | 3 089 | 3 373 | Total des recettes Solde budgétaire (déficit) | 3 373 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p478-t586 pages=478 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p478-t586 pages=478 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins › Solde budgétaire (déficit) › Remboursements d'emprunts (capital), nouveaux prêts (capital), dépôts et cautionnements | Budget Initial 2022 | Financement › Solde budgétaire (excédent) › Nouveaux emprunts (capital), remboursements de prêts (capital), dépôts et cautionnements | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -21543,8 +21200,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p479-t170 pages=479 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p479-t170 pages=479 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21559,10 +21217,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p479-t453 pages=479 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p479-t453 pages=479 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -21595,10 +21252,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 1 391 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p480-t341 pages=480 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p480-t341 pages=480 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -21613,10 +21269,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 391 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p480-t586 pages=480 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p480-t586 pages=480 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -21635,8 +21290,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p481-t170 pages=481 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p481-t170 pages=481 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21652,10 +21308,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p481-t466 pages=481 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p481-t466 pages=481 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -21688,10 +21343,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 8 669 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p482-t341 pages=482 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p482-t341 pages=482 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -21706,10 +21360,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 7 644 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p482-t586 pages=482 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p482-t586 pages=482 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -21729,8 +21382,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p483-t170 pages=483 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p483-t170 pages=483 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21746,10 +21400,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 212 « Soutien de la politique de la défense » de la mission « Défense »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p483-t458 pages=483 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p483-t458 pages=483 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -21782,10 +21435,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 8 380 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p484-t341 pages=484 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p484-t341 pages=484 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -21800,10 +21452,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 9 180 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p484-t586 pages=484 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p484-t586 pages=484 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -21823,8 +21474,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p485-t170 pages=485 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p485-t170 pages=485 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21839,10 +21491,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 212 « Soutien de la politique de la défense » de la mission « Défense »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p485-t453 pages=485 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p485-t453 pages=485 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -21872,10 +21523,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 4 922 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p486-t341 pages=486 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p486-t341 pages=486 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -21893,10 +21543,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 4 922 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p486-t586 pages=486 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p486-t586 pages=486 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -21916,8 +21565,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p487-t170 pages=487 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p487-t170 pages=487 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21953,10 +21603,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p488-t233 pages=488 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p488-t233 pages=488 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -21967,10 +21616,9 @@ COMPTE DE RÉSULTAT
 | Total des charges Résultat : bénéfice Total : équilibre du CR |  | Total des produits Résultat : perte Total : équilibre du CR |  |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p488-t498 pages=488 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p488-t498 pages=488 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -21984,8 +21632,9 @@ COMPTE DE RÉSULTAT
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p488-t709 pages=488 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p488-t709 pages=488 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -22000,10 +21649,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p489-t250 pages=489 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p489-t250 pages=489 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -22021,10 +21669,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 229 792 | Total : équilibre du CR | 229 792 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p489-t515 pages=489 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p489-t515 pages=489 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -22040,10 +21687,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 490 -->
 <!-- entete-page: 490 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p490-t150 pages=490 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p490-t150 pages=490 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22061,10 +21707,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 64 387 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p490-t395 pages=490 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p490-t395 pages=490 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -22080,8 +21725,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p490-t668 pages=490 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p490-t668 pages=490 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22100,10 +21746,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p491-t274 pages=491 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p491-t274 pages=491 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -22121,10 +21766,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 7 655 | Total : équilibre du CR | 7 655 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p491-t539 pages=491 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p491-t539 pages=491 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -22140,10 +21784,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 492 -->
 <!-- entete-page: 492 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p492-t150 pages=492 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p492-t150 pages=492 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22158,10 +21801,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 3 410 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p492-t395 pages=492 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p492-t395 pages=492 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -22177,8 +21819,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p492-t654 pages=492 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p492-t654 pages=492 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22198,10 +21841,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p493-t262 pages=493 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p493-t262 pages=493 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -22219,10 +21861,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 1 300 | Total : équilibre du CR | 1 300 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p493-t528 pages=493 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p493-t528 pages=493 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -22238,10 +21879,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 494 -->
 <!-- entete-page: 494 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p494-t150 pages=494 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p494-t150 pages=494 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22256,10 +21896,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 20 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p494-t395 pages=494 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p494-t395 pages=494 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -22275,8 +21914,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p494-t668 pages=494 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p494-t668 pages=494 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22295,10 +21935,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 212 « Soutien de la politique de la défense » de la mission « Défense »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p495-t262 pages=495 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p495-t262 pages=495 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -22316,10 +21955,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 17 878 | Total : équilibre du CR | 17 878 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p495-t528 pages=495 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p495-t528 pages=495 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -22335,10 +21973,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 496 -->
 <!-- entete-page: 496 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p496-t150 pages=496 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p496-t150 pages=496 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22353,10 +21990,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 35 637 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p496-t395 pages=496 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p496-t395 pages=496 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -22373,8 +22009,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p496-t668 pages=496-497 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p496-t668 pages=496-497 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22402,10 +22039,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p497-t443 pages=497 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p497-t443 pages=497 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -22438,10 +22074,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 6 605 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p498-t341 pages=498 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p498-t341 pages=498 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22456,10 +22091,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 6 605 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p498-t586 pages=498 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p498-t586 pages=498 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -22478,8 +22112,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p499-t170 pages=499 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p499-t170 pages=499 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22495,10 +22130,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p499-t476 pages=499 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p499-t476 pages=499 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -22530,10 +22164,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 970 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p500-t341 pages=500 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p500-t341 pages=500 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22548,10 +22181,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 970 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p500-t586 pages=500 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p500-t586 pages=500 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -22570,8 +22202,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p501-t170 pages=501 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p501-t170 pages=501 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22587,10 +22220,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p501-t458 pages=501 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p501-t458 pages=501 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -22623,10 +22255,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 26 641 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p502-t341 pages=502 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p502-t341 pages=502 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22644,10 +22275,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 27 022 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p502-t586 pages=502 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p502-t586 pages=502 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -22666,8 +22296,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p503-t170 pages=503 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p503-t170 pages=503 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22684,10 +22315,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l'action du Gouvernement »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p503-t504 pages=503 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p503-t504 pages=503 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -22718,10 +22348,9 @@ COMPTE DE RÉSULTAT
 | Total Augmentation du fonds de roulement | 114 | Total des ressources Diminution du fonds de roulement | 114 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p504-t341 pages=504 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p504-t341 pages=504 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22736,10 +22365,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 437 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p504-t586 pages=504 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p504-t586 pages=504 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -22758,8 +22386,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p505-t170 pages=505 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p505-t170 pages=505 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22773,10 +22402,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 104 « Intégration et accès à la nationalité française » de la mission « Immigration, asile et intégration »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p505-t431 pages=505 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p505-t431 pages=505 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -22809,10 +22437,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 259 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p506-t341 pages=506 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p506-t341 pages=506 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22827,10 +22454,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 259 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p506-t586 pages=506 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p506-t586 pages=506 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -22850,8 +22476,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p507-t170 pages=507 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p507-t170 pages=507 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22867,10 +22494,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 303 « Immigration et asile » de la mission « Immigration, asile et intégration »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p507-t466 pages=507 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p507-t466 pages=507 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -22901,10 +22527,9 @@ COMPTE DE RÉSULTAT
 | Total Augmentation du fonds de roulement | 2 615 | Total des ressources Diminution du fonds de roulement | 2 615 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p508-t341 pages=508 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p508-t341 pages=508 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22919,10 +22544,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 615 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p508-t586 pages=508 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p508-t586 pages=508 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -22941,8 +22565,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p509-t170 pages=509 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p509-t170 pages=509 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22956,10 +22581,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 169 « Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation » de la mission « Anciens combattants, mémoire et liens avec la Nation »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p509-t441 pages=509 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p509-t441 pages=509 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -22992,10 +22616,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 5 693 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p510-t341 pages=510 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p510-t341 pages=510 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23013,10 +22636,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 5 693 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p510-t586 pages=510 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p510-t586 pages=510 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -23036,8 +22658,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p511-t170 pages=511 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p511-t170 pages=511 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23054,10 +22677,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p511-t480 pages=511 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p511-t480 pages=511 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -23090,10 +22712,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 18 714 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p512-t341 pages=512 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p512-t341 pages=512 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23108,10 +22729,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 30 987 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p512-t586 pages=512 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p512-t586 pages=512 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -23130,8 +22750,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p513-t170 pages=513 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p513-t170 pages=513 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23145,10 +22766,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p513-t457 pages=513 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p513-t457 pages=513 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -23183,8 +22803,9 @@ COMPTE DE RÉSULTAT
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p514-t361 pages=514 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p514-t361 pages=514 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -23195,10 +22816,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 214 « Soutien de la politique de l'éducation nationale » de la mission « Enseignement scolaire »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p514-t580 pages=514 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p514-t580 pages=514 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -23231,10 +22851,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 1 534 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p515-t341 pages=515 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p515-t341 pages=515 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23249,10 +22868,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 784 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p515-t586 pages=515 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p515-t586 pages=515 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -23271,8 +22889,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p516-t170 pages=516 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p516-t170 pages=516 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23288,10 +22907,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p516-t490 pages=516 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p516-t490 pages=516 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -23324,10 +22942,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 2 227 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p517-t341 pages=517 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p517-t341 pages=517 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23342,10 +22959,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 509 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p517-t586 pages=517 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p517-t586 pages=517 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -23365,8 +22981,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p518-t170 pages=518 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p518-t170 pages=518 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23382,10 +22999,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p518-t458 pages=518 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p518-t458 pages=518 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -23418,10 +23034,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 3 878 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p519-t341 pages=519 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p519-t341 pages=519 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23436,10 +23051,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 4 028 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p519-t586 pages=519 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p519-t586 pages=519 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -23459,8 +23073,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p520-t170 pages=520 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p520-t170 pages=520 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23476,10 +23091,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p520-t466 pages=520 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p520-t466 pages=520 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -23512,10 +23126,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 26 982 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p521-t341 pages=521 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p521-t341 pages=521 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23533,10 +23146,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 24 754 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p521-t586 pages=521 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p521-t586 pages=521 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -23556,8 +23168,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p522-t170 pages=522 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p522-t170 pages=522 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23574,10 +23187,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 224 « Soutien aux politiques du ministère de la culture » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p522-t488 pages=522 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p522-t488 pages=522 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -23608,10 +23220,9 @@ COMPTE DE RÉSULTAT
 | Total Augmentation du fonds de roulement | 883 | Total des ressources Diminution du fonds de roulement | 883 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p523-t341 pages=523 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p523-t341 pages=523 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23626,10 +23237,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 883 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p523-t586 pages=523 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p523-t586 pages=523 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -23649,8 +23259,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p524-t170 pages=524 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p524-t170 pages=524 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23665,10 +23276,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p524-t445 pages=524 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p524-t445 pages=524 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -23701,10 +23311,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 1 696 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p525-t341 pages=525 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p525-t341 pages=525 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23722,10 +23331,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 102 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p525-t586 pages=525 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p525-t586 pages=525 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -23744,8 +23352,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p526-t170 pages=526 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p526-t170 pages=526 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23762,10 +23371,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 102 « Accès et retour à l'emploi » de la mission « Travail et emploi »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p526-t520 pages=526 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p526-t520 pages=526 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -23799,8 +23407,9 @@ COMPTE DE RÉSULTAT
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p527-t361 pages=527 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p527-t361 pages=527 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -23811,10 +23420,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 214 « Soutien de la politique de l'éducation nationale » de la mission « Enseignement scolaire »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p527-t580 pages=527 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p527-t580 pages=527 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -23847,10 +23455,9 @@ COMPTE DE RÉSULTAT
 | Augmentation du fonds de roulement | 904 |  |  |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p528-t341 pages=528 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p528-t341 pages=528 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23868,10 +23475,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 283 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p528-t586 pages=528 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p528-t586 pages=528 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -23891,8 +23497,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p529-t170 pages=529 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p529-t170 pages=529 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23907,10 +23514,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 231 « Vie étudiante » de la mission « Recherche et enseignement supérieur »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p529-t469 pages=529 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p529-t469 pages=529 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -23943,10 +23549,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 73 356 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p530-t341 pages=530 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p530-t341 pages=530 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23964,10 +23569,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 100 832 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p530-t586 pages=530 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p530-t586 pages=530 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -23986,8 +23590,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p531-t170 pages=531 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p531-t170 pages=531 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -24002,10 +23607,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p531-t453 pages=531 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p531-t453 pages=531 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -24040,8 +23644,9 @@ COMPTE DE RÉSULTAT
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p532-t361 pages=532 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p532-t361 pages=532 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -24053,10 +23658,9 @@ Total
 
 Opérateur rattaché au programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilité durables »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p532-t580 pages=532 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p532-t580 pages=532 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -24086,10 +23690,9 @@ COMPTE DE RÉSULTAT
 | Augmentation du fonds de roulement | 3 235 436 |  |  |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p533-t341 pages=533 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p533-t341 pages=533 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -24104,10 +23707,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 3 670 844 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p533-t586 pages=533 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p533-t586 pages=533 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -24126,8 +23728,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p534-t170 pages=534 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p534-t170 pages=534 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -24152,10 +23755,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 212 « Soutien de la politique de la défense » de la mission « Défense »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p535-t233 pages=535 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p535-t233 pages=535 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -24173,10 +23775,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 63 574 | Total : équilibre du CR | 63 574 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p535-t498 pages=535 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p535-t498 pages=535 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -24192,10 +23793,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 536 -->
 <!-- entete-page: 536 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p536-t150 pages=536 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p536-t150 pages=536 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -24210,10 +23810,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 4 738 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p536-t395 pages=536 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p536-t395 pages=536 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -24230,8 +23829,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p536-t654 pages=536-537 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p536-t654 pages=536-537 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -24252,10 +23852,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 350 « Jeux olympiques et paralympiques 2024 » de la mission « Sport, jeunesse et vie associative »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p537-t384 pages=537 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p537-t384 pages=537 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -24270,10 +23869,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 530 031 | Total : équilibre du CR | 530 031 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p537-t649 pages=537 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p537-t649 pages=537 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -24290,8 +23888,9 @@ COMPTE DE RÉSULTAT
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p538-t170 pages=538 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p538-t170 pages=538 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -24306,10 +23905,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p538-t444 pages=538 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p538-t444 pages=538 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -24342,10 +23940,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 1 422 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p539-t341 pages=539 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p539-t341 pages=539 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -24360,10 +23957,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 422 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p539-t586 pages=539 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p539-t586 pages=539 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -24383,8 +23979,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p540-t170 pages=540 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p540-t170 pages=540 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -24398,10 +23995,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p540-t439 pages=540 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p540-t439 pages=540 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -24434,10 +24030,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 1 269 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p541-t341 pages=541 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p541-t341 pages=541 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -24452,10 +24047,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 599 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p541-t586 pages=541 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p541-t586 pages=541 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -24474,8 +24068,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p542-t170 pages=542 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p542-t170 pages=542 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -24490,10 +24085,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p542-t445 pages=542 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p542-t445 pages=542 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -24526,10 +24120,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 2 988 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p543-t341 pages=543 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p543-t341 pages=543 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -24544,10 +24137,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 698 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p543-t586 pages=543 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p543-t586 pages=543 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -24567,8 +24159,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p544-t170 pages=544 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p544-t170 pages=544 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -24585,10 +24178,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p544-t496 pages=544 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p544-t496 pages=544 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -24621,10 +24213,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 21 606 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p545-t341 pages=545 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p545-t341 pages=545 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -24639,10 +24230,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 21 606 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p545-t586 pages=545 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p545-t586 pages=545 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -24661,8 +24251,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p546-t170 pages=546 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p546-t170 pages=546 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -24678,10 +24269,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p546-t474 pages=546 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p546-t474 pages=546 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -24714,10 +24304,9 @@ COMPTE DE RÉSULTAT
 |  |  | Diminution du fonds de roulement | 425 030 |
 <!-- /tableau -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p547-t341 pages=547 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p547-t341 pages=547 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -24735,10 +24324,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 005 469 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p547-t586 pages=547 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p547-t586 pages=547 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -24758,8 +24346,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p548-t170 pages=548 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p548-t170 pages=548 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -24790,10 +24379,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilité durables »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p549-t233 pages=549 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p549-t233 pages=549 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -24811,10 +24399,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 602 361 | Total : équilibre du CR | 602 361 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p549-t498 pages=549 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p549-t498 pages=549 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -24830,10 +24417,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 550 -->
 <!-- entete-page: 550 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p550-t150 pages=550 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p550-t150 pages=550 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -24851,10 +24437,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 15 015 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p550-t395 pages=550 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p550-t395 pages=550 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -24871,8 +24456,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p550-t668 pages=550 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p550-t668 pages=550 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -24889,10 +24475,9 @@ Avertissement : les dépenses 2022 présentées par destination n'incluent pas
 
 Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p551-t233 pages=551 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p551-t233 pages=551 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2022 | Produits | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -24910,10 +24495,9 @@ COMPTE DE RÉSULTAT
 | Total : équilibre du CR | 163 198 | Total : équilibre du CR | 163 198 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p551-t498 pages=551 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p551-t498 pages=551 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget Initial 2022 | Ressources | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -24929,10 +24513,9 @@ COMPTE DE RÉSULTAT
 <!-- p. 552 -->
 <!-- entete-page: 552 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p552-t150 pages=552 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p552-t150 pages=552 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -24950,10 +24533,9 @@ AUTORISATIONS BUDGÉTAIRES
 |  |  |  | Solde budgétaire (déficit) | 3 429 |
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p552-t395 pages=552 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p552-t395 pages=552 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2022 | Financement | Budget Initial 2022 |
 | --- | --- | --- | --- |
@@ -24969,8 +24551,9 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p552-t668 pages=552 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p552-t668 pages=552 -->
+- **Titre** : Avertissement : les dépenses 2022 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

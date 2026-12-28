@@ -34,7 +34,7 @@ errata: []
 <!-- p. 2 -->
 
 <!-- tableau id=p002-t173 pages=2 -->
-SOMMAIRE I
+- **Titre** : SOMMAIRE I
 
 |  | Pages | Réponses |
 | --- | --- | --- |
@@ -62,7 +62,7 @@ SOMMAIRE I
 <!-- p. 3 -->
 
 <!-- tableau id=p003-t173 pages=3 -->
-COUR DES COMPTES II
+- **Titre** : COUR DES COMPTES II
 
 |  | Pages | Réponses |
 | --- | --- | --- |
@@ -92,7 +92,7 @@ COUR DES COMPTES II
 <!-- p. 4 -->
 
 <!-- tableau id=p004-t173 pages=4 -->
-SOMMAIRE III
+- **Titre** : SOMMAIRE III
 
 |  | Pages | Réponses |
 | --- | --- | --- |
@@ -124,7 +124,7 @@ SOMMAIRE III
 <!-- p. 5 -->
 
 <!-- tableau id=p005-t173 pages=5 -->
-COUR DES COMPTES IV
+- **Titre** : COUR DES COMPTES IV
 
 |  | Pages | Réponses |
 | --- | --- | --- |
@@ -153,7 +153,7 @@ COUR DES COMPTES IV
 <!-- p. 6 -->
 
 <!-- tableau id=p006-t173 pages=6 -->
-SOMMAIRE V
+- **Titre** : SOMMAIRE V
 
 |  | Pages | Réponses |
 | --- | --- | --- |
@@ -182,7 +182,7 @@ SOMMAIRE V
 <!-- p. 7 -->
 
 <!-- tableau id=p007-t173 pages=7 -->
-COUR DES COMPTES VI
+- **Titre** : COUR DES COMPTES VI
 
 |  | Pages | Réponses |
 | --- | --- | --- |
@@ -213,7 +213,7 @@ COUR DES COMPTES VI
 <!-- p. 8 -->
 
 <!-- tableau id=p008-t173 pages=8 -->
-SOMMAIRE VII
+- **Titre** : SOMMAIRE VII
 
 |  | Pages | Réponses |
 | --- | --- | --- |
@@ -242,7 +242,7 @@ SOMMAIRE VII
 <!-- p. 9 -->
 
 <!-- tableau id=p009-t173 pages=9 -->
-COUR DES COMPTES VIII
+- **Titre** : COUR DES COMPTES VIII
 
 |  | Pages | Réponses |
 | --- | --- | --- |
@@ -272,7 +272,7 @@ COUR DES COMPTES VIII
 <!-- p. 10 -->
 
 <!-- tableau id=p010-t173 pages=10 -->
-SOMMAIRE IX
+- **Titre** : SOMMAIRE IX
 
 |  | Pages | Réponses |
 | --- | --- | --- |
@@ -457,7 +457,7 @@ Ecarts entre les objectifs prévisionnels d’économies et les économies
 réelles estimées (tous régimes)
 
 <!-- tableau id=p020-t212 pages=20 -->
-M€
+- **Titre** : M€
 
 | Mesures | Economies prévues en 2004 pour 2005 | Economies réelles estimées début 2006 |
 | --- | --- | --- |
@@ -466,10 +466,9 @@ M€
 | ›› Renforcement du contrôle des IJ | 320 M€ | 721 M€ |
 | › Total | 2 868 M€ | 1 671 M€ |
 
-* Ce chiffrage inclut une économie de 60 M€ sur le médicament à l’hôpital.
+- **Note** : * Ce chiffrage inclut une économie de 60 M€ sur le médicament à l’hôpital.
+- **Source** : DSS et CNAMTS
 <!-- /tableau -->
-
-Source :    DSS et CNAMTS
 
 Le rendement de la contribution forfaitaire 1 € a été surestimé car les plafonds n’étaient pas connus au moment de la construction de l’objectif 9 . La politique du médicament n’a pas eu le rendement escompté, pour des raisons qui seront évoquées ci-dessous.
 
@@ -493,7 +492,7 @@ Les dépenses de soins de ville du régime général augmentent de 3,2 % en 2005
 Contribution des principaux postes à la croissance des dépenses en 2005
 
 <!-- tableau id=p021-t382 pages=21 -->
-Md€ et %
+- **Titre** : Md€ et %
 
 | Poste de dépenses | Montant | Taux de croissance en 2005 | Contribution à la croissance des soins de ville |
 | --- | --- | --- | --- |
@@ -501,9 +500,9 @@ Md€ et %
 | › Indemnités journalières | 7,3 Md€ | -1 % | -4,8 % |
 | ›› Honoraires des spécialistes | 7,2 Md€ | 2,2 % | 10,1 % |
 | ›› Honoraires des généralistes | 4,6 Md€ | 1,8 % | 5,1 % |
-<!-- /tableau -->
 
-Source :   DSS
+- **Source** : DSS
+<!-- /tableau -->
 
 a)  Les dépenses de médicaments
 
@@ -559,16 +558,16 @@ Evolution comparée des dépenses d’IDEL, des masseurs-kinésithérapeutes (MK
 moyen
 
 <!-- tableau id=p024-t224 pages=24 -->
-%
+- **Titre** : %
 
 | Période | IDEL › en valeur | IDEL › dont volume | MK › en valeur | MK › dont volume | Médecins et dentistes › en valeur | Médecins et dentistes › dont volume |
 | --- | --- | --- | --- | --- | --- | --- |
 | De 1982 à 1991 | 14,34 | 10,64 | 11,14 | 7,66 | 13,69 | 8,00 |
 | De 1991 à 2001 | 4,27 | 3,47 | 4,66 | 3,44 | 3,50 | 2,45 |
 | De 2001 à 2004 | 8,09 | 3,95 | 6,06 | 4,82 | 4,11 | 1,24 |
-<!-- /tableau -->
 
-Source :  Tableau réalisé par la Cour des comptes à partir des données du SNIR-PS.
+- **Source** : Tableau réalisé par la Cour des comptes à partir des données du SNIR-PS.
+<!-- /tableau -->
 
 Avec la convention de 2002 marquée par de très fortes revalorisations tarifaires, le dispositif de maîtrise des dépenses élaboré à partir de 1992 a été vidé de son contenu et peu ou pas appliqué. Quant à la redéfinition du rôle des IDEL dans le système de soins, elle n’a pas abouti pour l’instant et constitue l’enjeu de la future convention de 2007.
 
@@ -911,16 +910,16 @@ La DSI qui a remplacé le PSI a été paradoxalement introduite par le syndicat 
 L’application du dispositif demeure pour l’instant marginale comme le montrent les chiffres ci-dessous, en complet décalage par rapport aux évaluations initiales28.
 
 <!-- tableau id=p036-t414 pages=36 -->
-Evolution des actes infirmiers par lettre clé
+- **Titre** : Evolution des actes infirmiers par lettre clé
 
 | Actes (en milliers) | 2000 | 2001 | 2002 | 2003 | 2004 |
 | --- | --- | --- | --- | --- | --- |
 | AMI | 134 217 | 178 962 | 196 883 | 215 100 | 232 012 |
 | AIS | 139 702 | 138 441 | 140 876 | 134 850 | 135 362 |
 | DSI |  |  |  | 175 | 368 |
-<!-- /tableau -->
 
-Source :   SNIR-PS
+- **Source** : SNIR-PS
+<!-- /tableau -->
 
 Les difficultés de mise en place du dispositif et son échec actuel tiennent essentiellement à l’hostilité qu’il a déclenchée dans la profession ainsi que dans le corps médical. La logique du dispositif n’a été en effet acceptée ni par la profession qui souhaitait conserver son activité de nursing ni par le corps médical qui y voyait un alourdissement de ses
 
@@ -1072,7 +1071,7 @@ En revanche, par rapport au montant du dépassement estimé en septembre 2005 et
 Ventilation des objectifs fixés et des réalisations estimées par secteur
 
 <!-- tableau id=p043-t306 pages=43 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  | Objectifs 2005 | Réalisé 2005 | Ecart à l’objectif | Rebasage en LFSS 2006 | Risque sur l’objectif 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -1091,9 +1090,9 @@ En millions d’euros
 | OQN (psychiatrie et soins de suite) | 1 587 | 1722 |  |  |  |
 | Autres (USLD et convention |  | Intégré dans |  |  |  |
 | internationales) | 270 | les 3 lignes ci-dessus |  |  |  |
-<!-- /tableau -->
 
-Source :   Tableau simplifié réalisé par la Cour à partir des tableaux de la DSS
+- **Source** : Tableau simplifié réalisé par la Cour à partir des tableaux de la DSS
+<!-- /tableau -->
 
 homogènes avec les chiffres de la CCSS.
 
@@ -1194,7 +1193,7 @@ Le premier résulte mécaniquement d’une possible sous-estimation de sa base, 
 Le second risque tient au fait que le rythme réel de croissance des dépenses hospitalières est très soutenu comme le montre le tableau ci-dessous et comme le confirment les chiffres de la CNAMTS portant sur le premier trimestre de 2006.
 
 <!-- tableau id=p047-t506 pages=47 -->
-Evolutions 2005
+- **Titre** : Evolutions 2005
 
 |  | Réalisations présentées par la CCSS | Statistiques de la CNAMTS en année glissante |
 | --- | --- | --- |
@@ -1271,17 +1270,17 @@ LES DÉPENSES DE LA SÉCURITÉ SOCIALE
 Evolution de l'objectif de dépenses (OD)
 
 <!-- tableau id=p050-t384 pages=50 -->
-M€
+- **Titre** : M€
 
 |  | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OD | 4 515,23 | 4 837,82 | 5 058,56 | 5 240,29 | 5 846,08 | 6 220 | 6656,4 | 6 857* |
 | dont CNSA |  |  |  |  |  |  | 150 | 227 |
 
+- **Source** : DGAS
+
 *Le montant de l’ONDAM-PH intégré dans ce chiffre est 6 630 M€ et non le chiffre arrondi de 6,6 Md€ figurant dans la LFSS.
 <!-- /tableau -->
-
-Source :  DGAS
 
 Les textes prévoient pourtant un enchaînement inverse de celui exposé ci-dessus : l'art. L. 14-10-5 du code de l’action sociale et des familles (CASF) dispose en effet que l'OD est arrêté « en fonction » de l'ONDAM et que les dépenses autorisées le sont « sur la base » de l'OD, ce qui entend évidemment donner au Parlement un rôle différent de celui que lui réserve la pratique.
 
@@ -1499,7 +1498,7 @@ LES DÉPENSES DE LA SÉCURITÉ SOCIALE
 51
 
 <!-- tableau id=p060-t201 pages=60 -->
-Charges de la branche retraite du régime général
+- **Titre** : Charges de la branche retraite du régime général
 
 | Charges | 2004 (M€) | 2005 (M€) | % 2005/2004 |
 | --- | --- | --- | --- |
@@ -1516,9 +1515,9 @@ Charges de la branche retraite du régime général
 | B Charges de gestion courante | 971 | 980 | \+ 0,9 |
 | C Charges exceptionnelles | 29 | 267 |  |
 | Total | 75 243 | 80 673 | \+ 7,5 |
-<!-- /tableau -->
 
-Source :   CSSS
+- **Source** : CSSS
+<!-- /tableau -->
 
 La progression des prestations légales de retraite du régime général est supérieure à celle prévue en septembre 2005 par la commission des comptes de la sécurité sociale (8 % contre 7,5 %). Elle est beaucoup plus forte que les années précédentes (+ 3,8 % en 2003 et + 5,2 % en 2004) notamment pour les raisons suivantes :
 
@@ -1560,7 +1559,7 @@ Le montant total des dépenses de la branche s’est établi à 52,1 Md€, soit
 Evolution des principaux postes de dépenses de la branche famille en
 
 <!-- tableau id=p062-t253 pages=62 -->
-2005
+- **Titre** : 2005
 
 |  | Dépenses 2005 (M€) | Evolution 2005/2004 (%) |
 | --- | --- | --- |
@@ -1586,9 +1585,9 @@ Evolution des principaux postes de dépenses de la branche famille en
 | Charges de personnel et autres charges de gestion courante | 1 887 | \+ 5,2 |
 | Charges diverses | 804 |  |
 | Total | 52 059 | \+ 5,8 |
-<!-- /tableau -->
 
-Source :  CNAF
+- **Source** : CNAF
+<!-- /tableau -->
 
 #### 1 – Une augmentation importante des prestations familiales
 
@@ -1702,7 +1701,7 @@ Les ressources des régimes de base en 2005. Prévisions et réalisations (en
 droits constatés)
 
 <!-- tableau id=p068-t402 pages=68 -->
-En Md€
+- **Titre** : En Md€
 
 | Catégories de recettes | Réalisations 2004 (1) | LFSS 2005 initiale (2) | Agrégats révisés LFSS 2006 | Réalisations 2005 (3) | 2005/2004 (3)/(1) | Ecart entre réalisations et LFSS initiale (3)-(2) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1717,10 +1716,9 @@ En Md€
 | Autres ressources | 3,6 | 6,7 | 3,6 | 4,8 | 33,3 % | 1,2 |
 | Total des recettes | 335,3 | 350,5 | 349,2 | 352,9 | 5,3 % | 3,7 |
 
-* Hors cotisations prises en charge par l’Etat. ** Les cotisations fictives représentent la contribution de l’employeur au financement des prestations sociales qu’il fournit directement. Champ : France entière – Loi de financement de la sécurité sociale
+- **Note** : * Hors cotisations prises en charge par l’Etat. ** Les cotisations fictives représentent la contribution de l’employeur au financement des prestations sociales qu’il fournit directement. Champ : France entière – Loi de financement de la sécurité sociale
+- **Source** : Direction de la sécurité sociale
 <!-- /tableau -->
-
-Source :   Direction de la sécurité sociale
 
 ### C – Les ressources du régime général
 
@@ -1737,7 +1735,7 @@ LES RESSOURCES DE LA SÉCURITÉ SOCIALE
 Les ressources du régime général
 
 <!-- tableau id=p069-t231 pages=69 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2004 | 2005 | Variation |
 | --- | --- | --- | --- |
@@ -1755,9 +1753,9 @@ En Md€
 | Autres ressources | 8,9 | 8,9 |  |
 | (dont reprises sur provisions) | 6,9 | 5,3 |  |
 | Total des ressources | 248,2 | 260,8 | 5,1% |
-<!-- /tableau -->
 
-Source :   Direction de la sécurité sociale. Montants bruts des ressources.
+- **Source** : Direction de la sécurité sociale. Montants bruts des ressources.
+<!-- /tableau -->
 
 L’ensemble des impôts et taxes affectés progresse de 15,6 % en raison des mesures nouvelles en 2005 (contribution additionnelle à la CSSS et augmentation de la part des droits sur les tabacs affectée à la CNAMTS) et de l’anticipation à fin décembre du versement des taxes tabac de janvier et février. Les droits de consommation sur les  tabacs versés à la CNAMTS augmentent ainsi de 1 911 M€ à 3 376 M€. Toutefois, du fait de la stagnation des prix et des volumes observée entre 2004 et 2005, le produit des droits sur les tabacs recouvré par l’Etat est resté stable à 9,2 Md€.
 
@@ -1779,7 +1777,7 @@ Créé par l’article 40 de la loi de finances pour 2004, le FFIPSA a été sub
 Charges et produits du FFIPSA par section
 
 <!-- tableau id=p070-t498 pages=70 -->
-M€
+- **Titre** : M€
 
 | Maladie-maternité | Charges › 6 852,0 dont prestations 6 283,4 | Produits › 5 998,4 dont taxes tabac 2 784,5 compensation 1 361,0 |
 | --- | --- | --- |
@@ -1788,9 +1786,9 @@ M€
 | › Résultat |  | - 547,7 |
 | › Famille | 557,9 | 557,9 |
 | Total |  | - 1 401,3 |
-<!-- /tableau -->
 
-Source :   FFIPSA
+- **Source** : FFIPSA
+<!-- /tableau -->
 
 Du fait de la baisse du nombre de bénéficiaires et de pensionnés, les dépenses d’assurance maladie ont diminué de 2,1 % entre 2004 et 2005 (et ont été inférieures de 200 M€ à la prévision initiale). Les dépenses d’assurance vieillesse sont, quant à elles, restées stables. En revanche, malgré le versement anticipé à fin décembre d’une partie du
 
@@ -1820,7 +1818,7 @@ L’évolution des produits et charges du FSV est retracé dans le tableau suiva
 <!-- entete-page: 64 COUR DES COMPTES -->
 
 <!-- tableau id=p072-t186 pages=72 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2002 | 2003 | 2004 | 2005 |
 | --- | --- | --- | --- | --- |
@@ -1839,10 +1837,9 @@ En Md€
 | Solde de l’exercice | - 1,4 | - 0,9 | - 0,6 | -2 |
 | Solde cumulé | -0,1 | -1,1 | -1,7 | -3,7 |
 
-* Produits exceptionnels
+- **Note** : * Produits exceptionnels
+- **Source** : FSV
 <!-- /tableau -->
-
-Source :   FSV
 
 Comme l’avait annoncé la Cour dans son rapport sur la sécurité sociale de 2005, le déficit cumulé du FSV a atteint à la fin de l’année 2005 un montant de 3,7 Md€, soit près de 30 % du total de ses ressources.
 
@@ -1867,7 +1864,7 @@ Les ressources nouvelles affectées au FRR ont poursuivi la décroissance amorc�
 Les ressources et le résultat cumulé du FRR
 
 <!-- tableau id=p073-t330 pages=73 -->
-En M€
+- **Titre** : En M€
 
 |  | 2003 | 2004 | 2005 |
 | --- | --- | --- | --- |
@@ -1880,9 +1877,9 @@ En M€
 | › -Réserves retraite de la CPS Mayotte | 81,8 |  |  |
 | Produits financiers nets de charges | 305,6 | 342,2 | 725,1 |
 | Résultat cumulé au 31 décembre (hors soulte) | 16 445,5 | 18 945,8 | 21 200,1 |
-<!-- /tableau -->
 
-Source :   Direction de la sécurité sociale.
+- **Source** : Direction de la sécurité sociale.
+<!-- /tableau -->
 
 L’activation des mandats de gestion en matière d’investissement à partir de la mi-2004 a permis d’augmenter fortement les produits financiers encaissés en 2005. Ceux-ci ont atteint 1 350 M€ à la suite de la réalisation d’importantes plus-values. Après soustraction des charges de gestion administrative et de gestion financière, les produits financiers nets ont doublé entre 2004 et 2005 et s’élèvent à 725 M€ en 2005.
 
@@ -1914,7 +1911,7 @@ LES RESSOURCES DE LA SÉCURITÉ SOCIALE
 Evolution des dépenses à la charge de l’Etat
 
 <!-- tableau id=p075-t195 pages=75 -->
-En M€
+- **Titre** : En M€
 
 | Interventions de l’Etat | 2003 | 2004 | 2005 |
 | --- | --- | --- | --- |
@@ -1945,9 +1942,9 @@ En M€
 | › - Divers | 61 | 71 | 67 |
 | Total IV | 246 | 241 | 251 |
 | Total Général | 26 038 | 37 340 | 37 067 |
-<!-- /tableau -->
 
-Source :  Direction générale de la comptabilité publique et organismes sociaux
+- **Source** : Direction générale de la comptabilité publique et organismes sociaux
+<!-- /tableau -->
 
 <!-- p. 76 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
@@ -1961,7 +1958,7 @@ Répartition des créances  et des produits à recevoir (PAR) sur l’Etat par
 régimes bénéficiaires au 31/12/2005
 
 <!-- tableau id=p076-t308 pages=76 -->
-En M€
+- **Titre** : En M€
 
 |  | Tous régimes de sécurité sociale | Régime général | Régime agricole | Autres régimes |
 | --- | --- | --- | --- | --- |
@@ -1970,9 +1967,9 @@ En M€
 | III – Autres prestations | 683 |  | 683 |  |
 | dont FFIPSA | 618 | 0 | 61862 |  |
 | Total I +II+III | 6 938 | 5 242 | 1 207 | 490 |
-<!-- /tableau -->
 
-Source :   ACOSS, CCMSA, CANAM, CNAVPL, ORGANIC, CANCAVA, CANSSM,
+- **Source** : ACOSS, CCMSA, CANAM, CNAVPL, ORGANIC, CANCAVA, CANSSM,
+<!-- /tableau -->
 
 ENIM, CRPCEN
 
@@ -1993,7 +1990,7 @@ Droits constatés à l’égard de l’Etat au 31 décembre 2005
 par branche du régime général
 
 <!-- tableau id=p077-t212 pages=77 -->
-en M €
+- **Titre** : en M €
 
 |  | Situation au 31/12/2004 › Ensemble | Situation au 31 décembre 2005 › Ensemble | Situation au 31 décembre 2005 | Situation au 31 décembre 2005 › CNAM | Situation au 31 décembre 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -2009,9 +2006,9 @@ en M €
 | Fonds national de l’aide au logement (dont ALT) | 656,3 | 690,6 |  |  | 690,6 |
 | Divers | 269,6 | 247,7 | 10,6 | 240,0 | -2,9 |
 | Total | 3012,0 | 3 007,7 | 10,6 | 999,5 | 1 997,6 |
-<!-- /tableau -->
 
-Source :  Caisses nationales
+- **Source** : Caisses nationales
+<!-- /tableau -->
 
 Les droits sur l’Etat à fin 2005 se sont maintenus au même niveau qu’en 2004. Le seul effort significatif de résorption concerne le FNH. La diminution de la dette à l’égard de la CNAMTS via le fonds CMU, créancier apparent, est liée à la forte diminution des remboursements à la charge de l’État63. Les insuffisances des dotations budgétaires restent importantes pour la plupart des autres postes (AME, API, AAH, FNAL). En raison de la forte dégradation de la situation de trésorerie du régime en cours d’exercice 2005, ces retards ont eu une incidence non négligeable en termes de frais financiers.
 
@@ -2041,7 +2038,7 @@ Créances et produits à recevoir liés aux mesures en faveur de l’emploi :
 évolution au cours de l’exercice 2005
 
 <!-- tableau id=p079-t208 pages=79 -->
-En M€
+- **Titre** : En M€
 
 | Catégories d’exonérations | Créances et PAR au 31/12/2004 | Produits dus par l’Etat en 2005 | Produits encaissés par le régime général en 2005 | Créances et PAR au 31/12/2005 |
 | --- | --- | --- | --- | --- |
@@ -2060,10 +2057,9 @@ En M€
 | Réduction bas salaires (loi Fillon) | 557,1 | 14 346,2 | 14 704,3 | 199,0 |
 | Total | 1 942,1 | 17 164,4 | 16 873,6 | 2 232,9 |
 
-** La ligne « autres exonérations » correspond à une série de mesures spéciales qui se sont ajoutées au cours des années : contrats initiative-emploi, jeunes entreprises innovantes, contrats de retour à l’emploi, embauche du 2ème au 50ème salarié dans les entreprises situées en zones de revitalisation rurale ou de redynamisation urbaine, dispositif en faveur des 50 premiers salariés des entreprises situées en zone franche urbaine, versements en application de la loi du 26 décembre 1996 relative à la zone franche Corse, dispositif en faveur des hôtels, cafés et restaurants (au titre de l’article L. 241-14 du CSS), exonérations emploi SNCF. ** Créances de l’Etat sur l’ACOSS
+- **Note** : ** La ligne « autres exonérations » correspond à une série de mesures spéciales qui se sont ajoutées au cours des années : contrats initiative-emploi, jeunes entreprises innovantes, contrats de retour à l’emploi, embauche du 2ème au 50ème salarié dans les entreprises situées en zones de revitalisation rurale ou de redynamisation urbaine, dispositif en faveur des 50 premiers salariés des entreprises situées en zone franche urbaine, versements en application de la loi du 26 décembre 1996 relative à la zone franche Corse, dispositif en faveur des hôtels, cafés et restaurants (au titre de l’article L. 241-14 du CSS), exonérations emploi SNCF. ** Créances de l’Etat sur l’ACOSS
+- **Source** : ACOSS et Cour des comptes
 <!-- /tableau -->
-
-Source :   ACOSS et Cour des comptes
 
 Le tableau ci-dessus retrace le niveau des droits constatés (créances et produits à recevoir) sur l’Etat des régimes de sécurité sociale pour l’année 2005. Il est intégré dans le montant cumulé des droits sur l’Etat constatés au 31 décembre 200565.
 
@@ -2145,16 +2141,16 @@ Comme l’année précédente, toutes les branches du régime général ont ét�
 | Famille | – 561 | – 1 315 |
 | Retraite | – 75 | – 1 876 |
 | Total régime général | – 13 240 | – 11 638 |
-<!-- /tableau -->
 
-Source :   Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ### B – Les résultats consolidés des régimes obligatoires de base et des fonds de financement
 
 Du fait de l’amélioration des résultats du régime général et des régimes des indépendants, le déficit des régimes obligatoires de base s’est légèrement réduit de 12,8 Md€ en 2004 à 11,0 Md€ en 2005. En revanche, du fait de la forte dégradation des résultats du FSV et du FFIPSA, le besoin global de financement est légèrement supérieur en 2005 à celui de 2004 : 14,4 Md€ contre 14,2 Md€. Il représente en 2005 4% des ressources de l’ensemble des régimes.
 
 <!-- tableau id=p084-t429 pages=84 -->
-En M€
+- **Titre** : En M€
 
 |  | 2004 | 2005 |
 | --- | --- | --- |
@@ -2176,9 +2172,9 @@ En M€
 | FSV | - 640 | - 2 005 |
 | BAPSA (2004), FFIPSA (2005) | - 715 | - 1401 |
 | Besoin global de financement | - 14 190 | - 14 411 |
-<!-- /tableau -->
 
-Source :   Cour des comptes * Le résultat du régime des exploitants agricoles tient compte, outre des problèmes résiduels de périmètre, d’un produit à recevoir du FFIPSA de 818 M€ et de l’impact de la T2A sur le calcul de la dotation aux provisions pour prestations évalué à 550 M€.
+- **Source** : Cour des comptes * Le résultat du régime des exploitants agricoles tient compte, outre des problèmes résiduels de périmètre, d’un produit à recevoir du FFIPSA de 818 M€ et de l’impact de la T2A sur le calcul de la dotation aux provisions pour prestations évalué à 550 M€.
+<!-- /tableau -->
 
 <!-- p. 85 -->
 
@@ -2200,9 +2196,9 @@ L’article 68 de la loi de financement de la sécurité sociale pour 2005 a aut
 | ›› CNRACL | 0,5 Md€ |
 | ›› CANSSM | 0,2 Md€ |
 | › Caisse nationale des industries électriques et gazières | 0,5 Md€ |
-<!-- /tableau -->
 
-Source :   LFSS pour 2005
+- **Source** : LFSS pour 2005
+<!-- /tableau -->
 
 ### B – La situation de trésorerie de l’ACOSS
 
@@ -2280,7 +2276,7 @@ Montant net des intérêts versés ou reçus par les différentes branches du
 régime général
 
 <!-- tableau id=p087-t212 pages=87 -->
-En M€
+- **Titre** : En M€
 
 |  | 2002 | 2003 | 2004 | 2005 |
 | --- | --- | --- | --- | --- |
@@ -2291,9 +2287,9 @@ En M€
 | Total des branches | -52,9 | - 179,8 | – 352,1 | -53,5 |
 | Compte ACOSS67 | 67,3 | - 122,7 | – 280,0 | – 7,4 |
 | Versé au FNGA | 120,7 | 57,1 | 72,1 | 46,1 |
-<!-- /tableau -->
 
-Source :   ACOSS
+- **Source** : ACOSS
+<!-- /tableau -->
 
 Le taux EONIA, qui sert de base au calcul des intérêts débiteurs et créditeurs68, a augmenté au cours de 2005, passant de 2,08 % en janvier (et même 2,06 % en février) à 2,26 % en décembre. Cette augmentation devrait se poursuivre et accroître les frais financiers.
 
@@ -2368,7 +2364,7 @@ LES RÉSULTATS ET LE FINANCEMENT DES DÉFICITS
 Passifs repris par la CADES depuis 1996
 
 <!-- tableau id=p091-t201 pages=91 -->
-Md€
+- **Titre** : Md€
 
 | Année de reprise de dette | 1996 | 1998 | 2003 | 2004 | 2005 | 2006 ** | Total au 31/12/006 ** |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2378,10 +2374,9 @@ Md€
 | Champ FOREC |  |  | 1,28 | 1,09 |  |  | 2,37 |
 | TOTAL | 44,63 | 13,26 | 1,28 | 36,09 | 6,6 | 6,7 | 108,6 |
 
-* La dette prise en charge par la CADES a été amortie par la caisse  sans inscription au passif de son bilan. Les charges annuelles étaient retracées au compte de résultat et les versements restant à effectuer mentionnés hors bilan. **Montants prévisionnels.
+- **Note** : * La dette prise en charge par la CADES a été amortie par la caisse sans inscription au passif de son bilan. Les charges annuelles étaient retracées au compte de résultat et les versements restant à effectuer mentionnés hors bilan. **Montants prévisionnels.
+- **Source** : CADES
 <!-- /tableau -->
-
-Source :  CADES
 
 #### 2 – L’évolution de la situation financière de la CADES
 
@@ -2411,16 +2406,16 @@ fortement dégradés, passant d’un excédent de 1,14 Md€ en 2000 à un résu
 Résultats de la CADES  2000-2005
 
 <!-- tableau id=p092-t231 pages=92 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
 | I – Produit net bancaire (coût du refinancement-produits de trésorerie) | -1,46 | -1,56 | -1,44 | -1,43 | -1,55 | -2,55 |
 | II – Produits et charges d’exploitation non bancaires (CRDS– versements à l’Etat et aux organismes de sécurité sociale) | 2,6 | 2,73 | 1,66 | 0,44 | 0,80 | 2,18 |
 | Total | 1,14 | 1,17 | 0,22 | -0,99 | -0,75 | -0,37 |
-<!-- /tableau -->
 
-Source :  ACCT. Tableau Cour des comptes
+- **Source** : ACCT. Tableau Cour des comptes
+<!-- /tableau -->
 
 De son côté, la situation nette qui était encore de -30 Md€ en 2003 a plus que doublé en 2005 pour passer à -72,7 Md€ en 2005.
 
@@ -2472,7 +2467,7 @@ Besoin de financement du régime général et des fonds de financement
 ###### 2004-2006 hors branche maladie
 
 <!-- tableau id=p095-t212 pages=95 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2004* | 2005* | 2006 prévisions | Besoin de financement |
 | --- | --- | --- | --- | --- |
@@ -2483,17 +2478,16 @@ En Md€
 | FFIPSA | -3,2 (dette BAPSA) | -1,4 | -1,7 | -3,8*** |
 | Total |  |  |  | -16,05 |
 
-* Chiffres définitifs 2004 et 2005 ** Le résultat de 2004 a été affecté au FRR. *** Le montant de 3,8 Md€ s’explique par la reprise de 2,5 Md€ par le budget de l’Etat (LFR pour 2005).
+- **Note** : * Chiffres définitifs 2004 et 2005 ** Le résultat de 2004 a été affecté au FRR. *** Le montant de 3,8 Md€ s’explique par la reprise de 2,5 Md€ par le budget de l’Etat (LFR pour 2005).
+- **Source** : LFSS pour 2006 pour la colonne 2006. Tableau Cour des comptes
 <!-- /tableau -->
-
-Source :  LFSS pour 2006 pour la colonne 2006. Tableau Cour des comptes
 
 En l’absence de toute mesure nouvelle de redressement, les tableaux annexés à la LFSS font apparaître des besoins de financement sur la période 2007-2009 qui pourraient atteindre 21 Md€.
 
 Besoin de financement du régime général et des fonds de financement
 
 <!-- tableau id=p095-t478 pages=95 -->
-2007-2009 En Md€
+- **Titre** : 2007-2009 En Md€
 
 |  | 2007 | 2008 | 2009 | 2007-2009 |
 | --- | --- | --- | --- | --- |
@@ -2504,9 +2498,9 @@ Besoin de financement du régime général et des fonds de financement
 | FSV | -1,4 | -1,1 | -0,5 | -3,0 |
 | FFIPSA | -1,8 | -1,8 | -1,9 | -5,5 |
 | Total |  |  |  | -21,0 |
-<!-- /tableau -->
 
-Source :   LFSS pour 2006. Tableau Cour des comptes
+- **Source** : LFSS pour 2006. Tableau Cour des comptes
+<!-- /tableau -->
 
 Fin 2009, les besoins 2004 – 2009 s’établiraient ainsi à 37,05 Md€ pour le régime général et les fonds de financement77, soit un montant du même ordre  que ceux des déficits de 1993 et 1995 (37,7 Md€) qui ont conduit les pouvoirs publics à créer la CADES. 77. Le besoin de financement de l’ensemble des régimes de base se monterait, selon les tableaux annexés, à près de 44 Md€.
 
@@ -2534,14 +2528,14 @@ LES RÉSULTATS ET LE FINANCEMENT DES DÉFICITS
 91
 
 <!-- tableau id=p097-t201 pages=97 -->
-Charges financières de la CNAMTS 2001-2005 (en Md€)
+- **Titre** : Charges financières de la CNAMTS 2001-2005 (en Md€)
 
 |  | 2001 | 2002 | 2003 | 2004 | 2005 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | Branche maladie du régime général | -255,9 | -306,8 | -377,1 | -469,8 | -55,8 | 1465,4 |
-<!-- /tableau -->
 
-Source :   ACOSS
+- **Source** : ACOSS
+<!-- /tableau -->
 
 -ensuite, elle montre que l’obligation pour les établissements publics en charge de la gestion d’une branche du régime général d’assurer l’équilibre financier de la branche80 n’est pas respectée. Ce régime juridique, issu des ordonnances de 1967, est depuis longtemps caduc.
 
@@ -2604,7 +2598,7 @@ Les COREC exercent leur contrôle périodique sur l’ensemble des organismes de
 <!-- entete-page: 96 COUR DES COMPTES -->
 
 <!-- tableau id=p101-t198 pages=101 -->
-Les organismes recensés au 1er janvier 2006
+- **Titre** : Les organismes recensés au 1er janvier 2006
 
 |  | Organismes de sécurité sociale |  | Organismes de regroupement de caisse |  | Organismes conventionnés |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2626,9 +2620,9 @@ Les organismes recensés au 1er janvier 2006
 | Régime minier |  | 23 |  |  |  |  |
 | Régime des industries électrique & gazières**** |  | 107 |  |  |  |  |
 | Autres régimes spéciaux et particuliers***** |  | 18 |  |  |  |  |
-<!-- /tableau -->
 
-Source :   DSS *dont UGECAM, CERTI, CRFP, CTI, CNEDI. ** dont 1 caisse nationale. 22 caisses locales étant organisées en 9 fédérations, ces 9 fédérations sont inclues dans la colonne « organismes de regroupement de caisses » *** dont 3 caisses nationales (CANCAVA, ORGANIC, CANAM). A la date de création du RSI, il y aura 30 caisses de base et 1 caisse nationale, soit 31 organismes de sécurité sociale contre 95 actuellement. **** dont 1 caisse nationale des industries électriques et gazières mise en place en 2005. ***** création d'une nouvelle caisse de retraite RATP au 1/1/06.
+- **Source** : DSS *dont UGECAM, CERTI, CRFP, CTI, CNEDI. ** dont 1 caisse nationale. 22 caisses locales étant organisées en 9 fédérations, ces 9 fédérations sont inclues dans la colonne « organismes de regroupement de caisses » *** dont 3 caisses nationales (CANCAVA, ORGANIC, CANAM). A la date de création du RSI, il y aura 30 caisses de base et 1 caisse nationale, soit 31 organismes de sécurité sociale contre 95 actuellement. **** dont 1 caisse nationale des industries électriques et gazières mise en place en 2005. ***** création d'une nouvelle caisse de retraite RATP au 1/1/06.
+<!-- /tableau -->
 
 <!-- p. 102 -->
 
@@ -2654,7 +2648,7 @@ L’évolution du nombre des contrôles réalisés en 2005 est présentée dans 
 <!-- entete-page: 98 COUR DES COMPTES -->
 
 <!-- tableau id=p103-t197 pages=103 -->
-Répartition par type de contrôle
+- **Titre** : Répartition par type de contrôle
 
 | Contrôles approfondis des comptes et de la gestion | 2002 › 252 (46 %) | 2003 › 215 (39 %) | 2004 › 92 (50 %) | 2005 › 83 (61%) |
 | --- | --- | --- | --- | --- |
@@ -2662,9 +2656,9 @@ Répartition par type de contrôle
 | Total des organismes contrôlés | 546 | 529 | 183 | 136 |
 | Enquêtes thématiques | 2 | 5 | 3 | 2 |
 | dont nombre d’organismes concernés par ces enquêtes | 83 | 123 | 80 | 31 |
-<!-- /tableau -->
 
-Source :   Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 L’analyse du nombre de jours de contrôle a paru utile pour mieux apprécier l’ampleur du travail des COREC, le temps de contrôle sur place étant recensé dans les rapports d’ensemble. Il s’est élevé à 2 036 jours. Si l’on inclut le travail préalable d’analyse des documents et celui de la rédaction des rapports et de contradiction avec les organismes, on peut évaluer le temps consacré en 2005 à l’ensemble des contrôles à un total d’un peu plus de 5 000 jours de travail (soit plus de 25 équivalents temps plein sur la base de 200 jours de contrôle par agent).
 
@@ -2679,7 +2673,7 @@ LES CONTRÔLES EFFECTUÉS SOUS L’AUTORITÉ DE LA COUR DES COMPTES 99
 #### 3 – Les avis rendus
 
 <!-- tableau id=p104-t221 pages=104 -->
-Répartition des avis par type de contrôle et par campagne
+- **Titre** : Répartition des avis par type de contrôle et par campagne
 
 |  | 2004 | 2004 | 2005 | 2005 |
 | --- | --- | --- | --- | --- |
@@ -2689,16 +2683,16 @@ Répartition des avis par type de contrôle et par campagne
 |  | 5 | 2,7 % | 0 |  |
 |  | 1 | 0,6 % | 0 |  |
 | Total des organismes contrôlés | 183 |  | 136 |  |
-<!-- /tableau -->
 
-Source :   Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Si aucun avis défavorable n’a été rendu en 2005, le nombre d’avis rendus avec observations de toute nature (recommandations ou réserves) reste élevé (57 % au total).
 
 #### 4 – La signification des recommandations
 
 <!-- tableau id=p104-t478 pages=104 -->
-Le tableau qui suit montre le caractère prépondérant des trois domaines les plus concernés par les recommandations : la tenue de la comptabilité, le contrôle interne et la gestion du budget.
+- **Titre** : Le tableau qui suit montre le caractère prépondérant des trois domaines les plus concernés par les recommandations : la tenue de la comptabilité, le contrôle interne et la gestion du budget.
 
 | Domaine visé par les recommandations | Nombre total d’organismes concernés |
 | --- | --- |
@@ -2711,9 +2705,9 @@ Le tableau qui suit montre le caractère prépondérant des trois domaines les p
 | Qualité du service rendu | 7 |
 | Autres | 10 |
 | Total | 171 |
-<!-- /tableau -->
 
-Source :   Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les nombreuses observations relatives à la tenue des comptes montrent que, dans le cadre de la préparation à la certification des comptes, d’importants progrès restent à accomplir. Dans 60 % des organismes ainsi signalés, les recommandations concernent le recouvrement des indus ou les recours contre tiers, pour lesquels la procédure est jugée inexistante, mal appliquée ou inefficace. Selon les rapports, la gestion du contentieux, l’apurement des comptes de tiers83, les états de développements des soldes de comptes présentent des insuffisances.
 
@@ -3403,7 +3397,7 @@ LES SUITES DONNÉES À CERTAINES RECOMMANDATIONS PRÉCÉDENTES DE LA COUR
 Evolution des quatre postes pour le régime général
 
 <!-- tableau id=p139-t251 pages=139 -->
-En M€
+- **Titre** : En M€
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3415,10 +3409,10 @@ En M€
 | Soins de ville (régime général) | 6,25 % | 47 838 | 49 781 | 51 073 | 4,1% | 2,6% |
 | ONDAM (régime général) | 5,25 % | 101 706 | 106 257 | 110 787 | 4,5% | 4,3% |
 
+- **Source** : CNAMTS (chiffres en date de remboursement).
+
 *Soins de ville seuls hors IJ servies aux assurés sociaux en ALD. **Le périmètre de la LPPR a souvent changé ces dernières années, en particulier entre 2004 et 2005 à la suite de l’intégration d’une partie des produits remboursables dans les dépenses des cliniques. A périmètre constant, le taux d’évolution est de +8,3 %.
 <!-- /tableau -->
-
-Source :  CNAMTS (chiffres en date de remboursement).
 
 Ces quatre postes de dépenses ont tous connu entre 2000 et 2003 une forte croissance variant entre 8 % et 10 % par an. En 2004 (le phénomène a été confirmé en 2005) leur évolution  a été plus contrastée : équivalente à celle des années antérieures pour la liste des produits et prestations remboursables (LPPR) et les transports sanitaires, elle s’est inversée pour les indemnités journalières d’assurance maladie (IJ), les dépenses à ce titre diminuant en pourcentage et en valeur absolue depuis 2004.
 
@@ -3469,7 +3463,7 @@ L’exploitation des données médicalisées effectuée en 2006 a montré que l�
 Dépenses remboursées année 2004
 
 <!-- tableau id=p142-t201 pages=142 -->
-En M€
+- **Titre** : En M€
 
 | ALD | En ALD | Hors ALD | Total | Nombre de patients |
 | --- | --- | --- | --- | --- |
@@ -3485,9 +3479,9 @@ En M€
 | Diabète + | 1 709 | 521 |  |  |
 | + |  |  | 2 231 | 215 807 |
 | autres ALD | 76,6 % | 23,4 % |  |  |
-<!-- /tableau -->
 
-Source :   CNAMTS
+- **Source** : CNAMTS
+<!-- /tableau -->
 
 L’incitation au respect de l’ordonnancier bizone demeure nécessaire. La campagne menée actuellement par la CNAMTS pour rendre effectif dans tous les cas cet ordonnancier est donc une excellente initiative car des gains restent possibles. Pour la CNAMTS, pour le seul secteur de la pharmacie et pour huit ALD, l’enjeu financier d’un meilleur respect de l’ordonnancier bizone a été estimé à 60 M€.
 
@@ -3670,7 +3664,7 @@ C’est le secteur où, depuis 2004, l’action de la CNAMTS pour contenir les d
 Indemnités journalières maladie – accidents du travail
 
 <!-- tableau id=p151-t263 pages=151 -->
-Régime général France métropolitaine
+- **Titre** : Régime général France métropolitaine
 
 | Année | Montants remboursés en € | Taux annuel d’évolution | Nombre d’IJ | Taux annuel d’évolution |
 | --- | --- | --- | --- | --- |
@@ -3680,25 +3674,25 @@ Régime général France métropolitaine
 | 2003 | 7 434 382 000 | 14,1 % | 265 398 535 | 2,4 % |
 | › 2004 | 7 409 758 000 | -0,3 | 256 926 175 | -3,2 % |
 | 2005 | 7 289 344 000 | -1,6 % | 246 379 665 | -4,1 % |
-<!-- /tableau -->
 
-Source :   CNAMTS
+- **Source** : CNAMTS
+<!-- /tableau -->
 
 La décélération constatée ces deux dernières années s’est poursuivie en 2006 puisque, durant le premier semestre, les dépenses ont baissé de 3,6 % par rapport à la même période de l’an dernier.
 
 La sensibilisation des acteurs, les contrôles accrus effectués par les CPAM ont incontestablement produit leurs effets. L’augmentation importante des contrôles pour les arrêts de courte durée corrélée avec un taux d’avis défavorable (qui reste significatif) explique ce renversement de tendance.
 
 <!-- tableau id=p151-t546 pages=151 -->
-Contrôle des IJ de courte durée
+- **Titre** : Contrôle des IJ de courte durée
 
 | Année | Nombre de contrôles | Avis défavorables | Nombre d’avis défavorables |
 | --- | --- | --- | --- |
 | 2003 | 34 000 | 22 % | 7 500 |
 | 2004 | 168 000 | 12,6 % | 21 200 |
 | 2005 | 250 000 | 14,6 % | 36 500 |
-<!-- /tableau -->
 
-Source :   CNAMTS
+- **Source** : CNAMTS
+<!-- /tableau -->
 
 Un phénomène identique est constaté pour les arrêts de longue durée (supérieurs à 60 jours). Les contrôles effectués à ce titre ont donné lieu à 17,5 % d’avis défavorables.
 
@@ -3737,7 +3731,7 @@ Le tableau ci-après montre en effet que si l’on considère les 10 départemen
 Comparaison des départements les plus et les moins performants en
 
 <!-- tableau id=p154-t213 pages=154 -->
-matière d’indemnités journalières entre 2003 et 2005
+- **Titre** : matière d’indemnités journalières entre 2003 et 2005
 
 | Département › Départements les plus performants | Nombre d’IJ maladie et AT par patient** › 2003 |  | Nombre d’IJ maladie et AT par patient** › 2005 |  | % d’employés et d’ouvriers dans la population active totale du département |
 | --- | --- | --- | --- | --- | --- |
@@ -3826,7 +3820,7 @@ LE PILOTAGE DE LA POLITIQUE HOSPITALIÈRE 157
 d’un quart des établissements ont disparu entre 1992 et 2005129, mais ce mouvement s’est traduit par une concentration des établissements. La proportion de cliniques ayant un chiffre d’affaires supérieur à 15 M€ est ainsi passé de 4 % en 1993 à 12 % en 2000130. En 2006, certaines d’entre elles disposent, pour certaines disciplines, d’un plateau technique équivalent à celui de centres hospitalo-universitaires avec des types de prise en charge identiques.
 
 <!-- tableau id=p159-t295 pages=159 -->
-Nombre de lits et places installés en MCO en 2004
+- **Titre** : Nombre de lits et places installés en MCO en 2004
 
 | Année 2004 | Secteur public › Lits | Secteur public › Places | Secteur privé › Lits | Secteur privé › Places | Ensemble › Lits | Ensemble › Places |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3834,9 +3828,9 @@ Nombre de lits et places installés en MCO en 2004
 | Médecine | 100 037 | 6 688 | 11 922 | 1 680 | 111 959 | 8 368 |
 | Chirurgie | 49 732 | 2 031 | 42 031 | 7 055 | 91 763 | 9 086 |
 | Obstétrique | 15 544 | 910 | 6 613 | 21 | 22 157 | 931 |
-<!-- /tableau -->
 
-Source :   DREES, Etudes et résultats, n° 456 décembre 2005
+- **Source** : DREES, Etudes et résultats, n° 456 décembre 2005
+<!-- /tableau -->
 
 ### B – Des évolutions divergentes de l’activité entre les secteurs
 
@@ -3858,7 +3852,7 @@ Le secteur privé prend en charge près de 62 % de l’activité chirurgicale en
 Répartition des séjours entre le secteur public et le secteur privé selon le
 
 <!-- tableau id=p160-t255 pages=160 -->
-mode d’hospitalisation
+- **Titre** : mode d’hospitalisation
 
 | 2004 France métropolitaine | secteur public › hospitalisation complète | secteur public › hospitalisation à temps partiel | secteur privé › hospitalisation complète | secteur privé › hospitalisation à temps partiel |
 | --- | --- | --- | --- | --- |
@@ -3866,9 +3860,9 @@ mode d’hospitalisation
 | › Chirurgie | 38 % | 25 % | 62 % | 75 % |
 | › Obstétrique | 71 % | 75,3 % | 29 % | 24,7% |
 | Total MCO | 62 % |  | 38 % |  |
-<!-- /tableau -->
 
-Source :  Cour des comptes à partir des données PMSI-MCO 2004.
+- **Source** : Cour des comptes à partir des données PMSI-MCO 2004.
+<!-- /tableau -->
 
 La durée moyenne de séjour (DMS) en hospitalisation complète a notablement diminué entre 1998 et 2004 : elle est passée de 6,9 jours à 6 jours. Cette réduction est plus importante dans le secteur privé à but lucratif que dans le secteur public. Les établissements de santé publics ont une DMS plus longue en chirurgie (7,3 jours) et en médecine (6,6 jours) que le secteur privé à but lucratif (4,8 jours). Les DMS sont identiques en obstétrique (5 jours).
 
@@ -3910,15 +3904,15 @@ a)  Les effectifs
 En 2003 87 % du personnel non médical travaille dans les établissements publics et 13 % dans les établissements privés.
 
 <!-- tableau id=p162-t316 pages=162 -->
-Le personnel des établissements de santé en 2003
+- **Titre** : Le personnel des établissements de santé en 2003
 
 | Effectifs en 2003 | Secteur public | Secteur public | Secteur privé | Secteur privé | Ensemble | Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | Personnel médical (en effectifs) | 116 285 | 72,5 % | 44 196 | 27,5 % | 160 481 | 100 % |
 | Personnel non médical (en ETP) | 807 886 | 86,6 % | 124 492 | 13,4 % | 932 378 | 100 % |
-<!-- /tableau -->
 
-Source :   DREES 2003. Statistique annuelle des établissements de santé (SAE) en
+- **Source** : DREES 2003. Statistique annuelle des établissements de santé (SAE) en
+<!-- /tableau -->
 
 France métropolitaine
 
@@ -4503,7 +4497,7 @@ C’est à cette sous-enveloppe qu’a ensuite été appliqué un taux de part �
 En revanche, en 2006, si l’activité doit être facturée sur la base de 35 % des tarifs nationaux (fraction fixée pour cet exercice), la DAC a été calculée de manière différente, par minoration du montant de la DAC de 2005 (DAC 2005 / 0,75 x 0,65), sans tenir compte des nombreux facteurs qui ont fait bouger la part relative des divers éléments de financement dans le budget MCO (notamment forte augmentation des MIGAC et des DMI-MO). Pour 2006, la DHOS a fait bénéficier les deux constituants de taux d’évolution différenciés (-0,72% et +3,24%).
 
 <!-- tableau id=p191-t472 pages=191 -->
-Poids des diverses recettes fixé dans l’objectif du secteur public
+- **Titre** : Poids des diverses recettes fixé dans l’objectif du secteur public
 
 |  | Objectif 2005 | Objectif 2005 | Objectif 2006 | Objectif 2006 |
 | --- | --- | --- | --- | --- |
@@ -4514,9 +4508,9 @@ Poids des diverses recettes fixé dans l’objectif du secteur public
 | dont DAC | 21 815 M€ | 61,0 % | 18 311 | 49,0 % |
 | dont recettes facturées | 6 959 M€ | 19,4 % | 10 692 | 28,6 % |
 | Total | 35 783 M€ | 100 % | 37 399 | 100% |
-<!-- /tableau -->
 
-Source :   DHOS
+- **Source** : DHOS
+<!-- /tableau -->
 
 Ainsi en 2005, la fraction de 25 % correspond en réalité à une part de 19,4 % du financement MCO. Pour 2006 la fraction de 35 % correspond à une part de 28,6 %.
 
@@ -4861,16 +4855,16 @@ Cette mesure réduit le plafond de ressources ouvrant droit à la CMUC pour tous
 Plafond de ressources mensuelles depuis le 1er juillet 2006 pour un
 
 <!-- tableau id=p208-t545 pages=208 -->
-nouveau demandeur
+- **Titre** : nouveau demandeur
 
 | Taille | Célibataire | Couple seul | Couple avec 1 enfant | Couple avec 2 enfants | Couple avec 3 enfants |
 | --- | --- | --- | --- | --- | --- |
 | Plafond brut (€/mois) | 598,23 | 897,345 | 1076,81 | 1 256,28 | 1 495,575 |
 | Forfait logement de l’article 155 de la LFSS 2006 | 51,05 | 102,1 | 126,34 | 126,34 | 126,34 |
 | Plafond net (€/mois) | 547,18 | 795,245 | 950,474 | 1129,943 | 1 369,235 |
-<!-- /tableau -->
 
-Source :   Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 <!-- p. 209 -->
 <!-- entete-page: 208 COUR DES COMPTES -->
@@ -5085,7 +5079,7 @@ Les bénéficiaires de la CMUC sont un peu plus de 4,8 millions au 31 décembre 
 <!-- entete-page: 218 COUR DES COMPTES -->
 
 <!-- tableau id=p219-t201 pages=219 -->
-Nombre et évolution des bénéficiaires de la CMUC
+- **Titre** : Nombre et évolution des bénéficiaires de la CMUC
 
 | Population de bénéficiaires au 31 décembre | Métropole | n/n-1 | DOM | n/n-1 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -5095,9 +5089,9 @@ Nombre et évolution des bénéficiaires de la CMUC
 | › 2003 | 4 089 300 | \+2,8% | 622 500 | 5,4% | 4 711 800 |
 | › 2004 | 4 157 900 | \+1,7% | 598 200 | 3,9% | 4 756 100 |
 | 2005 | 4 213 000 | \+1,3% | 623 000 | 4,1% | 4 836 000 |
-<!-- /tableau -->
 
-Source :  Fonds CMU
+- **Source** : Fonds CMU
+<!-- /tableau -->
 
 La prestation semble relativement peu sensible aux aléas de la conjoncture. La dégradation de l’emploi et la forte augmentation du nombre de bénéficiaires du RMI en 2004 et 2005 n’ont pas eu d’impact net sur le nombre de bénéficiaires de la CMUC.
 
@@ -5122,7 +5116,7 @@ UNIVERSELLE COMPLÉMENTAIRE
 Evolution comparée des effectifs de bénéficiaires du RMI et de la CMUC
 
 <!-- tableau id=p220-t201 pages=220 -->
-en %
+- **Titre** : en %
 
 |  |  | Effectifs Juin 03/02 | Effectifs juin 04/03 | Effectifs juin 05/04 |
 | --- | --- | --- | --- | --- |
@@ -5135,9 +5129,9 @@ en %
 | › | Taux de croissance RMI | 2,1 | 9,2 | 3,5 |
 | Total |  |  |  |  |
 | › | Taux de croissance CMU | 1,0 | 0,4 | -0,1 |
-<!-- /tableau -->
 
-Source :  Tous régimes, CNAF-CCMSA
+- **Source** : Tous régimes, CNAF-CCMSA
+<!-- /tableau -->
 
 Les caractéristiques des bénéficiaires de la CMUC ont très peu évolué. Il s’agit d’une population plutôt jeune (70 % ont moins de 40 ans), féminine, comportant peu d’actifs occupés (25 %). Un quart des ménages bénéficiaires sont des familles monoparentales avec plusieurs enfants. Si les bénéficiaires sont plutôt issus de familles d’ouvriers et d’employés, leur origine socioprofessionnelle est impossible à déterminer dans 27 % des cas. Selon la DREES, beaucoup de bénéficiaires n’auraient jamais travaillé191.
 
@@ -5165,7 +5159,7 @@ Depuis la mise en œuvre de la CMUC, le nombre des organismes complémentaires a
 Pour 2005, le nombre de bénéficiaires gérés par un organisme complémentaire décroît faiblement pour la deuxième année consécutive.
 
 <!-- tableau id=p221-t509 pages=221 -->
-Evolution de la part des organismes complémentaires gérant la CMUC
+- **Titre** : Evolution de la part des organismes complémentaires gérant la CMUC
 
 | Moyenne annuelle | Total des bénéficiaires de la CMUC | Dont organismes complémentaires | Part des organismes complémentaires |
 | --- | --- | --- | --- |
@@ -5175,9 +5169,9 @@ Evolution de la part des organismes complémentaires gérant la CMUC
 | 2003 | 4 688 627 | 668 304 | 14,3 % |
 | 2004 | 4 734 550 | 658 107 | 13,9 % |
 | 2005 | 4 794 300 | 633 700 | 13,2 % |
-<!-- /tableau -->
 
-Source :   Fonds CMU
+- **Source** : Fonds CMU
+<!-- /tableau -->
 
 La part des organismes complémentaires doit être rapprochée des modalités de gestion de la part obligatoire.
 
@@ -5192,7 +5186,7 @@ UNIVERSELLE COMPLÉMENTAIRE
 Répartition des effectifs gérés par les caisses et par les organismes
 
 <!-- tableau id=p222-t212 pages=222 -->
-complémentaires suivant les régimes de rattachement
+- **Titre** : complémentaires suivant les régimes de rattachement
 
 | Au 30 novembre 2005 | Gestion › Régimes de base 1 | Gestion › Organismes complémentaires 2 | Total 3 | Ratio gestion 2/3 4 |
 | --- | --- | --- | --- | --- |
@@ -5201,11 +5195,10 @@ complémentaires suivant les régimes de rattachement
 | CANAM | 128 199 | 32 188 | 160 387 | 20,1% |
 | Autres/SLM | 52 099 | 48 039 | 100 138 | 48,0% |
 | Total | 4 211 293 | 631 769 | 4 843 062 | 13,2% |
+
+- **Lecture** : 4 429 000 bénéficiaires de la CMUC relèvent d’une CPAM au titre de la gestion de leur assurance maladie obligatoire. Sur ces 4 429 000 assurés, 3 898 000 avaient choisi de faire gérer leur CMUC par leur CPAM de rattachement et 531 000 (soit 12 %) avaient retenu un organisme complémentaire pour la gestion de la CMUC.
+- **Source** : Fonds CMU
 <!-- /tableau -->
-
-Lecture :4 429 000 bénéficiaires de la CMUC relèvent d’une CPAM au titre de la gestion de leur assurance maladie obligatoire. Sur ces 4 429 000 assurés, 3 898 000 avaient choisi de faire gérer leur CMUC par leur CPAM de rattachement et 531 000 (soit 12 %) avaient retenu un organisme complémentaire pour la gestion de la CMUC.
-
-Source :  Fonds CMU
 
 Les bénéficiaires de la CMUC dont la part d’assurance maladie obligatoire est gérée par une section locale mutualiste (SLM) sont nombreux à retenir leur mutuelle pour gérer également la part complémentaire 192 . Fin 2005, la mutuelle générale (MG) gérait en assurance maladie obligatoire 8 486 bénéficiaires de la CMUC. Parmi eux, 8 459 avaient choisi MG pour gérer également leur assurance complémentaire. De même, la MGEN gérait au titre de la part obligatoire 3 829 assurés et 2 555 d’entre eux l’avaient choisie comme organisme complémentaire.
 
@@ -5227,7 +5220,7 @@ En ajoutant aux dépenses retenues par le fonds CMU les dépenses de soins et bi
 L’évolution générale des recettes est résumée dans le tableau ci-dessous.
 
 <!-- tableau id=p223-t406 pages=223 -->
-En M€
+- **Titre** : En M€
 
 |  | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | PLF 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5236,9 +5229,9 @@ En M€
 | Taxe sur les tabacs |  |  |  |  |  |  | 178 |
 | Contribution des organismes de protection sociale complémentaire | 280 | 308 | 330 | 359 | 395 | 425 | 656 |
 | Total des recettes brutes | 1 080 | 1 197 | 1 480 | 1 329 | 1 432 | 1 507 | 1 578 |
-<!-- /tableau -->
 
-Source :  Fonds CMU et calculs Cour.
+- **Source** : Fonds CMU et calculs Cour.
+<!-- /tableau -->
 
 \193.  Aux 1 463 M€, il convient d’ajouter les dépenses non couvertes par les forfaits et qui restent à la charge des gestionnaires complémentaires (11 M€), ainsi que les dépenses des régimes d’assurance maladie non couverte par le forfait (93 M€).
 
@@ -5333,7 +5326,7 @@ UNIVERSELLE COMPLÉMENTAIRE
 dépenses sur le régime général. Le souhait de ne pas accroître le déficit de l’assurance maladie conduit alors à revaloriser le forfait au point que certains gestionnaires deviennent bénéficiaires.
 
 <!-- tableau id=p228-t243 pages=228 -->
-Estimation des charges pesant sur les organismes gestionnaires
+- **Titre** : Estimation des charges pesant sur les organismes gestionnaires
 
 |  | 2005 (estimation) › Dépense individuelle déduction 304,5 € | 2005 (estimation) › Gain ou perte par bénéficiaire | 2005 (estimation) › Nombre de bénéficiaire en 2005 | 2005 (estimation) › Gain ou perte au global | 2006 (prévision) › Dépense individuelle déduction 340 € | 2006 (prévision) › Gain ou perte par bénéficiaire | 2006 (prévision) › Nombre de bénéficiaire en 2006 | 2006 (prévision) › Gain ou perte au global |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5344,9 +5337,9 @@ Estimation des charges pesant sur les organismes gestionnaires
 | IP | 290,2 | 14,3 | 12 000 | 171 600 | 304,7 | 36,3 | 12 000 | 423 228 |
 | Assurances | 310,3 | -5,8 | 107 000 | -615 785 | 325,8 | 14,2 | 107 000 | 1 520 604 |
 | Total |  |  | 4 744 000 | -92 767 910 |  |  | 4 823 000 | -891 234 |
-<!-- /tableau -->
 
-Source :  Fonds CMU
+- **Source** : Fonds CMU
+<!-- /tableau -->
 
 Les gains et pertes dus au niveau de remboursement forfaitaire s’équilibreraient globalement. Cependant, les gains réalisés par certains organismes restent des charges pour le fonds CMU alors que les pertes sont à la charge des organismes qui les supportent sans compensation. On peut dans ces conditions s’interroger sur la pertinence du dispositif de remboursement forfaitaire mis en place en 2004. Ces indications renforcent la préconisation d’étudier le rattachement exclusif de la gestion de la part complémentaire de la CMU aux organismes gérant la part obligatoire.
 
@@ -5557,7 +5550,7 @@ LA GESTION DE L’ASSURANCE MALADIE PAR DES MUTUELLES ET DES SOCIÉTÉS D’ASSU
 Estimation des bénéficiaires pris en charge par les organismes
 
 <!-- tableau id=p238-t211 pages=238 -->
-délégataires pour chacun des régimes en 2004
+- **Titre** : délégataires pour chacun des régimes en 2004
 
 | Régime | Personnes prises en charge par l’intermédiaire d’assurances et de mutuelles |
 | --- | --- |
@@ -5567,16 +5560,16 @@ délégataires pour chacun des régimes en 2004
 | Mutuelles de fonctionnaires (L. 712-6) | 5 378 000 |
 | Mutuelles d’étudiants (L. 381-3) | 1 606 000 |
 | Total | 11 306 200 |
-<!-- /tableau -->
 
-Source :   Cour des comptes à partir d’informations provenant des caisses nationales.
+- **Source** : Cour des comptes à partir d’informations provenant des caisses nationales.
+<!-- /tableau -->
 
 ### B – L’emploi de près de 10 000 salariés
 
 La gestion simultanée des parts obligatoire et complémentaire rend difficile l’évaluation des moyens en personnels affectés à la liquidation des prestations du régime de base. Ainsi, selon les organismes, la proportion de la gestion du régime obligatoire, par rapport à celle de l’assurance complémentaire, varie de 50 % à 80 %. La Cour estime à près de 10 000 les salariés employés à cette gestion.
 
 <!-- tableau id=p238-t482 pages=238 -->
-Estimation du nombre de salariés gérant le régime obligatoire en 2003
+- **Titre** : Estimation du nombre de salariés gérant le régime obligatoire en 2003
 
 | Régime | Nombre de salariés |
 | --- | --- |
@@ -5586,9 +5579,9 @@ Estimation du nombre de salariés gérant le régime obligatoire en 2003
 | Mutuelles de fonctionnaires (L. 712-6) | 5 100 |
 | Mutuelles d’étudiants (L. 381-3) | 1 250 |
 | Total | 9 850 |
-<!-- /tableau -->
 
-Source :   Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 239 -->
 <!-- entete-page: 240 COUR DES COMPTES -->
@@ -5708,7 +5701,7 @@ La rémunération207 s’échelonne de 45,3 € à 53,6 € par bénéficiaire s
 Rémunérations de gestion par bénéficiaire pris en charge par les
 
 <!-- tableau id=p244-t329 pages=244 -->
-assureurs et mutuelles en 2004
+- **Titre** : assureurs et mutuelles en 2004
 
 | Régime | Personnes prises en charge | Rémunérations de gestion (en €) | Par personne prise en charge (en €) |
 | --- | --- | --- | --- |
@@ -5719,10 +5712,10 @@ assureurs et mutuelles en 2004
 | Mutuelles d’étudiants (L. 381-3) | 1 606 000 | 82 000 000 | 51,06 |
 | Total | 11 306 200 | 569 200 000 |  |
 
+- **Source** : Cour des comptes à partir d’informations provenant des caisses nationales.
+
 *Chiffres provisoires **Ce chiffre recouvre des écarts très importants, cf. supra, II, A, 1, c.
 <!-- /tableau -->
-
-Source :   Cour des comptes à partir d’informations provenant des caisses nationales.
 
 #### 2 – La rémunération des organismes délégués varie de 3 € à 21 € pour 100 € de prestations servies
 
@@ -5734,7 +5727,7 @@ Une autre perspective amène à relativiser le constat précédent : si l’on r
 revanche, s’agissant des étudiants, le ratio frais de gestion sur prestations s’élève à plus de 21 %.
 
 <!-- tableau id=p245-t231 pages=245 -->
-Taux de rémunérations de gestion par rapport aux prestations servies
+- **Titre** : Taux de rémunérations de gestion par rapport aux prestations servies
 
 | Régime | Rémunérations de gestion 2004 (en €) | Prestations servies en 2004 (en €) | Rémunérations/ prestations |
 | --- | --- | --- | --- |
@@ -5911,7 +5904,7 @@ LA GESTION DE L’ASSURANCE MALADIE PAR DES MUTUELLES ET DES SOCIÉTÉS D’ASSU
 Tableau récapitulatif des coûts d’absorption par le régime général des
 
 <!-- tableau id=p254-t212 pages=254 -->
-gestions des mutuelles de ce régime
+- **Titre** : gestions des mutuelles de ce régime
 
 | Intégration au coût moyen des Charge de 128 CPAM sans économies travail en d'échelle millions | ETP nécessaires | Coûts directs supplémentaires en M € |
 | --- | --- | --- |
@@ -5921,9 +5914,9 @@ gestions des mutuelles de ce régime
 | (1) Total coût absorption | 3 523,5 | 174,4 |
 | (2) Remises de gestion |  | 424,8 |
 | (1) - (2) Economie nette en € |  | 250,4 |
-<!-- /tableau -->
 
-Source :  CNAMTS
+- **Source** : CNAMTS
+<!-- /tableau -->
 
 Ces chiffres sont donnés à titre indicatif et ne tiennent pas compte des conséquences financières liées aux obligations légales de reprise des personnels des mutuelles. Les travaux que la Cour a publiés antérieure-ment sur les mutuelles de la fonction publique216 et sur la gestion des caisses d’assurance maladie217 la conduisent à une appréciation prudente des surcoûts avancés. Il reste que la dispersion de la gestion entre de multiples structures n’est pas de nature à réduire les dépenses de gestion. A titre de comparaison, le transfert aux caisses d’allocations familiales, en 2005, de la gestion des prestations familiales des fonctionnaires s’est effectué sans augmentation des effectifs de ces caisses.
 
@@ -6021,16 +6014,16 @@ L’ACTION SOCIALE DANS LE RÉGIME GÉNÉRAL
 Evolution des dépenses d’action sociale219
 
 <!-- tableau id=p260-t203 pages=260 -->
-(M€)
+- **Titre** : (M€)
 
 |  | 2001 | 2002 | 2003 | 2004 | 2005 | Evolution |
 | --- | --- | --- | --- | --- | --- | --- |
 | Branche famille RG | 2 110 | 2 428 | 2 560 | 2 967 | 3 420 | \+62% |
 | Branche maladie RG | 457 | 539 | 637 | 647 | 661 | \+45% |
 | Branche vieillesse RG | 396 | 348 | 285 | 366 | 344 | -13% |
-<!-- /tableau -->
 
-Source :  CNAF, CNAMTS, CNAVTS.
+- **Source** : CNAF, CNAMTS, CNAVTS.
+<!-- /tableau -->
 
 Les modalités de gestion budgétaire diffèrent également d’une branche à l’autre. Dans toutes les branches du régime général, les moyens affectés à l’action sociale sont déterminés de manière pluriannuelle par les conventions d’objectifs et de gestion signées entre l’Etat et les caisses nationales, mais selon des modalités diverses qui ne garantissent pas toutes le respect des enveloppes fixées. Les modalités du pilotage de l’action des caisses locales par chacune des caisses nationales appellent aussi des appréciations diverses.
 
@@ -6127,7 +6120,7 @@ COUR DES COMPTES
 Crédits d’action sociale
 
 <!-- tableau id=p265-t201 pages=265 -->
-M€
+- **Titre** : M€
 
 |  | 2001 | 2005 | Evolution |
 | --- | --- | --- | --- |
@@ -6140,9 +6133,9 @@ M€
 | Fonds d’investissement | 27 | 97 | \+259 % |
 | Autres | 115 | 72 | -37 % |
 | Total des dépenses du FNAS | 2 110 | 3 420 | \+62,1 % |
-<!-- /tableau -->
 
-Source :   CNAF
+- **Source** : CNAF
+<!-- /tableau -->
 
 En 2005, les dotations d’action sociale ont représenté 812 M€220 les prestations de services ordinaires et contractuelles respectivement 1 383 M€ et 1 056 M€, enfin les dépenses sur les fonds d’investissement en faveur de la petite enfance 97,4 M€221. Au total, prises ensemble, les prestations de service ordinaires et contractuelles représentent aujourd’hui plus de 70 % des dépenses d’action sociale. La proportion n’était que de 50 % en 2000.
 
@@ -6257,7 +6250,7 @@ Les contrats enfance et temps libre ont rencontré un succès croissant auprès 
 COUR DES COMPTES
 
 <!-- tableau id=p271-t201 pages=271 -->
-Evolution du nombre des contrats enfance et temps libre
+- **Titre** : Evolution du nombre des contrats enfance et temps libre
 
 |  | 2001 | 2002 | 2003 | 2004 |
 | --- | --- | --- | --- | --- |
@@ -6267,9 +6260,9 @@ Evolution du nombre des contrats enfance et temps libre
 | › Nombre de contrats temps libre | 2 921 | 3 824 | 4 431 | 4 828 |
 | › Proportion des communes couvertes | 22,9% | 31,4% | 40,5% | 46,7% |
 | › Proportion d’enfants de 6 à 16 ans concernés | 36,5 % | 45,0 | 53,1 % | 62 ,0 % |
-<!-- /tableau -->
 
-Source :  CNAF
+- **Source** : CNAF
+<!-- /tableau -->
 
 L’appréciation à porter sur les contrats sous leur forme actuelle est sévère. En premier lieu, les dépenses qui en résultent ne sont pas maîtrisées. En deuxième lieu, les moyens affectés à ces dispositifs ont été répartis de manière insuffisamment sélective. Enfin, leurs résultats sont mal évalués.
 
@@ -6487,9 +6480,9 @@ Le FNASS, alimenté par une fraction du produit des cotisations d’assurance-ma
 | Total action sanitaire et sociale (3)=(1)+(2) | 429 | 546 |
 | Actions conventionnelles | 27 | 114 |
 | Total dépenses du FNASS | 457 | 660 |
-<!-- /tableau -->
 
-Source :   CNAMTS (budgets réalisés)
+- **Source** : CNAMTS (budgets réalisés)
+<!-- /tableau -->
 
 Toutes les dépenses retracées dans le FNASS ne relèvent pas des champs de l’action sanitaire et sociale.
 
@@ -6960,7 +6953,7 @@ Les réformes des retraites de 1993 et 2003 ont visé, d’une part, à aligner 
 310 COUR DES COMPTES
 
 <!-- tableau id=p305-t201 pages=305 -->
-Le poids des régimes spéciaux en 2004
+- **Titre** : Le poids des régimes spéciaux en 2004
 
 | Régimes | Bénéficiaires | Cotisants actifs | Charges (M€) | Produits (M€) |
 | --- | --- | --- | --- | --- |
@@ -7044,7 +7037,7 @@ La situation des trois régimes est dégradée. C’est à la SNCF qu’elle l�
 #### 2 – Les caractéristiques des populations
 
 <!-- tableau id=p307-t226 pages=307 -->
-Caractéristiques des populations des régimes spéciaux en 2004
+- **Titre** : Caractéristiques des populations des régimes spéciaux en 2004
 
 |  | IEG | SNCF | RATP |
 | --- | --- | --- | --- |
@@ -7063,9 +7056,9 @@ Caractéristiques des populations des régimes spéciaux en 2004
 | › Durée moyenne de service de la pension | 23,8 ans | 26,2 ans | 24,8 ans |
 | ›› Age moyen des retraités | 68,6 ans | 70,8 ans | 68,6 ans |
 | › Age moyen au décès | 79,4 ans | 81,8 ans | 79,3 ans |
-<!-- /tableau -->
 
-Source :   Régimes spéciaux. Le nombre d’annuités et l’âge d’ouverture d’un droit
+- **Source** : Régimes spéciaux. Le nombre d’annuités et l’âge d’ouverture d’un droit
+<!-- /tableau -->
 
 direct concernent les cotisants ayant liquidé en 2004. Les durées de services et les âges moyens au décès selon le type de droit se rapportent aux retraités décédés en 2004.
 
@@ -7104,7 +7097,7 @@ Les taux de liquidation dans le régime ont diminué au cours des dernières ann
 314 COUR DES COMPTES
 
 <!-- tableau id=p309-t197 pages=309 -->
-Taux de liquidation et pension moyenne en 2004
+- **Titre** : Taux de liquidation et pension moyenne en 2004
 
 |  | IEG | SNCF | RATP |
 | --- | --- | --- | --- |
@@ -7121,9 +7114,9 @@ Taux de liquidation et pension moyenne en 2004
 | ›› Hommes | 27 438 € | nd. | 21 576 € |
 | › Femmes | 18 428 € | nd. | 17 040 € |
 | › Ensemble | nd. | 18 800 € | 20 760 € |
-<!-- /tableau -->
 
-Source :  Régimes spéciaux. IEG : le taux de liquidation intègre la majoration pour
+- **Source** : Régimes spéciaux. IEG : le taux de liquidation intègre la majoration pour
+<!-- /tableau -->
 
 enfant. SNCF et RATP : statistiques tous collèges.
 
@@ -7166,15 +7159,15 @@ Cet aspect est illustré dans l’exemple suivant. On considère différents pro
 Rapport entre le dernier salaire d’activité et le salaire de référence
 
 <!-- tableau id=p311-t212 pages=311 -->
-utilisé pour calculer la pension dans le régime général
+- **Titre** : utilisé pour calculer la pension dans le régime général
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | Taux de croissance annuel moyen du salaire réel durant la carrière | 1% | 2% | 3% | 4% |
 | › Rapport entre le dernier salaire d’activité et le salaire de référence | 106,3% | 122,8% | 136,9% | 151,0% |
-<!-- /tableau -->
 
-Source :   Cour des comptes. Hypothèses : durée de carrière de 40 ans, liquidation le
+- **Source** : Cour des comptes. Hypothèses : durée de carrière de 40 ans, liquidation le
+<!-- /tableau -->
 
 1er juillet 2005, salaire de référence dans le régime général calculé avec le barème des coefficients de revalorisation en vigueur en 2005 et égal à la moyenne des 22 meilleures années.
 
@@ -7199,14 +7192,14 @@ Ce constat doit toutefois être amendé pour tenir compte du fait que l’assiet
 Rapport entre le salaire brut liquidable et la rémunération brute totale
 
 <!-- tableau id=p312-t372 pages=312 -->
-en 2004
+- **Titre** : en 2004
 
 | IEG | SNCF | RATP |
 | --- | --- | --- |
 | 74,0% | 88,9% | 87,0% |
-<!-- /tableau -->
 
-Source :  Régimes spéciaux. Le salaire brut liquidable est le salaire sur lequel sont
+- **Source** : Régimes spéciaux. Le salaire brut liquidable est le salaire sur lequel sont
+<!-- /tableau -->
 
 calculés les droits à la retraite. Les régimes des IEG et de la RATP ont fourni une donnée estimée de ce ratio.
 
@@ -7269,16 +7262,16 @@ Les bonifications d’annuités liquidables au titre de l’emploi occupé n’e
 Age moyen de départ à la retraite et bonifications d’annuités liquidables
 
 <!-- tableau id=p315-t208 pages=315 -->
-en 2004
+- **Titre** : en 2004
 
 |  |  | Age moyen de départ (droit direct) | Bonifications d’annuités liquidables |
 | --- | --- | --- | --- |
 | IEG | Hommes Femmes | 56,0 ans 54,3 ans | 4,2 années 2,9 années |
 | › SNCF | Agents de conduite Autres catégories Ensemble | 50,3 ans 55,1 ans | 4,9 années 0,8 années |
 | ›› RATP | Hommes Femmes | 54,8 ans 55,0 ans | 4,3 années 4,9 années |
-<!-- /tableau -->
 
-Source :  Régimes spéciaux. Lecture du tableau : en 2004 les agents de conduite de la
+- **Source** : Régimes spéciaux. Lecture du tableau : en 2004 les agents de conduite de la
+<!-- /tableau -->
 
 SNCF ont liquidé à l’âge de 50,3 ans en ayant validé 4,9 années de bonifications. Les bonifications comprennent la bonification de traction et la bonification pour campagnes militaires.
 
@@ -7389,7 +7382,7 @@ LES RÉGIMES SPÉCIAUX DE RETRAITE DES INDUSTRIES ÉLECTRIQUES ET GAZIÈRES, DE 
 Régime des IEG en 2005. Décomposition des charges avec leurs
 
 <!-- tableau id=p322-t212 pages=322 -->
-modalités de financement
+- **Titre** : modalités de financement
 
 | Charges |  | M€ | Mode de financement |
 | --- | --- | --- | --- |
@@ -7407,9 +7400,9 @@ modalités de financement
 | Contributions exceptionnelles forfaitaires et libératoires |  |  |  |
 | Soulte CNAVTS activités non régulées |  | 3 056 | Appel à cotisations employeur |
 | Apports aux réserves techniques et au fonds de gestion des régimes complémentaires |  | 718 | Appel à cotisations employeur |
-<!-- /tableau -->
 
-Source :  Cour des comptes d’après les informations fournies par la CNIEG (chiffres
+- **Source** : Cour des comptes d’après les informations fournies par la CNIEG (chiffres
+<!-- /tableau -->
 
 provisoires). La soulte CNAVTS pour les activités régulées comprend le versement annualisé de 287 M€ et un versement en 2005 de 33 M€ au titre des activités non régulées, parce que la clé de partage définitive des droits spécifiques passés entre les activités non régulées et les activités régulées a été fixée à 39,57 % / 60,43 %. Elle se substitue à une clé provisoire fixée à 40 % / 60 %. Cet écart entre la clé de partage provisoire et la clé définitive explique les différences existant entre les montants figurant dans le tableau et ceux qui sont mentionnés dans le paragraphe a).
 
@@ -7462,7 +7455,7 @@ Comme le niveau des droits des affiliés est inchangé, les droits spécifiques 
 330 COUR DES COMPTES
 
 <!-- tableau id=p325-t197 pages=325 -->
-Le financement du régime de la RATP à partir de 2006
+- **Titre** : Le financement du régime de la RATP à partir de 2006
 
 |  | Dépenses | Financement |
 | --- | --- | --- |
@@ -7476,9 +7469,9 @@ Le financement du régime de la RATP à partir de 2006
 | ››› |  | Pour la part après 2005 : budget de l’Etat dans la limite d’un volume d’emplois de 45 000 RATP au-delà de cette limite |
 | ››› Autres dépenses | Transferts de compensation démographique | Budget de l’Etat |
 | ›› | Dépenses de gestion administrative de la caisse | Taux employeur RATP 0,43 % |
-<!-- /tableau -->
 
-Source :   Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 Cette charge est estimée à 450 M€. L’Etat s’en acquittera par deux voies. D’une part, un crédit de paiement de 374,11 M€ a été inscrit dans la loi de finances de 2006, au titre de la subvention d’équilibre au régime de retraite de la RATP. D’autre part, la hausse des cotisations induite par l’adossement est évaluée à 96,3 M€ TTC, effets induits compris261. Elle sera intégralement compensée par l’Etat aux collectivités membres du STIF.
 
@@ -7611,7 +7604,7 @@ LES RÉGIMES SPÉCIAUX DE RETRAITE DES INDUSTRIES ÉLECTRIQUES ET GAZIÈRES, DE 
 Déficits actuariels et variation du taux de cotisation
 
 <!-- tableau id=p332-t201 pages=332 -->
-(M€ de 2003 et points de cotisation)
+- **Titre** : (M€ de 2003 et points de cotisation)
 
 |  | 2005-2015 | 2005-2025 | 2005-2035 | 2005-2050 |
 | --- | --- | --- | --- | --- |
@@ -7621,9 +7614,9 @@ Déficits actuariels et variation du taux de cotisation
 | RATP |  |  |  |  |
 | -déficit actuariel | - 645 | - 2 648 | - 5 660 | - 11 393 |
 | -variation du taux de cotisation | \+3,86 | \+ 8,30 | \+ 12,01 | \+ 16,30 |
-<!-- /tableau -->
 
-Source :  Cour des comptes. La variation du taux de cotisation indique de combien il
+- **Source** : Cour des comptes. La variation du taux de cotisation indique de combien il
+<!-- /tableau -->
 
 faut augmenter en points dès 2005 (ou diminuer en cas d’excédent) le taux de cotisation pour annuler le déficit actuariel de la période de projection.
 
@@ -9104,10 +9097,8 @@ A cet égard, le financement des droits spécifiques passés afférents aux acti
 
 <!-- p. 402 -->
 
-##### GLOSSAIRE
-
 <!-- tableau id=p402-t209 pages=402-403 -->
-GLOSSAIRE
+- **Titre** : GLOSSAIRE
 
 |  |  |
 | --- | --- |
@@ -9186,7 +9177,7 @@ GLOSSAIRE
 GLOSSAIRE
 
 <!-- tableau id=p404-t173 pages=404-405 -->
-413
+- **Titre** : 413
 
 |  | travailleurs salariés |
 | --- | --- |
@@ -9263,7 +9254,7 @@ GLOSSAIRE
 GLOSSAIRE
 
 <!-- tableau id=p406-t173 pages=406-407 -->
-415
+- **Titre** : 415
 
 |  |  |
 | --- | --- |
@@ -9341,7 +9332,7 @@ GLOSSAIRE
 GLOSSAIRE
 
 <!-- tableau id=p408-t173 pages=408-409 -->
-417
+- **Titre** : 417
 
 |  |  |
 | --- | --- |

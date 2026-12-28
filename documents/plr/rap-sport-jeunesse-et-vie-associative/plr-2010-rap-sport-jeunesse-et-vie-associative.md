@@ -37,7 +37,6 @@ errata: []
 # SPORT, JEUNESSE ET VIE ASSOCIATIVE
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -193,10 +192,8 @@ Elle se situe dans le prolongement de la conférence nationale de la vie associa
 
 ### OBJECTIF : Accroître la pratique sportive, notamment au sein des clubs, en apportant une attention particulière aux publics prioritaires
 
-### Indicateur 219-1.1 : Licences délivrées par les fédérations sportives : nombre et taux par publics prioritaires
-
 <!-- tableau id=p011-t224 pages=11 -->
-Indicateur 219-1.1 : Licences délivrées par les fédérations sportives : nombre et taux par publics prioritaires
+- **Titre** : Indicateur 219-1.1 : Licences délivrées par les fédérations sportives : nombre et taux par publics prioritaires
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 219) | Unité | Réalisation 2010 |
 | --- | --- | --- |
@@ -209,10 +206,8 @@ Indicateur 219-1.1 : Licences délivrées par les fédérations sportives : nomb
 
 ### OBJECTIF : Conforter le rang de la France parmi les grandes nations sportives.
 
-### Indicateur 219-4.1 : Rang sportif de la France
-
 <!-- tableau id=p011-t394 pages=11 -->
-Indicateur 219-4.1 : Rang sportif de la France
+- **Titre** : Indicateur 219-4.1 : Rang sportif de la France
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 4 du programme n° 219) | Unité | Réalisation 2010 |
 | --- | --- | --- |
@@ -222,10 +217,8 @@ Indicateur 219-4.1 : Rang sportif de la France
 
 ### OBJECTIF : Améliorer la capacité des expérimentations à préfigurer des politiques de jeunesse innovantes
 
-### Indicateur 163-4.2 : Part des expérimentations contrôlées dans l’ensemble des expérimentations
-
 <!-- tableau id=p011-t532 pages=11 -->
-Indicateur 163-4.2 : Part des expérimentations contrôlées dans l’ensemble des expérimentations
+- **Titre** : Indicateur 163-4.2 : Part des expérimentations contrôlées dans l’ensemble des expérimentations
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 4 du programme n° 163) | Unité | Réalisation 2010 |
 | --- | --- | --- |
@@ -427,10 +420,8 @@ Enfin, le taux d’insertion professionnelle des sportif(ve)s de haut niveau deu
 <!-- p. 20 -->
 <!-- entete-page: 20 Sport Programme n° 219 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p020-t150 pages=20 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -464,10 +455,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p021-t254 pages=21 lignes="Prévision LFI 2010|Consommation 2010" -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -486,10 +475,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | Total des AE consommées |  |  | 57 753 763 | 22 928 986 | 158 807 667 | 239 490 416 |  |
 <!-- /tableau -->
 
-### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p021-t502 pages=21 lignes="Prévision LFI 2010|Consommation 2010" -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -513,10 +500,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p022-t255 pages=22 lignes="Prévision LFI 2009|Consommation 2009" -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -532,10 +517,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | Total des AE consommées |  |  | 55 841 535 | 14 729 344 | 175 302 801 |  | 245 873 680 |
 <!-- /tableau -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p022-t464 pages=22 lignes="Prévision LFI 2009|Consommation 2009" -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -573,10 +556,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 24 -->
 <!-- entete-page: 24 Sport Programme n° 219 CRÉDITS DU PROGRAMME PLR 2010 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p024-t236 pages=24 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2009 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Consommées en 2010 (*) | Crédits de paiement › Consommés en 2009 (*) | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Consommés en 2010 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -597,10 +578,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p024-t587 pages=24 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2009 | Autorisations d’engagement › Prévues en LFI pour 2010 | Autorisations d’engagement › Ouvertes en 2010 | Crédits de paiement › Ouverts en 2009 | Crédits de paiement › Prévus en LFI pour 2010 | Crédits de paiement › Ouverts en 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -614,10 +593,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRET D’AVANCE
-
 <!-- tableau id=p025-t274 pages=25 -->
-DÉCRET D’AVANCE
+- **Titre** : DÉCRET D’AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -626,10 +603,8 @@ DÉCRET D’AVANCE
 | Total |  |  |  |  |  | 4 241 000 |  | 5 151 000 |
 <!-- /tableau -->
 
-### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p025-t403 pages=25 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -638,10 +613,8 @@ ARRÊTÉ DE REPORT
 | Total |  | 23 331 960 |  | 4 530 651 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
-
 <!-- tableau id=p025-t532 pages=25 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -667,10 +640,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 <!-- p. 26 -->
 <!-- entete-page: 26 Sport Programme n° 219 CRÉDITS DU PROGRAMME PLR 2010 -->
 
-### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p026-t137 pages=26 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -680,10 +651,8 @@ LOI DE FINANCES RECTIFICATIVE
 | Total |  | 110 500 |  | 110 500 |  | 2 202 717 |  | 2 187 194 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p026-t278 pages=26 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -699,10 +668,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2010 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2010. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2010.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (2)
-
-<!-- tableau id=p027-t342 pages=27 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
+<!-- tableau id=p027-t342 pages=27 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -725,10 +693,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p028-t236 pages=28 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -854,7 +820,7 @@ Le tableau, ci-dessus, indique pour 2010 :
 ### INDICATEUR 1.2 : Répartition des subventions de la part territoriale du CNDS par montant alloué
 
 <!-- tableau id=p032-t229 pages=32 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -875,7 +841,7 @@ La part des subventions du CNDS inférieures à 750 € doit être ramenée à z
 ### INDICATEUR 1.3 : Proportion des crédits de la part territoriale du CNDS affectée aux publics prioritaires
 
 <!-- tableau id=p032-t536 pages=32 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -914,7 +880,7 @@ S’agissant des publics socialement défavorisés (ZUS et DSR), il est constat�
 ### INDICATEUR 2.1 : Nombre de fédérations sportives présentant une situation financière fragile ou dégradée
 
 <!-- tableau id=p034-t290 pages=34 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -933,7 +899,7 @@ La rigueur financière des fédérations sportives est appréciée à travers le
 ### INDICATEUR 2.2 : Taux d’autofinancement des fédérations sportives
 
 <!-- tableau id=p034-t592 pages=34 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -955,7 +921,7 @@ La mise en œuvre de la LOLF au ministère des sports – en retenant, de façon
 ### INDICATEUR 3.1 : Répartition des équipements sportifs sur le territoire
 
 <!-- tableau id=p035-t658 pages=35 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -974,7 +940,7 @@ La notion d’équipement sportif recèle une grande diversité. Ainsi, l’indi
 ### INDICATEUR 3.2 : Proportion des subventions d’équipement du CNDS octroyées aux départements "sous-équipés".
 
 <!-- tableau id=p036-t656 pages=36 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1019,7 +985,7 @@ Sous-indicateur 4.1.1 Un nombre de points est attribué à chaque nation ayant d
 ### INDICATEUR 4.2 : Part des sportifs de haut niveau accueillis dans le réseau des établissements.
 
 <!-- tableau id=p038-t709 pages=38 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1034,7 +1000,7 @@ Commentaires techniques
 L'indicateur rapporte en numérateur la population des sportifs de haut niveau (Elite, sénior, jeune, reconversion) et en dénominateur l'ensemble des sportifs (haut niveau, espoirs, partenaires d'entraînement, non classés sur listes ministérielles) inscrits dans les structures validées dans les parcours de l'excellence sportive (PES) implantées dans les établissements nationaux du ministère des sports (INSEP, IFCE, ENSM, ENVSN ou CREPS). Les sportifs occasionnels non rattachés à l'une de ces structures, mais bénéficiant de prestations au sein de l'établissement public ne sont pas concernés par cet indicateur. Cet indicateur a pour objectif de mesurer l’attractivité de ces établissements à l’égard des sportifs présentant le plus grand potentiel de résultats dans les grandes compétitions internationales. La concentration de ce réseau d’établissements sur leurs missions nationales, en particulier le sport de haut niveau, la qualité des prestations qui y sont offertes, de mieux en mieux connues et reconnues par les fédérations et les sportifs, ainsi que les programmes de rénovation ambitieux visant à y améliorer les conditions de vie et d’entraînement (INSEP) conduisent à estimer que le taux de sportifs de haut niveau devrait connaître une progression régulière tout au long de l’olympiade. Source des Données : Bureau du sport de haut niveau, des filières et des établissements nationaux – Direction des sports ANALYSE DES RÉSULTATS
 
 <!-- tableau id=p039-t360 pages=39 -->
-Rang sportif de la France apprécié aux Jeux Olympiques d’été et d’hiver Selon cet indicateur, la hiérarchie des 10 premières nations mondiales en 2010 est la suivante :
+- **Titre** : Rang sportif de la France apprécié aux Jeux Olympiques d’été et d’hiver Selon cet indicateur, la hiérarchie des 10 premières nations mondiales en 2010 est la suivante :
 
 | Rang 2010 | Pays | JO Pékin 2008 | JO Vancouver 2010 | Cumul Indice POP |
 | --- | --- | --- | --- | --- |
@@ -1084,7 +1050,7 @@ Au regard des critères économiques et démographiques, notre pays occupe déso
 ### INDICATEUR 5.1 : Nombre de sportifs de haut niveau ou « espoirs » ayant satisfait aux obligations de suivi médical complet au cours de l’année rapporté au nombre total de sportifs de haut niveau ou espoirs
 
 <!-- tableau id=p041-t215 pages=41 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1099,7 +1065,7 @@ Le nombre de sportif(ive)s de haut niveau et de sportif(ive)s classé(e)s « esp
 ### INDICATEUR 5.2 : Coût moyen global des contrôles et des analyses anti-dopage
 
 <!-- tableau id=p041-t536 pages=41 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1138,7 +1104,7 @@ Coût moyen global des contrôles et analyses antidopage (5.2.1) : Rappel : ce n
 ### INDICATEUR 5.3 : Nombre de contrôles hors compétition / nombre total de contrôles
 
 <!-- tableau id=p042-t518 pages=42 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1182,7 +1148,7 @@ Le taux de sportifs de haut niveau ayant bénéficié d’un suivi médical comp
 ### INDICATEUR 6.1 : Proportion de diplômés qui occupent effectivement un emploi en rapport avec la qualification obtenue après la délivrance du diplôme
 
 <!-- tableau id=p044-t227 pages=44 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1207,7 +1173,7 @@ Source des données : Mission des Études, de l’Observation et des Statistique
 ### INDICATEUR 6.2 : Part des formations assurées dans le réseau des établissements correspondant aux activités en environnement spécifique et aux secteurs en tension
 
 <!-- tableau id=p045-t160 pages=45 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1258,7 +1224,7 @@ Sources des données : Bureau  de la coordination des certifications et du servi
 ### INDICATEUR 6.3 : Taux d’insertion professionnelle des sportif(ve)s de haut niveau
 
 <!-- tableau id=p046-t148 pages=46 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1290,10 +1256,8 @@ Parmi les titulaires d’un BEES 1er degré ou d’un BPJEPS « sport » en empl
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p047-t221 pages=47 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1314,10 +1278,8 @@ Parmi les titulaires d’un BEES 1er degré ou d’un BPJEPS « sport » en empl
 
 (*) hors FDC et ADP pour les montants de la LFI PARTICIPATION À LA MISE EN ŒUVRE DU PLAN DE RELANCE DE L’ÉCONOMIE
 
-### VERSEMENTS À DES OPÉRATEURS DU PROGRAMME
-
 <!-- tableau id=p047-t551 pages=47 -->
-VERSEMENTS À DES OPÉRATEURS DU PROGRAMME
+- **Titre** : VERSEMENTS À DES OPÉRATEURS DU PROGRAMME
 
 | Opérateur | Programme de la mission « Plan de relance de l’économie » à partir duquel le versement a été effectué | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1392,7 +1354,9 @@ En 2008, 2009 et 2010, le loyer est fonction de l'état d'avancement de la mise 
 <!-- p. 50 -->
 <!-- entete-page: 50 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
-<!-- tableau id=p050-t120 pages=50 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+<!-- tableau id=p050-t120 pages=50 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Unité** : (en millions d’euros)
+
 |  |  | Années antérieures › Prévision | Années antérieures › Consommation | 2009 › Prévision | 2009 › Consommation | 2010 › Prévision | 2010 › Consommation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | Autorisations d’engagement | 61 | 90 | 0 | 0 | 0 | 2 |
@@ -1412,7 +1376,7 @@ Pour l’investissement, le loyer contractuel prévu (4,3 M€ en CP uniquement)
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p050-t421 pages=50 -->
-Génération CPER 2007-2013
+- **Titre** : Génération CPER 2007-2013
 
 | Action | PAP 2010 › Rappel du montant initial | Prévision 2010 › Autorisations d’engagement | Prévision 2010 › Crédits de paiement | Consommation 2010 › Autorisations d’engagement | Consommation 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
@@ -1421,7 +1385,7 @@ Génération CPER 2007-2013
 <!-- /tableau -->
 
 <!-- tableau id=p050-t520 pages=50 -->
-Consommation 2010 (synthèse)
+- **Titre** : Consommation 2010 (synthèse)
 
 | Autorisations d’engagement | Crédits de paiement |  |
 | --- | --- | --- |
@@ -1439,10 +1403,8 @@ Les 0,6 M€ versés en 2010, conformément à la prévision actualisée, concer
 <!-- p. 51 -->
 <!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 51 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p051-t180 pages=51 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1467,9 +1429,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | CP consommés en 2010 sur engagements antérieurs à 2010 (5) = (7) - (6) | CP consommés en 2010 sur engagements 2010 (6) | Total des CP consommés en 2010 (7) |
 | --- | --- | --- |
 | 34 910 908 34 910 908 | 208 637 653 208 637 653 | 243 548 561 243 548 561 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP. ANALYSE DES RÉSULTATS
 
@@ -1494,10 +1456,8 @@ Nord de l’INSEP, pour laquelle il reste à payer 59,8 M€ ;
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Promotion du sport pour le plus grand nombre
-
 <!-- tableau id=p052-t204 pages=52 -->
-ACTION n° 01 : Promotion du sport pour le plus grand nombre
+- **Titre** : ACTION n° 01 : Promotion du sport pour le plus grand nombre
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1507,10 +1467,8 @@ ACTION n° 01 : Promotion du sport pour le plus grand nombre
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p052-t353 pages=52 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1551,10 +1509,8 @@ Les crédits ouverts ont permis de financer principalement les actions et le fon
 
 Cette dépense correspond à des subventions versées aux écoles et à l’INSEP pour la mise en œuvre d’actions entrant dans le champ de protocoles et d’accords intergouvernementaux.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p053-t201 pages=53 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1565,10 +1521,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Il s’agit d’une erreur d’imputation au niveau déconcentré, les dépenses d’investissement devant relever de l’action 02 « Développement du sport de haut niveau ».
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p053-t386 pages=53 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1613,10 +1567,8 @@ Actions de relations internationales : AE = 0,54 M€ ; CP = 0,57 M€ Les créd
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p054-t500 pages=54 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1660,10 +1612,8 @@ Le ministère a attribué à l’INSEP une subvention pour charges de service pu
 
 - le financement d’insuffisances de trésorerie (0,459 M€) dans le cadre de la liquidation des comptes de CREPS dissous (Franche-Comté et Picardie). Pour les Écoles nationales, les subventions destinées au fonctionnement des filières de haut niveau se sont élevées à 1,027 M€ en AE et 1,036 M€ en CP, le dépassement par rapport à la prévision en LFI 2010 (+ 0,8 M€) s’expliquant principalement par une mobilisation exceptionnelle de crédits en fin de gestion (par dégel de la réserve de précaution) au profit de l’IFCE (0,6 M€). Par ailleurs, le ministère a versé 0,07 M€ en AE et 1 M€ en CP à l’Opérateur du patrimoine et des projets immobiliers culturels (OPPIC), issu de la fusion de l’EMOC et du Service national des travaux (SNT), au titre du mandat qu’il lui a confié pour la reconstruction du stade aquatique de l’INSEP. L’OPPIC étant un opérateur de l’État, la dotation qui lui est versée ne relève pas du titre 5 – comme mentionné initialement dans chacun des PAP – mais a bien été effectuée en gestion 2010 sous forme d’une subvention pour charges de service public.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p055-t633 pages=55 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1689,7 +1639,7 @@ Le loyer couvrant l’investissement (L1 et L4) correspond à l’amortissement,
 - des retards sur la rénovation de deux grandes halles (Marie-Thérèse Eyquem et Letessier).
 
 <!-- tableau id=p056-t341 pages=56 -->
-Années antérieures à 20101 Exécution 2010 Total
+- **Titre** : Années antérieures à 20101 Exécution 2010 Total
 
 |  | AE | CP | AE | CP | AE | CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1711,10 +1661,8 @@ Les principales dépenses (en CP) ont été effectuées au profit des CREPS de C
 <!-- p. 57 -->
 <!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 57 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p057-t150 pages=57 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1750,10 +1698,8 @@ Le coût de l’exonération de charges sociales accordée au titre de la rémun
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p058-t599 pages=58 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1783,10 +1729,8 @@ Sécurité de l’usager et actions diverses : AE = 0,361 M€ ; CP = 0,304 M€
 
 Une enveloppe de 0,185 M€ en AE = CP a été affectée aux actions de recherche menées au niveau national avec l’Institut de Recherche Médicale et d’Épidémiologie du Sport (IRMES) rattaché à l’INSEP. En outre, 0,3 M€  en AE et 0,287 M€ en CP ont été attribués pour le pôle ressources « sport et santé » (installé au CREPS de Vichy) ainsi que pour des actions relevant de la prévention par le sport ou de la médecine du sport menées par l’INSEP.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p059-t361 pages=59 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1814,10 +1758,8 @@ Les services déconcentrés du ministère ont consenti une dépense de 0,633 M�
 <!-- p. 60 -->
 <!-- entete-page: 60 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
-### ACTION n° 04 : Promotion des métiers du sport
-
 <!-- tableau id=p060-t147 pages=60 -->
-ACTION n° 04 : Promotion des métiers du sport
+- **Titre** : ACTION n° 04 : Promotion des métiers du sport
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1827,10 +1769,8 @@ ACTION n° 04 : Promotion des métiers du sport
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p060-t297 pages=60 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1865,10 +1805,8 @@ Subventions spécifiques versées aux CREPS pour mener des actions touchant à l
 
 Ces subventions, attribuées au niveau déconcentré (dans le cadre des BOP régionaux), ont permis notamment de financer la formation initiale conduisant aux qualifications sportives pour 0,824 M€, le dispositif parcours animation sport (PAS) pour 0,331 M€ et diverses actions de professionnalisation de l’encadrement pour 0,062M€.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p061-t225 pages=61 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1917,10 +1855,8 @@ Les crédits d’intervention  consommés dans le domaine de la conception des c
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p063-t221 pages=63 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Réalisation 2009 (RAP 2009) › Autorisations d’engagement | Réalisation 2009 (RAP 2009) › Crédits de paiement | LFI 2010 › Autorisations d’engagement | LFI 2010 › Crédits de paiement | Réalisation 2010 › Autorisations d’engagement | Réalisation 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1932,10 +1868,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p063-t423 pages=63 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › contrats | Prévision 2010 (3) › ETPT rémunérés par ce programme | Prévision 2010 (3) › ETP rémunérés par les opérateurs › sous | Prévision 2010 (3) › ETP rémunérés par les opérateurs › hors | Prévision 2010 (3) › ETP rémunérés par les opérateurs › contrats | Réalisation 2010 › ETPT rémunérés par ce programme | Réalisation 2010 › ETP rémunérés par les opérateurs › sous | Réalisation 2010 › ETP rémunérés par les opérateurs › hors | Réalisation 2010 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1995,10 +1929,9 @@ S’agissant des transferts, ils correspondent à des aides à la formation vers
 
 ### CENTRES D’ÉDUCATION POPULAIRE ET DE SPORT
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p065-t250 pages=65 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p065-t250 pages=65 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou autre programme intéressé ou nature de la dépense | Réalisation 2009 (RAP 2009) › Autorisations d’engagement | Réalisation 2009 (RAP 2009) › Crédits de paiement | LFI 2010 › Autorisations d’engagement | LFI 2010 › Crédits de paiement | Réalisation 2010 › Autorisations d’engagement | Réalisation 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2022,7 +1955,7 @@ FINANCEMENT DE L’ÉTAT
 ### COMPTES FINANCIERS 2010 DE L’OPÉRATEUR
 
 <!-- tableau id=p065-t579 pages=65 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget prévisionnel | Comptes financiers (1) | Produits | Budget prévisionnel | Comptes financiers (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2042,7 +1975,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: 66 Sport Programme n° 219 OPÉRATEURS PLR 2010 -->
 
 <!-- tableau id=p066-t131 pages=66 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Comptes financiers (1) | Ressources | Budget prévisionnel | Comptes financiers (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2058,8 +1991,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p066-t365 pages=66 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
-Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p066-t365 pages=66 lignes=Prévision|Consommation -->
+- **Titre** : Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2083,10 +2017,8 @@ Avertissement : Les dépenses 2010 présentées par destination n’incluent pas
 
 La prévision 2010 est celle mentionnée dans le PAP 2011. La consommation retenue est celle des projets de comptes financiers 2010 qui seront soumis à la validation des conseils d’administration des CREPS au printemps 2011
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p066-t659 pages=66 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2009 (1) | Prévision 2010 (2) | Réalisation 2010 |
 | --- | --- | --- | --- |
@@ -2122,7 +2054,7 @@ Le CNDS ne reçoit pas de crédits de l’État. Il perçoit les taxes qui lui s
 ### COMPTES FINANCIERS 2010 DE L’OPÉRATEUR
 
 <!-- tableau id=p068-t276 pages=68 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget prévisionnel | Comptes financiers (1) | Produits | Budget prévisionnel | Comptes financiers (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2139,7 +2071,7 @@ Compte de résultat (en milliers d’euros)
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- tableau id=p068-t467 pages=68 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Comptes financiers (1) | Ressources | Budget prévisionnel | Comptes financiers (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2155,8 +2087,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p068-t681 pages=68-69 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
-Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p068-t681 pages=68-69 lignes=Prévision|Consommation -->
+- **Titre** : Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2181,7 +2114,7 @@ Avertissement : Les dépenses 2010 présentées par destination n’incluent pas
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p069-t364 pages=69 -->
-Crédits de paiement de la génération CPER 2000-2006
+- **Titre** : Crédits de paiement de la génération CPER 2000-2006
 
 | CP 2010 › Prévision | CP 2010 › Consommation | CP sur engagements à couvrir après 2010 › Prévision | CP sur engagements à couvrir après 2010 › Prévision actualisée |
 | --- | --- | --- | --- |
@@ -2189,7 +2122,7 @@ Crédits de paiement de la génération CPER 2000-2006
 <!-- /tableau -->
 
 <!-- tableau id=p069-t440 pages=69 -->
-Génération CPER 2007-2013
+- **Titre** : Génération CPER 2007-2013
 
 | PAP 2010 › Rappel du montant initial | Prévision 2010 › Autorisations d’engagement | Prévision 2010 › Crédits de paiement | Consommation 2010 › Autorisations d’engagement | Consommation 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2197,7 +2130,7 @@ Génération CPER 2007-2013
 <!-- /tableau -->
 
 <!-- tableau id=p069-t521 pages=69 -->
-Consommation 2010 (synthèse)
+- **Titre** : Consommation 2010 (synthèse)
 
 | Autorisations d’engagement | Crédits de paiement |  |
 | --- | --- | --- |
@@ -2239,10 +2172,9 @@ Un contrat de performance a été conclu pour la période 2009-2011.
 
 ### ECOLES NATIONALES DES SPORTS
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p070-t402 pages=70 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p070-t402 pages=70 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou autre programme intéressé ou nature de la dépense | Réalisation 2009 (RAP 2009) › Autorisations d’engagement | Réalisation 2009 (RAP 2009) › Crédits de paiement | LFI 2010 › Autorisations d’engagement | LFI 2010 › Crédits de paiement | Réalisation 2010 › Autorisations d’engagement | Réalisation 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2261,7 +2193,7 @@ Périmètre : IFCE + ENSM + ENVSN
 ### COMPTES FINANCIERS 2010 DE L’OPÉRATEUR
 
 <!-- tableau id=p070-t640 pages=70 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget prévisionnel | Comptes financiers (1) | Produits | Budget prévisionnel | Comptes financiers (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2281,7 +2213,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLR 2010 OPÉRATEURS Programme n° 219 Sport 71 -->
 
 <!-- tableau id=p071-t144 pages=71 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Comptes financiers (1) | Ressources | Budget prévisionnel | Comptes financiers (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2297,8 +2229,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p071-t378 pages=71 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
-Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p071-t378 pages=71 lignes=Prévision|Consommation -->
+- **Titre** : Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2312,10 +2245,8 @@ Avertissement : Les dépenses 2010 présentées par destination n’incluent pas
 | Total des crédits consommés |  | 738 | 4 752 |  | 282 | 5 772 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p071-t550 pages=71 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2009 (1) | Prévision 2010 (2) | Réalisation 2010 |
 | --- | --- | --- | --- |
@@ -2334,10 +2265,9 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 La mise en application des mesures de la Révision générale des politiques publiques a modifié le périmètre de l’opérateur «Écoles nationales des sports». Celui-ci ne comporte pas en réalisation les données relatives aux comptes financiers et aux emplois de l’ex École Nationale d’Équitation fusionnée avec les Haras Nationaux par décret du 22 janvier 2010 et créant l’Institut français du Cheval et de l’Équitation. L’IFCE est intégré au volet opérateurs du programme 154 de l’agriculture. Toutefois, le tableau de financement de l’État fait apparaître les financements octroyés à l’IFCE par le programme sport. Par ailleurs, l’ENSA et le CNSN de Prémanon forment désormais l’École nationale des Sports de Montagne (ENSM) par décret du 12 novembre 2010. En ce qui concerne le financement octroyé par le ministère, 8,78 M€ ont été versés aux écoles nationales des sports (ENE + ENVNSN + ENSM) contre 8,03 M€ prévus initialement. L’écart s’explique principalement par une subvention d’investissement versée directement à l’ENE en catégorie 32 à hauteur de 0,6 M€ dans le cadre des CPER 2007-2013. Le nombre d’emplois rémunérés par les 2 écoles en 2010 s’élève à 35 ETP ce qui est conforme à la prévision 2010 (hors emplois de l’ex-ENE). En ce qui concerne la ventilation des dépenses par destination, le contrat de performance de l’ENVSN, signé en novembre 2010 et celui de l’ENSM permettent d’indiquer que les écoles exercent leur activité principalement dans le domaine de la formation (63% des dépenses cumulées), la part du sport de haut niveau est de 16,5% des dépenses cumulées. INSEP - INSTITUT NATIONAL DU SPORT ET DE L’ÉDUCATION PHYSIQUE
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p072-t523 pages=72 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p072-t523 pages=72 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou autre programme intéressé ou nature de la dépense | Réalisation 2009 (RAP 2009) › Autorisations d’engagement | Réalisation 2009 (RAP 2009) › Crédits de paiement | LFI 2010 › Autorisations d’engagement | LFI 2010 › Crédits de paiement | Réalisation 2010 › Autorisations d’engagement | Réalisation 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2362,7 +2292,7 @@ FINANCEMENT DE L’ÉTAT
 ### COMPTES FINANCIERS 2010 DE L’OPÉRATEUR
 
 <!-- tableau id=p073-t155 pages=73 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget prévisionnel | Comptes financiers (1) | Produits | Budget prévisionnel | Comptes financiers (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2379,7 +2309,7 @@ Compte de résultat (en milliers d’euros)
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- tableau id=p073-t346 pages=73 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Comptes financiers (1) | Ressources | Budget prévisionnel | Comptes financiers (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2395,8 +2325,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p073-t560 pages=73 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
-Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p073-t560 pages=73 lignes=Prévision|Consommation -->
+- **Titre** : Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2413,10 +2344,8 @@ Avertissement : Les dépenses 2010 présentées par destination n’incluent pas
 <!-- p. 74 -->
 <!-- entete-page: 74 Sport Programme n° 219 OPÉRATEURS PLR 2010 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p074-t137 pages=74 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2009 (1) | Prévision 2010 (2) | Réalisation 2010 |
 | --- | --- | --- | --- |
@@ -2506,10 +2435,8 @@ Ce schéma représente les liens entre les actions du programme et avec des acti
 <!-- p. 76 -->
 <!-- entete-page: 76 Sport Programme n° 219 ANALYSE DES COÛTS PLR 2010 -->
 
-### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p076-t158 pages=76 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2010 Crédits directs y.c. FDC et ADP | LFI 2010 après ventilation interne | LFI 2010 après ventilation externe |
 | --- | --- | --- | --- |
@@ -2629,7 +2556,7 @@ Toute proportion gardée, on observe également une variation importante de l’
 <!-- entete-page: PLR 2010 ANALYSE DES COÛTS Programme n° 219 Sport 79 -->
 
 <!-- tableau id=p079-t151 pages=79 -->
-De la LFI 2010 à l’exécution 2010, la ventilation des crédits obéit à une même logique d’évolution avant et après le déversement :
+- **Titre** : De la LFI 2010 à l’exécution 2010, la ventilation des crédits obéit à une même logique d’évolution avant et après le déversement :
 
 | Intitulé de l'action | LFI 2010 › Sans déversement | LFI 2010 › Après déversement interne / externe | Exécution 2010 › Sans déversement | Exécution 2010 › Après déversement interne / externe |
 | --- | --- | --- | --- | --- |
@@ -2759,10 +2686,8 @@ En matière de vie associative, le programme a été principalement consacré à
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p086-t254 pages=86 lignes="Prévision LFI 2010|Consommation 2010" -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2779,10 +2704,8 @@ En matière de vie associative, le programme a été principalement consacré à
 | Total des AE consommées |  |  | 30 373 833 | 0 | 145 259 505 | 175 633 338 |  |
 <!-- /tableau -->
 
-### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p086-t511 pages=86 lignes="Prévision LFI 2010|Consommation 2010" -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2804,10 +2727,8 @@ En matière de vie associative, le programme a été principalement consacré à
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p087-t255 pages=87 lignes="Prévision LFI 2009|Consommation 2009" -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2823,10 +2744,8 @@ En matière de vie associative, le programme a été principalement consacré à
 | Total des AE consommées |  |  | 7 704 893 | 0 | 136 162 229 |  | 143 867 122 |
 <!-- /tableau -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p087-t497 pages=87 lignes="Prévision LFI 2009|Consommation 2009" -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2862,10 +2781,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 89 -->
 <!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 163 Jeunesse et vie associative 89 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p089-t236 pages=89 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2009 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Consommées en 2010 (*) | Crédits de paiement › Consommés en 2009 (*) | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Consommés en 2010 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2886,10 +2803,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p089-t587 pages=89 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2009 | Autorisations d’engagement › Prévues en LFI pour 2010 | Autorisations d’engagement › Ouvertes en 2010 | Crédits de paiement › Ouverts en 2009 | Crédits de paiement › Prévus en LFI pour 2010 | Crédits de paiement › Ouverts en 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2903,10 +2818,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRET DE TRANSFERT
-
 <!-- tableau id=p090-t250 pages=90 -->
-DÉCRET DE TRANSFERT
+- **Titre** : DÉCRET DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2918,20 +2831,16 @@ DÉCRET DE TRANSFERT
 | Total |  |  |  |  |  | 4 980 000 |  | 4 980 000 |
 <!-- /tableau -->
 
-### DÉCRET DE VIREMENT
-
 <!-- tableau id=p090-t415 pages=90 -->
-DÉCRET DE VIREMENT
+- **Titre** : DÉCRET DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 08/10/2010 |  |  |  |  |  | 1 000 000 |  | 1 000 000 |
 <!-- /tableau -->
 
-### DÉCRET D’AVANCE
-
 <!-- tableau id=p090-t523 pages=90 -->
-DÉCRET D’AVANCE
+- **Titre** : DÉCRET D’AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2940,10 +2849,8 @@ DÉCRET D’AVANCE
 | Total |  |  |  |  |  | 6 683 362 |  | 7 051 817 |
 <!-- /tableau -->
 
-### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p090-t652 pages=90 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2955,20 +2862,16 @@ ARRÊTÉ DE REPORT
 <!-- p. 91 -->
 <!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 163 Jeunesse et vie associative 91 -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
-
 <!-- tableau id=p091-t137 pages=91 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 17/06/2010 | 0 | 50 000 | 0 | 50 000 |  |  |  |  |
 <!-- /tableau -->
 
-### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p091-t246 pages=91 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2978,10 +2881,8 @@ LOI DE FINANCES RECTIFICATIVE
 | Total |  | 2 500 |  | 2 500 |  | 4 034 105 |  | 3 993 081 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p091-t387 pages=91 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2997,10 +2898,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2010 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2010. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2010.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (14)
-
-<!-- tableau id=p092-t342 pages=92-94 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (14)
+<!-- tableau id=p092-t342 pages=92-94 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (14)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -3086,10 +2986,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (14)
 <!-- p. 94 -->
 <!-- entete-page: 94 Jeunesse et vie associative Programme n° 163 CRÉDITS DU PROGRAMME PLR 2010 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p094-t290 pages=94 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p094-t290 pages=94 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -3108,10 +3007,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p095-t236 pages=95 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3165,7 +3062,7 @@ ACTION n° 03 : Promotion des actions en faveur de l’éducation populaire et d
 ### INDICATEUR 1.1 : Développement des projets à finalité professionnelle dans le cadre du dispositif "Envie d’agir"
 
 <!-- tableau id=p098-t268 pages=98 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3180,7 +3077,7 @@ Un projet à finalité professionnelle est un projet visant l’insertion profes
 ### INDICATEUR 1.2 : Rapport du coût de fonctionnement des offices au nombre de jeunes échangés
 
 <!-- tableau id=p098-t546 pages=98 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3218,7 +3115,7 @@ La hausse du sous-indicateur OFAJ pour 2010 s’explique par l’évolution de l
 ### INDICATEUR 2.1 : Qualité de service rendu pour l’information relative à la vie associative
 
 <!-- tableau id=p099-t638 pages=99 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3235,7 +3132,7 @@ Cet indicateur est obtenu grâce à une enquête nationale annuelle sur l’acce
 ### INDICATEUR 2.2 : Taux de rotation des postes FONJEP du programme "jeunesse et vie associative"
 
 <!-- tableau id=p100-t148 pages=100 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3249,7 +3146,7 @@ Le taux de rotation est le rapport entre le nombre de subventions allouées à d
 ### INDICATEUR 2.3 : Répartition des subventions aux associations par montant alloué
 
 <!-- tableau id=p100-t306 pages=100 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3285,7 +3182,7 @@ La proportion observée pour les services déconcentrés est très proche de la 
 ### INDICATEUR 3.1 : Nombre de contrôles / nombre d’accueils déclarés
 
 <!-- tableau id=p101-t215 pages=101 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3300,7 +3197,7 @@ On entend par contrôles toutes les visites et inspections réalisées, dans un 
 ### INDICATEUR 3.2 : Nombre d’injonctions/nombre de contrôles
 
 <!-- tableau id=p101-t366 pages=101 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3334,7 +3231,7 @@ Le nombre des injonctions émises lors des contrôles varie de manière importan
 ### INDICATEUR 4.1 : Nombre de projets ayant démarré effectivement six mois après leur sélection
 
 <!-- tableau id=p102-t215 pages=102 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3385,10 +3282,8 @@ Le taux réalisé de 25% d’expérimentations contrôlées sur l’ensemble des
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p104-t221 pages=104 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3407,10 +3302,8 @@ Le taux réalisé de 25% d’expérimentations contrôlées sur l’ensemble des
 
 (*) hors FDC et ADP pour les montants de la LFI PARTICIPATION À LA MISE EN ŒUVRE DU PLAN DE RELANCE DE L’ÉCONOMIE
 
-### DÉCRETS DE TRANSFERT OU DE VIREMENT
-
 <!-- tableau id=p104-t561 pages=104 -->
-DÉCRETS DE TRANSFERT OU DE VIREMENT
+- **Titre** : DÉCRETS DE TRANSFERT OU DE VIREMENT
 
 | Numéro de décret | Date de signature | Nature | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3507,10 +3400,8 @@ AE et CP (- 13,1%) ;
 <!-- p. 107 -->
 <!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 163 Jeunesse et vie associative 107 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p107-t184 pages=107 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -3538,9 +3429,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 176 740 478 |
 | AE reportées sur 2011 |  | 18 763 000 |
 | CP reportés sur 2011 |  | 18 500 000 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP. ANALYSE DES RÉSULTATS
 
@@ -3551,10 +3442,8 @@ Les engagements non couverts par des paiements au 31/12/2010 sont composés d’
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Développement de la vie associative et promotion de l’engagement citoyen
-
 <!-- tableau id=p108-t204 pages=108 -->
-ACTION n° 01 : Développement de la vie associative et promotion de l’engagement citoyen
+- **Titre** : ACTION n° 01 : Développement de la vie associative et promotion de l’engagement citoyen
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3564,10 +3453,8 @@ ACTION n° 01 : Développement de la vie associative et promotion de l’engagem
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p108-t353 pages=108 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3596,7 +3483,7 @@ Nouvel opérateur de l’État, le groupement d’intérêt public dénommé « 
 ### BILAN FINANCIER
 
 <!-- tableau id=p110-t156 pages=110 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget prévisionnel | Comptes financiers (1) | Produits | Budget prévisionnel | Comptes financiers (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3644,10 +3531,8 @@ Agréments Par une délibération adoptée le 28 mai 2010, le conseil d’admini
 | dont agréés pour deux ans | 1516 | 1859 | 3375 |
 <!-- /tableau -->
 
-#### Nombre de contrats
-
 <!-- tableau id=p111-t652 pages=111 -->
-Nombre de contrats
+- **Titre** : Nombre de contrats
 
 |  |  |
 | --- | --- |
@@ -3691,10 +3576,8 @@ Pays-Bas, Pérou, Tchad. Bénéficiaires de la majoration sur critères sociaux 
 | Nombre total de boursiers | 314 | 100,0% |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p112-t607 pages=112 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3729,10 +3612,8 @@ La plus grande part (3,61 M€ en AE et CP) correspond à la compensation à l�
 <!-- p. 114 -->
 <!-- entete-page: 114 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
-### ACTION n° 02 : Promotion des actions et expérimentations en faveur de la jeunesse
-
 <!-- tableau id=p114-t147 pages=114 -->
-ACTION n° 02 : Promotion des actions et expérimentations en faveur de la jeunesse
+- **Titre** : ACTION n° 02 : Promotion des actions et expérimentations en faveur de la jeunesse
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3742,10 +3623,8 @@ ACTION n° 02 : Promotion des actions et expérimentations en faveur de la jeune
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p114-t297 pages=114 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3776,10 +3655,8 @@ Sous-action «  expérimentations en faveur de la jeunesse » : 0,313 M€ en AE
 
 Sous-action  « INJEP » : 2,2 M€ en AE et en CP ont été destinés à l’institut national de la jeunesse et de l’éducation populaire (Injep), l’opérateur rattaché au programme 163 au titre des actions menées pour la jeunesse dans l’action 2 du programme. Il convient de rapprocher ces crédits des 1,2 M€ attribués à l’INJEP dans l’action 3 pour ses actions au titre de l’éducation populaire, soit un total au bénéfice de l’établissement de 3,400 M€. À compter de 2011, ces deux lignes sont fusionnées dans la même sous-action. Des éléments complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances. En outre 0,014 M€ en AE et 0,018 M€ en CP ont été versés aux CREPS en subvention pour charges de service public au lieu d’être imputés sur les dépenses de fonctionnement pour des actions en faveur de l’information jeunesse et un accès à des loisirs de qualités.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p115-t308 pages=115 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3860,10 +3737,8 @@ Imputé par erreur à la sous action « prises d’initiatives et participation 
 | TOTAUX EGAUX EN RECETTES ET EN DEPENSE | 71.446.096 | 54.022.847 | TOTAUX EGAUX EN RECETTES ET EN DEPENSES | 0 | 0 |
 <!-- /tableau -->
 
-### ACTION n° 03 : Promotion des actions en faveur de l’éducation populaire et des métiers de l’animation
-
 <!-- tableau id=p117-t503 pages=117 -->
-ACTION n° 03 : Promotion des actions en faveur de l’éducation populaire et des métiers de l’animation
+- **Titre** : ACTION n° 03 : Promotion des actions en faveur de l’éducation populaire et des métiers de l’animation
 
 | Prévision LFI › Titre 2 (y.c. FDC et ADP) | Autres titres | Réalisation › Total Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- |
@@ -3873,10 +3748,8 @@ ACTION n° 03 : Promotion des actions en faveur de l’éducation populaire et d
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p117-t649 pages=117 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3930,10 +3803,8 @@ Ces crédits ont été imputés à tort en subventions pour charges de service p
 <!-- p. 119 -->
 <!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 163 Jeunesse et vie associative 119 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p119-t150 pages=119 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3944,10 +3815,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Ces crédits en CP représentent le solde des opérations d’investissement pour mise en conformité des locaux engagées les années antérieures à l’Injep sur le site de Marly le Roi. Ils n’ont pas été versés à l’opérateur, mais à la DDEA des Yvelines qui engage, suit les travaux en tant que maître d’ouvrage et clôt les opérations terminées. À la fin 2010 toutes les opérations sont considérées comme soldées.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p119-t326 pages=119 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4007,10 +3876,8 @@ Au titre de la formation de l’encadrement occasionnel des accueils collectifs 
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p121-t221 pages=121 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Réalisation 2009 (RAP 2009) › Autorisations d’engagement | Réalisation 2009 (RAP 2009) › Crédits de paiement | LFI 2010 › Autorisations d’engagement | LFI 2010 › Crédits de paiement | Réalisation 2010 › Autorisations d’engagement | Réalisation 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4022,10 +3889,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 0,192 M€ en AE et 0,180 M€ en CP ont été mal imputés. Ces crédits destinés à des CREPS auraient du figurer en crédits de fonctionnement (31). Il ne reste donc en SCSP que 26,128 M€ en AE et CP. Par ailleurs 22,6 M€ ont été imputés en SCSP au bénéfice de l’agence du service civique créée en juin 2010 et considéré comme nouvel opérateur de l’État. Le détail du bilan financier et de l’activité de l’ASC pour 2010 est détaillé dans l’action 1 de la JPE. CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p121-t511 pages=121 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › contrats | Prévision 2010 (3) › ETPT rémunérés par ce programme | Prévision 2010 (3) › ETP rémunérés par les opérateurs › sous | Prévision 2010 (3) › ETP rémunérés par les opérateurs › hors | Prévision 2010 (3) › ETP rémunérés par les opérateurs › contrats | Réalisation 2010 › ETPT rémunérés par ce programme | Réalisation 2010 › ETP rémunérés par les opérateurs › sous | Réalisation 2010 › ETP rémunérés par les opérateurs › hors | Réalisation 2010 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4044,10 +3909,9 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 
 ### INJEP - INSTITUT NATIONAL DE LA JEUNESSE ET DE L’ÉDUCATION POPULAIRE
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p122-t250 pages=122 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p122-t250 pages=122 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou autre programme intéressé ou nature de la dépense | Réalisation 2009 (RAP 2009) › Autorisations d’engagement | Réalisation 2009 (RAP 2009) › Crédits de paiement | LFI 2010 › Autorisations d’engagement | LFI 2010 › Crédits de paiement | Réalisation 2010 › Autorisations d’engagement | Réalisation 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4064,7 +3928,7 @@ FINANCEMENT DE L’ÉTAT
 ### COMPTES FINANCIERS 2010 DE L’OPÉRATEUR
 
 <!-- tableau id=p122-t493 pages=122 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget prévisionnel | Comptes financiers (1) | Produits | Budget prévisionnel | Comptes financiers (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -4081,7 +3945,7 @@ Compte de résultat (en milliers d’euros)
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- tableau id=p122-t684 pages=122 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Comptes financiers (1) | Ressources | Budget prévisionnel | Comptes financiers (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -4098,10 +3962,8 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- p. 123 -->
 <!-- entete-page: PLR 2010 OPÉRATEURS Programme n° 163 Jeunesse et vie associative 123 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p123-t163 pages=123 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2009 (1) | Prévision 2010 (2) | Réalisation 2010 |
 | --- | --- | --- | --- |
@@ -4128,7 +3990,7 @@ Par conséquent, 2010 a été, sous l’angle financier, une année transitoire 
 <!-- entete-page: 124 Jeunesse et vie associative Programme n° 163 OPÉRATEURS PLR 2010 -->
 
 <!-- tableau id=p124-t143 pages=124 -->
-On peut distinguer les recettes 2010 de l’établissement comme suit :
+- **Titre** : On peut distinguer les recettes 2010 de l’établissement comme suit :
 
 |  |  |
 | --- | --- |
@@ -4293,10 +4155,8 @@ TRAVAIL, SOLIDARITE ET FONCTION PUBLIQUE
 
 TRAVAIL, SOLIDARITE ET FONCTION PUBLIQUE
 
-### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p127-t678 pages=127 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2010 Crédits directs y.c. FDC et ADP | LFI 2010 après ventilation interne | LFI 2010 après ventilation externe |
 | --- | --- | --- | --- |
@@ -4328,10 +4188,8 @@ Modalités de déversement
 
 Aucun déversement interne n’est opéré au sein du programme 163. ANALYSE DES RÉSULTATS
 
-### DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
-
 <!-- tableau id=p128-t542 pages=128 -->
-DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 | Intitulé de l’action | Exécution 2010 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2010 après ventilation externe › Dépenses complètes | Écart à la prévision 2010 | Écart à l’exécution › 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -4568,10 +4426,8 @@ Dès 2010, la mesure de la performance s’exprime de manière identique pour le
 <!-- p. 139 -->
 <!-- entete-page: PLR 2010 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative RAPPORT ANNUEL DE PERFORMANCES Programme n° 210 139 -->
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p139-t190 pages=139 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -4596,10 +4452,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p140-t254 pages=140 lignes="Prévision LFI 2010|Consommation 2010" -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4623,10 +4477,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- p. 141 -->
 <!-- entete-page: PLR 2010 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative CRÉDITS DU PROGRAMME Programme n° 210 141 -->
 
-### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p141-t254 pages=141 lignes="Prévision LFI 2010|Consommation 2010" -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4652,10 +4504,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p142-t255 pages=142 lignes="Prévision LFI 2009|Consommation 2009" -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4673,10 +4523,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | Total des AE consommées |  |  | 383 357 547 | 78 313 306 | 2 462 358 | 7 362 |  | 464 140 573 |
 <!-- /tableau -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p142-t536 pages=142 lignes="Prévision LFI 2009|Consommation 2009" -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4717,10 +4565,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 144 -->
 <!-- entete-page: 144 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative Programme n° 210 CRÉDITS DU PROGRAMME PLR 2010 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p144-t236 pages=144 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2009 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Consommées en 2010 (*) | Crédits de paiement › Consommés en 2009 (*) | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Consommés en 2010 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4745,10 +4591,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p144-t647 pages=144 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2009 | Autorisations d’engagement › Prévues en LFI pour 2010 | Autorisations d’engagement › Ouvertes en 2010 | Crédits de paiement › Ouverts en 2009 | Crédits de paiement › Prévus en LFI pour 2010 | Crédits de paiement › Ouverts en 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4762,10 +4606,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRET DE TRANSFERT
-
 <!-- tableau id=p145-t274 pages=145 -->
-DÉCRET DE TRANSFERT
+- **Titre** : DÉCRET DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4780,10 +4622,8 @@ DÉCRET DE TRANSFERT
 | Total | 6 159 298 | 237 789 | 6 159 298 | 237 789 | 6 330 056 | 34 055 494 | 6 330 056 | 39 821 806 |
 <!-- /tableau -->
 
-### DÉCRET D’AVANCE
-
 <!-- tableau id=p145-t475 pages=145 -->
-DÉCRET D’AVANCE
+- **Titre** : DÉCRET D’AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4792,10 +4632,8 @@ DÉCRET D’AVANCE
 | Total |  |  |  |  | 4 000 000 | 196 771 | 4 000 000 | 308 480 |
 <!-- /tableau -->
 
-### ARRÊTÉ DE REPORT
-
 <!-- tableau id=p145-t603 pages=145 -->
-ARRÊTÉ DE REPORT
+- **Titre** : ARRÊTÉ DE REPORT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4809,20 +4647,16 @@ ARRÊTÉ DE REPORT
 <!-- p. 146 -->
 <!-- entete-page: 146 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative Programme n° 210 CRÉDITS DU PROGRAMME PLR 2010 -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
-
 <!-- tableau id=p146-t137 pages=146 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/10/2010 | 0 | 1 500 | 0 | 1 500 |  |  |  |  |
 <!-- /tableau -->
 
-### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p146-t246 pages=146 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4832,10 +4666,8 @@ LOI DE FINANCES RECTIFICATIVE
 | Total |  |  |  |  |  | 1 888 099 |  | 1 894 926 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p146-t387 pages=146 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4847,10 +4679,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p147-t236 pages=147 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4901,7 +4731,7 @@ ACTION n° 05 : Logistique, investissements et moyens généraux de l’administ
 ### INDICATEUR 1.1 : Efficience RH
 
 <!-- tableau id=p149-t256 pages=149 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4915,7 +4745,7 @@ Cet indicateur interministériel correspond au ratio effectifs gérants / effect
 ### INDICATEUR 1.2 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
 <!-- tableau id=p149-t531 pages=149 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4938,7 +4768,7 @@ L’objectif de faire de la Gestion des Ressources Humaines un levier de perform
 ### INDICATEUR 2.1 : Efficience bureautique
 
 <!-- tableau id=p150-t408 pages=150 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4965,7 +4795,7 @@ Source des données : DAFJS- SDSI
 ### INDICATEUR 2.2 : Indice d’évolution des dépenses de fonctionnement courant (hors loyers et charges)
 
 <!-- tableau id=p151-t148 pages=151 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4982,7 +4812,7 @@ L’année 2010 est l’année de référence pour l’analyse de l’évolution
 ### INDICATEUR 2.3 : Efficience immobilière
 
 <!-- tableau id=p151-t427 pages=151 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5002,7 +4832,7 @@ Il est signalé une modification, au PLF 2011, de la cible à atteindre. Elle es
 ### INDICATEUR 2.4 : Taux d’occupation des locaux
 
 <!-- tableau id=p152-t159 pages=152 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2012 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5024,7 +4854,7 @@ Pour les services déconcentrés (DRJSCS), la RéATE a eu pour conséquence la c
 ### INDICATEUR 3.1 : Délai d’application des textes
 
 <!-- tableau id=p153-t324 pages=153 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5048,7 +4878,7 @@ L’indicateur 3.1.2 correspondant au dépassement moyen du délai de transposit
 ### INDICATEUR 4.1 : Proportion des services territoriaux ayant mis en place leur procédure de contrôle interne comptable
 
 <!-- tableau id=p154-t240 pages=154 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision mi 2010 | 2010 Réalisation | 2011 Cible PAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5069,7 +4899,7 @@ Trois fois par an, une enquête est menée auprès de personnes désignées comm
 | › Diagnostic de processus | : 10% | Diagnostic de processus | : 15% |
 | › Plans d’action | : 30% | Plans d’action | : 35% |
 
-* Sauf supervision"
+- **Note** : * Sauf supervision"
 <!-- /tableau -->
 
 Source des données : DAFJS/SDAF ANALYSE DES RÉSULTATS
@@ -5081,10 +4911,8 @@ Dans le cadre de la certification des comptes de l'État, le déploiement et le 
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p155-t221 pages=155 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5108,7 +4936,7 @@ Dans le cadre de la certification des comptes de l'État, le déploiement et le 
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- tableau id=p155-t607 pages=155 -->
-Total des autorisations de fongibilité asymétrique délivrées au programme : 2 105 000 DÉPENSES DE PERSONNEL
+- **Titre** : Total des autorisations de fongibilité asymétrique délivrées au programme : 2 105 000 DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5132,10 +4960,9 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 | Prestations sociales et allocations diverses | 2 381 068 | 2 594 449 |
 <!-- /tableau -->
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p156-t253 pages=156 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p156-t253 pages=156 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5148,7 +4975,7 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 Le plafond d’ETPT 2010 était fixé en loi de finances initiale à 6 401 ETPT.
 
 <!-- tableau id=p156-t424 pages=156 -->
-En cours de gestion le plafond a été augmenté suite à un solde de transferts positifs de  31  ETPT
+- **Titre** : En cours de gestion le plafond a été augmenté suite à un solde de transferts positifs de  31  ETPT
 
 | Nature des mouvements | ETPT | AE=CP | Commentaires |
 | --- | --- | --- | --- |
@@ -5215,10 +5042,8 @@ Les entrées s’élèvent à 229 dont 73 recrutements par concours (61 professe
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p158-t569 pages=158 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | ETPT | ETP au 31/12/2010 |
 | --- | --- | --- |
@@ -5236,10 +5061,8 @@ La rubrique "Administration centrale" regroupe les agents en poste dans les serv
 <!-- p. 159 -->
 <!-- entete-page: PLR 2010 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative JUSTIFICATION AU PREMIER EURO Programme n° 210 159 -->
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p159-t135 pages=159 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | Prévision › ETPT | Réalisation › ETPT |
 | --- | --- | --- | --- |
@@ -5250,10 +5073,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 |  | Transferts de gestion |  | 31 |
 <!-- /tableau -->
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p159-t278 pages=159 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
@@ -5323,10 +5144,8 @@ La quasi-totalité des personnels entrants en 2010 ne sont pas des personnels st
 <!-- p. 161 -->
 <!-- entete-page: PLR 2010 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative JUSTIFICATION AU PREMIER EURO Programme n° 210 161 -->
 
-### PRINCIPALES MESURES CATÉGORIELLES
-
 <!-- tableau id=p161-t135 pages=161 -->
-PRINCIPALES MESURES CATÉGORIELLES
+- **Titre** : PRINCIPALES MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETPT concernés | Mois d’entrée en vigueur de la mesure | Coût 2010 | Coût en année pleine |
 | --- | --- | --- | --- | --- |
@@ -5342,10 +5161,8 @@ Les mesures catégorielles 2010 ont porté exclusivement sur des mesures indemni
 
 - d'autre part, le versement d'un reliquat indemnitaire exceptionnel pour les agents affectés en administration centrale (0,48 M€) et la modulation indemnitaire intervenue pour les personnels d'inspection et les personnels techniques et pédagogiques des services territoriaux (1,28 M€).
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p161-t473 pages=161 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | Réalisation 2009 | LFI 2010 | Réalisation 2010 |
 | --- | --- | --- | --- |
@@ -5357,10 +5174,8 @@ COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 | Cotisation employeur FSPOEIE |  |  |  |
 <!-- /tableau -->
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p161-t613 pages=161 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -5407,10 +5222,8 @@ Pour être en totale cohérence avec ce mouvement de mutualisation dont l’abou
 <!-- p. 164 -->
 <!-- entete-page: 164 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative Programme n° 210 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p164-t180 pages=164 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -5435,9 +5248,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | CP consommés en 2010 sur engagements antérieurs à 2010 (5) = (7) - (6) | CP consommés en 2010 sur engagements 2010 (6) | Total des CP consommés en 2010 (7) |
 | --- | --- | --- |
 | 1 783 572 1 783 572 | 378 655 258 6 820 787 | 380 438 830 8 604 359 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP. ANALYSE DES RÉSULTATS
 
@@ -5454,10 +5267,8 @@ L’écart de 298 748 € est issu de décalages temporels de gestion.
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Personnels du programme "Sport"
-
 <!-- tableau id=p165-t204 pages=165 -->
-ACTION n° 01 : Personnels du programme "Sport"
+- **Titre** : ACTION n° 01 : Personnels du programme "Sport"
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5465,10 +5276,8 @@ ACTION n° 01 : Personnels du programme "Sport"
 | Crédits de paiement | 220 119 488 | 0 | 220 119 488 | 213 682 603 | 0 | 213 682 603 |
 <!-- /tableau -->
 
-### ACTION n° 02 : Personnels du programme "Jeunesse et vie associative"
-
 <!-- tableau id=p165-t320 pages=165 -->
-ACTION n° 02 : Personnels du programme "Jeunesse et vie associative"
+- **Titre** : ACTION n° 02 : Personnels du programme "Jeunesse et vie associative"
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5476,10 +5285,8 @@ ACTION n° 02 : Personnels du programme "Jeunesse et vie associative"
 | Crédits de paiement | 36 990 816 | 0 | 36 990 816 | 36 980 825 | 0 | 36 980 825 |
 <!-- /tableau -->
 
-### ACTION n° 03 : Personnels du programme "Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative"
-
 <!-- tableau id=p165-t449 pages=165 -->
-ACTION n° 03 : Personnels du programme "Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative"
+- **Titre** : ACTION n° 03 : Personnels du programme "Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative"
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5487,10 +5294,8 @@ ACTION n° 03 : Personnels du programme "Conduite et pilotage de la politique du
 | Crédits de paiement | 121 683 850 | 0 | 121 683 850 | 121 077 307 | 0 | 121 077 307 |
 <!-- /tableau -->
 
-### ACTION n° 04 : Recrutement dans les corps propres de l’administration de la jeunesse et des sports, formation et action sociale pour les personnels
-
 <!-- tableau id=p165-t577 pages=165 -->
-ACTION n° 04 : Recrutement dans les corps propres de l’administration de la jeunesse et des sports, formation et action sociale pour les personnels
+- **Titre** : ACTION n° 04 : Recrutement dans les corps propres de l’administration de la jeunesse et des sports, formation et action sociale pour les personnels
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5500,10 +5305,8 @@ ACTION n° 04 : Recrutement dans les corps propres de l’administration de la j
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p165-t727 pages=165 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5525,10 +5328,8 @@ Les dépenses recensées à l’action 4, soit 150 105 € en CP, retracent les 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p166-t384 pages=166 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5544,7 +5345,7 @@ Les dépenses de fonctionnement courant, d’un montant de 2 336 416 €, corres
 <!-- entete-page: PLR 2010 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative JUSTIFICATION AU PREMIER EURO Programme n° 210 167 -->
 
 <!-- tableau id=p167-t139 pages=167 -->
-Ces dépenses de fonctionnement courant se décomposent de la manière suivante :
+- **Titre** : Ces dépenses de fonctionnement courant se décomposent de la manière suivante :
 
 |  | Administration Centrale | Services Déconcentrés | Total |
 | --- | --- | --- | --- |
@@ -5576,10 +5377,8 @@ Les crédits consommés en 2010 pour financer la politique de communication des 
 <!-- p. 168 -->
 <!-- entete-page: 168 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative Programme n° 210 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p168-t150 pages=168 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5642,10 +5441,8 @@ Logistique, investissements et moyens généraux de l’administration centrale,
 <!-- p. 170 -->
 <!-- entete-page: 170 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative Programme n° 210 ANALYSE DES COÛTS PLR 2010 -->
 
-### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p170-t178 pages=170 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2010 Crédits directs y.c. FDC et ADP | LFI 2010 après ventilation interne | LFI 2010 après ventilation externe |
 | --- | --- | --- | --- |
@@ -5688,7 +5485,7 @@ Le RAP 2010 reprend donc ce qui avait été proposé pour les exercices précéd
 De façon générale, le programme 210 présente une sous-exécution par rapport à la LFI 2010 qui s’explique essentiellement par l’impact du transfert en gestion opéré en direction du programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » (- 39,8 M€). Ainsi, la consommation est de 380,4 M€ pour un montant en LFI de 428,8 M€ soit un taux d’exécution de 88,7 % A l’issue des déversements internes au programme 210, l’action 01 présente un solde de 203,4 M€, traduisant l’effet de sa contribution à l’action 02 « personnels du programme jeunesse et vie associative ». A l’inverse, du fait de ce déversement, l’action 02 totalise avec 47,2 M€ un montant supérieur à celui de la LFI.
 
 <!-- tableau id=p171-t671 pages=171 -->
-La ventilation interne modifie ainsi le poids respectifs de chaque action :
+- **Titre** : La ventilation interne modifie ainsi le poids respectifs de chaque action :
 
 | Actions | Avant déversement | Après déversement interne |
 | --- | --- | --- |
@@ -5703,10 +5500,8 @@ La ventilation interne modifie ainsi le poids respectifs de chaque action :
 <!-- p. 172 -->
 <!-- entete-page: 172 Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative Programme n° 210 ANALYSE DES COÛTS PLR 2010 -->
 
-### DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
-
 <!-- tableau id=p172-t143 pages=172 -->
-DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 | Intitulé de l’action | Exécution 2010 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2010 après ventilation externe › Dépenses complètes | Écart à la prévision 2010 | Écart à l’exécution › 2009 |
 | --- | --- | --- | --- | --- | --- |

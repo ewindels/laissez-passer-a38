@@ -196,10 +196,8 @@ MISSION INTERMINISTERIELLE SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 9
 
 crédits de paiement (CP). Le tableau suivant retrace le poids respectif des différents programmes :
 
-##### Les programmes de la mission Solidarité, insertion et égalité des chances (LFI 2012 en M€)
-
 <!-- tableau id=p009-t234 pages=9 -->
-Les programmes de la mission Solidarité, insertion et égalité des chances (LFI 2012 en M€)
+- **Titre** : Les programmes de la mission Solidarité, insertion et égalité des chances (LFI 2012 en M€)
 
 | Programme | AE | CP | en % |
 | --- | --- | --- | --- |
@@ -209,9 +207,9 @@ Les programmes de la mission Solidarité, insertion et égalité des chances (LF
 | 137 | 20,26 | 20,26 | 0,2 % |
 | 124 | 1 512,89 | 1 481,36 | 11,7 % |
 | Total | 12 726,67 | 12 693,45 | 100,0 % |
-<!-- /tableau -->
 
-Source: Cour des comptes, d’après la LFI pour 2012
+- **Source** : Cour des comptes, d’après la LFI pour 2012
+<!-- /tableau -->
 
 ### C - Une forte concentration sur un nombre limité de dispositifs d’intervention
 
@@ -248,10 +246,8 @@ A périmètre constant3, les crédits de la LFI 2012 enregistrent une augmentati
 
 MISSION INTERMINISTERIELLE SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 11
 
-##### Crédits initiaux, mouvements de crédits et crédits consommés et écarts par rapport à la LFI (en M€)
-
 <!-- tableau id=p011-t182 pages=11 -->
-Crédits initiaux, mouvements de crédits et crédits consommés et écarts par rapport à la LFI (en M€)
+- **Titre** : Crédits initiaux, mouvements de crédits et crédits consommés et écarts par rapport à la LFI (en M€)
 
 | Programmes | LFI › AE | LFI › CP | LFR › AE | LFR › CP | Mouvements de crédits a › AE | Mouvements de crédits a › CP | Crédits ouverts › AE | Crédits ouverts › CP | Crédits consommés › AE | Crédits consommés › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -526,10 +522,8 @@ Les dotations au titre des dépenses d’intervention (titre 6) atteignent 11,22
 
 D’autres dispositifs d’intervention, plus nombreux mais dont les masses financières sont moins importantes, génèrent de nombreux actes de gestion (par exemple : soutien à la parentalité, médiation familiale, conseil conjugal, contrats d’égalité et de mixité, réseau de centres d’information, promotion de la bientraitance, expérimentations sociales concourant à la lutte contre la pauvreté).
 
-##### Dépenses d’intervention (CP en M€) en 2012 et pourcentage par rapport aux dotations totales du programme ou de la mission
-
 <!-- tableau id=p024-t282 pages=24 -->
-Dépenses d’intervention (CP en M€) en 2012 et pourcentage par rapport aux dotations totales du programme ou de la mission
+- **Titre** : Dépenses d’intervention (CP en M€) en 2012 et pourcentage par rapport aux dotations totales du programme ou de la mission
 
 | Programme | LFI | Exécution | Principaux dispositifs |
 | --- | --- | --- | --- |
@@ -539,9 +533,9 @@ Dépenses d’intervention (CP en M€) en 2012 et pourcentage par rapport aux d
 | ›› 137 | 19,61 (96,8 %) | 16,48 (83,4 %) | Divers : formations, information, associations |
 | ›› 124 | 10,66 (0,7 %) | 14,71 (1,0 %) | Actions internationales ; valorisation des acquis |
 | TOTAL | 11 218,94 (88,4 %) | 11 302,91 (88,4 %) |  |
-<!-- /tableau -->
 
-Source : Cour des comptes, sur la base des données du ministère
+- **Source** : Cour des comptes, sur la base des données du ministère
+<!-- /tableau -->
 
 En exécution, le poids des dépenses d’intervention (11,32 Md€ en AE et 11,30 Md€ en CP) est resté stable (88,4 %) par rapport au total des dépenses de la mission (12,81 Md€ en AE et 12,78 Md€ en CP).
 
@@ -558,10 +552,8 @@ S’agissant des bénéficiaires, les dotations de la LFI sont concentrées mass
 
 (11,29 Md€). Cette augmentation résulte d’évolutions de sens contraire, principalement entre la dotation au FNSA et l’AAH, comme le montre le tableau suivant.
 
-##### Evolution des dépenses d’intervention
-
 <!-- tableau id=p025-t234 pages=25 -->
-Evolution des dépenses d’intervention
+- **Titre** : Evolution des dépenses d’intervention
 
 | (en M€) | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- |
@@ -651,10 +643,8 @@ Comme en 2011, 33 dépenses fiscales sont rattachées à titre principal30 à la
 
 #### 3 - Le coût des dépenses fiscales progresse par rapport à 2011
 
-##### Montant (en Md€) et poids des dépenses fiscales
-
 <!-- tableau id=p028-t506 pages=28-29 -->
-Montant (en Md€) et poids des dépenses fiscales
+- **Titre** : Montant (en Md€) et poids des dépenses fiscales
 
 | (en Md€) | 2011 › Etat | 2011 › Mission | 2011 › en % | 2012 › Etat | 2012 › Mission | 2012 › en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -780,19 +770,17 @@ b) L’analyse dans une perspective pluriannuelle
 
 Le tableau suivant retrace l’évolution des subventions aux opérateurs rattachés à la mission, à nombre d’opérateurs constant (hors instituts nationaux des jeunes sourds et aveugles). L’année 2010, qui a vu la mise en place des ARS en cours d’exercice, est atypique.
 
-##### Evolution des subventions aux opérateurs (en M€)
-
 <!-- tableau id=p033-t416 pages=33 -->
-Evolution des subventions aux opérateurs (en M€)
+- **Titre** : Evolution des subventions aux opérateurs (en M€)
 
 |  | 2010 › Exécution | 2011 › LFI | 2011 › Exécution | 2012 › LFI | 2012 › Exécution |
 | --- | --- | --- | --- | --- | --- |
 | ARS | 435,95 | 551,98 | 571,51 | 561,18 | 566,07 |
 | AFA | 2,53 | 3,25 | 2,11 | 2,69 | 2,48 |
 | TOTAL | 438,48 | 555,23 | 573,62 | 563,87 | 568,55 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les versements aux ARS semblent maîtrisés, mais la multiplicité des sources de financement des ARS en personnel, fonctionnement et intervention (plusieurs missions du budget général, établissements publics, hôpitaux, assurance maladie) ne permettent pas de tirer des conclusions à partir de la seule analyse des versements imputés sur la mission Solidarité, insertion et égalité des chances.
 
@@ -867,10 +855,8 @@ Pour autant, la Cour relève avec satisfaction que les responsables de programme
 
 La LFI et l’exécution 2012 ont respecté les plafonds posés par la loi de programmation des finances publiques 2011-201438, comme le montre le tableau suivant.
 
-##### Exécution comparée au budget triennal 2011-2013 (en Md€)
-
 <!-- tableau id=p036-t503 pages=36 -->
-Exécution comparée au budget triennal 2011-2013 (en Md€)
+- **Titre** : Exécution comparée au budget triennal 2011-2013 (en Md€)
 
 |  | 2011 › AE | 2011 › CP | 2012 › AE | 2012 › CP |
 | --- | --- | --- | --- | --- |
@@ -882,9 +868,9 @@ Exécution comparée au budget triennal 2011-2013 (en Md€)
 | hors CAS Pensions | 12,15 | 12,16 | 12,62 | 12,59 |
 | Ecart exécution/LPFP | - 0,18 | - 0,17 | - 0,14 | - 0,17 |
 | hors CAS Pensions | - 0,10 | - 0,09 | - 0,05 | -0,08 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 [^38]: 38 Loi n°2010-1645 du 28 décembre 2010.
 

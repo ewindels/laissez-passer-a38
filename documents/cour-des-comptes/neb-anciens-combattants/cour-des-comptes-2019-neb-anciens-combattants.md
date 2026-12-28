@@ -338,19 +338,17 @@ Ces dépenses d’intervention (T6) représentent 1,9 Md€, en diminution de 6%
 
 Le programme verse au compte d’affectation spéciale (CAS) Pensions30 les crédits destinés à financer la pension militaire d’invalidité (PMI) et la retraite du combattant (RC), le CAS assurant le paiement effectif de ces pensions via le service des retraites de l’État (SRE). Le CAS pensions procède à deux appels de fonds en début et en fin d’exercice, couvrant à la fois la PMI et la RC. Le premier versement est calculé sur les 11/12ème des crédits votés en LFI. En fin de gestion 2019, le montant du second appel de fonds a été calculé en prenant en compte les excédents de trésorerie du CAS Pensions. Par ce biais, le CAS a dépensé 1 703 M€ en 2019, dont 1 674 M€ de crédits budgétaires en provenance du programme 169, conformément au montant prévu en LFI, complétés par une mobilisation de la trésorerie excédentaire pour 27,5 M€.
 
-##### Tableau n° 3 : situation de la trésorerie du CAS pensions au titre de la contribution du programme 169
-
 <!-- tableau id=p021-t573 pages=21 -->
-Tableau n° 3 : situation de la trésorerie du CAS pensions au titre de la contribution du programme 169
+- **Titre** : Tableau n° 3 : situation de la trésorerie du CAS pensions au titre de la contribution du programme 169
 
 | Solde cumulé du CAS Pensions en M€ au titre du P169 | au 31/12/2018 | au 31/12/2019 |
 | --- | --- | --- |
 | Pension militaire d'invalidité | 21,05 | 4,7 |
 | Retraite du combattant | 11,93 | 0,73 |
 | Total P169 | 32,98 | 5,43 |
-<!-- /tableau -->
 
-Source : Ministère des armées
+- **Source** : Ministère des armées
+<!-- /tableau -->
 
 [^29]: 29 Arrêté du 14 octobre 2019. 30 Programme 743.
 
@@ -502,10 +500,8 @@ La fiabilité des informations sur les six dépenses fiscales oscille entre les 
 <!-- p. 31 -->
 <!-- entete-page: MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 31 -->
 
-##### Tableau n° 6 : degré de fiabilité des dépenses fiscales de la mission anciens combattants
-
 <!-- tableau id=p031-t198 pages=31 -->
-Tableau n° 6 : degré de fiabilité des dépenses fiscales de la mission anciens combattants
+- **Titre** : Tableau n° 6 : degré de fiabilité des dépenses fiscales de la mission anciens combattants
 
 | Dispositif | Chiffrage définitif 2018 | Méthode de chiffrage › Reconstitution de base taxable à | Fiabilité |
 | --- | --- | --- | --- |
@@ -517,9 +513,9 @@ Tableau n° 6 : degré de fiabilité des dépenses fiscales de la mission ancien
 | n°120143 | 1 | partir de données autres que fiscales | Bonne |
 | n°520108 | nc | nc | nc |
 | n°520302 | epsilon | Reconstitution de base taxable à partir de données autres que fiscales | Ordre de grandeur |
-<!-- /tableau -->
 
-Source : Tome II Voies et moyens PLF 2020
+- **Source** : Tome II Voies et moyens PLF 2020
+<!-- /tableau -->
 
 Aucun indicateur permettant d’apprécier l’efficience, l’impact ou encore l’utilité de ces dépenses fiscales pour les ménages bénéficiaires, tout particulièrement en ce qui concerne les dispositifs n°120143, n°520108 et n°520302 dont les informations sont pas ou peu connues, n’est associé aux documents budgétaires.
 
@@ -659,10 +655,8 @@ La Cour considère cette recommandation comme un refus de mise en œuvre.
 
 38 COUR DES COMPTES
 
-### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2018
-
 <!-- tableau id=p038-t182 pages=38 -->
-Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2018
+- **Titre** : Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2018
 
 | N° 2018 | Recommandation formulée au sein de la note d’exécution budgétaire 2018 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -674,7 +668,7 @@ Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution b
 <!-- p. 39 -->
 
 <!-- tableau id=p039-t151 pages=39 -->
-MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 39
+- **Titre** : MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 39
 
 |  |  | Ce projet est centré sur la présentation de la politique générale qui sera suivie à moyen terme par l’Ordre et sur ses orientations stratégiques principales : - renforcer les activités de l’Ordre liées au devoir de mémoire, - faire rayonner son musée, - mettre en valeur et préserver son patrimoine, - consolider les actions de secours pour les ayants droit (OL et médaille de la Résistance), - développer des partenariats structurants avec les acteurs ayant des objectifs convergents de transmission de la mémoire combattante et de celle de la Résistance, et enfin, renforcer les liens avec la jeunesse. À chaque Conseil d’administration, l’Ordre rend compte de sa performance auprès de ce dernier. |  |
 | --- | --- | --- | --- |
@@ -685,7 +679,7 @@ MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 39
 <!-- p. 40 -->
 
 <!-- tableau id=p040-t151 pages=40 -->
-40 COUR DES COMPTES
+- **Titre** : 40 COUR DES COMPTES
 
 |  |  | pour services rendus à la Nation et procèdent de dispositions législatives votées souverainement par le Parlement. Elles ont été créées au profit des anciens combattants, en reconnaissance de leurs sacrifices, au titre du droit à réparation pour services rendus à la Nation et complètent la mesure budgétaire octroyée par l'État. Enfin, l'efficacité d'une dépense fiscale doit être appréhendée non seulement sous l'angle économique, mais également dans sa dimension humaine et sociale, ce qui est le cas s'agissant des retombées pour les bénéficiaires. Le ministère n’est pas compétent pour mesurer l’impact budgétaire des dépenses fiscales qui nécessite de disposer de l’ensemble des données économiques, financières et fiscales des bénéficiaires. |  |
 | --- | --- | --- | --- |
@@ -711,10 +705,8 @@ Sans objet
 
 ### Annexe n° 3 : typologie des dépenses fiscales de la mission Anciens combattants, mémoire et liens avec la Nation
 
-##### Tableau n° 10 : montant des dépenses fiscales de la mission anciens combattants depuis 2013 en M€
-
 <!-- tableau id=p042-t226 pages=42 -->
-Tableau n° 10 : montant des dépenses fiscales de la mission anciens combattants depuis 2013 en M€
+- **Titre** : Tableau n° 10 : montant des dépenses fiscales de la mission anciens combattants depuis 2013 en M€
 
 | Intitulé de la dépense fiscale | dispositif | création | Dernière modification | Impôt | Nature | Plafonnement | Référence juridique |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -726,11 +718,11 @@ Tableau n° 10 : montant des dépenses fiscales de la mission anciens combattant
 <!-- p. 43 -->
 
 <!-- tableau id=p043-t151 pages=43 -->
-MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 43
+- **Titre** : MISSION ANCIENS COMBATTANTS, MEMOIRE ET LIENS AVEC LA NATION 43
 
 | personnels des autres formations supplétives de statut civil de droit local ayant servi en Algérie qui ont fixé leur domicile en France › Exonération des indemnités versées aux victimes des essais nucléaires français et à leurs ayants-droit › Exonération de droits de mutation pour les successions des victimes notamment d'opérations militaires ou d'actes de terrorisme | n°120143 n°520108 | 2010 › 1939 | 2010 › 2016 | Impôt sur le revenu › Droit d’enregistre ment et de timbre | Exonération de droits › Exonération de droit | Non | Article 81-33° ter du CGI › Article 796-I-1° à 10° du CGI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Réduction de droits en raison de la qualité du donataire ou de l'héritier (mutilé, etc.) | n°520302 | 1949 | 2000 | Droit d’enregistre ment et de timbre | Réduction de droits | 305 € | Article 782 du CGI |
-<!-- /tableau -->
 
-Source : PAP 2020
+- **Source** : PAP 2020
+<!-- /tableau -->

@@ -59,8 +59,9 @@ PREMIÈRE PARTIE
 
 Au titre de l’exercice 2017, sont approuvés :
 
-<!-- tableau id=p003-t214 pages=3 unite="(En milliards d’euros)" -->
-1° Le tableau d’équilibre, par branche, de l’ensemble des régimes obligatoires de base de sécurité sociale :
+<!-- tableau id=p003-t214 pages=3 -->
+- **Titre** : 1° Le tableau d’équilibre, par branche, de l’ensemble des régimes obligatoires de base de sécurité sociale :
+- **Unité** : (En milliards d’euros)
 
 |  | Recettes | Dépenses | Solde |  |
 | --- | --- | --- | --- | --- |
@@ -72,8 +73,9 @@ Au titre de l’exercice 2017, sont approuvés :
 | Toutes branches (hors transferts entre branches), y compris Fonds de solidarité vieillesse .............. | 483,7 | 488,6 | -4,8 | ; |
 <!-- /tableau -->
 
-<!-- tableau id=p003-t391 pages=3 unite="(En milliards d’euros)" -->
-2° Le tableau d’équilibre, par branche, du régime général de sécurité sociale :
+<!-- tableau id=p003-t391 pages=3 -->
+- **Titre** : 2° Le tableau d’équilibre, par branche, du régime général de sécurité sociale :
+- **Unité** : (En milliards d’euros)
 
 |  | Recettes | Dépenses | Solde |  |
 | --- | --- | --- | --- | --- |
@@ -85,8 +87,9 @@ Au titre de l’exercice 2017, sont approuvés :
 | Toutes branches (hors transferts entre branches), y compris Fonds de solidarité vieillesse .............. | 376,5 | 381,6 | -5,1 | ; |
 <!-- /tableau -->
 
-<!-- tableau id=p003-t563 pages=3 unite="(En milliards d’euros)" -->
-3° Le tableau d’équilibre des organismes concourant au financement des régimes obligatoires de base de sécurité sociale :
+<!-- tableau id=p003-t563 pages=3 -->
+- **Titre** : 3° Le tableau d’équilibre des organismes concourant au financement des régimes obligatoires de base de sécurité sociale :
+- **Unité** : (En milliards d’euros)
 
 |  | Recettes | Dépenses | Solde |  |
 | --- | --- | --- | --- | --- |
@@ -141,8 +144,9 @@ Le montant de la dotation des régimes obligatoires de base d’assurance maladi
 
 I. – Au titre de l’année 2018, sont rectifiés :
 
-<!-- tableau id=p005-t442 pages=5 unite="(En milliards d’euros)" -->
-1° Les prévisions de recettes, les objectifs de dépenses et le tableau d’équilibre, par branche, de l’ensemble des régimes obligatoires de base de sécurité sociale ainsi qu’il suit :
+<!-- tableau id=p005-t442 pages=5 -->
+- **Titre** : 1° Les prévisions de recettes, les objectifs de dépenses et le tableau d’équilibre, par branche, de l’ensemble des régimes obligatoires de base de sécurité sociale ainsi qu’il suit :
+- **Unité** : (En milliards d’euros)
 
 |  | Recettes | Dépenses | Solde |  |
 | --- | --- | --- | --- | --- |
@@ -157,8 +161,9 @@ I. – Au titre de l’année 2018, sont rectifiés :
 <!-- p. 6 -->
 <!-- entete-page: – 6 – -->
 
-<!-- tableau id=p006-t136 pages=6 unite="(En milliards d’euros)" -->
-2° Les prévisions de recettes, les objectifs de dépenses et le tableau d’équilibre, par branche, du régime général de sécurité sociale ainsi qu’il suit :
+<!-- tableau id=p006-t136 pages=6 -->
+- **Titre** : 2° Les prévisions de recettes, les objectifs de dépenses et le tableau d’équilibre, par branche, du régime général de sécurité sociale ainsi qu’il suit :
+- **Unité** : (En milliards d’euros)
 
 |  | Recettes | Dépenses | Solde |  |
 | --- | --- | --- | --- | --- |
@@ -170,8 +175,9 @@ I. – Au titre de l’année 2018, sont rectifiés :
 | Toutes branches (hors transferts entre branches), y compris Fonds de solidarité vieillesse ............... | 394,6 | 395,7 | -1,0 | ; |
 <!-- /tableau -->
 
-<!-- tableau id=p006-t316 pages=6 unite="(En milliards d’euros)" -->
-3° Les prévisions de recettes, les prévisions de dépenses et le tableau d’équilibre des organismes concourant au financement des régimes obligatoires de base de sécurité sociale ainsi qu’il suit :
+<!-- tableau id=p006-t316 pages=6 -->
+- **Titre** : 3° Les prévisions de recettes, les prévisions de dépenses et le tableau d’équilibre des organismes concourant au financement des régimes obligatoires de base de sécurité sociale ainsi qu’il suit :
+- **Unité** : (En milliards d’euros)
 
 |  | Recettes | Dépenses | Solde |  |
 | --- | --- | --- | --- | --- |
@@ -191,7 +197,9 @@ Au titre de l’année 2018, l’objectif national de dépenses d’assurance ma
 <!-- p. 7 -->
 <!-- entete-page: – 7 – -->
 
-<!-- tableau id=p007-t090 pages=7 unite="(En milliards d’euros)" -->
+<!-- tableau id=p007-t090 pages=7 -->
+- **Unité** : (En milliards d’euros)
+
 | Sous-objectif | Objectif de dépenses |
 | --- | --- |
 | Dépenses de soins de ville ............................................................. | 89,5 |
@@ -1602,7 +1610,9 @@ Est approuvé le montant de 5,6 milliards d’euros correspondant à la compensa
 
 Pour l’année 2019, sont approuvées les prévisions de recettes, réparties par catégories dans l’état figurant en annexe C à la présente loi, et le tableau d’équilibre, par branche, de l’ensemble des régimes obligatoires de base de sécurité sociale et des organismes concourant au financement des régimes obligatoires de base de sécurité sociale :
 
-<!-- tableau id=p060-t468 pages=60 unite="(En milliards d’euros)" -->
+<!-- tableau id=p060-t468 pages=60 -->
+- **Unité** : (En milliards d’euros)
+
 |  | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
 | Maladie ................................................................... | 217,3 | 218,0 | -0,7 |
@@ -1621,7 +1631,9 @@ Pour l’année 2019, sont approuvées les prévisions de recettes, réparties p
 
 Pour l’année 2019, sont approuvés les prévisions de recettes, réparties par catégories dans l’état figurant en annexe C à la présente loi, et le tableau d’équilibre, par branche, du régime général et des organismes concourant au financement des régimes obligatoires de base de sécurité sociale :
 
-<!-- tableau id=p061-t169 pages=61 unite="(En milliards d’euros)" -->
+<!-- tableau id=p061-t169 pages=61 -->
+- **Unité** : (En milliards d’euros)
+
 |  | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
 | Maladie .................................................................. | 215,7 | 216,4 | -0,7 |
@@ -1637,8 +1649,9 @@ Pour l’année 2019, sont approuvés les prévisions de recettes, réparties pa
 
 I. – Pour l’année 2019, l’objectif d’amortissement de la dette sociale par la Caisse d’amortissement de la dette sociale est fixé à 16,0 milliards d’euros.
 
-<!-- tableau id=p061-t420 pages=61 unite="(En milliards d’euros)" -->
-II. – Pour l’année 2019, les prévisions de recettes par catégorie affectées au Fonds de réserve pour les retraites sont fixées à :
+<!-- tableau id=p061-t420 pages=61 -->
+- **Titre** : II. – Pour l’année 2019, les prévisions de recettes par catégorie affectées au Fonds de réserve pour les retraites sont fixées à :
+- **Unité** : (En milliards d’euros)
 
 |  | Prévisions de recettes |
 | --- | --- |
@@ -1646,8 +1659,9 @@ II. – Pour l’année 2019, les prévisions de recettes par catégorie affect�
 | Total | 0 |
 <!-- /tableau -->
 
-<!-- tableau id=p061-t518 pages=61 unite="(En milliards d’euros)" -->
-III. – Pour l’année 2019, les prévisions de recettes par catégorie mises en réserve par le Fonds de solidarité vieillesse sont fixées à :
+<!-- tableau id=p061-t518 pages=61 -->
+- **Titre** : III. – Pour l’année 2019, les prévisions de recettes par catégorie mises en réserve par le Fonds de solidarité vieillesse sont fixées à :
+- **Unité** : (En milliards d’euros)
 
 |  | Prévisions de recettes |
 | --- | --- |
@@ -1660,8 +1674,9 @@ III. – Pour l’année 2019, les prévisions de recettes par catégorie mises 
 
 # Article 35
 
-<!-- tableau id=p062-t153 pages=62 unite="(En millions d’euros)" -->
-Sont habilités en 2019 à recourir à des ressources non permanentes afin de couvrir leurs besoins de trésorerie les organismes mentionnés dans le tableau ci-dessous, dans les limites indiquées :
+<!-- tableau id=p062-t153 pages=62 -->
+- **Titre** : Sont habilités en 2019 à recourir à des ressources non permanentes afin de couvrir leurs besoins de trésorerie les organismes mentionnés dans le tableau ci-dessous, dans les limites indiquées :
+- **Unité** : (En millions d’euros)
 
 |  | Encours limites |
 | --- | --- |
@@ -3596,7 +3611,9 @@ Pour l’année 2019, l’objectif national de dépenses d’assurance maladie d
 <!-- p. 143 -->
 <!-- entete-page: – 143 – -->
 
-<!-- tableau id=p143-t090 pages=143 unite="(En milliards d’euros)" -->
+<!-- tableau id=p143-t090 pages=143 -->
+- **Unité** : (En milliards d’euros)
+
 | Sous-objectif | Objectif de dépenses |
 | --- | --- |
 | Dépenses de soins de ville ................................................. | . 91,5 |
@@ -3647,8 +3664,9 @@ Pour l’année 2019, les objectifs de dépenses de la branche Famille de la sé
 
 # Article 88
 
-<!-- tableau id=p144-t456 pages=144 unite="(En milliards d’euros)" -->
-Pour l’année 2019, les prévisions des charges des organismes concourant au financement des régimes obligatoires de sécurité sociale sont fixées ainsi qu’il suit :
+<!-- tableau id=p144-t456 pages=144 -->
+- **Titre** : Pour l’année 2019, les prévisions des charges des organismes concourant au financement des régimes obligatoires de sécurité sociale sont fixées ainsi qu’il suit :
+- **Unité** : (En milliards d’euros)
 
 |  | Prévision de charges |
 | --- | --- |
@@ -3669,8 +3687,9 @@ Le Président, Signé : RICHARD FERRAND
 
 # Rapport retraçant la situation patrimoniale, au 31 décembre 2017, des régimes obligatoires de base et des organismes concourant à leur financement, à l’amortissement de leur dette ou à la mise en réserve de recettes à leur profit et décrivant les mesures prévues pour l’affectation des excédents et la couverture des déficits constatés pour l’exercice 2017
 
-<!-- tableau id=p147-t241 pages=147 unite="(En milliards d’euros)" -->
-I. – Situation patrimoniale de la sécurité sociale au 31 décembre 2017
+<!-- tableau id=p147-t241 pages=147 -->
+- **Titre** : I. – Situation patrimoniale de la sécurité sociale au 31 décembre 2017
+- **Unité** : (En milliards d’euros)
 
 | Actif | 2017 (net) | 2016 (net) | Passif | 2017 | 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -3753,10 +3772,9 @@ Après une dégradation très marquée à la fin de la précédente décennie, e
 
 Le financement du passif net de la sécurité sociale est assuré à titre principal par un recours à l’emprunt, essentiellement porté par la CADES et l’ACOSS. L’endettement financier net de la sécurité sociale, qui correspond à la différence entre les dettes financières et les actifs financiers placés ou détenus en trésorerie, suit donc en premier lieu les mêmes tendances que le passif net auquel il est fait référence ci-dessus, en subissant secondairement les effets de la variation du besoin en fonds de roulement lié au financement des actifs et passifs circulants (créances et dettes) et des acquisitions d’actifs immobilisés, qui ont également un impact sur la trésorerie. Après l’infléchissement observé en 2015 et 2016, l’endettement financier recule ainsi fortement entre 2016 et 2017 (102,9 milliards d’euros contre 118,0 milliards d’euros fin 2016), en cohérence avec l’évolution du passif net.
 
-# Évolution du passif net, de l’endettement financier net et des résultats comptables consolidés de la sécurité sociale depuis 2009
-
-<!-- tableau id=p149-t412 pages=149 unite="(En milliards d’euros)" -->
-Évolution du passif net, de l’endettement financier net et des résultats comptables consolidés de la sécurité sociale depuis 2009
+<!-- tableau id=p149-t412 pages=149 -->
+- **Titre** : Évolution du passif net, de l’endettement financier net et des résultats comptables consolidés de la sécurité sociale depuis 2009
+- **Unité** : (En milliards d’euros)
 
 |  | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3808,7 +3826,7 @@ Pour les années 2020 à 2022, les hypothèses du Gouvernement sont basées sur 
 Le Haut Conseil des finances publiques a rendu un avis sur ces prévisions macroéconomiques lors de la présentation du projet de loi de finances pour 2019 au Conseil des ministres, et considère que ce scénario macroéconomique est crédible pour 2018 et plausible pour 2019.
 
 <!-- tableau id=p153-t220 pages=153 -->
-Le tableau ci-dessous détaille les principaux éléments retenus pour l’élaboration des prévisions de recettes et objectifs de dépenses décrits dans la présente annexe.
+- **Titre** : Le tableau ci-dessous détaille les principaux éléments retenus pour l’élaboration des prévisions de recettes et objectifs de dépenses décrits dans la présente annexe.
 
 | Principales hypothèses retenues | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3902,8 +3920,9 @@ La branche Famille bénéficiera également en 2019 de l’effet de la revaloris
 <!-- p. 159 -->
 <!-- entete-page: – 159 – -->
 
-<!-- tableau id=p159-t115 pages=159 unite="(En milliards d’euros)" -->
-Recettes, dépenses et soldes du régime général
+<!-- tableau id=p159-t115 pages=159 -->
+- **Titre** : Recettes, dépenses et soldes du régime général
+- **Unité** : (En milliards d’euros)
 
 | 2018 2019 2020 2021 2022 Maladie Recettes 210,4 215,7 221,0 225,7 230,6 Dépenses 211,3 216,4 221,0 225,7 230,6 Solde -0,9 -0,7 0,0 0,0 0,0 Accidents du travail et maladies professionnelles Recettes 12,8 13,3 13,0 13,2 13,4 Dépenses 12,0 12,2 12,2 12,4 12,5 | 2018 2019 2020 2021 2022 Maladie Recettes 210,4 215,7 221,0 225,7 230,6 Dépenses 211,3 216,4 221,0 225,7 230,6 Solde -0,9 -0,7 0,0 0,0 0,0 Accidents du travail et maladies professionnelles Recettes 12,8 13,3 13,0 13,2 13,4 Dépenses 12,0 12,2 12,2 12,4 12,5 | 2018 2019 2020 2021 2022 Maladie Recettes 210,4 215,7 221,0 225,7 230,6 Dépenses 211,3 216,4 221,0 225,7 230,6 Solde -0,9 -0,7 0,0 0,0 0,0 Accidents du travail et maladies professionnelles Recettes 12,8 13,3 13,0 13,2 13,4 Dépenses 12,0 12,2 12,2 12,4 12,5 | 2018 2019 2020 2021 2022 Maladie Recettes 210,4 215,7 221,0 225,7 230,6 Dépenses 211,3 216,4 221,0 225,7 230,6 Solde -0,9 -0,7 0,0 0,0 0,0 Accidents du travail et maladies professionnelles Recettes 12,8 13,3 13,0 13,2 13,4 Dépenses 12,0 12,2 12,2 12,4 12,5 | 2018 2019 2020 2021 2022 Maladie Recettes 210,4 215,7 221,0 225,7 230,6 Dépenses 211,3 216,4 221,0 225,7 230,6 Solde -0,9 -0,7 0,0 0,0 0,0 Accidents du travail et maladies professionnelles Recettes 12,8 13,3 13,0 13,2 13,4 Dépenses 12,0 12,2 12,2 12,4 12,5 | 2018 2019 2020 2021 2022 Maladie Recettes 210,4 215,7 221,0 225,7 230,6 Dépenses 211,3 216,4 221,0 225,7 230,6 Solde -0,9 -0,7 0,0 0,0 0,0 Accidents du travail et maladies professionnelles Recettes 12,8 13,3 13,0 13,2 13,4 Dépenses 12,0 12,2 12,2 12,4 12,5 |
 | --- | --- | --- | --- | --- | --- |
@@ -3921,8 +3940,9 @@ Recettes, dépenses et soldes du régime général
 | › Solde | 1,1 | 2,1 | 1,5 | 1,1 | 0,7 |
 <!-- /tableau -->
 
-<!-- tableau id=p159-t358 pages=159 unite="(En milliards d’euros)" -->
-Recettes, dépenses et soldes de l’ensemble des régimes obligatoires de base
+<!-- tableau id=p159-t358 pages=159 -->
+- **Titre** : Recettes, dépenses et soldes de l’ensemble des régimes obligatoires de base
+- **Unité** : (En milliards d’euros)
 
 | 2018 2019 2020 2021 2022 Maladie | 2018 2019 2020 2021 2022 Maladie | 2018 2019 2020 2021 2022 Maladie |
 | --- | --- | --- |
@@ -3954,8 +3974,9 @@ Recettes, dépenses et soldes du Fonds de solidarité vieillesse
 
 (En milliards d’euros) 2018 2019 2020 2021 2022 Recettes 16,8 16,5 16,9 17,5 18,1 Dépenses 18,9 18,4 17,8 18,0 18,2 Solde -2,1 -2,0 -0,9 -0,5 0,0
 
-<!-- tableau id=p160-t198 pages=160 unite="(En milliards d’euros)" -->
-Recettes, dépenses et soldes du régime général et du Fonds de solidarité vieillesse
+<!-- tableau id=p160-t198 pages=160 -->
+- **Titre** : Recettes, dépenses et soldes du régime général et du Fonds de solidarité vieillesse
+- **Unité** : (En milliards d’euros)
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -3966,8 +3987,9 @@ Recettes, dépenses et soldes du régime général et du Fonds de solidarité vi
 
 Recettes, dépenses et soldes des régimes obligatoires de base
 
-<!-- tableau id=p160-t280 pages=160 unite="(En milliards d’euros)" -->
-et du Fonds de solidarité vieillesse
+<!-- tableau id=p160-t280 pages=160 -->
+- **Titre** : et du Fonds de solidarité vieillesse
+- **Unité** : (En milliards d’euros)
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -3986,8 +4008,9 @@ et du Fonds de solidarité vieillesse
 
 # ainsi que des recettes, par catégorie, des organismes concourant au financement de ces régimes
 
-<!-- tableau id=p161-t254 pages=161 unite="(En milliards d’euros)" -->
-I. – Régimes obligatoires de base
+<!-- tableau id=p161-t254 pages=161 -->
+- **Titre** : I. – Régimes obligatoires de base
+- **Unité** : (En milliards d’euros)
 
 |  | Maladie | Vieillesse | Famille | Accidents du travail maladies profession-nelles | Régimes de base | Fonds de solidarité vieillesse | Régimes de base et Fonds de solidarité vieillesse |
 | --- | --- | --- | --- | --- | --- | --- | --- |

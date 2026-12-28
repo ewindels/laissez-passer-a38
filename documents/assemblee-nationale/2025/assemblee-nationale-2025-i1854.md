@@ -1362,7 +1362,7 @@ généralisation pourraient s’établir à 80 000 jeunes en 2026, 120 000 jeune
 Le bilan du nombre de participants aux séjours de cohésion depuis l’année 2019, comparé aux objectifs (en retenant au demeurant le chiffre le plus bas parmi ceux qui ont été avancés), est retracé dans le tableau ci-dessous.
 
 <!-- tableau id=p078-t181 pages=78 -->
-NOMBRE DE PARTICIPANTS AUX SÉJOURS DE COHÉSION ENTRE 2019 ET 2025 RAPPORTÉS À L’OBJECTIF ANNONCÉ
+- **Titre** : NOMBRE DE PARTICIPANTS AUX SÉJOURS DE COHÉSION ENTRE 2019 ET 2025 RAPPORTÉS À L’OBJECTIF ANNONCÉ
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1370,7 +1370,7 @@ NOMBRE DE PARTICIPANTS AUX SÉJOURS DE COHÉSION ENTRE 2019 ET 2025 RAPPORTÉS �
 | Nombre de jeunes accueillis | 1 978 | 88 | 14 653 | 32 212 | 40 135 | 56 812 | NC* |
 | Taux de réalisation de l’objectif | NS* | NS | 59 % | 64 % | 63 % | 71 % | NC |
 
-* NC/NS : « non connu » et « non significatif ». Sources : Cour des comptes, DGSNU et données collectées par les rapporteurs
+- **Note** : * NC/NS : « non connu » et « non significatif ». Sources : Cour des comptes, DGSNU et données collectées par les rapporteurs
 <!-- /tableau -->
 
 # b. Une sous-exécution systématique des crédits qui témoigne de l’inefficacité de la politique conduite
@@ -1387,7 +1387,7 @@ Le tableau ci-dessous retrace l’évolution des crédits consacrés au SNU depu
 COMPARAISON ENTRE LES CRÉDITS INSCRITS EN LOI DE FINANCES
 
 <!-- tableau id=p079-t098 pages=79 -->
-ET LES CRÉDITS CONSOMMÉS ENTRE 2019 ET 2025
+- **Titre** : ET LES CRÉDITS CONSOMMÉS ENTRE 2019 ET 2025
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1395,7 +1395,7 @@ ET LES CRÉDITS CONSOMMÉS ENTRE 2019 ET 2025
 | Crédits consommés (en millions d’euros) | 4,1 | 3,6 | 39,9 | 75,2 | 96,3 | 121,1 ? | NC* |
 | Taux d’exécution des crédits | – | NS* | 64 % | 68 % | 69 % | 76 % ? | NC* |
 
-* NC/NS : non connu, non significatif Sources : Cour des comptes et DGSNU
+- **Note** : * NC/NS : non connu, non significatif Sources : Cour des comptes et DGSNU
 <!-- /tableau -->
 
 Il convient de noter l’incertitude qui subsiste, à ce stade, quant au résultat réel de l’année 2024 : à l’automne dernier, dans le cadre des réponses au questionnaire budgétaire annuel, la Djepva avait avancé une consommation de l’enveloppe à hauteur de 134,1 millions d’euros. La DGSNU, dans ses réponses au questionnaire des rapporteurs, a pour sa part indiqué le chiffre de 121,5 millions d’euros. La Cour des comptes, de son côté, dans sa note d’analyse de l’exécution budgétaire 2024 de la mission Sport, jeunesse et vie associative, publiée en avril 2025, fait état d’un troisième chiffre : 121,1 millions d’euros. C’est celui-là que les rapporteurs ont décidé de retenir, tout en soulignant, là encore, que la sincérité des éléments communiqués aux parlementaires en amont de l’examen du PLF est un sujet d’interrogation.
@@ -4326,8 +4326,9 @@ Comme les rapporteurs l’ont indiqué précédemment, si le coût final d’un 
 
 COÛT MOYEN PAR JEUNE D’UN SÉJOUR DE COHÉSION EN 2024
 
-<!-- tableau id=p233-t101 pages=233 unite="(en euros)" -->
-PAR POSTE DE DÉPENSE
+<!-- tableau id=p233-t101 pages=233 -->
+- **Titre** : PAR POSTE DE DÉPENSE
+- **Unité** : (en euros)
 
 | Poste de dépense | Coût en 2024 |
 | --- | --- |
@@ -4338,9 +4339,9 @@ PAR POSTE DE DÉPENSE
 | Transports | 227 |
 | Hébergement, restauration, activités prises en charge par les DRAJES | 1 149 |
 | Start-up, système d’informations, communication, évaluation | 94 |
-<!-- /tableau -->
 
-Source : DGSNU, réponses au questionnaire des rapporteurs.
+- **Source** : DGSNU, réponses au questionnaire des rapporteurs.
+<!-- /tableau -->
 
 En 2024, la part liée à l’organisation et à la tenue des séjours de cohésion s’établissait, selon la DGSNU, à 116 millions d’euros, ce qui représente 95,6 % de la prévision d’exécution du SNU, en prenant en compte :
 
@@ -4993,10 +4994,8 @@ DÉPLACEMENT DES RAPPORTEURS AU CENTRE SNU DE BOUVINES
 <!-- p. 267 -->
 <!-- entete-page: –– 267 –– -->
 
-# ANNEXE N° 2 LES INCESSANTES ÉVOLUTIONS DU RATTACHEMENT MINISTÉRIEL DU SERVICE NATIONAL UNIVERSEL
-
 <!-- tableau id=p267-t146 pages=267 -->
-ANNEXE N° 2 LES INCESSANTES ÉVOLUTIONS DU RATTACHEMENT MINISTÉRIEL DU SERVICE NATIONAL UNIVERSEL
+- **Titre** : ANNEXE N° 2 LES INCESSANTES ÉVOLUTIONS DU RATTACHEMENT MINISTÉRIEL DU SERVICE NATIONAL UNIVERSEL
 
 |  |  |  |  | Décret | Attributions dans le décret ministériel en matière de SNU |
 | --- | --- | --- | --- | --- | --- |

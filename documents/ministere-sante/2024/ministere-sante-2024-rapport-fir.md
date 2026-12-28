@@ -25,7 +25,6 @@ errata: []
 
 <!-- p. 3 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 1 -->
 
 ## Sommaire
 
@@ -49,7 +48,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 2 -->
 
 <!-- sommaire -->
 - PARTIE 2 : BILAN D’EXÉCUTION DES MISSIONS DU FIR — p. 19
@@ -79,7 +77,6 @@ errata: []
 
 <!-- p. 5 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 3 -->
 
 <!-- sommaire -->
 - Exemples de dispositifs nouvellement financés par le FIR ou ayant fait l’objet d’un renforcement en 2024 — p. 35
@@ -116,7 +113,6 @@ errata: []
 
 <!-- p. 8 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 6 -->
 
 # Quelques éléments de référence relatifs au FIR
 
@@ -145,7 +141,6 @@ Depuis 2015 et l’article 56 de la LFSS, les missions du FIR sont articulées a
 
 <!-- p. 9 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 7 -->
 
 #### Le cadre de gouvernance et de pilotage du FIR
 
@@ -168,7 +163,6 @@ Les crédits du FIR sont réputés fongibles, ce qui signifie que les ARS ont la
 
 <!-- p. 10 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 8 -->
 
 Des exceptions aux principes de fongibilité existent, notamment en ce qui concerne les enveloppes « prévention » et « médico-social » qui ne peuvent être utilisées pour le financement d’autres dispositifs. D’autres crédits comme le financement d’expérimentations nationales de télémédecine (programmes ETAPES) sont sanctuarisés par exception aux principes de fongibilité du FIR (pour plus d’informations sur ces dispositifs, se reporter à l’annexe 2).
 
@@ -204,10 +198,9 @@ Si une assiette de 80 % du FIR était initialement envisagée pour appliquer l
 
 <!-- p. 11 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 9 -->
 
 <!-- tableau id=p011-t091 pages=11 -->
-En 2024, l’impact de la péréquation aura été le suivant :
+- **Titre** : En 2024, l’impact de la péréquation aura été le suivant :
 
 | ARS conçernée | Impact en (+) ou en (-) sur le niveau de dotation, en M€ |
 | --- | --- |
@@ -227,7 +220,6 @@ En 2024, l’impact de la péréquation aura été le suivant :
 
 <!-- p. 12 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 10 -->
 
 # Bilan d’exécution 2024
 
@@ -238,7 +230,7 @@ En 2024, les priorités ministérielles relatives aux financements du FIR se son
 #### Les ressources du FIR en 2024
 
 <!-- tableau id=p012-t460 pages=12 -->
-Tableau de répartition du FIR par financeur en M€ entre 2022 et 2024 :
+- **Titre** : Tableau de répartition du FIR par financeur en M€ entre 2022 et 2024 :
 
 | En M€ | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- |
@@ -251,10 +243,9 @@ Tableau de répartition du FIR par financeur en M€ entre 2022 et 2024 :
 
 <!-- p. 14 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 12 -->
 
 <!-- tableau id=p014-t102 pages=14 -->
-Tableau de répartition annexé à l’arrêté du 29 novembre 2024, montants en k€ :
+- **Titre** : Tableau de répartition annexé à l’arrêté du 29 novembre 2024, montants en k€ :
 
 | Agence Régionale de Santé | Dotation | Dotation « fongible » (3) › Niveau de dotation "fongible" | Dotation « fongible » (3) › dont enveloppe protégée "prévention" (1) | Dotation « fongible » (3) › dont enveloppe protégée "médico-social" (2) |
 | --- | --- | --- | --- | --- |
@@ -283,7 +274,6 @@ Tableau de répartition annexé à l’arrêté du 29 novembre 2024, montants en
 
 <!-- p. 15 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 13 -->
 
 <!-- tableau id=p015-t102 pages=15 -->
 | Crédits sanctuarisés (4) Niveau de dotation "sanctuarisé" | dont enveloppe protégée "prévention" (1) | dont enveloppe protégée "médico-social" (2) |
@@ -310,7 +300,6 @@ Tableau de répartition annexé à l’arrêté du 29 novembre 2024, montants en
 
 <!-- p. 16 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 14 -->
 
 Répartition des dotations du FIR en 2024
 
@@ -328,12 +317,9 @@ Enveloppe non protégée : 84,2 %
 
 <!-- p. 17 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 15 -->
-
-#### Évolution des délégations de crédits aux ARS (en M€) (campagne 2023 et campagne 2024)
 
 <!-- tableau id=p017-t131 pages=17 -->
-Évolution des délégations de crédits aux ARS (en M€) (campagne 2023 et campagne 2024)
+- **Titre** : Évolution des délégations de crédits aux ARS (en M€) (campagne 2023 et campagne 2024)
 
 | Auvergne Rhône Alpes | Crédits délégués au titre de 2023 545,7 | Crédits délégués au titre de 2024 588,0 |
 | --- | --- | --- |
@@ -358,14 +344,13 @@ Enveloppe non protégée : 84,2 %
 
 <!-- p. 18 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 16 -->
 
 #### La ventilation des dépenses par mission
 
 En 2024, le montant des dépenses des budgets FIR des ARS s’élève à 5 714,1 M€ de crédit de paiement (CP) consommés. La baisse des dépenses sur la mission 1 en 2023 s’explique par la fin des dépenses liées à la crise de la Covid. La baisse des dépenses sur la mission 2 en 2024 s’explique par la dégressivité d’une aide transitoire octroyée aux transporteurs sanitaires dans l’attente de l’entrée en vigueur de l’avenant n°11 à leur convention avec l’Assurance maladie.
 
 <!-- tableau id=p018-t203 pages=18 -->
-Niveau de dépense des ARS par mission en M€ de CP consommés
+- **Titre** : Niveau de dépense des ARS par mission en M€ de CP consommés
 
 | Mission 1 | Promotion de la santé et prévention des maladies, des traumatismes, du handicap et de la perte d’autonomie | 2022 1 024,8 | 2023 935,3 | 2024 1 051,2 |
 | --- | --- | --- | --- | --- |
@@ -387,7 +372,6 @@ Répartition des dépenses du FIR en 2024
 
 <!-- p. 19 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 17 -->
 
 # PHOTO À TRANSMETTRE
 
@@ -403,13 +387,11 @@ Répartition des dépenses du FIR en 2024
 
 <!-- p. 22 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 20 -->
 
 # MISSION 1 Promotion de la santé et prévention des maladies, des traumatismes, du handicap et de la perte d’autonomie
 
 <!-- p. 23 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 21 -->
 
 # Le périmètre de la mission 1
 
@@ -418,7 +400,7 @@ Le FIR finance, sur décision des ARS, des actions, des expérimentations, et le
 La loi prévoit la possibilité de prendre en charge des dépenses liées à la gestion de situations sanitaires exceptionnelles. C’est à ce titre et dans le cadre de la mission 1 que le FIR a été mobilisé pour financer des actions de lutte contre la crise sanitaire.
 
 <!-- tableau id=p023-t316 pages=23 -->
-Tableau des dépenses FIR 2022 – 2024 pour la mission 1 (en crédits de paiement, en M€) :
+- **Titre** : Tableau des dépenses FIR 2022 – 2024 pour la mission 1 (en crédits de paiement, en M€) :
 
 | Nomenclature FIR 1.1 | Destination Actions de pilotage régional et soutien | 2022 68,1 | 2023 77,4 | 2024 92,1 |
 | --- | --- | --- | --- | --- |
@@ -429,12 +411,11 @@ Tableau des dépenses FIR 2022 – 2024 pour la mission 1 (en crédits de paiem
 | 1.98 | Autres Mission 1 enveloppe MS | 2,2 | 1,5 | 1,8 |
 | 1.99 TOTAL | Autres Mission 1 | 8,1 1 024,8 | 12,2 935,4 | 18,3 1 051,2 |
 
-* La forte baisse de cette ligne en 2023 s’explique par l’extinction progressive des dépenses liées à la crise de la Covid.
+- **Note** : * La forte baisse de cette ligne en 2023 s’explique par l’extinction progressive des dépenses liées à la crise de la Covid.
 <!-- /tableau -->
 
 <!-- p. 24 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 22 -->
 
 Répartition des dépenses au sein de  la mission 1
 
@@ -456,7 +437,6 @@ que des risques environnementaux
 
 <!-- p. 25 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 23 -->
 
 # Exemples de dispositifs nouvellement financés par le FIR ou ayant fait l’objet d’un renforcement en 2024
 
@@ -484,7 +464,6 @@ Dans le cadre de la conférence nationale du handicap et de la stratégie « Bie
 
 <!-- p. 26 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 24 -->
 
 Pour mettre en œuvre ces actions, susceptibles de s’inscrire dans le cadre des contrats territoriaux de développement du sport prévus par la loi du 2 mars 2022 visant à démocratiser le sport en France, les établissements peuvent s’appuyer sur leur référent activité physique et sportive (APS), dont les missions sont définies par le décret n° 2023-621 du 17 juillet 2023.
 
@@ -518,7 +497,6 @@ Montants 2024 (en CP) : 16,2 M€ contre 11,7 M€ en 2023 (imputation 1.2.6).
 
 <!-- p. 28 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 26 -->
 
 # MISSION 2
 
@@ -526,7 +504,6 @@ Organisation et promotion de parcours de santé coordonnés et amélioration de
 
 <!-- p. 29 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 27 -->
 
 # Le périmètre de la mission 2
 
@@ -535,7 +512,7 @@ Les budgets FIR financent, sur décision des ARS, des actions, des expérimentat
 et organisations entre structures). Ils financent également l’exercice pluridisciplinaire et regroupé des professionnels de santé et les actions des centres périnataux de proximité. Plus largement la mission 2 a vocation à assurer le financement des actions visant à améliorer la qualité et la sécurité des soins et des prises en charge de l’offre sanitaire et médico-sociale.
 
 <!-- tableau id=p029-t345 pages=29 -->
-Tableau des dépenses FIR 2022-2024 pour la mission 2 (en crédits de paiement, en M€) :
+- **Titre** : Tableau des dépenses FIR 2022-2024 pour la mission 2 (en crédits de paiement, en M€) :
 
 | Nomenclature FIR 2.1 | Destination Développement des parcours de santé coordonnés et des nouveaux modes d'exercice | 2022 109,6 | 2023 122,4 | 2024 114,4 |
 | --- | --- | --- | --- | --- |
@@ -552,7 +529,6 @@ Tableau des dépenses FIR 2022-2024 pour la mission 2 (en crédits de paiement, 
 
 <!-- p. 30 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 28 -->
 
 Répartition des dépenses au sein de la Mission 2
 
@@ -588,7 +564,6 @@ de l’offre sanitaire
 
 <!-- p. 31 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 29 -->
 
 # Exemples de dispositifs nouvellement financés par le FIR ou ayant fait l’objet d’un renforcement en 2024
 
@@ -606,7 +581,6 @@ Montants 2024 (en CP) : 10,1 M€ contre 3,9 M€ en 2023 (imputation 2.3.33).
 
 <!-- p. 32 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 30 -->
 
 #### Unité d’accueil pédiatrique enfants en danger (UAPED)
 
@@ -634,13 +608,11 @@ Montants 2024 (en CP) : 113,3 M€ contre 103,5 M€ en 2023 (imputation 2.8.2).
 
 <!-- p. 34 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 32 -->
 
 # MISSION 3 Permanence des soins et amélioration de la répartition des professionnels et des structures de santé sur le territoire
 
 <!-- p. 35 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 33 -->
 
 # Le périmètre de la mission 3
 
@@ -649,7 +621,7 @@ Les budgets FIR financent, sur décision des ARS, des actions, des expérimentat
 en établissements et en ambulatoire (rémunérations des médecins, actions d’amélioration). Ils financent également les actions favorisant une meilleure répartition géographique des professionnels de santé et des dispositifs permettant de garantir l’accès à un professionnel de santé (service d’accès aux soins – SAS).
 
 <!-- tableau id=p035-t336 pages=35 -->
-Tableau des dépenses FIR 2022-2024 pour la mission 3 (en crédits de paiement, en M€) :
+- **Titre** : Tableau des dépenses FIR 2022-2024 pour la mission 3 (en crédits de paiement, en M€) :
 
 | Nomenclature FIR 3.1 | Destination Rémunérations forfaitaires des médecins participant à la permanence des soins | 2022 177,0 | 2023 188,6 | 2024 194,1 |
 | --- | --- | --- | --- | --- |
@@ -665,7 +637,6 @@ Tableau des dépenses FIR 2022-2024 pour la mission 3 (en crédits de paiement, 
 
 <!-- p. 36 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 34 -->
 
 Répartition des dépenses au sein de la mission 3
 
@@ -695,7 +666,6 @@ médicales de garde
 
 <!-- p. 37 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 35 -->
 
 # Exemples de dispositifs nouvellement financés par le FIR ou ayant fait l’objet d’un renforcement en 2024
 
@@ -723,7 +693,6 @@ Montants 2024 (en CP) : 12,5 M€ contre 7,1 M€ en 2023 (imputation 3.4.12).
 
 <!-- p. 38 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 36 -->
 
 #### Services d’accès aux soins (SAS)
 
@@ -751,7 +720,6 @@ mobilise le SAMU vous permet un accès simple et lisible à un autre professionn
 
 <!-- p. 39 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 37 -->
 
 #### Rédaction de certificats de décès par des infirmiers volontaires
 
@@ -761,13 +729,11 @@ Montants 2024 (en CP) : 0,6 M€ contre 0 M€ en 2023 (imputation 3.4.13).
 
 <!-- p. 40 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 38 -->
 
 # MISSION 4 Efficience des structures sanitaires et médico-sociales et amélioration des conditions de travail de leurs personnels
 
 <!-- p. 41 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 39 -->
 
 # Le périmètre de la mission 4
 
@@ -779,10 +745,9 @@ des actions visant à améliorer la performance des structures sanitaires, des o
 
 <!-- p. 42 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 40 -->
 
 <!-- tableau id=p042-t090 pages=42 -->
-Tableau des dépenses FIR 2022-2024 pour la mission 4 (en crédits de paiement, en M€)
+- **Titre** : Tableau des dépenses FIR 2022-2024 pour la mission 4 (en crédits de paiement, en M€)
 
 | Nomenclature FIR 4.1 | Destination Frais de conseil, de pilotage et d'accompagnement de la mise en oeuvre des actions visant à améliorer la performance des structures sanitaires | 2022 18,6 | 2023 20,9 | 2024 21,8 |
 | --- | --- | --- | --- | --- |
@@ -805,7 +770,6 @@ Le pic de la ligne 4.98 en 2023 s’explique par l’imputation du fonds d’aid
 
 <!-- p. 43 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 41 -->
 
 Répartition des dépenses au sein de la mission 4
 
@@ -839,7 +803,6 @@ des structures sanitaires
 
 <!-- p. 44 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 42 -->
 
 # Exemples de dispositifs nouvellement financés par le FIR ou ayant fait l’objet d’un renforcement en 2024
 
@@ -857,13 +820,11 @@ Montants 2024 (en CP) : 31,8 M€ contre 68,5 M€ en 2023 (imputation 4.98.2).
 
 <!-- p. 45 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 43 -->
 
 # MISSION 5 Développement de la démocratie sanitaire
 
 <!-- p. 46 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 44 -->
 
 # Le périmètre de la mission 5
 
@@ -872,7 +833,7 @@ Les budgets FIR financent, sur décision des agences régionales de santé, des 
 d’une part de toute action visant à améliorer la prise en compte des attentes et des besoins des usagers du système de santé et d’autre part des formations des représentants de ces derniers.
 
 <!-- tableau id=p046-t310 pages=46 -->
-Tableau des dépenses FIR 2022-2024 pour la mission 5 (en crédits de paiement, en M€) :
+- **Titre** : Tableau des dépenses FIR 2022-2024 pour la mission 5 (en crédits de paiement, en M€) :
 
 | Nomenclature FIR | Destination | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- |
@@ -893,7 +854,6 @@ Répartition des dépenses au sein de la mission 5
 
 <!-- p. 47 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 45 -->
 
 Cette mission correspond aux actions visant à renforcer l’exercice de la démocratie sanitaire dans le cadre notamment des thématiques suivantes :
 
@@ -933,7 +893,6 @@ ANNEXE N°5 Dépenses FIR 2024 par destination, en autorisations d’engagement 
 
 <!-- p. 50 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 48 -->
 
 ## Annexe n° 1
 
@@ -959,7 +918,6 @@ GEM : groupe d’entraide mutuelle GHT : groupement hospitalier de territoire
 
 <!-- p. 51 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 49 -->
 
 # H
 
@@ -989,7 +947,6 @@ URPS : union régionale des professionnels de santé UNAASS : union nationale d
 
 <!-- p. 52 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 50 -->
 
 ## Annexe n°2
 
@@ -1013,7 +970,6 @@ Le secrétariat général des ministères chargés des affaires sociales (SGMCAS
 
 <!-- p. 53 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 51 -->
 
 AU NIVEAU RÉGIONAL Depuis le 1er janvier 2016, les ARS assurent la gestion budgétaire et comptable du FIR au travers d’un budget annexe qui permet de gérer les crédits de façon pluriannuelle pour plus de cohérence, d’efficience et de lisibilité. Dans ce cadre, elles assurent l’intégralité du circuit des dépenses au titre du FIR, à l’exception de dépenses que les caisses primaires d’assurance maladie (CPAM) payent directement auprès des professionnels de santé libéraux, et qui leur sont ensuite remboursées par le FIR. La gestion du FIR s’inscrit dans le cadre du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique (dit « décret GBCP »). Par ailleurs, le budget annexe FIR ainsi que le compte financier de chaque ARS sont soumis à l’approbation de leur conseil de surveillance respectif. Celui-ci est composé de 25 personnes ayant voix délibérative : 5 représentants de l’État, 9 représentants des partenaires sociaux de l’Assurance Maladie, 4 représentants des collectivités territoriales, 3 représentants des usagers, 4 personnalités qualifiées. Les ARS pilotent l’utilisation du FIR en application des orientations nationales adaptées en fonction des spécificités territoriales et en cohérence avec les projets régionaux de santé (PRS). Les modalités de pilotage du fonds d’intervention régional diffèrent selon les ARS, particulièrement en matière d’organisation interne. À titre d’illustration, les référents FIR des ARS, interlocuteurs du secrétariat général dans le cadre du pilotage national du FIR, peuvent occuper leurs fonctions au sein de direction des financements, de direction de la stratégie, des directions des affaires financières/agences comptables… Parmi les activités de pilotage du FIR régional peuvent être notamment mis en exergue :
 
@@ -1039,7 +995,6 @@ Les crédits « sanctuarisés » L’article 36 de la LFSS 2014 concernant le 
 
 <!-- p. 54 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 52 -->
 
 ## Annexe n° 3
 
@@ -1075,7 +1030,6 @@ Modifié par ordonnance n°2018-20 du 17 janvier 2018 – art. 10 Un fonds d’
 
 <!-- p. 55 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 53 -->
 
 1° À la promotion de la santé et à la prévention des maladies, des traumatismes, du handicap et de la perte d’autonomie ; 2° À l’organisation et à la promotion de parcours de santé coordonnés ainsi qu’à la qualité et à la sécurité de l’offre sanitaire et médico-sociale ; 3° À la permanence des soins et à la répartition des professionnels et des structures de santé sur le territoire ; 4° À l’efficience des structures sanitaires et médico-sociales et à l’amélioration des conditions de travail de leurs personnels ; 5° Au développement de la démocratie sanitaire.
 
@@ -1099,7 +1053,6 @@ Modifié par loi n°2017-1836 du 30 décembre 2017 – art. 69 Les orientation
 
 <!-- p. 56 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 54 -->
 
 La répartition régionale des crédits est fixée chaque année par arrêté des ministres chargés de la santé, du budget, de la sécurité sociale, des personnes âgées et des personnes handicapées, après avis du conseil national de pilotage des agences régionales de santé. Les crédits du fonds, délégués aux agences régionales de santé, sont gérés dans le cadre du budget annexe mentionné à l’article L. 1432-5. Le paiement des dépenses des budgets annexes des agences régionales de santé peut être confié, par arrêté des ministres chargés de la santé, du budget et de la sécurité sociale, à un organisme chargé de la gestion d’un régime obligatoire de l’assurance maladie lorsque les sommes sont directement versées aux professionnels de santé. Les crédits des budgets annexes non consommés en fin d’exercice peuvent être reportés sur l’exercice suivant, dans la limite d’un plafond fixé par arrêté des ministres chargés de la sécurité sociale et de la santé. Les sommes notifiées par les agences régionales de santé au titre d’un exercice pour des actions, expérimentations et structures financées par les crédits du fonds sont prescrites au 31 décembre du troisième exercice suivant celui de leur notification. Les crédits non consommés qui ne sont pas reportés sur l’exercice suivant et les crédits correspondant aux sommes notifiées prescrites sont pris en compte pour le calcul du montant des crédits attribués l’année suivante au titre du fonds d’intervention régional fixé par l’arrêté mentionné au deuxième alinéa du présent article. En vue d’assurer un suivi de l’utilisation des dotations affectées au fonds d’intervention régional, le ministre chargé de la santé est informé de l’exécution des budgets annexes, dans des conditions fixées par décret. Un bilan de l’exécution des budgets et des comptes de l’année précédente, élaboré sur la base des données transmises par chaque agence régionale de santé, est adressé au Parlement avant le 15 octobre de chaque année. Ce bilan contient notamment une analyse du bien-fondé du périmètre des actions mentionnées à l’article L. 1435-8, de l’évolution du montant des dotations régionales annuelles affectées au fonds ainsi qu’une explicitation des critères de répartition régionale.
 
@@ -1121,7 +1074,6 @@ Le II précise les principaux dispositifs et actions relevant de la mission 2 du
 
 <!-- p. 57 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 55 -->
 
 4° Des actions visant à améliorer la qualité et la sécurité des soins et des prises en charge de l’offre médico-sociale, particulièrement lorsque la complexité et l’urgence des situations le nécessitent ; 5° Des actions favorisant un exercice pluridisciplinaire et regroupé des professionnels de santé ; 6° Des actions des centres périnataux de proximité mentionnés à l’article R. 6123-50, en vue d’améliorer la qualité et la sécurité des soins.
 
@@ -1135,7 +1087,6 @@ Le V précise que la mission 5 du FIR : développement de la démocratie sanit
 
 <!-- p. 58 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 56 -->
 
 R. 1435-16 peuvent être attribuées au centre de santé employant un médecin salarié qui participe à la permanence des soins. Le fonds d’intervention régional peut également rémunérer des prestataires extérieurs qui contribuent à ces missions, dans le cadre de contrats passés selon les règles de la commande publique. Les articles R. 1435-30, R. 1435-31 et R. 1435-33 ne s’appliquent pas à ces rémunérations.
 
@@ -1161,7 +1112,6 @@ Modifié par décret n°2015-1230 du 2 octobre 2015 – art. 2 Les ministres en 
 
 <!-- p. 59 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 57 -->
 
 Modifié par décret n°2012-1247 du 7 novembre 2012 – art. 2 (V) Dans le cadre des orientations définies par le Conseil national de pilotage des agences régionales de santé et de celles résultant du projet régional de santé, le directeur général de l’agence régionale de santé établit chaque année un budget du fonds dans la région, qu’il transmet pour information au Conseil national de pilotage.
 
@@ -1191,7 +1141,6 @@ Créé par décret n°2012-271 du 27 février 2012 – art. 1 En cas d’inexéc
 
 <!-- p. 60 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 58 -->
 
 - Article R. 1435-34 du CSP relatif à l’évaluation des actions financées par le FIR et au rapport annuel sur le FIR élaboré par les ARS
 
@@ -1207,14 +1156,11 @@ Créé par décret n°2012-271 du 27 février 2012 – art. 1 Le fonds d’inter
 
 <!-- p. 62 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 60 -->
 
 ## Annexe n°4
 
-# Dépenses FIR 2023 et 2024 par ARS et par mission, en crédits de paiement et en M€
-
 <!-- tableau id=p062-t265 pages=62 -->
-Dépenses FIR 2023 et 2024 par ARS et par mission, en crédits de paiement et en M€
+- **Titre** : Dépenses FIR 2023 et 2024 par ARS et par mission, en crédits de paiement et en M€
 
 | ARS | Mission 1 › 2023 | Mission 1 › 2024 | Mission 2 › 2023 | Mission 2 › 2024 |
 | --- | --- | --- | --- | --- |
@@ -1237,13 +1183,12 @@ Dépenses FIR 2023 et 2024 par ARS et par mission, en crédits de paiement et e
 | Pays de la Loire | 51,0 | 51,0 | 98,5 | 95,1 |
 | Provence Alpes Côte d'Azur | 64,3 | 82,7 | 153,9 | 150,5 |
 | Total général | 935,3 | 1 051,2 | 1 932,6 | 1 893,5 |
-<!-- /tableau -->
 
-Source : SIBC
+- **Source** : SIBC
+<!-- /tableau -->
 
 <!-- p. 63 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 61 -->
 
 <!-- tableau id=p063-t273 pages=63 -->
 | Mission 3 2023 | 2024 | Mission 4 2023 | 2024 | Mission 5 2023 | 2024 |
@@ -1270,14 +1215,11 @@ Source : SIBC
 
 <!-- p. 64 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 62 -->
 
 ## Annexe n°5
 
-# Dépenses FIR 2024 par destination, en autorisations d’engagement et en crédits de paiement, en M€
-
 <!-- tableau id=p064-t306 pages=64-73 -->
-Dépenses FIR 2024 par destination, en autorisations d’engagement et en crédits de paiement, en M€
+- **Titre** : Dépenses FIR 2024 par destination, en autorisations d’engagement et en crédits de paiement, en M€
 
 |  | Destination | INTITULÉS PAR DESTINATION / 2024 | AE | CP |
 | --- | --- | --- | --- | --- |
@@ -1513,7 +1455,6 @@ Dépenses FIR 2024 par destination, en autorisations d’engagement et en crédi
 
 <!-- p. 73 -->
 <!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2024 -->
-<!-- pied-page: 71 -->
 
 <!-- p. 74 -->
 

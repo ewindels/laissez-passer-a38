@@ -180,10 +180,8 @@ Elle se compose de quatre programmes qui peuvent être classés en deux grandes 
 
 - le programme 148 « Fonction publique », placé sous la responsabilité de la DGAFP, porte les crédits alloués à la formation des fonctionnaires de l’État, à l’action sociale interministérielle et depuis 2016 à l’apprentissage dans la fonction publique de l’État.
 
-###### Tableau n° 1 : Crédits ouverts en LFI pour 2018 par programme
-
 <!-- tableau id=p010-t319 pages=10 -->
-Tableau n° 1 : Crédits ouverts en LFI pour 2018 par programme
+- **Titre** : Tableau n° 1 : Crédits ouverts en LFI pour 2018 par programme
 
 | En M€ | AE | Évolution PLF 2018/LFI 2017 | CP | Évolution PLF 2018/LFI 2017 |
 | --- | --- | --- | --- | --- |
@@ -192,9 +190,9 @@ Tableau n° 1 : Crédits ouverts en LFI pour 2018 par programme
 | Programme 302 | 1 559,5 | 1,2% | 1 564,4 | 2,53% |
 | Programme 148 | 238,6 | -0,6% | 238,6 | -0,44% |
 | Mission | 10893,1 | -1,2% | 10859,1 | 0,02% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 et plusieurs autres directions et entités : direction des affaires juridiques (DAJ), service commun des laboratoires (SCL), autorité de régulation des jeux en ligne (ARJEL), haut fonctionnaire de défense et de sécurité (HFDS), agence du patrimoine immatériel de l’État (APIE), TRACFIN, médiateur des ministères économiques et financiers. Sont également inscrits sur ce programme, depuis 2017, les effectifs et les crédits de l’agence française anti-corruption1 (AFA) créée par la loi n° 2016-1691 du 9 décembre 2016.
 
@@ -311,10 +309,8 @@ Au niveau de la mission, la nette réduction du schéma d’emplois ne permet qu
 
 La LFI pour 2018 a fixé un schéma d’emplois de – 1 450 ETP, dont – 1600 pour la DGFiP, - 50 sur le programme 218 et + 200 sur le 302. Le schéma d’emplois réalisé en 2018, avec une diminution de 1 902 ETP, fait ressortir une sur-exécution de 452 emplois par rapport à la LFI.
 
-###### Tableau n° 2 : Schéma d’emplois 2018 de la mission GFPRH (en ETP)
-
 <!-- tableau id=p016-t371 pages=16 -->
-Tableau n° 2 : Schéma d’emplois 2018 de la mission GFPRH (en ETP)
+- **Titre** : Tableau n° 2 : Schéma d’emplois 2018 de la mission GFPRH (en ETP)
 
 | Schéma d'emplois en ETP | Exécution 2016 | Exécution 2017 | LFI 2018 | Exécution 2018 |
 | --- | --- | --- | --- | --- |
@@ -322,9 +318,9 @@ Tableau n° 2 : Schéma d’emplois 2018 de la mission GFPRH (en ETP)
 | dont sorties pour retraite | 4 456 | 4 687 | 4 529 | 5 070 |
 | Entrées | 5 325 | 6 237 | 5 834 | 6 063 |
 | Variation des ETP (entrées moins sorties totales) | -1 888 | -1 448 | -1 450 | -1 902 |
-<!-- /tableau -->
 
-Source : SG MEF
+- **Source** : SG MEF
+<!-- /tableau -->
 
 Cet écart important résulte notamment de la sur-exécution par la DGFiP de son schéma d’emplois (+ 438) qui porte le nombre d’emplois supprimés en 2018 à 2 038. Ce résultat contraste très nettement avec les pratiques des années antérieures au cours desquelles la DGFiP parvenait à exécuter son schéma à l’emploi près, y compris lorsque le nombre de départs en retraite était largement supérieur à la prévision, comme l’avait relevé la NEB 2017. Dans ce cas, la DGFiP choisissait de recruter en fin d’année, principalement des agents de catégorie C, afin de saturer son schéma d’emplois. Cette pratique avait été critiquée par la Cour, considérant que l’atteinte, à l’emploi près, du plafond d’emplois ne devait pas être automatique mais répondre à l’expression de besoins nouveaux et justifiés.
 
@@ -509,10 +505,8 @@ Les dépenses exécutées à ce titre en 2018 ont été de 74,7 M€, dont 31,1 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-###### Tableau n° 3 : Financement des écoles de formation des fonctionnaires (CP en exécution)
-
 <!-- tableau id=p024-t206 pages=24 -->
-Tableau n° 3 : Financement des écoles de formation des fonctionnaires (CP en exécution)
+- **Titre** : Tableau n° 3 : Financement des écoles de formation des fonctionnaires (CP en exécution)
 
 |  | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- |
@@ -529,9 +523,9 @@ Tableau n° 3 : Financement des écoles de formation des fonctionnaires (CP en e
 | Total |  |  |  |  |
 | ETPT sous plafond | 1 214 | 1 223 | 1 233 | 1 254 |
 | Subventions (M€) | 70,3 | 70 | 71,5 | 74,7 |
-<!-- /tableau -->
 
-Source : SG MEF
+- **Source** : SG MEF
+<!-- /tableau -->
 
 Une partie des attachés restent recrutés directement par les ministères de l’éducation nationale et de l’intérieur. Ce recrutement direct, qui apporte à ces ministères une entrée en fonction plus rapide que les IRA et une souplesse de gestion, empêche l’harmonisation interministérielle de la formation initiale des attachés et une présentation transparente de son coût global. Le ministère de l’intérieur s’est néanmoins engagé à mettre fin à l’organisation de recrutements directs à échéance de l’année 2020 pour rejoindre le dispositif de formation initiale interministériel et mutualisé des attachés d’administration d’État porté par le programme 148.
 
@@ -546,10 +540,8 @@ Les charges à payer sont en légère augmentation (0,9 M€) par rapport à l�
 
 Les charges à payer, soit celles résultant des engagements ayant donné lieu au constat d’un service fait avant le 31 décembre 2017 et n’ayant pas donné lieu à un mandatement, s’élèvent à 67,6 M€ fin 2018, en légère augmentation de 0,9 M€ par rapport aux charges à payer fin 2017.
 
-###### Tableau n° 4 : Charges à payer par programme (en M€)
-
 <!-- tableau id=p025-t299 pages=25 -->
-Tableau n° 4 : Charges à payer par programme (en M€)
+- **Titre** : Tableau n° 4 : Charges à payer par programme (en M€)
 
 | Prog./ M€ | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- |
@@ -558,16 +550,14 @@ Tableau n° 4 : Charges à payer par programme (en M€)
 | 302 | 11,2 | 15,6 | 14,6 |
 | 148 | 2,1 | 2,6 | 2,3 |
 | Total | 63 | 66,7 | 67,6 |
-<!-- /tableau -->
 
-Source : Secrétariat général des ministères économiques et financiers 1.4.2 Restes à payer
+- **Source** : Secrétariat général des ministères économiques et financiers 1.4.2 Restes à payer
+<!-- /tableau -->
 
 L’état des engagements non couverts par des paiements en fin d’exercice a diminué de 20,3 M€ entre 2018 et 2017.
 
-###### Tableau n° 5 : Restes à payer en fin d’exercice (en M€)
-
 <!-- tableau id=p025-t534 pages=25 -->
-Tableau n° 5 :  Restes à payer en fin d’exercice (en M€)
+- **Titre** : Tableau n° 5 :  Restes à payer en fin d’exercice (en M€)
 
 |  | Prog./M€ | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- |
@@ -576,9 +566,9 @@ Tableau n° 5 :  Restes à payer en fin d’exercice (en M€)
 |  | 302 | 146,9 | 142,5 | 139,1 |
 |  | 148 | 51,4 | 26,2 | 27 |
 | Total |  | 982,53 | 948,4 | 928,1 |
-<!-- /tableau -->
 
-Source : Secrétariat général des ministères économiques et financiers
+- **Source** : Secrétariat général des ministères économiques et financiers
+<!-- /tableau -->
 
 [^3]: 3 1069 M€ avant changement de périmètre en incluant les 87 M€ du programme 309
 
@@ -615,19 +605,17 @@ Le déploiement de cette réforme a nécessité la conduite de lourdes adaptatio
 
 DGFiP, notamment pour PASRAU dans la mesure où elle est organisme collecteur pour les agents publics. Les dépenses engagées en 2018 par la DGFiP, pour la mise en œuvre de la réforme se sont élevées en HT2 à 38,4 M€ en AE et 36,7 M€ en CP. Au total, le projet du PAS représente un coût d’investissement global estimé, en fin d’année 2018, à 178 M€, essentiellement concentrés sur 2017 et 2018. Ce montant est supérieur de 25 % à l’estimation initiale qui avait été faite avant report de la réforme au printemps 2017 et de 8 % par rapport à l’estimation qui en avait été faite à l’automne 2017 après report.
 
-###### Tableau n° 6 : Évolution de l’estimation du coût total de mise en œuvre du PAS (entre mars 2017 et octobre 2018)
-
 <!-- tableau id=p028-t330 pages=28 -->
-Tableau n° 6 : Évolution de l’estimation du coût total de mise en œuvre du PAS (entre mars 2017 et octobre 2018)
+- **Titre** : Tableau n° 6 : Évolution de l’estimation du coût total de mise en œuvre du PAS (entre mars 2017 et octobre 2018)
 
 | M€ | Estimation 1 Printemps 2017 | Estimation 2 Automne 2017 | Estimation 3 Automne 2018 | Evolution estimation 1 / estimation 3 |
 | --- | --- | --- | --- | --- |
 | Investissement | 140 | 165 | 178 | 21% |
 | Fonctionnement sur 2 années | 31 | 30 | 34 | 9% |
 | Total | 171 | 195 | 212 | 19% |
-<!-- /tableau -->
 
-Source : données DGFiP, traitement Cour des comptes
+- **Source** : données DGFiP, traitement Cour des comptes
+<!-- /tableau -->
 
 La DGFiP, qui avait mis en place un dispositif de conduite de projet spécifique et un suivi de haut niveau4, est parvenue à conduire cette réforme dans les délais impartis et de façon satisfaisante. Le lancement du prélèvement à la source s’est déroulé tout au long du mois de janvier, sans dysfonctionnement majeur, en trois étapes. La première, début janvier, a concerné les pensions principales et complémentaires, les allocations chômage et les paies des salariés en « décalage de paie »5. Le seconde, mi-janvier, avec le versement des avances de 60 % des crédits et réductions d’impôts et le prélèvement des premiers acomptes contemporains6. La troisième étape, fin janvier avec le prélèvement des salariés du secteur privé et public, ainsi que les retraités de l’État7. Il faudra néanmoins attendre que les opérations de déclaration et de régularisation soient effectuées en 2020 pour pouvoir dresser un bilan complet de la réforme.
 
@@ -730,10 +718,8 @@ Comme indiqué dans le tableau ci-dessous, cette augmentation s’est réalisée
 
 En 2018, le décalage dans le temps de dépenses non réalisées en 2017 a pesé sur la gestion (mesures d’accompagnement des restructurations, revue et mise en œuvre du protocole parcours professionnels, carrières, rémunérations (PPCR) pour les cadres A).
 
-###### Tableau n° 7 : Dépenses de personnel de la Douane en prévision et en exécution (hors CAS Pensions)
-
 <!-- tableau id=p032-t600 pages=32-33 -->
-Tableau n° 7 : Dépenses de personnel de la Douane en prévision et en exécution (hors CAS Pensions)
+- **Titre** : Tableau n° 7 : Dépenses de personnel de la Douane en prévision et en exécution (hors CAS Pensions)
 
 | En M€ | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -750,28 +736,24 @@ Source : Cour des comptes
 
 Comme indiqué dans le tableau ci-dessous, la DGDDI améliore chaque année depuis 2012 le respect du son schéma d’emploi.
 
-###### Tableau n° 8 : Schéma d’emplois de la DGDDI (ETP)
-
 <!-- tableau id=p033-t302 pages=33 -->
-Tableau n° 8 : Schéma d’emplois de la DGDDI (ETP)
+- **Titre** : Tableau n° 8 : Schéma d’emplois de la DGDDI (ETP)
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI | -371 | -61 | -314 | -215 | 285 | 250 | 200 |
 | Réalisé | -288 | -109 | -344 | -233 | 285 | 250 | 201 |
 | Écart | -83 | 48 | 30 | 18 | 0 | 0 | 1 |
-<!-- /tableau -->
 
-Source : DGDDI Lecture : un écart négatif indique la non réalisation de l’objectif
+- **Source** : DGDDI Lecture : un écart négatif indique la non réalisation de l’objectif
+<!-- /tableau -->
 
 Trois types de raisons expliquent cette amélioration :
 
 ‐ les créations de poste affectés à la lutte anti-terroriste et au Brexit qui ont desserré la contrainte (voir infra) ; ‐ les départs à la retraite ont été mieux anticipés sous l’effet de la stabilisation de l’environnement réglementaire11 comme le montre le tableau ci-dessous : ‐ la dématérialisation de certaines procédures et la réorganisation du réseau territorial qui ont permis de réaliser des économies d’emplois ; ‐ un meilleur pilotage infra-annuel, comme indiqué ci-dessus.
 
-###### Tableau n° 9 : Évolution du nombre de départs en retraite et de primo-recrutements (ETP) entre 2011 et 2018
-
 <!-- tableau id=p033-t556 pages=33-34 -->
-Tableau n° 9 :  Évolution du nombre de départs en retraite et de primo-recrutements (ETP) entre 2011 et 2018
+- **Titre** : Tableau n° 9 :  Évolution du nombre de départs en retraite et de primo-recrutements (ETP) entre 2011 et 2018
 
 |  |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -810,10 +792,8 @@ La DGDDI, à l’inverse de la DGFiP, ne s’est pas à ce stade engagée dans l
 
 Les effectifs de la Douane ont diminué entre 2008 et 2015 (– 11,7 %), puis ils ont augmenté entre 2015 et 2017 (+ 2,6 %) sous l’effet du plan de lutte contre le terrorisme (PLAT) et de la sécurisation des frontières puis désormais de la prise en compte des conséquences du Brexit. Pour faire face à ces missions nouvelles, des plans de recrutement décrits dans le tableau ci-dessous ont été annoncés par l’exécutif.
 
-###### Tableau n° 10 : Créations d’emploi annoncées depuis 2009
-
 <!-- tableau id=p034-t581 pages=34 -->
-Tableau n° 10 :  Créations d’emploi annoncées depuis 2009
+- **Titre** : Tableau n° 10 :  Créations d’emploi annoncées depuis 2009
 
 | Missions nouvelles | Nombre de créations d’emplois annoncées |  |
 | --- | --- | --- |
@@ -829,9 +809,9 @@ Tableau n° 10 :  Créations d’emploi annoncées depuis 2009
 | Brexit (23/6/ 2016) | 700 (250 en 2018, 350 emplois en 2019 et 100 en 2020) |
 | --- | --- |
 | Total | 1853 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Ces annonces d’affectations d’emplois supplémentaires dédiés à ces missions prioritaires ont été assurées par des redéploiements et par des créations nettes d’emplois.
 
@@ -842,10 +822,8 @@ Le plan de lutte contre le terrorisme (PLAT) : Le PLAT 1 pour lutter contre le f
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
 
-###### Tableau n° 11 : Les affectations des agents recrutés au titre du PLAT 1
-
 <!-- tableau id=p036-t206 pages=36 -->
-Tableau n° 11 : Les affectations des agents recrutés au titre du PLAT 1
+- **Titre** : Tableau n° 11 : Les affectations des agents recrutés au titre du PLAT 1
 
 |  | Affectations | ETP |
 | --- | --- | --- |
@@ -853,18 +831,16 @@ Tableau n° 11 : Les affectations des agents recrutés au titre du PLAT 1
 | Unité d’information Passagers – Passenger Name Record (UIP PNR) |  | 20 |
 | DNRED |  | 15 |
 | Total |  | 70 |
-<!-- /tableau -->
 
-Source : DGDDI – Mise en forme Cour des comptes
+- **Source** : DGDDI – Mise en forme Cour des comptes
+<!-- /tableau -->
 
 Avec le PLAT 2 destiné à renforcer la sécurisation des frontières, annoncé le 16 novembre 2015 par le Président de la République devant le Parlement réuni en Congrès, 1 000 postes de douaniers, prioritairement orientés vers la branche surveillance, devaient être créés sur les exercices 2016 et 2017. 500 emplois nets (55 % de catégorie C, 35 % de catégorie B et 10 % de catégorie A) ont été créés sur deux exercices budgétaires : 250 ETP en LFI 250 ETP et 250 en LFI 2017, permettant à la douane de retrouver à la fin de l’année 2017 un niveau d’emploi proche de celui de l’année 2011 à 10 ETP près (17 078 ETP).
 
 Ces emplois sont encore en cours de déploiement compte tenu des délais de formation. À la date du 31 décembre 2018, les effectifs déjà déployés au titre du PLAT 2 se répartissaient comme indiqué dans le tableau ci-dessous.
 
-###### Tableau n° 12 : Effectifs affectés au titre du PLAT 2 au 31/12/2018
-
 <!-- tableau id=p036-t532 pages=36 -->
-Tableau n° 12 :  Effectifs affectés au titre du PLAT 2 au 31/12/2018
+- **Titre** : Tableau n° 12 :  Effectifs affectés au titre du PLAT 2 au 31/12/2018
 
 |  | Affectations | ETP |
 | --- | --- | --- |
@@ -875,9 +851,9 @@ Tableau n° 12 :  Effectifs affectés au titre du PLAT 2 au 31/12/2018
 | Contrôle de sites aéroportuaires |  | 20 |
 | Services d’orientation et de ciblage des contrôles |  | 7 |
 | Total |  | 447 |
-<!-- /tableau -->
 
-Source : DGDDI – Mise en forme Cour des comptes
+- **Source** : DGDDI – Mise en forme Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 37 -->
 <!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 37 -->
@@ -903,10 +879,8 @@ Rétablissement des contrôles aux frontières Schengen et la gestion de la TICF
 
 Ces recrutements, ciblés sur les catégories C, ont permis d’endiguer la baisse du poids de cette catégorie dans les effectifs de la douane. Sur la période, la part des cadres, passée de 22,6 % en 2011 à 25,6 % en 2018, s’est sensiblement accrue.
 
-###### Tableau n° 13 : Pourcentage des effectifs de la DGDDI par catégorie
-
 <!-- tableau id=p038-t404 pages=38 -->
-Tableau n° 13 :  Pourcentage des effectifs de la DGDDI par catégorie
+- **Titre** : Tableau n° 13 :  Pourcentage des effectifs de la DGDDI par catégorie
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -914,19 +888,17 @@ Tableau n° 13 :  Pourcentage des effectifs de la DGDDI par catégorie
 | B | 41,9% | 42,4% | 43,2% | 43,5% | 43,7% | 43,4% | 43,7% | 43,80 % |
 | C | 35,5% | 33,5% | 32,2% | 31,2% | 30,6% | 30,8% | 30,9% | 30,40 % |
 | Total (en ETP) | 17 154 | 16 806 | 16 775 | 16 520 | 16 216 | 16 258 | 16 641 | 16 776 |
-<!-- /tableau -->
 
-Source : DGDDI
+- **Source** : DGDDI
+<!-- /tableau -->
 
 Ils ont également renforcé la part des effectifs dédiés à la surveillance des flux de personnes et de marchandises et à la sécurité de l’espace national.
 
 <!-- p. 39 -->
 <!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 39 -->
 
-###### Tableau n° 14 : Répartition des effectifs de la DGDDI par activité
-
 <!-- tableau id=p039-t205 pages=39 -->
-Tableau n° 14 :  Répartition des effectifs de la DGDDI par activité
+- **Titre** : Tableau n° 14 :  Répartition des effectifs de la DGDDI par activité
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -934,9 +906,9 @@ Tableau n° 14 :  Répartition des effectifs de la DGDDI par activité
 | › Échanges internationaux | 20,0% | 19,2% | 18,9% | 18,7% | 18,6% | 17,9% | 18,1% | 17,1 % |
 | › Fiscalité | 11,5% | 11,9% | 12,2% | 12,1% | 11,9% | 11,7% | 11,2% | 10,9 % |
 | › Soutien services opérationnels | 18,2% | 18,7% | 18,4% | 18,7% | 18,8% | 19,4% | 19,4% | 19,3 % |
-<!-- /tableau -->
 
-Source : DGDDI
+- **Source** : DGDDI
+<!-- /tableau -->
 
 En conclusion, si le contexte international conduit la douane à renforcer de manière significative les personnels affectés à ces missions, à hauteur de 517 agents au titre de la lutte contre le terrorisme et de 500 agents dans le cadre de la préparation du Brexit, à la date de la présente note, ce renforcement n’a pas conduit à un nombre de créations nettes d’emplois strictement équivalent. La Douane connaît en effet parallèlement à ces évolutions d’autres réformes qui réduisent les besoins en personnel, telles que la dématérialisation de ses procédures et le resserrement de son réseau de bureaux (54 fermetures depuis 5 ans) et de recettes.
 
@@ -962,19 +934,17 @@ Comme elle l’a déjà signalé au titre des exercices précédents et dans un 
 <!-- p. 41 -->
 <!-- entete-page: MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 41 -->
 
-###### Tableau n° 15 : Coût budgétaire des dépenses fiscales rattachées à la mission
-
 <!-- tableau id=p041-t217 pages=41 -->
-Tableau n° 15 : Coût budgétaire des dépenses fiscales rattachées à la mission
+- **Titre** : Tableau n° 15 : Coût budgétaire des dépenses fiscales rattachées à la mission
 
 | Dépense fiscale | Objectif | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- |
 | DF 160302 Déduction forfaitaire de 3 % déclarée par les médecins conventionnés | Inciter les médecins au conventionnement avec la sécurité sociale qui déclare les recettes des contribuables | 13 | 14 | 14 | 14 |
 | DF 110211 Réduction d’impôt pour frais de comptabilité et d’adhésion à un centre de gestion ou une association agréés | Orienter certains contribuables vers un centre de gestion ou une association agréés | 52 | 54 | 45 | 76 |
 | TOTAL |  | 65 | 68 | 59 | 90 |
-<!-- /tableau -->
 
-Source : Annexe au PLF 2019, Évaluation des voies et moyens
+- **Source** : Annexe au PLF 2019, Évaluation des voies et moyens
+<!-- /tableau -->
 
 ### 3.2 Les opérateurs et les taxes affectées
 
@@ -1029,10 +999,8 @@ Les NEB 2015, 2016 et 2017 avaient recommandé une convergence de la typologie d
 
 En revanche, comme indiqué dans le tableau ci-dessous, deux types d’indicateurs -  civisme fiscal et contrôle des fraudes graves - ne sont pas harmonisés. Ils divergent toujours en termes de libellé et de modalités de calcul, ce qui est source de confusion et de défaut d’information et de comparabilité pour le citoyen.
 
-###### Tableau n° 16 : Indicateurs divergents de fiscalité des entreprises entre les programmes 156 et 302
-
 <!-- tableau id=p043-t321 pages=43 -->
-Tableau n° 16 : Indicateurs divergents de fiscalité des entreprises entre les programmes 156 et 302
+- **Titre** : Tableau n° 16 : Indicateurs divergents de fiscalité des entreprises entre les programmes 156 et 302
 
 |  | Types |  | Intitulés des | Méthodes de calculs |
 | --- | --- | --- | --- | --- |
@@ -1041,9 +1009,9 @@ Tableau n° 16 : Indicateurs divergents de fiscalité des entreprises entre les 
 | ›› |  | P. 302 : « indice de civisme fiscal » |  | Ratio entre le montant des créances payées à la date d’échéance et le montant total des créances dues |
 | ›› Indicateurs de contrôle des fraudes fiscales graves |  | P. 156 : «Pourcentage des contrôles réprimant les fraudes les plus caractérisées» |  | Ratio entre le total des opérations de contrôle fiscal et celles ayant détecté des cas de fraude les plus graves |
 | › |  | P. 302 : « Nombre de contentieux fiscaux à enjeu» |  | Ratio ente les contrôles positifs de dédouanement et ceux ayant donné lieu à un contentieux supérieur à 3 500 € |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des projets annuels de performance
+- **Source** : Cour des comptes à partir des projets annuels de performance
+<!-- /tableau -->
 
 L’harmonisation des indicateurs de fiscalité des entreprises des programmes 156 et 302 figure parmi la liste des 50 recommandations sur lesquelles le référé du Premier président de la Cour des comptes sur les notes d’exécution budgétaire de juillet 201714, a attiré l’attention du ministre de l’action des comptes publics.
 
@@ -1052,18 +1020,16 @@ L’harmonisation des indicateurs de fiscalité des entreprises des programmes 1
 
 Conformément à la réponse du ministre du 27 octobre 2017 de l’action et des comptes publics au référé, les deux directions ont indiqué à la Cour en février 2018 puis en février 2019 qu’elles envisageaient de travailler sur l'indicateur mesurant le civisme fiscal des entreprises à partir de la situation actuelle décrite dans le tableau ci-dessous.
 
-###### Tableau n° 17 : Données à harmoniser en matière de civisme fiscal
-
 <!-- tableau id=p044-t298 pages=44 -->
-Tableau n° 17 : Données à harmoniser en matière de civisme fiscal
+- **Titre** : Tableau n° 17 : Données à harmoniser en matière de civisme fiscal
 
 |  | Programme 156 | Programme 302 |
 | --- | --- | --- |
 | Numérateur | Montant des paiements acquittés spontanément et des recouvrements au titre de ces prises en charge | Montant des créances payées à la date d’échéance |
 | › Dénominateur | Total des charges brutes de l'année hors contrôle fiscal (paiements intervenus spontanément +créances correspondant aux déclarations non accompagnées du paiement,) | Montant total des créances dues |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des projets annuels de performance
+- **Source** : Cour des comptes à partir des projets annuels de performance
+<!-- /tableau -->
 
 Ce travail conjoint, annoncé en octobre 2017, n’a pas encore abouti. L’indicateur commun sur le civisme fiscal est annoncé pour le PAP 2020 sous la forme d’un nouvel indicateur sur lequel les deux directions se sont mises d’accord et qui s’intitulera "taux brut de recouvrement dans l'année des créances non contentieuses des professionnels (hors opérations de contrôle)". Dans l’attente, la recommandation est maintenue.
 
@@ -1135,10 +1101,8 @@ l’économie et des finances, référé, décembre 2017 https://www.ccomptes.fr
 
 MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES
 
-##### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
-
 <!-- tableau id=p049-t202 pages=49 -->
-Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
+- **Titre** : Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
 
 | N° 2017 | Recommandation formulée au sein de la note d’exécution budgétaire 2017 | Réponse de l’administration | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- |
@@ -1149,7 +1113,7 @@ Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution 
 <!-- p. 50 -->
 
 <!-- tableau id=p050-t176 pages=50 -->
-50 COUR DES COMPTES
+- **Titre** : 50 COUR DES COMPTES
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -1162,7 +1126,7 @@ Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution 
 51
 
 <!-- tableau id=p051-t176 pages=51 -->
-MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES
+- **Titre** : MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES
 
 | 5** | Rattacher la dépense fiscale DF160302 au programme 204 – Prévention, sécurité sanitaire et offre de soins (recommandation 2014, 2015, 2016 et 2017 reconduite). | recommandation est donc reprise mais également modifiée pour intégrer ces éléments d’amélioration. › Dans le PLF 2019, la dépense fiscale en question est rattachée au programme 204. | Totalement mise en œuvre |
 | --- | --- | --- | --- |

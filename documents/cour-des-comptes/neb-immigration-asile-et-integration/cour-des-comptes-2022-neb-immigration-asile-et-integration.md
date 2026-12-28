@@ -475,10 +475,8 @@ La mission ne porte pas directement des dépenses de personnel, mais finance deu
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-###### Tableau n° 1 : comparaison LFI/crédits disponibles/exécution 2022 (en M€)
-
 <!-- tableau id=p024-t120 pages=24 -->
-Tableau n° 1 : comparaison LFI/crédits disponibles/exécution 2022 (en M€)
+- **Titre** : Tableau n° 1 : comparaison LFI/crédits disponibles/exécution 2022 (en M€)
 
 | Sous Unité Action Titre de budgétisatio n Circulation 1 des étrangers 3 Fonct. /politique. courant des visas Total Action 01 6 ADA 6 CADA Garantie de PRADHA 2 l'exercice du 6 HUDA droit d'asile 6 Accomp. social DA 3 Ofpra FC Total Action 02 3 Fonc Ct. Rh Aôtelier Invt et 5 imen mtr oe .t i de en s Lutte contre CRA 3 l'i im rrm égi ugr lia èt rio en 6 soA cc iac lo Cm Rp A. Prise en charge 6 sanitaire des pers. en CRA 3 Éloignement FC Total Action 03 3 F so en rvct i. cd ee ss 4 Soutien 3 et 5 Informatique FAMI FSI - Assistance technique crédits nationaux Total Action 04 Total programme 303 Office Français de 3 l'Imm eti g dr ea tion l'Intégration (Ofii) Accueil des 11 étrangers primo- 3 dont SCSP arrivants 6 id no ten rt v c er né td ioit ns FAMI- accueil primo-arrivants crédits nationaux Total Action 11 Actions 12 In ét té sr rg a i étr n gua ug at e li t io r i èosn r n e ed ne s 6 d'a aéc rt p r ac r i co r va tim n am iongp o ne t. s-r s s d + e s spécifiques › FC 14 Accès à la nationalité française 3 Fonct. au titre des naturalisations Centres provisoires d'hébergement (CPH) FAMI - intégration crédits nationaux 16 Accompagnem ent des FTM 6 Foyers travailleurs migrants dont FC 15 Total Action 12 Total Action 14 Accompagnem ent des réfugiés Total Action 15 Total Action 16 Total programme 104 Total mission IAI | Sous Unité Action Titre de budgétisatio n Circulation 1 des étrangers 3 Fonct. /politique. courant des visas Total Action 01 6 ADA 6 CADA Garantie de PRADHA 2 l'exercice du 6 HUDA droit d'asile 6 Accomp. social DA 3 Ofpra FC Total Action 02 3 Fonc Ct. Rh Aôtelier Invt et 5 imen mtr oe .t i de en s Lutte contre CRA 3 l'i im rrm égi ugr lia èt rio en 6 soA cc iac lo Cm Rp A. Prise en charge 6 sanitaire des pers. en CRA 3 Éloignement FC Total Action 03 3 F so en rvct i. cd ee ss 4 Soutien 3 et 5 Informatique FAMI FSI - Assistance technique crédits nationaux Total Action 04 Total programme 303 Office Français de 3 l'Imm eti g dr ea tion l'Intégration (Ofii) Accueil des 11 étrangers primo- 3 dont SCSP arrivants 6 id no ten rt v c er né td ioit ns FAMI- accueil primo-arrivants crédits nationaux Total Action 11 Actions 12 In ét té sr rg a i étr n gua ug at e li t io r i èosn r n e ed ne s 6 d'a aéc rt p r ac r i co r va tim n am iongp o ne t. s-r s s d + e s spécifiques | Sous Unité Action Titre de budgétisatio n Circulation 1 des étrangers 3 Fonct. /politique. courant des visas Total Action 01 6 ADA 6 CADA Garantie de PRADHA 2 l'exercice du 6 HUDA droit d'asile 6 Accomp. social DA 3 Ofpra FC Total Action 02 3 Fonc Ct. Rh Aôtelier Invt et 5 imen mtr oe .t i de en s Lutte contre CRA 3 l'i im rrm égi ugr lia èt rio en 6 soA cc iac lo Cm Rp A. Prise en charge 6 sanitaire des pers. en CRA 3 Éloignement FC Total Action 03 3 F so en rvct i. cd ee ss 4 Soutien 3 et 5 Informatique FAMI FSI - Assistance technique crédits nationaux Total Action 04 Total programme 303 Office Français de 3 l'Imm eti g dr ea tion l'Intégration (Ofii) Accueil des 11 étrangers primo- 3 dont SCSP arrivants 6 id no ten rt v c er né td ioit ns FAMI- accueil primo-arrivants crédits nationaux Total Action 11 Actions 12 In ét té sr rg a i étr n gua ug at e li t io r i èosn r n e ed ne s 6 d'a aéc rt p r ac r i co r va tim n am iongp o ne t. s-r s s d + e s spécifiques | LFI 2022 AE CP 0,52 0,52 0,52 0,52 470,96 470,96 352,77 352,77 180,06 34,86 294,50 354,93 2,71 2,71 93,24 93,24 1 394,24 1 309,49 53,97 49,15 39,40 31,99 9,05 9,05 17,14 17,14 36,52 36,52 156,09 143,86 1,87 1,87 3,81 3,81 5,68 5,68 1 556,53 1 459,55 255,09 255,09 244,09 244,09 11,00 11,00 255,09 255,09 79,49 79,49 › 79,49 0,99 0,99 81,92 | LFI 2022 AE CP 0,52 0,52 0,52 0,52 470,96 470,96 352,77 352,77 180,06 34,86 294,50 354,93 2,71 2,71 93,24 93,24 1 394,24 1 309,49 53,97 49,15 39,40 31,99 9,05 9,05 17,14 17,14 36,52 36,52 156,09 143,86 1,87 1,87 3,81 3,81 5,68 5,68 1 556,53 1 459,55 255,09 255,09 244,09 244,09 11,00 11,00 255,09 255,09 79,49 79,49 › 79,49 1,05 1,05 81,92 | Crédits disponibles (DA, LFR) AE CP 0,47 0,47 0,47 0,47 496,38 496,38 340,72 340,74 186,77 36,57 549,30 618,79 31,14 31,40 92,32 92,32 1 696,63 1 616,20 57,29 51,55 69,65 18,84 10,38 10,38 18,22 18,22 57,38 64,46 212,92 163,45 5,05 6,74 13,71 18,29 1,49 1,73 18,76 25,03 1 928,78 1 805,15 241,55 241,55 0,90 0,90 241,55 241,55 93,20 94,44 › 93,20 1,39 1,39 86,31 | Crédits disponibles (DA, LFR) AE CP 0,47 0,47 0,47 0,47 496,38 496,38 340,72 340,74 186,77 36,57 549,30 618,79 31,14 31,40 92,32 92,32 1 696,63 1 616,20 57,29 51,55 69,65 18,84 10,38 10,38 18,22 18,22 57,38 64,46 212,92 163,45 5,05 6,74 13,71 18,29 1,49 1,73 18,76 25,03 1 928,78 1 805,15 241,55 241,55 0,90 0,90 241,55 241,55 93,20 94,44 › 94,44 1,57 1,57 86,38 | Exécution 2022 AE CP 0,32 0,36 0,32 0,36 496,38 496,38 340,25 340,27 186,05 35,66 514,91 615,01 15,31 15,20 92,32 92,32 0,98 0,98 1 646,21 1 595,82 46,20 44,61 10,08 18,74 8,24 8,28 17,66 17,65 36,28 31,32 1,17 1,17 119,62 121,77 2,27 3,86 14,64 15,04 1,62 4,21 16,91 18,90 1 783,07 1 736,85 241,12 241,12 223,23 223,23 8,88 8,88 241,12 241,12 86,59 82,63 › 6,44 93,03 1,37 1,37 85,55 | Exécution 2022 AE CP 0,32 0,36 0,32 0,36 496,38 496,38 340,25 340,27 186,05 35,66 514,91 615,01 15,31 15,20 92,32 92,32 0,98 0,98 1 646,21 1 595,82 46,20 44,61 10,08 18,74 8,24 8,28 17,66 17,65 36,28 31,32 1,17 1,17 119,62 121,77 2,27 3,86 14,64 15,04 1,62 4,21 16,91 18,90 1 783,07 1 736,85 241,12 241,12 223,23 223,23 8,88 8,88 241,12 241,12 86,59 82,63 › 6,44 89,07 1,39 1,39 85,62 | écart exéc/LFI 2022 en % AE CP -38,83% -29,90% › -38,83% 5,40% -3,55% 3,33% 74,85% 465,11% -0,98% 18,07% -14,40% -74,42% -8,99% 3,02% -0,65% -23,36% 21,54% 283,79% › 197,57% 14,55% -5,48% -8,55% -19,25% › -5,48% 8,94% › 17,04% 38,07% 38,07% | écart exéc/LFI 2022 en % AE CP -38,83% -29,90% › -29,90% 5,40% -3,54% 2,28% 73,27% 460,83% -0,98% 21,87% -9,25% -41,41% -8,57% 2,98% -14,23% -15,35% 106,35% 294,31% › 232,51% 19,00% -5,48% -8,55% -19,25% › -5,48% 3,95% › 12,06% 31,85% 31,85% |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -490,9 +488,9 @@ Tableau n° 1 : comparaison LFI/crédits disponibles/exécution 2022 (en M€)
 |  |  |  |  |  |  |  |  |  | 10,37% | 9,44% |
 |  |  |  |  |  |  |  |  |  | 13,64% | 16,80% |
 |  |  |  | 119,92 | 126,83 |  |  | 52,62 | 54,94 | -56,12% | -56,68% |
-<!-- /tableau -->
 
-Source : réponses DGEF- Données du DPU 2023 et réponses du CBCM
+- **Source** : réponses DGEF- Données du DPU 2023 et réponses du CBCM
+<!-- /tableau -->
 
 <!-- p. 25 -->
 <!-- entete-page: 25 -->
@@ -539,19 +537,17 @@ Source : Cour des comptes
 
 ###### 1 - Les dépenses de fonctionnement (hors subventions pour charge de service public)
 
-###### Tableau n° 2 : exécution des dépenses de fonctionnement hors fonds de concours (CP, M€)
-
 <!-- tableau id=p025-t563 pages=25 -->
-Tableau n° 2 : exécution des dépenses de fonctionnement hors fonds de concours (CP, M€)
+- **Titre** : Tableau n° 2 : exécution des dépenses de fonctionnement hors fonds de concours (CP, M€)
 
 |  | LFI 2021 | Exéc. 2021 | LFI 2022 | Exéc. 2022 |
 | --- | --- | --- | --- | --- |
 | Programme 303 | 87,67 | 71,3 | 89,82 | 84,88 |
 | Programme 104 | 1,05 | 1,34 | 1,05 | 1,39 |
 | Total | 88,72 | 72,64 | 90,87 | 86,27 |
-<!-- /tableau -->
 
-Source : réponses de la DGEF
+- **Source** : réponses de la DGEF
+<!-- /tableau -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
@@ -579,18 +575,16 @@ La programmation 2022 prévoyait 41,5 M€ en AE (39,5 M€ pour l’investissem
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
-###### Tableau n° 3 : dépenses d’investissement hors fonds de concours (M€)
-
 <!-- tableau id=p027-t129 pages=27 -->
-Tableau n° 3 : dépenses d’investissement hors fonds de concours (M€)
+- **Titre** : Tableau n° 3 : dépenses d’investissement hors fonds de concours (M€)
 
 |  | LFI 2021 | Exéc. 2021 | LFI 2022 | Exéc. 2022 |
 | --- | --- | --- | --- | --- |
 | AE | 22,47 | 23,87 | 41,46 | 15,06 |
 | CP | 21,41 | 23,15 | 34,05 | 24,83 |
-<!-- /tableau -->
 
-Source : réponses DGEF
+- **Source** : réponses DGEF
+<!-- /tableau -->
 
 ###### 3 - La prépondérance des dépenses d’intervention
 
@@ -598,10 +592,8 @@ Les dépenses d’intervention représentent 77,2 % du total des crédits consom
 
 L’exécution en CP, à hauteur de 1 724,9 M€ en 2022 est en hausse de 290,6 M€ par rapport à 2021 (notamment les dépenses discrétionnaires qui progressent de 45,8 % entre 2021 et 2022), en raison principalement des dépenses exceptionnelles liées à la guerre en Ukraine (surcoûts au titre de l’hébergement d’urgence et du versement de l’ADA aux bénéficiaires de la protection temporaire). Le nombre de familles bénéficiaires de l’allocation a fortement augmenté entre décembre 2021 et décembre 2022 passant de 77 500 à 114 581 soit une progression de 47,8 %.
 
-###### Tableau n° 4 : évolution des dépenses d’intervention en CP de la mission (en M€)
-
 <!-- tableau id=p027-t507 pages=27-28 -->
-Tableau n° 4 : évolution des dépenses d’intervention en CP de la mission (en M€)
+- **Titre** : Tableau n° 4 : évolution des dépenses d’intervention en CP de la mission (en M€)
 
 | Dispositifs | Exéc. 2020 | LFI 2021 | Exéc. 2021 | LFI 2022 | Exéc. 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -713,10 +705,8 @@ Comme en 2020 et 2021, l’Afghanistan représentait en 2022, le premier pays de
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-###### Tableau n° 5 : évolution 2021/2022 des 10 premiers pays pour la demande d’asile
-
 <!-- tableau id=p034-t120 pages=34 -->
-Tableau n° 5 : évolution 2021/2022 des 10 premiers pays pour la demande d’asile
+- **Titre** : Tableau n° 5 : évolution 2021/2022 des 10 premiers pays pour la demande d’asile
 
 | Nationalité | 2021 | Nationalité | 2022 | 2022/2021 | Evolution* › 2022/2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -731,9 +721,9 @@ Tableau n° 5 : évolution 2021/2022 des 10 premiers pays pour la demande d’as
 | Nigéria | 3 183 | Pakistan | 3 762 |  | 0,7 % |
 | Comores | 3 167 | Nigéria | 2 277 |  | -12,7 % |
 | Part des 10 nationalités | 56% | Part des 10 nationalités | 61% | \+4,6 pts |  |
-<!-- /tableau -->
 
-Source : statistiques du ministère de l’intérieur de janvier 2023, * L’évolution calculée représente le rapport entre les demandes d’asile 2022 et celles de 2021 pour un même pays.
+- **Source** : statistiques du ministère de l’intérieur de janvier 2023, * L’évolution calculée représente le rapport entre les demandes d’asile 2022 et celles de 2021 pour un même pays.
+<!-- /tableau -->
 
 L’éloignement des personnes sous procédure Dublin a légèrement repris en 2022 (procédures enregistrées en 2022). Ainsi 3 391 personnes ont effectivement quitté le territoire pour l’État membre responsable de leur demande, contre 3 305 en 2021.
 
@@ -762,10 +752,8 @@ L’activité de la CNDA évolue dans le sillage de celle de l’Ofpra et du nom
 
 Sans prendre en considération les mineurs, 53 245 personnes ont obtenu, par l’Ofpra ou après recours à la CNDA, le droit d’asile en 2022.
 
-###### Tableau n° 6 : évolution de la demande d’asile et de l’attribution de la protection internationale
-
 <!-- tableau id=p035-t394 pages=35 -->
-Tableau n° 6 :  évolution de la demande d’asile et de l’attribution de la protection internationale
+- **Titre** : Tableau n° 6 :  évolution de la demande d’asile et de l’attribution de la protection internationale
 
 |  | 2019 | 2020 | 2021 | 2022 données prov | Evolution 2022/2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -776,9 +764,9 @@ Tableau n° 6 :  évolution de la demande d’asile et de l’attribution de la 
 | Décisions CNDA hors mineurs accompagnants | 66 464 | 42 025 | 68 403 | 67 142 | -1,8 % |
 | Attribution de l'asile par la CNDA hors mineurs accompagnants | 13 980 | 10 254 | 15 112 | 14 456 | -4,3 % |
 | Total attribution de l'asile hors mineurs accompagnants | 46 124 | 31 120 | 51 031 | 53 245 | \+4,3 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, statistiques du ministère de l’intérieur de janvier 2023
+- **Source** : Cour des comptes, statistiques du ministère de l’intérieur de janvier 2023
+<!-- /tableau -->
 
 [^21]: 21 Dont 137 jours en procédure normale et 98 jours en procédure accélérée
 
@@ -908,10 +896,8 @@ En fin d’année, le taux de consommation des crédits d’hébergement (CADA, 
 
 POINTS D’ATTENTION PAR PROGRAMME
 
-###### Tableau n° 7 : évolution des dispositifs d’hébergement 2021/2022
-
 <!-- tableau id=p041-t132 pages=41 -->
-Tableau n° 7 :  évolution des dispositifs d’hébergement 2021/2022
+- **Titre** : Tableau n° 7 :  évolution des dispositifs d’hébergement 2021/2022
 
 | Procédure d’examen de la demande d’asile › Avant le dépôt de la demande | Dispositif et public concerné › Centre d’accueil et d’examen des situations (CAES) | Cout cible de journée › 25€ hors Ile de France et 32€ en Ile de France | Nombre total de places ouvertes en 2021 › 3 866 sur le P 303 500 sur le P 363 | Nombre total de places ouvertes en 2022 › 4 091 sur le P 303 500 sur le P 363 |
 | --- | --- | --- | --- | --- |
@@ -922,9 +908,9 @@ Tableau n° 7 :  évolution des dispositifs d’hébergement 2021/2022
 | ›››› | Dispositif de préparation au retour (DPAR) : assignation à résidence des personnes déboutées de leur demande, en attendant leur départ | 25,50 € | 1 051 sur le P 303 1 045 sur le P 363 | 1 051 sur le P 303 1 100 sur le P 363 |
 | ›› | Dispositifs d'hébergement de courte | Coût cible indiqué |  |  |
 | ››› Protection temporaire | durée type hub et hébergement ad hoc (hors DNA) | aux préfectures : entre 25 € et 50 € Coût constaté : 40 € | n.c. | 20 000 places financées au 31 décembre 2022 |
-<!-- /tableau -->
 
-Source : DGEF, février 2023
+- **Source** : DGEF, février 2023
+<!-- /tableau -->
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
@@ -1008,10 +994,8 @@ POINTS D’ATTENTION PAR PROGRAMME
 
 En gestion 2022, le programme 104 a été exécuté à hauteur de 482,2 M€ en AE et 478,2 M€ en CP y compris les fonds de concours.
 
-###### Tableau n° 8 : évolution des dépenses du programme 104 (M€)
-
 <!-- tableau id=p045-t261 pages=45 -->
-Tableau n° 8 :  évolution des dépenses du programme 104 (M€)
+- **Titre** : Tableau n° 8 :  évolution des dépenses du programme 104 (M€)
 
 | en M€ | Exécution 2020 › AE | Exécution 2020 › CP | Exécution 2021 › AE | Exécution 2021 › CP | LFI 2022 2022 › AE | LFI 2022 2022 › CP | Exécution 2022 › AE | Exécution 2022 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1023,9 +1007,9 @@ Tableau n° 8 :  évolution des dépenses du programme 104 (M€)
 | Actions d'intégration en faveur des réfugiés | 59,45 | 59,23 | 61,22 | 61,19 | 11,29 | 11,29 | 53,04 | 52,92 |
 | Actions spécifiques d'intégration des réfugiés (nveau) |  |  |  |  | 21,48 | 21,48 | 20,35 | 16,06 |
 | Total | 391,86 | 391,29 | 443,11 | 442,25 | 436,92 | 436,98 | 482,23 | 478,25 |
-<!-- /tableau -->
 
-Source : tableaux de bord du CBCM Ministère intérieur
+- **Source** : tableaux de bord du CBCM Ministère intérieur
+<!-- /tableau -->
 
 ###### 1 - Les dépenses d’intégration
 
@@ -1090,10 +1074,8 @@ La mission bénéficie de crédits du Fonds européen Asile, immigration et int�
 
 Le tableau ci-dessous détaille l’exécution 2022 des fonds européens et fonds britanniques rattachés à la mission par fonds de concours.
 
-###### Tableau n° 9 : gestion des fonds de concours 2022 (M€)
-
 <!-- tableau id=p048-t518 pages=48 -->
-Tableau n° 9 : gestion des fonds de concours 2022 (M€)
+- **Titre** : Tableau n° 9 : gestion des fonds de concours 2022 (M€)
 
 | en M€ | Programme 104 › AE | Programme 104 › CP | Programme 303 › AE | Programme 303 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1111,7 +1093,7 @@ Tableau n° 9 : gestion des fonds de concours 2022 (M€)
 <!-- entete-page: 49 -->
 
 <!-- tableau id=p049-t106 pages=49 -->
-POINTS D’ATTENTION PAR PROGRAMME
+- **Titre** : POINTS D’ATTENTION PAR PROGRAMME
 
 | en M€ | Programme 104 | Programme 104 | Programme 303 | Programme 303 | Total mission | Total mission |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1124,9 +1106,9 @@ POINTS D’ATTENTION PAR PROGRAMME
 | dt fonds européens (FAMI, FSI) | 57,87 | 57,60 | 2,56 | 5,12 | 60,43 | 62,72 |
 | Crédits nationaux |  |  | 0,06 | 0,08 | 0,06 | 0,08 |
 | reports sur 2023 | 12,37 | 12,4 | 54,92 | 59,2 | 67,30 | 71,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des réponses DGEF
+- **Source** : Cour des comptes à partir des réponses DGEF
+<!-- /tableau -->
 
 En 2022, la mission a bénéficié de reports de 2021 au titre des fonds de concours à hauteur de 47 M€ en AE et 53,8 M€ en CP. Ainsi, 16,5 M€ en AE et 16,6 M€ en CP de crédits britanniques ont été rattachés au programme 303 pour le financement dans les Hauts-de-France des centres d’accueil et d’examen de situation (CAES) et des dispositifs de retour volontaire dans les pays d’origine (DPAR). La mission a également bénéficié de reports de fonds européens FAMI, FSI et REM pour 29,5 M€ en AE et 35,9 M€ en CP.
 
@@ -1177,19 +1159,17 @@ Deux opérateurs sont rattachés à la mission :
 
 Pour le financement de leurs dépenses de personnel et de fonctionnement, l’Ofpra et l’Ofii perçoivent une subvention de l’État pour charges de service public.
 
-###### Tableau n° 10 : les subventions pour charges de service public de l’Ofpra et l’Ofii 2021- 2022 (M€)
-
 <!-- tableau id=p051-t581 pages=51 -->
-Tableau n° 10 :  les subventions pour charges de service public de l’Ofpra et l’Ofii 2021- 2022 (M€)
+- **Titre** : Tableau n° 10 :  les subventions pour charges de service public de l’Ofpra et l’Ofii 2021- 2022 (M€)
 
 | en M€ | LFI 2021 | Exéc. 2021 | LFI 2022 | Exéc. 2022 |
 | --- | --- | --- | --- | --- |
 | Ofpra | 92,84 | 90,99 | 93,24 | 92,32 |
 | Ofii hors crédits d’intervention | 238,10 | 222,79 | 244,09 | 211,7 |
 | Total | 330,94 | 313,78 | 337,33 | 314,0 |
-<!-- /tableau -->
 
-Source : réponses de la DGEF
+- **Source** : réponses de la DGEF
+<!-- /tableau -->
 
 Pour le programme 303, les crédits prévus en LFI 2022 pour l’Ofpra s’élèvent à 93,24 M€ et sont en très légère augmentation (+ 0,4 M€) par rapport à la LFI 2021.
 
@@ -1219,10 +1199,8 @@ En 2022, l’Ofii a bénéficié de 249,45 M€ en provenance du programme 104 d
 
 MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE L’IMMIGRATION, DE L’ASILE ET DE L’INTÉGRATION
 
-###### Tableau n° 11 : financement apporté à l’Ofii par le budget de l’État (en M€)
-
 <!-- tableau id=p053-t129 pages=53 -->
-Tableau n° 11 : financement apporté à l’Ofii par le budget de l’État (en M€)
+- **Titre** : Tableau n° 11 : financement apporté à l’Ofii par le budget de l’État (en M€)
 
 | CP en M€ | Exécution 2020 | Exécution 2021 | 2022 › LFI | 2022 › Exécution | PLF 2023 |
 | --- | --- | --- | --- | --- | --- |
@@ -1235,9 +1213,9 @@ Tableau n° 11 : financement apporté à l’Ofii par le budget de l’État (en
 | Transfert (ADA) | 493,96 | 388,59 | 466,96 | 488,66 | 314,65 |
 | autres transferts* |  |  |  | 0,47 |  |
 | Total | 696,02 | 634,58 | 472,96 | 744,90 | 601,97 |
-<!-- /tableau -->
 
-Source : RAP, PAP et réponses DGEF/CBCM * Les autres transferts du P303 (0,47 M€) correspondent aux remboursement à l’Ofii des prestations d'acheminement par train des demandeurs d’asile appelés à se rendre aux pôles régionaux (PRD) pour la conduite de démarches administratives obligatoires.
+- **Source** : RAP, PAP et réponses DGEF/CBCM * Les autres transferts du P303 (0,47 M€) correspondent aux remboursement à l’Ofii des prestations d'acheminement par train des demandeurs d’asile appelés à se rendre aux pôles régionaux (PRD) pour la conduite de démarches administratives obligatoires.
+<!-- /tableau -->
 
 Le nouveau COP 2021-2023 de l’Ofii a été signé le 11 mars 2022. Le précédent COP 2017-2020 comportait 39 indicateurs initiaux. L’atteinte des objectifs a été contrastée notamment en 2019 (mise en œuvre du CIR rénové) et 2020 (impacts de la crise sanitaire). Le nouveau COP a fixé six axes et 25 indicateurs mesurables.
 
@@ -1268,19 +1246,17 @@ Source : RAP et réponses DGEF
 
 En LFI 2022, les effectifs de l’Ofpra s’élèvent à 1 003 ETPT soit le même effectif qu’en LFI 2021. Le plafond d’emplois a été exécuté à hauteur de 989,787 pour l’année 2022. L’écart de 13,2 ETPT entre la LFI et l’exécution s’explique notamment par le fort turn-over et des difficultés à recruter des officiers de protection.
 
-###### Tableau n° 12 : plafond et schéma d’emplois de l’Ofpra
-
 <!-- tableau id=p054-t491 pages=54 -->
-Tableau n° 12 : plafond et schéma d’emplois de l’Ofpra
+- **Titre** : Tableau n° 12 : plafond et schéma d’emplois de l’Ofpra
 
 | en ETPT | 2020 | 2021 | 2022 | Evolution 2022/2021 |
 | --- | --- | --- | --- | --- |
 | Plafond d'emplois (LFI) | 1 005 | 1 003 | 1 003 | 0 |
 | Exécution du plafond d'emplois | 911 | 995 | 989,8 | 5,22 |
 | Écart entre plafond et exécution | -94 | -8 | -13,2 |  |
-<!-- /tableau -->
 
-Source : réponses de la DGEF
+- **Source** : réponses de la DGEF
+<!-- /tableau -->
 
 Pendant plusieurs années, l’Ofpra a bénéficié de création de postes en nombre conséquent (principalement +115 en LFI 2016, +140 en LFI 2017 ; +200 en LFI 2020 dont 150 emplois d’officiers de protection dédiés à l’instruction des demandes d’asile et 50 emplois pour les services d’appui à l’instruction et de soutien). En LFI 2023, le niveau des ETPT progresse de 8 ETPT pour atteindre 1 011 afin de renforcer les effectifs du service chargé de traiter les demandes d’actes d’état civil de la part des bénéficiaires de la protection internationale.
 
@@ -1291,19 +1267,17 @@ MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE L’IMMIGRATION, DE L’ASILE
 
 ###### 2 - L’Office français de l’immigration et de l’intégration
 
-###### Tableau n° 13 : plafond et schéma d’emplois de l’Ofii
-
 <!-- tableau id=p055-t164 pages=55 -->
-Tableau n° 13 : plafond et schéma d’emplois de l’Ofii
+- **Titre** : Tableau n° 13 : plafond et schéma d’emplois de l’Ofii
 
 | en ETPT | 2020 | 2021 | 2022 | Evolution 2022/2021 |
 | --- | --- | --- | --- | --- |
 | Plafond d'emplois (LFI+LFR) | 1 168 | 1 168 | 1 208 | 40 |
 | Exécution du plafond d'emplois | 1 143,70 | 1 156,60 | 1 200,00 | 43,40 |
 | Écart entre plafond et exécution | -24,30 | -11,40 | -8 |  |
-<!-- /tableau -->
 
-Source : réponses de la DGEF
+- **Source** : réponses de la DGEF
+<!-- /tableau -->
 
 Le plafond d’emplois de l’Ofii s’élève à 1 187 ETPT en LFI 2022 soit + 19 ETPT par rapport à la LFI 2021. Cette évolution correspond à l’ouverture d’une représentation de l’Ofii à Mayotte pour la mise en place du CIR et des conditions matérielles d’accueil. Un objectif de 3 000 signatures de CIR (106 000 pour le reste du territoire) a été fixé pour ce département. La LFR du 1er décembre 2022 a prévu le recrutement de 21 ETPT27 supplémentaires et temporaires pour l’office afin de prendre en considération les besoins générés par l’accueil des réfugiés ukrainiens bénéficiaires de la protection temporaire en France (accueil, orientation, délivrance des cartes ADA, formations linguistiques).
 
@@ -1422,10 +1396,8 @@ ANNEXES
 
 61
 
-##### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2021
-
 <!-- tableau id=p061-t143 pages=61 -->
-Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2021
+- **Titre** : Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2021
 
 | N° |  | Recommandation formulée au sein de la note d’exécution budgétaire 2021 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |

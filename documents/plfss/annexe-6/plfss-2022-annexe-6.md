@@ -51,7 +51,6 @@ www.securite-sociale.fr
 # PLFSS 2022
 
 <!-- p. 5 -->
-<!-- pied-page: 3 • PLFSS 2022 - Annexe 6 -->
 
 # SOMMAIRE
 
@@ -74,7 +73,6 @@ www.securite-sociale.fr
 
 <!-- p. 6 -->
 <!-- entete-page: Les relations financières entre l’État et la sécurité sociale -->
-<!-- pied-page: 4 • PLFSS 2022 - Annexe 6 -->
 
 Le 6° du III de l’article LO 111-4 du code de la sécurité sociale prévoit qu’est joint au projet de loi de financement de l’année une annexe « détaillant les mesures ayant affecté les champs respectifs d’intervention de la sécurité sociale, de l’État et des autres collectivités publiques, ainsi que l’effet de ces mesures sur les recettes, les dépenses et les tableaux d’équilibre de l’année des régimes obligatoires de base de sécurité sociale, du régime général et des organismes concourant au financement de ces régimes, et présentant les mesures destinées à assurer la neutralité des opérations pour compte de tiers effectuées par les régimes obligatoires de base de sécurité sociale et les organismes concourant à leur financement pour la trésorerie desdits régimes et organismes ».
 
@@ -88,7 +86,6 @@ L’article L. 139-2 du code de la sécurité sociale définit le principe de ne
 
 <!-- p. 7 -->
 <!-- entete-page: Les relations financières entre l’État et la sécurité sociale -->
-<!-- pied-page: PLFSS 2022 - Annexe 6 • 5 -->
 
 # 1. Les relations financières entre l’État et la sécurité sociale
 
@@ -116,12 +113,9 @@ L’augmentation des dépenses de prestations versées par la sécurité sociale
 
 <!-- p. 8 -->
 <!-- entete-page: Les relations financières entre l’État et la sécurité sociale -->
-<!-- pied-page: 6 • PLFSS 2022 - Annexe 6 -->
-
-### Tableau 1 – Évolution des montants des prestations versées par les organismes de sécurité sociale pour le compte de l’État (en Md€)
 
 <!-- tableau id=p008-t104 pages=8 -->
-Tableau 1 – Évolution des montants des prestations versées par les organismes de sécurité sociale pour le compte de l’État (en Md€)
+- **Titre** : Tableau 1 – Évolution des montants des prestations versées par les organismes de sécurité sociale pour le compte de l’État (en Md€)
 
 | Prestations versées 2012 2013 2014 2015 2016 2017 2018 2019 2020 | Prestations versées 2012 2013 2014 2015 2016 2017 2018 2019 2020 | Prestations versées 2012 2013 2014 2015 2016 2017 2018 2019 2020 | Prestations versées 2012 2013 2014 2015 2016 2017 2018 2019 2020 | Prestations versées 2012 2013 2014 2015 2016 2017 2018 2019 2020 | Prestations versées 2012 2013 2014 2015 2016 2017 2018 2019 2020 | Prestations versées 2012 2013 2014 2015 2016 2017 2018 2019 2020 | Prestations versées 2012 2013 2014 2015 2016 2017 2018 2019 2020 | Prestations versées 2012 2013 2014 2015 2016 2017 2018 2019 2020 | Prestations versées 2012 2013 2014 2015 2016 2017 2018 2019 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -132,11 +126,10 @@ Tableau 1 – Évolution des montants des prestations versées par les organisme
 | FNAL | 8,5 | 8,4 | 9,0 | 13,8 | 17,9 | 18,4 | 17,3 | 17,0 | 17,0 |
 | ALT | 0,1 | 0,1 | 0,1 | 0,1 | 0,1 | 0,0 | 0,0 | 0,0 | 0,0 |
 | Total | 19,3 | 19,8 | 20,9 | 26,3 | 33,2 | 34,6 | 34,2 | 38,7 | 39,7 |
+
+- **Source** : DSS
+- **Note** : La prime d'activité remplace depuis le 1er janvier 2016 la prime pour l’emploi et le volet « activité » du RSA qui était financé par le FNSA. À compter de 2016, le montant intègre donc la prime d'activité et les coûts résiduels du RSA activité, du RSA jeunes, du RSA Mayotte du RSA contrats aidés et des primes de fin d'année. Ces prestations donnent lieu, lorsque cela est prévu, à des frais de gestion, dont le montant peut varier en fonction des prestations.
 <!-- /tableau -->
-
-Source: DSS
-
-Note : La prime d'activité remplace depuis le 1er janvier 2016 la prime pour l’emploi et le volet « activité » du RSA qui était financé par le FNSA. À compter de 2016, le montant intègre donc la prime d'activité et les coûts résiduels du RSA activité, du RSA jeunes, du RSA Mayotte du RSA contrats aidés et des primes de fin d'année. Ces prestations donnent lieu, lorsque cela est prévu, à des frais de gestion, dont le montant peut varier en fonction des prestations.
 
 #### 1.1.1.2. Le versement par l’État de subventions d’équilibre pour certains régimes spéciaux
 
@@ -152,12 +145,9 @@ Seule la subvention versée à la SNCF est mentionnée dans l’état semestriel
 
 <!-- p. 9 -->
 <!-- entete-page: Les relations financières entre l’État et la sécurité sociale -->
-<!-- pied-page: PLFSS 2022 - Annexe 6 • 7 -->
-
-### Tableau 2 – Subventions d’équilibre de l’État versées aux régimes spéciaux (en M€)
 
 <!-- tableau id=p009-t070 pages=9 -->
-Tableau 2 – Subventions d’équilibre de l’État versées aux régimes spéciaux (en M€)
+- **Titre** : Tableau 2 – Subventions d’équilibre de l’État versées aux régimes spéciaux (en M€)
 
 | 2019 2020 LFI 2021 PLF2022 | 2019 2020 LFI 2021 PLF2022 | 2019 2020 LFI 2021 PLF2022 | 2019 2020 LFI 2021 PLF2022 | 2019 2020 LFI 2021 PLF2022 |
 | --- | --- | --- | --- | --- |
@@ -168,9 +158,9 @@ Tableau 2 – Subventions d’équilibre de l’État versées aux régimes spé
 | Subvention versée à la caisse SNCF | 3 249,6 | 3 342,0 | 3 290,4 | 3 273,2 |
 | Subvention versée à la caisse RATP | 679,9 | 732,1 | 737,0 | 751,3 |
 | Total régimes spéciaux | 6 005,1 | 6 096,7 | 5 985,6 | 5 894,1 |
-<!-- /tableau -->
 
-Source : PAP et RAP
+- **Source** : PAP et RAP
+<!-- /tableau -->
 
 ### 1.1.2. Les exonérations de cotisations et contributions sociales compensées par l’Etat
 
@@ -190,7 +180,6 @@ La compensation par recettes fiscales a ensuite été étendue aux exonérations
 
 <!-- p. 10 -->
 <!-- entete-page: Les relations financières entre l’État et la sécurité sociale -->
-<!-- pied-page: 8 • PLFSS 2022 - Annexe 6 -->
 
 À partir de 2019, et dans le cadre du rapport sur la rénovation des relations financières entre l’État et la sécurité sociale remis au Parlement en juillet 2018 (voir encadré 1), le Gouvernement a proposé de maintenir le principe de compensation budgétaire à l’euro pour les seules exonérations ciblées, et de laisser à chacun des sous-secteurs des administrations publiques la prise en charge des baisses de prélèvements obligatoires sur les impositions qui leur sont affectées. En outre, la transformation du crédit d’impôt pour la compétitivité et l’emploi (CICE) en allègement général de cotisations sociales ainsi que le renforcement de cet allégement ont été compensés à la sécurité sociale pour solde de tout par l’affectation d’une fraction de TVA (voir annexe V).
 
@@ -198,7 +187,6 @@ Encadré 1 : L’évolution du cadre des compensations d’exonérations à la s
 
 <!-- p. 11 -->
 <!-- entete-page: Les relations financières entre l’État et la sécurité sociale -->
-<!-- pied-page: PLFSS 2022 - Annexe 6 • 9 -->
 
 ### 1.1.3. Les garanties de la neutralité financière des relations entre l’État et la sécurité sociale
 
@@ -234,7 +222,6 @@ Afin d’améliorer la qualité des prévisions servant notamment à la prépara
 
 <!-- p. 12 -->
 <!-- entete-page: Les relations financières entre l’État et la sécurité sociale -->
-<!-- pied-page: 10 • PLFSS 2022 - Annexe 6 -->
 
 Enfin, ce dispositif de conventionnement a été profondément remanié en 2013. La nouvelle convention régissant les remboursements de l’État aux organismes de sécurité sociale prévoit en effet une centralisation par l’ACOSS de l’ensemble des dotations budgétaires au titre de la compensation des exonérations et du remboursement des prestations servies par les organismes de sécurité sociale pour le compte de l’État. Elle n’exclut de son champ que les dispositifs pour lesquels le régime général n’est pas concerné : exonérations pour les travailleurs occasionnels demandeurs d’emploi (qui concerne exclusivement la MSA), pour les correspondants locaux de presse (CNAVPL) et pour les marins salariés (ENIM), soins médicaux gratuits, et grands invalides de guerre (CNMSS). Seuls les dispositifs pour les militaires partis, l’allocation supplémentaires d’invalidité (ASI) et les sportifs de haut niveau ne sont pas intégrés à la convention alors qu’ils concernent au moins partiellement le régime général. Les dépenses transitant par différents fonds (FNAL, FNSA) font également l’objet de conventions ad hoc. Les exonérations compensées dès 2017 (aide à domicile, ACRE, ateliers et chantiers d’insertion, associations intermédiaires, arbitres et juges sportifs) ont été intégrées au champ de la convention.
 
@@ -246,10 +233,8 @@ L’article L. 131-7 du code de la sécurité sociale définit les mesures visan
 
 Les prestations versées pour le compte de l’Etat font également l’objet d’une compensation intégrale, mise en œuvre selon les mêmes modalités.
 
-### Tableau 3 – Taux de couverture des dépenses de prestations versées par les organismes de sécurité sociale pour le compte de l’État (en Md€)
-
 <!-- tableau id=p012-t502 pages=12 -->
-Tableau 3 – Taux de couverture des dépenses de prestations versées par les organismes de sécurité sociale pour le compte de l’État (en Md€)
+- **Titre** : Tableau 3 – Taux de couverture des dépenses de prestations versées par les organismes de sécurité sociale pour le compte de l’État (en Md€)
 
 | Coût des prestations et taux de couverture | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -258,20 +243,16 @@ Tableau 3 – Taux de couverture des dépenses de prestations versées par les o
 | Taux de couverture LFI | 98% | 97% | 88% | 96% | 98% | 89% | 87% |
 | › Remboursements de l’État réalisés | 20,6 | 25,8 | 32,6 | 34,3 | 34,3 | 38,8 | 42,7 |
 | Taux de couverture final | 99% | 98% | 98% | 99% | 100% | 100% | 100% |
+
+- **Source** : DSS.
+- **Lecture** : Le périmètre retenu pour le calcul est celui de l’AAH, de l’ASI, de l’AME, du FNSA, de la prime d’activité (à compter de 2016), du FNAL et de l’ALT. Ces dépenses représentaient en 2016, 99% de l'ensemble des dépenses de prestations effectuées pour le compte de l'État. Le coût des mesures correspond aux montants des dépenses exposées par les organismes de sécurité sociale pour le service des prestations mentionnées ci-dessus. Les remboursements de l’État prévus en LFI correspondent aux dotations prévues en LFI et les remboursements de l’État réalisés correspondent aux versements aux régimes effectués par l'État au titre de l'exercice comprenant les versements faits en application de la loi de finances rectificative (LFR) de l’année. Cela n’intègre pas en revanche les éventuelles opérations exceptionnelles d’apurement des dettes, comme celle réalisée fin 2015.
 <!-- /tableau -->
-
-Source: DSS.
-
-Note de lecture : Le périmètre retenu pour le calcul est celui de l’AAH, de l’ASI, de l’AME, du FNSA, de la prime d’activité (à compter de 2016), du FNAL et de l’ALT. Ces dépenses représentaient en 2016, 99% de l'ensemble des dépenses de prestations effectuées pour le compte de l'État. Le coût des mesures correspond aux montants des dépenses exposées par les organismes de sécurité sociale pour le service des prestations mentionnées ci-dessus. Les remboursements de l’État prévus en LFI correspondent aux dotations prévues en LFI et les remboursements de l’État réalisés correspondent aux versements aux régimes effectués par l'État au titre de l'exercice comprenant les versements faits en application de la loi de finances rectificative (LFR) de l’année. Cela n’intègre pas en revanche les éventuelles opérations exceptionnelles d’apurement des dettes, comme celle réalisée fin 2015.
 
 <!-- p. 13 -->
 <!-- entete-page: Les relations financières entre l’État et la sécurité sociale -->
-<!-- pied-page: PLFSS 2022 - Annexe 6 • 11 -->
-
-### Tableau 4 – Taux de couverture des mesures ciblées d’exonérations (en Md€)
 
 <!-- tableau id=p013-t081 pages=13 -->
-Tableau 4 – Taux de couverture des mesures ciblées d’exonérations (en Md€)
+- **Titre** : Tableau 4 – Taux de couverture des mesures ciblées d’exonérations (en Md€)
 
 | Mesures d'exonérations et taux de couverture | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -280,9 +261,9 @@ Tableau 4 – Taux de couverture des mesures ciblées d’exonérations (en Md�
 | Taux de couverture LFI | 100% | 103% | 103% | 100% | 92% | 103% | 78% |
 | › Remboursements de l’État réalisés | 2,9 | 3,3 | 3,6 | 6,1 | 6,3 | 5,9 | 9,4 |
 | Taux de couverture final | 92% | 98% | 98% | 98% | 96% | 103% | 116% |
-<!-- /tableau -->
 
-Source: DSS Les remboursements de l’État réalisés correspondent aux montants des compensations d’exonérations effectivement versées aux régimes de base intégrant les versements effectués sur les dotations votées en LFI et les abondements éventuels votés en LFR. L’ensemble est retracé dans l’état semestriel des montants restant dus par l’État aux régimes obligatoires de base (cf. supra).
+- **Source** : DSS Les remboursements de l’État réalisés correspondent aux montants des compensations d’exonérations effectivement versées aux régimes de base intégrant les versements effectués sur les dotations votées en LFI et les abondements éventuels votés en LFR. L’ensemble est retracé dans l’état semestriel des montants restant dus par l’État aux régimes obligatoires de base (cf. supra).
+<!-- /tableau -->
 
 #### 1.1.3.3. La traçabilité des dettes et créances respectives dans l’état semestriel
 
@@ -337,7 +318,6 @@ Elle résulte des éléments suivants :
 
 <!-- p. 14 -->
 <!-- entete-page: Les relations financières entre l’État et la sécurité sociale -->
-<!-- pied-page: 12 • PLFSS 2022 - Annexe 6 -->
 
 ₋ Des corrections de soldes d’entrée ont été effectuées pour un montant de -0,2 M€ ;
 
@@ -375,12 +355,9 @@ La situation nette de l’État vis-à-vis de la sécurité sociale au 31 décem
 
 <!-- p. 15 -->
 <!-- entete-page: Les relations financières entre l’État et la sécurité sociale -->
-<!-- pied-page: PLFSS 2022 - Annexe 6 • 13 -->
-
-### Tableau 5 - Situation arrêtée au 30 juin 2021 au titre des exercices 2020 et antérieurs, par caisse ou régime (en M€)
 
 <!-- tableau id=p015-t090 pages=15 -->
-Tableau 5 - Situation arrêtée au 30 juin 2021 au titre des exercices 2020 et antérieurs, par caisse ou régime (en M€)
+- **Titre** : Tableau 5 - Situation arrêtée au 30 juin 2021 au titre des exercices 2020 et antérieurs, par caisse ou régime (en M€)
 
 | NOM DU REGIME | Situation nette au 31/12/2019 actualisée au 30/06/2020 (a) | Versements pour 2019 et antérieurs effectués entre le 1 janvier et le 31 décembre 2019 (b) | Coût total de la mesure en 2020 › [c] | Versements de l'Etat pour 2020 comptabilisés entre le 1er janvier et le 31 décembre 2020 (d) | Situation nette au 31 décembre 2020 › [e]=(a-b)+(c-d) | Correction de solde (f) | Situation actualisée au 30 juin 2021 (g)=(e+f) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -410,19 +387,16 @@ Tableau 5 - Situation arrêtée au 30 juin 2021 au titre des exercices 2020 et a
 | ›› AUTRES REGIMES | 87 973 038,17 € | 8 998 639,35 € | 5 014 904 384,08 € | 5 086 837 062,27 € | 7 041 720,64 € | -1 384 030,74 € | 5 657 689,90 € |
 | TOTAL GENERAL | 890 357 191,07 € | 487 070 203,92 € | 54 155 116 406,42 € | 54 930 926 146,88 € | -372 522 753,32 € | -23 268 769,92 € | -395 791 523,24 € |
 
-Note de lecture : Les montants positifs désignent une dette de l’État, les montants négatifs une créance.
+- **Lecture** : Les montants positifs désignent une dette de l’État, les montants négatifs une créance.
 <!-- /tableau -->
 
 <!-- p. 16 -->
 <!-- entete-page: Les relations financières entre l’État et la sécurité sociale -->
-<!-- pied-page: 14 • PLFSS 2022 - Annexe 6 -->
 
 #### c) Évolution de la situation nette de l’État arrêtée au 30 juin 2021 par catégorie de dispositifs
 
-### Tableau 6 - Situation arrêtée au 30 juin 2021 au titre des exercices 2020 et antérieurs, par dispositif (en M€)
-
 <!-- tableau id=p016-t117 pages=16-18 -->
-Tableau 6 - Situation arrêtée au 30 juin 2021 au titre des exercices 2020 et antérieurs, par dispositif (en M€)
+- **Titre** : Tableau 6 - Situation arrêtée au 30 juin 2021 au titre des exercices 2020 et antérieurs, par dispositif (en M€)
 
 | DISPOSITIFS | r o g r a m m e | Situation nette au 31/12/2019 actualisée au 30/06/2020 (a) | Versements pour 2019 et antérieurs (b) | Coût total de la mesure en 2020 › [c] | Versements de l'Etat pour 2020 comptabilisés entre le 1er janvier et le 31 décembre 2020 (d) | Situation nette au 31 décembre 2020 › [e]=(a-b)+(c-d) | Correction de solde (f) | Situation actualisée au 30 juin 2021 (g)=(e+f) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -576,11 +550,9 @@ Tableau 6 - Situation arrêtée au 30 juin 2021 au titre des exercices 2020 et a
 
 <!-- p. 18 -->
 <!-- entete-page: Les relations financières entre l’État et la sécurité sociale -->
-<!-- pied-page: 16 • PLFSS 2022 - Annexe 6 -->
 
 <!-- p. 19 -->
 <!-- entete-page: Les relations financières entre la sécurité sociale et les autres collectivités publiques -->
-<!-- pied-page: PLFSS 2022 - Annexe 6 • 17 -->
 
 ## 1.2. L’affectation et le recouvrement des recettes, prélèvements et des impôts et taxes dues à la sécurité sociale (cf. tableaux annexes)
 
@@ -614,7 +586,6 @@ Les relations financières entre la sécurité sociale et les autres collectivit
 
 <!-- p. 20 -->
 <!-- entete-page: Les relations financières entre la sécurité sociale et les autres collectivités publiques -->
-<!-- pied-page: 18 • PLFSS 2022 - Annexe 6 -->
 
 -La collecte de cotisations et contributions pour le compte de tiers. Il s’agit notamment de la collecte par les URSSAF, CGSS et caisses de la MSA des contributions d’assurance chômage pour le compte de l’UNEDIC et de versement transport pour le compte des AOM, mais aussi, dans le cadre de la démarche d’unification du recouvrement social engagée par le Gouvernement, du recouvrement pour le compte de nombreux autres organismes de cotisations ou contributions prélevées sur la masse salariale pour le compte de régimes de sécurité sociale (régimes des marins et des industries électriques et gazières notamment) ou non (contributions au titre de l’obligation d’emploi de de personnes handicapées, contributions de formation professionnelle, contributions de retraite complémentaire).
 
@@ -644,7 +615,6 @@ Cette avance a permis que la branche famille ne soit pas en découvert systémat
 
 <!-- p. 21 -->
 <!-- entete-page: Les relations financières entre la sécurité sociale et les autres collectivités publiques -->
-<!-- pied-page: PLFSS 2022 - Annexe 6 • 19 -->
 
 La nouvelle convention type mise en place en 2016 prévoit ainsi que tout retard dans le versement des acomptes par le département donne lieu au versement au moins annuel de pénalités de retard calculées sur la base du montant qui aurait dû être versé, du taux d’intérêt financier (dernier taux EONIA connu) et du nombre de jours de retard.
 
@@ -662,7 +632,6 @@ De la même manière que le réseau des CAF assure le service des prestations fi
 
 <!-- p. 22 -->
 <!-- entete-page: Les relations financières entre la sécurité sociale et les autres collectivités publiques -->
-<!-- pied-page: 20 • PLFSS 2022 - Annexe 6 -->
 
 Depuis le 1er janvier 2020, comme prévu à l’article 23 de la LFSS pour 2018, l’ensemble des cotisations des artistes-auteurs est recouvré par l’ACOSS (les cotisations sur les droits d’auteurs l’étaient déjà depuis le 1er janvier 2019).
 
@@ -696,7 +665,6 @@ Cette unification du recouvrement dans la sphère sociale, prévue par la loi de
 
 <!-- p. 23 -->
 <!-- entete-page: Les relations financières entre la sécurité sociale et les autres collectivités publiques -->
-<!-- pied-page: PLFSS 2022 - Annexe 6 • 21 -->
 
 -les cotisations de retraite complémentaire et prévoyance au profit de l’IRCEM (retraite complémentaire des salariés employés au service des particuliers et des familles : salariés du particulier employeur, salariés d’associations ou d’entreprises de services à la personne). Les sommes attribuées à l’IRCEM en 2020 s’élèvent à 1,3 Md€, soit une diminution de 10,6 par rapport à 2019 ;
 
@@ -732,7 +700,6 @@ L’ordonnance n° 2021-797 du 23 juin 2021 relative au recouvrement, à l'affec
 
 <!-- p. 24 -->
 <!-- entete-page: Les relations financières entre la sécurité sociale et les autres collectivités publiques -->
-<!-- pied-page: 22 • PLFSS 2022 - Annexe 6 -->
 
 Le transfert du recouvrement des contributions conventionnelles à la formation professionnelle interviendra à compter du 1er janvier 2024 et portera sur les accords étendus.
 
@@ -740,7 +707,6 @@ Encadré 3 – Reversement par l’ACOSS à partir des sommes dues et non plus �
 
 <!-- p. 25 -->
 <!-- entete-page: Les relations financières entre organismes et régimes de sécurité sociale -->
-<!-- pied-page: PLFSS 2022 - Annexe 6 • 23 -->
 
 # 3. Les relations financières entre organismes et régimes de sécurité sociale
 
@@ -770,7 +736,6 @@ Par ailleurs, les mécanismes de compensation au sein de la branche vieillesse o
 
 <!-- p. 26 -->
 <!-- entete-page: Les relations financières entre organismes et régimes de sécurité sociale -->
-<!-- pied-page: 24 • PLFSS 2022 - Annexe 6 -->
 
 Deux mécanismes de compensation subsistent au titre de la branche AT-MP :
 
@@ -806,7 +771,6 @@ L’ensemble de ces flux financiers de compensation ainsi que les autres transfe
 
 <!-- p. 27 -->
 <!-- entete-page: Les relations financières entre organismes et régimes de sécurité sociale -->
-<!-- pied-page: PLFSS 2022 - Annexe 6 • 25 -->
 
 ### 3.1.3. Les mécanismes d’intégration financière
 
@@ -824,20 +788,18 @@ Les mécanismes de transfert coexistent avec des mécanismes d’intégration fi
 | ›› CNIEG SNCF RATP | Contribution employeur ajustable Intrégration financière PUMa (4) Intrégration financière PUMa (4) | Contribution employeur ajustable Contribution d'équilibre à la charge de l'employeur principal Contribution d'équilibre à la charge de l'employeur principal | Contribution employeur ajustable Subvention d'équilibre Subvention d'équilibre |
 | ››› ENIM Intrégration financière PUMa (4) CRPCEN Intrégration financière PUMa (4) Banque de France (2) SEITA Autres régimes spéciaux Autres régimes de base SASPA (3) | Intrégration financière PUMa (4) Intrégration financière PUMa (4) | Intégration financière | Subvention d'équilibre Contribution d'équilibre à la charge de l'employeur principal Subvention d'équilibre Subvention d'équilibre Transfert FSV |
 | › |  | Subvention d'équilibre |  |
+
+- **Source** : DSS (SDEPF, 5A, 6A)
+- **Lecture** : Les zones bleuies indiquent que le risque n'est pas couvert par le régime. Les zones blanches indiquent qu’aucun mécanisme d’équilibrage n’est prévu et que les branches ou régimes ne sont pas équilibrés par des sources de financement extérieur ou des cotisations d’équilibre des employeurs. La branche famille ne figure pas dans ce tableau, ses comptes étant tous intégrés au régime général. En dehors du régime général, seuls les régimes vieillesse des professions libérales (CNAVPL), des agents des collectivités locales (CNRACL), de la caisse nationale des barreaux français (CNBF), les branches AT du régime des cultes et de la banque de France et les branches AT et vieillesse du régime des clercs et employés de notaire (CRPCEN) et du régime des exploitants agricoles ne bénéficient pas d’un mécanisme d’équilibrage. (1) La branche maladie du régime des fonctionnaires et des ouvriers de l'État et des collectivités locales ne sert que des prestations d'invalidité équilibrées par une contribution de l'employeur. Pour le risque maladie, les bénéficiaires de ces régimes sont rattachés à la CNAM. (1) Plusieurs régimes ont une branche maladie qui ne comportent que des prestations d'invalidité. Pour le risque maladie, les bénéficiaires de ces régimes sont rattachés à la CNAM. Ainsi, à compter du 1er janvier 2008, les agents titulaires actifs et retraités de la banque de France sont affiliés au régime général. (2) Ces transferts ne sont pas des dispositifs d’équilibrage au sens strict. Leurs montants reposent en effet sur des méthodes de calcul qui ne garantissent pas que l’équilibre des comptes soit rigoureusement atteint, même si le solde est proche de zéro. (3) Les transferts du FSV pour le SASPA fonctionnent sous forme d’acomptes prévisionnels et de régularisations relatives à l’exercice N mais comptabilisés en N+1. (4) L'article 59 de la loi de financement de la sécurité sociale pour 2016 a institué la protection universelle maladie (PUMa). Ainsi depuis 2016, la branche maladie de ces régimes est intégrée (pour la partie non spécifique) dans le compte de la CNAM. Les transferts d'équilibrage entre la CNAM et ces régimes et les mécanismes de compensation bilatérale ont donc disparu suite à l'intégration au Régime Général de la branche maladie de ces régimes. Encadré 4 – La protection universelle maladie Les articles 32 et 59 de la LFSS pour 2016 ont créé la protection universelle maladie qui s’inscrit dans une démarche d’universalisation du risque et des droits attachés et d’unification de la gestion de la branche sur le modèle de la branche famille. L’achèvement de l’unification financière de l’assurance maladie a induit un processus d’intégration financière des derniers régimes non encore intégrés au régime général. Pour mémoire cette unification était alors quasiment aboutie : le régime général représente 86% du total des dépenses d’assurance maladie et 98% de ces mêmes dépenses si on lui adjoint les cinq régimes qui lui étaient financièrement intégrés (le régime social des indépendants, la branche maladie des exploitants agricoles, le régime des salariés agricoles, le régime des militaires et celui des marins). La mesure prise en LFSS 2016 représentait ainsi l’aboutissement d’un processus de rationalisation et d’unification du système déjà engagé et marqué ces dernières années par l’intégration de nombreux régimes au régime général dont notamment la branche maladie des exploitants agricoles en 2009 et la branche maladie et vieillesse du régime social des indépendants en 2014. La réforme a abouti ainsi à la suppression du mécanisme de compensation bilatérale maladie et à l’intégration des quatre régimes non encore intégrés et qui bénéficiaient de ce mécanisme de compensation (le régime des personnels de la SNCF, le régime des personnels de la RATP, le régime des clercs et employés de notaires et le régime des mines). L’ensemble de ces régimes bénéficient désormais d’une dotation d’équilibre de la CNAM au même titre que les autres régimes intégrés. La CNAM retrace, tout comme le fait la CNAF, les charges et les produits afférents des dépenses de frais de santé de tous les régimes d’assurance maladie dans les comptes combinés de la branche maladie du régime général. La CNAM inscrit également en charge ou en produits les dotations ou à l’inverse les versements liés à l’équilibrage des régimes sur le champ des autres prestations servies par les régimes (prestations en espèces ou droits spécifiques).
 <!-- /tableau -->
-
-Source : DSS (SDEPF, 5A, 6A)
-
-Note de lecture : Les zones bleuies indiquent que le risque n'est pas couvert par le régime. Les zones blanches indiquent qu’aucun mécanisme d’équilibrage n’est prévu et que les branches ou régimes ne sont pas équilibrés par des sources de financement extérieur ou des cotisations d’équilibre des employeurs. La branche famille ne figure pas dans ce tableau, ses comptes étant tous intégrés au régime général. En dehors du régime général, seuls les régimes vieillesse des professions libérales (CNAVPL), des agents des collectivités locales (CNRACL), de la caisse nationale des barreaux français (CNBF), les branches AT du régime des cultes et de la banque de France et les branches AT et vieillesse du régime des clercs et employés de notaire (CRPCEN) et du régime des exploitants agricoles ne bénéficient pas d’un mécanisme d’équilibrage. (1) La branche maladie du régime des fonctionnaires et des ouvriers de l'État et des collectivités locales ne sert que des prestations d'invalidité équilibrées par une contribution de l'employeur. Pour le risque maladie, les bénéficiaires de ces régimes sont rattachés à la CNAM. (1) Plusieurs régimes ont une branche maladie qui ne comportent que des prestations d'invalidité. Pour le risque maladie, les bénéficiaires de ces régimes sont rattachés à la CNAM. Ainsi, à compter du 1er janvier 2008, les agents titulaires actifs et retraités de la banque de France sont affiliés au régime général. (2) Ces transferts ne sont pas des dispositifs d’équilibrage au sens strict. Leurs montants reposent en effet sur des méthodes de calcul qui ne garantissent pas que l’équilibre des comptes soit rigoureusement atteint, même si le solde est proche de zéro. (3) Les transferts du FSV pour le SASPA fonctionnent sous forme d’acomptes prévisionnels et de régularisations relatives à l’exercice N mais comptabilisés en N+1. (4) L'article 59 de la loi de financement de la sécurité sociale pour 2016 a institué la protection universelle maladie (PUMa). Ainsi depuis 2016, la branche maladie de ces régimes est intégrée (pour la partie non spécifique) dans le compte de la CNAM. Les transferts d'équilibrage entre la CNAM et ces régimes et les mécanismes de compensation bilatérale ont donc disparu suite à l'intégration au Régime Général de la branche maladie de ces régimes. Encadré 4 – La protection universelle maladie Les articles 32 et 59 de la LFSS pour 2016 ont créé la protection universelle maladie qui s’inscrit dans une démarche d’universalisation du risque et des droits attachés et d’unification de la gestion de la branche sur le modèle de la branche famille. L’achèvement de l’unification financière de l’assurance maladie a induit un processus d’intégration financière des derniers régimes non encore intégrés au régime général. Pour mémoire cette unification était alors quasiment aboutie : le régime général représente 86% du total des dépenses d’assurance maladie et 98% de ces mêmes dépenses si on lui adjoint les cinq régimes qui lui étaient financièrement intégrés (le régime social des indépendants, la branche maladie des exploitants agricoles, le régime des salariés agricoles, le régime des militaires et celui des marins). La mesure prise en LFSS 2016 représentait ainsi l’aboutissement d’un processus de rationalisation et d’unification du système déjà engagé et marqué ces dernières années par l’intégration de nombreux régimes au régime général dont notamment la branche maladie des exploitants agricoles en 2009 et la branche maladie et vieillesse du régime social des indépendants en 2014. La réforme a abouti ainsi à la suppression du mécanisme de compensation bilatérale maladie et à l’intégration des quatre régimes non encore intégrés et qui bénéficiaient de ce mécanisme de compensation (le régime des personnels de la SNCF, le régime des personnels de la RATP, le régime des clercs et employés de notaires et le régime des mines). L’ensemble de ces régimes bénéficient désormais d’une dotation d’équilibre de la CNAM au même titre que les autres régimes intégrés. La CNAM retrace, tout comme le fait la CNAF, les charges et les produits afférents des dépenses de frais de santé de tous les régimes d’assurance maladie dans les comptes combinés de la branche maladie du régime général. La CNAM inscrit également en charge ou en produits les dotations ou à l’inverse les versements liés à l’équilibrage des régimes sur le champ des autres prestations servies par les régimes (prestations en espèces ou droits spécifiques).
 
 <!-- p. 28 -->
 <!-- entete-page: Les relations financières entre organismes et régimes de sécurité sociale -->
-<!-- pied-page: 26 • PLFSS 2022 - Annexe 6 -->
 
 Les montants ci-dessous retracent les transferts d’équilibre de la CNAM vers les régimes déficitaires et de reversements des régimes excédentaires à la CNAM dans le cadre de la protection universelle maladie en 2019.
 
 <!-- tableau id=p028-t280 pages=28 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 | Total Puma+ Spécifque - calcul des transferts d'équilibrage › Intégration financière | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- |
@@ -862,9 +824,9 @@ En millions d’euros
 | › CANSSM | 0,0 | 0,0 | 0,0 |
 | › RATP | 16,4 | 0,0 | 0,0 |
 | › CRPCEN | 105,8 | 21,0 | 0,0 |
-<!-- /tableau -->
 
-Source : DSS / SDEPF / 6A
+- **Source** : DSS / SDEPF / 6A
+<!-- /tableau -->
 
 Les branches vieillesse et AT-MP demeurent en revanche encore relativement peu intégrées. La branche vieillesse du régime des salariés agricoles, est, comme la branche maladie, intégrée au régime général depuis 1963, et bénéficie donc, en plus du produit de la compensation généralisée vieillesse, d’un transfert d’équilibrage de la CNAV.
 
@@ -874,7 +836,6 @@ La branche maladie du régime général n’a en effet pas vocation à supporter
 
 <!-- p. 29 -->
 <!-- entete-page: Les relations financières entre organismes et régimes de sécurité sociale -->
-<!-- pied-page: PLFSS 2022 - Annexe 6 • 27 -->
 
 ## 3.2. Les transferts entre les branches et régimes de sécurité sociale prévus dans les lois financières pour 2022
 
@@ -890,7 +851,6 @@ Enfin, afin de compenser le coût de la revalorisation des pensions de retraite 
 
 <!-- p. 30 -->
 <!-- entete-page: Tableau annexé : schéma de la répartition des contributions affectées à la sécurité sociale en 2022 -->
-<!-- pied-page: 28 • PLFSS 2022 - Annexe 6 -->
 
 # 4. Tableau annexé : schéma de la répartition des contributions affectées à la sécurité sociale en 2022
 
@@ -1100,12 +1060,9 @@ Contribution tarifaire d'acheminement 1 643
 
 <!-- p. 31 -->
 <!-- entete-page: Tableaux annexés : évolution de la répartition des impositions affectées à la sécurité sociale -->
-<!-- pied-page: PLFSS 2022 - Annexe 6 • 29 -->
-
-# 5. Tableaux annexés : évolution de la répartition des impositions affectées à la sécurité sociale
 
 <!-- tableau id=p031-t145 pages=31-34 -->
-\5. Tableaux annexés : évolution de la répartition des impositions affectées à la sécurité sociale
+- **Titre** : 5. Tableaux annexés : évolution de la répartition des impositions affectées à la sécurité sociale
 
 | NATURE IMPOSITION | Organisme en charge du recouvrement | Montants prévisions 2022 | Montants prévisions 2021 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 2013 |  | 2012 2011 | 2012 2011 | 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1163,10 +1120,8 @@ Contribution tarifaire d'acheminement 1 643
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- pied-page: 32 • PLFSS 2022 - Annexe 6 -->
 
 <!-- p. 35 -->
-<!-- pied-page: PLFSS 2022 - Annexe 6 • 33 -->
 
 <!-- tableau id=p035-t071 pages=35 -->
 |  | NATURE IMPOSITION › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | Organisme en charge du recouvrement › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | Montants prévisions 2022 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | Montants prévisions 2021 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2022 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2021 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2020 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2019 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2018 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2017 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2016 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2015 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2014 2013 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2014 2013 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2012 2011 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2012 2011 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL | 2010 › PRÉLÈVEMENTS SOCIAUX SUR LE CAPITAL |
@@ -1184,7 +1139,6 @@ Contribution tarifaire d'acheminement 1 643
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- pied-page: 34 • PLFSS 2022 - Annexe 6 -->
 
 Organisme en
 
@@ -1447,7 +1401,7 @@ ACOSS
 FSV : 1,98 pt
 
 <!-- tableau id=p036-t180 pages=36 -->
-FSV : 1,98 pt
+- **Titre** : FSV : 1,98 pt
 
 |  |
 | --- |

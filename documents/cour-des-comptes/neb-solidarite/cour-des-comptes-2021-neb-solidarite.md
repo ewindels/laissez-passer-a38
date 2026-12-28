@@ -189,10 +189,8 @@ Avec 26 253 M€, la mission représente 4 % des crédits de paiement du budget 
 
 Handicap et dépendance et 304 Inclusion sociale et protection des personnes, sont prépondérants : en LFI 2021, ils concentrent 95 % des crédits de paiement (CP) de la mission, respectivement 48 % et 47 %. En exécution, suite à l’ouverture de 3 200 M€ de CP, le programme 371 représente plus de 10 % des crédits de la mission.
 
-###### Tableau n° 1 : Poids de chaque programme au sein de la mission Solidarité
-
 <!-- tableau id=p010-t286 pages=10 -->
-Tableau n° 1 :  Poids de chaque programme au sein de la mission Solidarité
+- **Titre** : Tableau n° 1 :  Poids de chaque programme au sein de la mission Solidarité
 
 | CP (en M€) | LFI 2021 | Part (%) des CP LFI | Exécution 2021 | Part (%) des CP exécutés |
 | --- | --- | --- | --- | --- |
@@ -202,9 +200,9 @@ Tableau n° 1 :  Poids de chaque programme au sein de la mission Solidarité
 | Programme 304 | 12 388,82 | 47,2% | 12 425,82 | 42,2% |
 | Programme 371 | 0,00 | 0,0% | 3 000,00 | 10,2% |
 | Total mission | 26 253,10 | 100,0% | 29 476,13 | 100,0% |
-<!-- /tableau -->
 
-Sources : Cour des comptes d’après LFI et Chorus
+- **Source** : Cour des comptes d’après LFI et Chorus
+<!-- /tableau -->
 
 Les dépenses fiscales rattachées à la mission3, évaluées à 11 140 M€, représentent 37,8 % du montant des CP exécutés en 2021.
 
@@ -348,10 +346,8 @@ et l’aide à la vie familiale et sociale (AVFS, ex-ARFS).
 
 Si l’exercice budgétaire 2020 a été marqué par une hausse des crédits entre la LFI et l’exécution de + 10 %, le projet de loi de finances pour l’exercice 2021 est du même ordre de grandeur que la LFI 2020 (- 163 M€ soit – 0,6 %), alors même que la mission est marquée par de fortes mesures de périmètre et de transferts sortants. À périmètre constant, les crédits de la mission enregistrent une hausse de 1,5 % (+ 384,34 M€).
 
-###### Tableau n° 2 : Écart entre loi de finances et exécution 2020, programmation initiale et loi de finances 2021 (en M€ et en CP)
-
 <!-- tableau id=p018-t297 pages=18 -->
-Tableau n° 2 :  Écart entre loi de finances et exécution 2020, programmation initiale et loi de finances 2021 (en M€ et en CP)
+- **Titre** : Tableau n° 2 :  Écart entre loi de finances et exécution 2020, programmation initiale et loi de finances 2021 (en M€ et en CP)
 
 | Programme | LFI 2020 | Exécution 2020 | PLF 2021 | Ecart PLF 2021 - LFI 2020 en M€ | en % | LFI 2021 | Ecart LFI 2021 - Exécution 2020 en M€ | en % | Ecart LFI 2021 - LFI 2020 (en %) Périmètre courant | Périmètre constant |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -360,9 +356,9 @@ Tableau n° 2 :  Écart entre loi de finances et exécution 2020, programmation 
 | 137 | 30,17 | 36,51 | 41,50 | 11,32 | 37,5% | 41,50 | 4,98 | 14% | 37,5% | 37,53% |
 | 124 | 1 304,40 | 1 324,69 | 1 159,22 | -145,18 | -11,1% | 1 159,22 | -165,47 | -12% | -11,1% | 4,51% |
 | Mission | 26 282,15 | 29 019,18 | 26 119,10 | -163,05 | -0,6% | 26 253,10 | -2 766,08 | -10% | -0,1% | 1,49% |
-<!-- /tableau -->
 
-Sources : LFI 2020 et 2021, PLF 2021 et RAP 2020
+- **Source** : LFI 2020 et 2021, PLF 2021 et RAP 2020
+<!-- /tableau -->
 
 ## II - La gestion des crédits et sa régularité
 
@@ -406,10 +402,8 @@ S’agissant du programme 371 - Prise en charge par l’État du financement de 
 
 La réserve de précaution a été levée en fin de gestion à l’exception de 659 631 € d’AE du programme 137 et 9 738 € de crédits du titre II du programme 304 qui ont été annulés.
 
-###### Tableau n° 3 : Mise en réserve en gestion 2021 des cinq programmes de la mission (en M€ et en CP)
-
 <!-- tableau id=p020-t468 pages=20 -->
-Tableau n° 3 :  Mise en réserve en gestion 2021 des cinq programmes de la mission (en M€ et en CP)
+- **Titre** : Tableau n° 3 :  Mise en réserve en gestion 2021 des cinq programmes de la mission (en M€ et en CP)
 
 | Réserve › En M€ et en CP | Réserve › Programme | Réserve › Programme | Réserve › Programme | Réserve › Programme | Réserve › total | Utilisation En M€ et en CP Programme total |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -420,9 +414,9 @@ Tableau n° 3 :  Mise en réserve en gestion 2021 des cinq programmes de la miss
 | Réserve initiale / crédits ouverts en |  |  |  |  |  | Réserve en fin de gestion | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 |  | 1,3% | 4,0% | 0,5% | 0,5% | 0,5% |  |  |  |  |  |  |
 | LFI |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : DGCS et DFAS
+- **Source** : DGCS et DFAS
+<!-- /tableau -->
 
 Malgré une mise en réserve de crédits adaptée à la destination des programmes 157 et 304, des ouvertures de crédits ont été nécessaires en fin de gestion. La réserve de précaution préemptée sur le programme 124 – Conduite et soutien des politiques sanitaires et sociales a également été insuffisante pour couvrir les besoins, notamment les dépenses de personnels et de fonctionnement.
 
@@ -467,10 +461,8 @@ Le dimensionnement de l’enveloppe budgétaire a été établi à partir des do
 <!-- p. 23 -->
 <!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 23 -->
 
-###### Tableau n° 4 : Prévisions budgétaires par catégorie de bénéficiaires
-
 <!-- tableau id=p023-t191 pages=23 -->
-Tableau n° 4 :  Prévisions budgétaires par catégorie de bénéficiaires
+- **Titre** : Tableau n° 4 :  Prévisions budgétaires par catégorie de bénéficiaires
 
 | Catégories | Versement | Montant (Md€) |
 | --- | --- | --- |
@@ -646,10 +638,8 @@ Le schéma d’emplois prévisionnel des cinq derniers exercices affichait un so
 
 En exécution, le schéma d’emplois présente un solde négatif de – 79 ETP contre + 29 ETP fixé en LFI du fait du nombre d’entrées inférieur aux estimations initiales.
 
-###### Tableau n° 5 : Le schéma d’emplois 2016-2021
-
 <!-- tableau id=p031-t557 pages=31 -->
-Tableau n° 5 :  Le schéma d’emplois 2016-2021
+- **Titre** : Tableau n° 5 :  Le schéma d’emplois 2016-2021
 
 | Schéma d'emplois en ETP | Exécution 2016 | Exécution 2017 | Exécution 2018 | Exécution 2019 | Exécution 2020 | LFI 2021 | Exécution 2021 | Ecart exécution 2021/LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -657,9 +647,9 @@ Tableau n° 5 :  Le schéma d’emplois 2016-2021
 | dont sorties pour retraite | 388 | 395 | 390 | 367 | 323 | 225 | 236 | 11 |
 | Entrées | 990 | 1 094 | 980 | 952 | 980 | 907 | 792 | -115 |
 | Variation des ETP (entrées - sorties totales) | -127 | -188 | -274 | -270 | -264 | 29 | -79 | -108 |
-<!-- /tableau -->
 
-Source : CBCM
+- **Source** : CBCM
+<!-- /tableau -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
@@ -670,10 +660,8 @@ Les dépenses de personnel (titre II) au titre de l’année 2021 sont essentiel
 
 La dépense du titre II est exécutée à un niveau supérieur à la dotation initiale (390,86 M€, soit 9,39 M€ de plus que la LFI).
 
-###### Tableau n° 6 : Dépenses de personnel 2020 / 2021
-
 <!-- tableau id=p032-t328 pages=32 -->
-Tableau n° 6 :  Dépenses de personnel 2020 / 2021
+- **Titre** : Tableau n° 6 :  Dépenses de personnel 2020 / 2021
 
 |  |  |
 | --- | --- |
@@ -681,19 +669,17 @@ Tableau n° 6 :  Dépenses de personnel 2020 / 2021
 | Total titre 2 | 577,74 579,56 390,87 400,25 -31% 2% |
 | › dont crédits hors CAS Pensions | 419,75 426,90 287,69 304,24 -29% 6% |
 | › dont crédits CAS Pensions | 157,99 152,66 103,18 96,02 -37% -7% |
-<!-- /tableau -->
 
-Sources : DFAS et DGCS
+- **Source** : DFAS et DGCS
+<!-- /tableau -->
 
 Les éléments relatifs à la décomposition de l’évolution de la masse salariale pour 2021 sont détaillés dans le tableau ci-dessous.
 
 <!-- p. 33 -->
 <!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 33 -->
 
-###### Tableau n° 7 : Facteurs d’évolution de la masse salariale hors CAS Pensions (programme 124 et en M€)
-
 <!-- tableau id=p033-t203 pages=33 -->
-Tableau n° 7 :  Facteurs d’évolution de la masse salariale hors CAS Pensions (programme 124 et en M€)
+- **Titre** : Tableau n° 7 :  Facteurs d’évolution de la masse salariale hors CAS Pensions (programme 124 et en M€)
 
 |  |  |
 | --- | --- |
@@ -721,9 +707,9 @@ Tableau n° 7 :  Facteurs d’évolution de la masse salariale hors CAS Pensions
 | › Prestations sociales et allocations diverses - catégorie 23 | 3,90 |
 | › Autres variations | 26,03 |
 | Total | 302,54 |
-<!-- /tableau -->
 
-Source : Rapport annuel de performance 2021
+- **Source** : Rapport annuel de performance 2021
+<!-- /tableau -->
 
 ### B - Les dépenses de fonctionnement
 
@@ -742,10 +728,8 @@ Par ailleurs, le fonctionnement des services a connu également une forte hausse
 
 Il est à noter que la politique des ressources humaines voit ses crédits de paiement augmenter de 9 % dans un contexte de forte baisse des effectifs attachés à la mission ce qui est paradoxal.
 
-###### Tableau n° 8 : Dépenses de fonctionnement du programme 124
-
 <!-- tableau id=p034-t346 pages=34 -->
-Tableau n° 8 : Dépenses de fonctionnement du programme 124
+- **Titre** : Tableau n° 8 : Dépenses de fonctionnement du programme 124
 
 | (en M€) | Exécution 2020 › AE | Exécution 2020 › CP | Exécution 2021 › AE | Exécution 2021 › CP | 2020 / 2021 › AE | 2020 / 2021 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -759,7 +743,7 @@ Tableau n° 8 : Dépenses de fonctionnement du programme 124
 | Politique des RH | 22,92 | 19,56 | 21,97 | 21,40 | -1% | 9% |
 | Total | 790 ,62 | 735,59 | 734,33 | 770,15 | -7% | 5% |
 
-* La consommation d’AE en 2021 s’explique par le renouvellement des baux pour les sites « Mirabeau » (51 M€) et « Avenue de France » (33 M€) et par le retrait d’engagements (32,9 M€)
+- **Note** : * La consommation d’AE en 2021 s’explique par le renouvellement des baux pour les sites « Mirabeau » (51 M€) et « Avenue de France » (33 M€) et par le retrait d’engagements (32,9 M€)
 <!-- /tableau -->
 
 [^20]: 20 La responsabilité de l’État a été engagée pour défaut de transposition de la directive européenne CE 80-987 du 20 octobre 1980 imposant aux employeurs de souscrire une assurance garantissant le versement des pensions de retraite complémentaires. Après son placement en redressement judiciaire et suite à la cessation du versement de cette pension complémentaire par la société Ascometal à ses salariés, des demandes indemnitaires ont été déposées devant les tribunaux administratifs pour un montant de 23,6 M€. Cette directive a été transposée en droit français par la loi n°94-678. 21 Ex-terrain de l’Insee.
@@ -838,10 +822,8 @@ Comme chaque année, la quasi-totalité des crédits de la mission est consommé
 
 Concernant les charges à payer automatiques constatées au 31 décembre, elles relèvent essentiellement du programme support de la mission. Elles portent pour près de la moitié sur les systèmes d’information (7,87 M€).
 
-###### Tableau n° 9 : Les charges à payer automatiques de la mission
-
 <!-- tableau id=p038-t304 pages=38 -->
-Tableau n° 9 :  Les charges à payer automatiques de la mission
+- **Titre** : Tableau n° 9 :  Les charges à payer automatiques de la mission
 
 | Programmes | Charges à payer automatiques au 31 décembre en € › 2020 | Charges à payer automatiques au 31 décembre en € › 2021 (provisoire) |
 | --- | --- | --- |
@@ -850,9 +832,9 @@ Tableau n° 9 :  Les charges à payer automatiques de la mission
 | 157 | 26 636 | 33 901 |
 | 304 | 2 320 490 | 4 056 904 |
 | Total | 11 254 410 | 21 067 328 |
-<!-- /tableau -->
 
-Sources : DFAS et DGCS
+- **Source** : DFAS et DGCS
+<!-- /tableau -->
 
 ### A - La soutenabilité budgétaire à moyen terme : des restes à payer concentrés sur le programme support
 
@@ -865,10 +847,8 @@ Sur les autres programmes, les restes à payer sont résiduels en raison de la s
 <!-- p. 39 -->
 <!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 39 -->
 
-###### Tableau n° 10 : Les restes à payer de la mission
-
 <!-- tableau id=p039-t191 pages=39 -->
-Tableau n° 10 :  Les restes à payer de la mission
+- **Titre** : Tableau n° 10 :  Les restes à payer de la mission
 
 | Programmes | Restes à payer au 31 décembre en € et en CP › 2020 | Restes à payer au 31 décembre en € et en CP › 2021 |
 | --- | --- | --- |
@@ -877,9 +857,9 @@ Tableau n° 10 :  Les restes à payer de la mission
 | 157 | 2 743 676 | 2 744 996 |
 | 304 | 9 673 279 | 11 040 191 |
 | Total | 182 718 802 | 148 524 349 |
-<!-- /tableau -->
 
-Source : DGCS
+- **Source** : DGCS
+<!-- /tableau -->
 
 ## V - L’incidence des dépenses budgétaires sur l’environnement
 
@@ -1151,10 +1131,8 @@ L’exercice 2021 correspondait à la dernière campagne financée par le FEAD, 
 
 2014-2020 du fait des corrections financières intervenues sur les demandes de remboursement des années antérieures (76 M€) et de divers marchés infructueux. Un dernier lot de marchés d’achat de denrées a ainsi été conclu en 2021 pour un montant de 90 M€ (76,5 M€ de crédits FEAD et 13,5 M€ au titre de la part nationale), complété par les crédits de l’initiative REACT-EU lancée par la Commission européenne en réponse à la crise sanitaire, soit 132 M€ de crédits supplémentaires en 2021.
 
-###### Tableau n° 11 : Dépenses d’aide alimentaire LFI/Exécution
-
 <!-- tableau id=p055-t291 pages=55 -->
-Tableau n° 11 : Dépenses d’aide alimentaire LFI/Exécution
+- **Titre** : Tableau n° 11 : Dépenses d’aide alimentaire LFI/Exécution
 
 | Action 14 - Aide alimentaire | LFI 2021 › AE | LFI 2021 › CP | Exécution 2021 › AE | Exécution 2021 › CP |
 | --- | --- | --- | --- | --- |
@@ -1166,9 +1144,9 @@ Tableau n° 11 : Dépenses d’aide alimentaire LFI/Exécution
 | Aide alimentaire - Enveloppe nationale | 54 686 076 | 54 686 075 | 53 592 770 | 54 435 288 |
 | Aide alimentaire - Enveloppe déconcentrée | 18 567 218 | 18 567 218 | 25 196 536 | 24 972 917 |
 | Total action 14 | 64 520 359 | 64 520 359 | 78 789 309 | 79 408 206 |
-<!-- /tableau -->
 
-Source : DGCS
+- **Source** : DGCS
+<!-- /tableau -->
 
 ##### 2 - La perspective d’une nouvelle baisse des dépenses en 2022
 
@@ -1616,18 +1594,16 @@ Pour le financement de leurs dépenses de personnel et de fonctionnement, les AR
 
 En hausse de 32 M€ (+ ,7 %) par rapport à 2020 (562,1 M€), la subvention pour charge de service public s’élève à 594,2 M€ en AE/CP en LFI 2021 et représente plus de la moitié des dépenses du programme (51,7 %). Après retrait de la réserve de précaution (0,9 % des crédits LFI, à savoir 5,56 M€) et des mouvements certains (5,7 M€ transférés à la direction du numérique des ministères sociaux pour le financement annuel des systèmes d’information mutualisés des ARS), les crédits disponibles pour 2021 s’élèvent à 582,92 M€. L’exécution à fin 2021 s’élève à 592,7 M€.
 
-###### Tableau n° 12 : Subvention pour charges de service public aux ARS
-
 <!-- tableau id=p081-t357 pages=81 -->
-Tableau n° 12 : Subvention pour charges de service public aux ARS
+- **Titre** : Tableau n° 12 : Subvention pour charges de service public aux ARS
 
 | En M€ | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI | 604,3 | 594,8 | 590 | 562,1 | 594,2 | 593,2 |
 | Exécution | 552,9 | 584,1 | 567 | 574,9 | 592,7 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Afin de compenser les surcoûts liés à la crise sanitaire non programmés dans les budgets initiaux, des dotations complémentaires ont été versées aux ARS en 2020 et 2021.
 
@@ -1646,10 +1622,8 @@ Le montant de la subvention s’élèvera à 593,2 M€ en 2022, à un niveau in
 
 ##### 1 - Une augmentation du plafond d’emplois pour faire face à la crise sanitaire
 
-###### Tableau n° 13 : Plafond et schéma d’emplois des ARS
-
 <!-- tableau id=p082-t335 pages=82 -->
-Tableau n° 13 : Plafond et schéma d’emplois des ARS
+- **Titre** : Tableau n° 13 : Plafond et schéma d’emplois des ARS
 
 | En ETPT | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -1660,9 +1634,9 @@ Tableau n° 13 : Plafond et schéma d’emplois des ARS
 | Plafond d'emmplois année n | 8 338 | 8 168 | 8 122 | 8 473 | 8 248 |
 | Exécution | 8 245 | 8 032 | 8 029 | 8 299 |  |
 | Ecart entre plafond d'emplois et exécution (année n) | -93 | -136 | -93 | -174 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 La LFI 2021 a fixé le plafond d’emplois des ARS à 8 289 ETPT, soit une augmentation de 167 ETPT par rapport à 2020 (8 122 ETPT correspondant au maintien du plafond socle de 7 997 ETPT, auxquels il faut ajouter les 125 ETPT de renforts COVID pour les trois derniers mois de 2020).
 
@@ -1784,10 +1758,8 @@ https://www.ccomptes.fr/fr/publications/lallocation-aux-adultes-handicapes-aah
 
 MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 91
 
-#### Annexe n° 2 : : La gestion 2021 des programmes de la mission Solidarité
-
 <!-- tableau id=p091-t195 pages=91 -->
-Annexe n° 2 : : La gestion 2021 des programmes de la mission Solidarité
+- **Titre** : Annexe n° 2 : : La gestion 2021 des programmes de la mission Solidarité
 
 | En M€ | Programme 124 AE CP | Programme 124 AE CP | Programme 137 AE CP | Programme 137 AE CP | Programme 157 AE CP | Programme 157 AE CP | Programme 304 AE CP | Programme 304 AE CP | Programme 371 AE CP | Programme 371 AE CP | Total mission AE CP | Total mission AE CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1809,17 +1781,15 @@ Annexe n° 2 : : La gestion 2021 des programmes de la mission Solidarité
 | Solde des crédits ouverts et annulés (*) (a)+(b)+(c)+(d)+( e) | 1 200,54 | 1 219,68 | 48,87 | 42,58 | 12 834,38 | 12 834,03 | 12 532,03 | 12 531,93 | 3 200,00 | 3 200,00 | 29 815,82 | 29 828,22 |
 | Exécution (crédits consommés) | 1 140,98 | 1 176,46 | 48,52 | 41,91 | 12 832,98 | 12 831,94 | 12 428,40 | 12 425,82 | 3 000,00 | 3 000,00 | 29 450,88 | 29 476,13 |
 | dont rétablissements de crédits | -5,37 | -5,37 |  |  |  |  | -15,87 | -15,87 |  |  | -21,24 | -21,24 |
-<!-- /tableau -->
 
-Sources : LFI, direction des finances, des achats et des services, direction générale de la cohésion sociale, infocentre Chorus. :  Transferts prévisionnels de la mission Solidarité (en ETPT)
+- **Source** : LFI, direction des finances, des achats et des services, direction générale de la cohésion sociale, infocentre Chorus. : Transferts prévisionnels de la mission Solidarité (en ETPT)
+<!-- /tableau -->
 
 <!-- p. 93 -->
 <!-- entete-page: MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 93 -->
 
-#### Annexe n° 3 : : Comparaison entre les prévisions de la CNAF, le PLF, la LFI et les crédits consommés pour les dépenses de prime d’activité et d’AAH (en M€)
-
 <!-- tableau id=p093-t234 pages=93 -->
-Annexe n° 3 : : Comparaison entre les prévisions de la CNAF, le PLF, la LFI et les crédits consommés pour les dépenses de prime d’activité et d’AAH (en M€)
+- **Titre** : Annexe n° 3 : : Comparaison entre les prévisions de la CNAF, le PLF, la LFI et les crédits consommés pour les dépenses de prime d’activité et d’AAH (en M€)
 
 | Prime d'activité (en M€) | Hors frais de gestion | 2021 y cp frais de gestion | 2022 Hors frais de gestion | y cp frais de gestion |
 | --- | --- | --- | --- | --- |
@@ -1861,18 +1831,16 @@ Les estimations CNAF sont calculées hors frais de gestion, les crédits budgét
 | écart estimation CNAF octobre 2021 / exécution 2021 | -6 |  |
 | PLF 2022 |  | 11 783 |
 | LFI 2022 |  | 11 783 |
-<!-- /tableau -->
 
-Sources : Notes de la CNAF, PLF, LFI, LFR et infocentre Chorus
+- **Source** : Notes de la CNAF, PLF, LFI, LFR et infocentre Chorus
+<!-- /tableau -->
 
 <!-- p. 95 -->
 
 MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 95
 
-#### Annexe n° 4 : : Les transferts prévisionnels 2021 de la mission Solidarité
-
 <!-- tableau id=p095-t195 pages=95-96 -->
-Annexe n° 4 :  : Les transferts prévisionnels 2021 de la mission Solidarité
+- **Titre** : Annexe n° 4 :  : Les transferts prévisionnels 2021 de la mission Solidarité
 
 | PAP 2021 | Prog Source / cible | Total | HT2 | T2 | ETPT | Intitulé |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1950,7 +1918,7 @@ Annexe n° 5 : : L’impact de la crise sur les dépenses de la mission Solidari
 <!-- p. 98 -->
 
 <!-- tableau id=p098-t171 pages=98 -->
-98 COUR DES COMPTES
+- **Titre** : 98 COUR DES COMPTES
 
 |  |  | Prise en charge par l'Etat de la part ESAT de la GRTH du |  | 145 M€ ont été décaissés par l'ASP au 31/12/20, le reliquat des bordereaux non reçus et/ou non |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1974,7 +1942,7 @@ Annexe n° 5 : : L’impact de la crise sur les dépenses de la mission Solidari
 <!-- p. 99 -->
 
 <!-- tableau id=p099-t170 pages=99 -->
-MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 99
+- **Titre** : MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 99
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1998,7 +1966,7 @@ MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 99
 <!-- p. 100 -->
 
 <!-- tableau id=p100-t171 pages=100 -->
-100 COUR DES COMPTES
+- **Titre** : 100 COUR DES COMPTES
 
 | Moindres dépenses 2020 et 2021 › N° Progr. | Moindres dépenses 2020 et 2021 › Intitulé de programme | Moindres dépenses 2020 et 2021 › Intitulé de la dépense | Moindres dépenses 2020 et 2021 › Montant de CP 2020 (M€) | Moindres dépenses 2020 et 2021 › Commentaire 2020 | Moindres dépenses 2020 et 2021 › Montant de CP 2021 (M€) | Moindres dépenses 2020 et 2021 › Commentaire 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2022,10 +1990,8 @@ MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 99
 
 MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 101
 
-#### Annexe n° 6 : : Le suivi des recommandations formulées au titre de l’exécution budgétaire 2020
-
 <!-- tableau id=p101-t195 pages=101 -->
-Annexe n° 6 : : Le suivi des recommandations formulées au titre de l’exécution budgétaire 2020
+- **Titre** : Annexe n° 6 : : Le suivi des recommandations formulées au titre de l’exécution budgétaire 2020
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2020 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |
@@ -2035,7 +2001,7 @@ Annexe n° 6 : : Le suivi des recommandations formulées au titre de l’exécut
 <!-- p. 102 -->
 
 <!-- tableau id=p102-t171 pages=102 -->
-102 COUR DES COMPTES
+- **Titre** : 102 COUR DES COMPTES
 
 |  |  | de chiffres puis transmission de la note Danse ; mise en place de temps d’échanges CNAF/DGCS./DB/DGTrésor à chaque exercice de prévision, à l’appui des premiers tableaux : présentation des hypothèses retenues, des modèles de prévision utilisés, des modalités de prise en compte des différents éléments ou évènements propres à chaque prestation ; la CNAF n’est pas en mesure de modifier son modèle de prévision de l’AAH pour y intégrer la distinction entre AAH1 et AAH2 ; une telle évolution nécessiterait de construire deux nouveaux modèles à tester de façon rétrospective. Les capacités en temps/homme de la CNAF ne leur permettent pas d’envisager à court ni même moyen terme un tel chantier. Les montants retenus pour la budgétisation en PLF 2022 des prestations tiennent compte des prévisions réalisées par la CNAF en mai 2021. |  |  |
 | --- | --- | --- | --- | --- |
@@ -2045,7 +2011,7 @@ Annexe n° 6 : : Le suivi des recommandations formulées au titre de l’exécut
 <!-- p. 103 -->
 
 <!-- tableau id=p103-t169 pages=103 -->
-MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 103
+- **Titre** : MISSION SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 103
 
 |  |  | de rappeler que les évaluations des dépenses fiscales ne relèvent pas de la compétence de la DLF, mais avant tout du ministère responsable de programme auxquelles elles sont rattachées avec l’appui de ses corps de contrôle, qui dispose de toutes les données sur les objectifs de politique publique et leur réalisation. En effet, l’évaluation des dispositifs ne saurait se cantonner à la seule restitution de données fiscales, mais requiert d’intégrer d’autres sources et analyses afin d’estimer l’incidence effective de ces mesures sur les publics visés. |  |  |
 | --- | --- | --- | --- | --- |

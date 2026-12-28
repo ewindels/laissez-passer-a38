@@ -203,7 +203,7 @@ Ce résultat d’exécution supérieur à la dotation de 100 M€ accordée en l
 ### DESCRIPTION DES CHARGES
 
 <!-- tableau id=p012-t190 pages=12 -->
-La structure des charges par grandes catégories de dépenses est la suivante :
+- **Titre** : La structure des charges par grandes catégories de dépenses est la suivante :
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -464,10 +464,8 @@ Chapitre I – Membres 2 287 302,02 € Chapitre II – Personnels 5 048 048,27 
 
 ### ANALYSE DES DÉPENSES PAR CHAPITRE
 
-### Chapitre I : Membres
-
 <!-- tableau id=p024-t394 pages=24 -->
-Chapitre I : Membres
+- **Titre** : Chapitre I : Membres
 
 | Chapitre | Dotation | Dépenses |
 | --- | --- | --- |
@@ -476,10 +474,8 @@ Chapitre I : Membres
 
 Les dépenses (traitements + frais de mission) sont inférieures à la prévision budgétaire (-2,31 %).
 
-### Chapitre II : Personnels
-
 <!-- tableau id=p024-t482 pages=24 -->
-Chapitre II : Personnels
+- **Titre** : Chapitre II : Personnels
 
 | Chapitre | Dotation | Dépenses |
 | --- | --- | --- |
@@ -488,10 +484,8 @@ Chapitre II : Personnels
 
 Les dépenses sont supérieures aux prévisions (+3,85 %), ce qui s’explique principalement par le recrutement par anticipation (budgété sur 2017) de deux personnels au service juridique, de l’augmentation de la prise en charge financière de la mise à disposition d’un administrateur de l’Assemblée nationale. De même, les dépenses concernant les allocations de retour à l’emploi ont été supérieures à la dotation.
 
-### Chapitre III : Fonctionnement
-
 <!-- tableau id=p024-t606 pages=24 -->
-Chapitre III : Fonctionnement
+- **Titre** : Chapitre III : Fonctionnement
 
 | Chapitre | Dotation | Dépenses |
 | --- | --- | --- |
@@ -500,10 +494,8 @@ Chapitre III : Fonctionnement
 
 Les dépenses sont inférieures à la dotation (-1,99 %) du fait de la baisse des dépenses de téléphonie fixe et internet dû aux nouveaux contrats passés dans le cadre de marchés publics et des frais de maintenance de matériel informatique dû au renouvellement des matériels ainsi que des contrats revus à la baisse. Par ailleurs, le poste des produits alimentaires a été sous budgétisé et fait apparaître un déficit alors qu’à l’inverse, les crédits de réception ont été sous utilisés.
 
-### Chapitre IV : Investissement
-
 <!-- tableau id=p024-t743 pages=24 -->
-Chapitre IV : Investissement
+- **Titre** : Chapitre IV : Investissement
 
 | Action | Dotation | Dépenses |
 | --- | --- | --- |
@@ -515,10 +507,8 @@ Chapitre IV : Investissement
 
 Lors de l’élaboration du budget, il a été prévu de financer une partie des travaux de rénovation et de restauration du bâtiment par le fonds de roulement. Ceci explique que le montant des dépenses soit supérieur à la dotation (+53,19 %). Cette année a vu principalement la restauration des bureaux du 2 e étage et la fin des travaux du local mis à disposition du CMN.
 
-### Chapitre V : Budget annexe
-
 <!-- tableau id=p025-t206 pages=25 -->
-Chapitre V : Budget annexe
+- **Titre** : Chapitre V : Budget annexe
 
 | Action | Dotation | Dépenses |
 | --- | --- | --- |
@@ -531,10 +521,8 @@ Les dépenses ont concerné la préparation, sur le deuxième semestre, de l’�
 
 Le solde budgétaire de 2016 est déficitaire de -748 345,16 € du fait, pour l’essentiel, de la réalisation des travaux de restauration des bureaux du 2e étage qui ont été financés hors budget sur le fonds de roulement.
 
-### DÉPENSES 2016 – RÉPARTITION PAR CHAPITRE
-
 <!-- tableau id=p025-t398 pages=25 -->
-DÉPENSES 2016 – RÉPARTITION PAR CHAPITRE
+- **Titre** : DÉPENSES 2016 – RÉPARTITION PAR CHAPITRE
 
 | Chapitre | Dotation | Dépense | Solde |
 | --- | --- | --- | --- |
@@ -628,10 +616,8 @@ Les économies réalisées (déduction faite du rappel de charges) s’élèvent
 
 Un reversement total de 120 115,85 € sera effectué début avril.
 
-### Frais de fonctionnement et de justice arrêtés au 31 décembre 2016
-
 <!-- tableau id=p029-t244 pages=29 -->
-Frais de fonctionnement et de justice arrêtés au 31 décembre 2016
+- **Titre** : Frais de fonctionnement et de justice arrêtés au 31 décembre 2016
 
 | RUBRIQUES | DEPENSES |
 | --- | --- |

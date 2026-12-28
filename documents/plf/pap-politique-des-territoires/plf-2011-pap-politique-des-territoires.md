@@ -35,7 +35,6 @@ errata: []
 # POLITIQUE DES TERRITOIRES
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -154,10 +153,8 @@ Par ailleurs, la prime d’aménagement du territoire (PAT) constitue le princip
 <!-- p. 11 -->
 <!-- entete-page: PLF 2011 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Politique des territoires 11 -->
 
-### ÉVOLUTION DES CRÉDITS POUR 2011-2013
-
 <!-- tableau id=p011-t137 pages=11 -->
-ÉVOLUTION DES CRÉDITS POUR 2011-2013
+- **Titre** : ÉVOLUTION DES CRÉDITS POUR 2011-2013
 
 | Numéro et intitulé du programme | + | PLF 2011 › AE | PLF 2011 › CP | 2012 › AE | 2012 › CP | 2013 › AE | 2013 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -347,10 +344,8 @@ L’attention portée aux problématiques de dimension interrégionale demeure l
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p021-t254 pages=21 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -360,10 +355,8 @@ L’attention portée aux problématiques de dimension interrégionale demeure l
 | Total |  | 10 271 974 | 23 859 920 | 274 495 833 | 308 627 727 | 460 000 |
 <!-- /tableau -->
 
-### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p021-t413 pages=21 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -378,10 +371,8 @@ L’attention portée aux problématiques de dimension interrégionale demeure l
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p022-t255 pages=22 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -391,10 +382,8 @@ L’attention portée aux problématiques de dimension interrégionale demeure l
 | Total |  | 10 000 482 | 18 991 645 | 314 401 356 | 343 393 483 | 1 240 000 |
 <!-- /tableau -->
 
-### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p022-t413 pages=22 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -407,10 +396,8 @@ L’attention portée aux problématiques de dimension interrégionale demeure l
 <!-- p. 23 -->
 <!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 Impulsion et coordination de la politique d’aménagement du territoire 23 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p023-t237 pages=23 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Demandées pour 2011 | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Demandés pour 2011 |
 | --- | --- | --- | --- | --- |
@@ -440,10 +427,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2011 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2011. L'impact des dispositions fiscales de ce dernier sur les recettes 2011 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (19)
-
-<!-- tableau id=p024-t342 pages=24-26 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (19)
+<!-- tableau id=p024-t342 pages=24-26 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (19)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2009 | Chiffrage › pour 2010 | Chiffrage › pour 2011 |
 | --- | --- | --- | --- | --- |
@@ -556,10 +542,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (19)
 <!-- p. 27 -->
 <!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 112 Impulsion et coordination de la politique d’aménagement du territoire 27 -->
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT (11)
-
-<!-- tableau id=p027-t137 pages=27-28 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (11)
+<!-- tableau id=p027-t137 pages=27-28 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (11)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | + | Chiffrage › pour 2009 | Chiffrage › pour 2010 | Chiffrage › pour 2011 |
 | --- | --- | --- | --- | --- |
@@ -618,10 +603,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- p. 28 -->
 <!-- entete-page: 28 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p028-t411 pages=28 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p028-t411 pages=28 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2009 | Chiffrage › pour 2010 | Chiffrage › pour 2011 |
 | --- | --- | --- | --- | --- |
@@ -639,10 +623,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p029-t236 pages=29 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -761,7 +743,7 @@ Cet objectif correspond à la politique mise en œuvre par la DATAR pour accroî
 ### INDICATEUR 1.1 : Taux de réalisation des objectifs de création d’emplois effectivement créés par les bénéficiaires de la PAT
 
 <!-- tableau id=p035-t418 pages=35 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -775,7 +757,7 @@ Source de données : Constatation et certification par les services instructeurs
 ### INDICATEUR 1.2 : Pourcentage des dossiers de demande PAT pour lesquels le délai d’instruction est inférieur à 90 jours
 
 <!-- tableau id=p035-t696 pages=35 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -794,7 +776,7 @@ Explications sur la construction : Pour chaque dossier, mesure du délai (en jou
 ### INDICATEUR 1.3 : Taux de projets d’investissement internationaux aboutis par une contribution significative de l’AFII rapporté aux ETP de l’AFII
 
 <!-- tableau id=p036-t247 pages=36 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -828,7 +810,7 @@ Le second indicateur vise à mettre en évidence la pertinence des zones priorit
 ### INDICATEUR 2.1 : Taux d’emplois directs créés dans les contrats de redynamisation des sites de défense (CRSD et PLR)
 
 <!-- tableau id=p036-t725 pages=36 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -845,7 +827,7 @@ Source des données : Agence de services et paiements (ASP) Explications sur la 
 ### INDICATEUR 2.2 : Ecart du taux de création d’entreprises dans les zones prioritaires d’aménagement du territoire par rapport à la moyenne nationale
 
 <!-- tableau id=p037-t371 pages=37 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -859,7 +841,7 @@ Source des données : INSEE Explications sur la construction : Ecart entre le ta
 ### INDICATEUR 2.3 : Nombre d’emplois directs créés et maintenus chez les maîtres d’ouvrage d’un pôle d’excellence rurale (PER)
 
 <!-- tableau id=p037-t665 pages=37 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -886,7 +868,7 @@ L’indicateur n°2 tend à mesurer la fréquentation de l’observatoire des te
 ### INDICATEUR 3.1 : Taux de suivi dans PRESAGE des crédits d’Etat engagés au titre des CPER
 
 <!-- tableau id=p038-t363 pages=38 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -908,7 +890,7 @@ L’indicateur est limité aux crédits d’État, le suivi des crédits des ré
 ### INDICATEUR 3.2 : Nombre de cartes visualisées et de fichiers de données téléchargés à partir du site de l’observatoire des territoires
 
 <!-- tableau id=p038-t560 pages=38 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -930,10 +912,8 @@ Lecture et pertinence : L’indicateur proposé permet de mesurer, à partir des
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p039-t221 pages=39 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -943,10 +923,8 @@ Lecture et pertinence : L’indicateur proposé permet de mesurer, à partir des
 | Total |  | 10 271 974 | 298 355 753 | 308 627 727 | 10 271 974 | 282 507 837 | 292 779 811 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p039-t400 pages=39 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2010 | Emplois (ETPT) › Demandés pour 2011 | Emplois (ETPT) › Variation 2011/ 2010 | Crédits › Demandés pour 2011 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
@@ -965,10 +943,9 @@ DÉPENSES DE PERSONNEL
 | Prestations sociales et allocations diverses | 127 932 |
 <!-- /tableau -->
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p039-t654 pages=39 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p039-t654 pages=39 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emploi | Entrées prévues | dont primo-recrutements | Sorties prévues | dont départs en retraite | dont autres départs définitifs | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1001,10 +978,8 @@ Transfert entre programmes 1 emplois (-1ETPT) est transféré au programme 129 �
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p040-t476 pages=40 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | ETPT |
 | --- | --- |
@@ -1016,10 +991,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 | Total | 146 |
 <!-- /tableau -->
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p040-t624 pages=40 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -1032,10 +1005,8 @@ Le programme « Impulsion et coordination de la politique d’aménagement du te
 <!-- p. 41 -->
 <!-- entete-page: PLF 2011 Impulsion et coordination de la politique d’aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 41 -->
 
-### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p041-t150 pages=41 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement |
 | --- | --- | --- | --- |
@@ -1049,10 +1020,8 @@ INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 En plus de ces activités, le Service des Ressources Humaines s’occupe du reclassement et de la recherche de nouveaux postes pour les agents en fin de contrat et en fin de détachement.
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p041-t343 pages=41 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 |  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
@@ -1087,10 +1056,8 @@ Le GVT positif est estimé à 4%, ce qui représente une progression de la masse
 <!-- p. 42 -->
 <!-- entete-page: 42 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p042-t150 pages=42 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2010 | PLF 2011 |
 | --- | --- | --- |
@@ -1104,10 +1071,8 @@ COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 Le montant de la contribution employeur à la Caisse nationale d’allocations familiales (CNAF) pour les personnels titulaires et non titulaires du ministère (taux de 5,4 %) est de 281 281 €. Le montant de la cotisation employeur au Fonds national d’aide au logement est de 24 969 €.
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p042-t342 pages=42 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision |
 | --- | --- | --- |
@@ -1121,10 +1086,8 @@ PRESTATIONS SOCIALES
 | Total |  | 127 932 |
 <!-- /tableau -->
 
-### ACTION SOCIALE
-
 <!-- tableau id=p042-t515 pages=42 -->
-ACTION SOCIALE
+- **Titre** : ACTION SOCIALE
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -1147,7 +1110,7 @@ Hormis la subvention pour la restauration collective, la DATAR relève des servi
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p043-t195 pages=43 -->
-Crédits de paiement de la génération CPER 2000-2006
+- **Titre** : Crédits de paiement de la génération CPER 2000-2006
 
 | Action | CP demandés pour 2011 | CP sur engagements à couvrir après 2011 |
 | --- | --- | --- |
@@ -1157,7 +1120,7 @@ Crédits de paiement de la génération CPER 2000-2006
 <!-- /tableau -->
 
 <!-- tableau id=p043-t298 pages=43 -->
-Génération CPER 2007-2013
+- **Titre** : Génération CPER 2007-2013
 
 | Action | CPER 2007-2013 (rappel du montant initial) | AE engagées au 31/12/2010 | CP réalisés au 31/12/2010 | AE demandées pour 2011 | CP demandés pour 2011 | CP sur engage-ments à couvrir après 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1167,7 +1130,7 @@ Génération CPER 2007-2013
 <!-- /tableau -->
 
 <!-- tableau id=p043-t410 pages=43 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | CP demandés pour 2011 | CP sur engagements à couvrir après 2011 |  |
 | --- | --- | --- |
@@ -1181,10 +1144,8 @@ Les engagements du Gouvernement : Sont regroupés sous cette rubrique tous les e
 <!-- p. 44 -->
 <!-- entete-page: 44 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p044-t173 pages=44 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -1210,9 +1171,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 190 551 763 |
 | Estimation du montant maximal de CP nécessaires après 2013 pour couvrir les engagements non couverts au 31/12/2011 *** | (11) = (8) - (9) - (10) | 197 880 678 |
 | + |  | 197 880 678 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Le solde des engagements sur les années antérieures a été en constante diminution sur les 3 exercices précédents. Il sera de nouveau en progression en 2011 du fait des nouvelles politiques (PER…) (décalage AE/CP). Ainsi le montant des CP inscrits en PLF 2011 est inférieur au montant des AE.
 
@@ -1221,10 +1182,8 @@ N.B. : les montants en italiques correspondent aux montants hors T2.
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Attractivité économique et compétitivité des territoires
-
 <!-- tableau id=p045-t207 pages=45 -->
-ACTION n° 01 : Attractivité économique et compétitivité des territoires
+- **Titre** : ACTION n° 01 : Attractivité économique et compétitivité des territoires
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1234,10 +1193,8 @@ ACTION n° 01 : Attractivité économique et compétitivité des territoires
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p045-t346 pages=45 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1266,10 +1223,8 @@ La Société du Grand Paris est un établissement public de l’État à caract�
 <!-- p. 46 -->
 <!-- entete-page: 46 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p046-t192 pages=46 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1304,7 +1259,7 @@ Les crédits d’intervention de cette action couvrent :
 <!-- entete-page: PLF 2011 Impulsion et coordination de la politique d’aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 47 -->
 
 <!-- tableau id=p047-t154 pages=47 -->
-La durée de vie moyenne d’un projet est actuellement d’environ 6 à 7 ans ce qui explique l’étalement de la couverture des engagements antérieurs.
+- **Titre** : La durée de vie moyenne d’un projet est actuellement d’environ 6 à 7 ans ce qui explique l’étalement de la couverture des engagements antérieurs.
 
 | Prime d’aménagement du territoire | Titre 6 - catégorie 2 |
 | --- | --- |
@@ -1350,10 +1305,8 @@ Partenaires DATAR: Les crédits nécessaires pour assurer le soutien aux agences
 | Crédits de paiement à ouvrir après 2011 | 0 |
 <!-- /tableau -->
 
-### ACTION n° 02 : Développement solidaire et équilibré des territoires
-
 <!-- tableau id=p048-t465 pages=48 -->
-ACTION n° 02 : Développement solidaire et équilibré des territoires
+- **Titre** : ACTION n° 02 : Développement solidaire et équilibré des territoires
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1363,10 +1316,8 @@ ACTION n° 02 : Développement solidaire et équilibré des territoires
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p048-t604 pages=48 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1431,10 +1382,8 @@ Partenaires DATAR : Le soutien financier est prévu à hauteur de 1,2 M€ en AE
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p050-t550 pages=50 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1460,10 +1409,8 @@ Les crédits de fonctionnement de cette action comprennent également les crédi
 
 Les dépenses d’investissement correspondent aux quelques dépenses de fonctionnement qui atteignent le seuil prévu pour une intégration dans la comptabilité en tant qu’investissement de l’État. Il s’agit notamment des acquisitions effectuées par lots (informatique en particulier). Elles seront imputées d’un point de vue comptable en gestion.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p051-t401 pages=51 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1477,10 +1424,8 @@ Assistance technique des programmes européens : Les crédits nécessaires pour 
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p052-t221 pages=52 -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2010 › Autorisations d’engagement | LFI 2010 › Crédits de paiement | PLF 2011 › Autorisations d’engagement | PLF 2011 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1492,10 +1437,8 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p052-t423 pages=52 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT rémunérés par ce programme | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › contrats | Prévision 2011 › ETPT rémunérés par ce programme | Prévision 2011 › ETP rémunérés par les opérateurs › sous | Prévision 2011 › ETP rémunérés par les opérateurs › hors | Prévision 2011 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1509,10 +1452,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 
 (3)  La prévision actualisée 2010 correspond soit à la LFI 2010, soit au dernier état du tableau des emplois voté par le conseil d’administration.
 
-### EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
-
 <!-- tableau id=p052-t586 pages=52 -->
-EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
+- **Titre** : EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
 | Intitulé de l’opérateur programme chef de file | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs (3) › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs (3) › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs (3) › contrats | Prévision actualisée 2010 (4) › ETPT rémunérés par ce programme | Prévision actualisée 2010 (4) › ETP rémunérés par les opérateurs (3) › sous | Prévision actualisée 2010 (4) › ETP rémunérés par les opérateurs (3) › hors | Prévision actualisée 2010 (4) › ETP rémunérés par les opérateurs (3) › contrats | Prévision 2011 › ETPT rémunérés par ce programme | Prévision 2011 › ETP rémunérés par les opérateurs (3) › sous | Prévision 2011 › ETP rémunérés par les opérateurs (3) › hors | Prévision 2011 › ETP rémunérés par les opérateurs (3) › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1533,10 +1474,9 @@ EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
 L’AFII est un EPIC créé par la loi sur les nouvelles régulations économiques promulguée le 15 mai 2001 et placé sous la double tutelle des ministres chargés de l’Economie et de l’Aménagement du territoire. La mission de l’AFII consiste à prospecter les investisseurs à l’étranger et à les accompagner en France, avec l’aide de ses partenaires territoriaux, mais aussi à valoriser l’image économique de la France à l’étranger. Elle coordonne, à cette fin, l’action de l’État, des collectivités territoriales et agences locales de développement, des prestataires de services et des entreprises. L’AFII propose par ailleurs au Gouvernement des mesures pour renforcer l’attractivité du pays. Le contrat d’objectifs et de moyens signé en octobre 2008 et la lettre de mission adressée par les ministres de tutelle, le 18 juin 2009, au Président de l’AFII orientent la stratégie de l’agence pour la période 2009-2011 avec deux objectifs principaux : développer l’implantation en France d’investissements internationaux pour lesquels, au moment de leur détection par l’AFII, la France n’est qu’une option parmi d’autres en Europe, et améliorer l’image économique de la France à l’étranger. La priorité est donnée au développement sur le territoire français de projets à haute valeur ajoutée et à fort contenu d’innovation, notamment dans le domaine du développement durable, à la croissance des pôles de compétitivité et aux mutations économiques. La prospection des fonds souverains et de la finance islamique est accentuée et une campagne de promotion plus active est menée à l’étranger en direction des investisseurs et des relais d’opinion et d’élargir son réseau de correspondants à l’étranger. L’AFII est rattachée à titre d’opérateur principal aux programmes « Développement des entreprises et de l’emploi » et « Politique des territoires ». La subvention du MEIE à l’AFII est inscrite dans le programme 134, action n°7 « Développement international et compétitivité des territoires » du programme « Développement des entreprises et de l’emploi » dans le PLF 2011 pour 15,3 M€. Le MERAT verse également une subvention à l’AFII dans le cadre du programme 112 « Politique des territoires » de 7,4M€ pour 2011. L’indicateur de performance qui concerne l’agence, « Nombre de projets d’investissement internationaux aboutis par une contribution significative de l’AFII rapporté aux ETP de l’AFII » est associé au programme 112 (indicateur 1.3).
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p053-t594 pages=53 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p053-t594 pages=53 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2009 › Autorisations d’engagement | Exécution 2009 › Crédits de paiement | LFI 2010 › Autorisations d’engagement | LFI 2010 › Crédits de paiement | PLF 2011 › Autorisations d’engagement | PLF 2011 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1551,10 +1491,8 @@ FINANCEMENT DE L’ÉTAT
 <!-- p. 54 -->
 <!-- entete-page: 54 Impulsion et coordination de la politique d’aménagement du territoire Programme n° 112 OPÉRATEURS PLF 2011 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p054-t137 pages=54 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2009 (1) | Prévision actualisée 2010 (2) | Prévision 2011 |
 | --- | --- | --- | --- |
@@ -1566,10 +1504,9 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 La Société du Grand Paris est un établissement public de l'État, à caractère industriel et commercial, créé par l’article 7 de la loi n°2010-597 du 3 juin 2010 relative au Grand Paris. Elle a, selon les termes de la loi, pour « mission principale de concevoir et d'élaborer le schéma d'ensemble et les projets d'infrastructures composant le réseau de transport public du Grand Paris et d'en assurer la réalisation » ; celle-ci comprend notamment la construction des lignes, la construction et l'aménagement des gares, l'acquisition des matériels roulants. L’établissement public a pour objectif d’assurer la mise en œuvre des nouvelles grandes infrastructures de transport prévues par l’État, en particulier un réseau de métro automatique de 130 kilomètres, reliant notamment les aéroports de Roissy Charles-de-Gaulle, d’Orly et du Bourget, en passant par la Défense, le plateau de Saclay ou le centre de Paris, connu sous le nom de Réseau de transport public du Grand Paris. Elle a en outre pour mission de gérer l’aménagement dans les zones de préemption autour des futures stations du réseau et dans les zones prévues, le cas échéant, par les contrats de développement territorial au sens de l’article 21 de la loi relative au Grand Paris. La société est dotée d’un conseil de surveillance, pour lequel l’État a nommé des membres par décret le 8 juillet 2010. Le conseil est composé de onze représentants de l’État, du président du conseil régional d’Île-de-France et des présidents des conseils généraux des huit départements franciliens plus 1 maire ou président d’EPCI. Elle assiste le préfet de la région Île-de-France pour la préparation des contrats de développement territorial et elle dispose de la qualité juridique de maître d’ouvrage des travaux.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p054-t571 pages=54 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p054-t571 pages=54 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2009 › Autorisations d’engagement | Exécution 2009 › Crédits de paiement | LFI 2010 › Autorisations d’engagement | LFI 2010 › Crédits de paiement | PLF 2011 › Autorisations d’engagement | PLF 2011 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1584,7 +1521,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET PRÉVISIONNEL 2010 DE L’OPÉRATEUR
 
 <!-- tableau id=p055-t155 pages=55 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2009 | Budget prévisionnel 2010 | Recettes | Exécution 2009 | Budget prévisionnel 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -1599,7 +1536,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p055-t332 pages=55 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2009 | Budget prévisionnel 2010 | Ressources | Exécution 2009 | Budget prévisionnel 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -1611,10 +1548,8 @@ Tableau de financement abrégé (en milliers d’euros)
 | Apport au fonds de roulement |  | 55 500 | Prélèvement sur le fonds de roulement |  |  |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p055-t490 pages=55 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2009 (1) | Prévision actualisée 2010 (2) | Prévision 2011 |
 | --- | --- | --- | --- |
@@ -1675,10 +1610,8 @@ Instruments de pilotage et d’étude
 
 Instruments de pilotage et d’étude
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p056-t611 pages=56 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -1774,10 +1707,8 @@ OBJECTIF 2 Accélérer la mise en oeuvre des projets d’équipement et de servi
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p062-t254 pages=62 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1788,10 +1719,8 @@ OBJECTIF 2 Accélérer la mise en oeuvre des projets d’équipement et de servi
 | Total |  | 2 409 000 | 271 000 | 45 001 478 | 47 681 478 | 25 000 000 |
 <!-- /tableau -->
 
-### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p062-t442 pages=62 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1807,10 +1736,8 @@ OBJECTIF 2 Accélérer la mise en oeuvre des projets d’équipement et de servi
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p063-t255 pages=63 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1821,10 +1748,8 @@ OBJECTIF 2 Accélérer la mise en oeuvre des projets d’équipement et de servi
 | Total |  | 1 497 000 | 20 000 | 37 464 478 | 38 981 478 | 21 000 000 |
 <!-- /tableau -->
 
-### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p063-t442 pages=63 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1838,10 +1763,8 @@ OBJECTIF 2 Accélérer la mise en oeuvre des projets d’équipement et de servi
 <!-- p. 64 -->
 <!-- entete-page: 64 Interventions territoriales de l’État Programme n° 162 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p064-t237 pages=64 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Demandées pour 2011 | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Demandés pour 2011 |
 | --- | --- | --- | --- | --- |
@@ -1864,10 +1787,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p065-t236 pages=65 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2042,7 +1963,7 @@ L’objectif général de reconquête de la qualité de l'eau en Bretagne se dou
 ### INDICATEUR 1.1 : Pourcentage de stations de mesure dépassant la limite de 50 mg/l en nitrates
 
 <!-- tableau id=p072-t440 pages=72 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2056,7 +1977,7 @@ Mode de calcul : Numérateur : nombre de stations de mesure dont la concentratio
 ### INDICATEUR 1.2 : Pourcentage de conformité des prises d’eau concernées par le contentieux européen
 
 <!-- tableau id=p072-t602 pages=72 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2077,7 +1998,7 @@ Dans le cadre de la loi du 22 janvier 2002, le programme exceptionnel d’invest
 ### INDICATEUR 2.1 : Evolution des délais de réalisation des projets
 
 <!-- tableau id=p073-t501 pages=73 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2099,7 +2020,7 @@ L'objectif principal de l’action est de favoriser une agriculture conforme aux
 ### INDICATEUR 3.1 : Surface des prairies dans la zone du marais poitevin
 
 <!-- tableau id=p074-t439 pages=74 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2127,7 +2048,7 @@ Guadeloupe et en Martinique. Ces deux derniers indicateurs sont actuellement en 
 ### INDICATEUR 4.1 : Réaliser le programme de santé concernant les jardins familiaux
 
 <!-- tableau id=p075-t367 pages=75 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2152,10 +2073,8 @@ Les données de base pour établir ces taux sont les suivantes : Sous-indicateur
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p076-t221 pages=76 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2178,7 +2097,7 @@ Certaines enveloppes de crédits étant elles-mêmes déléguées par le PITE à
 <!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 77 -->
 
 <!-- tableau id=p077-t114 pages=77 -->
-1ère partie : suivi de la génération de CPER 2000-2006
+- **Titre** : 1ère partie : suivi de la génération de CPER 2000-2006
 
 | Programme * | Programmation CPER 2000-2006 initiale | Total AE engagées à fin 2009 › AE engagées | Total des CP mandatés à fin 2009 › CP mandatés | Prévision d'exécution 2010 › CP mandatés | Ouvertures envisagées en 2011 › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -2186,11 +2105,11 @@ Certaines enveloppes de crédits étant elles-mêmes déléguées par le PITE à
 | Axe 1 : PMPOA | 9.787.200 | 8.468.353 | 4.232.040 | 2.000.000 | 2.236.313 |
 | TOTAL | 9.787.200 | 8.468.353 | 4.232.040 | 2.000.000 | 2.236.313 |
 
-* ventilation par action ou par axe (préciser les financements par fonds de concours ou par opérateurs)
+- **Note** : * ventilation par action ou par axe (préciser les financements par fonds de concours ou par opérateurs)
 <!-- /tableau -->
 
 <!-- tableau id=p077-t210 pages=77 -->
-2ème partie : suivi de la génération de CPER 2007-2013
+- **Titre** : 2ème partie : suivi de la génération de CPER 2007-2013
 
 | Programme * | Programmation CPER 2007-2013 initiale | Exécution 2009 › AE déléguées | Exécution 2009 › AE engagées | Exécution 2009 › CP mandatés | Prévision d'exécution 2010 › AE engagées | Prévision d'exécution 2010 › CP mandatés | Ouvertures envisagées en 2011 › AE | Ouvertures envisagées en 2011 › CP | Ouvertures envisagées en 2012 › AE | Ouvertures envisagées en 2012 › CP | Ouvertures envisagées en 2013 › AE | Ouvertures envisagées en 2013 › CP | Restant à couvrir en CP après 2013 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2199,7 +2118,7 @@ Certaines enveloppes de crédits étant elles-mêmes déléguées par le PITE à
 | Axe 1 : MAE | 10.000.000 | 3.320.000 | 3.168.296 | 376.038 | 1.670.000 | 1.058.780 | 1.670.000 | 1.218.160 | 1.670.000 | 1.552.160 | 1.670.000 | 1.659.915 | 3.757.000 |
 | TOTAL | 15.000.000 | 8.320.000 | 7.501.801 | 1.681.434 | 1.670.000 | 2.558.780 | 1.670.000 | 2.746.269 | 1.670.000 | 1.552.160 | 1.670.000 | 1.659.915 | 3.757.000 |
 
-* ventilation par action ou par axe (préciser les financements par fonds de concours ou par opérateurs)
+- **Note** : * ventilation par action ou par axe (préciser les financements par fonds de concours ou par opérateurs)
 <!-- /tableau -->
 
 ### Action 6
@@ -2209,10 +2128,8 @@ Certaines opérations du PITE sont effectuées dans le cadre des CPER, pour le c
 <!-- p. 78 -->
 <!-- entete-page: 78 Interventions territoriales de l’État Programme n° 162 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p078-t173 pages=78 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -2238,9 +2155,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 24 235 309 |
 | Estimation du montant maximal de CP nécessaires après 2013 pour couvrir les engagements non couverts au 31/12/2011 *** | (11) = (8) - (9) - (10) | 23 643 121 |
 | + |  | 23 643 121 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. On peut souligner le poids très important de l’Agence de Financement des Infrastructures de Transport de France (AFITF) dans les engagements sur années antérieures non couverts par des paiements au 31 décembre 2009. D’après le responsable de budget opérationnel de programme chargé de l’action 4, sur les 226 M€ de restes à payer constatés au 31 décembre 2009, une part importante (155 M€) sera prise en charge par l’AFITF. En écartant ces engagements à couvrir par l’AFITF, les restes à payer sur le PITE sont donc en réalité de 71,4 M€.
 
@@ -2260,10 +2177,8 @@ Ainsi, le chiffre de la case 8 est net des engagements propres à l’AFITF rest
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 02 : Eau - Agriculture en Bretagne
-
 <!-- tableau id=p080-t207 pages=80 -->
-ACTION n° 02 : Eau - Agriculture en Bretagne
+- **Titre** : ACTION n° 02 : Eau - Agriculture en Bretagne
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2273,10 +2188,8 @@ ACTION n° 02 : Eau - Agriculture en Bretagne
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p080-t346 pages=80 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2304,10 +2217,8 @@ Les crédits de fonctionnement courant de cette action visent à donner aux serv
 
 L’axe 5 spécifique au plan algues vertes héberge également des crédits de fonctionnement : 550 000 € en AE et CP sont prévus pour financer les prélèvements et analyses de reliquats d’azote dans le réseau de fermes expérimentales et dans les exploitations des bassins versants concernés par le plan (plus de 3000 analyses prévues).
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p081-t382 pages=81 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2316,10 +2227,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Les crédits d’équipement de cette action (20 000 € en AE=CP) couvrent l’acquisition de matériel (notamment pour la réalisation d’analyses) pour les services en charge de la police de l’eau.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p081-t506 pages=81 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2354,10 +2263,8 @@ Un appel à projets a été lancé en 2010 pour définir les évolutions des sys
 <!-- p. 83 -->
 <!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 162 Interventions territoriales de l’État 83 -->
 
-### ACTION n° 04 : Programme exceptionnel d’investissements en faveur de la Corse
-
 <!-- tableau id=p083-t151 pages=83 -->
-ACTION n° 04 : Programme exceptionnel d’investissements en faveur de la Corse
+- **Titre** : ACTION n° 04 : Programme exceptionnel d’investissements en faveur de la Corse
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2367,10 +2274,8 @@ ACTION n° 04 : Programme exceptionnel d’investissements en faveur de la Corse
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p083-t290 pages=83 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2405,10 +2310,8 @@ Axe 3 – Résorber le déficit en services collectifs : 11,43 M€ en AE et 9,9
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p084-t667 pages=84 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2451,10 +2354,8 @@ Pour cet axe, sont prévus des crédits d’intervention dont le montant s’él
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p086-t481 pages=86 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2482,10 +2383,8 @@ Dans le cadre de la programmation du plan chlordécone II prévue sur 2011-2013,
 
 - une augmentation du nombre de prélèvements réalisés. Les analyses réalisées attestent de l’efficacité des mesures de prévention en agriculture et aquaculture, mais ont permis également de déceler les faiblesses du dispositif et de définir les zones de risque, notamment pour la production halieutique. Près de 3000 contrôles sont prévus en 2011, de façon ciblée sur des produits d’origine végétale et animale, au stade de la production et de la mise sur le marché. Au stade de la production, les résultats de ces analyses doivent permettre d’effectuer un retrait des lots non conformes, et de prendre des mesures de prévention. Au stade de la mise sur le marché, ces analyses doivent permettre, notamment pour les denrées d’origine terrestre, en cas de dépassement des limites autorisées, l’élaboration d’un dossier contentieux, d’un rappel de la réglementation, ou d’un procès-verbal de délit et de financer les contrôles des filières (plan de contrôle à vocation répressive) ; lorsque ces dépassements concernent la production halieutique, ils conduiront à s’interroger sur leur origine, la pertinence des mesures de prévention mises en œuvre ainsi que leur respect par les producteurs.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p087-t440 pages=87 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2494,10 +2393,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Les crédits d’investissement de cette action (251 000 € en AE=CP) couvrent l’acquisition de matériel pour la réalisation des analyses de végétaux par le laboratoire du ministère de l’économie, de l’industrie et de l’emploi de Jarry.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p087-t577 pages=87 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |

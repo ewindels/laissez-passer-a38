@@ -36,10 +36,8 @@ errata: []
 
 ###### Programme 731 – Opérations en capital intéressant les participations financières de l’État
 
-###### Programme 732 – Désendettement de l’État et d’établissements publics de l’État
-
 <!-- tableau id=p002-t312 pages=2 -->
-Programme  732 – Désendettement de l’État et d’établissements publics de l’État
+- **Titre** : Programme  732 – Désendettement de l’État et d’établissements publics de l’État
 
 | En M€ | En M€ |
 | --- | --- |
@@ -216,10 +214,8 @@ La loi n°2014-872 du 4 août 2014 portant réforme ferroviaire a par ailleurs p
 
 Le budget 2015 du CAS PFE a été construit de manière totalement conventionnelle en raison des incertitudes pesant sur le montant des produits de cession. Les mouvements budgétaires opérés en loi de finances n’ont par ailleurs concerné que la répartition des crédits entre les programmes 731 et 732 du CAS.
 
-###### Tableau n° 1 : Prévision de recettes et de crédits en 2015 (en €)
-
 <!-- tableau id=p012-t382 pages=12 -->
-Tableau n° 1 :  Prévision de recettes et de crédits en 2015 (en €)
+- **Titre** : Tableau n° 1 :  Prévision de recettes et de crédits en 2015 (en €)
 
 | Crédits reportés Prévision de Programme/Action en 2015 recettes LFI 2015 |  | Crédits reportés Prévision de Programme/Action en 2015 recettes LFI 2015 | Recettes nouvelles non inscrites en LFR 2015 | Prévision de Prévision de Prévision de dépenses prévision de dépenses LFI dépenses recettes totales révisées en LFR 2015 2015 totales |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -228,9 +224,9 @@ Tableau n° 1 :  Prévision de recettes et de crédits en 2015 (en €)
 | d'établissements publics de l'Etat |  |  |  |  | 4 000 000 000 | 2 000 000 000 |  |
 | dont versement du budget général |  | - | 804 250 000 | - |  |  |  |
 | dont cessions et remboursements |  | 5 000 000 000 | - | 5 000 000 000 |  |  |  |
-<!-- /tableau -->
 
-Source : APE (retraité Cour des comptes)
+- **Source** : APE (retraité Cour des comptes)
+<!-- /tableau -->
 
 En recettes, le montant inscrit en LFI de 5 Md€ se composait uniquement de produits de cession et remboursement. Ce montant est en baisse de 49,5 % par rapport à la programmation 2014 (10,1 Md€). Ce montant prévisionnel, purement conventionnel, est demeuré inchangé tout au long de l’exercice, sans tenir compte des versements effectués en cours d’exercice depuis le budget général, pour un montant total de 804,2 M€ (voir point 2.1.2).
 
@@ -316,10 +312,8 @@ Ces outils induisent toutefois la possibilité de contourner le cadre de gestion
 
 ## 2 Une exécution marquée par des recettes et dépenses équilibrées et un effort de désendettement en recul
 
-###### Tableau n° 2 : Exécution et solde du CAS PFE de 2010 à 2015
-
 <!-- tableau id=p018-t263 pages=18 -->
-Tableau n° 2 : Exécution et solde du CAS PFE de 2010 à 2015
+- **Titre** : Tableau n° 2 : Exécution et solde du CAS PFE de 2010 à 2015
 
 | (En M€) | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -328,16 +322,14 @@ Tableau n° 2 : Exécution et solde du CAS PFE de 2010 à 2015
 | Crédits consommés | 6 710 | 716 | 10 223 | 9 871 | 7 286 | 3 419 |
 | Solde de l’exercice | -3 727 | -82 | -494 | 1 220 | -418 | 30 |
 | Solde cumulé | 2 143 | 2 061 | 1 567 | 2 787 | 2 369 | 2 399 |
-<!-- /tableau -->
 
-Source : APE
+- **Source** : APE
+<!-- /tableau -->
 
 Sur l’exercice 2015, le CAS PFE affiche un solde légèrement positif de 30 M€ et un solde cumulé, de 2 399 M€, faisant l’objet d’un report sur 2016. Les montants des recettes et des dépenses sont en forte baisse pour la deuxième année consécutive (respectivement -50,2 % et 46,9 % par rapport à l’exercice 2014).
 
-###### Tableau n° 3 : Programmation et exécution des crédits en 2015
-
 <!-- tableau id=p018-t510 pages=18 -->
-Tableau n° 3 : Programmation et exécution des crédits en 2015
+- **Titre** : Tableau n° 3 : Programmation et exécution des crédits en 2015
 
 | AE = CP (en €) | Programme 731 | Programme 732 | Mission |
 | --- | --- | --- | --- |
@@ -354,9 +346,9 @@ Tableau n° 3 : Programmation et exécution des crédits en 2015
 | Fonds de concours et att. produits |  |  | 0 |
 | Total des crédits disponibles | 5 368 926 170 | 2 000 000 000 | 7 368 926 170 |
 | Crédits consommés | 2 619 385 977 | 800 000 000 | 3 419 385 977 |
-<!-- /tableau -->
 
-Source : APE
+- **Source** : APE
+<!-- /tableau -->
 
 <!-- p. 19 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 19 -->
@@ -395,10 +387,8 @@ Les dépenses totales du CAS se sont élevées à 3 419,4 M€. Elles se décomp
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-###### Tableau n° 4 : Répartition des recettes et dépenses (en €)
-
 <!-- tableau id=p022-t193 pages=22 -->
-Tableau n° 4 : Répartition des recettes et dépenses (en €)
+- **Titre** : Tableau n° 4 : Répartition des recettes et dépenses (en €)
 
 | Recettes Dépenses | Recettes Dépenses | Recettes Dépenses | Recettes Dépenses |
 | --- | --- | --- | --- |
@@ -411,7 +401,7 @@ Tableau n° 4 : Répartition des recettes et dépenses (en €)
 |  |  | Désendettement | 800 000 000 |
 | Total | 3 449 803 123 | Total | 3 419 385 977 |
 
-* NB. Montant total des redéploiements PIA incluant le redéploiement de 100 M€ qui avaient été affectés en gestion en fonds propres ou quasi fonds propres depuis le CAS PFE en 2014 et fait l’objet de nouvelles modalités d’utilisation. Source : APE (retraitement Cour des comptes)
+- **Note** : * NB. Montant total des redéploiements PIA incluant le redéploiement de 100 M€ qui avaient été affectés en gestion en fonds propres ou quasi fonds propres depuis le CAS PFE en 2014 et fait l’objet de nouvelles modalités d’utilisation. Source : APE (retraitement Cour des comptes)
 <!-- /tableau -->
 
 ###### 2.2.1 Les dépenses du programme 731 sont principalement liées à l’acquisition de titres Renault
@@ -453,10 +443,8 @@ Les dépenses du PIA ressortent du CAS PFE pour autant, d’une part, qu’elles
 
 Les dépenses de l’exercice 2015 sont liées à des redéploiements de crédits effectués selon les affectations indiquées dans le tableau ci-dessous, depuis le budget général (programme 343) ainsi que, pour 100 M€, de crédits déjà affectés sur des opérations en fonds propres.
 
-###### Tableau n° 5 : Affectation des redéploiements de crédits du PIA par texte d’affectation et montant ressortant du CAS PFE
-
 <!-- tableau id=p025-t333 pages=25 -->
-Tableau n° 5 : Affectation des redéploiements de crédits du PIA par texte d’affectation et montant ressortant du CAS PFE
+- **Titre** : Tableau n° 5 : Affectation des redéploiements de crédits du PIA par texte d’affectation et montant ressortant du CAS PFE
 
 | Programme Montant redéployé (en Texte PIA d'origine M€) | Programme Montant redéployé (en Texte PIA d'origine M€) | Programme Montant redéployé (en Texte PIA d'origine M€) |
 | --- | --- | --- |
@@ -468,9 +456,9 @@ Tableau n° 5 : Affectation des redéploiements de crédits du PIA par texte d�
 | 409 | Convention du 28 octobre 2015 portant avenant n°4 à la convention entre l'Etat et et l'ANR (action "Recherche hospitalo-universitaire en santé ") | 100 |
 | 343 | Avenant n°5 du 23 décembre 2015 à la convention entre l'Etat et et l'ANR (action "Recherche hospitalo-universitaire en santé ") | 240 |
 | Total redéploiements tous programmes |  | 900 |
-<!-- /tableau -->
 
-Source : APE
+- **Source** : APE
+<!-- /tableau -->
 
 Dans deux cas (actions « Innovation numérique pour l’excellence éducative » et « Fonds de fonds de retournement »), le redéploiement se fait au profit d’actions nouvelles.
 
@@ -577,10 +565,8 @@ Ce niveau traduit une marge de manœuvre plus  importante qu’en 2015, tenant p
 
 La pertinence des indicateurs de performances du CAS, qui ne permettent qu’une analyse partielle et a postériori, demeure insuffisante.
 
-###### Tableau n° 6 : Mesure de l’augmentation de la valeur (objectif 1) et du succès des opérations de cession de participations financières (objectif 2)
-
 <!-- tableau id=p032-t428 pages=32 -->
-Tableau n° 6 : Mesure de l’augmentation de la valeur (objectif 1) et du succès des opérations de cession de participations financières (objectif 2)
+- **Titre** : Tableau n° 6 : Mesure de l’augmentation de la valeur (objectif 1) et du succès des opérations de cession de participations financières (objectif 2)
 
 |  |  | Unité | 2013 | Réalisé 2014 | PLF 2015 | Prévisions actualisées 2015 | Réalisé 2015 | Prévision 2016 | Cible 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -592,9 +578,9 @@ Tableau n° 6 : Mesure de l’augmentation de la valeur (objectif 1) et du succ�
 | 1.3 | Taux de rendement de l'actionnaire | % | 61,44 | 2,78 | 6 | 6,5 | -9,95 | 6 | 7 |
 | 2.1 | Ecart entre les recettes de cessions et la valeur boursière des participations cédées | M€ | 3,6 | 100 | 0 | 172 | ND | ND | ND |
 | 2.2 | taux des commissions versées par l'Etat à ses conseils | % | 0 | 0,03 | ns | 0 | ND | ND | ND |
-<!-- /tableau -->
 
-Source : Projet annuel de performances 2016
+- **Source** : Projet annuel de performances 2016
+<!-- /tableau -->
 
 Concernant l’objectif 1- Veiller à l’augmentation de la valeur des participations financières de l’État, pratiquement aucun objectif n’est fixé pour l’année 2016 et les prévisions actualisées pour 2015 ne sont pas davantage connues. Par ailleurs, selon l’APE, le rapprochement de ces objectifs avec ceux établis pour les entreprises n’autorise pas pour autant la comparaison, du fait de la spécificité du portefeuille de l’État et de l’absence de normalisation des indicateurs.
 

@@ -39,7 +39,6 @@ errata: []
 Version du 28/05/2008 à 13:22:25
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -195,10 +194,8 @@ Cette nouvelle structuration, souhaitée par le Parlement, permet de mieux rendr
 
 L’écart de 1 739 413 euros entre le montant des recettes constatées et le montant des recettes prévues est du d'une part, pour 153 116 euros, à une évolution favorable des recettes nettes de redevance comptabilisées entre la date de calcul du montant des dégrèvements de redevance pour motifs sociaux pris en charge par le budget général de l’État et la date de clôture définitive des comptes pour l’année 2007, et d'autre part, pour 1 586 297 euros, à une majoration du montant des dégrèvements de redevance pour motifs sociaux pris en charge par le budget général de l’État. Cette majoration s’explique par une évolution du traitement comptable du compte de concours financiers « Avances à l’audiovisuel public ». Cette évolution du traitement comptable, neutre pour le solde de l’État et neutre pour les tiers bénéficiaires du produit de la redevance, a conduit à retenir, pour le calcul des dégrèvements de redevance audiovisuelle pour motifs sociaux, la dépense associée aux restitutions de redevance audiovisuelle indûment perçues, auparavant considérée comme moindre recette du compte de concours financiers, en dépense du budget général inscrite sur le programme 200 « remboursements et dégrèvements d’impôts d’État ».
 
-#### Bilan des encaissements de redevance audiovisuelle en 2007
-
 <!-- tableau id=p009-t512 pages=9 -->
-Bilan des encaissements de redevance audiovisuelle en 2007
+- **Titre** : Bilan des encaissements de redevance audiovisuelle en 2007
 
 | (MILLIONS D’EUROS) | EXÉCUTION 2006 | EXÉCUTION 2007 |
 | --- | --- | --- |
@@ -209,7 +206,7 @@ Bilan des encaissements de redevance audiovisuelle en 2007
 | TOTAL RECETTES DU COMPTE DE CONCOURS FINANCIERS | 2 720,54 | 2 790,51* |
 | TOTAL DÉPENSES DU COMPTE DE CONCOURS FINANCIERS | 2 720,54 | 2 790,36 |
 
-* Les encaissements bruts et nets de redevance, ainsi que le total des recettes du compte de concours financiers ont été retraités : Les restitutions des sommes indûment perçues de redevance audiovisuelle sont, dans ce tableau, comptabilisées en moindres recettes du compte de concours financiers pour assurer la comparabilité des données. En 2007, le montant de la redevance audiovisuelle due par les particuliers reste inchangé, à 116 € en France métropolitaine, et à 74 € dans les départements d’outre-mer.
+- **Note** : * Les encaissements bruts et nets de redevance, ainsi que le total des recettes du compte de concours financiers ont été retraités : Les restitutions des sommes indûment perçues de redevance audiovisuelle sont, dans ce tableau, comptabilisées en moindres recettes du compte de concours financiers pour assurer la comparabilité des données. En 2007, le montant de la redevance audiovisuelle due par les particuliers reste inchangé, à 116 € en France métropolitaine, et à 74 € dans les départements d’outre-mer.
 <!-- /tableau -->
 
 Le produit des encaissements bruts de redevance audiovisuelle, après retraitement,  s’établit à 2.387,73 millions €. Les frais d’assiette, de recouvrement et de trésorerie s’élevant à 42,76 M€, en 2007, les encaissements nets de redevance s’élèvent à 2.344,97 M€, soit une progression de 5,8%. Cette progression est due d’une part à la progression des encaissements  de redevance de « 1ère année » et des encaissements sur années antérieures pour les particuliers, traduisant ainsi leur meilleure accoutumance à la réforme de la redevance audiovisuelle, et d’autre part à la croissance des encaissements de  redevance audiovisuelle des professionnels.
@@ -377,10 +374,8 @@ Télévisions (hors coût de diffusion)
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-#### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p018-t254 pages=18 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -392,10 +387,8 @@ Télévisions (hors coût de diffusion)
 | Totaux des AE consommées |  |  | 1 918 990 000 |  |
 <!-- /tableau -->
 
-#### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p018-t439 pages=18 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -410,10 +403,8 @@ Télévisions (hors coût de diffusion)
 <!-- p. 19 -->
 <!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 841 France Télévisions 19 -->
 
-#### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p019-t237 pages=19 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Consommées en 2007 (*) | Crédits de paiement › Consommés en 2006 (*) | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Consommés en 2007 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -436,7 +427,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2007 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2007. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2007. DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-<!-- tableau id=p020-t336 pages=20 unite="(En millions d’euros)" -->
+<!-- tableau id=p020-t336 pages=20 -->
+- **Unité** : (En millions d’euros)
+
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2006 | Chiffrage › initial pour 2007 | Chiffrage › actualisé pour 2007 |
 | --- | --- | --- | --- | --- |
 | 740106 | Déduction intégrale de la TVA par les organismes du service public de la communication | 200 | 290 | 200 |
@@ -456,10 +449,8 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p021-t236 pages=21 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -500,7 +491,7 @@ ACTION n° 01 : France Télévisions
 #### INDICATEUR 1.1 : Progression de la part des programmes de création dans le coût de grille total
 
 <!-- tableau id=p023-t262 pages=23 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -512,7 +503,7 @@ Précisions méthodologiques : pour 2007, France Télévisions indique ne pas ê
 #### INDICATEUR 1.2 : Audience cumulée hebdomadaire des chaînes de France Télévisions
 
 <!-- tableau id=p023-t443 pages=23 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -530,7 +521,7 @@ Précisions méthodologiques : pourcentage des téléspectateurs ayant regardé 
 #### INDICATEUR 1.3 : Part des programmes de France Télévisions adaptés au public sourd et malentendant hors publicité et habillage antenne
 
 <!-- tableau id=p024-t166 pages=24 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -567,7 +558,7 @@ L’effort en faveur du public sourd et malentendant de France Télévisions est
 #### INDICATEUR 2.1 : Part du coût de grille dans les charges opérationnelles des chaînes du groupe France Télévisions (hors coût de diffusion)
 
 <!-- tableau id=p025-t420 pages=25 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -590,7 +581,7 @@ Elle dépasse légèrement l’objectif fixé ; les dépenses de programmes cons
 #### INDICATEUR 3.1 : Part des charges de personnel dans les charges d’exploitation
 
 <!-- tableau id=p026-t209 pages=26 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -607,7 +598,7 @@ Précisions méthodologiques : les charges sont celles du groupe (y compris RFO,
 #### INDICATEUR 3.2 : Part de l’emploi intermittent dans l’emploi total
 
 <!-- tableau id=p026-t470 pages=26 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -619,7 +610,7 @@ Précisions méthodologiques : l’emploi intermittent prend en compte les cache
 #### INDICATEUR 3.3 : Part des ressources propres rapportées aux ressources totales
 
 <!-- tableau id=p026-t660 pages=26 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -652,10 +643,8 @@ Elle est en diminution, car seules sont prises en compte pour le calcul de cet i
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p028-t221 pages=28 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -673,10 +662,8 @@ Elle est en diminution, car seules sont prises en compte pour le calcul de cet i
 <!-- p. 29 -->
 <!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 841 France Télévisions 29 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p029-t174 pages=29 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -701,10 +688,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : France Télévisions
-
 <!-- tableau id=p030-t204 pages=30 -->
-ACTION n° 01 : France Télévisions
+- **Titre** : ACTION n° 01 : France Télévisions
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -714,10 +699,8 @@ ACTION n° 01 : France Télévisions
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p030-t352 pages=30 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -779,7 +762,7 @@ COMPTE DE RÉSULTAT CONSOLIDÉ :
 <!-- entete-page: 34 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p034-t155 pages=34 -->
-RESULTAT PAR ACTIVITÉ :
+- **Titre** : RESULTAT PAR ACTIVITÉ :
 
 |  | Montant en M€ au 31 décembre 2007 | Poids dans le REX du groupe | Montant en M€ au 31 décembre 2006 | Poids dans le REX du groupe | Budget 2007 | Poids dans le REX du groupe |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -871,10 +854,8 @@ S’agissant des nouvelles technologies, ARTE continue de préparer, via la four
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-#### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p039-t254 pages=39 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -886,10 +867,8 @@ S’agissant des nouvelles technologies, ARTE continue de préparer, via la four
 | Totaux des AE consommées |  |  | 214 328 000 |  |
 <!-- /tableau -->
 
-#### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p039-t439 pages=39 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -904,10 +883,8 @@ S’agissant des nouvelles technologies, ARTE continue de préparer, via la four
 <!-- p. 40 -->
 <!-- entete-page: 40 ARTE-France Programme n° 842 CRÉDITS DU PROGRAMME PLR 2007 -->
 
-#### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p040-t237 pages=40 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Consommées en 2007 (*) | Crédits de paiement › Consommés en 2006 (*) | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Consommés en 2007 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -926,10 +903,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p041-t236 pages=41 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -962,7 +937,7 @@ ACTION n° 01 : ARTE-France
 #### INDICATEUR 1.1 : Progression de la part des programmes de création dans le coût de grille total
 
 <!-- tableau id=p043-t262 pages=43 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2007 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -974,7 +949,7 @@ Précisions méthodologiques : taux de progression du budget d’approvisionneme
 #### INDICATEUR 1.2 : Audience cumulée hebdomadaire d’ARTE France
 
 <!-- tableau id=p043-t479 pages=43 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -986,7 +961,7 @@ Précisions méthodologiques : pourcentage des téléspectateurs ayant regardé 
 #### INDICATEUR 1.3 : Part des programmes d’ARTE France adaptés au public sourd et malentendant hors publicité et habillage antenne
 
 <!-- tableau id=p043-t664 pages=43 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1001,7 +976,7 @@ Précisions méthodologiques : la programmation étant du ressort d’ARTE GEIE,
 #### INDICATEUR 1.4 : Nombre de producteurs audiovisuels indépendants bénéficiant du soutien d’ARTE France
 
 <!-- tableau id=p044-t166 pages=44 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1040,7 +1015,7 @@ ARTE France s’est adressé en 2007 à moins de producteurs différents qu’en
 #### INDICATEUR 2.1 : Part des dépenses de programmes dans les dépenses totales d’ARTE France
 
 <!-- tableau id=p045-t353 pages=45 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1063,7 +1038,7 @@ La réalisation 2007 est conforme à la prévision initiale, et au phasage prév
 #### INDICATEUR 3.1 : Part des charges de personnel dans les charges d’exploitation
 
 <!-- tableau id=p046-t209 pages=46 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1083,10 +1058,8 @@ Les charges de personnel (hors suppléments de cachets liés aux rediffusions de
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p047-t221 pages=47 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1104,10 +1077,8 @@ Les charges de personnel (hors suppléments de cachets liés aux rediffusions de
 <!-- p. 48 -->
 <!-- entete-page: 48 ARTE-France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p048-t170 pages=48 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1138,10 +1109,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : ARTE-France
-
 <!-- tableau id=p049-t204 pages=49 -->
-ACTION n° 01 : ARTE-France
+- **Titre** : ACTION n° 01 : ARTE-France
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1151,10 +1120,8 @@ ACTION n° 01 : ARTE-France
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p049-t352 pages=49 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1278,10 +1245,8 @@ France-Le Mouv’
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-#### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p058-t254 pages=58 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -1293,10 +1258,8 @@ France-Le Mouv’
 | Totaux des AE consommées |  |  | 518 872 000 |  |
 <!-- /tableau -->
 
-#### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p058-t439 pages=58 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -1311,10 +1274,8 @@ France-Le Mouv’
 <!-- p. 59 -->
 <!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 843 Radio France 59 -->
 
-#### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p059-t237 pages=59 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Consommées en 2007 (*) | Crédits de paiement › Consommés en 2006 (*) | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Consommés en 2007 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1333,10 +1294,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p060-t236 pages=60 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1373,7 +1332,7 @@ ACTION n° 01 : Radio France
 #### INDICATEUR 1.1 : Audience cumulée en jour moyen du lundi au vendredi, concernant les antennes de Radio France
 
 <!-- tableau id=p062-t274 pages=62 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1392,7 +1351,7 @@ Précisions méthodologiques : les chiffres de 2005 sont annuels, tandis que ceu
 #### INDICATEUR 1.2 : Nombre de titres musicaux différents diffusés sur les antennes de Radio France
 
 <!-- tableau id=p062-t560 pages=62 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1407,7 +1366,7 @@ Précisions méthodologiques : moyenne hebdomadaire, concernant France Inter, Fr
 #### INDICATEUR 1.3 : Part des chansons d’expression française dans la programmation de chansons sur Radio France-Le Mouv’
 
 <!-- tableau id=p063-t166 pages=63 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1444,7 +1403,7 @@ Le Mouv’, qui cible un public jeune adepte des titres musicaux anglo-saxons, a
 #### INDICATEUR 2.1 : Volume d’heures produites et diffusées par Radio France, rapporté au total des effectifs permanents
 
 <!-- tableau id=p064-t249 pages=64 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1456,7 +1415,7 @@ Source des données : Radio France (rapports de gestion 2005, 2006, 2007).
 #### INDICATEUR 2.2 : Coût de l’heure produite et diffusée par Radio France
 
 <!-- tableau id=p064-t398 pages=64 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1483,7 +1442,7 @@ L’augmentation atteint 2,6 % par rapport à 2006. Les volumes de diffusion ét
 #### INDICATEUR 3.1 : Part des charges de personnel dans les charges d’exploitation
 
 <!-- tableau id=p065-t241 pages=65 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1495,7 +1454,7 @@ Précisions méthodologiques : charges de personnel totales (y compris réhabili
 #### INDICATEUR 3.2 : Part des ressources propres dans les ressources totales, concernant Radio France
 
 <!-- tableau id=p065-t414 pages=65 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1519,10 +1478,8 @@ Malgré la diminution des recettes de publicité par rapport à 2006 (- 1,3 %), 
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p066-t221 pages=66 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1540,10 +1497,8 @@ Malgré la diminution des recettes de publicité par rapport à 2006 (- 1,3 %), 
 <!-- p. 67 -->
 <!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 67 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p067-t174 pages=67 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -1568,10 +1523,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Radio France
-
 <!-- tableau id=p068-t204 pages=68 -->
-ACTION n° 01 : Radio France
+- **Titre** : ACTION n° 01 : Radio France
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1581,10 +1534,8 @@ ACTION n° 01 : Radio France
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p068-t352 pages=68 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1632,10 +1583,8 @@ CHARGES DE PERSONNEL :
 <!-- p. 71 -->
 <!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 71 -->
 
-### COMPTE DE RESULTAT
-
 <!-- tableau id=p071-t152 pages=71 -->
-COMPTE DE RESULTAT
+- **Titre** : COMPTE DE RESULTAT
 
 | En milliers d'euros | 2005 | 2006 | 2007 |
 | --- | --- | --- | --- |
@@ -1671,10 +1620,8 @@ COMPTE DE RESULTAT
 <!-- p. 72 -->
 <!-- entete-page: 72 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
-### BILAN - ACTIF
-
 <!-- tableau id=p072-t150 pages=72 -->
-BILAN - ACTIF
+- **Titre** : BILAN - ACTIF
 
 | En milliers d'euros | 31/12/05 Net | 31/12/06 Net | 31/12/07 › Brut | 31/12/07 › Amort & Prov | 31/12/07 › Net |
 | --- | --- | --- | --- | --- | --- |
@@ -1705,10 +1652,8 @@ BILAN - ACTIF
 <!-- p. 73 -->
 <!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 73 -->
 
-### BILAN - PASSIF
-
 <!-- tableau id=p073-t156 pages=73 -->
-BILAN - PASSIF
+- **Titre** : BILAN - PASSIF
 
 | En milliers d'euros | 31/12/05 | 31/12/06 | 31/12/07 |
 | --- | --- | --- | --- |
@@ -1786,10 +1731,8 @@ Les engagements réciproques de l’État et de RFI devaient être inscrits dans
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-#### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p077-t254 pages=77 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -1801,10 +1744,8 @@ Les engagements réciproques de l’État et de RFI devaient être inscrits dans
 | Totaux des AE consommées |  |  | 57 717 000 |  |
 <!-- /tableau -->
 
-#### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p077-t439 pages=77 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -1819,10 +1760,8 @@ Les engagements réciproques de l’État et de RFI devaient être inscrits dans
 <!-- p. 78 -->
 <!-- entete-page: 78 Radio France Internationale Programme n° 844 CRÉDITS DU PROGRAMME PLR 2007 -->
 
-#### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p078-t237 pages=78 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Consommées en 2007 (*) | Crédits de paiement › Consommés en 2006 (*) | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Consommés en 2007 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1841,10 +1780,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p079-t236 pages=79 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1877,7 +1814,7 @@ ACTION n° 01 : Radio France Internationale
 #### INDICATEUR 1.1 : Nombre de visiteurs uniques du site Internet de Radio France Internationale (RFI)
 
 <!-- tableau id=p081-t262 pages=81 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1900,7 +1837,7 @@ RFI réalise en fait un comptage des visites, et non des visiteurs. Le chiffre d
 #### INDICATEUR 2.1 : Part des charges de personnel dans les charges d’exploitation
 
 <!-- tableau id=p082-t209 pages=82 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1912,7 +1849,7 @@ Précisions méthodologiques : les charges de personnels utilisées pour le calc
 #### INDICATEUR 2.2 : Part de l’emploi non permanent dans l’emploi total
 
 <!-- tableau id=p082-t391 pages=82 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2008 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1936,10 +1873,8 @@ Elle diminue sur l’exercice 2007 suite au plan d’intégration signé dans le
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p083-t221 pages=83 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1957,10 +1892,8 @@ Elle diminue sur l’exercice 2007 suite au plan d’intégration signé dans le
 <!-- p. 84 -->
 <!-- entete-page: 84 Radio France Internationale Programme n° 844 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p084-t170 pages=84 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1991,10 +1924,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Radio France Internationale
-
 <!-- tableau id=p085-t204 pages=85 -->
-ACTION n° 01 : Radio France Internationale
+- **Titre** : ACTION n° 01 : Radio France Internationale
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2004,10 +1935,8 @@ ACTION n° 01 : Radio France Internationale
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p085-t352 pages=85 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2102,10 +2031,8 @@ En matière de gestion, les charges de personnel sont en diminution de sorte que
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-#### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p091-t254 pages=91 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -2117,10 +2044,8 @@ En matière de gestion, les charges de personnel sont en diminution de sorte que
 | Totaux des AE consommées |  |  | 80 455 000 |  |
 <!-- /tableau -->
 
-#### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p091-t439 pages=91 lignes="Prévision LFI 2007|Consommation 2007" -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -2135,10 +2060,8 @@ En matière de gestion, les charges de personnel sont en diminution de sorte que
 <!-- p. 92 -->
 <!-- entete-page: 92 Institut national de l’audiovisuel Programme n° 845 CRÉDITS DU PROGRAMME PLR 2007 -->
 
-#### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p092-t237 pages=92 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2006 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Consommées en 2007 (*) | Crédits de paiement › Consommés en 2006 (*) | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Consommés en 2007 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2157,10 +2080,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p093-t236 pages=93 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2219,7 +2140,7 @@ ACTION n° 01 : Institut national de l’audiovisuel
 #### INDICATEUR 1.1 : Part des fonds menacés de dégradation sauvegardée en numérique
 
 <!-- tableau id=p095-t262 pages=95 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2015 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2231,7 +2152,7 @@ Précisions méthodologiques : nombre d’heures  sauvegardées sur support num�
 #### INDICATEUR 1.2 : Part du chiffre d’affaires de l’Institut national de l’audiovisuel (INA) résultant des cessions de droits, au sein de son chiffre d’affaires total
 
 <!-- tableau id=p095-t455 pages=95 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2243,7 +2164,7 @@ Précisions méthodologiques : le chiffre d’affaires des cessions de droits es
 #### INDICATEUR 1.3 : Nombre d’heures accessibles en ligne pour le grand public
 
 <!-- tableau id=p095-t661 pages=95 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2278,7 +2199,7 @@ Son évolution est supérieure à la prévision initiale, sans parvenir à attei
 #### INDICATEUR 2.1 : Frais de personnels rapportés aux ressources
 
 <!-- tableau id=p096-t689 pages=96 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2293,7 +2214,7 @@ Précisions méthodologiques : cet indicateur est issu du COM ; pour l’indicat
 #### INDICATEUR 2.2 : Frais généraux rapportés aux charges d’exploitation
 
 <!-- tableau id=p097-t164 pages=97 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2305,7 +2226,7 @@ Source des données : INA (rapport d’exécution du contrat d’objectifs et de
 #### INDICATEUR 2.3 : Part des ressources propres rapportées aux ressources totales
 
 <!-- tableau id=p097-t316 pages=97 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2009 Cible PAP 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2333,10 +2254,8 @@ Elle est en nette progression par rapport à la réalisation 2006 et aux prévis
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p099-t221 pages=99 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2354,10 +2273,8 @@ Elle est en nette progression par rapport à la réalisation 2006 et aux prévis
 <!-- p. 100 -->
 <!-- entete-page: 100 Institut national de l’audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p100-t170 pages=100 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -2388,10 +2305,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Institut national de l’audiovisuel
-
 <!-- tableau id=p101-t204 pages=101 -->
-ACTION n° 01 : Institut national de l’audiovisuel
+- **Titre** : ACTION n° 01 : Institut national de l’audiovisuel
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2401,10 +2316,8 @@ ACTION n° 01 : Institut national de l’audiovisuel
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p101-t352 pages=101 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2438,7 +2351,7 @@ COMPTE DE RÉSULTAT ANALYTIQUE :
 <!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 845 Institut national de l’audiovisuel 103 -->
 
 <!-- tableau id=p103-t150 pages=103 -->
-BILAN – ACTIF :
+- **Titre** : BILAN – ACTIF :
 
 | Devise : Euro | Brut | Au 31/12/2007 › Amort. & Prov. | Net | Au 31/12/2006 › Net | Variation |
 | --- | --- | --- | --- | --- | --- |
@@ -2494,7 +2407,7 @@ BILAN – ACTIF :
 <!-- entete-page: 104 Institut national de l’audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p104-t146 pages=104 -->
-BILAN – PASSIF :
+- **Titre** : BILAN – PASSIF :
 
 | Devise : Euro w TOTAL DOTATIONS w DOTATION w COMPLEMENT DE DOTATION (ETAT) PROPRES w COMPLEMENT DE DOTATION (Autres Organismes) w TOTAL APPORTS w RÉSERVES PLUS VALUES A LT CAPITAUX w REPORT A NOUVEAU w RÉSULTAT DE L'EXERCICE w SUBVENTIONS D'INVESTISSEMENT w PROVISIONS RÉGLEMENTÉES TOTAL I w PROVISIONS POUR RISQUES PROV. RISQUES CHARGES w PROVISIONS POUR CHARGES TOTAL II w DETTES FINANCIERES w EMPRUNTS ET DETTES AUPRÈS DES ÉTABLISSEMENTS FINANCIERS w EMPRUNTS ET DETTES FINANCIÈRES DIVERS (3) w AVANCES ET ACOMPTES REÇUS SUR COMMANDES EN-COURS (1) w DETTES D'EXPLOITATION DETTES w DETTES FOURNISSEURS ET COMPTES RATTACHES w DETTES FISCALES ET SOCIALES w DETTES DIVERSES w DETTES SUR IMMOBILISATIONS w AUTRES DETTES w FSER RÉGUL w PRODUITS CONSTATES D'AVANCE (1) TOTAL III w ÉCARTS DE CONVERSION ACTIF TOTAL GÉNÉRAL (1) Dont dettes et produits constatés d'avance à moins d'un an (2) Dont concours bancaires courants et soldes créditeurs de banque (3) Dont emprunts participatifs | Au 31/12/2007 |
 | --- | --- |

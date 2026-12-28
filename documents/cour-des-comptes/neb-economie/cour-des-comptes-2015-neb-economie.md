@@ -375,10 +375,8 @@ Le programme 343 – Plan ‘France très haut débit’ porte les crédits corr
 
 ### 1.1 L’exécution des crédits de la mission en 2015
 
-##### Tableau n° 1 : Exécution des crédits en 2015
-
 <!-- tableau id=p016-t243 pages=16 -->
-Tableau n° 1 : Exécution des crédits en 2015
+- **Titre** : Tableau n° 1 : Exécution des crédits en 2015
 
 | Aut. d'engagement | Programme | Programme | Programme | Mission | Programme |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -413,9 +411,9 @@ Tableau n° 1 : Exécution des crédits en 2015
 | Fonds de concours et att. produits | 4,82 | 18,78 | 1,57 | 25,17 |  | 25,17 |
 | Crédits disponibles | 1 017,04 | 464,82 | 461,05 | 1 942,91 |  | 1 942,91 |
 | Crédits consommés | 946,77 | 451,22 | 454,11 | 1 852,10 | 0,00 | 1 852,10 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus et données CBCM.
+- **Source** : Cour des comptes d’après Chorus et données CBCM.
+<!-- /tableau -->
 
 <!-- p. 17 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 17 -->
@@ -424,10 +422,8 @@ Afin de rester à périmètre homogène, les crédits du programme 343, qui corr
 
 ##### Tableau n° 2 : Évolution de la programmation et de l’exécution des
 
-##### crédits entre 2014 et 2015 à périmètre constant19
-
 <!-- tableau id=p017-t281 pages=17 -->
-crédits entre 2014 et 2015 à périmètre constant19
+- **Titre** : crédits entre 2014 et 2015 à périmètre constant19
 
 | Autorisations d'engagement (en M€) | LFI 2015 | Évolution par rapport à 2014 (%) | Crédits consommés | Évolution par rapport à 2014 (%) |
 | --- | --- | --- | --- | --- |
@@ -440,9 +436,9 @@ crédits entre 2014 et 2015 à périmètre constant19
 | › Programme 220 | 448,51 | -1,9 % | 451,22 | -1,8 % |
 | › Programme 305 | 462,30 | -6,0 % | 454,11 | -3,4 % |
 | › Mission | 1 655,31 | -4,4% | 1 622,09 | -4,0% |
-<!-- /tableau -->
 
-Source : Cour des comptes et CBCM
+- **Source** : Cour des comptes et CBCM
+<!-- /tableau -->
 
 A périmètre constant, l’année 2015 se caractérise par une diminution des ressources affectées à la mission Économie (- 3,3% en AE et -4,4% en CP) par rapport à l’année 2014, qui s’explique par les efforts conjugués effectués au sein de chaque programme. La mission Économie participe une nouvelle fois de manière importante à l’effort de réduction des dépenses publiques (sur la période 2014-2017, elle affiche ainsi une baisse significative, avec -9,2 % de CP par rapport à la LFI 201420).
 
@@ -516,19 +512,17 @@ Sur les programmes 220 et 343, le CBCM n’a pas soulevé de difficulté particu
 
 #### 1.3.1 L’exécution des crédits
 
-##### Tableau n° 3 : Composition et utilisation de la réserve de précaution HT2 (surgel inclus)
-
 <!-- tableau id=p021-t535 pages=21 -->
-Tableau n° 3 : Composition et utilisation de la réserve de précaution HT2 (surgel inclus)
+- **Titre** : Tableau n° 3 : Composition et utilisation de la réserve de précaution HT2 (surgel inclus)
 
 |  | Mise en réserve initiale | LFI | % | Réserve fin de gestion | Crédits disponibles en 2015 | % |
 | --- | --- | --- | --- | --- | --- | --- |
 | P134 | 31,04 | 462,66 | 6,7% | 53,04 | 509,73 | 10,4% |
 | P220 | 5,56 | 69,56 | 8,0% | 6,60 | 89,67 | 7,4% |
 | P305 | 25,12 | 313,98 | 8,0% | 1,51 | 311,43 | 0,5% |
-<!-- /tableau -->
 
-Source : CBCM 31 La prévision des dépenses hors T2 est faite sur base d’une reconduction des crédits prenant en considération l’effet des mesures de réduction des coûts de traitement des dossiers de surendettement de la Banque de France.
+- **Source** : CBCM 31 La prévision des dépenses hors T2 est faite sur base d’une reconduction des crédits prenant en considération l’effet des mesures de réduction des coûts de traitement des dossiers de surendettement de la Banque de France.
+<!-- /tableau -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
@@ -603,10 +597,8 @@ Pour le programme 305, les charges à payer (0,5 M€ contre 0,3 M€ fin 2014) 
 
 Comme rappelé supra, et hors programme 343, l’année 2015 se caractérise pour la mission par une exécution inférieure à la LFI (- 4,0 % en CP).
 
-##### Tableau n° 4 : Les agrégats de la mission Économie (CP) après retraitement et hors programme 343
-
 <!-- tableau id=p026-t291 pages=26 -->
-Tableau n° 4 : Les agrégats de la mission Économie (CP) après retraitement et hors programme 343
+- **Titre** : Tableau n° 4 : Les agrégats de la mission Économie (CP) après retraitement et hors programme 343
 
 | Mission |  |  |  |  |  |  | Variation | Variation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -627,9 +619,9 @@ Tableau n° 4 : Les agrégats de la mission Économie (CP) après retraitement e
 |  |  |  |  |  |  | 47,2% |  | 32,6% |
 |  |  |  |  |  |  | 0% P134 | P220 | P305 |
 |  | T2 |  |  | T3 T5 T6 |  | T2 | T3 T5 | T6 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données CBCM
+- **Source** : Cour des comptes, d’après données CBCM
+<!-- /tableau -->
 
 L’exécution budgétaire 2015 (en CP) de la mission Économie s’articule autour de quatre grands types de dépenses :
 
@@ -817,7 +809,7 @@ Sur le programme 220, le plafond d’emplois a connu une forte hausse en 2013 (5
 ##### Graphique n° 4 : Plafond d’emplois du programme 220
 
 <!-- tableau id=p031-t508 pages=31 -->
-Évolution du plafond d'emplois entre 2011 et 2015 (en ETPT)
+- **Titre** : Évolution du plafond d'emplois entre 2011 et 2015 (en ETPT)
 
 |  |  |  |
 | --- | --- | --- |
@@ -827,9 +819,9 @@ Sur le programme 220, le plafond d’emplois a connu une forte hausse en 2013 (5
 | 5221 | 5140 | 5409 |
 | 5159 | 5034 |  |
 | 2011 | 2012 2013 2014 Plafond d'emplois (LFI) Exécution du plafond d'emplois | 2015 |
-<!-- /tableau -->
 
-Source : INSEE 2015
+- **Source** : INSEE 2015
+<!-- /tableau -->
 
 [^43]: 43 Le nombre d’agents de catégorie A+ étant en légère baisse (-3,4 %) en 2015, après une forte hausse en 2013 et 2014.
 
@@ -1041,17 +1033,15 @@ Sur le programme 343, comme évoqué plus haut, les montants réellement engagé
 
 Sur le programme 220, les dépenses d’intervention correspondent à des dotations forfaitaires versées aux communes et aux collectivités pour mener les opérations de recensement de la population66. Après avoir augmenté de 9% en 2014, ces dépenses diminuent de 6,7%.
 
-##### Tableau n° 6 : Crédits d’intervention du programme 220
-
 <!-- tableau id=p041-t521 pages=41 -->
-Tableau n° 6 :  Crédits d’intervention du programme 220
+- **Titre** : Tableau n° 6 :  Crédits d’intervention du programme 220
 
 | M€ | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- |
 | CP | 22,15 | 24,73 | 22,25 | 24,2 | 22,65 |
-<!-- /tableau -->
 
-Source : INSEE (2011-2014), Chorus (2015)
+- **Source** : INSEE (2011-2014), Chorus (2015)
+<!-- /tableau -->
 
 [^66]: 66 Le calcul des montants versés aux communes est régi par un décret en Conseil d’État (version actualisée au 15 décembre 2015). Le recensement en métropole et dans les DOM est lissé sur cinq ans, ce qui permet des dépenses relativement stables, alors que celui dans les COM, régi par l’article 156 de la loi Démocratie et proximité qui le prévoit tous les cinq ans, donne lieu à des dépenses variables en fonction des collectivités recensées dans l’année (0,2 M€ pour Wallis et Futuna en 2013 et 2,1 M€ pour la Nouvelle-Calédonie en 2014 à titre d’exemple).
 
@@ -1108,10 +1098,8 @@ La question du FNPCA, initialement posée dans un référé de la Cour des compt
 
 ##### Les effectifs des opérateurs
 
-##### Tableau n° 7 : Effectifs des opérateurs de la Mission Économie
-
 <!-- tableau id=p044-t345 pages=44 -->
-Tableau n° 7 : Effectifs des opérateurs de la Mission Économie
+- **Titre** : Tableau n° 7 : Effectifs des opérateurs de la Mission Économie
 
 | Mission Économie | Effectif (plafond d'emploi) en ETPT › LFI 2014 | Effectif (plafond d'emploi) en ETPT › Exé 2014 | Effectif (plafond d'emploi) en ETPT › LFI 2015 | Effectif (plafond d'emploi) en ETPT › Exé 2015 | Effectif (plafond d'emploi) en ETPT › LFI 2015 / LFI 2014 | Effectif (plafond d'emploi) en ETPT › Exé 2015 / LFI 2015 | Effectif (plafond d'emploi) en ETPT › Exé 2015 / Exé 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1121,9 +1109,9 @@ Tableau n° 7 : Effectifs des opérateurs de la Mission Économie
 | ANFr (EPA) | 314 | 310,7 | 307 | 299 | -2,2% | -2,6% | -3,8% |
 | BF (AFII + Ubifrance) | 1535 | 1524 | 1524 | 1521 | -0,7% | -0,2% | -0,2% |
 | Total | 2660 | 2615 | 2637 | 2585 | -0,7% | -2,2% | -1,1% |
-<!-- /tableau -->
 
-Source : CBCM
+- **Source** : CBCM
+<!-- /tableau -->
 
 [^67]: 67 Dans son rapport sur le soutien aux entreprises (2013), l’IGF précisait que le FNPCA « fait peser une charge fiscale sur les entreprises artisanales sans contribuer réellement à leur action économique. [Il] intervient en doublon avec les actions d’autres organismes … en faveur de la promotion de l’artisanat (chambres des métiers de l’artisanat, union professionnelle artisanale, institut supérieur des métiers) ». La Cour critiquait essentiellement l’exercice de la tutelle et l’absence de AAI . 68 Lettre du 24 juillet 2013 du ministère de l’économie et des finances. 69 L’augmentation du plafond d’emplois en 2015 a été demandée par l’établissement sans augmentation de sa SCSP, dans la mesure où il était en mesure de les financer par des ressources propres (produits des ventes de centres commerciaux réhabilités). 70 L’écart constaté en 2014 et 2015 entre le plafond d’emplois de la LFI et l’exécution a conduit à abaisser le plafond d’emplois de l’INPI de 20 ETPT en LFI 2016, le ramenant ainsi à un niveau plus proche des besoins de l’opérateur (744 ETPT).
 
@@ -1145,10 +1133,8 @@ La lettre de cadrage du budget pluriannuel 2015-2017 du Premier ministre, en dat
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
 
-##### Tableau n° 8 : Les ressources des opérateurs de la mission Économie
-
 <!-- tableau id=p046-t193 pages=46 -->
-Tableau n° 8 :  Les ressources des opérateurs de la mission Économie
+- **Titre** : Tableau n° 8 :  Les ressources des opérateurs de la mission Économie
 
 | Mission › Économie (M€) | Budget (SCSP et transfert) › LFI 2014 | Budget (SCSP et transfert) › Exé 2014 | Budget (SCSP et transfert) › LFI 2015 | Budget (SCSP et transfert) › Exé 2015 | Budget (SCSP et transfert) › Exé 2015 / LFI 2015 | Recettes fiscales › Exécution 2015 | Autres ressources propres |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1160,9 +1146,9 @@ Tableau n° 8 :  Les ressources des opérateurs de la mission Économie
 | AFII | 13,88 | 12,6 | 13,6 |  |  |  |  |
 | BF (AFII + Ubifrance) | 110,97 | 104,14 | 108,77 | 105,37 | -3,1% |  | 86 |
 | Total | 151,37 | 142,45 | 148,13 | 142,12 | -4,10% | 208 | 177 |
-<!-- /tableau -->
 
-Source : CBCM
+- **Source** : CBCM
+<!-- /tableau -->
 
 i. Ce montant ne couvre pas le FNPCA et l’INPI, qui sont exclusivement financés par des ressources fiscales affectées. Les ressources du FNPCA sont plafonnées chaque année dans le cadre de la loi de finances (à hauteur de 9,9 M€ en 2014). L’INPI  (182,3 M€) échappe à cette règle compte tenu du fait que ses ressources s’apparentent à des redevances pour services rendus, ce qui lui permet d’accroître ses ressources (196 M€ en 2015, soit +2 M€)73. Cet organisme, qui a fait l’objet d’observations de la Cour des comptes, a fait des efforts importants en termes de gestion et de maitrise des coûts, comme le souligne un récent rapport du CGEFI.
 
@@ -1181,10 +1167,8 @@ iii. L’analyse par type de dépenses montre par ailleurs l’importance de la 
 
 - les opérateurs s’inscrivent enfin dans des tendances différentes (deux en forte hausse et un en forte baisse), ce qui montre une prise de conscience relative. La tutelle doit exercer ses responsabilités pour inciter les opérateurs à modérer ces dépenses, l’évolution de la masse salariale étant largement déterminée par le dialogue de gestion entre la tutelle et ses opérateurs, et à inscrire ces objectifs dans les COP.
 
-##### Tableau n° 9 : Masse salariale des opérateurs de la mission Économie
-
 <!-- tableau id=p047-t487 pages=47 -->
-Tableau n° 9 : Masse salariale des opérateurs de la mission Économie
+- **Titre** : Tableau n° 9 : Masse salariale des opérateurs de la mission Économie
 
 | Opérateur | 2012 (M€) | 2013 (M€) | 2014 (M€) | ETP 2014 | Moyenne / ETP (€) |
 | --- | --- | --- | --- | --- | --- |
@@ -1193,9 +1177,9 @@ Tableau n° 9 : Masse salariale des opérateurs de la mission Économie
 | EPARECA | 3,50 | 3,39 | 3,43 | 40,2 | 85 299 |
 | FNPCA | 3,42 | 2,76 | 2,81 | 4 | 70 250 |
 | INPI | 42,79 | 45,30 | 46,67 | 735,7 | 63 442 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après le jaune budgétaire sur les opérateurs de l’Etat.
+- **Source** : Cour des comptes, d’après le jaune budgétaire sur les opérateurs de l’Etat.
+<!-- /tableau -->
 
 [^74]: 74 C’est le cas pour Business France, où le taux de couverture des dépenses par des ressources propres constitue un objectif du COP (43% en 2017). 75 L’IGF, dans son rapport 2012 sur les opérateurs, soulignait que les effectifs et la masse salariale ont cru plus rapidement que ceux de l’État : alors que les effectifs des opérateurs augmentaient de + 6,1 % entre 2007 et 2012, les effectifs de l’État ont à l’inverse décru d’environ - 6 %, sur la même période et à périmètre constant. 76 Rapport Cour des comptes NEB 2013.
 
@@ -1345,16 +1329,16 @@ Les estimations successives de la dépense fiscale due au CICE se sont heurtées
 <!-- entete-page: 54 COUR DES COMPTES -->
 
 <!-- tableau id=p054-t193 pages=54 -->
-Tableau n° 10 : Chiffrages successifs de la dépense fiscale liée au CICE
+- **Titre** : Tableau n° 10 : Chiffrages successifs de la dépense fiscale liée au CICE
 
 | Dépense fiscale CICE (M€) | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- |
 | PAP 2014 | 9 760 |  |  |
 | PAP 2015 | 6 500 | 10 000 |  |
 | PAP 2016 | 6 438 | 12 500 | 13 010 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données des PAP.
+- **Source** : Cour des comptes à partir des données des PAP.
+<!-- /tableau -->
 
 D’abord largement surestimées dans le PLF 2014, les évaluations ont été revues à la baisse dans le PLF 2015, puis à la hausse dans le PLF 2016. Avec la meilleure maîtrise du dispositif par les entreprises et la mise au point des processus d’estimation, qui peuvent désormais s’appuyer sur des données issues d’un premier cycle presque complet, on peut penser que la prévision du montant du CICE est maintenant plus fiable, même si les incertitudes restent importantes.
 
@@ -1552,14 +1536,14 @@ Source : Cour des comptes d’après données DGE.
 ##### Graphique n° 14 : Analyse de la composition des programmes de la mission
 
 <!-- tableau id=p062-t255 pages=62 -->
-Programme 134 Programme 220 Programme 305
+- **Titre** : Programme 134 Programme 220 Programme 305
 
 | 16 % fonctionnement / intervention | 14% fonctionnement / intervention | 10% fonctionnement/ intervention |
 | --- | --- | --- |
 | 14% (Aide à la presse) 17% (AAI et opérateurs 11% (PIA) 42% (Masse salariale) | 5% (Dotation forfaitaire) 81% (masse salariale) | 57% (Rémunération Banque de France) 33% (masse salariale) |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Le tableau supra reprend les grandes masses des programmes, structurées par type de dépense.
 
@@ -1599,10 +1583,8 @@ Compte tenu du montant important du plan et des incertitudes sous-jacentes, il a
 
 ### 3.3 La démarche de performance
 
-##### Tableau n° 11 : Objectifs et indicateurs de la mission Économie
-
 <!-- tableau id=p064-t459 pages=64 -->
-Tableau n° 11 :  Objectifs et indicateurs de la mission Économie
+- **Titre** : Tableau n° 11 :  Objectifs et indicateurs de la mission Économie
 
 |  |  |  | 2014 |  | 2015 |  | PLF 2016 |  | Évolution 2014-16 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1614,9 +1596,9 @@ Tableau n° 11 :  Objectifs et indicateurs de la mission Économie
 | › | P220 | 5 |  | 4 |  | 4 |  | -20% |  |
 | › | P305 | 9 |  | 8 |  | 8 |  | -11%% |  |
 | Total |  |  | 25 |  | 18 |  | 18 |  | -31% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après PAP.
+- **Source** : Cour des comptes d’après PAP.
+<!-- /tableau -->
 
 [^116]: 116 La création du programme 343 en est d’ailleurs une illustration : c’est parce que les montants cumulés des projets éligibles à un accord préalable de principe entre 2012 et 2014 avaient dépassé l’enveloppe de 900 M€ prévue sur le PIA que l’ouverture d’AE complémentaires, portées par ce nouveau programme, a été nécessaire. 117 Paul Champsaur, Mission sur la transition vers les réseaux à très haut débit et l’extinction du réseau de cuivre. Rapport final. Décembre 2014.
 
@@ -1626,7 +1608,7 @@ Source : Cour des comptes d’après PAP.
 Le nombre d’objectifs et d’indicateurs de la mission est stable par rapport à l’année précédente, où il avait sensiblement diminué (-25% d’objectifs et -31% d’indicateurs sur la période 2014-2016). Cette diminution ne constitue toutefois pas un objectif en soi, et il pourrait a contrario être intéressant de se rapprocher des préconisations prévues dans le cadre du débat d’orientation des finances publiques : moins d’objectifs par programme (2,2 par programme en 2015 contre 4 pour la mission Économie) et deux indicateurs par objectif (contre 1,5 sur la mission Économie).
 
 <!-- tableau id=p065-t320 pages=65 -->
-Les deux indicateurs identifiés comme « les plus représentatifs » de la mission dans le PAP relèvent du programme 134 :
+- **Titre** : Les deux indicateurs identifiés comme « les plus représentatifs » de la mission dans le PAP relèvent du programme 134 :
 
 |  | Objectif mission |  | Indicateur |
 | --- | --- | --- | --- |
@@ -1797,10 +1779,8 @@ RSI Régime spécial des indépendants SCSP Subventions pour charges de service 
 
 #### Annexe n° 2 : Les dispositifs d’intervention sur le programme 134
 
-##### Tableau n° 12 : Les dispositifs d’intervention sur le programme 134 (en M€)
-
 <!-- tableau id=p078-t274 pages=78 -->
-Tableau n° 12 :  Les dispositifs d’intervention sur le programme 134 (en M€)
+- **Titre** : Tableau n° 12 :  Les dispositifs d’intervention sur le programme 134 (en M€)
 
 |  | 2014 | 2015 | Évolution |
 | --- | --- | --- | --- |
@@ -1826,9 +1806,9 @@ Tableau n° 12 :  Les dispositifs d’intervention sur le programme 134 (en M€
 | PIA 2015 |  | 100 |  |
 | Total | 427,4 | 369,26 | -13,6% |
 | Total après retraitement | 194,4 | 139,26 | -28,4% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données CBCM et réponses aux questionnaires
+- **Source** : Cour des comptes d’après données CBCM et réponses aux questionnaires
+<!-- /tableau -->
 
 <!-- p. 79 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE ÉCONOMIE 79 -->
@@ -1873,10 +1853,8 @@ Source : Rapport de septembre 2014 du comité de suivi du CICE
 
 ##### COUR DES COMPTES
 
-#### Annexe n° 4 : Les grands agrégats financiers de la mission et les retraitements opérés (en M€)
-
 <!-- tableau id=p082-t202 pages=82 -->
-Annexe n° 4 : Les grands agrégats financiers de la mission et les retraitements opérés (en M€)
+- **Titre** : Annexe n° 4 : Les grands agrégats financiers de la mission et les retraitements opérés (en M€)
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

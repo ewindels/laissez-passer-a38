@@ -207,7 +207,7 @@ Pour le programme « Transmission des savoirs et démocratisation de la culture 
 ### OBJECTIF MCB.1 (P175.2) : Accroître l'accès du public au patrimoine national
 
 <!-- tableau id=p011-t322 pages=11 -->
-Indicateur P175.2.2 : Fréquentation des institutions patrimoniales et architecturales (du point de vue du citoyen)
+- **Titre** : Indicateur P175.2.2 : Fréquentation des institutions patrimoniales et architecturales (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -219,7 +219,7 @@ Indicateur P175.2.2 : Fréquentation des institutions patrimoniales et architect
 ### OBJECTIF MCB.2 (P224.1) : Améliorer l’insertion professionnelle des diplômés de l’enseignement supérieur
 
 <!-- tableau id=p011-t557 pages=11 -->
-Indicateur P224.1.1 : Taux d’insertion professionnelle des diplômés de l'enseignement supérieur Culture (du point de vue du citoyen)
+- **Titre** : Indicateur P224.1.1 : Taux d’insertion professionnelle des diplômés de l'enseignement supérieur Culture (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -237,7 +237,7 @@ Indicateur P224.1.1 : Taux d’insertion professionnelle des diplômés de l'ens
 ### Indicateur P224.2.1 : Part des enfants et adolescents ayant bénéficié d’une action d'éducation artistique et
 
 <!-- tableau id=p012-t188 pages=12 -->
-culturelle (du point de vue de l'usager)
+- **Titre** : culturelle (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -247,7 +247,7 @@ culturelle (du point de vue de l'usager)
 ### OBJECTIF MCB.4 (P131.1) : Inciter à l'innovation et à la diversité de la création
 
 <!-- tableau id=p012-t356 pages=12 -->
-Indicateur P131.1.1 : Renouvellement des bénéficiaires des dispositifs de soutien à la création (du point de vue du citoyen)
+- **Titre** : Indicateur P131.1.1 : Renouvellement des bénéficiaires des dispositifs de soutien à la création (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -445,10 +445,9 @@ Après déversement des dépenses de l’action 07, les dépenses complètes du 
 
 Ces écarts correspondent essentiellement à l’évolution des ressources budgétaires en gestion (ouvertures de crédits, notamment sur le programme 175) et à leur consommation.
 
-### DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
-
-<!-- tableau id=p019-t307 pages=19 unite="(en milliers d’euros)" -->
-DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
+<!-- tableau id=p019-t307 pages=19 -->
+- **Titre** : DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -470,10 +469,12 @@ DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 | › 224_07 - Fonctions de soutien du ministère | 747 473 | -169 172 | -550 171 | 28 130 | -96,2 | 16 885 | \+66,6 |
 | Total de la Mission | 2 601 281 | 0 | -37 114 | 2 564 167 | -1,4 | 2 553 286 | \+0,4 |
 
-* (y.c. FDC et ADP)
+- **Note** : * (y.c. FDC et ADP)
 <!-- /tableau -->
 
-<!-- tableau id=p019-t666 pages=19 unite="(en milliers d’euros)" -->
+<!-- tableau id=p019-t666 pages=19 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des dépenses indirectes vers les missions partenaires bénéficiaires (+) ou en provenance des missions partenaires contributrices (−) | \+37 114 |
@@ -497,7 +498,9 @@ La comptabilité patrimoniale est une comptabilité en droits constatés qui ref
 
 Ces coûts directs résultent donc des données de la comptabilité générale arrêtées, sans préjudice pour leur valeur significative, au 2 mars 2016 (les programmes hors CAC sont exclus de cette présentation).
 
-<!-- tableau id=p020-t273 pages=20 unite="(en milliers d’euros)" -->
+<!-- tableau id=p020-t273 pages=20 -->
+- **Unité** : (en milliers d’euros)
+
 | Programme | 2015 › Coûts directs (a) | 2015 › Dépenses directes (b) | 2015 › Écart (a) – (b) | 2014 › Coûts directs (c) | 2014 › Dépenses directes (d) | 2014 › Écart (c) – (d) |
 | --- | --- | --- | --- | --- | --- | --- |
 | 175 – Patrimoines | 608 967 | 768 925 | -159 958 | 577 201 | 727 181 | -149 981 |
@@ -755,7 +758,7 @@ Les orientations stratégiques pour l’année 2016 s’articulent autour des ax
 ### INDICATEUR 1.1 Amélioration des procédures de signalement, de protection et de conservation
 
 <!-- tableau id=p029-t308 pages=29 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -771,7 +774,7 @@ Mode de calcul de l’indicateur : I = N1/N2 exprimé en % avec : N1 : Nombre de
 ### INDICATEUR 1.2 Part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques
 
 <!-- tableau id=p029-t583 pages=29 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -796,7 +799,7 @@ N2 = Somme des CP exécutés sur les titres 5 et 6 (investissement) pour la rest
 ### INDICATEUR 1.3 Archéologie préventive : Proportion des dossiers d'aménagement reçus faisant l'objet d'un arrêté de prescription de diagnostic et/ou d'un arrêté de prescription de fouilles préventives
 
 <!-- tableau id=p030-t183 pages=30 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -813,7 +816,7 @@ Mode de calcul de l’indicateur : 1ʳᵉ ligne : I = N1 / N2, exprimé en %, o�
 ### INDICATEUR 1.4 Qualité de la maîtrise d'ouvrage Etat
 
 <!-- tableau id=p030-t497 pages=30 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -872,7 +875,7 @@ Le chiffre 2015 du second indicateur est également conforme à la cible : pour 
 ### INDICATEUR 2.1 Accessibilité des collections au public
 
 <!-- tableau id=p032-t332 pages=32 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -895,7 +898,7 @@ Pour mémoire, mode de calcul : 1ère ligne : moyenne des taux d’ouverture quo
 ### INDICATEUR 2.2 mission Fréquentation des institutions patrimoniales et architecturales
 
 <!-- tableau id=p033-t171 pages=33 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -920,7 +923,7 @@ Mode de calcul : 1ère ligne : l’indicateur est égal à la somme des entrées
 ### INDICATEUR 2.3 Taux de satisfaction du public des institutions et des sites patrimoniaux
 
 <!-- tableau id=p034-t171 pages=34 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -975,7 +978,7 @@ Concernant l’accessibilité physique des collections (indicateur 2.1), les ré
 ### INDICATEUR 3.1 Effet de levier de la participation financière de l'Etat dans les travaux de restauration des monuments historiques qui ne lui appartiennent pas
 
 <!-- tableau id=p036-t630 pages=36 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -996,7 +999,7 @@ N2 = montant total des participations financières apportées par le ministère 
 ### INDICATEUR 3.2 Taux de ressources propres des institutions patrimoniales et architecturales
 
 <!-- tableau id=p037-t203 pages=37 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1026,10 +1029,8 @@ Le taux de ressources propres des opérateurs musées nationaux est stable (46,8
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p038-t255 pages=38 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1057,10 +1058,8 @@ Le taux de ressources propres des opérateurs musées nationaux est stable (46,8
 <!-- p. 39 -->
 <!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 175 Patrimoines 39 -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p039-t256 pages=39 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1090,10 +1089,8 @@ Le taux de ressources propres des opérateurs musées nationaux est stable (46,8
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p040-t255 pages=40 lignes="Prévision LFI 2014|Consommation 2014" -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1115,10 +1112,8 @@ Le taux de ressources propres des opérateurs musées nationaux est stable (46,8
 | Total des AE consommées |  | 336 383 107 | 107 837 762 | 205 978 891 | 65 387 132 |  | 715 586 892 |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p040-t543 pages=40 lignes="Prévision LFI 2014|Consommation 2014" -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1143,10 +1138,8 @@ Le taux de ressources propres des opérateurs musées nationaux est stable (46,8
 <!-- p. 41 -->
 <!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 175 Patrimoines 41 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p041-t237 pages=41 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2014 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Consommées en 2015 (*) | Crédits de paiement › Consommés en 2014 (*) | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Consommés en 2015 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1170,10 +1163,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p041-t634 pages=41 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2014 | Autorisations d’engagement › Prévues en LFI pour 2015 | Autorisations d’engagement › Ouvertes en 2015 | Crédits de paiement › Ouverts en 2014 | Crédits de paiement › Prévus en LFI pour 2015 | Crédits de paiement › Ouverts en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1187,10 +1178,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p042-t274 pages=42 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1201,20 +1190,16 @@ DÉCRETS DE TRANSFERT
 | Total |  | 3 676 359 |  | 3 676 359 |  | 200 000 |  | 300 000 |
 <!-- /tableau -->
 
-### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p042-t429 pages=42 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 21/08/2015 |  | 500 000 |  | 500 000 |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS D'AVANCE
-
 <!-- tableau id=p042-t538 pages=42 -->
-DÉCRETS D'AVANCE
+- **Titre** : DÉCRETS D'AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1224,10 +1209,8 @@ DÉCRETS D'AVANCE
 | Total |  | 465 820 |  |  |  | 14 100 000 |  | 16 569 225 |
 <!-- /tableau -->
 
-### DÉCRETS D'ANNULATION
-
 <!-- tableau id=p042-t681 pages=42 -->
-DÉCRETS D'ANNULATION
+- **Titre** : DÉCRETS D'ANNULATION
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1240,20 +1223,16 @@ DÉCRETS D'ANNULATION
 <!-- p. 43 -->
 <!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 175 Patrimoines 43 -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p043-t138 pages=43 -->
-ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/03/2015 |  | 4 896 316 |  | 14 577 166 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p043-t246 pages=43 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1262,10 +1241,8 @@ ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 | Total |  | 90 871 162 |  | 25 533 612 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p043-t377 pages=43 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1284,10 +1261,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 | Total | 0 | 6 535 549 | 0 | 7 345 716 |  |  |  |  |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
-
 <!-- tableau id=p043-t628 pages=43-44 -->
-OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
+- **Titre** : OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1309,20 +1284,16 @@ OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
 <!-- p. 44 -->
 <!-- entete-page: 44 Patrimoines Programme n° 175 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p044-t233 pages=44 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/12/2015 |  | 2 000 |  | 2 000 |  |  |  |  |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p044-t341 pages=44 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1338,10 +1309,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2015 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2015. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2015.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (14)
-
-<!-- tableau id=p045-t352 pages=45-47 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (14)
+<!-- tableau id=p045-t352 pages=45-47 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (14)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif pour 2014 | Chiffrage initial pour 2015 | Chiffrage actualisé pour 2015 |
 | --- | --- | --- | --- |
@@ -1380,10 +1350,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (14)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p048-t224 pages=48 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1410,10 +1378,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (14)
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p048-t571 pages=48 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1486,10 +1452,8 @@ Le budget du programme a en outre été abondé au bénéfice de l’INRAP dans 
 
 Une annulation d’un montant de 793 491 € en AE est intervenue, à la suite des clôtures de tranches fonctionnelles qui n’ont plus vocation à être mobilisées.
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p050-t408 pages=50 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1511,7 +1475,9 @@ La construction du centre de conservation et de ressources (CCR) du Musée des c
 <!-- p. 51 -->
 <!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 51 -->
 
-<!-- tableau id=p051-t123 pages=51 unite="(en euros)" lignes=AE|CP -->
+<!-- tableau id=p051-t123 pages=51 lignes=AE|CP -->
+- **Unité** : (en euros)
+
 |  |  | 2013 et avant › Prévision | 2013 et avant › Consommation | 2014 › Prévision | 2014 › Consommation | 2015 › Prévision | 2015 › Consommation | 2016 › Prévision | 2017 › Prévision | 2018 et après › Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | AE | 34 700 000 | 3 300 000 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -1537,7 +1503,7 @@ CPER 2007-2014
 <!-- /tableau -->
 
 <!-- tableau id=p051-t458 pages=51 -->
-CPER 2015-2020
+- **Titre** : CPER 2015-2020
 
 | Action / Opérateur | PAP 2015 › Rappel du montant initial | Prévision 2015 › Autorisations d’engagement | Prévision 2015 › Crédits de paiement | Consommation 2015 › Autorisations d’engagement | Consommation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
@@ -1550,7 +1516,7 @@ CPER 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p051-t626 pages=51 -->
-Consommation 2015
+- **Titre** : Consommation 2015
 
 | Autorisations d’engagement | Crédits de paiement |
 | --- | --- |
@@ -1586,10 +1552,9 @@ Les crédits engagés dès 2015 ont notamment permis de lancer les opérations s
 
 - pour le patrimoine linguistique : le soutien du fonctionnement de l’office public de la langue basque en Aquitaine.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p052-t540 pages=52-54 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p052-t540 pages=52-54 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1674,10 +1639,8 @@ L’écart entre la LFI et l’exécution 2015 de la catégorie 32 s’explique 
 <!-- p. 55 -->
 <!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 55 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p055-t161 pages=55 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -1688,7 +1651,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p055-t403 pages=55 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1745,10 +1708,8 @@ Les restes à payer sur les crédits gérés par les DRAC concernent essentielle
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Patrimoine monumental
-
 <!-- tableau id=p057-t220 pages=57 -->
-ACTION N° 01 Patrimoine monumental
+- **Titre** : ACTION N° 01 Patrimoine monumental
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1952,10 +1913,8 @@ Ces subventions, versées aux associations sur l'ensemble du territoire, visent 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p062-t692 pages=62 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1966,10 +1925,8 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- p. 63 -->
 <!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 63 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p063-t150 pages=63 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1977,10 +1934,8 @@ DÉPENSES D’INVESTISSEMENT
 | Dépenses pour immobilisations incorporelles de l’État |  | 43 074 |  | 39 474 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p063-t259 pages=63 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1990,20 +1945,16 @@ DÉPENSES D’INTERVENTION
 | Transferts aux autres collectivités | 20 400 232 | 18 406 943 | 22 597 143 | 17 879 964 |
 <!-- /tableau -->
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p063-t393 pages=63 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dotations en fonds propres | 52 333 740 | 69 528 168 | 46 933 740 | 61 672 217 |
 <!-- /tableau -->
 
-### ACTION N° 02 Architecture
-
 <!-- tableau id=p063-t532 pages=63 -->
-ACTION N° 02 Architecture
+- **Titre** : ACTION N° 02 Architecture
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2013,10 +1964,8 @@ ACTION N° 02 Architecture
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p063-t683 pages=63 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2041,10 +1990,8 @@ L’écart avec la LFI (15,96 M€ en AE=CP) s’explique par :
 
 - l’application de la réserve de précaution (0,7 M€ en AE=CP ) - la compensation de la gratuité pour les enseignants détenteurs du « Pass Educ » (0,025 M€ en AE=CP ) - un complément de gestion pour compenser les dépenses liées au sinistre du hall About (0,03 M€ en AE=CP )
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p064-t422 pages=64 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2055,10 +2002,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Initialement prévus en fonctionnement, ces crédits ont essentiellement contribué au paiement de marchés dédiés aux secteurs sauvegardés en région Lorraine telle que la révision du secteur sauvegardé de Metz.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p064-t585 pages=64 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2095,10 +2040,8 @@ Transferts aux collectivités territoriales : 4,05 M€ en AE et 4,01 M€ en CP
 
 - 0,05 M€ en AE et 0,116 M€ en CP ont été affectés à des travaux en espaces protégés.
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p065-t496 pages=65 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2109,10 +2052,8 @@ La dotation en fonds propres versée à la Cité de l'architecture et du patrimo
 
 L'écart à la LFI s'explique par la diminution de la dotation en raison de la réserve de précaution pour 0,05 M€ en AE=CP et par un complément de 0,21 M€ en AE=CP pour compenser les dépenses liées au sinistre du hall About par fongibilité des crédits de fonctionnement de cette action.
 
-### ACTION N° 03 Patrimoine des musées de France
-
 <!-- tableau id=p065-t689 pages=65 -->
-ACTION N° 03 Patrimoine des musées de France
+- **Titre** : ACTION N° 03 Patrimoine des musées de France
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2125,10 +2066,8 @@ ACTION N° 03 Patrimoine des musées de France
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p066-t182 pages=66 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2182,7 +2121,7 @@ Au regard de la LFI 2015, l'exécution présentée ci-dessus intègre les crédi
 Les subventions pour charges de service public des opérateurs se décomposent de la façon suivante : 1. Les opérateurs strictement muséaux: Louvre, Branly, Orsay, Guimet, Fontainebleau, Picasso, Moreau, Henner, MuCEM
 
 <!-- tableau id=p067-t422 pages=67 -->
-Les crédits de fonctionnement pour charges de service public des opérateurs strictement « musées » s'élèvent à 145,62 M€ en AE=CP. Ils sont répartis comme suit :
+- **Titre** : Les crédits de fonctionnement pour charges de service public des opérateurs strictement « musées » s'élèvent à 145,62 M€ en AE=CP. Ils sont répartis comme suit :
 
 | Opérateur | LFI 2015 › AE=CP | RAP 2015 › AE=CP |
 | --- | --- | --- |
@@ -2214,7 +2153,7 @@ Les versements effectués pour ces opérateurs « musées » appellent les préc
 ### 2. Les opérateurs ayant une activité non exclusivement muséale : CNAC-GP et les Arts décoratifs.
 
 <!-- tableau id=p068-t170 pages=68 -->
-Les crédits de fonctionnement pour charge de service public des opérateurs ayant une activité non exclusivement muséale s'élèvent à 81,43 M€ en AE et 80,16 M€ en CP et sont répartis comme suit :
+- **Titre** : Les crédits de fonctionnement pour charge de service public des opérateurs ayant une activité non exclusivement muséale s'élèvent à 81,43 M€ en AE et 80,16 M€ en CP et sont répartis comme suit :
 
 | Opérateur | LFI 2015 › AE=CP | RAP 2015 › AE | RAP 2015 › CP |
 | --- | --- | --- | --- |
@@ -2237,7 +2176,7 @@ Il convient par ailleurs de préciser que :
 - un complément relatif à la compensation des contrats d'apprentissage pour un montant de 0,07 M€ en AE et 0,04 M€ en CP. 3. Les opérateurs sans activité muséale : Institut national d’histoire de l’art et Réunion des musées nationaux-Grand Palais
 
 <!-- tableau id=p068-t522 pages=68 -->
-Les crédits de fonctionnement pour charge de service public des opérateurs ayant une activité « non muséale » s'élèvent à 20,85 M€en AE=CP.
+- **Titre** : Les crédits de fonctionnement pour charge de service public des opérateurs ayant une activité « non muséale » s'élèvent à 20,85 M€en AE=CP.
 
 | Opérateur | LFI 2015 › AE=CP | RAP 2015 › AE=CP |
 | --- | --- | --- |
@@ -2257,10 +2196,8 @@ Pour ces opérateurs, les écarts entre la LFI 2015 et l'exécution constatée e
 <!-- p. 69 -->
 <!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 69 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p069-t150 pages=69 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2281,10 +2218,8 @@ DEPENSES D’INVESTISSEMENT : 8,78 M€ en AE et 11,06 M€ en CP
 
 - Crédits déconcentrés : 2,92 M€ en AE et 1,68 M€ en CP Ces crédits ont été exécutés notamment pour l’aménagement de la maison natale de Clemenceau du musée national de Mouilleron-en-Pareds en région pays de la Loire (0,18 M€ en CP) et pour la rénovation du musée et la mise en valeur des vestiges archéologiques de Blérancourt (1,38 M€ en AE et 1,5 M€ en CP).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p069-t600 pages=69 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2335,7 +2270,7 @@ Dans le cadre de la politique territoriale du ministère, ces crédits ont été
 - Crédits centraux (fonctionnement) : 5,25 M€ en AE et 5,21 M€ en CP
 
 <!-- tableau id=p070-t526 pages=70 -->
-Les principales subventions octroyées sont détaillées dans le tableau ci-dessous :
+- **Titre** : Les principales subventions octroyées sont détaillées dans le tableau ci-dessous :
 
 | Destination de la subvention (en €) | LFI 2015 › AE=CP | RAP 2015 › AE=CP |
 | --- | --- | --- |
@@ -2360,10 +2295,8 @@ Ces crédits ont permis le financement d'actions de promotion, diffusion, récol
 <!-- p. 71 -->
 <!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 71 -->
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p071-t150 pages=71 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2391,10 +2324,8 @@ D'autre part, 8,10 M€ en AE=CP ont financé le plan pluriannuel d'investisseme
 <!-- p. 72 -->
 <!-- entete-page: 72 Patrimoines Programme n° 175 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
-### ACTION N° 04 Patrimoine archivistique et célébrations nationales
-
 <!-- tableau id=p072-t162 pages=72 -->
-ACTION N° 04 Patrimoine archivistique et célébrations nationales
+- **Titre** : ACTION N° 04 Patrimoine archivistique et célébrations nationales
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2404,10 +2335,8 @@ ACTION N° 04 Patrimoine archivistique et célébrations nationales
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p072-t313 pages=72 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2428,10 +2357,8 @@ Les autres dépenses concernent principalement le fonctionnement et la maintenan
 
 La subvention pour charges de service public versée à la Cité de l'architecture et du patrimoine à hauteur de 0,16 M€ en AE=CP est destinée au traitement des archives d'architectes.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p073-t312 pages=73 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2466,10 +2393,8 @@ Ces crédits ont principalement été exécutés en fonctionnement :
 
 - par les archives départementales pour le développement de l’archivage électronique sur le territoire national (AD ESSOR) à hauteur de 0,45 M€ en AE=CP. Les crédits disponibles par rapport à la LFI sont demandés en report sur 2016 soit 1,27 M€ en AE et 0,91 M€ en CP
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p074-t252 pages=74 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2497,10 +2422,8 @@ DEPENSES D’INTERVENTION : 7,14 M€ en AE et 5,26 M€ en CP
 <!-- p. 75 -->
 <!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 75 -->
 
-### ACTION N° 07 Patrimoine linguistique
-
 <!-- tableau id=p075-t162 pages=75 -->
-ACTION N° 07 Patrimoine linguistique
+- **Titre** : ACTION N° 07 Patrimoine linguistique
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2510,10 +2433,8 @@ ACTION N° 07 Patrimoine linguistique
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p075-t313 pages=75 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2522,10 +2443,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Ces crédits ont été fongibilisés vers les crédits d'intervention de cette même action.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p075-t445 pages=75 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2546,10 +2465,8 @@ Les crédits d’intervention destinés à assurer les missions de la délégati
 
 - Crédits déconcentrés : 1,24 M€ en AE et en CP Ces crédits ont notamment contribué au financement de multiples actions de valorisation et de promotion de la langue française et des langues de France.
 
-### ACTION N° 08 Acquisition et enrichissement des collections publiques
-
 <!-- tableau id=p076-t393 pages=76 -->
-ACTION N° 08 Acquisition et enrichissement des collections publiques
+- **Titre** : ACTION N° 08 Acquisition et enrichissement des collections publiques
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2559,10 +2476,8 @@ ACTION N° 08 Acquisition et enrichissement des collections publiques
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p076-t544 pages=76 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2573,10 +2488,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Une subvention pour charge de service public a été versée au centre des monuments nationaux pour 0,05 M€ en AE = CP pour des opérations d'inventaires liées aux acquisitions.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p076-t717 pages=76 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2598,10 +2511,8 @@ Le Fonds du patrimoine bénéficie à tous les domaines d'intervention du progra
 
 - un fond d'archives d'Edouard Glissant pour la Bibliothèque nationale de France (0,15 M€), classé Trésor national.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p077-t505 pages=77 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2630,10 +2541,8 @@ Musée d'Art et d'Histoire (0,1 M€ en AE=CP). Il en va de même pour un bouque
 
 - Crédits déconcentrés : 0,2 M€ en AE=CP Ces dépenses ont permis aux DRAC de financer l'enrichissement des collections des musées territoriaux pour un montant de 0,2 M€ en AE = CP.
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p078-t316 pages=78 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2647,10 +2556,8 @@ Au regard de la LFI, les crédits complémentaires ouverts aux établissements p
 <!-- p. 79 -->
 <!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 79 -->
 
-### ACTION N° 09 Patrimoine archéologique
-
 <!-- tableau id=p079-t162 pages=79 -->
-ACTION N° 09 Patrimoine archéologique
+- **Titre** : ACTION N° 09 Patrimoine archéologique
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2672,10 +2579,8 @@ L’exécution sur l’action 9 « Patrimoine archéologique » fait apparaître
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p079-t580 pages=79 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2696,10 +2601,8 @@ Dépenses de fonctionnement courant : 3,34 M€ en AE et 3,16 M€ en CP
 
 Outre les crédits alloués en LFI à l’Institut national de recherches archéologiques (INRAP) (4,81 M€ en AE=CP après mise en réserve), un complément de 42,49 M€ en AE=CP a été versé. L'INRAP ne disposait pas des crédits suffisants pour faire face aux difficultés de recouvrement de la redevance d’archéologie préventive (RAP) pour financer son fonctionnement courant et sa masse salariale. Par conséquent, en cours de gestion, cet opérateur a bénéficié d'un concours exceptionnel de trésorerie de la part de l’État à hauteur de 25 M€ en AE=CP. Par ailleurs, le Fonds national pour l’archéologie préventive étant également financé par la RAP, 14,09 M€ en AE=CP ont dû être mobilisés pour permettre au Fonds de maintenir ses engagements les plus urgents et d'apurer une partie de sa dette.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p080-t284 pages=80 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2717,10 +2620,8 @@ Les dépenses d'investissement s'élèvent à 0,62 M€ en AE et 3,65 M€ en CP
 
 - le CCE de Poitiers en région Poitou-Charente (0,01 M€ en AE et 0,26 M€ en CP).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p080-t584 pages=80 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2770,10 +2671,9 @@ Transferts aux collectivités territoriales : 1,78 M€ en AE et  4,92 M€ en C
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p082-t233 pages=82 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p082-t233 pages=82 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2783,10 +2683,9 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 | Total | 360 666 | 362 733 | 361 264 | 357 464 | 409 653 | 402 409 |
 <!-- /tableau -->
 
-### FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
-
-<!-- tableau id=p082-t406 pages=82 unite="(en milliers d’euros)" -->
-FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
+<!-- tableau id=p082-t406 pages=82 -->
+- **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’opérateur | Budget initial | Compte financier |
 | --- | --- | --- |
@@ -2796,10 +2695,8 @@ FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p082-t577 pages=82-83 lignes=ETP|ETPT -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | dont contrats aidés | Prévision 2015 (3) › ETPT rémunérés par ce programme (2) | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | dont contrats aidés | Réalisation 2015 › ETPT rémunérés par ce programme (2) | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › hors plafond | dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2847,7 +2744,7 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME C
 (1) La réalisation 2014 reprend la présentation du RAP 2014. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2015 fait référence aux plafonds votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificative 2015.
 
 <!-- tableau id=p083-t567 pages=83 -->
-Le tableau ci-dessous récapitule les emplois financés sur le titre 2 du ministère et supportés par le programme 224 « Transmission des savoirs et démocratisation de la culture » :
+- **Titre** : Le tableau ci-dessous récapitule les emplois financés sur le titre 2 du ministère et supportés par le programme 224 « Transmission des savoirs et démocratisation de la culture » :
 
 |  | Réalisation 2014 (1) | Prévision 2015 (2) | Réalisation 2015 (3) |
 | --- | --- | --- | --- |
@@ -2876,10 +2773,8 @@ Conformément aux années précédentes, les emplois rémunérés sur le budget 
 
 Outre les emplois rémunérés par les opérateurs, des emplois sont directement pris en charge sur les crédits de titre 2 de la mission « Culture », qui sont regroupés sur le programme 224 « Transmission des savoirs et démocratisation de la culture ».
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p084-t264 pages=84 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2014 (1) | Prévision 2015 (3) | Réalisation 2015 |
 | --- | --- | --- | --- |
@@ -2901,10 +2796,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRA
 
 (1) La réalisation 2014 reprend la présentation du RAP 2014. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2015 fait référence aux plafonds votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificative 2015.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p084-t582 pages=84 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | Prévision ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -2969,10 +2862,9 @@ En matière de ressources propres, en comparaison du résultat à celui de l’e
 <!-- p. 87 -->
 <!-- entete-page: PLR 2015 OPÉRATEURS Programme n° 175 Patrimoines 87 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p087-t157 pages=87 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p087-t157 pages=87 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3000,7 +2892,7 @@ Enfin, des crédits ont également été versés en transferts à partir du prog
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p087-t531 pages=87 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3021,7 +2913,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: 88 Patrimoines Programme n° 175 OPÉRATEURS PLR 2015 -->
 
 <!-- tableau id=p088-t130 pages=88 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3046,8 +2938,9 @@ Au niveau du compte de résultat 2015 :
 
 Avertissement
 
-<!-- tableau id=p088-t510 pages=88 unite="(en milliers d’euros)" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p088-t510 pages=88 -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -3061,10 +2954,8 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 <!-- p. 89 -->
 <!-- entete-page: PLR 2015 OPÉRATEURS Programme n° 175 Patrimoines 89 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p089-t138 pages=89 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -3139,10 +3030,9 @@ La structure des dépenses de fonctionnement de l’établissement reste stable 
 
 - les dépenses de fonctionnement hors personnel évoluent peu et atteignent un niveau de 54,01 M€ , soit + 0,4 % par rapport au BI. Cependant, la structure de ces dépenses est significativement différente de la budgétisation initiale : les amortissements de l'établissement à 16,7 M€, progressent de 28,8 %, alors que la baisse d'activité a engendré une baisse des dépenses (notamment des produits de négoce) de l'ordre de 4 M€.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p090-t656 pages=90 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p090-t656 pages=90 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3189,7 +3079,7 @@ Enfin, l'établissement a bénéficié des transferts suivants à partir du prog
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p091-t450 pages=91 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3207,7 +3097,7 @@ Compte de résultat (en milliers d’euros)
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- tableau id=p091-t652 pages=91 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3229,8 +3119,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p092-t208 pages=92 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p092-t208 pages=92 lignes="Prévision 2015|Consommation 2015" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3248,10 +3139,8 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | Total des crédits consommés |  | 46 761 | 37 253 |  | 39 003 | 123 017 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p092-t440 pages=92 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -3309,10 +3198,9 @@ Les ressources d'investissement s'élèvent à 15,5 M€ au CF 2015 et sont en d
 <!-- p. 94 -->
 <!-- entete-page: 94 Patrimoines Programme n° 175 OPÉRATEURS PLR 2015 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p094-t157 pages=94 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p094-t157 pages=94 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3331,7 +3219,7 @@ L'écart entre les crédits votés en LFI 2015 et l'exécution 2015 sur le progr
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p094-t408 pages=94 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3349,7 +3237,7 @@ Compte de résultat (en milliers d’euros)
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- tableau id=p094-t611 pages=94 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3379,8 +3267,9 @@ Les autres ressources d'investissement sont notamment composées de mécénats d
 
 Avertissement
 
-<!-- tableau id=p095-t342 pages=95 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p095-t342 pages=95 lignes="Prévision 2015|Consommation 2015" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3396,10 +3285,8 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | Total des crédits consommés |  | 57 731 | 41 967 |  | 17 041 | 116 739 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p095-t550 pages=95 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -3425,7 +3312,7 @@ Les écarts observés entre le réalisé 2015 et le plafond initial s'expliquent
 ### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
 <!-- tableau id=p096-t150 pages=96 -->
-En tant qu'opérateur intermédiaire PIA 1 (en milliers d’euros)
+- **Titre** : En tant qu'opérateur intermédiaire PIA 1 (en milliers d’euros)
 
 | Crédits reçus en 2010 au titre des dépenses d’avenir (1) | Consommation réalisée cumulée au 31/12/2014 (2) › Crédits engagés | Consommation réalisée cumulée au 31/12/2014 (2) › Crédits consommés | Prévision de consommation en 2015 (2) › Crédits engagés | Prévision de consommation en 2015 (2) › Crédits consommés | Consommation réalisée en 2015 (3) › Crédits engagés | Consommation réalisée en 2015 (3) › Crédits consommés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3435,7 +3322,7 @@ En tant qu'opérateur intermédiaire PIA 1 (en milliers d’euros)
 (1) Sur la base des conventions d’attribution signées du CGI.
 
 <!-- tableau id=p096-t250 pages=96 -->
-En tant que bénéficiaire final PIA 1 (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2014 (1) | Consommation réalisée cumulée au 31/12/2014 (1) | Prévision de crédits reçus au titre de 2015 (2) | Prévision de consommation en 2015 (2) | Crédits reçus au 31/12/2015 (3) | Consommation réalisée au 31/12/2015 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -3477,10 +3364,9 @@ S'agissant des dépenses de fonctionnement, les dépenses globales ont diminué 
 
 L’établissement présente enfin un déficit de fonctionnement de 0,7 M€ contre un déficit initial de 4,15 M€.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p097-t499 pages=97 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p097-t499 pages=97 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3509,7 +3395,7 @@ L'écart entre les crédits votés en LFI 2015 et l'exécution 2015 sur le progr
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p098-t154 pages=98 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3527,7 +3413,7 @@ Compte de résultat (en milliers d’euros)
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- tableau id=p098-t357 pages=98 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3550,8 +3436,9 @@ En 2015, les ressources propres encaissables de fonctionnement sont principaleme
 
 Avertissement
 
-<!-- tableau id=p098-t677 pages=98 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p098-t677 pages=98 lignes="Prévision 2015|Consommation 2015" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3564,10 +3451,8 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 <!-- p. 99 -->
 <!-- entete-page: PLR 2015 OPÉRATEURS Programme n° 175 Patrimoines 99 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p099-t138 pages=99 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -3626,10 +3511,9 @@ Le résultat de 12 M€, en augmentation de 47 % par rapport à 2014 (et +9 % pa
 
 - la baisse des charges de fonctionnement entre 2014 (55 M€) et 2015 (53 M€), hors charges exceptionnelles, qui traduit une maîtrise accrue de la dépense.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p100-t661 pages=100 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p100-t661 pages=100 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3665,7 +3549,7 @@ Enfin, l'établissement a bénéficié d'un transfert de 12 k€ en AE=CP sur le
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p101-t422 pages=101 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3683,7 +3567,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p101-t624 pages=101 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3711,8 +3595,9 @@ En ce qui concerne le tableau de financement abrégé, les autres ressources d'i
 
 Avertissement
 
-<!-- tableau id=p102-t346 pages=102 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p102-t346 pages=102 lignes="Prévision 2015|Consommation 2015" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3722,10 +3607,8 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | Total des crédits consommés |  | 19 021 | 36 178 | 0 | 42 465 | 97 664 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p102-t484 pages=102 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -3772,10 +3655,9 @@ Les travaux préparatoires à l'élaboration d’un contrat de performance ont �
 
 Le bilan du plan achat 2014 a été présenté au CA de l’Établissement le 9 décembre 2014. Le plan pluriannuel achat 2015-2017 a été présenté au conseil d’administration du 23 juin 2015.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p103-t500 pages=103 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p103-t500 pages=103 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3802,7 +3684,7 @@ L'écart entre les crédits votés en LFI 2015 et l'exécution 2015 sur le progr
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p104-t154 pages=104 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3820,7 +3702,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p104-t357 pages=104 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3850,8 +3732,9 @@ Il convient de souligner que, malgré la hausse tarifaire appliquée en 2015, le
 
 Avertissement
 
-<!-- tableau id=p105-t182 pages=105 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p105-t182 pages=105 lignes="Prévision 2015|Consommation 2015" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3869,10 +3752,8 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | Total des crédits consommés |  | 448 | 4 748 |  | 11 283 | 16 479 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p105-t414 pages=105 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -3905,10 +3786,9 @@ Les investissements, qui s’élèvent en 2015 à 2,8 M€, ont principalement p
 
 Le schéma pluriannuel de stratégie immobilière de l'établissement a été approuvé par le conseil d'administration du 2 avril 2012. Le projet d'établissement 2015-2020 « Chambord ou la cité idéale » a été approuvé par le conseil d'administration du 5 novembre 2014 et un contrat de performance est en cours d'élaboration.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p106-t313 pages=106 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p106-t313 pages=106 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3937,10 +3817,8 @@ En investissement, l'écart s'explique par :
 <!-- p. 107 -->
 <!-- entete-page: PLR 2015 OPÉRATEURS Programme n° 175 Patrimoines 107 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p107-t138 pages=107 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -3995,10 +3873,9 @@ L'établissement dispose d'un plan achat qui poursuit le triple objectif de rati
 
 Enfin, l'établissement dispose d'un nouveau contrat de performance pour la période 2015-2017, présenté au conseil d'administration de juillet 2015. Il s'articule autour des trois orientations stratégiques suivantes : structurer et organiser la mission de recherche pour renforcer la vocation scientifique et culturelle de l'Inrap ; adapter l'organisation pour développer la performance globale de l'institut et la cohésion des agents ; agir en coordination avec les acteurs externes pour conforter la légitimité de l’Inrap dans l’exercice de ses missions de service public.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p108-t449 pages=108 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p108-t449 pages=108 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4029,7 +3906,7 @@ L'Inrap a également bénéficié d'un transfert de 350 k€ en AE=CP à partir 
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p109-t154 pages=109 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -4047,7 +3924,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p109-t357 pages=109 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -4072,8 +3949,9 @@ Quant aux charges, elles sont en diminution de 2,23 M€ par rapport à 2014 (-0
 
 Avertissement
 
-<!-- tableau id=p109-t712 pages=109 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p109-t712 pages=109 lignes="Prévision 2015|Consommation 2015" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4086,10 +3964,8 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 <!-- p. 110 -->
 <!-- entete-page: 110 Patrimoines Programme n° 175 OPÉRATEURS PLR 2015 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p110-t164 pages=110 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -4128,10 +4004,9 @@ Le schéma pluriannuel de stratégie immobilière (SPSI) a été adopté lors du
 
 Les Arts-décoratifs ne disposent pas d’un contrat de performance.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p111-t305 pages=111 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p111-t305 pages=111 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4163,10 +4038,8 @@ L'établissement a par ailleurs bénéficié d'un transfert de 10 k€ en AE=CP 
 <!-- p. 112 -->
 <!-- entete-page: 112 Patrimoines Programme n° 175 OPÉRATEURS PLR 2015 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p112-t138 pages=112 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -4203,10 +4076,9 @@ En matière d'investissement, le projet le plus notable est la création au Fort
 
 Le MuCEM, établissement public de création récente, ne dispose pas encore de schéma pluriannuel de stratégie immobilière. Le contrat de performance, en cours d’élaboration, doit être voté en conseil d’administration d’ici la fin de l’année 2016.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p113-t225 pages=113 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p113-t225 pages=113 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4221,7 +4093,7 @@ L'écart entre les crédits votés en LFI 2015 et l'exécution 2015 sur le progr
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p113-t422 pages=113 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -4239,7 +4111,7 @@ Compte de résultat (en milliers d’euros)
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- tableau id=p113-t625 pages=113 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -4269,8 +4141,9 @@ L’exercice 2015 fait apparaître un résultat excédentaire de 2,2 M€ (pour 
 
 Avertissement
 
-<!-- tableau id=p114-t374 pages=114 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p114-t374 pages=114 lignes="Prévision 2015|Consommation 2015" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4301,10 +4174,8 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 <!-- p. 115 -->
 <!-- entete-page: PLR 2015 OPÉRATEURS Programme n° 175 Patrimoines 115 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p115-t138 pages=115 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -4355,10 +4226,9 @@ L'écart avec les prévisions constaté sur les recettes, d'un total de -3,4 M�
 
 La capacité d'autofinancement des investissements s'est trouvée réduite, sous l'effet de la contraction du résultat. Par conséquent, si le montant des investissements réalisés est légèrement inférieur aux prévisions du budget rectificatif (7,5 M€ pour 8,1 M€ prévus, en crédits de paiement), l’exercice 2015 se conclut par un abondement du fonds de roulement limité à 0,2 M€ au lieu des 2,1 M€ prévus.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p116-t530 pages=116 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p116-t530 pages=116 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4386,7 +4256,7 @@ Par ailleurs, l'établissement a bénéficié d'un transfert de 20 k€ en AE=CP
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p117-t168 pages=117 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -4404,7 +4274,7 @@ Compte de résultat (en milliers d’euros)
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- tableau id=p117-t370 pages=117 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -4438,8 +4308,9 @@ La capacité d'autofinancement des investissements s'est trouvée réduite, sous
 
 Avertissement
 
-<!-- tableau id=p118-t308 pages=118 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p118-t308 pages=118 lignes="Prévision 2015|Consommation 2015" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4449,10 +4320,8 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | Total des crédits consommés |  | 11 444 | 24 201 |  | 7 534 | 43 179 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p118-t446 pages=118 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -4514,10 +4383,9 @@ La part des ressources propres de l’établissement représente 55 % du total d
 
 Le montant des ressources propres est en légère hausse par rapport à 2014 (+2,2 %), sous l’effet principalement d’un rattrapage dans le versement des recettes liées au Paris Museum Pass au titre de l’année 2014. Hors billetterie, les ressources propres de fonctionnement de l’établissement sont en baisse (-4,7 %), principalement en raison d’une baisse des recettes de mécénat et d’un décalage de l’ouverture du Louvre Abu Dhabi.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p120-t219 pages=120 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p120-t219 pages=120 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4538,7 +4406,7 @@ L'écart entre les crédits votés en LFI 2015 et l'exécution 2015 sur le progr
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p120-t455 pages=120 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -4556,7 +4424,7 @@ Compte de résultat (en milliers d’euros)
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- tableau id=p120-t658 pages=120 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -4584,8 +4452,9 @@ En investissement, les autres subventions proviennent essentiellement de la rég
 
 Avertissement
 
-<!-- tableau id=p121-t344 pages=121 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p121-t344 pages=121 lignes="Prévision 2015|Consommation 2015" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4601,10 +4470,8 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | Total des crédits consommés |  | 110 933 | 66 052 |  | 42 315 | 219 300 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p121-t539 pages=121 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -4649,10 +4516,9 @@ L’établissement ne dispose pas de contrat de performance.
 
 Enfin, Le premier plan d'action achats de l’établissement a été présenté au conseil d'administration le 8 juillet 2015. Ses principales orientations consistent à développer la mutualisation, notamment des achats d'électricité et de gaz, et à rationaliser les achats sur certains segments hors production (immobilier, logistique, informatique), ainsi que sur certains segments de production (achat d'espaces publicitaires, impression). Ainsi, seul un véhicule sur deux sera désormais remplacé.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p122-t708 pages=122 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p122-t708 pages=122 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4679,10 +4545,8 @@ En investissement, l'écart entre les crédits votés en LFI 2015 et l'exécutio
 
 - le versement d'une subvention complémentaire de 599 k€ en AE=CP pour soutenir les acquisitions du musée, notamment celle d'un trésor national, une aiguière en porcelaine de Chine de l'époque Ming (Empereur Yongle, XV e).
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p123-t316 pages=123 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -4711,10 +4575,9 @@ L'année 2015 a également été fortement marquée par le projet de rapprocheme
 <!-- p. 124 -->
 <!-- entete-page: 124 Patrimoines Programme n° 175 OPÉRATEURS PLR 2015 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p124-t157 pages=124 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p124-t157 pages=124 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4730,10 +4593,8 @@ L'écart entre les crédits votés en LFI 2015 et l'exécution 2015 sur le progr
 
 - le versement d'une subvention complémentaire d'investissement 50 k€ en AE=CP pour la rénovation du jardin d'hiver.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p124-t366 pages=124 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -4768,10 +4629,9 @@ L'année 2015 a également été fortement marquée par le projet de rapprocheme
 
 Le schéma pluriannuel de stratégie immobilière (SPSI) de l'établissement a été approuvé le 22 juin 2011. Le conseil d’administration du 19 avril 2016 a approuvé la mise en œuvre du schéma directeur de restauration et d’aménagement du Grand Palais pour un coût évalué à 466 M€, dont 35,7 M€ d’études qui seront conduites jusqu’en 2019.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p125-t342 pages=125 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p125-t342 pages=125 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4787,10 +4647,8 @@ L'écart entre les crédits votés en LFI 2015 et l'exécution 2015 sur le progr
 
 - l'ajustement à la hausse de la subvention pour charges de service public (+100 k€ en AE=CP) afin d'abonder le fonds de roulement du futur établissement public « Moreau-Henner », dans le cadre de sa création prévue en 2016.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p125-t551 pages=125 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -4827,10 +4685,9 @@ La rédaction du contrat de performance pour la période 2016-2018 a été final
 
 Le plan d’action achat du Musée Picasso (bilan 2015 et plan pour 2016-2019) a été présenté pour information au Conseil d’administration le 26 février 2016. Conformément à son plan d’action achat 2015, le Musée Picasso a poursuivi ses actions de mutualisation. Ainsi en 2015, il a confié à l’UGAP et au SAE une partie de ses achats, notamment la location de ses photocopieurs, le mobilier de bureau et la fourniture d’électricité. Le Musée Picasso a utilisé un autre levier d’optimisation des achats, en recourant systématiquement à la négociation dans le cadre des procédures adaptées, ce qui a conduit à un gain achats de 3 % en moyenne.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p126-t614 pages=126 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p126-t614 pages=126 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4843,10 +4700,8 @@ FINANCEMENT DE L’ÉTAT
 <!-- p. 127 -->
 <!-- entete-page: PLR 2015 OPÉRATEURS Programme n° 175 Patrimoines 127 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p127-t150 pages=127 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -4889,10 +4744,9 @@ Un plan d’action achats est présenté chaque année au conseil d’administra
 
 Enfin, le précédent contrat de performance a couvert la période 2013-2015. Un nouveau COP doit être préparé en 2016.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p128-t359 pages=128 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p128-t359 pages=128 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4920,7 +4774,7 @@ L'écart entre les crédits de fonctionnement votés en LFI 2015 et l'exécution
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p129-t154 pages=129 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -4938,7 +4792,7 @@ Compte de résultat (en milliers d’euros)
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- tableau id=p129-t357 pages=129 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -4970,8 +4824,9 @@ Enfin, les autres ressources d'investissement se composent de mécénats financi
 
 Avertissement
 
-<!-- tableau id=p130-t182 pages=130 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p130-t182 pages=130 lignes="Prévision 2015|Consommation 2015" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4981,10 +4836,8 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | Total des crédits consommés |  | 57 563 | 86 731 |  | 7 198 | 151 492 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p130-t321 pages=130 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -5011,7 +4864,7 @@ La baisse des emplois hors plafond entre 2014 et 2015 est due à la diminution d
 ### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
 <!-- tableau id=p130-t702 pages=130 -->
-En tant que bénéficiaire final PIA 1 (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2014 (1) | Consommation réalisée cumulée au 31/12/2014 (1) | Prévision de crédits reçus au titre de 2015 (2) | Prévision de consommation en 2015 (2) | Crédits reçus au 31/12/2015 (3) | Consommation réalisée au 31/12/2015 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -5185,7 +5038,7 @@ Le programme de La Belle Saison a été construit à partir de propositions arti
 ### INDICATEUR 1.1 mission Renouvellement des bénéficiaires des dispositifs de soutien à la création
 
 <!-- tableau id=p136-t308 pages=136 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5218,7 +5071,7 @@ Pour le second sous-indicateur, les données de quatre DRAC ne sont pas disponib
 ### INDICATEUR 1.2 Place de la création dans la programmation des structures de production subventionnées
 
 <!-- tableau id=p136-t683 pages=136 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5264,7 +5117,7 @@ Dans les autres institutions (hors répertoire), le taux de création continue �
 ### INDICATEUR 2.1 Équilibre financier des opérateurs
 
 <!-- tableau id=p138-t232 pages=138 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5304,7 +5157,7 @@ Mode de calcul : compte tenu de la date d’approbation des comptes financiers d
 ### INDICATEUR 2.2 Promotion de l'emploi artistique
 
 <!-- tableau id=p138-t581 pages=138 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5359,7 +5212,7 @@ Dans le secteur des arts plastiques, l’État a la maîtrise des acquisitions d
 ### INDICATEUR 3.1 Fréquentation des lieux subventionnés
 
 <!-- tableau id=p140-t232 pages=140 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5436,7 +5289,7 @@ Dans le secteur des arts plastiques, les résultats de fréquentation apparaisse
 ### INDICATEUR 4.1 Effort de diffusion territoriale
 
 <!-- tableau id=p142-t232 pages=142 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5469,7 +5322,7 @@ N2 = Nombre total d’expositions réalisées par les FRAC (dans et hors les mur
 ### INDICATEUR 4.2 Intensité de représentation et de diffusion des spectacles
 
 <!-- tableau id=p142-t563 pages=142 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5546,10 +5399,8 @@ Malgré cette volonté politique forte de progression du nombre de représentati
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p145-t255 pages=145 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5564,10 +5415,8 @@ Malgré cette volonté politique forte de progression du nombre de représentati
 | Total des AE consommées |  | 277 015 041 | -550 188 | 418 974 894 | 27 438 158 | 722 877 905 |  |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p145-t470 pages=145 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5587,10 +5436,8 @@ Malgré cette volonté politique forte de progression du nombre de représentati
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p146-t255 pages=146 lignes="Prévision LFI 2014|Consommation 2014" -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5602,10 +5449,8 @@ Malgré cette volonté politique forte de progression du nombre de représentati
 | Total des AE consommées |  | 279 737 842 | 290 230 | 428 432 853 | 24 727 461 |  | 733 188 386 |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p146-t428 pages=146 lignes="Prévision LFI 2014|Consommation 2014" -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5620,10 +5465,8 @@ Malgré cette volonté politique forte de progression du nombre de représentati
 <!-- p. 147 -->
 <!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 131 Création 147 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p147-t237 pages=147 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2014 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Consommées en 2015 (*) | Crédits de paiement › Consommés en 2014 (*) | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Consommés en 2015 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5647,10 +5490,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p147-t626 pages=147 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2014 | Autorisations d’engagement › Prévues en LFI pour 2015 | Autorisations d’engagement › Ouvertes en 2015 | Crédits de paiement › Ouverts en 2014 | Crédits de paiement › Prévus en LFI pour 2015 | Crédits de paiement › Ouverts en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5664,20 +5505,16 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p148-t274 pages=148 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 21/08/2015 |  | 750 000 |  | 750 000 |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS D'AVANCE
-
 <!-- tableau id=p148-t382 pages=148 -->
-DÉCRETS D'AVANCE
+- **Titre** : DÉCRETS D'AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5685,10 +5522,8 @@ DÉCRETS D'AVANCE
 | Total |  | 709 835 |  | 2 011 086 |  |  |  |  |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p148-t515 pages=148 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5697,10 +5532,8 @@ ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 | Total |  | 13 461 496 |  | 2 596 108 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
-
 <!-- tableau id=p148-t646 pages=148-149 -->
-OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
+- **Titre** : OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5719,20 +5552,16 @@ OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
 <!-- p. 149 -->
 <!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 131 Création 149 -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p149-t221 pages=149 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/12/2015 |  | 6 000 |  | 6 000 |  |  |  |  |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p149-t330 pages=149 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5748,10 +5577,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2015 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2015. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2015.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (8)
-
-<!-- tableau id=p150-t352 pages=150-151 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (8)
+<!-- tableau id=p150-t352 pages=150-151 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (8)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif pour 2014 | Chiffrage initial pour 2015 | Chiffrage actualisé pour 2015 |
 | --- | --- | --- | --- |
@@ -5777,10 +5605,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (8)
 <!-- p. 151 -->
 <!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 131 Création 151 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
-
-<!-- tableau id=p151-t448 pages=151-152 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
+<!-- tableau id=p151-t448 pages=151-152 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage définitif pour 2014 | Chiffrage initial pour 2015 | Chiffrage actualisé pour 2015 |
 | --- | --- | --- | --- |
@@ -5804,10 +5631,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p153-t224 pages=153 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5824,10 +5649,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p153-t467 pages=153 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5839,7 +5662,7 @@ PASSAGE DU PLF À LA LFI
 Dans le cadre du projet de loi de finances pour 2015, le programme « Création » a demandé au Parlement l’ouverture de 717,73 M€ en AE et 734,26 M€ en CP. À l’occasion du débat parlementaire, les amendements votés en seconde lecture par l’Assemblée nationale et le Sénat (d’un montant global de 1,8 M€ en AE=CP) ont porté les crédits du programme à 719,54 M€ en AE et 736,07 M€ en CP. Il convient de préciser que 0,35 M€ ont été prévus au titre des ouvertures par voie d’attributions de produit.
 
 <!-- tableau id=p153-t659 pages=153 -->
-Le tableau ci-dessous détaille par action le passage du PLF à la LFI :
+- **Titre** : Le tableau ci-dessous détaille par action le passage du PLF à la LFI :
 
 |  | PLF 2015 › AE | PLF 2015 › CP | Amendement Assemblée nationale (réserve parlementaire) › AE | Amendement Assemblée nationale (réserve parlementaire) › CP | Amendement Sénat (réserve parlementaire) › AE | Amendement Sénat (réserve parlementaire) › CP | LFI 2015 › AE | LFI 2015 › CP | Prévisions d'ADP › AE | Prévisions d'ADP › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5863,10 +5686,8 @@ Les mouvements réglementaires et législatifs se décomposent comme suit :
 
 Le montant des ouvertures d’attribution de produits s’est élevé en 2015 à 597 238 € en AE=CP en faveur du Mobilier national.
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p154-t512 pages=154 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5909,7 +5730,7 @@ CPER 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p155-t452 pages=155 -->
-Consommation 2015
+- **Titre** : Consommation 2015
 
 | Autorisations d’engagement | Crédits de paiement |
 | --- | --- |
@@ -5935,10 +5756,9 @@ Action 1 Les crédits consommés en AE et CP ont notamment bénéficié à la SM
 
 Action 2 Les CP ont bénéficié à l’opération de rénovation de l’Espace d’art concret, centre d’art contemporain de Mouans-Sartoux (Provence-Alpes-Côte d’Azur), engagée en 2014 et inscrite dans le CPER en 2015.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p156-t215 pages=156-157 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p156-t215 pages=156-157 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5998,7 +5818,7 @@ SUBVENTIONS AUX OPÉRATEURS
 <!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 157 -->
 
 <!-- tableau id=p157-t363 pages=157 -->
-La différence entre la somme des subventions pour charges de service public indiquées dans la partie « Justification au premier euro » et celle résultant des fiches opérateurs s’explique comme suit :
+- **Titre** : La différence entre la somme des subventions pour charges de service public indiquées dans la partie « Justification au premier euro » et celle résultant des fiches opérateurs s’explique comme suit :
 
 | en AE = CP | LFI | Exécution |
 | --- | --- | --- |
@@ -6018,10 +5838,8 @@ La différence entre la somme des subventions pour charges de service public ind
 <!-- p. 158 -->
 <!-- entete-page: 158 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p158-t161 pages=158 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -6032,7 +5850,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p158-t403 pages=158 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6081,10 +5899,8 @@ Il est à noter que la majeure partie des restes à payer des services déconcen
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Soutien à la création, à la production et à la diffusion du spectacle vivant
-
 <!-- tableau id=p160-t220 pages=160 -->
-ACTION N° 01 Soutien à la création, à la production et à la diffusion du spectacle vivant
+- **Titre** : ACTION N° 01 Soutien à la création, à la production et à la diffusion du spectacle vivant
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6104,10 +5920,8 @@ Sur ce montant, la consommation des crédits 2015 s’est élevée à 663,73 M�
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p160-t587 pages=160 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6129,7 +5943,7 @@ Le solde correspond à divers dépenses exécutées par erreur d’imputation su
 ### Subventions pour charges de service public
 
 <!-- tableau id=p161-t161 pages=161 -->
-Les subventions pour charges de service public versées par le programme « Création » s’élèvent à 261,66 M€ en AE=CP et sont réparties entre opérateurs comme suit :
+- **Titre** : Les subventions pour charges de service public versées par le programme « Création » s’élèvent à 261,66 M€ en AE=CP et sont réparties entre opérateurs comme suit :
 
 | Nom de l'opérateur | LFI › AE=CP | Exécution › AE=CP |
 | --- | --- | --- |
@@ -6166,10 +5980,8 @@ L'exécution, supérieure de 0,21 M€ en AE=CP par rapport à la LFI s'explique
 
 Le détail de ces mouvements est décliné par structure dans le volet opérateur du rapport annuel de performance.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p161-t730 pages=161 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6184,7 +5996,7 @@ Parmi les opérations d’investissement réalisées en 2015 figure en premier l
 -des rétablissements de crédits à hauteur de 1,03 M€ en AE=CP (se traduisant dans Chorus par une consommation négative) obtenus en 2015 au titre de la clôture de certaines opérations dont la maîtrise d’ouvrage a été assurée par l’OPPIC ; - un retrait d’engagement juridique sur années antérieures d’un montant de 0,22 M€ en AE (se traduisant également par une consommation négative dans Chorus).
 
 <!-- tableau id=p162-t374 pages=162 -->
-Le détail des dépenses d’investissement et des écarts entre exécution et LFI est retracé dans le tableau ci-dessous :
+- **Titre** : Le détail des dépenses d’investissement et des écarts entre exécution et LFI est retracé dans le tableau ci-dessous :
 
 | Opération | LFI › AE | LFI › CP | Exécution › AE | Exécution › CP |
 | --- | --- | --- | --- | --- |
@@ -6196,10 +6008,8 @@ Le détail des dépenses d’investissement et des écarts entre exécution et L
 | Total dépenses d’investissement – Action 01 | 6 600 000 € | 16 205 329 € | -1 159 526 € | 4 076 702 € |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p162-t519 pages=162 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6233,7 +6043,7 @@ A -  DEPENSES D’INTERVENTION SUR CREDITS CENTRAUX
 ### 1) Les dépenses d’intervention en fonctionnement de l’administration centrale
 
 <!-- tableau id=p163-t354 pages=163 -->
-L’exécution des dépenses d’intervention sur crédits centraux s’élève à 80,31 M€ en AE et 80,45 M€ en CP à comparer avec la prévision de la LFI à hauteur de 78,66 M€ en AE=CP.
+- **Titre** : L’exécution des dépenses d’intervention sur crédits centraux s’élève à 80,31 M€ en AE et 80,45 M€ en CP à comparer avec la prévision de la LFI à hauteur de 78,66 M€ en AE=CP.
 
 | Projets | LFI | Exécution (CP) |
 | --- | --- | --- |
@@ -6300,10 +6110,8 @@ Structuration des professions et de l'économie du secteur du spectacle vivant :
 
 Philharmonie de Paris 10,5 M€ en AE=CP ont été versés au titre de la subvention de fonctionnement de l’association en charge de la construction et de la préfiguration de la Philharmonie de Paris. L’écart de 0,7 M€ en AE=CP par rapport à la prévision de la LFI se justifie par le financement d’une partie des surcoûts de fonctionnement liés à la nécessité d'achever le chantier dans les délais impartis.
 
-### 2) Les dépenses d’intervention en investissement de l’administration centrale
-
 <!-- tableau id=p165-t512 pages=165 -->
-2) Les dépenses d’intervention en investissement de l’administration centrale
+- **Titre** : 2) Les dépenses d’intervention en investissement de l’administration centrale
 
 | Opération | LFI › AE | LFI › CP | Exécution › AE | Exécution › CP |
 | --- | --- | --- | --- | --- |
@@ -6341,10 +6149,8 @@ Les dépenses d’un montant de 1,33 M€ en AE et 0,60 M€ en CP ont contribu�
 
 B -  DEPENSES D’INTERVENTION SUR CREDITS DECONCENTRES
 
-### 1) Les dépenses d'intervention en fonctionnement de l'administration déconcentrée
-
 <!-- tableau id=p166-t318 pages=166 -->
-1) Les dépenses d'intervention en fonctionnement de l'administration déconcentrée
+- **Titre** : 1) Les dépenses d'intervention en fonctionnement de l'administration déconcentrée
 
 | Typologie des bénéficiaires des crédits d’intervention déconcentrés | LFI 2015 (AE=CP) | Exécution 2015 (AE=CP) | Nombre de bénéficiaires | Subvention minimum | Subvention maximum | Subvention moyenne |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6429,10 +6235,8 @@ Dans le cadre des actuels contrats de plans État-Région (2015-2020), les créd
 
 6,97 M€ en CP ont été consommés. Ces crédits ont notamment permis de solder tout ou partie des restes à payer pour la scène nationale de Sénart et le Théâtre du Quartier d’Ivry (Île-de-France), le Théâtre national de Bretagne ou la Friche de la Belle de mai (Provence-Alpes-Côte d’azur).
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p168-t284 pages=168 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6443,7 +6247,7 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 ### Dotation en fonds propres
 
 <!-- tableau id=p168-t419 pages=168 -->
-Les dépenses de dotations en fonds propres s’élèvent à 24,51 M€ en AE et 22,71 M€ en CP et se répartissent entre opérateurs comme suit :
+- **Titre** : Les dépenses de dotations en fonds propres s’élèvent à 24,51 M€ en AE et 22,71 M€ en CP et se répartissent entre opérateurs comme suit :
 
 | Nom de l'opérateur | LFI › AE=CP | Exécution › AE | Exécution › CP |
 | --- | --- | --- | --- |
@@ -6490,10 +6294,8 @@ En 2015, les travaux de la salle de répétition sont entrés dans une phase act
 
 Ces dépenses correspondent à l’achat de 10 parts sociales par le ministère de la Culture et de la Communication pour permettre à l’État de continuer de siéger dans les organes de gouvernance de la Maison de la danse, dans le cadre de l’évolution du statut juridique de cette institution en société de coopération d’intérêt collectif.
 
-### ACTION N° 02 Soutien à la création, à la production et à la diffusion des arts plastiques
-
 <!-- tableau id=p169-t491 pages=169 -->
-ACTION N° 02 Soutien à la création, à la production et à la diffusion des arts plastiques
+- **Titre** : ACTION N° 02 Soutien à la création, à la production et à la diffusion des arts plastiques
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6516,10 +6318,8 @@ Sur ce montant, la consommation des crédits 2015 s’est élevée à 59,15 M€
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p170-t182 pages=170 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6551,10 +6351,8 @@ Ce niveau de consommation des crédits s'explique principalement par une répart
 
 Initialement budgétés pour faire face aux surcoûts induits par les titularisations effectuées en application de la loi dite « Sauvadet », 0,08 M€ ont été redéployés pour participer au financement du fonds d’urgence pour le spectacle vivant mis en place à la suite des attentats. Les surcoûts des titularisations ont été assumés sous plafond par le titre 2 du ministère.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p170-t725 pages=170 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6565,7 +6363,7 @@ DÉPENSES D’INVESTISSEMENT
 <!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 171 -->
 
 <!-- tableau id=p171-t151 pages=171 -->
-Les dépenses d’investissement s’élèvent à 0,6 M€ en AE et 1 M€ en CP et se répartissent entre les opérations suivantes :
+- **Titre** : Les dépenses d’investissement s’élèvent à 0,6 M€ en AE et 1 M€ en CP et se répartissent entre les opérations suivantes :
 
 | Projets | LFI › AE | LFI › CP | Exécution › AE | Exécution › CP |
 | --- | --- | --- | --- | --- |
@@ -6587,10 +6385,8 @@ Les crédits versés à la Cité de la céramique ont été destinés aux travau
 
 Par ailleurs, un rétablissement de crédits à hauteur de 3 k€ en AE=CP (se traduisant dans Chorus par une consommation négative) a été obtenu en 2015 au titre d’une opération relative au Palais de Tokyo dont la maîtrise d’ouvrage a été assurée par l’OPPIC.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p171-t490 pages=171 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6603,7 +6399,7 @@ DÉPENSES D’INTERVENTION
 Les dépenses d'intervention s'élèvent à 40,19 M€ en AE et 46,26 M€ en CP, après retraitement d’une erreur d’imputation relative au financement de l’association Hors les Murs, pour un montant de 0,47 M€ en AE=CP (versé à tort sur l’action 2). L'exécution est globalement équivalente aux crédits ouverts en LFI.
 
 <!-- tableau id=p171-t685 pages=171 -->
-Les dépenses d’intervention de l’administration centrale et des services déconcentrés sont réparties en distinguant le fonctionnement et l’investissement de la façon suivante :
+- **Titre** : Les dépenses d’intervention de l’administration centrale et des services déconcentrés sont réparties en distinguant le fonctionnement et l’investissement de la façon suivante :
 
 | Nature de crédits | LFI › AE | LFI › CP | Exécution › AE | Exécution › CP |
 | --- | --- | --- | --- | --- |
@@ -6646,10 +6442,8 @@ Les dépenses d’intervention en fonctionnement ont représenté 14,77 M€ en 
 
 Les principaux écarts entre rubriques s’expliquent par un changement d’imputation de subvention accordée au Cyclop, association de gestion de l’œuvre de Jean Tinguely située à Milly-la-Forêt (0,34 M€). Ces évolutions correspondent en outre à des redéploiements effectués pour la structuration d’associations ressources comme Vidéomuseum, réseau de musées et d’organismes gérant des collections d’art moderne et contemporain, ou l’association française de développement des centres d’art contemporain (d.c.a). Ces redéploiements ont aussi permis de renforcer le soutien à la politique en faveur du design, des métiers d’art et de la mode.
 
-### 2) Les dépenses d’intervention en investissement de l’administration centrale
-
 <!-- tableau id=p172-t559 pages=172 -->
-2) Les dépenses d’intervention en investissement de l’administration centrale
+- **Titre** : 2) Les dépenses d’intervention en investissement de l’administration centrale
 
 | Opération | LFI › AE | LFI › CP | Exécution › AE | Exécution › CP |
 | --- | --- | --- | --- | --- |
@@ -6718,10 +6512,8 @@ Concernant la commande publique, il convient de noter que ces crédits, après i
 
 Il convient de noter que les crédits prévus pour la Collection Lambert (4,62 M€ en CP) ont été pour partie exécutés en administration centrale par redéploiement depuis les crédits déconcentrés, ce qui explique également la sous-consommation de la dotation d’investissement prévue pour l’action 2.
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p174-t418 pages=174 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6732,7 +6524,7 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 ### Dotation en fonds propres
 
 <!-- tableau id=p174-t558 pages=174 -->
-L'exécution des dotations en fonds propres des opérateurs de l’État à hauteur de 2,59 M€ en AE=CP, inférieure de 0,12 M€ à la prévision de la LFI, se décompose comme suit :
+- **Titre** : L'exécution des dotations en fonds propres des opérateurs de l’État à hauteur de 2,59 M€ en AE=CP, inférieure de 0,12 M€ à la prévision de la LFI, se décompose comme suit :
 
 | Nom de l'opérateur | LFI › AE=CP | Exécution › AE=CP |
 | --- | --- | --- |
@@ -6755,10 +6547,9 @@ Les dépenses exécutées sur cette catégorie, d’un montant de 0,34 M€ en A
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p175-t233 pages=175 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p175-t233 pages=175 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6770,10 +6561,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p175-t462 pages=175-176 lignes=ETP|ETPT -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur |  | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2015 (3) › ETPT rémunérés par ce programme (2) | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2015 › ETPT rémunérés par ce programme (2) | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6820,10 +6609,8 @@ Conformément aux années précédentes, les emplois rémunérés sur le budget 
 
 Outre les emplois rémunérés par les opérateurs, des emplois sont directement pris en charge sur les crédits de titre 2 de la mission « Culture », qui sont regroupés sur le programme 224 « Transmission des savoirs et démocratisation de la culture ».
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p176-t482 pages=176 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2014 (1) | Prévision 2015 (3) | Réalisation 2015 |
 | --- | --- | --- | --- |
@@ -6834,10 +6621,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRA
 
 (1) La réalisation 2014 reprend la présentation du RAP 2014. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2015 fait référence aux plafonds votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificative 2015.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p176-t638 pages=176 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | Prévision ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -6887,10 +6672,9 @@ Un contrat de performance couvrant la période 2015-2017 a été approuvé par l
 
 Enfin, un plan pluriannuel d’investissement pour les années 2016-2018 a été présenté au conseil d’administration du 26 novembre 2015.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p178-t687 pages=178 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p178-t687 pages=178 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6907,10 +6691,8 @@ L’écart entre le niveau de subvention prévu en LFI 2015 et celui qui a été
 
 -l’application de la mise en réserve sur la dotation en fonds propres -34 k€ ; - le versement d’une subvention exceptionnelle de 988 k€ au titre des travaux de réaménagement du rez-de-chaussée du centre. En fonctionnement : le niveau de subvention pour charges de service public en exécution est conforme à celui inscrit en LFI 2015, du fait de la levée totale de la mise en réserve survenue à hauteur de 289 k€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p179-t290 pages=179 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -6968,10 +6750,9 @@ D’autre part, les dépenses d’investissement (y compris remboursement de det
 <!-- p. 181 -->
 <!-- entete-page: PLR 2015 OPÉRATEURS Programme n° 131 Création 181 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p181-t195 pages=181 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p181-t195 pages=181 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7006,7 +6787,7 @@ La création de l’établissement public de la Cité de la musique-Philharmonie
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p182-t154 pages=182 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -7024,7 +6805,7 @@ Compte de résultat (en milliers d’euros)
 (1) cf. commentaires ci-après
 
 <!-- tableau id=p182-t357 pages=182 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -7094,8 +6875,9 @@ Les recettes de fonctionnement 2015 sont détaillées ci-après.
 
 Avertissement
 
-<!-- tableau id=p183-t400 pages=183 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p183-t400 pages=183 lignes="Prévision 2015|Consommation 2015" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7105,10 +6887,8 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | Total des crédits consommés |  | 21 910 | 44 061 | 0 | 6 432 | 72 403 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p183-t538 pages=183 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -7153,10 +6933,9 @@ Le schéma pluriannuel de stratégie immobilière (SPSI) a été présenté au C
 
 Le contrat de performance de l’établissement a été adopté en conseil d’administration d’avril 2014 et couvre la période 2014-2016.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p184-t614 pages=184 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p184-t614 pages=184 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7177,10 +6956,8 @@ L’écart entre le niveau de subvention prévu en LFI 2015 et celui qui a été
 
 -l’application de la mise en réserve sur la dotation en fonds propres -184 k€ ; - une levée partielle de la mise en réserve à hauteur de +24 k€ ; - le versement d’une subvention exceptionnelle de +100 k€ au titre de la commande publique photographique ; - un mouvement de fongibilité vers les crédits de fonctionnement à hauteur de -61 k€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p185-t254 pages=185 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -7255,10 +7032,8 @@ L’écart entre le niveau de subvention prévu en LFI 2015 et celui qui a été
 
 -le versement d’une subvention complémentaire de 275 k€ pour la refonte du système d’information de l’établissement.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p187-t202 pages=187 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -7309,10 +7084,9 @@ Concernant les dépenses, on constate que les charges de personnel enregistrent 
 
 En investissement, le montant des dépenses s’élève à 1,22 M€ pour un montant de ressources de 0,74 M€, hors capacité d’autofinancement. Ce montant a été employé notamment à la restauration de l’étage habilleuse, aux travaux des cintres et à l’investissement courant. Près de 120 k€ ont été dépensés pour la mise à niveau des outils informatiques et notamment le changement de SIRH et l’adaptation du système d’information financier au décret sur la gestion budgétaire et comptable publique.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p188-t536 pages=188 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p188-t536 pages=188 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7336,7 +7110,7 @@ L’écart entre le niveau de subvention prévu en LFI 2015 et celui qui a été
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p189-t168 pages=189 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -7354,7 +7128,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p189-t370 pages=189 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -7380,8 +7154,9 @@ L'écart entre le montant inscrit en exécution dans le tableau de financement �
 
 Avertissement
 
-<!-- tableau id=p190-t182 pages=190 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p190-t182 pages=190 lignes="Prévision 2015|Consommation 2015" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7391,10 +7166,8 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | Total des crédits consommés |  | 26 779 | 7 662 |  | 1 137 | 35 578 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p190-t321 pages=190 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -7439,10 +7212,8 @@ Lors du conseil d’administration de juin 2015, il a été décidé d’attendr
 
 En exécution, le niveau de subvention pour charges de service public est conforme à celui inscrit en LFI 2015, du fait de la levée totale de la mise en réserve survenue à hauteur de 102 k€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p191-t499 pages=191 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -7486,10 +7257,9 @@ Le total des dépenses de l’exercice 2015 s’établit à 41,105 M€, en augm
 
 Concernant les recettes, celles-ci s'élèvent à 41,411 M€, en augmentation également par rapport au budget prévisionnel. Les recettes de location de la grande halle ont été réajustées à plusieurs reprises et le montant final s’inscrit encore en augmentation de +344 k€ par rapport au budget rectificatif n°2, en raison du niveau de prestations réalisés sur les deux grands événements de l’automne (Canon Expo 2015 et convention Airbnb). Les recettes des manifestations culturelles sont également à la hausse (+106 k€) par rapport au BI 2015. Il convient de noter que les attentats ont eu une incidence, à la fois sur la billetterie des manifestations que sur celle des ateliers.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p193-t274 pages=193 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p193-t274 pages=193 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7515,7 +7285,7 @@ Le montant indiqué dans le tableau de financement de l’État est supérieur �
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p194-t154 pages=194 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -7533,7 +7303,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p194-t357 pages=194 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -7556,8 +7326,9 @@ Les principales ressources propres de l'établissement se décomposent ainsi :
 
 Avertissement
 
-<!-- tableau id=p194-t682 pages=194 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p194-t682 pages=194 lignes="Prévision 2015|Consommation 2015" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7574,10 +7345,8 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 <!-- p. 195 -->
 <!-- entete-page: PLR 2015 OPÉRATEURS Programme n° 131 Création 195 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p195-t150 pages=195 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -7618,10 +7387,9 @@ Ces résultats financiers reflètent la tension entre :
 
 -pour les recettes de l’établissement : une stabilité de la subvention pour charges de service public, accompagnée d’une baisse des recettes propres par rapport à 2014, et un succès public moindre qu’en 2014 de la programmation culturelle et le décalage dans le temps de projets d’artistes qui n’ont pas permis de maintenir le niveau moyen des recettes culturelles comme des recettes commerciales de l’établissement ; - pour les dépenses de l’établissement : des dépenses de fonctionnement courant maîtrisée mais un niveau important de dépenses culturelles, expliquant le déficit d’exploitation, du fait d’une programmation ambitieuse de manifestations.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p196-t353 pages=196 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p196-t353 pages=196 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7638,7 +7406,7 @@ L’écart entre le niveau de subvention prévu en LFI 2015 et celui qui a été
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p196-t644 pages=196 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -7659,7 +7427,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLR 2015 OPÉRATEURS Programme n° 131 Création 197 -->
 
 <!-- tableau id=p197-t156 pages=197 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -7680,8 +7448,9 @@ Les principales ressources décaissables de l'établissement se décomposent ain
 
 Avertissement
 
-<!-- tableau id=p197-t453 pages=197 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p197-t453 pages=197 lignes="Prévision 2015|Consommation 2015" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7691,10 +7460,8 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | Total des crédits consommés |  | 2 429 | 3 399 | 0 | 828 | 6 656 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p197-t592 pages=197 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -7744,10 +7511,9 @@ Les dépenses artistiques s'élèvent à 6,58 M€. La réduction très importan
 
 Le niveau du fonds de roulement net global passe ainsi de 1,497 M€ au 31/12/2014 à 2,923 M€ au 31/12/2015. Cette augmentation est en partie liée à un versement en fin de gestion 2015 (600 k€ au titre de l'investissement courant) qui donnera lieu à prélèvement courant 2016.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p199-t261 pages=199 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p199-t261 pages=199 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7764,7 +7530,7 @@ L’écart entre le niveau de subvention prévu en LFI 2015 et celui qui a été
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p199-t650 pages=199 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -7785,7 +7551,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: 200 Création Programme n° 131 OPÉRATEURS PLR 2015 -->
 
 <!-- tableau id=p200-t156 pages=200 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -7808,8 +7574,9 @@ Les principales ressources décaissables de l'établissement se décomposent ain
 
 Avertissement
 
-<!-- tableau id=p200-t505 pages=200 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p200-t505 pages=200 lignes="Prévision 2015|Consommation 2015" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7819,10 +7586,8 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | Total des crédits consommés |  | 5 678 | 8 713 | 0 | 5 302 | 19 693 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p200-t644 pages=200 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -7866,10 +7631,9 @@ Le total des charges s'établit à 200,48 M€ contre 201,41 M€ au BI 2015. La
 <!-- p. 202 -->
 <!-- entete-page: 202 Création Programme n° 131 OPÉRATEURS PLR 2015 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p202-t157 pages=202 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p202-t157 pages=202 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7886,7 +7650,7 @@ Le montant indiqué dans le tableau de financement de l’État est supérieur �
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p202-t387 pages=202 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -7904,7 +7668,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p202-t590 pages=202 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -7932,8 +7696,9 @@ Les ressources propres issues de l’exploitation se décomposent de la façon s
 
 Avertissement
 
-<!-- tableau id=p203-t272 pages=203 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p203-t272 pages=203 lignes="Prévision 2015|Consommation 2015" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7943,10 +7708,8 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | Total des crédits consommés |  | 114 020 | 73 042 | 0 | 14 787 | 201 849 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p203-t411 pages=203 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -7983,10 +7746,9 @@ La saison 2014-2015 est la cinquième saison de Paavo Järvi comme directeur mus
 
 L'Orchestre de Paris ne possède pas de contrat de performance.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p204-t335 pages=204 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p204-t335 pages=204 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7997,10 +7759,8 @@ FINANCEMENT DE L’ÉTAT
 
 En exécution, le niveau de subvention pour charges de service public est conforme à celui inscrit en LFI 2015, du fait de la levée totale de la mise en réserve survenue à hauteur de 156 k€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p204-t502 pages=204 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -8037,10 +7797,9 @@ Le contrat de performance entre le ministère de la Culture et de la Communicati
 
 Le schéma pluriannuel de stratégie immobilière (SPSI) du Théâtre national de Chaillot avait été approuvé par le conseil d’administration du 28 mars 2012. Un plan pluriannuel d'investissement (PPI) pour la période 2016-2020 a par ailleurs été présenté au conseil d’administration du 25 novembre 2015.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p205-t617 pages=205 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p205-t617 pages=205 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8061,10 +7820,8 @@ L’écart entre le niveau de subvention prévu en LFI 2015 et celui qui a été
 
 -l’application de la mise en réserve sur la dotation en fonds propres -58 k€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p206-t202 pages=206 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -8118,10 +7875,8 @@ L’écart entre le niveau de subvention prévu en LFI 2015 et celui qui a été
 
 -l’application de la mise en réserve sur la dotation en fonds propres -45 k€ ; - le versement d’une subvention exceptionnelle au titre des travaux du bâtiment de la rue des Prairies +1 120 k€. En fonctionnement, le niveau de subvention pour charges de service public exécuté est conforme à celui inscrit en LFI 2015, du fait de la levée totale de la mise en réserve survenue à hauteur de 352 k€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p207-t522 pages=207 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -8180,10 +7935,8 @@ L’écart entre le niveau de subvention prévu en LFI 2015 et celui qui a été
 
 -l’application de la mise en réserve sur la dotation en fonds propres -36 k€ ; - le versement d’une subvention exceptionnelle de +1 312 k€ au titre des travaux pour les ateliers Berthier ; - un mouvement de fongibilité vers les crédits de fonctionnement à hauteur de -233 k€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p209-t242 pages=209 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -8231,10 +7984,8 @@ L’écart entre le niveau de subvention prévu en LFI 2015 et celui qui a été
 
 -l’application de la mise en réserve sur la dotation en fonds propres -32 k€ ; - le versement d’une subvention exceptionnelle de +642 k€ au titre l’accessibilité et de la rénovation de la salle (remplacement des gradateurs et rénovation des fauteuils de la salle Koltès). En fonctionnement, le niveau de subvention pour charges de service public exécuté est conforme à celui inscrit en LFI 2015, du fait de la levée totale de la mise en réserve survenue à hauteur de 299 k€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p210-t489 pages=210 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -8419,10 +8170,8 @@ Dans le cadre du déploiement de la parole citoyenne, l’appel à projet lancé
 <!-- p. 217 -->
 <!-- entete-page: PLR 2015 Transmission des savoirs et démocratisation de la culture RAPPORT ANNUEL DE PERFORMANCES Programme n° 224 217 -->
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p217-t466 pages=217 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -8451,7 +8200,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 ### INDICATEUR 1.1 mission Taux d’insertion professionnelle des diplômés de l'enseignement supérieur Culture
 
 <!-- tableau id=p218-t308 pages=218 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8507,7 +8256,7 @@ Globalement, ces résultats témoignent de la qualité des formations de l’ESC
 ### INDICATEUR 2.1 mission Part des enfants et adolescents ayant bénéficié d’une action d'éducation artistique et culturelle
 
 <!-- tableau id=p219-t544 pages=219 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8528,7 +8277,7 @@ Sources des données : l’outil de collecte et d’analyse ministériel OPUS pe
 ### INDICATEUR 2.2 Effort de développement de l'éducation artistique et culturelle dans les territoires prioritaires
 
 <!-- tableau id=p220-t171 pages=220 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8546,7 +8295,7 @@ Sources des données : l’application ministérielle OPUS permet le calcul de c
 ### INDICATEUR 2.3 Accessibilité des établissements publics d'enseignement supérieur culturel aux personnes en situation de handicap
 
 <!-- tableau id=p220-t527 pages=220 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8587,7 +8336,7 @@ Par ailleurs, les diagnostics réalisés ont également abouti à la production 
 ### INDICATEUR 3.1 Coût des fonctions soutien par ETP (hors charges immobilières)
 
 <!-- tableau id=p222-t250 pages=222 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8601,7 +8350,7 @@ Ont été comptabilisées : les dépenses de fonctionnement courant sur l'action
 ### INDICATEUR 3.2 transversal Ratio d'efficience de la gestion des ressources humaines
 
 <!-- tableau id=p222-t460 pages=222 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8616,7 +8365,7 @@ Sont comptabilisés comme effectifs gérants l’ensemble des agents du service 
 ### INDICATEUR 3.3 transversal Ratio d'efficience bureautique
 
 <!-- tableau id=p222-t716 pages=222 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8646,7 +8395,7 @@ Le mode de calcul correspond à la définition de la direction du budget et int�
 ### INDICATEUR 3.4 transversal Efficience de la gestion immobilière
 
 <!-- tableau id=p223-t319 pages=223 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8667,7 +8416,7 @@ Mode de calcul : les différents ratios utilisés reprennent les définitions é
 ### Part des bénéficiaires de l'obligation d'emploi de personnes handicapées (loi N° 87-517 du 10 juillet 1987)
 
 <!-- tableau id=p223-t609 pages=223 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8684,7 +8433,7 @@ Périmètre : Bénéficiaires de l’obligation d’emploi prévu par la loi n°
 ### INDICATEUR 3.6 transversal Indicateur transversal d'efficience de la fonction achats
 
 <!-- tableau id=p224-t171 pages=224 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8735,10 +8484,8 @@ Le volume d’achat concerné par cet indicateur est fluctuant d’une année su
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p226-t255 pages=226 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8757,10 +8504,8 @@ Le volume d’achat concerné par cet indicateur est fluctuant d’une année su
 | Total des AE consommées |  | 661 676 105 | 221 979 983 | 33 886 477 | 171 307 194 | 12 818 282 | 1 101 668 041 |  |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p226-t509 pages=226 lignes="Prévision LFI 2015|Consommation 2015" -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8784,10 +8529,8 @@ Le volume d’achat concerné par cet indicateur est fluctuant d’une année su
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p227-t255 pages=227 lignes="Prévision LFI 2014|Consommation 2014" -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8805,10 +8548,8 @@ Le volume d’achat concerné par cet indicateur est fluctuant d’une année su
 | Total des AE consommées |  | 653 062 245 | 219 221 281 | 7 953 547 | 162 759 084 | 11 170 149 |  | 1 054 166 306 |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p227-t495 pages=227 lignes="Prévision LFI 2014|Consommation 2014" -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8829,10 +8570,8 @@ Le volume d’achat concerné par cet indicateur est fluctuant d’une année su
 <!-- p. 228 -->
 <!-- entete-page: 228 Transmission des savoirs et démocratisation de la culture Programme n° 224 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p228-t237 pages=228 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2014 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Consommées en 2015 (*) | Crédits de paiement › Consommés en 2014 (*) | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Consommés en 2015 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8861,10 +8600,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p228-t676 pages=228 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2014 | Autorisations d’engagement › Prévues en LFI pour 2015 | Autorisations d’engagement › Ouvertes en 2015 | Crédits de paiement › Ouverts en 2014 | Crédits de paiement › Prévus en LFI pour 2015 | Crédits de paiement › Ouverts en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8878,10 +8615,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p229-t274 pages=229 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8893,20 +8628,16 @@ DÉCRETS DE TRANSFERT
 | Total | 60 000 | 234 080 | 60 000 | 234 080 | 1 990 813 |  | 1 990 813 |  |
 <!-- /tableau -->
 
-### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p229-t441 pages=229 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 21/08/2015 |  |  |  |  | 500 000 | 750 000 | 500 000 | 750 000 |
 <!-- /tableau -->
 
-### DÉCRETS D'AVANCE
-
 <!-- tableau id=p229-t550 pages=229 -->
-DÉCRETS D'AVANCE
+- **Titre** : DÉCRETS D'AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8915,10 +8646,8 @@ DÉCRETS D'AVANCE
 | Total | 1 912 000 |  | 1 912 000 |  |  | 13 604 852 |  | 14 324 674 |
 <!-- /tableau -->
 
-### DÉCRETS D'ANNULATION
-
 <!-- tableau id=p229-t681 pages=229 -->
-DÉCRETS D'ANNULATION
+- **Titre** : DÉCRETS D'ANNULATION
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8928,20 +8657,16 @@ DÉCRETS D'ANNULATION
 <!-- p. 230 -->
 <!-- entete-page: 230 Transmission des savoirs et démocratisation de la culture Programme n° 224 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p230-t138 pages=230 -->
-ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/03/2015 | 127 543 | 5 812 507 | 127 543 | 5 812 507 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p230-t246 pages=230 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8950,10 +8675,8 @@ ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 | Total |  | 20 732 669 |  | 11 400 000 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p230-t377 pages=230 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8966,10 +8689,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 | Total | 9 195 | 5 266 591 | 9 195 | 2 970 891 |  |  |  |  |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
-
 <!-- tableau id=p230-t557 pages=230 -->
-OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
+- **Titre** : OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8991,20 +8712,16 @@ OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
 <!-- p. 231 -->
 <!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Transmission des savoirs et démocratisation de la culture Programme n° 224 231 -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p231-t138 pages=231 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/12/2015 |  |  |  |  | 6 005 | 49 372 | 6 005 | 49 372 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p231-t246 pages=231 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9020,10 +8737,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2015 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2015. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2015.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (4)
-
-<!-- tableau id=p232-t352 pages=232 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (4)
+<!-- tableau id=p232-t352 pages=232 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (4)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif pour 2014 | Chiffrage initial pour 2015 | Chiffrage actualisé pour 2015 |
 | --- | --- | --- | --- |
@@ -9043,10 +8759,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (4)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p233-t224 pages=233 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9067,10 +8781,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (4)
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p233-t508 pages=233 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9144,10 +8856,8 @@ L’arrêté n°FCPB1504582A portant report de crédits a ouvert des crédits à
 
 Le détail des fonds de concours et des attributions de produit rattachés en 2015 sur le programme 224 est présenté dans le tableau ci-dessous.
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p236-t595 pages=236 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9162,7 +8872,7 @@ RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 <!-- entete-page: PLR 2015 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 237 -->
 
 <!-- tableau id=p237-t151 pages=237 -->
-En complément du tableau ci-dessus, les modalités d’utilisation de la réserve de précaution en gestion 2015 sont détaillées chronologiquement dans le tableau ci-dessous :
+- **Titre** : En complément du tableau ci-dessus, les modalités d’utilisation de la réserve de précaution en gestion 2015 sont détaillées chronologiquement dans le tableau ci-dessous :
 
 | EN € | HT2 › AE | HT2 › CP | T2 › AE | T2 › CP | dont T2 hors CAS › AE=CP | dont T2 CAS › AE=CP | TOTAL T2 + HT2 › AE | TOTAL T2 + HT2 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9180,10 +8890,8 @@ Aucun mouvement de fongibilité asymétrique n’a été réalisé en gestion 20
 
 Titre 2 et hors titre 2, les écarts par rapport à la consommation par action, incluant les mouvements de fongibilité hors titre 2 sont présentés dans le tableau ci-dessous :
 
-### EMPLOIS ET DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p237-t530 pages=237 -->
-EMPLOIS ET DÉPENSES DE PERSONNEL
+- **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion 2014 1 | Emplois (ETPT) › Réalisation 2014 2 | Emplois (ETPT) › LFI + LFR 2015 3 | Emplois (ETPT) › Transferts de gestion 2015 4 | Emplois (ETPT) › Réalisation 2015 5 | Emplois (ETPT) › Écart à LFI + LFR 2015 (après transferts de gestion) 5 - (3 + 4) | Dépenses › Réalisation 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9215,10 +8923,9 @@ La colonne (4) inclut :
 
 La colonne (8) comprend notamment les emplois, non inscrits en loi de finances initiale pour 2015, pris en charge en gestion sur le plafond d’emplois ministériel suite à la titularisation d’agents contractuels des établissements publics dans le cadre de la loi dite « Sauvadet ».
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p238-t360 pages=238 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p238-t360 pages=238 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements des agents entre prog. du ministère | Mois moyen des entrées | Schéma d’emplois Réalisation | Schéma d’emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9246,10 +8953,8 @@ Le schéma d'emplois 2015 a été exécuté à hauteur de -27 ETP (valorisés à
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p239-t162 pages=239 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | Prévision LFI ETPT | Réalisation ETPT | ETP au 31/12/2015 |
 | --- | --- | --- | --- |
@@ -9268,10 +8973,8 @@ Les effectifs mis à disposition par le ministère de la culture et de la commun
 
 Sont comptabilisés dans la catégorie « autres » les agents affectés dans les services à compétence nationale (1 801 ETPT / 1 793 ETP), dans les archives départementales (242 ETPT / 255 ETP) et les bibliothèques municipales classées (92 ETPT / 91 ETP), à l’Institut national d’histoire de l’art (14 ETPT / 15 ETP), ainsi que les fonctionnaires stagiaires de l’Institut national du patrimoine (39 ETPT / 21 ETP) et du Centre national des hautes études de Chaillot (6 ETPT / 11 ETP).
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p239-t557 pages=239 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | Prévision LFI ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -9287,10 +8990,8 @@ La vacance d’emplois est de 65 ETPT (soit 0,6 % du plafond d’emplois autoris
 <!-- p. 240 -->
 <!-- entete-page: 240 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p240-t138 pages=240 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | Exécution 2014 | Prévision LFI 2015 | Exécution 2015 |
 | --- | --- | --- | --- |
@@ -9309,10 +9010,8 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 | FDC et ADP prévus |  |  |  |
 <!-- /tableau -->
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p240-t364 pages=240 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions (en millions d’euros) |  |
 | --- | --- |
@@ -9386,10 +9085,8 @@ Les autres variations de dépenses entre 2014 et 2015 ont porté sur :
 
 - les rémunérations des agents contractuels des établissements publics pris en charge sur le budget de titre 2 du ministère de la culture et de la communication à compter de leur titularisation le 1 er janvier 2015 dans le cadre de la loi dite « Sauvadet » (+1 499 992 euros pour 52 ETPT).
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p241-t454 pages=241 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emplois | Coûts d’entrée (*) › Prévision | Coûts d’entrée (*) › Réalisation | Coûts de sortie (*) › Prévision | Coûts de sortie (*) › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -9403,10 +9100,8 @@ COÛTS ENTRÉE-SORTIE
 
 Les coûts d’entrée réalisés sont inférieurs aux prévisions établies dans le cadre de la LFI 2015 dans les trois filières « administrative », « technique et d’enseignement » et « d’accueil, de surveillance et de magasinage ». Les coûts de sortie ont été inférieurs aux prévisions dans toutes les catégories d’emplois.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p241-t665 pages=241-242 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2015 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9440,10 +9135,8 @@ Le ministère de la culture et de la communication a , malgré une tension en ex
 
 Le glissement-vieillesse-technicité (GVT) positif s’est élevé à 6,18 M€, correspondant au taux de 1,77 %.
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p242-t577 pages=242 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -9482,7 +9175,7 @@ Le projet Adamant consiste à faire évoluer les outils et méthodes utilisés p
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p243-t477 pages=243 -->
-Coût détaillé par nature (en millions d’euros)
+- **Titre** : Coût détaillé par nature (en millions d’euros)
 
 |  | Année de lancement - 2013 › AE | Année de lancement - 2013 › CP | 2014 exécution › AE | 2014 exécution › CP | 2015 Prévision PAP 2015 › AE | 2015 Prévision PAP 2015 › CP | 2015 exécution › AE | 2015 exécution › CP | 2016 Prévision › AE | 2016 Prévision › CP | Post 2016 en cumul › AE | Post 2016 en cumul › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9493,7 +9186,7 @@ Coût détaillé par nature (en millions d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p243-t599 pages=243 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -9523,7 +9216,7 @@ Le montant total du projet est 386 k€ TTC, dont 166 k€ de charge interne MCC
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p244-t286 pages=244 -->
-Coût détaillé par nature (en millions d’euros)
+- **Titre** : Coût détaillé par nature (en millions d’euros)
 
 |  | Année de lancement - 2013 › AE | Année de lancement - 2013 › CP | 2014 exécution › AE | 2014 exécution › CP | 2015 Prévision PAP 2015 › AE | 2015 Prévision PAP 2015 › CP | 2015 exécution › AE | 2015 exécution › CP | 2016 Prévision › AE | 2016 Prévision › CP | Post 2016 en cumul › AE | Post 2016 en cumul › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9534,7 +9227,7 @@ Coût détaillé par nature (en millions d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p244-t408 pages=244 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -9547,7 +9240,7 @@ Précision méthodologique : Les crédits prévus en LFI 2015 sur le projet ICON
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p244-t569 pages=244 -->
-CPER 2007-2014
+- **Titre** : CPER 2007-2014
 
 | Action / Opérateur | PAP 2015 › Rappel du montant initial | Prévision 2015 › Autorisations d’engagement | Prévision 2015 › Crédits de paiement | Consommation 2015 › Autorisations d’engagement | Consommation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
@@ -9573,7 +9266,7 @@ CPER 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p245-t268 pages=245 -->
-Consommation 2015
+- **Titre** : Consommation 2015
 
 | Autorisations d’engagement | Crédits de paiement |
 | --- | --- |
@@ -9595,10 +9288,9 @@ La nouvelle génération de CPER 2015-2020 a vocation à favoriser et accompagne
 <!-- p. 246 -->
 <!-- entete-page: 246 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p246-t165 pages=246-247 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p246-t165 pages=246-247 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -9693,10 +9385,8 @@ L’exécution des crédits de catégorie 32 et 72 est supérieure à l’ensemb
 <!-- p. 248 -->
 <!-- entete-page: 248 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p248-t161 pages=248 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -9707,7 +9397,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p248-t403 pages=248 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9752,10 +9442,8 @@ Au total, les CP consommés en 2015 sur des engagements antérieurs à 2015 se d
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Soutien aux établissements d'enseignement supérieur et insertion professionnelle
-
 <!-- tableau id=p250-t220 pages=250 -->
-ACTION N° 01 Soutien aux établissements d'enseignement supérieur et insertion professionnelle
+- **Titre** : ACTION N° 01 Soutien aux établissements d'enseignement supérieur et insertion professionnelle
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9765,10 +9453,8 @@ ACTION N° 01 Soutien aux établissements d'enseignement supérieur et insertion
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p250-t371 pages=250 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9799,10 +9485,8 @@ Par ailleurs, des crédits d’investissement de l’ENSA Grenoble (1 k€ en AE
 <!-- p. 252 -->
 <!-- entete-page: 252 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p252-t138 pages=252 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9840,10 +9524,8 @@ Il est à noter que les dépenses d’investissement du Centre de formation prof
 <!-- p. 255 -->
 <!-- entete-page: PLR 2015 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 255 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p255-t150 pages=255 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9912,10 +9594,8 @@ Ces crédits ont permis le lancement ou la poursuite d’opérations d’équipe
 
 L’écart entre la consommation et la programmation en investissement s’explique par le retard de plusieurs opérations du fait notamment des difficultés que connaissent dans le contexte actuel certaines collectivités.
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p258-t530 pages=258 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9927,10 +9607,8 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 L’exécution des dépenses d’opérations financières est supérieure à la LFI. Cet écart s’explique principalement par le fait qu’une partie des crédits programmés au titre des dépenses d’investissement a été exécutée en catégorie 72. On peut citer à ce titre les délégations de crédits sur l’exercice 2014 destinées aux travaux de mise aux normes sur le CNSMD de Paris (3,4 M€ en AE=CP) et aux travaux de sécurité sur le site du CNSMD de Lyon (1 M€ en AE=CP). L’écart constaté entre AE et CP résulte principalement du blocage des paiements intervenus en fin de gestion qui s’élève à 2,1 M€ en CP sur les dépenses d’opérations financières des écoles sous tutelles de la direction générale de la création artistique et de la direction générale du patrimoine. Le détail par opérateur est présenté dans la partie opérateurs du présent document.
 
-### ACTION N° 02 Soutien à la démocratisation et à l'éducation artistique et culturelle
-
 <!-- tableau id=p259-t313 pages=259 -->
-ACTION N° 02 Soutien à la démocratisation et à l'éducation artistique et culturelle
+- **Titre** : ACTION N° 02 Soutien à la démocratisation et à l'éducation artistique et culturelle
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9940,10 +9618,8 @@ ACTION N° 02 Soutien à la démocratisation et à l'éducation artistique et cu
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p259-t464 pages=259 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9955,10 +9631,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les crédits inscrits en dépenses de fonctionnement autres que celles de personnel (catégorie 31) correspondent à des erreurs d’imputation comptable : plusieurs opérations en lien avec la numérisation et le numérique auraient dû être intégrées au titre 6 et seront donc justifiées avec les crédits d’intervention.
 
-### Subvention pour charge de service public 5,89 M€ en AE=CP
-
 <!-- tableau id=p259-t651 pages=259 -->
-Subvention pour charge de service public 5,89 M€ en AE=CP
+- **Titre** : Subvention pour charge de service public 5,89 M€ en AE=CP
 
 | En € | LFI › AE=CP | Exécution › AE | Exécution › CP |
 | --- | --- | --- | --- |
@@ -9980,10 +9654,8 @@ La partie opérateurs du RAP détaille la justification au premier euro des cré
 
 Les dépenses d’intervention en titre 6 exécutées par erreur en subventions pour charges de service public seront justifiées avec les dépenses d’intervention.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p260-t236 pages=260 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -9992,10 +9664,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Ces crédits correspondent aux travaux d’installation d’un orgue contemporain de la cathédrale de Basse-Terre en Guadeloupe dans le cadre des actions territoriales de démocratisation et d’accès à la culture. Cette opération est inscrite aux CPER 2015-2020.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p260-t397 pages=260 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10144,10 +9814,8 @@ Une part de l’action numérique du ministère de la Culture et de la Communica
 <!-- p. 267 -->
 <!-- entete-page: PLR 2015 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 267 -->
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p267-t150 pages=267 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10158,10 +9826,8 @@ Ces crédits correspondent à l’ouverture en LFI 2015 d’AE au titre de l’i
 
 Il est à noter qu’en LFI 2016 1,2 M€ en AE et 3,3 M€ en CP sont prévus à ce titre.
 
-### ACTION N° 06 Action culturelle internationale
-
 <!-- tableau id=p267-t370 pages=267 -->
-ACTION N° 06 Action culturelle internationale
+- **Titre** : ACTION N° 06 Action culturelle internationale
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10173,10 +9839,8 @@ En 2015, 6,6 M€ AE et 6,8 M€ en CP ont été dépensés au titre de l’acti
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p267-t559 pages=267 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10194,10 +9858,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Ces programmes permettent de nouer des liens durables avec les professionnels de la culture du monde entier, d’appuyer la stratégie de rayonnement culturel international de la France en favorisant la constitution de réseaux, en valorisant le savoir-faire et les politiques culturelles françaises. Ces opérations d’accueil constituent un des axes majeurs de l’intervention du ministère en matière internationale.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p268-t210 pages=268 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10237,10 +9899,8 @@ Par ailleurs, la mise en œuvre des politiques de diffusion des cultures étrang
 
 Au titre de l’accueil des professionnels de la culture et des artistes étrangers en France, le ministère s’attache à financer des structures et des projets permettant de nouer des liens durables avec les artistes et professionnels de la culture du monde entier et renforçant le rayonnement culturel international de la France. On peut ainsi citer, le financement du programme « Profession Culture » qui permet l’immersion d’artistes et professionnels de la culture dans des établissements publics sous tutelle du ministère (0,17 M€).
 
-### ACTION N° 07 Fonctions de soutien du ministère
-
 <!-- tableau id=p269-t691 pages=269 -->
-ACTION N° 07 Fonctions de soutien du ministère
+- **Titre** : ACTION N° 07 Fonctions de soutien du ministère
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10257,10 +9917,8 @@ L’exécution des dépenses de personnel est justifiée dans la partie dépense
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p270-t225 pages=270 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10329,10 +9987,8 @@ Il est à noter qu’une partie des dépenses exécutées en subvention pour cha
 
 Ces crédits correspondent à la subvention de fonctionnement versée à l’opérateur du patrimoine et des projets immobiliers de la culture (OPPIC) : dépenses de personnel en titre 3, frais de fonctionnement, frais de mission, etc. L’écart entre la LFI 2015 et l’exécution s’explique principalement par la mise en réserve de précaution.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p272-t535 pages=272 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10357,10 +10013,8 @@ Par ailleurs, ces dépenses regroupent les achats de véhicules en services déc
 
 La LFI prévoit 3,9 M€ en AE=CP pour les dépenses pour immobilisations incorporelles de l’État. L’écart constaté entre la LFI et l’exécution s’explique par un mouvement de fongibilité des dépenses pour immobilisation incorporelles de l’État (investissement informatique en catégorie 52) vers les crédits informatiques en fonctionnement.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p273-t218 pages=273 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -10376,10 +10030,9 @@ Ces dépenses s’expliquent par des erreurs comptables et ont été réimputée
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p274-t233 pages=274 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p274-t233 pages=274 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10389,10 +10042,9 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 | Total | 156 878 | 156 878 | 162 500 | 162 500 | 167 082 | 161 736 |
 <!-- /tableau -->
 
-### FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
-
-<!-- tableau id=p274-t423 pages=274 unite="(en milliers d’euros)" -->
-FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
+<!-- tableau id=p274-t423 pages=274 -->
+- **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’opérateur | Budget initial | Compte financier |
 | --- | --- | --- |
@@ -10402,10 +10054,8 @@ FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p274-t594 pages=274 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur › ETP ETPT › AFR - Académie de France à Rome | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond › 45 45 | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2015 (3) › ETPT rémunérés par ce programme (2) | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2015 › ETPT rémunérés par ce programme (2) | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10456,10 +10106,8 @@ Conformément aux années précédentes, les emplois rémunérés sur le budget 
 
 Outre les emplois rémunérés par les opérateurs, des emplois sont directement pris en charge sur les crédits de titre 2 de la mission « Culture », qui sont regroupés sur le programme 224 « Transmission des savoirs et démocratisation de la culture ».
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p275-t666 pages=275 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2014 (1) | Prévision 2015 (3) | Réalisation 2015 |
 | --- | --- | --- | --- |
@@ -10472,10 +10120,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRA
 <!-- p. 276 -->
 <!-- entete-page: 276 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2015 -->
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p276-t138 pages=276 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | Prévision ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -10518,10 +10164,9 @@ Les cinq personnalités qualifiées du conseil d’administration ont également
 
 Les travaux de préparation du contrat de performance, suspendus du fait des changements de gouvernance intervenus à la rentrée 2015 seront repris en 2016.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p277-t580 pages=277 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p277-t580 pages=277 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10538,10 +10183,8 @@ L’écart entre le niveau de subvention prévu en LFI 2015 et l’exécution s�
 <!-- p. 278 -->
 <!-- entete-page: 278 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2015 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p278-t138 pages=278 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -10567,10 +10210,9 @@ L’ouverture à la rentrée de septembre 2015 des nouveaux locaux pédagogiques
 
 Le contrat de performance 2016-2018 de l’établissement est en cours de finalisation. Le plan d’action achat est en cours de rédaction et sera intégré aux nouvelles procédures de contrôle interne. L’année 2015 a permis la révision de la convention d’entreprise de l’établissement, menée en partenariat avec les institutions représentatives de l’école. Elle sera signée au cours du premier semestre 2016.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p278-t684 pages=278 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p278-t684 pages=278 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10598,10 +10240,8 @@ En investissement, l’écart entre les crédits votés et l’exécution décou
 
 - la levée de la mise en réserve de précaution en fonctionnement, fongibilisée vers l’investissement (+94 k€).
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p279-t304 pages=279 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -10632,10 +10272,9 @@ Plusieurs documents structurants en termes de gouvernance ont été présentés 
 
 En matière d’investissements, le remplacement d’une partie des réseaux scéniques et des gradateurs du théâtre a pu être réalisé durant l’été 2015. Par ailleurs, la réflexion sur les contraintes des locaux actuels du Conservatoire a été poursuivie en étroite collaboration avec le ministère de la Culture et de la Communication
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p280-t207 pages=280 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p280-t207 pages=280 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10658,10 +10297,8 @@ En fonctionnement, l’écart entre les crédits votés en LFI 2015 et l’exéc
 
 En investissement, l’écart entre crédits votés et exécution découle de l’application de la mise en réserve de précaution (-8 k€).
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p280-t548 pages=280 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -10706,10 +10343,9 @@ Si le budget initial prévoyait une perte 306 k€, l’exercice 2015 se solde p
 
 Par ailleurs, une partie des grands chantiers d’investissement (extension des locaux du département des études chorégraphiques, mise en accessibilité, reconstruction de la Balme à la suite de l’effondrement du terrain), qui représentent à eux seuls 67 % du budget d’investissement 2015, a fait l’objet d’un décalage sur 2016 pour des raisons techniques, ce qui explique la sous-consommation des crédits associés et le montant de l’apport au fonds de roulement.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p281-t676 pages=281 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p281-t676 pages=281 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10740,7 +10376,7 @@ L’écart entre les crédits votés en LFI 2015 et l’exécution sur le progra
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p282-t332 pages=282 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -10758,7 +10394,7 @@ Compte de résultat (en milliers d’euros)
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- tableau id=p282-t534 pages=282 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -10784,8 +10420,9 @@ Les autres subventions de l’État correspondent au versement anticipé en 2015
 
 Avertissement
 
-<!-- tableau id=p283-t182 pages=283 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p283-t182 pages=283 lignes="Prévision 2015|Consommation 2015" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10795,10 +10432,8 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | Total des crédits consommés |  | 10 817 | 2 341 |  | 730 | 13 888 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p283-t321 pages=283 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -10841,10 +10476,9 @@ Le résultat de l’exercice 2015 est en excédent de 1,4 M€. L’écart de 1,
 
 Au cours de l’exercice 2015, 3,6 M€ ont été dépensés en section d’investissement. Les travaux de rénovation du bâtiment ont ainsi été poursuivis (travaux de peinture et câblage, pose de luminaires, travaux sur les bassins et aménagement des locaux)et représentent plus de 70% des dépenses réalisées (2,6 M€). Le Conservatoire a par ailleurs remplacé une partie de son parc instrumental (795 k€).
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p284-t415 pages=284 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p284-t415 pages=284 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10873,7 +10507,7 @@ L’écart entre les crédits votés en LFI 2015 et l’exécution sur le progra
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p285-t154 pages=285 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -10891,7 +10525,7 @@ Compte de résultat (en milliers d’euros)
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- tableau id=p285-t357 pages=285 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -10912,8 +10546,9 @@ Les principales ressources décaissables de l'établissement se décomposent ain
 
 Avertissement
 
-<!-- tableau id=p285-t663 pages=285 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p285-t663 pages=285 lignes="Prévision 2015|Consommation 2015" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10926,10 +10561,8 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 <!-- p. 286 -->
 <!-- entete-page: 286 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLR 2015 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p286-t138 pages=286 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -10972,10 +10605,9 @@ Le schéma pluriannuel de stratégie immobilière de l'établissement a été ap
 <!-- p. 287 -->
 <!-- entete-page: PLR 2015 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 287 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p287-t170 pages=287 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p287-t170 pages=287 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11000,10 +10632,8 @@ L'écart entre les crédits votés en LFI 2015 et l'exécution 2015 sur le progr
 
 En investissement, l'écart s'explique par l'application de la mise en réserve de précaution (-20 k€). Enfin, l'établissement a bénéficié d'un transfert de 14 k€ en complément de la subvention pour charges de service public.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p287-t501 pages=287 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -11073,10 +10703,9 @@ En ce qui concerne les nouveaux chantiers en réflexion, la Commission ministér
 
 Une diminution de 2,2 M€ des ressources propres  est constatée par rapport aux prévisions  inscrites dans les budgets initiaux 2015. Cela est en partie dû à la diminution du montant de la taxe d'apprentissage perçue (-70 % par rapport à 2014). Les écoles ont par ailleurs effectué des prélèvements sur fonds de roulement afin de mener les travaux de mise en sécurité et d'aménagement nécessaires.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p289-t428 pages=289 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p289-t428 pages=289 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11119,7 +10748,7 @@ Sur le programme 175 "Patrimoines", des crédits ont été attribués aux l'ENSA
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p290-t366 pages=290 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -11137,7 +10766,7 @@ Compte de résultat (en milliers d’euros)
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- tableau id=p290-t568 pages=290 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -11159,8 +10788,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p291-t182 pages=291 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p291-t182 pages=291 lignes="Prévision 2015|Consommation 2015" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11170,10 +10800,8 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | Total des crédits consommés |  | 30 018 | 28 695 | 2 461 | 6 870 | 68 044 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p291-t321 pages=291 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -11198,7 +10826,7 @@ L'écart entre la LFI 2015 et la réalisation 2015 s'explique par :
 ### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
 <!-- tableau id=p291-t665 pages=291 -->
-En tant que bénéficiaire final PIA 1 (en milliers d’euros)
+- **Titre** : En tant que bénéficiaire final PIA 1 (en milliers d’euros)
 
 | Montant cumulé des crédits reçus au 31/12/2014 (1) | Consommation réalisée cumulée au 31/12/2014 (1) | Prévision de crédits reçus au titre de 2015 (2) | Prévision de consommation en 2015 (2) | Crédits reçus au 31/12/2015 (3) | Consommation réalisée au 31/12/2015 (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -11224,10 +10852,9 @@ En matière d’investissement, les travaux de relocalisation des sites d’ARTE
 
 ENSA Bourges : Antoine Réguillon a été nommé directeur de l’École nationale supérieure d'art de Bourges à compter du 16 février 2015. Il dispose d’une lettre de mission adressée le 19 juin 2015. ENSA Nice : Jean-Pierre Simon a été renouvelé dans ses fonctions le 13 février 2015.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p292-t636 pages=292 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p292-t636 pages=292 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11275,10 +10902,8 @@ Une subvention de 50 k€ au titre du soutien à la recherche a par ailleurs ét
 
 Dans le cadre de mesures de régulation intervenues en fin de gestion 2015, et afin de contribuer au respect de la norme de dépenses de l’État, les versements de 2 670 k€ en CP de subventions pour charges de service public et 450 k€ en dotations en fonds propres n’ont pas été versés.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p293-t444 pages=293 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -11319,10 +10944,9 @@ L’année 2015 a vu la mise en œuvre du projet pédagogique ambitieux en prép
 
 Un nouveau contrat de performance couvrant la période 2016/2018 est en cours de rédaction et sera adopté au cours du premier semestre de l’exercice 2016.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p294-t504 pages=294 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p294-t504 pages=294 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11348,10 +10972,8 @@ Par ailleurs, une subvention exceptionnelle de 10 k€ a été versée depuis le
 <!-- p. 295 -->
 <!-- entete-page: PLR 2015 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 295 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p295-t150 pages=295 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -11398,10 +11020,9 @@ Le budget de l'ENSBA présente en 2015 une exécution en recettes d'un montant d
 
 Concernant les dépenses d’investissement, seuls 54 % des crédits ouverts ont été consommés. Ce différentiel tient au report sur 2016 de plusieurs opérations qui n'ont pu aboutir en 2015 pour des raisons techniques et logistiques.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p296-t317 pages=296 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p296-t317 pages=296 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11425,7 +11046,7 @@ L’écart entre les crédits votés en LFI 2015 et l’exécution sur le progra
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p296-t613 pages=296 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -11446,7 +11067,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLR 2015 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 297 -->
 
 <!-- tableau id=p297-t130 pages=297 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -11469,8 +11090,9 @@ Les recettes d'investissement destinées à financer les dépenses d'équipement
 
 Avertissement
 
-<!-- tableau id=p297-t457 pages=297 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p297-t457 pages=297 lignes="Prévision 2015|Consommation 2015" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11484,10 +11106,8 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | Total des crédits consommés |  | 5 224 | 4 386 |  | 1 800 | 11 410 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p297-t629 pages=297 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -11526,10 +11146,9 @@ Nathalie Andrieux, Présidente de MEDIAPOST Communication, a été nommée prés
 
 Anne Nouguier, Secrétaire générale de la direction régionale des affaires culturelles d'Île-de-France, a été nommée secrétaire générale l’ENSCI le 28 octobre 2015.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p298-t570 pages=298 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p298-t570 pages=298 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11561,10 +11180,8 @@ Concernant la dotation en fonds propre du programme 224 « Transmission des savo
 
 - dans le cadre de mesures de régulation intervenues en fin de gestion 2015, et afin de contribuer au respect de la norme de dépenses de l’État, le versement de 91 k€ en CP de dotations en fonds propres a été reporté sur l’exercice 2016.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p299-t312 pages=299 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -11607,10 +11224,9 @@ En matière d’éducation artistique et culturelle, l’école a poursuivi, div
 
 Un contrat de performance couvrant la période 2016/2018 a été approuvé par le conseil d’administration le 1er décembre 2015.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p300-t355 pages=300 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p300-t355 pages=300 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11621,10 +11237,8 @@ FINANCEMENT DE L’ÉTAT
 | Total | 21 | 21 | 0 | 0 | 51 | 51 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p300-t519 pages=300 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -11653,10 +11267,9 @@ Les attentats de janvier 2015, suivis par les attentats de novembre, ont amené 
 
 Par décret du président de la République du 4 juin 2015, Hélène Orain est nommée directrice générale de l’EPPPD. Le schéma pluriannuel de stratégie immobilière (SPSI) de l'établissement a été approuvé par le conseil d'administration en 2010. Le plan pluriannuel d’achat a porté, en 2015, sur des objectifs d’économie rendus possible par les dispositifs de la commande publique, et le PAA 2016, présenté au CA de novembre 2015, s’inscrit dans cette continuité.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p301-t466 pages=301 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p301-t466 pages=301 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11706,7 +11319,7 @@ En investissement l’écart entre la prévision et l’exécution s’explique 
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p302-t452 pages=302 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -11724,7 +11337,7 @@ Compte de résultat (en milliers d’euros)
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- tableau id=p302-t654 pages=302 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -11748,8 +11361,9 @@ Les "autres subventions" inscrites au compte de résultat 2015 proviennent essen
 
 Avertissement
 
-<!-- tableau id=p303-t268 pages=303 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p303-t268 pages=303 lignes="Prévision 2015|Consommation 2015" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11759,10 +11373,8 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | Total des crédits consommés |  | 4 081 | 3 831 |  | 103 | 8 015 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p303-t407 pages=303 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -11818,10 +11430,9 @@ Le Plan d'action achat triennal 2015-2017, présenté au CA du 24/11/2014, déve
 <!-- p. 305 -->
 <!-- entete-page: PLR 2015 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 305 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p305-t144 pages=305 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p305-t144 pages=305 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11847,10 +11458,8 @@ L'écart entre les crédits votés en LFI 2015 et l'exécution 2015 sur le progr
 
 - sur le programme 175 "patrimoines" de 10 k€ en au titre de l'organisation de manifestations scientifiques.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p305-t513 pages=305 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -11910,10 +11519,9 @@ Par ailleurs, à la demande de sa tutelle, l’OPPIC a participé au long de l�
 <!-- p. 307 -->
 <!-- entete-page: PLR 2015 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 307 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p307-t157 pages=307 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p307-t157 pages=307 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2014 (RAP) › Autorisations d’engagement | Réalisation 2014 (RAP) › Crédits de paiement | LFI 2015 › Autorisations d’engagement | LFI 2015 › Crédits de paiement | Réalisation 2015 › Autorisations d’engagement | Réalisation 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11928,7 +11536,7 @@ L’écart entre les crédits votés en LFI 2015 sur le programme 224 « transmi
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
 <!-- tableau id=p307-t401 pages=307 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -11946,7 +11554,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p307-t604 pages=307 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -11984,8 +11592,9 @@ Si le déficit et la capacité d’autofinancement évoluent favorablement, le f
 
 Avertissement
 
-<!-- tableau id=p308-t646 pages=308 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
-Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p308-t646 pages=308 lignes="Prévision 2015|Consommation 2015" -->
+- **Titre** : Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11998,10 +11607,8 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 <!-- p. 309 -->
 <!-- entete-page: PLR 2015 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 309 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p309-t138 pages=309 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2014 (1) › ETP | Réalisation 2014 (1) › ETPT | Prévision 2015 (2) › ETPT | Réalisation 2015 › ETPT |
 | --- | --- | --- | --- | --- |

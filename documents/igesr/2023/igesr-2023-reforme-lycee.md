@@ -71,7 +71,6 @@ du sport et de la recherche
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- pied-page: 1 -->
 
 ### SYNTHÈSE
 
@@ -98,7 +97,6 @@ La réforme a posé comme un objectif central la réaffirmation du rôle du lyc�
 [^1]: 1 Un glossaire figure en annexe 2. 2 Ce point étant un des objectifs majeurs proposé par Pierre Mathiot dans son rapport de 2021. Un nouveau baccalauréat pour construire le lycée des possibles. Rapport remis à Jean-Michel Blanquer, ministre de l’éducation nationale.
 
 <!-- p. 8 -->
-<!-- pied-page: 2 -->
 
 L’articulation du travail entre le secondaire et le supérieur passe également par un renforcement de la connaissance du parcours des élèves (et leur bien-être), la création d’indicateurs incluant les résultats des épreuves de spécialité et du tronc commun ainsi que la diffusion de ces informations. D’une part, ces analyses permettront de mesurer les effets liés à la réforme pour en proposer des ajustements (par exemple la prise en compte des épreuves de spécialités par les commissions d’examen des vœux, l’impact du calendrier de ces épreuves sur les apprentissages, l’analyse des résultats nationaux, les choix de spécialité en fonction du niveau scolaire ou encore les parcours post-bac des élèves). D’autre part, ces indicateurs fourniront des outils de pilotage objectifs afin de nourrir le projet d’évaluation ou de soutenir les élèves dans les différentes phases de choix d’orientation, deux leviers à renforcer et à mobiliser pour accompagner la transition secondaire - supérieur.
 
@@ -115,7 +113,6 @@ Les chefs d’établissement doivent retrouver des conditions de travail leur pe
 Aux côtés des établissements, les services académiques doivent poursuivre l’accompagnement de la mise en œuvre de la réforme. Après trois promotions de bacheliers diplômés, la focalisation sur les aspects techniques et logistiques doit pouvoir laisser place à l’accompagnement pédagogique, en particulier sur l’évaluation et l’orientation, en étant également en soutien des expérimentations et innovations locales.
 
 <!-- p. 9 -->
-<!-- pied-page: 3 -->
 
 #### Liste des recommandations
 
@@ -172,7 +169,6 @@ entre les sujets de J1 et J2 lors de la conception des sujets dans les académie
 Au sein des académies, formaliser un « réseau d’échanges » regroupant plusieurs lycées d’un territoire afin de partager les analyses sur le suivi des résultats et du parcours des élèves dans le supérieur. Articuler ces analyses avec le processus d’évaluation des EPLE.
 
 <!-- p. 10 -->
-<!-- pied-page: 4 -->
 
 - Pour les établissements
 
@@ -227,7 +223,6 @@ Garantir l’effectivité des 54 h annuelles du parcours Avenir, en l’intégra
 [^3]: 3 Reprise d’une recommandation du rapport d’information du comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale (2023). Mise en œuvre des conclusions du rapport d’information (n° 3232) du 22 juillet 2020 sur l’évaluation de l’accès à l’enseignement supérieur.
 
 <!-- p. 11 -->
-<!-- pied-page: 5 -->
 
 #### Recommandation 10 :
 
@@ -246,7 +241,6 @@ Faciliter l’accès à un lycée technologique scientifique dès la seconde si 
 Au niveau national et académique, donner aux chefs d’établissement, de la manière la plus anticipée possible, un calendrier précis concernant non seulement les dates des épreuves mais aussi celles de tous les autres éléments structurants de l’année scolaire. S'assurer d'une communication vers les chefs d'établissement par les voies institutionnelles, pour leur assurer une validation de fait des textes.
 
 <!-- p. 12 -->
-<!-- pied-page: 6 -->
 
 # Introduction
 
@@ -265,7 +259,6 @@ Cet état des lieux s’appuie avant tout sur les auditions réalisées par la m
 [^4]: 4 Un glossaire est disponible en annexe 2. 5 Ce dernier est cependant beaucoup moins touché car les élèves font le choix d’une filière offrant un ensemble de spécialités prédéterminé en première et terminale. 6 Les lettres de saisine et de désignation figurent en annexe 1. 7 La liste des personnes auditionnées figure en annexe 3. 8 La mission propose en annexe 4 un résumé de cet état des lieux sous la forme d’un SWOT.
 
 <!-- p. 13 -->
-<!-- pied-page: 7 -->
 
 ## 1.1. Des acteurs en établissement engagés mais aux regards contrastés sur la réforme
 
@@ -288,7 +281,6 @@ Au-delà de ces quelques points de convergence, la mission identifie des différ
 La mission a également auditionné le CNED. Désormais reconnu comme établissement d’inscription, il doit adapter son fonctionnement à la réforme, c’est-à-dire, pour un établissement qui dispense un enseignement 9 Quelques-uns ont été réalisés en visioconférence, cette modalité ayant été privilégiée à certains moments par certains acteurs pour sa souplesse, et en particulier pour le travail conduit avec l’académie de La Réunion.
 
 <!-- p. 14 -->
-<!-- pied-page: 8 -->
 
 à distance asynchrone, développer à présent des modalités synchrones (pour le contrôle continu), ou encore l’accompagnement à l’orientation de ses élèves. Il s’agit là pour le CNED d’une évolution importante, voire d’une révolution, et il est apparu à la mission que la question de l’enseignement à distance n’avait pas été prise en compte lors de la mise en place de la réforme.
 
@@ -307,7 +299,6 @@ Les élèves rencontrés par la mission, souvent élus en conseil de la vie lyc�
 Le fait que le choix des spécialités leur revienne, en première comme en terminale, est perçu comme un acquis auquel ils tiennent énormément, quand bien même cette responsabilité peut être source d’une anxiété parfois forte. Ils soulignent en effet qu’ils n’ont pas toutes les clefs pour faire ce choix de spécialités en fin de seconde, avec parfois des enseignants qui « mettent un peu la pression » sur ce choix et des familles qui « ne connaissent pas le paysage ». Ils soulignent néanmoins que les nouvelles spécialités sont plus attractives que les anciennes filières et apprécient la possibilité de pouvoir constituer une combinaison plus personnalisée, en fonction de leurs appétences et de leur projet d’études supérieures. Interrogés de nouveau juste après leurs épreuves de spécialité, les élèves de terminale ont en général affirmé n’être « pas surpris » de leurs résultats. L’abandon nécessaire d’une spécialité en fin de première de la voie générale est apparu dans les entretiens menés comme faisant l’objet d’un avis plus mitigé. Certains apprécient de se concentrer sur leurs deux spécialités préférées, d’abandonner une spécialité où ils sont en échec ou une spécialité qu’ils ont choisi « pour voir » et qu’ils ne souhaitent pas poursuivre. D’autres expriment des regrets et plus largement, la crainte de ne pas avoir fait le bon choix, au regard des attentes supposées des formations de l’enseignement supérieur.
 
 <!-- p. 15 -->
-<!-- pied-page: 9 -->
 
 Le contrôle continu est, de son côté, perçu comme la chance de pouvoir se rattraper, mais en même temps comme le vecteur d’une pression forte car « chaque note compte ». Comme le résume un élève rencontré, « Le contrôle continu encourage à être sérieux dans le travail, mais ça met beaucoup de stress ».
 
@@ -326,7 +317,6 @@ Tous les acteurs soulignent l’impact fort de la crise sanitaire, dont ils esti
 [^10]: 10 Cette fonction a été créée par la note de service (NOR: MENE2121269N) du 28 août 2021 et « vise à faciliter l'accompagnement pédagogique et l'orientation de l'élève dans une logique de suivi individualisé de l'élève ». Elle s’inspire de fonctions équivalentes existant par exemple en Allemagne, où un même enseignant suit un groupe de 10 à 15 élèves tout au long du cycle terminal. 11 La mission a entendu à plusieurs reprises le recours à des instituts de formation privés pour dispenser le programme de la spécialité abandonnée en terminale. Néanmoins la mission n’est pas en capacité d’en mesurer l’ampleur, ni de savoir comment les candidats ont pu le valoriser dans les dossiers Parcoursup.
 
 <!-- p. 16 -->
-<!-- pied-page: 10 -->
 
 - Des chefs d’établissement mobilisés, mais mis sous pression par les contraintes organisationnelles et irrités par les modalités de communication
 
@@ -347,7 +337,6 @@ Deux biais en particulier ne pouvaient être complètement évités. En premier 
 [^12]: 12 Alors qu’elles ne seront pas toujours valorisées dans la suite de leur carrière. 13 Il s’agit d’un phénomène de psychologie sociale qui se caractérise à la fois par le fait que les membres d’un groupe peuvent avoir tendance à s’aligner sur les positions majoritaires et le fait que ces positions sont souvent confortées, voire radicalisées au sortir de la discussion.
 
 <!-- p. 17 -->
-<!-- pied-page: 11 -->
 
 Ainsi, cette partie a pour objet, dans la mesure du possible, de contextualiser certaines des observations et des analyses menées par la mission, à l’aide d’enquêtes quantitatives nationales, lorsqu’elles existent. Trois questions seront abordées :
 
@@ -376,7 +365,6 @@ Il est souhaitable que l’étude de Pascal Huguet puisse être rapidement publi
 [^14]: 14 Membre du CSEN et directeur de recherche au CNRS, Pascal Huguet dirige le laboratoire de psychologie sociale et cognitive de l’Université Clermont Auvergne et du CNRS. Il est spécialiste de la régulation sociale des fonctionnements cognitifs. 15 Sophie Béjean, Claude Roiron, Jean-Charles Ringard (2021). Faire de l’égalité filles - garçons une nouvelle étape dans la mise en œuvre du lycée du XXIe siècle. https://www.education.gouv.fr/faire-de-l-egalite-filles-garcons-une-nouvelle-etape-dans-la-mise-en-oeuvre-du-lycee-du-xxie-siecle-325526. Voir en particuliers les pages 28 à 37.
 
 <!-- p. 18 -->
-<!-- pied-page: 12 -->
 
 - La question du bien-être psychologique des élèves
 
@@ -399,7 +387,6 @@ Cette amélioration en 2022 peut toutefois cacher une détérioration persistant
 [^16]: 16 Source : CNED, baromètre 2022, public scolaire réglementé. Les motifs sont renseignés par les parents lors de l’inscription au CNED. 17 INJEP-CREDOC, baromètre DJEPVA sur la jeunesse 2020, 2021 et 2022. L’échantillon étudié, proche de celui qui intéresse la mission (les 15-18 ans), ne se confond pas avec lui puisque c’est la tranche d’âge suivante qui est ici considérée (les 18-25 ans). 18 Chiffres obtenus à partir d’analyses textuelles des réponses à une question ouverte amenant à décrire l’état d’esprit où se trouve la personne interrogée.
 
 <!-- p. 19 -->
-<!-- pied-page: 13 -->
 
 Graphique n° 2 : évolution du nombre hebdomadaire de passages aux urgences pour pensées suicidaires
 
@@ -432,7 +419,6 @@ Plusieurs enseignants ont fait part d’un sentiment de perte de sens de leur m�
 Le baromètre du bien-être des personnels confirme l’insatisfaction des enseignants du second degré (collèges et lycées confondus) :
 
 <!-- p. 22 -->
-<!-- pied-page: 16 -->
 
 de l’orientation. Toutefois, plusieurs éléments ont ces dernières années bouleversé les deux processus et renforcé leurs liens :
 
@@ -459,7 +445,6 @@ De fait, l’orientation est apparue, dans tous les entretiens menés par la mis
 [^21]: 21 Quand bien même cette liberté pédagogique, dans le cadre d’évaluations qui entrent dans un examen national comme le baccalauréat, est parfaitement compatible avec une régulation pilotée par le chef d’établissement. 22 https://www.education.gouv.fr/bo/18/Hebdo8/MENE1800731D.htm 23 Il faut rappeler que ces heures ne font pas l’objet d’une dotation spécifique, mais sont censées être mises en œuvre par les établissements sur leurs marges horaires propres.
 
 <!-- p. 23 -->
-<!-- pied-page: 17 -->
 
 Les entretiens montrent en tout cas clairement que le rôle de chacun et les limites de ce rôle peinent encore à être bien définis. Si l’information technique sur l’orientation (calendrier, modalités, spécialités proposées par l’établissement) est organisée de manière efficace par la direction et la vie scolaire, la charge du conseil et de l’accompagnement est moins bien clairement attribuée et repose de fait de manière forte sur les enseignants, qu’ils soient ou non professeurs principaux, ce qui n’est pas sans poser quelques questions :
 
@@ -482,7 +467,6 @@ Finalement, si les moyens déployés conduisent les élèves comme les parents r
 [^24]: 24 L’exemple des études de santé est souvent cité, enseignants et élèves ne comprenant pas pourquoi des enseignements différents sont valorisés pour l’accession à deux formations PASS. 25 Qui donne aux régions une compétence en matière d’informations des élèves, des étudiants et des apprentis sur les formations et les métiers. 26 Comme en région Île-de-France où le service Oriane n’a été installé qu’en janvier 2023. 27 En lien avec la carte des formations pour lequel elles partagent les compétences avec la région académique, et dont les enjeux sur le tissu économique sont plus immédiats. Les sites des régions ont souvent d’abord structuré leurs pages sur les formations et métiers post LP. 28 IGÉSR (2020). L’orientation : de la quatrième au master. Rapport thématique annuel. https://www.education.gouv.fr/rapport-thematique-igesr-2020-l-orientation-de-la-quatrieme-au-master-325088
 
 <!-- p. 24 -->
-<!-- pied-page: 18 -->
 
 « dépassés » dans l’aide qu’ils peuvent apporter à leurs enfants sur leurs choix, dans un système perçu comme plus complexe, de par la diversité croissante des formations et la variété des critères de classement.
 
@@ -507,10 +491,9 @@ En aval, les enseignants ont été mobilisés pour les corrections et les oraux 
 [^29]: 29 Enquête réalisée auprès des néobacheliers sur leur perception de Parcoursup par le MESR. https://www.ipsos.com/fr-fr/opinion-des-neo-bacheliers-legard-de-parcoursup-2022 30 Ibid. 31 Dans les lycées visités par la mission, les enseignants ont utilisé ces quatre demi-journées, à quelques exceptions près. Il a été fait état de quelques situations marginales où le positionnement de ces temps a conduit à des absences d’enseignants sur toute une semaine.
 
 <!-- p. 25 -->
-<!-- pied-page: 19 -->
 
 <!-- tableau id=p025-t139 pages=25 -->
-Tableau n° 1 : exemple des heures mobilisées pour la correction et la participation aux commissions
+- **Titre** : Tableau n° 1 : exemple des heures mobilisées pour la correction et la participation aux commissions
 
 | Motifs de l’absence administrative des professeurs du 20 mars au 05 avril | Nombre de professeurs | Durée |
 | --- | --- | --- |
@@ -519,9 +502,9 @@ Tableau n° 1 : exemple des heures mobilisées pour la correction et la particip
 | Corrections des copies | 25 | 221 h 30 |
 | Examens | 1 | 4 h |
 | Jury d’examen | 21 | 110 h 30 |
-<!-- /tableau -->
 
-Source : tableau communiqué par un établissement (324 candidats et 16 épreuves organisées)
+- **Source** : tableau communiqué par un établissement (324 candidats et 16 épreuves organisées)
+<!-- /tableau -->
 
 La numérisation des copies, qu’elle ait été effectuée uniquement par l’équipe de direction ou avec des enseignants s’est bien passée, avec peu d’erreurs en comparaison des années précédentes. Par exemple, dans le lycée précédemment cité, cela a nécessité six heures de travail pour un binôme, avec seulement dix demandes de retraitement, principalement pour des copies mal numérisées. Cette modalité, à présent que les difficultés techniques de mise en œuvre ont été dépassées, est appréciée par l’ensemble des acteurs et permet aux élèves d’avoir accès à leur copie dès le lendemain de la publication des notes32. En revanche, les sujets n’ont pas toujours été fournis en nombre suffisant, sans parler de la difficulté et du temps passé pour préparer le nombre de sujets nécessaire pour l’épreuve de droit - économie en STMG33.
 
@@ -534,7 +517,6 @@ Dans l’ensemble, les notes des EDS obtenues lors des épreuves terminales et l
 [^32]: 32 Sauf en arts, ce qui semble surprenant compte tenu de la satisfaction générale. 33 L’épreuve a été suspendue le 21 mars en raison d’une fuite du sujet et les équipes ont dû utiliser le sujet de secours, et en assurer la reprographie dans l’urgence.
 
 <!-- p. 26 -->
-<!-- pied-page: 20 -->
 
 La mission a pu constater, à partir des échanges avec les élèves, une forte hétérogénéité des commentaires portés sur les copies. Il sera important de préciser pour la prochaine session la nécessité de détailler l’appréciation de la copie portée à la connaissance des candidats afin d’avoir des éléments précis de compréhension et une base de discussion avec leurs enseignants. Si les écarts n’ont pas affecté, dans les lycées visités par la mission, la relation entre les enseignants et leurs élèves, quelques cas ont été signalés auprès du rectorat concernant les lots de copies avec des moyennes très éloignées des résultats des élèves. La réponse donnée à ces courriers devra être suivie afin de s’assurer que le barème de correction a été respecté et/ou d’accompagner les enseignants concernés dans la préparation de leurs élèves.
 
@@ -555,7 +537,6 @@ Le désengagement constaté est, dans certains cas, corrélé aussi au calendrie
 [^34]: 34 Quelques lycées ont néanmoins évoqué des absences liées à des plages vides dans les emplois du temps en raison de l’absence d’enseignants, les élèves ne s’étant pas déplacés pour une ou deux heures de cours. 35 Un chef d’établissement a par exemple corrigé les éléments remontés directement via Pronote, expliquant à la mission qu’un élève absent en première heure, puis présent puis absent était compté deux fois.
 
 <!-- p. 27 -->
-<!-- pied-page: 21 -->
 
 Cependant, au-delà de l’absentéisme, tous les acteurs rencontrés ont surtout fait état de la démotivation importante des élèves (et parfois aussi des enseignants), probablement renforcée par le caractère discontinu des absences. Si quelques élèves rencontrés par la mission (et donc présents) ont une vision positive de l’ambiance qu’ils trouvent plus agréable, notamment en spécialités, avec des enseignants plus disponibles, d’autres ont plutôt le sentiment de ne « rien faire en spécialités » et de décrocher doucement pour se préparer aux grandes vacances. Ils ont plus de temps pour le tronc commun mais sans que cela bénéficie à ces enseignements car la dynamique est perdue.
 
@@ -576,7 +557,6 @@ Finalement, par rapport au temps restant dans ce trimestre réduit, les enseigna
 - en analysant les résultats aux épreuves de philosophie et du grand oral.
 
 <!-- p. 28 -->
-<!-- pied-page: 22 -->
 
 ## 1.2. Quels principes pour des améliorations concrètes et pragmatiques ?
 
@@ -601,7 +581,6 @@ Quels que soient les ajustements retenus et mis en œuvre, la mission souhaite i
 [^36]: 36 Un aperçu de l’intensité des actions à mener autour de la notation est présenté en annexe 5 sur le troisième trimestre. 37 Mélanie Caillot, Isabelle Leguy (pilotes) (2021). L’Impact des modifications apportées aux modes d’accès à l’enseignement supérieur - accès aux grandes écoles inclus. IGÉSR, rapport n° 2021-186, novembre 2021.
 
 <!-- p. 29 -->
-<!-- pied-page: 23 -->
 
 - Injonctions successives et manque de concertation : deux points de crispation à lever pour inciter les expérimentations locales
 
@@ -624,7 +603,6 @@ SciencesPo ».
 La rareté de ces exemples montre que les acteurs n’ont pas l’habitude de porter des initiatives locales. Par conséquent la possibilité d’expérimenter, soit dans l’optique d’une adaptation locale, soit dans l’optique d’un test pour une éventuelle généralisation, doit être accompagnée pour devenir une réalité, afin que les acteurs de terrain soient plus impliqués dans la mise en œuvre et l’adaptation locale des différentes évolutions du système, cette méthodologie pouvant ainsi apparaitre comme une proposition de réponse au manque de concertation ressenti. Il est évident que de telles pratiques ne peuvent s’envisager sans un minimum de stabilité, de sérénité et d’anticipation.
 
 <!-- p. 30 -->
-<!-- pied-page: 24 -->
 
 - Un besoin de transparence et de communication ciblée
 
@@ -639,7 +617,6 @@ Au sein de cet espace, ne se limitant pas aux personnels de direction mais inclu
 [^38]: 38 Avec des informations sur le devenir des élèves de lycée en n+1 et un lien vers le site Inserjeunes (https://www.inserjeunes.education.gouv.fr/diffusion/accueil) pour le taux d’insertion des après les formations post bac des lycées.
 
 <!-- p. 31 -->
-<!-- pied-page: 25 -->
 
 Encadré n° 2 : la construction d’indicateurs nationaux sur le parcours des élèves
 
@@ -670,7 +647,6 @@ Recommander la stabilité ne signifie pas refuser des changements. Partant du co
 [^39]: 39 Lettre de saisine, cf. annexe 1. 40 Sur ce dernier point, un élève rencontré par la mission a proposé de faire venir des élèves étrangers sur cette période, le contact et l’envie de leur laisser un bon souvenir pouvant être un facteur de motivation pour les élèves français.
 
 <!-- p. 32 -->
-<!-- pied-page: 26 -->
 
 Si regagner la confiance de tous les acteurs est l’objectif prioritaire et que la mission préconise à ce stade plutôt la stabilité, ne serait-ce que pour avoir le temps de mesurer et d’évaluer l’impact des choix opérés cette année avant de les modifier (afin d’éviter de se fonder sur des croyances ou des idées préconçues), il convient néanmoins d’avancer sur des scénarios plus transformatifs.
 
@@ -695,17 +671,15 @@ Une fois la priorité définie, différentes options peuvent être explorées :
 Quelle que soit l’option retenue, la discussion doit être menée en concertation avec les acteurs de l’enseignement supérieur, afin de préciser les attentes respectives de chacun et les articuler au mieux. Si l’objectif du supérieur est d’avoir les moyens d’objectiver le niveau des élèves candidats et que les épreuves de spécialités sont à cet effet positionnées dans un calendrier compatible avec leur prise en compte dans les dossiers Parcoursup, la question du maintien des épreuves de sélection (écrits et/ou oraux) organisées par 41 La mission a raisonné en partant du principe que le calendrier des vacances scolaires était fixe mais le système de zones conduit à neutraliser un mois complet au printemps pour l’organisation de procédures nationales, que ce soit pour la phase de vœux Parcoursup ou pour les épreuves de spécialités.
 
 <!-- p. 33 -->
-<!-- pied-page: 27 -->
 
 certaines formations du supérieur peut légitimement se poser, leur suppression étant de nature à pouvoir raccourcir le délai nécessaire entre la validation des vœux et le résultat du classement sur la plateforme Parcoursup et ainsi à repousser la date de transmission des dossiers. À l’inverse, si les éléments disponibles pour constituer les dossiers ne semblent pas suffisants aux formations du supérieur pour classer les candidats, l’organisation d’épreuves d’admission risque de se diffuser et méritera d’être régulée.
 
 Le tableau suivant permet de synthétiser quelques points de repères liés à chacune des options :
 
 <!-- p. 34 -->
-<!-- pied-page: 28 -->
 
 <!-- tableau id=p034-t071 pages=34-35 -->
-Tableau n° 2 : synthèse des impacts de différents choix de calendrier pour les épreuves de spécialité du baccalauréat
+- **Titre** : Tableau n° 2 : synthèse des impacts de différents choix de calendrier pour les épreuves de spécialité du baccalauréat
 
 | Option | Calendrier des épreuves de spécialité | Conformité avec les attentes du supérieur | Poids du baccalauréat | Avantages | Inconvénients | Points de vigilance |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -716,20 +690,16 @@ Tableau n° 2 : synthèse des impacts de différents choix de calendrier pour le
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- pied-page: 29 -->
 
 <!-- p. 34 -->
-<!-- pied-page: 28 -->
 
 [^42]: 42 Camille Terrier, Rustamdjan Hakimov, Renke Schmacker (2023). Confiance en soi et choix d’orientation sur Parcoursup : enseignements d’une intervention randomisée (notes IPP n° 93). Institut des politiques publiques.
 
 <!-- p. 35 -->
-<!-- pied-page: 29 -->
 
 Source : mission
 
 <!-- p. 36 -->
-<!-- pied-page: 30 -->
 
 Les différentes options ci-dessus présentent toutes des inconvénients et des points de vigilance, pas toujours possibles à maitriser. La nécessité d’avoir une réflexion transversale entre secondaire et supérieur pourrait conduire à explorer d’autres pistes dans une optique prospective, à plus long terme, en étudiant par exemple à la façon dont les autres pays européens organisent leurs modalités d’accès à l’enseignement supérieur. La mission s’est plus particulièrement intéressée à l’expérience anglaise. Les élèves passent par le système Universities and Colleges Admissions Service (UCAS) qui est le point d’entrée unique et obligatoire pour la sélection des étudiants dans les universités britanniques, pour le premier cycle. Le processus de sélection débute à l’automne pour certaines universités et formations qui organisent des oraux, en janvier pour les autres. Les candidats déposent leur dossier scolaire comprenant leurs résultats au A Level anticipés en fonction de leur évaluation par leurs professeurs. Les admissions qu’ils obtiennent sont ensuite conditionnées aux notes effectivement obtenues à l’examen.
 
@@ -748,7 +718,6 @@ Au-delà de la question du calendrier des épreuves de spécialités, qui a cris
 Après les constats, et la vision nationale du pilotage de la réforme, la mission propose des évolutions permettant de poursuivre la mise en œuvre et l’appropriation de la réforme. Deux points lui paraissent essentiels : progresser sur l’évaluation et l’orientation, qui représentent à la fois une difficulté pour le moment, mais également des leviers importants à mobiliser pour améliorer la transition entre le secondaire 43 Comité éthique et scientifique de Parcoursup (2021). Parcoursup, à la croisée des chemins. 3e rapport annuel au Parlement. https://services.dgesip.fr/T454/S949/comite ethique et scientifique parcoursup et le supérieur, et retrouver un mode d’organisation dans lequel chaque acteur ait pleinement sa place afin de retrouver sérénité et confiance dans l’institution. D’un point de vue schématique, et sans originalité, la mission préconise un cadrage national des objectifs et une mise en œuvre et une adaptation locales pilotées par les rectorats, comprenant un renforcement des échanges entre établissements.
 
 <!-- p. 37 -->
-<!-- pied-page: 31 -->
 
 ## 2.1. Évaluation et orientation, les deux leviers du continuum bac - 3 / + 3
 
@@ -779,7 +748,6 @@ De fait, les proviseurs remarquent que des professeurs sont de plus en plus cons
 [^44]: 44 Relation que la mission n’a pu mesurer, faute de données disponibles (cf. supra). 45 Éléments déjà évoqués dans le rapport IGÉSR (2021). L’évaluation des élèves au lycée (général, technologique et professionnel), (rapport n° 2021-199).
 
 <!-- p. 38 -->
-<!-- pied-page: 32 -->
 
 Il semble alors à la mission que le pilotage national comme le pilotage académique doivent replacer cette thématique de l’évaluation au lycée dans les priorités des trois prochaines années en reprenant et approfondissant les travaux faits autour du projet d’évaluation. Il faut pouvoir inscrire la question de l’évaluation sur le temps long de la réflexion dans les établissements, de façon à ce que les équipes pédagogiques puissent d’abord s’interroger sur leurs pratiques en ayant accès à des ressources scientifiques sur ces questions, et aient ensuite le temps de s’approprier et de tester différentes évolutions.
 
@@ -804,7 +772,6 @@ Ainsi, l’évaluation des épreuves de spécialité, peut constituer un éléme
 [^46]: 46 Voir par exemple la conférence de consensus du CNESCO sur l’évaluation en classe : https://www.cnesco.fr/evaluation-en-classe/ 47 En fonction du calendrier retenu, et sur du moyen terme, la suppression des J1 / J2 des EDS pourrait être envisagée, et pas seulement sur l’option 1bis (voir supra). Une telle évolution entraînerait l’organisation des épreuves sur plus de demi-journées, mais pourrait être optimisée en homogénéisant la durée des épreuves afin de placer deux épreuves par journée. La tenue des oraux et épreuves complémentaires resterait néanmoins à positionner.
 
 <!-- p. 40 -->
-<!-- pied-page: 34 -->
 
 La question de l’orientation a donné lieu à de très nombreux rapports récents49, et certaines des recommandations sont pleinement partagées par la mission (voir annexe 6). Cette dernière souhaite, dans le cadre de ce rapport, se concentrer sur les moyens concrets, au niveau du lycée, de mieux gérer cette tension entre la place plus importante prise par l’orientation et les potentiels effets négatifs de cette évolution. Cette réflexion exige de clarifier deux grands axes :
 
@@ -831,7 +798,6 @@ L’orientation comprend en fait deux volets : l’acquisition des compétences 
 [^49]: 49 IGÉSR (2022). L’orientation, de la quatrième au master, op. cit ; rapport d’information du comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale (2020). L’évaluation de l’accès à l’enseignement supérieur ; IGÉSR (2022). Analyse des vœux et affectations dans l’enseignement supérieur des bacheliers 2021 après la réforme du lycée général et technologique (rapport n° 2021-004) ; rapport d’information du comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale (2023). Mise en œuvre des conclusions du rapport d’information (n° 3232) du 22 juillet 2020 sur l’évaluation de l’accès à l’enseignement supérieur, op. cit ; CESP (2023). Cinquième rapport annuel au Parlement du comité éthique et scientifique de Parcoursup ; rapport d’information fait au nom de la commission de la culture, de l’éducation et de la communication du Sénat (2023). Procédure Parcoursup. 50 La note de service, déjà évoquée, présente cette modalité comme l’une des possibilités : « Les professeurs référents peuvent exercer leurs missions en complément de celles des professeurs principaux, ou peuvent s'y substituer. Ils peuvent être mis en place uniquement au niveau de la classe de première, uniquement à celui de la classe de terminale, ou aux deux niveaux ».
 
 <!-- p. 41 -->
-<!-- pied-page: 35 -->
 
 Les chefs d’établissement, quant à eux, notent que grâce à la réforme, la réflexion sur l’orientation débute de plus en plus tôt dans les familles, en tout cas dans celles qui s’impliquent fortement dans la construction du parcours scolaire de leur enfant.
 
@@ -858,7 +824,6 @@ Ce parcours gagnerait à être structuré dès la classe de seconde, dans le cad
 [^51]: 51 Par exemple https://youtu.be/p8wo0T0Rf3o 52 Voir annexe 7. 53 Où une partie des actions pourrait être mise en œuvre pendant la période des EDS de terminale pour éviter de perdre trop de jours de cours pour les élèves de seconde.
 
 <!-- p. 42 -->
-<!-- pied-page: 36 -->
 
 On voit que dans un tel cadre, il n’est pas attendu des enseignants (en particulier des référents, voir infra) de disposer d’une connaissance fine de toutes les voies d’orientation, mais bien d’aider les élèves à structurer les compétences nécessaires pour une orientation active et non subie. Les professeurs documentalistes, qui ont le sentiment de compter parmi les oubliés de la réforme, alors que l’acquisition d’une culture informationnelle et d’une autonomie dans la recherche d’information participe pleinement à la capacité des élèves à procéder à des choix éclairés et que les CDI sont des lieux à mobiliser pour la nouvelle vie lycéenne (voir infra), sont prêts à être repositionnés au cœur du projet d’orientation. Ils pourraient intervenir dans les semaines de l’orientation, en organisant des ateliers au CDI, en y recevant les élèves pour leur présenter toutes les ressources numériques et papier (celles de l’Onisep notamment). Il est donc important de les impliquer davantage dans les actions d’orientation au sein des lycées.
 
@@ -873,7 +838,6 @@ Encadré n° 4 : les psychologues de l’éducation nationale
 Le décret n° 2017-120 du 1er février 2017 « portant dispositions statutaires relatives aux psychologues de l’éducation nationale » a créé ce nouveau corps, qui s’est substitué à celui des conseillers d’orientation-psychologues, existant depuis 1991. Les PsyEN exercent soit dans la spécialité « éducation, développement et apprentissages » dans les écoles maternelles et élémentaires, soit dans la spécialité « éducation, développement et conseil en orientation scolaire et professionnelle » pour les enseignements secondaire et supérieur. Dans le secondaire, ils sont affectés dans un centre d’information et d’orientation (CIO) ainsi que dans les établissements d’enseignement du second degré relevant du secteur du CIO. Dans la spécialité « éducation, développement et conseil en orientation scolaire et professionnelle », le décret énonce qu’ils « contribuent à créer les conditions d’un équilibre psychologique des adolescents favorisant leur investissement scolaire. Ils conseillent et accompagnent tous les élèves et leurs familles, ainsi que les étudiants, dans l’élaboration de leurs projets scolaires, universitaires et professionnels. En lien avec les équipes de direction des établissements, ils contribuent à la conception du volet orientation des projets d’établissement ainsi qu’à la réflexion et à l’analyse des effets des procédures d’orientation et d’affectation. Ils participent aux actions de lutte contre le décrochage et, en lien avec le service public régional de l’orientation, au premier accueil de toute personne en recherche de solutions pour son orientation. ». 54 Quelques élèves rencontrés ont indiqué à la mission avoir candidaté dans des formations non ciblées au départ, qu’ils avaient identifié grâce au moteur de recherche de Parcoursup et non présentes dans les différents salons visités.
 
 <!-- p. 43 -->
-<!-- pied-page: 37 -->
 
 Le métier de PsyEN EDO apparait souffrir d’un manque d’attractivité. Après plusieurs années de baisse significative, le nombre d’inscrits et de présents au concours externe de PsyEN s’est légèrement redressé dans la spécialité EDO en 2023, mais le nombre de candidats se présentant au concours de PsyEN reste faible en regard des postes ouverts (en 2023, 231 candidats inscrits au concours de recrutement des PsyEN EDO, 112 candidats présents aux écrits, 89 candidats admissibles, et 70 postes pourvus sur 70 postes offerts au concours 2023). Deux points de vigilance ont été indiqués à la mission par la présidente du concours : - la déperdition : des candidats admissibles ou admis qui ne poursuivent pas ; - l’appétence : une majorité de candidats souhaitent plutôt travailler dans le champ de la psychologie clinique. En outre, le sens donné à l’orientation, ce qui est attendu sur le fond, n’apparait aujourd’hui pas réellement clarifié55. La mission note également que, dans la dénomination du métier, rien n’évoque l’orientation.
 
@@ -888,7 +852,6 @@ Même si une meilleure coordination des acteurs reste à organiser, quelques pro
 [^55]: 55 L’ensemble des difficultés mentionnées sont connues et une mission d’évaluation de ce corps a été diligentée auprès de l’IGÉSR en juin 2023. 56 Voir https://www.meformerenregion.fr/sites/default/files/2022-10/Catalogue-scolaire-2022.pdf 57 Respectivement les chambres de commerce et d’industries (CCI), les chambres des métiers et de l’artisanat (CMA) et les organismes paritaires collecteurs agrées (OPCA).
 
 <!-- p. 44 -->
-<!-- pied-page: 38 -->
 
 #### Recommandation 958 : garantir l’effectivité des cinquante-quatre heures annuelles du parcours Avenir, en l’intégrant à la DHG des établissements et en l’inscrivant aux emplois du temps.
 
@@ -907,7 +870,6 @@ L’expérimentation menée depuis le printemps 2023 en région Nouvelle-Aquitai
 [^58]: 58 Reprise d’une recommandation du rapport d’information du comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale « sur la mise en œuvre des conclusions du rapport d’information (n° 3232) du 22 juillet 2020 sur l’évaluation de l’accès à l’enseignement supérieur de 2023. Op. cit. 59 IGÉSR (2021). Mesure de la réussite étudiante en licence au regard de la mise en œuvre de la loi ORE. Une approche par les crédits ECTS, Volet 2 (rapport n° 2021-078).
 
 <!-- p. 45 -->
-<!-- pied-page: 39 -->
 
 La mission ne peut que saluer cette initiative et encourager son développement, tant il est important que le service public propose rapidement une offre de qualité si on veut éviter que des solutions peu sérieuses ou éthiquement discutables ne se saisissent de ce qu’elles perçoivent comme un marché prometteur.
 
@@ -924,7 +886,7 @@ Une étude relative à la réussite en première année de licence (L1) a été 
 Tableau 3 : Répartition par doublette des néobacheliers généraux inscrits en L1 à l’université de
 
 <!-- tableau id=p045-t525 pages=45-46 -->
-Bordeaux
+- **Titre** : Bordeaux
 
 |  | Répartition des inscrits en % | % de mentions bien ou très bien | % PCS + * | % admis | Répartition des admis en % |
 | --- | --- | --- | --- | --- | --- |
@@ -949,22 +911,18 @@ Bordeaux
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- pied-page: 40 -->
 
 <!-- p. 45 -->
-<!-- pied-page: 39 -->
 
 [^60]: 60 IGÉSR. Analyse des vœux et affectations dans l’enseignement supérieur des bacheliers 2021 après la réforme du lycée général et technologique, op. cit.
 
 <!-- p. 46 -->
-<!-- pied-page: 40 -->
 
 *PCS+ : au moins un des deux parents exerce en tant que cadre, profession libérale, profession intellectuelle supérieure, ou chef d’entreprise À l’issue de cette première année de la réforme, 46 % des néobacheliers généraux ont validé la L1. Des différences importantes apparaissent entre mentions de licence, avec un taux de validation allant de 33 % en administration économique et sociale (AES) à 69 % en psychologie. Ces différences s’expliquent notamment par le nombre de candidats en regard des capacités d’accueil des formations (10,2 candidatures pour une place en AES contre 36,4 en psychologie). Les doublettes incluant les mathématiques indiquent un meilleur taux de réussite des étudiants en L1 : 61 % pour M-PC et 58 % pour M-SES. Le taux de réussite pour une même combinaison de spécialités peut également varier sensiblement selon la mention de licence. Par exemple, 62 % des néobacheliers généraux ayant suivi la doublette M-PC ont validé la L1 de droit, tandis qu’ils sont 52 % dans ce cas en L1 économie gestion, 61 % en sciences et technologies et 83 % en psychologie. Un point important est que le croisement statistique doublettes / mention au baccalauréat explique en grande partie les différences de taux de réussite : 87 % des néobacheliers généraux avec mention très bien et 72 % avec mention bien ont validé la L1, tandis qu’ils ne sont plus que 42 % avec mention assez bien et 12 % avec mention passable ou sans mention. La mention au baccalauréat reste ainsi le déterminant principal de la validation de la L1. Afin d’isoler les facteurs explicatifs de la réussite en L1, trois modèles « toutes choses égales par ailleurs » ont été réalisés par domaine disciplinaire (sciences et technologies ; sciences humaines et sociales ; droit, économie, AES) en intégrant les variables de genre, de nationalité, de catégorie sociale, de doublettes de terminale, de mention et d’âge au baccalauréat, et d’académie où celui-ci a été préparé. La conclusion principale est que, pour les trois modèles, le niveau scolaire antérieur est la seule variable influente sur la validation de la L1 et que les doublettes observées dans cette étude n’ont qu’un effet très limité sur la réussite en L1. Un effet des spécialités est visible uniquement dans le domaine droit, économie, AES, pour lequel les doublettes M-PC et M-SES ont un effet positif significatif sur la validation de la L1, par rapport à HGGSP-SES. Inversement les combinaisons HGGSP-LLCE anglais et SES-LLCE anglais ont un effet négatif significatif.
 
 Concernant la voie technologique, la promotion des parcours post-bac et la sécurisation des parcours seraient de nature à valoriser certaines filières qui perdent des effectifs : sciences et technologies de laboratoire (STL), sciences et technologies de l’industrie et du développement durable (STI2D), sciences et technologies de la santé et du social (ST2S). Concernant ces filières, la mission note que les enseignants n’ont manifestement pas encore complètement intégré la mise en place de quotas de bacheliers technologiques dans les bachelors universitaires de technologie (BUT) et évoquent fréquemment les poursuites d’études vers les sections de technicien supérieur (STS), alors que ces derniers sont soumis à des quotas de bacheliers professionnels. Ainsi, la sécurisation des parcours pour les filières STI2D, STL, ST2S vers le post-bac n’est pas assez mise en avant, ce qui est confirmé par les élèves rencontrés. Il a été fréquemment mentionné que l’orientation vers ces filières technologiques plus rares est également fragilisée par l’absence de mobilité des élèves en fin de seconde pour changer d’établissement. Ainsi, les établissements visités qui ont les filières dont les effectifs peinent à remonter ont la volonté de renforcer leur travail d’information vers les collèges et de faciliter leur accès ensuite à ces filières technologiques. La mission constate ainsi une difficulté de gestion des flux vers et dans les filières technologiques.
 
 <!-- p. 47 -->
-<!-- pied-page: 41 -->
 
 Pour terminer, les élèves rencontrés, de tous niveaux, font souvent état de difficultés pour identifier clairement les profils attendus (parfois divergents d’un établissement d’enseignement supérieur à l’autre pour une même formation) pour telle ou telle formation du supérieur, s’inquiètent donc des conditions de traitement de leur candidature, des critères de son examen, et expriment alors leur peur de se tromper ou de s’être trompés de « stratégie » quant au choix de leurs spécialités pour parvenir dans les meilleures conditions possibles à la formation du supérieur qu’ils souhaitent (ou que leurs parents souhaitent pour eux). Les enseignants et les parents ont également du mal à comprendre que les critères de classement des vœux peuvent varier fortement d’un établissement d’enseignement supérieur à l’autre, en particulier lorsqu’il s’agit d’une même mention de licence. Un besoin de transparence61 est ainsi clairement exprimé par tous, sujet qui apparait à la mission comme indispensable à prendre en compte. La mission a néanmoins constaté une amélioration de Parcoursup sur ce point : les attendus sont mieux explicités et les enseignants des lycées se sont davantage renseignés pour être en mesure de mieux conseiller.
 
@@ -999,7 +957,6 @@ Les lycées observés ont majoritairement choisi de conserver une structure de c
 -« renforcer l’accompagnement à l’orientation pour aider les lycéens et leurs familles à faire des choix et favoriser la réussite des étudiants ; - rendre l’examen des candidatures plus transparent et les résultats d’admission sur Parcoursup plus prévisibles ; - améliorer l’efficacité de la phase principale pour réduire l’attente des candidats et le stress induit ; - prolonger le continuum de réussite du lycée vers l’enseignement supérieur pour favoriser la réussite et l’insertion professionnelle après le cycle licence ». 62 Les élèves se retrouvent au sein d’un même collectif a minima durant 9 h par semaine (français ou philosophie, histoire-géographie, enseignement scientifique) auxquelles s’ajoute l’heure d’EMC mais celle-ci est dispensée le plus souvent en demi-groupes par quinzaine. Ce temps est porté à 11 h 30 si l’on ajoute l’EPS en première (en terminale les élèves procèdent à un choix de menu qui implique un éclatement du « socle »). Pour les heures d’enseignement des langues vivantes les situations sont variées élèves se retrouvent dans des groupes de compositions différentes. Un élève peut ainsi se retrouver au cours d’une même semaine dans six configurations de classe différentes - groupe socle, groupe de LV1, groupe de LV2, groupes de spécialité 1 et 2 (et 3 en première), groupe EPS en terminale - auxquelles peuvent s’ajouter les enseignements optionnels.
 
 <!-- p. 48 -->
-<!-- pied-page: 42 -->
 
 Certains établissements ont cependant fait le choix de prolonger ce temps commun par un enseignement de spécialité lorsqu’il est possible de réunir un effectif d’élèves suffisant. Ce qui peut porter le « socle » entre 11 h 30 et 19 h 30 hebdomadaires sur 28 h 30 en première et entre 9 h 30 et 15 h 30 sur 28 h en terminale hors enseignements optionnels. Ce choix de prolonger en regroupant les élèves ayant opté pour une même spécialité, en maintenant une diversité pour la deuxième afin de ne pas reconstituer les travers des anciennes séries, est une piste intéressante dans le cas où un établissement souhaite concilier la conservation d’un groupe classe homogène sans entrer en contradiction avec l’un des objectifs clés de la réforme.
 
@@ -1020,7 +977,6 @@ L’éclatement du groupe modifie les modalités du suivi individuel des élève
 puisqu’elles peuvent être dispensées par groupes de compétences, ou être réparties entre plusieurs langues différentes même si la prééminence de l’anglais et de l’espagnol dans beaucoup d’établissements facilite une certaine homogénéité dans la constitution des groupes. 63 https://www.enseignementsup-recherche.gouv.fr/fr/etudiants-relais-sante-89705 repérage renforcé par le suivi qu’ils exercent au bénéfice des élèves indépendamment des différents groupes auxquels ceux-ci sont rattachés. Pour cela, les outils de vie scolaire sont un support indispensable que les équipes s’approprient de façon inégale pour conduire une analyse précise et partagée avec l’équipe pédagogique et les PsyEN.
 
 <!-- p. 49 -->
-<!-- pied-page: 43 -->
 
 Les professeurs principaux, qu’ils soient choisis parmi les professeurs en charge d’enseignements de spécialité ou du tronc commun, expriment la complexité de leur mission du fait de la multiplication des enseignants intervenant auprès du groupe d’élèves dont ils ont la responsabilité. Un professeur interrogé par la mission sur ce point a identifié près de quarante professeurs intervenant auprès des élèves dont il assure le suivi. Une telle situation exclut de facto les réunions d’équipe destinées à faire le point sur les situations individuelles comme sur un climat de classe, d’autant que l’existence d’une « l’heure bleue », qui n’était déjà pas généralisée, est rendue encore plus difficile par les contraintes d’emploi du temps. Cette situation peut se répercuter sur la capacité du professeur principal à établir un bilan ou diagnostic de la situation d’un élève ou à le conseiller dans ses choix.
 
@@ -1037,7 +993,6 @@ Lycée 1 : En terminale générale, les PP sont en fait des référents qui bén
 [^64]: 64 La note de service déjà citée précise en effet : « Les professeurs référents de groupe d'élèves interviennent, lorsqu'un établissement en fait le choix, selon une organisation qu'il détermine en fonction de son profil, de son projet et des besoins des élèves qu'il accueille ».
 
 <!-- p. 50 -->
-<!-- pied-page: 44 -->
 
 Le proviseur regrette les appréciations trop laconiques de certains enseignants. Il aurait voulu faire faire une formation aux enseignants pour bien construire l’appréciation. Lycée 2 : La multiplication des options et spécialités pose des problèmes : le nombre d’enseignants par classe, même pour quelques heures, est de trente en moyenne (26 ou 27 a minima). La plupart des professeurs n’ont que deux ou trois élèves chacun et devraient donc venir à six ou sept conseils de classe. Ces derniers sont perçus comme des instances formelles avec des enjeux parfois réduits. L’objectif est donc d’essayer de se recentrer sur les besoins des élèves en limitant les conseils de classe à 30 mn en pré remplissant les appréciations et en évoquant uniquement les situations particulières.
 
@@ -1068,7 +1023,6 @@ Les établissements n’ont pas la main sur les évoluions du bâti qui, dans to
 Le CDI est la fois lieu d’enseignement, de travail individuel ou collectif en autonomie, d’accès aux ressources notamment pour la construction d’un projet d’orientation, des activités plus ludiques et d’ouverture culturelle. Pour chacune de ces activités, il a vocation à être davantage sollicité. Pour le professeur documentaliste, il s’agit de répondre au mieux aux besoins des élèves et des autres enseignants par un projet de politique documentaire, axe fort du projet d’établissement, qui à ce jour reste trop rarement formalisé.
 
 <!-- p. 51 -->
-<!-- pied-page: 45 -->
 
 Au-delà de l’organisation de l’espace mais en lien direct avec celle-ci, la question se pose de l’accès aux ressources et de l’accueil des élèves en dehors de la présence du professeur documentaliste dans un CDI qui a vocation à évoluer vers un centre de centre de connaissances et de culture, comme cela est le cas dans certains établissements.
 
@@ -1097,7 +1051,6 @@ Un autre point à traiter est la focalisation excessive de l’attention de tous
 [^65]: 65 Pierre Mathiot. Un nouveau baccalauréat pour construire le lycée des possibles, op. cit.
 
 <!-- p. 52 -->
-<!-- pied-page: 46 -->
 
 Il semble alors à la mission plus intéressant d’explorer d’autres outils pour positionner différemment le TC.
 
@@ -1123,7 +1076,6 @@ Lors des auditions menées par la mission, c’est très souvent l’ES qui a re
 
 <!-- p. 53 -->
 <!-- entete-page: ailleurs leurs EDS respectives, sans en voir la différence d’approche ou sans en identifier les autres compétences -->
-<!-- pied-page: 47 -->
 
 - Quels enseignants pour le prendre en charge, et quelles possibilités de concertation pour les aider dans leur travail ? - Quelles possibilités de dédoublement dans cet enseignement afin de favoriser les apprentissages de tous les élèves y compris les non-scientifique ? On peut imaginer que les équipes d’ES identifient des thèmes plus propices aux dédoublements en proposant un calendrier spécifique à ceux-ci dans l’année.
 
@@ -1150,7 +1102,6 @@ Concernant le pilotage pédagogique, s’appuyer davantage sur le conseil pédag
 [^71]: 71 Appréhension de la complexité du monde ou des grands enjeux du XXIe siècle. 72 Qui n’est malheureusement pas sans évoquer des cas semblables dans d’autres réformes antérieures tant en lycée (les sciences expérimentales dans les années 1990) qu’en collège avec les EPI (enseignements pratiques interdisciplinaires) et sans doute pour des raisons analogues… 73 Au BO n° 25 du 22 juin 2023.
 
 <!-- p. 54 -->
-<!-- pied-page: 48 -->
 
 De ces réflexions partagées émergeraient d’abord de nouvelles relations à l’intérieur de la communauté éducative des établissements qui pourraient ensuite servir de substrat pour diverses innovations et expérimentations (voir infra) à l’initiative des établissements pour renforcer ses analyses et les inscrire dans un temps plus long. Ces travaux doivent être soutenus par les académies, en particulier via l’action des inspecteurs territoriaux, et s’inscrire dans un périmètre inter-établissements. Certaines académies sont en train de redynamiser leurs bassins ou leurs zones d’animation pédagogique, espaces dans lesquels les personnels de direction et d’encadrement peuvent échanger sur certaines problématiques et partager leurs expériences ou des pistes de travaux voire d’expérimentations. Ce sont aussi des lieux d’interaction avec les corps inspection, qui pourront y apporter leur expertise et leur connaissance des actions menées sur d’autres territoires. Ces espaces partagés, dans un format de « réseau d’échanges » (voir supra), pourraient aussi associer les membres des conseils pédagogiques des lycées concernés, en particulier sur des travaux pédagogiques.
 
@@ -1167,7 +1118,6 @@ Il est indispensable, pour appuyer les chefs d’établissement dans leurs actio
 Recommandation 16 : au niveau des établissements, prendre davantage appui sur les instances traitant de pédagogie et des apprentissages (conseil pédagogique, conseil d’enseignement, conseil de la vie lycéenne) 74 Cela concernera nécessairement la thématique de l’évaluation mais aussi l’organisation du temps de travail hors cours des élèves. Un établissement rencontré a initié cette logique de réunir le CVL systématiquement avant chaque CP. 75 Tout projet étant relatif à la situation de l’établissement vis-à-vis de certaines évolutions pédagogiques. 76 Ce qui est n’empêche pas de travailler avec les personnels de direction pour mener une réflexion sur leur carte des enseignements de spécialité, sur les dédoublements, sur l’organisation de l’année scolaire, éléments permettant éventuellement à moyen terme de dégager des moyens sur leur dotation horaire.
 
 <!-- p. 55 -->
-<!-- pied-page: 49 -->
 
 #### afin de renforcer la réflexion collective, l’adhésion des différents acteurs et le positionnement du chef d’établissement comme pilote pédagogique.
 
@@ -1192,7 +1142,6 @@ Le niveau national peut accompagner ce travail en améliorant encore le guide na
 [^77]: 77 À La Réunion, l’académie a été attentive à une carte de spécialités qui respecte les grands équilibres territoriaux de l’île, ce qui se traduit par une complémentarité des établissements dans la carte des EDS. 78 Tenant compte notamment des critères d’éloignement et les indices de position sociale (IPS). 79 Ces évolutions peuvent être liées au fait que les sections mutualisées sont abandonnées au profit de section de plein titre dans les établissements concernés, au bilan fait par les personnels de direction que les élèves sont très peu mobiles d’un lycée à l’autre et qu’organiser la mutualisation « ne fait que compliquer la vie de tout le monde ». 80 Produit par l’IGÉSR. 81 Comme la conférence de consensus de l’évaluation du CNESCO : https://www.cnesco.fr/evaluation-en-classe
 
 <!-- p. 56 -->
-<!-- pied-page: 50 -->
 
 Mais c’est au niveau académique que peut exister l’effort principal, d’abord pour répondre aux demandes et aux besoins spécifiques des acteurs de terrain mais aussi parce que c’est le lieu privilégié d’expériences et d’innovations qui pourraient être partagées entre pairs (y compris avec des enseignants du supérieur le cas échéant), via les « réseaux d’échanges ». Les établissements pourront ainsi profiter de l’expertise des corps d’inspections (CI) sur les différentes dimensions et pratiques d’évaluation afin d’aider aux réflexions entre les différents acteurs de établissements et les groupes d’enseignants souhaitant travailler spécifiquement sur cette thématique. Les CI pourront être aussi mobilisés pour produire des éléments de formation mise en œuvre par les EAFC sur ces sujets, que ce soit au niveau des formations académiques ou des FIL (formations en initiatives locales) pour répondre aux besoins du terrain82.
 
@@ -1203,7 +1152,6 @@ Les corps d’inspection, tant territoriaux que généraux, ont été fortement 
 [^82]: 82 On pourrait aussi imaginer que les acteurs locaux puissent identifier des équipes d’établissement ayant des pratiques pertinentes qui apporteraient en formation leur expertise et expérience à des équipes s’interrogeant sur leurs propres pratiques ; elles pourraient aussi intervenir auprès des stagiaires enseignants pour leur permettre, dès le début de leur carrière, de développer leurs compétences professionnelles dans ce domaine. 83 Avec des travaux au niveau des réseaux d’échanges. 84 Même si beaucoup de formation ont été annulées en 2021. 85 Avec des effets négatifs induits sur les évaluations avec notamment une baisse sensible de l’évaluation formative au profit de l’évaluation certificative. 86 Trois ans après ils reçoivent toujours des notes des équipes enseignantes contre la nouvelle organisation du baccalauréat, l’abandon d’un EDS en fin de première, le mise en concurrence entre disciplines, etc.
 
 <!-- p. 57 -->
-<!-- pied-page: 51 -->
 
 Comme pour les chefs d’établissement, et en relation avec eux, leur priorité pourrait être de relancer des travaux en confiance avec les équipes pédagogiques. Dans le contexte d’une réforme stabilisée, ils pourront accompagner les enseignants dans leurs réflexions, tant en conseil pédagogique, que dans des expérimentations locales ou dans des travaux mutualisés à l’échelle géographique pertinente. Ils pourront y apporter leur expertise, leurs connaissances fines des besoins didactiques des équipes en se servant des analyses et compétences sur la réforme acquise depuis 2020. Ce suivi et cette orchestration d’un travail collectif pourrait être l’une de leur priorité d’interventions dans les EPLE les trois prochaines années, à condition que cela ne constitue pas une énième couche d’activité pour des personnels déjà très mobilisés en académie.
 
@@ -1224,7 +1172,6 @@ L’effet réforme sur les DEC90 ne s’est pas exercé de la même manière sur
 [^87]: 87 Services des moyens, direction des personnels enseignants, etc. 88 Le réseau des DEC et les relations continues avec la mission de pilotage des examens (MPE) a permis de construire une intelligence collective des situations et des réponses à apporter aux difficultés rencontrées ; le travail ainsi mené a garanti l’équité de l’examen dans toutes les académies. 89 Si celles-ci ne représentent approximativement que 2 % des effectifs, l’organisation de leur épreuve de tronc commun s’avère très chronophage et complexe en gestion et nécessite un fort accompagnement des centres concernés. Les DEC ont aussi à gérer de plus en plus d’aménagements d’examens auxquels il faut être attentif pour ne pas favoriser des stratégies parentales. 90 Avec une complexité accrue pour le SIEC vue la taille des académies impliquées. 91 Au risque de tensions pour ce qui concerne les notations par exemple. À cet égard, une réflexion collective et l’établissement de protocoles partagés sur l’utilisation des outils numériques et des ENT apparaît aujourd’hui nécessaire.
 
 <!-- p. 58 -->
-<!-- pied-page: 52 -->
 
 Impliquer les CARDIE de manière plus importante dans la réforme
 
@@ -1243,7 +1190,6 @@ Si ces différentes actions concourent à une meilleure connaissance de l’ense
 [^92]: 92 Comme la disparition du groupe classe (cf. supra). 93 Porté par l’université d’Aix-Marseille, et un large consortium de partenaires dont les rectorats d’Aix-Marseille et de Nice, Avignon Université, l’université de Toulon, Sciences Po-Aix, Centrale Marseille, la région sud, Campus des métiers et des qualifications, l’Onisep, etc. : https://www.univ-amu.fr/fr/public/pia-3-projet-panorama 94 Porté par les universités d’Aquitaine : https://www.u-bordeaux.fr/universite/notre-strategie/projets-institutionnels/acces 95 Porté par les universités de l’Occitanie orientale, l’École de chimie, l’École des Mines d’Alès, l’ENSAM, le CROUS et le rectorat de Montpellier, sous le pilotage de l’université Montpellier 3 Paul-Valéry : https://www.univ-montp3.fr/fr/communiques/le-projet-compas-pilot%C3%A9-par-luniversit%C3%A9-paul-valery-est-laur%C3%A9at-de-lappel
 
 <!-- p. 59 -->
-<!-- pied-page: 53 -->
 
 Pour ce qui concerne les nouvelles compétences des régions en matière d’information à l’orientation, même si la faiblesse des actions à destination des lycées a été soulignée, les services régionaux de l’orientation se félicitent globalement des bonnes relations construites avec les DRAIO, dans la recherche de complémentarités d’action, en soutenant par exemple les CLEE (comités locaux écoles entreprises) et en s’assurant d’une diffusion optimale des actions et des ressources vers les EPLE en utilisant le réseau des CSAIO/CIO. Cependant, les DRAIO font le constat avec les CIO que les lycées ont du mal à identifier cette nouvelle compétence des régions ainsi que les ressources et les actions que portent leurs services. Pour autant, elles retiennent la volonté du niveau national de travailler en complémentarité avec elles pour tenir compte aussi de leurs besoins dans le cadre du comité d’orientation stratégique en voie de constitution. Les DRAIO seront alors précieux pour apporter leur expertise entre les différents acteurs de l’orientation, notamment parce qu’ils savent identifier les besoins réels du terrain, dans toute leur complexité.
 
@@ -1252,12 +1198,9 @@ Pour la mission,
 Mélanie CAILLOT Olivier SIDOKPOHOU
 
 <!-- p. 61 -->
-<!-- pied-page: 55 -->
-
-# Annexes
 
 <!-- tableau id=p061-t322 pages=61 -->
-Annexes
+- **Titre** : Annexes
 
 |  |  |  |
 | --- | --- | --- |
@@ -1273,12 +1216,10 @@ Annexes
 
 <!-- p. 63 -->
 <!-- entete-page: Annexe 1 -->
-<!-- pied-page: 57 -->
 
 Lettres de saisine et de désignation
 
 <!-- p. 65 -->
-<!-- pied-page: 59 -->
 
 Section des rapports
 
@@ -1311,12 +1252,9 @@ Caroline PASCAL
 CPI : Mme Mélanie Caillot, IGÉSR M. Olivier Sidokpohou, IGÉSR M. Alain Brunn, IGÉSR Mme Cécile Bruyère, IGÉSR Mme Élisabeth Carrara IGÉSR M. Nicolas Chaillet, IGÉSR M. Bertrand Pajot, IGÉSR M. Roger Vrand, IGÉSR M. Marc Foucault, responsable du collège ESRI M. Guy Waïss, responsable du collège EAE
 
 <!-- p. 66 -->
-<!-- pied-page: 60 -->
-
-#### Annexe 2 Glossaire
 
 <!-- tableau id=p066-t089 pages=66-68 -->
-Annexe 2 Glossaire
+- **Titre** : Annexe 2 Glossaire
 
 |  |  |
 | --- | --- |
@@ -1434,10 +1372,8 @@ Annexe 2 Glossaire
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- pied-page: 62 -->
 
 <!-- p. 69 -->
-<!-- pied-page: 63 -->
 
 #### Annexe 3
 
@@ -1478,7 +1414,6 @@ Liste des personnes auditionnées par la mission (Les fonctions indiquées sont 
 - Anne Bisagni-Faure, rectrice – Xavier Le Gall, secrétaire général d’académie – Philippe Michelin secrétaire général adjoint ressources humaines
 
 <!-- p. 70 -->
-<!-- pied-page: 64 -->
 
 - Steven Tanguy, secrétaire général adjoint – Delphine Dussert-Galinat, référente des zones d’activités pédagogiques – Olivier Harmel, directeur de la direction examens et concours (DEC) – Emilie Braneyre, directrice adjointe DEC – Muriel Nedjar, cheffe de bureau DEC – Pierre Lacueuille, directeur EAFC – Bruno Forestier, doyen IA-IPR – Clarisse Gauthier, IA-IPR en histoire-géographie – Félanzino Augusto, IA-IPR en mathématiques – Christophe Barnet, IA-IPR en mathématiques et NSI – Bruno Monbelli, CARDIE – Sébastien Gouleau, DRANE – Frédérique Colly, DAFPIC – Sébastien Fouchard, délégué régional académique à l’information, à l’orientation et à la lutte contre le décrochage scolaire – Sandra Castay, cheffe du service académique d’information et d’orientation – Dr Corine Heron-Rougier, médecin conseiller technique de la Rectrice – Marie-Hélène Garde, conseillère technique de service social de la rectrice – Marie-Laure Lasmi, infirmière conseillère technique, responsable départementale – Marc Duclos, directeur DEP (direction des études et de la prospective) – Lynda Meguenine, IEN IO 33
 
@@ -1487,7 +1422,6 @@ Liste des personnes auditionnées par la mission (Les fonctions indiquées sont 
 - Jean-Christophe Torres, proviseur – Fabien Teillac, proviseur adjoint – Laurent Castera, agent comptable – Julien Marty, directeur délégué aux formations professionnelles et technologiques – Manon Rouleau, conseillère principale d’éducation – Isabelle Brahim, conseillère principale d’éducation – Mélanie Bourdaire, infirmière – Aude Malcurat, PsyEN – Guillaume Belet, professeur de SVT – Laëtitia Bienaise, professeure de lettres modernes – Lionel Coatelan, professeur de SES – Laure Degraves, professeure d’anglais – Anne Dubuc, professeure de lettres modernes – Lionel Ducassou, professeur de chimie CPGE – Benjamin Dupuy, professeur d’éducation physique et sportive – Lionel Fraisse, professeur de physique chimie – Xavier Gourrin, professeur de philosophie – Sébastien Grasset, professeur de physique chimie – Emmanuelle Grenereau, professeure d’anglais CPGE – Christophe Horgue, professeur de mathématiques – Michel Imbert, professeur de mathématiques – Nathalie Joos, professeure de SVT – Anne Le Cocguic, professeure d’espagnol – Yann Lisoie, professeur de lettres classiques CPGE – Lahcen Majid, professeur d’histoire des arts
 
 <!-- p. 71 -->
-<!-- pied-page: 65 -->
 
 - François Meynard, professeur documentaliste – Martial Peyrouny, professeur d’occitan – Marie-Pierre Prach, professeure d’économie et gestion mercatique – Georges Rochard, professeur d’histoire et géographie – Olivier Torrens, professeur de physique chimie – Baptiste Chardelin, élève de terminale – Blandine Chartier, élève de terminale – Enzo Riccelli, élève de terminale – Léopold Chades, élève de terminale – Lisa Peltier, élève de terminale – Louis Durand, élève de terminale – Malaury Ludwig, élève de terminale – Maya Antoy-Chunlaud, élève de terminale – Noé Daniel Lamaziere, élève de terminale – Raphaël Cordazzo, élève de terminale STMG – Tibo Bloquet, élève de terminale – Manon Casabonne, élève de terminale – Fanny Fontayne, élève de terminale – Agathe Reynier-Madeleine, élève de terminale
 
@@ -1496,7 +1430,6 @@ Liste des personnes auditionnées par la mission (Les fonctions indiquées sont 
 - Jean-Marc Colombeau, proviseur – Franck-Lydie Ramin, proviseur adjoint – Marie-Dominique Morvant, agent comptable – Christine Gay, CPE – Francis Blanchon, CPE – Doriane Martin, infirmière stagiaire – Philippe Bon, parent d’élève – Anne Aguirre, enseignante – Sophie Barrière, enseignante – Carmen Bondue, enseignante – Éric Bourrillon, enseignant – Steve Cuvelier, enseignant – Sophie Delmares, enseignante – Anne-Laure Etie, enseignante – Delphine Bitton-Guillaumie, enseignante – Clément Hyvoz, enseignant – Joëlle Javerzac, enseignant – Benoît Lepinat, enseignant – Jean-Philippe Mounerat, enseignant – Julie Ordonnez, enseignante – Nathalie Rey, enseignante – Christine Simon, enseignante – Damien Tabillon, enseignant – Christophe Viroulaud, enseignant – Evan Auzeloux, élève – Chloé Hetherington, élève – Romain Renard, élève
 
 <!-- p. 72 -->
-<!-- pied-page: 66 -->
 
 - Pierre Audibert, élève – Théo Borderie, élève – Enzo Dal Santo, élève – Martin Lavoix, élève – Lucas Pauthonnier, élève – Thomas Dumas, élève
 
@@ -1513,7 +1446,6 @@ Dôme
 - Alain Cheraa, proviseur – Sébastien Chazal, proviseur adjoint – Francis Buvat, gestionnaire comptable – Laure Mercier, professeure de SVT – Elizabeth Hervy, professeure de français – Sylvie Guneau, professeure de philosophie – Séverine RÉNAUD, professeur d’EPS – Anne-Hélène Chanac, professeure de SVT – Virgine Lalle, professeure de français – Delphine Barrel, professeure d’italien – Julien Baraton, professeur d’histoire-géographie – Michel Bourrier, professeur de d’anglais – M. Philippe, professeur d’espagnol – Laurence Bertet, professeure documentaliste – Valérie Trenau, professeure d’allemand – Carine Malapaire, professeure de PC – Stéphane Channac, professeur de SES – Gaël Boniface, CPE – Mme Berger, PsyEN – Mme Place, professeure documentaliste – Mme Spiaggi, professeure documentaliste – Marion Loup, parent d’élève FCPE
 
 <!-- p. 73 -->
-<!-- pied-page: 67 -->
 
 - Caroline Lopes, parent d’élève FCPE – Myriam Tixier, parent d’élève FCPE
 
@@ -1542,7 +1474,6 @@ Dôme
 - Valérie Cabuil, rectrice – Albin Cattiaux, doyen des IA-IPR
 
 <!-- p. 74 -->
-<!-- pied-page: 68 -->
 
 - Jérôme Colson, secrétaire général d’académie adjoint – David Deteve, délégué de région académique au numérique éducatif – Laurent Duhaupas, IA-IPR, CARDIE – Marc Géronimi, directeur du groupement d’intérêt public – Michel Gosse, directeur de l’école académique de la formation continue – Dominique Leveque, déléguée de région académique à l’information et à l’orientation – Raynald Loridan, IEN IO du Nord – Paul-Eric Pierre, secrétaire général d’académie – Nathalie Saysset, cheffe du département des personnels enseignants – Vincent Tavernier, IEN IO du Pas-de-Calais – Christine Skotarek, assistante sociale, conseillère technique – Vanessa Thirion, cheffe du département des examens et concours – Sébastien Vautherot, secrétaire général d’académie adjoint – Julie Vigneron, cheffe de la division de l’organisation scolaire
 
@@ -1551,7 +1482,6 @@ Dôme
 - Emmanuel Damiens, proviseur – Isabelle Fournier, proviseure adjointe – Maxime Gavois, adjoint-gestionnaire – Laurence Boulanger professeure d’allemand – Louis Boulay, professeur de SES – Aline Caron, professeure d’anglais – Maud Carpentier, professeure documentaliste – Denis Cresson, professeur de NSI – Audrey Doreau, professeure d’EPS – Isabelle Dupont, professeure de SVT – Mme Grandsir, professeure d’éducation musicale – Juliette Guérard, professeur de lettres – Francis Henocq, professeur de STI2D – Thierry Hontanx, professeur de LLCE – Julien Jérôme, professeur de physique chimie – Beatrice Ioos, professeure de physique-chimie – Estelle Letombre, professeure de lettres – M. May, professeur de théâtre – Jean Moitry, professeur d’AMC – Laurent Nowicki, professeur de SI – Julien Partouche, professeur de philosophie – Jessica Poilon, professeure de SVT – Olivier Raeckelboom, professeur d’économie-gestion – Jessica Poillon, professeure de SVT – Fabienne Rajol, professeure d’économie-gestion – Julien Roger, professeur de mathématiques – Julie Rousty, professeure d’espagnol – Marie Suel, professeure de théâtre – Éric Tonnoir, professeur de mathématiques – Jean-Robert Tyrakowski, professeur de HGGSP – Nathalie Vandeville, professeure d’économie-gestion – Laura Blondeau, élève de terminale technologique
 
 <!-- p. 75 -->
-<!-- pied-page: 69 -->
 
 - Zacharie Bru D’arras, élève de première – Joseph Deloffre, élève de terminale générale – Laurine Deruelle, élève de terminale générale – Morgane Guffroy, élève de terminale – Élise Iksal, élève de terminale – Pierre Henneron, élève de seconde – Manon Lefebvre, élève de terminale générale – Louis Lelong, élève de terminale générale – Tina Louchart, élève de terminale – Aurore Mengis, élève de terminale générale – Garance Munier, élève de terminale générale – Harmony Nkousse, élève de seconde – Clara Oste, élève de première générale – Kim Quintyn, élève de seconde – Valentin Roboam, élève de terminale générale – Flavie Sergent, élève de seconde – Céline Bayeul, parent d’élève de terminale STMG – Julien Roger, parent d’élève de seconde, professeur au lycée – Olivier Terlat, parent d’élève de seconde, professeur au lycée
 
@@ -1566,7 +1496,6 @@ Dôme
 - Sophie Béjean, rectrice – Isabelle Chazal, secrétaire générale d’académie – Thierry Duclerc, doyen des IA-IPR – Cédric Michel, directeur de cabinet
 
 <!-- p. 76 -->
-<!-- pied-page: 70 -->
 
 #### Lycée Dhuoda, Nîmes
 
@@ -1577,7 +1506,6 @@ Dôme
 - Marie-Laure Manifacier, proviseure – Pascal Luu-Van, proviseur adjoint – M. Bouvier, Psy-EN
 
 <!-- p. 77 -->
-<!-- pied-page: 71 -->
 
 - Mme Andrieu, infirmière cité scolaire – Yoram Azerad, professeur d’histoire-géographie – Moncef Boukadoum, professeur de physique-chimie – Françoise Chancel, professeure de mathématiques – Manuela Chevrollier, professeure d’anglais – Laurence Danjou, professeure de SVT – Céline Desangin, professeure de lettres modernes – Sandrine Jamet, professeure de SVT – Hélène Menges, professeure de physique-chimie – Christophe Patte, professeur d’EPS – Sébastien Phocas, professeur de SES – Marguerite Poulain, professeure d’histoire-géographie – Philippe Vergès, professeur de philosophie – Philippe Pham Ba Nien, professeur de mathématiques – Vincent Bouvier, PsyEN – Louis, Bonnafe élève de terminale – Axel Chabeaud, élève de terminale – Lucie Dieux, élève de terminale – Camille Felter, élève de première – Louise Gehan, élève de terminale – Célia Journet, élève de terminale – Stanislas Laget, élève de terminale – Samuel Menut, élève de terminale – Sacha Moreau, élève de première – Lina Oussikiss, élève de première – Charlie Rat, élève de première
 
@@ -1592,7 +1520,6 @@ Dôme
 - Natacha Chicot, rectrice – Thomas Rambaud, secrétaire général – Pierre Mari, doyen IA-IPR – Christiane Cerami, doyenne IA-IPR – Christophe Antunez, secrétaire général adjoint – Christian Peiffert, secrétaire général adjoint-DRH – Laurent Le Mercier, IA-DASEN des Alpes-Maritimes – Matthieu Sieye, IA-DASEN du Var
 
 <!-- p. 78 -->
-<!-- pied-page: 72 -->
 
 - Nicole Castela, médecin conseillère technique de l’IA-DASEN des Alpes-Maritimes – Corinne Maincent, infirmière conseillère technique de la rectrice et auprès du DASEN des Alpes maritimes – Anne Zemmour, conseillère technique de service social auprès de la rectrice – Serge Schiano Di Colello, chef du département des examens et concours – Lise De Cillia, adjointe au chef du département des examens et concours – Marc Neiss, conseiller de la rectrice et directeur régional académique au numérique éducatif – Frédérique Cauchi-Bianchi, directrice de l’École académique de la formation continue IA-IPR de lettres et CARDIE – Annabel Dupuy, cheffe du service, adjointe au directeur régional académique de l’information et de l’orientation – Martine Delepine, IEN IO des Alpes-Maritimes – Dominique Vieux, IEN IO du Var – Sophie Vallouis, cheffe du service interacadémique des études et statistiques – Maud Coudene, adjointe à la cheffe du SIAES - responsable du pôle scolarité et jeunesse et sport
 
@@ -1601,7 +1528,6 @@ Dôme
 - Élisabeth Lepage, proviseure – Sandrine Léon, proviseure adjointe – Maud Isnard, conseillère principale d’éducation – Anne Bizollon, conseillère principale d’éducation – Stéphanie Cerrato, professeure documentaliste – Mme Clastres, professeure documentaliste – Corinna Acksel, professeure d’allemand – Virginie Monnier, professeure d’anglais – Éric Massa, professeur de BTS – Franck Vermandère, professeur de cinéma audiovisuel – Isabelle Jarry, professeure d’éducation physique et sportive – Laurence Castanet, professeure d’économie et gestion – Marie-Christine Cardon, professeure d’espagnol – Christine Caradot, professeure d’histoire-géographie – Claudine Cossedu, professeure d’italien – Delphine Lorach, professeure de lettres modernes et classiques – Jean-Michel Giol, professeur de mathématiques – Timothée Darmon, professeur de philosophie – Virginie Genevet, professeure de physique-chimie – Sébastien Gruszka, référent numérique – Gilles Briquet-Laugier, professeur de sciences économiques et sociales – Laurent Petrault, professeur de sciences de la vie et de la Terre, référent école inclusive – Lucas Iaria, professeur de sciences numériques et technologie et numérique et sciences informatiques – Anne Bazin-Salder, professeure d’arts plastiques – Mme Bras, professeure d’anglais du tronc commun – Capucine Lafont, élève de seconde – Guilherme Guillon, élève de seconde – Clément Gayno, élève de seconde – Mila Pernot, élève de seconde – Salim Seghuier, élève de seconde – Leo Rey, élève de seconde
 
 <!-- p. 79 -->
-<!-- pied-page: 73 -->
 
 - Djibril Guirat, élève de seconde – Enzo Giuliani, élève de première – Juliette Gaulmin, élève de première – Clémence Becker, élève de première – Enzo Vanoverbeke, élève de première – Nina Dutat, élève de première – Manon Bancharel, élève de première – Chainez, Trojette, élève de première – Marie Herbinière, élève de terminale – Léa Vicherat, élève de terminale – Clémence Pascal, élève de terminale – Elise Contestin, élève de terminale – Chiara Nazari, élève de terminale – Théo Clérian, élève de terminale – Steeven Bertaux, élève de terminale – Kelya Boquillon, élève de terminale – Louna Cacheux, élève de terminale – Delphine Bleuze, parent d’élève – Virginie Lavigne, parent d’élève – Riadh Tabia, parent d’élève – Christine Caradot, parent d’élève – Khei Piasecki, parent d’élève – Stéphanie Aznar, parent d’élève – Frédérique Lipaode, parent d’élève
 
@@ -1610,7 +1536,6 @@ Dôme
 - Gille Kleczek, proviseur – Xavier Cordier, proviseur adjoint – Véronique Dessauvages, professeure de philosophie – Jean-Louis Laveille, professeur de lettres – Gislaine Bacchi-Bertho, professeure de sciences économiques et sociales – Florence Granel, professeure de sciences de la vie et de la Terre – Matthias Binello, professeur de physique-chimie – Éric Breton, professeur d’histoire-géographie – André Gastin, professeur de mathématiques – Morgane Deutsch, professeure d’allemand – Cristina Vergnano, professeure d’italien – Isabelle Bourg, professeure d’espagnol – Olivier Pasquetti, professeur de NISSART – Claude Di Benedetto, professeur en sciences et techniques du théâtre de la musique et de la danse – Wilfrid Brossard, professeur d’éducation physique et sportive – Gaël Londiveau, professeur d’histoire-géographie – Nicolas Chataing, professeur de mathématiques – Nicolas Monnin, professeur d’anglais – Pascale Pougault, professeure documentaliste – Henri Reboul, professeur d’éducation physique et sportive – Sabrina Berreby, professeure d’anglais
 
 <!-- p. 80 -->
-<!-- pied-page: 74 -->
 
 - Laurie Canarelli, professeure de lettres classiques – Angela Delbianco Delacroix, élève de seconde – Alexandre Houdelier, élève de première – Yassine Merghmi, élève de seconde – Clément Massuco, élève de seconde – Maxence Cesari, élève de terminale – Émile Bartolomei, élève de terminale – Rachel Bulka, élève de terminale – Aurélie Cossettini, PsyEn – Sonia Sergio, CPE lycée – Fabienne Michelangeli, CPE CPGE – Isabelle Devallois, infirmière lycée – Jean-Louis Colomas, CPE lycée – Sylvie Quincampoix, parent d’élève – Carolle Lebrun, parent d’élève
 
@@ -1635,7 +1560,6 @@ philosophie ; mathématiques ; histoire-géographie ; physique-chimie ; sciences
 Jeanne, Clarissa, Manon) et deux de seconde (Paolo, Mila)
 
 <!-- p. 81 -->
-<!-- pied-page: 75 -->
 
 Académie de Reims
 
@@ -1720,7 +1644,6 @@ Académie de Reims
 - M. Boudaouch, PP 1ère STMG
 
 <!-- p. 82 -->
-<!-- pied-page: 76 -->
 
 - Mme Plantard, PR TG
 
@@ -1809,7 +1732,6 @@ Académie de Reims
 - Paula Horgnies, élève de terminale
 
 <!-- p. 83 -->
-<!-- pied-page: 77 -->
 
 - Lola Fousse, élève de terminale
 
@@ -1898,7 +1820,6 @@ Académie de Reims
 - Mme Rothiot, PP TG
 
 <!-- p. 84 -->
-<!-- pied-page: 78 -->
 
 - M. Quenel, PP TG
 
@@ -1987,7 +1908,6 @@ Académie de Reims
 - Ener Jata, élève de première
 
 <!-- p. 85 -->
-<!-- pied-page: 79 -->
 
 - Syhem Villemin, élève de seconde
 
@@ -2070,7 +1990,6 @@ Académie de Reims
 - Juliette Le Danvic, élève
 
 <!-- p. 86 -->
-<!-- pied-page: 80 -->
 
 - Clément Rachet, élève
 
@@ -2157,26 +2076,22 @@ Académie de Reims
 - Mme Guillou (PP TER générale).
 
 <!-- p. 87 -->
-<!-- pied-page: 81 -->
 
 - Mme Chiron, PsyEN
 
 - Des élèves
 
 <!-- p. 88 -->
-<!-- pied-page: 82 -->
 
 #### Annexe 4 Résumé de l’état des lieux sous forme de SWOT
 
 <!-- p. 89 -->
-<!-- pied-page: 83 -->
 
 #### Annexe 5
 
 #### Calendrier du troisième trimestre au lycée (2nde, 1ère et Tle)
 
 <!-- p. 91 -->
-<!-- pied-page: 85 -->
 
 #### Annexe 6
 
@@ -2241,7 +2156,6 @@ par leurs commissions d’examen des vœux, afin de permettre à Parcoursup de g
 o « Recommandation 11 :
 
 <!-- p. 92 -->
-<!-- pied-page: 86 -->
 
 o Organiser dans chaque région académique des séminaires réunissant les proviseurs et les
 
@@ -2296,7 +2210,6 @@ o « Préconisation 12 : Formaliser systématiquement dans le cadre d’une info
 destination des parents la nature et les modalités de l’accompagnement et de l’aide à l’orientation des élèves mis en place dans l’établissement. Rendre publique l’organisation retenue sur le site web de l’établissement ».
 
 <!-- p. 93 -->
-<!-- pied-page: 87 -->
 
 # 6. Données et outils pour l’orientation
 
@@ -2337,19 +2250,15 @@ o « Préconisation 11 : Définir dans un texte de politique générale les atte
 matière d’orientation. La coordination des nombreux acteurs censés intervenir auprès des élèves et des étudiants nécessite de préciser ce que les ministères attendent précisément de chacun d’entre eux et à quel projet commun ils contribuent. Bien que ces acteurs puissent se référer à des textes précisant leur rôles et missions, ces textes en l’état ne font pas système. Or, c’est de l’action du plus grand nombre, en particulier les enseignants, appuyée par celle des professionnels de l’orientation, les psychologues de l’éducation nationale, action par ailleurs convergente avec celle des parents, que l’on peut attendre des avancées significatives en matière d’accompagnement et d’aide à l’orientation » ;
 
 <!-- p. 94 -->
-<!-- pied-page: 88 -->
 
 o « Préconisation 16 : Identifier les bonnes pratiques en matière d’accompagnement et
 
 d’aide à l’orientation au lycée. Dans le cadre du suivi de la réforme du lycée, dresser à grande échelle un état des lieux précis concernant la nature et les modalités organisationnelles de l’accompagnement des lycéens en matière d’orientation afin de mutualiser les bonnes pratiques ».
 
 <!-- p. 95 -->
-<!-- pied-page: 89 -->
-
-#### Annexe 7 Exemple de la structuration du parcours Avenir
 
 <!-- tableau id=p095-t104 pages=95 -->
-Annexe 7 Exemple de la structuration du parcours Avenir
+- **Titre** : Annexe 7 Exemple de la structuration du parcours Avenir
 
 | Seconde générale et technologique | Première générale et technologique | Terminale générale et technologique |
 | --- | --- | --- |
@@ -2361,8 +2270,8 @@ Annexe 7 Exemple de la structuration du parcours Avenir
 | ›› 5 h Printemps de l’orientation | 7 h présentation spécialités de Term, options & grandes écoles |  |
 | ›› 2 h – présentation du SNU et de la Préparation Militaire | 2 h présentation prépa ECE Marie de Champagne + faire venir anciens élèves sur site | 2 h présentation prépa ECE Marie de Champagne (ou autre) + faire venir anciens élèves sur site |
 | ›› 20 h de stage PFMP (juin) ou immersions | 20 h de stage PFMP (décembre-janvier) avec un travail en amont (Psy-EN) sur les lettres de motivation et les CV | 20 h de stage PFMP (novembre-décembre-février) avec un travail en amont (Psy-EN) sur les lettres de motivation et les CV |
-<!-- /tableau -->
 
-Source : établissement visité par la mission
+- **Source** : établissement visité par la mission
+<!-- /tableau -->
 
 [^1]: 1 La semaine « autrement » - la dernière semaine avant vacances de février : - d’abord pour les secondes + filières technologiques ; - présentation de TOUTES les spécialités à TOUTES les classes + présentation des filières pro (réunion générale pour les filières dans et hors établissement) ; - en amont, présentation générale des différentes filières post-bac par les Psy-EN ; - inviter des professionnels ; - inviter des anciens élèves pour faire découvrir les orientations y compris post-bac (prépa …).

@@ -143,10 +143,8 @@ Député.
 <!-- p. 7 -->
 <!-- entete-page: — 7 — -->
 
-# ORGANISATION DE L’EXAMEN, EN SÉANCE PUBLIQUE DE LA SECONDE PARTIE DU PROJET DE LOI DE FINANCES POUR 2008 (N° 189)
-
 <!-- tableau id=p007-t121 pages=7 -->
-ORGANISATION DE L’EXAMEN, EN SÉANCE PUBLIQUE DE LA SECONDE PARTIE DU PROJET DE LOI DE FINANCES POUR 2008 (N° 189)
+- **Titre** : ORGANISATION DE L’EXAMEN, EN SÉANCE PUBLIQUE DE LA SECONDE PARTIE DU PROJET DE LOI DE FINANCES POUR 2008 (N° 189)
 
 | DISCUSSION | VOTES |
 | --- | --- |
@@ -218,10 +216,8 @@ ORGANISATION DE L’EXAMEN, EN SÉANCE PUBLIQUE DE LA SECONDE PARTIE DU PROJET D
 <!-- p. 11 -->
 <!-- entete-page: — 11 — -->
 
-# LISTE DES RAPPORTS SPÉCIAUX ANNEXÉS AU RAPPORT GÉNÉRAL SUR LE PROJET DE LOI DE FINANCES POUR 2008
-
 <!-- tableau id=p011-t122 pages=11 -->
-LISTE DES RAPPORTS SPÉCIAUX ANNEXÉS AU RAPPORT GÉNÉRAL SUR LE PROJET DE LOI DE FINANCES POUR 2008
+- **Titre** : LISTE DES RAPPORTS SPÉCIAUX ANNEXÉS AU RAPPORT GÉNÉRAL SUR LE PROJET DE LOI DE FINANCES POUR 2008
 
 | Numéro de l’annexe | Missions et programmes (1) | Rapporteurs spéciaux |
 | --- | --- | --- |
@@ -418,7 +414,7 @@ Pourtant, quoique les comptes de commerce et les comptes d’opérations monéta
 # Texte du projet de loi :
 
 <!-- tableau id=p017-t251 pages=17 -->
-Le plafond des autorisations d’emplois pour 2008, exprimé en équivalents temps plein travaillé, est réparti comme suit :
+- **Titre** : Le plafond des autorisations d’emplois pour 2008, exprimé en équivalents temps plein travaillé, est réparti comme suit :
 
 | DÉSIGNATION DU MINISTÈRE OU DU BUDGET ANNEXE | PLAFOND exprimé en ETPT |
 | --- | --- |
@@ -480,10 +476,9 @@ Le tableau figurant aux pages suivantes présente la répartition des plafonds d
 <!-- p. 20 -->
 <!-- entete-page: — 20 — -->
 
-##### VENTILATION INDICATIVE DES PLAFONDS D’EMPLOIS PAR MISSION ET PAR PROGRAMME
-
-<!-- tableau id=p020-t092 pages=20-21 unite="(en ETPT)" -->
-VENTILATION INDICATIVE DES PLAFONDS D’EMPLOIS PAR MISSION ET PAR PROGRAMME
+<!-- tableau id=p020-t092 pages=20-21 -->
+- **Titre** : VENTILATION INDICATIVE DES PLAFONDS D’EMPLOIS PAR MISSION ET PAR PROGRAMME
+- **Unité** : (en ETPT)
 
 | Mission Programme | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -676,10 +671,9 @@ Toutefois, puisque des assouplissements sont parfois nécessaires, l’article 1
 <!-- p. 24 -->
 <!-- entete-page: — 24 — -->
 
-##### REPORTS DE 2006 VERS 2007 PAR DÉROGATION AU PLAFOND DE 3 %
-
-<!-- tableau id=p024-t118 pages=24 unite="(en millions d’euros)" -->
-REPORTS DE 2006 VERS 2007 PAR DÉROGATION AU PLAFOND DE 3 %
+<!-- tableau id=p024-t118 pages=24 -->
+- **Titre** : REPORTS DE 2006 VERS 2007 PAR DÉROGATION AU PLAFOND DE 3 %
+- **Unité** : (en millions d’euros)
 
 | Mission | Programme | Crédits initiaux 2006 (hors titre 2) | Plafonnement à 3 % (pour mémoire) | Reports effectifs 2006-2007 › Montant | Reports effectifs 2006-2007 › % des crédits initiaux |
 | --- | --- | --- | --- | --- | --- |
@@ -731,10 +725,9 @@ En pratique, selon les informations recueillies par le Rapporteur général, les
 <!-- p. 27 -->
 <!-- entete-page: — 27 — -->
 
-##### PRÉVISION DE REPORTS DE 2007 VERS 2008 PAR DÉROGATION AU PLAFOND DE 3 %
-
-<!-- tableau id=p027-t127 pages=27 unite="(en millions d’euros)" -->
-PRÉVISION DE REPORTS DE 2007 VERS 2008 PAR DÉROGATION AU PLAFOND DE 3 %
+<!-- tableau id=p027-t127 pages=27 -->
+- **Titre** : PRÉVISION DE REPORTS DE 2007 VERS 2008 PAR DÉROGATION AU PLAFOND DE 3 %
+- **Unité** : (en millions d’euros)
 
 | Mission | Programme | Crédits initiaux 2007 (hors titre 2) | Plafonnement à 3 % (pour mémoire) | Reports prévisibles 2007-2008 › Montant | Reports prévisibles 2007-2008 › % des crédits initiaux |
 | --- | --- | --- | --- | --- | --- |
@@ -951,10 +944,8 @@ De nombreux pays membres de l’Union européenne disposent ainsi d’un outil f
 <!-- p. 36 -->
 <!-- entete-page: — 36 — -->
 
-##### TAUX DES CRÉDITS D’IMPÔTS EN FAVEUR DE LA RECHERCHE DANS LES PAYS DE L’OCDE (2005, SAUF POUR LA FRANCE)
-
 <!-- tableau id=p036-t091 pages=36 -->
-TAUX DES CRÉDITS D’IMPÔTS EN FAVEUR DE LA RECHERCHE DANS LES PAYS DE L’OCDE (2005, SAUF POUR LA FRANCE)
+- **Titre** : TAUX DES CRÉDITS D’IMPÔTS EN FAVEUR DE LA RECHERCHE DANS LES PAYS DE L’OCDE (2005, SAUF POUR LA FRANCE)
 
 | Pays | Taux en volume | Taux en accroissement | Taux réservé aux PME (en volume) | Plafond (d) |
 | --- | --- | --- | --- | --- |
@@ -1054,10 +1045,8 @@ Outre les frais de recherche précités, peuvent être pris en compte les frais 
 
 Afin de mettre le dispositif en conformité avec le droit communautaire, l’article 45 loi de finances rectificative pour 2004 a supprimé la condition de réalisation en France des dépenses de recherche éligibles au crédit d’impôt, que ces opérations soient réalisées directement par l’entreprise ou confiées à des organismes de recherche publics ou privés ou des universités (1).
 
-##### RÉPARTITION DE LA RECHERCHE ET DÉVELOPPEMENT DÉCLARÉE, PAR TYPES DE DÉPENSES
-
 <!-- tableau id=p040-t164 pages=40 -->
-RÉPARTITION DE LA RECHERCHE ET DÉVELOPPEMENT DÉCLARÉE, PAR TYPES DE DÉPENSES
+- **Titre** : RÉPARTITION DE LA RECHERCHE ET DÉVELOPPEMENT DÉCLARÉE, PAR TYPES DE DÉPENSES
 
 | Types de dépenses | % |
 | --- | --- |
@@ -1073,9 +1062,9 @@ RÉPARTITION DE LA RECHERCHE ET DÉVELOPPEMENT DÉCLARÉE, PAR TYPES DE DÉPENSE
 | › Opérations confiées à des organismes agréés | 21,02 % |
 | ›› Opérations confiées à des organismes publics | 1,42 % |
 | › Subventions | 2,09 % |
-<!-- /tableau -->
 
-Source : Déclaration CIR 2004, traitement DGRI
+- **Source** : Déclaration CIR 2004, traitement DGRI
+<!-- /tableau -->
 
 # c) Le calcul du crédit d’impôt
 
@@ -1130,10 +1119,9 @@ Afin de remédier à cette situation, la loi de finances pour 2004 a introduit u
 
 La prise en compte de « l’effet volume » a donné des résultats immédiats : alors que, sur la période 1994-2003, le crédit d’impôt recherche a représenté une dépense annuelle moyenne de 465 millions d’euros, dès 2004, le nombre des entreprises bénéficiaires est remonté à 6 369 (dont 370 entreprises nouvelles déclarantes) pour un montant de crédit d’impôt de 890 millions d’euros, dont 460 millions d’euros au titre de la part en volume.
 
-##### ÉVOLUTION DE LA DÉPENSE FISCALE AU TITRE DU CRÉDIT D'IMPÔT RECHERCHE ET DU NOMBRE DE BÉNÉFICIAIRES
-
-<!-- tableau id=p043-t249 pages=43 unite="(en millions d’euros)" -->
-ÉVOLUTION DE LA DÉPENSE FISCALE AU TITRE DU CRÉDIT D'IMPÔT RECHERCHE ET DU NOMBRE DE BÉNÉFICIAIRES
+<!-- tableau id=p043-t249 pages=43 -->
+- **Titre** : ÉVOLUTION DE LA DÉPENSE FISCALE AU TITRE DU CRÉDIT D'IMPÔT RECHERCHE ET DU NOMBRE DE BÉNÉFICIAIRES
+- **Unité** : (en millions d’euros)
 
 | Année | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1150,10 +1138,8 @@ Cependant, dans sa version actuelle, le crédit d’impôt recherche demeure pri
 <!-- p. 44 -->
 <!-- entete-page: — 44 — -->
 
-##### RÉPARTITION, PAR SECTEURS D’ACTIVITÉ DES DÉCLARANTS AU CRÉDIT D'IMPÔT RECHERCHE, DES DÉPENSES DE R&D ET DU CRÉDIT D'IMPÔT RECHERCHE
-
 <!-- tableau id=p044-t100 pages=44 -->
-RÉPARTITION, PAR SECTEURS D’ACTIVITÉ DES DÉCLARANTS AU CRÉDIT D'IMPÔT RECHERCHE, DES DÉPENSES DE R&D ET DU CRÉDIT D'IMPÔT RECHERCHE
+- **Titre** : RÉPARTITION, PAR SECTEURS D’ACTIVITÉ DES DÉCLARANTS AU CRÉDIT D'IMPÔT RECHERCHE, DES DÉPENSES DE R&D ET DU CRÉDIT D'IMPÔT RECHERCHE
 
 | Secteurs d'activité | RÉPARTITION DES DÉCLARANTS › % Nombre de déclarants | RÉPARTITION DES DÉCLARANTS › dont % filiales de groupes | RÉPARTITION DES DÉPENSES R&D › % Dépenses de R&D | RÉPARTITION DES DÉPENSES R&D › dont % filiales de groupes | RÉPARTITION DU CIR › % CIR | RÉPARTITION DU CIR › dont % groupes |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1254,19 +1240,17 @@ Comme il a été indiqué précédemment, un dispositif essentiellement calculé
 
 ##### VENTILATION DU GAIN AFFÉRENT À LA RÉFORME DU CIR EN FONCTION DE LA TAILLE DES ENTREPRISES
 
-###### (en millions d’euros)
-
 <!-- tableau id=p048-t555 pages=48 -->
-(en millions d’euros)
+- **Titre** : (en millions d’euros)
 
 | Nombre de salariés | < 250 | 250 - 2 000 | 2 000 - 10 000 | > 10 000 | Indéfini | Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | Ventilation coût CIR actuel | 395 | 322 | 280 | 475 | 29 | 1 500 |
 | Ventilation coût CIR après réforme | 622 | 672 | 621 | 829 | 51 | 2 795 |
 | Surcoût | \+ 227 | \+ 350 | \+ 341 | \+ 355 | \+ 22 | \+ 1 295 |
-<!-- /tableau -->
 
-Source : Direction de la législation fiscale (DLF)
+- **Source** : Direction de la législation fiscale (DLF)
+<!-- /tableau -->
 
 <!-- p. 49 -->
 <!-- entete-page: — 49 — -->
@@ -3327,7 +3311,7 @@ TITRE II : TITRE II :
 Le plafond des autorisations d’emplois pour 2008, exprimé en équivalents temps plein travaillé, est réparti comme suit :
 
 <!-- tableau id=p128-t408 pages=128 -->
-Sans modification.
+- **Titre** : Sans modification.
 
 | DÉSIGNATION DU MINISTÈRE OU DU BUDGET ANNEXE | PLAFOND exprimé en ETPT |
 | --- | --- |
@@ -5107,10 +5091,8 @@ PROPOSITIONS DE LA COMMISSION
 
 ##### CRÉDITS DU BUDGET GÉNÉRAL ADOPTÉS PAR LA COMMISSION DES FINANCES (1)
 
-###### (en euros)
-
 <!-- tableau id=p189-t088 pages=189 -->
-(en euros)
+- **Titre** : (en euros)
 
 |  | AE Titre 2 | Total AE | CP Titre 2 | Total CP |
 | --- | --- | --- | --- | --- |
@@ -5327,10 +5309,9 @@ PROPOSITIONS DE LA COMMISSION
 <!-- p. 193 -->
 <!-- entete-page: — 193 — -->
 
-##### CRÉDITS DES BUDGETS ANNEXES ADOPTÉS PAR LA COMMISSION DES FINANCES (1)
-
-<!-- tableau id=p193-t103 pages=193 unite="(en euros)" -->
-CRÉDITS DES BUDGETS ANNEXES ADOPTÉS PAR LA COMMISSION DES FINANCES (1)
+<!-- tableau id=p193-t103 pages=193 -->
+- **Titre** : CRÉDITS DES BUDGETS ANNEXES ADOPTÉS PAR LA COMMISSION DES FINANCES (1)
+- **Unité** : (en euros)
 
 |  | AE personnel | Total AE | CP personnel | Total CP |
 | --- | --- | --- | --- | --- |
@@ -5408,10 +5389,8 @@ Sans modification.
 
 Modifier ainsi les autorisations d'engagement et les crédits de paiement :
 
-###### (en euros)
-
 <!-- tableau id=p196-t235 pages=196 -->
-(en euros)
+- **Titre** : (en euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -5447,8 +5426,9 @@ Les crédits redéployés, bien que faibles, permettront au moins de débloquer 
 
 ##### Amendement présenté par MM. Georges Tron et Louis Giscard d’Estaing :
 
-<!-- tableau id=p197-t335 pages=197 unite="(en euros)" -->
-Modifier ainsi les autorisations d'engagement et les crédits de paiement :
+<!-- tableau id=p197-t335 pages=197 -->
+- **Titre** : Modifier ainsi les autorisations d'engagement et les crédits de paiement :
+- **Unité** : (en euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -5486,8 +5466,9 @@ La gestion des ressources humaines de l’État accomplit chaque année des prog
 
 ##### Amendement présenté par M. Thierry Carcenac :
 
-<!-- tableau id=p199-t159 pages=199 unite="(en euros)" -->
-I.– Modifier ainsi les autorisations d’engagement :
+<!-- tableau id=p199-t159 pages=199 -->
+- **Titre** : I.– Modifier ainsi les autorisations d’engagement :
+- **Unité** : (en euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -5553,8 +5534,9 @@ Cet amendement de suppression des crédits, limité à l’augmentation constat�
 
 ##### Amendement présenté par M. René Dosière :
 
-<!-- tableau id=p200-t450 pages=200 unite="(en euros)" -->
-Modifier ainsi les crédits de paiement :
+<!-- tableau id=p200-t450 pages=200 -->
+- **Titre** : Modifier ainsi les crédits de paiement :
+- **Unité** : (en euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -5592,8 +5574,9 @@ En conséquence, pour rendre sincère le budget de la Présidence et éviter des
 
 ##### Amendement présenté par M. Daniel Garrigue :
 
-<!-- tableau id=p201-t344 pages=201 unite="(en euros)" -->
-Modifier ainsi les autorisations d'engagement et les crédits de paiement :
+<!-- tableau id=p201-t344 pages=201 -->
+- **Titre** : Modifier ainsi les autorisations d'engagement et les crédits de paiement :
+- **Unité** : (en euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -5643,8 +5626,9 @@ Une économie de 10.000 euros en moyenne pourrait être réalisée par emploi, c
 
 ##### Amendement présenté par M. Michel Bouvard :
 
-<!-- tableau id=p203-t129 pages=203 unite="(en euros)" -->
-Modifier ainsi les autorisations d'engagement et les crédits de paiement :
+<!-- tableau id=p203-t129 pages=203 -->
+- **Titre** : Modifier ainsi les autorisations d'engagement et les crédits de paiement :
+- **Unité** : (en euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -6616,10 +6600,9 @@ Les deuxième à dernier alinéas du 5° de l’article 1605 bis du code génér
 <!-- p. 230 -->
 <!-- entete-page: — 230 — -->
 
-##### MODIFICATIONS DES CRÉDITS ET DES ARTICLES RATTACHÉS
-
-<!-- tableau id=p230-t090 pages=230 unite="(en millions d’euros)" -->
-MODIFICATIONS DES CRÉDITS ET DES ARTICLES RATTACHÉS
+<!-- tableau id=p230-t090 pages=230 -->
+- **Titre** : MODIFICATIONS DES CRÉDITS ET DES ARTICLES RATTACHÉS
+- **Unité** : (en millions d’euros)
 
 | Date › 10 oct. | Mission (1) › Écologie, développement et aménagement durables : Transports aériens et Météorologie Budget annexe Contrôle et exploitation aériens Écologie, développement et aménagement durables : Énergie et matières premières Administration générale et territoriale de l’État | Montant › – [120 AE 121 CP] – – | Motivation › Art. 44 : affectation du produit de la taxe d’aéroport au financement des contrôles biométriques Regroupement des crédits dédiés à la formation aéronautique au sein du programme Formation aéronautique |
 | --- | --- | --- | --- |

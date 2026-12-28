@@ -55,7 +55,9 @@ Sénat : 1re lecture : 107, 108 à 114 et T.A. 26 (2017-2018). Commission mixte 
 
 La prévision de solde structurel et de solde effectif de l’ensemble des administrations publiques pour 2018, l’exécution de l’année 2016 et la prévision d’exécution de l’année 2017 s’établissent comme suit :
 
-<!-- tableau id=p003-t174 pages=3 unite="(En points de produit intérieur brut)" -->
+<!-- tableau id=p003-t174 pages=3 -->
+- **Unité** : (En points de produit intérieur brut)
+
 |  | Exécution 2016 | Prévision d’exécution 2017 | Prévision 2018 |
 | --- | --- | --- | --- |
 | Solde structurel (1) | -2,5 | -2,2 | -2,1 |
@@ -63,7 +65,7 @@ La prévision de solde structurel et de solde effectif de l’ensemble des admin
 | Mesures exceptionnelles (3) | -0,1 | -0,1 | -0,2 |
 | Solde effectif (1 + 2 + 3) | -3,4 | -2,9 | -2,8 * |
 
-* L’écart entre le solde effectif et la somme de ses composantes s’explique par l’arrondi au dixième des différentes valeurs
+- **Note** : * L’écart entre le solde effectif et la somme de ses composantes s’explique par l’arrondi au dixième des différentes valeurs
 <!-- /tableau -->
 
 PREMIÈRE PARTIE
@@ -474,7 +476,7 @@ I. – Le chapitre Ier du titre X du code des douanes est ainsi modifié :
 <!-- entete-page: – 18 – -->
 
 <!-- tableau id=p018-t092 pages=18-19 -->
-«
+- **Titre** : «
 
 | Désignation des produits (numéros du tarif des douanes) | Indice d’identification | Unité de perception | Tarif (en euros) › 2018 | Tarif (en euros) › 2019 | Tarif (en euros) › 2020 | Tarif (en euros) › 2021 | Tarif (en euros) › À compter de 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -574,7 +576,7 @@ I. – Le chapitre Ier du titre X du code des douanes est ainsi modifié :
 » ;
 
 <!-- tableau id=p021-t493 pages=21 -->
-2° Le tableau du deuxième alinéa du 8 de l’article 266 quinquies est ainsi rédigé :
+- **Titre** : 2° Le tableau du deuxième alinéa du 8 de l’article 266 quinquies est ainsi rédigé :
 
 | Désignation des produits | Unité de perception | Tarif (en euros) › 2018 | Tarif (en euros) › 2019 | Tarif (en euros) › 2020 | Tarif (en euros) › 2021 | Tarif (en euros) › À compter de 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -587,7 +589,7 @@ I. – Le chapitre Ier du titre X du code des douanes est ainsi modifié :
 <!-- entete-page: – 22 – -->
 
 <!-- tableau id=p022-t121 pages=22 -->
-3° Le tableau du deuxième alinéa du 6 de l’article 266 quinquies B est ainsi rédigé :
+- **Titre** : 3° Le tableau du deuxième alinéa du 6 de l’article 266 quinquies B est ainsi rédigé :
 
 | Désignation des produits | Unité de perception | Tarif (en euros) › 2018 | Tarif (en euros) › 2019 | Tarif (en euros) › 2020 | Tarif (en euros) › 2021 | Tarif (en euros) › À compter de 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -599,7 +601,7 @@ I. – Le chapitre Ier du titre X du code des douanes est ainsi modifié :
 » ;
 
 <!-- tableau id=p022-t260 pages=22 -->
-4° Le tableau du deuxième alinéa du B du 8 de l’article 266 quinquies C est ainsi rédigé :
+- **Titre** : 4° Le tableau du deuxième alinéa du B du 8 de l’article 266 quinquies C est ainsi rédigé :
 
 | Désignation des produits | Unité de perception | Tarif (en euros) |
 | --- | --- | --- |
@@ -2695,7 +2697,9 @@ Pour 2018, les prélèvements opérés sur les recettes de l’État au profit d
 <!-- p. 105 -->
 <!-- entete-page: – 105 – -->
 
-<!-- tableau id=p105-t102 pages=105 unite="(En euros)" -->
+<!-- tableau id=p105-t102 pages=105 -->
+- **Unité** : (En euros)
+
 | Intitulé du prélèvement | Montant |
 | --- | --- |
 | Prélèvement sur les recettes de l’État au titre de la dotation globale de fonctionnement ........................................................................................... | 26 960 322 000 |
@@ -2982,7 +2986,7 @@ Le III de l’article 1011 bis du code général des impôts est ainsi modifié 
 1° Le tableau du deuxième alinéa du a est ainsi rédigé :
 
 <!-- tableau id=p114-t302 pages=114-116 -->
-«
+- **Titre** : «
 
 | Taux d’émission de dioxyde de carbone (en grammes par kilomètre) | Tarif de la taxe (en euros) |
 | --- | --- |
@@ -3061,7 +3065,7 @@ Le III de l’article 1011 bis du code général des impôts est ainsi modifié 
 » ;
 
 <!-- tableau id=p116-t241 pages=116 -->
-2° Le tableau du deuxième alinéa du b est ainsi rédigé :
+- **Titre** : 2° Le tableau du deuxième alinéa du b est ainsi rédigé :
 
 | Puissance fiscale (en chevaux-vapeur) | Tarif de la taxe (en euros) |
 | --- | --- |
@@ -3167,7 +3171,9 @@ I. – Pour 2018, les ressources affectées au budget, évaluées dans l’état
 <!-- p. 120 -->
 <!-- entete-page: – 120 – -->
 
-<!-- tableau id=p120-t102 pages=120 unite="(En millions d’euros *)" -->
+<!-- tableau id=p120-t102 pages=120 -->
+- **Unité** : (En millions d’euros *)
+
 |  | Ressources | Charges | Solde |
 | --- | --- | --- | --- |
 | Budget général |  |  |  |
@@ -3209,7 +3215,9 @@ II. – Pour 2018 :
 <!-- p. 121 -->
 <!-- entete-page: – 121 – -->
 
-<!-- tableau id=p121-t099 pages=121 unite="(En milliards d’euros)" -->
+<!-- tableau id=p121-t099 pages=121 -->
+- **Unité** : (En milliards d’euros)
+
 | Besoin de financement |  |
 | --- | --- |
 | Amortissement de la dette à moyen et long termes ......................... | 116,6 |
@@ -3301,7 +3309,7 @@ TITRE II
 ## Article 62
 
 <!-- tableau id=p124-t397 pages=124-125 -->
-Le plafond des autorisations d’emplois de l’État, pour 2018, exprimé en équivalents temps plein travaillé, est réparti comme suit :
+- **Titre** : Le plafond des autorisations d’emplois de l’État, pour 2018, exprimé en équivalents temps plein travaillé, est réparti comme suit :
 
 | Désignation du ministère ou du budget annexe | Plafond exprimé en équivalents temps plein travaillé |
 | --- | --- |
@@ -3335,7 +3343,7 @@ Le plafond des autorisations d’emplois de l’État, pour 2018, exprimé en é
 ## Article 63
 
 <!-- tableau id=p125-t364 pages=125-128 -->
-Le plafond des autorisations d’emplois des opérateurs de l’État, pour 2018, exprimé en équivalents temps plein travaillé, est fixé à 404 472 emplois. Ce plafond est réparti comme suit :
+- **Titre** : Le plafond des autorisations d’emplois des opérateurs de l’État, pour 2018, exprimé en équivalents temps plein travaillé, est fixé à 404 472 emplois. Ce plafond est réparti comme suit :
 
 | Mission / Programme | Plafond exprimé en équivalents temps plein travaillé |
 | --- | --- |
@@ -4660,7 +4668,7 @@ I. – Le code de la construction et de l’habitation est ainsi modifié :
 « Le montant mensuel de la réduction de loyer de solidarité est fixé chaque année par arrêté conjoint des ministres chargés du logement et du budget, dans la limite des montants fixés de la manière suivante pour l’année 2018 :
 
 <!-- tableau id=p175-t145 pages=175 -->
-« (En euros)
+- **Titre** : « (En euros)
 
 | Désignation | Montant maximal › Zone I | Montant maximal › Zone II | Montant maximal › Zone III |
 | --- | --- | --- | --- |
@@ -4684,7 +4692,7 @@ I. – Le code de la construction et de l’habitation est ainsi modifié :
 <!-- entete-page: – 176 – -->
 
 <!-- tableau id=p176-t104 pages=176 -->
-« (En euros)
+- **Titre** : « (En euros)
 
 | Désignation | Montant maximal › Zone I | Montant maximal › Zone II | Montant maximal › Zone III |
 | --- | --- | --- | --- |
@@ -5735,8 +5743,9 @@ Le Président, Signé : FRANÇOIS DE RUGY
 
 ## VOIES ET MOYENS
 
-<!-- tableau id=p221-t188 pages=221 unite="(En euros)" -->
-I. – BUDGET GÉNÉRAL
+<!-- tableau id=p221-t188 pages=221 -->
+- **Titre** : I. – BUDGET GÉNÉRAL
+- **Unité** : (En euros)
 
 | Numéro de ligne | Intitulé de la recette › 1. Recettes fiscales | Évaluation pour 2018 |
 | --- | --- | --- |
@@ -5784,7 +5793,9 @@ I. – BUDGET GÉNÉRAL
 
 - 222 –
 
-<!-- tableau id=p222-t088 pages=222 unite="(En euros)" -->
+<!-- tableau id=p222-t088 pages=222 -->
+- **Unité** : (En euros)
+
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2018 |
 | --- | --- | --- |
 |  | 15. Taxe intérieure de consommation sur les produits énergétiques | 13 566 097 000 |
@@ -5840,7 +5851,9 @@ I. – BUDGET GÉNÉRAL
 
 - 223 –
 
-<!-- tableau id=p223-t088 pages=223 unite="(En euros)" -->
+<!-- tableau id=p223-t088 pages=223 -->
+- **Unité** : (En euros)
+
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2018 |
 | --- | --- | --- |
 | 1790 | Redevance sur les paris hippiques en ligne ..................................................................... | 0 |
@@ -5896,7 +5909,9 @@ I. – BUDGET GÉNÉRAL
 
 - 224 –
 
-<!-- tableau id=p224-t088 pages=224 unite="(En euros)" -->
+<!-- tableau id=p224-t088 pages=224 -->
+- **Unité** : (En euros)
+
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2018 |
 | --- | --- | --- |
 |  | 25. Amendes, sanctions, pénalités et frais de poursuites | 1 581 879 000 |
@@ -5947,7 +5962,9 @@ I. – BUDGET GÉNÉRAL
 
 - 225 –
 
-<!-- tableau id=p225-t088 pages=225 unite="(En euros)" -->
+<!-- tableau id=p225-t088 pages=225 -->
+- **Unité** : (En euros)
+
 | Numéro de ligne | Intitulé de la recette › 3. Prélèvements sur les recettes de l’État | Évaluation pour 2018 |
 | --- | --- | --- |
 |  | 31. Prélèvements sur les recettes de l’État au profit des collectivités territoriales | 40 346 562 000 |
@@ -6005,8 +6022,9 @@ I. – BUDGET GÉNÉRAL
 
 - 226 –
 
-<!-- tableau id=p226-t135 pages=226 unite="(En euros)" -->
-RÉCAPITULATION DES RECETTES DU BUDGET GÉNÉRAL
+<!-- tableau id=p226-t135 pages=226 -->
+- **Titre** : RÉCAPITULATION DES RECETTES DU BUDGET GÉNÉRAL
+- **Unité** : (En euros)
 
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2018 |
 | --- | --- | --- |
@@ -6038,8 +6056,9 @@ RÉCAPITULATION DES RECETTES DU BUDGET GÉNÉRAL
 
 - 227 –
 
-<!-- tableau id=p227-t134 pages=227 unite="(En euros)" -->
-II. – BUDGETS ANNEXES
+<!-- tableau id=p227-t134 pages=227 -->
+- **Titre** : II. – BUDGETS ANNEXES
+- **Unité** : (En euros)
 
 | Numéro de ligne | Intitulé de la recette › Contrôle et exploitation aériens | Évaluation pour 2018 |
 | --- | --- | --- |
@@ -6070,7 +6089,9 @@ II. – BUDGETS ANNEXES
 
 - 228 –
 
-<!-- tableau id=p228-t089 pages=228 unite="(En euros)" -->
+<!-- tableau id=p228-t089 pages=228 -->
+- **Unité** : (En euros)
+
 | Numéro de ligne | Intitulé de la recette › Publications officielles et information administrative | Évaluation pour 2018 |
 | --- | --- | --- |
 | 7010 | Ventes de produits ................................................................................. | 185 800 000 |
@@ -6090,8 +6111,9 @@ II. – BUDGETS ANNEXES
 
 - 229 –
 
-<!-- tableau id=p229-t111 pages=229 unite="(En euros)" -->
-III. – COMPTES D’AFFECTATION SPÉCIALE
+<!-- tableau id=p229-t111 pages=229 -->
+- **Titre** : III. – COMPTES D’AFFECTATION SPÉCIALE
+- **Unité** : (En euros)
 
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2018 |
 | --- | --- | --- |
@@ -6129,7 +6151,9 @@ III. – COMPTES D’AFFECTATION SPÉCIALE
 
 - 230 –
 
-<!-- tableau id=p230-t089 pages=230 unite="(En euros)" -->
+<!-- tableau id=p230-t089 pages=230 -->
+- **Unité** : (En euros)
+
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2018 |
 | --- | --- | --- |
 |  | Participations financières de l’État | 5 000 000 000 |
@@ -6161,7 +6185,9 @@ III. – COMPTES D’AFFECTATION SPÉCIALE
 
 - 231 –
 
-<!-- tableau id=p231-t089 pages=231 unite="(En euros)" -->
+<!-- tableau id=p231-t089 pages=231 -->
+- **Unité** : (En euros)
+
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2018 |
 | --- | --- | --- |
 | 14 | Personnels civils : retenues pour pensions : agents propres et détachés des budgets annexes .............................................................................................. | 35 200 000 |
@@ -6188,7 +6214,9 @@ III. – COMPTES D’AFFECTATION SPÉCIALE
 
 - 232 –
 
-<!-- tableau id=p232-t089 pages=232 unite="(En euros)" -->
+<!-- tableau id=p232-t089 pages=232 -->
+- **Unité** : (En euros)
+
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2018 |
 | --- | --- | --- |
 | 48 | Personnels militaires : retenues pour pensions : validation des services auxiliaires : part agent : retenues rétroactives, versements du régime général, des autres régimes de base et de l’IRCANTEC ................................................ | 100 000 |
@@ -6215,7 +6243,9 @@ III. – COMPTES D’AFFECTATION SPÉCIALE
 
 - 233 –
 
-<!-- tableau id=p233-t089 pages=233 unite="(En euros)" -->
+<!-- tableau id=p233-t089 pages=233 -->
+- **Unité** : (En euros)
+
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2018 |
 | --- | --- | --- |
 |  | Section : Ouvriers des établissements industriels de l’État | 1 951 260 000 |
@@ -6250,7 +6280,9 @@ III. – COMPTES D’AFFECTATION SPÉCIALE
 
 - 234 –
 
-<!-- tableau id=p234-t089 pages=234 unite="(En euros)" -->
+<!-- tableau id=p234-t089 pages=234 -->
+- **Unité** : (En euros)
+
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2018 |
 | --- | --- | --- |
 |  | Services nationaux de transport conventionnés de voyageurs | 383 200 000 |
@@ -6274,8 +6306,9 @@ III. – COMPTES D’AFFECTATION SPÉCIALE
 
 - 235 –
 
-<!-- tableau id=p235-t128 pages=235 unite="(En euros)" -->
-IV. – COMPTES DE CONCOURS FINANCIERS
+<!-- tableau id=p235-t128 pages=235 -->
+- **Titre** : IV. – COMPTES DE CONCOURS FINANCIERS
+- **Unité** : (En euros)
 
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2018 |
 | --- | --- | --- |
@@ -6304,7 +6337,9 @@ IV. – COMPTES DE CONCOURS FINANCIERS
 
 - 236 –
 
-<!-- tableau id=p236-t092 pages=236 unite="(En euros)" -->
+<!-- tableau id=p236-t092 pages=236 -->
+- **Unité** : (En euros)
+
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2018 |
 | --- | --- | --- |
 |  | Prêts à des États étrangers | 387 619 846 |
@@ -6339,8 +6374,9 @@ IV. – COMPTES DE CONCOURS FINANCIERS
 
 ## RÉPARTITION, PAR MISSION ET PROGRAMME, DES CRÉDITS DU BUDGET GÉNÉRAL
 
-<!-- tableau id=p237-t185 pages=237 unite="(En euros)" -->
-BUDGET GÉNÉRAL
+<!-- tableau id=p237-t185 pages=237 -->
+- **Titre** : BUDGET GÉNÉRAL
+- **Unité** : (En euros)
 
 | Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6619,8 +6655,9 @@ RÉPARTITION, PAR MISSION ET PROGRAMME,
 
 DES CRÉDITS DES BUDGETS ANNEXES
 
-<!-- tableau id=p243-t202 pages=243 unite="(En euros)" -->
-BUDGETS ANNEXES
+<!-- tableau id=p243-t202 pages=243 -->
+- **Titre** : BUDGETS ANNEXES
+- **Unité** : (En euros)
 
 |  | Autorisations | Crédits |
 | --- | --- | --- |
@@ -6650,8 +6687,9 @@ RÉPARTITION, PAR MISSION ET PROGRAMME, DES CRÉDITS DES COMPTES D’AFFECTATION
 
 ET DES COMPTES DE CONCOURS FINANCIERS
 
-<!-- tableau id=p245-t211 pages=245 unite="(En euros)" -->
-COMPTES D’AFFECTATION SPÉCIALE
+<!-- tableau id=p245-t211 pages=245 -->
+- **Titre** : COMPTES D’AFFECTATION SPÉCIALE
+- **Unité** : (En euros)
 
 | Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6712,8 +6750,9 @@ COMPTES D’AFFECTATION SPÉCIALE
 
 - 247 –
 
-<!-- tableau id=p247-t110 pages=247 unite="(En euros)" -->
-COMPTES DE CONCOURS FINANCIERS
+<!-- tableau id=p247-t110 pages=247 -->
+- **Titre** : COMPTES DE CONCOURS FINANCIERS
+- **Unité** : (En euros)
 
 | Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6759,10 +6798,9 @@ COMPTES DE CONCOURS FINANCIERS
 
 ## RÉPARTITION DES AUTORISATIONS DE DÉCOUVERT
 
-## COMPTES DE COMMERCE
-
-<!-- tableau id=p249-t185 pages=249 unite="(En euros)" -->
-COMPTES DE COMMERCE
+<!-- tableau id=p249-t185 pages=249 -->
+- **Titre** : COMPTES DE COMMERCE
+- **Unité** : (En euros)
 
 | Numéro du compte | Intitulé du compte | Autorisation de découvert |
 | --- | --- | --- |
@@ -6783,10 +6821,9 @@ COMPTES DE COMMERCE
 |  | Total .................................................................................. | 19 880 809 800 |
 <!-- /tableau -->
 
-## COMPTES D’OPÉRATIONS MONÉTAIRES
-
-<!-- tableau id=p249-t498 pages=249 unite="(En euros)" -->
-COMPTES D’OPÉRATIONS MONÉTAIRES
+<!-- tableau id=p249-t498 pages=249 -->
+- **Titre** : COMPTES D’OPÉRATIONS MONÉTAIRES
+- **Unité** : (En euros)
 
 | Numéro du compte | Intitulé du compte | Autorisation de découvert |
 | --- | --- | --- |

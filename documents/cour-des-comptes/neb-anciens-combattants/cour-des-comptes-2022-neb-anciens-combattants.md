@@ -182,10 +182,8 @@ La programmation 2022 a été très peu affectée par la crise sanitaire. Les cr
 
 Les mesures de lutte contre l’inflation ont eu des conséquences limitées essentiellement à la hausse du point d’indice de la fonction publique de 3,5 % à compter du 1er juillet 2022 qui a affecté les dépenses de personnel des opérateurs de la mission.
 
-###### Tableau n° 1 : évolution des prévisions de dépenses de la mission en LFI (en €)
-
 <!-- tableau id=p012-t207 pages=12 -->
-Tableau n° 1 :  évolution des prévisions de dépenses de la mission en LFI (en €)
+- **Titre** : Tableau n° 1 :  évolution des prévisions de dépenses de la mission en LFI (en €)
 
 |  | LFI 2021 | LFI 2022 | Evol. LFI 2021 / LFI 2022 |
 | --- | --- | --- | --- |
@@ -213,9 +211,9 @@ Tableau n° 1 :  évolution des prévisions de dépenses de la mission en LFI (e
 | Dont sépultures de guerre et lieux de mémoire | 9 050 000 | 9 200 000 | 1,7% |
 | SCSP | 69 940 077 | 71 055 059 | 1.59% |
 | Total de la mission | 2 089 348 081 | 2 084 727 494 | – 0,22% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 13 -->
 
@@ -240,10 +238,8 @@ Source : Cour des comptes
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-###### Tableau n° 2 : évolution de l’exécuté des dépenses de guichet de la mission (en €)
-
 <!-- tableau id=p014-t145 pages=14 -->
-Tableau n° 2 :  évolution de l’exécuté des dépenses de guichet de la mission (en €)
+- **Titre** : Tableau n° 2 :  évolution de l’exécuté des dépenses de guichet de la mission (en €)
 
 |  | Exécuté 2021 | Exécuté 2022 | Evolution exéc. 2021 / exéc. 2022 |
 | --- | --- | --- | --- |
@@ -265,9 +261,9 @@ Tableau n° 2 :  évolution de l’exécuté des dépenses de guichet de la miss
 | Droit à réparation |  | 45 636 106 |  |
 | Sous total programme 169 | 1 865 901 190 | 1 805 324 010 | -3,2% |
 | Total de la mission | 1 951 463 733 | 1 842 654 009 | -5,6 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 15 -->
 
@@ -298,19 +294,17 @@ Le programme 158 n’a par ailleurs pas fait l’objet d’un déplafonnement de
 
 Pour autant, les dépenses exécutées sur le les actions 1 et 2 du programme 743 du CAS Pensions au 31 décembre 2022 se sont avérées moins importantes que la contribution du programme 169 en 2022, ce qui montre la difficulté de la prévision sur ces dépenses de guichet.
 
-###### Tableau n° 3 : Situation du CAS Pension « Programme 743 » (M€)
-
 <!-- tableau id=p016-t199 pages=16 -->
-Tableau n° 3 : Situation du CAS Pension « Programme  743 » (M€)
+- **Titre** : Tableau n° 3 : Situation du CAS Pension « Programme  743 » (M€)
 
 | Solde cumulé du CAS Pensions en M€ au titre du P743 | 31/12/2018 | 31/12/2019 | 31/12/2020 | 31/12/2021 | 31/12/2022 |
 | --- | --- | --- | --- | --- | --- |
 | Pension militaire d'invalidité | 21,05 | 4,70 | 5,36 | 10,45 | 12,42 |
 | Retraite du combattant | 11,93 | 0,73 | -0,68 | 4,85 | 5,10 |
 | Total P743 | 32,98 | 5,43 | 4,68 | 15,30 | 17,52 |
-<!-- /tableau -->
 
-Source : ministère des armées
+- **Source** : ministère des armées
+<!-- /tableau -->
 
 À l’issue de l’année 2022, le service des retraites de l’État (SRE) a déterminé un solde excédentaire de 17,52 M€ qu’il faudra prendre en compte pour le prochain exercice.
 
@@ -408,10 +402,8 @@ Les dépenses de la mission « Anciens combattants, mémoire et liens avec la Na
 
 Le programme 158 « Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la Seconde Guerre mondiale » a bénéficié de crédits à hauteur de 92,8 M€ en AE et CP en LFI, dont 1,44 M€ de crédits de titre 2, pour une exécution de 84,77 M€ en AE et CP (soit 91,4 % de crédits consommés). La différence s’explique par des reports de crédits de 2021 à hauteur de 5,8 M€, une annulation de 11,1 M€ et un report de dépenses sur 2023 de 2,7 M€. La gestion de ce programme n’a pas soulevé de difficultés et a montré une sous-consommation des crédits, en partie annulés par la loi n° 2022-1499 du 1er décembre 2022 de finances rectificative pour 2022.
 
-###### Tableau n° 4 : exécution 2022 du programme 158 « Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la Seconde Guerre mondiale »
-
 <!-- tableau id=p021-t507 pages=21 -->
-Tableau n° 4 :  exécution 2022 du programme 158 « Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la Seconde Guerre mondiale »
+- **Titre** : Tableau n° 4 :  exécution 2022 du programme 158 « Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la Seconde Guerre mondiale »
 
 |  | Montant (M€) |  |
 | --- | --- | --- |
@@ -420,9 +412,9 @@ Tableau n° 4 :  exécution 2022 du programme 158 « Indemnisation des victimes 
 | Annulation de crédits (LFR) |  | -11,13 |
 | Report de dépenses sur 2023 |  | -2,73 |
 | Exécution |  | 84,77 |
-<!-- /tableau -->
 
-Source : Secrétariat général du gouvernement
+- **Source** : Secrétariat général du gouvernement
+<!-- /tableau -->
 
 Ce programme rassemble trois dispositifs d’indemnisation en faveur de victimes ou de leurs ayants cause :
 
@@ -474,10 +466,8 @@ Ces dépenses non prévues en LFI ont pu être financées par les moindres dépe
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-###### Tableau n° 5 : exécution 2022 du programme 169
-
 <!-- tableau id=p024-t199 pages=24 -->
-Tableau n° 5 :  exécution 2022 du programme 169
+- **Titre** : Tableau n° 5 :  exécution 2022 du programme 169
 
 |  | Montant (M€) |  |
 | --- | --- | --- |
@@ -517,10 +507,8 @@ POINTS D’ATTENTION PAR PROGRAMME
 
 Le tableau ci-après retrace les montants de la LFI 2022 du programme 169 ainsi que la consommation des crédits budgétaires au 31 décembre 2022.
 
-###### Tableau n° 6 : consommation des crédits du P169 par action (en €)
-
 <!-- tableau id=p025-t219 pages=25 -->
-Tableau n° 6 :  consommation des crédits du P169 par action (en €)
+- **Titre** : Tableau n° 6 :  consommation des crédits du P169 par action (en €)
 
 |  | LFI 2022 › AE | LFI 2022 › CP | Consommation au 31/12/2022 › AE | Consommation au 31/12/2022 › CP |
 | --- | --- | --- | --- | --- |
@@ -531,9 +519,9 @@ Tableau n° 6 :  consommation des crédits du P169 par action (en €)
 | 08-Liens armées-jeunesse | 23 602 873 | 23 587 863 | 30 995 247 | 30 836 019 |
 | 09-Politique de mémoire | 17 850 000 | 17 850 000 | 18 091 712 | 17 695 107 |
 | Total programme 169 | 1 992 317 868 | 1 991 962 858 | 1 986 944 640 | 1 986 048 807 |
-<!-- /tableau -->
 
-Source : Donnée Chorus
+- **Source** : Donnée Chorus
+<!-- /tableau -->
 
 #### D - La situation de la JDC, du SMV et de la politique mémorielle
 
@@ -616,10 +604,8 @@ Source : Cour des comptes
 
 Par ailleurs, comme il avait été signalé dans la note d’analyse de l’exécution budgétaire 2021 de la mission « Anciens combattants, mémoire et liens avec la Nation », la dépense fiscale n° 120 143 relative à l’exonération d’impôt sur le revenu des indemnités versées aux victimes des essais nucléaires français est depuis le 1er janvier 2022 rattachée au programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l’action du gouvernement » placée sous le contrôle du Premier ministre.
 
-###### Tableau n° 7 : les cinq dépenses fiscales rattachées à la mission Anciens combattants, mémoire et liens avec la Nation
-
 <!-- tableau id=p030-t261 pages=30 -->
-Tableau n° 7 :  les cinq dépenses fiscales rattachées à la mission Anciens combattants, mémoire et liens avec la Nation
+- **Titre** : Tableau n° 7 :  les cinq dépenses fiscales rattachées à la mission Anciens combattants, mémoire et liens avec la Nation
 
 | Dépense fiscale | Dépense fiscale › Numéro | Dépense fiscale | Dépense fiscale › Libellé législatif | Prévision 2022 | Prévision 2022 › (M€) |  | Nombrede ménages bénéficiaires | Dernière modificatio n | Échéance | Catégorie | Fiabilité du réalisé | Méthode de chiffrage | Méthode de chiffrage |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -644,9 +630,9 @@ MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DES ANCIENS COMBATTANTS, DE LA M
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 520302 | Réduction de droits en raison de la qualité du donataire ou de l'héritier (mutilé, etc.). Finalité : aider les anciens combattants | ε | Non déterminé | 2000 | Non borné | Droits d'enregistrem ent et de timbre (abattements) | Ordre de grandeur | Reconstitutio |
 |  |  |  |  |  |  |  |  | n de base taxable à partir de données autres que fiscales |
-<!-- /tableau -->
 
-Source : PLF 2022, voies et moyens tome 2.
+- **Source** : PLF 2022, voies et moyens tome 2.
+<!-- /tableau -->
 
 On notera que la loi de finances initiale pour 2023 par son article 8 a une nouvelle fois étendu le bénéfice des exonérations à de nouveaux publics (octroi d’une demie-part supplémentaire au profit des anciens combattants et de leur conjoint survivant)..
 
@@ -658,10 +644,8 @@ Tout en persistant à considérer qu’au regard de leurs coûts, l’évaluatio
 
 La mise en œuvre des dispositifs de la mission « Anciens combattants, mémoire et liens avec la Nation » s’appuie sur les trois opérateurs de l’État, rattachés au programme 169 : l’Office national des anciens combattants et des victimes de guerre (ONAC-VG), l’Institution nationale des invalides (INI) et le Conseil national des communes « Compagnon de la Libération » (CNCCL).
 
-###### Tableau n° 8 : ressources et dépenses des opérateurs (données budgétaires, en M€)
-
 <!-- tableau id=p031-t629 pages=31 -->
-Tableau n° 8 :  ressources et dépenses des opérateurs (données budgétaires, en M€)
+- **Titre** : Tableau n° 8 :  ressources et dépenses des opérateurs (données budgétaires, en M€)
 
 | 2022 | ONAC-VG | INI | CNCCL |
 | --- | --- | --- | --- |
@@ -669,9 +653,9 @@ Tableau n° 8 :  ressources et dépenses des opérateurs (données budgétaires,
 | Dont subvention pour charges de service public (SCSP) | 56,66 | 13,40 | 1,71 |
 | Dépenses | 193,03 | 47,23 | 2,45 |
 | Dont personnel (titre 2) | 48,38 | 26,34 | 0,88 |
-<!-- /tableau -->
 
-Source : ministère des armées
+- **Source** : ministère des armées
+<!-- /tableau -->
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
@@ -682,10 +666,8 @@ Cette évolution correspond à l’augmentation du montant de la SCSP versée à
 
 L’augmentation de 0,7 M€ de la SCSP versée à l’ONAC-VG est justifiée par la dotation de 0,4 M€ conformément à la trajectoire budgétaire prévisionnelle inscrite dans le contrat d’objectifs et de performance (COP) 2021-2025, et celle de 0,3 M€ au titre du financement du fonctionnement de la commission nationale indépendante en charge de l’instruction des demandes relatives au droit à réparation en faveur des anciens supplétifs et de leurs familles.
 
-###### Tableau n° 9 : ONAC-VG – Évolution, de 2020 à 2022, des principaux agrégats financiers (en M€)
-
 <!-- tableau id=p032-t335 pages=32 -->
-Tableau n° 9 :  ONAC-VG – Évolution, de 2020 à 2022, des principaux agrégats financiers (en M€)
+- **Titre** : Tableau n° 9 :  ONAC-VG – Évolution, de 2020 à 2022, des principaux agrégats financiers (en M€)
 
 |  | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- |
@@ -699,9 +681,9 @@ Tableau n° 9 :  ONAC-VG – Évolution, de 2020 à 2022, des principaux agréga
 | › Trésorerie | 19,3 | 25,1 | 60,2 |
 | › Prélèvement sur trésorerie | 22,0 |  |  |
 | › Abondement sur trésorerie |  | 5,8 | 12,2 |
-<!-- /tableau -->
 
-Source : ministère des armées, compte financier de l’ONAC-VG
+- **Source** : ministère des armées, compte financier de l’ONAC-VG
+<!-- /tableau -->
 
 Le résultat de l’ONAC-VG, déficitaire en 2020 à -17,6 M€ redevient excédentaire en 2021 (3,2 M€) pour atteindre 24,6 M€ en 2022.
 
@@ -714,14 +696,12 @@ Sur la même période, le fonds de roulement de l’Office connaît une progress
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-###### Annexe n° 1. suivi des recommandations formulées au titre de l’exécution budgétaire 2020
-
 <!-- tableau id=p034-t156 pages=34 -->
-Annexe n° 1. suivi des recommandations formulées au titre de l’exécution budgétaire 2020
+- **Titre** : Annexe n° 1. suivi des recommandations formulées au titre de l’exécution budgétaire 2020
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2020 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
 | 1 | (SGA, DLF et DB) : procéder à l’appréciation de la pertinence des dépenses fiscales de la mission et justifier de l’opportunité de les maintenir, dans leur totalité, à ce niveau. (réitérée car restant à mettre en œuvre) | Les dépenses fiscales de la mission « Anciens Combattants, mémoire et liens avec la Nation », complétant la mesure budgétaire, s’inscrivent dans le cadre des mesures de reconnaissance des sacrifices et souffrances des anciens combattants et de leurs familles, telles que mentionnées à l’article L. 1 du code des pensions militaires d'invalidité et des victimes de guerre qui dispose que : « la République française, reconnaissante envers les combattants et victimes de guerre qui ont assuré le salut de la patrie, s'incline devant eux et devant leurs familles. ». Ces dépenses fiscales ne poursuivent donc pas d’objectif incitatif et ne visent pas à produire des effets spécifiques mesurables. Sauf à reconsidérer le devoir de reconnaissance de la République envers les anciens combattants, elles ne paraissent donc pas devoir être remises en question. De plus, ces dépenses procèdent de dispositions législatives, et n’ont jamais été remises en cause par le Parlement. A ce titre, l'article 8 de la loi de finances initiales pour 2023 octroie cette demi-part à des veuves qui en sont aujourd'hui exclues. | Non mise en œuvre | La Cour ne renouvelle pas sa recommandation. |
 
-* Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
+- **Note** : * Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
 <!-- /tableau -->

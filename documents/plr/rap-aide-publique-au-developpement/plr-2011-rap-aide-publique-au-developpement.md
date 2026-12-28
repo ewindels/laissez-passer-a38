@@ -37,7 +37,6 @@ errata: []
 # AIDE PUBLIQUE AU DÉVELOPPEMENT
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.budget.gouv.fr/ -->
 
 ## NOTE EXPLICATIVE
 
@@ -176,10 +175,8 @@ Sur les 27 chantiers et actions prévus par le CICID de 2009, la plupart ont ét
 
 ##### OBJECTIF : Faire valoir les priorités stratégiques françaises au sein des banques et fonds multilatéraux
 
-##### Indicateur 110-1.1 : Part des ressources subventionnées des banques multilatérales de développement et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
-
 <!-- tableau id=p012-t581 pages=12 -->
-Indicateur 110-1.1 : Part des ressources subventionnées des banques multilatérales de développement et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
+- **Titre** : Indicateur 110-1.1 : Part des ressources subventionnées des banques multilatérales de développement et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 110) | Unité | Réalisation 2011 |
 | --- | --- | --- |
@@ -189,10 +186,8 @@ Indicateur 110-1.1 : Part des ressources subventionnées des banques multilatér
 
 ##### OBJECTIF : Relever les défis de la mondialisation et du développement
 
-##### Indicateur 209-1.1 : Lutte contre la pauvreté
-
 <!-- tableau id=p012-t710 pages=12-13 -->
-Indicateur 209-1.1 : Lutte contre la pauvreté
+- **Titre** : Indicateur 209-1.1 : Lutte contre la pauvreté
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 209) › 1. Part des engagements du FED sur les services sociaux et infrastructures › 2. Part des engagements du FED sur les services et infrastructures économiques et les secteurs productifs | Unité › % | Réalisation 2011 › 40* › 23* |
 | --- | --- | --- |
@@ -207,10 +202,8 @@ Indicateur 209-1.1 : Lutte contre la pauvreté
 
 ##### OBJECTIF : Promouvoir les actions de gestion concertée des flux migratoires et de développement solidaire
 
-##### Indicateur 301-1.1 : Nombre de conclusions d’accords de gestion concertée des flux migratoires et de développement solidaire
-
 <!-- tableau id=p013-t286 pages=13 -->
-Indicateur 301-1.1 : Nombre de conclusions d’accords de gestion concertée des flux migratoires et de développement solidaire
+- **Titre** : Indicateur 301-1.1 : Nombre de conclusions d’accords de gestion concertée des flux migratoires et de développement solidaire
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 301) | Unité | Réalisation 2011 |
 | --- | --- | --- |
@@ -401,10 +394,8 @@ Le programme 110 « Aide économique et financière au développement » partici
 
 ##### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-##### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p022-t254 pages=22 lignes="Prévision LFI 2011|Consommation 2011" -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -421,10 +412,8 @@ Le programme 110 « Aide économique et financière au développement » partici
 | Total des AE consommées |  |  | 8 023 808 | 362 628 902 | 1 917 875 363 | 2 288 528 073 |  |
 <!-- /tableau -->
 
-##### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p022-t486 pages=22 lignes="Prévision LFI 2011|Consommation 2011" -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -446,10 +435,8 @@ Le programme 110 « Aide économique et financière au développement » partici
 
 ##### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-##### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p023-t255 pages=23 lignes="Prévision LFI 2010|Consommation 2010" -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -463,10 +450,8 @@ Le programme 110 « Aide économique et financière au développement » partici
 | Total des AE consommées |  |  | 5 234 354 | 692 201 171 |  | 697 435 525 |
 <!-- /tableau -->
 
-##### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p023-t441 pages=23 lignes="Prévision LFI 2010|Consommation 2010" -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -501,10 +486,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 25 -->
 <!-- entete-page: PLR 2011 Aide économique et financière au développement CRÉDITS DU PROGRAMME Programme n° 110 25 -->
 
-##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p025-t236 pages=25 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2010 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Consommées en 2011 (*) | Crédits de paiement › Consommés en 2010 (*) | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Consommés en 2011 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -527,20 +510,16 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-##### ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p026-t274 pages=26 -->
-ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/03/2011 |  | 81 347 929 |  | 35 500 000 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p026-t382 pages=26 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -549,10 +528,8 @@ LOI DE FINANCES RECTIFICATIVE
 | Total |  | 30 053 329 |  | 28 985 000 |  | 6 888 518 |  | 6 888 518 |
 <!-- /tableau -->
 
-##### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p026-t511 pages=26 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -568,10 +545,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2011 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2011. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2011.
 
-##### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p027-t342 pages=27 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p027-t342 pages=27 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
 | --- | --- | --- | --- | --- |
@@ -590,10 +566,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-##### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p028-t236 pages=28 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -690,7 +664,7 @@ La baisse de la part des PMA et de l’Afrique dans le total des montants engag�
 <!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 110 Aide économique et financière au développement 31 -->
 
 <!-- tableau id=p031-t181 pages=31 -->
-En 2010 et 2011, la répartition géographique des interventions de chaque institution s’est établie comme suit :
+- **Titre** : En 2010 et 2011, la répartition géographique des interventions de chaque institution s’est établie comme suit :
 
 |  |  | Afrique subsaharienne | Pays les moins avancés (PMA) |
 | --- | --- | --- | --- |
@@ -721,7 +695,7 @@ En 2010 et 2011, la répartition géographique des interventions de chaque insti
 ##### INDICATEUR 2.1 : Part de l’aide budgétaire française qui s’inscrit dans un processus harmonisé entre les bailleurs de fonds et/ou dans un cadre régional
 
 <!-- tableau id=p031-t540 pages=31 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -748,7 +722,7 @@ L’écart de la réalisation 2011 de cet indicateur (85 %) par rapport à la pr
 ##### INDICATEUR 3.1 : Montant d’aide au développement apportée par l’AFD sous forme de prêt par euro de subvention de l’Etat
 
 <!-- tableau id=p032-t215 pages=32 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -766,7 +740,7 @@ Conformément aux recommandations de la Révision générale des politiques publ
 (*) Ces données sont par ailleurs calculées selon la nouvelle méthode dans le tableau ci-dessous.
 
 <!-- tableau id=p032-t452 pages=32 -->
-Le tableau ci-dessous reprend les résultats 2009 et 2010 selon la nouvelle méthode.
+- **Titre** : Le tableau ci-dessous reprend les résultats 2009 et 2010 selon la nouvelle méthode.
 
 | Réalisation 2009 | Réalisation 2010 | Prévision actualisée 2011 | Réalisation 2011 | Cible 2013 PAP 2012 |
 | --- | --- | --- | --- | --- |
@@ -776,7 +750,7 @@ Le tableau ci-dessous reprend les résultats 2009 et 2010 selon la nouvelle mét
 ##### INDICATEUR 3.2 : Capacité de l’AFD, de la Banque mondiale et du FASEP à mener avec succès des projets compatibles avec la réalisation de leurs objectifs de développement
 
 <!-- tableau id=p032-t533 pages=32 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -829,10 +803,8 @@ Ces résultats doivent s’apprécier en tenant compte des aléas liés au carac
 
 ## JUSTIFICATION AU PREMIER EURO
 
-##### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p034-t221 pages=34 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -858,10 +830,8 @@ Ouverture de crédits au titre du financement des engagements du Fonds pour l’
 <!-- p. 35 -->
 <!-- entete-page: PLR 2011 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 35 -->
 
-##### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p035-t170 pages=35 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -872,7 +842,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p035-t409 pages=35 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -898,8 +868,9 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 
 ##### ANALYSE DES RÉSULTATS
 
-<!-- tableau id=p036-t179 pages=36 unite="(en millions d’euros)" -->
-Prévision de couverture sur les prochains exercices des engagements à couvrir au 31 décembre 2011
+<!-- tableau id=p036-t179 pages=36 -->
+- **Titre** : Prévision de couverture sur les prochains exercices des engagements à couvrir au 31 décembre 2011
+- **Unité** : (en millions d’euros)
 
 |  | AE restant à couvrir au 31/12/2011 | 2012 | 2013 | 2014 | CP au-delà 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -936,10 +907,8 @@ Prévision de couverture sur les prochains exercices des engagements à couvrir 
 
 ##### JUSTIFICATION PAR ACTION
 
-##### ACTION n° 01 : Aide économique et financière multilatérale
-
 <!-- tableau id=p037-t204 pages=37 -->
-ACTION n° 01 : Aide économique et financière multilatérale
+- **Titre** : ACTION n° 01 : Aide économique et financière multilatérale
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -949,10 +918,8 @@ ACTION n° 01 : Aide économique et financière multilatérale
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-##### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p037-t353 pages=37 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -961,10 +928,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Un retrait d’autorisations d’engagement de 224,31 € concernant une évaluation d’un projet, financé au titre de la Réserve pays émergents, de transport en site propre à Tbilissi, en Géorgie a été imputé par erreur sur l’action 1 au lieu de l’action 2.
 
-##### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p037-t499 pages=37 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -982,10 +947,8 @@ La différence en CP entre la consommation et les montants indiqués ci-après s
 
 ##### PARTICIPATION AU GROUPE DE LA BANQUE MONDIALE ET AU FONDS MONÉTAIRE INTERNATIONAL
 
-###### Fonds fiduciaires de la Banque mondiale
-
 <!-- tableau id=p038-t157 pages=38 -->
-Fonds fiduciaires de la Banque mondiale
+- **Titre** : Fonds fiduciaires de la Banque mondiale
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1004,10 +967,8 @@ La France a décidé d’apporter son soutien au fonds fiduciaire de la Banque m
 
 La France a décidé en 2008 de participer au financement d’un fonds fiduciaire dédié à la lutte contre le blanchiment de capitaux et le financement du terrorisme (LAB/LAT), créé par le FMI. Ce fonds finance les évaluations des dispositifs nationaux LAB/LAT effectuées par le FMI, ainsi que ses missions d’assistance technique en faveur des pays émergents qui rencontrent des difficultés à se conformer aux standards du Groupe d’Action Financière (GAFI). Un engagement portant sur un montant total de 500 000 $ (395 000 €) a été réalisé en 2008, soit 100 000 $ par an entre 2009 et 2013. Le montant de CP de 100 000 $ (soit 69 000 €) dépensé en 2011 représente la troisième annuité versée au fonds LAB/LAT.
 
-###### Initiative StAR
-
 <!-- tableau id=p038-t505 pages=38 -->
-Initiative StAR
+- **Titre** : Initiative StAR
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1022,10 +983,8 @@ L’initiative StAR (Stolen Assets Recovery Initiative) a été créée en 2007 
 <!-- p. 39 -->
 <!-- entete-page: PLR 2011 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 39 -->
 
-###### FMI – bonification FRPC/FEC
-
 <!-- tableau id=p039-t153 pages=39 -->
-FMI – bonification FRPC/FEC
+- **Titre** : FMI – bonification FRPC/FEC
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1061,10 +1020,8 @@ Créé à Beyrouth (Liban) en 2004, le METAC dessert dix pays du Moyen-Orient (A
 <!-- p. 40 -->
 <!-- entete-page: 40 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
-###### AFRITAC
-
 <!-- tableau id=p040-t135 pages=40 -->
-AFRITAC
+- **Titre** : AFRITAC
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1076,10 +1033,8 @@ Deux centres régionaux d'assistance technique en Afrique (AFRITAC) reçoivent u
 
 SANTE
 
-###### Facilité financière internationale pour la vaccination (IFFIm)
-
 <!-- tableau id=p040-t348 pages=40 -->
-Facilité financière internationale pour la vaccination (IFFIm)
+- **Titre** : Facilité financière internationale pour la vaccination (IFFIm)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1102,10 +1057,8 @@ L’exécution diffère de l’engagement compte tenu des conditionnalités atta
 
 EAU ET ASSAINISSEMENT
 
-###### Initiative pour l’alimentation en eau et l’assainissement en milieu rural en Afrique
-
 <!-- tableau id=p041-t153 pages=41 -->
-Initiative pour l’alimentation en eau et l’assainissement en milieu rural en Afrique
+- **Titre** : Initiative pour l’alimentation en eau et l’assainissement en milieu rural en Afrique
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1116,7 +1069,7 @@ Initiative pour l’alimentation en eau et l’assainissement en milieu rural en
 Cette initiative de la Banque africaine de développement et du Conseil des Ministres africains de l’eau, mise en place en 2005, a pour objectif premier de mobiliser les gouvernements africains et les bailleurs internationaux dans l’atteinte des objectifs du millénaire pour le développement concernant l’eau et l’assainissement en Afrique. Elle vise à développer des structures durables d’alimentation en eau et d’assainissement en zone rurale. La France a soldé en 2008 sa participation de 40 M€ à laquelle elle s’était engagée au moment du lancement de l’initiative. Les négociations pour la reconstitution de l’initiative, qui devaient se finaliser courant 2010, ne se concrétiseront finalement qu’en 2012 à l’occasion du Forum mondial de l’eau de Marseille, et seront financées grâce aux reports de crédits de 2011.
 
 <!-- tableau id=p041-t310 pages=41 -->
-SECURITE NUCLEAIRE
+- **Titre** : SECURITE NUCLEAIRE
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1134,10 +1087,8 @@ Les négociations conduites en 2011 par la présidence française du G8 ont perm
 
 ENVIRONNEMENT
 
-###### Fonds pour l'environnement mondial (FEM)
-
 <!-- tableau id=p041-t659 pages=41 -->
-Fonds pour l'environnement mondial (FEM)
+- **Titre** : Fonds pour l'environnement mondial (FEM)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1154,10 +1105,8 @@ d’affectation spéciale « Engagements en faveur de la forêt dans le cadre de
 
 En 2011, le FEM a financé 150 projets pour un montant total de 536 M$, dégageant un effet de levier sur d’autres acteurs de l’ordre de 2,5 Mds$. Ces projets ont concerné en priorité la lutte contre le changement climatique (218 M$) et la préservation de la biodiversité (113 M$).
 
-###### Fonds multilatéral pour le protocole de Montréal
-
 <!-- tableau id=p042-t286 pages=42 -->
-Fonds multilatéral pour le protocole de Montréal
+- **Titre** : Fonds multilatéral pour le protocole de Montréal
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1169,10 +1118,8 @@ Signé en 1987, le Fonds multilatéral du protocole de Montréal a démarré ses
 
 AIDE AU COMMERCE – APPUI AU SECTEUR PRIVE
 
-###### Fonds fiduciaire pour le partenariat oriental
-
 <!-- tableau id=p042-t487 pages=42 -->
-Fonds fiduciaire pour le partenariat oriental
+- **Titre** : Fonds fiduciaire pour le partenariat oriental
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1182,10 +1129,8 @@ Fonds fiduciaire pour le partenariat oriental
 
 La facilité pour le partenariat oriental, créée par décision unanime du Conseil d’administration de la Banque européenne d’investissement (BEI) en 2009 propose la création d’un fonds fiduciaire (Eastern Partnership Technical Assistance Trust Fund, EPTATF) dont l’objectif est d'encourager le développement du secteur privé en fournissant une assistance technique pour améliorer la qualité et l’impact sur le développement des opérations de la BEI dans les pays suivants : Ukraine, Moldavie, Arménie, Azerbaïdjan, Géorgie et Biélorussie. Ce fonds concerne plus particulièrement les petits projets qui ne peuvent disposer des ressources en don de la facilité d’investissement pour le voisinage (FIV) de la BEI. Il finance ainsi des études de faisabilité et des évaluations d’impact environnemental et social. Des AE (0,80 M€) ont été engagées en 2011 et le paiement correspondant a été effectué début 2012.
 
-###### Fonds de coopération de la Banque européenne pour la reconstruction et le développement (BERD) en Méditerranée
-
 <!-- tableau id=p042-t689 pages=42 -->
-Fonds de coopération de la Banque européenne pour la reconstruction et le développement (BERD) en Méditerranée
+- **Titre** : Fonds de coopération de la Banque européenne pour la reconstruction et le développement (BERD) en Méditerranée
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1198,10 +1143,8 @@ Lors de l’assemblée annuelle de la BERD en mai 2011, les Gouverneurs ont adop
 <!-- p. 43 -->
 <!-- entete-page: PLR 2011 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 43 -->
 
-###### Forum mondial pour la transparence et l’échange de renseignements à des fins fiscales
-
 <!-- tableau id=p043-t208 pages=43 -->
-Forum mondial pour la transparence et l’échange de renseignements à des fins fiscales
+- **Titre** : Forum mondial pour la transparence et l’échange de renseignements à des fins fiscales
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1220,10 +1163,8 @@ Le forum mondial pour la transparence et l’échange de renseignements à des f
 
 Le Fonds de Doha, créé en 2001, est destiné à la formation aux négociations multilatérales des pays en développement (PED), des pays les moins avancés (PMA) et des pays à bas revenu. Il est géré par l’Organisation mondiale du commerce (OMC) et est financé par des contributions multilatérales volontaires. En 2007, l’ampleur des activités du Fonds de Doha avait requis une augmentation des contributions par les bailleurs de fonds. La France ne s’y était alors pas associée, mais elle a depuis repris un rôle actif dans ce fonds en versant 1 M€ (AE=CP) en 2008. La France a décidé de reconduire son aide à hauteur d’un engagement de 3 M€ sur une période triennale (2009/2011). L’exécution en CP, soit 1 M€, représente la troisième et dernière tranche de cet engagement.
 
-###### Fonds cadre intégré PMA
-
 <!-- tableau id=p043-t587 pages=43 -->
-Fonds cadre intégré PMA
+- **Titre** : Fonds cadre intégré PMA
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1236,10 +1177,8 @@ Contrairement au fonds de Doha, le fonds cadre intégré, créé en 1997, est ex
 <!-- p. 44 -->
 <!-- entete-page: 44 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
-###### Institut des finances du Liban
-
 <!-- tableau id=p044-t153 pages=44 -->
-Institut des finances du Liban
+- **Titre** : Institut des finances du Liban
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1253,10 +1192,8 @@ L’ADETEF (Assistance au développement des échanges en technologies économiq
 
 Lors de la visite de Mme Lagarde au Liban en décembre 2009, la Ministre s’est engagée à financer la coopération institutionnelle entre les deux ministères des finances et de l’économie, en particulier par le financement du projet GIFT- MENA pour un montant de 0,45 M€ sur trois ans (2010-2012). Suite à l’engagement de ces 0,45 M€ en 2010, une première tranche de 0,18 M€ en CP a été versée en 2010. L’exécution en CP, soit 0,15 M€, représente la deuxième tranche de cet engagement.
 
-##### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p044-t423 pages=44 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1282,10 +1219,8 @@ Banque de développement des États d’Afrique Centrale (-0,76 M€), suite à 
 
 ##### PARTICIPATION AU GROUPE DE LA BANQUE MONDIALE ET AU FONDS MONÉTAIRE INTERNATIONAL
 
-###### Association internationale de Développement (AID)
-
 <!-- tableau id=p045-t175 pages=45 -->
-Association internationale de Développement (AID)
+- **Titre** : Association internationale de Développement (AID)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1322,10 +1257,8 @@ En 2011, le montant versé en CP, soit 423 M€, correspond à la troisième et 
 
 ##### PARTICIPATION AUX GROUPES DES BANQUES RÉGIONALES
 
-###### Fonds africain de développement (FAD)
-
 <!-- tableau id=p046-t163 pages=46 -->
-Fonds africain de développement (FAD)
+- **Titre** : Fonds africain de développement (FAD)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1374,10 +1307,8 @@ Les AE au titre de cette nouvelle reconstitution ont été engagées en 2009. Le
 
 La France s’est engagée au printemps 2005 à contribuer à hauteur de 15 M$ sur six ans à compter de 2007 à la seconde reconstitution du fonds multilatéral d’investissement (MIF) de la Banque interaméricaine de développement. Cet engagement en dollars a fait l’objet d’une couverture via le compte de couverture des risques financiers (programme 910). Le MIF contribue au développement du secteur privé en Amérique latine en encourageant notamment le développement de la microfinance. Les AE correspondantes, soit 10,37 M€, ont été engagées en 2007. Le versement de 1,74 M€ (en CP) correspond à la cinquième tranche de notre engagement. Il restera à couvrir un montant de 1,74 M€ payables en 2012.
 
-###### Fonds des opérations spéciales de la Banque interaméricaine de développement
-
 <!-- tableau id=p047-t480 pages=47 -->
-Fonds des opérations spéciales de la Banque interaméricaine de développement
+- **Titre** : Fonds des opérations spéciales de la Banque interaméricaine de développement
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1393,10 +1324,8 @@ La contribution française au Fonds des opérations spéciales de la Banque inte
 
 AGRICULTURE ET DEVELOPPEMENT RURAL
 
-###### Fonds international de développement agricole (FIDA)
-
 <!-- tableau id=p047-t732 pages=47 -->
-Fonds international de développement agricole (FIDA)
+- **Titre** : Fonds international de développement agricole (FIDA)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1420,10 +1349,8 @@ Dans le cadre de la huitième reconstitution de ce fonds, la France a maintenu s
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-##### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p048-t486 pages=48 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1432,10 +1359,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 ##### INTERVENTIONS D’AIDE BILATÉRALE RELEVANT DE L’AGENCE FRANÇAISE DE DÉVELOPPEMENT (AFD)
 
-###### Rémunération de l'AFD
-
 <!-- tableau id=p048-t610 pages=48 -->
-Rémunération de l'AFD
+- **Titre** : Rémunération de l'AFD
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1489,10 +1414,8 @@ Cette dotation vise à financer des évaluations rétrospectives de projets, de 
 
 ##### GESTION DES OPÉRATIONS DE PRÊTS RPE
 
-###### Rémunération de Natixis
-
 <!-- tableau id=p050-t161 pages=50 -->
-Rémunération de Natixis
+- **Titre** : Rémunération de Natixis
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1502,10 +1425,8 @@ Rémunération de Natixis
 
 La Direction des Activités Institutionnelles de Natixis reçoit une rémunération au titre de l’activité de gestion des prêts de la Réserve pays émergents (RPE) et des dons aux États étrangers (FASEP) qu’elle s’est vue confier, au nom et pour le compte de l’État. L’exécution 2011, soit 4,62 M€ (AE=CP) a été moindre que prévue car, suite au renouvellement de la Convention Cadre entre l’État et Natixis signée le 21 septembre 2011, pour une période de juillet 2011 à décembre 2014, les conditions de rémunération de Natixis ont été revues. La rémunération se compose désormais d’une partie fixe annuelle et d’une partie variable basée sur le nombre de tirages des prêts et non plus sur le volume des prêts. En 2011, le mode de rémunération de l’ancienne convention s’appliquait au premier semestre 2011 et le mode de rémunération de la nouvelle Convention s’appliquait au second semestre.
 
-###### Évaluation préalable de la RPE et appui au montage des projets
-
 <!-- tableau id=p050-t349 pages=50 -->
-Évaluation préalable de la RPE et appui au montage des projets
+- **Titre** : Évaluation préalable de la RPE et appui au montage des projets
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1515,10 +1436,8 @@ La Direction des Activités Institutionnelles de Natixis reçoit une rémunérat
 
 Les crédits concernés par cette ligne servent principalement à rémunérer les missions d'expertise réalisées par des experts indépendants dans le cadre de l’évaluation préalable des dossiers soumis au Comité interministériel d'examen des projets pour un financement au titre des prêts de la RPE ou des dons du FASEP. L’exécution 2011 s’élève à 0,10 M€ en AE et 0,11 M€ en CP.
 
-##### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p050-t496 pages=50 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1536,10 +1455,8 @@ Dans le tableau ci-dessus :
 
 ##### Transferts aux entreprises
 
-###### Bonifications des prêts en Outre-mer
-
 <!-- tableau id=p050-t706 pages=50 -->
-Bonifications des prêts en Outre-mer
+- **Titre** : Bonifications des prêts en Outre-mer
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1556,10 +1473,8 @@ L’intervention de l’AFD dans l’Outre-mer se fait essentiellement par le bi
 
 À compter de l’exercice 2010, les AE ont été intégralement transférées au programme 123 « Conditions de vie Outre-mer » du ministère chargé de l’outre-mer, de même que les CP, à l’exception de ceux qui sont appelés sur des AE engagées les années antérieures à 2010. La consommation de 21,45 M€ de CP correspond pour la totalité à des engagements antérieurs à 2010. Les bonifications au titre d’un prêt donné sont versées à l’AFD tout au long de la période d’amortissement de ce prêt. Transferts aux autres collectivités
 
-###### Bonifications de prêts dans les États étrangers
-
 <!-- tableau id=p051-t311 pages=51 -->
-Bonifications de prêts dans les États étrangers
+- **Titre** : Bonifications de prêts dans les États étrangers
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1578,10 +1493,8 @@ La consommation d’AE (224,51 M€) est conforme aux prévisions. La sous-exéc
 <!-- p. 52 -->
 <!-- entete-page: 52 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
-###### Bonifications pour l’initiative de lutte contre le changement climatique
-
 <!-- tableau id=p052-t141 pages=52 -->
-Bonifications pour l’initiative de lutte contre le changement climatique
+- **Titre** : Bonifications pour l’initiative de lutte contre le changement climatique
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1624,10 +1537,8 @@ La sous-consommation en CP s’explique par une contribution additionnelle excep
 
 ##### COOPÉRATION TECHNIQUE ET INGÉNIERIE
 
-###### FASEP
-
 <!-- tableau id=p053-t347 pages=53 -->
-FASEP
+- **Titre** : FASEP
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1651,10 +1562,8 @@ ADETEF (Assistance au développement des échanges en technologies économiques 
 <!-- p. 54 -->
 <!-- entete-page: 54 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
-###### Hôpital de Benghazi
-
 <!-- tableau id=p054-t154 pages=54 -->
-Hôpital de Benghazi
+- **Titre** : Hôpital de Benghazi
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1673,10 +1582,8 @@ Conformément à la convention du 29 octobre 2008 entre l’État et l’AFD, un
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-##### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p054-t472 pages=54 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1687,10 +1594,8 @@ DÉPENSES D’INTERVENTION
 
 ##### Compensation des annulations de dettes bilatérales
 
-###### Indemnisation de l’AFD au titre du traitement de la dette (notamment Dakar I et II)
-
 <!-- tableau id=p054-t614 pages=54 -->
-Indemnisation de l’AFD au titre du traitement de la dette (notamment Dakar I et II)
+- **Titre** : Indemnisation de l’AFD au titre du traitement de la dette (notamment Dakar I et II)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1723,10 +1628,8 @@ En second lieu, l’AFD a été indemnisée au titre des annulations de dettes m
 
 Le montant total de ces traitements s’établit donc au total à 0,44 M€ en AE et 70,01 M€ en CP.
 
-##### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p055-t349 pages=55 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1739,10 +1642,8 @@ La différence de 37 220 000 € entre l’exécution en AE comme en CP s’expl
 
 ##### Compensation des annulations de la dette multilatérale
 
-###### Compensation des annulations de la dette multilatérale des pays pauvres très endettés (PPTE) envers l’AID
-
 <!-- tableau id=p055-t572 pages=55 -->
-Compensation des annulations de la dette multilatérale des pays pauvres très endettés (PPTE) envers l’AID
+- **Titre** : Compensation des annulations de la dette multilatérale des pays pauvres très endettés (PPTE) envers l’AID
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1757,10 +1658,8 @@ A l’occasion du sommet du G8 à Gleneagles (juillet 2005), il a été décidé
 <!-- p. 56 -->
 <!-- entete-page: 56 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
-###### Compensation des annulations de la dette multilatérale des pays pauvres très endettés (PPTE) envers le Fonds africain de développement
-
 <!-- tableau id=p056-t153 pages=56 -->
-Compensation des annulations de la dette multilatérale des pays pauvres très endettés (PPTE) envers le Fonds africain de développement
+- **Titre** : Compensation des annulations de la dette multilatérale des pays pauvres très endettés (PPTE) envers le Fonds africain de développement
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1851,10 +1750,8 @@ CONDUITE ET PILOTAGE DES POLITIQUES
 
 ÉCONOMIQUE ET FINANCIÈRE
 
-##### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p057-t697 pages=57 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2011 Crédits directs y.c. FDC et ADP | LFI 2011 après ventilation interne | LFI 2011 après ventilation externe |
 | --- | --- | --- | --- |
@@ -1882,10 +1779,8 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 | Total | 1 182 645 663 |  | 1 182 645 663 | \+12 537 102 | \+13 095 367 |
 <!-- /tableau -->
 
-##### DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
-
 <!-- tableau id=p058-t432 pages=58 -->
-DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 | Intitulé de l’action | Exécution 2011 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2011 après ventilation externe › Dépenses complètes | Écart à la prévision 2011 | Écart à l’exécution › 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -2092,10 +1987,8 @@ INDICATEUR 2.2 Evaluation de la performance des organismes mettant en oeuvre cet
 
 ##### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-##### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p068-t254 pages=68 lignes="Prévision LFI 2011|Consommation 2011" -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2114,10 +2007,8 @@ INDICATEUR 2.2 Evaluation de la performance des organismes mettant en oeuvre cet
 | Total des AE consommées |  |  | 215 467 624 | 17 009 125 | 2 491 526 097 | 2 724 002 846 |  |
 <!-- /tableau -->
 
-##### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p068-t492 pages=68 lignes="Prévision LFI 2011|Consommation 2011" -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2141,10 +2032,8 @@ INDICATEUR 2.2 Evaluation de la performance des organismes mettant en oeuvre cet
 
 ##### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-##### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p069-t255 pages=69 lignes="Prévision LFI 2010|Consommation 2010" -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2160,10 +2049,8 @@ INDICATEUR 2.2 Evaluation de la performance des organismes mettant en oeuvre cet
 | Total des AE consommées |  |  | 221 002 859 | 127 752 131 | 129 913 | 2 055 969 149 |  | 2 404 854 052 |
 <!-- /tableau -->
 
-##### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p069-t499 pages=69 lignes="Prévision LFI 2010|Consommation 2010" -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2201,10 +2088,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 71 -->
 <!-- entete-page: PLR 2011 Solidarité à l’égard des pays en développement CRÉDITS DU PROGRAMME Programme n° 209 71 -->
 
-##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p071-t236 pages=71 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2010 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Consommées en 2011 (*) | Crédits de paiement › Consommés en 2010 (*) | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Consommés en 2011 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2230,10 +2115,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-##### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p071-t652 pages=71 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2010 | Autorisations d’engagement › Prévues en LFI pour 2011 | Crédits de paiement › Ouvertes en 2011 | Crédits de paiement › Ouverts en 2010 | Crédits de paiement › Prévus en LFI pour 2011 | Crédits de paiement › Ouverts en 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2247,50 +2130,40 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-##### DÉCRET DE VIREMENT
-
 <!-- tableau id=p072-t274 pages=72 -->
-DÉCRET DE VIREMENT
+- **Titre** : DÉCRET DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 10/12/2011 |  |  |  |  | 2 050 000 |  | 2 050 000 |  |
 <!-- /tableau -->
 
-##### DÉCRET D’AVANCE
-
 <!-- tableau id=p072-t382 pages=72 -->
-DÉCRET D’AVANCE
+- **Titre** : DÉCRET D’AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/11/2011 |  |  |  |  | 2 476 295 | 84 936 910 | 2 476 295 | 8 000 000 |
 <!-- /tableau -->
 
-##### ARRÊTÉ DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p072-t491 pages=72 -->
-ARRÊTÉ DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉ DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/03/2011 |  | 375 599 |  | 375 599 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p072-t600 pages=72 -->
-ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/03/2011 |  | 4 067 277 |  | 13 182 842 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
-
 <!-- tableau id=p072-t708 pages=72-73 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2309,10 +2182,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 <!-- p. 73 -->
 <!-- entete-page: PLR 2011 Solidarité à l’égard des pays en développement CRÉDITS DU PROGRAMME Programme n° 209 73 -->
 
-##### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p073-t278 pages=73 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2321,10 +2192,8 @@ LOI DE FINANCES RECTIFICATIVE
 | Total |  | 887 000 000 |  |  |  | 8 448 010 |  | 37 433 010 |
 <!-- /tableau -->
 
-##### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p073-t407 pages=73 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2336,10 +2205,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-##### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p074-t236 pages=74 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2457,7 +2324,7 @@ Ce sous indicateur est calculé sur la base des résultats escomptés (ceux atte
 ##### INDICATEUR 1.2 : Contribution à la préservation des Biens Publics Mondiaux
 
 <!-- tableau id=p077-t458 pages=77 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2489,7 +2356,7 @@ La formule de calcul de cet indicateur est la suivante :
 ##### INDICATEUR 1.3 : Renforcement des partenariats
 
 <!-- tableau id=p078-t349 pages=78 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2573,7 +2440,7 @@ Le soutien aux ONG Le renforcement des capacités des sociétés civiles du sud 
 ##### INDICATEUR 2.1 : Concentration sur les priorités géographiques et sectorielles
 
 <!-- tableau id=p084-t366 pages=84 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2602,7 +2469,7 @@ Les données de l’année N ne sont publiées qu’en juillet de l’année N+1
 A noter qu’en 2010, des écarts importants ont été constatés entre la valeur réelle et l’estimation indiquée pour le RAP 2010. La valeur réelle 2010 est de 38 contre une estimation dans le RAP 2010 de 32,8.
 
 <!-- tableau id=p084-t698 pages=84 -->
-Le détail des montants d’APD européenne alloués à l’Afrique subsaharienne est présenté dans le tableau ci-dessous :
+- **Titre** : Le détail des montants d’APD européenne alloués à l’Afrique subsaharienne est présenté dans le tableau ci-dessous :
 
 |  | Réalisation 2009 | Réalisation 2010 | Estimation 2011 |
 | --- | --- | --- | --- |
@@ -2617,7 +2484,7 @@ Le détail des montants d’APD européenne alloués à l’Afrique subsaharienn
 ##### INDICATEUR 2.2 : Evaluation de la performance des organismes mettant en oeuvre cette politique par rapport aux engagements des contrats d’objectifs et de moyens (COM) ou contrats d’objectifs et de performance (COP)
 
 <!-- tableau id=p085-t172 pages=85 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2662,10 +2529,8 @@ Dans le cadre de l’exercice de la tutelle, l’exécution des contrats d’obj
 
 ## JUSTIFICATION AU PREMIER EURO
 
-##### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p088-t221 pages=88 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2811,10 +2676,8 @@ versés à partir du programme 110. Les crédits effectivement versés sur les d
 <!-- p. 91 -->
 <!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 91 -->
 
-##### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p091-t156 pages=91 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2010 | Emplois (ETPT) › Réalisation › 2010 | Emplois (ETPT) › LFI T d › 2011 | Emplois (ETPT) › ransferts e gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › Écart à la LFI 2011 | Emplois (ETPT) › Effet des mesures de décentralisation, transferts et des | Emplois (ETPT) › Évolution des effectifs entre › 2010et 2011 | Dépenses › Réalisation › 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2836,10 +2699,9 @@ DÉPENSES DE PERSONNEL
 | Prestations sociales et allocations diverses | 2 515 133 | 2 600 424 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p091-t464 pages=91 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p091-t464 pages=91 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2866,7 +2728,7 @@ La consommation des crédits du titre 2 s’est élevée à 99,36% des crédits 
 ##### Coûts moyens
 
 <!-- tableau id=p092-t166 pages=92 -->
-Au vu de l’exécution 2011, les coûts moyens annuels du programme 209 (hors prestations sociales) par catégorie de personnel sont les suivants :
+- **Titre** : Au vu de l’exécution 2011, les coûts moyens annuels du programme 209 (hors prestations sociales) par catégorie de personnel sont les suivants :
 
 | Catégorie d’emploi | Catégorie 21 | Catégorie 22 hors CAS | Catégorie 22 CAS pension | Coût moyen |
 | --- | --- | --- | --- | --- |
@@ -2879,10 +2741,8 @@ Au vu de l’exécution 2011, les coûts moyens annuels du programme 209 (hors p
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-##### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p092-t327 pages=92 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | ETPT LFI 2011 | ETPT Réalisation 2011 | ETP au 31/12/2011 |
 | --- | --- | --- | --- |
@@ -2897,10 +2757,8 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 
 Opérateurs : 1 ETP en MAD à l’Institut français (arrivé en septembre)
 
-##### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p092-t508 pages=92 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | LFI 2011 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
@@ -2908,10 +2766,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Total Transferts de gestion |  | 2 517 | 2 386 |
 <!-- /tableau -->
 
-##### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p092-t626 pages=92 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 |  |  | Effectifs gérés (inclus dans le plafond d'emplois) intégralement autres | partiellement G4 + policiers | Total |
 | --- | --- | --- | --- | --- |
@@ -2932,10 +2788,8 @@ Le périmètre des effectifs gestionnaires est limité à la Direction des resso
 
 Toutes les données sont exprimées en ETP, et supposent que la proportion de chaque statut soit constante.
 
-##### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p093-t483 pages=93 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 |  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
@@ -2991,10 +2845,8 @@ La ligne « Autres » regroupe : l’impact du change-prix sur les rémunératio
 
 L’extension en année pleine de l’augmentation du point d’indice 2010 s’est élevée à 1,07 M€. Pour le seul programme 209, le coût en année pleine de cette augmentations est estimé à 0,04 M€ en 2011. L’indemnité dite de garantie individuelle de pouvoir d’achat, prévue par le décret n°2008-539 du 6 juin 2008 a représenté pour le ministère un coût de 0,15 M€, dont 0,03 M€ pour le seul programme 209.
 
-##### PRINCIPALES MESURES CATÉGORIELLES
-
 <!-- tableau id=p095-t246 pages=95 -->
-PRINCIPALES MESURES CATÉGORIELLES
+- **Titre** : PRINCIPALES MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Mois | Coût 2011 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3010,10 +2862,8 @@ PRINCIPALES MESURES CATÉGORIELLES
 
 Les crédits du retour catégoriel ont été principalement consacrés aux mesures en faveur des agents de droit local pour près de la moitié de l'enveloppe et à la revalorisation de la rémunération des agents de catégorie C (30 % de l’enveloppe). Cette revalorisation comprend la mise en place de la fonctionnalisation des indemnités de résidence à l’étranger (IRE) entrée en vigueur au 1er septembre 2011, induisant une revalorisation des IRE pour 43 % des agents C en poste à l’étranger ainsi que l'augmentation des primes en administration centrale des agents de catégorie C.
 
-##### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p095-t565 pages=95 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | Réalisation 2010 | LFI 2011 | Réalisation 2011 |
 | --- | --- | --- | --- |
@@ -3030,10 +2880,8 @@ Le montant de la contribution du programme 209 au CAS Pensions s’est élevée 
 <!-- p. 96 -->
 <!-- entete-page: 96 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
-##### PRESTATIONS SOCIALES
-
 <!-- tableau id=p096-t150 pages=96 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -3255,7 +3103,7 @@ Algérie RD Congo Madagascar
 Montants des CP attribués
 
 <!-- tableau id=p099-t654 pages=99 -->
-Hors FSP Muskoka, les 10 premiers pays bénéficiaires totalisent 17,479 M€ des crédits de paiement et sont les suivants :
+- **Titre** : Hors FSP Muskoka, les 10 premiers pays bénéficiaires totalisent 17,479 M€ des crédits de paiement et sont les suivants :
 
 |  |  |
 | --- | --- |
@@ -3411,7 +3259,7 @@ En 2011, les versements opérés par l'AFD ont concerné 49 pays. Madagascar est
 La moyenne des versements par pays s'établit à 3,6 M€ avec un écart type de 4,6 M€. La médiane des versements, établie à 2 M€, démontre une forte concentration des versements dans un nombre restreint de pays.
 
 <!-- tableau id=p102-t434 pages=102 -->
-Ainsi, les dix premiers pays bénéficiaires totalisent 53% des crédits dont la destination peut être précisée :
+- **Titre** : Ainsi, les dix premiers pays bénéficiaires totalisent 53% des crédits dont la destination peut être précisée :
 
 | Pays | Vers eme nts sur CP dont PRCC (€ ) |
 | --- | --- |
@@ -3431,10 +3279,8 @@ Ainsi, les dix premiers pays bénéficiaires totalisent 53% des crédits dont la
 <!-- p. 103 -->
 <!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 103 -->
 
-##### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p103-t170 pages=103 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -3445,7 +3291,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p103-t409 pages=103 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3478,10 +3324,8 @@ L'augmentation, entre 2010 et 2011, du montant d'engagements non couverts au 31 
 
 ##### JUSTIFICATION PAR ACTION
 
-##### ACTION n° 02 : Coopération bilatérale
-
 <!-- tableau id=p105-t204 pages=105 -->
-ACTION n° 02 : Coopération bilatérale
+- **Titre** : ACTION n° 02 : Coopération bilatérale
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3491,10 +3335,8 @@ ACTION n° 02 : Coopération bilatérale
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-##### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p105-t353 pages=105 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3504,10 +3346,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 ##### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL
 
-##### Soutien aux actions de coopération
-
 <!-- tableau id=p105-t475 pages=105 -->
-Soutien aux actions de coopération
+- **Titre** : Soutien aux actions de coopération
 
 |  | Montant prévision LFI 2011 | Montant consommé en 2011 |
 | --- | --- | --- |
@@ -3543,10 +3383,8 @@ Le calcul de la rémunération versée à l’AFD est fixé dans la convention-c
 
 Les fonds sont appelés par l’AFD en début d’année en fonction des crédits qui lui sont notifiés en matière de dons projets et des contrats de C2D en cours. Une correction sur le montant appelé en fonction des crédits réellement décaissés par l’Agence et des C2D versés est, le cas échéant, effectuée l’année suivante.
 
-##### Fonds d’urgence humanitaire
-
 <!-- tableau id=p106-t321 pages=106 -->
-Fonds d’urgence humanitaire
+- **Titre** : Fonds d’urgence humanitaire
 
 |  | Montant prévision LFI 2011 | Montant consommé en 2011 |
 | --- | --- | --- |
@@ -3574,10 +3412,8 @@ Par ailleurs, des refacturations de charges de l'année 2010 ont été versées 
 <!-- p. 107 -->
 <!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 107 -->
 
-##### Dons projets (FSP)
-
 <!-- tableau id=p107-t139 pages=107 -->
-Dons projets (FSP)
+- **Titre** : Dons projets (FSP)
 
 |  | Montant prévision LFI 2011 | Montant consommé en 2011 |
 | --- | --- | --- |
@@ -3589,10 +3425,8 @@ Il s’agit d’une erreur d’imputation de crédits exécutés au titre de pro
 
 ##### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
-##### Subvention pour charge de service public au GIP Éducation numérique en Afrique
-
 <!-- tableau id=p107-t327 pages=107 -->
-Subvention pour charge de service public au GIP Éducation numérique en Afrique
+- **Titre** : Subvention pour charge de service public au GIP Éducation numérique en Afrique
 
 |  | Montant prévision LFI 2011 | Montant consommé en 2011 |
 | --- | --- | --- |
@@ -3618,7 +3452,7 @@ Créé en 2002, le groupement d’intérêt public « Ensemble pour une solidari
 Les crédits ont été exécutés conformément aux prévisions.
 
 <!-- tableau id=p107-t738 pages=107 -->
-Une description détaillée des missions et des budgets de ce groupement d’intérêt public est présentée dans la partie « opérateurs » de ce document. Fonds d’urgence humanitaire
+- **Titre** : Une description détaillée des missions et des budgets de ce groupement d’intérêt public est présentée dans la partie « opérateurs » de ce document. Fonds d’urgence humanitaire
 
 |  | Montant prévision LFI 2011 | Montant consommé en 2011 |
 | --- | --- | --- |
@@ -3631,10 +3465,8 @@ Une description détaillée des missions et des budgets de ce groupement d’int
 
 Il s’agit d’une erreur d’imputation de crédits exécutés au titre du fonds d’urgence humanitaire pour une dépense de fonctionnement.
 
-##### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p108-t188 pages=108 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3646,10 +3478,8 @@ DÉPENSES D’INTERVENTION
 
 ##### TRANSFERTS AUX MÉNAGES
 
-##### Bourses
-
 <!-- tableau id=p108-t335 pages=108 -->
-Bourses
+- **Titre** : Bourses
 
 |  | Montant prévision LFI 2011 | Montant consommé en 2011 |
 | --- | --- | --- |
@@ -3706,10 +3536,8 @@ La différence entre les AE et les CP correspond à 234 085€ d’AE d’un FSP
 
 ##### TRANSFERTS AUX ENTREPRISES
 
-##### Canal France international
-
 <!-- tableau id=p109-t401 pages=109 -->
-Canal France international
+- **Titre** : Canal France international
 
 |  | Montant prévision LFI 2011 | Montant consommé en 2011 |
 | --- | --- | --- |
@@ -3728,10 +3556,8 @@ Depuis 2010, CFI a montré sa réactivité en intervenant dans des pays en situa
 <!-- p. 110 -->
 <!-- entete-page: 110 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
-##### Bourses
-
 <!-- tableau id=p110-t139 pages=110 -->
-Bourses
+- **Titre** : Bourses
 
 |  | Montant prévision LFI 2011 | Montant consommé en 2011 |
 | --- | --- | --- |
@@ -3740,7 +3566,7 @@ Bourses
 <!-- /tableau -->
 
 <!-- tableau id=p110-t267 pages=110 -->
-Ces crédits auraient dû être exécutés en tant que transferts aux ménages. Il s’agit d’un versement à l’opérateur Egide pour le paiement de bourses. Dons projets (FSP)
+- **Titre** : Ces crédits auraient dû être exécutés en tant que transferts aux ménages. Il s’agit d’un versement à l’opérateur Egide pour le paiement de bourses. Dons projets (FSP)
 
 |  | Montant prévision LFI 2011 | Montant consommé en 2011 |
 | --- | --- | --- |
@@ -3758,7 +3584,7 @@ Il s’agit d’une erreur d’imputation de crédits exécutés au titre d’un
 <!-- /tableau -->
 
 <!-- tableau id=p110-t522 pages=110 -->
-Cette subvention à une organisation syndicale interdépartementale aurait dû être imputée en « transferts aux collectivités territoriales ». Autres transferts aux entreprises
+- **Titre** : Cette subvention à une organisation syndicale interdépartementale aurait dû être imputée en « transferts aux collectivités territoriales ». Autres transferts aux entreprises
 
 |  | Montant prévision LFI 2011 | Montant consommé en 2011 |
 | --- | --- | --- |
@@ -3770,10 +3596,8 @@ Ces crédits correspondent  à des dépenses imputées par erreur sur cette rubr
 
 ##### TRANSFERTS AUX COLLECTIVITÉS TERRITORIALES
 
-##### Coopération décentralisée
-
 <!-- tableau id=p110-t710 pages=110 -->
-Coopération décentralisée
+- **Titre** : Coopération décentralisée
 
 |  | Montant prévision LFI 2011 | Montant consommé en 2011 |
 | --- | --- | --- |
@@ -3799,7 +3623,7 @@ S’y ajoutent :
 La totalité des crédits consommés au titre de la coopération décentralisée s’élève donc à 7 744 415 €. La légère sous-exécution s’explique par l’application de la « taxation emploi » à hauteur de 500 000 € (AE=CP) sur cette ligne.
 
 <!-- tableau id=p111-t264 pages=111 -->
-7 640 341 € ont été délégués dans les préfectures et 104 074€ dans les postes.
+- **Titre** : 7 640 341 € ont été délégués dans les préfectures et 104 074€ dans les postes.
 
 | Région | Montant |
 | --- | --- |
@@ -3830,10 +3654,8 @@ La totalité des crédits consommés au titre de la coopération décentralisée
 
 ##### TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
-##### Dotations pour opérations aux établissements à autonomie financière
-
 <!-- tableau id=p111-t619 pages=111 -->
-Dotations pour opérations aux établissements à autonomie financière
+- **Titre** : Dotations pour opérations aux établissements à autonomie financière
 
 |  | Montant prévision LFI 2011 | Montant consommé en 2011 |
 | --- | --- | --- |
@@ -3842,7 +3664,7 @@ Dotations pour opérations aux établissements à autonomie financière
 <!-- /tableau -->
 
 <!-- tableau id=p111-t747 pages=111 -->
-Il s’agit de versements à des centres culturels et de coopération pour des interventions dans le domaine de la gouvernance. Autres moyens bilatéraux d’influence (gouvernance)
+- **Titre** : Il s’agit de versements à des centres culturels et de coopération pour des interventions dans le domaine de la gouvernance. Autres moyens bilatéraux d’influence (gouvernance)
 
 |  | Montant prévision LFI 2011 | Montant consommé en 2011 |
 | --- | --- | --- |
@@ -3860,7 +3682,7 @@ Comme en 2011, il s’agit principalement de subventions à des organisations lo
 Des crédits ayant été initialement programmés sur cette rubrique ont été consommés sur d’autres lignes, en particulier en «soutien aux actions de coopération».
 
 <!-- tableau id=p112-t279 pages=112 -->
-Enfin, 827 032 € ont été mise en œuvre sur cette ligne au titre des réserves parlementaires. Aide budgétaire post conflit et sortie de crise
+- **Titre** : Enfin, 827 032 € ont été mise en œuvre sur cette ligne au titre des réserves parlementaires. Aide budgétaire post conflit et sortie de crise
 
 |  | Montant prévision LFI 2011 | Montant consommé en 2011 |
 | --- | --- | --- |
@@ -3907,10 +3729,8 @@ Ci-dessous la liste des aides budgétaires versées en 2011 (incluant les aides 
 <!-- p. 113 -->
 <!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 113 -->
 
-##### Dons projets
-
 <!-- tableau id=p113-t152 pages=113 -->
-Dons projets
+- **Titre** : Dons projets
 
 |  | Montant prévision LFI 2011 | Montant consommé en 2011 |
 | --- | --- | --- |
@@ -3937,7 +3757,7 @@ FSP pour les projets débutés avant 2009).
 - 72 020 721€ en CP pour le FSP dont 25M€ pour des projets à décaissement rapide en faveur des OMD 4 et 5
 
 <!-- tableau id=p113-t612 pages=113 -->
-(« engagement Muskoka »). Il convient d’ajouter à l’exécution du FSP 1 039 427 € qui ont été mal imputés et apparaissent donc sur d’autres actions ou catégories). Rémunération de l’AFD
+- **Titre** : (« engagement Muskoka »). Il convient d’ajouter à l’exécution du FSP 1 039 427 € qui ont été mal imputés et apparaissent donc sur d’autres actions ou catégories). Rémunération de l’AFD
 
 |  | Montant prévision LFI 2011 | Montant consommé en 2011 |
 | --- | --- | --- |
@@ -3954,10 +3774,8 @@ Au total les crédits décaissés au titre de la rémunération s’élèvent à
 <!-- p. 114 -->
 <!-- entete-page: 114 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
-##### C2D
-
 <!-- tableau id=p114-t139 pages=114 -->
-C2D
+- **Titre** : C2D
 
 |  | Montant prévision LFI 2011 | Montant consommé en 2011 |
 | --- | --- | --- |
@@ -3979,10 +3797,8 @@ Les montants prévus en LFI ont été calculés sur la base des contrats signés
 | Total | 81 311 313 € |
 <!-- /tableau -->
 
-##### Fonds de coopération pacifique
-
 <!-- tableau id=p114-t393 pages=114 -->
-Fonds de coopération pacifique
+- **Titre** : Fonds de coopération pacifique
 
 |  | Montant prévision LFI 2011 | Montant consommé en 2011 |
 | --- | --- | --- |
@@ -4098,10 +3914,8 @@ Amériques et Caraïbes Afrique du Nord Moyen-Orient Asie et Océanie Afrique et
 <!-- p. 117 -->
 <!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 117 -->
 
-##### Aide alimentaire
-
 <!-- tableau id=p117-t139 pages=117 -->
-Aide alimentaire
+- **Titre** : Aide alimentaire
 
 |  | Montant prévision LFI 2011 | Montant consommé en 2011 |
 | --- | --- | --- |
@@ -4196,7 +4010,7 @@ Le Pôle de Stabilité, structure composée d’une dizaine d’experts civils, 
 <!-- entete-page: 118 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p118-t219 pages=118 -->
-D'autres projets, dans le domaine de la gouvernance (2,1 M€) ont permis d’appuyer le renforcement des capacités locales et l’amélioration de la justice locale. Haïti
+- **Titre** : D'autres projets, dans le domaine de la gouvernance (2,1 M€) ont permis d’appuyer le renforcement des capacités locales et l’amélioration de la justice locale. Haïti
 
 |  | Montant prévision LFI 2011 | Montant consommé en 2011 |
 | --- | --- | --- |
@@ -4248,10 +4062,8 @@ D'autres projets, dans le domaine de la gouvernance (2,1 M€) ont permis d’ap
 <!-- p. 119 -->
 <!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 119 -->
 
-##### Fast track initiative
-
 <!-- tableau id=p119-t139 pages=119 -->
-Fast track initiative
+- **Titre** : Fast track initiative
 
 |  | Montant prévision LFI 2011 | Montant consommé en 2011 |
 | --- | --- | --- |
@@ -4278,10 +4090,8 @@ Pour bénéficier de l’initiative, les pays candidats présentent au groupe lo
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-##### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p119-t746 pages=119 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4293,10 +4103,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 ##### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL
 
-##### Loyer de la maison de la francophonie
-
 <!-- tableau id=p120-t161 pages=120 -->
-Loyer de la maison de la francophonie
+- **Titre** : Loyer de la maison de la francophonie
 
 |  | Montant prévision LFI 2011 | Montant consommé en 2011 |
 | --- | --- | --- |
@@ -4306,10 +4114,8 @@ Loyer de la maison de la francophonie
 
 Le loyer de la maison de la francophonie a été imputé sur l’action 2 en raison de la « bascule » erronée de l’engagement juridique 2010 dans Chorus (cf. supra).
 
-##### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p120-t300 pages=120 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4318,10 +4124,8 @@ DÉPENSES D’INTERVENTION
 
 ##### TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
-##### Jeunes experts associés et fonds fiduciaires
-
 <!-- tableau id=p120-t421 pages=120 -->
-Jeunes experts associés et fonds fiduciaires
+- **Titre** : Jeunes experts associés et fonds fiduciaires
 
 |  | Montant prévision LFI 2011 | Montant consommé en 2011 |
 | --- | --- | --- |
@@ -4353,7 +4157,7 @@ Les crédits de cette ligne concourent également au financement de fonds fiduci
 - du fonds fiduciaire pour le financement de l'étude du MOPAN (Multilateral Organization Performance Assessment
 
 <!-- tableau id=p121-t214 pages=121 -->
-Network), réseau informel d'évaluation des institutions multilatérales. Contributions volontaires aux Nations unies
+- **Titre** : Network), réseau informel d'évaluation des institutions multilatérales. Contributions volontaires aux Nations unies
 
 |  | Montant prévision LFI 2011 | Montant consommé en 2011 |
 | --- | --- | --- |
@@ -4374,7 +4178,7 @@ en faveur de l’amélioration de la santé maternelle et infantile (OMD 4 et 5)
 - l’UNRWA (United Nations Relief and Works Agency) (9,7 % de l’enveloppe).
 
 <!-- tableau id=p121-t412 pages=121 -->
-Contributions volontaires aux Nations Unies
+- **Titre** : Contributions volontaires aux Nations Unies
 
 |  |  |
 | --- | --- |
@@ -4401,10 +4205,8 @@ Contributions volontaires aux Nations Unies
 | TOTAL | 46 435 293 |
 <!-- /tableau -->
 
-##### Fonds mondial SIDA
-
 <!-- tableau id=p121-t715 pages=121 -->
-Fonds mondial SIDA
+- **Titre** : Fonds mondial SIDA
 
 |  | Montant prévision LFI 2011 | Montant consommé en 2011 |
 | --- | --- | --- |
@@ -4433,7 +4235,7 @@ Sur le plan multilatéral, l’activité de la France en faveur de la défense d
 Ci-dessous la liste des contributions versées en 2011. Ces montants n’incluent pas 982 895 € (AE=CP) exécutés sur cette ligne mais initialement programmés en aide budgétaire sortie de crise. Il s’agit de crédits versés à l’OIF, opérateur de mise en œuvre d’appui aux processus électoraux (voir supra - ligne « aide budgétaire sortie de crise »).
 
 <!-- tableau id=p122-t422 pages=122 -->
-Francophonie 2011
+- **Titre** : Francophonie 2011
 
 |  |  |
 | --- | --- |
@@ -4446,10 +4248,8 @@ Francophonie 2011
 | TOTAL | 56 000 000 |
 <!-- /tableau -->
 
-##### GAVI
-
 <!-- tableau id=p122-t546 pages=122 -->
-GAVI
+- **Titre** : GAVI
 
 |  | Montant prévision LFI 2011 | Montant consommé en 2011 |
 | --- | --- | --- |
@@ -4466,10 +4266,8 @@ GAVI est une alliance mondiale visant à améliorer l’accès à la vaccination
 <!-- p. 123 -->
 <!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 123 -->
 
-##### Autres moyens bilatéraux d’influence
-
 <!-- tableau id=p123-t139 pages=123 -->
-Autres moyens bilatéraux d’influence
+- **Titre** : Autres moyens bilatéraux d’influence
 
 |  | Montant prévision LFI 2011 | Montant consommé en 2011 |
 | --- | --- | --- |
@@ -4478,7 +4276,7 @@ Autres moyens bilatéraux d’influence
 <!-- /tableau -->
 
 <!-- tableau id=p123-t276 pages=123 -->
-Il s’agit d’une erreur d’imputation de crédits qui auraient dû être exécutés sur l’action 2. ACTION n° 07 : Coopération communautaire
+- **Titre** : Il s’agit d’une erreur d’imputation de crédits qui auraient dû être exécutés sur l’action 2. ACTION n° 07 : Coopération communautaire
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4488,10 +4286,8 @@ Il s’agit d’une erreur d’imputation de crédits qui auraient dû être ex�
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-##### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p123-t426 pages=123 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4500,10 +4296,8 @@ DÉPENSES D’INTERVENTION
 
 ##### TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
-##### Fonds européen de développement
-
 <!-- tableau id=p123-t547 pages=123 -->
-Fonds européen de développement
+- **Titre** : Fonds européen de développement
 
 |  | Montant prévision LFI 2011 | Montant consommé en 2011 |
 | --- | --- | --- |
@@ -4521,7 +4315,7 @@ La Commission a revu à la baisse ses prévisions de décaissement au cours de l
 <!-- entete-page: 124 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p124-t165 pages=124 -->
-La contribution française s’est donc établie à : 2 439,85 M€ x 19,55 % + 200 M€ x 24,3 % = 686 007 125. Dons projets (FSP)
+- **Titre** : La contribution française s’est donc établie à : 2 439,85 M€ x 19,55 % + 200 M€ x 24,3 % = 686 007 125. Dons projets (FSP)
 
 |  | Montant prévision LFI 2011 | Montant consommé en 2011 |
 | --- | --- | --- |
@@ -4540,10 +4334,8 @@ Il s’agit d’une erreur d’imputation de dépenses qui auraient dû être ex
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-##### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p124-t464 pages=124 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4552,10 +4344,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 ##### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL
 
-##### Dons projets (FSP)
-
 <!-- tableau id=p124-t585 pages=124 -->
-Dons projets (FSP)
+- **Titre** : Dons projets (FSP)
 
 |  | Montant prévision LFI 2011 | Montant consommé en 2011 |
 | --- | --- | --- |
@@ -4565,10 +4355,8 @@ Dons projets (FSP)
 
 Il s’agit d’une erreur d’imputation de crédits qui auraient dû être exécutés sur l’action 2.
 
-##### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p124-t711 pages=124 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4581,10 +4369,8 @@ DÉPENSES D’INTERVENTION
 
 ##### TRANSFERTS AUX COLLECTIVITÉS TERRITORIALES
 
-##### Coopération décentralisée
-
 <!-- tableau id=p125-t161 pages=125 -->
-Coopération décentralisée
+- **Titre** : Coopération décentralisée
 
 |  | Montant prévision LFI 2011 | Montant consommé en 2011 |
 | --- | --- | --- |
@@ -4596,10 +4382,8 @@ Il s’agit d’une erreur d’imputation. Ces crédits ont été délégués au
 
 ##### TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
-##### Coopération décentralisée
-
 <!-- tableau id=p125-t325 pages=125 -->
-Coopération décentralisée
+- **Titre** : Coopération décentralisée
 
 |  | Montant prévision LFI 2011 | Montant consommé en 2011 |
 | --- | --- | --- |
@@ -4614,10 +4398,8 @@ Il s’agit d’une erreur d’imputation. Ces crédits ont été délégués au
 
 ## OPÉRATEURS
 
-##### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p126-t221 pages=126 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Réalisation 2010 (RAP 2010) › Autorisations d’engagement | Réalisation 2010 (RAP 2010) › Crédits de paiement | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | Réalisation 2011 › Autorisations d’engagement | Réalisation 2011 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4651,10 +4433,8 @@ Les écarts entre la prévision et la réalisation 2011 sont justifiées dans ch
 
 ##### CONSOLIDATION DES EMPLOIS
 
-##### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p127-t184 pages=127 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › contrats | Prévision 2011 (3) › ETPT rémunérés par ce programme | Prévision 2011 (3) › ETP rémunérés par les opérateurs › sous | Prévision 2011 (3) › ETP rémunérés par les opérateurs › hors | Prévision 2011 (3) › ETP rémunérés par les opérateurs › contrats | Réalisation 2011 › ETPT rémunérés par ce programme | Réalisation 2011 › ETP rémunérés par les opérateurs › sous | Réalisation 2011 › ETP rémunérés par les opérateurs › hors | Réalisation 2011 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4705,10 +4485,9 @@ En exécution 2011, le GIP enregistre un prélèvement sur le fonds de roulement
 
 L’écart de -1 ETP sous plafond est lié à une vacance de poste du directeur médical, recruté au 1er mars 2012.
 
-##### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p129-t271 pages=129 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p129-t271 pages=129 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou autre programme intéressé ou nature de la dépense | Réalisation 2010 (RAP 2010) › Autorisations d’engagement | Réalisation 2010 (RAP 2010) › Crédits de paiement | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | Réalisation 2011 › Autorisations d’engagement | Réalisation 2011 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4727,7 +4506,7 @@ La différence entre le montant des subventions de l’État porté dans le tabl
 ##### COMPTE FINANCIER 2011 DE L’OPÉRATEUR
 
 <!-- tableau id=p129-t554 pages=129 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget prévisionnel | Compte financier (1) | Produits | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -4747,7 +4526,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: 130 Solidarité à l’égard des pays en développement Programme n° 209 OPÉRATEURS PLR 2011 -->
 
 <!-- tableau id=p130-t131 pages=130 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Compte financier (1) | Ressources | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -4778,8 +4557,9 @@ Le prélèvement sur le fonds de roulement s’établit à 85 K€ en exécution
 
 ##### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p131-t179 pages=131 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
-Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p131-t179 pages=131 lignes=Prévision|Consommation -->
+- **Titre** : Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4789,10 +4569,8 @@ Avertissement : Les dépenses 2011 présentées par destination n’incluent pas
 
 Les charges non décaissables (compte 68) ont été déduites du fonctionnement pour un montant de 60 K€ en prévision et 55 K€ en exécution (compte 6811) et de l’intervention pour un montant de 1 274 k€ en exécution (0 k€ en prévision).
 
-##### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p131-t320 pages=131 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2010 (1) | Prévision 2011 (2) | Réalisation 2011 |
 | --- | --- | --- | --- |
@@ -4830,10 +4608,9 @@ L’enveloppe d’investissement a été portée à 946 k€ – au lieu des 50 
 
 En exécution 2011, le GIP ENA fait état d’une sous-exécution d’un emploi sous plafond. Celui-ci a été pourvu au cours du premier trimestre 2012.
 
-##### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p132-t384 pages=132 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p132-t384 pages=132 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou autre programme intéressé ou nature de la dépense | Réalisation 2010 (RAP 2010) › Autorisations d’engagement | Réalisation 2010 (RAP 2010) › Crédits de paiement | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | Réalisation 2011 › Autorisations d’engagement | Réalisation 2011 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4847,7 +4624,7 @@ Le différentiel entre la LFI et la réalisation 2011 résulte de l’applicatio
 ##### COMPTE FINANCIER 2011 DE L’OPÉRATEUR
 
 <!-- tableau id=p132-t574 pages=132 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget prévisionnel | Compte financier (1) | Produits | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -4867,7 +4644,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLR 2011 Solidarité à l’égard des pays en développement OPÉRATEURS Programme n° 209 133 -->
 
 <!-- tableau id=p133-t131 pages=133 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Compte financier (1) | Ressources | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -4892,8 +4669,9 @@ Les données indiquées dans le PAP 2012 présentaient une erreur matérielle en
 
 ##### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p134-t204 pages=134 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
-Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p134-t204 pages=134 lignes=Prévision|Consommation -->
+- **Titre** : Avertissement : Les dépenses 2011 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4903,10 +4681,8 @@ Avertissement : Les dépenses 2011 présentées par destination n’incluent pas
 
 En BP 2011, le montant des charges non décaissables s’élevait à 10 k€. En réalisation 2011, ce montant s’élève à 430k€ pour les dotations aux amortissements et 1 327k€ de provisions, soit 1 757k€.
 
-##### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p134-t344 pages=134 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2010 (1) | Prévision 2011 (2) | Réalisation 2011 |
 | --- | --- | --- | --- |
@@ -4975,10 +4751,8 @@ Dépenses de personnels concourant au programme "Solidarité à l'égard des pay
 
 Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement"
 
-##### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p135-t661 pages=135 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2011 Crédits directs y.c. FDC et ADP | LFI 2011 après ventilation interne | LFI 2011 après ventilation externe |
 | --- | --- | --- | --- |
@@ -5027,10 +4801,8 @@ Les crédits d’intervention de l’exécution 2011 en crédits de paiements es
 <!-- p. 137 -->
 <!-- entete-page: PLR 2011 Solidarité à l’égard des pays en développement ANALYSE DES COÛTS Programme n° 209 137 -->
 
-##### DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
-
 <!-- tableau id=p137-t143 pages=137 -->
-DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 | Intitulé de l’action | Exécution 2011 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2011 après ventilation externe › Dépenses complètes | Écart à la prévision 2011 | Écart à l’exécution › 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -5217,10 +4989,8 @@ C’est sur le soutien au volet développement solidaire de ces accords qu’a p
 
 ##### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-##### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p146-t254 pages=146 lignes="Prévision LFI 2011|Consommation 2011" -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5236,10 +5006,8 @@ C’est sur le soutien au volet développement solidaire de ces accords qu’a p
 | Total des AE consommées |  |  | 34 762 | 19 271 378 | 19 306 140 |  |
 <!-- /tableau -->
 
-##### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p146-t479 pages=146 lignes="Prévision LFI 2011|Consommation 2011" -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5260,10 +5028,8 @@ C’est sur le soutien au volet développement solidaire de ces accords qu’a p
 
 ##### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-##### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p147-t255 pages=147 lignes="Prévision LFI 2010|Consommation 2010" -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5277,10 +5043,8 @@ C’est sur le soutien au volet développement solidaire de ces accords qu’a p
 | Total des AE consommées |  |  | 1 204 000 | 22 175 377 |  | 23 379 377 |
 <!-- /tableau -->
 
-##### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p147-t441 pages=147 lignes="Prévision LFI 2010|Consommation 2010" -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5315,10 +5079,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 149 -->
 <!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 301 Développement solidaire et migrations 149 -->
 
-##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p149-t236 pages=149 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2010 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2011 | Autorisations d’engagement › Consommées en 2011 (*) | Crédits de paiement › Consommés en 2010 (*) | Crédits de paiement › Ouverts en LFI pour 2011 | Crédits de paiement › Consommés en 2011 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5336,10 +5098,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-##### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p149-t539 pages=149 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2010 | Autorisations d’engagement › Prévues en LFI pour 2011 | Autorisations d’engagement › Ouvertes en 2011 | Crédits de paiement › Ouverts en 2010 | Crédits de paiement › Prévus en LFI pour 2011 | Crédits de paiement › Ouverts en 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5353,40 +5113,32 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-##### DÉCRET D’AVANCE
-
 <!-- tableau id=p150-t250 pages=150 -->
-DÉCRET D’AVANCE
+- **Titre** : DÉCRET D’AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/11/2011 |  |  |  |  |  | 3 000 000 |  | 3 000 000 |
 <!-- /tableau -->
 
-##### ARRÊTÉ DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p150-t358 pages=150 -->
-ARRÊTÉ DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉ DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/03/2011 |  |  |  | 100 000 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p150-t467 pages=150 -->
-ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/03/2010 |  |  |  | 1 000 000 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### LOI DE FINANCES RECTIFICATIVE
-
 <!-- tableau id=p150-t576 pages=150 -->
-LOI DE FINANCES RECTIFICATIVE
+- **Titre** : LOI DE FINANCES RECTIFICATIVE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5394,10 +5146,8 @@ LOI DE FINANCES RECTIFICATIVE
 | Total |  |  |  |  |  | 271 959 |  | 271 959 |
 <!-- /tableau -->
 
-##### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p150-t692 pages=150 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5413,10 +5163,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2011 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2011. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2011.
 
-##### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p151-t342 pages=151 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p151-t342 pages=151 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
 | --- | --- | --- | --- | --- |
@@ -5436,10 +5185,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
-##### PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p152-t236 pages=152 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5510,7 +5257,7 @@ La signature avec l’Union des Comores de l'accord de coopération relatif à M
 ##### INDICATEUR 1.2 : Taux de projets ciblant les secteurs privilégiés de développement solidaire
 
 <!-- tableau id=p154-t589 pages=154 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Prévision PAP 2011 | 2011 Prévision mi 2011 | 2011 Réalisation | 2013 Cible PAP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5543,10 +5290,8 @@ La signature des accords de gestion concertée des flux migratoires a enregistr�
 
 ## JUSTIFICATION AU PREMIER EURO
 
-##### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p156-t221 pages=156 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5747,10 +5492,8 @@ maximal des CP nécessaires après 2012 pour couvrir les engagements non couvert
 
 ##### JUSTIFICATION PAR ACTION
 
-##### ACTION n° 01 : Aides multilatérales de développement solidaire
-
 <!-- tableau id=p159-t204 pages=159 -->
-ACTION n° 01 : Aides multilatérales de développement solidaire
+- **Titre** : ACTION n° 01 : Aides multilatérales de développement solidaire
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5760,10 +5503,8 @@ ACTION n° 01 : Aides multilatérales de développement solidaire
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-##### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p159-t353 pages=159 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5771,7 +5512,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p159-t438 pages=159 -->
-Après retraitement des erreurs d'imputation constatées, l'exécution se présente comme suit :
+- **Titre** : Après retraitement des erreurs d'imputation constatées, l'exécution se présente comme suit :
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5812,10 +5553,8 @@ Le paiement en 2011 a été nécessaire pour permettre de financer :
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-##### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p160-t386 pages=160 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5824,10 +5563,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Le programme 301 « Développement solidaire et migrations » comporte exclusivement des crédits d’intervention. Toute imputation de crédits de fonctionnement ou d’investissement résulte d'une erreur d’imputation constatée postérieurement à la clôture de l'exercice dont le montant a été reclassé en dépenses d'intervention.
 
-##### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p160-t532 pages=160 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5838,7 +5575,7 @@ DÉPENSES D’INTERVENTION
 Après retraitement des erreurs d'imputation constatées, l'exécution se présente comme suit :
 
 <!-- tableau id=p160-t642 pages=160 -->
-Autorisations d’engagement Crédits de paiement
+- **Titre** : Autorisations d’engagement Crédits de paiement
 
 | Catégorie | Prévision LFI | Consommation | Prévision LFI | Consommation |
 | --- | --- | --- | --- | --- |
@@ -6007,10 +5744,8 @@ Un financement du fonds européen pour les réfugiés (FER), au titre du solde d
 <!-- p. 163 -->
 <!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 301 Développement solidaire et migrations 163 -->
 
-##### ACTION n° 03 : Autres actions bilatérales de développement solidaire
-
 <!-- tableau id=p163-t147 pages=163 -->
-ACTION n° 03 : Autres actions bilatérales de développement solidaire
+- **Titre** : ACTION n° 03 : Autres actions bilatérales de développement solidaire
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6020,10 +5755,8 @@ ACTION n° 03 : Autres actions bilatérales de développement solidaire
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-##### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p163-t297 pages=163 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6032,10 +5765,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Le programme 301 « Développement solidaire et migrations » comporte exclusivement des crédits d’intervention, les crédits de personnel et de fonctionnement étant rattachés à l’action 4 « Soutien » du programme 303 « Immigration et asile ». Toute imputation de crédits de fonctionnement ou d’investissement résulte d'une erreur d’imputation constatée postérieurement à la clôture de l'exercice dont le montant a été reclassé en dépenses d'intervention.
 
-##### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p163-t455 pages=163 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6045,7 +5776,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p163-t577 pages=163 -->
-Après retraitement des erreurs d'imputation et réintégration des retraits d'AE sur engagements antérieurs, l'exécution se présente comme suit :
+- **Titre** : Après retraitement des erreurs d'imputation et réintégration des retraits d'AE sur engagements antérieurs, l'exécution se présente comme suit :
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6093,7 +5824,7 @@ Le volet “accompagnement des accords” représente les interventions principa
 La Tunisie, le Bénin, le Sénégal, le Cameroun et le Burkina Faso sont les cinq principaux bénéficiaires des accords relatifs à la gestion concertée des flux migratoires et au développement solidaire. Les actions transversales concernent la mise à disposition d’une expertise sous-régionale en développement solidaire, la promotion du lien migration développement dans un cadre international et l’appui à la politique française liée aux transferts d'argent des migrants.
 
 <!-- tableau id=p165-t195 pages=165 -->
-Exécution 2011 des volets développement solidaire des accords signés :
+- **Titre** : Exécution 2011 des volets développement solidaire des accords signés :
 
 | Pays | AE | CP |
 | --- | --- | --- |
@@ -6152,10 +5883,8 @@ Santé
 
 ## OPÉRATEURS
 
-##### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p166-t221 pages=166 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Réalisation 2010 (RAP 2010) › Autorisations d’engagement | Réalisation 2010 (RAP 2010) › Crédits de paiement | LFI 2011 › Autorisations d’engagement | LFI 2011 › Crédits de paiement | Réalisation 2011 › Autorisations d’engagement | Réalisation 2011 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6216,10 +5945,8 @@ Autres actions bilatérales de développement solidaire
 
 Autres actions bilatérales de développement solidaire
 
-##### VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
-
 <!-- tableau id=p167-t619 pages=167 -->
-VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
+- **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
 
 | Intitulé de l’action | LFI 2011 Crédits directs y.c. FDC et ADP | LFI 2011 après ventilation interne | LFI 2011 après ventilation externe |
 | --- | --- | --- | --- |
@@ -6247,10 +5974,8 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 | Total | 27 681 073 |  | 27 681 073 | -2 292 468 | -3 524 708 |
 <!-- /tableau -->
 
-##### DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
-
 <!-- tableau id=p168-t427 pages=168 -->
-DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
+- **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 | Intitulé de l’action | Exécution 2011 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2011 après ventilation externe › Dépenses complètes | Écart à la prévision 2011 | Écart à l’exécution › 2010 |
 | --- | --- | --- | --- | --- | --- |

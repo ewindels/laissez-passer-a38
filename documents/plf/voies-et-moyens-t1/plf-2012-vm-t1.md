@@ -291,7 +291,9 @@ Enfin, les mesures de périmètre et de transfert relatives aux prélèvements s
 
 ### TABLEAU RÉCAPITULATIF DES MESURES DE PÉRIMÈTRE ET DE TRANSFERT
 
-<!-- tableau id=p012-t200 pages=12 unite="(En milliers d’euros)" -->
+<!-- tableau id=p012-t200 pages=12 -->
+- **Unité** : (En milliers d’euros)
+
 |  | Mesure de périmètre | Mesure de transfert › Collectivités territoriales | Mesure de transfert › Sécurité sociale | Mesure de transfert › Autres | Total |
 | --- | --- | --- | --- | --- | --- |
 | Recettes fiscales | 211 617 | -9 893 |  |  | 201 724 |
@@ -347,7 +349,9 @@ Enfin, les mesures de périmètre et de transfert relatives aux prélèvements s
 
 ### ÉVOLUTION DES RECETTES DU BUDGET GÉNÉRAL
 
-<!-- tableau id=p014-t198 pages=14 unite="(En millions d’euros)" -->
+<!-- tableau id=p014-t198 pages=14 -->
+- **Unité** : (En millions d’euros)
+
 | Désignation des recettes | Exécution › 2010 | Évaluations › initiales pour 2011 | Évaluations › révisées pour 2011 | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures de périmètre et de transfert | Évaluations proposées pour 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A. Recettes fiscales | 343 479 | 337 034 | 339 399 | 16 873 | 976 | 523 | 202 | 357 973 |
@@ -390,7 +394,9 @@ Enfin, les mesures de périmètre et de transfert relatives aux prélèvements s
 
 ### IMPÔT NET SUR LE REVENU
 
-<!-- tableau id=p017-t198 pages=17 unite="(En milliers d’euros)" -->
+<!-- tableau id=p017-t198 pages=17 -->
+- **Unité** : (En milliers d’euros)
+
 | Désignation des recettes | Exécution › 2010 | Évaluations › initiales pour 2011 | Évaluations › révisées pour 2011 | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures de périmètre et de transfert | Évaluations proposées pour 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôt net sur le revenu | 47 433 070 | 52 184 000 | 51 558 965 | 3 125 951 | 3 543 202 | 200 000 | 0 | 58 428 118 |
@@ -602,7 +608,7 @@ Le présent projet de loi de finances prévoit par ailleurs la mise en place d�
 <!-- entete-page: 24 Recettes fiscales Voies et Moyens I IMPÔT SUR LE REVENU PLF 2012 -->
 
 <!-- tableau id=p024-t136 pages=24-26 -->
-Mesures de la loi de finances rectificative pour 2008
+- **Titre** : Mesures de la loi de finances rectificative pour 2008
 
 |  |  |  |
 | --- | --- | --- |
@@ -659,10 +665,8 @@ Mesures de la loi de finances rectificative pour 2008
 
 ### Remboursements et dégrèvements liés à des politiques publiques
 
-#### Prime pour l’emploi : 01
-
 <!-- tableau id=p026-t738 pages=26 -->
-Prime pour l’emploi : 01
+- **Titre** : Prime pour l’emploi : 01
 
 |  |  | En milliers d'euros |
 | --- | --- | --- |
@@ -677,10 +681,8 @@ Prime pour l’emploi : 01
 
 toutefois pas minoré des montants correspondant à la différence entre le « revenu minimum garanti » et « les ressources de la famille », autrement dit à la fraction du RSA qui est versée au foyer et qui permet de dépasser le niveau du revenu minimum garanti, cette mesure étant applicable à compter des impositions au titre de 2009. Création du D du II de l’article 200 sexies du CGI. Partie restituée
 
-#### Impôt sur le revenu : 02
-
 <!-- tableau id=p027-t176 pages=27-29 -->
-Impôt sur le revenu : 02
+- **Titre** : Impôt sur le revenu : 02
 
 |  |  | En milliers d'euros |
 | --- | --- | --- |
@@ -734,7 +736,9 @@ Impôt sur le revenu : 02
 
 ### IMPÔT NET SUR LES SOCIÉTÉS
 
-<!-- tableau id=p031-t198 pages=31 unite="(En milliers d’euros)" -->
+<!-- tableau id=p031-t198 pages=31 -->
+- **Unité** : (En milliers d’euros)
+
 | Désignation des recettes | Exécution › 2010 | Évaluations › initiales pour 2011 | Évaluations › révisées pour 2011 | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures de périmètre et de transfert | Évaluations proposées pour 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôt net sur les sociétés | 32 870 526 | 44 837 218 | 40 902 003 | 5 516 872 | -308 784 | 100 000 | 0 | 46 210 091 |
@@ -925,7 +929,7 @@ DOM (+0,1 Md€),
 <!-- entete-page: PLF 2012 IMPÔT SUR LES SOCIÉTÉS Voies et Moyens I Recettes fiscales 37 -->
 
 <!-- tableau id=p037-t130 pages=37-38 -->
-l’Etat une convention relative à l’entretien et à la gestion de leur parc immobilier locatif. Partie imputée
+- **Titre** : l’Etat une convention relative à l’entretien et à la gestion de leur parc immobilier locatif. Partie imputée
 
 |  | Mesures de la loi de finances rectificative pour 2008 |  |
 | --- | --- | --- |
@@ -960,10 +964,8 @@ l’Etat une convention relative à l’entretien et à la gestion de leur parc 
 
 ### Remboursements et dégrèvements liés à des politiques publiques
 
-#### Impôt sur les sociétés : 03
-
 <!-- tableau id=p038-t427 pages=38-39 -->
-Impôt sur les sociétés : 03
+- **Titre** : Impôt sur les sociétés : 03
 
 |  |  | En milliers d'euros |
 | --- | --- | --- |
@@ -995,7 +997,9 @@ Impôt sur les sociétés : 03
 
 ### TAXE INTÉRIEURE SUR LES PRODUITS PÉTROLIERS
 
-<!-- tableau id=p041-t198 pages=41 unite="(En milliers d’euros)" -->
+<!-- tableau id=p041-t198 pages=41 -->
+- **Unité** : (En milliers d’euros)
+
 | Désignation des recettes | Exécution › 2010 | Évaluations › initiales pour 2011 | Évaluations › révisées pour 2011 | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures de périmètre et de transfert | Évaluations proposées pour 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taxe intérieure sur les produits pétroliers | 14 201 975 | 14 078 022 | 13 989 022 | -92 427 | 132 622 | 0 | -23 442 | 14 005 775 |
@@ -1052,7 +1056,7 @@ L’estimation repose, par ailleurs, sur les hypothèses de consommation suivant
 A périmètre constant et par rapport à 2011, cette prévision correspond à une évolution spontanée des recettes de -92 M€, soit -0,7%.
 
 <!-- tableau id=p042-t343 pages=42 -->
-Le produit de la TIPP se décomposerait en 2012 de la façon suivante : 71% proviendrait de la TIPP gazole, 22% des super carburants, 6% du fioul et moins d’1% de divers autres carburants.
+- **Titre** : Le produit de la TIPP se décomposerait en 2012 de la façon suivante : 71% proviendrait de la TIPP gazole, 22% des super carburants, 6% du fioul et moins d’1% de divers autres carburants.
 
 |  |  | En milliers d'euros |
 | --- | --- | --- |
@@ -1074,7 +1078,9 @@ Le produit de la TIPP se décomposerait en 2012 de la façon suivante : 71% prov
 
 ### TAXE NETTE SUR LA VALEUR AJOUTÉE
 
-<!-- tableau id=p043-t198 pages=43 unite="(En milliers d’euros)" -->
+<!-- tableau id=p043-t198 pages=43 -->
+- **Unité** : (En milliers d’euros)
+
 | Désignation des recettes | Exécution › 2010 | Évaluations › initiales pour 2011 | Évaluations › révisées pour 2011 | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures de périmètre et de transfert | Évaluations proposées pour 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taxe nette sur la valeur ajoutée | 127 291 437 | 130 859 216 | 132 265 774 | 4 623 365 | -254 000 | 0 | 227 520 | 136 862 659 |
@@ -1145,7 +1151,9 @@ Cette prévision repose sur les hypothèses suivantes :
 
 - l’affectation à l’État d’une partie de la TVA brute collectée par les fabricants de lunettes (+148,4 millions d’euros) auparavant affectée à la caisse nationale d’assurance maladie des travailleurs salariés (CNAMTS), en compensation de la budgétisation du financement l’agence française de sécurité sanitaire des produits de santé (AFSSAPS), du centre national de gestion des essais des produits de santé (CENGEPS) et des comités de protection des personnes (CPP). Les recettes auparavant affectées à ces trois établissements sont transférées à la CNAMTS.
 
-<!-- tableau id=p044-t383 pages=44 unite="En milliers d'euros" -->
+<!-- tableau id=p044-t383 pages=44 -->
+- **Unité** : En milliers d'euros
+
 |  |  |
 | --- | --- |
 | Effet de l'évolution spontanée de la TVA brute | 7 582 970 |
@@ -1168,7 +1176,9 @@ Cette prévision repose sur les hypothèses suivantes :
 
 ### AUTRES IMPÔTS DIRECTS PERÇUS PAR VOIE D’ÉMISSION DE RÔLES
 
-<!-- tableau id=p045-t198 pages=45 unite="(En milliers d’euros)" -->
+<!-- tableau id=p045-t198 pages=45 -->
+- **Unité** : (En milliers d’euros)
+
 | Désignation des recettes | Exécution › 2010 | Évaluations › initiales pour 2011 | Évaluations › révisées pour 2011 | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures de périmètre et de transfert | Évaluations proposées pour 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres impôts directs perçus par voie d’émission de rôles | 7 805 476 | 6 032 230 | 6 018 000 | 44 358 | -80 000 |  |  | 5 982 358 |
@@ -1225,7 +1235,9 @@ En 2012, les autres impôts directs perçus par voie d’émission de rôles son
 
 ### AUTRES RECETTES FISCALES NETTES
 
-<!-- tableau id=p047-t198 pages=47 unite="(En milliers d’euros)" -->
+<!-- tableau id=p047-t198 pages=47 -->
+- **Unité** : (En milliers d’euros)
+
 | Désignation des recettes | Exécution › 2010 | Évaluations › initiales pour 2011 | Évaluations › révisées pour 2011 | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures de périmètre et de transfert | Évaluations proposées pour 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres recettes fiscales nettes | 27 097 133 | 10 335 593 | 12 276 005 | 311 877 | -1 772 200 |  |  | 10 815 682 |
@@ -1291,7 +1303,7 @@ Dans le cadre du présent PLF, l’évaluation pour 2011 est révisée à 5,5 Md
 ##### L’ÉVALUATION PROPOSÉE POUR 2012
 
 <!-- tableau id=p048-t643 pages=48 -->
-En 2012, une évolution spontanée de 0,3% de la recette par rapport à 2010 a été retenue, et la prévision est dans ce cadre de 5,5 Md€.
+- **Titre** : En 2012, une évolution spontanée de 0,3% de la recette par rapport à 2010 a été retenue, et la prévision est dans ce cadre de 5,5 Md€.
 
 |  |  | En milliers d'euros |
 | --- | --- | --- |
@@ -1335,7 +1347,7 @@ En 2012, l’impôt de solidarité sur la fortune s’établirait à 3,0 Md€.
 L’estimation tient compte de l’évolution des paramètres économiques susmentionnés et de l’ensemble des mesures nouvelles, pour -1,3 Md€. L’impact négatif de la réforme de l’impôt de solidarité sur la fortune de la LFR I pour 2011 (-1,4 Md€) est en effet partiellement compensé par les autres mesures nouvelles (abaissement de 75% à 50% du taux de la réduction d’ISF au titre des investissements dans les PME pour +0,1 Md€ notamment).
 
 <!-- tableau id=p049-t595 pages=49-50 -->
-L’évolution spontanée, évaluée à +5,9% pour 2012, repose sur une hypothèse d’augmentation des patrimoines assujettis à l’ISF entre le 31 décembre 2010 et le 31 décembre 2011.
+- **Titre** : L’évolution spontanée, évaluée à +5,9% pour 2012, repose sur une hypothèse d’augmentation des patrimoines assujettis à l’ISF entre le 31 décembre 2010 et le 31 décembre 2011.
 
 |  |  | En milliers d'euros |
 | --- | --- | --- |
@@ -1374,7 +1386,7 @@ La loi de finances initiale pour 2011 prévoyait un produit nul pour cette taxe.
 ##### L’ÉVALUATION PROPOSÉE POUR 2011
 
 <!-- tableau id=p050-t570 pages=50 -->
-En 2012, un reliquat d’encaissements est encore attendu, à hauteur de 0,05 Md€, compte-tenu de l’étalement dans le temps des recouvrements
+- **Titre** : En 2012, un reliquat d’encaissements est encore attendu, à hauteur de 0,05 Md€, compte-tenu de l’étalement dans le temps des recouvrements
 
 |  |  | En milliers d'euros |
 | --- | --- | --- |
@@ -1413,7 +1425,7 @@ La loi de finances initiale pour 2011 prévoyait un produit nul pour cette taxe.
 ##### L’ÉVALUATION PROPOSÉE POUR 2012
 
 <!-- tableau id=p051-t351 pages=51 -->
-En 2012, le reliquat d’encaissements pour cette taxe est évalué à 0,01 Md€.
+- **Titre** : En 2012, le reliquat d’encaissements pour cette taxe est évalué à 0,01 Md€.
 
 |  |  | En milliers d'euros |
 | --- | --- | --- |
@@ -1512,7 +1524,9 @@ L’estimation pour 2012 est de 1,0 Md€, et tient compte notamment de l’impa
 
 ### ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES
 
-<!-- tableau id=p055-t212 pages=55-56 unite="(En milliers d’euros)" -->
+<!-- tableau id=p055-t212 pages=55-56 -->
+- **Unité** : (En milliers d’euros)
+
 | Désignation des recettes | Exécution › 2010 | Évaluations › initiales pour 2011 | Évaluations › révisées pour 2011 | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures de périmètre et de transfert | Évaluations proposées pour 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enregistrement, timbre, autres contributions et taxes indirectes | 18 781 919 | 14 435 851 | 15 640 924 | -328 298 | 605 320 | 223 000 | -2 354 | 16 138 592 |
@@ -1585,10 +1599,8 @@ En 2012, l’évaluation des lignes 1701 à 1704 s’établit à 0,67 Md€. Une
 <!-- p. 57 -->
 <!-- entete-page: PLF 2012 ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Voies et Moyens I Recettes fiscales 57 -->
 
-### Mutations à titre onéreux de créances, rentes, prix d’offices (ligne 1701)
-
 <!-- tableau id=p057-t139 pages=57 -->
-Mutations à titre onéreux de créances, rentes, prix d’offices (ligne 1701)
+- **Titre** : Mutations à titre onéreux de créances, rentes, prix d’offices (ligne 1701)
 
 |  |  | En milliers d'euros |
 | --- | --- | --- |
@@ -1598,10 +1610,8 @@ Mutations à titre onéreux de créances, rentes, prix d’offices (ligne 1701)
 | ♦ | Constatation des cessions de parts de SCI à l’étranger par un acte notarié en France. | 19 000 |
 <!-- /tableau -->
 
-### Mutations à titre onéreux de fonds de commerce (ligne 1702)
-
 <!-- tableau id=p057-t260 pages=57 -->
-Mutations à titre onéreux de fonds de commerce (ligne 1702)
+- **Titre** : Mutations à titre onéreux de fonds de commerce (ligne 1702)
 
 |  |  | En milliers d'euros |
 | --- | --- | --- |
@@ -1611,10 +1621,8 @@ Mutations à titre onéreux de fonds de commerce (ligne 1702)
 | ♦ | Application d’un abattement de 300000 euros sur la valeur du fonds ou de la clientèle en cas de cession en pleine propriété de fonds artisanaux, de fonds de commerce, de fonds agricoles ou de clientèles d’une entreprise individuelle ou de parts ou actions d’une société, ces dispositions s’appliquant aux cessions intervenues jusqu’au 31 décembre 2011. Ces dispositions ne peuvent s’appliquer qu’une seule fois entre un même cédant et un même acquéreur. Création de l’article 732 ter du CGI. | 15 000 |
 <!-- /tableau -->
 
-### Mutations à titre onéreux d’immeubles et droits immobiliers (ligne 1704)
-
 <!-- tableau id=p057-t418 pages=57 -->
-Mutations à titre onéreux d’immeubles et droits immobiliers (ligne 1704)
+- **Titre** : Mutations à titre onéreux d’immeubles et droits immobiliers (ligne 1704)
 
 |  |  | En milliers d'euros |
 | --- | --- | --- |
@@ -1650,7 +1658,7 @@ Dans le cadre du présent PLF, l’estimation pour 2011 est revue à la hausse d
 La plus-value constatée en 2011 résultant de l’anticipation de l’impact de la réforme du patrimoine sur le régime des donations n’est logiquement pas reconduite en 2012. L’impact des mesures de la LFR I pour 2011, estimé à 0,2 Md€ supplémentaires en 2012, est en revanche pris en compte.
 
 <!-- tableau id=p058-t191 pages=58 -->
-A total, les droits sur les donations s’établiraient à 1,2 Md€ en 2012.
+- **Titre** : A total, les droits sur les donations s’établiraient à 1,2 Md€ en 2012.
 
 |  |  | En milliers d'euros |
 | --- | --- | --- |
@@ -1705,7 +1713,7 @@ L’estimation tient compte de l’impact positif de la réforme du patrimoine, 
 <!-- entete-page: PLF 2012 ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Voies et Moyens I Recettes fiscales 59 -->
 
 <!-- tableau id=p059-t139 pages=59 -->
-prélèvement sur l’assurance-vie en cas de décès prévu à l’article 990 I du CGI pour la fraction de la part taxable de chaque bénéficiaire dépassant 902838 € après abattement.
+- **Titre** : prélèvement sur l’assurance-vie en cas de décès prévu à l’article 990 I du CGI pour la fraction de la part taxable de chaque bénéficiaire dépassant 902838 € après abattement.
 
 |  |  |  |
 | --- | --- | --- |
@@ -1757,7 +1765,7 @@ En 2012, une évolution spontanée de 3,4% par rapport à 2011 est retenue. La p
 <!-- entete-page: 60 Recettes fiscales Voies et Moyens I ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES PLF 2012 -->
 
 <!-- tableau id=p060-t131 pages=60 -->
-En milliers d'euros
+- **Titre** : En milliers d'euros
 
 |  |  |  |
 | --- | --- | --- |
@@ -1839,10 +1847,8 @@ En 2012, l’évaluation de la taxe générale sur les activités polluantes pou
 | ♦ | Aménagement de la taxe générale sur les activités polluantes (TGAP): - soumission à la taxe des installations d’incinération et revalorisation des taux applicables aux installations de stockage; - extension du champ d’application de la TGAP ’’particules en suspension’’ aux poussières totales en suspension qui incluent notamment les PM10 et PM2,5; - augmentation de la TGAP sur les matériaux d’extraction de 0,10 €/t à 0,20 €/t. | 85 000 |
 <!-- /tableau -->
 
-### Taxe de l’aviation civile (ligne 1780)
-
 <!-- tableau id=p061-t502 pages=61 -->
-Taxe de l’aviation civile (ligne 1780)
+- **Titre** : Taxe de l’aviation civile (ligne 1780)
 
 |  |  | En milliers d'euros |
 | --- | --- | --- |
@@ -1894,7 +1900,7 @@ Il est à noter que cette ligne n’intègre pas le prélèvement prévu par l�
 ##### L’ÉVALUATION PROPOSÉE POUR 2012
 
 <!-- tableau id=p062-t468 pages=62 -->
-En 2012, le produit des jeux exploités par la Française des jeux devrait connaître un léger repli par rapport à 2011 et s’établir à 2,0 Md€.
+- **Titre** : En 2012, le produit des jeux exploités par la Française des jeux devrait connaître un léger repli par rapport à 2011 et s’établir à 2,0 Md€.
 
 |  | En milliers d'euros |
 | --- | --- |
@@ -2010,7 +2016,7 @@ Pour 2011, les recouvrements devraient s’élever à 0,11 Md€, y compris les 
 ##### L’ÉVALUATION PROPOSÉE POUR 2012
 
 <!-- tableau id=p064-t517 pages=64 -->
-La prévision pour 2012 s’élève à 0,08 Md€.
+- **Titre** : La prévision pour 2012 s’élève à 0,08 Md€.
 
 |  | En milliers d'euros |
 | --- | --- |
@@ -2037,7 +2043,7 @@ En 2012, l’État ne devrait plus percevoir de recettes au titre des imposition
 <!-- entete-page: PLF 2012 ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES Voies et Moyens I Recettes fiscales 65 -->
 
 <!-- tableau id=p065-t131 pages=65 -->
-En milliers d'euros
+- **Titre** : En milliers d'euros
 
 |  |  |  |
 | --- | --- | --- |
@@ -2082,7 +2088,9 @@ La prévision retenue pour 2012 prend en compte la suppression de la contributio
 
 ### RÉCAPITULATION DES REMBOURSEMENTS ET DÉGRÈVEMENTS
 
-<!-- tableau id=p067-t198 pages=67-68 unite="(En milliers d’euros)" -->
+<!-- tableau id=p067-t198 pages=67-68 -->
+- **Unité** : (En milliers d’euros)
+
 | Désignation des recettes | Exécution › 2010 | Évaluations › initiales pour 2011 | Évaluations › révisées pour 2011 | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures de périmètre et de transfert | Évaluations proposées pour 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 200 Remboursements et dégrèvements d’impôts d’État | 73 736 995 | 71 024 556 | 73 843 931 | 3 245 635 | -2 516 481 |  |  | 74 573 085 |
@@ -2355,10 +2363,8 @@ Les RetD liés à la gestion des produits de l’État s’élèveraient à 6,7 
 
 ### Remboursements et restitutions liés à la mécanique de l’impôt
 
-#### Plafonnement des impositions directes : 03
-
 <!-- tableau id=p072-t297 pages=72 -->
-Plafonnement des impositions directes : 03
+- **Titre** : Plafonnement des impositions directes : 03
 
 |  |  | En milliers d'euros |
 | --- | --- | --- |
@@ -2373,10 +2379,8 @@ Plafonnement des impositions directes : 03
 
 ### Remboursements et dégrèvements liés à des politiques publiques
 
-#### Contribution à l’audiovisuel public : 06
-
 <!-- tableau id=p072-t555 pages=72 -->
-Contribution à l’audiovisuel public : 06
+- **Titre** : Contribution à l’audiovisuel public : 06
 
 |  |  | En milliers d'euros |
 | --- | --- | --- |
@@ -2388,10 +2392,8 @@ Contribution à l’audiovisuel public : 06
 
 ### Remboursements et dégrèvements liés à la gestion des produits de l’Etat
 
-#### Autres impôts directs et taxes assimilées - Dégrèvements et restitution de sommes indûment perçues : 03
-
 <!-- tableau id=p072-t722 pages=72 -->
-Autres impôts directs et taxes assimilées - Dégrèvements et restitution de sommes indûment perçues : 03
+- **Titre** : Autres impôts directs et taxes assimilées - Dégrèvements et restitution de sommes indûment perçues : 03
 
 |  |  | En milliers d'euros |
 | --- | --- | --- |
@@ -2404,10 +2406,8 @@ Autres impôts directs et taxes assimilées - Dégrèvements et restitution de s
 <!-- p. 73 -->
 <!-- entete-page: PLF 2012 REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS D’ÉTAT Voies et Moyens I Remboursements et dégrèvements 73 -->
 
-#### Autres remboursements et dégrèvements liés à la gestion des produits de l’État- Dations en paiement, intérêts moratoires, remises de débets : 08
-
 <!-- tableau id=p073-t145 pages=73 -->
-Autres remboursements et dégrèvements liés à la gestion des produits de l’État- Dations en paiement, intérêts moratoires, remises de débets : 08
+- **Titre** : Autres remboursements et dégrèvements liés à la gestion des produits de l’État- Dations en paiement, intérêts moratoires, remises de débets : 08
 
 |  |  |  | En milliers d'euros |
 | --- | --- | --- | --- |
@@ -2458,10 +2458,8 @@ Les remboursements et dégrèvements d’impôts locaux sont estimés à 10,3 Md
 
 ### Taxe professionnelle
 
-#### Autres dégrèvements : 01
-
 <!-- tableau id=p076-t299 pages=76 -->
-Autres dégrèvements : 01
+- **Titre** : Autres dégrèvements : 01
 
 |  |  | En milliers d'euros |
 | --- | --- | --- |
@@ -2482,10 +2480,8 @@ Autres dégrèvements : 01
 
 ### Taxes foncières
 
-#### Autres dégrèvements : 01
-
 <!-- tableau id=p076-t678 pages=76 -->
-Autres dégrèvements : 01
+- **Titre** : Autres dégrèvements : 01
 
 |  |  | En milliers d'euros |
 | --- | --- | --- |
@@ -2504,10 +2500,9 @@ Autres dégrèvements : 01
 <!-- p. 79 -->
 <!-- entete-page: PLF 2012 Recettes non fiscales Voies et Moyens I 79 -->
 
-##### TABLEAU RÉCAPITULATIF
-
-<!-- tableau id=p079-t186 pages=79 unite="(En milliers d’euros)" -->
-TABLEAU RÉCAPITULATIF
+<!-- tableau id=p079-t186 pages=79 -->
+- **Titre** : TABLEAU RÉCAPITULATIF
+- **Unité** : (En milliers d’euros)
 
 | Désignation des recettes | Exécution › 2010 | Évaluations › initiales pour 2011 | Évaluations › révisées pour 2011 | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures de périmètre et de transfert | Évaluations proposées pour 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2565,7 +2560,9 @@ Ces évolutions à la baisse se trouvent toutefois partiellement compensées, d�
 
 ### DIVIDENDES ET RECETTES ASSIMILÉES
 
-<!-- tableau id=p082-t198 pages=82 unite="(En milliers d’euros)" -->
+<!-- tableau id=p082-t198 pages=82 -->
+- **Unité** : (En milliers d’euros)
+
 | Désignation des recettes | Exécution › 2010 | Évaluations › initiales pour 2011 | Évaluations › révisées pour 2011 | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures de périmètre et de transfert | Évaluations proposées pour 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dividendes et recettes assimilées | 7 881 026 | 7 901 000 | 7 769 286 | -1 405 200 |  |  | 6 364 086 |
@@ -2627,7 +2624,9 @@ Pour 2012, les recettes retracées sur cette ligne devraient s’établir à 4 4
 
 ### PRODUITS DU DOMAINE DE L’ÉTAT
 
-<!-- tableau id=p084-t198 pages=84 unite="(En milliers d’euros)" -->
+<!-- tableau id=p084-t198 pages=84 -->
+- **Unité** : (En milliers d’euros)
+
 | Désignation des recettes | Exécution › 2010 | Évaluations › initiales pour 2011 | Évaluations › révisées pour 2011 | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures de périmètre et de transfert | Évaluations proposées pour 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Produits du domaine de l’État | 1 769 177 | 1 845 000 | 1 906 825 | 1 032 583 | 0 | -6 000 | 2 933 408 |
@@ -2648,7 +2647,7 @@ Cette ligne comptabilise notamment les redevances progressives dues par les titu
 Cette ligne enregistre également les produits de gestion résultant de la location, de l'occupation ou de l'utilisation de biens acquis sur crédits FNAFU et, depuis 2010, les redevances d'occupation des éoliennes implantées sur le domaine public de l'Etat.
 
 <!-- tableau id=p084-t672 pages=84 -->
-Le montant des recettes attendues au titre de 2011 est révisé à 220 M€, contre un montant de 260 M€ retenu lors de la prévision de la LFI. Un montant de 230 M€ est retenu pour 2012.
+- **Titre** : Le montant des recettes attendues au titre de 2011 est révisé à 220 M€, contre un montant de 260 M€ retenu lors de la prévision de la LFI. Un montant de 230 M€ est retenu pour 2012.
 
 |  | En milliers d'euros |
 | --- | --- |
@@ -2789,7 +2788,9 @@ En 2012, la prévision de recette s’établit à 21 M€.
 
 ### PRODUITS DE LA VENTE DE BIENS ET SERVICES
 
-<!-- tableau id=p089-t198 pages=89 unite="(En milliers d’euros)" -->
+<!-- tableau id=p089-t198 pages=89 -->
+- **Unité** : (En milliers d’euros)
+
 | Désignation des recettes | Exécution › 2010 | Évaluations › initiales pour 2011 | Évaluations › révisées pour 2011 | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures de périmètre et de transfert | Évaluations proposées pour 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Produits de la vente de biens et services | 1 141 130 | 1 289 000 | 1 170 863 | 67 839 |  |  | 1 238 702 |
@@ -2830,7 +2831,7 @@ Cette ligne retrace l’ensemble des frais d’assiette et de recouvrement perç
 La ligne 2303 comprend ainsi les frais d’assiette et de recouvrement de la redevance audiovisuelle, les prélèvements pour frais de perception de taxes additionnelles à certains droits d’enregistrement perçus au profit des communes et départements, les frais d’assiette et de recouvrement relatifs à des impositions de toutes natures affectées à des personnes morales autres que l’État (pour celles dont le recouvrement est confié à la DGFiP) ainsi que d’autres produits de même nature enregistrés auparavant au sein de l’ancienne ligne 2899.
 
 <!-- tableau id=p090-t295 pages=90 -->
-Le produit de cette recette est révisé pour 2011 à un montant de 490 M€, contre un montant de 518 M€ prévu en LFI En 2012, le montant prévu est fixé à 503 M€.
+- **Titre** : Le produit de cette recette est révisé pour 2011 à un montant de 490 M€, contre un montant de 518 M€ prévu en LFI En 2012, le montant prévu est fixé à 503 M€.
 
 |  | En milliers d'euros |
 | --- | --- |
@@ -2854,7 +2855,7 @@ En 2011, la prévision est révisée à 77 M€ (contre un montant de 80 M€ pr
 Cette ligne retrace les recettes des établissements pénitentiaires, les produits de la vente des publications du Gouvernement, les produits de l'exploitation du service des constructions aéronautiques au titre de ses activités à l'exportation, ou encore les produits miniers résiduels.
 
 <!-- tableau id=p090-t652 pages=90 -->
-Compte-tenu de l'exécution observée en début d’exercice, la prévision de recettes pour 2011 est révisée à 2 M€ (-1 M€) et s’établit  à 3 M€ pour 2012.
+- **Titre** : Compte-tenu de l'exécution observée en début d’exercice, la prévision de recettes pour 2011 est révisée à 2 M€ (-1 M€) et s’établit  à 3 M€ pour 2012.
 
 |  | En milliers d'euros |
 | --- | --- |
@@ -2895,7 +2896,9 @@ Le niveau constaté sur les premiers mois d’exécution de l’année sur cette
 
 ### REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS, AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES
 
-<!-- tableau id=p092-t212 pages=92 unite="(En milliers d’euros)" -->
+<!-- tableau id=p092-t212 pages=92 -->
+- **Unité** : (En milliers d’euros)
+
 | Désignation des recettes | Exécution › 2010 | Évaluations › initiales pour 2011 | Évaluations › révisées pour 2011 | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures de périmètre et de transfert | Évaluations proposées pour 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Remboursements et intérêts des prêts, avances et autres immobilisations financières | 956 531 | 1 114 000 | 1 074 632 | 233 553 |  |  | 1 308 185 |
@@ -2976,7 +2979,7 @@ La prévision pour 2011 est réévaluée de ce fait à 310 M€, contre 291 M€
 Les avances remboursables permettent le financement d'une partie des dépenses, principalement de recherche et de développement, du secteur aéronautique. Le remboursement des avances dépend du volume des ventes d’aéronefs, de moteurs et d’équipements aéronautiques et s’effectue au même rythme que leurs livraisons. Les avances sont assurées à partir du programme 190 de la mission interministérielle «recherche et enseignement supérieur» (MIRES), et les remboursements sont comptabilisés dans les recettes non fiscales du budget général.
 
 <!-- tableau id=p094-t401 pages=94 -->
-La prévision pour 2011 est révisée à 202 M€, en baisse de 28 M€ par rapport à la LFI. Pour 2012 la prévision s’établit à 221 M€.
+- **Titre** : La prévision pour 2011 est révisée à 202 M€, en baisse de 28 M€ par rapport à la LFI. Pour 2012 la prévision s’établit à 221 M€.
 
 |  | En milliers d'euros |
 | --- | --- |
@@ -3011,7 +3014,9 @@ La prévision pour 2011 est maintenue au montant de 30 M€ prévu en LFI et est
 
 ### AMENDES, SANCTIONS, PÉNALITÉS ET FRAIS DE POURSUITES
 
-<!-- tableau id=p096-t198 pages=96 unite="(En milliers d’euros)" -->
+<!-- tableau id=p096-t198 pages=96 -->
+- **Unité** : (En milliers d’euros)
+
 | Désignation des recettes | Exécution › 2010 | Évaluations › initiales pour 2011 | Évaluations › révisées pour 2011 | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures de périmètre et de transfert | Évaluations proposées pour 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Amendes, sanctions, pénalités et frais de poursuites | 2 030 585 | 1 245 997 | 1 144 500 | 47 552 |  |  | 1 192 052 |
@@ -3103,7 +3108,9 @@ En raison du faible niveau de l’exécution constaté depuis le début de l’a
 
 ### DIVERS
 
-<!-- tableau id=p099-t198 pages=99 unite="(En milliers d’euros)" -->
+<!-- tableau id=p099-t198 pages=99 -->
+- **Unité** : (En milliers d’euros)
+
 | Désignation des recettes | Exécution › 2010 | Évaluations › initiales pour 2011 | Évaluations › révisées pour 2011 | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures de périmètre et de transfert | Évaluations proposées pour 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Divers | 4 377 934 | 3 478 000 | 3 134 423 | -439 094 |  |  | 2 695 329 |
@@ -3140,7 +3147,7 @@ En raison du faible niveau de l’exécution constaté depuis le début de l’a
 Les prélèvements sur le solde de trésorerie du compte de l'État à Natixis font l'objet d'une évaluation en loi de finances.
 
 <!-- tableau id=p100-t221 pages=100 -->
-Le montant prévisionnel du prélèvement opéré en 2011 s’établit à 220 M€, contre zéro en LFI. Une absence de prélèvement est anticipée pour 2012.
+- **Titre** : Le montant prévisionnel du prélèvement opéré en 2011 s’établit à 220 M€, contre zéro en LFI. Une absence de prélèvement est anticipée pour 2012.
 
 |  | En milliers d'euros |
 | --- | --- |
@@ -3271,7 +3278,7 @@ La prévision pour 2011 est maintenue à son montant de 43 M€ prévu en LFI et
 Les recettes enregistrées sur cette ligne correspondent aux recouvrements spontanés, constatés au comptant par les comptables publics, sur des créances qui avaient préalablement été admises en "non-valeur". L'admission en non-valeur est généralement motivée par une impossibilité matérielle ou juridique (par exemple, refus de relevé forclusion sur procédure collective de liquidation judiciaire d'une entreprise redevable de droits) de procéder à une mesure de recouvrement, même forcé; elle a pour effet direct de décharger le comptable de la mission de recouvrer la créance dont il avait la charge. L'admission en non-valeur n'emportant pas annulation de la créance, tout recouvrement ultérieur viendra s’imputer sur cette ligne de recettes non fiscales.
 
 <!-- tableau id=p103-t645 pages=103 -->
-La prévision pour 2011 est maintenue au montant de 270 M€ prévu en LFI et portée à 275 M€ pour 2012.
+- **Titre** : La prévision pour 2011 est maintenue au montant de 270 M€ prévu en LFI et portée à 275 M€ pour 2012.
 
 |  | En milliers d'euros |
 | --- | --- |
@@ -3339,7 +3346,7 @@ Depuis le 17 février 2002, à l’occasion du passage de la France à l’euro,
 Depuis le 31 janvier 2009, marquant la fin de la période d’échange du 100 francs « Delacroix », seules les coupures de la dernière gamme de billets en francs sont encore échangeables jusqu’au 17 février prochain.
 
 <!-- tableau id=p105-t618 pages=105 -->
-Il s’agit des coupures monétaires suivantes :
+- **Titre** : Il s’agit des coupures monétaires suivantes :
 
 | Culot d’émission des billets en francs | Culot d’émission des billets en francs | Culot d’émission des billets en francs |
 | --- | --- | --- |
@@ -3377,7 +3384,7 @@ Après prise en compte, d’une part, de ces éléments de pondération entre le
 En l’absence de recette exceptionnelle connue, la prévision pour 2011 est maintenue à son montant de 190 M€ prévu en LFI.
 
 <!-- tableau id=p106-t676 pages=106 -->
-Pour prendre en compte le versement, par la Banque de France, du produit issu du culot d’émission des vieux billets en francs, la prévision pour 2012 est portée à 690 M€.
+- **Titre** : Pour prendre en compte le versement, par la Banque de France, du produit issu du culot d’émission des vieux billets en francs, la prévision pour 2012 est portée à 690 M€.
 
 |  | En milliers d'euros |
 | --- | --- |
@@ -3414,7 +3421,9 @@ En l’absence de recette exceptionnelle connue, le produit de cette ligne est m
 
 ### PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p109-t212 pages=109-110 unite="(En milliers d’euros)" -->
+<!-- tableau id=p109-t212 pages=109-110 -->
+- **Unité** : (En milliers d’euros)
+
 | Désignation des recettes | Exécution › 2010 | Évaluations › initiales pour 2011 | Évaluations › révisées pour 2011 | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures de périmètre et de transfert | Évaluations proposées pour 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prélèvements sur les recettes de l’État au profit des collectivités territoriales | 85 340 442 | 55 342 160 | 55 251 563 | 18 733 |  | 0 | 92 610 | 55 362 906 |
@@ -3481,7 +3490,7 @@ Ce montant est calculé à partir du montant de la DGF réparti en 2011 (qui com
 Ce montant est ensuite minoré de 2,105 M€, afin de tenir compte de la mesure de périmètre relative à la recentralisation sanitaire dans les départements de la Vendée, du Finistère et de la Sarthe.
 
 <!-- tableau id=p111-t513 pages=111 -->
-Ainsi, en projet de loi de finances pour 2012, la DGF s’élève à 41.466,752 M€.
+- **Titre** : Ainsi, en projet de loi de finances pour 2012, la DGF s’élève à 41.466,752 M€.
 
 |  |  | En milliers d'euros |
 | --- | --- | --- |
@@ -3518,7 +3527,7 @@ La suppression de la taxe professionnelle en 2010 a entraîné l’abrogation du
 L’article 78 de la loi de finances pour 2010 (n° 2009-1673 du 30 décembre 2009) institue selon les mêmes principes un nouveau dispositif dégressif de compensation de pertes de ressources liées à la contribution économique territoriale, qui se substitue à la taxe professionnelle, en fonction des pertes de bases. Les premiers effets de ce dispositif sont constatés en 2012, par comparaison des bases de taxation 2012 et 2011. Le coût de ce dispositif est appelé à monter en puissance sur trois années pour atteindre son niveau de croisière en 2014, première année pour laquelle se cumuleront trois années de compensation de pertes de ressources (2012, 2013 et 2014).
 
 <!-- tableau id=p112-t432 pages=112 -->
-Le montant de cette dotation en PLF 2012 s’élève ainsi à 50 M€.
+- **Titre** : Le montant de cette dotation en PLF 2012 s’élève ainsi à 50 M€.
 
 |  | En milliers d'euros |
 | --- | --- |
@@ -3614,7 +3623,7 @@ Par ailleurs, la loi n°2002-92 du 22 janvier 2002 relative à la Corse prévoit
 Enfin, l’article 29-III de la loi du 21 décembre 2006 de finances pour 2007 a porté de 18% à 26% le montant de TIPP prélevé au profit de la collectivité territoriale de Corse.
 
 <!-- tableau id=p114-t557 pages=114 -->
-Le montant de ce prélèvement est évalué à 40,976 M€ en PLF 2012.
+- **Titre** : Le montant de ce prélèvement est évalué à 40,976 M€ en PLF 2012.
 
 |  | En milliers d'euros |
 | --- | --- |
@@ -3670,7 +3679,7 @@ Toutefois, certains sinistres, bien qu’importants pour les collectivités terr
 En 2011, ce fonds n’a pas reçu d’abondement supplémentaire.
 
 <!-- tableau id=p116-t281 pages=116 -->
-En 2012, il est proposé de doter le Fonds de solidarité des collectivités territoriales touchées par des catastrophes naturelles de 20 M€ dès la LFI.
+- **Titre** : En 2012, il est proposé de doter le Fonds de solidarité des collectivités territoriales touchées par des catastrophes naturelles de 20 M€ dès la LFI.
 
 |  | En milliers d'euros |
 | --- | --- |
@@ -3807,7 +3816,7 @@ A compter du 1er janvier 2012, l'article 139 de la loi de finances pour 2011 (lo
 Si le Comité des finances locales a en charge la répartition du PSR TGAP « granulats », son pouvoir est encadré par la loi. En effet, au moins 50% de son montant sera réparti au profit des communes sur le territoire desquelles sont extraits les matériaux soumis à la taxe. Le reliquat sera ensuite affecté aux communes concernées par les risques et inconvénients causés par l'extraction desdits matériaux.
 
 <!-- tableau id=p119-t548 pages=119 -->
-En PLF 2012, le montant de la dotation de protection de l’environnement et d’entretien des voiries municipales s’élève à 23,3 M€.
+- **Titre** : En PLF 2012, le montant de la dotation de protection de l’environnement et d’entretien des voiries municipales s’élève à 23,3 M€.
 
 |  | En milliers d'euros |
 | --- | --- |
@@ -3838,7 +3847,9 @@ Mesures nouvelles, de périmètre ou de transfert 40 000
 
 ### PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DE L’UNION EUROPÉENNE
 
-<!-- tableau id=p121-t212 pages=121 unite="(En milliers d’euros)" -->
+<!-- tableau id=p121-t212 pages=121 -->
+- **Unité** : (En milliers d’euros)
+
 | Désignation des recettes | Exécution › 2010 | Évaluations › initiales pour 2011 | Évaluations › révisées pour 2011 | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2011 et proposées pour 2012 › Mesures de périmètre et de transfert | Évaluations proposées pour 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prélèvements sur les recettes de l’État au profit de l’Union européenne | 17 597 645 | 18 235 494 | 18 231 894 | 646 379 |  |  |  | 18 878 273 |
@@ -3868,8 +3879,9 @@ Enfin, les corrections sur exercices antérieurs des bases TVA et RNB induisent 
 
 Cependant, une incertitude persiste sur le montant définitif des corrections sur exercices antérieurs qui ne sera connu que le 15 novembre 2011. L’estimation des corrections TVA et RNB se base à ce stade sur les assiettes TVA et RNB telles que notifiées par la France mais qui sont susceptibles d’être modifiées par la Commission.
 
-<!-- tableau id=p122-t227 pages=122 unite="(en M €)" -->
-Ventilation du prélèvement pour 2011
+<!-- tableau id=p122-t227 pages=122 -->
+- **Titre** : Ventilation du prélèvement pour 2011
+- **Unité** : (en M €)
 
 |  |  |
 | --- | --- |
@@ -3892,8 +3904,9 @@ La prévision du PSR-UE tient compte par ailleurs d’une hypothèse de « budge
 
 S’agissant du volet recettes, la prévision du PSR-UE repose sur les données prévisionnelles de la Commission européenne, issues du CCRP réuni à Bruxelles en mai 2011 et reprises dans le projet de budget pour 2012. Ces données portent sur les assiettes 2012 TVA et RNB et la correction britannique.
 
-<!-- tableau id=p122-t679 pages=122 unite="(en M €)" -->
-Ventilation du prélèvement pour 2012
+<!-- tableau id=p122-t679 pages=122 -->
+- **Titre** : Ventilation du prélèvement pour 2012
+- **Unité** : (en M €)
 
 |  |  |
 | --- | --- |
@@ -4136,7 +4149,7 @@ Les symboles ou abréviations suivants signifient :
 ##### TABLEAU RÉCAPITULATIF
 
 <!-- tableau id=p133-t174 pages=133 -->
-(Recettes nettes en millions d’euros)
+- **Titre** : (Recettes nettes en millions d’euros)
 
 | Description | Exécution 2010 | Prévision 2011 | Prévision 2012 |
 | --- | --- | --- | --- |
@@ -4188,7 +4201,7 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 ### SECTEUR SOCIAL
 
 <!-- tableau id=p134-t162 pages=134-141 -->
-(Recettes nettes en millions d’euros)
+- **Titre** : (Recettes nettes en millions d’euros)
 
 | Description | Exécution 2010 | Prévision 2011 | Prévision 2012 |
 | --- | --- | --- | --- |
@@ -4275,7 +4288,7 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 ### EMPLOI ET FORMATION PROFESSIONNELLE
 
 <!-- tableau id=p142-t172 pages=142-145 -->
-(Recettes nettes en millions d’euros)
+- **Titre** : (Recettes nettes en millions d’euros)
 
 | Description | Exécution 2010 | Prévision 2011 | Prévision 2012 |
 | --- | --- | --- | --- |
@@ -4316,7 +4329,7 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 ### ORGANISMES CONSULAIRES
 
 <!-- tableau id=p146-t172 pages=146-147 -->
-(Recettes nettes en millions d’euros)
+- **Titre** : (Recettes nettes en millions d’euros)
 
 | Description | Exécution 2010 | Prévision 2011 | Prévision 2012 |
 | --- | --- | --- | --- |
@@ -4344,7 +4357,7 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 ### SECTEUR DE L’ÉQUIPEMENT, DU LOGEMENT, DES TRANSPORTS ET DE L’URBANISME
 
 <!-- tableau id=p148-t186 pages=148-153 -->
-(Recettes nettes en millions d’euros)
+- **Titre** : (Recettes nettes en millions d’euros)
 
 | Description | Exécution 2010 | Prévision 2011 | Prévision 2012 |
 | --- | --- | --- | --- |
@@ -4445,7 +4458,7 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 ### SECTEUR AGRICOLE
 
 <!-- tableau id=p154-t172 pages=154-156 -->
-(Recettes nettes en millions d’euros)
+- **Titre** : (Recettes nettes en millions d’euros)
 
 | Description | Exécution 2010 | Prévision 2011 | Prévision 2012 |
 | --- | --- | --- | --- |
@@ -4483,7 +4496,7 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 ### SECTEUR DE L’INDUSTRIE, DE LA RECHERCHE, DU COMMERCE ET DE L’ARTISANAT
 
 <!-- tableau id=p157-t186 pages=157-159 -->
-(Recettes nettes en millions d’euros)
+- **Titre** : (Recettes nettes en millions d’euros)
 
 | Description | Exécution 2010 | Prévision 2011 | Prévision 2012 |
 | --- | --- | --- | --- |
@@ -4520,7 +4533,7 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 ### COLLECTIVITÉS TERRITORIALES
 
 <!-- tableau id=p160-t172 pages=160-168 -->
-(Recettes nettes en millions d’euros)
+- **Titre** : (Recettes nettes en millions d’euros)
 
 | Description | Exécution 2010 | Prévision 2011 | Prévision 2012 |
 | --- | --- | --- | --- |
@@ -4614,7 +4627,7 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 ### SECTEUR CULTUREL
 
 <!-- tableau id=p169-t172 pages=169-170 -->
-(Recettes nettes en millions d’euros)
+- **Titre** : (Recettes nettes en millions d’euros)
 
 | Description | Exécution 2010 | Prévision 2011 | Prévision 2012 |
 | --- | --- | --- | --- |
@@ -4646,7 +4659,7 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 ### ENVIRONNEMENT
 
 <!-- tableau id=p171-t172 pages=171-173 -->
-(Recettes nettes en millions d’euros)
+- **Titre** : (Recettes nettes en millions d’euros)
 
 | Description | Exécution 2010 | Prévision 2011 | Prévision 2012 |
 | --- | --- | --- | --- |
@@ -4677,7 +4690,7 @@ Le classement retenu pouvant ainsi varier selon le champ d’application de l’
 ### DIVERS
 
 <!-- tableau id=p174-t172 pages=174-179 -->
-(Recettes nettes en millions d’euros)
+- **Titre** : (Recettes nettes en millions d’euros)
 
 | Description | Exécution 2010 | Prévision 2011 | Prévision 2012 |
 | --- | --- | --- | --- |
@@ -4743,8 +4756,9 @@ Ces dispositions sont classées en fonction de l’affectataire des recettes con
 
 Pour chacune de ces dispositions sont précisés : la loi qui l’a créée, son objet, la période pendant laquelle il est prévu de l’appliquer et son effet, pour l’année de son entrée en vigueur et les trois années suivantes, sur les recettes.
 
-<!-- tableau id=p181-t309 pages=181-182 unite="(en millions d’euros)" -->
-Les dispositions proposées en projet de loi de finances de l’année ne sont pas présentées ici.
+<!-- tableau id=p181-t309 pages=181-182 -->
+- **Titre** : Les dispositions proposées en projet de loi de finances de l’année ne sont pas présentées ici.
+- **Unité** : (en millions d’euros)
 
 | Mesure | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -4818,7 +4832,9 @@ Les dispositions proposées en projet de loi de finances de l’année ne sont p
 <!-- p. 184 -->
 <!-- entete-page: 184 Mesures fiscales adoptées depuis le dépôt du précédent PLF Voies et Moyens I PLF 2012 -->
 
-<!-- tableau id=p184-t147 pages=184 unite="(en millions d’euros)" -->
+<!-- tableau id=p184-t147 pages=184 -->
+- **Unité** : (en millions d’euros)
+
 | Mesure | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- |
 | Impositions affectées à des personnes morales autres que l’État |  |  |  |  |  |
@@ -4861,10 +4877,8 @@ Il est précisé que :
 
 - les éléments du cadre B correspondent aux droits supplémentaires mis en recouvrement pendant l'année considérée à la suite du contrôle sur pièces des déclarations.
 
-##### 1. RÉSULTATS DU CONTRÔLE FISCAL EN DROITS NETS
-
 <!-- tableau id=p188-t318 pages=188 -->
-\1. RÉSULTATS DU CONTRÔLE FISCAL EN DROITS NETS
+- **Titre** : 1. RÉSULTATS DU CONTRÔLE FISCAL EN DROITS NETS
 
 |  | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | % Evolution 2010/2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4965,7 +4979,7 @@ Par ailleurs, les montants rectifiés proviennent à 44 % de la vérification de
 La part des directions nationales, qui contrôlent les grandes entreprises et les contribuables disposant de revenus et/ou d’un patrimoine importants, et des DIRCOFI, en charge des entreprises de taille intermédiaire, est prépondérante. En 2010, ces directions ont réalisé 35 % des contrôles, pour 77,2 % des droits nets.
 
 <!-- tableau id=p190-t190 pages=190 -->
-Le tableau suivant présente la répartition des rectifications en fonction de l’importance de la rectification et de la direction de contrôle (montants en milliers d’euros) :
+- **Titre** : Le tableau suivant présente la répartition des rectifications en fonction de l’importance de la rectification et de la direction de contrôle (montants en milliers d’euros) :
 
 | Par tranche de rappels | Directions Départementales de Finances Publiques | Directions Départementales de Finances Publiques | DIRCOFI | DIRCOFI | Directions nationales | Directions nationales | Total | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5075,7 +5089,7 @@ Le contrôle fiscal externe est organisé depuis 2000 par inter-régions, dans l
 Les tableaux ci-après présentent les résultats par inter région.
 
 <!-- tableau id=p193-t209 pages=193 -->
-(Nombres en unités et montants en millions d'euros)
+- **Titre** : (Nombres en unités et montants en millions d'euros)
 
 | INTERRÉGION › I. Vérification de comptabilité : a. Nombre d'opérations : vérifications générales 1 dont vérifications-diagnostics arrêtées 1bis vérifications simples et ponctuelles 2 Total 3 b. Résultats : 1 Droits simples rappelés : Impôts directs : - impôt sur les sociétés (1) 4 - impôt sur le revenu (1) 5 - autres impôts 6 Taxes sur le chiffre d'affaires 7 Impôts locaux 8 Droits d'enregistrement 9 Total des droits simples 10 2 Pénalités appliquées (tous impôts) 11 II. Examen contradictoire de l'ensemble de la situation fiscale personnelle (ESFP) a. Nombre d'opérations 12 b. Résultats : 1 Droits simples rappelés 13 2 Pénalités appliquées (tous impôts) 14 | SUD OUEST › 2523 213 956 3479 34 27 13 95 31 3 203 58 159 14 6 | NORD › 3420 190 1001 4421 55 27 18 163 39 2 304 121 300 18 8 | RHÔNE-ALPES BOURGOGNE › 4663 424 847 5510 70 42 30 179 47 7 375 117 378 27 14 | SUD EST RÉUNION › 3483 337 973 4456 98 48 27 187 32 10 402 145 491 40 17 | EST › 3343 311 682 4025 57 30 25 113 31 3 259 89 167 8 4 |
 | --- | --- | --- | --- | --- | --- |
@@ -5089,7 +5103,7 @@ Les tableaux ci-après présentent les résultats par inter région.
 <!-- entete-page: 194 Les résultats du contrôle fiscal Voies et Moyens I PLF 2012 -->
 
 <!-- tableau id=p194-t122 pages=194 -->
-(Nombres en unités et montants en millions d'euros)
+- **Titre** : (Nombres en unités et montants en millions d'euros)
 
 | INTERRÉGION | CENTRE ANTILLES GUYANE | ÎLE DE FRANCE | OUEST | SUD PYRÉNÉES | BRIG. VERIF. NATIONALES |
 | --- | --- | --- | --- | --- | --- |
@@ -5122,10 +5136,8 @@ Les tableaux ci-après présentent les résultats par inter région.
 
 (1) Les chiffres indiqués sont nets pour l’impôt sur les sociétés et l’impôt sur le revenu des réductions de déficits
 
-##### 5. RÉSULTATS DU CONTRÔLE FISCAL PAR COMPÉTENCE DÉPARTEMENTALE DES DIRECTIONS DES FINANCES PUBLIQUES (DÉPARTEMENTS DE PLUS DE 1 MILLION D'HABITANTS)
-
 <!-- tableau id=p194-t505 pages=194 -->
-\5. RÉSULTATS DU CONTRÔLE FISCAL PAR COMPÉTENCE DÉPARTEMENTALE DES DIRECTIONS DES FINANCES PUBLIQUES (DÉPARTEMENTS DE PLUS DE 1 MILLION D'HABITANTS)
+- **Titre** : 5. RÉSULTATS DU CONTRÔLE FISCAL PAR COMPÉTENCE DÉPARTEMENTALE DES DIRECTIONS DES FINANCES PUBLIQUES (DÉPARTEMENTS DE PLUS DE 1 MILLION D'HABITANTS)
 
 | Département | Nombre d'opérations (V.G. et E.S.F.P) | Total des droits nets (en millions d'euros) | Total des pénalités (en millions d'euros) |
 | --- | --- | --- | --- |
@@ -5160,8 +5172,9 @@ Les tableaux ci-après présentent les résultats par inter région.
 
 ##### 1. INDICATEUR COMMUN EX DIRECTION GÉNÉRALE DES IMPÔTS / EX DIRECTION GÉNÉRALE DE LA COMPTABILITÉ PUBLIQUE DE RECOUVREMENT SUR CONTRÔLE SUR PLACE
 
-<!-- tableau id=p195-t257 pages=195 unite="(Montants en millions €)" -->
-Le tableau suivant restitue les taux de recouvrement au 31 décembre 2010 des impôts recouvrés par la DGFIP (1) au titre du contrôle sur place (droits et pénalités d’assiette).
+<!-- tableau id=p195-t257 pages=195 -->
+- **Titre** : Le tableau suivant restitue les taux de recouvrement au 31 décembre 2010 des impôts recouvrés par la DGFIP (1) au titre du contrôle sur place (droits et pénalités d’assiette).
+- **Unité** : (Montants en millions €)
 
 | Année de prise en charge | Sommes prises en charge IR, IS, TVA/autres impôts DGI | Recouvrement effectif IR, IS, TVA/autres impôts DGI | Taux commun de recouvrement (col. 3 / col. 2) x 100 |
 | --- | --- | --- | --- |
@@ -5176,7 +5189,7 @@ Le tableau suivant restitue les taux de recouvrement au 31 décembre 2010 des im
 ##### ENSEMBLE DES ÉMISSIONS EFFECTUÉES AU COURS DES ANNÉES ANTÉRIEURES (2006-2008) ÉVOLUTION 2009-2010.
 
 <!-- tableau id=p195-t460 pages=195 -->
-Impôt sur le revenu * Autres impôts d’État ** Total
+- **Titre** : Impôt sur le revenu * Autres impôts d’État ** Total
 
 |  | Situation au 31/12/09 | Situation au 31/12/10 | Situation au 31/12/09 | Situation au 31/12/10 | Situation au 31/12/09 | Situation au 31/12/10 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5233,7 +5246,7 @@ Ces impositions pour lesquelles le recouvrement est légalement suspendu s’él
 #### Situation des restes à recouvrer sur les émissions de 2006 à 2008 au 31 décembre 2010 :
 
 <!-- tableau id=p196-t347 pages=196 -->
-Impôt sur le revenu * Autres impôts d’État ** Total
+- **Titre** : Impôt sur le revenu * Autres impôts d’État ** Total
 
 |  | % articles | % montant | % articles | % montant | % articles | % montant |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5262,7 +5275,7 @@ Le poids des restes à recouvrer dans les émissions est plus important en monta
 ##### LES ÉMISSIONS EFFECTUÉES AU COURS DES ANNÉES 2009 ET 2010.
 
 <!-- tableau id=p197-t160 pages=197 -->
-♦ Les émissions de 2009 Impôt sur le revenu * Autres impôts d'État ** Total
+- **Titre** : ♦ Les émissions de 2009 Impôt sur le revenu * Autres impôts d'État ** Total
 
 |  | Situation au 31/12/09 | Situation au 31/12/10 | Situation au 31/12/09 | Situation au 31/12/10 | Situation au 31/12/09 | Situation au 31/12/10 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5298,7 +5311,7 @@ La proportion du montant des suspensions légales de poursuites représente 26,8
 <!-- entete-page: 198 Les résultats du contrôle fiscal Voies et Moyens I PLF 2012 -->
 
 <!-- tableau id=p198-t161 pages=198 -->
-♦ Les émissions de 2010 Situation au 31/12/10 Total
+- **Titre** : ♦ Les émissions de 2010 Situation au 31/12/10 Total
 
 |  | Impôt sur le revenu * | Autres impôts d'État ** | Montant | En % |
 | --- | --- | --- | --- | --- |
@@ -5319,7 +5332,7 @@ La proportion du montant des suspensions légales de poursuites représente 26,8
 | E. Taux de recouvrement effectif C1/(A-C2) (rapport entre les paiements effectifs et les prises en charge nettes des dégrèvements) [%] | 24,43 | 31,59 |  | 24,47 |
 | F. Taux de recouvrement net des prises en charge dont le recouvrement n’est pas légalement suspendu C/(A-B) [%] | 30,54 | 35,33 |  | 30,57 |
 
-* y compris les contributions sociales ** y compris les matrices 1552 (droits et amendes divers) mais hors taxe sur les locaux à usage de bureau
+- **Note** : * y compris les contributions sociales ** y compris les matrices 1552 (droits et amendes divers) mais hors taxe sur les locaux à usage de bureau
 <!-- /tableau -->
 
 Les prises en charge d’impôt sur le revenu, en 2010, ont augmenté par rapport à celles de 2009 : 1 330 M€ contre 1 032 M€, soit une hausse de 28,9 %.
@@ -5376,7 +5389,7 @@ Proportion en nombre des impositions entièrement soldées (en % des articles é
 - par catégorie d’impôt (impôt sur le revenu, autres impôts d’État).
 
 <!-- tableau id=p200-t223 pages=200 -->
-ÉMISSION
+- **Titre** : ÉMISSION
 
 | Recouvrement | 2006 | 2007 | 2008 | 2009 | 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -5401,8 +5414,9 @@ Proportion en nombre des impositions entièrement soldées (en % des articles é
 
 Les résultats en matière de mise en recouvrement des créances issues du contrôle fiscal sur place comprennent les droits simples et les pénalités. Les créances concernées sont globales (brutes), elles comprennent les créances faisant l’objet de procédures collectives (redressement ou liquidation judiciaires) et contestées. RECOUVREMENT SELON L'ANNÉE DE MISE EN RECOUVREMENT DES RAPPELS DE TAXES SUR LE CHIFFRE D'AFFAIRES FAISANT SUITE À DES VÉRIFICATIONS (DROITS SIMPLES ET PÉNALITÉS).
 
-<!-- tableau id=p201-t305 pages=201 unite="(Montants en millions €)" -->
-Le tableau suivant retrace par année le recouvrement des rappels pris en charge de 2007 à 2010.
+<!-- tableau id=p201-t305 pages=201 -->
+- **Titre** : Le tableau suivant retrace par année le recouvrement des rappels pris en charge de 2007 à 2010.
+- **Unité** : (Montants en millions €)
 
 | Année de mise en recouvre-ment | Sommes mises en recouvrement | Dégrève-ments | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2007 | Apurement a) encaissements b) admissions en non-valeurs › 2008 | Apurement a) encaissements b) admissions en non-valeurs › 2009 | Apurement a) encaissements b) admissions en non-valeurs › 2010 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif (col. 9a / col. 4) x100 | Solde non recouvré (col. 4 - col. 9a - col. 9b) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5426,7 +5440,7 @@ A la fin 2010, les sommes prises en charge au cours de cette même année sont r
 ##### RECOUVREMENT DES RAPPELS D’IS ET DE TS FAISANT SUITE À DES VÉRIFICATIONS (DROITS SIMPLES ET PÉNALITÉS).
 
 <!-- tableau id=p201-t615 pages=201 -->
-Le tableau suivant retrace le recouvrement des rappels d’IS et de TS pris en charge de 2007 à 2010.
+- **Titre** : Le tableau suivant retrace le recouvrement des rappels d’IS et de TS pris en charge de 2007 à 2010.
 
 | Année de mise en recouvre-ment | Sommes mises en recouvrement | Dégrève-ments | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2007 | Apurement a) encaissements b) admissions en non-valeurs › 2008 | Apurement a) encaissements b) admissions en non-valeurs › 2009 | Apurement a) encaissements b) admissions en non-valeurs › 2010 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif (col. 9a / col. 4) x100 | Solde non recouvré (col. 4 - col. 9a - col. 9b) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5461,7 +5475,7 @@ La commission des infractions fiscales a examiné, au cours de l'année 2010, 1 
 ##### RÉPARTITION PAR NATURE D'INFRACTIONS
 
 <!-- tableau id=p202-t365 pages=202 -->
-Suivant leur nature, les infractions ayant motivé en 2010 l'engagement de poursuites correctionnelles se répartissent comme suit :
+- **Titre** : Suivant leur nature, les infractions ayant motivé en 2010 l'engagement de poursuites correctionnelles se répartissent comme suit :
 
 | Nature des infractions | Nombre | Pourcentage |
 | --- | --- | --- |
@@ -5474,8 +5488,9 @@ Suivant leur nature, les infractions ayant motivé en 2010 l'engagement de pours
 
 ##### RÉPARTITION PAR CATÉGORIE SOCIOPROFESSIONNELLE
 
-<!-- tableau id=p202-t524 pages=202 unite="(Montants en millions €)" -->
-Les 981 plaintes autorisées par la commission des infractions fiscales en 2010 sont réparties de la manière suivante :
+<!-- tableau id=p202-t524 pages=202 -->
+- **Titre** : Les 981 plaintes autorisées par la commission des infractions fiscales en 2010 sont réparties de la manière suivante :
+- **Unité** : (Montants en millions €)
 
 | Catégorie socioprofessionnelle | Nombre de plaintes | Pourcentage | Droits fraudés › Montants | Droits fraudés › Montants moyens |
 | --- | --- | --- | --- | --- |
@@ -5497,7 +5512,7 @@ Les 981 plaintes autorisées par la commission des infractions fiscales en 2010 
 ##### 2. DÉCISIONS DE JUSTICE RENDUES DEPUIS 2002
 
 <!-- tableau id=p203-t174 pages=203 -->
-La répartition des décisions de justice est présentée dans le tableau ci-dessous :
+- **Titre** : La répartition des décisions de justice est présentée dans le tableau ci-dessous :
 
 | Nature des décisions | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5525,7 +5540,7 @@ La répartition des décisions de justice est présentée dans le tableau ci-des
 Le nombre de plaintes pour escroquerie fiscale déposées depuis 2005 et le total des montants des droits en jeu sont présentés dans le tableau ci-dessous :
 
 <!-- tableau id=p204-t261 pages=204 -->
-Montants en millions €
+- **Titre** : Montants en millions €
 
 |  | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 |
 | --- | --- | --- | --- | --- | --- | --- |

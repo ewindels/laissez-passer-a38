@@ -165,7 +165,7 @@ Aux termes des dispositions de l’article 1 H de la loi organique du 1er août 
 <!-- entete-page: - 8 - -->
 
 <!-- tableau id=p008-t138 pages=8 -->
-Article liminaire du projet de loi de finances pour 2026 à l’issue du rejet de la première partie par l’Assemblée nationale
+- **Titre** : Article liminaire du projet de loi de finances pour 2026 à l’issue du rejet de la première partie par l’Assemblée nationale
 
 | En % du PIB sauf mention contraire › Loi de finances initiale pour 2025 | 2024 › Loi de finances initiale pour 2025 | 2025 › Loi de finances initiale pour 2025 | 2026 › Loi de finances initiale pour 2025 | 2026 › LPFP 2023-2027 |
 | --- | --- | --- | --- | --- |
@@ -413,7 +413,7 @@ Pour autant, le revenu fiscal de référence retenu par l’article 224 du CGI d
 Revenus exclus du calcul du revenu fiscal de référence pour le calcul de la CDHR
 
 <!-- tableau id=p018-t248 pages=18 -->
-(II de l’article 224 du code général des impôts)
+- **Titre** : (II de l’article 224 du code général des impôts)
 
 |  |
 | --- |
@@ -454,9 +454,9 @@ Revenus exclus du calcul du revenu fiscal de référence pour le calcul de la CD
 | Article 44 terdecies à 44 septdecies du CGI |
 | › 9 de l’article 393 du CGI |
 | Article 150-0 B ter du CGI |
-<!-- /tableau -->
 
-Source : commission des finances d’après l’article 224 du CGI
+- **Source** : commission des finances d’après l’article 224 du CGI
+<!-- /tableau -->
 
 Au total, ce revenu de référence « retraité », tel que défini au II de l’article 224 du CGI pour le calcul de la CDHR, est donc plus restreint que celui retenu pour la contribution exceptionnelle sur les hauts revenus. Pour cette raison, tous les redevables de la CEHR ne sont pas forcément soumis à la CDHR.
 
@@ -526,7 +526,7 @@ Réduction d’impôt et crédits d’impôt permettant de majorer l’impôt su
 effectivement acquitté au sens 2° du III de l’article 224 du CGI
 
 <!-- tableau id=p022-t282 pages=22-23 -->
-et d’ainsi minorer la CDHR acquittée
+- **Titre** : et d’ainsi minorer la CDHR acquittée
 
 | Dispositif | Référence |
 | --- | --- |
@@ -569,7 +569,7 @@ En second lieu, le II de l’article 224 du CGI prévoit une majoration du monta
 Réductions d’impôt et crédits d’impôt permettant de majorer l’impôt sur le revenu effectivement acquitté au sens 2° du III de l’article 224 du CGI
 
 <!-- tableau id=p024-t145 pages=24-25 -->
-dans l’objectif de préserver les « espérances légitimes » des particuliers
+- **Titre** : dans l’objectif de préserver les « espérances légitimes » des particuliers
 
 | Dispositifs exclus pendant toute la durée d’application de la contribution | Dispositifs exclus pendant toute la durée d’application de la contribution |
 | --- | --- |
@@ -879,7 +879,7 @@ De même, s’agissant de l’impôt sur la fortune immobilière (IFI), l’arti
 Tableau non exhaustif des régimes dérogatoires faisant intervenir la notion de
 
 <!-- tableau id=p040-t132 pages=40 -->
-holding animatrice
+- **Titre** : holding animatrice
 
 | Imposition | Régime dérogatoire faisant intervenir la notion de holding animatrice |
 | --- | --- |
@@ -887,9 +887,9 @@ holding animatrice
 | › Droits de mutation à titre onéreux | - abattement de 500 000 euros applicables aux rachats en pleine propriété d’entreprises par leurs salariés et les membres du cercle familial proche du cédant qui s’engagent à poursuivre leur activité professionnelle dans l’entreprise pendant cinq ans (art. 732 ter du CGI). |
 | › Droits de mutation à titre gratuit | - abattement de 75 % sur les transmissions par donation ou succession de titres de société ayant fait l’objet d’un engagement Dutreil (art. 787 B du CGI) ; - paiement différé et fractionné des droits de donation ou succession dus sur les entreprises (CGI, annexe III, art. 397 A et art. 404 GA à GD). |
 | › Impôt sur la fortune immobilière | - exonération des actifs professionnels (art. 966 du CGI). |
-<!-- /tableau -->
 
-Source : commission des finances d’après le code général des impôts
+- **Source** : commission des finances d’après le code général des impôts
+<!-- /tableau -->
 
 ## 3. Sous le régime de l’impôt sur les sociétés, les holdings bénéficient d’avantages fiscaux non négligeables
 
@@ -921,17 +921,18 @@ Au total, ce n’est que lorsque la holding ne bénéficie pas, sur les titres q
 
 Tableau comparatif d’application de l’impôt sur le revenu à un actionnaire personne physique, et des régimes « mère-fille » et de l’intégration fiscale à une
 
-<!-- tableau id=p042-t298 pages=42 unite="(en euros)" -->
-société-mère
+<!-- tableau id=p042-t298 pages=42 -->
+- **Titre** : société-mère
+- **Unité** : (en euros)
 
 | Personne physique actionnaire | Personne physique actionnaire | Application du régime « mère-fille » | Application du régime « mère-fille » | Application du régime de l’intégration fiscale | Application du régime de l’intégration fiscale |
 | --- | --- | --- | --- | --- | --- |
 | Dividendes distribués à l’actionnaire | 750 000 | Dividendes distribués à la société mère | 750 000 | Dividendes distribués à la société mère | 750 000 |
 | Prélèvement forfaitaire unique (taux de 30 %) | 225 000 | Impôt sur les sociétés dû (taux de 25 %) sur la quote-part pour frais et charges de 5 % | 9 380 | Impôt sur les sociétés dû (taux de 25 %) sur la quote-part pour frais et charges de 1 % | 1 880 |
 | Revenu de l’actionnaire | 525 000 | Bénéfice de la société mère | 740 063 | Bénéfice de la société mère | 748 130 |
-<!-- /tableau -->
 
-Source : commission des finances d’après le code général des impôts
+- **Source** : commission des finances d’après le code général des impôts
+<!-- /tableau -->
 
 À titre surérogatoire, un régime favorable est aussi appliqué aux plus-values générées lors de la cession par une société mère des titres de ses filiales, dont elle détient au moins 5 % du capital, détenus depuis plus de deux ans : la niche dite « Copé »1. Codifié au a quinquies du I de l’article 219 du CGI, ce dispositif prévoit une exonération complète d’impôt sur les sociétés portant sur les plus-values provenant de participations détenues à long terme2. Comme pour le régime mère fille, une QPFC demeure imposable à l’IS, fixée à 12 % du montant brut1 (ce qui a pour effet de ne plus prendre en compte les éventuelles moins-values de cession dans le calcul de l’assiette imposable).
 
@@ -2298,7 +2299,7 @@ Pour limiter les effets de seuil, le dispositif prévoit enfin deux mécanismes 
 Exemple d’application du mécanisme de lissage de l’effet de seuil à un milliard
 
 <!-- tableau id=p114-t132 pages=114 -->
-d’euros de chiffre d’affaires au titre de l’exercice 2025
+- **Titre** : d’euros de chiffre d’affaires au titre de l’exercice 2025
 
 | Entreprise λ | Entreprise λ | Entreprise λ | Entreprise λ |
 | --- | --- | --- | --- |
@@ -2619,8 +2620,9 @@ Les dépenses fiscales portent surtout sur l’impôt sur le revenu (41,3 Md€)
 
 Si les dépenses fiscales sont très nombreuses, la plupart ont un coût négligeable, et 50 % du coût est concentré dans 15 dépenses fiscales.
 
-<!-- tableau id=p129-t303 pages=129 unite="(en millions d’euros)" -->
-Les neuf dépenses fiscales d’un coût supérieur à 2 milliards d’euros
+<!-- tableau id=p129-t303 pages=129 -->
+- **Titre** : Les neuf dépenses fiscales d’un coût supérieur à 2 milliards d’euros
+- **Unité** : (en millions d’euros)
 
 | Numéro | Mesure | Chiffrage pour 2026 |
 | --- | --- | --- |
@@ -2633,9 +2635,9 @@ Les neuf dépenses fiscales d’un coût supérieur à 2 milliards d’euros
 | 730221 | Taux de 10 % pour la restauration commerciale (consommation sur place et vente à emporter en vue d’une consommation immédiate) | 2 275 |
 | 120146 | Exonération de l’impôt sur le revenu, sous certaines conditions et limites, des rémunérations versées à raison des heures supplémentaires et complémentaires réalisées à compter du 1er janvier 2019 | 2 250 |
 | 110201 | Réduction d’impôt au titre des dons | 2 204 |
-<!-- /tableau -->
 
-Source : « Voies et moyens », tome 2
+- **Source** : « Voies et moyens », tome 2
+<!-- /tableau -->
 
 <!-- p. 130 -->
 <!-- entete-page: - 130 - -->
@@ -2659,8 +2661,9 @@ En revanche, le projet de loi de finances supprime douze dépenses fiscales pour
 <!-- p. 131 -->
 <!-- entete-page: - 131 - -->
 
-<!-- tableau id=p131-t131 pages=131 unite="(en millions d’euros)" -->
-Suppression de dépenses fiscales proposées
+<!-- tableau id=p131-t131 pages=131 -->
+- **Titre** : Suppression de dépenses fiscales proposées
+- **Unité** : (en millions d’euros)
 
 | Impôt | Numéro | Libellé | Chiffrage 2026 |
 | --- | --- | --- | --- |
@@ -2691,7 +2694,7 @@ Enfin, le projet de loi de finances propose, à travers différents articles, de
 Principales diminutions de dépenses fiscales proposées
 
 <!-- tableau id=p132-t131 pages=132 -->
-(augmentation des recettes fiscales en millions d’euros)
+- **Titre** : (augmentation des recettes fiscales en millions d’euros)
 
 | Impôt | Numéro | Libellé | Chiffrage 2026 |
 | --- | --- | --- | --- |
@@ -2892,8 +2895,9 @@ Concernant la Légion d’honneur, seules les distinctions attribuées à titre 
 
 Pour la Légion d’honneur comme pour la médaille militaire, les traitements attachés, d’un caractère symbolique, représentent des montants annuels modiques.
 
-<!-- tableau id=p140-t438 pages=140 unite="(en euros)" -->
-Traitements annuels attachés à la Légion d’honneur et à la médaille militaire
+<!-- tableau id=p140-t438 pages=140 -->
+- **Titre** : Traitements annuels attachés à la Légion d’honneur et à la médaille militaire
+- **Unité** : (en euros)
 
 |  | Distinction | Traitement annuel associé |
 | --- | --- | --- |
@@ -2905,9 +2909,9 @@ Traitements annuels attachés à la Légion d’honneur et à la médaille milit
 | › Grand-Croix |  | 36,59 |
 |  | Médaille militaire |  |
 | Médaille militaire |  | 4,57 |
-<!-- /tableau -->
 
-Source : commission des finances, d’après le Service des Retraites de l’État
+- **Source** : commission des finances, d’après le Service des Retraites de l’État
+<!-- /tableau -->
 
 [^1]: 1 BOI-RSA-CHAMP-20-50-40. 2 Articles R. 77 et R. 78 du code de la Légion d’honneur, de la Médaille militaire et de l’ordre national du Mérite. 3 Article R. 150 du même code.
 
@@ -3184,29 +3188,31 @@ En conséquence, la suppression de la réduction d’impôt pour frais de scolar
 
 Évolution du coût de la réduction d’impôt pour frais de scolarité
 
-<!-- tableau id=p153-t159 pages=153 unite="(en millions d’euros)" -->
-dans l’enseignement secondaire
+<!-- tableau id=p153-t159 pages=153 -->
+- **Titre** : dans l’enseignement secondaire
+- **Unité** : (en millions d’euros)
 
 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- |
 | 222 | 218 | 221 | 229 |
-<!-- /tableau -->
 
-Source : commission des finances d’après les documents budgétaires
+- **Source** : commission des finances d’après les documents budgétaires
+<!-- /tableau -->
 
 c) Dans le supérieur, d’autres dispositifs fiscaux et budgétaires sont plus adaptés, pour des montants sans commune mesure avec celui de la réduction d’impôt
 
 D’après les documents budgétaires, la réduction d’impôt pour frais de scolarité dans l’enseignement supérieur a bénéficié à 1,517 million de ménages en 2024, pour un coût de 217 millions d’euros.
 
-<!-- tableau id=p153-t418 pages=153 unite="(en millions d’euros)" -->
-Évolution du coût de la réduction d’impôt dans l’enseignement supérieur
+<!-- tableau id=p153-t418 pages=153 -->
+- **Titre** : Évolution du coût de la réduction d’impôt dans l’enseignement supérieur
+- **Unité** : (en millions d’euros)
 
 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- |
 | 213 | 216 | 217 | 225 |
-<!-- /tableau -->
 
-Source : commission des finances d’après les documents budgétaires
+- **Source** : commission des finances d’après les documents budgétaires
+<!-- /tableau -->
 
 À titre de comparaison, le montant global des bourses sur critères sociaux dans l’enseignement supérieur inscrit au présent PLF est de 2,32 milliards d’euros. Pour l’année scolaire 2023-2024, dernière année où les données sont publiées, 679 044 étudiants ont bénéficié d’une bourse sur critères sociaux. Les bourses sur critères sociaux représentent donc un montant dix fois plus élevé que la réduction d’impôt.
 
@@ -3224,7 +3230,7 @@ Comparaison du coût des différents dispositifs de soutien
 à la scolarisation dans l’enseignement supérieur en 2024
 
 <!-- tableau id=p154-t222 pages=154 -->
-(en millions d’euros et en ménages ou personnes bénéficiaires)
+- **Titre** : (en millions d’euros et en ménages ou personnes bénéficiaires)
 
 |  | Réduction d’impôt pour frais de scolarité | Exonération d’impôt sur le revenu des salaires perçus par les jeunes au titre d’une activité exercée pendant leurs études secondaires ou supérieures ou leurs congés scolaires ou universitaires | Bourses sur critères sociaux | Exonération de CVEC pour les étudiants boursiers sur critères sociaux |
 | --- | --- | --- | --- | --- |
@@ -3389,8 +3395,9 @@ Recodifiés depuis 2021 à l’article L. 312-79 du code des impositions sur les
 
 Tarifs particuliers d’accise applicables à certains produits énergétiques
 
-<!-- tableau id=p161-t147 pages=161 unite="(en euros par mégawattheure)" -->
-utilisés comme carburant pour le transport
+<!-- tableau id=p161-t147 pages=161 -->
+- **Titre** : utilisés comme carburant pour le transport
+- **Unité** : (en euros par mégawattheure)
 
 | Produit | 2023 | 2024 et 2025 (jusqu’au 31 juillet) | À compter du 1er août 2025 |
 | --- | --- | --- | --- |
@@ -3399,9 +3406,9 @@ utilisés comme carburant pour le transport
 | Essence d’aviation | 75,701 | Supprimé (application du tarif normal) |  |
 | Essence SP95-E10 | 74,576 |  | 75,937 |
 | Superéthanol E85 | 17,894 |  |  |
-<!-- /tableau -->
 
-Source : commission des finances, d’après le code des impositions sur les biens et services et le guide 2025 sur la fiscalité des énergies du ministère de l’économie, des finances et de la souveraineté industrielle et numérique
+- **Source** : commission des finances, d’après le code des impositions sur les biens et services et le guide 2025 sur la fiscalité des énergies du ministère de l’économie, des finances et de la souveraineté industrielle et numérique
+<!-- /tableau -->
 
 En comparaison, les tarifs normaux des produits énergétiques utilisés comme carburant pour le transport1 s’élèvent, à compter du 1er août 20252 :
 
@@ -3450,8 +3457,9 @@ En conséquence, le 2° du II procède à l’abrogation de l’article L. 312-8
 
 énergétiques utilisés comme carburant pour le transport,
 
-<!-- tableau id=p162-t592 pages=162 unite="(en euros par mégawattheure)" -->
-selon le dispositif proposé
+<!-- tableau id=p162-t592 pages=162 -->
+- **Titre** : selon le dispositif proposé
+- **Unité** : (en euros par mégawattheure)
 
 | Produit | 2024 et 2025 (jusqu’au 31 juillet) |  | 2025 (du 1er août au 31 décembre) | 2026 | 2027 | 2028 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3459,11 +3467,10 @@ selon le dispositif proposé
 | Gazole B100 | 12,905 |  |  |  | 60,75 |  |
 | Essence SP95-E10 |  | 74,576 | 75,937 |  |  |  |
 | Superéthanol E85 | 17,894 |  |  | 34,705 | 51,515 | 68,326 |
+
+- **Lecture** : les modifications opérées par le présent article sont représentées en gras.
+- **Source** : commission des finances, d’après le code des impositions sur les biens et services, le guide 2025 sur la fiscalité des énergies du ministère de l’économie, des finances et de la souveraineté industrielle et numérique et l’article 5 du projet de loi de finances pour 2026
 <!-- /tableau -->
-
-Note de lecture : les modifications opérées par le présent article sont représentées en gras.
-
-Source : commission des finances, d’après le code des impositions sur les biens et services, le guide 2025 sur la fiscalité des énergies du ministère de l’économie, des finances et de la souveraineté industrielle et numérique et l’article 5 du projet de loi de finances pour 2026
 
 <!-- p. 163 -->
 <!-- entete-page: - 163 - -->
@@ -3601,7 +3608,7 @@ Fonction du nombre d’essieux du véhicule, de sa masse en charge maximale tech
 Détermination du tarif de la taxe à l’essieu prévue à l’article L. 421-146
 
 <!-- tableau id=p169-t132 pages=169 -->
-du code des impositions sur les biens et services
+- **Titre** : du code des impositions sur les biens et services
 
 | Type de véhicule | Nombre d’essieux | Masse en charge maximale techniquement admissible (en tonnes) | Tarif annuel en présence d’un système de suspension pneumatique (en euros) | Tarif annuel en l’absence d’un système de suspension pneumatique (en euros) |
 | --- | --- | --- | --- | --- |
@@ -3618,9 +3625,9 @@ du code des impositions sur les biens et services
 | + | 3 et plus | Supérieure ou égale à 12 et inférieure à 38 | 372 | 516 |
 |  |  | Supérieure ou égale à 38 | 516 | 700 |
 | Remorque de la catégorie O4 | - | Supérieure ou égale à 16 | 120 | 120 |
-<!-- /tableau -->
 
-Source : code des impositions sur les biens et services
+- **Source** : code des impositions sur les biens et services
+<!-- /tableau -->
 
 Plusieurs types de véhicules en sont exonérés, tels que les camping-cars, les caravanes, les ambulances ou encore les véhicules affectés à l’entretien des voies de circulation, aux activités des centres équestres, au transport des marchandises intérieurs aux enceintes des chantiers ou des entreprises, aux transports des marchandises des cirques, des jeux, manèges forains et autres marchandises utilisées dans les fêtes foraines, aux besoins de la défense nationale, de la protection civile, des services de lutte contre les incendies et des autres services d’urgence, des forces de police, de gendarmerie et de la douane.
 
@@ -3838,9 +3845,9 @@ b) L’abattement bénéficie principalement aux ménages les plus aisés, sans 
 | Neuvième décile (entre 41 603 et 56 223 euros de RFR) | 881,35 | 18,35 % | 584 |
 | Dixième décile (au-delà de 56 223 euros de RFR) | 1 450,48 | 30,20 % | 961 |
 | Total | 4 803 | 100 % | 319 |
-<!-- /tableau -->
 
-Source : commission des finances d’après les annexes au projet de loi de finances pour 2026
+- **Source** : commission des finances d’après les annexes au projet de loi de finances pour 2026
+<!-- /tableau -->
 
 B. L’ABATTEMENT SPÉCIFIQUE EN FAVEUR DE CERTAINES PERSONNES ÂGÉES ET INVALIDES : UN AVANTAGE FISCAL DÉGRESSIF ET CIBLÉ
 
@@ -3863,16 +3870,17 @@ S’agissant des invalides, sont éligibles à l’abattement les personnes remp
 <!-- p. 181 -->
 <!-- entete-page: - 181 - -->
 
-<!-- tableau id=p181-t137 pages=181 unite="(en euros)" -->
-Barème de l’abattement spécifique pour les personnes âgées ou invalides
+<!-- tableau id=p181-t137 pages=181 -->
+- **Titre** : Barème de l’abattement spécifique pour les personnes âgées ou invalides
+- **Unité** : (en euros)
 
 |  | Revenu net global inférieur à 17 510 euros | Revenu net global compris entre 17 510 euros et 28 170 euros | Revenu net global supérieur à 28 170 euros |
 | --- | --- | --- | --- |
 | Le contribuable ou un seul des membres du couple soumis à imposition commune est âgé de plus de 65 ans ou invalide | 2 796 euros | 1 398 euros | Pas d’avantage |
 | › Les deux membres du couple soumis à imposition commune remplissent les conditions d’âge ou d’invalidité | 5 592 euros | 2 796 euros | Pas d’avantage |
-<!-- /tableau -->
 
-Source : commission des finances d’après l’article 157 bis du code général des impôts
+- **Source** : commission des finances d’après l’article 157 bis du code général des impôts
+<!-- /tableau -->
 
 II. LE DISPOSITIF PROPOSÉ : UNE FORFAITISATION DE L’ABATTEMENT SUR LES PENSIONS DE RETRAITE ACCOMPAGNÉE D’UNE SUPPRESSION DE L’ABATTEMENT SPÉCIFIQUE POUR LES PERSONNES DE PLUS DE 65 ANS
 
@@ -3984,7 +3992,7 @@ Impact du dispositif de l’article 6 avec différents scenarii d’un abaisseme
 plafond de l’abattement proportionnel de 10 % sur les pensions et retraites
 
 <!-- tableau id=p186-t252 pages=186-187 -->
-(en milliers de foyers fiscaux, en euros et en millions d’euros)
+- **Titre** : (en milliers de foyers fiscaux, en euros et en millions d’euros)
 
 | Tranche de revenu fiscal de référence | Nombre de foyers fiscaux | Abaissement du plafond à 2 000 euros › Nombre de foyers fiscaux affectés | Abaissement du plafond à 2 000 euros › Contribution supplémentaire à l’impôt sur le revenu | Abaissement du plafond à 2 500 euros › Nombre de foyers fiscaux affectés | Abaissement du plafond à 2 500 euros › Contribution supplémentaire à l’impôt sur le revenu |
 | --- | --- | --- | --- | --- | --- |
@@ -4018,8 +4026,9 @@ Source : commission des finances d’après les données transmises par la direc
 
 D’autre part, l’effort demandé serait clair et concentré sur les plus hauts revenus : ainsi, avec un abaissement du plafond à 2 500 euros, 58 % de la contribution supplémentaire pèserait sur les deux derniers déciles, 53 % si le plafond était à 2 000 euros. L’abaissement du plafond préserve les retraités les plus modestes, dont le gain fiscal moyen est largement inférieur aux plafonds proposés. De fait, les retraités célibataires dont le revenu est uniquement composé de pensions de retraite ne seraient pas affectés par un abaissement du plafond à 2 500 euros avec des pensions inférieures à 20 000 euros par an.
 
-<!-- tableau id=p187-t481 pages=187 unite="(en euros)" -->
-Simulation des conséquences fiscales d’un abaissement du plafond de l’abattement pour un retraité uniquement titulaire d’une pension de retraite
+<!-- tableau id=p187-t481 pages=187 -->
+- **Titre** : Simulation des conséquences fiscales d’un abaissement du plafond de l’abattement pour un retraité uniquement titulaire d’une pension de retraite
+- **Unité** : (en euros)
 
 | Montant de pension | Montant d’impôt sur le revenu avant réforme (plafond à 4 399 euros) | Montant d’impôt sur le revenu après abaissement du plafond à 2 500 euros | Montant d’impôt sur le revenu après abaissement du plafond à 2 000 euros |
 | --- | --- | --- | --- |
@@ -4029,9 +4038,9 @@ Simulation des conséquences fiscales d’un abaissement du plafond de l’abatt
 | ››› 40 000 euros | 3 965 euros | 4 415 euros (+ 450 euros) | 4 565 euros (+ 600 euros) |
 | ›››› 50 000 euros | 6 846 euros | 7 415 euros (+ 569 euros) | 7 565 euros (+ 719 euros) |
 | ››› 100 000 euros | 23 141 euros | 23 920 euros (+ 779 euros) | 24 125 euros (+ 984 euros) |
-<!-- /tableau -->
 
-Source : commission des finances d’après les données transmises pas la direction de la législation fiscale
+- **Source** : commission des finances d’après les données transmises pas la direction de la législation fiscale
+<!-- /tableau -->
 
 <!-- p. 188 -->
 <!-- entete-page: - 188 - -->
@@ -4443,7 +4452,7 @@ Le 4° du A du I précise que le taux de réduction d’impôt appliqué à l’
 Évolution des taux proposés de la réduction d’impôt définie
 
 <!-- tableau id=p206-t132 pages=206-208 -->
-à l’article 199 undecies B du CGI
+- **Titre** : à l’article 199 undecies B du CGI
 
 | Territoire concerné | Type d’investissement | Location ou non de l’investissement | Taux actuel | Taux proposé |
 | --- | --- | --- | --- | --- |
@@ -4619,8 +4628,9 @@ B. DES TERRITOIRES ULTRAMARINS SOUMIS À DES CRISES RÉPÉTÉES, RENDANT TRÈS D
 
 Le régime des aides fiscales à l’investissement en outre-mer a pourtant vocation à pallier les surcoûts que subissent les entreprises souhaitant investir dans les territoires ultramarins. Le coût de la vie est en effet significativement plus élevé dans ces territoires, en raison tant de l’insularité entrainant des coûts de transport élevés, que de la position dominante sur le marché dont bénéficient certaines entreprises. Ainsi, selon l’INSEE1, les prix sont plus hauts de 15,8 % en Guadeloupe par rapport à l’hexagone, de 13,8 % en Martinique, de 13,7 % en Guyane et de 10,3 % à Mayotte.
 
-<!-- tableau id=p215-t404 pages=215 unite="(en %)" -->
-Écarts de prix entre les DROM et la France métropolitaine en 2010, 2015 et 2022
+<!-- tableau id=p215-t404 pages=215 -->
+- **Titre** : Écarts de prix entre les DROM et la France métropolitaine en 2010, 2015 et 2022
+- **Unité** : (en %)
 
 | Ecart de prix (en %) | 2010 | 2015 | 2022 |
 | --- | --- | --- | --- |
@@ -5073,17 +5083,16 @@ Le montant de la réduction d’impôt n’est pas pris en compte dans le calcul
 Impact budgétaire et nombre de bénéficiaires de la réduction d’impôt
 
 <!-- tableau id=p236-t355 pages=236 -->
-au titre des dons aux organismes d’intérêt général
+- **Titre** : au titre des dons aux organismes d’intérêt général
 
 | Année budgétaire (année de versement) | 2017 (2016) | 2018 (2017) | 2019 (2018) | 2020 (2019) | 2021 (2020) | 2022 (2021) | 2023 (2022) | 2024 (2023) | 2025* (2024) | 2026* (2025) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant de la dépense (en millions d’euros) | 1 400 | 1 518 | 1 455 | 1 536 | 1 620 | 1 725 | 1 880 | 1 990 | 2 204 | 2 204 |
 | Nombre de ménages bénéficiaires | 5 562 559 | 5 466 211 | 5 233 055 | 4 993 058 | 5 166 156 | 5 369 249 | 5 536 992 | 5 621 930 | n. c. | n.c |
+
+- **Note** : montants prévisionnels pour les années marquées par *.
+- **Source** : commission des finances du Sénat, à partir des documents budgétaires
 <!-- /tableau -->
-
-Note : montants prévisionnels pour les années marquées par *.
-
-Source : commission des finances du Sénat, à partir des documents budgétaires
 
 Entre 2019 et 2025, le coût de la réduction d’impôt croîtrait de plus de moitié (+ 51,5 %) en valeur.
 
@@ -5116,7 +5125,7 @@ Dans sa version actuellement en vigueur, le 1 ter de l’article 200 du code gé
 Troisièmement, le plafond dans la limite duquel s’applique la réduction d’impôt dite « Coluche » a été revalorisé. L’article 7 de la loi de finances pour 20022 avait relevé le montant du plafond à 400 euros, d’une part, et avait précisé la règle d’actualisation de ce plafond, d’autre part. Ainsi, jusqu’à la loi de finances pour 2025, le second alinéa du 1 ter de l’article 200 du code général des impôts disposait que ce plafond était relevé « chaque année dans la même proportion que la limite supérieure de la première tranche du barème de l’impôt sur le revenu de l’année précédant celle des versements », le montant obtenu étant arrondi, si besoin, à l’euro supérieur3. Alors que plusieurs lois de finances successives, adoptées initialement dans le contexte de la pandémie de Covid-19, ont successivement prolongé l’application du plafond dérogatoire de 1 000 euros4 instauré pour l’année 2020 jusqu’à 20265, la loi de finances pour 20256 en a pérennisé le principe, tout en supprimant le mécanisme d’indexation annuelle.
 
 <!-- tableau id=p238-t436 pages=238 -->
-Évolution du plafond spécifique au dispositif dit « Coluche »
+- **Titre** : Évolution du plafond spécifique au dispositif dit « Coluche »
 
 | Année | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5127,9 +5136,9 @@ Troisièmement, le plafond dans la limite duquel s’applique la réduction d’
 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 à 2025 (plafond dérogatoire) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 521 | 521 | 526 | 529 | 530 | 531 | 537 | 546 | 1 000 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, à partir des documents budgétaires et Légifrance
+- **Source** : commission des finances du Sénat, à partir des documents budgétaires et Légifrance
+<!-- /tableau -->
 
 [^1]: 1 En application du 3 de l’article 200 du code général des impôts, les dons et cotisations versés pour le financement de certaines campagnes électorales ou de partis et groupements politiques ouvrent également droit à la réduction d’impôt de 66 %. Ces versements sont soumis à un plafond spécifique de 15 000 euros par an et par foyer fiscal et demeurent, comme les autres dons éligibles, compris dans la limite globale de 20 % du revenu imposable. 2 Loi n° 2001-1275 du 28 décembre 2001 de finances pour 2002. 3 Certaines lois ont, de manière ponctuelle, dérogée à cette règle d’indexation. Par exemple, la loi n° 2014-1654 du 29 décembre 2014 de finances pour 2015. 4 Le plafond « normal » étant temporairement inapplicable, bien que continuant à être indexé chaque année. 5 De la loi n° 2020-473 du 25 avril 2020 de finances rectificative pour 2020 jusqu’à la loi n° 2025-127 du 14 février 2025 de finances pour 2025. 6 Loi n° 2025-127 du 14 février 2025 de finances pour 2025.
 
@@ -5449,7 +5458,7 @@ Concrètement, l’exploitant ampute son revenu imposable en plaçant une somme 
 Les montants déductibles du revenu imposable sont plafonnés mais ont fait l’objet d’une revalorisation exceptionnelle en loi de finances pour 20241 qui s’est traduite, à l’article 73 du code général des impôts, par l’application, depuis le 1er janvier 2024, des plafonds de déduction2 pour épargne de précaution (DEP) suivants pour chacune des cinq tranches concernées (ces montants sont réactualisés chaque année en fonction de l’indice des prix3, la dernière réactualisation a eu lieu en 20254).
 
 <!-- tableau id=p255-t333 pages=255 -->
-Plafond des sommes déductibles de DEP en fonction du bénéfice agricole
+- **Titre** : Plafond des sommes déductibles de DEP en fonction du bénéfice agricole
 
 | Bénéfice agricole | Plafond de déduction |
 | --- | --- |
@@ -5458,9 +5467,9 @@ Plafond des sommes déductibles de DEP en fonction du bénéfice agricole
 | ›› De 61 092 à 91 638 euros | 41 421 euros avec majoration de 20 % du bénéfice excédant 61 092 euros (soit un maximum de 47 530 euros) |
 | › De 91 639 à 122 183 euros | 47 529 euros avec majoration de 10 % du bénéfice excédant 91 639 euros (soit un maximum de 50 584 euros) |
 | › Bénéfice supérieur ou égal à 122 184 euros | 50 585 euros |
-<!-- /tableau -->
 
-Source : Commission des finances du Sénat d’après l’article 73 du code général des impôts
+- **Source** : Commission des finances du Sénat d’après l’article 73 du code général des impôts
+<!-- /tableau -->
 
 De surcroit, cette déduction est pratiquée après application de différents abattements fiscaux applicables dans certains territoires au régime fiscal particulier :
 
@@ -5882,7 +5891,7 @@ Toutefois, l’absence d’adoption de la loi de finances au 1er janvier a rendu
 Trajectoire d’évolution du taux effectif d’imposition
 
 <!-- tableau id=p274-t132 pages=274 -->
-des entreprises redevables de la CVAE
+- **Titre** : des entreprises redevables de la CVAE
 
 | Chiffre d’affaires | Taux d’imposition en 2024 | Taux d’imposition* en 2025 | Taux d’imposition en 2026 et 2027 | Taux d’imposition en 2028 | Taux d’imposition en 2029 |
 | --- | --- | --- | --- | --- | --- |
@@ -5892,10 +5901,9 @@ des entreprises redevables de la CVAE
 | ››› 10 000 000 € < CA ≤ 50 000 000 € | Taux progressif allant de 0,26 % à 0,28 % | Taux progressif allant de 0,175 % à 0,19 % | Taux progressif allant de 0,26 % à 0,28 % | Taux progressif allant de 0,175 % à 0,19 % | Taux progressif allant de 0,087 % à 0,09 % |
 | ›››› CA > 50 000 000 € | 0,28 % | 0,19 % | 0,28 % | 0,19 % | 0,09 % |
 
-* Auquel s’ajoute une contribution complémentaire à la CVAE de 47,4 %.
+- **Note** : * Auquel s’ajoute une contribution complémentaire à la CVAE de 47,4 %.
+- **Source** : commission des finances du Sénat
 <!-- /tableau -->
-
-Source : commission des finances du Sénat
 
 ## II. LE DISPOSITIF PROPOSÉ : UNE REPRISE DÈS 2026 DE LA TRAJECTOIRE DE BAISSE DE LA CVAE JUSQU’À SA SUPPRESSION DÉFINITIVE EN 2028
 
@@ -6199,7 +6207,7 @@ Tableau de synthèse des différents dispositifs fiscaux en vigueur dans les QPV
 les ZFU-TE
 
 <!-- tableau id=p287-t151 pages=287 -->
-(coût en millions d’euros)
+- **Titre** : (coût en millions d’euros)
 
 | Régime et nombre de zones couvertes | Articles du CGI | Impôts | Durée › Taux plein | Durée › Dégressif | Coût pour l’État en 2023 | Fin du fait générateur | Fin de l’incidence budgétaire pour l’État |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6209,11 +6217,10 @@ les ZFU-TE
 | › | 1586 nonies, III | CVAE | 5 ans | 3 ans (60 %, 40 %, 20 %) | 1 | 2024 | 2030 |
 | › | 1388 bis | TFPB | 1 an | 6 ans (30 %) | 121 | 2030 | 2031 |
 | ›› 100 ZFU-TE | 44 octies A | IR/IS | 5 ans | 3 ans (60 %, 40 %, 20 %) | 120 | 2025 | 2033 |
+
+- **Note** : TFPB : taxe foncière sur les propriétés bâties; CFE : cotisation foncière des entreprises; CVAE : cotisation sur la valeur ajoutée des entreprises ; IR : impôt sur le revenu ; IS : impôt sur les sociétés; NC : non chiffrable.
+- **Source** : commission des finances, évaluations préalables du PLF pour 2026
 <!-- /tableau -->
-
-Note : TFPB : taxe foncière sur les propriétés bâties; CFE : cotisation foncière des entreprises; CVAE : cotisation sur la valeur ajoutée des entreprises ; IR : impôt sur le revenu ; IS : impôt sur les sociétés; NC : non chiffrable.
-
-Source : commission des finances, évaluations préalables du PLF pour 2026
 
 ## II. LE DISPOSITIF PROPOSÉ : INCORPORER LE DISPOSITIF FISCAL DES ZFU-TE AU SEIN DES QPV ET RÉÉVALUER SES CARACTÉRISTIQUES POUR GAGNER EN EFFIACITÉ ET EN COHÉRENCE
 
@@ -6262,7 +6269,7 @@ Les activités ayant bénéficié ou bénéficiant déjà d’une exonération f
 Liste des dispositifs d’exonération fiscale non cumulable avec la disposition
 
 <!-- tableau id=p289-t132 pages=289 -->
-proposée
+- **Titre** : proposée
 
 | Article du code général des impôts | Dispositif concerné non cumulable avec l’exonération créée par le nouvel article 44 octies B |
 | --- | --- |
@@ -6276,9 +6283,9 @@ proposée
 | 44 quindecies A | Zones France ruralités revitalisation et France ruralités revitalisation « plus » |
 | › 44 sexdecies | Bassins urbains à redynamiser |
 | 44 septdecies | Zones de développement prioritaire |
-<!-- /tableau -->
 
-Source : commission des finances
+- **Source** : commission des finances
+<!-- /tableau -->
 
 Il n’est pas non plus possible de bénéficier de l’exonération créée par le dispositif dans le cas où l’activité a bénéficié d’une prime d’aménagement du territoire1.
 
@@ -6449,7 +6456,7 @@ Tableau de synthèse des dispositifs fiscaux dans les QPV en cas d’adoption de
 l’article
 
 <!-- tableau id=p295-t380 pages=295 -->
-(coût en millions d’euros)
+- **Titre** : (coût en millions d’euros)
 
 | Régime et nombre de zones couvertes | Articles du CGI | Impôts | Durée › Taux plein | Durée › Dégressif | Coût pour l’État en année pleine | Fin du fait générateur | Fin de l’incidence budgétaire pour l’État |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6458,11 +6465,10 @@ l’article
 | › | 1586 nonies, III | CVAE | 5 ans | 3 ans (60 %, 40 %, 20 %) | 1 | 2024 | 2030 |
 | › | 1388 bis | TFPB | 1 an | 6 ans (30 %) | 121 | 2030 | 2031 |
 | › | 44 octies B | IR/IS | 5 ans | 3 ans (60 %, 40 %, 20 %) | 139 | 2030 | 2038 |
+
+- **Note** : TFPB : taxe foncière sur les propriétés bâties; CFE : cotisation foncière des entreprises; CVAE : cotisation sur la valeur ajoutée des entreprises ; IR : impôt sur le revenu ; IS : impôt sur les sociétés; NC : non communiqué
+- **Source** : commission des finances, évaluations préalables du PLF pour 2026
 <!-- /tableau -->
-
-Note : TFPB : taxe foncière sur les propriétés bâties; CFE : cotisation foncière des entreprises; CVAE : cotisation sur la valeur ajoutée des entreprises ; IR : impôt sur le revenu ; IS : impôt sur les sociétés; NC : non communiqué
-
-Source : commission des finances, évaluations préalables du PLF pour 2026
 
 <!-- p. 296 -->
 <!-- entete-page: - 296 - -->
@@ -6513,17 +6519,18 @@ Par conséquent, pour l’ensemble des administrations publiques, il s’agirait
 
 Évaluation du coût de la nouvelle dépense fiscale créée, avec une hypothèse de
 
-<!-- tableau id=p298-t150 pages=298 unite="(en millions d’euros)" -->
-non-prolongation de cette dernière
+<!-- tableau id=p298-t150 pages=298 -->
+- **Titre** : non-prolongation de cette dernière
+- **Unité** : (en millions d’euros)
 
 |  | 2026 | 2027 | 2028 | 2029 | 2030 | 2031 | 2032 | 2033 | 2034 | 2035 | 2036 | 2037 | 2038 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | État | 0 | - 13 | - 40 | - 73 | - 103 | - 135 | - 139 | - 123 | - 96 | - 65 | - 34 | - 17 | - 6 |
 | Collectivités territoriales | 0 | - 2 | - 5 | - 10 | - 13 | - 17 | - 16 | - 14 | - 10 | - 6 | - 3 | - 1 | - ε |
 | Total pour l’ensemble des administrations publiques | 0 | - 15 | - 46 | - 82 | - 117 | - 152 | - 155 | - 136 | - 106 | - 71 | - 37 | - 18 | - 6 |
-<!-- /tableau -->
 
-Source : commission des finances, d’après l’évaluation préalable des articles du projet de loi de finances pour 2026
+- **Source** : commission des finances, d’après l’évaluation préalable des articles du projet de loi de finances pour 2026
+<!-- /tableau -->
 
 Il convient cependant de noter que, dans l’hypothèse où le dispositif était prolongé au-delà de 2030, il serait probable qu’il se stabilise autour de son niveau maximal, soit un coût d’environ 155 millions d’euros par an pour l’ensemble des administrations publiques, dont 139 millions d'euros d’incidence sur l’État – exonération d’impôt sur le revenu et d’impôt sur les sociétés – et 16 millions d'euros sur les collectivités territoriales – exonération de cotisation foncière des entreprises.
 
@@ -6635,7 +6642,7 @@ La méthode de calcul du montant du malus poids a été profondément réformée
 Barème du malus poids prévu par l’article L. 421-75 du code des impositions
 
 <!-- tableau id=p303-t392 pages=303 -->
-sur les biens et services
+- **Titre** : sur les biens et services
 
 | Pour l’année 2025 › Fraction de la masse en ordre de marche (kg) | Pour l’année 2025 › Tarif marginal (euros) | Pour les années à compter de 2026 › Fraction de la masse en ordre de marche (kg) | Pour les années à compter de 2026 › Tarif marginal (euros) |
 | --- | --- | --- | --- |
@@ -6645,9 +6652,9 @@ sur les biens et services
 | De 1 900 à 1 999 | 20 | De 1 800 à 1 899 | 20 |
 | De 2 000 à 2 100 | 25 | De 1 900 à 1 999 | 25 |
 | À partir de 2 100 | 30 | À partir de 2 000 | 30 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après le code des impositions sur les biens et services
+- **Source** : commission des finances du Sénat, d’après le code des impositions sur les biens et services
+<!-- /tableau -->
 
 Afin de neutraliser l’effet de cette revalorisation du malus poids sur l’abattement de cette taxe régi par l’article L. 421-77 du code des impositions des biens et services au bénéfice des véhicules d’au moins huit places assises détenus par une personne morale, ce même article 27 a prévu de relever cet abattement de 500 kg à 600 kg à compter du 1er janvier 2026.
 
@@ -6746,16 +6753,16 @@ L’article L. 421-135 établit le barème appliqué pour déterminer le montant
 Barème de la taxe annuelle sur les émissions de polluants atmosphériques des véhicules de tourisme prévue à l’article L. 421-135 du code des impositions
 
 <!-- tableau id=p308-t247 pages=308 -->
-sur les biens et services
+- **Titre** : sur les biens et services
 
 |  | Catégorie d’émission de polluants | Tarif annuel (euros) |
 | --- | --- | --- |
 | E |  | 0 |
 |  | 1 | 100 |
 | Véhicules les plus polluants |  | 500 |
-<!-- /tableau -->
 
-Source : code des impositions sur les biens et services
+- **Source** : code des impositions sur les biens et services
+<!-- /tableau -->
 
 B. L’ARTICLE 98 DE LA LOI DE FINANCES POUR 2025 A CRÉÉ UNE NOUVELLE TAXE INCITATIVE AU VERDISSEMENT DES FLOTTES D’ENTREPRISES
 
@@ -6884,7 +6891,7 @@ Le barème de malus CO2 pour l’année 2028 tel que prévu par le présent arti
 <!-- entete-page: - 314 - -->
 
 <!-- tableau id=p314-t119 pages=314 -->
-Barème de CO2, méthode dite WLTP, pour les années à compter de 2028
+- **Titre** : Barème de CO2, méthode dite WLTP, pour les années à compter de 2028
 
 | Émissions de CO2 (g/km) | Tarif (euros) | Émissions de CO2 (g/km) | Tarif (euros) | Émissions de CO2 (g/km) | Tarif (euros) |
 | --- | --- | --- | --- | --- | --- |
@@ -6919,9 +6926,9 @@ Barème de CO2, méthode dite WLTP, pour les années à compter de 2028
 | 125 | 1504 | 156 | 15 736 | 187 | 98 577 |
 | 126 | 1629 | 157 | 17 247 | Supérieures à 187 | 100 000 |
 | 127 | 1761 | 158 | 18 858 |  |  |
-<!-- /tableau -->
 
-Source : article 13 du PLF pour 2026
+- **Source** : article 13 du PLF pour 2026
+<!-- /tableau -->
 
 ## Selon la même logique, le 4° du même II prévoit pour 2028, l’évolution en miroir du barème en puissance administrative du malus CO2.
 
@@ -6931,7 +6938,7 @@ Source : article 13 du PLF pour 2026
 Pour mettre en œuvre cette modification, le 4° du II propose ainsi d’insérer à l’article L. 421 64 du code des impositions sur les biens et services le tableau suivant.
 
 <!-- tableau id=p315-t191 pages=315 -->
-Barème en puissance administrative pour l’année 2028
+- **Titre** : Barème en puissance administrative pour l’année 2028
 
 |  | Puissance administrative (CV) | Tarif 2028 (en euros) |
 | --- | --- | --- |
@@ -6949,9 +6956,9 @@ Barème en puissance administrative pour l’année 2028
 |  | 13 | 62 250 |
 |  | 14 | 73 000 |
 | 15 et plus |  | 100 000 |
-<!-- /tableau -->
 
-Source : article 13 du PLF pour 2026
+- **Source** : article 13 du PLF pour 2026
+<!-- /tableau -->
 
 À l’instar de ce qu’avait prévu l’article 27 de la loi de finances pour 2025 et afin de neutraliser les effets de l’évolution du barème sur les véhicules affectés au transport collectif de personnes, le 5° du II du présent article propose de modifier l’article L. 421-66 du code des impositions sur les biens et services pour ajuster l’abattement accordé aux véhicules d’au moins 8 places assises détenues par une personne morale. Ainsi, en 2028, cet abattement augmenterait de 5 gCO2/km pour atteindre 100 gCO2/km.
 
@@ -6963,7 +6970,7 @@ En outre, afin de rendre plus lisible les évolutions prévisionnelles successiv
 Évolutions dans le temps de l’abattement de malus CO2 accordé aux véhicules
 
 <!-- tableau id=p316-t132 pages=316 -->
-d’au moins 8 places assises détenues par une personne morale
+- **Titre** : d’au moins 8 places assises détenues par une personne morale
 
 | Date de première immatriculation du véhicule | Abattement (g/km) | Abattement (CV1) |
 | --- | --- | --- |
@@ -6973,9 +6980,9 @@ d’au moins 8 places assises détenues par une personne morale
 | 2026 | 90 | 4 |
 | 2027 | 95 | 5 |
 | 2028 | 100 | 5 |
-<!-- /tableau -->
 
-Source : article 13 du PLF pour 2026
+- **Source** : article 13 du PLF pour 2026
+<!-- /tableau -->
 
 ## 2. La suppression en 2028 du dispositif de plafonnement en cas de cumul de malus CO2 et de malus poids
 
@@ -6999,16 +7006,16 @@ Concernant la nouvelle rédaction proposée de l’article L. 421-77, comme s’
 Évolutions dans le temps de l’abattement de malus poidsaccordé aux véhicules
 
 <!-- tableau id=p317-t248 pages=317 -->
-d’au moins 8 places assises détenues par une personne morale
+- **Titre** : d’au moins 8 places assises détenues par une personne morale
 
 |  | Date de première immatriculation du véhicule | Abattement (kg) |
 | --- | --- | --- |
 | 2022 et 2023 |  | 400 |
 | 2024 et 2025 |  | 500 |
 | À partir du 1er janvier 2026 |  | 600 |
-<!-- /tableau -->
 
-Source : article 13 du PLF pour 2026
+- **Source** : article 13 du PLF pour 2026
+<!-- /tableau -->
 
 La nouvelle rédaction proposée de l’article L. 421-78 prévoit quant à elle de définir les différentes catégories de véhicules susceptibles de faire l’objet d’exonérations ou d’abattements1 de malus poids à raison des sources d’énergie de leur motorisation, à savoir :
 
@@ -7054,7 +7061,7 @@ Tableau de synthèse des abattements et exonérations selon les motorisations de
 véhicules que le présent article propose d’introduire dans le code des
 
 <!-- tableau id=p318-t580 pages=318 -->
-impositions sur les biens et services
+- **Titre** : impositions sur les biens et services
 
 | Date de première immatriculation | Micro-hybride | Hybride non rechargeable | Hybride rechargeable | Électrique | Hydrogène |
 | --- | --- | --- | --- | --- | --- |
@@ -7071,9 +7078,9 @@ impositions sur les biens et services
 | En 2027 | Aucun abattement | Abattement de 100 kg | Abattement de 200 kg | Abattement de 600 kg | Exonération |
 | --- | --- | --- | --- | --- | --- |
 | À compter du 1er janvier 2028 | Aucun abattement | Abattement de 100 kg | Abattement de 200 kg | Abattement de 600 kg | Abattement de 600 kg1 |
-<!-- /tableau -->
 
-Source : article 13 du PLF pour 2026
+- **Source** : article 13 du PLF pour 2026
+<!-- /tableau -->
 
 \4. Pour assurer une égalité de traitement avec les véhicules électriques, l’imposition au malus poids des véhicules à hydrogène les plus lourds et qui ne sont pas reconnus comme « véhicules à faible empreinte carbone »
 
@@ -7112,7 +7119,7 @@ Alors que la trajectoire d’évolution du barème de la taxe annuelle sur les �
 Évolution du barème WLTP (article L. 421-120 du code des impositions sur les
 
 <!-- tableau id=p321-t132 pages=321 -->
-biens et services) proposé pour 2028 par l’article 13
+- **Titre** : biens et services) proposé pour 2028 par l’article 13
 
 | Fraction des émissions de CO2 (en g/km) | Tarif marginal applicable en 2027 (en euros) | Tarif marginal proposé pour 2028 (en euros) |
 | --- | --- | --- |
@@ -7124,9 +7131,9 @@ biens et services) proposé pour 2028 par l’article 13
 | De 121 à 140 | 50 | 60 |
 | De 141 à 160 | 60 | 72 |
 | À partir de 161 | 65 | 78 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après l’article 13 du PLF pour 2026
+- **Source** : commission des finances du Sénat, d’après l’article 13 du PLF pour 2026
+<!-- /tableau -->
 
 Barème NEDC (article L. 421-121 du code des impositions sur les biens et
 
@@ -7145,9 +7152,9 @@ services) proposé pour 2028 par l’article 13
 | De 100 à 116 | 50 | 60 |
 | De 117 à 132 | 60 | 72 |
 | À partir de 133 | 65 | 78 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après l’article 13 du PLF pour 2026
+- **Source** : commission des finances du Sénat, d’après l’article 13 du PLF pour 2026
+<!-- /tableau -->
 
 <!-- p. 322 -->
 <!-- entete-page: - 322 - -->
@@ -7166,9 +7173,9 @@ sur les biens et services) proposé pour 2028 par l’article 13
 | De 7 à 10 | 4 750 | 5 700 |
 | De 11 à 15 | 5 500 | 6 600 |
 | À partir de 16 | 6 750 | 8 100 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après l’article 13 du PLF pour 2026
+- **Source** : commission des finances du Sénat, d’après l’article 13 du PLF pour 2026
+<!-- /tableau -->
 
 ## 2. Une trajectoire triennale de renforcement du barème de la taxe annuelle sur les émissions de polluants atmosphériques
 
@@ -7182,16 +7189,16 @@ En modifiant l’article L. 421-135 du code des impositions sur les biens et ser
 Évolution du barème de la taxe annuelle sur les émissions de polluants
 
 <!-- tableau id=p323-t129 pages=323 -->
-atmosphériques proposé par l’article 13 pour les années 2026 à 2028
+- **Titre** : atmosphériques proposé par l’article 13 pour les années 2026 à 2028
 
 | Catégorie d’émission de polluants | Tarif annuel en 2025 (en euros) | Tarif annuel proposé pour 2026 (en euros) | Tarif annuel proposé pour 2027 (en euros) | Tarif annuel proposé pour 2028 (en euros) |
 | --- | --- | --- | --- | --- |
 | E | 0 | 0 | 0 | 0 |
 | 1 | 100 | 130 | 160 | 190 |
 | Véhicules les plus polluants | 500 | 650 | 800 | 950 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après l’article 13 du PLF pour 2026
+- **Source** : commission des finances du Sénat, d’après l’article 13 du PLF pour 2026
+<!-- /tableau -->
 
 Le tarif annuel appliqué aux véhicules de la catégorie 1 passerait ainsi progressivement de 100 euros aujourd’hui à 190 euros en 2028, soit une hausse de 90 %. Le tarif appliqué aux véhicules les plus polluants augmenterait également de 90 % sur la période, passant de 500 euros en 2025 à 950 euros en 2028.
 
@@ -7455,7 +7462,7 @@ En application du principe de modulation du tarif d’infrastructure en fonction
 Tableau figurant à l’article L. 421-220 du code des impositions sur les biens et services encadrant la modulation du tarif d’infrastructure en fonction des classes
 
 <!-- tableau id=p336-t145 pages=336 -->
-d’émissions de CO2 des poids lourds
+- **Titre** : d’émissions de CO2 des poids lourds
 
 |  | Classe d’émissions de CO 2 |  | Pourcentage appliqué au tarif de la classe 1 |
 | --- | --- | --- | --- |
@@ -7463,9 +7470,9 @@ d’émissions de CO2 des poids lourds
 | › Classe 3 |  | Entre 70 % et 85 % |  |
 | › Classe 4 |  | Entre 50 % et 70 % |  |
 | › Classe 5 |  | Entre 0 % et 50 % |  |
-<!-- /tableau -->
 
-Source : code des impositions sur les biens et services
+- **Source** : code des impositions sur les biens et services
+<!-- /tableau -->
 
 L’article L. 421-222 donne la possibilité aux collectivités d’instituer une modulation du tarif d’infrastructures sur une base horaire, journalière voire sur une période de plusieurs jours, dans le but de réduire les phénomènes de congestion.
 
@@ -7481,7 +7488,7 @@ La norme Euro a été mise en place par l’Union européenne en 1988 pour les v
 <!-- entete-page: - 337 - -->
 
 <!-- tableau id=p337-t119 pages=337 -->
-Les classes d’émission Euro des poids lourds
+- **Titre** : Les classes d’émission Euro des poids lourds
 
 | Normes | Date de mise en application | NOx1 (g/kWh) | CO2 (g/kWh) | HC3 (g/kWh) | Particules (g/kWh) |
 | --- | --- | --- | --- | --- | --- |
@@ -7493,9 +7500,9 @@ Les classes d’émission Euro des poids lourds
 | › Euro V | 01/10/2009 | 2 | 1,5 | 0,46 | 0,02 |
 | Euro VI | 31/12/2013 | 0,4 | 1,5 | 0,13 | 0,01 |
 | Euro VII | 01/07/2027 | 0,2 | 1,5 | - | 0,01 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat
+- **Source** : commission des finances du Sénat
+<!-- /tableau -->
 
 ## II. LE DISPOSITIF PROPOSÉ : DEUX AJUSTEMENTS DU CADRE NORMATIF QUI RÉGIT LES « ÉCOTAXES » RÉGIONALES
 
@@ -7939,15 +7946,15 @@ Le tableau du IV de l’article 266 quindecies fixe ainsi, d’une part, des tar
 Tarifs et cibles nationales d’incorporation de la TIRUERT
 
 <!-- tableau id=p360-t329 pages=360 -->
-en vigueur en 2025
+- **Titre** : en vigueur en 2025
 
 | Produits | Tarif (en euros par hectolitre) | Pourcentage cible |
 | --- | --- | --- |
 | Essences | 140 | 10,5 % |
 | Gazoles | 140 | 9,4 % |
-<!-- /tableau -->
 
-Source : article 266 quindecies du code des douanes
+- **Source** : article 266 quindecies du code des douanes
+<!-- /tableau -->
 
 Depuis le 1er janvier 2025, le dispositif de la TIRUERT ne s’applique plus aux carburéacteurs (carburants d’aviation), en raison de l’entrée en vigueur de la nouvelle réglementation européenne ReFuelEU Aviation1, prévoyant un mécanisme d’amende en cas de non-atteinte des cibles d’incorporation de biocarburants.
 
@@ -7992,7 +7999,7 @@ La TIRUERT comporte un mécanisme de plafonnement concernant des matières premi
 Seuils maximums de prise en compte de l’énergie issue
 
 <!-- tableau id=p362-t359 pages=362 -->
-de certaines matières premières en vigueur en 2025
+- **Titre** : de certaines matières premières en vigueur en 2025
 
 | Catégorie de matières premières | Seuil pour les essences | Seuil pour les gazoles |
 | --- | --- | --- |
@@ -8000,9 +8007,9 @@ de certaines matières premières en vigueur en 2025
 | › 2. Égouts issus des plantes sucrières et obtenus après deux extractions sucrières et amidons résiduels issus des plantes riches en amidon, en fin de processus de transformation de l’amidon | 1,2 % | 1,1 % |
 | › 3. Tallol | 0,1 % | 0,1 % |
 | › 4. Graisses et huiles usagées | 1,1 % | 1,2 % |
-<!-- /tableau -->
 
-Source : article 266 quindecies du code des douanes
+- **Source** : article 266 quindecies du code des douanes
+<!-- /tableau -->
 
 Ce dispositif vise à ne pas générer d’effets de bords indésirables en raison du développement de biocarburants dont la production se fait au détriment de l’alimentation humaine ou de cultures agricoles néfastes à l’environnement.
 
@@ -8022,15 +8029,15 @@ Le D du V de l’article 266 quindecies prévoit que, pour la comptabilisation d
 Pourcentages cibles prévus au IV et au V de l’article 266 quindecies
 
 <!-- tableau id=p363-t435 pages=363 -->
-du code des douanes applicables en 2025
+- **Titre** : du code des douanes applicables en 2025
 
 | Produits | Pourcentages cibles d’incorporation réservés aux matières premières avancées (tableau du D du V) | Pourcentages cibles d’incorporation globaux (tableau du IV) | Pourcentages cibles résiduels pour les biocarburants non issus de matières premières avancées |
 | --- | --- | --- | --- |
 | Essences | 1,8 % | 10,5 % | 8,7 % |
 | › Gazoles | 0,7 % | 9,4 % | 8,7 % |
-<!-- /tableau -->
 
-Source : commission des finances d’après l’article 266 quindecies du code des douanes
+- **Source** : commission des finances d’après l’article 266 quindecies du code des douanes
+<!-- /tableau -->
 
 Les matières premières avancées
 
@@ -8099,17 +8106,16 @@ Aux termes du 2° du A du I, qui modifie la deuxième et la dernière lignes de 
 Tarifs et cibles nationales d’incorporation de la TIRUERT, avant et après révision
 
 <!-- tableau id=p365-t541 pages=365 -->
-selon le dispositif proposé
+- **Titre** : selon le dispositif proposé
 
 | Produits | Tarif (en euros par hectolitre) | Pourcentage cible en 2025 | Pourcentage cible en 2026 |
 | --- | --- | --- | --- |
 | Essences | 140 | 10,5 % | 10,8 % |
 | Gazoles | 140 | 9,4 % | 10,3 % |
+
+- **Lecture** : les modifications opérées par le présent article sont représentées en gras.
+- **Source** : commission des finances d’après l’article 266 quindecies du code des douanes et l’article 16 du projet de loi de finances pour 2026
 <!-- /tableau -->
-
-Note de lecture : les modifications opérées par le présent article sont représentées en gras.
-
-Source : commission des finances d’après l’article 266 quindecies du code des douanes et l’article 16 du projet de loi de finances pour 2026
 
 En conséquence, le a) du 3° du A du I, qui modifie la deuxième et la troisième colonnes de la dernière ligne du tableau du second alinéa du C du V de l’article 266 quindecies du code des douanes, relève marginalement les plafonds de comptabilisation des quantités d’énergie issues des graisses et huiles usagées, à 1,2 % pour les essences (contre 1,1 % actuellement) et à 1,4 % pour les gazoles (contre 1,2 % actuellement).
 
@@ -8119,7 +8125,7 @@ En conséquence, le a) du 3° du A du I, qui modifie la deuxième et la troisiè
 Seuils maximums de prise en compte de l’énergie issue de certaines matières
 
 <!-- tableau id=p366-t132 pages=366 -->
-premières, avant et après révision selon le dispositif proposé
+- **Titre** : premières, avant et après révision selon le dispositif proposé
 
 | Catégorie de matières premières | Seuil pour › les essences en 2025 | Seuil pour › les gazoles en 2025 | Seuil pour › les essences en 2026 | Seuil pour › les gazoles en 2026 |
 | --- | --- | --- | --- | --- |
@@ -8127,16 +8133,15 @@ premières, avant et après révision selon le dispositif proposé
 | › 2. Égouts issus des plantes sucrières et obtenus après deux extractions sucrières et amidons résiduels issus des plantes riches en amidon, en fin de processus de transformation de l’amidon | 1,2 % | 1,1 % | 1,2 % | 1,1 % |
 | › 3. Tallol | 0,1 % | 0,1 % | 0,1 % | 0,1 % |
 | › 4. Graisses et huiles usagées | 1,1 % | 1,2 % | 1,2 % | 1,4 % |
+
+- **Lecture** : les modifications opérées par le présent article sont représentées en gras.
+- **Source** : commission des finances d’après l’article 266 quindecies du code des douanes et l’article 16 du projet de loi de finances pour 2026
 <!-- /tableau -->
-
-Note de lecture : les modifications opérées par le présent article sont représentées en gras.
-
-Source : commission des finances d’après l’article 266 quindecies du code des douanes et l’article 16 du projet de loi de finances pour 2026
 
 De même, en vertu du b) du 3° du A du I, qui modifie la première et la seconde colonnes de la seconde ligne du tableau du second alinéa du D du V de l’article 266 quindecies du code des douanes, les plafonds applicables à la prise en compte des quantités d’énergie autres que celles issues des matières premières avancées sont également réhaussés de manière marginale à 2 % pour les essences (contre 1,8 % actuellement) et à 1,2 % pour les gazoles (contre 0,7 % actuellement).
 
 <!-- tableau id=p366-t611 pages=366 -->
-Pourcentages cibles prévus au IV et au V de l’article 266 quindecies du code des douanes, avant et après révision selon le dispositif proposé
+- **Titre** : Pourcentages cibles prévus au IV et au V de l’article 266 quindecies du code des douanes, avant et après révision selon le dispositif proposé
 
 | Produits | Pourcentages cibles d’incorporation réservés aux matières premières avancées (tableau du D du V) en 2025 | Pourcentages cibles d’incorporation globaux (tableau du IV) en 2025 | Pourcentages cibles résiduels pour les biocarburants non issus de matières premières avancées en 2025 |
 | --- | --- | --- | --- |
@@ -8152,11 +8157,10 @@ Pourcentages cibles prévus au IV et au V de l’article 266 quindecies du code 
 | --- | --- | --- | --- |
 | Essences | 2 % | 10,8 % | 8,8 % |
 | › Gazoles | 1,2 % | 10,3 % | 9,1 % |
+
+- **Lecture** : les modifications opérées par le présent article sont représentées en gras.
+- **Source** : commission des finances d’après l’article 266 quindecies du code des douanes et l’article 16 du projet de loi de finances pour 2026
 <!-- /tableau -->
-
-Note de lecture : les modifications opérées par le présent article sont représentées en gras.
-
-Source : commission des finances d’après l’article 266 quindecies du code des douanes et l’article 16 du projet de loi de finances pour 2026
 
 B. L’INSTITUTION D’UN NOUVEAU MÉCANISME ANTI-ABUS POUR LES ACHATS-REVENTES DE CERTIFICATS TIRUERT
 
@@ -8529,7 +8533,7 @@ Le système de somme forfaitaire et de coefficients en vigueur avant la réforme
 La nouvelle architecture de la fiscalité sur les installations nucléaires
 
 <!-- tableau id=p383-t132 pages=383 -->
-de base prévue au 1er janvier 2026
+- **Titre** : de base prévue au 1er janvier 2026
 
 | Catégorie d’installation nucléaire de base | Référence dans le CIBS (droit proposé) | Sous-catégories (lorsqu’il en existe plusieurs) |
 | --- | --- | --- |
@@ -8542,9 +8546,9 @@ de base prévue au 1er janvier 2026
 | › Les installations de traitement d’effluents liquides radioactifs ou de déchets solides radioactifs autres que les combustibles nucléaires usés | L. 433-2 |  |
 | ›› Installations d’entreposage de substances radioactives | L. 433-4 | Les anciens réacteurs nucléaires transformés en installation entreposant leurs propres déchets radioactifs Les autres installations destinées à l’entreposage de substances radioactives |
 | ›› Les installations de stockage de déchets radioactifs | L. 433-4 |  |
-<!-- /tableau -->
 
-Source : commission des finances
+- **Source** : commission des finances
+<!-- /tableau -->
 
 <!-- p. 384 -->
 <!-- entete-page: - 384 - -->
@@ -8643,8 +8647,9 @@ Le a) du 5° du I du présent article modifie plusieurs planchers, à l’articl
 
 Limites minimales et maximales de chaque tarif pour les réacteurs nucléaires
 
-<!-- tableau id=p388-t144 pages=388 unite="(en millions d’euros)" -->
-et les installations de retraitement du combustible usé
+<!-- tableau id=p388-t144 pages=388 -->
+- **Titre** : et les installations de retraitement du combustible usé
+- **Unité** : (en millions d’euros)
 
 | Catégorie de l’installation | Tarif annuel | Tarif annuel | Tarif annuel | Tarif annuel | Tarif annuel |
 | --- | --- | --- | --- | --- | --- |
@@ -8654,11 +8659,10 @@ et les installations de retraitement du combustible usé
 | ››› Production d’énergie, recherche | 1,7 / 0,02 à 3,6 | 0,2 / 0,002 à 1 | 0,1 / 0,17 à 1,7 | 0,1 à 0,8 | 1 à 3 |
 | ›››› Autre que production d’énergie | 0,4 / 0,02 à 1,3 | 0,2 / 0,002 à 0,5 | 0,1 / 0,17 à 1,7 | 0,1 à 0,8 | 1 à 3 |
 | ››››› Retraitement du combustible nucléaire usé | 2,1 à 6,4 | 0,8 à 2,7 | 0,1 / 0,19 à 1,9 | 0,1 à 0,9 | 1 à 3 |
+
+- **Note** : les modifications proposées par le présent article sont indiquées en gras souligné. Par exemple, pour le tarif de base des installations de production d’énergie pour la recherche en activité, les limites selon le droit en vigueur sont de 1,7 à 3,6 millions d’euros, tandis qu’en droit proposé elles seraient de 0,02 à 3,6 millions d’euros.
+- **Source** : commission des finances
 <!-- /tableau -->
-
-Note : les modifications proposées par le présent article sont indiquées en gras souligné. Par exemple, pour le tarif de base des installations de production d’énergie pour la recherche en activité, les limites selon le droit en vigueur sont de 1,7 à 3,6 millions d’euros, tandis qu’en droit proposé elles seraient de 0,02 à 3,6 millions d’euros.
-
-Source : commission des finances
 
 Le b) du 5° du I complète ensuite le même article du CIBS par un nouvel alinéa prévoyant que :
 
@@ -8679,8 +8683,9 @@ Le 6° du I relève quant à lui les planchers de l’ensemble des tarifs de bas
 
 Limites minimales et maximales du tarif de base pour les autres catégories
 
-<!-- tableau id=p389-t144 pages=389 unite="(en millions d’euros)" -->
-d’installations nucléaires
+<!-- tableau id=p389-t144 pages=389 -->
+- **Titre** : d’installations nucléaires
+- **Unité** : (en millions d’euros)
 
 | Catégorie de l’installation | Tarif de base | Tarif de base |
 | --- | --- | --- |
@@ -8691,11 +8696,10 @@ d’installations nucléaires
 | ››› Accélérateurs de particules et irradiateurs | 0,01 / 0,02 à 0,2 | 0,01 / 0,02 à 0,2 |
 | ››› Usines de préparation et de transformation des substances radioactives | 0,01 / 0,15 à 1,5 | 0,01 / 0,08 à 0,8 |
 | ›› Laboratoires et ateliers de maintenance ou d’expertise de pièces radioactives | 0,01 / 0,09 à 0,9 | 0,01 / 0,05 à 0,5 |
+
+- **Note** : les modifications proposées par le présent article sont indiquées en gras souligné. Par exemple, pour le tarif de base des accélérateurs de particule et irradiateurs en activité, les limites selon le droit en vigueur sont de 0,01 à 0,2 millions d’euros, tandis qu’en droit proposé elles seraient de 0,02 à 0,2 millions d’euros.
+- **Source** : commission des finances, d’après l’article L. 322-56 du CIBS en droit proposé
 <!-- /tableau -->
-
-Note : les modifications proposées par le présent article sont indiquées en gras souligné. Par exemple, pour le tarif de base des accélérateurs de particule et irradiateurs en activité, les limites selon le droit en vigueur sont de 0,01 à 0,2 millions d’euros, tandis qu’en droit proposé elles seraient de 0,02 à 0,2 millions d’euros.
-
-Source : commission des finances, d’après l’article L. 322-56 du CIBS en droit proposé
 
 De la même façon, le 8° du I relève certains des planchers des tarifs de base des installations nucléaires de base concourant à la gestion des substances radioactives, toujours dans un rapport de 1 à 10 par rapport au plafond.
 
@@ -8704,8 +8708,9 @@ De la même façon, le 8° du I relève certains des planchers des tarifs de bas
 
 Limites minimales et maximales du tarif de base de la taxe sur les INB
 
-<!-- tableau id=p390-t150 pages=390 unite="(en millions d’euros)" -->
-concourant à la gestion des substances radioactives
+<!-- tableau id=p390-t150 pages=390 -->
+- **Titre** : concourant à la gestion des substances radioactives
+- **Unité** : (en millions d’euros)
 
 | Catégorie de l’installation | En activité | À l’arrêt |
 | --- | --- | --- |
@@ -8713,11 +8718,10 @@ concourant à la gestion des substances radioactives
 | › Autres installations d’entreposage de substances radioactives | 0,1 à 0,5 | 0,01 / 0,03 à 0,3 |
 | ›› Installations de stockage de déchets radioactifs | 2,2 à 6,8 | 0,2 à 0,7 |
 | ›› Installations de traitement d’effluents liquides radioactifs ou de déchets solides radioactifs autres que les combustibles nucléaires usés | 0,4 à 1,9 | 0,2 à 1,1 |
+
+- **Note** : les modifications proposées par le présent article sont indiquées en gras souligné. Par exemple, pour le tarif de base des anciens réacteurs nucléaires transformés en installation entreposant leurs propres déchets radioactifs, les limites selon le droit en vigueur sont de 0,01 à 0,3 millions d’euros, tandis qu’en droit proposé elles seraient de 0,03 à 0,3 euros par unité de puissance thermique maximale.
+- **Source** : commission des finances
 <!-- /tableau -->
-
-Note : les modifications proposées par le présent article sont indiquées en gras souligné. Par exemple, pour le tarif de base des anciens réacteurs nucléaires transformés en installation entreposant leurs propres déchets radioactifs, les limites selon le droit en vigueur sont de 0,01 à 0,3 millions d’euros, tandis qu’en droit proposé elles seraient de 0,03 à 0,3 euros par unité de puissance thermique maximale.
-
-Source : commission des finances
 
 Enfin, le 7° du I procède à la correction d’une erreur de référence.
 
@@ -8795,8 +8799,9 @@ Comparaison des planchers pour les tarifs des installations nucléaires de base
 
 listées à l’article L. 322-57 du CIBS entre la version initiale du PLF pour 2025
 
-<!-- tableau id=p394-t274 pages=394 unite="(en millions d’euros)" -->
-et le droit proposé
+<!-- tableau id=p394-t274 pages=394 -->
+- **Titre** : et le droit proposé
+- **Unité** : (en millions d’euros)
 
 | Catégorie de l’installation | Planchers dans la version initiale du PLF pour 2025 › En activité | Planchers dans la version initiale du PLF pour 2025 › À l’arrêt | Planchers en droit proposé › En activité | Planchers en droit proposé › À l’arrêt |
 | --- | --- | --- | --- | --- |
@@ -8806,9 +8811,9 @@ et le droit proposé
 | Accélérateurs de particules et irradiateurs | 0,01 | 0,01 | 0,02 | 0,02 |
 | Usines de préparation et de transformation des substances radioactives | 0,3 | 0,2 | 0,15 | 0,08 |
 | Laboratoires et ateliers de maintenance ou d’expertise de pièces radioactives | 0,2 | 0,1 | 0,09 | 0,05 |
-<!-- /tableau -->
 
-Source : commission des finances, d’après l’article L. 322-56 du CIBS en droit proposé
+- **Source** : commission des finances, d’après l’article L. 322-56 du CIBS en droit proposé
+<!-- /tableau -->
 
 Par cet article, le Gouvernement prolonge ainsi les ajustements initiés par le Sénat en les appliquant également aux installations nucléaires de base de production d’énergie pour la recherche, et aux installations nucléaires de base qui ont une vocation différente de la production d’énergie.
 
@@ -8894,17 +8899,18 @@ Les tarifs normaux de cette accise appliquée aux consommations électriques son
 
 Tarifs normaux de l’accise sur l’électricité prévus à l’article L. 312-37
 
-<!-- tableau id=p398-t485 pages=398 unite="(en euros par MWh)" -->
-du code des impositions sur les biens et services
+<!-- tableau id=p398-t485 pages=398 -->
+- **Titre** : du code des impositions sur les biens et services
+- **Unité** : (en euros par MWh)
 
 |  | Catégorie fiscales | Tarif normal |
 | --- | --- | --- |
 | Ménages et assimilés |  | 25,09 |
 | Petites et moyennes entreprises |  | 20,90 |
 | Haute puissance |  | 20,90 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après le code des impositions sur les biens et services
+- **Source** : commission des finances du Sénat, d’après le code des impositions sur les biens et services
+<!-- /tableau -->
 
 Il est à noter que des dispositions de l’article 20 de la loi de finances pour 2025 ont conduit à harmoniser les tarifs normaux appliqués aux petites et moyennes entreprises (PME) avec ceux appliqués aux entreprises de plus grande taille2 actuellement classées dans la catégorie « haute puissance ».
 
@@ -8919,8 +8925,9 @@ La présentation de ces tarifs réduits est synthétisée dans les tableaux figu
 
 Tarifs normaux de l’accise sur l’électricité présentés aux articles L. 312-48
 
-<!-- tableau id=p399-t317 pages=399 unite="(en euros par MWh)" -->
-et L. 312-64 du code des impositions sur les biens et services
+<!-- tableau id=p399-t317 pages=399 -->
+- **Titre** : et L. 312-64 du code des impositions sur les biens et services
+- **Unité** : (en euros par MWh)
 
 |  | Consommations | Tarif réduit |
 | --- | --- | --- |
@@ -8933,9 +8940,9 @@ et L. 312-64 du code des impositions sur les biens et services
 | Exploitation des aérodromes ouverts à la circulation aérienne publique |  | 7,5 |
 | Production de biens très intensive en électricité |  | 0 |
 | Centres de stockage de données |  | 12 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après le code des impositions sur les biens et services
+- **Source** : commission des finances du Sénat, d’après le code des impositions sur les biens et services
+<!-- /tableau -->
 
 [^1]: 1 Grandes consommatrices d’électricité, électrosensibles ou électro-intensives. 2 Ou 1 euro par MWh pour les activités non économiques.
 
@@ -8963,7 +8970,7 @@ Catégorisation des entreprises et périmètres d’activités les plus exposés
 de l’électricité prévue à l’article L. 312-45-1 du code des impositions
 
 <!-- tableau id=p400-t604 pages=400 -->
-sur les biens et services
+- **Titre** : sur les biens et services
 
 | Niveau d'intensité énergétique apprécié sur l'électricité | Exposition au prix de l'électricité |
 | --- | --- |
@@ -8971,9 +8978,9 @@ sur les biens et services
 | › Supérieur ou égal à 2,25 % | Électro -sensible |
 | ›› Supérieur ou égal à 6,75 % | Électro-intensif |
 | › Supérieur ou égal à 13,5 % | Hyper électro-intensif |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après le code des impositions sur les biens et services
+- **Source** : commission des finances du Sénat, d’après le code des impositions sur les biens et services
+<!-- /tableau -->
 
 <!-- p. 401 -->
 <!-- entete-page: - 401 - -->
@@ -8984,8 +8991,9 @@ Conformément aux dispositions du 2° de l’article L. 312-44 du code des impos
 
 L’article L. 312-65 du code des impositions sur les biens et services affecte un tarif réduit d’accise à la consommation électrique de chacune des quatre catégories identifiées par l’article L. 312-45-1 du même code. Ces tarifs sont présentés dans le tableau ci-après.
 
-<!-- tableau id=p401-t391 pages=401 unite="(en euros par MWh)" -->
-Tarifs réduits d’accise appliqué aux consommations électriques des différentes catégories d’activités les plus exposées aux prix de l’électricité
+<!-- tableau id=p401-t391 pages=401 -->
+- **Titre** : Tarifs réduits d’accise appliqué aux consommations électriques des différentes catégories d’activités les plus exposées aux prix de l’électricité
+- **Unité** : (en euros par MWh)
 
 | Exposition au prix de l'électricité des activités industrielles | Tarif réduit |
 | --- | --- |
@@ -8993,9 +9001,9 @@ Tarifs réduits d’accise appliqué aux consommations électriques des différe
 | Activités électrosensibles | 5 |
 | Activités électro-intensives | 2 |
 | Activités hyper électro-intensives | 0,5 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après l’article L. 312-65 du code des impositions sur les biens et services
+- **Source** : commission des finances du Sénat, d’après l’article L. 312-65 du code des impositions sur les biens et services
+<!-- /tableau -->
 
 ## 3. Le traitement spécifique des activités industrielles exposées à la concurrence internationale
 
@@ -9038,15 +9046,15 @@ Pour ce faire, le 4° du I modifie le tableau figurant à l’article L. 312-37 
 Évolutions des tarifs normaux de l’accise appliquée aux consommations
 
 <!-- tableau id=p403-t448 pages=403 -->
-électriques proposées par le présent article 18
+- **Titre** : électriques proposées par le présent article 18
 
 | Catégorie fiscale | Tarif normal en 2025 (en euros par MWh) | Tarif normal en 2026 (en euros par MWh) | Tarif normal en 2027 (en euros par MWh) |
 | --- | --- | --- | --- |
 | Ménages et assimilés | 25,09 | 24,69 | 24,38 |
 | Entreprises et assimilées | 20,90 | 20,42 | 20,04 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après l’article 18 du projet de loi de finances pour 2026
+- **Source** : commission des finances du Sénat, d’après l’article 18 du projet de loi de finances pour 2026
+<!-- /tableau -->
 
 Dans le même temps, en cohérence avec une disposition de l’article 20 de la loi de finances pour 2025 qui a aligné les tarifs normaux d’accise appliqués aux petites et moyennes entreprises (PME) avec ceux appliqués aux plus grandes entreprises (voir supra), le présent article propose de rassembler au sein d’une même catégorie « Entreprises et assimilées » les deux catégories fiscales1 qui restent actuellement formellement distinguées dans le code des impositions sur les biens et services. Cette évolution est matérialisée dans le nouveau tableau de l’article L. 312-37 du code des impositions sur les biens et services proposé par le 4° du I de présent article (voir supra) mais aussi, au moyen de la modification prévue au 1° du I, par l’ajustement du tableau figurant à l’article L. 312-24 du même code.
 
@@ -9081,7 +9089,7 @@ Le nouveau tableau proposé par le 10° du I prévoit de substituer à cette cat
 Tarifs réduits d’accise sur l’électricité prévu par le présent article pour les activités industrielles les exposées aux prix de l’électricité
 
 <!-- tableau id=p405-t275 pages=405 -->
-ou à la concurrence internationale
+- **Titre** : ou à la concurrence internationale
 
 |  | Exposition au prix de l’électricité ou à la concurrence internationale des activités industrielles | Tarif réduit (en euros par MWh) |
 | --- | --- | --- |
@@ -9089,9 +9097,9 @@ ou à la concurrence internationale
 | Activités électrosensibles |  | 3 |
 | Activités électro-intensives |  | 0,5 |
 | Activités exposées à la concurrence internationale |  | 0,5 |
-<!-- /tableau -->
 
-Source : article 18 du présent projet de loi de finances
+- **Source** : article 18 du présent projet de loi de finances
+<!-- /tableau -->
 
 Tirant la conséquence de la création de la nouvelle catégorie des « activités exposées à la concurrence internationale », le 11° du I du présent article modifie l’article L. 312-72 du code des impositions sur les biens et services pour préciser que ces activités bénéficieront désormais d’un tarif réduit spécifique fixé à 0,5 euro par MWh par l’article L. 312-65 du même code.
 
@@ -9130,7 +9138,7 @@ Aussi, le 2° du I prévoit-il de rétablir l’alignement qu’avait souhaité 
 Une disposition de l’article 20 de la loi de finances pour 2025 a conduit à harmoniser le tarif normal d’accise appliqué à l’ensemble des combustibles hormis celui relatif aux gaz de pétrole liquéfiés. Aussi, par mesure de simplification, le a) du 3° du I du présent article propose-t-il, en modifiant le tableau figurant à l’article L. 312-36 du code des impositions sur les biens et services, de rassembler tous les combustibles concernés au sein d’une même catégorie fiscale. La comparaison entre le tableau figurant actuellement à l’article L. 312-36 et celui proposé par le présent article est présentée ci-après.
 
 <!-- tableau id=p407-t534 pages=407 -->
-Tarifs normaux d’accise appliqués aux consommations de combustibles prévus à l’article L. 312-36 du code des impositions sur les biens et services
+- **Titre** : Tarifs normaux d’accise appliqués aux consommations de combustibles prévus à l’article L. 312-36 du code des impositions sur les biens et services
 
 |  | Catégorie fiscale (combustible) | Tarif normal (en euros par MWh) |
 | --- | --- | --- |
@@ -9140,23 +9148,23 @@ Tarifs normaux d’accise appliqués aux consommations de combustibles prévus �
 | › Pétroles lampants |  | 10,54 |
 | Gaz de pétrole liquéfiés combustible |  | 0,30 |
 | Gaz naturels combustibles |  | 10,54 |
-<!-- /tableau -->
 
-Source : article L. 312-36 du code des impositions sur les biens et services
+- **Source** : article L. 312-36 du code des impositions sur les biens et services
+<!-- /tableau -->
 
 <!-- p. 408 -->
 <!-- entete-page: - 408 - -->
 
 <!-- tableau id=p408-t125 pages=408 -->
-Nouveau tableau proposé par le présent article 18
+- **Titre** : Nouveau tableau proposé par le présent article 18
 
 | Catégorie fiscale (combustible) | Tarif normal (en euros par MWh) |
 | --- | --- |
 | Toutes sauf gaz de pétrole liquéfiés combustible | 10,54 |
 | Gaz de pétrole liquéfiés combustible | 0,30 |
-<!-- /tableau -->
 
-Source : article 18 du PLF pour 2026
+- **Source** : article 18 du PLF pour 2026
+<!-- /tableau -->
 
 ## 3. L’extension au gaz de pétrole liquéfié (GPL) du dispositif de minoration des tarifs d’accise sur les essences et gazoles consommés en Corse
 
@@ -9238,17 +9246,18 @@ Dans cette perspective, la commission des finances propose un amendement I-11 (F
 
 L’évolution des tarifs normaux d’accise sur l’électricité et le gaz naturel qui
 
-<!-- tableau id=p412-t391 pages=412 unite="(en euros par MWh)" -->
-résulterait de chacun des deux scénarios
+<!-- tableau id=p412-t391 pages=412 -->
+- **Titre** : résulterait de chacun des deux scénarios
+- **Unité** : (en euros par MWh)
 
 | Catégories fiscales | Tarif normal en 2025 | Tarif normal en 2026 avant trajectoire de convergence1 | Tarif normal en 2026 après amendement de convergence | Évolution des tarifs après amendement de convergence |
 | --- | --- | --- | --- | --- |
 | Ménages et assimilés (électricité) | 25,09 | 24,69 | 21,69 | - 3,00 |
 | Entreprises et assimilées (électricité) | 20,90 | 20,42 | 20,00 | - 0,42 |
 | Combustibles sauf GPL et fioul domestique (soit pour l’essentiel le gaz naturel de réseau) | 10,54 | 10,73 | 14,40 | \+ 3,67 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat
+- **Source** : commission des finances du Sénat
+<!-- /tableau -->
 
 Comme l’illustre le graphique ci-après, ces évolutions sont neutres pour le budget de l’État. Le rendement attendu en 2026 de l’accise sur les énergies appliquée à l’électricité et aux combustibles serait inchangé. Au sein du produit total de cette taxe, la composante électricité baisserait de 800 millions d’euros tandis que sa composante gaz naturel augmenterait d’autant.
 
@@ -9259,24 +9268,26 @@ Comme l’illustre le graphique ci-après, ces évolutions sont neutres pour le 
 
 Incidences sur le rendement prévisionnel 2026 des composantes de l’accise
 
-<!-- tableau id=p413-t147 pages=413 unite="(en millions d’euros)" -->
-appliquée à l’électricité et au gaz naturel
+<!-- tableau id=p413-t147 pages=413 -->
+- **Titre** : appliquée à l’électricité et au gaz naturel
+- **Unité** : (en millions d’euros)
 
 |  | Catégories fiscales | Impact budgétaire |
 | --- | --- | --- |
 | Ménages et assimilés (électricité) |  | - 740 |
 | Entreprises et assimilées (électricité) |  | - 60 |
 | Combustibles sauf GPL et fioul domestique (soit pour l’essentiel le gaz naturel de réseau) |  | \+ 800 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat
+- **Source** : commission des finances du Sénat
+<!-- /tableau -->
 
 En 2026, les factures des consommateurs d’électricité seraient ainsi réduites de 800 millions d’euros. Dans le détail, cette mesure permettrait de réduire les dépenses annuelles d’électricité de ménages « tout électrique » (chauffage, eau chaude et cuisine) à hauteur de 11 à 42 euros selon les niveaux de consommations.
 
 Gains prévisionnels sur la facture de ménages
 
-<!-- tableau id=p413-t438 pages=413 unite="(en euros par année)" -->
-« tout électrique » et d’un boulanger
+<!-- tableau id=p413-t438 pages=413 -->
+- **Titre** : « tout électrique » et d’un boulanger
+- **Unité** : (en euros par année)
 
 | Consommateur type | Économies annuelles sur la facture d’électricité |
 | --- | --- |
@@ -9284,26 +9295,27 @@ Gains prévisionnels sur la facture de ménages
 | › Ménage de 3 personnes dans un appartement de 80 m2 en « tout électrique » qui consomme 6,7 MWh par an | 20 euros |
 | › Famille de 4 personnes dans une maison de 100 m2 en « tout électrique » qui consomme 14,1 MWh par an | 42 euros |
 | › Boulanger qui consomme 99 MWh par an | 42 euros |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat
+- **Source** : commission des finances du Sénat
+<!-- /tableau -->
 
 L’augmentation modérée du tarif normal d’accise appliqué au gaz naturel prévu par l’amendement de la commission n’aurait qu’un impact très mesuré sur les dépenses des ménages qui utilisent le gaz de réseau pour le chauffage, l’eau chaude sanitaire et la cuisine. La facture annuelle de gaz de ces ménages pourrait ainsi augmenter de 13 à 73 euros par an selon les consommations, c’est à dire de seulement 1 à 6 euros par mois. Par ailleurs, ces mêmes ménages bénéficieront également d’une baisse de leur facture d’électricité qui atténuera les effets de cette légère augmentation de leur facture de gaz.
 
 <!-- p. 414 -->
 <!-- entete-page: - 414 - -->
 
-<!-- tableau id=p414-t147 pages=414 unite="(en euros par année)" -->
-Hausses prévisionnelles sur la facture de ménages dont le chauffage, l’eau chaude sanitaire et la cuisine fonctionnent au gaz
+<!-- tableau id=p414-t147 pages=414 -->
+- **Titre** : Hausses prévisionnelles sur la facture de ménages dont le chauffage, l’eau chaude sanitaire et la cuisine fonctionnent au gaz
+- **Unité** : (en euros par année)
 
 | Consommateur type | Augmentation annuelle de la facture de gaz |
 | --- | --- |
 | Studio de 30m2 (consommation de 3 MWh par an) | 13 euros |
 | › Appartement de 70 m2 (consommation de 11 MWh par an) | 40 euros |
 | › Maison de 150 m2 construite avant 1975 (consommation de 20 MWh par an) | 73 euros |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat
+- **Source** : commission des finances du Sénat
+<!-- /tableau -->
 
 Par ailleurs, afin de ne pas augmenter les factures des ménages ruraux, plus contraints en moyenne d’utiliser des énergies fossiles que les ménages urbains, l’amendement prévoit de maintenir les tarifs d’accise appliqués au gaz de pétrole liquéfié (GPL) ainsi qu’au fioul domestique à leur niveau actuel.
 
@@ -9358,16 +9370,16 @@ Le II de cet article fixe le montant d’imposition forfaitaire par kilowatt de 
 Montants d’imposition forfaitaire des centrales de production d’énergie
 
 <!-- tableau id=p416-t275 pages=416 -->
-électrique d’origine photovoltaïque et hydraulique
+- **Titre** : électrique d’origine photovoltaïque et hydraulique
 
 | Type de centrale de production électrique | Montant d’imposition forfaitaire (en euros par kilowatt de puissance électrique installée) |
 | --- | --- |
 | Centrale hydraulique | 3,542 |
 | Centrale photovoltaïque mise en service avant le 2 janvier 2021 | 8,51 |
 | Centrale photovoltaïque mise en service après le 1er janvier 2021 | 3,5421 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après l’article 1519 F du code général des impôts
+- **Source** : commission des finances du Sénat, d’après l’article 1519 F du code général des impôts
+<!-- /tableau -->
 
 Le montant d’imposition forfaitaire de droit commun des centrales photovoltaïques est de 8,51 euros. Cependant, par exception, pendant leurs vingt premières années d’imposition, ce tarif est abaissé à 3,542 euros pour celles de ces centrales qui ont été mises en service après le 1er janvier 20212.
 
@@ -9505,7 +9517,7 @@ En outre, la réforme visait à réduire le poids de la fiscalité de l’eau su
 Organisation des redevances de l’eau avant et après la réforme
 
 <!-- tableau id=p423-t132 pages=423 -->
-de la loi de finances initiale pour 2024
+- **Titre** : de la loi de finances initiale pour 2024
 
 | Avant la réforme | + | Après la réforme (entrée en vigueur le 1er janvier 2025) | Après la réforme (entrée en vigueur le 1er janvier 2025) |
 | --- | --- | --- | --- |
@@ -9519,9 +9531,9 @@ de la loi de finances initiale pour 2024
 | ››› Prélèvement de la ressource en eau | L. 213-10-9 | Prélèvement de la ressource en eau | L. 213-10-9 |
 | ››› Stockage | L. 213-10-10 | Stockage | L. 213-10-10 |
 | ››› Protection du milieu aquatique | L. 213-10-12 | Protection du milieu aquatique | L. 213-10-12 |
-<!-- /tableau -->
 
-Source : commission des finances
+- **Source** : commission des finances
+<!-- /tableau -->
 
 À part certaines dispositions d’ordre général, le présent article ne porte que sur cinq redevances :
 
@@ -9758,7 +9770,7 @@ Le II de l’article 266 sexies liste de nombreuses activités ou catégories de
 La liste des déchets ou activités exclus du champ de la TGAP est complexe, et elle a été complétée à de nombreuses reprises au fil des années, y compris récemment1. Le tableau suivant donne la liste de toutes les exemptions de TGAP à la date la plus récente.
 
 <!-- tableau id=p433-t491 pages=433-434 -->
-Activités ou types de déchets exemptés de TGAP
+- **Titre** : Activités ou types de déchets exemptés de TGAP
 
 | Référence juridique à l’article 266 sexies du code des douanes | Activité ou type de déchet exempté de TGAP |
 | --- | --- |
@@ -9800,9 +9812,9 @@ Activités ou types de déchets exemptés de TGAP
 | II, 3 | Aux matériaux d’extraction issus d’une opération de recyclage ou qui présentent une teneur sur produit sec d’au moins 97 % d’oxyde de silicium |
 | › II, 4 | Aux préparations pour lessives, y compris les préparations auxiliaires de lavage, aux produits adoucissants ou assouplissants pour le linge, aux matériaux d’extraction, lorsque la première livraison après fabrication nationale consiste en une expédition directe à destination d’un État membre de la Communauté européenne ou en une exportation |
 | › II, 6 | Aux lubrifiants biodégradables, non écotoxiques et d’origine renouvelable respectant les critères définis pour le label écologique communautaire des lubrifiants dans la décision n° 2005/360/ CE de la Commission européenne du 26 avril 2005 |
-<!-- /tableau -->
 
-Source : commission des finances, d’après l’article 266 sexies du code des douanes
+- **Source** : commission des finances, d’après l’article 266 sexies du code des douanes
+<!-- /tableau -->
 
 B. 2025 MARQUE LA DERNIÈRE ANNÉE DE LA TRAJECTOIRE DE PROGRESSION DES TARIFS DE LA TGAP DÉFINIE DEPUIS 2019
 
@@ -9825,8 +9837,9 @@ En conséquence, l’article 104 de la loi n° 2023-1322 du 29 décembre 2023 de
 
 Évolution du tarif de TGAP pour les déchets réceptionnés dans une installation
 
-<!-- tableau id=p436-t328 pages=436 unite="(en euros par tonne)" -->
-de stockage autorisée de déchets non dangereux
+<!-- tableau id=p436-t328 pages=436 -->
+- **Titre** : de stockage autorisée de déchets non dangereux
+- **Unité** : (en euros par tonne)
 
 | Désignation des installations de stockage de déchets non dangereux | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | À compter de 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9834,11 +9847,10 @@ de stockage autorisée de déchets non dangereux
 | C. Installations autorisées qui sont exploitées selon la méthode du bioréacteur et réalisent une valorisation énergétique du biogaz capté | 34 | 35 | 47 | 53 | 58 | 61 | 65 |
 | D. Installations autorisées relevant à la fois des B et C | 17 | 18 | 30 | 40 | 51 | 58 | 65 |
 | E. Autres installations autorisées | 41 | 42 | 54 | 58 | 61 | 63 | 65 |
+
+- **Source** : commission des finances, d’après l’article 266 nonies du code des douanes
+- **Note** : la ligne A du tableau indiquait le tarif applicable aux installations non autorisées. L’article 63 de la loi n° 2019-1479 du 28 décembre 2019 de finances initiale pour 2020 a simplifié l’article 266 nonies en supprimant cette ligne du tableau, et en indiquant que chaque installation se voit appliqué le tarif maximal du tableau pour chaque année majoré de 110 euros par tonne.
 <!-- /tableau -->
-
-Source : commission des finances, d’après l’article 266 nonies du code des douanes
-
-Note : la ligne A du tableau indiquait le tarif applicable aux installations non autorisées. L’article 63 de la loi n° 2019-1479 du 28 décembre 2019 de finances initiale pour 2020 a simplifié l’article 266 nonies en supprimant cette ligne du tableau, et en indiquant que chaque installation se voit appliqué le tarif maximal du tableau pour chaque année majoré de 110 euros par tonne.
 
 <!-- p. 437 -->
 <!-- entete-page: - 437 - -->
@@ -9856,8 +9868,9 @@ Pour les déchets réceptionnés dans une installation de traitement thermique d
 
 Évolution du tarif de TGAP pour les déchets réceptionnés dans une installation
 
-<!-- tableau id=p438-t147 pages=438 unite="(en euros par tonne)" -->
-de traitement thermique autorisée de déchets non dangereux
+<!-- tableau id=p438-t147 pages=438 -->
+- **Titre** : de traitement thermique autorisée de déchets non dangereux
+- **Unité** : (en euros par tonne)
 
 | Désignation des installations de traitement thermique des déchets non dangereux concernés | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | À compter de 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9870,23 +9883,23 @@ de traitement thermique autorisée de déchets non dangereux
 | G. Relevant à la fois des A, B et C | 3 | 3 | 8 | 11 | 12 | 14 | 15 |
 | H. Installations autorisées dont le rendement énergétique est supérieur ou égal à 0,70 et réalisant une valorisation énergétique des résides à haut pouvoir calorifique qui sont issus des opérations de tri performantes | - | - | 4 | 5,5 | 6 | 7 | 7,5 |
 | I. Autres installations autorisées | 15 | 15 | 20 | 22 | 23 | 24 | 25 |
+
+- **Note** : Le c) du I de l’article 266 nonies du code des douanes prévoit que lorsque plusieurs tarifs mentionnés à ce tableau sont applicables, le tarif le plus faible s’applique à l’assiette concernée.
+- **Source** : commission des finances, d’après l’article 266 nonies du code des douanes
 <!-- /tableau -->
-
-Note : Le c) du I de l’article 266 nonies du code des douanes prévoit que lorsque plusieurs tarifs mentionnés à ce tableau sont applicables, le tarif le plus faible s’applique à l’assiette concernée.
-
-Source : commission des finances, d’après l’article 266 nonies du code des douanes
 
 Les déchets radioactifs métalliques sont soumis à des tarifs spécifiques, présentés dans le tableau suivant.
 
-<!-- tableau id=p438-t706 pages=438 unite="(en euros par tonne)" -->
-Tarifs de la TGAP pour les déchets radioactifs métalliques
+<!-- tableau id=p438-t706 pages=438 -->
+- **Titre** : Tarifs de la TGAP pour les déchets radioactifs métalliques
+- **Unité** : (en euros par tonne)
 
 | 2024 | 2025 | 2026 | À partir de 2027 |
 | --- | --- | --- | --- |
 | 200 | 300 | 350 | 400 |
-<!-- /tableau -->
 
-Source : commission des finances, d’après l’article 266 nonies du code des douanes
+- **Source** : commission des finances, d’après l’article 266 nonies du code des douanes
+<!-- /tableau -->
 
 <!-- p. 439 -->
 <!-- entete-page: - 439 - -->
@@ -9894,7 +9907,7 @@ Source : commission des finances, d’après l’article 266 nonies du code des 
 Enfin, lorsque la TGAP concerne le stockage ou l’incération des déchets dangereux, ou l’émission de substances polluantes, son tarif est calculé à partir du tableau du B du 1 de l’article 266 nonies du code des douanes.
 
 <!-- tableau id=p439-t205 pages=439-440 -->
-Tarifs des autres composantes de la TGAP
+- **Titre** : Tarifs des autres composantes de la TGAP
 
 | Désignation des matières ou opérations imposables | Unité de perception | Quotité (en euros) |
 | --- | --- | --- |
@@ -9938,31 +9951,33 @@ Les tarifs réels sont donc plus importants que ceux indiqués par les tableaux 
 
 Tarifs de la TGAP pour les déchets radioactifs métalliques
 
-<!-- tableau id=p440-t670 pages=440 unite="(en euros par tonne)" -->
-en prenant en compte l’indexation à l’inflation
+<!-- tableau id=p440-t670 pages=440 -->
+- **Titre** : en prenant en compte l’indexation à l’inflation
+- **Unité** : (en euros par tonne)
 
 | 2024 | 2025 | 2026 | À partir de 2027 |
 | --- | --- | --- | --- |
 | 200 | 314,4 | 366,8 | 419,2 |
-<!-- /tableau -->
 
-Source : commission des finances, d’après le bulletin officiel des finances publiques, « BAREME - TCA - Taxe générale sur les activités polluantes » (BOI-BAREME-000039)
+- **Source** : commission des finances, d’après le bulletin officiel des finances publiques, « BAREME - TCA - Taxe générale sur les activités polluantes » (BOI-BAREME-000039)
+<!-- /tableau -->
 
 [^1]: 1 Identifiants juridiques : BOI-BAREME-000039.
 
 <!-- p. 441 -->
 <!-- entete-page: - 441 - -->
 
-<!-- tableau id=p441-t150 pages=441 unite="(en euros par tonne)" -->
-Tarifs de la TGAP pour les déchets dangereux en prenant en compte l’indexation à l’inflation
+<!-- tableau id=p441-t150 pages=441 -->
+- **Titre** : Tarifs de la TGAP pour les déchets dangereux en prenant en compte l’indexation à l’inflation
+- **Unité** : (en euros par tonne)
 
 | Opérations imposables | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- |
 | Déchets réceptionnés dans une installation autorisée de traitement thermique de déchets dangereux ou transférés vers une telle installation située dans un autre État | 13,51 | 14,23 | 14,91 |
 | Déchets réceptionnés dans une installation autorisée de stockage de déchets dangereux ou transférés vers une telle installation située dans un autre État | 27,01 | 28,44 | 29,81 |
-<!-- /tableau -->
 
-Source : commission des finances, d’après le bulletin officiel des finances publiques, « BAREME - TCA - Taxe générale sur les activités polluantes » (BOI-BAREME-000039)
+- **Source** : commission des finances, d’après le bulletin officiel des finances publiques, « BAREME - TCA - Taxe générale sur les activités polluantes » (BOI-BAREME-000039)
+<!-- /tableau -->
 
 En revanche, les tarifs de la TGAP pour les déchets non dangereux voués au stockage ou à l’incinération ne font pas actuellement l’objet d’une indexation sur l’inflation. Le 1 bis de l’article 266 nonies du code des douanes prévoit qu’ils le soient seulement à partir du 1er janvier 2026, c’est-à-dire au terme de la trajectoire actuelle de la TGAP pour ces types d’opérations.
 
@@ -10053,18 +10068,17 @@ Or, la France est le premier contributeur européen de cette « ressource propre
 Évolution de la contribution de la France à la ressources propres « plastique »
 
 <!-- tableau id=p445-t247 pages=445 -->
-entre 2022 et 2024
+- **Titre** : entre 2022 et 2024
 
 | Année | Emballages plastiques mis en marché (en mégatonnes) | Emballages plastiques recyclés (en mégatonnes) | Emballages plastiques non recyclés (en mégatonnes) | Taux recyclage | Équivalent ressource propre (en milliards d’euros) |
 | --- | --- | --- | --- | --- | --- |
 | 2022 | 2,433 | 0,612 | 1,821 | 25,2 % | 1,46 |
 | 2023 | 2,424 | 0,637 | 1,797 | 26,2 % | 1,44 |
 | 2024 | 2,416 | 0,669 | 1,795 | 27,2 % | 1,43 |
+
+- **Note** : le montant indiqué pour 2024 est une estimation.
+- **Source** : commission des finances, d’après le rapport fait au nom de la commission sur le soutien de l’État à la prévention et la valorisation des déchets ainsi qu’à l’économie circulaire, Christine Lavarde, 8 octobre 2025
 <!-- /tableau -->
-
-Note : le montant indiqué pour 2024 est une estimation.
-
-Source : commission des finances, d’après le rapport fait au nom de la commission sur le soutien de l’État à la prévention et la valorisation des déchets ainsi qu’à l’économie circulaire, Christine Lavarde, 8 octobre 2025
 
 En cumulé, la France a donc dépensé 4,3 milliards d’euros entre 2022 et 2024 pour payer cette contribution.
 
@@ -10134,7 +10148,7 @@ Le présent article prévoit de regrouper au sein des nouveaux articles L. 433-1
 La quasi-totalité de ces définitions sont des reprises ou des actualisations du droit existant.
 
 <!-- tableau id=p448-t331 pages=448 -->
-Comparaison des définitions en droit existant et droit proposé
+- **Titre** : Comparaison des définitions en droit existant et droit proposé
 
 | Terme défini | Définition proposée | Référence en droit proposé (CIBS) | Référence en droit existant |
 | --- | --- | --- | --- |
@@ -10193,7 +10207,7 @@ La liste des exemptions reprend celles de l’article 266 sexies du code des dou
 Références juridiques des exemptions applicables à la taxe sur les déchets
 
 <!-- tableau id=p451-t132 pages=451 -->
-mis en décharge, pour le droit existant et pour le droit proposé
+- **Titre** : mis en décharge, pour le droit existant et pour le droit proposé
 
 | Exemption | Référence en droit proposé (CIBS) | Référence en droit existant (article 266 sexies du code des douanes) |
 | --- | --- | --- |
@@ -10215,9 +10229,9 @@ mis en décharge, pour le droit existant et pour le droit proposé
 | Le déchet dangereux issu du traitement thermique de déchets taxés | Art. 433-51, 2° | II, 1 octies a) |
 | --- | --- | --- |
 | Application des exemptions pour les transferts transfrontaliers lorsque l’installation de destination ou les déchets sont exemptés | Art. 433-45, 3° | IV |
-<!-- /tableau -->
 
-Source : commission des finances
+- **Source** : commission des finances
+<!-- /tableau -->
 
 ## 3. La taxe sur les déchets incinérés
 
@@ -10230,7 +10244,7 @@ Tout comme pour la taxe sur les déchets mis en décharge, la liste des exemptio
 Références juridiques des exemptions pour la taxe sur l’incinération des déchets
 
 <!-- tableau id=p452-t552 pages=452-453 -->
-pour le droit existant et le droit proposé
+- **Titre** : pour le droit existant et le droit proposé
 
 | Exemption | Référence en droit proposé (CIBS) | Référence en droit existant (article 266 sexies du code des douanes, sauf mention contraire) |
 | --- | --- | --- |
@@ -10281,16 +10295,17 @@ En revanche, le tarif pour la mise en décharge des déchets dangereux reste ind
 
 Évolution des tarifs de la taxe sur les déchets
 
-<!-- tableau id=p454-t634 pages=454 unite="(en euros par tonne)" -->
-mis en décharge proposée par l’article
+<!-- tableau id=p454-t634 pages=454 -->
+- **Titre** : mis en décharge proposée par l’article
+- **Unité** : (en euros par tonne)
 
 |  | 2025 | 2026 | 2027 | 2028 | 2029 | 2030 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Non dangereux | 65 | 72 | 79 | 87 | 96 | 105 |
 | Dangereux | 29,81 | 30,36 | Indexation sur l’inflation | Indexation sur l’inflation | Indexation sur l’inflation | Indexation sur l’inflation |
-<!-- /tableau -->
 
-Source : commission des finances
+- **Source** : commission des finances
+<!-- /tableau -->
 
 <!-- p. 455 -->
 <!-- entete-page: - 455 - -->
@@ -10312,8 +10327,9 @@ Cet article maintient les tarifs réduits pour les installations à fort rendeme
 
 Évolution des tarifs de la taxe sur l’incinération des déchets
 
-<!-- tableau id=p456-t150 pages=456 unite="(en euros par tonne)" -->
-proposée par l’article
+<!-- tableau id=p456-t150 pages=456 -->
+- **Titre** : proposée par l’article
+- **Unité** : (en euros par tonne)
 
 | Dangerosité | Performance de l’installation | 2025 | 2026 | 2027 | 2028 | 2029 | 2030 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10321,9 +10337,9 @@ proposée par l’article
 | › | Inférieure à 65 % | 25 | 29 | 33 | 37 | 41 | 45 |
 | › | Installations autorisées dont le rendement énergétique est supérieur ou égal à 0,70 et réalisant une valorisation énergétique des résidus issus des opérations de tri performantes | 7,5 | 8 | 8,5 | 9 | 9,5 | 10 |
 | › Dangereux | - | 12,78 | 15,18 | Indexation sur l’inflation | Indexati on sur l’inflatio n | Indexat ion sur l’inflati on | Indexati on sur l’inflatio n |
-<!-- /tableau -->
 
-Source : commission des finances
+- **Source** : commission des finances
+<!-- /tableau -->
 
 ## 4. Le tarif de la taxe sur les déchets métalliques radioactifs demeure inchangé
 
@@ -10366,16 +10382,15 @@ Il est possible que plusieurs éco-organismes fassent partie de la même filièr
 Source : commission des finances, d’après le rapport fait au nom de la commission sur le soutien de l’État à la prévention et la valorisation des déchets ainsi qu’à l’économie circulaire, Christine Lavarde, 8 octobre 2025
 
 <!-- tableau id=p458-t366 pages=458 -->
-Liste des filières REP à la date du 30 septembre 2025
+- **Titre** : Liste des filières REP à la date du 30 septembre 2025
 
 | Filières REP antérieures à la loi Agec | Nouvelles filières créées par la loi Agec |
 | --- | --- |
 | 1. Emballages ménagers et papiers imprimés 2. Équipements électriques, électroniques et électroménagers 3. Véhicules 4. Batteries 5. Médicaments non utilisés 6. Pneus 7. Textiles, linges de maison et chaussures 8. Produits chimiques ménagers 9. Meubles 10. Bateaux de plaisance et de sport 11. Dispositifs médicaux perforants en autotraitement | 1. Bâtiments, produits et matériaux de construction 2. Emballages professionnels 3. Jouets 4. Articles de sport et de loisir 5. Articles de bricolage et de jardin 6. Huiles minérales 7. Tabac / Mégots 8. Gommes à mâcher synthétiques 9. Textiles sanitaires à usage unique 10. Engins de pêche contenant du plastique 11. Aides techniques médicales |
+
+- **Note** : Les filières « emballages ménagers » et « papiers imprimés » ont fusionné par la loi n° 2023-305 du 24 avril 2023 portant fusion des filières à responsabilité élargie des producteurs d’emballages ménagers et des producteurs de papier.
+- **Source** : commission des finances
 <!-- /tableau -->
-
-Note : Les filières « emballages ménagers » et « papiers imprimés » ont fusionné par la loi n° 2023-305 du 24 avril 2023 portant fusion des filières à responsabilité élargie des producteurs d’emballages ménagers et des producteurs de papier.
-
-Source : commission des finances
 
 ## Le nouvel article L. 433-107 du CIBS définit les emballages en plastique soumis à la taxe selon deux conditions cumulatives :
 
@@ -10400,15 +10415,16 @@ Le terme général est déterminé à partir du produit des facteurs suivant :
 
 - le tarif exposé dans le tableau suivant. Tout comme la taxe sur les déchets mis en décharge et la taxe sur l’incinération des déchets, le tarif de cette taxe suit une trajectoire croissante, et plus dynamique que celle de la TGAP « mise en décharge » et « incinération » : elle augmente de 30 euros tous les ans.
 
-<!-- tableau id=p459-t563 pages=459 unite="(en euros par tonne)" -->
-Tarif de la taxe sur les emballages plastiques en droit proposé
+<!-- tableau id=p459-t563 pages=459 -->
+- **Titre** : Tarif de la taxe sur les emballages plastiques en droit proposé
+- **Unité** : (en euros par tonne)
 
 | 2026 | 2027 | 2028 | 2029 | 2030 |
 | --- | --- | --- | --- | --- |
 | 30 | 60 | 90 | 120 | 150 |
-<!-- /tableau -->
 
-Source : commission des finances
+- **Source** : commission des finances
+<!-- /tableau -->
 
 [^1]: 1 Cette part est elle-même déterminé à partir du quotient entre, au numérateur, la masse d’emballages en plastique produits au titre desquels le redevable met en œuvre des responsabilités élargies, et au dénominateur, la masse d’emballages en plastique pour l’ensemble des responsabilités élargies mises en œuvre au titre des emballages produits.
 
@@ -10487,8 +10503,9 @@ La majoration optionnelle introduite par l’article 104 de la loi n° 2023-1322
 
 Bien que la réforme se traduise par une diminution du taux de TVA pour les prestations de collecte des déchets par les collectivités, le bilan financier global de la réforme est positif pour l’État dès 2026. La hausse de la TGAP « mise en décharge » et « incinération » suffit à compenser les pertes de TVA, et à cela il faut ajouter le produit de la nouvelle taxe sur les emballages plastiques, qui est intégralement reversé à l’État.
 
-<!-- tableau id=p462-t592 pages=462 unite="(en millions d’euros)" -->
-Bilan financier de la réforme pour l’État
+<!-- tableau id=p462-t592 pages=462 -->
+- **Titre** : Bilan financier de la réforme pour l’État
+- **Unité** : (en millions d’euros)
 
 | Année | 2026 | 2027 | 2028 |
 | --- | --- | --- | --- |
@@ -10498,9 +10515,9 @@ Bilan financier de la réforme pour l’État
 | TGAP emballage plastique | \+ 29 | \+ 56 | \+ 150 |
 | Total | \+ 31 | \+ 93 | \+ 225 |
 | Total sans la TGAP emballage plastique | \+ 2 | \+ 37 | \+ 75 |
-<!-- /tableau -->
 
-Source : commission des finances, d’après l’évaluation préalable de l’article
+- **Source** : commission des finances, d’après l’évaluation préalable de l’article
+<!-- /tableau -->
 
 <!-- p. 463 -->
 <!-- entete-page: - 463 - -->
@@ -10547,8 +10564,9 @@ Ainsi, les collectivités seraient gagnantes en 2026 (+ 34 millions d’euros) e
 <!-- p. 465 -->
 <!-- entete-page: - 465 - -->
 
-<!-- tableau id=p465-t137 pages=465 unite="(en millions d’euros)" -->
-Bilan financier de la réforme proposée pour les collectivités
+<!-- tableau id=p465-t137 pages=465 -->
+- **Titre** : Bilan financier de la réforme proposée pour les collectivités
+- **Unité** : (en millions d’euros)
 
 | Année | 2026 | 2027 | 2028 |
 | --- | --- | --- | --- |
@@ -10557,9 +10575,9 @@ Bilan financier de la réforme proposée pour les collectivités
 | TGAP incinération | - 10 | - 20 | - 30 |
 | TGAP emballage plastique | 0 | 0 | 0 |
 | Total | \+ 34 | \+ 11 | - 13 |
-<!-- /tableau -->
 
-Source : commission des finances, d’après l’évaluation préalable de l’article
+- **Source** : commission des finances, d’après l’évaluation préalable de l’article
+<!-- /tableau -->
 
 C. LA TAXE SUR LES EMBALLAGES PLASTIQUES EST UN DISPOSITIF TROP FRAGILE JURIDIQUEMENT POUR ÊTRE ADOPTÉ
 
@@ -10572,8 +10590,9 @@ Contrairement à la taxe sur la mise en décharge et celle sur les déchets inci
 <!-- p. 466 -->
 <!-- entete-page: - 466 - -->
 
-<!-- tableau id=p466-t137 pages=466 unite="(en millions d’euros)" -->
-Bilan financier de la réforme pour les entreprises
+<!-- tableau id=p466-t137 pages=466 -->
+- **Titre** : Bilan financier de la réforme pour les entreprises
+- **Unité** : (en millions d’euros)
 
 | Année | 2026 | 2027 | 2028 |
 | --- | --- | --- | --- |
@@ -10582,9 +10601,9 @@ Bilan financier de la réforme pour les entreprises
 | TGAP incinération | - 2 | - 5 | - 7 |
 | TGAP emballage plastique | - 29 | - 56 | - 150 |
 | Total | - 45 | - 84 | - 192 |
-<!-- /tableau -->
 
-Source : commission des finances, d’après l’évaluation préalable de l’article
+- **Source** : commission des finances, d’après l’évaluation préalable de l’article
+<!-- /tableau -->
 
 La trajectoire de de cette nouvelle taxe sur les emballages plastiques est également bien plus rapide que celle de la taxe sur les déchets mis en déchets et celle sur les déchets incinérés, qui correspondent aux composantes traditionnelles de la TGAP sur les déchets.
 
@@ -11137,7 +11156,7 @@ Pour les autres produits, le niveau de taxation envisagé reprend les éléments
 Taux, tarifs et minima de perception de l’accise exigible en métropole pour les catégories fiscales définies aux articles L. 314-13 à L. 314-15-1,
 
 <!-- tableau id=p490-t145 pages=490 -->
-pour les années 2025 et 2026, selon le droit proposé
+- **Titre** : pour les années 2025 et 2026, selon le droit proposé
 
 | Catégorie fiscale | Paramètres de l’accise | Montant applicable en 2025 | Montant applicable en 2026 |
 | --- | --- | --- | --- |
@@ -11153,9 +11172,9 @@ pour les années 2025 et 2026, selon le droit proposé
 |  | Taux (en %) | 51,4 | Sans changement |
 | › Tabacs à chauffer commercialisés en bâtonnets | Tarif (en euros/1 000 unités) | 41,1 | 50,9 |
 |  | Minimum de perception (en euros/1 000 unités) | 303,8 | 336 |
-<!-- /tableau -->
 
-Source : commission des finances d’après l’article 23 du projet de loi de finances pour 2026
+- **Source** : commission des finances d’après l’article 23 du projet de loi de finances pour 2026
+<!-- /tableau -->
 
 <!-- p. 491 -->
 <!-- entete-page: - 491 - -->
@@ -11163,7 +11182,7 @@ Source : commission des finances d’après l’article 23 du projet de loi de f
 Taux, tarifs et minima de perception de l’accise exigible en métropole pour les catégories fiscales définies aux articles L. 314-15-2 à L. 314-16,
 
 <!-- tableau id=p491-t145 pages=491 -->
-pour l’année 2026, selon le droit proposé
+- **Titre** : pour l’année 2026, selon le droit proposé
 
 | Catégorie fiscale | Paramètres de l’accise | Montant applicable en 2026 |
 | --- | --- | --- |
@@ -11172,16 +11191,15 @@ pour l’année 2026, selon le droit proposé
 |  | Minimum de perception (en euros/1 000 grammes) | 1 267,9 |
 | Produit du vapotage faiblement nicotinés | Tarif (en euros/1 000 millilitres) | 30 |
 | Produits du vapotage fortement nicotinés | Tarif (en euros/1 000 millilitres) | 50 |
+
+- **Lecture** : les modifications par rapport au droit existant sont représentées en gras.
+- **Source** : commission des finances d’après l’article 23 du projet de loi de finances pour 2026
 <!-- /tableau -->
-
-Note de lecture : les modifications par rapport au droit existant sont représentées en gras.
-
-Source : commission des finances d’après l’article 23 du projet de loi de finances pour 2026
 
 Taux, tarifs et minima de perception de l’accise exigible en métropole pour les catégories fiscales définies aux articles L. 314-16-1 et L. 314-16-2,
 
 <!-- tableau id=p491-t474 pages=491 -->
-pour les années 2025 et 2026, selon le droit proposé
+- **Titre** : pour les années 2025 et 2026, selon le droit proposé
 
 | Catégorie fiscale | Paramètres de l’accise | Montant applicable en 2025 | Montant applicable en 2026 |
 | --- | --- | --- | --- |
@@ -11191,11 +11209,10 @@ pour les années 2025 et 2026, selon le droit proposé
 |  | Taux (en %) | 51,4 | Sans changement |
 | › Autres produits à fumer | Tarif (en euros/1 000 grammes) | 35,9 | Indexation |
 |  | Minimum de perception (en euros/1 000 grammes) | 152,4 | Indexation |
+
+- **Lecture** : les modifications par rapport au droit existant sont représentées en gras.
+- **Source** : commission des finances d’après l’article 23 du projet de loi de finances pour 2026
 <!-- /tableau -->
-
-Note de lecture : les modifications par rapport au droit existant sont représentées en gras.
-
-Source : commission des finances d’après l’article 23 du projet de loi de finances pour 2026
 
 <!-- p. 492 -->
 <!-- entete-page: - 492 - -->
@@ -11205,15 +11222,15 @@ Taux, tarifs et minima de perception de l’accise exigible en métropole
 pour les catégories fiscales définies aux articles L. 314-17 et L. 314-18,
 
 <!-- tableau id=p492-t145 pages=492 -->
-pour l’année 2026, selon le droit proposé
+- **Titre** : pour l’année 2026, selon le droit proposé
 
 | Catégorie fiscale | Paramètres de l’accise | Montant applicable en 2026 |
 | --- | --- | --- |
 | Tabacs à mâcher | Taux (en %) | 40,7 |
 | Tabacs à priser | Taux (en %) | 58,1 |
-<!-- /tableau -->
 
-Source : commission des finances d’après l’article 23 du projet de loi de finances pour 2026
+- **Source** : commission des finances d’après l’article 23 du projet de loi de finances pour 2026
+<!-- /tableau -->
 
 Par ailleurs, à l’instar des boissons alcooliques, les 1° à 4 ° du I du présent article, qui modifient respectivement le 1° du A de l’article 278-0 bis, le d du 3° bis de l’article 278 bis, la fin du a bis, du m et du n de l’article 279 et le d du 5° du 1 du I de l’article 297 du CGI, prévoient d’exclure des taux réduits de TVA les produits à fumer soumis à l’accise.
 
@@ -11593,8 +11610,9 @@ Cette croissance concerne l’ensemble des crédits d’impôt, mais l’augment
 <!-- p. 510 -->
 <!-- entete-page: - 510 - -->
 
-<!-- tableau id=p510-t131 pages=510 unite="(en millions d’euros et en %)" -->
-Évolution du coût des différents crédits d’impôt en dix ans
+<!-- tableau id=p510-t131 pages=510 -->
+- **Titre** : Évolution du coût des différents crédits d’impôt en dix ans
+- **Unité** : (en millions d’euros et en %)
 
 |  | 2016 | 2026 | Variation 2016/2026 |
 | --- | --- | --- | --- |
@@ -11602,23 +11620,24 @@ Cette croissance concerne l’ensemble des crédits d’impôt, mais l’augment
 | CIA | 70 | 263 | 275,71 % |
 | C2I | 12 | 125 | 941,67 % |
 | SOFICA | 22 | 35 | 59,09 % |
-<!-- /tableau -->
 
-Source : commission des finances d’après les données du CNC
+- **Source** : commission des finances d’après les données du CNC
+<!-- /tableau -->
 
 Le montant des dépenses éligibles à l’ensemble des crédits d’impôt a très fortement augmenté au cours des dernières années, pour atteindre 2,9 milliards d’euros en 2024, à peine en deçà du maximum de 3 milliards d’euros atteint en 2023, mais supérieur de 860 millions d’euros à 2019 (+ 41 %) qui était déjà une année où l’activité était soutenue.
 
-<!-- tableau id=p510-t381 pages=510 unite="(en nombre d’œuvres et en heures)" -->
-Évolution des œuvres éligibles aux crédits d’impôt
+<!-- tableau id=p510-t381 pages=510 -->
+- **Titre** : Évolution des œuvres éligibles aux crédits d’impôt
+- **Unité** : (en nombre d’œuvres et en heures)
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’œuvres agréées au CIC | 143 | 146 | 161 | 170 | 176 | 138 | 216 | 157 | 192 | 174 |
 | Nombre d’œuvres agréées au C2I | 24 | 44 | 75 | 74 | 75 | 75 | 92 | 133 | 133 | 95 |
 | Nombre d’heures de programme agréées au CIA | 1 331 | 1 436 | 1 552 | 1 641 | 1 763 | 1 618 | 2 286 | 1 960 | 2 304 | 2 388 |
-<!-- /tableau -->
 
-Source : commission des finances d’après les données du CNC
+- **Source** : commission des finances d’après les données du CNC
+<!-- /tableau -->
 
 Le rapport d’évaluation des crédits d’impôt publié en 2024 par le CNC1 se félicite curieusement de cette fuite en avant de la dépense fiscale, censée être portée au crédit de l’efficacité des crédits d’impôt.
 
@@ -11726,11 +11745,10 @@ Franchises en base de droit commun
 | › | Année N -1 | 58 600 | 23 700 |
 | ›› Après révision | Année N -1 | 50 000 | 35 000 |
 | › | Année N | 55 000 | 38 500 |
+
+- **Note** : l’année N-2 désigne la pénultième année civile ; l’année N-1 désigne l’année civile précédente ; l’année N désigne l’année en cours.
+- **Source** : commission des finances d’après l’article 293 B du CGI
 <!-- /tableau -->
-
-Note : l’année N-2 désigne la pénultième année civile ; l’année N-1 désigne l’année civile précédente ; l’année N désigne l’année en cours.
-
-Source : commission des finances d’après l’article 293 B du CGI
 
 En vertu de l’article 293 D du CGI, les cessions de biens d’investissement corporels ou incorporels de l’assujetti ne sont pas prises en considération pour la détermination du chiffre d’affaires servant de référence pour l’application de la franchise en base de TVA.
 
@@ -11827,8 +11845,9 @@ Les conséquences de ce dispositif pour les différentes activités concernées 
 
 - enfin, les seuils propres aux avocats, auteurs et artistes-interprètes sont supprimés et fondus dans le seuil de droit commun de 37 500 euros, contre 50 000 euros pour les activités dites « cœur de métier » et 35 000 euros pour les activités dites « connexes », soit un total de 85 000 euros actuellement.
 
-<!-- tableau id=p520-t410 pages=520 unite="(en euros)" -->
-Seuils de chiffre d’affaires annuel applicables avant et après la révision du régime de la franchise en base de TVA proposée par le PLF 2026
+<!-- tableau id=p520-t410 pages=520 -->
+- **Titre** : Seuils de chiffre d’affaires annuel applicables avant et après la révision du régime de la franchise en base de TVA proposée par le PLF 2026
+- **Unité** : (en euros)
 
 | Franchises en base de droit commun | + | Franchises en base de droit commun › Livraisons de biens, ventes à consommer sur place et prestations d’hébergement | Franchises en base de droit commun › Livraisons de biens, ventes à consommer sur place et prestations d’hébergement | Franchises en base de droit commun › Autres prestations de services |
 | --- | --- | --- | --- | --- |
@@ -11848,11 +11867,10 @@ Seuils de chiffre d’affaires annuel applicables avant et après la révision d
 | ›› | Année N | 41 250 |  |  |
 | ›› Droit proposé | Année N -1 | 25 000 |  |  |
 | ›› | Année N | 27 500 |  |  |
+
+- **Note** : l’année N-1 désigne l’année civile précédente ; l’année N désigne l’année en cours.
+- **Source** : commission des finances d’après l’article 293 B du CGI et l’article 25 du PLF 2026
 <!-- /tableau -->
-
-Note : l’année N-1 désigne l’année civile précédente ; l’année N désigne l’année en cours.
-
-Source : commission des finances d’après l’article 293 B du CGI et l’article 25 du PLF 2026
 
 <!-- p. 521 -->
 <!-- entete-page: - 521 - -->
@@ -11924,8 +11942,9 @@ Au total, tous secteurs confondus, le dispositif proposé par le Gouvernement da
 <!-- p. 524 -->
 <!-- entete-page: - 524 - -->
 
-<!-- tableau id=p524-t150 pages=524 unite="(en unités)" -->
-Nombre d’entités concernées par la perte du bénéfice de la franchise en base de TVA par rapport à la situation antérieure à la LFI 2025, par secteur d’activité
+<!-- tableau id=p524-t150 pages=524 -->
+- **Titre** : Nombre d’entités concernées par la perte du bénéfice de la franchise en base de TVA par rapport à la situation antérieure à la LFI 2025, par secteur d’activité
+- **Unité** : (en unités)
 
 | Secteur d’activité | Nombre d’entités concernées par la perte du bénéfice de la franchise en base de TVA |
 | --- | --- |
@@ -11935,9 +11954,9 @@ Nombre d’entités concernées par la perte du bénéfice de la franchise en ba
 | Autres secteurs | 5 000 |
 | Construction | 55 000 |
 | Total | 90 000 |
-<!-- /tableau -->
 
-Source : commission des finances d’après l’évaluation préalable annexée au PLF 2026
+- **Source** : commission des finances d’après l’évaluation préalable annexée au PLF 2026
+<!-- /tableau -->
 
 Dans le cadre des travaux de la mission d’information « flash »1 comme de l’examen2 de la proposition de loi ayant abouti à la loi n° 2025-1044 du 3 novembre 2025, la commission des finances a souligné la multiplicité des secteurs d’activités et des professions affectés par la révision du régime de la franchise en base de TVA, au-delà du seul secteur de la construction.
 
@@ -13493,8 +13512,9 @@ Enfin, un tarif minoré de 50 euros est applicable à certains titres de séjour
 
 Montant des taxes perçues à l’occasion de la délivrance
 
-<!-- tableau id=p598-t150 pages=598 unite="(en euros)" -->
-ou du renouvellement d’un titre de séjour
+<!-- tableau id=p598-t150 pages=598 -->
+- **Titre** : ou du renouvellement d’un titre de séjour
+- **Unité** : (en euros)
 
 | Article du CESEDA | Publics concernés | Montant de la taxe |
 | --- | --- | --- |
@@ -13514,9 +13534,9 @@ ou du renouvellement d’un titre de séjour
 | › L. 426-5, L. 426-6 et L. 426-7 | Étrangers titulaires d’une rente d’accident du travail ou de maladie professionnelle | 50 |
 | › L. 426-22 | Étrangers effectuant un séjour de jeune fille au pair | 50 |
 | › L. 426-23 | Étrangers stagiaires | 50 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat
+- **Source** : commission des finances du Sénat
+<!-- /tableau -->
 
 <!-- p. 599 -->
 <!-- entete-page: - 599 - -->
@@ -13635,7 +13655,7 @@ Cette taxe devrait générer 6 millions de recettes supplémentaires en 2026 sel
 Synthèse des diverses majorations et créations de taxes et droits de timbre
 
 <!-- tableau id=p604-t151 pages=604 -->
-prévues par le présent article 30 pour les étrangers
+- **Titre** : prévues par le présent article 30 pour les étrangers
 
 | Taxe ou droit de timbre concerné | Montant existant (en euros) | Montant proposé (en euros) | Rendement attendu pour 2026 (en millions d’euros) |
 | --- | --- | --- | --- |
@@ -13649,9 +13669,9 @@ prévues par le présent article 30 pour les étrangers
 | Taxe pour la délivrance et le renouvellement d’une autorisation provisoire de séjour – article L. 436-1, II du CESEDA | / | 100 | 3,7 |
 | Taxe pour l’échange de permis de conduire étranger (article L. 421-168 et suivants du CIBS) | / | 40 | 6 |
 | RENDEMENT TOTAL |  |  | 158,4 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après les données figurant dans l’évaluation préalable du présent article
+- **Source** : commission des finances du Sénat, d’après les données figurant dans l’évaluation préalable du présent article
+<!-- /tableau -->
 
 <!-- p. 605 -->
 <!-- entete-page: - 605 - -->
@@ -13976,8 +13996,9 @@ La loi de programmation des finances publiques pour la période 2023 à 20274 pr
 <!-- p. 619 -->
 <!-- entete-page: - 619 - -->
 
-<!-- tableau id=p619-t150 pages=619 unite="(en milliards d’euros courants, à périmètre constant)" -->
-Trajectoire d’évolution des concours financiers de l’État aux collectivités territoriales fixée par la LPFP 2023-2027
+<!-- tableau id=p619-t150 pages=619 -->
+- **Titre** : Trajectoire d’évolution des concours financiers de l’État aux collectivités territoriales fixée par la LPFP 2023-2027
+- **Unité** : (en milliards d’euros courants, à périmètre constant)
 
 |  | 2023 | 2024 | 2025 | 2026 | 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -13985,9 +14006,9 @@ Trajectoire d’évolution des concours financiers de l’État aux collectivit�
 | Taxe sur la valeur ajoutée affectée aux régions | 5,09 | 5,38 | 5,58 | 5,78 | 6,01 |
 | Autres concours (crédits RCT et PSR hors FCTVA) | 41,06 | 41,5 | 41,74 | 42 | 42,25 |
 | Total des concours financiers de l’État aux collectivités territoriales (hors mesures exceptionnelles) | 52,85 | 53,98 | 54,94 | 55,66 | 56,04 |
-<!-- /tableau -->
 
-Source : article 14 de la LPFP 2023-2027
+- **Source** : article 14 de la LPFP 2023-2027
+<!-- /tableau -->
 
 Elle inclut ainsi les prélèvements sur recettes de l’État établis au profit des collectivités territoriales et les crédits du budget général relevant de la mission « Relations avec les collectivités territoriales ».
 
@@ -14054,7 +14075,7 @@ Ce montant de DGF, en LFI 2025, représente 60,6 % des PSR, 50,1 % du total des 
 Évolution des transferts financiers entre la LFI 2021 et la LFI 2025
 
 <!-- tableau id=p623-t137 pages=623 -->
-(autorisations d’engagement en milliards d’euros)
+- **Titre** : (autorisations d’engagement en milliards d’euros)
 
 |  | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -14069,9 +14090,9 @@ Ce montant de DGF, en LFI 2025, représente 60,6 % des PSR, 50,1 % du total des 
 | III - Fiscalité transférée (hors formation professionnelle et apprentissage) | 37,3 | 40,0 | 38,3 | 38,7 | 38,6 |
 | IV - Financement de la formation professionnelle et de l’apprentissage | 0,9 | 0,9 | 0,8 | 0,8 | 1,3 |
 | V - TICPE-DRONISEP1 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
-<!-- /tableau -->
 
-Source : commission des finances d’après la documentation budgétaire
+- **Source** : commission des finances d’après la documentation budgétaire
+<!-- /tableau -->
 
 C. LE REMPLACEMENT EN 2018 DE LA DGF DES RÉGIONS PAR UNE FRACTION DE TVA DYNAMIQUE
 
@@ -14141,8 +14162,9 @@ Le tableau suivant présente les réductions opérées chaque année sur les dif
 
 Montants annuels des réductions des « variables d’ajustement »
 
-<!-- tableau id=p627-t222 pages=627 unite="(en millions d’euros)" -->
-dans les lois de finances (2013-2025) et solde restant fin 2025
+<!-- tableau id=p627-t222 pages=627 -->
+- **Titre** : dans les lois de finances (2013-2025) et solde restant fin 2025
+- **Unité** : (en millions d’euros)
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | Solde restant |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14173,8 +14195,9 @@ A. UNE DGF INCHANGÉE À PÉRIMÈTRE CONSTANT, DONT LA HAUSSE MARQUÉE NE REFLÈ
 
 Le A du I de l’article 31 fixe une DGF à 32,6 milliards d’euros pour 2026, principalement sous l’effet de la rebudgétisation de l’ancienne DGF des régions (soit une hausse de 18,9 % par rapport à la LFI 2025).
 
-<!-- tableau id=p628-t328 pages=628 unite="(en euros)" -->
-Montant de la dotation globale de fonctionnement dans le PLF 2026
+<!-- tableau id=p628-t328 pages=628 -->
+- **Titre** : Montant de la dotation globale de fonctionnement dans le PLF 2026
+- **Unité** : (en euros)
 
 |  | Prélèvement sur les recettes de l'État au titre de la dotation globale de fonctionnement | Mesure de périmètre PLF26 |
 | --- | --- | --- |
@@ -14184,9 +14207,9 @@ Montant de la dotation globale de fonctionnement dans le PLF 2026
 | Autres mesures de périmètre1 |  | 11 286 758 |
 | Mesure de périmètre PLF26 (B) |  | 5 183 681 189 |
 | PLF 2026 (périmètre courant) = (A) + (B) | 32 578 368 022 |  |
-<!-- /tableau -->
 
-Source : commission des finances d’après la documentation budgétaire
+- **Source** : commission des finances d’après la documentation budgétaire
+<!-- /tableau -->
 
 La rebudgétisation de la DGF des régions s’opère de la manière suivante :
 
@@ -14274,8 +14297,9 @@ Le présent article fixe le périmètre et les montants pour 2026 des variables 
 
 - le FDPTP (I de l’article 1648 A du code général des impôts) : la dotation est fixée à 164 278 401 euros, soit une minoration de 50 millions d’euros.
 
-<!-- tableau id=p632-t461 pages=632 unite="(en millions d’euros)" -->
-Évolution des variables d’ajustement entre 2020 et 2026
+<!-- tableau id=p632-t461 pages=632 -->
+- **Titre** : Évolution des variables d’ajustement entre 2020 et 2026
+- **Unité** : (en millions d’euros)
 
 |  | DTCE › Dept | DTCE › ∆ | DTCE › Rég. | DTCE › ∆ | DCRTP › Dept | DCRTP › ∆ | DCRTP › Rég. | DCRTP › ∆ | DCRTP › Bloc com. | DCRTP › ∆ | FDPTP | ∆ | VM | ∆ | Total | ∆ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14286,9 +14310,9 @@ Le présent article fixe le périmètre et les montants pour 2026 des variables 
 | 2024 | 362 | 0 | 16 | 0 | 1 243 | -20 | 467 | 0 | 1 130 | -15 | 272 | -12 | 48 | 0 | 3 539 | -47 |
 | 2025 | 362 | 0 | 16 | 0 | 1 204 | -39 | 278 | -189 | 929 | -201 | 214 | -58 | 48 | 0 | 3 052 | -487 |
 | 2026 | 362 | 0 | 8 | -8 | 1 174 | -30 | 98 | -181 | 670 | -258 | 164 | -50 | 48 | 0 | 2 525 | -527 |
-<!-- /tableau -->
 
-Source : commission des finances d’après documents budgétaires
+- **Source** : commission des finances d’après documents budgétaires
+<!-- /tableau -->
 
 Ainsi, le champ des variables d’ajustement n’est pas élargi par rapport aux années précédentes mais les montants de certaines minorations ont évolué de sorte que, en 2026, la minoration proposée, soit 527 millions d’euros, est supportée à hauteur de 308 millions d’euros par le bloc communal (contre 259 millions d’euros en 2025), de 189 millions d’euros par
 
@@ -14325,7 +14349,7 @@ A. SI L’ARTICLE 31 CONTRIBUE À UNE BAISSE DES CONCOURS FINANCIERS POUR 2026, 
 Évolution des concours financiers entre la LFI 2025 et le PLF 2026
 
 <!-- tableau id=p634-t275 pages=634 -->
-(AE, en millions d’euros)
+- **Titre** : (AE, en millions d’euros)
 
 |  | LFI 2025 | PLF 2026 | Évolution en M€ | Évolution en % |
 | --- | --- | --- | --- | --- |
@@ -14341,9 +14365,9 @@ A. SI L’ARTICLE 31 CONTRIBUE À UNE BAISSE DES CONCOURS FINANCIERS POUR 2026, 
 | Total des transferts financiers | 105 242 | 106 872 | \+ 1 630 | \+ 1,5% |
 | Fractions compensatrices de TVA en contrepartie de réformes fisc | 47 119 | 47 021 | - 98 | - 0,2% |
 | Total des transferts financiers élargis | 152 361 | 153 893 | \+ 1 532 | \+ 1,0% |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après les documents budgétaires
+- **Source** : commission des finances du Sénat, d’après les documents budgétaires
+<!-- /tableau -->
 
 Parmi les principales évolutions, on relève que :
 
@@ -14959,8 +14983,9 @@ Ces fractions étaient également contemporaines, c’est-à-dire qu’elles év
 
 Ce caractère dynamique a conduit à une progression importante des recettes de TVA perçues par les collectivités territoriales : la Cour des comptes constatait en effet « une progression des produits de la fiscalité tirée par la TVA », cette progression expliquant « à elle seule 40 % environ de l’augmentation globale des recettes fiscales des collectivités en 20222 ».
 
-<!-- tableau id=p662-t473 pages=662 unite="(en milliards d’euros)" -->
-Évolution des fractions de TVA affectées aux collectivités territoriales
+<!-- tableau id=p662-t473 pages=662 -->
+- **Titre** : Évolution des fractions de TVA affectées aux collectivités territoriales
+- **Unité** : (en milliards d’euros)
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024* |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14976,10 +15001,9 @@ Ce caractère dynamique a conduit à une progression importante des recettes de 
 | dont ex-CVAE |  |  |  |  |  | 6,2 | 6,2 |
 | Total | 4,2 | 4,3 | 4,0 | 37,1 | 40,4 | 50,8 | 51,4 |
 
-* Les données pour 2025 sont identiques aux données pour 2024.
+- **Note** : * Les données pour 2025 sont identiques aux données pour 2024.
+- **Source** : commission des finances, d’après la Cour des comptes
 <!-- /tableau -->
-
-Source : commission des finances, d’après la Cour des comptes
 
 [^1]: 1 Article 136 de la loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024. 2 Cour des comptes, Les finances publiques locales 2023, Fascicule n° 1, septembre 2023.
 
@@ -15084,17 +15108,18 @@ Le montant de l’épargne brute a ainsi été divisé par plus de deux entre 20
 
 Pour 2026, les prévisions font état d’une nouvelle hausse des DMTO, de 7,7 %, le produit de cette imposition s’établissant à 15,2 milliards d’euros selon les prévisions sous-jacentes au PLF 2026. Le dynamisme retrouvé des DMTO doit toutefois être nuancée, puisqu’environ la moitié est due à la faculté, ouverte par l’article 116 de la loi de finances pour 20252 aux départements, de rehausser le taux des DMTO de 0,5 point.
 
-<!-- tableau id=p667-t546 pages=667 unite="(en millions d’euros et en pourcentage)" -->
-Hypothèses des recettes de DMTO dans le PLF 2026
+<!-- tableau id=p667-t546 pages=667 -->
+- **Titre** : Hypothèses des recettes de DMTO dans le PLF 2026
+- **Unité** : (en millions d’euros et en pourcentage)
 
 |  | Exécution 2024 | Prévision 2025 (PLF 2026) | Prévision 2026 (PLF 2026) | 2025/2024 | 2026/2025 |
 | --- | --- | --- | --- | --- | --- |
 | Effet assiette | 12 875 | 14 305 | 15 157 |  | \+ 6,0 % |
 | Effet taux | 0 | 600 | 900 |  | \+ 50,0 % |
 | TOTAL | 12 875 | 14 905 | 16 057 | \+ 15,8 % | \+ 7,7 % |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat
+- **Source** : commission des finances du Sénat
+<!-- /tableau -->
 
 De même, les charges des départements, et notamment les dépenses d’aide sociale, augmentent fortement. La Cour des comptes note en effet qu’en 2024, les charges de fonctionnement des départements ont atteint 66,2 milliards d’euros, soit une hausse de 3,4 %, dont 1,4 point en volume.
 
@@ -15366,8 +15391,9 @@ Cette progression est cependant trompeuse : elle est portée par une hausse de l
 
 Le présent article inscrit le montant budgété pour 2026 de trente prélèvements sur recettes. Pour plus de lisibilité, ces prélèvements sur recettes sont regroupés en cinq catégories : la dotation globale de fonctionnement (DGF, dont le montant est défini à l’article 31 du présent projet de loi de finances), le fonds de compensation pour la taxe sur la valeur ajoutée (FCTVA, qui fait par ailleurs l’objet de l’article 32 du présent projet de loi de finances), les variables d’ajustement (qui sont modifiées à l’article 31 du présent projet de loi de finances), et les autres compensations fiscales et les autres prélèvements sur recette.
 
-<!-- tableau id=p679-t467 pages=679 unite="(en millions d’euros)" -->
-Évolution des PSR CT par catégorie
+<!-- tableau id=p679-t467 pages=679 -->
+- **Titre** : Évolution des PSR CT par catégorie
+- **Unité** : (en millions d’euros)
 
 |  | LFI 2025 | PLF 2026 | Évolution |
 | --- | --- | --- | --- |
@@ -15377,9 +15403,9 @@ Le présent article inscrit le montant budgété pour 2026 de trente prélèveme
 | Autres compensations fiscales | 5 160,6 | 4 565,8 | - 594,8 |
 | Autres | 1 971,0 | 1 979,1 | \+ 8,1 |
 | Total | 45 231,9 | 49 514,7 | \+ 4 282,8 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat à partir de la documentation budgétaire
+- **Source** : commission des finances du Sénat à partir de la documentation budgétaire
+<!-- /tableau -->
 
 <!-- p. 680 -->
 <!-- entete-page: - 680 - -->
@@ -15392,8 +15418,9 @@ La DGF proposée pour 2026 correspond à un gel par rapport à 2025 : gel de la 
 
 La hausse enregistrée ne constitue donc aucunement une hausse des concours financiers aux collectivités territoriales, étant compensé par la suppression de la fraction de TVA qui avait été attribuée aux régions en contrepartie de la débudgétisation de la DGF des régions (voir le commentaire de l’article 31 au sein du présent rapport).
 
-<!-- tableau id=p680-t399 pages=680 unite="(en euros)" -->
-Montant de la dotation globale de fonctionnement dans le PLF 2026
+<!-- tableau id=p680-t399 pages=680 -->
+- **Titre** : Montant de la dotation globale de fonctionnement dans le PLF 2026
+- **Unité** : (en euros)
 
 |  | Prélèvement sur les recettes de l’État au titre de la dotation globale de fonctionnement | Mesure de périmètre PLF 2026 |
 | --- | --- | --- |
@@ -15403,9 +15430,9 @@ Montant de la dotation globale de fonctionnement dans le PLF 2026
 | Autres mesures de périmètre1 |  | 11 286 758 |
 | Mesure de périmètre PLF 2026 (B) |  | 5 183 681 189 |
 | PLF 2026 (périmètre courant) = (A) + (B) | 32 578 368 022 |  |
-<!-- /tableau -->
 
-Source : commission des finances d’après la documentation budgétaire
+- **Source** : commission des finances d’après la documentation budgétaire
+<!-- /tableau -->
 
 B. UNE HAUSSE DU FONDS DE COMPENSATION POUR LA TAXE SUR LA VALEUR AJOUTÉE (FCTVA)
 
@@ -15435,8 +15462,9 @@ Il peut par ailleurs être observé que l’effort demandé aux collectivités e
 <!-- p. 682 -->
 <!-- entete-page: - 682 - -->
 
-<!-- tableau id=p682-t246 pages=682 unite="(en millions d’euros)" -->
-Évolution des variables d’ajustement et autres compensations fiscales entre 2025 et 2026
+<!-- tableau id=p682-t246 pages=682 -->
+- **Titre** : Évolution des variables d’ajustement et autres compensations fiscales entre 2025 et 2026
+- **Unité** : (en millions d’euros)
 
 |  | LFI 2025 | PLF 2026 | Évolution |
 | --- | --- | --- | --- |
@@ -15471,8 +15499,9 @@ D. LES AUTRES PRÉLÈVEMENTS SUR RECETTES SONT MAINTENUS ESSENTIELLEMENT INCHANG
 
 Les autres prélèvements sur recettes institués visent à soutenir certaines politiques, certains acteurs ou certaines localités. Ils sont tous inchangés dans ce PLF pour 2026 par rapport à la loi de finances initiale pour 2025, mis à part celui instauré en faveur des communes nouvelles (qui progresse de 24,4 millions d’euros à 33,2 millions d’euros, + 36 %) et celui instauré en faveur des instituteurs, qui connaît lui une légère baisse (de 4,3 millions d’euros à 3,6 millions d’euros, - 16 %) du fait de la décroissance de cette dépense liée à la baisse mécanique du nombre de bénéficiaires.
 
-<!-- tableau id=p683-t428 pages=683 unite="(en millions d’euros)" -->
-Évolution des autres PSR
+<!-- tableau id=p683-t428 pages=683 -->
+- **Titre** : Évolution des autres PSR
+- **Unité** : (en millions d’euros)
 
 |  | LFI 2025 | PLF 2026 | Évolution |
 | --- | --- | --- | --- |
@@ -15646,8 +15675,9 @@ La liste contient 135 taxes, dont 69 font l’objet d’un plafonnement. Quatre 
 
 Les taxes dont le montant affecté prévisionnel
 
-<!-- tableau id=p690-t397 pages=690 unite="(en millions d’euros)" -->
-est supérieur à 1 milliard d’euros
+<!-- tableau id=p690-t397 pages=690 -->
+- **Titre** : est supérieur à 1 milliard d’euros
+- **Unité** : (en millions d’euros)
 
 | Ressource | Bénéficiaire | Rendement prévisionnel 2026 | Plafond d’affectation 2026 |
 | --- | --- | --- | --- |
@@ -15658,9 +15688,9 @@ est supérieur à 1 milliard d’euros
 | Participation des employeurs à l’effort de construction (PEEC) | Action Logement Services | 1 998,0 | Non plafonnée |
 | Contribution des employeurs à l’AGS | AGS - Association pour la gestion du régime d’assurance des créances des salariés | 1 747,0 | Non plafonnée |
 | Accise sur les énergies perçue en métropole sur les produits autres que les charbons, les gaz naturels et l’électricité | AFITF - Agence de financement des infrastructures de transport de France | 1 619,5 | 1 619,5 |
-<!-- /tableau -->
 
-Source : commission des finances, à partir du I du présent article
+- **Source** : commission des finances, à partir du I du présent article
+<!-- /tableau -->
 
 <!-- p. 691 -->
 <!-- entete-page: - 691 - -->
@@ -15812,16 +15842,16 @@ La taxe sur les nuisances sonores aériennes est prévue par l’article L. 422-
 Le montant de la taxe est égal au produit entre un tarif propre à chaque aéroport et un coefficient appliqué à chaque avion1. Le tarif propre à chaque aéroport est déterminé de façon à ce que le produit qui en résulte permette à l’aéroport en question de couvrir les besoins de financement de l’indemnisation des travaux d’insonorisation effectués par les riverains éligibles à ces aides. Ce tarif doit être déterminé par arrêté, en fonction des trois groupes d’aéroports, entre un niveau plancher et un niveau plafond.
 
 <!-- tableau id=p697-t263 pages=697 -->
-Niveaux plancher et plafond des tarifs de TNSA prévus par l’article L. 422-54 du code des impositions sur les biens et services
+- **Titre** : Niveaux plancher et plafond des tarifs de TNSA prévus par l’article L. 422-54 du code des impositions sur les biens et services
 
 | Groupe de l’aérodrome | Minimum (en euros) | Maximum (en euros) |
 | --- | --- | --- |
 | Groupe 1 | 20 | 75 |
 | Groupe 2 | 10 | 20 |
 | Groupe 3 | 0 | 10 |
-<!-- /tableau -->
 
-Source : code des impositions sur les biens et services
+- **Source** : code des impositions sur les biens et services
+<!-- /tableau -->
 
 Comme le prévoit l’article L. 6360-2 du code des transports, le produit de cette imposition est affecté aux aéroports des groupes 1 à 3 au prorata de leur contribution au rendement global de la taxe.
 
@@ -15992,7 +16022,7 @@ Le VIII du présent article ajuste la répartition de ce plafond entre les six a
 Clés de répartition entre les agences régionales du plafond global
 
 <!-- tableau id=p707-t132 pages=707 -->
-d’affectation des redevances
+- **Titre** : d’affectation des redevances
 
 | Agence | Part du plafond global dans la LFI pour 2025 | Part du plafond global dans le PLF pour 2026 |
 | --- | --- | --- |
@@ -16003,16 +16033,16 @@ d’affectation des redevances
 | ›› Rhône-Méditerranée-Corse | 25,00 % | 25,20 % |
 | ›› Seine-Normandie | 28,50 % | 27,80 % |
 | Total | 100,00 % | 100,00 % |
-<!-- /tableau -->
 
-Source : commission des finances, à partir du texte actuel et proposé de l’article 46 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012
+- **Source** : commission des finances, à partir du texte actuel et proposé de l’article 46 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012
+<!-- /tableau -->
 
 Le VII du présent article procède à plusieurs coordinations afin de tenir compte de l’évolution de la dénomination de certaines redevances de l’eau à la suite de la réforme de l’organisation de ces redevances prévues par l’article 101 de la loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024.
 
 Organisation des redevances de l’eau avant et après la réforme
 
 <!-- tableau id=p707-t420 pages=707 -->
-de la loi de finances initiale pour 2024
+- **Titre** : de la loi de finances initiale pour 2024
 
 | Avant la réforme | + | Après la réforme (entrée en vigueur le 1er janvier 2025) | Après la réforme (entrée en vigueur le 1er janvier 2025) |
 | --- | --- | --- | --- |
@@ -16026,9 +16056,9 @@ de la loi de finances initiale pour 2024
 | ›››› Prélèvement de la ressource en eau | L. 213-10-9 | Prélèvement de la ressource en eau | L. 213-10-9 |
 | ›››› Stockage | L. 213-10-10 | Stockage | L. 213-10-10 |
 | ››› Protection du milieu aquatique | L. 213-10-12 | Protection du milieu aquatique | L. 213-10-12 |
-<!-- /tableau -->
 
-Source : commission des finances
+- **Source** : commission des finances
+<!-- /tableau -->
 
 <!-- p. 708 -->
 <!-- entete-page: - 708 - -->
@@ -16112,8 +16142,9 @@ Douze EPF et, en outre, la Société des grands projets (SGP), font l’objet ch
 
 Plafond d’affectation des taxes spéciales d’équipement
 
-<!-- tableau id=p711-t672 pages=711-712 unite="(en milliers d’euros)" -->
-et rendement prévisionnel
+<!-- tableau id=p711-t672 pages=711-712 -->
+- **Titre** : et rendement prévisionnel
+- **Unité** : (en milliers d’euros)
 
 | Organisme affectataire | Rendement prévisionnel PLF 2026 | Plafond en LFI 2025 | Plafond en PLF 2026 | Évolution |
 | --- | --- | --- | --- | --- |
@@ -16588,8 +16619,9 @@ Les ressources du CNC sont en constante augmentation : entre 2015 et 2026, le CN
 <!-- p. 732 -->
 <!-- entete-page: - 732 - -->
 
-<!-- tableau id=p732-t131 pages=732 unite="(en millions d’euros et en %)" -->
-Évolution du montant des taxes affectées au CNC
+<!-- tableau id=p732-t131 pages=732 -->
+- **Titre** : Évolution du montant des taxes affectées au CNC
+- **Unité** : (en millions d’euros et en %)
 
 |  | Exécuté 2019 | Exécuté 2020 | Exécuté 2021 | Exécuté 2022 | Exécuté 2023 | Exécuté 2024 | Prévisions actualisées 2025 | Évolution 2025-2026 (en valeur) | Évolution 2025-2026 (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16598,9 +16630,9 @@ Les ressources du CNC sont en constante augmentation : entre 2015 et 2026, le CN
 | Taxe sur les services de télévision - Distributeurs (TST-D) | 193,7 | 224,4 | 218,5 | 176,9 | 201,7 | 205,4 | 231,5 | 26,1 | 12,69 % |
 | Taxe sur les services vidéo (TSV) | 34,2 | 87,3 | 111,6 | 127 | 178,3 | 139,5 | 150 | 10,5 | 7,52 % |
 | Produit total des taxes | 681,1 | 576,9 | 625,9 | 714,3 | 772 | 756,6 | 785,1 | 28,5 | 3,77 % |
-<!-- /tableau -->
 
-Source : commission des finances d’après le CNC
+- **Source** : commission des finances d’après le CNC
+<!-- /tableau -->
 
 La taxe sur les entrées en salles de cinéma (TSA) est en baisse du fait de l’évolution de la fréquentation des cinémas. Cette diminution est compensée par une hausse rapide de la taxe sur les services de télévision-distributeurs (TST D), de 12,7 % entre 2024 et 2025, et de la taxe sur les services vidéo (TSV) de 7,5 %, notamment liée au dynamisme du streaming vidéo.
 
@@ -17126,8 +17158,9 @@ En définitive, une fraction minorante de – 3,038 milliards d’euros sera aff
 <!-- p. 758 -->
 <!-- entete-page: - 758 - -->
 
-<!-- tableau id=p758-t128 pages=758 unite="(en millions d’euros)" -->
-Incidences budgétaires de l’article 40 du PLF 2026
+<!-- tableau id=p758-t128 pages=758 -->
+- **Titre** : Incidences budgétaires de l’article 40 du PLF 2026
+- **Unité** : (en millions d’euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -17141,9 +17174,9 @@ Incidences budgétaires de l’article 40 du PLF 2026
 | › | Autres compensations | - 750,0 |
 | ›› Reprise des excédents de l’Unédic pour 2026 - en plus du montant déjà repris en 2024 et 2025 |  | - 750,0 |
 |  | Montant supplémentaire de TVA à affecter à la Sécurité sociale en 2025 | - 3038 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après l’évaluation préalable de l’article 40 du PLF 2026
+- **Source** : commission des finances du Sénat, d’après l’évaluation préalable de l’article 40 du PLF 2026
+<!-- /tableau -->
 
 *
 
@@ -17183,16 +17216,17 @@ Le principe d’une reprise par l’État des excédents de l’Unédic a été 
 
 En 2023, le montant de cette reprise a été de 2 milliards d’euros ; il a ensuite été de 2,6 milliards d’euros en 2024 et de 3,35 milliards d’euros en 20253. Pour 2026, il serait de 4,1 milliards d’euros (+ 750 millions d’euros).
 
-<!-- tableau id=p760-t407 pages=760 unite="(en millions d’euros)" -->
-Reprise d’excédents de l’Unédic prévue et en cours de réalisation entre 2023 et 2026
+<!-- tableau id=p760-t407 pages=760 -->
+- **Titre** : Reprise d’excédents de l’Unédic prévue et en cours de réalisation entre 2023 et 2026
+- **Unité** : (en millions d’euros)
 
 |  | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- |
 | Document de cadrage | 2 000 | 2 500 | 3 000 < x < 3 200 | 3 500 < x < 4 100 |
 | Lois de finances et PLF 2025 | 2 000 | 2 600 | 3 350 | 4 100 |
-<!-- /tableau -->
 
-Source : document de cadrage relatif à la négociation de la convention de l’assurance chômage et projet de loi de finances pour 2026
+- **Source** : document de cadrage relatif à la négociation de la convention de l’assurance chômage et projet de loi de finances pour 2026
+<!-- /tableau -->
 
 Cette trajectoire est globalement conforme à la prévision du document de cadrage. Elle lui est légèrement supérieure pour les années 2024 (+ 100 millions d’euros à la suite de l’adoption d’un amendement du Gouvernement en nouvelle lecture à l’Assemblée nationale) et 2025 (+ 150 millions d’euros). Elle est en revanche tout à fait conforme pour 2026, même si elle s’établit au montant maximal envisagé.
 
@@ -17602,16 +17636,16 @@ Le montant de la taxe est égal au produit entre un tarif propre à chaque aéro
 Niveaux plancher et plafond des tarifs de TNSA prévus par l’article L. 422-54
 
 <!-- tableau id=p783-t203 pages=783 -->
-du code des impositions sur les biens et services
+- **Titre** : du code des impositions sur les biens et services
 
 | Groupe de l’aérodrome | Minimum (en euros) | Maximum (en euros) |
 | --- | --- | --- |
 | Groupe 1 | 20 | 75 |
 | Groupe 2 | 10 | 20 |
 | Groupe 3 | 0 | 10 |
-<!-- /tableau -->
 
-Source : code des impositions sur les biens et services
+- **Source** : code des impositions sur les biens et services
+<!-- /tableau -->
 
 Le produit de cette imposition est affecté aux aéroports au prorata de leur contribution au rendement global de la taxe.
 
@@ -17780,17 +17814,18 @@ L’article L. 422-23 précise que le tarif de sûreté et de sécurité est dé
 
 Tableau de l’article L. 422-23 du code des impositions sur les biens et services déterminant les niveaux plancher et plafond des tarifs de sûreté et de sécurité de
 
-<!-- tableau id=p792-t163 pages=792 unite="(en euros par passager embarqué)" -->
-la taxe sur le transport aérien de passagers selon les classes d’aérodromes
+<!-- tableau id=p792-t163 pages=792 -->
+- **Titre** : la taxe sur le transport aérien de passagers selon les classes d’aérodromes
+- **Unité** : (en euros par passager embarqué)
 
 | Classe de l’aérodrome | Tarif minimum | Tarif maximum |
 | --- | --- | --- |
 | 1 | 4,3 | 11,8 |
 | 2 | 3,5 | 9,5 |
 | 3 | 2,6 | 20 |
-<!-- /tableau -->
 
-Source : article L. 422-23 du CIBS
+- **Source** : article L. 422-23 du CIBS
+<!-- /tableau -->
 
 L’article L. 422-25 du code des impositions sur les biens et services prévoit que les passagers en correspondance font l’objet d’une minoration comprise entre 60 % et 85 %1 du tarif de sûreté et de sécurité de la taxe sur le transport aérien de passagers, ce taux de minoration étant déterminé par arrêté conjoint du ministre chargé du budget et du ministre chargé de l’aviation civile. L’article 1 d’un arrêté du 29 mars 20242 a fixé le taux de minoration à 72 %.
 
@@ -17818,17 +17853,18 @@ Depuis plusieurs années, la situation des aéroports de classe 3 illustrait la 
 <!-- p. 794 -->
 <!-- entete-page: - 794 - -->
 
-<!-- tableau id=p794-t150 pages=794 unite="(en euros par passager embarqué)" -->
-Évolution des niveaux plafond des tarifs de sûreté et de sécurité de la taxe sur le transport aérien de passagers selon les classes d’aérodromes (2021-2025)
+<!-- tableau id=p794-t150 pages=794 -->
+- **Titre** : Évolution des niveaux plafond des tarifs de sûreté et de sécurité de la taxe sur le transport aérien de passagers selon les classes d’aérodromes (2021-2025)
+- **Unité** : (en euros par passager embarqué)
 
 | Classe de l’aérodrome | Tarif maximum 2021 | Tarif maximum 2022 | Tarif maximum 2023 | Tarif maximum 2024 | Tarif maximum 2025 |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 10,8 | 10,8 | 11,8 | 11,8 | 11,8 |
 | 2 | 9,5 | 9,5 | 9,5 | 9,5 | 9,5 |
 | 3 | 14 | 15 | 16 | 17,2 | 20 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat
+- **Source** : commission des finances du Sénat
+<!-- /tableau -->
 
 B. UN TARIF DE PÉRÉQUATION AU PROFIT DU FINANCEMENT DES DÉPENSES DE SÛRETÉ ET DE SÉCURITÉ DES PETITS AÉROPORTS
 
@@ -17876,17 +17912,18 @@ En proposant de modifier le tableau figurant à l’article L. 422-23 du code de
 
 Tableau de l’article L. 422-23 du code des impositions sur les biens et services
 
-<!-- tableau id=p796-t572 pages=796 unite="(en euros par passager embarqué)" -->
-qui résulterait des dispositions du présent article
+<!-- tableau id=p796-t572 pages=796 -->
+- **Titre** : qui résulterait des dispositions du présent article
+- **Unité** : (en euros par passager embarqué)
 
 | Classe de l’aérodrome | Tarif minimum | Tarif maximum1 |
 | --- | --- | --- |
 | 1 | 4,3 | 11,8 |
 | 2 | 3,5 | 10,5 |
 | 3 | 2,6 | 20 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat
+- **Source** : commission des finances du Sénat
+<!-- /tableau -->
 
 [^1]: 1 Tarifs qui résulteraient des dispositions du présent article.
 
@@ -18017,8 +18054,9 @@ La stabilité de l’exécution en 2025 masque des évolutions divergentes en d�
 
 Évolution du prélèvement sur recettes au profit de l’Union européenne
 
-<!-- tableau id=p803-t207 pages=803 unite="(en millions d’euros)" -->
-par rapport à la prévision
+<!-- tableau id=p803-t207 pages=803 -->
+- **Titre** : par rapport à la prévision
+- **Unité** : (en millions d’euros)
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18026,10 +18064,9 @@ par rapport à la prévision
 | Crédits exécutés | 20 645 | 21 025 | 23 691 | 26 368 | 25 230 | 23 873 | 22 276 | 22 972* |
 | Écart PLF/exécution | 3,7 % | - 1,9 % | 10,3 % | - 3,06 % | - 4,28 % | - 4,49 % | \+ 3,08 % | - 0,54 % |
 
-* D’après la prévision actualisée figurant dans l’annexe « Voies et moyens », tome I, du projet de loi de finances pour 2026.
+- **Note** : * D’après la prévision actualisée figurant dans l’annexe « Voies et moyens », tome I, du projet de loi de finances pour 2026.
+- **Source** : commission des finances, à partir des documents budgétaires
 <!-- /tableau -->
-
-Source : commission des finances, à partir des documents budgétaires
 
 ## II. LE DISPOSITIF PROPOSÉ : UNE CONTRIBUTION FRANÇAISE QUI PROGRESSE TRÈS FORTEMENT EN 2026
 

@@ -591,7 +591,7 @@ Si la plupart des équipements de vidéoprotection sont en principe subventionn�
 Liste des projets de vidéoprotection de voie publique éligibles aux subventions
 
 <!-- tableau id=p032-t132 pages=32 -->
-du FIPD au titre de son programme S
+- **Titre** : du FIPD au titre de son programme S
 
 | Projets éligibles aux subventions du FIPD | Projets non éligibles aux subventions du FIPD |
 | --- | --- |
@@ -692,7 +692,7 @@ La circulaire annuelle d’emploi des crédits du FIPD, ainsi que l’instructio
 Date de publication des dernières circulaires relatives
 
 <!-- tableau id=p037-t298 pages=37 -->
-à l’emploi des crédits du FIPD
+- **Titre** : à l’emploi des crédits du FIPD
 
 | Année › 2019 | Date de publication de la circulaire › 28 février 2019 |
 | --- | --- |
@@ -854,8 +854,9 @@ Dans des départements ruraux comme les Hautes-Alpes ou l’Aveyron, respectivem
 
 Montant moyen des crédits de vidéoprotection en fonction
 
-<!-- tableau id=p045-t221 pages=45 unite="(en euros et en euros pour mille habitants)" -->
-de la densité des départements
+<!-- tableau id=p045-t221 pages=45 -->
+- **Titre** : de la densité des départements
+- **Unité** : (en euros et en euros pour mille habitants)
 
 | Typologie de département | Montant moyen des CP mis à disposition en 2025 | Montant moyen des CP mis à disposition en 2025 pour 1 000 habitants |
 | --- | --- | --- |
@@ -863,9 +864,9 @@ de la densité des départements
 | › Intermédiaire | 163 648 € | 259 €/1 000 habitants |
 | › Prédominance urbaine | 835 858 € | 485 €/1 000 habitants |
 | › Moyenne de l’ensemble des départements | 217 264 € | 256 €/1 000 habitants |
-<!-- /tableau -->
 
-Source : commission des finances, d’après les données transmises par la DEPSA et la typologie de densité des départements définie par l’INSEE.
+- **Source** : commission des finances, d’après les données transmises par la DEPSA et la typologie de densité des départements définie par l’INSEE.
+<!-- /tableau -->
 
 Comme le suggèrent les données transmises par les différentes préfectures interrogées par la rapporteure spéciale et précitées1 , ainsi que comme l’affirment la DEPAFI et la DEPSA, la part des communes équipées de systèmes de vidéoprotection de voie publique serait particulièrement importante et justifierait de considérer son déploiement comme en voie d’achèvement : « En effet, la vidéoprotection est aujourd’hui très largement déployée sur le territoire national, le dispositif est désormais accepté voire porté par les collectivités territoriales, comme en témoigne la progression constante de l’adoption de ces systèmes. »2
 
@@ -1435,10 +1436,8 @@ La commission adopte les recommandations de la rapporteure spéciale et autorise
 <!-- p. 77 -->
 <!-- entete-page: - 77 - -->
 
-# TABLEAU DE MISE EN ŒUVRE ET DE SUIVI (TEMIS)
-
 <!-- tableau id=p077-t149 pages=77-79 -->
-TABLEAU DE MISE EN ŒUVRE ET DE SUIVI (TEMIS)
+- **Titre** : TABLEAU DE MISE EN ŒUVRE ET DE SUIVI (TEMIS)
 
 | N° de la proposition | Proposition | Acteurs concernés | Calendrier prévisionnel | Support |
 | --- | --- | --- | --- | --- |

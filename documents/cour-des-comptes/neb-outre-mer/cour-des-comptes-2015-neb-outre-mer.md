@@ -292,10 +292,8 @@ En termes de crédits d’intervention, la mission « Outre-mer » représente �
 
 Le tableau ci-dessous présente les montants des crédits initiaux alloués à la mission outre-mer en 2015, les montants des crédits intervenus en cours de gestion et les montants des crédits consommés au titre de l’année budgétaire 2015.
 
-###### Tableau n° 2 : Montants des crédits disponibles et consommés en 2015 (en M€)
-
 <!-- tableau id=p011-t334 pages=11 -->
-Tableau n° 2 :  Montants des crédits disponibles et consommés en 2015 (en M€)
+- **Titre** : Tableau n° 2 :  Montants des crédits disponibles et consommés en 2015 (en M€)
 
 | Crédits en M€ | Programme 138 " Emploi outre-mer " (T2 & HT2) › AE | Programme 138 " Emploi outre-mer " (T2 & HT2) › CP | Programme 123 "Conditions de vie outre-mer" › AE | Programme 123 "Conditions de vie outre-mer" › CP | Mission › AE | Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -312,11 +310,10 @@ Tableau n° 2 :  Montants des crédits disponibles et consommés en 2015 (en M�
 | Fonds de concours et att. produits | 10,2 | 10,2 | 0,4 | 1,9 | 10,6 | 12,1 |
 | Total des crédits disponibles | 1 387,4 | 1 380,6 | 650,8 | 641,8 | 2 036,0 | 2 020,2 |
 | Crédits consommés | 1 366,6 | 1 372,8 | 649,4 | 619,6 | 2 016,1 | 1 992,4 |
+
+- **Source** : DGOM
+- **Note** : Le CBCM mentionne des écarts entre les AE déclarées par les responsables de programme et celles enregistrées dans Chorus, respectivement 1 366,62 M€ contre 1 360,72 M€ pour celles du programme 138 et 649,43 M€ contre 579,67 M€ pour celles du programme 123.
 <!-- /tableau -->
-
-Source : DGOM
-
-NB : Le CBCM mentionne des écarts entre les AE déclarées par les responsables de programme et celles enregistrées dans Chorus, respectivement 1 366,62 M€ contre 1 360,72 M€ pour celles du programme 138 et 649,43 M€ contre 579,67 M€ pour celles du programme 123.
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
@@ -545,10 +542,8 @@ Le montant des charges à payer de fin d’exercice 2015 s’élève à 67,5 M�
 
 S’agissant du programme 138 « Emploi outre-mer », contrairement à l’année 2014,  l’Etat détient une créance de 9,8 M€ à l’égard des organismes collecteurs des charges sociales. Cette situation est consécutive à l’application de la réforme en 2014 du dispositif de compensation des exonérations de charges sociales  et des mesures de recentrage qui ont permis de la minorer.
 
-###### Tableau n° 3 : Charges à payer aux organismes sociaux
-
 <!-- tableau id=p022-t334 pages=22 -->
-Tableau n° 3 :  Charges à payer aux organismes sociaux
+- **Titre** : Tableau n° 3 :  Charges à payer aux organismes sociaux
 
 | (en M€) | Besoins exprimés | Versements effectués par le MOM | Dette annuelle |
 | --- | --- | --- | --- |
@@ -556,9 +551,9 @@ Tableau n° 3 :  Charges à payer aux organismes sociaux
 | 2013 | 1206,8 | 1208,3 | -1,5 |
 | 2014 | 1192,6 | 1124,8 | 67,8 |
 | 2015 | 1080,8 | 1090,6 | -9,8 |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 Par ailleurs, le SMA qui porte traditionnellement l’essentiel des charges à payer de la formation professionnelle sur le programme 138, présente un solde minime de factures exigibles de 15 816 € soit une baisse de 100% par rapport à l’année 2014 (8,9 M€).
 
@@ -623,19 +618,17 @@ En exécution 2015, les effectifs restent  en deçà de ce plafond avec 5 296 ET
 
 Le PEA des Volontaires a, quant à lui, été atteint et l’objectif en emplois a bien été réalisé.
 
-###### Tableau n° 4 : Evolution des effectifs du SMA
-
 <!-- tableau id=p025-t425 pages=25 -->
-Tableau n° 4 :  Evolution des effectifs du SMA
+- **Titre** : Tableau n° 4 :  Evolution des effectifs du SMA
 
 | (en ETPT) | 2011 | 2012 | 2013 | 2014 | 2015 | PLF 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Effectif total du SMA en ETPT | 4 176 | 4 866 | 5 086 | 5 296 | 5 296 | 5 309 |
 | dont personnel civils et militaires | 938 | 1 055 | 1 079 | 1 091 | 1 092 | 1 105 |
 | dont volontaires | 3 238 | 3 811 | 4 007 | 4 205 | 4 204 | 4 204 |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 ###### 2.1.2 Une surconsommation de la masse salariale du SMA
 
@@ -665,19 +658,17 @@ A périmètre constant, les montants des dépenses de fonctionnement (titre 3 - 
 <!-- p. 27 -->
 <!-- entete-page: MISSION OUTRE-MER 27 -->
 
-###### Tableau n° 5 : Evolution des dépenses de fonctionnement de la mission outre-mer
-
 <!-- tableau id=p027-t205 pages=27 -->
-Tableau n° 5 :  Evolution des dépenses de fonctionnement de la mission outre-mer
+- **Titre** : Tableau n° 5 :  Evolution des dépenses de fonctionnement de la mission outre-mer
 
 |  | Exécution 2013 › AE | Exécution 2013 › CP | Exécution 2014 › AE | Exécution 2014 › CP | LFI 2015 › AE | LFI 2015 › CP | Exécution 2015 › AE | Exécution 2015 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | P138 "Emploi outre-mer" | 60 626 971 | 57 069 773 | 58 798 350 | 55 036 842 | 43 383 377 | 43 383 377 | 64 281 632 | 69 304 015 |
 | P123 "Conditio ns de vie outre-mer " | 589 157 | 564 145 | 310 201 | 280 514 | 1 602 190 | 1 602 190 | 371 427 | 374 294 |
 | TOTAL mission outre-mer | 61 216 128 | 57 633 918 | 59 108 551 | 55 317 356 | 44 985 567 | 44 985 567 | 64 653 059 | 69 678 309 |
-<!-- /tableau -->
 
-Source : RAP 2014 et DGOM
+- **Source** : RAP 2014 et DGOM
+<!-- /tableau -->
 
 #### 2.3 Les dépenses d‘intervention
 
@@ -692,10 +683,8 @@ Le périmètre des interventions qui comprend onze dispositifs pour le programme
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-###### Tableau n° 6 : Evolution des crédits de titre 6 de la mission durant la période triennale 2013-2015
-
 <!-- tableau id=p028-t205 pages=28 -->
-Tableau n° 6 :  Evolution des crédits de titre 6 de la mission durant la période triennale 2013-2015
+- **Titre** : Tableau n° 6 :  Evolution des crédits de titre 6 de la mission durant la période triennale 2013-2015
 
 |  |  | Exécution 2013 | LFI 2015 | Exécution 2015 | Evolution 2015/2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -705,9 +694,9 @@ Tableau n° 6 :  Evolution des crédits de titre 6 de la mission durant la péri
 |  | CP | 1 238 588 523 | 1 169 139 207 | 1 134 241 402 | -8,4% |
 | Total Mission Outre-mer | AE | 1 990 627 345 | 1 878 992 748 | 1 785 605 455 | -10,3% |
 | › | CP | 1 887 043 564 | 1 851 084 249 | 1 753 439 160 | -7,1% |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 Les crédits d’intervention enregistrent une baisse significative sur le triennal 2013-2015 (-10,3% en AE et -7,1% en CP) liée d’une part au contexte budgétaire contraint et d’autre part, aux efforts de maîtrise de la dépense affectant les dispositifs  d’exonération des cotisations sociales et d’aide à la continuité territoriale.
 
@@ -720,10 +709,8 @@ Les dépenses dites « de guichet » représentent 56% du total des CP consommé
 <!-- p. 29 -->
 <!-- entete-page: MISSION OUTRE-MER 29 -->
 
-###### Tableau n° 7 : Evolution des dépenses de guichet de la mission sur le triennal 2013-2015
-
 <!-- tableau id=p029-t222 pages=29 -->
-Tableau n° 7 :  Evolution des dépenses de guichet de la mission sur le triennal 2013-2015
+- **Titre** : Tableau n° 7 :  Evolution des dépenses de guichet de la mission sur le triennal 2013-2015
 
 |  |  | Exécution 2013 | Exécution 2014 | Exécution 2015 | Evolution 2015/2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -734,9 +721,9 @@ Tableau n° 7 :  Evolution des dépenses de guichet de la mission sur le trienna
 | › | CP | 1 208 255 920 | 1 124 749 559 | 1 090 644 131 | -9,7% |
 | › Total dépenses de guichet de la mission | AE | 1 258 267 246 | 1 180 598 324 | 1 126 467 319 | -10,5% |
 | ›› | CP | 1 254 918 800 | 1 184 280 257 | 1 123 140 357 | -10,5% |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 Pour l’exercice 2015, la réforme des dispositifs d’exonérations de cotisations patronales a permis de passer d’une dette annuelle de 67,8 M€ en 2014 à une créance de 9,8 M€.
 
@@ -753,10 +740,8 @@ Les trois principales dépenses discrétionnaires composant le programme 138 « 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-###### Tableau n° 8 : Evolution des dépenses discrétionnaires de la mission outre-mer sur le triennal 2013-2015 (en €)
-
 <!-- tableau id=p030-t223 pages=30 -->
-Tableau n° 8 :  Evolution des dépenses discrétionnaires  de la mission outre-mer sur le triennal 2013-2015 (en €)
+- **Titre** : Tableau n° 8 :  Evolution des dépenses discrétionnaires  de la mission outre-mer sur le triennal 2013-2015 (en €)
 
 |  |  | Exécution 2013 | Exécution 2014 | Exécution 2015 | Evolution 2015/2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -766,9 +751,9 @@ Tableau n° 8 :  Evolution des dépenses discrétionnaires  de la mission outre-
 | › | CP | 30 332 603 | 28 657 685 | 43 597 271 | 43,7% |
 | Total des dépenses discrétionnaires de la mission outre-mer | AE | 535 827 856 | 500 921 118 | 470 962 712 | -12,1% |
 | › | CP | 469 445 540 | 473 611 250 | 457 818 673 | -2,5% |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 Les dépenses discrétionnaires de la mission outre-mer n’ont pas fait l’objet de réforme durant le triennal 2013-2015. En effet les dispositions contractuelles peuvent difficilement être modifiées d’une année à l’autre. La seule marge de manœuvre dont dispose le responsables du programme pour contenir les dépenses repose sur une orientation au plus juste des crédits au regard des objectifs fixés. La démarche d’amélioration des conditions d’engagement de certaines dépenses, permet également d’améliorer la performance de la dépense.
 
@@ -791,19 +776,17 @@ La loi de finances pour 2014 a amplifié le recentrage sur les plus bas salaires
 
 - les entreprises bénéficiant du CICE sont en revanche soumises à un régime d'exonération plus restrictif, avec des seuils resserrés sur les salaires les plus bas.
 
-###### Tableau n° 9 : Evolution des dépenses d’exonération des cotisations sociales sur le triennal 2013-2015
-
 <!-- tableau id=p031-t392 pages=31 -->
-Tableau n° 9 :  Evolution des dépenses d’exonération des cotisations sociales sur le triennal 2013-2015
+- **Titre** : Tableau n° 9 :  Evolution des dépenses d’exonération des cotisations sociales sur le triennal 2013-2015
 
 |  |  | LFI 2013 | Exécution 2013 | LFI 2015 | Exécution 2015 | Evolution LFI 2015/2013 | Evolution Exécution 2015/2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 138 " Emploi outre-mer" |  |  |  |  |  |  |  |
 | › Compensation des exonérations | AE | 1 155 545 556 | 1 208 255 920 | 1 129 809 516 | 1 090 644 131 | -2,98% | -9,7% |
 | › | CP | 1 555 545 556 | 1 208 255 920 | 1 129 809 516 | 1 090 644 131 | -2,98% | -9,7% |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 L’impact de la réforme des dispositifs d’exonération de cotisations sociales peut être évalué en considérant l’évolution des seuls crédits consommés. Sur le triennal  2013-2015, la réduction des dépenses de compensation des exonérations de cotisations patronales s’élève à 117 611 789 € en AE/CP (en exécution).
 
@@ -824,18 +807,16 @@ De plus la mise en place par la Région Réunion, en février 2015, d’un dispo
 
 En effet, l’aide  de l’Etat à la continuité territoriale, portée par le programme 123 de la mission outre-mer, a enregistré les consommations suivantes au titre de la Réunion : 12,909 M€ en 2013, 12,312 M€, en 2014 et 0,148 M€  en 2015.
 
-###### Tableau n° 10 : Les premiers effets de la réforme de l’aide à la continuité territoriale (ACT)
-
 <!-- tableau id=p032-t468 pages=32 -->
-Tableau n° 10 : Les premiers effets  de la réforme de l’aide à la continuité territoriale (ACT)
+- **Titre** : Tableau n° 10 : Les premiers effets  de la réforme de l’aide à la continuité territoriale (ACT)
 
 |  | 2014 | 2015 | Evolution 2015/2014 |
 | --- | --- | --- | --- |
 | Nombre de bénéficiaires de l'ACT dans l'ensemble des outre-mer | 97 692 | 20 620 | -78,9% |
 | Consommation totale outre-mer (en M€) | 26,96 | 5,60 | -79,2% |
-<!-- /tableau -->
 
-Source : LADOM  et les  Services déconcentrés de l’Etat
+- **Source** : LADOM et les Services déconcentrés de l’Etat
+<!-- /tableau -->
 
 Il conviendra toutefois d’observer avec attention, au cours de l’exercice 2016,  l’impact du rechargement des droits des bénéficiaires du millésime 2012. Ils sont susceptibles d’inverser les premières tendances à la baisse observées en 2015.
 
@@ -861,17 +842,15 @@ Par rapport à 2014, les crédits d’investissement diminuent de 12,15% en AE m
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-###### Tableau n° 11 : Evolution des dépenses d’infrastructure de la mission
-
 <!-- tableau id=p034-t223 pages=34 -->
-Tableau n° 11 :  Evolution des dépenses d’infrastructure de la mission
+- **Titre** : Tableau n° 11 :  Evolution des dépenses d’infrastructure de la mission
 
 | Programme 138 - Emploi outre-mer action n°2 Aide à l'insertion et à la qualification professionnelle en M€ | Exécution 2013 (en M€) › AE | Exécution 2013 (en M€) › CP | Exécution 2014 (en M€)* › AE | Exécution 2014 (en M€)* › CP | LFI 2015 (en M€) › AE | LFI 2015 (en M€) › CP | Exécution 2015 (en M€) › AE | Exécution 2015 (en M€) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses pour immobilisations corporelles de l'Etat | 18 643 228 | 20 404 991 | 24 386 110 | 21 327 438 | 27 000 000 | 22 796 444 | 21 788 351 | 24 710 854 |
 | Dépenses pour immobilisations incorporelles de l'Etat | 1 325 843 | 171 923 | 885 228 | 1 559 214 | 0 | 1 453 556 | 435 873 | 785 492 |
 
-Source:DGOM
+- **Source** : DGOM
 <!-- /tableau -->
 
 ###### 2.4.2 Les écarts à la prévision
@@ -884,10 +863,8 @@ Les écarts à la prévision sont dus :
 
 -pour les CP, à un ajustement de la ressource à partir du fonctionnement pour permettre l’acquittement des factures concernant des équipements, dont la livraison a été avancée afin de répondre aux besoins exprimés par les unités du SMA.
 
-###### Tableau n° 12 : Evolution des écarts à la prévision
-
 <!-- tableau id=p034-t560 pages=34 -->
-Tableau n° 12 : Evolution des écarts à la prévision
+- **Titre** : Tableau n° 12 : Evolution des écarts à la prévision
 
 |  | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- |
@@ -922,10 +899,8 @@ Au cours de l’exercice 2015, le ministère des outre-mer a mis à la dispositi
 
 L’ensemble des crédits s’est articulé autour de crédits de fonctionnement à hauteur de 16 721 287 € (en AE = CP) et de crédits d’intervention à hauteur de 58 487 708 € d’AE et 48 882 699 € de CP.
 
-###### Tableau n° 13 : Crédits de financement de LADOM
-
 <!-- tableau id=p036-t244 pages=36 -->
-Tableau n° 13 :  Crédits de financement de LADOM
+- **Titre** : Tableau n° 13 :  Crédits de financement de LADOM
 
 | (en M€) | LFI 2015 | Exécution 2015 | PLF 2016 |
 | --- | --- | --- | --- |
@@ -933,9 +908,9 @@ Tableau n° 13 :  Crédits de financement de LADOM
 | Subvention d'équilibre exceptionnelle (titre 3) |  | 9,00 |  |
 | Transferts (titre 6) | 51,83 | 48,88 | 59,43 |
 | Total dotations du budget de l'Etat | 59,77 | 65,60 | 67,03 |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 ###### 2.5.1.1 La mise en réserve des crédits est appliquée à l’opérateur
 
@@ -951,10 +926,8 @@ Conformément à la circulaire du 9 août 2012 relative au cadre budgétaire et 
 
 Le montant des dettes de l’opérateur LADOM s’élève à fin décembre 2015 à un montant de 49,3 M€.
 
-###### Tableau n° 14 : Montant des dettes de LADOM
-
 <!-- tableau id=p036-t574 pages=36 -->
-Tableau n° 14 :  Montant des dettes de LADOM
+- **Titre** : Tableau n° 14 :  Montant des dettes de LADOM
 
 | DETTES DIVERSES | 2013 | 2014 | 2015 (1) |
 | --- | --- | --- | --- |
@@ -966,9 +939,9 @@ Tableau n° 14 :  Montant des dettes de LADOM
 | ›› Dettes sur immobilisations et comptes rattachés |  | 9 117 € | 2 928 € |
 | ›› Autres dettes | 20 664 055 € | 24 136 967 € | 17 280 876 € |
 | TOTAL DETTES DIVERSES | 47 581 763 € | 53 386 758 € | 49 291 856 € |
-<!-- /tableau -->
 
-Source : LADOM
+- **Source** : LADOM
+<!-- /tableau -->
 
 <!-- p. 37 -->
 <!-- entete-page: MISSION OUTRE-MER 37 -->
@@ -1002,10 +975,8 @@ La DGOM indique qu’un plan d’action a été adopté afin de respecter ces ob
 
 Afin d’anticiper d’éventuels problèmes de trésorerie en 2016, LADOM envisage de procéder à la vente de son actif immobilier historique (immeuble rue de Brissac). Dans cette perspective, des contacts ont été établis avec  France Domaines  au début de l’année 2016. En attendant le produit de cette vente et en cas de nécessité, une ligne de trésorerie est envisagée.
 
-###### Tableau n° 15 : Evolution des dotations de LADOM
-
 <!-- tableau id=p038-t346 pages=38 -->
-Tableau n° 15 :  Evolution des dotations de LADOM
+- **Titre** : Tableau n° 15 :  Evolution des dotations de LADOM
 
 | (en M€) | Exécution 2012 | Exécution 2013 | Exécution 2014 | Exécution 2015 | Evolution 2015/2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -1014,9 +985,9 @@ Tableau n° 15 :  Evolution des dotations de LADOM
 | Crédits de transferts exécutés (titre 6) | 54,17 | 62,10 | 73,52 | 48,88 | -9,8% |
 | Total dotations du budget de l'Etat | 62,79 | 70,41 | 81,41 | 65,60 | 4,5% |
 | Variation annuelle des dotations | -1,0% | 12,1% | 15,6% | -19,4% |  |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 Le plan d’action pour 2016, visant le retour à l’équilibre des comptes de LADOM, apparaît fragilisé à deux titres :
 
@@ -1031,18 +1002,16 @@ Le plan d’action pour 2016, visant le retour à l’équilibre des comptes de 
 
 Le schéma d’emplois de LADOM respecte le triennal 2013-2015.
 
-###### Tableau n° 16 : Evolution du plafond d’emplois de LADOM
-
 <!-- tableau id=p039-t325 pages=39 -->
-Tableau n° 16 :  Evolution du plafond d’emplois de LADOM
+- **Titre** : Tableau n° 16 :  Evolution du plafond d’emplois de LADOM
 
 | en ETPT | 2012 | 2013 | 2014 | 2015 | LFI 2016 |
 | --- | --- | --- | --- | --- | --- |
 | Plafond d'emploi en LFI | 149 | 134 | 131 | 129 | 127 |
 | Emploi exécutés | 157 | 135 | 123 | 122 |  |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 La réduction du plafond d’emploi s’est traduite par une réduction de 162 000 € en AE/CP des crédits dédiés à la subvention pour charges de service public entre 2014 et 2015.
 
@@ -1063,19 +1032,17 @@ Le nombre de dispositifs fiscaux comparé à l’exercice 2014 évolue de la man
 
 Les montants des dépenses fiscales sont présentés dans le tableau suivant.
 
-###### Tableau n° 17 : Evolution des dépenses fiscales sur le triennal
-
 <!-- tableau id=p040-t286 pages=40 -->
-Tableau n° 17 :  Evolution des dépenses fiscales sur le triennal
+- **Titre** : Tableau n° 17 :  Evolution des dépenses fiscales sur le triennal
 
 |  | Exécutés en 2012 | Exécutés en 2013 | Chiffrage actualisé pour 2014 | LFI 2015 | PLF2016 |
 | --- | --- | --- | --- | --- | --- |
 | Programme 123 | 3502 | 3486 | 3458 | 3537 | 3575 |
 | Programme 138 | 369 | 372 | 364 | 368 | 355 |
 | Total mission outre-mer | 3871 | 3858 | 3822 | 3905 | 3930 |
-<!-- /tableau -->
 
-Source : DGOM et RAP 2014
+- **Source** : DGOM et RAP 2014
+<!-- /tableau -->
 
 Le chiffrage de l’impact de ces mesures est réalisé, au sein du ministère des finances et des comptes publics et de la DGFIP, par la direction de la législation fiscale (DLF).
 
@@ -1166,19 +1133,17 @@ Les restes à payer de la mission outre-mer s’élèvent à  1 589 M€ au 31 d
 <!-- p. 45 -->
 <!-- entete-page: MISSION OUTRE-MER 45 -->
 
-###### Tableau n° 18 : Evolution des restes à payer de la mission
-
 <!-- tableau id=p045-t193 pages=45 -->
-Tableau n° 18 :  Evolution des restes à payer de la mission
+- **Titre** : Tableau n° 18 :  Evolution des restes à payer de la mission
 
 |  | Restes à payer au 31/12/2013 (en €) | Restes à payer au 31/12/2014 (en €) | Restes à payer au 31/12/2015 (en €) | Evolution 2015/2013 |
 | --- | --- | --- | --- | --- |
 | Programme 138 "Emploi outre-mer" | 50 065 263 | 62 976 926 | 50 036 884 | -0,1% |
 | Programme 123 "Conditions de vie outre-mer" | 1 580 844 959 | 1 579 259 385 | 1 539 359 548 | -2,6% |
 | Total mission outre-mer | 1 630 910 222 | 1 642 236 310 | 1 589 396 432 | -2,5% |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 En dépit de la démarche de fiabilisation de la dette de l'Etat par retrait et finalisation des engagements juridiques les plus anciens, le montant des restes à payer diminue à un rythme plutôt lent.
 
@@ -1188,10 +1153,8 @@ En dépit de la démarche de fiabilisation de la dette de l'Etat par retrait et 
 
 Le montant des restes à payer au titre de la LBU est évalué à fin 2015 à 823,5 M€, soit une diminution de 2% par rapport à celui enregistré à fin 2014 (843M€). Leur montant qui représente près de quatre annuités d’engagement sur cette ligne budgétaire, est considéré, par la DGOM, comme conforme au rythme d’avancement constaté pour les opérations financées en matière de logement social.
 
-###### Tableau n° 19 : Répartition par territoire des restes à payer à fin 2015
-
 <!-- tableau id=p045-t492 pages=45 -->
-Tableau n° 19 :  Répartition par territoire des restes à payer à fin 2015
+- **Titre** : Tableau n° 19 :  Répartition par territoire des restes à payer à fin 2015
 
 | Collectivités | Restes à payer au 31/12/2015 |
 | --- | --- |
@@ -1202,9 +1165,9 @@ Tableau n° 19 :  Répartition par territoire des restes à payer à fin 2015
 | Saint-Pierre-et-Miquelon | 359 944 |
 | Mayotte | 79 625 301 |
 | TOTAL | 823 521 524 |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
@@ -1254,19 +1217,17 @@ Pour ces trois opérations, seules les études préalables ont été engagées e
 
 Cette situation est conforme au schéma d’infrastructure du SMA établi lors de la programmation budgétaire triennale 2015-2017 qui prend en compte le niveau des restes à payer, le montant des ressources accordées par année, notamment en CP et le rythme de construction en local. Il vise l’atteinte de l’objectif SMA 6 000 en 2017.
 
-###### Tableau n° 20 : Evolution des AENE
-
 <!-- tableau id=p047-t521 pages=47 -->
-Tableau n° 20 :  Evolution des AENE
+- **Titre** : Tableau n° 20 :  Evolution des AENE
 
 | en M€ | 2012 | 2013 | 2014 | 2015 | Variation 2015/2014 |
 | --- | --- | --- | --- | --- | --- |
 | P123 "Conditions de vie outre-mer " | 4,6 | 1,8 | 1,3 | 1,19 | -8,5% |
 | P138 "Emploi outre-mer" | 1,21 | 3,6 | 9,81 | 13,81 | 40,8% |
 | Total mission outre-mer | 5,81 | 5,4 | 11,11 | 15 | 35,0% |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 En 2015, le SMA a poursuivi son travail d’apurement des tranches fonctionnelles (TF) ; 32 opérations d’infrastructure, lancées avant 2015, ont ainsi été achevées. Le montant des AE affectées non engagées sous TF pour ces opérations est de 0,13M€. Ces AE n’ont pas fait l’objet d’une demande de recyclage auprès du contrôleur budgétaire et comptable ministériel. Les crédits ainsi libérés ont été bloqués par le CBCM conformément aux dispositions20 du décret du 7 novembre 2012.
 
@@ -1296,18 +1257,16 @@ Ainsi, pour l’indicateur de performance 138.2.2 « Taux d’insertion professi
 
 Une première analyse des dépenses, au regard des objectifs respectifs  (LADOM a également pris en charge en 2014, 13 390 étudiants du passeport mobilité étude et 93 294 bénéficiaires du dispositif d’aide à la continuité territoriale), milite en faveur d’un indicateur  (ou sous-indicateur spécifique) permettant au responsable de la mission d’avoir une plus grande visibilité quant à l’optimisation des ressources affectées à l’insertion sociale et professionnelle des jeunes ultra-marins.
 
-###### Tableau n° 21 : Dépenses exécutées par le SMA et LADOM en 2014
-
 <!-- tableau id=p049-t322 pages=49 -->
-Tableau n° 21 :  Dépenses exécutées par le SMA et LADOM en 2014
+- **Titre** : Tableau n° 21 :  Dépenses exécutées par le SMA et LADOM en 2014
 
 |  | Bénéficiaires | Exécution 2014 en M€ (CP) › T2 Dépenses de personnel | Exécution 2014 en M€ (CP) › T3 Dépenses de fonctionnement | Exécution 2014 en M€ (CP) › T5 Dépenses d'investissement | Exécution 2014 en M€ (CP) › T6 Dépenses d'intervention | Exécution 2014 en M€ (CP) › Total | coût par bénéficiaire (en €) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | SMA (dont FDC) | 5 764 | 143,82 | 49,98 | 25,5 |  | 219,3 | 38 046 |
 | LADOM | 2 871 |  | 7,72 |  | 24,52 | 32,24 | 11 230 |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 ###### 2.9.1.2 La stabilité des indicateurs
 
@@ -1379,10 +1338,8 @@ En outre, l’indicateur 1.2 « Durée moyenne de réalisation des opérations l
 
 Le tableau ci-après dresse les résultats en 2013, 2014 et 2015 pour les indicateurs de la mission.
 
-###### Tableau n° 22 : Résultats des trois indicateurs emblématiques de la mission
-
 <!-- tableau id=p053-t309 pages=53 -->
-Tableau n° 22 :  Résultats des trois indicateurs emblématiques de la mission
+- **Titre** : Tableau n° 22 :  Résultats des trois indicateurs emblématiques de la mission
 
 | Objectif | Indicateur › N° | Indicateur › Intitulé | Cibles › 2013 | Cibles › 2014 | Cibles › 2015 | Résultats › 2013 | Résultats › 2014 | Résultats › 2015* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1398,9 +1355,9 @@ Tableau n° 22 :  Résultats des trois indicateurs emblématiques de la mission
 | › Mieux répondre au besoin de logement social | 123-1.1 | 123-1.1 Fluidité du parc de logements sociaux |  |  |  |  |  |  |
 | ›› |  | ss-indicateur 1 : ratio du nombre de demandeurs de logements sociaux en fin d'année N rapporté au nombre de relogements de demandeurs au cours de l'année N en OM | 14 | 10 | 10 | 9 | 5,5 | 9 |
 | + |  | ss-indicateur 2 : Taux de mobilité dans le parc social (en %) | 6,8 | 8 | 9 | 7,6 | 8,5 | 8 |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 *Il s’agit de prévisions actualisées en cours de consolidation
 
@@ -1443,10 +1400,8 @@ Enfin la dernière recommandation liée à la fiabilisation et au suivi des AENE
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
 
-###### Tableau n° 23 : Suivi des recommandations de la NEB 2014
-
 <!-- tableau id=p056-t238 pages=56 -->
-Tableau n° 23 :  Suivi des recommandations de la NEB 2014
+- **Titre** : Tableau n° 23 :  Suivi des recommandations de la NEB 2014
 
 | Recommandations › n° de la recommandation | Recommandations › Recommandations de la NEB 2014 | Recommandations › statut |
 | --- | --- | --- |
@@ -1454,7 +1409,7 @@ Tableau n° 23 :  Suivi des recommandations de la NEB 2014
 | 2 | 2. Réaliser une estimation fiable des dépenses fiscales et évaluer leur efficacité. | Non mise en œuvre |
 | 3 | 3. Pérenniser le travail de fiabilisation et de suivi des AE en lien avec la réalisation des projets. | En cours de réalisation |
 
-Source : Cour des comptes Récapitulatif des recommandations formulées
+- **Source** : Cour des comptes Récapitulatif des recommandations formulées
 <!-- /tableau -->
 
 #### au titre de la gestion 2016

@@ -247,10 +247,8 @@ Les dépenses de la mission ont un calendrier de mise en œuvre qui diffère sen
 
 Les crédits inscrits en loi de finances initiale pour 2021 s’élèvent à 15,866 Md€ en autorisation d’engagement et 15,945 Md€ en crédits de paiement, en hausse de 5,6 % en AE et de 5,5 % en CP.
 
-###### Tableau n° 1 : Crédits ouverts en LFI 2021 et 2020 (en M€)
-
 <!-- tableau id=p014-t349 pages=14 -->
-Tableau n° 1 :  Crédits ouverts en LFI 2021 et 2020 (en M€)
+- **Titre** : Tableau n° 1 :  Crédits ouverts en LFI 2021 et 2020 (en M€)
 
 |  | LFI 2020 › AE | LFI 2020 › CP | LFI 2021 › AE | LFI 2021 › CP |
 | --- | --- | --- | --- | --- |
@@ -261,9 +259,9 @@ Tableau n° 1 :  Crédits ouverts en LFI 2021 et 2020 (en M€)
 | 162 | 45 | 39 | 41 | 40 |
 | 177 | 1 965 | 1 991 | 2 175 | 2 200 |
 | Mission | 15 072 | 15 154 | 15 866 | 15 946 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données Chorus
+- **Source** : Cour des comptes d’après données Chorus
+<!-- /tableau -->
 
 Les crédits du programme 109 augmentent de 3,33 % en AE et CP (+400,40 M€) par rapport à la LFI 20202, intégrant les économies générées par la réforme de la base ressources (dite de contemporanéisation), le doublement à 1 Md€ de la contribution d’action logement au Fnal, la montée en charge progressive d’une nouvelle mesure dite de « garde alternée » (nouvelle déclinaison du calcul des aides en cas de garde alternée des enfants entre parents séparés), la diminution des produits de taxes affectés au Fnal, et une augmentation tendancielle prévisionnelle de 89 M€. Ils s’établissent ainsi à 12,439 M€, en forte baisse par rapport à l’exécution de 2020 (13,9 Md€).
 
@@ -404,10 +402,8 @@ Les difficultés liées à la budgétisation de ce programme dans le prolongemen
 
 Le programme contient historiquement des anomalies dans sa construction puisque des ouvertures de crédits en cours d’exercice ont été systématiquement nécessaires depuis 2017.
 
-###### Tableau n° 2 : Détail des ouvertures de crédits en cours de gestion entre 2017 et 2021 sur le programme 177
-
 <!-- tableau id=p021-t347 pages=21 -->
-Tableau n° 2 :  Détail des ouvertures de crédits en cours de gestion entre 2017 et 2021 sur le programme 177
+- **Titre** : Tableau n° 2 :  Détail des ouvertures de crédits en cours de gestion entre 2017 et 2021 sur le programme 177
 
 | Programme 177 | Crédits prévus en LFI (en AE) | Ouvertures en cours de gestion | TOTAL (en M€) |
 | --- | --- | --- | --- |
@@ -417,9 +413,9 @@ Tableau n° 2 :  Détail des ouvertures de crédits en cours de gestion entre 20
 | 2020 | 1965 | 449,9 | 2165 |
 | 2021 | 2174 | 700 | 2874 |
 | 2022 | 2745 |  |  |
-<!-- /tableau -->
 
-Source : Cour des Comptes
+- **Source** : Cour des Comptes
+<!-- /tableau -->
 
 Par ailleurs, des reports de charges étaient connus dès la fin de l’année 2020 : le report de charges de 2020 sur 2021 est d’un montant de 102,8 M€ (dont 6 972 844 € sur l’action 11 et 95 811 048 € sur l’action 12) ; il correspond aux 28 000 places non pérennes ouvertes le 8 décembre 2020 en raison de la crise sanitaire et à des besoins exprimés non couverts par les LFR de 2020 , notamment des dépenses de veille sociale à hauteur de 62 M€ et des dépenses pour l’accompagnement social lié à l’hébergement à hauteur de 27 M€.
 
@@ -450,10 +446,8 @@ Les crédits ouverts en cours d’année se sont élevés en 2021 à 2,4 Md€ (
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-###### Tableau n° 3 : Part des crédits ouverts en loi de finances initiale
-
 <!-- tableau id=p024-t194 pages=24 -->
-Tableau n° 3 : Part des crédits ouverts en loi de finances initiale
+- **Titre** : Tableau n° 3 : Part des crédits ouverts en loi de finances initiale
 
 | Mission Cohésion des territoires |  | LFI | Total crédits | Part LFI |
 | --- | --- | --- | --- | --- |
@@ -478,9 +472,9 @@ Tableau n° 3 : Part des crédits ouverts en loi de finances initiale
 | › | AE | 15 866,00 | 18 277,12 | 86,8% |
 | Total mission |  |  |  |  |
 | › | CP | 15 945,99 | 17 824,09 | 89,5% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus
+- **Source** : Cour des comptes d’après Chorus
+<!-- /tableau -->
 
 L’impact des ouvertures de crédits en cours d’année est différent selon les programmes :
 
@@ -650,10 +644,8 @@ Cette position rejoint par ailleurs celle de la mission d’information relative
 
 Les deux lois de finances rectificatives votées en 2021 ont abondé les crédits de la mission Cohésion des territoires, à hauteur de 714,1 M€ en AE et en CP pour la LFR1 du 30 juillet 2021, et de 88,3 M€ en AE et 86,1 M€ en CP pour la LFR2 du 1er décembre 2021.
 
-###### Tableau n° 4 : Détail par programme des ouvertures de crédits en LFR1 et LFR 2 en 2021 (en €)
-
 <!-- tableau id=p032-t504 pages=32 -->
-Tableau n° 4 : Détail par programme des ouvertures de crédits en LFR1 et LFR 2 en 2021 (en €)
+- **Titre** : Tableau n° 4 : Détail par programme des ouvertures de crédits en LFR1 et LFR 2 en 2021 (en €)
 
 | Mission cohésion des territoires › Programmes | En AE › LFR1 | En CP › LFR1 | En AE › LFR2 | En CP › LFR2 |
 | --- | --- | --- | --- | --- |
@@ -664,9 +656,9 @@ Tableau n° 4 : Détail par programme des ouvertures de crédits en LFR1 et LFR 
 | › 162 | -635 962 | -635 962 | -996 295 | -978 155 |
 | › 177 | 700 000 000 | 700 000 000 |  |  |
 | Total général | 714 512 242 | 714 512 242 | 88 327 402 | 86 147 327 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 33 -->
 <!-- entete-page: MISSION COHESION DES TERRITOIRES 33 -->
@@ -723,10 +715,8 @@ Le choix a été fait de concentrer les moyens du plan de relance 2021-2022 sur 
 <!-- p. 35 -->
 <!-- entete-page: MISSION COHESION DES TERRITOIRES 35 -->
 
-###### Tableau n° 5 : Crédits transférés et exécutés au titre du plan de relance (en M€)
-
 <!-- tableau id=p035-t269 pages=35 -->
-Tableau n° 5 : Crédits transférés et exécutés au titre du plan de relance (en M€)
+- **Titre** : Tableau n° 5 : Crédits transférés et exécutés au titre du plan de relance (en M€)
 
 |  | Crédits transférés › AE | Crédits transférés › CP | Crédits exécutés › AE | Crédits exécutés › CP |
 | --- | --- | --- | --- | --- |
@@ -734,9 +724,9 @@ Tableau n° 5 : Crédits transférés et exécutés au titre du plan de relance 
 | Vers le P 135 depuis le P 364 | 30,6 | 6,5 | 30,2 | 2,3 |
 | Vers le P 112 depuis le P 364 | 115,5 | 44,61 | 113,4 | 42,4 |
 | Total | 561,1 | 116,11 | 545,7 | 64,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données DHUP, DGCL
+- **Source** : Cour des comptes d’après données DHUP, DGCL
+<!-- /tableau -->
 
 Concernant la mission Cohésion des territoires, deux programmes ont reçu des transferts de crédits : le programme 112 et le programme 135, pour un montant total de 561,1 M€ en AE et 116,1 M€ en CP9. Ces actions avaient vocation à être mises en œuvre rapidement, et ont été exécutées à 97 % en AE.
 
@@ -913,10 +903,8 @@ Aussi, la capacité de l’État à piloter ces dépenses d’intervention est p
 
 Le montant des charges à payer au 31 décembre 2021 s’élève à 28,5 M€, en nette hausse par rapport aux 21,9 M€ constatés en 2020.
 
-###### Tableau n° 6 : Évolution des charges à payer de la mission entre 2018 et 2021 (en M€)
-
 <!-- tableau id=p044-t578 pages=44 -->
-Tableau n° 6 : Évolution des charges à payer de la mission entre 2018 et 2021 (en M€)
+- **Titre** : Tableau n° 6 : Évolution des charges à payer de la mission entre 2018 et 2021 (en M€)
 
 |  | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- |
@@ -927,9 +915,9 @@ Tableau n° 6 : Évolution des charges à payer de la mission entre 2018 et 2021
 | Programme 112 | 1,83 | 8,01 | 1 | 2,61 |
 | Programme 162 | 4,54 | 4,5 | 4,8 | 0,728 |
 | Mission | 20,48 | 21,68 | 22.1 | 28,53 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 45 -->
 <!-- entete-page: MISSION COHESION DES TERRITOIRES 45 -->
@@ -953,10 +941,8 @@ Au 31 décembre 2021, le montant des restes à payer de la mission s’établit 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
 
-###### Tableau n° 7 : Évolution des restes à payer de la mission depuis 2015 (en M€)
-
 <!-- tableau id=p046-t206 pages=46 -->
-Tableau n° 7 :  Évolution des restes à payer de la mission depuis 2015 (en M€)
+- **Titre** : Tableau n° 7 :  Évolution des restes à payer de la mission depuis 2015 (en M€)
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -967,9 +953,9 @@ Tableau n° 7 :  Évolution des restes à payer de la mission depuis 2015 (en M�
 | Programme 112 | 461,5 | 408,8 | 516,5 | 428,2 | 381,2 | 338,8 | 357,0 |
 | Programme 162 | 209,1 | 211,5 | 207,7 | 201,2 | 192,3 | 220,5 | 239,6 |
 | Mission | 2678,3 | 2650,4 | 2789,9 | 2680,4 | 2641,9 | 2440,6 | 3156,2 |
-<!-- /tableau -->
 
-Source : Cour des Comptes
+- **Source** : Cour des Comptes
+<!-- /tableau -->
 
 80 % des restes à payer de la mission proviennent du programme 135, et concernent principalement les engagements juridiques liés aux logements agréés en cours. Un travail d’apurement des engagements non mandatés ou anciens se poursuit depuis 2019. L’augmentation constatée en 2021 est due aux crédits du plan de relance (d’un montant total de 436 M€), qui ont été fortement engagés mais non payés, et à un ralentissement des paiements par rapports aux nouvelles opérations engagées (77 M€).
 
@@ -984,10 +970,8 @@ Dans le prolongement de l’année 2020, la forte baisse des restes à payer con
 
 #### C. Un budget 2022 en nette hausse par rapport à 2021
 
-###### Tableau n° 8 : LFI 2022
-
 <!-- tableau id=p047-t304 pages=47 -->
-Tableau n° 8 : LFI 2022
+- **Titre** : Tableau n° 8 : LFI 2022
 
 | En M€ | LFI 2020 › AE | LFI 2020 › CP | Exécution 2020 › AE | Exécution 2020 › CP | LFI 2021 › AE | LFI 2021 › CP | Exécution 2021 › AE | Exécution 2021 › CP | LFI 2022 › AE | LFI 2022 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -998,9 +982,9 @@ Tableau n° 8 : LFI 2022
 | 162 | 45 | 38.6 | 84 | 55 | 40.8 | 40.3 | 100.7 | 67.9 | 98 .4 | 92.2 |
 | 177 | 1965 | 1991 | 2411 | 2434 | 2174 | 2200 | 2876 | 2897 | 2785 | 2677 |
 | Missi on | 15072 | 15154 | 17503 | 17724 | 15866 | 15946 | 17622 | 17151 | 17295 | 17184 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 La loi de finances pour 2022 attribue à la mission Cohésion des territoires des crédits en augmentation de 1,42 Md€ (+ 9,0 %) en AE et 1,24 Md€ (+ 8 %) en CP, et atteignent un niveau qui se rapproche de l’exécution 2020. Tous les programmes de la mission sont en augmentation, dans des proportions différentes :
 
@@ -1181,7 +1165,7 @@ Enfin, le budget du Fnal est sensible aux éléments suivants :
 ###### Tableau n° 9 : Prévisions de recettes et de dépenses du FNAL
 
 <!-- tableau id=p057-t378 pages=57 -->
-2020-2023
+- **Titre** : 2020-2023
 
 | En M€ | + |  | 2021 (Exécution) | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- |
@@ -1213,10 +1197,8 @@ L’enjeu de l’évolution des dépenses se pose pour ce programme, les aides p
 
 Le tableau ci-dessous présente le tendanciel constaté pour les années 2017 à 2021 et les prévisions de la DHUP jusqu’en 2023 (prévisions provisoires et soumises aux hypothèses macroéconomiques).
 
-###### Tableau n° 10 : Tendanciel provisoire des dépenses des aides personnelles au logement
-
 <!-- tableau id=p058-t354 pages=58 -->
-Tableau n° 10 :  Tendanciel provisoire des dépenses des aides personnelles au logement
+- **Titre** : Tableau n° 10 :  Tendanciel provisoire des dépenses des aides personnelles au logement
 
 | en M€ |  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1224,9 +1206,9 @@ Tableau n° 10 :  Tendanciel provisoire des dépenses des aides personnelles au 
 | › | dont APL | 8 219 | 8 364 | 8 430 | 7 639 | 7 567 | 7 291 | 6 892 | 6 925 | 7116 |
 | › | dont ALS | 5 327 | 5 304 | 5 221 | 5 104 | 5 044 | 5 341 | 5 166 | 5 121 | 5183 |
 | › | dont ALF | 4 466 | 4 356 | 4 356 | 4 217 | 4 217 | 3 626 | 3 617 | 3 519 | 3527 |
-<!-- /tableau -->
 
-Source : DHUP
+- **Source** : DHUP
+<!-- /tableau -->
 
 Les mouvements observés en 2021 sont les suivants : 38,2 % des allocataires ont vu leur niveau d’APL diminuer, 25 % des allocataires ont vu leur niveau d’APL augmenter. Ces proportions sont similaires à celles observées chaque année lors de la réévaluation.
 
@@ -1252,10 +1234,8 @@ Depuis la loi de finances 2020, le programme 112 est structuré en quatre action
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
 
-###### Tableau n° 11 : Crédits ouverts et consommés (en M€)
-
 <!-- tableau id=p060-t193 pages=60 -->
-Tableau n° 11 : Crédits ouverts et consommés (en M€)
+- **Titre** : Tableau n° 11 : Crédits ouverts et consommés (en M€)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1267,9 +1247,9 @@ Tableau n° 11 : Crédits ouverts et consommés (en M€)
 | Solde des crédits ouverts et annulés | 319,65 | 308,59 |
 | Exécution (crédits consommés) | 300,59 | 282,48 |
 | Taux de consommation | 94% | 92% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données Chorus
+- **Source** : Cour des comptes d’après données Chorus
+<!-- /tableau -->
 
 La loi de finances avait ouvert des crédits en diminution par rapport à 2020 (175 M€ en AE et 230 M€ en CP en 2021 contre 208 M€ et 244 M€ en 2020), en prévision de leur abondement par des transferts depuis le programme 364 Cohésion de la mission Plan de relance.
 
@@ -1280,10 +1260,8 @@ L’exécution est en hausse (301 M€ en AE et 282 M€ en CP contre 225 M€ e
 <!-- p. 61 -->
 <!-- entete-page: MISSION COHESION DES TERRITOIRES 61 -->
 
-###### Tableau n° 12 : Consommation des crédits par dispositif
-
 <!-- tableau id=p061-t194 pages=61 -->
-Tableau n° 12 :  Consommation des crédits par dispositif
+- **Titre** : Tableau n° 12 :  Consommation des crédits par dispositif
 
 |  | Exécution2020 › AE | Exécution2020 › CP | Exécution2021 › AE | Exécution2021 › CP |
 | --- | --- | --- | --- | --- |
@@ -1310,9 +1288,9 @@ Tableau n° 12 :  Consommation des crédits par dispositif
 | SCSP de l'ANCT | 70925485 | 70925485 | 61965221 | 61965221 |
 | Business France | 4720055 | 4720055 | 4696615 | 4696615 |
 | Total | 240620639 | 266602713 | 311729414 | 282475101 |
-<!-- /tableau -->
 
-Source : DGCL
+- **Source** : DGCL
+<!-- /tableau -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
@@ -1321,10 +1299,8 @@ Source : DGCL
 
 En effet, un montant global de 250 M€ de transferts d’AE vers le programme 112, destiné à soutenir des actions de développement local, était prévu sur deux ans. Pour 2021, deux décrets de transfert ont été effectués depuis le programme 364 Cohésion du plan de relance, d’un montant total de 115,5 M€ en AE et 44,6 M€ en CP. Les crédits attendus en 2022 sont donc de 104,1 M€ en AE. Le solde de 30,4 M€ destiné au plan de transformation et d’investissement pour la Corse (PTIC) sera transféré pour le programme 162 en 2022. Les crédits apportés par le plan de relance se décomposent ainsi :
 
-###### Tableau n° 13 : Détail des crédits du plan de relance transférés au programme 112
-
 <!-- tableau id=p062-t356 pages=62 -->
-Tableau n° 13 : Détail des crédits du plan de relance transférés au programme 112
+- **Titre** : Tableau n° 13 : Détail des crédits du plan de relance transférés au programme 112
 
 |  | Transfert AE | Transfert CP | Consom mé AE | Consom mé CP |
 | --- | --- | --- | --- | --- |
@@ -1333,9 +1309,9 @@ Tableau n° 13 : Détail des crédits du plan de relance transférés au program
 | Fabriques de territoire | 16,5 | 16,5 | 16,5 | 15,6 |
 | Agenda rural | 10 | 5 | 7,9 | 7,8 |
 | Total | 115,5 | 44,61 | 113,4 | 42,4 |
-<!-- /tableau -->
 
-Source : DGCL
+- **Source** : DGCL
+<!-- /tableau -->
 
 Le plan territorial d’investissement pour la Corse, qui doit succéder au PEI Corse, est pour 2021 financé par le plan de relance et porté par le programme 112. À compter de 2022, les crédits seront portés par le programme 162, comme ceux du PEI.
 
@@ -1375,17 +1351,15 @@ Le montant global proposé à la contractualisation au stade des mandats de nég
 
 Pour l’année 2021, les crédits alloués par la LFI ont été ouverts en nette diminution, avant d’être abondés par des transferts du plan de relance. Ainsi, les crédits de l’exercice se sont-ils répartis ainsi :
 
-###### Tableau n° 14 : Ouverture et exécution des crédits du CPER 2021- 2027 en 2021
-
 <!-- tableau id=p064-t256 pages=64 -->
-Tableau n° 14 : Ouverture et exécution des crédits du CPER 2021- 2027 en 2021
+- **Titre** : Tableau n° 14 : Ouverture et exécution des crédits du CPER 2021- 2027 en 2021
 
 | CPER et CPIER 2021-2027 Crédits "classiques" P112 | Crédits disponibles 2021 AE CP 63 722 326 8 217 423 77 600 000 19 680 000 141 322 326 27 897 423 | Exécution AE CP 60 843 557 19 488 115 77 982 671 17 611 710 138 826 228 37 099 825 |
 | --- | --- | --- |
 | Crédits "relance" TOTAL |  |  |
-<!-- /tableau -->
 
-Source : DGCL
+- **Source** : DGCL
+<!-- /tableau -->
 
 Ce mode de budgétisation prête à caution ; le plan de relance est destiné à abonder les crédits classiques, et non à s’y substituer. Or, les crédits dédiés par la LFI aux CPER ont été réduits de 48,5 M€, avant d’être abondés par 77,6 M€ de transferts. Le niveau annuel de crédits nécessaire pour honorer les engagements pris par l’État au titre du CPER est estimé par la DGCL à 140 M€ par an, soit sensiblement le montant atteint avec les crédits du plan de relance. Un rebasage sera donc nécessaire à partir de 202316.
 
@@ -1448,10 +1422,8 @@ Les crédits ouverts du programme 135 a connu en 2021 une augmentation important
 
 Le niveau de consommation des crédits s’est élevé à 1395,6 M€ en AE20, en augmentation de 135 % par rapport à 2020, et à 941,2 M€ en CP, en augmentation de 84 %.
 
-###### Tableau n° 15 : Programme 135 : crédits ouverts et consommés en 2020 et 2021
-
 <!-- tableau id=p067-t574 pages=67-68 -->
-Tableau n° 15 : Programme 135 : crédits ouverts et consommés en 2020 et 2021
+- **Titre** : Tableau n° 15 : Programme 135 : crédits ouverts et consommés en 2020 et 2021
 
 |  | 2020 › AE | 2020 › CP | 2021 › AE | 2021 › CP |
 | --- | --- | --- | --- | --- |
@@ -1510,7 +1482,7 @@ Le programme a reçu des transferts de crédits des programmes 362 et 364 au tit
 ###### Tableau n° 16 : Les actions du plan de relance financées via le programme 135
 
 <!-- tableau id=p069-t420 pages=69 -->
-Actions relance financées via le P135
+- **Titre** : Actions relance financées via le P135
 
 | Programme de la mission relance | Action mise en œuvre | Vecteur budgétaire | LFI 2021 AE | CP | Crédits mis à disposition du P135 en 2021 AE | CP | Exécution 2021 AE | CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1524,9 +1496,9 @@ Actions relance financées via le P135
 | P364 |  |  |  |  |  |  |  |  |
 | › | Accélération du plan de transformation des foyers de travailleurs migrants | FNAP - FdC 479 | 20 | 10 | 1 | 1 | 0 | 0 |
 | › | Centres d'hébergement d'urgence en zone tendue | FNAP - FdC 479 | 18 | 10 | 2,1 | 7 | 3,1 | 0,6 |
-<!-- /tableau -->
 
-Source : DHUP
+- **Source** : DHUP
+<!-- /tableau -->
 
 Les crédits du programme 362-écologie ont été consacrés la réhabilitation et rénovation énergétique de logements locatifs sociaux, selon deux modalités :
 
@@ -1628,10 +1600,8 @@ Comme en 2020, les crédits ont été presque intégralement consommés, avec un
 <!-- p. 75 -->
 <!-- entete-page: MISSION COHESION DES TERRITOIRES 75 -->
 
-###### Tableau n° 17 : Évolution des dépenses exécutées par thème
-
 <!-- tableau id=p075-t194 pages=75 -->
-Tableau n° 17 : Évolution des dépenses exécutées par thème
+- **Titre** : Tableau n° 17 : Évolution des dépenses exécutées par thème
 
 | Thème | Consommation 2021 | Consommation 2020 | Variation |
 | --- | --- | --- | --- |
@@ -1652,9 +1622,9 @@ Tableau n° 17 : Évolution des dépenses exécutées par thème
 | 4-Pilotage, ingénierie, ressources et évaluations | 20 657 250,59 | 20 163 528,59 | 2% |
 | 4.1- Pilotage, ingénierie, ressources et évaluations | 14 652 931,39 | 13 481 269,59 | 8% |
 | 4.2-Structures mutualisatrices | 6 004 319,20 | 6 682 259,00 | -11% |
-<!-- /tableau -->
 
-Source : DGCL
+- **Source** : DGCL
+<!-- /tableau -->
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
@@ -1693,10 +1663,8 @@ Le programme 162 porte des actions régionales ou interrégionales de nature int
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
 
-###### Tableau n° 18 : Poids des actions au sein du programme 162
-
 <!-- tableau id=p078-t193 pages=78 -->
-Tableau n° 18 :  Poids des actions au sein du programme 162
+- **Titre** : Tableau n° 18 :  Poids des actions au sein du programme 162
 
 | Poids de l’action dans le programme | 2021 (en AE, sur la base des crédits en LFI) |
 | --- | --- |
@@ -1707,9 +1675,9 @@ Tableau n° 18 :  Poids des actions au sein du programme 162
 | › Action 10 | 29,2% |
 | › Action 11 | 0,1% |
 | › Action 12 | 3,1% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 En 2021 une action nouvelle a été créée (action 12) et l’action 6 « plan gouvernemental pour le Marais poitevin » est close.
 
@@ -1762,10 +1730,8 @@ L’exercice 2021 est marqué :
 
 Alors qu’ils avaient décru jusqu’en 2019, les volumes de restes à payer du programme ont atteint 220 M€ en 2020, principalement du fait des actions 4 et 10 et ont encore augmenté pour atteindre 239,6 M€ fin 2021 du fait du prolongement de la crise sanitaire et de ses impacts en termes de retard opérationnel sur plusieurs actions régionales.
 
-###### Tableau n° 19 : Détail par action des restes à payer du programme 162 depuis 2019 (en M€)
-
 <!-- tableau id=p081-t362 pages=81 -->
-Tableau n° 19 : Détail par action des restes à payer du programme 162 depuis 2019 (en M€)
+- **Titre** : Tableau n° 19 : Détail par action des restes à payer du programme 162 depuis 2019 (en M€)
 
 |  | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- |
@@ -1778,9 +1744,9 @@ Tableau n° 19 : Détail par action des restes à payer du programme 162 depuis 
 | Action 11 |  | 2,59 | 1,98 |
 | Action 12 |  |  | 0,00 |
 | TOTAL | 192,26 | 220,48 | 239,6 |
-<!-- /tableau -->
 
-Source : Cour des Comptes
+- **Source** : Cour des Comptes
+<!-- /tableau -->
 
 L’évaluation des restes à payer au 31 décembre 2021 est de 239,6 M€ dont :
 
@@ -1907,10 +1873,8 @@ La consommation de crédits s’est élevée en 2021 à 2,897 Md€ en CP soit u
 
 Ce résultat découle de l’effort exceptionnel mené en 2021 par le Gouvernement pour la mise à l’abri des personnes vulnérables et/ou sans domicile, en actant le maintien du parc d’hébergement à son niveau le plus haut, soit 200 000 places ouvertes, jusqu’à la fin du mois de mars 2022.
 
-###### Tableau n° 20 : Comparatif crédits en CP votés en LFI et crédits exécutés, par actions du programme 177, entre 2019 et 2021, en M€
-
 <!-- tableau id=p088-t416 pages=88 -->
-Tableau n° 20 : Comparatif crédits en CP votés en LFI et crédits exécutés, par actions du programme 177, entre 2019 et 2021, en M€
+- **Titre** : Tableau n° 20 : Comparatif crédits en CP votés en LFI et crédits exécutés, par actions du programme 177, entre 2019 et 2021, en M€
 
 | ACTIONS Programme 177 | LFI 2019 | Exécution 2019 | LFI 2020 | Exécution 2020 | LFI 2021 | Exécution 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1918,9 +1882,9 @@ Tableau n° 20 : Comparatif crédits en CP votés en LFI et crédits exécutés,
 | Hébergement et logement adapté (action 12) | 1 837 | 2 004 | 1 932 | 2 368 | 2138 | 2809 |
 | Conduite et animation des politiques de l'hébergement et de l'inclusion sociale (action 14) | 9 | 11 | 9 | 11 | 9,13 | 16,69 |
 | Programme 177 | 1 891 | 2 116 | 1 991 | 2 434 | 2200 | 2897 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Pour ce faire, le programme 177 a bénéficié d’une ouverture de crédits complémentaires de 700 M€ dans le cadre de la LFR n°2020-953 du 19 juillet 2021, dont 544,2 M€ destinés au maintien des dispositifs et places exceptionnelles ouvertes depuis le début de la crise sanitaire.
 
@@ -1952,10 +1916,8 @@ SIAO (système d’information des services intégrés d’accueil et d’orient
 
 Les crédits inscrits sur l’action 12 en LFI 2021 s’élèvent à 2 113 M€, en AE et 2 138,51 M€ en CP soit un montant supérieur à la LFI 2020 (+181 M€), mais restant inférieurs à l’exécution 2020 (2 368 M€).
 
-###### Tableau n° 21 : Détail par activités de l’action 12 du programme 177 des crédits votés en LFI et des crédits exécutés entre 2019 et 2021
-
 <!-- tableau id=p090-t411 pages=90 -->
-Tableau n° 21 :  Détail par activités de l’action 12 du programme 177 des crédits votés en LFI et des crédits exécutés entre 2019 et 2021
+- **Titre** : Tableau n° 21 :  Détail par activités de l’action 12 du programme 177 des crédits votés en LFI et des crédits exécutés entre 2019 et 2021
 
 | ACTIVITES | LFI 2019 | Exécution 2019 | LFI 2020 | Exécution 2020 | LFI 2021 | Exécution 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1964,9 +1926,9 @@ Tableau n° 21 :  Détail par activités de l’action 12 du programme 177 des c
 | CHRS | 624 | 636 | 631 | 644 | 648,22 | 661,72 |
 | Logement adapté | 327 | 326 | 367 | 350 | 432 | 422,89 |
 | Total Hébergement et logement adapté (action 12) | 1 837 | 2 004 | 1 931 | 2 367 | 2138,51 | 2809 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 91 -->
 <!-- entete-page: MISSION COHESION DES TERRITOIRES 91 -->
@@ -2123,10 +2085,8 @@ Les dix dépenses fiscales les plus coûteuses sont portées par le programme 13
 <!-- p. 101 -->
 <!-- entete-page: MISSION COHESION DES TERRITOIRES 101 -->
 
-###### Tableau n° 22 : Dix dépenses fiscales les plus couteuses de la mission Cohésion des territoires (en M€)
-
 <!-- tableau id=p101-t205 pages=101 -->
-Tableau n° 22 : Dix dépenses fiscales les plus couteuses de la mission Cohésion des territoires (en M€)
+- **Titre** : Tableau n° 22 : Dix dépenses fiscales les plus couteuses de la mission Cohésion des territoires (en M€)
 
 |  | Numéro Programme |  | Catégorie d'impôt Taux de 10 % pour les travaux | Réalisation 2019 | Réalisation 2020 | Prévision 2021 | Prévision 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2143,9 +2103,9 @@ Tableau n° 22 : Dix dépenses fiscales les plus couteuses de la mission Cohési
 | 110251 | 135 | IR | Réduction d'impôt sur le revenu : Dispositif SCELLIER Réduction d'impôt sur le revenu : Dispositif SCELLIER intermédiaire | 690 | 551 | 370 | 300 |
 | 110252 | 135 | IR |  | 345 | 357 | 240 | 200 |
 |  |  |  | TOTAL | 12 612 | 12 229 | 12 298 | 12 431 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données Voies et moyens Tome 2 PLF 2022 (En M€) Légende :" - " (tiret) aucun effet budgétaire, " ε " montant inférieur à 0,5 M€, " nc " montant non calculé
+- **Source** : Cour des comptes d’après les données Voies et moyens Tome 2 PLF 2022 (En M€) Légende :" - " (tiret) aucun effet budgétaire, " ε " montant inférieur à 0,5 M€, " nc " montant non calculé
+<!-- /tableau -->
 
 #### B. Les dispositifs fiscaux ayant fait l’objet de suppressions ou de modifications en 2021
 
@@ -2212,10 +2172,8 @@ Pour chaque dépense fiscale chiffrée, la fiabilité de l’estimation est pré
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
 
-###### Tableau n° 23 : Dépenses fiscales avec l’indice de fiabilité « Ordre de grandeur »
-
 <!-- tableau id=p106-t205 pages=106 -->
-Tableau n° 23 : Dépenses fiscales avec l’indice de fiabilité « Ordre de grandeur »
+- **Titre** : Tableau n° 23 : Dépenses fiscales avec l’indice de fiabilité « Ordre de grandeur »
 
 | Numéro | Programme | Catégorie d'impôt | Méthode de chiffrage | Prévision 2021 (M€) |
 | --- | --- | --- | --- | --- |
@@ -2243,9 +2201,9 @@ Tableau n° 23 : Dépenses fiscales avec l’indice de fiabilité « Ordre de gr
 | 730216 | 135 | TVA |  | 1 035 |
 | 120203 | 177 | IR |  | 25 |
 |  |  |  | TOTAL | 2 526 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données Voies et moyens Tome 2 PLF 2022 (En M€) Légende :" - " (tiret) aucun effet budgétaire, " ε " montant inférieur à 0,5 M€, " nc " montant non calculé
+- **Source** : Cour des comptes d’après les données Voies et moyens Tome 2 PLF 2022 (En M€) Légende :" - " (tiret) aucun effet budgétaire, " ε " montant inférieur à 0,5 M€, " nc " montant non calculé
+<!-- /tableau -->
 
 La DLF40 précise que si, dans certains cas, le coût d’une grande partie des dépenses fiscales peut être simulé ou reconstitué à partir de données issues des déclarations fiscales, pour d’autres, l’administration fiscale ne dispose pas de données, ou seulement de données permettant seulement de fournir un ordre de grandeur du coût. Dans ce cas, en l’absence d’obligations déclaratives, la DLF sollicite les autres administrations pour reconstituer les coûts à partir de données autres que fiscales lorsque ces dernières sont disponibles et suffisamment fiables. Lorsqu’aucune donnée disponible ne permet de procéder à une estimation ou à une simulation du coût de la dépense ou lorsque la fiabilité de ces données est insuffisante pour y procéder, le coût de la dépense fiscale est indiqué comme « non chiffrable ». Pour la mission, 17 dépenses fiscales sont « non chiffrables » et quatre sont sans impact.
 
@@ -2285,10 +2243,8 @@ Un autre point de fragilité des dépenses fiscales est l’absence de bornage d
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
 
-###### Tableau n° 24 : Dépenses fiscales « non bornées »
-
 <!-- tableau id=p110-t193 pages=110 -->
-Tableau n° 24 : Dépenses fiscales « non bornées »
+- **Titre** : Tableau n° 24 : Dépenses fiscales « non bornées »
 
 | Numéro | Programme | Catégorie d'impôt | Année création | Dernière modification | Fin du fait générateur | Fin d'incidence budgétaire | Prévision 2021 (M€) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2347,10 +2303,8 @@ L’élaboration du programme d'évaluation des dépenses fiscales est inscrite 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
 
-###### Tableau n° 25 : Programme d'évaluation des dépenses fiscales 2020- 2023 mission Cohésion des territoires
-
 <!-- tableau id=p112-t205 pages=112 -->
-Tableau n° 25 : Programme d'évaluation des dépenses fiscales 2020- 2023 mission Cohésion des territoires
+- **Titre** : Tableau n° 25 : Programme d'évaluation des dépenses fiscales 2020- 2023 mission Cohésion des territoires
 
 | Année d'évaluation Évaluations à conduire Dépenses fiscales concernées 1/ Régimes zonés fiscaux : zones de revitalisation rurale (ZRR), zones franches urbaines de troisième génération (ZFU), zones d'aide à finalité régionale (ZAFR), bassins d'emploi à redynamiser (BER), bassins urbains à dynamiser (BUD), zones de développement prioritaire (ZDP), quartiers prioritaires de la politique de la ville (QPV). 220102, 220104, 230602, 230606, 230609, 040101, 040112, 050106, 050112, 090101, 090111, 090113 2/ Crédit d'impôt pour l'investissement en Corse (CIIC). 210305 2022 2023 Programme d'évaluation des dépenses fiscales 2020-2023 2020 Dépenses fiscales actuellement bornées dans le temps : 2021 |  |  |
 | --- | --- | --- |
@@ -2359,9 +2313,9 @@ Tableau n° 25 : Programme d'évaluation des dépenses fiscales 2020- 2023 missi
 | › | Dépenses fiscales actuellement non bornées dans le temps : |  |
 | › | 11/Taux réduits de TVA (5,5% et 10%) pour le logement social (opérations de construction et livraisons) les 730210, 730222, logements en accession sociale à la propriété dans les 730216 zones faisant l'objet de la politique de la ville Dépenses fiscales actuellement non bornées dans le temps : |  |
 | › | 4/ Taux à 5,5% sur les travaux de rénovation énergétique | 730223 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les réponses transmises par la DLF
+- **Source** : Cour des comptes d’après les réponses transmises par la DLF
+<!-- /tableau -->
 
 La DLF précise que les rapports prévus et non encore remis à ce jour sont les suivants :
 
@@ -2473,10 +2427,8 @@ Le compte financier 202153 dont le détail des dépenses n’est pas disponible 
 <!-- p. 120 -->
 <!-- entete-page: 120 COUR DES COMPTES -->
 
-###### Tableau n° 26 : Budget de l’Ancols
-
 <!-- tableau id=p120-t193 pages=120 -->
-Tableau n° 26 : Budget de l’Ancols
+- **Titre** : Tableau n° 26 : Budget de l’Ancols
 
 | Ressources (En M€) |  | Budget initial 2020 | Compte financier 2020 | Budget initial 2021 | Compte financier 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -2503,14 +2455,12 @@ Tableau n° 26 : Budget de l’Ancols
 | › Solde budgétaire | CP | -2,05 | 0,11 | -1,20 | 0,59 |
 | + |  | 2018 7,26 | 2019 nc | 2020 8,31 | 2021 |
 | Trésorerie (En M€) |  |  |  |  |  |
+
+- **Source** : Cour des comptes d’après la DHUP, Voies et moyens tome 1 PLF 2022 et jaune « Opérateurs de l’État » PLF 2022
 <!-- /tableau -->
 
-Source : Cour des comptes d’après la DHUP, Voies et moyens tome 1 PLF 2022 et jaune « Opérateurs de l’État » PLF 2022
-
-###### Tableau n° 27 : Emplois et charges de personnel de l’Ancols
-
 <!-- tableau id=p120-t510 pages=120 -->
-Tableau n° 27 : Emplois et charges de personnel de l’Ancols
+- **Titre** : Tableau n° 27 : Emplois et charges de personnel de l’Ancols
 
 |  | Réalisation 2019 | Prévision 2020 | Réalisation 2020 | Prévision LFI 2021 | Réalisation 2021 | Prévision LFI 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2520,9 +2470,9 @@ Tableau n° 27 : Emplois et charges de personnel de l’Ancols
 | dont contrats aidés |  |  |  | 1 | 3 |  |
 | dont apprentis |  |  |  | 0 | 0 |  |
 | Masse salariale (En M€) | 14,48 |  | 13,58 |  |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après la DHUP, Voies et moyens tome 1 PLF 2022 et jaune « Opérateurs de l’État » PLF 2022
+- **Source** : Cour des comptes d’après la DHUP, Voies et moyens tome 1 PLF 2022 et jaune « Opérateurs de l’État » PLF 2022
+<!-- /tableau -->
 
 #### B. La Caisse de garantie du logement social (CGLLS)
 
@@ -2550,10 +2500,8 @@ La CGLLS est un acteur central du financement du logement social, tant par ses m
 <!-- p. 122 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
 
-###### Tableau n° 28 : Budget de la CGLLS
-
 <!-- tableau id=p122-t269 pages=122 -->
-Tableau n° 28 : Budget de la CGLLS
+- **Titre** : Tableau n° 28 : Budget de la CGLLS
 
 | Ressources (En M€) | + | Budget initial 2020 | Compte financier 2020 | Budget initial 2021 | Compte financier 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -2587,17 +2535,15 @@ Tableau n° 28 : Budget de la CGLLS
 | Solde budgétaire | CP | 20,33 | 53,77 | 36,21 | 7,53 |
 |  |  | 2018 | 2019 | 2020 | 2021 |
 | Trésorerie (En M€) |  | 559,55 | nc | 627,52 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Voies et moyens tome 1 PLF 2022 et jaune « Opérateurs de l’État » PLF 2022
+- **Source** : Cour des comptes d’après Voies et moyens tome 1 PLF 2022 et jaune « Opérateurs de l’État » PLF 2022
+<!-- /tableau -->
 
 <!-- p. 123 -->
 <!-- entete-page: MISSION COHESION DES TERRITOIRES 123 -->
 
-###### Tableau n° 29 : Emplois et charges de personnel de la CGLLS
-
 <!-- tableau id=p123-t193 pages=123 -->
-Tableau n° 29 : Emplois et charges de personnel de la CGLLS
+- **Titre** : Tableau n° 29 : Emplois et charges de personnel de la CGLLS
 
 |  | Réalisation 2019 | Prévision 2020 | Réalisation 2020 | Prévision LFI 2021 | Réalisation 2021 | Prévision LFI 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2605,9 +2551,9 @@ Tableau n° 29 : Emplois et charges de personnel de la CGLLS
 | › – sous plafond | 26 | 28 | 24 | 28 | 25 | 28 |
 | › – hors plafond dont contrats aidés dont apprentis |  |  |  |  |  |  |
 | Masse salariale (En M€) | 2,49 |  | 2,34 |  |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Voies et moyens tome 1 PLF 2022 et jaune « Opérateurs de l’État » PLF 2022
+- **Source** : Cour des comptes d’après Voies et moyens tome 1 PLF 2022 et jaune « Opérateurs de l’État » PLF 2022
+<!-- /tableau -->
 
 #### C. Le Fonds national des aides à la pierre (Fnap)
 
@@ -2661,10 +2607,8 @@ Dans un récent référé, la Cour avait adressé deux recommandations « mobili
 <!-- p. 127 -->
 <!-- entete-page: MISSION COHESION DES TERRITOIRES 127 -->
 
-###### Tableau n° 30 : Budget du Fnap
-
 <!-- tableau id=p127-t193 pages=127 -->
-Tableau n° 30 : Budget du Fnap
+- **Titre** : Tableau n° 30 : Budget du Fnap
 
 | Ressources (En M€) |  | Budget initial 2020 | Compte financier 2020 | Budget initial 2021 | Compte financier 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -2694,9 +2638,9 @@ Tableau n° 30 : Budget du Fnap
 |  |  | 2018 | 2019 | 2020 | 2021 |
 | Trésorerie (En M€) |  |  |  |  |  |
 |  |  | 72,86 | 64,04 | 111,37 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données provisoires de la DHUP, Voies et moyens tome 1 PLF 2022 et jaune « Opérateurs de l’État » PLF 2022
+- **Source** : Cour des comptes d’après les données provisoires de la DHUP, Voies et moyens tome 1 PLF 2022 et jaune « Opérateurs de l’État » PLF 2022
+<!-- /tableau -->
 
 #### D. L’Agence nationale pour la cohésion des territoires (ANCT)
 
@@ -2724,10 +2668,8 @@ La situation sanitaire a fortement impacté le démarrage de l’agence, créée
 
 De plus, le schéma d’emplois accordé, au PLF 2022, au programme 112 est relevé de 13 ETPT pour ses missions pérennes.
 
-###### Tableau n° 31 : Budget de l’ANCT
-
 <!-- tableau id=p129-t371 pages=129 -->
-Tableau n° 31 : Budget de l’ANCT
+- **Titre** : Tableau n° 31 : Budget de l’ANCT
 
 | Ressources (En M€) | + | Budget initial 2020 | Compte financier 2020 | Budget initial 2021 | Compte financier 2021 | Budget initial 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2766,17 +2708,15 @@ Tableau n° 31 : Budget de l’ANCT
 | Solde budgétaire | CP | 1,91 | 27,95 | -14,39 | 0,00 | -29,75 |
 |  |  | 2018 | 2019 | 2020 | 2021 |  |
 | Trésorerie (En M€) |  |  |  | 28,38 | 50,38 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après l’ANCT
+- **Source** : Cour des comptes d’après l’ANCT
+<!-- /tableau -->
 
 <!-- p. 130 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
 
-###### Tableau n° 32 : Emplois et charges de personnel de l’ANCT
-
 <!-- tableau id=p130-t193 pages=130 -->
-Tableau n° 32 : Emplois et charges de personnel de l’ANCT
+- **Titre** : Tableau n° 32 : Emplois et charges de personnel de l’ANCT
 
 |  | Réalisation 2019 | Prévision 2020 | Réalisation 2020 | Prévision LFI 2021 | Réalisation 2021 | Prévision LFI 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2785,9 +2725,9 @@ Tableau n° 32 : Emplois et charges de personnel de l’ANCT
 | › – hors plafond |  | 4 | 4 | 6 |  | 8 |
 | › dont contrats aidés |  |  |  |  |  |  |
 | › dont apprentis |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après l’ANCT
+- **Source** : Cour des comptes d’après l’ANCT
+<!-- /tableau -->
 
 #### E. L’Agence nationale pour l’amélioration de l’habitat (Anah)
 
@@ -2800,10 +2740,8 @@ Depuis sa création, les missions de l’Anah liées à l’habitat privé ont �
 <!-- p. 131 -->
 <!-- entete-page: MISSION COHESION DES TERRITOIRES 131 -->
 
-###### Tableau n° 33 : Distribution des crédits par mission de l’Anah
-
 <!-- tableau id=p131-t193 pages=131 -->
-Tableau n° 33 : Distribution des crédits par mission de l’Anah
+- **Titre** : Tableau n° 33 : Distribution des crédits par mission de l’Anah
 
 |  | 2019 Montant Nombre de Cout total logement moyen subvention subventionnés subvention Anah 10 725 136,5 M€ 12 727 € 116 993 760,5 M€ 6 500 € 21 667 87,6 M€ 4 043 € 20 353 66,5 M€ 3 267 € | 2020 Montant Nombre de Cout total logement moyen subvention subventionnés subvention Anah 12 623 142,8 M€ 11 313 € 209 510 1 160,0 M€ 5 537 € 24 230 124,9 M€ 5 155 € 19 859 65,7 M€ 3 308 € | 2021 Montant Nombre de Cout total logement moyen subvention subventionnés subvention Anah 15 000 166,6 M€ 11 109 € 757 236 2 754,6 M€ 3 638 € 31 000 136,2 M€ 4 394 € 24 000 78,4 M€ 3 267 € | 2019 - 2021 Evolution Evolution Evolution Nb Montant total Cout logement subvention moyen subventionnés Anah subvention | 2019 - 2021 Evolution Evolution Evolution Nb Montant total Cout logement subvention moyen subventionnés Anah subvention | 2019 - 2021 Evolution Evolution Evolution Nb Montant total Cout logement subvention moyen subventionnés Anah subvention |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2811,9 +2749,9 @@ Tableau n° 33 : Distribution des crédits par mission de l’Anah
 | › |  |  |  | x 1,4 | x 1,2 | -13% |
 | › |  |  |  | x 6,5 | x 3,6 | -44% |
 | › |  |  |  | x 1,4 x 1,2 | x 1,6 x 1,2 | 9% 0% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après la DHUP
+- **Source** : Cour des comptes d’après la DHUP
+<!-- /tableau -->
 
 L’année 2021 a notamment été marquée par :
 
@@ -2850,10 +2788,8 @@ Ces fortes évolutions du marché des quotas carbone s’inscrivent notamment da
 <!-- p. 134 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
 
-###### Tableau n° 34 : Budget de l’Anah
-
 <!-- tableau id=p134-t193 pages=134 -->
-Tableau n° 34 : Budget de l’Anah
+- **Titre** : Tableau n° 34 : Budget de l’Anah
 
 | Ressources (En M€) | Budget initial 2020 | Compte financier 2020 | Budget initial 2021 | Compte financier 2021 |
 | --- | --- | --- | --- | --- |
@@ -2877,9 +2813,9 @@ Tableau n° 34 : Budget de l’Anah
 |  | 598,80 | 140,10 | -72,85 | 39,25 |
 | Trésorerie (En M€) |  |  |  |  |
 |  | 2018 nc | 2019 412,03 | 2020 543,28 | 2021 744,50 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après la DHUP, Voies et moyens tome 1 PLF 2022 et jaune « Opérateurs de l’État » PLF 2022
+- **Source** : Cour des comptes d’après la DHUP, Voies et moyens tome 1 PLF 2022 et jaune « Opérateurs de l’État » PLF 2022
+<!-- /tableau -->
 
 La trésorerie64 de l’Anah au 31 décembre 2021 est de 744,5 M€, dont :
 
@@ -2898,10 +2834,8 @@ La loi de finances rectificative pour 2021 a ouvert 92 M€ en AE et en CP corre
 
 Concernant les effectifs, ils sont portés à 174 en LFI 2021 et à 207 en LFI 2022. De plus, l’agence a été autorisée en gestion 2021 à dépasser par anticipation de 8 ETPT, le plafond d’emploi initial qui a été finalement été augmenté au global de 33 ETP en 2022. Cette augmentation est liée à la mise en place de l’équipe dédiée en charge du pilotage et de la gestion centralisée de « MaPrimeRénov’ » ainsi qu’au renforcement des services de l’agence impactés par le développement de l’activité et la mise en œuvre du service public de la rénovation de l’habitat (France rénov’).
 
-###### Tableau n° 35 : Emplois et charges de personnel de l’Anah
-
 <!-- tableau id=p135-t413 pages=135 -->
-Tableau n° 35 : Emplois et charges de personnel de l’Anah
+- **Titre** : Tableau n° 35 : Emplois et charges de personnel de l’Anah
 
 |  | Réalisation 2019 | Prévision LFI 2020 | Réalisation 2020 | Prévision LFI 2021 | Réalisation 2021 | Prévision LFI 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2911,9 +2845,9 @@ Tableau n° 35 : Emplois et charges de personnel de l’Anah
 | › dont contrats aidés |  |  |  |  |  |  |
 | dont apprentis | 12 |  | 12 | 14 | 14 |  |
 | Masse salariale (En M€) | 8,10 |  | 10,07 |  |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après la DHUP, Voies et moyens tome 1 PLF 2022 et jaune « Opérateurs de l’État » PLF 2022
+- **Source** : Cour des comptes d’après la DHUP, Voies et moyens tome 1 PLF 2022 et jaune « Opérateurs de l’État » PLF 2022
+<!-- /tableau -->
 
 Le prochain contrat d’objectifs et de performance est en cours d’élaboration en lien avec ses tutelles, et doit être rédigé au cours du premier semestre 2022. Ce nouveau contrat va reposer sur les nouvelles missions de l’agence notamment sur la généralisation et l’obligation d’un accompagnement des ménages qui s’insèrent dans une démarche de rénovation énergétique, mais aussi la simplification et l’ouverture du « parcours usager » et des schémas de financement de la rénovation énergétique des logements. À partir du 1er janvier 2022, l’Anah deviendra progressivement le porteur du nouveau service public de la rénovation de l’habitat, sous la dénomination « France Rénov’ », en assurant le pilotage de certaines missions actuellement exercées par l'Ademe.
 
@@ -2957,10 +2891,8 @@ Ces fonds peuvent être regroupés en trois catégories.
 
 - Le FCAC, abrité par la CCR, qui constitue à la fois un fonds de garantie et un fonds d’intervention.
 
-###### Tableau n° 36 : Ressources et dépenses des >FSPJ de la mission Cohésion des territoires pour l’exercice 2021
-
 <!-- tableau id=p137-t319 pages=137 -->
-Tableau n° 36 :  Ressources et dépenses des >FSPJ de la mission Cohésion des territoires pour l’exercice 2021
+- **Titre** : Tableau n° 36 :  Ressources et dépenses des >FSPJ de la mission Cohésion des territoires pour l’exercice 2021
 
 | Fonds | Recettes |  | Dépenses |
 | --- | --- | --- | --- |
@@ -2989,10 +2921,8 @@ Source DHUP
 
 Le Fnal a pour objet une gestion partenariale des aides au logement avec les organismes payeurs. En 2021, le Fnal est alimenté par des contributions budgétaires et des taxes affectées. Le versement effectif des APL est ensuite réalisé par les Caisses d’allocations familiales et les caisses de la Mutualité sociale agricole.
 
-###### Tableau n° 37 : Répartition des financeurs du FNAL 2018-2021
-
 <!-- tableau id=p138-t296 pages=138 -->
-Tableau n° 37 : Répartition des financeurs du FNAL 2018-2021
+- **Titre** : Tableau n° 37 : Répartition des financeurs du FNAL 2018-2021
 
 | Financement des différentes aides | 2018 › M€ | 2018 › % | 2019 › M€ | 2019 › % | 2020 › M€ | 2020 › % | 2021 › M€ | 2021 › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3221,10 +3151,8 @@ Corse
 
 #### Annexe n° 4 Tableaux et graphiques complémentaires de la Mission Cohésion des territoires
 
-###### Tableau n° 38 : Comparatif des crédits en LFI 2021 avec l’exécution 2020 du programme 177
-
 <!-- tableau id=p152-t238 pages=152 -->
-Tableau n° 38 : Comparatif des crédits en LFI 2021 avec l’exécution 2020 du programme 177
+- **Titre** : Tableau n° 38 : Comparatif des crédits en LFI 2021 avec l’exécution 2020 du programme 177
 
 | En M€ › Programme 177 | LFI 2020 › AE | LFI 2020 › CP | Exécution 2020 › AE | Exécution 2020 › CP | LFI 2021 › AE | LFI 2021 › CP | Comparatif LFI 2021 Exécution 2020 › AE | Comparatif LFI 2021 Exécution 2020 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3232,9 +3160,9 @@ Tableau n° 38 : Comparatif des crédits en LFI 2021 avec l’exécution 2020 du
 | Action 12 | 1905 ,92 | 1931,72 | 2345 | 2367 | 2113,02 | 2138,51 | -231,98 | -228,49 |
 | Action 14 | 9,13 | 9,13 | 11,8 | 11,3 | 9,13 | 9,13 | -2,67 | -2,17 |
 | Total | 1965,41 | 1991,21 | 2411,85 | 2433,95 | 2174,52 | 2200 | -237, 33 | -233,95 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 153 -->
 
@@ -3246,10 +3174,8 @@ MISSION COHESION DES TERRITOIRES 153
 
 154 COUR DES COMPTES
 
-#### Annexe n° 5 Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
-
 <!-- tableau id=p154-t202 pages=154 -->
-Annexe n° 5 Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
+- **Titre** : Annexe n° 5 Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2020 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -3259,7 +3185,7 @@ Annexe n° 5 Suivi des recommandations formulées au titre de l’exécution bud
 <!-- p. 155 -->
 
 <!-- tableau id=p155-t176 pages=155 -->
-MISSION COHESION DES TERRITOIRES 155
+- **Titre** : MISSION COHESION DES TERRITOIRES 155
 
 |  |  |  | résultats d’autant plus avec l’effort de rebasage conséquent sur la LFI 2022. |  |
 | --- | --- | --- | --- | --- |
@@ -3269,7 +3195,7 @@ MISSION COHESION DES TERRITOIRES 155
 <!-- p. 156 -->
 
 <!-- tableau id=p156-t176 pages=156 -->
-156 COUR DES COMPTES
+- **Titre** : 156 COUR DES COMPTES
 
 |  |  | politique d’hébergement d’urgence peut connaître des marges de progression en termes d’efficience de la dépense. |  |  |
 | --- | --- | --- | --- | --- |
@@ -3280,7 +3206,7 @@ MISSION COHESION DES TERRITOIRES 155
 <!-- p. 157 -->
 
 <!-- tableau id=p157-t176 pages=157 -->
-MISSION COHESION DES TERRITOIRES 157
+- **Titre** : MISSION COHESION DES TERRITOIRES 157
 
 |  |  | solde des dernières opérations, leur démarche volontariste visant à clôturer dans des délais plus rapprochés les opérations ouvertes sur le PITE par l’envoi de courriers et courriels de relances aux maîtres d’ouvrage et aux services instructeurs en charge de la liquidation des subventions, et la tenue de revues d’opérations en lien avec la maîtrise d’ouvrage. |  |  |
 | --- | --- | --- | --- | --- |
@@ -3292,7 +3218,7 @@ MISSION COHESION DES TERRITOIRES 157
 <!-- p. 158 -->
 
 <!-- tableau id=p158-t176 pages=158 -->
-158 COUR DES COMPTES
+- **Titre** : 158 COUR DES COMPTES
 
 |  | apparaissent insuffisantes ou non démontrées. Mettre en œuvre les recommandations formulées par la Cour dans sa communication de mars 2019 sur la gestion des dépenses fiscales en matière de logement. (Recommandation renouvelée) | porteurs de dépenses fiscales. Le programme d'évaluation des dépenses fiscales pour la période comprise entre 2020 et 2023, tel qu'il ressort de l'évaluation préalable de l'article 7 du projet de loi de finances pour 2020 comporte 28 rattachées à la Mission Cohésion des territoires parmi les 69 dépenses fiscales à évaluer. Les dernières évaluations réalisées concernant les dépenses rattachées à la mission Cohésion des territoires sont, d’une part, le rapport sur « Les dispositifs zonés de soutien du développement économique et de l'emploi dans les territoires » de juillet 2020, et d’autre part, les rapports de l’IGF sur les dispositifs Pinel et PTZ de 2019 et 2021 |  |
 | --- | --- | --- | --- |

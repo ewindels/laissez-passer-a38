@@ -209,7 +209,7 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 ##### Indicateur 1.1 : Audiences de France Télévisions (P841)
 
 <!-- tableau id=p009-t308 pages=9 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -225,7 +225,7 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 ##### Indicateur 2.1 : Audience des antennes de Radio France (P843)
 
 <!-- tableau id=p009-t563 pages=9 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -337,7 +337,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | Total Prévision | 3 976 056 557 | 3 976 056 557 |  |
 | Total Exécution | 3 976 056 557 | 3 976 056 557 |  |
 
-* Répartition indicative par programme du plafond ministériel d’emplois
+- **Note** : * Répartition indicative par programme du plafond ministériel d’emplois
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -536,7 +536,7 @@ Enfin, il est à noter que France Télévisions a poursuivi l’ensemble de ses 
 #### 1.1 – Part des dépenses de programmes dans les dépenses totales
 
 <!-- tableau id=p021-t364 pages=21 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -567,7 +567,7 @@ Les dépenses de programmes représentent le poste essentiel des charges opérat
 #### 1.2 – Qualité des programmes de fiction et d'information
 
 <!-- tableau id=p022-t170 pages=22 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -602,7 +602,7 @@ Mode de calcul : nombre d’heures de fiction diffusées sur France 2, France 3,
 Données de contexte : le volume d’heures de fiction diffusées sur les antennes du groupe entre 2023 et 2024 a légèrement remonté en raison de la diffusion d’une fiction jeunesse sur France 4 (Organisation super insolite), le genre demeurant central dans l’offre et la stratégie du groupe. Pour rappel, la diminution du nombre d’heures entre 2022 et 2023 s’explique par l’arrêt de la diffusion du feuilleton quotidien Plus belle la vie depuis la fin de l’année 2022.
 
 <!-- tableau id=p022-t679 pages=22 -->
-Périmètre Historique
+- **Titre** : Périmètre Historique
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Réalisation | 2022 Réalisation | 2023 Prévision PAP 2023 | 2023 Réalisation | 2024 Réalisation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -619,7 +619,7 @@ Données de contexte : France 2, France 3 et France 5 diffusent autant de fictio
 <!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 23 -->
 
 <!-- tableau id=p023-t146 pages=23 -->
-Indicateur de suivi 1-2-2 : Dépenses en faveur de la production d’œuvres audiovisuelles européennes et d’expression originale française
+- **Titre** : Indicateur de suivi 1-2-2 : Dépenses en faveur de la production d’œuvres audiovisuelles européennes et d’expression originale française
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Réalisation | 2022 Réalisation | 2023 Prévision PAP 2023 | 2023 Réalisation | 2024 Réalisation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -633,7 +633,7 @@ Source des données : France Télévisions.
 Mode de calcul : dépenses réglementaires consacrées à la production d’œuvres audiovisuelles patrimoniales françaises et européennes (fiction, documentaire, animation, spectacles vivants), auxquelles s’ajoutent les investissements dans les documentaires régionaux et ultramarins. Les accords conclus le 9 juillet 2019 puis le 17 mai 2024 avec les organisations professionnelles engagent France Télévisions à sanctuariser un investissement annuel minimal de 440 M€ dans la création audiovisuelle. La réalisation 2024 est présentée sous réserve de sa validation par l’ARCOM.
 
 <!-- tableau id=p023-t312 pages=23 -->
-Indicateur de suivi 1-2-3 : Mesure de la qualité de l’information par type de programme
+- **Titre** : Indicateur de suivi 1-2-3 : Mesure de la qualité de l’information par type de programme
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Réalisation | 2022 Réalisation | 2023 Prévision PAP 2023 | 2023 Réalisation | 2024 Réalisation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -698,7 +698,7 @@ Sources des données : Médiamétrie, Médiamat, Internet Global, Cross Média.
 #### 2.1 – Audiences de France Télévisions
 
 <!-- tableau id=p025-t255 pages=25 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -761,7 +761,7 @@ Vidéonautes Uniques mensuels VAD (en millions d’individus)
 Mode de calcul : VAD : preview/replay. Pas de prise en compte du direct, des exclusivités numériques ni des enregistrements privés. Les contenus watermarkés, publiés sur les plateformes externes (Youtube, Réseaux sociaux, etc.), remontent dans ces audiences délinéaires.
 
 <!-- tableau id=p026-t216 pages=26 -->
-Source des données : Médiamétrie - Médiamat National (ad hoc france.tv VAD incluant F4). Élargissement du périmètre en 2024 : France entière, tous lieux, tous écrans.
+- **Titre** : Source des données : Médiamétrie - Médiamat National (ad hoc france.tv VAD incluant F4). Élargissement du périmètre en 2024 : France entière, tous lieux, tous écrans.
 
 |  | Unité | Indicateur de contexte | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -770,7 +770,7 @@ Source des données : Médiamétrie - Médiamat National (ad hoc france.tv VAD i
 <!-- /tableau -->
 
 <!-- tableau id=p026-t307 pages=26 -->
-Indicateur de suivi 2-1-1 : Audience 4 écrans
+- **Titre** : Indicateur de suivi 2-1-1 : Audience 4 écrans
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Réalisation | 2022 Réalisation | 2023 Prévision PAP 2023 | 2023 Réalisation | 2024 Réalisation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -786,7 +786,7 @@ Périmètre des chaînes mesurées : Ensemble des contenus vidéos des chaînes 
 Source des données : Médiamétrie/Parent Vidéos 4 écrans. Base population France entière, tous écrans tous lieux.
 
 <!-- tableau id=p026-t466 pages=26 -->
-Indicateur de suivi 2-1-2 : Structure de l’audience de France Télévisions par tranche d’âge
+- **Titre** : Indicateur de suivi 2-1-2 : Structure de l’audience de France Télévisions par tranche d’âge
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Réalisation | 2021 Réalisation | 2022 Réalisation | 2023 Prévision PAP 2023 | 2023 Réalisation | 2024 Réalisation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -847,7 +847,7 @@ L’audience des offres numériques tous supports et toutes plateformes confondu
 #### 3.1 – Maîtrise des charges
 
 <!-- tableau id=p028-t263 pages=28 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -873,7 +873,7 @@ Source des données : France Télévisions.
 Mode de calcul : la masse salariale de FTV S.A. correspondant au compte 64, retraité des indemnités de départs en retraite et de licenciement, des suppléments de cachet et hors forfait social de l’intéressement. La réalisation 2024 correspond à l’arrêté des comptes 2024 tel que validé par les commissaires aux comptes et le conseil d’administration du 13 mars 2025.
 
 <!-- tableau id=p028-t520 pages=28 -->
-Indicateur de suivi 3-1-1 : Nombre d’ETP
+- **Titre** : Indicateur de suivi 3-1-1 : Nombre d’ETP
 
 |  | Unité | 2020 Réalisation | 2021 Réalisation | 2022 Réalisation | 2023 Réalisation | 2024 Prévision PAP 2024 | 2024 Réalisation | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -920,7 +920,7 @@ La masse salariale 2024 (hors indemnités de départ en retraite et de licenciem
 #### 3.2 – Ressources propres
 
 <!-- tableau id=p029-t595 pages=29 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -965,7 +965,7 @@ Les recettes commerciales s’établissent à 31,7 M€ en 2024, en hausse de 5,
 #### 3.3 – Résultat d'exploitation
 
 <!-- tableau id=p030-t522 pages=30 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -996,7 +996,7 @@ Dans ce contexte, le résultat d’exploitation s’établit à +0,7 M€, à l�
 #### 3.4 – Index égalité femmes-hommes
 
 <!-- tableau id=p031-t228 pages=31 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1024,10 +1024,8 @@ L’index se situe au même niveau qu’en 2023 et 2022, à savoir 99 %, traduis
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS OUVERTS ET DES CREDITS CONSOMMES
 
-##### 2024 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p032-t244 pages=32 lignes="Prévision LFI 2024|Consommation 2024" -->
-2024 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2024 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -1039,10 +1037,8 @@ L’index se situe au même niveau qu’en 2023 et 2022, à savoir 99 %, traduis
 | Total des AE consommées 2 523 106 868 |  |  | 2 523 106 868 |  |
 <!-- /tableau -->
 
-##### 2024 / CREDITS DE PAIEMENT
-
 <!-- tableau id=p032-t430 pages=32 lignes="Prévision LFI 2024|Consommation 2024" -->
-2024 / CREDITS DE PAIEMENT
+- **Titre** : 2024 / CREDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -1056,10 +1052,8 @@ L’index se situe au même niveau qu’en 2023 et 2022, à savoir 99 %, traduis
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
-##### 2023 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p032-t710 pages=32 lignes="Prévision LFI 2023|Consommation 2023" -->
-2023 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2023 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -1072,10 +1066,8 @@ L’index se situe au même niveau qu’en 2023 et 2022, à savoir 99 %, traduis
 <!-- p. 33 -->
 <!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 33 -->
 
-##### 2023 / CREDITS DE PAIEMENT
-
 <!-- tableau id=p033-t164 pages=33 lignes="Prévision LFI 2023|Consommation 2023" -->
-2023 / CREDITS DE PAIEMENT
+- **Titre** : 2023 / CREDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -1085,10 +1077,8 @@ L’index se situe au même niveau qu’en 2023 et 2022, à savoir 99 %, traduis
 | Total des CP consommés 2 430 513 517 |  |  |  | 2 430 513 517 |
 <!-- /tableau -->
 
-##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
-
 <!-- tableau id=p033-t393 pages=33 -->
-PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
+- **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2023 | Autorisations d'engagement › Ouvertes en 2024 | Autorisations d'engagement › Consommées* en 2024 | Crédits de paiement › Consommés* en 2023 | Crédits de paiement › Ouverts en 2024 | Crédits de paiement › Consommés* en 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1097,7 +1087,7 @@ PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 | Total hors FdC et AdP |  | 2 523 106 868 |  |  | 2 523 106 868 |  |
 | Total* | 2 430 513 517 | 2 523 106 868 | 2 523 106 868 | 2 430 513 517 | 2 523 106 868 | 2 523 106 868 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 34 -->
@@ -1107,10 +1097,8 @@ PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p034-t254 pages=34 lignes="Prévision LFI|Consommation" -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1122,7 +1110,7 @@ PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 | Total des crédits consommés |  | 0 | 2 523 106 868 | 2 523 106 868 | 0 | 2 523 106 868 | 2 523 106 868 |
 | Crédits ouverts - crédits consommés |  |  |  |  |  |  |  |
 
-* hors FdC et AdP pour les montants de la LFI 1 – Budget 2024 Le budget 2024 a été construit autour des objectifs stratégiques suivants :
+- **Note** : * hors FdC et AdP pour les montants de la LFI 1 – Budget 2024 Le budget 2024 a été construit autour des objectifs stratégiques suivants :
 <!-- /tableau -->
 
 - Accélération technologique pour renforcer notre relation avec les publics et améliorer la qualité et la productivité des activités,
@@ -1200,10 +1188,8 @@ Compte tenu de ces éléments, le résultat net est bénéficiaire de 2,4 M€ (
 
 ##### Compte de résultat de France Télévisions
 
-##### PASSAGE DU PLF A LA LFI
-
 <!-- tableau id=p037-t551 pages=37 -->
-PASSAGE DU PLF A LA LFI
+- **Titre** : PASSAGE DU PLF A LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1217,10 +1203,8 @@ PASSAGE DU PLF A LA LFI
 
 ### Dépenses pluriannuelles
 
-##### SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p038-t200 pages=38 -->
-SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2024 |  | CP 2024 |
 | --- | --- | --- | --- |
@@ -1230,10 +1214,8 @@ SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENG
 | › AE non affectées non engagées au 31/12/2024 (E4 = E1 – E2 – E3) | 0 | dont CP consommés en 2024 sur engagements 2024 (P4) | 2 523 106 868 |
 <!-- /tableau -->
 
-##### RESTES A PAYER
-
 <!-- tableau id=p038-t434 pages=38 -->
-RESTES A PAYER
+- **Titre** : RESTES A PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1257,10 +1239,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### Justification par action
 
-#### ACTION 01 – France Télévisions
-
 <!-- tableau id=p039-t208 pages=39 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 01 – France Télévisions
+- **Titre** : ACTION 01 – France Télévisions
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1268,10 +1248,8 @@ ACTION 01 – France Télévisions
 | + | Réalisation |  | 2 523 106 868 | 2 523 106 868 |  | 2 523 106 868 | 2 523 106 868 |
 <!-- /tableau -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p039-t363 pages=39 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1280,10 +1258,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p039-t528 pages=39 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1368,7 +1344,7 @@ Ce niveau de dotation a permis à l’entreprise d’engager dès 2024 la monté
 #### 1.1 – Part des investissements dans les programmes dans les dépenses totales
 
 <!-- tableau id=p044-t364 pages=44 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1382,7 +1358,7 @@ Commentaires techniques
 Les investissements dans les programmes sont comparés au total des dépenses hors coûts de diffusion et hors contribution à ARTE GEIE. Par ailleurs, le budget d’ARTE GEIE (financé à parité par ARTE France et ARTE Deutschland) intègre aussi le financement de programmes.
 
 <!-- tableau id=p044-t547 pages=44 -->
-Indicateur de suivi 1-1-1 : engagement de production d’œuvres audiovisuelles, cinématographiques et multimédias européennes
+- **Titre** : Indicateur de suivi 1-1-1 : engagement de production d’œuvres audiovisuelles, cinématographiques et multimédias européennes
 
 |  | 2020 › Réalisation | 2021 › Réalisation | 2022 › Réalisation | 2023 › Réalisation | 2024 › Prévision | 2024 › Réalisation |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1407,7 +1383,7 @@ L’effort de financement de la production originale d’œuvres cinématographi
 #### 1.2 – Volume horaire de programmes inédits engagés par ARTE France
 
 <!-- tableau id=p045-t369 pages=45 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1438,7 +1414,7 @@ ARTE France conforte en 2024, avec le soutien financier de l’État, son engage
 #### 2.1 – Audiences linéaire et non linéaire
 
 <!-- tableau id=p046-t263 pages=46 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1475,7 +1451,7 @@ S’agissant de l’audience numérique, la chaîne poursuit sa progression avec
 #### 3.1 – Maîtrise des charges
 
 <!-- tableau id=p047-t263 pages=47 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1494,7 +1470,7 @@ Frais généraux : ils correspondent aux dépenses des services communs et des d
 Indicateur de suivi : Effectif d’Arte France (en équivalents temps plein)
 
 <!-- tableau id=p047-t478 pages=47 -->
-Indicateur de suivi n° 3-1-1 : Équivalents temps plein (ETP)
+- **Titre** : Indicateur de suivi n° 3-1-1 : Équivalents temps plein (ETP)
 
 |  | 2021 Réalisation | 2022 Réalisation | 2023 Réalisation | 2024 Prévision | 2024 Réalisation |
 | --- | --- | --- | --- | --- | --- |
@@ -1523,7 +1499,7 @@ L’économie par rapport à la cible s’explique principalement par le retard 
 #### 3.2 – Index égalité femmes-hommes
 
 <!-- tableau id=p048-t395 pages=48 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1549,10 +1525,8 @@ L’engagement d’ARTE pour promouvoir l’égalité professionnelle et valoris
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS OUVERTS ET DES CREDITS CONSOMMES
 
-##### 2024 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p049-t244 pages=49 lignes="Prévision LFI 2024|Consommation 2024" -->
-2024 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2024 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -1565,10 +1539,8 @@ L’engagement d’ARTE pour promouvoir l’égalité professionnelle et valoris
 | Total des AE consommées 293 541 041 |  |  | 293 541 041 |  |
 <!-- /tableau -->
 
-##### 2024 / CREDITS DE PAIEMENT
-
 <!-- tableau id=p049-t430 pages=49 lignes="Prévision LFI 2024|Consommation 2024" -->
-2024 / CREDITS DE PAIEMENT
+- **Titre** : 2024 / CREDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -1583,10 +1555,8 @@ L’engagement d’ARTE pour promouvoir l’égalité professionnelle et valoris
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
-##### 2023 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p049-t710 pages=49 lignes="Prévision LFI 2023|Consommation 2023" -->
-2023 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2023 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -1599,10 +1569,8 @@ L’engagement d’ARTE pour promouvoir l’égalité professionnelle et valoris
 <!-- p. 50 -->
 <!-- entete-page: 50 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
-##### 2023 / CREDITS DE PAIEMENT
-
 <!-- tableau id=p050-t164 pages=50 lignes="Prévision LFI 2023|Consommation 2023" -->
-2023 / CREDITS DE PAIEMENT
+- **Titre** : 2023 / CREDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -1612,10 +1580,8 @@ L’engagement d’ARTE pour promouvoir l’égalité professionnelle et valoris
 | Total des CP consommés 278 175 689 |  |  |  | 278 175 689 |
 <!-- /tableau -->
 
-##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
-
 <!-- tableau id=p050-t393 pages=50 -->
-PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
+- **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2023 | Autorisations d'engagement › Ouvertes en 2024 | Autorisations d'engagement › Consommées* en 2024 | Crédits de paiement › Consommés* en 2023 | Crédits de paiement › Ouverts en 2024 | Crédits de paiement › Consommés* en 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1625,15 +1591,13 @@ PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 | Ouvertures et annulations* hors titre 2 |  | -1 561 312 |  |  | -1 561 312 |  |
 | Total* | 278 175 689 | 293 541 041 | 293 541 041 | 278 175 689 | 293 541 041 | 293 541 041 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS
 
-##### DECRETS DE VIREMENT
-
 <!-- tableau id=p050-t695 pages=50 -->
-DECRETS DE VIREMENT
+- **Titre** : DECRETS DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1644,10 +1608,8 @@ DECRETS DE VIREMENT
 <!-- p. 51 -->
 <!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 51 -->
 
-##### LOI DE FINANCES DE FIN DE GESTION
-
 <!-- tableau id=p051-t136 pages=51 -->
-LOI DE FINANCES DE FIN DE GESTION
+- **Titre** : LOI DE FINANCES DE FIN DE GESTION
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1655,10 +1617,8 @@ LOI DE FINANCES DE FIN DE GESTION
 | Total |  |  |  |  |  | 150 000 |  | 150 000 |
 <!-- /tableau -->
 
-##### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p051-t264 pages=51 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1672,10 +1632,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p052-t254 pages=52 lignes="Prévision LFI|Consommation" -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1687,7 +1645,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | Total des crédits consommés |  | 0 | 293 541 041 | 293 541 041 | 0 | 293 541 041 | 293 541 041 |
 | Crédits ouverts - crédits consommés |  |  |  |  |  |  |  |
 
-* hors FdC et AdP pour les montants de la LFI Synthèse de l’activité 2024 ARTE a atteint un nouveau record en 2024 sur ses résultats d’audiences historiquement élevés réalisés depuis 2020, tant sur son antenne linéaire que sur les canaux numériques et les réseaux sociaux, au plus près des usages, des territoires et des langues maternelles de ses publics. Les événements marquants de l’année 2024 sont les suivants :
+- **Note** : * hors FdC et AdP pour les montants de la LFI Synthèse de l’activité 2024 ARTE a atteint un nouveau record en 2024 sur ses résultats d’audiences historiquement élevés réalisés depuis 2020, tant sur son antenne linéaire que sur les canaux numériques et les réseaux sociaux, au plus près des usages, des territoires et des langues maternelles de ses publics. Les événements marquants de l’année 2024 sont les suivants :
 <!-- /tableau -->
 
 - La dotation publique s’élève en 2024 à 295,1 M€, montant diminué lors des travaux de clôture de -0,15 M€ correspondant à la différence, en 2023, entre la taxe sur les salaires effectivement décaissée et la compensation initialement versée par l’État. La dotation publique perçue par ARTE France pour 2024 s’élève ainsi à 294,95 M€ (montant inscrit en loi de fin de gestion 2024). En clôture d’exercice, une reprise complémentaire de -0,21 M€ a été réalisée au titre de la taxe sur les salaires 2024. Cette reprise sera formalisée dans le cadre de la loi de fin de gestion pour 2025. La dotation publique nette pour 2024 inscrite dans le compte de résultat de l’entreprise s’élève ainsi à 294,74 M€ ;
@@ -1734,10 +1692,8 @@ Le tableau budgétaire et les comptes sociaux 2024 seront définitivement approu
 
 [PR1]Signalé
 
-##### PASSAGE DU PLF A LA LFI
-
 <!-- tableau id=p054-t625 pages=54 -->
-PASSAGE DU PLF A LA LFI
+- **Titre** : PASSAGE DU PLF A LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1791,10 +1747,8 @@ Le tableau budgétaire et les comptes sociaux 2024 seront définitivement approu
 
 ### Dépenses pluriannuelles
 
-##### SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p058-t200 pages=58 -->
-SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2024 |  | CP 2024 |
 | --- | --- | --- | --- |
@@ -1804,10 +1758,8 @@ SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENG
 | › AE non affectées non engagées au 31/12/2024 (E4 = E1 – E2 – E3) | 0 | dont CP consommés en 2024 sur engagements 2024 (P4) | 293 541 041 |
 <!-- /tableau -->
 
-##### RESTES A PAYER
-
 <!-- tableau id=p058-t434 pages=58 -->
-RESTES A PAYER
+- **Titre** : RESTES A PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1831,10 +1783,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### Justification par action
 
-#### ACTION 01 – ARTE France
-
 <!-- tableau id=p059-t208 pages=59 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 01 – ARTE France
+- **Titre** : ACTION 01 – ARTE France
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1842,10 +1792,8 @@ ACTION 01 – ARTE France
 | + | Réalisation |  | 293 541 041 | 293 541 041 |  | 293 541 041 | 293 541 041 |
 <!-- /tableau -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p059-t363 pages=59 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1854,10 +1802,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p059-t528 pages=59 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1946,7 +1892,7 @@ La dotation publique perçue par l’entreprise en 2024 atteint 657,1 M€, dont
 #### 1.1 – Proposer une offre radiophonique et culturelle de service public
 
 <!-- tableau id=p064-t364 pages=64 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1977,7 +1923,7 @@ Ces résultats, stables ou en amélioration par rapport aux résultats 2023, son
 #### 1.2 – Nombre de concerts donnés par les formations musicales
 
 <!-- tableau id=p065-t176 pages=65 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2010,7 +1956,7 @@ Les indicateurs fixés pour 2024 afin d’évaluer la richesse et la qualité de
 #### 2.1 – Audience des antennes de Radio France
 
 <!-- tableau id=p066-t249 pages=66 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2053,7 +1999,7 @@ En 2024, France Musique a réalisé la meilleure année de son histoire et a con
 #### 2.2 – Audience des offres numériques
 
 <!-- tableau id=p067-t348 pages=67 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2085,7 +2031,7 @@ L’audience numérique des offres de Radio France progresse ainsi de manière s
 #### 2.3 – Fréquentation des évènements produits à la Maison de la radio
 
 <!-- tableau id=p068-t176 pages=68 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2120,7 +2066,7 @@ Avec près de 15 millions d’auditeurs quotidiens et 330 millions de visites pa
 #### 3.1 – Charges de personnel
 
 <!-- tableau id=p069-t263 pages=69 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2134,7 +2080,7 @@ Sources des données : Radio France, comptes 2022 2023 et PFA « révisée » 20
 Les charges de personnel comprennent les rémunérations et charges, indemnités de départs et variation de congés payés des personnels permanents, occasionnels et intermittents ; ainsi que les autres charges de personnel notamment liées à la médecine du travail et aux subventions sociales.
 
 <!-- tableau id=p069-t416 pages=69 -->
-Indicateur de suivi 3.1.1 - Nombre d’ETP
+- **Titre** : Indicateur de suivi 3.1.1 - Nombre d’ETP
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Prévision | 2024 Réalisation |
 | --- | --- | --- | --- | --- | --- |
@@ -2177,7 +2123,7 @@ Le nombre d’  ETP CDI est de 4 055 contre 4 077 au budget 2024 et 4 066 au ré
 #### 3.2 – Ressources propres
 
 <!-- tableau id=p070-t295 pages=70 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2201,7 +2147,7 @@ Cette évolution tient compte de plusieurs facteurs : la diminution des revenus 
 #### 3.3 – Résultat d'exploitation
 
 <!-- tableau id=p070-t659 pages=70 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2224,7 +2170,7 @@ Le résultat d’exploitation pour 2024 s’établit à l’équilibre contre un
 #### 3.4 – Index égalité femmes-hommes
 
 <!-- tableau id=p071-t289 pages=71 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2256,10 +2202,8 @@ L’entreprise est parvenue, grâce à ses efforts d’économies, à absorber l
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS OUVERTS ET DES CREDITS CONSOMMES
 
-##### 2024 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p072-t244 pages=72 lignes="Prévision LFI 2024|Consommation 2024" -->
-2024 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2024 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -2271,10 +2215,8 @@ L’entreprise est parvenue, grâce à ses efforts d’économies, à absorber l
 | Total des AE consommées 652 954 400 |  |  | 652 954 400 |  |
 <!-- /tableau -->
 
-##### 2024 / CREDITS DE PAIEMENT
-
 <!-- tableau id=p072-t430 pages=72 lignes="Prévision LFI 2024|Consommation 2024" -->
-2024 / CREDITS DE PAIEMENT
+- **Titre** : 2024 / CREDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -2288,10 +2230,8 @@ L’entreprise est parvenue, grâce à ses efforts d’économies, à absorber l
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
-##### 2023 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p072-t710 pages=72 lignes="Prévision LFI 2023|Consommation 2023" -->
-2023 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2023 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -2304,10 +2244,8 @@ L’entreprise est parvenue, grâce à ses efforts d’économies, à absorber l
 <!-- p. 73 -->
 <!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 73 -->
 
-##### 2023 / CREDITS DE PAIEMENT
-
 <!-- tableau id=p073-t164 pages=73 lignes="Prévision LFI 2023|Consommation 2023" -->
-2023 / CREDITS DE PAIEMENT
+- **Titre** : 2023 / CREDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -2317,10 +2255,8 @@ L’entreprise est parvenue, grâce à ses efforts d’économies, à absorber l
 | Total des CP consommés 623 406 038 |  |  |  | 623 406 038 |
 <!-- /tableau -->
 
-##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
-
 <!-- tableau id=p073-t393 pages=73 -->
-PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
+- **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2023 | Autorisations d'engagement › Ouvertes en 2024 | Autorisations d'engagement › Consommées* en 2024 | Crédits de paiement › Consommés* en 2023 | Crédits de paiement › Ouverts en 2024 | Crédits de paiement › Consommés* en 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2329,7 +2265,7 @@ PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 | Total hors FdC et AdP |  | 652 954 400 |  |  | 652 954 400 |  |
 | Total* | 623 406 038 | 652 954 400 | 652 954 400 | 623 406 038 | 652 954 400 | 652 954 400 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 74 -->
@@ -2339,10 +2275,8 @@ PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p074-t254 pages=74 lignes="Prévision LFI|Consommation" -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2354,7 +2288,7 @@ PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 | Total des crédits consommés |  | 0 | 652 954 400 | 652 954 400 | 0 | 652 954 400 | 652 954 400 |
 | Crédits ouverts - crédits consommés |  |  |  |  |  |  |  |
 
-* hors FdC et AdP pour les montants de la LFI Note : les éléments présentés ci-après sont issus de la prévision de fin d’année révisée (PFA révisée) 2024 présentée aux instances de gouvernance fin 2024, l’arrêté des comptes 2024 n’étant pas disponible à la date du présent rapport annuel de performance.
+- **Note** : * hors FdC et AdP pour les montants de la LFI Note : les éléments présentés ci-après sont issus de la prévision de fin d’année révisée (PFA révisée) 2024 présentée aux instances de gouvernance fin 2024, l’arrêté des comptes 2024 n’étant pas disponible à la date du présent rapport annuel de performance.
 <!-- /tableau -->
 
 En 2024, les concours publics versés à Radio France au titre de son fonctionnement se sont élevés à 644,8 M€ en augmentation de +5,7 % par rapport à 2023 (+35 M€) afin de financer les surcoûts liés à l’inflation, le glissement de la masse salariale, les évolutions de dépenses engagées ainsi que les effets fiscaux induits par la suppression de la CAP (assujettissement à la taxe sur les salaires représentant un montant de 28,4 M€ en 2024). Ils sont complétés par une dotation d’investissement de 8,2 M€ consacrée au financement du programme de réhabilitation de la Maison de la Radio et de la Musique. A ces ressources s’ajoutent pour 2024 des crédits exceptionnels à hauteur de 4,1 M€ au titre du programme de transformation, diminué de 10,9 M€ en cours de gestion en raison de la situation contrainte des finances publiques et de la perspective de la reprise de la lecture de la proposition de loi relative à la réforme de l’audiovisuel public. Les produits d’exploitation avant reprises de provisions et subventions d’équipement s’élèvent à 767,7 M€ dans la reprévision de fin d’année (PFA révisée), en hausse de +35,8 M€ par rapport aux comptes 2023 et de +5,1 M€ par rapport aux prévisions initiales. Les ressources propres, y compris les produits sur partenariats réciproques (compensés par des charges d’exploitation d’un montant équivalent) diminuent de -1,4 M€ (soit -1 % %) et les autres produits d’exploitation baissent de -1,9 M€ par rapport à 2023.
@@ -2416,10 +2350,8 @@ Les principales données financières issues de la reprévision de fin d’anné
 <!-- p. 77 -->
 <!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 77 -->
 
-##### PASSAGE DU PLF A LA LFI
-
 <!-- tableau id=p077-t136 pages=77 -->
-PASSAGE DU PLF A LA LFI
+- **Titre** : PASSAGE DU PLF A LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2433,10 +2365,8 @@ PASSAGE DU PLF A LA LFI
 
 ### Dépenses pluriannuelles
 
-##### SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p078-t200 pages=78 -->
-SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2024 |  | CP 2024 |
 | --- | --- | --- | --- |
@@ -2446,10 +2376,8 @@ SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENG
 | › AE non affectées non engagées au 31/12/2024 (E4 = E1 – E2 – E3) | 0 | dont CP consommés en 2024 sur engagements 2024 (P4) | 652 954 400 |
 <!-- /tableau -->
 
-##### RESTES A PAYER
-
 <!-- tableau id=p078-t434 pages=78 -->
-RESTES A PAYER
+- **Titre** : RESTES A PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2473,10 +2401,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### Justification par action
 
-#### ACTION 01 – Radio France
-
 <!-- tableau id=p079-t208 pages=79 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 01 – Radio France
+- **Titre** : ACTION 01 – Radio France
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2484,10 +2410,8 @@ ACTION 01 – Radio France
 | + | Réalisation |  | 652 954 400 | 652 954 400 |  | 652 954 400 | 652 954 400 |
 <!-- /tableau -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p079-t363 pages=79 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2496,10 +2420,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p079-t528 pages=79 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2588,7 +2510,7 @@ Il convient de noter par ailleurs que l’entreprise a perçu un financement de 
 #### 1.1 – Part des dépenses de programmes dans les charges d'exploitation
 
 <!-- tableau id=p084-t364 pages=84 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2623,7 +2545,7 @@ En parallèle, le total des charges d’exploitation de FMM (qui constitue le d�
 #### 1.2 – Opinions favorables évaluant les valeurs d'expertise, d'objectivité et de référence
 
 <!-- tableau id=p085-t319 pages=85 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2687,7 +2609,7 @@ En 2024, les opinions favorables évaluant l’expertise, l’objectivité et la
 #### 2.1 – Volume de contacts pour France Médias Monde (audience linéaire et numérique)
 
 <!-- tableau id=p086-t511 pages=86 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2714,7 +2636,7 @@ L’empreinte numérique prend en compte : les visiteurs uniques sur les environ
 <!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 87 -->
 
 <!-- tableau id=p087-t136 pages=87 -->
-Indicateur de suivi 2-1-1 : Évolution de la notoriété de France 24 et RFI
+- **Titre** : Indicateur de suivi 2-1-1 : Évolution de la notoriété de France 24 et RFI
 
 | Notoriété totale – Populations leaders d’opinion | Unité | Réalisation 2016 | Réalisation 2017 | Réalisation 2018 | Réalisation 2019 | Réalisation 2020 | Réalisation 2021 | Réalisation 2022 | Réalisation 2023 | Réalisation 2024 | Prévision 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2764,7 +2686,7 @@ En 2024, les résultats de notoriété de France 24 et de RFI sont globalement s
 #### 2.2 – Audience linéaire
 
 <!-- tableau id=p088-t539 pages=88 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2795,7 +2717,7 @@ Les résultats d’audience pour l’Afrique francophone sont issus pour l’ess
 <!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 89 -->
 
 <!-- tableau id=p089-t146 pages=89 -->
-Indicateur de suivi 2-2-1 : suivi des audiences sur les médias traditionnels (TV/radios) par zone stratégique et par média
+- **Titre** : Indicateur de suivi 2-2-1 : suivi des audiences sur les médias traditionnels (TV/radios) par zone stratégique et par média
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Réalisation | 2020 Réalisation | 2021 Réalisation | 2022 Réalisation | 2023 réalisation | 2024 Réalisation | 2025 prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2816,7 +2738,7 @@ Indicateur de suivi 2-2-1 : suivi des audiences sur les médias traditionnels (T
 | › Moyen-Orient | millions / semaines | 3,6 | 7,5 | 7 | 5,4 | 6,3 | 5,9 | 4,4 | 3,4 |  |
 | › Maghreb-Afrique | millions / semaines | 1,7 | 1,7 | 2,6 | 3,8 | 4 | 3,3* | 3,2* | 2,2 |  |
 
-* y compris diffusion en DAB+ à Paris + Marseille
+- **Note** : * y compris diffusion en DAB+ à Paris + Marseille
 <!-- /tableau -->
 
 ##### ANALYSE DES RESULTATS
@@ -2866,7 +2788,7 @@ Tripoli a été coupé entraînant une baisse de son audience. Par ailleurs, l�
 #### 2.3 – Audience des offres numériques
 
 <!-- tableau id=p091-t228 pages=91 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2882,7 +2804,7 @@ L’indicateur du nombre de démarrages de vidéos/sons ci-dessus prend en compt
 Source des données : Piano Analytics sur nos environnements propres puis YouTube Analytics, Facebook Business, Twitter et TikTok pour le suivi de nos performances sur ces plateformes sociales (secondé par Facelift Data Studio). Médiamétrie intervient dans la consolidation des écoutes de sons externes.
 
 <!-- tableau id=p091-t430 pages=91 -->
-Indicateur de suivi 2-3-1 : Évolution des audiences numériques sur les environnements propres de FMM
+- **Titre** : Indicateur de suivi 2-3-1 : Évolution des audiences numériques sur les environnements propres de FMM
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Réalisation | 2021 Réalisation | 2022 Prévision | 2022 Réalisation | Réalisation 2023 | Réalisation 2024 | Prévision 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2921,7 +2843,7 @@ S’agissant de la fréquentation de ses seuls environnements propriétaires, l�
 #### 3.1 – Maîtrise des charges
 
 <!-- tableau id=p092-t513 pages=92 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2935,7 +2857,7 @@ Conformément à la méthodologie retenue dans les COM, les charges de personnel
 Source des données : France Médias Monde
 
 <!-- tableau id=p092-t666 pages=92 -->
-Indicateur de suivi 3-1-1 : Nombre d’ETP permanents et non permanents
+- **Titre** : Indicateur de suivi 3-1-1 : Nombre d’ETP permanents et non permanents
 
 |  |  | 2019 | 2020 | 2021 | 2022 | Cible 2023 | Réalisation 2023 | Prévision 2024 | Réalisation 2024 | Prévision 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2991,7 +2913,7 @@ Les effectifs totaux de FMM s’élèvent en 2024 à 1830 ETP (dont 1439 permane
 #### 3.2 – Ressources propres
 
 <!-- tableau id=p094-t176 pages=94 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3017,7 +2939,7 @@ L’écart par rapport à l’objectif prévu dans le budget (0,5 M€ en-deçà
 #### 3.3 – Résultat opérationnel récurrent
 
 <!-- tableau id=p094-t687 pages=94 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3044,7 +2966,7 @@ L’entreprise enregistre un résultat financier positif de +2,2 M€ et en lign
 #### 3.4 – Index égalité femmes-hommes
 
 <!-- tableau id=p095-t328 pages=95 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3068,10 +2990,8 @@ L’index égalité femmes-hommes présente un total de 99 points en 2024, en re
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS OUVERTS ET DES CREDITS CONSOMMES
 
-##### 2024 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p096-t244 pages=96 lignes="Prévision LFI 2024|Consommation 2024" -->
-2024 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2024 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -3084,10 +3004,8 @@ L’index égalité femmes-hommes présente un total de 99 points en 2024, en re
 | Total des AE consommées 299 552 666 |  |  | 299 552 666 |  |
 <!-- /tableau -->
 
-##### 2024 / CREDITS DE PAIEMENT
-
 <!-- tableau id=p096-t430 pages=96 lignes="Prévision LFI 2024|Consommation 2024" -->
-2024 / CREDITS DE PAIEMENT
+- **Titre** : 2024 / CREDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -3102,10 +3020,8 @@ L’index égalité femmes-hommes présente un total de 99 points en 2024, en re
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
-##### 2023 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p096-t710 pages=96 lignes="Prévision LFI 2023|Consommation 2023" -->
-2023 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2023 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -3118,10 +3034,8 @@ L’index égalité femmes-hommes présente un total de 99 points en 2024, en re
 <!-- p. 97 -->
 <!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 97 -->
 
-##### 2023 / CREDITS DE PAIEMENT
-
 <!-- tableau id=p097-t164 pages=97 lignes="Prévision LFI 2023|Consommation 2023" -->
-2023 / CREDITS DE PAIEMENT
+- **Titre** : 2023 / CREDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -3131,10 +3045,8 @@ L’index égalité femmes-hommes présente un total de 99 points en 2024, en re
 | Total des CP consommés 284 858 936 |  |  |  | 284 858 936 |
 <!-- /tableau -->
 
-##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
-
 <!-- tableau id=p097-t393 pages=97 -->
-PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
+- **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2023 | Autorisations d'engagement › Ouvertes en 2024 | Autorisations d'engagement › Consommées* en 2024 | Crédits de paiement › Consommés* en 2023 | Crédits de paiement › Ouverts en 2024 | Crédits de paiement › Consommés* en 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3144,15 +3056,13 @@ PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 | Ouvertures et annulations* hors titre 2 |  | \+350 466 |  |  | \+350 466 |  |
 | Total* | 284 858 936 | 299 552 666 | 299 552 666 | 284 858 936 | 299 552 666 | 299 552 666 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS
 
-##### DECRETS DE VIREMENT
-
 <!-- tableau id=p097-t695 pages=97 -->
-DECRETS DE VIREMENT
+- **Titre** : DECRETS DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3163,10 +3073,8 @@ DECRETS DE VIREMENT
 <!-- p. 98 -->
 <!-- entete-page: 98 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
-##### LOI DE FINANCES DE FIN DE GESTION
-
 <!-- tableau id=p098-t136 pages=98 -->
-LOI DE FINANCES DE FIN DE GESTION
+- **Titre** : LOI DE FINANCES DE FIN DE GESTION
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3174,10 +3082,8 @@ LOI DE FINANCES DE FIN DE GESTION
 | Total |  |  |  |  |  | 1 060 846 |  | 1 060 846 |
 <!-- /tableau -->
 
-##### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p098-t264 pages=98 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3191,10 +3097,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p099-t254 pages=99 lignes="Prévision LFI|Consommation" -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3206,7 +3110,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | Total des crédits consommés |  | 0 | 299 552 666 | 299 552 666 | 0 | 299 552 666 | 299 552 666 |
 | Crédits ouverts - crédits consommés |  |  |  |  |  |  |  |
 
-* hors FdC et AdP pour les montants de la LFI 1 / L’activité en 2024 : contexte et faits marquants
+- **Note** : * hors FdC et AdP pour les montants de la LFI 1 / L’activité en 2024 : contexte et faits marquants
 <!-- /tableau -->
 
 En 2024 l’activité a notamment été marquée par les principaux faits suivants :
@@ -3308,10 +3212,8 @@ Ces évolutions favorables pour un montant global de +10,9 M€ ont permis de fi
 <!-- p. 104 -->
 <!-- entete-page: 104 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
-##### PASSAGE DU PLF A LA LFI
-
 <!-- tableau id=p104-t136 pages=104 -->
-PASSAGE DU PLF A LA LFI
+- **Titre** : PASSAGE DU PLF A LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3325,10 +3227,8 @@ PASSAGE DU PLF A LA LFI
 
 ### Dépenses pluriannuelles
 
-##### SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p105-t200 pages=105 -->
-SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2024 |  | CP 2024 |
 | --- | --- | --- | --- |
@@ -3338,10 +3238,8 @@ SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENG
 | › AE non affectées non engagées au 31/12/2024 (E4 = E1 – E2 – E3) | 0 | dont CP consommés en 2024 sur engagements 2024 (P4) | 299 552 666 |
 <!-- /tableau -->
 
-##### RESTES A PAYER
-
 <!-- tableau id=p105-t434 pages=105 -->
-RESTES A PAYER
+- **Titre** : RESTES A PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3365,10 +3263,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### Justification par action
 
-#### ACTION 01 – France Médias Monde
-
 <!-- tableau id=p106-t208 pages=106 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 01 – France Médias Monde
+- **Titre** : ACTION 01 – France Médias Monde
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3376,10 +3272,8 @@ ACTION 01 – France Médias Monde
 | + | Réalisation |  | 299 552 666 | 299 552 666 |  | 299 552 666 | 299 552 666 |
 <!-- /tableau -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p106-t362 pages=106 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -3388,10 +3282,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p106-t527 pages=106 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -3500,7 +3392,7 @@ Cet objectif a été reconduit dans le cadre du COM 5 pour la période 2020-2023
 #### 1.1 – Part des fonds menacés de dégradation sauvegardée en numérique
 
 <!-- tableau id=p110-t649 pages=110 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3535,7 +3427,7 @@ Analyse du résultat de l’indicateur 1.1 En 2024, l’activité de numérisati
 #### 1.2 – Nombre de vidéos vues en ligne par le grand public
 
 <!-- tableau id=p111-t568 pages=111 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3574,7 +3466,7 @@ L’INA poursuit le développement de ses offres de formation initiale et contin
 #### 2.1 – Taux d'insertion professionnelle des diplômés
 
 <!-- tableau id=p112-t495 pages=112 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3634,7 +3526,7 @@ Cet indicateur doit permettre de mettre en lumière le niveau d’égalité sala
 #### 3.1 – Maîtrise des charges
 
 <!-- tableau id=p114-t188 pages=114 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3655,7 +3547,7 @@ Les frais généraux correspondent à l’ensemble dépenses d’énergie, locat
 Source des données : INA
 
 <!-- tableau id=p114-t416 pages=114 -->
-Indicateur de suivi 3.1.1 : Nombre d’ETP permanents et non-permanents
+- **Titre** : Indicateur de suivi 3.1.1 : Nombre d’ETP permanents et non-permanents
 
 |  | Unité | Réalisation 2016 | Réalisation 2017 | Réalisation 2018 | Réalisation 2019 | Réalisation 2020 | Réalisation 2021 | Réalisation 2022 | Réalisation 2023 | Réalisation 2024 | Prévision 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3676,7 +3568,7 @@ Le montant des frais généraux de l’INA s’établit à 3,1 M€ en 2024 soit
 #### 3.2 – Ressources propres
 
 <!-- tableau id=p114-t743 pages=114 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3720,7 +3612,7 @@ Le chiffre d’affaires réalisé s’établit à un niveau exceptionnel de 43 M
 #### 3.3 – Index égalité femmes-hommes
 
 <!-- tableau id=p115-t623 pages=115 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3747,10 +3639,8 @@ L’indicateur 3.3 relatif à l’index égalité femmes-hommes est en très lé
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS OUVERTS ET DES CREDITS CONSOMMES
 
-##### 2024 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p117-t244 pages=117 lignes="Prévision LFI 2024|Consommation 2024" -->
-2024 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2024 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -3763,10 +3653,8 @@ L’indicateur 3.3 relatif à l’index égalité femmes-hommes est en très lé
 | Total des AE consommées 104 075 354 |  |  | 104 075 354 |  |
 <!-- /tableau -->
 
-##### 2024 / CREDITS DE PAIEMENT
-
 <!-- tableau id=p117-t430 pages=117 lignes="Prévision LFI 2024|Consommation 2024" -->
-2024 / CREDITS DE PAIEMENT
+- **Titre** : 2024 / CREDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -3781,10 +3669,8 @@ L’indicateur 3.3 relatif à l’index égalité femmes-hommes est en très lé
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
-##### 2023 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p117-t710 pages=117 lignes="Prévision LFI 2023|Consommation 2023" -->
-2023 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2023 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -3797,10 +3683,8 @@ L’indicateur 3.3 relatif à l’index égalité femmes-hommes est en très lé
 <!-- p. 118 -->
 <!-- entete-page: 118 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
-##### 2023 / CREDITS DE PAIEMENT
-
 <!-- tableau id=p118-t164 pages=118 lignes="Prévision LFI 2023|Consommation 2023" -->
-2023 / CREDITS DE PAIEMENT
+- **Titre** : 2023 / CREDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -3810,10 +3694,8 @@ L’indicateur 3.3 relatif à l’index égalité femmes-hommes est en très lé
 | Total des CP consommés 99 929 039 |  |  |  | 99 929 039 |
 <!-- /tableau -->
 
-##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
-
 <!-- tableau id=p118-t393 pages=118 -->
-PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
+- **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2023 | Autorisations d'engagement › Ouvertes en 2024 | Autorisations d'engagement › Consommées* en 2024 | Crédits de paiement › Consommés* en 2023 | Crédits de paiement › Ouverts en 2024 | Crédits de paiement › Consommés* en 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3823,15 +3705,13 @@ PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 | Ouvertures et annulations* hors titre 2 |  | \+162 000 |  |  | \+162 000 |  |
 | Total* | 99 929 039 | 104 075 354 | 104 075 354 | 99 929 039 | 104 075 354 | 104 075 354 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS
 
-##### LOI DE FINANCES DE FIN DE GESTION
-
 <!-- tableau id=p118-t695 pages=118 -->
-LOI DE FINANCES DE FIN DE GESTION
+- **Titre** : LOI DE FINANCES DE FIN DE GESTION
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3842,10 +3722,8 @@ LOI DE FINANCES DE FIN DE GESTION
 <!-- p. 119 -->
 <!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 119 -->
 
-##### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p119-t136 pages=119 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3859,10 +3737,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p120-t254 pages=120 lignes="Prévision LFI|Consommation" -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3874,7 +3750,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | Total des crédits consommés |  | 0 | 104 075 354 | 104 075 354 | 0 | 104 075 354 | 104 075 354 |
 | Crédits ouverts - crédits consommés |  |  |  |  |  |  |  |
 
-* hors FdC et AdP pour les montants de la LFI Une vocation de média patrimonial affirmée et enrichie Depuis 2015, l’INA, média patrimonial de service public, est engagé dans une stratégie de diffusion de ses contenus auprès du grand public, et notamment des publics les plus jeunes, sur les réseaux sociaux et les plateformes vidéo (offre gratuite), mais également sur sa plateforme par abonnement « madelen », lancé en avril 2020 (offre payante). L’activité de production audiovisuelle de l’INA pour des diffuseurs (France Télévisions, Arte etc.), activité historique de l’INA, connaît par ailleurs un renouveau éditorial.
+- **Note** : * hors FdC et AdP pour les montants de la LFI Une vocation de média patrimonial affirmée et enrichie Depuis 2015, l’INA, média patrimonial de service public, est engagé dans une stratégie de diffusion de ses contenus auprès du grand public, et notamment des publics les plus jeunes, sur les réseaux sociaux et les plateformes vidéo (offre gratuite), mais également sur sa plateforme par abonnement « madelen », lancé en avril 2020 (offre payante). L’activité de production audiovisuelle de l’INA pour des diffuseurs (France Télévisions, Arte etc.), activité historique de l’INA, connaît par ailleurs un renouveau éditorial.
 <!-- /tableau -->
 
 ###### Concernant l’offre éditoriale gratuite de l’INA sur les réseaux sociaux et les plateformes vidéo
@@ -3991,10 +3867,8 @@ Compte de résultat 2024 (arrêté prévisionnel des comptes) : Note : Ces donn�
 <!-- p. 126 -->
 <!-- entete-page: 126 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
-##### PASSAGE DU PLF A LA LFI
-
 <!-- tableau id=p126-t614 pages=126 -->
-PASSAGE DU PLF A LA LFI
+- **Titre** : PASSAGE DU PLF A LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4008,10 +3882,8 @@ PASSAGE DU PLF A LA LFI
 
 ### Dépenses pluriannuelles
 
-##### SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p127-t200 pages=127 -->
-SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2024 |  | CP 2024 |
 | --- | --- | --- | --- |
@@ -4021,10 +3893,8 @@ SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENG
 | › AE non affectées non engagées au 31/12/2024 (E4 = E1 – E2 – E3) | 0 | dont CP consommés en 2024 sur engagements 2024 (P4) | 104 075 354 |
 <!-- /tableau -->
 
-##### RESTES A PAYER
-
 <!-- tableau id=p127-t434 pages=127 -->
-RESTES A PAYER
+- **Titre** : RESTES A PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4048,10 +3918,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### Justification par action
 
-#### ACTION 01 – Institut national de l'audiovisuel
-
 <!-- tableau id=p128-t208 pages=128 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 01 – Institut national de l'audiovisuel
+- **Titre** : ACTION 01 – Institut national de l'audiovisuel
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4059,10 +3927,8 @@ ACTION 01 – Institut national de l'audiovisuel
 | + | Réalisation |  | 104 075 354 | 104 075 354 |  | 104 075 354 | 104 075 354 |
 <!-- /tableau -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p128-t362 pages=128 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -4071,10 +3937,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p128-t527 pages=128 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -4141,7 +4005,7 @@ En 2024, la dotation française allouée à l’entreprise s’est élevée à 8
 #### 1.1 – Part des dépenses de programmes dans les charges d'exploitation totales
 
 <!-- tableau id=p132-t364 pages=132 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4178,7 +4042,7 @@ Les dépenses de programmes connaissent toutefois une hausse en valeur absolue d
 #### 2.1 – Audience réelle
 
 <!-- tableau id=p133-t249 pages=133 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4203,7 +4067,7 @@ Europe : Eurodata TV (Médiamétrie) – Afrique : Kantar Africascope ; études 
 Afrique du Nord et Moyen Orient : Kantar Africascope Maghreb ; Ipsos Lebanon – Asie : BARC India ; GWI Vietnam
 
 <!-- tableau id=p133-t590 pages=133 -->
-Indicateur de suivi 2-1-1 : notoriété totale
+- **Titre** : Indicateur de suivi 2-1-1 : notoriété totale
 
 | Notoriété totale › Afrique francophone (Kantar Africascope / cible 15 ans et +) | Unité › % | Réalisation 2018 | Réalisation 2019 | Réalisation 2020 | Réalisation 2021 | Réalisation 2022 | Réalisation 2023 | Réalisation 2024 | Prévision 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4241,7 +4105,7 @@ Le score de notoriété de TV5 Monde est globalement stable. Mesuré en Afrique 
 #### 2.2 – Audience des offres numériques
 
 <!-- tableau id=p134-t655 pages=134 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4306,7 +4170,7 @@ Frais généraux L’objectif est de maîtriser l’évolution des frais génér
 #### 3.1 – Evolution des ressources propres
 
 <!-- tableau id=p136-t651 pages=136 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4325,7 +4189,7 @@ Source des données  : TV5 Monde.
 <!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 137 -->
 
 <!-- tableau id=p137-t146 pages=137 -->
-Indicateur de suivi 3-1-1 : Part des « ressources propres élargies »
+- **Titre** : Indicateur de suivi 3-1-1 : Part des « ressources propres élargies »
 
 | 2019 › Réalisation | 2020 › Prévision | 2021 › Réalisation | 2022 › Réalisation | 2023 › Réalisation | 2024 › Réalisation | 2025 › Prévision |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4347,7 +4211,7 @@ L’indicateur de suivi « part des ressources propres élargies », qui intègr
 #### 3.2 – Maîtrise des charges
 
 <!-- tableau id=p137-t586 pages=137 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 Réalisation | 2023 Réalisation | 2024 Cible | 2024 Réalisation | Atteinte de la cible | 2025 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4369,7 +4233,7 @@ Source des données : TV5 Monde.
 <!-- entete-page: 138 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p138-t135 pages=138 -->
-Indicateur de suivi 3-2-1 : Nombre d’ETP permanents et non permanents
+- **Titre** : Indicateur de suivi 3-2-1 : Nombre d’ETP permanents et non permanents
 
 |  | 2019 Réalisation | 2020 Réalisation | 2021 Réalisation | 2022 Réalisation | 2023 Réalisation | 2024 Réalisation | 2025 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4428,10 +4292,8 @@ L’index d’égalité femmes-hommes présente un total de 99 points sur un max
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS OUVERTS ET DES CREDITS CONSOMMES
 
-##### 2024 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p139-t244 pages=139 lignes="Prévision LFI 2024|Consommation 2024" -->
-2024 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2024 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -4444,10 +4306,8 @@ L’index d’égalité femmes-hommes présente un total de 99 points sur un max
 | Total des AE consommées 83 826 220 |  |  | 83 826 220 |  |
 <!-- /tableau -->
 
-##### 2024 / CREDITS DE PAIEMENT
-
 <!-- tableau id=p139-t430 pages=139 lignes="Prévision LFI 2024|Consommation 2024" -->
-2024 / CREDITS DE PAIEMENT
+- **Titre** : 2024 / CREDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -4462,10 +4322,8 @@ L’index d’égalité femmes-hommes présente un total de 99 points sur un max
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
-##### 2023 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p139-t710 pages=139 lignes="Prévision LFI 2023|Consommation 2023" -->
-2023 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2023 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -4478,10 +4336,8 @@ L’index d’égalité femmes-hommes présente un total de 99 points sur un max
 <!-- p. 140 -->
 <!-- entete-page: 140 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
-##### 2023 / CREDITS DE PAIEMENT
-
 <!-- tableau id=p140-t164 pages=140 lignes="Prévision LFI 2023|Consommation 2023" -->
-2023 / CREDITS DE PAIEMENT
+- **Titre** : 2023 / CREDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -4491,10 +4347,8 @@ L’index d’égalité femmes-hommes présente un total de 99 points sur un max
 | Total des CP consommés 79 966 333 |  |  |  | 79 966 333 |
 <!-- /tableau -->
 
-##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
-
 <!-- tableau id=p140-t393 pages=140 -->
-PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
+- **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2023 | Autorisations d'engagement › Ouvertes en 2024 | Autorisations d'engagement › Consommées* en 2024 | Crédits de paiement › Consommés* en 2023 | Crédits de paiement › Ouverts en 2024 | Crédits de paiement › Consommés* en 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4504,15 +4358,13 @@ PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 | Ouvertures et annulations* hors titre 2 |  | \+377 000 |  |  | \+377 000 |  |
 | Total* | 79 966 333 | 83 826 220 | 83 826 220 | 79 966 333 | 83 826 220 | 83 826 220 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS
 
-##### LOI DE FINANCES DE FIN DE GESTION
-
 <!-- tableau id=p140-t695 pages=140 -->
-LOI DE FINANCES DE FIN DE GESTION
+- **Titre** : LOI DE FINANCES DE FIN DE GESTION
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4523,10 +4375,8 @@ LOI DE FINANCES DE FIN DE GESTION
 <!-- p. 141 -->
 <!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 141 -->
 
-##### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p141-t136 pages=141 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4540,10 +4390,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p142-t254 pages=142 lignes="Prévision LFI|Consommation" -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4555,7 +4403,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | Total des crédits consommés |  | 0 | 83 826 220 | 83 826 220 | 0 | 83 826 220 | 83 826 220 |
 | Crédits ouverts - crédits consommés |  |  |  |  |  |  |  |
 
-* hors FdC et AdP pour les montants de la LFI L’année 2024 constituait la dernière année de mise en œuvre du plan stratégique 2021-2024 de TV5 Monde. Les réalisations suivantes peuvent notamment être soulignées dans ce contexte. Le nombre de foyers raccordés à la chaîne atteint le niveau record de 437 millions de foyers, en hausse de 6 millions par rapport à 2023, grâce à la croissance de la distribution sur le continent américain (+16 %) et en Afrique subsaharienne (+16 %). Des retraits sont toutefois constatés en Europe (-3,9 %). Il convient de noter que la chaîne a connu des suspensions provisoires de sa distribution dans certains pays africains (Burkina Faso durant six mois, Mali durant trois mois).
+- **Note** : * hors FdC et AdP pour les montants de la LFI L’année 2024 constituait la dernière année de mise en œuvre du plan stratégique 2021-2024 de TV5 Monde. Les réalisations suivantes peuvent notamment être soulignées dans ce contexte. Le nombre de foyers raccordés à la chaîne atteint le niveau record de 437 millions de foyers, en hausse de 6 millions par rapport à 2023, grâce à la croissance de la distribution sur le continent américain (+16 %) et en Afrique subsaharienne (+16 %). Des retraits sont toutefois constatés en Europe (-3,9 %). Il convient de noter que la chaîne a connu des suspensions provisoires de sa distribution dans certains pays africains (Burkina Faso durant six mois, Mali durant trois mois).
 <!-- /tableau -->
 
 Les audiences sont en légère baisse de -0,3 millions de téléspectateurs par semaine mais demeurent à leur au plus haut niveau historique (hors 2023) à près de 64 millions de téléspectateurs hebdomadaire. La hausse se poursuit en Afrique subsaharienne alors que la Maghreb accuse une baisse tendancielle affectant les diffuseurs internationaux et panarabes au profit des chaînes locales. Les environnements numériques propres de TV5 Monde sont stables affichent des niveaux de fréquentation stables grâce aux progressions de l’offre TV5MONDEplus (+22 % de visites et +11 % de lectures avec une durée moyenne de visionnage à 20 minutes et un pourcentage d’authentification des usagers en croissance). Les audiences numériques globales intégrant également la consommation des contenus de la chaîne sur les réseaux sociaux sont toutefois en forte baisse. Ce mouvement affecte tout particulièrement l’offre d’information dont l’exposition est amoindrie par les changements de référencement sur Google et les modifications des algorithmes de recommandation des réseaux sociaux (Facebook tout particulièrement). TV5 Monde s’emploie à trouver de nouveaux relais de croissance sur d’autres réseaux sociaux. TV5 Monde souligne par ailleurs que le potentiel d’audience pour ses offres numériques reste en devenir dans une grande partie de l’Afrique subsaharienne francophone pour des raisons d’infrastructures, d’équipement et du coût de la consommation numérique fixe ou mobile pour l’usager.
@@ -4582,10 +4430,8 @@ Les comptes sociaux de la SAS TV5MONDE dégagent quant à eux un résultat net c
 <!-- p. 144 -->
 <!-- entete-page: 144 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
-##### PASSAGE DU PLF A LA LFI
-
 <!-- tableau id=p144-t384 pages=144 -->
-PASSAGE DU PLF A LA LFI
+- **Titre** : PASSAGE DU PLF A LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4599,10 +4445,8 @@ PASSAGE DU PLF A LA LFI
 
 ### Dépenses pluriannuelles
 
-##### SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p145-t200 pages=145 -->
-SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2024 |  | CP 2024 |
 | --- | --- | --- | --- |
@@ -4612,10 +4456,8 @@ SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENG
 | › AE non affectées non engagées au 31/12/2024 (E4 = E1 – E2 – E3) | 0 | dont CP consommés en 2024 sur engagements 2024 (P4) | 83 826 220 |
 <!-- /tableau -->
 
-##### RESTES A PAYER
-
 <!-- tableau id=p145-t434 pages=145 -->
-RESTES A PAYER
+- **Titre** : RESTES A PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4639,10 +4481,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### Justification par action
 
-#### ACTION 01 – TV5 Monde
-
 <!-- tableau id=p146-t208 pages=146 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 01 – TV5 Monde
+- **Titre** : ACTION 01 – TV5 Monde
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4650,10 +4490,8 @@ ACTION 01 – TV5 Monde
 | + | Réalisation |  | 83 826 220 | 83 826 220 |  | 83 826 220 | 83 826 220 |
 <!-- /tableau -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p146-t362 pages=146 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -4662,10 +4500,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p146-t527 pages=146 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -4774,10 +4610,8 @@ En 2024, les crédits de transformation précédemment évoqués ont contribué 
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS OUVERTS ET DES CREDITS CONSOMMES
 
-##### 2024 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p151-t244 pages=151 lignes="Prévision LFI 2024|Consommation 2024" -->
-2024 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2024 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -4800,10 +4634,8 @@ En 2024, les crédits de transformation précédemment évoqués ont contribué 
 | Total des AE consommées 19 000 008 |  |  | 19 000 008 |  |
 <!-- /tableau -->
 
-##### 2024 / CREDITS DE PAIEMENT
-
 <!-- tableau id=p151-t538 pages=151 lignes="Prévision LFI 2024|Consommation 2024" -->
-2024 / CREDITS DE PAIEMENT
+- **Titre** : 2024 / CREDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -4831,10 +4663,8 @@ En 2024, les crédits de transformation précédemment évoqués ont contribué 
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
-##### 2023 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p152-t175 pages=152 lignes="Prévision LFI 2023|Consommation 2023" -->
-2023 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2023 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- |
@@ -4854,10 +4684,8 @@ En 2024, les crédits de transformation précédemment évoqués ont contribué 
 | Total des AE consommées |  |  | 0 |
 <!-- /tableau -->
 
-##### 2023 / CREDITS DE PAIEMENT
-
 <!-- tableau id=p152-t428 pages=152 lignes="Prévision LFI 2023|Consommation 2023" -->
-2023 / CREDITS DE PAIEMENT
+- **Titre** : 2023 / CREDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- |
@@ -4880,10 +4708,8 @@ En 2024, les crédits de transformation précédemment évoqués ont contribué 
 <!-- p. 153 -->
 <!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 153 -->
 
-##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
-
 <!-- tableau id=p153-t152 pages=153 -->
-PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
+- **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2023 | Autorisations d'engagement › Ouvertes en 2024 | Autorisations d'engagement › Consommées* en 2024 | Crédits de paiement › Consommés* en 2023 | Crédits de paiement › Ouverts en 2024 | Crédits de paiement › Consommés* en 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4893,15 +4719,13 @@ PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 | Ouvertures et annulations* hors titre 2 |  | -49 999 992 |  |  | -49 999 992 |  |
 | Total* | 0 | 19 000 008 | 19 000 008 | 0 | 19 000 008 | 19 000 008 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS
 
-##### DECRETS D'ANNULATION
-
 <!-- tableau id=p153-t454 pages=153 -->
-DECRETS D'ANNULATION
+- **Titre** : DECRETS D'ANNULATION
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4909,10 +4733,8 @@ DECRETS D'ANNULATION
 | Total |  |  |  |  |  | 20 000 000 |  | 20 000 000 |
 <!-- /tableau -->
 
-##### LOI DE FINANCES DE FIN DE GESTION
-
 <!-- tableau id=p153-t583 pages=153 -->
-LOI DE FINANCES DE FIN DE GESTION
+- **Titre** : LOI DE FINANCES DE FIN DE GESTION
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4920,10 +4742,8 @@ LOI DE FINANCES DE FIN DE GESTION
 | Total |  |  |  |  |  | 29 999 992 |  | 29 999 992 |
 <!-- /tableau -->
 
-##### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p153-t712 pages=153 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4937,10 +4757,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p154-t254 pages=154 lignes="Prévision LFI|Consommation" -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4962,13 +4780,11 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | Total des crédits consommés |  | 0 | 19 000 008 | 19 000 008 | 0 | 19 000 008 | 19 000 008 |
 | Crédits ouverts - crédits consommés |  |  |  |  |  |  |  |
 
-* hors FdC et AdP pour les montants de la LFI En 2024, le montant de crédits de transformation votés en LFI s’élevait à 69 M€ dont 45 M€ pour France Télévisions, 15 M€ pour Radio France, 5 M€ pour France Médias Monde et 4 M€ pour l’INA. Compte tenu du contexte de maîtrise de la dépense publique, l’enveloppe globale du programme de transformation a in fine été diminuée en cours de gestion de -50 M€ par rapport à la LFI 2024, pour atteindre 19 M€ en loi de finances de fin de gestion 2024. Ces 19 M€ ont été répartis comme suit : 12,4 M€ pour France Télévisions ; 4,1 M€ pour Radio France ; 1,4 M€ pour France Médias Monde et 1,1 M€ pour l’INA.
+- **Note** : * hors FdC et AdP pour les montants de la LFI En 2024, le montant de crédits de transformation votés en LFI s’élevait à 69 M€ dont 45 M€ pour France Télévisions, 15 M€ pour Radio France, 5 M€ pour France Médias Monde et 4 M€ pour l’INA. Compte tenu du contexte de maîtrise de la dépense publique, l’enveloppe globale du programme de transformation a in fine été diminuée en cours de gestion de -50 M€ par rapport à la LFI 2024, pour atteindre 19 M€ en loi de finances de fin de gestion 2024. Ces 19 M€ ont été répartis comme suit : 12,4 M€ pour France Télévisions ; 4,1 M€ pour Radio France ; 1,4 M€ pour France Médias Monde et 1,1 M€ pour l’INA.
 <!-- /tableau -->
 
-##### PASSAGE DU PLF A LA LFI
-
 <!-- tableau id=p154-t693 pages=154 -->
-PASSAGE DU PLF A LA LFI
+- **Titre** : PASSAGE DU PLF A LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4982,10 +4798,8 @@ PASSAGE DU PLF A LA LFI
 
 ### Dépenses pluriannuelles
 
-##### SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p155-t200 pages=155 -->
-SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2024 |  | CP 2024 |
 | --- | --- | --- | --- |
@@ -4995,10 +4809,8 @@ SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENG
 | › AE non affectées non engagées au 31/12/2024 (E4 = E1 – E2 – E3) | 0 | dont CP consommés en 2024 sur engagements 2024 (P4) | 19 000 008 |
 <!-- /tableau -->
 
-##### RESTES A PAYER
-
 <!-- tableau id=p155-t434 pages=155 -->
-RESTES A PAYER
+- **Titre** : RESTES A PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5022,10 +4834,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### Justification par action
 
-#### ACTION 01 – France Télévisions
-
 <!-- tableau id=p156-t208 pages=156 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 01 – France Télévisions
+- **Titre** : ACTION 01 – France Télévisions
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5033,10 +4843,8 @@ ACTION 01 – France Télévisions
 | + | Réalisation |  | 12 391 306 | 12 391 306 |  | 12 391 306 | 12 391 306 |
 <!-- /tableau -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p156-t362 pages=156 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -5045,10 +4853,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p156-t527 pages=156 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -5057,10 +4863,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Total | 45 000 000 | 12 391 306 | 45 000 000 | 12 391 306 |
 <!-- /tableau -->
 
-#### ACTION 02 – ARTE France
-
 <!-- tableau id=p156-t727 pages=156 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 02 – ARTE France
+- **Titre** : ACTION 02 – ARTE France
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5071,10 +4875,8 @@ ACTION 02 – ARTE France
 <!-- p. 157 -->
 <!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 157 -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p157-t157 pages=157 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -5083,20 +4885,16 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p157-t326 pages=157 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 |  | Autorisations d'engagement | Crédits de paiement |  |
 | --- | --- | --- | --- |
 | Titre et catégorie | Prévision LFI Réalisation y.c. FdC et AdP | Prévision LFI y.c. FdC et AdP | Réalisation |
 <!-- /tableau -->
 
-#### ACTION 03 – Radio France
-
 <!-- tableau id=p157-t477 pages=157 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 03 – Radio France
+- **Titre** : ACTION 03 – Radio France
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5104,10 +4902,8 @@ ACTION 03 – Radio France
 | + | Réalisation |  | 4 130 436 | 4 130 436 |  | 4 130 436 | 4 130 436 |
 <!-- /tableau -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p157-t632 pages=157 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -5119,10 +4915,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- p. 158 -->
 <!-- entete-page: 158 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p158-t157 pages=158 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -5131,10 +4925,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Total | 15 000 000 | 4 130 436 | 15 000 000 | 4 130 436 |
 <!-- /tableau -->
 
-#### ACTION 04 – France Médias Monde
-
 <!-- tableau id=p158-t357 pages=158 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 04 – France Médias Monde
+- **Titre** : ACTION 04 – France Médias Monde
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5142,10 +4934,8 @@ ACTION 04 – France Médias Monde
 | + | Réalisation |  | 1 376 814 | 1 376 814 |  | 1 376 814 | 1 376 814 |
 <!-- /tableau -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p158-t512 pages=158 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -5154,10 +4944,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p158-t676 pages=158 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -5169,10 +4957,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- p. 159 -->
 <!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 159 -->
 
-#### ACTION 05 – Institut national de l'audiovisuel
-
 <!-- tableau id=p159-t192 pages=159 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 05 – Institut national de l'audiovisuel
+- **Titre** : ACTION 05 – Institut national de l'audiovisuel
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5180,10 +4966,8 @@ ACTION 05 – Institut national de l'audiovisuel
 | + | Réalisation |  | 1 101 452 | 1 101 452 |  | 1 101 452 | 1 101 452 |
 <!-- /tableau -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p159-t347 pages=159 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -5192,10 +4976,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p159-t512 pages=159 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -5204,10 +4986,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Total | 4 000 000 | 1 101 452 | 4 000 000 | 1 101 452 |
 <!-- /tableau -->
 
-#### ACTION 06 – TV5 Monde
-
 <!-- tableau id=p159-t712 pages=159 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 06 – TV5 Monde
+- **Titre** : ACTION 06 – TV5 Monde
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5218,10 +4998,8 @@ ACTION 06 – TV5 Monde
 <!-- p. 160 -->
 <!-- entete-page: 160 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p160-t157 pages=160 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -5230,10 +5008,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p160-t326 pages=160 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 |  | Autorisations d'engagement | Crédits de paiement |  |
 | --- | --- | --- | --- |

@@ -246,7 +246,7 @@ A la suite des mesures d’urgence qui, en 2020, se sont déjà traduites par la
 ### Indicateur 1.1 : Fréquentation des institutions patrimoniales et architecturales (P175)
 
 <!-- tableau id=p010-t418 pages=10 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -260,7 +260,7 @@ A la suite des mesures d’urgence qui, en 2020, se sont déjà traduites par la
 ### Indicateur 2.1 : Taux d'insertion professionnelle des diplômés de l'enseignement supérieur Culture (P361)
 
 <!-- tableau id=p010-t652 pages=10 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -278,7 +278,7 @@ A la suite des mesures d’urgence qui, en 2020, se sont déjà traduites par la
 ### Indicateur 3.1 : Part des enfants et adolescents ayant bénéficié d'une action d'éducation artistique et culturelle (P361)
 
 <!-- tableau id=p011-t204 pages=11 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -665,7 +665,7 @@ Enfin, le ministère s’engage à améliorer la qualité de la maîtrise d’ou
 ### INDICATEUR 1.1 – Part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques
 
 <!-- tableau id=p024-t189 pages=24 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -691,7 +691,7 @@ Conformément aux recommandations du rapport de la mission d’audit de modernis
 ### INDICATEUR 1.2 – Archéologie préventive : Proportion des dossiers d'aménagement reçus faisant l'objet d'un arrêté de prescription de diagnostic et/ou d'un arrêté de prescription de fouilles préventives
 
 <!-- tableau id=p024-t587 pages=24 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -727,7 +727,7 @@ Le ministère s’engage à maintenir un taux de prescription de diagnostics (en
 ### INDICATEUR 1.3 – Qualité de la maîtrise d'ouvrage État
 
 <!-- tableau id=p025-t321 pages=25 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -781,7 +781,7 @@ Tout en veillant à maintenir une fréquentation élevée de ses institutions, l
 ### INDICATEUR mission 2.1 – Fréquentation des institutions patrimoniales et architecturales
 
 <!-- tableau id=p027-t203 pages=27 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -830,7 +830,7 @@ Le ministère entend consolider le niveau de fréquentation de ses institutions 
 ### INDICATEUR mission 2.2 – Accessibilité des collections au public
 
 <!-- tableau id=p028-t309 pages=28 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -884,7 +884,7 @@ Parallèlement à l’accessibilité physique des collections, le ministère vei
 ### INDICATEUR mission 2.3 – Taux de satisfaction du public des institutions et des sites patrimoniaux
 
 <!-- tableau id=p029-t225 pages=29 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -929,7 +929,7 @@ Le ministère s’engage également à encourager le développement du taux de r
 ### INDICATEUR 3.1 – Effet de levier de la participation financière de l'État dans les travaux de restauration des monuments historiques qui ne lui appartiennent pas
 
 <!-- tableau id=p030-t315 pages=30 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -957,7 +957,7 @@ L’objectif visé consiste à ce que les partenaires engagent plus de 2 euros p
 ### INDICATEUR 3.2 – Taux de ressources propres des institutions patrimoniales et architecturales
 
 <!-- tableau id=p030-t655 pages=30 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1024,10 +1024,8 @@ Le ministère est attaché à la progression du taux de ressources propres de se
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p032-t262 pages=32 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1040,10 +1038,8 @@ Le ministère est attaché à la progression du taux de ressources propres de se
 | Total | 512 605 314 | 133 439 944 | 294 065 468 | 70 331 939 | 1 010 442 665 | 4 750 000 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p032-t471 pages=32 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1061,10 +1057,8 @@ Le ministère est attaché à la progression du taux de ressources propres de se
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p033-t263 pages=33 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2020 | FdC et AdP prévus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1077,10 +1071,8 @@ Le ministère est attaché à la progression du taux de ressources propres de se
 | Total | 506 667 985 | 116 839 945 | 282 065 468 | 66 331 939 | 971 905 337 | 4 750 000 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p033-t471 pages=33 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2020 | FdC et AdP prévus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1096,10 +1088,8 @@ Le ministère est attaché à la progression du taux de ressources propres de se
 <!-- p. 34 -->
 <!-- entete-page: 34 Patrimoines Programme n° 175 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p034-t226 pages=34 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1135,10 +1125,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (13)
-
-<!-- tableau id=p035-t407 pages=35-37 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (13)
+<!-- tableau id=p035-t407 pages=35-37 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (13)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2019 | Chiffrage 2020 | Chiffrage 2021 |
 | --- | --- | --- | --- | --- |
@@ -1168,10 +1157,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (13)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p038-t286 pages=38 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1186,10 +1173,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (13)
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p038-t572 pages=38 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1205,10 +1190,8 @@ TRANSFERTS EN CRÉDITS
 <!-- p. 39 -->
 <!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 39 -->
 
-### TRANSFERTS EN ETPT
-
 <!-- tableau id=p039-t136 pages=39 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -1261,7 +1244,9 @@ La construction du centre de conservation et de ressources (CCR) du Musée des c
 
 Le bâtiment du CCR du MuCEM a été livré le 31 août 2012. Le coût du projet a été revu à la hausse à la suite de la livraison du bâtiment et l’échéancier du PPP a été actualisé afin de prendre en compte les dépenses réellement effectuées. Le versement des loyers a débuté en 2012. Le montant du loyer prend en compte le financement de l’investissement et du dédit (34,7 M€ en AE et 29,9 M€ en CP), des frais financiers (21,9 M€) et du fonctionnement pendant les 25 années du contrat (35,6 M€), soit un coût total de 92,2 M€ à l’issue de celui-ci en 2037.
 
-<!-- tableau id=p040-t451 pages=40 unite="(en millions d'euros)" lignes=AE|CP -->
+<!-- tableau id=p040-t451 pages=40 lignes=AE|CP -->
+- **Unité** : (en millions d'euros)
+
 |  |  | 2018 et années précédentes | 2019 | 2020 | 2021 | 2022 | 2023 et années suivantes | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | AE | 34,70 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 34,70 |
@@ -1283,7 +1268,7 @@ Les coûts du PPP se répartissent comme suit :
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p040-t708 pages=40-41 -->
-Génération CPER 2015-2020
+- **Titre** : Génération CPER 2015-2020
 
 | Action / Opérateur | Rappel du montant contractualisé | Consommation au 31/12/2020 › Autorisations d'engagement | Consommation au 31/12/2020 › Crédits de paiement | Prévision 2021 › Autorisations d'engagement | Prévision 2021 › Crédits de paiement | 2022 et après › CP sur engagements à couvrir |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1322,10 +1307,8 @@ Les exemples suivants peuvent être cités parmi les principales opérations qui
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2020
-
 <!-- tableau id=p042-t188 pages=42 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2020
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 (RAP 2019) |  | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 y.c. travaux de fin de gestion postérieurs au RAP 2019 | AE (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | CP (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -1361,10 +1344,8 @@ La prévision de consommation de CP en 2021 sur AE engagées antérieurement s�
 
 ### ACTION 42,2 %
 
-### 01 – Monuments Historiques et patrimoine monumental
-
 <!-- tableau id=p043-t242 pages=43 -->
-01 – Monuments Historiques et patrimoine monumental
+- **Titre** : 01 – Monuments Historiques et patrimoine monumental
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1414,10 +1395,8 @@ Cette mission d’ouverture à un large public est partagée par le Centre des m
 <!-- p. 45 -->
 <!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 45 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p045-t150 pages=45 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1581,10 +1560,8 @@ Les dépenses d’intervention s’élèvent à 1,70 M€ en AE=CP. Elles sont 
 
 ### ACTION 3,2 %
 
-### 02 – Architecture et espaces protégés
-
 <!-- tableau id=p050-t224 pages=50 -->
-02 – Architecture et espaces protégés
+- **Titre** : 02 – Architecture et espaces protégés
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1650,10 +1627,8 @@ L’intervention sur les sites protégés pour leur intérêt patrimonial et la 
 
 Le plan national « Action cœur de ville », lancé le 17 avril 2018, est destiné à accompagner 222 collectivités territoriales dans le cadre d’une convention sur 5 ans afin de définir leur projet de territoire et de mettre en œuvre les actions qui en résultent. Ce projet doit favoriser notamment la réhabilitation et la requalification de l’habitat ancien, le renforcement du tissu commercial et économique, l'amélioration de la qualité et du cadre vie. Les services du ministère de la Culture sont des partenaires permettant la mise en œuvre de ce plan national. Parmi les 222 territoires, 120 sont dotés d’un site patrimonial remarquable, 33 ont engagé une procédure pour se doter d’un SPR, environ 90 villes sont concernées par la protection au titre des abords des monuments historiques. Le ministère de la Culture - son administration centrale, ses services déconcentrés, les Ecoles nationales supérieures d’architecture, la Cité de l’architecture et du patrimoine ainsi que ses réseaux professionnels – sont pleinement mobilisés pour accompagner ces territoires, notamment dans leurs projets patrimoniaux et architecturaux, de commerces et d’équipements culturels. Le plan national « petites villes de demain » permettra également aux services du ministère de la culture d’apporter son concours à la revitalisation des territoires.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p052-t472 pages=52 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1721,10 +1696,8 @@ La dotation en fonds propres en faveur de la Cité de l’architecture et du pat
 
 ### ACTION 35,5 %
 
-### 03 – Patrimoine des musées de France
-
 <!-- tableau id=p054-t185 pages=54 -->
-03 – Patrimoine des musées de France
+- **Titre** : 03 – Patrimoine des musées de France
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1783,10 +1756,8 @@ La politique territoriale des musées vise à irriguer les régions de projets c
 
 - une articulation entre les projets et actions des musées nationaux et des musées territoriaux en matière d’expositions, de dépôt de collections nationales et de collaborations scientifiques.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p055-t600 pages=55 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1922,10 +1893,8 @@ Ces crédits permettent de financer les investissements des établissements suiv
 
 ### ACTION 3,9 %
 
-### 04 – Patrimoine archivistique et célébrations nationales
-
 <!-- tableau id=p060-t430 pages=60 -->
-04 – Patrimoine archivistique et célébrations nationales
+- **Titre** : 04 – Patrimoine archivistique et célébrations nationales
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1962,10 +1931,8 @@ Le cadre élaboré pour la période 2020-2024 identifie trois priorités :
 
 - le renforcement de l’accompagnement des agents, en développant le vivier de compétences du réseau des archives, notamment dans le domaine du numérique, mais également en acculturant l’ensemble des agents à l’archivage à l’ère électronique.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p061-t516 pages=61 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2048,10 +2015,8 @@ Ces crédits sont majoritairement des crédits de fonctionnement consacrés à d
 
 ### ACTION 1,0 %
 
-### 08 – Acquisition et enrichissement des collections publiques
-
 <!-- tableau id=p063-t428 pages=63 -->
-08 – Acquisition et enrichissement des collections publiques
+- **Titre** : 08 – Acquisition et enrichissement des collections publiques
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2082,10 +2047,8 @@ Pour remplir ces objectifs, l’État s’est doté d’un ensemble de moyens d�
 
 Afin de conforter l’attractivité des musées de France sur le territoire, le ministère de la Culture favorise également les politiques d’acquisition des collectivités territoriales, par des actions de veille et d’expertise technique, ainsi que par un soutien financier apporté aux projets les plus significatifs. Ce soutien passe, dans toutes les régions, par les Fonds régionaux d’acquisition pour les musées (FRAM), abondés conjointement par l’État et les Régions. Les projets d’acquisition les plus remarquables peuvent quant à eux bénéficier du soutien du Fonds du patrimoine.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p064-t378 pages=64 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2149,10 +2112,8 @@ Dans les musées nationaux ayant le statut d’opérateur, d’autres sources de
 
 ### ACTION 14,2 %
 
-### 09 – Patrimoine archéologique
-
 <!-- tableau id=p066-t422 pages=66 -->
-09 – Patrimoine archéologique
+- **Titre** : 09 – Patrimoine archéologique
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2207,10 +2168,8 @@ L’ensemble des informations collectées qui identifie, localise et décrit les
 
 - garantir une gestion de qualité des collections archéologiques, de leur conservation préventive et d’en faciliter les études par la création de centres de conservation et d’études du patrimoine archéologique sur l’ensemble du territoire.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p067-t644 pages=67 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2292,10 +2251,9 @@ Les crédits d’intervention centraux sont constitués de 0,60 M€ en AE=CP
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
-<!-- tableau id=p070-t240 pages=70-71 unite="(en milliers d'euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+<!-- tableau id=p070-t240 pages=70-71 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Opérateur ou Subvention | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2377,10 +2335,8 @@ Le montant 2021 des dotations en fonds propres comprends 0,19 M€ en AE et en 
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p072-t185 pages=72 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l'opérateur | LFI 2020 › ETPT rémunérés par d’autres programmes (1) | LFI 2020 › ETPT rémunérés par ce programme (1) | LFI 2020 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2020 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2020 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2020 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2021 › ETPT rémunérés par d’autres programmes (1) | PLF 2021 › ETPT rémunérés par ce programme (1) | PLF 2021 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2021 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2021 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2021 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2409,10 +2365,8 @@ EMPLOIS DES OPÉRATEURS
 <!-- p. 73 -->
 <!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 175 Patrimoines 73 -->
 
-### PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
-
 <!-- tableau id=p073-t140 pages=73 -->
-PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
+- **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
 
 |  | ETPT |
 | --- | --- |
@@ -2480,10 +2434,9 @@ La fin de l’année 2021 sera consacrée à une importante rétrospective de l�
 
 L’année 2021 verra l’ouverture au public du nouveau Centre des collections et archives d’architecture. Situé porte d’Aubervilliers (1-7, bd Ney, Paris 18ème), le nouveau site vise à offrir une surface de 3 500 m² de locaux de stockage et de 520 m² de locaux destinés à l’accueil du public et à la consultation, aux bureaux et espaces de travail des équipes. Il regroupe le Centre d’archives d’architecture, les collections d’architecture du musée et une partie des collections historiques.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p075-t436 pages=75 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p075-t436 pages=75 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2505,7 +2458,9 @@ En PLF 2021, la subvention pour charges de service public est en reconduction pa
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p076-t167 pages=76 unite="(en ETPT)" -->
+<!-- tableau id=p076-t167 pages=76 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 136 | 130 |
@@ -2555,10 +2510,9 @@ Initialement prévue au printemps 2020, l’ouverture au public de l’Hôtel de
 
 Le CMN poursuivra également en 2021 les travaux de restauration du logis royal et du bâtiment du Jeu de Paume du château de Villers-Cotterêts, dans le cadre du projet présidentiel de restauration du château et de création en son sein d’une Cité internationale de la francophonie, avec l’objectif d’une inauguration en 2022.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p077-t502 pages=77 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p077-t502 pages=77 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2584,7 +2538,9 @@ En PLF 2021, la subvention pour charges de service public augmente de 146 k€ a
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p078-t187 pages=78 unite="(en ETPT)" -->
+<!-- tableau id=p078-t187 pages=78 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 1 509 | 1 454 |
@@ -2633,10 +2589,9 @@ Le Centre prévoit d’attribuer en 2021 le marché de partenariat pour la réal
 
 Le Centre poursuivra également, en 2021, ses efforts en matière de maîtrise de ses charges, de pilotage du coût de ses expositions, et de développement de ses ressources propres, tout en mettant en œuvre une programmation culturelle exigeante.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p079-t500 pages=79 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p079-t500 pages=79 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2662,7 +2617,9 @@ En PLF 2021, la subvention pour charges de service public augmente de 368 k€ a
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p080-t190 pages=80 unite="(en ETPT)" -->
+<!-- tableau id=p080-t190 pages=80 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 1 020 | 1 102 |
@@ -2708,10 +2665,9 @@ L’établissement poursuivra en 2021 une action de développement de sa notori�
 
 En outre, le musée continuera le « chantier des origines », programme visant à documenter les provenances des œuvres, lancé en 2019 en concertation avec l’INHA. Au-delà de la problématique des restitutions, ce programme permet de documenter l’histoire des collections en étudiant l'origine des objets conservés au musée.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p081-t520 pages=81 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p081-t520 pages=81 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2737,7 +2693,9 @@ En PLF 2021, la subvention pour charges de service public (22 659 k€) et la do
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p082-t187 pages=82 unite="(en ETPT)" -->
+<!-- tableau id=p082-t187 pages=82 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 250 | 250 |
@@ -2792,10 +2750,9 @@ L’établissement poursuivra en 2021 le développement de sa politique d’édu
 
 L’année 2021 devrait également voir l’achèvement de la restauration de la Chapelle royale, financée par mécénat, et la poursuite de la restauration du clos et du couvert des ailes de la Grande Écurie - en partie financée par les collectivités territoriales - en accompagnement de l’installation du Campus d’excellence piloté par l’Académie de Versailles.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p083-t540 pages=83 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p083-t540 pages=83 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2819,7 +2776,9 @@ La dotation en fonds propres s’établit à 15 000 k€ (en AE = CP), soit une
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p084-t187 pages=84 unite="(en ETPT)" -->
+<!-- tableau id=p084-t187 pages=84 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 1 022 | 951 |
@@ -2866,10 +2825,9 @@ Jeune établissement, l’EP RNDP doit en 2021 conforter les outils et les proc�
 
 Enfin, la cathédrale et ses environs fédérant de nombreux acteurs (clergé affectataire, Centre des monuments nationaux, préfecture de région-DRAC, ville de Paris, association de riverains), il revient à l’EP RNDP de renforcer la concertation avec ces différents partenaires pour assurer le succès des projets qu’il développe.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p085-t474 pages=85 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p085-t474 pages=85 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2889,7 +2847,9 @@ Sur ce fondement, 19,21 M€ en AE ont été versés à l’EP RNDP en 2019, vi
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p086-t167 pages=86 unite="(en ETPT)" -->
+<!-- tableau id=p086-t167 pages=86 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : |  | 39 |
@@ -2942,10 +2902,9 @@ Il poursuivra, parallèlement, la maîtrise de ses dépenses de fonctionnement a
 
 L’établissement poursuivra la mise en œuvre du schéma directeur de rénovation du château avec le lancement de la deuxième phase (2020-2025) pour un montant total prévisionnel de 57 M€. Celle-ci comprend l’achèvement de la mise en sécurité du château, le lancement du chantier des réserves, la création d’un double parcours de visite, ainsi qu’un programme de rénovation des jardins et du parc.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p087-t569 pages=87 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p087-t569 pages=87 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2967,7 +2926,9 @@ En PLF 2021, la subvention pour charges de service public (2 694 k€ en AE=CP)
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p088-t167 pages=88 unite="(en ETPT)" -->
+<!-- tableau id=p088-t167 pages=88 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 6 | 6 |
@@ -3025,10 +2986,9 @@ Les enjeux de l’année 2021 seront les suivants :
 
 - poursuivre la mise en œuvre des engagements actés par l’Autorité de la concurrence dans sa décision n°17-D-09 du 1er juin 2017 (actions de formation entreprises en droit de la concurrence à destination des agents de l’Inrap, travaux liés au déploiement de la nouvelle comptabilité analytique assurant la stricte séparation comptable des activités de l’Institut, restitution annuelle à l’Autorité de la concurrence d’une synthèse de la comptabilité analytique de l’Inrap).
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p089-t454 pages=89 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p089-t454 pages=89 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3054,7 +3014,9 @@ La dotation en fonds propres (1 600 k€) est en reconduction par rapport à 20
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p090-t167 pages=90 unite="(en ETPT)" -->
+<!-- tableau id=p090-t167 pages=90 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 2 026 | 2 020 |
@@ -3070,10 +3032,9 @@ Le plafond des emplois rémunérés par l’opérateur (2 020 ETPT) est en reco
 
 ### MUSÉE DES ARTS DÉCORATIFS
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p090-t485 pages=90 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p090-t485 pages=90 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3095,7 +3056,9 @@ En PLF 2021, la subvention pour charges de service public (15 170 k€ en AE=CP
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p091-t167 pages=91 unite="(en ETPT)" -->
+<!-- tableau id=p091-t167 pages=91 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 300 | 263 |
@@ -3142,10 +3105,9 @@ Au printemps 2020, durant la crise sanitaire, le MuCEM a lancé une grande opér
 
 Enfin, dans le cadre du programme Europe créative de l’Union européenne, le MuCEM a déposé un projet de grande ampleur, en tant que porteur et coordinateur, intitulé Alexandria : (re)activating common urban imaginaries. Ce projet, soutenu par la Commission européenne, est structuré autour de l’élaboration d’une exposition qui sera présentée à Bozar (Palais des Beaux-arts de Bruxelles) en 2023 puis au MuCEM. La préparation de cette exposition, qui aura pour thème l’influence de la ville d’Alexandrie en Méditerranée de l’Antiquité à nos jours, débutera en 2021.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p092-t520 pages=92 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p092-t520 pages=92 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3169,7 +3131,9 @@ La dotation en fonds propres (381 k€ en AE=CP) est reconduite.
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p093-t167 pages=93 unite="(en ETPT)" -->
+<!-- tableau id=p093-t167 pages=93 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 81 | 61 |
@@ -3229,10 +3193,9 @@ Dans le cadre du projet « Orsay Grand Ouvert » et de l’accueil de la donat
 
 L’établissement poursuivra par ailleurs ses travaux sur le clos et couvert, notamment les opérations de restauration du tympan Est, qui doivent s’achever en 2021.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p094-t602 pages=94 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p094-t602 pages=94 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3254,7 +3217,9 @@ En PLF 2021, la subvention pour charges de service public (33 902 k€ en AE=CP)
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p095-t238 pages=95 unite="(en ETPT)" -->
+<!-- tableau id=p095-t238 pages=95 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 688 | 663 |
@@ -3306,10 +3271,9 @@ En matière d’accueil des publics, le musée poursuivra en 2021 le déploiemen
 
 Malgré le décalage de plusieurs projets d’investissement résultant de l’impact budgétaire de la crise sanitaire sur le musée, le Louvre poursuivra la rénovation du palais sur le plan technique (mise aux normes de sécurité des équipements, refonte de la signalétique, rénovation des salles étrusques, etc.), ainsi que les travaux d'entretien du jardin des Tuileries. Le musée continuera également à transférer les œuvres situées dans ses réserves vers le Centre de Conservation du Louvre à Liévin. Enfin, il engage à partir de 2020 le plan décennal « Clos et couvert », financé avec le soutien de l’État via la reconduction de sa dotation en fonds propres relevant des Monuments Historiques d'un montant annuel de 2,2 M€.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p096-t600 pages=96 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p096-t600 pages=96 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3333,7 +3297,9 @@ La dotation en fonds propres, de 2 200 k€ en AE=CP, est en reconduction par r
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p097-t240 pages=97 unite="(en ETPT)" -->
+<!-- tableau id=p097-t240 pages=97 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 2 024 | 2 024 |
@@ -3349,10 +3315,9 @@ En PLF 2021, le plafond des emplois rémunérés par l’opérateur (1 984 ETPT
 
 ### MUSÉE GUIMET
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p097-t559 pages=97 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p097-t559 pages=97 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3374,7 +3339,9 @@ En PLF 2021, la subvention pour charges de service public et la dotation en fond
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p098-t167 pages=98 unite="(en ETPT)" -->
+<!-- tableau id=p098-t167 pages=98 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 55 | 55 |
@@ -3393,10 +3360,9 @@ Le plafond des emplois rémunérés par l’opérateur est fixé à 47 ETPT, en 
 
 ### MUSÉE HENNER-MOREAU
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p098-t497 pages=98 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p098-t497 pages=98 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3418,7 +3384,9 @@ En PLF 2021, la subvention pour charges de service public et la dotation en fond
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p099-t167 pages=99 unite="(en ETPT)" -->
+<!-- tableau id=p099-t167 pages=99 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 4 | 4 |
@@ -3437,10 +3405,9 @@ Le plafond des emplois rémunérés par l’opérateur est fixé à 4 ETPT, en r
 
 ### MUSÉE PICASSO
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p099-t497 pages=99 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p099-t497 pages=99 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3462,7 +3429,9 @@ En PLF 2021, la subvention pour charges de service public (3 609 k€ en AE=CP)
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p100-t167 pages=100 unite="(en ETPT)" -->
+<!-- tableau id=p100-t167 pages=100 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 52 | 52 |
@@ -3524,10 +3493,9 @@ Cette fermeture s’accompagnera de l’ouverture en janvier 2021 du Grand Palai
 
 L’établissement poursuivra en 2021 sa politique de maîtrise des dépenses et de développement de son chiffre d'affaires. Il continuera également le déploiement du plan d’actions relatif aux librairies-boutiques.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p101-t476 pages=101 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p101-t476 pages=101 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3557,7 +3525,9 @@ En PLF 2021, la subvention pour charges de service public (21 681 k€) est en 
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p102-t200 pages=102 unite="(en ETPT)" -->
+<!-- tableau id=p102-t200 pages=102 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 1 022 | 985 |
@@ -3614,10 +3584,9 @@ L’année 2021 verra également se poursuivre les travaux de mise aux normes de
 <!-- p. 104 -->
 <!-- entete-page: 104 Patrimoines Programme n° 175 OPÉRATEURS PLF 2021 -->
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p104-t150 pages=104 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p104-t150 pages=104 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3642,7 +3611,9 @@ La dotation en fonds propre (1 650 k€ en AE=CP) augmente de 1 000 k€ par r
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p104-t546 pages=104 unite="(en ETPT)" -->
+<!-- tableau id=p104-t546 pages=104 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 76 | 76 |
@@ -3799,7 +3770,7 @@ L’État accompagnera également des projets d’investissements structurants e
 Le ministère de la Culture favorise la création et la production d’œuvres et de spectacles, avec pour objectif d’en garantir la diversité et le renouvellement, par le biais des aides directes aux artistes, compagnies et ensembles. L’indicateur retenu mesure le renouvellement de l’offre de création dans le champ du spectacle vivant. INDICATEUR 1.1 – Place de la création dans la programmation des structures de production subventionnées
 
 <!-- tableau id=p110-t340 pages=110 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3838,7 +3809,7 @@ Les indicateurs présentés mesurent l’équilibre financier des principaux op�
 ### INDICATEUR 2.1 – Équilibre financier des opérateurs
 
 <!-- tableau id=p111-t254 pages=111 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3888,7 +3859,7 @@ En outre, la situation particulière de l’Opéra national de Paris, qui contri
 ### INDICATEUR 2.2 – Promotion de l'emploi artistique
 
 <!-- tableau id=p112-t365 pages=112 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3936,7 +3907,7 @@ Le ministère de la Culture entend développer la fréquentation des lieux cultu
 ### INDICATEUR 3.1 – Fréquentation des lieux subventionnés
 
 <!-- tableau id=p113-t466 pages=113 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4014,7 +3985,7 @@ La France est aujourd’hui bien équipée en lieux de diffusion. En partenariat
 ### INDICATEUR 4.1 – Effort de diffusion territoriale
 
 <!-- tableau id=p115-t290 pages=115 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4062,7 +4033,7 @@ Le second sous-indicateur mesure et évalue la capacité des FRAC à remplir 
 ### INDICATEUR 4.2 – Intensité de représentation et de diffusion des spectacles
 
 <!-- tableau id=p116-t251 pages=116 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4096,10 +4067,8 @@ L’augmentation du nombre moyen de représentations observé en 2018 doit enc
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p117-t262 pages=117 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4109,10 +4078,8 @@ L’augmentation du nombre moyen de représentations observé en 2018 doit enc
 | Total | 273 630 701 | 53 107 000 | 542 223 187 | 17 126 000 | 886 086 888 | 200 000 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p117-t430 pages=117 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4127,10 +4094,8 @@ L’augmentation du nombre moyen de représentations observé en 2018 doit enc
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p118-t263 pages=118 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2020 | FdC et AdP prévus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4140,10 +4105,8 @@ L’augmentation du nombre moyen de représentations observé en 2018 doit enc
 | Total | 291 051 467 | 46 507 000 | 502 308 031 | 13 126 000 | 852 992 498 | 200 000 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p118-t431 pages=118 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2020 | FdC et AdP prévus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4156,10 +4119,8 @@ L’augmentation du nombre moyen de représentations observé en 2018 doit enc
 <!-- p. 119 -->
 <!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 131 Création 119 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p119-t226 pages=119 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4195,10 +4156,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (10)
-
-<!-- tableau id=p120-t407 pages=120-121 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (10)
+<!-- tableau id=p120-t407 pages=120-121 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (10)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2019 | Chiffrage 2020 | Chiffrage 2021 |
 | --- | --- | --- | --- | --- |
@@ -4218,10 +4178,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (10)
 <!-- p. 121 -->
 <!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 131 Création 121 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
-
-<!-- tableau id=p121-t584 pages=121-122 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
+<!-- tableau id=p121-t584 pages=121-122 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2019 | Chiffrage 2020 | Chiffrage 2021 |
 | --- | --- | --- | --- | --- |
@@ -4242,10 +4201,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p123-t286 pages=123 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4261,10 +4218,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 
 Aucune évolution n'est prévue à compter du PLF 2021.
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p123-t596 pages=123 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4288,7 +4243,7 @@ Le solde des transferts concernant le programme « Création » s’élève à
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p124-t273 pages=124 -->
-Génération CPER 2015-2020
+- **Titre** : Génération CPER 2015-2020
 
 | Action / Opérateur | Rappel du montant contractualisé | Consommation au 31/12/2020 › Autorisations d'engagement | Consommation au 31/12/2020 › Crédits de paiement | Prévision 2021 › Autorisations d'engagement | Prévision 2021 › Crédits de paiement | 2022 et après › CP sur engagements à couvrir |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4309,7 +4264,7 @@ Sur l’action 02, 2,84 M€ en AE et en 2,77 M€ en CP sont destinés à la
 ### CONTRAT DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
 <!-- tableau id=p125-t174 pages=125 -->
-Contrat de convergence et de transformation 2019-2022
+- **Titre** : Contrat de convergence et de transformation 2019-2022
 
 | Action / Opérateur | Rappel du montant contractualisé | Consommation au 31/12/2020 › Autorisations d'engagement | Consommation au 31/12/2020 › Crédits de paiement | Prévision 2021 › Autorisations d'engagement | Prévision 2021 › Crédits de paiement | 2022 et après › CP sur engagements à couvrir |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4336,10 +4291,8 @@ Le reste des AE sera demandé en 2022.
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2020
-
 <!-- tableau id=p126-t188 pages=126 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2020
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 (RAP 2019) |  | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 y.c. travaux de fin de gestion postérieurs au RAP 2019 | AE (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | CP (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -4375,10 +4328,8 @@ Pour ce qui concerne les crédits d’investissement déconcentrés, on estime q
 
 ### ACTION 84,8 %
 
-### 01 – Soutien à la création, à la production et à la diffusion du spectacle vivant
-
 <!-- tableau id=p127-t242 pages=127 -->
-01 – Soutien à la création, à la production et à la diffusion du spectacle vivant
+- **Titre** : 01 – Soutien à la création, à la production et à la diffusion du spectacle vivant
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -4403,10 +4354,8 @@ Le ministère intervient également dans le champ du spectacle vivant par l’ad
 <!-- p. 128 -->
 <!-- entete-page: 128 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p128-t150 pages=128 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4695,10 +4644,8 @@ A périmètre constant, les dotations en fonds propres de ces établissements so
 
 ### ACTION 10,1 %
 
-### 02 – Soutien à la création, à la production et à la diffusion des arts visuels
-
 <!-- tableau id=p139-t601 pages=139 -->
-02 – Soutien à la création, à la production et à la diffusion des arts visuels
+- **Titre** : 02 – Soutien à la création, à la production et à la diffusion des arts visuels
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -4725,10 +4672,8 @@ Le soutien aux lieux de production ainsi que les aides attribuées par le CNAP e
 
 Le soutien aux entreprises de la création (métiers d'art, arts appliqués, design, mode, etc.) constitue un axe fort et un atout essentiel pour l'économie de notre pays. Ces savoir-faire, favorisés par les politiques publiques de formation à la création et à la restauration et par l'environnement riche de musées et de centres d'art, participent de façon décisive à la création d'emplois et à l'exportation. Le Mobilier national et la Cité de la céramique – Sèvres et Limoges constituent des institutions de référence dans le domaine des métiers d’art de la création.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p140-t566 pages=140 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4958,10 +4903,8 @@ Concernant le CNAP, la dotation en fonds propres correspond d’une part au budg
 
 ### ACTION 5,1 %
 
-### 06 – Soutien à l'emploi et structurations des professions
-
 <!-- tableau id=p149-t175 pages=149 -->
-06 – Soutien à l'emploi et structurations des professions
+- **Titre** : 06 – Soutien à l'emploi et structurations des professions
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -4996,10 +4939,8 @@ Le ministère favorise la structuration du secteur du spectacle en lien avec les
 <!-- p. 150 -->
 <!-- entete-page: 150 Création Programme n° 131 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p150-t162 pages=150 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5097,10 +5038,9 @@ Ils sont au bénéfice de toutes les disciplines :
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
-<!-- tableau id=p153-t240 pages=153-154 unite="(en milliers d'euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+<!-- tableau id=p153-t240 pages=153-154 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Opérateur ou Subvention | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5160,10 +5100,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p154-t472 pages=154 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l'opérateur | LFI 2020 › ETPT rémunérés par d’autres programmes (1) | LFI 2020 › ETPT rémunérés par ce programme (1) | LFI 2020 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2020 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2020 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2020 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2021 › ETPT rémunérés par d’autres programmes (1) | PLF 2021 › ETPT rémunérés par ce programme (1) | PLF 2021 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2021 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2021 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2021 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5191,7 +5129,7 @@ EMPLOIS DES OPÉRATEURS
 ### PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
 
 <!-- tableau id=p155-t196 pages=155 -->
-ETPT
+- **Titre** : ETPT
 
 |  |  |
 | --- | --- |
@@ -5218,10 +5156,9 @@ Le volet « Opérateurs » des projets annuels de performance évolue au PLF 202
 
 ### CENTRE NATIONAL DE LA DANSE
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p156-t327 pages=156 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p156-t327 pages=156 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5242,7 +5179,9 @@ La dotation en fonds propres relative aux investissements courants est égalemen
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p156-t628 pages=156 unite="(en ETPT)" -->
+<!-- tableau id=p156-t628 pages=156 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 100 | 99 |
@@ -5288,10 +5227,9 @@ Après plusieurs mois de confinement, l’ouverture totale au public de la Philh
 <!-- p. 158 -->
 <!-- entete-page: 158 Création Programme n° 131 OPÉRATEURS PLF 2021 -->
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p158-t150 pages=158 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p158-t150 pages=158 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5314,7 +5252,9 @@ Le montant de la subvention pour charges de service public est reconduit au PLF 
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p158-t510 pages=158 unite="(en ETPT)" -->
+<!-- tableau id=p158-t510 pages=158 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 482 | 481 |
@@ -5335,10 +5275,9 @@ Au PLF 2021, ce plafond s’établit à 481 ETPT, soit -2 ETPT au titre de la co
 
 ### CNAP - CENTRE NATIONAL DES ARTS PLASTIQUES
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p159-t201 pages=159 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p159-t201 pages=159 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5363,7 +5302,9 @@ La dotation en fonds propres relative aux investissements est quant à elle reco
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p159-t596 pages=159 unite="(en ETPT)" -->
+<!-- tableau id=p159-t596 pages=159 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 20 | 20 |
@@ -5414,10 +5355,9 @@ La Comédie-Française poursuivra sa collaboration au projet de Cité du Théât
 <!-- p. 161 -->
 <!-- entete-page: PLF 2021 OPÉRATEURS Programme n° 131 Création 161 -->
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p161-t150 pages=161 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p161-t150 pages=161 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5442,7 +5382,9 @@ La dotation en fonds propres est également maintenue à hauteur de 356 k€.
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p161-t526 pages=161 unite="(en ETPT)" -->
+<!-- tableau id=p161-t526 pages=161 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 398 | 399 |
@@ -5463,10 +5405,9 @@ En PLF 2021, le plafond s’élève ainsi à 399 ETPT.
 
 ### ENSEMBLE INTERCONTEMPORAIN
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p162-t201 pages=162 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p162-t201 pages=162 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5479,7 +5420,9 @@ FINANCEMENT DE L'ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p162-t415 pages=162 unite="(en ETPT)" -->
+<!-- tableau id=p162-t415 pages=162 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 47 | 46 |
@@ -5518,10 +5461,9 @@ Dans ce contexte, le calibrage de l’activité au regard des moyens reste donc 
 
 Enfin, l’établissement aura à cœur de développer l’irrigation des territoires, à l’appui du programme Micro-Folies.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p163-t486 pages=163 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p163-t486 pages=163 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5549,7 +5491,9 @@ La dotation en fonds propres est également maintenue à hauteur de 3 300 k€.
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p164-t167 pages=164 unite="(en ETPT)" -->
+<!-- tableau id=p164-t167 pages=164 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 207 | 206 |
@@ -5614,10 +5558,9 @@ Une exposition célébrant le repas gastronomique français devrait permettre de
 
 La situation induite par la crise sanitaire fragilise cet établissement, dont les recettes, en particulier commerciales devraient connaître une perte de 35 % à la fin de l’exercice 2020. La stratégie commerciale qui doit être formalisée en 2021 devra être nettement plus digitale pour faire face à la défection des canaux de vente traditionnels (les foires et salons ayant dû fermer durant le confinement).
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p165-t555 pages=165 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p165-t555 pages=165 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5637,7 +5580,9 @@ La dotation en fonds propres est également maintenue à hauteur de 410 k€.
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p166-t167 pages=166 unite="(en ETPT)" -->
+<!-- tableau id=p166-t167 pages=166 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 58 | 45 |
@@ -5691,10 +5636,9 @@ L’établissement portera une attention marquée à la jeunesse, avec notamment
 
 Des travaux de renouvellement du réseau incendie armé (RIA) sont prévus en 2020 et en 2021. Le remplacement du parquet de scène ainsi que des travaux de sécurité (portes et vidéo surveillance du théâtre) doivent également être réalisés en 2021, sous réserve de financement.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p167-t304 pages=167 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p167-t304 pages=167 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5715,7 +5659,9 @@ La dotation en fonds propres est également en stabilité et s’élève à 300 
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p167-t607 pages=167 unite="(en ETPT)" -->
+<!-- tableau id=p167-t607 pages=167 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 91 | 92 |
@@ -5785,10 +5731,9 @@ Le Ballet sera également mis à l’honneur à Garnier avec des reprises du Par
 
 A compter de septembre 2021, Alexander Neef présentera sa première saison, en cours de finalisation.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p169-t244 pages=169 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p169-t244 pages=169 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5813,7 +5758,9 @@ La dotation en fonds propres s’établit à 5 500 k€. Elle est en augmentati
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p169-t632 pages=169 unite="(en ETPT)" -->
+<!-- tableau id=p169-t632 pages=169 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 1 509 | 1 507 |
@@ -5832,10 +5779,9 @@ Le nombre d’emplois sous plafond rémunérés par l’Opéra national de Paris
 
 ### THÉÂTRE NATIONAL DE CHAILLOT
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p170-t261 pages=170 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p170-t261 pages=170 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5856,7 +5802,9 @@ La dotation en fonds propres relative aux investissements est également mainten
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p170-t584 pages=170 unite="(en ETPT)" -->
+<!-- tableau id=p170-t584 pages=170 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 138 | 137 |
@@ -5875,10 +5823,9 @@ Le nombre d’emploi sous plafond rémunérés par l’opérateur s’établit �
 
 ### THÉÂTRE NATIONAL DE LA COLLINE
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p171-t222 pages=171 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p171-t222 pages=171 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5901,7 +5848,9 @@ La dotation en fonds propres est quant à elle reconduite à hauteur de 560 k€
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p171-t600 pages=171 unite="(en ETPT)" -->
+<!-- tableau id=p171-t600 pages=171 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 95 | 95 |
@@ -5920,10 +5869,9 @@ En PLF 2021, les emplois sous plafond rémunérés par l’opérateurs sont reco
 
 ### THÉÂTRE NATIONAL DE L'ODÉON
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p172-t235 pages=172 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p172-t235 pages=172 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5944,7 +5892,9 @@ La dotation en fonds propres est également maintenue à hauteur de 445 k€ hor
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p172-t561 pages=172 unite="(en ETPT)" -->
+<!-- tableau id=p172-t561 pages=172 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 131 | 131 |
@@ -5963,10 +5913,9 @@ En PLF 2021, le plafond des emplois rémunérés par l’opérateur est recondui
 
 ### TNS - THÉÂTRE NATIONAL DE STRASBOURG
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p173-t201 pages=173 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p173-t201 pages=173 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5989,7 +5938,9 @@ La dotation en fonds quant à elle reconduite à hauteur de 400 k€.
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p173-t587 pages=173 unite="(en ETPT)" -->
+<!-- tableau id=p173-t587 pages=173 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 97 | 97 |
@@ -6178,7 +6129,7 @@ Selon l’enquête 2018 sur l’insertion des diplômés 2015 de l’ESC, l'inse
 ### INDICATEUR mission 1.1 – Taux d'insertion professionnelle des diplômés de l'enseignement supérieur Culture
 
 <!-- tableau id=p181-t566 pages=181 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6241,7 +6192,7 @@ Les actions d'EAC soutenues par le ministère bénéficient à un nombre croissa
 ### INDICATEUR mission 2.1 – Part des enfants et adolescents ayant bénéficié d'une action d'éducation artistique et culturelle
 
 <!-- tableau id=p183-t251 pages=183 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6279,7 +6230,7 @@ Source des données :
 ### INDICATEUR mission 2.2 – Mesure de l'effort en faveur des territoires prioritaires ( % des crédits)
 
 <!-- tableau id=p183-t710 pages=183 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6339,7 +6290,7 @@ Universcience accueille, sur ses deux sites, une part très importante de jeune 
 ### INDICATEUR 3.1 – Évolution du nombre annuel de visiteurs physiques d'Universcience, opérateur de la culture scientifique et technique
 
 <!-- tableau id=p185-t189 pages=185 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6369,7 +6320,7 @@ La cible 2023, à ce jour indéterminée, résultera des indicateurs du prochain
 ### INDICATEUR 3.2 – Taux de satisfaction des visiteurs d'Universcience
 
 <!-- tableau id=p185-t628 pages=185 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6402,7 +6353,7 @@ Le ministère de la Culture encourage ses opérateurs à améliorer le taux de l
 ### INDICATEUR 4.1 – Part des ressources propres d'Universcience, opérateur de la culture scientifique et technique
 
 <!-- tableau id=p186-t462 pages=186 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6455,10 +6406,8 @@ La cible 2023, à ce jour indéterminée, résultera des indicateurs du prochain
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p188-t262 pages=188 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6469,10 +6418,8 @@ La cible 2023, à ce jour indéterminée, résultera des indicateurs du prochain
 | Total | 249 994 960 | 6 300 294 | 316 399 685 | 11 044 771 | 583 739 710 | 2 730 000 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p188-t452 pages=188 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6488,10 +6435,8 @@ La cible 2023, à ce jour indéterminée, résultera des indicateurs du prochain
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p189-t263 pages=189 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2020 | FdC et AdP prévus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6501,10 +6446,8 @@ La cible 2023, à ce jour indéterminée, résultera des indicateurs du prochain
 | Total | 143 125 550 | 5 797 169 | 280 207 627 | 9 396 581 | 438 526 927 | 5 900 000 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p189-t431 pages=189 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2020 | FdC et AdP prévus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6517,10 +6460,8 @@ La cible 2023, à ce jour indéterminée, résultera des indicateurs du prochain
 <!-- p. 190 -->
 <!-- entete-page: 190 Transmission des savoirs et démocratisation de la culture Programme n° 361 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p190-t226 pages=190 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6546,10 +6487,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p191-t286 pages=191 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6573,10 +6512,8 @@ Ce nouveau programme regroupe également le soutien à la langue française et a
 <!-- p. 192 -->
 <!-- entete-page: 192 Transmission des savoirs et démocratisation de la culture Programme n° 361 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
-### MODIFICATIONS DE MAQUETTE
-
 <!-- tableau id=p192-t136 pages=192 -->
-MODIFICATIONS DE MAQUETTE
+- **Titre** : MODIFICATIONS DE MAQUETTE
 
 | Impact des modifications de maquette sur les crédits LFI 2020 | Autorisations d'engagement | Crédits de paiement | Précisions sur l'évolution de maquette |
 | --- | --- | --- | --- |
@@ -6591,10 +6528,8 @@ MODIFICATIONS DE MAQUETTE
 | LFI 2020 en périmètre 2021 | \+987 632 180 | \+982 894 838 |  |
 <!-- /tableau -->
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p192-t399 pages=192 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6607,10 +6542,8 @@ TRANSFERTS EN CRÉDITS
 | Régularisation Sauvadet "oubliés" / 6 ETPT Sauvadet (ENSA, ENSART Limoges, ENSBA) | ► 224 |  |  |  | -132 234 | -132 234 | -132 234 | -132 234 |
 <!-- /tableau -->
 
-### TRANSFERTS EN ETPT
-
 <!-- tableau id=p192-t622 pages=192 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -6648,7 +6581,7 @@ Le solde des transferts sortants dans le programme concerne :
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p194-t273 pages=194 -->
-Génération CPER 2015-2020
+- **Titre** : Génération CPER 2015-2020
 
 | Action / Opérateur | Rappel du montant contractualisé | Consommation au 31/12/2020 › Autorisations d'engagement | Consommation au 31/12/2020 › Crédits de paiement | Prévision 2021 › Autorisations d'engagement | Prévision 2021 › Crédits de paiement | 2022 et après › CP sur engagements à couvrir |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6660,10 +6593,8 @@ Génération CPER 2015-2020
 
 Le périmètre de calcul retenu ici tient compte des évolutions de montants liées au clauses de revoyure des contrats de projets État-Région (CPER), et diffère en cela du périmètre de mesure retenu par le Commissariat général à l'égalité des territoires (CGET) qui porte uniquement sur les montants prévus au lancement des contrats.
 
-### Total des crédits de paiement pour ce programme
-
 <!-- tableau id=p194-t519 pages=194 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | CP demandés pour 2021 | CP sur engagements à couvrir après 2020 |
 | --- | --- |
@@ -6700,7 +6631,7 @@ Enfin, la nouvelle génération CPER 2021-2027 est au stade des négociations. L
 ### CONTRAT DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
 <!-- tableau id=p195-t376 pages=195 -->
-Contrat de convergence et de transformation 2019-2022
+- **Titre** : Contrat de convergence et de transformation 2019-2022
 
 | Action / Opérateur | Rappel du montant contractualisé | Consommation au 31/12/2020 › Autorisations d'engagement | Consommation au 31/12/2020 › Crédits de paiement | Prévision 2021 › Autorisations d'engagement | Prévision 2021 › Crédits de paiement | 2022 et après › CP sur engagements à couvrir |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6725,20 +6656,16 @@ En 2021, plusieurs opérations au titre des contrats de convergence et de transf
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2020
-
 <!-- tableau id=p196-t234 pages=196 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2020
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 (RAP 2019) | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 y.c. travaux de fin de gestion postérieurs au RAP 2019 | AE (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | CP (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2020 |
 | --- | --- | --- | --- | --- |
 | 0 | 97 528 357 | 444 426 927 | 440 384 083 | 98 423 114 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p196-t350 pages=196 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2020 | CP 2021 › CP demandés sur AE antérieures à 2021 CP PLF CP FdC et AdP | CP 2022 › Estimation des CP 2022 sur AE antérieures à 2021 | CP 2023 › Estimation des CP 2023 sur AE antérieures à 2021 | CP au-delà de 2023 › Estimation des CP au-delà de 2023 sur AE antérieures à 2021 |
 | --- | --- | --- | --- | --- |
@@ -6766,10 +6693,8 @@ Les CP demandés au titre d’AE d’années antérieures concernent principalem
 
 ### ACTION 42,1 %
 
-### 01 – Soutien aux établissements d'enseignement supérieur et insertion professionnelle
-
 <!-- tableau id=p197-t242 pages=197 -->
-01 – Soutien aux établissements d'enseignement supérieur et insertion professionnelle
+- **Titre** : 01 – Soutien aux établissements d'enseignement supérieur et insertion professionnelle
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -6851,10 +6776,8 @@ Plusieurs mesures sont mises en œuvre :
 
 - la poursuite des efforts consentis pour l’amélioration de la santé étudiante.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p199-t460 pages=199 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7088,10 +7011,8 @@ En PLF 2021, la dotation du Conservatoire national supérieur de musique et de d
 
 ### ACTION 38,1 %
 
-### 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle
-
 <!-- tableau id=p208-t462 pages=208 -->
-02 – Soutien à la démocratisation et à l'éducation artistique et culturelle
+- **Titre** : 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -7122,10 +7043,8 @@ Dans ce cadre, une attention particulière est portée à l’objectif de géné
 
 - renforcer la cohésion sociale en développant les pratiques artistiques et culturelles de tous les habitants grâce à la déclinaison régionale des politiques interministérielles culture/justice, culture/santé et culture/handicap, mais également grâce à la mobilisation des fédérations d’éducation populaire et des associations de solidarité en contrat pluriannuel d’objectifs avec le ministère de la Culture.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p209-t330 pages=209 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7355,10 +7274,8 @@ Au-delà, cette mesure contribuera à améliorer l’attractivité touristique d
 
 ### ACTION 0,6 %
 
-### 03 – Langue française et langues de France
-
 <!-- tableau id=p216-t356 pages=216 -->
-03 – Langue française et langues de France
+- **Titre** : 03 – Langue française et langues de France
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -7391,10 +7308,8 @@ S’agissant du plurilinguisme, les actions mises en œuvre par la DGLFLF visent
 
 - observer les pratiques linguistiques : la politique linguistique doit pouvoir s’appuyer sur un ensemble de données scientifiques destinées à connaître la place et l’évolution des langues parlées en France. Les travaux de l’observatoire des pratiques linguistiques y contribuent, dans une perspective de diffusion du savoir et de dialogue avec les responsables institutionnels et les élus.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p217-t338 pages=217 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7448,10 +7363,8 @@ Enfin, le ministère de la Culture reconduira en 2021 l’appel à projets pilot
 
 ### ACTION 19,3 %
 
-### 04 – Recherche culturelle et culture scientifique et technique
-
 <!-- tableau id=p218-t494 pages=218 -->
-04 – Recherche culturelle et culture scientifique et technique
+- **Titre** : 04 – Recherche culturelle et culture scientifique et technique
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -7524,10 +7437,8 @@ L'établissement public du Palais de la Découverte et de la Cité des sciences 
 
 - concourir à la recherche scientifique et en diffuser les résultats dans les domaines de l’histoire des sciences et des techniques, de la muséologie, des rapports entre science et société et entre science et art.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p221-t302 pages=221 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7596,10 +7507,8 @@ Les crédits de fonctionnement gérés par le secrétariat général (0,79 M€
 
 - de donner de la visibilité à l’action du ministère en matière de recherche. À cette fin, le ministère participera à la Fête de la Science et à la Nuit européenne des chercheurs et valorisera les projets au travers de publications. Le prix de thèse Valois » récompensera, comme chaque année depuis 2018, des jeunes chercheuses et chercheurs pour leurs travaux de recherche culturelle.
 
-### Subventions pour charges de service public : 102,4 M€ en AE et en CP
-
 <!-- tableau id=p223-t304 pages=223 -->
-Subventions pour charges de service public : 102,4 M€ en AE et en CP
+- **Titre** : Subventions pour charges de service public : 102,4 M€ en AE et en CP
 
 | En € | AE | CP |
 | --- | --- | --- |
@@ -7643,7 +7552,7 @@ DEPENSES D’INTERVENTION
 Les dépenses d’intervention s’élèvent à 4,72 M€ en AE et en CP.
 
 <!-- tableau id=p224-t333 pages=224 -->
-Elles se décomposent en trois domaines : la recherche en faveur des patrimoines, la recherche en faveur de la création artistique et les recherches pluridisciplinaires.
+- **Titre** : Elles se décomposent en trois domaines : la recherche en faveur des patrimoines, la recherche en faveur de la création artistique et les recherches pluridisciplinaires.
 
 | en € | AE | CP |
 | --- | --- | --- |
@@ -7705,10 +7614,9 @@ La dotation en fonds propres comprend des crédits d’équipement courant desti
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
-<!-- tableau id=p226-t240 pages=226-228 unite="(en milliers d'euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+<!-- tableau id=p226-t240 pages=226-228 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Opérateur ou Subvention | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -7803,10 +7711,8 @@ Les subventions pour charge de service public des opérateurs sont complétées 
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p228-t398 pages=228 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l'opérateur | LFI 2020 › ETPT rémunérés par d’autres programmes (1) | LFI 2020 › ETPT rémunérés par ce programme (1) | LFI 2020 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2020 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2020 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2020 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2021 › ETPT rémunérés par d’autres programmes (1) | PLF 2021 › ETPT rémunérés par ce programme (1) | PLF 2021 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2021 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2021 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2021 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7832,10 +7738,8 @@ EMPLOIS DES OPÉRATEURS
 <!-- p. 229 -->
 <!-- entete-page: PLF 2021 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 361 229 -->
 
-### PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
-
 <!-- tableau id=p229-t165 pages=229 -->
-PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
+- **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
 
 |  | ETPT |
 | --- | --- |
@@ -7862,10 +7766,9 @@ Le volet « Opérateurs » des projets annuels de performance évolue au PLF 202
 
 ### AFR - ACADÉMIE DE FRANCE À ROME
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p230-t341 pages=230 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p230-t341 pages=230 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -7895,7 +7798,9 @@ L’établissement bénéficie également d’une dotation en fonds propres du p
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p231-t167 pages=231 unite="(en ETPT)" -->
+<!-- tableau id=p231-t167 pages=231 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 47 | 47 |
@@ -7911,10 +7816,9 @@ En PLF 2021, le plafond des emplois rémunérés par l’Académie de France à 
 
 ### CENTRE NATIONAL DES ARTS DU CIRQUE
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p231-t497 pages=231 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p231-t497 pages=231 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -7932,7 +7836,9 @@ En PLF 2021, la subvention pour charges de service public (3 268 k€) et les 
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p232-t167 pages=232 unite="(en ETPT)" -->
+<!-- tableau id=p232-t167 pages=232 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 39 | 37 |
@@ -7948,10 +7854,9 @@ En PLF 2021, le plafond des emplois rémunérés par l’opérateur (37 ETPT) es
 
 ### CNSAD - CONSERVATOIRE NATIONAL SUPÉRIEUR D'ART DRAMATIQUE
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p232-t497 pages=232 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p232-t497 pages=232 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -7969,7 +7874,9 @@ En PLF 2021, la subvention pour charges de service public (3 837 k€) et les 
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p233-t167 pages=233 unite="(en ETPT)" -->
+<!-- tableau id=p233-t167 pages=233 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 42 | 41 |
@@ -8017,10 +7924,9 @@ S’agissant des études chorégraphiques, conformément à la lettre de mission
 
 L’établissement poursuit également le développement de partenariats et de rapprochement avec le Conservatoire National Supérieur de Musique et de Danse de Paris.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p234-t446 pages=234 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p234-t446 pages=234 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -8040,7 +7946,9 @@ La dotation en fonds propres est reconduite à hauteur de 735 k€.
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p235-t167 pages=235 unite="(en ETPT)" -->
+<!-- tableau id=p235-t167 pages=235 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 207 | 206 |
@@ -8081,10 +7989,9 @@ L’année 2021 verra la mise en œuvre effective du projet de la nouvelle direc
 <!-- p. 236 -->
 <!-- entete-page: 236 Transmission des savoirs et démocratisation de la culture Programme n° 361 OPÉRATEURS PLF 2021 -->
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p236-t216 pages=236 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p236-t216 pages=236 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -8105,7 +8012,9 @@ La dotation en fonds propres est revalorisée à hauteur de 0,5 M€. En effet,
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p236-t567 pages=236 unite="(en ETPT)" -->
+<!-- tableau id=p236-t567 pages=236 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 355 | 358 |
@@ -8130,10 +8039,9 @@ Le plafond des emplois rémunérés par l’État (93 ETPT) est en reconduction 
 
 ### ECOLE DU LOUVRE
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p237-t225 pages=237 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p237-t225 pages=237 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -8148,7 +8056,9 @@ En PLF 2021, la subvention pour charges de service public et la dotation en fond
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p237-t474 pages=237 unite="(en ETPT)" -->
+<!-- tableau id=p237-t474 pages=237 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 33 | 36 |
@@ -8224,10 +8134,9 @@ S’agissant de la politique immobilière, les trois principaux projets en cours
 
 La restructuration de l’ENSA Paris-Malaquais se poursuivra en 2021, la démolition du bâtiment Lenoir entraînant le redéploiement des activités de l’école.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p239-t604 pages=239-240 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p239-t604 pages=239-240 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -8265,7 +8174,9 @@ La subvention pour charges de service public versée auparavant par le programme
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p240-t493 pages=240 unite="(en ETPT)" -->
+<!-- tableau id=p240-t493 pages=240 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 929 | 877 |
@@ -8299,10 +8210,9 @@ Au regard des résultats de la session 2020 du plan de titularisation des enseig
 
 ### ECOLES D'ART EN RÉGION
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p241-t318 pages=241 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p241-t318 pages=241 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -8323,7 +8233,9 @@ La dotation en fonds propres relative aux investissements (2 990 k€) est en 
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p241-t642 pages=241 unite="(en ETPT)" -->
+<!-- tableau id=p241-t642 pages=241 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 95 | 93 |
@@ -8347,10 +8259,9 @@ Le nombre d’emplois rémunérés par l’État (274 ETPT) est par conséquent 
 
 ### ENSAD - ECOLE NATIONALE SUPÉRIEURE DES ARTS DÉCORATIFS
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p242-t315 pages=242 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p242-t315 pages=242 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -8365,7 +8276,9 @@ En PLF 2021, la subvention pour charges de service public (11 259 k€) et les
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p242-t563 pages=242 unite="(en ETPT)" -->
+<!-- tableau id=p242-t563 pages=242 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 152 | 152 |
@@ -8407,10 +8320,9 @@ L’arrivée de Jean de Loisy à la direction de l’école a permis de retrouve
 
 - Création d’une formation « Artistes & Métiers de l’exposition » qui réunit 11 étudiants en 3ème et 4ème année pour les former à la régie, à la scénographie, à la médiation et à tous les métiers relatifs à la présentation et à la diffusion de l’art.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p243-t623 pages=243 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p243-t623 pages=243 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -8434,7 +8346,9 @@ La dotation en fonds propres relative aux investissements (392 k€) est en rec
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p244-t252 pages=244 unite="(en ETPT)" -->
+<!-- tableau id=p244-t252 pages=244 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 113 | 110 |
@@ -8459,10 +8373,9 @@ Le plafond des emplois rémunérés par l’État (99 ETPT) augmente en conséqu
 
 ### ENSCI - ECOLE NATIONALE SUPÉRIEURE DE CRÉATION INDUSTRIELLE
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p244-t613 pages=244 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p244-t613 pages=244 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -8484,7 +8397,9 @@ En PLF 2021, la subvention pour charges de service public (4 024 k€) et les 
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p245-t226 pages=245 unite="(en ETPT)" -->
+<!-- tableau id=p245-t226 pages=245 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 71 | 68 |
@@ -8500,10 +8415,9 @@ En PLF 2021, le plafond des emplois rémunérés par l’opérateur (68 ETPT) es
 
 ### ENSMIS - ECOLE NATIONALE SUPÉRIEURE DES MÉTIERS DE L'IMAGE ET DU SON
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p245-t557 pages=245 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p245-t557 pages=245 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -8523,7 +8437,9 @@ Ses subventions de fonctionnement et d’investissement sont versées par le Cen
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p246-t167 pages=246 unite="(en ETPT)" -->
+<!-- tableau id=p246-t167 pages=246 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 62 | 62 |
@@ -8539,10 +8455,9 @@ En PLF 2021, le plafond des emplois rémunérés par l’opérateur (62 ETPT) es
 
 ### INP - INSTITUT NATIONAL DU PATRIMOINE
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p246-t497 pages=246 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p246-t497 pages=246 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -8564,7 +8479,9 @@ En PLF 2021, la subvention pour charges de service public et la dotation en fond
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p247-t167 pages=247 unite="(en ETPT)" -->
+<!-- tableau id=p247-t167 pages=247 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 47 | 47 |
@@ -8616,10 +8533,9 @@ Pour autant, l’établissement continuera de déployer une programmation ambiti
 
 L’année 2021 verra par ailleurs la poursuite du projet de rénovation du Palais de la découverte, qui fermera ses portes au public à compter de la fin du mois de novembre 2020 dans la perspective du démarrage des travaux du nouveau Grand Palais. Le Palais poursuivra sa mission avec l’exposition itinérante inédite Esprit critique, sa structure éphémère Les Étincelles et un programme spécifique, Le Palais sur la toile.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p248-t588 pages=248 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p248-t588 pages=248 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -8643,7 +8559,9 @@ En effet, dans l’attente d’un retour de la fréquentation touristique intern
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p249-t264 pages=249 unite="(en ETPT)" -->
+<!-- tableau id=p249-t264 pages=249 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 1 035 | 1 034 |
@@ -8816,7 +8734,7 @@ L'atteinte de l'objectif est actuellement mesurée par six indicateurs soit 67 
 ### INDICATEUR 1.1 – Coût des fonctions soutien par ETP (hors charges immobilières)
 
 <!-- tableau id=p257-t416 pages=257 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8840,7 +8758,7 @@ Les prévisions actualisées 2020 et PAP 2021 ainsi que la cible sont portées �
 1.2 – Ratio d'efficience de la gestion des ressources humaines (du point de vue du contribuable)
 
 <!-- tableau id=p257-t736 pages=257 -->
-* "Efficience de la gestion des ressources humaines"
+- **Titre** : * "Efficience de la gestion des ressources humaines"
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8874,7 +8792,7 @@ L’indicateur, stable sur la période 2019-2022, doit être lu à l’aune de l
 1.3 – Ratio d'efficience bureautique (du point de vue du contribuable)
 
 <!-- tableau id=p258-t453 pages=258 -->
-* "Ratio d'efficience bureautique"
+- **Titre** : * "Ratio d'efficience bureautique"
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8914,7 +8832,7 @@ Il convient par ailleurs de relever que le nombre de postes de travail recensés
 1.4 – Efficience de la gestion immobilière (du point de vue du contribuable)
 
 <!-- tableau id=p259-t329 pages=259 -->
-* "Efficience de la gestion immobilière"
+- **Titre** : * "Efficience de la gestion immobilière"
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8951,7 +8869,7 @@ La trajectoire des emplois de l’administration centrale pour les annuités 202
 1.5 – Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987 (du point de vue du citoyen)
 
 <!-- tableau id=p260-t175 pages=260 -->
-* "Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987"
+- **Titre** : * "Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987"
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8975,7 +8893,7 @@ Les prévisions à la baisse du taux cible prend en compte la modification à ve
 1.6 – Indicateur transversal d'efficience de la fonction achats (du point de vue du contribuable)
 
 <!-- tableau id=p260-t493 pages=260 -->
-* "Efficience de la fonction achat"
+- **Titre** : * "Efficience de la fonction achat"
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9016,10 +8934,8 @@ La DAE n'ayant pas communiqué à ce jour les objectifs pour les économies lié
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p262-t262 pages=262 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9028,10 +8944,8 @@ La DAE n'ayant pas communiqué à ce jour les objectifs pour les économies lié
 | Total | 665 213 470 | 72 962 009 | 10 605 843 | 7 385 969 | 756 167 291 | 360 000 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p262-t389 pages=262 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9045,10 +8959,8 @@ La DAE n'ayant pas communiqué à ce jour les objectifs pour les économies lié
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p263-t263 pages=263 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2020 | FdC et AdP prévus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9057,10 +8969,8 @@ La DAE n'ayant pas communiqué à ce jour les objectifs pour les économies lié
 | Total | 661 067 751 | 53 528 073 | 9 305 843 | 7 385 969 | 731 287 636 | 395 000 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p263-t390 pages=263 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2020 | FdC et AdP prévus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9072,10 +8982,8 @@ La DAE n'ayant pas communiqué à ce jour les objectifs pour les économies lié
 <!-- p. 264 -->
 <!-- entete-page: 264 Soutien aux politiques du ministère de la culture Programme n° 224 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p264-t226 pages=264 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2020 | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Ouverts en LFI pour 2020 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9101,10 +9009,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p265-t286 pages=265 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9126,10 +9032,8 @@ Le programme 224 est désormais nommé « Soutien aux politiques du ministère d
 <!-- p. 266 -->
 <!-- entete-page: 266 Soutien aux politiques du ministère de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
-### MODIFICATIONS DE MAQUETTE
-
 <!-- tableau id=p266-t136 pages=266 -->
-MODIFICATIONS DE MAQUETTE
+- **Titre** : MODIFICATIONS DE MAQUETTE
 
 | Impact des modifications de maquette sur les crédits LFI 2020 | Autorisations d'engagement | Crédits de paiement | Précisions sur l'évolution de maquette |
 | --- | --- | --- | --- |
@@ -9142,10 +9046,8 @@ MODIFICATIONS DE MAQUETTE
 | LFI 2020 en périmètre 2021 | \+731 287 636 | \+725 318 343 |  |
 <!-- /tableau -->
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p266-t356 pages=266 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9170,10 +9072,8 @@ TRANSFERTS EN CRÉDITS
 <!-- p. 267 -->
 <!-- entete-page: PLF 2021 Soutien aux politiques du ministère de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 267 -->
 
-### TRANSFERTS EN ETPT
-
 <!-- tableau id=p267-t136 pages=267 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -9231,10 +9131,9 @@ Le solde des transferts sortant dans le programme s’établit à -4 296 038 
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p268-t640 pages=268 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p268-t640 pages=268 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2020 (1) | Effet des mesures de périmètre pour 2021 (2) | Effet des mesures de transfert pour 2021 (3) | Effet des corrections techniques pour 2021 (4) | Impact des schémas d’emplois pour 2021 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2020 sur 2021 | dont impact des schémas d'emplois 2021 sur 2021 | Plafond demandé pour 2021 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9288,10 +9187,9 @@ Les transferts entrants représentent 7 ETPT et tiennent tous de titularisation
 
 Par ailleurs, le chantier de responsabilisation des établissements publics, et plus spécifiquement le transfert des effectifs des opérateurs relevant du titre 2 du programme 224 vers le titre 3 des différents programmes concernés se poursuivra en 2021, notamment avec l'Institut national du Patrimoine (INP) et le Centre national du Livre (CNL). Les transferts seront réalisés en gestion, puis consolidés au PLF 2022.
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p269-t671 pages=269 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p269-t671 pages=269 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9329,10 +9227,9 @@ Le ministère de la culture prévoit une réalisation moyenne des entrées au mo
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p270-t544 pages=270 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p270-t544 pages=270 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2020 | PLF 2021 | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques |
 | --- | --- | --- | --- | --- | --- |
@@ -9366,10 +9263,8 @@ La répartition suivante tient compte de ce travail de fiabilisation, conformém
 | Total | 9593 | -25 | -27 | 0 | 9541 |
 <!-- /tableau -->
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p271-t368 pages=271 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l'action ou de la sous-action | ETPT |
 | --- | --- |
@@ -9388,10 +9283,8 @@ Les apprentis représentent ainsi 1,2 % des effectifs en ETPT.
 
 Les indicateurs de gestion des ressources humaines étant une composante du lot performance, le détail des mesures est précisé dans la rubrique « Objectifs et indicateurs de performance », objectif 3 indicateur 3.2 « Ratio d'efficience de la gestion des ressources humaines ».
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p271-t665 pages=271-272 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2020 | PLF 2021 |
 | --- | --- | --- |
@@ -9415,10 +9308,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 Le taux de cotisation employeur au titre des pensions de retraite des personnels civils est fixé pour 2020 à 74,60  %, dont 0,32 % au titre du financement des allocations temporaires d'invalidité. Le montant prévisionnel de l’allocation d’aide au retour à l’emploi (ARE) est de 1,3 M€ pour 300 bénéficiaires.
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p272-t310 pages=272 unite="(en millions d'euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p272-t310 pages=272 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors | CAS Pensions |
 | --- | --- |
@@ -9474,10 +9366,8 @@ Pour 2021, le taux de glissement vieillesse technicité (GVT) positif est évalu
 
 Le GVT solde s’établit à 5 424 830 €, après prise en compte d’une économie de 2 522 886 € liée au GVT négatif ou « effet de noria ».
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p273-t374 pages=273 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9489,10 +9379,8 @@ COÛTS ENTRÉE-SORTIE
 
 Les coûts moyens d'entrée et de sortie indiqués ci-dessus correspondent aux coûts réalisés en 2019 dans chacune des catégories d'emplois.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p273-t562 pages=273 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2021 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9516,10 +9404,8 @@ Le financement des mesures catégorielles en faveur des agents du ministère de 
 
 - Une partie des crédits du plan de rattrapage indemnitaire est transférée aux établissements publics rémunérant des fonctionnaires sur leur budget propre (EPML, BNF, EPMOO, EPV, CMN, CNSMDL), en fonction du besoin nécessaire à la déclinaison des mesures indemnitaires sur leurs effectifs et de leur capacité d'autofinancement.
 
-### ACTION SOCIALE - HORS TITRE 2
-
 <!-- tableau id=p274-t360 pages=274 -->
-ACTION SOCIALE - HORS TITRE 2
+- **Titre** : ACTION SOCIALE - HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -9578,7 +9464,7 @@ Les achats de prestations hors T2 destinés à compléter l’infrastructure ont
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p276-t152 pages=276 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2018 et années précédentes › AE | 2018 et années précédentes › CP | 2019 Exécution › AE | 2019 Exécution › CP | 2020 Prévision › AE | 2020 Prévision › CP | 2021 Prévision › AE | 2021 Prévision › CP | 2022 et années suivantes › AE | 2022 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9588,7 +9474,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p276-t286 pages=276 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -9603,10 +9489,8 @@ Des gains sont attendus sur ce projet à partir de 2021. L’évaluation des gai
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2020
-
 <!-- tableau id=p277-t188 pages=277 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2020
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2020
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 (RAP 2019) |  | Engagements sur années antérieures non couverts par des paiements au 31/12/2019 y.c. travaux de fin de gestion postérieurs au RAP 2019 | AE (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | CP (LFI + LFRs) 2020 + reports 2019 vers 2020 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -9636,10 +9520,8 @@ Ce chiffre est conforme à la poursuite de l’amélioration et de l’harmonisa
 
 ### ACTION 1,0 %
 
-### 06 – Action culturelle internationale
-
 <!-- tableau id=p278-t242 pages=278 -->
-06 – Action culturelle internationale
+- **Titre** : 06 – Action culturelle internationale
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -9662,10 +9544,8 @@ L’action européenne et internationale du ministère de la Culture comprend qu
 
 Enfin, l’action internationale du ministère de la Culture ne se limite pas aux actions financées sur les crédits budgétaires du programme 224, compte tenu notamment des initiatives internationales et de coopération engagées par les établissements publics placés sous sa tutelle ou par les autres institutions (labels et réseaux de la création artistique par exemple) auxquels le ministère apporte son soutien.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p279-t400 pages=279 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9726,10 +9606,8 @@ Cette politique permet de nouer des liens durables avec les artistes et professi
 
 ### ACTION 99,0 %
 
-### 07 – Fonctions de soutien du ministère
-
 <!-- tableau id=p281-t460 pages=281 -->
-07 – Fonctions de soutien du ministère
+- **Titre** : 07 – Fonctions de soutien du ministère
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -9750,10 +9628,8 @@ Par ailleurs, les crédits de l’action 7 du programme 224 sont réajustés en 
 <!-- p. 282 -->
 <!-- entete-page: 282 Soutien aux politiques du ministère de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p282-t150 pages=282 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9956,10 +9832,9 @@ Ces dépenses d’investissement correspondent aux travaux de rénovation et de 
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
-<!-- tableau id=p288-t240 pages=288 unite="(en milliers d'euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+<!-- tableau id=p288-t240 pages=288 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Opérateur ou Subvention | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -9973,10 +9848,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p288-t494 pages=288 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l'opérateur | LFI 2020 › ETPT rémunérés par d’autres programmes (1) | LFI 2020 › ETPT rémunérés par ce programme (1) | LFI 2020 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2020 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2020 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2020 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2021 › ETPT rémunérés par d’autres programmes (1) | PLF 2021 › ETPT rémunérés par ce programme (1) | PLF 2021 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2021 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2021 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2021 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9989,10 +9862,8 @@ EMPLOIS DES OPÉRATEURS
 <!-- p. 289 -->
 <!-- entete-page: PLF 2021 Soutien aux politiques du ministère de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 289 -->
 
-### PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
-
 <!-- tableau id=p289-t140 pages=289 -->
-PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
+- **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
 
 |  | ETPT |
 | --- | --- |
@@ -10080,10 +9951,9 @@ Les opérations de rénovation du Théâtre du Tarmac, le Pont du Martrou, l’I
 <!-- p. 292 -->
 <!-- entete-page: 292 Soutien aux politiques du ministère de la culture Programme n° 224 OPÉRATEURS PLF 2021 -->
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p292-t150 pages=292 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p292-t150 pages=292 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -10102,7 +9972,9 @@ En PLF 2021, la subvention pour charges de service public est en reconduction pa
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p292-t451 pages=292 unite="(en ETPT)" -->
+<!-- tableau id=p292-t451 pages=292 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2020 (1) | PLF 2021 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 129 | 129 |

@@ -190,10 +190,8 @@ P.137 P.371 P.124 P.157 P.304 Total mission
 
 Source : Cour des comptes, d’après Chorus
 
-###### Tableau n° 1 : poids des programmes au sein de la mission Solidarité
-
 <!-- tableau id=p010-t392 pages=10 -->
-Tableau n° 1 : poids des programmes au sein de la mission Solidarité
+- **Titre** : Tableau n° 1 : poids des programmes au sein de la mission Solidarité
 
 | CP (en M€) | LFI 2022 | Part (%) des CP LFI | Exécution 2022 | Part (%) des CP exécutés |
 | --- | --- | --- | --- | --- |
@@ -203,9 +201,9 @@ Tableau n° 1 : poids des programmes au sein de la mission Solidarité
 | Programme 304 | 13 144,33 | 47,6% | 15 069,83 | 49,9 % |
 | Programme 371 | 0,00 | 0,0% | 429,89 | 1,4 % |
 | Total mission | 27 646,44 | 100,0% | 30 210,05 | 100,0 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après LFI et Chorus
+- **Source** : Cour des comptes d’après LFI et Chorus
+<!-- /tableau -->
 
 Les dépenses fiscales rattachées à la mission sont évaluées à 11,5 Md€ en 20222, soit 38 % du montant des CP exécutés en 2022.
 
@@ -344,10 +342,8 @@ Depuis 2019, les programmes 157 et 304 bénéficient d’un taux réduit de 0,5 
 
 Outre ces réserves initiales, le programme 304 a été affecté par des surgels (pour plus de 80 M€) et annulations (38,6 M€) des crédits mis en réserve, avant une levée totale de la réserve de précaution en fin de gestion (107,6 M€). Lui aussi affecté par une annulation de crédits mis en réserve de 38,9 M€, le programme 157 a ensuite également bénéficié de la levée totale du reliquat de sa réserve en fin de gestion (27,2 M€). Concernant le programme 124, il a fait l’objet d’un surgel de 3,8 M€ en début de gestion dont un dégel a été obtenu en fin d’année. Ces crédits ont financé les impasses au titre des dépenses des IFSI mais également des dépenses encore liées à la crise sanitaire, à des contentieux (dont le montant cumulé supporté par le programme atteint 9,9 M€ en 2022), à des dépenses de communication et à des surcoûts en ARS (liés notamment aux emplois consacrés à l’inspection et au contrôle des EHPAD). Le programme 371 (indemnité inflation) n’a fait l’objet d’aucune mise en réserve.
 
-###### Tableau n° 2 : mise en réserve et utilisation des crédits de la mission (CP, en M€)
-
 <!-- tableau id=p018-t366 pages=18 -->
-Tableau n° 2 :  mise en réserve et utilisation des crédits de la mission (CP, en M€)
+- **Titre** : Tableau n° 2 :  mise en réserve et utilisation des crédits de la mission (CP, en M€)
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -363,9 +359,9 @@ Tableau n° 2 :  mise en réserve et utilisation des crédits de la mission (CP,
 | › Dégels en gestion | 150,3 | 13,39 | 2,0 | 27,2 | 107,6 |
 | › Annulations | 80,6 | 3,00 | 0 | 38,9 | 38,7 |
 | › Réserve en fin de gestion | 0 | 0 | 0 | 0 | 0 |
-<!-- /tableau -->
 
-Source : DGCS / DFAS
+- **Source** : DGCS / DFAS
+<!-- /tableau -->
 
 #### B - D’importantes ouvertures de crédits en gestion
 
@@ -559,10 +555,8 @@ Après cinq années présentant un schéma d’emplois négatif en exécution, l
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-###### Tableau n° 3 : Le schéma d’emplois 2017-2022
-
 <!-- tableau id=p024-t168 pages=24 -->
-Tableau n° 3 : Le schéma d’emplois 2017-2022
+- **Titre** : Tableau n° 3 : Le schéma d’emplois 2017-2022
 
 | Exécution du Schéma d'emplois (ETP) | 2017 | 2018 | 2019 | 2020 | 2021 | LFI 2022 | Exécu tion 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -570,9 +564,9 @@ Tableau n° 3 : Le schéma d’emplois 2017-2022
 | dont sorties pour retraite | 395 | 390 | 367 | 323 | 237 | 260 | 212 |
 | Entrées | 1 094 | 980 | 952 | 980 | 792 | 913 | 1 009 |
 | Variation des ETP (entrées-sorties totales) | - 188 | - 274 | - 270 | - 264 | - 79 | 35 | 151 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 ###### 3 - Les dépenses de personnel
 
@@ -580,19 +574,17 @@ Les dépenses de personnel (titre II) au titre de l’année 2022 sont essentiel
 
 La dépense du titre II est exécutée à un niveau supérieur à la dotation initiale (385,2 M€, soit 17,4 M€ de plus que la LFI).
 
-###### Tableau n° 4 : Dépenses de personnel 2021 / 2022
-
 <!-- tableau id=p024-t493 pages=24 -->
-Tableau n° 4 : Dépenses de personnel 2021 / 2022
+- **Titre** : Tableau n° 4 : Dépenses de personnel 2021 / 2022
 
 | En M€ (AE=CP) | LFI 2021 | Exécution 2021 | LFI 2022 | Exécution 2022 |
 | --- | --- | --- | --- | --- |
 | Total Titre 2 | 388,9 | 398,5 | 385,2 | 402,6 |
 | dont crédits hors CAS Pensions | 285,7 | 302,5 | 290,3 | 311,2 |
 | dont crédits CAS Pensions | 103,1 | 96,0 | 94,8 | 91,4 |
-<!-- /tableau -->
 
-Source : DFAS et DGCS
+- **Source** : DFAS et DGCS
+<!-- /tableau -->
 
 Le taux d’exécution, supérieur aux crédits ouverts en LFI 2022, s’explique par la mise en œuvre de mesures non budgétées. Des ouvertures de crédits ont ainsi été réalisées en cours de gestion, par arrêtés de répartition, afin de financer les nouvelles mesures telles que la convergence indemnitaire des catégories A et B administratives, la hausse du point d’indice dans la fonction publique, la compensation des renforts recrutés dans le cadre de la crise sanitaire et pour l’accueil des déplacés ukrainiens, et l’allocation forfaitaire de télétravail.
 
@@ -607,10 +599,8 @@ Sur le fond, le contrôleur budgétaire et comptable ministériel ne partage pas
 
 Les dépenses de fonctionnement de la mission se sont élevées à 849,3 M€ en CP. Elles sont concentrées au sein du programme 124 (861,19 M€ en AE et 796,41 M€ en CP) qui assure notamment le versement de la subvention pour charges de service public aux ARS (582,87 M€).
 
-###### Tableau n° 5 : dépenses de fonctionnement du programme 124
-
 <!-- tableau id=p025-t434 pages=25 -->
-Tableau n° 5 : dépenses de fonctionnement du programme 124
+- **Titre** : Tableau n° 5 : dépenses de fonctionnement du programme 124
 
 | (en M€) | Exécution 2021 › AE | Exécution 2021 › CP | Exécution 2022 › AE | Exécution 2022 › CP | 2021 / 2022 › AE | 2021 / 2022 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -661,10 +651,8 @@ Comme chaque année, la quasi-totalité des crédits de la mission est consommé
 
 Concernant les charges à payer automatiques constatées au 31 décembre, il est constaté une stabilisation globale des charges à payer entre les clôtures des gestions 2021 et 2022, soit respectivement des montants de 13,7 M€ et 13,9 M€. Elles relèvent essentiellement du programme support de la mission et portent pour plus de la moitié sur les systèmes d’information.
 
-###### Tableau n° 6 : les charges à payer automatiques de la mission
-
 <!-- tableau id=p027-t329 pages=27 -->
-Tableau n° 6 : les charges à payer automatiques de la mission
+- **Titre** : Tableau n° 6 : les charges à payer automatiques de la mission
 
 | Programmes | Charges à payer automatiques au 31 décembre en € › 2021 | Charges à payer automatiques au 31 décembre en € › 2022 (provisoire) |
 | --- | --- | --- |
@@ -673,9 +661,9 @@ Tableau n° 6 : les charges à payer automatiques de la mission
 | 157 | 33 901 | 353 629 |
 | 304 | 4 056 904 | 3 659 366 |
 | Total | 18 204 925 | 18150 913 |
-<!-- /tableau -->
 
-Source : DFAS et DGCS
+- **Source** : DFAS et DGCS
+<!-- /tableau -->
 
 #### B - La soutenabilité budgétaire à moyen terme : des restes à payer concentrés sur le programme support
 
@@ -700,10 +688,8 @@ Le caractère qualifié de « prématuré » d’une tranche optionnelle du marc
 
 Sur les autres programmes, les restes à payer sont moindres en raison de la structure même des dépenses, constituées quasi-exclusivement de dépenses d’intervention.
 
-###### Tableau n° 7 : les restes à payer de la mission
-
 <!-- tableau id=p028-t497 pages=28 -->
-Tableau n° 7 : les restes à payer de la mission
+- **Titre** : Tableau n° 7 : les restes à payer de la mission
 
 | Programmes | Restes à payer au 31 décembre en € et en CP › 2021 | Restes à payer au 31 décembre en € et en CP › 2022 |
 | --- | --- | --- |
@@ -712,9 +698,9 @@ Tableau n° 7 : les restes à payer de la mission
 | 157 | 2 744 996 | 2 458 706 |
 | 304 | 11 040 191 | 45 274 924 |
 | Total | 148 521 153 | 539 293 293 |
-<!-- /tableau -->
 
-Source : DGCS
+- **Source** : DGCS
+<!-- /tableau -->
 
 <!-- p. 29 -->
 <!-- entete-page: 29 -->
@@ -832,10 +818,8 @@ En 2023, l’expérimentation est étendue à l’Ariège, pour un montant prév
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
 
-###### Tableau n° 8 : détail des dépenses de RSA de la LFI 2023 (M€)
-
 <!-- tableau id=p036-t120 pages=36 -->
-Tableau n° 8 : détail des dépenses de RSA de la LFI 2023 (M€)
+- **Titre** : Tableau n° 8 : détail des dépenses de RSA de la LFI 2023 (M€)
 
 |  |  |
 | --- | --- |
@@ -1036,17 +1020,15 @@ Commission rembourse à FAM 90 % du montant des dépenses réalisées, financée
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
 
-###### Tableau n° 9 : dépenses d’aide alimentaire LFI/Exécution
-
 <!-- tableau id=p044-t121 pages=44 -->
-Tableau n° 9 : dépenses d’aide alimentaire LFI/Exécution
+- **Titre** : Tableau n° 9 : dépenses d’aide alimentaire LFI/Exécution
 
 | Action 14 - Aide alimentaire Crédits nationaux Epiceries sociales Crédits FEAD dont : dont Part nationale achat de denrées et forfait dont assistance technique crédits nationaux (hors Fdc) dont Fonds de concours assistance technique FEAD 1-1-00294 Dépenses de fonctionnement - SCSP FAM Compensation des refus d'apurement Sous-total Aide alimentaire Enveloppe nationale Sous-total Aide alimentaire Enveloppe déconcentrée Total action 14 | LFI 2022 AE CP | LFI 2022 AE CP | Exécution 2022 AE CP 6 658 400,00 € 6 415 920,00 € 10 179 000,00 € 10 179 000,00 € 41 685 047,71 € 41 708 303,71 € 41 285 047,71 € 41 285 047,71 € 60 000,00 € 60 000,00 € 340 000,00 € 363 256,00 € 2 885 500,00 € 2 885 500,00 € 8 814 852,00 € 9 308 312,83 € 70 222 799,71 € 70 497 036,54 € 44 903 746,07 € 38 793 957,61 € 115 126 545,78 € 109 290 994,15 € |
 | --- | --- | --- | --- |
 |  | 4 787 281,00 € 9 111 950,00 € 12 252 659,00 € 12 000 000,00 € 252 659,00 € 0,00 € 2 900 000,00 € 8 919 496,00 € 37 971 386,00 € 18 715 756,00 € 56 687 142,00 € | 4 787 281,00 € 9 111 950,00 € 12 252 659,00 € 12 000 000,00 € 252 659,00 € 0,00 € 2 900 000,00 € 8 919 496,00 € 37 971 386,00 € 18 715 756,00 € 56 687 142,00 € |  |
-<!-- /tableau -->
 
-Source : DGCS
+- **Source** : DGCS
+<!-- /tableau -->
 
 Outre 1 M€ mobilisé immédiatement à destination des étudiants, les crédits ouverts en LFR de décembre devaient faire l’objet de délégations de crédits aux services déconcentrés pour conventionnement avec les structures locales d’aide alimentaire. Les délais impartis par la fin de gestion n’ont pas permis leur mise en œuvre, ce qui a généré une demande de report sur 2023 pour 39 M€.
 
@@ -1520,18 +1502,16 @@ Pour le financement de leurs dépenses de personnel et de fonctionnement, les AR
 
 Quasi-identique à son montant de 2021 (594,2 M€ en AE/CP)83, la subvention pour charge de service public s’élève à 593,1 M€ en AE/CP en LFI 2022 et représente 41,2 % des dépenses du programme.
 
-###### Tableau n° 10 : subvention pour charges de service public aux ARS
-
 <!-- tableau id=p066-t555 pages=66 -->
-Tableau n° 10 : subvention pour charges de service public aux ARS
+- **Titre** : Tableau n° 10 : subvention pour charges de service public aux ARS
 
 | En M€ | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI | 604,3 | 594,8 | 590 | 562,1 | 594,2 | 593,1 | 615,3 |
 | Exécution | 552,9 | 584,1 | 567 | 574,9 | 592,7 | 582,8 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 [^81]: 81 Les ARS disposent chacune de deux budgets : un budget principal qui vise à couvrir le fonctionnement courant de l’agence (dépenses de personnel, de fonctionnement et d’investissement) et un budget annexe qui vise à couvrir le fonds d’intervention régional (FIR) et le plan d’aide à l’investissement (PAI) piloté par la CNSA et qui permet de financer des projets d’investissement dans les établissements médico-sociaux pour personnes âgées et handicapées. 82 Selon une clé de répartition du budget principal des ARS : 80 % de subvention pour charge de service public et 20 % des crédits venant de l’assurance maladie. 83 On rappellera la hausse de 32 M€ (+ 5,7 %) entre 2020 (562,1 M€) et 2021.
 
@@ -1548,10 +1528,8 @@ Le montant de la subvention s’élèvera à 615,3 M€ en 2023, à un niveau su
 
 ###### 2 - Une augmentation du plafond d’emplois pour faire face à la crise sanitaire et au renforcement des missions d’inspection des EHPAD
 
-###### Tableau n° 11 : plafond et schéma d’emplois des ARS
-
 <!-- tableau id=p067-t496 pages=67-68 -->
-Tableau n° 11 : plafond et schéma d’emplois des ARS
+- **Titre** : Tableau n° 11 : plafond et schéma d’emplois des ARS
 
 | En ETPT | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -1773,10 +1751,8 @@ Source : LFI, DFAS, DGCS, infocentre Chorus. : Transferts prévisionnels de la m
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
 
-##### Annexe n° 3 : le suivi des recommandations formulées au titre de l’exécution budgétaire 2021
-
 <!-- tableau id=p078-t163 pages=78 -->
-Annexe n° 3 : le suivi des recommandations formulées au titre de l’exécution budgétaire 2021
+- **Titre** : Annexe n° 3 : le suivi des recommandations formulées au titre de l’exécution budgétaire 2021
 
 | Recommandation formulée au sein de la note d’exécution budgétaire 2021 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- |
@@ -1788,7 +1764,7 @@ Annexe n° 3 : le suivi des recommandations formulées au titre de l’exécutio
 ANNEXES
 
 <!-- tableau id=p079-t086 pages=79-80 -->
-79
+- **Titre** : 79
 
 |  | des modèles de prévision utilisés, des modalités de prise en compte des différents éléments ou évènements propres à chaque prestation ; la CNAF n’est pas en mesure de modifier son modèle de prévision de l’AAH pour y intégrer la distinction entre AAH-1 et AAH-2 ; une telle évolution nécessiterait de construire deux nouveaux modèles à tester de façon rétrospective. Les capacités en temps/homme de la CNAF ne leur permettent pas d’envisager à court ni même moyen terme un tel chantier. Les montants retenus pour la budgétisation en PLF 2022 des prestations tiennent compte des prévisions réalisées par la CNAF en mai 2021. | AAH-2 demeure problématique. La Cour s’est également interrogée sur la sincérité de la mesure d’économie de 80 M€ associée à la refonte du guide barème et l’harmonisation des pratiques médicales mises en avant par la DGCS. Dans ce contexte, la recommandation n’est pas reconduite en 2023. |  |
 | --- | --- | --- | --- |

@@ -34,7 +34,7 @@ errata: []
 <!-- p. 2 -->
 
 <!-- tableau id=p002-t173 pages=2 -->
-SOMMAIRE I
+- **Titre** : SOMMAIRE I
 
 |  | Pages | Réponses |
 | --- | --- | --- |
@@ -64,7 +64,7 @@ SOMMAIRE I
 <!-- p. 3 -->
 
 <!-- tableau id=p003-t173 pages=3 -->
-COUR DES COMPTES II
+- **Titre** : COUR DES COMPTES II
 
 |  | Pages | Réponses |
 | --- | --- | --- |
@@ -92,7 +92,7 @@ COUR DES COMPTES II
 <!-- p. 4 -->
 
 <!-- tableau id=p004-t173 pages=4 -->
-SOMMAIRE III
+- **Titre** : SOMMAIRE III
 
 |  | Pages | Réponses |
 | --- | --- | --- |
@@ -123,7 +123,7 @@ SOMMAIRE III
 <!-- p. 5 -->
 
 <!-- tableau id=p005-t173 pages=5 -->
-COUR DES COMPTES IV
+- **Titre** : COUR DES COMPTES IV
 
 |  | Pages | Réponses |
 | --- | --- | --- |
@@ -151,7 +151,7 @@ COUR DES COMPTES IV
 <!-- p. 6 -->
 
 <!-- tableau id=p006-t173 pages=6 -->
-SOMMAIRE V
+- **Titre** : SOMMAIRE V
 
 |  | Pages | Réponses |
 | --- | --- | --- |
@@ -183,7 +183,7 @@ SOMMAIRE V
 <!-- p. 7 -->
 
 <!-- tableau id=p007-t173 pages=7 -->
-COUR DES COMPTES VI
+- **Titre** : COUR DES COMPTES VI
 
 |  | Pages | Réponses |
 | --- | --- | --- |
@@ -338,7 +338,7 @@ LES COMPTES SOCIAUX EN 2007
 Tableau d’équilibre par branche du régime général
 
 <!-- tableau id=p016-t201 pages=16 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
@@ -347,16 +347,16 @@ En Md€
 | Famille | 54,6 | 54,4 | 0,2 |
 | Accidents du travail et maladies professionnelles | 10,1 | 10,6 | -0,5 |
 | Total (après neutralisation des transferts entre branches) | 290,0 | 299,5 | -9,5 |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale
+- **Source** : Direction de la sécurité sociale
+<!-- /tableau -->
 
 Tableau d’équilibre par branche des régimes obligatoires de base de
 
 sécurité sociale
 
 <!-- tableau id=p016-t333 pages=16 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
@@ -365,24 +365,24 @@ En Md€
 | Famille | 55,1 | 54,9 | 0,2 |
 | Accidents du travail et maladies professionnelles | 11,6 | 12,0 | -0,4 |
 | Total (après neutralisation des transferts entre branches) | 398,3 | 407,4 | -9,1 |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale
+- **Source** : Direction de la sécurité sociale
+<!-- /tableau -->
 
 Tableau d’équilibre des organismes concourant au financement des
 
 régimes de base
 
 <!-- tableau id=p016-t466 pages=16 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
 | Fonds de solidarité vieillesse | 14,4 | 14,3 | 0,1 |
 | FFIPSA | 14,3 | 16,5 | -2,2 |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale
+- **Source** : Direction de la sécurité sociale
+<!-- /tableau -->
 
 #### C – La construction des tableaux d’équilibre de 2007
 
@@ -563,7 +563,7 @@ ont été réévaluées à la hausse de près de moitié15, entre le PLFSS pour 
 Résultats du régime général
 
 <!-- tableau id=p024-t222 pages=24 -->
-En M€
+- **Titre** : En M€
 
 |  | Tableaux d’équilibre › Réalisés 2006 | Tableaux d’équilibre › Prévisions initiales (en LFSS 2007) | Tableaux d’équilibre › Prévisions rectifiées (en LFSS 2008) | Tableaux d’équilibre › Réalisés 2007 |
 | --- | --- | --- | --- | --- |
@@ -572,9 +572,9 @@ En M€
 | Famille | -891 | -729 | -499 | 156 |
 | Retraite | -1 854 | -3 504 | -4 584 | -4 572 |
 | Régime général | -8 740 | -8 046 | -11 652 | -9 500 |
-<!-- /tableau -->
 
-Source : Comptes combinés des branches (exécution), LFSS (prévisions)
+- **Source** : Comptes combinés des branches (exécution), LFSS (prévisions)
+<!-- /tableau -->
 
 Le déficit d’ensemble du régime s’établit à -9,5 Md€ en 2007, en hausse de 8,7 % par rapport à 2006. Il est plus dégradé que les prévisions initiales de la loi de financement pour 2007 (-8,0 Md€), mais en net retrait par rapport aux prévisions rectifiées présentées dans la LFSS pour 2008 (-11,7 Md€).
 
@@ -594,7 +594,7 @@ avec l’estimation du coût des exonérations annoncé à cette date, il s’es
 Décomposition des écarts entre prévisions et réalisations
 
 <!-- tableau id=p025-t220 pages=25 -->
-En M€
+- **Titre** : En M€
 
 |  | Maladie | AT-MP | Famille | Vieillesse | Régime général |
 | --- | --- | --- | --- | --- | --- |
@@ -614,9 +614,9 @@ En M€
 | Charges nettes de gestion courante | 91 | 10 | 38 | -15 | 124 |
 | Autres produits et charges | 252 | 100 | -24 | -221 | 107 |
 | Résultat 2007 réalisé | -4 629 | -455 | 156 | -4 572 | -9 500 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ###### 2 – Les résultats consolidés des régimes obligatoires de base et des fonds de financement
 
@@ -631,7 +631,7 @@ LES COMPTES SOCIAUX EN 2007
 Résultats des régimes obligatoires de base
 
 <!-- tableau id=p026-t190 pages=26 -->
-En M€
+- **Titre** : En M€
 
 |  | Tableaux d’équilibre › Réalisés 2006 | Tableaux d’équilibre › Prévisions initiales (en LFSS 2007) | Tableaux d’équilibre › Prévisions rectifiées (en LFSS 2008) | Tableaux d’équilibre › Réalisés 2007 |
 | --- | --- | --- | --- | --- |
@@ -652,7 +652,7 @@ En M€
 ###### 3 – Evolution des résultats depuis 2003
 
 <!-- tableau id=p026-t466 pages=26 -->
-Le déficit d’ensemble des régimes de sécurité sociale et des fonds est resté constamment supérieur à 10 Md€ depuis 2003, confirmant le caractère structurel de l’insuffisance des ressources.
+- **Titre** : Le déficit d’ensemble des régimes de sécurité sociale et des fonds est resté constamment supérieur à 10 Md€ depuis 2003, confirmant le caractère structurel de l’insuffisance des ressources.
 
 |  | 2003 | 2004 | 2005 | 2006 | 2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -735,7 +735,7 @@ a)  La branche maladie
 Données issues des tableaux d’équilibre
 
 <!-- tableau id=p030-t372 pages=30 -->
-En M€
+- **Titre** : En M€
 
 |  | Réalisations › Tableau d’équilibre 2006 (1) | Réalisations › Tableau d’équilibre 2007 (2) | Prévision 2007 rectifiée (3) | Variation 2006/2007 › en valeur (2-1) | Variation 2006/2007 › en % | Ecart réalisation/ prévision (2-3) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -767,9 +767,9 @@ En M€
 | Produits financiers | 10 | 10 | 0 | 0 | -2,1 | 10 |
 | Autres produits | 2 463 | 2 553 | 2 471 | 90 | 3,7 | 82 |
 | Résultat net | -5 936 | -4 629 | -6 203 | 1 307 | -22,0 | 1 573 |
-<!-- /tableau -->
 
-Source :  Cour des comptes, à partir des données de la DSS
+- **Source** : Cour des comptes, à partir des données de la DSS
+<!-- /tableau -->
 
 <!-- p. 31 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
@@ -785,16 +785,16 @@ b)  La branche AT-MP
 Données issues des tableaux d’équilibre
 
 <!-- tableau id=p031-t479 pages=31 -->
-En M€
+- **Titre** : En M€
 
 |  | Réalisations 2006 (1) | Prévision initiale (LFSS 2007) | Prévision rectifiée (LFSS 2008) (2) | Réalisations 2007 (3) | 2007/ 2006 (3/1) | Ecart entre réalisation et prévision rectifiée (3-2) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Produits nets | 9 796 | 10 251 | 9 992 | 10 175 | \+3,9% | 183 |
 | Charges nettes | 9 854 | 10 167 | 10 358 | 10 630 | \+7,9% | 272 |
 | Résultat | -59 | 84 | -366 | -455 | ns | -89 |
-<!-- /tableau -->
 
-Source : LFSS et DSS
+- **Source** : LFSS et DSS
+<!-- /tableau -->
 
 La forte dégradation du solde de la branche est imputable en quasi-totalité à des corrections demandées par la Cour dans le cadre de la certification des comptes 2006, comptabilisées en 2007. Celles-ci concernent la répartition des dépenses hospitalières avec la branche maladie (-0,2 Md€) et la dépréciation des créances de la branche envers le fonds de cessation anticipée d’activité des travailleurs de l’amiante (FCAATA), fonds non doté de la personnalité morale (-0,2 Md€) et sans perspective de retour à l’équilibre à moyen terme.
 
@@ -813,7 +813,7 @@ c)  La branche retraite
 Données issues des tableaux d’équilibre
 
 <!-- tableau id=p032-t394 pages=32 -->
-En M€
+- **Titre** : En M€
 
 |  | Réalisations › Tableau d’équilibre 2006 (1) | Réalisations › Tableau d’équilibre 2007 (2) | Prévision 2007 rectifiée (3) | Variation 2006/2007 › en valeur (2-1) | Variation 2006/2007 › en % | Ecart réalisation/ prévision (2-3) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -841,9 +841,9 @@ En M€
 | Produits financiers | 4 | 3 | 0 | -1 | -29,2 | 3 |
 | Autres produits | 199 | 174 | 120 | -25 | -12,7 | 53 |
 | Résultat net | -1 855 | -4 572 | -4 584 | -2 717 | 146,5 | 12 |
-<!-- /tableau -->
 
-Source : Cour des comptes, à partir des données de la DSS
+- **Source** : Cour des comptes, à partir des données de la DSS
+<!-- /tableau -->
 
 \28. Voir rapport de certification des comptes du régime général 2007, page 31.
 
@@ -871,7 +871,7 @@ d)  La branche famille
 Données issues des tableaux d’équilibre
 
 <!-- tableau id=p034-t232 pages=34 -->
-En M€
+- **Titre** : En M€
 
 |  | Réalisations › Tableau d’équilibre 2006 (1) | Réalisations › Tableau d’équilibre 2007 (2) | Prévision 2007 rectifiée (3) | Variation 2006/2007 › en valeur (2-1) | Variation 2006/2007 › en % | Ecart réalisation/ prévision (2-3) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -901,9 +901,9 @@ En M€
 | Produits financiers | 70 | 64 | 45 | -6 | -9,1 | 19 |
 | Autres produits | 568 | 296 | 295 | -273 | -48,0 | 0 |
 | Résultat net | -891 | 156 | -499 | 1 047 | -117,5 | 655 |
-<!-- /tableau -->
 
-Source : Cour des comptes, à partir des données de la DSS
+- **Source** : Cour des comptes, à partir des données de la DSS
+<!-- /tableau -->
 
 L’amélioration du résultat de la branche famille, devenu bénéficiaire, traduit le ralentissement de la croissance de ses charges de prestations, qui s’établit à +3,1 % après +4,5 % en 2006 et, de manière plus générale, la dynamique des produits (+4,0 %), qui croissent deux fois plus vite que les charges (+2,0 %).
 
@@ -917,7 +917,7 @@ Par ailleurs, l’évolution d’ensemble des prestations légales (+3,0 %) reco
 Evolution des prestations légales
 
 <!-- tableau id=p035-t316 pages=35 -->
-En M€
+- **Titre** : En M€
 
 |  | Réalisations › Tableau d’équilibre 2006 | Réalisations › Tableau d’équilibre 2007 | Prévision 2007 rectifiée | Variation 2006/2007 › en valeur | Variation 2006/2007 › en % | Ecart réalisation/ prévision |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -928,9 +928,9 @@ En M€
 | allocations de logement familial | 3 616 | 3 672 | 3 702 | 56 | 1,6 | -30 |
 | allocation en faveur des handicapés | 5 798 | 6 113 | 6 000 | 315 | 5,4 | 113 |
 | Frais de tutelle et autres | 297 | 301 | 314 | 4 | 1,4 | -13 |
-<!-- /tableau -->
 
-Source :  Tableaux de centralisation des données comptables (CNAF)
+- **Source** : Tableaux de centralisation des données comptables (CNAF)
+<!-- /tableau -->
 
 Les allocations en faveur de la famille progressent de 1,7% compte tenu d’une croissance modérée des allocations familiales (+1,5 % soit 0,2 Md€), légèrement plus faible que la revalorisation de la base mensuelle de calcul des allocations familiales au 1er janvier 2007 (+1,7 %) et d’une légère baisse de la natalité. L’allocation de parent isolé (API), prise en charge par l’Etat, reste stable à 1,1 Md€, malgré la baisse du nombre de bénéficiaires (-5,5 %) et la mise en place, au 1er janvier 2007, d’un dispositif de subsidiarité avec l’allocation de soutien familial.
 
@@ -986,7 +986,7 @@ LES COMPTES SOCIAUX EN 2007
 Comptes annuels du fonds de solidarité vieillesse
 
 <!-- tableau id=p038-t201 pages=38 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1000,9 +1000,9 @@ En Md€
 | Autres | 0,5 | 0,1 | 0,3 | 0,2 | 0,1 | 0,1 | 0,1 |
 | Charges | 12,1 | 12,4 | 13,4 | 14 | 14,7 | 14,8 | 14,3 |
 | Résultat | -0,1 | -1,4 | -0,9 | -0,6 | -2,0 | -1,3 | 0,2 |
-<!-- /tableau -->
 
-Source : FSV
+- **Source** : FSV
+<!-- /tableau -->
 
 Alors que la LFSS 2007 prévoyait, selon les hypothèses les plus conservatrices (scénario bas), un retour à l’équilibre du FSV en 2009, avec un résultat cumulé de -0,5 Md€ sur la période 2008-2010, les prévisions annexées à la LFSS 2008 traduisent une vision plus optimiste. Sur la période 2008-2010, les résultats cumulés atteindraient 2,4 Md€ et 5,6 Md€ jusqu’en 2012. Dans le scénario haut, les excédents cumulés 2008-2012 s’élèveraient à 7,2 Md€. Toutefois, l’ampleur de ces excédents suppose la poursuite à la fois de la décrue du chômage et d’une croissance forte de la CSG et du prélèvement social de 2 % sur les revenus du capital, dont l’évolution pourrait pâtir de la crise financière.
 
@@ -1046,7 +1046,7 @@ Les dettes envers les autres régimes ont diminué, mais uniquement grâce à la
 Décomposition des passifs de l’Etat envers le régime général41
 
 <!-- tableau id=p040-t287 pages=40 -->
-En M€
+- **Titre** : En M€
 
 | Situation au 31/12/2007 | Total RG | CNAF | ACOSS | CNAMTS | CNAVTS |
 | --- | --- | --- | --- | --- | --- |
@@ -1058,9 +1058,9 @@ En M€
 | Passifs nets en comptabilité au 31/12/2007 (F=D-E) | 4 605,3 | 1 781,9 | 2 432,0 | 255,3 | 136,1 |
 | (1) Dont dettes 2007 réglées en période complémentaire(G) | 740,3 | 543,3 | 197,0 |  |  |
 | Passifs nets après versements en période complémentaire (H=F-G) | 3 865,0 | 1 238,6 | 2 235,0 | 255,3 | 136,1 |
-<!-- /tableau -->
 
-Source :  Cour des comptes (à partir de la comptabilité de l’Etat)
+- **Source** : Cour des comptes (à partir de la comptabilité de l’Etat)
+<!-- /tableau -->
 
 Comme en 2006, les travaux effectués en vue de la certification des comptes de l’Etat et de ceux du régime général ont mis en évidence une divergence d’appréciation entre les organismes de sécurité sociale et l’Etat quant au caractère exigible ou non des dettes à la fin de 2007. Celle-ci n’a pas d’impact sur le montant total des passifs, mais uniquement sur leur présentation au bilan de l’Etat : les insuffisances de crédit de 2007 sont présentées en charges à payer alors qu’elles constituent des dettes compte tenu du caractère certain à la fois de leur échéance et de leur montant42.
 
@@ -1152,7 +1152,7 @@ depuis plusieurs années, ces plafonds ont été détournés de leur objet et re
 Plafonds des ressources non permanentes votés en LFSS
 
 <!-- tableau id=p045-t245 pages=45 -->
-En Md€
+- **Titre** : En Md€
 
 |  | LFSS 2004 | LFSS 2005 | LFSS 2006 | LFSS 2007 | LFSS 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -1164,9 +1164,9 @@ En Md€
 | Caisse nationale des industries électriques et gazières |  | 0,5 | 0,475 | 0,5 | 0,55 |
 | Caisse de retraite de la RATP |  |  | 0,05 | 0,05 | 0,05 |
 | Caisse de prévoyance et de retraite de la SNCF |  |  |  |  | 1,7 |
-<!-- /tableau -->
 
-Source :  LFSS
+- **Source** : LFSS
+<!-- /tableau -->
 
 Pour le régime général, dont la trésorerie est centralisée par l’ACOSS, ainsi que pour le régime des exploitants agricoles, dont le financement est assuré à travers le FFIPSA56, le mécanisme des plafonds d’avance est clairement utilisé pour couvrir non pas un besoin de trésorerie courant, mais un déficit provenant du décalage entre les dépenses et les recettes de sécurité sociale.
 
@@ -1187,7 +1187,7 @@ La dette de ces organismes peut ainsi être évaluée à 97,5 Md€, en progress
 Dette de la sécurité sociale (périmètre LFSS)
 
 <!-- tableau id=p046-t276 pages=46 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 31.12.06 | 31.12.07 |
 | --- | --- | --- |
@@ -1195,9 +1195,9 @@ En Md€
 | ACOSS (régime général) | 12,7 | 20,1 |
 | FFIPSA (régime des exploitants agricoles) | 3,1 | 4,7 |
 | Total | 91,2 | 97,5 |
-<!-- /tableau -->
 
-Source :  Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ###### 2 – Les composantes de la dette de la sécurité sociale
 
@@ -1217,7 +1217,7 @@ Au 31 décembre 2007, le montant de la dette reprise par la CADES s’élevait �
 Situation nette de la CADES au 31 décembre 2007
 
 <!-- tableau id=p047-t205 pages=47 -->
-En Md€
+- **Titre** : En Md€
 
 |  |  |
 | --- | --- |
@@ -1227,9 +1227,9 @@ En Md€
 | * Capital amorti estimé | 34,7 |
 | * Intérêts payés | 20,7 |
 | Situation nette | – 72,9 |
-<!-- /tableau -->
 
-Source :  CADES
+- **Source** : CADES
+<!-- /tableau -->
 
 b)  La dette de l’ACOSS et du FFIPSA
 
@@ -1325,7 +1325,7 @@ Si on ajoute aux charges financières de la CADES les intérêts payés par l’
 Charges d’intérêt
 
 <!-- tableau id=p049-t310 pages=49 -->
-En M€
+- **Titre** : En M€
 
 |  | 2006 | 2007 |
 | --- | --- | --- |
@@ -1333,9 +1333,9 @@ En M€
 | ACOSS | 271 | 648 |
 | FFIPSA | 86 | 186 |
 | Total | 3 018 | 3 935 |
-<!-- /tableau -->
 
-Source :  Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 #### B – Une restructuration inévitable
 
@@ -1372,7 +1372,7 @@ L’utilisation de facilités de trésorerie pour financer les déficits du rég
 Profil de la dette de la sécurité sociale (périmètre LFSS)
 
 <!-- tableau id=p050-t378 pages=50 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Court terme (< 1 an) | Moyen terme | Long terme (> 5 ans) | Total |
 | --- | --- | --- | --- | --- |
@@ -1479,7 +1479,7 @@ Une autre assiette que celle des revenus d’activité n’aurait pas donné des
 Part de différents agrégats dans le PIB (1983-2006)
 
 <!-- tableau id=p055-t201 pages=55 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 1983 | 1990 | 2000 | 2006 | Evolution 1983-2006* | Evolution 2000-2006* | Montant 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1676,7 +1676,7 @@ Entre 2000 et 2006, le taux de croissance moyen des exonérations générales s�
 Montant des mesures d’exonérations (régime général)
 
 <!-- tableau id=p060-t414 pages=60 -->
-En M€
+- **Titre** : En M€
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1687,9 +1687,9 @@ En M€
 |  | Total mesures compensées | 1 886 | 9 496 | 13 269 | 17 369 | 18 970 | 21 67 2 | 25 110 |
 | › Mesures non compensées | Total mesures non compensées | 1 313 | 2 024 | 2 390 | 2 167 | 2 073 | 2 353 | 2 692 |
 | Coût total des exonérations |  | 3 199 | 11 520 | 15 659 | 19 536 | 21 043 | 24 025 | 27 802 |
-<!-- /tableau -->
 
-Source : ACOSS
+- **Source** : ACOSS
+<!-- /tableau -->
 
 En 2007, le montant total de l’ensemble des dispositifs d’exonérations a atteint 27,8 Md€, dont 21,2 Md€ ont fait l’objet d’une compensation sous la forme d’une affectation d’impôts et taxes et 3,8 Md€ d’une dotation budgétaire. En 2008, leur coût attendu est estimé par le PLFSS à 32,3 Md€, y compris plus de 4 Md€ au titre des exonérations sur les heures supplémentaires prévues par la loi TEPA. Ce 69. Au-delà du plafond, les prélèvements destinés à la sécurité sociale sont quasiment proportionnels lorsqu’on y intègre les cotisations obligatoires dues aux institutions de retraite complémentaire. 70. Données établies en encaissement / décaissement (jusqu’en 1996).
 
@@ -1809,7 +1809,7 @@ L’ONDAM de 2007 a le même périmètre que celui de 2006, à une modification 
 ONDAM 2007 : bases, taux d’évolution et montants votés
 
 <!-- tableau id=p067-t201 pages=67 -->
-En Md€
+- **Titre** : En Md€
 
 | Sous-objectifs | Base | Taux d’évolution | Montants votés |
 | --- | --- | --- | --- |
@@ -1820,9 +1820,9 @@ En Md€
 | Contribution de l’assurance maladie aux dépenses en établissements et services pour personnes handicapées | 6,6 | \+ 5,6 % | 7,0 |
 | Dépenses relatives aux autres modes de prise en charge | 0,6 | \+ 7,6 % | 0,7 |
 | TOTAL ONDAM | 141,1 | \+ 2,6 % | 144,8 |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale
+- **Source** : Direction de la sécurité sociale
+<!-- /tableau -->
 
 a)  Les bases
 
@@ -1884,7 +1884,7 @@ L’OBJECTIF NATIONAL DE DEPENSES D’ASSURANCE MALADIE 65
 ONDAM 2007 – Réalisations
 
 <!-- tableau id=p070-t201 pages=70 -->
-En Md€
+- **Titre** : En Md€
 
 | Sous-objectifs | Réalisations | Écart par rapport à l’objectif | Taux d’évolution constatés |
 | --- | --- | --- | --- |
@@ -1895,9 +1895,9 @@ En Md€
 | sous-objectif personnes handicapées | 7,0 |  | \+5,0 % |
 | Dépenses relatives aux autres modes de prise en charge | 0,8 | 0,1 | \+3,6 % |
 | TOTAL ONDAM | 147,8 | 3,0 | \+4,2 % |
-<!-- /tableau -->
 
-Source :  Commission des comptes de la sécurité sociale de juin 2008
+- **Source** : Commission des comptes de la sécurité sociale de juin 2008
+<!-- /tableau -->
 
 Les dépenses d’assurance maladie relevant du périmètre de l’ONDAM se sont élevées à 147,8 Md€ en 2007, contre 141,8 Md€ en 2006, ce qui correspond à une augmentation de 4,2 % en valeur, contre 3,1 % en 2006. La progression des dépenses du champ de l’ONDAM, qui s’était ralentie chaque année de 2002 à 2006, est donc repartie à la hausse en 2007 et l’objectif fixé pour 2007 a été dépassé de 3 Md€, dérapage beaucoup plus important que ceux constatés depuis 2003.
 
@@ -1906,15 +1906,15 @@ Taux d’évolution annuel constaté des dépenses du champ de l’ONDAM
 et dépassement annuel de l’ONDAM par ces dépenses
 
 <!-- tableau id=p070-t475 pages=70 -->
-En Md€ courants
+- **Titre** : En Md€ courants
 
 |  | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Évolution des dépenses constatées | \+7,1 % | \+6,4 % | \+4,9 % | \+4,0 % | \+3,1 % | \+4,2 % |
 | Dépassement annuel de l’ONDAM | 3,9 | 0,6 | 0,5 | 0,2 | 1,2 | 3 |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale et INSEE. Le dépassement de l’ONDAM de 2007 est provisoire
+- **Source** : Direction de la sécurité sociale et INSEE. Le dépassement de l’ONDAM de 2007 est provisoire
+<!-- /tableau -->
 
 ###### 3 – L’incidence sur la détermination de l’ONDAM de 2008
 
@@ -1936,7 +1936,7 @@ Le dépassement de l’ONDAM est dû presque exclusivement à la progression de 
 en 2007 (métropole)
 
 <!-- tableau id=p071-t533 pages=71 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Montants en 2007 | Évolution par rapport aux dépenses constatées en 2006 |
 | --- | --- | --- |
@@ -1952,9 +1952,9 @@ En Md€
 | - dont remboursés à 100 % | 10,5 | \+ 6,2 % |
 | Dispositifs médicaux | 3,2 | \+ 11,3 % |
 | Total soins de ville | 55,1 | \+4,9 % |
-<!-- /tableau -->
 
-Source : Rapport de la CCSS de juin 2008
+- **Source** : Rapport de la CCSS de juin 2008
+<!-- /tableau -->
 
 <!-- p. 72 -->
 
@@ -2013,7 +2013,7 @@ Par ailleurs, comme la Cour l’a déjà relevé, l’accroissement du besoin de
 Répartition de l’ONDAM hospitalier de 2007
 
 <!-- tableau id=p075-t226 pages=75 -->
-En M€
+- **Titre** : En M€
 
 |  | Dépenses 2006 retenues en base 2007 | Taux d’évolution prévus pour 2007 | Objectifs 2007 |
 | --- | --- | --- | --- |
@@ -2028,9 +2028,9 @@ En M€
 | dont autres privés | 237 | 1,5 % | 241 |
 | dont FMESPP | 327 | 15,0 % | 376 |
 | Total ONDAM hospitalier | 63 506 | 3,5 % | 65 703 |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale
+- **Source** : Direction de la sécurité sociale
+<!-- /tableau -->
 
 La LFSS pour 2007 a fixé le taux de progression de l’ONDAM hospitalier à 3,5 %, comme en 2006, compte tenu d’une évolution tendancielle des dépenses hospitalières estimée à +4,2 % et d’un montant de 460 M€ d’économies à réaliser par les établissements de santé.
 
@@ -2070,7 +2070,7 @@ Le tableau qui suit résume la progression des dépenses entre les deux années 
 Les dépenses constatées en 2006 et 2007
 
 <!-- tableau id=p077-t243 pages=77 -->
-En M€
+- **Titre** : En M€
 
 |  | 2006 Comptes provisoires mars 2007 | 2006 Comptes définitifs mars 2008 | 2007 Comptes provisoires mars 2008 |
 | --- | --- | --- | --- |
@@ -2084,9 +2084,9 @@ En M€
 | Établissements privés | 10 964 | 10 901 | 11 105 |
 | FMESPP | 327 | 327 | 373 |
 | Total établissements de santé | 63 560 | 63 479 | 65 456 |
-<!-- /tableau -->
 
-Source : DSS
+- **Source** : DSS
+<!-- /tableau -->
 
 Le respect de l’ONDAM hospitalier semble résulter avant tout de deux évolutions contraires : pour les cliniques privées, la forte croissance de l’activité observée après le lancement de la réforme de la tarification à l’activité se modère (+1,87 % en 2007 contre +3,5 % en 2006), tandis que dans le cas des hôpitaux publics, la croissance constatée des dépenses de l’assurance maladie s’est accélérée (+3,3 % contre +2,2 % en 2006).
 
@@ -2101,7 +2101,7 @@ L’ONDAM médico-social est l’agrégat retraçant les financements de l’ass
 ###### 1 – L’évolution de l’ONDAM médico-social
 
 <!-- tableau id=p078-t328 pages=78 -->
-En Md€
+- **Titre** : En Md€
 
 |  | ONDAM MS voté | ONDAM MS réalisé | ONDAM total voté | ONDAM total réalisé | ONDAM MS/ ONDAM voté | ONDAM MS/ ONDAM réalisé |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2113,9 +2113,9 @@ En Md€
 | › 2005 | 10,90 | 10,80 | 134,90 | 135,10 | 8,1% | 8,0% |
 | › 2006 | 11,00 | 11,00 | 140,70 | 141,80 | 7,8% | 7,8% |
 | 2007 | 11,70 | 11,70 | 144,80 | 147,8 | 8,1% | 7,9% |
-<!-- /tableau -->
 
-Source :  Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Entre 2000 et 2007, les dépenses du champ de l’ONDAM médico-social ont augmenté de 64,6 %, alors que l’ensemble des dépenses sous ONDAM ont augmenté de 43,4 %. Dans ces conditions, l’ONDAM médico-social représente en 2007 près de 8 % des dépenses réalisées dans le champ de l’ONDAM contre près de 7 % initialement.
 
@@ -2170,16 +2170,16 @@ En 2007, l’impact financier des écarts au niveau de l’OGD entre les prévis
 Prévisions et réalisations pour 2007
 
 <!-- tableau id=p081-t400 pages=81 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Personnes handicapées › Prévu | Personnes handicapées › Réalisé | Personnes âgées › Prévu | Personnes âgées › Réalisé | Total › Prévu | Total › Réalisé |
 | --- | --- | --- | --- | --- | --- | --- |
 | OGD | 7,232 | 7,289 | 5,688 | 5,200 | 12,920 | 12,489 |
 | ONDAM médico-social | 6,996 | 6,996 | 4,795 | 4,795 | 11,791 | 11,791 |
 | Apport financier CNSA | 0,236 | 0,293 | 0,893 | 0,405 | 1,129 | 0,698 |
-<!-- /tableau -->
 
-Source : CNSA
+- **Source** : CNSA
+<!-- /tableau -->
 
 En 2007, la sous-consommation globale de 431 M€ correspondait à une sous consommation dans le secteur des personnes âgées de 487,7 M€ et à une surconsommation de 57 M€ dans le secteur des personnes handicapées95.
 
@@ -2237,7 +2237,7 @@ L’OBJECTIF NATIONAL DE DEPENSES D’ASSURANCE MALADIE 79
 Caractéristiques des principales sources utilisées
 
 <!-- tableau id=p084-t201 pages=84 -->
-En M€
+- **Titre** : En M€
 
 |  | France | Régimes | Date de comptabilisation | Dépenses remboursables ou remboursées | Montants 2007 | Croissance 2007/2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2265,7 +2265,7 @@ La comparaison de ces séries hétérogènes permet au demeurant de cerner quelq
 Afin de mieux cerner les éventuelles ruptures de tendance survenues au cours des trois derniers exercices, les TCAM ont été calculés sur trois périodes différentes.
 
 <!-- tableau id=p085-t268 pages=85 -->
-Le rythme et les composantes de la croissance en volume
+- **Titre** : Le rythme et les composantes de la croissance en volume
 
 | Quantité globale d’actes réalisés (en milliers) dont actes médicaux infirmiers (AMI)100 dont actes infirmiers de soins AIS | 2007 (2007/2006) › 426 964 (+5,8 %) 274 152 (+5,8 %) 152 812 (+5,7 %) | TCAM 2007/1995 › \+4,1 % +6,1% +1,5 % | TCAM 2007/2000 › \+5,2 % +7,8 % +1,6 % | TCAM 2007/2004 › \+5,1 % +5,7 % +4,1 % |
 | --- | --- | --- | --- | --- |
@@ -2670,15 +2670,15 @@ Comparaison entre économies attendues dans l’ONDAM et engagements
 de maîtrise médicalisée des partenaires conventionnels
 
 <!-- tableau id=p104-t253 pages=104 -->
-En M€
+- **Titre** : En M€
 
 |  | 2005 | 2006 | 2007 |
 | --- | --- | --- | --- |
 | Economies ONDAM | 1 200 | 890 | 688 |
 | Engagements conventionnels portant sur divers postes individualisés | 998 | 791 | 623 |
-<!-- /tableau -->
 
-Source : Tableau Cour, d’après données DSS et CNAMTS
+- **Source** : Tableau Cour, d’après données DSS et CNAMTS
+<!-- /tableau -->
 
 Cette surestimation tient pour partie à la volonté de la DSS de peser sur les engagements des partenaires conventionnels, définis postérieurement au vote des ONDAM pour 2005 et 2006. Pour 2007 cependant, les engagements de maîtrise médicalisée des professions médicales étaient connus lors de la construction de l’ONDAM, puisqu’ils avaient été pris dans l’avenant n° 12 du 3 mars 2006. Mais le montant des économies attendues n’y était pas chiffré, contrairement aux engagements pris par la CNAMTS dans le cadre de sa COG 2006-2009.
 
@@ -2724,7 +2724,7 @@ Evaluation des économies de maîtrise médicalisée pour 2005 sur les
 produits de santé
 
 <!-- tableau id=p106-t488 pages=106 -->
-EN M€
+- **Titre** : EN M€
 
 |  | Tendances sous jacente › CNAMTS | Tendances sous jacente › DSS | Objectifs d’inflexion de la tendance | Taux d’évolution réalisés › CNAMTS | Taux d’évolution réalisés › DSS | Objectifs conventionnels d’économie | Montants d’économie réalisés › CNAMTS | Montants d’économie réalisés › DSS |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2732,9 +2732,9 @@ EN M€
 | Statines | 11 % | 13 % | -12,5 % | 1,9 % | 4,6 % | 161 | 122 | 9 |
 | Psychotropes | 0 % | -4 % | -10 % | -3,3 % | -2,7 % | 33 | 11 | 2 |
 | TOTAL |  |  |  |  |  |  | 168 | 17 |
-<!-- /tableau -->
 
-Note de lecture : les montants des économies réalisées sur le poste statines divergent fortement entre la CNAMTS et la DSS, cette dernière retenant une évolution tendancielle supérieure et une moindre inflexion des dépenses. Source : Tableau Cour, d’après données CNAMTS et DSS
+- **Lecture** : les montants des économies réalisées sur le poste statines divergent fortement entre la CNAMTS et la DSS, cette dernière retenant une évolution tendancielle supérieure et une moindre inflexion des dépenses. Source : Tableau Cour, d’après données CNAMTS et DSS
+<!-- /tableau -->
 
 Le second facteur d’écart tient aux modalités de comptabilisation des économies. La CNAMTS comptabilise les économies en valeur et prend donc en compte pour les médicaments les effets de baisse de prix et de générication qui ne relèvent pas des négociations conventionnelles. La DSS les isole, jugeant que l’UNCAM ne peut agir que sur les seuls volumes.
 
@@ -2756,7 +2756,7 @@ L’OBJECTIF NATIONAL DE DEPENSES D’ASSURANCE MALADIE 103
 Revalorisations accordées entre 2003 et juillet 2007
 
 <!-- tableau id=p108-t201 pages=108 -->
-En M€
+- **Titre** : En M€
 
 | Professions | Impact en année pleine › Mesures 2003 | Impact en année pleine › Mesures 2004 | Impact en année pleine › Mesures 2005 | Impact en année pleine › Mesures 2006 | Impact en année pleine › Mesures à juillet 2007* | Impact total depuis 2003 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2915,7 +2915,7 @@ Pourtant, les deux premiers exercices de cadrage pluriannuel ont privilégié un
 Prévision de soldes de la branche maladie (tous régimes et régime
 
 <!-- tableau id=p115-t455 pages=115 -->
-général)
+- **Titre** : général)
 
 |  |  | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2925,9 +2925,9 @@ général)
 | › | RG | -3,9 | -2,3 | -0,1 | 2,4 |  |  |
 | › LFSS 2008 (ONDAM 2 %) | Tous | -6,6 | -4,1 | -4,8 | -4,3 | -3,7 | -3,2 |
 | › | RG | -6,2 | -4,2 | -4,7 | -4,1 | -3,6 | -3,0 |
-<!-- /tableau -->
 
-Source : Annexe B à la LFSS 2006, 2007 et 2008.
+- **Source** : Annexe B à la LFSS 2006, 2007 et 2008.
+<!-- /tableau -->
 
 Cette évolution peut paraître heureuse, car les prévisions pluriannuelles de soldes avaient précédemment été fixées à un niveau irréaliste, même pour le scénario économique le plus prudent (qualifié de bas), au risque de décrédibiliser l’exercice du cadrage pluriannuel146. Mais, même avec des soldes négatifs prévus pour la branche maladie en LFSS pour 2008, le cadrage pluriannuel qui lui est annexé requiert 146. Ainsi, pour les années 2007 et 2008, les prévisions de solde de la branche maladie du régime général en LFSS 2008 conduisent à un accroissement de plus de 2 Md€ du déficit par rapport à celles de la LFSS 2006 ; et l’ampleur du décalage entre les premières prévisions et celles de la LFSS 2008 s’accentue sensiblement pour 2009 et 2010, avec entre 5 Md€ et 6 Md€ de dégradation par an.
 
@@ -3153,7 +3153,7 @@ Par ailleurs, un indicateur initialement envisagé en juin 2006 était le ratio 
 Le tableau qui suit résume pour les six PQE les données fournies par catégories et témoigne de l’ampleur du travail engagé :
 
 <!-- tableau id=p128-t346 pages=128 -->
-Nombre de données annexées au PLFSS pour 2008 par PQE
+- **Titre** : Nombre de données annexées au PLFSS pour 2008 par PQE
 
 | PQE | Indicateurs de cadrage (1) | Objectifs (2) | Sous-objectif (3) | (Sous) indicateurs associés (4) | Cibles chiffrées (5/4) (5) |
 | --- | --- | --- | --- | --- | --- |
@@ -3164,9 +3164,9 @@ Nombre de données annexées au PLFSS pour 2008 par PQE
 | CNSA | 7 | 4 | - | 11 | 0 |
 | Financement | 14 | 5 | 6 | 24 | 5 (21%) |
 | Total | 77 | 25 | 41 | 135 | 25 (18%) |
-<!-- /tableau -->
 
-Source : Cour des comptes, à partir des PQE
+- **Source** : Cour des comptes, à partir des PQE
+<!-- /tableau -->
 
 Malgré quelques progrès entre les PQE pour 2007 et ceux présentés pour 2008, la définition des cibles chiffrées est encore très insuffisante : moins de 20 % des indicateurs. Et parmi eux, de nombreux indicateurs relatifs à la « soutenabilité financière » des branches ou aux recettes du PQE financement paraissent assez factices. Pour le reste, la plupart des indicateurs sont seulement accompagnés d’orientations encore vagues (évolution souhaitée « en hausse » ou « en baisse »).
 
@@ -3302,7 +3302,7 @@ Le nombre des organismes de sécurité sociale a continué de diminuer entre fin
 134 COUR DES COMPTE
 
 <!-- tableau id=p136-t201 pages=136 -->
-Les organismes de sécurité sociale en 2007*
+- **Titre** : Les organismes de sécurité sociale en 2007*
 
 |  | Organismes de sécurité sociale › fin 2006 | Organismes de sécurité sociale › fin 2007 | Organismes de regroupement de caisses › fin 2006 | Organismes de regroupement de caisses › fin 2007 | Organismes conventionnés › fin 2006 | Organismes conventionnés › fin 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3325,7 +3325,7 @@ Les organismes de sécurité sociale en 2007*
 | Autres régimes spéciaux | 16 | 7 |  |  |  |  |
 | TOTAL GENERAL* | 954 en 2006 |  |  | 793 en 2007 |  |  |
 
-* Cumul tous organismes, hormis les établissements publics nationaux. Source : Direction de la sécurité sociale
+- **Note** : * Cumul tous organismes, hormis les établissements publics nationaux. Source : Direction de la sécurité sociale
 <!-- /tableau -->
 
 Pour 2007, les 41 contrôles effectués par les COREC se répartissent comme suit :
@@ -3343,7 +3343,7 @@ LES CONTROLES SOUS LA SURVEILLANCE DE LA COUR 135
 Les avis, dont aucun n’est défavorable, se répartissent ainsi :
 
 <!-- tableau id=p137-t332 pages=137 -->
-Nature des avis rendus par les COREC
+- **Titre** : Nature des avis rendus par les COREC
 
 | Régime | Branche | Favorable | Recommandation | Réserve | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -3901,7 +3901,7 @@ LE FINANCEMENT DES DEPENSES DE SANTE : REPARTITION ET TRANSFERTS DE CHARGE ENTRE
 Répartition du financement selon les agrégats considérés en 2006
 
 <!-- tableau id=p167-t201 pages=167 -->
-En M€
+- **Titre** : En M€
 
 | Financeurs | AMO | AMC | Ménages | Autres 193 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -3909,9 +3909,9 @@ En M€
 | Parts dans la CSBM | 77,02 % | 13,05 % | 8,56 % | 1,36 % | 100,00% |
 | Dépense courante de santé | 146 932 | 25 425 | 13 459 | 12 494 | 198 309 |
 | Parts dans la DCS | 74,09 % | 12,82 % | 6,79 % | 6,30 % | 100,00 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les comptes nationaux de la santé (base 2000)
+- **Source** : Cour des comptes d’après les comptes nationaux de la santé (base 2000)
+<!-- /tableau -->
 
 Plus de 8 % de dépenses connexes sont néanmoins exclues de la CSBM, en raison des conventions qui régissent l’ensemble de la comptabilité nationale. Ainsi, le concept de santé utilisé dans la base de référence actuellement en vigueur194 est le suivant : « ensemble d’actions concourant à la prévention et/ou au traitement d’une perturbation provisoire de l’état de santé ».
 
@@ -3931,7 +3931,7 @@ En réintégrant les trois catégories de dépenses examinées ci-dessus, l’ag
 Répartition du financement de la consommation de soins élargie
 
 <!-- tableau id=p168-t231 pages=168 -->
-En M€
+- **Titre** : En M€
 
 |  | Montant | AMO | AMC | Ménages | Etat-CMUC | Entreprises |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4034,7 +4034,7 @@ Les catégories de dépenses de la CSBM en 2006 : parts et contributions
 des financeurs
 
 <!-- tableau id=p172-t212 pages=172 -->
-En M€
+- **Titre** : En M€
 
 |  | Dépenses par catégorie | Montants | Structure | Parts des financeurs › AMO | Parts des financeurs › AMC | Parts des financeurs › Ménages | Parts des financeurs › Autres |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4052,9 +4052,9 @@ En M€
 | 4 | Sous-total : biens médicaux | 40 840 | 26,08% | 62,17% | 21,34% | 15,12% | 1,37% |
 |  | CSBM (1+2+3+4) | 156 565 | 100,00% | 77,02% | 13,05% | 8,56% | 1,36% |
 | › | En montants | 156 565 |  | 120 586 | 20 436 | 13 407 | 2 136 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les comptes nationaux de la santé 2006 (base 2000)
+- **Source** : Cour des comptes d’après les comptes nationaux de la santé 2006 (base 2000)
+<!-- /tableau -->
 
 ### II - Une relative stabilité depuis1996
 
@@ -4071,16 +4071,16 @@ LE FINANCEMENT DES DEPENSES DE SANTE : REPARTITION ET TRANSFERTS DE CHARGE ENTRE
 173
 
 <!-- tableau id=p173-t191 pages=173 -->
-Répartition de la dépense de CSBM par financeur en 1996 et 2006
+- **Titre** : Répartition de la dépense de CSBM par financeur en 1996 et 2006
 
 |  | AMO | AMC | Ménages | Autres | Total |
 | --- | --- | --- | --- | --- | --- |
 | 2006 | 77,02 % | 13,05 % | 8,56 % | 1,36 % | 100,00% |
 | › 1996 | 76,96 % | 12,63 % | 9,28 % | 1,13 % | 100,00% |
 | ›› Ecarts Ecarts 2006 / 1996 | \+0,06 point | \+0,42 point | -0,72 point | \+0,23 point |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les comptes nationaux de la santé (base 2000)
+- **Source** : Cour des comptes d’après les comptes nationaux de la santé (base 2000)
+<!-- /tableau -->
 
 Certaines modifications sont cependant intervenues au cours de la période.
 
@@ -4118,7 +4118,7 @@ En appliquant à la CSBM totale de 2006 la structure de consommation et les taux
 Valorisation des deux mouvements conjugués entre 1996 et 2006
 
 <!-- tableau id=p174-t556 pages=174 -->
-En M€
+- **Titre** : En M€
 
 |  | Total des deux effets › AMO | Total des deux effets › AMC | Total des deux effets › Ménages | Total des deux effets › Autres |
 | --- | --- | --- | --- | --- |
@@ -4127,9 +4127,9 @@ En M€
 | Biens médicaux | \+6 077 | \+911 | -1 651 | \+167 |
 | CSBM | \+97 | \+663 | -1 122 | \+363 |
 | de 2004 à 2006 | - 549 | \+ 520 | \+ 52 | - 23 |
-<!-- /tableau -->
 
-Source :  Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Ainsi de 1996 à 2006, les effets conjugués de ces deux modifications ont accru la dépense de l’AMO de 6 Md€ sur les biens médicaux : la déformation de la structure de consommation en explique
 
@@ -4157,23 +4157,23 @@ Rapportée aux agrégats nationaux, la consommation de soins et biens médicaux 
 <!-- entete-page: 176 COUR DES COMPTES -->
 
 <!-- tableau id=p176-t188 pages=176 -->
-Comptabilité nationale et CNS (exercice 2006) : le poids de la CSBM
+- **Titre** : Comptabilité nationale et CNS (exercice 2006) : le poids de la CSBM
 
 |  | Comptabilité nationale | CNS | Santé / Total |
 | --- | --- | --- | --- |
 | Consommation effective des ménages204 | 1 292,8 Md€ | CSBM : 156,6 Md€ | 12,1 % |
 | › dont dépenses finales des ménages205 | 993,2 Md€ | Ménages + AMC : 33,8 Md€206 | 3,4 % |
 | ›› dont dépenses individualisables des APU | 2 76,0 Md€ | AMO + Autres : 122,8 Md€ | 44,5 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Evolution en valeur de chaque participation financière à la CSBM au
 
 regard de quelques indicateurs
 
 <!-- tableau id=p176-t346 pages=176 -->
-En %
+- **Titre** : En %
 
 |  | 2006/1996 Croissance totale | Taux de croissance annuel moyen |
 | --- | --- | --- |
@@ -4192,9 +4192,9 @@ En %
 | Consommation finale totale des ménages | 45,5 | 3,82 |
 | Revenu disponible brut | 46,3 | 3,88 |
 | Revenu disponible ajusté207 | 47,5 | 3,96 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les comptes nationaux de la santé 2006 (base 2000) et les indicateurs de l’INSEE
+- **Source** : Cour des comptes d’après les comptes nationaux de la santé 2006 (base 2000) et les indicateurs de l’INSEE
+<!-- /tableau -->
 
 \204. La consommation effective recouvre l’ensemble des biens et services qu’utilisent effectivement (ou consomment) les ménages, quelle que soit la manière dont ils sont financés, ce qui dans le domaine de la santé correspond en gros à la CSBM. 205. La dépense de consommation finale recouvre les dépenses que les ménages supportent directement : dans le domaine de la santé, elle correspond à la part de CSBM financée par les ménages, augmentée de la contribution des AMC. 206. 33,8 Md€  = 13,4 Md€ (versements directs des ménages) + 20,4 Md€ (prestations versées par les AMC). 207. Revenu ajusté : revenu disponible brut augmenté des transferts sociaux en nature.
 
@@ -4264,7 +4264,7 @@ Estimation en année pleine des transferts attendus des mesures
 applicables entre 2004 et 2008
 
 <!-- tableau id=p180-t184 pages=180 -->
-En M€
+- **Titre** : En M€
 
 | Mesures | Années | Montants transférés entre › AMO | Montants transférés entre › Complém. | Montants transférés entre › Ménages |
 | --- | --- | --- | --- | --- |
@@ -4330,16 +4330,16 @@ Au vu des dates théoriques d’application, rappelées dans la colonne grisée 
 Transferts par période
 
 <!-- tableau id=p181-t639 pages=181 -->
-En M€
+- **Titre** : En M€
 
 |  | AMO | Couverture complémentaire | Ménages |
 | --- | --- | --- | --- |
 | 2004 - 2006 | - 1 584 | - 63 | \+ 1 313 |
 | 2007 - 2008 | - 1 700 | \+ 294 | \+ 1 765 |
 | Total | - 3 284 | \+ 231 | \+3 078 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 182 -->
 <!-- entete-page: 182 COUR DES COMPTES -->
@@ -4395,15 +4395,15 @@ Le rapprochement entre ces estimations théoriques et le bilan retracé par les 
 Rapprochement des comptes nationaux et des estimations de mesures (de
 
 <!-- tableau id=p183-t366 pages=183 -->
-2004 à 2006) En M€
+- **Titre** : 2004 à 2006) En M€
 
 |  | AMO | Couverture complémentaire | Ménages |
 | --- | --- | --- | --- |
 | Modifications de répartition dans les CNS | - 549 | \+ 520 | \+ 52 |
 | Estimation des montants transférés par les mesures | - 1 584 | - 63 | \+ 1 313 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Ce rapprochement montre que la diminution de la contribution de l’AMO enregistrée dans les comptes nationaux de la santé est inférieure d’environ 1 Md€ à celle que devaient produire les mesures de transferts applicables au cours de cette période. Outre que l’application des mesures (retard, perte de rendement etc.) peut expliquer une partie de cet écart, ce décalage conduit à émettre l’hypothèse d’une augmentation concomitante du niveau de prise en charge de l’AMO qui neutraliserait, à hauteur des 2/3, les effets des mesures destinées à diminuer sa participation à la CSBM (de l’ordre de 1 Md€ sur 1,5 Md€) et constituerait en quelque sorte un contre-transfert.
 
@@ -4458,23 +4458,23 @@ Le marché concurrentiel des assureurs complémentaires reste éclaté, malgré 
 Coûts de gestion d’après les informations de la DREES en 2006
 
 <!-- tableau id=p186-t355 pages=186 -->
-En M€
+- **Titre** : En M€
 
 |  | AMC | Dont mutuelles | Dont IP | Dont SA |
 | --- | --- | --- | --- | --- |
 | Coûts de gestion | 4 989 | 3 253 | 846 | 890 |
 | Prestations gérées | 20 436 | 11 598 | 3 798 | 5 040 |
 | Ratio coûts de gestion/prestations | 24,4 % | 28,0 % | 22,3 % | 17,7 % |
-<!-- /tableau -->
 
-Source :  Cour d’après les informations de la DREES
+- **Source** : Cour d’après les informations de la DREES
+<!-- /tableau -->
 
 Sur la base des montants retracés dans les comptes de la santé qui prennent en compte les coûts complets (frais de gestion des sinistres, mais aussi frais d’administration et frais commerciaux), le ratio est de 24,4 %. Celui-ci est minoré, dans la mesure où la DREES, ne disposant pas d’informations sur les sociétés d’assurance, leur applique en réalité le ratio de gestion constaté sur les institutions de prévoyance en 2003.
 
 Coûts de gestion/prestations d’après les informations de l’ACAM en 2006215
 
 <!-- tableau id=p186-t534 pages=186 -->
-En %
+- **Titre** : En %
 
 |  | AMC | Dont mutuelles | Dont IP | Dont SA |
 | --- | --- | --- | --- | --- |
@@ -4482,9 +4482,9 @@ En %
 | Frais d'acquisition | 12,0 | 5,2 | 3,7 | 26,5 |
 | Frais généraux | 11,0 | 14,7 | 5,0 | 9,4 |
 | Ratio coûts de gestion/prestations | 28,9 | 24,8 | 13,5 | 43,7 |
-<!-- /tableau -->
 
-Source : Cour d’après les informations de l’ACAM (compte de résultat technique simplifié)
+- **Source** : Cour d’après les informations de l’ACAM (compte de résultat technique simplifié)
+<!-- /tableau -->
 
 En déduisant les « autres charges techniques » qui incluent notamment les frais de gestion des prestations du régime obligatoire par certaines mutuelles, le ratio diminue et passe à 26,2 %.
 
@@ -4524,7 +4524,7 @@ Les contrats collectifs d’entreprise ont un poids très variable dans le chiff
 Coût de la couverture complémentaire hors CMUC et ACS
 
 <!-- tableau id=p188-t329 pages=188 -->
-En M€
+- **Titre** : En M€
 
 |  | Perte fiscale | Perte de cotisations sociales |
 | --- | --- | --- |
@@ -4535,9 +4535,9 @@ En M€
 | Fiscalité des assureurs : Taxe sur le chiffre d’affaires | 721 |  |
 | Fiscalité des assureurs : IS et TP non appliqué, non chiffré |  |  |
 | Total | 3 386 | 1 932 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Hypothèses retenues pour les contrats d’entreprises - le chiffres d’affaires de référence est celui du risque soins de santé en contrats collectifs, indiqué par les groupements professionnels eux-mêmes, c'est-à-dire 10,5 Md€ ;
 
@@ -4675,15 +4675,15 @@ LES PHARMACIES D’OFFICINE ET LEURS TITULAIRES LIBERAUX
 197
 
 <!-- tableau id=p196-t201 pages=196 -->
-Evolution du nombre de pharmaciens par officine 1999-2006
+- **Titre** : Evolution du nombre de pharmaciens par officine 1999-2006
 
 | Pharmacien par officine | 1 pharmacien | 2 pharmaciens | 3 pharmaciens | 4 pharmaciens | 5 et plus |
 | --- | --- | --- | --- | --- | --- |
 | 1999 | 34,4 % | 46,4 % | 15,7 % | 3,4 % | 1,1 % |
 | 2006 | 21,6 % | 44,7 % | 23,7 % | 7,2 % | 2,8 % |
-<!-- /tableau -->
 
-Source : CNOP
+- **Source** : CNOP
+<!-- /tableau -->
 
 Cette situation s’explique principalement par la féminisation du réseau et le vieillissement de la profession (l’âge moyen du pharmacien d’officine est de 48 ans et 3 mois). Ces facteurs ont entraîné la hausse du numerus clausus ces dernières années. Stabilisé à 2 250 inscriptions en 1ère année de pharmacie durant toute la période 1986-2002, le numerus clausus remonte régulièrement depuis : 2 400 en 2003, 2 600 en 2004, 2 790 en 2005 et 2 990 en 2006.
 
@@ -4717,7 +4717,7 @@ LES PHARMACIES D’OFFICINE ET LEURS TITULAIRES LIBERAUX
 Dans les régions qui arrivent en tête, le surnombre est très marqué pour les grandes villes : Paris (364 surnombres pour 1 071 officines), Marseille (107 sur 372), Bordeaux (72 sur 143)234.
 
 <!-- tableau id=p198-t248 pages=198 -->
-Officines en surnombre au 1er janvier 2007
+- **Titre** : Officines en surnombre au 1er janvier 2007
 
 | Régions | Surnombre* | Régions | Surnombre* |
 | --- | --- | --- | --- |
@@ -4896,7 +4896,7 @@ b)  Une marge bonifiée pour les génériques
 En vue d’encourager la diffusion des génériques, la marge réalisée sur la vente d’un médicament générique est identique à la marge réalisée sur le princeps243. Le tableau ci-dessous fait apparaître le doublement du taux de marge qui en résulte, dans le cas très fréquent où le PFHT générique est inférieur de moitié au PFHT princeps.
 
 <!-- tableau id=p202-t523 pages=202 -->
-Comparaison marge princeps/marge générique
+- **Titre** : Comparaison marge princeps/marge générique
 
 | PFHT Princeps | PFHT générique | Marge* | Marge/princeps | Marge/générique |
 | --- | --- | --- | --- | --- |
@@ -4905,7 +4905,7 @@ Comparaison marge princeps/marge générique
 | 50 € | 25 € | 9,21 € | 18,42 % | 36,84 % |
 | 200 € | 100 € | 22,21 € | 11,10 % | 22,20 % |
 
-* La marge inclut le montant forfaitaire de 0,53 €. Source : Cour des comptes
+- **Note** : * La marge inclut le montant forfaitaire de 0,53 €. Source : Cour des comptes
 <!-- /tableau -->
 
 Selon la CNAMTS, le surcoût brut (qui n’intègre pas les économies dues aux génériques) de l’alignement de la marge du générique sur le princeps a été en 2007 de 150,3 M€.
@@ -4985,7 +4985,7 @@ Afin de compenser la perte résultant de la diminution des plafonds de remises e
 Au total, l’évolution des taux de marge et remises devrait porter ceux-ci à un maximum de 53,3 % contre 62,04 % précédemment (pour un produit dont le prix est inférieur à 22,9 €).
 
 <!-- tableau id=p206-t423 pages=206 -->
-Comparaison taux de marge complet avant et après la loi Chatel
+- **Titre** : Comparaison taux de marge complet avant et après la loi Chatel
 
 | Rémunération | Avant Loi « Chatel » | Après Loi « Chatel » |
 | --- | --- | --- |
@@ -4994,9 +4994,9 @@ Comparaison taux de marge complet avant et après la loi Chatel
 | Coopération commerciale | 15 % |  |
 | Marge grossiste | 10,3 % | 9,93 |
 | Total | 62,14 % | 53, 03 % |
-<!-- /tableau -->
 
-Source : : Cour des comptes
+- **Source** : : Cour des comptes
+<!-- /tableau -->
 
 Néanmoins, si on considère que le bénéfice de la marge grossiste était illégal dans l’ancien dispositif, la réforme n’a pas été défavorable aux pharmaciens.
 
@@ -5020,7 +5020,7 @@ La croissance de la consommation de médicaments a été la plus forte de tous l
 Comme le montre le tableau ci-dessous, la répartition du chiffre d’affaires des fabricants en fonction du prix unitaire du médicament montre le poids pris par les médicaments dont le prix est supérieur à 20 €.
 
 <!-- tableau id=p207-t406 pages=207 -->
-Répartition du CA en fonction du prix unitaire du médicament
+- **Titre** : Répartition du CA en fonction du prix unitaire du médicament
 
 | Tranche PFHT | CA 1996 | CA 2006 |
 | --- | --- | --- |
@@ -5031,9 +5031,9 @@ Répartition du CA en fonction du prix unitaire du médicament
 | › De 20 à 150 € | 4,5 % | 32,6 % |
 | › >150 € | 0,3 % | 12,0 % |
 | › PFHT moyen | 4,30 % | 6,90 % |
-<!-- /tableau -->
 
-Source : GERS, 2007.
+- **Source** : GERS, 2007.
+<!-- /tableau -->
 
 Cet effet-structure est renforcé par la sortie progressive de médicaments de la réserve hospitalière254. Les médicaments remboursa-bles issus de la réserve hospitalière ont représenté 6 % du marché remboursable (CA PPTTC cumulé 2005-2007) et à fin 2007 0,36 % des boîtes vendues concernaient des produits issus de la réserve. Fin 2007, la marge brute des produits issus de la réserve représentait 2,6 % de la marge brute des produits remboursables. La part de la réserve hospitalière dans le marché du remboursable n’a cessé de croître. En cumulé, elle a
 
@@ -5054,15 +5054,15 @@ Le marché du répertoire s’est accru de 1,2 Md€ entre 2000 et 2006 (montant
 Evolution du marché des génériques 1999-2007 (champ GEMME)
 
 <!-- tableau id=p208-t333 pages=208 -->
-En M€
+- **Titre** : En M€
 
 | Année | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CA M€ | 110 | 240 | 388 | 453 | 601 | 853 | 1 109 | 1 439 | 1 644 | 1 960 | 2 215 |
 | Variation |  | 118% | 61% | 16,7% | 32,7% | 42% | 30,1% | 29,7% | 14,2% | 19,2% | 13% |
-<!-- /tableau -->
 
-Source : GEMME
+- **Source** : GEMME
+<!-- /tableau -->
 
 L’accroissement régulier des volumes de vente de génériques a donc bénéficié aux pharmaciens, à la fois en raison de la marge bonifiée et d’un plafond de remises supérieur jusqu’à fin 2007 au plafond en vigueur pour les princeps.
 
@@ -5078,7 +5078,7 @@ Les montants ci-dessous ont été communiqués à la Cour par la fédération de
 Remises et marges arrière 2006-2008 (p)
 
 <!-- tableau id=p209-t204 pages=209 -->
-En M€
+- **Titre** : En M€
 
 |  | 2006 | 2007 | 2008 GEMME | 2008 FSPF |
 | --- | --- | --- | --- | --- |
@@ -5086,9 +5086,9 @@ En M€
 | Marge arrière | 277 | 244 | 0 | 0 |
 | Marge grossiste | 150 (FSPF) | 196 (FSPF) | 220 | 250 |
 | Total | 590 | 622 | 597 | 709 |
-<!-- /tableau -->
 
-Source : GEMME, FSPF
+- **Source** : GEMME, FSPF
+<!-- /tableau -->
 
 Même si l’on considère que les chiffres FSPF sont surévalués256, on constate néanmoins que dans la prévision 2008 du GEMME, la totalité des rabais257 consentis par les fabricants ne diminue que faiblement en valeur (25 M€ soit -4 %) en dépit de la suppression de la rémunération pour coopération commerciale. L’économie résultant de cette suppression a néanmoins été évaluée par le comité économique des produits de santé (CEPS) à 100 M€ pour l’assurance maladie, puisqu’elle s’est accompagnée de baisses de prix sur les médicaments génériques (-25 % pour 2006 et 2007).
 
@@ -5104,10 +5104,8 @@ LES PHARMACIES D’OFFICINE ET LEURS TITULAIRES LIBERAUX
 
 211
 
-###### Structure économique de l’officine
-
 <!-- tableau id=p210-t188 pages=210 -->
-Structure économique de l’officine
+- **Titre** : Structure économique de l’officine
 
 |  | Pourcentage des ventes | Contribution à la marge | Taux de marge brute (marge complète incluant la coopération commerciale) |
 | --- | --- | --- | --- |
@@ -5161,7 +5159,7 @@ Cet arrêté n’était toutefois valable que jusqu’au 31 août 2005 car une e
 Avant la réforme de février 2008, les marges des grossistes répartiteurs et des pharmaciens (fin 2007) étaient nettement supérieures à la stricte application de la majoration du PPTTC.
 
 <!-- tableau id=p212-t428 pages=212 -->
-Ecart de prix et de marge Métropole/DOM (année 2007)
+- **Titre** : Ecart de prix et de marge Métropole/DOM (année 2007)
 
 |  | Métropole* | La Réunion | Ecart |
 | --- | --- | --- | --- |
@@ -5177,7 +5175,7 @@ Ecart de prix et de marge Métropole/DOM (année 2007)
 | Marge grossiste | 7 684 317 | 24 894 532 | \+223 % |
 | Marge pharmacien | 25 423 517 | 43 253 324 | \+70,1 % |
 
-* A structure de consommation comparable Source : DSS.
+- **Note** : * A structure de consommation comparable Source : DSS.
 <!-- /tableau -->
 
 ###### 4 – La réforme en trompe l’œil de 2008
@@ -5206,7 +5204,7 @@ LES PHARMACIES D’OFFICINE ET LEURS TITULAIRES LIBERAUX
 215
 
 <!-- tableau id=p214-t191 pages=214 -->
-Indicateurs économiques 2003-2006
+- **Titre** : Indicateurs économiques 2003-2006
 
 |  | <800 000 € 2 000 officines | <1 100 000 € 2 800 officines | <1 500 000 € 2 700 officines | <2 000 000 € 2 000 officines | <3 500 000 € 1 300 officines |
 | --- | --- | --- | --- | --- | --- |
@@ -5217,9 +5215,9 @@ Indicateurs économiques 2003-2006
 | Résultat 2005/2004 | -3,3 % | -1,9 % | -1,0 % | -0,3 % | -0,2 % |
 | Résultat 2006/2005 | 1,9 % | 0,2 % | 0,6 % | 2,3 % | 2 % |
 | Résultat 2006/2003 | 4,2 % | 2 % | 3,8 % | 6 % | 7,4 % |
-<!-- /tableau -->
 
-Source : FCGA. Calculs Cour des comptes
+- **Source** : FCGA. Calculs Cour des comptes
+<!-- /tableau -->
 
 Ces informations font apparaître qu’en dépit des mesures d’économies prises dans le cadre du « plan médicament » depuis 2005, le résultat des officines a augmenté de manière régulière sur la période 2003-2006. On constate également que ces mesures ont eu un impact sur les officines plus fort en 2005 qu’en 2006 alors que les économies264 pour l’assurance maladie ont été nettement supérieures en 2006 (1,1 Md€) qu’en 2005 (500 M€). L’hypothèse est que les facteurs d’évolution de la rémunération décrits supra (II, B) ont joué favorablement sur la rentabilité de l’officine.
 
@@ -5278,9 +5276,9 @@ mobiliers (2003-2006272)
 | Revenus 2006 |  |  |  |  |  |
 | › Effectif | Moyen | Ecart-type | 1er quartile | médiane | 3ème quartile |
 | ›› 24641 | 96 186 € | 71 549 € | 48 149 € | 82 563 € | 125 897 € |
-<!-- /tableau -->
 
-Source : CAVP (DCR). Les revenus dans les DOM ont été écartés en raison du coefficient multiplicateur. Les pharmaciens des DOM (section E) représentent moins de 2 % de l’ensemble des pharmaciens.
+- **Source** : CAVP (DCR). Les revenus dans les DOM ont été écartés en raison du coefficient multiplicateur. Les pharmaciens des DOM (section E) représentent moins de 2 % de l’ensemble des pharmaciens.
+<!-- /tableau -->
 
 a)  Le décrochage des résultats et des revenus déclarés
 
@@ -5307,7 +5305,7 @@ augmentation depuis 2005 des régularisations de cotisations négative273. L’�
 Le tableau ci-dessous permet, pour les neuf départements274 où le revenu est le plus élevé275, de mettre en corrélation un fort revenu avec un taux de surnombre peu élevé (en moyenne 16,3 %.).
 
 <!-- tableau id=p218-t319 pages=218 -->
-Le cas des départements à revenu moyen plus élevé
+- **Titre** : Le cas des départements à revenu moyen plus élevé
 
 | Départements | Revenu | Surnombre |
 | --- | --- | --- |
@@ -5320,9 +5318,9 @@ Le cas des départements à revenu moyen plus élevé
 | Somme | 120 709 | 7,9 % |
 | Eure et Loire | 120 049 | 19,2 % |
 | Indre | 119 554 | 19,2 % |
-<!-- /tableau -->
 
-Source : CNOP, CAVP (calcul Cour des comptes)
+- **Source** : CNOP, CAVP (calcul Cour des comptes)
+<!-- /tableau -->
 
 A l’inverse, dans le tableau ci-dessous, il apparaît que dans les dix départements pour lesquels le revenu moyen est le plus faible, le taux moyen de surnombre est près du double (29,7 %) de celui des dix départements au revenu moyen le plus élevé.
 
@@ -5332,7 +5330,7 @@ A l’inverse, dans le tableau ci-dessous, il apparaît que dans les dix départ
 <!-- entete-page: 220 COUR DES COMPTES -->
 
 <!-- tableau id=p219-t204 pages=219 -->
-Le cas des départements à revenu moyen moins élevé
+- **Titre** : Le cas des départements à revenu moyen moins élevé
 
 | Départements | Revenu | Surnombre |
 | --- | --- | --- |
@@ -5346,9 +5344,9 @@ Le cas des départements à revenu moyen moins élevé
 | Alpes-Maritimes | 79 368 | 33 % |
 | Haute-Garonne | 77 464 | 44,1 % |
 | Paris | 76 060 | 34 % |
-<!-- /tableau -->
 
-Source : CNOP, CAVP (calcul Cour des comptes). Les départements franciliens qui ont un revenu moyen de 87 000 € (hors Paris) n’ont pas été pris en compte en dépit d’un taux de surnombre faible. En effet, selon une étude de l’ordre des pharmaciens, une officine francilienne ne touche que 40 % de la population située dans sa zone de chalandise.
+- **Source** : CNOP, CAVP (calcul Cour des comptes). Les départements franciliens qui ont un revenu moyen de 87 000 € (hors Paris) n’ont pas été pris en compte en dépit d’un taux de surnombre faible. En effet, selon une étude de l’ordre des pharmaciens, une officine francilienne ne touche que 40 % de la population située dans sa zone de chalandise.
+<!-- /tableau -->
 
 Le niveau du revenu des pharmaciens paraît donc clairement corrélé aux taux d’officines en surnombre. Le dispositif de rémunération de l’officine aboutit ainsi à créer des rentes de situation au bénéfice des uns pour préserver les revenus des autres, cela à la charge de l’assurance maladie.
 
@@ -5432,7 +5430,7 @@ L’ACCES EN LIGNE AUX DOSSIERS MEDICAUX
 Evolution du nombre de cartes de professionnels de santé et de feuilles
 
 <!-- tableau id=p224-t209 pages=224 -->
-de soins, de l’origine à janvier 2008
+- **Titre** : de soins, de l’origine à janvier 2008
 
 | Au 31 décembre | 1. CPS en service | 2. Professionnels de santé raccordés à SV | 3. FSE transmises (millions) | 4. FSE transmises par PS (col. 3/col. 2) | 5. FS papier (millions) |
 | --- | --- | --- | --- | --- | --- |
@@ -5442,9 +5440,9 @@ de soins, de l’origine à janvier 2008
 | 2003 | 262 653 | 168 056 | 742 | 4 418 | 269 |
 | 2005 | 290 792 | 206 628 | 904 | 4 377 | 216 |
 | 2007 | 302 930 | 244 815 | 997 | 4 073 | 182 |
-<!-- /tableau -->
 
-Source :  CNAMTS. La colonne 1 totalise les professionnels de santé prescripteurs (PS) et les autres professionnels.
+- **Source** : CNAMTS. La colonne 1 totalise les professionnels de santé prescripteurs (PS) et les autres professionnels.
+<!-- /tableau -->
 
 #### B – Une grande ambition : le DMP
 
@@ -5494,9 +5492,9 @@ En M€
 | 2006 | 75,7 | 57,7 | 41,0 | 25,9 | 24,4 |
 | 2007 | 119,7 | 119,7 | 27,6 | 22,4 | 22,4 |
 | Total | 210,5 | 192,5 | 83,6 | 53,7 | 53,0 |
-<!-- /tableau -->
 
-Source : CNAMTS et comptes financiers du GIP. Non compris quelque 5 M€ à la charge de la Caisse des dépôts et consignations. Le FAQSV est devenu en 2007 le FIQCS, fonds d’intervention de la qualité et de la coordination des soins.
+- **Source** : CNAMTS et comptes financiers du GIP. Non compris quelque 5 M€ à la charge de la Caisse des dépôts et consignations. Le FAQSV est devenu en 2007 le FIQCS, fonds d’intervention de la qualité et de la coordination des soins.
+<!-- /tableau -->
 
 Le temps qui s’est écoulé et le nécessaire changement de stratégie ont rendu inutile une partie des dépenses déjà engagées et des autres financements expérimentaux. Le coût total, maintenant estimé à 100 M€ par an et davantage à court terme, dépendra du système choisi, qui reste à préciser, comme de l’ampleur et du calendrier effectif de son déploiement. Le coût de fonctionnement par dossier ouvert dépendra également du degré d’adhésion et de fidélité au dispositif des assurés comme des professionnels et établissements de santé. S’y ajoutera le risque que l’assurance maladie soit amenée à subventionner le rééquipement des professionnels, dont la nécessité est évoquée plus loin. Le GIP a envisagé un forfait de 300 € par professionnel, soit près de 70 M€. En outre, la question d’une rémunération pour chaque dossier ouvert est restée en suspens.
 
@@ -5574,7 +5572,7 @@ Depuis mars 2008, un comité des urbanistes et architectes (CUA) réunit ces der
 <!-- entete-page: 234 COUR DES COMPTES -->
 
 <!-- tableau id=p231-t185 pages=231 -->
-Principaux téléservices publics de santé, mai 2008
+- **Titre** : Principaux téléservices publics de santé, mai 2008
 
 |  | WEB MEDECIN Historique des remboursements | Dossier pharmaceutique | PICARDIE Dossier médical | RHONE-ALPES Dossier patient partagé et réparti |
 | --- | --- | --- | --- | --- |
@@ -5594,9 +5592,9 @@ Principaux téléservices publics de santé, mai 2008
 | ›››› Type | Extraction des bases de données des organismes d’assurance maladie. | Extraction d’une base centralisant à cet effet les ventes en officine. | Réplication des données médicales du patient dans une base centrale. | Architecture technique répartie fondée sur l'indexation des données |
 | ›››› Masquage par le patient | Pas de masquage, mais certaines prestations absentes des bases de données (IVG...) Patient peut refuser l'accès. | Oui. Signalé dans l’historique, donc pendant quatre mois. | Non. Le patient ne peut pas interdire l’accès. | Masquage possible par un professionnel. Non encore pratiqué. |
 | ›››› Financement | CNAMTS principale-ment (environ 10 M €). Cf. infra. | 4 000 000 € (GIP DMP, sur crédits CNAMTS) et cotisations CNOP. | 800 000 € (GIP DMP, sur crédits CNAMTS) ; 200 000 € GIP Picardie. | 1 720 000 € (GIP DMP, sur crédits CNAMTS). |
-<!-- /tableau -->
 
-Source : CNAMTS, CNOP, GIP Télémédecine Picardie, GCS SIS-RA.
+- **Source** : CNAMTS, CNOP, GIP Télémédecine Picardie, GCS SIS-RA.
+<!-- /tableau -->
 
 <!-- p. 232 -->
 
@@ -6428,10 +6426,8 @@ Beaucoup de maternités réalisent moins de 500 accouchements par an : 8 en rég
 
 Les ARH maintiennent ainsi des maternités où les sages-femmes comme les obstétriciens ont une activité très variable, comme le montre le tableau ci-dessous. Ces maternités sont souvent confrontées à des problèmes de recrutement de praticiens à temps plein, ce qui les oblige à recourir à de l’intérim qui coûte cher.
 
-###### Une activité variable par obstétricien et sage-femme (2007)
-
 <!-- tableau id=p277-t350 pages=277 -->
-Une activité variable par obstétricien et sage-femme (2007)
+- **Titre** : Une activité variable par obstétricien et sage-femme (2007)
 
 | Maternités | Nombre d’accou-chements | Obstétriciens ETP | Anesthésistes* ETP | Sage-femmes ETP | Nombre d’accouchements par obstétricien | Nombre d’accouchements par sage femme |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6442,7 +6438,7 @@ Une activité variable par obstétricien et sage-femme (2007)
 | Briançon | 366 | 2 | 0,7 dont 5 qui tournent | 12 | 183 | 30 |
 | Vierzon | 456 | 2,5 | 3 | 7,6 | 152 | 60 |
 
-* Les anesthésistes ont une activité chirurgicale Source : ARH du Centre et PACA.
+- **Note** : * Les anesthésistes ont une activité chirurgicale Source : ARH du Centre et PACA.
 <!-- /tableau -->
 
 a)  L’exemple de la maternité de Vierzon
@@ -6479,7 +6475,7 @@ A l’exception du CHU de Tours, comme le montre le tableau ci-dessous, les éta
 La comparaison des effectifs de sages-femmes présentes dans toutes ces maternités montre une diversité d’organisations et de pratiques sans qu’il soit possible d’apprécier leur pertinence et l’efficience qui en résulte. Ainsi alors même que leurs effectifs ont été normés par les décrets de 1998, on observe des différences très importantes entre le nombre de sages femmes présentes et celles affectées en salles de travail et pour ces dernières des différences d’activité importante. A titre d’exemple, les maternités de Nice et de Lens réalisent un nombre similaire d’accouchements, mais la première dispose de presque deux fois plus de sages-femmes en salle de travail.
 
 <!-- tableau id=p279-t446 pages=279 -->
-Les disparités d’activité et d’organisation des maternités de niveau III
+- **Titre** : Les disparités d’activité et d’organisation des maternités de niveau III
 
 | Etablissements Niveau III | Total Accouchements | Naissances sans complication | Naissances sans complication | Sage-femme en ETP | Sages femmes en salle de travail en ETP | Nombre d’accouchements par sage femme |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6489,9 +6485,9 @@ Les disparités d’activité et d’organisation des maternités de niveau III
 | CHU Tours | 3 917 | 2 255 | 57% | 85,9 | 18 | 217 |
 | CHR Orléans | 4 027 | 2 931 | 72% | 60,0 | 17,1 | 236 |
 | CHU Lille | 4 616 | 3 286 | 71,9% | 112,80 | 32,5 | 142 |
-<!-- /tableau -->
 
-Source : E-PMSI et SAE 2006.Tableau Cour des comptes
+- **Source** : E-PMSI et SAE 2006.Tableau Cour des comptes
+<!-- /tableau -->
 
 ###### 4 – Une structuration des réseaux plus apparente que réelle
 
@@ -6663,7 +6659,7 @@ Il existe des projets de restructurations pour la plupart de ces sites, mais ils
 <!-- entete-page: 292 COUR DES COMPTES -->
 
 <!-- tableau id=p288-t201 pages=288 -->
-Les hôpitaux publics réalisant moins de 2000 actes chirurgicaux par an*
+- **Titre** : Les hôpitaux publics réalisant moins de 2000 actes chirurgicaux par an*
 
 | Région | Etablissement | Département | Nombre d’actes |
 | --- | --- | --- | --- |
@@ -6720,7 +6716,7 @@ Sur les cinq CHU ou CHR compris dans le champ de l’enquête, la Cour relève q
 La situation budgétaire des CHU dans les régions étudiées
 
 <!-- tableau id=p290-t299 pages=290 -->
-En M€
+- **Titre** : En M€
 
 | CHU | Montant de l’EPRD | Compte de résultat principal 2007 | Montant du contrat de retour à l’équilibre |
 | --- | --- | --- | --- |
@@ -6728,9 +6724,9 @@ En M€
 | Nice | 502 | - 36,4 | Pas de CRE |
 | Lille | 783 | - 15 | 10 |
 | Tours | 480 | - 4,8 | 2,5 donnés en 2007 par ARH |
-<!-- /tableau -->
 
-Source : DHOS mai 2008 : derniers rapports quadrimestriels des CHU
+- **Source** : DHOS mai 2008 : derniers rapports quadrimestriels des CHU
+<!-- /tableau -->
 
 En valeur relative, le CHU de Nice, avec un résultat de -36,4 M€, soit 7,5 % de son budget présente la situation la plus dégradée de tous les CHU.
 
@@ -7511,7 +7507,7 @@ LES AIDES A LA GARDE DES JEUNES ENFANTS 337
 prestations servies afin de permettre aux familles de choisir plus librement le mode de garde de leur enfant.
 
 <!-- tableau id=p330-t231 pages=330 -->
-Améliorations induites par la PAJE
+- **Titre** : Améliorations induites par la PAJE
 
 | Prestations PAJE | Anciennes prestations | Principales différences |
 | --- | --- | --- |
@@ -7519,9 +7515,9 @@ Améliorations induites par la PAJE
 | › CMG-AM | Aide à la famille pour l’emploi d’une assistante maternelle agréée (AFEAMA) | Plafonds de ressources et montants versés fortement augmentés par rapport à l’AFEAMA : ainsi le plafond de la première tranche passe de 17 593 € par an à 19 225 €. Le montant versé au dessous de ce seuil passe de 109,34 € à 374,75 € par mois. Dans les deux cas il y a prise en charge des cotisations sociales. |
 | ›› CMG- garde à domicile | Allocation de garde d’enfant à domicile (AGED) | Versement d’une aide aux familles comme pour le CMG-AM en plus de la prise en charge, comme par l'AGED, d’une partie des cotisations sociale mais de façon plus avantageuse |
 | ›› CLCA COLCA | Allocation parentale d’éducation (APE) | Comme pour l’APE, pas de condition de ressources. Contrairement à l’APE, peut être versé dès le premier enfant (si le parent a travaillé au moins 2 ans dans les 2 années précédentes). A partir du 2eme enfant, les conditions d’activité préalables sont plus restrictives que pour l’APE. Revalorisation du CLCA versé dans le cadre d’un travail à temps partiel : en cas de travail à 50%, le versement mensuel passe de 350,92€ pour l’APE à 403,56 € (+15 %) pour la PAJE |
-<!-- /tableau -->
 
-Source :  CNAF
+- **Source** : CNAF
+<!-- /tableau -->
 
 La revalorisation du CMG « assistante maternelle » par rapport à l’AFEAMA, l’augmentation du plafond de ressources pour l’allocation de base et la prime de naissance/adoption, l’ouverture du CLCA aux parents d’un premier enfant expliquent en partie la forte augmentation du nombre des familles bénéficiaires des prestations de la PAJE. L’augmentation de la natalité y a également contribué, comme le montre le tableau qui suit.
 
@@ -7531,7 +7527,7 @@ La revalorisation du CMG « assistante maternelle » par rapport à l’AFEAMA, 
 Evolution du nombre de familles bénéficiaires des prestations petite
 
 <!-- tableau id=p331-t212 pages=331 -->
-enfance
+- **Titre** : enfance
 
 |  | 2003 | 2006 | Taux de croissance |
 | --- | --- | --- | --- |
@@ -7542,9 +7538,9 @@ enfance
 | Aide à la garde d’enfants par assistante maternelle | 629 000 | 743 042 | \+ 18 % |
 | Aide à la garde d’enfants par garde à domicile | 53 000 | 58 455 | \+ 10 % |
 | CMG « structure » * | - | 1 352 | P.M. |
-<!-- /tableau -->
 
-NB : ces chiffres intègrent l’ensemble des enfants de 0 à 6 ans. *versé à des entreprises ou à des associations. Source : CNAF
+- **Note** : ces chiffres intègrent l’ensemble des enfants de 0 à 6 ans. *versé à des entreprises ou à des associations. Source : CNAF
+<!-- /tableau -->
 
 Conséquence de ces évolutions, le montant des prestations petite enfance (PAJE et prestations antérieures) est passé de 8,1 Md€ en 2003 à 10,4 Md€ en 2006 et à environ 11 Md€ en 2007.
 
@@ -7624,7 +7620,7 @@ Surcoût estimé de la PAJE par rapport aux prestations antérieures
 (données tous régimes : BMAF et SMIC 2003)
 
 <!-- tableau id=p334-t212 pages=334 -->
-En M€ constants
+- **Titre** : En M€ constants
 
 |  | 2005 | 2006 | 2007 | 2008* | 2009* |
 | --- | --- | --- | --- | --- | --- |
@@ -7771,7 +7767,7 @@ Enfin, les données sur les restes à charge présentées ci-après corresponden
 Sous ces réserves, dans le cas d’une garde par une assistante maternelle, l’effort financier des familles a été sensiblement réduit lors de la mise en place de la PAJE. Le taux d’effort361 des familles disposant d’un revenu égal au SMIC, qui était de 27,5 % en 2002, serait ainsi passé à 12,3 % en 2004. Celui des familles disposant de trois SMIC et plus aurait baissé de 9,9 % en 2002 à 7,1 % en 2004. Ces chiffres doivent être pris avec précaution dans la mesure où ils ne tiennent pas compte de la forte augmentation du salaire des assistantes maternelles (+36 % en euros courants contre +26 % pour le SMIC) constatée entre mars 2000 et juillet 2006362, ni des forts écarts constatés363.
 
 <!-- tableau id=p341-t331 pages=341 -->
-Taux d’effort en cas de garde par une assistante maternelle
+- **Titre** : Taux d’effort en cas de garde par une assistante maternelle
 
 |  |  | 1 SMIC | 3 SMIC | 6 SMIC |
 | --- | --- | --- | --- | --- |
@@ -7785,9 +7781,9 @@ Taux d’effort en cas de garde par une assistante maternelle
 | ›››› | Taux d’effort | 9,1 % | 5,1 % | 4,5 % |
 | ›››› Prévision 2007 | Coût pour la famille | 106 € | 161 € | 268 € |
 | ›››› | Taux d’effort | 9,0 % | 5,1 % | 4,5 % |
-<!-- /tableau -->
 
-NB : hypothèse 20 jours de garde par mois, salaire des assistantes maternelle de 3,5 SMIC horaire/j en 2005. Source : PLFSS 2008 – annexe 1 PQE
+- **Note** : hypothèse 20 jours de garde par mois, salaire des assistantes maternelle de 3,5 SMIC horaire/j en 2005. Source : PLFSS 2008 – annexe 1 PQE
+<!-- /tableau -->
 
 En comparant dans une étude récente sur l’année 2005 la situation de deux familles dont l’une bénéficie de la PAJE et l’autre des prestations antérieures, la CNAF a constaté les mêmes évolutions : une réduction du taux d’effort de 25 à 13 % pour les familles à un SMIC de revenu et un taux d’effort constant de 6 % pour les familles ayant 5 SMIC de revenu.
 
@@ -7800,7 +7796,7 @@ En ce qui concerne les établissements d’accueil de jeunes enfants364 (EAJE), 
 LES AIDES A LA GARDE DES JEUNES ENFANTS 349
 
 <!-- tableau id=p342-t201 pages=342 -->
-Taux d’effort en cas de garde en EAJE
+- **Titre** : Taux d’effort en cas de garde en EAJE
 
 |  |  | 1 SMIC | 3 SMIC | 6 SMIC |
 | --- | --- | --- | --- | --- |
@@ -7814,14 +7810,14 @@ Taux d’effort en cas de garde en EAJE
 | ›››› | Taux d’effort | 4,3 % | 6,4 % | 5,5 % |
 | ›››› Prévision 2007 | Coût pour la famille | 50 € | 206 € | 330 € |
 | ›››› | Taux d’effort | 4,3 % | 6,5 % | 5,5 % |
-<!-- /tableau -->
 
-Source : PLFSS 2008 – annexe 1 PQE
+- **Source** : PLFSS 2008 – annexe 1 PQE
+<!-- /tableau -->
 
 En ce qui concerne la garde à domicile, la PAJE n’a pas diminué le taux d’effort des parents : pour les familles disposant d’un SMIC, le recours à une garde à domicile, qui était financièrement inabordable en 2002, l’est tout autant en 2004. Pour les familles disposant de trois SMIC, le taux d’effort serait passé de 36,5 % (hors APJE) en 2002 à 45,5 % en 2004. En revanche, les mesures fiscales de 2005 et 2006 ont permis aux ménages disposant d’un revenu égal à trois SMIC de réduire leur taux d’effort de 38,6 % à 25 %. L’emploi d’une garde à domicile reste de fait utilisé par les familles disposant des plus hauts revenus, leur taux d’effort étant le moins élevé.
 
 <!-- tableau id=p342-t505 pages=342 -->
-Taux d’effort en cas de garde à domicile
+- **Titre** : Taux d’effort en cas de garde à domicile
 
 |  |  | 1 SMIC | 3 SMIC | 6 SMIC |
 | --- | --- | --- | --- | --- |
@@ -7835,9 +7831,9 @@ Taux d’effort en cas de garde à domicile
 | ›››› | Taux d’effort | 106,2 % | 38,6 % | 14,7% |
 | ››››› Prévision 2007 | Coût pour la famille | 684 € | 791 € | 898 € |
 | ›››› | Taux d’effort | 58,4 % | 25,0 % | 15,0% |
-<!-- /tableau -->
 
-Source : PLFSS 2008 – annexe 1 PQE
+- **Source** : PLFSS 2008 – annexe 1 PQE
+<!-- /tableau -->
 
 collectivement, de façon régulière ou occasionnelle les enfants de moins de 6 ans.
 
@@ -7855,7 +7851,7 @@ Coût par enfant des différentes modes de garde en 2007 selon le revenu
 de la famille
 
 <!-- tableau id=p343-t403 pages=343 -->
-En €
+- **Titre** : En €
 
 |  | Assistante maternelle | Garde à domicile | Garde partagée | EAJE |
 | --- | --- | --- | --- | --- |
@@ -7869,9 +7865,9 @@ En €
 | Couple bi-actif 6 SMIC |  |  |  |  |
 | Coût famille | 268 | 898 | 325 | 330 |
 | Coût collectivité | 595 | 1 357 | 803 | 1 042 |
-<!-- /tableau -->
 
-Source : PLFSS 2008 – annexe 1 PQE
+- **Source** : PLFSS 2008 – annexe 1 PQE
+<!-- /tableau -->
 
 Le tableau ci-dessus doit être interprété avec précaution : ces données tendent à minorer le coût total d’une garde par une assistante maternelle, puisque les avantages fiscaux dont elles bénéficient ne sont pas intégrés dans le coût pour la collectivité.
 
@@ -7956,7 +7952,7 @@ LES AIDES A LA GARDE DES JEUNES ENFANTS 355
 été compensée par un accroissement suffisant de l’accueil par les autres modes de garde (+88 000), si bien qu’au total, le nombre des enfants gardés par des parents ou des proches a augmenté de plus de 7 %.
 
 <!-- tableau id=p348-t243 pages=348 -->
-Tableau récapitulatif donnant la répartition par type de garde
+- **Titre** : Tableau récapitulatif donnant la répartition par type de garde
 
 |  | 2003 | 2005 | 2006* | Evolution |
 | --- | --- | --- | --- | --- |
@@ -8351,16 +8347,16 @@ L’examen des principales dispositions ayant permis de calibrer l’adossement 
 Comparaison des prévisions et des réalisations
 
 <!-- tableau id=p367-t341 pages=367 -->
-En M€ courant
+- **Titre** : En M€ courant
 
 |  | Cotisations › Prévues | Cotisations › Réalisées | Prestations › Prévues | Prestations › Réalisées | Déficit › Prévu | Déficit › Réalisé |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2005 | 879 | 864 | 1 335 | 1377 | -456 | -512 |
 | 2006 | 901 | 893 | 1 354 | 1404 | -453 | -510 |
 | 2007 | 916 | 900 | 1 389 | 1445 | -473 | -545 |
-<!-- /tableau -->
 
-Source : Cour des comptes, comptes CNAVTS pour les réalisations et documents de travail CNAVTS, pour les prévisions initiales.
+- **Source** : Cour des comptes, comptes CNAVTS pour les réalisations et documents de travail CNAVTS, pour les prévisions initiales.
+<!-- /tableau -->
 
 Le déficit apparent -prévu et réalisé- ne tient pas compte de la soulte, versée sous deux formes : une partie (60 %) est versée pendant 20 ans à hauteur de 287 M€ (montant indexé sur l’inflation) ; une autre (40 %) est gérée par le fonds de réserves pour les retraites (FRR) jusqu’en 2025 et engendre des produits financiers390. Il ne prend pas en compte, enfin, le remboursement par le FSV des majorations pour enfant, à hauteur de 50 M€ environ par an.
 
@@ -8482,16 +8478,16 @@ Les bénéficiaires et les montants versés par régimes en 2006
 En Md€ et effectifs
 
 <!-- tableau id=p373-t336 pages=373 -->
-en milliers
+- **Titre** : en milliers
 
 |  | Nombres de bénéficiaires (polypensionnés inclus) | dont monopensionnés | Montant versé |
 | --- | --- | --- | --- |
 | Régime général | 3 940 | 2 033 | 4,1 |
 | RSI | 384 | ND | ND |
 | Salariés agricoles | 1 233 | 128 | 0,6 |
-<!-- /tableau -->
 
-NB : Le système d’information du RSI ne permet pas de faire la distinction entre mono et polypensionnés, de même qu’il ne permet pas de connaître le montant différentiel de MICO dans une pension servie par le régime. Source : Données fournies par les régimes
+- **Note** : Le système d’information du RSI ne permet pas de faire la distinction entre mono et polypensionnés, de même qu’il ne permet pas de connaître le montant différentiel de MICO dans une pension servie par le régime. Source : Données fournies par les régimes
+<!-- /tableau -->
 
 Au total, sur la base de ces données (en supprimant les doubles comptes entre régimes 401 ), le nombre de retraités, bénéficiaires du MICO, pour les trois régimes concernés, peut être estimé à près de 4,4 millions de personnes et le coût total des suppléments versés au titre des MICO à 4,7 Md€ (hors RSI).
 
@@ -8586,16 +8582,16 @@ a)  Des montants très variables
 Dans le régime général, le supplément moyen versé au titre du MICO a été en 2007 de 91,7 € par mois mais les montants individuels attribués vont de quelques centimes à plusieurs centaines d’euros.
 
 <!-- tableau id=p376-t289 pages=376 -->
-Ventilation des MICO au régime général404
+- **Titre** : Ventilation des MICO au régime général404
 
 |  | MICO inférieur à 10 € par mois | MICO compris entre 300 € et 580 € par mois |
 | --- | --- | --- |
 | Monopensionnés | 90 680 soit 4,2 % du total | 49 788 soit 2,3 % du total |
 | › Polypensionnés | 150 052 soit 7,4 % du total | 10 183 soit 0,5 % du total |
 | TOTAL | 240 732 soit 5,8 % du total | 59 971 soit 1,4% du total |
-<!-- /tableau -->
 
-Source :  Cour des comptes à partir des données CNAVTS
+- **Source** : Cour des comptes à partir des données CNAVTS
+<!-- /tableau -->
 
 Pour les anciens salariés agricoles, le montant moyen du supplément au titre du MICO est plus faible : 40,4 € par mois en 2006.
 
@@ -8616,15 +8612,15 @@ LES ASPECTS DE LA GESTION DES REGIMES DE RETRAITE 385
 Au total et en raison de ces composantes, la comparaison des bénéficiaires et des non bénéficiaires fait apparaître pour les premiers un poids relatif plus important des carrières incomplètes et des polypensionnés.
 
 <!-- tableau id=p377-t304 pages=377 -->
-Caractéristiques des bénéficiaires du MICO.
+- **Titre** : Caractéristiques des bénéficiaires du MICO.
 
 |  | Bénéficiaires du MICO | Non-bénéficiaires du MICO |
 | --- | --- | --- |
 | Part des carrières incomplètes | 69,4% | 39,8% |
 | › Polypensionnés | 43,0% | 23,1% |
-<!-- /tableau -->
 
-Source : Calcul Cour des comptes à partir du document DREES pour la séance du 19 décembre 2007 du COR (pensions liquidées entre 2001 et 2004).
+- **Source** : Calcul Cour des comptes à partir du document DREES pour la séance du 19 décembre 2007 du COR (pensions liquidées entre 2001 et 2004).
+<!-- /tableau -->
 
 #### C – La nécessité d’un meilleur ciblage
 
@@ -8717,7 +8713,7 @@ Au-delà du constat d’une distribution statistique élargie, on peut mettre en
 <!-- entete-page: 388 COUR DES COMPTES -->
 
 <!-- tableau id=p380-t219 pages=380 -->
-Un salarié ayant accompli toute sa carrière en étant rémunéré au niveau du SMIC bénéficierait d’un supplément au titre du MICO majoré, pour un montant mensuel de 54,4 €.
+- **Titre** : Un salarié ayant accompli toute sa carrière en étant rémunéré au niveau du SMIC bénéficierait d’un supplément au titre du MICO majoré, pour un montant mensuel de 54,4 €.
 
 |  |  |
 | --- | --- |
@@ -9003,7 +8999,7 @@ Le financement de ce protocole a rencontré un certain nombre d’obstacles au s
 Ecarts synthétiques par secteur par rapport à l’hôpital public, sur le coût total standard et sur les composants du coût, avec la structure de
 
 <!-- tableau id=p395-t224 pages=395 -->
-l’hôpital public
+- **Titre** : l’hôpital public
 
 |  | Ecart sur coût total | Ecart sur salaire net | Ecart sur contributions salariales | Ecart sur contributions patronales |
 | --- | --- | --- | --- | --- |
@@ -9011,9 +9007,9 @@ l’hôpital public
 | › CLCC | 14,3 % | 7,9% | 41,2% | 14,9% |
 | ›› CRF | 3,3% | -2,3% | 28,4% | 3,3% |
 | › UGECAM | 16,0% | 7,1% | 20,2% | 26,9% |
-<!-- /tableau -->
 
-Source : rapport IGAS avril 2007
+- **Source** : rapport IGAS avril 2007
+<!-- /tableau -->
 
 Il a ainsi généré un surcoût de l’ordre de 23,9 M€ pour les années 2004 et 2005 dans les établissements sanitaires des UGECAM qui n’a été couvert qu’à hauteur de 9,6 M€ par les dotations accordées. Il est à noter que les articles L. 123-1 et L. 224-5-3 du code de la sécurité sociale complétés par l’article 69 de la LFSS pour 2007 disposent que l’autorité de tarification n’est pas liée par les conséquences financières des conventions agréées. Ces accords restent cependant opposables aux gestionnaires des établissements qui doivent les appliquer à leurs personnels. Les UGECAM doivent donc rechercher, dans leur organisation et leur fonctionnement, les ressources suffisantes pour les financer.
 
@@ -10617,7 +10613,6 @@ II y aurait eu rupture du principe de neutralité pour l'adossement du régime d
 A cet égard il faut noter que certaines des dispositions de l'adossement ne correspondent pas, pour le régime des IEG, à l'exacte application des règles du régime général : ainsi aucune pension de réversion n'est intégrée dans les « prestations » versées par le régime général pour les «droits
 
 <!-- p. 472 -->
-<!-- pied-page: 3/3 -->
 
 REPONSES DES ORGANISMES 483
 
@@ -10778,10 +10773,8 @@ En outre, l'importance de l'amiante mis en œuvre par le passé justifie encore 
 
 491
 
-###### GLOSSAIRE
-
 <!-- tableau id=p479-t191 pages=479-480 -->
-GLOSSAIRE
+- **Titre** : GLOSSAIRE
 
 | AAD | Allocation d’adoption |
 | --- | --- |
@@ -10862,7 +10855,7 @@ GLOSSAIRE
 GLOSSAIRE
 
 <!-- tableau id=p481-t173 pages=481-482 -->
-493
+- **Titre** : 493
 
 |  |  |
 | --- | --- |
@@ -10947,7 +10940,7 @@ GLOSSAIRE
 GLOSSAIRE
 
 <!-- tableau id=p483-t173 pages=483-484 -->
-495
+- **Titre** : 495
 
 |  |  |
 | --- | --- |
@@ -11029,7 +11022,7 @@ GLOSSAIRE
 GLOSSAIRE
 
 <!-- tableau id=p485-t173 pages=485-486 -->
-497
+- **Titre** : 497
 
 |  |  |
 | --- | --- |

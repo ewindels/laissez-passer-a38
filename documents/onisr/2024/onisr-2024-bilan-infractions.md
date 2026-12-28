@@ -75,7 +75,6 @@ Crédits photos Couverture : Ministère de l'Intérieur/DGPN/SICoP/J.ROCHA, F.BA
 "En application de la loi du 11 mars 1957 (art. 41) et du Code de la propriété intellectuelle du 1er juillet 1992, complétés par la loi du 3 janvier 1995, toute reproduction partielle ou totale à usage collectif de la présente publication est strictement interdite sans autorisation expresse de l'éditeur. Il est rappelé à cet égard que l'usage abusif de la photocopie met en danger l'équilibre économique des circuits du livre ".
 
 <!-- p. 6 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Sources de données
 
@@ -133,7 +132,6 @@ Certaines analyses sont réalisées d’après les don-nées du fichier BAAC (bu
 
 <!-- p. 7 -->
 <!-- entete-page: Sommaire -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 <!-- sommaire -->
   - Mentions — p. 2
@@ -238,7 +236,6 @@ Parmi les 407 300 auteurs d’infractions à la sécurité routière orientés p
 
 <!-- p. 10 -->
 <!-- entete-page: 8 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Vision d’ensemble des infractions en France
 
@@ -271,7 +268,7 @@ FO **
 PM **
 
 <!-- tableau id=p010-t305 pages=10 -->
-4%
+- **Titre** : 4%
 
 |  |
 | --- |
@@ -306,7 +303,6 @@ En 2024, le contrôle automatisé a permis l’envoi de 14,2 millions d’avis d
 
 <!-- p. 11 -->
 <!-- entete-page: 9 -->
-<!-- pied-page: Panorama – Vision d’ensemble des infractions en France -->
 
 Adopté le 10 juillet 1989 avec mise en application à compter du 1ᵉʳ juillet 1992, le système de permis à points attribue un capital maximum de 12 points au conducteur qu’il garde en l’absence d’infractions au code de la route.
 
@@ -370,14 +366,13 @@ Les délits routiers exposent les conducteurs à des sanctions pénales strictes
 
 <!-- p. 12 -->
 <!-- entete-page: 10 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Les infractions
 
 En 2024, 27,6 millions d’infractions (en baisse de - 8,6 % par rapport à 2023) au code de la route ont été relevées : 5,8 M par les forces de l’ordre na-tionales (FO), 14,2 M par le contrôle automatisé (CA) et 7,6 M par les polices municipales (PM).
 
 <!-- tableau id=p012-t141 pages=12 -->
-Nombre d’infractions en 2024 et évolution 2023-2024
+- **Titre** : Nombre d’infractions en 2024 et évolution 2023-2024
 
 |  | Délits |  | Contraventions |  |
 | --- | --- | --- | --- | --- |
@@ -400,7 +395,7 @@ Nombre d’infractions en 2024 et évolution 2023-2024
 | Autres | 4 638 | \+3% | 6 692 | -18% |
 | Total | 1 050 369 | \+10% | 26 512 161 | -9% |
 
-* Défaut de permis, non-assurance et fausses plaques pour les délits. Source : DSR, FO (au 25/03/2025) et ANTAI (au 11/04/2025)
+- **Note** : * Défaut de permis, non-assurance et fausses plaques pour les délits. Source : DSR, FO (au 25/03/2025) et ANTAI (au 11/04/2025)
 <!-- /tableau -->
 
 <!-- tableau id=p012-t369 pages=12 -->
@@ -444,14 +439,13 @@ Parmi les 1,2 million de dépistages de stupéfiants réalisés en 2024 (11,1 % 
 
 <!-- p. 13 -->
 <!-- entete-page: 11 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Aide-mémoire des infractions
 
 La décentralisation du stationnement payant, en vigueur depuis le 1er janvier 2018, fait qu'il n'y a plus d'infractions au stationnement payant relevées par PVe.
 
 <!-- tableau id=p013-t118 pages=13 -->
-De ce fait, le tableau ci-après ne prend pas en compte les infractions pour stationnement payant relevées en 2017 afin d’avoir un périmètre équivalent pour toutes les années.
+- **Titre** : De ce fait, le tableau ci-après ne prend pas en compte les infractions pour stationnement payant relevées en 2017 afin d’avoir un périmètre équivalent pour toutes les années.
 
 |  | 2024 › FO | 2024 › PM | 2024 › CA | 2024 › Total | Evolution 2024-2023 | Evolution 2024-2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -502,7 +496,7 @@ De ce fait, le tableau ci-après ne prend pas en compte les infractions pour sta
 Mises en fourrière par motif d’infractions en 2024
 
 <!-- tableau id=p013-t552 pages=13 -->
-Évolutions récentes des règles de mise en fourrière
+- **Titre** : Évolutions récentes des règles de mise en fourrière
 
 |  | Nombre |
 | --- | --- |
@@ -532,19 +526,15 @@ Mises en fourrière par motif d’infractions en 2024
 | ››› Janvier 2022 | Loi n°2022-52 | Etend la compétence du préfet pour procéder à l'immobilisation et la mise en fourrière immédiate en cas de refus d'obtempérer. |
 | ›› Juillet 2025 | Loi n°2025-622 | Création de l'homicide routier qui prévoit une immobilisation et une mise en fourrière de plein droit des véhicules ayant servi à commettre les délits liés à la conduite avec alcool cumulée à la consommation de stupéfiants. |
 
-* Système d'Information National des Fourrières Automobiles (SIFA)
+- **Note** : * Système d'Information National des Fourrières Automobiles (SIFA)
+- **Source** : DSR/SDPUR Système d’information des fourrières (au 31/10/2025)
 <!-- /tableau -->
-
-Source : DSR/SDPUR Système d’information des fourrières (au 31/10/2025)
 
 <!-- p. 14 -->
 <!-- entete-page: 12 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
-
-#### Aide-mémoire des délits
 
 <!-- tableau id=p014-t064 pages=14 -->
-Aide-mémoire des délits
+- **Titre** : Aide-mémoire des délits
 
 | DELITS | 2017 | 2023 | 2024 | Évolution 2024/2023 | Évolution 2024/2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -615,12 +605,9 @@ Aide-mémoire des délits
 
 <!-- p. 15 -->
 <!-- entete-page: 13 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
-
-#### Aide-mémoire des contraventions relevées par les polices municipales (PM)
 
 <!-- tableau id=p015-t084 pages=15 -->
-Aide-mémoire des contraventions relevées par les polices municipales (PM)
+- **Titre** : Aide-mémoire des contraventions relevées par les polices municipales (PM)
 
 | CONTRAVENTIONS PM | 2017 | 2023 | 2024 | Évolution 2024/2023 | Évolution 2024/2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -663,9 +650,9 @@ Aide-mémoire des contraventions relevées par les polices municipales (PM)
 | › Dépassements irréguliers, par la droite, etc. | 1 417 | 4 385 | 4 649 | \+6,0% | \+228,1% |
 | › Infractions relatives au transport routier | 749 | 5 438 | 6 295 | \+15,8% | \+740,5% |
 | › Autres infractions | 1 745 | 4 690 | 3 204 | -31,7% | \+83,6% |
-<!-- /tableau -->
 
-Source : DSR, ANTAI (au 11/04/2025) Si un automobiliste ne règle pas son stationnement, il s'agit désormais d'une redevance due à la collectivité pour l'occupation de l'espace public appelée "Forfait de Post Stationnement" (FPS). Il n'y a donc plus d'avis de contravention envoyés mais des avis de paiement (APA).
+- **Source** : DSR, ANTAI (au 11/04/2025) Si un automobiliste ne règle pas son stationnement, il s'agit désormais d'une redevance due à la collectivité pour l'occupation de l'espace public appelée "Forfait de Post Stationnement" (FPS). Il n'y a donc plus d'avis de contravention envoyés mais des avis de paiement (APA).
+<!-- /tableau -->
 
 En 2024, plus de 600 collectivités territoriales ont choisi de mettre en place un stationnement payant sur la voirie publique tout au long de l’année ou seulement de manière saisonnière et ont choisi l’ANTAI comme prestataire.
 
@@ -682,12 +669,9 @@ En 2024, plus de 600 collectivités territoriales ont choisi de mettre en place 
 
 <!-- p. 16 -->
 <!-- entete-page: 14 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
-
-#### Aide-mémoire des contraventions relevées par les forces de l’ordre nationales (FO) et le contrôle automatisé (CA)
 
 <!-- tableau id=p016-t085 pages=16 -->
-Aide-mémoire des contraventions relevées par les forces de l’ordre nationales (FO) et le contrôle automatisé (CA)
+- **Titre** : Aide-mémoire des contraventions relevées par les forces de l’ordre nationales (FO) et le contrôle automatisé (CA)
 
 | CONTRAVENTIONS FO | 2017 | 2023 | 2024 | Évolution 2024/2023 | Évolution 2024/2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -741,7 +725,7 @@ Aide-mémoire des contraventions relevées par les forces de l’ordre nationale
 <!-- /tableau -->
 
 <!-- tableau id=p016-t646 pages=16 -->
-EAD : éthylotest anti-démarrage Source : DSR, FO (au 25/03/2025), ANTAI (au 11/04/2025)
+- **Titre** : EAD : éthylotest anti-démarrage Source : DSR, FO (au 25/03/2025), ANTAI (au 11/04/2025)
 
 | CONTRAVENTIONS CA | 2017 | 2023 | 2024 | Évolution 2024/2023 | Évolution 2024/2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -756,13 +740,12 @@ EAD : éthylotest anti-démarrage Source : DSR, FO (au 25/03/2025), ANTAI (au 11
 | › Excès de vitesse d'au moins 50 km/h (ACO envoyés pour véhicules étrangers de pays partenaires) | 2 297 | 2 293 | 1 724 | -24,8% | -24,9% |
 | Feu rouge CA | 533 835 | 343 734 | 273 692 | -20,4% | -48,7% |
 | › Inobservation de l'arrêt imposé par un feu rouge (tricolore ou passage à niveau) | 533 835 | 343 734 | 273 692 | -20,4% | -48,7% |
-<!-- /tableau -->
 
-Source : DSR, ANTAI (au 11/04/2025)
+- **Source** : DSR, ANTAI (au 11/04/2025)
+<!-- /tableau -->
 
 <!-- p. 17 -->
 <!-- entete-page: 15 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Les Indicateurs Locaux de Sécurité Routière (ILSR) des infractions (hors PM) et des retraits de points
 
@@ -913,7 +896,7 @@ Fixes…
 Déplaçables…
 
 <!-- tableau id=p017-t597 pages=17 -->
-1-De montagne 2-Ruraux peu denses 3-Méditerranéens 4-Monopolarisés 5-Multipolarisés 6-A très forte densité 7-Paris et Petite Couronne 8-DROM
+- **Titre** : 1-De montagne 2-Ruraux peu denses 3-Méditerranéens 4-Monopolarisés 5-Multipolarisés 6-A très forte densité 7-Paris et Petite Couronne 8-DROM
 
 |  |  | Evolution ACO PVe 2024-2023 | Evolution ACO PVe 2024-2017 | Départements d'infraction › Nombre d'ACO PVe en 2024 pour 1 000 hab. | Indicateurs selon les familles de départements › Départements d'infraction › Nombre de dépista ges alcool pour 1000 hab. | Indicateurs selon les familles de départements › Départements d'infraction › Taux de dépista ges alcool positifs | Indicateurs selon les familles de départements › Nombre de dépista ges stup pour 1000 hab. | Indicateurs selon les familles de départements › Taux de dépista ges stup positifs | Indicateurs selon les familles de départements › Nombre de points retirés pour 1000 hab. | en 2024 › Alcool et/ou stup | en 2024 › Départements de résidence › Part › Alcool et/ou stup | Départements de résidence de points retirés pour des infractions … Usage du Téléphone Vitesse ou oreillette | Départements de résidence de points retirés pour des infractions … Usage du Téléphone Vitesse ou oreillette | de points retirés pour des Non-respect du Stop ou du feu rouge |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -927,18 +910,15 @@ Déplaçables…
 | 8 | DROM | -0,5% | \+36,6% | 83 | 75 | 3,3% | 9 | 13,9% | 127 |  | 9% | 30% | 25% | 12% |
 | France métropolitaine |  | \+0,7% | -48,8% | 68 | 125 | 1,7% | 18 | 9,6% | 127 |  | 8% | 50% | 15% | 14% |
 | France métropolitaine + DROM |  | \+0,6% | -47,5% | 69 | 123 | 1,7% | 18 | 9,6% | 170 |  | 8% | 49% | 15% | 14% |
-<!-- /tableau -->
 
-Sources : Insee ; bilan démographique 2024 – populations estimées au 1er janvier 2025. DSR, ANTAI (au 11/04/2025), FO-Remontées préfectorales (au 25/03/2025) et GNDC (au 22/05/2025)
+- **Source** : Insee ; bilan démographique 2024 – populations estimées au 1er janvier 2025. DSR, ANTAI (au 11/04/2025), FO-Remontées préfectorales (au 25/03/2025) et GNDC (au 22/05/2025)
+<!-- /tableau -->
 
 <!-- p. 18 -->
 <!-- entete-page: 16 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
-
-#### Indicateurs départementaux des infractions (hors PM) et retraits de points en 2024
 
 <!-- tableau id=p018-t085 pages=18-19 -->
-Indicateurs départementaux des infractions (hors PM) et retraits de points en 2024
+- **Titre** : Indicateurs départementaux des infractions (hors PM) et retraits de points en 2024
 
 |  |  | Départements d'infraction › Evolution ACO PVe 2024-2023 | Départements d'infraction › Evolution ACO PVe 2024-2017 | Départements d'infraction › Nombre d'ACO PVe en 2024 pour 1000 hab. | Départements d'infraction › Nombre de dépista ges alcool pour 1000 hab. | Départements d'infraction › Taux de dépista ges alcool positifs | Départements d'infraction › Nombre de dépista ges stup pour 1000 hab. | Départements d'infraction › Taux de dépista ges stup positifs | Départements de résidence › Nombre de points retirés pour 1000 hab. | Départements de résidence › Part de points retirés pour des infractions … › Vitesse | Départements de résidence › Part de points retirés pour des infractions … › Alcool et/ou stup | Départements de résidence › Part de points retirés pour des infractions … › Usage du Télépho ne ou oreillette | Départements de résidence › Part de points retirés pour des infractions … › Non-respect du Stop ou du feu rouge |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1050,20 +1030,18 @@ Indicateurs départementaux des infractions (hors PM) et retraits de points en 2
 
 <!-- p. 19 -->
 <!-- entete-page: 17 -->
-<!-- pied-page: Panorama - Indicateurs départementaux des contraventions et retraits de points en 2024 -->
 
 Sources : Insee ; bilan démographique 2024 – populations estimées au 1er janvier 2025. DSR, ANTAI (au 11/04/2025), FO-Remontées préfectorales (au 25/03/2025) et GNDC (au 22/05/2025)
 
 <!-- p. 20 -->
 <!-- entete-page: 18 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Le permis à points
 
 En 2024, le nombre d’infractions ayant entraîné un retrait de points s’élève à 6,3 millions, en baisse de - 48 % par rapport à 2023. Cette baisse correspond au volume d’infractions pour un excès de vitesse inférieur à 5 km/h qui entraînait le retrait d’1 point jusqu’au 31 décembre 2023.
 
 <!-- tableau id=p020-t172 pages=20 -->
-Le nombre de points retirés s’établit à 11,7 millions, en baisse de - 25 %.
+- **Titre** : Le nombre de points retirés s’établit à 11,7 millions, en baisse de - 25 %.
 
 |  | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- |
@@ -1074,7 +1052,7 @@ Le nombre de points retirés s’établit à 11,7 millions, en baisse de - 25 %.
 | Capital initial rétabli après 2 ou 3 ans (nb permis) | 5 653 047 | 5 903 163 | 7 833 624 |
 | Récupération d’un point au bout de 6 mois / 1 an * (nb permis) | 6 565 660 | 6 574 960 | 6 872 238 |
 
-* sans nouvelle infraction entraînant un retrait de 1 point. Source : DSR/GNDC (au 22/05/2025)
+- **Note** : * sans nouvelle infraction entraînant un retrait de 1 point. Source : DSR/GNDC (au 22/05/2025)
 <!-- /tableau -->
 
 <!-- tableau id=p020-t305 pages=20 -->
@@ -1133,12 +1111,9 @@ En 2024, 24 872 stages ont été organisés au profit de 320 402 stagiaires : so
 
 <!-- p. 21 -->
 <!-- entete-page: 19 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
-
-#### Aide-mémoire sur le permis à points
 
 <!-- tableau id=p021-t064 pages=21 -->
-Aide-mémoire sur le permis à points
+- **Titre** : Aide-mémoire sur le permis à points
 
 |  | 2017 | 2022 | 2023 | 2024 | Ecart 2023-2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -1194,14 +1169,13 @@ Délai exceptionnel lors du retrait de points : Sur le dernier trimestre 2023, u
 
 <!-- p. 22 -->
 <!-- entete-page: 20 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Les condamnations en 2023
 
 Cette synthèse est basée sur les données provisoires 2023 fournies par le Ministère de la Justice.
 
 <!-- tableau id=p022-t117 pages=22 -->
-Synthèse des affaires traitées par le parquet en 2023
+- **Titre** : Synthèse des affaires traitées par le parquet en 2023
 
 |  | Ensemble | dont circulation routière (CR) | Part CR |
 | --- | --- | --- | --- |
@@ -1217,12 +1191,12 @@ Synthèse des affaires traitées par le parquet en 2023
 | avec sursis total | 131 434 | 31 564 | 24% |
 | dont DDSE* peine | 962 | 405 | 42% |
 | dont amende | 194 847 | 124 380 | 64% |
+
+- **Source** : ministère de la justice, SG, SSER, fichier statistique du Ca-sier judiciaire national des personnes physiques. Champ : France
 <!-- /tableau -->
 
-Source : ministère de la justice, SG, SSER, fichier statistique du Ca-sier judiciaire national des personnes physiques. Champ : France
-
 <!-- tableau id=p022-t314 pages=22 -->
-Durée moyenne de la procédure en 2023
+- **Titre** : Durée moyenne de la procédure en 2023
 
 | Infractions | Délais en mois |
 | --- | --- |
@@ -1248,7 +1222,7 @@ Durée moyenne de la procédure en 2023
 <!-- /tableau -->
 
 <!-- tableau id=p022-t578 pages=22 -->
-Source : ministère de la justice, SG, SSER, fichier statistique du Ca-sier judiciaire national des personnes physiques. Champ : France
+- **Titre** : Source : ministère de la justice, SG, SSER, fichier statistique du Ca-sier judiciaire national des personnes physiques. Champ : France
 
 | Répartition des peines selon le type, en distinguant les infractions routières des autres, en 2023 |
 | --- |
@@ -1286,14 +1260,13 @@ La moitié des peines d’emprisonnement pour infractions routières ont une dur
 
 <!-- p. 23 -->
 <!-- entete-page: 21 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Aide-mémoire des auteurs et condamnations en 2023
 
 En 2023, 407 285 auteurs ont été orientés par les parquets. Parmi les 332 125 auteurs poursuivables, 18 726 (6 %) ont fait l’objet d’un classement sans suite pour inopportunité des poursuites, soit parce que l’auteur, bien que connu, n’a pas pu être retrouvé, soit parce que celui-ci s’est mis en conformité avec la loi de sa propre initiative ou que l’infraction était de faible gravité.
 
 <!-- tableau id=p023-t134 pages=23 -->
-Les amendes forfaitaires délictuelles (AFD) ne sont pas incluses dans le bilan des condamnations traitées par les parquets
+- **Titre** : Les amendes forfaitaires délictuelles (AFD) ne sont pas incluses dans le bilan des condamnations traitées par les parquets
 
 |  | Auteurs dans les affaires non poursuivables › CSS* pour défaut d'élucidation | Auteurs dans les affaires non poursuivables › CSS* pour infraction non poursuivable | Auteurs dans les affaires non poursuivables › Total non poursuivables | Auteurs dans les affaires poursuivables › CSS* pour inopportunité des poursuites | Auteurs dans les affaires poursuivables › Procédure alternative aux poursuites réussie › Total dont procédures composition pénale alternatives exécutée | Auteurs dans les affaires poursuivables › Poursuites | Auteurs dans les affaires poursuivables › Total poursuivables | Total auteurs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1320,7 +1293,7 @@ Les amendes forfaitaires délictuelles (AFD) ne sont pas incluses dans le bilan 
 | Atteinte au domaine public / Barrière de dégel / Interdiction et restriction de circulation | nc | 641 | 641 | 328 | nc nc | 468 | nc | 1 968 |
 | Autre infraction sur usage des voies | 39 | 154 | 193 | 131 | 423 35 | 191 | 745 | 938 |
 
-* CSS : Classement sans suite ASV : Alcool, stupéfiant et vitesse, la famille des règles de conduite regroupe plus d’infractions côté justice que côté infractions relevées. nc : effectif non communiqué en raison du secret statistique ; *Cellules fusionnées en raison du secret statistique Les données 2023 sont provisoires (15 % d'estimation). Source : ministère de la justice, SG, SSER, fichier statistique Cassiopée. En 2023, 227 009 condamnations ont sanctionné 328 589 infractions (principales) relevant de la sécurité routière.
+- **Note** : * CSS : Classement sans suite ASV : Alcool, stupéfiant et vitesse, la famille des règles de conduite regroupe plus d’infractions côté justice que côté infractions relevées. nc : effectif non communiqué en raison du secret statistique ; *Cellules fusionnées en raison du secret statistique Les données 2023 sont provisoires (15 % d'estimation). Source : ministère de la justice, SG, SSER, fichier statistique Cassiopée. En 2023, 227 009 condamnations ont sanctionné 328 589 infractions (principales) relevant de la sécurité routière.
 <!-- /tableau -->
 
 <!-- tableau id=p023-t475 pages=23 -->
@@ -1358,12 +1331,11 @@ Les amendes forfaitaires délictuelles (AFD) ne sont pas incluses dans le bilan 
 
 <!-- p. 24 -->
 <!-- entete-page: 22 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Aide-mémoire des auteurs d’infractions condamnés et des peines prononcées
 
 <!-- tableau id=p024-t123 pages=24 -->
-Auteurs d’infractions condamnés dans le cadre de la circulation routière en 2023, selon les infractions principales
+- **Titre** : Auteurs d’infractions condamnés dans le cadre de la circulation routière en 2023, selon les infractions principales
 
 |  | Mineurs › H | Mineurs › F | 18-24 ans › H | 18-24 ans › F | 25-34 ans › H | 25-34 ans › F | 35-44 ans › H | 35-44 ans › F | 45-54 ans › H | 45-54 ans › F | 55-64 ans › H | 55-64 ans › F | 65-74 ans › H | 65-74 ans › F | 75 ans et plus › H | 75 ans et plus › F | Total › H | Total › F | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1428,12 +1400,11 @@ H : homme, F : femme <5 : effectif non nul inférieur à 5, non communiqué en r
 
 <!-- p. 25 -->
 <!-- entete-page: 23 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### État du permis de conduire
 
 <!-- tableau id=p025-t118 pages=25 -->
-En 2024, 79 % des conducteurs ont toujours 12 points sur leur permis. 11,7 millions de points ont été retirés et 6,9 millions ont été récupérés en moins d’un an sans nouvelle infraction.
+- **Titre** : En 2024, 79 % des conducteurs ont toujours 12 points sur leur permis. 11,7 millions de points ont été retirés et 6,9 millions ont été récupérés en moins d’un an sans nouvelle infraction.
 
 | Évolution des pertes et restitutions de points de 2008 à 2024 |
 | --- |
@@ -1597,12 +1568,11 @@ Les 227 000 condamnations pour des délits à la sécurité routière peuvent ê
 
 <!-- p. 28 -->
 <!-- entete-page: 26 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Les délits relevés par les forces de l’ordre
 
 <!-- tableau id=p028-t074 pages=28 -->
-Évolution des délits
+- **Titre** : Évolution des délits
 
 | 2017 | 2019 | 2023 | 2024 | Evol. 2017-2024 | Evol. 2019-2024 | Evol. 2023-2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1640,13 +1610,13 @@ Milliers
 0
 
 <!-- tableau id=p028-t356 pages=28 -->
-Assurance Délit de fuite Permis de conduire Alcoolémie Stupéfiants Refus et entrave Plaques Alcool et stupéfiants
+- **Titre** : Assurance Délit de fuite Permis de conduire Alcoolémie Stupéfiants Refus et entrave Plaques Alcool et stupéfiants
 
 |  |  |
 | --- | --- |
 | Transport routier Autres 0,1% 0,4% BHI 3,2% | Alcoolémie 10,9% |
 
-Source : DSR, FO (au 25/03/2025) Répartition des délits en 2024
+- **Source** : DSR, FO (au 25/03/2025) Répartition des délits en 2024
 <!-- /tableau -->
 
 Alcool et stupéfiants
@@ -1732,12 +1702,11 @@ En revanche, les délits pour conduite après usage de stupéfiants et pour non 
 
 <!-- p. 29 -->
 <!-- entete-page: 27 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Les amendes forfaitaires délictuelles (AFD)
 
 <!-- tableau id=p029-t117 pages=29 -->
-En 2024, 232 740 AFD ont été relevées, en hausse de + 29 % par rapport à 2023 ; 22 % des délits sont traités par AFD. Évolution des AFD depuis 2019
+- **Titre** : En 2024, 232 740 AFD ont été relevées, en hausse de + 29 % par rapport à 2023 ; 22 % des délits sont traités par AFD. Évolution des AFD depuis 2019
 
 | AFD | 2017 | 2019 | 2023 | 2024 |
 | --- | --- | --- | --- | --- |
@@ -1745,12 +1714,12 @@ En 2024, 232 740 AFD ont été relevées, en hausse de + 29 % par rapport à 202
 | Sans permis | - | 13 962 | 25 653 | 34 170 |
 | Sans correspondance de permis avec la catégorie de VT | - | 1 668 | 3 235 | 4 052 |
 | Total | - | 57 316 | 181 143 | 232 740 |
+
+- **Source** : DSR, FO (au 25/03/2025) et ANTAI (au 11/04/2025) *Lecture : de 2019 à 2024, le nombre d'AFD sans assurance a aug-menté en moyenne de 36,1 % par an.
 <!-- /tableau -->
 
-Source : DSR, FO (au 25/03/2025) et ANTAI (au 11/04/2025) *Lecture : de 2019 à 2024, le nombre d'AFD sans assurance a aug-menté en moyenne de 36,1 % par an.
-
 <!-- tableau id=p029-t240 pages=29 -->
-Évolution des délits hors AFD depuis 2019
+- **Titre** : Évolution des délits hors AFD depuis 2019
 
 | Non AFD | 2017 | 2019 | 2023 | 2024 |
 | --- | --- | --- | --- | --- |
@@ -1758,9 +1727,9 @@ Source : DSR, FO (au 25/03/2025) et ANTAI (au 11/04/2025) *Lecture : de 2019 à 
 | Sans permis | 73 178 | 67 612 | 60 526 | 54 708 |
 | Sans correspondance de permis avec la catégorie de VT | 1 972 | 3 008 | 2 436 | 2 271 |
 | Total | 155 545 | 162 387 | 167 918 | 130 520 |
-<!-- /tableau -->
 
-Source : DSR, FO (au 25/03/2025) et ANTAI (au 11/04/2025) *Lecture : de 2023 à 2024, le nombre d'AFD sans permis a diminué en moyenne de -9,6 % par an.
+- **Source** : DSR, FO (au 25/03/2025) et ANTAI (au 11/04/2025) *Lecture : de 2023 à 2024, le nombre d'AFD sans permis a diminué en moyenne de -9,6 % par an.
+<!-- /tableau -->
 
 ###### Évolution des délits de non assurance et non permis selon le mode de poursuite depuis 2017
 
@@ -1805,7 +1774,7 @@ AFD
 non AFD
 
 <!-- tableau id=p029-t588 pages=29 -->
-Source : DSR, FO (au 25/03/2025) et ANTAI (au 11/04/2025)
+- **Titre** : Source : DSR, FO (au 25/03/2025) et ANTAI (au 11/04/2025)
 
 | Répartition des délits selon la procédure retenue (AFD et non-AFD) en 2024 |
 | --- |
@@ -1841,14 +1810,13 @@ En 2023, parmi les condamnations² pour infractions à la sécurité routière, 
 
 <!-- p. 30 -->
 <!-- entete-page: 28 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Les retraits de points dans le cadre des délits
 
 En 2024, 113 700 délits routiers ont entraîné le retrait de 717 400 points sur les permis de conduire. 87 % des points retirés l’ont été à des hommes et 13 % à des femmes.
 
 <!-- tableau id=p030-t140 pages=30 -->
-Évolution des délits ayant entraîné un retrait de points depuis 2017
+- **Titre** : Évolution des délits ayant entraîné un retrait de points depuis 2017
 
 |  | 2017 | 2019 | 2023 | 2024 | Evolution › 2017-2024 | Evolution › 2023-2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1858,13 +1826,11 @@ En 2024, 113 700 délits routiers ont entraîné le retrait de 717 400 points su
 | Nombre de délits constatés |  |  | \+1,6% |  | \+0,6% |  |
 | Points retirés pour les délits |  |  | \+2,3% |  | \+1,4% |  |
 
-* Lecture : de 2017-2024, le nombre de délits constatés a augmenté en moyenne de 1,6 % par an.
+- **Note** : * Lecture : de 2017-2024, le nombre de délits constatés a augmenté en moyenne de 1,6 % par an.
 <!-- /tableau -->
 
-###### Évolution de délits traités et de points retirés entre 2017 et 2024
-
 <!-- tableau id=p030-t273 pages=30 -->
-Évolution de délits traités et de points retirés entre 2017 et 2024
+- **Titre** : Évolution de délits traités et de points retirés entre 2017 et 2024
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1891,7 +1857,7 @@ En 2024, 113 700 délits routiers ont entraîné le retrait de 717 400 points su
 <!-- /tableau -->
 
 <!-- tableau id=p030-t628 pages=30 -->
-Source : DSR/GNDC (au 22/05/2025)
+- **Titre** : Source : DSR/GNDC (au 22/05/2025)
 
 | Évolution des points retirés pour des délits par sexe depuis 2010 |
 | --- |
@@ -1923,7 +1889,6 @@ En 2024, 1 100 permis ont été invalidés pour solde de points nul à la suite 
 
 <!-- p. 31 -->
 <!-- entete-page: 29 -->
-<!-- pied-page: Les délits – Les retraits de points dans le cadre des délits -->
 
 Répartition des points retirés pour les principaux délits selon le sexe des auteurs
 
@@ -1954,7 +1919,7 @@ Toutes infractions confondues
 ###### - 96 % pour récidives d’excès de vitesse d’au moins 50 km/h, - 94 % pour défaut de plaques, refus et entrave, - 90 % pour conduite malgré une suspension de
 
 <!-- tableau id=p031-t218 pages=31 -->
-Hommes Femmes
+- **Titre** : Hommes Femmes
 
 |  |
 | --- |
@@ -2219,7 +2184,6 @@ Total
 
 <!-- p. 32 -->
 <!-- entete-page: 30 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Traitement des infractions par la justice en 2023
 
@@ -2302,7 +2266,7 @@ Autres infractions de circulation routière
 0% 20% 40% 60% 80% 100%
 
 <!-- tableau id=p032-t328 pages=32 -->
-Ordonnances pénales CRPC Jugements du tribunal
+- **Titre** : Ordonnances pénales CRPC Jugements du tribunal
 
 |  |
 | --- |
@@ -2370,7 +2334,7 @@ dont HI avec alcool ou stupéfiants
 Ordonnances pénales CRPC Jugements du tribunal
 
 <!-- tableau id=p032-t622 pages=32 -->
-Source : Ministère de la Justice/SG/SSER – fichier statistique du Ca-sier judiciaire national et de Cassiopée. Champ : France Évolution des condamnations
+- **Titre** : Source : Ministère de la Justice/SG/SSER – fichier statistique du Ca-sier judiciaire national et de Cassiopée. Champ : France Évolution des condamnations
 
 |  | 2017 | 2022 | 2023 | Evolution › 2023-2022 | Evolution › 2023-2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -2381,7 +2345,7 @@ Source : Ministère de la Justice/SG/SSER – fichier statistique du Ca-sier jud
 | Autres infractions routières | 652 | 2 097 | 2 364 | \+12,7% | \+262,6% |
 | Total | 220 127 | 216 413 | 227 009 | \+4,9% | \+3,1% |
 
-Source : ministère de la justice/SG/SEM/SDSE, fichier statistique du Casier judiciaire national
+- **Source** : ministère de la justice/SG/SEM/SDSE, fichier statistique du Casier judiciaire national
 <!-- /tableau -->
 
 L’acte de poursuite est l’action engagée par le procureur de la République à l’encontre d’une per-sonne suspectée d’être l’auteur d’une infraction. Elle consiste le plus souvent en la saisine de la ju-ridiction de jugement compétente pour juger de l’infraction : le tribunal de police pour les con-traventions, et le tribunal correctionnel pour les délits, qui sont tous deux présidés par des ma-gistrats du siège, les juges. Tant qu’il n’a pas été déclaré coupable et condamné, le prévenu reste présumé innocent. Si, à l’issue de l’audience, le tribunal déclare le prévenu coupable des faits qui lui étaient repro-chés, il peut alors le condamner à différentes peines, dans la limite des peines encourues pour l’infraction prévues par la loi (peines d’amendes, peines d’emprisonnement pour les délits...). Cer-taines peines sont parfois obligatoires, par exemple l’annulation du permis de conduire en cas de récidive de conduite sous l’emprise de l’alcool, ou encore la confiscation du véhicule ayant servi à commettre l’infraction. Enfin, la déclaration de cul-pabilité peut également entraîner un retrait de points sur le permis de conduire de la personne condamnée, en fonction de l’infraction commise.
@@ -2400,14 +2364,11 @@ En 2023, 227 000 condamnations ont été prononcées : 139 500 ordonnances péna
 
 <!-- p. 33 -->
 <!-- entete-page: 31 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Profil des auteurs condamnés en 2023
 
-###### Nombre d’auteurs d’infractions condamnés, la part d’hommes et l’âge médian par type d’infrac-tion
-
 <!-- tableau id=p033-t100 pages=33 -->
-Nombre d’auteurs d’infractions condamnés, la part d’hommes et l’âge médian par type d’infrac-tion
+- **Titre** : Nombre d’auteurs d’infractions condamnés, la part d’hommes et l’âge médian par type d’infrac-tion
 
 | Type d'infraction | Nombre % H | Âge médian (ans) |
 | --- | --- | --- |
@@ -2530,7 +2491,7 @@ Population
 0% 20% 40% 60% 80% 100%
 
 <!-- tableau id=p033-t493 pages=33 -->
-moins de 18 ans 18-24 ans 25-34 ans 35-44 ans 45-54 ans 55-64 ans 65-74 ans 75 ans et plus
+- **Titre** : moins de 18 ans 18-24 ans 25-34 ans 35-44 ans 45-54 ans 55-64 ans 65-74 ans 75 ans et plus
 
 |  |
 | --- |
@@ -2673,7 +2634,6 @@ Les blessures et homicides involontaires concernent d’abord les hommes de 25-3
 
 <!-- p. 34 -->
 <!-- entete-page: 32 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Les peines prononcées en 2023
 
@@ -2710,7 +2670,7 @@ culpabilité
 Peines
 
 <!-- tableau id=p034-t412 pages=34 -->
-Nombre de condamnations selon la nature et mode d'exécution de la peine
+- **Titre** : Nombre de condamnations selon la nature et mode d'exécution de la peine
 
 |  | 2017 | 2023 | Evol. 2017-2023 |
 | --- | --- | --- | --- |
@@ -2722,9 +2682,9 @@ Nombre de condamnations selon la nature et mode d'exécution de la peine
 | Mesures et sanctions éducatives | 1 258 | 877 | -30,3% |
 | Dispenses de peine | 433 | 304 | -29,8% |
 | Toutes condamnations | 255 179 | 227 009 | -11,0% |
-<!-- /tableau -->
 
-Source : ministère de la justice, SG, SSER, fichier statistique du Casier judiciaire national.
+- **Source** : ministère de la justice, SG, SSER, fichier statistique du Casier judiciaire national.
+<!-- /tableau -->
 
 Répartition globale des peines prononcées pour les infractions routières en 2017 et en 2024
 
@@ -2782,7 +2742,6 @@ L’amende est la peine la plus fréquente : en 2023, plus de 124 000 peines d�
 
 <!-- p. 35 -->
 <!-- entete-page: 33 -->
-<!-- pied-page: Les délits - Les peines prononcées en 2023 -->
 
 Répartition des peines principales prononcées par famille d’infraction en 2023
 
@@ -2853,7 +2812,7 @@ Homicides involontaires
 S’agissant des infractions « papiers » (regroupant la conduite sans permis, malgré une suspension de permis, le défaut d'assurance et de plaques), 60 % des peines principales étaient des amendes, 12 % de l’emprisonnement ferme ou en partie ferme et 11 % de l’emprisonnement avec sursis total.
 
 <!-- tableau id=p035-t272 pages=35 -->
-Amende Peines de substitution Emprisonnement avec sursis total Emprisonnement ferme ou en partie ferme Autres
+- **Titre** : Amende Peines de substitution Emprisonnement avec sursis total Emprisonnement ferme ou en partie ferme Autres
 
 |  |
 | --- |
@@ -2900,7 +2859,7 @@ Nombre d'emprisonnements fermes ou partie ferme
 En 2023, 14 300 emprisonnements fermes ou partie ferme ont été prononcés suite à des infractions routières (y compris BHI). Ce nombre est important pour les infractions multiples suivantes : « papiers », conduite en état alcoolique et conduite après usage de stupéfiants.
 
 <!-- tableau id=p035-t537 pages=35 -->
-infraction unique infractions multiples
+- **Titre** : infraction unique infractions multiples
 
 |  |
 | --- |
@@ -3000,7 +2959,6 @@ Les principales contraventions relevées concernent :
 
 <!-- p. 38 -->
 <!-- entete-page: 36 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Les contraventions relevées selon le corps verbalisateur
 
@@ -3009,7 +2967,7 @@ En 2024, 14,2 millions de contraventions ont été relevées par le contrôle au
 Seules les contraventions relevées par les PM sont en hausse par rapport à 2023.
 
 <!-- tableau id=p038-t170 pages=38 -->
-Évolution des infractions contraventionnelles depuis 2017
+- **Titre** : Évolution des infractions contraventionnelles depuis 2017
 
 |  | 2017 | 2023 | 2024 | Evolution 2023-2024 | 2017-2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -3020,7 +2978,7 @@ Seules les contraventions relevées par les PM sont en hausse par rapport à 202
 <!-- /tableau -->
 
 <!-- tableau id=p038-t259 pages=38 -->
-Source : DSR, FO (au 25/03/2025) et ANTAI (au 11/04/2025)
+- **Titre** : Source : DSR, FO (au 25/03/2025) et ANTAI (au 11/04/2025)
 
 | Évolution du nombre de contraventions selon le corps verbalisateur (FO-PM-CA) de 2017 à 2024 |
 | --- |
@@ -3046,7 +3004,7 @@ Hors stationnement FO
 52%
 
 <!-- tableau id=p038-t587 pages=38 -->
-Hors stationnement PM
+- **Titre** : Hors stationnement PM
 
 |  |
 | --- |
@@ -3098,14 +3056,13 @@ L’augmentation des infractions aux règles de priorité (+ 52 %) est portée p
 
 <!-- p. 39 -->
 <!-- entete-page: 37 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Les contraventions relevées par les polices municipales (PM)
 
 En 2024, 7,6 millions de contraventions ont été relevées par les PM (+31,4 % par rapport à 2017, - 0,3 % par rapport à 2023).
 
 <!-- tableau id=p039-t155 pages=39 -->
-Nombre et part de contraventions relevées par les polices municipales (PM) en 2024
+- **Titre** : Nombre et part de contraventions relevées par les polices municipales (PM) en 2024
 
 |  | Contraventions PM | % |
 | --- | --- | --- |
@@ -3122,7 +3079,7 @@ Nombre et part de contraventions relevées par les polices municipales (PM) en 2
 | Autres | 3 204 | 0,0% |
 | Total | 7 491 033 | 100,0% |
 
-* : permis de conduire, assurance, plaques ** : téléphone, oreillettes, voies autorisées, respect de la signalisation Source : DSR, ANTAI (au 11/04/2025), FO (au 25/03/2025/
+- **Note** : * : permis de conduire, assurance, plaques ** : téléphone, oreillettes, voies autorisées, respect de la signalisation Source : DSR, ANTAI (au 11/04/2025), FO (au 25/03/2025/
 <!-- /tableau -->
 
 Évolution des principales familles de contraventions PM (en milliers d’ACO) entre 2017 et 2024
@@ -3146,7 +3103,7 @@ Milliers
 0
 
 <!-- tableau id=p039-t539 pages=39 -->
-Vitesse Règles adm. * Règles cond.** Règles priorité Equip. utilisateurs Etat des véhicules
+- **Titre** : Vitesse Règles adm. * Règles cond.** Règles priorité Equip. utilisateurs Etat des véhicules
 
 |  |
 | --- |
@@ -3174,14 +3131,13 @@ En 2024, 6,4 millions de contraventions ont été relevées pour stationnement d
 
 <!-- p. 40 -->
 <!-- entete-page: 38 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Les contraventions relevées par les forces de l’ordre nationales (FO)
 
 En 2024, 4,7 millions de contraventions ont été relevées par les FO (- 24 % par rapport à 2017, stable par rapport à 2023).
 
 <!-- tableau id=p040-t155 pages=40 -->
-Nombre et part de contraventions relevées par les forces de l’ordre nationales (FO) en 2024
+- **Titre** : Nombre et part de contraventions relevées par les forces de l’ordre nationales (FO) en 2024
 
 |  | Contraventions FO | % |
 | --- | --- | --- |
@@ -3218,9 +3174,9 @@ Milliers
 | --- |
 | *: permis de conduire, assurance et plaques ** : téléphone, oreillettes, voies autorisées, respect de la signalisation Source : DSR, FO (au 25/03/2025), ANTAI (au 11/04/2025) Répartition des contraventions relevées par les forces de l’ordre en 2024 |
 | 1,5% 0,8% 0,5% Stationnement dangereux 3,1% Règles de conduite 0,1% Règles administratives 4,9% 6,6% Vitesse Règles de priorité 25,7% Equipement des utilisateurs 12,0% Equipement des véhicules Dépassement 27,5% 17,4% Alcoolémie ≤ 0,8 g/L Transport routier Autres infractions |
-<!-- /tableau -->
 
-Source : DSR, FO (au 25/03/2025), ANTAI (au 11/04/2025)
+- **Source** : DSR, FO (au 25/03/2025), ANTAI (au 11/04/2025)
+<!-- /tableau -->
 
 En 2024, 1,3 million de contraventions relevées par les forces de l’ordre concernent le non-respect des règles de conduite (téléphone, oreillettes, voies autorisées, respect de la signalisation routière), soit 28 % du total. En 2024, une infraction spécifique a été créée pour les jeux olympiques et paralympiques (JOP) : 154 000 contraventions ont été relevées pour circulation d’un véhicule non autorisé sur une voie réservée pour les JOP. Mais même sans cette infraction, les infractions au non-respect des règles de conduite sont en hausse, et ce depuis 2017. 503 000 infractions sanctionnent l’usage du téléphone portable en conduisant (+ 6 % par rapport à 2023 et + 39 % par rapport à 2017) et 43 800 le port d’oreillettes.
 
@@ -3242,7 +3198,6 @@ En 2024, 1,3 million de contraventions relevées par les forces de l’ordre con
 
 <!-- p. 41 -->
 <!-- entete-page: 39 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Les contraventions par département relevées par les FO
 
@@ -3276,12 +3231,11 @@ Source : ANTAI – ACO PVe 2024 (hors PM) (au 25/03/2025)
 
 <!-- p. 42 -->
 <!-- entete-page: 40 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Les contraventions relevées par le contrôle automatisé (CA)
 
 <!-- tableau id=p042-t096 pages=42 -->
-Répartition des radars par type de modèle
+- **Titre** : Répartition des radars par type de modèle
 
 |  | Au 01/01/2024 | Au 01/01/2025 |
 | --- | --- | --- |
@@ -3306,7 +3260,7 @@ Répartition des radars par type de modèle
 <!-- /tableau -->
 
 <!-- tableau id=p042-t361 pages=42 -->
-Changement de méthode de comptage au 01/01/2025 Source : DSR-DCA Répartition des ACO (avis de contravention) par type de radar et leur taux de disponibilité en 2023 et 2024
+- **Titre** : Changement de méthode de comptage au 01/01/2025 Source : DSR-DCA Répartition des ACO (avis de contravention) par type de radar et leur taux de disponibilité en 2023 et 2024
 
 |  | ACO 2023 | Taux dispo. | ACO 2024 | Taux dispo. |
 | --- | --- | --- | --- | --- |
@@ -3377,7 +3331,6 @@ Parmi le 1 million de points retirés pour l’infraction de non-respect du feu 
 
 <!-- p. 43 -->
 <!-- entete-page: 41 -->
-<!-- pied-page: Contraventions – Les contraventions relevées par le contrôle automatisé (CA) -->
 
 Envoi des avis de contravention aux pays européens (partenaires et non partenaires) au titre du contrôle automatisé en 2024
 
@@ -3458,7 +3411,7 @@ Chypre
 Malte
 
 <!-- tableau id=p043-t292 pages=43 -->
-Source : DSR, ANTAI (au 11/04/2025) Nombre d’avis de contraventions initiaux envoyés à l’étranger en 2023 et 2024
+- **Titre** : Source : DSR, ANTAI (au 11/04/2025) Nombre d’avis de contraventions initiaux envoyés à l’étranger en 2023 et 2024
 
 |  | 2023 | 2024 | Evolution 2024/2023 |
 | --- | --- | --- | --- |
@@ -3483,10 +3436,10 @@ Source : DSR, ANTAI (au 11/04/2025) Nombre d’avis de contraventions initiaux e
 | › Autres pays non partenaires | 313 436 | 260 963 | -16,7% |
 | Total | 2 617 383 | 2 086 079 | -20,3% |
 
+- **Source** : DSR, ANTAI (au 11/04/2025), en date de remise à la poste
+
 *Report de l’envoi d’une partie des ACO 2023 sur 2024
 <!-- /tableau -->
-
-Source : DSR, ANTAI (au 11/04/2025), en date de remise à la poste
 
 Part des ACO vitesses des plaques étrangères relevées par le CA en 2024
 
@@ -3538,7 +3491,6 @@ Dans les Ardennes, la Creuse, la Haute-Saône et la Haute-Savoie, les ACO issus 
 
 <!-- p. 44 -->
 <!-- entete-page: 42 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Les retraits de points dans le cadre des contraventions
 
@@ -3549,12 +3501,12 @@ Environ 2 millions de points retirés en 2024 concer-naient des infractions 2023
 | --- | --- | --- | --- | --- |
 | Contraventions | 10 666 592 | 11 507 848 | 11 998 124 | 6 151 174 |
 | Points retirés | 14 537 412 | 15 608 693 | 15 133 775 | 11 022 991 |
+
+- **Source** : DSR/GNDC (au 22/05/2025)
 <!-- /tableau -->
 
-Source : DSR/GNDC (au 22/05/2025)
-
 <!-- tableau id=p044-t221 pages=44 -->
-Nombre de contraventions et points retirés pour ces dernières en 2024
+- **Titre** : Nombre de contraventions et points retirés pour ces dernières en 2024
 
 |  | Contraventions traitées | Points retirés |
 | --- | --- | --- |
@@ -3568,9 +3520,9 @@ Nombre de contraventions et points retirés pour ces dernières en 2024
 | Ceintures | 96 883 | 294 082 |
 | Casques | 2 452 | 7 496 |
 | Total | 6 151 174 | 11 022 991 |
-<!-- /tableau -->
 
-Source : DSR/GNDC (au 22/05/2025)
+- **Source** : DSR/GNDC (au 22/05/2025)
+<!-- /tableau -->
 
 Nombre de points retirés pour excès de vitesse et pour non-respect du feu rouge, selon le mode de collecte (CA / hors CA) en 2024
 
@@ -3587,7 +3539,7 @@ Millions
 0,0 0,5 1,0 1,5
 
 <!-- tableau id=p044-t553 pages=44 -->
-CA Hors CA
+- **Titre** : CA Hors CA
 
 |  |
 | --- |
@@ -3644,7 +3596,6 @@ représentent 3 % des contraventions et 7 % des points retirés.
 
 <!-- p. 45 -->
 <!-- entete-page: 43 -->
-<!-- pied-page: Les contraventions – Les retraits de points dans le cadre des contraventions -->
 
 Répartition des points retirés pour contravention par classe pénale et par coût en points en 2024
 
@@ -3697,7 +3648,7 @@ Les hommes représentent 68 % des auteurs de contraventions ayant entrainé un r
 Homme
 
 <!-- tableau id=p045-t388 pages=45 -->
-68%
+- **Titre** : 68%
 
 |  |
 | --- |
@@ -3773,12 +3724,11 @@ Parmi les infractions relevées :
 
 <!-- p. 48 -->
 <!-- entete-page: 46 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Les présumés responsables (PR) d’accidents corporels
 
 <!-- tableau id=p048-t130 pages=48 -->
-En 2024, en France 3 401 conducteurs et piétons sont présumés responsables d’accidents mortels, dont 1 236 ont survécu et 52 838 sont présumés responsables d’accidents corporels non mortels.
+- **Titre** : En 2024, en France 3 401 conducteurs et piétons sont présumés responsables d’accidents mortels, dont 1 236 ont survécu et 52 838 sont présumés responsables d’accidents corporels non mortels.
 
 | Présumés responsables d’accidents mortels selon le mode de déplacement en 2024 |
 | --- |
@@ -3792,7 +3742,7 @@ En 2024, en France 3 401 conducteurs et piétons sont présumés responsables d�
 Piéton Vélo EDP-m Cyclo Moto VT VU PL Autres
 
 <!-- tableau id=p048-t562 pages=48 -->
-Source : ONISR - BAAC enregistrés par les forces de l’ordre en 2024 en France métropolitaine et Outre-mer (conducteurs et piétons) Facteurs des présumés responsables vivants en 2024
+- **Titre** : Source : ONISR - BAAC enregistrés par les forces de l’ordre en 2024 en France métropolitaine et Outre-mer (conducteurs et piétons) Facteurs des présumés responsables vivants en 2024
 
 |  | H dans les accidents mortels | F | corporels (non mortels) › H | corporels (non mortels) › F |
 | --- | --- | --- | --- | --- |
@@ -3813,9 +3763,9 @@ Source : ONISR - BAAC enregistrés par les forces de l’ordre en 2024 en France
 | Autre cause | 11% | 11 | % 10% | 10% |
 | Cause indéterminée | 10% | 15 | % 16% | 19% |
 | Nombre de PR | 989 | 2 | 14 37 949 | 12 540 |
-<!-- /tableau -->
 
-Source : ONISR - BAAC enregistrés par les forces de l’ordre en 2024 en France métropolitaine et Outre-mer (conducteurs et piétons)
+- **Source** : ONISR - BAAC enregistrés par les forces de l’ordre en 2024 en France métropolitaine et Outre-mer (conducteurs et piétons)
+<!-- /tableau -->
 
 Pour chaque accident corporel, la responsabilité présumée des personnes impliquées est évaluée lors de l’enquête réalisée par les forces de l’ordre et mentionnée dans les fiches BAAC.
 
@@ -3839,12 +3789,11 @@ Dans les accidents corporels non mortels, les hommes sont 3 fois plus nombreux q
 
 <!-- p. 49 -->
 <!-- entete-page: 47 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Les auteurs poursuivables pour blessures ou homicides involontaires
 
 <!-- tableau id=p049-t106 pages=49 -->
-Les auteurs dans les affaires d'infractions routières traitées par les parquets en 2023
+- **Titre** : Les auteurs dans les affaires d'infractions routières traitées par les parquets en 2023
 
 |  | Poursuites | Total | % |
 | --- | --- | --- | --- |
@@ -3854,9 +3803,9 @@ Les auteurs dans les affaires d'infractions routières traitées par les parquet
 | dont alcool ou stupéfiants | 126 | 193 | 0,0 |
 | › Avec blessures involontaires | 7 139 | 25 187 | 6,2 |
 | dont alcool ou stupéfiants | 1 789 | 2 342 | 0,6 |
-<!-- /tableau -->
 
-Source : ministère de la justice, SG, SSER, fichier statistique Cassiopée. Champ : France
+- **Source** : ministère de la justice, SG, SSER, fichier statistique Cassiopée. Champ : France
+<!-- /tableau -->
 
 Caractéristiques des condamnés pour blessures et homicides involontaires par un conducteur en 2023
 
@@ -4046,7 +3995,6 @@ Les trois quarts des atteintes involontaires à la personne donnent lieu à de l
 
 <!-- p. 50 -->
 <!-- entete-page: 48 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Les infractions relatives à la vitesse
 
@@ -4072,7 +4020,7 @@ Les infractions routières relevées par contrôle automatisé (CA) représenten
 <!-- /tableau -->
 
 <!-- tableau id=p050-t346 pages=50 -->
-Source : DSR/FO (au 25/03/2025), ANTAI (au 11/04/2025)
+- **Titre** : Source : DSR/FO (au 25/03/2025), ANTAI (au 11/04/2025)
 
 | Évolution des contraventions par tranche d’excès de vitesse par corps verbalisateurs (CA-PM-FO) – base 100 en 2016 |
 | --- |
@@ -4101,7 +4049,6 @@ Les FO et les PM relèvent également des contraventions « vitesse » dont l’
 
 <!-- p. 51 -->
 <!-- entete-page: 49 -->
-<!-- pied-page: Thématiques - Les infractions relatives à la vitesse -->
 
 Répartition des contraventions, du trafic et des PR d'accidents mortels par type de véhicule en 2024
 
@@ -4142,7 +4089,7 @@ vivants
 0% 20% 40% 60% 80% 100%
 
 <!-- tableau id=p051-t223 pages=51 -->
-2RM VT VU PL Autres
+- **Titre** : 2RM VT VU PL Autres
 
 |  |
 | --- |
@@ -4259,7 +4206,6 @@ Plus de 80 % des occupants de véhicules de tourisme sont tués sur les routes h
 
 <!-- p. 52 -->
 <!-- entete-page: 50 -->
-<!-- pied-page: Thématiques - Les infractions relatives à la vitesse -->
 
 ###### Nombre d’ACO issus du CA selon la vitesse retenue en 2023 et 2024
 
@@ -4378,7 +4324,7 @@ Part excès ≤ +4 km/h : 48 % ≥ +20 km/h : 5 %
 90 100 110 Vitesse retenue
 
 <!-- tableau id=p052-t534 pages=52 -->
-Vitesse retenue
+- **Titre** : Vitesse retenue
 
 |  |
 | --- |
@@ -4437,7 +4383,6 @@ Le nombre d’ACO émis par le CA vitesse augmente en 2024 par rapport à 2023 s
 
 <!-- p. 53 -->
 <!-- entete-page: 49 51 -->
-<!-- pied-page: Thématiques - Les infractions relatives à la vitesse -->
 
 ##### Les excès de vitesse inférieurs à 5 km/h
 
@@ -4514,7 +4459,6 @@ Source : ANTAI - CA (au 11/04/2025).
 
 <!-- p. 54 -->
 <!-- entete-page: 52 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Les contraventions vitesse relevées par les voitures-radar
 
@@ -4560,14 +4504,13 @@ Source : DSR/DCA
 
 <!-- p. 55 -->
 <!-- entete-page: 53 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Retraits de points, condamnations pour excès de vitesse
 
 En 2024, 4,6 millions d’infractions pour excès de vitesse ont entraîné un retrait de 5,7 millions de points enregistrés dans le fichier des permis de conduire (GNDC).
 
 <!-- tableau id=p055-t129 pages=55 -->
-Nombre de points retirés
+- **Titre** : Nombre de points retirés
 
 | Excès de vitesse | 2017 | 2023 | 2024 | Evolution › 2017-2024 | Evolution › 2023-2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -4578,9 +4521,9 @@ Nombre de points retirés
 | Entre 40-50 km/h | 0,1 M | 0,1 M | 0,2 M | 31,6% | 20,7% |
 | D'au moins 50 km/h | 0,1 M | 0,1 M | 0,1 M | 45,6% | 17,3% |
 | Récidive d'excès > 50 km/h | 276 | 424 | 478 | 73,2% | 12,7% |
-<!-- /tableau -->
 
-Source : DSR/GNDC (au 22/05/2025)
+- **Source** : DSR/GNDC (au 22/05/2025)
+<!-- /tableau -->
 
 Répartition des points retirés par tranche d’excès de vitesse selon le sexe et l’âge des auteurs en 2024
 
@@ -4642,7 +4585,6 @@ Le nombre de condamnés décroît avec l’âge du condamné, c’est d’autant
 
 <!-- p. 56 -->
 <!-- entete-page: 54 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Les dépistages alcool réalisés par les forces de l’ordre
 
@@ -4685,7 +4627,7 @@ Le taux de positivité à l’alcool s’établit à 3,1 %, en légère baisse p
 Les dépistages réalisés dans le cadre des contrôles préventifs ou en cas d’infractions, représentent 98 % des contrôles d’alcoolémie effectués. Ces dépistages sont positifs dans 2,9 % des cas, soit un peu moins que dans l’ensemble (3,1 %). En revanche les dépistages en cas d’accidents matériels ou corporels (dont mortels), ont des taux de positivité trois fois plus importants avec respectivement des taux de positivité de 10,3 % et de 9,3 %.
 
 <!-- tableau id=p056-t357 pages=56 -->
-Source : FO (hors PM) (au 25/03/2025)
+- **Titre** : Source : FO (hors PM) (au 25/03/2025)
 
 | Taux de positivité alcool lors des accidents de la circulation routière de 2021 à 2024 |
 | --- |
@@ -4709,7 +4651,6 @@ Sur la période 2021 à 2024, le taux de positivité relevé par la gendarmerie 
 
 <!-- p. 57 -->
 <!-- entete-page: 55 -->
-<!-- pied-page: Les thématiques d’infractions – Les dépistages alcool réalisés par les forces de l’ordre -->
 
 En 2024, dans les accidents corporels enregistrés par les forces de l’ordre, 8 % de l’ensemble des conducteurs impliqués a un taux d’alcool supérieur au taux légal, contre 18 % dans les accidents mortels.
 
@@ -4782,7 +4723,7 @@ Part de conducteurs alcoolisés parmi ceux au taux d’alcool connu, selon la tr
 Ens. Cond.
 
 <!-- tableau id=p057-t504 pages=57 -->
-Impliqués dans un accident corporel (n=79210) Impliqués dans un accident mortel (n=4053)
+- **Titre** : Impliqués dans un accident corporel (n=79210) Impliqués dans un accident mortel (n=4053)
 
 |  |
 | --- |
@@ -4825,14 +4766,13 @@ Les analyses réalisées ici portent sur les conducteurs impliqués dans des acc
 
 <!-- p. 58 -->
 <!-- entete-page: 56 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Les infractions routières pour alcoolémie, retraits de points
 
 La conduite sous l’empire d’un état alcoolique est un délit si le taux d’alcool pur est supérieur ou égal à 0,8 g/L de sang (ou 0,4 mg/L d’air expiré). Entre 0,5 et 0,8 g/L de sang (ou entre 0,2 et 0,8 g/L de sang pour les conducteurs en permis probatoire ou les conducteurs de camion, bus, taxi…), il s’agit d’une contravention de 4ème classe.
 
 <!-- tableau id=p058-t185 pages=58 -->
-Répartition des infractions alcoolémiques selon la famille d’infractions
+- **Titre** : Répartition des infractions alcoolémiques selon la famille d’infractions
 
 |  | 2017 | 2023 | 2024 | Evolution › 2023-2024 | Evolution › 2017-2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -4848,7 +4788,7 @@ Répartition des infractions alcoolémiques selon la famille d’infractions
 <!-- /tableau -->
 
 <!-- tableau id=p058-t353 pages=58 -->
-BHI : blessure ou homicide involontaire par conducteur alcoolisé Source : ANTAI (au 11/04/2025), FO (hors PM) (au 25/03/2025)
+- **Titre** : BHI : blessure ou homicide involontaire par conducteur alcoolisé Source : ANTAI (au 11/04/2025), FO (hors PM) (au 25/03/2025)
 
 | Évolution du nombre des infractions alcool depuis 2010 |
 | --- |
@@ -4948,7 +4888,6 @@ En 2024, 647 662 points ont été retirés suite à une infraction « alcool au 
 
 <!-- p. 59 -->
 <!-- entete-page: 57 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Les infractions « alcool » par département (hors PM)
 
@@ -5012,12 +4951,11 @@ Source : Remontées rapides préfectures des forces de l’ordre (hors PM), Inse
 
 <!-- p. 60 -->
 <!-- entete-page: 58 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Condamnations pour conduite avec alcool
 
 <!-- tableau id=p060-t094 pages=60 -->
-En 2023, 88 % des condamnés sont des hommes. L’âge moyen est de 38 ans.
+- **Titre** : En 2023, 88 % des condamnés sont des hommes. L’âge moyen est de 38 ans.
 
 | Evolution des procédures pénales en réponse à la conduite en état alcoolique (1994-2021) |
 | --- |
@@ -5159,7 +5097,6 @@ Les conducteurs de 18-35 ans représentent 41 % des condamnés pour conduite en 
 
 <!-- p. 61 -->
 <!-- entete-page: 59 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Ethylotest anti-démarrage (EAD)
 
@@ -5186,7 +5123,7 @@ Milliers
 Annulations judiciaires EAD judiciaires prescrits
 
 <!-- tableau id=p061-t246 pages=61 -->
-EAD administratifs prescrits Suspensions administratives
+- **Titre** : EAD administratifs prescrits Suspensions administratives
 
 |  |
 | --- |
@@ -5197,9 +5134,9 @@ EAD administratifs prescrits Suspensions administratives
 |  |
 | --- |
 | Source : DSR/ERPC (au 17/04/2025), Insee ; bilan démographique 2024 - populations estimées au 1er janvier 2025 Nombre d’arrêtés EAD sur décision judiciaire, rapporté à la population 2024 |
-<!-- /tableau -->
 
-Source : DSR/ERPC (au 17/04/2025), Insee ; bilan démographique 2024 - populations estimées au 1er janvier 2025
+- **Source** : DSR/ERPC (au 17/04/2025), Insee ; bilan démographique 2024 - populations estimées au 1er janvier 2025
+<!-- /tableau -->
 
 L’éthylotest anti-démarrage (EAD) vise à prévenir la conduite en état d’ivresse en conditionnant le démarrage du véhicule à un contrôle d'alcoolémie négatif. Au-delà des EAD volontaires, installés à la demande des conducteurs et qui restent assez marginaux, le dispositif d’EAD est utilisé comme mesure administrative ou judiciaire d’alternative à la suspension du permis de conduire suite à la constatation d’un délit d’alcoolémie au volant. On distingue trois types de dispositifs : EAD administratifs (alternatives à la suspension administrative du permis de conduire, prescrits par le préfet), médico-administratifs (prescrits par le préfet sur la base de l’avis de la commission médicale départementale, en cas de dépendance à l’alcool) et judiciaires (peines prononcées par le juge, en cas de délit de conduite en état alcoolique).
 
@@ -5217,12 +5154,11 @@ L’étude du nombre de prescriptions d’EAD met en évidence des disparités s
 
 <!-- p. 62 -->
 <!-- entete-page: 60 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Les dépistages stupéfiants réalisés par les forces de l’ordre
 
 <!-- tableau id=p062-t106 pages=62 -->
-Nombre de dépistages stupéfiants en 2017, 2023 et 2024
+- **Titre** : Nombre de dépistages stupéfiants en 2017, 2023 et 2024
 
 | Tous dépistages | 2017 | 2023 | 2024 | Evol. 2023-2024 |
 | --- | --- | --- | --- | --- |
@@ -5233,7 +5169,7 @@ Nombre de dépistages stupéfiants en 2017, 2023 et 2024
 <!-- /tableau -->
 
 <!-- tableau id=p062-t235 pages=62 -->
-Source : FO (hors PM) (au 25/03/2025) Nombre de dépistages positifs en 2017, 2023 et 2024
+- **Titre** : Source : FO (hors PM) (au 25/03/2025) Nombre de dépistages positifs en 2017, 2023 et 2024
 
 | Dépistages positifs | 2017 | 2023 | 2024 | Evol. 2023-2024 |
 | --- | --- | --- | --- | --- |
@@ -5241,9 +5177,9 @@ Source : FO (hors PM) (au 25/03/2025) Nombre de dépistages positifs en 2017, 20
 | Accident matériel | 1 253 | 2 575 | 2 766 | \+7,4% |
 | Accident corporel (y compris mortel) | 1 118 | 3 560 | 3 457 | -2,9% |
 | Ensemble | 56 230 | 131 426 | 132 789 | \+1,0% |
-<!-- /tableau -->
 
-Source : FO (hors PM) (au 25/03/2025)
+- **Source** : FO (hors PM) (au 25/03/2025)
+<!-- /tableau -->
 
 Evolution du nombre de dépistages stupéfiants et taux de positivité dans le cadre de contrôles préventifs ou en cas d’infractions depuis 2010
 
@@ -5308,7 +5244,7 @@ Millions
 2024
 
 <!-- tableau id=p062-t574 pages=62 -->
-Nombre dépistages Taux de positivité
+- **Titre** : Nombre dépistages Taux de positivité
 
 |  |
 | --- |
@@ -5343,7 +5279,6 @@ En 2024, le taux de positivité des dépistages stupéfiants réalisés par la g
 
 <!-- p. 63 -->
 <!-- entete-page: 61 -->
-<!-- pied-page: Les thématiques d’infractions - Les dépistages stupéfiants réalisés par les forces de l’ordre -->
 
 En 2024, dans les accidents corporels enregistrés par les forces de l’ordre, 6 % de l’ensemble des conducteurs impliqués sont positifs aux stupéfiants, contre 12 % dans les accidents mortels.
 
@@ -5372,7 +5307,7 @@ Part de conducteurs positifs aux stupéfiants impliqués dans les accidents corp
 2%
 
 <!-- tableau id=p063-t300 pages=63 -->
-En agglomération hors autoroute Hors agglomération (y/c autoroute)
+- **Titre** : En agglomération hors autoroute Hors agglomération (y/c autoroute)
 
 |  |
 | --- |
@@ -5399,7 +5334,7 @@ Ens. Cond.
 *
 
 <!-- tableau id=p063-t496 pages=63 -->
-Impliqués dans un accident corporel (n=34130) Impliqués dans un accident mortel (n=1069)
+- **Titre** : Impliqués dans un accident corporel (n=34130) Impliqués dans un accident mortel (n=1069)
 
 |  |
 | --- |
@@ -5457,7 +5392,6 @@ Dans la tranche d’âge 35-44 ans, 23 % des conducteurs de VT positifs aux stup
 
 <!-- p. 64 -->
 <!-- entete-page: 62 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Les infractions routières pour stupéfiants, retraits de points
 
@@ -5474,7 +5408,7 @@ En 2024, 149 130 délits ont été relevés par les forces de l’ordre, soit un
 <!-- /tableau -->
 
 <!-- tableau id=p064-t263 pages=64 -->
-BI : Blessure involontaire, HI : Homicide involontaire Source : FO (au 25/03/2025)
+- **Titre** : BI : Blessure involontaire, HI : Homicide involontaire Source : FO (au 25/03/2025)
 
 | Évolution des délits pour conduite sous stupéfiants selon leur composition depuis 2010 |
 | --- |
@@ -5521,7 +5455,6 @@ En 2024, plus de 19 000 mises en fourrière ont été réalisées avec pour moti
 
 <!-- p. 65 -->
 <!-- entete-page: 63 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Les infractions « stupéfiants » par département
 
@@ -5597,12 +5530,11 @@ Source : Remontées rapides préfectures des forces de l’ordre (hors PM), Inse
 
 <!-- p. 66 -->
 <!-- entete-page: 64 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Condamnations pour conduite après consommation de stupéfiants
 
 <!-- tableau id=p066-t114 pages=66 -->
-En 2023, 92 % des condamnés sont des hommes. L’âge moyen est de 30 ans.
+- **Titre** : En 2023, 92 % des condamnés sont des hommes. L’âge moyen est de 30 ans.
 
 | Evolution des procédures pénales en réponse à la conduite après usage de stupéfiants (1994-2021) |
 | --- |
@@ -5717,12 +5649,9 @@ Les conducteurs de 18-35 ans représentent 69 % des condamnés pour conduite apr
 
 <!-- p. 67 -->
 <!-- entete-page: 65 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
-
-#### Infractions cumulées à l’alcool et aux stupéfiants
 
 <!-- tableau id=p067-t064 pages=67 -->
-Infractions cumulées à l’alcool et aux stupéfiants
+- **Titre** : Infractions cumulées à l’alcool et aux stupéfiants
 
 | Nombre de dépistages et taux de positivité pour « alcool + stupéfiants » dans les accidents corporels issus des BAAC depuis 2010 |
 | --- |
@@ -5742,7 +5671,7 @@ En 2024, la part de dépistages « alcool + stupéfiant » positifs relevés par
 Afin de pouvoir afficher des taux de positivité des conducteurs impliqués dans un accident corporel par mode de déplacement, les calculs sont réalisés sur la période 2022-2024. Sur cette période les cyclomotoristes et utilisateurs d’EDPm sont les conducteurs avec les plus hauts taux de positivité alcool + stupéfiant (respectivement 5,3 % et 4,5 %).
 
 <!-- tableau id=p067-t371 pages=67 -->
-alcool stupéfiant alcool + stupéfiant
+- **Titre** : alcool stupéfiant alcool + stupéfiant
 
 |  |
 | --- |
@@ -5773,7 +5702,6 @@ Source : ministère de la justice, SG, SSER, fichier statistique du Casier judic
 
 <!-- p. 68 -->
 <!-- entete-page: 66 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Délits de fuite, refus d’obtempérer et plaques
 
@@ -5814,7 +5742,7 @@ Délit de fuite Refus et entrave Plaques Toutes infractions
 En 2024, les forces de l’ordre ont relevé 27 547 délits pour refus d’obtempérer et entrave, soit une baisse de - 7,7 % par rapport à 2023 et de - 1,4 % par rapport à 2017. Malgré une baisse des délits relevés, les retraits de points sont en hausse de + 14,3 %, soit 19 139 points retirés en 2024 contre 16 760 en 2023.
 
 <!-- tableau id=p068-t359 pages=68 -->
-Sources : FO (au 25/03/2025), ANTAI (au 11/04/2025) Nombre de points retirés
+- **Titre** : Sources : FO (au 25/03/2025), ANTAI (au 11/04/2025) Nombre de points retirés
 
 |  | 2019 | 2023 | 2024 | 2024-2023 |
 | --- | --- | --- | --- | --- |
@@ -5842,7 +5770,7 @@ Répartitions des condamnés en fonction de l’infraction par âge en 2023
 En 2024, 330 000 infractions (40 000 délits et 290 000 contraventions) relatives aux plaques d’immatriculation ont été constatées par les forces de l’ordre et les polices municipales. Leur nombre est en baisse de - 1,7 % par rapport à 2023. Cette baisse est notamment due à la baisse de - 21,2 % des contraventions pour non justification ou non présentation du certificat d’immatriculation. En revanche, les délits liés aux plaques sont en hausse de + 37,9 % par rapport à 2023.
 
 <!-- tableau id=p068-t590 pages=68 -->
-Délit de fuite Refus d'obtempérer Plaques
+- **Titre** : Délit de fuite Refus d'obtempérer Plaques
 
 |  |
 | --- |
@@ -5857,7 +5785,6 @@ En 2023, plus de 5 000 auteurs d’infractions aux plaques ont été orientés v
 
 <!-- p. 69 -->
 <!-- entete-page: 67 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Droit à conduire, assurance
 
@@ -5880,7 +5807,7 @@ Milliers
 Délits hors AFD AFD ACO FO ACO PM
 
 <!-- tableau id=p069-t217 pages=69 -->
-Source : FO (au 25/03/2025), ANTAI (au 11/04/2025) Nombre d’infractions aux droits à conduire
+- **Titre** : Source : FO (au 25/03/2025), ANTAI (au 11/04/2025) Nombre d’infractions aux droits à conduire
 
 |  | 2017 | 2023 | 2024 | 2024-2023 | 2024-2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -5917,7 +5844,7 @@ Milliers
 Délits hors AFD AFD ACO FO ACO PM
 
 <!-- tableau id=p069-t521 pages=69 -->
-Source : FO (au 25/03/2025), ANTAI (au 11/04/2025) Nombre d’infractions à l’assurance
+- **Titre** : Source : FO (au 25/03/2025), ANTAI (au 11/04/2025) Nombre d’infractions à l’assurance
 
 |  | 2017 | 2023 | 2024 | 2024-2023 | 2024-2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -5931,7 +5858,7 @@ Source : FO (au 25/03/2025), ANTAI (au 11/04/2025) Nombre d’infractions à l�
 <!-- /tableau -->
 
 <!-- tableau id=p069-t639 pages=69 -->
-Source : ANTAI données au 11/04/2025
+- **Titre** : Source : ANTAI données au 11/04/2025
 
 | Répartitions des condamnés en fonction de l’infraction par âge en 2023 |
 | --- |
@@ -5965,14 +5892,11 @@ Les infractions pour défaut d’assurance n’entraînent pas de retrait de poi
 
 <!-- p. 70 -->
 <!-- entete-page: 68 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Le non-respect des règles de priorité et de dépassement
 
-###### Nombre d’infractions relatives aux règles de prio-rité
-
 <!-- tableau id=p070-t088 pages=70 -->
-Nombre d’infractions relatives aux règles de prio-rité
+- **Titre** : Nombre d’infractions relatives aux règles de prio-rité
 
 |  | 2017 | 2023 | 2024 | 2024-2023 | 2024-2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -5981,9 +5905,9 @@ Nombre d’infractions relatives aux règles de prio-rité
 | Intersection | 8 072 | 40 447 | 32 392 | -19,9% | \+301,3% |
 | Autres | 39 354 | 51 191 | 55 963 | -3,6% | \+42,2% |
 | Total | 824 286 | 774 892 | 713 838 | -7,9% | -13,4% |
-<!-- /tableau -->
 
-Source : FO (au 25/03/2025), ANTAI (au 11/04/2025)
+- **Source** : FO (au 25/03/2025), ANTAI (au 11/04/2025)
+<!-- /tableau -->
 
 Nombre d'infractions pour franchissement de feu rouge depuis 2014
 
@@ -5996,14 +5920,12 @@ Milliers d'infractions
 | --- |
 | 770 788 786 778 763 758 744 710 709 717 715 |
 | 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 Feu rouge CA Feu rouge PM Feu rouge FO Radars feu rouge |
+
+- **Source** : FO (au 25/03/2025), ANTAI (au 11/04/2025)
 <!-- /tableau -->
 
-Source : FO (au 25/03/2025), ANTAI (au 11/04/2025)
-
-###### Nombre d’infractions relatives aux dépassements irréguliers
-
 <!-- tableau id=p070-t402 pages=70 -->
-Nombre d’infractions relatives aux dépassements irréguliers
+- **Titre** : Nombre d’infractions relatives aux dépassements irréguliers
 
 |  | 2017 | 2023 | 2024 | 2024-2023 | 2024-2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -6012,9 +5934,9 @@ Nombre d’infractions relatives aux dépassements irréguliers
 | Dépassement malgré une interdiction signalée | 6 082 | 8 470 | 6 879 | -18,8% | \+13,1% |
 | Autres | 4 659 | 16 738 | 11 845 | -29,2% | \+154,2% |
 | Total | 32 676 | 70 231 | 77 393 | \+10,2% | \+136,8% |
-<!-- /tableau -->
 
-Source : FO (au 25/03/2025), ANTAI (au 11/04/2025)
+- **Source** : FO (au 25/03/2025), ANTAI (au 11/04/2025)
+<!-- /tableau -->
 
 Les retraits de points pour dépassements irréguliers
 
@@ -6074,12 +5996,11 @@ Ces infractions ont entraîné un retrait de 341 000 points en 2024, un nombre q
 
 <!-- p. 71 -->
 <!-- entete-page: 69 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Téléphone, voies réservées, rodéos urbains
 
 <!-- tableau id=p071-t086 pages=71 -->
-Nombre d’infractions constatées suite à une conduite avec le téléphone ou un distracteur
+- **Titre** : Nombre d’infractions constatées suite à une conduite avec le téléphone ou un distracteur
 
 |  | 2017 | 2023 | 2024 | 2024-2023 | 2024-2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -6087,9 +6008,9 @@ Nombre d’infractions constatées suite à une conduite avec le téléphone ou 
 | Conduite avec port à l'oreille d'un dispositif susceptible d'emettre du son | 23 281 | 57 461 | 61 762 | \+7,5% | \+165% |
 | Conduite avec un écran dans le champ de vision | 142 | 175 | 662 | \+278,3% | \+366,2% |
 | Total | 419 036 | 612 782 | 652 454 | \+6,5% | \+56% |
-<!-- /tableau -->
 
-Source : ANTAI (au 11/04/2025)
+- **Source** : ANTAI (au 11/04/2025)
+<!-- /tableau -->
 
 Évolution des infractions téléphone et autres distracteurs depuis 2017 (base 100)
 
@@ -6110,7 +6031,7 @@ Source : ANTAI (au 11/04/2025)
 Téléphone Oreillette Ecran
 
 <!-- tableau id=p071-t390 pages=71 -->
-Source : Source : ANTAI (au 11/04/2025) Nombre d’infractions relatives à la conduite sur voies réservées par un véhicule à moteur
+- **Titre** : Source : Source : ANTAI (au 11/04/2025) Nombre d’infractions relatives à la conduite sur voies réservées par un véhicule à moteur
 
 | Circulation sur une… | 2017 | 2023 | 2024 | 2024-2023 |
 | --- | --- | --- | --- | --- |
@@ -6127,7 +6048,7 @@ Source : Source : ANTAI (au 11/04/2025) Nombre d’infractions relatives à la c
 <!-- /tableau -->
 
 <!-- tableau id=p071-t568 pages=71 -->
-TP : Transports publics Source : ANTAI (au 11/04/2025) Répartition des infractions spécifiques aux EDPm
+- **Titre** : TP : Transports publics Source : ANTAI (au 11/04/2025) Répartition des infractions spécifiques aux EDPm
 
 |  | 2024 | Part |
 | --- | --- | --- |
@@ -6140,7 +6061,7 @@ TP : Transports publics Source : ANTAI (au 11/04/2025) Répartition des infracti
 <!-- /tableau -->
 
 <!-- tableau id=p071-t674 pages=71 -->
-Source : ANTAI (au 11/04/2025)
+- **Titre** : Source : ANTAI (au 11/04/2025)
 
 | Nombre de délits pour rodéos motorisés et d’ACO pour conduite imprudente |
 | --- |
@@ -6182,7 +6103,6 @@ La loi du 3 août 2018, puis le décret du 22 juillet 2022, ont permis de renfor
 
 <!-- p. 72 -->
 <!-- entete-page: 70 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Equipements de sécurité, contrôle technique et état du véhicule
 
@@ -6244,7 +6164,6 @@ Suite à la mise en circulation des EDPm et des cyclomobiles, 14 natures d’inf
 
 <!-- p. 73 -->
 <!-- entete-page: 71 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Stationnement, transport routier
 
@@ -6339,7 +6258,7 @@ Ensemble
 Dangereux Gênant Interdit Abusif Irrégulier Autres
 
 <!-- tableau id=p073-t564 pages=73 -->
-Sources : DSR, ANTAI (au 11/04/2025) Principales contraventions pour stationnement dangereux, gênant ou irrégulier en 2024
+- **Titre** : Sources : DSR, ANTAI (au 11/04/2025) Principales contraventions pour stationnement dangereux, gênant ou irrégulier en 2024
 
 |  | PM | FO | Ensemble |
 | --- | --- | --- | --- |
@@ -6353,7 +6272,7 @@ Sources : DSR, ANTAI (au 11/04/2025) Principales contraventions pour stationneme
 <!-- /tableau -->
 
 <!-- tableau id=p073-t672 pages=73 -->
-Sources : DSR, ANTAI (au 11/04/2025)
+- **Titre** : Sources : DSR, ANTAI (au 11/04/2025)
 
 | Évolutions et répartitions des infractions transport routier par organisme collecteur de 2014 à 2024 |
 | --- |
@@ -6443,12 +6362,9 @@ Millions
 
 <!-- p. 76 -->
 <!-- entete-page: 74 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
-
-#### Référentiel des infractions engendrant un retrait de points
 
 <!-- tableau id=p076-t064 pages=76-77 -->
-Référentiel des infractions engendrant un retrait de points
+- **Titre** : Référentiel des infractions engendrant un retrait de points
 
 | N°Natinf | Catégorie | Points | Libellé | Date |
 | --- | --- | --- | --- | --- |
@@ -6587,13 +6503,11 @@ Référentiel des infractions engendrant un retrait de points
 
 <!-- p. 77 -->
 <!-- entete-page: 75 -->
-<!-- pied-page: Annexes – Référentiel des infractions engendrant un retrait de points -->
 
 Source : DSR/GNDC
 
 <!-- p. 78 -->
 <!-- entete-page: 76 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 Annexe – Délits relevés en 2024 par famille -->
 
 #### Délits relevés en 2024 par famille
 
@@ -6655,7 +6569,6 @@ Délits relevés en 2024 par famille
 
 <!-- p. 79 -->
 <!-- entete-page: 77 -->
-<!-- pied-page: Annexe – Délits relevés en 2024 par famille -->
 
 <!-- tableau id=p079-t063 pages=79-81 -->
 | Famille | Natinf | Libellé | AFD | non AFD | Total 2024 |
@@ -6784,7 +6697,6 @@ Délits relevés en 2024 par famille
 
 <!-- p. 81 -->
 <!-- entete-page: 77 79 -->
-<!-- pied-page: Annexe – Délits relevés en 2024 par famille -->
 
 <!-- tableau id=p081-t385 pages=81 -->
 | Famille | Natinf | Libellé | AFD | non AFD | Total 2024 |
@@ -6799,7 +6711,6 @@ Délits relevés en 2024 par famille
 
 <!-- p. 82 -->
 <!-- entete-page: 80 -->
-<!-- pied-page: Annexe – Contraventions relevées en 2024 par famille et corps verbalisateur Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Contraventions relevées en 2024 par famille et corps verbalisateur
 
@@ -7247,11 +7158,9 @@ Contraventions relevées en 2024 par famille et corps verbalisateur
 
 <!-- p. 89 -->
 <!-- entete-page: 87 -->
-<!-- pied-page: Annexe – Contraventions relevées en 2024 par famille et corps verbalisateur -->
 
 <!-- p. 90 -->
 <!-- entete-page: 88 -->
-<!-- pied-page: Annexe – Contraventions relevées en 2024 par famille et corps verbalisateur -->
 
 Règles de conduite 34544 Circulation avec un cyclomobile leger sur une voie interdite a ces véhicules 93 69 162 Règles de conduite 34545 Conduite d'un cyclomobile leger sur un trottoir à une vitesse excedant l'allure du pas 87 82 169 Règles de conduite 34546 Conduite d'un cyclomobile leger sur un trottoir gênante pour les pietons 92 109 201 Règles de conduite 34692 Circulation de front sur une chaussée par conducteur d'un cyclomobile leger 8 8
 
@@ -7270,7 +7179,7 @@ Règles de conduite 35570 Circulation d'un vehicule non autorise sur une voie re
 Règles de conduite 34795 Circulation d'un véhicule en état de délégation de conduite dans des conditions ne permettant pas au conducteur de reprendre la main pour respecter les indications d'un agent de la circulation 1 1
 
 <!-- tableau id=p090-t229 pages=90-94 -->
-Total national de contraventions aux règles de conduite 1 305 047 681472 1 986 519
+- **Titre** : Total national de contraventions aux règles de conduite 1 305 047 681472 1 986 519
 
 | Famille | Natinf | Libellé | FO | CA | PM | Total 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7428,11 +7337,9 @@ Total national de contraventions aux règles de conduite 1 305 047 681472 1 986 
 
 <!-- p. 94 -->
 <!-- entete-page: 92 -->
-<!-- pied-page: Annexe – Contraventions relevées en 2024 par famille et corps verbalisateur -->
 
 <!-- p. 95 -->
 <!-- entete-page: 93 -->
-<!-- pied-page: Annexe – Contraventions relevées en 2024 par famille et corps verbalisateur -->
 
 <!-- tableau id=p095-t063 pages=95 -->
 | Famille | Natinf Libellé | FO | CA | PM | Total 2024 |
@@ -7493,7 +7400,6 @@ Total national de contraventions aux règles de conduite 1 305 047 681472 1 986 
 
 <!-- p. 96 -->
 <!-- entete-page: 94 -->
-<!-- pied-page: Annexe – Contraventions relevées en 2024 par famille et corps verbalisateur -->
 
 <!-- tableau id=p096-t063 pages=96-100 -->
 | Famille | Natinf | Libellé | FO | CA | PM | Total 2024 |
@@ -7770,11 +7676,9 @@ Total national de contraventions aux règles de conduite 1 305 047 681472 1 986 
 
 <!-- p. 100 -->
 <!-- entete-page: 98 -->
-<!-- pied-page: Annexe – Contraventions relevées en 2024 par famille et corps verbalisateur -->
 
 <!-- p. 101 -->
 <!-- entete-page: 99 -->
-<!-- pied-page: Annexe – Contraventions relevées en 2024 par famille et corps verbalisateur -->
 
 <!-- tableau id=p101-t063 pages=101 -->
 | Famille | Natinf Libellé | FO | CA | PM | Total 2024 |
@@ -7820,18 +7724,15 @@ Total national de contraventions aux règles de conduite 1 305 047 681472 1 986 
 |  | Total national des autres contraventions | 3 488 |  | 3 204 | 6 692 |
 |  | Total des contraventions | 4 737 397 | 14 186 204 | 7 588 560 | 26 512 161 |
 |  | Total national des infractions (contraventions + délits) | 5 555 026 | 14 186 204 | 7 588 560 | 27 562 530 |
-<!-- /tableau -->
 
-Sources : FO (au 25/03/2025), DSR/ANTAI (au 11/04/2025)
+- **Source** : FO (au 25/03/2025), DSR/ANTAI (au 11/04/2025)
+<!-- /tableau -->
 
 <!-- p. 102 -->
 <!-- entete-page: 100 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
-
-#### Les indicateurs départementaux complémentaires
 
 <!-- tableau id=p102-t082 pages=102-103 -->
-Les indicateurs départementaux complémentaires
+- **Titre** : Les indicateurs départementaux complémentaires
 
 |  |  | Nombre d'ACO en 2024 | tous âges (2024) pour 1 million hab. (pop. 2024) | Part dans la mortalité des personnes tuées dans un accident avec conducteur alcoolisé (moy. 2020-2024) | Part dans la mortalité des personnes tuées dans un accident avec conducteur drogué (moy. 2020-2024) | Nombre d'arrêtés EAD administratifs / 100 000 hab. | Nombre d'arrêtés EAD judiciaires / 100 000 hab. | Part des ACO CA plaques étrangères | Nombre d'ACO relevés par les voitures-radar externalisées | Nombre d'ACO relevés par les voitures-radar FO | Part des ACO relevés par les voitures-radar dans l'ensemble des ACO CA Vitesse |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7943,18 +7844,16 @@ Les indicateurs départementaux complémentaires
 
 <!-- p. 103 -->
 <!-- entete-page: 101 -->
-<!-- pied-page: Annexes – Les indicateurs départementaux complémentaires -->
 
 Sources : DSR/ANTAI (au 11/04/2025), DSR/GNDC (au 22/05/2025), Insee ; bilan démographique 2024 - populations estimées au 1er janvier 2025
 
 <!-- p. 104 -->
 <!-- entete-page: 102 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Nombre d’infractions ayant entraîné un retrait de points
 
 <!-- tableau id=p104-t083 pages=104-106 -->
-Evolution des infractions ayant entraîné un retrait de points
+- **Titre** : Evolution des infractions ayant entraîné un retrait de points
 
 | Natinf | Classe | Points | Libellé infractions | Infractions 2019 | Infractions 2023 | Infractions 2024 | Evolution 2024/2023 | Points en 2019 | Points en 2023 | Points en 2024 | Evolution 2024/2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8106,18 +8005,14 @@ Evolution des infractions ayant entraîné un retrait de points
 
 <!-- p. 106 -->
 <!-- entete-page: 104 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 Annexes – Nombre d’infractions ayant entraîné un retrait de points -->
 
 Source : DSR/GNDC (au 22/05/2025)
 
 <!-- p. 107 -->
 <!-- entete-page: 105 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
-
-#### Bilan des infractions ayant entraîné un retrait de points, par sexe
 
 <!-- tableau id=p107-t128 pages=107 -->
-Bilan des infractions ayant entraîné un retrait de points, par sexe
+- **Titre** : Bilan des infractions ayant entraîné un retrait de points, par sexe
 
 | Infractions traitées par niveau de classe selon le sexe en 2024 › Sexe | Infractions traitées par niveau de classe selon le sexe en 2024 › C.2ème classe | Infractions traitées par niveau de classe selon le sexe en 2024 › C.3ème classe | Infractions traitées par niveau de classe selon le sexe en 2024 › C.4ème classe | C.5ème classe | Délits | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8130,7 +8025,7 @@ Bilan des infractions ayant entraîné un retrait de points, par sexe
 <!-- /tableau -->
 
 <!-- tableau id=p107-t276 pages=107 -->
-Source : DSR/GNDC (au 22/05/2025)
+- **Titre** : Source : DSR/GNDC (au 22/05/2025)
 
 | Infractions traitées par catégorie en 2024 › Catégories | Infractions traitées par catégorie en 2024 › Hommes › Nombre | Infractions traitées par catégorie en 2024 › Hommes › Part | Infractions traitées par catégorie en 2024 › Femmes › Nombre | Femmes › Part | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -8147,23 +8042,20 @@ Source : DSR/GNDC (au 22/05/2025)
 <!-- /tableau -->
 
 <!-- tableau id=p107-t560 pages=107 -->
-Source : DSR/GNDC (au 22/05/2025) Historique du barème de retraits de points
+- **Titre** : Source : DSR/GNDC (au 22/05/2025) Historique du barème de retraits de points
 
 | Infractions | Retrait de Points (1992-2002) | Retrait de Points (2003-2010) | Retrait de Points (2011-2025) |
 | --- | --- | --- | --- |
 | Excès de vitesse < 5 km/h Excès de vitesse 5 à 19 km/h Excès de vitesse 20 à 29 km/h Excès de vitesse 30 à 39 km/h Excès de vitesse 40 à 49 km/h Excès de vitesse ≥50 km/h Défaut de ceinture Usage du téléphone tenu en main Feu rouge / Stop / Priorité (véhicule) Refus de priorité au piéton Alcoolémie Pro/Probatoire (0,2 à 0,5 g/L) Alcoolémie Contraventionnelle (0,5 à 0,8 g/L) Alcoolémie Délictuelle (>0,8 g/L) Conduite après usage de stupéfiants Cumul infractions simultanées | 1 pt (Dès 1992) 1 pt 2 pts (Dès 1992) 3 pts (Dès 1992) 4 pts (Dès 1992) 6 pts (Dès 1992) 1 pt (Dès 1994) → 2 pts (Dès 1999) 0 pt 4 pts (Dès 1993) 4 pts 0 pt (Taux légal supérieur) 0 pt (Taux légal supérieur) 6 pts (Dès 1992) 0 pt (Délit non existant) 8 pts maximum | 1 pt 1 pt 2 pts 3 pts 4 pts 6 pts 3 pts (Dès juin 2002) 2 pts (Dès mars 2003) 4 pts 4 pts 6 pts (Dès 2004 pour cond. pro) 6 pts (Dès juil. 2003) 6 pts 6 pts (Dès juil. 2003) 8 pts maximum | 0 pt (Dès Janv. 2024) 1 pt 2 pts 3 pts 4 pts 6 pts 3 pts 3 pts (Dès mars 2011) 4 pts 6 pts (Dès sept. 2018) 6 pts (Pour cond. pro et 2015 cond. novices) 6 pts 6 pts 6 pts 8 pts maximum sauf alcool+stup 9 pts (Dès juil. 2025) |
-<!-- /tableau -->
 
-Source : DSR/GNDC (au 22/05/2025)
+- **Source** : DSR/GNDC (au 22/05/2025)
+<!-- /tableau -->
 
 <!-- p. 108 -->
 <!-- entete-page: 106 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
-
-#### Nombre de points retirés par famille d’infractions
 
 <!-- tableau id=p108-t078 pages=108 -->
-Nombre de points retirés par famille d’infractions
+- **Titre** : Nombre de points retirés par famille d’infractions
 
 | Vitesse › Natinf | Vitesse › Classe | Vitesse › Points | Excès de vitesse | Points en 2019 | Points en 2022 | Points en 2023 | Points en 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8220,10 +8112,9 @@ Nombre de points retirés par famille d’infractions
 
 <!-- p. 109 -->
 <!-- entete-page: 107 -->
-<!-- pied-page: Annexes - Nombre de points retirés par famille d’infractions -->
 
 <!-- tableau id=p109-t100 pages=109 -->
-Stupéfiants
+- **Titre** : Stupéfiants
 
 | Natinf | Classe | Points | Usage de stupéfiants | Points en 2019 | Points en 2022 | Points en 2023 | Points en 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8239,7 +8130,7 @@ Stupéfiants
 <!-- /tableau -->
 
 <!-- tableau id=p109-t363 pages=109 -->
-Alcool et stupéfiants
+- **Titre** : Alcool et stupéfiants
 
 | Natinf | Classe | Points | Usage de stupéfiants | Points en 2019 | Points en 2022 | Points en 2023 | Points en 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8270,10 +8161,9 @@ Alcool et stupéfiants
 
 <!-- p. 110 -->
 <!-- entete-page: 108 -->
-<!-- pied-page: Annexes - Nombre de points retirés par famille d’infractions -->
 
 <!-- tableau id=p110-t098 pages=110 -->
-Règle de conduite
+- **Titre** : Règle de conduite
 
 | Natinf | Classe | Points | Règles de conduite | Points en 2019 | Points en 2022 | Points en 2023 | Points en 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8307,7 +8197,7 @@ Règle de conduite
 <!-- /tableau -->
 
 <!-- tableau id=p110-t504 pages=110 -->
-Stationnement
+- **Titre** : Stationnement
 
 | Natinf | Classe | Points | Stationnement | Points en 2019 | Points en 2022 | Points en 2023 | Points en 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8318,10 +8208,9 @@ Stationnement
 
 <!-- p. 111 -->
 <!-- entete-page: 109 -->
-<!-- pied-page: Annexes - Nombre de points retirés par famille d’infractions -->
 
 <!-- tableau id=p111-t088 pages=111 -->
-Règle de dépassement
+- **Titre** : Règle de dépassement
 
 | Natinf | Classe | Points | Règles de dépassement | Points en 2019 | Points en 2022 | Points en 2023 | Points en 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8341,7 +8230,7 @@ Règle de dépassement
 <!-- /tableau -->
 
 <!-- tableau id=p111-t396 pages=111 -->
-Règle de priorité
+- **Titre** : Règle de priorité
 
 | Natinf | Classe | Points | Priorité | Points en 2019 | Points en 2022 | Points en 2023 | Points en 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8371,10 +8260,9 @@ Règle de priorité
 
 <!-- p. 112 -->
 <!-- entete-page: 110 -->
-<!-- pied-page: Annexes - Nombre de points retirés par famille d’infractions -->
 
 <!-- tableau id=p112-t088 pages=112 -->
-Autres
+- **Titre** : Autres
 
 | Natinf | Classe | Points | Homicide et blessures - autres | Points en 2019 | Points en 2022 | Points en 2023 | Points en 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8420,7 +8308,6 @@ Autres
 
 <!-- p. 113 -->
 <!-- entete-page: 111 -->
-<!-- pied-page: Annexes - Nombre de points retirés par famille d’infractions -->
 
 <!-- tableau id=p113-t083 pages=113 -->
 | Natinf | Classe | Points | Refus et entrave | Points en 2019 | Points en 2022 | Points en 2023 | Points en 2024 |
@@ -8459,18 +8346,15 @@ Autres
 | 28159 | 4ème | 3 | Conduite véhicule à deux ou trois roues pour transport à titre onéreux de personnes sans attestation préfectorale | 24 |  | 6 | 18 |
 | Total |  |  |  | 28 242 | 43 237 | 34 118 | 63 445 |
 | Total Autres |  |  |  | 83 808 106 983 90 638 133 437 |  |  |  |
-<!-- /tableau -->
 
-Source : DSR/GNDC (au 22/05/2025)
+- **Source** : DSR/GNDC (au 22/05/2025)
+<!-- /tableau -->
 
 <!-- p. 114 -->
 <!-- entete-page: 112 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
-
-#### Séries chronologiques Nombre de délits relevés par les forces de l’ordre nationales
 
 <!-- tableau id=p114-t096 pages=114 -->
-Séries chronologiques Nombre de délits relevés par les forces de l’ordre nationales
+- **Titre** : Séries chronologiques Nombre de délits relevés par les forces de l’ordre nationales
 
 | Année | Alcoolémie › Conduite sous empire état alcoolique | Alcoolémie › Conduite en état d'ivresse manifeste | Alcoolémie › Refus de se soumettre à vérifications | Alcoolémie › Total | Délits de fuite | Autres délits routiers | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8515,17 +8399,14 @@ Séries chronologiques Nombre de délits relevés par les forces de l’ordre na
 | 2023 | 117 120 | 131 611 | 15 959 | 188 349 | 29 859 | 260 211 | 148 643 | 28 910 | 32 653 | 178 | 865 | 4 510 | 958 868 |
 | 2024 | 114 691 | 131 964 | 16 592 | 236 019 | 27 547 | 268 059 | 176 122 | 39 858 | 33 862 | 174 | 843 | 4 638 | 1 050 369 |
 
-* à partir du 1er novembre 2018, les délits de non assurance et de défaut de permis peuvent être relevées par amende forfaitaire délictuelle (AFD) Source : Données fournies par les directions des FO
+- **Note** : * à partir du 1er novembre 2018, les délits de non assurance et de défaut de permis peuvent être relevées par amende forfaitaire délictuelle (AFD) Source : Données fournies par les directions des FO
 <!-- /tableau -->
 
 <!-- p. 115 -->
 <!-- entete-page: 113 -->
-<!-- pied-page: Annexes – Séries chronologiques -->
-
-##### Nombre de contraventions relevées par les forces de l’ordre nationales
 
 <!-- tableau id=p115-t085 pages=115 -->
-Nombre de contraventions relevées par les forces de l’ordre nationales
+- **Titre** : Nombre de contraventions relevées par les forces de l’ordre nationales
 
 |  | Stationnement (y compris payant) | Vitesse (hors CA) | Règles administratives | Règles de conduite | Règles de priorité (hors CA) | Equipement des utilisateurs et état des véhicules | Eclairage et signalisation | Règles de croisement et dépassement | Divers | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8559,7 +8440,7 @@ Nombre de contraventions relevées par les forces de l’ordre nationales
 <!-- /tableau -->
 
 <!-- tableau id=p115-t382 pages=115 -->
-Source : Données fournies par les directions des FO
+- **Titre** : Source : Données fournies par les directions des FO
 
 |  | Stationnement (hors stationnement payant) | Vitesse (hors CA) | Règles administratives | Règles de conduite | Règles de priorité (hors CA) | Equipement des utilisateurs | Eclairage, équipement et état des véhicules | Alcoolémie inférieure à 0,8 g/L de sang | Dépassements irréguliers, par la droite, etc. | Infractions relatives au transport routier | Autres infractions | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8571,14 +8452,12 @@ Source : Données fournies par les directions des FO
 | 2022 | 1 396 287 | 631 781 | 1 007 303 | 1 124 799 | 338 401 | 272 416 | 156 885 | 39 702 | 60 309 | 25 090 | 3 778 | 5 056 751 |
 | 2023 | 1 247 966 | 585 382 | 933 399 | 1 144 857 | 317 893 | 230 696 | 145 476 | 38 191 | 65 846 | 22 412 | 3 458 | 4 735 576 |
 | 2024 | 1 216 020 | 568 830 | 822 029 | 1 305 047 | 312 012 | 230 471 | 146 770 | 36 854 | 72 744 | 23 132 | 3 488 | 4 737 397 |
+
+- **Source** : Données fournies par l’ANTAI via le PVe
 <!-- /tableau -->
 
-Source : Données fournies par l’ANTAI via le PVe
-
-##### Nombre de contraventions relevées par les polices municipales
-
 <!-- tableau id=p115-t551 pages=115 -->
-Nombre de contraventions relevées par les polices municipales
+- **Titre** : Nombre de contraventions relevées par les polices municipales
 
 |  | Stationnement (hors stationnement payant | Vitesse (hors CA) | Règles administratives | Règles de conduite | Règles de priorité | Equipement des utilisateurs | Eclairage, équipement et état des véhicules | Alcoolémie inférieure à 0,8 g/L de sang | Dépassements irréguliers, par la droite, etc. | Infractions relatives au transports routiers | Autres infractions | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8590,18 +8469,15 @@ Nombre de contraventions relevées par les polices municipales
 | 2022 | 6 054 082 | 85 180 | 666 550 | 528 464 | 131 458 | 69 926 | 23 874 | 73 | 4 035 | 7 399 | 4 251 | 7 575 292 |
 | 2023 | 6 051 982 | 84 659 | 600 443 | 658 195 | 113 265 | 64 868 | 23 058 | 62 | 4 385 | 5 438 | 4 690 | 7 611 045 |
 | 2024 | 6 364 981 | 97 527 | 211 093 | 681 472 | 128 134 | 66 283 | 24 885 | 37 | 4 649 | 6 295 | 3 204 | 7 588 560 |
-<!-- /tableau -->
 
-Source : Données fournies par l’ANTAI via le PVe
+- **Source** : Données fournies par l’ANTAI via le PVe
+<!-- /tableau -->
 
 <!-- p. 116 -->
 <!-- entete-page: 114 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
-
-##### Contrôle automatisé (CA) : radars et avis de contraventions
 
 <!-- tableau id=p116-t085 pages=116 -->
-Contrôle automatisé (CA) : radars et avis de contraventions
+- **Titre** : Contrôle automatisé (CA) : radars et avis de contraventions
 
 | Année | Nombre de radars › Radars vitesse fixe (y compris tourelle) | Nombre de radars › Radars vitesse mobile | Nombre de radars › Radars vitesse radar autonome | Nombre de radars › Radars feux rouges | Nombre de contraventions relevées par le CA › CA Vitesse | Nombre de contraventions relevées par le CA › CA Feu rouge | Nombre de contraventions relevées par le CA › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8627,14 +8503,12 @@ Contrôle automatisé (CA) : radars et avis de contraventions
 | 2022 | 2482 | 999 | 340 | 709 | 16 206 598 | 355 253 | 16 561 851 |
 | 2023 | 2591 | 225 | 330 | 715 | 16 500 145 | 343 734 | 16 843 879 |
 | 2024 | 2708 | 210 | 396 | 717 | 13 912 512 | 273 692 | 14 186 204 |
+
+- **Source** : DSR/DCA pour le nombre de radars, Données contraventions fournies par l’ANTAI
 <!-- /tableau -->
 
-Source : DSR/DCA pour le nombre de radars, Données contraventions fournies par l’ANTAI
-
-##### Nombre de points retirés selon la famille de l’infraction
-
 <!-- tableau id=p116-t449 pages=116 -->
-Nombre de points retirés selon la famille de l’infraction
+- **Titre** : Nombre de points retirés selon la famille de l’infraction
 
 | Année | Vitesse | Règles de priorité | Règles de circulation et de dépassement | Equipements des utilisateurs | Alcoolémie | Stupéfiants | Alcool et stupéfiants | Autres | Total * |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8661,18 +8535,15 @@ Nombre de points retirés selon la famille de l’infraction
 | 2022 | 11 397 916 | 1 647 857 | 2 045 333 | 257 862 | 557 132 | 248 490 | 24 352 | 106 983 | 16 285 534 |
 | 2023 | 12 027 541 | 1 357 076 | 1 410 172 | 160 650 | 461 972 | 234 390 | 24 412 | 90 638 | 15 766 851 |
 | 2024 | 5 671 869 | 1 743 102 | 2 968 033 | 301 578 | 618 477 | 274 690 | 29 185 | 133 443 | 11 740 377 |
-<!-- /tableau -->
 
-Source : DSR/GNDC * La loi prévoit que si plusieurs infractions sont constatées simultanément, 8 points peuvent être retirés au maximum (dans la limite du nombre maximal de points dont est doté le permis). Article R223-2 du Code de la route. La présente ventilation des points retirés par famille d'infractions ne permet pas de prendre en compte cette règle. La somme de ces ventilations est donc supérieure au nombre total de points retirés réellement.
+- **Source** : DSR/GNDC * La loi prévoit que si plusieurs infractions sont constatées simultanément, 8 points peuvent être retirés au maximum (dans la limite du nombre maximal de points dont est doté le permis). Article R223-2 du Code de la route. La présente ventilation des points retirés par famille d'infractions ne permet pas de prendre en compte cette règle. La somme de ces ventilations est donc supérieure au nombre total de points retirés réellement.
+<!-- /tableau -->
 
 <!-- p. 117 -->
 <!-- entete-page: 115 -->
-<!-- pied-page: Annexes – Séries chronologiques -->
-
-##### Nombre d’infractions sanctionnées par les parquets
 
 <!-- tableau id=p117-t085 pages=117 -->
-Nombre d’infractions sanctionnées par les parquets
+- **Titre** : Nombre d’infractions sanctionnées par les parquets
 
 | Année | Non respect des règles de conduite › Conduite en état alcoolique › Total | Non respect des règles de conduite › Conduite en état alcoolique › dont récidive de conduite en état alcoolique | Non respect des règles de conduite › Conduite en état alcoolique › dont conduite en état alcolique et sous l'emprise de stupéfiants | Non respect des règles de conduite › Conduite en ayant fait usage de stupéfiants | Non respect des règles de conduite › Grand excès de vitesse | Non respect des règles de conduite › Total | Infractions "papiers" › Conduite d'un véhicule sans permis | Infractions "papiers" › Conduite malgré suspensi on du permis | Infractions "papiers" › Défaut d'assura nce | Infractions "papiers" › Défaut de plaques ou fausses plaques | Infractions "papiers" › Total | Infractions visant à échapper au contrôle › Délit de fuite | Infractions visant à échapper au contrôle › Refus d'obtem pérer | Infractions visant à échapper au contrôle › Refus de vérificatio n de l'état alcoolique | Infractions visant à échapper au contrôle › Utilisation d'appareils perturbate urs d'instrume nts de police | Infractions visant à échapper au contrôle › Total | Atteinte s involont aires à la person ne | Autres infractio ns de circulati on routière | Toutes infractions de sécurité routière |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8703,7 +8574,7 @@ Nombre d’infractions sanctionnées par les parquets
 <!-- /tableau -->
 
 <!-- tableau id=p117-t415 pages=117 -->
-Source : ministère de la justice, SG, SSER, fichier statistique du Casier judiciaire national des personnes physiques. Nombre de condamnations (infraction principale)
+- **Titre** : Source : ministère de la justice, SG, SSER, fichier statistique du Casier judiciaire national des personnes physiques. Nombre de condamnations (infraction principale)
 
 | Année | Non respect des règles de conduite › Conduite en état alcoolique › Total | Non respect des règles de conduite › Conduite en état alcoolique › dont récidive de conduite en état alcoolique | Non respect des règles de conduite › Conduite en état alcoolique › dont conduite en état alcolique et sous l'emprise de stupéfiants | Non respect des règles de conduite › Conduite en ayant fait usage de stupéfiants | Non respect des règles de conduite › Grand excès de vitesse | Non respect des règles de conduite › Total | Infractions "papiers" › Conduite d'un véhicule sans permis | Infractions "papiers" › Conduite malgré suspensi on du permis | Infractions "papiers" › Défaut d'assura nce | Infractions "papiers" › Défaut de plaques ou fausses plaques | Infractions "papiers" › Total | Infractions visant à échapper au contrôle › Délit de fuite | Infractions visant à échapper au contrôle › Refus d'obtem pérer | Infractions visant à échapper au contrôle › Refus de vérificatio n de l'état alcoolique | Infractions visant à échapper au contrôle › Utilisation d'appareils perturbate urs d'instrume nts de police | Infractions visant à échapper au contrôle › Total | Atteinte s involont aires à la person ne | Autres infractio ns de circulati on routière | Toutes infractions de sécurité routière |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8736,13 +8607,12 @@ Source : ministère de la justice, SG, SSER, fichier statistique du Casier judic
 | 2021 | 65 138 | 13 819 | 7 412 | 55 096 | 16 889 | 137 123 | 23 504 | 28 745 | 8 735 | 1 343 | 62 327 | 3 981 | 7 374 | 960 | 6 | 12 321 | 6 965 | 2 121 | 220 857 |
 | 2022sd | 69 557 | 13 747 | 8 026 | 53 867 | 15 447 | 138 871 | 20 207 | 28 432 | 7 844 | 1 273 | 57 756 | 3 647 | 6 602 | 968 | 7 | 11 224 | 6 465 | 2 097 | 216 413 |
 | 2023p | 69 833 | 13 718 | 8 896 | 60 270 | 14 645 | 144 748 | 19 237 | 32 596 | 8 208 | 1 148 | 61 189 | 3 513 | 7 709 | nc | <5 | 12 165 | 6 543 | 2 364 | 227 009 |
-<!-- /tableau -->
 
-Source : ministère de la justice, SG, SSER, fichier statistique du Casier judiciaire national des personnes physiques.
+- **Source** : ministère de la justice, SG, SSER, fichier statistique du Casier judiciaire national des personnes physiques.
+<!-- /tableau -->
 
 <!-- p. 118 -->
 <!-- entete-page: 116 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 Sources et méthodes des condamnations judiciaires Toutes les données utilisées dans ce bilan sont issues du rapport annuel des condamnations en France (données 2023) et du rapport annuel sur le traitement judiciaire des infractions en matière de sécurité routière en 2023, produits par le Service de la statistique, des études et de la recherche du ministère de la Justice. Le fichier statistique Cassiopée
 
@@ -8756,10 +8626,8 @@ L’analyse des sanctions prononcées pour infraction aux règles de la sécurit
 
 La nature d’affaire est décrite à travers une nomenclature de 260 postes Nataff. La nature d’affaires est cons-truite selon la valeur ou l’intérêt socialement protégé auquel l’infraction a porté atteinte (atteinte aux biens, atteinte aux personnes, etc.).
 
-###### Liste des postes Nataff du champ du contentieux routier
-
 <!-- tableau id=p118-t447 pages=118 -->
-Liste des postes Nataff du champ du contentieux routier
+- **Titre** : Liste des postes Nataff du champ du contentieux routier
 
 | Nataff | Libellé de la Nataff | Famille de contentieux |
 | --- | --- | --- |
@@ -8783,7 +8651,6 @@ Liste des postes Nataff du champ du contentieux routier
 
 <!-- p. 119 -->
 <!-- entete-page: 117 -->
-<!-- pied-page: Annexes – Sources et méthodes des condamnations judiciaires -->
 
 ##### Les infractions
 
@@ -8827,12 +8694,9 @@ En cas d’égalité,
 
 <!-- p. 120 -->
 <!-- entete-page: 118 -->
-<!-- pied-page: Annexes – Sources et méthodes des condamnations judiciaires -->
-
-###### Nomenclature des infractions de sécurité routière prises en compte par le ministère de la Justice
 
 <!-- tableau id=p120-t081 pages=120 -->
-Nomenclature des infractions de sécurité routière prises en compte par le ministère de la Justice
+- **Titre** : Nomenclature des infractions de sécurité routière prises en compte par le ministère de la Justice
 
 | Positions utilisées pour cette publication | Positions détaillées |
 | --- | --- |
@@ -8880,7 +8744,6 @@ Nomenclature des infractions de sécurité routière prises en compte par le min
 
 <!-- p. 121 -->
 <!-- entete-page: 119 -->
-<!-- pied-page: Annexes – Sources et méthodes des condamnations judiciaires -->
 
 ###### Schéma : Les condamnations par grandes familles d’infractions
 
@@ -8906,12 +8769,9 @@ Selon les cas, on peut retenir dans l’analyse l’ensemble des peines ou uniqu
 
 <!-- p. 122 -->
 <!-- entete-page: 120 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
-
-#### Description des équipements de terrain (ET) de contrôle
 
 <!-- tableau id=p122-t076 pages=122 -->
-Description des équipements de terrain (ET) de contrôle
+- **Titre** : Description des équipements de terrain (ET) de contrôle
 
 |  |
 | --- |
@@ -8933,7 +8793,7 @@ Description des équipements de terrain (ET) de contrôle
 Le radar "tronçon" ou "vitesse moyenne" contrôle la vitesse moyenne pratiquée par les usagers sur une portion de route de plusieurs kilomètres entre deux points, pour éviter les ralentissements trop brusques devant les radars fixes et inciter les usagers à adopter une conduite responsable tout au long de leurs trajets. Le lieu de l'infraction est le point de contrôle de sortie. A chaque point de contrôle (en entrée et en sortie de la section contrôlée), une caméra vidéo associée à un lecteur automatique de plaque prend un cliché de chaque véhicule et relève son heure de passage. Sur la base de ces informations, la vitesse moyenne pratiquée sur la section est ainsi calculée.
 
 <!-- tableau id=p122-t601 pages=122 -->
-Crédit photo : F.Cepas / Sécurité Routière
+- **Titre** : Crédit photo : F.Cepas / Sécurité Routière
 
 |  |
 | --- |
@@ -8950,12 +8810,9 @@ Crédit photo : F.Cepas / Sécurité Routière
 
 <!-- p. 123 -->
 <!-- entete-page: 121 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
-
-#### Contenu des agrégats de type de véhicules impliqués dans les infractions
 
 <!-- tableau id=p123-t102 pages=123 -->
-Contenu des agrégats de type de véhicules impliqués dans les infractions
+- **Titre** : Contenu des agrégats de type de véhicules impliqués dans les infractions
 
 | Cyclo › Moto | Cyclomoteur › Deux-roues à moteur thermique n'excédant pas 50 cm3 et 45 km/h en vitesse maximale › Trois roues à moteur thermique n'excédant pas 50 cm3 et 45 km/h en vitesse maximale › Motocyclette - ancienne nomenclature › Motocyclette autres que motocyclette légère - ancienne nomenclature |
 | --- | --- |
@@ -9017,7 +8874,6 @@ Contenu des agrégats de type de véhicules impliqués dans les infractions
 
 <!-- p. 124 -->
 <!-- entete-page: 122 -->
-<!-- pied-page: Les infractions au code de la route en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Glossaire et sigles
 
@@ -9025,7 +8881,6 @@ Accident corporel : accident avec au moins une personne blessée ou tuée. Accid
 
 <!-- p. 125 -->
 <!-- entete-page: 123 -->
-<!-- pied-page: Annexes - Glossaire et sigles -->
 
 ERPC : Sous-direction de l’éducation routière et du permis de conduire de la Délégation à la sécurité routière. ET : Équipement de terrain (radar). FO : Forces de l’ordre nationales, soit la gendarmerie nationale et la police nationale (SP, CRS, PP). GNDC : Fichier de Gestion Nationale des Droits à Conduire. INSEE : Institut national de la statistique et des études économiques. ITT : Interruption Temporaire de Travail MIF : message d’infraction. Motocyclette : deux-roues motorisé de plus de 50 cm3, y compris les scooters. NATAF : nature d’affaires. Critère de qualification des affaires pénales selon la valeur ou l’intérêt socialement protégé auquel l’infraction a porté atteinte (ex: atteintes aux biens, atteintes aux personnes, etc.). NATINF : nature d’infractions. ONISR : Observatoire National Interministériel de la Sécurité Routière. Ordonnance pénale (OP) : le procureur de la République peut décider de recourir à la procédure simplifiée de l’ordonnance pénale pour les contraventions et les délits relevant du champ de compétence du juge unique correctionnel, à l’exception des délits d’atteinte volontaire et involontaire à l’intégrité des personnes (vol simple, filouterie, délits prévus par le code de la route, etc.). Pour cela, il communique au président du tribunal le dossier de la poursuite et ses réquisitions. Le juge statue sans débat préalable par une ordonnance pénale portant relaxe ou condamnation à une amende, ou à une peine de substitution dans les cas où l’infraction est passible de l’emprisonnement, et, éventuellement, à des peines complémentaires encourues. L’intéressé dispose de 30 jours en matière de police et 45 jours en matière correctionnelle pour faire opposition à la décision, afin de présenter ses moyens de défense devant le tribunal. En l’absence d’opposition, la condamnation devient définitive et est inscrite au casier judiciaire de l’intéressé. Personne tuée : personne décédée lors de l’accident ou dans les 30 jours suivant l’accident. Poids lourd (PL) : véhicule automobile destiné au transport des charges lourdes ou volumineuses de PTAC supérieur à 3,5 t. PM : polices municipales : l’activité présentée ici ne prend en compte que les PM relevant les infractions via le PVe et ayant conventionné avec l’ANTAI. Poursuite : c’est le déclenchement de l’action publique, au nom de la société, par le procureur de la République, devant les juridictions répressives, en cas d’infraction à la loi pénale. Elle vise à réprimer l’atteinte à l’ordre social par le prononcé d’une peine à l’encontre de la personne coupable d’une infraction. PP : Préfecture de police de Paris. Présumé responsable : Personne dont la responsabilité dans un accident de la route est présumée par les forces de l’ordre, abstraction faite de toute décision de justice qui pourrait intervenir postérieurement. Procès-verbal électronique (PVe) : Le procès-verbal électronique, est un procès-verbal réalisé sous forme numérique et traité par le CNT ; il donne lieu à l'expédition d'un avis de contravention au domicile du contre-venant. Il a été mis en place progressivement depuis 2011. Scooter : motocycle immatriculé à 2 roues, caréné, à cadre ouvert et à plancher plat. Senior : personne âgée de 65 ans ou plus, sauf mention contraire. SDES : Service de la donnée et des études statistiques du ministère chargé des transports. SDPUR : Sous-direction de la protection des usagers de la route de la Délégation à la sécurité routière. SSER : Service de la statistique, des études et de la recherche du ministère de la Justice. Taux légal d’alcool : il est inférieur à 0,5 g/L de sang pour tous les usagers sauf pour les conducteurs novices et les conducteurs de transport en commun (inférieur à 0,2 g/L). Taux délictuel d’alcool : il est supérieur ou égal à 0,8 g/L de sang. Transport en commun (TC) : véhicule à moteur conçu et construit pour le transport de personnes ayant au moins quatre roues et comportant, outre le conducteur, plus de huit places assises (autobus ou autocar). TIG : travail d’intérêt général. Véhicule de tourisme (VT) : véhicule à moteur conçu et construit pour le transport de personnes ayant au moins quatre roues et ne comportant pas, outre le conducteur, plus de huit places assises. Véhicule utilitaire (VU) : voiture utilitaire ou camionnette destinée au transport de marchandises de Poids Total Autorisé en Charge (PTAC) inférieur à 3,5 t. VLA ou VMA : Vitesse Limite Autorisée ou Vitesse Maximale Autorisée.
 

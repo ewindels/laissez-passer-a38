@@ -319,7 +319,7 @@ Une grande partie des ressources des collectivités territoriales est donc const
 La fiscalité locale comprend une part de fiscalité directe et une part de fiscalité indirecte. La fiscalité directe représente une part prépondérante dans les recettes des collectivités. Elle est principalement constituée de sept taxes, qui se sont élevées en 2017 à 83,8 Md€ :
 
 <!-- tableau id=p013-t510 pages=13 -->
-Ensemble des collectivités
+- **Titre** : Ensemble des collectivités
 
 |  |  |
 | --- | --- |
@@ -776,7 +776,7 @@ Source : calculs direction du budget
 ###### b) Des transferts stabilisés, entre 2014 et 2017, malgré la mise en œuvre de la CRFP
 
 <!-- tableau id=p030-t151 pages=30 -->
-La réduction des concours financiers de l’État aux collectivités dans le cadre de la CRFP (-10 Md€ en exécution) a été compensée par d’autres transferts.
+- **Titre** : La réduction des concours financiers de l’État aux collectivités dans le cadre de la CRFP (-10 Md€ en exécution) a été compensée par d’autres transferts.
 
 | En millions d'euros ; en autorisations d'engagement (AE) | Execution 2013 | Exécution 2014 | Exécution 2015 | Exécution 2016 | Exécution 2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -938,7 +938,7 @@ Les PSR se définissent comme la rétrocession directe au profit des collectivit
 Les PSR bénéficient de règles simplifiées tant au stade du vote des lois de finances qu’à celui de leur exécution. Ainsi, ils ne donnent pas lieu à une présentation sous forme de missions / programmes / actions dotés d’objectifs et d’indicateurs de performance, même si, en pratique, des indicateurs portant sur les PSR en faveur des collectivités territoriales sont présentés en annexe des projets et rapports annuels de performances de la mission « Relations avec les collectivités territoriales ». Par ailleurs, il n’existe pas de distinction entre autorisations d’engagement et crédits de paiement (les crédits des prélèvements sur recettes sont assimilables à des dotations en AE = CP). Enfin, ils ne se voient pas appliquer les règles de gestion propres aux crédits budgétaires (réserve de précaution, dégel, report).
 
 <!-- tableau id=p035-t313 pages=35 -->
-Dans le PLF pour 2019, les PSR au profit des collectivités territoriales s’élèvent à 40,5 Md€, en hausse d’environ 124 M€ par rapport à la LFI pour 2018 :
+- **Titre** : Dans le PLF pour 2019, les PSR au profit des collectivités territoriales s’élèvent à 40,5 Md€, en hausse d’environ 124 M€ par rapport à la LFI pour 2018 :
 
 | INTITULE DU PRELEVEMENT | LFI 2018 | PLF 2019 |
 | --- | --- | --- |
@@ -1459,7 +1459,7 @@ Conformément à l’article 149 de la LFI pour 2017, une fraction du produit ne
 Cette nouvelle recette est versée en substitution de la DGF perçue par les collectivités du bloc régional ainsi que de la dotation générale de décentralisation (DGD) perçue par la collectivité territoriale de Corse (hors dotation de continuité territoriale). Chaque année, les régions se voient ainsi attribuer environ 2,5% des recettes nationales de TVA. Il s’agit d’une évolution majeure dans les transferts financiers de l’État aux collectivités territoriales, qui permet aux régions de bénéficier du dynamisme de la TVA.
 
 <!-- tableau id=p053-t285 pages=53 -->
-En 2018, la prévision révisée fait ainsi apparaître un gain de 145 M€ par rapport à la DGF perçue par les régions en 2017 et de +262 M€ entre 2017 et 2019.
+- **Titre** : En 2018, la prévision révisée fait ainsi apparaître un gain de 145 M€ par rapport à la DGF perçue par les régions en 2017 et de +262 M€ entre 2017 et 2019.
 
 |  | 2017 | 2018 › LFI | 2018 › Prévision révisée | 2019 |
 | --- | --- | --- | --- | --- |
@@ -1570,7 +1570,7 @@ Tableau 17 : Part de la fiscalité locale prise en charge par l’État par cat�
 Sources : données d’exécution (DGFiP), calculs direction du budget
 
 <!-- tableau id=p058-t233 pages=58 -->
-Le tableau ci-dessous présente l’évolution des montants des dégrèvements et compensations d’exonérations par catégorie de collectivités :
+- **Titre** : Le tableau ci-dessous présente l’évolution des montants des dégrèvements et compensations d’exonérations par catégorie de collectivités :
 
 | en M€ › Toutes taxes | Dégrèvements et compensations d'exonérations en M€ › 2009 | Dégrèvements et compensations d'exonérations en M€ › 2010* | Dégrèvements et compensations d'exonérations en M€ › 2011 | Dégrèvements et compensations d'exonérations en M€ › 2012 | Dégrèvements et compensations d'exonérations en M€ › 2013 | Dégrèvements et compensations d'exonérations en M€ › 2014 | Dégrèvements et compensations d'exonérations en M€ › 2015 | Dégrèvements et compensations d'exonérations en M€ › 2016 | Dégrèvements et compensations d'exonérations en M€ › 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1597,7 +1597,7 @@ Le tableau ci-dessous présente l’évolution des montants des dégrèvements e
 | Autres | 92 | 53 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Total | 3 341 | 3 244 | 3 400 | 3 228 | 3 023 | 2 814 | 2 729 | 2 424 | 2 556 |
 
-* Année 2010 réforme de la TP
+- **Note** : * Année 2010 réforme de la TP
 <!-- /tableau -->
 
 Tableau 18 : Dégrèvements, compensations des exonérations et dotations de compensation d’exonérations (M€), de 2009 à 201714
@@ -1693,10 +1693,8 @@ Les compensations d’exonérations de fiscalité locale ont connu une évolutio
 <!-- p. 61 -->
 <!-- entete-page: PLF 2019 Transferts financiers de l'État aux collectivités territoriales DÉGRÈVEMENTS D’IMPÔTS LOCAUX ET COMPENSATIONS D’EXONÉRATIONS 61 -->
 
-###### b) Périmètre des variables d’ajustement proposé dans le PLF pour 2019
-
 <!-- tableau id=p061-t178 pages=61 -->
-b) Périmètre des variables d’ajustement proposé dans le PLF pour 2019
+- **Titre** : b) Périmètre des variables d’ajustement proposé dans le PLF pour 2019
 
 | Le périmètre des variables d’ajustement dans le PLF pour 2019 | Le périmètre des variables d’ajustement dans le PLF pour 2019 › PLF 2019 (en M€) | Le périmètre des variables d’ajustement dans le PLF pour 2019 › PLF 2019 (en M€) | Le périmètre des variables d’ajustement dans le PLF pour 2019 › PLF 2019 (en M€) | Le périmètre des variables d’ajustement dans le PLF pour 2019 › PLF 2019 (en M€) |
 | --- | --- | --- | --- | --- |
@@ -1715,7 +1713,7 @@ b) Périmètre des variables d’ajustement proposé dans le PLF pour 2019
 |  |  | Total général |  | 5 961 |
 | › Tableau 19 : Périmètre et montant des variables d’ajustement en PLF 2019, après minoration | ’ |  |  |  |
 
-Source : direction du budget
+- **Source** : direction du budget
 <!-- /tableau -->
 
 <!-- p. 62 -->
@@ -1767,10 +1765,8 @@ Source : direction du budget
 <!-- p. 66 -->
 <!-- entete-page: 66 Transferts financiers de l'État aux collectivités territoriales DÉGRÈVEMENTS D’IMPÔTS LOCAUX ET COMPENSATIONS D’EXONÉRATIONS PLF 2019 -->
 
-###### 3) Description des dégrèvements
-
 <!-- tableau id=p066-t135 pages=66 -->
-3) Description des dégrèvements
+- **Titre** : 3) Description des dégrèvements
 
 | DEGREVEMENTS | DEGREVEMENTS | DEGREVEMENTS | DEGREVEMENTS | DEGREVEMENTS |
 | --- | --- | --- | --- | --- |
@@ -1824,7 +1820,7 @@ revenus
 revenu fiscal de référence (3,44% sous déduction d'un
 
 <!-- tableau id=p067-t563 pages=67 -->
-abattement défini territorialement).
+- **Titre** : abattement défini territorialement).
 
 |  |
 | --- |
@@ -1896,10 +1892,8 @@ Figure 40 : Répartition des principales missions contribuant au versement de su
 
 ###### 2.1. La mission « Écologie, développement et mobilité durables »
 
-###### Dans le PLF pour 2019 : 142,5 M€ en AE et 143,3 M€ en CP destinés aux collectivités
-
 <!-- tableau id=p072-t168 pages=72 -->
-Dans le PLF pour 2019 : 142,5 M€ en AE et 143,3 M€ en CP destinés aux collectivités
+- **Titre** : Dans le PLF pour 2019 : 142,5 M€ en AE et 143,3 M€ en CP destinés aux collectivités
 
 | Objet de la mission | Récapitulatif des crédits en exécution 2017 |
 | --- | --- |
@@ -2167,10 +2161,8 @@ Parmi les cinq programmes de la mission interministérielle « Enseignement scol
 
 ###### 2.7. La mission « Travail et Emploi »
 
-###### Dans le PLF pour 2019 : 950,6 M€ en AE et 536,3 M€ en CP destinés aux collectivités
-
 <!-- tableau id=p083-t158 pages=83 -->
-Dans le PLF pour 2019 : 950,6 M€ en AE et 536,3 M€ en CP destinés aux collectivités
+- **Titre** : Dans le PLF pour 2019 : 950,6 M€ en AE et 536,3 M€ en CP destinés aux collectivités
 
 |  | Objet de la mission |  | Récapitulatif des crédits en exécution 2017 |  |
 | --- | --- | --- | --- | --- |
@@ -2311,7 +2303,7 @@ Dans sa décision n° 2004-500 DC du 29 juillet 2004 relative à la loi organiqu
 | › Pour 2015 | 68,6% | 70,9% | 62,5% |
 | › Pour 2016 | 70,0% | 72,9% | 64,3% |
 
-* yc Métropole de Lyon pour 2015 source : OFGPL - Les finances de collectivités locales en 2018
+- **Note** : * yc Métropole de Lyon pour 2015 source : OFGPL - Les finances de collectivités locales en 2018
 <!-- /tableau -->
 
 ###### c) Rappel des transferts de fiscalité liés à la décentralisation
@@ -2383,7 +2375,7 @@ Dans le cadre de la recentralisation du RSA en Guyane et à Mayotte prévue par 
 | ›››› | Financement du bataillon de marins-pompiers de la ville de Marseille Réforme de la fiscalité directe locale | TSCA TSCA | Commune de Marseille Départements | Article 11-II de la loi de finances rectificative pour 2006 Article 77 de la loi de finances pour 2010 |
 | Tableau 29 : Les différents transferts de TICPE et de TSCA résultant des transferts de compétences vers les collectivités locales |  |  |  |  |
 
-Source : direction du budget
+- **Source** : direction du budget
 <!-- /tableau -->
 
 ### 2. La fiscalité transférée au titre de la réforme de la fiscalité directe : 7,5 Md€ dans le PLF pour 2019
@@ -2417,7 +2409,7 @@ En outre, si après transfert de fiscalité et subvention du FCFT, un départeme
 ## B. Le PLF 2019 traduit le caractère dynamique de la fiscalité transférée aux collectivités territoriales
 
 <!-- tableau id=p093-t183 pages=93 -->
-Dans le PLF pour 2019, la fiscalité transférée aux collectivités territoriales s’élève à 37,1 Md€ (à périmètre constant) :
+- **Titre** : Dans le PLF pour 2019, la fiscalité transférée aux collectivités territoriales s’élève à 37,1 Md€ (à périmètre constant) :
 
 |  |  |
 | --- | --- |
@@ -2431,7 +2423,7 @@ Dans le PLF pour 2019, la fiscalité transférée aux collectivités territorial
 <!-- /tableau -->
 
 <!-- tableau id=p093-t317 pages=93 -->
-Ces évaluations confirment le caractère dynamique de la fiscalité transférée de LFI à LFI, comme l’illustre le tableau ci-dessous.
+- **Titre** : Ces évaluations confirment le caractère dynamique de la fiscalité transférée de LFI à LFI, comme l’illustre le tableau ci-dessous.
 
 | Evolution de la fiscalité transférée | + | LFI › 2012 | LFI › 2013 | LFI › 2014 | LFI › 2015 | LFI › 2016 | LFI › 2017 | LFI › 2018 | PLF › 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2473,7 +2465,7 @@ Source : direction du budget
 <!-- entete-page: 94 Transferts financiers de l'État aux collectivités territoriales FISCALITÉ TRANSFÉRÉE PLF 2019 -->
 
 <!-- tableau id=p094-t134 pages=94 -->
-Les montants de fiscalité transférée exécutés confirment également cette tendance à la hausse :
+- **Titre** : Les montants de fiscalité transférée exécutés confirment également cette tendance à la hausse :
 
 | Evolution de la fiscalité transférée en exécution |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2609,7 +2601,7 @@ Source : DGCL
 À l’heure actuelle, la plupart des montants péréqués relèvent de la péréquation verticale (69,7% des montants consacrés à la péréquation en 2018). Cet équilibre devrait être à peu près similaire en 2019.
 
 <!-- tableau id=p101-t167 pages=101 -->
-Pour rappel, les montants consacrés en 2018 aux dispositifs de péréquation horizontale et verticale, pour chaque type de dispositif et dans l’ensemble, étaient les suivants :
+- **Titre** : Pour rappel, les montants consacrés en 2018 aux dispositifs de péréquation horizontale et verticale, pour chaque type de dispositif et dans l’ensemble, étaient les suivants :
 
 |  | Montant (en M€) | Part dans la péréquation totale (en %) |
 | --- | --- | --- |
@@ -2952,10 +2944,8 @@ Les relations financières entre l’État et les collectivités territoriales r
 
 ## Annexe 2. Les dotations de l’État aux collectivités territoriales
 
-### 1. Les prélèvements sur recettes de l’État en faveur des collectivités
-
 <!-- tableau id=p114-t192 pages=114 -->
-\1. Les prélèvements sur recettes de l’État en faveur des collectivités
+- **Titre** : 1. Les prélèvements sur recettes de l’État en faveur des collectivités
 
 | Dotation globale de fonctionnement (DGF) | Dotation globale de fonctionnement (DGF) |
 | --- | --- |
@@ -3320,10 +3310,8 @@ Les relations financières entre l’État et les collectivités territoriales r
 <!-- p. 123 -->
 <!-- entete-page: PLF 2019 Transferts financiers de l'État aux collectivités territoriales ANNEXES 123 -->
 
-### 2. La mission « Relations avec les collectivités territoriales »
-
 <!-- tableau id=p123-t133 pages=123 -->
-\2. La mission « Relations avec les collectivités territoriales »
+- **Titre** : 2. La mission « Relations avec les collectivités territoriales »
 
 | Dotation générale de décentralisation (DGD) | Dotation générale de décentralisation (DGD) |
 | --- | --- |

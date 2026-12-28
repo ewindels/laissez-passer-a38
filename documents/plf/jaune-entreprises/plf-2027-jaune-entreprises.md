@@ -21,14 +21,12 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: 1 -->
 
 ## Annexe au projet de loi de finances pour 2027
 
 # Rapport relatif aux aides publiques aux entreprises
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 # Sommaire
 
@@ -67,7 +65,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 22,6 Md€ de taux réduits de TVA ..................................................................................................................................................... 41 -->
-<!-- pied-page: 4 -->
 
 <!-- sommaire -->
   - 64,7 Md€ d’allègements généraux de cotisations sociales — p. 44
@@ -80,7 +77,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 # Synthèse
 
@@ -120,7 +116,6 @@ Ainsi, l’aide doit mobiliser des ressources publiques et la décision doit êt
 
 <!-- p. 6 -->
 <!-- entete-page: fiscales déclassées car partie intégrante de la norme et ne procédant pas d’une exception à celle-ci (qui ne sont dès lors plus considérées comme des dépenses dans les documents budgétaires6). Les mesures purement réglementaires, qui n’engagent aucune ressource publique, sont également exclues. -->
-<!-- pied-page: 6 -->
 
 En outre, pour qu’une aide soit qualifiée d’aide aux entreprises, son bénéficiaire doit exercer une activité économique, c’est-à-dire offrir des biens ou des services sur un marché. L’entreprise est donc définie par son activité, et non par son statut juridique. Cela peut inclure des associations, des entreprises individuelles ou des établissements publics dès lors qu’ils exercent une activité économique. En pratique, l’identification du type de bénéficiaire (entreprises, ménages, etc.) et l’appréciation de l’activité économique ont nécessité une analyse au cas par cas pour certains dispositifs. Cela conduit par exemple à exclure du champ des aides aux entreprises les aides aux ménages comme MaPrimeRénov’.
 
@@ -137,7 +132,6 @@ Un périmètre « élargi » des aides ajoute les dispositifs pour lesquels l’
 [^7]: 7 Les montants liés au taux réduits de TVA présentés dans le rapport, et de manière générale toutes les dépenses fiscales prennent en compte les pertes de recettes totales pour l’Etat et pour les autres administrations publiques affectataires.
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 ## Introduction
 
@@ -169,7 +163,6 @@ Plusieurs rapports12 ont fait le constat de l’absence de définition univoque 
 
 <!-- p. 9 -->
 <!-- entete-page: Encadré : Rappel des principaux chiffrages réalisés concernant les aides aux entreprises -->
-<!-- pied-page: 9 -->
 
 Plusieurs travaux récents ont cherché à présenter un ou plusieurs agrégats de l’ensemble des aides publiques aux entreprises. L’Inspection générale des finances13, le Haut-Commissariat à la stratégie et au plan14 et une commission d’enquête sénatoriale15 ont ainsi reconstitué, chacun selon une méthodologie et une cohérence propre, un ou plusieurs périmètres de l’ensemble de ces aides. Ces travaux aboutissent à des estimations sensiblement différentes. Les travaux les plus récents situent le montant annuel des aides publiques aux entreprises entre 82 Md€ et 211 Md€, des périmètres intermédiaires conduisant à des ordres de grandeur de 108, 112 ou 170 Md€.
 
@@ -193,7 +186,6 @@ S’il existe des modalités d’intervention consensuellement rattachées au ch
 
 <!-- p. 10 -->
 <!-- entete-page: les principes de définition identifiés lors de la concertation publique organisé par le HCSP et présente, en toute transparence, les limites de l’application de cette définition à certains dispositifs. -->
-<!-- pied-page: 10 -->
 
 À cette absence de définition univoque des aides aux entreprises, s’ajoute pour l’État l’absence d’accès automatisé à certaines données permettant un recensement exhaustif sur l’ensemble des administrations publiques des aides aux entreprises :
 
@@ -218,7 +210,6 @@ Par ailleurs, le gouvernement déploie, sur le champ restreint des aides d’Ét
 [^17]: 17 Voir HCSP (2026) : « Les aides aux entreprises : définition, périmètres, cadre de suivi et d’évaluation ».
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 ## 1. Des outils de suivi de certaines aides publiques aux entreprises existent mais sont insuffisants
 
@@ -250,7 +241,6 @@ Si le périmètre des aides d’État apporte des éléments utiles à la défin
 
 <!-- p. 12 -->
 <!-- entete-page: généraux, ouverts à l’ensemble des entreprises sans distinction de secteur, de taille ou de territoire. Or plusieurs de ces dispositifs constituent, d’un point de vue économique, des aides aux entreprises. Il en va ainsi du crédit d’impôt recherche (CIR), de l’ordre de 7,8 Md€ par an, voire des allègements généraux de cotisations sociales, qui ne sont pas des aides d’État en raison de leur caractère général. -->
-<!-- pied-page: 12 -->
 
 Les aides d’État sont également valorisées selon une logique propre à leur objet. Parce qu’il vise à mesurer l’avantage concurrentiel conféré à l’entreprise, ce cadre retient le montant de l’avantage économique que celle-ci retire du dispositif, qui ne coïncide pas nécessairement avec les ressources publiques mobilisées pour le financer. L’écart concerne principalement les aides financières (prêts, garanties, prises de participation).
 
@@ -269,7 +259,6 @@ La comptabilité nationale conserve néanmoins deux intérêts pour l’analyse 
 [^21]: 21 Poste D.39 « autres subventions sur la production » du SEC 2010. Les aides à l’investissement renvoient au poste D.92.
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 #### Encadré : Les aides publiques aux entreprises au regard des prélèvements obligatoires qu’elles supportent
 
@@ -291,7 +280,6 @@ Source : Eurostat taux réduits de TVA et d’accise parmi les aides aux entrepr
 
 <!-- p. 14 -->
 <!-- entete-page: La TVA et les accises (TICPE, énergies, tabac, etc.) ne figurent pas dans ces prélèvements directement acquittés. Ces impôts sont collectés et reversés par les entreprises, mais leur coût se répartit en pratique entre consommateurs, entreprises et salariés selon le degré de concurrence et le comportement de prix, sans que la comptabilité nationale distingue la part supportée par chacun. Or le rapport retient certains -->
-<!-- pied-page: 14 -->
 
 Tableau 1 : Structure des prélèvements obligatoires en France et dans la zone euro (2024, en % du PIB)
 
@@ -306,7 +294,6 @@ Les périmètres d’aides de ce rapport ne se prêtent pas à la comparaison in
 Rapportés à la valeur ajoutée des sociétés non financières, les prélèvements bruts des entreprises atteignent ainsi 25 % en France en 2024, parmi les niveaux les plus élevés de l’Union et près de dix points au-dessus de l’Allemagne (graphique 2). Les subventions à la production et les aides à l’investissement ramènent le taux net à 20,4 %, au troisième rang derrière Chypre et la Suède, contre 12 % en Allemagne.
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 Graphique 2 : Décomposition du taux de prélèvements obligatoires net des sociétés non financières dans l’Union
 
@@ -317,7 +304,6 @@ Source : Eurostat
 Le montant des aides fiscales dépend enfin du niveau des prélèvements. Une dépense fiscale se mesure par écart à la norme de référence (partie 2) : plus le taux normal d’un impôt est élevé, plus les exonérations, taux réduits et crédits d’impôt qui y dérogent représentent de recettes perdues. Une baisse du taux de droit commun d’un impôt allège la charge des entreprises et réduit le montant des aides fiscales mesurées au regard de la nouvelle norme fiscale de référence ainsi établie. Les comparaisons internationales des aides fiscales devraient, en théorie, tenir compte de cet effet, d’autant que l’ensemble de nos partenaires recourt aussi à des incitations ciblées : neuf des treize États du panel étudié en annexe disposent d’un crédit d’impôt recherche et quatorze États membres d’un régime de faveur des revenus de la propriété intellectuelle (voir annexe 5).
 
 <!-- p. 16 -->
-<!-- pied-page: 16 -->
 
 ## 2. Définition des aides publiques aux entreprises, issue de la concertation publique organisée par le HCSP
 
@@ -349,7 +335,6 @@ Tous les établissements publics ne sont pas nécessairement inclus dans le pér
 
 <!-- p. 17 -->
 <!-- entete-page: nationaux et régionaux26 : être une entité institutionnelle, sous contrôle public et producteur non marchand. Notamment, les établissements publics dont l’activité est assimilée à un service marchand, en fonction du caractère économiquement significatif des prix de leur production, ne sont pas intégrés dans le champ des administrations publiques et peuvent intégrer le périmètre des bénéficiaires potentiels des aides aux -->
-<!-- pied-page: 17 -->
 
 À l’inverse, le secteur des administrations publiques peut intégrer des organismes privés dès lors que les critères établis par le système européen des comptes nationaux et régionaux sont respectés, par exemples des sociétés commerciales comme le Palais de Tokyo, ou des associations loi 1901 comme le Centre national des arts du cirque.
 
@@ -379,7 +364,6 @@ public à des conditions de marché. Lorsque la sphère publique prête, garanti
 
 <!-- p. 18 -->
 <!-- entete-page: participation, elle acquiert en retour une créance, une prime ou des titres. Un prêt produit des intérêts et des remboursements, une garantie une prime, une participation des dividendes. La présence d’une aide s’apprécie alors au regard du comportement d’un investisseur avisé en conditions de marché : si l’intervention est réalisée selon des conditions qu’un opérateur privé -->
-<!-- pied-page: 18 -->
 
 iii) La troisième est l’exécution d’une mission de service public. Lorsque la puissance publique impose
 
@@ -388,7 +372,6 @@ iii) La troisième est l’exécution d’une mission de service public. Lorsque
 Dans les trois cas, l’avantage ne se mesure qu’en écart à une référence externe : prix de la commande publique ou conditions de marché. Les modalités d’appréciation de cet écart, pour les interventions financières comme pour les compensations pour charges de service public, sont détaillées dans le chapitre 3.
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
 
 ## 3. Recensement des aides publiques aux entreprises
 
@@ -414,7 +397,6 @@ De même, bien qu’ils soient financés par des ressources publiques par l’in
 
 <!-- p. 20 -->
 <!-- entete-page: À l’issue du recensement par exclusion décrit ci-dessus, les dispositifs recensés ont été regroupés en différentes catégories d’intervention présentées ci-dessous, sans préjudice de leur qualification au global ou au cas par cas en tant qu’aide aux entreprises : -->
-<!-- pied-page: 20 -->
 
 - Subventions : cette catégorie retrace l’ensemble des flux financiers directs attribués à une entreprise de manière spontanée ou en contrepartie de l’exercice d’une mission de service public. Elle comprend entre autres les financements d’appels à projet, les compensations de service public et les subventions finançant les investissements ou le fonctionnement d’entreprises. Il n’est pas simple d’identifier les compensations de service public, une analyse au cas par cas étant nécessaire. (voir chapitre 4).
 
@@ -440,7 +422,6 @@ o Participations financières : les participations prennent en compte le montant
 
 <!-- p. 21 -->
 <!-- entete-page: • Exemptions d’assiette sociale : sont des exclusions de certains revenus de l’assiette de prélèvements sociales qui ont un effet sur les droits sociaux contributifs des salariés. Par principe, ces exemptions ne sont pas compensées par crédit budgétaire. -->
-<!-- pied-page: 21 -->
 
 - Dépenses fiscales : les dépenses fiscales n’ont pas été scindées dans l’exercice, faisant déjà l’objet d’une présentation détaillée en annexe du projet de loi de finances, et regroupent également les mesures d’assiette et de taux sur la fiscalité.
 
@@ -464,7 +445,6 @@ L’exclusion ou l’inclusion des flux, par exemple bénéficiant à certains �
 
 <!-- p. 22 -->
 <!-- entete-page: • Cette méthodologie de recensement restreinte à date au seul périmètre des dépenses des APUC, n’a pas permis d’appréhender les interventions de certaines entités relevant du champ des administrations publiques hors APUC, comme les CCI et les CMA par exemple qui relève du champ des administrations publiques locales bien qu’elles soient en grande partie financées par des -->
-<!-- pied-page: 22 -->
 
 ressources de l’Etat (taxe pour frais de chambre affectée).
 
@@ -496,7 +476,6 @@ Concernant plus spécifiquement les aides aux entreprises, l’octroi des aides 
 
 <!-- p. 23 -->
 <!-- entete-page: • Des aides à l’installation des médecins et des vétérinaires ; -->
-<!-- pied-page: 23 -->
 
 - Des aides aux secteurs de l’agriculture et de la pêche en complément de la région et par convention avec celle-ci dans les conditions fixées à l’article L. 3232-1-2 du CGCT ;
 
@@ -524,7 +503,6 @@ Les dépenses fiscales s’analysent comme « des dispositions législatives ou 
 
 <!-- p. 24 -->
 <!-- entete-page: charge fiscale par rapport à ce qui serait résulté de l’application de la norme, c’est-à-dire des principes généraux du droit fiscal français ». Toute mesure impliquant une perte de recettes pour le budget de l’État n’est donc pas une dépense fiscale ; qualifier une mesure de « dépense fiscale » suppose de se référer à une législation de base à laquelle elle dérogerait. -->
-<!-- pied-page: 24 -->
 
 Cette norme résulte d’une observation des faits et des intentions du législateur ; elle est susceptible d’évoluer en fonction de la législation nationale ou communautaire. Ces évolutions expliquent les « changements de périmètre » (classements et déclassements de dépenses fiscales) intégralement retracés dans le Voies et moyens tome II depuis le PLF pour 2006. Le Voies et moyens tome II annexé au projet de loi de finances annuel présente la norme pour chaque impôt. Les montants liés les dépenses fiscales présentés dans le présent rapport prennent en compte les pertes de recettes totales pour l’État et pour les autres administrations publiques affectataires.
 
@@ -547,7 +525,6 @@ Ont été exclus du recensement :
 - Les dispositifs relevant de l’État employeur (volontaires dans les armées, sapeurs-pompiers volontaires, fonctionnaires, élus locaux, membres du Conseil Economique, Social et Environnemental – CESE).
 
 <!-- p. 25 -->
-<!-- pied-page: 25 -->
 
 ## 4 Application de la définition issue de la concertation publique
 
@@ -573,7 +550,6 @@ Conformément aux principes de définition, on considère comme entreprise toute
 
 <!-- p. 26 -->
 <!-- entete-page: méthodologiques importants, pouvant conduire à exclure ou inclure tout un type de dispositifs selon que l’on considère que l’activité soutenue est économique ou non. -->
-<!-- pied-page: 26 -->
 
 Par exemple (voir encadré pour plus d’exemple), l’enseignement primaire et secondaire obligatoire n’est pas considéré comme une activité économique : l’ensemble des financements publics à des établissements privés du primaire ou secondaire sont exclus des périmètres de suivi des aides.
 
@@ -607,7 +583,6 @@ Les dépenses d’action internationale de la France ont été exclues du périm
 
 <!-- p. 27 -->
 <!-- entete-page: • D’une part par le financement d’organismes internationaux comme l’Organisation de coopération et de développement économique (OCDE), l’Association internationale de Développement (AID) ou l’Agence Spatiale Européenne (ESA) ; -->
-<!-- pied-page: 27 -->
 
 - D’autre part par le financement par l’État des actions d’organismes français à l’étranger dont l’objectif premier n’est pas de soutenir les exportations des entreprises françaises, comme l’Agence Française de Développement (AFD) et d’Expertise France (Agence Française d’Expertise Technique Internationale – AFETI).
 
@@ -629,7 +604,6 @@ Le bénéficiaire incident identifie l’agent qui capte effectivement l’avant
 
 <!-- p. 28 -->
 <!-- entete-page: les entreprises, la répercussion dans les prix restant partielle27. Cette approche est fidèle à la réalité économique, mais difficile à systématiser : elle suppose des évaluations empiriques robustes qui sont rares car méthodologiquement exigeantes. -->
-<!-- pied-page: 28 -->
 
 #### Encadré : Exemples de dispositifs pouvant bénéficier indirectement aux entreprises
 
@@ -657,7 +631,6 @@ de la baisse de la TVA dans la restauration en 2009 ?, Note IPP.
 
 <!-- p. 29 -->
 <!-- entete-page: prestataire lui fournissant des biens, travaux ou services destinés à son propre usage ou relevant d’une prérogative de puissance publique - la procédure de mise en concurrence prévue par le code de la commande publique devant garantir que ce prix correspond aux conditions du marché. Cela permet également d’exclure le financement d’associations ou d’organismes non APU au titre de l’action sociale destinée aux agents -->
-<!-- pied-page: 29 -->
 
 publics, intégré en fonctionnement en tant que dépense de l’État employeur (formation des agents publics, compléments de rémunération comme les chèques-vacances, CESU 0-6 ans, prestations de gardes d’enfants, restauration collective, etc.).
 
@@ -683,7 +656,6 @@ Les instruments utilisés pour ces interventions sont multiples : prêts, avance
 
 <!-- p. 30 -->
 <!-- entete-page: (bonification de taux d’un prêt, prime de garantie inférieure au risque couvert). C’est la mesure utilisée par la Commission européenne pour le recensement des aides d’État. -->
-<!-- pied-page: 30 -->
 
 Les écarts entre les montants retenus dans le présent rapport et ceux recensés dans le recensement des aides d’État s’expliquent notamment par ces différences méthodologiques. Ainsi en retenant les critères et méthodologies de la Commission européenne, les aides mises en œuvre par Bpifrance au titre de l’exercice 2024 s’élèvent à 3,3 Md€, principalement via les subventions et les avances remboursables liées à l’innovation.
 
@@ -709,7 +681,6 @@ L’objectif dans ce cas de figure n’est pas de favoriser une entreprise ou un
 
 <!-- p. 31 -->
 <!-- entete-page: mais de garantir la compensation des charges occasionnées par la mission de service public. Afin de ne pas être qualifiée d’aide d’État, la compensation perçue par l’acteur économique au titre de ses missions de service public doit respecter les quatre critères suivants : (i) les obligations de service public doivent être clairement définies et confiées à l’entreprise par un acte exprès ; (ii) les paramètres de calcul de la -->
-<!-- pied-page: 31 -->
 
 #### Encadré : Spécificité des compensations pour charges de service public
 
@@ -733,7 +704,6 @@ La tarification des professionnels au titre de la prise en charge des majeurs pr
 
 <!-- p. 32 -->
 <!-- entete-page: Les compensations de mission de service public confiée à La Poste (0,7 Md€) et en premier lieu le service universel postal (SIEG) qui garantit à chacun l’accès au courrier, où qu’il habite et à un prix uniforme sur tout le territoire. Le marché ne l’assurerait pas spontanément au niveau actuel des prix. L’État impose donc cette obligation à La Poste et lui verse une compensation de 0,5 Md€. -->
-<!-- pied-page: 32 -->
 
 L’aide médicale d’Etat (AME) (0,4 Md€ pour le seul financement des professionnels hors hôpitaux).
 
@@ -744,7 +714,6 @@ L’aide publique au développement : l’État confie à l’Agence française 
 À défaut d’évaluation permettant d’apprécier systématiquement l’absence d’avantage économique, ces activités sont exclues des deux périmètres de suivi des aides publiques aux entreprises (partie 5).
 
 <!-- p. 33 -->
-<!-- pied-page: 33 -->
 
 ## 5. Présentation des deux périmètres de suivi des aides publiques aux entreprises
 
@@ -768,7 +737,6 @@ Le périmètre socle s’élève à près de 60 Md€ en 2024, soit 2,0 % du PIB
 
 <!-- p. 34 -->
 <!-- entete-page: Le périmètre élargi atteint 166,1 Md€, soit 5,7 % du PIB. Il ajoute 106,3 Md€ au périmètre socle, dont principalement : 64,7 Md€ d’allègements généraux, 22,6 Md€ de taux réduits de TVA et 19,0 Md€ d’aides budgétaires à la formation et de compensations d’engagements de retraites pour les fonctionnaires d’Orange et de La Poste qui constituent une aide d’État au sens du droit européen. Les allègements généraux -->
-<!-- pied-page: 34 -->
 
 représentent à eux seuls les deux tiers de cet écart. L’amplitude entre les deux périmètres de suivi se retrouve par ailleurs dans les chiffrages existants, établis sur des champs différents. La commission d’enquête du Sénat29 estime les aides à 108 Md€ au sens strict et à 211 Md€ au sens large en 2023. Le HCSP30 les évalue à 82 Md€ sur son premier périmètre et à plus de 187 Md€ dans un second périmètre.
 
@@ -796,7 +764,6 @@ Les dix premiers dispositifs représentent 44 % du montant. L’environnement et
 
 <!-- p. 35 -->
 <!-- entete-page: Graphique 3 : Périmètre socle des aides publiques aux entreprises –objectifs de politique publique (2024, en Md€) -->
-<!-- pied-page: 35 -->
 
 ### 24,3 Md€ d’aides budgétaires directes
 
@@ -809,7 +776,6 @@ Le reste du périmètre se répartit entre des aides sectorielles et des aides d
 Il convient de noter que deux catégories de dispositifs ont, à ce stade, été exclues du périmètre des aides publiques aux entreprises et feront l’objet d’un examen approfondi dans le cadre des exercices ultérieurs : d’une part, les soutiens accordés à un grand nombre d’associations ne pouvant être rattachées aux catégories existantes et, d’autre part, les soutiens versés à des GIP ne pouvant être classés parmi les autres dispositifs recensés, pour un montant total de 70,5 M€. Une analyse complémentaire sera nécessaire afin d’identifier, au sein de ces ensembles, les associations et les GIP susceptibles d’être considérés comme des entreprises au sens retenu pour cet exercice.
 
 <!-- p. 36 -->
-<!-- pied-page: 36 -->
 
 <!-- tableau id=p036-t036 pages=36 -->
 | Nom du dispositif | Programme(s) ou ODAC de rattachement | Type de dispositif | Montant (M€) |
@@ -826,9 +792,9 @@ Il convient de noter que deux catégories de dispositifs ont, à ce stade, été
 | PIA - P424 - Divers automobile électrique | ADEME ; EPIC Bpifrance | Subvention | 346 |
 | Autres dispositifs (174) |  |  | 10 393 |
 | Total (183 dispositifs) |  |  | 24 405 |
-<!-- /tableau -->
 
-Note : la liste complète des dispositifs (périmètres socle et élargi) figure en annexe 1.
+- **Note** : la liste complète des dispositifs (périmètres socle et élargi) figure en annexe 1.
+<!-- /tableau -->
 
 ### 27,1 Md€ d’aides fiscales ciblées sur les entreprises
 
@@ -844,10 +810,9 @@ Les tarifs réduits d’accise sur les énergies forment le second ensemble, ave
 
 <!-- p. 37 -->
 <!-- entete-page: consommatrices d’énergie (gaz naturel, 0,7 Md€ ; électro-intensifs, 0,4 Md€). Les allègements d’impôts locaux (1,3 Md€), les autres droits (0,9 Md€) et les franchises en base de TVA (0,2 Md€) complètent le périmètre. -->
-<!-- pied-page: 37 -->
 
 <!-- tableau id=p037-t072 pages=37 -->
-Aides fiscales ciblées sur les entreprises – principaux dispositifs
+- **Titre** : Aides fiscales ciblées sur les entreprises – principaux dispositifs
 
 | Numéro | Nom du dispositif | Programme(s) de rattachement › 172 - Recherches | Catégorie › Impôt sur le revenu | Montant (M€) |
 | --- | --- | --- | --- | --- |
@@ -866,9 +831,9 @@ Aides fiscales ciblées sur les entreprises – principaux dispositifs
 | 300206 | Exonérations des produits retirés par les sociétés d’investissements immobiliers cotées, ainsi que par leurs filiales ou des filiales de sociétés de placement à prépondérance immobilière à capital variable ou des filiales conjointes de ces dernières sociétés, et provenant de la location d’immeubles, de la sous-location des immeubles pris en crédit-bail ou dont la jouissance a été conférée à titre temporaire par l’Etat, une collectivité territoriale ou leurs établissements publics, de certains droits réels immobiliers et de certaines plus-values de cession | 134 - Développement des entreprises et régulations | Impôt sur les sociétés | 648 |
 |  | Autres dispositifs (182) |  |  | 10 119 |
 |  | Total (192 dispositifs) |  |  | 27 071 |
-<!-- /tableau -->
 
-Note : la liste complète des dispositifs (périmètres socle et élargi) figure en annexe 2.
+- **Note** : la liste complète des dispositifs (périmètres socle et élargi) figure en annexe 2.
+<!-- /tableau -->
 
 ### 3,9 Md€ d’aides financières bonifiées
 
@@ -876,12 +841,11 @@ Les aides financières du périmètre socle sont des prêts, avances et garantie
 
 <!-- p. 38 -->
 <!-- entete-page: Les 12 dispositifs retenus dans le périmètre socle s’écartent tous des conditions qu’accepterait un opérateur de marché. -->
-<!-- pied-page: 38 -->
 
 Cinq dispositifs représentent 95 % du montant. Les appels en garantie des Prêts Garantis par l’État (PGE) s’élèvent à 1,7 Md€ en 2024. La réassurance publique des catastrophes naturelles par la Caisse centrale de réassurance atteint 720 M€. Les aides guichet du programme d’investissements d’avenir (565 M€) et le soutien à l’innovation de Bpifrance (402 M€) financent des projets d’innovation sous forme de prêts et d’avances. Le Fonds national de gestion des risques en agriculture (280 M€) couvre les pertes de récolte. Les sept autres dispositifs totalisent 219 M€, dont les avances du Centre national du cinéma (84 M€) et l’assurance prospection opérée par Bpifrance Assurance-Export (72 M€).
 
 <!-- tableau id=p038-t177 pages=38 -->
-Aides financières bonifiées – principaux dispositifs
+- **Titre** : Aides financières bonifiées – principaux dispositifs
 
 | Nom du dispositif | Mission(s) de rattachement | Programme(s) ou ODAC de rattachement | Type de dispositif | Montant (M€) |
 | --- | --- | --- | --- | --- |
@@ -892,9 +856,9 @@ Aides financières bonifiées – principaux dispositifs
 | Fonds national de Gestion des Risques en Agriculture (FNGRA) - dont cofinancement national PAC |  | ASP - Agence de services et de paiement ; CCR (Caisse centrale de réassurance) | Garantie | 280 |
 | Autres dispositifs (7) |  |  |  | 219 |
 | Total (12 dispositifs) |  |  |  | 3 926 |
-<!-- /tableau -->
 
-Note : la liste complète des dispositifs (périmètres socle et élargi) figure en annexe 3.
+- **Note** : la liste complète des dispositifs (périmètres socle et élargi) figure en annexe 3.
+<!-- /tableau -->
 
 Ces montants mesurent le coût budgétaire et l’aide financière apportée à l’entreprise soutenue sur l’année considérée, et non l’avantage économique procuré aux entreprises. Ce coût budgétaire agrège des flux de natures différentes : décaissement du montant du prêt en faveur de l’entreprise aidée et décaissements dus à la sinistralité pour les garanties. La dépense budgétaire, qui est l’objet de ce document annexé au projet de loi de finances pour 2027 et mesure le montant financier octroyé à l’entreprise, diffère de l’avantage économique procuré aux entreprises et du coût pluriannuel d’une subvention ou d’une dépense fiscale. D’une part, l’équivalent-subvention brut (ESB) est la grandeur qui mesure l’avantage économique du point de vue de l’entreprise : l’écart entre le taux consenti et le taux de marché pour un prêt, l’écart entre la prime payée et la prime de marché pour une garantie. D’autre part, le coût budgétaire d’un dispositif sur un exercice donné ne mesure pas l’équilibre financier du dispositif pour l’État sur l’ensemble de son cycle de financement. Par exemple, les appels en garantie soldent des engagements pris plusieurs années auparavant, à l’image des prêts garantis par l’État octroyés entre 2020 et 2022 et les décaissements de prêts et d’avances feront l’objet de remboursement au moins partiels par les entreprises aidées. À ce titre, une dépense budgétaire une année donnée peut in fine aboutir à un coût pluriannuel plus faible pour l’État lorsque l’ensemble des flux générés par le dispositif sur l’ensemble de sa vie sont pris en compte.
 
@@ -906,14 +870,13 @@ Cinq dispositifs représentent 79 % du montant. L’exonération en faveur des e
 
 <!-- p. 39 -->
 <!-- entete-page: les employeurs privés lors de l’embauche d’un salarié dans un établissement situé dans l’un des départements de la Guadeloupe, la Guyane, la Martinique, la Réunion et Mayotte. La déduction forfaitaire de cotisations patronales sur les heures supplémentaires atteint 865 M€. L’exonération des structures d’aide à domicile intervenant auprès de personnes fragiles représente 815 M€. L’aide à la création et à la reprise d’entreprise -->
-<!-- pied-page: 39 -->
 
 (ACRE) s’élève à 424 M€, et l’exonération pour l’emploi de travailleurs occasionnels agricoles à 383 M€.
 
 Les 13 autres dispositifs totalisent 926 M€ et se répartissent principalement en quatre ensembles. Le premier soutient l’innovation : exonération des jeunes entreprises innovantes et jeunes entreprises universitaires (262 M€). Le second bénéficie à l’agriculture et à la mer : déduction pour épargne de précaution des exploitants agricoles (187 M€), exonération des marins (84 M€) et exonération des jeunes chefs d’exploitation (45 M€). Le troisième favorise l’insertion par l’emploi : contrats d’accompagnement dans l’emploi (108 M€) et ateliers et chantiers d’insertion (14 M€). Le dernier regroupe des exonérations territoriales : réductions de cotisations des travailleurs indépendants ultramarins (195 M€), zones de revitalisation rurale, outre-mer dans le cadre la loi de programme pour l’Outre-Mer (LOPOM), bassins d’emploi à redynamiser et zones de restructuration de la défense pour 29 M€ au total. Par zone géographique, les outre-mer concentrent 1,3 Md€, soit 29 % du périmètre.
 
 <!-- tableau id=p039-t288 pages=39 -->
-Exonérations ciblées de cotisations sociales – principaux dispositifs
+- **Titre** : Exonérations ciblées de cotisations sociales – principaux dispositifs
 
 | Nom du dispositif | Branche | ROBSS - Hors ROBSS | Type de dispositif | Montant (M€) |
 | --- | --- | --- | --- | --- |
@@ -925,9 +888,9 @@ Exonérations ciblées de cotisations sociales – principaux dispositifs
 | Exonération pour l’emploi de travailleurs occasionnels agricoles | Autre | ROBSS | Exonérations ciblées compensées | 383 |
 | Autres dispositifs (13) |  |  |  | 926 |
 | Total (18 dispositifs) |  |  |  | 4 469 |
-<!-- /tableau -->
 
-Note : la liste complète des dispositifs (périmètres socle et élargi) figure en annexe 4.
+- **Note** : la liste complète des dispositifs (périmètres socle et élargi) figure en annexe 4.
+<!-- /tableau -->
 
 ### 5.2 Un périmètre élargi des aides publiques aux entreprises
 
@@ -939,7 +902,6 @@ Le passage au périmètre élargi change la hiérarchie des objectifs de politiq
 
 <!-- p. 40 -->
 <!-- entete-page: Le développement économique devient le deuxième objectif avec 17,8 Md€ (11 %). Trois taux réduits de TVA expliquent l’essentiel de la hausse : travaux dans les logements (4,6 Md€), restauration (4,2 Md€) et hébergement (1,5 Md€). Le reste de la TVA se répartit entre l’objectif social (4,0 Md€, surtout le logement social), le développement régional (3,4 Md€, dont 2,5 Md€ pour les taux applicables dans les départements -->
-<!-- pied-page: 40 -->
 
 d’outre-mer), l’environnement (2,2 Md€, dont 2,0 Md€ pour la rénovation énergétique) et la culture (2,1 Md€).
 
@@ -959,7 +921,6 @@ Seize dispositifs sont concernés, dont huit relèvent de la formation pour 10,9
 
 <!-- p. 41 -->
 <!-- entete-page: développement des compétences des entreprises de moins de 50 salariés s’élève à 550 M€, et le plan d’investissement dans les compétences à 413 M€ pour le financement d’organismes de formation. -->
-<!-- pied-page: 41 -->
 
 Les compensations de retraites de La Poste et d’Orange, qui constituent une aide d’État au sens du droit européen, correspondent à la différence entre les cotisations effectivement perçues par l’Etat sur les fonctionnaires employés par La Poste et Orange et le coût réel des retraites dues aux anciens agents fonctionnaires. S’agissant des compensations du financement des pensions de retraite, le montant de
 
@@ -974,7 +935,7 @@ La Poste, versées par le Service des Retraites de l’État, et les contributio
 La prise en charge de la retraite supplémentaire des retraités de l’ex-CGM, désormais CMA-CGM, consiste en une subvention versée à la Compagnie Générale Maritime et Financière (CGMF) qui gère les retraites complémentaires des anciens salariés de l’ex-CGM.
 
 <!-- tableau id=p041-t444 pages=41 -->
-Aides budgétaires directes du périmètre élargi – principaux dispositifs
+- **Titre** : Aides budgétaires directes du périmètre élargi – principaux dispositifs
 
 | Nom du dispositif | Programme(s) ou ODAC de rattachement | Type de dispositif | Montant (M€) |
 | --- | --- | --- | --- |
@@ -984,9 +945,9 @@ Aides budgétaires directes du périmètre élargi – principaux dispositifs
 | Activité volontaire et conventionnelle des OPCO pour la formation professionnelle (dont État : FNE-Formation, PCRH, PIC-IAE, EDEC, Appui aux filières et branches et entreprises, POEC, VAE etc.) | OPCO - Opérateurs de Compétences | Subvention | 1 920 |
 | Autres dispositifs (13) |  |  | 1 606 |
 | Total (17 dispositifs) |  |  | 19 058 |
-<!-- /tableau -->
 
-Note : la liste complète des dispositifs (périmètres socle et élargi) figure en annexe 1.
+- **Note** : la liste complète des dispositifs (périmètres socle et élargi) figure en annexe 1.
+<!-- /tableau -->
 
 ### 22,6 Md€ de taux réduits de TVA
 
@@ -994,7 +955,6 @@ La question posée par les taux réduits de TVA est celle de l’identification 
 
 <!-- p. 42 -->
 <!-- entete-page: donc la charge du consommateur et non celle de l’entreprise. Le critère du bénéficiaire direct, retenu par défaut dans le recensement (partie 4.2), conduirait à écarter l’ensemble des taux réduits de TVA du champ des aides aux entreprises. -->
-<!-- pied-page: 42 -->
 
 Cette lecture ne rend pas compte de la réalité économique. Lorsqu’un taux de TVA baisse, l’entreprise choisit la part de la baisse qu’elle répercute dans ses prix. Si elle la répercute intégralement, le prix toutes taxes diminue et le consommateur capte l’avantage. Si elle maintient ses prix, son prix hors taxe augmente d’autant : l’avantage se retrouve dans sa marge, dans les salaires qu’elle verse ou dans les prix de ses fournisseurs. Le partage dépend de l’intensité de la concurrence et de la sensibilité de la demande au prix. Un taux réduit de TVA peut ainsi produire les mêmes effets qu’une subvention versée au secteur. La méthode retenue en partie 4.2 prévoit que l’identification du bénéficiaire peut être étendue au-delà du bénéficiaire direct, sur la base d’un faisceau d’indices. Deux niveaux d’analyse complètent le critère par défaut.
 
@@ -1005,7 +965,7 @@ Le second est le bénéficiaire incident, c’est-à-dire l’agent qui capte ef
 Sur la base de ce faisceau d’indices, certains taux réduits de TVA sont considérés comme procurant un avantage économique qui bénéficie principalement aux entreprises. Ils constituent à ce titre des aides publiques aux entreprises. Le périmètre compte 42 dispositifs dont sept dépassent 1 Md€ et représentent 75 % du total. Parmi ces sept dispositifs, 4 concernent le logement et concentrent 9,2 Md€ : taux de 10 % sur les travaux d’amélioration (4,6 Md€), taux de 5,5 % sur la rénovation énergétique (2,0 Md€), logement locatif social (1,2 Md€) et accession sociale à la propriété (1,1 Md€). Parmi ces sept dispositifs, l’hôtellerie-restauration représente 6,0 Md€, dont 4,2 Md€ pour la restauration commerciale et 1,5 Md€ pour l’hébergement. Les taux applicables outre-mer atteignent 3,0 Md€ et ceux du secteur culturel 1,8 Md€.
 
 <!-- tableau id=p042-t506 pages=42-43 -->
-Taux réduits de TVA – principaux dispositifs
+- **Titre** : Taux réduits de TVA – principaux dispositifs
 
 | Numéro | Nom du dispositif | Programme(s) de rattachement | Catégorie | Montant (M€) |
 | --- | --- | --- | --- | --- |
@@ -1021,16 +981,13 @@ Taux réduits de TVA – principaux dispositifs
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- pied-page: 43 -->
 
 <!-- p. 42 -->
 <!-- entete-page: donc la charge du consommateur et non celle de l’entreprise. Le critère du bénéficiaire direct, retenu par défaut dans le recensement (partie 4.2), conduirait à écarter l’ensemble des taux réduits de TVA du champ des aides aux entreprises. -->
-<!-- pied-page: 42 -->
 
 [^32]: 32 Voir : Insee (2014), L’addition est-elle moins salée ? La réponse des prix à la baisse de la TVA dans la restauration ; Benzarti Y. et Carloni D. (2018), Qui a bénéficié de la baisse de la TVA dans la restauration en 2009 ?, Note IPP.
 
 <!-- p. 43 -->
-<!-- pied-page: 43 -->
 
 Note : la liste complète des dispositifs (périmètres socle et élargi) figure en annexe 2. A noter que le montant des taux réduits de TVA présenté prend en compte les pertes de recettes de l’Etat et des autres affectataires.
 
@@ -1060,7 +1017,6 @@ Ces taux ne figurent dans aucun des deux périmètres de suivi. Ce traitement es
 
 <!-- p. 44 -->
 <!-- entete-page: 64,7 Md€ d’allègements généraux de cotisations sociales -->
-<!-- pied-page: 44 -->
 
 Les allègements généraux sont des réductions de cotisations sociales patronales accordées à tous les employeurs du secteur privé, en fonction du seul niveau de rémunération de leurs salariés. Ils ont été construits par étapes depuis 1993 pour réduire le coût du travail peu qualifié. Ils conduisent aujourd’hui à une quasi-suppression des cotisations patronales de sécurité sociale au niveau du SMIC. Le taux effectif de prélèvement à la charge de l’employeur pour un salarié au SMIC est de l’ordre de 7 %, contre 43 % en 1991, selon la direction de la sécurité sociale. Les allègements généraux représentent 87 % du coût de l’ensemble des mesures d’exonération de cotisations sociales en 202534. L’identification du bénéficiaire ne soulève pas de difficulté, à la différence des taux réduits de TVA. L’employeur est redevable des cotisations patronales et bénéficie directement de leur réduction.
 
@@ -1075,7 +1031,7 @@ La réforme engagée par la loi de financement de la sécurité sociale pour 202
 Aucune des deux lectures ne s’impose. Deux des trois critères de la définition sont remplis sans ambiguïté : la mobilisation de ressources publiques et l’activité économique du bénéficiaire. Le troisième, l’avantage par rapport à une situation de référence, dépend de la norme retenue. Les allègements généraux sont donc classés dans le périmètre élargi et non dans le socle. Leur poids justifie ce traitement distinct. Avec 64,7 Md€, ils dépassent à eux seuls le périmètre socle (59,9 Md€) et représentent près des deux tiers de l’écart entre les deux périmètres.
 
 <!-- tableau id=p044-t593 pages=44 -->
-Allègements généraux de cotisations sociales
+- **Titre** : Allègements généraux de cotisations sociales
 
 | Nom du dispositif › Réduction générale des cotisations et contributions | Branche | ROBSS - Hors ROBSS | Type de dispositif › Allègements généraux et | Montant (M€) |
 | --- | --- | --- | --- | --- |
@@ -1088,7 +1044,6 @@ Allègements généraux de cotisations sociales
 [^34]: 34 Annexe 4 du Projet de loi de financement de la sécurité sociale.
 
 <!-- p. 45 -->
-<!-- pied-page: 45 -->
 
 <!-- tableau id=p045-t036 pages=45 -->
 | Nom du dispositif › Réduction dégressive du taux de cotisations | Branche | ROBSS - Hors ROBSS | Type de dispositif › Allègements généraux et | Montant (M€) |
@@ -1097,9 +1052,9 @@ Allègements généraux de cotisations sociales
 | Réduction du taux de cotisations d’allocations |  |  | Allègements généraux et |  |
 | familiales pour les travailleurs indépendants | Famille | ROBSS | mesures de modulation des taux | 823 |
 | Total (5 dispositifs) |  |  |  | 64 659 |
-<!-- /tableau -->
 
-Note : la liste complète des dispositifs (périmètres socle et élargi) figure en annexe 4.
+- **Note** : la liste complète des dispositifs (périmètres socle et élargi) figure en annexe 4.
+<!-- /tableau -->
 
 ### 5.3 Comparaison des périmètres de suivi des aides aux entreprises avec les travaux existants
 
@@ -1123,7 +1078,6 @@ Ces différences d’ordre technique expliquent l’intégralité des écarts en
 
 <!-- p. 46 -->
 <!-- entete-page: Comparaison avec les estimations de la Commission d’enquête sénatoriale36 -->
-<!-- pied-page: 46 -->
 
 La commission d’enquête sénatoriale retient deux estimations pour l’année 2023 : 108 Md€ au sens strict et 211 Md€ au sens large. Les ordres de grandeur diffèrent de ceux des périmètres de suivi, mais l’ensemble du champ couvert par ces estimations a été traité lors du recensement et de l’élaboration des deux périmètres. Ceux-ci comportent ainsi des dispositifs en moins et des dispositifs en plus par rapport aux estimations du Sénat.
 
@@ -1137,7 +1091,6 @@ En pratique, les périmètres de suivi reprennent largement les catégories iden
 
 <!-- p. 47 -->
 <!-- entete-page: Graphique 1 – Périmètres restreints : ventilation par nature d’aide (Md€) -->
-<!-- pied-page: 47 -->
 
 - Dépenses budgétaires ■ Dépenses fiscales ■ Exonérations de cotisations sociales ■ Aides financières ■
 
@@ -1150,7 +1103,6 @@ Graphique 2 – Périmètres larges : ventilation par nature d’aide (Md€)
 Taxes affectées et collectivités
 
 <!-- p. 48 -->
-<!-- pied-page: 48 -->
 
 ## Annexe 1 : Liste des aides budgétaires directes
 
@@ -1366,12 +1318,10 @@ Annexe 1 : Liste des aides budgétaires directes
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- pied-page: 56 -->
 
 Lecture : montants 2024 en M€. P1 : périmètre socle ; P2 : périmètre élargi.
 
 <!-- p. 57 -->
-<!-- pied-page: 57 -->
 
 ## Annexe 2 : Liste des aides fiscales
 
@@ -1718,12 +1668,10 @@ Annexe 2 : Liste des aides fiscales
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- pied-page: 74 -->
 
 Lecture : montants 2024 en M€. P1 : périmètre socle ; P2 : périmètre élargi. « ε » : coût estimé à moins de 0,5 M€ ; « nc » : non chiffrable ; « - » : dépense fiscale sans incidence en raison de sa suppression ou de sa création récente. A noter que le montant des taux réduits de TVA présenté prend en compte les pertes de recettes des collectivités territoriales qu’ils engendrent dans le cadre de l’affectation de fractions du produit de la TVA nationale aux collectivités territoriales.
 
 <!-- p. 75 -->
-<!-- pied-page: 75 -->
 
 ## Annexe 3 : Liste des aides financières
 
@@ -1753,12 +1701,10 @@ Annexe 3 : Liste des aides financières
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- pied-page: 76 -->
 
 Lecture : montants 2024 en M€. P1 : périmètre socle ; P2 : périmètre élargi.
 
 <!-- p. 77 -->
-<!-- pied-page: 77 -->
 
 ## Annexe 4 : Liste des exonérations et allègements de cotisations sociales
 
@@ -1798,12 +1744,10 @@ Annexe 4 : Liste des exonérations et allègements de cotisations sociales
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- pied-page: 78 -->
 
 Lecture : montants 2024 en M€. P1 : périmètre socle ; P2 : périmètre élargi.
 
 <!-- p. 79 -->
-<!-- pied-page: 79 -->
 
 ## Annexe 5 : Comparaison internationale des principaux dispositifs d’intervention fiscale auprès des entreprises
 
@@ -1848,7 +1792,6 @@ Plusieurs Etats que la France accordent des tarifs réduits d’accises hors aé
 - en Allemagne, les entreprises du secteur manufacturier ainsi que de l’agriculture et de la sylviculture bénéficient de manière permanente d’un allègement de la taxe sur l’électricité : les entreprises bénéficient d’un allègement de 20,00 euros par mégawattheure, ce qui signifie que la taxe sur l’électricité ne s’élève en réalité qu’à 0,50 euro par mégawattheure, soit une réduction de 97,5 % (il s’agit de la réduction maximale autorisée pour les États membres en vertu de la directive européenne sur la taxation de l’énergie3738). Concernant la taxe sur l’énergie sur les produits énergétiques utilisés comme carburant ou combustible, l’art. 25, paragraphe 1, point 1, de la loi allemande sur la taxe sur l’énergie (EnergieStG) prévoit que l’utilisation de produits énergétiques à des fins dites non énergétiques est exonérée de la taxe (le gaz naturel non brûlé pour produire de la chaleur, mais servant de composant industriel bénéficie ainsi d’une exonération de taxe).
 
 <!-- p. 80 -->
-<!-- pied-page: 80 -->
 
 - en Belgique, des taux réduits d’accise sur les produits énergétiques s’appliquent sous contrôle fiscal39 pour des utilisations industrielles, commerciales ou agricoles spécifiques (comme le gasoil coloré et marqué). Cela concerne les moteurs stationnaires, les machines de construction et de génie civil, ainsi que les véhicules non autorisés sur la voie publique40.
 
@@ -1866,7 +1809,6 @@ Plusieurs Etats que la France accordent des tarifs réduits d’accises hors aé
 
 <!-- p. 81 -->
 <!-- entete-page: Annexe A – Crédits d’impôt recherche -->
-<!-- pied-page: 81 -->
 
 <!-- tableau id=p081-t057 pages=81-82 -->
 | Pays | CIR | Avantage accordé | Avantage accordé › Dispositif s’en approchant | Taux | Assiette |  | Dépenses prises en compte › Salaires des chercheurs | Dépenses prises en compte › Immo-bilisations | Dépenses prises en compte › Autres | Plafond du crédit | Imputation/Remboursement/Autre |
@@ -1884,10 +1826,8 @@ Plusieurs Etats que la France accordent des tarifs réduits d’accises hors aé
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- pied-page: 82 -->
 
 <!-- p. 83 -->
-<!-- pied-page: 83 -->
 
 #### (1) Allemagne
 
@@ -1929,7 +1869,6 @@ Option pour le remboursement : l’entreprise peut opter pour le remboursement o
 
 <!-- p. 84 -->
 <!-- entete-page: (5) Irlande -->
-<!-- pied-page: 84 -->
 
 Dépenses : dépenses relatives à la recherche fondamentale et appliquée, ainsi que celles liées au développement expérimental, dans les domaines des sciences naturelles, médicales, agricoles et technologiques. En cas de sous-traitance, les dépenses correspondantes peuvent être prises en compte pour le calcul du crédit impôt recherche, en fonction de ce qui le plus favorable pour la société, soit dans la limite de 15 % de leur montant, soit dans la limite globale de 100 000 €. Si les travaux de R&D ont été sous traités à des universités ou autres instituts universitaires européens (irlandais, UE et EEE), le taux de 15 % est abaissé à
 
@@ -1967,7 +1906,6 @@ Dépenses : coûts directs de personnel; contractants (personnes employées par 
 
 <!-- p. 85 -->
 <!-- entete-page: hauteur de 65% ; consommables et matières premières : consommables spécifiques au projet, eau et énergie, ainsi que des matériaux utilisés pour construire des prototypes ; logiciels : licences de logiciels utilisées dans le cadre du projet de R&D, achetés ou développés par l’entreprise. -->
-<!-- pied-page: 85 -->
 
 #### (9) Royaume-Uni - Allégement fiscal pour les petites et moyennes entreprises (PME) déficitaires en matière de R&D
 

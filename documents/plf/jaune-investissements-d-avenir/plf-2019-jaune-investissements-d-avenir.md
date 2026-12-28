@@ -195,10 +195,8 @@ Le rythme de décaissement, plus étalé dans le temps, traduit d’une part l�
 <!-- p. 12 -->
 <!-- entete-page: 12 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PLF 2019 -->
 
-#### EVOLUTION DE LA RÉPARTITION DES CREDITS PAR ACTIONS DU PIA 1
-
 <!-- tableau id=p012-t140 pages=12 -->
-EVOLUTION DE LA RÉPARTITION DES CREDITS PAR ACTIONS DU PIA 1
+- **Titre** : EVOLUTION DE LA RÉPARTITION DES CREDITS PAR ACTIONS DU PIA 1
 
 | ACTIONS PIA 1 | Opérateurs | LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | Enveloppes au 30/06/2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -255,10 +253,8 @@ EVOLUTION DE LA RÉPARTITION DES CREDITS PAR ACTIONS DU PIA 1
 <!-- p. 13 -->
 <!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 13 -->
 
-#### EVOLUTION DE LA RÉPARTITION DES CREDITS PAR ACTIONS DU PIA 2
-
 <!-- tableau id=p013-t167 pages=13 -->
-EVOLUTION DE LA RÉPARTITION DES CREDITS PAR ACTIONS DU PIA 2
+- **Titre** : EVOLUTION DE LA RÉPARTITION DES CREDITS PAR ACTIONS DU PIA 2
 
 | ACTIONS PIA 2 | Opérateur | LFI 2014 | 2014 | 2015 | 2016 | Enveloppes au 30/06/2017 | 2017 | Enveloppes au 30/06/2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -301,10 +297,8 @@ EVOLUTION DE LA RÉPARTITION DES CREDITS PAR ACTIONS DU PIA 2
 <!-- p. 14 -->
 <!-- entete-page: 14 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PLF 2019 -->
 
-#### EVOLUTION DES ENVELOPPES4 DES ACTIONS DU PIA PAR MISSION
-
 <!-- tableau id=p014-t152 pages=14 -->
-EVOLUTION DES ENVELOPPES4 DES ACTIONS DU PIA PAR MISSION
+- **Titre** : EVOLUTION DES ENVELOPPES4 DES ACTIONS DU PIA PAR MISSION
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -356,7 +350,7 @@ Les programmes qui portent les actions des PIA 1 et 2 ont été créés par la L
 #### 1.2. Redéploiements réalisés en 20175 et 2018
 
 <!-- tableau id=p014-t598 pages=14 -->
-1.2.1. Redéploiements intervenus en loi de finances rectificative pour 2017
+- **Titre** : 1.2.1. Redéploiements intervenus en loi de finances rectificative pour 2017
 
 | Actions contributrices | Opérateur "donneur" | Nature de crédits | Montant redéployé (M€) | N° de programme du rétablissement de crédit | Actions bénéficiaires | Opérateur "receveur" | Nature de crédits | N° de programme du versement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -399,10 +393,8 @@ Les retours ont été définis à la sélection selon les natures des projets et
 <!-- p. 17 -->
 <!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir 17 -->
 
-#### RETOURS FINANCIERS REALISES ET ESTIMES AU 30 JUIN 2018
-
 <!-- tableau id=p017-t152 pages=17 -->
-RETOURS FINANCIERS REALISES ET ESTIMES AU 30 JUIN 2018
+- **Titre** : RETOURS FINANCIERS REALISES ET ESTIMES AU 30 JUIN 2018
 
 | Nature › Dividendes et produits assimilés | Actions › Démonstrateurs (y compris économie circulaire) | Retours réalisés › 2011 | Retours réalisés › 2012 › ,0 | Retours réalisés › 2013 › ,1 | Retours réalisés › 2014 › ,0 | Retours réalisés › 2015 › ,0 | Retours réalisés › 2016 | Retours réalisés › 2017 | Retours prévisionnels › 2018 › ,0 | Retours prévisionnels › 2019 | Retours prévisionnels › 2020 | Retours prévisionnels › 2021 | Retours prévisionnels › 2022 | Retours prévisionnels › 2023 | Retours prévisionnels › A partir de 2024 | Total en M€ › ,1 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -475,7 +467,7 @@ Certains projets pour lesquels l’État attendait des retours financiers ont d�
 #### 1.4.2.1 Pertes
 
 <!-- tableau id=p018-t535 pages=18 -->
-Des pertes ont d’ores et déjà été constatées par la CDC sur des prêts et prises de participations (en cumul) :
+- **Titre** : Des pertes ont d’ores et déjà été constatées par la CDC sur des prêts et prises de participations (en cumul) :
 
 | Opérateur | Date | pertes (en M€) |
 | --- | --- | --- |
@@ -520,9 +512,8 @@ La CDC bénéficie d’un objectif de plafond de frais de gestion qui s’appliq
 | FranceAgriMer | 120 | so | 0,0 | 0,0 | nc |
 | TOTAL | 30 131 |  | 10,7 | 11,1 |  |
 
-* Frais de gestion en cours de validation
-
-** Action en voie d'achèvement (transfert des crédits à l'ANAH)
+- **Note** : * Frais de gestion en cours de validation
+- **Note** : ** Action en voie d'achèvement (transfert des crédits à l'ANAH)
 <!-- /tableau -->
 
 *** yc axe 2 de l'action "Ville durable et solidaire"
@@ -542,11 +533,10 @@ La CDC bénéficie d’un objectif de plafond de frais de gestion qui s’appliq
 |  | Partenariats régionaux d'innovation** et fonds d'innovation sociale** | 55 | 0,1 | 0 | nc |
 |  | TOTAL | 3 014 | 4,4 | 4,00 |  |
 
-* Frais de gestion en cours de validation
+- **Note** : * Frais de gestion en cours de validation
+- **Note** : * 0,8% pour les crédits gérés avant le 1er janvier 2015 et 1,25% après le 1er janvier 2015 (PIA 1 et 2).
 
 **Frais de gestion forfaitaires (par dossier).
-
-* 0,8% pour les crédits gérés avant le 1er janvier 2015 et 1,25% après le 1er janvier 2015 (PIA 1 et 2).
 <!-- /tableau -->
 
 <!-- tableau id=p020-t359 pages=20 -->
@@ -588,10 +578,8 @@ La CDC bénéficie d’un objectif de plafond de frais de gestion qui s’appliq
 
 L’efficacité du PIA requiert de sélectionner les projets en respectant des critères d’excellence et de mettre en œuvre des procédures transparentes. Parallèlement, l’objectif est aussi de réduire le délai de traitement des dossiers afin de tendre vers un délai de trois mois entre le dépôt et la décision de financement d’un projet, et de trois mois pour finaliser la contractualisation, sauf pour les dossiers les plus complexes. Le travail accompli avec les opérateurs depuis le second semestre 20156 continue de porter ses fruits.
 
-#### SUIVI DES DELAIS AU 2ÈME TRIMESTRE 2018*
-
 <!-- tableau id=p021-t250 pages=21 -->
-SUIVI DES DELAIS AU 2ÈME TRIMESTRE 2018*
+- **Titre** : SUIVI DES DELAIS AU 2ÈME TRIMESTRE 2018*
 
 | Délais T2, 2018 Nombre Nombre d'opérateurs d'actions PIA | Délais T2, 2018 Nombre Nombre d'opérateurs d'actions PIA | Engagement Nombre de Délai moyen projets (en mois) | Contractualisation Nombre de Délai moyen projets (en mois) |
 | --- | --- | --- | --- |
@@ -640,7 +628,7 @@ Le tableau ci-dessous s’efforce d’indiquer la part des crédits issus du PIA
 | Innovation de rupture - PSIM 2 | BPI | 150 | 150,0 | 38,5 | 27,7 | 26,3 |
 | Total général |  | 4 483 | 4362,2 | 2889,5 | 2389,7 | 1788,8 |
 
-* Transition écologique et énergétique
+- **Note** : * Transition écologique et énergétique
 <!-- /tableau -->
 
 Pour les actions dont les crédits ont été logés au sein d’un fonds d’investissement (SPI, PSIM 2), l’engagement cumulé correspond au montant souscrit au sein du fonds.
@@ -657,10 +645,8 @@ Pour les actions dont les crédits ont été logés au sein d’un fonds d’inv
 
 ## 1. Mission « Recherche et enseignement supérieur »
 
-#### EVOLUTION DES ENVELOPPES DES ACTIONS DE LA MISSION7
-
 <!-- tableau id=p024-t169 pages=24 -->
-EVOLUTION DES ENVELOPPES DES ACTIONS DE LA MISSION7
+- **Titre** : EVOLUTION DES ENVELOPPES DES ACTIONS DE LA MISSION7
 
 | PIA 1 - programmes et actions | Opérateur | LFR 2010 | 2 011 | 2 012 | 2 013 | 2 014 | 2 015 | 2 016 | 2 017 | 2 018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -725,10 +711,8 @@ A l’issue de cette session, le Premier ministre a décidé, sur proposition du
 
 -la sélection pour une période probatoire de quatre ans du nouveau projet d’IDEX « Université de Paris » porté par les universités Paris-Descartes et Paris-Diderot, ainsi que par l’Institut de physique du globe de Paris (IPGP), qui prévoit la création d’une grande université de recherche, dotée d’une gouvernance efficace et de forces scientifiques de tout premier plan dans le domaine de la santé, associées à des équipes de très haut niveau notamment en mathématiques, physique, sciences de la terre, ingénierie et sciences humaines et sociales – et qui prévoit la création dès janvier 2019 d’un établissement unique. Le jury a pris acte des avancées réalisées par les porteurs du projet de Toulouse dans un contexte difficile, de leur volonté de construire une université reconnue comme telle à l’international et de l’émergence d’une nouvelle dynamique visant à tirer parti du fort potentiel scientifique et des nombreux atouts du site. Il a toutefois jugé celles-ci insuffisantes pour permettre d’atteindre l’objectif que le projet UNITI s’est fixés, faute d’une réelle adhésion de tous les acteurs à une véritable démarche de transformation qui réponde aux objectifs de l’action IDEX, et n’a donc pas recommandé la sélection du projet.
 
-#### IDEX confirmées
-
 <!-- tableau id=p025-t584 pages=25 -->
-IDEX confirmées
+- **Titre** : IDEX confirmées
 
 | Nom du projet | Dotation non consommable (M€) | Intérêts annuels (M€) |
 | --- | --- | --- |
@@ -738,10 +722,8 @@ IDEX confirmées
 | › SORBONNE UNIVERSITE | 864 M€ | 29,5 M€ |
 <!-- /tableau -->
 
-#### IDEX dont la période probatoire est reconduite
-
 <!-- tableau id=p025-t684 pages=25 -->
-IDEX dont la période probatoire est reconduite
+- **Titre** : IDEX dont la période probatoire est reconduite
 
 | Nom du projet | Dotation non consommable (M€) | Intérêts annuels (M€) | Evaluation à conduire › Vérification sur dossier, dans un délai de trente mois, du respect |
 | --- | --- | --- | --- |
@@ -753,10 +735,8 @@ IDEX dont la période probatoire est reconduite
 <!-- p. 26 -->
 <!-- entete-page: 26 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
-#### IDEX en période probatoire
-
 <!-- tableau id=p026-t137 pages=26 -->
-IDEX en période probatoire
+- **Titre** : IDEX en période probatoire
 
 | Nom du projet | Dotation non consommable (M€) | Intérêts annuels (M€) | Evaluation à conduire › Examen par le jury en 2022 de l’état d’avancement du projet en |
 | --- | --- | --- | --- |
@@ -775,10 +755,8 @@ Le Premier ministre a sélectionné, sur proposition du comité de pilotage conf
 
 -deux IDEX et deux I-SITE en janvier 2016 dans le cadre de la première vague de l’appel à projets ;
 
-#### Liste des projets sélectionnés au titre de l’appel à projets IDEX / I-SITE (1re vague)
-
 <!-- tableau id=p026-t404 pages=26 -->
-Liste des projets sélectionnés au titre de l’appel à projets IDEX / I-SITE (1re vague)
+- **Titre** : Liste des projets sélectionnés au titre de l’appel à projets IDEX / I-SITE (1re vague)
 
 | Nom du projet | Site concerné | Proposition du jury |
 | --- | --- | --- |
@@ -790,10 +768,8 @@ Liste des projets sélectionnés au titre de l’appel à projets IDEX / I-SITE 
 
 -un IDEX et sept I-SITE en février 2017 dans le cadre de la seconde vague, en assortissant ses propositions de conditions et de recommandations qui devront être mises en œuvre au cours de la période probatoire.
 
-#### Liste des projets retenus par le jury au titre de l'appel à projets IDEX/I-SITE (2nde vague)
-
 <!-- tableau id=p026-t552 pages=26 -->
-Liste des projets retenus par le jury au titre de l'appel à projets IDEX/I-SITE (2nde vague)
+- **Titre** : Liste des projets retenus par le jury au titre de l'appel à projets IDEX/I-SITE (2nde vague)
 
 | Nom du projet | Site concerné | Proposition du jury |
 | --- | --- | --- |
@@ -835,10 +811,8 @@ Toutes les conventions attributives d’aide ont été signées fin 2019, à l�
 
 ###### 1.1.2. Aspects financiers
 
-#### ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
-
 <!-- tableau id=p027-t342 pages=27 -->
-ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
+- **Titre** : ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
 | M€ | Nombre de projets | Montant engagé › consommable | Montant engagé › non consommable | Montant engagé › intérêts (sur 10 ans) | Montant contractualisé › consommable | Montant contractualisé › non consommable | Montant contractualisé › intérêts (sur 10 ans) | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -900,10 +874,8 @@ Les douze lauréats retenus en décembre 2015 sont entrés en phase de conventio
 
 #### Financements engagés
 
-#### ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
-
 <!-- tableau id=p029-t244 pages=29 -->
-ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
+- **Titre** : ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
 | M€ | Montant engagé › consommable | Montant engagé › non consommable | Montant engagé › intérêts (sur 10 ans) | Montant contractualisé › consommable | Montant contractualisé › non consommable | Montant contractualisé › intérêts (sur 10 ans) | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -925,7 +897,7 @@ Le montant des co-financements obtenus sur la période 2015-2016 est approximati
 <!-- entete-page: 30 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 <!-- tableau id=p030-t160 pages=30 -->
-Le tableau suivant récapitule l’ensemble de ces données :
+- **Titre** : Le tableau suivant récapitule l’ensemble de ces données :
 
 |  | Montant du co-financement depuis le début du projet | Montant du co-financement 2015-2016 |
 | --- | --- | --- |
@@ -966,7 +938,7 @@ La croissance du nombre d’apprenants en formation initiale se poursuit avec pr
 <!-- /tableau -->
 
 <!-- tableau id=p031-t309 pages=31 -->
-Concernant la formation tout au long de la vie, le taux de succès augmente significativement d’année en année, il se rapproche de 50 % sur la période 2015/2016.
+- **Titre** : Concernant la formation tout au long de la vie, le taux de succès augmente significativement d’année en année, il se rapproche de 50 % sur la période 2015/2016.
 
 | Formation tout au long de la vie | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 |
 | --- | --- | --- | --- | --- |
@@ -1028,7 +1000,7 @@ Etaient attendus des projets de grande ampleur, innovants et transformants, qui 
 Les projets ont été évalués par le jury sur la base des critères suivants : - la démonstration de résultats antérieurs probants ; - le potentiel de transformation systémique du projet à l’échelle de l’établissement, voire du site ; - le lien avec l’innovation pédagogique et l’application directe et rapide dans les cursus ; - la contribution à la capitalisation, à l’essaimage et au partage d’expérience avec la communauté ESR prise au sens large ; - la qualité du dispositif proposé d’observation et d’évaluation de l’impact attendu ; - l’originalité et caractère vertueux des partenariats ; - l’organisation, les moyens consacrés au projet et la capacité à atteindre les objectifs fixés ; - la contribution au rayonnement de l’Université française au niveau européen et international. Les projets devaient avoir une durée comprise entre deux et trois ans et atteindre une taille critique justifiant une demande d’aide d’un minimum de 500 000 €.
 
 <!-- tableau id=p033-t411 pages=33 -->
-L’appel à projets a été lancé le 6 octobre et clôturé le 8 novembre 2016. Vingt-quatre dossiers ont été déposés. Après évaluation les cinq projets suivants ont été financés.
+- **Titre** : L’appel à projets a été lancé le 6 octobre et clôturé le 8 novembre 2016. Vingt-quatre dossiers ont été déposés. Après évaluation les cinq projets suivants ont été financés.
 
 | Nom du projet | Etablissement coordonnateur | Nature du projet › Renforcement des dispositifs numériques pour permettre le | Dotation accordée (k€) |
 | --- | --- | --- | --- |
@@ -1045,10 +1017,8 @@ L’appel à projets a été lancé le 6 octobre et clôturé le 8 novembre 2016
 
 #### Financements engagés
 
-#### ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
-
 <!-- tableau id=p033-t713 pages=33 -->
-ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
+- **Titre** : ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 consommable |
 | --- | --- | --- | --- |
@@ -1075,20 +1045,16 @@ Cette première évaluation a permis d’établir que l’action LABEX était un
 
 #### Financements engagés
 
-#### ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
-
 <!-- tableau id=p035-t149 pages=35 -->
-ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
+- **Titre** : ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
 | M€ | Montant engagé › consommable | Montant engagé › non consommable | Montant engagé › intérêts (sur 10 ans) | Montant contractualisé › consommable | Montant contractualisé › non consommable | Montant contractualisé › intérêts (sur 10 ans) | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 98 LABEX hors IDEX | 141,3 | 1 501,3 | 512,4 | 141,3 | 1 501,3 | 512,4 | 326,7 |
 <!-- /tableau -->
 
-#### Cofinancement
-
 <!-- tableau id=p035-t251 pages=35 -->
-Cofinancement
+- **Titre** : Cofinancement
 
 |  |  |
 | --- | --- |
@@ -1135,10 +1101,8 @@ L’appel à projets a été lancé par l’ANR en février 2016.
 
 Cinq projets ont été sélectionnés en juillet 2016 dans le cadre d’une première vague, après examen par un jury international. Ils seront financés pendant une période de dix ans.
 
-#### Liste des projets sélectionnés
-
 <!-- tableau id=p036-t431 pages=36 -->
-Liste des projets sélectionnés
+- **Titre** : Liste des projets sélectionnés
 
 | Acronyme du Projet › CENTURI › CLAND | Intitulé de l’Institut Convergences › Centre Turing des Systèmes Vivants › Changement climatique et usage des terres | Porteur du projet › Université d’Aix Marseille › Université Paris Saclay › Irstea, institut national de recherche en | Montant en M€ (DC+intérêts DNC) › 13 000 000 €. › 9 696 000 €. |
 | --- | --- | --- | --- |
@@ -1148,7 +1112,7 @@ Liste des projets sélectionnés
 <!-- /tableau -->
 
 <!-- tableau id=p036-t571 pages=36 -->
-Cinq autres projets ont été sélectionnés en avril 2017 dans le cadre de la seconde vague de l’appel à projets.
+- **Titre** : Cinq autres projets ont été sélectionnés en avril 2017 dans le cadre de la seconde vague de l’appel à projets.
 
 | Acronyme du Projet | Intitulé de l’Institut Convergences | Porteur du projet | Montant en M€ (DC+intérêts DNC) |
 | --- | --- | --- | --- |
@@ -1163,10 +1127,8 @@ Les cinq projets de la première vague ont été contractualisés en janvier 201
 
 ###### 1.5.2. Aspects financiers
 
-#### ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
-
 <!-- tableau id=p036-t745 pages=36 -->
-ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
+- **Titre** : ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
 | M€ | Montant attribué engagé › consommable | Montant attribué engagé › non consommable | Montant contractualisé › consommable | Montant contractualisé › non consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -1224,10 +1186,8 @@ Au 31 décembre 2017 :
 
 ###### 1.6.2. Aspects financiers
 
-#### ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
-
 <!-- tableau id=p039-t592 pages=39 -->
-ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
+- **Titre** : ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -1261,10 +1221,8 @@ Au 16 octobre 2018 :
 - 555 professionnels spécialisés
 - 320 start-up créées
 
-### INDICATEURS DE RESULTAT ET DE REALISATION DES SATT
-
 <!-- tableau id=p041-t287 pages=41 -->
-INDICATEURS DE RESULTAT ET DE REALISATION DES SATT
+- **Titre** : INDICATEURS DE RESULTAT ET DE REALISATION DES SATT
 
 |  | Indicateur | Valeur mesurée année 2017 | TOTAL depuis la création des SATT |
 | --- | --- | --- | --- |
@@ -1323,10 +1281,8 @@ Suite à ce bilan, le 16 septembre 2016, le financement de la deuxième période
 <!-- p. 43 -->
 <!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 43 -->
 
-#### INDICATEURS DE RESULTAT ET DE REALISATION DES CVT (HORS CVT VALORISATION SUD) EN 2017
-
 <!-- tableau id=p043-t154 pages=43 -->
-INDICATEURS DE RESULTAT ET DE REALISATION DES CVT (HORS CVT VALORISATION SUD) EN 2017
+- **Titre** : INDICATEURS DE RESULTAT ET DE REALISATION DES CVT (HORS CVT VALORISATION SUD) EN 2017
 
 | Indicateurs d'activités | Valeur mesurée année 2017 |
 | --- | --- |
@@ -1336,10 +1292,8 @@ INDICATEURS DE RESULTAT ET DE REALISATION DES CVT (HORS CVT VALORISATION SUD) EN
 | Nombre de benchmarks internationaux / an | 7 |
 <!-- /tableau -->
 
-#### Aspect financier
-
 <!-- tableau id=p043-t363 pages=43 -->
-Aspect financier
+- **Titre** : Aspect financier
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30.06.2018 |
 | --- | --- | --- | --- |
@@ -1385,10 +1339,8 @@ Le programme NFC, valorisant notamment la propriété intellectuelle développé
 
 #### Financements engagés
 
-#### ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
-
 <!-- tableau id=p044-t700 pages=44 -->
-ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
+- **Titre** : ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -1406,10 +1358,8 @@ Le financement de France Brevets est assuré en partenariat avec la CDC, qui int
 
 Remarques préliminaires : Il est prévu au cours de l’exercice 2018 de revoir les indicateurs de réalisation, de résultats et d’impacts, eu égard à l’évolution de la stratégie de France Brevets et de son modèle pour mieux apprécier son impact socio-économique sur l’écosystème industriel français et sur l’économie de notre pays.
 
-#### INDICATEURS DE FRANCE BREVETS Indicateurs de réalisation
-
 <!-- tableau id=p045-t240 pages=45 -->
-INDICATEURS DE FRANCE BREVETS Indicateurs de réalisation
+- **Titre** : INDICATEURS DE FRANCE BREVETS Indicateurs de réalisation
 
 | Indicateur | Valeur mesurée | Valeur cible |
 | --- | --- | --- |
@@ -1431,10 +1381,8 @@ Accords-cadres : Les accords-cadres sont des contrats s’analysant comme des d�
 <!-- p. 46 -->
 <!-- entete-page: 46 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
-#### Indicateurs de résultats
-
 <!-- tableau id=p046-t137 pages=46 -->
-Indicateurs de résultats
+- **Titre** : Indicateurs de résultats
 
 | Indicateur | Valeur mesurée | Valeur cible |
 | --- | --- | --- |
@@ -1496,10 +1444,8 @@ Par ailleurs lors de son déplacement à Metz le 21 juin 2018, le Premier minist
 
 #### Financements engagés
 
-#### ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
-
 <!-- tableau id=p047-t735 pages=47 -->
-ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
+- **Titre** : ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
 
 | M€ | Montant engagé › consommable | Montant engagé › non consommable | Montant engagé › intérêts (sur 10 ans) | Montant contractualisé › consommable | Montant contractualisé › non consommable | Montant contractualisé › intérêts (sur 10 ans) | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1522,7 +1468,7 @@ Il n’y a pas de retour financier sur investissement à ce stade des IRT, mais 
 Données financières des IRT (fin 2016)
 
 <!-- tableau id=p048-t557 pages=48 -->
-Dépenses
+- **Titre** : Dépenses
 
 | M€ | 2016 | Cumul 2012-2016 | Valeur cible, cumul fin 2016° |
 | --- | --- | --- | --- |
@@ -1531,7 +1477,7 @@ Dépenses
 | Total dépenses éligibles | 179,6 | 559,6 | 830 |
 | Amortissements | 15,9 |  |  |
 
-* Charges décaissables hors amortissements et provisions
+- **Note** : * Charges décaissables hors amortissements et provisions
 <!-- /tableau -->
 
 Estimation selon dossier de candidature déposé en 2010, non actualisée lors de la contractuialisation, donnée à titre indicatif.
@@ -1540,7 +1486,7 @@ Estimation selon dossier de candidature déposé en 2010, non actualisée lors d
 <!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 49 -->
 
 <!-- tableau id=p049-t144 pages=49 -->
-Données financières des IRT (fin 2016) Détail des cofinancements (hors fonds propres et apports en nature)
+- **Titre** : Données financières des IRT (fin 2016) Détail des cofinancements (hors fonds propres et apports en nature)
 
 | M€ | Nouveaux 2016 | Réalisé 2016 | Cumul 2012-2016 |
 | --- | --- | --- | --- |
@@ -1548,7 +1494,7 @@ Données financières des IRT (fin 2016) Détail des cofinancements (hors fonds 
 | Prestations de service | 1,7 | 1,6 | 1,8 |
 | Cotisations |  | 1,7 | Non disponible |
 
-* Hors apports en nature fléchés sur projets.
+- **Note** : * Hors apports en nature fléchés sur projets.
 <!-- /tableau -->
 
 ###### 1.8.3. Mesure des indicateurs et atteinte des objectifs
@@ -1558,7 +1504,7 @@ Lors du conventionnement initial, chaque IRT s’est engagé à fournir des indi
 Un groupe de travail IRT-ANR s’est réuni en 2015 et 2016 pour rationaliser les indicateurs et clarifier leurs définitions. Le tableau ci-dessous correspond à ce nouveau jeu d’indicateurs qui est entré en vigueur en 2016 et maintenu depuis.
 
 <!-- tableau id=p049-t414 pages=49 -->
-INDICATEURS DES IRT (fin 2017) Ressources humaines  - ETP (tous IRT)
+- **Titre** : INDICATEURS DES IRT (fin 2017) Ressources humaines  - ETP (tous IRT)
 
 | Mesure en ETP |  | 2017 |
 | --- | --- | --- |
@@ -1572,7 +1518,7 @@ INDICATEURS DES IRT (fin 2017) Ressources humaines  - ETP (tous IRT)
 INDICATEURS DES IRT (fin 2017)
 
 <!-- tableau id=p049-t589 pages=49 -->
-Moyens
+- **Titre** : Moyens
 
 | Nombre de personnes | Nouvelles 2017 | Cumul 2012-2017 |
 | --- | --- | --- |
@@ -1584,7 +1530,7 @@ Moyens
 <!-- entete-page: 50 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 <!-- tableau id=p050-t144 pages=50 -->
-INDICATEURS DES IRT (fin 2016) Activité - Recherche-développement-innovation
+- **Titre** : INDICATEURS DES IRT (fin 2016) Activité - Recherche-développement-innovation
 
 | Nombre de projets | Nouveaux 2016 | En cours en 2016* | Valeur cible, cumul fin 2016 |
 | --- | --- | --- | --- |
@@ -1600,7 +1546,7 @@ INDICATEURS DES IRT (fin 2016) Activité - Recherche-développement-innovation
 ** Aucun objectif n’est défini en nombre de projets dans la contractualisation.
 
 <!-- tableau id=p050-t341 pages=50 -->
-INDICATEURS DES IRT (fin 2016) Activité - Ingénierie de la formation
+- **Titre** : INDICATEURS DES IRT (fin 2016) Activité - Ingénierie de la formation
 
 | Nombre de projets | Nouveaux 2016 | En cours en 2016 | Valeur cible, cumul fin 2016 |
 | --- | --- | --- | --- |
@@ -1610,13 +1556,13 @@ INDICATEURS DES IRT (fin 2016) Activité - Ingénierie de la formation
 | Formations initiales adossées aux IRT | 46 | Non disponible* | Non défini |
 | Formations continues adossées aux IRT | 26 | Non disponible* | Non défini |
 
-* On ne dispose pas du détail des formations antérieures qui se poursuivent ou pas.
+- **Note** : * On ne dispose pas du détail des formations antérieures qui se poursuivent ou pas.
 <!-- /tableau -->
 
 INDICATEURS DES IRT (fin 2016)
 
 <!-- tableau id=p050-t550 pages=50 -->
-Diffusion - Publications
+- **Titre** : Diffusion - Publications
 
 | Nombre d’articles | 2016 | Cumul 2012-2016 | Valeur cible, cumul fin 2016 |
 | --- | --- | --- | --- |
@@ -1632,7 +1578,7 @@ Diffusion - Publications
 INDICATEURS DES IRT (fin 2016)
 
 <!-- tableau id=p051-t144 pages=51 -->
-Diffusion - Internet
+- **Titre** : Diffusion - Internet
 
 | Nombre d’ccès Internet | 2016 | Cumul 2012-2016 | Valeur cible, cumul fin 2016 |
 | --- | --- | --- | --- |
@@ -1643,7 +1589,7 @@ Diffusion - Internet
 <!-- /tableau -->
 
 <!-- tableau id=p051-t314 pages=51 -->
-INDICATEURS DES IRT (fin 2016) Valorisation – Fondateurs et partenaires des IRT
+- **Titre** : INDICATEURS DES IRT (fin 2016) Valorisation – Fondateurs et partenaires des IRT
 
 | Nombre de fondateurs des FCS et partenaires* | Nouveaux 2016 | Cumul 2012-2016 | Valeur cible, cumul fin 2016 |
 | --- | --- | --- | --- |
@@ -1653,15 +1599,14 @@ INDICATEURS DES IRT (fin 2016) Valorisation – Fondateurs et partenaires des IR
 | Fondateurs du secteur public | 0 | 35 | Non défini |
 | Autres partenaires du secteur public | 7 | 50 | Non défini |
 
-* Hors collaborations ponctuelles et sous-traitants.
-
-** Comporte éventuellement des doublons.
+- **Note** : * Hors collaborations ponctuelles et sous-traitants.
+- **Note** : ** Comporte éventuellement des doublons.
 <!-- /tableau -->
 
 INDICATEURS DES IRT (fin 2016)
 
 <!-- tableau id=p051-t533 pages=51 -->
-Valorisation – Logiciels
+- **Titre** : Valorisation – Logiciels
 
 | Nombre de logiciels et licences | Nouveaux 2016 | Cumul 2012-2016 | Valeur cible, cumul fin 2016 |
 | --- | --- | --- | --- |
@@ -1672,7 +1617,7 @@ Valorisation – Logiciels
 | Cessions de droits sur des logiciels* | 4 | 4 | Non défini |
 | Nombre d’entreprises concernées par les cessions | 4 | 4 | Non défini |
 
-* Données aggrégées auparavant avec les licences sur les brevets.
+- **Note** : * Données aggrégées auparavant avec les licences sur les brevets.
 <!-- /tableau -->
 
 <!-- p. 52 -->
@@ -1681,7 +1626,7 @@ Valorisation – Logiciels
 INDICATEURS DES IRT (fin 2016)
 
 <!-- tableau id=p052-t144 pages=52 -->
-Valorisation – Brevets
+- **Titre** : Valorisation – Brevets
 
 | Nombre de brevets et licences | Nouveaux 2016 | Cumul 2012-2016 | Valeur cible, cumul fin 2016 |
 | --- | --- | --- | --- |
@@ -1694,26 +1639,26 @@ Valorisation – Brevets
 | Nombre d’entreprises concernées par les cessions* | 1 | 1 | Non défini |
 | Nombre de brevets par miilion d’Euros de dépenses | 0,41** | 0,35*** | Non défini |
 
-* Données aggrégées auparavant avec les licences sur les logiciels. ** Valeur 2016 estimée sans prise en compte des logiciels, sur la base des coûts de fonctionnement plus amortissements. *** Moyenne 2012 – 2016 estimée.
+- **Note** : * Données aggrégées auparavant avec les licences sur les logiciels. ** Valeur 2016 estimée sans prise en compte des logiciels, sur la base des coûts de fonctionnement plus amortissements. *** Moyenne 2012 – 2016 estimée.
 <!-- /tableau -->
 
 INDICATEURS DES IRT (fin 2016)
 
 <!-- tableau id=p052-t433 pages=52 -->
-Impact – Création d’entreprises
+- **Titre** : Impact – Création d’entreprises
 
 | Nombre | Nouveaux 2016 | Cumul 2012-2016 | Valeur cible, cumul fin 2016 |
 | --- | --- | --- | --- |
 | Création d'entreprises avec participation de personnel de l'IRT | 1 | 1 | Non défini |
 | Autres créations d’entreprises en lien avec l’IRT* | 0 | 3 | Non défini |
 
-* Hors créations de filiales de l’IRT pour son activité contractuelle.
+- **Note** : * Hors créations de filiales de l’IRT pour son activité contractuelle.
 <!-- /tableau -->
 
 INDICATEURS DES IRT (fin 2016)
 
 <!-- tableau id=p052-t583 pages=52 -->
-Impact – Devenir des chercheurs de l’IRT
+- **Titre** : Impact – Devenir des chercheurs de l’IRT
 
 | Nombre | 2016 | Cumul 2012-2016 | Valeur cible, cumul fin 2016 |
 | --- | --- | --- | --- |
@@ -1818,10 +1763,8 @@ La labellisation « Institut Carnot » des laboratoires de recherche par le mini
 
 ###### 1.9.2. Aspects financiers
 
-#### ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
-
 <!-- tableau id=p055-t335 pages=55 -->
-ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
+- **Titre** : ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
 
 | M€ | Montant engagé › consommable | Montant engagé › non consommable | Montant engagé › intérêts (sur 10 ans) | Montant contractualisé › consommable | Montant contractualisé › non consommable | Montant contractualisé › intérêts (sur 10 ans) | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1832,10 +1775,8 @@ ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
 
 Les indicateurs de suivi contenus dans les documents contractuels sont présentés ci-après tant pour l’action spécifique internationale que pour l’action spécifique PME et l’action spécifique Filières.
 
-#### INDICATEURS DE SUIVI DE L’ACTION SPECIFIQUE « PME » (2017)
-
 <!-- tableau id=p055-t489 pages=55-56 -->
-INDICATEURS DE SUIVI DE L’ACTION SPECIFIQUE « PME » (2017)
+- **Titre** : INDICATEURS DE SUIVI DE L’ACTION SPECIFIQUE « PME » (2017)
 
 | Indicateur | + | Valeur mesurée | Valeur cible |
 | --- | --- | --- | --- |
@@ -1907,10 +1848,8 @@ INDICATEURS DE SUIVI DE L’ACTION SPECIFIQUE « PME » (2017)
 
 Le tableau ci-dessous détaille les indicateurs de résultat disponibles pour l’action « International »
 
-#### INDICATEURS DE SUIVI DE L’ACTION SPECIFIQUE INTERNATIONALE (2017)
-
 <!-- tableau id=p057-t167 pages=57-58 -->
-INDICATEURS DE SUIVI DE L’ACTION SPECIFIQUE INTERNATIONALE (2017)
+- **Titre** : INDICATEURS DE SUIVI DE L’ACTION SPECIFIQUE INTERNATIONALE (2017)
 
 | Indicateur | + | Valeur mesurée | Valeur cible |
 | --- | --- | --- | --- |
@@ -1970,10 +1909,8 @@ INDICATEURS DE SUIVI DE L’ACTION SPECIFIQUE INTERNATIONALE (2017)
 
 * RTO : Research and Technology Organization
 
-#### INDICATEURS DE SUIVI DE L’ACTION SPECIFIQUE « FILIERE » (2017)
-
 <!-- tableau id=p058-t525 pages=58 -->
-INDICATEURS DE SUIVI DE L’ACTION SPECIFIQUE « FILIERE » (2017)
+- **Titre** : INDICATEURS DE SUIVI DE L’ACTION SPECIFIQUE « FILIERE » (2017)
 
 | Indicateurs | Valeur mesurée | Cible |
 | --- | --- | --- |
@@ -2028,10 +1965,8 @@ INDICATEURS DE SUIVI DE L’ACTION SPECIFIQUE « FILIERE » (2017)
 
 Le tableau ci-dessous détaille les indicateurs d’impact disponibles pour l’action PME (3 projets).
 
-#### INDICATEURS D’IMPACT – PME (EN 2017)
-
 <!-- tableau id=p059-t537 pages=59 -->
-INDICATEURS D’IMPACT – PME (EN 2017)
+- **Titre** : INDICATEURS D’IMPACT – PME (EN 2017)
 
 | Indicateurs d’impact | + | Valeur mesurée | Valeur cible |
 | --- | --- | --- | --- |
@@ -2046,10 +1981,8 @@ INDICATEURS D’IMPACT – PME (EN 2017)
 
 Le tableau ci-dessous détaille les indicateurs d’impact disponibles pour l’action International (1 projet).
 
-#### INDICATEURS D’IMPACT – INTERNATIONAL (EN 2016)
-
 <!-- tableau id=p060-t167 pages=60 -->
-INDICATEURS D’IMPACT – INTERNATIONAL (EN 2016)
+- **Titre** : INDICATEURS D’IMPACT – INTERNATIONAL (EN 2016)
 
 | Indicateurs | + | Valeur mesurée | Valeur cible |
 | --- | --- | --- | --- |
@@ -2105,10 +2038,8 @@ Une enveloppe de 200 M€ a été affectée à cette action. 3 vagues d’appels
 
 ###### 1.10.2. Aspects financiers
 
-#### ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
-
 <!-- tableau id=p062-t304 pages=62 -->
-ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
+- **Titre** : ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
 |  | Montant engagé › consommable | Montant engagé › non consommable | Montant engagé › intérêts (sur 10 ans) | Montant contractualisé › consommable | Montant contractualisé › non consommable | Montant contractualisé › intérêts (sur 10 ans) | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2121,10 +2052,8 @@ ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
 Des indicateurs à l’échelle des projets ont été définis et leur renseignement assortis de cibles contractualisées pour chaque projet. Les écarts seront analysés au regard des mesures correctrices envisagées par les porteurs de projet, en complément de l’étude du compte-rendu scientifique et technique associé, et d’éventuelles autres opérations de suivi (ex : visites sur site). L’arrêt du projet pourra être décidé in fine.
 
-#### INDICATEURS DE REALISATION POUR LES IHU, LES IHU B ET PHUC
-
 <!-- tableau id=p062-t502 pages=62 -->
-INDICATEURS DE REALISATION POUR LES IHU, LES IHU B ET PHUC
+- **Titre** : INDICATEURS DE REALISATION POUR LES IHU, LES IHU B ET PHUC
 
 | Indicateur | Valeur mesurée | Valeur cible |
 | --- | --- | --- |
@@ -2150,10 +2079,8 @@ Le tableau ci-dessous montre que les IHU ont connu un effet d’amélioration ta
 
 Le tableau ci-dessous présente les indicateurs de résultat en termes de publications scientifiques.
 
-#### INDICATEURS DE RESULTAT – PUBLICATIONS SCIENTIFIQUES (2016)
-
 <!-- tableau id=p063-t308 pages=63 -->
-INDICATEURS DE RESULTAT – PUBLICATIONS SCIENTIFIQUES (2016)
+- **Titre** : INDICATEURS DE RESULTAT – PUBLICATIONS SCIENTIFIQUES (2016)
 
 | Données pour l'année 2016 transmises par Lille | ICAN | ICM | Imagine | Liryc | Méditerranée Infection | Mix Surg |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2248,10 +2175,8 @@ Les conventions de préfinancement des 4 premiers lauréats ont été signées e
 
 ###### 1.11.2.Aspects financiers
 
-#### ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
-
 <!-- tableau id=p065-t419 pages=65 -->
-ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
+- **Titre** : ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -2279,20 +2204,16 @@ Un quatrième avenant à la convention IHU a a permis à l’ANR de confier les 
 
 ###### 1.12.1.Aspects financiers
 
-#### ENGAGEMENTS ET DECAISSEMENTS AU 30 JUlN 2018 (EN M€)
-
 <!-- tableau id=p066-t381 pages=66 -->
-ENGAGEMENTS ET DECAISSEMENTS AU 30 JUlN 2018 (EN M€)
+- **Titre** : ENGAGEMENTS ET DECAISSEMENTS AU 30 JUlN 2018 (EN M€)
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
 | FABS - 5 projets | 340,0 | 50,2 | 26,0 |
 <!-- /tableau -->
 
-###### 1.12.2.Indicateurs
-
 <!-- tableau id=p066-t479 pages=66 -->
-1.12.2.Indicateurs
+- **Titre** : 1.12.2.Indicateurs
 
 | Indicateur | Valeur mesurée Au 31/12/2017 | Valeur mesurée Au 30/06/2018 | Valeur cible |
 | --- | --- | --- | --- |
@@ -2323,20 +2244,16 @@ L’action Campus est dotée de 1,3 Md€ de dotations non consommables et l’a
 
 #### ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
 
-#### Campus
-
 <!-- tableau id=p067-t311 pages=67 -->
-Campus
+- **Titre** : Campus
 
 | M€ | Montant engagé › non consommable | Montant engagé › dont DNC transférées | Montant engagé › intérêts | Montant contractualisé › non consommable | Montant contractualisé › dont DNC transférées | Montant contractualisé › intérêts | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 47 opérations | 1 300,0 | 1 300,0 |  | 1 300,0 | 1 300,0 |  | 1 498,5 |
 <!-- /tableau -->
 
-#### Saclay
-
 <!-- tableau id=p067-t400 pages=67 -->
-Saclay
+- **Titre** : Saclay
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -2374,10 +2291,8 @@ A ce jour, tous les appels à projets de l’action « Santé et biotechnologies
 
 Du point de vue de la sélection, concernant les cohortes, une seule vague d’appel à projets a été lancée en 2011. Pour les autres thématiques de l’action (c’est-à-dire infrastructures, démonstrateurs, bioressources, nanobiotechnologies et bioinformatique), 2 vagues d’appels à projets ont été lancées : l’une en 2010 et l’autre en 2011. Aucun appel à projet n’a été ouvert en 2012. Le bilan de la phase de sélection des projets est présenté dans le tableau suivant.
 
-#### PROJETS DEPOSES ET FINANCES
-
 <!-- tableau id=p068-t438 pages=68 -->
-PROJETS DEPOSES ET FINANCES
+- **Titre** : PROJETS DEPOSES ET FINANCES
 
 | Sous-action | Nombre de projets déposés | Nombre de projets retenus |
 | --- | --- | --- |
@@ -2406,10 +2321,8 @@ Par ailleurs, le déroulement des travaux menés peut amener à l’évolution d
 
 #### Financements engagés
 
-#### ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
-
 <!-- tableau id=p069-t316 pages=69 -->
-ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
+- **Titre** : ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
 
 | M€ | Nombre de projets | Montant engagé › consommable | Montant engagé › non consommable | Montant engagé › intérêts | Montant contractualisé › consommable | Montant contractualisé › non consommable | Montant contractualisé › intérêts | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2464,10 +2377,8 @@ A l’occasion du PIA2, la démarche « botom up » initiée dans le PIA 1 a ét
 
 #### Financements engagés
 
-#### ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
-
 <!-- tableau id=p071-t183 pages=71 -->
-ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
+- **Titre** : ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
 | M€ | Montant engagé › consommable | Montant engagé › non consommable | Montant engagé › intérêts (sur 10 ans) | Montant contractualisé › consommable | Montant contractualisé › non consommable | Montant contractualisé › intérêts (sur 10 ans) | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2488,10 +2399,8 @@ Parallèlement au versement du PIA, les EQUIPEX (PIA 1) ont bénéficié de cofi
 
 a) Degré de réalisation et d’utilisation
 
-#### INDICATEUR DE RÉALISATION
-
 <!-- tableau id=p071-t690 pages=71 -->
-INDICATEUR DE RÉALISATION
+- **Titre** : INDICATEUR DE RÉALISATION
 
 |  | Valeur mesurée fin 2015 | Valeur cible |
 | --- | --- | --- |
@@ -2504,7 +2413,7 @@ INDICATEUR DE RÉALISATION
 <!-- entete-page: 72 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 <!-- tableau id=p072-t143 pages=72 -->
-A fin 2015, le taux de réalisation des équipements est largement supérieur à 50 % avec 80 EQUIPEX pour lesquels les équipements sont réalisés à plus de 50 %, et 28 à 100 %.
+- **Titre** : A fin 2015, le taux de réalisation des équipements est largement supérieur à 50 % avec 80 EQUIPEX pour lesquels les équipements sont réalisés à plus de 50 %, et 28 à 100 %.
 
 |  | Rapport 2016 | Rapport 2015 |
 | --- | --- | --- |
@@ -2517,10 +2426,8 @@ Le nombre d’utilisateurs de bases de données ou documentaires introduisant un
 
 b) Indicateurs d’impacts
 
-#### INDICATEURS D'IMPACTS
-
 <!-- tableau id=p072-t318 pages=72 -->
-INDICATEURS D'IMPACTS
+- **Titre** : INDICATEURS D'IMPACTS
 
 |  | Rapport 2016 | Rapport 2015 |
 | --- | --- | --- |
@@ -2563,10 +2470,8 @@ Dans le domaine des satellites :
 
 #### Financements engagés
 
-#### ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
-
 <!-- tableau id=p073-t495 pages=73 -->
-ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
+- **Titre** : ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -2616,10 +2521,8 @@ L’année 2017 a essentiellement été consacrée à l’évaluation triennale 
 
 ###### 1.17.2.Aspects financiers
 
-#### ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
-
 <!-- tableau id=p075-t712 pages=75 -->
-ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
+- **Titre** : ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
 
 | M€ | Montant engagé › consommable | Montant engagé › non consommable | Montant engagé › intérêts | Montant contractualisé › consommable | Montant contractualisé › non consommable | Montant contractualisé › intérêts | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2652,10 +2555,8 @@ Les tableaux ci-dessous font état des données disponibles au 31 décembre 2016
 <!-- p. 77 -->
 <!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 77 -->
 
-#### INDICATEURS DE SUIVI DE L’ACTION (2016)
-
 <!-- tableau id=p077-t137 pages=77 -->
-INDICATEURS DE SUIVI DE L’ACTION (2016)
+- **Titre** : INDICATEURS DE SUIVI DE L’ACTION (2016)
 
 | Indicateurs de réalisation | Valeur mesurée | Valeur cible (3 ans) |
 | --- | --- | --- |
@@ -2707,10 +2608,8 @@ Les projets se déroulent conformément à ce qui avait été envisagé, à l’
 
 #### Financements engagés
 
-#### ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
-
 <!-- tableau id=p078-t345 pages=78 -->
-ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
+- **Titre** : ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
 | M€ | Nombre de projets | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- | --- |
@@ -2726,7 +2625,7 @@ ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 #### Retours sur investissement
 
 <!-- tableau id=p078-t754 pages=78 -->
-Les retours financiers ont été définis sous forme de redevances adossées au succès commercial des projets aidés (par exemple Airbus A350 et Hélicoptère X4).
+- **Titre** : Les retours financiers ont été définis sous forme de redevances adossées au succès commercial des projets aidés (par exemple Airbus A350 et Hélicoptère X4).
 
 | M€ | 2014 › Retour réalisé | 2015 › Retour réalisé | 2016 › Retour réalisé | 2017 › Retour prévisionnel | 2018 › Retour prévisionnel | 2019 › Retour prévisionnel | 2020 › Retour prévisionnel | 2021 › Retour prévisionnel | 2022 › Retour prévisionnel | suivantes › Retour prévisionnel | Total en M€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2756,10 +2655,8 @@ Débuté en 2010, le projet a mobilisé jusqu’à 600 personnes au sein du CEA 
 
 #### Financements engagés
 
-#### ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
-
 <!-- tableau id=p079-t485 pages=79 -->
-ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
+- **Titre** : ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -2783,10 +2680,8 @@ Le retour sur investissement du programme ASTRID prend essentiellement la forme 
 
 Les indicateurs du programme « Réacteur de 4e génération ASTRID » ont été fixés dans la convention du 9 septembre 2010 entre le CEA et l’État.
 
-#### INDICATEURS DE SUIVI DE L’ACTION (2016)
-
 <!-- tableau id=p080-t362 pages=80 -->
-INDICATEURS DE SUIVI DE L’ACTION (2016)
+- **Titre** : INDICATEURS DE SUIVI DE L’ACTION (2016)
 
 | Type d’indicateur | Indicateur | Indicateur | Valeur mesurée | Valeur cible |
 | --- | --- | --- | --- | --- |
@@ -2828,10 +2723,8 @@ La divergence du réacteur est désormais fixée à 2022.
 
 #### Financements engagés
 
-#### ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
-
 <!-- tableau id=p081-t458 pages=81 -->
-ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
+- **Titre** : ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -2857,10 +2750,8 @@ En 2017, une étude de marché a été lancée par le CEA, en lien avec le CGI, 
 
 La quasi-totalité de la réalisation est contractualisée (≥ 97 %). Les travaux de réalisation sont largement engagés. Cependant, les difficultés identifiées (cf. supra) ont conduit au report de nombreux jalons à 2019.
 
-#### INDICATEURS DE SUIVI DE L’ACTION ( 2016)
-
 <!-- tableau id=p082-t565 pages=82 -->
-INDICATEURS DE SUIVI DE L’ACTION ( 2016)
+- **Titre** : INDICATEURS DE SUIVI DE L’ACTION ( 2016)
 
 | Type d’indicateur | Indicateur | Valeur mesurée › 2010 : mise en service de la clôture du chantier, | Valeur cible |
 | --- | --- | --- | --- |
@@ -2920,10 +2811,8 @@ L’appel à projets a également permis de soutenir des projets de recherche fo
 
 #### Financements engagés
 
-#### ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
-
 <!-- tableau id=p084-t182 pages=84 -->
-ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
+- **Titre** : ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -2942,10 +2831,8 @@ En contrepartie du soutien financier du programme des investissements d’avenir
 
 Les indicateurs renseignés s’appliquent aux projet contractualisé, le projet PIVIC lancé en février 2014 (projet de traitement thermique de déchets radioactifs portés par Areva NC et le CEA).
 
-#### INDICATEURS DE SUIVI DE L’ACTION (2016)
-
 <!-- tableau id=p084-t642 pages=84 -->
-INDICATEURS DE SUIVI DE L’ACTION (2016)
+- **Titre** : INDICATEURS DE SUIVI DE L’ACTION (2016)
 
 | Type d’indicateur | Indicateur | Valeur mesurée | Valeur cible |
 | --- | --- | --- | --- |
@@ -2977,10 +2864,8 @@ L’opérateur de cette action est l’agence nationale de la recherche (ANR).
 
 ###### 1.22.2.Aspects financiers
 
-#### ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
-
 <!-- tableau id=p085-t499 pages=85 -->
-ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
+- **Titre** : ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -2997,7 +2882,7 @@ ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
 ###### 1.22.3.Mesure des indicateurs et atteinte des objectifs
 
 <!-- tableau id=p086-t160 pages=86 -->
-Les indicateurs d’évaluation de l’action ont été définis en COPIL :
+- **Titre** : Les indicateurs d’évaluation de l’action ont été définis en COPIL :
 
 | Type d’indicateurs | Indicateurs | Valeur mesurée en 2016 | Valeur mesurée en 2017 | Evolution (%) |
 | --- | --- | --- | --- | --- |
@@ -3040,10 +2925,8 @@ Compte tenu de ces résultats, la convention État-CEA a été amendée, afin d�
 
 ###### 1.23.1. Aspects financiers
 
-#### ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
-
 <!-- tableau id=p087-t504 pages=87 -->
-ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
+- **Titre** : ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -3057,10 +2940,8 @@ Sur la période 2013-2017, le montant des cofinancements s’élève à 177 M€
 <!-- p. 88 -->
 <!-- entete-page: 88 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
-###### 1.23.2.Mesure des indicateurs et atteinte des objectifs
-
 <!-- tableau id=p088-t137 pages=88 -->
-1.23.2.Mesure des indicateurs et atteinte des objectifs
+- **Titre** : 1.23.2.Mesure des indicateurs et atteinte des objectifs
 
 | Type d’indicateurs | Indicateurs | Valeur mesurée | Valeur cible |
 | --- | --- | --- | --- |
@@ -3076,10 +2957,8 @@ Sur la période 2013-2017, le montant des cofinancements s’élève à 177 M€
 
 ## 2. Mission « Enseignement scolaire »
 
-#### EVOLUTION DES ENVELOPPES DES ACTIONS DE LA MISSION13
-
 <!-- tableau id=p089-t169 pages=89 -->
-EVOLUTION DES ENVELOPPES DES ACTIONS DE LA MISSION13
+- **Titre** : EVOLUTION DES ENVELOPPES DES ACTIONS DE LA MISSION13
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3113,10 +2992,8 @@ Concernant l’action PIA 2 « Internats de la réussite », l’appel à projet
 
 #### Financements engagés
 
-#### ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
-
 <!-- tableau id=p090-t251 pages=90 -->
-ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
+- **Titre** : ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -3133,10 +3010,8 @@ ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
 Des indicateurs de suivi et les cibles à atteindre sont fixés dans la convention État - ANRU et précisés dans le règlement général et financier.
 
-#### INDICATEURS DE SUIVI DE L’ACTION « INTERNATS D’EXCELLENCE » (AU 30 JUIN 2017)
-
 <!-- tableau id=p090-t686 pages=90 -->
-INDICATEURS DE SUIVI DE L’ACTION « INTERNATS D’EXCELLENCE » (AU 30 JUIN 2017)
+- **Titre** : INDICATEURS DE SUIVI DE L’ACTION « INTERNATS D’EXCELLENCE » (AU 30 JUIN 2017)
 
 | Indicateurs de réalisation | Valeur mesurée | Valeur cible |
 | --- | --- | --- |
@@ -3154,17 +3029,15 @@ INDICATEURS DE SUIVI DE L’ACTION « INTERNATS D’EXCELLENCE » (AU 30 JUIN 20
 | Nombre de places ouvertes dans les internats PIA ayant fait l’objet d’une convention | 8 200 places | 7 000 places (au prorata des années d’exécution du programme 6/10 sur la base des 352M€) |
 <!-- /tableau -->
 
-#### INDICATEURS DE SUIVI DE L’ACTION « INTERNATS DE LA REUSSITE » (AU 30 JUIN 2017)
-
 <!-- tableau id=p091-t243 pages=91 -->
-INDICATEURS DE SUIVI DE L’ACTION « INTERNATS DE LA REUSSITE » (AU 30 JUIN 2017)
+- **Titre** : INDICATEURS DE SUIVI DE L’ACTION « INTERNATS DE LA REUSSITE » (AU 30 JUIN 2017)
 
 | Indicateurs de réalisation › Nombre de places conventionnées | Valeur mesurée › 674 places sur 9 sites | Valeur cible › 650 places |
 | --- | --- | --- |
 | Coût moyen par place sur l’ensemble du programme de 14 M€ | 18 658 € | 25 000€ |
-<!-- /tableau -->
 
-NB : Les coûts à la place sont calculés sur les données inscrites dans les conventions et n’intègrent pas les reliquats réalisés au solde de certaines opérations
+- **Note** : Les coûts à la place sont calculés sur les données inscrites dans les conventions et n’intègrent pas les reliquats réalisés au solde de certaines opérations
+<!-- /tableau -->
 
 ###### 2.1.4. « Perspectives »
 
@@ -3199,10 +3072,8 @@ Ce processus qualitatif permet de porter un regard critique régulier sur les pr
 
 #### Financements engagés
 
-#### ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
-
 <!-- tableau id=p092-t182 pages=92 -->
-ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
+- **Titre** : ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
 | M€ | Montant attribué engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -3215,10 +3086,8 @@ ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
 ###### 2.2.3. Mesure des indicateurs et atteinte des objectifs
 
-#### INDICATEURS DE SUIVI DE L’ACTION (2015 et 2016)
-
 <!-- tableau id=p092-t568 pages=92 -->
-INDICATEURS DE SUIVI DE L’ACTION (2015 et 2016)
+- **Titre** : INDICATEURS DE SUIVI DE L’ACTION (2015 et 2016)
 
 | Indicateur de réalisation › Projets lauréats répondant principalement à l’objectif | Valeur mesurée | Valeur cible › 50 % - la moitié de la sélection en nombre de |
 | --- | --- | --- |
@@ -3288,10 +3157,8 @@ Le Gestionnaire d’Accès aux Ressources (GAR) est en phase de déploiement, av
 
 #### Financements engagés
 
-#### AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
-
 <!-- tableau id=p095-t551 pages=95 -->
-AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
+- **Titre** : AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
 
 | M€ | Nombre de projets | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- | --- |
@@ -3311,10 +3178,8 @@ Les projets e-FRAN sont cofinancés par les porteurs et leurs partenaires public
 
 ###### 2.3.3. Mesure des indicateurs et atteinte des objectifs
 
-#### INDICATEURS DE SUIVI DE L’ACTION (mi 2018)
-
 <!-- tableau id=p096-t464 pages=96 -->
-INDICATEURS DE SUIVI DE L’ACTION (mi 2018)
+- **Titre** : INDICATEURS DE SUIVI DE L’ACTION (mi 2018)
 
 | Indicateurs › % de collèges sélectionnés sur 7 057 (dont 1 786 privés) | Valeur mesurée › 43 % (52 % publics) | Valeur cible › En attente d’arbitrage |
 | --- | --- | --- |
@@ -3359,10 +3224,8 @@ Les travaux d’évaluation conduits par la direction de l’évaluation, de la 
 
 ## 3. Mission « Travail et emploi »
 
-#### EVOLUTION DES ENVELOPPES DES ACTIONS DE LA MISSION15
-
 <!-- tableau id=p098-t188 pages=98 -->
-EVOLUTION DES ENVELOPPES DES ACTIONS DE LA MISSION15
+- **Titre** : EVOLUTION DES ENVELOPPES DES ACTIONS DE LA MISSION15
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3392,10 +3255,8 @@ Au 30 juin 2018, plus de 39 projets ont été livrés et 34 sont en cours de fin
 
 #### Financements engagés
 
-#### AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
-
 <!-- tableau id=p099-t182 pages=99 -->
-AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
+- **Titre** : AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
 | M€ | Nombre de projets | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- | --- |
@@ -3419,10 +3280,8 @@ Chaque convention passée avec un bénéficiaire inclut des indicateurs de réal
 <!-- p. 100 -->
 <!-- entete-page: 100 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
-#### INDICATEURS DE SUIVI DE L’ACTION
-
 <!-- tableau id=p100-t137 pages=100 -->
-INDICATEURS DE SUIVI DE L’ACTION
+- **Titre** : INDICATEURS DE SUIVI DE L’ACTION
 
 | Indicateur | + | Valeur mesurée | Valeur cible |
 | --- | --- | --- | --- |
@@ -3463,10 +3322,8 @@ Au total, sur les 33 projets sélectionnés pour l’action PFPE, la grande majo
 
 #### Financements engagés
 
-#### AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
-
 <!-- tableau id=p101-t194 pages=101 -->
-AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
+- **Titre** : AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -3479,10 +3336,8 @@ AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
 ###### 3.2.3. Mesure des indicateurs et atteinte des objectifs
 
-#### INDICATEURS DE SUIVI DE L’ACTION (juillet 2017)
-
 <!-- tableau id=p101-t556 pages=101 -->
-INDICATEURS DE SUIVI DE L’ACTION (juillet 2017)
+- **Titre** : INDICATEURS DE SUIVI DE L’ACTION (juillet 2017)
 
 | Type d’indicateur | Indicateur | Valeur mesurée | Valeur cible |
 | --- | --- | --- | --- |
@@ -3498,10 +3353,8 @@ Les travaux d’évaluation devraient être lancés d’ici la fin de l’année
 
 ## 4. Mission « Sport, jeunesse et vie associative »
 
-#### EVOLUTION DES ENVELOPPES DES ACTIONS DE LA MISSION16
-
 <!-- tableau id=p102-t188 pages=102 -->
-EVOLUTION DES ENVELOPPES DES ACTIONS DE LA MISSION16
+- **Titre** : EVOLUTION DES ENVELOPPES DES ACTIONS DE LA MISSION16
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3522,10 +3375,8 @@ L’appel à projets soutient le développement d’initiatives exemplaires ayan
 
 #### Financements engagés
 
-#### AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
-
 <!-- tableau id=p102-t664 pages=102 -->
-AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
+- **Titre** : AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -3545,10 +3396,8 @@ AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
 Les indicateurs de cette action figurent dans la convention modifiée du 10 décembre 2014 entre l’État et l’ANRU.
 
-### INDICATEURS DE SUIVI DE L’ACTION
-
 <!-- tableau id=p103-t436 pages=103 -->
-INDICATEURS DE SUIVI DE L’ACTION
+- **Titre** : INDICATEURS DE SUIVI DE L’ACTION
 
 | Indicateur de résultat résultat | Valeur mesurée | Valeur cible |
 | --- | --- | --- |
@@ -3569,10 +3418,8 @@ Enfin, le lancement effectif de l’évaluation de l’action « Projets innovan
 
 ## 5. Mission « Cohésion des territoires »
 
-#### EVOLUTION DES ENVELOPPES DES ACTIONS DE LA MISSION17
-
 <!-- tableau id=p104-t188 pages=104 -->
-EVOLUTION DES ENVELOPPES DES ACTIONS DE LA MISSION17
+- **Titre** : EVOLUTION DES ENVELOPPES DES ACTIONS DE LA MISSION17
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3594,10 +3441,8 @@ Depuis le début du programme « Habiter Mieux », plus de 230 000 financements 
 
 #### Financements engagés
 
-#### AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
-
 <!-- tableau id=p104-t570 pages=104 -->
-AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
+- **Titre** : AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -3619,10 +3464,8 @@ AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
 L’ensemble des indicateurs ci-dessous est issu de la convention initiale. Les indicateurs supplémentaires ont été validés par le COPIL du 12 janvier 2011.
 
-#### INDICATEURS DE SUIVI DE L’ACTION (FART- 2017)
-
 <!-- tableau id=p105-t466 pages=105 -->
-INDICATEURS DE SUIVI DE L’ACTION (FART- 2017)
+- **Titre** : INDICATEURS DE SUIVI DE L’ACTION (FART- 2017)
 
 | Indicateur | Valeur moyenne constatée au 31/12/2017 | Valeur mesurée au 30/06/2018 | Valeur cible (indiquer l’échéance) |
 | --- | --- | --- | --- |
@@ -3644,10 +3487,8 @@ L’efficacité de l’action en termes d’accompagnement des publics, de mise 
 
 ## 6. Mission « Écologie, développement et mobilité durables »
 
-#### EVOLUTION DES ENVELOPPES DES ACTIONS DE LA MISSION18
-
 <!-- tableau id=p106-t164 pages=106 -->
-EVOLUTION DES ENVELOPPES DES ACTIONS DE LA MISSION18
+- **Titre** : EVOLUTION DES ENVELOPPES DES ACTIONS DE LA MISSION18
 
 | PIA 1 - programmes et actions | Opérateur | LFR 2010 | 2 011 | 2 012 | 2 013 | 2 014 | 2 015 | 2 016 | 2 017 | 2 018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3706,10 +3547,8 @@ Par ailleurs, les travaux relatifs à la mise en œuvre de deux évaluations ex 
 
 #### Financements engagés
 
-#### AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€) Démonstrateurs (y compris économie circulaire)
-
 <!-- tableau id=p108-t184 pages=108 -->
-AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€) Démonstrateurs (y compris économie circulaire)
+- **Titre** : AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€) Démonstrateurs (y compris économie circulaire)
 
 | Démonstrateurs PIA 1 (M€) | Nombre de projets | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- | --- |
@@ -3759,10 +3598,8 @@ AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€) Démonstrateurs (y comp
 | Total | 223 | 529,8 | 174,2 | 58,2 |
 <!-- /tableau -->
 
-#### Fonds Ecotechnologie
-
 <!-- tableau id=p108-t682 pages=108 -->
-Fonds Ecotechnologie
+- **Titre** : Fonds Ecotechnologie
 
 | M€ | Nombre de projets | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- | --- |
@@ -3772,10 +3609,8 @@ Fonds Ecotechnologie
 <!-- p. 109 -->
 <!-- entete-page: PLF 2019 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA 109 -->
 
-#### Smart grids
-
 <!-- tableau id=p109-t136 pages=109 -->
-Smart grids
+- **Titre** : Smart grids
 
 | M€ | PIA | Nombre de projets | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -3822,7 +3657,7 @@ Dans le cas des prises de participation, l’intervention se réalise dans le ca
 #### Démonstrateurs (y compris économie circulaire)
 
 <!-- tableau id=p111-t206 pages=111 -->
-A fin juin 2018, les retours prévisionnels, estimés pour les projets contractualisés et tenant compte d’une sinistralité estimée, s’élèvent à 195 M€ au total.
+- **Titre** : A fin juin 2018, les retours prévisionnels, estimés pour les projets contractualisés et tenant compte d’une sinistralité estimée, s’élèvent à 195 M€ au total.
 
 | Démonstrateurs (y compris économie circulaire) › Nature du retour › Dividendes et produits assimilés | Retours réalisés › 2011 | Retours réalisés › 2012 › ,0 | Retours réalisés › 2013 › ,1 | Retours réalisés › 2014 › ,0 | Retours réalisés › 2015 › ,0 | Retours réalisés › 2016 | Retours réalisés › 2017 | Retours prévisionnels › 2018 › ,0 | Retours prévisionnels › 2019 | Retours prévisionnels › 2020 | Retours prévisionnels › 2021 | Retours prévisionnels › 2022 | Retours prévisionnels › 2023 | Retours prévisionnels › A partir de 2024 | Total en M€ › ,1 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3830,10 +3665,8 @@ A fin juin 2018, les retours prévisionnels, estimés pour les projets contractu
 | Remboursement avances | ,0 | ,0 | 2,0 | 2,0 | 9,7 | ,0 | 1,2 | 1,4 | 5,3 | 9,5 | 15,7 | 20,6 | 21,1 | 67,7 | 156,1 |
 <!-- /tableau -->
 
-#### Systèmes électriques intelligents
-
 <!-- tableau id=p111-t303 pages=111 -->
-Systèmes électriques intelligents
+- **Titre** : Systèmes électriques intelligents
 
 | Systèmes électriques intelligents | Retours réalisés | Retours réalisés | Retours réalisés | Retours réalisés | Retours réalisés | Retours réalisés | Retours réalisés | Retours prévisionnels | Retours prévisionnels | Retours prévisionnels | Retours prévisionnels | Retours prévisionnels | Retours prévisionnels | Retours prévisionnels |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3846,10 +3679,8 @@ Systèmes électriques intelligents
 
 Ces indicateurs ont été définis par l’ADEME avec le concours du SGPI.
 
-#### INDICATEURS DE SUIVI DE L’ACTION (juin 2018)
-
 <!-- tableau id=p111-t440 pages=111 -->
-INDICATEURS DE SUIVI DE L’ACTION (juin 2018)
+- **Titre** : INDICATEURS DE SUIVI DE L’ACTION (juin 2018)
 
 | Indicateur de résultat | Valeur mesurée au 31/12/2017 | Valeur mesurée au 30/06/2018 | Valeur cible |
 | --- | --- | --- | --- |
@@ -3875,7 +3706,7 @@ INDICATEURS DE SUIVI DE L’ACTION (juin 2018)
 <!-- entete-page: 112 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 <!-- tableau id=p112-t137 pages=112 -->
-Par ailleurs, des indicateurs de performance de l’opérateur ont été définis.
+- **Titre** : Par ailleurs, des indicateurs de performance de l’opérateur ont été définis.
 
 | Indicateur de performance | Valeur mesurée au 31/12/2017 | Valeur mesurée au 30/06/2018 | Valeur cible |
 | --- | --- | --- | --- |
@@ -4003,10 +3834,8 @@ Concernant les fonds propres, le Fonds « Ville de demain », fonds d’amorçag
 
 #### Financements engagés
 
-#### AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
-
 <!-- tableau id=p115-t240 pages=115 -->
-AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
+- **Titre** : AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -4067,10 +3896,8 @@ L’action s’est déployée principalement au travers de 3 AAP thématiques : 
 
 #### Financements engagés
 
-#### AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
-
 <!-- tableau id=p117-t344 pages=117 -->
-AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
+- **Titre** : AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
 | M€ | Nombre de projets | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- | --- |
@@ -4111,10 +3938,8 @@ AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
 Les cofinancements sont constitués essentiellement de contreparties privées de l’engagement de l’État. Retours sur investissement
 
-#### RETOURS PREVISIONNELS AU 30 JUIN 2018 (M€)
-
 <!-- tableau id=p118-t422 pages=118 -->
-RETOURS PREVISIONNELS AU 30 JUIN 2018 (M€)
+- **Titre** : RETOURS PREVISIONNELS AU 30 JUIN 2018 (M€)
 
 | Véhicules du futur | Retours réalisés | Retours réalisés | Retours réalisés | Retours réalisés | Retours réalisés | Retours réalisés | Retours réalisés | Retours prévisionnels | Retours prévisionnels | Retours prévisionnels | Retours prévisionnels | Retours prévisionnels | Retours prévisionnels | Retours prévisionnels |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4131,10 +3956,8 @@ S’agissant des interventions en fonds propres ou quasi fonds propres, celles-c
 
 Les indicateurs de suivi du programme ont été définis dans la phase de contractualisation entre l’ADEME et l’État.
 
-#### INDICATEURS DE SUIVI DE L’ACTION (juin 2017)
-
 <!-- tableau id=p118-t665 pages=118 -->
-INDICATEURS DE SUIVI DE L’ACTION (juin 2017)
+- **Titre** : INDICATEURS DE SUIVI DE L’ACTION (juin 2017)
 
 | Indicateur | Valeur mesurée au 31/12/2017 | Valeur mesurée au 30/06/2018 | Valeur cible (indiquer l’échéance) |
 | --- | --- | --- | --- |
@@ -4202,10 +4025,8 @@ Le comité d’investissement de l’axe 2 a autorisé la prise de participation
 
 #### Financements engagés
 
-#### AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
-
 <!-- tableau id=p121-t385 pages=121 -->
-AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
+- **Titre** : AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
 | M€ | Montant attribué engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -4231,10 +4052,8 @@ Ce dispositif de prêts a permis d’accompagner plusieurs projets de PME, mais 
 
 ###### 6.5.2. Aspects financiers
 
-#### ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (M€)
-
 <!-- tableau id=p122-t300 pages=122 -->
-ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (M€)
+- **Titre** : ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (M€)
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -4245,10 +4064,8 @@ ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (M€)
 
 #### CO-FINANCEMENTS AU 30 JUIN 2018 (EN M€)
 
-#### Retours sur investissement
-
 <!-- tableau id=p122-t637 pages=122 -->
-Retours sur investissement
+- **Titre** : Retours sur investissement
 
 | Projets territoriaux intégrés pour la transition énergétique › Nature du retour | Retours réalisés › 2011 | Retours réalisés › 2012 | Retours réalisés › 2013 | Retours réalisés › 2014 | Retours réalisés › 2015 | Retours réalisés › 2016 | Retours réalisés › 2017 | Retours prévisionnels › 2018 | Retours prévisionnels › 2019 | Retours prévisionnels › 2020 | Retours prévisionnels › 2021 | Retours prévisionnels › 2022 | Retours prévisionnels › 2023 | Retours prévisionnels › A partir de 2024 | Total en M€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4273,10 +4090,8 @@ Cette action a pour objectif le soutien des projets des filières qui œuvrent d
 
 ## 7. Mission « Économie »
 
-#### EVOLUTION DES ENVELOPPES DES ACTIONS DE LA MISSION20
-
 <!-- tableau id=p124-t164 pages=124 -->
-EVOLUTION DES ENVELOPPES DES ACTIONS DE LA MISSION20
+- **Titre** : EVOLUTION DES ENVELOPPES DES ACTIONS DE LA MISSION20
 
 | PIA 1 - programmes et actions | Opérateur | LFR 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4331,10 +4146,8 @@ Cette action, dont l’EPIC Bpifrance est à la fois opérateur et bénéficiair
 
 #### Financements engagés
 
-#### AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (M€)
-
 <!-- tableau id=p125-t182 pages=125 -->
-AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (M€)
+- **Titre** : AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (M€)
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -4351,10 +4164,8 @@ Cette action, gérée par OSEO (Bpifrance Financement), est entièrement décais
 
 #### Financements engagés
 
-#### AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (M€)
-
 <!-- tableau id=p125-t402 pages=125 -->
-AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (M€)
+- **Titre** : AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (M€)
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -4365,10 +4176,8 @@ AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (M€)
 
 Le cofinancement, provenant du privé, représente 1 676 M€.
 
-#### RETOUR PREVISIONNEL AU 30 JUIN 2018 (M€)
-
 <!-- tableau id=p125-t560 pages=125 -->
-RETOUR PREVISIONNEL AU 30 JUIN 2018 (M€)
+- **Titre** : RETOUR PREVISIONNEL AU 30 JUIN 2018 (M€)
 
 | Refinancement OSEO › Nature du retour | Retours réalisés › 2011 | Retours réalisés › 2012 | Retours réalisés › 2013 | Retours réalisés › 2014 | Retours réalisés › 2015 | Retours réalisés › 2016 | Retours réalisés › 2017 | Retours prévisionnels › 2018 | Retours prévisionnels › 2019 | Retours prévisionnels › 2020 | Retours prévisionnels › 2021 | Retours prévisionnels › 2022 | Retours prévisionnels › 2023 | Retours prévisionnels › A partir de 2024 | Total en M€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4395,10 +4204,8 @@ L’action a été réabondée dans le cadre du PIA 2 (cf. Usine sobre – prêt
 
 L’engagement total représente 508 M€ de dotations consommables, pour les prêts verts des PIA 1 et 2.
 
-#### ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
-
 <!-- tableau id=p126-t205 pages=126 -->
-ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
+- **Titre** : ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -4421,10 +4228,8 @@ Le retour sur investissement pour l’État se traduira par :
 
 -le remboursement par l’EPIC Bpifrance des crédits prêtés à partir du compte de dépôt de fonds au Trésor avec intérêts à échéance de 7 ans soit à partir de 2018 ; - le remboursement, par l’EPIC Bpifrance, du solde éventuellement disponible sur les fonds de garantie et le fonds de compensation des prêts verts après extinction des risques en cours sur l’ensemble des prêts gérés par Bpifrance dans le cadre du PIA.
 
-#### RETOUR PREVISIONNEL AU 30 JUIN 2018 (M€)
-
 <!-- tableau id=p126-t531 pages=126 -->
-RETOUR PREVISIONNEL AU 30 JUIN 2018 (M€)
+- **Titre** : RETOUR PREVISIONNEL AU 30 JUIN 2018 (M€)
 
 | Prêts verts › Nature du retour | Retours réalisés › 2011 | Retours réalisés › 2012 | Retours réalisés › 2013 | Retours réalisés › 2014 | Retours réalisés › 2015 | Retours réalisés › 2016 | Retours réalisés › 2017 | Retours prévisionnels › 2018 | Retours prévisionnels › 2019 | Retours prévisionnels › 2020 | Retours prévisionnels › 2021 | Retours prévisionnels › 2022 | Retours prévisionnels › 2023 | Retours prévisionnels › A partir de 2024 | Total en M€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4449,10 +4254,8 @@ Au total, le dispositif ARI a accompagné à hauteur de 300 M€ depuis sa créa
 
 #### Financements engagés
 
-#### ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
-
 <!-- tableau id=p127-t194 pages=127 -->
-ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
+- **Titre** : ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -4467,10 +4270,8 @@ ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
 
 L’ARI intervient sous forme de prêts sans intérêt accordés aux entreprises bénéficiaires. Le retour sur investissement dépendra donc de la capacité des porteurs de projet à rembourser les prêts accordés. A ce jour les retours attendus sont de 152 M€.
 
-#### RETOUR PREVISIONNEL AU 30 JUIN 2018 (M€)
-
 <!-- tableau id=p127-t595 pages=127 -->
-RETOUR PREVISIONNEL AU 30 JUIN 2018 (M€)
+- **Titre** : RETOUR PREVISIONNEL AU 30 JUIN 2018 (M€)
 
 | Aide à la réindustrialisation › Nature du retour | Retours réalisés › 2011 | Retours réalisés › 2012 | Retours réalisés › 2013 | Retours réalisés › 2014 | Retours réalisés › 2015 | Retours réalisés › 2016 | Retours réalisés › 2017 | Retours prévisionnels › 2018 | Retours prévisionnels › 2019 | Retours prévisionnels › 2020 | Retours prévisionnels › 2021 | Retours prévisionnels › 2022 | Retours prévisionnels › 2023 | Retours prévisionnels › A partir de 2024 | Total en M€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4496,10 +4297,8 @@ S’agissant du volet « Filières stratégiques » 37 projets ont été sélect
 
 #### Financements engagés
 
-#### ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (M€)
-
 <!-- tableau id=p128-t344 pages=128 -->
-ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (M€)
+- **Titre** : ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (M€)
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -4523,10 +4322,8 @@ Les sommes allouées au titre de l’appel à projets « Filières » le sont pr
 
 Chacun des projets retenus fait l’objet de définition d’indicateurs de réalisation, de performance et d’impact qui lui sont spécifiques.
 
-#### INDICATEURS DE SUIVI DE L’ACTION
-
 <!-- tableau id=p129-t194 pages=129 -->
-INDICATEURS DE SUIVI DE L’ACTION
+- **Titre** : INDICATEURS DE SUIVI DE L’ACTION
 
 | Indicateurs | Valeur mesurée en 2015 | Valeur mesurée en 2016 |
 | --- | --- | --- |
@@ -4553,10 +4350,8 @@ Le Fonds national d’amorçage (FNA) est opérationnel (règlement signé et so
 
 #### Financements engagés
 
-#### ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (M€)
-
 <!-- tableau id=p129-t586 pages=129 -->
-ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (M€)
+- **Titre** : ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (M€)
 
 | M€ | Montant engagé consommable | Montant souscrit consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -4585,10 +4380,8 @@ En tant que souscripteur des parts du FNA, l’État a vocation à recevoir en r
 
 ###### 7.6.3. Mesure des indicateurs et atteinte des objectifs
 
-#### INDICATEURS DE SUIVI DE L’ACTION (AU 30 JUIN 2018)
-
 <!-- tableau id=p130-t614 pages=130 -->
-INDICATEURS DE SUIVI DE L’ACTION (AU 30 JUIN 2018)
+- **Titre** : INDICATEURS DE SUIVI DE L’ACTION (AU 30 JUIN 2018)
 
 | Indicateur | Valeur mesurée | Valeur cible |
 | --- | --- | --- |
@@ -4648,10 +4441,8 @@ Au 30 juin 2018, 67 projets ont été sélectionnés. Le programme « PSPC » a 
 
 #### Financements engagés
 
-#### ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (M€)
-
 <!-- tableau id=p132-t582 pages=132 -->
-ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (M€)
+- **Titre** : ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (M€)
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -4673,10 +4464,8 @@ La participation du PIA aux projets « PSPC » intervient sous forme de subventi
 
 En complément du remboursement des avances, un intéressement de l’État au succès du programme est souvent demandé. Les conditions des retours financiers vers l’État sont établies sur la base d’un plan d’affaires du bénéficiaire et le montant de l’intéressement de l’État au succès du projet proposé dépend du chiffre d’affaires qui aura été réalisé par l’entreprise bénéficiaire ou des volumes de produits, développés dans le cadre du projet aidé, qui auront été commercialisés. Pour cette action le retour prévisionnel attendu est de 258 M€.
 
-#### RETOUR PREVISIONNEL AU 30 JUIN 2018 (M€)
-
 <!-- tableau id=p133-t507 pages=133 -->
-RETOUR PREVISIONNEL AU 30 JUIN 2018 (M€)
+- **Titre** : RETOUR PREVISIONNEL AU 30 JUIN 2018 (M€)
 
 | PSPC › Nature du retour | Retours réalisés › 2011 | Retours réalisés › 2012 | Retours réalisés › 2013 | Retours réalisés › 2014 | Retours réalisés › 2015 | Retours réalisés › 2016 | Retours réalisés › 2017 | Retours prévisionnels › 2018 | Retours prévisionnels › 2019 | Retours prévisionnels › 2020 | Retours prévisionnels › 2021 | Retours prévisionnels › 2022 | Retours prévisionnels › 2023 | Retours prévisionnels › A partir de 2024 | Total en M€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4712,10 +4501,8 @@ Les prêts PCA sont distribués par Bpifrance depuis 2016.
 
 #### Financements engagés
 
-#### ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
-
 <!-- tableau id=p134-t484 pages=134 -->
-ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
+- **Titre** : ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -4751,10 +4538,8 @@ L’action « PFMI » a permis de sélectionner 3 projets de plateformes. Le fin
 
 #### Financements engagés
 
-#### ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
-
 <!-- tableau id=p135-t619 pages=135 -->
-ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
+- **Titre** : ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -4778,10 +4563,8 @@ Au cours de la vie du projet, la CDC, qui sera actionnaire des plates-formes, au
 
 Afin d’évaluer l’état d’avancement des projets financés et leurs résultats, la CDC est chargée de renseigner, pour chacune des plates-formes « PFMI » sélectionnée, les indicateurs présentés dans le tableau ci-dessous.
 
-#### INDICATEURS DE SUIVI DE L’ACTION 2018
-
 <!-- tableau id=p136-t275 pages=136 -->
-INDICATEURS DE SUIVI DE L’ACTION 2018
+- **Titre** : INDICATEURS DE SUIVI DE L’ACTION 2018
 
 | Type d’indicateur › Réalisation | Indicateur › Plates-formes ayant fait l’objet d’une décision favorable de financement de la gouvernance de l’action - dans le cadre PFMI › Financements engagés (contractualisés) pour les PFMI par le PIA (2013+2014) | Valeur mesurée › 1 en 2013, 2 en 2014 › 13,89 M€ (PFMI) dont 10,36 M€ en aides et 3,54 M€ en capital ou CCA | Valeur cible |
 | --- | --- | --- | --- |
@@ -4822,10 +4605,8 @@ En ce qui concerne les bénéficiaires finaux et sans attendre l’évaluation e
 
 L’engagement total représente 80,1 M€ essentiellement engagés sous forme de prêts participatifs.
 
-#### AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
-
 <!-- tableau id=p137-t342 pages=137 -->
-AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
+- **Titre** : AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -4838,10 +4619,8 @@ AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
 #### Retours sur investissement
 
-#### RETOURS PREVISIONNELS AU 30 JUIN 2018 (M€)
-
 <!-- tableau id=p137-t714 pages=137 -->
-RETOURS PREVISIONNELS AU 30 JUIN 2018 (M€)
+- **Titre** : RETOURS PREVISIONNELS AU 30 JUIN 2018 (M€)
 
 | Financement de l'économie sociale et solidaire › Nature du retour › Dividendes et produits assimilés | Retours réalisés › 2011 › ,0 | Retours réalisés › 2012 › ,0 | Retours réalisés › 2013 › ,0 | Retours réalisés › 2014 › ,0 | Retours réalisés › 2015 › ,0 | Retours réalisés › 2016 › ,0 | Retours réalisés › 2017 › ,1 | Retours prévisionnels › 2018 › ,0 | Retours prévisionnels › 2019 | Retours prévisionnels › 2020 | Retours prévisionnels › 2021 | Retours prévisionnels › 2022 | Retours prévisionnels › 2023 | Retours prévisionnels › A partir de 2024 | Total en M€ › ,1 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4858,10 +4637,8 @@ Les retours prévisionnels sur prêts participatifs ont été calculés à parti
 
 Les indicateurs suivis sont indiqués dans la convention initiale passée entre l'État et la CDC. Ils doivent être complétés par une évaluation externe permettant de mesurer l'impact de ces financements sur le développement des entreprises et des emplois de l'ESS.
 
-#### INDICATEURS DE SUIVI DE L’ACTION (JUIN 2018)
-
 <!-- tableau id=p138-t264 pages=138 -->
-INDICATEURS DE SUIVI DE L’ACTION (JUIN 2018)
+- **Titre** : INDICATEURS DE SUIVI DE L’ACTION (JUIN 2018)
 
 | Type d’indicateur | Indicateur | Valeur mesurée 31/12/2017 | Valeur mesurée 31/12/2018 | Valeur cible |
 | --- | --- | --- | --- | --- |
@@ -4897,10 +4674,8 @@ Cette action comporte deux volets :
 
 #### Financements engagés
 
-#### ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (M€)
-
 <!-- tableau id=p139-t374 pages=139 -->
-ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (M€)
+- **Titre** : ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (M€)
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -4913,10 +4688,8 @@ ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018 (M€)
 
 ###### 7.11.3.Retours financiers
 
-#### RETOURS PREVISIONNELS AU 30 JUIN 2018 (M€)
-
 <!-- tableau id=p139-t745 pages=139 -->
-RETOURS PREVISIONNELS AU 30 JUIN 2018 (M€)
+- **Titre** : RETOURS PREVISIONNELS AU 30 JUIN 2018 (M€)
 
 | Capital risque capital développement technologique (CRCD) › Nature du retour | Retours réalisés › 2011 | Retours réalisés › 2012 | Retours réalisés › 2013 | Retours réalisés › 2014 | Retours réalisés › 2015 | Retours réalisés › 2016 | Retours réalisés › 2017 | Retours prévisionnels › 2018 | Retours prévisionnels › 2019 | Retours prévisionnels › 2020 | Retours prévisionnels › 2021 | Retours prévisionnels › 2022 | Retours prévisionnels › 2023 | Retours prévisionnels › A partir de 2024 | Total en M€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4929,10 +4702,8 @@ RETOURS PREVISIONNELS AU 30 JUIN 2018 (M€)
 
 ###### 7.11.4.Mesure des indicateurs et atteinte des objectifs
 
-#### INDICATEURS DE SUIVI DE L’ACTION AU 31 DECEMBRE 2017
-
 <!-- tableau id=p140-t160 pages=140 -->
-INDICATEURS DE SUIVI DE L’ACTION AU 31 DECEMBRE 2017
+- **Titre** : INDICATEURS DE SUIVI DE L’ACTION AU 31 DECEMBRE 2017
 
 |  | Indicateur | Valeur mesurée 31/12/2017 | Valeur mesurée 31/12/2018 |
 | --- | --- | --- | --- |
@@ -4973,10 +4744,8 @@ L’action comprend également le soutien à un programme de recherche et dével
 
 L’engagement total pour l’ensemble des projets est de 970 M€ de dotations consommables (hors autorisations d’engagement ouvertes via le programme 343) en subventions, auxquels s’ajoutent 100 M€ en fonds propres.
 
-#### AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
-
 <!-- tableau id=p141-t414 pages=141 -->
-AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
+- **Titre** : AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -5000,10 +4769,8 @@ Les déploiements des réseaux d’initiative publique ont lieu sur les zones le
 
 NB : Les chiffres relatifs au premier indicateur ci-dessous correspondent au nombre de dossiers déposés et non de projets. En effet, 14 territoires ont déposé 2 dossiers chacun. Plusieurs départements ont recours au dépôt d’un dossier de phase 2 partielle notamment pour obtenir une décision de financement pour le volet FttN de leur projet en attendant l’attribution de leur marché FttH et la constitution du dossier de demande de financement de phase 2 qui s’ensuit.
 
-#### Tableau 1 : Indicateurs de réalisation
-
 <!-- tableau id=p142-t338 pages=142 -->
-Tableau 1 : Indicateurs de réalisation
+- **Titre** : Tableau 1 : Indicateurs de réalisation
 
 | Indicateur | Valeur mesurée | Valeur cible |
 | --- | --- | --- |
@@ -5016,10 +4783,8 @@ Tableau 1 : Indicateurs de réalisation
 
 Le dernier indicateur permet de suivre l’avancée du Plan France Très Haut Débit qui concerne l’ensemble du territoire national (zone d’initiative privée et zone d’initiative publique) et qui vise une couverture intégrale en très haut débit d’ici 2022.
 
-#### Tableau 2 : Indicateurs de résultat
-
 <!-- tableau id=p142-t584 pages=142 -->
-Tableau 2 : Indicateurs de résultat
+- **Titre** : Tableau 2 : Indicateurs de résultat
 
 | Indicateur | Valeur mesurée | Valeur cible |
 | --- | --- | --- |
@@ -5082,10 +4847,8 @@ Le programme TSN a ainsi permis la mise en place de nouvelles organisations opé
 
 #### Financements engagés
 
-#### AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
-
 <!-- tableau id=p145-t501 pages=145 -->
-AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
+- **Titre** : AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
 
 | M€ | Nombre de projets | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- | --- |
@@ -5096,7 +4859,7 @@ AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
 <!-- /tableau -->
 
 <!-- tableau id=p145-t625 pages=145 -->
-Partie des appels à projets « Usages Subventions et avances remboursables » transférée à la Bpifrance :
+- **Titre** : Partie des appels à projets « Usages Subventions et avances remboursables » transférée à la Bpifrance :
 
 | M€ | Montant attribué (décidé) consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -5118,10 +4881,8 @@ Au sens économique du terme, le retour sur investissement, incluant les retours
 
 A l’opposé, les projets d’investissements avisés ont systématiquement un taux de rentabilité interne documenté ex ante, supérieur au coût d’opportunité des ressources financières de l’État et d’autant plus élevé que l’instrument retenu (fonds propres, quasi fond propres ou prêt) implique une prise de risque importante. Les taux de rentabilité sont plus faibles et nécessitent des horizons plus longs pour les projets de numérisation et de valorisation des œuvres culturelles. Ils sont nettement plus élevés sur des horizons plus courts pour les grands projets de création de centrales numériques de confiance en ligne avec les attentes de tout investisseur privé dans de tels projets numériques.
 
-#### RETOURS PREVISIONNELS AU 30 JUIN 2018 (M€)
-
 <!-- tableau id=p146-t671 pages=146 -->
-RETOURS PREVISIONNELS AU 30 JUIN 2018 (M€)
+- **Titre** : RETOURS PREVISIONNELS AU 30 JUIN 2018 (M€)
 
 | Opérateur | Soutien aux usages, services et contenus numériques innovants › Nature du retour | Retours réalisés › 2011 | Retours réalisés › 2012 | Retours réalisés › 2013 | Retours réalisés › 2014 | Retours réalisés › 2015 | Retours réalisés › 2016 | Retours réalisés › 2017 | Retours prévisionnels › 2018 | Retours prévisionnels › 2019 | Retours prévisionnels › 2020 | Retours prévisionnels › 2021 | Retours prévisionnels › 2022 | Retours prévisionnels › 2023 | Retours prévisionnels › A partir de 2024 | Total en M€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5138,10 +4899,8 @@ RETOURS PREVISIONNELS AU 30 JUIN 2018 (M€)
 
 #### INDICATEURS DU FSN-PROJETS
 
-### AMI 1
-
 <!-- tableau id=p147-t197 pages=147 -->
-AMI 1
+- **Titre** : AMI 1
 
 | Indicateur | Valeur mesurée | Valeur cible |
 | --- | --- | --- |
@@ -5157,10 +4916,8 @@ AMI 1
 
 Au 30/06/2018, les investissements privés générés par les investissements du FSN sont dans une proportion de 1,47 ; ce qui est conforme à l’effet de levier attendu, qui doit être compris au minimum dans une fourchette de 1 à 2.
 
-#### INDICATEURS DU FONDS AMBITION NUMERIQUE (aux dates indiquées)
-
 <!-- tableau id=p147-t528 pages=147 -->
-INDICATEURS DU FONDS AMBITION NUMERIQUE (aux dates indiquées)
+- **Titre** : INDICATEURS DU FONDS AMBITION NUMERIQUE (aux dates indiquées)
 
 | Type d’indicateur › Réalisation au 30-06-2017 | Indicateur › Nombre de projets reçus – qualifiés – instruits – sélectionnés – investis | Valeur mesurée › 1060 reçus 577 qualifiés 160 instruits 52 sélectionnés 31 investis | Valeur cible › Environ 40 projets investis22 |
 | --- | --- | --- | --- |
@@ -5176,10 +4933,8 @@ INDICATEURS DU FONDS AMBITION NUMERIQUE (aux dates indiquées)
 <!-- p. 148 -->
 <!-- entete-page: 148 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
-#### INDICATEURS TSN
-
 <!-- tableau id=p148-t137 pages=148 -->
-INDICATEURS TSN
+- **Titre** : INDICATEURS TSN
 
 | Indicateur de réalisation | Valeur mesurée | Valeur cible |
 | --- | --- | --- |
@@ -5216,10 +4971,8 @@ Ces prêts sont d’un montant compris entre 0,2 M€ et 3 M€ remboursables su
 
 #### Financements engagés
 
-#### AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
-
 <!-- tableau id=p149-t461 pages=149 -->
-AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
+- **Titre** : AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -5258,10 +5011,8 @@ Au 30 juin 2018, 7 projets ont en outre bénéficié d’un avis favorable du co
 
 #### Financements engagés
 
-#### AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
-
 <!-- tableau id=p150-t511 pages=150 -->
-AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
+- **Titre** : AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -5296,10 +5047,8 @@ Un appel à projets a été lancé le 23 décembre 2014 et clos le 27 février 2
 
 ###### 7.16.1.2 Aspects financiers Financements engagés
 
-#### AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
-
 <!-- tableau id=p151-t676 pages=151 -->
-AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
+- **Titre** : AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
 
 | M€ | Nombre de projets | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- | --- |
@@ -5315,10 +5064,8 @@ AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
 
 ###### 7.16.1.3 Mesure des indicateurs et atteinte des objectifs
 
-#### INDICATEURS DE SUIVI DE L’ACTION (2017)
-
 <!-- tableau id=p152-t422 pages=152 -->
-INDICATEURS DE SUIVI DE L’ACTION (2017)
+- **Titre** : INDICATEURS DE SUIVI DE L’ACTION (2017)
 
 | Type d’indicateur | Indicateur | Valeur mesurée | Valeur cible |
 | --- | --- | --- | --- |
@@ -5370,10 +5117,8 @@ En 2015, les appels à projets de l’action FISO ont été ouverts pour 6 régi
 
 ###### 6.16.3.2 Aspects financiers (PRI et FISO) Financements engagés
 
-#### AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
-
 <!-- tableau id=p154-t287 pages=154 -->
-AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
+- **Titre** : AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 31/06/2018 |
 | --- | --- | --- | --- |
@@ -5386,10 +5131,8 @@ AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
 
 #### Retours sur investissement
 
-#### RETOURS PREVISIONNELS AU 30 JUIN 2018 (M€)
-
 <!-- tableau id=p154-t658 pages=154 -->
-RETOURS PREVISIONNELS AU 30 JUIN 2018 (M€)
+- **Titre** : RETOURS PREVISIONNELS AU 30 JUIN 2018 (M€)
 
 | Partenariats régionaux d'innovation (PRI) et Fonds d'innovation sociale (FISO) › Nature du retour | Retours réalisés › 2011 | Retours réalisés › 2012 | Retours réalisés › 2013 | Retours réalisés › 2014 | Retours réalisés › 2015 | Retours réalisés › 2016 | Retours réalisés › 2017 | Retours prévisionnels › 2018 | Retours prévisionnels › 2019 | Retours prévisionnels › 2020 | Retours prévisionnels › 2021 | Retours prévisionnels › 2022 | Retours prévisionnels › 2023 | Retours prévisionnels › A partir de 2024 | TotalenM€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5407,10 +5150,8 @@ L’action « Projets industriels d’avenir » (PIAVE) a vocation à permettre 
 
 #### Financements engagés
 
-#### AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
-
 <!-- tableau id=p155-t374 pages=155 -->
-AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
+- **Titre** : AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -5419,10 +5160,8 @@ AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
 | Total | 972,5 | 499,6 | 246,9 |
 <!-- /tableau -->
 
-#### RETOURS PREVISIONNELS AU 30 JUIN 2018 (M€)
-
 <!-- tableau id=p155-t477 pages=155 -->
-RETOURS PREVISIONNELS AU 30 JUIN 2018 (M€)
+- **Titre** : RETOURS PREVISIONNELS AU 30 JUIN 2018 (M€)
 
 | Projets industriels d'avenir - PIAVE (Aides d’Etat) › Nature du retour | Retours réalisés › 2011 | Retours réalisés › 2012 | Retours réalisés › 2013 | Retours réalisés › 2014 | Retours réalisés › 2015 | Retours réalisés › 2016 | 2017 2018 | Retours prévisionnels › 2019 | Retours prévisionnels › 2020 | Retours prévisionnels › 2021 | Retours prévisionnels › 2022 | Retours prévisionnels › 2023 | Retours prévisionnels › A partir de 2024 | Total en M€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5448,10 +5187,8 @@ Les prêts pour l’industrialisation, sous la dénomination « Prêts croissanc
 
 C’est un dispositif apprécié des entreprises et qui a trouvé sa cible avec des participations importantes (5 M€) à des projets d’investissements ambitieux. Financements engagés
 
-#### ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
-
 <!-- tableau id=p156-t404 pages=156 -->
-ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
+- **Titre** : ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -5469,10 +5206,8 @@ ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
 
 #### Retours sur investissement
 
-#### RETOURS PREVISIONNELS AU 30 JUIN 2018 (M€)
-
 <!-- tableau id=p157-t171 pages=157 -->
-RETOURS PREVISIONNELS AU 30 JUIN 2018 (M€)
+- **Titre** : RETOURS PREVISIONNELS AU 30 JUIN 2018 (M€)
 
 | Prêt Croissance Industrie › Nature du retour | Retours réalisés › 2011 | Retours réalisés › 2012 | Retours réalisés › 2013 | Retours réalisés › 2014 | Retours réalisés › 2015 | Retours réalisés › 2016 | Retours réalisés › 2017 | Retours prévisionnels › 2018 | Retours prévisionnels › 2019 | Retours prévisionnels › 2020 | Retours prévisionnels › 2021 | Retours prévisionnels › 2022 | Retours prévisionnels › 2023 | Retours prévisionnels › A partir de 2024 | Total en M€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5501,10 +5236,8 @@ Afin d’encourager les investissements des PME et des ETI dans des projets d’
 
 ###### 7.19.1.État d'avancement de l’action et aspects financiers
 
-#### Financements engagés ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
-
 <!-- tableau id=p158-t171 pages=158 -->
-Financements engagés ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
+- **Titre** : Financements engagés ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -5518,10 +5251,8 @@ Financements engagés ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
 
 Le cofinancement, provenant du privé, représente 300 M€. Retour sur investissement
 
-#### RETOURS PREVISIONNELS AU 30 JUIN 2018 (M€)
-
 <!-- tableau id=p158-t379 pages=158 -->
-RETOURS PREVISIONNELS AU 30 JUIN 2018 (M€)
+- **Titre** : RETOURS PREVISIONNELS AU 30 JUIN 2018 (M€)
 
 | Prêts Robotique › Nature du retour | Retours réalisés › 2011 | Retours réalisés › 2012 | Retours réalisés › 2013 | Retours réalisés › 2014 | Retours réalisés › 2015 | Retours réalisés › 2016 | Retours réalisés › 2017 | Retours prévisionnels › 2018 | Retours prévisionnels › 2019 | Retours prévisionnels › 2020 | Retours prévisionnels › 2021 | Retours prévisionnels › 2022 | Retours prévisionnels › 2023 | Retours prévisionnels › A partir de 2024 | Total en M€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5546,10 +5277,8 @@ L’action « French Tech » (initialement, « quartiers numériques ») vise à
 
 #### Financements engagés
 
-#### ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
-
 <!-- tableau id=p159-t194 pages=159 -->
-ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
+- **Titre** : ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -5560,10 +5289,8 @@ ENGAGEMENTS ET DECAISSEMENTS AU 30 JUIN 2018
 
 #### CO-FINANCEMENTS au 30 JUIN 2018 (EN M€)
 
-###### 7.20.2.Indicateurs
-
 <!-- tableau id=p159-t554 pages=159 -->
-7.20.2.Indicateurs
+- **Titre** : 7.20.2.Indicateurs
 
 | Indicateurs de réalisation | Valeur mesurée au 30/06/2018 | Valeur cible |
 | --- | --- | --- |
@@ -5577,10 +5304,8 @@ La sélectivité du Fonds s’explique en partie par le manque de maturité des 
 <!-- p. 160 -->
 <!-- entete-page: 160 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
-#### Indicateurs de résultat
-
 <!-- tableau id=p160-t131 pages=160 -->
-Indicateurs de résultat
+- **Titre** : Indicateurs de résultat
 
 | Indicateur | Valeur mesurée | Valeur cible |
 | --- | --- | --- |
@@ -5609,10 +5334,8 @@ Ce fonds « Ambition Amorçage Angels » est géré par Bpifrance Investissement
 
 #### Financements engagés
 
-#### AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
-
 <!-- tableau id=p161-t182 pages=161 -->
-AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
+- **Titre** : AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
 
 | M€ | Montant attribué (décidé) consommable | Montant Décaissement au contractualisé 30/06/2018 consommable |  |
 | --- | --- | --- | --- |
@@ -5636,10 +5359,8 @@ Le cluster de Crolles - Grenoble, associant notamment le site de STMicroelectron
 
 #### Financements engagés
 
-#### AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
-
 <!-- tableau id=p161-t652 pages=161 -->
-AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
+- **Titre** : AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -5653,10 +5374,8 @@ AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
 
 #### Financements engagés
 
-#### AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
-
 <!-- tableau id=p162-t196 pages=162 -->
-AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
+- **Titre** : AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
 
 | M€ | Montant engagé consommable | Montant souscrit consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -5672,10 +5391,8 @@ AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
 
 ## 8. Mission « Direction de l’action du gouvernement »
 
-#### EVOLUTION DES ENVELOPPES DES ACTIONS DE LA MISSION25
-
 <!-- tableau id=p163-t199 pages=163 -->
-EVOLUTION DES ENVELOPPES DES ACTIONS DE LA MISSION25
+- **Titre** : EVOLUTION DES ENVELOPPES DES ACTIONS DE LA MISSION25
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5693,7 +5410,7 @@ Pour accélérer et amplifier le processus de modernisation et de simplification
 En trois ans, l’action a permis de financer 139 projets pour 105 M€, soit au titre d’appels à projets, soit au terme d’une procédure de financement de gré à gré, comme le prévoit la convention entre l’État et la Caisse des dépôts et consignations relative à l’action.
 
 <!-- tableau id=p163-t544 pages=163 -->
-Le tableau suivant recense le nombre de projets financés selon le type de procédure :
+- **Titre** : Le tableau suivant recense le nombre de projets financés selon le type de procédure :
 
 | Procédure | + | Nombre de projets |
 | --- | --- | --- |
@@ -5719,7 +5436,7 @@ Le tableau suivant recense le nombre de projets financés selon le type de proc�
 <!-- entete-page: 164 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir ÉTAT D’AVANCEMENT ET ENJEUX STRATÉGIQUES DES PRIORITÉS DU PIA PLF 2019 -->
 
 <!-- tableau id=p164-t160 pages=164 -->
-Lors du comité de pilotage d’avril 2018, il a été décidé d’employer les 6 M€ d’euros de reliquat de l’enveloppe aux actions suivantes :
+- **Titre** : Lors du comité de pilotage d’avril 2018, il a été décidé d’employer les 6 M€ d’euros de reliquat de l’enveloppe aux actions suivantes :
 
 | Nouvelles actions | Proposition (M€) |
 | --- | --- |
@@ -5736,10 +5453,8 @@ Lors du comité de pilotage d’avril 2018, il a été décidé d’employer les
 
 #### Financements engagés
 
-#### AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
-
 <!-- tableau id=p164-t379 pages=164 -->
-AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
+- **Titre** : AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -5757,10 +5472,8 @@ AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
 
 ##### État d’avancement des indicateurs par programmes
 
-##### Indicateurs par appels à projets à fin 2017
-
 <!-- tableau id=p165-t190 pages=165-166 -->
-Indicateurs par appels à projets à fin 2017
+- **Titre** : Indicateurs par appels à projets à fin 2017
 
 | Programmes | Indicateurs de réalisation | Indicateurs de résultat | Indicateurs d 'impact |
 | --- | --- | --- | --- |
@@ -5788,10 +5501,8 @@ Les appels à projet et les procédures de gré à gré de l’action « Transit
 
 ## 9. Mission « Défense »
 
-#### EVOLUTION DES ENVELOPPES DES ACTIONS DE LA MISSION26
-
 <!-- tableau id=p167-t187 pages=167 -->
-EVOLUTION DES ENVELOPPES DES ACTIONS DE LA MISSION26
+- **Titre** : EVOLUTION DES ENVELOPPES DES ACTIONS DE LA MISSION26
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5816,10 +5527,8 @@ S’agissant du volet « Maîtrise des technologies nucléaires », doté de 1 6
 
 #### Financements engagés
 
-#### AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
-
 <!-- tableau id=p167-t638 pages=167 -->
-AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
+- **Titre** : AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -5839,10 +5548,8 @@ S’agissant du volet « Maîtrise des technologies spatiale », doté de 172 M�
 
 #### Financements engagés
 
-#### AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
-
 <!-- tableau id=p168-t293 pages=168 -->
-AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
+- **Titre** : AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -5857,10 +5564,8 @@ S’agissant du volet « Maîtrise des technologies duales d’intérêt pour la
 
 #### Financements engagés
 
-#### AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
-
 <!-- tableau id=p168-t518 pages=168 -->
-AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
+- **Titre** : AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -5874,10 +5579,8 @@ AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018
 
 ## 10. Mission « Agriculture »
 
-#### EVOLUTION DES ENVELOPPES DES ACTIONS DE LA MISSION
-
 <!-- tableau id=p169-t191 pages=169 -->
-EVOLUTION DES ENVELOPPES DES ACTIONS DE LA MISSION
+- **Titre** : EVOLUTION DES ENVELOPPES DES ACTIONS DE LA MISSION
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5901,10 +5604,8 @@ Au 30 juin 2017, dans le cadre des appels à projets lancés depuis 2015 :
 
 #### Financements engagés
 
-#### AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
-
 <!-- tableau id=p169-t610 pages=169 -->
-AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
+- **Titre** : AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
 | M€ | Montant engagé consommable | Montant contractualisé consommable | Décaissement au 30/06/2018 |
 | --- | --- | --- | --- |
@@ -5922,10 +5623,8 @@ AUTORISATIONS ET DECAISSEMENTS AU 30 JUIN 2018 (EN M€)
 
 Le programme P3A prévoit que les interventions s’effectuent sous forme de subventions avec retour à l’État en cas de succès technique ou commercial, à l’exception des exploitants agricoles et des PME pour l’appel à projets innovation compétitif.
 
-#### RETOURS PREVISIONNELS AU 30 JUIN 2018 (M€)
-
 <!-- tableau id=p170-t488 pages=170 -->
-RETOURS PREVISIONNELS AU 30 JUIN 2018 (M€)
+- **Titre** : RETOURS PREVISIONNELS AU 30 JUIN 2018 (M€)
 
 | Projets agricoles et agroalimentaires d'avenir › Nature du retour | Retours réalisés › 2011 | Retours réalisés › 2012 | Retours réalisés › 2013 | Retours réalisés › 2014 | Retours réalisés › 2015 | Retours réalisés › 2016 | 2017 2018 | Retours prévisionnels › 2019 | Retours prévisionnels › 2020 | Retours prévisionnels › 2021 | Retours prévisionnels › 2022 | Retours prévisionnels › 2023 | Retours prévisionnels › A partir de 2024 | Total en M€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5934,10 +5633,8 @@ RETOURS PREVISIONNELS AU 30 JUIN 2018 (M€)
 
 ###### 10.1.3.Mesure des indicateurs et atteinte des objectifs
 
-#### Indicateurs de réalisation
-
 <!-- tableau id=p170-t597 pages=170 -->
-Indicateurs de réalisation
+- **Titre** : Indicateurs de réalisation
 
 | Indicateur | Valeur mesurée au 31/12/2017 | Valeur mesurée au 30/06/2018 | Valeur cible (indiquer l’échéance) |
 | --- | --- | --- | --- |

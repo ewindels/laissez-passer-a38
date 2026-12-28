@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: Observatoire de la jeunesse, de l'éducation populaire et de la vie associative 01 70 98 94 00 www.injep.fr -->
 
 ## RAPPORT D’ÉTUDE INJEP NOTES & RAPPORTS
 
@@ -113,7 +112,6 @@ Institut national de la jeunesse et de l'éducation populaire (INJEP)
 
 <!-- p. 7 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 5 -->
 
 # SYNTHÈSE
 
@@ -145,7 +143,6 @@ Institut national de la jeunesse et de l'éducation populaire (INJEP)
 
 <!-- p. 8 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 6 ◼ ◼ ◼ -->
 
 - La mission d’intérêt général (MIG) est ensuite effectuée par le jeune auprès d’une structure de son choix (association, service public, corps en uniforme, établissement de santé, entreprise solidaire d’utilité sociale agréée) dans les 12 mois suivant le séjour de cohésion pour une durée de 12 jours ou 84 heures dans l’année, de façon ponctuelle ou régulière. Cette mission peut s’inscrire dans différents domaines : solidarité, santé, éducation, défense, environnement, sport, etc. Elle vise à développer la culture de l’engagement des jeunes, à favoriser leur insertion dans la société à travers un accompagnement autour de leur projet personnel et professionnel et enfin à renforcer leur responsabilité et leur autonomie. À partir de 2021, un engagement antérieur au séjour de cohésion peut être reconnu comme MIG (par exemple la participation à une préparation militaire, ou une réserve, aux cadets de gendarmerie ou des armées, à une mission de service civique ou brevet d’aptitude aux fonctions d’animateur).
 
@@ -169,7 +166,6 @@ Institut national de la jeunesse et de l'éducation populaire (INJEP)
 
 <!-- p. 9 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 7 -->
 
 - le SNU et le parcours personnel : les effets de l’engagement sur le parcours scolaire, les projets de formation/insertion professionnelle, l’estime de soi, la vie en société, les valeurs de la
 
@@ -191,7 +187,6 @@ Institut national de la jeunesse et de l'éducation populaire (INJEP)
 
 <!-- p. 10 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 8 ◼ ◼ ◼ -->
 
 ###### À la marge, les participants ont pu parfois être associés à leur retour des séjours à des initiatives formelles de valorisation de leur expérience à travers des témoignages, la participation à une campagne d’affichage et de communication au sein des établissements scolaires, la représentation du
 
@@ -217,7 +212,6 @@ Institut national de la jeunesse et de l'éducation populaire (INJEP)
 
 <!-- p. 11 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 9 -->
 
 ###### Le développement d’une offre de MIG croissante ne doit pas faire oublier l’objectif que recouvre cette seconde phase : les référents pointent un enjeu d’équilibre à maintenir entre développement massif de l’offre et respect de la qualité des contenus des missions proposées. Pour ce faire, certains territoires ont développé des outils complémentaires pour guider les structures et animer le réseau de manière à offrir une expérience homogène à tous les jeunes.
 
@@ -245,7 +239,6 @@ Institut national de la jeunesse et de l'éducation populaire (INJEP)
 
 <!-- p. 12 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 10 ◼ ◼ ◼ -->
 
 - Les missions qui portent sur des activités d’aide à la personne ou d’accueil dans les services publics ou les associations
 
@@ -271,7 +264,6 @@ Institut national de la jeunesse et de l'éducation populaire (INJEP)
 
 <!-- p. 13 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 11 -->
 
 - un levier intéressant pour familiariser les jeunes avec le service public, comprendre les enjeux de l’action publique locale et sensibiliser autour des instances participatives ;
 
@@ -301,7 +293,6 @@ Institut national de la jeunesse et de l'éducation populaire (INJEP)
 
 <!-- p. 14 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 12 ◼ ◼ ◼ -->
 
 ###### Enfin, les retours d’expérience plus critiques pointent le défaut d’encadrement et le désintérêt pour le champ d’intervention de la structure d’accueil comme principaux facteurs d’insatisfaction.
 
@@ -327,7 +318,6 @@ Institut national de la jeunesse et de l'éducation populaire (INJEP)
 
 <!-- p. 15 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 13 -->
 
 # Introduction
 
@@ -359,7 +349,6 @@ Institut national de la jeunesse et de l'éducation populaire (INJEP)
 
 <!-- p. 16 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 14 ◼ ◼ ◼ -->
 
 - L’engagement volontaire constitue une étape facultative, à effectuer par les jeunes jusqu’à leurs 25 ans. Il prend la forme d’un engagement civique ou militaire de 3 mois à un an, pouvant être effectué dans des dispositifs existants (par exemple le service civique ou les cadets de la gendarmerie) ou nouveaux, proposés par des partenaires labellisés.
 
@@ -373,7 +362,6 @@ Source : Plaquette de présentation du Service national universel 2021.
 
 <!-- p. 17 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 15 -->
 
 #### ORGANISATION DE LA MISSION D’INTÉRÊT GÉNÉRAL
 
@@ -393,7 +381,6 @@ Combien de temps dure la mission ? La mission doit durer au minimum 84 heures ou
 
 <!-- p. 18 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 16 ◼ ◼ ◼ -->
 
 Pour quel rythme horaire ? La mission se déroule en dehors du temps scolaire (en soirée, les mercredis, les week-ends, pendant les vacances scolaires) et les horaires doivent être conformes au rythme applicable aux mineurs.
 
@@ -421,7 +408,6 @@ Source : Kit d’information sur la mission d’intérêt général – pour les
 
 <!-- p. 19 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 17 -->
 
 ###### En 2022, la montée en charge se poursuit. Trois séjours de cohésion sont organisés (en février, juin et juillet 2022), permettant notamment l’expérimentation de séjours en hiver et en partie sur temps scolaire6.
 
@@ -447,7 +433,6 @@ Différents guides et kits ont ainsi été développés, à destination des diff
 
 <!-- p. 20 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 18 ◼ ◼ ◼ -->
 
 ###### Source : Documentation ressources SNU - DJEPVA - 2022
 
@@ -469,7 +454,6 @@ Chevallier M., Defasy A., Leplaideur M., 2022, Déploiement du Service national 
 
 <!-- p. 21 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 19 -->
 
 ###### Pour compléter ces analyses ponctuelles, une enquête statistique auprès de 8 000 jeunes a été menée en août et septembre 2022, un an après leur séjour de cohésion. Une cohorte a également été constituée auprès de 70 jeunes ayant réalisé le séjour de cohésion en juin 2021. Ces deux démarches complémentaires, présentées plus en détail ci-dessous, visent à étudier de manière plus approfondie les effets de la première phase du SNU sur les parcours d’engagement et l’insertion des volontaires, et à documenter précisément les modalités et freins à la réalisation des missions d’intérêt général.
 
@@ -493,7 +477,6 @@ Chevallier M., Defasy A., Leplaideur M., 2022, Déploiement du Service national 
 
 <!-- p. 22 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 20 ◼ ◼ ◼ -->
 
 ##### Illustration 2. Vue d’ensemble des entretiens conduits
 
@@ -507,7 +490,6 @@ Chevallier M., Defasy A., Leplaideur M., 2022, Déploiement du Service national 
 
 <!-- p. 23 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 21 -->
 
 ##### Carte 1. Répartition géographique des volontaires de la cohorte
 
@@ -563,7 +545,6 @@ Source : données de suivi de la cohorte, Pluricité.
 
 <!-- p. 24 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 22 ◼ ◼ ◼ -->
 
 ###### Les professions des parents révèlent par ailleurs une part significative de jeunes ayant dans leur famille un parent qui travaille (ou a travaillé) dans le secteur de la sécurité et de la défense (armée, police, gendarmerie, pompiers) ; c'est le cas de 13 jeunes sur 68.
 
@@ -589,7 +570,6 @@ Source : James, S. Mauroux A., Cousteaux A.-S., 2021 « Déploiement du Service 
 
 <!-- p. 25 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 23 -->
 
 ###### 5 730 questionnaires valides ont été complétés (soit 72 % de l’échantillon). Un calage sur marges (sur la base du sexe, de la voie de scolarisation, de la résidence en QPV ou en DROM) a été réalisé sur les réponses, afin de les rendre représentatives de l’ensemble des jeunes participants aux séjours de cohésion en 2021.
 
@@ -646,7 +626,6 @@ Champ : participants aux séjours de cohésion de 2021.
 
 <!-- p. 28 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 26 ◼ ◼ ◼ -->
 
 ###### Les volontaires interrogés lors de l’enquête qualitative se livrent volontiers au récit détaillé de leur expérience du SNU, et racontent souvent dans ce cadre que leur séjour de cohésion a constitué un événement significatif. En effet, la quasi-totalité d’entre eux (64 sur 68), bien qu’issus de 14 sites différents, a une appréciation a posteriori positive, voire très positive, de leur séjour de cohésion. Ils valorisent notamment à travers le récit de leurs souvenirs :
 
@@ -672,7 +651,6 @@ L. reste très marquée par son séjour de cohésion. Étant interne au lycée, 
 
 <!-- p. 29 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 27 -->
 
 ###### Illustration –C., participante de 17 ans, Seine-Saint-Denis
 
@@ -698,7 +676,6 @@ M. rêve de rejoindre l’armée de l’air en tant que pilote. Il s’est inscr
 
 <!-- p. 30 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 28 ◼ ◼ ◼ -->
 
 ###### 2. Une meilleure appréhension du vivre-ensemble et des valeurs associées : l’entraide, la solidarité à l’échelle d’un petit groupe, la tolérance, la cohésion, etc.
 
@@ -726,7 +703,6 @@ M. s’est porté volontaire pour le SNU afin de retrouver du lien social après
 
 <!-- p. 31 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 29 -->
 
 ### 1.1.3 Des amitiés qui ont perduré à l’issue du séjour et qui participent à ce retour enthousiaste
 
@@ -762,7 +738,6 @@ S. se remémore avec beaucoup d’émotions le séjour de cohésion, qui a été
 
 <!-- p. 32 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 30 ◼ ◼ ◼ -->
 
 ## 1.2 Une promotion du séjour surtout auprès des proches
 
@@ -798,7 +773,6 @@ Champ : participants aux séjours de cohésion de 2021.
 
 <!-- p. 33 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 31 -->
 
 ###### Illustration – L., participante de 17 ans, Nord
 
@@ -834,7 +808,6 @@ L. se rappelle avoir été inscrite par sa mère en 2021 au SNU « sans vraiment
 
 <!-- p. 34 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 32 ◼ ◼ ◼ -->
 
 ###### Illustration – C., participante de 17 ans, Seine-Saint-Denis
 
@@ -856,7 +829,6 @@ F. est actuellement en 1re dans un lycée professionnel. Elle s’est portée vo
 
 <!-- p. 35 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 33 -->
 
 ### 1.2.3 Une déception exprimée à plusieurs reprises chez les jeunes : le manque de visibilité du SNU et sa connotation encore très politisée dans l’opinion publique
 
@@ -878,7 +850,6 @@ C. est scolarisée en terminale dans un lycée de centre-ville du sud-ouest de l
 
 <!-- p. 37 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 35 -->
 
 # Chapitre II. La mission d'intérêt général, seconde étape du parcours d'engagement
 
@@ -922,7 +893,6 @@ Champ : participants aux séjours de cohésion de 2021.
 
 <!-- p. 38 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 36 ◼ ◼ ◼ -->
 
 ###### MIG sur deux a été réalisée auprès de ces métiers (24 % dans l’armée, 18 % dans la police ou la gendarmerie, et 7 % auprès des pompiers, figure 6). Les associations (dont les clubs sportifs) accueillent pour leur part plus du tiers (34 %) des missions. Ces résultats rejoignent largement ceux de l’enquête MIG 202012.
 
@@ -1002,7 +972,6 @@ Ayant eu des difficultés à trouver une MIG dans une association solidaire, S. 
 
 <!-- p. 39 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 37 -->
 
 ###### Le cas spécifique des reconnaissances d'engagement :
 
@@ -1020,7 +989,6 @@ Ayant eu des difficultés à trouver une MIG dans une association solidaire, S. 
 
 <!-- p. 40 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 38 ◼ ◼ ◼ -->
 
 ###### Les mots qui reviennent le plus fréquemment pour qualifier les activités réalisées durant le MIG sont ceux qui évoquent l’« aide », la « découverte », suivies par les termes « militaires » et « gendarmerie ».
 
@@ -1046,7 +1014,6 @@ Ayant eu des difficultés à trouver une MIG dans une association solidaire, S. 
 
 <!-- p. 41 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 39 -->
 
 - « Présentation du métier de militaire/ on a fait du terrain/ on a tiré à l'arme à feu, mais pas à balle réelle/ on a fait du sport/ on a fait du camouflage sur le terrain/ on a appris à faire des manœuvres pour avances sur le terrain/ On a appris les fondements les règles de sécurité pour manier des armes à feu/ on a appris à marcher au pas/ on a pu voir des véhicules militaires/ on a aussi mangé les rations de combats/ On a fait un tour de garde sur le camp avec des armes/ On a visité le bâtiment où ils reçoivent les personnes importantes et où il y a des évènements. »
 
@@ -1090,7 +1057,6 @@ Ayant eu des difficultés à trouver une MIG dans une association solidaire, S. 
 
 <!-- p. 42 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 40 ◼ ◼ ◼ -->
 
 ###### Les missions qui portent sur des activités d’aide à la personne ou d’accueil dans les services publics ou les associations composent la quatrième catégorie (type « aide et accueil », cluster 3 sur la figure 8).
 
@@ -1134,16 +1100,13 @@ Ayant eu des difficultés à trouver une MIG dans une association solidaire, S. 
 
 <!-- p. 43 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 41 -->
 
 ###### D’autre part, les MIG du care14 (de type caritatif, aide et accueil ou animation jeunesse) sont plus souvent en cours de réalisation au moment de l’enquête (11 % des MIG réalisées dans l’aide ou le caritatif, contre 7 % de l’ensemble des MIG), ont des taux d’abandon ou d’interruption légèrement plus élevés (3 à 4 % contre 2 %), font plus souvent l’objet de MIG multiples (18 % pour le type « aide et accueil » et 17 % pour le type « caritatif », contre 13 %). Ces missions sont très majoritairement réalisées à proximité du domicile : 83 % des missions d’« animation », 80 % des missions « caritatives » et 76 % des missions d’« aide et accueil » sont réalisées à moins de 20 km du domicile, contre 63 % de l’ensemble des MIG). Cette configuration peut s’expliquer par le fait que les bases militaires, les casernes de pompiers, les gendarmeries soient moins nombreuses à proximité du domicile du jeune que des structures de type associatives. Ce sont également les MIG du care dans ces missions que les participants déclarent le plus avoir eu des rôles actifs (69 % des missions du secteur
 
 ###### « caritatif », 56 % dans l’« animation », 46 % dans l’« aide et accueil » contre 33 % en général).
 
-##### Tableau 1. Mode de réalisation selon le type de MIG
-
 <!-- tableau id=p043-t315 pages=43 -->
-Tableau 1. Mode de réalisation selon le type de MIG
+- **Titre** : Tableau 1. Mode de réalisation selon le type de MIG
 
 |  | Care/associatif › Aide et accueil | Care/associatif › Caritatif | Care/associatif › Animation | Corps en uniforme › Gendarmerie / Pompier | Corps en uniforme › Militaire | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1154,19 +1117,16 @@ Tableau 1. Mode de réalisation selon le type de MIG
 | ›› Part de MIG multiples | 18% | 18% | 14% | 9% | 10% | 13% |
 | ›› Part de MIG réalisées à moins de 20km du domicile | 76% | 80% | 83% | 56% | 36% | 63% |
 | › Part des MIG réalisées avec d'autres participants | 48% | 55% | 37% | 89% | 88% | 66% |
+
+- **Lecture** : 86 % des MIG de type « aide et accueil » sont terminées au moment de l'enquête, contre 97 % des missions de type « militaire ».
+- **Source** : Enquête « SNU, un an après », INJEP 2022.
+- **Champ** : participants du SNU dont la mission d’intérêt général est terminée ou en cours.
 <!-- /tableau -->
-
-Lecture : 86 % des MIG de type « aide et accueil » sont terminées au moment de l'enquête, contre 97 % des missions de type « militaire ».
-
-Source : Enquête « SNU, un an après », INJEP 2022.
-
-Champ : participants du SNU dont la mission d’intérêt général est terminée ou en cours.
 
 [^14]: 14 « Le terme, sans équivalent en français, caractérise une relation d’aide, familiale ou professionnelle ; il désigne tout à la fois l’activité de soin à une personne qui en dépend et le souci de la réception de ce soin, sa singularité résidant dans cette combinaison affûtée de compétences techniques et émotionnelles. » (Benelli N., Modak M., 2010, « Analyser un objet invisible : le travail de care », Revue française de sociologie, 51-1, p. 39-60.)
 
 <!-- p. 44 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 42 ◼ ◼ ◼ -->
 
 ### 2.1.3 Focus sur le quart des jeunes n’ayant pas de projet de MIG un an après leur séjour de cohésion
 
@@ -1186,12 +1146,9 @@ Champ : participants du SNU dont la mission d’intérêt général est terminé
 
 <!-- p. 45 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 43 -->
-
-##### Tableau 2. Principaux déterminants de la non-réalisation de la MIG
 
 <!-- tableau id=p045-t115 pages=45 -->
-Tableau 2. Principaux déterminants de la non-réalisation de la MIG
+- **Titre** : Tableau 2. Principaux déterminants de la non-réalisation de la MIG
 
 |  | Taux brut de « Pas de projet de MIG » | Écart brut à la modalité de référence | Écart net à la modalité de référence (toutes choses égales par ailleurs) |
 | --- | --- | --- | --- |
@@ -1222,18 +1179,16 @@ Tableau 2. Principaux déterminants de la non-réalisation de la MIG
 | › Non | 29 | Réf. | Réf. |
 | › Oui | 25 | -4 | -5*** |
 
+- **Lecture** : 22 % des filles déclarent ne pas avoir de projet de MIG, contre 30 % des garçons (colonne « taux bruts ») : 8 points les séparent (colonne écarts bruts). Si les participants filles et garçons partageaient les mêmes caractéristiques (hormis le sexe), cet écart serait de 6 points (colonne écarts nets). Les écarts nets sont estimés par un modèle de régression logistique.
+- **Champ** : participants au séjour SNU en 2021.
+
 ***, **, * indiquent si les effets sont significatifs respectivement à 1 %, 5 %, ou 10 %. Autres variables prises en compte pour l'analyse : membre de la famille dans un corps en uniforme, résidence en QPV, activité et PCS du père (voir tableau complet en annexes).
 <!-- /tableau -->
-
-Lecture : 22 % des filles déclarent ne pas avoir de projet de MIG, contre 30 % des garçons (colonne « taux bruts ») : 8 points les séparent (colonne écarts bruts). Si les participants filles et garçons partageaient les mêmes caractéristiques (hormis le sexe), cet écart serait de 6 points (colonne écarts nets). Les écarts nets sont estimés par un modèle de régression logistique.
-
-Champ : participants au séjour SNU en 2021.
 
 ###### Ces grands déterminants peuvent être complétés et affinés par les apports de l'enquête qualitative auprès de 68 jeunes, qui fait ressortir quatre cas de figure.
 
 <!-- p. 46 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 44 ◼ ◼ ◼ -->
 
 <!-- tableau id=p046-t096 pages=46 -->
 |  |
@@ -1254,7 +1209,6 @@ Ne trouvant pas de MIG à proximité de chez elle, K. a décidé de se renseigne
 
 <!-- p. 47 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 45 -->
 
 ###### Facteur de non-réalisation n°4 : refus volontaire de poursuivre le parcours d’engagement SNU, notamment parce que l’inscription a initialement été motivée par l’entourage familial.
 
@@ -1282,7 +1236,6 @@ Pas franchement motivé pour le séjour de cohésion, L. reconnaît que ce sont 
 
 <!-- p. 48 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 46 ◼ ◼ ◼ -->
 
 « On parle de parcours d’engagement, mais le cœur de l’engagement c’est la phase 2 et la MIG qui l’enclenche. Il y a besoin de remettre la priorité politique sur cette phase, plutôt que sur les séjours de cohésion qui sont aujourd’hui au-devant de la scène. »
 
@@ -1314,7 +1267,6 @@ Pas franchement motivé pour le séjour de cohésion, L. reconnaît que ce sont 
 
 <!-- p. 49 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 47 -->
 
 ###### Cette double mission de développement territorial mutualisée au sein d’une unique fonction a ainsi pu faciliter la mobilisation locale des structures accueillant des MIG.
 
@@ -1348,7 +1300,6 @@ Pas franchement motivé pour le séjour de cohésion, L. reconnaît que ce sont 
 
 <!-- p. 50 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 48 ◼ ◼ ◼ -->
 
 « On a eu une réception mitigée au sein des structures... mais ça commence à bouger. On a surtout décidé de commencer avec des partenaires qui adhèrent et de voir après pour convaincre les autres. »
 
@@ -1372,7 +1323,6 @@ Pas franchement motivé pour le séjour de cohésion, L. reconnaît que ce sont 
 
 <!-- p. 51 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 49 -->
 
 ##### La diversité et l’équité territoriale de l’offre « MIG » en question
 
@@ -1400,7 +1350,6 @@ Ainsi, la répartition géographique des MIG montre des disparités territoriale
 
 <!-- p. 52 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 50 ◼ ◼ ◼ -->
 
 ##### Carte 2. Répartition géographique des MIG
 
@@ -1428,7 +1377,6 @@ Note de lecture : Entre 77 et 131 MIG ont été réalisées en 2022 sur le dépa
 
 <!-- p. 53 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 51 -->
 
 ###### Pour nuancer le propos, dans certaines régions, un appui de têtes de réseaux de l’éducation populaire, mandatées par la DRAJES, a été mis en place, pour activer le tissu partenarial sur les territoires. Cet appui est tourné en premier lieu vers les séjours et la mobilisation des intervenants, ces dernières ayant vocation à se prolonger dans le cadre des MIG.
 
@@ -1456,7 +1404,6 @@ Note de lecture : Entre 77 et 131 MIG ont été réalisées en 2022 sur le dépa
 
 <!-- p. 54 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 52 ◼ ◼ ◼ -->
 
 ###### Extrait d’entretien avec un panel de référents MIG
 
@@ -1486,7 +1433,6 @@ Note de lecture : Entre 77 et 131 MIG ont été réalisées en 2022 sur le dépa
 
 <!-- p. 55 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 53 -->
 
 ##### Des ambitions à requestionner ?
 
@@ -1518,7 +1464,6 @@ Extraits d’entretiens avec un panel de référents MIG
 
 <!-- p. 56 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 54 ◼ ◼ ◼ -->
 
 ###### De manière plus générale, les jeunes volontaires faisant face à de fortes déconvenues ou difficultés pour identifier leur MIG sont nombreux. Une proportion importante de jeunes aspire à réaliser leur mission dans un corps en uniforme (gendarmerie, police nationale, service départemental d'incendie et de secours (SDIS), préparation militaire), mais l’offre est très largement insuffisante par rapport à la demande. D’autres se confrontent à une difficile adéquation entre l’offre et la demande au niveau de leur territoire de résidence. Dans les deux scénarios, le risque de démobilisation des jeunes est élevé.
 
@@ -1544,7 +1489,6 @@ Dans le département #1, le travail autour du projet de MIG est travaillé dès 
 
 <!-- p. 57 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 55 -->
 
 ###### Illustration – Bonne pratique
 
@@ -1602,7 +1546,6 @@ Champ : participants du SNU dont la mission d’intérêt général est terminé
 
 <!-- p. 58 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 56 ◼ ◼ ◼ -->
 
 ###### Continuité de la logique d’engagement du SNU après le séjour de cohésion, la MIG vient compléter et valider un parcours en deux étapes qui donne accès à certains avantages, notamment le financement d’une partie du Code de la route, et la reconnaissance sur Parcoursup. Au sein de la cohorte étudiée, quasi tous les participants (près de 8 sur 10) citent ces atouts et les identifient comme attractifs.
 
@@ -1622,7 +1565,6 @@ Lorsqu’elle s’inscrit au SNU à la fin de son année de seconde, C. souhaite
 
 <!-- p. 59 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 57 -->
 
 ###### Illustration – L., participante de 17 ans, Haute-Vienne
 
@@ -1648,7 +1590,6 @@ L. n’était pas franchement convaincue par le SNU. On lui avait très rapideme
 
 <!-- p. 60 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 58 ◼ ◼ ◼ -->
 
 ###### On observe ainsi deux « stratégies » : d’un côté, les volontaires qui vont chercher à faire coïncider la
 
@@ -1674,7 +1615,6 @@ L. n’était pas franchement convaincue par le SNU. On lui avait très rapideme
 
 <!-- p. 61 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 59 -->
 
 ###### Illustration – M., participante de 17 ans, Haute-Vienne
 
@@ -1700,7 +1640,6 @@ Cela fait un an que M. cherche une MIG via la plateforme SNU. Elle affirme ne ri
 
 <!-- p. 62 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 60 ◼ ◼ ◼ -->
 
 ###### Illustration – Structure ayant accueilli un jeune en MIG en 2022
 
@@ -1730,7 +1669,6 @@ Le centre social de N. publie tous les semestres sur la plateforme SNU une propo
 
 <!-- p. 63 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 61 -->
 
 - L’ordre de préférence : « on va prendre des gens qui ont envie de faire de l’animation et qui ont mis la MJC dans leurs premiers choix » - Le lieu de résidence « on fait attention à ce qu’il n’y ait pas beaucoup de transport, déjà parce que la proximité est intéressante pour fidéliser les équipes et parce que trop de transport est souvent facteur d’abandon… » - L’âge : « on privilégie les jeunes de 17 ans, 15 c’est un peu trop jeune pour faire de l’animation » - La motivation qui est perçue lors de l’entretien « je demande toujours à les rencontrer d’abord ».
 
@@ -1760,7 +1698,6 @@ G. a mis beaucoup de temps à trouver une MIG. Il cherchait à aider pour l’or
 
 <!-- p. 64 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 62 ◼ ◼ ◼ -->
 
 ##### Figure 10. Part des participants qui ont trouvé leur MIG directement sur la plateforme SNU, selon le type de mission
 
@@ -1816,7 +1753,6 @@ Champs : participants du SNU dont la mission d’intérêt général est termin�
 
 <!-- p. 65 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 63 -->
 
 ###### Illustration – K., participant de 17 ans, Bouches-du-Rhône
 
@@ -1838,7 +1774,6 @@ Dès le début, C. avait une idée en tête : être bénévole pour les Restos d
 
 <!-- p. 66 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 64 ◼ ◼ ◼ -->
 
 ##### Figure 11. Part des participants dont au moins une candidature n'a pas été retenue, selon le type de mission finalement effectuée
 
@@ -1902,7 +1837,6 @@ Champ : participants du SNU dont la mission d’intérêt général est terminé
 
 <!-- p. 67 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 65 -->
 
 ##### Des MIG influencées par le contexte familial, le genre et la scolarité
 
@@ -1914,12 +1848,9 @@ Champ : participants du SNU dont la mission d’intérêt général est terminé
 
 <!-- p. 68 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 66 ◼ ◼ ◼ -->
-
-##### Tableau 3. Les principaux déterminants de la réalisation d'une MIG en uniforme
 
 <!-- tableau id=p068-t115 pages=68 -->
-Tableau 3. Les principaux déterminants de la réalisation d'une MIG en uniforme
+- **Titre** : Tableau 3. Les principaux déterminants de la réalisation d'une MIG en uniforme
 
 | Caractéristique | % MIG en Écart brut MIG Écart net MIG uniforme brut en uniforme en uniforme |
 | --- | --- |
@@ -1934,20 +1865,17 @@ Tableau 3. Les principaux déterminants de la réalisation d'une MIG en uniforme
 | › Corps en uniformes dans la famille Non | 46 Réf. Réf. |
 | › Oui | 51 +5 +5*** |
 
+- **Lecture** : 43 % des filles se dirigent des MIG en uniforme, contre 57 % des garçons (colonne « taux bruts ») : 14 points les séparent (colonne écarts bruts). Si les participants filles et garçons partageaient les mêmes caractéristiques (hormis le sexe), cet écart serait de 12 points (colonne écarts nets). Les écarts nets sont estimés par un modèle de régression logistique.
+- **Source** : Enquête « SNU, un an après », INJEP 2022
+- **Champ** : participants au séjour SNU en 2021 dont la MIG est terminée ou en cours.
+
 ***, **, * indiquent si les effets sont significatifs respectivement à 1 %, 5 %, ou 10 %. Autres variables prises en compte dans le modèle : problème de santé limitant les activités quotidiennes, informations sur les MIG durant les séjours de cohésion. Tableau complet des résultats en annexe.
 <!-- /tableau -->
-
-Lecture : 43 % des filles se dirigent des MIG en uniforme, contre 57 % des garçons (colonne « taux bruts ») : 14 points les séparent (colonne écarts bruts). Si les participants filles et garçons partageaient les mêmes caractéristiques (hormis le sexe), cet écart serait de 12 points (colonne écarts nets). Les écarts nets sont estimés par un modèle de régression logistique.
-
-Source : Enquête « SNU, un an après », INJEP 2022
-
-Champ : participants au séjour SNU en 2021 dont la MIG est terminée ou en cours.
 
 ###### Le genre semble lui aussi jouer un rôle important sur la réalisation de la MIG et le secteur d’intervention. Les jeunes filles ont en effet été plus nombreuses à poursuivre leur engagement durant la seconde phase. 30 % des garçons qui ont réalisé leur séjour de cohésion en 2021 n'ont pas de projet de MIG un an plus tard, contre 22 % des filles. Parmi les facteurs explicatifs avancés par les volontaires qui ont abandonné leur parcours en cours de route, on relève chez les garçons de la cohorte en particulier un désintérêt pour certains types de mission notamment celles qui s’inscrivent dans le champ de l’enfance et de l’animation.
 
 <!-- p. 69 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 67 -->
 
 ###### Illustration – S., participant de 17 ans, Gironde
 
@@ -1995,7 +1923,6 @@ Champs : participants du SNU dont la mission d’intérêt général est termin�
 
 <!-- p. 70 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 68 ◼ ◼ ◼ -->
 
 - Scolaires : Incompatibilité avec un emploi du temps scolaire décrit comme « chargé » et une priorisation des examens de fin d’année. La moitié des participants sans projet de MIG disent ainsi que le manque de temps les a empêchés de valider la phase 2 du SNU.
 
@@ -2023,7 +1950,6 @@ La recherche d’une MIG a été assez compliquée pour E. qui vit dans une peti
 
 <!-- p. 71 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 69 -->
 
 ###### Illustration – E. participant de 17 ans, Val-de-Marne
 
@@ -2043,7 +1969,6 @@ A. est scolarisé dans un IME et se forme à la menuiserie et au conditionnement
 
 <!-- p. 72 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 70 ◼ ◼ ◼ -->
 
 ## 2.4 Une expérience jugée globalement positive et satisfaisante par les volontaires
 
@@ -2077,7 +2002,6 @@ E. a réalisé sa MIG dans un centre de loisirs où ses missions revêtaient à 
 
 <!-- p. 73 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 71 -->
 
 ###### Illustration – H., participante de 17 ans, Morbihan
 
@@ -2109,7 +2033,6 @@ A. se passionne depuis qu’il est tout petit pour l’armée. Il s’est d’ai
 
 <!-- p. 74 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 72 ◼ ◼ ◼ -->
 
 ### 2.4.2 Un niveau d'encadrement variable, une fonction de tuteur à construire
 
@@ -2165,7 +2088,6 @@ Champ : participants du SNU dont la mission d’intérêt général est terminé
 
 <!-- p. 75 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 73 -->
 
 - Le type de structure : dans le secteur associatif, le manque de ressources humaines s’est parfois fait sentir. Dans un contexte national où les associations éprouvent des difficultés liées au recrutement et à la fidélisation des bénévoles, ces contraintes ne permettent pas toujours aux tuteurs de pleinement investir cette fonction, aux dépens des jeunes volontaires. Malgré cela, les jeunes mentionnent très souvent avoir eu des tuteurs accueillants, et qui se rendent disponibles lorsque cela est nécessaire.
 
@@ -2191,7 +2113,6 @@ Lorsque V. comment à rechercher sa MIG, il souhaite réaliser cette dernière d
 
 <!-- p. 76 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 74 ◼ ◼ ◼ -->
 
 ###### Cette situation est d’ailleurs plus fréquente au sein du secteur associatif et des collectivités locales qu’au sein des corps en uniforme, plus familiers du dispositif.
 
@@ -2203,10 +2124,8 @@ Lorsque M. propose à l’épicerie solidaire de son village de réaliser sa MIG
 
 La MIG de V. s’est révélée décevante de son point de vue, car elle s’est révélée très éloignée de ses attentes initiales. Attiré par le côté « militaire » du SNU, il espérait pouvoir faire sa seconde phase au sein de l’armée, mais il n’a trouvé aucune offre accessible « pourtant j’actualisais souvent le site du SNU ! ». Il a fini par rejoint un club d’athlétisme au sein duquel il a été chargé d’entraînement pour les plus jeunes. Une mission qui s’apparentait davantage à un « petit boulot », « bien loin de ce qu’on avait vu pendant le séjour de cohésion ».
 
-###### En synthèse. L’appréciation de la MIG : principaux facteurs de satisfaction dans les entretiens
-
 <!-- tableau id=p076-t444 pages=76 -->
-En synthèse. L’appréciation de la MIG : principaux facteurs de satisfaction dans les entretiens
+- **Titre** : En synthèse. L’appréciation de la MIG : principaux facteurs de satisfaction dans les entretiens
 
 |  |  |
 | --- | --- |
@@ -2221,7 +2140,6 @@ En synthèse. L’appréciation de la MIG : principaux facteurs de satisfaction 
 
 <!-- p. 77 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 75 -->
 
 ###### Par contre, le fait d'avoir réalisé la MIG en groupe, avec d'autres volontaires SNU, tend à faire augmenter le niveau de satisfaction. De même, la réalisation de MIG en continu mène à des taux de satisfaction plus élevés que les MIG perlées. Les participants qui doivent réaliser des MIG multiples pour valider leur phase 2 ont tendance à être moins satisfaits que ceux qui réalisent une seule mission. Les missions au cours desquelles les participants ont des rôles uniquement actifs sont associées à des niveaux de satisfaction plus faibles.
 
@@ -2229,12 +2147,9 @@ En synthèse. L’appréciation de la MIG : principaux facteurs de satisfaction 
 
 <!-- p. 78 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 76 ◼ ◼ ◼ -->
-
-##### Tableau 4. Les principaux déterminants de la satisfaction vis-à-vis de la MIG
 
 <!-- tableau id=p078-t120 pages=78 -->
-Tableau 4. Les principaux déterminants de la satisfaction vis-à-vis de la MIG
+- **Titre** : Tableau 4. Les principaux déterminants de la satisfaction vis-à-vis de la MIG
 
 |  | Taux brut de « Très satisfait » | Écart brut | Écart net |
 | --- | --- | --- | --- |
@@ -2273,16 +2188,14 @@ Tableau 4. Les principaux déterminants de la satisfaction vis-à-vis de la MIG
 | › Non | 40% | Réf. | Réf. |
 | › Oui | 63% | 23% | 44%*** |
 
+- **Lecture** : 63 % des filles se disent très satisfaites de leur MIG, contre 60 % des garçons (colonne "taux bruts") : 3 points les séparent (colonne écarts bruts). Si les participants filles et garçons partageaient les mêmes caractéristiques (hormis le sexe), cet écart serait réduit à 0 point (colonne écarts nets).
+- **Source** : enquête « SNU, un an après », INJEP 2022.
+
 ***, **, * indiquent si les effets sont significatifs respectivement à 1 %, 5 %, ou 10 %. Autres variables prises en compte dans le modèle : PCS des parents, membre de la famille dans un corps en uniforme, QPV, niveau scolaire. Cf. tableau des résultats complets en annexe.
 <!-- /tableau -->
 
-Lecture : 63 % des filles se disent très satisfaites de leur MIG, contre 60 % des garçons (colonne "taux bruts") : 3 points les séparent (colonne écarts bruts). Si les participants filles et garçons partageaient les mêmes caractéristiques (hormis le sexe), cet écart serait réduit à 0 point (colonne écarts nets).
-
-Source : enquête « SNU, un an après », INJEP 2022.
-
 <!-- p. 79 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 77 -->
 
 Champ : participants du SNU dont la mission d’intérêt général est terminée ou en cours. Chapitre III. Effets du SNU et projections des participants
 
@@ -2362,7 +2275,6 @@ Champ : participants du SNU dont la mission d’intérêt général est terminé
 
 <!-- p. 80 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 78 ◼ ◼ ◼ -->
 
 <!-- tableau id=p080-t108 pages=80 -->
 | Effets sur le comportement individuel, les savoir-être | Principaux éléments partagés dans le cadre de l’étude qualitative |
@@ -2391,7 +2303,6 @@ C. affirme que depuis le SNU elle est devenue « plus organisée ». Le fait d�
 
 <!-- p. 81 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 79 -->
 
 ##### Figure 16. La MIG vous a permis de développer, plus que le stage de troisième
 
@@ -2431,32 +2342,25 @@ Champs : participants du SNU dont la mission d’intérêt général est termin�
 
 ###### 24 % des MIG de type caritatif.
 
-##### Tableau 5. Différents types d'acquisitions selon le type de missions réalisées
-
 <!-- tableau id=p081-t520 pages=81 -->
-Tableau 5. Différents types d'acquisitions selon le type de missions réalisées
+- **Titre** : Tableau 5. Différents types d'acquisitions selon le type de missions réalisées
 
 |  | Type de MIG › Aide et accueil | Type de MIG › Caritatif | Type de MIG › Animation | Type de MIG › Autres corps en uniforme | Type de MIG › Militaire | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- |
 | Part des participants qui ont toujours ou souvent eu l'impression d'apprendre ou de découvrir de nouvelles choses durant la MIG | 80% | 72% | 76% | 95% | 95% | 86% |
 | › Part des participants qui ont toujours ou souvent eu l'impression de faire partie d'une équipe durant la MIG | 79% | 80% | 85% | 89% | 94% | 87% |
 | › Part des participants qui déclarent avoir eu l'impression de gagner en confiance en eux grâce à la MIG (oui, tout à fait) | 29% | 24% | 34% | 37% | 40% | 34% |
+
+- **Lecture** : 80 % des participants aux MIG de type « aide et accueil » ont déclaré avoir toujours ou souvent l'impression d'apprendre ou de découvrir de nouvelles choses durant la MIG.
+- **Source** : enquête « SNU, un an après », INJEP 2022.
+- **Champ** : participants du SNU dont la mission d’intérêt général est terminée ou en cours.
 <!-- /tableau -->
-
-Lecture : 80 % des participants aux MIG de type « aide et accueil » ont déclaré avoir toujours ou souvent l'impression d'apprendre ou de découvrir de nouvelles choses durant la MIG.
-
-Source : enquête « SNU, un an après », INJEP 2022.
-
-Champ : participants du SNU dont la mission d’intérêt général est terminée ou en cours.
 
 <!-- p. 82 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 80 ◼ ◼ ◼ -->
-
-### 3.1.2 Des effets déclarés par les jeunes sur leurs centres d’intérêt et leur ouverture d’esprit
 
 <!-- tableau id=p082-t141 pages=82 -->
-3.1.2 Des effets déclarés par les jeunes sur leurs centres d’intérêt et leur ouverture d’esprit
+- **Titre** : 3.1.2 Des effets déclarés par les jeunes sur leurs centres d’intérêt et leur ouverture d’esprit
 
 | Effets sur les centres d’intérêt | Principaux éléments partagés dans le cadre de l’étude |
 | --- | --- |
@@ -2481,7 +2385,6 @@ Y. affirme que le séjour de cohésion puis la MIG lui ont permis de s’ouvrir 
 
 <!-- p. 83 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 81 -->
 
 ### 3.1.3 Peu d’effets ressentis par les jeunes volontaires sur leur scolarité, mais l’espoir que leur expérience SNU sera valorisée sur Parcoursup
 
@@ -2517,7 +2420,6 @@ V. se dit très déçu de sa MIG, car il n'a pas eu le sentiment de « s'engager
 
 <!-- p. 84 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 82 ◼ ◼ ◼ -->
 
 ###### Illustration – S., participante de 18 ans, Seine-Saint-Denis
 
@@ -2535,7 +2437,6 @@ Champ : participants du SNU dont la mission d’intérêt général est terminé
 
 <!-- p. 85 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 83 -->
 
 ## 3.2 Après le séjour de cohésion et la MIG : projections des volontaires dans leur parcours d’engagement et leur trajectoire d’études
 
@@ -2583,14 +2484,11 @@ Champ : participants dont la mission est en cours ou terminée.
 
 <!-- p. 86 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 84 ◼ ◼ ◼ -->
 
 ###### contre 18 % du type « animation » 16 ) ou de la gendarmerie, ou le service militaire volontaire. Les participants aux MIG du care déclarent pour leur part vouloir plutôt réaliser la phase 3 dans les secteurs de la santé, de la solidarité, de la culture, des loisirs ou de l’éducation via le service civique ou le bénévolat associatif (tableau 6).
 
-##### Tableau 6. Souhait de réalisation de la phase 3 selon le type de MIG (plusieurs réponses possibles)
-
 <!-- tableau id=p086-t200 pages=86 -->
-Tableau 6. Souhait de réalisation de la phase 3 selon le type de MIG (plusieurs réponses possibles)
+- **Titre** : Tableau 6. Souhait de réalisation de la phase 3 selon le type de MIG (plusieurs réponses possibles)
 
 |  | Type de MIG › Aide et accueil | Type de MIG › Caritatif | Type de MIG › Animation | Type de MIG › Autres corps en uniforme | Type de MIG › Militaire |
 | --- | --- | --- | --- | --- | --- |
@@ -2604,13 +2502,11 @@ Tableau 6. Souhait de réalisation de la phase 3 selon le type de MIG (plusieurs
 | ›› Dans la réserve de la gendarmerie | 16% | 21% | 10% | 51% | 22% |
 | ›› Par du bénévolat associatif | 25% | 33% | 33% | 6% | 9% |
 | › Par le service militaire volontaire | 16% | 20% | 15% | 14% | 26% |
+
+- **Lecture** : 31 % des participants aux MIG de type « aide et accueil » déclarent vouloir réaliser leur phase 3 dans le domaine de la santé. Plusieurs réponses étaient possibles, le total dépense donc 100 %.
+- **Source** : enquête « SNU, un an après », INJEP 2022
+- **Champ** : participants dont la mission est en cours ou terminée.
 <!-- /tableau -->
-
-Lecture : 31 % des participants aux MIG de type « aide et accueil » déclarent vouloir réaliser leur phase 3 dans le domaine de la santé. Plusieurs réponses étaient possibles, le total dépense donc 100 %.
-
-Source : enquête « SNU, un an après », INJEP 2022
-
-Champ : participants dont la mission est en cours ou terminée.
 
 ### 3.2.2 Un timide effet d’ouverture vers d’autres formes d’engagement
 
@@ -2628,7 +2524,6 @@ Meilleure appréhension de l’engagement Initiation aux différents formats que
 
 <!-- p. 87 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 85 -->
 
 ###### Illustration – L., participante de 17 ans, Val-d'Oise)
 
@@ -2654,7 +2549,6 @@ C. a réalisé sa MIG dans le club de handball au sein duquel elle est investie 
 
 <!-- p. 88 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 86 ◼ ◼ ◼ -->
 
 ###### La poursuite de l’engagement peut également se concrétiser au sein des corps en uniforme à travers une préparation militaire, l’inscription dans la réserve ou encore dans les jeunes sapeurs-pompiers qui sont des projets énoncés par quelques volontaires, ayant pour ambition à terme de rejoindre l’armée, la police, la gendarmerie ou les pompiers.
 
@@ -2666,10 +2560,8 @@ C. a réalisé sa MIG dans le club de handball au sein duquel elle est investie 
 
 W. a décidé de devenir réserviste à l’issue de sa MIG au centre SMA (Service Militaire Adapté). Il n’avait pourtant pas du tout envisagé ce projet au moment de son inscription un an plus tôt « je m’étais inscrit pour faire des activités sportives et bouger. Mais après la MIG j’ai eu envie d’aller un peu plus loin. En plus on était mélangé avec d’autres jeunes qui ne faisaient pas le SNU donc ça me disait bien de continuer avec eux. Ça me plaît, j’ai un projet, un cadre ».
 
-### 3.3.3 Le SNU comme une étape de l’orientation professionnelle pour les jeunes qui se dirigent vers les corps en uniforme
-
 <!-- tableau id=p088-t494 pages=88 -->
-3.3.3 Le SNU comme une étape de l’orientation professionnelle pour les jeunes qui se dirigent vers les corps en uniforme
+- **Titre** : 3.3.3 Le SNU comme une étape de l’orientation professionnelle pour les jeunes qui se dirigent vers les corps en uniforme
 
 | Effets sur les projets professionnels | Principaux éléments partagés dans le cadre de l’étude |
 | --- | --- |
@@ -2688,7 +2580,6 @@ W. a décidé de devenir réserviste à l’issue de sa MIG au centre SMA (Servi
 
 <!-- p. 89 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 87 -->
 
 ###### Illustration – L., participante de 18 ans, Haute-Garonne
 
@@ -2710,7 +2601,6 @@ M. envisageait depuis plusieurs années de devenir pilote, dans le civil. L'arm�
 
 <!-- p. 90 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 88 ◼ ◼ ◼ -->
 
 ##### Figure 19. Part des participants qui déclarent que le SNU a confirmé ou créé une orientation professionnelle selon le type de MIG
 
@@ -2748,12 +2638,9 @@ Champ : participants dont la mission est en cours ou terminée.
 
 <!-- p. 91 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 89 -->
-
-##### Tableau 7. Orientation professionnelle selon le type de MIG réalisée (plusieurs réponses possibles)
 
 <!-- tableau id=p091-t128 pages=91 -->
-Tableau 7. Orientation professionnelle selon le type de MIG réalisée (plusieurs réponses possibles)
+- **Titre** : Tableau 7. Orientation professionnelle selon le type de MIG réalisée (plusieurs réponses possibles)
 
 |  | Type de MIG › Aide et accueil | Type de MIG › Caritatif | Type de MIG › Animation | Type de MIG › Autres corps en uniforme | Type de MIG › Militaire |
 | --- | --- | --- | --- | --- | --- |
@@ -2763,13 +2650,11 @@ Tableau 7. Orientation professionnelle selon le type de MIG réalisée (plusieur
 | › Part des participants qui s’orientent vers les métiers du sport | 7% | 6% | 16% | 9% | 13% |
 | ›› Part des participants qui s’orientent vers les métiers de l’enseignement | 6% | 6% | 12% | 3% | 5% |
 | › Part des participants qui ne sait pas dans quel secteur travailler | 8% | 11% | 8% | 4% | 5% |
+
+- **Lecture** : 19 % des participants aux MIG de type « aide et accueil » déclarent avoir acquis des informations sur leur futur métier au cours de la MIG. Plusieurs réponses étaient possibles, le total dépense donc 100 %.
+- **Source** : enquête « SNU, un an après », INJEP 2022
+- **Champ** : participants dont la mission est en cours ou terminée.
 <!-- /tableau -->
-
-Lecture : 19 % des participants aux MIG de type « aide et accueil » déclarent avoir acquis des informations sur leur futur métier au cours de la MIG. Plusieurs réponses étaient possibles, le total dépense donc 100 %.
-
-Source : enquête « SNU, un an après », INJEP 2022
-
-Champ : participants dont la mission est en cours ou terminée.
 
 ###### À l’instar de ce qui a pu être observé sur le service civique17, la MIG pourrait alors apparaitre comme une expérience tremplin dans l’orientation professionnelle des jeunes au sens large, en particulier pour celles et ceux qui se destinent aux métiers de l’animation ou des corps en uniforme.
 
@@ -2781,7 +2666,6 @@ Champ : participants dont la mission est en cours ou terminée.
 
 <!-- p. 93 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 91 -->
 
 # CONCLUSION
 
@@ -2801,7 +2685,6 @@ Champ : participants dont la mission est en cours ou terminée.
 
 <!-- p. 94 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 92 ◼ ◼ ◼ -->
 
 ###### Les structures locales énoncent toutefois quelques craintes sur leur capacité d’accueil et d’encadrement à plus long terme et sur l’effet de concurrence qui pourrait s’instituer entre les différents dispositifs d’engagement destinés aux jeunes (ou les initiatives portées en parallèle par l’éducation populaire, l’éducation nationale et les autres partenaires).
 
@@ -2809,14 +2692,11 @@ Champ : participants dont la mission est en cours ou terminée.
 
 <!-- p. 95 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 93 -->
 
 # Annexes
 
-### Principaux déterminants de la non-réalisation de la MIG
-
 <!-- tableau id=p095-t178 pages=95 -->
-Principaux déterminants de la non-réalisation de la MIG
+- **Titre** : Principaux déterminants de la non-réalisation de la MIG
 
 |  | Taux brut de « Pas de projet de MIG » | Écart brut à la modalité de référence | Écart net à la modalité de référence |
 | --- | --- | --- | --- |
@@ -2861,21 +2741,17 @@ Principaux déterminants de la non-réalisation de la MIG
 | › Non | 29 | Réf. | Réf. -5*** |
 | › Oui | 25 | -4 |  |
 
+- **Lecture** : 22 % des filles déclarent ne pas avoir de projet de MIG, contre 30 % des garçons (colonne « taux bruts ») : 8 points les séparent (colonne écarts bruts). Si les participants filles et garçons partageaient les mêmes caractéristiques (hormis le sexe), cet écart serait de 6 points (colonne écarts nets). Les écarts nets sont estimés par un modèle de régression logistique.
+- **Champ** : participants au séjour SNU en 2021.
+
 ***, **, * indiquent si les effets sont significatifs respectivement à 1 %, 5 %, ou 10 %.
 <!-- /tableau -->
 
-Lecture : 22 % des filles déclarent ne pas avoir de projet de MIG, contre 30 % des garçons (colonne « taux bruts ») : 8 points les séparent (colonne écarts bruts). Si les participants filles et garçons partageaient les mêmes caractéristiques (hormis le sexe), cet écart serait de 6 points (colonne écarts nets). Les écarts nets sont estimés par un modèle de régression logistique.
-
-Champ : participants au séjour SNU en 2021.
-
 <!-- p. 96 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 94 ◼ ◼ ◼ -->
-
-### Les principaux déterminants de la réalisation d’une MIG en uniforme
 
 <!-- tableau id=p096-t141 pages=96 -->
-Les principaux déterminants de la réalisation d’une MIG en uniforme
+- **Titre** : Les principaux déterminants de la réalisation d’une MIG en uniforme
 
 | Caractéristique | % MIG en Écart brut MIG Écart net MIG uniforme brut en uniforme en uniforme |
 | --- | --- |
@@ -2891,21 +2767,17 @@ Les principaux déterminants de la réalisation d’une MIG en uniforme
 | › Corps en uniforme dans la famille Non Oui | 46 Réf. Réf. 51 +5 +5*** |
 | › Information sur la MIG pendant le séjour Non Oui | 48 Réf. Réf. 49 +1 0 |
 
+- **Lecture** : 43 % des filles se dirigent des MIG en uniforme, contre 57 % des garçons (colonne « taux bruts ») : 14 points les séparent (colonne écarts bruts). Si les participants filles et garçons partageaient les mêmes caractéristiques (hormis le sexe), cet écart serait de 12 points (colonne écarts nets). Les écarts nets sont estimés par un modèle de régression logistique.
+- **Champ** : participants au séjour SNU en 2021 dont la MIG est terminée ou en cours.
+
 ***, **, * indiquent si les effets sont significatifs respectivement à 1 %, 5 %, ou 10 %.
 <!-- /tableau -->
 
-Lecture : 43 % des filles se dirigent des MIG en uniforme, contre 57 % des garçons (colonne « taux bruts ») : 14 points les séparent (colonne écarts bruts). Si les participants filles et garçons partageaient les mêmes caractéristiques (hormis le sexe), cet écart serait de 12 points (colonne écarts nets). Les écarts nets sont estimés par un modèle de régression logistique.
-
-Champ : participants au séjour SNU en 2021 dont la MIG est terminée ou en cours.
-
 <!-- p. 97 -->
 <!-- entete-page: LE SNU UN AN APRÈS : ENQUÊTES AUPRÈS DES PARTICIPANTS DE 2021 -->
-<!-- pied-page: ◼ ◼ ◼ 95 -->
-
-### Les principaux déterminants de la satisfaction en ce qui concerne la MIG
 
 <!-- tableau id=p097-t150 pages=97 -->
-Les principaux déterminants de la satisfaction en ce qui concerne la MIG
+- **Titre** : Les principaux déterminants de la satisfaction en ce qui concerne la MIG
 
 | Taux brut de « Très satisfait » | Écart brut | Écart net |
 | --- | --- | --- |
@@ -2950,7 +2822,6 @@ Les principaux déterminants de la satisfaction en ce qui concerne la MIG
 
 <!-- p. 98 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS/RAPPORT D’ÉTUDE -->
-<!-- pied-page: 96 ◼ ◼ ◼ -->
 
 <!-- tableau id=p098-t105 pages=98 -->
 |  | Taux brut de « Très satisfait » | Écart brut | Écart net |
@@ -2971,18 +2842,15 @@ Les principaux déterminants de la satisfaction en ce qui concerne la MIG
 | › Non | 40% | Réf. | Réf. |
 | › Oui | 63% | \+23% | \+44%*** |
 
+- **Lecture** : 63 % des filles se disent très satisfaites de leur MIG, contre 60 % des garçons (colonne "taux bruts") : 3 points les séparent (colonne écarts bruts). Si les participants filles et garçons partageaient les mêmes caractéristiques (hormis le sexe), cet écart serait réduit à 0 points (colonne écarts nets).
+- **Source** : enquête « SNU, un an après », INJEP 2022.
+- **Champ** : participants du SNU dont la mission d’intérêt général est terminée ou en cours.
+
 ***, **, * indiquent si les effets sont significatifs respectivement à 1 %, 5 %, ou 10 %. Autres variables prises en compte dans le modèle : PCS des parents, membre de la famille dans un corps en uniforme, QPV, niveau scolaire.
 <!-- /tableau -->
 
-Lecture : 63 % des filles se disent très satisfaites de leur MIG, contre 60 % des garçons (colonne "taux bruts") : 3 points les séparent (colonne écarts bruts). Si les participants filles et garçons partageaient les mêmes caractéristiques (hormis le sexe), cet écart serait réduit à 0 points (colonne écarts nets).
-
-Source : enquête « SNU, un an après », INJEP 2022.
-
-Champ : participants du SNU dont la mission d’intérêt général est terminée ou en cours.
-
 <!-- p. 99 -->
 <!-- entete-page: INJEP NOTES & RAPPORTS RAPPORT D’ÉTUDE -->
-<!-- pied-page: 95 avenue de France • 75650 Paris cedex 13 01 70 98 94 00 www.injep.fr -->
 
 Février 2023 INJEPR-2023/01
 

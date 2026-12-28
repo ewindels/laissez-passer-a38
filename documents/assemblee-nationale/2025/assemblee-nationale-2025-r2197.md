@@ -127,7 +127,7 @@ Article 1er
 (article 140 de la loi ° 2018-1021 du 23 novembre 2018 portant évolution du logement, de
 
 <!-- tableau id=p009-t184 pages=9 -->
-l'aménagement et du numérique) Pérennisation et amélioration du dispositif d’encadrement des loyers
+- **Titre** : l'aménagement et du numérique) Pérennisation et amélioration du dispositif d’encadrement des loyers
 
 |  |
 | --- |
@@ -472,7 +472,7 @@ S’il répond à une attente d’une partie de la population (jeunes actifs, é
 LES RÉGIMES JURIDIQUES EXISTANTS POUVANT ÊTRE RAPPROCHÉS DE L’ACTIVITÉ DE
 
 <!-- tableau id=p024-t386 pages=24 -->
-COLIVING
+- **Titre** : COLIVING
 
 |  | Colocation | Résidences-services | Résidences universitaires | Logements foyers | Location meublée dans un établissement recevant du public |
 | --- | --- | --- | --- | --- | --- |
@@ -490,9 +490,9 @@ COLIVING
 | Régime juridique | Article 8-1 de la loi de 1989 | Articles L.613-13 du code de la construction et de l’habitation | Articles L.631-12 du code de la construction et de l’habitation | Articles L. 633-1 et suivants du code de la construction et de l’habitation | Articles L. 631-1 et suivants du code de la construction et de l’habitation |
 | › Application de la loi de 1989 | Oui | Oui hors quelques aménagements (mentions des services dans le bail) | Oui hors quelques aménagements : durée de bail, charges, impossibilité de sous-louer, règles spécifiques de congé et de loyer pour les résidences conventionnées | Non sauf les règles de décence (articles 6 et 20-1 de la loi de 1989) | Oui avec exclusion des articles 3-2, 3,3, 18 , 24-1, 25-4 et 25-11 |
 | ›› Encadrement du niveau des loyers | Oui | Oui sauf en présence de trois prestations para hôtelières parmi les quatre suivantes : petit déjeuner, nettoyage, fourniture de linge, réception | Non pour les résidences conventionnées gérées par des organismes HLM ou des SEM. Incertitude juridique pour les autres résidences universitaires conventionnées et les résidences non conventionnées | Oui | Oui sauf en présence de trois prestations para hôtelières parmi les quatre suivantes : petit déjeuner, nettoyage, fourniture de linge, réception |
-<!-- /tableau -->
 
-Source : Anil et Commission des affaires économiques
+- **Source** : Anil et Commission des affaires économiques
+<!-- /tableau -->
 
 Même si, lorsque l’occupation du logement répond à la définition de la résidence principale de l’article 2 de la loi de 1989 (entendue comme le logement occupé au moins huit mois par an), le bail qui s’impose est celui dont les prescriptions relèvent de cette même loi, l’activité de coliving réussit à échapper à l’encadrement des loyers de différentes manières :
 
@@ -542,7 +542,7 @@ Article 2 Lutte contre les congés abusifs
 (Articles 15 et 25-8 de la loi n° 89-462 du 6 juillet 1989 tendant à améliorer les rapports
 
 <!-- tableau id=p028-t297 pages=28 -->
-locatifs et portant modification de la loi n° 86-1290 du 23 décembre 1986)
+- **Titre** : locatifs et portant modification de la loi n° 86-1290 du 23 décembre 1986)
 
 |  |
 | --- |
@@ -652,7 +652,7 @@ Cette nouvelle disposition permettra de responsabiliser les propriétaires peu s
 <!-- entete-page: — 33 — -->
 
 <!-- tableau id=p033-t099 pages=33 -->
-Article 3 Gage financier
+- **Titre** : Article 3 Gage financier
 
 |  |
 | --- |

@@ -100,7 +100,7 @@ Au total les crédits exécutés en 2019 ont cru de 1,5% par rapport à l’exé
 <!-- p. 6 -->
 
 <!-- tableau id=p006-t145 pages=6 -->
-6 COUR DES COMPTES
+- **Titre** : 6 COUR DES COMPTES
 
 |  |
 | --- |
@@ -152,10 +152,8 @@ La mission interministérielle Enseignement scolaire (MIES) est composée de six
 
 Le tableau ci-dessous offre une vue synthétique des moyens alloués à la mission interministérielle Enseignement scolaire.
 
-###### Tableau n° 1 : Plafonds de crédits et d’emplois adoptés en LFI 2019
-
 <!-- tableau id=p009-t499 pages=9 -->
-Tableau n° 1 : Plafonds de crédits et d’emplois adoptés en LFI 2019
+- **Titre** : Tableau n° 1 : Plafonds de crédits et d’emplois adoptés en LFI 2019
 
 | en M€ | Crédits (CP) | % des CP | Dont titre 2 | % du titre 2 | T2/Total des crédits | Effectifs (en ETPT) | % du total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -167,9 +165,9 @@ Tableau n° 1 : Plafonds de crédits et d’emplois adoptés en LFI 2019
 | s/total ministère de l'éducation nationale | 71 292,96 | 98,0% | 66 677,20 | 98,6% | 93,5% | 1 024 061 | 98,5% |
 | 143-Enseignement technique agricole | 1 466,84 | 2,0% | 972,13 | 1,4% | 66,3% | 15 361 | 1,5% |
 | Total mission | 72 759,79 |  | 67 649,34 |  | 93,0% | 1 039 422 |  |
-<!-- /tableau -->
 
-Source : LFI 2019
+- **Source** : LFI 2019
+<!-- /tableau -->
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
@@ -191,10 +189,8 @@ Les six programmes de la mission financent essentiellement des dépenses de rém
 
 Le décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique établit la liste des documents de programmation et de suivi budgétaire qui doivent être adressés par les ministères au CBCM. Le calendrier de transmission de ces documents est fixé par l’arrêté du 26 décembre 2013 modifié relatif au cadre de la gestion budgétaire du ministère de l’éducation nationale et du ministère de l’enseignement supérieur, de la recherche et de l’innovation. En 2019, on relève la transmission tardive du premier compte rendu de gestion (délai dépassé de près d’un mois).
 
-###### Tableau n° 2 : Transmission des documents de programmation et de suivi au CBCM du ministère de l’éducation nationale
-
 <!-- tableau id=p011-t430 pages=11 -->
-Tableau n° 2 : Transmission des documents de programmation et de suivi au CBCM du ministère de l’éducation nationale
+- **Titre** : Tableau n° 2 : Transmission des documents de programmation et de suivi au CBCM du ministère de l’éducation nationale
 
 |  | Date limite de transmission au CBCM | Date d'envoi par le ministère |
 | --- | --- | --- |
@@ -203,9 +199,9 @@ Tableau n° 2 : Transmission des documents de programmation et de suivi au CBCM 
 | › Document prévisionnel de gestion des emplois et des crédits de personnels (DPGECP) | 15/02/2019 | 04/03/2019 |
 | › Compte rendu de gestion | 15/05/2019 | 12/06/2019 |
 | › | 15/09/2019 | 20/09/2019 |
-<!-- /tableau -->
 
-Source : documents transmis par le CBCM
+- **Source** : documents transmis par le CBCM
+<!-- /tableau -->
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
@@ -264,10 +260,8 @@ Après une croissance significative en 2017 (+ 102 %) et en 2018 (+ 84 %), les A
 
 ##### 1.2.1 La réserve de précaution
 
-###### Tableau n° 3 : Mise en réserve de crédits pour 2019 (en M€)
-
 <!-- tableau id=p015-t363 pages=15 -->
-Tableau n° 3 : Mise en réserve de crédits pour 2019 (en M€)
+- **Titre** : Tableau n° 3 : Mise en réserve de crédits pour 2019 (en M€)
 
 | AE Titre 2 Autres titres Réserve en Réserve en Annulations Annulations Réserve fin de gestion Réserve fin de gestion Programme Crédits Surgels (b) Dégels ( c ) de crédits Crédits Surgels (b) Dégels ( c ) de crédits initiale (a) ( e ) = (a) + (b) initiale (a) ( e ) = (a) + (b) gelés (d) gelés (d) - ( c ) - (d) - ( c ) - (d) |
 | --- |
@@ -287,9 +281,9 @@ Tableau n° 3 : Mise en réserve de crédits pour 2019 (en M€)
 | Enseignement n°143 technique 972,13 4,9 - 1,2 3,7 - 494,70 6,6 - 6,6 - agricole |
 | Total mission 67 649,34 338,2 - 334,6 3,7 - 5 110,46 94,6 73,0 25,8 141,8 - |
 | Source : MENJ et MAA |
-<!-- /tableau -->
 
-Sources : Réponses du MENJ et du MAA
+- **Source** : Réponses du MENJ et du MAA
+<!-- /tableau -->
 
 ###### 1.2.1.1 La réserve de précaution sur les programmes relevant du ministère de l’éducation nationale
 
@@ -417,10 +411,8 @@ Le détail des décrets de transfert et de virement figure en annexe 3.
 
 ##### 1.2.3 Globalisation et fongibilité asymétrique
 
-###### Tableau n° 4 : Mouvements de fongibilité asymétrique
-
 <!-- tableau id=p021-t211 pages=21 -->
-Tableau n° 4 : Mouvements de fongibilité asymétrique
+- **Titre** : Tableau n° 4 : Mouvements de fongibilité asymétrique
 
 | Programme | + | Montant en € | Motif |
 | --- | --- | --- | --- |
@@ -441,7 +433,7 @@ Tableau n° 4 : Mouvements de fongibilité asymétrique
 | + |  | 20 677 064 |  |
 | Total mission |  | 32 938 048 |  |
 
-Source : MENJ et MAA
+- **Source** : MENJ et MAA
 <!-- /tableau -->
 
 Au regard du montant total des crédits de la mission Enseignement scolaire, les mouvements de fongibilité asymétrique (32,9 M€) sont peu significatifs. Ces mouvements constituent des mesures de fongibilité technique : elles correspondent à des dépenses budgétées en titre 2 et exécutées sur d’autres titres.
@@ -464,10 +456,8 @@ L’utilisation systématique d’une mesure de fongibilité asymétrique pour g
 
 ##### 1.3.1 La dépense totale
 
-###### Tableau n° 5 : Exécution budgétaire en AE/CP
-
 <!-- tableau id=p023-t272 pages=23 -->
-Tableau n° 5 : Exécution budgétaire en AE/CP
+- **Titre** : Tableau n° 5 : Exécution budgétaire en AE/CP
 
 |  | Programmes | Autorisations d'engagement (AE) en M€ › LFI | Autorisations d'engagement (AE) en M€ › Crédits disponibles (a) | Autorisations d'engagement (AE) en M€ › Crédits consommés (b) |
 | --- | --- | --- | --- | --- |
@@ -505,10 +495,8 @@ Au cours de la gestion 2019, les AE ont été abondés de 292 M€ (soit une hau
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-###### Tableau n° 6 : Évolution des dépenses en AE/CP
-
 <!-- tableau id=p024-t192 pages=24 -->
-Tableau n° 6 : Évolution des dépenses en AE/CP
+- **Titre** : Tableau n° 6 : Évolution des dépenses en AE/CP
 
 | Programmes | + | Autorisations d'engagement (AE) en M€ › LFI 2018 | Autorisations d'engagement (AE) en M€ › LFI 2019 | Autorisations d'engagement (AE) en M€ › Evolution | Autorisations d'engagement (AE) en M€ › Exécution 2018 | Autorisations d'engagement (AE) en M€ › Exécution 2019 | Autorisations d'engagement (AE) en M€ › Evolution |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -531,7 +519,7 @@ Tableau n° 6 : Évolution des dépenses en AE/CP
 | › 143 | Enseignement agricole | 1 448,35 | 1 466,84 | 1,3% | 1 429,68 | 1 432,65 | 0,2% |
 | Total mission |  | 71 558,29 | 72 759,79 | 1,7% | 71 661,10 | 72 715,64 | 1,5% |
 
-Sources : LFI, RAP 2018, Infocentre Chorus (mis à jour au 24/01/2020)
+- **Source** : LFI, RAP 2018, Infocentre Chorus (mis à jour au 24/01/2020)
 <!-- /tableau -->
 
 En 2019 et à périmètre constant, les crédits de paiement de la mission ont progressé de 1,7 % par rapport à ceux votés en LFI 2018. Cette augmentation est inférieure à celle observée en 2018 (2,2 %) et à la progression annuelle moyenne constatée lors de la mandature 2012-2017 (2,4 %), période caractérisée par l’objectif de création de 54 000 emplois pour le MENJ et 1 000 emplois pour le MAA.
@@ -554,10 +542,8 @@ Le plafond d’emplois de la mission Enseignement scolaire pour 2019 adopté en 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-###### Tableau n° 7 : Plafond d’emplois 2019 par programme, en ETPT
-
 <!-- tableau id=p026-t192 pages=26 -->
-Tableau n° 7 : Plafond d’emplois 2019 par programme, en ETPT
+- **Titre** : Tableau n° 7 : Plafond d’emplois 2019 par programme, en ETPT
 
 |  | 140 - 1er degré public | 141 - 2nd degré public | 230 - Vie de l'élève | 139 - Ens privé 1er & 2nd degrés | 214 - Soutien | S/total ministère de l'éducation nationale | 143 - Ens.tech. agricole | Total mission |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -572,7 +558,7 @@ Tableau n° 7 : Plafond d’emplois 2019 par programme, en ETPT
 | Ecart hors corrections techniques | 2 458 | -2 728 | 8 | -182 | -150 | -594 | 6 | -588 |
 | Evolution plafond LFI 2018 et plafond LFI 2019 hors corrections techniques | 0,73% | -0,59% | 0,01% | -0,14% | -0,54% | -0,06% | 0,04% | -0,06% |
 
-Source : PAP 2019, LFR 2018
+- **Source** : PAP 2019, LFR 2018
 <!-- /tableau -->
 
 Les corrections techniques représentent un nombre d’ETPT (6 400) supérieur à cette augmentation (5 812 ETPT). Elles correspondent à une mesure de périmètre correspondant à l’engagement pris devant le CNH (Conseil national du handicap) de basculer les AESH créés par transformation de contrats aidés sous plafond d’emplois en Titre 2.
@@ -590,10 +576,8 @@ Sources : LFI, RAP, MENJ / MAA pour 2019
 
 En 2019, l’exécution est de nouveau marquée par une sous-réalisation du plafond d’emplois adopté en LFI, à hauteur de 11 542 ETPT, en diminution par rapport à 2018 (13 867 ETPT)17. Celui-ci a été consommé à hauteur de 98,89 % de la prévision en LFI. Cette sous-consommation résulte essentiellement de la gestion du MENJ, en particulier sur le programme 141 qui concentre 44,5 % des ETPT non consommés.
 
-###### Tableau n° 8 : Consommation du plafond d’emplois 2018 et 2019
-
 <!-- tableau id=p027-t525 pages=27 -->
-Tableau n° 8 : Consommation du plafond d’emplois 2018 et 2019
+- **Titre** : Tableau n° 8 : Consommation du plafond d’emplois 2018 et 2019
 
 | Programmes | 2018 › LFI + LFR + mouvements en gestion | 2018 › Réalisation | 2019 › LFI | 2019 › Mouvements en gestion | 2019 › Total | 2019 › Réalisation | 2019 › Ecart à la LFI | 2019 › Tx de consommation | Evolution 2018-2019 › Prévisions | Evolution 2018-2019 › Réalisation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -606,7 +590,7 @@ Tableau n° 8 : Consommation du plafond d’emplois 2018 et 2019
 | 143 - ens.tech.agricole | 15 355 | 15 414 | 15 361 | 8 | 15 369 | 15 382 | 21 | 100,08% | 0,09% | -0,21% |
 | Total MIES | 1 033 645 | 1 019 850 | 1 039 422 | 47 | 1 039 469 | 1 027 880 | -11 542 | 98,89% | 0,56% | 0,79% |
 
-Source : RAP 2018, réponses des ministères
+- **Source** : RAP 2018, réponses des ministères
 <!-- /tableau -->
 
 [^17]: 17 16 814 ETPT en 2017 et 12 702 ETPT en 2016.
@@ -654,7 +638,7 @@ Les efforts enregistrés sur les enseignants non-titulaires sont le résultat d�
 ###### Tableau n° 9 : Schémas d’emplois pour la MIES, exécution 2019, en ETP
 
 <!-- tableau id=p030-t220 pages=30 -->
-Schéma d'emplois de la mission toute catégories de personnels (en ETP) Les enseignants (en ETP) Les enseignants stagiaires (en ETP) Personnels non enseignants (en ETP)
+- **Titre** : Schéma d'emplois de la mission toute catégories de personnels (en ETP) Les enseignants (en ETP) Les enseignants stagiaires (en ETP) Personnels non enseignants (en ETP)
 
 | Entrées prévues | Sorties prévues | dont départs en retraite | Schéma d'emplois prévu |
 | --- | --- | --- | --- |
@@ -748,10 +732,8 @@ Sur l’ensemble du T2, la consommation des crédits a été de 67,639 Md€ pou
 
 Après prise en compte de l’ensemble des mouvements intervenus en cours d’année, y compris les crédits nouveaux de la LFR 2019, le niveau d’exécution des crédits de T2 est très proche de 100% (99,84 %).
 
-###### Tableau n° 10 : Prévision LFI et consommation des crédits T2, CAS et hors CAS Pensions (en M€)
-
 <!-- tableau id=p031-t370 pages=31 -->
-Tableau n° 10 : Prévision LFI et consommation des crédits T2, CAS et hors CAS Pensions (en M€)
+- **Titre** : Tableau n° 10 : Prévision LFI et consommation des crédits T2, CAS et hors CAS Pensions (en M€)
 
 |  | P 140 | P 141 | P 230 | P 139 | P 214 | S / to ta l m inis tè re de l'é duc a tio n na tio na le | P 143 | To tal m is s io n |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -767,9 +749,9 @@ Tableau n° 10 : Prévision LFI et consommation des crédits T2, CAS et hors CAS
 | Taux d'exécution T2 | 99,92% | 99,91% | 99,13% | 99,92% | 98,83% | 9 9,8 6 % | 98,39% | 9 9 ,8 4% |
 | Taux d'exécution CA S | 99,83% | 99,82% | 96,24% | 93,91% | 93,62% | 9 9,5 7 % | 96,31% | 9 9 ,5 4% |
 | Taux d'exécution T2 ho rs CAS | 99,96% | 99,96% | 99,89% | 99,96% | 100,93% | 9 9,9 8 % | 99,07% | 9 9 ,9 7% |
-<!-- /tableau -->
 
-Sources : Cour des comptes, d’après MENJ et MAA
+- **Source** : Cour des comptes, d’après MENJ et MAA
+<!-- /tableau -->
 
 Entre les exercices 2018 et 2019, la masse salariale a progressé de 1,66 % (1,11 Md€), contre 2,1 % (1,36 Md€) en 2018 et +4,3 % (+2,67 Md€) en 2017. Cette évolution confirme le ralentissement relevé en 2018.
 
@@ -778,26 +760,22 @@ Entre les exercices 2018 et 2019, la masse salariale a progressé de 1,66 % (1,1
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-###### Tableau n° 11 : Évolution des crédits T2 de la mission entre 2017 et 2019
-
 <!-- tableau id=p032-t187 pages=32 -->
-Tableau n° 11 : Évolution des crédits T2 de la mission entre 2017 et 2019
+- **Titre** : Tableau n° 11 : Évolution des crédits T2 de la mission entre 2017 et 2019
 
 | En Md€ | 2017 | 2018 | Evol. en Mds € | Evol. en % | 2019 | Evol. en Mds € | Evol. en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | T2 | 65,17 | 66,53 | 1,36 | 2,1% | 67,64 | 1,11 | 1,7% |
 | dont hors CAS pensions | 45,36 | 46,54 | 1,18 | 2,6% | 47,28 | 0,74 | 1,6% |
 | dont CAS pensions | 19,81 | 19,99 | 0,18 | 0,9% | 20,36 | 0,37 | 1,9% |
-<!-- /tableau -->
 
-Sources : NEB 2018, MENJ et MAA
+- **Source** : NEB 2018, MENJ et MAA
+<!-- /tableau -->
 
 L’évolution de la masse salariale demeure supérieure à celle des emplois consommés, qui n’ont progressé que de 0,79 %. Ce différentiel est plus ou moins marqué selon les programmes : les programmes 140,141 et 143 voient la masse salariale progresser à un rythme plus soutenu que celui des emplois.
 
-###### Tableau n° 12 : Évolution des emplois et de la masse salariale entre 2018 et 2019
-
 <!-- tableau id=p032-t364 pages=32 -->
-Tableau n° 12 : Évolution des emplois et de la masse salariale entre 2018 et 2019
+- **Titre** : Tableau n° 12 : Évolution des emplois et de la masse salariale entre 2018 et 2019
 
 |  | Emplois en ETPT › 2018 | Emplois en ETPT › 2019 | Emplois en ETPT › Evol. en ETPT | Emplois en ETPT › Evol. en % | Masse salariale (crédits T2 hors CAS pensions) › 2018 | Masse salariale (crédits T2 hors CAS pensions) › 2019 | Masse salariale (crédits T2 hors CAS pensions) › Evol. en M€ | Masse salariale (crédits T2 hors CAS pensions) › Evol. en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -810,15 +788,13 @@ Tableau n° 12 : Évolution des emplois et de la masse salariale entre 2018 et 2
 | 143 - ens.tech.agricole | 15 414 | 15 382 | -32 | -0,21% | 696,1 | 700,3 | 4,2 | 0,6% |
 | Total MIES | 1 019 850 | 1 027 880 | 8 030 | 0,79% | 46 540,9 | 47 278,4 | 737,5 | 1,6% |
 
-Sources : RAP et NEB 2018, MENJ et MAA
+- **Source** : RAP et NEB 2018, MENJ et MAA
 <!-- /tableau -->
 
 Comme entre 2012 et 2018, la masse salariale de la mission a progressé plus vite que le nombre d’emplois en 2019. Ce différentiel illustre une augmentation du niveau de rémunération de l’emploi moyen.
 
-###### Tableau n° 13 : Les différentes composantes de l’évolution de la masse salariale au MENJ (en M€)
-
 <!-- tableau id=p032-t533 pages=32 -->
-Tableau n° 13 : Les différentes composantes de l’évolution de la masse salariale au MENJ (en M€)
+- **Titre** : Tableau n° 13 : Les différentes composantes de l’évolution de la masse salariale au MENJ (en M€)
 
 |  |  |
 | --- | --- |
@@ -830,9 +806,9 @@ Tableau n° 13 : Les différentes composantes de l’évolution de la masse sala
 | GVT positif (mesures individuelles) | 720,1 |
 | Mesures diverses | 279,2 |
 | Exécution 2019 | 46 988,4 |
-<!-- /tableau -->
 
-Sources : Cour des comptes, d’après MENJ et MAA
+- **Source** : Cour des comptes, d’après MENJ et MAA
+<!-- /tableau -->
 
 Le glissement vieillesse technicité (GVT) est l’une des composantes essentielles de l’effet valeur qui est observé ci-dessus sur la masse salariale et qui s’ajoute à l’effet volume, résultant de l’évolution du volume d’emplois à rémunérer et des heures supplémentaires. En 2019, le GVT solde est évalué à 310,3 M€, supérieur de 39,3 M€ à la LFI. Cet écart tient à une progression du GVT positif (+39,1 M€) et du GVT négatif (+0,2 M€).
 
@@ -887,19 +863,17 @@ En 2019, les dépenses d’intervention se sont élevées à 4 279,6 M€, dont 
 <!-- p. 35 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 35 -->
 
-###### Tableau n° 14 : Dépenses d’intervention par catégorie
-
 <!-- tableau id=p035-t177 pages=35 -->
-Tableau n° 14 : Dépenses d’intervention par catégorie
+- **Titre** : Tableau n° 14 : Dépenses d’intervention par catégorie
 
 | En M€ | LFI 2018 | Exéc. 2018 | LFI 2018 format 2019 | Exéc. 2018 format 2019 | LFI 2019 | Exéc. 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses de guichet | 2 312,0 | 2 321,5 | 2 312,0 | 2 321,5 | 2 259,2 | 2 196,5 |
 | Dépenses discrétionnaires | 1 896,4 | 1 970,3 | 1 896,4 | 1 970,3 | 2 043,8 | 2 083,1 |
 | Total des dépenses d'intervention | 4 208,4 | 4 291,8 | 4 208,4 | 4 291,8 | 4 303,0 | 4 279,6 |
-<!-- /tableau -->
 
-Sources : réponses des ministères
+- **Source** : réponses des ministères
+<!-- /tableau -->
 
 Les dépenses dites « de guichet » sont des aides et prestations versées automatiquement dès lors que les bénéficiaires répondent aux conditions d’éligibilité définies par la réglementation. Pour le MENJ, elles se sont élevées en 2019 à 1,71 Md€, en deçà de l’autorisation donnée en LFI, à 1,78 Md€. Par rapport à l’exécution 2018, elles sont en baisse de 124,1 M€ soit – 6,8 %.  Cette baisse s’explique par la nette diminution des dépenses du fonds de soutien au développement des activités périscolaires (- 142,3 M€, soit – 78 %) compte tenu de la possibilité offerte par le décret n° 2017-1108 du 27 juin 2017 d’adopter une organisation de la semaine scolaire sur quatre jours. Par ailleurs, les subventions versées au titre de la rémunération des contrats aidés reculent de 6,2 M€ par rapport à 2018 (- 2,7 %) en raison de la transformation des contrats aidés en emplois d’AESH (l’exécution est inférieure de 76,5 M€ à l’inscription en LFI). Les bourses sur critères sociaux connaissent, en revanche, une progression de 15,4 M€ (+ 2,1 %), ainsi que le forfait d’externat (+ 8,4 M€, soit + 1,3 %).
 
@@ -912,19 +886,17 @@ Les dépenses discrétionnaires du MENJ se sont élevées à 2,08 Md€ en 2019,
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
 
-###### Tableau n° 15 : Répartition des effectifs et de la masse salariale des assistants d’éducation et des AESH hors T2
-
 <!-- tableau id=p036-t245 pages=36 -->
-Tableau n° 15 : Répartition des effectifs et de la masse salariale des assistants d’éducation et des AESH hors T2
+- **Titre** : Tableau n° 15 : Répartition des effectifs et de la masse salariale des assistants d’éducation et des AESH hors T2
 
 |  | Exécution 2018 › ETPT | Exécution 2018 › Crédits (en M€) | LFI 2019 › ETPT | LFI 2019 › Crédits (en M€) | Exécution 2019 › ETPT | Exécution 2019 › Crédits (en M€) |
 | --- | --- | --- | --- | --- | --- | --- |
 | AED Action 01 | 48 570 | 1 390,9 | 49 625 | 1 341,9 | 49 300 | 1 356,2 |
 | AESH Action 03 | 6 129 | 185,6 | 13 367 | 362,4 | 15 704 | 403,3 |
 | Total | 54 699 | 1 576,5 | 62 992 | 1 704,3 | 65 004 | 1 759,5 |
-<!-- /tableau -->
 
-Source : réponse du ministère
+- **Source** : réponse du ministère
+<!-- /tableau -->
 
 ###### L’inclusion scolaire des élèves en situation de handicap
 
@@ -947,18 +919,16 @@ Le programme 214 - Soutien de la politique de l’éducation nationale est le se
 
 Les crédits exécutés en 2019 s’élèvent à 127,1 M€ en AE et 104,9 M€ en CP. Les principaux postes de dépenses d’investissement concernent les constructions scolaires outre-mer (48,4 M€ en AE et 39,1 M€ en CP), les grands projets informatiques et les systèmes d’information (37,4 M€ en AE et 43,1 M€ en CP) et l’immobilier administratif (35 M€ en AE et 17,4 M€ en CP).
 
-###### Tableau n° 16 : Dépenses d’investissement
-
 <!-- tableau id=p037-t576 pages=37 -->
-Tableau n° 16 : Dépenses d’investissement
+- **Titre** : Tableau n° 16 : Dépenses d’investissement
 
 | En M€ | LFI 2018 | Exéc. 2018 | LFI 2018 format 2019 | Exéc. 2018 format 2019 | LFI 2019 | Exéc. 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
 | AE | 129,61 | 94,65 | 129,61 | 94,60 | 109,04 | 127,08 |
 | CP | 98,30 | 85,05 | 98,30 | 85,00 | 78,31 | 104,90 |
-<!-- /tableau -->
 
-Source : réponse du MENJ
+- **Source** : réponse du MENJ
+<!-- /tableau -->
 
 Les écarts observés entre la LFI et les montants constatés en exécution résultent principalement de la budgétisation en titre 3 (fonctionnement) et de l’exécution en titre 5 (investissement) de dépenses informatiques (notamment au titre des infrastructures et du développement des grands projets informatiques, voir supra), ainsi que des ajustements dans les calendriers opérationnels de certains projets immobiliers administratifs et de construction scolaire outre-mer.
 
@@ -999,7 +969,7 @@ CP hors CAS (en Md€)
 2014*
 
 <!-- tableau id=p039-t226 pages=39 -->
-2015 2016 2017 2018 2019 2020
+- **Titre** : 2015 2016 2017 2018 2019 2020
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -1040,7 +1010,7 @@ Exécution 51,65 52,33
 Ecart / exécution 0,16 0,24
 
 <!-- tableau id=p039-t340 pages=39 -->
-*hors Programme d'investissements d'avenir
+- **Titre** : *hors Programme d'investissements d'avenir
 
 |  |
 | --- |
@@ -1068,10 +1038,8 @@ Les autres crédits, ceux notamment consacrés aux crédits pédagogiques, à la
 <!-- p. 41 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 41 -->
 
-###### Tableau n° 18 : Répartition des crédits, emplois et dépense de personnel par action
-
 <!-- tableau id=p041-t189 pages=41 -->
-Tableau n° 18 : Répartition des crédits, emplois et dépense de personnel par action
+- **Titre** : Tableau n° 18 : Répartition des crédits, emplois et dépense de personnel par action
 
 |  | Crédits totaux › LFI | Crédits totaux › Consommés | Personnel › LFI (emplois) | Personnel › Crédits consommés |
 | --- | --- | --- | --- | --- |
@@ -1096,10 +1064,8 @@ Au titre de l’exercice, les AE ont été abondées de 25,6 M€ et les CP de 2
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
-###### Tableau n° 19 : Exécution budgétaire en AE/CP du programme 140
-
 <!-- tableau id=p042-t177 pages=42 -->
-Tableau n° 19 : Exécution budgétaire en AE/CP du programme 140
+- **Titre** : Tableau n° 19 : Exécution budgétaire en AE/CP du programme 140
 
 |  | Autorisations d’engagement (AE) en M€ › LFI | Autorisations d’engagement (AE) en M€ › Crédits disponibles | Autorisations d’engagement (AE) en M€ › Crédits consommés |
 | --- | --- | --- | --- |
@@ -1120,9 +1086,9 @@ Tableau n° 19 : Exécution budgétaire en AE/CP du programme 140
 | CP 2016 | 20 193,3 | 20 447,1 | 20 443,4 |
 | CP 2015 | 19 829,3 | 19 892,6 | 19 874,9 |
 | Évolution | 13,7 % | 13,4 % | 13,5 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après MENJ.
+- **Source** : Cour des comptes d’après MENJ.
+<!-- /tableau -->
 
 Avec 20,3 M€, les dépenses d’intervention représentent moins de 0,1 % des dépenses du programme 140 (0,09 %). En cinq ans, elles ont progressé de 65 %. Près de la moitié de ces crédits correspond à des dépenses réalisées au titre des transferts aux collectivités territoriales et concernent essentiellement les subventions allouées aux communes au titre du droit d’accueil des élèves des écoles maternelles et élémentaires pendant le temps scolaire31 (9,6 M€). La compensation financière versée aux communes ayant organisé cet accueil est gagée par les crédits correspondant aux retenues opérées au titre du service non fait sur le salaire des enseignants grévistes. Des mesures de fongibilité asymétrique sont effectuées localement en cours de gestion, ce qui explique l'absence de prévision en LFI.
 
@@ -1133,10 +1099,8 @@ Hors droit d’accueil, les dépenses d’intervention s’élèvent à 10,77 M�
 <!-- p. 43 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 43 -->
 
-###### Tableau n° 20 : Présentation des crédits par titre
-
 <!-- tableau id=p043-t216 pages=43 -->
-Tableau n° 20 : Présentation des crédits par titre
+- **Titre** : Tableau n° 20 : Présentation des crédits par titre
 
 |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1152,9 +1116,9 @@ Tableau n° 20 : Présentation des crédits par titre
 |  | CP | 19 835,0 | 27,5 | 0,023 | 12,3 | 19 874,9 |
 | 2019/2015 | AE | 13,4 % | 7,2 % | ns | 63,7 % | 13,4 % |
 |  | CP | 13,4 % | 9,1 % | ns | 65 % | 13,5 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après MENJ.
+- **Source** : Cour des comptes d’après MENJ.
+<!-- /tableau -->
 
 Les dépenses de fonctionnement (30 M€) ne représentent que 0,13 % des crédits consommés du programme 140 et se caractérisent par une augmentation de leur volume (9,1 %) depuis 2015. Elles couvrent essentiellement les frais de déplacement (11,7 M€ LFI), les dépenses afférentes à l’organisation de la formation des personnels du premier degré, y compris les frais de déplacement (17,9 M€ LFI) et une partie des crédits pédagogiques.
 
@@ -1173,10 +1137,8 @@ Le montant des crédits du titre 2 ouvert par la loi de finances initiale pour 2
 
 Le plafond d’emplois du programme 140 pour 2019 adopté en loi de finances initiale est de 340 993 ETPT, en progression de 1 089 ETPT (+ 0,3 %) par rapport au plafond autorisé en 2018. Ce plafond a progressé de 3,9 % au cours des cinq derniers exercices (+ 12 819 ETPT) en raison principalement de l’achèvement du dédoublement des classes en éducation prioritaire engagé à la rentrée 2017, qui a concerné à la rentrée scolaire 2019 l’intégralité des CE1 en REP et le solde des CE1 en REP.
 
-###### Tableau n° 21 : Répartition du plafond d’emplois par action
-
 <!-- tableau id=p044-t324 pages=44 -->
-Tableau n° 21 : Répartition du plafond d’emplois par action
+- **Titre** : Tableau n° 21 : Répartition du plafond d’emplois par action
 
 |  |  | 01 – Enseignement préélémentaire | 02 - Enseignement élémentaire | 03 – Besoins éducatifs particuliers | 04 – Formation des personnels enseignants | 05 – Remplacement | 06 – Pilotage et encadrement pédagogique | 07 – Personnels en situation diverses | Total ETPT | Transferts de gestion |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1196,9 +1158,9 @@ Tableau n° 21 : Répartition du plafond d’emplois par action
 | 2015 |  |  |  |  |  |  |  |  |  |  |
 | › | Réalisation ETPT | 81 826 | 163 566 | 22 060 | 12 784 | 25 597 | 17 485 | 1 479 | 324 797 | 17 |
 | › 2019/2015 |  | - 934 | 7 758 | 1 893 | 1 461 | 3 583 | 1 149 | 82 | 15 092 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après MENJ.
+- **Source** : Cour des comptes d’après MENJ.
+<!-- /tableau -->
 
 L’exécution est caractérisée par une sous-réalisation du plafond d’emplois, à hauteur de 1 104 ETPT, laquelle s’explique principalement par des entrées moins importantes que prévues.
 
@@ -1207,10 +1169,8 @@ L’exécution est caractérisée par une sous-réalisation du plafond d’emplo
 
 Un mouvement de recul du nombre de personnels travaillant à temps partiel (- 7 049 en cinq ans) a accompagné le retour progressif à la semaine de quatre jours dans le premier degré.
 
-###### Tableau n° 22 : Évolution des personnels à temps partiel
-
 <!-- tableau id=p045-t229 pages=45 -->
-Tableau n° 22 : Évolution des personnels à temps partiel
+- **Titre** : Tableau n° 22 : Évolution des personnels à temps partiel
 
 |  | Toutes quotités de service › Effectifs enseignants du 1er degré* | Toutes quotités de service › Part des personnels à TP | Toutes quotités de service › Total des effectifs à TP | Quotité 50% et assimilés (entre 50 % et 64,99 %) | Quotité 75% et assimilés | Quotité 80% et assimilés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1221,7 +1181,7 @@ Tableau n° 22 : Évolution des personnels à temps partiel
 | 2015/2016 | 348 661 | 11,6 % | 40 325 | 13 137 | 18 779 | 8 409 |
 | Evolution | 4 604 | - 19 % | - 7 049 | - 4 251 | - 2 927 | 129 |
 
-* titulaires, stagiaires - en personnes physiques - toutes fonctions Source : MENJ/DGRH B1-2 (Annuaire AGAPE (octobre ou novembre de chaque année scolaire). Précision : les totaux légèrement supérieurs à la somme des deux types de temps.
+- **Note** : * titulaires, stagiaires - en personnes physiques - toutes fonctions Source : MENJ/DGRH B1-2 (Annuaire AGAPE (octobre ou novembre de chaque année scolaire). Précision : les totaux légèrement supérieurs à la somme des deux types de temps.
 <!-- /tableau -->
 
 ##### 2.2.2 Le schéma d’emplois
@@ -1237,10 +1197,8 @@ Regroupés au sein d’un même corps, les psychologues des premier et second de
 
 La Cour recommande de réviser la maquette budgétaire de la MIES afin de disposer d’une vue d’ensemble des moyens alloués à la santé scolaire en transférant la charge budgétaire des psychologues de l’éducation nationale, inscrite aux programmes 140 et 141, vers le programme 230, Vie de l’élève (cf. 3.5).
 
-###### Tableau n° 23 : Évolution des emplois et dépenses de personnel
-
 <!-- tableau id=p046-t291 pages=46 -->
-Tableau n° 23 : Évolution des emplois et dépenses de personnel
+- **Titre** : Tableau n° 23 : Évolution des emplois et dépenses de personnel
 
 |  |  | Enseignants du 1er degré | Enseignants du 2nd degré | Enseignants stagiaires | Personnels ASEE* | Personnels d’encadrement | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1263,7 +1221,7 @@ Tableau n° 23 : Évolution des emplois et dépenses de personnel
 |  | (ETPT) |  |  |  |  |  |  |
 |  | Dépenses |  |  |  |  |  | \+ 2 343,9 M€ |
 
-* Personnels d’accompagnement et de suivi des élèves et étudiants. ** Ces données sont provisoires et seront affinées lors de l’élaboration du RAP 2019. Source : Cour des comptes d’après MENJ.
+- **Note** : * Personnels d’accompagnement et de suivi des élèves et étudiants. ** Ces données sont provisoires et seront affinées lors de l’élaboration du RAP 2019. Source : Cour des comptes d’après MENJ.
 <!-- /tableau -->
 
 Les crédits de titre 2 ouverts en LFI 2019 se sont élevés à 22 501,3 M€ (CAS pension compris), en progression de 505,5 M€ par rapport à la LFI 2018 (+ 2,3 %). Les crédits consommés se sont élevés à 22 499 M€ en 2019, en progression de 2,5 % par rapport à l’exécution 2018 (+ 542 M€), soit une exécution se situant en-deçà de l’autorisation accordée en LFI, à hauteur de 2 M€ et confirmant l’amélioration de la qualité des prévisions budgétaires des crédits de titre 2 du programme engagée en 2018 (38,8 M€), après plusieurs exercices ayant fait l’objet d’une sous-budgétisation33.
@@ -1279,10 +1237,8 @@ Les crédits de paiement exécutés du programme 140 ont augmenté de + 13,5 % p
 
 (+ 7,4 %). Alors que le programme 140 représentait 29,93 % des crédits de la mission en 2015, il en représente désormais 31,01 %.
 
-###### Tableau n° 24 : Évolution des crédits de paiement exécutés depuis 2015 (en M€)
-
 <!-- tableau id=p047-t228 pages=47 -->
-Tableau n° 24 : Évolution des crédits de paiement exécutés depuis 2015 (en M€)
+- **Titre** : Tableau n° 24 : Évolution des crédits de paiement exécutés depuis 2015 (en M€)
 
 | Programme | 2015 | 2016 | 2017 | 2018 | 2019 | 2015-2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1293,27 +1249,25 @@ Tableau n° 24 : Évolution des crédits de paiement exécutés depuis 2015 (en 
 | P214 | 2 273 | 2 288 | 2 278 | 2 331 | 2 264 | -0,4% |
 | P230 | 4 811 | 4 906 | 5 168 | 5 418 | 5 639 | 17,2% |
 | Total général | 66 395 | 67 729 | 70 329 | 71 661 | 72 716 | 9,5% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après extractions Chorus
+- **Source** : Cour des comptes, d’après extractions Chorus
+<!-- /tableau -->
 
 Cette dynamique budgétaire se retrouve également dans la politique d’emploi du ministère au travers la mise en œuvre de mesures concrètes. Les dépenses de personnel ont progressé de 13,7 % par rapport à 2015, soit une augmentation supérieure de 3,1 points à celle de l’ensemble de la mission et de 6,3 points supérieurs à celle constatée dans l’enseignement secondaire (+7,4 %).
 
 Alors que les effectifs d’élèves diminuent, le taux P/E correspondant au nombre de postes enseignants pour 100 élèves ne cesse de progresser depuis 2012. Ce taux permet de quantifier l’ensemble des moyens accordés à la scolarisation des élèves, c’est-à-dire les personnels en charge d’une classe mais également sur des postes de remplacement, les décharges de direction d’école, les RASED et les personnels référents de l’ASH, ...
 
-###### Tableau n° 25 : Évolution du nombre de postes d’enseignants (en ETP) pour 100 élèves (P/E)
-
 <!-- tableau id=p047-t533 pages=47 -->
-Tableau n° 25 : Évolution du nombre de postes d’enseignants (en ETP) pour 100 élèves (P/E)
+- **Titre** : Tableau n° 25 : Évolution du nombre de postes d’enseignants (en ETP) pour 100 élèves (P/E)
 
 |  | RS 2016 | RS 2017 | RS 2018 | RS 2019 | RS 2020 (Prév) | RS 2021 (Prév) | RS 2022 (Prév) | RS 20223 (Prév) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | élèves 1er degré | 5 872 805 | 5 842 708 | 5 807 765 | 5 764 881 | 5 722 361 | 5 660 395 | 5 600 207 | NC |
 | Évolution élèves/an | - 12 465 | - 30 097 | - 34 943 | - 42 884 | - 42 520 | - 61 966 | - 60 188 |  |
 | P/E | 5,36 | 5,46 | 5,56 | 5,64 | 5,69 | NC | NC | NC |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après MENJ. Périmètre : FM+5DROM, public NC : non calculé ou non communiqué
+- **Source** : Cour des comptes d’après MENJ. Périmètre : FM+5DROM, public NC : non calculé ou non communiqué
+<!-- /tableau -->
 
 ###### 2.2.3.1 Le dédoublement des classes en REP et REP + facilité par la baisse démographique et le recul des temps partiels
 
@@ -1350,19 +1304,17 @@ La seconde mesure consiste en un plafonnement de la taille des classes à 24 él
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
 
-###### Tableau n° 26 : Évolution du taux d’encadrement à l’école primaire
-
 <!-- tableau id=p050-t177 pages=50 -->
-Tableau n° 26 : Évolution du taux d’encadrement à l’école primaire
+- **Titre** : Tableau n° 26 : Évolution du taux d’encadrement à l’école primaire
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- |
 | E/C en REP+ | 22,68 | 22,49 | 20,84 | 19,19 | so |
 | E/C en REP | 22,91 | 22,73 | 22,60 | 20,47 | so |
 | E :C hors REP+/REP | 24,14 | 24,06 | 23,91 | 23,86 | so |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après MENJ.
+- **Source** : Cour des comptes d’après MENJ.
+<!-- /tableau -->
 
 ###### 2.2.3.3 Les principales autres dépenses
 
@@ -1372,18 +1324,16 @@ Les crédits dédiés à l’école inclusive ont augmenté de 234 M€ entre 20
 
 Ces crédits correspondent au financement de l’adaptation de l’offre éducative du premier degré au bénéfice des élèves en situation de handicap, aux élèves malades, aux élèves à haut potentiel, aux élèves connaissant de grandes difficultés d’apprentissage ou d’adaptation ou des situations familiales ou sociales difficiles, à ceux nouvellement arrivés en France, aux enfants du voyage et aux mineurs en milieu carcéral. Ils contribuent à l’individualisation des parcours en fonction des besoins de chaque élève.
 
-###### Tableau n° 27 : Évolution des crédits consacrés aux besoins éducatifs particuliers
-
 <!-- tableau id=p050-t533 pages=50 -->
-Tableau n° 27 : Évolution des crédits consacrés aux besoins éducatifs particuliers
+- **Titre** : Tableau n° 27 : Évolution des crédits consacrés aux besoins éducatifs particuliers
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 | Evolution |
 | --- | --- | --- | --- | --- | --- | --- |
 | Total action 03 | 1 444,7 | 1 486,7 | 1 575,7 | 1 628,6 | 1 678,8 | \+ 16,1 % |
 | dont titre 2 | 1 441,5 | 1 483,3 | 1 572,2 | 1 624,9 | 1 674,7 | \+ 16,1% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après MENJ.
+- **Source** : Cour des comptes d’après MENJ.
+<!-- /tableau -->
 
 La loi du 26 juillet 2019 pour une école de la confiance a défini la notion de service public de l’école inclusive autour de sept axes :
 
@@ -1417,19 +1367,17 @@ Les crédits destinés à la formation initiale et continue des enseignants du p
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
 
-###### Tableau n° 28 : Évolution des crédits consacrés à la formation des personnels enseignants
-
 <!-- tableau id=p052-t189 pages=52 -->
-Tableau n° 28 : Évolution des crédits consacrés à la formation des personnels enseignants
+- **Titre** : Tableau n° 28 : Évolution des crédits consacrés à la formation des personnels enseignants
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 | Évolution |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI | 684 125,9 | 803 060,0 | 784 326,4 | 852 510,2 | 864 907,0 | \+ 26,4 % |
 | Crédits consommés | 596 184,7 | 726 830,87 | 777 087,3 | 782 131,6 | 694 553,7 | \+ 16,5 % |
 | dont titre 2 | 585 468,6 | 716 048,50 | 765 868,8 | 769 473,7 | 681 297,5 | \+ 16,4% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après MENJ.
+- **Source** : Cour des comptes d’après MENJ.
+<!-- /tableau -->
 
 Les crédits de cette action recouvrent les dépenses afférentes :
 
@@ -1446,10 +1394,8 @@ L’offre de formation est organisée principalement autour de trois dispositifs
 <!-- p. 53 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 53 -->
 
-###### Tableau n° 29 : Les personnes en formation continue en 2016- 2017 et 2017-2018
-
 <!-- tableau id=p053-t189 pages=53 -->
-Tableau n° 29 : Les personnes en formation continue en 2016- 2017 et 2017-2018
+- **Titre** : Tableau n° 29 : Les personnes en formation continue en 2016- 2017 et 2017-2018
 
 |  | Personnes inscrites à au moins un module de formation › 2016-2017 | Personnes inscrites à au moins un module de formation › 2017-2018 | Personnes présentes à au moins un module de formation › 2016-2017 | Personnes présentes à au moins un module de formation › 2017-2018 |
 | --- | --- | --- | --- | --- |
@@ -1457,9 +1403,9 @@ Tableau n° 29 : Les personnes en formation continue en 2016- 2017 et 2017-2018
 | Dont Directeur d'école | 40 833 | 43 073 | 36 928 | 38 999 |
 | Enseignant en classe maternelle | 55 457 | 62 129 | 47 076 | 51 190 |
 | Enseignant en classe élémentaire | 108 462 | 118 808 | 92 861 | 100 451 |
-<!-- /tableau -->
 
-Source : RERS 2018 et RERS 2019.
+- **Source** : RERS 2018 et RERS 2019.
+<!-- /tableau -->
 
 La cible fixée par le schéma directeur de la formation continue précité de 100% des personnels devant avoir bénéficié d'actions de formation dans tout ou partie de domaines prédéterminés, sur la période 2019-2022 ne paraît pas hors d’atteinte au regard des taux de participation actuels mais aussi des 18 heures de formation figurant dans les obligations de service annuelles des enseignants du premier degré.
 
@@ -1467,17 +1413,15 @@ La cible fixée par le schéma directeur de la formation continue précité de 1
 
 L’action 5 « Remplacement » vise à financer les effectifs de remplaçants des enseignants du premier degré, mobilisés dans les cas de congés de longue maladie ou de longue durée, de congés de courte durée, de congés de maternité ou d’adoption et des stages de formation annuels ou de formation continue. Ses crédits connaissent une hausse de 2,8 %, puisqu’ils passent de 1 757,7 M€ en 2018 à 1 807,2 M€ en 2019 selon un rythme qui fléchit néanmoins : + 3,6 % en 2018, + 8,4 % en 2017, + 5,2 % en 2016 et s’inscrit dans un retour progressif à la semaine de quatre jours.
 
-###### Tableau n° 30 : Les crédits consacrés au remplacement
-
 <!-- tableau id=p053-t566 pages=53 -->
-Tableau n° 30 : Les crédits consacrés au remplacement
+- **Titre** : Tableau n° 30 : Les crédits consacrés au remplacement
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 | Evolution |
 | --- | --- | --- | --- | --- | --- | --- |
 | Crédits consommés | 1 487,1 | 1 565,0 | 1 696,4 | 1 757,7 | 1 807,2 | \+ 21,5 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après MENJ.
+- **Source** : Cour des comptes d’après MENJ.
+<!-- /tableau -->
 
 ###### Les décharges des directeurs d’école
 
@@ -1488,17 +1432,15 @@ La situation des directeurs d’école est étroitement liée à l’organisatio
 
 Tels que présentés dans les documents budgétaires, les crédits correspondant à cette dépense spécifique aux directeurs d’école ne sont pas isolés au sein des crédits de l’action n° 06 ce qui permet pas de distinguer les dépenses spécifiques dédiées à la rémunération des directeurs d’école au sein des crédits consacrés au pilotage (action 06 du programme 140).
 
-###### Tableau n° 31 : Les crédits consacrés au pilotage
-
 <!-- tableau id=p054-t366 pages=54 -->
-Tableau n° 31 : Les crédits consacrés au pilotage
+- **Titre** : Tableau n° 31 : Les crédits consacrés au pilotage
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 | Évolution |
 | --- | --- | --- | --- | --- | --- | --- |
 | Crédits consommés | 1 114,2 | 1 146,6 | 1 201,7 | 1 208,3 | 1 248,3 | \+ 3,3 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après MENJ.
+- **Source** : Cour des comptes d’après MENJ.
+<!-- /tableau -->
 
 L’évolution des responsabilités des directeurs d’école au cours des dernières années s’est accompagnée d’une évolution de leur régime de décharges de service afin de leur permettre de dégager du temps pour l'exercice de leurs missions de direction avec un abaissement progressif des seuils du déclenchement des décharges entre 2014 et 2016. Pour l'année scolaire 2018-2019, 66 % des directeurs d'école bénéficiaient de décharges de service (29 604 sur 44 902 écoles publiques). Les 34 % restant exercent dans les 15 000 écoles publiques abritant une à trois classes, au sein desquelles le dispositif de décharges ne s’applique pas.
 
@@ -1507,10 +1449,8 @@ L’évolution des responsabilités des directeurs d’école au cours des derni
 <!-- p. 55 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 55 -->
 
-###### Tableau n° 32 : Décharges des directeurs d’école
-
 <!-- tableau id=p055-t177 pages=55 -->
-Tableau n° 32 : Décharges des directeurs d’école
+- **Titre** : Tableau n° 32 : Décharges des directeurs d’école
 
 |  |  | 2014-2015 | 2015-2016 | 2016-2017 | 2017-2018 | 2018-2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1519,9 +1459,9 @@ Tableau n° 32 : Décharges des directeurs d’école
 | ›› | Tiers de décharge |  | 5 % | 14 % | 14 % | 14 % |
 | ›› | Demi-décharges | 15 % | 15 % | 16 % | 16 % | 16 % |
 | ›› | Décharges complètes | 5 % | 6 % | 6 % | 7 % | 8 % |
-<!-- /tableau -->
 
-Source : MENJ - DGESCO. Champ : enseignement public. France métropolitaine DROM.
+- **Source** : MENJ - DGESCO. Champ : enseignement public. France métropolitaine DROM.
+<!-- /tableau -->
 
 La diminution des emplois aidés à compter de la rentrée 2017 n’a pas été totalement compensée par le travail de réorganisation du support administratif des écoles, engagé par les services déconcentrés du ministère.
 
@@ -1529,10 +1469,8 @@ Des décharges de rentrée et de fin d'année scolaire ont été accordées aux 
 
 L'accroissement des responsabilités des directeurs d'école s'est également traduit par la revalorisation de leur régime indemnitaire : la part complémentaire de l'indemnité de sujétions spéciales (ISS) des directeurs d'école a été revalorisée. Le régime indemnitaire global d'un directeur d'école est composé de l'ISS, d'une bonification indiciaire et d'une nouvelle bonification indiciaire. Il44 varie en fonction de la taille de l'école : il est compris entre 2 601 €, pour une école à classe unique et 5 430 €, pour une école de dix classes et plus. L’ensemble des moyens alloués aux directeurs d’école en 2019 ont représenté plus de 60 % des crédits de l’action 06.
 
-###### Tableau n° 33 : Répartition des crédits consommés en 2019 de l’action 06
-
 <!-- tableau id=p055-t532 pages=55 -->
-Tableau n° 33 : Répartition des crédits consommés en 2019 de l’action 06
+- **Titre** : Tableau n° 33 : Répartition des crédits consommés en 2019 de l’action 06
 
 | Titre | 0140-06-01 Personnels | 0140-06-02 Personnels de direction | 0140-06-03 Personnels d'inspection | 0140-06-04 Personnels enseignants affectés à l'encadrement pédagogique | Total action 6 |
 | --- | --- | --- | --- | --- | --- |
@@ -1540,9 +1478,9 @@ Tableau n° 33 : Répartition des crédits consommés en 2019 de l’action 06
 | Titre 3 |  | 57 331 | 2 407 168 | 4 512 428 | 6 976 928 |
 | Titre 6 |  |  |  | 17 909 | 17 909 |
 | Total | 3 947 382 | 754 362 725 | 152 588 242 | 337 392 915 | 1 248 291 264 |
-<!-- /tableau -->
 
-Source : CHORUS
+- **Source** : CHORUS
+<!-- /tableau -->
 
 [^44]: 44 Total brut des indemnités annuelles.
 
@@ -1564,10 +1502,8 @@ Avec deux objectifs et cinq indicateurs, la présentation du dispositif de perfo
 <!-- p. 57 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 57 -->
 
-###### Tableau n° 34 : Objectifs et indicateurs du PAP 2019
-
 <!-- tableau id=p057-t187 pages=57 -->
-Tableau n° 34 : Objectifs et indicateurs du PAP 2019
+- **Titre** : Tableau n° 34 : Objectifs et indicateurs du PAP 2019
 
 |  | INDICATEURS programme 140 PAP 2019 |
 | --- | --- |
@@ -1578,14 +1514,12 @@ Tableau n° 34 : Objectifs et indicateurs du PAP 2019
 | OBJECTIF 2 |  |
 | › Promouvoir un aménagement équilibré du territoire éducatif en optimisant les moyens alloués | INDICATEUR 2.1 Nombre d’académies bénéficiant d'une dotation globale équilibrée parmi les 30 académies |
 | › | INDICATEUR 2.2 Écarts de taux d’encadrement à l'école primaire entre éducation prioritaire (EP) et hors EP et proportion d'enseignants avec 5 ans et plus d'ancienneté en EP |
+
+- **Source** : PAP 2019, programme 140.
 <!-- /tableau -->
 
-Source : PAP 2019, programme 140.
-
-###### Tableau n° 35 : Objectifs et indicateurs du PAP 2010
-
 <!-- tableau id=p057-t354 pages=57 -->
-Tableau n° 35 : Objectifs et indicateurs du PAP 2010
+- **Titre** : Tableau n° 35 : Objectifs et indicateurs du PAP 2010
 
 |  | INDICATEURS programme 140 PAP 2010 |
 | --- | --- |
@@ -1613,9 +1547,9 @@ Tableau n° 35 : Objectifs et indicateurs du PAP 2010
 | › Promouvoir un aménagement équilibré du territoire éducatif en optimisant les moyens alloués | INDICATEUR 4.1 : Nombre d’académies bénéficiant d’une dotation globale équilibrée |
 | ›› | INDICATEUR 4.2 : Part du potentiel enseignant en responsabilité d’une classe |
 | › | INDICATEUR 4.3 : Proportion d’écoles de une à trois classes |
-<!-- /tableau -->
 
-Source : PAP 2010, programme 140.
+- **Source** : PAP 2010, programme 140.
+<!-- /tableau -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
@@ -1688,10 +1622,8 @@ Le montant des dépenses fiscales pour 2019 est estimé à 173 M€ pour les dé
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
 
-###### Tableau n° 36 : Dépenses fiscales depuis 2017
-
 <!-- tableau id=p064-t177 pages=64 -->
-Tableau n° 36 : Dépenses fiscales depuis 2017
+- **Titre** : Tableau n° 36 : Dépenses fiscales depuis 2017
 
 | en M€ › N° dispositif | en M€ › Programme 141 | Dépenses fiscales contribuant au programme de manière principale › Réalisation 2017 | Dépenses fiscales contribuant au programme de manière principale › Réalisation 2018 | Dépenses fiscales contribuant au programme de manière principale › Réalisation 2019 | Dépenses fiscales contribuant au programme de manière subsidiaire › Réalisation 2017 | Dépenses fiscales contribuant au programme de manière subsidiaire › Réalisation 2018 | Dépenses fiscales contribuant au programme de manière subsidiaire › Prévision 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1700,9 +1632,9 @@ Tableau n° 36 : Dépenses fiscales depuis 2017
 |  | Programme 230 |  |  |  |  |  |  |
 | › 110215 | Réduction d’impôt pour frais de scolarité dans l’enseignement secondaire (1) | 170 | 173 | 173 |  |  |  |
 | 730207 | Taux de 10 % pour les recettes provenant de la fourniture des repas par les cantines d'entreprises ou d'administrations, et taux de 5,5 % pour la fourniture de repas par des prestataires dans les établissements publics ou privés d'enseignement du 1er et 2nd degré ainsi que pour les repas livrés par des fournisseurs extérieurs aux cantines scolaires et universitaires |  |  |  | 938 | 909 | 937 |
-<!-- /tableau -->
 
-Source : réponses du MENJ. Exécutions 2017, 2018 et prévision 2019 figurant dans le tome 2 de l’annexe « Voies et Moyens » aux PLF 2019 et 2020. Les données d’exécution 2019 ne peuvent être fournies à ce stade. (1) La réduction d'impôt pour frais de scolarité dans l'enseignement secondaire est également rattachée au programme 143 à titre subsidiaire. Le montant rattaché à chaque programme n'est pas connu.
+- **Source** : réponses du MENJ. Exécutions 2017, 2018 et prévision 2019 figurant dans le tome 2 de l’annexe « Voies et Moyens » aux PLF 2019 et 2020. Les données d’exécution 2019 ne peuvent être fournies à ce stade. (1) La réduction d'impôt pour frais de scolarité dans l'enseignement secondaire est également rattachée au programme 143 à titre subsidiaire. Le montant rattaché à chaque programme n'est pas connu.
+<!-- /tableau -->
 
 Ces dépenses fiscales ont globalement augmenté de 39,2 % depuis 2008, bien que de façon inégale : les dépenses pour la réduction d’impôt pour frais de scolarité dans l’enseignement secondaire ont baissé de 26,42 %, tandis que les dépenses pour l’exonération des salaires perçus par les jeunes, scolarisés, étudiants ou apprentis ont augmenté de 151,5 %.
 
@@ -1742,10 +1674,8 @@ Le COP de chaque opérateur est adossé à une trajectoire financière pluriannu
 
 Le nombre d’emplois des opérateurs sous plafond en 2019 est de 3 031 ETPT. Il est inférieur au plafond d’emplois des opérateurs inscrits au programme 214 prévu en LFI 2019 (3 276), lui-même en baisse de 83 ETPT par rapport à la prévision de la LFI 2018.
 
-###### Tableau n° 37 : Emplois des opérateurs sous plafond
-
 <!-- tableau id=p066-t405 pages=66 -->
-Tableau n° 37 : Emplois des opérateurs sous plafond
+- **Titre** : Tableau n° 37 : Emplois des opérateurs sous plafond
 
 | Tous opérateurs de la mission | LFI 2018 | Exéc. 2018 | LFI 2018 format 2019 | Exéc. 2018 format 2019 | LFI 2019 | Exéc. 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1755,9 +1685,9 @@ Tableau n° 37 : Emplois des opérateurs sous plafond
 | CNED - Centre national d'enseignement à distance à distance | 1 024 | 936 | 1 024 | 936 | 1 021 | 921 |
 | ONISEP- Office national d'information sur les enseignements et les professions | 484 | 448 | 484 | 448 | 484 | 435 |
 | Réseau Canopé (ex SCEREN) | 1 510 | 1 385 | 1 510 | 1 385 | 1 425 | 1 347 |
-<!-- /tableau -->
 
-Source : MENJ
+- **Source** : MENJ
+<!-- /tableau -->
 
 Cette baisse du plafond d’emplois s’explique notamment par un schéma d’emplois de – 13 ETP, dont – 15 pour Réseau Canopé et – 3 ETP pour le CNED alors que le CIEP a bénéficié d’une majoration de 5 ETPT, afin de faire face à l’accroissement de son activité, sans majoration de sa subvention pour charges de service public. En outre, un abattement technique a été appliqué au plafond d’emplois de Réseau Canopé (-70 ETP) au vu du nombre de postes demeurés structurellement vacants lors des exercices précédents. Ce transfert s’opère entre titres au sein du programme 214.
 
@@ -1968,10 +1898,8 @@ La création d’un Conseil d’évaluation de l’école58 doit permettre d’a
 <!-- p. 79 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 79 -->
 
-##### Annexe n° 1 : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
-
 <!-- tableau id=p079-t214 pages=79 -->
-Annexe n° 1 : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
+- **Titre** : Annexe n° 1 : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
 | Titre de la publication | Date de la publication |
 | --- | --- |
@@ -1990,10 +1918,8 @@ Annexe n° 1 : Liste des publications récentes de la Cour des comptes en lien a
 
 80 COUR DES COMPTES
 
-##### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2018
-
 <!-- tableau id=p080-t186 pages=80 -->
-Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2018
+- **Titre** : Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2018
 
 | N° 2018 | Recommandation formulée au sein de la note d’exécution budgétaire 2018 | Réponse de l’administration | Observations de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -2004,7 +1930,7 @@ Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution b
 <!-- p. 81 -->
 
 <!-- tableau id=p081-t169 pages=81 -->
-MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 81 81
+- **Titre** : MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 81 81
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -2015,7 +1941,7 @@ MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 81 81
 <!-- p. 82 -->
 
 <!-- tableau id=p082-t160 pages=82 -->
-82 COUR DES COMPTES
+- **Titre** : 82 COUR DES COMPTES
 
 |  | des élèves et des établissements, quel qu’en soit le statut, public comme privé, en adaptant les modalités de calcul et en déclinant l’indicateur par filière de formation. | unitaire de formation); ces modalités ne donneraient aucune pertinence à l’indicateur 2.1 pour le secteur privé, ni même aucune base légale pour la collecte des informations requises auprès des opérateurs. | doit être reformulée. Proposition de fusion avec la recommandation 3. |  |
 | --- | --- | --- | --- | --- |
@@ -2026,7 +1952,7 @@ MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 81 81
 <!-- p. 83 -->
 
 <!-- tableau id=p083-t171 pages=83 -->
-MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 83 83
+- **Titre** : MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 83 83
 
 | de la confiance modifie l’article L. 541-1 à compter du 1er septembre 2020, avec la mise en place d’une visite à l’école pour tous les enfants âgés de trois à quatre ans, effectuée par les professionnels de santé du service départemental de protection maternelle et infantile. L’organisation de la visite de la sixième année « comprenant un dépistage des troubles spécifiques du langage et de l’apprentissage », doit être fixée par voie réglementaire. Ces modifications pourront conduire à réexaminer l’indicateur 2.1 du programme 230. | en compte les nouveaux textes règlementaires ainsi que la recommandation 6 précédemment formulée. |
 | --- | --- |
@@ -2046,10 +1972,8 @@ MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 83 83
 
 ##### Annexe n° 4 : Les dépenses de fonctionnement
 
-###### Tableau n° 38 : Les dépenses de fonctionnement
-
 <!-- tableau id=p085-t239 pages=85 -->
-Tableau n° 38 : Les dépenses de fonctionnement
+- **Titre** : Tableau n° 38 : Les dépenses de fonctionnement
 
 | En M€ | LFI 2018 | Exéc. 2018 | LFI 2019 | Exéc. 2019 |
 | --- | --- | --- | --- | --- |
@@ -2061,19 +1985,17 @@ Tableau n° 38 : Les dépenses de fonctionnement
 | S/total ministère de l'éducation nationale | 783,58 | 735,90 | 718,66 | 679,72 |
 | P143 | 9,46 | 11,93 | 10,39 | 10,72 |
 | Total mission | 793,03 | 747,83 | 729,05 | 690,45 |
-<!-- /tableau -->
 
-Sources : LFI, RAP, infocentre chorus
+- **Source** : LFI, RAP, infocentre chorus
+<!-- /tableau -->
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
 
 ##### Annexe n° 5 : Les opérateurs
 
-###### Tableau n° 39 : Crédits des opérateurs en LFI et en exécution
-
 <!-- tableau id=p086-t206 pages=86 -->
-Tableau n° 39 : Crédits des opérateurs en LFI et en exécution
+- **Titre** : Tableau n° 39 : Crédits des opérateurs en LFI et en exécution
 
 | Tous opérateurs de la mission | LFI 2018 | Exéc. 2018 | LFI 2018 format 2019 | Exéc. 2018 format 2019 | LFI 2019 | Exéc. 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2084,9 +2006,9 @@ Tableau n° 39 : Crédits des opérateurs en LFI et en exécution
 | CNED - Centre national d'enseignement à distance à distance | 28,13 | 28,92 | 28,13 | 28,92 | 28,57 | 31,56 |
 | ONISEP- Office national d'information sur les enseignements et les professions | 29,25 | 29,26 | 29,25 | 29,26 | 29,58 | 29,53 |
 | Réseau Canopé (ex SCEREN) | 89,66 | 90,49 | 89,66 | 90,49 | 90,21 | 91,85 |
-<!-- /tableau -->
 
-Source : MENJ
+- **Source** : MENJ
+<!-- /tableau -->
 
 <!-- p. 87 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 87 -->

@@ -676,15 +676,15 @@ L’obsolescence des règles est en outre propice à des stratégies de planific
 - L’impact fiscal de pratiques dommageables par des entreprises au modèle économique numérique est clairement illustré par les différences de taux effectif d’imposition sur les bénéfices mises en avant par la Commission européenne dans l’étude d’impact accompagnant le paquet sur la fiscalité numérique du 21 mars 2018 (1), et synthétisées dans le tableau suivant.
 
 <!-- tableau id=p015-t205 pages=15 -->
-TAUX EFFECTIFS MOYENS D’IMPOSITION DES BÉNÉFICES
+- **Titre** : TAUX EFFECTIFS MOYENS D’IMPOSITION DES BÉNÉFICES
 
 | Groupe | Modèle économique traditionnel (A) | Modèle économique numérique (B) | Écart de taux (A – B) |
 | --- | --- | --- | --- |
 | Groupe multinational | 23,2 % | 9,5 % | 13,7 |
 | Groupe multinational avec stratégie fiscale agressive exploitant des patent box | 16,2 % | – 2,3 % | 18,5 |
-<!-- /tableau -->
 
-N.B. : le taux de 9,5 % pour les entreprises du numérique est une moyenne. Le taux effectif est de 8,9 % pour les modèles « entreprise vers entreprise » – B to B – et de 10,1 % pour les modèles « entreprise vers consommateur » – B to C. Source : Commission européenne.
+- **Note** : le taux de 9,5 % pour les entreprises du numérique est une moyenne. Le taux effectif est de 8,9 % pour les modèles « entreprise vers entreprise » – B to B – et de 10,1 % pour les modèles « entreprise vers consommateur » – B to C. Source : Commission européenne.
+<!-- /tableau -->
 
 # L’écart considérable de 13,7 points traduit pour les entreprises traditionnelles une charge fiscale près de 2,5 fois plus lourde que leurs homologues numériques.
 
@@ -1626,14 +1626,14 @@ Enfin, le fait que certaines des multinationales américaines auraient acquitté
 # Le tableau ci-dessous illustre cet état de fait, en comparant le taux de croissance annuel du chiffre d’affaires des plus grandes entreprises du numérique, de l’informatique et des télécommunications, et des autres secteurs.
 
 <!-- tableau id=p043-t395 pages=43 -->
-CROISSANCE ANNUELLE COMPARÉE DU CHIFFRE D’AFFAIRES DES PLUS GRANDES MULTINATIONALES SELON LE SECTEUR D’ACTIVITÉ
+- **Titre** : CROISSANCE ANNUELLE COMPARÉE DU CHIFFRE D’AFFAIRES DES PLUS GRANDES MULTINATIONALES SELON LE SECTEUR D’ACTIVITÉ
 
 | Numérique | Informatique et télécommunications | Autres |
 | --- | --- | --- |
 | 14,2 % | 3,1 % | 0,2 % |
-<!-- /tableau -->
 
-N.B. : Les données des secteurs « Numérique » et « Informatique et télécommunications » reposent sur les 100 plus grandes entreprises pour chacun d’eux. Pour le secteur « Autres », les données reposent sur 83 entreprises. Source : Commission européenne, à partir des données de la Conférence des Nations unies sur le commerce et le développement (CNUCED).
+- **Note** : Les données des secteurs « Numérique » et « Informatique et télécommunications » reposent sur les 100 plus grandes entreprises pour chacun d’eux. Pour le secteur « Autres », les données reposent sur 83 entreprises. Source : Commission européenne, à partir des données de la Conférence des Nations unies sur le commerce et le développement (CNUCED).
+<!-- /tableau -->
 
 Avec une croissance de plus de 14 % et près de cinq fois plus importante que celle enregistrée par les géants de l’informatique et des télécommunications, les multinationales numériques disposent d’une grande capacité à dégager des revenus. Cette forte croissance est d’ailleurs l’un des traits caractéristiques des entreprises du numérique, comme le relevaient MM. Pierre Colin et Nicolas Collin dans leur rapport de 2013 (2).
 
@@ -2977,7 +2977,7 @@ Un abattement de 66 % est prévu sur les sommes incluses dans le troisième vole
 PRÉLÈVEMENTS D’ÉTATS MEMBRES SUR L’ACCÈS À DES CONTENUS NUMÉRIQUES
 
 <!-- tableau id=p114-t096 pages=114 -->
-FINANÇANT DES FONDS POUR LE CINÉMA
+- **Titre** : FINANÇANT DES FONDS POUR LE CINÉMA
 
 | État | Création / modification | Caractéristiques générales |
 | --- | --- | --- |
@@ -3216,7 +3216,7 @@ minimale, 4 décembre 2018.
 # Avant de présenter dans le détail le dispositif de la TSN française, son contenu général et les articles du CGI qui s’y rattachent figurent dans le tableau de correspondance ci-dessous.
 
 <!-- tableau id=p122-t292 pages=122 -->
-TABLEAU DE CORRESPONDANCE GÉNÉRALE DU DISPOSITIF PROPOSÉ DE TSN
+- **Titre** : TABLEAU DE CORRESPONDANCE GÉNÉRALE DU DISPOSITIF PROPOSÉ DE TSN
 
 | Élément du dispositif | + | Articles codifiés (du CGI, sauf mention contraire) |
 | --- | --- | --- |
@@ -3233,9 +3233,9 @@ TABLEAU DE CORRESPONDANCE GÉNÉRALE DU DISPOSITIF PROPOSÉ DE TSN
 | ›› | Déclaration et paiement de la TSN – régime optionnel de consolidation | Article 1693 quater B |
 | ››› | Obligations de conservation d’informations et justifications auprès de l’administration | III de l’article 300 Articles L. 16 C et L. 70 A du livre de procédure fiscales (LPF) |
 | ›› | Modalités particulières de paiement en 2019 | III et IV du présent article du projet de loi |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 <!-- p. 123 -->
 <!-- entete-page: — 123 — -->
@@ -3856,9 +3856,9 @@ SITUATION DES SERVICES NUMÉRIQUES AU REGARD DE LA TSN FRANÇAISE
 | ››› Vente de services numériques | Non | Deezer (version payante) iTunes Netflix Spotify (version payante) |
 | ››› Jeux vidéo en ligne | Non | Ubisoft (plateforme Uplay) |
 | ›› Fourniture d’applications (plateforme d’intermédiation) | Oui | Apple (AppStore) |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 <!-- p. 138 -->
 <!-- entete-page: — 138 — -->
@@ -3868,7 +3868,7 @@ Source : commission des finances.
 CORRESPONDANCE DES SERVICES INCLUS OU NON DANS L’ASSIETTE
 
 <!-- tableau id=p138-t157 pages=138 -->
-DES PROJETS DE TSN EUROPÉENNE ET FRANÇAISE
+- **Titre** : DES PROJETS DE TSN EUROPÉENNE ET FRANÇAISE
 
 | Service › Publicités ciblées › Intermédiation › Vente de données à des fins publicitaires | TSN européenne (21 mars 2018) › Inclus dans l’assiette › Oui | TSN européenne (21 mars 2018) › Fondement normatif (dans l’article 3 de la proposition de directive) a du 1 b du 1 c du 1 | TSN française (projet de loi initial) › Inclus dans l’assiette › Oui | TSN française (projet de loi initial) › Fondement normatif (dans l’article 299 du CGI) › 2° du II › 1° du II › 2° du II |
 | --- | --- | --- | --- | --- |
@@ -3877,9 +3877,9 @@ DES PROJETS DE TSN EUROPÉENNE ET FRANÇAISE
 | Services de paiement | Non | a du 4 | Non | Seconde phrase du premier alinéa du 1° du II |
 | Services financiers réglementés | Non | b et c du 4 | Non | Second alinéa du 1° du II |
 | Services intragroupes | Non | 7 | Non | Dernier alinéa du II |
-<!-- /tableau -->
 
-Sources : proposition de directive COM(2018)148 final et projet de loi déposé sur le Bureau de l’Assemblée nationale le 6 mars 2018.
+- **Source** : proposition de directive COM(2018)148 final et projet de loi déposé sur le Bureau de l’Assemblée nationale le 6 mars 2018.
+<!-- /tableau -->
 
 ## B. L’ASSIETTE : LES REVENUS TIRÉS DES SERVICES TAXABLES FOURNIS EN FRANCE APPRÉCIÉS AU REGARD DE LA PROPORTION D’UTILISATEURS FRANÇAIS
 
@@ -4146,7 +4146,7 @@ Il s’agit donc d’un niveau qui garantit que la nouvelle taxe atteindra sa ci
 SEUILS D’ASSUJETTISSEMENT AUX TSN NATIONALES
 
 <!-- tableau id=p148-t500 pages=148 -->
-PRÉVUES PAR CERTAINS ÉTATS MEMBRES
+- **Titre** : PRÉVUES PAR CERTAINS ÉTATS MEMBRES
 
 | Niveau du seuil | Italie (1) | Royaume-Uni (2) | Espagne (3) | Autriche (4) |
 | --- | --- | --- | --- | --- |
@@ -4196,8 +4196,9 @@ Le tableau suivant fournit plusieurs illustrations sur l’assujettissement à l
 
 # Une légende sous le tableau précise certaines abréviations.
 
-<!-- tableau id=p150-t259 pages=150 unite="(en millions d’euros)" -->
-ILLUSTRATIONS DE L’ASSUJETTISSEMENT À LA TSN AU TITRE D’UNE ANNÉE N
+<!-- tableau id=p150-t259 pages=150 -->
+- **Titre** : ILLUSTRATIONS DE L’ASSUJETTISSEMENT À LA TSN AU TITRE D’UNE ANNÉE N
+- **Unité** : (en millions d’euros)
 
 | Entr. | CA numérique mondial N–1 › Entr. | CA numérique mondial N–1 › Gpe. | CA numérique mondial N › Entr. | CA numérique mondial N › Gpe. | CA numérique français N–1 › Entr. | CA numérique français N–1 › Gpe. | CA numérique français N › Entr. | CA numérique français N › Gpe. | Redevable de la TSN | Assiette TSN N | Motif d’assujettissement ou de non-assujettissement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4218,9 +4219,9 @@ ILLUSTRATIONS DE L’ASSUJETTISSEMENT À LA TSN AU TITRE D’UNE ANNÉE N
 | + |  |  |  |  |  | 20 |  |  |  |  |  |
 | I | 35 |  | 45 | 850 | 5 |  | 7 | 20 |  | 7 | Seuils M et F dépassés en N-1 au niveau du groupe (même si F non dépassé en N) |
 | + |  | 800 |  |  |  | 30 |  |  | Oui |  |  |
-<!-- /tableau -->
 
-N.B. : Entr. : entreprise ; Gpe. : groupe ; Seuil M : seuil mondial ; Seuil F : seuil français. Les cases colorées affichent le motif d’assujettissement (vert) ou de non-assujettissement (rouge). Source : commission des finances.
+- **Note** : Entr. : entreprise ; Gpe. : groupe ; Seuil M : seuil mondial ; Seuil F : seuil français. Les cases colorées affichent le motif d’assujettissement (vert) ou de non-assujettissement (rouge). Source : commission des finances.
+<!-- /tableau -->
 
 Il ne paraît enfin pas inutile de rappeler que l’appréciation faite au niveau du groupe auquel un redevable appartient ne concerne que les seuils d’assujettissement à la TSN, et non la détermination de l’assiette de cette dernière. Les revenus sur lesquels la TSN sera assise seront donc bien les seuls
 
@@ -4284,16 +4285,16 @@ D’après les données fournies par l’étude d’impact de la proposition de 
 DEGRÉ D’IMPOSITION DU CHIFFRE D’AFFAIRES EN FONCTION DU TAUX D’IMPOSITION DU BÉNÉFICE
 
 <!-- tableau id=p153-t408 pages=153 -->
-(ARRONDI À LA PREMIÈRE DÉCIMALE)
+- **Titre** : (ARRONDI À LA PREMIÈRE DÉCIMALE)
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux normal d’IS | 33 1/3 % | 31 % | 28 % | 26,5 % | 25 % | 21,9 % | 19,8 % |
 | › Bénéfice = 12 % CA | 4,0 % | 3,7 % | 3,4 % | 3,2 % | 3,0 % | 2,6 % | 2,3 % |
 | › Bénéfice = 15 % CA | 5,0 % | 4,7 % | 4,2 % | 4,0 % | 3,8 % | 3,3 % | 3,0 % |
-<!-- /tableau -->
 
-Source : commission des finances, d’après les données figurant dans l’étude d’impact de la proposition de directive du 21 mars 2018 et des données de la Commission européenne.
+- **Source** : commission des finances, d’après les données figurant dans l’étude d’impact de la proposition de directive du 21 mars 2018 et des données de la Commission européenne.
+<!-- /tableau -->
 
 # Il ressort de ces données que la TSN, avec un taux fixe de 3 %, est globalement équivalente à l’IS, attestant de la pertinence de ce taux.
 
@@ -4442,7 +4443,7 @@ Le paiement des acomptes supposant d’avoir déjà acquitté la TSN l’année 
 <!-- entete-page: — 159 — -->
 
 <!-- tableau id=p159-t088 pages=159 -->
-SYNTHÈSE DU CALENDRIER DE DÉCLARATION ET DE PAIEMENT DE LA TSN
+- **Titre** : SYNTHÈSE DU CALENDRIER DE DÉCLARATION ET DE PAIEMENT DE LA TSN
 
 | Régime de TVA | + | Réel normal | Réel normal | Réel simplifié | Réel simplifié | Autre |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4462,14 +4463,14 @@ En effet, il est rappelé que la déclaration trimestrielle concerne les assujet
 MODALITÉS PRATIQUES DE DÉCLARATION ET DE PAIEMENT
 
 <!-- tableau id=p159-t542 pages=159 -->
-DE LA TSN DUE AU TITRE D’UNE ANNÉE N
+- **Titre** : DE LA TSN DUE AU TITRE D’UNE ANNÉE N
 
 | Régime › Date | Paiement › 1er acompte › Avril N | Paiement › 2e acompte › Octobre N | Paiement › Solde › Avril N+1 | Déclaration › Avril N+1 |
 | --- | --- | --- | --- | --- |
 | Montant | 50 % de la TSN N–1 | 50 % de la TSN N–1 | TSN N – acomptes | – |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 <!-- p. 160 -->
 <!-- entete-page: — 160 — -->
@@ -4484,17 +4485,18 @@ Source : commission des finances.
 
 - L’exemple suivant illustre le paiement de la TSN due au titre d’une année N pour trois entreprises X, Y et Z ne relevant pas du régime simplifié de TVA.
 
-<!-- tableau id=p160-t313 pages=160 unite="(en millions d’euros)" -->
-ILLUSTRATION DU PAIEMENT DE LA TSN DUE AU TITRE D’UNE ANNÉE N
+<!-- tableau id=p160-t313 pages=160 -->
+- **Titre** : ILLUSTRATION DU PAIEMENT DE LA TSN DUE AU TITRE D’UNE ANNÉE N
+- **Unité** : (en millions d’euros)
 
 | Entreprise | TSN N-1 | TSN N › Montant dû | TSN N › 1er acompte (50 % TSN N-1) | TSN N › 2nd acompte (50 % TSN N-1) | TSN N › Solde (montant dû – acomptes) |
 | --- | --- | --- | --- | --- | --- |
 | X | 80 | 100 | 40 | 40 | 20 |
 | Y | 50 | 65 | 25 | 25 | 15 |
 | Z | 30 | 30 | 15 | 15 | 0 |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 # b. La modulation du montant des acomptes
 
@@ -4621,16 +4623,17 @@ Le montant de cet acompte unique sera égal à celui de la TSN qui aurait été 
 <!-- p. 165 -->
 <!-- entete-page: — 165 — -->
 
-<!-- tableau id=p165-t098 pages=165 unite="(en millions d’euros)" -->
-ILLUSTRATION DU PAIEMENT DE LA TSN DUE AU TITRE DE 2019
+<!-- tableau id=p165-t098 pages=165 -->
+- **Titre** : ILLUSTRATION DU PAIEMENT DE LA TSN DUE AU TITRE DE 2019
+- **Unité** : (en millions d’euros)
 
 | Entreprise | CA mondial 2018 | CA mondial 2019 | CA France 2018 | CA France 2019 | TSN théorique 2018 (taux de 3 %) | TSN 2019 (taux de 3 %) › Montant dû | TSN 2019 (taux de 3 %) › Acompte (2019) | TSN 2019 (taux de 3 %) › Solde (2020) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A | 800 | 900 | 300 | 350 | 9 | 10,5 | 9 | 1,5 |
 | B | 1 000 | 2 000 | 350 | 500 | 10,5 | 15 | 10,5 | 4,5 |
-<!-- /tableau -->
 
-N.B. : le chiffre d’affaires présenté est le chiffre d’affaires tiré des services numériques imposables, le chiffre d’affaires français correspondant aux revenus tirés des services fournis en France au sens du nouvel article 299 bis du CGI. Source : commission des finances.
+- **Note** : le chiffre d’affaires présenté est le chiffre d’affaires tiré des services numériques imposables, le chiffre d’affaires français correspondant aux revenus tirés des services fournis en France au sens du nouvel article 299 bis du CGI. Source : commission des finances.
+<!-- /tableau -->
 
 Le dispositif ad hoc prévu pour 2019 permet aux entreprises A et B d’anticiper dès 2019 le paiement de l’essentiel de la TSN due au titre de cette année, le solde acquitté en 2020 correspondant à la différence entre le montant réellement dû et l’acompte versé.
 
@@ -4741,7 +4744,7 @@ En premier lieu, pour les entreprises établies dans l’Union européenne, les 
 # Les références et le contenu des six directives « DAC » figurent dans le tableau suivant.
 
 <!-- tableau id=p169-t404 pages=169 -->
-LES DIRECTIVES « DAC » SUR LA COOPÉRATION ADMINISTRATIVE EN MATIÈRE FISCALE
+- **Titre** : LES DIRECTIVES « DAC » SUR LA COOPÉRATION ADMINISTRATIVE EN MATIÈRE FISCALE
 
 | Directive | Références | Date d’application | Objet de la directive |
 | --- | --- | --- | --- |
@@ -4752,9 +4755,9 @@ LES DIRECTIVES « DAC » SUR LA COOPÉRATION ADMINISTRATIVE EN MATIÈRE FISCALE
 | ››› DAC 4 | 2016/881 du 25 mai 2016 | Juin 2017 | Échange automatique des déclarations pays par pays |
 | ››› DAC 5 | 2016/2258 du 6 décembre 2016 | Janvier 2018 | Ouverture de l’accès aux procédures de vigilance à l’égard de la clientèle d’établissements financiers dans le cadre de la lutte contre le blanchiment et le financement du terrorisme |
 | ››› DAC 6 | 2018/822 du 25 mai 2018 | Juillet 2020 | Déclaration obligatoire par les intermédiaires de certains montages et échange automatique de ces informations |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 <!-- p. 170 -->
 <!-- entete-page: — 170 — -->
@@ -4875,17 +4878,18 @@ Le 4° du I du présent article prévoit que le montant de TSN dû au titre des 
 
 # Le tableau suivant fait état de la chronique budgétaire de la nouvelle TSN.
 
-<!-- tableau id=p174-t253 pages=174 unite="(en millions d’euros)" -->
-ÉVOLUTION DU PRODUIT DE LA TSN (2019-2022)
+<!-- tableau id=p174-t253 pages=174 -->
+- **Titre** : ÉVOLUTION DU PRODUIT DE LA TSN (2019-2022)
+- **Unité** : (en millions d’euros)
 
 | Année | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- |
 | Produit | 400 | 450 | 550 | 650 |
 | Variation N/N-1 | – | \+ 12,5 % | \+ 22,2 % | \+ 18,2 % |
 | Variation N/2019 | – | \+ 12,5 % | \+ 37,5 % | \+ 62,5 % |
-<!-- /tableau -->
 
-Source : étude d’impact du projet de loi.
+- **Source** : étude d’impact du projet de loi.
+<!-- /tableau -->
 
 - Entre 2019 et 2022, la croissance du produit de la TSN serait ainsi de 62,5 % tandis que la croissance moyenne d’une année sur l’autre, sur la même période, s’établirait à 17,6 %. À ce rythme, le produit de la taxe dépasserait le milliard d’euros dès 2025, dans l’hypothèse où la TSN ne serait pas supprimée avant en raison de la mise en œuvre d’une solution internationale aux défis posés par la fiscalité numérique.
 
@@ -4948,7 +4952,7 @@ Cette répartition ne doit cependant pas dissimuler le fait que d’autres entre
 # Le tableau suivant fait état de la répartition géographique des groupes identifiés comme redevables de la TSN. Une ventilation plus fine, notamment par pays, paraît impossible en vertu du secret fiscal.
 
 <!-- tableau id=p176-t306 pages=176 -->
-RÉPARTITION GÉOGRAPHIQUE DES GROUPES REDEVABLES DE LA TSN
+- **Titre** : RÉPARTITION GÉOGRAPHIQUE DES GROUPES REDEVABLES DE LA TSN
 
 | Origine géographique | Nombre de groupes redevables identifiés |
 | --- | --- |
@@ -4956,9 +4960,9 @@ RÉPARTITION GÉOGRAPHIQUE DES GROUPES REDEVABLES DE LA TSN
 | Europe | 11 |
 | Asie | 2 |
 | Total | 30 |
-<!-- /tableau -->
 
-Source : direction générale des finances publiques (DGFiP), en réponse au questionnaire du Rapporteur général.
+- **Source** : direction générale des finances publiques (DGFiP), en réponse au questionnaire du Rapporteur général.
+<!-- /tableau -->
 
 ## 2. Le produit de la TSN est concentré sur les groupes les plus importants
 
@@ -4972,7 +4976,7 @@ D’après les informations fournies par le ministère de l’économie et des f
 <!-- entete-page: — 177 — -->
 
 <!-- tableau id=p177-t087 pages=177 -->
-RÉPARTITION DU PRODUIT DE LA TSN PAR QUARTILE DE REDEVABLES
+- **Titre** : RÉPARTITION DU PRODUIT DE LA TSN PAR QUARTILE DE REDEVABLES
 
 | Quartile | Part dans le produit de la TSN |
 | --- | --- |
@@ -4981,9 +4985,9 @@ RÉPARTITION DU PRODUIT DE LA TSN PAR QUARTILE DE REDEVABLES
 | › 3e quartile | 16 % |
 | › 4e quartile | 69 % |
 | Total | 100 % |
-<!-- /tableau -->
 
-Source : réponses du ministère de l’économie et des finances au questionnaire du Rapporteur général.
+- **Source** : réponses du ministère de l’économie et des finances au questionnaire du Rapporteur général.
+<!-- /tableau -->
 
 RÉPARTITION DU PRODUIT DE LA TSN
 
@@ -6813,8 +6817,9 @@ Enfin, la première loi de finances rectificative pour 2017 a mis en place deux 
 
 # Conséquence de ces contributions, le taux facial de l’IS français est supérieur au taux normal, comme l’illustrent le tableau et le graphique suivants.
 
-<!-- tableau id=p247-t340 pages=247 unite="(en % arrondis)" -->
-ÉVOLUTION DU TAUX FACIAL DE L’IS (2016-2022)
+<!-- tableau id=p247-t340 pages=247 -->
+- **Titre** : ÉVOLUTION DU TAUX FACIAL DE L’IS (2016-2022)
+- **Unité** : (en % arrondis)
 
 | Contribution | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6823,9 +6828,9 @@ Enfin, la première loi de finances rectificative pour 2017 a mis en place deux 
 | « Surtaxe Fillon » | 3,57 | – | – | – | – | – | – | – |
 | Contributions exceptionnelle et additionnelle (1ère LFR 2017) | – | – | 10,00 | – | – | – | – | – |
 | Taux facial | 38,00 | 34,43 | 44,43 | 34,43 | 32,02 | 28,92 | 27,37 | 25,83 |
-<!-- /tableau -->
 
-N.B. : l’application ou non d’une contribution une année donnée est adossée aux exercices ouvrant le 1er janvier de l’année concernée et clôturant au 31 décembre). Source : commission des finances.
+- **Note** : l’application ou non d’une contribution une année donnée est adossée aux exercices ouvrant le 1er janvier de l’année concernée et clôturant au 31 décembre). Source : commission des finances.
+<!-- /tableau -->
 
 (1) Loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014. (2) Loi n° 2017-1640 du 1er décembre 2017 de finances rectificative pour 2017.
 
@@ -6887,7 +6892,7 @@ L’article 11 de la loi de finances pour 2017 prévoyait une baisse du taux nor
 SYNTHÈSE DE LA TRAJECTOIRE DE BAISSE DU TAUX NORMAL DE L’IS
 
 <!-- tableau id=p249-t166 pages=249 -->
-PRÉVUE PAR LA LOI DE FINANCES POUR 2017
+- **Titre** : PRÉVUE PAR LA LOI DE FINANCES POUR 2017
 
 | Année d’ouverture de l’exercice | Taux de l’IS (en %) | Bénéfice imposable (B) (en euros) | Chiffre d’affaires (CA) (en millions d’euros) |
 | --- | --- | --- | --- |
@@ -6899,9 +6904,9 @@ PRÉVUE PAR LA LOI DE FINANCES POUR 2017
 |  | 28 | B ≤ 500 000 | Si CA > 1 000 |
 |  | 33 /13 | 500 000 < B | Si CA > 1 000 |
 | 2020 | 28 | Totalité | Pas de condition |
-<!-- /tableau -->
 
-NB : l’application du taux indiqué est sans préjudice du bénéfice du taux réduit de 15 % sur les premiers 38 120 euros de bénéfice prévu au b du I de l’article 219 du CGI. Source : commission des finances.
+- **Note** : l’application du taux indiqué est sans préjudice du bénéfice du taux réduit de 15 % sur les premiers 38 120 euros de bénéfice prévu au b du I de l’article 219 du CGI. Source : commission des finances.
+<!-- /tableau -->
 
 # b. Le renforcement de la baisse du taux de l’IS par la loi de finances pour 2018
 
@@ -6925,7 +6930,7 @@ L’article 84 de la loi de finances pour 2018 précitée a accru la baisse du t
 # Le tableau et le graphique suivants comparent les deux trajectoires de baisse du taux normal de l’IS – le taux de 33 1/3 % s’appliquant aux situations non couvertes par les hypothèses mentionnées.
 
 <!-- tableau id=p250-t137 pages=250 -->
-COMPARAISON DES TRAJECTOIRES DE BAISSE DU TAUX NORMAL DE L’IS
+- **Titre** : COMPARAISON DES TRAJECTOIRES DE BAISSE DU TAUX NORMAL DE L’IS
 
 | Année d’ouverture de l’exercice | Trajectoire loi de finances pour 2017 | Trajectoire loi de finances pour 2018 |
 | --- | --- | --- |
@@ -6935,9 +6940,9 @@ COMPARAISON DES TRAJECTOIRES DE BAISSE DU TAUX NORMAL DE L’IS
 | › 2020 | 28 % sur l’intégralité du bénéfice pour toutes les entreprises | 28 % sur l’intégralité du bénéfice pour toutes les entreprises (Pas de modification) |
 | › 2021 | 28 % sur l’intégralité du bénéfice pour toutes les entreprises | 26,5 % sur l’intégralité du bénéfice pour toutes les entreprises |
 | › À compter de 2022 | 28 % sur l’intégralité du bénéfice pour toutes les entreprises | 25 % sur l’intégralité du bénéfice pour toutes les entreprises |
-<!-- /tableau -->
 
-N.B. : l’application du taux indiqué est sans préjudice du bénéfice du taux réduit de 15 % sur les premiers 38 120 euros de bénéfice prévu au b du I de l’article 219 du CGI. Source : commission des finances.
+- **Note** : l’application du taux indiqué est sans préjudice du bénéfice du taux réduit de 15 % sur les premiers 38 120 euros de bénéfice prévu au b du I de l’article 219 du CGI. Source : commission des finances.
+<!-- /tableau -->
 
 COMPARAISON DES TRAJECTOIRES DE BAISSE
 
@@ -6993,7 +6998,7 @@ L’IS dû au titre d’un exercice N est payé pendant cet exercice au moyen de
 Le paiement des acomptes intervient au plus tard les 15 mars, 15 juin, 15 septembre et 15 décembre, selon la date de clôture de l’exercice précédent. Le tableau suivant présente le calendrier de paiement défini à l’article 360 bis de l’annexe III du CGI.
 
 <!-- tableau id=p251-t257 pages=251 -->
-CALENDRIER DE PAIEMENT DES ACOMPTES D’IS
+- **Titre** : CALENDRIER DE PAIEMENT DES ACOMPTES D’IS
 
 | Date de clôture de l’exercice précédent | Date limite de paiement | Date limite de paiement | Date limite de paiement | Date limite de paiement |
 | --- | --- | --- | --- | --- |
@@ -7087,15 +7092,15 @@ Des modalités particulières de calcul du dernier acompte d’IS sont prévues 
 La fraction à retenir dépend du chiffre d’affaires de l’entreprise, selon les modalités présentées dans le tableau suivant, qui prend en compte les modifications apportées par l’article 39 de la loi de finances pour 2019 (1). Est également précisée l’augmentation minimale du bénéfice entre l’exercice en cours et le précédent pour que le « cinquième acompte » s’applique.
 
 <!-- tableau id=p253-t450 pages=253 -->
-MODALITÉS D’APPLICATION DU « CINQUIÈME ACOMPTE »
+- **Titre** : MODALITÉS D’APPLICATION DU « CINQUIÈME ACOMPTE »
 
 | Chiffre d’affaires (en euros) | Fraction de l’IS estimé dû au titre de N | Croissance minimale du bénéfice (N par rapport à N – 1) |
 | --- | --- | --- |
 | Entre 250 millions et un milliard | 95 % | 5,26 % |
 | › Supérieur à un milliard | 98 % | 2,04 % |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 Simple modalité de paiement de l’IS, le « cinquième acompte » n’alourdit aucunement la charge fiscale des grandes entreprises par rapport à celles relevant du régime de droit commun : ce que ces grandes entreprises versent en plus pendant l’exercice N, au titre du « cinquième acompte », diminue d’autant le montant du solde à acquitter en N + 1. La charge fiscale supportée au titre de l’exercice est donc la même que celle qui aurait été due sans ces modalités particulières. (1) Loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019.
 
@@ -7133,8 +7138,9 @@ Pour une présentation détaillée de ces mesures, il est renvoyé au rapport et
 <!-- p. 255 -->
 <!-- entete-page: — 255 — -->
 
-<!-- tableau id=p255-t105 pages=255 unite="(en milliards d’euros)" -->
-COÛT POUR LES FINANCES PUBLIQUES DES MESURES EN FAVEUR DU POUVOIR D’ACHAT
+<!-- tableau id=p255-t105 pages=255 -->
+- **Titre** : COÛT POUR LES FINANCES PUBLIQUES DES MESURES EN FAVEUR DU POUVOIR D’ACHAT
+- **Unité** : (en milliards d’euros)
 
 | Mesure | Coût estimé |
 | --- | --- |
@@ -7145,9 +7151,9 @@ COÛT POUR LES FINANCES PUBLIQUES DES MESURES EN FAVEUR DU POUVOIR D’ACHAT
 | Gel de la fiscalité énergétique | 3,9 |
 | Extension du chèque énergie et le renforcement de la « prime à la casse » | 0,4 |
 | Total | 10,8 |
-<!-- /tableau -->
 
-Source : direction générale des finances publiques (DGFiP), en réponse au questionnaire du Rapporteur général.
+- **Source** : direction générale des finances publiques (DGFiP), en réponse au questionnaire du Rapporteur général.
+<!-- /tableau -->
 
 ## 2. Un financement par plusieurs canaux, notamment une contribution des plus grandes entreprises
 
@@ -7155,8 +7161,9 @@ Les mesures prises pour le pouvoir d’achat sont opportunes et vont améliorer 
 
 # La situation ne permet ainsi raisonnablement pas un financement intégral des 10,8 milliards d’euros par une aggravation du déficit. D’autres sources sont requises ; elles sont présentées dans le tableau suivant.
 
-<!-- tableau id=p255-t410 pages=255 unite="(en milliards d’euros)" -->
-MODALITÉS DE FINANCEMENT DES MESURES EN FAVEUR DU POUVOIR D’ACHAT
+<!-- tableau id=p255-t410 pages=255 -->
+- **Titre** : MODALITÉS DE FINANCEMENT DES MESURES EN FAVEUR DU POUVOIR D’ACHAT
+- **Unité** : (en milliards d’euros)
 
 | Modalité de financement | Montant estimé |
 | --- | --- |
@@ -7165,9 +7172,9 @@ MODALITÉS DE FINANCEMENT DES MESURES EN FAVEUR DU POUVOIR D’ACHAT
 | Taxe sur certains services numériques (TSN) (article 1er du présent projet de loi) | 0,4 |
 | Maintien du taux normal de l’IS à 33 1/3 % pour les plus grandes entreprises | 1,7 |
 | Total | 3,8 |
-<!-- /tableau -->
 
-Source : DGFiP, en réponse au questionnaire du Rapporteur général.
+- **Source** : DGFiP, en réponse au questionnaire du Rapporteur général.
+<!-- /tableau -->
 
 # La nouvelle taxe sur les services numériques (TSN) prévue à l’article 1er du présent projet de loi permettrait de financer à hauteur de 400 millions d’euros (en 2019) les mesures en faveur du pouvoir d’achat.
 
@@ -7210,7 +7217,7 @@ Dans ces conditions, l’article ne remet nullement en cause le principe de la t
 Le tableau ci-après, illustré par le graphique qui suit, dresse la synthèse les taux applicables aux exercices ouverts en 2019 en vertu du présent article, en les comparant à ceux initialement prévus par la loi de finances pour 2018. Les modifications apparaissent dans les cellules colorées.
 
 <!-- tableau id=p257-t214 pages=257 -->
-COMPARAISON DES TAUX D’IS APPLICABLES ENTRE LA LFI 2018 ET LE DISPOSITIF PROPOSÉ
+- **Titre** : COMPARAISON DES TAUX D’IS APPLICABLES ENTRE LA LFI 2018 ET LE DISPOSITIF PROPOSÉ
 
 | Chiffre d’affaires (CA) (en euros) | Bénéfice (B) (en euros) | LFI 2018 | Dispositif proposé |
 | --- | --- | --- | --- |
@@ -7220,9 +7227,9 @@ COMPARAISON DES TAUX D’IS APPLICABLES ENTRE LA LFI 2018 ET LE DISPOSITIF PROPO
 | › | B ≤ 500 000 | 28 % | 28 % |
 | CA ≥ 250 millions |  |  |  |
 | › | B > 500 000 | 31 % | 33 1/3 % |
-<!-- /tableau -->
 
-N.B. : l’application du taux réduit de 15 % sur les 38 120 premiers euros de bénéfice de certaines PME n’est pas remise en cause. Source : commission des finances.
+- **Note** : l’application du taux réduit de 15 % sur les 38 120 premiers euros de bénéfice de certaines PME n’est pas remise en cause. Source : commission des finances.
+<!-- /tableau -->
 
 COMPARAISON DU TAUX D’IS APPLICABLE EN 2019
 
@@ -7411,15 +7418,16 @@ Le présent article a pour effet d’accroître les recettes perçues par le bud
 
 IMPACT BUDGÉTAIRE DU MAINTIEN DU TAUX NORMAL DE L’IS À 33 1/3 %
 
-<!-- tableau id=p262-t577 pages=262 unite="(en millions d’euros)" -->
-POUR LES PLUS GRANDES ENTREPRISES
+<!-- tableau id=p262-t577 pages=262 -->
+- **Titre** : POUR LES PLUS GRANDES ENTREPRISES
+- **Unité** : (en millions d’euros)
 
 | 2019 | 2020 | 2021 | Total |
 | --- | --- | --- | --- |
 | \+ 1 670 | \+ 90 | 0 | \+ 1 760 |
-<!-- /tableau -->
 
-Source : étude d’impact du présent projet de loi.
+- **Source** : étude d’impact du présent projet de loi.
+<!-- /tableau -->
 
 <!-- p. 263 -->
 <!-- entete-page: — 263 — -->
@@ -7441,7 +7449,7 @@ L’essentiel du gain budgétaire (95 %) portera sur l’année 2019. La plupart
 DÉMOGRAPHIE DES ENTREPRISES CONCERNÉES PAR L’ARTICLE 2
 
 <!-- tableau id=p263-t440 pages=263 -->
-(RÉPARTITION PAR TRANCHE DE CHIFFRE D’AFFAIRES)
+- **Titre** : (RÉPARTITION PAR TRANCHE DE CHIFFRE D’AFFAIRES)
 
 | Chiffre d’affaires (en millions d’euros) | Entreprises › Nombre | Entreprises › Part | Rendement estimé › Montant (en milliards d’euros) | Rendement estimé › Part |
 | --- | --- | --- | --- | --- |
@@ -7451,9 +7459,9 @@ DÉMOGRAPHIE DES ENTREPRISES CONCERNÉES PAR L’ARTICLE 2
 | › 1 500 ≤ CA < 3 000 | 74 | 9,7 % | 0,23 | 13,1 % |
 | › 3 000 ≤ CA | 70 | 9,2 % | 0,96 | 54,5 % |
 | Total | 765 | 100,0 % | 1,76 | 100,0 % |
-<!-- /tableau -->
 
-Source : DGFiP, en réponse au questionnaire du Rapporteur général.
+- **Source** : DGFiP, en réponse au questionnaire du Rapporteur général.
+<!-- /tableau -->
 
 <!-- p. 264 -->
 <!-- entete-page: — 264 — -->
@@ -7500,7 +7508,7 @@ La répartition du rendement est plus équilibrée entre les autres tranches de 
 DÉMOGRAPHIE DES ENTREPRISES CONCERNÉES PAR L’ARTICLE 2
 
 <!-- tableau id=p265-t098 pages=265 -->
-(RÉPARTITION PAR DÉCILE)
+- **Titre** : (RÉPARTITION PAR DÉCILE)
 
 | Décile |  |  | Tranche de chiffre d’affaires | Tranche de chiffre d’affaires › (CA) associée (en millions d’euros) | Tranche de chiffre d’affaires › (CA) associée (en millions d’euros) | Tranche de chiffre d’affaires › (CA) associée (en millions d’euros) | Tranche de chiffre d’affaires › (CA) associée (en millions d’euros) |  | Montant (en milliards d’euros) | Montant (en milliards d’euros) | Montant (en milliards d’euros) | Rendement estimé | Rendement estimé › Montant (en milliards d’euros) | Rendement estimé | Rendement estimé › Part | Part |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7531,16 +7539,17 @@ Le présent article ne remet pas en cause la suite de la trajectoire de baisse d
 <!-- p. 266 -->
 <!-- entete-page: — 266 — -->
 
-<!-- tableau id=p266-t135 pages=266 unite="(en milliards d’euros)" -->
-IMPACT BUDGÉTAIRE CONSOLIDÉ DE LA BAISSE DU TAUX NORMAL DE L’IS
+<!-- tableau id=p266-t135 pages=266 -->
+- **Titre** : IMPACT BUDGÉTAIRE CONSOLIDÉ DE LA BAISSE DU TAUX NORMAL DE L’IS
+- **Unité** : (en milliards d’euros)
 
 | Année | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Trajectoire initiale (LFI 2017 et LFI 2018) | – 0,33 | – 1,50 | – 3,85 | – 6,93 | – 9,16 | – 11,25 |
 | Trajectoire modifiée par le présent article | – 0,33 | – 1,50 | – 2,18 | – 8,60 | – 9,16 | – 11,25 |
-<!-- /tableau -->
 
-N.B. : les coûts budgétaires mentionnés dans le tableau prennent en référence la législation en vigueur avant l’adoption des lois de finances pour 2017 et 2018. L’impact budgétaire du présent article est réparti dans la trajectoire entre 2019 et 2020. Source : commission des finances et DGFiP.
+- **Note** : les coûts budgétaires mentionnés dans le tableau prennent en référence la législation en vigueur avant l’adoption des lois de finances pour 2017 et 2018. L’impact budgétaire du présent article est réparti dans la trajectoire entre 2019 et 2020. Source : commission des finances et DGFiP.
+<!-- /tableau -->
 
 Le coût de l’étape 2019 est allégé par rapport à la trajectoire initiale ; celui de l’étape 2020 est accru à due concurrence. En conséquence, si le dispositif conduit bien l’État à réaliser un gain net estimé à 1,76 milliard d’euros, il est globalement neutre sur le coût final de la baisse du taux normal d’IS de 33 1/3 % à 25 %, qui restera de l’ordre de 11 milliards d’euros.
 
@@ -7570,7 +7579,7 @@ RÉPARTITION DES CRÉANCES DE CICE DES MILLÉSIMES 2015 ET 2016
 ENREGISTRÉES AU 31 JUILLET 2018
 
 <!-- tableau id=p267-t373 pages=267 -->
-(Entreprises assujetties à l’IS)
+- **Titre** : (Entreprises assujetties à l’IS)
 
 | Type d’entreprise | Millésime 2015 › Part dans les bénéficiaires (en %) | Millésime 2015 › Part dans le montant de CICE (en %) | Millésime 2016 › Part dans les bénéficiaires (en %) | Millésime 2016 › Part dans le montant de CICE (en %) |
 | --- | --- | --- | --- | --- |
@@ -7579,9 +7588,9 @@ ENREGISTRÉES AU 31 JUILLET 2018
 | ETI | 0,64 | 22,07 | 0,64 | 22,15 |
 | GE | 0,03 | 29,43 | 0,03 | 28,99 |
 | Total (nombre de bénéficiaires et montant de CICE en millions d’euros) | 838 357 | 17 167,90 | 853 853 | 17 438,40 |
-<!-- /tableau -->
 
-Source : France Stratégie, Comité de suivi du CICE, Rapport 2018, octobre 2018.
+- **Source** : France Stratégie, Comité de suivi du CICE, Rapport 2018, octobre 2018.
+<!-- /tableau -->
 
 # Les ETI et les grandes entreprises représentent moins de 0,7 % du total des bénéficiaires du CICE assujettis à l’IS, mais les montants qu’elles ont enregistrés au titre des millésimes 2015 et 2016 correspondent à plus de la moitié du total.
 

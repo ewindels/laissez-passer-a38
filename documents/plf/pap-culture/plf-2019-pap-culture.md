@@ -171,7 +171,7 @@ Le programme 175 « Patrimoines » finance les politiques de préservation et d�
 ### ÉVOLUTION DES CRÉDITS POUR 2019
 
 <!-- tableau id=p009-t633 pages=9 -->
-Plafonds de la mission * (en millions d’euros)
+- **Titre** : Plafonds de la mission * (en millions d’euros)
 
 |  | LFI 2018 constant | LPFP 2019 constant | PLF 2019 constant | Mesures de périmètre et de transfert | PLF 2019 courant |
 | --- | --- | --- | --- | --- | --- |
@@ -188,7 +188,7 @@ Plafonds de la mission * (en millions d’euros)
 ### OBJECTIF MCB.1 (P175.2) : Accroître l'accès du public au patrimoine national
 
 <!-- tableau id=p010-t193 pages=10 -->
-Indicateur P175.2.2 : Fréquentation des institutions patrimoniales et architecturales (du point de vue du citoyen)
+- **Titre** : Indicateur P175.2.2 : Fréquentation des institutions patrimoniales et architecturales (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -200,7 +200,7 @@ Indicateur P175.2.2 : Fréquentation des institutions patrimoniales et architect
 ### OBJECTIF MCB.2 (P224.1) : Améliorer l’insertion professionnelle des diplômés de l’enseignement supérieur
 
 <!-- tableau id=p010-t407 pages=10 -->
-Indicateur P224.1.1 : Taux d’insertion professionnelle des diplômés de l'enseignement supérieur Culture (du point de vue du citoyen)
+- **Titre** : Indicateur P224.1.1 : Taux d’insertion professionnelle des diplômés de l'enseignement supérieur Culture (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -215,7 +215,7 @@ Indicateur P224.1.1 : Taux d’insertion professionnelle des diplômés de l'ens
 ### Indicateur P224.2.1 : Part des enfants et adolescents ayant bénéficié d’une action d'éducation artistique et
 
 <!-- tableau id=p010-t596 pages=10 -->
-culturelle (du point de vue de l'usager)
+- **Titre** : culturelle (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -495,7 +495,7 @@ Le ministère de la Culture a notamment pour mission d’assurer la protection d
 ### INDICATEUR 1.1 Part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques
 
 <!-- tableau id=p022-t183 pages=22 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -513,7 +513,7 @@ Conformément aux recommandations du rapport de la mission d’audit de modernis
 ### INDICATEUR 1.2 Archéologie préventive : Proportion des dossiers d'aménagement reçus faisant l'objet d'un arrêté de prescription de diagnostic et/ou d'un arrêté de prescription de fouilles préventives
 
 <!-- tableau id=p022-t563 pages=22 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -537,7 +537,7 @@ Le ministère s’engage à maintenir un taux de prescription de diagnostics (en
 ### INDICATEUR 1.3 Qualité de la maîtrise d'ouvrage Etat
 
 <!-- tableau id=p023-t302 pages=23 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -566,7 +566,7 @@ Le ministère de la Culture s’engage à accroître l’accessibilité du patri
 ### INDICATEUR 2.1 Accessibilité des collections au public
 
 <!-- tableau id=p024-t663 pages=24 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -589,7 +589,7 @@ L’objectif est d’aboutir à ce que plus de 95 % des surfaces de présentatio
 ### INDICATEUR 2.2 mission Fréquentation des institutions patrimoniales et architecturales
 
 <!-- tableau id=p025-t646 pages=25 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -612,7 +612,7 @@ Le ministère entend consolider le niveau de fréquentation de ses institutions 
 ### INDICATEUR 2.3 Taux de satisfaction du public des institutions et des sites patrimoniaux
 
 <!-- tableau id=p026-t686 pages=26 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -643,7 +643,7 @@ Le ministère de la Culture réaffirme sa volonté d’élargir les sources d’
 ### INDICATEUR 3.1 Effet de levier de la participation financière de l'Etat dans les travaux de restauration des monuments historiques qui ne lui appartiennent pas
 
 <!-- tableau id=p028-t319 pages=28 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -661,7 +661,7 @@ L’objectif visé consiste à ce que les partenaires engagent plus de 2,1 euros
 ### INDICATEUR 3.2 Taux de ressources propres des institutions patrimoniales et architecturales
 
 <!-- tableau id=p028-t658 pages=28 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -688,10 +688,8 @@ Le ministère vise à faire progresser le taux de ressources propres de ses éta
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2019 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p030-t255 pages=30 -->
-2019 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -704,10 +702,8 @@ Le ministère vise à faire progresser le taux de ressources propres de ses éta
 | Total | 438 997 358 | 174 086 919 | 285 310 468 | 130 331 939 | 1 028 726 684 | 4 750 000 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p030-t469 pages=30 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -725,10 +721,8 @@ Le ministère vise à faire progresser le taux de ressources propres de ses éta
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p031-t255 pages=31 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -742,10 +736,8 @@ Le ministère vise à faire progresser le taux de ressources propres de ses éta
 | Total | 441 541 891 | 126 287 909 | 285 892 284 | 73 620 939 | 927 343 023 | 4 750 000 |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p031-t481 pages=31 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -762,10 +754,8 @@ Le ministère vise à faire progresser le taux de ressources propres de ses éta
 <!-- p. 32 -->
 <!-- entete-page: 32 Patrimoines Programme n° 175 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p032-t237 pages=32 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Demandées pour 2019 | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Demandés pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -796,10 +786,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2019 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2019. L'impact des dispositions fiscales de ce dernier sur les recettes 2019 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (14)
-
-<!-- tableau id=p033-t352 pages=33-34 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (14)
+<!-- tableau id=p033-t352 pages=33-34 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (14)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2017 | Chiffrage pour 2018 | Chiffrage pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -833,10 +822,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (14)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p035-t224 pages=35 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -851,10 +838,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (14)
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### MESURES DE TRANSFERTS
-
 <!-- tableau id=p035-t482 pages=35 -->
-MESURES DE TRANSFERTS
+- **Titre** : MESURES DE TRANSFERTS
 
 |  | Crédits › T2 hors CAS Pensions | Crédits › T2 CAS Pensions | Crédits › Total T2 | Crédits › Hors T2 AE | Crédits › Hors T2 CP | Crédits › Total AE | Crédits › Total CP | Emplois › ETPT ministériels | Emplois › ETPT Hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -904,7 +889,9 @@ La construction du centre de conservation et de ressources (CCR) du Musée des c
 
 Le bâtiment du CCR du MuCEM a été livré le 31 août 2012. Le coût du projet a été revu à la hausse suite à la livraison du bâtiment et l’échéancier du PPP a été actualisé afin de prendre en compte les dépenses réellement effectuées. Le versement des loyers a débuté en 2012. Le montant du loyer prend en compte le financement de l’investissement et du dédit (34,7 M€ en AE et 29,9 M€ en CP), des frais financiers (21,9 M€) et du fonctionnement pendant les 25 années du contrat (35,6 M€), soit un coût total de 92,2 M€ à l’issue de celui-ci en 2037.
 
-<!-- tableau id=p036-t677 pages=36 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+<!-- tableau id=p036-t677 pages=36 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Unité** : (en millions d’euros)
+
 |  |  | Années antérieures | 2017 | 2018 | 2019 | 2020 | 2021 et années postérieures | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | Autorisations d’engagement | 34,7 | 0 | 0 | 0 |  |  | 34,7 |
@@ -929,7 +916,7 @@ Les coûts annuels du PPP se répartissent comme suit :
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p037-t242 pages=37 -->
-CPER 2007-2014
+- **Titre** : CPER 2007-2014
 
 | Action / Opérateur | CPER 2007-2014 (rappel du montant contractualisé) | AE engagées au 31/12/2018 | CP réalisés au 31/12/2018 | CP demandés pour 2019 | CP sur engage-ments à couvrir après 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -941,7 +928,7 @@ CPER 2007-2014
 <!-- /tableau -->
 
 <!-- tableau id=p037-t391 pages=37 -->
-CPER 2015-2020
+- **Titre** : CPER 2015-2020
 
 | Action / Opérateur | CPER 2015-2020 (rappel du montant contractualisé) | AE engagées au 31/12/2018 | CP réalisés au 31/12/2018 | AE demandées pour 2019 | CP demandés pour 2019 | CP sur engage-ments à couvrir après 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -977,10 +964,9 @@ Les exemples suivants peuvent être cités parmi les principales opérations qui
 
 - pour les monuments historiques : le fort Vauban de Briançon en Provence-Alpes-Côte d’Azur, l’abbaye de Noirlac en Centre-Val-de-Loire, la restauration de la partie monuments historiques du musée des beaux-arts de Dijon en Bourgogne-Franche-Comté, le château de Valençay en Centre-Val-de-Loire, le collège des jésuites de Cambrai en Hauts-de-France, le château Gaillon en Normandie, le théâtre antique d’Orange en Provence-Alpes-Côte d’Azur, ou encore la restauration de la flèche de la cathédrale de Rouen en Normandie – pour les musées : l’aménagement du pôle d’étude et de conservation des collections des musées de Strasbourg en Grand-Est, musée Guéret en Nouvelle Aquitaine ou encore l’extension du musée de la Piscine de Roubaix en Hauts-de-France – pour les archives : les archives du site de Rémire-Montjoly dans le cadre du projet de la Maison des cultures et des mémoires de la Guyane (MCMG).
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p038-t467 pages=38-39 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p038-t467 pages=38-39 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2019 | CP PLF 2019 |
 | --- | --- | --- |
@@ -1052,20 +1038,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2018
-
 <!-- tableau id=p040-t191 pages=40 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2018
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 (RAP 2017) | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 y.c. travaux de fin de gestion postérieurs au RAP 2017 | AE LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | CP LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2018 |
 | --- | --- | --- | --- | --- |
 | 638 702 166 |  | 994 978 087 | 916 824 105 | 716 856 148 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p040-t308 pages=40 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2018 | CP 2019 › CP demandés sur AE antérieures à 2019 CP PLF / CP FDC et ADP | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2019 | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2019 | CP au-delà de 2021 › Estimation des CP au-delà de 2021 sur AE antérieures à 2019 |
 | --- | --- | --- | --- | --- |
@@ -1096,10 +1078,8 @@ La prévision de consommation de CP en 2019 sur AE engagées antérieurement s�
 
 ACTION N° 01 45,8 %
 
-### Monuments Historiques et patrimoine monumental
-
 <!-- tableau id=p041-t222 pages=41 -->
-Monuments Historiques et patrimoine monumental
+- **Titre** : Monuments Historiques et patrimoine monumental
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1144,10 +1124,8 @@ Une politique de diversification des publics est systématiquement conduite dans
 
 Cette mission d’ouverture à un large public est partagée par le Centre des monuments nationaux (CMN), mais également par les établissements comme Versailles, le Louvre, la Cité de l’architecture et du patrimoine, Fontainebleau, Chambord, ainsi que les services à compétence nationale de Compiègne ou de Pau, qui assurent eux-mêmes l’accueil du public. La Médiathèque de l’architecture et du patrimoine (MAPA) assure quant à elle la collecte, la conservation et la communication au public et aux chercheurs d’une documentation très riche sur les monuments historiques.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p042-t529 pages=42 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1308,10 +1286,8 @@ Les dépenses d’intervention s’élèvent à 1,70 M€ en AE=CP. Elles sont d
 
 ACTION N° 02 3,1 %
 
-### Architecture et espaces protégés
-
 <!-- tableau id=p048-t281 pages=48 -->
-Architecture et espaces protégés
+- **Titre** : Architecture et espaces protégés
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1373,10 +1349,8 @@ Une expérimentation nationale « villes patrimoniales », issue du rapport remi
 
 Les services du ministère de la Culture sont très impliqués et travaillent en lien étroit avec les collectivités territoriales qui placent la valorisation du patrimoine au cœur de leur action. Le plan national « Action cœur de ville », lancé le 17 avril 2018, est ainsi destiné à accompagner 222 collectivités territoriales dans le cadre d’une convention sur 5 ans afin de définir leur projet de territoire et mettre en œuvre des actions. Sur ces 222 villes sélectionnées, près de 60 % sont dotées de sites patrimoniaux remarquables et près de 30 % ont leur cœur de ville situé en abords de monuments historiques (plus de 1000 monuments historiques). Ce projet doit favoriser notamment la réhabilitation et la requalification de l’habitat ancien, le renforcement du tissu commercial et économique, l'amélioration de la qualité et du cadre vie. Les services du ministère de la Culture sont des partenaires permettant la mise en œuvre de ce plan national.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p050-t277 pages=50 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1498,10 +1472,8 @@ La politique territoriale des musées vise à irriguer les régions de projets c
 
 - une articulation entre les projets et actions des musées nationaux et des musées territoriaux en matière d’expositions, de dépôt de collections nationales et de collaborations scientifiques.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p053-t369 pages=53 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1564,7 +1536,7 @@ a) Les opérateurs ayant essentiellement une activité muséale : Louvre, Branly
 - l’enrichissement des collections publiques.
 
 <!-- tableau id=p054-t596 pages=54 -->
-Les subventions pour charges de service public de ces opérateurs s’élèvent à 153,76 M€ en AE=CP répartis comme suit :
+- **Titre** : Les subventions pour charges de service public de ces opérateurs s’élèvent à 153,76 M€ en AE=CP répartis comme suit :
 
 | M€ › Opérateur | Fonctionnement › AE=CP |
 | --- | --- |
@@ -1585,7 +1557,7 @@ Les subventions pour charges de service public de ces opérateurs s’élèvent 
 ### b) Les opérateurs ayant une activité non exclusivement muséale : Centre national d’art et de culture – Georges-Pompidou, Les Arts décoratifs et l’Établissement Public du Palais de la Porte Dorée – Cité nationale de l’histoire de l’immigration (EPPPD-CNHI).
 
 <!-- tableau id=p055-t188 pages=55 -->
-Les crédits de fonctionnement pour charges de service public de ces opérateurs s’élèvent à 89,88 M€ en AE=CP et se répartissent comme suit :
+- **Titre** : Les crédits de fonctionnement pour charges de service public de ces opérateurs s’élèvent à 89,88 M€ en AE=CP et se répartissent comme suit :
 
 | M€ › Opérateur | Fonctionnement › AE=CP |
 | --- | --- |
@@ -1598,7 +1570,7 @@ Les crédits de fonctionnement pour charges de service public de ces opérateurs
 ### c) Les opérateurs non « musées » : Institut national d’histoire de l’art et Réunion des musées nationaux– Grand- Palais
 
 <!-- tableau id=p055-t363 pages=55 -->
-Les crédits de subvention pour charges de service public de ces opérateurs s’élèvent à 25,41 M€ en AE=CP.
+- **Titre** : Les crédits de subvention pour charges de service public de ces opérateurs s’élèvent à 25,41 M€ en AE=CP.
 
 | M€ › Opérateur | Fonctionnement › AE=CP |
 | --- | --- |
@@ -1666,7 +1638,7 @@ La programmation 2019 est consacrée au financement de suites d’opérations ai
 - Crédits centraux (fonctionnement) : 0,67 M€ en AE=CP
 
 <!-- tableau id=p057-t193 pages=57 -->
-Les crédits centraux se répartissent comme suit :
+- **Titre** : Les crédits centraux se répartissent comme suit :
 
 | Destination de la subvention | AE=CP |
 | --- | --- |
@@ -1696,10 +1668,8 @@ Par ailleurs, des subventions spécifiques sont prévues pour :
 | Total | 11,54 |
 <!-- /tableau -->
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p057-t597 pages=57 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | M€ › Opérateur | Investissement › AE | Investissement › CP |
 | --- | --- | --- |
@@ -1724,10 +1694,8 @@ Ces crédits permettent de financer les investissements des établissements suiv
 
 ACTION N° 04 2,9 %
 
-### Patrimoine archivistique et célébrations nationales
-
 <!-- tableau id=p058-t237 pages=58 -->
-Patrimoine archivistique et célébrations nationales
+- **Titre** : Patrimoine archivistique et célébrations nationales
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1772,10 +1740,8 @@ Il abrite la mission aux commémorations nationales. Chargée d’établir la li
 
 Le ministère a lancé en 2018 une réflexion visant à clarifier le statut, le fonctionnement et les publications du Haut Comité aux Commémorations nationales. La ministre a confié à Danièle Sallenave, présidente du Haut Comité et membre de l’Académie française, la mission de piloter cette réflexion.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p059-t516 pages=59 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1808,7 +1774,7 @@ Les dépenses de fonctionnement courant (crédits centraux), prévues à hauteur
 Ces dépenses comprennent notamment les dépenses de conditionnement des archives servant à garantir la protection des documents contre les dommages causés par le temps et par les manipulations lors de la consultation.
 
 <!-- tableau id=p060-t172 pages=60 -->
-Les dépenses de fonctionnement courant sont réparties de la façon suivante entre ces services :
+- **Titre** : Les dépenses de fonctionnement courant sont réparties de la façon suivante entre ces services :
 
 | Destination des crédits (M€) | AE | CP |
 | --- | --- | --- |
@@ -1864,10 +1830,8 @@ Investissement 4,0 M€ en AE=CP sont destinés aux services d’archives dépar
 
 ACTION N° 08 1,0 %
 
-### Acquisition et enrichissement des collections publiques
-
 <!-- tableau id=p061-t498 pages=61 -->
-Acquisition et enrichissement des collections publiques
+- **Titre** : Acquisition et enrichissement des collections publiques
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1896,10 +1860,8 @@ Pour remplir ces objectifs, l’État s’est doté d’un ensemble de moyens d�
 
 Afin de conforter l’attractivité des musées sur le territoire, le ministère de la Culture favorise également les politiques d’acquisition des collectivités territoriales, par des actions de veille et d’expertise technique, ainsi que par un soutien financier apporté aux projets les plus significatifs. Ce soutien passe, dans toutes les régions, par les Fonds régionaux d’acquisition pour les musées (FRAM), abondés conjointement par l’État et les Régions. Les projets d’acquisition les plus remarquables peuvent quant à eux bénéficier du Fonds du patrimoine.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p062-t353 pages=62 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1959,10 +1921,8 @@ Dans les musées nationaux ayant le statut d’opérateur, d’autres sources de
 
 ACTION N° 09 13,3 %
 
-### Patrimoine archéologique
-
 <!-- tableau id=p064-t219 pages=64 -->
-Patrimoine archéologique
+- **Titre** : Patrimoine archéologique
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2021,10 +1981,8 @@ Ces missions sont assurées par les services régionaux de l’archéologie (SRA
 
 - garantir une gestion de qualité des collections archéologiques, de leur conservation préventive et en faciliter les études par la création de centres de conservation et d’études du patrimoine archéologique sur l’ensemble du territoire.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p065-t567 pages=65 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2051,7 +2009,7 @@ Les crédits de l’action 09 « Patrimoine archéologique » se répartissent e
 ### A) SOUTIEN AUX OPÉRATIONS D’ARCHÉOLOGIE PRÉVENTIVE :
 
 <!-- tableau id=p066-t166 pages=66 -->
-Ces crédits, à hauteur de 117,79 M€ en AE=CP, sont destinés à financer les opérations d’archéologie préventive.
+- **Titre** : Ces crédits, à hauteur de 117,79 M€ en AE=CP, sont destinés à financer les opérations d’archéologie préventive.
 
 | Tableau général des crédits dédiés aux opérations d’archéologie préventive - Par nature de crédits (en M€) | AE | CP |
 | --- | --- | --- |
@@ -2116,17 +2074,17 @@ Les crédits d’intervention centraux sont constitués de 0,60 M€ en AE=CP et
 <!-- p. 68 -->
 <!-- entete-page: 68 Patrimoines Programme n° 175 OPÉRATEURS PLF 2019 -->
 
-## OPÉRATEURS
-
 <!-- tableau id=p068-t127 pages=68 -->
-OPÉRATEURS
+- **Titre** : OPÉRATEURS
 
 |  |
 | --- |
 | Le volet « Opérateurs » des projets annuels de performance évolue au PLF 2019. Ainsi, les états financiers des opérateurs (budget initial 2018 par destination pour tous les opérateurs, budget initial 2018 en comptabilité budgétaire pour les opérateurs soumis à la comptabilité budgétaire et budget initial 2018 en comptabilité générale pour les opérateurs non soumis à la comptabilité budgétaire) ne seront plus publiés dans le PAP mais le seront, sans commentaires, dans le « jaune opérateurs » et les fichiers plats correspondants en open data sur le site « data.gouv.fr ». RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT |
 <!-- /tableau -->
 
-<!-- tableau id=p068-t267 pages=68 unite="(en milliers d’euros)" -->
+<!-- tableau id=p068-t267 pages=68 -->
+- **Unité** : (en milliers d’euros)
+
 | Nature de la dépense | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Subvention pour charges de service public | 371 009 | 371 009 | 376 689 | 376 689 |
@@ -2142,10 +2100,8 @@ Le montant 2019 des dotations en fonds propres des opérateurs affiche un écart
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
-
 <!-- tableau id=p069-t186 pages=69 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 
 | Intitulé de l’opérateur | Réalisation 2017 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2018 › ETPT rémunérés par ce programme (2) | LFI 2018 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2018 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2018 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2019 › ETPT rémunérés par ce programme (2) | PLF 2019 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2019 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2019 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2172,10 +2128,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 
 (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES
-
 <!-- tableau id=p069-t652 pages=69-70 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES
 
 | Intitulé de l’opérateur | Réalisation 2017 (1) | LFI 2018 (3) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -2198,10 +2152,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES
 
 (1)  La réalisation 2017 reprend la présentation du RAP 2017. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3)  La LFI 2018 fait référence aux plafonds votés en Loi de finances initiale 2018 ou, le cas échéant, en Loi de finances rectificative 2018.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p070-t274 pages=70 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -2254,10 +2206,9 @@ La programmation sera principalement marquée au printemps par une exposition co
 <!-- p. 72 -->
 <!-- entete-page: 72 Patrimoines Programme n° 175 OPÉRATEURS PLF 2019 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p072-t146 pages=72 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p072-t146 pages=72 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2271,10 +2222,9 @@ FINANCEMENT DE L’ÉTAT
 
 En PLF 2019, la subvention pour charges de service public augmente de 96 k€ pour s’établir à 17,52 M€ afin de conforter l’établissement dans ses missions. Le niveau de la dotation en fonds propres est en reconduction par rapport à la LFI 2018, soit 810 k€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p072-t391 pages=72 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p072-t391 pages=72 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -2317,10 +2267,9 @@ En 2016, le CMN a été désigné comme utilisateur unique de l’hôtel de la M
 
 En 2018, le CMN a été désigné pour mener à bien le projet présidentiel de restauration et de création d’un lieu dédié à la francophonie dans le château royal de Villers-Cotterêts. A ce titre, 55 M€ en AE et 10 M€ en CP ont été budgétisés en PLF 2019, pour être délégués au CMN en cours de gestion. Le site, restauré et valorisé, célébrera la langue française comme source de création et d’innovation, d’éducation, de formation et d’insertion sociale, ainsi que comme facteur d’épanouissement intellectuel et esthétique tant individuel que collectif.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p073-t526 pages=73 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p073-t526 pages=73 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2343,10 +2292,9 @@ En PLF 2019, la subvention pour charges de service public augmente de 1,86 M€.
 
 - la consolidation du transfert en rémunération des agents titularisés au titre du dispositif « Sauvadet » fin 2017 et en 2018, du programme 175 « Patrimoines » (hors T2) vers le programme 224 « Transmission des savoirs et démocratisation de la culture » (titre 2). La dotation en fonds propres est reconduite en PLF 2019 au même niveau qu’en LFI 2018.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p074-t238 pages=74 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p074-t238 pages=74 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -2409,10 +2357,9 @@ L’établissement présente annuellement un plan d’action et un bilan de sa p
 
 Après une année 2018 consacrée au démarrage du chantier de rénovation des escaliers mécaniques de la façade (la « Chenille »), l’année 2019 sera marquée par la poursuite d’études préalables en vue d’un schéma directeur de travaux global. Au printemps, le nouveau Centre Pompidou Provisoire à Shanghai ouvrira ses portes au public. Enfin, le Centre poursuivra les efforts engagés afin de maîtriser l’évolution de ses charges de fonctionnement et de personnel, de renforcer le pilotage budgétaire de ses expositions et de développer ses ressources propres.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p075-t481 pages=75 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p075-t481 pages=75 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2431,10 +2378,9 @@ La dotation en fonds propres augmente de 7 M€ en autorisations d’engagement 
 <!-- p. 76 -->
 <!-- entete-page: 76 Patrimoines Programme n° 175 OPÉRATEURS PLF 2019 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p076-t149 pages=76 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p076-t149 pages=76 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -2467,10 +2413,9 @@ En 2019, l’établissement présentera une programmation riche et diversifiée 
 <!-- p. 77 -->
 <!-- entete-page: PLF 2019 OPÉRATEURS Programme n° 175 Patrimoines 77 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p077-t172 pages=77 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p077-t172 pages=77 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2486,10 +2431,9 @@ FINANCEMENT DE L’ÉTAT
 
 Le niveau de la subvention pour charges de service public, versée par le programme 175 « Patrimoines » et prévue en PLF 2019, diminue en base de 666 k€ par rapport à la LFI 2018. Une subvention d'acquisition (action 8 - titre 7) est créée à hauteur de 285 k€. En gestion 2019, l’établissement se verra attribuer de la part du ministère de la culture une subvention nette de gel de 22,0 M€ (AE=CP) en fonctionnement et de 0,9 M€ (AE=CP) en investissement.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p077-t467 pages=77 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p077-t467 pages=77 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -2524,10 +2468,9 @@ La présidente de l’établissement, nommée le 31 août 2011, a été recondui
 
 L’EPV poursuivra en 2019 la réalisation des travaux de la deuxième phase du schéma directeur. La réouverture au public des appartements de la Reine (corps central sud) après trois ans de travaux est prévue en tout début d’année, tandis que la restauration de l’ancien château d’eau devrait s’achever dans l’année. Des interventions préalables au lancement des travaux du corps central nord du château sont prévues en 2019, afin de calibrer un phasage de l’opération visant à limiter autant que possible la fermeture au public de ces espaces prestigieux (chambre du Roi). L’EPV continuera par ailleurs en 2019 la restauration de la Chapelle royale, financée par mécénat, et dont l’achèvement est prévu en 2021.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p078-t587 pages=78 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p078-t587 pages=78 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2546,10 +2489,9 @@ En PLF 2019, le niveau de la dotation en fonds propres enregistre une diminution
 <!-- p. 79 -->
 <!-- entete-page: PLF 2019 OPÉRATEURS Programme n° 175 Patrimoines 79 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p079-t149 pages=79 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p079-t149 pages=79 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -2584,10 +2526,9 @@ Le château de Fontainebleau maintiendra en 2019 ses efforts en matière de dév
 <!-- p. 80 -->
 <!-- entete-page: 80 Patrimoines Programme n° 175 OPÉRATEURS PLF 2019 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p080-t159 pages=80 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p080-t159 pages=80 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2602,10 +2543,9 @@ FINANCEMENT DE L’ÉTAT
 
 En PLF 2019, la subvention pour charges de service public (2,7 M€) et la dotation en fonds propres (12 M€ en AE et 11 M€ en CP) sont en reconduction par rapport à 2018.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p080-t391 pages=80 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p080-t391 pages=80 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -2652,10 +2592,9 @@ Les enjeux de l’année 2019 seront les suivants :
 
 -consolider la position de l’Inrap sur le marché des fouilles ; -poursuivre la mise en œuvre des engagements actés par l’Autorité de la concurrence dans sa décision n°17-D-09 du 1er juin 2017 (actions de formation entreprises en droit de la concurrence à destination des agents de l’Inrap, travaux liés au déploiement de la nouvelle comptabilité analytique assurant la stricte séparation comptable des activités de l’Institut, audit de la comptabilité analytique par un auditeur indépendant, restitution annuelle à l’Autorité de la concurrence d’une synthèse de la comptabilité analytique de l’Inrap).
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p081-t613 pages=81 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p081-t613 pages=81 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2673,10 +2612,9 @@ En PLF 2019, les niveaux des subventions pour charges de service public et de la
 <!-- p. 82 -->
 <!-- entete-page: 82 Patrimoines Programme n° 175 OPÉRATEURS PLF 2019 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p082-t149 pages=82 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p082-t149 pages=82 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -2694,10 +2632,9 @@ Le plafond des emplois rémunérés par l’établissement enregistre une diminu
 
 ### Musée des arts décoratifs
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p082-t410 pages=82 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p082-t410 pages=82 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2709,10 +2646,9 @@ FINANCEMENT DE L’ÉTAT
 
 La subvention pour charges de service public (15,17 M€) et la dotation en fonds propres (1,16 M€) en PLF 2019 sont en reconduction par rapport à 2018.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p082-t609 pages=82 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p082-t609 pages=82 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -2745,10 +2681,9 @@ Le président, nommé en septembre 2014 pour un mandat de 5 ans, dispose d’une
 
 Le MuCEM maintiendra en 2019 ses efforts en matière de développement des ressources propres, en poursuivant sa stratégie mécénat, soutenue notamment par la création récente du Club MuCEM. Il présentera une programmation culturelle exigeante (« On danse ? », « Jean Dubuffet, un barbare en Europe », « Le temps de l’île » et « Giono ») et contribuera à l’enrichissement de l’offre culturelle à Marseille en proposant de nombreux évènements (performances, spectacles de danse, concerts, projections cinématographiques, conférences…). L’investissement du musée en faveur de l’éducation artistique et culturelle sera poursuivi en lien avec la programmation en cours (« Les jeunes font leur musée », « Mixdanse »).
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p083-t684 pages=83 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p083-t684 pages=83 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2765,10 +2700,9 @@ La subvention pour charges de service public (SCSP) et la dotation en fonds prop
 
 En gestion 2019, l’établissement se verra attribuer par le ministère de la culture une subvention nette de gel de 17,6 M€ (AE=CP) en fonctionnement et de 1,1 M€ (AE=CP) en investissement.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p084-t230 pages=84 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p084-t230 pages=84 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -2811,10 +2745,9 @@ La riche programmation des expositions à Orsay (« Picasso, bleu et rose » en 
 
 Le plan pluriannuel d’investissement comporte des dépenses permettant l’accueil de la donation exceptionnelle des époux Hays dans les murs du musée d’Orsay dans les prochaines années, impliquant la création de nouveaux espaces muséographiques, ainsi qu’un transfert de la bibliothèque et de la documentation vers les espaces de l’Hôtel de Mailly-Nesle, situés au n°29, quai Voltaire à Paris.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p085-t347 pages=85 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p085-t347 pages=85 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2828,10 +2761,9 @@ FINANCEMENT DE L’ÉTAT
 
 En PLF 2019, la subvention pour charges de service public (SCSP) évolue en base de +265 k€ par rapport à la LFI 2018. Elle intègre le transfert de +10 k€ en provenance du programme 224 « Transmission des savoirs et démocratisation de la culture » dans le cadre de la mise en œuvre du plan de rattrapage indemnitaire ministériel concernant les agents titulaires affectés au musée d’Orsay. Elle s’élève ainsi à 7 695 k€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p085-t596 pages=85 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p085-t596 pages=85 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -2866,10 +2798,9 @@ Le Louvre maintiendra en 2019 ses efforts en vue de maîtriser ses dépenses de 
 
 Le musée poursuivra également la rénovation du palais sur le plan technique (mise aux normes de sécurité des équipements, refonte de la signalétique, rénovation des salles étrusques, etc.), ainsi que les travaux d'entretien du jardin des Tuileries. Par ailleurs, le projet de construction d’un centre de réserves à Lens se poursuivra pour une livraison courant 2019, en vue du transfert des collections actuellement situées dans des réserves en zone inondable.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p086-t602 pages=86 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p086-t602 pages=86 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2884,10 +2815,9 @@ En PLF 2019, le niveau de la subvention pour charges de service public (94,2 M�
 <!-- p. 87 -->
 <!-- entete-page: PLF 2019 OPÉRATEURS Programme n° 175 Patrimoines 87 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p087-t162 pages=87 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p087-t162 pages=87 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -2905,10 +2835,9 @@ En PLF 2019, le plafond des emplois rémunérés par l’opérateur enregistre u
 
 ### Musée Guimet
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p087-t423 pages=87 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p087-t423 pages=87 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2920,10 +2849,9 @@ FINANCEMENT DE L’ÉTAT
 
 La subvention pour charges de service public est reconduite en PLF 2019 (3 847 k€), de même que la dotation en fonds propres (1 165 k€).
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p087-t609 pages=87 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p087-t609 pages=87 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -2948,10 +2876,9 @@ Les plafonds des emplois rémunérés par l’opérateur (51 ETPT) et par l’É
 
 ### Musée Henner-Moreau
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p088-t207 pages=88 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p088-t207 pages=88 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2963,10 +2890,9 @@ FINANCEMENT DE L’ÉTAT
 
 La subvention pour charges de service public et la dotation en fonds propres en PLF 2019 sont en reconduction par rapport à 2018. Elles s’élèvent respectivement à 789 k€ et 50 k€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p088-t406 pages=88 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p088-t406 pages=88 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -2988,10 +2914,9 @@ Le plafond des emplois rémunérés par l’opérateur, fixé à 4 ETPT, est sta
 
 ### Musée Picasso
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p088-t703 pages=88 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p088-t703 pages=88 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3006,10 +2931,9 @@ FINANCEMENT DE L’ÉTAT
 
 En PLF 2019, la subvention pour charges de service public (3,6 M€) est reconduite par rapport à 2018, de même que la dotation en fonds propres (288 k€).
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p089-t200 pages=89 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p089-t200 pages=89 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -3060,10 +2984,9 @@ La présidente de l’établissement, Sylvie Hubac, a quitté ses fonctions en j
 
 L’établissement poursuivra en 2019 sa politique de maîtrise des dépenses et de développement de ses recettes culturelles et commerciales. Il poursuivra la préparation du chantier du schéma directeur de restauration et d’aménagement du Grand Palais. Il continuera le déploiement du plan d’actions relatif aux librairies-boutiques présenté en conseil d’administration fin 2016, et dont les résultats s’avèrent encourageants. L'établissement proposera, au sein des Galeries nationales du Grand Palais, une programmation mêlant originalité (« La Lune », « Rouge - art et utopie au pays des Soviets 1917-1953 », etc.) et rétrospectives d’envergure (Henri de Toulouse-Lautrec, Le Greco, etc.). Cinq expositions seront par ailleurs organisées dans les musées services à compétence nationale (SCN).
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p090-t288 pages=90 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p090-t288 pages=90 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3083,10 +3006,9 @@ FINANCEMENT DE L’ÉTAT
 
 En PLF 2019, la subvention pour charges de service public diminue de 47 k€ pour tenir compte du transfert d’un emploi à la Cité de la Céramique consécutif à l’affectation d’un agent au musée national Adrien Dubouché. Le niveau de la dotation en fonds propres augmente de 50 M€ en AE au titre du financement du schéma directeur de rénovation et d'aménagement du Grand Palais. Le niveau de crédits de paiement est en reconduction par rapport à la LFI 2018 (9 M€).
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p090-t636 pages=90 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p090-t636 pages=90 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -3126,10 +3048,9 @@ Fort de l’augmentation de sa fréquentation, l’EPPD s’attachera à poursui
 <!-- p. 92 -->
 <!-- entete-page: 92 Patrimoines Programme n° 175 OPÉRATEURS PLF 2019 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p092-t159 pages=92 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p092-t159 pages=92 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3151,10 +3072,9 @@ FINANCEMENT DE L’ÉTAT
 
 La subvention pour charges de service public (4 543 k€) et la dotation en fonds propres (650 k€) relevant du programme 175 « Patrimoines » sont en reconduction en PLF 2019 par rapport à 2018. Il en est de même pour la subvention pour charges de service public provenant du programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » (2,37M€).
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p092-t528 pages=92 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p092-t528 pages=92 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -3292,7 +3212,7 @@ Le ministère de la Culture favorise la création et la production d’œuvres e
 ### INDICATEUR 1.1 Place de la création dans la programmation des structures de production subventionnées
 
 <!-- tableau id=p097-t340 pages=97 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3323,7 +3243,7 @@ Les indicateurs 2.1 et 2.2 mesurent l’équilibre financier des principaux opé
 ### INDICATEUR 2.1 Équilibre financier des opérateurs
 
 <!-- tableau id=p098-t271 pages=98 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3351,7 +3271,7 @@ Par ailleurs, les structures sont encouragées à développer la part de l’aut
 ### INDICATEUR 2.2 Promotion de l'emploi artistique
 
 <!-- tableau id=p099-t306 pages=99 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3383,7 +3303,7 @@ Le ministère de la Culture entend développer la fréquentation des lieux cultu
 ### INDICATEUR 3.1 Fréquentation des lieux subventionnés
 
 <!-- tableau id=p100-t435 pages=100 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3419,7 +3339,7 @@ La France est aujourd’hui globalement bien équipée en lieux de diffusion. En
 ### INDICATEUR 4.1 Effort de diffusion territoriale
 
 <!-- tableau id=p102-t331 pages=102 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3443,7 +3363,7 @@ Conformément à leur mission de diffusion, les FRAC continuent d’investir les
 ### INDICATEUR 4.2 Intensité de représentation et de diffusion des spectacles
 
 <!-- tableau id=p103-t245 pages=103 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3466,10 +3386,8 @@ Le sous-indicateur mesure la durée d’exploitation moyenne des spectacles sur 
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2019 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p104-t255 pages=104 -->
-2019 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3478,10 +3396,8 @@ Le sous-indicateur mesure la durée d’exploitation moyenne des spectacles sur 
 | Total | 291 749 062 | 33 647 000 | 445 374 846 | 13 126 000 | 783 896 908 | 600 000 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p104-t419 pages=104 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3495,10 +3411,8 @@ Le sous-indicateur mesure la durée d’exploitation moyenne des spectacles sur 
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p105-t255 pages=105 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3507,10 +3421,8 @@ Le sous-indicateur mesure la durée d’exploitation moyenne des spectacles sur 
 | Total | 290 159 143 | 89 941 000 | 455 290 448 | 13 126 000 | 848 516 591 | 200 000 |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p105-t418 pages=105 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3522,10 +3434,8 @@ Le sous-indicateur mesure la durée d’exploitation moyenne des spectacles sur 
 <!-- p. 106 -->
 <!-- entete-page: 106 Création Programme n° 131 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p106-t237 pages=106 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Demandées pour 2019 | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Demandés pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -3555,10 +3465,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2019 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2019. L'impact des dispositions fiscales de ce dernier sur les recettes 2019 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (8)
-
-<!-- tableau id=p107-t352 pages=107-108 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (8)
+<!-- tableau id=p107-t352 pages=107-108 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (8)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2017 | Chiffrage pour 2018 | Chiffrage pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -3584,10 +3493,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (8)
 <!-- p. 108 -->
 <!-- entete-page: 108 Création Programme n° 131 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
-
-<!-- tableau id=p108-t353 pages=108 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
+<!-- tableau id=p108-t353 pages=108 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage pour 2017 | Chiffrage pour 2018 | Chiffrage pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -3605,10 +3513,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p109-t224 pages=109 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3623,10 +3529,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 
 Action 02 « Soutien à la création, à la production et à la production des arts plastiques » : changement d’intitulé de l’action, à compter du PLF 2019. L’actions 02 s’intitule désormais « Soutien à la création, à la production et à la diffusion des arts visuels ».
 
-### MESURES DE TRANSFERTS
-
 <!-- tableau id=p109-t518 pages=109 -->
-MESURES DE TRANSFERTS
+- **Titre** : MESURES DE TRANSFERTS
 
 |  | Crédits › T2 hors CAS Pensions | Crédits › T2 CAS Pensions | Crédits › Total T2 | Crédits › Hors T2 AE | Crédits › Hors T2 CP | Crédits › Total AE | Crédits › Total CP | Emplois › ETPT ministériels | Emplois › ETPT Hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3653,7 +3557,7 @@ Le solde des transferts concernant le programme « Création » s’élève à 2
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p110-t327 pages=110 -->
-CPER 2007-2014
+- **Titre** : CPER 2007-2014
 
 | Action / Opérateur | CPER 2007-2014 (rappel du montant contractualisé) | AE engagées au 31/12/2018 | CP réalisés au 31/12/2018 | CP demandés pour 2019 | CP sur engage-ments à couvrir après 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -3663,7 +3567,7 @@ CPER 2007-2014
 <!-- /tableau -->
 
 <!-- tableau id=p110-t451 pages=110 -->
-CPER 2015-2020
+- **Titre** : CPER 2015-2020
 
 | Action / Opérateur | CPER 2015-2020 (rappel du montant contractualisé) | AE engagées au 31/12/2018 | CP réalisés au 31/12/2018 | AE demandées pour 2019 | CP demandés pour 2019 | CP sur engage-ments à couvrir après 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3673,7 +3577,7 @@ CPER 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p110-t589 pages=110 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | CP demandés pour 2019 | CP sur engagements à couvrir après 2019 |
 | --- | --- |
@@ -3691,10 +3595,9 @@ Les crédits CPER demandés en 2019 permettront à l’État d’accompagner des
 <!-- p. 111 -->
 <!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 111 -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p111-t218 pages=111-112 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p111-t218 pages=111-112 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2019 | CP PLF 2019 |
 | --- | --- | --- |
@@ -3761,20 +3664,16 @@ Ces éléments expliquent l’écart constaté entre la somme des subventions po
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2018
-
 <!-- tableau id=p113-t191 pages=113 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2018
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 (RAP 2017) | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 y.c. travaux de fin de gestion postérieurs au RAP 2017 | AE LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | CP LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2018 |
 | --- | --- | --- | --- | --- |
 | 52 087 757 |  | 853 793 015 | 779 242 364 | 126 638 408 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p113-t308 pages=113 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2018 | CP 2019 › CP demandés sur AE antérieures à 2019 CP PLF / CP FDC et ADP | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2019 | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2019 | CP au-delà de 2021 › Estimation des CP au-delà de 2021 sur AE antérieures à 2019 |
 | --- | --- | --- | --- | --- |
@@ -3786,10 +3685,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2018
 | Totaux | 782 914 759 | 56 907 677 | 40 603 232 | 30 709 648 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
-
 <!-- tableau id=p113-t527 pages=113 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 | CP 2019 demandés sur AE nouvelles en 2019 / AE 2019 | CP 2020 sur AE nouvelles en 2019 / AE 2019 | CP 2021 sur AE nouvelles en 2019 / AE 2019 | CP au-delà de 2021 sur AE nouvelles en 2019 / AE 2019 |
 | --- | --- | --- | --- |
@@ -3809,10 +3706,8 @@ En 2019, il s’agira pour partie de solder les opérations d’investissement d
 
 ACTION N° 01 90,1 %
 
-### Soutien à la création, à la production et à la diffusion du spectacle vivant
-
 <!-- tableau id=p114-t222 pages=114 -->
-Soutien à la création, à la production et à la diffusion du spectacle vivant
+- **Titre** : Soutien à la création, à la production et à la diffusion du spectacle vivant
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -3849,10 +3744,8 @@ Enfin, le ministère intervient dans le champ du spectacle vivant par l’adapta
 
 Les moyens obtenus au titre de 2019 permettront de financer des actions répondant aux priorités gouvernementales en termes d’accès à la culture et d’irrigation culturelle des territoires.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p115-t207 pages=115 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4143,10 +4036,8 @@ Les dotations en fonds propres de ces établissements sont stables par rapport a
 
 ACTION N° 02 9,9 %
 
-### Soutien à la création, à la production et à la diffusion des arts visuels
-
 <!-- tableau id=p125-t480 pages=125 -->
-Soutien à la création, à la production et à la diffusion des arts visuels
+- **Titre** : Soutien à la création, à la production et à la diffusion des arts visuels
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -4166,10 +4057,8 @@ Afin de favoriser la diffusion de la création sur tout le territoire, le minist
 <!-- p. 127 -->
 <!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Programme n° 131 Création 127 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p127-t156 pages=127 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4332,17 +4221,17 @@ Concernant le CNAP, la dotation en fonds propres correspond d’une part au budg
 <!-- p. 135 -->
 <!-- entete-page: PLF 2019 OPÉRATEURS Programme n° 131 Création 135 -->
 
-## OPÉRATEURS
-
 <!-- tableau id=p135-t127 pages=135 -->
-OPÉRATEURS
+- **Titre** : OPÉRATEURS
 
 |  |
 | --- |
 | Le volet « Opérateurs » des projets annuels de performance évolue au PLF 2019. Ainsi, les états financiers des opérateurs (budget initial 2018 par destination pour tous les opérateurs, budget initial 2018 en comptabilité budgétaire pour les opérateurs soumis à la comptabilité budgétaire et budget initial 2018 en comptabilité générale pour les opérateurs non soumis à la comptabilité budgétaire) ne seront plus publiés dans le PAP mais le seront, sans commentaires, dans le « jaune opérateurs » et les fichiers plats correspondants en open data sur le site « data.gouv.fr ». RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT |
 <!-- /tableau -->
 
-<!-- tableau id=p135-t267 pages=135 unite="(en milliers d’euros)" -->
+<!-- tableau id=p135-t267 pages=135 -->
+- **Unité** : (en milliers d’euros)
+
 | Nature de la dépense | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Subvention pour charges de service public | 267 622 | 267 622 | 268 532 | 268 532 |
@@ -4356,10 +4245,8 @@ OPÉRATEURS
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
-
 <!-- tableau id=p136-t186 pages=136 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 
 | Intitulé de l’opérateur | Réalisation 2017 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2018 › ETPT rémunérés par ce programme (2) | LFI 2018 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2018 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2018 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2019 › ETPT rémunérés par ce programme (2) | PLF 2019 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2019 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2019 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4385,10 +4272,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 
 (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES
-
 <!-- tableau id=p136-t592 pages=136 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES
 
 | Intitulé de l’opérateur | Réalisation 2017 (1) | LFI 2018 (3) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -4402,10 +4287,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES
 <!-- p. 137 -->
 <!-- entete-page: PLF 2019 OPÉRATEURS Programme n° 131 Création 137 -->
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p137-t151 pages=137 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -4429,10 +4312,9 @@ Rappel du schéma d’emplois 2019 en ETP -11
 
 ### Centre national de la danse
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p138-t252 pages=138 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p138-t252 pages=138 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4447,10 +4329,9 @@ FINANCEMENT DE L’ÉTAT
 
 Le niveau de la subvention pour charges de service public est reconduit au PLF 2019. Elle s’élève à 9 000 k€. La dotation en fonds propres relative aux investissements est également reconduite à hauteur de 430 k€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p138-t485 pages=138 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p138-t485 pages=138 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -4489,10 +4370,9 @@ En outre, la programmation 2018-2019 comprendra deux festivals : Jazz à la Vill
 
 Concernant l’axe patrimonial, outre les collections permanentes du Musée de la musique, trois expositions temporaires seront présentées au cours de la saison 2018-2019, consacrées aux Comédies musicales, à Robert Doisneau, et aux musiques électroniques. Par ailleurs, le projet Demos (Dispositif d’éducation musicale et orchestrale à vocation sociale) amorcera un changement d’échelle avec la mise en place d’une soixantaine d’orchestres sur le territoire national (contre 30 actuellement) à destination des jeunes enfants résidant dans des territoires prioritaires entrera dans une nouvelle phase de déploiement au niveau national avec la constitution de nouveaux orchestres sur le territoire, à horizon 2021-2022.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p139-t580 pages=139 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p139-t580 pages=139 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4510,10 +4390,9 @@ Le niveau de la subvention pour charges de service public est reconduit au PLF 2
 <!-- p. 140 -->
 <!-- entete-page: 140 Création Programme n° 131 OPÉRATEURS PLF 2019 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p140-t149 pages=140 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p140-t149 pages=140 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -4531,10 +4410,9 @@ Le plafond d’emploi de la Cité de la Musique – Philharmonie de Paris est re
 
 ### CNAP - Centre national des arts plastiques
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p140-t385 pages=140 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p140-t385 pages=140 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4546,10 +4424,9 @@ FINANCEMENT DE L’ÉTAT
 
 Le niveau de la subvention pour charges de services public est reconduit au PLF 2019. Elle s’élève à 7 417 k€. La dotation en fonds propres relative aux investissements est également reconduite à hauteur de 2 550 k€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p140-t585 pages=140 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p140-t585 pages=140 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -4578,10 +4455,9 @@ Le plafonds d’emploi du Centre national des arts plastiques est reconduit en 2
 
 ### CNV - Centre national de la chanson, des variétés et du jazz
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p141-t225 pages=141 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p141-t225 pages=141 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4598,10 +4474,9 @@ FINANCEMENT DE L’ÉTAT
 
 Le niveau de la subvention pour charge de services public est reconduit au PLF 2019. Elle s’élève à 895 k€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p141-t485 pages=141 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p141-t485 pages=141 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -4628,10 +4503,9 @@ Le plafond d’emplois du Centre national des variétés est reconduit en 2019 �
 
 - Perspectives artistiques et budgétaires 2019 Concernant l'activité artistique de la saison 2018-2019, la salle Richelieu devrait accueillir près de 380 représentations pour 5 créations, 6 reprises et la poursuite des « Greniers » (propositions artistiques autour d'un acteur, d'un poète ou d'un maître par un comédien de la Troupe). La captation d'un spectacle télévisé est prévue ainsi que la poursuite de la collaboration avec Pathé Live pour la captation et la diffusion de deux spectacles (Le petit maître corrigé et Britannicus) dans plusieurs salles de cinéma en France et à l'étranger. Le travail de transmission sera poursuivi avec l'Académie qui accueillera 9 jeunes issus des écoles supérieures d'art (6 comédiens, un metteur en scène-dramaturge, un scénographe, un costumier) et qui prendront part à la création des productions de la saison 2018-2019 et qui présenteront en fin de saison au public une pièce travaillée tout au long de leur année de résidence au Français. Enfin, la Comédie-Française poursuivra sa participation active au projet de Cité du Théâtre aux ateliers Berthier.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p142-t507 pages=142 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p142-t507 pages=142 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4652,10 +4526,9 @@ Le niveau de la subvention pour charges de service public hors mise en réserve 
 <!-- p. 143 -->
 <!-- entete-page: PLF 2019 OPÉRATEURS Programme n° 131 Création 143 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p143-t149 pages=143 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p143-t149 pages=143 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -4673,10 +4546,9 @@ Le plafond des emplois rémunérés par la Comédie Française s’établit à 4
 
 ### Ensemble intercontemporain
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p143-t405 pages=143 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p143-t405 pages=143 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4688,10 +4560,9 @@ FINANCEMENT DE L’ÉTAT
 
 Le niveau de la subvention pour charges de service public est reconduit au PLF 2019. Elle s’élève à 3 870 k€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p143-t589 pages=143 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p143-t589 pages=143 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -4722,10 +4593,9 @@ Cet opérateur gère et exploite un parc de 55 hectares, en relation avec les au
 
 Dans le cadre de son schéma de stratégie immobilière validé par le ministère de la culture le 6 août 2018, l’établissement poursuivra sa politique de réhabilitation des équipements et des bâtiments en cohérence avec les évolutions proposées de son offre, afin d’en favoriser et faciliter l’accessibilité et de les adapter aux évolutions des usages et pratiques. L’année 2019 verra notamment la réalisation de la dernière tranche de travaux de modernisation acoustique du Zénith de Paris, dont l’EPPGHV est l’autorité délégataire de service public pour le compte de l’État ainsi que par le lancement effectif de l’opération de construction d’un nouveau bâtiment d’exploitation pour 130 postes de travail, sous réserve de l’avis de la Conférence nationale de l’immobilier public (CNIP) dont il est prévu une saisine fin 2018.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p144-t596 pages=144 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p144-t596 pages=144 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4744,10 +4614,9 @@ Hors mise en réserve, le niveau de la subvention pour charges de service public
 
 L’établissement a intégré au BI 2018 les montants de subvention d’investissement dont il savait qu’ils lui seraient versés en gestion au titre de travaux de modernisation acoustique du Zéinith, des Ad’ap et du bâtiment administratif.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p145-t187 pages=145 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p145-t187 pages=145 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -4804,10 +4673,9 @@ Le contrat de performance pour la période 2019-2021 sera présenté au conseil 
 
 -préparer la fermeture du musée national de céramique (2020-2025) -mettre en œuvre le projet scientifique et culturel -mettre en œuvre le contrat de performance (2019-2021)
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p146-t352 pages=146 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p146-t352 pages=146 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4823,10 +4691,9 @@ FINANCEMENT DE L’ÉTAT
 
 Hors mise en réserve, le niveau de la subvention pour charges de service public est relevé de 100 k€ au PLF 2019 pour accompagner le transfert de deux emplois à l’opérateur. Hors mise en réserve, la dotation en fonds propres relative aux investissements est reconduite à hauteur de 410 k€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p146-t622 pages=146 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p146-t622 pages=146 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -4884,10 +4751,9 @@ La saison 2019 est construite de manière à stabiliser le modèle de l’établ
 <!-- p. 148 -->
 <!-- entete-page: 148 Création Programme n° 131 OPÉRATEURS PLF 2019 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p148-t159 pages=148 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p148-t159 pages=148 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4899,10 +4765,9 @@ FINANCEMENT DE L’ÉTAT
 
 La subvention pour charges de services public hors mise en réserve fait l’objet d’une mesure nouvelle de 800 k€, consolidant au PLF 2019 les moyens supplémentaires accordés en gestion en 2018. La dotation en fonds propres est reconduite à hauteur de 300 k€, hors mise en réserve.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p148-t370 pages=148 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p148-t370 pages=148 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -4951,10 +4816,9 @@ L’année 2019 s’ouvrira sur une nouvelle production des Troyens d’Hector B
 
 L’ensemble des projets de cette année anniversaire seront organisés avec le souci de créer une dynamique croisée entre les grands établissements publics, et entre la capitale et les régions, et seront de nature à fédérer des champs culturels variés.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p149-t470 pages=149 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p149-t470 pages=149 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4973,10 +4837,9 @@ Le niveau de la subvention pour charges de services public est reconduit au PLF 
 <!-- p. 150 -->
 <!-- entete-page: 150 Création Programme n° 131 OPÉRATEURS PLF 2019 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p150-t149 pages=150 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p150-t149 pages=150 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -4994,10 +4857,9 @@ Le plafond des emplois rémunérés par l’Opéra national de Paris s’établi
 
 ### Orchestre de Paris
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p150-t397 pages=150 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p150-t397 pages=150 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5007,10 +4869,9 @@ FINANCEMENT DE L’ÉTAT
 | Total | 7 942 | 7 942 | 7 994 | 7 994 | 7 994 | 7 994 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p150-t558 pages=150 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p150-t558 pages=150 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -5029,10 +4890,9 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 ### Théâtre national de Chaillot
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p151-t194 pages=151 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p151-t194 pages=151 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5044,10 +4904,9 @@ FINANCEMENT DE L’ÉTAT
 
 Le niveau de la subvention pour charges de service public est reconduit au PLF 2019. Elle s’élève à 13 530 k€. La dotation en fonds propres relative aux investissements est également reconduite à hauteur de 725 k€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p151-t394 pages=151 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p151-t394 pages=151 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -5065,10 +4924,9 @@ Le plafond d’emplois de l’opérateur est reconduit en 2019 à hauteur de 139
 
 ### Théâtre national de la Colline
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p151-t630 pages=151 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p151-t630 pages=151 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5085,10 +4943,9 @@ Le niveau de la subvention pour charges de service public est reconduit au PLF 2
 <!-- p. 152 -->
 <!-- entete-page: 152 Création Programme n° 131 OPÉRATEURS PLF 2019 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p152-t162 pages=152 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p152-t162 pages=152 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -5106,10 +4963,9 @@ Le plafond d’emplois du Théâtre national de la Colline est reconduit en 2019
 
 ### Théâtre national de l'Odéon
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p152-t411 pages=152 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p152-t411 pages=152 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5121,10 +4977,9 @@ FINANCEMENT DE L’ÉTAT
 
 Le niveau de la subvention pour charges de service public est reconduit au PLF 2019. Elle s’élève à 12 530 k€. La dotation en fonds propres relative aux investissements est également reconduite à hauteur de 445 k€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p152-t611 pages=152 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p152-t611 pages=152 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -5145,10 +5000,9 @@ Le plafond d’emplois de l’opérateur est reconduit en 2018 à hauteur de 131
 
 ### TNS - Théâtre national de Strasbourg
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p153-t194 pages=153 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p153-t194 pages=153 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5162,10 +5016,9 @@ FINANCEMENT DE L’ÉTAT
 
 Le niveau de la subvention pour charges de service public est reconduit au PLF 2019. Elle s’élève à 9 580 k€. La dotation en fonds propres relative aux investissements est également reconduite à hauteur de 400 k€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p153-t429 pages=153 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p153-t429 pages=153 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -5367,7 +5220,7 @@ Selon l’enquête sur l’insertion des diplômés 2017, l'insertion profession
 ### INDICATEUR 1.1 mission Taux d’insertion professionnelle des diplômés de l'enseignement supérieur Culture
 
 <!-- tableau id=p161-t572 pages=161 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5412,7 +5265,7 @@ Les actions d'EAC soutenues par le ministère bénéficient à un nombre croissa
 ### INDICATEUR 2.1 mission Part des enfants et adolescents ayant bénéficié d’une action d'éducation artistique et culturelle
 
 <!-- tableau id=p163-t419 pages=163 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5435,7 +5288,7 @@ Au vu des moyens consacrés à cette politique, la prévision est ainsi portée 
 ### INDICATEUR 2.2 Effort de développement de l'éducation artistique et culturelle dans les territoires prioritaires
 
 <!-- tableau id=p164-t232 pages=164 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5480,7 +5333,7 @@ L'atteinte de l'objectif est actuellement mesurée par six indicateurs soit 67 %
 ### INDICATEUR 3.1 Coût des fonctions soutien par ETP (hors charges immobilières)
 
 <!-- tableau id=p165-t357 pages=165 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5498,7 +5351,7 @@ Le coût moyen des fonctions de soutien par ETPT varie en fonction de l’exécu
 ### INDICATEUR 3.2 transversal Ratio d'efficience de la gestion des ressources humaines
 
 <!-- tableau id=p165-t714 pages=165 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5520,7 +5373,7 @@ Il convient de préciser que la carrière de l'ensemble des titulaires du minist
 ### INDICATEUR 3.3 transversal Ratio d'efficience bureautique
 
 <!-- tableau id=p166-t678 pages=166 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5542,7 +5395,7 @@ Conformément aux nouvelles lignes directrices de la DINSIC, l'objectif d'équip
 ### INDICATEUR 3.4 transversal Efficience de la gestion immobilière
 
 <!-- tableau id=p167-t386 pages=167 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5565,7 +5418,7 @@ Le schéma pluriannuel de stratégie immobilière (SPSI) 2015-2019 pour l’admi
 ### INDICATEUR 3.5 transversal Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- tableau id=p168-t171 pages=168 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5589,7 +5442,7 @@ La tendance à la baisse de la prévision à partir de 2019 s’explique par la 
 ### INDICATEUR 3.6 transversal Indicateur transversal d'efficience de la fonction achats
 
 <!-- tableau id=p168-t515 pages=168 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5626,10 +5479,8 @@ A noter que pour l’exécution 2017, les données définitivement arrêtées et
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2019 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p170-t255 pages=170 -->
-2019 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5642,10 +5493,8 @@ A noter que pour l’exécution 2017, les données définitivement arrêtées et
 | Total | 721 300 389 | 202 085 085 | 21 719 843 | 336 468 396 | 8 896 581 | 1 290 470 294 | 8 256 000 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p170-t478 pages=170 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5663,10 +5512,8 @@ A noter que pour l’exécution 2017, les données définitivement arrêtées et
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p171-t255 pages=171 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5678,10 +5525,8 @@ A noter que pour l’exécution 2017, les données définitivement arrêtées et
 | Total | 711 388 328 | 219 293 735 | 32 114 266 | 354 535 248 | 8 896 581 | 1 326 228 158 | 2 564 437 |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p171-t458 pages=171 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5696,10 +5541,8 @@ A noter que pour l’exécution 2017, les données définitivement arrêtées et
 <!-- p. 172 -->
 <!-- entete-page: 172 Transmission des savoirs et démocratisation de la culture Programme n° 224 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p172-t237 pages=172 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Demandées pour 2019 | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Demandés pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -5730,10 +5573,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p173-t224 pages=173 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5748,10 +5589,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### MESURES DE TRANSFERTS
-
 <!-- tableau id=p173-t490 pages=173 -->
-MESURES DE TRANSFERTS
+- **Titre** : MESURES DE TRANSFERTS
 
 |  | Crédits › T2 hors CAS Pensions | Crédits › T2 CAS Pensions | Crédits › Total T2 | Crédits › Hors T2 AE | Crédits › Hors T2 CP | Crédits › Total AE | Crédits › Total CP | Emplois › ETPT ministériels | Emplois › ETPT Hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5818,10 +5657,8 @@ En PLF 2019, le solde des transferts liés aux titularisations dans le cadre de 
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
 <!-- tableau id=p175-t655 pages=175 -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 
 | Catégorie d’emplois | Plafond autorisé pour 2018 (1) | Effet des mesures de périmètre pour 2019 (2) | Effet des mesures de transfert pour 2019 (3) | Effet des corrections techniques pour 2019 (4) | Impact des schémas d’emplois pour 2019 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2018 sur 2019 (7) | dont impact des schémas d'emplois 2019 sur 2019 (8) | Plafond demandé pour 2019 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5853,10 +5690,9 @@ Les transferts ayant une incidence sur le plafond d’emplois sont les suivants 
 
 Les corrections techniques ont pour effet de minorer l’extension en année pleine du schéma d’emplois 2018 sur 2019. Ainsi, l’impact réel des schémas d’emplois pour 2019 est de -95 ETPT.
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p176-t490 pages=176 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p176-t490 pages=176 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5886,10 +5722,8 @@ Le ministère de la culture prévoit une réalisation moyenne des entrées au mo
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p177-t248 pages=177 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2018 ETPT | PLF 2019 ETPT |
 | --- | --- | --- |
@@ -5906,10 +5740,8 @@ La ligne « Autres » intègre notamment :
 
 - les services à compétence nationale (1793 ETPT) - les personnels du ministère affectés dans les archives départementales (251 ETPT) et le bibliothèques municipales classées (103 ETPT) -les élèves de l’école nationale de Chaillot (13 ETPT)
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p177-t471 pages=177 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | ETPT |
 | --- | --- |
@@ -5917,10 +5749,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Total | 11 089 |
 <!-- /tableau -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p177-t573 pages=177 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2018 | PLF 2019 |
 | --- | --- | --- |
@@ -5944,10 +5774,9 @@ Le taux de cotisation employeur au titre des pensions de retraite des personnels
 <!-- p. 178 -->
 <!-- entete-page: 178 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p178-t166 pages=178 unite="(en millions d’euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p178-t166 pages=178 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d’euros)
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
@@ -5991,10 +5820,8 @@ Pour 2019, le taux de glissement vieillesse technicité (GVT) positif est évalu
 <!-- p. 179 -->
 <!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 179 -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p179-t136 pages=179 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût moyen chargé HCAS › Coût d’entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d’entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6006,10 +5833,8 @@ COÛTS ENTRÉE-SORTIE
 
 Les coûts moyens d'entrée et de sortie indiqués ci-dessus correspondent aux coûts réalisés en 2017 dans chacune des catégories d'emplois. Dans la filière administrative, le solde des entrées sur les sorties a été négatif pour les agents de catégorie C et positif pour les agents de catégorie A. Cette tendance, appelée à se poursuivre, explique que les coûts d’entrée soient supérieurs aux coûts de sortie dans cette filière.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p179-t323 pages=179 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2019 | Coût 2019 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6027,10 +5852,8 @@ En 2019, l’enveloppe de mesures catégorielles sera mobilisée de façon à :
 
 - poursuivre le plan de rattrapage indemnitaire initié en 2018 (4,5 M€) - réformer les corps spécifiques du ministère, notamment ceux des enseignants des écoles nationales supérieures d'architecture et d'arts (1,2 M€) - permettre la reprise du protocole PPCR pour tous les corps (1,3 M€)
 
-### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p179-t632 pages=179 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -6072,7 +5895,7 @@ De nouveaux achats devraient intervenir en 2019, en complément de l’infrastru
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p180-t627 pages=180 -->
-Coût détaillé par nature (en millions d’euros)
+- **Titre** : Coût détaillé par nature (en millions d’euros)
 
 |  | 2016 et années précédentes en cumul › AE | 2016 et années précédentes en cumul › CP | 2017 exécution › AE | 2017 exécution › CP | 2018 prévision › AE | 2018 prévision › CP | 2019 prévision › AE | 2019 prévision › CP | 2020 et années suivantes en cumul › AE | 2020 et années suivantes en cumul › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6082,7 +5905,7 @@ Coût détaillé par nature (en millions d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p180-t731 pages=180 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -6096,7 +5919,7 @@ Coût détaillé par nature (en millions d’euros)
 ### GAINS DU PROJET
 
 <!-- tableau id=p181-t148 pages=181 -->
-Évaluation des gains quantitatifs en cible
+- **Titre** : Évaluation des gains quantitatifs en cible
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -6112,7 +5935,7 @@ Des gains sont attendus sur ce projet à partir de 2021. L’évaluation des gai
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p181-t359 pages=181 -->
-CPER 2015-2020
+- **Titre** : CPER 2015-2020
 
 | Action / Opérateur | CPER 2015-2020 (rappel du montant contractualisé) | AE engagées au 31/12/2018 | CP réalisés au 31/12/2018 | AE demandées pour 2019 | CP demandés pour 2019 | CP sur engage-ments à couvrir après 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6123,7 +5946,7 @@ CPER 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p181-t517 pages=181 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | CP demandés pour 2019 | CP sur engagements à couvrir après 2019 |
 | --- | --- |
@@ -6157,10 +5980,9 @@ A partir de 2019, l'action 7 du programme 175 est transférée vers l'action 9 d
 
 Enfin, Il est à noter qu'à ce stade, les montants d'AE engagées et de CP payés au 31/12/2018 sont prévisionnels et dépendent des différentes contraintes liées à la poursuite des opérations en cours.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p182-t307 pages=182-183 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p182-t307 pages=182-183 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2019 | CP PLF 2019 |
 | --- | --- | --- |
@@ -6222,20 +6044,16 @@ Les subventions pour charge de service public des opérateurs sont complétées 
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2018
-
 <!-- tableau id=p184-t191 pages=184 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2018
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 (RAP 2017) | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 y.c. travaux de fin de gestion postérieurs au RAP 2017 | AE LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | CP LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2018 |
 | --- | --- | --- | --- | --- |
 | 60 080 688 |  | 619 298 381 | 555 182 917 | 124 196 152 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p184-t308 pages=184 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2018 | CP 2019 › CP demandés sur AE antérieures à 2019 CP PLF / CP FDC et ADP | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2019 | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2019 | CP au-delà de 2021 › Estimation des CP au-delà de 2021 sur AE antérieures à 2019 |
 | --- | --- | --- | --- | --- |
@@ -6247,10 +6065,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2018
 | Totaux | 548 957 125 | 70 614 626 | 46 549 473 | 35 500 833 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
-
 <!-- tableau id=p184-t522 pages=184 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 | CP 2019 demandés sur AE nouvelles en 2019 / AE 2019 | CP 2020 sur AE nouvelles en 2019 / AE 2019 | CP 2021 sur AE nouvelles en 2019 / AE 2019 | CP au-delà de 2021 sur AE nouvelles en 2019 / AE 2019 |
 | --- | --- | --- | --- |
@@ -6268,10 +6084,8 @@ Les CP demandés au titre d’AE d’années antérieures concernent principalem
 
 ACTION N° 01 19,8 %
 
-### Soutien aux établissements d'enseignement supérieur et insertion professionnelle
-
 <!-- tableau id=p185-t222 pages=185 -->
-Soutien aux établissements d'enseignement supérieur et insertion professionnelle
+- **Titre** : Soutien aux établissements d'enseignement supérieur et insertion professionnelle
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6339,10 +6153,8 @@ Plusieurs mesures sont mises en œuvre :
 <!-- p. 187 -->
 <!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture JUSTIFICATION AU PREMIER EURO Programme n° 224 187 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p187-t156 pages=187 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6543,10 +6355,8 @@ Ces crédits sont en stricte reconduction par rapport à 2018.
 
 ACTION N° 02 15,3 %
 
-### Soutien à la démocratisation et à l'éducation artistique et culturelle
-
 <!-- tableau id=p195-t164 pages=195 -->
-Soutien à la démocratisation et à l'éducation artistique et culturelle
+- **Titre** : Soutien à la démocratisation et à l'éducation artistique et culturelle
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6576,10 +6386,8 @@ La démocratisation de la culture repose aussi sur des actions en direction des 
 
 - de renforcer la cohésion sociale en développant les pratiques artistiques et culturelles des publics en situations spécifiques grâce à la déclinaison régionale des politiques interministérielles culture/justice, culture/santé, et culture/handicap mais également grâce à la mobilisation des fédérations d’éducation populaire et des associations de solidarité, dont les contrats pluriannuels d’objectif avec le ministère de la Culture seront renouvelés en 2019.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p195-t670 pages=195 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6806,10 +6614,8 @@ Au-delà, cette mesure contribuera à améliorer l’attractivité touristique d
 
 ACTION N° 06 0,6 %
 
-### Action culturelle internationale
-
 <!-- tableau id=p205-t599 pages=205 -->
-Action culturelle internationale
+- **Titre** : Action culturelle internationale
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6832,10 +6638,8 @@ Europe, point de contact français de l'Union Européenne et centre de ressource
 
 - valoriser l’expertise, l’innovation et le savoir-faire français, notamment par le développement de réseaux de professionnels susceptibles d’accroître l’influence et le rayonnement de la culture française dans le monde grâce à des organisations internationales telles que le Conseil international des monuments et des sites (ICOMOS), et par la coopération technique et l’aide au développement. Ces dernières se traduisent par le soutien à des actions de coopération internationale, tant dans le cadre bilatéral que dans le cadre multilatéral, à la participation aux travaux de l’UNESCO qui permet notamment une assistance technique aux pays émergents. Les séminaires d’expertise Malraux à l’étranger participent également de cette expertise. L’action internationale du ministère de la Culture ne se limite pas aux actions financées sur les crédits budgétaires du programme 224, compte tenu notamment des initiatives internationales et de coopération engagées par les établissements publics placés sous sa tutelle ou par les autres institutions (labels et réseaux de la création artistique par exemple) auxquels le ministère apporte son soutien.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p206-t623 pages=206 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6892,10 +6696,8 @@ Cette politique permet de nouer des liens durables avec les artistes et professi
 
 ACTION N° 07 60,8 %
 
-### Fonctions de soutien du ministère
-
 <!-- tableau id=p208-t571 pages=208 -->
-Fonctions de soutien du ministère
+- **Titre** : Fonctions de soutien du ministère
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6957,10 +6759,8 @@ Dans ce cadre, la Mission achats a renforcé significativement son animation de 
 
 La dématérialisation des procédures de passation des marchés publics et la publication en Opendata des données essentielles sur les marchés signés demeurent des chantiers majeurs qui se poursuivront en 2019.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p210-t439 pages=210 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7077,10 +6877,8 @@ Ces dépenses d’investissement correspondent aux travaux de rénovation et de 
 
 ACTION N° 08 3,3 %
 
-### Soutien à l'emploi dans le secteur culturel
-
 <!-- tableau id=p214-t615 pages=214 -->
-Soutien à l'emploi dans le secteur culturel
+- **Titre** : Soutien à l'emploi dans le secteur culturel
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -7103,10 +6901,8 @@ L’action 8 du programme 224 bénéficiera, en 2019, de crédits à hauteur de 
 
 Par ailleurs, la compensation de la hausse de la contribution sociale généralisée (CSG) pour les artistes-auteurs, prise en charge en gestion 2018 par le ministère de la Culture sous plafond est reconduite en PLF 2019 (18 M€ AE=CP).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p215-t431 pages=215 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7148,10 +6944,8 @@ En 2019, les subventions au GIP « Café-culture » et au collectif « Culture b
 
 ACTION N° 09 0,2 %
 
-### Langue française et langues de France
-
 <!-- tableau id=p217-t177 pages=217 -->
-Langue française et langues de France
+- **Titre** : Langue française et langues de France
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -7184,10 +6978,8 @@ Les actions mises en œuvre par la DGLFLF ont, d’autre part, pour objectif de 
 <!-- p. 218 -->
 <!-- entete-page: 218 Transmission des savoirs et démocratisation de la culture Programme n° 224 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p218-t169 pages=218 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7240,17 +7032,17 @@ Pour ce faire, différentes mesures seront mises en œuvre notamment par le biai
 <!-- p. 220 -->
 <!-- entete-page: 220 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLF 2019 -->
 
-## OPÉRATEURS
-
 <!-- tableau id=p220-t127 pages=220 -->
-OPÉRATEURS
+- **Titre** : OPÉRATEURS
 
 |  |
 | --- |
 | Le volet « Opérateurs » des projets annuels de performance évolue au PLF 2019. Ainsi, les états financiers des opérateurs (budget initial 2018 par destination pour tous les opérateurs, budget initial 2018 en comptabilité budgétaire pour les opérateurs soumis à la comptabilité budgétaire et budget initial 2018 en comptabilité générale pour les opérateurs non soumis à la comptabilité budgétaire) ne seront plus publiés dans le PAP mais le seront, sans commentaires, dans le « jaune opérateurs » et les fichiers plats correspondants en open data sur le site « data.gouv.fr ». RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT |
 <!-- /tableau -->
 
-<!-- tableau id=p220-t267 pages=220 unite="(en milliers d’euros)" -->
+<!-- tableau id=p220-t267 pages=220 -->
+- **Unité** : (en milliers d’euros)
+
 | Nature de la dépense | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Subvention pour charges de service public | 153 995 | 153 995 | 152 907 | 152 907 |
@@ -7266,10 +7058,8 @@ La totalité des crédits en catégorie 32 prévus au titre de l’année 2019 s
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
-
 <!-- tableau id=p221-t173 pages=221 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 
 | Intitulé de l’opérateur | Réalisation 2017 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2018 › ETPT rémunérés par ce programme (2) | LFI 2018 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2018 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2018 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2019 › ETPT rémunérés par ce programme (2) | PLF 2019 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2019 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2019 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7294,10 +7084,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 
 (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p221-t621 pages=221 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -7321,10 +7109,9 @@ Rappel du schéma d’emplois 2019 en ETP -31
 
 ### AFR - Académie de France à Rome
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p222-t252 pages=222 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p222-t252 pages=222 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7339,10 +7126,9 @@ FINANCEMENT DE L’ÉTAT
 
 En PLF 2019, la subvention pour charges de service public et la dotation en fonds propres sont en reconduction par rapport à 2018.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p222-t502 pages=222 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p222-t502 pages=222 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -7363,10 +7149,9 @@ Le plafond d’emploi diminue de 1 ETPT au titre de la contribution à la maîtr
 
 ### Centre national des arts du cirque
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p223-t194 pages=223 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p223-t194 pages=223 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7381,10 +7166,9 @@ FINANCEMENT DE L’ÉTAT
 
 En PLF 2019, la subvention pour charges de service public et la dotation en fonds propres sont en reconduction par rapport à 2018.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p223-t440 pages=223 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p223-t440 pages=223 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -7402,10 +7186,9 @@ Le plafond des emplois rémunérés par l’opérateur s’élève à 37 ETPT, e
 
 ### CNSAD - Conservatoire national supérieur d'art dramatique
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p223-t688 pages=223 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p223-t688 pages=223 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7420,10 +7203,9 @@ FINANCEMENT DE L’ÉTAT
 
 En PLF 2019, la subvention pour charges de service public et la dotation en fonds propres sont en reconduction par rapport à 2018.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p224-t213 pages=224 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p224-t213 pages=224 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -7472,10 +7254,9 @@ Le projet d’extension des locaux du CNSMD de Lyon, arbitré en 2017 par la min
 
 La rentrée 2019 sera marquée par la nomination d’un nouveau directeur. Par ailleurs, en 2019, le développement d’un module spécifique de médiation chez les étudiants musiciens leur permettra d’acquérir une meilleure connaissance et compréhension des enjeux de l’éducation artistique et culturelle, une plus grande sensibilité aux attentes d’un public en cours de diversification, ainsi que des compétences pratiques en médiation. Les étudiants du CNSMD Lyon seront ainsi à même de mettre en pratique dans les meilleurs délais des actions d’éducation artistique et culturelle. Le CNSMDL mettra enfin en place de manière effective et en accord avec la décision du conseil d’administration la grille Albanel relative à la gestion et la rémunération de ses personnels techniques et administratifs.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p225-t418 pages=225 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p225-t418 pages=225 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7488,10 +7269,9 @@ FINANCEMENT DE L’ÉTAT
 
 Au PLF 2019, la subvention pour charges de service public augmente de 36 k€ pour tenir compte de l’évolution du cadre de gestion et de rémunération des personnels administratifs et techniques en application de la circulaire Albanel de 2009.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p225-t649 pages=225 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p225-t649 pages=225 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -7522,10 +7302,9 @@ Après avis favorable du conseil d’administration, Bruno Mantovani a été ren
 
 Le troisième et dernier mandat de Bruno Mantovani, arrivant à échéance le 26 juillet 2019, la procédure de recrutement d’une nouvelle direction sera menée au premier trimestre 2019. L’année 2019 sera également marquée par la poursuite des travaux de rénovation des façades et d’entretien du Conservatoire en matière d’organisation pédagogique, le conservatoire confortera l’inscription dans le schéma LMD, notamment par la mise en œuvre d’un second cycle en danse.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p226-t574 pages=226 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p226-t574 pages=226 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7541,10 +7320,9 @@ En PLF 2019, la subvention pour charges de service public et la dotation en fond
 <!-- p. 227 -->
 <!-- entete-page: PLF 2019 Transmission des savoirs et démocratisation de la culture OPÉRATEURS Programme n° 224 227 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p227-t149 pages=227 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p227-t149 pages=227 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -7566,10 +7344,9 @@ Les plafonds des emplois rémunérés par l’opérateur (350 ETPT) et par l’�
 
 ### Ecole du Louvre
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p227-t434 pages=227 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p227-t434 pages=227 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7582,10 +7359,9 @@ FINANCEMENT DE L’ÉTAT
 
 En PLF 2019, le niveau de la subvention pour charges de service public progresse de 141 k€ par rapport à 2018, sous l'effet d' un transfert destiné à couvrir l'évolution de la masse salariale de l’établissement.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p227-t645 pages=227 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p227-t645 pages=227 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -7660,10 +7436,9 @@ L’année 2019 sera marquée par la poursuite de la mise en œuvre de la réfor
 
 Les écoles travailleront à améliorer leur visibilité et leur rayonnement aussi bien au niveau local qu’à l’international à travers la structuration de partenariats, le développement de leur capacité d’expertise et d’innovation afin de répondre aux défis sociétaux de l’architecture, de la ville et des territoires.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p230-t209 pages=230 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p230-t209 pages=230 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7684,10 +7459,9 @@ La subvention pour charges de service public  augmente de 0,12 M€  par rapport
 
 La subvention en provenance du programme 186 «  Recherche culturelle et culture scientifique », destinée à soutenir les activités de recherche des ENSA, est en reconduction (1,19 M€).
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p230-t560 pages=230 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p230-t560 pages=230 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -7726,10 +7500,9 @@ Les emplois rémunérés par l’État enregistrent une augmentation de 29 ETPT 
 
 ### Ecoles d'art en Région
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p231-t282 pages=231 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p231-t282 pages=231 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7746,10 +7519,9 @@ FINANCEMENT DE L’ÉTAT
 
 En PLF 2019, les subventions pour charges de service public et les dotations en fonds propres des écoles d’art en région sont en reconduction par rapport à 2018.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p231-t554 pages=231 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p231-t554 pages=231 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -7774,10 +7546,9 @@ Le plafond d’emploi sur le titre 3 de l’école d’Arles augmente de 3 ETPT 
 
 ### ENSAD - Ecole nationale supérieure des arts décoratifs
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p232-t194 pages=232 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p232-t194 pages=232 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7790,10 +7561,9 @@ FINANCEMENT DE L’ÉTAT
 
 En PLF 2019, la subvention pour charges de service public et la dotation en fonds propres sont en reconduction par rapport à 2018.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p232-t413 pages=232 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p232-t413 pages=232 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -7830,10 +7600,9 @@ Le recrutement de la future direction de l’École nationale supérieure des Be
 
 La rentrée 2018-2019 sera marquée par le changement de direction de l’établissement. L’école poursuivra le développement de la classe préparatoire « Via Ferrata ». Elle est destinée à préparer 25 élèves des quartiers prioritaires d’île de France aux examens et concours d’entrée des écoles supérieures d’art. Le label musée de France a été obtenu à l’été 2017. Pour répondre aux différentes obligations définies par le Service des musées de France, l’établissement poursuivra en 2019 plusieurs chantiers de réflexion notamment sur la création d’un service des publics et sur l’inventaire afin que l’ensemble des collections soit recensé et rendu accessible. Par ailleurs, une réflexion est également en cours sur l’aménagement de nouvelles salles qui seraient à termes destinées à la présentation permanente de ces collections.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p233-t383 pages=233 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p233-t383 pages=233 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7848,10 +7617,9 @@ FINANCEMENT DE L’ÉTAT
 
 En PLF 2019, la subvention pour charges de service public et la dotation en fonds propres sont en reconduction par rapport à 2018.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p233-t628 pages=233 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p233-t628 pages=233 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -7876,10 +7644,9 @@ Les plafonds des emplois rémunérés par l’opérateur (112 ETPT) et par l’�
 
 ### ENSCI - Ecole nationale supérieure de création industrielle
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p234-t225 pages=234 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p234-t225 pages=234 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7897,10 +7664,9 @@ FINANCEMENT DE L’ÉTAT
 
 En PLF 2019, la subvention pour charges de service public et la dotation en fonds propres sont en reconduction par rapport à 2018.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p234-t517 pages=234 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p234-t517 pages=234 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -7921,10 +7687,9 @@ Le plafond d’emploi augmente de 5 ETPT au titre d’un ajustement aux besoins 
 
 ### ENSMIS - Ecole nationale supérieure des métiers de l'image et du son
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p235-t194 pages=235 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p235-t194 pages=235 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7935,10 +7700,9 @@ FINANCEMENT DE L’ÉTAT
 
 L'ENSMIS ne perçoit pas de SCSP. Ses subventions de fonctionnement et d'investissement sont versées par le CNC .
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p235-t377 pages=235 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p235-t377 pages=235 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -7956,10 +7720,9 @@ Le plafond d’emploi augmente de 1 ETPT au titre d’un ajustement aux besoins 
 
 ### INP - Institut national du patrimoine
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p235-t612 pages=235 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p235-t612 pages=235 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7977,10 +7740,9 @@ En PLF 2019, la subvention pour charges de service public (6 118 k€) et la dot
 <!-- p. 236 -->
 <!-- entete-page: 236 Transmission des savoirs et démocratisation de la culture Programme n° 224 OPÉRATEURS PLF 2019 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p236-t175 pages=236 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p236-t175 pages=236 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -8058,10 +7820,9 @@ Par ailleurs, des projets de construction neuve et de réaménagement sont en co
 
 Les opérations de relogement de la direction des affaires culturelles de Guadeloupe dans la maison Chapp à Basse-Terre et de relocalisation de l’école nationale supérieure de photographie d’Arles devraient s’achever cette année.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p238-t359 pages=238 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p238-t359 pages=238 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8074,10 +7835,9 @@ La différence entre le montant de subvention pour charges de service public ins
 
 La subvention pour charges de service public accordée à l’OPPIC au titre du PLF 2019 est maintenue à l’identique de la LFI 2018 afin de permettre à l’opérateur de maintenir un solde budgétaire positif encore fragile.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p238-t620 pages=238 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p238-t620 pages=238 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |

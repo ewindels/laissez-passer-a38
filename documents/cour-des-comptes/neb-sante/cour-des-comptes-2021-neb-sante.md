@@ -193,10 +193,8 @@ Le montant des autorisations d’engagement (AE) de la mission est inférieur à
 <!-- p. 13 -->
 <!-- entete-page: MISSION SANTÉ 13 -->
 
-###### Tableau n° 1 : budgétisation initiale de la mission Santé (CP, M€)
-
 <!-- tableau id=p013-t186 pages=13 -->
-Tableau n° 1 : budgétisation initiale de la mission Santé (CP, M€)
+- **Titre** : Tableau n° 1 : budgétisation initiale de la mission Santé (CP, M€)
 
 |  | LFI 2020 | Mesures de périmètre et de transfert | LFI 2021 |
 | --- | --- | --- | --- |
@@ -221,9 +219,9 @@ Tableau n° 1 : budgétisation initiale de la mission Santé (CP, M€)
 | dont agence de santé de Wallis-et-Futuna | 44 | 45 | 93 |
 | › Modernisation de l'offre de soins | 5 |  | 6 |
 | Total mission Santé | 1 128 | 77 | 1 321 |
-<!-- /tableau -->
 
-Note : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. Sources : LFI 2020 et 2021, documents de répartition initiale des crédits des programmes 183 et 204.
+- **Note** : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. Sources : LFI 2020 et 2021, documents de répartition initiale des crédits des programmes 183 et 204.
+<!-- /tableau -->
 
 #### B - Les visas et avis du CBCM
 
@@ -274,10 +272,8 @@ Pour l’année suivante (2021), la méthodologie de la DSS consiste à prolonge
 
 Enfin, les crédits ont été portés à 989 M€ au PLF 2021, soit 22 M€ de plus que la prévision, notamment pour intégrer un effet ressaut de la consommation des soins. Au cours de la discussion parlementaire, compte tenu de la prolongation de la crise sanitaire, le gouvernement a baissé de 4 M€ les crédits du programme 183.
 
-###### Tableau n° 2 : budgétisation initiale 2021 de l’AME de droit commun (en M€)
-
 <!-- tableau id=p016-t336 pages=16 -->
-Tableau n° 2 : budgétisation initiale 2021 de l’AME de droit commun (en M€)
+- **Titre** : Tableau n° 2 : budgétisation initiale 2021 de l’AME de droit commun (en M€)
 
 |  |  |
 | --- | --- |
@@ -296,9 +292,9 @@ Tableau n° 2 : budgétisation initiale 2021 de l’AME de droit commun (en M€
 | Prévision pour l’AME de droit commun au PLF 2021 | 989 |
 | Ajustement par voie d’amendement | -4 |
 | Crédits d’AME de droit commun votés en LFI 2021 | 985 |
-<!-- /tableau -->
 
-Source : DSS, PLF et LFI 2021
+- **Source** : DSS, PLF et LFI 2021
+<!-- /tableau -->
 
 <!-- p. 17 -->
 <!-- entete-page: MISSION SANTÉ 17 -->
@@ -337,10 +333,8 @@ Le montant de la réserve de précaution, de 51 M€, a été établi conformém
 
 Le programme 183 – Protection maladie a ainsi fait l’objet d’une mise en réserve de 42,3 M€ en AE et en CP, soit 4 % du montant des crédits ouverts en LFI, le programme ne comprenant que des dépenses d’intervention.
 
-###### Tableau n° 3 : gestion de la réserve du programme 183 (en €)
-
 <!-- tableau id=p019-t324 pages=19 -->
-Tableau n° 3 : gestion de la réserve du programme 183 (en €)
+- **Titre** : Tableau n° 3 : gestion de la réserve du programme 183 (en €)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -348,9 +342,9 @@ Tableau n° 3 : gestion de la réserve du programme 183 (en €)
 | Dégels en gestion | 0 | 0 |
 | Crédits annulés en LFR | 42 595 600 | 42 595 600 |
 | Montant de la réserve en fin de gestion | 0 | 0 |
-<!-- /tableau -->
 
-Source : DSS.
+- **Source** : DSS.
+<!-- /tableau -->
 
 La réserve de précaution a été répartie proportionnellement entre les BOP « AME », pour 42,3 M€, et « FIVA », pour 0,3 M€. Au sein du BOP « AME », la participation de l’État aux financement des soins urgents a été exemptée de mise en réserve en raison de sa nature forfaitaire, exemption compensée par un surcroît de mise en réserve sur les crédits d’AME de droit commun à hauteur de 2,1 M€. La réserve a été annulée en loi de finances rectificative du 1er décembre 2021 afin de prévenir une sous-consommation des crédits.
 
@@ -361,10 +355,8 @@ S’agissant du programme 204 - Prévention, sécurité sanitaire et offre de so
 
 Les crédits mis en réserve sur le programme 204 - Prévention, sécurité sanitaire et offre de soin n’ont pas été dégelés en fin de gestion. En effet, des crédits supplémentaires ont été demandés dans le cadre la LFR2, principalement en vue de couvrir le risque induit par une probable décision relative au contentieux avec les laboratoires Servier, or l’intégralité des crédits sollicités a été inscrite en LFR2 sans procéder préalablement à la levée de la réserve, pour compléter ensuite les besoins nouveaux en loi de finances rectificative.
 
-###### Tableau n° 4 : gestion de la réserve du programme 204 (en €)
-
 <!-- tableau id=p020-t294 pages=20 -->
-Tableau n° 4 : gestion de la réserve du programme 204 (en €)
+- **Titre** : Tableau n° 4 : gestion de la réserve du programme 204 (en €)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -372,9 +364,9 @@ Tableau n° 4 : gestion de la réserve du programme 204 (en €)
 | Dégel en gestion | 0 | 0 |
 | Crédits annulés en LFR | 0 | 0 |
 | Montant de la réserve en fin de gestion | 8 472 474 | 8 684 473 |
-<!-- /tableau -->
 
-Source : DGS/DGOS.
+- **Source** : DGS/DGOS.
+<!-- /tableau -->
 
 #### B - Une séparation plus étanche entre les dépenses de crise imputées sur le fonds de concours et les autres dépenses
 
@@ -402,10 +394,8 @@ Hors fonds de concours, les crédits consommés sur le programme 204 s’élève
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-###### Tableau n° 5 : des crédits initiaux aux crédits consommés
-
 <!-- tableau id=p022-t190 pages=22 -->
-Tableau n° 5 : des crédits initiaux aux crédits consommés
+- **Titre** : Tableau n° 5 : des crédits initiaux aux crédits consommés
 
 | En € | Total mission Santé › AE | Total mission Santé › CP |
 | --- | --- | --- |
@@ -427,9 +417,9 @@ Tableau n° 5 : des crédits initiaux aux crédits consommés
 | › Annulation de crédits gelés ( d ) | 42 595 600 | 42 595 600 |
 | Crédits disponibles | 1 624 984 832 | 1 664 494 658 |
 | Crédits consommés | 1 498 484 044 | 1 495 207 695 |
-<!-- /tableau -->
 
-Source : DGS/DGOS et DSS.
+- **Source** : DGS/DGOS et DSS.
+<!-- /tableau -->
 
 <!-- p. 23 -->
 <!-- entete-page: MISSION SANTÉ 23 -->
@@ -440,10 +430,8 @@ Source : DGS/DGOS et DSS.
 
 Concernant le programme 183 – Protection maladie, la prévision des dépenses d’AME de droit commun a été revue à la baisse.  Dès le stade du premier compte-rendu de gestion, le 22 mai 2021, la DSS avait anticipé une consommation d’AME à hauteur de 920 M€, soit une moindre consommation de 65 M€ par rapport aux crédits votés, prévision rehaussée à 923 M€ lors du second compte-rendu de gestion (CRG2) du 16 septembre 2021 au CBCM (dont prestations hospitalières 567 M€, médicaments 121 M€ et autres soins 235 M€). Il en résultait un besoin de financement moindre que prévu. 6,97 M€ ont été annulés en LFR 1 du 19 juillet 2021 puis 55,8 M€ en LFR 2 du 1er décembre 2021. L’annulation couvre notamment l’ensemble des crédits portés en réserve sur le programme, soit 42,6 M€.
 
-###### Tableau n° 6 : mouvements en cours de gestion du P 183 (en M€)
-
 <!-- tableau id=p023-t412 pages=23 -->
-Tableau n° 6 : mouvements en cours de gestion du P 183 (en M€)
+- **Titre** : Tableau n° 6 : mouvements en cours de gestion du P 183 (en M€)
 
 |  | Programme 183 › AE=CP |
 | --- | --- |
@@ -455,9 +443,9 @@ Tableau n° 6 : mouvements en cours de gestion du P 183 (en M€)
 | Réserve en fin de gestion | 0 |
 | Crédits disponibles | 1 002,2 |
 | Crédits consommés | 1 002,0 |
-<!-- /tableau -->
 
-Source : DSS.
+- **Source** : DSS.
+<!-- /tableau -->
 
 ##### 2 - Un programme 204 exécuté à 74 %, un fonds de concours qui demeure central dans la gestion de crise.
 
@@ -472,10 +460,8 @@ Enfin, la LFR2 a ouvert 35,5 M€ d’AE et 33,7 M€ de CP supplémentaires, pr
 
 Alors que sa clôture était initialement programmée pour le 31 décembre 2020, le fond de concours « Participations diverses aux politiques de prévention, de sécurité sanitaire et d’offre de soins » a été reconduit pour l’année 2021. Outre le report de 38 M€ en AE et de 76 M€ de CP, le fonds de concours a bénéficié d’un nouvel abondement de Santé publique France de 280 M€ en 2021.
 
-###### Tableau n° 7 : mouvements en cours de gestion du P 204 (en M€)
-
 <!-- tableau id=p024-t439 pages=24 -->
-Tableau n° 7 : mouvements en cours de gestion du P 204 (en M€)
+- **Titre** : Tableau n° 7 : mouvements en cours de gestion du P 204 (en M€)
 
 |  | Programme 204 › AE | Programme 204 › CP |
 | --- | --- | --- |
@@ -491,9 +477,9 @@ Tableau n° 7 : mouvements en cours de gestion du P 204 (en M€)
 | Réserve en fin de gestion | 8,5 | 8,7 |
 | Crédits disponibles | 622,8 | 662,3 |
 | Crédits consommés | 496,5 | 493,2 |
-<!-- /tableau -->
 
-Source : DGS/DGOS.
+- **Source** : DGS/DGOS.
+<!-- /tableau -->
 
 <!-- p. 25 -->
 <!-- entete-page: MISSION SANTÉ 25 -->
@@ -634,10 +620,8 @@ Hors dépenses imputées sur le fonds de concours, la mission Santé présente u
 <!-- p. 31 -->
 <!-- entete-page: MISSION SANTÉ 31 -->
 
-###### Tableau n° 8 : répartition par type des dépenses de la mission Santé en CP (en M€, et en pourcentage du total), hors fonds de concours
-
 <!-- tableau id=p031-t198 pages=31 -->
-Tableau n° 8 : répartition par type des dépenses de la mission Santé en CP (en M€, et en pourcentage du total), hors fonds de concours
+- **Titre** : Tableau n° 8 : répartition par type des dépenses de la mission Santé en CP (en M€, et en pourcentage du total), hors fonds de concours
 
 |  |  |  |
 | --- | --- | --- |
@@ -652,10 +636,8 @@ Tableau n° 8 : répartition par type des dépenses de la mission Santé en CP (
 | Total de la mission Santé | 1 211 | 100 % |
 <!-- /tableau -->
 
-###### Tableau n° 9 : évolution des dépenses de la mission en CP (en M€)
-
 <!-- tableau id=p031-t404 pages=31 -->
-Tableau n° 9 : évolution des dépenses de la mission en CP (en M€)
+- **Titre** : Tableau n° 9 : évolution des dépenses de la mission en CP (en M€)
 
 | Dépenses exécutées | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -664,9 +646,9 @@ Tableau n° 9 : évolution des dépenses de la mission en CP (en M€)
 | Programme 204 | 437 | 427 | 408 | 788 | 493 |
 | Fonds de concours gestion de crise |  |  |  | 622 | 284 |
 | Autres dépenses |  |  |  | 166 | 209 |
-<!-- /tableau -->
 
-Note : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. Source : Chorus.
+- **Note** : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis. Source : Chorus.
+<!-- /tableau -->
 
 Les dépenses hors fonds de concours du programme 204 ont augmenté de 43 M€. Cette variation trouve notamment sa source dans l’augmentation des dépenses d’intervention, dont d’indemnisation des victimes de la Dépakine, le financement complémentaire, non prévu dans la programmation, de 10 M€ au titre de l’académie OMS de Lyon11, et une mesure exceptionnelle de 3 M€, s’inscrivant dans le plan de relance, et destinée à l’apprentissage dans la fonction publique hospitalière. Les subventions pour charges de service public à destination des opérateurs connaissent une légère augmentation, d’un peu moins 11 Ce financement complémentaire est assuré conjointement par le programme 204 et les programmes 209 « Solidarité avec les pays en développement » et 150 « Formations supérieures et recherche universitaire », deux transferts ayant été opérés à partir de ces deux derniers programmes, pour des montants de 4,9 M€ en AE et 3,3 M€ en CP chacun.
 
@@ -679,10 +661,8 @@ Cette dotation exceptionnelle a été intégralement programmée, en AE et en CP
 
 Cette mesure exceptionnelle mise à part, les crédits du programme 204 apparaissent légèrement sous exécutés (pour un montant de 3 M€).
 
-###### Tableau n° 10 : évolution des dépenses d’intervention du programme 204 en CP (en M€), hors dépenses imputées sur le fonds de concours
-
 <!-- tableau id=p032-t414 pages=32 -->
-Tableau n° 10 : évolution des dépenses d’intervention du programme 204 en CP (en M€), hors dépenses imputées sur le fonds de concours
+- **Titre** : Tableau n° 10 : évolution des dépenses d’intervention du programme 204 en CP (en M€), hors dépenses imputées sur le fonds de concours
 
 | Dépenses exécutées | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- |
@@ -693,17 +673,15 @@ Tableau n° 10 : évolution des dépenses d’intervention du programme 204 en C
 | Projets régionaux de santé | - | - | - | 10,0 |
 | Modernisation de l’offre de soins | 2,7 | 3,2 | 1,3 | 3,4 |
 | Total | 86,7 | 73,2 | 89,5 | 128,8 |
-<!-- /tableau -->
 
-Source : DGS/DGOS.
+- **Source** : DGS/DGOS.
+<!-- /tableau -->
 
 <!-- p. 33 -->
 <!-- entete-page: MISSION SANTÉ 33 -->
 
-###### Tableau n° 11 : évolution des dépenses de fonctionnement du programme 204 en CP (en M€), hors dépenses imputées sur le fonds de concours
-
 <!-- tableau id=p033-t198 pages=33 -->
-Tableau n° 11 : évolution des dépenses de fonctionnement du programme 204 en CP (en M€), hors dépenses imputées sur le fonds de concours
+- **Titre** : Tableau n° 11 : évolution des dépenses de fonctionnement du programme 204 en CP (en M€), hors dépenses imputées sur le fonds de concours
 
 | Dépenses exécutées | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- |
@@ -711,23 +689,21 @@ Tableau n° 11 : évolution des dépenses de fonctionnement du programme 204 en 
 | Actions juridiques et contentieuses | 4,9 | 7,5 | 7,5 | 6,1 |
 | Autre | 6,6 | 6,5 | 4,8 | 7,3 |
 | Total | 340,0 | 334,4 | 77,4 | 78,2 |
+
+- **Source** : DGS/DGOS.
 <!-- /tableau -->
 
-Source : DGS/DGOS.
-
-###### Tableau n° 12 : évolution des subventions pour charges de service public des opérateurs rattachés au programme 204 en AE=CP (en M€)
-
 <!-- tableau id=p033-t368 pages=33 -->
-Tableau n° 12 : évolution des subventions pour charges de service public des opérateurs rattachés au programme 204 en AE=CP (en M€)
+- **Titre** : Tableau n° 12 : évolution des subventions pour charges de service public des opérateurs rattachés au programme 204 en AE=CP (en M€)
 
 |  | Exécution 2018 | Exécution 2019 | Exécution 2020 champ courant | Exécution 2020 champ constant | Exécution 2021 |
 | --- | --- | --- | --- | --- | --- |
 | INCA | 41,2 | 41,1 | 41,1 | 39,8 | 39,1 |
 | ANSES | 14,2 | 14,3 | 14,3 | 21,5 | 24,0 |
 | Total | 55,4 | 55,4 | 55,4 | 61,3 | 63,1 |
-<!-- /tableau -->
 
-Source : DGS/DGOS.
+- **Source** : DGS/DGOS.
+<!-- /tableau -->
 
 #### C - Des dépenses d’AME en progression moins vigoureuse que prévu, pour des raisons qui devront être élucidées
 
@@ -736,10 +712,8 @@ La hausse de 66 M€ des dépenses du programme 183 entraîne l’essentiel de l
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-###### Tableau n° 13 : évolution des dépenses d’intervention - P183 (CP, en M€)
-
 <!-- tableau id=p034-t190 pages=34 -->
-Tableau n° 13 : évolution des dépenses d’intervention - P183 (CP, en M€)
+- **Titre** : Tableau n° 13 : évolution des dépenses d’intervention - P183 (CP, en M€)
 
 |  | Exécution 2018 | Exécution 2019 | Exécution 2020 | Exécution 2021 |
 | --- | --- | --- | --- | --- |
@@ -751,9 +725,9 @@ Tableau n° 13 : évolution des dépenses d’intervention - P183 (CP, en M€)
 | Dont FIVA | 7,8 | 7,8 | 7,7 | 7,7 |
 | Total AME | 903,3 | 939,5 | 928,4 | 994,3 |
 | Total | 911,1 | 947,2 | 936,0 | 1 002,0 |
-<!-- /tableau -->
 
-Source : DSS. Les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis.
+- **Source** : DSS. Les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis.
+<!-- /tableau -->
 
 Le nombre de bénéficiaires a connu une forte hausse en 2020 : +48 353 selon le PAP 2022, soit +14 % par rapport à 2019. Les raisons de cette augmentation sont difficilement explicables, dans le contexte d’une réduction des liaisons internationales pendant la crise. Elles résulteraient principalement de prolongations exceptionnelles des droits et d’une augmentation importante des bénéficiaires résidant sur le sol français depuis moins d’un an. En 2019, le nombre de bénéficiaires avait déjà très nettement augmenté (+16 440) par rapport aux trois années antérieures (+600 en moyenne).
 
@@ -820,19 +794,17 @@ Les dépenses d’AME de droit commun sont réalisées dans le cadre d’une con
 <!-- p. 39 -->
 <!-- entete-page: MISSION SANTÉ 39 -->
 
-###### Tableau n° 14 : évolution de la dette de l’État à l’égard de l’assurance maladie au titre de l’AME (en M€)
-
 <!-- tableau id=p039-t198 pages=39 -->
-Tableau n° 14 : évolution de la dette de l’État à l’égard de l’assurance maladie au titre de l’AME (en M€)
+- **Titre** : Tableau n° 14 : évolution de la dette de l’État à l’égard de l’assurance maladie au titre de l’AME (en M€)
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Écart dépenses d’AME/crédits consommés | 12,5 | -1 | 38,3 | -13,7 | -20,8 | -29 | -13,5 |
 | Apurement | -57,3 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Dette au 31/12 | 12,5 | 11,4 | 49,7 | 36,0 | 15,2 | -13,6 | -27,1 |
-<!-- /tableau -->
 
-Note : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis Source : DSS.
+- **Note** : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis Source : DSS.
+<!-- /tableau -->
 
 ## IV - Des points de vigilance pour les exercices futurs
 
@@ -857,10 +829,8 @@ Au-delà de ces projets, le remboursement du prêt de 26,7 M€ consenti en 2015
 
 Bien que l’exécution des travaux de relocalisation du Centre international de recherche sur le cancer (CIRC) ait pris du retard, le dernier versement de 2 M€, prévu par la convention passée entre le ministère de la santé et des solidarités et la métropole de Lyon, a été versé.  L’opération ne pèse plus sur les charges à payer.
 
-###### Tableau n° 15 : Évolution des restes à payer au 31 décembre (en M€)
-
 <!-- tableau id=p040-t457 pages=40 -->
-Tableau n° 15 : Évolution des restes à payer au 31 décembre (en M€)
+- **Titre** : Tableau n° 15 : Évolution des restes à payer au 31 décembre (en M€)
 
 |  | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -870,9 +840,9 @@ Tableau n° 15 : Évolution des restes à payer au 31 décembre (en M€)
 | Dont financement de l’académie de l’OMS à Lyon | - | - | - | - | 4,7 |
 | Autres | 3,4 | 3,4 | 2,9 | 11,3 | 19,7 |
 | Programme 183 | 0 | 0 | 0 | 0 | 0 |
-<!-- /tableau -->
 
-Note : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis.
+- **Note** : les additions ne fournissent pas toujours le montant exact de l’agrégat correspondant du fait d’arrondis.
+<!-- /tableau -->
 
 <!-- p. 41 -->
 <!-- entete-page: MISSION SANTÉ 41 -->
@@ -924,34 +894,30 @@ L’année 2021 marque le début de la mise en œuvre par l’INCa de la straté
 
 initialement prévu, plusieurs projets liés au démarrage de la stratégie décennale ayant été reportés à 2022. Les dépenses réalisées sont passées de 94 M€ en 2020 à 109 M€ en 2021 (pour une prévision initiale de 112 M€) selon des chiffres encore provisoires, soit une augmentation de 16%. Le fonds de roulement de l’opérateur s’établit à plus de quatre mois de fonctionnement courant. Le détail exact de l’exécution du budget de l’opérateur ne sera connu qu’au printemps 2022, lors du vote de son compte financier.
 
-###### Tableau n° 16 : évolution des dépenses de l’opérateur rattaché au programme 204 en CP (en M€)
-
 <!-- tableau id=p044-t306 pages=44 -->
-Tableau n° 16 : évolution des dépenses de l’opérateur rattaché au programme 204 en CP (en M€)
+- **Titre** : Tableau n° 16 : évolution des dépenses de l’opérateur rattaché au programme 204 en CP (en M€)
 
 | Dépenses exécutées | 2017 | 2018 | 2019 | 2020 | 2021* |
 | --- | --- | --- | --- | --- | --- |
 | INCA | 88 | 88 | 85 | 94 | 109 |
-<!-- /tableau -->
 
-Source : DGS/DGOS. * : données provisoires.
+- **Source** : DGS/DGOS. * : données provisoires.
+<!-- /tableau -->
 
 #### C - Des effectifs réalisés inférieurs aux prévisions.
 
 L’INCa devait connaître en 2021 une nouvelle réduction des emplois sous plafond, passant de 134 à 131. Ceux-ci n’ont été réalisés qu’à hauteur de 129 ETP. Les emplois hors plafonds n’ont pas non plus été complètement réalisés. Le PAP2021 prévoyait 20 emplois hors plafond, soit 5 de plus qu’en 2020. Ces emplois n’auront été réalisés qu’à hauteur de 11. Les raisons avancées pour cette sous-réalisation sont les délais de recrutement pour des contrats à durée déterminés d’experts en situation de trouver aisément des contrats à durée indéterminée, ainsi que des arbitrages à effectuer afin de répartir les postes de manière efficiente.
 
-###### Tableau n° 17 : évolution des emplois de l’opérateur dont le programme 204 est chef de file (en ETPT)
-
 <!-- tableau id=p044-t561 pages=44 -->
-Tableau n° 17 : évolution des emplois de l’opérateur dont le programme 204 est chef de file (en ETPT)
+- **Titre** : Tableau n° 17 : évolution des emplois de l’opérateur dont le programme 204 est chef de file (en ETPT)
 
 | INCA | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- |
 | Emplois sous plafond | 135 | 134 | 134 | 129 |
 | Emplois hors plafond | 10,6 | 15 | 15 | 11 |
-<!-- /tableau -->
 
-Source : DGS/DGOS.
+- **Source** : DGS/DGOS.
+<!-- /tableau -->
 
 <!-- p. 45 -->
 <!-- entete-page: MISSION SANTÉ 45 -->
@@ -1004,10 +970,8 @@ L’analyse de la dépense totale, recouvrant la dépense budgétaire, la dépen
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
 
-###### Tableau n° 18 : montants des changements de périmètre de la mission (en CP, en M€) entre 2013 et 2021
-
 <!-- tableau id=p046-t202 pages=46 -->
-Tableau n° 18 : montants des changements de périmètre de la mission (en CP, en M€) entre 2013 et 2021
+- **Titre** : Tableau n° 18 : montants des changements de périmètre de la mission (en CP, en M€) entre 2013 et 2021
 
 |  | Principales mesures | Montant |
 | --- | --- | --- |
@@ -1018,9 +982,9 @@ Tableau n° 18 : montants des changements de périmètre de la mission (en CP, e
 | 2018 | Transfert à l’Assurance maladie du financement de l’ABM et de l’EHESP | -22 M€ |
 | 2020 | Transfert à l’Assurance maladie du financement de l’ANSP et de l’ANSM Réforme de l’AME | -217 M€ |
 | 2021 | Financement d’une dotation exceptionnelle au titre du Ségur de la santé, au bénéfice de l’agence de santé de Wallis-et-Futuna, pour la seule année 2021. | \+45 M€ |
-<!-- /tableau -->
 
-Source : notes d’exécution budgétaire de 2013 à 2019 et PLF 2020.
+- **Source** : notes d’exécution budgétaire de 2013 à 2019 et PLF 2020.
+<!-- /tableau -->
 
 <!-- p. 47 -->
 
@@ -1028,10 +992,8 @@ Source : notes d’exécution budgétaire de 2013 à 2019 et PLF 2020.
 
 MISSION SANTÉ
 
-###### Tableau n° 19 : dépenses fiscales du programme 204 depuis 2012 (en M€)
-
 <!-- tableau id=p047-t201 pages=47 -->
-Tableau n° 19 : dépenses fiscales du programme 204 depuis 2012 (en M€)
+- **Titre** : Tableau n° 19 : dépenses fiscales du programme 204 depuis 2012 (en M€)
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018* | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1048,7 +1010,7 @@ Tableau n° 19 : dépenses fiscales du programme 204 depuis 2012 (en M€)
 <!-- p. 48 -->
 
 <!-- tableau id=p048-t168 pages=48 -->
-48 COUR DES COMPTES
+- **Titre** : 48 COUR DES COMPTES
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018* | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1056,9 +1018,9 @@ Tableau n° 19 : dépenses fiscales du programme 204 depuis 2012 (en M€)
 | Exonération des plus-values réalisées à l'occasion de la reconversion des débits de boissons ( IR et IS) | 2 | 2 | 3 | 4 | 5 | - | - | - | - | - |
 | Total du programme 204 | 1887 | 1949 | 2898 | 2903 | 2975 | 2821 | 515 | 539 | 558 | 580 |
 | Total hors changement de la norme fiscale de référence (taux de TVA intermédiaire) en 2014 | 1 887 | 1 949 | 1 962 | 1 956 | 2 014 | 1 934 | 515 | 539 | 558 | 580 |
-<!-- /tableau -->
 
-Note : l’évaluation du coût du taux de 2,10 % de TVA applicable aux médicaments remboursables ou soumis à autorisation temporaire d'utilisation et aux produits sanguins a été affectée par la hausse du taux intermédiaire de TVA de 7 % à 10 % en 2014, le taux intermédiaire étant utilisé comme norme fiscale de référence pour évaluer le coût de cette dépense fiscale. Ce tableau présente donc l’évaluation de cette dépense fiscale à taux de TVA intermédiaire constant. * Appliqué à compter de 2018,, le taux de TVA de 2,10% applicable aux médicaments remboursables ou soumis à autorisation temporaire d'utilisation et aux produits sanguins n’est plus comptabilisé comme une dépense fiscale, soit une modification du périmètre. Source : PAP.
+- **Note** : l’évaluation du coût du taux de 2,10 % de TVA applicable aux médicaments remboursables ou soumis à autorisation temporaire d'utilisation et aux produits sanguins a été affectée par la hausse du taux intermédiaire de TVA de 7 % à 10 % en 2014, le taux intermédiaire étant utilisé comme norme fiscale de référence pour évaluer le coût de cette dépense fiscale. Ce tableau présente donc l’évaluation de cette dépense fiscale à taux de TVA intermédiaire constant. * Appliqué à compter de 2018,, le taux de TVA de 2,10% applicable aux médicaments remboursables ou soumis à autorisation temporaire d'utilisation et aux produits sanguins n’est plus comptabilisé comme une dépense fiscale, soit une modification du périmètre. Source : PAP.
+<!-- /tableau -->
 
 <!-- p. 49 -->
 
@@ -1066,10 +1028,8 @@ Note : l’évaluation du coût du taux de 2,10 % de TVA applicable aux médicam
 
 MISSION SANTÉ
 
-###### Tableau n° 20 : Dépenses fiscales du programme 183 depuis 2012 (en M€)
-
 <!-- tableau id=p049-t187 pages=49 -->
-Tableau n° 20 : Dépenses fiscales du programme 183 depuis 2012 (en M€)
+- **Titre** : Tableau n° 20 : Dépenses fiscales du programme 183 depuis 2012 (en M€)
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1078,9 +1038,9 @@ Tableau n° 20 : Dépenses fiscales du programme 183 depuis 2012 (en M€)
 | Déduction de l'actif successoral des rentes ou indemnités versées ou dues en réparation de dommages corporels liés à un accident ou une maladie | nc | nc | nc | nc | nc | nc | nc | nc | nc | nc |
 | Réserve spéciale de solvabilité constituée par les mutuelles et unions régies par le Code de la mutualité et les institutions de prévoyance régies par les dispositions du Code de la sécurité sociale ou du Code rural à hauteur d'une fraction dégressive de leur résultat imposable des exercices ouverts entre 2009 et 2013 (IS) | - | 180 | 130 | - | - | - | - | - | - | - |
 | Total du programme 183 | 357 | 558 | 511 | 385 | 384 | 390 | 422 | 472 | 487 | 501 |
-<!-- /tableau -->
 
-Source : PAP.
+- **Source** : PAP.
+<!-- /tableau -->
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
@@ -1113,10 +1073,8 @@ Dans ce cadre, la recommandation formulée par la Cour et visant à procéder à
 
 Les résultats 2020 des indicateurs de performance, publiés dans le PAP 2022, traduisent l’impact du premier confinement et de la crise sanitaire sur l’activité des administrations. Si le délai d’instruction des demandes AME a été rallongé, le pourcentage de dossiers contrôlés a augmenté. S’agissant du FIVA, les objectifs de délai de rendu des décisions et de paiement des offres n’ont pas été tenu, mais se sont avérés meilleurs que dans leur révision post crise sanitaire au PAP 2021.
 
-###### Tableau n° 21 : indicateurs de la mission
-
 <!-- tableau id=p051-t541 pages=51 -->
-Tableau n° 21 : indicateurs de la mission
+- **Titre** : Tableau n° 21 : indicateurs de la mission
 
 | Délai d’instruction des demandes d’AME | Cible 2020 › 20 jours | Réalisé 2020 › 33 jours |
 | --- | --- | --- |
@@ -1126,9 +1084,9 @@ Tableau n° 21 : indicateurs de la mission
 | › Couverture vaccinale contre la grippe des 65 ans et plus | 60 % | 52 % |
 | › Participation au dépistage organisé du cancer colorectal pour les personnes de 50 ans à 74 ans | 39,3 % | 28,9 % |
 | › Prévalence du tabagisme quotidien en population de 18 ans à 75 ans | 24 % | 25,5 % |
-<!-- /tableau -->
 
-Source : PAP 2021 et 2022
+- **Source** : PAP 2021 et 2022
+<!-- /tableau -->
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
@@ -1170,15 +1128,13 @@ Rapport thématique, La politique de prévention en santé, les enseignements ti
 
 MISSION SANTÉ
 
-### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2021
-
 <!-- tableau id=p055-t173 pages=55 -->
-Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2021
+- **Titre** : Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2021
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2020 | Réponse de l’administration | Appréciation par la Cour du degré de mise en œuvre* Analyse de la Cour |
 | --- | --- | --- | --- |
 | 1 | (DSS) Présenter dans le projet annuel de performances la méthode utilisée pour la construction des hypothèses sous-jacentes à la prévision des dépenses d’AME (recommandation réitérée). | La DSS partage l'objectif de transparence et d'amélioration de l'information délivrée au Parlement. Depuis 2020, la méthodologie de prévision des dépenses s’est affinée et décline désormais les montants prévisionnels par poste de dépenses. Cette nouvelle méthodologie sera présentée plus en détail dans les documents budgétaires 2022. | Non mise en œuvre Le PAP 2022 ne répond pas à la recommandation. |
 | 2 | (DSS, DGS, DLF, DB) Procéder à la revue des dépenses fiscales rattachées à la mission Santé afin de pouvoir évaluer leur efficacité, et étudier, le cas échéant, leur suppression ou leur évolution (recommandation réitérée). | Les dépenses fiscales font l’objet d’un examen régulier lors des conférences fiscales annuelles réunissant les responsables de programme concernés, la Direction de la législation fiscale et la direction du budget. À cette occasion, toutes les dépenses fiscales sont passées en revue. Pour autant une démarche d’évaluation stricto sensu doit nécessairement revêtir un caractère interministériel (avec le ministère des comptes publics) car seule l’administration fiscale dispose des données relatives au nombre de bénéficiaires ou à l’assiette des exonérations ou des taxes. Les responsables de programmes concernés (DGS et DSS) sont naturellement prêts à y participer afin d’y apporter leurs connaissances et leur expertise sur les politiques menées auxquelles ces dépenses sont rattachées Il convient de noter que le PLF 2022 entend poursuivre l’effort de rationalisation et de suppression des dépenses fiscales inefficientes, notamment en en encadrant le montant et en limitant dans le temps (bornage) certaines dépenses fiscales afin d’en renforcer le suivi et d’en faire une évaluation au moment où elles arrivent à terme. Par ailleurs, la production de rapports d’évaluation pour certaines dépenses fiscales est bien prévue, mais aucune ne relève de la Mission Santé. | Non mise en œuvre Les travaux des conférences fiscales n’ont pas encore abouti à de nouvelles réévaluations publiques ni à des évolutions de nature législative sur les dépenses. |
 
-* Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
+- **Note** : * Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
 <!-- /tableau -->

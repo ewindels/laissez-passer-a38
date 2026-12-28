@@ -731,7 +731,7 @@ montant des PCMR (y compris soldes de réserves du régime de l’année corresp
 #### 1.1 – Coût de gestion d'un ressortissant du régime des pensions civiles et militaires de retraite
 
 <!-- tableau id=p031-t172 pages=31 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -773,7 +773,7 @@ La comparaison avec des coûts de gestion qui seraient construits de manière si
 #### 1.2 – Coût de gestion des pensions civiles et militaires de retraite pour 100€ de pensions versés
 
 <!-- tableau id=p032-t204 pages=32 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -832,7 +832,7 @@ L’indicateur rapporte à la dépense prévue, l’écart en valeur absolue ent
 #### 2.1 – Dépenses de pensions civiles et militaires de retraites et allocations temporaires d'invalidité : écart entre la prévision et l'exécution
 
 <!-- tableau id=p033-t619 pages=33 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -861,10 +861,8 @@ L’observation des comportements de départ par le Service des retraites de l�
 
 ##### PRESENTATION DES CREDITS PAR ACTION ET TITRE POUR 2024 ET 2025
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p035-t266 pages=35 lignes="LFI 2024|PLF 2025" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -878,10 +876,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2025 | 65 140 406 244 | 350 000 | 2 900 000 | 65 143 656 244 | 0 |
 <!-- /tableau -->
 
-##### CREDITS DE PAIEMENTS
-
 <!-- tableau id=p035-t441 pages=35 lignes="LFI 2024|PLF 2025" -->
-CREDITS DE PAIEMENTS
+- **Titre** : CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -898,10 +894,8 @@ CREDITS DE PAIEMENTS
 <!-- p. 36 -->
 <!-- entete-page: 36 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
-##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
-
 <!-- tableau id=p036-t152 pages=36 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
-PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -923,10 +917,8 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 | + | Prévision indicative 2027 | 67 510 465 514 |  | 67 510 465 514 |  |
 <!-- /tableau -->
 
-##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
-
 <!-- tableau id=p036-t503 pages=36 lignes="LFI 2024|PLF 2025" -->
-PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -957,10 +949,8 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p037-t254 pages=37 -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -981,20 +971,16 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES A PAYER AU 31/12/2024
-
 <!-- tableau id=p038-t296 pages=38 -->
-ESTIMATION DES RESTES A PAYER AU 31/12/2024
+- **Titre** : ESTIMATION DES RESTES A PAYER AU 31/12/2024
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2023 (RAP 2023) | Engagements sur années antérieures non couverts par des paiements au 31/12/2023 y.c. travaux de fin de gestion postérieurs au RAP 2023 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2024 + Reports 2023 vers 2024 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2024 + Reports 2023 vers 2024 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2024 |
 | --- | --- | --- | --- | --- |
 | 0 | 0 | 10 458 300 | 10 458 300 | 0 |
 <!-- /tableau -->
 
-##### ÉCHEANCIER DES CP A OUVRIR
-
 <!-- tableau id=p038-t413 pages=38 -->
-ÉCHEANCIER DES CP A OUVRIR
+- **Titre** : ÉCHEANCIER DES CP A OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2024 | CP 2025 › CP demandés sur AE antérieures à 2025 CP PLF CP FdC et AdP | CP 2026 › Estimation des CP 2026 sur AE antérieures à 2025 | CP 2027 › Estimation des CP 2027 sur AE antérieures à 2025 | CP au-delà de 2027 › Estimation des CP au-delà de 2027 sur AE antérieures à 2025 |
 | --- | --- | --- | --- | --- |
@@ -1006,10 +992,8 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2024
 | Totaux | 3 250 000 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025
-
 <!-- tableau id=p038-t643 pages=38 -->
-CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025
+- **Titre** : CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025
 
 | CP 2025 demandés sur AE nouvelles en 2025 / AE 2025 | CP 2026 sur AE nouvelles en 2025 / AE 2025 | CP 2027 sur AE nouvelles en 2025 / AE 2025 | CP au-delà de 2027 sur AE nouvelles en 2025 / AE 2025 |
 | --- | --- | --- | --- |
@@ -1023,10 +1007,8 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025
 
 #### ACTION (82,6 %)
 
-#### 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite
-
 <!-- tableau id=p039-t213 pages=39 -->
-01 – Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite
+- **Titre** : 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1052,9 +1034,9 @@ Les prévisions de dépenses en 2025 des pensions civiles hors retraite progress
 | Entrées de pensions de droit dérivé | 22 123 | 22 360 | 22 540 | 22 240 |
 | Sorties de pensions de droit direct | 43 482 | 45 305 | 44 417 | 49 553 |
 | Sorties de pensions de droit dérivé | 20 016 | 18 022 | 18 606 | 20 062 |
-<!-- /tableau -->
 
-Note : données hors retraite progressive La prévision des entrées de pensions de droit direct est issue du modèle de micro-simulation Pablo. Le modèle intègre les effets des réformes successives comme le relèvement des bornes de limite d’âge et l’augmentation de la durée d’assurance requise pour atteindre le taux plein - y compris la réforme entrée en vigueur en septembre 2023.
+- **Note** : données hors retraite progressive La prévision des entrées de pensions de droit direct est issue du modèle de micro-simulation Pablo. Le modèle intègre les effets des réformes successives comme le relèvement des bornes de limite d’âge et l’augmentation de la durée d’assurance requise pour atteindre le taux plein - y compris la réforme entrée en vigueur en septembre 2023.
+<!-- /tableau -->
 
 Les départs à la retraite civils évolueraient de nouveau à la baisse de 12 % en 2024, après une baisse de 5 % en 2023. Ils devraient occasionner 47 550 nouvelles pensions de droit direct. En reportant l’âge d’ouverture des droits et en accélérant la montée de la durée de référence pour atteindre le taux plein, la réforme de 2023 est le principal facteur explicatif de cette tendance. Après cette baisse entre 2023 et 2024, le nombre de départs devrait, en moyenne, augmenter faiblement de 0,5 % par an entre 2024 et 2027. Sur l’année 2024, la prévision de sorties de pensions civiles de droit direct et dérivé s’établit à 63 498 pensions, soit un niveau inférieur de 0,6 % à celui de 2023. Après un minimum en 2026, les décès progresseraient en raison de l’arrivée aux grands âges des générations du baby-boom, pour atteindre 69 615 sorties en 2027. Les prévisions de dépenses pour 2025 reposent sur une hypothèse de décalage de la date de revalorisation des pensions de vieillesse du 1er janvier au 1er juillet 2025, avec une hypothèse de taux de revalorisation de +1,8 % au 1er juillet 2025. Elles reposent également sur une hypothèse de revalorisation des pensions liquidées au titre de l’invalidité de 1,9 % au 1er avril 2025. Sur cette base, la prévision de dépenses de pensions civiles (hors retraite progressive) s’établit pour 2025 à 53 097,88 M€, en augmentation par rapport à la prévision actualisée pour 2024 (52 512,62 M€ hors retraite progressive).
 
@@ -1069,10 +1051,8 @@ Enfin, les autres dépenses correspondent aux frais de justice et aux intérêts
 
 #### ACTION (17,1 %)
 
-#### 02 – Militaires relevant du code des pensions civiles et militaires de retraite
-
 <!-- tableau id=p040-t586 pages=40 -->
-02 – Militaires relevant du code des pensions civiles et militaires de retraite
+- **Titre** : 02 – Militaires relevant du code des pensions civiles et militaires de retraite
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1090,7 +1070,7 @@ Enfin, les autres dépenses correspondent aux frais de justice et aux intérêts
 <!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 41 -->
 
 <!-- tableau id=p041-t154 pages=41 -->
-Les prévisions de dépenses en 2025 des pensions militaires s’appuient sur les hypothèses démographiques suivantes :
+- **Titre** : Les prévisions de dépenses en 2025 des pensions militaires s’appuient sur les hypothèses démographiques suivantes :
 
 | Militaires | 2024 | 2025 | 2026 | 2027 |
 | --- | --- | --- | --- | --- |
@@ -1117,10 +1097,8 @@ Enfin, les autres dépenses correspondent aux frais de justice et intérêts mor
 
 #### ACTION (0,2 %)
 
-#### 03 – Allocations temporaires d'invalidité
-
 <!-- tableau id=p042-t172 pages=42 -->
-03 – Allocations temporaires d'invalidité
+- **Titre** : 03 – Allocations temporaires d'invalidité
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1203,7 +1181,7 @@ La gestion du régime des ouvriers d’État est confiée à la Caisse des dép�
 #### 1.1 – Coût du processus de contrôle d'une liquidation
 
 <!-- tableau id=p046-t442 pages=46 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1236,7 +1214,7 @@ Les cibles pluriannuelles 2024 à 2026 prévoient une augmentation du coût unit
 #### 1.2 – Dépenses de gestion pour 100€ de pension
 
 <!-- tableau id=p047-t242 pages=47 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1277,7 +1255,7 @@ Un recouvrement efficace est un objectif de performance et un moyen de bonne ges
 #### 2.1 – Taux de récupération des indus et trop-versés
 
 <!-- tableau id=p048-t172 pages=48 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1310,7 +1288,7 @@ Ce contexte implique donc une connaissance fine de l’évolution des dépenses 
 #### 3.1 – Dépenses de pensions des ouvriers des établissements industriels de l'État : écart entre la prévision et l'exécution
 
 <!-- tableau id=p049-t186 pages=49 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2022 | 2023 | 2024 (Cible PAP 2024) | 2025 (Cible) | 2026 (Cible) | 2027 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1342,10 +1320,8 @@ S’agissant du reste des dépenses, on constate une sous-exécution de -0,9 M�
 
 ##### PRESENTATION DES CREDITS PAR ACTION ET TITRE POUR 2024 ET 2025
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p050-t266 pages=50 lignes="LFI 2024|PLF 2025" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1361,10 +1337,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2025 | 2 082 609 533 | 7 401 371 | 2 090 010 904 | 0 |
 <!-- /tableau -->
 
-##### CREDITS DE PAIEMENTS
-
 <!-- tableau id=p050-t463 pages=50 lignes="LFI 2024|PLF 2025" -->
-CREDITS DE PAIEMENTS
+- **Titre** : CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1383,10 +1357,8 @@ CREDITS DE PAIEMENTS
 <!-- p. 51 -->
 <!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 51 -->
 
-##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
-
 <!-- tableau id=p051-t152 pages=51 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
-PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1404,10 +1376,8 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 | + | Prévision indicative 2027 | 2 119 256 995 |  | 2 119 256 995 |  |
 <!-- /tableau -->
 
-##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
-
 <!-- tableau id=p051-t465 pages=51 lignes="LFI 2024|PLF 2025" -->
-PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1430,10 +1400,8 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p052-t254 pages=52 -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1451,20 +1419,16 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES A PAYER AU 31/12/2024
-
 <!-- tableau id=p053-t296 pages=53 -->
-ESTIMATION DES RESTES A PAYER AU 31/12/2024
+- **Titre** : ESTIMATION DES RESTES A PAYER AU 31/12/2024
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2023 (RAP 2023) | 0 | Engagements sur années antérieures non couverts par des paiements au 31/12/2023 y.c. travaux de fin de gestion postérieurs au RAP 2023 | 0 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2024 + Reports 2023 vers 2024 + Prévision de FdC et AdP | 7 989 169 | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2024 + Reports 2023 vers 2024 + Prévision de FdC et AdP | 7 989 169 | Évaluation des engagements non couverts par des paiements au 31/12/2024 | 0 |
 <!-- /tableau -->
 
-##### ÉCHEANCIER DES CP A OUVRIR
-
 <!-- tableau id=p053-t411 pages=53 -->
-ÉCHEANCIER DES CP A OUVRIR
+- **Titre** : ÉCHEANCIER DES CP A OUVRIR
 
 |  | AE |  | CP 2025 |  | CP 2026 |  | CP 2027 |  | CP au-delà de 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1476,10 +1440,8 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2024
 
 Totaux 7 401 371 0 0 0
 
-##### CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025
-
 <!-- tableau id=p053-t640 pages=53 -->
-CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025
+- **Titre** : CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1493,10 +1455,8 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025
 
 #### ACTION (96,8 %)
 
-#### 01 – Prestations vieillesse et invalidité
-
 <!-- tableau id=p054-t213 pages=54 -->
-01 – Prestations vieillesse et invalidité
+- **Titre** : 01 – Prestations vieillesse et invalidité
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1540,10 +1500,8 @@ En 2025, les dépenses de pension devraient s’élever à 2 022,1 M€ :
 
 #### ACTION (0,0 %)
 
-#### 03 – Autres dépenses spécifiques
-
 <!-- tableau id=p055-t166 pages=55 -->
-03 – Autres dépenses spécifiques
+- **Titre** : 03 – Autres dépenses spécifiques
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1559,10 +1517,8 @@ Ainsi, l’action retrace les prestations diverses et les allocations supplémen
 
 #### ACTION (0,3 %)
 
-#### 04 – Gestion du régime
-
 <!-- tableau id=p055-t535 pages=55 -->
-04 – Gestion du régime
+- **Titre** : 04 – Gestion du régime
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1583,10 +1539,8 @@ Ces dépenses sont retracées dans le compte prévisionnel pour 2025 du FSPŒIE 
 
 #### ACTION (2,9 %)
 
-#### 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM)
-
 <!-- tableau id=p056-t172 pages=56 -->
-05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM)
+- **Titre** : 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM)
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1604,7 +1558,7 @@ Cette action retrace les rentes d’accidents du travail des ouvriers civils des
 Pour l’année 2024, la dépense devrait représenter 57, 8 M€, dont 57, 1 M€ pour les dépenses de prestations et 0,7 M€ pour les frais de gestion de ce fonds par la Caisse des dépôts et consignations pour le compte du ministère de la défense. Pour 2025, le montant total de la dépense est prévu à 61,0 M€, dont 60,4 M€ au titre des dépenses de prestations. Ce montant intègre les frais de gestion estimés à 0,7 M€.
 
 <!-- tableau id=p056-t512 pages=56 -->
-Le compte prévisionnel pour 2025 du Fonds relatif aux rentes d’accidents du travail des ouvriers des établissements militaires (RATOCEM) est présenté ci-après :
+- **Titre** : Le compte prévisionnel pour 2025 du Fonds relatif aux rentes d’accidents du travail des ouvriers des établissements militaires (RATOCEM) est présenté ci-après :
 
 | RATOCEM : CHARGES 2025 (M€) | RATOCEM : CHARGES 2025 (M€) | RATOCEM : PRODUITS 2025 (M€) | RATOCEM : PRODUITS 2025 (M€) |
 | --- | --- | --- | --- |
@@ -1680,10 +1634,8 @@ Chaque action bénéficie d’un financement identifié par le programme support
 
 ##### PRESENTATION DES CREDITS PAR ACTION ET TITRE POUR 2024 ET 2025
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p060-t266 pages=60 lignes="LFI 2024|PLF 2025" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1705,10 +1657,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2025 | 17 000 000 | 493 560 | 1 232 468 131 | 1 249 961 691 | 0 |
 <!-- /tableau -->
 
-##### CREDITS DE PAIEMENTS
-
 <!-- tableau id=p060-t528 pages=60 lignes="LFI 2024|PLF 2025" -->
-CREDITS DE PAIEMENTS
+- **Titre** : CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1733,10 +1683,8 @@ CREDITS DE PAIEMENTS
 <!-- p. 61 -->
 <!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 61 -->
 
-##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
-
 <!-- tableau id=p061-t157 pages=61 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
-PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1758,10 +1706,8 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 | + | Prévision indicative 2027 | 1 070 794 536 |  | 1 070 794 536 |  |
 <!-- /tableau -->
 
-##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
-
 <!-- tableau id=p061-t508 pages=61 lignes="LFI 2024|PLF 2025" -->
-PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1788,10 +1734,8 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p062-t254 pages=62 -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1812,20 +1756,16 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES A PAYER AU 31/12/2024
-
 <!-- tableau id=p063-t296 pages=63 -->
-ESTIMATION DES RESTES A PAYER AU 31/12/2024
+- **Titre** : ESTIMATION DES RESTES A PAYER AU 31/12/2024
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2023 (RAP 2023) | 539 | Engagements sur années antérieures non couverts par des paiements au 31/12/2023 y.c. travaux de fin de gestion postérieurs au RAP 2023 | 0 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2024 + Reports 2023 vers 2024 + Prévision de FdC et AdP | 1 347 745 119 | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2024 + Reports 2023 vers 2024 + Prévision de FdC et AdP | 1 347 745 119 | Évaluation des engagements non couverts par des paiements au 31/12/2024 | 0 |
 <!-- /tableau -->
 
-##### ÉCHEANCIER DES CP A OUVRIR
-
 <!-- tableau id=p063-t411 pages=63 -->
-ÉCHEANCIER DES CP A OUVRIR
+- **Titre** : ÉCHEANCIER DES CP A OUVRIR
 
 |  | AE |  | CP 2025 |  | CP 2026 |  | CP 2027 |  | CP au-delà de 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1837,10 +1777,8 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2024
 
 Totaux 1 232 961 691 0 0 0
 
-##### CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025
-
 <!-- tableau id=p063-t640 pages=63 -->
-CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025
+- **Titre** : CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1854,10 +1792,8 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2025
 
 #### ACTION (40,5 %)
 
-#### 01 – Reconnaissance de la Nation
-
 <!-- tableau id=p064-t213 pages=64 -->
-01 – Reconnaissance de la Nation
+- **Titre** : 01 – Reconnaissance de la Nation
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1888,10 +1824,8 @@ Le programme 129 Coordination du travail gouvernemental, placé sous la responsa
 
 #### ACTION (53,0 %)
 
-#### 02 – Réparation
-
 <!-- tableau id=p065-t250 pages=65 -->
-02 – Réparation
+- **Titre** : 02 – Réparation
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1918,10 +1852,8 @@ Le montant inscrit en dépenses de fonctionnement, de 0,1 M€, correspond aux i
 
 #### ACTION (1,4 %)
 
-#### 03 – Pensions d'Alsace-Moselle
-
 <!-- tableau id=p066-t172 pages=66 -->
-03 – Pensions d'Alsace-Moselle
+- **Titre** : 03 – Pensions d'Alsace-Moselle
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1949,10 +1881,8 @@ Ce régime bénéficie, au 31 décembre 2023, à 863 personnes. Pour 2024, la pr
 
 #### ACTION (4,2 %)
 
-#### 04 – Allocations de reconnaissance des anciens supplétifs
-
 <!-- tableau id=p066-t699 pages=66 -->
-04 – Allocations de reconnaissance des anciens supplétifs
+- **Titre** : 04 – Allocations de reconnaissance des anciens supplétifs
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1985,10 +1915,8 @@ Le programme 169 Reconnaissance et réparation en faveur du monde combattant, pl
 
 #### ACTION (0,0 %)
 
-#### 05 – Pensions des anciens agents du chemin de fer franco-éthiopien
-
 <!-- tableau id=p067-t589 pages=67 -->
-05 – Pensions des anciens agents du chemin de fer franco-éthiopien
+- **Titre** : 05 – Pensions des anciens agents du chemin de fer franco-éthiopien
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2013,10 +1941,8 @@ En 2025, la dépense prévisionnelle au titre de ces pensions s’établit à 0,
 
 #### ACTION (1,0 %)
 
-#### 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident
-
 <!-- tableau id=p068-t276 pages=68 -->
-06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident
+- **Titre** : 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2036,10 +1962,8 @@ Depuis le 1er janvier 2014, le programme 161 Sécurité civile relevant de la mi
 
 #### ACTION (0,0 %)
 
-#### 07 – Pensions de l'ORTF
-
 <!-- tableau id=p068-t664 pages=68 -->
-07 – Pensions de l'ORTF
+- **Titre** : 07 – Pensions de l'ORTF
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |

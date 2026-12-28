@@ -220,7 +220,7 @@ Le tableau suivant récapitule l’évolution du nombre des accidents, des morts
 Bilan des accidents de la circulation routière
 
 <!-- tableau id=p009-t278 pages=9 -->
-1997-2002
+- **Titre** : 1997-2002
 
 |  | Accidents corporels | Tués | Blessés |
 | --- | --- | --- | --- |
@@ -237,7 +237,7 @@ Bilan des accidents de la circulation routière
 La diminution lente du nombre d’accidents et de morts constatée ces dernières années s’est accélérée au cours des derniers mois :
 
 <!-- tableau id=p009-t488 pages=9 -->
-Evolution du nombre de tués sur la route
+- **Titre** : Evolution du nombre de tués sur la route
 
 | Tués | Juil. | Août | Sept. | Oct. | Nov. | Déc. | Janv. | Fév. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -264,7 +264,7 @@ B. UN CONTENTIEUX ABONDANT, UNE RÉPRESSION PEU EFFICACE
 Fin 2001, 17.501.856 procès-verbaux ont été dressés pour des infractions routières.
 
 <!-- tableau id=p010-t401 pages=10 -->
-Les infractions au code de la route en 2001
+- **Titre** : Les infractions au code de la route en 2001
 
 | Procès-verbaux |  |
 | --- | --- |
@@ -441,7 +441,7 @@ Le présent projet de loi mérite d’être approuvé sans réserve. La diminuti
 L’aggravation des peines prévues par le projet de loi a pu susciter des réserves, dans la mesure où les « plafonds » actuels ne seraient pas prononcés par les magistrats. Il s’agit là d’une idée reçue. Le nombre de peines d’emprisonnement ferme prononcées pour des délits routiers n’est en effet pas négligeable comme le montre le tableau suivant.
 
 <!-- tableau id=p017-t220 pages=17 -->
-Quantum ferme d’emprisonnement dans des condamnations ne sanctionnant que des infractions de circulation routière en 2001
+- **Titre** : Quantum ferme d’emprisonnement dans des condamnations ne sanctionnant que des infractions de circulation routière en 2001
 
 | Infractions | Quantum ferme d’emprisonnement › Moins de 4 mois d’emprison-nement | Quantum ferme d’emprisonnement › 4 mois à 8 mois d’emprison-nement | Quantum ferme d’emprisonnement › 8 mois à 12 mois d’emprison-nement | Quantum ferme d’emprisonnement › 12 mois d’emprison-nement et plus | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -449,9 +449,9 @@ Quantum ferme d’emprisonnement dans des condamnations ne sanctionnant que des 
 | Blessures involontaires avec ou sans conduite sous l’empire d’un état alcoolique | 388 | 189 | 39 | 30 | 646 |
 | Homicides involontaires avec ou sans blessures, avec ou sans conduite sous l’empire d’un état alcoolique | 80 | 122 | 29 | 125 | 356 |
 | TOTAL | 5 072 | 1 769 | 267 | 288 | 7 396 |
-<!-- /tableau -->
 
-Source : ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 Selon l’étude d’impact du projet de loi, les moyennes des peines d’emprisonnement, avec ou sans sursis, prononcées par les juridictions pour des infractions routières, sont plus élevées que les peines moyennes prononcées pour des infractions pour lesquelles les peines encourues sont pourtant identiques, comme en matière de vol.
 
@@ -633,7 +633,7 @@ Le tableau suivant retrace le nombre de condamnations prononcées au cours des d
 Condamnations prononcées pour les blessures et homicides involontaires
 
 <!-- tableau id=p026-t130 pages=26 -->
-commis à l’occasion de la conduite d’un véhicule
+- **Titre** : commis à l’occasion de la conduite d’un véhicule
 
 |  | 1999 | 2000 | 2001 |
 | --- | --- | --- | --- |
@@ -656,9 +656,9 @@ commis à l’occasion de la conduite d’un véhicule
 | Total accidents corporels | 19 318 | 18 689 | 17 069 |
 | Total accidents mortels | 1 959 | 1 834 | 1 643 |
 | TOTAL GÉNÉRAL | 21 277 | 20 323 | 18 712 |
-<!-- /tableau -->
 
-Source : Ministère de la Justice – 2003 * incapacité totale de travail
+- **Source** : Ministère de la Justice – 2003 * incapacité totale de travail
+<!-- /tableau -->
 
 ## 2. Le dispositif proposé
 
@@ -754,7 +754,7 @@ En présence des circonstances aggravantes qui viennent d’être énumérées, 
 <!-- entete-page: - 31 - -->
 
 <!-- tableau id=p031-t134 pages=31 -->
-Le tableau suivant récapitule les évolutions proposées par le projet de loi :
+- **Titre** : Le tableau suivant récapitule les évolutions proposées par le projet de loi :
 
 |  | Homicide involontaire | Homicide involontaire | Blessures involontaires avec une ITT > à 3 mois | Blessures involontaires avec une ITT > à 3 mois | Blessures involontaires avec une ITT < à 3 mois | Blessures involontaires avec une ITT < à 3 mois |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2730,7 +2730,7 @@ VI (nouveau). — L’avant-dernier alinéa (5°) de l’article 769 du code de 
 <!-- entete-page: - 123 - -->
 
 <!-- tableau id=p123-t160 pages=123 -->
-Ce délit donne lieu de plein droit à la réduction de la moitié du nombre de points initial du permis de conduire.
+- **Titre** : Ce délit donne lieu de plein droit à la réduction de la moitié du nombre de points initial du permis de conduire.
 
 |  | Section 2 | Section 2 | Section 2 |
 | --- | --- | --- | --- |
@@ -3079,7 +3079,7 @@ mesures d’examen médical, de traitement ou de soins, même sous le régime de
 5º La confiscation d’une ou de plusieurs armes dont le condamné est propriétaire ou dont il a la libre disposition ;
 
 <!-- tableau id=p139-t264 pages=139 -->
-6º Le retrait du permis de chasser avec interdiction de solliciter la délivrance d’un nouveau permis pendant cinq ans au plus.
+- **Titre** : 6º Le retrait du permis de chasser avec interdiction de solliciter la délivrance d’un nouveau permis pendant cinq ans au plus.
 
 |  |  |
 | --- | --- |
@@ -4172,7 +4172,7 @@ b)  Dans le premier alinéa de l’article L. 327-3, la référence : « L. 326-
 Celui-ci procède alors, pendant la durée nécessaire et jusqu'à ce que le propriétaire l'ait informé que le véhicule a été réparé, à l'inscription d'une opposition à tout transfert du certificat d'immatriculation. Il en informe le propriétaire par lettre simple. Pour obtenir la levée de cette opposition, le propriétaire doit présenter un second rapport d'expertise certifiant que ledit véhicule a fait l'objet des réparations touchant à la sécurité prévues par le premier rapport d'expertise et que le véhicule est en état de circuler dans des conditions normales de sécurité
 
 <!-- tableau id=p182-t586 pages=182 -->
-Un arrêté interministériel fixe la valeur de la chose assurée au moment du sinistre à partir de laquelle les dispositions prévues au présent article sont applicables
+- **Titre** : Un arrêté interministériel fixe la valeur de la chose assurée au moment du sinistre à partir de laquelle les dispositions prévues au présent article sont applicables
 
 |  | IV. — Après l’article | 4° Le chapitre VII est | 4° (Alinéa sans |
 | --- | --- | --- | --- |
@@ -6164,10 +6164,8 @@ Les dispositions réglementaires complétant les dispositions ci-dessus et prise
 
 ## RECOUVREMENT DES AMENDES ET
 
-## DES CONDAMNATIONS PËCUNIAIRES
-
 <!-- tableau id=p260-t129 pages=260 -->
-DES CONDAMNATIONS PËCUNIAIRES
+- **Titre** : DES CONDAMNATIONS PËCUNIAIRES
 
 | EN MILLIONS DE FRANCS | EN MILLIONS DE FRANCS | EN MILLIONS DE FRANCS | EN MILLIONS DE FRANCS | EN MILLIONS DE FRANCS | EN MILLIONS DE FRANCS | EN MILLIONS DE FRANCS | EN MILLIONS DE FRANCS | EN MILLIONS DE FRANCS |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6179,7 +6177,7 @@ DES CONDAMNATIONS PËCUNIAIRES
 <!-- /tableau -->
 
 <!-- tableau id=p260-t384 pages=260 -->
-EN MILLIONS DE FRANCS
+- **Titre** : EN MILLIONS DE FRANCS
 
 |  | 2000 | 2001 |
 | --- | --- | --- |
@@ -6199,10 +6197,8 @@ EN MILLIONS DE FRANCS
 
 (b) TABLEAU II
 
-## PRODUITS DES AMENDES PËNALES
-
 <!-- tableau id=p261-t190 pages=261 -->
-PRODUITS DES AMENDES PËNALES
+- **Titre** : PRODUITS DES AMENDES PËNALES
 
 | ANNEES | PRODUITS DES AMENDES FORFAITAIRE S Ligne budgétaire 312 | PRODUITS DES AUTRES AMENDES Ligne budgétaire 313 › Nb de titres à recouvrer (1) | PRODUITS DES AUTRES AMENDES Ligne budgétaire 313 › Produits des titres à recouvrer (2) et (3) | PRODUITS DES AUTRES AMENDES Ligne budgétaire 313 › Encaissement au comptant (2) et (4) | PRODUITS DES AUTRES AMENDES Ligne budgétaire 313 › Total (2) | TOTAL GËNËRAL (2) |
 | --- | --- | --- | --- | --- | --- | --- |

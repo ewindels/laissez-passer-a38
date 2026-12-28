@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: 1 -->
 
 # L’ESSENTIEL SUR…
 
@@ -45,7 +44,6 @@ Aussi, face à un texte perfectible au regard de nos engagements internationaux 
 La commission a adopté le projet de loi portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets ainsi modifié.
 
 <!-- p. 2 -->
-<!-- pied-page: 2 -->
 
 ### AMENDEMENTS
 
@@ -66,7 +64,6 @@ Après les lois Egalim, Énergie-Climat (LEC), d’orientation des mobilités (L
 Le projet de loi déposé sur le Bureau de l’Assemblée nationale ne contribue, en effet, à effectuer qu’entre la moitié et les deux tiers du chemin restant à parcourir entre les émissions de GES en 2019 et la cible 2030, et entre un quart et un tiers du chemin à parcourir par rapport à la cible 2030 révisée, adoptée en avril dernier par le Parlement européen et en cours de négociation au sein du Conseil européen.
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 Les lois adoptées depuis le début du quinquennat ne suffiront pas à combler cet écart.
 
@@ -81,7 +78,6 @@ Dans ces conditions, il est difficile de déterminer la portée réelle du texte
 [^1]: 1 Depuis rendu obsolète par le nouvel objectif européen.
 
 <!-- p. 4 -->
-<!-- pied-page: 4 -->
 
 ## B. UN TEXTE POUR TRACER LE CHEMIN DE LA NEUTRALITÉ CARBONE DONT LE CONTENU APPELLE DES AMÉLIORATIONS
 
@@ -100,7 +96,6 @@ Enfin, l’évolution de notre société face aux enjeux climatiques nécessite 
 Afin de rehausser l’ambition du projet de loi qui lui a été transmis, le Sénat a souhaité travailler dans un esprit de sérieux et de responsabilité, tout en gardant en ligne de mire la nécessité de répondre à l’urgence climatique et de respecter nos engagements internationaux et européens en la matière ainsi que le rôle historique joué par la France - pays initiateur de l’Accord de Paris - dans la conduite des négociations multilatérales. Les travaux menés par les trois rapporteurs du texte traduisent cette ambition : près de 200 acteurs concernés - associations environnementales et de la jeunesse, membres de la Convention citoyenne pour le climat, associations d’élus, représentants du monde économique, spécialistes des problématiques climatiques - ont été entendus et invités à soumettre leurs observations sur le texte transmis au Sénat. Le Sénat a également souhaité se mettre à l’écoute des territoires : dès la fin du mois d’avril, pendant trois semaines, une consultation d’ampleur a permis de recueillir l’avis de 1800 élus locaux, très majoritairement issus du bloc communal, sur quelques mesures phares du projet de loi à forts enjeux territoriaux (transports, énergie, économie circulaire, artificialisation des sols, biodiversité, publicité…). Cette consultation a nourri la réflexion des rapporteurs, dressant une perspective, celle d’une écologie territoriale, pragmatique et innovante, plébiscitée par nos concitoyens, faisant le trait d’union entre leur vie quotidienne, la décarbonation de notre économie et nos engagements climatiques internationaux.
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 Fruit de ces travaux, le texte de la commission entend fixer un cap clair pour engager durablement notre économie dans la transition bas carbone, en rehaussant l’ambition du projet de loi tout en garantissant l’effectivité des dispositions votées et en tentant de réconcilier les transitions écologique et économique, dans un souci de justice sociale.
 
@@ -129,7 +124,6 @@ La commission a ainsi adopté 171 amendements des trois rapporteurs mais égalem
 - Fixer une trajectoire pluriannuelle de réemploi sur les emballages en verre (article 12)
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 ### Sur le volet « Produire et travailler »
 
@@ -166,7 +160,6 @@ La commission a ainsi adopté 171 amendements des trois rapporteurs mais égalem
 - Interdire l’utilisation d’engrais azotés pour l’entretien des espaces relevant du domaine public et privé des collectivités territoriales et de l’État, hors espaces à vocation agricole et hors équipements sportifs (article 62 bis)
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 ## B. ENRICHIR TOUS LES VOLETS DU TEXTE DE DISPOSITIONS RÉALISTES ET INNOVANTES
 
@@ -205,7 +198,6 @@ La commission a ainsi adopté 171 amendements des trois rapporteurs mais égalem
 - Prévoir l’établissement d’indicateurs permettant de calculer la valeur monétaire des services rendus par les écosystèmes, afin de faciliter la prise de décision politique, en permettant de concilier approches économique et environnementale (article 79)
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 ### C. RÉCONCILIER LES TRANSITIONS ÉCOLOGIQUES ET ÉCONOMIQUES DANS UN SOUCI DE JUSTICE SOCIALE ET FAIRE LE TRAIT D’UNION ENTRE LA VIE QUOTIDIENNE DES FRANÇAIS ET NOS ENGAGEMENTS INTERNATIONAUX
 
@@ -238,7 +230,6 @@ La commission a ainsi adopté 171 amendements des trois rapporteurs mais égalem
 - Mieux maîtriser l’entrée en vigueur de la réforme du recul du trait de côte en créant un « droit d’option » pour les 200 communes littorales concernées, en l’absence de garanties apportées aux élus locaux pour le financement de cette réorganisation spatiale (articles 58 A et suivants)
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 ### E. GARANTIR L’EFFICACITÉ DE VOLETS EMBLÉMATIQUES DU TEXTE : ÉDUCATION, TRANSPORT DE MARCHANDISES OU ENCORE LUTTE CONTRE LES ATTEINTES À L’ENVIRONNEMENT
 

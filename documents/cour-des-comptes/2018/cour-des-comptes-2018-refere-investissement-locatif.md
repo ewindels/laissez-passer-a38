@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: 13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr -->
 
 Le 17 janvier 2018
 
@@ -48,7 +47,6 @@ La Cour a examiné le coût et l’efficacité de ces dépenses fiscales au rega
 
 <!-- p. 2 -->
 <!-- entete-page: Cour des comptes – Référé n° S2017-4080 2 / 5 -->
-<!-- pied-page: 13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr -->
 
 À l’issue de son contrôle, la Cour m’a demandé, en application des dispositions de l’article R. 143-11 du code des juridictions financières, d’appeler votre attention sur les observations suivantes relatives au coût élevé de ces dépenses fiscales, au regard de leur faible efficacité mesurable, et aux insuffisances de leur gestion par les administrations concernées.
 
@@ -74,7 +72,6 @@ De fait, les études économiques disponibles, trop peu nombreuses au regard des
 
 <!-- p. 3 -->
 <!-- entete-page: Cour des comptes – Référé n° S2017-4080 3 / 5 -->
-<!-- pied-page: 13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr -->
 
 En réalité, il ressort de l’enquête de la Cour que les opérateurs - constructeurs, promoteurs, banques - ont désormais intégré la pérennité de ces aides dans leur stratégie. Cela conduit plusieurs experts consultés par la Cour à évoquer un phénomène d’« accoutumance », voire d’« addiction » des acteurs à ces aides fiscales. On peut observer, au demeurant, que celles-ci sont par ailleurs très peu pratiquées dans les autres États européens.
 
@@ -104,7 +101,6 @@ Pour corriger les risques de surproduction en zone détendue, ces aides fiscales
 
 <!-- p. 4 -->
 <!-- entete-page: Cour des comptes – Référé n° S2017-4080 4 / 5 -->
-<!-- pied-page: 13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr -->
 
 En effet, les ménages bénéficiaires des aides fiscales ont une moindre propension à investir dans ces zones car la rentabilité locative espérée y est plus faible, en raison de coûts d’acquisition élevés et du plafonnement des loyers imposés en contrepartie de l’avantage fiscal.
 
@@ -132,7 +128,6 @@ L’insuffisance des données permettant de mesurer l’efficacité de ces dépe
 
 <!-- p. 5 -->
 <!-- entete-page: Cour des comptes – Référé n° S2017-4080 5 / 5 -->
-<!-- pied-page: 13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr -->
 
 Ainsi, l’appel aux investisseurs institutionnels n’a jamais été véritablement envisagé comme une alternative à ces dispositifs pour soutenir le financement de la construction de logements locatifs privés, en dépit de la moindre complexité que cette orientation représenterait pour mieux gérer et contrôler les effets des aides de l’État.
 

@@ -141,10 +141,8 @@ En 2026, la réforme du Facé s’est poursuivie avec la mise en œuvre des nouv
 
 L’indicateur se décline en deux sous-indicateurs.
 
-##### Indicateur 1.1 : Stock de subventions attribuées restant à décaisser par les AODE
-
 <!-- tableau id=p009-t572 pages=9 -->
-Indicateur 1.1 : Stock de subventions attribuées restant à décaisser par les AODE
+- **Titre** : Indicateur 1.1 : Stock de subventions attribuées restant à décaisser par les AODE
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -362,7 +360,7 @@ L’objectif est mesuré par deux indicateurs, l’un ciblé sur la part de fils
 #### 1.1 – Résorption des départs mal alimentés (DMA)
 
 <!-- tableau id=p020-t443 pages=20 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -392,7 +390,7 @@ Il est prévu, en 2027, un maintien à 21 % des DMA résorbés grâce aux subven
 #### 1.2 – Sécurisation des réseaux basse tension en fils nus
 
 <!-- tableau id=p021-t230 pages=21 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -419,10 +417,8 @@ L’indicateur mesure la diminution du linéaire de fils nus, élément de fragi
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2026 ET 2027
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p022-t267 pages=22 lignes="LFI 2026|PLF 2027" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -444,10 +440,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 700 000 | 354 600 000 | 355 300 000 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p022-t528 pages=22 lignes="LFI 2026|PLF 2027" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -472,10 +466,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 23 -->
 <!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 23 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
-
 <!-- tableau id=p023-t236 pages=23 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -493,10 +485,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 | + | Prévision indicative 2029 | 355 300 000 |  | 355 300 000 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
-
 <!-- tableau id=p023-t549 pages=23 lignes="LFI 2026|PLF 2027" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -519,10 +509,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p024-t254 pages=24 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -545,20 +533,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2026
-
 <!-- tableau id=p025-t296 pages=25 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2026
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 (RAP 2025) | 659 915 137 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 y.c. travaux de fin de gestion postérieurs au RAP 2025 | 0 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | 355 654 002 | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | 679 078 074 | Évaluation des engagements non couverts par des paiements au 31/12/2026 | 633 510 682 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p025-t411 pages=25 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2027 |  | CP 2028 |  | CP 2029 |  | CP au-delà de 2029 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -570,10 +554,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 Totaux 355 300 000 273 407 078 192 793 686 167 309 918
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
-
 <!-- tableau id=p025-t640 pages=25 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -593,10 +575,8 @@ Les restes à payer au 31 décembre 2026 sont estimés à 633,51 M€ et prennen
 
 #### ACTION (52,8 %)
 
-#### 03 – Renforcement des réseaux
-
 <!-- tableau id=p027-t213 pages=27 -->
-03 – Renforcement des réseaux
+- **Titre** : 03 – Renforcement des réseaux
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -612,10 +592,8 @@ Le renforcement des réseaux représente la principale mesure de l’électrific
 
 #### ACTION (8,4 %)
 
-#### 04 – Extension des réseaux
-
 <!-- tableau id=p027-t557 pages=27 -->
-04 – Extension des réseaux
+- **Titre** : 04 – Extension des réseaux
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -634,10 +612,8 @@ Les travaux relatifs à l’extension des réseaux relèvent de l’application 
 
 #### ACTION (12,7 %)
 
-#### 05 – Enfouissement et pose en façade
-
 <!-- tableau id=p028-t184 pages=28 -->
-05 – Enfouissement et pose en façade
+- **Titre** : 05 – Enfouissement et pose en façade
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -651,10 +627,8 @@ Cette action a pour objet d’aider les travaux réalisés pour améliorer l’i
 
 Dans certains départements, le sous-programme rencontre un fort succès et permet de réaliser des aménagements de centre bourg.
 
-#### ACTION 06 – Sécurisation des fils nus (hors faible section)
-
 <!-- tableau id=p028-t501 pages=28 -->
-ACTION 06 – Sécurisation des fils nus (hors faible section)
+- **Titre** : ACTION 06 – Sécurisation des fils nus (hors faible section)
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |  | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -663,10 +637,8 @@ ACTION 06 – Sécurisation des fils nus (hors faible section)
 
 Les actions 06, 07 et 11 sont à considérer globalement au niveau des CP. Depuis 2021, seule l’action 11 est abondée en LFI et des reports en CP permettent de poursuivre les versements sur les actions 06 et 07 qui ont été attribuées avant 2021.
 
-#### ACTION 07 – Sécurisation des fils nus de faible section
-
 <!-- tableau id=p028-t701 pages=28 -->
-ACTION 07 – Sécurisation des fils nus de faible section
+- **Titre** : ACTION 07 – Sécurisation des fils nus de faible section
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |  | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -680,10 +652,8 @@ Les actions 06, 07 et 11 sont à considérer globalement au niveau des CP. Depui
 
 #### ACTION (0,2 %)
 
-#### 08 – Fonctionnement
-
 <!-- tableau id=p029-t210 pages=29 -->
-08 – Fonctionnement
+- **Titre** : 08 – Fonctionnement
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -697,10 +667,8 @@ Les frais liés à la gestion des aides à l’électrification rurale permetten
 
 Les frais liés à la gestion des aides à l’électrification rurale comprennent également les frais logistiques liés aux contrôles sur site réalisés par la mission du financement de l’électrification rurale.
 
-#### ACTION 09 – Déclaration d'utilité publique (Très haute tension)
-
 <!-- tableau id=p029-t629 pages=29 -->
-ACTION 09 – Déclaration d'utilité publique (Très haute tension)
+- **Titre** : ACTION 09 – Déclaration d'utilité publique (Très haute tension)
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |  | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- | --- |
@@ -716,10 +684,8 @@ Les demandes d’aides au titre de cette action doivent être présentées par l
 
 #### ACTION (8,4 %)
 
-#### 10 – Intempéries
-
 <!-- tableau id=p030-t224 pages=30 -->
-10 – Intempéries
+- **Titre** : 10 – Intempéries
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -735,10 +701,8 @@ Le dotation budgétaire prévue pour cette action augmente en PLF 2027 par rappo
 
 #### ACTION (17,5 %)
 
-#### 11 – Sécurisation de fils nus
-
 <!-- tableau id=p030-t580 pages=30 -->
-11 – Sécurisation de fils nus
+- **Titre** : 11 – Sécurisation de fils nus
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -787,10 +751,8 @@ Le bien-fondé des opérations à financer fait l’objet d’un examen au cas p
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2026 ET 2027
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p035-t267 pages=35 lignes="LFI 2026|PLF 2027" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -808,10 +770,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 3 000 000 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p035-t485 pages=35 lignes="LFI 2026|PLF 2027" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -832,10 +792,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 36 -->
 <!-- entete-page: 36 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
-
 <!-- tableau id=p036-t236 pages=36 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -849,10 +807,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 | + | Prévision indicative 2029 | 3 000 000 |  | 3 000 000 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
-
 <!-- tableau id=p036-t511 pages=36 lignes="LFI 2026|PLF 2027" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -871,10 +827,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p037-t254 pages=37 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -893,20 +847,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2026
-
 <!-- tableau id=p038-t296 pages=38 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2026
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2026
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 (RAP 2025) | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 y.c. travaux de fin de gestion postérieurs au RAP 2025 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2026 |
 | --- | --- | --- | --- | --- |
 | 25 785 496 | 0 | 4 010 820 | 27 607 032 | 20 438 234 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p038-t413 pages=38 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2026 | CP 2027 › CP demandés sur AE antérieures à 2027 CP PLF CP FdC et AdP | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2027 | CP 2029 › Estimation des CP 2029 sur AE antérieures à 2027 | CP au-delà de 2029 › Estimation des CP au-delà de 2029 sur AE antérieures à 2027 |
 | --- | --- | --- | --- | --- |
@@ -918,10 +868,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2026
 | Totaux | 3 000 000 | 13 042 298 | 4 945 339 | 2 450 597 |
 <!-- /tableau -->
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
-
 <!-- tableau id=p038-t640 pages=38 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2027
 
 | CP 2027 demandés sur AE nouvelles en 2027 / AE 2027 | CP 2028 sur AE nouvelles en 2027 / AE 2027 | CP 2029 sur AE nouvelles en 2027 / AE 2027 | CP au-delà de 2029 sur AE nouvelles en 2027 / AE 2027 |
 | --- | --- | --- | --- |
@@ -941,10 +889,8 @@ Les restes à payer au 31 décembre 2026 sont estimés à 20,44 M€ et prennent
 
 #### ACTION (13,3 %)
 
-#### 02 – Sites isolés
-
 <!-- tableau id=p040-t213 pages=40 -->
-02 – Sites isolés
+- **Titre** : 02 – Sites isolés
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -962,10 +908,8 @@ Les financements de cette sous-catégorie sont appelés à baisser dans le cadre
 
 #### ACTION (36,7 %)
 
-#### 03 – Installations de proximité en zone non interconnectée
-
 <!-- tableau id=p040-t596 pages=40 -->
-03 – Installations de proximité en zone non interconnectée
+- **Titre** : 03 – Installations de proximité en zone non interconnectée
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -986,10 +930,8 @@ La dotation budgétaire prévue en PLF 2027 est maintenue constante par rapport 
 
 #### ACTION (6,7 %)
 
-#### 04 – Maîtrise de la demande d'énergie
-
 <!-- tableau id=p041-t289 pages=41 -->
-04 – Maîtrise de la demande d'énergie
+- **Titre** : 04 – Maîtrise de la demande d'énergie
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1005,10 +947,8 @@ La dotation budgétaire prévue en PLF 2027 est maintenue constante par rapport 
 
 #### ACTION (33,3 %)
 
-#### 07 – Transition énergétique
-
 <!-- tableau id=p041-t569 pages=41 -->
-07 – Transition énergétique
+- **Titre** : 07 – Transition énergétique
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1027,10 +967,8 @@ La dotation budgétaire prévue en PLF 2027 pour cette action est de 1 000 000 �
 
 #### ACTION (10,0 %)
 
-#### 08 – Appel à projets innovants
-
 <!-- tableau id=p042-t197 pages=42 -->
-08 – Appel à projets innovants
+- **Titre** : 08 – Appel à projets innovants
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |

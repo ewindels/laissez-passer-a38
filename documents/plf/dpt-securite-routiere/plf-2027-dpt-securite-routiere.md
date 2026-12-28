@@ -537,7 +537,7 @@ D’autres modules de formation sont actuellement en cours de conception, par ex
 ### Délai d'attente médian aux examens et coût unitaire d'obtention du permis de conduire
 
 <!-- tableau id=p025-t516 pages=25 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1131,7 +1131,7 @@ Dans le cadre de la lutte contre l’alcool et les pratiques addictives au volan
 ### Accidentologie, infractions et dépistages liés à l’alcoolémie
 
 <!-- tableau id=p052-t756 pages=52-53 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1173,7 +1173,7 @@ Ainsi, 8,4 millions de dépistages d’alcoolémie ont été réalisés en 2025 
 ### Accidentologie, infractions et dépistages liés à l'usage des stupéfiants
 
 <!-- tableau id=p053-t579 pages=53 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1213,7 +1213,7 @@ La gendarmerie nationale :
 ### Accidentologie, infractions et dépistages liés à l’alcoolémie
 
 <!-- tableau id=p054-t334 pages=54 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1236,7 +1236,7 @@ Les services de la police nationale sont fortement mobilisés et participent act
 ### Accidentologie, infractions et dépistages liés à l’usage de stupéfiants
 
 <!-- tableau id=p054-t626 pages=54 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1346,7 +1346,7 @@ L’activité mise en œuvre au centre pénitentiaire d’Orléans Saran est ass
 ### Évolution des vitesses moyennes
 
 <!-- tableau id=p058-t711 pages=58 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1367,7 +1367,7 @@ Mode de calcul  : l’ONISR fait réaliser des mesures de vitesse sur un panel d
 ### Disponibilité des radars
 
 <!-- tableau id=p059-t293 pages=59 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1389,7 +1389,7 @@ Pour 2026 et les années suivantes, la cible de disponibilité des radars demeur
 ### Taux de transformation des messages d'infraction émis par les dispositifs de contrôle automatisé des vitesses en avis de contravention
 
 <!-- tableau id=p059-t675 pages=59 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1503,7 +1503,7 @@ Par ailleurs, dans le cadre de la loi n° 2016-1547 du 18 novembre 2016 de moder
 ### PROGRAMME P107 – Administration pénitentiaire
 
 <!-- tableau id=p066-t203 pages=66 -->
-Mission : Justice Responsable du programme : Pascal COURTADE, Directeur général de l'administration pénitentiaire
+- **Titre** : Mission : Justice Responsable du programme : Pascal COURTADE, Directeur général de l'administration pénitentiaire
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1530,7 +1530,7 @@ L’administration pénitentiaire n’est pas en mesure d’isoler le coût de s
 ### PROGRAMME P111 – Amélioration de la qualité de l'emploi et des relations du travail
 
 <!-- tableau id=p067-t203 pages=67 -->
-Mission : Travail, emploi et administration des ministères sociaux Responsable du programme : Pierre RAMAIN, Directeur général du travail
+- **Titre** : Mission : Travail, emploi et administration des ministères sociaux Responsable du programme : Pierre RAMAIN, Directeur général du travail
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1571,7 +1571,7 @@ Le responsable du programme n’est pas en mesure d’évaluer le coût de sa co
 ### PROGRAMME P140 – Enseignement scolaire public du premier degré
 
 <!-- tableau id=p068-t190 pages=68 -->
-Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1593,7 +1593,7 @@ L’éducation à la sécurité routière (ESR) s’inscrit dans l’ensemble de
 ### PROGRAMME P141 – Enseignement scolaire public du second degré
 
 <!-- tableau id=p068-t703 pages=68 -->
-Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Caroline PASCAL, Directrice générale de l'enseignement scolaire
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1618,7 +1618,7 @@ Les attestations scolaires de sécurité routière de premier et de second nivea
 ### PROGRAMME P152 – Gendarmerie nationale
 
 <!-- tableau id=p069-t536 pages=69 -->
-Mission : Sécurités Responsable du programme : Général d'armée Hubert BONNEAU, Directeur général de la gendarmerie nationale
+- **Titre** : Mission : Sécurités Responsable du programme : Général d'armée Hubert BONNEAU, Directeur général de la gendarmerie nationale
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1652,7 +1652,7 @@ La valorisation financière est réalisée en coûts moyens complets sur la base
 ### PROGRAMME P159 – Expertise, information géographique et météorologie
 
 <!-- tableau id=p070-t552 pages=70 -->
-Mission : Écologie, développement et mobilité durables Responsable du programme : Brice HUET, Commissaire général au développement durable
+- **Titre** : Mission : Écologie, développement et mobilité durables Responsable du programme : Brice HUET, Commissaire général au développement durable
 
 | Numéro et intitulé de l'action | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1713,7 +1713,7 @@ Pour rappel, l’activité de recherche de l’Université Gustave Eiffel dans l
 ### PROGRAMME P166 – Justice judiciaire
 
 <!-- tableau id=p072-t524 pages=72 -->
-Mission : Justice Responsable du programme : Jean Seither, Directeur des services judiciaires
+- **Titre** : Mission : Justice Responsable du programme : Jean Seither, Directeur des services judiciaires
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1751,7 +1751,7 @@ En 2027, les crédits consacrés à la politique transversale s’alignent sur l
 ### PROGRAMME P174 – Énergie, climat et après-mines
 
 <!-- tableau id=p074-t190 pages=74 -->
-Mission : Écologie, développement et mobilité durables Responsable du programme : Cédric BOURILLET, Directeur général de l'énergie et du climat
+- **Titre** : Mission : Écologie, développement et mobilité durables Responsable du programme : Cédric BOURILLET, Directeur général de l'énergie et du climat
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1790,7 +1790,7 @@ La location des centres de contrôles techniques est indispensable pour réalise
 ### PROGRAMME P176 – Police nationale
 
 <!-- tableau id=p075-t306 pages=75 -->
-Mission : Sécurités Responsable du programme : Louis LAUGIER, Directeur général de la police nationale
+- **Titre** : Mission : Sécurités Responsable du programme : Louis LAUGIER, Directeur général de la police nationale
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1821,7 +1821,7 @@ Les coûts sont obtenus à partir des dépenses de personnel (actions 3 et 6 du 
 ### PROGRAMME P182 – Protection judiciaire de la jeunesse
 
 <!-- tableau id=p076-t291 pages=76 -->
-Mission : Justice Responsable du programme : Thomas LESUEUR, Directeur de la protection judiciaire de la jeunesse
+- **Titre** : Mission : Justice Responsable du programme : Thomas LESUEUR, Directeur de la protection judiciaire de la jeunesse
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1858,7 +1858,7 @@ Sont valorisés ci-dessus les crédits du programme 182 pris en compte dans le d
 ### PROGRAMME P203 – Infrastructures et services de transports
 
 <!-- tableau id=p077-t448 pages=77 -->
-Mission : Écologie, développement et mobilité durables Responsable du programme : Rodolphe GINTZ, Directeur général des infrastructures, des transports et des mobilités
+- **Titre** : Mission : Écologie, développement et mobilité durables Responsable du programme : Rodolphe GINTZ, Directeur général des infrastructures, des transports et des mobilités
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1912,7 +1912,7 @@ La sous-action 05-02 du P203 participe également à cet objectif de sécurité 
 ### PROGRAMME P204 – Prévention, sécurité sanitaire et offre de soins
 
 <!-- tableau id=p079-t190 pages=79 -->
-Mission : Santé Responsable du programme : Grégory EMERY, Directeur général de la santé
+- **Titre** : Mission : Santé Responsable du programme : Grégory EMERY, Directeur général de la santé
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1951,7 +1951,7 @@ Les dépenses prises en compte pour évaluer la contribution de ce programme son
 ### PROGRAMME P207 – Sécurité et éducation routières
 
 <!-- tableau id=p080-t190 pages=80 -->
-Mission : Sécurités Responsable du programme : Estelle BALIT, Déléguée à la sécurité routière
+- **Titre** : Mission : Sécurités Responsable du programme : Estelle BALIT, Déléguée à la sécurité routière
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1969,7 +1969,7 @@ L’intégralité des crédits du programme 207 est mobilisée en faveur de la p
 ### PROGRAMME P214 – Conduite et soutien des politiques de l’enseignement, de la recherche, de la jeunesse, de la vie associative et des sports
 
 <!-- tableau id=p080-t632 pages=80 -->
-Mission : Enseignement scolaire Responsable du programme : Mélanie JODER, Secrétaire générale
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Mélanie JODER, Secrétaire générale
 
 |  | Exécution 2025 | Exécution 2025 | LFI + LFRs 2026 | LFI + LFRs 2026 | PLF 2027 | PLF 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1996,7 +1996,7 @@ Les dispositifs mis en place par le ministère de l’Éducation nationale en fa
 ### PROGRAMME P216 – Conduite et pilotage des politiques de l'intérieur
 
 <!-- tableau id=p081-t508 pages=81 -->
-Mission : Administration générale et territoriale de l'État Responsable du programme : Etienne STOSKOPF, Secrétaire général du ministère de l'Intérieur
+- **Titre** : Mission : Administration générale et territoriale de l'État Responsable du programme : Etienne STOSKOPF, Secrétaire général du ministère de l'Intérieur
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2073,7 +2073,7 @@ S’agissant de l’action 217-23 « Personnels œuvrant pour les politiques des
 ### PROGRAMME P219 – Sport
 
 <!-- tableau id=p084-t347 pages=84 -->
-Mission : Sport, jeunesse et vie associative Responsable du programme : Jérôme FOURNIER, Directeur des sports
+- **Titre** : Mission : Sport, jeunesse et vie associative Responsable du programme : Jérôme FOURNIER, Directeur des sports
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2116,7 +2116,7 @@ Ils ont permis de former 264 361 enfants au SRAV en 2025. En 2026 et compte-tenu
 ### PROGRAMME P354 – Administration territoriale de l'État
 
 <!-- tableau id=p085-t566 pages=85 -->
-Mission : Administration générale et territoriale de l'État Responsable du programme : Étienne STOSKOPF, Secrétaire général du ministère de l'Intérieur
+- **Titre** : Mission : Administration générale et territoriale de l'État Responsable du programme : Étienne STOSKOPF, Secrétaire général du ministère de l'Intérieur
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2164,7 +2164,7 @@ L’évaluation des crédits consacrés à la politique de sécurité routière 
 ### PROGRAMME P751 – Structures et dispositifs de sécurité routière
 
 <!-- tableau id=p087-t190 pages=87 -->
-Mission : Contrôle de la circulation et du stationnement routiers Responsable du programme : Estelle Balit, Déléguée à la sécurité routière
+- **Titre** : Mission : Contrôle de la circulation et du stationnement routiers Responsable du programme : Estelle Balit, Déléguée à la sécurité routière
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2182,7 +2182,7 @@ L’intégralité des crédits du programme 751 est mobilisée en faveur de la p
 ### PROGRAMME P753 – Contrôle et modernisation de la politique de la circulation et du stationnement routiers
 
 <!-- tableau id=p087-t652 pages=87 -->
-Mission : Contrôle de la circulation et du stationnement routiers Responsable du programme : Estelle BALIT, Déléguée à la sécurité routière
+- **Titre** : Mission : Contrôle de la circulation et du stationnement routiers Responsable du programme : Estelle BALIT, Déléguée à la sécurité routière
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2205,7 +2205,7 @@ L’intégralité des crédits du programme 753 est mobilisée en faveur de la p
 ### PROGRAMME P754 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières
 
 <!-- tableau id=p088-t459 pages=88 -->
-Mission : Contrôle de la circulation et du stationnement routiers Responsable du programme : Marie GAUTIER-MELLERAY, Directrice générale des collectivités locales
+- **Titre** : Mission : Contrôle de la circulation et du stationnement routiers Responsable du programme : Marie GAUTIER-MELLERAY, Directrice générale des collectivités locales
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2462,19 +2462,17 @@ Ces AFD ne sont pas intégrées dans les indicateurs donnés dans la suite de ce
 <!-- p. 98 -->
 <!-- entete-page: 98 Annexe au projet de loi de finances : Document de politique transversale -->
 
-#### Nombre d’amendes forfaitaires délictuelles émises en matière de délits routiers par les services de police et de gendarmerie en 2024
-
 <!-- tableau id=p098-t153 pages=98 -->
-Nombre d’amendes forfaitaires délictuelles émises en matière de délits routiers par les services de police et de gendarmerie en 2024
+- **Titre** : Nombre d’amendes forfaitaires délictuelles émises en matière de délits routiers par les services de police et de gendarmerie en 2024
 
 |  | Émises | Reçues |
 | --- | --- | --- |
 | Circulation avec un véhicule terrestre à moteur sans assurance | 206 005 | 197 212 |
 | Conduite d’un véhicule sans permis | 38 662 | 34 630 |
 | Conduite d’un véhicule avec un permis de conduire d’une catégorie n’autorisant pas sa conduite | 4 425 | 4 074 |
-<!-- /tableau -->
 
-Source : ANTAI, application AGDD, données 2024 Champ : France.
+- **Source** : ANTAI, application AGDD, données 2024 Champ : France.
+<!-- /tableau -->
 
 En 2024, hors tribunaux de police, 231 020 condamnations dont l’infraction principale relève du contentieux routier ont sanctionné 336 424 infractions à la sécurité routière[1], ce qui représente 41 % de l’ensemble des condamnations. Les infractions liées au non-respect des règles de conduite constituent le principal groupe d’infractions sanctionnées, représentant 63 % des condamnations prononcées et 50 % des infractions sanctionnées en 2024, en matière de sécurité routière. Sur la même année, les infractions papiers représentent 27 % des condamnations et 39 % des infractions sanctionnées. Les infractions visant à faire obstacle aux contrôles, parmi lesquelles les délits de fuite et les refus d’obtempérer, représentent 5 % des condamnations et 8 % des infractions sanctionnées en 2024. Enfin, les atteintes corporelles involontaires par conducteur, avec ou sans état alcoolique ou usage de stupéfiants, pèsent pour 3 % des condamnations et 2 % des infractions sanctionnées.
 

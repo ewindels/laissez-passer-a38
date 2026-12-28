@@ -598,10 +598,8 @@ Sur les 27 cadres et chargés de participations, 44 % d’entre eux ont une exp
 
 ###### de femmes
 
-###### ORGANIGRAMME FONCTIONNEL DE L’APE
-
 <!-- tableau id=p018-t467 pages=18 -->
-ORGANIGRAMME FONCTIONNEL DE L’APE
+- **Titre** : ORGANIGRAMME FONCTIONNEL DE L’APE
 
 |  |
 | --- |
@@ -785,10 +783,8 @@ L’État actionnaire promeut le développement de l’actionnariat salarié dan
 <!-- p. 22 -->
 <!-- entete-page: 22 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
-###### PARITÉ DANS LES CONSEILS D’ADMINISTRATION OU DE SURVEILLANCE DES ENTREPRISES DU PÉRIMÈTRE DE L’APE (hors administrateurs salariés et censeurs) 1er juillet 2018
-
 <!-- tableau id=p022-t098 pages=22 -->
-PARITÉ DANS LES CONSEILS D’ADMINISTRATION OU DE SURVEILLANCE DES ENTREPRISES DU PÉRIMÈTRE DE L’APE (hors administrateurs salariés et censeurs) 1er juillet 2018
+- **Titre** : PARITÉ DANS LES CONSEILS D’ADMINISTRATION OU DE SURVEILLANCE DES ENTREPRISES DU PÉRIMÈTRE DE L’APE (hors administrateurs salariés et censeurs) 1er juillet 2018
 
 |  |  |
 | --- | --- |
@@ -798,10 +794,8 @@ PARITÉ DANS LES CONSEILS D’ADMINISTRATION OU DE SURVEILLANCE DES ENTREPRISES 
 | › RE/AE/PQ – portefeuille APE | 37 % |
 <!-- /tableau -->
 
-###### PARITÉ DANS LES CONSEILS D’ADMINISTRATION OU DE SURVEILLANCE DES ENTREPRISES COTÉES DU PÉRIMÈTRE DE L’APE (hors administrateurs salariés et censeurs) 1er juillet 2018
-
 <!-- tableau id=p022-t201 pages=22 -->
-PARITÉ DANS LES CONSEILS D’ADMINISTRATION OU DE SURVEILLANCE DES ENTREPRISES COTÉES DU PÉRIMÈTRE DE L’APE (hors administrateurs salariés et censeurs) 1er juillet 2018
+- **Titre** : PARITÉ DANS LES CONSEILS D’ADMINISTRATION OU DE SURVEILLANCE DES ENTREPRISES COTÉES DU PÉRIMÈTRE DE L’APE (hors administrateurs salariés et censeurs) 1er juillet 2018
 
 | Entreprises | Taux de féminisation des administrateurs |
 | --- | --- |
@@ -822,10 +816,8 @@ PARITÉ DANS LES CONSEILS D’ADMINISTRATION OU DE SURVEILLANCE DES ENTREPRISES 
 | › THALES | 50 % |
 <!-- /tableau -->
 
-###### PARITÉ DANS LES CONSEILS D’ADMINISTRATION OU DE SURVEILLANCE DES ENTREPRISES NON COTÉES DU PÉRIMÈTRE DE L’APE (hors administrateurs salariés, élus locaux et censeurs) 1er juillet 2018
-
 <!-- tableau id=p022-t453 pages=22-23 -->
-PARITÉ DANS LES CONSEILS D’ADMINISTRATION OU DE SURVEILLANCE DES ENTREPRISES NON COTÉES DU PÉRIMÈTRE DE L’APE (hors administrateurs salariés, élus locaux et censeurs) 1er juillet 2018
+- **Titre** : PARITÉ DANS LES CONSEILS D’ADMINISTRATION OU DE SURVEILLANCE DES ENTREPRISES NON COTÉES DU PÉRIMÈTRE DE L’APE (hors administrateurs salariés, élus locaux et censeurs) 1er juillet 2018
 
 | Entreprises | Taux de féminisation des administrateurs |
 | --- | --- |
@@ -947,10 +939,8 @@ Le portefeuille géré par l’APE est aujourd’hui à la fois étendu et très
 
 ###### Taille du portefeuille coté
 
-###### sur 1 an (CAC 40 : +3,96 %)
-
 <!-- tableau id=p024-t497 pages=24 -->
-sur 1 an (CAC 40 : +3,96 %)
+- **Titre** : sur 1 an (CAC 40 : +3,96 %)
 
 | Valeur en M€ | Valeur en M€ | Part détenue | Évolution sur 1 an |
 | --- | --- | --- | --- |
@@ -998,9 +988,9 @@ L’État a participé à l’augmentation de capital d’Orano – entité cré
 | › TÉLÉCOM | Orange | 13,39 % | 5 110 | \+3,3 % | (15,2 %) | \+0,3 % | (6,9 %) |
 | › | CNP Assurances | 1,11 % | 149 | (0,8 %) | (0,3 %) | \+9,4 % | \+9,5 % |
 | › SERVICES FINANCIERS | Dexia (actions cotées) | 5,73 % | 1 | (58,8 %) | (15,8 %) | (4,7 %) | \+10,9 % |
-<!-- /tableau -->
 
-Notes : Areva – délisté en août 2017 – n’est pas inclus dans le portefeuille coté au 30 juin 2018 PSA, dont les titres détenus par l’État ont été transférés à Bpifrance en mars 2017, ne figure plus dans le portefeuille au 30 juin 2018 * Une part des actions EDF et Thalès – représentant respectivement 12,9 % et 25,7 % du capital de ses sociétés au 30 juin 2018 – ont servi à la constitution du fonds pour l’innovation (« FII ») doté de 10Mds€ annoncé par le ministre de l’Économie et des Finances, Bruno Le Maire, le 15 janvier 2018. ** Les indices sectoriels pris en compte sont le Stoxx Europe 600 Industrial Goods & Services (ADP), l’Eurostoxx Industrial Goods & Services (Airbus, Safran et Thalès), l’Eurostoxx Travel & Leisure (Air France – KLM), l’Eurostoxx Insurance (CNP Assurances), l’Eurostoxx Banks (Dexia), l’Eurostoxx Utilities (EDF et Engie), le Stoxx Europe 600 Basic Resources (Eramet), l’Eurostoxx Telecommu-nications (Orange) et l’Eurostoxx Automobiles & Parts (Renault).
+- **Note** : Areva – délisté en août 2017 – n’est pas inclus dans le portefeuille coté au 30 juin 2018 PSA, dont les titres détenus par l’État ont été transférés à Bpifrance en mars 2017, ne figure plus dans le portefeuille au 30 juin 2018 * Une part des actions EDF et Thalès – représentant respectivement 12,9 % et 25,7 % du capital de ses sociétés au 30 juin 2018 – ont servi à la constitution du fonds pour l’innovation (« FII ») doté de 10Mds€ annoncé par le ministre de l’Économie et des Finances, Bruno Le Maire, le 15 janvier 2018. ** Les indices sectoriels pris en compte sont le Stoxx Europe 600 Industrial Goods & Services (ADP), l’Eurostoxx Industrial Goods & Services (Airbus, Safran et Thalès), l’Eurostoxx Travel & Leisure (Air France – KLM), l’Eurostoxx Insurance (CNP Assurances), l’Eurostoxx Banks (Dexia), l’Eurostoxx Utilities (EDF et Engie), le Stoxx Europe 600 Basic Resources (Eramet), l’Eurostoxx Telecommu-nications (Orange) et l’Eurostoxx Automobiles & Parts (Renault).
+<!-- /tableau -->
 
 ###### LA VALEUR BOURSIÈRE DU PORTEFEUILLE A PROFITÉ DE LA BONNE DYNAMIQUE DES ENTREPRISES DES SECTEURS DE L’ÉNERGIE ET DE L’AÉRONAUTIQUE ET DÉFENSE
 
@@ -1095,10 +1085,8 @@ péen ; c’est le cas d’EDF (+24,2 % vs. +3,3 % pour l’indice sectoriel)
 
 ###### CAC 40 Portefeuille APE coté Portefeuille APE coté hors secteur énergétique
 
-###### Composition sectorielle du portefeuille coté
-
 <!-- tableau id=p026-t502 pages=26 -->
-Composition sectorielle du portefeuille coté
+- **Titre** : Composition sectorielle du portefeuille coté
 
 |  | Portefeuille coté APE | Énergie et mines | Aéronautique défense | Transport aérien et infrastructures | Télécom | Automobile | Services financiers |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1118,10 +1106,8 @@ Le montant total des dividendes perçus en 2017 est en recul sur l’année pré
 <!-- p. 27 -->
 <!-- entete-page: GESTION DU PORTEFEUILLE | 27 -->
 
-###### Dividendes perçus par l’État des entreprises cotées et non cotées du portefeuille (Md€)
-
 <!-- tableau id=p027-t095 pages=27 -->
-Dividendes perçus par l’État des entreprises cotées et non cotées du portefeuille (Md€)
+- **Titre** : Dividendes perçus par l’État des entreprises cotées et non cotées du portefeuille (Md€)
 
 |  | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1130,10 +1116,8 @@ Dividendes perçus par l’État des entreprises cotées et non cotées du porte
 | TOTAL | 4,8 | 5,6 | 5,5 | 4,4 | 4,4 | 4,6 | 4,5 | 4,1 | 3,9 | 3,5 | 2,8 | 48,1 |
 <!-- /tableau -->
 
-###### Dividendes perçus par l’État des entreprises cotées du portefeuille (Mds€)
-
 <!-- tableau id=p027-t188 pages=27 -->
-Dividendes perçus par l’État des entreprises cotées du portefeuille (Mds€)
+- **Titre** : Dividendes perçus par l’État des entreprises cotées du portefeuille (Mds€)
 
 |  | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1824,7 +1808,6 @@ Safran a par ailleurs mené, avec le soutien de l’État actionnaire, une opér
 
 <!-- p. 49 -->
 <!-- entete-page: Panorama Sectoriel | Industries | 49 -->
-<!-- pied-page: www.thales.fr -->
 
 ##### L
 
@@ -2126,10 +2109,8 @@ La performance financière du Groupe BPI a été en forte progression. Ainsi, le
 <!-- p. 63 -->
 <!-- entete-page: Panorama Sectoriel | Services & Finance | 63 -->
 
-###### PRINCIPAUX INVESTISSEMENTS ENGAGÉS DIRECTEMENT PAR BPIFRANCE PARTICIPATIONS POUR LE MÉTIER MID & LARGE CAP
-
 <!-- tableau id=p063-t086 pages=63 -->
-PRINCIPAUX INVESTISSEMENTS ENGAGÉS DIRECTEMENT PAR BPIFRANCE PARTICIPATIONS POUR LE MÉTIER MID & LARGE CAP
+- **Titre** : PRINCIPAUX INVESTISSEMENTS ENGAGÉS DIRECTEMENT PAR BPIFRANCE PARTICIPATIONS POUR LE MÉTIER MID & LARGE CAP
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2194,10 +2175,8 @@ Inside Secure ETI 8 5 13 Middle Cap
 <!-- p. 65 -->
 <!-- entete-page: Panorama Sectoriel | Services & Finance | 65 -->
 
-###### PRINCIPAUX INVESTISSEMENTS ENGAGÉS DIRECTEMENT PAR BPIFRANCE PARTICIPATIONS POUR LE MÉTIER INNOVATION
-
 <!-- tableau id=p065-t079 pages=65 -->
-PRINCIPAUX INVESTISSEMENTS ENGAGÉS DIRECTEMENT PAR BPIFRANCE PARTICIPATIONS POUR LE MÉTIER INNOVATION
+- **Titre** : PRINCIPAUX INVESTISSEMENTS ENGAGÉS DIRECTEMENT PAR BPIFRANCE PARTICIPATIONS POUR LE MÉTIER INNOVATION
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2254,10 +2233,8 @@ PRINCIPAUX INVESTISSEMENTS ENGAGÉS DIRECTEMENT PAR BPIFRANCE PARTICIPATIONS POU
 <!-- p. 66 -->
 <!-- entete-page: 66 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
 
-###### ÉVOLUTION DE LA VALEUR DES FONDS SOUSCRITS ET GÉRÉS PAR BPIFRANCE (2016-2017)
-
 <!-- tableau id=p066-t088 pages=66 -->
-ÉVOLUTION DE LA VALEUR DES FONDS SOUSCRITS ET GÉRÉS PAR BPIFRANCE (2016-2017)
+- **Titre** : ÉVOLUTION DE LA VALEUR DES FONDS SOUSCRITS ET GÉRÉS PAR BPIFRANCE (2016-2017)
 
 | EN MILLINOS D’EUROS | VALEUR BRUTE 2016 | INVESTISSEMENTS EN 2017 | CESSIONS EN VALEUR BRUTE EN 2017 | VALEUR BRUTE 2017 |
 | --- | --- | --- | --- | --- |
@@ -2647,7 +2624,6 @@ Le trafic des grands ports maritimes a progressé de 4,7 % en 2017 par rapport 
 
 <!-- p. 83 -->
 <!-- entete-page: Panorama Sectoriel | Transport | 83 -->
-<!-- pied-page: POUR EN SAVOIR PLUS www.airfrance.fr -->
 
 ##### O
 
@@ -2679,7 +2655,6 @@ Le nouveau directeur général d’Air France-KLM devra définir une nouvelle st
 
 <!-- p. 84 -->
 <!-- entete-page: 84 | RAPPORT D’ACTIVITÉ 2017-2018 | AGENCE DES PARTICIPATIONS DE L’ÉTAT -->
-<!-- pied-page: www.groupeadp.fr -->
 
 ##### A
 
@@ -2911,10 +2886,8 @@ SFTRF a présenté en 2017 un compte de résultat légèrement amélioré par ra
 
 ###### ANNEXE 1
 
-###### PARTICIPATIONS DIRECTES DE L’ÉTAT AU 31 DÉCEMBRE 2017
-
 <!-- tableau id=p094-t122 pages=94 -->
-PARTICIPATIONS DIRECTES DE L’ÉTAT AU 31 DÉCEMBRE 2017
+- **Titre** : PARTICIPATIONS DIRECTES DE L’ÉTAT AU 31 DÉCEMBRE 2017
 
 | Entité Énergie Areva | % détenu par l’État 99,90 % | Chiffre d’affaires 39 | Résultat d’exploitation –237 | Résultat net part du Groupe 2 895 | Capitaux propres part du Groupe 1 403 | Dettes financières nettes –1 078 | Capacité d’autofinancement –1 044 | Dividendes versés 0 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2955,7 +2928,6 @@ PARTICIPATIONS DIRECTES DE L’ÉTAT AU 31 DÉCEMBRE 2017
 
 <!-- p. 95 -->
 <!-- entete-page: RAPPORT D’ACTIVITÉ 2017-2018 | ANNEXE 1 | 95 -->
-<!-- pied-page: Total comptes combinés 145 147 11 427 9 410 102 127 108 250 20 007 -->
 
 <!-- tableau id=p095-t050 pages=95 -->
 | % détenu Entité par l’État Autoroute | % détenu Entité par l’État Autoroute | Chiffre d’affaires | Résultat d’exploitation | Résultat net part du Groupe | Capitaux propres part du Groupe | Dettes financières nettes | Capacité d’autofinancement | Dividendes versés |
@@ -3010,10 +2982,8 @@ PARTICIPATIONS DIRECTES DE L’ÉTAT AU 31 DÉCEMBRE 2017
 
 ###### ANNEXE 2
 
-###### PRÉSIDENTS DES CONSEILS D’ADMINISTRATION, PRÉSIDENTS DES CONSEILS DE SURVEILLANCE ET PRÉSIDENTS EXÉCUTIFS
-
 <!-- tableau id=p096-t122 pages=96-97 -->
-PRÉSIDENTS DES CONSEILS D’ADMINISTRATION, PRÉSIDENTS DES CONSEILS DE SURVEILLANCE ET PRÉSIDENTS EXÉCUTIFS
+- **Titre** : PRÉSIDENTS DES CONSEILS D’ADMINISTRATION, PRÉSIDENTS DES CONSEILS DE SURVEILLANCE ET PRÉSIDENTS EXÉCUTIFS
 
 | ENTREPRISE | PRÉNOM / NOM | TITRE / FONCTION | ÉCHÉANCE MANDAT |
 | --- | --- | --- | --- |
@@ -3110,10 +3080,8 @@ PRÉSIDENTS DES CONSEILS D’ADMINISTRATION, PRÉSIDENTS DES CONSEILS DE SURVEIL
 
 ###### ANNEXE 3
 
-###### TABLEAU DES COMMISSAIRES AUX COMPTES
-
 <!-- tableau id=p099-t115 pages=99-101 -->
-TABLEAU DES COMMISSAIRES AUX COMPTES
+- **Titre** : TABLEAU DES COMMISSAIRES AUX COMPTES
 
 | Entité | Commissaires aux comptes* | Date de renouvellement ou de première nomination |
 | --- | --- | --- |
@@ -3507,10 +3475,8 @@ NB : le nombre d’administrateurs indiqué ne représente pas la taille théori
 
 ###### ANNEXE 5
 
-###### RÉMUNÉRATION AU TITRE DE 2017 DES PRÉSIDENTS ET DIRECTEURS GÉNÉRAUX DES ENTREPRISES COTÉES DU PÉRIMÈTRE DE L’APE Montants bruts, en euros – (NA : non applicable)
-
 <!-- tableau id=p113-t126 pages=113 -->
-RÉMUNÉRATION AU TITRE DE 2017 DES PRÉSIDENTS ET DIRECTEURS GÉNÉRAUX DES ENTREPRISES COTÉES DU PÉRIMÈTRE DE L’APE Montants bruts, en euros – (NA : non applicable)
+- **Titre** : RÉMUNÉRATION AU TITRE DE 2017 DES PRÉSIDENTS ET DIRECTEURS GÉNÉRAUX DES ENTREPRISES COTÉES DU PÉRIMÈTRE DE L’APE Montants bruts, en euros – (NA : non applicable)
 
 |  | CAPITAL DÉTENU PAR L’ÉTAT ET LE SECTEUR PUBLIC AU 31/12/2017 | RÉMUNÉRATION FIXE ANNUELLE AU TITRE DE L’EXERCICE 2017 | RÉMUNÉRATION VARIABLE AU TITRE DE L’EXERCICE 2017 MONTANT MONTANT CRITÈRES MAXIMAL ATTRIBUÉ D’ATTRIBUTION | RÉMUNÉRATION VARIABLE AU TITRE DE L’EXERCICE 2017 MONTANT MONTANT CRITÈRES MAXIMAL ATTRIBUÉ D’ATTRIBUTION | RÉMUNÉRATION VARIABLE AU TITRE DE L’EXERCICE 2017 MONTANT MONTANT CRITÈRES MAXIMAL ATTRIBUÉ D’ATTRIBUTION | INDEMNITÉ DE DÉPART (SITUATION AU 31 DÉCEMBRE 2017) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3546,7 +3512,6 @@ RÉMUNÉRATION AU TITRE DE 2017 DES PRÉSIDENTS ET DIRECTEURS GÉNÉRAUX DES ENT
 
 <!-- p. 114 -->
 <!-- entete-page: 114 | RAPPORT D’ACTIVITÉ 2017-2018 | ANNEXE 5 -->
-<!-- pied-page: (4) La part variable de M. Richard se décompose en une part variable annuelle (60 %) et une rémunération variable pluriannuelle (LTIP, 40 %). (5) M. Richard a renoncé à precevoir ses jetons de présence. (6) La part variable est versée en numéraire (25 %) et sous forme d’actions de façon différée. -->
 
 <!-- tableau id=p114-t048 pages=114 -->
 |  | COMPLÉMENT DE RETRAITE (SITUATION AU 31 DÉCEMBRE 2017) | CONFORMITÉ AUX RECOMMANDATIONS AFEP-MEDEF | OPTIONS D’ACHAT D’ACTIONS ATTRIBUÉES AU COURS DE L’EXERCICE 2017 | ATTRIBUTION GRATUITE D’ACTIONS AU COURS DE L’EXERCICE 2017 | JETONS DE PRÉSENCE AU TITRE DE L’EXERCICE 2017 |
@@ -3592,10 +3557,8 @@ RÉMUNÉRATION AU TITRE DE 2017 DES PRÉSIDENTS ET DIRECTEURS GÉNÉRAUX DES ENT
 
 ###### RÉMUNÉRATION DES DIRIGEANTS DES ENTREPRISES PUBLIQUES AU TITRE DE L’ANNÉE 2018
 
-###### Décisions prises en application de l’article 3 du décret n° 53-707 du 9 août 1953, modifié par décret n°2012-615 du 26 juillet 2012 (1)
-
 <!-- tableau id=p115-t153 pages=115-117 -->
-Décisions prises en application de l’article 3 du décret n° 53-707 du 9 août 1953, modifié par décret n°2012-615 du 26 juillet 2012 (1)
+- **Titre** : Décisions prises en application de l’article 3 du décret n° 53-707 du 9 août 1953, modifié par décret n°2012-615 du 26 juillet 2012 (1)
 
 | Entreprises | Nom, fonction | Fixe | Variable (montant maximal) | Total (montant maximal) |
 | --- | --- | --- | --- | --- |
@@ -3710,14 +3673,11 @@ Décisions prises en application de l’article 3 du décret n° 53-707 du 9 ao�
 
 <!-- p. 118 -->
 <!-- entete-page: 118 | RAPPORT D’ACTIVITÉ 2017-2018 | ANNEXE 7 -->
-<!-- pied-page: de l’APE à l’adresse suivante : http://www.economie.gouv.fr/agence-participations-etat/letat-actionnaire-et-lolf. -->
 
 ###### ANNEXE 7
 
-###### PRINCIPALES OPÉRATIONS CONDUITES PAR L’APE DEPUIS 200911
-
 <!-- tableau id=p118-t128 pages=118 -->
-PRINCIPALES OPÉRATIONS CONDUITES PAR L’APE DEPUIS 200911
+- **Titre** : PRINCIPALES OPÉRATIONS CONDUITES PAR L’APE DEPUIS 200911
 
 |  | CESSIONS PAR L’ÉTAT | PRINCIPALES AUGMENTATIONS DE CAPITAL ET PRISES DE PARTICIPATIONS |
 | --- | --- | --- |
@@ -3789,10 +3749,8 @@ juin, août et décembre)) – augmentation de capital de France Média Monde p
 
 ###### ANNEXE 8
 
-###### RECETTES ET EMPLOIS DU CAS PFE DEPUIS 2009 (en millions d’euros)
-
 <!-- tableau id=p120-t114 pages=120 -->
-RECETTES ET EMPLOIS DU CAS PFE DEPUIS 2009 (en millions d’euros)
+- **Titre** : RECETTES ET EMPLOIS DU CAS PFE DEPUIS 2009 (en millions d’euros)
 
 | Produit des cessions de titres, parts ou droits de sociétés détenus directement ou indirectement | Produit des cessions de titres, parts ou droits de sociétés détenus directement ou indirectement | RECETTES Reversement de dotations en Remboursement de capital et de produits de réduction créances rattachées à des de capital ou de liquidation participations financières | RECETTES Reversement de dotations en Remboursement de capital et de produits de réduction créances rattachées à des de capital ou de liquidation participations financières | Remboursements de créances liées à d’autres investissements de nature patrimoniale | Versement du budget général | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3824,7 +3782,7 @@ RECETTES ET EMPLOIS DU CAS PFE DEPUIS 2009 (en millions d’euros)
 | 2018* | 840 | 160 | 656 | 3 |  |  | 1 659 |
 | Total | 30 342 | 3 678 | 1 537 | 86 | 16 309 | 2 400 | 54 351 |
 
-* Situation du CAS PFE au 30 juin 2018 Ces données doivent être interprétées avec prudence car les montants n’ont pas fait l’objet d’actualisation ni de conversion en euros constants ; elles n’intègrent pas la valeur ou le coût d’entre-tien des actifs dans le patrimoine public (coût historique du capital, etc.).
+- **Note** : * Situation du CAS PFE au 30 juin 2018 Ces données doivent être interprétées avec prudence car les montants n’ont pas fait l’objet d’actualisation ni de conversion en euros constants ; elles n’intègrent pas la valeur ou le coût d’entre-tien des actifs dans le patrimoine public (coût historique du capital, etc.).
 <!-- /tableau -->
 
 Le tableau ci-dessus met en regard les ressources du CAS PFE et l’ensemble des dépenses intervenues ces dix dernières années liées aux interven-tions en fonds propres ou au désendettement de l’État. Les versements du budget général ont permis de financer pour l’essentiel l’augmentation de capital du FSI (2009), des opérations du grand emprunt (2010), la recapitalisation de Dexia (2012), le Mécanisme européen de stabilité (2012, 2013 et 2014), plusieurs opérations en fonds propres des programmes d’investissements d’avenir (2013, 2014, 2015, 2016 et 2018) et une partie des opérations de recapitalisation de la filière nucléaire (2017). Par ailleurs, l’écart observé entre ressources et emplois du CAS PFE pour une année considérée fait évo-luer le niveau du solde du CAS PFE, dont le montant est reportable de droit.
@@ -3865,10 +3823,8 @@ Le tableau ci-dessus met en regard les ressources du CAS PFE et l’ensemble des
 
 ###### ANNEXE 9
 
-###### EFFECTIFS PAR ENTREPRISE ET PAR SECTEUR (EN ETP)
-
 <!-- tableau id=p122-t115 pages=122-123 -->
-EFFECTIFS PAR ENTREPRISE ET PAR SECTEUR (EN ETP)
+- **Titre** : EFFECTIFS PAR ENTREPRISE ET PAR SECTEUR (EN ETP)
 
 | Énergie Engie (ex-GDF Suez) | a | 2015 365 505 155 494 | 2016 356 038 152 175 | 2017 350 215 151 667 |
 | --- | --- | --- | --- | --- |

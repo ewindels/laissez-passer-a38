@@ -860,7 +860,6 @@ Prioritairement destinés à faciliter l’identification des titulaires de droi
 
 <!-- p. 51 -->
 <!-- entete-page: Mission Culture – Acte II Index -->
-<!-- pied-page: 43 -->
 
 ## INDEX DES FICHES
 
@@ -884,7 +883,6 @@ Prioritairement destinés à faciliter l’identification des titulaires de droi
 
 <!-- p. 52 -->
 <!-- entete-page: Mission Culture – Acte II Index -->
-<!-- pied-page: 44 -->
 
 <!-- sommaire -->
 - B. Rémunération des créateurs et financement de la création — p. 207
@@ -921,7 +919,6 @@ Prioritairement destinés à faciliter l’identification des titulaires de droi
 
 <!-- p. 53 -->
 <!-- entete-page: Mission Culture – Acte II Partie A -->
-<!-- pied-page: 45 -->
 
 #### A. ACCÈS DES PUBLICS AUX ŒUVRES ET
 
@@ -929,7 +926,6 @@ Prioritairement destinés à faciliter l’identification des titulaires de droi
 
 <!-- p. 55 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-1 -->
-<!-- pied-page: 47 -->
 
 ###### A-1. ETAT DE L'OFFRE LÉGALE
 
@@ -953,7 +949,6 @@ Ce n’est que plusieurs années plus tard que des services de téléchargement 
 
 <!-- p. 56 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-1 -->
-<!-- pied-page: 48 -->
 
 2008 à 2010 ont vu l’offre se diversifier, notamment grâce à l’apparition des services de streaming gratuit ou payant. L’offre est aujourd’hui large, diversifiée et relativement abordable.
 
@@ -979,7 +974,6 @@ Les prix sont en baisse et désormais plus abordables. Des offres d’abonnement
 
 <!-- p. 57 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-1 -->
-<!-- pied-page: 49 -->
 
 La plupart des observateurs et des professionnels s’accordent pour considérer que les ventes dématérialisées dépasseront, d’ici 3 à 5 ans, les ventes de supports physiques. Le CD et le vinyle conservent, notamment pour les passionnés et les collectionneurs, un attrait certain, qu’illustre chaque année le succès du Disquaire Day. Ils pourraient perdurer en tant que cadeaux, objets de collection ou produits de luxe (coffrets, éditions limitées, livres-CD etc.), mais ils ne devraient, à terme, constituer qu’un marché d’appoint. La diminution des espaces de vente dans les grandes surfaces généralistes ou spécialisées risque d’accélérer ce basculement.
 
@@ -1003,7 +997,6 @@ Si le pourcentage des films sortis en salles qui sortent en VàD (63 %) dépasse
 
 <!-- p. 58 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-1 -->
-<!-- pied-page: 50 -->
 
 Le marché reste assez peu concentré : on dénombre, en 2012, 75 plateformes de VàD accessibles en France ; sept d’entre elles (éditées par des FAI, des chaînes de télévision ou des géants du net tels que Apple) attirent plus de 10 % des consommateurs de VàD. La VàD sur TVIP représente 77 % des transactions, tandis que la VàD sur ordinateur par Internet reste moins développée. Ceci explique le poids très majoritaire de la location, alors que le poids du téléchargement définitif demeure marginal.
 
@@ -1027,7 +1020,6 @@ Les statistiques publiées par le CNC13 montrent que ce mode de diffusion rencon
 
 <!-- p. 59 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-1 -->
-<!-- pied-page: 51 -->
 
 Si la quasi-intégralité des programmes de flux est accessible en TVR, il reste encore des marges de progression pour les programmes de stock, quoique des efforts aient été faits. L’offre globale de TVR se compose à 88 % de programmes de flux, contre seulement 6 % pour la fiction, 3,2 % pour le documentaire, 2,6 % pour l’animation et 0,2 % pour les films de cinéma. Sur les chaînes de la TNT, plus des trois quarts des programmes de stock n’étaient pas disponibles en TVR en novembre 2011.
 
@@ -1053,7 +1045,6 @@ A titre de comparaison, dans le domaine du livre imprimé, les éditeurs ont mis
 
 <!-- p. 60 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-1 -->
-<!-- pied-page: 52 -->
 
 Toutefois, la situation s’améliore progressivement : le prestataire spécialisé ePagine estime que 70 % à 80 % des titres de la rentrée littéraire de 2012 sont disponibles en numérique20. D'une manière générale, les éditeurs privilégient, pour leur offre numérique, les nouveautés plutôt que le fond de catalogue. Cela s'explique par des raisons juridiques (les contrats anciens ne prévoyant pas l’exploitation numérique nécessitent la conclusion d’un avenant), commerciales (la promotion d’une œuvre bénéficie à la fois au support imprimé et au support numérique) et techniques (il est plus facile d’adapter en amont la maquette du livre à l’édition numérique que de retravailler un ancien fichier conçu uniquement pour une édition imprimée).
 
@@ -1075,7 +1066,6 @@ enrichis recourant à une forte composante multimédia. Les deux périmètres ne
 
 <!-- p. 61 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-1 -->
-<!-- pied-page: 53 -->
 
 ###### Le cas particulier de la bande dessinée : izneo
 
@@ -1107,7 +1097,6 @@ La multiplication des formats26, conjuguée à l’insertion de DRM contraignant
 
 <!-- p. 62 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-1 -->
-<!-- pied-page: 54 -->
 
 ###### L'édition scientifique et l’open access
 
@@ -1133,7 +1122,6 @@ En tout état de cause, il est probable que toutes les catégories de livres ne 
 
 <!-- p. 63 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-1 -->
-<!-- pied-page: 55 -->
 
 ###### 4 L’OFFRE DE JEU VIDÉO EN LIGNE
 
@@ -1157,7 +1145,6 @@ La dématérialisation du jeu vidéo s’accompagne d’une diversification des 
 
 <!-- p. 64 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-1 -->
-<!-- pied-page: 56 -->
 
 varie de moins de 1 € pour un casual game sur téléphone portable36 à plus de 50 € pour un jeu AAA. De nombreux éditeurs proposent des jeux « free to play », auxquels le joueur a accès sans payer initialement, mais dans lesquels il peut, pour gagner du temps, acquérir de l'expérience ou passer à un niveau supérieur, acheter de la monnaie virtuelle pour évoluer dans le jeu. De nombreuses offres d'abonnement ont aussi été mises en place, offrant un accès ou téléchargement illimité à des centaines de jeux, à des tarifs de 5 à 20 € par mois. Enfin, les modèles gratuits financés par la publicité (intégrée directement dans les jeux37 ou présente sur les sites qui proposent les jeux) occupent une place croissante, notamment dans le « casual gaming ».
 
@@ -1167,7 +1154,6 @@ varie de moins de 1 € pour un casual game sur téléphone portable36 à plus d
 
 <!-- p. 65 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-2 -->
-<!-- pied-page: 57 -->
 
 ###### A-2. ATTENTES DES PUBLICS
 
@@ -1191,7 +1177,6 @@ Autant de qualités que les usagers souhaiteraient retrouver dans l’offre lég
 
 <!-- p. 66 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-2 -->
-<!-- pied-page: 58 -->
 
 Elargir la disponibilité des œuvres en ligne au sein des offres implique un surcoût de rémunération envers les ayants droit, qui exigent souvent des minima garantis, indépendamment de la consommation réelle des œuvres, parfois très faible. De surcroît, alors que la négociation des droits se fait encore très majoritairement par zone géographique, malgré les facilités apportées par le numérique, le marché français peut être jugé trop étroit pour motiver une distribution. Un élargissement peut aussi heurter les stratégies commerciales des ayants droit, comme la chronologie des médias, par exemple (cf. la fiche A-5).
 
@@ -1209,7 +1194,6 @@ Source : Hadopi, baromètre de l'offre légale, avril 2013.
 
 <!-- p. 67 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-2 -->
-<!-- pied-page: 59 -->
 
 Une pétition a été mise en ligne en 2011, intitulée "Ne m'obligez pas à voler"2, stipulant "Je promets de ne jamais télécharger illégalement un film s'il y avait une alternative légale respectant les critères suivants, etc.". Le microblog français jvoulaispaspirater.tumblr.com (cf. encadré), qui recueille les témoignages d'internautes sur les défauts de l'offre légale en général, traite presque exclusivement de films et de séries.
 
@@ -1235,7 +1219,6 @@ De même, les critiques recueillies sur le blog mis en place par la mission ont 
 
 <!-- p. 68 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-2 -->
-<!-- pied-page: 60 -->
 
 5 € fois 18, soit 90 € en VàD. Certains livres numériques coûtent jusqu'à 35 % plus cher que la version poche imprimée.
 
@@ -1257,7 +1240,6 @@ La seconde motivation principale est le respect pour les créateurs, un facteur 
 
 <!-- p. 69 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-2 -->
-<!-- pied-page: 61 -->
 
 ###### 2.2 REMÉDIER AUX DÉFAUTS DE L’OFFRE LÉGALE
 
@@ -1277,7 +1259,6 @@ Une analyse plus fine montre l'importance particulière des critères du prix et
 
 <!-- p. 70 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-2 -->
-<!-- pied-page: 62 -->
 
 Figure 2 : Les facteurs qui détournent les internautes de l’offre légale
 
@@ -1285,7 +1266,6 @@ Source : Hadopi, « Biens culturels et usages d’Internet : pratiques et percep
 
 <!-- p. 71 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-2 -->
-<!-- pied-page: 63 -->
 
 La sensibilité au prix est caractéristique des usages en ligne. Parmi les internautes consommateurs de biens culturels dématérialisés, la proportion de ceux qui les consomment uniquement de manière gratuite est en forte augmentation (de 30 % en décembre 2011 à 39 % en octobre 2012). Ce mouvement s'inscrit dans une baisse généralisée du panier moyen de consommation en ligne (de 30 à 21 € par mois), qu'il faut rapprocher du contexte économique difficile. Les pratiques de consommation payante sont peu fréquentes pour les films, les séries, la musique et les photos. Les jeux vidéo et les livres conservent un plus grand nombre de consommateurs payants. Sauf à réduire considérablement l'offre gratuite illégale, la promesse de contenus gratuits est sans doute une condition nécessaire pour attirer dans le champ de la légalité une partie non négligeable des usagers pour, dans un second temps, espérer recréer un consentement à payer.
 
@@ -1323,7 +1303,6 @@ Les priorités qui ressortent des commentaires publiés sur le blog de la missio
 
 <!-- p. 72 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-2 -->
-<!-- pied-page: 64 -->
 
 ###### 2.3 PRENDRE EN COMPTE LA DIVERSITÉ DES ATTENTES
 
@@ -1341,7 +1320,6 @@ Les études disponibles témoignent d’une forte hétérogénéité des attente
 
 <!-- p. 73 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-2 -->
-<!-- pied-page: 65 -->
 
 Ce constat milite pour une segmentation de l’offre, qui semble être la seule façon de répondre à la diversité de la demande. A cet égard, l’offre légale pèche encore, dans de nombreux secteurs, par sa relative uniformité, que ce soit en termes de modèles tarifaires, de fonctionnalités offertes ou de « ligne éditoriale ».
 
@@ -1369,7 +1347,6 @@ Schématiquement, le numérique est perçu par les jeunes publics comme synonyme
 
 <!-- p. 74 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-2 -->
-<!-- pied-page: 66 -->
 
 La quasi-totalité (96 %) des 15-24 ans consomme des biens culturels dématérialisés12. La musique en ligne fait partie du quotidien : les jeunes interrogés dans l’enquête Digital natives s’y déclarent « accros ». La consommation de biens culturels est perçue sous l'angle du divertissement, la « culture » renvoyant aux pratiques identifiées comme sérieuses ou éducatives, telle la visite d'un musée ou la lecture de littérature. La consommation peut se faire compulsive, sans égard pour les contenus. Un jeune « né dans le numérique » parle de « culture kleenex » : « tu regardes et tu jettes ». Face à un tel appétit de contenus, conjugué à un budget restreint et au poids des habitudes, tout prix est perçu comme un obstacle, voire comme une injustice13. Plus généralement, les 15-24 ans sont ceux qui portent l'appréciation la plus sévère sur l'attractivité de l'offre légale.
 
@@ -1395,7 +1372,6 @@ Par ailleurs, dans le domaine du livre, de nombreux usagers se plaignent de l'im
 
 <!-- p. 75 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-2 -->
-<!-- pied-page: 67 -->
 
 La ministre de la culture et de la communication a récemment annoncé16 la mise en place d'une mission sur la numérisation du patrimoine écrit, qui réfléchira aux différents moyens de lever les obstacles à la diffusion des textes auprès des Français résidant à l'étranger.
 
@@ -1415,7 +1391,6 @@ Certes, de telles positions témoignent d’une certaine méconnaissance de la r
 
 <!-- p. 76 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-2 -->
-<!-- pied-page: 68 -->
 
 et demander de pouvoir d’accéder gratuitement à ces derniers au nom de la « culture » ? Peut-on invoquer l’intérêt des artistes pour refuser de consommer de manière légale ?...
 
@@ -1425,7 +1400,6 @@ Les industries culturelles devraient communiquer plus fortement et plus ouvertem
 
 <!-- p. 77 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-3 -->
-<!-- pied-page: 69 -->
 
 ###### A-3. L’OBLIGATION D’EXPLOITATION
 
@@ -1451,7 +1425,6 @@ Un grand nombre d’œuvres de l’esprit sont créées dans le cadre de contrat
 
 <!-- p. 78 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-3 -->
-<!-- pied-page: 70 -->
 
 Le CPI cerne l'éditeur par l’intermédiaire de son activité d'édition, qui est la fabrication des exemplaires d'une œuvre originale en nombre. Il s’attache plus précisément à définir le contrat d’édition, “par lequel l'auteur d'une œuvre de l'esprit ou ses ayants droit cèdent à des conditions déterminées à une personne appelée éditeur le droit de fabriquer ou de faire fabriquer en nombre des exemplaires de l’œuvre, à charge pour elle d'en assurer la publication et la diffusion” (art. L.132-1 CPI).
 
@@ -1479,7 +1452,6 @@ Le législateur est resté général sur les obligations qu’il a édictées. P
 
 <!-- p. 79 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-3 -->
-<!-- pied-page: 71 -->
 
 Le rôle des codes est parfois débattu. “Lorsque les pratiques ne sont pas codifiées, elles ne sont pas connues. Il est donc difficile de les étudier et aléatoire de s’y référer. Mais lorsqu’elles sont codifiées, elles deviennent forcément rigides. Elles se trouvent définitivement fixées, alors même qu’elles ne cessent d’évoluer dans la vie des affaires”8. A l’heure du numérique, où les technologies et les attentes du public évoluent rapidement, les codes des usages pourraient nécessiter une réécriture fréquente9.
 
@@ -1511,7 +1483,6 @@ Le producteur de l’œuvre audiovisuelle bénéficie d’une présomption de ce
 
 <!-- p. 80 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-3 -->
-<!-- pied-page: 72 -->
 
 Typiquement, un producteur peut vendre l’œuvre, par l’intermédiaire d’un distributeur, à des salles de cinéma, des chaînes de télévision ou des éditeurs de services de vidéo à la demande. Une exploitation en DVD est également possible. Toutefois, les “usages de la profession” n’ont pas reçu de définition précise à ce jour, ni de la part du règlement, ni de la part de la jurisprudence. Aussi, la loi Création et Internet a complété l’article précité en 2009 et prévu que “les organisations représentatives des producteurs, les organisations professionnelles d'auteurs et les sociétés de perception et de répartition des droits [puissent] établir conjointement un recueil des usages de la profession”13. Toutefois, la négociation interprofessionnelle prévue par cet article n’a toujours pas été engagée14.
 
@@ -1535,7 +1506,6 @@ L’éditeur de musique est donc contraint de faire exister l’œuvre sous des 
 
 <!-- p. 81 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-3 -->
-<!-- pied-page: 73 -->
 
 Bien que le producteur soit responsable de la fabrication en nombre, de la publication et de la diffusion des phonogrammes19 (et, à ce titre, tenu d’obtenir l’autorisation de l’auteur via la gestion collective exercée par la SDRM), il n’est pas personnellement liée par contrat avec celui-ci et n’est donc soumis à aucune obligation directe d’exploitation vis-à-vis de cet auteur. Il conclut en revanche un contrat avec les artistes interprètes, mais, comme dans la production audiovisuelle, la loi ne prévoit d’obligation d’exploitation à leur égard.
 
@@ -1569,7 +1539,6 @@ La jurisprudence considère qu’une exploitation peut être interrompue lorsque
 
 <!-- p. 82 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-3 -->
-<!-- pied-page: 74 -->
 
 L’exploitation dans la durée peut aussi être rendue difficile, voire impossible, pour des raisons techniques. Dans l’audiovisuel linéaire, par exemple, le temps de diffusion disponible est limité et une œuvre audiovisuelle ne saurait être exploitée de manière “permanente”. Une exploitation “suivie” impérative est aussi un objectif inatteignable, puisque le stock de productions croît plus rapidement que les ressources de diffusion disponibles. L’exploitation des films en salles est soumise à la même contrainte : le nombre d’écrans de cinéma disponibles évolue peu, alors que la production se renouvelle constamment.
 
@@ -1591,7 +1560,6 @@ Même en tenant compte de ces différentes contraintes légitimes, de nombreuses
 
 <!-- p. 83 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-3 -->
-<!-- pied-page: 75 -->
 
 Certains films de catalogue ne font plus l’objet d’aucune exploitation sous quelque forme que ce soit. Les films plus récents sont également concernés, dans une moindre mesure : d’après l’Observatoire de la chronologie des médias du CNC, parmi les 573 films sortis en 2007, seuls 85 % sont sortis en vidéo physique et 66 % en VàD ; 55 films (principalement des films sortis sur moins de 10 copies) ont cessé d’être exploités après leur diffusion en salle. Les grandes maisons de disques détiennent des enregistrements qui n’ont jamais été édités ou qui sont devenus introuvables, y compris en ligne. On estime que 500 000 livres du XXème siècle seraient indisponibles. Un stock considérable d’œuvres indisponibles s’est ainsi constitué dans chaque secteur, laissant une partie du patrimoine culturel en déshérence. Les œuvres sont en voie de détérioration et d’oubli.
 
@@ -1615,7 +1583,6 @@ Mais dans le même temps, le numérique oblige à interroger les notions classiq
 
 <!-- p. 84 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-3 -->
-<!-- pied-page: 76 -->
 
 Il s’agit d’engager une réflexion sur les conditions d’exploitation des œuvres à l’ère numérique et, le cas échéant, d’apporter au CPI et aux Codes des usages les adaptations nécessaires. Deux principes doivent guider la réflexion : rendre plus systématique une exploitation en mode numérique, en parallèle du mode d’exploitation traditionnel (que celui-ci soit appelé à demeurer ou à disparaître) ; accorder une attention particulière aux œuvres les plus anciennes, qui ne pourront pas être numérisées sur une simple injonction.
 
@@ -1631,7 +1598,6 @@ Compte tenu du caractère fortement évolutif des technologies, les parties à l
 
 <!-- p. 85 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-3 -->
-<!-- pied-page: 77 -->
 
 ###### L’accord-cadre SNE-CPE (mars 2013) : dispositions relatives à l’obligation d’exploitation
 
@@ -1651,7 +1617,6 @@ Les obligations d’exposition et de promotion retenues sont relativement légè
 
 <!-- p. 86 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-3 -->
-<!-- pied-page: 78 -->
 
 Surtout, les obligations retenues n’ont pas été articulées avec celles pesant sur l’exploitation papier, elles-mêmes amendées par l’accord. Les obligations d’exploitation numérique ne pèsent sur l’éditeur que si ce mode d’exploitation a été expressément prévu par le contrat d’édition. L’esprit de l’accord repose sur la dissociation de l’édition imprimée et de l’édition numérique, chacune emportant une série d’obligations spécifiques et indépendantes. Même si le format numérique a été consacré dans la définition du contrat d’édition, il n’est pas nécessairement érigé en mode d’exploitation principal de l’œuvre, et encore moins essentiel au contrat.
 
@@ -1669,7 +1634,6 @@ La mission suggère donc d’inscrire le principe de l’obligation d’exploita
 
 <!-- p. 87 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-3 -->
-<!-- pied-page: 79 -->
 
 ###### 3.3 ASSURER LE RESPECT DE L’OBLIGATION D’EXPLOITATION
 
@@ -1695,7 +1659,6 @@ Compte tenu du coût élevé de leur numérisation, et des difficultés qu’imp
 
 <!-- p. 88 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-3 -->
-<!-- pied-page: 80 -->
 
 Conçu à l’origine comme une alternative tant à Google Books37 qu’aux projets d’exceptions au droit d’auteur envisagés par la Commission européenne, le projet des livres indisponibles recourt à la gestion collective paritaire auteurs-éditeurs et met en œuvre un partenariat public-privé (BNF-éditeurs et Cercle de la Librairie).
 
@@ -1723,7 +1686,6 @@ Les sociétés représentatives des titulaires de droit (éditeurs, auteurs), la
 
 <!-- p. 89 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-3 -->
-<!-- pied-page: 81 -->
 
 (FSN), créé dans le cadre des Investissements d'avenir, pour compléter les capitaux privés des éditeurs nécessaires à la numérisation du corpus estimé à environ 230 000 livres39.
 
@@ -1747,7 +1709,6 @@ Le législateur pourrait ensuite tirer les conséquences de cette concertation e
 
 <!-- p. 91 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-4 -->
-<!-- pied-page: 83 -->
 
 ###### A-4. LES AIDES À LA NUMÉRISATION
 
@@ -1773,7 +1734,6 @@ Pour autant, certains producteurs phonographiques, notamment les majors et les g
 
 <!-- p. 92 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-4 -->
-<!-- pied-page: 84 -->
 
 ###### 1.2 L’AUDIOVISUEL ET LE CINÉMA
 
@@ -1799,7 +1759,6 @@ Le FSN intervient, en co-investisseur minoritaire (fonds propres, quasi-fonds pr
 
 <!-- p. 93 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-4 -->
-<!-- pied-page: 85 -->
 
 -des fonds de l’Institut national de l’audiovisuel (INA) : fonds de la radio et de la télévision menacés de
 
@@ -1823,7 +1782,6 @@ Ces deux exemples mettent en lumière la difficile application des contraintes d
 
 <!-- p. 94 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-4 -->
-<!-- pied-page: 86 -->
 
 ###### 2.2 L’APPEL À PROJETS « NUMÉRISATION » DU MINISTÈRE DE LA CULTURE : UNE LOGIQUE
 
@@ -1857,7 +1815,6 @@ Le CNC peut octroyer des aides financières sélectives « afin de concourir à 
 
 <!-- p. 95 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-4 -->
-<!-- pied-page: 87 -->
 
 Ces aides peuvent être accordées sous forme de subventions ou d’avances remboursables ; elles peuvent atteindre jusqu’à 90% du coût de restauration et de numérisation. La part de subvention et d’avance remboursable est déterminée en fonction des caractéristiques de l’œuvre, de ses perspectives de diffusion et des conditions économiques de réalisation du projet. Ces aides font l’objet d’une convention avec le CNC, qui peut prévoir les conditions dans lesquelles le CNC est autorisé à exploiter l’œuvre dans le cadre de sa mission de valorisation du patrimoine cinématographique.
 
@@ -1881,7 +1838,6 @@ Le programme de numérisation rétrospective finance la numérisation dite « ho
 
 <!-- p. 96 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-4 -->
-<!-- pied-page: 88 -->
 
 Depuis son lancement en 2008, ce programme a permis de soutenir la numérisation de 50 000 titres (principalement des œuvres de littérature générale), répartis entre plus de 200 éditeurs, soit environ la moitié du total de l’offre de livres numériques aujourd’hui disponible. Sur la seule année 2012, 84 projets ont été retenus (sur 95 dossiers présentés), permettant la numérisation de 7 208 livres. Si entre 2008 et 2011 le CNL avait principalement soutenu la numérisation de la littérature générale, en 2012 des projets de numérisation des fonds documentaires, plus complexes dans leur réalisation technique et plus onéreux (coûts iconographiques), ont été soutenus.
 
@@ -1899,7 +1855,6 @@ L’action du CNL a été particulièrement efficace à l’égard des petits é
 
 <!-- p. 97 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-5 -->
-<!-- pied-page: 89 -->
 
 ###### A-5. LA CHRONOLOGIE DES MÉDIAS
 
@@ -1931,7 +1886,6 @@ Les délais d’exploitation applicable à la vidéo physique sont, en revanche,
 
 <!-- p. 98 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-5 -->
-<!-- pied-page: 90 -->
 
 ###### 1.1.2 LES RÈGLES EN VIGUEUR
 
@@ -1953,7 +1907,6 @@ Dans l’attente des travaux de la présente mission, les négociations ont ét�
 
 <!-- p. 99 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-5 -->
-<!-- pied-page: 91 -->
 
 ###### 1.2 JUSTIFICATIONS DE LA CHRONOLOGIE
 
@@ -1979,7 +1932,6 @@ Cet ordonnancement, avatar des techniques de discrimination intertemporelle par 
 
 <!-- p. 100 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-5 -->
-<!-- pied-page: 92 -->
 
 ###### 1.2.2 PROTÉGER LA SALLE
 
@@ -2007,7 +1959,6 @@ Les instances communautaires ont d’abord soutenu cette approche réglementaire
 
 <!-- p. 101 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-5 -->
-<!-- pied-page: 93 -->
 
 Compte tenu du rôle essentiel du préfinancement dans la réalisation d’un film, les diffuseurs disposent d’un pouvoir de négociation considérable, face à un secteur de la production morcelé. Certains évoquent même un “droit de vie ou de mort” dont disposerait Canal+13. En garantissant l'uniformité des règles pour tous les opérateurs, la mise en place d’une chronologie réglementaire a aussi eu pour rôle d’empêcher que des comportements prédateurs. A l’inverse, aux Etats-Unis, producteurs et diffuseurs jouent à armes égales : rien ne s’oppose à une approche de gré à gré.
 
@@ -2033,7 +1984,6 @@ De nombreuses études ont montré que le piratage diminuait lorsque les œuvres 
 
 <!-- p. 102 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-5 -->
-<!-- pied-page: 94 -->
 
 ###### 2.2 LE POIDS CROISSANT DE LA VIDÉO À LA DEMANDE
 
@@ -2061,7 +2011,6 @@ Aux Etats-Unis, la numérisation du marché vidéo est à l’origine de nombreu
 
 <!-- p. 103 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-5 -->
-<!-- pied-page: 95 -->
 
 Commission européenne. Dans la consultation publique qu’elle a lancée en 2011 sur la distribution en ligne d’œuvres audiovisuelles, on lit par exemple : “Les modèles actuels de financement et de distribution des films, fondés sur un étalement de la mise à disposition pour les différentes plateformes et les différents territoires, est-il encore pertinent dans le contexte des services audiovisuels en ligne ?” (question 10) ; ou encore : “Faut-il interdire aux États membres de maintenir ou d’instaurer des fenêtres de mise à disposition juridiquement contraignantes dans le contexte du financement public de la production de films ?” (question 11).
 
@@ -2087,7 +2036,6 @@ C’est la raison pour laquelle la mission propose un ensemble d’adaptations, 
 
 <!-- p. 104 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-5 -->
-<!-- pied-page: 96 -->
 
 ###### 3.1 RACCOURCIR LE DÉLAI DE MISE À DISPOSITION DES FILMS EN VÀD
 
@@ -2107,7 +2055,6 @@ Les salles soulignent aussi qu’aux Etats-Unis, où les délais de la chronolog
 
 <!-- p. 105 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-5 -->
-<!-- pied-page: 97 -->
 
 Figure 6 : Durée de la période d’exclusivité des salles aux Etats-Unis (par studio)
 
@@ -2131,7 +2078,6 @@ Le nombre de films exploités en salles ne cesse d’augmenter. Ainsi, par exemp
 
 <!-- p. 106 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-5 -->
-<!-- pied-page: 98 -->
 
 Des expérimentations intéressantes de sorties anticipées ou simultanées (day-and-date) ont été conduites aux Etats-Unis. La sortie simultanée du film Margin Call aurait permis de doubler les recettes27 et contribué à élargir la distribution du film en salle (de 56 salles à quelque 200 salles) ; en octobre 2012, le film Bachelorette a rapporté 5 M$ en vidéo à la demande contre 500 000 $ en salle. Il est vrai que les films évoqués ont pu bénéficier d’une publicité particulière liée à l’originalité de leur démarche. En outre, les expériences de VàD “premium” (mise à disposition du film en VàD à l’acte un mois après la sortie en salle, pour un tarif de 30 $) ont été des échecs28. Les modèles économiques restent donc encore à affiner, dans le cadre de nouvelles expérimentations.
 
@@ -2159,7 +2105,6 @@ Même si les expérimentations menées aux Etats-Unis en matière de VàD « pre
 
 <!-- p. 107 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-5 -->
-<!-- pied-page: 99 -->
 
 - Tirer parti des technologies de géolocalisation
 
@@ -2191,7 +2136,6 @@ Dans la ligne des réflexions menées actuellement au CNC, la mission propose d�
 
 <!-- p. 108 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-5 -->
-<!-- pied-page: 100 -->
 
 La composition de la commission pourrait être la suivante : un représentant des auteurs, un représentant des producteurs d’œuvres cinématographiques, un représentant des distributeurs, un représentant des exploitants de salles de cinéma, un représentant des éditeurs de chaîne de télévision35, un représentant des éditeur de VàD. La commission pourrait utilement bénéficier de l'expertise d'un acteur comme Cinequant, spécialisé dans l'analyse statistique et prospective de données cinématographiques, comme un outil d'aide à la décision pour l'octroi des dérogations (ex : estimation de la date à laquelle les films concernés épuiseront leur potentiel commercial en salles).
 
@@ -2217,7 +2161,6 @@ Tandis que le prix du marché semble s’équilibrer autour de 7 à 10 €, une 
 
 <!-- p. 109 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-5 -->
-<!-- pied-page: 101 -->
 
 Le dernier projet d’avenant du CNC propose de rapprocher la VàDA à 22 mois, uniquement pour les films qui n’ont pas été préfinancés par des chaînes de télévision. L’intérêt de cette proposition, du point de vue des services de VàDA, est limité : elle ne leur donne accès qu’à une portion très spécifique des œuvres, dont le potentiel économique est faible, tout en les obligeant à augmenter leur contribution au financement de la production conformément au décret SMAD qui fixe le niveau de contribution en fonction de la « fraicheur » des œuvres auxquelles le service a accès.
 
@@ -2239,7 +2182,6 @@ Une ouverture intégrale pourrait cependant provoquer des effets indésirables i
 
 <!-- p. 110 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-5 -->
-<!-- pied-page: 102 -->
 
 En revanche, la mesure conserve tout son intérêt si elle est limitée aux œuvres à ambition commerciale limitée, qui ne risquent pas de déclencher les surenchères évoquées. La mission suggère donc de permettre à tous les acteurs prêts à exploiter ces œuvres de remonter la chronologie d’un cran en l’absence de préfinancement sur la fenêtre précédente. A titre exemple, la mesure pourrait concerner les films tirés à moins de 100 copies, ce qui permettrait à la fois d’élargir fortement la diffusion de ces œuvres, qui représentaient 60% des sorties en 2011, sans pour autant nuire à l’économie du secteur, puisque le potentiel commercial de ces films est par définition limité. Seraient principalement concernés les films dits de la diversité (français et étrangers non américains). En outre, la grande majorité des documentaires seraient susceptibles de pouvoir bénéficier de cette mesure, qui pourrait encourager les diffuseurs à augmenter leurs investissements dans ce genre.
 
@@ -2261,7 +2203,6 @@ Le gel de droits résultant des exigences des chaînes gratuites s’aggrave mê
 
 <!-- p. 111 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-5 -->
-<!-- pied-page: 103 -->
 
 Pourtant, l’exploitation en VàD locative ne constitue pas, de manière avérée, un facteur de concurrence pour la télévision gratuite, ni même pour la télévision payante. Si le rapport Hubac évoquait encore une concurrence “trop directe entre deux modèles payants, accessibles directement sur l’écran de télévision”, l’Autorité de la concurrence considère au contraire que “la substituabilité des offres de vidéo à la demande à l’acte avec les services de télévision payante linéaire est très imparfaite”. Le service offert, beaucoup plus éditorialisé sur les chaînes linéaires, différerait substantiellement. D’ailleurs, la stabilité du chiffre d’affaires global du marché de la vidéo permet de penser que “la consommation de vidéo à la demande en France s’est surtout développée en substitution de la demande de vidéo en support physique, en location et à l’achat”43. Orange, pour sa part, souligne qu’il n’a jamais demandé la fermeture des fenêtres VàD pendant l’exploitation des films dans le cadre de son bouquet OCS et qu’il n’a constaté aucune “cannibalisation”. En outre, comme cela a souvent été rappelé par les auditionnés, personne n’exige que les DVD soient retirés des bacs pendant les exploitations télévisuelles, pas plus qu’on ne met un terme à la vidéo à la demande en téléchargement définitif, un marché dominé à 95 % par iTunes.
 
@@ -2281,7 +2222,6 @@ A l’heure actuelle, la chronologie applicable à la vidéo physique est fixée
 
 <!-- p. 112 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-5 -->
-<!-- pied-page: 104 -->
 
 Par souci de cohérence et afin de faciliter les négociations professionnelles, la mission propose d’aligner le régime de la vidéo physique sur celui des autres modes d’exploitation.
 
@@ -2305,7 +2245,6 @@ Toutefois, la numérisation des processus de transmission des contenus permettra
 
 <!-- p. 113 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-5 -->
-<!-- pied-page: 105 -->
 
 Tout en engageant de manière prioritaire cette numérisation, il conviendrait aussi que les diffuseurs français :
 
@@ -2341,7 +2280,6 @@ Plusieurs diffuseurs s’efforcent de proposer une alternative légale susceptib
 
 <!-- p. 114 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-5 -->
-<!-- pied-page: 106 -->
 
 mois), pour la majorité des séries dont il détient les droits, et notamment Game of Thrones, série la plus piratée au monde. Depuis 2010, l’offre de VàDA de M6 (appelée Pass M6 et proposée à 7,99 €/mois), comportant une dizaine de saisons de séries américaines en cours de diffusion aux Etats-Unis, complétées par des saisons déjà diffusées de programmes français et américains. TF1 a fait le choix d’une VàD à l’acte et vend les épisodes à partir de 1,99 € ; lancée fin 2008, l’offre comprend une dizaine de séries américaines en cours de diffusion aux Etats-Unis.
 
@@ -2367,7 +2305,6 @@ La mission ne peut que soutenir ces différentes initiatives et appelle à pours
 
 <!-- p. 115 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-6 -->
-<!-- pied-page: 107 -->
 
 ###### A-6. DIVERSITÉ CULTURELLE
 
@@ -2395,7 +2332,6 @@ Certaines statistiques tendent à valider en partie cette théorie dans le champ
 
 <!-- p. 116 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-6 -->
-<!-- pied-page: 108 -->
 
 ###### La théorie de la longue traîne
 
@@ -2431,7 +2367,6 @@ peuvent combiner des best-sellers et des titres moins demandés, elle n’est pa
 
 <!-- p. 117 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-6 -->
-<!-- pied-page: 109 -->
 
 Une autre étude10 montre que si la traîne va en s’allongeant (de plus en plus de titres sont disponibles et sont consommés au moins une fois), en revanche les transactions en ligne sont très concentrées, parfois plus que dans les circuits de distribution traditionnels. Comme le souligne Daniel Kaplan dans l’article précité, « la longue traîne existe bien, mais pour l'instant, elle fait ce que font les traînes : elle reste à l'arrière et ramasse la poussière ».
 
@@ -2457,7 +2392,6 @@ Certains services de streaming ou de téléchargement comme Qobuz ont fait le ch
 
 <!-- p. 118 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-6 -->
-<!-- pied-page: 110 -->
 
 Réciproquement, certains services de streaming ou de téléchargement d’œuvres culturelles se dotent de fonctions sociales permettant de partager titres, goûts, avis ou listes de lecture…
 
@@ -2483,7 +2417,6 @@ Il s’agit d’abord d’un enjeu de diversité culturelle. Comme cela a été 
 
 <!-- p. 119 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-6 -->
-<!-- pied-page: 111 -->
 
 ###### Remarques terminologiques
 
@@ -2511,7 +2444,6 @@ Garantir l’existence d’une pluralité de services permet aussi d’entreteni
 
 <!-- p. 120 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-6 -->
-<!-- pied-page: 112 -->
 
 En outre, la défense des intérêts des créateurs et des industries culturelles suppose que l’accès aux contenus ne soit pas, à terme, contrôlé par un petit nombre de plateformes globales et internationales, qui seraient alors en mesure de leurs imposer leurs conditions (prix, formats, modèles économiques...). Nul doute que le « partage de la valeur » se modifierait alors au détriment des « fournisseurs de contenus »24. De même, il convient d’éviter aux usagers des services culturels numériques de se retrouver, du fait de la disparition de toute concurrence, prisonniers d’une plateforme, qui pourrait dès lors leur imposer une révision unilatérale de ses conditions générales ; cette question concerne notamment les services de location par abonnement : il est essentiel que l’usager puisse, s’il n’est plus satisfait par un service, se tourner vers son concurrent, sans perdre ses données personnelles (goûts, listes de lecture, profil, etc.).
 
@@ -2537,7 +2469,6 @@ Le marché de la VàD reste relativement concurrentiel : on dénombre en févrie
 
 <!-- p. 121 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-6 -->
-<!-- pied-page: 113 -->
 
 2012, sept plateformes touchent plus de 10% des consommateurs de VàD payante. Le marché est dominé par les offres des FAI et des chaînes traditionnelles, qui occupent 5 des 6 premières places en termes d’audience (FAI : la VoD d’Orange, Club Video de SFR ; chaînes de télévision : CanalPlay, MyTF1Vod, Pass M6). C’est lié au poids de la TV sur IP, qui représente 77 % des transactions payantes et 69 % du marché. L’offre d’Apple (iTunes Store) fait toutefois une percée sensible (17 % des consommateurs de VàD payante déclarent avoir utilisé cette plateforme en 2012). L’essor de la télévision connectée pourrait amplifier ce phénomène et menacer les positions des FAI et des chaînes de télévision. En outre, l’arrivée en France des services de VàD par abonnement Netflix et de Lovefilm (Amazon), régulièrement annoncée, pourrait bouleverser l’équilibre du marché français.
 
@@ -2563,7 +2494,6 @@ La bataille qui se joue n'oppose pas les industries culturelles aux industries n
 
 <!-- p. 122 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-6 -->
-<!-- pied-page: 114 -->
 
 Les quatre géants du numérique se sont tous impliqués, quoique de manière sensiblement différente, dans la diffusion et la distribution de contenus culturels.
 
@@ -2585,13 +2515,11 @@ Cf. http://www.hadopi.fr/actualites/actualites/qualification-et-quantification-d
 
 <!-- p. 123 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-6 -->
-<!-- pied-page: 115 -->
 
 Ainsi, l'un des principaux enjeux de l'exception culturelle à l'heure du numérique est de promouvoir le développement d'un tissu de services culturels numériques puissants et indépendants, qui ne puissent devenir de simples produits d'appel pour des plateformes globales.
 
 <!-- p. 125 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-7 -->
-<!-- pied-page: 117 -->
 
 ###### A-7. LES DISTORSIONS DE CONCURRENCE
 
@@ -2613,7 +2541,6 @@ Néanmoins, l’asymétrie des règles fiscales représente un facteur handicapa
 
 <!-- p. 126 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-7 -->
-<!-- pied-page: 118 -->
 
 ###### 1.1 LES DISTORSIONS DE TAUX DE TVA DEVRAIENT ÊTRE RÉSORBÉES À COMPTER DE 2015
 
@@ -2639,7 +2566,6 @@ Il n’apparaît toutefois pas possible d’anticiper le calendrier prévu. Une 
 
 <!-- p. 127 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-7 -->
-<!-- pied-page: 119 -->
 
 des instances européennes. La réforme des règles applicables n’a pu être adoptée qu’au terme de longues négociations et moyennant un compromis sur le phasage de la mise en œuvre. Rouvrir ce chantier à un an et demi de l’échéance ne serait pas un combat réaliste et pourrait même s’avérer contre productif en donnant matière à certains Etats à plaider pour un allongement du calendrier de mise en œuvre.
 
@@ -2671,7 +2597,6 @@ d’établissement stable, qui fait référence à une installation fixe d’aff
 
 <!-- p. 128 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-7 -->
-<!-- pied-page: 120 -->
 
 L’établissement stable, selon les modèles de convention et la doctrine de l’OCDE, se caractérise par la présence matérielle de locaux ou de personnes.
 
@@ -2695,7 +2620,6 @@ Ces réformes, de par leur dimension internationale, constituent vraisemblableme
 
 <!-- p. 129 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-7 -->
-<!-- pied-page: 121 -->
 
 ###### 1.3 LA PROPOSITION DE TAXE SUR LA COLLECTE ET L’EXPLOITATION DES DONNÉES PERSONNELLES REVÊT, DANS LE CHAMP CULTUREL, UN INTÉRÊT PARTICULIER
 
@@ -2721,7 +2645,6 @@ Cette proposition présente, s’agissant de la diffusion numérique des œuvres
 
 <!-- p. 130 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-7 -->
-<!-- pied-page: 122 -->
 
 Les services en ligne collectent des données très détaillées sur les goûts et les pratiques de leurs utilisateurs, notamment lorsqu’ils proposent leurs services dans le cadre d’écosystèmes fermés imposant le recours à un logiciel ou à un terminal propriétaire : par exemple, certaines plateformes de livres numériques sont capables de savoir à quelle page d’un livre le lecteur moyen s’est arrêté. De telles données sont précieuses pour les créateurs, éditeurs et producteurs. Elles sont la traduction informatique de la relation qui s’établit entre eux et leurs publics ; elles peuvent les aider à mieux connaître leurs publics (profils, goûts, voire coordonnées). Ces informations peuvent, par exemple, permettre à un artiste de savoir dans quels pays ou dans quelles régions se trouvent ses fans les plus nombreux, et donc de pouvoir mieux planifier ses tournées. De nombreux producteurs de contenus (presse, spectacle vivant) déplorent de ne pas pouvoir accéder aux données relatives à leurs usagers ou abonnés, lorsqu’un intermédiaire numérique vient s’insérer dans la chaîne de valeur.
 
@@ -2745,7 +2668,6 @@ Ces nuances juridiques échappent largement aux internautes, qui utilisent alter
 
 <!-- p. 131 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-7 -->
-<!-- pied-page: 123 -->
 
 Or, les conditions d’accès aux catalogues dont bénéficie une plateforme comme YouTube sont très différentes de celles qui s’appliquent à un service de streaming musical comme Deezer. En premier lieu, alors que l’accès gratuit est plafonné en nombre d’heures d’écoute mensuelle ou en nombre d’écoutes par titre sur Deezer (à la demande des producteurs, et conformément à la logique du freemium), il est illimité sur YouTube (qui pourrait lancer prochainement un abonnement payant11), y compris en utilisation mobile. En deuxième lieu, même si ces chiffres sont soumis au secret des affaires, il semble que les taux de rémunération pratiqués par les producteurs et par la SACEM à l’égard de Deezer diffèrent assez nettement des conditions de partage des revenus publicitaires générés sur YouTube. En troisième lieu, YouTube ne serait pas soumis aux minimas garantis imposés à Deezer par les producteurs phonographiques.
 
@@ -2769,7 +2691,6 @@ L’analyse in concreto privilégiée par les autorités de la concurrence pourr
 
 <!-- p. 132 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-7 -->
-<!-- pied-page: 124 -->
 
 ###### Les marchés pertinents
 
@@ -2795,7 +2716,6 @@ Il est donc essentiel de clarifier le périmètre des marchés pertinents en mat
 
 <!-- p. 133 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-8 -->
-<!-- pied-page: 125 -->
 
 ###### A-8. LE SOUTIEN AUX SERVICES CULTURELS NUMÉRIQUES
 
@@ -2821,7 +2741,6 @@ Les aides à la diffusion et à la distribution (notamment via les services num�
 
 <!-- p. 134 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-8 -->
-<!-- pied-page: 126 -->
 
 Dans ces conditions, les soutiens publics aux services numériques doivent soit échapper à la qualification d’aide d’Etat (c’est le cas des investissements d’avenir, par lesquels l’Etat intervient comme « investisseur avisé »), soit s’appuyer sur d’autres dérogations (aides de minimis inférieures à 200 000 € sur trois ans par entreprise, aides au développement de certaines activités économiques, aides à l’innovation technologique, aides aux PME…).
 
@@ -2845,7 +2764,6 @@ Néanmoins, les dépenses de R&D éligibles sont strictement encadrées par un r
 
 <!-- p. 135 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-8 -->
-<!-- pied-page: 127 -->
 
 Or, les innovations d’usage des industries culturelles ne correspondent pas à ce type de dépenses : ces entreprises emploient généralement très peu de chercheurs et techniciens. Lorsqu’elles s’appuient sur la R&D, elles la sous-traitent généralement à des entreprises spécialisées. Le crédit d’impôt recherche ne permet donc pas de répondre aux besoins des entreprises qui développent des services culturels numériques.
 
@@ -2871,12 +2789,9 @@ Certaines plateformes ont d’ailleurs bénéficié du soutien de ces guichets :
 
 <!-- p. 136 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-8 -->
-<!-- pied-page: 128 -->
-
-###### Tableau 1 : Les guichets d’aide à l’innovation
 
 <!-- tableau id=p136-t111 pages=136 -->
-Tableau 1 : Les guichets d’aide à l’innovation
+- **Titre** : Tableau 1 : Les guichets d’aide à l’innovation
 
 | Acteur › OSEO | Objet › Transverse - Soutien à l'innovation | Type d’aides › Aide pour la faisabilité de l'innovation › Aide au partenariat technologique › Concours d'aide à la création d'entreprises de technologies innovantes | Entreprises ciblées › PME et entreprises jusque 2000 salariés › Personne physique ; création d'entreprise | Dépenses éligibles › Etudes préalables, conception et définition du projet, planification de la faisabilité, veille, étude de positionnement stratégique, recrutement de cadres de R&D › Etude de la faisabilité stratégique et des conditions de réussite du partenariat, recherches de partenaires › Emergence : études préalable à la création; Développement : frais de personnel, études, propriété intellectuelle, investissements, … |
 | --- | --- | --- | --- | --- |
@@ -2890,7 +2805,6 @@ Tableau 1 : Les guichets d’aide à l’innovation
 
 <!-- p. 137 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-8 -->
-<!-- pied-page: 129 -->
 
 En outre, les Investissements d'avenir, pilotés par le Commissariat général à l'investissement (CGI) et mis en œuvre par la Caisse des dépôts et consignations (CDC), comportent un axe stratégique intitulé « Développement de l'économie numérique ». Ce programme, géré par le Fonds national pour la société numérique (FSN), est doté de 3,6 Mds €, dont 1,6 Md€ pour des investissements dans les « usages, services et contenus numériques » (et en particulier la « valorisation et numérisation des contenus scientifiques, éducatifs et culturels »). Le FSN intervient selon deux modalités complémentaires :
 
@@ -2912,7 +2826,6 @@ Enfin, le ministère du redressement productif dispose de plusieurs dispositifs 
 
 <!-- p. 138 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-8 -->
-<!-- pied-page: 130 -->
 
 C’est notamment pour compenser cette inadaptation des guichets généraux qu’ont été mis en place des guichets spécifiques dédiés aux services culturels numériques. Toutefois, les moyens dont ils disposent n’apparaissent globalement pas à la hauteur des enjeux.
 
@@ -2946,7 +2859,6 @@ Conformément à une recommandation du rapport de Sylvie Hubac4, la CNC a donc s
 
 <!-- p. 139 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-8 -->
-<!-- pied-page: 131 -->
 
 Le CNC a en premier lieu notifié ce nouveau dispositif au titre des dispositifs d’aide à la culture (article 107.3 d du Traité sur le fonctionnement de l’Union européenne). Néanmoins, la Commission européenne a rejeté la notification de l’aide sur cette base, soulignant que les aides à la distribution ne sont pas visées par la communication cinéma. Le CNC a donc redéposé une demande auprès de la Commission européenne sur la base de l’article 107.3 c (aide à certaines activités économiques). Au moment de la rédaction du rapport, les échanges relatifs à l’autorisation de ce régime d’aide étaient toujours en cours entre le CNC et la Commission européenne.
 
@@ -2978,7 +2890,6 @@ bornes, des systèmes d’abonnements, des offres en « marque blanche ») et le
 
 <!-- p. 140 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-8 -->
-<!-- pied-page: 132 -->
 
 Depuis 2008, 26 projets (e-distributeurs, e-libraires, plateformes de valorisation…) ont été soutenus au titre de ce programme. Par exemple, le CNL a soutenu le portail de bande dessinée Izneo, le projet Numilog ou encore la plateforme Cyberlibris.
 
@@ -3006,7 +2917,6 @@ studios français sont partis s’installer (au Québec, le crédit d'impôt cou
 
 <!-- p. 141 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-8 -->
-<!-- pied-page: 133 -->
 
  la durée de développement autorisée pour bénéficier du crédit d’impôt est trop courte et ne correspond
 
@@ -3038,12 +2948,11 @@ L’IFCIC est un opérateur de l’Etat détenu à 49 % par l’Etat, la Caisse 
 
 <!-- p. 142 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-8 -->
-<!-- pied-page: 134 -->
 
 Au 30 septembre 2012, l’IFCIC était doté de 38,1 M€ de fonds propres, 102 M€ de fonds de garantie et 22,2 M€ de fonds d’avance. Son encours sous gestion était de 824 M€ (crédits garantis et avances octroyées).
 
 <!-- tableau id=p142-t187 pages=142 -->
-Tableau 2 : Les moyens d’intervention de l’IFCIC
+- **Titre** : Tableau 2 : Les moyens d’intervention de l’IFCIC
 
 | Secteurs/Type d’outils | Garantie | Avances | Avances › participatives | Total |
 | --- | --- | --- | --- | --- |
@@ -3053,9 +2962,9 @@ Tableau 2 : Les moyens d’intervention de l’IFCIC
 | › Théâtre privé | 1,0 M€ |  |  |  |
 | ›› Jeunes créateurs de mode | 1,5 M€ | 1,0 M€ |  |  |
 | ›› Entreprises de presse |  | 2,0 M€ |  |  |
-<!-- /tableau -->
 
-Source : Mission d’après données IFCIC au 31 décembre 2012
+- **Source** : Mission d’après données IFCIC au 31 décembre 2012
+<!-- /tableau -->
 
 Les interventions de l’IFCIC ne constituent pas une aide d’Etat9. Lors de l’évaluation du dispositif de soutien au secteur du cinéma et de l’audiovisuel, la Commission Européenne a ainsi jugé que le mécanisme de garantie d’emprunt de l’IFCIC ne constituait pas une aide d’Etat, ni pour les emprunteurs, ni pour les banques dans la mesure où il excluait les emprunteurs en difficulté (la situation financière de l’emprunteur fait l’objet d’un examen par l’IFCIC et doit être saine). Les emprunteurs bénéficiaires pourraient en principe obtenir un prêt sur les marchés financiers sans intervention de l’Etat et la garantie ne modifie pas les caractéristiques des prêts accordés ; le dispositif repose sur une évaluation réaliste du risque pour en assurer l’autofinancement, grâce aux primes versées par les bénéficiaires, le taux de sinistralité étant faible et faisant l’objet d’un suivi, afin d’ajuster le cas éventuel le montant des primes.
 
@@ -3065,7 +2974,6 @@ L’action de l’IFCIC, essentiellement centrée à l’origine sur la producti
 
 <!-- p. 143 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-8 -->
-<!-- pied-page: 135 -->
 
 ###### 2 ADAPTER LES DISPOSITIFS DE SOUTIEN AUX ENJEUX CULTURELS DU NUMÉRIQUE
 
@@ -3089,7 +2997,6 @@ Il est donc essentiel d’affirmer que les services culturels numériques font p
 
 <!-- p. 144 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-8 -->
-<!-- pied-page: 136 -->
 
 ###### Le programme Europe créative
 
@@ -3115,7 +3022,6 @@ A court terme, il est peu probable que la Commission accepte d’inclure dans l�
 
 <!-- p. 145 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-8 -->
-<!-- pied-page: 137 -->
 
 Néanmoins, à moyen terme, il serait logique de soumettre les aides aux services culturels numériques aux mêmes règles que les autres aides à la promotion de la culture. Dès lors, si les aides à la culture devaient bénéficier d’une exemption de notification, il serait souhaitable que cette exemption s’applique également, dans les mêmes conditions, aux aides accordées aux services culturels numériques.
 
@@ -3145,7 +3051,6 @@ Comme le montre le schéma ci-dessous, la structure de l’actionnariat de l’I
 
 <!-- p. 146 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-8 -->
-<!-- pied-page: 138 -->
 
 Figure 7 : Les liens existants entre l’IFIC et la BPI
 
@@ -3195,10 +3100,9 @@ Les fonds concernés pourraient faire l’objet de cofinancement par d’autres 
 
 <!-- p. 147 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-8 -->
-<!-- pied-page: 139 -->
 
 <!-- tableau id=p147-t109 pages=147 -->
-Tableau 3 : Evaluation des besoins de l’IFCIC en moyens d’intervention supplémentaires
+- **Titre** : Tableau 3 : Evaluation des besoins de l’IFCIC en moyens d’intervention supplémentaires
 
 | Bénéficiaires › Editeurs de jeux vidéo | Mode d’intervention › Prêts participatifs | Besoin estimé en M€ › 15 à 20 | Cofinancements envisageables* › CAS transition numérique |
 | --- | --- | --- | --- |
@@ -3223,7 +3127,7 @@ Tableau 3 : Evaluation des besoins de l’IFCIC en moyens d’intervention suppl
 | › | Garanties | 2 à 5 | ADELC |
 | › Commerces culturels | Garanties | 10 | FISAC |
 
-* En dehors de l’instrument de garantie du programme Europe Créative de l’Union Européenne.
+- **Note** : * En dehors de l’instrument de garantie du programme Europe Créative de l’Union Européenne.
 <!-- /tableau -->
 
 Les interventions de l’IFCIC en faveur de la transition numérique ont par construction vocation à couvrir l’ensemble des secteurs culturels. La mission recommande toutefois qu’une attention particulière soit accordée :
@@ -3238,7 +3142,6 @@ Ces interventions devraient cibler en priorité les services innovants et édito
 
 <!-- p. 148 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-8 -->
-<!-- pied-page: 140 -->
 
 Par ailleurs, un accent devrait être mis sur les médiateurs culturels que sont les bibliothèques, les médiathèques, les librairies et les autres distributeurs détaillants de produits culturels. Les projets associant services numériques et médiateurs culturels devraient être soutenus en priorité, comme c’est par exemple le cas dans les aides aux plateformes du CNL. Les exemples de tels projets « hybrides » ne manquent pas : on peut citer, notamment, le site ilikecinema.com, service de « cinéma à la demande » qui permet, grâce à un partenariat avec une soixantaine de salles indépendantes, de programmer des séances sur le principe de l’achat groupé ; de même, le service de musique en ligne cd1d.com noue depuis plusieurs années des partenariats avec de nombreuses médiathèques. Plus généralement, les enjeux de la mutation numérique devraient être pris en compte dans les dispositifs de soutien aux librairies dont la ministre de la culture et la communication a annoncé le renforcement le 25 mars 2013, notamment à travers une intervention de l’IFCIC (cf. encadré).
 
@@ -3258,7 +3161,6 @@ Le dispositif des SOFICA (sociétés anonymes agrées qui ont pour activité exc
 
 <!-- p. 149 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-8 -->
-<!-- pied-page: 141 -->
 
 des sommes versées, mais ce taux est porté à 36 % lorsque la société s’engage à réaliser au moins 10 % de ses investissements dans des sociétés de réalisation avant le 31 décembre de l’année suivant celle de la souscription. Le principal avantage des SOFICA est lié à l’avantage fiscal et non pas au rendement attendu sur l’investissement réalisé.
 
@@ -3284,7 +3186,6 @@ Au final, cette mesure permettrait aux éditeurs de VàD de participer (indirect
 
 <!-- p. 150 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-8 -->
-<!-- pied-page: 142 -->
 
 ###### Propositions
 
@@ -3296,7 +3197,6 @@ Au final, cette mesure permettrait aux éditeurs de VàD de participer (indirect
 
 <!-- p. 151 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-9 -->
-<!-- pied-page: 143 -->
 
 ###### A-9. LA RÉGULATION
 
@@ -3326,7 +3226,6 @@ Au regard du droit de l’Union européenne, les services culturels en ligne son
 
 <!-- p. 152 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-9 -->
-<!-- pied-page: 144 -->
 
 Par ailleurs, la distribution des services culturels numériques ne s’inscrit dans aucun cadre de régulation clairement identifié. La distribution est, dans l’ensemble, une notion très peu abordée dans le cadre communautaire.
 
@@ -3352,7 +3251,6 @@ Intégrer les services à la demande dans le cadre réglementaire a permis d’o
 
 <!-- p. 153 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-9 -->
-<!-- pied-page: 145 -->
 
 En effet, si la Commission a reconnu les enjeux culturels véhiculés par la diffusion des SMAD, elle n’est pas allée au bout de la logique qui a prévalu à la révision de la directive TVSF et a maintenu une distinction dans la régulation des services linéaires et non linéaires. Selon la Commission, dans la mesure où les consommateurs ont une maîtrise beaucoup plus importante des services non linéaires, leur régulation a vocation à être moins stricte, quand bien même la frontière entre linéaire et non-linéaire devient toujours plus floue.
 
@@ -3376,7 +3274,6 @@ Enfin, la régulation des SMAD intervient a posteriori. Les SMAD n’ont pas d�
 
 <!-- p. 154 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-9 -->
-<!-- pied-page: 146 -->
 
 ###### Les obligations du décret SMAD
 
@@ -3416,7 +3313,6 @@ La transition vers la télévision connectée implique de moderniser le cadre de
 
 <!-- p. 155 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-9 -->
-<!-- pied-page: 147 -->
 
 La directive SMA s’applique aux fournisseurs de services de médias audiovisuels, c’est-à-dire aux personnes physiques ou morales qui assument la “responsabilité éditoriale” du choix du contenu audiovisuel du service et qui déterminent la manière dont il est organisé. La responsabilité éditoriale consiste en “l’exercice d’un contrôle effectif tant sur la sélection des programmes que sur leur organisation, soit sur une grille chronologique, dans le cas d’émissions télévisées, soit sur un catalogue, dans le cas de services de médias audiovisuels à la demande”.
 
@@ -3434,7 +3330,6 @@ Il n’est donc pas certain que l’opposition entre intervention humaine et alg
 
 <!-- p. 156 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-9 -->
-<!-- pied-page: 148 -->
 
 Par ailleurs, les plateformes diffusent de plus en plus de contenus professionnels dans le cadre de partenariats avec des fournisseurs de contenus15. Si elles récusent là aussi toute responsabilité éditoriale, il paraît plus difficile de limiter leur responsabilité à celle d'un prestataire technique, alors que ces activités s'apparentent fortement à la distribution de services audiovisuels, une activité identifiée par la loi de 1986, mais encore largement ignorée en droit européen. Dans le cadre d'une révision de la directive SMA, il paraîtrait essentiel de définir l'activité de distributeur, en articulation avec celle d'éditeur, voire avec celle d'hébergeur.
 
@@ -3456,7 +3351,6 @@ La directive SMA permet, certes, aux Etats membres d’adopter des dispositifs �
 
 <!-- p. 157 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-9 -->
-<!-- pied-page: 149 -->
 
 ###### Le dispositif anti-contournement du décret SMAD
 
@@ -3474,7 +3368,6 @@ Ce renversement du principe prévalant depuis l'origine de la directive TVSF pro
 
 <!-- p. 158 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-9 -->
-<!-- pied-page: 150 -->
 
 Une telle évolution nécessiterait un effort de conviction particulier auprès de la Commission européenne, qui semble pour l’instant ne l’envisager qu’à l’égard de fournisseurs de services extracommunautaires ou ne disposant pas d’effectifs importants sur le sol européen.
 
@@ -3498,7 +3391,6 @@ En outre, un tel mécanisme facultatif permet en partie d'échapper aux question
 
 <!-- p. 159 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-9 -->
-<!-- pied-page: 151 -->
 
 ###### 2.1.3 L'ÉQUILIBRE DU CONVENTIONNEMENT
 
@@ -3520,7 +3412,6 @@ Rien dans le droit de l’Union européenne ne semble s’opposer à un conventi
 
 <!-- p. 160 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-9 -->
-<!-- pied-page: 152 -->
 
 ###### 2.2 MODALITÉS
 
@@ -3544,7 +3435,6 @@ chiffre d’affaires, mais aussi s’apprécier par les engagements qui seraient
 
 <!-- p. 161 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-9 -->
-<!-- pied-page: 153 -->
 
 culturelle, les services régulés pourraient s'engager à mettre en place des tarifs réduits pour des publics spécifiques (étudiants, chômeurs, ...), voire à proposer des formes de gratuité21 sur tout ou partie de leurs services, par exemple en permettant l'accès gratuit à un film au choix par mois sur un service de VàD. Les partenariats noués avec les bibliothèques, les médiathèques, les écoles et les universités pourraient également être pris en compte.
 
@@ -3564,7 +3454,6 @@ Les services culturels numériques seront enclins à souscrire des engagements c
 
 <!-- p. 162 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-9 -->
-<!-- pied-page: 154 -->
 
 ###### Propositions
 
@@ -3576,7 +3465,6 @@ Les services culturels numériques seront enclins à souscrire des engagements c
 
 <!-- p. 163 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-10 -->
-<!-- pied-page: 155 -->
 
 ###### A-10. DISTRIBUTION ET ACCÈS À L’USAGER
 
@@ -3598,7 +3486,6 @@ La seule disposition communautaire encadrant la distribution de services culture
 
 <!-- p. 164 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-10 -->
-<!-- pied-page: 156 -->
 
 Les obligations de diffuser prévues par l’article s’adressent uniquement aux opérateurs de réseaux, responsable du transport du signal (d'où le terme must-carry), et pas aux fournisseurs des contenus eux-mêmes, ni à leurs distributeurs. Le considérant 45 de la directive l’indique expressément : “Les services fournissant un contenu, tels qu'une offre de vente de contenus de radiodiffusion sonore ou de télévision, ne sont pas couverts par le cadre réglementaire commun pour les réseaux et services de communications électroniques”.
 
@@ -3626,7 +3513,6 @@ L’article 31 ne vise que la diffusion de services audiovisuels linéaires (rad
 
 <!-- p. 165 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-10 -->
-<!-- pied-page: 157 -->
 
 ###### 1.2 LES OBLIGATIONS DE DISTRIBUER DANS L'AUDIOVISUEL EN FRANCE
 
@@ -3662,7 +3548,6 @@ En assurant l’accès des chaînes aux terminaux, notamment aux décodeurs, dé
 
 <!-- p. 166 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-10 -->
-<!-- pied-page: 158 -->
 
 ###### Terminologie des obligations de diffuser
 
@@ -3692,7 +3577,6 @@ La réglementation française en matière d’obligations de diffuser vise, au c
 
 <!-- p. 167 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-10 -->
-<!-- pied-page: 159 -->
 
 Figure 8 : Schéma simplifié de la chaîne de valeur de la télévision payante
 
@@ -3710,7 +3594,6 @@ Viser les opérateurs de communication nationaux pour réguler la diffusion des 
 
 <!-- p. 168 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-10 -->
-<!-- pied-page: 160 -->
 
 ###### 2.1 LES DISTRIBUTEURS À L'HEURE DU NUMÉRIQUE
 
@@ -3738,7 +3621,6 @@ La notion de distributeur pourrait également s’étendre aux plateformes commu
 
 <!-- p. 169 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-10 -->
-<!-- pied-page: 161 -->
 
 ###### Le cas des magasins d’applications
 
@@ -3762,7 +3644,6 @@ Si le législateur n'a pas donné suite à ces réflexions, la mission s’en es
 
 <!-- p. 170 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-10 -->
-<!-- pied-page: 162 -->
 
 ###### Propositions relatives aux rapports entre services de VàD et FAI
 
@@ -3796,7 +3677,6 @@ La mesure s'appliquerait à tous les distributeurs de services identifiés plus 
 
 <!-- p. 171 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-10 -->
-<!-- pied-page: 163 -->
 
 A la différence de l'article 34-4, la mesure ne viserait pas spécifiquement à permettre l'accès aux terminaux utilisés par les distributeurs. D'une part, les "goulets d'étranglement" des plateformes d'accès ne prennent plus forcément la forme de décodeurs, ni même de terminaux, mais peuvent se limiter à des interfaces logicielles. D'autre part, comme indiqué plus haut, l'accès au terminal est en fait équivalent à une intégration dans l'offre du distributeur.
 
@@ -3818,7 +3698,6 @@ En ce qui concerne France Télévisions, il faut citer la plateforme de télévi
 
 <!-- p. 172 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-10 -->
-<!-- pied-page: 164 -->
 
 Radio France a notamment développé l’application Radio France direct, qui permet l’accès au direct et à la réécoute des différentes stations, le service NouvOson, qui rassemble concerts, documentaires, fictions et reportages, ainsi qu’une plateforme musicale gratuite, lancée prochainement, à partir des fonds de la discothèque de Radio France (plus de 1,7 million de titres) ;
 
@@ -3842,7 +3721,6 @@ Dans l'audiovisuel linéaire, l'importance d'un bon référencement est consacr�
 
 <!-- p. 173 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-10 -->
-<!-- pied-page: 165 -->
 
 Les nouveaux acteurs connectés, tels les interfaces des téléviseurs connectables, les sites de partages de vidéo communautaires, voire les moteurs de recherche, offrent des fonctionnalités proches de celles des EPG20. Dans ces conditions, la marge de manœuvre reconnue aux Etats membres à l’égard des EPG devrait être étendue à ces plateformes. Les Etats devraient notamment pouvoir garantir aux services remplissant une mission d'intérêt général (telle la préservation de la diversité culturelle) une place privilégiée sur ces plateformes. La députée Kammerevert appelle à cet égard à étendre le champ d'application de la directive SMA aux "plateformes hybrides", une catégorie qui inclurait notamment les portails, les pages d'accueil et les guides électroniques de programmes.
 
@@ -3874,7 +3752,6 @@ Source : Must-carry : Renaissance ou réforme ?, op. cit.
 
 <!-- p. 174 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-10 -->
-<!-- pied-page: 166 -->
 
 doit être justifiée par des raisons d'ordre public, de sécurité publique, de santé publique ou de protection de l'environnement". En l’espèce, aucun des motifs prévus ne pourrait être invoqué.
 
@@ -3900,7 +3777,6 @@ Plutôt qu’en termes d’opérateurs de réseaux ou de distributeurs, c'est en
 
 <!-- p. 175 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-11 -->
-<!-- pied-page: 167 -->
 
 ###### A-11. L’EXCEPTION CULTURELLE
 
@@ -3924,7 +3800,6 @@ En droit communautaire, l'exception culturelle fait l’objet d’une reconnaiss
 
 <!-- p. 176 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-11 -->
-<!-- pied-page: 168 -->
 
 En ce qui concerne les accords commerciaux, l'Union européenne limite généralement la portée de l'exception culturelle aux seuls services audiovisuels. Elle demande ainsi systématiquement que ces services fassent l'objet d'une exclusion horizontale du chapitre relatif aux services. Seul le mandat donné à la Commission concernant les négociations de l'accord de libre échange entre le Canada et l'Union européenne prévoit une exclusion des services audiovisuels mais également culturels. La France a, quant à elle, prévu que les accords type de protection de l'investissement ne s’appliquent pas aux services culturels. De même, le Canada milite systématiquement pour l'inclusion d'une clause d'exception culturelle visant à exclure certains services culturels du champ de l'accord ; la portée de cette clause reste toutefois limitée : bien qu'une telle clause ait été insérée dans les Accords de libre échange nord-américains, le Canada fut condamné à l'OMC, suite à une plainte des Etats-Unis, pour avoir institué une taxe sur la publicité frappant les magazines américains.
 
@@ -3942,7 +3817,6 @@ Lors de la dernière session du Comité intergouvernemental de la Convention sur
 
 <!-- p. 177 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-11 -->
-<!-- pied-page: 169 -->
 
 ###### 2 UN PRINCIPE CONTESTÉ, QUI DOIT ÊTRE DÉFENDU AVEC VIGUEUR
 
@@ -3964,7 +3838,6 @@ L'introduction des services audiovisuels dans un accord commercial aurait pour c
 
 <!-- p. 178 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-11 -->
-<!-- pied-page: 170 -->
 
 ###### 2.2 L’AFFIRMATION DU PRINCIPE DE NEUTRALITÉ TECHNOLOGIQUE
 
@@ -3984,13 +3857,11 @@ Au vu des dispositions de la Convention de l’UNESCO de 2005 pour la protection
 
 <!-- p. 179 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-11 -->
-<!-- pied-page: 171 -->
 
 Les sujets de réglementation intérieure, qui feront probablement l'objet de négociations parallèles à celles qui portent sur la libéralisation des services, devront donc constituer un point de vigilance accru : il faudra s'assurer que les réglementations françaises dans le domaine du livre (prix unique) ou du spectacle vivant (licence d'entrepreneur), par exemple, ne soient pas remises en cause.
 
 <!-- p. 181 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-12 -->
-<!-- pied-page: 173 -->
 
 ###### A-12. LA TVA DES BIENS CULTURELS À L’ÈRE NUMÉRIQUE
 
@@ -4024,7 +3895,6 @@ La vente ou la location de biens culturels en format numérique (livre numériqu
 
 <!-- p. 182 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-12 -->
-<!-- pied-page: 174 -->
 
 Une réflexion a néanmoins été engagée par les instances communautaires au nom du principe de neutralité fiscale, par ailleurs consacré par la jurisprudence de la Cour de Justice de l’Union européenne dans son arrêt « The Rank group » le 10 novembre 20113.
 
@@ -4054,7 +3924,6 @@ La Commission s’est exprimée, à plusieurs reprises, en faveur d’un alignem
 
 <!-- p. 183 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-12 -->
-<!-- pied-page: 175 -->
 
 De son côté, le Parlement européen s’est prononcé en faveur de taux de TVA réduit sur les services culturels en ligne, voire sur l’ensemble des biens culturels physiques à plusieurs reprises :
 
@@ -4090,7 +3959,6 @@ En matière culturelle, en 2013, sont éligibles à des taux réduits de TVA :
 
 <!-- p. 184 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-12 -->
-<!-- pied-page: 176 -->
 
 Conformément à la directive 2006/112/CE, les phonogrammes (vinyles, cassettes, CD, etc.) et les vidéogrammes (cassettes vidéo, DVD, cédéroms, etc.) se voient appliquer le taux de TVA normal.
 
@@ -4106,10 +3974,8 @@ A partir du 1er janvier 2014, dans le cadre du Pacte national pour la croissance
 
 L’impact de cette réforme sur les taux applicables en matière culturelle est présenté dans le tableau ci-dessous.
 
-###### Tableau 4 : Structure des taux de TVA en France sur les biens et services culturels
-
 <!-- tableau id=p184-t282 pages=184 -->
-Tableau 4 : Structure des taux de TVA en France sur les biens et services culturels
+- **Titre** : Tableau 4 : Structure des taux de TVA en France sur les biens et services culturels
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -4144,7 +4010,6 @@ Sans attendre une éventuelle révision des règles communautaires, la France a 
 
 <!-- p. 185 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-12 -->
-<!-- pied-page: 177 -->
 
 Cet alignement du livre numérique sur le livre imprimé a conduit la Commission européenne à annoncer, le 21 février 2013, son intention de saisir la Cour de justice de l’Union européenne. La Commission, bien que partageant, sur le fond, la position de la France sur la nécessité de reconnaître la neutralité technologique, estime devoir veiller à une application stricte des textes en vigueur ; elle considère que l'application d'un taux réduit de TVA au livre numérique homothétique méconnaît le droit de l'Union et qu’elle « génère de graves distorsions de concurrence au détriment des opérateurs des autres Etats membres de l’Union ». Le Luxembourg, qui applique au livre numérique le taux réduit de 3 %, fait également l’objet d’une procédure devant la CJUE, pour les mêmes raisons.
 
@@ -4178,7 +4043,6 @@ tout support physique », introduite par la directive du 5 mai 2009, qui visait 
 
 <!-- p. 186 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-12 -->
-<!-- pied-page: 178 -->
 
 ###### 3.1.1 UNE BAISSE DES PRIX POURRAIT CONTRIBUER À STIMULER LA DEMANDE
 
@@ -4208,7 +4072,6 @@ Les études économiques sur la sensibilité des prix à une hausse ou une baiss
 
 <!-- p. 187 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-12 -->
-<!-- pied-page: 179 -->
 
 L’impact d’une forte baisse du taux de taux de TVA a été étudié par Clément Carbonnier, qui s’est penché sur deux réformes ayant entraîné une réduction de près de 15 points15 : en 1987, le taux de TVA sur le marché de l’automobile est passé de 33,3 % à un taux de 18,6 % ; en 1999, le taux de TVA applicable aux travaux d’habitation a été réduit de 20,6 % à 5,5 %. En moyenne, la baisse de la TVA a été répercutée sur les prix à hauteur des deux tiers16. Toutefois, l’effet a été plus marqué dans le secteur des travaux d’habitation, proche d’une situation de concurrence parfaite (taux de répercussion de 77 %) que sur le marché automobile, proche d’une situation d’oligopole (57 %).
 
@@ -4234,7 +4097,6 @@ D’autre part, l’asymétrie fiscale liée à la règle du pays d’origine (e
 
 <!-- p. 188 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-12 -->
-<!-- pied-page: 180 -->
 
 -les acteurs français, qui souffrent aujourd’hui d’un taux de TVA nettement plus élevé que celui dont
 
@@ -4258,7 +4120,6 @@ Ainsi, la baisse de la TVA interviendrait trop tardivement pour réduire l’asy
 
 <!-- p. 189 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-12 -->
-<!-- pied-page: 181 -->
 
 ###### 3.3 L’AMPLEUR DE LA PERTE DE RECETTES FISCALES EST TRÈS VARIABLE SELON LE SCÉNARIO RETENU
 
@@ -4276,7 +4137,6 @@ La mission a évalué la perte de recettes fiscales pour l’État pour chacun d
 
 <!-- p. 190 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-12 -->
-<!-- pied-page: 182 -->
 
 Tableau 5 : évaluation de l’impact budgétaire des différents scénarios
 
@@ -4288,7 +4148,6 @@ Scénario 3 :
 
 <!-- p. 191 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-12 -->
-<!-- pied-page: 183 -->
 
 ###### 4 CONCLUSION : POUR UNE APPLICATION SOUPLE DU PRINCIPE DE NEUTRALITÉ
 
@@ -4312,7 +4171,6 @@ Selon les indications recueillies par la mission, une dizaine de pays européens
 
 <!-- p. 193 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-13 -->
-<!-- pied-page: 185 -->
 
 ###### A-13. L’OFFRE NUMÉRIQUE EN BIBLIOTHÈQUE
 
@@ -4340,7 +4198,6 @@ La loi du 18 juin 2003 relative à la rémunération au titre du prêt en biblio
 
 <!-- p. 194 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-13 -->
-<!-- pied-page: 186 -->
 
 L’article 4 de la loi limite à 9 % le taux de remise applicable au prix public hors taxes des livres achetés par les collectivités publiques et les bibliothèques de prêt, ce qui induit mécaniquement pour les fournisseurs de ces dernières une réduction de marge de 6 % et 15 %. Grâce à ce plafonnement des rabais, les libraires ont, en règle générale, accueilli favorablement cette loi : la concurrence ne porte ainsi pas sur les prix mais sur les services, laissant une place aux libraires locaux.
 
@@ -4366,7 +4223,6 @@ En effet, si plusieurs plateformes à destination des bibliothèques proposent d
 
 <!-- p. 195 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-13 -->
-<!-- pied-page: 187 -->
 
 - un accès en ligne en streaming, pour une durée et un nombre d'utilisateurs simultanés non limités. Cet accès implique généralement un abonnement (licence) souscrit par la bibliothèque. Ce modèle est proposé par Cyberlibris, Bibliovox ou Immatériel.fr.
 
@@ -4382,7 +4238,6 @@ Cette multiplicité des modèles d’acquisition et des dispositifs de lecture7 
 
 <!-- p. 196 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-13 -->
-<!-- pied-page: 188 -->
 
 La chaîne de prêt du livre numérique n’étant pas correctement structurée, les bibliothèques sont amenées à recourir directement à des opérateurs aux stratégies commerciales peu compatibles avec les principes de la diversité culturelle. Les ambitions affichées par le géant Amazon sont révélatrices des risques encourus par les bibliothèques. Aux Etats-Unis, où le marché B to C du livre numérique est plus développé qu’en France, Amazon a signé en octobre 2011 un accord de prêt numérique à grande échelle avec OverDrive. Cet accord permet aux usagers des bibliothèques disposant d’une tablette ou d’une application Kindle d’emprunter un fichier chronodégradable ; à l’issue du délai fixé, l’accès au fichier est bloqué et l’usager est dirigé vers la boutique en ligne d’Amazon pour y acheter l’ouvrage9. Amazon a notamment profité de la frilosité des éditeurs américains, qui n’ont pas su proposer aux bibliothèques des offres adaptées10.
 
@@ -4410,7 +4265,6 @@ Ainsi que le relève la récente étude de l’IDATE, précitée, la situation e
 
 <!-- p. 197 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-13 -->
-<!-- pied-page: 189 -->
 
 Selon l’étude précitée, il existe une dizaine de services accessibles aux bibliothèques pour constituer leur offre de prêt numérique, proposant de 800 (Lekti) à 50 000 titres (Numilog). Au total « ce sont probablement de l’ordre de 50 à 60 000 titres sous droits qui sont aujourd’hui disponibles pour les bibliothèques ». Or, l’analyse des catalogues de livres numériques d’une sélection de grandes bibliothèques met en évidence un « fonds numérique » de l’ordre de 1000 titres en téléchargement (majoritairement des fictions) et de 3 000 à 10 000 titres disponibles en consultation en ligne (principalement des ouvrages pratiques).
 
@@ -4432,7 +4286,6 @@ Le faible nombre de bibliothèques françaises impliquées dans le développemen
 
 <!-- p. 198 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-13 -->
-<!-- pied-page: 190 -->
 
 - d’une part, il n'y a pas de retard français en la matière, si on considère, au-delà du nombre de bibliothèques impliquées, le nombre de titres offerts et l'amplitude des catalogues disponibles. Selon l'étude IDATE, la France se positionne même plutôt bien, loin derrière les Etats-Unis certes, mais devant le Royaume-Uni et l'Allemagne. Dans ces pays, le nombre plus important de bibliothèques pratiquant le prêt de livres numériques est contrebalancé par l'étroitesse de l'offre de titres ;
 
@@ -4460,7 +4313,6 @@ Cf. http://www.xaviergalaup.fr/blog/2010/03/27/experimentation-streaming-musical
 
 <!-- p. 199 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-13 -->
-<!-- pied-page: 191 -->
 
 L’offre de vidéo relève du droit contractuel. Traditionnellement, les bibliothèques négocient les droits de prêt film par film auprès de centrales d’achat qui reversent un pourcentage aux éditeurs. Récemment, des offres commerciales de vidéo à la demande à destination des bibliothèques se sont développées21, permettant à ces dernières d’acquérir une offre de contenus couplée à un outil technique de mise à disposition. Faute de pouvoir s’appuyer sur leur propre plateforme22, les bibliothèques tendent néanmoins à devenir de simples relais d’offres commerciales. La question de la mutualisation d’offres marchandes et non marchandes, et de la valorisation des offres publiques et gratuites accessibles sur Internet demeure entière. Certaines bibliothèques envisagent de se regrouper pour créer une plateforme commune, sur laquelle elles pourraient s’appuyer pour effectuer leur travail d’éditorialisation et de médiation.
 
@@ -4480,7 +4332,6 @@ Enfin, en ce qui concerne la presse, les bibliothèques achètent des bases de d
 
 <!-- p. 200 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-13 -->
-<!-- pied-page: 192 -->
 
 ###### 2 REPENSER LA PLACE DES BIBLIOTHÈQUES DANS LA DIFFUSION DES CONTENUS
 
@@ -4502,7 +4353,6 @@ Enfin, la question de la place des libraires dans ce nouveau circuit ne doit pas
 
 <!-- p. 201 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-13 -->
-<!-- pied-page: 193 -->
 
 ###### 2.2 LES MODALITÉS
 
@@ -4530,7 +4380,6 @@ du catalogue de la plateforme peut-être par définition accessible aux biblioth
 
 <!-- p. 203 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-14 -->
-<!-- pied-page: 195 -->
 
 ###### A-14. MESURES TECHNIQUES DE PROTECTION,
 
@@ -4556,7 +4405,6 @@ Les MTP sont par nature techniquement contournables et les techniques de contour
 
 <!-- p. 204 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-14 -->
-<!-- pied-page: 196 -->
 
 La protection juridique des mesures techniques a vu le jour en droit européen avec la directive du 14 mai 1991 sur les programmes d’ordinateur, consolidée par la directive du 23 avril 2009, et dont l’article 7 interdit la mise en circulation ou la détention à des fins commerciales de tout moyen ayant pour seul but de faciliter la suppression non autorisée ou la neutralisation de tout dispositif technique éventuellement mis en place pour protéger un programme d’ordinateur. L’article 11 du Traité de l’OMPI sur le droit d’auteur et l’article 18 du Traité de l’OMPI sur les interprétations et exécutions et les phonogrammes obligent, dans des termes similaires, les États contractants à prévoir une protection juridique et des sanctions contre la neutralisation des mesures techniques efficaces.
 
@@ -4578,7 +4426,6 @@ Pour assurer la mise en œuvre de ce principe, les MTP font l’objet d’une r�
 
 <!-- p. 205 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-14 -->
-<!-- pied-page: 197 -->
 
 Ces missions s’exercent notamment :
 
@@ -4608,7 +4455,6 @@ Les limites posées par le cadre juridique en vigueur à la compétence du régu
 
 <!-- p. 206 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-14 -->
-<!-- pied-page: 198 -->
 
 - les mesures techniques d’information pourraient être intégrées dans le champ de la régulation. Les mesures techniques d’information sont définies comme toute information sous forme électronique fournie par un titulaire de droits pour permettre d’identifier un contenu ou toute information sur les conditions et modalités d’utilisation d’un contenu (art. L. 331-11 CPI). Relèvent notamment de cette catégorie les outils de reconnaissance de contenus mis en place par certaines plateformes pour détecter les contenus protégés (ex : Content ID sur Youtube). Il arrive que ces outils identifient abusivement un contenu comme correspondant à une œuvre protégée, entraînant ainsi son retrait injustifié (cf. l’exemple récent d’une vidéo du robot de la NASA, Curiosity, sur laquelle une chaîne de télévision avait apposé une signature électronique). De tels abus devraient pouvoir donner lieu à une saisine du régulateur.
 
@@ -4634,7 +4480,6 @@ L’interopérabilité peut être définie comme « la capacité que possède un
 
 <!-- p. 207 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-14 -->
-<!-- pied-page: 199 -->
 
 L’interopérabilité est avant tout une question de standards et de formats. Cependant, les mesures techniques peuvent entraver l’interopérabilité. Par exemple, s’agissant des livres numériques, si le format ePub est très répandu et reconnu par de nombreuses liseuses et de nombreux logiciels, le distributeur qui vend un fichier en format ePub peut y apposer des MTP qui empêcheront de lire ce fichier sur d’autres terminaux que ceux de sa propre marque.
 
@@ -4654,7 +4499,6 @@ Cet avis met en lumière la nécessité d’une clarification juridique sur l’
 
 <!-- p. 208 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-14 -->
-<!-- pied-page: 200 -->
 
 DRM a précisément été mise en place pour interdire la publication du code source, qui risquerait de faciliter leur contournement11.
 
@@ -4684,7 +4528,6 @@ universel) qui serait imposé à l'ensemble des acteurs du livre numérique12. L
 
 <!-- p. 209 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-14 -->
-<!-- pied-page: 201 -->
 
 En France, le récent accord-cadre sur le contrat d’édition dans le secteur du livre signé le 21 mars 2013 prévoit, parmi les critères permettant d’apprécier l’obligation d’exploitation permanente et suivie qui s’impose à l’éditeur en cas d’édition numérique, l’obligation de rendre l’œuvre « accessible dans un format technique exploitable en tenant compte des formats usuels du marché et de leur évolution, et dans au moins un format non-propriétaire », d’une part, et de la rendre « accessible à la vente, dans un format numérique non propriétaire, sur un ou plusieurs sites en ligne (…) », d’autre part. Ces obligations seront inscrites dans le code des usages.
 
@@ -4708,7 +4551,6 @@ Source : http://www.mo3t.org/fr/
 
 <!-- p. 210 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-14 -->
-<!-- pied-page: 202 -->
 
 ###### 2.3 LE DROIT DE LA CONCURRENCE, UN LEVIER POUR L’INTEROPÉRABILITÉ
 
@@ -4738,7 +4580,6 @@ Il est donc essentiel de veiller à une application stricte du droit de la concu
 
 <!-- p. 211 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-14 -->
-<!-- pied-page: 203 -->
 
 ###### 3 MESURES TECHNIQUES DE PROTECTION ET COPIE PRIVÉE
 
@@ -4772,7 +4613,6 @@ Ainsi, en doit français, l’article L.331-7 CPI prévoit que « les titulaires
 
 <!-- p. 212 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-14 -->
-<!-- pied-page: 204 -->
 
 Dans ce cadre, l’Hadopi est chargée, au titre de sa mission de régulation des MTP, de veiller à ce que la mise en œuvre de ces mesures n'ait pas pour effet d’entraver l’exercice de certaines exceptions (cf. encadré).
 
@@ -4794,7 +4634,6 @@ Il conviendrait de clarifier l’articulation entre MTP et exception de copie pr
 
 <!-- p. 213 -->
 <!-- entete-page: Mission Culture – Acte II Fiche A-14 -->
-<!-- pied-page: 205 -->
 
 ###### 3.2 LE BÉNÉFICE DES EXCEPTIONS DOIT ÊTRE GARANTI DANS L’UNIVERS NUMÉRIQUE
 
@@ -4816,7 +4655,6 @@ A défaut, il faudrait admettre que ces services en ligne relèvent uniquement d
 
 <!-- p. 215 -->
 <!-- entete-page: Mission Culture – Acte II Partie B -->
-<!-- pied-page: 207 -->
 
 #### B. RÉMUNÉRATION DES CRÉATEURS ET
 
@@ -4824,7 +4662,6 @@ A défaut, il faudrait admettre que ces services en ligne relèvent uniquement d
 
 <!-- p. 217 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-1 -->
-<!-- pied-page: 209 -->
 
 ###### B-1. LE DÉPLACEMENT DE LA VALEUR
 
@@ -4848,7 +4685,6 @@ Par exemple, selon le dernier baromètre IFOP / Hadopi1, les activités culturel
 
 <!-- p. 218 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-1 -->
-<!-- pied-page: 210 -->
 
 Figure 11 : Activités pratiquées sur Internet au cours des 12 derniers mois
 
@@ -4868,7 +4704,6 @@ Les dépenses consacrées aux biens culturels physiques ou dématérialisés, ap
 
 <!-- p. 219 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-1 -->
-<!-- pied-page: 211 -->
 
 Figure 12 : Evolution des dépenses en biens culturels, équipements technologiques et accès aux contenus culturels
 
@@ -4886,7 +4721,6 @@ Le transfert de valeur observé dans les statistiques relatives à la consommati
 
 <!-- p. 220 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-1 -->
-<!-- pied-page: 212 -->
 
 ###### 1.3.1 L’ÉTUDE DE REXECODE3
 
@@ -4906,7 +4740,6 @@ Ainsi, si le chiffre d’affaires des producteurs de contenus était, en 2003, p
 
 <!-- p. 221 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-1 -->
-<!-- pied-page: 213 -->
 
 ###### 1.3.2 L’ÉTUDE D’ARTHUR D. LITTLE4
 
@@ -4924,7 +4757,6 @@ Source : Thomson Reuters / Arthur D. Little / Fédération Française des télé
 
 <!-- p. 222 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-1 -->
-<!-- pied-page: 214 -->
 
 ###### 2 QUELLES CONSÉQUENCES POUR LES POLITIQUES CULTURELLES ?
 
@@ -4946,7 +4778,6 @@ La banalisation du téléchargement illégal contribue évidemment à expliquer 
 
 <!-- p. 223 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-1 -->
-<!-- pied-page: 215 -->
 
 pas consommer légalement : « pourquoi payer pour ce que je peux obtenir gratuitement ? »). Ce phénomène a notamment été analysé par Olivier Bomsel6 qui le qualifie de « détournement massif de l’utilité d’une industrie par une autre » : « les applications décentralisées de partage de fichiers - issues des technologies de Peer to Peer (P2P)-permettent aux réseaux numériques de diffuser des contenus en contournant les droits de propriété intellectuelle et en abaissant les coûts de diffusion ». […]. Ce processus engendre une dynamique de transfert d’utilité entre les industries de contenus, à commencer par la musique, et celles de l’accès à Internet : ce transfert procède d’une évasion massive de contenus via le P2P, et de la capture par les réseaux d’un consentement à payer additionnel pour l’accès (…) ».
 
@@ -4970,7 +4801,6 @@ Une étude de l’IDATE, citée dans un rapport de l’Inspection générale des
 
 <!-- p. 224 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-1 -->
-<!-- pied-page: 216 -->
 
 Source : IDATE / IGF, janvier 2012
 
@@ -4984,7 +4814,6 @@ Ce constat explique d’ailleurs que l’Europe bénéficie très peu de la croi
 
 <!-- p. 225 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-1 -->
-<!-- pied-page: 217 -->
 
 ###### Figure 15 : Evolution des revenus de l’écosystème numérique par région
 
@@ -5004,7 +4833,6 @@ Lorsque les mécanismes de la propriété intellectuelle sont impuissants à com
 
 <!-- p. 227 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-2 -->
-<!-- pied-page: 219 -->
 
 ###### B-2. LE PARTAGE DE LA VALEUR
 
@@ -5036,7 +4864,6 @@ Les débats relatifs à la pertinence des modèles d’abonnement dans le domain
 
 <!-- p. 228 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-2 -->
-<!-- pied-page: 220 -->
 
 ###### 1.2 DES TENSIONS EXACERBÉES PAR L’ÉMERGENCE DES MODÈLES GRATUITS
 
@@ -5056,7 +4883,6 @@ Les offres gratuites financées par la publicité permettent de faciliter l’ac
 
 <!-- p. 229 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-2 -->
-<!-- pied-page: 221 -->
 
 Toutefois, les risques liés au développement de modèles gratuits financés par la publicité ne doivent pas être sous-estimés. Le premier est évidemment celui de la dévalorisation des contenus, notamment lorsque les formats publicitaires utilisés sont mal connus des annonceurs (ex : publicité « in-stream audio », jouée entre deux titres musicaux)7. La diversité culturelle peut également se trouver menacée du fait d’une tendance naturelle des annonceurs à placer leurs messages publicitaires auprès des contenus les plus populaires. La publicité, lorsqu’elle devient envahissante, peut entraîner une dégradation des conditions d’écoute, de lecture ou de visionnage. Elle repose sur une exploitation des données personnelles que certains internautes pourraient juger intrusive. Enfin, la viabilité de ces modèles pourrait être remise en cause si les possibilités de blocage (par le fournisseur d’accès Internet ou le navigateur Internet), mises en lumière par l’actualité récente, tendaient à se généraliser.
 
@@ -5086,7 +4912,6 @@ Ainsi, les dirigeants de Qobuz s’opposent à l’idée que les coûts d’acc�
 
 <!-- p. 230 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-2 -->
-<!-- pied-page: 222 -->
 
 plus les coûts de fabrication, stockage et de distribution des supports physiques ni les risques de retour d’invendus, tandis que le rôle de l’éditeur d’un service de musique en ligne va bien au-delà d’une simple fonction de distribution. Le syndicat estime que la différence entre le taux de reversement imposé aux plateformes de streaming et de téléchargement (70%) et celui qui s’applique aux webradios linéaires (12,5%) ou semi-interactives (25%) n’est pas justifiée. En outre, les pratiques de « minimas garantis » (quelle qu’en soit la forme : minima par écoute ; par téléchargement ou par abonné10, parts de marchés minimum garanties11, avances récupérables ou non12, etc.) constituent, selon l’ESML, des barrières à l’entrée de nouveaux acteurs et conduisent les plateformes à reverser aux ayants droit, pendant les premières années de leur existence, des sommes parfois supérieures à leurs recettes brutes.
 
@@ -5114,7 +4939,6 @@ Ils considèrent, par ailleurs, qu’il n’y a pas de raison de remettre en cau
 
 <!-- p. 231 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-2 -->
-<!-- pied-page: 223 -->
 
 - le numérique est également source d’économies pour le distributeur / diffuseur (coûts de stockage, des loyers, rémunération des forces de vente…) ;
 
@@ -5142,7 +4966,6 @@ Il y a quelques année, certains d’entre eux s’étaient inquiétés du risqu
 
 <!-- p. 232 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-2 -->
-<!-- pied-page: 224 -->
 
 Les modalités de mise en œuvre devaient être fixées par un décret en Conseil d’Etat pris après avis de l’Autorité de la concurrence, qui n’est jamais intervenu. Le rapport Hubac soulignait la complexité d’une telle mesure et pointait ses potentiels effets contre-productifs (alignement des prix moyens sur les prix minima, éviction des œuvres les moins rentables). Le rapport concluait qu’en l’état du marché, sa mise en œuvre immédiate n’apparaissait pas nécessaire, même s’il était souhaitable de conserver dans l’arsenal juridique cette possibilité de riposte à d’éventuelles pratiques prédatrices d’un opérateur.
 
@@ -5166,7 +4989,6 @@ Dans les pays anglo-saxons, le contrat d’agent (ou mandat) a été imposé par
 
 <!-- p. 233 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-2 -->
-<!-- pied-page: 225 -->
 
 Ces règles, conçues pour protéger les éditeurs des stratégies prédatrices et éviter la concentration, pourraient empêcher le développement d’offres gratuites financées par la publicité et entraver l’émergence de modèles d’abonnement : dans le système du prix unique, chaque éditeur pourra fixer le prix d’un abonnement à l'ensemble de son catalogue, ce qui pourrait rendre difficile l’intégration dans un abonnement unique des catalogues de différents éditeurs. Certains craignent aussi que le prix unique se transforme en « prix perpétuel »20 et n’empêche la définition d’une « chronologie des prix » équivalente à celle qui existe dans le livre imprimé, où le livre sort généralement d’abord en « grand format », au prix moyen de 15 €, puis, 6 à 18 mois, plus tard, en « poche », au prix de 6 € environ.
 
@@ -5192,7 +5014,6 @@ http://www.hadopi.fr/sites/default/files/page/pdf/Rapport_Engagement8.pdf.
 
 <!-- p. 234 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-2 -->
-<!-- pied-page: 226 -->
 
 ###### La Charte des 13 engagements pour la musique en ligne
 
@@ -5216,7 +5037,6 @@ La même approche pourrait être adoptée dans les autres secteurs de la créati
 
 <!-- p. 235 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-2 -->
-<!-- pied-page: 227 -->
 
 Ces accords pourraient être intégrés aux codes des usages sectoriels proposés dans la fiche A-3. Les codes des usages comporteraient ainsi deux parties bien distinctes : la première, négociée entre auteurs, artistes et éditeurs ou producteurs, définirait le contenu de l’obligation d’exploitation incombant à ces derniers ; la seconde, négociée entre éditeurs ou producteurs et éditeurs de services en ligne, encadrerait les conditions d’accès aux catalogues et de partage de la valeur.
 
@@ -5240,7 +5060,6 @@ Ces règles de transparence auraient naturellement vocation à prendre place dan
 
 <!-- p. 236 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-2 -->
-<!-- pied-page: 228 -->
 
 Au plan collectif, les conditions de partage de la valeur doivent être mieux connues. Face à l’opacité et aux chiffres qui circulent, il est essentiel de pouvoir disposer de données fiables, régulièrement actualisées et certifiées par une autorité indépendante. C’était par exemple le sens du rapport établi conformément à l’engagement n°8 de la Charte des 13 engagements pour la musique en ligne.
 
@@ -5256,7 +5075,6 @@ La connaissance des relations économiques entre les acteurs étant indispensabl
 
 <!-- p. 237 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-3 -->
-<!-- pied-page: 229 -->
 
 ###### B-3. LA RÉMUNÉRATION
 
@@ -5284,7 +5102,6 @@ Les artistes interprètes ne bénéficient pas de dispositions équivalentes : l
 
 <!-- p. 238 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-3 -->
-<!-- pied-page: 230 -->
 
 ###### 1.1 LE LIVRE NUMÉRIQUE
 
@@ -5314,7 +5131,6 @@ Comme le souligne la SGDL, la rémunération des auteurs au titre des nouveaux m
 
 <!-- p. 239 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-3 -->
-<!-- pied-page: 231 -->
 
 ###### 1.2 LA MUSIQUE EN LIGNE
 
@@ -5344,7 +5160,6 @@ durée de la propriété intellectuelle, l’article 41 de la UrhG lui permet un
 
 <!-- p. 240 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-3 -->
-<!-- pied-page: 232 -->
 
 Figure 17 : Taux de redevance théoriques et réels des artistes interprètes
 
@@ -5368,7 +5183,6 @@ Pour autant, une situation dans laquelle la baisse des revenus unitaires liée �
 
 <!-- p. 241 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-3 -->
-<!-- pied-page: 233 -->
 
  Les musiciens et artistes d'accompagnement ne bénéficient généralement d'aucune rémunération proportionnelle car ils cèdent leurs droits voisins contre une rémunération forfaitaire19.
 
@@ -5396,7 +5210,6 @@ Pour une analyse détaillée des conditions de rémunérations des auteurs d’�
 
 <!-- p. 242 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-3 -->
-<!-- pied-page: 234 -->
 
 Si la situation reste meilleure que dans l’exploitation vidéo physique, ou la loi est quasi-systématiquement contournée25, la rémunération des auteurs au titre de l’exploitation en ligne soulève d’importantes difficultés.
 
@@ -5426,7 +5239,6 @@ La SACD a également conclu (comme la SCAM) des accords avec les plateformes vid
 
 <!-- p. 243 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-3 -->
-<!-- pied-page: 235 -->
 
  Les comédiens, quant à eux, ne reçoivent quasiment aucune rémunération au titre de l’exploitation en ligne (VàD et VàDA) des œuvres audiovisuelles (cinématographiques et télévisuelles) auxquelles ils ont contribué.
 
@@ -5452,7 +5264,6 @@ Si cette situation n’est pas corrigée, on peut craindre une paupérisation de
 
 <!-- p. 244 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-3 -->
-<!-- pied-page: 236 -->
 
 ###### 2 GARANTIR UNE JUSTE RÉMUNÉRATION DES CRÉATEURS EN FAVORISANT L’ADOPTION
 
@@ -5474,7 +5285,6 @@ La conclusion d’accords interprofessionnels et le recours à la gestion collec
 
 <!-- p. 245 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-3 -->
-<!-- pied-page: 237 -->
 
 Ce cadre général pourrait être décliné dans les différents secteurs de la création, en tenant compte des spécificités propres à chacun.
 
@@ -5510,7 +5320,6 @@ La convention collective de l’édition phonographique contient déjà des él�
 
 <!-- p. 246 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-3 -->
-<!-- pied-page: 238 -->
 
 Il serait souhaitable d’étendre la portée de ces clauses à tous les artistes (y compris les interprètes principaux) et à toutes les formes d’exploitation en ligne, qu’elles relèvent de la gestion collective ou qu’elles soient gérées individuellement par les producteurs. La rémunération devrait être assise sur l’intégralité des sommes versées par les services de streaming et de téléchargement aux producteurs, avances et minima garantis inclus.
 
@@ -5532,7 +5341,6 @@ Afin de stimuler la négociation interprofessionnelle, les pouvoirs publics pour
 
 <!-- p. 247 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-3 -->
-<!-- pied-page: 239 -->
 
 ###### Propositions
 
@@ -5542,7 +5350,6 @@ Afin de stimuler la négociation interprofessionnelle, les pouvoirs publics pour
 
 <!-- p. 249 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-4 -->
-<!-- pied-page: 241 -->
 
 ###### B-4. LA GESTION COLLECTIVE DES DROITS
 
@@ -5576,7 +5383,6 @@ guichet unique, elle évite aux plateformes de devoir négocier séparément ave
 
 <!-- p. 250 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-4 -->
-<!-- pied-page: 242 -->
 
 -elle assure la transparence et la non discrimination : dans le cadre d'une gestion collective, un barème
 
@@ -5610,7 +5416,6 @@ ou secondaires dont la gestion individuelle entraînerait des coûts disproporti
 
 <!-- p. 251 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-4 -->
-<!-- pied-page: 243 -->
 
 -fragilise la relation individuelle entre le producteur et l’artiste et uniformise les conditions de rémunération,
 
@@ -5644,7 +5449,6 @@ l’éditeur, qui peut les confier à une société de gestion collective7 ou le
 
 <!-- p. 252 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-4 -->
-<!-- pied-page: 244 -->
 
 -d’autre part, les droits d’exécution publique sont gérées collectivement8 mais en vertu d’un mandat non
 
@@ -5680,7 +5484,6 @@ négociation directe de gré à gré, des conditions aussi favorables. Ils conti
 
 <!-- p. 253 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-4 -->
-<!-- pied-page: 245 -->
 
 -enfin, les services de musique en ligne seraient contraints de négocier à la fois avec les SPRD (pour les
 
@@ -5710,7 +5513,6 @@ Le projet de directive s’efforce de limiter les risques de dumping : ne pourro
 
 <!-- p. 254 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-4 -->
-<!-- pied-page: 246 -->
 
 Il est essentiel que les autorités françaises veillent, lors de l’examen de la directive sur la gestion collective et plus généralement dans le cadre de toute négociation internationale, à ce que la règle de l’exclusivité des apports ne soit pas remise en cause.
 
@@ -5738,7 +5540,6 @@ En droit français, il arrive que le législateur impose la gestion collective o
 
 <!-- p. 255 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-4 -->
-<!-- pied-page: 247 -->
 
 Le droit exclusif des producteurs de phonogrammes et des artistes interprètes est garanti par la Convention de Rome de 1961, les traités de l’OMPI (ex :traité sur les interprétations et les phonogrammes du 20 décembre 1996) et la directive 2001/29/CE du 22 mai 2001 sur l'harmonisation de certains aspects du droit d'auteur et des droits voisins dans la société de l'information, notamment en ce qui concerne « la mise à la disposition du public, par fil ou sans fil, de manière que chacun puisse y avoir accès de l'endroit et au moment qu'il choisit individuellement ». La faisabilité juridique de la gestion collective obligatoire au regard du droit international, communautaire et constitutionnel divise la doctrine (cf. encadrés ci dessous).
 
@@ -5768,7 +5569,6 @@ Le droit communautaire impose parfois la gestion collective de certains droits e
 
 <!-- p. 256 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-4 -->
-<!-- pied-page: 248 -->
 
 ###### Gestion collective obligatoire et droit constitutionnel
 
@@ -5798,7 +5598,6 @@ La gestion collective pourrait être expérimentée, dans un premier temps, pour
 
 <!-- p. 257 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-4 -->
-<!-- pied-page: 249 -->
 
 La négociation des barèmes et la délivrance des autorisations relèveraient des SPRD mandatées par les producteurs phonographiques, qui sont titulaires de leurs propres droits voisins et cessionnaires de ceux des artistes. Les barèmes devraient prendre en compte la nature des services offerts (notamment leur degré d’interactivité et les fonctionnalités associées) et, afin d’encourager l’innovation et la concurrence, le degré de maturité du service.
 
@@ -5824,7 +5623,6 @@ En pratique, ce mode d’exploitation est géré de manière collective par la S
 
 <!-- p. 258 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-4 -->
-<!-- pied-page: 250 -->
 
 La mise en place d’une gestion collective conjointe associant producteurs et artistes, prévue dans la Charte des 13 engagements pour la musique en ligne, a échoué en raison d’un désaccord portant sur la question des délégations de créance, qui ne présente qu’un rapport lointain avec la problématique du webcasting.
 
@@ -5838,7 +5636,6 @@ Cette mesure rapprocherait la France du régime juridique en vigueur dans d’au
 
 <!-- p. 259 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-4 -->
-<!-- pied-page: 251 -->
 
 ###### Propositions
 
@@ -5850,7 +5647,6 @@ Cette mesure rapprocherait la France du régime juridique en vigueur dans d’au
 
 <!-- p. 261 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-5 -->
-<!-- pied-page: 253 -->
 
 ###### B-5. LES DROITS DES PHOTOGRAPHES À L’ÈRE NUMÉRIQUE
 
@@ -5876,7 +5672,6 @@ Parallèlement, les coûts auxquels doivent faire face les photographes professi
 
 <!-- p. 262 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-5 -->
-<!-- pied-page: 254 -->
 
 Figure 18 : L’organisation du temps des photographes
 
@@ -5896,7 +5691,6 @@ Confrontés à la baisse de leurs revenus, les photographes sont de plus amenés
 
 <!-- p. 263 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-5 -->
-<!-- pied-page: 255 -->
 
 Figure 19 : Les marchés de la photographie et les modes de rémunération des photographes
 
@@ -5918,7 +5712,6 @@ De même, la disparition d’agences de photographie et le rachat de fonds d’i
 
 <!-- p. 264 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-5 -->
-<!-- pied-page: 256 -->
 
 ###### 2 LES DROITS DES PHOTOGRAPHES CONFRONTÉS À LA CIRCULATION NUMÉRIQUE DES
 
@@ -5948,7 +5741,6 @@ des œuvres (cf. art L 122-7-1) ou, dans certains cas, le recours à une rémun�
 
 <!-- p. 265 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-5 -->
-<!-- pied-page: 257 -->
 
 ###### La problématique des microstocks : le cas Fotolia
 
@@ -5976,7 +5768,6 @@ Le 30 novembre 2012, la ministre de la culture et de la communication a confié 
 
 <!-- p. 266 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-5 -->
-<!-- pied-page: 258 -->
 
 ###### 2.2 LES SERVICES DE RÉFÉRENCEMENT ET D’INDEXATION
 
@@ -6002,7 +5793,6 @@ Aujourd’hui dévoyée, l’utilisation de la mention « DR » recouvre des sit
 
 <!-- p. 267 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-5 -->
-<!-- pied-page: 259 -->
 
 Afin d’encadrer la pratique des « DR » sur les œuvres orphelines, une proposition de loi relative aux œuvres orphelines visuelles a été déposé au Sénat le 12 mai 2010 par Mme Marie-Christine Blandin14 ; elle visait à « garantir que l’exploitation des œuvres visuelles puisse s’exercer dans le respect des droits des auteurs et mettre fin aux abus ». Cette initiative législative, qui n’a pas abouti à ce jour, a mis en évidence les problèmes soulevés par l’utilisation abusive de la mention « DR » et rappelé la nécessité de rechercher l’autorisation des titulaires de droits préalablement à toute exploitation d’une œuvre.
 
@@ -6026,7 +5816,6 @@ Le travail de sensibilisation effectué par certaines organisations professionne
 
 <!-- p. 268 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-5 -->
-<!-- pied-page: 260 -->
 
 De manière générale, afin de mettre fin aux pratiques contestables de certains acteurs privés voire de certaines institutions publiques, il conviendrait d’entreprendre une large démarche pédagogique qui pourrait prendre la forme d’une concertation avec l’ensemble des acteurs professionnels de la chaîne de la photographie, sous l’égide du ministère de la culture. Cette concertation pourrait déboucher sur la signature d’un code de bonne conduite qui permettrait de sensibiliser les acteurs publics comme privés qui sont amenés, dans le cadre de leurs missions, à utiliser des photographies, aux problèmes soulevés par les banques d’images ou par l’abus de la mention « DR ».
 
@@ -6044,7 +5833,6 @@ Enfin, le respect des droits des photographes renvoie à la question cruciale de
 
 <!-- p. 269 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-6 -->
-<!-- pied-page: 261 -->
 
 ###### B-6. LA DIFFUSION NUMÉRIQUE
 
@@ -6070,7 +5858,6 @@ Les représentants du secteur (PRODISS, SMA, CD1D, Félin, SNAM-CGT, CPDO et Syn
 
 <!-- p. 270 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-6 -->
-<!-- pied-page: 262 -->
 
 Or, le soutien aux artistes en développement, qui contribue au renouvellement et à la diversité de l’offre, représente une activité de plus en plus risquée. Selon une étude du CNV2, la dépense moyenne par projet a été réduite de 8% entre 2006 et 2009, grâce à une compression des coûts artistiques, techniques et de communication. La contribution des maisons de disque a reculé de 40%. La fréquentation des spectacles donnés par les artistes en développement baisse. Au final, le producteur de spectacle vivant enregistre, sur les artistes en développement, un déficit de plus en plus élevé (9 500 € en moyenne).
 
@@ -6094,7 +5881,6 @@ En outre, les canaux de diffusion des captations de spectacles se diversifient. 
 
 <!-- p. 271 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-6 -->
-<!-- pied-page: 263 -->
 
 Dans le domaine de la musique classique, le développement des captations apparait depuis 2010 dans le cahier des charges national des orchestres, mais cette mission coûteuse n'est pas prise en compte dans les subventions de l'Etat et des collectivités locales. De même, les opéras et orchestres n'ont pas accès aux aides du CNC, qui considère que son seul interlocuteur est le producteur audiovisuel, alors même que c'est l'institution culturelle qui finance en grande partie la captation, emploie et rémunère les artistes. L’enregistrement d'albums souffre du désengagement des maisons de disque, qui contraint les opéras et orchestres à se muer en producteurs phonographiques, les labels assurant seulement la distribution. Il a donc fallu trouver des accords avec le personnel artistique pour que les musiciens acceptent de céder leurs droits sur les captations en contrepartie d’une rémunération forfaitaire.
 
@@ -6118,7 +5904,6 @@ Article L 132-22 : « L'entrepreneur de spectacles doit assurer la représentati
 
 <!-- p. 272 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-6 -->
-<!-- pied-page: 264 -->
 
 Le producteur de spectacle vivant ne bénéficie actuellement d’aucun droit (droit d’autoriser ou droit à rémunération) sur la captation du spectacle qu’il a produit. Dès lors, il ne peut ni contrôler la diffusion de la cette captation (par exemple en exigeant le retrait d’une captation mise en ligne sans son autorisation) ni obtenir une participation financière aux recettes commerciales générées par sa diffusion, pour amortir les coûts de production et reverser un pourcentage aux artistes.
 
@@ -6146,7 +5931,6 @@ Ainsi, dans le cadre des réflexions liées à la préparation de la loi d’ori
 
 <!-- p. 273 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-6 -->
-<!-- pied-page: 265 -->
 
 -d’une part, que le producteur de spectacle bénéficie d’un statut lui permettant d’autoriser la fixation ou la
 
@@ -6184,7 +5968,6 @@ producteur de spectacle vivant, de droits équivalents à ceux des producteurs d
 
 <!-- p. 274 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-6 -->
-<!-- pied-page: 266 -->
 
 ###### 2.2 L’INSTAURATION D’UN DROIT SUI GENERIS PARAÎT PRÉFÉRABLE
 
@@ -6210,7 +5993,6 @@ Le spectacle vivant bénéficie d’un dispositif de soutien auto-alimenté, ins
 
 <!-- p. 275 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-6 -->
-<!-- pied-page: 267 -->
 
 Le fait générateur des taxes affectées est la représentation des spectacles (cf. les articles 76 et 77 de la loi de finance rectificative pour 2003 n° 2003-1312 du 30 décembre 2003). A ce jour, seule la représentation scénique (qui était probablement la seule envisagée par le législateur au moment de la rédaction des textes) donne lieu à perception des taxes par le CNV et l’ASTP. Or, conformément à l’article L 122-2 du code de la propriété intellectuelle, l’acte de représentation consiste dans « la communication de l’œuvre au public par un procédé quelconque », y compris la « projection publique » et la « diffusion par tout procédé de télécommunication ».
 
@@ -6236,7 +6018,6 @@ En contrepartie, le CNV et l’ASTP pourraient adapter leurs programmes d’inte
 
 <!-- p. 277 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-7 -->
-<!-- pied-page: 269 -->
 
 ###### B-7. LA RÉMUNÉRATION POUR COPIE PRIVÉE
 
@@ -6260,7 +6041,6 @@ Le Royaume-Uni et l’Irlande n’appliquent pas l’exception de copie privée.
 
 <!-- p. 278 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-7 -->
-<!-- pied-page: 270 -->
 
 Tous les pays ayant adopté un système de compensation ont opté pour un prélèvement sur les supports vierges et/ou les matériels de reproduction ou de stockage, et pour une gestion collective de cette rémunération. Cependant, les matériels assujettis et le niveau des redevances peuvent varier significativement. Ainsi, en 2010, un lecteur MP3 était exonéré de redevance au Danemark, soumis à une redevance de 1 à 32 € selon sa capacité en France, de 5 € en Allemagne, de 3 % du prix de vente en Pologne et de 0,43 à 11,58 € selon sa capacité en Lituanie. Pour un téléphone portable doté d’une mémoire interne de 32 Go, la redevance était de 36 € en Allemagne, de 18 € en Hongrie, de 10 € en France, de 4,34 € en Lituanie, de 0,9 € en Italie et de 0,5 % de son prix de vente en Roumanie2.
 
@@ -6288,7 +6068,6 @@ Certains principes ont été consacrés par la jurisprudence de la Cour de Justi
 
 <!-- p. 279 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-7 -->
-<!-- pied-page: 271 -->
 
 La CJUE sera par ailleurs amenée à apporter d’autres précisions sur la perception et sur la répartition de la RCP, dans le cadre de contentieux pendants ou en réponse à des questions préjudicielles qui concernent la méthode de calcul de la rémunération pour copie privée5 (notamment afin de préciser si certaines sources de copie peuvent faire l’objet d’une compensation au titre de la RCP) et la possibilité d’affecter une partie des recettes de la RCP non pas aux ayants droit, mais à des « établissements sociaux et culturels »6.
 
@@ -6316,7 +6095,6 @@ La RCP est une source de revenus importante et croissante pour les créateurs et
 
 <!-- p. 280 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-7 -->
-<!-- pied-page: 272 -->
 
 Figure 20 : Perception de la rémunération pour copie privée par collège d’ayants droit (1986-2012)
 
@@ -6334,7 +6112,6 @@ L’article L 311-7 du code de la propriété intellectuelle fixe la clé de ré
 
 <!-- p. 281 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-7 -->
-<!-- pied-page: 273 -->
 
 Tableau 6 : Règles de répartition de la rémunération pour copie privée entre ayants droit
 
@@ -6458,12 +6235,11 @@ A l’origine, il semble que ce prélèvement ait été justifié par le fait qu
 
 <!-- p. 282 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-7 -->
-<!-- pied-page: 274 -->
 
 Ce principe d’affectation d’une partie de la RCP à des actions culturelles n’est en rien spécifique à la France. De nombreux pays, européens ou non, l’appliquent, avec des taux parfois supérieurs (cf. tableau ci-dessous). Comme indiqué plus haut, ce principe fait actuellement l’objet d’un contentieux communautaire.
 
 <!-- tableau id=p282-t228 pages=282 -->
-Tableau 7 : Affectation d’une fraction de la RCP à des actions sociales et culturelles : exemples européens
+- **Titre** : Tableau 7 : Affectation d’une fraction de la RCP à des actions sociales et culturelles : exemples européens
 
 | Pays | Pourcentage de la RCP affecté à des actions sociales et culturelles | Base juridique |
 | --- | --- | --- |
@@ -6481,9 +6257,9 @@ Tableau 7 : Affectation d’une fraction de la RCP à des actions sociales et cu
 | ››› Portugal | 20% | Loi |
 | ››› Espagne | 20% | Loi |
 | ›› Rappel : France | 25% | Loi |
-<!-- /tableau -->
 
-Source: International Survey on private copying, Law and Practice 2012, World Intellectual property organization. Pour plus de détails, voir http://www.irma.asso.fr/COPIE-PRIVEE-ET-INTERET-GENERAL-EN
+- **Source** : International Survey on private copying, Law and Practice 2012, World Intellectual property organization. Pour plus de détails, voir http://www.irma.asso.fr/COPIE-PRIVEE-ET-INTERET-GENERAL-EN
+<!-- /tableau -->
 
 Les SPRD sont libres d’affecter le budget d’action artistique et culturelle selon les critères de leurs choix, à condition de respecter les finalités prévues par la loi. Ces actions doivent faire l’objet d’une approbation en assemblée générale à la majorité des deux tiers. Les contours des dépenses éligibles ont été précisés par des textes réglementaires10 et la jurisprudence, afin de définir plus précisément la notion d’aide à la création11 et d’aide à la diffusion du spectacle vivant12. Ces définitions, relativement larges, laissent toutefois d’importantes marges d’appréciation aux SPRD : par exemple, les aides à la création peuvent inclure « des actions de défense, de promotion et d'information engagées dans l'intérêt des créateurs et de leurs œuvres ». Chaque SPRD doit faire un rapport sur les montants et l’utilisation de ces sommes au ministre de la culture et aux commissions parlementaires compétentes.
 
@@ -6497,7 +6273,6 @@ La commission de contrôle permanente des SPRD, dans son rapport d’avril 2008,
 
 <!-- p. 283 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-7 -->
-<!-- pied-page: 275 -->
 
 R 321-8 du CPI et comporter « 1. La ventilation des montants versés, par catégorie d'actions définies au premier alinéa de l'article L. 321-9, assortie d'une information particulière sur : le coût de la gestion de ces actions ; les organismes ayant bénéficié de concours pendant trois années consécutives ; 2. Une description des procédures d'attribution ; 3. Un commentaire des orientations suivies en la matière par la société ». Dans son rapport de mai 2011, la commission de contrôle a constaté que la mise en œuvre, par les différentes SPRD, des recommandations qu’elle avait formulées en 2008, était inégale. Seules certaines SPRD (SCAD, SCAM, ADAMI, SCPP) ont donné suite à la recommandation relative à la ventilation des actions entre les trois objectifs.
 
@@ -6517,14 +6292,13 @@ Les barèmes français figurent parmi les plus élevés de l’Union européenne
 
 <!-- p. 284 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-7 -->
-<!-- pied-page: 276 -->
 
 En revanche, l’ampleur de l’écart entre la France et les autres pays européens fait l’objet d’estimations divergentes : alors que Copie France l’estime à 6%14 en corrigeant des effets liés aux différences de système, la plateforme « Chère Copie privée »15 considère que les revenus collectés en France représentent quatre fois la moyenne européenne. Le programme de travail de la Commission copie privée pour 2009/2012 prévoyait de procéder « à des études sur la rémunération pour copie privée, compte tenu notamment de la pratique des autres Etats européens » ; fin 2012, ces études n’avaient pas été réalisées (les industriels ont simplement présenté une étude comparative à la commission).
 
 La perception de la RCP est fortement concentrée sur certains types d’équipement : le téléphone mobile multimédia représentait à lui seul plus de 25% des sommes perçues en 2012, devant les disques durs externes et les clés USB non dédiées (cf. tableau ci-dessous).
 
 <!-- tableau id=p284-t295 pages=284 -->
-Tableau 8 : Répartition de la perception de la RCP en 2012 par catégorie d’équipements
+- **Titre** : Tableau 8 : Répartition de la perception de la RCP en 2012 par catégorie d’équipements
 
 | PERCEPTIONS BRUTES COPIE FRANCE | En % des perceptions | Total perçu en € |
 | --- | --- | --- |
@@ -6548,9 +6322,9 @@ Tableau 8 : Répartition de la perception de la RCP en 2012 par catégorie d’�
 | ›› Minidisc | 0,0% | 11 504 € |
 | ›› Appareil de salon à DDI | 0,0% | 11 202 € |
 | Total | 100% | 173 877 725 € |
-<!-- /tableau -->
 
-Source : Copie France.
+- **Source** : Copie France.
+<!-- /tableau -->
 
 Note de la mission : Les perceptions sont inférieures aux montants dus (par exemple, Apple ne s’était pas acquitté du paiement de la RCP en 2012, pour un montant équivalent à environ 7 M€). Si l’on réintégrait ces paiements, le poids des tablettes tactiles multimédia serait beaucoup plus élevé.
 
@@ -6562,7 +6336,6 @@ Note de la mission : Les perceptions sont inférieures aux montants dus (par exe
 
 <!-- p. 285 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-7 -->
-<!-- pied-page: 277 -->
 
 Les industriels jugent que ce niveau élevé de rémunération génère un « marché gris », en encourageant l’achat, sur des sites de vente en ligne16 ou à l’occasion de déplacement à l’étranger, de matériels non soumis à la RCP ou soumis à une RCP plus faible. Le SIMAVELEC estime que cet effet d’éviction concerne 80 % des DVD vierges, 50 % des disques durs multimédia et, à terme, 50 % des tablettes.
 
@@ -6600,7 +6373,6 @@ L’article L 311-5 du CPI fixe les attributions de la Commission et détermine 
 
 <!-- p. 286 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-7 -->
-<!-- pied-page: 278 -->
 
 Plusieurs décisions de la Commission ont été attaquées et annulées par le Conseil d’Etat (cf. encadré ci-dessous). Ces contentieux mettent en lumière, d’une part, l’insécurité juridique qui entoure le calcul du préjudice, dont dépendent les barèmes, et, d’autre part, la stratégie des industriels qui, partout dans le monde, contestent de manière systématique les modalités de calcul de la RCP, tout en adhérant au moins officiellement à son principe.
 
@@ -6634,7 +6406,6 @@ Le droit et la jurisprudence communautaire n’ont, à ce jour, ni délimité de
 
 <!-- p. 287 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-7 -->
-<!-- pied-page: 279 -->
 
 A ce jour, les pratiques des Etats membres diffèrent sensiblement les unes des autres, sans que cela soit contraire au droit communautaire25. En France, la méthode de détermination du préjudice est régie par les dispositions du Code de la propriété intellectuelle (article L 311-4) et par la jurisprudence du Conseil d’Etat (cf. encadré ci-dessous).
 
@@ -6696,7 +6467,6 @@ Les principes de la méthode de calcul actuelle26 sont les suivants (cf. schéma
 
 <!-- p. 288 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-7 -->
-<!-- pied-page: 280 -->
 
 - une analyse du volume : des études d’usage sont réalisées par familles de supports matériels soumis à la
 
@@ -6786,7 +6556,6 @@ La mission a analysé le cas pratique de la détermination du barème relatif au
 
 <!-- p. 289 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-7 -->
-<!-- pied-page: 281 -->
 
 ###### Détermination du barème applicable au baladeur MP4 pour les fichiers musicaux
 
@@ -6832,7 +6601,6 @@ On aboutit à une RCP due sur le matériel de référence de 26,1 €. A partir 
 
 <!-- p. 290 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-7 -->
-<!-- pied-page: 282 -->
 
 ###### 1.5.3 LA PROPOSITION ALTERNATIVE DES INDUSTRIELS
 
@@ -6854,7 +6622,6 @@ Figure 24 : Présentation de la méthode de calcul de l’évaluation du préjud
 
 <!-- p. 291 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-7 -->
-<!-- pied-page: 283 -->
 
 Figure 25 : Comparaison entre la RCP actuelle et l’estimation du préjudice résultant de l’étude Eight Advisory
 
@@ -6882,7 +6649,6 @@ La traduction opérationnelle de cette évaluation n’est par ailleurs pas évi
 
 <!-- p. 292 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-7 -->
-<!-- pied-page: 284 -->
 
 S’agissant des cas où le prix d’acquisition de l’œuvre initiale inclut un certain nombre de copies subséquentes27, l’articulation entre « copies autorisées » et RCP requiert une analyse plus fine, en fonction du droit applicable à chaque contrat : ces « copies autorisées » ne peuvent être systématiquement considérées comme couvrant l’exception de copie privée ; les contrats passés entre les producteurs et les plateformes relèvent parfois d’un droit étranger dans lequel l’exception de copie privée n’est pas reconnue (ex : Etats-Unis, Royaume-Uni).
 
@@ -6908,7 +6674,6 @@ Une solution serait de confier l’adoption des barèmes au Parlement, comme c�
 
 <!-- p. 293 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-7 -->
-<!-- pied-page: 285 -->
 
 La mission préconise donc plutôt de confier l’adoption des barèmes au Gouvernement, sous la forme d’un décret30 pris sur avis conforme de l’actuelle Commission copie privée. En cas d’accord au sein de la Commission à la majorité de ses membres, le gouvernement serait tenu de reprendre le barème proposé, sauf à solliciter une nouvelle délibération s’il jugeait la proposition manifestement déséquilibrée. A défaut d’accord, les barèmes seraient fixés par le gouvernement, au vu des positions exprimées par les différentes parties. Cette solution rapprocherait la France du mode de gouvernance le plus répandu dans l’Union européenne (cf. supra).
 
@@ -6932,7 +6697,6 @@ La mission propose que les rapports rendus au ministre en vertu de l’article R
 
 <!-- p. 294 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-7 -->
-<!-- pied-page: 286 -->
 
 ###### 2.1.3 PRENDRE EN COMPTE LES NOUVELLES FORMES DE COPIE
 
@@ -6960,7 +6724,6 @@ Le CSPLA estime que certains services, notamment ceux rattachés à un service d
 
 <!-- p. 295 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-7 -->
-<!-- pied-page: 287 -->
 
 Si la majorité des ayants droit adhère à cette analyse, une partie des producteurs audiovisuels privilégie l’application stricte du droit exclusif et estime que l’extension de l’exception briderait les ayants droit dans leur capacité à négocier avec les prestataires de services infonuagiques ; il soulignent qu’il serait dangereux de soumettre à un régime d’exception (même compensée) des usages qui ont vocation à constituer le mode d’exploitation principal des œuvres. Par ailleurs, plusieurs représentants des industriels ont marqué leur hostilité à tout « assujettissement du cloud computing à la rémunération pour copie privée ».
 
@@ -6984,7 +6747,6 @@ D’un point de vue économique, les industriels craignent qu’une extension de
 
 <!-- p. 296 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-7 -->
-<!-- pied-page: 288 -->
 
 Ces craintes sont en grande partie infondées et procèdent d’un malentendu. En effet, reconnaître que certains services de cloud computing relèvent de l’exception pour copie privée ne conduit pas à assujettir ces services au paiement de la RCP (par exemple en prélevant une rémunération sur les abonnements versés par les usagers ou sur les recettes publicitaires dans le cas des services gratuits). Cela implique simplement que les copies réalisées sur des matériels de stockage à partir du nuage seraient prises en compte dans les études d’usage destinées à évaluer le préjudice. La RCP continuerait d’être prélevée sur les matériels et les supports vierges, sans que le développement des services de cloud computing ait à en pâtir, directement ou indirectement. En outre, si les copies réalisées à partir du cloud se substituent aux copies de support à support, le niveau global de la RCP n’aurait pas vocation à croître.
 
@@ -7002,7 +6764,6 @@ Si le principe de la rémunération pour copie privée semble faire consensus, l
 
 <!-- p. 297 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-7 -->
-<!-- pied-page: 289 -->
 
 ###### 2.2.1 CONTRACTUALISER LA COPIE PRIVÉE ?
 
@@ -7026,7 +6787,6 @@ La faiblesse principale de cette proposition réside dans son inapplicabilité c
 
 <!-- p. 298 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-7 -->
-<!-- pied-page: 290 -->
 
 En outre, la contractualisation risquerait de se traduire par une modification du partage de la valeur au détriment des créateurs. En effet, les auteurs et artistes perçoivent une part significative de la RCP (75% pour la copie privée sonore, 66% pour la copie privée audiovisuelle, 50% pour les arts visuels et de l’écrit). Si les copies étaient désormais incluses dans le droit exclusif, la rémunération correspondante, versée au producteur ou à l’éditeur, ne bénéficierait que très partiellement aux créateurs, compte tenu du niveau moyen des rémunération proportionnelles prévues dans les contrats (cf. fiche B-3).
 
@@ -7056,7 +6816,6 @@ Ce système présenterait de nombreux avantages :
 
 <!-- p. 299 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-7 -->
-<!-- pied-page: 291 -->
 
 -le prélèvement opéré sur la vente ou la diffusion des œuvres risquerait d’être répercuté soit en aval sur le consommateur, soit en amont sur les ayants droit. Or, s’agissant par exemple de la copie privée sonore, l’impact serait significatif (il suffit pour s’en convaincre de comparer le rendement actuelle de la RCP sonore, 96 M€ en 2011, au marché de la musique enregistrée, 749 M€ TTC en 2012). La réforme envisagée risquerait donc de se traduire soit par une forte augmentation des prix au détail, préjudiciable au développement de l’offre légale, soit par une diminution des prix de gros, au détriment de l’ensemble des ayants droit :
 
@@ -7082,7 +6841,6 @@ C’est la raison pour laquelle la mission propose l’instauration d’une taxe
 
 <!-- p. 300 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-7 -->
-<!-- pied-page: 292 -->
 
 Ce dispositif aurait pour avantage de simplifier drastiquement la fixation des barèmes, puisque les taux de prélèvement seraient votés par le Parlement et seraient uniformes pour l’ensemble des matériels concernés. La lisibilité pour le consommateur s’en trouverait renforcée, puisqu’un prélèvement unique servirait à la fois à indemniser les ayants droit et à financer la création. Calculé en pourcentage du prix de vente, ce prélèvement ne risquerait plus de peser de manière disproportionné sur le prix au détail, comme c’est parfois le cas dans le régime actuel ; la problématique du « marché gris » s’en trouverait ainsi largement atténuée.
 
@@ -7100,7 +6858,6 @@ Au total, la mission considère que ce troisième scénario est le plus suscepti
 
 <!-- p. 301 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-8 -->
-<!-- pied-page: 293 -->
 
 ###### B-8. LES MOTEURS DE RECHERCHE
 
@@ -7128,7 +6885,6 @@ Les classements publiés par Google dans son ZeitGeist, présentés par catégor
 
 <!-- p. 302 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-8 -->
-<!-- pied-page: 294 -->
 
 La présence sur Internet de nombreux contenus culturels gratuits, mis à disposition de manière licite ou illicite, constitue donc, pour les moteurs de recherche, une « matière première » qu’ils exploitent en fournissant un service de référencement générateur de recettes publicitaires conséquentes2. Il convient toutefois de souligner que cette analyse portant sur les œuvres culturelles en ligne peut être étendue, plus généralement, à l’ensemble des « contenus » disponibles sur Internet, qu’ils soient ou non protégés par le droit de la propriété intellectuelle, voire, comme le souligne le rapport de la mission d’expertise sur la fiscalité numérique de MM. Colin et Collin, aux données personnelles fournies par les utilisateurs (assimilées à un « travail gratuit » des internautes).
 
@@ -7156,7 +6912,6 @@ Cette approche est illustrée par plusieurs décisions récentes :
 
 <!-- p. 303 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-8 -->
-<!-- pied-page: 295 -->
 
 - A l’inverse, la Cour d’appel de Paris, dans un arrêt du 28 juillet 20116, a jugé qu’un service (Google Image) qui impliquait, d’une part, la reproduction d’images protégées dans les résultats de recherche et, d’autre part, la mise en œuvre de lien hypertexte permettant un accès direct à ces œuvres protégées sur les services en ligne les mettant à disposition, relevait de la responsabilité limitée des prestataires intermédiaires de l’Internet régie par l’article 6 de la LCEN.
 
@@ -7180,7 +6935,6 @@ Dès lors, sauf cas particuliers, les titulaires de droits ne sont pas en mesure
 
 <!-- p. 304 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-8 -->
-<!-- pied-page: 296 -->
 
 Si cette situation ne pose pas de réels problèmes s’agissant des contenus payants, les titulaires de droits la contestent s’agissant des contenus mis à disposition gratuitement. L’exemple des clips musicaux présents sur Youtube est à cet égard éclairant. Lorsqu’un internaute recherche un titre musical sur Google puis le visualise sur Youtube, il génère, au profit de Google, deux revenus publicitaires complémentaires (l’un au profit du moteur de recherche, l’autre au profit de la plateforme vidéo). Or, si le second est partagé entre Google et les titulaires de droits conformément aux accords contractuels, le premier est intégralement conservé par Google. Cette situation est d’autant plus critiquée par les ayants droit que les revenus publicitaires générés par le moteur de recherche excèdent largement ceux générés par la plateforme Youtube.
 
@@ -7204,7 +6958,6 @@ Cette proposition faisait écho au projet de loi sur « le droit à la protectio
 
 <!-- p. 305 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-8 -->
-<!-- pied-page: 297 -->
 
 ###### 2.1.2 LA THÉORIE DE L’ENRICHISSEMENT SANS CAUSE
 
@@ -7232,7 +6985,6 @@ Le droit voisin ou sui generis proposé, avant la conclusion de l’accord Googl
 
 <!-- p. 306 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-8 -->
-<!-- pied-page: 298 -->
 
 En outre, les éditeurs sont d’ores et déjà titulaires, d’une part, des droits d’auteur des journalistes, par le biais de cessions contractuelles et, d’autre part, de droits d’auteur et d’un droit sui generis sur les bases de données que constituent leurs sites Internet ; ces droits exclusifs peuvent paraître suffisants pour permettre aux éditeurs de contrôler l’exploitation de leurs articles11. Enfin, dès lors que rien n’oblige un moteur de recherche à référencer l’ensemble des contenus disponibles en ligne, la consécration d’un droit à rémunération pourrait conduire à un résultat contre-productif si les moteurs de recherche redevables décidaient de déréférencer tout ou partie des contenus éligibles à cette rémunération12.
 
@@ -7264,7 +7016,6 @@ caractère dérogatoire d’une telle paralysie. Jamais en revanche la création
 
 <!-- p. 307 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-8 -->
-<!-- pied-page: 299 -->
 
 réseaux sociaux ou les annuaires de liens, qui tirent également des profits de leur activité de référencement, seraient exonérés de l’obligation de rémunérer les producteurs de contenus ;
 
@@ -7296,7 +7047,6 @@ Si les propositions des ayants droit tendant à la création de nouveaux droits 
 
 <!-- p. 308 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-8 -->
-<!-- pied-page: 300 -->
 
 ###### 3.1 LA NÉCESSAIRE DÉFINITION DE PRINCIPES COMMUNS
 
@@ -7324,7 +7074,6 @@ D’une part, la question pourrait être prochainement clarifiée par la Cour de
 
 <!-- p. 309 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-8 -->
-<!-- pied-page: 301 -->
 
 En outre, la justice suédoise demande à la CJUE s’il est loisible à un Etat membre d’étendre la notion de « communication au public » au-delà des cas prévus par la directive. En effet, cette notion n’étant pas définie par l’article 3 § 1 de la directive17, on peut se demander si les Etats disposent d’une marge d’interprétation et s’ils peuvent protéger d’autres types d’exploitation ne relevant pas expressément du droit de reproduction ou de communication.
 
@@ -7350,7 +7099,6 @@ La commission devait rendre ses conclusions en juillet 2012. La complexité des 
 
 <!-- p. 311 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-9 -->
-<!-- pied-page: 303 -->
 
 ###### B-9. LE SOUTIEN À LA PRODUCTION
 
@@ -7372,7 +7120,6 @@ Chaque producteur dispose d’un compte individuel, abondé par ces différentes
 
 <!-- p. 312 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-9 -->
-<!-- pied-page: 304 -->
 
 ###### Les taxes affectées au CNC
 
@@ -7490,10 +7237,9 @@ Cette logique vertueuse permet d’assurer une évolution des soutiens à la pro
 
 <!-- p. 313 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-9 -->
-<!-- pied-page: 305 -->
 
 <!-- tableau id=p313-t166 pages=313 -->
-Tableau 9 : Le rendement des taxes affectées au CNC depuis 2000 en M€
+- **Titre** : Tableau 9 : Le rendement des taxes affectées au CNC depuis 2000 en M€
 
 |  |  |  | TSA |  | TST | distributeurs |  | distributeurs |  | TST TST |  | éditeurs |  | Total |  | TST |  |  | Taxes | vidéo | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7529,7 +7275,6 @@ Si le rendement de la TSA se maintient à un niveau relativement élevé, en rai
 
 <!-- p. 314 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-9 -->
-<!-- pied-page: 306 -->
 
 - Le rendement de la taxe vidéo est plus marginal dans le dispositif de financement, mais il est en baisse régulière depuis 2004 (il est passé de 38 M€ en 2004 à 32 M€ en 2011) : la location de vidéo physique est devenue un usage marginal et le chiffre d’affaire des ventes de vidéo physiques diminue d’année en année1, alors que le rendement de la taxe VàD reste limité, en partie à cause des lacunes juridiques qui empêchent d’appréhender l’ensemble des acteurs (cf. infra).
 
@@ -7561,7 +7306,6 @@ Ces services, qui reposent souvent sur un accès gratuit financé par la publici
 
 <!-- p. 315 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-9 -->
-<!-- pied-page: 307 -->
 
 Néanmoins, les règles actuellement en vigueur manquent, sur ce point, de clarté. Les dispositions législatives du Code du Cinéma et de l’image animée (articles L 115-6 à L 115-13) et du Code général des impôts (article 1609 sexdecies et sexdecies A, article 1693 quater) précisent que la TST-éditeurs s’applique aux « sommes versées par les annonceurs et les parrains, pour la diffusion de leurs messages publicitaires et de parrainage, aux redevables concernés ou aux régisseurs de messages publicitaires et de parrainage ». Toutefois, ces textes ne précisent pas si le support de l’annonce est restreint à la télévision ou si elle s’applique également sur Internet. Cette imprécision est source d’insécurité juridique.
 
@@ -7595,7 +7339,6 @@ Le bulletin officiel des finances publiques du 12 septembre 2012 apporte plusieu
 
 <!-- p. 316 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-9 -->
-<!-- pied-page: 308 -->
 
 -le redevable peut être un agrégateur de programmes (celui qui détient les droits d’exploitation). Il peut recourir à un « prestataire transparent » qui encaisse les prix en son nom et pour son compte7. En revanche, le prestataire technique est redevable de la taxe lorsqu’il encaisse la rémunération acquittée par le consommateur final pour son propre compte.
 
@@ -7623,7 +7366,6 @@ La notion d’éditeur est précisée dans la directive 2010/13/UE dite directiv
 
 <!-- p. 317 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-9 -->
-<!-- pied-page: 309 -->
 
 SMA, la «responsabilité éditoriale», qui permet d’identifier le « fournisseur de services de médias », est « l’exercice d’un contrôle effectif tant sur la sélection des programmes que sur leur organisation, soit sur une grille chronologique, dans le cas d’émissions télévisées, soit sur un catalogue, dans le cas de services de médias audiovisuels à la demande ». L’article 2 de la loi du 30 septembre 1986 fait écho à cette définition (cf. fiche A-9).
 
@@ -7647,7 +7389,6 @@ En outre, grâce à leur modèle gratuit financé par la publicité, ces platefo
 
 <!-- p. 318 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-9 -->
-<!-- pied-page: 310 -->
 
 ###### 2 CONFORTER LE PRINCIPE DU FINANCEMENT DE LA CRÉATION PAR LES DIFFUSEURS
 
@@ -7675,7 +7416,6 @@ En pratique, le dispositif du mini guichet et le règlement d’exécution qui d
 
 <!-- p. 319 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-9 -->
-<!-- pied-page: 311 -->
 
 ###### 2.2.2 FAIRE CONTRIBUER LES SERVICES DE VÀD DONT LE MODÈLE D’AFFAIRE REPOSE SUR LA GRATUITE
 
@@ -7703,7 +7443,6 @@ Lorsqu’elles constituent des bouquets de programmes (notamment sous la forme d
 
 <!-- p. 320 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-9 -->
-<!-- pied-page: 312 -->
 
 De même, l’activité des constructeurs de terminaux connectés et des gestionnaires de magasins d’applications présents sur ces terminaux, s’apparente, à bien des égards, à celle d’un distributeur (cf. fiche A-9). Ceux-ci devraient, pour la partie des applications qui constituent des services de média audiovisuels, être assujettis à la taxe.
 
@@ -7725,7 +7464,6 @@ Les distributeurs de SMAD, ainsi mis à contribution, pourraient, en retour, êt
 
 <!-- p. 321 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-10 -->
-<!-- pied-page: 313 -->
 
 ###### B-10. LES OPÉRATEURS DE TÉLÉCOMMUNICATIONS
 
@@ -7751,7 +7489,6 @@ L’arrivée de Free sur le marché des opérateurs de télécommunications a re
 
 <!-- p. 322 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-10 -->
-<!-- pied-page: 314 -->
 
 ###### Figure 28 : Perspective financières des principaux opérateurs de télécommunications français
 
@@ -7769,7 +7506,6 @@ Si la majeure partie (85%) de cette « sur-fiscalité » correspond à l’impos
 
 <!-- p. 323 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-10 -->
-<!-- pied-page: 315 -->
 
 ###### Figure 29 : La « sur-fiscalité » des opérateurs de télécommunications en 2011
 
@@ -7863,7 +7599,6 @@ Cette taxe est contestée par la Commission européenne qui a formé un recours 
 
 <!-- p. 324 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-10 -->
-<!-- pied-page: 316 -->
 
 Cette analyse est contestée par les autorités françaises, qui considèrent que l’objectif de la directive « Autorisation » est de limiter les contraintes qui pourraient entraver l'entrée de nouveaux opérateurs sur les marchés nationaux. Cette directive fixe à ce titre les conditions de délivrance de l’autorisation que les États membres peuvent exiger et, notamment à son article 12, les conditions à respecter par toute taxe imposée par les États membres aux opérateurs titulaires de cette autorisation, du seul fait qu'ils détiennent celle-ci. Or, en l’espèce, le fait générateur de la TOCE n’est en rien lié à la procédure d’autorisation. Cette taxe n’entre donc pas, selon l’Etat français, dans le champ d’application de la directive « autorisation » et n’a pas à remplir les conditions posées par son article 126.
 
@@ -7887,7 +7622,6 @@ La contribution des opérateurs de télécommunications au financement de la cr�
 
 <!-- p. 325 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-10 -->
-<!-- pied-page: 317 -->
 
 De même, l’enquête annuelle du Centre de recherche pour l’étude et l’observation des conditions de vie (CREDOC) sur la diffusion des technologies de l’information et de la communication dans la société française confirme la part croissante d’Internet dans l’accès aux services de télévision. L’accès à l’Internet haut débit représenterait, en 2012, 39 % des accès aux services de télévision, en deuxième position derrière la télévision numérique terrestre et devant le satellite et le câble. En revanche, l’accès à la télévision sur téléphone mobile reste peu développé : seuls 9 % des possesseurs de téléphones mobiles et 24 % des possesseurs de smartphones s’en servent pour regarder la télévision.
 
@@ -7909,7 +7643,6 @@ Or, la loi de finances pour 2011 a perturbé ce dispositif en supprimant l’app
 
 <!-- p. 326 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-10 -->
-<!-- pied-page: 318 -->
 
 Or, certains opérateurs ont profité de ces nouvelles règles pour adopter des stratégies d’optimisation leur permettant de réduire fortement le montant de leur contribution. En particulier, Free a modifié son offre d’abonnement, en distinguant, d’une part une offre dite « double play » (Internet et téléphonie), facturée 29,99 €, et, d’autre part, une offre télévision, facturée en option à 1,99 € et constituant l’assiette de la TST-D. Plus récemment, SFR a adopté une stratégie similaire. Pour ces opérateurs, l’assiette de la TST-D se limite ainsi à environ 5 à 10 % du montant total des abonnements, au lieu des 45 % prévus par le législateur.
 
@@ -8045,7 +7778,6 @@ L’entrée en vigueur de la nouvelle assiette est subordonnée à son acceptati
 
 <!-- p. 327 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-10 -->
-<!-- pied-page: 319 -->
 
 Alors que la notification est intervenue en octobre 2011, les échanges sont toujours en cours entre la France et la Commission. La nouvelle assiette, qui devait entrer en vigueur au plus tard le 1er janvier 2013, n’avait toujours pas été validée fin 2012 ; la loi de finances pour 2013 a donc reporté la date limite d’entrée en vigueur au 1er janvier 2014. A ce jour, l’ancienne assiette issue de la loi de finances pour 2011 continue à s’appliquer, permettant aux opérateurs de télécommunications de limiter très fortement le montant de leur contribution.
 
@@ -8069,7 +7801,6 @@ Les quelques mois qui séparent la remise du présent rapport de la décision de
 
 <!-- p. 328 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-10 -->
-<!-- pied-page: 320 -->
 
 ###### 2.1 NE PAS ALOURDIR LA PRESSION FISCALE
 
@@ -8101,7 +7832,6 @@ Cependant, avec la généralisation des tablettes et des télévisions connecté
 
 <!-- p. 329 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-10 -->
-<!-- pied-page: 321 -->
 
 - d’ores et déjà, un peu plus d’une personne sur cinq regarde la télévision par Internet sur l’ordinateur (notamment depuis les sites Internet des chaînes qui permettent le visionnage en streaming), soit plus de 11 millions de personnes. Le pourcentage atteint même 40 % chez les 12-17 ans ;
 
@@ -8127,7 +7857,6 @@ La détermination du montant de la contribution des opérateurs de télécommuni
 
 <!-- p. 330 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-10 -->
-<!-- pied-page: 322 -->
 
 C’est la raison pour laquelle la mission préconise une approche pragmatique, consistant à fixer les taux à un niveau qui permette de ne pas alourdir pression fiscale (cf. supra). Toutefois, la prise en compte de la réalité des usages commande de différencier les taux applicables aux abonnements à l’Internet fixe et aux services de téléphonie mobile.
 
@@ -8155,7 +7884,6 @@ De fait, si le poids des œuvres audiovisuelles et cinématographiques dans le t
 
 <!-- p. 331 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-10 -->
-<!-- pied-page: 323 -->
 
 Tableau 10 : biens culturels consommés sur Internet
 
@@ -8175,7 +7903,6 @@ Afin de garantir le respect de la finalité culturelle de la taxe sur les opéra
 
 <!-- p. 333 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-11 -->
-<!-- pied-page: 325 -->
 
 ###### B-11. LE COMPTE DE SOUTIEN À LA TRANSITION
 
@@ -8201,7 +7928,6 @@ D’autre part, la réflexion doit tenir compte de la contribution déjà relati
 
 <!-- p. 334 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-11 -->
-<!-- pied-page: 326 -->
 
 En revanche, les équipements, qui bénéficient eux-aussi très largement du transfert de valeur, n’ont été mis à contribution qu’indirectement et partiellement, à travers le mécanisme de la rémunération pour copie privée. Or, il existe un lien fort entre la consommation de contenus culturels numériques et les équipements numériques connectés à Internet. Par exemple, les statistiques disponibles montrent que :
 
@@ -8241,7 +7967,6 @@ Une telle taxe, qui fait écho aux propositions formulées par le Syndicat de la
 
 <!-- p. 335 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-11 -->
-<!-- pied-page: 327 -->
 
 ###### 1.2 UNE TAXE AYANT VOCATION À PRENDRE LE RELAIS DE LA RÉMUNÉRATION POUR COPIE PRIVÉE
 
@@ -8265,7 +7990,6 @@ Les terminaux ciblés en priorité seraient les appareils autonomes, c'est à di
 
 <!-- p. 336 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-11 -->
-<!-- pied-page: 328 -->
 
 En l’état actuel, six familles de terminaux connectés pourraient être concernées : télévision (téléviseurs connectés et périphériques permettant de transformer un téléviseur classique en téléviseur connecté), musique (lecteurs MP3 connectés, chaînes hifi connectées, poste de radio connectés), image (caméscopes connectés), lecture (liseuses), jeu vidéo (consoles de salon ou consoles portables connectées) et multimédia (ordinateurs, tablettes, smartphones).
 
@@ -8289,12 +8013,11 @@ A titre d’exemple, un taux de 1% permettrait de dégager un rendement estimé 
 
 <!-- p. 337 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-11 -->
-<!-- pied-page: 329 -->
 
 Précisions méthodologiques
 
 <!-- tableau id=p337-t158 pages=337 -->
-Les estimations s’appuient sur les volumes de ventes des principaux terminaux concernés en 2012 et du prix moyen constaté sur le marché :
+- **Titre** : Les estimations s’appuient sur les volumes de ventes des principaux terminaux concernés en 2012 et du prix moyen constaté sur le marché :
 
 |  | Volumes (en millions d'unités) | Prix moyen par unité (en € TTC) | CA (en M€) |
 | --- | --- | --- | --- |
@@ -8310,9 +8033,9 @@ Les estimations s’appuient sur les volumes de ventes des principaux terminaux 
 | Ventes de baladeurs connectés | 0,43 | 83 € | 36 |
 | Chiffre d'affaire global TTC | 30 |  | 10 261 |
 | Chiffres d'affaire HT |  |  | 8 579 |
-<!-- /tableau -->
 
-Source : Mission, d’après données DGMIC.
+- **Source** : Mission, d’après données DGMIC.
+<!-- /tableau -->
 
 ###### 2 AFFECTER LE PRODUIT DE CETTE TAXE AU SOUTIEN À LA TRANSITION NUMÉRIQUE DES
 
@@ -8332,7 +8055,6 @@ Leur création relève de la compétence exclusive de la loi de finances. La LOL
 
 <!-- p. 338 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-11 -->
-<!-- pied-page: 330 -->
 
 ###### Principales règles de fonctionnement d’un CAS
 
@@ -8358,7 +8080,6 @@ C’est au Conseil d’Etat qu’il incombe de vérifier le caractère direct de
 
 <!-- p. 339 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-11 -->
-<!-- pied-page: 331 -->
 
 ###### 2.1.2 CAS ET NORME DE DÉPENSE
 
@@ -8388,7 +8109,6 @@ Considérant que les recettes de ce compte ne sont pas, par nature, en relation 
 
 <!-- p. 340 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-11 -->
-<!-- pied-page: 332 -->
 
 fiscale soit affectée au financement de la création, à travers un abondement du CAS dont le montant devrait être calculé sur la base d’une analyse du poids des contenus culturels dans l’activité des acteurs numériques assujettis.
 
@@ -8422,7 +8142,6 @@ A terme, si la rémunération pour copie privée était adossée à la taxe sur 
 
 <!-- p. 341 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-12 -->
-<!-- pied-page: 333 -->
 
 ###### B-12. LE DÉVELOPPEMENT
 
@@ -8456,7 +8175,6 @@ Les artistes multimédia peuvent s’adresser à ces guichets, mais doivent pour
 
 <!-- p. 342 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-12 -->
-<!-- pied-page: 334 -->
 
 Néanmoins, il existe depuis 2002 un guichet d’aide dédié a la création artistique et multimédia : le DiCréAM (cf. encadré ci-dessous).
 
@@ -8492,7 +8210,6 @@ n°2011-364 du 1er avril 2011, aux productions audiovisuelles à vocation patrim
 
 <!-- p. 343 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-12 -->
-<!-- pied-page: 335 -->
 
 CNC : soutien sélectif en faveur des projets pour les nouveaux médias, soutiens sélectif et automatique en faveur des projets audiovisuels reposant sur des financements « mixtes » (télévision et Internet) ;
 
@@ -8524,7 +8241,6 @@ La Direction générale de la création artistique (DGCA) du ministère de la cu
 
 <!-- p. 344 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-12 -->
-<!-- pied-page: 336 -->
 
 ###### Le réseau des scènes nationales : un label au service de la structuration du spectacle vivant
 
@@ -8552,7 +8268,6 @@ Les directions concernées du ministère de la culture et de la communication de
 
 <!-- p. 345 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-12 -->
-<!-- pied-page: 337 -->
 
 Afin de mener cette réforme à effectifs constants, il pourrait être envisagé de redéployer les agents représentant l’Etat au sein de la commission DiCréAM sur des fonctions d’animation des DRAC, et d’attribuer les sièges laissés vacants à des personnalités qualifiées4.
 
@@ -8584,7 +8299,6 @@ Afin d’examiner la pertinence de cette suggestion et d’envisager les modalit
 
 <!-- p. 347 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-13 -->
-<!-- pied-page: 339 -->
 
 ###### B-13. LE FINANCEMENT PARTICIPATIF
 
@@ -8606,7 +8320,6 @@ Source : Crowdfunding industry report, mai 2012.
 
 <!-- p. 348 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-12 -->
-<!-- pied-page: 340 -->
 
 ###### 1.2 DES PLATEFORMES AUX MODÈLES VARIÉS
 
@@ -8632,7 +8345,6 @@ Un second facteur important contribuant au développement du crowdfunding cultur
 
 <!-- p. 349 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-13 -->
-<!-- pied-page: 341 -->
 
 Pour les projets plus coûteux ou risqués, l’internaute peut se voir proposer une rétribution financière en échange de son investissement, tel un intéressement aux recettes d’exploitation de l’œuvre. Par exemple, le premier album de la chanteuse Irma, qui a été financé par l’intermédiaire de la plateforme MyMajorCompany à hauteur de 70 000 €, s’est vendu à plus de 200 000 albums, permettant aux contributeurs de récupérer plus de deux fois leur mise. En général, la perspective d’un retour sur investissement est toutefois une motivation de moindre importance dans le crowdfunding culturel. L’enquête “Financement participatif et jeux vidéo”3 identifie ainsi trois motivations principales : participer au développement du jeu (42 %), faire un don pour le développement du jeu (39 %), pouvoir précommander le jeu en avance et/ou à bon prix (13 %) ; la volonté de réaliser un investissement arrive loin derrière (6 %).
 
@@ -8662,7 +8374,6 @@ L’essor du crowdfunding est particulièrement marqué aux Etats-Unis, où la p
 
 <!-- p. 350 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-12 -->
-<!-- pied-page: 342 -->
 
 Figure 32 : Sommes récoltées en 2012 sur Kickstarter, par secteur d’activité
 
@@ -8688,7 +8399,6 @@ http://www.lefigaro.fr/entrepreneur/2012/10/26/09007-20121026ARTFIG00332-les-don
 
 <!-- p. 351 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-13 -->
-<!-- pied-page: 343 -->
 
 ###### 3 LES LIMITES ACTUELLES DU CROWDFUNDING
 
@@ -8712,7 +8422,6 @@ Ces contraintes font l’objet de critiques. L’exemple des Etats-Unis est souv
 
 <!-- p. 352 -->
 <!-- entete-page: Mission Culture – Acte II Fiche B-12 -->
-<!-- pied-page: 344 -->
 
 Les difficultés sont moindres pour les autres plateformes. Toutefois, le statut fiscal des contributions récoltées reste incertain. Les sommes versées sans contrepartie pourraient être considérées comme des donations et être soumises, à ce titre, à une obligation de déclaration et à une taxation. Des versements répétés et importants pourraient être sanctionnés. En outre, lorsque des récompenses sont prévues en échange de la contribution, par exemple lorsqu’un artiste distribue des CD en contrepartie d’un soutien financier pour produire un nouvel album, l’échange pourrait être requalifié en vente de biens ou prestation de services et impliquer des obligations de déclaration et l’acquittement de la TVA. Au Royaume-Uni, par exemple, il semble que le bénéficiaire doive s’enregistrer et déclarer la TVA sur ses “ventes” si la récolte dépasse 77 000 £. Une clarification du statut fiscal des contributions s’imposerait.
 
@@ -8738,7 +8447,6 @@ A l’image du programme de restauration lancé par le Centre des monuments nati
 
 <!-- p. 353 -->
 <!-- entete-page: Mission Culture – Acte II Partie C -->
-<!-- pied-page: 345 -->
 
 #### C. PROTECTION ET ADAPTATION DES DROITS
 
@@ -8746,7 +8454,6 @@ A l’image du programme de restauration lancé par le Centre des monuments nati
 
 <!-- p. 355 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-1 -->
-<!-- pied-page: 347 -->
 
 ###### C-1. LA LÉGALISATION DU PARTAGE NON MARCHAND
 
@@ -8770,7 +8477,6 @@ Les possibilités d’échange et d’accès aux œuvres protégées offertes pa
 
 <!-- p. 356 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-1 -->
-<!-- pied-page: 348 -->
 
 Certains représentants des industries culturelles voient dans le « piratage » le principal responsable de la crise qu’ils traversent : les pratiques illicites sont accusées d’évincer la consommation licite, qu’il s’agisse des ventes de supports physiques ou du recours à l’offre légale. Plusieurs études ont mis en évidence la réalité de cet impact2.
 
@@ -8790,7 +8496,6 @@ Ces thèses opposées pèchent toutes deux par leur caractère caricatural. S’
 
 <!-- p. 357 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-1 -->
-<!-- pied-page: 349 -->
 
 ###### Extrait des considérants de la directive 2001/29
 
@@ -8810,7 +8515,6 @@ Pour autant, si les atteintes au droit d’auteur doivent être combattues, le c
 
 <!-- p. 358 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-1 -->
-<!-- pied-page: 350 -->
 
 ###### Extraits de l’étude de Karine Roudault sur la perception du téléchargement illégal
 
@@ -8840,7 +8544,6 @@ La légalisation ne concernerait que les échanges non marchands entre individus
 
 <!-- p. 359 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-1 -->
-<!-- pied-page: 351 -->
 
 Le cadre juridique international et communautaire en vigueur offre peu de marges de manœuvre au législateur national pour reconnaître et autoriser les échanges non marchands. Plusieurs approches juridiques ont été proposées par la doctrine : licence légale, gestion collective obligatoire, licence collective étendue… Deux d’entre elles ont fait l’objet d’une attention particulière : l’épuisement des droits et l’instauration d’une nouvelle exception.
 
@@ -8864,7 +8567,6 @@ Cependant, cette proposition se heurte à la directive 2001/29/CE du 22 mai 2001
 
 <!-- p. 360 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-1 -->
-<!-- pied-page: 352 -->
 
 Certes, une décision récente de la Cour de justice de l’Union européenne (cf. encadré ci-dessous) s’est appuyée sur le principe de l’épuisement des droits pour reconnaître la licéité de la revente d’occasion de licences. Mais, d’une part, cette décision porte sur le droit des logiciels, qui relève d’une directive distincte dans laquelle le principe de l’épuisement des droits n’est pas encadré de la même façon que dans la directive 2001/299 ; l’éventuelle extension de cette solution aux œuvres protégées par les droits d’auteur et droits voisins divise la doctrine. D’autre part, la décision vise uniquement l’épuisement du droit de distribution (distinct du droit de reproduction, dont la CJUE précise qu’il ne s’épuise pas) et encadre strictement la revente en précisant que l’acquéreur initial du logiciel doit rendre inutilisable la copie téléchargée sur son propre ordinateur au moment de la revente.
 
@@ -8896,7 +8598,6 @@ L’exception de copie privée, prévue en droit communautaire11 et en droit fra
 
 <!-- p. 361 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-1 -->
-<!-- pied-page: 353 -->
 
 La légalisation des échanges non marchands supposerait donc l’instauration d’une nouvelle exception. Or, la directive 2001/29 encadre de manière très étroite la capacité des Etats membres à prévoir des exceptions ou limitations aux droits d’auteur : dans la liste des exceptions dont peuvent faire l’objet le droit de reproduction ou le droit de communication et de mise à disposition du public, énoncée à l’article 5 de cette directive (§2 et 3), aucune exception, transposée en droit français ou non, ne paraît de nature à fonder la reconnaissance du partage non marchand.
 
@@ -8938,7 +8639,6 @@ gestion collective d’auteurs, artistes, producteurs et éditeurs. La contribut
 
 <!-- p. 362 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-1 -->
-<!-- pied-page: 354 -->
 
 -différence dans le mode de répartition : la rémunération compensatoire serait répartie sur une base
 
@@ -8960,7 +8660,6 @@ Le prélèvement instauré en contrepartie de la légalisation des échanges, qu
 
 <!-- p. 363 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-1 -->
-<!-- pied-page: 355 -->
 
 ###### 3 LA LÉGALISATION DES ÉCHANGES NON MARCHANDS SOULÈVE PLUSIEURS DIFFICULTÉS
 
@@ -8984,7 +8683,6 @@ Le nombre de contenus accessibles gratuitement et légalement ne cesse de progre
 
 <!-- p. 364 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-1 -->
-<!-- pied-page: 356 -->
 
 ###### 3.2 DES PROBLÈMES ÉCONOMIQUES
 
@@ -9004,7 +8702,6 @@ Enfin, la répartition des sommes collectées devrait reposer sur de nombreuses 
 
 <!-- p. 365 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-1 -->
-<!-- pied-page: 357 -->
 
 ###### 4 UNE RÉFLEXION À APPROFONDIR
 
@@ -9022,7 +8719,6 @@ Cette réflexion devrait notamment viser à préciser la notion de partage non m
 
 <!-- p. 367 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-2 -->
-<!-- pied-page: 359 -->
 
 ###### C-2. LE BILAN DE LA RÉPONSE GRADUÉE
 
@@ -9046,7 +8742,6 @@ La détection des manquements incombe aux ayants droit dont les œuvres ont ét�
 
 <!-- p. 368 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-2 -->
-<!-- pied-page: 360 -->
 
 Les saisines adressées à la commission de protection des droits (CPD) sont reçues et traitées par des agents publics, spécialement habilités à cet effet par le président de la Haute Autorité. Seule la CPD a le pouvoir d’identifier (via une requête adressée au FAI) l’abonné à partir de l’adresse IP indiquée dans la saisine.
 
@@ -9068,7 +8763,6 @@ A tous les stades de la procédure, la CPD dispose d’un pouvoir d’appréciat
 
 <!-- p. 369 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-2 -->
-<!-- pied-page: 361 -->
 
 ###### 1.3 UN DISPOSITIF QUI MONTE PROGRESSIVEMENT EN PUISSANCE
 
@@ -9112,7 +8806,6 @@ Dans la plupart des cas, la mise en œuvre de ces mesures incombe aux fournisseu
 
 <!-- p. 370 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-2 -->
-<!-- pied-page: 362 -->
 
 ###### Dispositifs de lutte contre le piratage mis en place dans d’autres pays
 
@@ -9132,7 +8825,6 @@ A l’inverse, plusieurs pays (Allemagne, Suède, Danemark) ont marqué leur hos
 
 <!-- p. 371 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-2 -->
-<!-- pied-page: 363 -->
 
 ###### 2 DES CRITIQUES PARTIELLEMENT FONDÉES
 
@@ -9160,7 +8852,6 @@ Par ailleurs, les « pirates » visés par la réponse graduée sont parfois de 
 
 <!-- p. 372 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-2 -->
-<!-- pied-page: 364 -->
 
 Si la « négligence caractérisée » est effectivement une notion complexe et originale dans le paysage pénal, ces arguments n’emportent pas pleinement la conviction.
 
@@ -9184,7 +8875,6 @@ Le coût direct de la réponse graduée s’est élevé, en 2012, à environ 6 M
 
 <!-- p. 373 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-2 -->
-<!-- pied-page: 365 -->
 
 A ce coût direct pourrait venir s’ajouter le coût indirect lié à l’indemnisation des FAI, qui doivent identifier les abonnés sur la base des adresses IP que leur communique la CPD et envoyer les recommandations pour le compte de l’Hadopi. Ni le législateur ni le pouvoir réglementaire n’ont prévu d’indemnisation des FAI à la charge de l’Etat ou de l’Hadopi. Cependant, dans sa décision du 28 décembre 2000, le Conseil constitutionnel a jugé que si le législateur peut imposer des obligations aux FAI liées à la sauvegarde de l’ordre public, les dépenses en résultant ne peuvent incomber directement aux opérateurs12. Le Conseil d’Etat, saisi par Free, pourrait apporter prochainement la réponse à cette question. Fin 2011, les factures présentées par les trois principaux FAI représentaient un montant total de 2,5 M€13.
 
@@ -9208,7 +8898,6 @@ En revanche, la critique relative au coût du dispositif retrouve de sa pertinen
 
 <!-- p. 374 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-2 -->
-<!-- pied-page: 366 -->
 
 ###### 3 UNE EFFICACITÉ MITIGÉE
 
@@ -9242,7 +8931,6 @@ Le bilan des premiers mois de fonctionnement de la réponse graduée18 montre qu
 
 <!-- p. 375 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-2 -->
-<!-- pied-page: 367 -->
 
 De même, selon l’étude précitée du groupement Marsouin, les internautes ont une perception élevée du risque d’être détecté en cas de téléchargement illégal. Ils évaluent à 36 % la proportion de personnes téléchargeant illégalement ayant reçu une recommandation par l’Hadopi, alors que seuls 2,7% d’entre eux ont effectivement reçu une telle recommandation. Cependant, les internautes qui connaissent bien le dispositif témoignent d’une perception plus faible du risque d’être détecté, ce qui montre là encore qu’une connaissance imparfaite de l’Hadopi n’est pas nécessairement nuisible à son efficacité.
 
@@ -9268,7 +8956,6 @@ L’ampleur de ce recul diverge selon les sources et les méthodes d’estimatio
 
 <!-- p. 376 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-2 -->
-<!-- pied-page: 368 -->
 
 Il convient toutefois de souligner que le recul du téléchargement de pair à pair avait commencé avant l’entrée en vigueur de la réponse graduée et qu’il ne semble pas propre à la France : il a également été constaté dans des pays où il n’existe aucun dispositif similaire à la réponse graduée et aux lois Hadopi25.
 
@@ -9290,7 +8977,6 @@ S’il semble que les téléchargements illicites de pair à pair aient reculé,
 
 <!-- p. 377 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-2 -->
-<!-- pied-page: 369 -->
 
 ###### 3.2.1 DES USAGES LICITES EN AUGMENTATION
 
@@ -9320,7 +9006,6 @@ Ainsi, une étude américaine de janvier 2012 sur « l’effet de la réponse gr
 
 <!-- p. 378 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-2 -->
-<!-- pied-page: 370 -->
 
 Figure 35 : Ventes d’albums sur iTunes en France et dans les autres pays de l’échantillon
 
@@ -9338,7 +9023,6 @@ En effet, même si les lois Hadopi ne font référence à aucune technologie par
 
 <!-- p. 379 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-2 -->
-<!-- pied-page: 371 -->
 
 Une étude récente du groupement Marsouin/Telecom Bretagne31 révèle l’importance et la croissance des modes de consommation ou d’échange échappant au contrôle de l’Hadopi :
 
@@ -9362,7 +9046,6 @@ Ces statistiques tendraient à prouver que le recul du téléchargement de pair 
 
 <!-- p. 381 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-3 -->
-<!-- pied-page: 373 -->
 
 ###### C-3. L’ALLÈGEMENT DE LA RÉPONSE GRADUÉE
 
@@ -9394,7 +9077,6 @@ Toutefois, les inconvénients d’un tel scenario paraissent plus importants que
 
 <!-- p. 382 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-3 -->
-<!-- pied-page: 374 -->
 
 Pour les internautes, il se traduirait par une suppression des avertissements préalables et un risque de sanction dès la première infraction. Cette sanction serait potentiellement très lourde (trois ans de prison, 300 000 € d’amende), bien que dépendante, en pratique, de l’appréciation du juge pénal au cas par cas. Elle serait prononcée au terme d’une procédure relativement traumatisante (convocation au commissariat, perquisition, saisie des disques durs, audience correctionnelle) et inscrite au casier judiciaire (bulletin n°2) de l’internaute.
 
@@ -9414,7 +9096,6 @@ La loi « HADOPI 1 » prévoyait que le titulaire d’un abonnement Internet aya
 
 <!-- p. 383 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-3 -->
-<!-- pied-page: 375 -->
 
 La contravention de « négligence caractérisée » a été créée pour tenir compte de cette décision. Il s’agit d’une « infraction de commission par omission »2 : elle réprime le manquement à l’obligation de sécuriser l’accès intranet3, lorsque ce manquement a entraîné l’utilisation de cet accès à des fins de contrefaçon (téléchargement ou mise à disposition, sans autorisation, d’œuvres protégées). Les deux composantes, l’omission et sa conséquence, sont des éléments constitutifs de l’infraction.
 
@@ -9438,7 +9119,6 @@ En revanche, l’obligation de sécuriser la ligne devrait être considérée co
 
 <!-- p. 384 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-3 -->
-<!-- pied-page: 376 -->
 
 ###### 1.3 CLARIFIER L’ARTICULATION RÉPONSE GRADUÉE / CONTREFAÇON
 
@@ -9464,7 +9144,6 @@ Toutefois, cette problématique dépasse la question du téléchargement illicit
 
 <!-- p. 385 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-3 -->
-<!-- pied-page: 377 -->
 
 Il paraît indispensable de repenser la définition de ce délit, en distinguant plus clairement les différentes catégories d’infractions, en fonction de leur nature et du préjudice qu’elles causent aux ayants droit : la simple copie non autorisée ne devrait sans doute pas relever de la même incrimination que la mise à disposition illicite. La finalité, non lucrative ou commerciale, de l’acte pourrait également être prise en compte, en dépit des difficultés d’interprétation qu’elle soulève. En revanche, les technologies utilisées ne devraient pas, en tant que telles, entraîner de différences de traitement, conformément à la jurisprudence du Conseil constitutionnel9. Cette réflexion, qui excède très largement le champ de la présente mission, pourrait être engagée dans le cadre du Conseil supérieure de la propriété littéraire et artistique (CSPLA).
 
@@ -9488,7 +9167,6 @@ Certains acteurs plaident pour une automatisation de la sanction, inspirée du m
 
 <!-- p. 386 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-3 -->
-<!-- pied-page: 378 -->
 
 Un tel dispositif serait probablement moins coûteux que l’HADOPI, même s’il ne faut pas négliger le coût lié au recouvrement des amendes. Il présenterait un caractère dissuasif certain. Il serait en outre adapté au caractère quotidien et massif des infractions en cause, qui justifie la comparaison avec les radars routiers.
 
@@ -9514,7 +9192,6 @@ Toutefois, un tel scenario supposerait d’autoriser les ayants droit, ou à dé
 
 <!-- p. 387 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-3 -->
-<!-- pied-page: 379 -->
 
 ###### 2.1.3 LA PHASE PÉDAGOGIQUE DOIT ÊTRE RENFORCÉE
 
@@ -9544,7 +9221,6 @@ En revanche, pour renforcer l’acceptabilité sociale de la réponse graduée, 
 
 <!-- p. 388 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-3 -->
-<!-- pied-page: 380 -->
 
 ###### 2.2.1 SUPPRIMER LA SUSPENSION DE L’ABONNEMENT INTERNET
 
@@ -9568,7 +9244,6 @@ Il est donc proposé de dépénaliser la sanction et de lui substituer une sanct
 
 <!-- p. 389 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-3 -->
-<!-- pied-page: 381 -->
 
 Dépénaliser la négligence caractérisée permettrait d’adoucir la procédure de sanction mise en œuvre au terme de la phase pédagogique. Cela éviterait le recours au tribunal de police (selon la procédure contradictoire ordinaire ou selon la procédure simplifiée de l’ordonnance pénale), ainsi que la convocation préalable de la personne poursuivie au commissariat18. Cela empêcherait les ayants droit de se constituer partie civile afin de réclamer à la personne poursuivie des dommages-intérêts, en plus de l’amende19. Cela permettrait aussi que la sanction prononcée ne soit pas inscrite au casier judiciaire de la personne sanctionnée.
 
@@ -9592,7 +9267,6 @@ Le bilan de l’action de l’Hadopi en matière de soutien au développement de
 
 <!-- p. 390 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-3 -->
-<!-- pied-page: 382 -->
 
 Dans ces conditions, il ne semblerait pas souhaitable de maintenir une autorité administrative indépendante dont l’activité se limiterait à la mise en œuvre de la réponse graduée. En effet, l’existence d’une autorité dédiée à la lutte contre le téléchargement illicite sur les réseaux de pair à pair ne paraît pas justifiée au regard des enjeux. La lutte contre le téléchargement non autorisé d’œuvres protégées n’est qu’un aspect d’une politique plus générale de protection des droits et de régulation des contenus sur Internet. En outre, le maintien d’une autorité dédiée ne serait pas conforme à l’impératif d’économie des deniers publics.
 
@@ -9610,7 +9284,6 @@ La réponse graduée, dont l’objectif est de sensibiliser les internautes au c
 
 <!-- p. 391 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-3 -->
-<!-- pied-page: 383 -->
 
 efficacité de la pédagogie qui fonde le mécanisme de la réponse gradée devrait se traduire par une diminution du nombre d’infractions détectées et donc une baisse du nombre d’avertissements envoyés.
 
@@ -9636,7 +9309,6 @@ D’autre part, l’effort de pédagogie doit concerner les pratiques culturelle
 
 <!-- p. 392 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-3 -->
-<!-- pied-page: 384 -->
 
 A l’égard des autres publics, les avertissements envoyés dans le cadre de la réponse graduée doivent permettre de sensibiliser les internautes et de les informer sur les usages autorisés ou non par le droit de la propriété intellectuelle. Ces avertissements pourraient comporter un lien vers un guide explicatif, qui rappellerait les principes du droit d’auteur et fournirait des conseils pour distinguer les pratiques illicites des usages autorisés.
 
@@ -9656,7 +9328,6 @@ A l’égard des autres publics, les avertissements envoyés dans le cadre de la
 
 <!-- p. 393 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-4 -->
-<!-- pied-page: 385 -->
 
 ###### C-4. LA LUTTE CONTRE LA CONTREFAÇON
 
@@ -9686,7 +9357,6 @@ La contrefaçon en ligne à finalité lucrative repose ainsi sur un « écosyst�
 
 <!-- p. 394 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-4 -->
-<!-- pied-page: 386 -->
 
 Videozer) et de sites de référencement5 (ex : Allostreaming, Dpstream, Streamiz). Les premiers et les deuxièmes hébergent et distribuent les contenus en s’abstenant généralement de les organiser ou de les promouvoir, les troisièmes fournissent des liens vers ces contenus et les organisent (voire les éditorialisent) sans les héberger. Ces trois catégories sont généralement assez étanches, même si certains acteurs se positionnent sur plusieurs segments (c’était notamment le cas de la « galaxie Mega »).
 
@@ -9706,7 +9376,6 @@ Enfin, les données fournies par Interpol mettent en évidence les liens entre c
 
 <!-- p. 395 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-4 -->
-<!-- pied-page: 387 -->
 
 ###### 2 LA RESPONSABILITÉ PREMIÈRE DOIT RESTER CELLE DES AUTEURS ET DES ÉDITEURS DE
 
@@ -9734,7 +9403,6 @@ La loi pour la confiance dans l’économie numérique (LCEN) oblige l’ayant d
 
 <!-- p. 396 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-4 -->
-<!-- pied-page: 388 -->
 
 ###### 2.1 L’ARSENAL RÉPRESSIF EXISTANT
 
@@ -9768,7 +9436,6 @@ En Suède, les administrateurs de The Pirate Bay, l’un des plus gros sites de 
 
 <!-- p. 397 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-4 -->
-<!-- pied-page: 389 -->
 
 Lorsqu’un site illicite est ainsi fermé, ses utilisateurs peuvent toujours se reporter vers d’autres sites offrant des services similaires. Toutefois, plusieurs études montrent que l’action pénale menée contre un site contrefaisant produit des effets indirects qui vont parfois bien au-delà du site directement concerné.
 
@@ -9796,7 +9463,6 @@ Il est fréquemment impossible d’identifier la personne responsable de la mise
 
 <!-- p. 398 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-4 -->
-<!-- pied-page: 390 -->
 
 WHOIS, est souvent difficile. Selon un rapport de l’ICANN18 (janvier 2010), seules 23% des entrées de cette base sont totalement fiables ; dans plus d’un cas sur deux, elle ne permet pas de contacter le propriétaire du nom de domaine.
 
@@ -9826,7 +9492,6 @@ Les internautes, y compris ceux qui téléchargent illégalement, reconnaissent 
 
 <!-- p. 399 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-4 -->
-<!-- pied-page: 391 -->
 
 ###### 3.1 LE DROIT EN VIGUEUR PERMET DÉJÀ DE SOLLICITER LE CONCOURS DES INTERMÉDIAIRES
 
@@ -9856,7 +9521,6 @@ prescrire à l’hébergeur ou à défaut au FAI « toutes mesures propres à pr
 
 <!-- p. 400 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-4 -->
-<!-- pied-page: 392 -->
 
 -plus généralement, « l’action en cessation » de l’article L.336-2 du CPI, introduite par la loi « Hadopi 1 » du
 
@@ -9882,7 +9546,6 @@ La puissance publique devrait promouvoir, tout en l’encadrant, une autorégula
 
 <!-- p. 401 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-4 -->
-<!-- pied-page: 393 -->
 
 - à l’inverse, il convient d’empêcher le développement d’une autorégulation purement privée, organisée sur la base d’une coopération entre ayants droit et intermédiaires, qui pourrait provoquer des dérives de nature à mettre en danger les libertés publiques.
 
@@ -9898,7 +9561,6 @@ Ces chartes pourraient être élaborés sous l’égide du Comité national anti
 
 <!-- p. 402 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-4 -->
-<!-- pied-page: 394 -->
 
 ###### Le CNAC (Comité national anti contrefaçon)
 
@@ -9924,7 +9586,6 @@ La notion de « site illicite » n’est pas opérante : contenus licites et ill
 
 <!-- p. 403 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-4 -->
-<!-- pied-page: 395 -->
 
 C’est la raison pour laquelle il paraît préférable, comme le souligne le rapport précité de Mme Imbert-Quaretta, de « s’attaquer au comportement des sites plutôt que de chercher à définir les conditions pour qu’un site soit considéré comme illégal ». L’implication des intermédiaires doit s’appuyer sur une procédure plus souple, ne visant pas à qualifier le site en tant que tel mais simplement à constater les manquements répétés dont il s’est rendu coupable en matière de respect des droits de propriété intellectuelle.
 
@@ -9944,7 +9605,6 @@ L’autorité publique pourrait donc jouer un rôle de médiateur ou de tiers de
 
 <!-- p. 404 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-4 -->
-<!-- pied-page: 396 -->
 
 Seraient inscrits sur cet index les sites ou hébergeurs de contenus et de liens ayant, à plusieurs reprises, refusé sans raison légitime de donner suite aux notifications des ayants droit30. Les ayants droit seraient donc invités à signaler à CyberDouane les sites non coopératifs et à fournir les preuves de l’absence de réponse aux notifications adressées. L’inscription sur l’index serait décidée au terme d’une procédure contradictoire permettant au site de faire valoir ses droits et de démontrer sa bonne foi. La mise en place volontaire d’outils de détection automatique (cf. fiche C-5) serait un gage de bonne foi dont il serait tenu compte.
 
@@ -9970,7 +9630,6 @@ Il convient, au préalable, de s’assurer de l’existence de solutions techniq
 
 <!-- p. 405 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-4 -->
-<!-- pied-page: 397 -->
 
 ###### 3.2.4 INSCRIRE CETTE APPROCHE DANS UNE RÉFLEXION PLUS GLOBALE SUR LE RÔLE DES INTERMÉDIAIRES DE L’INTERNET, À L’ÉCHELLE EUROPÉENNE
 
@@ -9998,7 +9657,6 @@ La France pourrait ainsi se rapprocher des Etats membres partageant ses préoccu
 
 <!-- p. 407 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-5 -->
-<!-- pied-page: 399 -->
 
 ###### C-5. LA RESPONSABILITÉ DES HÉBERGEURS
 
@@ -10024,7 +9682,6 @@ La responsabilité civile ou pénale des hébergeurs ne peut être engagée « s
 
 <!-- p. 408 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-5 -->
-<!-- pied-page: 400 -->
 
 -la connaissance effective du caractère illicite du contenu : la notification peut émaner d’un juge mais également de la victime de l’illicéité en cause. Celle-ci doit d’abord s’adresser à l’auteur ou l’éditeur et ne peut se tourner vers l’hébergeur que si elle démontre qu’elle n’a pu le contacter ou que sa demande de retrait est restée sans effet. Lorsque la notification respecte certaines formes, l’hébergeur est présumé avoir connaissance des faits litigieux2. Les notifications abusives exposent les prétendues victimes à des sanctions pénales3. Lorsqu’il reçoit une notification de la victime, l’hébergeur doit procéder à la vérification de la licéité du contenu en cause. Afin de ne pas ériger le fournisseur d'hébergement en juge de la licéité des contenus, le Conseil constitutionnel a précisé que sa responsabilité n’était engagée que pour des contenus présentant manifestement un caractère illicite ou dont le retrait avait été ordonné par le juge4 ;
 
@@ -10050,7 +9707,6 @@ La jurisprudence a consacré « une acception large de la notion d’hébergeur 
 
 <!-- p. 409 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-5 -->
-<!-- pied-page: 401 -->
 
 ###### Du take down au stay down ?
 
@@ -10074,7 +9730,6 @@ En effet, relèvent aujourd’hui du statut de l’hébergeur des opérateurs au
 
 <!-- p. 410 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-5 -->
-<!-- pied-page: 402 -->
 
 Modifier le statut de l’hébergeur pour responsabiliser davantage les plateformes 2.0 entraînerait, pour les hébergeurs d’infrastructures techniques, des obligations inadaptées à la réalité de leur métier7.
 
@@ -10100,7 +9755,6 @@ Ainsi, les services MediaFire et Rapidshare ont fermé les comptes de clients qu
 
 <!-- p. 411 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-5 -->
-<!-- pied-page: 403 -->
 
 ###### 2.2 LA DÉTECTION AUTOMATIQUE DES CONTENUS ILLICITES
 
@@ -10130,7 +9784,6 @@ Ces initiatives reposent sur une coopération volontaire entre hébergeurs et ay
 
 <!-- p. 412 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-5 -->
-<!-- pied-page: 404 -->
 
 Ces outils présentent un autre intérêt : sur certaines plateformes, l’ayant droit, informé de la présence d’un contenu sur lequel il détient un droit exclusif, peut choisir entre le retrait de ce contenu et sa « monétisation » (c’est-à-dire le partage des recettes publicitaires générées par ce contenu). Cela permet ainsi de « liciter » a posteriori des contenus mis en ligne sans l’autorisation de l’ayant droit, au bénéfice des utilisateurs comme des titulaires de droits. Les producteurs phonographiques utilisent largement cette possibilité : les titres musicaux mis en ligne par les internautes (quelle que soient les vidéos avec lesquelles ils sont synchronisés) sont reconnus dès lors qu’ils correspondent à un contenu « officiel » mis en ligne par le producteur et donnent lieu, si le producteur en a décidé ainsi, à un partage de recettes publicitaires.
 
@@ -10154,7 +9807,6 @@ Pour surmonter ces inconvénients, il est souhaitable que la puissance publique 
 
 <!-- p. 413 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-5 -->
-<!-- pied-page: 405 -->
 
 ###### 3 LA PUISSANCE PUBLIQUE POURRAIT SOUTENIR UNE INITIATIVE MUTUALISÉE VISANT À
 
@@ -10178,7 +9830,6 @@ S’agissant du livre, ces préconisations rejoignent les initiatives récemment
 
 <!-- p. 414 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-5 -->
-<!-- pied-page: 406 -->
 
 ###### Propositions :
 
@@ -10188,7 +9839,6 @@ S’agissant du livre, ces préconisations rejoignent les initiatives récemment
 
 <!-- p. 415 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-6 -->
-<!-- pied-page: 407 -->
 
 ###### C-6. LE RÉFÉRENCEMENT
 
@@ -10218,7 +9868,6 @@ Compte tenu du positionnement fort des sites éditoriaux (ex : Allociné), l’�
 
 <!-- p. 416 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-6 -->
-<!-- pied-page: 408 -->
 
 ###### 1 LE DROIT EN VIGUEUR : UNE RESPONSABILITÉ LIMITÉE
 
@@ -10246,7 +9895,6 @@ A l’étranger, des réflexions sont en cours pour inciter voire obliger les mo
 
 <!-- p. 417 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-6 -->
-<!-- pied-page: 409 -->
 
 ###### L’arrêt Google Suggest de la Cour de Cassation (12 juillet 2012)
 
@@ -10276,7 +9924,6 @@ Cette procédure se veut transparente : Google publie un « Transparency Report 
 
 <!-- p. 418 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-6 -->
-<!-- pied-page: 410 -->
 
 ###### Le Transparency Report de Google
 
@@ -10304,7 +9951,6 @@ La combinaison de ces trois types de mesures (retrait prompt des liens renvoyant
 
 <!-- p. 419 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-6 -->
-<!-- pied-page: 411 -->
 
 Les ayants droit français gagneraient à davantage utiliser ces possibilités. Si la procédure de déréférencement est massivement mise en œuvre par l’industrie du disque britannique (BPI, 10,3 millions d’URL retirées depuis juillet 2011) ou américaine (RIAA, 11,9 millions d’URL), elle l’est assez peu par les ayants droit français ou leurs représentants. La SCPP a demandé, depuis juillet 2012, le déréférencement de près de 2 000 URL. Les autres ayants droit français (sociétés de gestion collective, organisations professionnelles ou entreprises), ne semblent pas utiliser cette possibilité ; en revanche, certains ayants droit du secteur audiovisuel ont fait appel aux services de la société LeakID (qui a adressé au total plus de 534 000 demandes de déréférencement)10.
 
@@ -10328,7 +9974,6 @@ Si cette démarche d’autorégulation se heurtait à un refus de coopérer de t
 
 <!-- p. 421 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-7 -->
-<!-- pied-page: 413 -->
 
 ###### C-7. LES INTERMÉDIAIRES ÉCONOMIQUES ET FINANCIERS :
 
@@ -10358,7 +10003,6 @@ En outre, l’organisme d’autorégulation de la publicité sur Internet, l’I
 
 <!-- p. 422 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-7 -->
-<!-- pied-page: 414 -->
 
 ###### 1 LE RÔLE DES INTERMÉDIAIRES DE PAIEMENT
 
@@ -10384,7 +10028,6 @@ Source : https://www.paypal.com/sn/webapps/helpcenter/article/?solutionId=39557&
 
 <!-- p. 423 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-7 -->
-<!-- pied-page: 415 -->
 
 En juillet 2012, Paypal a ainsi fermé les comptes de nombreux sites de partage de fichiers tels que MediaFire, Putlocker and DepositFiles5. En décembre 2012, le service de paiement en ligne a suspendu pour 180 jours le compte de l'hébergeur suédois PRQ, créé par deux fondateurs du site The Pirate Bay, et qui héberge de nombreux sites de liens BitTorrent6. Ces mesures ont suscité des inquiétudes chez ceux qui considèrent que les vérifications opérées par Paypal à l’égard des utilisateurs de ses services sont excessivement intrusives. Le dispositif proposé par la mission, qui confie à l’autorité publique le soin de signaler aux intermédiaires, après une procédure contradictoire, les sites coupables de manquements répétés, paraît de nature à éviter ce type de dérives.
 
@@ -10414,7 +10057,6 @@ Le marché de la publicité en ligne repose aujourd’hui principalement sur deu
 
 <!-- p. 424 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-7 -->
-<!-- pied-page: 416 -->
 
 Dans ce système, l’annonceur achète une performance globale mesurée un travers un indice de pression. Il ne connaît pas nécessairement la totalité des sites sur lesquels ses publicités seront diffusées. La loi Sapin impose une transmission directe des factures des supports aux annonceurs, l’agence média agissant pour leur compte en tant que mandataire payeur. L’annonceur n’est donc informé qu’ex post de la liste des sites sur lesquels ses messages ont été placés. Cette obligation d’information n’est d’ailleurs, d’après l’Union des annonceurs (UDA), pas toujours bien respectée8. En outre, si l’annonceur peut, dans le contrat de mandat qui l’unit à l’agence ou dans les ordres (briefs) qu’il lui adresse, demander à ne pas apparaître sur certains types de sites, encore faut-il, d’une part, qu’il soit en mesure de définir précisément la liste des sites sur lesquels il ne veut pas apparaître et, d’autre part, que cette consigne soit respectée par tous les intermédiaires de la chaîne9.
 
@@ -10438,7 +10080,6 @@ Les annonceurs et les agences média pourraient, dans leurs relations avec les r
 
 <!-- p. 425 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-7 -->
-<!-- pied-page: 417 -->
 
 « communication publicitaire digitale » de l’ARPP (décembre 2010) pourrait inviter les annonceurs à veiller, dans leurs relations avec les régies, à ce que leurs messages publicitaires ne soient pas diffusés sur des sites contrefaisants.
 
@@ -10462,7 +10103,6 @@ publicitaires avant leur diffusion, mais également en aval, soit en s’autosai
 
 <!-- p. 427 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-8 -->
-<!-- pied-page: 419 -->
 
 ###### C-8. LE BLOCAGE DES SITES
 
@@ -10488,7 +10128,6 @@ En droit français, l'autorité judiciaire peut prescrire au FAI, en référé o
 
 <!-- p. 428 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-8 -->
-<!-- pied-page: 420 -->
 
 En dehors de la lutte contre la contrefaçon, des mesures de blocage sont également prévues par les textes relatifs à la régulation des jeux en ligne (loi du 12 mai 2010) et à la lutte contre la pédopornographie (loi du 14 mars 2011 dite LOPPSI 2). Elles relèvent, dans le premier cas, du juge judiciaire (saisi par le président de l’ARJEL) et, dans le second, de l’autorité administrative (office centrale de lutte contre la criminalité liée aux technologies de l’information et de la communication)4.
 
@@ -10514,7 +10153,6 @@ Etats-Unis : Plusieurs propositions de loi de lutte contre la contrefaçon sur I
 
 <!-- p. 429 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-8 -->
-<!-- pied-page: 421 -->
 
 ###### 1.2 LES LIMITES ET LES DANGERS DU BLOCAGE
 
@@ -10542,7 +10180,6 @@ Dans le même sens, le rapport de la mission d’information sur la neutralité 
 
 <!-- p. 430 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-8 -->
-<!-- pied-page: 422 -->
 
 Dans le prolongement de ce rapport, la proposition de loi déposée en septembre 2012 par Mme Laure de la Raudière propose, dans son chapitre 2, de fusionner les cinq bases légales différentes permettant aujourd’hui d’imposer aux FAI de bloquer l’accès à des contenus en ligne. La députée propose une procédure unique qui présente trois caractéristiques : elle fait intervenir le juge dans tous les cas ; elle respecte le principe de subsidiarité, en imposant de demander d’abord la suppression des contenus à l’hébergeur ; elle confie au juge le soin de vérifier la proportionnalité de la mesure aux atteintes occasionnées par le service en ligne.
 
@@ -10566,7 +10203,6 @@ Les Etats-Unis s’efforcent de mobiliser d’autres Etats. Plusieurs Etats memb
 
 <!-- p. 431 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-8 -->
-<!-- pied-page: 423 -->
 
 Les experts soulignent les risques d’abus soulevés par ce type de mesures. Certaines saisies ont été décidées sur la seule foi de la déclaration solennelle (affidavit) d’un avocat. Il est arrivé que des sites dont le nom de domaine avait été saisi obtiennent, plusieurs mois après, la mainlevée de la mesure, sans explication ni indemnisation.
 
@@ -10596,7 +10232,6 @@ Si de telles mesures devaient être mises en œuvre en matière de protection de
 
 <!-- p. 433 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-9 -->
-<!-- pied-page: 425 -->
 
 ###### C-9. LA CRÉATION TRANSFORMATIVE
 
@@ -10630,7 +10265,6 @@ des éditeurs ou producteurs « professionnels » et bénéficiant, grâce au co
 
 <!-- p. 434 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-9 -->
-<!-- pied-page: 426 -->
 
 -dans une acception plus restreinte, qui est notamment celle retenue par l’Union européenne dans le cadre de
 
@@ -10658,7 +10292,6 @@ Ainsi, outre le succès du long-métrage « Le Grand détournement » de Michel 
 
 <!-- p. 435 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-9 -->
-<!-- pied-page: 427 -->
 
 Les créateurs de ces œuvres transformatives se heurtent souvent à la rigueur du cadre juridique qui limite les possibilités de transformation et de réutilisation d’œuvres protégées. Ainsi, le long-métrage de Gyorgy Palfi, Final Cut : Ladies and Gentlemen, entièrement composé d'extraits de films du monde entier et présenté l’an dernier dans la sélection Cannes Classics, n’a pu à ce jour être distribué. De la même façon, le violoniste Laurent Korcia a renoncé à tourner un spectacle créé à partir de son album Cinéma qu'il souhaitait accompagner d'extraits de films. Le premier album de remix du groupe 2 Many DJ’s fut rapidement retiré des bacs pour des raisons de protection du copyright. EMI a engagé un recours contentieux contre The Grey Album de Danger Mouse (mélange du White album des Beatles et du Black Album du rappeur Jay Z). En raison de la difficulté à obtenir les autorisations nécessaires à une exploitation commerciale, certains créateurs renoncent ainsi à leurs projets artistiques.
 
@@ -10680,7 +10313,6 @@ Ainsi, l’auteur de l’œuvre composite incorporant une œuvre sous droits doi
 
 <!-- p. 436 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-9 -->
-<!-- pied-page: 428 -->
 
 Le recueil des autorisations nécessaires à la création d’une œuvre composite constitue donc un préalable particulièrement complexe, d’autant plus que l’absence de bases de métadonnées ouvertes (cf. fiche C-14) rend parfois difficile l’identification des titulaires de droits. Lorsque l’œuvre originelle appartient au domaine public (cas relativement rare en pratique s’agissant du patrimoine sonore et audiovisuel) ou a été publiée sous licence libre, la création d’une œuvre composite est en revanche facilitée.
 
@@ -10716,7 +10348,6 @@ La synthèse des contributions reçues à la consultation publique de l’HADOPI
 
 <!-- p. 437 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-9 -->
-<!-- pied-page: 429 -->
 
 ###### 1.2.3 LA PORTÉE DES ACCORDS CONCLUS ENTRE LES SPRD ET LES PLATEFORMES
 
@@ -10738,7 +10369,6 @@ Afin de prendre la mesure des nouveaux usages permis par le numérique, et à la
 
 <!-- p. 438 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-9 -->
-<!-- pied-page: 430 -->
 
 Certaines des réponses à cette consultation soulignent que les UGC bénéficient d’ores et déjà d’un cadre juridique adapté pour stimuler la créativité en Europe, à travers les exceptions pour parodie et pour citation, et estiment que la création d’une nouvelle exception ne serait pas conforme au test en trois étapes de la Convention de Berne. Une telle exception, selon l’AFPIDA, « outre qu’elle s’analyserait comme une expropriation d’utilité privée, remettrait en cause la notion d’œuvre dérivée, qui fonctionne de la même façon dans tous les systèmes de droit d’auteur (…). Cette protection, source de droits et de rémunérations pour les deux auteurs, favorise la création ». La SACD souligne en outre que « le système actuel d’exceptions fonctionne bien et fournit les conditions nécessaires au développement des contenus créés par les utilisateurs, comme l’atteste le développement de sites dédiés aux contenus créés par les utilisateurs en Europe (Dailymotion) et la signature par ces sites de règles de bonne conduite et de respect du droit d’auteur (UGC principles) ».
 
@@ -10760,7 +10390,6 @@ Hors de l’Union européenne, d’autres initiatives récentes doivent être me
 
 <!-- p. 439 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-9 -->
-<!-- pied-page: 431 -->
 
 ###### L’exception canadienne pour « Contenu non commercial généré par l’utilisateur »
 
@@ -10798,7 +10427,6 @@ De même, la création de registres ouverts de métadonnées (cf. fiche C-14) fa
 
 <!-- p. 440 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-9 -->
-<!-- pied-page: 432 -->
 
 Enfin, il serait souhaitable que les sociétés de gestion collective envisagent une extension des accords conclus avec les plateformes communautaires telles que YouTube ou Dailymotion afin d’y inclure, dans des limites à définir, les contenus créés par les utilisateurs. Une telle démarche suppose toutefois que les ayants droit (auteurs, éditeurs, producteurs) confient auxdites sociétés une partie de leurs droits d’adaptation et d’arrangement, ce qui n’est aujourd’hui pas le cas. En outre, de tels accords seraient conclus sans préjudice du droit moral, qui est inaliénable.
 
@@ -10822,7 +10450,6 @@ A moyen terme, il conviendrait de réfléchir, à l’échelle européenne, dans
 
 <!-- p. 441 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-10 -->
-<!-- pied-page: 433 -->
 
 ###### C-10. L’EXCEPTION PÉDAGOGIQUE
 
@@ -10846,7 +10473,6 @@ Ces nouvelles pratiques pédagogiques, qui contribuent à faire connaître les a
 
 <!-- p. 442 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-10 -->
-<!-- pied-page: 434 -->
 
 ###### 1.2 UN ENJEU DE POLITIQUE NATIONALE
 
@@ -10874,7 +10500,6 @@ L’exception pédagogique est définie à l’article L. 122-5 3° e) du code d
 
 <!-- p. 443 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-10 -->
-<!-- pied-page: 435 -->
 
 ###### 2.1 L’EXCEPTION PEDAGOGIQUE LÉGALE
 
@@ -10906,7 +10531,6 @@ En outre, l’extrait doit être utilisé à des fins exclusives d’illustratio
 
 <!-- p. 444 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-10 -->
-<!-- pied-page: 436 -->
 
 La loi prend également soin de préciser que l’exception est paralysée lorsque l’extrait d’œuvre est utilisé à des fins ludiques ou récréatives. Or, la frontière entre activités pédagogiques et activités ludiques ou récréatives est de plus en plus difficile à tracer. En principe, les jeux sérieux (« serious games ») peuvent prétendre au bénéfice de l’exception, mais l’appréciation de leur finalité éducative ou didactique peut soulever des incertitudes.
 
@@ -10932,7 +10556,6 @@ Ils couvrent à la fois les publications écrites et les arts visuels (cf. encad
 
 <!-- p. 445 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-10 -->
-<!-- pied-page: 437 -->
 
 ###### L’accord sur l’utilisation des œuvres de l’écrit et des arts visuels12
 
@@ -10962,7 +10585,6 @@ En premier lieu, alors que l’exception ne vise que les extraits, ces accords p
 
 <!-- p. 446 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-10 -->
-<!-- pied-page: 438 -->
 
 Les accords autorisent, en second lieu, l’incorporation d’extraits d’œuvres et d’œuvres des arts visuels :
 
@@ -10994,7 +10616,6 @@ Le projet de loi d’orientation et de programmation pour la refondation de l’
 
 <!-- p. 447 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-10 -->
-<!-- pied-page: 439 -->
 
 ###### Projet de loi d’orientation et de programmation sur l’école : exception pédagogique et ORENE
 
@@ -11022,7 +10643,6 @@ En contrepartie, l’exception pédagogique pourrait être explicitement circons
 
 <!-- p. 448 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-10 -->
-<!-- pied-page: 440 -->
 
 Conformément à la proposition formulée dans la fiche A-14, les mesures techniques de protection ne devraient pas faire obstacle à l’exercice de l’exception pédagogique, y compris à l’égard des ressources mises à disposition sur Internet.
 
@@ -11054,7 +10674,6 @@ La rémunération versée aux ayants droit devrait faire l'objet d'une expertise
 
 <!-- p. 449 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-11 -->
-<!-- pied-page: 441 -->
 
 ###### C-11. L’EXCEPTION HANDICAP
 
@@ -11080,7 +10699,6 @@ Les actes de reproduction et de représentation effectués dans le cadre de l’
 
 <!-- p. 450 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-11 -->
-<!-- pied-page: 442 -->
 
 En pratique, les personnes morales et établissements habilités peuvent demander, dans un délai de dix ans suivant son dépôt légal5, le fichier numérique ayant servi à l’édition d’une œuvre imprimée ; ce fichier est alors déposé dans les deux mois auprès de la Bibliothèque Nationale de France (BnF)6, qui le met à la disposition des établissements habilités dans un standard ouvert. Si la BnF conserve ces fichiers numériques sans limitation de durée, les organismes transcripteurs sont tenus de les détruire dès lors qu’ils ont achevé leur travail de conception, de réalisation et de communication de supports au bénéfice des personnes handicapées.
 
@@ -11110,7 +10728,6 @@ La BnF a mis en place en juin 2010 la plateforme PLATON9, plateforme automatisé
 
 <!-- p. 451 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-11 -->
-<!-- pied-page: 443 -->
 
 Si le fonctionnement de la plateforme PLATON tient compte des problématiques de formatage et de complétude des fichiers transmis par les éditeurs, la versatilité des formats fournis par les éditeurs demeure problématique. La définition légale des « standards ouverts »10 recouvre en effet des formats tels que le .pdf (Adobe Acrobat) ou le format .doc (Microsoft Word) dont les modalités de transformation et d’adaptation sont techniquement et économiquement très différentes.
 
@@ -11130,7 +10747,6 @@ Grâce à ces efforts, le recours au format .pdf, peu adapté à une transcripti
 
 <!-- p. 452 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-11 -->
-<!-- pied-page: 444 -->
 
 Tableau 11 : Typologie des formats déposés pour les livres de 2010 à 2012
 
@@ -11156,7 +10772,6 @@ En dépit de la multiplicité des standards, dont certains sont peu appropriés 
 
 <!-- p. 453 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-11 -->
-<!-- pied-page: 445 -->
 
 Ainsi, le consortium DAISY (Digital Accessible Information System), constitué afin de favoriser la mise en commun et le partage des ressources des bibliothèques, a développé un standard pivot, permettant une standardisation de la production des fichiers. Le format XLM DAISY17 permet par exemple la transition entre fichiers textes et fichiers audio quel que soit le support de sortie, grâce à un ensemble de fichiers structurés. Le format DAISY tend progressivement à s’imposer : ainsi que le relève la BnF dans son rapport d’activité 2011, « alors que la production de fichiers audio et texte était pour moitié seulement réalisée en DAISY en 2010, elle est presque entièrement réalisée dans ce standard en 2011 ». En France, plusieurs organismes agréés ont développé des convertisseurs automatiques du XML vers le XML
 
@@ -11188,7 +10803,6 @@ La plateforme PLATON de la BnF dispose à cet égard d’un « onglet « Catalog
 
 <!-- p. 454 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-11 -->
-<!-- pied-page: 446 -->
 
 Une mutualisation entre les bases de la BnF et de la BDEA permettrait un meilleur recensement des œuvres ayant déjà fait l’objet d’une adaptation. L’amélioration du signalement des œuvres adaptées nécessiterait en outre une circulation plus large des métadonnées24 entre organismes habilités mais également à destination des particuliers, afin de les informer des adaptations réalisées. Cette ouverture des métadonnées de PLATON pourrait notamment être réalisée sur le site data.bnf.fr.
 
@@ -11204,7 +10818,6 @@ Enfin, au-delà de la mise en œuvre de l’exception handicap par les organisme
 
 <!-- p. 455 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-12 -->
-<!-- pied-page: 447 -->
 
 ###### C-12. LE DOMAINE PUBLIC NUMÉRIQUE
 
@@ -11236,7 +10849,6 @@ Les allongements successifs de la durée de protection des droits de propriété
 
 <!-- p. 456 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-12 -->
-<!-- pied-page: 448 -->
 
 S’agissant des droits d’auteur, la durée de protection est progressivement passée de 10 ans en 1791 à 50 ans en 1866 ; depuis 1957, elle est calculée non plus à partir de la date de publication de l’œuvre mais à partir du décès de l’auteur. La loi du 27 mars 1997 (transposant la directive européenne 93/98/CEE du 29 octobre 1993) a porté la durée de protection de 50 à 70 ans à compter du décès de l’auteur3. La durée de protection d’une œuvre créée à l’âge de 20 ans atteint ainsi, compte tenu de l’espérance de vie moyenne, plus de 131 ans.
 
@@ -11260,7 +10872,6 @@ L’expression même de « domaine public » ne figure dans aucun texte de loi. 
 
 <!-- p. 457 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-12 -->
-<!-- pied-page: 449 -->
 
 Dépourvue de reconnaissance institutionnelle, le domaine public fait l’objet d’une grande attention de la part du monde associatif et de la société civile. Par exemple, Creative Commons France et Wikimedia France ont organisé le 26 janvier 2012 une « Journée du domaine public », inspirée du « Public Domain Day » que le réseau européen Communia organise le 1er janvier de chaque année pour célébrer l’entrée dans le domaine public de nouvelles œuvres.
 
@@ -11284,7 +10895,6 @@ Le mouvement de numérisation des œuvres du domaine public renouvelle cette pro
 
 <!-- p. 458 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-12 -->
-<!-- pied-page: 450 -->
 
 qu’une création originale soit reconnue10. Or, la numérisation est parfois l’occasion d’une réappropriation du domaine public sans que les apports nouveaux invoqués paraissent toujours évidents.
 
@@ -11314,7 +10924,6 @@ Les coûts induits par la numérisation des œuvres du domaine public conduisent
 
 <!-- p. 459 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-12 -->
-<!-- pied-page: 451 -->
 
 Les exclusivités ainsi accordées aux prestataires privés ont fait l’objet de critiques. Elles peuvent en effet, lorsqu’elles sont d’une durée excessive, favoriser l’apparition de positions dominantes16 voire de monopoles17. Surtout, elles peuvent entraver l’accès aux œuvres du domaine public et restreindre leur utilisation. Ce risque a été expressément souligné par la Commission européenne dans sa communication du 11 août 2008 intitulée « Le patrimoine culturel de l’Europe à portée de clic »18.
 
@@ -11342,7 +10951,6 @@ Assurer la protection et la promotion du domaine public, notamment dans le conte
 
 <!-- p. 460 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-12 -->
-<!-- pied-page: 452 -->
 
 Le manifeste du domaine public du réseau Communia21 constitue à cet égard un premier essai de définition du domaine public. Selon le manifeste, le domaine public serait constitué des productions qui peuvent être utilisées sans restriction juridique, contractuelle ou technique, du fait de l'absence de protection par le droit d'auteur ou de l'existence d'exceptions et de limitations du droit d'auteur22.
 
@@ -11372,7 +10980,6 @@ Les conflits entre droit d’auteur et droits connexes doivent être clarifiés,
 
 <!-- p. 461 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-12 -->
-<!-- pied-page: 453 -->
 
 est dans le domaine public doit rester dans le domaine public ». (…) L'utilisateur licite d'une copie numérique d'une œuvre du domaine public doit être libre de l'utiliser, de la copier et de la modifier » 26. Ce principe a également été rappelé par la Commission européenne dans une communication du 11 août 200827 : « les œuvres qui sont dans le domaine public devraient y rester une fois numérisées et être rendues accessibles par l’Internet ». Une clarification permettant d’affirmer la prééminence du domaine public sur le droit des bases de données, par exemple en modifiant l’article L 342-1 du CPI, permettrait d’assurer le respect de ces principes.
 
@@ -11400,7 +11007,6 @@ Par ailleurs, la vente de services à valeur ajoutée qui enrichissent l’accè
 
 <!-- p. 462 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-12 -->
-<!-- pied-page: 454 -->
 
 Il convient enfin de prendre en compte, dans l’analyse de l’équilibre économique des opérations de numérisation, les externalités positives générées dans la mise à disposition des œuvres du domaine public. Cette approche rejoint celle de l’Open Data dans un autre domaine, celui des données publiques32.
 
@@ -11424,7 +11030,6 @@ restriction à la réutilisation (y compris commerciale). Au terme de l’expér
 
 <!-- p. 463 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-13 -->
-<!-- pied-page: 455 -->
 
 ###### C-13. LES LICENCES LIBRES
 
@@ -11446,7 +11051,6 @@ Ces licences sont conçues et élaborées sur le modèle anglo-saxon du copyrigh
 
 <!-- p. 464 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-13 -->
-<!-- pied-page: 456 -->
 
 ###### Les licences de l’Open Knowledge Foundation
 
@@ -11482,7 +11086,6 @@ Les six licences Creative Commons (cf. encadré ci-dessus) résultent de la comb
 
 <!-- p. 465 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-13 -->
-<!-- pied-page: 457 -->
 
 Pour faciliter l’utilisation de ces licences et leur lisibilité par le grand public, Creative Commons a mis en place une signalétique spécifique, fondée sur des logos simples. Ainsi, une fois l’œuvre mise en ligne, le public est parfaitement informé des différents utilisations autorisées (partage, exploitation, modification...) ; s’il souhaite sortir du cadre des utilisations autorisées par avance par la licence attachée à l’œuvre, par exemple pour exploiter commercialement une œuvre sous licence CC-BY-NC, il peut prendre l’attache de l’auteur et négocier un contrat dans le cadre du droit commun.
 
@@ -11506,7 +11109,6 @@ En effet, la finalité de ce droit, centrée sur la personne de l’auteur, est 
 
 <!-- p. 466 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-13 -->
-<!-- pied-page: 458 -->
 
 La mise à disposition d'œuvres sous licences libres ne porte pas davantage atteinte au droit moral de l’auteur. Le droit moral est un ensemble de droits extrapatrimoniaux, lié à la personnalité de l’auteur, qui comporte quatre prérogatives principales : le droit de divulgation, le droit de repentir et de retrait, le droit à la paternité et le droit au respect de l’intégrité de l'œuvre. Il est “ perpétuel, inaliénable et imprescriptible ”. Dans l’ordre juridique français, le droit moral est d’ordre public6 : il est impossible de déroger à ses mécanismes par contrat ; en outre, le dispositif légal s’applique en France, même en présence d’un élément d’extranéité7.
 
@@ -11532,7 +11134,6 @@ Les auteurs peuvent gérer leurs droits patrimoniaux eux-mêmes (gestion individ
 
 <!-- p. 467 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-13 -->
-<!-- pied-page: 459 -->
 
 En revanche, lorsque les sociétés de gestion collective autorisent leurs membres à conclure directement des accords avec les utilisateurs, soit en raison de la nature des apports, soit en vertu des marchés d'exploitation, il semble ne pas y avoir d'incompatibilité de principe entre gestion collective et licences libres.
 
@@ -11564,7 +11165,6 @@ Commons11, a redéfini cette notion dans un sens plus restrictif, en excluant no
 
 <!-- p. 468 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-13 -->
-<!-- pied-page: 460 -->
 
 choix soulève deux difficultés. D’une part, il ouvre la voie à des conflits de droits et crée une situation d’insécurité juridique. D’autre part, il fait entrer dans l’utilisation commerciale un grand nombre d’activités qui n’en relèvent pas selon la définition de Creative Commons, au détriment, notamment des diffuseurs publics et associatifs (radios, bibliothèques, etc.). Il paraîtrait préférable de retenir, comme critère de l’utilisation non commerciale, l'absence d'avantages économiques directs ou indirects retirés de l'utilisation, que ce soit pour les besoins propres de l'utilisateur ou en vue de l'élaboration de produits ou de services mis gracieusement à disposition de tiers, y compris dans un cadre collectif.
 
@@ -11586,7 +11186,6 @@ Il convient, d’autre part, de promouvoir le développement d’une offre léga
 
 <!-- p. 469 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-14 -->
-<!-- pied-page: 461 -->
 
 ###### C-14. LES MÉTADONNÉES CULTURELLES
 
@@ -11610,7 +11209,6 @@ Une offre légale de qualité ne peut exister sans métadonnées fiables et exha
 
 <!-- p. 470 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-14 -->
-<!-- pied-page: 462 -->
 
 La qualité des métadonnées est aussi indispensable à la revalorisation des contenus et, partant, à la restauration du consentement à payer. Par exemple, de nombreux mélomanes se plaignent de la perte d’informations dont s’est accompagné le passage du CD au numérique. Si quelques plateformes font exception, les données disponibles sur un titre en ligne sont généralement beaucoup plus pauvres que celles qui figuraient sur le livret du CD.
 
@@ -11632,7 +11230,6 @@ Ainsi, l’enjeu des métadonnées se situe au carrefour de l’intérêt géné
 
 <!-- p. 471 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-14 -->
-<!-- pied-page: 463 -->
 
 ###### 2 LES MÉTADONNÉES CULTURELLES REGROUPENT DES INFORMATIONS DE NATURE
 
@@ -11664,7 +11261,6 @@ Plusieurs initiatives ont été lancées en vue de d’établir des référentie
 
 <!-- p. 472 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-14 -->
-<!-- pied-page: 464 -->
 
 Ces approches sont inspirées des principes du web de données et du web sémantique. Ainsi, l’initiative collaborative Linked Data coordonnée par le W3C (World Wide Web Consortium) vise à favoriser la publication de données structurées sur le Web, non pas sous la forme de silos de données isolés les uns des autres, mais en les reliant entre elles pour constituer un réseau global d'informations. Elle s'appuie sur les standards du Web et les étend pour permettre un partage automatique, entre machines, de descripteurs bibliographiques et d’informations générées par les utilisateurs, quel que soit le lieu de stockage de ces informations et sans avoir à les dupliquer.
 
@@ -11688,7 +11284,6 @@ La dispersion qui caractérise la constitution et l’administration des bases d
 
 <!-- p. 473 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-14 -->
-<!-- pied-page: 465 -->
 
 Ainsi, dans le domaine de la musique8, si les sociétés de perception et de répartition de droits disposent chacune d’une base relative aux informations personnelles de leurs ayants droit (nom, adresse, mandats, etc.) et d’une base de référence relative aux contenus dont elles gèrent les droits, ces bases souffrent aujourd’hui d’un cloisonnement préjudiciable à une gestion optimale et sécurisée des droits. La base de la SACEM référence des œuvres9. Les sociétés civiles de producteurs, SCPP et SPPF, gèrent chacune une base de données liées aux enregistrements de leurs membres10. La base de l’ADAMI est conçue à partir de référentiels acquis à l’extérieur (notamment auprès des sociétés civiles de producteurs phonographiques) et d’adjonctions (œuvres issues de réclamations ou de télé-déclarations), puis retravaillée par documentation en interne11. La base de la SPEDIDAM est construite à partir des déclarations de ses membres (feuilles de présence) et de vérifications.
 
@@ -11714,7 +11309,6 @@ De nombreuses initiatives internationales ont par ailleurs été engagées : Glo
 
 <!-- p. 474 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-14 -->
-<!-- pied-page: 466 -->
 
 Registry (projet de l’OMPI)… En outre, le consortium DDEX (Digital Data Exchange)15 a développé des standards (Electronic Release Notification, Digital Sales Report) pour faciliter les échanges d’information entre les titulaires de droits et les diffuseurs.
 
@@ -11738,7 +11332,6 @@ A ce jour, il n'existe ainsi aucune base complète exploitable par les professio
 
 <!-- p. 475 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-14 -->
-<!-- pied-page: 467 -->
 
 de réflexions et de recommandations depuis de nombreuses années18. D’importantes économies d’échelle en résulteraient. La mise en place d'une base exhaustive permettrait aussi d’empêcher que des opérateurs commerciaux extérieurs au livre deviennent les seules références en ligne.
 
@@ -11768,7 +11361,6 @@ Le défaut de circulation des métadonnées et le manque de dialogue entre les b
 
 <!-- p. 476 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-14 -->
-<!-- pied-page: 468 -->
 
 La première conséquence est une remontée des droits incomplète ou erronée, et donc un risque de perte de revenus ou de retard de versement pour les ayants droit. Par exemple, « en 2010, iTunes n’a pas rémunéré les sociétés d’auteur européennes en raison de divergences sur les sommes appelées, dues à la fragmentation géographique des répertoires et au manque d’harmonisation des différentes sociétés de perception européennes. De même, en gestion individuelle (producteurs, artistes interprètes), la non-utilisation des métadonnées standardisées de propriété induit des risques et des contentieux identifiés par la commission Hoog. » (cf. rapport Création musicale et diversité à l’ère numérique, septembre 2011).
 
@@ -11786,7 +11378,6 @@ Enfin, s’agissant des utilisateurs non professionnels, il est souvent difficil
 
 <!-- p. 477 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-14 -->
-<!-- pied-page: 469 -->
 
 ###### 4 FIABILISER LES MÉTADONNÉES ET FACILITER LEUR CIRCULATION EN CRÉANT DES
 
@@ -11812,7 +11403,6 @@ Source : entretien avec Mme Ros Lynch, directrice du Copyright Licensing Coordin
 
 <!-- p. 478 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-14 -->
-<!-- pied-page: 470 -->
 
 Dans cet esprit, la mission propose de créer, pour chaque catégorie d’œuvres protégées, un registre ouvert de métadonnées, qui rassemblerait, pour chaque œuvre, les métadonnées descriptives et juridiques nécessaires à l’identification des œuvres et de leurs ayants droit. La spécificité des problématiques propres à chaque catégorie d’œuvres suggère toutefois, par souci de réalisme, de privilégier à ce stade une approche sectorielle.
 
@@ -11834,7 +11424,6 @@ Les œuvres du domaine public (cf. fiche C-12) figureraient également dans ces 
 
 <!-- p. 479 -->
 <!-- entete-page: Mission Culture – Acte II Fiche C-14 -->
-<!-- pied-page: 471 -->
 
 La création des registres ouverts de métadonnées pourrait faire l’objet d’une étude de faisabilité technique et financière. Sur cette base pourrait être organisée une concertation entre les parties prenantes (gestionnaires du dépôt légal, SPRD, organisations professionnelles d’ayants droit, représentants des consommateurs), en lien étroit avec Etalab, le service du Premier ministre chargé de l’ouverture des données publiques. Cette démarche gagnerait s’appuyer sur les standards internationaux en vigueur et à s’inspirer des premiers enseignements tirés de la mise en place du Copyright Hub britannique (cf. supra).
 
@@ -12079,19 +11668,16 @@ mécanismes d’octroi simplifié d’autorisations (« one-click licensing ») 
 <!-- /sommaire -->
 
 <!-- p. 491 -->
-<!-- pied-page: 1 -->
 
 Mission Culture – Acte II Lettre de mission
 
 ###### LETTRE DE MISSION
 
 <!-- p. 492 -->
-<!-- pied-page: 2 -->
 
 Mission Culture – Acte II Lettre de mission
 
 <!-- p. 493 -->
-<!-- pied-page: 3 -->
 
 Mission Culture – Acte II Méthodologie
 
@@ -12120,7 +11706,6 @@ Conformément à l’ambition inscrite dans un « acte II de l’exception cultu
 Aussi, la mission s’est appuyée sur les enseignements tirés des comparaisons internationales. Elle a distingué, parmi ses propositions, celles qui seraient compatibles avec le cadre juridique européen et international existant et celles qui nécessiteraient une modification de ce cadre. Conformément à la lettre de mission, elle s’est efforcée de poser le socle pour une stratégie européenne et internationale globale.
 
 <!-- p. 494 -->
-<!-- pied-page: 4 -->
 
 B. COMPOSITION ET CALENDRIER DE LA MISSION
 
@@ -12161,7 +11746,6 @@ Les 112 organismes, entreprises ou personnalités rencontrés se répartissent c
 (SPRD), 19 entreprises, 12 think tanks ou personnalités ;
 
 <!-- p. 495 -->
-<!-- pied-page: 5 -->
 
 Mission Culture – Acte II Méthodologie
 
@@ -12192,7 +11776,6 @@ Parallèlement, si la mission avait pris le parti de ne pas recevoir les organis
 La mission s'est efforcée de tenir compte du contexte européen et international dans lequel s'inscrivaient les problématiques dont elle avait la charge. Elle s’est notamment déplacée à Londres et à Bruxelles, et appuyée sur l’expertise des services du ministère des affaires étrangères et du secrétariat général aux affaires européennes.
 
 <!-- p. 496 -->
-<!-- pied-page: 6 -->
 
 La mission s’est également intéressée, conformément au souhait de la ministre de la Culture et de la Communication, à la dimension territoriale de ces problématiques, en organisant trois déplacements en région, à Rennes (8 et 9 novembre 2012), Marseille et Aix-en-Provence (27 et 28 novembre 2012) et Bordeaux (12 et 13 décembre 2012). Ces déplacements ont permis à la mission de rencontrer les acteurs régionaux du monde de la culture et du numérique et de dialoguer avec les étudiants et le grand public.
 
@@ -12203,7 +11786,6 @@ Intégré au site Internet de la mission, le blog participatif a permis aux inte
 Il aura accueilli près de 13 000 visites et plus de 250 commentaires, dont la plupart ont porté sur les modes de consommation culturelle en ligne.
 
 <!-- p. 497 -->
-<!-- pied-page: 7 -->
 
 Mission Culture – Acte II Liste des auditions et entretiens
 
@@ -12225,7 +11807,6 @@ Ces entités et personnes ont été entendues au cours de 94 auditions. Les capt
 <!-- /tableau -->
 
 <!-- p. 498 -->
-<!-- pied-page: 8 -->
 
 <!-- tableau id=p498-t071 pages=498 -->
 | AFDEL (Association française des éditeurs de logiciels et solutions Internet) | - Loïc RIVIÈRE, délégué général - Jean-Sébastien MARIEZ, avocat - Pierre-Frédéric DEGON, responsables des relations institutionnelles | 04/12/2012 | audio |
@@ -12246,10 +11827,9 @@ Ces entités et personnes ont été entendues au cours de 94 auditions. Les capt
 <!-- /tableau -->
 
 <!-- p. 499 -->
-<!-- pied-page: 9 -->
 
 <!-- tableau id=p499-t095 pages=499 -->
-Mission Culture – Acte II Liste des auditions et entretiens
+- **Titre** : Mission Culture – Acte II Liste des auditions et entretiens
 
 | BOUYGUES Telecom | - Didier CASAS, secrétaire général - Franck ABIHSSIRA, directeur « offre fixes, contenus et services » - Laurence SONZOGNI, directrice « contenus kiosques et publicité » - Anthony COLOMBANI, chargé de mission auprès du secrétaire général | 10/12/2012 | audio |
 | --- | --- | --- | --- |
@@ -12261,7 +11841,6 @@ Mission Culture – Acte II Liste des auditions et entretiens
 <!-- /tableau -->
 
 <!-- p. 500 -->
-<!-- pied-page: 10 -->
 
 <!-- tableau id=p500-t071 pages=500 -->
 | CREATIVE Commons France | - Danièle BOURCIER, responsable scientifique. Directrice de recherche au CNRS, responsable du Département e-Gouv du CERSA (UMR7076 – Université Paris 2), membre du Comité d’éthique des sciences du CNRS et de l’Alliance ALLISTENE. - Mélanie DULONG de ROSNAY, responsable juridique. Chargée de recherche au CNRS, Institut des Sciences de la Communication du CNRS. Chercheuse associée au CERSA/CNRS Université Paris 2. Présidente de Communia, association internationale pour le domaine public. - Camille DOMANGE, responsable politiques publiques. Doctorant au CERSA/CNRS Université Paris 2. Chargé d’enseignement droit des affaires et économie du numérique à l’Institut de Droit des Affaires, Faculté de droit d’Aix-Marseille. - Primavera DE FILIPPI, experte légale. Chercheuse associée au CERSA-CNRS et coordinatrice du groupe de travail sur le domaine public à l’Open Knowledge Foundation. | 11/12/2012 | vidéo |
@@ -12275,10 +11854,9 @@ Mission Culture – Acte II Liste des auditions et entretiens
 <!-- /tableau -->
 
 <!-- p. 501 -->
-<!-- pied-page: 11 -->
 
 <!-- tableau id=p501-t095 pages=501 -->
-Mission Culture – Acte II Liste des auditions et entretiens
+- **Titre** : Mission Culture – Acte II Liste des auditions et entretiens
 
 | FIECC (Fédération des industries électriques, électroniques et de communication) | - Bernard HEGER, délégué général - Olivier de CHAZEAUX, conseiller - Henri CHITE, président de la commission sur la Copie Privée du SNSII (Syndicat National des Supports d’Image et d’Information) - Marc HERAUD, délégué général du SNSII - Stéphane ELKON, délégué général du GITEP TICS (Groupement des industries des technologies de l’information et de la communication) | 06/11/2012 | audio |
 | --- | --- | --- | --- |
@@ -12292,7 +11870,6 @@ Mission Culture – Acte II Liste des auditions et entretiens
 <!-- /tableau -->
 
 <!-- p. 502 -->
-<!-- pied-page: 12 -->
 
 <!-- tableau id=p502-t071 pages=502 -->
 | IABD... (Inter-association archives bibliothèques documentation) | - Michèle BATTISTI, vice-présidente de l'IABD… et chargée de mission sur le droit de l’information à l'Association des professionnels de l’information et de la documentation (ADBS), - Michel FAUCHIÉ, trésorier de l'IABD… et président de l’Association pour le développement des documents numérique en bibliothèque (ADDNB), - Dominique LAHARY, président de l'IABD… et vice-président de l'Association des bibliothécaires de France (ABF), - Jean-Philippe LEGOIS, secrétaire de l'IABD… et secrétaire de l'Association des archivistes français (AAF), - Marie-Dominique HEUSSE, vice-présidente de l’IABD..., membre de l'Association des directeurs et des personnels de direction des bibliothèques universitaires et de la documentation (ADBU) et directrice de la bibliothèque universitaire de Toulouse. | 17/10/2012 | vidéo |
@@ -12308,10 +11885,9 @@ Mission Culture – Acte II Liste des auditions et entretiens
 <!-- /tableau -->
 
 <!-- p. 503 -->
-<!-- pied-page: 13 -->
 
 <!-- tableau id=p503-t095 pages=503 -->
-Mission Culture – Acte II Liste des auditions et entretiens
+- **Titre** : Mission Culture – Acte II Liste des auditions et entretiens
 
 | Parti pirate français | - Maxime ROUQUET, ancien co-président, membre du Parti pirate - TXO (pseudo), un des porte-paroles du Parti pirate | 07/12/2012 | vidéo |
 | --- | --- | --- | --- |
@@ -12326,7 +11902,6 @@ Mission Culture – Acte II Liste des auditions et entretiens
 <!-- /tableau -->
 
 <!-- p. 504 -->
-<!-- pied-page: 14 -->
 
 <!-- tableau id=p504-t071 pages=504 -->
 | SAIF (Société des auteurs des arts visuels et de l’image fixe) | - Pierre CIOT, président - Olivier BRILLANCEAU, directeur général - Agnès DEFAUX, responsable juridique | 21/11/2012 | audio |
@@ -12342,10 +11917,9 @@ Mission Culture – Acte II Liste des auditions et entretiens
 <!-- /tableau -->
 
 <!-- p. 505 -->
-<!-- pied-page: 15 -->
 
 <!-- tableau id=p505-t095 pages=505 -->
-Mission Culture – Acte II Liste des auditions et entretiens
+- **Titre** : Mission Culture – Acte II Liste des auditions et entretiens
 
 | SFIB (Syndicat de l’industrie des technologies de l’information) | - Renaud DESCHAMPS, président du SFIB et DG de Lexmark France - Antoine VIVIEN, vice-président du SFIB et secrétaire général d’HP France - Maxence DEMERLE, déléguée générale adjointe du SFIB - Lionel THOUMYRE, président de la commission SFIB sur la copie privée et responsable des sujets de propriétés intellectuelles pour Intel Europe | 11/10/2012 | audio |
 | --- | --- | --- | --- |
@@ -12358,7 +11932,6 @@ Mission Culture – Acte II Liste des auditions et entretiens
 <!-- /tableau -->
 
 <!-- p. 506 -->
-<!-- pied-page: 16 -->
 
 <!-- tableau id=p506-t071 pages=506 -->
 | SNAM CGT (Union nationale des syndicats d'artistes musiciens) | - Yves SAPIR, président - Marc SLYPER, secrétaire général - Laurent TARDIF, membre de la direction et représentant au CSPLA | 05/11/2012 | audio |
@@ -12378,10 +11951,9 @@ Mission Culture – Acte II Liste des auditions et entretiens
 <!-- /tableau -->
 
 <!-- p. 507 -->
-<!-- pied-page: 17 -->
 
 <!-- tableau id=p507-t095 pages=507 -->
-Mission Culture – Acte II Liste des auditions et entretiens
+- **Titre** : Mission Culture – Acte II Liste des auditions et entretiens
 
 | TF1 | - Nonce PAOLINI, PDG - Jean-Michel COUNILLON, secrétaire général - Régis RAVANAS, directeur général adjoint « diversification » - Jean-Pierre PAOLI, directeur du développement et des relations internationales | 20/12/2012 | vidéo |
 | --- | --- | --- | --- |
@@ -12395,7 +11967,6 @@ Mission Culture – Acte II Liste des auditions et entretiens
 <!-- /tableau -->
 
 <!-- p. 508 -->
-<!-- pied-page: 18 -->
 
 B. ENTRETIENS RÉALISÉS
 
@@ -12415,10 +11986,9 @@ La mission a réalisé plus d’une centaine d’entretiens en plus des audition
 <!-- /tableau -->
 
 <!-- p. 509 -->
-<!-- pied-page: 19 -->
 
 <!-- tableau id=p509-t095 pages=509-510 -->
-Mission Culture – Acte II Liste des auditions et entretiens
+- **Titre** : Mission Culture – Acte II Liste des auditions et entretiens
 
 | BOMSEL Olivier | Professeur et directeur de la chaire ParisTech d'Economie des Médias et des Marques |
 | --- | --- |
@@ -12451,13 +12021,11 @@ Mission Culture – Acte II Liste des auditions et entretiens
 <!-- /tableau -->
 
 <!-- p. 510 -->
-<!-- pied-page: 20 -->
 
 <!-- p. 511 -->
-<!-- pied-page: 21 -->
 
 <!-- tableau id=p511-t095 pages=511-512 -->
-Mission Culture – Acte II Liste des auditions et entretiens
+- **Titre** : Mission Culture – Acte II Liste des auditions et entretiens
 
 | DGCIS- Direction générale de la compétitivité, de l’industrie et des services du ministère de l’économie et des finances | - Mireille CAMPANA, sous-directrice des réseaux et usages des TIC |
 | --- | --- |
@@ -12491,13 +12059,11 @@ Mission Culture – Acte II Liste des auditions et entretiens
 <!-- /tableau -->
 
 <!-- p. 512 -->
-<!-- pied-page: 22 -->
 
 <!-- p. 513 -->
-<!-- pied-page: 23 -->
 
 <!-- tableau id=p513-t095 pages=513 -->
-Mission Culture – Acte II Liste des auditions et entretiens
+- **Titre** : Mission Culture – Acte II Liste des auditions et entretiens
 
 | LE BORGN' Pierre-Yves (A.N.) | Député des Français établis hors de France (7ème circonscription) |
 | --- | --- |
@@ -12517,7 +12083,6 @@ Mission Culture – Acte II Liste des auditions et entretiens
 <!-- /tableau -->
 
 <!-- p. 514 -->
-<!-- pied-page: 24 -->
 
 <!-- tableau id=p514-t071 pages=514 -->
 | MUSITELLI Jean | Magistrat du Conseil d'État. Secrétaire général du conseil d'administration de l’Institut de Relations Internationales et Stratégiques (IRIS) et administrateur de l'Institut François-Mitterrand. Ancien membre du collège de l’Hadopi. |
@@ -12543,7 +12108,6 @@ Mission Culture – Acte II Liste des auditions et entretiens
 <!-- /tableau -->
 
 <!-- p. 515 -->
-<!-- pied-page: 25 -->
 
 Mission Culture – Acte II Déplacements de la mission
 
@@ -12566,7 +12130,6 @@ La mission a ensuite rencontré des acteurs du numérique et des dirigeants de s
 Le 9 novembre, la mission a rencontré les étudiants de l’Université d’économie Rennes 1, dans le cadre d’un débat organisé par le centre de recherche M@rsouin, qui a produit plusieurs études sur les pratiques culturelles en ligne et l’efficacité de la lutte contre le piratage. Ont été évoquées les attentes des internautes en matière d’accès aux contenus culturels, la rémunération des créateurs et la place des industries culturelles dans le nouvel écosystème.
 
 <!-- p. 516 -->
-<!-- pied-page: 26 -->
 
 Enfin, un débat public s’est tenu à la FNAC de Rennes, au centre commercial Colombia, sur la consommation de biens numériques culturels.
 
@@ -12585,7 +12148,6 @@ Le 12 décembre, la mission a rencontré à l’Hôtel de Région un ensemble d�
 Le 13 décembre, la mission s’est rendue à la DRAC Aquitaine pour une quatrième table ronde, introduite par Jean-Paul Godderidge, DRAC de la région Aquitaine, et portant sur le thème « Patrimoine et numérisation : enjeux de l’accès aux savoirs ».
 
 <!-- p. 517 -->
-<!-- pied-page: 27 -->
 
 Mission Culture – Acte II Déplacements de la mission
 
@@ -12642,7 +12204,6 @@ Cette journée fut ponctuée de réunions de travail avec les cabinets de quatre
 La mission a également rencontré Jean BERGEVIN, chef de l’unité « Lutte contre la contrefaçon et le piratage » (DG marché intérieur et services), et Laetitia LECESNE, administratrice, ainsi que Pierre-Yves ANDRAU, policy officer sur le copyright (DG marché intérieur et services).
 
 <!-- p. 519 -->
-<!-- pied-page: 29 -->
 
 Mission Culture – Acte II Blog participatif
 
@@ -12657,14 +12218,12 @@ Le blog participatif a enregistré 12 836 visites, avec un pic au mois d’octob
 Les points de vue exprimés par les internautes ont frappé par leur diversité et par leur qualité : pour quelques rares interventions provocatrices, le blog a enregistré de nombreuses contributions argumentées et étayées, formulant des propositions constructives et contenant parfois des liens vers des analyses juridiques, économiques ou sociologiques plus détaillées. Ces contributions ont éclairé les réflexions de la mission, particulièrement en ce qui concerne les attentes du public en matière d’accès aux contenus culturels en ligne.
 
 <!-- p. 521 -->
-<!-- pied-page: 31 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 #### SYNTHESES DES AUDITIONS
 
 <!-- p. 523 -->
-<!-- pied-page: 33 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -12679,7 +12238,6 @@ Né en 2003 du rapprochement de deux groupes de protection sociale professionnel
 Afin de répondre à l'accompagnement social dont il est chargé et dans un contexte d'absence de nomenclature adéquate correspondant aux métiers de la culture, le groupe AUDIENS présentera fin mai-début juin des conclusions visant à consolider la protection sociale des artistes et techniciens du spectacle et de l'audiovisuel dans le nouveau contexte numérique.
 
 <!-- p. 524 -->
-<!-- pied-page: 34 -->
 
 ###### ADAGP : SOCIETE DES AUTEURS DANS LES ARTS GRAPHIQUES ET PLASTIQUES
 
@@ -12692,14 +12250,12 @@ Audition du 07/12/2012 (audio) - Meret MEYER, vice-présidente du conseil d'admi
 Quelques mots sur l'ADAGP. L'ADAGP est la Société française de gestion collective des droits d'auteur dans les arts visuels (peinture, sculpture, photographie, bande-dessinée, architecture, design, création numérique, art vidéo, etc.). Elle représente plus de 110 000 auteurs dans ces domaines dans le monde, dont 10 000 membres actifs en France. Forte d’un réseau de 45 sociétés sœurs dans le monde, elle assure la gestion et la répartition des droits d’auteur sur tous les modes d’exploitation, dont les modes numériques de diffusion. L’ADAGP a perçu environ 27 M€ en 2011 et en a réparti près de 24 millions. Son taux de gestion, proche de 12%, est relativement faible comparativement aux sociétés de gestion des droits. Le droit d’auteur, une idée moderne qui mérite d’être défendue. On oppose souvent de manière simpliste le droit d’auteur et le numérique. Le droit d’auteur reste moderne même s’il peut être ajusté. Les arts visuels ont souvent du mal à faire entendre leur voix pour défendre leurs droits, sans doute parce qu’ils ne sont pas organisés comme une industrie. Lors de cette audition, l’ADAGP a notamment souligné l’importance, pour les auteurs, de droits qui ne sont pas en lien direct avec les enjeux numériques, tels que le droit de suite, le droit d’exposition ; ainsi que l’enjeu que représente la promotion des arts plastiques à la télévision. Il faut résister à la tentation des exceptions. Une exception constitue une véritable expropriation des auteurs. Il faut veiller à ne pas élargir des exceptions comme la liberté de panorama aux œuvres de l’espace public, récemment proposé par des députés. Cela reviendrait, par exemple, à faire tomber les droits d’auteur pour toutes les œuvres qui sont dans des musées, alors qu’elles sont exploitées commercialement. Il s’agit d’une source importante de rémunération des auteurs qui ne doit pas être négligée. Par ailleurs, l’exception d’accessoire et l’exception d’actualité donnent déjà une marge de manœuvre pour exploiter des œuvres visuelles sans donner lieu à autorisation et rémunération de l’auteur. Enfin, s’agissant de possibles extensions de l’exception de citation, qui ne s’applique pas strictement aux arts visuels, les pratiques de remix et de mashup sont inquiétantes : il faut préserver le principe selon lequel l’autorisation de l’auteur doit être préalablement obtenue si l’œuvre d’origine est reconnaissable ; un élément essentiel à la préservation du droit moral. Au final, des évolutions similaires à celle de la législation canadienne ne seraient pas acceptables.
 
 <!-- p. 525 -->
-<!-- pied-page: 35 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 Partager les richesses de l’Internet : que chacun reconnaisse ses responsabilités. Google Image est un acteur dominant, mais ce service va au-delà d’un simple référencement de contenus puisqu’il s’agit d’une mise à disposition gratuite de contenus qui désintermédie la relation avec le site d’origine qui, lui, en général, paie bien des droits d’auteur alors que Google n’en paye aucun. Il faudrait mettre en place un régime avec des contrats généraux par auteur (pour éviter une gestion œuvre par œuvre) et une rémunération des auteurs. Un processus techniquement possible qui implique de modifier une directive européenne, ce qui laisse apparaître un thème de réflexion nécessaire à creuser par la mission. Ainsi, Google s’abrite derrière le régime de l’hébergeur « irresponsable » ; e-Bay abrite sur son site beaucoup de ventes de faux, mais refuse d’agir en se protégeant également derrière ce statut d’hébergeur. Lors de cette audition, l’ADAGP a également souligné son attachement à la rémunération de l’exception pour copie privée ainsi qu’à la transposition de la directive sur les œuvres orphelines. Sur ce dernier point, l’ADAGP propose la mise en place d’une base de données sur les œuvres orphelines afin de faciliter la recherche des auteurs, et un mode de rémunération des œuvres orphelines pour éviter une sorte de concurrence déloyale.
 
 <!-- p. 526 -->
-<!-- pied-page: 36 -->
 
 ###### ADAMI : SOCIETE CIVILE POUR L'ADMINISTRATION DES DROITS DES ARTISTES ET MUSICIENS
 
@@ -12716,14 +12272,12 @@ Audition du 15/10/2012 (vidéo)
 Une société civile au service des artistes. Créée en 1955, l’ADAMI est l’une des deux sociétés de perception et de répartition des droits des artistes (comédiens, chanteurs, musiciens, chefs d’orchestre et danseurs). Les droits gérés par l’ADAMI proviennent, dans leur majorité, des deux « licences légales » que sont la rémunération équitable (au titre de la diffusion radio, télévision et lieux sonorisés) et la rémunération pour copie privée (RCP) sonore et audiovisuelle. Les artistes perçoivent 25% de la RCP sonore et 33% de la RCP audiovisuelle. En 2011, l’ADAMI a collecté plus de 65 millions d’euros et réparti les droits à plus de 45 000 artistes. Elle a par ailleurs soutenu près d’un millier de projets artistiques pour un budget total de 11,7 millions d’euros financé par une fraction (25%) de la copie privée et par les sommes non répartissables. Préserver les « cercles vertueux » de l’exception culturelle. L’ADAMI rappelle son attachement aux principes de la loi de 1985 et notamment au principe du financement de la création par une contribution prélevée sur les acteurs qui distribuent, diffusent ou exploitent les œuvres. Gestion collective des droits pour la musique en ligne : maintenant, des actes ! L’ADAMI réitère son soutien à une gestion collective des droits pour le streaming (diffusion en mode continu), le webcasting (diffusion de contenus audio et/ou vidéo sur Internet) et les autres usages en ligne non stockés, déjà envisagée dans le cadre de la mission « Création et Internet » et de la médiation conduite par Emmanuel Hoog, qui s’est heurtée à l’hostilité d’une partie des producteurs et à leurs exigences démesurées. L’ADAMI estime qu’il s’agit à la fois de favoriser le développement de nouveaux services en ligne innovants en facilitant l’accès aux catalogues, et de garantir la rémunération des artistes -qui aujourd’hui sont peu ou pas rémunérés sur le streaming et le webcasting- selon une clé de répartition artistes/producteurs à définir. La gestion collective des droits pour la musique en ligne est aussi un mode de gestion adapté à l’énormité des volumes à traiter qui génère un nombre très élevé de « nano paiements ». L’ADAMI récuse l’argument du SNEP selon lequel il s’agirait d’une solution franco-française, car plusieurs pays (Etats-Unis, Canada, Suisse, Allemagne, Espagne, Angleterre, Hongrie, Pays-Bas, Danemark…) se sont déjà dotés d’un tel système. La Commission européenne, dans son projet de directive sur la gestion collective, promeut également ce principe. La gestion collective peut donner l’illusion d’une chute des revenus des producteurs, mais à long terme elle leur profitera en favorisant le développement du marché numérique. Elle permettra en effet une offre légale, diverse, segmentée, concurrentielle et adaptée aux demandes alors qu’aujourd’hui elle est monolithique. Dans un secteur pourtant porteur, un monopole de deux opérateurs/modèles est une anomalie. Rémunération minimum garantie pour l’audiovisuel. Seuls les comédiens les plus connus ou installés bénéficient aujourd’hui d’un intéressement à l’exploitation en ligne de leurs œuvres ; les autres sont rémunérés exclusivement au cachet. L’ADAMI veut imposer une rémunération minimum garantie, qui serait due par les plates-formes et confiée en gestion collective à l’ADAMI, dans le cadre d’un accord entre syndicats de producteurs et syndicats d’artistes.
 
 <!-- p. 527 -->
-<!-- pied-page: 37 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 Cette rémunération minimum est la réponse au développement de l’offre légale (vidéo à la demande et par abonnement) et à la TV connectée. Les artistes, pour leur grande majorité, ne perçoivent pas de rémunération pour ces usages appelés à se généraliser. Préserver la rémunération pour copie privée. L’ADAMI met en garde contre l’exemple espagnol où, à la suite de décisions de la CJUE, la copie privée a été remplacée par des subventions publiques d’un montant nettement inférieur, sans que le prix des appareils ne baisse ; il s’agit, selon elle, d’un cadeau fait à une industrie, aux bénéfices faramineux, entièrement délocalisée et qui ne crée donc aucun emploi sur le territoire national. L’ADAMI plaide pour une prise en compte des nouveaux usages (cloud computing) dans le calcul de la rémunération pour copie privée. Enfin, elle souhaite une réforme de la composition de la commission chargée d’arrêter les barèmes, consistant à exclure les industriels (qui ne sont que des « intermédiaires ») pour confier le pouvoir de décision aux représentants des ayants droit et des consommateurs. Métadonnées : « maîtriser les données, c’est détenir le pouvoir ». Les critiques formulées à l’encontre de la gestion collective (délais, coûts de gestion) sont en réalité imputables, pour partie, aux carences des diffuseurs (notamment les chaînes de télévision) dont les relevés de diffusion sont souvent très incomplets. En outre, l’ADAMI estime anormal de devoir payer pour accéder à la base de données des producteurs et demande une application des principes de l’Open Data aux bases de métadonnées. De plus, la puissance publique doit agir pour promouvoir un format de métadonnées souverain et qui serve l’intérêt général. Le risque est en effet grand qu’un opérateur privé type Google ou Apple impose son propre format. Il détiendrait alors un pouvoir absolu sur toute la chaîne d’exploitation des œuvres. L’Hadopi doit mourir, le CNM n’est pas mort… L’ADAMI se montre critique à l’égard du dispositif de réponse graduée : « on ne sait pas si le piratage a reculé grâce à l’Hadopi ou grâce à Deezer » ; « les artistes n’aiment pas punir ceux qui les aiment, même s’ils les aiment mal ». L’Hadopi « doit mourir d’elle-même grâce à l’attractivité de l’offre légale », qui privera le piratage de son intérêt. Le droit d’auteur doit s’adapter aux usages, et non l’inverse. En revanche, il manque aujourd’hui un organisme capable d’analyser le marché numérique et de fournir une expertise. L’Hadopi est outillée, cela pourrait être son rôle. S’agissant du projet de « Centre national de la musique », l’ADAMI estime qu’en dépit des différences entre les industries musicale et cinématographique, un soutien public renforcé à la filière musicale se justifie, mais qu’il ne faut pas confondre mesures d’urgence et structuration de la filière. Le projet n’est pas jeté aux oubliettes, il pourra renaître sous une forme différente, et s’appuyer sur des organismes existants tels que le Fonds pour la création musicale.
 
 <!-- p. 528 -->
-<!-- pied-page: 38 -->
 
 ###### ADEIC : ASSOCIATION DE DEFENSE D'EDUCATION ET D'INFORMATION DU CONSOMMATEUR
 
@@ -12756,7 +12310,6 @@ La relative stabilité des dépenses de biens culturels et de loisirs dans le bu
 La redevance pour copie privée (RCP) fait partie de ces mécanismes participant de l’exception culturelle, qui, bien que vertueux dans le principe, prêtent le flanc à la critique faute de pédagogie et/ou de transparence.
 
 <!-- p. 529 -->
-<!-- pied-page: 39 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -12781,7 +12334,6 @@ Entre autres avantages : la RCP permet une modération des prix des biens cultur
 - l’emploi des 25% de la RCP dédiés au financement de manifestations culturelles.
 
 <!-- p. 530 -->
-<!-- pied-page: 40 -->
 
 ###### AFDEL : ASSOCIATION FRANÇAISE DES EDITEURS DE LOGICIELS ET SOLUTIONS INTERNET
 
@@ -12794,7 +12346,6 @@ Audition du 04/12/2012 (audio) - Loïc RIVIERE, délégué général
 L’Association française des éditeurs de logiciels et solutions Internet représente la profession d’éditeur de logiciels et de solutions Internet en France. Elle rassemble 320 entreprises de toutes tailles, start-up, PME et grands groupes, qui « vivent et meurent au rythme de l’innovation ». « L'usage », au cœur de l'économie numérique. Les industries de l’informatique ont initié une révolution dans le rapport du public à la culture, en rendant possible la consultation des contenus en ligne : le public a désormais accès à un catalogue « inouï » de musique pour quelques euros par mois, les œuvres les plus diverses abondent dans la longue traîne, l’expérience utilisateur a été démultipliée avec les nouveaux modes de distribution et les nouveaux terminaux, etc. Qu’il s’agisse de livres, de vidéos ou de téléphonie, les premiers fournisseurs de services au monde sont aujourd’hui des éditeurs de logiciels. C’est aussi l’expérience de création qui a été démocratisée, avec la mise à disposition d’outils auparavant réservés à des élites. Et au-delà de l’évolution des usages, la notion « d’usage » elle-même a pris une importance inédite : l’ergonomie, le design et le marketing sont désormais au centre de la création de valeurs. Parmi les évolutions importantes, on note la valeur attribuée à l’accès aux contenus, plutôt qu’à la possession, comme dans le monde physique. Cette évolution est notamment due au développement des services de cloud computing. A moyen terme, toutefois, il sera toujours nécessaire de stocker un certain nombre de contenus sur les terminaux, compte tenu des contraintes posées par les usages en mobilité. L'exception culturelle face aux usages numériques. Dans le cinéma et dans l’audiovisuel, un des principes de « l’exception culturelle française » est que les acteurs de la diffusion contribuent de manière importante au financement de la création. L’évolution des usages remet en cause certains modes de diffusion et bouscule les équilibres de cet « échafaudage » qu’il s’agit de réinventer. En maintenant en l’état la chronologie des médias, qui fait notamment reposer le système sur le passage en salle, on perpétue une pensée « analogique ». Devoir attendre plusieurs mois, voire années, pour voir un film en vidéo à la demande, c’est comme ne pouvoir lire les informations d’actualité sur le web que plusieurs jours après leur parution en format papier ! Les gens sont empêchés de partager leur expérience. Le décalage créé en termes de sociabilité explique, pour partie, que le public se tourne vers une offre illégale, usage dont il devient facilement « accro », au-delà même de l’illicéité. Une offre légale doit donc émerger, qui soit capable de rivaliser avec l’attractivité de l’expérience utilisateur proposée par l’offre illégale. En musique, par exemple, l’offre légale est encore inférieure en termes de profondeur de catalogue, d’accès, de qualité de format et de services (notamment en ce qui concerne les paroles de chansons, très appréciées). L’offre légale souffre aussi d’un manque de moyens de valorisation. L’accent n’est pas assez mis sur le marketing et le « reste de l’écosystème » ne joue pas suffisamment le jeu. Les partenariats avec les opérateurs de télécommunications ont certes permis de toucher un parc d’abonnés important, mais l’adoption par les usagers reste trop faible au regard du potentiel. Lier politique industrielle et politique culturelle au niveau européen. Le réseau d’obligations réciproques entre les acteurs en place du fait de « l’exception culturelle » maintient un environnement peu favorable à l’innovation. Des acteurs de la distribution en ligne ont déjà disparu, d’autres, comme Deezer, réalisent des
 
 <!-- p. 531 -->
-<!-- pied-page: 41 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -12807,7 +12358,6 @@ profits encore « relatifs », en dépit de leur parc d’abonnés conséquent. 
 - On doit également s’interroger sur l’impact d’un élargissement incohérent de l’exception pour copie privée sur la notion de « sphère privée », le risque étant d’entretenir encore davantage la confusion qui peut exister dans l’esprit du consommateur entre usages licites et illicites. La prévalence du droit exclusif d’exploitation permettrait le développement de modèles économiques flexibles. Un titulaire de droit pourrait par exemple fixer le type d’usages qu’il souhaite autoriser dans le cadre de négociations avec le prestataire de service cloud, ainsi que la rémunération appropriée.
 
 <!-- p. 532 -->
-<!-- pied-page: 42 -->
 
 ###### ALPA : ASSOCIATION DE LUTTE CONTRE LA PIRATERIE AUDIOVISUELLE
 
@@ -12818,14 +12368,12 @@ Audition du 02/10/2012 (vidéo) - Nicolas SEYDOUX, président - Frédéric DELAC
 - 31% pour les chaînes de télévision, dont plus de la moitié (55%) pour Canal+ (soit 17% de la production cinématographique française). Le film est une œuvre unique dont la destination première est la salle. C’est pourquoi la chronologie est « consubstantielle » au cinéma, tant comme art que comme industrie. Aussi le cinéma est-il opposé à la licence globale, qui, précisément, signifie la suppression de la chronologie. Indispensable chronologie. Dans un contexte de multiplication à l’infini des images, le cinéma est plus que jamais condamné au succès. D’où la mise en place d’une chronologie de la diffusion sur différents médias. Elle est indispensable aussi bien à court qu’à moyen et long terme. Sur le court terme, c’est évident : comment la salle attirerait-elle les spectateurs si au même moment le spectacle était sur d’autres supports ? Sans la chronologie, Canal+ n’existe pas. Sans la chronologie, pas de préfinancement des films. Sur le moyen et long terme, cette chronologie permet à certains films de toucher encore leurs publics, trente ou quarante ans après leur réalisation. Certains proposent d’avoir une approche différenciée selon le type d’œuvres : favoriser une sortie plus rapide pour des œuvres qui n’auraient pas rencontré leur public ou qui auraient été peu disponibles en salle. A cela, il faut répondre qu’un échec dans une salle est presque toujours un échec sur les autres supports. Cette « modulation » dans la chronologie aurait donc un effet nul sur les profits des ayants droit. L’auteur, qui est payé au pourcentage sur son film, n’aurait pas beaucoup plus de ventes vidéo. D’ailleurs, nombre de ces films à faible public ne sont pas édités en DVD. La chronologie des médias aux Etats-Unis -uniquement contractuelle- est exactement la même que celle de la France. Ces deux seuls pays sont les seuls à avoir une cinématographie. Très rares succès. 2 films américains sur 7 sont rentables. En 2011, 20 films français ont réalisé 59% des entrées. Et 54% des films sortis en France ont attiré moins de 100 000 spectateurs, c’est-à-dire qu’ils ont engendré pour le distributeur une recette salle inférieure à 200 000 euros. L’écosystème du cinéma est fondé sur des moyens financiers très importants et des succès très rares, qui seuls permettent de continuer à produire des films. Si le cinéma français a pu devenir le deuxième cinéma du monde derrière le cinéma américain, tandis que le cinéma italien, par exemple s’est effondré en trente ans, cela est dû aux accords que la profession, avec le soutien des pouvoirs publics, a su trouver avec les chaînes, et notamment avec Canal+. La piraterie. Il y a 20 ans, de tous les pays européens, la France était celui où l’on piratait le moins. Cela parce que l’ALPA avait réussi à convaincre les services de police et de gendarmerie de poursuivre les commerçants
 
 <!-- p. 533 -->
-<!-- pied-page: 43 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 qui copiaient les films. En 2004, les progrès des technologies numérique aidant, le secteur de la musique commençait à être touché par le phénomène. Puis Internet a accéléré le développement du piratage, les téléchargements illicites concernent très majoritairement les films à succès, et non les films d’art et d’essai… Avec l’Internet sont apparus les fournisseurs d’accès. Ils ont réussi à convaincre Washington et Bruxelles qu’ils n’étaient que de simples « hébergeurs » alors qu’ils sont de véritables éditeurs. Que demande le cinéma ? Que ces nouveaux diffuseurs soient des partenaires financiers respectueux des règles d'un écosystème très particulier. L’écosystème du cinéma ce n’est pas : « tout, tout de suite, tout le temps » ; c’est : « un peu, au fur et à mesure. ». Les ventes vidéo en 2012 ont diminué de moitié par rapport à 2004. La vidéo est directement affectée par le téléchargement illicite, ce qui n’est pas le cas, actuellement de la diffusion en salle. Hadopi. Depuis que l’Hadopi exerce sa mission de surveillance (début 2011), le téléchargement pair à pair a baissé de plus de moitié. En 2011, 9 millions de procès-verbaux ont été adressé à l’Hadopi par l’ALPA. 700 000 mails et 75 000 lettres recommandées ont été envoyés aux internautes. Au bout du compte, seuls quelques dossiers ont été transmis à la Justice, ce qui est une preuve de l’efficacité de système. Concernant le streaming illégal, il y a eu différents types d’actions, la plus connue étant celle de la justice américaine à l’égard de MegaUpload. Mais la justice française a également été active avec notamment la condamnation de trois administrateurs de sites de streaming. Par ailleurs, grâce à l’ALPA, Google a déréférencé le site Allostreaming. Le week-end précédent le déréférencement, ce site avait un million de visites pendant le week-end : après le déréférencement, seulement 100 000.
 
 <!-- p. 534 -->
-<!-- pied-page: 44 -->
 
 ###### ALTAÏR : THINK TANK INDEPENDANT CONSACRE A LA CULTURE ET AUX MEDIAS
 
@@ -12854,7 +12402,6 @@ La puissance publique a une responsabilité fondamentale qui nécessite, face à
 L’ANN pourra lancer une série d’expérimentations d’envergure (Internet à 5 €, plate-forme publique, cloud, culture, streaming durable,…) qui permettront, comme le font tous les innovateurs du numérique, de « tester pour trouver » en fondant ses décisions sur des données fiables et en investissant progressivement au fur et à mesure des succès. Chaque expérimentation sera pilotée, pourra être arrêtée et évoluer.
 
 <!-- p. 535 -->
-<!-- pied-page: 45 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -12875,21 +12422,18 @@ L’ANN doit pouvoir proposer des outils à l’ensemble de la filière pour la 
 La puissance publique doit favoriser l’éducation au numérique dans l’enseignement scolaire, associée à l’éducation artistique et culturelle et, en amont, dans la formation des enseignants et professeurs. Le système éducatif a un rôle majeur à jouer dans la lutte contre l’inégalité numérique.
 
 <!-- p. 536 -->
-<!-- pied-page: 46 -->
 
 ###### AMAZON EUROPE
 
 Audition du 09/01/2013 (vidéo) - Andrew CECIL, directeur des relations publiques - Sabine ZYLBERBOGEN, directrice des affaires juridiques Amazon Europe est une entreprise de commerce électronique américaine, spécialisée dans la vente de tous types de produits culturels. La philosophie d'Amazon EU repose sur deux principes forts : 1- répondre aux attentes des clients : étendue de l'offre, qualité de l'expérience utilisateur, prix attractif. Les services offerts en matière de livraison (gratuité des frais de port, offre Amazon premium, livraison le jour même...) en sont une illustration ; 2- opérer en tant que société européenne : Amazon dispose de cinq sites web, tous accessibles à l'ensemble des clients, sans localisation imposée, et livre partout en Europe. Amazon est à la fois un commerçant en ligne et une place de marché pour des vendeurs tiers. Cette activité, en forte croissance, permet à des petits vendeurs (auto-entrepreneurs, par exemple) de bénéficier des infrastructures logistiques et informatiques d'Amazon. Cette entreprise investit en effet massivement dans la technologie, notamment le cloud computing (Amazon Web Services) et les algorithmes de recommandation. En France, Amazon emploie environ 5 000 personnes et compte 4 centres logistiques. Le site amazon.fr, lancé en 2000, deux ans après amazon.uk, propose une offre répartie en 23 catégories de produits. En 2011, Amazon a reversé plus de 100 millions d'euros de TVA au Trésor public français. A partir de 2015, les biens immatériels seront soumis au même régime que les biens matériels (application de la TVA du pays de résidence du consommateur). En ce qui concerne plus spécifiquement les produits culturels, Amazon propose une offre combinant les biens physiques et numériques. L'étendue de l'offre et l'expérience client permettent de valoriser les fonds de catalogue et la longue traine. Une grande partie des achats effectués sur Amazon ne se substituent pas à des achats qui auraient pu être effectués chez d'autres vendeurs, car ce sont des produits introuvables ailleurs. Amazon ne communique pas sur la rentabilité de ses différents segments d'activité. Le résultat financier, qui est public, est calculé globalement. Cela correspond à la volonté d'offrir au consommateur une offre globale sur un large éventail de produits. Dans le domaine du livre, le site propose (en stock ou sur commande) plus de 25 millions de références, dont 6 millions en français. Illustration du phénomène de longue traîne : en 2011, plus d'un million de titres ont été vendus en un seul exemplaire. Le Kindle (tablette liseuse) a été lancé en France en octobre 2011, et le Kindle Fire (qui propose, en plus de la fonction liseuse, d'autres services et applications) en septembre 2012. Ces tablettes permettent aujourd'hui d'accéder à plus d'un million et demi de titres, dont 87 000 en français. Les clients premium ont en outre accès à une bibliothèque de prêt d'environ 200 000 titres. Les livres achetés sur Amazon sont lisibles sur une grande variété de supports (ordinateurs, tablettes ou smartphones) de différentes marques ou systèmes d'exploitation ("Buy once, read everywhere"). Le nombre de copies dont chaque livre peut faire l'objet est plafonné. Le livre peut être partagé sur les réseaux sociaux, en revanche le système de prêt ne fonctionne qu'aux Etats-Unis. Des DRM sont apposés sur les fichiers uniquement si l'éditeur en décide ainsi.
 
 <!-- p. 537 -->
-<!-- pied-page: 47 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 La plupart des livres vendus aujourd'hui sont "homothétiques" des versions papier ; le marché du livre numérique enrichi est encore balbutiant. De manière générale, la définition de ce qu'est un livre (par opposition à une application, par exemple), est une question difficile à laquelle le code général des impôts s'efforce de répondre. Le service Kindle Direct Publishing offre aux écrivains un accès facilité à l'autoédition et leur permet de rencontrer leur public sans passer par le truchement d'un éditeur, dans le cadre d'un modèle économique attractif (70% des revenus reversés à l'auteur). Amazon ne remet nullement en cause le rôle des éditeurs ni celui des libraires, mais souligne que dans la chaîne du livre, ce sont l'auteur et le lecteur qui comptent avant tout. Dans le domaine de la musique, Amazon propose, directement ou en tant que place de marché, plus de 2 millions d'albums et plus de 23 millions de titres MP3. L'offre Amazon Cloud Player permet de stocker et de lire sur différents terminaux jusqu'à 250 titres dans l'offre gratuite, et jusqu'à 250 000 titres pour les clients payants.
 
 <!-- p. 538 -->
-<!-- pied-page: 48 -->
 
 ###### APC : ASSOCIATION DES PRODUCTEURS DE CINEMA
 
@@ -12906,14 +12450,12 @@ Audition du 18/10/2012 (vidéo)
 - la présentation et la diffusion à travers les différents canaux (salles, VàD, DVD, télévision, etc.). L’indépendance du producteur et le principe du préfinancement à travers une pluralité de sources (ce qui n’existe pas aux Etats-Unis) sont des garanties fortes de la liberté artistique des créateurs. Grâce à elles, le producteur, qui est généralement une très petite entreprise, ne dépend pas des recettes de l’exploitation commerciale du film pour que celui-ci puisse exister et n’a donc pas à avancer l’intégralité du budget du film sur ses fonds propres, ce qu’il ne pourrait pas faire en raison de l’importance des montants (le budget moyen d’un film en France est de 5,5 M€). Toutefois, l’exploitation est cruciale, notamment pour permettre de couvrir les frais généraux et le salaire du producteur, de rémunérer les auteurs (au-delà du minimum garanti) et les investisseurs. Un écosystème bâti autour de principes simples et efficaces. L’écosystème du cinéma français repose sur quatre grands principes : 1. Le coût d’accès au film, pour le consommateur, diminue avec le temps. 2. A chaque mode de diffusion correspond une fenêtre d’exclusivité, contrepartie d’une contribution au financement. 3. Tout agent économique qui exploite les films participe à leur financement (« cercle vertueux »). 4. Les soutiens du CNC sont répartis en fonction de critères de marché (droit de tirage) corrigés par des mécanismes de soutien à la diversité (dégressivité du droit de tirage, aides sélectives). Il faut préserver ces principes et y intégrer les nouveaux acteurs de la diffusion en ligne, qui doivent participer au système de financement (contribution au compte de soutien et préfinancement). Par exemple, un moyen d’inciter les services de vidéo à la demande (VàD) à participer au financement pourrait être de leur accorder des fenêtres d’exclusivité, même courtes. Une contribution des fabricants de terminaux, qui bénéficient d’un transfert de valeur, mériterait aussi d’être étudiée. L’APC est aussi attachée au principe de la gestion individuelle, qui préserve un lien étroit entre le producteur et l’exploitation de son film. Les accords professionnels, dont certains sont déjà signés ou en cours de négociation,
 
 <!-- p. 539 -->
-<!-- pied-page: 49 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 permettent de garantir la transparence des relations entre auteurs, producteurs, distributeurs et exploitants. S’agissant de l’exploitation en VàD payante à l’acte, le médiateur nommé par le président du CNC a remis son projet d’accord, qui prévoit un mécanisme d’option entre gestion individuelle et gestion collective. S’agissant de la VàD gratuite et de la VàD par abonnement, des solutions passant par une articulation entre ces modes de gestion peuvent être pertinentes. La lutte contre la piraterie : pas de solution miracle. Cet objectif reste prioritaire aux yeux de l’APC. Il passe par une combinaison de plusieurs actions. D’une part, la responsabilisation des usagers doit être maintenue ; la réponse graduée est de ce point de vue légitime et efficace, même si on peut envisager d’abandonner la sanction de suspension de l’abonnement Internet au profit d’amendes. L’APC propose d’étudier une extension de la réponse graduée aux actes effectués par les particuliers à partir des sites de streaming. D’autre part, il faut s’attaquer aux acteurs économiques qui tirent profit de la piraterie (sites de streaming par exemple). Cela passe notamment par une responsabilisation des régies publicitaires et des opérateurs de paiement en ligne. Le cloud computing doit continuer à obéir au régime du droit exclusif d’autoriser ou d’interdire. Le statut d’hébergeur ne s’applique pas aux opérateurs qui fournissent un espace de stockage « dans le nuage ». Développer l’offre légale. Elle est déjà riche, contrairement aux idées reçues. Le pourcentage des films sortis en salles qui sont ensuite rendus disponibles en VàD est au moins égal à celui des films qui sortent en DVD. Toutefois, des progrès sont encore à réaliser, en particulier s’agissant des films « de catalogue ». Il faut rétablir la territorialité fiscale et donc revenir sur la dérogation accordée au Luxembourg pour l’application de la TVA du pays de consommation qui entraîne un statu quo jusqu’en 2019 au lieu de 2015. La numérisation des catalogues doit être soutenue par un mécanisme d’aides publiques car les détenteurs des droits indépendants n’ont pas les moyens de la financer pour ce qui concerne les œuvres qui n’ont pas un potentiel d’exploitation substantiel ; or, le dispositif du Grand emprunt est inadapté aux contraintes des cataloguistes et le plan du CNC à cet égard est mis en cause par la ponction prévue dans le PLF pour 2013. Il faut un contrat pluriannuel avec le ministère de la Culture et de la Communication pour planifier cette numérisation, indiquant les moyens mis en œuvre. Il faut aussi améliorer l’ergonomie et l’éditorialisation des services de VàD, notamment ceux offerts par les fournisseurs d’accès Internet sur leurs box. Enfin, la consommation de VàD doit être mieux mesurée, sur le modèle de ce qui existe pour les entrées en salle (« CinéChiffres ») ; l’APC a fourni une étude de faisabilité en ce sens dans le cadre de RIAM. Assouplir la chronologie des médias. Il n’est pas normal que la « fenêtre VàD », qui s’ouvre quelques mois après la sortie en salle, se referme au moment où s’ouvrent les fenêtres télévisuelles ; cela génère une incompréhension et une frustration du public, qui est tenté alors de se tourner vers le piratage. Il faut, en outre, permettre des expérimentations, sous plusieurs conditions : accord de tous les maillons de la chaîne d’exploitation d’une œuvre donnée ; approche au cas par cas ; préservation de la fenêtre d’exploitation des films par les « salles » ; engagements de financer la création de la part des plates-formes de VàD à l’acte payante qui souhaiteraient bénéficier d’une expérimentation. En revanche, l’APC est sceptique à l’égard de certaines formes d’offre légale insuffisamment valorisantes pour les films : la VàD par abonnement, qui concurrence frontalement la télévision payante sans en assumer le niveau de préfinancement, la VàD gratuite financée par la publicité, qui n’offre pas aujourd’hui de modèle viable pour le cinéma … Pour l’APC, il existe par ailleurs une ligne rouge qui consisterait à changer les fenêtres elles-mêmes : par exemple, il n’est pas souhaitable d’avancer en même temps que la télévision payante la fenêtre des chaînes de « télévision gratuite » qui financeraient seules des films ; cela déstabiliserait la télévision payante, dont la contribution au financement est cruciale.
 
 <!-- p. 540 -->
-<!-- pied-page: 50 -->
 
 ###### API : ASSOCIATION DES PRODUCTEURS INDEPENDANTS DU CINEMA
 
@@ -12924,7 +12466,6 @@ Audition du 03/12/2012 (audio) - Nathanaël KARMITZ, directeur général de MK2 
 - Développer l’offre de films disponibles en ligne. La chronologie des médias, qui permet de maximiser l’exploitation financière des œuvres, est un mécanisme universel qui a fait ses preuves. Elle doit être protégée dans ses principes. Il conviendrait à ce titre de combler le vide juridique qui entoure la période d’exploitation précédant la sortie d’un film en salles nationales, en décrétant que c’est bien la sortie en salle qui déclenche toute la chronologie. Cette sortie n’est pas obligatoire pour autant : comme certains films sortaient directement en DVD, d’autres sortiront demain ou sortent déjà directement en vidéo à la demande. En outre, la chronologie a déjà connu une adaptation au numérique en 2009. Certes, la fermeture de la fenêtre d’exploitation de vidéo à la demande (VàD) pendant les fenêtres d’exploitation télévisuelles reste une source de confusion pour les usagers, alors que les DVD des mêmes films ne sont pas retirés des bacs dans les magasins. Cette pratique est liée aux sommes « convaincantes » versées par les chaînes afin de garantir une exclusivité d’exploitation. Une étude approfondie serait nécessaire à ce sujet, du moins pour les chaînes en clair, afin de savoir dans quelle mesure leurs revenus publicitaires seraient affectés si la VàD restait disponible pendant la diffusion télévisuelle.
 
 <!-- p. 541 -->
-<!-- pied-page: 51 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -12933,12 +12474,10 @@ La perception que l’offre de films en ligne serait insuffisante est en décala
 - Préserver ce qui fait la force du cinéma français. Cette force réside dans le mécanisme du fonds de soutien, qui a permis de préserver la vitalité de la production nationale. Des améliorations sont possibles : le soutien sélectif pourrait être rendu plus lisible, en affichant plus clairement ses objectifs et en motivant, puis en évaluant les attributions d’aides. Il faut notamment réfléchir au soutien qu’on souhaite apporter à la production en 3D et à l’animation. Le système de territorialisation des aides doit être préservé. Un consensus se dégage à ce sujet parmi les professionnels du cinéma et les homologues du CNC à l’échelle européenne, afin de contrer les attaques de la Commission européenne dans le cadre de la révision de la “Communication cinéma”. Le cadre territorial de cession de droits doit aussi être préservé. Les distributeurs nationaux restent les meilleurs exploitants des films, comme une étude l’a encore montré récemment. Une ouverture ne profiterait qu’aux studios américains.
 
 <!-- p. 542 -->
-<!-- pied-page: 52 -->
 
 Il faut ensuite combattre l’idée que les films les plus anciens mériteraient moins de protection que les films récents, sous prétexte qu’ils seraient amortis financièrement ou auraient vécu longtemps. Il faut préserver le cercle vertueux du financement de la création par les revenus des catalogues, dans la mesure où la production cinématographique se finance mal par le marché en France. Il s’agit de préserver aussi les intérêts des entreprises qui ont entrepris les numérisations parfois très coûteuses de des œuvres. Enfin, il conviendrait de renforcer la présence du cinéma à la télévision. Entre 1992 et 2010, la diffusion de films cinématographiques y a baissé de 50% sur les quatre premières chaînes et l’offre de ciné-club sur les chaînes du service public est toujours plus réduite. La programmation de films est aujourd’hui vécue comme un problème, alors qu’elle est une solution. Ainsi, les nouvelles chaînes de la TNT n’obtiennent-elles pas d’excellents scores avec le cinéma ? TF1 ne vient-il pas de reprogrammer Soa Case le dimanche soir ?
 
 <!-- p. 543 -->
-<!-- pied-page: 53 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -12947,12 +12486,10 @@ Mission Culture – Acte II Synthèses des auditions
 Audition du 02/10/2012 (vidéo) - Michel HAZANAVICIUS, président - Dante DESARTHE, vice-président - Jean-Paul SALOME, vice-président - Florence GASTAUD, déléguée générale L’exception culturelle. Qu’est-ce que l’exception culturelle à l’ère du numérique ? Quelle politique culturelle mettre en œuvre pour la préserver ? La dématérialisation des œuvres a complètement changé la donne. Les acteurs ont changé de rôle. Ceux qui étaient de simples consommateurs deviennent des éditeurs ou des distributeurs. La remise en cause de la Taxe sur les services de télévision par les fiscalistes de Bruxelles est significative : l’Union européenne tend à considérer les biens culturels comme une marchandise qui doit être soumise à la loi commune ; celle du marché. En France, grâce au soutien du CNC et à notre système de préfinancement, le cinéma n’est pas totalement soumis à cette loi. S’il l’était, on ne verrait pas 200 films français par an, mais au mieux une quarantaine. Hadopi : L’ARP a toujours considéré la lutte contre le téléchargement illégal comme une priorité pour empêcher la destruction de notre système de production. « Hadopi n’est qu’un garrot qui empêche qu’on se vide totalement de notre sang », mais elle a eu le mérite de dénoncer clairement le fait que le téléchargement sans autorisation est du vol ; l’objet dématérialisé n’y change rien. L’enjeu, c’est le financement des films. S’ils deviennent gratuits sur Internet alors il n’y aura plus d’argent pour financer les films. S’ils ne valent plus rien, plus personne n’investira dans le cinéma. Toute chose a son prix, sa valeur, son coût. Un film ne se fait pas gratuitement. Pourquoi devrait-il être vu sans rien payer ? La chronologie des médias et l’offre légale. L’ARP souhaite une réforme de la chronologie des médias qui soit utile à la circulation des films, notamment les plus « fragiles ». Imposer la SVoD à 36 mois quel que soit le film est un non-sens alors même qu’une centaine de films par an ne sont pas financés par les chaînes. Ce sont évidemment les films de la diversité, exigeant, et/ou à faible budget qui en pâtissent les premiers. Ils pourraient trouver leur public en étant rapidement disponibles sur les plates-formes, alors même que leur durée de vie en salles risque, la plupart du temps, d’être fort brève. Pour ces films, on pourrait imaginer une sortie simultanée en salle et sur une plate-forme VoD (Video on Demand), voire même anticipée sur VoD. Cela pourrait pallier le défaut de promotion du film à sa sortie en salle, surtout quand ce film ne sort que dans dix salles en France... Par ailleurs, grâce au système de géolocalisation, il serait utile de sortir le film en VàD (Vidéo à la demande) dans les zones où il n’y a pas de salle de cinéma. La VàD devrait aussi permettre aux Français de l’étranger de voir les films au moment de leur sortie en France, sans parler des publics étrangers eux-mêmes qui restent à conquérir par ce moyen. Au niveau européen. A Bruxelles, l’ARP appartient à un groupe composé de vendeurs, de distributeurs, d’agrégateurs de VoD. Il se livre à des expérimentations de sortie, pour une meilleure circulation des films. Il réfléchit, pour chaque territoire, à la meilleure la sortie, en choisissant le meilleur support. Il serait souhaitable que cette expérimentation soit tentée également sans attendre au niveau national en créant une commission ad hoc au CNC. De nombreux professionnels dont des FAI sont déjà prêts à y collaborer.
 
 <!-- p. 544 -->
-<!-- pied-page: 54 -->
 
 Pour optimiser l’audience des films et favoriser leur préfinancement -mais aussi pour résister à la concurrence des plates-formes américaines-, il faut travailler à l’émergence de plates-formes de SVoD européennes. Il faudrait également aligner le taux de TVA des produits numériques sur celui des autres biens culturels comme le livre papier. De plus, il faudrait lutter contre l’avantage concurrentiel des nouveaux opérateurs révisant la Directive SMA pour y intégrer ce qui devrait être des éditeurs (ex : Facebook qui a une offre VoD) Enfin, il faudrait fluidifier le régime des notifications des aides d’Etat à Bruxelles relatives au secteur culturel en faisant bénéficier d’un règlement général d’exemption par catégorie au même titre que les aides en faveur des PME, les aides à la recherche et au développement, les aides à la protection environnementales, les aides à l’emploi et à la formation et les aides à la finalité régionale (cf. le délai d’autorisation des régimes d’aides notifiées par le CNC). Il faut réformer les obligations des chaînes, définies en 1986, de manière à ce que les groupes de chaînes deviennent réellement des acteurs du numérique. Réfléchir aussi à la forme que doit prendre un service de VoD rattachée à une chaîne. Le public s’adressera de préférence à ceux qui sauront éditorialiser les œuvres et non en proposer uniquement une multitude en vrac (aujourd’hui, il n’y a que 6 000 films français proposés sur les plates-formes VoD…) Il faut distinguer les obligations d’investissement et les obligations de diffusion. Pour ce qui concerne la diffusion, mieux vaut passer à 20h30 sur France 4 qu’à minuit au mois d’août sur France 2. Plus généralement, les obligations doivent d’abord favoriser la diversité de la production cinématographique. La fiscalité numérique. L’ARP est favorable à l’établissement de franchises fiscales en échange d’un certain niveau de financement de la culture en général, pas seulement du cinéma. Reste à convaincre Itunes et Google… Une TVA à 5,5% serait accordée aux FAI qui s’engagent à financer à un certain niveau divers projets culturels. Par ailleurs, on pourrait trouver une nouvelle source de financement de la culture en modulant les tarifs de la bande passante. Par exemple : les FAI « consommant » le plus, payent le plus…
 
 <!-- p. 545 -->
-<!-- pied-page: 55 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -12967,12 +12504,10 @@ Audition du 11/01/2013 (vidéo)
 Le développement de l’offre légale de contenus en ligne passe d’abord par la numérisation des œuvres. Alors que les moyens de diffusion ont explosé, il est temps de leur fournir de la « matière ». A cet égard, ARTE regrette que l’Etat ait prélevé de l’argent sur les moyens du CNC prévus à ces fins. « Notre participation au développement de l’offre légale » : ARTE développe, en partenariat avec Universciné, un service de vidéo à la demande (VoD/VàD) comptant 2 000 œuvres disponibles destiné aux médiathèques locales ou universitaires. Une deuxième plate-forme est en projet, centrée sur l’éducation artistique. Le mécanisme de la chronologie des médias est indispensable si l’on souhaite maintenir un système de production artisanale « à la française » (« ce qui peut éventuellement être débattu »), où un producteur est en mesure de financer un film presque sans fonds propres. Alors que les dernières négociations avaient été « effroyables », la réforme de la chronologie est, de toute manière, un chantier qu’ARTE n’est pas pressé de rouvrir. Toutefois, lorsqu’aucune chaîne payante n’a pas contribué au financement d’une œuvre, en particulier, un documentaire, il conviendrait que sa diffusion sur une chaîne en clair puisse être avancée à la fenêtre des 10/12 mois. En ce qui concerne la fenêtre de VoD, il est prématuré de réfléchir à un raccourcissement tant que la dérogation à 3 mois n’aura pas trouvé d’usage. La fermeture et réouverture de la fenêtre, qui est le fruit de mauvaises pratiques de négociation, est cependant « incompréhensible » pour les internautes : « ce n’est pas une solution d’avenir ». L’emplacement de la SVoD dépend enfin entièrement de la propension des services à contribuer au préfinancement des œuvres. Un déploiement en parallèle de la télévision payante est envisageable. La réglementation audiovisuelle à l’heure du numérique ARTE souhaiterait que la reprise obligatoire (must-carry) des services de télévision publics soit étendue à la télévision de rattrapage. Personne ne peut assurer que les services d’ARTE seront toujours repris dans des conditions acceptables par les différents distributeurs, que l’arrivée de la télévision connectée rend toujours plus nombreux.
 
 <!-- p. 546 -->
-<!-- pied-page: 56 -->
 
 Véronique Cayla juge que la transition numérique pousse les instruments classiques de l’exception culturelle, comme les mécanismes de quotas ou les « jours interdits » à la télévision, sur la voie d’une « archaïsation rapide ». Anne Durupty nuance toutefois cette position : les obligations d’exposition sur les pages d’accueil des éditeurs de VoD se montrent « extrêmement efficaces » et l’impossibilité de soumettre YouTube à la régulation nationale ne doit pas servir de prétexte à la dérégulation des autres services. A l’heure où la rareté ne réside plus dans les moyens de diffusion, mais dans les moyens de production, la réglementation pesant sur les chaînes privées (relative aux liens capitalistiques avec les sociétés de production et aux parts de coproduction qui peuvent être détenues) n’est plus forcément adaptée. En ce qui concerne les nouveaux entrants issus de l’univers numérique, qui ne sont soumis à aucune régulation et « se moquent éperdument de notre diversité culturelle” », des efforts doivent être portés sur l’harmonisation des différents régimes de fiscalité à l’échelle européenne. La lutte contre le piratage Hadopi était une étape transitoire nécessaire, mais ses objectifs, ou au moins ses modalités, doivent être re-balayés, afin de s’attaquer aux vrais responsables du piratage, c’est-à-dire les acteurs tirant un profit financier de ces activités. La lutte contre la piraterie des œuvres audiovisuelles bénéficierait de l’adoption d’un système uniforme de watermarking. En tout état de cause, « le plus dur est fait » : on voit même renaître du consentement à payer pour les contenus au sein des jeunes générations. ARTE soutient un élargissement de l’assiette de la contribution à l’audiovisuel public sur le modèle de la récente réforme allemande, avec pour principes la neutralité technologique à l’égard des supports de diffusion et l’inclusion de toutes les résidences, principales et secondaires, dans le calcul.
 
 <!-- p. 547 -->
-<!-- pied-page: 57 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -12981,12 +12516,10 @@ Mission Culture – Acte II Synthèses des auditions
 Audition du 10/01/2013 (audio) - Giuseppe de MARTINO, président - Benoît TABAKA, secrétaire général Créée en 2007, l’ASIC défend l’Internet communautaire qui repose sur un lien fort entre services et utilisateurs. Elle a notamment pris position contre les atteintes à la neutralité du net, contre les projets de taxation destinés à financer les industries culturelles ou l’audiovisuel public, ou encore les remises en cause du statut de l’hébergeur. Afin de créer un environnement favorable au développement du commerce électronique, la directive du 8 juin 2000, qui concerne toute la chaîne du commerce électronique et non les seuls sites de e-commerce, a créé pour les hébergeurs un régime de responsabilité civile et pénale aménagée. Ce régime, loin d’organiser l’irresponsabilité des hébergeurs, les soumet à des obligations nombreuses et précises de traitement des notifications, de conservation des informations ou encore de réponses aux requêtes de la police. L’ASIC défend le maintien des règles existantes. La suppression du statut d'hébergeur se traduirait par la mise en œuvre des règles de la responsabilité civile de droit commun, fondées sur l’existence d’une faute, d’un préjudice et d’une relation de causalité entre les deux. Cela ne résoudrait rien et ferait resurgir les débats qui ont eu cours dans les années 1990 sur la définition des obligations de surveillance et de diligence de l’hébergeur. L’instauration d’une obligation de stay down (c’est-à-dire l’obligation non seulement de retirer les contenus notifiés, mais aussi de prévenir la réapparition de contenus équivalents ou similaires, qu'ils émanent du même utilisateur ou d'un autre), réclamée par certains, doit également être rejetée. La Cour de cassation a écarté cette interprétation de la directive et la Commission européenne s’apprête à en faire autant. On a tendance à oublier que le statut de l’hébergeur ne concerne pas seulement les atteintes à la propriété intellectuelle mais une multitude de corpus juridiques (protection de l’enfance, terrorisme, injure et diffamation…) Certains hébergeurs sont allés au-delà de ce que la loi exige. Des sites d’annonces ont signé des chartes pour lutter contre la contrefaçon de biens matériels ; des plates-formes vidéo se sont dotées de systèmes d’empreintes, permettant de détecter automatiquement les contenus mis en ligne sans autorisation et de déclencher l’application de la règle définie par l’ayant droit (retrait, maintien avec ou sans monétisation). Malheureusement, les ayants droit et leurs représentants n’utilisent pas suffisamment ces services offerts par les outils. La tentative de signer une charte, sur le modèle des UGC Principles (2007), n’a pas abouti, malgré deux ans de débats au CSPLA, et alors que cette charte était très peu contraignante pour les ayants droit. Ceux-ci restent trop peu au fait des outils technologiques existants et ne veulent pas assumer le coût ni le temps humain liés à l’utilisation de ces outils. Une solution pourrait être d’imposer, immédiatement après le mixage, le fingerprinting de toute œuvre cinématographique ou audiovisuelle, sous peine de suppression de l’aide accordée par le CNC. En la matière, il faut privilégier le soft law et les démarches partenariales volontaires plutôt que la contrainte légale. Le risque d’apparition de « passagers clandestins » ne jouant pas le jeu est assez théorique car le marché est relativement concentré autour de quelques acteurs dominants. La diversité des outils de reconnaissance (Audible Magic, Content ID, Signature…) n’est pas très complexe à gérer pour les ayants droit. Il faut éviter de figer dans la loi l’état de l’art du moment car les technologies évoluent rapidement.
 
 <!-- p. 548 -->
-<!-- pied-page: 58 -->
 
 L’autre enjeu clé concerne la numérisation et l’exploitation des œuvres. Selon un rapport récent de la Commission européenne, 20 millions d'heures de films, dont certains ont bénéficié d’aides publiques, ne sont toujours pas numérisées. La mobilisation des fonds du Grand emprunt pourrait contribuer à y remédier. L’analyse de rentabilité sur laquelle repose ce dispositif de soutien doit être assouplie, car nul ne peut prédire le potentiel économique d’une œuvre ni les formes futures de son exploitation numérique. On pourrait prioriser, dans ce programme de numérisation, les films pour lesquelles un nombre minimal d’internautes ont manifesté leur intérêt. Les budgets d’action culturelle des sociétés de gestion collective pourraient également financer la numérisation des œuvres. L’ASIC propose d’instaurer une obligation d'exploitation à la charge des ayants droit de l'audiovisuel et de la musique, sur le modèle de ce qui existe dans le livre : en cas de non-respect de cette obligation, l’auteur récupèrerait les droits et pourrait se tourner vers un autre producteur qui assumerait la numérisation et l’exploitation de l’œuvre. Elle souhaite également faire évoluer la chronologie des media, même si in fine la mise à disposition des œuvres relèvera toujours de la décision des ayants droit. Les plates-formes communautaires ne sont pas des services de média audiovisuels à la demande, car elles ne sont pas à l’origine des contenus et n’éditent pas un programme ou un catalogue. Ce sont des structures purement techniques grâce auxquelles des éditeurs peuvent diffuser leurs contenus, que ce soit gratuitement ou contre un paiement à l’acte. Elles agrègent des contenus produits ou fournis par d’autres, et reversent aux créateurs une fraction des revenus publicitaires générés. Depuis peu, certaines s’engagent toutefois dans le financement de la production et créent des studios d'enregistrement. Si ces plates-formes étaient contraintes de contribuer au compte de soutien du cinéma et de l’audiovisuel, elles devraient avoir accès aux programmes financés grâce à ce compte de soutien. Or, aujourd’hui, très peu de films de cinéma sont présents sur les plates-formes communautaires (en dehors des films du domaine public ou anciens, et des opérations promotionnelles de sortie sur Internet avant la sortie en salle). Le cinéma se tourne plus naturellement vers le paiement à l'acte ou l’abonnement que vers les modèles gratuits financés par la publicité. Les quotas d'exposition n’ont pas de sens sur Internet, car les services en ligne sont par construction propices à l’exposition de la diversité en général et des contenus français en particulier. L’enjeu réside bien plus dans la consommation (demande) que dans l’exposition (offre) : il faut développer les moteurs de recommandations, les algorithmes, les technologies de ciblage qui permettent une segmentation et une personnalisation de l’offre. Dans les modèles de diffusion non linéaire, c’est l’internaute qui décide des contenus qu’il consomme : il faut donc susciter son désir en offrant des contenus de qualité.
 
 <!-- p. 549 -->
-<!-- pied-page: 59 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -12995,7 +12528,6 @@ Mission Culture – Acte II Synthèses des auditions
 Audition du 21/11/2012 (audio) Gilles Babinet est multi-entrepreneur, ancien président du Conseil national du numérique (CNN), nommé digital champion de la France auprès de l’Union européenne par Fleur Pellerin, ministre déléguée à l’Économie numérique. Il constate plus de « convergence » que par le passé sur les questions qui animent la mission : « à un ou deux chiffons rouges près, le temps est mûr pour des avancées. » La défense de la notion « d’exception culturelle » fait beaucoup de tort à la France au sein des instances européennes, où elle est souvent perçue comme un moyen de demander des subsides, même lorsque les intentions sont bonnes. Il serait toutefois injuste d’opposer une « méchante » Commission - qui n’a pas forcément de position unifiée sur le sujet - et de « gentils » artistes français. Gilles Babinet se souvient avoir défendu la régulation d'Internet aux côtés de Neelie Kroes, dans le but de préserver les contenus culturels, face à 2 000 personnes issues du « monde du libre ». La loi qui s’applique dans le monde physique doit naturellement s’appliquer aussi sur Internet. Un Internet entièrement « libre » est une aberration et une hypocrisie. Les consommateurs utilisent effectivement Internet avant tout pour accéder à des contenus, mais attention à l’idée de taxer les fournisseurs d’accès au profit des industries culturelles, afin de réparer une sorte de « transfert de valeur ». Les consommateurs sont très sensibles au prix sur l’accès à Internet et pourraient se désabonner. On en reviendrait à financer une « culture de ghetto ». Cette sensibilité au prix vaut aussi pour les contenus culturels. Plutôt que la licence globale, la meilleure manière de faire baisser les prix serait la concurrence de marché. Pour cela, la masse de contenus piratés circulant librement doit être jugulée. Il n’y aurait rien de choquant à ce qu’Hadopi puisse s’en prendre aux moteurs de recherche, qui référencent trop bien l’offre illégale, ou aux sites de streaming, par exemple avec un pouvoir de blocage sur les URL : on le fait bien lorsqu’il s’agit de sites pédophiles. Mais avant de faire une loi Hadopi 2, faisons déjà en sorte que la loi existante soit bien appliquée : il est incroyable qu’il suffise de taper « film entier » dans YouTube pour accéder à des contenus sans autorisation. La coupure de l’accès Internet, au terme du dispositif de réponse graduée, est en tout cas une sanction trop forte, un système d’amendes forfaitaires graduées serait plus adapté. « Là où tout le monde va se réconcilier, c'est sur la qualité ». Pour augmenter la disposition des consommateurs à payer pour les contenus, les services proposés doivent être améliorés. Il n’existe toujours pas d’offre de musique ou de film de qualité 5.1 dans le numérique. Il n’existe pas non plus de plate-forme qui sache recommander des contenus en fonction de la consommation passée. Il y a un vaste champ inexploré pour des services de qualité. Les industries culturelles doivent s’adapter à l’évolution des usages : quand les nouveaux modèles seront mûrs, le piratage ne sera plus un problème. Le secteur de la musique est bien avancé, toutes sortes d’initiatives et de nouveaux services en émergent. Les contenus ont été repensés, l’offre devient riche et intéressante. La vidéo à la demande et le livre doivent suivre la même voie et imaginer les modèles d’abonnement et de freemium de demain. Hadopi aura permis aux industries culturelles de survivre- il est désormais temps d’engager des actions plus offensives, car le cheminement vers le numérique est inexorable. Quand bien même ce ne serait pas le cas, il vaut mieux pécher par excès et se préparer à un « tsunami ». Et la même valeur pourra être reconstruite: il suffirait de 5 millions de foyers abonnés à l’offre à 10 €/mois de Deezer pour retrouver les plus hauts niveaux de revenus historiques dans l’industrie de la musique. La chronologie des médias actuelle, conçue sans considération pour les nouveaux usages liés à Internet, doit être dépoussiérée. La France est un îlot qui rétrécit chaque jour, alors que le climat se réchauffe et que la mer monte, puis viendra la vague, qui s’appellera Apple TV ou Google TV. Certes, Canal+ dépense beaucoup d’argent pour le cinéma français, mais il commet une erreur en fermant ainsi l’accès à ses catalogues. Une superbe offre de VàD serait possible. Mais « ce n'est pas Canal+ qui va le faire, Internet existe depuis 15 ans et ils ne l'ont pas fait ». Sur le long terme, on peut imaginer une vidéo à la demande simultanée à la sortie des films en salle, avec des contrats d’exclusivité payés chèrement par de nouveaux diffuseurs. Mais dans l’immédiat, DailyMotion n’en a pas les moyens financiers et « on ne peut pas tout laisser à France Télécom non plus ». Des acteurs innovants doivent prendre le relais, ce qui nécessitera du temps. Le plus difficile est de concevoir le modèle qui permettra d’assurer les années de transition. Il n’est pas facile d’imaginer le rôle que peut tenir la puissance publique dans ces différentes évolutions. Au minimum, les dispositifs d’aide, qui sont un « bazar inimaginable », doivent être simplifiés. Le ministère de la Culture et de la Communication devrait aussi davantage s’intéresser aux arts numériques.
 
 <!-- p. 551 -->
-<!-- pied-page: 61 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -13018,7 +12550,6 @@ Audition du 03/10/2012 (audio) L’importance des transformations liées au num�
 - Le développement de plates-formes thématiques et d’offres de niche permettrait de revaloriser les contenus. Soit les grands monopoles prennent le travail en charge, « soit on peut le faire ».
 
 <!-- p. 552 -->
-<!-- pied-page: 62 -->
 
 ###### FRANÇOISE BENHAMOU : PROFESSEUR DES UNIVERSITES, SPECIALISTE D’ECONOMIE DE LA
 
@@ -13029,28 +12560,24 @@ Audition du 24/10/2012 (audio) Quelques éléments biographiques : Françoise Be
 [^1]: 1 Lors de cette audition, elle s’est exprimée en tant que spécialiste d'économie de la culture, et non en tant que membre de l'Arcep.
 
 <!-- p. 553 -->
-<!-- pied-page: 63 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 Réflexions sur le droit d’auteur : quid de l’instauration d’un domaine public payant ? Le droit d’auteur n’a cessé de s’étendre dans son champ et dans sa durée. Or cela n’est en rien incitatif à la création, alors qu’il s’agit de la principale motivation économique de l’instauration du droit de la propriété intellectuelle. Ne pourrait-on pas envisager une réflexion de long terme sur un raccourcissement de la durée des droits d’auteur et sur la création d’un domaine public payant pendant une certaine durée permettant ainsi de financer la création, comme l’avait proposé Victor Hugo ? Un autre point essentiel de la réflexion doit porter sur la manière de recréer du consentement à payer. Le dispositif actuel a conduit à assimiler la piraterie organisée et les pirates occasionnels. Ce qui importe, c’est de récréer du consentement payé, comme l’a développé de manière détaillée F. Benhamou lors de cette audition. En sus de l’enregistrement audio de cette audition, et pour aller plus loin : la tribune de F. Benhamou parue dans Le Monde en date du 12 octobre 2012, Refonder l’économie de la culture.
 
 <!-- p. 554 -->
-<!-- pied-page: 64 -->
 
 ###### MARIE-CHRISTINE BLANDIN : SENATRICE DU NORD. PRESIDENTE DE LA COMMISSION DE LA CULTURE, ÉDUCATION ET COMMUNICATION
 
 Audition du 21/12/2012 (audio) La Culture est avant tout partage et transmission. La démocratisation culturelle, de Malraux à Lang en passant par leurs successeurs, a certes équipée tout le territoire et accru l’offre mais peine à mobiliser de nouveaux publics, alors qu’elle s'est bien incarnée dans l'accès numérique. Si la démocratisation culturelle demeure encore injuste, en raison de fractures territoriales, l’accès est aujourd’hui largement moins discriminant socialement et accroit la diversité. Dans ce contexte, il est nécessaire de construire avec l’ensemble des acteurs un modèle qui tienne deux exigences : la fluidité et le foisonnement de la culture d’une part, la rémunération de la création, d’autre part. Il ne s’agit pas d’adopter une position défensive et un arsenal répressif qui tourne le dos au présent et aux pratiques réelles. Il convient de construire un modèle adapté au numérique. Les porte-paroles des industries culturelles citent beaucoup plus facilement Beaumarchais qu'ils ne citent la Loi Le Chapelier 1791. « Cependant, comme il est extrêmement juste que les hommes qui cultivent le domaine de la pensée tirent quelques fruits de leur travail, il faut que, pendant toute leur vie et quelques années après leur mort, personne ne puisse, sans leur consentement, disposer du produit de leur génie. Mais aussi, après le délai fixé, la propriété du public commence, et tout le monde doit pouvoir imprimer, publier les ouvrages qui ont contribué à éclairer l'esprit humain. » Alors que les lobbies des industries culturelles aiment à citer la première phrase de la Loi Le Chapelier, ils en oublient la seconde en allongeant continuellement l’arrivée des œuvres dans le domaine public… Des textes répressifs adoptés dans un environnement biaisé. Les textes répressifs adoptés successivement l’ont été dans des contextes biaisés. D’une part, dans un discours de culture abusive où les jeunes ont été tous considérés comme des délinquants. D’autre part, dans un contexte où les éditeurs de musique demeuraient adossés aux anciens modèles des supports. Enfin, dans un contexte général de somnolence d’un ministère de la Culture et de la Communication qui a tardé à installer une plate-forme légale, et d’une Hadopi qui a adopté un label PUR très peu lisible. Au-delà, le principe de droit français a été particulièrement atteint dans tout le processus mis en œuvre par la Hadopi : repérage des pirates par des détectives de l’Internet incitant à la fraude, mise en œuvre de la sanction par un opérateur privé (le FAI), preuve de sa non-culpabilité via la mise en place d’un anti-virus bénéfique à Microsoft. En l’absence de réponse éthique, quantitative, qualitative, l'imagination et les détournements seront infinis. Aucune leçon n’a été tirée des essais infructueux, allant de Dadvsi à Hadopi, comme des déferrements en justice de Naspter jusqu’au streaming. Pourtant, en l’absence de réponse adaptée, l'imagination et les détournements seront infinis comme le montre la réponse artisanale dans plusieurs quartiers de Lille, où scellé dans le mur, un branchement pour clé Usb invite à vider au travers du béton sa musique et à y puiser d'autres morceaux. Il convient pour la mission « Culture Acte-2 » de différencier le libre de la vraie contrefaçon, de sécuriser les échanges coopératifs, le logiciel libre, les biens communs, les citoyens créateurs qui s'émancipent du statut unique de consommateur où on voudrait les enfermer. Il faut faire de concert le droit de partager sans but lucratif et le devoir de trouver des ressources supplémentaires pour la création. La licence globale constitue une option à étudier. S’il était donné l’obligation fiscale aux opérateurs de payer 1 € par abonné d'une part, et d'autre part à l'abonné d'augmenter son abonnement de 4 €, le compte serait suffisant pour rémunérer la création. Enfin, il est nécessaire de tourner la page de la Hadopi et de développer l’offre légale. L'accès aux œuvres est une mission de service public et les possibilités d'échanges aussi.
 
 <!-- p. 555 -->
-<!-- pied-page: 65 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 Les photographes, une profession particulièrement spoliée. Le secteur de la photographie constitue le secteur culturel le plus spolié. En dehors du numérique, 80% des photos des grands magazines n'amènent aucun argent à leur auteur, soit que les magazines apposent la mention D.R. (droits réservés) sous les images, soit qu’ils n’apportent aucune mention. Dans le numérique, les photos sur Internet se diffusent en un clic sans aucune sécurité juridique, permettant la dissémination de photos à des fins commerciales. Etant leurs propres diffuseurs, les photographes ne bénéficient pas du poids dont peuvent bénéficier d’autres industries culturelles, comme la musique ou le cinéma. Il est nécessaire de débloquer quelques millions pour pouvoir créer une banque de données qui soit la référence des œuvres. La diversité culturelle à l’ère numérique, au cœur des travaux du Sénat. Depuis le vote de la loi Création et Internet, la Commission de la Culture a poursuivi la réflexion avec de nombreuses tables rondes sur les conséquences du numérique dans le secteur culturel. Le groupe Médias et nouvelles technologies s'est également penché sur la fiscalité du numérique et les effets sociétaux de la révolution du numérique. Un consensus se dégage parmi les membres de la Commission pour considérer la propriété artistique à la française et les droits d'auteur qui y sont rattachés comme un acquis auquel le numérique ne saurait faire obstacle. Le droit d’auteur existe quelques soient les supports. L'évolution technologique a toujours contraint le pouvoir politique à élaborer des règles adaptées, suscitant à la fois la peur du saut dans l'inconnu et un débat sur les supports. L'ensemble des partenaires souhaite une création foisonnante et libre, des auteurs respectés et rémunérés, et considèrent que ce n'est pas aux tuyaux intermédiaires de dire l'Alpha et l'Oméga de la culture et de ses modes de protection. La Commission de la Culture a, à plusieurs reprises, signalé l'urgence d'une réforme de la fiscalité numérique française et européenne. L'absence d’harmonisation fiscale au sein de l'union européenne incite les grands acteurs d'Internet à recourir à une véritable concurrence fiscale. Cette stratégie confère à ces opérateurs américains des avantages permettant des pratiques prédatrices. Bruxelles doit mieux tenir compte des dégâts qu'entrainent la destruction de valeurs créées par cette situation, ceci tant pour les secteurs culturels, créateurs et industries confondus, que pour le budget de l'Etat, car ce dernier est privé d'une source croissante de revenus, issus de la TVA sur les achats de biens et services culturels et évalué à près de 600 millions d'euros pour 2014 et de l’impôt sur les sociétés à hauteur de 500 millions d'euros. Une harmonisation fiscale est indispensable. Le Sénat a appelé notamment à une révision rapide de la directive TVA, relative aux services électroniques. Plus généralement, la résolution européenne 565 du Sénat, adoptée en 2011 à l'initiative de la Commission de la Culture visait à convaincre la Commission européenne et les Etats membres de l'Union de la nécessité de garantir concrètement la diversité culturelle à l'ère numérique. Enfin, le 19 juillet 2012, M. Marini a déposé une proposition de loi sur une fiscalité numérique neutre et équitable. Elle sera examinée par le Sénat le 31 janvier 2013. La Commission Culture s'en est saisi pour avis.
 
 <!-- p. 556 -->
-<!-- pied-page: 66 -->
 
 ###### PATRICK BLOCHE : PRESIDENT DE LA COMMISSION DES AFFAIRES CULTURELLES ET DE
 
@@ -13059,14 +12586,12 @@ Les photographes, une profession particulièrement spoliée. Le secteur de la ph
 Audition du 24/01/2013 (vidéo) Un législateur actif face aux mutations engendrées par le numérique. Dans le nouveau contexte numérique, le secteur culturel est dans une période de transition où des intérêts inévitablement contradictoires s'expriment. Alors que des acteurs majeurs souhaitent retarder le changement dans une logique protectionniste, le législateur n'est pas demeuré inerte face à ces évolutions technologiques. La loi Lang de 1985 avait créé une exception au droit d’auteur dont la redevance pour copie privée constituait la contrepartie. Cette dernière avoisine aujourd'hui les 200 millions d'euros et constitue un apport financier essentiel aux manifestations culturelles dans les territoires via le mécanisme dit des « 25% » qui profite chaque année à plus de 5 000 manifestations. Le législateur a récemment étendu le prix unique du livre aux livres numériques, revendiquant au niveau européen la clause d'extraterritorialité, dans un contexte où le livre en ligne est investi à 50% par Amazon. Il a impulsé la numérisation des salles de cinéma et assuré chaque année au CNC les moyens de numériser les œuvres du patrimoine cinématographique en maintenant son mode de financement vertueux. Enfin, le législateur, et notamment le groupe socialiste, s'est opposé aux lois Dadvsi et Hadopi, considérant que celles-ci ne proposaient aucun modèle alternatif adapté de financement de la création. Alors que le gouvernement a lancé ces derniers mois un certain nombre de missions, il s’agit pour le législateur de trouver les moyens de concilier financement pérenne de la création et accès élargi aux contenus culturels. Des modes de financement de la création nécessairement diversifiés. Lors des débats Dadvsi ou Hadopi, les modèles de la licence globale puis de la contribution créative avaient été proposés. Sans constituer nécessairement en 2013 les réponses les mieux adaptées à la transition numérique compte tenu du développement de l’offre légale, la mission doit réfléchir à de nouveaux modèles de financement substitutifs. En effet, il faut en chaque domaine trouver des modèles de financement qui soient adaptés aux modèles économiques sectoriels. Ainsi, la question du prix unique du livre est majeure pour le livre numérique. Pour la musique, secteur le moins aidé par les pouvoirs publics et le premier touché par la révolution technologique, des dispositifs nouveaux sont à trouver et il conviendra de redéfinir le périmètre et les missions du Centre National de la Musique (CNM), victime temporaire du souci majeur de réduction des déficits publics. Enfin, s'agissant du cinéma, celui-ci dispose d'un dispositif vertueux alimenté par trois taxes affectées au compte de soutien et les obligations des chaînes. Le législateur a pu être entreprenant en améliorant sensiblement le crédit d'impôt cinéma, lors des dernières discussions budgétaires. Le crédit d'impôt musique a pu également à cette occasion être amélioré afin qu'il soit utilisé par les labels indépendants. Franchir une étape décisive en réconciliant les créateurs et les internautes. Après les polémiques suscitées par les débats sur les lois Dadvsi et Hadopi, il est nécessaire de réconcilier les artistes et leur public. L’Hadopi, par son maigre bilan et dès lors son inutilité, est sortie du débat public. La loi, de par des dispositions pénales que nous jugeons exorbitantes eu égard au droit des personnes, doit être abrogée au bénéfice d’un retour au droit commun. Le juge sera en effet parfaitement à même de distinguer entre téléchargement illégal et parfois accidentel, et contrefaçon. Il s’agit de développer aujourd’hui une approche positive et de prendre en compte la réalité des usages des internautes en libérant les catalogues et en rendant l'accès aux œuvres recherchées plus aisées. En effet, plus l’offre légale se développera, plus le téléchargement illégal verra son attrait diminuer.
 
 <!-- p. 557 -->
-<!-- pied-page: 67 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 Maintenir une régulation souple de l’Internet. La loi LCEN, en assurant une responsabilité différenciée entre hébergeur et éditeur, constitue aujourd’hui un dispositif équilibré. Plutôt que modifier cette chaîne de responsabilité, il convient de se rapprocher de la régulation de la presse écrite plus que de la régulation de l'audiovisuel. Il s’agit en effet, parce qu’Internet n’est pas un espace de non-droit, d’offrir un certain nombre de garanties tout en restant dans le droit commun, mieux à même de garantir la liberté d’expression et d’en sanctionner les abus. Ainsi, si un hébergeur est à un moment considéré comme un éditeur, il pourra voir sa responsabilité engagée sur la base d’une responsabilité éditoriale. De la même façon, la chronologie des médias doit disposer d’un cadre souple, propice à des expérimentations. Il convient par ailleurs de ne pas fragiliser les exploitants de salles de cinéma alors que la hausse de la TVA à 10% sur le billet de cinéma pourrait les affecter si elle était confirmée. Le cœur de la régulation de l’Internet réside en outre dans la redistribution équitable de la valeur créée. S’il ne faut pas entrer dans une démarche principielle consistant en l’ajout de droits d’auteur ou voisins nouveaux, il s’agit de trouver les outils de nature économique susceptibles d’assurer une juste répartition sur l’ensemble de la chaîne de valeur. Enfin, le principe de neutralité du net, qui doit être inscrit dans la loi, constitue la garantie d’un Internet égalitaire et libre.
 
 <!-- p. 558 -->
-<!-- pied-page: 68 -->
 
 ###### BOUYGUES TELECOM : OPERATEUR DE TELECOMMUNICATIONS FRANÇAIS, FILIALE DU GROUPE BOUYGUES
 
@@ -13095,7 +12620,6 @@ Les opérateurs assurent aussi une fonction de « tiers de confiance » et de m�
 Pour une part, les stratégies industrielles des acteurs de « l’over the top » (OTT) contribuent à fragiliser la diversité culturelle. Les OTT échappent d'abord en grande partie aux obligations de financement et d'exposition de la création, puisque les services dits hybrides sont assimilés à des hébergeurs. Les OTT mettent également en œuvre des stratégies fiscales élaborées, fondées sur des déplacements de matière imposable
 
 <!-- p. 559 -->
-<!-- pied-page: 69 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -13114,7 +12638,6 @@ La chronologie des médias, au cœur du financement des œuvres, doit être pré
 - en étudiant la possibilité d’autoriser, sous certaines conditions, l’exploitation des films en VàD (à l’acte) de manière continue entre 4 et 36 mois. Enfin, il faut favoriser la circulation des œuvres, seule à même de stimuler la création et de contribuer à sécuriser les revenus des créateurs. Il faut d'abord soutenir les programmes de numérisation des films, interdire les exclusivités en VàD et VàDA et s’assurer du caractère non-discriminatoire de leur reprise sur les plates-formes. L’accès aux œuvres doit rester aussi simple que possible, car la lisibilité des offres est une composante-clé de leur attractivité. C’est pourquoi il convient de proscrire les dispositions visant à introduire un must-carry des boutiques de VàD sur les box : outre que ces obligations sont inutiles si les exclusivités sont interdites, elles nuisent à l’expérience client en compliquant les offres. En tout état de cause, une telle mesure devrait également s’imposer à l’ensemble des supports (box, décodeurs, consoles, smartphones et tablettes). Enfin, il faut particulièrement encourager la mise en place de plates-formes de VàDA innovantes.
 
 <!-- p. 561 -->
-<!-- pied-page: 71 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -13137,12 +12660,10 @@ Audition du 17/12/2012 (vidéo)
 Canal+ est la première chaîne de télévision généraliste nationale française privée à péage, axée sur le cinéma et le sport. Canal+ est une filiale du groupe Vivendi. La chronologie des médias : toute modification ne doit pas remettre en cause sa philosophie et son objectif initial. Ce dispositif vise en effet à maximiser la valeur d’une œuvre tout au long de son exploitation par des fenêtres successives. Il n’est pas spécifique à la France, même s’il repose plutôt sur une négociation de gré à gré dans les autres pays, alors qu’il repose sur la loi en France. La notion d’étanchéité des fenêtres dont on entend parler ces jours-ci ne veut rien dire : il faut parler d’exclusivité des droits, notion sur laquelle repose le modèle économique de chacun des acteurs. Cela n’aurait pas de sens de laisser ouverte la fenêtre de la vidéo à la demande à l’acte en parallèle de la chaîne payante, car de toute façon, la consommation en vidéo à la demande à l’acte se concentre pour près de 80% dans les trois premiers mois. Le seul résultat serait de parasiter les autres acteurs. Toute modification de la chronologie des médias doit avoir pour objectif de maximiser la valeur de l’œuvre. Enfin, les modifications ne doivent pas être circonstancielles, mais globales. Lors de cette audition, le groupe Canal Plus a souligné son hostilité aux expérimentations, qui sont « inefficaces » (effet de loupe) et « perturbantes ». La lutte contre le piratage doit prendre en compte le streaming. Il s’agit d’une véritable préoccupation, alors que les hébergeurs bénéficient d’un statut protecteur en termes de responsabilité. Il faudrait donc réfléchir sur la qualification de certaines de leurs activités comme éditeur, ou encore voir comment les responsabiliser davantage lorsqu’ils mettent en place des outils qui facilitent le piratage (reprise simultanée d’un signal de télévision) ou lorsqu’ils font la promotion de contenus contrefaits. Ce chantier est un chantier de droit communautaire. On pourrait également réfléchir sur les moyens de simplifier les procédures de notification de contenus illicites et de ne pas faire peser la charge de la preuve sur l’ayant droit ou le diffuseur. S’agissant de la Hadopi, il importe de conserver un volet de responsabilisation des usagers, tout en étendant les missions de cette autorité au streaming. Une réflexion devrait également être menée sur la poursuite de ceux qui font un usage commercial de la piraterie et sur le renforcement de la coopération internationale. En matière fiscale, en dehors des enjeux d’équité fiscale, la hausse envisagée du taux de TVA sur les services de télévisions payantes représente une menace pour le secteur. Ce taux pourrait passer de 5,5% à 10% en 2014. Dans le contexte concurrentiel actuel, cette hausse de taux de TVA ne pourrait être compensée par une hausse de prix et se traduirait in fine par une réduction de la contribution au financement de la création.
 
 <!-- p. 562 -->
-<!-- pied-page: 72 -->
 
 La régulation audiovisuelle est battue en brèche par l’arrivée de la télévision connectée. Si les obligations de production ont un sens, la notion d’obligations de diffusion devient obsolète dans un monde qui n’est plus linéaire. Il faut donc les assouplir. En particulier, les obligations des chaînes thématiques devraient être simplifiées au regard de la concurrence des SMAD (services de médias audiovisuels à la demande). Enfin, pour les groupements de chaînes, il faudrait autoriser la mutualisation des obligations de diffusion. Le principe même de la copie privée est louable (assurer la rémunération des ayants droit pour des utilisations dans le cercle de famille) mais ses modalités doivent être revues : les tarifs pratiqués sont excessifs et non proportionnés aux usages ; le poids des ayants droit dans la Commission « copie privée » est beaucoup trop important. En matière de financement de la création, l’enjeu est de parvenir à financer des œuvres de classe mondiale. Actuellement, la production est atomisée et sous financée. Il faut chercher des compléments de financement (pré financement) auprès d’acteurs internationaux, voire envisager des financements par de nouveaux secteurs comme la publicité, pour des secteurs jusqu’ici interdits comme la grande distribution. De même, les chaînes de télévisions devraient pouvoir être intéressées au succès commercial des œuvres qu’elles ont financées. Il est urgent de lancer une discussion interprofessionnelle sur le sujet. De même, ne pourrait-on pas rouvrir le sujet des coupures de publicité à la télévision dans les œuvres afin de générer davantage de recettes publicitaires ?
 
 <!-- p. 563 -->
-<!-- pied-page: 73 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -13171,7 +12692,6 @@ Quelques mots sur Cap digital. Créé en 2006, Cap Digital est le pôle de comp�
 [^2]: 2 Lors de cette audition, le président du SPIIL a précisé qu’il avait souhaité faire entendre la voix du SPIIL via Cap Digital plutôt que par une audition distincte.
 
 <!-- p. 565 -->
-<!-- pied-page: 75 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -13204,12 +12724,10 @@ Audition commune du 22/01/2013 (vidéo)
 - une opacité sur les remontées de droits et sur l’utilisation des sommes perçues, même si un tableau de bord trimestriel des perceptions a finalement été mis en place après des demandes insistantes. Au final, si les associations de consommateurs sont d’accord avec un principe de financement de l’exception culturelle française, le système actuel de la copie privée doit être repensé tant dans son fonctionnement que dans son niveau de perception qui est un des plus hauts d’Europe. Les associations veulent pouvoir peser davantage aussi bien sur le calcul du préjudice que sur le niveau de perception globale. Les intérêts des consommateurs ne doivent pas être confondus avec ceux des industriels, une baisse de la rémunération pour copie privée devant se traduire dans les faits par une baisse du prix de vente des supports concernés.
 
 <!-- p. 566 -->
-<!-- pied-page: 76 -->
 
 L’offre culturelle numérique légale n’est pas assez attractive pour le consommateur du fait de son manque de variété, de son prix et du manque d’interopérabilité occasionné par les mesures de protection. L’attractivité semble en effet assez faible lorsqu’un livre de poche est deux fois moins cher qu’un livre numérique. De même, peu de livres sont disponibles en version numérique et on ne peut pas les prêter à un ami, comme on le ferait pour un livre papier. La CLCV pense que si le rôle pédagogique d’Hadopi permet de rappeler à chacun les règles à respecter, son rôle de sanction ne semble pas compris et pas accepté par un certain nombre d’internautes. Sans haut débit, l’accès de tous à la culture est impossible. La fracture numérique est une réalité aussi bien dans les zones rurales que dans certaines communes du bassin parisien. Il faut préserver la capacité d’investissement des opérateurs afin de permettre de réduire cette fracture. Des sources de financements doivent être recherchées tout en préservant le pouvoir d’achat des consommateurs qui est déjà mis à rude épreuve. Une piste intéressante consisterait à taxer des fournisseurs de contenus tels que YouTube qui sont des gros consommateurs de bande passante et s’enrichissent grâce à l’augmentation du trafic.
 
 <!-- p. 567 -->
-<!-- pied-page: 77 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -13226,7 +12744,6 @@ La compétitivité-coût de la production n’est plus à démontrer quand elle 
 Auparavant, une production audiovisuelle était financée quasi-intégralement par un seul acteur, le diffuseur principal. Mais avec la fragmentation des chaînes et des audiences, ce modèle n’est plus possible. Il faut donc chercher de multiples sources de financement ; certains se désengagent même du préfinancement et achètent la production une fois achevée, ce qui est moins risqué. Alors que le modèle du préfinancement est menacé, la participation de tous les nouveaux acteurs à l’écosystème de la filière audiovisuelle est nécessaire afin que s’enclenche un cercle vertueux. La place de la télévision de rattrapage dans l’offre légale : un enjeu à ne pas négliger. La télévision de rattrapage est disponible sur une durée de 7 jours en France contre 48 heures dans d’autres pays de l’Union européenne. Avec le système de multidiffusion, le télénaute peut à tout moment accéder à un nombre d’épisodes considérable d’une même série sans payer. On ne souligne pas assez que cela cannibalise les sites de vidéo à la demande : l’offre jeunesse d’Orange a cessé pour cette raison. Il faut se reposer la question de la durée de la télévision de rattrapage, d’autant que celle-ci n’est pas monétisée. Il faut poser le débat sur la neutralité du net et mettre en place une contribution pour usage de la bande passante comme nouveau vecteur de financement Ce principe sert trop souvent de protection à des acteurs qui ne sont pas régulés : « c’est une imposture ! ». Les flux de vidéo sont pris en charge par les opérateurs de télécommunication : ceux-ci devraient exiger une contrepartie financière des sites qui diffusent des contenus intensifs en bande passante et qui en obtiennent une rétribution. Les opérateurs de télécommunication pourraient reverser une fraction de ces sommes aux producteurs, pour lesquels cela constituerait une source complémentaire de financement. De cette manière, on s’affranchit de la difficulté pour l’autorité fiscale à appréhender le chiffre d’affaires de ces nouveaux acteurs du numérique dont le siège n’est pas implanté en France et dont l’activité est dématérialisée. Plusieurs centaines de millions d’euros de recettes sont en jeu.
 
 <!-- p. 568 -->
-<!-- pied-page: 78 -->
 
 ###### La question du partage de revenus avec les acteurs over the top
 
@@ -13239,7 +12756,6 @@ L’animation a été soutenue dans le passé afin de lutter contre la prédomin
 - une nouvelle dynamique d’écriture, - le développement de la série, indispensable dans un marché de plus en plus concurrentiel, - le crédit d’impôt pour les coproductions internationales. Mais il faut faire un travail de fond sur le développement de formats exportables, avec notamment des séries longues de journée ou d’accès (ex : Sous le Soleil) et davantage de co-productions internationales (ex : XIII, Les Borgia). Concernant les programmes de flux, le soutien au développement de formats originaux est un levier important pour être plus présent à l’international.
 
 <!-- p. 569 -->
-<!-- pied-page: 79 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -13258,12 +12774,10 @@ Audition commune du 07/01/2013 (audio) - Alain SURRANS, président de la CPDO et
 Les opéras et orchestres adhérents au SYNOLYR et à la CPDO ont pour spécificité d'employer non seulement des intermittents mais également des artistes permanents. Ces structures sont nées de la volonté de l'Etat et/ou des collectivités territoriales. Leur activité, structurellement déficitaire, bénéficie de subventions publiques justifiées par l'objectif d'égalité d'accès des publics à la culture. Sauf exceptions, les ressources propres liées notamment à la billetterie ne représentent qu'environ 15% du budget de ces structures, qui doivent plus aux efforts des contribuables qu'à leurs publics. En outre, la dimension importante des productions des opéras et orchestres se traduit par un « prix à la minute » élevé, tant pour le spectacle vivant que pour la captation audiovisuelle. Les captations audiovisuelles constituent une forme de « produit dérivé » par rapport au spectacle vivant, vocation première des opéras et orchestres. C'est néanmoins une forme de diffusion en progression, dont le développement va bénéficier de l'amélioration des technologies (son et image). Cependant, au-delà de la captation pure et simple, il importe de trouver des formats et des modèles adaptés à la réalité des pratiques des téléspectateurs et internautes, que le développement du numérique transforme. En particulier, la visualisation sur écran est par définition moins immersive que le spectacle vivant et cela se traduit par des durées moyennes d'écoute ou de visionnage plus réduites. Il faut aussi recréer la dimension collective perdue avec la captation/diffusion sur écran, par exemple à travers des expériences de retransmission dans des cinémas, en plein air, dans des hôpitaux, des prisons, voire dans des espaces virtuels comme l'a expérimenté l'Opéra de Rennes. Le développement des captations apparaît depuis 2010 dans le cahier des charges national des orchestres, mais cette mission coûteuse n'est pas prise en compte dans les subventions de l'Etat et des collectivités locales. De même, les opéras et orchestres n'ont pas accès aux aides du CNC, qui considère que son seul interlocuteur est le producteur audiovisuel, alors même que c'est l'institution culturelle qui finance en grande partie la captation, emploie et rémunère les artistes. Le rôle et l’investissement des institutions culturelles dans la captation audiovisuelle des spectacles doivent être mieux reconnus, en parallèle du rôle du producteur audiovisuel, tant pour la conception et la réalisation que pour l'exploitation. La création d'une société de production mutualisée (l'Opéra de Paris a déjà la sienne, mais qui ne peut pas bénéficier des aides du CNC) et le montage de partenariats avec le service public de l'audiovisuel sont des pistes à étudier. Il s'agit aussi de mieux défendre les droits des artistes et de lutter contre la diffusion sur Internet de captations non autorisées, sans rémunération des artistes ni de l'opéra ou de l'orchestre. Ne disposant pas d’un droit de propriété intellectuelle en qualité de producteur, les institutions culturelles ne peuvent pas agir en ce sens aujourd’hui.
 
 <!-- p. 570 -->
-<!-- pied-page: 80 -->
 
 Les canaux de diffusion des captations de spectacles musicaux se diversifient. Sur une plate-forme généraliste comme YouTube, on trouve, à côté des captations illégales, de nombreux contenus officiels de bonne qualité, utilisés à des fins de promotion. Certaines institutions ont même leur chaîne YouTube. L'offre fait preuve toutefois d'une relative indifférenciation et d'une indexation souvent défaillante. Il existe également des diffuseurs spécialisés tels que Mezzo, mais ils n'ont pas les moyens d'investir dans le financement du plateau et la rémunération des artistes. En outre la transparence sur les recettes générées par l'exploitation dans ses différentes formes (diffusion en direct et en différé sur Internet, VoD, DVD, revente à une chaîne de télévision...) n'est pas toujours assurée et l'institution qui a produit le spectacle est rarement intéressée à cette exploitation. Concernant l'enregistrement sonore, certains concerts sont enregistrés et diffusés en streaming sur le site de l'orchestre ou de l'opéra ou les salles de concert. Dans l'opéra, les enregistrements studio se sont raréfiés. Au-delà des raisons économiques, ce phénomène repose aussi sur des considérations artistiques : on considère que la captation live d'un spectacle bénéficie d'une plus grande unité, et donc de plus de « souffle ». En revanche, la production d'albums a souffert du désengagement des maisons de disques, qui a contraint les opéras et orchestres à se muer en producteurs phonographiques, les labels assurant seulement la distribution. Il a donc fallu trouver des accords avec le personnel artistique pour que les musiciens acceptent de céder à l'orchestre contre une avance forfaitaire, leurs droits pour la captation enregistrements, avant même de s’attaquer à une éventuelle rémunération proportionnelle au titre de l'exploitation de ces enregistrements auprès du public.
 
 <!-- p. 571 -->
-<!-- pied-page: 81 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -13284,7 +12798,6 @@ Commons France. Chargé d’enseignement droit des affaires et économie du num�
 - Primavera DE FILIPPI, experte légale Creative Commons France. Chercheure associée au CERSA-CNRS et coordinatrice du groupe de travail sur le domaine public à l’Open Knowledge Foundation. Creative Commons France est une organisation à but non lucratif dont l’objectif est de proposer une solution alternative légale aux personnes souhaitant libérer leurs œuvres des droits de propriété intellectuelle standards de leur pays, jugés trop restrictifs. Genèse de Creative Commons France : Minimiser les barrières techniques et juridiques de partage entre les œuvres. Creative Commons est né de l’opposition à une loi, le Copyright Term Extension, appelée aussi Mickey Mouse Protection Act. Votée en 1998, juste avant que le personnage de Mickey ne tombe dans le domaine public, par le Congrès des Etats-Unis d’Amérique, cette loi visait à prolonger la durée de protection des droits d’auteur, en ajoutant 20 ans à leur terme. Plusieurs chercheurs dont Lawrence Lessig, à l’époque professeur à l’université de Stanford, ont constitué un dossier d’opposition, qui a été rejeté par la Cour suprême. À partir de ce dossier, ils ont eu l’idée de créer un complément au droit d’auteur. Ils ont élaboré une plate-forme numérique – un site Web décliné par pays – et un label, la licence Creative Commons. Ce dispositif installe l’auteur au centre du processus. Il reste dépositaire de ses droits et maître de ses données qu’il peut modifier s’il le souhaite. Adaptées aux intentions de l’auteur, les licences Creative Commons permettent une réutilisation rapide, simple et sécurisée des œuvres. Cette licence générique d’origine américaine a été transposée dans chaque pays. Le Centre d’études et de recherches de science administrative (CERSA-CNRS) l’a adaptée au droit français. Lancées depuis 9 ans, les licences françaises ont été appliquées à plus de quatre millions d’œuvres, y compris par des institutions comme Arte Radio, des revues scientifiques… Les licences Creative Commons, replacer l’auteur et le consommateur dans l’écosystème numérique. Même si les licences souffrent encore d’une relative méconnaissance, leur légalité n’a jamais été contestée. Sur ce point, il convient de rappeler que les licences Creative Commons sont compatibles avec le système juridique français depuis 2004. Plus encore, elles traduisent un parfait équilibre entre les droits des créateurs et les nouvelles pratiques numériques et replacent l’auteur et le consommateur au cœur de la formation de l’écosystème numérique. Les licences Creative Commons ne signifient pas que les œuvres sont libres de droits : si leur usage peut être ouvertement partagé, c’est avant tout selon des modalités dont chaque ayant droit détermine avec précision les contours. L’originalité du système mis en place par les licences Creative Commons, c’est d’autoriser à l’avance le public à effectuer certaines utilisations selon les conditions exprimées par les titulaires de droits, au lieu de soumettre tout acte ne relevant pas des exceptions légales à leur autorisation préalable. Car si le droit d’auteur est un droit d’interdire, il faut aussi rappeler qu’il est un droit d’autoriser. A cet effet, 6 licences Creative Commons ont été mises en place, jouant sur différents paramètres, et pouvant être combinées les unes aux autres tels que le respect du droit de paternité (BY), l’encadrement de modification éventuelle de l’œuvre première (ND), l’interdiction d’un usage commercial de l’œuvre (NC) ou le partage de l’œuvre dans des conditions identiques que l’œuvre première (SA). En d’autres termes, une granularité contractuelle extrêmement forte s’opère entre la licence la plus ouverte et la licence la plus fermée. Des logos simples permettent une plus grande lisibilité des conditions de réutilisation d’une œuvre pour l’utilisateur final et non pour les seuls experts du droit de la propriété littéraire et artistique. Les licences Creative Commons, un standard de protection et de partage de la culture, de l’éducation et de la science. L’exception « enseignement et recherche » de la loi Dadvsi du 1er août 2006, peu lisible en l’espèce, nécessiterait d’être étendue par le fair use et non par des règles strictes a priori. Le domaine de l’enseignement pourrait être impulsé par le développement d’une culture de l’ouvert ou des licences libres : en favorisant l’utilisation des licences ouvertes pour le partage des œuvres pédagogiques numériques créées par les enseignants (licence standard évitant les coûts de transaction), en ouvrant des sites on line d’enseignement et recherche sous standard Creative Commons, etc. Enfin, la question du libre accès aux publications scientifiques (open access) constitue une préoccupation majeure. Le savoir scientifique se constitue grâce aux financements publics et se diffuse par les publications qui en résultent. Il devrait dès lors être considéré comme un patrimoine commun (commons) de l’humanité. La gestion collective, des expérimentations au cœur de la stratégie de Creative Commons. Les auteurs peuvent gérer leurs droits patrimoniaux eux-mêmes (gestion individuelle) ou peuvent choisir d’en confier la gestion à une société de perception et de répartition des droits (gestion collective). En adhérant à une société de gestion collective, les auteurs font apport de leurs droits patrimoniaux à cette dernière. Ils ne peuvent donc plus autoriser eux-mêmes l’exploitation de leurs œuvres au titre de leurs droits patrimoniaux. Les membres d’une société de gestion collective ne pouvaient donc pas accorder de licences Creative Commons eux-mêmes. En janvier 2012, un accord a été signé entre Creative Commons et la SACEM pour lancer une expérience pilote de 18 mois avec une option sur le site de la SACEM permettant aux membres de choisir les licences Creative Commons à condition que l’utilisation de l’œuvre ne soit pas commerciale (sans compensation). Creative Commons souhaite que ce pilote soit reconduit et que les SGC ouvrent les licences Creative Commons aux partages commerciaux si l’auteur le souhaite. Le domaine public et l’accès ouvert. Afin de faciliter la reconnaissance des licences Creative Commons dans le monde de la création, il pourrait être envisagé de commencer à utiliser les Creative Commons pour les œuvres du ministère de la Culture et de la Communication et la CC0* pour les données/métadonnées culturelles, et de proposer ou d’imposer leur utilisation dans les projets subventionnés par le ministère de la Culture et de la Communication ou qui émargent sur les fonds d’aide à la création comme ceux gérés par les sociétés de gestion collective à partir des irrépartissables ou des 25% de la copie privée. Creative Commons France a travaillé activement aux travaux ayant conduit aux propositions et recommandations du manifeste du domaine public de Communia. S’agissant de la nécessité d’interdire l’apposition de mentions restrictives sur les sites qui proposent des œuvres du Domaine Public, la France pourrait s’appuyer sur les outils CC0 et Public Domain Mark développés par Creative Commons. Creative Commons rappelle son opposition à la notion de « Domaine Public payant », laquelle est une négation de la définition même du Domaine Public. *CCO : nom d’une licence Creative Commons qui permet aux titulaires des droits de renoncer à ces droits dans la limite des lois applicables afin de placer leurs œuvres au plus près du domaine public.
 
 <!-- p. 573 -->
-<!-- pied-page: 83 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -13295,7 +12808,6 @@ Mission Culture – Acte II Synthèses des auditions
 Audition commune du 19/12/2012 (audio) - Nelly QUEROL, présidente de la CSDEM - Angélique DASCIER, déléguée générale de la CSDEM - Pierre LEMOINE, président de la CEMF Quelques mots sur la Chambre syndicale de l’édition musicale (CSDEM), la Chambre syndicale des éditeurs de musique de France (CEMF), et sur le rôle des éditeurs. La CSDEM réunit les éditeurs de musique de variétés alors que la CEMF réunit les éditeurs dans le domaine de la musique classique. La CSDEM réunit 93 éditeurs, principalement indépendants. La CEMF réunit une trentaine de maisons d’édition, dont 25% sont centenaires et connues à travers le monde. Les droits perçus par les éditeurs de musique représentent environ 360 M€. Plus on avance vers la dématérialisation, plus on renforce l’œuvre. Le rôle de l’éditeur est souvent mal connu : véritable « caméléon », celui-ci transmet l’œuvre en la fixant (paroles et partitions) et la diffuse dans le monde entier ; il accompagne le compositeur dans la durée, veille à la bonne exploitation de son œuvre et au respect de ses droits. A l’encontre d’une idée reçue, les droits d’auteur sont en baisse. En raison du décalage entre perception et répartition des droits, cette baisse n’est pas encore visible. Néanmoins, la SACEM devrait prochainement annoncer une baisse des droits d’auteur collectés en 2012. A ce titre, on ne parle pas assez dans les débats sur la rémunération pour copie privée de l’importance de ce mécanisme pour la rémunération en droits d’auteur : il s’agit de 7 à 8% du chiffre d’affaires des éditeurs. Préserver ce mécanisme est donc essentiel. A court terme, un besoin d’arbitrage de l’Etat pour éviter l’accaparement des droits des éditeurs et mettre en valeur l’offre légale. On parle souvent de la place de la musique dans les médias sous l’angle de l’exposition, moins sous l’angle de la rémunération. Or cet aspect est important car on note des écarts de rémunération très élevés selon les médias : il faut malheureusement 50 diffusions de clips sur W9 pour rémunérer en droits d’auteur autant qu’une seule diffusion sur M6. Il faut également mettre l’accent sur l’accaparement de programmes en vue d’obtenir une partie des droits : les télédiffuseurs, y compris des chaînes publiques comme France Télévisions, demandent à être coéditeur. Ils captent ainsi une partie des droits mais sans réinvestir dans la création : in fine, cela appauvrit le financement des nouveaux créateurs. On observe le même phénomène dans le domaine de la musique contemporaine de la part des festivals ou des opéras. S’agissant de la lutte contre le piratage, il faut continuer de sanctionner les actes délictueux. La Hadopi n’intervient pas sur les paroles et les partitions : c’est donc aux éditeurs de signaler les actes délictueux aux hébergeurs en vue d’un retrait (mais les systèmes de signalement mis en place comme celui de Google sont efficaces, mais fastidieux) ou d’agir en justice (ce qui est long et coûteux). A moyen terme, un besoin d’accompagnement de l’Etat pour développer l’offre légale. Le projet de création d’un Centre National de la Musique a permis de reconnaitre le besoin d’aider le secteur de la musique, notamment de soutenir les éditeurs pour soutenir la création. Il importe que tout le travail réalisé à cette occasion ne soit pas perdu, notamment en vue de développer l’offre légale. Les éditeurs de la CSDEM ont développé une base (BOEM) comprenant 45 000 textes de chansons et utilisée par les sites de paroles en ligne. Néanmoins, les éditeurs ont besoin d’être accompagnés pour aller plus loin dans la numérisation des paroles et des métadonnées associées (interprète, genre, participants, …). Le potentiel de valeur d’une telle base est significatif : si les droits répartis ont atteint près de 100 000 € la première année, le chiffre d’affaires du site illégal parole.net a été estimé à 900 000 € sur 6 années. Il n’existe en revanche pas d’offre légale mutualisée en matière de partitions, mais plusieurs offres proposées par les éditeurs eux-mêmes ; s’il y a apparemment, à la vue du nombre élevé de sites pirates proposant gratuitement des millions de partitions, protégées ou non, une forte demande, celle-ci ne se reporte malheureusement pas sur les sites légaux payants. Le besoin d’un engagement de long terme de l’Etat sur les métadonnées, « ADN de la diversité musicale de demain ». Il s’agit d’un enjeu transversal crucial pour les industries culturelles au sens large tant pour développer l’offre légale –le croisement des métadonnées permet de proposer une offre enrichie– que pour la diversité culturelle. Plus qu’un rôle de normalisateur, l’Etat a ici un rôle de facilitateur à jouer entre les acteurs pour que ceux-ci dialoguent et établissent des ponts entre leurs bases de données.
 
 <!-- p. 575 -->
-<!-- pied-page: 85 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -13314,7 +12826,6 @@ L’essor du numérique impose déjà de grands bouleversements, alors que plusi
 La France n’est pas un terreau propice à l’émergence d’acteurs d’importance dans la distribution de contenus vidéo en ligne. La difficulté majeure réside dans l’inégalité fiscale (TVA et impôt sur les sociétés) entre la France et d’autres pays en Europe, notamment le Luxembourg et l’Irlande. Il est impossible de se développer lorsqu’un concurrent a une avance de 10 points de marge ! Mais résoudre ces inégalités ne résoudrait pas tout : un acteur comme Apple gagne ses marges bien plus sur la vente de terminaux que sur la vente de contenus. Les difficultés sont aussi réglementaires. A l’heure du numérique, il est illusoire de vouloir maintenir un cadre spécifiquement français, avec des acteurs français, soumis à une régulation française, et qui distribueraient des contenus français. La stratégie américaine est claire : se lancer dans tous les pays où les conditions sont favorables, se développer, puis conquérir le marché français de l’extérieur le temps venu. Il suffit de voir YouTube, leader en France sur la vidéo gratuite, avec 70% de parts de marché. En ce qui concerne la chronologie des médias, la France est le seul pays à l’avoir enfermée dans un cadre réglementaire. A terme, il s’agirait de la redéfinir « par le bon sens », c’est-à-dire « par l’économie ». Dans l’immédiat, il est évident que maintenir un délai à 36 mois pour la vidéo à la demande par abonnement décourage de lancer une offre. Comment expliquer qu’on empêche des films de disposer d’une fenêtre en vidéo à la demande par abonnement beaucoup plus tôt, par exemple à 24 mois, lorsqu’ils n’ont pas reçu de préfinancement de la part d’une chaîne de télévision ?
 
 <!-- p. 576 -->
-<!-- pied-page: 86 -->
 
 ###### Editeur/hébergeur : un faux débat
 
@@ -13325,7 +12836,6 @@ DailyMotion fait la part des choses : lorsqu’il s’agit d’accueillir 20 000
 La réponse graduée n’est pas contestable dans son principe, mais, en tant que citoyen, on ne peut que la trouver vaine et chère. C’est par l’offre qu’il faut attirer le consommateur vers la légalité, pas par la contrainte. Il n’en est pas moins absurde de confier à une institution publique la mission d’améliorer cette offre - l’échec de la Carte musique et du label PUR est patent : c’est au secteur privé de prendre cela en charge. De la même manière, mettre en place une licence globale serait une faute (et tuerait Deezer et DailyMotion). Si le modèle de l’abonnement est effectivement le bon, alors le marché saura organiser des licences globales privées, comme il a déjà commencé à le faire. Afin d’enrichir l’offre légale de contenus en ligne, on pourrait concevoir une obligation d’exploitation des œuvres ayant bénéficié d’une aide du CNC. Le CNC pourrait viser certaines plates-formes, sur lesquelles il imposerait la distribution de l’œuvre, en raison de leur contribution particulière au système français de financement de la création. A l’inverse, il pourrait interdire la distribution sur certaines autres plates-formes qui ne contribuent en rien, par exemple iTunes.
 
 <!-- p. 577 -->
-<!-- pied-page: 87 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -13334,12 +12844,10 @@ Mission Culture – Acte II Synthèses des auditions
 Audition du 13/11/2012 (audio) - Carole SCOTTA, co-présidente de DIRE et PDG de Haut-et-Court - Eric LAGESSE, co-président de DIRE et PDG de Pyramide Distribution - Sylvie CORREARD, déléguée générale Le métier de distributeur : prendre un risque, communiquer un désir. Les 13 distributeurs indépendants membres de DIRE représentent à peu près 15% du marché français. Chacun d’entre eux distribuent 10 à 15 films français et étrangers par an, en France et à l’étranger ; certains d’entre eux sont par ailleurs producteurs de cinéma ou éditeurs de VàD. Le distributeur assume, à travers les minimas garantis et les frais d’édition, un risque financier compris en moyenne entre 150 000 et 450 000 €, risque qu’il prend généralement sur la base d’un simple scénario et avant tous les autres investisseurs. Compte tenu de la bonne santé globale du cinéma français et de la densité du réseau de salles, il existe une forte concurrence entre les distributeurs pour obtenir les droits sur les films. Le rôle du distributeur est ensuite d’amener l’œuvre au public, de « communiquer un désir » ; il est donc au cœur des enjeux de diversité culturelle. Selon les cas, le distributeur dispose uniquement des « droits salle », ou distribue le film sur une pluralité de fenêtres (télévision, DVD, VàD à l’acte ou par abonnement…). Concernant la salle, le pouvoir appartient à l’exploitant, qui définit la programmation, fixe les prix et collecte les recettes. Penser l’exception culturelle à l’échelle européenne. Le système français de soutien au cinéma n’a jamais été conçu comme une politique franco-française et a comporté, dès l’origine, une forte dimension européenne (soutien à la circulation des œuvres, règles de réciprocité…). Or, aujourd’hui, ce système est menacé par la Commission européenne (contestation des taxes affectées, des règles de territorialité…) alors même que l’Europe, dans son programme Creative Europe, tend à se désengager. Le numérique, opportunités et menaces. La numérisation des salles est quasi achevée et la moitié des investissements a été amortie grâce au système de la contribution numérique (ou Virtual Print Fee, VPF). Selon DIRE, ce mécanisme qui fait contribuer les distributeurs à l’effort de numérisation des salles donne satisfaction et traduit la solidarité de la filière. La numérisation entraîne une souplesse de programmation et une baisse des coûts de distribution (100 € une fois que le système VPF sera éteint) qui sont à la fois source d’opportunités et de menaces : déprogrammation sauvage, multiprogrammation d’un même film dans les différentes salles d’un multiplex, diffusion d’œuvres non cinématographiques (ex : opéra)… Une régulation est donc indispensable, notamment dans le cadre de la révision des engagements de programmation. Chronologie des médias : « ne pas ouvrir la boîte de Pandore ». DIRE est attaché au maintien de la chronologie des médias, intimement liée au système de financement du cinéma. Il est opposé aux expérimentations récentes de sortie simultanée en salle et sur Internet voire de sortie anticipée sur Internet. La sortie en salle doit rester première car elle est consubstantielle à la notion de film de cinéma. Tout assouplissement risque de se traduire à terme par une ghettoïsation des films indépendants à petit budget, qui ne sortiront même plus en salle.
 
 <!-- p. 578 -->
-<!-- pied-page: 88 -->
 
 La logique de l’expérimentation revient à « ouvrir la boîte de Pandore » pour, à terme, remettre en cause l’ensemble du système. On ne peut en tirer aucun enseignement car les chiffres disent ce qu’on veut leur faire dire. En outre, même aux Etats-Unis, où le réseau de salles est beaucoup moins dense, le bilan de ce type d’expérience est mitigé et les offres premium permettant de disposer du film en VàD dès sa sortie en salle en échange d’un prix élevé ne rencontrent pas le succès escompté. Si expérimentation il doit y avoir, elle doit être concertée, partenariale, pilotée par un comité associant toutes les parties prenantes et selon une méthodologie partagée. En outre, il faut faire œuvre de pédagogie en direction des usagers, en l’informant clairement sur la disponibilité de chaque film sur les différentes fenêtres d’exploitation. On pourrait, par exemple, indiquer à l’usager que le film qu’il recherche n’est pas disponible en SVàD mais peut être visionné en VàD à l’acte ou qu’il sera diffusé à tel date sur telle chaîne de télévision. Maintenir et renforcer la lutte contre le piratage. Certains films sont disponibles sur Internet, sur des sites illégaux, avant même leur sortie en salle, notamment lorsqu’ils sont déjà sortis à l’étranger. La sécurisation de la chaîne de fabrication et de transport n’est pas facile à assurer, notamment en raison du coût des dispositifs de marquage (utilisés par exemple pour les DVD promotionnels adressés aux journalistes). L’enjeu est moins de rendre le piratage totalement impossible que de le retarder au maximum pour permettre à ceux qui ont investi de tirer les revenus de l’exploitation licite. La réponse graduée a produit des résultats, en dépit d’une communication défaillante. Il faut l’élargir aux autres formes de consommation illicites (ex : streaming). Par ailleurs, il faut s’attaquer aux sites qui prospèrent grâce à la mise à disposition illicite de contenus, notamment en facilitant leur déréférencement. La numérisation des films : un enjeu patrimonial. Les dispositifs d’aide à la numérisation doivent être remis à plat. Le guichet Grand emprunt n’est pas adapté aux petits catalogues compte tenu du modèle économique imposé. Le guichet CNC est quant à lui menacé par le prélèvement sur le fonds de roulement au profit du budget de l’Etat. Au-delà des enjeux de disponibilité sur les plates-formes d’offre légale, la numérisation renvoie aussi à des enjeux de conservation pérenne des œuvres.
 
 <!-- p. 579 -->
-<!-- pied-page: 89 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -13348,12 +12856,10 @@ Mission Culture – Acte II Synthèses des auditions
 Audition du 07/11/2012 (vidéo) - Axel DAUCHEZ, président de l'ESML et PDG de Deezer - Jérôme GIACHINO, vice-président de l'ESML et PDG de Starzik - Philippe ABITBOL, membre de l’ESML et directeur général d’Allo Music - Gilles BRESSAND, délégué général de l'ESML Le métier d’éditeur de service de musique en ligne. Les entreprises membres de l’ESML représentent un chiffre d’affaires d’environ 70 M€, en forte croissance (+ 200% en un an). Elles exercent un métier d’édition (et non de distribution) au cœur des enjeux de diversité (des contenus, des audiences et des acteurs) et d’indépendance nationale, tant culturelle qu’économique. Recréer de l’engagement. La chute du marché physique (60% en dix ans), avant tout liée à la baisse de l’offre, plus rapide que celle de la demande, va se poursuivre. De même, le piratage, entendu comme l’usage non monétisé ou monétisé au profit d’autres que les ayants droit, est loin d’être éradiqué. Pour autant, l’enjeu principal est de transformer ces menaces en opportunités. Pour cela, il faut recréer la valeur qui a été détruite avec la disparition du produit physique. Il faut donc « reconstruire de l’engagement », rétablir le « lien magique » qui unit les publics et les œuvres. L’innovation est le seul moyen d’y parvenir. Un risque de provincialisation de la culture française. D’ici 5 ans, environ 80% des revenus de la musique seront issus du numérique. Reste à savoir si ces revenus seront générés par des entreprises françaises/européennes ou américaines. Les évolutions récentes sont préoccupantes : fermeture de fnacmusic.com et alliance Fnac / iTunes, difficultés rencontrées par de nombreuses plates-formes françaises (en dehors de Deezer, « l’arbre qui cache la forêt »), effets de seuil empêchant l’arrivée de nouveaux entrants… Si les acteurs nationaux disparaissent du marché numérique, la culture française sera « provincialisée » : toutes les décisions commerciales (conditions tarifaires, marketing, exposition) seront prises à l’étranger, et l’exception culturelle ne sera plus qu’un slogan. Pour garder un sens, celle-ci doit s’intéresser non seulement à la création des contenus mais également à leur diffusion et à leur rémunération. Un partage de la valeur déséquilibré. Pendant les premières années de leur existence, les plates-formes sont souvent contraintes de reverser aux ayants droit 150% de leur chiffre d’affaires. En régime de croisière, le partage de la valeur est d’environ 70% pour les ayants droit (producteurs, auteurs, éditeurs) et 30% pour les plates-formes. Un tel partage, inspiré de celui existant dans la grande distribution, ne permet pas d’investir dans l’innovation ou l’éditorialisation. Il doit être corrigé, dès lors que le producteur n’a plus à assumer les coûts de fabrication, stockage et distribution, et que le rôle de l’éditeur d’un service de musique en ligne va bien au-delà d’une simple fonction de distribution. Selon l’ESML, un partage de type 50/50 reflèterait mieux la réalité de la valeur ajoutée apportée par chacun des acteurs. Adopter un Code des usages. L’accès aux catalogues et les conditions d’exploitation sont un enjeu crucial pour les plates-formes. Les 13 engagements de la « charte Hoog » sont une avancée notable qu’il faut proroger, consolider et approfondir. Pour cela, l’ESML suggère l’adoption d’un Code des usages, plus contraignant et plus opérationnel qu’une simple charte, regroupant les engagements des ayants droit et ceux des éditeurs de service de musique en ligne. La gestion collective obligatoire pourrait être une solution de repli en cas d’incapacité des acteurs à se mettre d’accord sur un tel Code des usages.
 
 <!-- p. 580 -->
-<!-- pied-page: 90 -->
 
 Il faut, en outre, remédier à la fragmentation des répertoires éditoriaux, consécutive aux décisions de l’Union européenne. Le danger réside moins dans la concurrence entre sociétés de gestion collective européennes que dans un retour à la gestion individuelle, qui donnerait aux majors un pouvoir exorbitant qu’elles risqueraient d’utiliser pour extorquer aux plates-formes des conditions inacceptables (alors que les sociétés d’auteur, étant en position dominante, sont tenues de ne pas abuser de cette position). De plus, la gestion individuelle est source de complexités, car il est difficile de savoir ce que recouvre réellement le répertoire de chaque éditeur et quelle part de marché il représente. Remédier aux distorsions de concurrence. L’ESML souhaite redéfinir, en lien avec la DGCCRF et l’Autorité de la concurrence, les « zones de concurrence ». Il s’agit de reconnaître que les éditeurs de services de musique en ligne et les plates-formes d’hébergement vidéo (ex : YouTube) sont, en partie, sur le même marché. Les hébergeurs, qui ne garantissent ni engagement ni consentement à payer, et qui procurent à l’utilisateur un service médiocre, ne doivent plus pouvoir bénéficier de conditions d’exploitation plus avantageuses que celles consenties par les ayants droit aux services de musique en ligne. L’ESML souhaite également que le cloud computing, qualifié de « machine à blanchir le piratage », soit considéré comme une nouvelle forme de copie privée et assujetti aux mêmes règles et prélèvements. Enfin, en matière fiscale, la discrimination dont profitent les plates-formes installées à l’étranger en matière de TVA doit cesser au plus vite. Adapter les aides aux nouveaux enjeux. A court terme, l’ESML demande le déblocage d’une enveloppe de 2 M€ pour des aides d’urgence au profit des plates-formes en difficulté. A moyen terme, l’ESML souhaite que l’action artistique et culturelle des sociétés de gestion collective, financée notamment par un prélèvement de 25% sur la rémunération pour copie privée, puisse inclure des aides aux services de musique en ligne (et pas seulement aux producteurs de disques ou aux entreprises de spectacles), ce qui suppose une modification de l’art. L.321-9 du CPI. Des engagements pour la diversité. Les éditeurs de service de musique en ligne sont par construction soucieux de la diversité culturelle, qui est indispensable pour créer de l’engagement et pour se différencier des concurrents. Ainsi, la part de marché des producteurs indépendants est deux fois plus élevée sur les services de musique en ligne français que sur le reste du marché. Le numérique supprime les contraintes spatiales propres au marché physique et permet la mise en avant des genres les moins exposés. Le Code des usages proposé par l’ESML pourrait inclure des engagements des plates-formes en faveur de la diversité culturelle, mesurables à travers des indicateurs chiffrés. Promouvoir la diversité suppose d’une part de permettre au consommateur qui cherche un titre précis de le trouver facilement, et d’autre part de proposer au consommateur de nouveaux genres musicaux, de nouveaux artistes ou de nouveaux titres (mise en avant, éditorialisation…). Les métadonnées sont, de ce point de vue, un enjeu important ; ce sont les plates-formes qui assurent la mise en cohérence des nombreux formats entrants (données livrées par les producteurs) et sortants (reportings communiqués aux ayants droit). En revanche, l’ESML ne croit pas à l’utilité d’une plate-forme globale de référencement de l’offre légale, qui s’intercalerait entre les plates-formes de musique en ligne et les consommateurs et qui capterait une fraction de la valeur créée. Le référencement de l’offre légale passe avant tout par les moteurs de recherche généralistes (ex : Google), qu’il faut donc responsabiliser.
 
 <!-- p. 581 -->
-<!-- pied-page: 91 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -13364,7 +12870,6 @@ Audition du 21/01/2013 (audio)
 - Jean-Michel ROUSSEAU, secrétaire national en charge du pôle médias - Alain DORVAL, comédien et membre du SNAPAC-CFDT (Syndicat national des artistes et des professionnels de l’animation du sport de et de la culture) Quelques mots sur la F3C CFDT. La F3C CFDT est née en 2005 d’un mouvement de convergence entre acteurs numérique et acteurs culturels. Elle rassemble des salariés de la communication et de la culture (audiovisuel, cinéma, presse, …) mais aussi de l’informatique et des télécommunications. Prendre en compte l’écosystème du numérique dans son ensemble. On oppose souvent culture et secteurs technologiques, alors qu’il importe d’avoir une vision globale car tous les acteurs sont liés économiquement et juridiquement. L’offre légale ne se développera que si on tient compte de cet écosystème. A ce titre, un lieu d’échanges entre les acteurs doit être créé : le comité stratégique de filière « France numérique 2020 » devrait être élargi aux industries culturelles. Besoin de davantage de transparence. Il faut également que le consommateur comprenne combien il paye à qui et pourquoi ? A ce titre, la rémunération pour copie privée est mal comprise : le consommateur ne sait pas pourquoi il paye. On pourrait sur ce sujet plaider pour une harmonisation européenne des barèmes de rémunération et simplifier l’exonération pour usage professionnel de stockage non concerné par la copie. Réaffirmer le droit d’auteur, mais envisager des réaménagements. La durée des droits devrait elle aussi faire l’objet d’une harmonisation européenne. De plus, l’exception de courte citation devrait être assouplie, tout en demeurant encadrée pour éviter des dérives. L’offre légale ne pourra se développer sans infrastructures adéquates. L’offre légale doit être large, mais il faut aussi que les opérateurs de télécommunications puissent investir et entretenir les réseaux. Il ne faut à ce titre pas oublier les DOM-TOM. Par ailleurs, l’offre légale doit proposer une offre tarifaire adaptée, attractive, et un catalogue de taille conséquente. « Ni tout Hadopi, ni licence globale ». La Hadopi a été dépassée dès sa mise en place, car le dispositif ne vise que le peer to peer ; le volet pédagogique par ailleurs n’a pas été à la hauteur des enjeux. Une campagne de sensibilisation des pouvoirs publics sur les risques pour la création française du téléchargement illégal devrait être envisagée, dans le cadre d’une éducation aux médias. Quant à la licence globale, elle ne permettrait pas de financer la création et de plus, cela risque de créer un risque juridique vis-à-vis des artistes étrangers s’agissant de la répartition des droits qui leurs sont dus. Liberté et propriété : deux droits fondamentaux à concilier dans le cadre des réflexions sur la lutte contre le téléchargement illégal. Selon la Constitution, la propriété est un droit inviolable et sacré et on ne répète pas assez les termes de la déclaration des droits de l’homme qui défend également la propriété. Responsabiliser les agrégateurs ne fait pas obstacle à la neutralité du net. Si les hébergeurs ne sont pas responsables, les agrégateurs pourraient néanmoins montrer davantage de responsabilité dans l’exercice de leur activité, comme l’a fait Google. Cela ne fait pas obstacle à la neutralité du net, il s’agit simplement de répondre aux injonctions de la puissance publique. De plus, la résurgence de Megaupload sous une version cryptée va dans le sens de la criminalisation de l’utilisateur, ce qui n’est pas une bonne chose. En matière de TVA, il faut a minima que les secteurs qui bénéficient d’un taux réduit sur les produits physiques en bénéficient également pour les services dématérialisés. Dans le domaine de la presse, s’il n’est pas imaginable d’envisager la fin de la presse papier, il faut néanmoins que les pure player puissent être aidés. Par ailleurs, pourquoi ne pas envisager d’étendre le taux de TVA réduit au secteur de la musique ? Le ministère de l’Economie et des Finances devrait réaliser une étude d’impact de cette mesure. Enfin, la synergie entre régulateurs doit progresser. Il s’agit ici de rapprocher le CSA, l’ARCEP, mais aussi l’Autorité de régulation des fréquences (ANFR). Cela apparait nécessaire ainsi qu’une régulation forte et indépendante.
 
 <!-- p. 583 -->
-<!-- pied-page: 93 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -13373,7 +12878,6 @@ Mission Culture – Acte II Synthèses des auditions
 Audition du 29/11/2012 (audio) - Yves Le MOUEL, directeur général - Julien VIN-RAMARONY, président de la Commission Contenus de la Fédération - Jean-Marie DANJOU, directeur général délégué du Collège Mobiles de la Fédération La FFT rassemble la plupart des opérateurs français de télécoms, à l'exception de Free et de Numéricâble. Les télécoms sont un secteur dynamique, marqué par une progression du trafic et des usages, mais dont l’économie se dégrade. Leurs rapports avec les industries culturelles ont longtemps été compliqués par des malentendus. La FFT entend œuvrer au rapprochement de ces deux univers. Elle reconnait l’existence d'un partage de la valeur d'une contribution à la rémunération de créateurs et au financement de la création (qui doit être proportionnée) et d’une participation à la lutte contre le piratage. Les télécoms, partenaires de l'exception culturelle. Les opérateurs de télécoms investissent non seulement dans les réseaux mais également dans les services, notamment ceux qui relèvent de la sphère culturelle : musique en ligne (via leurs propres offres ou des partenariats avec Deezer, Spotify...), télévision sur IP (deuxième mode de distribution de la télévision derrière la TNT), télévision de rattrapage et vidéo à la demande (segment sur lequel les FAI sont extrêmement présents et sur lequel de marché français est précurseur), mais aussi jeu vidéo (la France est le premier marché mondial de Cloud Gaming sur TV), livre numérique (le projet MO3T), presse en ligne... La relation de confiance qui unit le FAI à son client confère aux opérateurs de télécoms un rôle clé dans la monétisation des contenus. Ils investissent aussi continuellement dans l'amélioration de l'ergonomie et l'éditorialisation des interfaces. La contribution des opérateurs de télécoms au financement de la création se traduit de multiples façons: investissement dans les contenus, acquisition de droits, rémunération des ayants droit et des éditeurs, promotion de l'offre culturelle, fiscalité spécifique... Certains contenus culturels sont avant tout un « centre de coûts » pour les FAI: ils consomment une part importante de la bande passante (surtout la vidéo), sans pour autant permettre d'attirer davantage d'abonnés ou d'augmenter le prix des abonnements. Les télécoms, un secteur sous pression. Alors qu'il avait régulièrement augmenté jusqu'en 2010, le chiffre d'affaires est, depuis 2011, orienté à la baisse, alors même que le nombre d'abonnés et le trafic continuent d'augmenter. Les analystes anticipent une diminution du chiffre d'affaires (-10%) et de la rentabilité (-15%) d'ici 2014. Or, en parallèle, les opérateurs de télécoms doivent continuer à investir massivement dans les réseaux (fibre, 4G), qui conditionnent la qualité de l'expérience utilisateur, et dans les terminaux, dont le fort subventionnement contribue à l'équipement des utilisateurs et donc à l’accès de ces derniers aux œuvres culturelles numériques. Les investissements dans les réseaux (hors achat de licences) des membres de la FFT se sont élevés à 7 milliards d'euros en 2011. Les opérateurs de télécoms subissent en outre une « sur-fiscalité » spécifique, composée de taxes non affectées (IFER, redevances de gestion...) et de taxes affectées (taxe sur les services de télévision qui finance le CNC, taxe sur le chiffre d'affaires qui finance France Télévisions, rémunération pour copie privée assise sur les terminaux...), qui représente au total 2,8% de leur chiffre d'affaires et 20% de leurs investissements. Au total, les opérateurs de télécoms sont désavantagés par rapport aux autres acteurs de l'économie numérique (équipementiers, fabricants de terminaux, fournisseurs de contenus, acteurs over the top), français ou étrangers : dans cet ensemble, ils représentent 92% des investissements, 88% des impôts ou licences, 77% des emplois directs mais seulement 64% des revenus. Ils subissent également d'importantes contraintes de régulation (décret SMAD, loi Châtel...) auxquelles d'autres acteurs échappent. Les propositions de la FFT s'articulent autour de 5 axes : 1. Développer l'offre légale, afin qu'elle soit plus attractive que le piratage :
 
 <!-- p. 584 -->
-<!-- pied-page: 94 -->
 
 - améliorer la disponibilité des œuvres - aligner tous les biens culturels sur le taux réduit de TVA 2. Repenser la lutte contre le piratage :
 
@@ -13384,7 +12888,6 @@ Audition du 29/11/2012 (audio) - Yves Le MOUEL, directeur général - Julien VIN
 - Lier contribution au financement et obtention des aides: imposer une obligation permanente de distribution en VàD pour tout film aidé par le CNC, étendre l'assiette des taxes affectées à tous les acteurs qui proposent une offre au public français, réserver les aides du compte de soutien à ceux qui contribuent à son financement - adapter la gouvernance, en privilégiant le budget général de l'Etat plutôt que les taxes affectées, en calculant les contributions sur la base des besoins ou préjudices réels des industries culturelles, et en évaluant la performance de politiques culturelles - rééquilibrer la fiscalité en proportionnant le montant des contributions des FAI au poids réel de l'audiovisuel dans leurs services, et en soumettant à des obligations, des taxes et une fiscalité équivalentes tous les acteurs qui exploitent des œuvres numériques (plates-formes, moteurs de recherche, réseaux sociaux...) 5. Soutenir la distribution des œuvres : Les aides sont aujourd'hui tournées principalement vers la création et vers l'exploitation physique des œuvres (ex: salles de cinéma). Il faut soutenir la distribution numérique des œuvres pour éviter le désengagement des acteurs français et l'hégémonie des géants américains du net. En particulier, il faut soutenir la vidéo à la demande, qui est le mode d'exploitation le plus favorable aux ayants droit (ils récupèrent 75% des recettes, soit beaucoup plus que sur la billetterie salle ou la télévision payante) et qui ne bénéficie aujourd'hui que d'aides sélective plafonnées. En revanche, la FFT n'est pas favorable à l'instauration d'une obligation de must carry à l'égard des services de VàD. En tant que FAI, les opérateurs de télécoms offrent d'ores et déjà un accès à l'ensemble de l'Internet ouvert, depuis tout objet connecté (ordinateur, télévision, smartphone...). En tant que distributeurs de services de télévision, ils doivent rester libres de leurs choix éditoriaux et commerciaux : une obligation de must carry profiterait avant tout aux gros acteurs américains, du fait de la règle européenne, et n'inciterait pas les opérateurs de télécoms à investir. Compte tenu du principe de non exclusivité des œuvres qui prévaut en France en VàD, elle conduirait les opérateurs de télécoms à présenter une multitude de services offrant des catalogues similaires, sans gain réel pour le consommateur. La problématique principale est celle de l’accès du public aux œuvres, et donc de la disponibilité des catalogues, plutôt que celle de l’accès aux services.
 
 <!-- p. 585 -->
-<!-- pied-page: 95 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -13405,7 +12908,6 @@ Membres de la plate-forme Chère-copie-privée Audition du 06/11/2012 (audio) - 
 La Fédération des industries électriques, électroniques et de communication (FIEEC) rassemble 29 syndicats professionnels dans les secteurs de l’énergie, des automatismes, de l’électricité, de l’électronique, du numérique et des biens de consommation. Dans le domaine du numérique, elle regroupe notamment des syndicats comme le Groupement des industries des technologies de l’information et de la communication (GITEP TICS), le Syndicat des industries de matériels audiovisuels électroniques (SIMAVELEC) et le Syndicat national des supports d’Image et d’Information (SNII). La FIEEC représente près de 3 000 entreprises, dont 86% de PME. Ces entreprises représentent un chiffre d’affaires de 98 Md€ dont 40% sont réalisés à l’export. La rémunération pour copie privée n’est pas adaptée aux évolutions numériques. Ce système a été mis en place en 1985 : à cette époque, la copie sur K7 vidéo par exemple était relativement simple à appréhender car le support de copie était dédié et linéaire (1h30 de vidéo copiée était égal à une K7). Ce système n’est plus adapté face à l’émergence de supports comme les disques dur externes où l’usage est hybride (vidéo, audio, images, mêlant données sous droit et données privées) et non linéaire (capacité de compression de fichiers). Cela questionne le mode de calcul de la redevance pour copie privée, la FIEEC soulignant notamment que l’explosion des capacités de stockage n’équivaut pas à explosion du phénomène de copie privée. Le système de la rémunération pour copie privée a évolué pour tenir compte de ces évolutions, mais au final, il ne s’agit que d’un « replâtrage » alors que c’est bien le système doit être repensé pour parvenir à une appréciation objective du préjudice pour les ayants droit à l’ère numérique, conformément au cadre réglementaire en vigueur. La FIIEC souligne que selon la directive européenne du 22 mai 2001, la redevance pour copie privée devrait avoir pour objet unique la compensation d'un préjudice à évaluer. Elle indique également que la CJUE (Cour de Justice des Communautés Européennes) dans un arrêt Padawan, puis le Conseil d’Etat, ont confirmé que le collège des industriels avait une analyse juste de la méthode à suivre pour déterminer le montant de la compensation équitable ayant pour objet d’indemniser les ayants droit de la perte de revenus subie du fait de la copie privée. Or, la Fédération considère que les montants actuels ne reflètent en aucun cas la réalité du préjudice subi. Pourquoi ne pas mettre en place une commission indépendante chargée de l’évaluation du préjudice des ayants droit ? Lors de cette audition, les représentants de la FIEEC ont souligné que la composition actuelle de la commission pour la rémunération de la copie privée (dont le rôle est d’apprécier au mieux l’évolution des pratiques de copie privée et des supports d’enregistrement afin de déterminer la juste compensation du préjudice subi par les titulaires de droits, de déterminer les types de supports assujettis et les barèmes de rémunération) n’était plus équilibrée, l’alliance historique entre industriels et consommateurs s’étant affaiblie au profit des ayants droit, les associations de consommateurs n’étant plus véritablement représentatives et/ou plus présentes. La FIEEC a donc mis en œuvre une politique de la chaise vide pour protester. Pour faire face à ce déséquilibre qui pose des problèmes de fond sur l’évolution de la rémunération pour copie privée, la FIEEC propose deux options : soit la mise en place d’une commission indépendante chargée de l’évaluation du préjudice, cette option ayant sa faveur ; soit une répartition des sièges donnant un tiers des voix à chaque collège (ayants droit, industriels et consommateurs) à condition que le principe de la compensation du seul préjudice subi soit inscrit dans la loi. Un préjudice évalué à près de 60 M€ par les industriels. La rémunération pour copie privée s’est élevée à environ 190 M€ en 2011. Or les industriels estiment que le préjudice est bien moindre. Il faut selon eux s’assurer que le téléchargement illégal est bien exclu de la rémunération pour copie privée, comme le prévoit la jurisprudence, et exclure également la synchronisation des données ou la copie de fichiers liée à la sécurisation des données de disques durs sur des disques externes par exemple. Au final, c’est bien la question de ce qui donne lieu à un préjudice qui est posée. Le niveau élevé de la rémunération pour copie privée en France (la FIEEC a illustré ce point par des exemples précis lors de cette audition) favorise l’essor du marché gris et est préjudiciable aux distributeurs, aux ayants droit et à l’Etat. Au-delà des propositions d’augmentation très forte des barèmes des ayants droit, la FIEEC s’inquiète également de la volonté d’assujettir le cloud à la rémunération pour copie privée alors même qu’il s’agit d’un gisement d’activité et d’emplois pour la France.
 
 <!-- p. 587 -->
-<!-- pied-page: 97 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -13414,12 +12916,10 @@ Mission Culture – Acte II Synthèses des auditions
 Audition du 12/10/2012 (vidéo) - Jean LABE, président - Marc-Olivier SEBBAG, délégué général La Fédération nationale des cinémas français est une union de syndicats professionnels de propriétaires et exploitants de salles de cinéma. La FNCF regroupe la quasi-totalité des 5 000 salles de cinéma françaises dans toute leur diversité, soit 98% des salles françaises. Elle est une fédération de syndicats professionnels régionaux. Le rôle fondamental de la FNCF est d'être le représentant de l'ensemble des salles de cinéma. Une exploitation cinématographique qui se porte bien. Si à la fin du XXème siècle et particulièrement dans les années 1992, l’exploitation cinématographique et la production française étaient au plus bas, ces vingt dernières années ont permis un rebond du secteur avec plus de 2,5 Md€ investis pour transformer le parc des salles sur l’ensemble du territoire. Avec plus de 200 millions de spectateurs pour 2011, le cinéma français se porte bien. La salle de cinéma est devenue à la fois un lieu de diffusion du film mais également un lieu d’animation important de la cité. A cet égard, la question du maillage territorial est particulièrement importante. La France, avec des investissements continuels et une politique forte de soutien (aide à la numérisation des plus petites salles via un fonds spécifique du CNC) est aujourd’hui l’un des seuls pays de l’Europe occidentale à bénéficier d’un parc et de salles de qualité sur l’ensemble du territoire. Aujourd’hui, 90% du parc est équipé en numérique. Mais le basculement technologique est continuel : après la disparition du 35 mm, les salles se préparent au passage en 48 et 60 images par seconde. Face à ces bouleversements, les salles innovent, sont performantes et demeurent la première pratique culturelle des français. La situation des salles françaises est unique en Europe. La situation des salles italiennes et espagnoles a tourné à la catastrophe. L’Allemagne manque d’une politique nationale volontariste, là où les Länder s’avèrent plus ou moins actifs selon les régions. Enfin, l’Angleterre a privilégié le développement des multiplexes dans les grandes villes au détriment du maillage territorial. Cette réussite de la France est avant tout due au développement d’une politique publique nationale volontariste. La salle de cinéma, le lieu où le spectateur doit d’abord voir le film. Outre le fait que l’écriture cinématographique est faite d’abord pour la salle, la politique cinématographique repose à la fois sur une aide au financement de la production, une aide à la salle et une primauté de la salle dans la diffusion du film. Le délai de chronologie des médias de 4 mois pour la salle, déjà court, est absolument incompressible. D’une part, la salle de cinéma, pendant ces 4 mois, contribue fortement à l’amortissement des films (remontée à la production/distribution, TSA). D’autre part, pour venir en salles, le spectateur a besoin de savoir qu’il ne pourra voir le film ailleurs pendant 4 mois. A cet instant, la salle de cinéma recouvre un rôle de vitrine de succès d’audience pour les supports suivants. Si le modèle des Etats-Unis est au contraire un modèle contractuel, il faut constater que le délai de 4 mois est le délai moyen d’organisation du marché des sorties films par les majors. Les sorties DVD ou sur la VàD se font généralement à 4 mois quand elles ne se font pas à 5 mois pour les films plus importants. Le délai de 4 mois est en effet le délai économiquement acceptable pour l’amortissement des œuvres. Les expériences de VoD Premium aux Etats-Unis (30 jours-30 dollars) ont ainsi été des échecs économiques (la recette cumulée des deux sorties était inférieure à ce qu’aurait donné une exploitation normale des œuvres).
 
 <!-- p. 588 -->
-<!-- pied-page: 98 -->
 
 Des expérimentations de sortie prématurée sur les plus petits films sans passer par la salle. Le numérique, s’il permet exploitation sur la durée du film (contrairement au 35 mm qu’il convenait de rendre au distributeur lorsque les entrées faiblissaient), permet également à un nombre croissant de films de sortir chaque année. A cet égard se pose la question de l’exploitation de l’ensemble de ces films et d’éventuelles expérimentations de sorties prématurées sur les films de moins 50 000 entrées. La Fédération des salles de cinéma est absolument opposée à toute sortie prématurée sur les plates-formes de VàD des plus petits films. D’une part, 56% des films font aujourd’hui moins de 50 000 entrées. D’autre part, un tel principe conduirait à une totale insécurité sur la chaîne de création (difficulté à anticiper le succès d’un film) et à une frustration du spectateur (qui n’aura plus la garantie de retrouver le film en salle). Il conviendrait plutôt que l’ensemble des professions réfléchissent à ce qu’il y ait des systèmes de passerelles au niveau des comptes de soutien pour que le film sorte éventuellement directement en VàD ou en DVD, sans passer par la salle. Si le réalisateur choisit une sortie en salle, alors il devra respecter le délai de 4 mois. La salle de cinéma recouvre en effet un équilibre économique fragile construit dans un rapport constant avec les autres modes de diffusion, fondée sur une économie de coûts fixes. Une sortie prématurée de films des salles et donc une limitation du nombre de spectateurs serait dangereux pour la pérennité des salles. Les investissements pour les salles sont encore nombreux : d’ici 2015, l’ensemble du parc devra être accessible aux personnes en situation de handicap. Une diffusion géo-localisée des films en VàD contraire au principe de maillage territorial. Si certains films sortent aujourd’hui moins de 10 ou 20 copies au détriment de certains territoires, ces films seront néanmoins disponibles dans certaines salles Art et Essai. A cet égard, l’établissement d’un principe de diffusion géo-localisée en VàD sur les territoires où le film n’est pas visible en salles pénaliserait d’une part les salles Art et Essai des petites et moyennes villes et d’autre part les carrières relativement longues de ce type de films dans ces salles. En outre, un tel principe ferait fi de l’association pour le développement régional du cinéma (DCR) dont l’objectif est de mettre en place avec les distributeurs la circulation des films dans les petites et moyennes villes et d’encourager le développement de cinémas itinérants. Enfin, la salle constitue un lieu d’animation culturelle fondamental des petites et moyennes villes. Une lutte indispensable contre le piratage. Le piratage, qu’il consiste à recourir à des contenus illégaux sur Internet ou à faire du camcording en salles est extrêmement préjudiciable pour l’ensemble de la chaîne du cinéma et fragilise le système de préfinancement du cinéma français. Tant qu’il existera du piratage, l’offre légale ne pourra pas se développer parallèlement. Aujourd’hui, si le piratage touche majoritairement la sortie vidéo (selon l’ALPA il y a moins de piratage pendant l’exclusivité de la salle), il peut parfois toucher la salle, notamment lorsque les gros films bénéficient d’une sortie mondiale avant la sortie en France.
 
 <!-- p. 589 -->
-<!-- pied-page: 99 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -13434,7 +12934,6 @@ Composée d’entreprises de toutes tailles et diffusant en France tous types de
 ###### La FNDF ayant refusé la diffusion de la captation de son audition, nous ne sommes pas en mesure d’en fournir une synthèse.
 
 <!-- p. 590 -->
-<!-- pied-page: 100 -->
 
 FNSAC-CGT SPECTACLE : FEDERATION NATIONALE DES SYNDICATS DU SPECTACLE, DE
 
@@ -13451,28 +12950,24 @@ Audition du 22/11/2012 (audio) - Claude MICHEL, secrétaire général adjoint
 La Fédération nationale des syndicats du spectacle, de l'audiovisuel et de l'action culturelle – FNSAC – est une fédération d'industrie adhérente à la CGT. Elle représente des entités très variées : salariés, non-salariés, intermittents, permanents, détenteurs de droits d’auteurs et détenteurs de droits voisins. La nécessité de respecter le droit d’auteur. A chaque révolution, le droit d’auteur a été remis en cause. Mais à chaque fois, il a pu s’imposer. Internet n’a aucune raison de changer cela. L’offre doit se faire dans le respect du droit exclusif d’autoriser la diffusion. La diffusion gratuite ne peut se faire qu’avec l’accord des auteurs. S’agissant de la rémunération des auteurs, les négociations sont fondamentales. L’auteur doit percevoir une rémunération proportionnelle à la recette. Des dispositifs sont à inventer pour transposer intelligemment les droits d’auteurs et droits voisins sur Internet. Combattre les offres illégales marchandes et développer l’offre légale. La CGT Spectacle maintient sa position du « ni…ni… » sur la Hadopi : si elle ne soutient pas la Hadopi, pour son volet répressif excessif, elle reconnaît cependant l’utilité d’un volet pédagogique qu’il convient d’amplifier. S’agissant de la rémunération des auteurs et artistes, le bilan reste à établir car le changement ne paraît pas significatif. La CGT Spectacle n’adhère pas non plus à la licence globale, laquelle a pour conséquence d’annihiler le droit exclusif et de faire de l’exception la règle. Seul le secteur de l’image fixe, représenté par le SNAP, consent à de nouveaux modèles, pourquoi pas d’extension de copie privée ou de licence globale, en raison de l’absence totale (foisonnement des images sur les sites) ou dérisoire (banque d’images) de rémunération sur Internet. Le travail sur les métadonnées est également fondamental. La lutte contre le piratage doit s’orienter davantage vers ceux qui proposent l’offre, vers les trafiquants. A cet égard, il faut imposer aux moteurs de recherche, qui référencent impunément des contenus illégaux, la suppression de tout référencement à un site illégal. Pour les sites et les plates-formes illégales, l’article L.335 peut être mis en œuvre et la coopération européenne et internationale, comme pour Megaupload, doit être développée. La lutte contre le piratage passe en outre par une éducation aux médias, une éducation aux droits d’auteurs intégrée dans les cours d’éducation civique. Enfin, la lutte contre l’offre illégale ne peut être effective sans une offre légale diversifiée et abordable. Pour un service public de l’Internet. La CGT Spectacle défend l’idée d’un service public de l’Internet avec des plates-formes publiques, y compris régionales. Ces plates-formes devront être exemplaires en matière de diversité (œuvres du patrimoine notamment), dans la présentation des artistes, le respect des droits, la modération des coûts pour les internautes. Parallèlement, le développement de plates-formes légales devra être encouragé.
 
 <!-- p. 591 -->
-<!-- pied-page: 101 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 La chronologie des médias ne doit pas être bradée. La CGT Spectacle est attachée à la chronologie des médias, qui ne doit pas être bradée. Il faut cependant différencier la production audiovisuelle du cinéma. Pour le cinéma, il est nécessaire de préserver la salle. Néanmoins, si certains films ne rencontrent pas une forte audience, un assouplissement, pour des films à définir, pourrait être envisagé a posteriori. Une commission ad hoc pourrait être instituée à cette fin. S’agissant de la production audiovisuelle, il faut réduire les durées d’exclusivité imposées par les producteurs audiovisuels. Des documentaires sont aujourd’hui bloqués pendant 4 ans. L’attachement de la CGT-Spectacle à la chronologie des médias n’empêchera pas certaines adaptations souples et expérimentales, notamment sur les offres de VoD par abonnement à 36 mois pour les oeuvres qui n’ont pas rencontré leurs marchés. Si des négociations sont ouvertes, il conviendra d’être vigilant aux effets de seuil. Attachement à la diversité culturelle. La CGT Spectacle agit au sein de la coalition française pour la diversité culturelle afin de défendre l’exception et la diversité culturelles. Le numérique ne constitue pas une garantie de diversité. Au contraire, la concentration augmente par les référencements car ce qui est porteur devient demandé. Internet doit assurer la diversité des formes d’expression, jusqu’aux arts de la rue. Alors que l’Europe méprise de plus en plus l’exception culturelle (remise en cause de la TST, des aides d’Etat, de la copie privée, refus d’harmonisation fiscale), la diplomatie française était également moins proactive ces dernières années. Il convient de défendre l’exception et la diversité culturelles au niveau européen en cherchant des alliés. Réfléchir à des financements nouveaux. Après la taxe Google, la taxe Marini, aujourd’hui ce sont les éditeurs de presse qui ont fait le premier pas en termes de lobbying. La recherche de financements est urgente et fondamentale. Cette question interroge celle du partage de la valeur sur Internet. Les fournisseurs d’accès à Internet et les moteurs de recherche pourraient être amenés à verser une redevance assise sur le prix des abonnements ou recettes publicitaires au titre de la copie privée des œuvres dont ils permettent la diffusion. Dans tous les cas, les auteurs doivent percevoir un revenu proportionnel à la recette brute. Des expérimentations sont à suivre à l’instar des accords de la SACD ou de la SCAM avec DailyMotion. Progresser dans le dialogue social. La CGT Spectacle en appelle à une progression dans les droits sociaux. Il n’y a pas de culture sans droits sociaux. Il ne faut pas que la négociation collective soit laissée entre les mains des sociétés de gestion collective. La CGT Spectacle est attachée à la gestion collective mais avant tout à la négociation collective.
 
 <!-- p. 592 -->
-<!-- pied-page: 102 -->
 
 ###### FRANCE TELEVISIONS
 
 Audition du 20/12/2012 (audio) - Rémy PFIMLIN, PDG - Bruno PATINO, directeur délégué en charge de la stratégie numérique France Télévisions, éditeur de plusieurs services de radio et de télévision, est le premier groupe audiovisuel français. Son capital est exclusivement détenu par l'État français. Service public de l’audiovisuel, le groupe possède à cet égard un rôle dans la vie sociale et culturelle qui lui impose une ambition et une exigence constante dans la définition de son offre de programmes. Dans le cadre de sa stratégie de développement numérique, France Télévisions continue à innover et à enrichir son offre de services en matière de télévision connectée avec le lancement en juillet 2012 de Salto pour la télévision connectée et de son service de vidéo à la demande Pluzz. France Télévisions, d’un rôle de diffuseur à un rôle d’éditeur. France Télévisions, premier financeur de la création en France voit aujourd’hui son rôle de diffuseur évoluer vers un rôle d’éditeur. La stratégie du groupe réside dans le choix de l’hyperdistribution, à travers sa présence sur les différentes plates-formes, les écrans mais également à travers sa volonté de faire exister les œuvres sous différents formats, de la manière la plus variée possible pour toucher tous les publics. Les questions de droits sur les œuvres et de préfinancement sont dès lors cruciales. Alors que France Télévisions est financeur à 60-70% suivant les secteurs de la création en France, ce financement demeure une charge et non un actif. Une télévision publique qui doit modifier son rapport à l’espace et au temps. Alors que l’arrivée de la société numérique modifie pour tous les diffuseurs le rapport à l’espace et le rapport au temps, le rôle de la télévision publique réside dans la contextualisation d’une nouvelle offre éditoriale adaptée à la consommation non linéaire. La télévision publique, dans ce nouvel écosystème, doit être présente à la fois dans les contenus, dans l’accès et dans les différentes interfaces. Loin de constituer une seule base de données de programmes, elle doit être capable de contextualiser une offre éditoriale. Le développement d’un univers numérique contraint par une structure juridique et financière pénalisante. La structure financière de France Télévisions demeure pénalisante, le groupe ne pouvant par exemple asseoir des lignes de financement sur des actifs. Les droits limités dont bénéficient le groupe ne lui permettent pas non plus, à l’instar des grands acteurs, de déployer sa stratégie multi-formats. Des fictions, des magazines, des documentaires ont pourtant prouvé l’importance de la télévision de rattrapage par des taux d’audience élevés. L’univers numérique pour la télévision est en réel développement comme le prouvent les forts taux d’audience enregistrés par la télévision de rattrapage pour les fictions, magazines ou documentaires.
 
 <!-- p. 593 -->
-<!-- pied-page: 103 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 Dès lors, un certain nombre d’évolutions paraissent nécessaires. D’une part, les diffuseurs doivent pouvoir s’intégrer dans la filière de production, c’est-à-dire être partie prenante des sociétés de production afin de constituer des groupes plus puissants avec des droits plus étendus. D’autre part, la possibilité d’investissement direct propre, aujourd’hui limitée à 5% apparaît inadaptée à la nécessité de développer une capacité à produire. Enfin, à l’ère numérique, il est indispensable de définir clairement sur les droits une approche qui intègre d’emblée l’étendue du nouveau contexte. Alors que la législation actuelle se fonde sur une approche linéaire des droits, l’enjeu de la valorisation des œuvres requiert une approche plus globale. L’évolution exponentielle des comportements sur la télévision de rattrapage (55 millions de vues par mois sur Pluzz) implique une adaptation de la réglementation, tant sur les droits que sur la chronologie des médias. L’arrivée de la télévision connectée nécessite moins d’établir une régulation par acteur qu’une régulation par univers. Il ne faut pas que l’asymétrie entre le fait d’être un acteur linéaire et hertzien, puisse être une pénalité. L’importante du principe de neutralité du net. L’explosion de l’hyper-distribution gratuite de France Télévisions, via la télévision de rattrapage, permet le développement d’une offre de catalogue en vidéo à la demande non exclusive, négociée de gré à gré avec les producteurs par France Télévisions Distribution. Néanmoins, cette hyper-distribution, prise en charge par France Télévisions a un coût, les acteurs n’ayant pas toujours des systèmes interopérables. Le groupe France Télévisions est favorable au principe de neutralité du net, c’est-à-dire au principe de non-discrimination des contenus qui transitent par les tuyaux, une non-discrimination tarifaire et technique. La défense du principe de must carry constitue une notion de second plan si la notion de neutralité du net, telle que récemment adoptée aux Pays-Bas, n’était pas reconnue.
 
 <!-- p. 594 -->
-<!-- pied-page: 104 -->
 
 ###### FREE
 
@@ -13499,7 +12994,6 @@ Free, entreprise filiale du groupe Iliad, est l’un des principaux fournisseurs
 - enfin, les évolutions économiques, et notamment la captation des ressources par les grands acteurs internationaux comme Google ou Apple, fragilisent le système français de financement de la création, ces acteurs n’étant pas soumis aux mêmes obligations que les acteurs français.
 
 <!-- p. 595 -->
-<!-- pied-page: 105 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -13532,7 +13026,6 @@ Licence Creative Commons : mieux vaut proposer une offre légale attractive, cho
 Enfin, ne pas oublier que les opérateurs de télécommunications font face à des besoins d’investissement élevés dans la fibre optique et le mobile - toute nouvelle taxe sera répercutée aux abonnés.
 
 <!-- p. 596 -->
-<!-- pied-page: 106 -->
 
 ###### GESTE : GROUPEMENT DES EDITEURS DE CONTENUS ET DE SERVICES EN LIGNE
 
@@ -13547,7 +13040,6 @@ Audition du 16/10/2012 (audio) - Corinne DENIS (groupe l’Express Roularta), pr
 Une association fédérant les éditeurs de contenus et de services en ligne en vue de la « construction d’un écosystème pérenne et équitable pour les éditeurs » en ligne. Le GESTE est une association créée en 1987 qui réunit les principaux acteurs du marché (environ 130) dans les secteurs de la presse, de la télévision, de la musique, des petites annonces, des sites communautaires et des jeux d’argent en ligne. Le GESTE compte parmi ses membres des sociétés telles que l’AFP, Allocine, France 24, Google France, l’Equipe.fr, Médiamétrie, Starzik ou encore Orange… L’éditeur en ligne, quel modèle économique ? Les éditeurs peuvent tirer leurs revenus de deux sources : la vente de contenu ou les revenus publicitaires via la valorisation de leurs clients. Il n’existe pas de modèle d’équilibre unique entre ces deux sources de revenus, les revenus publicitaires pouvant constituer de 0% à 100% des ressources. Dans tous les cas, le maintien du lien avec le client est clé pour l’éditeur, il est au centre de la pérennité de son métier. Abaisser le taux de TVA applicable à la presse en ligne (19.6%) au niveau applicable à la presse papier (2.1%) : un plus pour les éditeurs mais aussi pour l’Etat. L’absence d’harmonisation des taux de TVA entre presse physique (2.1%) et presse numérique (19.6%) handicape l’essor de la presse numérique. Cela se traduit par une érosion des recettes de TVA de l’Etat qui perd en réalité sur les deux tableaux, puisque la presse papier (recette de TVA d’environ 850 M€) est en perte de vitesse et que la presse en ligne ne parvient pas à se développer. L’Etat aurait finalement à gagner en abaissant le taux de TVA sur la presse en ligne et cela permettrait aux éditeurs en ligne de dégager une marge suffisante pour réaliser les investissements nécessaires à leur développement. Un partenariat avec les moteurs de recherche sinon… la loi. Les recettes publicitaires des moteurs de recherche comme Google croissent 4 à 5 fois plus vite que celle des éditeurs en ligne, déséquilibrant le modèle économique de ces derniers. Les éditeurs ont certes besoin de réinventer l’outil publicitaire pour répondre aux attentes de ciblage auxquels les moteurs de recherche sont parvenus à répondre, mais le GESTE appelle les moteurs de recherche à contribuer au financement des contenus afin de rééquilibrer cette situation qui s’avèrera à terme désastreuse pour la qualité et la diversité des contenus. A ce stade, les discussions n’ont pas abouti et l’action du législateur pourrait s’avérer nécessaire, comme l’envisage actuellement l’Allemagne avec le projet d’instauration de droits voisins pour les éditeurs de presse. Innover, innover, innover pour faire la révolution ! Le métier d’éditeur était auparavant centré sur la production des contenus, avec un faible investissement sur les aspects technologiques. Or la valeur économique s’est déplacée vers la distribution de ces contenus. Les éditeurs doivent donc prendre le virage de la distribution, mais pour cela, ils doivent se concentrer sur l’innovation pour maîtriser le savoir-faire de la distribution et reprendre la main sur ce segment de la chaîne de valeur. C’est ce qu’a fait un site comme The Guardian au Royaume-Uni. Mais les outils existants en France, comme le fonds d’aide aux services de presse en
 
 <!-- p. 597 -->
-<!-- pied-page: 107 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -13560,21 +13052,18 @@ ligne (fonds SPEL) sont mal adaptés pour soutenir l’innovation, de même que 
 - donner davantage de pérennité à la Charte par exemple en intégrant certaines dispositions dans le Code de la Propriété Intellectuelle. D’autres pistes devraient être explorées, comme l’extension aux sites de musique en ligne des aides d’urgence attribuées aux labels indépendants, l’extension aux webradios du système de licence légale, ou encore le soutien de la musique à l’export, ainsi que des projets d’exploitation des métadonnées.
 
 <!-- p. 598 -->
-<!-- pied-page: 108 -->
 
 ###### GOOGLE EUROPE
 
 Audition du 10/10/2012 (vidéo) - Olivier ESPER, director, Public Policy Google - Alexandra LAFERRIERE, senior policy manager, directrice en charge du contenu - Francis DONNAT, senior policy counsel Google Europe est une société américaine fondée par les créateurs du moteur de recherche Google qui s'est donné comme mission « d'organiser l'information à l'échelle mondiale et de la rendre universellement accessible et utile » Google et l’offre légale de contenus culturels. Google est convaincu que le numérique est une chance pour le monde de la culture en France et qu’il faut privilégier la coopération et la voie du partenariat. Google met à disposition des outils permettant aux créateurs d’élargir leur audience et d’accroître leurs revenus (en 2011, il a redistribué 6,5 Md$ aux éditeurs partenaires). YouTube, un outil au service des créateurs. Le site YouTube (27 millions de visiteurs uniques par mois en France) est un outil de démocratisation de l’accès aux contenus ; une part significative des vidéos mises en ligne sur le site relève de la sphère culturelle « professionnelle » (même si les user generated contents restent majoritaires). Financé par la publicité, YouTube permet aux créateurs de monétiser l’audience à travers le « Programme Partenaires » qui date de 2008 et qui associe aujourd’hui plus de 30 000 partenaires. Aujourd’hui plus d’un million de partenaires génèrent des revenus grâce au programme partenaire. Leurs revenus ont doublé cette année pour la quatrième année consécutive. Des centaines de partenaires gagnent plus de 100 000 € par an. Certains acteurs des médias traditionnels voient dans YouTube un outil complémentaire pour la diffusion de leurs contenus ; un partenariat a par exemple été conclu avec l’INA pour la mise en ligne de 57 000 vidéos. En outre, les auteurs sont rémunérés à travers des accords conclus avec les différentes sociétés de gestion collective. Toutefois, le contenu de ces différents accords est secret, si bien que Google n’est pas en mesure de préciser quelle part des revenus publicitaires est reversée aux ayants droit. Récemment, YouTube a franchi une étape supplémentaire en expérimentant un mécanisme d’avances sur recettes publicitaires pour la création audiovisuelle originale baptisé Original Programming. Une soixantaine de « chaînes originales » (dont 13 en France) vont ainsi être lancées en exclusivité sur la plate-forme. YouTube fournit un espace d’hébergement, tandis que le producteur partenaire a la maîtrise éditoriale. Cette initiative démontre la supériorité de l’approche partenariale sur la logique contraignante de taxation qui laisse peu de place à la créativité et constitue, par conséquent, un frein à l’innovation. Dans le domaine du livre, Google a créé une plate-forme de distribution de livres électroniques (Google Play for Books), accessible depuis différents terminaux. Il a par ailleurs conclu, en juin 2012, un accord-cadre avec le syndicat national de l’édition (SNE) pour la numérisation et l’exploitation des œuvres indisponibles sous droit. Pour encourager le développement de l’offre légale, Google préconise un assouplissement de la chronologie des médias et souligne que seuls 28% des films sont disponibles sur les quatre fenêtres d’exploitation, certains ne bénéficiant d’aucune exploitation une fois terminée la diffusion en salles. Google estime également nécessaire de faciliter l’accès légal aux catalogues, pour rendre cette dernière plus exhaustive. Google et la lutte contre le piratage. Google apporte son concours à la protection de la propriété intellectuelle, même si l’initiative en incombe, conformément à la réglementation en vigueur, aux ayants droit.
 
 <!-- p. 599 -->
-<!-- pied-page: 109 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 Sur YouTube, le système Content ID permet la détection automatique des contenus audio ou vidéo protégés (la base de données compte aujourd’hui 10 millions d’œuvres référencées). L’ayant droit, informé de la présence d’un tel contenu, peut choisir entre le retrait et la monétisation. Sur le moteur de recherche, Google permet aux ayants droit de notifier et demander le retrait des liens renvoyant vers des sites comportant des pages illicites, notamment ceux qui enfreignent les droits d’auteur (en cas de demande de retrait abusive, une procédure de « contre notification » est prévue). En 2011, plus de 3 millions d’adresses URL ont ainsi été retirées. Cette procédure est transparente : Google publie un Transparency Report semestriel qui indique le nombre de demandes par domaine, type d’infraction, demandeur, ayant droit… Il convient de noter que cette procédure reste assez peu utilisée par les ayants droit français, il faut donc faire davantage de pédagogie. Aux Etats-Unis, le projet FastTrack permet aux partenaires privilégiés d’obtenir des retraits massifs et systématiques; ce système a été proposé à certains représentants des ayants droit français. En outre, Google a supprimé certains termes « sensibles » liés au piratage du mécanisme d’autocomplétion du moteur de recherche et empêche ces sites illicites de générer des revenus publicitaires via AdSense. Follow the money. Pour aller plus loin, il faut assécher les sources de revenus de ce type de sites illicites, ce qui implique de mieux connaître leurs différents modèles économiques et de responsabiliser les différents acteurs impliqués (annonceurs, services de paiement). En revanche, Google n’est pas favorable au blocage des sites, qui peut être aisément contourné par la mise en ligne de « sites miroirs ». Quant à la réponse graduée, Google estime que la coupure de l’abonnement Internet est une sanction lourde. Google et la fiscalité numérique. Google n’est pas favorable à l’instauration d’une « taxe au clic », qui porterait atteinte au principe de libre prestation de service dans l’espace communautaire et qui serait préjudiciable à l’attractivité du territoire français. La question de la fiscalité numérique doit, en tout état de cause, être traitée au niveau communautaire, comme l’a d’ailleurs demandé le gouvernement espagnol. « On ne demande pas au chauffeur de taxi de payer le restaurant auquel il amène un client ». La création d’un nouveau droit voisin au profit des éditeurs de presse est jugée inutile et dangereuse par Google. Elle revient à interdire le référencement non rémunéré des articles de presse, alors que tout éditeur de presse peut librement choisir de ne pas être référencé. En outre, Google Actualités est dépourvu de publicités, il référence l’article sans le reproduire et renvoie le lecteur vers le site du journal auquel il permet ainsi de générer des revenus supplémentaires. Une telle mesure risque de nuire à la visibilité internationale de la presse française sur Internet. La solution aux problèmes de la presse ne réside pas dans l’instauration d’une taxe mais dans le développement des partenariats ; par exemple, Google Flux d’Actu propose aux éditeurs de presse une interface ergonomique leur permettant de diffuser leurs contenus sur les smartphones et les tablettes. Google Cultural Institute - Google sait que la culture occupe une place unique en France, dans notre histoire et auprès des pouvoirs publics. C’est pour rendre hommage à cette spécificité française que Google a décidé d’implanter à Paris le siège mondial de son institut culturel.
 
 <!-- p. 600 -->
-<!-- pied-page: 110 -->
 
 ###### IABD... : INTER-ASSOCIATION ARCHIVES BIBLIOTHEQUES DOCUMENTATION
 
@@ -13601,7 +13090,6 @@ Les obstacles juridiques liés aux droits de propriété intellectuelle trop ét
 A titre d’exemple, l'IABD... relève aussi l'insécurité juridique qui entoure la production de revues de presse 2.0 : l’exception de courte citation n’est pas assez large pour couvrir la reproduction des premières lignes d’un article et des photographies l’accompagnant. Le critère de brièveté de la citation utilisé en France devrait être
 
 <!-- p. 601 -->
-<!-- pied-page: 111 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -13618,21 +13106,18 @@ Toutefois, les bibliothèques sont soumises à des « contraintes dramatiques »
 La communauté des chercheurs prend progressivement la mesure de cette situation et développe des initiatives fondées sur le « libre accès » (open access). Il faut notamment citer les projets de cours gratuits en ligne, tel l’OpenCourseWare et le projet ParisTech Libres Savoirs. De telles initiatives devraient être fortement soutenues et favorisées par les pouvoirs publics. Le soutien financier public aux travaux de recherche ou aux programmes de numérisation pourrait notamment être conditionné à une mise à disposition des documents produits à un coût nul ou très faible aux bibliothèques.
 
 <!-- p. 602 -->
-<!-- pied-page: 112 -->
 
 ###### KISSKISSBANKBANK : PLATE-FORME DE FINANCEMENT PARTICIPATIF
 
 Audition du 11/12/2012 (vidéo) - Vincent RICORDEAU, co-fondateur et CEO, - Ombline Le LASSEUR, co-fondatrice et directrice Artistique & Communication KissKissBankBank est une plate-forme de financement participatif qui s’est lancée en 2009. Sa mission est d’«être un catalyseur d’énergie dédié à la création indépendante». Les projets soutenus par KissKissBankBank vont au-delà de la culture, même si l’audiovisuel et le journalisme représentent 45% des projets, la musique 15% et le théâtre 10%. De plus, l’ambition de Kisskissbanbank n’est pas seulement française, puisqu’une version bilingue anglaise a été développée en mai 2012 et que le site sera prochainement développé dans d’autres langues de l’Union européenne. En quelques chiffres, KissKissBankBank, c’est 3 M€ collectés, 6 000 projets déposés, 1 500 sélectionnés et 600 financés. Le besoin moyen de financement d’un projet est de 4 000 € et la contribution moyenne est de 46 €. Le financement participatif et l’économie du partage, une lame de fond qui a atteint la France. Le financement participatif n’est pas nouveau – son ancêtre est le mécénat- mais il se développe fortement, notamment aux Etats-Unis : c’est ainsi que John Cassavetes a financé son premier film et que Barack Obama a financé ses campagnes électorales. Le financement participatif s’est développé sur plusieurs segments : les ONG, le prêt entre particuliers, le financement de projets créatifs ou innovants, et désormais, il touche le financement de l’économie dans une acceptation plus large, en complément du secteur financier traditionnel. En effet, aux Etats-Unis, le financement participatif ou crowdfunding est soutenu médiatiquement par le président Obama qui vient de lancer le Jobs Act qui permettra de financer les start up et PME par cette approche. En France, KissKissBankBank connait actuellement une croissance forte de 30% par mois et atteindra prochainement son équilibre économique, signe de la maturité économique de la plate-forme. KissKissBankBank : avant tout faire naitre des projets et permettre à chacun d'explorer son potentiel créatif. En ce sens, KissKissBankBank se différencie de My Major Company (auditionné par la mission le 4 octobre) dont l’approche initiale repose sur la co-production dans le domaine de la musique. En effet, KissKissBankBank finance la création indépendante, détachée de la pression des industries : les créateurs conservent 100% de la propriété intellectuelle de leurs projets. Selon KissKissBankBank, le financement participatif ne constitue pas un modèle économique de la création car les créateurs ne peuvent pas en vivre, mais il permet de faire émerger des créateurs, de « leur mettre en quelque sorte le pied à l’étrier ». Certains projets sont conçus dès le départ comme des projets créatifs visant un cercle de proches, alors que d’autres ont pour ambition de pouvoir s’inscrire dans une démarche professionnelle. Il s’agit d’abord de créer du lien social et de pousser chacun à libérer le créateur qui sommeille en lui. Afin de pouvoir accompagner les projets qui ont une ambition plus « professionnelle », il est crucial de pouvoir donner de la visibilité aux œuvres : KissKissBankBank a donc développé des partenariats avec MK2 et la Banque Postale ou encore Capa et des chaînes thématiques afin d’ouvrir des fenêtres de diffusion plus large aux créateurs et leur donner une plus grande visibilité, bref de leur ouvrir la voie vers les industries culturelles s’ils le souhaitent.
 
 <!-- p. 603 -->
-<!-- pied-page: 113 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 Comment soutenir le financement participatif ? En lui donnant toute la visibilité dont il a besoin au plus haut niveau politique. KissKissBankBank recherche un business model équilibré en dehors de subventions publiques - qui figent la création- et le contexte n’est pas propice à la création de nouvelles niches fiscales. Ce n’est donc pas dans les subventions publiques qu’il faut chercher les solutions visant à soutenir le crowdfunding : aux Etats-Unis, le président Obama en parle tous les jours alors qu’en France, le financement participatif demeure mal connu, notamment des acteurs publics traditionnels. Ce qui manque, c’est une marque de confiance de l’Etat pour pouvoir se développer et nouer des partenariats avec des acteurs comme les Chambres de commerce et d’industrie ou encore les écoles et les universités, et se développer davantage.
 
 <!-- p. 604 -->
-<!-- pied-page: 114 -->
 
 ###### M6 GROUPE
 
@@ -13655,7 +13140,6 @@ Audition du 12/11/2012 (vidéo) - Nicolas de TAVERNOST, président du groupe M6 
 - Des freins à la production Il faut cesser de séparer artificiellement les activités de production et de diffusion et renoncer au « mythe » de la production indépendante. Il est désolant de voir des sociétés de production française se vendre à des groupes internationaux et emporter les créations avec elles.
 
 <!-- p. 605 -->
-<!-- pied-page: 115 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -13682,7 +13166,6 @@ M6 a développé « une offre gratuite très forte », avec 15 000 heures de té
 Le périmètre des bénéficiaires de la copie privée devrait être élargi aux entreprises de communication, au titre de leurs droits voisins sur les programmes produits.
 
 <!-- p. 606 -->
-<!-- pied-page: 116 -->
 
 ###### MICROSOFT FRANCE
 
@@ -13691,35 +13174,30 @@ Audition du 17/12/2012 (audio) - Marc MOSSE, directeur des affaires juridiques e
 - un catalogue fourni, - un accès facile (modèle atawad : en tout lieu, à toute heure, par tout moyen), - un prix « doux » au consommateur, - une adaptation aux nouveaux usages, notamment en matière d’expérience communautaire et de social graph. Il faut soutenir l’essor du cloud computing, qui sera la source de nouvelles applications et de nouveaux emplois. Les barrières juridiques à son développement doivent être levées, tout en garantissant le respect de la vie privée et la sécurité juridique et technologique. Si les craintes d’une partie des ayants droit de voir se réduire l’assiette de la rémunération pour copie privée avec l’essor des services de cloud computing sont compréhensibles, ils auraient cependant tort de demander l’élargissement du champ de l’exception à ces services, quelle qu’en soit la nature. En effet, les ayants droit limiteraient ainsi leur capacité à négocier avec les prestataires de service et à lutter contre certaines formes de contrefaçons numériques, ce qui serait en contradiction avec les fondements du droit d’auteur. Il vaudrait mieux rester dans le cadre du droit d’autoriser et d’interdire et fixer, en amont, par contrat, le nombre de morceaux qu’un client est autorisé à regarder ou écouter sur différents appareils. Il faut sortir, en tout cas, des postures d’affrontement : c’est tout au long de la chaîne que doivent être trouvées les « séquences » permettant la juste rémunération des acteurs de la création. C’est pourquoi, les
 
 <!-- p. 607 -->
-<!-- pied-page: 117 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 industries culturelles devraient envisager le numérique -un secteur où la France dispose de nombreux atouts-comme une chance plutôt que comme une menace, et s’engager dans des logiques de partenariat. Le numérique est le vecteur idéal d’une diffusion des œuvres la plus large possible, qui permet à la fois d’élargir l’accès du public au patrimoine national et de faciliter la conquête de marchés étrangers. Microsoft cite en exemple le partenariat qu’il avait conclu, sans exclusivité, avec la Bibliothèque nationale de France (BNF). Son seul but était de « faciliter l’accès à Gallica ». En revanche, selon Microsoft, l’accord qu’avait conclu Google et la bibliothèque de Lyon, qui inclut une exclusivité d’exploitation de 25 ans, empêchant l’accès des autres moteurs de recherche aux contenus, poursuit, en réalité, une logique d’exclusivité et de concentration du savoir et de privatisation du domaine public. Deux logiques s’opposent aussi au sein des modèles économiques concernant l’accès du public aux contenus en ligne. Le modèle tant vanté de la gratuité absolue ne fait plus illusion : tout un chacun sait désormais que les coûts sont seulement reportés ailleurs dans la chaîne de production. Contre ce modèle dominant, entièrement financé par la publicité grâce à la monétisation de contenus créés par d’autres et des données personnelles de chacun (« si c’est gratuit, c’est que le produit, c’est vous »), Microsoft considère qu’un autre modèle est possible, lequel, en reposant seulement partiellement sur la publicité, permet un partage de revenus plus équilibré et dessine des frontières protégeant mieux la vie privée. Il est encore à installer fortement, mais c’est sur ce modèle qu’il s’agit de parier et d’investir aujourd’hui pour demain. L’interopérabilité est « profondément souhaitable » - Microsoft estime avoir « beaucoup évolué » sur ce point et figurer parmi les entreprises les plus interopérables. Cela étant, les incantations ne suffiront pas et elle ne pourra pas être instituée du jour au lendemain, sans un effort constant de l’ensemble des acteurs. Des mesures incitatives seraient plus efficaces que des décrets ou des menaces. Les auteurs ne devraient pas s’inquiéter autant des “nouveaux usages” des jeunes générations, qui ont, en réalité, développé une nouvelle manière d’investir les œuvres avec leur imaginaire, par l’enrichissement et l’échange. Ces pratiques ne portent « en aucune manière » atteinte au droit moral de l’auteur. L’œuvre est certes transformée, mais pas pour en diminuer la qualité ni pour s’éloigner de l’intention de l’auteur. Enfin, tous les actes de contrefaçon d’œuvres audiovisuelles et musicales n’ont pas la même portée : certains, notamment ceux à vocation commerciale, générant du profit, appellent une répression sans concession, avec une réparation intégrale du préjudice incluant les bénéfices faits par le délinquant ; d’autres, notamment ceux commis par les plus jeunes, exigent davantage de pédagogie en amont et le développement de nouvelles offres à des prix plus adaptés.
 
 <!-- p. 608 -->
-<!-- pied-page: 118 -->
 
 ###### MY MAJOR COMPANY
 
 Audition du 06/11/2012 (audio) - Victor LUGGER, directeur général financier - Adrien LENOIR, chef de projet participatif My Major Company est une société commerciale scindée en deux entités distinctes : un label de musique d'un côté et une plate-forme de financement participatif de l'autre, accueillant tous types de projets. Le label de musique est né en 2007. Il propose aux internautes de s’impliquer financièrement pour participer à la production d’un artiste de leur choix et, ainsi, être intéressés aux bénéfices. La première année, My Major Company a pu lever environ un million d’euros auprès des internautes. La formule a été ensuite appliquée à d’autres domaines : livres, BD, cinéma, théâtre, patrimoine… Pour un film indépendant dont le budget tournait autour de 3 M€, My Major Company a réussi à lever le tiers des fonds nécessaire à sa réalisation. My Major Company finance une dizaine de projets musicaux par an. Aujourd’hui, My Major Company rassemble 250 000 internautes, dont 50 000 qui ont activement participé à un projet, pour un volume total de plus de 12 M€ d’investissements correspondant à une centaine de projets menés à bien et complètement financés. Si le projet ne se réalise pas, l’internaute est remboursé de sa mise. Au-delà de la simple contribution financière, l’internaute peut aussi être amené (selon les désirs de l’artiste qu’il a choisi de soutenir) à dialoguer et souvent à participer par ses suggestions au travail de production dans toutes ses étapes. Le financement participatif (ou crowdfunding) en est encore à ses débuts en France. Aux Etats-Unis, c’est un marché de plus de 500 M$ par an. Il s’appuie sur l’idée que si le contenu en tant que tel est largement démonétisé, les consommateurs restent prêts à payer pour des contreparties symboliques telles que le lien direct avec l’artiste ou la participation au projet artistique. Internet modifie le rapport entre publics et créateurs. Le crowdfunding rend possible des projets qui ne trouvaient pas de financements et pallie la frilosité des producteurs traditionnels grâce à un système de mutualisation du risque. La distinction amateur/professionnel demeure. Si My Major Company permet à des artistes d’entrer dans une démarche de professionnalisation, à des débutants de réaliser leur premier album, et aux internautes de participer à cette aventure, la plate-forme n’a pas pour autant vocation à donner à chacun l’illusion d’être un artiste. Même si les technologies numériques offrent de grandes facilités aux amateurs (musiciens ou photographes) pour réaliser et diffuser leurs œuvres, la distinction professionnels/amateurs demeure. C’est, encore aujourd’hui, le marché qui distingue les seconds des premiers. Le streaming permet d’écouter, gratuitement ou pour un coût modéré, toute la musique du monde, n’importe où et n’importe quand. C’est une révolution qui rend le téléchargement complètement dépassé. Pour les professionnels, cela correspond bien sûr à une perte de revenus à laquelle ils doivent s’adapter en réduisant leurs coûts de production. Pour My Major Company, les revenus liés au streaming n’ont pas cessé d’augmenter ces trois dernières années, même si 70% du chiffre d’affaire du label est réalisé grâce à des ventes physiques. Les majors entretiennent avec les sociétés de streaming des liens très complexes, sur lesquels les petits indépendants tels que My Major Company n’ont pas prise. A cet égard, il faut saluer la démarche de la médiation Hoog (2011) qui a permis de rendre la situation plus transparente. Parce que les majors gagnent moins d’argent à cause du streaming, elles sont de moins en moins disposées à en investir sur des talents naissants. Dans les secteurs du livre, de la bande dessinée, du cinéma, les véritables
 
 <!-- p. 609 -->
-<!-- pied-page: 119 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 talents arrivent toujours à émerger, tandis que le marché de la musique reste en « sous-production ». Il faut attendre que le secteur reconstruise une économie stable, que les marges se réajustent pour que la situation s’assainisse, pour que les majors osent à nouveaux investir en pariant sur des inconnus. Il s’agit d’une période de transition qui demande régulation et soutien de la part des pouvoirs publics. C’est l’un des enjeux de la Mission culture-acte 2. Il conviendrait aussi que le gouvernement prenne des mesures pour favoriser le streaming dans d’autres domaines, notamment le cinéma, tant la VoD souffre encore de limitations techniques, d’une interface de piètre qualité, sans parler d’un catalogue de films encore beaucoup trop restreint. Hadopi. La création de cette instance a été nécessaire pour rappeler que le piratage est un délit. Télécharger une œuvre, c’est un vol. C’est aussi la ruine pour les producteurs. Comment vendre un produit que l’on peut si facilement obtenir sans payer ? La lutte contre le piratage passe aussi évidemment par la mise en place d’une offre légale de qualité. Le crédit d’impôt en faveur de la production phonographique reste un instrument indispensable pour soutenir les PME et les TPE du secteur, donc la création et la diversité musicale.
 
 <!-- p. 610 -->
-<!-- pied-page: 120 -->
 
 ###### MYSKREEN
 
 Audition du 05/11/2012 (audio) - Frédéric SITTERLE, président et fondateur de MySkreen - Benoit BALAGNY, directeur du développement L’agrégation de toutes les offres existantes. MySkreen, société française fondée en 2008, a pour objectif de référencer, d’organiser et de rendre plus facilement accessible l'intégralité de l’offre audiovisuelle en ligne : vidéo à la demande, télévision de rattrapage, direct, webTV, archives, etc. soit 1,4 million de contenus, gratuits et payants. MySkreen agrège l’offre des différentes plates-formes de contenu sans les concurrencer directement, et se rémunère par une commission en cas de vente ou par des publicités en pre-roll sur les vidéos gratuites. Début 2012, MySkreen s’est redéfini comme un guide de programmes personnalisable, qui fournit à l’usager toute information sur la disponibilité du programme de son choix. Le piratage n’est pas une fatalité : les usages ont seulement précédé l’industrie et il appartient à l’offre légale en ligne de s’adapter aux attentes des internautes. Le frein majeur à la consommation légale réside dans les difficultés d’accès aux œuvres : les technologies employées par les 55 plates-formes existantes sont trop différentes (lecteur vidéo, solution de paiement, etc.). MySkreen cherche à concilier les différents intérêts, mais est confronté aux acteurs historiques qui pénètrent le numérique à reculons, soucieux d’exploiter leur modèle économique jusqu’au dernier instant. Dans le même temps, de grands acteurs américains imposent leurs modèles économiques, au mépris de la création : Apple casse les prix pour vendre des terminaux, Google morcèle les contenus pour insérer de la publicité. L’audiovisuel doit savoir gérer sa transition au numérique sans se tromper d’enjeu : il s’agit moins d’être la plate-forme de destination de l’internaute (de toute manière, aucune d’entre elles ne pourra jamais disposer de l’ensemble des catalogues) que de maîtriser les flux de trafic vers sa plate-forme. Pour cela, les plates-formes doivent ouvrir leurs données et entrer dans une logique « d’hyperdistribution ». Si les plates-formes laissent Google orienter les flux des internautes, elles disparaîtront le jour où Google intégrera son propre lecteur de vidéo au moteur de recherche. Google pourrait craindre une accusation d’abus de position dominante, mais il a déjà « franchi la ligne jaune » en proposant des services propres, en bandeau sous la barre de recherche : des avis sur des restaurants, la météo ou les horaires des salles de cinéma. L’offre légale doit aussi affronter l’accès trop facile aux sites illégaux pour les internautes. Sur les 10 premiers résultats de Google pour la recherche « La Rafle + streaming », 9 pointent vers des sites illégaux. Un moteur de recherche vertueux référencerait seulement des offres légales, mais il perdrait immédiatement de l’audience au profit d’autres moteurs. S’il déréférençait des sites illégaux, il adopterait aussi une position d’éditeur, s’exposant à de nouvelles responsabilités et à des sanctions s’il ne déréférençait pas assez promptement. Pour MySkreen , le comportement des moteurs de recherche n’évoluera pas et il est vain de leur mener combat : il faut « jouer avec eux » et « se battre sur le terrain des pirates avec les mêmes armes que les pirates ». L’indépendance technologique, culturelle et économique de la France est en jeu. Frédéric Sitterlé met en avant les propositions suivantes :
 
 <!-- p. 611 -->
-<!-- pied-page: 121 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -13730,7 +13208,6 @@ Mission Culture – Acte II Synthèses des auditions
 - Faciliter et maîtriser le paiement : un paiement en un clic, et un compte unique, pour payer sur toutes les plates-formes, géré par une société neutre, implantée en France (ce qui permet de bien l’appréhender fiscalement).
 
 <!-- p. 612 -->
-<!-- pied-page: 122 -->
 
 ###### NUMERICABLE
 
@@ -13743,14 +13220,12 @@ Audition du 15/01/2013 (audio) - Jérôme YOMTOV, directeur général délégué
 - le développement de nouveaux services. La « box by Numericable » est ainsi conçu en interne. Numericable est aussi engagé dans la conclusion de nombreux accords avec des services de télévision ou des acteurs over-the-top. Le distributeur physique est « peut-être le seul acteur » de la chaîne de production et consommation des contenus culturels « qui ne soit pas délocalisable ». A ce titre, il mériterait, pour Numericable, un soutien particulier : Il serait d’abord approprié que les acteurs over-the-top soient dans l'obligation de faire une offre de gros aux distributeurs physiques, afin que s'établisse un rapport de force plus équilibré. Il conviendrait aussi que l'ARCEP cesse de baisser les tarifs de gros régulant l'accès des autres opérateurs aux infrastructures d'Orange-France Télécom. Si cette politique a permis un développement rapide du secteur et une massification de l'accès des particuliers, il a aussi ouvert, sans contrepartie financière, le marché aux acteurs over-the-top, « qui n'en demandaient pas tant ». La baisse des prix engendre aussi une baisse des investissements dans les réseaux, qui nuira à l'ensemble des acteurs à long terme. Enfin, Numericable souhaiterait qu’incombe aux distributeurs physiques une obligation de reprise (must carry) des chaînes gratuites diffusées par voie hertzienne, en incluant les services liés (télévision de rattrapage et multi-écran). Une telle obligation dégagerait le distributeur d’une rémunération pour la reprise des services et
 
 <!-- p. 613 -->
-<!-- pied-page: 123 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 viendrait compenser le privilège accordé aux chaînes de disposer gratuitement d’une fréquence de diffusion sur la plate-forme hertzienne terrestre. Numericable estime que l'offre légale de contenus vidéo en ligne ne souffre pas tant de la profondeur des catalogues que d'un manque de fraîcheur. Dans la chronologie des médias, les fenêtres VoD et SVoD devraient ainsi être considérablement rapprochées de la sortie en salles (un mois pour la fenêtre VoD, par exemple, sauf éventuellement pour les blockbusters). La fermeture de la fenêtre VoD au cours des exploitations des chaînes payantes et gratuites est particulièrement difficile à comprendre pour le consommateur alors que les DVD restent disponibles dans les rayons des distributeurs physiques. Il n’est pas certain que l’action Hadopi ait diminué la popularité du piratage. En tout cas, aucune baisse n’a pu être constatée dans la consommation de bande passante.
 
 <!-- p. 614 -->
-<!-- pied-page: 124 -->
 
 ###### ORANGE
 
@@ -13759,42 +13234,36 @@ Audition du 30/10/2012 (vidéo)
 - Pierre LOUETTE, directeur général adjoint et secrétaire général de FT-Orange - Nicolas GUÉRIN, directeur juridique - Michael TRABBIA, directeur des affaires publiques Orange - France Télécom est une société de télécommunication d'origine britannique, devenue filiale du groupe France Télécom, qui gère des activités de téléphonie mobile, de téléphonie fixe, de télévision et d'Internet. Orange est un partenaire heureux de l’exception culturelle. “Nous ne sommes pas une armée d’incultes, des luddistes de la culture”. Orange est un des pionniers des services audiovisuels sur IPTV (VoD, TV de rattrapage, multi-écrans, SVoD, etc.). Il a par ailleurs développé une activité de coproduction en propre et investit dans le cinéma, par l'intermédiaire d'OCS (85 M€ de 2009 à 2011), même si le groupe a vocation à rester très majoritairement un distributeur de contenus. Le partenariat avec la plate-forme de streaming musical Deezer est ainsi un grand succès. Les exigences exorbitantes des majors du disque n’en condamnent pas moins l’économie des éditeurs de service de musique en ligne à un déficit structurel et les réflexions engagées par Emmanuel Hoog à cet égard doivent être poursuivies. Orange identifie quatre principes-clés pour une juste contribution de chaque acteur de la chaîne de valeur de la création à un “acte 2 de l’exception culturelle” en France : 1. Proportionnalité. Les contributions, notamment la taxe sur les services de télévision due par les fournisseurs d’accès à Internet, doivent tenir compte des usages réels dans la consommation audiovisuelle: alors que 80 % des clients d’Orange abonnés à la télévision par ADSL en font effectivement usage, pour une durée moyenne de 220 minutes par jour (selon Médiamétrie), les clients abonnés à un forfait mobile incluant l’accès à une offre de télévision ne sont que 25% à l’utiliser, pendant deux minutes et demie par jour (base : consommation de films ou téléfilms sous droit). Cette moindre consommation sur les mobiles justifie au minimum une contribution modulée. Plus généralement, ce sont l’édition et la distribution commerciale de services audiovisuels qui devraient donner lieu à contribution, pas la vente de l’accès Internet en tant que tel. Orange rappelle que sa contribution au CNC est passée de 23 à 83 M€ par an, alors que le taux de TVA réduit sur une partie de l’offre d’abonnement a été supprimé. 2. Non-discrimination. L’effort de financement de la création ne peut pas incomber aux seuls éditeurs de services de télévision et de vidéo à la demande et aux distributeurs traditionnels nationaux, mais doit être supporté par l’ensemble des acteurs de la chaîne de valeur, ce qui inclut les fabricants de matériel et les éditeurs et distributeurs over the top (OTT) : géants de l’Internet, distributeurs de services de télévision connectée, magasins d’applications, etc. Les fournisseurs d’accès à Internet concentrent les appétits, parce qu’ils gardent une réputation d’opulence et sont facilement appréhensibles fiscalement. Mais ils ne sont plus les fat cats d’il y a 5 ou 10 ans et leurs revenus sont en baisse (vs. 17 % de croissance annuelle attendue pour les OTT). Orange a perdu 1 Md€ de chiffre d’affaires en France en un an. Les prix pratiqués en France sont parmi les moins chers au monde. Dans le mobile, l’arrivée de Free a encore accéléré leur baisse. Parallèlement, les appels pour l’investissement dans le très haut débit fixe et mobile se multiplient.
 
 <!-- p. 615 -->
-<!-- pied-page: 125 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 C’est vers les géants mondiaux de l’Internet que les regards devraient se tourner, vers les “nouveaux barbares”, dont il faut espérer que, comme alors, ils finiront par être assimilés à la société et participeront à sa régénération. Pour l’instant, cette perspective reste lointaine : ces acteurs bousculent les règles de manière assumée, instaurant de nouveaux monopoles et captant la croissance du secteur entier. Pierre Louette rappelle les propos d’Eric Schmidt, président exécutif de Google, expliquant à un parterre d’opérateurs de télécommunications à Barcelone en mars 2010 : “You guys built the network, we take the money” (« vous autres avez bâti le réseau ; nous, on prend l’argent »). Les OTT sont aussi soumis à une fiscalité bien plus faible que celle des distributeurs “physiques”, une situation d’autant plus injuste qu’ils sont à l’origine de créations d’emplois bien moins nombreuses. Ces différences de régulation, qu’Orange combat activement, ne peuvent être “ni durables, ni pérennes”. La fiscalité du numérique doit être “reterritorialisée”. Les efforts doivent se poursuivre sur les notions d’établissement stable et de cycle commercial complet. Des appuis sont à chercher auprès des instances politiques et financières européennes et internationales. Un progrès notable : ces enjeux sont désormais bien connus à Bruxelles, ce qui n’était pas le cas il y a deux ans. Enfin, au-delà de la discrimination financière, il faut souligner une discrimination de régulation : les magasins d’applications devraient être soumis à un régime juridique comparable à celui des distributeurs traditionnels (ordonnancement des services, contrôle parental, etc). 3. Equité. Les instances gestionnaires des dispositifs de soutien d’aide à la création devraient être modernisées et, de manière plus générale, les modalités de perception et de gestion des taxes à destination du monde de la création devraient gagner en transparence. Il faut en particulier « mettre le holà à l’explosion » du budget du CNC, passé de 500 à 800 M€ en l’espace de quelques années. Le CNC ne doit pas échapper « à la vertu et à la rigueur qui s’imposent à tous ». La « taxe Copé », qui cherche à compenser la suppression de la publicité sur les chaînes publiques, est considérée illégale et devrait être annulée. La gouvernance de la Commission copie privée, qui « accorde une majorité de fait aux ayants droit », devrait enfin être revue dans un sens plus équilibré. 4. Compétitivité. Quelques grands principes : lutter efficacement contre le piratage, développer le marché, soutenir l’innovation, encourager le développement de l’offre légale. Le piratage ne reculera qu'avec l'émergence d'une offre légale réellement attractive. Il doit être combattu à la source, et non par des mesures de circonstance imposées aux intermédiaires techniques (la procédure Allostreaming se poursuit depuis un an contre les FAI et les moteurs de recherche, alors que l'animateur des sites litigieux, qui a été parfaitement identifié par la presse, n'a pas été inquiété). L'affaire Megaupload a montré que cela était possible. En matière de mesures techniques, l'autorité judiciaire doit conserver un rôle central, car elle seule peut réaliser un équilibre entre les différents droits et libertés publiques en jeu, à savoir, pour les ayants droit, le droit de propriété, pour le public, la liberté d'expression et le respect de la vie privée, et pour les intermédiaires techniques, la liberté d'entreprendre. La répression devrait se concentrer sur les acteurs agissant à l'échelle commerciale et non sur les particuliers. Il faut donc privilégier l’approche “follow the money”, afin d’assécher les revenus des pirates professionnels, en ralliant, dans une démarche de corégulation, les annonceurs, agences de communication et régies en ligne, ainsi que les établissements financiers et les services de micro-paiement en ligne.
 
 <!-- p. 616 -->
-<!-- pied-page: 126 -->
 
 ###### PAJ : PHOTOGRAPHES- AUTEURS- JOURNALISTES
 
 Audition du 18/10/2012 (audio) - Mario FOURMY, président - Thierry SECRETAN, secrétaire général Une association qui défend les intérêts des acteurs de la photographie. Créée en mars 2011, PAJ est une association loi de 1901 qui poursuit notamment les objectifs suivants : défendre et promouvoir les intérêts des photographes, auteurs, et journalistes ; faciliter l’exercice de leurs professions, améliorer leur régime fiscal, leur statut social et leur accès à des formations professionnelles ; œuvrer pour une rémunération équitable de la photographie et de l’information professionnelle et contre la notion d’information gratuite ; affirmer et faire respecter la liberté de l’information et la confidentialité des sources ; promouvoir une meilleure représentation et protection des photographes, auteurs, et journalistes en tant qu’acteurs de la démocratie. Le label PUR  de Fotolia s’apparente à « donner la Légion d'honneur à un criminel de guerre ». PAJ, qui a fait procéder à une analyse juridique à cet égard, considère que Fotolia LLC - société établie aux Etats-Unis - ne respecte pas le droit d'auteur français (pas de rémunération proportionnelle prévue pour chaque mode d'exploitation concédé, disparition de la signature de l’œuvre). L'attribution du label PUR par l'Hadopi : une procédure inadaptée. PAJ relève, d'une part, qu'il est paradoxal d'attribuer le label PUR à un site de microstock comme Fotolia, qui se considère comme un simple hébergeur ; d'autre part, que l'Hadopi reconnaît elle-même qu'elle ne vérifie que l'existence de contrats mais pas leur légalité ; enfin, que la procédure permettant de formuler une objection à l'attribution du label PUR est inadaptée et inopérante, puisque seul un titulaire de droit s'estimant lésé peut formuler une telle objection (dans un délai contraint) alors que, dans le cas d'un site comme Fotolia par exemple, les auteurs n'ont pas connaissance de l'utilisation qui est faite de leurs photos. Non traçabilité : des pratiques contestables fréquentes, y compris de la part d'acteurs publics. Les photographes sont poussés à renoncer à leur signature sur leurs photos, pourtant seule garante de la traçabilité et d'une possibilité de rémunération ultérieure. PAJ pointe en outre le fait que des acteurs publics puisent régulièrement dans les bases des microstocks et diffusent des photos sans l'autorisation de leurs auteurs, avec parfois des mystifications grossières : PAJ cite l'exemple de publicités émanant d’organismes nationaux avec des photos de paysages prétendument français mais en fait états-uniens ou sud-africains ; et celui de la diffusion par le ministère des Affaires étrangères de photos libres de droits sans que certains de leurs auteurs le sachent. Les métadonnées, un enjeu fondamental que l'Europe doit relever. PAJ relève l'avance que les États-Unis ont prise en matière de définition de normes juridiques, financières et sémantiques attachées aux photos. Si la France et l'Europe (où la profession n'est pas structurée comme elle l'est outre-Atlantique) ne progressent pas de leur côté, ils ne pourront que s'y plier, ce qui signifierait passer sous le régime du copyright. Les labs de l'Hadopi pourraient constituer une enceinte pour amorcer ce travail aux niveaux français, puis européen. Revoir les modalités d'attribution de la carte de presse : une nécessité. Ces dernières années, la forte baisse des revenus que tirent les photographes de leurs activités de reportage destinées à la presse les pousse à diversifier massivement leurs activités (corporate, publicité, édition…) et leurs sources de revenus. En conséquence, faute de tirer au moins 51% de leurs revenus de leur activité première, beaucoup d'entre eux
 
 <!-- p. 617 -->
-<!-- pied-page: 127 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 n'ont plus droit à la carte de presse. PAJ propose de permettre (comme cela se pratique ailleurs dans le monde) à chaque publication de presse et association de photographes professionnels de délivrer des cartes de presse (« coupe-file » temporaire reconnu par le ministère de l’Intérieur mais, à l'inverse de la carte des salariés de la presse, n'ouvrant droit à aucune déduction fiscale). Relancer la production photographique en lui donnant accès à des aides dédiées. PAJ propose que, au même titre que les producteurs de documentaires, les photographes indépendants, les coopératives et les collectifs de photographes, tous à la fois producteurs et créateurs de contenus, puissent accéder à des aides à la production. Pour PAJ, une solution pourrait être la mise en place d'un organisme dédié (« Centre national de la photographie »), qui verserait des aides remboursables à terme. Remarquant que le poste « photo » représente jusqu'à environ 10% du budget de fabrication des journaux, PAJ estime que le budget consacré à ces aides pourrait représenter de l'ordre de 10% des aides à la presse.
 
 <!-- p. 618 -->
-<!-- pied-page: 128 -->
 
 ###### PARTI PIRATE FRANÇAIS
 
 Audition du 07/12/2012 (vidéo) - Maxime ROUQUET, ancien co-président, membre du Parti pirate - TXO (pseudonyme), un des porte-paroles du Parti pirate Le Parti pirate français est un parti politique dont le programme se développe sur la base de la protection des droits et libertés fondamentales, aussi bien dans le domaine numérique qu'en dehors. Parmi ses thèmes de campagnes pour les élections législatives de 2012 : la légalisation du partage hors marché, la lutte contre le fichage abusif, l'indépendance de la justice, la transparence de la vie politique et l'ouverture des données publiques. Contrairement à l’idée reçue, le partage de fichiers participe de manière notable au succès commercial d’un produit. L’exemple du secteur du logiciel a permis de prouver que la distribuabilité tacitement consentie constituait une phase du marketing produit. Si de nombreux développeurs s’en sont saisis, le secteur du logiciel a ainsi pu se développer et acquérir une visibilité mondiale. Les industries culturelles françaises, si elles atteignaient la distribuabilité massive que permet le partage de fichiers, pourraient de la même façon obtenir une visibilité internationale. Il s’agit ici de savoir quelle place la France souhaite occuper dans la diffusion et la distribution globalisée de contenus. L’Internet doit être un lieu d’élaboration à l’égard des générations futures. Pour cela, il est temps que la voix de nouveaux spectateurs préparés à de nouveaux spectacles soit entendue : c’est celle des internautes. La légalisation du partage hors but lucratif et entre citoyens doit être reconnue. Contrairement à l’idée reçue, le partage ne nuit pas à l’économie de la culture. De nombreuses études indépendantes concluent que ceux qui partagent le plus sont aussi ceux qui dépensent le plus pour la culture. Le partage a donc un effet globalement positif, ce que corroborent notamment les records d’entrées en salle de cinéma et l’augmentation des perceptions des sociétés de gestion collective. Si l’on peut assister à une baisse du chiffre d’affaires, celle-ci est principalement liée à la crise du disque en tant que support en fin de vie. Le passage à la distribution numérique faisant baisser les frais liés aux supports physiques, le résultat net est un meilleur indicateur. A cet égard, le rôle du législateur n’est pas de protéger le disque mais de protéger la culture et de l’impulser en se consacrant à trouver des solutions d’aides à la production des œuvres. Cette logique doit amener à l’abolition des dispositifs de répression du partage, instaurés par des lois comme Hadopi ou DADVSI. Les radios pirates ou libres ont déjà prouvé l’utilité du système de gestion collective. Alors que ces radios se multipliaient, elles ont en effet été appréhendées non pas sous l’angle de la criminalisation mais par la mise en place de mécanismes de diffusion d’un catalogue de masse en contrepartie d’une rémunération. Pourtant, ce mécanisme n’a pas été adapté à l’ère Internet. La criminalisation des plates-formes en développement a conduit les dernières restantes à signer avec des majors en contrepartie d’avances sur recettes importantes. Ce système a provoqué une concentration du secteur et l’apparition d’acteurs extérieurs à la France imposant leurs propres conditions. Il existe un remède à cette situation abusive où le plus gros dicte sa loi : la gestion collective. Il convient d’ouvrir l’accès aux catalogues via la mise en place d’un système de gestion collective optionnel sur Internet. Il est en outre regrettable que le système de gestion collective demeure aujourd’hui confié à des sociétés privées au fonctionnement opaque. Le ministère de la Culture et de la Communication devrait reprendre la main sur la gestion collective ou mettre en place plus de contrôle à l’égard de ces sociétés privées. Dans tous les cas, la France devra coopérer avec l’Union européenne dans sa démarche de mise en œuvre d’une plus grande transparence à l’égard des sociétés de gestion collective.
 
 <!-- p. 619 -->
-<!-- pied-page: 129 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 Alors que le système actuel pâtit de sa logique de compensation du partage, le Parti pirate est opposé à l’idée d’une licence globale. Le partage ne constitue pas un manque à gagner. Hors but lucratif, celui-ci a un effet globalement positif. Au contraire, la licence globale ne rémunèrerait que des artistes déjà diffusés, qui auraient donc déjà réussi. La difficulté de la production culturelle réside aujourd’hui dans le manque de financement des œuvres en amont. Les barrières se situent à l’entrée du marché comme le prouve le développement de nouveaux modèles économiques comme le crowdfunding. Les apports de fonds publics devraient aider en amont, au financement de la production, plutôt que de répondre en termes compensatoires. Des initiatives de financement communautaire ou inspirées du mécénat global permettraient une rémunération plus juste des artistes en évitant des pertes de fonds au profit des intermédiaires. La redevance pour copie privée doit être abolie. Reposant sur un droit neutralisé par les mesures techniques de protection mises en place par la loi DADVSI, de tels fonds seraient plus utiles s’ils étaient réinvestis sur la production de nouvelles œuvres. De façon générale, les mesures techniques de protection peuvent inciter à se tourner vers des canaux qui ne rétribuent pas les artistes. Certaines données, par leur utilité publique, ne doivent pas être protégées. Un certain nombre de productions d’utilité publique, telles que les informations sur les transports en commun couvertes par le droit d’auteur, devraient être placées dans le domaine public dès leur production. Par ailleurs, il convient de réduire la durée du droit d’auteur, en fixant le délai à compter de la date de publication de l’œuvre, afin que la durée avant passage dans le domaine public soit équivalente quels que soient les auteurs.
 
 <!-- p. 620 -->
-<!-- pied-page: 130 -->
 
 ###### PRODISS : SYNDICAT NATIONAL DES PRODUCTEURS, DIFFUSEURS ET SALLES DE SPECTACLES
 
@@ -13809,14 +13278,12 @@ Audition du 07/01/2013 (audio) - Jules FRUTOS, président
 Le PRODISS regroupe 320 entreprises du secteur du spectacle vivant privé et regroupe tous les acteurs de la chaîne de création et de diffusion : producteurs, diffuseurs et salles de spectacle. En raison de la chute des ventes des disques physiques, les producteurs phonographiques se sont orientés également vers la production de spectacle vivant. Ceux-ci sont éligibles au crédit d’impôt disque, alors que les producteurs de spectacle vivant n’y sont pas éligibles et doivent amortir seuls tous les coûts de production sur une tournée. On voit également se développer une forte concentration des acteurs du secteur, avec l’arrivée de médias comme M6, Lagardère Active et Fimalac dans la production de spectacles. Or seul les producteurs indépendants, des TPE pour l’essentiel, sont prêts à accompagner le développement des nouveaux artistes. Si on ne les soutient pas, c’est la diversité de la production artistique qui sera affectée. Il faut donc soutenir leurs investissements. Des rapports économiques qui se sont inversés entre producteurs phonographiques et producteurs de spectacle vivant. Il y a dix ans, les producteurs phonographiques tiraient l’essentiel de leurs revenus de la vente de disques et prenaient en charge une partie des coûts de marketing du spectacle vivant, qui faisait alors partie de la promotion de l’artiste et était considéré comme un poste de dépense. Les choses ont bien changé : les tournées doivent être rentables car il s’agit désormais d’une source importante de rémunération des artistes et des producteurs phonographiques. Le marché du spectacle vivant a crû de 2,5% par an sur la décennie, mais cette bonne santé ne doit pas masquer une forte concentration sur les grosses productions : le top 10 des productions capte 50% des revenus de la billetterie alors que la fréquentation des plus petites salles et des artistes naissants stagne ou baisse. De plus, la directive « services » facilite désormais la production de spectacle des producteurs étrangers qui peuvent agir de manière temporaire selon un régime d’autorisation simple alors que les producteurs de spectacle vivant sont régis par un régime de licence contraignant. Le Centre national de la chanson, des variétés et du jazz (CNV), un interlocuteur clé pour le secteur, mais qui manque de moyens. Le CNV est un établissement public industriel et commercial (EPIC), comptant 1671 affiliés, qui peut distribuer des aides directes grâce au produit de la taxe affectée sur la billetterie des spectacles de variété. Son budget était de 23 M€ en 2011 ; le produit de la taxe sur les spectacles est désormais plafonnée à 27 M€ depuis 2012. Le niveau de ces aides, que Guy Marseguerra a présenté en détail lors de l’audition, est faible au regard des besoins, notamment dans le domaine du soutien à l’exportation et du développement à l’international. De plus, le CNV rencontre des difficultés pour recouvrer le produit de la taxe affectée et estime que 20% environ du produit de la taxe lui échappe. Les trois propositions du PRODISS. Le PRODISS a rappelé qu’un travail considérable avait été réalisé lors des travaux sur le projet de Centre national de la musique : ces pistes d’action ne doivent pas être abandonnées et il est urgent de prendre des mesures pour le secteur. Le PRODISS, lors de cette audition, a mis l’accent sur trois propositions phares :
 
 <!-- p. 621 -->
-<!-- pied-page: 131 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 \1. L’instauration d’un crédit d’impôt pour la filière musicale. Il s’agit d’aller plus loin que le crédit d’impôt phonographique, qui a été renouvelé récemment, et d’offrir un soutien plus large à la production dans la filière. Il faudrait néanmoins veiller au ciblage des productions représentatives de la diversité qui ont le plus besoin d’aide ; 2. Elargir l’assiette de la taxe affectée aux représentations des spectacles sur le web. En premier lieu, il faudrait clarifier et pérenniser l’assiette de la taxe. Son assiette pourrait par ailleurs être étendue aux nouveaux modes de diffusion des œuvres ainsi qu’à la retransmission des spectacles vivants dans les salles de cinéma. 3. L’instauration d’un droit voisin au bénéficie des producteurs de spectacle vivant. Sans un tel droit, les producteurs ne peuvent défendre un spectacle dans lequel ils ont investi et ne sont pas non plus rémunérés lors de la diffusion numérique de la captation de ces spectacles, alors qu’il s’agit d’un phénomène grandissant. L’instauration d’un tel droit permettrait de mieux rémunérer les artistes et d’accroître la qualité des spectacles au bénéfice des spectateurs. Cela pourrait également inciter les producteurs de spectacle vivant à développer une offre légale en ligne, comme l’écoute en direct de concerts. De tels droits ont déjà été instaurés en Autriche et en Allemagne.
 
 <!-- p. 622 -->
-<!-- pied-page: 132 -->
 
 PROFEDIM : SYNDICAT PROFESSIONNEL DES PRODUCTEURS, FESTIVALS, ENSEMBLES,
 
@@ -13829,19 +13296,16 @@ Audition du 30/11/2012 (audio) - Lorraine VILLERMAUX, présidente de PROFEDIM et
 Sans être né de la volonté publique, PROFEDIM se réclame de l’intérêt général. L’Etat soutient PRODEFIM en finançant 18 % des activités (16 M€) les collectivités locales contribuent à hauteur de 23 %. Alors que 56 % des sources de financement de PROFEDIM proviennent déjà de recettes propres, le soutien apporté par les sociétés civiles d’auteurs dans le cadre de leur action culturelle, financé par la rémunération pour copie privée, doit être protégé. Si le dispositif devait disparaître, une solution de remplacement devrait être trouvée : les artistes et les auteurs pourraient céder les mêmes sommes lorsqu’ils adhèrent à une société d’artistes ou d’auteurs. Le mécénat (7 M€, en croissance) doit aussi être préservé, face aux attaques qu’il subit de la part des ministères financiers. La vision de la Commission européenne, qui n’envisage la culture que par le prisme des industries culturelles, doit être combattue et une véritable réflexion sur la notion de “service public de la culture” doit être engagée. Aujourd’hui, une subvention culturelle peut donc être considérée incompatible avec les règles du marché intérieur parce qu’elle fausserait la concurrence. Cela n’a pas de sens : l’art n’est pas reproductible et ne connaît ni la concurrence, ni les logiques de marché. La culture devrait être exclue du champ des services d’intérêt économique et général (SIEG). PROFEDIM promeut une taxation réduite pour les services culturels. Le taux réduit s'appliquant en France aux contrats de cession devrait rester réduit, voire s’aligner sur le taux super-réduit s'appliquant à la billetterie. En outre, PROFEDIM rappelle que supprimer toute fiscalité sur les subventions (TVA sur subvention ou taxe sur les salaires sur le chiffre d’affaires non soumis à TVA), apporterait 150 M€ au secteur. Le projet d'un Centre national de la musique était insatisfaisant. Les dispositifs d’aide existants doivent être consolidés. Afin d'encourager la compétitivité de la production locale, les producteurs de spectacle vivant pourraient se voir accorder un crédit d’impôt sur le modèle de celui existant pour les producteurs phonographiques. D’autres dispositifs sont à inventer à l'heure du numérique, par exemple en mettant à contribution les moteurs de recherche ou les fournisseurs d’accès à Internet.
 
 <!-- p. 623 -->
-<!-- pied-page: 133 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 II. La musique vivante savante dans l’économie audiovisuelle et numérique 1. La place des producteurs de spectacle vivant dans la chaîne de production audiovisuelle Le producteur de spectacle vivant joue un rôle central dans l’économie des captations de musique (enregistrements audio - radio ou phonogrammes du commerce - et vidéo). Souvent à l’initiative des projets, il supporte une part importante des risques financiers, sans pour autant bénéficier d’un droit de propriété intellectuelle sur ces captations, ni d’une présomption de cession de droits, comme c’est le cas des producteurs audiovisuels. PROFEDIM souhaiterait au moins pouvoir autoriser ou interdire l’exploitation des captations, afin de pouvoir riposter juridiquement au piratage, alors que la quasi-totalité du répertoire de PROFEDIM est disponible illégalement en ligne. Seuls les artistes ont cette capacité aujourd’hui, mais ils n’interviennent que très rarement. Depuis 15 ans, les maisons de disques réduisent toujours plus leur participation au financement des productions phonographiques. Les producteurs de spectacle vivant, contraints d’en assumer les coûts, ont toujours plus de difficultés à rassembler les financements nécessaires. En outre, compte tenu d’un rapport de force défavorable avec les labels, ils ne peuvent espérer un retour sur investissement à la hauteur de leur investissement. Les membres de PROFEDIM souhaiteraient que leur rôle de producteur (coproducteur ou producteur délégué) soit désormais reconnu, afin de bénéficier de parts de coproduction et d’avoir accès aux aides du CNC, de la SCPP et de la SPPF. Le devenir des patrimoines constitués au cours des 30 dernières années soulève enfin des inquiétudes : lorsque les ventes faiblissent, les labels peuvent retirer les références du marché, et, soucieux de préserver leurs catalogues, tout à la fois refuser d’en revendre les droits d’exploitation, sans que le producteur puisse intervenir. 2. L'économie des productions audiovisuelles Les captations vidéo et les productions de DVD se sont démultipliées grâce aux chaînes dédiées (Mezzo, ARTE, ARTE Liveweb et Medici.tv) et grâce aux aides du CNC. Dans le cas des diffusions télévisées, les chaînes souhaitent toujours plus fréquemment acquérir les droits de diffusion pour la vidéo à la demande (VoD) payante. Cette demande suscite des réticences de la part des producteurs de spectacle vivant, confrontés à des contraintes logistiques fortes : elle les oblige à assumer les reversements aux artistes, éventuellement deux ou trois ans plus tard, sur la base de la consommation réelle de VoD, c’est-à-dire des sommes en général très faibles. Autre difficulté : lorsqu’aucun producteur audiovisuel n’est impliqué dans un projet de captation, comme cela arrive avec les captations via les web TV, la rémunération des artistes reste aussi à la charge du producteur de spectacle vivant. Celui-ci demande alors en général aux artistes de renoncer à leurs droits en échange d’une rémunération forfaitaire. PROFEDIM ne cautionne pas cette pratique de négociation, mais il est difficile de l’améliorer pour l’instant. Le soutien de l’audiovisuel public (Radio France et France Télévisions) aux productions de musique savante décroît. Une fois négociés les contrats avec les acteurs les plus importants (Opéra de Paris, Intercontemporain, Cité de la musique), les crédits prévus sont réduits à la portion congrue et il devient très difficile d’obtenir le soutien du secteur public. PROFEDIM appelle à garantir la place de la musique dans l’audiovisuel public en l'inscrivant clairement dans les conventions d’objectifs et de moyens.
 
 <!-- p. 624 -->
-<!-- pied-page: 134 -->
 
 III. Les initiatives des producteurs de spectacle vivant dans l’espace numérique Même si elles encore embryonnaires, les initiatives des producteurs de spectacle vivant dans l’espace numérique sont nombreuses (Cité de la musique, salle Pleyel, Berliner Philharmonik, etc). Afin de stimuler l’intérêt du public pour les créations, les captations peuvent, par exemple, être fournies gratuitement en ligne en basse définition ou avec une plus faible qualité musicale. Ainsi, on renforce aussi le consentement à payer pour des contenus de qualité supérieure. Un élargissement de l’exception pédagogique et de l’exception de citation pourrait en outre être envisagé, afin d’assurer une plus grande diffusion des captations à des fins non seulement pédagogiques, mais aussi promotionnelles. Même lorsqu’elle est illégale, la présence d’extraits de captations sur YouTube permet aux internautes de faire des découvertes musicales et a, dans l’ensemble, un effet bénéfique sur les ventes.
 
 <!-- p. 625 -->
-<!-- pied-page: 135 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -13850,12 +13314,10 @@ Mission Culture – Acte II Synthèses des auditions
 Audition du 15/11/2012 (audio) - Yves RIESEL, président - Alexandre LEFORESTIER, directeur général LyramediaGroup est une société de distribution et production musicale active sur tout l'éventail des répertoires culturels. Elle regroupe une maison de disques indépendante spécialisée dans la musique classique et le jazz (Abeille Musique) ainsi qu’une plate-forme de musique en ligne (Qobuz). Un peu d’histoire sur Abeille Musique et Qobuz. En 2000, Abeille Musique créait son site Internet pour y vendre ses disques et pallier la baisse de qualité des circuits de distribution traditionnels. À partir de 2004, Abeille Musique, à contre-courant de beaucoup de ses concurrents, est allée plus loin en investissant massivement dans la numérisation de son catalogue. En 2005, sa proposition d’intégrale Mozart en CD à 99€ a été un grand succès et a été suivie par la commercialisation d’autres offres intégrales, tout aussi populaires. Alexandre Leforestier et Yves Riesel ont alors décidé de réinvestir la majeure partie du revenu de ces ventes dans la création d’un site de musique en ligne Qobuz.com en 2007. Qobuz est un site de téléchargement et de streaming positionné sur la qualité qui a pour ambition de « tenir les promesses de la musique numérique ». Son originalité repose sur l’expertise des métadonnées et de la documentation ainsi que sur la mise à disposition d’un large catalogue mondial numérique en « vraie qualité CD – FLAC 16 Bits / 44,1 kHz», mais aussi en haute définition (Qualité Studio Master, 24 Bits et jusqu’à 192 kHz) supérieure au CD. Que faire pour accompagner le développement de la musique en ligne ? La visibilité de l’offre, un enjeu central. Le marché de la musique en ligne est fortement dominé par les acteurs internationaux comme Apple ou Amazon et les plates-formes françaises doivent trouver leur place sur ce « terrain de jeu » dominé par quelques mastodontes. L’accès aux réseaux comme Facebook est impossible à ce jour pour les plates-formes françaises indépendantes et cela prive leur offre de la visibilité nécessaire à leur développement. Il en est de même du partenariat entre Deezer et Orange, sur lequel Yves Riesel possède une approche extrêmement critique qu’il a développée lors de cette audition, jugeant que ce partenariat avait entravé la concurrence. Il est urgent d’agir. Selon Yves Riesel, les pouvoirs publics « ont eu la trouille » d’affronter les enjeux liés à la lutte contre le piratage et au développement de l’offre légale. Diverses missions de réflexion ou de médiation se sont enchaînées, mobilisant fortement les acteurs, mais faute d’actions concrètes et adaptées, cela a été une perte de temps, la situation du secteur de la musique continuant de se dégrader. Désormais, « les répertoires les plus fragiles sont à l’agonie » et le « cimetière » des sites de musique en ligne se remplit, témoignant de la destruction des investissements pourtant importants qui ont été réalisés. Faire émerger une offre multiforme combinant streaming et téléchargement ? Le modèle du téléchargement développé par iTunes a fait ses preuves et permet de rémunérer le producteur ; en revanche, selon Yves Riesel, la rémunération via le streaming serait 20 fois moins importante, voire encore plus faible pour l’écoute d’un titre ou d’un album. Or, la France a majoritairement porté le modèle du streaming gratuit alors qu’il importerait de développer une offre diversifiée répondant à un « bouquet d’usages » (abonnements streaming segmentés, et téléchargement) et à un « bouquet de goûts ». La notion d’une offre unique à 9.99€ n’est pas viable selon Yves Riesel : « Monsieur 1.3 CD par an n’existe pas ; je ne l’ai jamais rencontré ». 9,99€ c’est à la fois beaucoup pour certains consommateurs et peu pour d’autres attachés à des répertoires spécialisés ou des passions particulières.
 
 <!-- p. 626 -->
-<!-- pied-page: 136 -->
 
 Le consentement à payer, quel que soit le montant dans le cadre d’offres diversifiées, est à cet égard le principe incontournable à promouvoir, et le piratage doit être sanctionné. Les auditionnés ont mis l’accent sur plusieurs points d’attention afin de créer les conditions d’une concurrence équilibrée sur le marché de la musique en ligne et de l’émergence d’alternatives aux grands acteurs internationaux, ceux-ci ne permettant pas de protéger la diversité des répertoires : la professionnalisation des distributeurs intermédiaires, la numérisation des fonds de catalogue au même titre que les catalogues de livres… Mais c’est surtout l’accès au financement qui est apparu comme un point crucial pour qu’une initiative comme la leur puisse perdurer et se développer. Les divers guichets sont mal adaptés ou n’ont pas la taille critique pour accompagner les plates-formes de musique en ligne à l’international, alors que l’ambition européenne ou internationale est nécessaire pour permettre de rentabiliser les investissements élevés nécessaires.
 
 <!-- p. 627 -->
-<!-- pied-page: 137 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -13892,7 +13354,6 @@ Quotas de diffusion. Les radios privées françaises sont soumises depuis 1994 �
 - Par souci de transparence, les quotas de chansons effectivement diffusées devraient être publiés trimestriellement. Le SIRTI et le Bureau de la radio considèrent qu’un critère de nationalité serait plus approprié qu’un critère linguistique pour le calcul des quotas. Le SIRTI considère aussi que les quotas francophones devraient être supérieurs pour les groupes de radios à vocation nationale bénéficiant de très nombreuses fréquences que pour les radios thématiques ou locales indépendantes. La radio numérique terrestre (RNT). Le SIRTI et le SNRL appellent de leurs vœux la numérisation de la plate-forme terrestre de diffusion, le « cœur de métier » de la radio, où gratuité, légèreté, mobilité et anonymat sont assurés pour l’auditeur. La plate-forme est vouée à décliner si elle n’est pas numérisée :
 
 <!-- p. 628 -->
-<!-- pied-page: 138 -->
 
 - D’autres offres se multiplient qui, avec l’apparence de la gratuité, attirent particulièrement les publics les plus jeunes.
 
@@ -13907,7 +13368,6 @@ Quotas de diffusion. Les radios privées françaises sont soumises depuis 1994 �
 - anonymat : le SNRL rappelle l’article 3 de la loi de 1986 sur la liberté de communication : « Le secret des choix faits par les personnes parmi les services de communications électroniques et parmi les programmes offerts par ceux-ci ne peut être levé sans leur accord ». Seule la diffusion hertzienne permet cet anonymat aujourd’hui. Dans cette perspective, le SNRL souhaiterait que la régulation des contenus audiovisuels professionnels soit étendue à l'ensemble des modes de communications électroniques, au-delà de la seule diffusion hertzienne terrestre. Cette extension devrait toutefois se faire dans le respect de la neutralité économique des réseaux. Le SIRTI souhaiterait enfin que la licence légale de la radiodiffusion soit adaptée à l'ère du numérique (RNT et IP) en l’étendant aux différentes formes de simulcasting numérique des programmes radiodiffusés. Elle devrait aussi inclure un certain nombre d’éléments associés aux phonogrammes, comme les images et vidéos promotionnelles, ainsi que les pochettes.
 
 <!-- p. 629 -->
-<!-- pied-page: 139 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -13920,7 +13380,6 @@ La Confédération Nationale des Radios Associatives et l'une des deux organisat
 Il faut rappeler que les radios associatives ont, dans la loi du 1er août 2000, un statut de mission de communication sociale de proximité, et qu'à ce titre elles peuvent même prétendre à un statut d'intérêt général local (en cours de négociation avec les pouvoirs publics). Cette mission est large et comprend tant la diffusion de la culture, de la musique, que l’information locale, et institutionnelle. A ce titre, nos positions rejoignent Creative Commons dont les conclusions sur l’obligation d’exonérer de paiement de droits et de faciliter la diffusion de la création pour les organismes financés par des fonds publics qui numérisent les productions, sont d’autant plus justifiées qu’un nombre croissant de nos radios ont signé le protocole d’accord dans le cadre d’une expérimentation en cours, en accord avec la SACEM. Elles rejoignent ainsi une notion d’utilisation au titre du domaine public, facilitant entre autres les études sur la communication menées notamment par les universités et les organismes de recherche. La radio numérique terrestre radio et ses produits dérivés, parmi d’autres supports de diffusion, seront-t-ils l’avenir incontournable des médias de communication ? Cette question soulève également le problème de la dissémination des contenus et des droits dans le prolongement de ce qui existe déjà. Préconisations : Vers une taxation des supports de diffusion, avec un renforcement de la neutralité de l’Internet prévue par le gouvernement. Ce sont souvent des bénévoles qui créent des émissions ayant un caractère de création intellectuelle, et il n'existe pratiquement pas de contrat de rémunération ou d'exploitation de leurs œuvres par les radios. De même la promotion de talents locaux en musique, sont des œuvres parfois diffusées par d'autres médias au travers des radios. Les radios payant des droits d’auteur et d’interprètes, sont fondées, pour la diffusion sur d‘autres supports et compte-tenu de leur statut particulier de revendiquer un plus en matière de financement. Depuis peu, la mise à disposition de la musique téléchargeable (SNEP-Yacast) est pour la plupart des radios associatives, en partie sujette à paiement.
 
 <!-- p. 630 -->
-<!-- pied-page: 140 -->
 
 Il serait opportun d'élaborer un revenu complémentaire pour les radios au travers d'une taxation minime de certains supports de diffusion. À quel titre en effet, doit-on considérer que les liaisons IP, le stockage sur cloud dont on ignore si les règles de confidentialité ou d’utilisation sont effectivement assurés, les contrats de téléphonie mobile, les préconisations de Google pour le Fair Use, qui font bénéficier leurs clients du travail des autres sans les rémunérer, ne justifierait-il pas d'une taxation, affectée par exemple au Fonds de Soutien à l'Expression Radiophonique (FSER) ?
 
@@ -13929,7 +13388,6 @@ Il serait opportun d'élaborer un revenu complémentaire pour les radios au trav
 Sachant que les œuvres d’origine étrangère sont une masse non maîtrisables, et que les créateurs et producteurs français peinent à développer leurs offres, il existerait peut-être une solution permettant une rémunération équitable des auteurs. A ce jour, il existe pour la photographie un moyen de reconnaissance de la propriété d’une œuvre, le « watermark ». On pourrait peut-être (au travers des sociétés de droits) ? Marquer les œuvres de création sans contrainte de protection comme le DRM. Comme on le voit ces jours derniers pour Gangnam Style du groupe coréen Psy, il devient facile de savoir le nombre de diffusions passant par les canaux de l’IP, tous outils de diffusion confondus. Un marquage de la création pour des redistributions de droits raisonnables, contournerait la question du copyright anglo-saxon, la licence globale ou toute tentative de réduire les auteurs à la portion congrue. Au-delà, il reste des techniques de piratage comme le peer-to-peer ou des sites diffusant gratuitement des œuvres piratées. Mais comme il faut bien passer par IP pour les transferts, le filtrage deviendrait possible pour les diffusions pirates sur un critère de reconnaissance des œuvres marquées. Il resterait à trouver une méthode de financement de de stockage et de répartition des droits, sur un modèle très amélioré et plus transparent que celui des pratiques dénoncées par l’Europe pour les sociétés de droits actuels. Cette technique, si elle prévoit des difficultés de gestion et de financement, limitée à la France dans un premier temps supprimerait cette clause gênante du principe de subsidiarité ou « d’exception culturelle », rejetée par la commission européenne malgré la réclamation de la SACD auprès du Sénat le 20 novembre 2012. L’INA le pratique déjà pour une partie de l’audiovisuel essentiellement public, sans aborder cette question de contrôle des droits. Cette réponse rejoint le dépôt légal du Livre, ou une partie des négociations actuelles du Livre pour la diffusion électronique au format e-book d’Amazon par exemple. Cette hypothèse ne poserait pas problème aux radios, déjà tenues par le CSA d’enregistrer et de stocker un mois de diffusion sur des ordinateurs dédiés, et en capacité de sortir des fichiers précis dites « piges » avec toutes les données horaires et de contenu de leurs émissions. Il suffirait d’une adaptation informatique des logiciels existants.
 
 <!-- p. 631 -->
-<!-- pied-page: 141 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -13938,14 +13396,12 @@ Mission Culture – Acte II Synthèses des auditions
 Audition du 17/01/2013 (vidéo) - Jean-Luc HEES, président directeur général - Joël RONEZ, directeur des nouveaux médias Radio France, une société de service public. Née en 1975, Radio France est une société de service public, qui gère les stations de radio publiques en France métropolitaine ainsi que plusieurs formations musicales. Le groupe Radio France est détenu à 100% par l'Etat français et tire la majeure partie de son financement de la redevance audiovisuelle. Radio France compte 6 chaînes (France Inter, France Info, France Culture, France Musique, FIP, Le Mouv’), et un réseau de 43 stations locales France Bleu. Elle emploie plus de 700 journalistes, 500 musiciens, 400 producteurs, 1.200 comédiens… France Culture est le premier employeur de comédiens de France (fictions, lectures de texte, etc), ce qui représente 9.000 services de comédiens par an et 7 heures de fiction par semaine mises à l’antenne. Chaque jour, les antennes de Radio France diffusent mille titres. France Musique diffuse 800 concerts par an, dont 200 en direct délivrés par les 4 formations musicales de Radio France (Orchestre National de France, Orchestre Philharmonique de Radio France, Chœur de Radio France, Maîtrise de Radio France). Au début des années 2000, Radio France engage sa mutation numérique, en proposant à ses auditeurs une partie des programmes de ses chaînes en téléchargement au format MP3. Les nouveaux médias doivent rester au service des contenus. Radio France est une maison de contenus qui produit « 100% de ce qu’elle diffuse », très axée sur les métiers de la radio. L’arrivée du monde numérique a créé un vrai bouleversement en termes d’investissements, de transformations de contenus, de création et concepts ; en rendant possible la réécoute, l’interactivité, l’enrichissement des formats sonores par des données associées (images, vidéos…). « Toutes ces possibilités liées au numérique offrent à Radio France des opportunités pour développer son savoir-faire, c’est une vraie mission de service public, de prescripteur ». Il s’agit d’élargir l’offre et d’améliorer constamment l’accessibilité, l’exportation et la diffusion des contenus, en y ajoutant de la vidéo par exemple ; « Ce n’est pas notre métier de base. On ne voulait pas ressembler à une mauvaise télévision ». Radio France réalise des coproductions avec le CNC, ARTELiveWeb, etc, permettant une audience cumulée de la radio sur les supports multimédias de 11,4% en 2012 contre 9% en 2011. Radio France est à la fois producteur et diffuseur. Sa stratégie numérique tient en 2 axes : d’une part, l’accompagnement et l’enrichissement des antennes avec des publics et des usages de consommation qui changent ; d’autre part, la production des contenus originaux, seule façon d’aller vers ces publics ou d’anticiper les modifications de comportements (offres nouvelles, formats nouveaux pour jeune public notamment). Par exemple, le Mouv’ offre des contenus vidéo, des productions crossmedias, une radio web… Pour le média radio, le passage au web pose la question de la création de contenus natifs de cet environnement, qui ne soient pas de simples habillages d’émissions sonores, mais qui conservent les valeurs de Radio France. Pour faire face à ces enjeux, Radio France a créé en 2011 une Direction des Nouveaux Médias, avec 7 M€ de budget en 2012, qui agit sur cinq domaines : le son, l’image, l’information, le mobile et la musique. Ses principaux enjeux sont la refonte des sites Internet des stations, le maintien d’une garantie de neutralité du net avec une radio écoutée anonymement et gratuitement, et la mise en place d’une plate-forme musicale. Cette dernière n’a pas vocation à être un service de musique à la demande concurrençant Deezer, mais plutôt une plate-forme financée, donc gratuite, qui permettra au public d’écouter des sélections et des propositions musicales issues des antennes et de la discothèque de Radio France et inscrites dans sa ligne éditoriale, et de les importer dans d’autres médias comme iTunes ou Spotify. Les conséquences et les enjeux de délinéarisation. Le passage à la distribution numérique se traduit par la délinéarisation et l’intermédiation avec l’utilisateur, et pose la question des droits. Sur ce point, la radio semble paradoxalement moins défensive que la télévision : Radio France propose des contenus qui n’ont pas d’équivalent, que le secteur privé ne peut ou ne souhaite pas faire ; le son redevient un champ d’opportunités renouvelé sur le web après les révolutions de l’écrit et de l’image ; c’est un contenu de flux contrairement à la télévision qui coûte cher et met du temps à être fabriqué, et Radio France gère généralement directement ses droits (une exception étant la redevance annuelle à l’INA) et peut les faire évoluer contrairement à la télévision qui en est « expropriée ». Ces spécificités placent Radio France en position de partenaire quasi-exclusif sur la coédition de contenus radio en podcast. Depuis 2002, Radio France est leader sur le marché des podcast en France et reste un acteur important sur le plan des contenus mobiles, avec 3 millions d’applications installées en septembre 2012. Aujourd’hui, un quart des personnes interrogées ont écouté la radio via Internet au cours du dernier mois. Le podcast, s’il a été difficile à mettre en place contractuellement, est une véritable opportunité de développement tant pour les chaînes s’adressant au jeune public comme le Mouv’ que pour les artistes, dont il accroît l’exposition en garantissant leur rémunération via deux sociétés de gestion collective, la SCPP et la SPPF. Concernant la question des quotas de chansons françaises qui ne s’appliquent pas aux médias non linéaires (et auxquels Radio France n’est pas soumis), Radio France reste cohérent avec les dispositions concernées de son cahier des missions et des charges, sur ses sites comme sur les antennes. De manière similaire, Radio France a certes vocation à améliorer sa performance sur les revenus publicitaires dans l’univers numérique, mais le traitement de la publicité sur ses sites doit rester en cohérence avec la tradition de service public de l’antenne et les dispositions de son cahier des charges. Les conséquences et enjeux de l’intermédiation avec l’utilisateur. Il s’agit des nouvelles manières d’écouter les programmes, avec de multiples intermédiaires techniques entre Radio France et son public : pour écouter FIP à Paris, on peut utiliser « gratuitement » un simple poste de radio branché sur le secteur, mais on peut aussi passer par un appareil numérique de 600 euros, qui nécessite un abonnement Internet et une fréquence 3G, avec un coût d’utilisation proportionnel à la durée de consommation. Ce phénomène pose le problème d’un modèle économique de service public fondé sur la redevance et le cahier des charges, mais fait aussi courir un risque de marginalisation : les intermédiaires agrégateurs de type LiveRadio peuvent proposer à l’internaute des bouquets choisis selon leurs propres critères, dans lesquels la visibilité et le contact direct de Radio France avec ses auditeurs risquent de se trouver bridés, d’autant que, la ressource 3G étant rare, la qualité du signal peut être fortement dégradée entre la source et l’auditeur. Ayant l’obligation, liée à son métier, de permettre l’accès aux offre sans modifier son modèle économique, Radio France se présente comme un « chaud partisan de la neutralité du net. (…) On souhaite ne pas être taxés, ne pas être bridés, et ne pas être discriminés pour utiliser Internet ». Ce point prend une importance renforcée pour tous les éditeurs de services et de contenus. C’est la notion de must carry : Radio France souhaite faire en sorte que l’offre proposée, financée par les contribuables, soit intégralement distribuée à tout le monde sans risquer d’être modifiée par l’arbitraire d’un opérateur, et souhaite donc « des règles du jeu, des gendarmes et une transparence » sur ces pratiques afin de défendre ses offres, les intérêts du public et ceux du contribuable. La question des droits. Prescripteur et producteur de musique, Radio France a assez vite entamé des discussions avec des ayants droit qui se déroulent dans de bonnes conditions. En 2012, le montant versé par Radio France aux bénéficiaires (SACEM, SACD, SCAM, SDRM ) au titre des droits d’auteur et des droits voisins s’est élevé à 26 M€ pour les droits d’auteurs, dont 25,8 M€ au titre de l’accord général radio et 200.000 € au titre du multimédia. De plus, sur les 8,5 M€ pour les droits voisins, 8,4 M€ sont versés à la Société pour la perception de la rémunération équitable (SPRE) qui intervient pour le compte des producteurs et des artistes interprètes. Enfin, 100.000 € sont directement versés à la SCPP et à la SPPF au titre du multimédia. Par ailleurs, l’an dernier, 30 M€ ont été versés aux collaborateurs de la maison rémunérés aux cachets et aux piges, soit les
 
 <!-- p. 633 -->
-<!-- pied-page: 143 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 artistes, les producteurs et les chroniqueurs. Radio France reste fermement attaché au principe de la rémunération des auteurs et des exploitations secondaires. Les auteurs, les producteurs et les sociétés qui gèrent les droits voisins ont bien compris le rôle de prescripteur de Radio France sur leurs œuvres qui sont sélectionnées, exposées et fortement éditorialisées. Cette proposition basée sur la compétence et l’offre, à même de « faire vivre un patrimoine musical actuel et passé », s’inscrit à l’opposé des plates-formes de musique en ligne de type Deezer. Malgré cela, seulement 60% des jeunes publics découvrent aujourd’hui de la musique à la radio, contre 98% il y a dix ans. Un point particulier concerne la captation vidéo des concerts : bien que le CNC soit très favorable pour aider Radio France à acquérir un savoir-faire contractuel, les maisons de disques concèdent facilement à Radio France des droits audio mais pas les droits vidéo, qu’ils considèrent comme une création d’offre concurrente. L’obtention de ces droits vidéo aiderait pourtant Radio France à faire la promotion de ses offres. La Radio Numérique Terrestre (RNT). En conclusion, Radio France regrette de ne pas pouvoir proposer ses programmes en RNT, support qui permettrait une vraie synergie avec les activités web tout en garantissant la diffusion optimale à l’ensemble du territoire d’une offre diversifiée. La France est sur ce point en retard par rapport à d’autres pays européens comme le Royaume-Uni, l’Allemagne, le Danemark ou la Norvège, qui pour certains prévoient l’extinction de leur radio analogique dans les 5 ans à venir. Le risque d’impact concurrentiel est fort (par exemple si les voitures de marques françaises ne sont pas équipées) alors que l’effort d’équipement du public reste modéré en comparaison des pas franchis au moment du passage à la TNT.
 
 <!-- p. 634 -->
-<!-- pied-page: 144 -->
 
 ###### RENAISSANCE NUMERIQUE : PRINCIPAL THINK TANK INDEPENDANT DU NUMERIQUE EN FRANCE
 
@@ -13958,42 +13414,36 @@ Audition du 03/12/2012 (audio) - Guillaume BUFFET, co-président
 Renaissance Numérique est le principal think tank indépendant du numérique en France. Créé en 2005, il se compose de 70 experts, dont une vingtaine issus du monde universitaire (enseignants, chercheurs) et une cinquantaine du monde professionnel (dirigeants d’entreprise). Situé au cœur de l’écosystème numérique, il étudie les transformations économiques et sociétales du numérique. Le think tank défend une vision citoyenne du numérique : accessible à tous le plus rapidement possible. Hadopi, un débat qui s’est développé sur une vision réductrice et figée des acteurs. Renaissance Numérique n’a pas pris position sur ce sujet et essaie de faire émerger une vision plus objectivée des mutations actuelles. Il faut cesser d’opposer les industriels de la musique, les internautes, les artistes et les géants de l’Internet de manière simpliste ! La situation est bloquée en raison de représentations figées. Le marché de la musique est opaque : le débat gagnerait beaucoup si l’on parvenait à mieux comprendre les mutations de la chaîne de valeur avec le numérique : le producteur est-il réellement impacté ? Qu’en est-il de l’artiste-interprète ? Renaissance Numérique va prochainement publier une étude sur ce sujet : il n’a pas été facile de réunir des données ; pourtant la première chose dont nous avons besoin pour comprendre les mutations à l’œuvre et leur impact sur la chaîne de valeur, c’est bien d’avoir des données objectives sur le marché, le volume et la diversité de la création. Ce qu’observe déjà Renaissance Numérique, c’est que plusieurs indicateurs progressent et démontrent une belle vitalité du secteur culturel : spectacle vivant, droits, titres accessibles en ligne, droits perçus, etc. Le numérique est un apport positif pour le public : accès enrichi, facilité, diversité. Présenter le numérique comme une régression pour la musique est donc une vision tronquée et fausse. Il convient d’analyser son impact pour chaque composante : outre le public, les artistes (auteurs, compositeurs, interprètes), les labels, les distributeurs, les organismes de gestion collective. La culture à l’ère numérique : une notion à appréhender de manière plus ouverte ? La réflexion de la Mission Lescure ne saurait s’abstraire d’une réflexion sur ce qu’est la culture et son avenir dans une société de la connaissance. Les écosystèmes créatifs ont changé et on voit émerger de nouvelles productions, plus ouvertes, plus interactives. Rien de tout cela n’est stabilisé et les acteurs historiques veulent conserver leur mode de production et de monétisation traditionnel, conçus sur un mode fermé et contrôlé. Cela n’est plus adapté au système ouvert actuel. Il faut également interroger la notion de copie, qui participe à l’apprentissage et à la création, même si cela ne représente qu’une petite partie de la pratique des « consommateurs de culture ». A ce titre, la rémunération pour copie privée apparait comme inique et incompréhensible pour le consommateur. Internet représente un grand progrès car il a facilité l’accès aux œuvres : cette réalité doit être accompagnée et non pas combattue. Le besoin d'une vision prospective des évolutions. La réflexion de la Mission doit appréhender des sujets tels que la conservation des biens culturels, le data farming ou encore le cloud computing. Ces sujets ne sont pas suffisamment évoqués dans les débats actuels.
 
 <!-- p. 635 -->
-<!-- pied-page: 145 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 Gestion collective : pourquoi ne pas mettre en place un boîtier qui permettrait de reconnaître précisément la musique diffusée sur les lieux publics ? Cela permettrait d’améliorer la gestion des droits au titre de la rémunération équitable et de réduire les frais de gestion de la SACEM qui utilise actuellement des enquêteurs pour effectuer des sondages sur les lieux publics. Cela permettrait en outre d’avoir une vision exacte et en temps réel de la diffusion et de l’écoute, tant pour les besoins des sociétés de perception de droits que pour les artistes eux-mêmes qui pourraient ainsi comprendre et analyser leur audience. Enfin, la rémunération serait affinée et les données ainsi collectées permettraient une meilleure appréhension de la réalité sur la base de chiffres fiables. La presse : un secteur qui doit innover et proposer une offre éditoriale adaptée aux nouveaux usages numériques. Google est parvenu à capter une portion importante du marché publicitaire sur un marché globalement atone. Cela a engendré une frustration de la part de la presse, qui n’est pas parvenue à valoriser la publicité sur ses sites en ligne. Il faut réinventer le journal du futur : il s’agit d’un véritable enjeu démocratique, sur lequel les pouvoirs publics ont un rôle à jouer en aidant le secteur à se moderniser.
 
 <!-- p. 636 -->
-<!-- pied-page: 146 -->
 
 ###### SACD : SOCIETE DES AUTEURS ET COMPOSITEURS DRAMATIQUES
 
 Audition du 08/10/2012 (vidéo) - Jacques FANSTEN, président - Pascal ROGARD, directeur général - Guillaume PRIEUR, directeur des relations institutionnelles et Européennes Hadopi. La SACD a pris position en faveur de la Hadopi, non pas tant pour défendre la légitime rémunération des auteurs que la possibilité même de produire encore des œuvres. Le piratage met en danger des professions et des emplois. Si l’accès aux œuvres est gratuit d’où viendra l’argent pour en créer encore ? La Hadopi remplit bien sa mission pédagogique. En revanche, l’offre légale, dont l’extension va de pair avec la lutte contre le piratage, reste très insuffisante. Les sites sont souvent difficiles d’accès. De très nombreux films restent introuvables en VoD ou même en DVD. La chronologie des médias. Elle est justifiée si elle permet vraiment la mise en avant et la circulation de tous les films. Elle l’est beaucoup moins si les salles ne remplissent pas leurs obligations envers la création et « sur-programment » les films déjà promis au succès au détriment des œuvres plus difficiles qui auraient besoin d’être soutenues. La chronologie doit protéger ceux qui ont contribué au financement et qui ont pris des engagements vis-à-vis des films. Par ailleurs, il existe encore des territoires dépourvus de salles. On peut envisager dans ce cas, pour des publics identifiés par géolocalisation, une diffusion des films plus rapide sur Internet. La chronologie pourrait être plus souple, plus réactive, prévoir des dérogations. Aujourd’hui, un film qui pourtant n’a pas de diffusion sur une chaîne en clair, ne peut pas passer en SVoD avant 4 ans. C’est la double peine. Il faut défendre le système des exclusivités, accordées dans un bref délai après la sortie en salle, car ce sont elles qui financent les films. La rémunération des auteurs. La revente des catalogues de films ne rapporte rien aux auteurs. Il conviendrait d’imposer un certain nombre de devoirs aux acheteurs : assurer que les dettes sont apurées, que les comptes aux ayants droit sont réglés et prendre des engagements en matière d’exploitation des films. Les auteurs ont droit à une rémunération proportionnelle à la recette d’exploitation. Normalement, ces comptes d’exploitation doivent être rendus tous les ans. Dans les grandes sociétés les comptes sont faits, dans les petites, non. La SACD plaide pour que la gestion collective s’impose comme droit à rémunération sur l’Internet, en particulier sur le VoD à l’acte, où la SACD détient un accord avec les grands groupes. Comme ils payent, passer par la gestion collective leur simplifie le travail. Les autres, qui ne payent pas, n’y voient évidemment aucun intérêt. Bruxelles et l’exception culturelle. Pour l’UE, la culture est une marchandise comme une autre qui doit être soumise aux principes d’égalité et de libre concurrence. Dans ce contexte, nous sommes face aux géants de l’Internet qui utilisent les facultés offertes par le marché unique pour s’installer là où ils paieront le moins d’impôts, le moins de TVA, là où ils ont le moins de charges, là où ils sont soumis à moins de régulation. Les grands pays européens doivent s’unir pour que Bruxelles crée une égalité de concurrence et fasse en sorte que le système de régulation que la France a mis en place, et qui consiste à financer la création par les diffuseurs, fonctionne aussi pour l’Internet. L’exploitation permanente et suivie des œuvres. C’est une règle qui s’est imposée depuis longtemps dans l’édition. Le numérique permet enfin de l’appliquer dans le domaine du cinéma et de l’audiovisuel, sous réserve évidemment des contrats qui ont permis le financement de l’œuvre. Un film, comme un livre, peut être disponible de façon permanente soit en vidéo à la demande, soit sous forme de DVD, de Blu-ray ou d’autres supports. Rien ne s’y oppose. Ces œuvres ont bénéficié de l’argent public par le biais du compte de soutien. Il
 
 <!-- p. 637 -->
-<!-- pied-page: 147 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 est donc normal que le public puisse y avoir accès de façon permanente. L’intégrité des œuvres. S’il faut évidemment protéger la rémunération des ayants droit, et notamment les auteurs -c’est le rôle de la SACD- il faut aussi protéger l’intégrité des œuvres à l’ère d’un numérique qui permet facilement de les altérer, de les tronquer, de les déformer. Les hébergeurs sont aussi des éditeurs. Or la législation actuelle ne les considère que comme des hébergeurs. L’arrivée des télévisons connectées va faire apparaître un système audiovisuel à deux vitesses ; le système ultra réglementé de l’audiovisuel classique et le système dérégulé de l’audiovisuel qui passe par Internet. Cette différence de traitement sera fatale au premier. Valoriser le patrimoine. Protéger les œuvres audiovisuelles tombées dans le domaine public a un coût qui ne doit pas être supporté par l’Etat, alors même que les opérateurs privés profiteront de ce travail de protection et de conservation. Il faudrait donc instaurer une redevance sur le domaine public audiovisuel pour financer la conservation, la numérisation et la mise à disposition de ces œuvres.
 
 <!-- p. 638 -->
-<!-- pied-page: 148 -->
 
 ###### SACEM : SOCIETE DES AUTEURS, COMPOSITEURS ET EDITEURS DE MUSIQUE
 
 Audition du 19/11/2012 (vidéo) - Laurent PETITGIRARD, président du conseil d’administration - Jean-Noël TRONC, directeur général - Claire GIRAUDIN, chef de cabinet La SACEM compte environ 145 000 sociétaires (dont 15 000 étrangers) ; ce nombre augmente régulièrement (4 500 nouveaux membres en 2011). Les perceptions n’augmentent pas au même rythme, si bien que le montant moyen des droits répartis par sociétaire a diminué de 26% depuis 2003. La SACEM a fait le choix, dans sa politique de répartition, de privilégier la précision : plus de 80% des droits sont répartis « au réel », en fonction des diffusions ou reproductions effectivement constatées. L’auteur-compositeur, à la source de toute création. On a tendance à oublier, lorsqu’on parle de « filière musicale », que l’auteur-compositeur est à l’origine de toute création. Or, l’auteur est le maillon le plus fragile de la chaîne et, trop souvent, la « variable d’ajustement ». A la différence de l’artiste interprète, il ne bénéficie d’aucune protection contre le chômage. Industries informatiques et industries culturelles : « une régulation asymétrique ». Les industries de l’informatique et des télécommunications ont bénéficié d’un transfert de valeur, facilité par l’asymétrie de régulation dont ils bénéficient en matière de fiscalité et de responsabilité juridique. Or, elles appartiennent au passé industriel de l’Europe et contribuent très peu à la création d’emplois sur notre territoire. A l’inverse, les industries culturelles, qui représentent plus d’un million d’emplois en France, restent l’un des rares secteurs dans lesquels notre pays peut encore prétendre « jouer dans la cour des grands » : elles doivent donc être soutenues. La communication de l’Union européenne sur la contribution des industries créatives à l’emploi et le rapport Gallois sur la compétitivité témoignent d’une prise de conscience de cet enjeu. Les industries culturelles se sont converties au numérique bien plus rapidement que la plupart des autres secteurs productifs : la quasi-totalité des salles de cinéma est numérisée, la télévision emprunte massivement les canaux numériques, les revenus de l’industrie du disque proviennent pour plus d’un tiers du numérique. Le « numérique », au sens large, représente environ 15% des perceptions de la SACEM, si l’on inclut, à côté des droits liés aux usages en ligne (moins de 1% des perceptions), la rémunération pour copie privée et les droits audiovisuels sur les offres ADSL triple play. Faciliter l’accès pour tous à la musique. Cet objectif suppose d’abord d’améliorer l’éducation artistique à l’école. A cette fin, la SACEM propose de permettre aux sociétés de gestion collective de consacrer une partie de leur action culturelle et artistique à des aides à l’éducation artistique, ce qui implique de modifier l’article L.321-9 du Code de la propriété intellectuelle. Il faut également améliorer l’exposition de la musique dans les médias. En particulier, la télévision reste un média très prescripteur, notamment pour les jeunes ; or la place de la musique à la télévision s’est effondrée. On ne peut se contenter d’agir sur le cahier des charges de France Télévisions. Aussi, la SACEM propose de modifier la définition des œuvres sur laquelle s’appuient les obligation de production et de diffusion des chaînes, et de fixer des quotas de diffusion en nombre d’heures, applicables aux chaînes publiques mais aussi privées.
 
 <!-- p. 639 -->
-<!-- pied-page: 149 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 « Mettre en œuvre une régulation moderne » : la lutte contre le piratage. Il faut d’abord favoriser le développement de l’offre légale en renforçant la lutte contre son principal concurrent, à savoir le piratage, qui tue le consentement à payer. L’offre légale de musique en ligne est aujourd’hui riche et diversifiée : coexistent des modèles gratuits et payants, des systèmes de paiement à l’acte et d’abonnement, des petits acteurs locaux indépendants et des géants américains du net. La France est le deuxième marché au monde concernant le streaming de musique. Il faut conserver une autorité de régulation des rapports entre créateurs et utilisateurs, quitte à modifier son nom, ses missions, ses procédures ou ses prérogatives (par exemple, la coupure de l’abonnement Internet pourrait être abandonnée). La distinction entre échanges marchands et non marchands est dénuée de pertinence ; il est illusoire d’espérer préserver un marché de l’offre légale si l’on légalise les échanges illicites à but non lucratif. Parallèlement, il faut s’attaquer à l’irresponsabilité civile et pénale dont bénéficient les hébergeurs. Défendre la rémunération pour copie privée. Toujours au titre de la régulation moderne, la rémunération pour copie privée doit être préservée face aux attaques dont elle est l’objet. L’actualité récente (modification de la TST-distributeurs, revendication d’un droit voisin pour les éditeurs de presse) montre que tous les systèmes visant à compenser le transfert de valeur des industries culturelles vers les industries de l’informatique et des télécoms sont fragiles. La copie privée, qui existe depuis près de 30 ans et qui est acceptée par les consommateurs, permet une forme de compensation. Elle ne représente que 2% du chiffre d’affaires des importateurs et ne pèse pas sur le prix des terminaux : l’iPhone 5 est moins cher en France qu’en Angleterre, où il n’existe pas de rémunération pour copie privée. La SACEM est opposée à la transformation de la rémunération pour copie privée en une taxe sur les terminaux connectés, qui serait affectée au budget général de l’Etat plutôt qu’aux ayants droit. L’exemple espagnol montre que l’étatisation de cette ressource se traduirait par un grave préjudice pour les ayants droit, sans bénéfice pour les consommateurs. En revanche, il faut réfléchir à la composition de la commission dont une partie des membres adopte une posture d’obstruction systématique. En outre, le contentieux communautaire intenté par Amazon contre la loi autrichienne pourrait conduire à remettre en cause l’obligation, faite aux sociétés de gestion collective, de consacrer à l’action culturelle et artistique 25% des sommes issues de la rémunération pour copie privée. Cela se traduirait par la disparition des aides aux festivals, à la création, à la formation, etc... qui représentent aujourd’hui un budget total de 50 M€. Il faudrait alors remplacer le système obligatoire par un dispositif volontaire, par essence plus fragile. Pour une TVA à taux réduit sur la culture en ligne. La SACEM propose un troisième axe de régulation consistant à appliquer un taux réduit de TVA à tous les biens et services culturels en ligne (livre, presse, musique, vidéo…). Le coût d’une telle mesure serait relativement modéré (14 M€ pour ce qui concerne les services de musique en ligne) et elle s’inscrirait dans la stratégie de l’Union européenne en faveur du développement de l’économie numérique. La gestion collective, un outil adapté aux usages numériques. La massification et la fragmentation des usages, inhérentes au numérique, rendent plus que jamais pertinente la gestion collective des droits de propriété intellectuelle. La gestion collective protège les auteurs, notamment les plus petits d’entre eux. La politique de libéralisation engagée par la Commission européenne depuis 2005 s’est traduite par une remise en cause des accords de représentation réciproque et par une concurrence généralisée entre les sociétés de gestion collective européenne ; aujourd’hui, certains éditeurs reprennent leurs répertoires en gestion individuelle ou menacent de le faire. L’enjeu est de reconstruire un marché numérique européen et de faciliter la délivrance de licences multi-territoriales. A cette fin, la SACEM vient d’annoncer, avec d’autres sociétés de gestion collective (Espagne, Italie…) et plusieurs majors de l’édition (Universal, Sony), la constitution d’un portail européen baptisé ARMONIA. La fiabilisation et l’ouverture des bases de métadonnées des sociétés de gestion collective est souhaitable, à condition qu’elle ne donne pas aux grands opérateurs économiques la possibilité de contourner la gestion collective. A l’échelle internationale, la SACEM joue un rôle moteur dans le projet GRD (Global Repertoire Database), dont l’Etat gagnerait à soutenir (y compris financièrement) l’implantation sur le territoire français. A l’échelle nationale, les sociétés de gestion collective (SACEM, SCPP, SPPF, ADAMI, SPEDIDAM…) pourraient collaborer pour constituer une base unique des droits d’auteur et droits voisins. « Le bilan de l’accord SACEM / Creative Commons sera disponible en janvier 2013 ». La faculté de déposer des œuvres sous licence Creative Commons, surtout adaptée aux pratiques amateurs, ne semble pas rencontrer un grand succès. Cela tient peut être en partie au caractère irréversible d’un tel choix.
 
 <!-- p. 641 -->
-<!-- pied-page: 151 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -14002,12 +13452,10 @@ Mission Culture – Acte II Synthèses des auditions
 Audition du 21/11/2012 (audio) - Pierre CIOT, président - Olivier BRILLANCEAU, directeur général - Agnès DEFAUX, responsable juridique La SAIF est une société civile dont la mission est de percevoir et de répartir les droits des auteurs des arts visuels (architectes, designers, dessinateurs et scénaristes de bande dessinée, graphistes, illustrateurs, plasticiens, peintres, photographes, sculpteurs). La SAIF représente près de 5 200 sociétaires, dont 3 300 photographes et 1200 dessinateurs, illustrateurs et auteurs de bande dessinée. Le référencement et l'indexation des images fixes par les moteurs de recherches : en réalité, une banque d'images gratuites qui contribue à la perte de valeur des images fixes sur Internet. Google images permet facilement non seulement de rechercher et de visualiser mais aussi de copier des images fixes, qui sont de plus présentées hors de leur contexte d’origine. Il est même possible d’effectuer une recherche d’images haute définition et de les copier. Cette mise à disposition d’images est gratuite, puisque le modèle économique de Google est bâti sur la mise à disposition de contenus gratuite rémunérée par des recettes publicitaires. Google est en réalité un service de fourniture d’images numérique devenue une banque d’images mondiale, qui effectue une concurrence déloyale en mettant gratuitement à disposition les photos. Il sape le modèle économique des sites Internet qu’il indexe, notamment les sites de presse, et donc la rémunération des créateurs ; il a également tué dans l’œuf les marchés émergents des images au format vignette (pour les smartphones, tablettes ou baladeurs) et a également contribué à la crise que connaissent les agences photographiques françaises. Il convient d’assujettir les moteurs de recherche d’images à une rémunération à destination des auteurs assise sur leurs chiffres d’affaires et perçue selon un modèle de gestion collective obligatoire. Un attachement fort à la rémunération pour copie privée (RCP). Ce dispositif permet de rémunérer les auteurs et de financer la création. Il doit être préservé et renforcé. A ce sujet, il faudrait assujettir les disques durs internes dans l’assiette de la RCP. Il faut également réfléchir à de nouvelles formes de contribution : « licence globale » ou « contribution créative » qui serait assise sur le chiffre d’affaire des abonnements à Internet.
 
 <!-- p. 642 -->
-<!-- pied-page: 152 -->
 
 Mettre en place un régime de gestion collective obligatoire pour les œuvres orphelines : une priorité. La proposition de loi n°441, examinée par le Sénat, n’a que partiellement été mise en œuvre. Si la notion d’œuvre orpheline a bien été définie, le reste est actuellement bloqué dans la navette parlementaire : il faut faire avancer ce chantier s’agissant des images fixes particulièrement concernées par la problématique des œuvres orphelines et souvent publiées sans crédit ou autorisation des auteurs sous la mention « Droits Réservés ». La notion « libre de droit », une remise en cause du droit d’auteur qui contribue à l'effondrement du marché. Cette notion est devenue couramment utilisée par les micro-stocks ou certaines grandes agences pour des usages professionnels illimités en contrepartie d’une rémunération forfaitaire dérisoire ; ainsi, elle contribue à l’effondrement du marché alors même qu’elle est illicite. On ne peut que déplorer que le micro-stock Fotolia qui utilise cette notion ait reçu le label PUR de la Hadopi. Il convient dénoncer l’illicéité de cette notion et de réaliser une étude économique pour analyser l’impact de cette pratique sur les professions des arts visuels. D’autres points ont été soulevés par la SAIF lors de cette audition : le besoin de réformer le régime de responsabilité des hébergeurs, l’intérêt de développer la gestion collective obligatoire, ainsi que les problèmes posés par le volet « usage commercial » des Creative Commons.
 
 <!-- p. 643 -->
-<!-- pied-page: 153 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -14022,40 +13470,34 @@ bibliothécaire
 SavoirsCom1 est un collectif français se donnant pour objectif de promouvoir l'approche des biens communs dans les politiques publiques de l'accès à l'information, « biens communs » regroupant à la fois un ensemble de ressources à partager et les formes de gouvernance qui leurs sont associées. Le partage non marchand est aujourd’hui massif. Aucune loi ne pourra le faire disparaître. Pour illustrer certains paradoxes de la législation actuelle, les co-fondateurs du collectif SavoirsCom1 ont évoqué la première copy-party qu’ils ont organisée à la bibliothèque de La Roche-sur-Yon. Elle a réuni quelque 80 personnes. Il ne s’agissait pas d’une opération collective de piratage, mais bien de mettre en valeur le respect du droit des usagers à copier pour eux-mêmes des documents, quel qu’en soit le type. Un cadre légal existe pour la copie privée, et pourtant celle-ci est peu reconnue par les institutions et par les bibliothèques notamment, alors même que les usagers y copient à foison les ouvrages et les CD. Avec la copy-party de la Roche-sur-Yon, il s’agissait particulièrement de souligner que la loi condamne ce qu’il est pourtant si aisé de faire aujourd’hui : partager. Il apparaît aussi essentiel de prendre en compte, bien plus qu’on ne le fait actuellement, la richesse et la diversité des pratiques amateurs sur le web. Elles pèsent aujourd’hui un poids considérable, comme le montre le succès des licences Creative Commons : en 2010, plus de 400 millions d’œuvres ont été créées sous Creative Commons, dont 67% avec la clause non commerciale. Une étude de la RIAA, l’Association des syndicats de producteurs américains, montre que 46% des échanges de musique aux Etats-Unis se font par le biais du partage de disques durs, ou des gravures de CD ou des échanges de clef USB. Par ailleurs, l’usage d’outils comme la Pirate Box, qui permet l’échange de fichiers sans passer par Internet, est de plus en plus répandue. Au Canada, des particuliers ont inventé les Little Free Libraries. Ils plantent devant chez eux de petites boîtes en forme de maison qu’ils remplissent de livres. N’importe qui peut venir en prendre et les emporter chez soi. Cette forme de « peer-to-peer physique » est légale. On peut se demander pourquoi, le même échange, le même partage des œuvres, mais cette fois sur le net, ne l’est pas. Quoi qu’il en soit, ce type de partage est devenu si massif qu’on ne peut l’empêcher, au moins dans une démocratie. Il peut seulement être rejeté dans une illégalité qui ressemble beaucoup à celle de la prohibition dans les années trente. Or, il est possible de trouver des formes de financement qui rendent parfaitement légitime ce type de partage.
 
 <!-- p. 644 -->
-<!-- pied-page: 154 -->
 
 L’économie de l’attention, c’est-à-dire celle qui se fonde sur la captation de l’attention de l’internaute plutôt que sur la vente de contenus, nous impose de repenser les modèles de création de valeur et d’accompagner les pratiques amateurs. Pour Facebook, par exemple, ou YouTube, la source de revenu ne se trouve pas dans la vente de contenus mais bien dans la valorisation de leur capacité à attirer l’attention des internautes, valorisation qui se traduit par la vente d’espaces publicitaires sur leur site. Selon McLuhan « Le médium c’est le message », mais il ajoute aussitôt : « si le medium c’est le message, le contenu c’est les gens ». Donc, le modèle économique « c’est les gens », ce sont les données personnelles, et finalement la publicité qui est liée au ciblage des internautes. Dans le cadre de l’exception culturelle, s’il y a des financements à trouver, s’il y a une valeur économique à capter, elle est là, bien plus que dans le développement d’une offre légale, quand bien même celle-ci n’est pas à exclure. Il convient aussi de rester très attentif aux pratiques de ces géants du net qui tirent profit des échanges amateurs. Alors que les photographes professionnels sont en très grande difficulté, Facebook, qui a parfaitement compris la valeur des contenus amateurs, rachète Instagram pour un milliard de dollars. On envisage actuellement de transposer la Lex Google allemande, et de trouver un moyen pour que les agrégateurs de contenus, et en premier chef Google, par son service Google News, puisse payer d’une manière ou d’une autre, pour les liens et les reprises d’extraits qu’il fait à partir des articles de presse. Créer un droit voisin pour monétiser ce type de contenu va provoquer des dommages collatéraux extrêmement importants sur la liberté de faire des liens hypertextes, sur la liberté de référencer, sur le droit de citation etc. Si nous voulons mettre à contribution Google, il faut le faire là où il utilise l’économie de l’attention, c’est-à-dire en taxant la publicité en ligne. Les co-fondateurs du collectif SavoirsCom1 proposent de légaliser les échanges non marchands dans tous les domaines et d’instaurer une « contribution créative » destinée à participer au financement de la création. Ainsi, pour les contenus numériques, il pourrait y avoir aussi, comme pour un livre papier, une forme d’épuisement des droits qui autorise le partage en le limitant au partage non marchand. La contribution créative se distingue de la licence globale notamment en ce que la première s’appliquerait à toute forme de contenu publié en ligne, professionnel comme amateur. Elle cible toutes les formes d’échanges en ligne entre individus, le téléchargement, mais aussi le fait de reproduire un contenu ou de le diffuser sur un site ; elle s’applique à tous les types d’œuvres : musique, vidéo, livre, presse, photographie, radio… Elle n’est pas non plus limitée au catalogue ancien : elle est applicable dès qu’un acteur choisit de publier délibérément un contenu en ligne. Le numérique permet une dissémination de copies qui étaient limitées par la matérialité même des objets dans le monde physique. C’est pourquoi la légalisation des échanges non marchands est assortie d’une contribution créative, système de financement payé par les internautes comme un surcoût à leur connexion Internet. L’ensemble des sommes est ensuite réparti entre les différents titulaires de droits sur les contenus publiés. Ce n’est pas une compensation comme on peut le trouver dans la copie privée ou dans les autres systèmes d’exception aux droits d’auteurs. Il s’agit d’une récompense pour avoir accepté (que l’on soit professionnel ou amateur) de contribuer aux biens communs culturels qui sont en ligne sur Internet (ce qui exclut Facebook ou YouTube, qui ne mettent pas en commun mais au contraire centralisent les fichiers.) Les titulaires de droits eux-mêmes ne sont pas si loin d’envisager ce type de solutions. Par exemple, YouTube a passé un accord avec la SACEM et la SACD pour la diffusion des contenus et la monétisation de ces contenus par le biais d’un reversement des recettes publicitaires : c’est une forme de licence globale privée. Par ailleurs, le concept même d’offre légale tend nécessairement vers une offre d’abonnement illimité, qui n’est qu’une forme de licence globale privée. N’avons-nous pas intérêt à ce que des financements mutualisés publics soient mis en place pour contrebalancer les effets négatifs que peuvent avoir ces licences globales privées ?
 
 <!-- p. 645 -->
-<!-- pied-page: 155 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 La mise en place de la contribution créative n’exclut pas l’établissement d’une fiscalité du numérique. Celle-ci ne doit pas se transformer en « gabelle numérique », comme la taxe sur les écrans imposée aux utilisateurs sans contrepartie en termes de nouveaux droits ou de nouvelles facultés. La contribution créative pourrait s’élever à 5 euros par mois, liés à l’abonnement Internet, ce qui représente 4% de la consommation culturelle des ménages. Enfin, il faut soutenir non seulement les modèles alternatifs de financement de la création mais aussi les usages collectifs des amateurs sur tout le territoire, notamment dans les « tiers-lieux ». On entend par usage collectif les représentations ou les reproductions d’œuvres protégées, dans des lieux qui sont accessibles au public et qui n’ont pas de vocation marchande directe ; par exemple, les usages pédagogiques et de recherche ou des usages en bibliothèques. A cet égard, le cadre légal est insuffisant (exceptions au droit d’auteur trop étroites). Il faut libérer ces usages collectifs et promouvoir l’utilisation des licences libres.
 
 <!-- p. 646 -->
-<!-- pied-page: 156 -->
 
 ###### SCAM : SOCIETE CIVILE DES AUTEURS MULTIMEDIA
 
 Audition du 08/10/2012 (audio) - Jean-Xavier LESTRADE, président - Hervé RONY, délégué général - Nicolas MAZARS, responsable juridique de l'audiovisuel et de l'action professionnelle La SCAM vient de fêter ses 30 ans. Elle compte 32 000 membres, majoritairement dans l’audiovisuel, mais aussi dans le domaine de l’écrit, du numérique ou de la photo. La chronologie des médias : une adaptation nécessaire pour le documentaire. La chronologie des médias doit être adaptée pour tenir compte de la spécificité du documentaire. 80 à 90 documentaires sortent en salle tous les ans, dans des conditions économiques précaires : la majorité sont produits avec des budgets bien inférieurs à 1 millions d’euros ; ils sortent en moyenne dans une quinzaine de salles et réalisent 15 à 20 000 entrées. Leur appliquer la même chronologie qu’aux longs métrages de fiction distribués dans 400 salles est d’autant plus absurde qu’un tiers des documentaires ne compte aucun diffuseur dans leur financement, si l’on excepte Arte. Lorsqu’il n’y a pas de chaîne payante impliquée dans le préfinancement, il faudrait permettre à une chaîne gratuite comme Arte de diffuser le film dans le même créneau que l’aurait fait la chaîne cryptée, soit 10 ou 12 mois, avec un glissement comparable de la chronologie pour tous les autres acteurs de la chaîne de diffusion : VoD, VoD par abonnement… Cela encouragerait les diffuseurs à investir dans les documentaires en salle. On pourrait même envisager de rendre accessibles ces documentaires de façon simultanée à leur sortie en salle sur des plates-formes de vidéo à la demande. Selon le même principe que celui de la géolocalisation, cela permettrait à ces documentaires d’être vus dans des régions où ils ne seront jamais projetés en salle. La durée de l’exclusivité exigée par les chaînes, quand elles financent à plus de 50% un documentaire, est de l’ordre de 3 ou 4 ans et jugée excessive. Une durée de deux ans maximum serait plus adaptée. Mieux cibler les aides du CNC au documentaire. La SCAM souhaite que les aides du compte de soutien aillent au documentaire de création et non pas à n’importe quel « reportage » ou « magazine » qualifié abusivement de « documentaire » du simple fait qu’il est court et tourné avec peu de moyens… La SCAM a fait au CNC des propositions pour mieux cerner la notion de « documentaire de création » et « d’œuvre patrimoniale ». Cela est d’autant plus important qu’actuellement le CNC et le CSA n’en ont pas la même conception. Et que certaines chaînes de télévision peuvent satisfaire à leurs obligations de diffusion en la matière sans que cela ne conduise à une exposition du documentaire de création. Aider les plates-formes de vidéo à la demande. Netflix est aux portes de l’Europe. Le CNC pourrait aider les plates-formes vidéo à la demande pour les inciter à rendre leurs offres plus attractives, sur le plan économique comme de l’interface. De manière générale, le documentaire est insuffisamment exposé sur les sites de vidéo à la demande. L’aide du CNC est indispensable et il faut sanctuariser ses ressources. Augmenter la contribution à l’audiovisuel public pour le soutenir. Les chiffres 2010 sont éloquents : l’ensemble des obligations de production des chaînes représentait 774 millions d’euros. La production audiovisuelle de France Télévisions a représenté à elle seule 342 millions d’euros. Dans ce domaine, il n’y a pas d’opérateur susceptible de se substituer au service public. Pour renforcer ce dernier, la SCAM suggère d’augmenter la redevance de 17 euros sur 5 ans. Si l’on considère l’offre du service public, une redevance à 140 euros par an demeure très avantageuse par rapport aux divers abonnements privés. Enfin la SCAM est hostile au rétablissement de la publicité après 20 heures.
 
 <!-- p. 647 -->
-<!-- pied-page: 157 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 Hadopi : la réponse graduée a une vertu pédagogique indiscutable. Il faut que l’internaute comprenne qu’une œuvre a un prix. Elle ne devient pas gratuite du simple fait qu’elle est accessible numériquement. La gratuité remet en cause tout le système de financement et de rémunération des droits. Il est peut-être préférable de sanctionner les comportements délictueux par une amende, plutôt que par la suspension de l’abonnement. La seule alternative à la création de la Hadopi est la licence globale, mais elle est contraire aux traités internationaux et sans doute contraire à la Constitution. Il conviendrait aussi de se demander si les missions de la Hadopi ne pourraient pas être confiées à l’ARCEP et au CSA dans le cadre du rapprochement de ces deux instances. Les hébergeurs : des éditeurs ? Les hébergeurs sont souvent des éditeurs qui ne disent pas leur nom. Il faut les contraindre à prendre leurs responsabilités dans la lutte contre le téléchargement illégal en les amenant à surveiller la légalité des contenus mis en ligne sur leur site. La copie privée. En France, la rémunération sur la copie privée contribue au financement de la culture. C’est un dispositif qui est menacée par Bruxelles, alors même qu’il faudrait contraindre les grands opérateurs comme Google et Amazon à contribuer de façon harmonisée au soutien de la production culturelle européenne. Le livre numérique. La SCAM compte 9000 auteurs qui déclarent des œuvres de l'écrit. Il faut parvenir à conclure des accords solides entre éditeurs et auteurs pour que, dans le code la propriété intellectuelle, puissent être clairement déterminés les droits numériques des auteurs. Par ailleurs, on doit se féliciter de la loi qui permet d'exploiter et de numériser les « œuvres orphelines », protégées par le droit d'auteur mais dont les ayants droit ne sont pas connus.
 
 <!-- p. 648 -->
-<!-- pied-page: 158 -->
 
 ###### SCPP : SOCIETE CIVILE DES PRODUCTEURS PHONOGRAPHIQUES
 
 Audition du 19/12/2012 (audio) - Pascal NEGRE, président - Marc GUEZ, directeur gérant La SCPP est une société de perception et de répartition des rémunérations perçues pour le compte de ses membres auprès des utilisateurs de phonogrammes et de vidéomusiques. Elle réunit 1 794 membres, dont de nombreux producteurs indépendants ainsi que les sociétés internationales comme EMI, Sony Music France, Universal et Warner. Elle administre un répertoire qui représente plus de 80% des droits des producteurs français, soit l’essentiel du répertoire phonographique. La musique est pleinement entrée dans l'ère numérique. L'offre légale de téléchargement et de streaming est riche : la quasi-totalité des catalogues est disponible (15 millions de titres), les rares exceptions étant liées au refus de certains artistes de voir leurs œuvres diffusées sur Internet. Plus de la moitié des achats de musique s'effectuent aujourd'hui sur Internet (contre 8% en moyenne pour l'ensemble des biens culturels); les trois premiers clients d'Universal Music Europe sont iTunes, Amazon et Spotify. L'arrivée de Google sur le marché de la musique en ligne et le développement des usages mobiles devraient continuer à tirer le marché numérique vers le haut. En France, le marché numérique a cru de 23% en 2011 et de 16% au premier semestre 2012, notamment grâce au streaming payant (500 000 abonnés), dont le poids dans les revenus totaux place la France au deuxième rang derrière la Suède (pays où plus d'un habitant sur 9 dispose d'un abonnement payant à un service de streaming musical). Au demeurant, si la part du numérique dans les ventes de musique enregistrée est moins élevée en France que dans certains pays (notamment les Etats-Unis), c'est surtout parce que le marché physique résiste mieux en France qu'ailleurs. L'offre légale gratuite financée par la publicité, sur les plates-formes de musique ou de vidéo, se développe et commence à générer des revenus significatifs. Sur YouTube, ces revenus proviennent non seulement des contenus proposés par les producteurs de musique, mais aussi de ceux générés par les utilisateurs (UGC), qui enregistrent un nombre de vues nettement supérieur, mais qui attirent moins les annonceurs publicitaires. Si la rémunération par diffusion individuelle peut sembler très faible, rapportée au nombre de personnes qui regardent le clip, le streaming sur YouTube est presque aussi rémunérateur qu'un passage sur M6. Ces nouvelles d’exploitation sont toutes autorisées dans le cadre d’un droit exclusif, qui ne constitue en rien un frein au développement des nouvelles formes d’exploitation de la musique.
 
 <!-- p. 649 -->
-<!-- pied-page: 159 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -14068,12 +13510,10 @@ Le "partage de la valeur" fait l'objet de nombreuses idées reçues :
 - Les profits, quand ils existent (ce qui est rare), sont répartis en moyenne à parts égales entre producteur et artiste. S'intéresser uniquement au taux de royauté (qui est, au demeurant, plus élevé dans le numérique que dans le physique) revient à négliger d'une part les frais fixes exposés par le producteur et d'autre part le cachet perçu par l'artiste au moment de l'enregistrement. La SCPP s'oppose à ce que les taux de royauté soient encadrés par la convention collective, qui ne doit porter que sur les salaires ; les royalties relèvent de la négociation entre le producteur et l'artiste, qui est assisté d’un avocat qui connaît parfaitement l’économie de la production phonographique. La SCPP s'oppose à toute extension de la licence légale et à toute gestion collective obligatoire des droits voisins sur la musique en ligne. Ces mesures sont contraires au droit constitutionnel, international et communautaire. Elles sont inutiles, car l'accès aux catalogues n'est pas un problème, comme le montre la création fréquente de nouvelles plates-formes. Elles se traduiraient par un appauvrissement des créateurs, comme le montre l'exemple de la rémunération équitable, qui rapporte moins aux artistes que la gestion individuelle des droits sur le webcasting (2% du chiffre d'affaires de la radio dans le premier cas, 7,5% dans le second). Enfin, il s'agirait de mesures purement nationales, alors que le marché de la musique en ligne est désormais mondial : une plate-forme ne peut trouver son équilibre que si elle est présente dans le monde entier, et tous les "deals" se font à l'échelle internationale. La réponse graduée mise en œuvre par l'Hadopi a produit des effets très significatifs : les études de l'ARCEP et de Nielsen montrent un recul des téléchargements de pair-à-pair plus important en France qu'ailleurs. Le nombre de téléchargements illicites relevés par la SCPP a diminué de plus de 57% depuis la mise en place effective de la réponse graduée. Les internautes se détournent du piratage pour aller vers l'offre légale, certes gratuite le plus souvent, mais de plus en plus payante. Les analyses dont dispose la SCPP montrent que ceux qui ont quitté les réseaux de pairs à pairs sont allés principalement vers les plates-formes légales, dont la fréquentation a augmenté fortement, et très marginalement vers les autres types de sites de téléchargement illicite. Selon la SCPP, il ne faut donc pas supprimer l'Hadopi, mais au contraire renforcer ses pouvoirs. S'il est irréaliste d'espérer une modification du statut de l'hébergeur, à laquelle les autres Etats européens sont hostiles, il est possible d’imposer aux hébergeurs une obligation de stay down (c'est-à-dire d'empêcher la réapparition de contenus retirés suite à une notification), comme la jurisprudence de certains Etats le permet déjà. Outre la réponse graduée, la SCPP propose des mesures de filtrage (non pas par DPI en cœur de réseau, mais par DNS ou adresse IP, comme en Italie où ce type de mesures a prouvé son efficacité) et des actions de sensibilisation des moteurs de recherche, des réseaux sociaux, des régies publicitaires et des moyens de paiement. La gestion de ces différentes mesures pourrait être confiée à l'Hadopi, évitant ainsi la saisine du juge par les ayants droit, qui ne permet pas une réactivité suffisante.
 
 <!-- p. 650 -->
-<!-- pied-page: 160 -->
 
 La SCPP est très attachée à la rémunération pour copie privée (RCP), dont elle défend à la fois la gouvernance paritaire actuelle, par le système de la Commission, et le mode de calcul fondé sur les usages. Elle juge le comportement d'obstruction des industriels inacceptable. En Allemagne, où la RCP est négociée, comme aux Pays-Bas, où elle est votée par le Parlement, les industriels tentent aussi de la remettre en cause. Ce n’est donc pas le système de la Commission qui crée une difficulté. A terme, la progression du streaming au détriment du téléchargement devrait de toute façon se traduire par une diminution du montant de la RCP. La SCPP plaide par ailleurs pour la création d'un nouveau droit à rémunération, géré collectivement, au profit de tous les ayants droit de la culture. Il s'agirait non pas d'un droit d’auteur ou d’un droit voisin, mais d'une compensation de "l'enrichissement sans cause" des sites qui permettent un accès gratuit aux contenus licites et qui captent une part importante des recettes publicitaires au détriment des plates-formes et des ayants droit. Il s'agirait en quelque sorte du pendant "online" de la rémunération pour copie privée, qui a aussi pour effet de compenser le transfert de valeur au profit des fabricants de matériels. Enfin, pour protéger la diversité culturelle, la SCPP soutient le déploiement de la radio numérique terrestre, qui permettra d'élargir l'offre dans les zones mal couvertes par la FM. Elle préconise en outre d'adapter le système des quotas radiophoniques aux plates-formes numériques éditorialisées qui s’adressent au public français (y compris celles gérées par des opérateurs multinationaux), en les obligeant à présenter, sur leur page d'accueil ou au sein de leurs recommandations / suggestions, une part minimale de productions françaises ou francophones.
 
 <!-- p. 651 -->
-<!-- pied-page: 161 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -14090,7 +13530,6 @@ Si cette concurrence inéquitable se maintient, ces entreprises risquent de dév
 En engrangeant des masses d’informations personnelles -Google analysant nos pensées, Amazon nos achats, Facebook sachant tout de notre vie privée, Apple pouvant géolocaliser tout un chacun en temps réel-, elles constituent un point d’entrée exceptionnel pour les agences de renseignements du monde entier. En verrouillant leurs environnements (terminaux, applications) et en vendant des licences d’utilisation plutôt que les fichiers de contenus eux-mêmes, elles vont à l’encontre des intérêts des usagers. En cautionnant des versements de droits différenciés selon les canaux de diffusions (les droits d’auteur sont aujourd'hui plus faibles lorsqu’un livre est vendu par le biais d’Amazon que par une librairie traditionnelle), ce sont les intérêts des artistes qu'elles lèsent. Demain, un pouvoir de monopole leur permettrait d’imposer des renégociations de droits en masse. Enfin, en livrant une concurrence inéquitable aux industries culturelles historiques, ces quatre plates-formes mettent en danger des milliers d'emplois.
 
 <!-- p. 652 -->
-<!-- pied-page: 162 -->
 
 Ces acteurs ne méritent pas d’être soutenus, tant qu’ils n’auront pas adopté des attitudes respectables et que des conditions de concurrence équivalentes n’auront pas été mises en place avec l’aide des pouvoirs publics. Les aides qu'accordent déjà certaines collectivités locales pour soutenir quelques créations d'emplois emporteront, à terme,  la destruction d'autres emplois. Aux Etats-Unis, 2 000 librairies indépendantes ont fermé entre 2002 et 2012.
 
@@ -14107,7 +13546,6 @@ Dans le livre, l’objectif principal est d’assurer la pérennité de la libra
 Dans la vidéo, le SDLC appelle à maintenir la chronologie des médias en l'état.
 
 <!-- p. 653 -->
-<!-- pied-page: 163 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -14124,7 +13562,6 @@ Le jeu vidéo, qui représente près de 300 entreprises en France, 12 000 emploi
 Les problématiques de la Mission sont bien connues de ce secteur « nativement numérique ». Comment développer une offre légale en ligne attractive, tout en préservant la rémunération des créateurs ? Comment aborder les évolutions imposées par la « numérisation » des usages : survalorisation de l’expérience de l’utilisateur, dématérialisation et hybridation des contenus, transition vers une logique de plates-formes, multiplication des écrans, etc. ? Les grandes facultés d’adaptation du secteur, autorégulé et autofinancé, sont essentielles pour répondre à ces enjeux. Elles résultent d’abord d’un fonctionnement par cycles : c’est déjà la huitième génération de consoles de salon mise sur le marché. Le secteur suit l’évolution des technologies, qu’il intègre immédiatement : 3D, HD, effets spéciaux, motion capture, … Les cycles de vie et de consommation sont aussi très rapides : chaque jeu ne dispose que d’une très courte fenêtre au moment de son lancement pour trouver son public et sa rentabilité (la dépense marketing sur un blockbuster atteint 10 à 15% des dépenses totales). Les modèles de production sont, en outre, variés. Dans le modèle intégré, les éditeurs-distributeurs ont la maîtrise entière de la production, assurant l’intégralité des dépenses (développement, distribution, campagne promotionnelle). Les jeux peuvent aussi être développés par un studio indépendant, en contrat avec un éditeur-distributeur, lequel prend à sa charge le financement en amont et les coûts de distribution et de promotion. Le modèle le plus récent est celui de studios entièrement indépendants, spécialisés dans la production de jeux online ou d’applications pour mobiles et tablettes. Les possibilités d’autodistribution sont nombreuses, sur diverses plates-formes ou magasins d’applications.
 
 <!-- p. 654 -->
-<!-- pied-page: 164 -->
 
 ###### 3. Le piratage
 
@@ -14155,7 +13592,6 @@ Le secteur bénéficierait des mesures de soutien suivantes, visant à conserver
 - Assouplir les conditions d’embauche sur le marché du travail, compte tenu de la dynamique de projets qui sous-tend l’activité du secteur.
 
 <!-- p. 655 -->
-<!-- pied-page: 165 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -14168,7 +13604,6 @@ Mission Culture – Acte II Synthèses des auditions
 - Créer des outils d’incitation à l’investissement privé, sur le modèle des SOFICA.
 
 <!-- p. 656 -->
-<!-- pied-page: 166 -->
 
 ###### SEVAD : SYNDICAT DES EDITEURS DE VIDEO A LA DEMANDE
 
@@ -14183,14 +13618,12 @@ Audition du 21/11/2012 (vidéo) - Marc TESSIER, président du SEVAD et présiden
 - Les analystes ont souvent du mal à saisir la sophistication de la chaîne de valeur dans le numérique (producteur, distributeur, agrégateur, éditeur) et tentent de reconduire les méthodes de négociation qu’ils appliquent avec les chaînes de télévision. Dégagés d’un certain nombre de ces contraintes, des acteurs étrangers, auxquels on ne peut interdire de vouloir investir le marché, connaissent un grand succès : iTunes a pris 30% du marché en deux ans et demi, une part qui pourrait s’élever à 50% d’ici deux ans, si rien n’est fait. Il est pourtant essentiel de maintenir un écosystème d’acteurs locaux. La France dispose à cet égard d’atouts uniques en Europe, avec un écosystème de fournisseurs d’accès et de plates-formes indépendantes, dont il s’agit de tirer parti. Sans une lutte efficace contre le piratage, les éditeurs ne peuvent pas développer leur activité. Le premier axe de cette lutte est le développement d’une offre légale de contenus suffisamment attractive pour inciter les consommateurs à se détourner de l’offre illégale. Force est de constater cependant que l’offre est riche aujourd’hui, n’en déplaise à ses détracteurs : l’essentiel des œuvres françaises et une part non négligeable des œuvres de patrimoine sont accessibles. 2 milliards de vidéos ont été vues en 2011 sur la télévision de rattrapage, 56 % des programmes des chaînes sont disponibles, 50 % des programmes identifiés sont disponibles en VoD payante. Le second axe de la lutte contre le piratage doit porter sur la sensibilisation du public au droit d’auteur et aux enjeux économiques du secteur et sur la répression des contrevenants. Le SEVAD salue l’action des pouvoirs publics dans ce domaine. L’efficacité des mesures mises en place est démontrée. Une illustration saisissante : dans les jours qui ont suivi la fermeture de Megaupload et de Megavideo, la consultation de certains films et séries américains a augmenté de 60 % sur les plates-formes du SEVAD, augmentation qui s’est maintenue à 30-40 % sur le long terme. L’offensive doit être poursuivie, qu’il s’agisse du peer-to-peer ou du streaming. Toute opération de promotion de l’offre légale est utile, mais les mesures techniques aussi doivent être renforcées. Le SEVAD appelle à une évolution législative permettant de demander aux fournisseurs d’accès de bloquer l’accès aux sites illégaux, comme c’est déjà le cas avec des sites proposant des jeux d’argent illégaux ou des contenus pédophiles. De telles mesures techniques sont le plus souvent contournables, mais par des geeks seulement. Si elles permettent d’enrayer 90 % du piratage, la partie sera gagnée. Le piratage ne peut pas être analysé comme un phénomène proprement “adolescent” (et donc temporaire et de moindre incidence économique). L’exemple du secteur de la musique le montre : le piratage est responsable d’une destruction de valeur très importante et, malgré des offres par abonnement aux prix très
 
 <!-- p. 657 -->
-<!-- pied-page: 167 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 agressifs, le secteur a beaucoup de peine à recréer un consentement à payer. Cela n’interdit pas de pratiquer des prix plus faibles sur les produits qui intéressent les jeunes. « On ne peut pas fonder l’économie du web sur les capacités contributives des moins de 20 ans ». Mieux réguler la concurrence entre les différents acteurs. De grands acteurs installés à l’étranger bénéficient d’avantages trop importants : ils ne cotisent pas au fonds de soutien, ne sont pas soumis aux quotas sur le cinéma français et européen, ni aux obligations de financement. En outre, ils bénéficient souvent d’un taux de TVA réduit, selon le pays où ils sont installés. Le différentiel de marge structurel entre un service de VoD français et iTunes est de 12 à 15 %. Ils ont la possibilité de s’appuyer sur des portails “dominants”, qu’il s’agisse de l’interface ou du terminal lui-même. Apple et Sony posent par exemple des conditions drastiques à l’accès à leurs terminaux pour les services concurrents. Google est plus ouvert, mais peut favoriser ses propres services sur les terminaux équipés d’Android. Ces acteurs étrangers disposent de moyens financiers considérables leur permettant d’écraser la concurrence et de se déployer à l’international : Netflix dépense 80-90 M$ pour son développement étranger par trimestre. Le service de SVoD Lovefilm, dont le lancement est imminent, sera-t-il d’ailleurs soumis à la chronologie des médias ? Les avis au sein du SEVAD sont partagés. S’ils y voient leur intérêt, les fournisseurs d’accès à Internet, qui rassemblent encore 65 % du marché de la VoD en 2011, auraient en tout cas toute liberté pour proposer, dans leur offre, Lovefilm, un service potentiellement non régulé, tout en refusant aux éditeurs nationaux l’accès aux box. Une telle discrimination serait dramatique. Tant que les acteurs nationaux seront défavorisés, la position des acteurs étrangers sur le marché se renforcera. Par conséquent, si on souhaite maintenir un écosystème d’acteurs français soumis à une régulation spécifique, ceux-ci doivent en même temps bénéficier d’avantages particuliers. En l’occurrence, le SEVAD demande que leur soit assuré un accès à l’ensemble des terminaux, notamment les box des FAI, mais aussi les terminaux d’Apple, les téléviseurs connectés et les services over-the-top. Aujourd’hui, aucun des membres du SEVAD ou presque n’est aujourd’hui repris sur la totalité des plates-formes existant en France. “Il est peut-être temps de définir des droits et des devoirs” à ces intermédiaires. A cet égard, les propositions du rapport Hubac conviennent toujours au SEVAD. Attention à bien distinguer les activités de VoD transactionnelle et de VoD par abonnement et à en tirer les conséquences qui s’imposent en termes de régulation, notamment en ce qui concerne les obligations de production. Les règles de fonctionnement d’un marché équilibré n’ont pas forcément à être les mêmes dans les deux cas. Auteurs et producteurs ont plutôt intérêt à diffuser les œuvres sur un maximum de plates-formes transactionnelles, alors qu’il est envisageable de vendre des exclusivités à un service de SVoD. Les prix pratiqués dans le secteur sont peut-être jugés élevés, mais il est trop tôt pour les baisser : comment réduire encore ses marges, quand un film américain est acheté 2,80 € HT et vendu 3,99 € TTC ? Pour l’instant, le secteur a besoin de plus de soutien. À cet égard, les mécanismes mis en place sont inopérants : le fonds de soutien sélectif est plafonné par la règle de minimis et, trois ans après sa mise en œuvre, il n’y a toujours pas de fonds de soutien automatique, faute de notification à Bruxelles, l’Etat anticipant le rejet du dispositif. Cette stratégie est une erreur : n’anticipons pas les difficultés et notifions ! Le secteur aurait aussi besoin d’une TVA à taux réduit, comme celle sur les services de télévision par abonnement, une mesure qu’on peut envisager comme une contrepartie à la contribution au fonds de soutien du COSIP. Le décret “anti-contournement”, qui est censé empêcher des services installés à l’étranger et destinés au public français de s’affranchir la réglementation française, sera d’une application particulièrement malaisée. Ces difficultés s’inscrivent dans une problématique plus vaste de reterritorialisation, qui dépasse le secteur de la vidéo à la demande. C’est un défi à relever à l’échelle européenne, ce qui demandera de la force de conviction. Le SEVAD serait prêt à s’associer à une telle démarche. Sans l’ensemble de ces mesures, les acteurs étrangers auront dépassé 50% de parts de marché d’ici deux ans. Avec des acteurs français de premier plan, au contraire, un “boulevard incroyable” s’ouvrirait pour des “alliances” avec les pouvoirs publics, visant au développement d’offres spécifiques à l’adresse des jeunes ou des médiathèques, qui permettraient de satisfaire des besoins auxquels l’offre légale marchande a du mal à répondre. Enfin, le SEVAD n’est pas demandeur d’une intervention publique pour réguler les relations entre éditeurs et ayants droit. Dans l’ensemble, les fournisseurs de contenus ont adopté une attitude “responsable”, même s’il est difficile pour de jeunes plates-formes de répondre à certaines exigences de minima garantis pour des films de patrimoine. Pour le cas des séries de télévision, les fournisseurs négocient d’abord avec des chaînes de télévision, en général. Le SEVAD s’en accommode.
 
 <!-- p. 659 -->
-<!-- pied-page: 169 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -14207,7 +13640,6 @@ directeur général d’Universal StudioCanal Vidéo
 La vidéo est le deuxième marché de biens culturels après le livre. 60% de ceux qui ont vu un film en 2011 ont acheté au moins un DVD. En 2011, la salle a représenté 1,37 milliard d’euros en terme de dépense consommateur et la vidéo, physique ou dématérialisée, presque 1,5 milliard de dépense consommateur. La vidéo contribue, pour une proportion de 20 à 50%, au financement mais surtout à l’amortissement des films et des produits audiovisuels. L’éditeur vidéo est un créateur de contenus, en l’espèce les « bonus » qui entourent le film pour lui donner une deuxième vie, et même une première pour les produits audiovisuels. Les grandes tendances du marché : les éditeurs distributeurs de DVD, Blu-ray et VoD adhérents du SEVN représentent 90% du marché de la vidéo en France. Plusieurs milliers d’emplois sont concernés. Le format physique représente 80% des ventes. La location physique a quasiment disparu au profit de la VoD. La location porte presque uniquement sur les nouveautés. La vidéo physique est présente dans plus de 3000 points de vente en France. 60% des DVD achetés le sont pour être offerts. 40% des ventes se font d’octobre au 31 décembre. Un aspect saisonnier commandé par les fêtes de fin d’année mais aussi par les grandes sorties en salles de l’été qui se retrouvent dans les magasins au 4e trimestre. 65% du chiffre d’affaires de la vidéo vient du film, 35% des séries télévision, DVD humour, spectacles vivant et DVD musique. 21% du chiffre d’affaires provient des films français. 40% du chiffre d’affaires provient de la vente des nouveautés (après 12 semaines, les films entrent dans le catalogue). La légalisation des échanges non marchands d’œuvres amorties mettrait en danger la profession : plus de 50% de son chiffre d’affaires provient de la vente d’œuvres qui ont plus de 5 ans. Quelques-unes seulement sont amorties et ce sont elles qui permettent aux autres d’exister. En 2004, année record de la vidéo physique en France, ce marché pesait 2 milliards d’euros. En 8 ans, la profession a perdu 700 millions d’euros de dépenses consommateurs sur le marché physique. Une partie s’est retrouvée sur le marché digital avec 220 millions d’euros en 2011. Les perspectives de croissance sont de 300 millions pour cette année, sachant que le marché physique baisse de 7 à 10% par an. L’ensemble du marché, physique et digital, devrait décroître de 4 ou 5% cette année. Contrairement à une idée reçue, l’offre légale n’est pas insuffisante. La France propose l’offre VoD la plus large d’Europe avec 9000 titres disponibles en VoD et plus de 3000 en SVoD. Le véritable problème pour les consommateurs est de comprendre le calendrier de disponibilité des œuvres, autrement dit la chronologie des médias. La propriété intellectuelle doit être défendue. Le SVEN est donc favorable à la régulation, au maintien de la réponse graduée, de l’action pédagogique de la Hadopi assortie de sanctions proportionnées (ce qui exclut la coupure de l’abonnement à Internet.). Face à la croissance du streaming illégal, il faut bloquer l’accès aux sites qui font commerce du piratage. Les ayants droit ont décidé d’entamer des actions judiciaires, dites « actions en cessation », qui visent à empêcher l’accès à ces sites. Ces actions ont été lancées par plusieurs organisations professionnelles du cinéma, dont le SEVN. Elles s’appuient sur l’article 336.2 du code de la propriété intellectuelle. Cela a permis de demander aux moteurs de recherche et aux fournisseurs d’accès Internet en France de bloquer l’accès à des sites référençant des liens qui mènent à des contenus illicites. Il faut aussi empêcher les régies publicitaires de financer les sites pirates et demander à tous les intermédiaires financiers, notamment les sociétés de paiement en ligne, de bloquer les flux monétaires. On doit aussi donner les moyens aux annonceurs de contrôler leur publicité et les responsabiliser sur leur choix de site Internet. Des mesures pour renforcer l’offre et dynamiser le secteur de la vidéo.
 
 <!-- p. 660 -->
-<!-- pied-page: 170 -->
 
 - La chronologie des médias a été définie à une époque qui ne correspond plus aux attentes des consommateurs d’aujourd’hui. Il faut la repenser, notamment en ce qui concerne la fenêtre à 4 mois, en passant des accords contractuels avec les ayants droit et les opérateurs. A partir du 15 août, les films qui sortent en salle ne seront pas exploités en vidéo avant la fin de l’année, car aux 4 mois réglementaires s’ajoutent, entre autres, le délai nécessaire à la distribution en magasin. Il existe des dérogations, qui autorisent dans certains cas la sortie du film en vidéo dans un délai de 3 mois, mais elles sont inapplicables. Aujourd’hui la chronologie concernant les produits physiques est définie par la loi, alors que celle concernant les DVD est régie par un accord professionnel. Il est indispensable de soumettre l’ensemble à de mêmes règles d’un accord professionnel, qui serait plus simple à adapter au fur et à mesure des besoins.
 
@@ -14216,7 +13648,6 @@ La vidéo est le deuxième marché de biens culturels après le livre. 60% de ce
 - Une nouvelle technologie, intitulée Ultraviolet, dont le lancement est prévu dans les 12 prochains mois, pourrait avoir une influence très bénéfique sur le marché. Elle permettra au consommateur, après avoir chargé sur le cloud le contenu qu’il a acheté, de le visionner partout et sur tous les supports existants.
 
 <!-- p. 661 -->
-<!-- pied-page: 171 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -14225,12 +13656,10 @@ Mission Culture – Acte II Synthèses des auditions
 Audition du 06/11/2012 (audio) - Catherine ALMERAS, chargée de l'audiovisuel et de la propriété littéraire et artistique - Denys FOUQUERAY, chargé des questions internationales - Jimmy SHUMAN, chargé de l'Internet et des nouvelles technologies Le Syndicat français des artistes-interprètes défend les intérêts des artistes dramatiques, chorégraphiques, lyriques, de variété, de cirque, marionnettistes et artistes traditionnels, c’est-à-dire de tous les artistes-interprètes, à l’exception des musiciens instrumentistes. Protéger la rémunération des artistes-interprètes. La rémunération des artistes-interprètes se différencie de celle des auteurs ou des techniciens du spectacle par sa double nature : ils perçoivent à la fois un salaire pour leur travail et des revenus issus de leurs droits voisins du droit d’auteur, lors de l’exploitation ou de la copie des œuvres. La part de cette seconde rémunération ne cesse de croître, même si elle est encore faible. En toute hypothèse, la propriété littéraire et artistique doit être protégée et le SFA appelle les pouvoirs publics à lui apporter un soutien beaucoup plus ferme. Aucune distinction n’est à faire entre un piratage commercial et un piratage « domestique » : le piratage des œuvres s’attaque toujours à la rémunération des artistes et détruit des emplois. Le SFA n’a toutefois jamais promu la coupure de l’accès à Internet des pirates, préférant un « bridage progressif » du débit de la connexion. La demande pour une gratuité ou un « partage » des œuvres en ligne peut être entendue, mais seulement si une rémunération adéquate vient compenser le manque à gagner des ayants droit, dont les artistes-interprètes, et si cette mise à disposition gratuite est accordée volontairement par les ayants droit. La licence globale ou la contribution créative généreraient des sommes beaucoup trop faibles et doivent être écartées. L’irruption du numérique n’est pas de nature à remettre en cause les mécanismes fondamentaux du financement de la création. Les modèles économiques classiques ont largement leur place sur Internet, au prix de quelques adaptations. Le flot de nouveaux acteurs entrant dans la chaîne de valeur de la création devrait cependant inciter à élargir le principe classique du financement des œuvres par leurs diffuseurs : pour le SFA, « tout intermédiaire » entre les œuvres et les spectateurs doit apporter sa contribution. Les revenus tirés de l’exploitation des œuvres en ligne sont pour l’instant insatisfaisants, qu’il s’agisse de la vidéo à la demande, du webcasting, auquel le régime de rémunération équitable devrait être étendu, ou de la télévision de rattrapage, dont la gratuité pourrait être remise en question. En termes opératoires, c’est la gestion collective qui s’impose, en ligne –plus simple et plus transparente–, pour les droits exclusifs négociés entre les artistes-interprètes et les producteurs.
 
 <!-- p. 662 -->
-<!-- pied-page: 172 -->
 
 Pour renforcer la diversité et l’accessibilité de l’offre, le SFA soutient la création d’une plate-forme publique de distribution des œuvres, ainsi que la création d’un site public de référencement de l’offre légale en ligne : il est « inadmissible » que Google soit le seul à orienter les internautes dans leurs choix. Dans le monde « physique », le SFA souhaite que les rémunérations allouées en compensation d’exceptions aux droits voisins du droit d’auteur soient protégées, qu’il s’agisse de la rémunération pour copie privée, de la rémunération équitable ou des sommes versées par les écoles et les bibliothèques. Le SFA soutient les travaux du Conseil supérieur de la propriété littéraire et artistique sur l’assujettissement des services de cloud à la copie privée. La diffusion des spectacles vivants sur Internet au nom de la démocratisation de l’accès à la culture pose de nombreuses questions et ne répond pas à la problématique du développement des publics pour le spectacle vivant.
 
 <!-- p. 663 -->
-<!-- pied-page: 173 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -14247,12 +13676,10 @@ Audition du 11/10/2012 (audio) - Renaud DESCHAMP, président du SFIB et DG de Le
 Le SFIB a été fondé en 1920. C’est le plus ancien syndicat dans le domaine du produit informatique. Parmi la douzaine d’entreprises adhérentes: HP, IBM, Bull, Dell, Acer, Toshiba, Xerox, Lexmark. Le secteur résiste mieux que d’autres à la crise dans la mesure où l’informatique est une ressource à laquelle les entreprises recourent particulièrement en des temps difficiles. Pour faire face, il y a une dizaine d’années, à la concurrence asiatique, les entreprises ont dû délocaliser leur système productif et industriel et recentrer leurs activités dans les pays développés sur des fonctions à plus forte valeur ajoutée. Cette industrie représente 30000 emplois directs en France, sans compter ceux de la chaîne logistique-distribution-marketing. Le marché des PC est en décroissance depuis 2010. En 2011, HP a vendu 107 millions d’unités dans le monde, soit -6% par rapport à 2010. La tendance se confirme, aussi bien pour les desktops que pour les portables. En France, les 10,5 millions de PC vendus en 2011 par HP représentent -11% par rapport à 2010. Ces chiffres concernent pour 60% le grand public et 40% les professionnels. Le marché des tablettes explose. En 2011, 19 millions de tablettes ont été vendues en Europe. En 2012, il y en aura probablement plus de 30 millions, la France représentant environ 10% des ventes. Ce marché concerne à 92% le grand public. 60% des tablettes sont vendues à un prix inférieur à 400 euros, 20% entre 400 et 499 euros et 20% au-delà. Une taxe uniforme sur toutes les tablettes serait excessivement pénalisante pour les produits d’entrée et de milieu de gamme. Le différentiel de TVA provoque une perte de vente d’environ 10%. Si l’on vend 3 millions de tablettes en 2012, entre 300 000 et 500 000 seront achetées sur des réseaux de distribution parallèle, d’où une perte de chiffre d’affaires, une perte de marge, de taxes, surtout avec une TVA à 19,6%. Il s’agit de rester compétitif par rapport à l’étranger et de proportionner les taxes au prix des produits. L’arrivée du cloud computing. Les industries de l’information se sont engagées avec les titulaires de droits à développer des technologies qui répondent à trois objectifs : répondre aux usages du public, permettre une rémunération des créateurs, protéger leurs œuvres de manière à pérenniser cette rémunération. Ce marché arrive à maturité, avec l’émergence du cloud computing. Un consortium a été créé réunissant 80 membres: studios de cinéma, distributeurs et constructeurs informatiques. Ce consortium propose un service de distribution en ligne de vidéo. C’est un système protégé et interopérable. L’utilisateur peut visionner n’importe où, n’importe quand, avec n’importe quel type d’appareil (tablette, téléphone portable, lecteur MP3, lecteur de vidéo portatif…). On accède à une utilisation des biens culturels plus fluide pour le consommateur et sécurisée pour les ayants droit. Avec le cloud, la rémunération des créateurs doit se faire sur la base du droit exclusif, principe fondamental du droit d’auteur. Dans ce contexte, le système de la redevance est appelé à s’amenuiser puis à disparaître. Ce qui implique de repenser le système de l’aide à la création artistique actuellement liée à cette redevance.
 
 <!-- p. 664 -->
-<!-- pied-page: 174 -->
 
 La redevance pour copie privée. Avec le cloud, la copie disparaît. La directive européenne reconnaît que le droit de copie est un droit que les gens possèdent en leur nom propre et que la redevance s’applique aux usages des particuliers. Or la directive n’est toujours pas transposée en droit français ! La redevance continue d’être perçue sur les usages professionnels autant que sur les usages privés, en toute illégalité. L'arrêt du Conseil d'État de juin 2011, de Canal+ Distribution, dit que cette redevance doit être assise sur des études d'usage puisqu'elle doit être proportionnée à un préjudice. La compensation du manque à gagner, ou du manque de création de valeur pour les ayants droit, devrait être évaluée. Elle ne l'a jamais été. L'augmentation des barèmes, la création de distorsions de concurrence énormes sur certains produits pèsent sur l’industrie française. Cette augmentation exponentielle de la redevance est contre-productive. Si on veut créer un financement de l'exception culturelle, il faut qu'il soit robuste, légalement et économiquement. Il faut qu'il soit pérenne. Si l’on conserve un reliquat de redevance, cela doit être proportionné aux nouveaux usages créés par le cloud computing.
 
 <!-- p. 665 -->
-<!-- pied-page: 175 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -14261,12 +13688,10 @@ Mission Culture – Acte II Synthèses des auditions
 Audition du 11/01/2013 (audio) - Stéphane ROUSSEL, président - Philippe LOGAK, secrétaire général - Julien VIN-RAMARONY, directeur des contenus En premier lieu, un rappel du contexte plus général sur la situation des opérateurs de télécommunications. L’Europe et la France sont prises au piège du concept de la neutralité du net, cher aux Américains. Ceux-ci ont développé de grandes plates-formes et captent beaucoup de valeur. Aux Etats-Unis, la valeur du secteur des télécommunications a été préservée : le niveau des prix reflète bien les coûts, car le marché est large et peu fragmenté ; les opérateurs de télécommunications peuvent donc investir sans compensation de la part des géants de l’Internet. Or cela n’est pas le cas en France, et la guerre des prix se fait dans un contexte où les besoins d’investissement sont élevés sur la fibre et la 4G. Or ces investissements sont nécessaires si l’on veut accéder aux contenus dans de bonnes conditions. Les opérateurs de télécommunications réalisent 92% des investissements, contribuent à 90% de la fiscalité, mais ne captent que 64% de la valeur : cette situation est déséquilibrée. Il faut certes préserver la neutralité du net, mais on ne pourra s’en sortir par le haut que si les fournisseurs de contenu acceptent de payer un premium pour une meilleure qualité de service. Cela commence à se mettre en place (DailyMotion ou eBay). A titre de rappel, Megalupload représentait 17% du débit de SFR, mais ne contribuait pas au financement du service. SFR, partenaire de la culture et distributeur de contenu. SFR a développé des applications, notamment dans le domaine de la presse, un service de cloud gaming et soutient des festivals ou encore des jeunes talents. Plus généralement, SFR distribue des contenus culturels : accord avec Spotify pour la distribution de musique en ligne, jeu vidéo, service de télévision ou encore service de vidéo à la demande avec 17 000 références et des accords avec Canal Play ou encore M6. Fiscalité : il ne faut pas se tromper de combat, l’enjeu est de rendre plus incitatif l’établissement en France des distributeurs de contenus et d’aider les distributeurs implantés en France à se développer. Les opérateurs de télécommunications sont soumis à une pression fiscale très forte et la taxe sur les services de télévision – distributeurs (dite TST-D) a constitué un effet d’aubaine non négligeable pour le CNC. Tout nouveau régime fiscal doit prendre en compte la situation économique dégradée des opérateurs de télécommunications, qui ne pourront pas supporter de taxe spécifique supplémentaire. On oppose trop souvent opérateurs de télécommunications et industries culturelles alors que le vrai enjeu d’équité se situe vis-à-vis des plates-formes de distribution internationales. Apple serait désormais le 2ème distributeur sur le marché français, même si on n’en est pas totalement sûr puisqu’Apple ne communique pas de données au CNC ni à GFK. Il faut donc rendre incitatif l’établissement de ces acteurs afin de les faire contribuer au dispositif français de financement de la culture. Il n’existe actuellement pas d’aides à la distribution, ce qui est un problème. Il faut soutenir le projet de guichet automatique du CNC et subventionner les dépenses telles que l’ergonomie, la qualité de l’interface, … qui sont des développements technologiques nécessaires pour être compétitifs sur le marché.
 
 <!-- p. 666 -->
-<!-- pied-page: 176 -->
 
 La chronologie des médias : un dispositif dont le principe est vertueux, mais qui doit être ajusté. La fenêtre de la vidéo à la demande doit être rapprochée de la sortie en salles, notamment pour les films qui n’ont pas eu un succès important en salle et ont été retirés rapidement des écrans : cela leur permettrait de bénéficier de la publicité qui a été faite autour de leur sortie et leur éditorialisation serait plus simple. On pourrait par ailleurs utiliser la technique de géolocalisation pour ne pas perturber le circuit des salles de cinéma. De plus, on ne peut que regretter en matière d’offre que les films plus anciens ne soient pas disponibles par refus des ayants-droit. Enfin, la pratique des gels de droits et exclusivités n’est pas un problème de chronologie des médias - l’accord ne le prévoit pas- mais de pratiques du secteur qui sont à revoir car elles nuisent à la fluidité de l’exploitation des œuvres.
 
 <!-- p. 667 -->
-<!-- pied-page: 177 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -14299,7 +13724,6 @@ La SGDL rappelle d’abord qu’avant d’être une source de rémunération, le
 - Les licences libres sont intéressantes, mais n’ont de sens que si elles s’inscrivent dans le cadre juridique du droit d’auteur : elles permettent à l’auteur de définir sa volonté, mais seul le droit d’auteur peut lui permettre de la faire respecter. Elles présentent aussi l’inconvénient de définir a priori un usage très large, ce qui peut réserver des surprises lorsque ce droit est mis en œuvre. Enfin, certains sites importants ont la puissance d’imposer un modèle de licence qui se substitue au choix de l’auteur et risquent de poser, à terme, les mêmes problèmes de négociation qu’un contrat d’édition.
 
 <!-- p. 668 -->
-<!-- pied-page: 178 -->
 
 - Les intermédiaires culturels (enseignants, bibliothécaires) doivent œuvrer pour une “bonne aliénation” en portant le message que la connaissance et les œuvres d’art ont une valeur. La personne qui s’enrichit sur une œuvre doit “donner” un peu elle aussi. Les relations des auteurs avec leurs éditeurs. L’auteur est, par nature, la partie faible dans le contrat avec l’éditeur. En général, les crispations dans les relations entre l’auteur et son éditeur apparaissent après la publication et beaucoup d’entre elles (même si ce sont loin d’être les seules) résultent d’un manque de transparence sur les recettes tirées de l’exploitation du livre. La SGDL met en avant quatre pistes pour améliorer le problème des défaillances dans les redditions de compte :
 
@@ -14312,7 +13736,6 @@ La SGDL rappelle d’abord qu’avant d’être une source de rémunération, le
 - Mettre en place un suivi en temps réel des ventes, comme il existe déjà au Royaume-Uni et comme l’avait préconisé le rapport Gaymard. L’épuisement du livre, qui rompt l’exploitation permanente et suivie incombant à l’éditeur, a toujours été la “soupape de sécurité” qui permettait à un auteur de se séparer de son éditeur sans avoir à passer devant un tribunal. Aujourd’hui, la possibilité d’imprimer un livre à la demande, de même que l’exploitation numérique, remettent en cause la notion d’épuisement. Sauf à inventer une nouvelle “porte de sortie” du contrat pour les auteurs, la SGDL demande que l’impression à la demande ne permette pas de justifier une “exploitation permanente et suivie” pour l’éditeur. Les géants du numérique ont toute légitimité pour participer au travail d’édition, si les conditions d’exploitation qu’ils proposent sont conformes à la législation française. La SGDL se dit toutefois méfiante envers les monopoles, surtout si l’auteur ne peut faire valoir ses droits que devant des juridictions de pays qui n’ont pas la même législation sur le droit d’auteur, et se dit opposée à la collaboration si elle a pour conséquence de déstructurer les réseaux d’éditeurs ou de libraires existants, par le jeu d’une concurrence déloyale. Le rapport de force risque d’être plus défavorable encore aux auteurs face à des partenaires de cette taille. L’auteur n’est pas souvent consulté pour décider de l’apposition d’un DRM sur les exemplaires numériques de son ouvrage. Même lorsque l’auteur a donné une autorisation préalable à l’éditeur, il serait normal que l’auteur soit tenu informé de l’apposition d’un DRM.
 
 <!-- p. 669 -->
-<!-- pied-page: 179 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -14335,12 +13758,10 @@ Le SIMAVELEC représente une vingtaine d’entreprises du domaine de l’électr
 - La neutralité du terminal : lorsqu’un consommateur achète un smartphone, il pénètre dans un univers de marques. Il ne trouvera pas d’applications Apple dans un univers Android, ni réciproquement. Les constructeurs de smartphones font les frais de ces pratiques.
 
 <!-- p. 670 -->
-<!-- pied-page: 180 -->
 
 - La neutralité du portail : le choix des applications incluses dans le portail devrait revenir au consommateur. Le constructeur doit cependant pouvoir garder une certaine maîtrise du portail : une obligation de référencement de l’ensemble des éditeurs de vidéo à la demande aurait, par exemple, des effets désastreux sur la lisibilité de l’offre. En outre, le SIMAVELEC, qui dit son attachement aux mécanismes de l’exception culturelle, appelle à mieux répartir les besoins de financement de la culture “sur un ensemble de produits et de flux” aux capacités similaires. Le téléviseur ne peut pas être mis systématiquement mis à contribution : l’activité de distribution de terminaux audiovisuels est déjà en péril en France. En toute hypothèse, les taxations de nature forfaitaire sont inappropriées. Tout prélèvement devrait être proportionné aux usages réels des terminaux. En outre, une harmonisation à l’échelle européenne doit être visée. Avec le développement du commerce électronique, les consommateurs n’hésitent pas à se faire livrer les produits de l’étranger, lorsque les produits y sont disponibles moins cher. 80 % des DVD vierges, un produit sur lequel pèse une rémunération pour copie privée élevée en France, sont ainsi achetés hors de nos frontières. Enfin, la possibilité d’étendre l’exception pour copie privée et la rémunération associée aux services de cloud est pour le moins douteuse : dans le cas des services de streaming, les auteurs ont déjà été rémunérés pour leur autorisation ; dans le cas des services de bibliothèques numériques, le copiste matériel et immatériel n’est pas la même personne. L’avenir de la diffusion terrestre. La plate-forme hertzienne terrestre, qui est la seule permettant une réception gratuite, doit être préservée. Il faut cesser de céder ses fréquences aux opérateurs de téléphonie mobile, sans quoi elle se “paupérisera” et le public s’en détournera. Au contraire, elle doit pouvoir progresser, afin de rester compétitive. Les chaînes de la télévision numérique terrestre devraient notamment toutes pouvoir être diffusées en haute définition. A cette fin, il conviendrait de statuer très rapidement sur la date de passage aux normes DVB-T2 et HEVC. Les deux normes doivent être adoptées simultanément. La transition doit être enclenchée au moins 5 ans à l’avance et la production des nouveaux téléviseurs au moins 18 moins plus tôt. Pour une bascule en 2020, une décision serait nécessaire au 1er semestre 2013. La radio numérique terrestre (RNT). Compte tenu des incertitudes liées à un déploiement à grande échelle de la RNT, les dispositions prévoyant l’obligation d’intégrer, dans l’ensemble des postes de radio, un dispositif permettant la réception de la RNT doivent être revues.
 
 <!-- p. 671 -->
-<!-- pied-page: 181 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -14349,7 +13770,6 @@ Mission Culture – Acte II Synthèses des auditions
 Audition du 23/10/2012 (audio) - Matthieu de MONTCHALIN, président - Guillaume HUSSON, délégué général - François MAILLOT, administrateur, et président de la Commission numérique Le Syndicat de la librairie française (SLF), syndicat de loi 1884, regroupe près de 600 librairies de toutes tailles, généralistes ou spécialisées, dont la vente de livres au détail constitue l'activité principale. Il est aujourd'hui considéré par les autres professions du livre et par les pouvoirs publics comme le syndicat représentatif du secteur de la librairie. Les librairies, un maillon essentiel dans la “chaîne du livre”. Les quelque 3 000 librairies indépendantes françaises représentent 14 000 emplois sur les 20 000 de la vente de livres et concentrent près d’un quart des ventes de livres au total, en valeur, et près de la moitié des ventes au détail. Dans l’édition de “création” (littérature, sciences humaines, jeunesse), cette proportion peut même atteindre les deux tiers, et, pour des centaines d’auteurs et des milliers d’éditeurs, les librairies constituent le seul canal de distribution. C’est aussi l’exceptionnelle densité du réseau de librairies français qui permet d’assurer une existence aux œuvres les plus diverses, en leur garantissant une exposition importante, à l’échelle du territoire entier. Le livre numérique : un marché en forte croissance, où les librairies doivent trouver leur place. Le numérique ne représente que 1 % des ventes en France pour l’instant, et l’essentiel du marché se concentre sur les bibliothèques universitaires et les revues spécialisées. Cependant, la croissance du marché est “explosive” et un basculement de 15 à 20 % des ventes vers le numérique est crédible à moyen-long terme. Le secteur du livre sera bientôt confronté aux mêmes problématiques que celles des autres industries culturelles. Trois modèles de distribution de livres numériques coexistent en France : 1- Les modèles propriétaires, comme ceux d’Apple, Amazon, FNAC ou Chapitre, reposant sur la “verticalité (terminal et magasin en ligne gérés par le même acteur). Les DRM imposés ne gênent pas tellement les consommateurs, qui sont satisfaits de leur “emprisonnement” dans des systèmes très faciles d’utilisation. 2- Les modèles ouverts, comme celui de Google, qui contournent la question des DRM en proposant un accès à une bibliothèque personnelle dans les nuages, via un identifiant et un mot de passe. C’est un modèle très prometteur : Google pourrait rapidement devenir le premier libraire, voire le premier éditeur au monde. Mais quelle sera la place des librairies dans un tel modèle ? Aux Etats-Unis, Google a tout simplement abandonné le partenariat qu’il avait noué avec certaines librairies, lorsqu’il a compris qu’elles ne lui étaient pas nécessaires. Qu’adviendra-t-il, en outre, des 3 900 éditeurs français ? 3- Enfin, quelque 250 librairies françaises se sont lancées dans la commercialisation de livres numériques, par l’intermédiaire des solutions qu’elles ont développées en propre ou en partenariat avec des sociétés comme e-Pagine ou Numilog, mais elles ne sont pas en mesure de fournir des services à la hauteur de ceux de Google, Apple ou Amazon. Il est par exemple complexe pour elles de vendre, dans un même panier, un livre dans sa version papier et dans sa version numérique, alors qu’il est très important de pouvoir proposer cette offre. Les librairies sont aussi confrontées à la problématique des DRM, à laquelle échappent les deux autres modèles, et donc du service après-vente, qui dépasse le cadre de leur métier. Enfin, la conversion au numérique implique des investissements financiers importants qu’une librairie ne peut que très difficilement assumer. Il est pourtant primordial que les librairies prennent pied dans la vente de livres numériques. Alors qu’une librairie physique dégage une marge presque nulle, le basculement de 10 % du marché du livre vers le numérique suffirait à rendre la librairie déficitaire. Il convient de noter que les plus grands lecteurs sont à la fois les plus grands clients des librairies et les premiers à se tourner vers le numérique. L’édition française, en outre, aura encore longtemps besoin des librairies pour commercialiser des exemplaires papier. L’économie globale du système est en jeu. La vente de livres numériques est enfin une extension naturelle du métier de librairie, puisque son rôle de “passeur” peut s’exercer quel que soit le support de l’œuvre. En tant que TPE, les librairies indépendantes auront besoin de solutions collectives, qui permettent de mutualiser les coûts technologiques et les achats de service. L’expérience plaide aussi pour le choix d’un modèle ouvert. C’est pourquoi le SLF s’intéresse au projet européen MO3T (modèle ouvert trois tiers), qui regroupe un nombre important d’acteurs du domaine du livre, mais aussi Orange et SFR. MO3T, qui a reçu le soutien du Grand emprunt, est un système de bibliothèque dans le nuage, où le lecteur retrouve les achats qu’il a effectués auprès de l’ensemble des détaillants membres du consortium. Le modèle se structure autour de trois acteurs :
 
 <!-- p. 672 -->
-<!-- pied-page: 182 -->
 
 - les plates-formes de distribution en ligne, dites “e-distributeurs”, au nombre de quatre aujourd’hui. Elles conservent les fichiers des livres numériques que leur ont transmis les éditeurs.
 
@@ -14358,14 +13778,12 @@ Audition du 23/10/2012 (audio) - Matthieu de MONTCHALIN, président - Guillaume 
 - le “gestionnaire de bibliothèque”, prestataire technique qui assure la fluidité du trafic et gère l'évolution des formats des fichiers et des outils de lecture. Le lancement de MO3T n’est prévu que pour Noël 2014. D’ici là, le SLF proposera, avec Le Cercle de la Librairie, des formes de labellisation pour les initiatives déjà développées par les librairies, en insistant sur l’utilisation d’un outil de lecture, comme une tablette, pour une meilleure présentation et commercialisation de l’offre. Certes, ces initiatives peuvent paraître inadaptées aux enjeux (“Ce n’est pas avec ça qu’on va résister au rouleau-compresseur Amazon”), mais il est illusoire de vouloir concurrencer frontalement Amazon, qui sera, selon toute vraisemblance, l’acteur principal du marché, comme partout ailleurs, et, en l’absence d’une solution miracle, toute initiative doit être soutenue qui, à son échelle, permette aux librairies de prendre des parts dans le numérique, de préserver le livre papier et de combattre la concentration qui nuit à la diversité. TVA sur le livre numérique. Le SLF défend l’application d’un taux de TVA réduit sur la vente de livres numériques, qui permettra notamment d’assurer une modération des prix, et apporte son soutien au Gouvernement dans sa ligne de défense, axée sur la neutralité technologique du support. Le taux réduit permet aussi de contenir la distorsion de concurrence due à Apple et à Amazon, installés respectivement en Irlande et au Luxembourg. Prix unique du livre numérique. La stabilité du prix de vente du livre numérique doit être préservée, afin de lutter contre le dumping pratiqué par un acteur comme Amazon, qui se permet un déficit de 2,5 Md€ sur la facturation des frais de port. Attention aussi à la fragilisation que porte le contentieux sur les contrats de mandat aux USA, qui a été repris par la Commission. On note également les attaques de la Commission contre la loi sur le prix unique du livre numérique. Prix du livre physique vs. numérique. Aucune règle générale ne peut être édictée sur l’écart de prix entre une version papier et une version numérique d’un même livre. Pour les livres les plus volumineux, par exemple, la dématérialisation apporte une valeur ajoutée, qui justifie un prix supérieur au prix physique. Oxford University Press a ainsi mis en place trois tarifications de livre numérique : le livre numérique standard coûte 30% à 40%
 
 <!-- p. 673 -->
-<!-- pied-page: 183 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 moins cher que le livre papier, le livre universitaire 50% plus cher et les volumes encyclopédiques trois fois plus cher. L’élasticité au prix est extrêmement faible pour les produits culturels. La bonne solution est de fixer un prix “juste” et de s’y tenir. Seule la gratuité provoque des changements considérables dans les comportements des consommateurs. Accès aux ressources numériques en bibliothèques. Comme elles le font pour leurs achats des livres papier, les bibliothèques aimeraient pouvoir s’adresser aux librairies pour l’acquisition de leurs ressources numériques. Les librairies souhaiteraient elles aussi poursuivre leur travail de prescription, très important pour les bibliothèques petites et moyennes. Cette question doit être tranchée entre les librairies et les éditeurs. Piratage. Selon une étude du Motif, onze à quatorze mille titres sous droits seraient disponibles en ligne sans autorisation des ayants droit, soit un cinquième de l’offre globale.
 
 <!-- p. 674 -->
-<!-- pied-page: 184 -->
 
 ###### SMA : SYNDICAT DES MUSIQUES ACTUELLES
 
@@ -14376,14 +13794,12 @@ moins cher que le livre papier, le livre universitaire 50% plus cher et les volu
 Audition commune du 14/12/2012 (audio) - Pascal CHEVEREAU, président du SMA - Aurélie HANNEDOUCHE, déléguée général du SMA - Eric PETROTTO, président du CD1D - Philippe COUDERC, président de la FELIN Le SMA –syndicat d’employeurs- est né du rapprochement de la Fédurok et de la Fédération des Scènes de Jazz et de Musiques Improvisées (FSJ). Il rassemble 200 structures « à lucrativité limitée », de petite ou très petite taille (moins de 50 salariés), dont la ou les activités consistent à diffuser des œuvres, et/ou à accompagner les pratiques, et/ou à soutenir la création, et/ou à former les praticiens dans le secteur des musiques actuelles ; il se positionne ainsi comme un syndicat de filière. CD1D est une fédération professionnelle créée par 7 labels indépendants en 2004 et qui regroupe aujourd’hui plus de 229 labels (associations, SARL, SCOP…). La FELIN est une confédération qui réunit 10 fédérations régionales et 9 labels ; elle représente les TPE de la production phonographique : labels indépendants, micro-labels, netlabels et labels associatifs, soit environ 500 structures. Depuis plus d’un an, CD1D, la Felin et le SMA se sont rapprochés pour travailler ensemble sur des thématiques transversales : projet de Centre national de la musique (que ces trois organisations ont soutenu), convention collective de l’édition phonographique, reconduction du crédit d’impôt, mesures d’urgence en faveur des TPE… La diversité musicale en danger. Le spectacle vivant est entré dans une phase de concentration qui met en danger la diversité économique et artistique. 20% des structures réalisent 80% du chiffre d'affaires. La pression sur les coûts se traduit par une difficulté croissante à produire des groupes composés de plus de 3 musiciens et des artistes émergents qui contribuent au renouvellement de la production française. Si les pouvoirs publics soutiennent les salles, la production de spectacles relève principalement de la logique de marché, en dépit des aides du CNV financées par la taxe sur la billetterie et des aides des sociétés de gestion collective financées grâce à la copie privée. La diffusion en ligne des spectacles peut être intéressante pour les artistes confirmés ou pour la musique savante, beaucoup moins pour les artistes émergents qui peinent à remplir les salles et pour lesquels Internet est avant tout un outil de promotion et de publicité. La situation de la musique enregistrée est encore plus sinistrée. La destruction du réseau des disquaires indépendants s'accompagne d'une concentration sur le marché numérique, illustrée encore récemment par la fermeture du site de musique en ligne de la Fnac. Sur un écran de 15 ou 17 pouces, il est difficile d'exposer la diversité musicale. En outre, le rythme trimestriel de paiement des labels au titre des ventes numériques entraîne des problèmes de trésorerie pour les plus petites entreprises. S’y ajoute la faillite de plusieurs distributeurs physiques en 2013 (d'autres à prévoir en 2013) alors que le marché physique représente encore 70% du marché. La Felin réclame un plan d'urgence à destination des labels indépendants (plus de 1000 sur le territoire), qui contribuent à la diversité culturelle, à la professionnalisation des artistes et à la vitalité de l’écosystème de la musique. La musique, une sous-culture ? La musique sent trop souvent considérée comme une sous-culture, "jetée en pâture pour accélérer la numérisation du pays". Les règles fiscales en fournissent un exemple : la musique enregistrée reste taxée au taux normal ; sous la pression de l'Union européenne, le taux super-réduit sur la billetterie des spectacles est remis en cause pour les salles qui vendent des boissons. En outre, le crédit d'impôt
 
 <!-- p. 675 -->
-<!-- pied-page: 185 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 et la convention collective de l'édition phonographique ne sont pas adaptés aux réalités des TPE de la production phonographique. Les lois Hadopi ont nui à l'image des producteurs et au consentement à payer des usagers. On a complètement négligé l'enjeu éducatif, le rôle de prescription et le lien entre artistes et publics, et on s'en est pris aux internautes au lieu de cibler les sites commerciaux et les acteurs du référencement ou de la publicité. Besoin d'audace. Les trois organisations plaident pour une gestion collective obligatoire et régulée des droits voisins. Cette solution permettrait de faciliter l'accès aux catalogues et donc l'émergence de plates-formes plus diverses ; elle assurerait une égalité de traitement entre majors et TPE, selon des conditions qui pourraient être révisées périodiquement en fonction des évolutions du marché. Il faut aussi mieux prendre en compte la problématique des métadonnées, enjeu crucial dont les coûts sont difficiles à assumer pour les TPE, et favoriser l'ouverture des données ainsi que l'interopérabilité. La plate-forme cd1d.com, déclinée également dans 3 régions (Aquitaine, PACA, Rhône-Alpes), est un exemple de service "alternatif" de musique en ligne. Elle met l'internaute en contact direct avec des petits labels indépendants et des artistes émergents. Editorialisée, elle regroupe uniquement des productions répondant à des exigences de professionnalisme et permet aux labels de conserver la maîtrise de leur politique de prix et d’éditorisalisation. Elle se veut une plate-forme équitable et reverse 85% des recettes aux ayants droit sur les ventes physiques et numériques. A l'opposé des "licences globales privées" comme Deezer ou Spotify, CD1D va expérimenter en 2013 la mise en place d’un streaming équitable avec des lieux partenaires (médiathèques, salles de concerts, lycées, centres de formation). Son modèle économique repose à la fois sur le pourcentage pris sur les ventes, les abonnements de lieux partenaires, la gestion des plates-formes régionales mais aussi sur des soutiens publics et des partenariats avec des collectivités locales. Il convient de développer les partenariats entre l’Etat et les collectivités territoriales les plus innovantes, d’accompagner les expérimentations en région (cf. les initiatives de certaines fédérations régionales comme la Feppia) et de croiser les expériences avec le monde du livre, confronté à des défis similaires. Créer un outil de régulation. Depuis l'abandon du projet de Centre national de la musique, la filière musicale peine à s'organiser pour défendre ses intérêts communs ; au-delà des enjeux financiers, ce projet aurait permis de "donner une maison à la musique". Les trois organisations réclament un outil de régulation fondé sur une logique d'intérêt général et une gouvernance associant tous les acteurs (dont on voit bien que, seuls, ils sont incapables de s'organiser et de se mobiliser pour construire le futur de la musique). Les moyens financiers doivent être à la hauteur de l'importance de la musique dans les pratiques des Français ; ils pourraient être pris sur le rendement de la TST-distributeurs, dont la Cour des comptes dit qu'elle ne devrait pas financer que le cinéma et l'audiovisuel. Ou encore en faisant participer les entreprises qui monétisent les contenus culturels au soutien à la création par des mécanismes de taxes, de contributions… Une partie de ces moyens devrait être utilisée pour soutenir l'emploi, la structuration et la professionnalisation.
 
 <!-- p. 676 -->
-<!-- pied-page: 186 -->
 
 ###### SNAC : SYNDICAT NATIONAL DES AUTEURS ET DES COMPOSITEURS
 
@@ -14406,33 +13822,28 @@ Audition commune du 23/11/2012 (audio)
 Le SNAC, créé en 1946, rassemble ceux dont le métier est d’écrire ou de composer ; il compte plus de 1000 adhérents, dont environ un tiers dans le domaine de la musique. L’UNAC, créée en 1959, rassemble les professionnels du texte et de la musique. Le droit d’auteur, dans ses deux dimensions morale et patrimoniale, est la traduction juridique et sociale de la valeur de l’acte de créer, inhérent à la dignité humaine. Il est trop souvent vu comme un obstacle à l’accès à la culture alors qu’il est avant tout un patrimoine commun. L’auteur est à la source de toute création et de la chaîne de valeur qui en découle. Il consent un investissement en temps et parfois en argent conséquent, et ne perçoit, le cas échéant, les revenus de sa création que beaucoup plus tard, lorsque son œuvre est exploitée. Il ne bénéficie ni d’une rémunération en amont, ni d’une protection contre le chômage, sauf s’il est en même temps artiste interprète. Les remises en cause du droit d’auteur émanant notamment de l’Union européenne suscitent l’inquiétude du SNAC et de l’UNAC. La Commission veut rouvrir le débat sur les exceptions au droit d’auteur, alors que celles-ci couvrent déjà un nombre significatif de situations et de besoins. En outre, le projet de directive sur la gestion collective risque de retirer aux sociétés de perception et de répartition des droits les cessions exclusives, ce qui permettrait aux éditeurs multinationaux de pratiquer la licence directe, au détriment de la transparence et de l’égalité de traitement entre les auteurs et entre les œuvres. Le SNAC et l’UNAC ont depuis le début soutenu les lois Hadopi, dans lesquelles ils voient un signal fort adressé aux internautes et un message de régulation et de pédagogie. Si les résultats sont contrastés et contestables, il faut conserver une réponse graduée fondée sur des avertissements et des sanctions modérées. La légalisation des échanges non marchands, qui correspondent à la quasi-totalité du piratage, signifierait la mort de l’offre légale. En revanche, celle-ci doit être améliorée, car son insuffisance est souvent un prétexte au piratage. Cela passe par la libération des catalogues : tout manquement à l’obligation d’exploitation du producteur ou de l’éditeur doit être sanctionné par un retour des droits à l’auteur, dans la musique comme dans le livre. L’attitude des industriels qui ont quitté la commission copie privée est jugée consternante. Elle procède d’un raisonnement à court terme, dans la mesure où leurs produits ne se vendent que grâce au renouvellement de la création. Elle est en outre disproportionnée, dans la mesure où la rémunération pour copie privée représente très peu de chose par rapport à leur chiffre d’affaires. Le SNAC et l’UNAC souhaitent que le gouvernement reprenne le dossier en mains. Ils souhaitent aussi que soit préservé le principe d’un fléchage d’une fraction de la rémunération vers l’aide à la création gérée par les sociétés de gestion collective, principe menacé par le contentieux communautaire relatif à la loi autrichienne.
 
 <!-- p. 677 -->
-<!-- pied-page: 187 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 Le SNAC et l’UNAC proposent une « contribution générale à la création numérisable », dont les contours précis restent à définir. Il s’agirait d’une redevance gérée par les sociétés de gestion collective et non d’une taxe. Elle s’ajouterait à la rémunération pour copie privée et aux revenus de l’offre légale, et ne s’accompagnerait pas d’une légalisation des échanges non marchands. Elle serait payée par l’ensemble des acteurs numériques (FAI, fabricants, réseaux sociaux, moteurs de recherche…), au nom du principe selon lequel tout dommage ouvre droit à réparation : l’activité de toute entreprise numérique étant fondamentalement susceptible de contrevenir à l’exercice du droit exclusif (cf. les publicités de certains fabricants sur le nombre de MP3 pouvant être stockés sur leurs appareils…), cette entreprise serait tenue de contribuer à la création dans la mesure de ses moyens. Cette contribution, par sa dimension très générale, aurait l’avantage de pouvoir s’adapter aux évolutions technologiques à venir, par nature impossibles à anticiper. Il conviendrait de mettre fin aux distorsions fiscales qui existent entre acteurs français et étrangers, entre secteurs culturels, et entre supports physiques et numériques. La musique devrait relever, dans son ensemble, d’un taux de TVA réduit.
 
 <!-- p. 678 -->
-<!-- pied-page: 188 -->
 
 ###### SNAM-CGT : UNION NATIONALE DES SYNDICATS D'ARTISTES MUSICIENS
 
 Audition du 05/11/2012 (audio) - Yves SAPIR, président - Marc SLYPER, secrétaire général - Laurent TARDIF, membre de la direction et représentant au CSPLA Le SNAM-CGT (Union nationale des syndicats d’artistes musiciens) regroupe 35 syndicats locaux ou régionaux d’artistes musiciens, adhérents de la Fédération CGT du spectacle. Les adhérents de ces syndicats sont des salariés permanents, des intermittents du spectacle et des enseignants, couvrant tous les domaines des musiques classiques et actuelles. Le SNAM adhère à la Fédération internationale des musiciens (FIM). Ne pas oublier le spectacle vivant. Le SNAM approuve l’approche transversale retenue dans le cadre de la mission «Acte II de l’exception culturelle» mais regrette que les débats se concentrent, pour ce qui concerne la musique, sur le partage de la valeur liée à l’exploitation des phonogrammes commerciaux. Or, cette exploitation n’est pas fondamentalement bouleversée par le numérique, même si elle change d’échelle et devient plus interactive. En revanche, on parle peu du spectacle vivant, qui reste la principale source de revenu des artistes, et dont les outils numériques permettent désormais la captation et la diffusion à grande échelle. Numérique et diversité culturelle. Les outils numériques permettent aux artistes, y compris amateurs, de toucher un public très large en contournant les médias traditionnels auxquels ils n’accédaient pas; ils induisent un changement dans la perception du statut de l’artiste. En outre la frontière entre contenus professionnels et contenus amateurs se brouille: si l’on recherche sur YouTube la 5ème symphonie de Beethoven, la vidéo la plus populaire est celle d’un enfant de trois ans faisant semblant de diriger la symphonie interprétée par la Philharmonie de Berlin – plus de 7 millions de vues, contre 347 000 pour la version de Karajan… Cependant, la profusion de l’offre inhérente au numérique n’est pas forcément synonyme de diversité culturelle dans les pratiques des consommateurs. Sur YouTube, les vidéos musicales les plus populaires sont pour l’essentiel des clips promotionnels diffusés par l’industrie du disque et les genres tels que le classique, le jazz, les musiques traditionnelles ou expérimentales sont très peu représentées. La «Carte Musique Jeunes» a principalement servi à subventionner l’achat sur iTunes de hits produits par les majors. Défendre la diversité culturelle, c'est soutenir prioritairement les expressions artistiques qui, quelle que soit leur esthétique, ne peuvent survivre face aux seules lois du marché. Il est de la responsabilité de l'Etat et des collectivités territoriales de soutenir et développer un service public de la culture à même de donner à la création française les moyens de son existence dans cet environnement concurrentiel doté d'outils de diffusion de plus en performants. Le développement de ce service public de la culture est une condition essentielle à la préservation de l'exception culturelle française. Maintenir et adapter la lutte contre le téléchargement illégal. Le SNAM n’est pas favorable à la licence globale, qui remet en cause les fondements du droit exclusif. Il estime qu’un cadre de règles communes et partagées est indispensable et soutient, dans son principe, la lutte contre le téléchargement illégal. En revanche la réponse graduée telle qu’elle existe aujourd’hui pourrait être aménagée : abandon de la coupure de l’accès Internet (au profit d’une réduction du débit), renforcement de l’action pédagogique, notamment par une mobilisation des écoles (sensibilisation aux fondements et aux implications du droit d’auteur).
 
 <!-- p. 679 -->
-<!-- pied-page: 189 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 Pour une plate-forme publique d’offre légale. L’offre légale commerciale ne reflète pas correctement la diversité des expressions musicales. Comme dans la radio au cours des années 1980, on assiste à un phénomène de concentration autour de quelques acteurs majeurs qui mettent en avant les œuvres les plus populaires produites par l’industrie du disque. Il est illusoire de prétendre y remédier par un dispositif de quotas ou d’incitations. Mieux vaut créer une ou plusieurs plates-formes publiques, équivalent numérique des médiathèques, bibliothèques et scène nationales, qui répondront à l’appétit de découverte des internautes et favoriseront l’exposition de la diversité culturelle, quel que soit le modèle économique des entreprises, de toute les esthétiques, des artistes autoproduits ou des genres les plus fragiles. C’était d’ailleurs prévu dans la loi DADVSI mais rien n’a été fait. Rééquilibrer le partage de la valeur par la négociation collective. Une des caractéristique de l'exception culturelle à la française réside dans le statut de salarié des artistes interprètes et dans la protection sociale (dont le droit à l'assurance chômage) qui en découle. Ce statut entraîne une capacité première de négociation collective. Concernant l’exploitation en ligne, le meilleur outil pour rééquilibrer le partage de la valeur réside dans cette négociation collective. Il faut introduire dans la convention collective de l’édition phonographique une obligation de rémunération forfaitaire ou proportionnelle au titre de l’exploitation en ligne du phonogramme (streaming à la demande), avec des barèmes de rémunération spécifiques. En outre, la captation et la retransmission des spectacles, qui ne relève pas de l’utilisation secondaire d’un phonogramme du commerce, devrait faire l’objet d’une autorisation expresse de l’artiste et donner lieu à rémunération. Cela suppose d’étendre la couverture conventionnelle, la convention collective de l’édition phonographique ne s’appliquant aujourd’hui que lorsque l’employeur est le producteur de disque ; pour cela, une négociation transversale aux champs des conventions, présidée par la DGT et le MCC voire par une mission IGAS-IGAC, associant les syndicats de salariés, les producteurs de disque, les producteurs audiovisuels et les producteurs de spectacle vivant est nécessaire. Si cette négociation n'aboutissait pas, il reviendrait aux pouvoirs publics de garantir la rémunération de tous les ayants droit. Enfin, le produit de la taxe perçue sur la billetterie des cinémas qui diffusent ces captations, qui va aujourd’hui intégralement au CNC, devrait être partagé. Améliorer l’efficience de la gestion collective. S’il privilégie la négociation collective, le SNAM défend la gestion collective et soutient, à ce titre, l’extension de la rémunération équitable au webcasting non interactif, ainsi que la défense de la rémunération pour copie privée. Pour préserver la gestion collective, il faut en améliorer la transparence (cf. le projet de directive européenne et les recommandations de la Commission de contrôle) et l’efficacité. A cet égard, la question de la fusion des deux sociétés de gestion collective d’artistes interprètes mérite d’être posée considérant l’opportunité de réaliser des économies d’échelle dans contexte de plus en plus largement ouvert au plan international. Il faut également veiller à la mise en œuvre de dispositifs permettant l’identification des artistes interprètes y compris les artistes dits non principaux et de fluidifier la circulation des métadonnées. La qualité du reporting fourni par les utilisateurs et la coopération entre SPRD sont indispensables pour éviter les «trous dans la raquette». Par ailleurs, de nombreux travaux sont actuellement en cours en matière de métadonnées et de gestion des droits (GRD, IFPI, SCAPR). Le CSPLA pourrait être l’enceinte adéquate pour réaliser un état des lieux et réfléchir notamment à l’action que les pouvoirs publics pourraient envisager pour assurer la cohérence de ces initiatives. Offensives communautaires contre l’exception culturelle, financement public, service public. Le concept d’exception culturelle, de création ancienne, fait l’objet d’attaques incessantes, notamment au niveau communautaire: le spectacle vivant a été inclus dans le champ de la directive «Services», la présomption de salariat est remise en cause et les financements publics (DRAC, collectivités territoriales) sont contestés. Aujourd'hui le pacte de stabilité budgétaire et la politique communautaire aboutit à des contraintes pesantes sur le budget de l'Etat. A ce titre la baisse du budget de la culture est sans précédent depuis la création du ministère et nous semble remettre en cause l'exception culturelle. La baisse du budget du ministère de la
 
 <!-- p. 680 -->
-<!-- pied-page: 190 -->
 
 Culture et de la Communication aura obligatoirement des effets sur le financement du service public (exemple de l'Orchestre national d’Île-de-France), et sur l'emploi, tout comme sur la création et sa diffusion. Les aides aux projets, à la création, les aides à la structuration et au fonctionnement en DRAC ou par les collectivités territoriales ne doivent plus générer le principe « une subvention publique égale création d'une entreprise ». L'ensemble de ces subventions doit être soumis à la charte des missions de service public de 1999 et au rapport Auclaire de 2005. Repenser le projet de CNM. Le SNAM s’est opposé à l'accord «Midem 2012» sur le Centre national de la musique (CNM), faute de garanties concernant, notamment, son financement et sa gouvernance. Toutefois, il revendique la création d’un fonds de soutien à la filière musicale. Ce fonds devrait être abondé par les FAI et les moteurs de recherche, qui bénéficient des retombées économiques générées par la création et sa production puisqu’ils donnent accès aux contenus culturels, et qui sont des complices indirects du téléchargement illégal. Il faut éviter de mélanger dans une même structure taxes affectées et prélèvement sur la copie privée. Il faut une alliance et non une opposition entre le monde de la musique et celui du cinéma. Plutôt que de créer un nouvel établissement public, on pourrait confier la gestion de ce fonds à un CNV aux missions et à la gouvernance élargies, qui conventionnerait les organismes associatifs d’intérêt général existants. Tous les champs musicaux, y compris ceux ne relevant pas de l’actuel CNV, doivent être éligibles à ce fonds de soutien, moyennant le cas échéant, une extension de la taxe sur la billetterie.
 
 <!-- p. 681 -->
-<!-- pied-page: 191 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -14447,12 +13858,10 @@ Audition du 14/11/2012 (vidéo) - Vincent MONTAGNE, président - Christine de MA
 - La loi sur les œuvres indisponibles. Le SNE et Google ont mis un terme à leur conflit juridique. Cette conciliation n’a pas été formalisée par un accord, le SNE a seulement pris acte de la position désormais respectueuse de Google à l’égard des droits d’auteur dans une déclaration à ses membres. Google n’a pas de rôle privilégié dans la numérisation des fonds français.
 
 <!-- p. 682 -->
-<!-- pied-page: 192 -->
 
 Le livre engage la lutte contre le piratage. Principalement constitué de petites maisons d’édition sans grands moyens financiers, le SNE avait jugé « difficile » de recommander à ses membres d’intégrer le système Hadopi au moment de sa mise en place, alors que le piratage des livres était, de surcroît, faible. Si une telle décision n’est toujours pas à l’ordre du jour, le SNE s’apprête toutefois à recommander des solutions alternatives, tel un système de notification et de retrait. En tout état de cause, « il faut bien réfléchir avant d'incriminer le lecteur » – c’est d'abord aux sites contrefaisants ou qui hébergent des contenus illégaux qu’il faut s’attaquer. Le rôle de médiation exercé par les librairies doit être préservé. Sans lieu physique dédié aux livres, les capacités « d’inculturation » sont en péril, ce qui est particulièrement dommageable dans les territoires les plus défavorisés. Les librairies indépendantes de centre-ville doivent être soutenues. La place exacte des librairies dans l’écosystème numérique reste toutefois à préciser. Le SNE se dit ouvert à tout modèle pour l’organisation du prêt des ressources numériques des bibliothèques numériques aux particuliers, à condition de ne pas « détruire la valeur ». Ainsi qu’il a, par exemple, été mis en œuvre en Suède et Danemark, le prêt a conduit à un assèchement du marché du livre numérique. Si un internaute peut, demain, accéder à l’ensemble des ressources numériques d’une bibliothèque depuis son domicile, moyennant une éventuelle cotisation mensuelle, qu’est-ce qui justifie le maintien d’un lieu physique pour la bibliothèque ? La bibliothèque est-elle encore dans son rôle ?
 
 <!-- p. 683 -->
-<!-- pied-page: 193 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -14461,7 +13870,6 @@ Mission Culture – Acte II Synthèses des auditions
 Audition du 09/10/2012 (audio) - Stéphane LE TAVERNIER, président du SNEP et président de Sony Music Entertainment France - David EL SAYEGH, directeur général Créé en 1922, le Syndicat national de l'édition phonographique regroupe 48 membres dont il est le porte-parole et le représentant, vis-à-vis du gouvernement, des parlementaires et de l'administration, ainsi que des autres organisations professionnelles, de la presse et du public. Les membres du SNEP, qui réalisent environ 80% du chiffre d'affaires du marché du disque en France sont fabricants (presseurs, duplicateurs, studios d'enregistrement), producteurs et éditeurs de phonogrammes, distributeurs exclusifs de phonogrammes, producteurs distributeurs et éditeurs exclusifs de vidéomusiques. Un métier incertain dans un environnement incertain. Un producteur de musique doit repérer les talents, les accompagner dans leur création, préciser avec eux leur périmètre artistique et les faire rencontrer leur public. Le métier a connu une profonde mutation avec l’arrivée d’Internet, qui est un média où l’on peut à la fois repérer les talents, les présenter au public, et vendre leur musique. Le modèle économique traditionnel du producteur - la vente de support - en a été largement modifié. Sur le net, une pluralité de modèles économiques sous-tend les divers modèles d’exploitation (achat à l’acte, abonnement payant, musique offerte financée par la publicité, etc). Il est encore difficile de dire ce que sera le modèle numérique pérenne appelé à remplacer le modèle physique qui est en train de décliner. Le producteur exerce aujourd’hui un métier incertain dans un environnement incertain. Le marché de la musique en ligne est néanmoins très dynamique : plus d’un d’achat de musique sur deux se fait désormais sur Internet (8% seulement en moyenne pour les autres biens culturels), ce qui représente 30% des revenus des producteurs. Plus de 15 millions de titres sont disponibles légalement, sur une quarantaine de plates-formes en France. La régulation. Dans cette période de transition, comment préserver le dynamisme de la production (le chiffre d’affaire de la profession a chuté de plus de 60% en moins de 10 ans) et sa diversité ? L’offre légale ne peut se développer que dans un cadre réglementaire en luttant contre la piraterie domestique (le peer-to-peer) et la piraterie commerciale. Contre la piraterie domestique, la réponse graduée constitue une réponse adaptée, proportionnée, et efficace. Seul un traitement extra judiciaire, pédagogique comme celui de la Hadopi permet de répondre à une pratique massive (il n’en faut pas moins maintenir les sanctions, qui vont de pair avec l’action pédagogique). Le taux de non réitération, calculé par l’Hadopi, est de 95%. Depuis l’entrée en vigueur de la loi, on a constaté une baisse de la fréquentation des services « peer to peer » en France de 35%. La piraterie commerciale (téléchargement direct et streaming illicite) n’est pas traitée par la Hadopi. Il faudrait la doter, elle ou une autre entité, du pouvoir d’imposer, à partir des demandes formulées par les ayant droits, le déréférencement de liens qui conduisent les internautes vers des services en ligne illicites. 90% des internautes sont satisfaits de l’offre légale qui, contrairement à ce que certains affirment, est diversifiée, abondante, simple d’usage et très accessible. Le financement de la production locale. L'exploitation de nouveaux talents en France est devenue déficitaire. C’est un travail qui suppose d’investir à perte durant au moins trois ans et que les producteurs finançaient jusqu’à maintenant avec les revenus de leur catalogue d’artistes connus. Avec l’Internet, ces revenus se sont considérablement réduits. La profession vit une phase de transition durant laquelle des mesures de soutien sont indispensables, aussi bien pour les majors que pour les petits producteurs. La production locale française se réduit. La diversité est en jeu. En 2002, les majors et les PME produisaient près de 1600 nouveaux albums et seulement 632 en 2010. Probablement moins de 500 en 2015. Pour sauver la production locale et sa diversité, il conviendrait de créer un organisme dédié à la musique, sur le modèle du CNC et de son fonds de soutien au cinéma et à l’audiovisuel. L'exposition des nouveaux talents et des artistes. L’Internet crée une rumeur qui permet aux artistes de se faire connaître mais les véritables prescripteurs auprès du public demeurent la radio et la télévision. Or, sur les radios, on constate entre le premier semestre 2012 et celui de 2011 une baisse de 20% dans la programmation de nouveautés francophones. Actuellement, les 50 nouvelles productions francophones représentent 90% du total des diffusions des nouveautés francophones, mais moins de 6% des titres francophones qui sont envoyés aux radios. Quant à la télévision, la musique a disparu des heures de grande écoute. Dans les émissions qui présentent de nouveaux talents, la part de la musique est inférieure à 2%. Sur France Télévisions, la baisse de diffusion de la musique au cours de ces 10 dernières années est de 60%. La facilité avec laquelle on peut écouter une offre abondante sur Internet ne suffit pas à régler le problème. Ce qui importe avant tout, c’est l’accompagnement éditorial, le conseil, la prescription. Pour soutenir la production française, il faudrait instituer un critère de diversité dans la programmation des radios. Celles-ci respectent les quotas qui leur sont imposés, mais, à l'intérieur de ces quotas, la diversité est absente. Les chaînes de télévision ont des obligations d'investissement, notamment dans des œuvres «audiovisuelles », au sens du droit de la communication, et dans des œuvres dites "patrimoniales". Cette obligation pourrait être étendue à des émissions musicales. La captation de concert est déjà considérée comme une œuvre patrimoniale. Les émissions de plateau vouées à la promotion de des nouveaux talents et de nouvelles productions pourraient elles aussi bénéficier du statut du régime d'œuvre patrimoniale.
 
 <!-- p. 685 -->
-<!-- pied-page: 195 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -14474,7 +13882,6 @@ Le Syndicat national des entrepreneurs de spectacles représente 200 entreprises
 Les entrepreneurs de spectacle sont des créateurs de contenus. Les entreprises adhérentes du SNES, lorsqu’elles produisent un spectacle, choisissent et commandent auprès d’un auteur l’œuvre qu’elles souhaitent produire. Elles représentent aussi bien les débutants que les confirmés et ont à ce titre un rôle de transmission des savoirs. Le producteur est à l’origine du spectacle ; associé à la genèse du projet, il apparaît donc aussi indispensable que l’auteur ou le metteur en scène. Il défend des projets culturels dont il est également l’artisan. L’accompagnement des artistes s’apparente à du compagnonnage, indispensable pour pouvoir faire naître de nouvelles écritures, mais dans lequel des financements sont engagés à long terme. Reconnaître le rôle de créateur de contenus des entrepreneurs de spectacle serait donc pour le SNES le moyen de rectifier une certaine injustice face aux investissements, tant financiers qu’humains, qu’ils consacrent depuis des années à la création. Reconnaissance d’un droit aux producteurs de spectacles. Depuis la loi de 1985, les créateurs de spectacles vivants revendiquent auprès des pouvoirs publics un droit voisin qui ne leur a pas été reconnu à ce jour. A cette époque, on parlait surtout de support alors que le spectacle vivant, par nature immatériel, ne pouvait à ce titre pas bénéficier de droits voisins. Or les producteurs de spectacle font partie de la chaîne de production au même titre que les auteurs, les artistes, les producteurs du phonogramme ou les producteurs audiovisuels. Ils sont à l’origine des projets dont ils endossent une part très importante du risque financier. Mais un grand nombre de sites Internet, en particulier ceux de VoD ou ceux autorisant le replay, diffusent des captations de spectacles sans autorisation, sans rémunération automatique des producteurs à l’origine de ces spectacles. En outre, les captations clandestines mises en ligne sur des sites de partage de vidéos sont également préjudiciables à l’image du spectacle dont elles retirent la maîtrise au producteur.  Or, selon le SNES, le producteur s’avère davantage à même que l’artiste de porter en justice une action contre la captation du spectacle. Le producteur, créateur de contenus, devrait donc disposer d’un droit pour l’autorisation ou l’interdiction de l’exploitation et de la diffusion des captations, ce droit devant donner lieu à une rémunération. Afin de bien souligner la reconnaissance du droit du producteur de spectacle, cette rémunération, selon le SNES, devrait être obtenue directement du diffuseur sans passer par le producteur audiovisuel. La Fédération PEARLE, créée en 1991 et regroupant plus de 4.000 employeurs et un grand nombre des syndicats au niveau européen, a mis à l’ordre du jour de ses travaux la question d’une reconnaissance d’un droit au producteur de spectacles, mais le SNES pense que la France devrait prendre l’initiative d’une demande d’un droit des producteurs de contenus au niveau européen.
 
 <!-- p. 686 -->
-<!-- pied-page: 196 -->
 
 Rémunération des créateurs de contenus, aides aux captations et financement de la création. Les producteurs de spectacles sont essentiellement des entreprises privées qui ne bénéficient pas ou très peu des subventions du ministère de la Culture et de la Communication et des collectivités territoriales. Elles ne bénéficient également d’aucune aide provenant de la diffusion de leurs spectacles sur les supports numériques, alors qu’elles produisent et diffusent des spectacles dans l’ensemble des théâtres tant du secteur public que privé.
 
@@ -14485,7 +13892,6 @@ Par ailleurs, la loi ne prévoit pas de rémunération pour le spectacle vivant 
 Chronologie des médias. La chronologie des médias est une priorité donnée aux métiers du spectacle en assurant un minimum de représentations en divers lieux. Cette priorité peut être garantie via des fonds de soutien proposant des aides spécifiques. A l’ère du numérique, un nouveau danger pourrait se faire jour avec les retransmissions ou diffusions simultanées, en de nombreux lieux en France, de spectacles en cours d’exploitation. Ces pratiques pourraient mettre en péril la diffusion large du spectacle vivant, privant d’emplois les artistes et techniciens. Cela pourrait en outre constituer, à terme, une source de financement en moins pour la création en raison d’une baisse de la capacité d’investissement des producteurs. Le SNES souhaiterait donc qu’une réflexion soit menée autour des problématiques liées à l’ordre et aux délais de diffusion des captations. Il suggère la mise en place d’un groupe de travail réunissant les acteurs du spectacle vivant pour s’interroger sur la nécessité de prévoir des délais réglementant les retransmissions de spectacles nouvellement créés ou en cours d’exploitation. Une plate-forme Internet pour le spectacle vivant, outil de ressources. Les sites Internet dédiés aux différentes activités du spectacle vivant sont foisonnants et dispersés. Le SNES avance l’idée d’une plate-forme généraliste pour le spectacle vivant public et privé, permettant à tout acteur de référencer et répertorier ses spectacles dans toutes les disciplines artistiques dès le moment de leur création. La numérisation deviendrait ainsi un acte automatique pour l’entrepreneur de spectacle, contribuant à enrichir le patrimoine culturel. Les producteurs auraient la liberté de choisir un accès libre (notamment à des fins pédagogiques) ou payant pour une consultation personnelle. Cette structuration automatique des captations numériques permettrait en outre de nourrir des indicateurs quantitatifs sur l’économie et la rémunération du spectacle vivant, actuellement peu développés. Le SNES n’a pas connaissance de plates-formes de ce type en Europe à l’heure actuelle.
 
 <!-- p. 687 -->
-<!-- pied-page: 197 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -14494,12 +13900,10 @@ Mission Culture – Acte II Synthèses des auditions
 Audition du 23/11/2012 (vidéo) - Nicolas GAUME, président - Guillaume de FONDAUMIERE, vice-président - Pierre FOREST, vice-président - Julien VILDIEUX, délégué général Quelques mots sur le SNJV et le secteur du jeu vidéo. Le syndicat national du jeu vidéo rassemble 180 entreprises et professionnels du secteur implantés en France. Le secteur du jeu vidéo, 3 Md€ de chiffre d’affaires en France, est fortement ouvert sur l’international : il réalise 75% de son chiffre d’affaires à l’exportation. Près de 5 000 personnes travaillent dans ce secteur, majoritairement sous le statut de salarié sous contrat à durée indéterminée et le nombre d’emplois indirects est évalué à 15 000. La pratique du jeu vidéo s’est largement ouverte à de nouveaux publics. L’arrivée de consoles comme la Wii et les nouveaux formats (mobiles, jeux sur réseaux sociaux) ont détrôné le jeu classique sur console. Ce secteur a connu beaucoup d’évolutions ; il a su s’adapter aux nouveaux usages et développer de nouveaux modèles économiques. La chaîne de valeur a aussi évolué : désormais, le développeur du jeu est de plus en plus distributeur et/ou financeur. De manière générale, les acteurs du secteur, au croisement du numérique et de la culture, ont parfois l’impression d’être vus soit comme plutôt « numériques », soit comme plutôt « culturels » et que leur spécificité n’est pas toujours bien comprise, même s’ils ont trouvé de bons interlocuteurs tels qu’Oséo, Ubifrance ou le CNC. Adapter le dispositif du crédit d'impôt pour être encore plus compétitif. Le Canada dispose d’un système de soutien via un crédit d’impôt très offensif, qui a fait ses preuves pour attirer les talents et développer le secteur. La France a également mis en place un crédit d’impôt, mais son taux de 20% est trop bas et ses conditions d’éligibilité, trop inspirées du secteur du cinéma et ne tenant pas assez compte des spécificités du jeu vidéo, en restreignent l’accès. Il faudrait être plus offensif, augmenter le taux autour de 30-35% et modifier les conditions d’éligibilité. Il faut aller vite car le Royaume-Uni s’apprête à mettre en place un tel dispositif. De même, les aides du CNC sont accordées en fonction de la classification commerciale des jeux : or, les jeux pour les plus de 18 ans ne sont pas nécessairement des jeux pornographiques ou très violents. Au final, 50% des jeux ne peuvent bénéficier du soutien du CNC à cause de cela : le CNC devrait plutôt réunir une commission qui fera un travail d’analyse plus fine des dossiers. Des outils de financement à renforcer. Les besoins en fonds propres du secteur sont conséquents et les paliers des instruments tels que les FCPI ou FCPR sont trop bas ; de même le fonds de soutien du CNC devrait être doublé. On ignore trop souvent que le développement d’un jeu vidéo peut être très coûteux (17M€ pour Heavy Rain chez Quantidream) et que le secteur est une industrie de prototypage, où le produit doit être entièrement financé avant sa sortie. La capacité d’investissement est déterminante sur la capacité à produire un produit compétitif sur le marché. Peut-être le mécanisme des SOFICA pourrait-il être adapté à ce secteur ?
 
 <!-- p. 688 -->
-<!-- pied-page: 198 -->
 
 Le piratage et la fraude, deux phénomènes qui ne sont pas assez pris en compte par les pouvoirs publics. Alors que cela a été fait dans le secteur du cinéma et de la musique, aucune étude n’a été faite sur le piratage des jeux vidéo par la Hadopi. Or, il est couteux de protéger les œuvres et facile de les copier. De même, le jeu vidéo est le seul secteur exclu d’un système de compensation pour copie comme la copie privée : cela n’est pas logique. Par ailleurs, les acteurs n’ont aucun interlocuteur vers qui se tourner pour faire face à la fraude organisée alors qu’elle pourrait représenter 3 à 5% du chiffre d’affaire : cela doit changer. Un secteur qui exporte, mais qui pourrait bénéficier d'un coup de pouce supplémentaire pour exporter davantage. Le SNJV a développé un label « Le Game » pour que le secteur soit mieux identifié à l’international, mais l’attention portée à ce label par les pouvoirs publics semble être moins soutenue. C’est dommage, car cette visibilité est importante pour parvenir à nouer des partenariats avec des acteurs clés comme Facebook ou Apple. Pourquoi ne pas mettre en place un bureau export du jeu vidéo comme cela existe dans le domaine de la musique ?
 
 <!-- p. 689 -->
-<!-- pied-page: 199 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -14510,7 +13914,6 @@ INTERPRETES
 Audition du 17/10/2012 (vidéo) - Jean-Paul BAZIN, directeur général gérant - Xavier BLANC, directeur des affaires juridiques et internationales Une société civile au service des artistes. Fondée en 1959, la SPEDIDAM est une société de gestion collective des droits de propriété intellectuelle des artistes-interprètes qui compte 32 000 artistes associés. Les droits qu’elle gère proviennent, outre les perceptions au titre du droit exclusif, à parts sensiblement égales, des deux licences légales que sont la rémunération équitable (au titre de la diffusion radio, télévision, discothèques et lieux sonorisés) et de la rémunération pour copie privée sonore et audiovisuelle (les artistes perçoivent 25% de la RCP sonore et 33% de la RCP audiovisuelle). En 2011, les perceptions de la SPEDIDAM se sont élevées à quelque 37 M€. Après prélèvement des sommes destinées à l’action artistique et culturelle, ces perceptions ont été réparties directement au bénéfice de plus de 50 000 ayants droit. Bien qu'un champ de compétence ne soit pas aujourd'hui déterminé, l’ADAMI a pour membres essentiellement des artistes dits « principaux », tandis la SPEDIDAM représente toutes les catégories d'artistes interprètes, étant précisé qu’un même artiste peut alterner dans sa carrière des fonctions différentes (les 2 sociétés ont d’ailleurs 12 000 ayants droit en commun). Mettre fin à la spoliation des artistes sur les exploitations en ligne. Contraints par un rapport de force défavorable, les artistes interprètes cèdent par contrat l’intégralité de leurs droits exclusifs aux producteurs. Seuls ceux bénéficiant d’une notoriété importante obtiennent, en contrepartie de cette cession, un intéressement proportionnel sur les ventes physiques et l'exploitation numérique à la demande (royautés), d’un montant souvent dérisoire ; les autres reçoivent pour toute compensation une rémunération forfaitaire (le cachet) qui couvre à la fois le travail d’enregistrement et l’ensemble des formes d’exploitation sur supports physiques et également pour différents types de service à la demande, avec ou sans téléchargement. En conséquence, la quasi-totalité des artistes interprètes ne bénéficie pas de l’exploitation en ligne des œuvres musicales ou audiovisuelles. Pour y remédier, la SPEDIDAM préconise une gestion collective obligatoire des droits voisins, qui permettrait en outre d’assurer une égalité de traitement entre les plates-formes et les producteurs et faciliterait la tâche des plates-formes de musique en ligne en créant un « guichet unique ». A défaut de gestion collective, qui reste la solution idéale, la SPEDIDAM plaide pour une garantie de rémunération pour les artistes, indépendante de la cession des droits exclusifs au producteur, et qui serait perçue auprès des plates-formes et gérée par les sociétés de gestion collective. Pour la SPEDIDAM, « producteurs, plates-formes ou autres intermédiaires, il faut bien que quelqu’un rémunère les artistes pour l’exploitation de leurs travail », car « sans artiste, pas d’œuvre musicale ou audiovisuelle ». Concernant le webcasting, c’est-à-dire les radios musicales non interactives en ligne, la SPEDIDAM demande l’application du mécanisme de la rémunération équitable. Il n’y a aucune raison pour que ce mode de diffusion soit traité différemment de son équivalent hertzien. Cette différence de traitement est d’ailleurs contraire au droit communautaire. Faire cesser la répression contre les internautes. Les lois DADVSI et Hadopi ont privilégié une approche répressive inefficace et sans intérêt pour la rémunération des artistes, qui a contribué à dégrader l’image du droit d’auteur après des publics. La SPEDIDAM réitère sa proposition, formulée en 2005 avec les organisations de consommateurs, d’une licence globale ou culturelle reposant sur deux piliers : légalisation des échanges non marchands entre particuliers (« mise à disposition du public à des fins non commerciales » et téléchargement), compensation sous la forme d’un prélèvement sur les abonnements Internet à haut débit qui avait été évaluée pour le secteur musical à environ 5 € par mois (soit une perception annuelle d’environ 1,3 milliard d’euros, répartie entre ayants droit). Cette licence globale doit être obligatoire, un dispositif optionnel étant aujourd'hui ingérable. La SPEDIDAM ne croit pas que l’instauration d’une licence globale nuirait au développement d’une offre commerciale, dès lors que celle-ci offrira à l’usager des services enrichis (qualité des fichiers, éditorialisation, recommandation, partage, playlists, photos, alertes concerts…) que le partage non marchand de contenus « bruts » ne peut offrir. Elle rappelle que c’est l'absence initiale, puis la mauvaise qualité de l’offre légale (due aux exigences démesurées imposées par les majors) qui ont généré le « piratage », pas l’inverse. Ceux qui accusaient la licence globale de « dévaloriser la culture » en 2005 et 2006 sont les mêmes qui ont offert à la même époque un téléchargement gratuit de MP3 pour tout achat d’un paquet de lessive… Préserver la copie privée contre les appétits des fabricants et importateurs. La SPEDIDAM demande une « réponse politique » aux attaques répétées contre la rémunération pour copie privée, sous le prétexte de l’entrave au commerce. Supprimer cette rémunération, qui a su s'adapter aux nouveaux usages, n’aurait aucun effet sur le coût des appareils et supports d'enregistrements, et ne contribuerait qu’à « enrichir un peu plus les fabricants comme on l’a vu en Espagne ». La contractualisation de la copie privée dans le cadre de systèmes d'autorisations est une « fausse bonne idée » qui contredirait le principe même de l'exception pour copie privée. Pour un accès aux données gratuit en matière d'identification des enregistrements et des artistes. Le travail de perception et de répartition de la SPEDIDAM est rendu très difficile par la mauvaise qualité des relevés de diffusion fournis par les chaînes de télévision ou de radios. Ces relevés n’indiquent souvent que le titre et le nom de l’artiste principal, et c’est à la SPEDIDAM qu’il revient de rechercher l’ensemble des ayants droit. De ce point de vue, le numérique constitue une difficulté supplémentaire par rapport au monde physique dans lequel les artistes interprètes étaient identifiés sur la pochette du disque. La solution réside dans la définition d’un standard obligatoire s’imposant aux producteurs et aux diffuseurs, plus précis que celui imposé par la réglementation qui date de 1987, et à un accès aux bases de données correspondantes aux fins de gestion des droits. Centre national de la musique (CNM) : un mauvais procès. Au départ, la SPEDIDAM a exprimé ses réticences face à un projet conçu prioritairement pour soutenir l’industrie phonographique. Par la suite, le projet a été réorienté afin de mieux appréhender toute la chaîne de la musique, ce qui a conduit la SPEDIDAM à le soutenir et à signer l’accord-cadre de janvier 2012. Plus récemment, la SPEDIDAM a dénoncé le « mauvais procès » fait par certains (les producteurs notamment) à la ministre de la Culture : le gel du projet CNM est une mesure de bon sens liée à l’absence de financement sûr et pérenne, la taxe sur les services de télévision (TST) n’ayant pas été validée par la Commission européenne. Si les financements correspondants peuvent être trouvés, la SPEDIDAM participera avec intérêt à ce projet.
 
 <!-- p. 691 -->
-<!-- pied-page: 201 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -14531,7 +13934,6 @@ Audition du 12/10/2012 (audio)
 Le Syndicat des producteurs indépendants (SPI) regroupe 360 producteurs de l’audiovisuel et du cinéma qui sont des PME intervenant dans la production de courts et longs métrages cinématographiques, documentaires, fictions, et captations de spectacle vivant et de transmédias. Les adhérents du SPI ont produit des films tels que Le gamin au vélo des frères Dardenne, Grand prix à Cannes en 2011 ou Melancholia de Lars Von Trier. A l’avenir, qui financera quoi pour quel public et pour quels supports ? Le système de financement de la création par la diffusion existant est fragilisé de manière multiple : fragilisation de la taxe sur les distributeurs de service de télévision qui permet d’abonder le fonds de soutien du Centre national du cinéma, fragmentation des chaînes de télévision qui se traduit par une perte de revenus publicitaires pour les chaînes classiques alors qu’elles participent proportionnellement davantage au financement de la création que les nouvelles chaînes, remise en cause de la chronologie des médias qui est le socle de financement des films de long métrage... entre autres exemples de fragilisation du système mis en avant par le SPI. Les obligations d’investissement dans les œuvres se traduisent par un soutien insuffisant de la production indépendante audiovisuelle, et aboutissent à une bipolarisation des œuvres, entre œuvres haut de gamme et productions low cost. Le court métrage et le cinéma long métrage d’auteur notamment sont insuffisamment soutenus et diffusés alors même qu’ils constituent un terrain de renouvellement de la création et des talents important. Au final, selon le SPI, la production indépendante apparait menacée à court terme. Face à ce diagnostic préoccupant, quelles sont les pistes d’action à explorer ? Le SPI avait remis 50 propositions aux candidats à l’élection présidentielle de 2012 ( 50 propositions : Les propositions du Syndicat des producteurs indépendants aux candidats à l’élection présidentielle de 2012). Beaucoup de ces questions appellent une réponse au niveau européen, en matière de fiscalité notamment, mais certaines peuvent être appréhendées au niveau national. La lutte contre le piratage demeure essentielle car le piratage détruit la valeur des œuvres et donc détruira à terme la logique patrimoniale de la production ; néanmoins, au-delà du système actuellement mis en place avec la Hadopi, d’autres mesures, comme la fermeture de sites illégaux comme Megaupload, ont démontré leur efficacité. Si le développement de l’offre légale est essentiel, il faut que cette offre permette de faire remonter de la valeur aux ayants droit. Par exemple, pourquoi ne pas envisager l’instauration d’un minimum garanti aux ayants droit pour tout visionnage, y compris lorsqu’il s’agit d’un site de visionnage gratuit ou la mise en place de fenêtres d’exclusivité de diffusion, plus courtes dans le secteur audiovisuel, davantage liées à la part de financement de chaque diffuseur dans le projet et permettant de diversifier les financements ? Ce sont tous les moyens qui permettront d’assurer le pré-financement d’œuvres de qualité qui doivent être recherchés.
 
 <!-- p. 692 -->
-<!-- pied-page: 202 -->
 
 ###### SPQN : SYNDICAT DE LA PRESSE QUOTIDIENNE NATIONALE
 
@@ -14548,42 +13950,36 @@ Il est urgent de trouver un véritable modèle économique pour le développemen
 De nombreux éditeurs ou groupements d’éditeurs réclament donc, au nom de la neutralité technologique, que ce taux de TVA soit abaissé à 2,1%. Dans ce cas, on pourrait assister à une multiplication par 10, dans les 5 prochaines années, des ventes de contenu presse sur Internet. La vente de publicité. Le modèle publicitaire d’Internet connaît une véritable mutation qui renvoie au passé les modèles traditionnels de publicité sur les sites de presse et leur croissance à deux chiffres. Le marché publicitaire se structure aujourd’hui autour du ciblage : on cherche à toucher précisément des internautes de telle ou telle catégorie. De ce fait, les recettes publicitaires des producteurs de contenus se tarissent au profit des moteurs de recherche, des grands agrégateurs de contenus qui sont à même de faire ce ciblage quantitatif et qualitatif.
 
 <!-- p. 693 -->
-<!-- pied-page: 203 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 La presse sur le net s’efforce de multiplier les contenus en les rafraîchissant régulièrement. Or ce volume croissant d’informations permet de développer un marché publicitaire dont les producteurs de contenus eux-mêmes profitent peu, en tout cas insuffisamment. Le prix de la page, en termes de publicité, ne cesse de diminuer pour les éditeurs de presse alors même que le coût de production des contenus est de plus en plus élevé. Dans le même temps, les moteurs de recherche ont pu améliorer considérablement la qualité de leurs indexations, notamment grâce à l’inventaire et au renouvellement des contenus. Ce qui leur permet d’améliorer le ciblage publicitaire, et donc leur revenu par page. La situation est critique : au cours des dix dernières années, le chiffre d’affaire des moteurs a augmenté 4,5 fois plus vite que celui des sites d’informations. L’intervention de l’Etat. Cette évolution du marché publicitaire ne permettra bientôt plus aux éditeurs en ligne d’exercer leur activité. C’est pourquoi les éditeurs de presse, réunis au sein de l’AIPG, demandent à l’Etat de jouer son rôle de régulateur économique. Ils proposent de renoncer à leur droit d’autoriser ou de ne pas autoriser l’indexation de leurs contenus afin que l’information soit librement accessible à l’ensemble de la population. En contrepartie, pour leur participation à la chaîne de valeurs, les éditeurs souhaitent obtenir des moteurs de recherche une rémunération équitable. Il s’agit de reconnaître officiellement que l’indexation d’un grand nombre de contenus presse crée une valeur qui est exploitée commercialement par les moteurs en insérant de la publicité. Les moteurs de recherche sont les plus grosses régies du monde. L’un d’entre eux est en passe de devenir la première régie publicitaire française. La loi créerait ainsi un nouveau droit voisin au droit d’auteur qui protégerait les éditeurs de presse en ligne et les agences de presse pour l’indexation systématique de leurs contenus. Cela permettrait aussi à de nouvelles entreprises de presse de démarrer leur activité et donc de développer le pluralisme de l’information sur Internet. Cette loi, proprement française, comparable à la licence légale pour la diffusion des œuvres à la radio, pourrait être votée et mise en œuvre aisément puisqu’elle entrerait dans le champ du droit d’auteur non harmonisé au niveau européen.
 
 <!-- p. 694 -->
-<!-- pied-page: 204 -->
 
 ###### SRF : SOCIETE DES REALISATEURS DE FILMS
 
 Audition du 10/12/2012 (audio) - Jean-Jacques JAUFFRET, co-président - Cyril SEASSAU, délégué général - Pauline DURAND-VIALLE, délégué-adjointe - Michel ANDRIEUX, membre du bureau En 1968, une vingtaine de réalisateurs, dont Jacques Rivette, Robert Bresson, Claude Berri et Jacques Rozier créent la Société des réalisateurs de films. La SRF est une association qui fédère actuellement plus de 200 réalisateurs de court et de long métrage, de fiction et de documentaire. La SRF participe à l’ensemble des négociations et des réflexions du secteur cinématographique. Elle est membre actif dans les instances professionnelles et officielles, notamment dans les commissions du CNC, les conseils d’administration (Unifrance et Festival de Cannes) et dans les associations professionnelles. Deux festivals sont organisés sous l’égide de la SRF : la Quinzaine des réalisateurs à Cannes et les Rencontres européennes du moyen-métrage de Brive. Après avoir rappelé les bouleversements du numérique sur le secteur cinématographique, la SRF a notamment abordé les enjeux de la gestion collective à l’ère numérique, de l’offre légale et de lutte contre le piratage ainsi que ceux relatifs à la chronologie des médias. La gestion collective à l’ère numérique : besoin d’une transparence accrue et d’un encadrement du droit d’auteur. En matière de gestion individuelle des droits, les réalisateurs sont insuffisamment avertis de la cession des droits sur leurs films par les producteurs dans le cadre de leur gestion de catalogue aux sites de vidéo à la demande. En matière de gestion collective, si la gestion des droits en matière audiovisuelle est très vertueuse, en revanche, la gestion des droits relatifs à la diffusion sur Internet apparait pour le moment moins transparente pour les réalisateurs : les retours sur l’exploitation de l’œuvre sont très faibles et les réalisateurs ne savent pas, selon les accords passés avec YouTube ou DailyMotion, sur quelle base la répartition des droits sera établie. De nouvelles pratiques se développent sans régulation, ce qui ne permet pas de garantir les droits. En matière de vidéo à la demande, il faudrait développer un système de gestion collective de rémunération des droits d’auteur avec une part fixe et une part proportionnelle au prix et à la fréquentation, la rémunération devant être régulièrement réévaluée pour tenir compte des usages. En matière de télévision de rattrapage, il faudrait également établir un système de rémunération composite avec une part fixe et une part variable. Enfin, il faudrait mieux réguler la diffusion numérique afin de garantir le respect du droit moral et donc de l’intégrité de l’oeuvre, y compris du générique. De même, s’agissant des obligations de diffusion, en matière de télévision de rattrapage, celles-ci devraient être calculées en dehors des obligations linéaires des chaînes de télévision. Le développement de l’offre légale, un point incontournable et indissociable de la lutte contre le piratage. La numérisation des œuvres est un enjeu central pour la diversité, et les pouvoirs publics ont un rôle clé à jouer dans ce domaine pour lancer le mouvement en mettant à disposition des œuvres sur les sites de la BNF, de l’INA ou de la Cinémathèque par exemple, ou encore en soutenant les actions de médiation qui sont indispensables au maintien de la diversité pour guider le public dans un contexte d’hyperoffre. Le volet répressif de la lutte contre le piratage en effet ne suffit pas, même s’il importe également de responsabiliser davantage les hébergeurs ainsi que les annonceurs publicitaires. La pédagogie est un élément
 
 <!-- p. 695 -->
-<!-- pied-page: 205 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 clé de la lutte contre le piratage (« pourquoi ne pas envisager des messages plus positifs, remerciant les internautes lorsqu’ils consomment légalement des œuvres en ligne ? ») et l’éducation aux médias des plus jeunes en est un élément à ne pas négliger. De même, pour favoriser la diversité, il faudrait revoir le décret relatif aux services de médias audiovisuels à la demande (décret SMAD du 14 novembre 2010), dont le niveau déclencheur d’obligations (10 M€ de chiffre d’affaire) est trop bas et rend le dispositif inefficace. Chronologie des médias : oui à l’expérimentation, mais de manière encadrée et évaluée. La SRF défend la chronologie des médias, dispositif moderne de mutualisation des moyens au sein du secteur du cinéma et de l’audiovisuel, que nombre de pays envient à la France. Les expérimentations peuvent être intéressantes, mais leurs effets doivent être évalués à plus grande échelle et les pratiques encadrées afin que l’expérimentation ne devienne pas la règle. Il faut notamment protéger la salle, qui doit demeurer la première fenêtre d’exposition des films. Pourquoi ne pas mettre en place une sorte de commission de suivi des accords de 2009 sur la chronologie des médias ?
 
 <!-- p. 696 -->
-<!-- pied-page: 206 -->
 
 ###### SRI : SYNDICAT DES REGIES INTERNET
 
 Audition du 10/01/2013 (audio) - Eric ADERDOR, président - Marie DELAMARCHE, directrice générale Présentation du Syndicat des régies Internet. Le SRI représente aujourd'hui une trentaine de régies comme Microsoft, Le Figaro, Le Monde, Horyzon Média, Pages Jaunes, Yahoo, TF1, soit un panel de régies et d’intérêts complémentaires. Il totalise à peu près 80% des émissions publicitaires en France et travaille avec les agences media (Havas-digital, Publicis, etc.) et un certain nombre d'annonceurs. A la différence de Google, qui fait du search ou lien sponsorisé et regroupe 95 à 97% de ce marché, le SRI représente près de 80% des investissements publicitaires sur le display. Le secteur de la publicité, encore fragile, ne doit pas être taxé. Il convient d’identifier la valeur là où elle est créée. Le poids de l'Internet dans le marché publicitaire demeure encore assez faible en France comparé au Royaume-Uni ou aux Etats-Unis où l'e-publicité a dépassé la publicité dans la presse au 3ème trimestre 2012. Le marché du display est encore assez peu mûr, atomisé par la multiplicité des petites régies, à la différence du search caractérisé par sa concentration (Google). Il ne faut pas taxer la publicité Internet pour subventionner d'autres secteurs, car ce n'est pas un marché encore stabilisé ; il reste fragile, atomisé, en mouvement. Il ne s’agit pas d’isoler la France. La taxe proposée par le sénateur Marini ne répond pas à l'objectif initial ; elle rate sa cible en frappant les plus petits acteurs. La nouvelle version de cette taxe, simpliste, ne répond pas aux vraies difficultés. La véritable problématique est aujourd’hui le fait que Google, avec plus d’un milliard d’euros de chiffre d’affaire en France ne paye que 5 millions d’euros d’impôt. L’équité fiscale, c’est qu’un acteur comme Google soit soumis aux mêmes règles que les autres. L’approche de la mission Colin et Collin est celle à suivre : il convient d’identifier où la valeur est créée. Il faut éviter la délocalisation et la perte d'attractivité de la France. Il ne faut pas isoler la France, dans une dynamique de l'Internet qui contribue très largement au partage de la culture et des contenus. Aujourd'hui, alors que les acteurs peuvent opérer depuis d'autres pays, il est très compliqué de savoir d'où viennent les revenus, où ils sont générés, quels sont les montages financiers et qui en profite. Si l’équité fiscale est une question majeure, celle de la valeur sur Internet, difficile à identifier, l’est tout autant. La croissance du secteur digital est un gros contributeur de la croissance en France, de la création d'emplois. Il ne faut pas fragiliser les petits acteurs qui n'ont pas atteint la taille critique. Il ne faut pas fragiliser la publicité qui a permis la démocratisation de la culture. Il convient de ne pas stigmatiser la publicité dont le modèle demeure encore aujourd’hui fragile. La publicité a permis le développement d’un modèle de gratuité des contenus et ainsi, la démocratisation des contenus et l’émergence d’artistes. Sans publicité, l’Internet ne se serait pas développé ainsi. S’il existe des modèles vertueux comme celui de Deezer, Google a atteint par son modèle d’indexation une position dominante dangereuse car non réglementée. L’opération menée en par Free en janvier 2013 consistant à bloquer la publicité constitue une atteinte à la neutralité de l’Internet particulièrement dangereuse pour le modèle de la gratuité. Des opérations isolées de ce type font peser des risques sur tout l’écosystème numérique. Le circuit de placement et le rôle respectif de l’annonceur, de l’agence média de la régie, dans le choix d’un support. L’annonceur définit sa cible avec l'agence média, qui définit à son tour le media planning et fait appel à des régies publicitaires. Si l'annonceur connaît en principe la totalité des sites sur lesquels sa publicité est diffusée, le modèle particulier de l’adexchange ne permet pas de connaître avec précision l’ensemble des sites
 
 <!-- p. 697 -->
-<!-- pied-page: 207 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 sur lesquels la publicité est diffusée. Les régies peuvent néanmoins donner en amont des garanties à l'annonceur (brand safety) lorsque celui-ci le demande, sur une base contractuelle. Le SRI a en outre défini une charte qualité excluant les sites contrefaisants ou les sites pornographiques. S’il existe des dispositions légales (chartes de bonnes conduites de l’ARPP) tendant à encadrer la diffusion des publicités, le SRI s’engage en outre dans le développement de bonnes pratiques (autorégulation, concertations avec l’inter-profession). La maîtrise réelle de la chaîne de diffusion de la publicité, compte tenu de la jeunesse du secteur, demeure néanmoins parfois encore sujette à certaines dérives. Le SRI n’est pas défavorable à l’idée d’une black list des sites contrefaisants.
 
 <!-- p. 698 -->
-<!-- pied-page: 208 -->
 
 ###### BERNARD STIEGLER : PHILOSOPHE, SPÉCIALISTE DES TECHNOLOGIES NUMÉRIQUES. DIRECTEUR
 
@@ -14592,14 +13988,12 @@ sur lesquels la publicité est diffusée. Les régies peuvent néanmoins donner 
 Audition du 20/12/2012 (audio) Nous vivons un changement de système technique, de portée hors normes, plus profond que l'apparition de la société industrielle. C'est un nouveau stade de l'industrie, qui bouleverse jusqu’au fonctionnement de l'intellect. Face à cette transformation foudroyante, le système social (droit, fiscalité, éducation...) tarde structurellement à se transformer. Le marché est par construction conservateur, car il est dominé par des acteurs qui ont intérêt à préserver leurs rentes de situation. L'action publique doit donc prendre en compte deux temporalités différentes, et envisager à la fois des ajustements au système actuel, la construction d’un nouveau système à horizon dix ou vingt ans, et un chemin critique, avec des jalons intermédiaires, pour y parvenir. La rencontre entre industries culturelles et industries numériques met aux prises des modèles top-down et bottom-up. Le vrai sujet n'est pas la lutte contre le piratage, mais la construction d’un nouveau système basé sur la composition des tendances qu’ils incarnent et sur la mise en place des processus dynamiques nécessaires à cette construction. Il s’agit non seulement d’un sujet culturel mais également d’un enjeu de redressement industriel et de rayonnement international. Les « industries éditoriales » (notion plus large que celles d’industries culturelles) surdéterminent aujourd’hui l'économie. Parmi les questions soulevées par la transformation numérique, on peut citer le rôle et le modèle économique de l’audiovisuel public, qui doivent être redéfinis ; une piste pourrait être de réorienter l'activité de France Télévisions vers l'éditorial, notamment dans le champ universitaire (financement de thèses qui analyseraient la mutation des différentes disciplines universitaires tout en prototypant des démarches éditoriales nouvelles liées au numérique, entre littérature numérique grise et éditions pour le secteur scolaire et le grand public). Il faut aussi repenser le rôle du numérique dans la construction des savoirs et dans l’enseignement, en commençant par l’enseignement supérieur ; il faudrait pour cela lancer un vaste programme de thèses dans toutes les disciplines. La question des normes et des formats de données est cruciale ; la valeur d’usage d’une société comme Google repose sur le marché de la publicité de masse « customisée » de façon chirurgicale. Les technologies de distribution par annotation et de recherche contributive pourraient permettre de construire à l'échelle européenne des modèles alternatifs à Google, qui demeure celui de l’audimat, et de dépasser les risques entropiques mis en évidence par Frédéric Kaplan. Malheureusement, ceux qui réfléchissent à ces modèles alternatifs ne sont pas, aujourd’hui, en mesure de convaincre les décideurs politiques et économiques. Une autre piste intéressante est fournie par le concept de recherche - action (Kurt Lewin). Il s’agit d’associer le sujet de la recherche à la recherche elle-même, et de développer une intelligence collective pour créer des processus féconds. Ce concept a fait ses preuves dans le domaine de la politique économique (en Norvège notamment) comme de la pratique managériale. Dans une période de transition entre un modèle industriel caduc et un autre qui émerge, le rôle de l'Etat est d’ouvrir des perspectives d’investissement à long terme fondées sur des intérêts publics majeurs (telle l’éducation, qui devrait devenir un chantier d’investissement au service d’une industrie éditoriale très menacée) sur la base d’une analyse des tendances évolutive profondes du système technique, ce qui suppose de faire de la prospective (et non de la futurologie) et de lier recherche dans le domaine du numérique, éducation, culture et politique industrielle. « La meilleure façon de prédire l'avenir, c'est de l'inventer ».
 
 <!-- p. 699 -->
-<!-- pied-page: 209 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 Lorsque l’innovation se produit à la vitesse foudroyante qu’elle connaît avec le numérique, le modèle schumpéterien devient autodestructeur et la destruction créatrice devient une « destruction destructrice » qui génère de la spéculation et épuise les ressources, humaines notamment. Les modèles contributifs, illustrés par le mouvement du logiciel libre, peuvent fournir une alternative crédible. Il faut en outre mieux tenir compte des externalités positives, qui viennent au cœur de l’économie; par exemple, c’est le niveau élevé d’éducation de la population et la démocratisation de l’accès à l’Internet haut débit qui permet à Google de générer un chiffre d’affaires important en France. La fiscalité du numérique doit dès lors être pensée avant tout en vue de valoriser ces externalités. Le droit d’auteur reste pertinent, tant dans sa dimension patrimoniale que morale, mais il doit être rénové car les nouvelles technologies font muter son « organologie ». Au droit d’auteur sont attachés des régimes sociaux, des institutions, des liens d’appartenance… L’opposition entre professionnels et amateurs, portée notamment dans le discours syndical, est caricaturale : les grands artistes étaient presque tous des amateurs, venus au professionnalisme par accident. Il faut développer la notion de propriété collective, qui est féconde dans le domaine social. Nous allons vers une économie de contenus et une société de savoirs. C’est l'ensemble du schéma de production de valeur qu'il faut repenser. Le couple même valeur d’usage/valeur d’échange ne suffit plus à penser cette économie. L’usage, c’est ce qui s’use. Les œuvres et les savoirs ne s’usent pas : il faut concevoir une valeur pratique au-delà de la valeur d’usage, qui nécessite une autre conception des chaînes de valeur. Les nouvelles industries culturelles sont un laboratoire pour tous les autres secteurs, car ce qui s'y joue aujourd'hui va se propager dans l’ensemble des sphères de l’économie.
 
 <!-- p. 700 -->
-<!-- pied-page: 210 -->
 
 ###### SYNDEAC : SYNDICAT NATIONAL DES ENTREPRISES ARTISTIQUES ET CULTURELLES
 
@@ -14612,28 +14006,24 @@ Audition du 22/01/2013 (audio) - Alain HERZOG, directeur
 Présentation du Syndeac. Crée en 1971, le Syndeac compte 366 adhérents, parmi lesquels la quasi-totalité des centres dramatiques, centres chorégraphiques nationaux, scènes nationales, certaines scènes conventionnées ou scènes de musiques actuelles, ainsi que des festivals. Les équipes artistiques avec ou sans lieux représentent presque la moitié des adhérents du syndicat : compagnies chorégraphiques, dramatiques, lyriques, musicales, des arts de la rue ou du cirque. Le Syndeac a récemment ouvert ses statuts aux entreprises travaillant dans le domaine des arts plastiques et graphiques. Le Syndeac représente des structures très diverses assumant des missions de service public, toutes subventionnées souvent à partir de financements croisés. Ces structures sont aujourd’hui particulièrement fragilisées. Une majeure partie des adhérents du Syndeac s’est approprié les nouvelles technologies de l’information tant dans le processus de création que dans le rapport au public. Le spectacle vivant et l’exception culturelle. Si le spectacle vivant bénéficie d’une forte capacité de structuration et de rassemblement que le développement du numérique ne pourra remplacer, il convient aujourd’hui de trouver les outils qui permettent l’adoption de politiques culturelles et la prise de risque dans le cadre de la révolution numérique. A cet égard, il convient de rappeler les principes qui fondent l’exception culturelle pour le spectacle vivant. Le Syndeac demande l’affirmation et l’actualisation des labels nationaux étendus à de nouvelles structures, en inscrivant et en pérennisant la place des artistes au cœur des réseaux de production et de diffusion artistiques. La spécificité de ce secteur implique en outre une fiscalité adaptée et des taux de TVA réduits. Le régime d’indemnisation d’assurance chômage propre à ces emplois doit être impérativement sauvegardé. Au niveau européen, la spécificité des services culturels devrait être mieux prise en compte en réaffirmant l’exclusion du secteur de la culture du champ de la concurrence. Afin de consolider le financement du secteur public de la création, le Syndeac, outre la sanctuarisation du budget du ministère de la Culture, propose la création de fonds complémentaires destinés aux opérateurs publics : une taxe sur les jeux en ligne et la Française des Jeux, une taxe sur les chantiers publics particulièrement pour les créations « in situ », une taxe sur les fournisseurs d’accès Internet pour rétribuer l’ensemble des « fournisseurs de contenus » dans le domaine du spectacle vivant, du cinéma et de l’audiovisuel, des arts plastiques, de l’écrit. Enfin, il convient d’asseoir la place des producteurs de spectacle vivant qui doivent se trouver à égalité avec les professionnels de l’Internet et associés à toutes les négociations liées au spectacle vivant. Dans ce cadre, il paraît nécessaire de revenir sur la réforme du COSIP afin d’intégrer la reconnaissance des contenus du spectacle vivant. S’agissant du secteur particulier des arts plastiques, alors même que celui-ci alimente largement la diffusion numérique, l’économie de sa diffusion sur Internet n’est pas suffisamment structurée. Profondément affecté par le numérique, le secteur des arts plastiques souhaite que les plates-formes du web ne s’approprient pas les revenus générés pas cette plus grande diffusion permise par le net. A cet égard, le secteur des arts plastiques souhaite que des métadonnées fiables permettent la traçabilité des œuvres, que soient clarifiées et harmonisées les procédures de recouvrement des œuvres et que soit menée une étude spécifique sur ce secteur à l’ère numérique. Le Spectacle vivant et le numérique. Le numérique constitue une chance et un enjeu primordial pour les artistes, la création contemporaine et les usagers. De nombreux artistes se sont rapidement saisis des
 
 <!-- p. 701 -->
-<!-- pied-page: 211 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 nouvelles technologies pour engager un travail sur leurs implications dans le champ de la création. L’intégration de ces techniques à leur travail a dans certains cas révolutionné l’écriture même de la scène, à travers des usages plurimédias. Internet permet au spectacle vivant d’aller à la rencontre d’un public plus large et pour qui l’accès au théâtre pouvait être difficile. Les moments de diffusion en streaming, qui élargissent la diffusion des œuvres, peuvent ainsi être des moments privilégiés pour le public, créant un autre rapport à la représentation en direct. A cet égard, si les exemples de diffusion en streaming de spectacle vivant sur grand écran ou dans les salles de cinéma, en simultané ou en différé, peuvent questionner la mise en place d’une éventuelle chronologie des médias, le secteur doit assumer ces multidiffusions et se les approprier tout en incitant les usagers à la découverte de la relation directe avec les artistes. Les sites et les réseaux sociaux sont également devenus un outil incontournable de présentation d’une saison artistique ou d'un projet artistique, mais également de transmission et d’échanges direct avec les spectateurs. Le spectacle vivant peut constituer une valeur ajoutée à la télévision et à Internet comme le prouvent des avancées positives telles qu’ARTE Live Web pour la diffusion d’un spectacle vivant en direct ou la plate-forme Numéridanse dédiée au spectacle vivant. Le Syndeac souhaite que soit créée une chaîne de télévision exclusivement dédiée au spectacle vivant dans toute sa diversité. Les cahiers des charges de l’ensemble des chaînes de télévision publiques doivent en outre inclure des obligations de programmation du spectacle vivant plus qualitatives qu'aujourd'hui. Enfin, s’agissant de la question de l’instauration d’un droit voisin en faveur des producteurs de spectacle vivant, cette proposition est actuellement en cours de discussion au sein du Syndeac. Un avenir numérique à impulser. Si le processus de rencontre entre le numérique et le spectacle vivant continue à être élaboré, des dispositifs restent à inventer avec les acteurs du spectacle vivant. Bien que le secteur ne soit pas encore totalement impacté, il pressent certaines transformations des relations entre les créateurs, les producteurs et les usagers. Il s’agit, au regard de ce que l’on peut deviner et des difficultés rencontrées par d’autres secteurs, d’anticiper pour mieux prévenir. A cet égard, la captation de spectacles à des fins de diffusion ou archivage doit être davantage sécurisée et rémunérée. Il convient pour cela de développer rapidement dans ces domaines une politique d’éducation artistique en France, qui englobe aussi le rapport des jeunes en tant qu'utilisateurs des nouvelles technologies de l'information et de la communication.
 
 <!-- p. 702 -->
-<!-- pied-page: 212 -->
 
 ###### TERRA NOVA : THINK THANK PROGRESSISTE INDÉPENDANT
 
 Audition du 13/11/2012 (audio) - Nelly FESSEAU, coordinatrice des pôles « Culture » et « Numérique », co-présidente du rapport « Numérique : renouer avec les valeurs progressistes et dynamiser la croissance » (rendu le 15 octobre 2012) Le Numérique ou le passage d’un outil à un système modifiant l’ensemble de l’écosystème classique des biens culturels. L’émergence de l’outil numérique constitue une véritable révolution pour nos sociétés, et sa puissance n’est plus à démontrer. L’objet de ce rapport est de présenter les différentes réponses que le numérique peut apporter aux problèmes actuels, afin de redresser la France. Trois principaux axes sont ainsi développés : la nécessité d’oser de nouveaux modèles, la nécessité de mener une politique volontaire de développement du domaine public, la nécessité d’accompagner les mutations de la culture. Le Numérique est la clé de la croissance et du progrès. Alors que la France est aujourd’hui la cinquième puissance économique mondiale en PIB, elle se situe à la 20ème place dans le domaine du numérique, en recul de 5 places entre 2009 et 2010. Pourtant, le numérique permet de retrouver la croissance, en s’appuyant notamment sur les PME innovantes. Pour que le numérique puisse être une source durable de croissance économique pour la France, il importe d’encourager l’innovation en créant un environnement favorable à l’expansion de l’industrie numérique : inciter à l’innovation en associant tous les acteurs du numérique, favoriser un écosystème du numérique européen, financer autrement l’innovation numérique. Oser de nouveaux modèles adaptés à la nouvelle économie immatérielle. Avec l’économie immatérielle engendrée par le numérique, la valeur n’est plus créée par les biens physiques mais par le savoir. Pour réussir la bataille de la connaissance, la France doit promouvoir de nouveaux modèles de propriété intellectuelle et repenser l’économie de la culture pour faire la part du marchand et la part du public. Les modèles de propriété intellectuelle doivent s’inspirer de l’exemple français de réussite dans le domaine des services informatiques. Pour permettre le développement du secteur de l’édition logicielle, la France devra privilégier la mise en place d’écosystèmes mixtes, ouverts, interopérables et accompagner l’usage des logiciels libres. D’une manière générale, il s’agira de rendre possible le développement des nouveaux modèles de propriété intellectuelle portés par le secteur de l’innovation ouverte, avec le « logiciel libre » (OpenSource), le « matériel libre » (OpenHardware), ou encore les « données libres » (OpenData). Non rival, le bien numérique appelle en outre un changement de paradigme et la distinction du marchand et du public. Un modèle économique adapté ne pourra aller à l’encontre des pratiques d’échange naturelles entre individus. Alors que la diffusion crée de la demande, il est nécessaire de développer l’offre légale. A cet égard, il conviendra d’une part de mettre en place un véritable plan de soutien pour les industries françaises et européennes pour la création de plates-formes B2B et par extension B2C sur lesquelles une offre culturelle complète devra être proposée, et d’autre part d’adapter la gestion des droits d’auteurs et droits voisins dans le secteur numérique marchand, en faisant le choix de la gestion collective pour répondre aux nouveaux défis posés par le numérique. Il conviendra de donner un signal d’ouverture en poussant les sociétés de gestion collective à accepter des artistes ayant fait le choix d’utiliser des licences libres, à l’instar de la SACEM. L’usage hors marché devra faire l’objet de conditions particulières via la mise en place d’un mécanisme de financement a priori forfaitisé et globalisé permettant la création d’un droit positif d’usage. Dans tous les cas, il s’agira de promouvoir le droit existant là où il est applicable et légitime et un nouveau droit là où il n’est plus réaliste. L’ensemble des partenaires du numérique devront travailler ensemble à la définition
 
 <!-- p. 703 -->
-<!-- pied-page: 213 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 d’une licence d’usage « hors marché » applicable qui permettra de garantir la juste rémunération des créateurs, en conformité avec la convention de Berne et en lien avec la Commission européenne. La définition d’une telle licence pourrait passer ou par la création d’une nouvelle exception au droit exclusif, laquelle devra passer le test des 3 étapes –une étude d’impact serait à cet égard nécessaire-, ou par la mise en place d’une contribution créative, laquelle ne serait plus perçue comme une compensation mais comme un soutien à la création. Il conviendra enfin de légiférer pour arrêter l’action répressive de la Hadopi et redévelopper au sein de la CNIL, garante des libertés individuelles, des missions de suivi de l’usage des œuvres. Reconstruire le collectif en menant une politique volontaire de développement du domaine public. L’objectif de la culture est sa large diffusion, la mise à disposition de tous de l’accès aux savoirs, aux œuvres et à leur compréhension. La France doit valoriser la contribution de tous à l’extension du domaine public et promouvoir le développement du domaine public, à l’instar de certains de ces partenaires européens comme le Rijksmuseum d’Amsterdam. Elle pourrait conditionner les aides publiques culturelles à la contribution au domaine public et encourager une refonte des droits d’auteur dans une optique de réduction de la durée des droits. Accompagner les mutations de la culture au bénéfice d’une politique de rénovation du service public. Les politiques publiques immatérielles peuvent être repensées, particulièrement dans les domaines de la santé, de la culture et de l’éducation. La France doit refonder sa politique culturelle sur de nouvelles bases et selon trois objectifs : poursuivre et consolider le développement de l’offre numérique proposée par les opérateurs culturels, en intensifiant notamment la numérisation du patrimoine écrit et cinématographique et en limitant fortement les clauses d’exclusivité d’exploitation des contenus numérisés ; accompagner les industries culturelles dans leur mutation numérique, en engageant dès à présent une réflexion sur l’adaptation du cadre juridique en vigueur dans le domaine audiovisuel ; favoriser la création numérique en favorisant l’interdisciplinarité par un décloisonnement des secteurs traditionnels.
 
 <!-- p. 704 -->
-<!-- pied-page: 214 -->
 
 ###### TF1
 
@@ -14656,7 +14046,6 @@ TF1 est une chaîne de télévision généraliste nationale privée, disponible 
 - La crise économique, enfin, frappe aussi le secteur. 2012 a été une mauvaise année, 2013 sera certainement pire. De 2005 à 2011, le volume de fictions françaises produites a ainsi baissé de 16 %, leur financement de 14%. Le secteur de la production audiovisuelle exporte peu (contrairement aux secteurs allemand ou anglais). TF1 a perdu 250 M€ de chiffre d'affaires depuis 2007 et des plans d'économies du même ordre de grandeur sont prévus. « Nous sommes des nains industriels », que ce soit en termes de capacités d'investissement ou de capitalisation boursière. L’exception culturelle a pris une tournure « absolument catastrophique ». « Tout change, sauf la réglementation ». La France possède la réglementation la plus contraignante d’Europe : alors que la plupart des autres pays européens se sont alignés sur la réglementation proposée par la directive SMA, à des modifications près, la France a cumulé tous les amendements possibles, aux effets anti-économiques. Si la France pouvait s’accommoder de cette situation dans les années 90, à une époque où le secteur était limité à quelques acteurs nationaux, une « révolution réglementaire » est devenue nécessaire, face à la concurrence internationale imposée dans l’univers numérique. TF1 demande aux pouvoirs publics de « libérer l’initiative ». A cette fin, il faut d’abord « en finir avec le mur de Berlin » mis en place par les décrets Tasca, qui sépare diffuseurs et producteurs, alors que ces métiers sont appelés à converger. Les chaînes devraient pouvoir prendre une part plus importante du capital d’une société de production (par exemple 49%). Les parts de coproduction devraient aussi être rééquilibrées : les chaînes se retrouvent injustement expropriées des œuvres qu'elles financent. Certains producteurs de cinéma sont ouverts à ces évolutions. Pour donner au secteur les moyens de créer une industrie de la fiction qui fournisse des produits intéressants et exportables, il faudrait aussi :
 
 <!-- p. 705 -->
-<!-- pied-page: 215 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -14687,7 +14076,6 @@ Mission Culture – Acte II Synthèses des auditions
 - Le piratage de contenus culturels en ligne est « la gangrène du secteur audiovisuel ». Tous en souffrent, sauf les fournisseurs d’accès, les hébergeurs et les moteurs de recherche. Les FAI devraient avoir l’obligation de bloquer les sites identifiés comme pirates et les moteurs de recherche déréférencer les liens vers ceux-ci. TF1 est déterminé à combattre le piratage, afin de protéger les auteurs, les ayants droit et, « subsidiairement », les diffuseurs. TF1 est d’ailleurs le seul groupe de télévision à avoir attaqué YouTube et DailyMotion en justice. Une manière efficace de lutter contre le piratage est de marquer les contenus, afin de mieux les suivre sur Internet. TF1, qui a passé des accords avec l’INA et Google sur ce point, marque systématiquement les œuvres diffusées sur son antenne. Pour les films, ce marquage devrait être effectif dès la sortie en salle. Toutefois, les producteurs n’ont pas toujours les moyens de financer cette opération. TF1 suggère qu’une partie de l’effort financier public soit déporté de la numérisation vers le marquage et que soit mis en place, sous l’égide du CNC, un groupement d’intérêt public dont la fonction essentielle serait d’assurer le marquage de toute œuvre agréée par le CNC. Google a certes pris des initiatives louables en développant le système Content ID, mais elles ne sont pas à la hauteur des enjeux. Google n’est « pas encore dans une dynamique très positive et proactive de déréférencement ». TF1 a été obligé de mettre en place une cellule de veille afin de suivre les contenus et d’en demander le déréférencement le plus tôt possible. En toute hypothèse, TF1 n’est pas intéressé par la possibilité de monétisation offerte par Google : « Certains peuvent être tentés de déjeuner avec le diable avec une longue cuiller. Mais le diable reste le diable». « Maintenant, si Google rentre dans un système régulé, bienvenue au club ! ».
 
 <!-- p. 706 -->
-<!-- pied-page: 216 -->
 
 ###### UFISC : UNION FEDERALE D'INTERVENTION DES STRUCTURES CULTURELLES
 
@@ -14696,14 +14084,12 @@ Audition du 16/01/2013 (audio)
 - Philippe BERTHELOT, président - Serge CALVIER, secrétaire général - Patricia COLER, déléguée générale Présentation de l’UFISC. L’Union fédérale d'intervention des structures culturelles (UFISC) rassemble 16 organisations professionnelles d’employeurs dans le champ artistique et culturel qui sont à la fois des fédérations, réseaux et syndicats dans le champ du spectacle vivant, du spectacle enregistré ou des arts plastiques. L’UFISC regroupe ainsi quelques 2500 structures artistiques et culturelles sur l’ensemble du territoire, lesquelles développent des activités et des actions autour de la création, de la production, de la diffusion, de l’accompagnement de pratiques et de l’enseignement. L’UFISC s’est construite sur l’affirmation d’une autre économie qui s’appuie sur des principes démocratiques, comme la défense de l’intérêt général et le principe de non-lucrativité, et des principes de coopération et de solidarité tant internes qu’externes aux structures. L’UFISC s’attache à réinterroger sans cesse ce qui fait l’intérêt général pour les arts et la culture. Internet, un nouvel espace public de plus en plus privatisé, interrogeant les termes de l’intérêt général. L’espace public immatériel incarné par les nouvelles technologies tend à être progressivement privatisé par la concentration de certains grands acteurs, alors qu’il prend une place grandissante dans les pratiques culturelles de tous. Espace de liberté de création et d’expression, cet espace devrait être celui de tous, et l’art et la culture doivent y être aussi un enjeu public, une affaire publique, l’affaire de tous. L’enjeu réside alors dans la définition de la notion d’intérêt général, plus large que celle d’exception culturelle. En effet, l’exception culturelle, dans une approche parfois protectionniste, tend à se limiter à des principes de régulation de la diversité des œuvres. Alors que cette notion recouvre une approche plus commerciale ou concurrentielle, la construction de l’intérêt général doit se fonder plutôt sur le terrain des droits fondamentaux des personnes. C’est pourquoi les services d’intérêt général au niveau européen constituent une politique déterminante qui doit être investie plus fortement. Il faut en effet être vigilant à ce que l’Europe de la culture ne se construise pas uniquement sous un angle marchand et concurrentiel. De la même façon, le partenariat politique avec les initiatives privées citoyennes doit être consolidé et non ramené uniquement à une logique économique dérogatoire de la prestation concurrentielle, comme actuellement définie à travers les SIEG (services économiques d’intérêt général) et les règles techniques du paquet Almunia. Reconnaître la pluralité des modèles économiques et asseoir une régulation adaptée au numérique. Alors que l’approche des acteurs est généralement fondée sur les seuls mécanismes de marché concurrentiel qui conduisent inévitablement à des phénomènes de concentration, l’UFISC souhaite que soit reconnue l’existence d’une économie plurielle des modèles, c’est-à-dire l’existence de plusieurs modalités d’entreprenariat, dont celui de l’économie sociale et solidaire. L’exception culturelle à l’ère numérique réside aussi en outre dans la reconnaissance de la dimension « amateur », au sens du non lucratif et du non monétaire, qu’il convient d’intégrer pleinement dans la reconnaissance de droits. Réinterroger les droits à l’ère numérique. L’exception culturelle à l’ère numérique interroge la problématique des droits fondamentaux, dont notamment celui de la propriété intellectuelle. Avant même de s’intéresser aux outils permettant de préserver ou repenser les intérêts de chacun, lesquels réintègreront systématiquement des monopoles, il convient de redéfinir les fondements mêmes de la propriété au regard des droits fondamentaux qui font « société », « intérêt général » et « bien commun ». Ensuite pourra être défini le
 
 <!-- p. 707 -->
-<!-- pied-page: 217 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 mécanisme de régulation adapté. La réorchestration du droit de la propriété intellectuelle doit reconnaître que la culture est avant tout un bien commun de l’humanité (selon la déclaration de l’Unesco de 2001). Elle doit permettre une plus juste redistribution, qui ne peut plus être laissée à la négociation de gré à gré, aux seuls contrats entre les parties, par essence déséquilibrés (ce qui pourrait tendre à réduire progressivement la part dévolue à la propriété privée et à la liberté individuelle). Revenir vers un droit positif équilibré garanti par la représentation politique. La gestion régulée à l’ère numérique ne peut être laissée à des systèmes privés aux intérêts commerciaux et lucratifs. Il convient que l’autorité publique assume une gestion collective de service public, notamment s’agissant des référencements ou des métadonnées qui nécessitent de lourds investissements et un contrôle dépassant les intérêts en présence.
 
 <!-- p. 708 -->
-<!-- pied-page: 218 -->
 
 ###### UNEVI : UNION DE L'EDITION NUMERIQUE ET VIDEOGRAPHIQUE INDEPENDANTE
 
@@ -14720,28 +14106,24 @@ vidéographique et numérique, et éditeur de livre)
 L’UNEVI, l’indépendance au service de la diversité culturelle. Les membres de l’UNEVI, éditeurs numériques et vidéographiques, distributeurs cinématographiques, producteurs audiovisuels et cinématographiques, ou éditeurs de livres représentent la diversité des métiers de médiation culturelle. Face à la quantité proposée par les grands distributeurs de catalogues, l’UNEVI défend la qualité des catalogues. Comprendre et accompagner le monde numérique. Si Internet a détruit dans un premier temps une part de la valeur des biens culturels, la dématérialisation des œuvres trouve de nouvelles possibilités de médiation grâce à l’innovation : réseaux sociaux, mobiles, tablettes et télévision connectées permettent d’imaginer un monde créatif, innovant et culturellement actif. Deux conditions sont nécessaires à des actions culturelles efficaces : un soutien accru aux métiers de la créativité et de l’éditorialisation et une lutte efficace contre le piratage. La valorisation des œuvres à travers le travail d’éditorialisation. Dans le monde physique, distributeurs cinématographiques et éditeurs vidéographique ont su « valoriser » les œuvres à travers un travail précis de restauration et de médiation. Grâce au travail des éditeurs, des œuvres ont pu retrouver une nouvelle vie et ont contribué au financement de la création, à la rémunération des ayant-droits, auteurs et producteurs. Les informations, les liens, les fichiers, tout ce qui ne cesse de grossir sur Internet ou via Internet, cette masse crée par elle-même le besoin de médiation, de mise en valeur, de créations de relations. Ce travail d’éditorialisation constitue le cœur même de la différenciation entre les métiers d’hébergeurs et d’éditeurs. Une adaptation des aides publiques, réorientée vers le travail de restauration, de bonus, d’accompagnement de la communication sur Internet pourrait être utile aux petits éditeurs. Parler d’œuvre amortie et donc libre de valeur est un non-sens. Si l’amortissement d’une œuvre est bien une notion comptable, elle ne peut l’être dans le circuit de la création et de la production. La médiation exercée par les professionnels redonne une valeur culturelle et économique à des œuvres oubliées, pour le plus grand profit de la création et du public. Décider de mettre les œuvres dites amorties dans le domaine gratuit ou de la licence globale ferait perdre la capacité de promotion de ces œuvres. L’espace dit gratuit remplacerait l’espace éditorialisé et serait liberticide pour la création. Pour autant, Internet constitue également un formidable espace d’échanges gratuits : œuvres du domaine public, proposition gratuites de créateurs et de producteurs, créativité d’internautes, autoéditions et autoproductions se développeront également. Les uns et les autres créant de la richesse culturelle et économique au lieu de se détruire. L’idéologie de l’internaute-roi est aussi « ringarde » que celle du consommateur-roi. Il faut faire de l’internaute non pas un consommateur-roi, aveugle dans ses choix et malmenant les contenus, mais un citoyen éclairé et culturellement actif. Pour cela, il est indispensable de réprimer le piratage et de maintenir en outre
 
 <!-- p. 709 -->
-<!-- pied-page: 219 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 une dimension pédagogique. La réglementation, notamment pour l’échange de fichiers d’œuvres, ne peut distinguer entre un espace dit « commercial » et un espace dit « gratuit ». Un espace gratuit deviendrait rapidement celui d’un transfert d’échanges de fichiers d’œuvres non ou mal valorisés, sans valeur intrinsèque. Ce système se créera alors au détriment de l’espace commercial qui se réduira. Or, c’est bien la valeur générale des œuvres et leur prix de revient qu’il faut détendre (restauration, bande passante, marketing). Il convient de veiller à ne détruire ni l’œuvre ni le système économique. A cet égard, les hébergeurs ou les sites de partage pourraient être amenés à mettre fin à la diffusion des sites illégaux car les fournisseurs d’accès à Internet disposent de la faculté d’identifier lesdits contenus. De la même façon, le marquage des œuvres constitue une solution utile mais de nombreuses œuvres de l’histoire circulent déjà sans un tel marquage. La chronologie des médias, un principe à préserver. La chronologie des médias a été constituée de manière à valoriser au maximum l’argent de l’œuvre, exploitation par exploitation. La salle de cinéma, la vidéo, Canal+, les chaînes en clair selon qu’elles soient coproducteur ou pas. Alors que le raccourcissement du délai pour la vidéo et la VoD à 4 mois était une demande légitime adoptée depuis, rapprocher encore demain la VoD de la salle diminuerait la capacité d’exposition d’un film en salle. La nécessité de laisser aux acteurs la capacité d’être inventifs. La capacité à être inventif réside dans une régulation et une réglementation souple. Il faut que celui qui a produit puisse librement choisir le système de base dans lequel il veut évoluer, la gratuité, le payant, la monétisation avec la publicité, ou tous les autres systèmes à venir. Il faut que les détenteurs de droits regardent les solutions qui existent et les systèmes qui leur sont proposés, qu’ils soient libres de choisir celui qui leur convient le mieux, celui qui sera le plus adapté à leur projet et à leurs besoins. Enfin, il faut protéger le droit d’auteur et laisser à l’auteur le choix de son modèle économique. A cet égard, l’UNEVI est pour la cohabitation entre les modèles de la VoD exclusive et de la VoD non exclusive selon le choix de l’ayant-droit.
 
 <!-- p. 710 -->
-<!-- pied-page: 220 -->
 
 ###### UPF : UNION DES PRODUCTEURS DE FILMS
 
 Audition du 25/10/2012 (audio) - Alain TERZIAN, président - Margaret MENEGOZ, vice-présidente UPF, et présidente des Films du losange - Marie-Paule BIOSSE DUPLAN, déléguée générale L’Union des producteurs de films (UPF), organisme professionnel de défense des intérêts des producteurs français de long métrage, est née d’une dissidence avec la Chambre syndicale des producteurs et exportateurs de films français, lors du festival de Cannes 1987. L’UPF regroupe aujourd’hui une centaine de sociétés de production et constitue l’un des principaux interlocuteurs de Canal+ pour la négociation des accords de la chaîne avec le cinéma français. Le cinéma français ne s’est jamais aussi bien porté : le modèle français, envié dans le monde entier, fait référence. En 1992, on comptait 116 millions de spectateurs, la part de marché des films français était de 26 %. En 2011, 215 millions de personnes sont allés au cinéma et la part de marché des films français s’élève désormais à 40-45 %. 60 films sont coproduits avec l’étranger. La France fait presque jeu égal avec les Etats-Unis. La désintégration du cinéma italien depuis les années 1970 doit servir de repoussoir et inciter à la préservation d’un système qui a démontré son efficacité. Un grand danger guette le système français : la mise à mal du principe d’exception culturelle. La position de fermeté de la France dans les négociations des accords du GATT en 1993 est un modèle à suivre pour défendre, et même imposer le système français auprès des institutions européennes, une tâche difficile alors que « la Commission ne comprend rien à la création cinématographique ». Les grands principes à défendre sont la territorialité, assise sur le bassin de réception des œuvres, la chronologie des médias, les obligations financières des diffuseurs (investissement dans la production et épargne forcée à travers une taxe affectée alimentant le fonds de soutien du CNC). Les propositions d’expérimentations poussées par la Commissaire européenne à la culture sur la chronologie des médias sont « fumeuses ». L’ouverture simultanée des différentes fenêtres d’exploitation s’apparente à une braderie qui dévalorise les films. Alain Terzian invoque Chanel et la beauté des emballages : il faut faire rêver le spectateur. Une fenêtre de vidéo à la demande très chère (100 €), simultanée à la sortie en salle, pourrait toutefois être envisagée, à condition d’un accord avec les exploitants de salles, qui percevraient une partie de la recette dégagée. Autre danger : en prélevant 150 M€ dans les fonds du CNC, le gouvernement joue un « jeu d’artificier ». Les Etats-Unis pourraient s’opposer à ce que les recettes en salles des films américains continuent à alimenter les fonds du CNC. Les principes du modèle français doivent, en outre, être renforcés. « Tout nouveau support ouvre droit à nouvelle rémunération ». Les obligations de financement doivent s’imposer à tout diffuseur, quel qu’il soit, notamment sur Internet, mode de diffusion qui doit être soumis à la fiscalité du bassin de réception des programmes, seul critère d’assiette fiscale, à l’exclusion du point d’émission.
 
 <!-- p. 711 -->
-<!-- pied-page: 221 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 La lutte contre le piratage doit être poursuivie. Son objectif de fond est de convertir les pirates en clients payants. La réponse graduée a permis une baisse de 50 % du piratage. Il s’agit désormais de convertir les 50 % restants, en s’attaquant notamment au streaming. A chacun ses addictions. Certains usagers voudraient « tout, tout de suite », à un prix minimal ou nul. Mais il est essentiel pour le maintien du système que la logique de fenêtres d’exclusivité vendues cher prime et, relève Alain Terzian, l’offre légale gratuite est déjà extrêmement riche, compte tenu de la somme de films diffusés en clair à la télévision. Pour augmenter la circulation des œuvres, on pourrait toutefois envisager de supprimer un « jour interdit » à la télévision, que l’on réserverait à la diffusion de films du patrimoine. Margaret Menegoz déplore enfin le manque de transparence dans les rapports entre distributeurs et exploitants et appelle de ses vœux une mission conduite sous l’égide du CNC, afin d’arbitrer entre des intérêts trop contradictoires.
 
 <!-- p. 712 -->
-<!-- pied-page: 222 -->
 
 ###### UPFI : UNION DES PRODUCTEURS PHONOGRAPHIQUES FRANÇAIS INDEPENDANTS
 
@@ -14762,14 +14144,12 @@ Audition commune du 24/10/2012 (audio)
 Les producteurs indépendants forment une galaxie assez hétérogène d’environ 1 000 PME ou TPE, dont 600 comptent au moins un salarié. Ils représentent la majorité des productions et des emplois, mais seulement un tiers environ des ventes de musique enregistrée. Ils exercent souvent plusieurs activités : production (voire distribution) phonographique, production de spectacle, édition musicale… Une mutation largement achevée. Contrairement à d’autres industries de contenus, la musique a déjà fait sa mutation : presque tous les catalogues sont disponibles en téléchargement et en streaming, l’offre légale repose sur une pluralité de modèles économiques (streaming vidéo / streaming audio / téléchargement, gratuité / abonnement / paiement à l’acte…), les usages licites se sont généralisés. Toutefois, la monétisation de l’audience et la conversion du gratuit vers le payant restent des paris à l’issue incertaine. Le numérique est avant tout une révolution de la distribution. La production, quant à elle, continue d’obéir aux mêmes règles, même si les outils se démocratisent, facilitant l’autoproduction. Parallèlement, un double processus de mondialisation et de concentration fragilise les producteurs français indépendants à tous les niveaux : accès aux artistes, aux médias, à la distribution… Transfert de valeur. Jusqu’ici, la progression des revenus numériques n’a pas compensé la chute des ventes de CD. On peut faire l’hypothèse raisonnable que le marché va se stabiliser à un niveau inférieur à celui du début des années 2000, apogée du marché du disque. Cela signifie qu’une partie de la valeur s’est déplacée des contenus vers les acteurs technologiques (opérateurs télécom, fabricants de matériels, moteurs de recherche, hébergeurs). On peut estimer que le chiffre d’affaires de l’ensemble constitué des industries de contenus et des industries numériques représente aujourd’hui environ 8% du PIB français. C’est cette économie qu’il faut soutenir et réguler à travers l’acte 2 de l’exception culturelle. Dans ce contexte, l’UPFI estime que la responsabilité des pouvoirs publics est, d’une part, de préserver et améliorer le cadre juridique, d’autre part, de mettre en place un dispositif de redistribution pour compenser le transfert de valeur et créer un modèle économique viable de valorisation des contenus. Pour le maintien et le renforcement du cadre juridique. Ce cadre est jugé indispensable à la préservation et au développement des nouveaux modèles économiques (même si le piratage frappe davantage le cinéma). La réponse graduée, qui commence à faire ses preuves et constitue un repère (une « ligne jaune ») doit passer à la vitesse supérieure, moyennant le cas échéant une modification des sanctions. Les pouvoirs de l’Hadopi doivent être renforcés pour lui permettre de lutter contre la vraie contrefaçon commerciale, en responsabilisant les hébergeurs (instauration d’une obligation de staydown afin de prévenir la réapparition des contenus illicites), les moteurs de recherche (création d’un pouvoir d’injonction en matière de déréférencement), les annonceurs et les organismes de paiement.
 
 <!-- p. 713 -->
-<!-- pied-page: 223 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 En revanche, il faut écarter les « fausses bonnes idées » : gestion collective obligatoire (non-sens économique dans la musique où tous les catalogues sont déjà disponibles légalement), légalisation des échanges non marchands (non-sens juridique dès lors qu’il y a toujours un profit pour les intermédiaires – éditeurs de logiciels, annuaires de liens… - et que le droit international comme le droit constitutionnel l’excluent). Si l’écoute de musique est par définition une pratique collective propice au partage (cf. les possibilités offertes par les réseaux sociaux), une légalisation des échanges non marchands tuerait l’offre légale, confrontée à la concurrence du gratuit. Pour un mécanisme de redistribution. Il s’agit de compenser le transfert de valeur qui s’est opéré au profit des industries technologiques et d’instaurer un modèle économique viable de valorisation des contenus. Le compte du soutien des industries cinématographiques constitue un modèle qui pourrait être répliqué dans la musique, par exemple un travers un CNM qui serait financé par une contribution des FAI, des moteurs de recherche ou des hébergeurs. Le procès gagné par la GEMA (équivalent allemand de la SACEM) contre Google montre que l’idée d’une contribution des géants du net à la rémunération des créateurs fait son chemin. Selon l’UPFI, le « partage de la valeur » n’a pas été fondamentalement bouleversé par le numérique. Le partage des revenus entre producteurs et artistes relève de la négociation contractuelle ; le taux de redevance est très variable, mais globalement plus favorable à l’artiste dans l’univers numérique, ou il peut atteindre 15 à 20%, voire 50% dans certains cas (contre 8 à 12% dans le physique). Le développement du « modèle à 360 degrés » (regroupement de l’édition, de la production phonographique et de la production de spectacles) répond à une demande de l’artiste, avec lequel chaque producteur définit la meilleure stratégie possible.
 
 <!-- p. 714 -->
-<!-- pied-page: 224 -->
 
 ###### UPP : UNION DES PHOTOGRAPHES PROFESSIONNELS
 
@@ -14784,7 +14164,6 @@ Audition du 26/10/2012 (audio) - Philippe SCHLIENGER, président
 Quelques mots sur l’UPP. L’Union des photographes professionnels est une association loi 1901 née en 2010 de la fusion de l'UPC (Union des photographes créateurs) et de Freelens, l'Association professionnelle des photojournalistes. L'UPP est la première organisation professionnelle de défense des droits des photographes auteurs. Elle représente les intérêts de plus de 5 000 photographes professionnels, dont 1500 membres actifs. L'UPP a pour but de promouvoir la profession et de veiller aux intérêts des photographes. Elle étudie toutes les questions sociales, économiques, juridiques ou autres intéressant la profession de photographe auteur, et s’attache particulièrement au respect du droit d’auteur tel que défini par le Code de la Propriété Intellectuelle. Elle représente les photographes auteurs auprès des pouvoirs publics et dans toutes les organisations nationales et internationales. En mars 2012, l’UPP avait établi 8 propositions pour la photographie à destination du ministre de la Culture et de la Communication. La photographie, grande oubliée du débat. Le métier de photographe est mal connu et polymorphe. Le photographe est moins directement au contact du public et moins structuré dans l’exercice de sa profession que d’autres secteurs, ce qui explique peut-être cette difficulté du secteur à se faire entendre. Pourtant, les problèmes sont bien réels, à la fois économiques et juridiques, et la promesse d’Internet n’a pas été tenue, aboutissant à une paupérisation de la profession. Une remise en cause de la valeur de l’œuvre photographique. Plusieurs phénomènes contribuent à la dévalorisation des œuvres. Il s’agit tout d’abord de la fourniture d’images par des moteurs de recherche comme Google, permettant gratuitement la visualisation mais aussi l’utilisation d’images, sans autorisation ni rémunération des auteurs alors même que ces sites captent la valeur financière des contenus grâce à la publicité. Mais il ne faut pas oublier l’apparition des banques d’image comme Fotolia qui proposent un stock d’images important à des prix dérisoires et qui sont le plus souvent alimentées par des photographes non professionnels : l’UPP évalue la rémunération moyenne annuelle par photographe à près de 380€ par Fotolia, ce qui est tout à fait insuffisant pour rémunérer un professionnel et « ridicule » vu l’étendue illimitée des droits cédés sur ces photographies. La notion « libre de droit » : une remise en cause du droit d’auteur. De fait, cette notion, sans fondement juridique, est de plus en plus souvent utilisée, de manière concomitante au développement des ventes par abonnements, et le photographe n’est plus en mesure de faire valoir ses droits relatifs à l’exploitation de son œuvre. L’UPP souhaiterait donc que soit réalisée d’urgence, sous l’égide du Ministère de la Culture et de la Communication, une étude économique portant sur les rémunérations des photographes auteurs, sur la valeur des droits d’auteur et sur la mutation des marchés depuis l’apparition des microstocks. L’émergence d’une concurrence déloyale par les sites communautaires. Ces sites, comme Wikimedia, organisent par exemple des concours de photographie en plaçant les contributions sous Creative Commons. Néanmoins, ces contrats autorisent une utilisation commerciale par des tiers des photos. In fine, cela aboutit à l’émergence d’une concurrence déloyale. L’UPP est donc favorable à une modification de Code de la propriété
 
 <!-- p. 715 -->
-<!-- pied-page: 225 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
@@ -14797,7 +14176,6 @@ intellectuelle prévoyant que l’usage professionnel d’œuvres photographique
 - La mise en place d’un fonds de soutien à la photographie numérique, qui s’inscrirait dans la lignée des aides à la presse et dont l’objet serait davantage d’aider les professionnels à s’équiper que de sélectionner des projets de création. A lire : Manifeste pour les photographes : 8 propositions pour la photographie au ministre de la Culture (1er mars 2012)
 
 <!-- p. 716 -->
-<!-- pied-page: 226 -->
 
 ###### MICHEL VIVANT : PROFESSEUR DES UNIVERSITES A SCIENCES PO ET DIRECTEUR SCIENTIFIQUE
 
@@ -14806,14 +14184,12 @@ intellectuelle prévoyant que l’usage professionnel d’œuvres photographique
 Audition du 21/12/2012 (audio) NB : Le Pr VIVANT a été auditionné conjointement avec le Pr Pierre SIRINELLI (président de l'Institut français de la communication, directeur du Master droit, innovation, communication, culture, président de l’Association pour la protection internationale du droit d'auteur). M. Sirinelli n’ayant pas souhaité que son intervention soit diffusée, seuls les propos de M. Vivant sont ici résumés. Une nouvelle légitimation nécessaire du droit d’auteur. Alors que le droit d’auteur a été nourri de mesures répétitives successives, il n’a jamais été véritablement repensé. La loi de 1957 n’est pas le fruit messianique d'un droit naturel que l'on ne peut pas discuter. Le droit est un instrument de régulation sociale qui doit être pensé en fonction des choix et des besoins de la société. Des droits patrimoniaux qui doivent être adaptés pour tenir compte des réalités contemporaines. A l’ère numérique, les droits patrimoniaux sont régulièrement réinterrogés, que ce soit le droit de reproduction, avec la question des copies techniques provisoires, ou le droit de représentation, comme l’ont montré plusieurs arrêts troublants (SAIF, affaire Google Images). Il est temps pour notre droit de prendre en compte la réalité des usages. Tout d’abord, s’agissant de manière générale des exceptions au droit d’auteur, certaines paraissent aujourd’hui limitées, à l’image de l’exception de courte citation ou de la faculté d’enregistrer à distance (cf. l’affaire Wizzgo). Si la transposition du fair use américain ne paraît pas être la bonne approche, il serait bon cependant d’imaginer une sorte d’exception d’usage raisonnable à l’européenne. Ensuite, s’agissant du critère de licéité de la source, la notion de source manifestement licite paraîtrait plus raisonnable. En outre, il paraît inacceptable que les mesures techniques de protection puissent primer en quoi que ce soit sur les exceptions au droit d’auteur. Le droit d’auteur doit permettre que l’équilibre des droits soit réalisé. Enfin, le triple test est source d’insécurité juridique grave en ce qu’il requiert des juges ce qu’ils sont incapables de faire (exemple de l’affaire Mulholland Drive), c’est-à-dire une appréciation de régulation au sens technique et économique que seule une autorité de régulation serait à même de faire. C’est pourquoi il serait préférable d’envisager une approche plus globale, comme le requiert la « déclaration en vue d’une interprétation du « test des trois étapes » respectant les équilibres du droit d’auteur » dont le Pr. Vivant est signataire, ou de confier le triple test au seul législateur. Un droit moral qui doit être rendu plus raisonnable. A l’ère du numérique, des réseaux et de l’Internet, la notion de droit moral, par laquelle l’auteur décide lui-même de mettre en ligne ses œuvres, n’a plus la même signification ni la même force. Un souci de réalisme. Ces nouvelles pratiques interrogent le contenu des droits, comme leur titularité. Alors que le code de la propriété intellectuelle reconnaît certains types d’œuvres plurales spécifiques (œuvre composite, œuvre de collaboration, œuvre collective), il convient aujourd’hui d’en avoir une lecture plus dynamique pour accueillir les œuvres collaboratives (ou de créer une nouvelle catégorie, avec les risques que cela comporte). La question de la mise en œuvre des droits doit être pensée au regard de son efficacité. Il convient de se demander si le droit exclusif constitue le meilleur moyen d’assurer la défense des auteurs et artistes, et si tel n’est pas le cas, de se tourner vers d’autres voies plus adaptées, comme pourrait l’être par exemple la gestion
 
 <!-- p. 717 -->
-<!-- pied-page: 227 -->
 
 Mission Culture – Acte II Synthèses des auditions
 
 collective. La mise en œuvre des droits peut se concevoir de deux manières : en forme de collaboration, par la voie du contrat, ou en forme de défense, par la voie de la contrefaçon. S’agissant de la voie collaborative, le principe de liberté contractuelle devrait demeurer une référence avec la nécessité d’admettre le jeu des formules libres de type creative commons. A partir du moment où un droit est légitime, celui-ci doit être défendu. C’est pourquoi il conviendrait, d’une part, de requalifier le téléchargement dans sa spécificité comportementale et sociétale, car télécharger quelques musiques n'est pas identifiable au fait d'inonder le marché de DVD pirates. Il y a là une qualification propre à imaginer. D’autre part, si la France se recentrait sur la contrefaçon, il conviendrait alors d’assurer une meilleure réparation de la contrefaçon. Enfin, il conviendrait de revenir sur le régime d’impunité de fait des intermédiaires, qui ne sont plus ceux que la directive commerce électronique avait en vue ; ce qui semble d'ailleurs être le souci de la Cour de Justice elle-même, non seulement sur le terrain du droit d'auteur, mais aussi du droit des marques. Il ne s'agit pas de les tenir pour bouc-émissaires mais, là aussi, de retourner à une approche raisonnable. Il existe aujourd’hui différents types d’hébergeurs qu’il convient de qualifier. Une démarche de la France en ce sens auprès de la Commission serait bienvenue.
 
 <!-- p. 718 -->
-<!-- pied-page: 228 -->
 
 ###### WIKIMEDIA FRANCE : ASSOCIATION POUR LE LIBRE PARTAGE DE LA CONNAISSANCE
 
@@ -14824,7 +14200,6 @@ Audition du 19/10/2012 (audio) - Rémi MATHIS, président - Adrienne ALIX, direc
 Le droit d’auteur français est parmi les plus complexes en Europe, avec les différents régimes d’exceptions, les notions d’œuvres collectives, composites, morts pour la France, prorogations de guerre, etc. Le remix, l’adaptation et la reprise sont difficiles voire impossibles. La peur d’enfreindre le droit d’auteur freine le développement des pratiques. Le droit d’auteur y perd en “respectabilité”, même si Wikimédia France y est très attaché. Une plus grande cohérence est nécessaire entre les différents droits à l’échelle internationale : l’œuvre tombe par exemple dans le domaine public 50 ans après la mort de l’auteur au Canada, 70 ans en France. La liberté de panorama, qui existe déjà dans la quasi-totalité des pays européens, devrait aussi être instaurée en France. Aujourd’hui, prendre une photo d’une bouche de métro à Paris et la mettre sur Flickr ou Wikipédia est constitutif d’un délit de contrefaçon puni de 3 ans de prison. Comment ne pas entendre l’incompréhension des internautes ? 2. De nombreux obstacles à la libre exploitation du domaine public Le domaine public, qui n’est défini qu’en creux dans le Code de la propriété intellectuelle, manque de considération. Il est ironique de voir les attaques dont il fait l’objet, par exemple de la part d’un acteur comme Disney, qui s’est nourri gratuitement des œuvres des frères Grimm, mais dont les adaptations ne seront pas diffusables librement avant un siècle encore. La culture n’est pas qu’un lien économique. Elle a une influence profonde et durable sur la société, sur ses références et son inconscient. L’idée de devoir payer pour jouer la Marseillaise ou lire Molière est, à l’évidence, problématique. Internet est une grande opportunité pour revaloriser “l’humus de ce qui fait notre culture”, notamment en rendant vie à des œuvres qui n’avaient pas forcément une grande importance. De toute manière, “si on ne le fait pas, d’autres le feront” et la visibilité de la culture française dans le monde en pâtira. C’est consciemment qu’un certain nombre d’institutions culturelles empêchent la diffusion des œuvres du domaine public. La numérisation d’un livre ou d’un tableau peut servir de prétexte à recréer un droit sur l’œuvre (par l’intermédiaire de la personne du photographe, de la machine ou de l’institution elle-même). Plus souvent, c’est l’exception inscrite dans la loi de 1978 sur la libre réutilisation des données publiques en matière
 
 <!-- p. 719 -->
-<!-- pied-page: 229 -->
 
 Mission Culture – Acte II Synthèses des auditions
 

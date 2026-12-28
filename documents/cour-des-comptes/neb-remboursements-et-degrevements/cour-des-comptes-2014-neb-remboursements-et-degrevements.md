@@ -90,10 +90,8 @@ Depuis 2011, l’action 01 du programme 201 enregistre les dégrèvements relati
 
 ### Appréciation d’ensemble
 
-###### Régularité
-
 <!-- tableau id=p005-t414 pages=5 -->
-Régularité
+- **Titre** : Régularité
 
 |  |
 | --- |
@@ -220,10 +218,8 @@ Madame Eva SAS, députée, a auditionné la Cour le 22 octobre 2014 sur son anal
 
 ### I - Les dépenses de l’exercice et la gestion des crédits
 
-###### Dépenses de la mission Remboursements et dégrèvements en 2014 (M€, CP)
-
 <!-- tableau id=p011-t422 pages=11 -->
-Dépenses de la mission Remboursements et dégrèvements en 2014 (M€, CP)
+- **Titre** : Dépenses de la mission Remboursements et dégrèvements en 2014 (M€, CP)
 
 |  | P. 200 | P. 201 | Mission |
 | --- | --- | --- | --- |
@@ -233,9 +229,9 @@ Dépenses de la mission Remboursements et dégrèvements en 2014 (M€, CP)
 | Crédits consommés | 84 629 | 11 502 | 96 131 |
 | Ecart (crédits consommés - LFI) | -5 974 | 49 | -5 925 |
 | Ecart (crédits consommés - crédits disponibles) | -29 | -95 | -124 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les dépenses de la mission ont atteint 96,13 Md€ en 2014, soit 5,93 Md€ de moins que les crédits ouverts en LFI et 0,12 Md€ de moins que ceux prévus dans la LFR de fin d’année.
 
@@ -250,10 +246,8 @@ Les dépenses du programme 201 ont été proches de la prévision initiale, avec
 
 ###### 1 - Le programme 200
 
-###### Crédits prévus en LFI 2014 - programme 200 (CP, Md€)
-
 <!-- tableau id=p012-t279 pages=12 -->
-Crédits prévus en LFI 2014 - programme 200 (CP, Md€)
+- **Titre** : Crédits prévus en LFI 2014 - programme 200 (CP, Md€)
 
 | Intitulé | Prévision révisée pour 2013 (PLF 2014) | Exécution 2013 | Prévision 2014 (LFI 2014) |
 | --- | --- | --- | --- |
@@ -282,9 +276,9 @@ Crédits prévus en LFI 2014 - programme 200 (CP, Md€)
 | Dations en paiement, intérêts moratoires, remises de débet | 0,5 | 0,4 | 0,9 |
 | Total | 11,1 | 10,2 | 12,8 |
 | Total Programme 200 | 76,1 | 74,6 | 90,6 |
-<!-- /tableau -->
 
-Source : DGFIP - Cour des comptes
+- **Source** : DGFIP - Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 13 -->
 <!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 13 -->
@@ -314,10 +308,8 @@ Cette moindre dépense ne remettait pas en cause la prévision pour 2014, le ryt
 
 ###### 2 - Le programme 201
 
-###### Crédits prévus en LFI pour le programme 201 (CP, millions d’euros)
-
 <!-- tableau id=p014-t276 pages=14 -->
-Crédits prévus en LFI pour le programme 201 (CP, millions d’euros)
+- **Titre** : Crédits prévus en LFI pour le programme 201 (CP, millions d’euros)
 
 | Action | Intitulé | Prévision révisée pour 2013 (PLF 2014) | Exécution 2013 | Prévision 2014 (LFI 2014) |
 | --- | --- | --- | --- | --- |
@@ -326,9 +318,9 @@ Crédits prévus en LFI pour le programme 201 (CP, millions d’euros)
 | 201-03 | TH | 3,5 | 3,5 | 3,8 |
 | 201-04 | ANV | 0,4 | 0,4 | 0,4 |
 | Total |  | 11,7 | 11,6 | 11,5 |
-<!-- /tableau -->
 
-Source : DGFIP – Cour des comptes
+- **Source** : DGFIP – Cour des comptes
+<!-- /tableau -->
 
 Dans la LFI 2014, les dépenses prévues pour le programme 201 en 2014 étaient en légère baisse, de 0,2 Md€ par rapport à la prévision révisée pour 2013, sous deux effets contraires :
 
@@ -366,9 +358,9 @@ En consolidant le budget général et le comptes d’avances aux collectivités 
 | compte d'avances acomptes n solde n-1 | acomptes n-1 solde n-2 - restitutions n-2 | Dans le compte d'avances, les restitutions ne sont pas déduites des recettes, alors qu'elles sont déduites des dépenses |
 | › programme 201 | restitutions n-1 | Le programme 201 enregistre les restitutions alors qu'elles ne sont pas à la charge de l'Etat |
 |  |  | L'ensemble des enregistrements s'équilibre, au décalage d'exercice près. |
-<!-- /tableau -->
 
-Note : Les sommes enregistrées au cours d'un exercice n sont relatives à cet exercice ou aux deux exercices antérieurs (n-1 et n-2)
+- **Note** : Les sommes enregistrées au cours d'un exercice n sont relatives à cet exercice ou aux deux exercices antérieurs (n-1 et n-2)
+<!-- /tableau -->
 
 L’administration ne conteste pas l’analyse de la Cour mais elle n’a pour l’instant pas modifié son mode de comptabilisation. Elle a indiqué à la Cour que, compte tenu de la complexité de l’instruction à mener, la solution ne pourra être mise en œuvre avant le 1er janvier 2016. 9 Cette présentation simplifiée ne tient pas compte des décalages d’exercices (les dépenses correspondent aux recettes de l’année précédente). Par ailleurs, le compte d’avances enregistre également, au titre de la CVAE, les différents dégrèvements qui la concernent.
 
@@ -381,10 +373,8 @@ L’administration ne conteste pas l’analyse de la Cour mais elle n’a pour l
 
 a) Les ouvertures de crédits et l’exécution en 2014
 
-###### Crédits ouverts et exécutés sur le programme 200 en 2014 (en M€, CP)
-
 <!-- tableau id=p017-t280 pages=17 -->
-Crédits ouverts et exécutés sur le programme 200 en 2014 (en M€, CP)
+- **Titre** : Crédits ouverts et exécutés sur le programme 200 en 2014 (en M€, CP)
 
 | Intitulé | LFI 2014 | LFR2 2014 | Exécution 2014 | Ecart exécution / LFI | Ecart exécution LFR |
 | --- | --- | --- | --- | --- | --- |
@@ -413,9 +403,9 @@ Crédits ouverts et exécutés sur le programme 200 en 2014 (en M€, CP)
 | › DA/IM | 872 | 531 | 444 | -428 | -87 |
 | Total | 12 827 | 10 978 | 10 637 | -2 190 | -341 |
 | Total du P200 | 90 603 | 84 658 | 84 629 | -5 974 | -29 |
-<!-- /tableau -->
 
-Source : DGFIP - Cour des comptes
+- **Source** : DGFIP - Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
@@ -426,10 +416,8 @@ Les dépenses exécutées dans l’action « mécanique de l’impôt » sont in
 
 La sous-exécution provient uniquement des remboursements de crédits de TVA aux entreprises qui sont inférieurs de 2,18 Md€ à la prévision de la LFI. Ce résultat est cohérent avec la croissance économique constatée en 2014, inférieure à celle qui était prévue dans la LFI : la progression de l’assiette de la TVA (les emplois taxables), liée à celle de l’activité économique, a été inférieure à l’hypothèse retenue dans la LFI. Cela s’est traduit par une progression plus lente que prévu de la TVA brute et des remboursements de crédits de TVA (tableau ci-dessous).
 
-###### Prévisions et exécution des recettes brutes et nettes de TVA en 2014 (Md€)
-
 <!-- tableau id=p018-t384 pages=18 -->
-Prévisions et exécution des recettes brutes et nettes de TVA en 2014 (Md€)
+- **Titre** : Prévisions et exécution des recettes brutes et nettes de TVA en 2014 (Md€)
 
 |  | LFI 2014 | LFR1 2014 | LFR2 2014 | Exécution 2014 | Ecart exéc. - LFI | Ecart exéc. - LFR2 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -439,9 +427,9 @@ Prévisions et exécution des recettes brutes et nettes de TVA en 2014 (Md€)
 | RCTVA | 49,8 | 47,9 | 47,9 | 47,6 | -2,2 | -0,3 |
 | gestion de l'impôt | 2,3 | 2,3 | 2,2 | 2,0 | -0,3 | -0,2 |
 | Recettes nettes | 139,5 | 140,0 | 137,7 | 138,4 | -1,1 | 0,7 |
-<!-- /tableau -->
 
-Source : DGFIP - Cour des comptes
+- **Source** : DGFIP - Cour des comptes
+<!-- /tableau -->
 
 Les autres dépenses de cette action sont supérieures à leur prévision initiale. C’est le cas en particulier des remboursements d’excédents d’impôt sur les sociétés (REIS), qui ont finalement représenté 14,5 Md€ en 2014, soit 0,5 Md€ de plus que la prévision de la LFI.
 
@@ -456,10 +444,8 @@ Deux effets ont joué en sens contraires :
 
 Il est toutefois impossible de quantifier ces deux facteurs puisque la part des restitutions liées aux crédits d’impôt n’est pas identifiable dans l’ensemble des restitutions d’excédent d’IS. Les restitutions sont finalement un peu supérieures à la prévision de la LFI (et de la LFR2), notamment en raison du remboursement en fin d’année de deux créances de report en arrière de déficit, qui n’étaient pas attendues.
 
-###### Prévisions et exécution des recettes brutes et nettes d’IS en 2014 (Md€)
-
 <!-- tableau id=p019-t366 pages=19 -->
-Prévisions et exécution des recettes brutes et nettes d’IS en 2014 (Md€)
+- **Titre** : Prévisions et exécution des recettes brutes et nettes d’IS en 2014 (Md€)
 
 |  | LFI 2014 | LFR1 2014 | LFR2 2014 | Exéc. 2014 | Ecart exéc. - LFI | Ecart exéc. - LFR2 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -470,9 +456,9 @@ Prévisions et exécution des recettes brutes et nettes d’IS en 2014 (Md€)
 | politiques publiques | 8,9 | 8,8 | 6,0 | 6,3 | -2,7 | 0,3 |
 | gestion de l'impôt | 1,1 | 1,1 | 1,3 | 1,2 | 0,0 | -0,1 |
 | IS net | 38,9 | 36,0 | 34,6 | 35,3 | -3,5 | 0,8 |
-<!-- /tableau -->
 
-Source : DGFIP, Cour des comptes
+- **Source** : DGFIP, Cour des comptes
+<!-- /tableau -->
 
 Parmi les autres dépenses relevant de la mécanique de l’impôt, le principal écart concerne la ligne « Autres », qui correspond aux restitutions de contribution sociale sur les bénéfices (acquittée comme l’IS, par acomptes et régularisation). Cette contribution, qui avait été affectée à la sécurité sociale en compensation des exonérations de cotisations sociales sur les heures supplémentaires, a été réaffectée à l’Etat depuis la suppression de ces exonérations au 1er septembre 201210. La prévision pour 2014 (0,14 Md€) avait été calée sur l’exécution 2013. Les restitutions ont été plus importantes (0,25 Md€), en lien avec la hausse des recettes enregistrées par l’Etat (188 M€ en 2012, 1289 Md€ en 2013).
 
@@ -507,7 +493,7 @@ Les dépenses au titre des contentieux constituent la principale explication de 
 L’Etat assure, pour le compte de la sécurité sociale, le recouvrement des prélèvements sociaux sur les revenus de placement déclarés par les établissements payeurs. Les prélèvements sur les revenus des mois de décembre et janvier donnent lieu à un acompte payé le 15 octobre, qui est régularisé au début de l’année suivante. Dans certains cas, les régularisations se traduisent par des restitutions. En 2014 (comme en 2013) des restitutions ont été comptabilisées, à tort, en dépenses du programme 200, dans l’action 13 – gestion de l’impôt13, pour un montant total de 95 M€14. Pourtant, dès lors que ces prélèvements sont affectés à la sécurité sociale et que l’Etat agit en l’espèce « pour compte de tiers », les opérations relatives à leur recouvrement n’ont pas à être retracées dans la comptabilité de l’Etat, ni en recettes, ni en dépenses. Selon l’administration, une nouvelle procédure d’enregistrement comptable des restitutions a été mise en place qui devrait à partir de 2015 éviter tout enregistrement dans le compte de résultat de l’Etat.
 
 <!-- tableau id=p021-t463 pages=21 -->
-b) L’évolution des dépenses entre 2013 et 2014
+- **Titre** : b) L’évolution des dépenses entre 2013 et 2014
 
 | Intitulé | Exécution 2013 | LFI 2014 | Exécution 2014 | Variation 2014/2013 |
 | --- | --- | --- | --- | --- |
@@ -545,9 +531,9 @@ b) L’évolution des dépenses entre 2013 et 2014
 | DA/IM | 407 | 872 | 444 | 37 |
 | Total | 10 187 | 12 827 | 10 637 | 450 |
 | Total P200 | 74 570 | 90 603 | 84 629 | 10 059 |
-<!-- /tableau -->
 
-Source : DGFIP - Cour des comptes
+- **Source** : DGFIP - Cour des comptes
+<!-- /tableau -->
 
 Dans l’action 11, la principale évolution est la forte augmentation des remboursements d’excédents d’impôt sur les sociétés, de près de 4 Md€. Cette augmentation résulte d’une part de la baisse du bénéfice fiscale en 2013 (-3 %) alors qu’il a augmenté en 2012 (7 %). D’autre part, l’entrée en vigueur du CICE s’est traduite par une augmentation des restitutions d’IS aux entreprises.
 
@@ -575,7 +561,7 @@ Enfin, l’augmentation des dépenses au titre des contentieux, 0,55 Md€, cons
 ###### 2 - Le programme 201
 
 <!-- tableau id=p023-t337 pages=23 -->
-a) Les ouvertures de crédits et l’exécution en 2014
+- **Titre** : a) Les ouvertures de crédits et l’exécution en 2014
 
 |  | LFI 2014 | LFR1 2014 | LFR2 2014 | Exéc. 2014 | Ecart exéc. / LFI | Ecart exéc. / LFR2 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -584,9 +570,9 @@ a) Les ouvertures de crédits et l’exécution en 2014
 | TH | 3 762 | 3 740 | 3 689 | 3 556 | -206 | -133 |
 | ANV | 405 | 445 | 445 | 481 | 76 | 36 |
 | Total | 11 453 | 11 433 | 11 597 | 11 502 | 49 | -95 |
-<!-- /tableau -->
 
-Source : DGFIP - Cour des comptes
+- **Source** : DGFIP - Cour des comptes
+<!-- /tableau -->
 
 En ce qui concerne les dépenses relatives à la contribution économique territoriale et à la taxe professionnelle, l’exécution est légèrement supérieure à la prévision de la LFI, de 122 M€.
 
@@ -605,10 +591,8 @@ Les autres écarts sont de moindre importance :
 
 - les restitutions de CVAE sont inférieures de 54 M€ à la prévision initiale, cette moindre charge étant en grande partie compensée par les reliquidations18 de la CVAE au titre des exercices 2012 et 2013, dont le coût total a été de 106 M€, soit 40 M€ de plus que la prévision de la LFI.
 
-###### Dépenses détaillées de l’action 201-01 – TP CET
-
 <!-- tableau id=p024-t378 pages=24 -->
-Dépenses détaillées de l’action 201-01 – TP CET
+- **Titre** : Dépenses détaillées de l’action 201-01 – TP CET
 
 |  | LFI 2014 | LFR I 2014 | LFR II 2014 | Exéc. 2014 | Ecart exéc. › - LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -623,9 +607,9 @@ Dépenses détaillées de l’action 201-01 – TP CET
 | Reliquidation de la CVAE millésimée 2013 | 40 | 40 | 54 | 54 | 14 |
 | Mesure auto-entrepreneurs | 0 | 0 | 0 | 16 | 16 |
 | Total Action n°1 du P201 | 6 358 | 6 358 | 6 570 | 6 480 | 122 |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 [^17]: 17 La CFE payée initialement pour l’année entière est remboursée pour les mois restant à courir en cas de cessation d’activité en cours d’année. 18 Ces reliquidations consistent à comparer le montant de CVAE effectivement due au montant de CVAE payée. Cet exercice de comparaison est réalisé par l’administration centrale.
 
@@ -639,7 +623,7 @@ Les dépenses au titre de la taxe d’habitation (TH) ont été inférieures de 
 Enfin, les admissions en non-valeur ont également dépassé la somme prévue en LFI, avec un montant exécuté de 481 M€ pour une prévision de 405 M€, l’écart de 76 M€ provenant pour 20 M€ d’une sous-estimation du montant 2013 et pour le reste d’une erreur de prévision de l’évolution en 2014, la prévision initiale supposant une baisse des ANV. En effet, les ANV de CET-TP n’ont pas diminué et les autres ANV (notamment celles relatives à la CVAE) ont sensiblement progressé.
 
 <!-- tableau id=p025-t439 pages=25 -->
-b) L’évolution des dépenses entre 2013 et 2014
+- **Titre** : b) L’évolution des dépenses entre 2013 et 2014
 
 |  | Exécution 2013 | LFI 2014 | Exécution 2014 | Variation 2014/2013 |
 | --- | --- | --- | --- | --- |
@@ -648,9 +632,9 @@ b) L’évolution des dépenses entre 2013 et 2014
 | TH | 3 488 | 3 762 | 3 556 | 68 |
 | ANV | 445 | 405 | 481 | 36 |
 | Total | 11 645 | 11 453 | 11 502 | -143 |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 S’agissant de l’action 01 – TP-CET, la baisse de près de 0,4 Md€ observée est due à une réduction de près de 0,4 Md€ des restitutions de CVAE et des dégrèvements de CVAE, partiellement compensée par une hausse d’un peu moins de 0,3 Md€ du dégrèvement barémique de CVAE (réduction du taux pour les petites entreprises).
 
@@ -667,10 +651,8 @@ Enfin, l’augmentation des ANV (+36 M€) est concentrée sur les « autres ANV
 
 Les dépenses de la mission remboursements et dégrèvements sont pour l’essentiel classées dans les dépenses d’intervention (titre 6). Quelques-unes relèvent du titre 3 : il s’agit notamment des ANV, des intérêts moratoires, des remises de débet.
 
-###### Dépenses de la mission par titres en 2014 (M€ ; CP)
-
 <!-- tableau id=p026-t352 pages=26 -->
-Dépenses de la mission par titres en 2014 (M€ ; CP)
+- **Titre** : Dépenses de la mission par titres en 2014 (M€ ; CP)
 
 |  | Titre de dépenses | Consommation de CP (M€) | Ventilation par titres |
 | --- | --- | --- | --- |
@@ -683,9 +665,9 @@ Dépenses de la mission par titres en 2014 (M€ ; CP)
 | › Mission | Titre 6 | 92 909 | 96,7 % |
 |  | Titre 3 | 3 218 | 3,3 % |
 |  | Total | 96 127 | 100,0 % |
-<!-- /tableau -->
 
-Source : Cour des comptes – données Chorus
+- **Source** : Cour des comptes – données Chorus
+<!-- /tableau -->
 
 #### A - Les dépenses « pour ordre » ne sont pas identifiées
 
@@ -766,9 +748,9 @@ L’indicateur 1.3 « Taux de réclamations contentieuses en matière d’IR et 
 | INDICATEUR 1.1 : Taux de demandes de remboursement de crédit TVA non imputable et de restitutions d’impôt sur les sociétés remboursées dans un délai inférieur ou égal à 30 jours | 89,4 % | 90,3 % | 88,3 % | 80,0 % |
 | INDICATEUR 1.2 : Ancienneté des demandes de remboursement de crédit de TVA non imputable qui ont fait l’objet d’un remboursement (partiel ou total) dans un délai strictement supérieur à 30 jours | 56,0 | 56,0 | 55,9 | 60,0 |
 | INDICATEUR 1.3 : Taux de réclamations contentieuses en matière d’IR et de contribution à l’audiovisuel public traitées dans le délai d’un mois | 98,0 % | 97,7 % | 97,6 % | 96,6 % |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 Ces résultats n’appellent pas d’observations particulières. Les indicateurs sont tous supérieurs à leurs cibles. Par ailleurs, il faut trouver un équilibre entre la rapidité du service rendu aux usagers et la qualité du traitement des dossiers, notamment dans une optique de lutte contre la fraude, ce qui invite à ne pas chercher à augmenter inconsidérément le rythme de traitement des demandes des usagers.
 
@@ -781,9 +763,9 @@ Enfin, le seul indicateur concernant le programme 201, le « Taux de réclamatio
 | Programme 201 | 2012 | 2013 | 2014 | cible 2014 |
 | --- | --- | --- | --- | --- |
 | INDICATEUR 1.1 : Taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai d’un mois | 97,3 % | 98,2 % | 97,4 % | 96,7 % |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 #### C - La soutenabilité budgétaire
 
@@ -878,10 +860,8 @@ L'administration peut donner une information par impôt (nombre de dossiers, mon
 
 201
 
-###### Nomenclature du programme 200
-
 <!-- tableau id=p037-t265 pages=37 -->
-Nomenclature du programme 200
+- **Titre** : Nomenclature du programme 200
 
 |  |  | Action 11 - mécanique de l'impôt |
 | --- | --- | --- |
@@ -907,10 +887,8 @@ Nomenclature du programme 200
 | 200-13-08 | DA/IM | Dations en paiement, intérêts moratoires, remises de débets |
 <!-- /tableau -->
 
-###### Nomenclature du programme 201
-
 <!-- tableau id=p037-t626 pages=37 -->
-Nomenclature du programme 201
+- **Titre** : Nomenclature du programme 201
 
 |  |  |  |
 | --- | --- | --- |

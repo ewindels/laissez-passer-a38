@@ -46,10 +46,8 @@ errata: []
 
 ##### Programme 344 – Fonds de soutien relatifs au prêts et contrats structurés à risque
 
-###### Tableau n° 1 : Mission EFE – exécution 2020 (CP, en M€)
-
 <!-- tableau id=p002-t404 pages=2 -->
-Tableau n° 1 : Mission EFE – exécution 2020 (CP, en M€)
+- **Titre** : Tableau n° 1 : Mission EFE – exécution 2020 (CP, en M€)
 
 |  | 2020 | 2021 | variation |
 | --- | --- | --- | --- |
@@ -211,10 +209,8 @@ Le programme 344 – Fonds de soutien relatif aux prêts et contrats financiers 
 
 La consommation de crédits en 2021 s’est élevée à 38,423 Md€ (en crédits de paiement).
 
-###### Tableau n° 2 : Exécution 2021 de la mission Engagements financiers de l’État (en M€)
-
 <!-- tableau id=p011-t341 pages=11 -->
-Tableau n° 2 : Exécution 2021 de la mission Engagements financiers de l’État (en M€)
+- **Titre** : Tableau n° 2 : Exécution 2021 de la mission Engagements financiers de l’État (en M€)
 
 | Autorisations | Programme | Programme | Programme | Programme | Programme |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -227,9 +223,9 @@ Tableau n° 2 : Exécution 2021 de la mission Engagements financiers de l’Éta
 | LFI | 2 505 | 36 073 | 62 | 79 | 189 | 38 908 |
 | Crédits consommés | 298 | 37 807 | 65 | 62,5 | 191 | 38 424 |
 | Écart | - 2 207 | \+ 1 734 | \+ 3 | - 16,5 | \+ 2 | - 484 |
-<!-- /tableau -->
 
-Source : Cour des comptes, données Chorus
+- **Source** : Cour des comptes, données Chorus
+<!-- /tableau -->
 
 L’exécution de la mission est ainsi inférieure de 1,25 % aux crédits ouverts en loi de finances initiale pour 2021 avec une sous-exécution de 0,484 Md€, découlant essentiellement d’une sous-exécution des crédits des appels en garantie de l’État de 2,2 Md€, compensée pour partie par la sur-exécution de 1,73 Md€ sur la charge de la dette.
 
@@ -276,10 +272,8 @@ Source : Cour des comptes, données Chorus
 
 Cette évolution résulte principalement de la réduction de la charge de la dette entraînée par la baisse des taux d’intérêt. En 2021, le programme 114 – Appels en garantie de l’État a été marqué par une hausse majeure du fait des dispositifs spécifiques mis en place lors de la crise sanitaire. D’une ampleur plus faible, des évolutions affectent les autres programmes avec une baisse des dépenses du programme 145 – Épargne et une augmentation des dépenses du programme 336 – Dotation au Mécanisme européen de stabilité.
 
-###### Tableau n° 3 : Exécution 2017-2021 par programme (CP - en M€)
-
 <!-- tableau id=p014-t556 pages=14 -->
-Tableau n° 3 :  Exécution 2017-2021 par programme (CP - en M€)
+- **Titre** : Tableau n° 3 :  Exécution 2017-2021 par programme (CP - en M€)
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -335,18 +329,16 @@ Il y a eu un très faible montant de reports de crédits 2020 sur 2021 pour la m
 
 Les programmes 114, 117, 336 et 338 ne comportent pas d’engagements non soldés au titre des années antérieures.
 
-###### Tableau n° 4 : Restes à payer des programmes de la mission
-
 <!-- tableau id=p018-t265 pages=18 -->
-Tableau n° 4 :  Restes à payer des programmes de la mission
+- **Titre** : Tableau n° 4 :  Restes à payer des programmes de la mission
 
 | En M€ | Restes à payer au 31/12/2020 | Restes à payer au 31/12/2021 |
 | --- | --- | --- |
 | P.145 – Épargne | 0,21 | 0,13 |
 | P.344 – Fonds de soutien emprunts à risques | 1 707 | 1 396 |
-<!-- /tableau -->
 
-Source : Direction générale du Trésor et Direction générale des finances publiques
+- **Source** : Direction générale du Trésor et Direction générale des finances publiques
+<!-- /tableau -->
 
 À la création du programme 344 relatif au fonds de soutien aux collectivités locales ayant souscrit des emprunts à risque, la totalité des 3 Md€ d’autorisations d’engagement ont été engagées. Elles sont couvertes par des crédits de paiement chaque année pour les versements correspondant aux échéanciers des conventions signées avec les collectivités. Les paiements doivent s’étaler jusqu’en 2028.
 
@@ -394,10 +386,8 @@ L’encours sur lequel portent les garanties de l’État s’est accru de près
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-###### Tableau n° 5 : Encours des garanties hors bilan de l’État
-
 <!-- tableau id=p022-t184 pages=22 -->
-Tableau n° 5 :  Encours des garanties hors bilan de l’État
+- **Titre** : Tableau n° 5 :  Encours des garanties hors bilan de l’État
 
 | Catégories d’engagements | Exemples | 31/12/2020 (en Md€) | 31/12/2021 (en Md€) |
 | --- | --- | --- | --- |
@@ -405,19 +395,17 @@ Tableau n° 5 :  Encours des garanties hors bilan de l’État
 | Garanties liées à des missions d’intérêt général | BPIFrance Assurance export, livrets d’épargne, Natixis… | 564 | 582 |
 | Garanties de passif | CNP, CFDI, CNIEG, CNAVTS, SNPE, Puymorens | 38 | 36 |
 | Total |  | 922 | 937 |
-<!-- /tableau -->
 
-Source : Données provisoires - Compte général de l’État 2021
+- **Source** : Données provisoires - Compte général de l’État 2021
+<!-- /tableau -->
 
 Le tableau ci-dessous présente les nouvelles garanties mises en place par l’État pour faire face à la crise.
 
 <!-- p. 23 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 23 -->
 
-###### Tableau n° 6 : Garanties émises par l’État dans le cadre du plan d’urgence et de soutien de 2020
-
 <!-- tableau id=p023-t221 pages=23 -->
-Tableau n° 6 :  Garanties émises par l’État dans le cadre du plan d’urgence et de soutien de 2020
+- **Titre** : Tableau n° 6 :  Garanties émises par l’État dans le cadre du plan d’urgence et de soutien de 2020
 
 | Dispositifs | Montant maximal garanti par la France | Nominal sur lequel portent les garanties | Nominal total fin 2020 | Nominal total fin 2021 |
 | --- | --- | --- | --- | --- |
@@ -432,9 +420,9 @@ Tableau n° 6 :  Garanties émises par l’État dans le cadre du plan d’urgen
 | ›››› Relèvement du plafond d'autorisation prêt France FMI | ½ Md€ | Non pertinent | Pas d’activation des NAE10 en 2020 | Pas d’activation des NAE en 2020 |
 | ›››› Prêt AFD outremer | ½ Md€ | 235 M€ | 160 M€ | 99 M€ |
 | › Total mesures en garantie | 327 ½ Md€ |  |  |  |
-<!-- /tableau -->
 
-Source : Direction générale du Trésor
+- **Source** : Direction générale du Trésor
+<!-- /tableau -->
 
 [^8]: 8 La France ne garantit que sa quote-part. 9 Libellé en DTS à 2 Md DTS. Le taux officiel de change au 14/01/2021 est de 1 DTS = 1,2145 €. 10 Nouveaux accords d’emprunt
 
@@ -464,10 +452,8 @@ Depuis 2014, l’exécution du programme s’est établie dans les conditions su
 <!-- p. 25 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 25 -->
 
-###### Tableau n° 7 : Exécution du programme 114 par action
-
 <!-- tableau id=p025-t182 pages=25 -->
-Tableau n° 7 : Exécution du programme 114 par action
+- **Titre** : Tableau n° 7 : Exécution du programme 114 par action
 
 | En AE=CP en M€ | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -477,9 +463,9 @@ Tableau n° 7 : Exécution du programme 114 par action
 | 04. Développement international de l’économie française | 109,6 | 125,3 | 97,5 | 0 | 18,2 | 28,4 | 45,5 | 74,2 |
 | 05. Autres garanties | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0,5 |
 | Programme 114 | 120,4 | 145,5 | 121,6 | 35,0 | 44,6 | 76,7 | 92,7 | 297,6 |
-<!-- /tableau -->
 
-Source : Direction générale du Trésor
+- **Source** : Direction générale du Trésor
+<!-- /tableau -->
 
 La provision forfaitaire de 1,1 M€ prévue en LFI 2021 pour l’action 01 – Agriculture et environnement n’a pas été utilisée, comme les années précédentes.
 
@@ -560,10 +546,8 @@ Au 31 décembre 2021, le montant de PGE accordés par les banques s’élevait �
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-###### Tableau n° 8 : PGE ayant fait l’objet d’appel en garantie de l’État entre décembre 2020 et novembre 2021 (en euros)
-
 <!-- tableau id=p030-t200 pages=30 -->
-Tableau n° 8 :  PGE ayant fait l’objet d’appel en garantie de l’État entre décembre 2020 et novembre 2021 (en euros)
+- **Titre** : Tableau n° 8 :  PGE ayant fait l’objet d’appel en garantie de l’État entre décembre 2020 et novembre 2021 (en euros)
 
 | Motif de l'appel en garantie | Nombre de dossiers | Montant du nominal | Montant garanti par l'État |
 | --- | --- | --- | --- |
@@ -575,9 +559,9 @@ Tableau n° 8 :  PGE ayant fait l’objet d’appel en garantie de l’État ent
 | Rétablissement professionnel | 3 | 29 000 | 15 570 |
 | Sauvegarde25 | 283 | 51 628 985 | 41 819 478 |
 | Total général | 2 977 | 238 015 223 | 191 177 352 |
-<!-- /tableau -->
 
-Source : Données Bpifrance, retraitement Cour des comptes
+- **Source** : Données Bpifrance, retraitement Cour des comptes
+<!-- /tableau -->
 
 En 2021, le niveau de l’encours de la garantie de l’État a diminué pour atteindre environ 97 Md€ au 31 décembre 2021, du fait du remboursement intégral ou partiel d’un certain nombre de prêts : 9 Md€ PGE Grandes entreprises et 88 Md€ PGE accordés aux autres entreprises.
 
@@ -777,10 +761,8 @@ Les dépenses du programme 114 concernent principalement, hors PGE, d’une part
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
-###### Tableau n° 9 : Encours des procédures publiques de soutien au commerce extérieur
-
 <!-- tableau id=p042-t196 pages=42 -->
-Tableau n° 9 : Encours des procédures publiques de soutien au commerce extérieur
+- **Titre** : Tableau n° 9 : Encours des procédures publiques de soutien au commerce extérieur
 
 | Encours en M€ au 31/12 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -794,9 +776,9 @@ Tableau n° 9 : Encours des procédures publiques de soutien au commerce extéri
 | Encours garanti au titre du soutien au financement de la construction navale | 1 282 | 1 877 | 1 858 | 1 874 | 1 416 | 1 656 | 1 300 | 1 528 |
 | Encours en garantie du taux d’intérêt (Natixis) | 10 270 | 11 300 | 11 490 | 10 587 | 12 037 | 12 626 | 12 648 | 13 452 |
 | Total | 79 767 | 92 666 | 86 079 | 85 861 | 75 036 | 77 221,5 | 77 682,3 | 80 029 |
-<!-- /tableau -->
 
-Source : Direction générale du Trésor
+- **Source** : Direction générale du Trésor
+<!-- /tableau -->
 
 La gestion des garanties publiques pour le commerce extérieur a été transférée de la Coface à Bpifrance Assurance Export en 2017. Les différences de chiffrages entre 2017 et 2018 et entre 2018 et 2019 pour les encours concernant l’assurance-crédit, la garantie des investissement, l’assurance-prospection et le risque-exportateur résultent des ajustements effectués conjointement par le producteur des comptes et Bpifrance AE respectivement dans le cadre des travaux d’évaluation réalisés en 2019 (préparation du CGE 2018) et en 2020 (préparation CGE 2019). Ces travaux ont permis d’améliorer la fiabilité du montant des engagements hors bilan de l’État au 31 décembre 2018, même si des incertitudes sur leur montant exact subsistent.
 
@@ -858,10 +840,8 @@ d’indexation du capital des OATi et OAT€i, titres indexés respectivement su
 
 Le coût de la gestion de la trésorerie de l’État s’est également révélé supérieur, de 0,2 Md€ environ, aux prévisions figurant en LFI 2021, dans un contexte lié à la diminution des taux d’intérêts à court terme, qui conduisent à « rémunérer négativement » les dépôts placés par l’État sur le compte unique du Trésor à la Banque de France.
 
-###### Tableau n° 10 : Aperçu général de l’exécution 2021 du programme 117 (AE=CP), en M€
-
 <!-- tableau id=p046-t350 pages=46 -->
-Tableau n° 10 : Aperçu général de l’exécution 2021 du programme 117 (AE=CP), en M€
+- **Titre** : Tableau n° 10 : Aperçu général de l’exécution 2021 du programme 117 (AE=CP), en M€
 
 |  | PGM 117 | Action › n° 01 › Dette | Action › n° 03 › Trésorerie de l’État |
 | --- | --- | --- | --- |
@@ -869,9 +849,9 @@ Tableau n° 10 : Aperçu général de l’exécution 2021 du programme 117 (AE=C
 | Crédits ouverts (LFR2) | \+ 1 900 | - | - |
 | Crédits annulés (LFR2) | - 438 |  |  |
 | Dépenses exécutées | 37 807 | 36 327 | 1 480 |
-<!-- /tableau -->
 
-Source : Agence France Trésor
+- **Source** : Agence France Trésor
+<!-- /tableau -->
 
 La charge de la dette a fait l’objet d’une ouverture de crédits de 1,9 Md€ en LFR1 et d’une annulation de crédits de 0,438 Md€ en LFR2 pour 2021 (en AE et CP).
 
@@ -897,19 +877,17 @@ Le programme comporte des dépenses d’intervention (titre 6) et, dans une moin
 
 La dépense budgétaire est en baisse depuis 201040. L’exécution s’établit comme suit :
 
-###### Tableau n° 11 : Exécution du programme 145
-
 <!-- tableau id=p048-t223 pages=48 -->
-Tableau n° 11 : Exécution du programme 145
+- **Titre** : Tableau n° 11 : Exécution du programme 145
 
 | Exécution en M€ en CP | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01-Épargne logement | 572,8 | 382,8 | 251,3 | 121,4 | 95,7 | 100,0 | 72,3 | 57,7 | 64,6 |
 | 02-Instruments de financement du logement | 3,1 | 2,6 | 2,2 | 1,7 | 1,3 | 1,0 | 0,5 | 0,1 | 0,3 |
 | Programme 145 | 575,9 | 385,4 | 253,5 | 123,1 | 97,1 | 101,0 | 72,9 | 57,8 | 64,9 |
-<!-- /tableau -->
 
-Source : Direction générale du Trésor
+- **Source** : Direction générale du Trésor
+<!-- /tableau -->
 
 #### A - L’épargne-logement
 
@@ -1030,19 +1008,17 @@ Une partie des réserves de la BEI (3,5 Md€) a été incorporée au capital ap
 <!-- p. 55 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 55 -->
 
-###### Tableau n° 12 : Évolution de la part française du capital de la BEI avant et après le Brexit
-
 <!-- tableau id=p055-t194 pages=55 -->
-Tableau n° 12 :  Évolution de la part française du capital de la BEI avant et après le Brexit
+- **Titre** : Tableau n° 12 :  Évolution de la part française du capital de la BEI avant et après le Brexit
 
 |  | Part française au capital de la BEI | dont appelé | dont appelable |
 | --- | --- | --- | --- |
 | Avant Brexit | 39,2 Md€ | 3,5 Md€ | 35,7 Md€ |
 | › Après Brexit | 46,7 Md€ | 4,2 Md€ | 42,6 Md€ |
 | ›› évolution | \+ 7,5 Md€ | \+0,7 Md€ | \+6,9 Md€ |
-<!-- /tableau -->
 
-Source : données provenant de la DG Trésor
+- **Source** : données provenant de la DG Trésor
+<!-- /tableau -->
 
 Ainsi, au 1er février 2020, le capital total de la banque s’est maintenu à son niveau de 243,3 Md€ mais la répartition du capital entre les États membres a évolué ; en particulier, le poids de la France dans le capital de la BEI est passé de 16,11 % à 19,20 %. La contribution de chaque État membre à l’opération a été calculée à hauteur de leur nouvelle quote-part respective dans le capital total, soit pour la France une hausse de 0,7 Md€ de capital appelé supplémentaire (19,20 % x 3,5 Md€), entièrement financée sur les réserves de la banque, et une hausse de 6,9 Md€ de capital appelable (19,20 % x 35,7 Md€).
 
@@ -1070,10 +1046,8 @@ Les dépenses du programme sont principalement des dépenses d’intervention et
 <!-- p. 57 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 57 -->
 
-###### Tableau n° 13 : Crédits disponibles et exécution budgétaire du fonds de 2017 à 2021 (en M€)
-
 <!-- tableau id=p057-t194 pages=57 -->
-Tableau n° 13 : Crédits disponibles et exécution budgétaire du fonds de 2017 à 2021 (en M€)
+- **Titre** : Tableau n° 13 : Crédits disponibles et exécution budgétaire du fonds de 2017 à 2021 (en M€)
 
 | Années | Titre 6 dépenses d'intervention | Titre 6 dépenses d'intervention | Titre 3 fonctionnement | Titre 3 fonctionnement | Total programme | Total programme |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1117,9 +1091,9 @@ Tableau n° 13 : Crédits disponibles et exécution budgétaire du fonds de 2017
 | Exécution 2021 | 12 | 191 | 0,03 | 0,04 | 12 | 191 |
 | Exécution Chorus | - 0,12 | 191 | 0,03 | 0,04 | - 0 | 191 |
 | › Reports 2021 vers 2022 | - | - | 0,52 | 0,00 | 0,52 | 0,002 |
-<!-- /tableau -->
 
-Sources : Données DGFIP et Chorus
+- **Source** : Données DGFIP et Chorus
+<!-- /tableau -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
@@ -1159,19 +1133,17 @@ La Cour des comptes avait donc formulé une recommandation dans la note d’exé
 
 En gestion 2021, la recommandation de la Cour a été suivie d’effet et 120 M€ d’AE ont été annulées le 18 août 2021.
 
-###### Tableau n° 14 : Montants des engagements budgétaires en comparaison des restes à payer effectifs au 31/12 (en M€)
-
 <!-- tableau id=p059-t460 pages=59 -->
-Tableau n° 14 :  Montants des engagements budgétaires en comparaison des restes à payer effectifs au 31/12 (en M€)
+- **Titre** : Tableau n° 14 :  Montants des engagements budgétaires en comparaison des restes à payer effectifs au 31/12 (en M€)
 
 |  | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- |
 | Engagements budgétaires non couverts par des paiements | 1 887 | 1 707 | 1 396* |
 | › Restes à payer effectifs par rapport aux conventions signées | 1 765 | 1 583 | 1 388 |
 | › Engagements budgétaires en surplus par rapport aux restes à payer effectifs | 122 | 124 | 8 |
-<!-- /tableau -->
 
-Sources : Données DGFIP et Chorus
+- **Source** : Données DGFIP et Chorus
+<!-- /tableau -->
 
 * après annulation de 120 M€ d’AE désengagées le 18 août 2021
 
@@ -1199,10 +1171,8 @@ Au final, l’ASP a versé 179,2 M€ d’aides en 2021 et dispose de 15,8 M€ 
 <!-- p. 61 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 61 -->
 
-###### Tableau n° 15 : la gestion du Fonds de soutien relatif aux prêts et contrats financiers structurés à risque
-
 <!-- tableau id=p061-t194 pages=61 -->
-Tableau n° 15 :  la gestion du Fonds de soutien relatif aux prêts et contrats financiers structurés à risque
+- **Titre** : Tableau n° 15 :  la gestion du Fonds de soutien relatif aux prêts et contrats financiers structurés à risque
 
 | En M€ | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1211,9 +1181,9 @@ Tableau n° 15 :  la gestion du Fonds de soutien relatif aux prêts et contrats 
 | Ressources disponibles pour l’année | 43,5 | 73,4 | 223,0 | 186,2 | 201,7 | 184,5 | 181,6 | 195,0 |
 | Décaissements de l’année | 0 | 47,9 | 210,8 | 174,3 | 194,8 | 182,2 | 177,8 | 179,2 |
 | Solde de trésorerie au 31/12 | 43,5 | 25,4 | 12,2 | 11,9 | 7,0 | 2,2 | 3,7 | 15,8 |
-<!-- /tableau -->
 
-Source : données DGFiP
+- **Source** : données DGFiP
+<!-- /tableau -->
 
 Les montants et l’échéancier des versements à l’ASP ont permis à l’Agence de disposer de la trésorerie nécessaire aux versements prévus dans les conventions signées avec les collectivités locales.
 
@@ -1245,31 +1215,27 @@ Afin de prévenir et dissuader les comportements de risques excessifs des banque
 <!-- p. 63 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 63 -->
 
-###### Tableau n° 16 : Rendement de la taxe de risque systémique et de la taxe additionnelle sur la période 2011-2020 (en M€)
-
 <!-- tableau id=p063-t234 pages=63 -->
-Tableau n° 16 : Rendement de la taxe de risque systémique et de la taxe additionnelle sur la période 2011-2020 (en M€)
+- **Titre** : Tableau n° 16 : Rendement de la taxe de risque systémique et de la taxe additionnelle sur la période 2011-2020 (en M€)
 
 | Année | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | Total cumulé 2011-2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taxe de risque systémique sur les banques (y compris taxe additionnelle) | 495 | 1022 | 899 | 979 | 590 | 501 | 408 | 257 | 0,9 | Abro-gée | 5 151,9 |
-<!-- /tableau -->
 
-Source : DGFIP – Département des études et statistiques fiscales
+- **Source** : DGFIP – Département des études et statistiques fiscales
+<!-- /tableau -->
 
 Lors de la mise en place du fonds de soutien aux collectivités territoriales ayant contracté des « emprunts toxiques » par la LFI pour 2014, il a aussi été décidé que celui-ci serait financé pour moitié par le secteur bancaire. Le fonds devait être initialement doté de 1,5 Md€, montant qui a été porté à 3 Md€ pour faire face aux problèmes générés par la partie des emprunts souscrits en devises et adossés au taux de change entre le franc suisse et l’euro, due jusqu’en 2018. Une taxe destinée au financement du fonds de soutien a ainsi été mise en place par l’article 26 de la LFR pour 2014 et mise en œuvre à partir du 1er janvier 2015. Sont redevables de cette taxe les banques relevant de la compétence de l’Autorité de contrôle prudentiel et de résolution soumises à des exigences minimales de fonds propres supérieures à 500 M€.
 
-###### Tableau n° 17 : Rendement de la taxe destinée au financement du fonds de soutien sur la période 2011-2020 (en M€)
-
 <!-- tableau id=p063-t510 pages=63 -->
-Tableau n° 17 : Rendement de la taxe destinée au financement du fonds de soutien sur la période 2011-2020 (en M€)
+- **Titre** : Tableau n° 17 : Rendement de la taxe destinée au financement du fonds de soutien sur la période 2011-2020 (en M€)
 
 | Année | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | Total cumulé 2015-2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taxe destinée au financement du fonds de soutien aux collectivités territoriales ayant contracté des "emprunts toxiques" | 34 | 129 | 118 | 117 | 123 | 125 | 128 | 774 |
-<!-- /tableau -->
 
-Source : DGFIP – Département des études et statistiques fiscales
+- **Source** : DGFIP – Département des études et statistiques fiscales
+<!-- /tableau -->
 
 Ces taxes visent à responsabiliser et sensibiliser le secteur bancaire suite à cette crise, en complément de l’obligation du respect des règles instituées par la loi du 26 juillet 2013 qui encadre strictement les conditions de souscription d’emprunts « à structures » pour les collectivités. Leur rendement effectif devrait être une préoccupation et celui-ci devrait être valorisé dans les éléments de contexte présentés en PAP.
 
@@ -1324,10 +1290,8 @@ Vingt-huit dépenses fiscales sont rattachées à titre principal au programme 1
 
 La répartition par grandes finalités de ces dépenses fiscales montre la priorité donnée à l’épargne salariale et la réduction progressive des avantages associées à l’épargne logement et sur livrets.
 
-###### Tableau n° 18 : Dépenses fiscales rattachées au programme – Épargne présentée par regroupements thématiques (au périmètre 2021)
-
 <!-- tableau id=p068-t302 pages=68 -->
-Tableau n° 18 :  Dépenses fiscales rattachées au programme – Épargne présentée par regroupements thématiques (au périmètre 2021)
+- **Titre** : Tableau n° 18 :  Dépenses fiscales rattachées au programme – Épargne présentée par regroupements thématiques (au périmètre 2021)
 
 | en M€ | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1338,9 +1302,9 @@ Tableau n° 18 :  Dépenses fiscales rattachées au programme – Épargne prés
 | SPPICAV* | 3 | 11 | 25 | 40 | 40 | 47 | 370 | 480 | 480 | 650 | 850 | 850 | 1 000 |
 | Autres | 50 | 54 | 73 | 67 | 99 | 117 | 125 | 149 | 124 | 119 | 99 | 99 | 87 |
 | Total | 4 283 | 3 930 | 3 913 | 4 981 | 5 380 | 5 775 | 5 639 | 5 588 | 5 544 | 6 116 | 5 634 | 5 694 | 5 757 |
-<!-- /tableau -->
 
-Sources : Cour des comptes avec données PLF - Tome II - Voies et moyens * Société à PréPondérance Immobilière à Capital Variable
+- **Source** : Cour des comptes avec données PLF - Tome II - Voies et moyens * Société à PréPondérance Immobilière à Capital Variable
+<!-- /tableau -->
 
 Les dépenses fiscales liées à l’épargne salariale ont progressé de 69 % depuis 2013. Elles représentent 47,2 % des dépenses fiscales rattachées au programme – Épargne en 2021.
 
@@ -1418,10 +1382,8 @@ Les dépenses fiscales, dont le périmètre a très peu évolué, ont fortement 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
 
-### Annexe n° 1 : : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
-
 <!-- tableau id=p072-t229 pages=72 -->
-Annexe n° 1 : : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
+- **Titre** : Annexe n° 1 : : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
 |  | Nom de la publication | Date | Lien internet |
 | --- | --- | --- | --- |
@@ -1434,26 +1396,22 @@ Annexe n° 1 : : liste des publications récentes de la Cour des comptes en lien
 
 MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 73
 
-### Annexe n° 2 : : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
-
 <!-- tableau id=p073-t211 pages=73 -->
-Annexe n° 2 :  : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
+- **Titre** : Annexe n° 2 :  : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2020 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
 | 1 | (DGT) : Mettre en place un indicateur de performance relatif aux prêts garantis par l’État (recommandation nouvelle). | S’agissant du dispositif de prêt garanti par l’État (PGE), il n’est pas prévu de créer d‘indicateur nouveau, l’objet du dispositif – soutien à la trésorerie des entreprises - restant inchangé. | Proposition de reconduction de la recommandation | Non mise en œuvre |
 | 2 | (DGFIP) : Procéder au désengagement des AE devenues inutiles sur le programme n°344 « Fonds de soutien relatif aux prêts et contrats financiers structurés à risque » et prévoir leur annulation dans la prochaine loi de finances (recommandation réitérée). | Une annulation des AE désengagées à hauteur de 120 M€ a été effectué en gestion 2021. | Le montant d’AE annulées correspond à la préconisation de la Cour. | Totalement mise en œuvre |
 
-* Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
+- **Note** : * Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
 <!-- /tableau -->
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
 
-### Annexe n° 3 : Indicateurs de performance du programme 114 « Appels en garantie de l’État »
-
 <!-- tableau id=p074-t214 pages=74 -->
-Annexe n° 3 : Indicateurs de performance du programme 114 « Appels en garantie de l’État »
+- **Titre** : Annexe n° 3 : Indicateurs de performance du programme 114 « Appels en garantie de l’État »
 
 | Indicateur | + | Réalisé 2013 | Réalisé 2014 | Réalisé 2015 | Réalisé 2016 | Réalisé 2017 | Réalisé 2018 | Réalisé 2019 | Réalisé 2020 | Réalisé 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1479,10 +1437,8 @@ Annexe n° 3 : Indicateurs de performance du programme 114 « Appels en garantie
 <!-- p. 75 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ÉTAT 75 -->
 
-### Annexe n° 4 : Indicateurs de performance du programme 145 -Épargne
-
 <!-- tableau id=p075-t211 pages=75 -->
-Annexe n° 4 : Indicateurs de performance du programme 145 -Épargne
+- **Titre** : Annexe n° 4 : Indicateurs de performance du programme 145 -Épargne
 
 | Indicateur | + | Réalisé 2012 | Réalisé 2013 | Réalisé 2014 | Réalisé 2015 | Réalisé 2016 | Réalisé 2017 | Réalisé 2018 | Réalisé 2019 | Réalisé 2020 | Prév. 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1502,10 +1458,8 @@ Annexe n° 4 : Indicateurs de performance du programme 145 -Épargne
 
 ### Annexe n° 5 : Principales données liées au programme 344 « Fonds de soutien relatif aux prêts et contrats financiers structurés à risque »
 
-###### Typologie des collectivités ayant sollicité et bénéficiant du dispositif
-
 <!-- tableau id=p077-t246 pages=77 -->
-Typologie des collectivités ayant sollicité et bénéficiant du dispositif
+- **Titre** : Typologie des collectivités ayant sollicité et bénéficiant du dispositif
 
 |  | Nombre de collectivités ayant sollicité le dispositif | Encours de prêts concernés (en M€) | Nombre de collectivités bénéficiant in fine du dispositif | Encours de prêts concernés (CRD de référence établi en 2015) (en M€) |
 | --- | --- | --- | --- | --- |
@@ -1515,14 +1469,12 @@ Typologie des collectivités ayant sollicité et bénéficiant du dispositif
 | Régions | 6 | 243 | 2 | 102 |
 | Autres | 205 | 1 983 | 177 | 1 826 |
 | Total | 677 | 6 337 | 582 | 5 634 |
+
+- **Source** : DGFiP
 <!-- /tableau -->
 
-Source : DGFiP
-
-###### Les dix plus gros montants plafonds d’aide notifiés par prêts
-
 <!-- tableau id=p077-t444 pages=77 -->
-Les dix plus gros montants plafonds d’aide notifiés par prêts
+- **Titre** : Les dix plus gros montants plafonds d’aide notifiés par prêts
 
 | Déposant | Plafond d'aide Notifié en M€ | AE engagées | Paiements 2016 | Paiements 2017 | Paiements 2018 | Paiements 2019 | Paiements 2020 | Paiements 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1538,17 +1490,15 @@ Les dix plus gros montants plafonds d’aide notifiés par prêts
 | Synd. Point Fort | 33,9 | 33,9 | 4,8 | 2,4 | 2,4 | 2,4 | 2,4 | 2,4 |
 | ACM - Office public de l'Habitat | 32,2 | 31,2 | 2,4 | 2,4 | 2,4 | 2,4 | 2,4 | 2,4 |
 | CA Perpignan Méditerranée | 39,4 | 27,2 | 0 | 0 | 4,5 | 2,3 | 2,3 | 2,3 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
 
-###### Type d’aides obtenues et versement au 31/12/2021
-
 <!-- tableau id=p078-t184 pages=78 -->
-Type d’aides obtenues et versement au 31/12/2021
+- **Titre** : Type d’aides obtenues et versement au 31/12/2021
 
 | (en M€) | Aide versée en une fois › Encours des prêts faisant l’objet d’une aide en une fois | Aide versée en une fois › Montant des aides versées en une seule fois | Aide à annuité constante (remboursement anticipé total) › Encours des prêts faisant l’objet d’une aide à annuité constante | Aide à annuité constante (remboursement anticipé total) › Montant plafond de l’aide à annuité constante | Aide à annuité constante (remboursement anticipé total) › Montant définitif de l’aide à annuité constante | Aide à annuité constante (remboursement anticipé total) › Montant des aides déjà versées sous forme d’annuités constantes 63 | Aide via la procédure dérogatoire › Encours des prêts faisant l’objet d’une aide en dérogatoi-re | Aide via la procédure dérogatoire › Montant plafond de l’aide en déro-gatoire | Aide via la procédure dérogatoire › Montant des aides déjà versées pour les déro-gatoires |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1561,9 +1511,9 @@ Type d’aides obtenues et versement au 31/12/2021
 | Région | 0 | 0 | 102 | 117 | 112 | 51,67 | 0 | 0 | 0 |
 | Autres | 3 | 7,5 | 1 486 | 820 | 770 | 359,74 | 336 | 83 | 0,55 |
 | Total | 105 | 47,9 | 4 971 | 2 470 | 2 362 | 1 112,88 | 540 | 116 | 2,91 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Cependant, il convient d’ajouter sur ce dernier tableau :
 

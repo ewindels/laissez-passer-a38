@@ -26,7 +26,6 @@ errata: []
 ##### Février 2021
 
 <!-- p. 3 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 ## Sommaire
 
@@ -57,7 +56,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 <!-- sommaire -->
 - CHAPITRE III LES AJUSTEMENTS NÉCESSAIRES DU DISPOSITIF FACE À L’ÉCHÉANCE DE 2025 — p. 67
@@ -72,7 +70,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 ## Procédures et méthodes
 
@@ -94,7 +91,6 @@ Le président de la commission des finances du Sénat a saisi le Premier présid
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 Le lancement des travaux de la Cour a été notifié aux administrations et organismes publics concernés par lettres en date des 13, 24 et 27 mars 2020. Une notification complémentaire en vue de mener d’autres entretiens est intervenue le 20 juillet. D’abord fixée au mois de janvier 2021, la date de remise du présent rapport a été prolongée d’un mois, en février 2021, en raison des circonstances sanitaires qui ont rendu plus difficile en pratique le déroulement de la procédure d’instruction et de contradiction.
 
@@ -109,7 +105,6 @@ Le rapport définitif a été délibéré le 18 décembre 2020 par la cinquième
 Il a ensuite été examiné et approuvé le 26 janvier 2021 par le comité du rapport public et des programmes de la Cour des comptes, composé de M. Moscovici, Premier président, M. Morin, Mme Pappalardo, rapporteure générale du comité, MM. Andréani, Terrien, Mme Podeur, MM. Charpy, Gautier, présidents de chambre, et Mme Hirsch de Kersauson, Procureure générale, entendue en ses avis.
 
 <!-- p. 7 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 ## Synthèse
 
@@ -127,7 +122,6 @@ En termes d’efficacité, le mécanisme de quotas prévu par l’article 55 a i
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 La production globale de logements sociaux au sein de l’ensemble des communes soumises recouvre cependant de grandes disparités entre les régions et, au sein des différentes régions, entre les communes. En région Provence-Alpes-Côte d’Azur, par exemple, 79 communes, sur un total de 158 communes soumises, n’ont pas atteint l’objectif quantitatif fixé pour la période. Au sein des 1 035 communes relevant de ce bilan triennal 2017-2019 pour l’ensemble de la France1, seules 485, soit 47 % de l’ensemble, ont atteint leur objectif quantitatif. Ces résultats différenciés sont significatifs des difficultés et des tensions rencontrées dans l’application de l’article 55.
 
@@ -144,7 +138,6 @@ En outre, cette recherche de l’équilibre est souvent délicate, voire contrad
 [^1]: 1 Le chiffre de 1 035 correspond au nombre de communes « soumises SRU » à la date de 2017 et qui font donc l’objet du bilan triennal 2017-2019. Ce dernier ne tient pas compte des communes qui sont entrées dans la catégorie des « communes soumises SRU » entre 2017 et 2019. Au 1er janvier 2019, il y avait 1 100 communes « soumises SRU » comme indiqué supra.
 
 <!-- p. 9 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 SYNTHÈSE
 
@@ -164,7 +157,6 @@ Enfin, si le mécanisme de l’article 55 paraît avoir eu un effet indéniable 
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 ###### La nécessité d’anticiper l’échéance de 2025 en corrigeant les faiblesses du dispositif
 
@@ -185,7 +177,6 @@ Mais au-delà de ces dispositions à caractère général, une application diff�
 Celle-ci supposerait d’aménager les procédures de concertation avec l’État afin que les contraintes et les spécificités locales puissent mieux être prises en compte. En ce sens, les « contrats de mixité sociale » créés en 2015, conclus entre le préfet et la collectivité afin « d’engager une démarche volontaire pour atteindre (…/…) ses obligations légales » en matière
 
 <!-- p. 11 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 SYNTHÈSE
 
@@ -194,7 +185,6 @@ SYNTHÈSE
 de logement social, pourraient être un outil adapté, sous réserve d’être suffisamment précis quant à la définition des objectifs fixés aux communes et à la mobilisation de l’ensemble des instruments disponibles. Une réflexion sur le bon niveau de concertation gagnerait également à être menée. Alors que la commune reste l’échelon de référence pour l’appréciation des seuils, les dispositions visant à une mutualisation des objectifs de production de logements à l’échelle intercommunale sont restées d’une application très limitée. L’implication plus forte des intercommunalités et le recours à la méthode contractuelle permettraient d’organiser une application différenciée de la loi. Cette application pourrait, au minimum, moduler l’horizon temporel d’atteinte d’un taux de logements sociaux, ce dernier demeurant uniforme au plan national.
 
 <!-- p. 13 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 ## Recommandations
 
@@ -217,7 +207,6 @@ de logement social, pourraient être un outil adapté, sous réserve d’être s
 \9. Prévoir pour certaines communes une application différenciée du calendrier d’atteinte du taux de logements sociaux, dans un cadre intercommunal équilibré et en s’appuyant sur la signature d’un contrat de mixité sociale précis quant à ses objectifs et ses engagements et mobilisant l’ensemble des instruments dont disposent les signataires (DHUP).
 
 <!-- p. 15 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 ## Introduction
 
@@ -233,7 +222,6 @@ Depuis l’entrée en vigueur de la loi SRU en décembre 2000, trois principaux 
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 Ces modifications sont inspirées par des préoccupations parfois contradictoires. Elles oscillent entre le maintien de la fermeté dans la déclinaison de ce dispositif national et un assouplissement nécessaire afin de mieux prendre en considération les circonstances ou les spécificités locales.
 
@@ -250,7 +238,6 @@ Selon le bilan national 2019 correspondant à l’inventaire annuel des logement
 Afin d’apprécier la place et l’importance du dispositif SRU dans l’ensemble national, une première comparaison peut être faite en termes de population. Par rapport à l’ensemble de la population française (67 063 703 habitants), les communes en territoire SRU représentent 66,8 % (44 193 506 habitants), les communes concernées 57,6 % (38 144 818 habitants), les
 
 <!-- p. 17 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 INTRODUCTION
 
@@ -270,7 +257,6 @@ Si l’on se réfère au bilan de la période 2014-2016, l’objectif triennal, 
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 Ce résultat global cache cependant de grandes disparités de situation selon les différentes communes. Sur la période 2017-2019, seules 485 d’entre elles, soit 47 % de l’ensemble, ont atteint l’objectif quantitatif qui leur avait été initialement fixé.
 
@@ -289,7 +275,6 @@ Le premier chapitre du rapport présente les évolutions des règles contrôlée
 [^2]: 2 Grégoire Fauconnier, La loi SRU, un objectif inaccessible ?, politique du logement-analyses et débats, 15 juin 2020.
 
 <!-- p. 19 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 # Chapitre I
 
@@ -313,7 +298,6 @@ Ces intercommunalités interviennent désormais dans la politique de peuplement 
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 Les communes assujetties à la loi SRU restent néanmoins soumises à une obligation de résultat en matière de production de logement social sous peine de sanctions. Ces collectivités continuent à jouer un rôle clé, s’agissant de la production nouvelle de logement social par le biais des documents et/ou des opérations d’urbanisme (zones d'aménagement concerté), d’aides en nature ou en numéraire, à travers les minorations foncières5. Le maire demeure également directement impliqué dans le dispositif d’attribution des logements sociaux.
 
@@ -332,7 +316,6 @@ Dans un département comme celui des Alpes-Maritimes, la forte pression foncièr
 [^5]: 5 Des minorations foncières peuvent être accordées par les collectivités aux bailleurs sociaux pour une opération de construction de logement social : elles s’élèvent à environ 60 000 € à Lyon et entre 100 000 et 150 000 € à Paris. 6 CGEDD, octobre 2015, Expertise de l'application de l'article 55 de la loi relative à la solidarité et au renouvellement urbains.
 
 <!-- p. 21 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 UN ÉQUILIBRE DIFFICILE ENTRE FERMETÉ DE L’ÉTAT ET PRISE EN COMPTE DES CONTRAINTES LOCALES DE PRODUCTION DU LOGEMENT SOCIAL
 
@@ -354,7 +337,6 @@ En effet, la géographie intercommunale est elle-même mouvante et il n’est pa
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 Exemples de difficultés exprimées par les maires dans la mise en œuvre de l’article 55
 
@@ -375,7 +357,6 @@ La commune de Villenave d’Ornon, appartenant à Bordeaux Métropole, était te
 Pour l’assemblée des communautés de France (ADCF), la nécessité de définir au niveau national des politiques ambitieuses en matière d’habitat pour satisfaire les besoins de mixité et apporter des réponses à la crise du logement doit être conciliée avec une meilleure prise en compte de la forte diversité des contextes locaux, les secteurs à très fortes tensions ne pouvant pas avoir les mêmes objectifs que les zones en déprise. L’enjeu est donc de repenser les modalités d’application des objectifs de production de logements sociaux fixés par la loi SRU pour assurer une production suffisante de logements sociaux tout en répondant aux besoins et à la configuration des territoires.
 
 <!-- p. 23 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 UN ÉQUILIBRE DIFFICILE ENTRE FERMETÉ DE L’ÉTAT ET PRISE EN COMPTE DES CONTRAINTES LOCALES DE PRODUCTION DU LOGEMENT SOCIAL
 
@@ -399,7 +380,6 @@ Source : Dreal PACA et SISA – Logements agréés (Vefa et maîtrise d’ouvrag
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 La Vefa a donc été un outil important en faveur de la relance de la production de logement social et de la mixité urbaine après la crise de 2008.
 
@@ -424,7 +404,6 @@ Ce type de charte a été également adoptée par d’autres collectivités comm
 [^10]: 10 Grégoire Fauconnier, Loi SRU : un objectif inaccessible ? politique du logement, analyses et débats, 15 juin 2020.
 
 <!-- p. 25 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 UN ÉQUILIBRE DIFFICILE ENTRE FERMETÉ DE L’ÉTAT ET PRISE EN COMPTE DES CONTRAINTES LOCALES DE PRODUCTION DU LOGEMENT SOCIAL
 
@@ -444,7 +423,6 @@ Afin de tenir davantage compte des contraintes locales pesant sur la production 
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 Cette loi a eu également pour objet de renforcer l’efficacité des dispositifs existants. L’inventaire des logements sociaux pris en compte dans le décompte SRU a été complété. Le prélèvement opéré sur la commune déficitaire a été augmenté11. Dans le même sens, la loi a durci le critère d’exonération concernant les communes bénéficiaires de la dotation de solidarité urbaine (DSU).
 
@@ -463,7 +441,6 @@ Il s’agit des communes dont la population est au moins égale à 3 500 habitan
 [^11]: 11 Sur ce dernier point, Cf. Chapitre III II -B -2 - du rapport, relatif à l’échelon de coordination.
 
 <!-- p. 27 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 UN ÉQUILIBRE DIFFICILE ENTRE FERMETÉ DE L’ÉTAT ET PRISE EN COMPTE DES CONTRAINTES LOCALES DE PRODUCTION DU LOGEMENT SOCIAL
 
@@ -513,7 +490,6 @@ Ces décrets renforcent les obligations de communes dans lesquelles la demande e
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 Ces dispositions rendent le dispositif encore plus complexe dans sa mise en œuvre. Selon les
 
@@ -534,7 +510,6 @@ Les structures d’hébergement et les logements-foyers. Cette catégorie compre
 Les terrains locatifs familiaux destinés à l’installation prolongée de résidences mobiles dont la réalisation est prévue au schéma départemental d’accueil de gens du voyage.
 
 <!-- p. 29 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 UN ÉQUILIBRE DIFFICILE ENTRE FERMETÉ DE L’ÉTAT ET PRISE EN COMPTE DES CONTRAINTES LOCALES DE PRODUCTION DU LOGEMENT SOCIAL
 
@@ -602,7 +577,6 @@ Les critères d’exemption ont évolué, ce qui explique la forte hausse des co
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 - à défaut d’appartenance à une telle agglomération, l’insuffisance de la desserte de la commune par le réseau de transport en commun, depuis les bassins d’activités et d’emploi ;
 
@@ -619,7 +593,6 @@ Le cadrage régional a indiqué que seule la mesure de la servitude au regard de
 [^12]: 12 Le Mos (mode d’occupation du sol) est un inventaire numérique de l'occupation du sol de l'Île-de-France.
 
 <!-- p. 31 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 UN ÉQUILIBRE DIFFICILE ENTRE FERMETÉ DE L’ÉTAT ET PRISE EN COMPTE DES CONTRAINTES LOCALES DE PRODUCTION DU LOGEMENT SOCIAL
 
@@ -645,7 +618,6 @@ Ce rythme imposé aux communes se décline en une double obligation :
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 Depuis la loi relative à l’égalité et à la citoyenneté de 2017, le représentant de l’État dans le département notifie à la commune les objectifs de réalisation. Auparavant, il revenait au conseil municipal de définir ces objectifs.
 
@@ -664,7 +636,6 @@ Le non-respect par la commune de ses obligations triennales peut conduire le pr�
 En outre, préalablement à la signature des arrêtés de carence, la commission nationale SRU pourra, de sa propre initiative ou sur saisine du CRHH, émettre des avis ou des recommandations aux préfets. Elle transmet ces avis au ministre chargé du logement.
 
 <!-- p. 33 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 UN ÉQUILIBRE DIFFICILE ENTRE FERMETÉ DE L’ÉTAT ET PRISE EN COMPTE DES CONTRAINTES LOCALES DE PRODUCTION DU LOGEMENT SOCIAL
 
@@ -682,7 +653,6 @@ Globalement, le dispositif de l’article 55 de la loi SRU est devenu très comp
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 ###### ___________________ CONCLUSION ET RECOMMANDATION ___________________
 
@@ -697,7 +667,6 @@ La Cour formule ainsi la recommandation suivante :
 \1. Préciser la doctrine concernant le mécanisme d’exemption et la gestion des reports d’une période d’engagement triennale sur l’autre afin de faciliter l’appréciation des critères par les préfets (DHUP).
 
 <!-- p. 35 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 # Chapitre II
 
@@ -721,7 +690,6 @@ L’une des premières explications de cette hausse de la charge tient à la tec
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 En outre, le renforcement progressif des moyens d’action de l’État qui caractérise l’évolution des dispositions de l’article 55 aboutit logiquement à ce que les services, spécialement à l’échelon départemental, soient plus fortement mobilisés : établissement de l’inventaire et avis donné sur l’exemption, mais aussi notification des objectifs de rattrapage, quantitatifs et qualitatifs, fixés par périodes triennales, et calcul des reports ; établissement des dépenses déductibles du prélèvement. Ces responsabilités confiées au préfet de département et à ses services sont particulièrement importantes en matière de carence. Après avoir pris l’arrêté de mise en carence, le préfet met en œuvre un ensemble de moyens de contrainte ou de coercition, soit obligatoirement appliqués, soit laissés à son appréciation.
 
@@ -734,7 +702,6 @@ Afin de donner un contenu plus objectif à la question des contentieux relatifs 
 [^17]: 17 Cf. chapitre I §II-B. 18 Tribunal administratif de Cergy-Pontoise, commune de Saint-Cloud, ordonnance du juge des référés du 26 mars 2019 : suspension de l’arrêté de mise en carence pris par le préfet des Hauts-de-Seine, la commission départementale ayant méconnu l’étendue de sa compétence en n’émettant pas d’avis sur l’existence ou non de raisons objectives ayant empêché la commune de remplir son objectif triennal. 19 Article L. 302-9-1-2 du code de la construction et de l’habitation, repris à l’article L. 111-24 du code de l’urbanisme. 20 Tribunal administratif de Cergy-Pontoise, préfecture des Hauts-de-Seine contre commune d’Asnières sur Seine, ordonnance de référé du 29 juin2018.
 
 <!-- p. 37 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 DES MOYENS ET DES MÉTHODES DE CONTRÔLE À ADAPTER À LA COMPLEXITÉ DU DISPOSITIF ET À LA DIVERSITÉ DES ACTEURS
 
@@ -760,7 +727,6 @@ L’action de l’État s’inscrit dans un contexte général de réorganisatio
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 L’application des pouvoirs accordés au préfet de département en cas de carence est significative de ces tensions. S’agissant par exemple du transfert à l’État des autorisations d’urbanisme, cela avait été initialement conçu comme une possibilité pour le préfet de se voir attribuer dans les secteurs de la commune qu’il détermine l’intégralité de la compétence relative à la délivrance des autorisations d’urbanisme à destination du logement. À l’expérience, ce dispositif est apparu trop lourd à gérer.
 
@@ -775,7 +741,6 @@ Il n’est pas question de remettre en cause le rôle de l’échelon départeme
 [^23]: 23 Art. 98 de la Loi Égalité et citoyenneté du 27 janvier 2017, repris à l’article L. 302-9-1 du CCH. 24 Cf. chapitre II §II-B.
 
 <!-- p. 39 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 DES MOYENS ET DES MÉTHODES DE CONTRÔLE À ADAPTER À LA COMPLEXITÉ DU DISPOSITIF ET À LA DIVERSITÉ DES ACTEURS
 
@@ -801,7 +766,6 @@ Afin d’assurer un suivi rigoureux et exhaustif de l’application du dispositi
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 L’outil est évolutif et tient compte des modifications législatives (intégration des nouvelles catégories de logements issues de la loi relative à l’égalité et la citoyenneté et de la loi Élan, par exemple).
 
@@ -846,7 +810,6 @@ L’existence d’un outil national unique, alimenté par les services déconcen
 En raison de la complexité croissante des règles applicables, des points de difficultés majeurs ont pu être identifiés par les services déconcentrés de l’État comme par d’autres parties prenantes du dispositif (associations d’élus, Fondation Abbé Pierre). Ils concernent principalement, outre le calcul du montant du prélèvement sur les ressources des communes et l’établissement de la liste des dépenses déductibles, l’inventaire du nombre de logements sociaux et le calcul de l’indice de tension du parc social.
 
 <!-- p. 41 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 DES MOYENS ET DES MÉTHODES DE CONTRÔLE À ADAPTER À LA COMPLEXITÉ DU DISPOSITIF ET À LA DIVERSITÉ DES ACTEURS
 
@@ -868,7 +831,6 @@ Source : DDTM des Alpes-Maritimes
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 - l’identification des éventuels changements, lors de la réception de la deuxième et troisième salves d’extractions. En effet, comme le précise la réponse du préfet du Val-de-Marne à la Cour, la reprise annuelle de l’ensemble des données, plutôt qu’un système permettant de ne traiter que les différences, est une activité lourde et source d’erreurs potentielles.
 
@@ -885,7 +847,6 @@ Les difficultés rencontrées pour la première campagne d’inventaire intégra
 [^29]: 29 Les structures comme les logements foyers, les CHRS et les Cada sont comptabilisés comme autant de logements locatifs sociaux dès lors qu’elles sont constituées de logements autonomes (eau potable et système d’évacuation des eaux usées, disponibilité d’une pièce spéciale pour la toilette, d’un cabinet d’aisances intérieur au logement, d’un évier et d’appareils de cuisson). 30 Système d’enregistrement des logements-foyers.
 
 <!-- p. 43 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 DES MOYENS ET DES MÉTHODES DE CONTRÔLE À ADAPTER À LA COMPLEXITÉ DU DISPOSITIF ET À LA DIVERSITÉ DES ACTEURS
 
@@ -909,7 +870,6 @@ Ainsi dans les agglomérations de plus de 30 000 habitants, un effort supplémen
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 L’attribution d’un numéro national unique à chaque demandeur de logement social, prévue depuis 2017 par la loi relative à l’égalité et la citoyenneté, devrait permettre de corriger ce biais statistique. La DHUP s’est engagée, en réponse à une recommandation de la Cour, à la mettre en œuvre dans les meilleurs délais33.
 
@@ -934,7 +894,6 @@ Les communes déficitaires sont soumises à un prélèvement annuel sur leurs re
 [^33]: 33 Cour des comptes, rapport public 2020, « La numérisation de la demande de logement social ». 34 Modification de l’article R. 302-14 du CCH. 35 Le prélèvement brut est égal à 20 % du potentiel fiscal par habitant multiplié par le pourcentage de logements sociaux manquants par rapport à l’objectif de 20 % ou 25 %, avec un plafond fixé à 5 % ou à 7,5 % des dépenses réelles de fonctionnement de la commune de l’année précédente.
 
 <!-- p. 45 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 DES MOYENS ET DES MÉTHODES DE CONTRÔLE À ADAPTER À LA COMPLEXITÉ DU DISPOSITIF ET À LA DIVERSITÉ DES ACTEURS
 
@@ -988,7 +947,6 @@ L’arrêté précise le bénéficiaire du prélèvement : à savoir, par ordre 
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 Une fois cet arrêté pris et notifié à la commune, la DDFiP se charge de prélever le montant, par neuvième de mars à novembre, sur les attributions mentionnées au premier alinéa de l’article L. 2332-2 du CGCT36.
 
@@ -1007,7 +965,6 @@ Enfin, l’ajout par la loi de nouvelles catégories de logements au décompte S
 [^36]: 36 « Les taxes et impositions perçues par voie de rôle, pour le compte des communes et des établissements publics locaux, sont attribuées mensuellement, à raison d'un douzième de leur montant total, tel qu'il est prévu au budget de l'année en cours, le premier versement étant effectué avant le 31 janvier ».
 
 <!-- p. 47 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 DES MOYENS ET DES MÉTHODES DE CONTRÔLE À ADAPTER À LA COMPLEXITÉ DU DISPOSITIF ET À LA DIVERSITÉ DES ACTEURS
 
@@ -1029,7 +986,6 @@ Cette proposition, logique dans un souci de transparence et de contrôle de l’
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 Les établissements publics fonciers locaux (EPFL) et les établissements publics fonciers d’État (EPFE) doivent eux rendre compte de l’utilisation des fonds dans le cadre du rapport d’activité annuel présenté en conseil d’administration. Une communication au fil de l’eau permettrait aux EPCI d’avoir davantage de visibilité sur la nature des opérations financées par les sommes prélevées et de vérifier qu’elles sont bien mobilisées en priorité en faveur des projets des communes déficitaires et carencées.
 
@@ -1048,7 +1004,6 @@ Le constat de carence de la commune entraîne des conséquences importantes quan
 Au titre des moyens dont l’application est obligatoire, c’est d’abord la reprise de la gestion du contingent communal par le préfet : l’arrêté de carence « prévoit, pendant toute sa durée d’application, le transfert à l’État des droits de réservation (…) dont dispose la commune sur des logements sociaux existants ou à livrer, et la suspension ou modification des conventions de réservation passées par elle avec les bailleurs gestionnaires, ainsi que l’obligation pour la commune de communiquer au représentant de l’État dans le département la liste des bailleurs
 
 <!-- p. 49 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 DES MOYENS ET DES MÉTHODES DE CONTRÔLE À ADAPTER À LA COMPLEXITÉ DU DISPOSITIF ET À LA DIVERSITÉ DES ACTEURS
 
@@ -1068,12 +1023,9 @@ Afin d’apprécier si la carence et les moyens de coercition qui lui sont attac
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
-
-###### Tableau n° 1 : production de logement locatif social entre 2014 et 2019 pour les communes déficitaires en 2019
 
 <!-- tableau id=p050-t152 pages=50 -->
-Tableau n° 1 : production de logement locatif social entre 2014 et 2019 pour les communes déficitaires en 2019
+- **Titre** : Tableau n° 1 : production de logement locatif social entre 2014 et 2019 pour les communes déficitaires en 2019
 
 | Régions | Nombre de communes déficitaire prélèvement 2019 (inv. 1er janv. 2018) | LLS financés 2014* | LLS financés 2015* | LLS financés 2016 | LLS financés 2017 | LLS financés 2018 | LLS financés 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1091,21 +1043,18 @@ Tableau n° 1 : production de logement locatif social entre 2014 et 2019 pour le
 | PACA | 160 | 6 619 | 10 561 | 10 673 | 8 621 | 9 564 | 8 485 |
 | Pays de Loire | 32 | 1 563 | 1 070 | 1 139 | 1 038 | 1 366 | 971 |
 | France métropolitaine | 1 018 | 42 507 | 49 706 | 56 669 | 50 046 | 52 176 | 48 337 |
+
+- **Source** : DHUP
 <!-- /tableau -->
 
-Source : DHUP
-
 <!-- p. 51 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 DES MOYENS ET DES MÉTHODES DE CONTRÔLE À ADAPTER À LA COMPLEXITÉ DU DISPOSITIF ET À LA DIVERSITÉ DES ACTEURS
 
 51
 
-###### Tableau n° 2 : production de logement locatif social entre 2014 et 2019 pour les communes carencées en 2019
-
 <!-- tableau id=p051-t152 pages=51 -->
-Tableau n° 2 : production de logement locatif social entre 2014 et 2019 pour les communes carencées en 2019
+- **Titre** : Tableau n° 2 : production de logement locatif social entre 2014 et 2019 pour les communes carencées en 2019
 
 | Régions | Nombre de communes carencées | LLS financés 2014* | LLS financés 2015* | LLS financés 2016 | LLS financés 2017 | LLS financés 2018 | LLS financés 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1123,9 +1072,9 @@ Tableau n° 2 : production de logement locatif social entre 2014 et 2019 pour le
 | PACA | 69 | 1 363 | 1 547 | 1 862 | 2 146 | 2 781 | 3 073 |
 | Pays de Loire | 1 |  | 26 | 4 | 11 | 26 | 14 |
 | France métropolitaine | 240 | 3 910 | 5 099 | 5 896 | 6 955 | 10 223 | 10 591 |
-<!-- /tableau -->
 
-Source : DHUP
+- **Source** : DHUP
+<!-- /tableau -->
 
 Toutefois, à l’échelon régional, la Dreal PACA a mené une analyse portant sur la période 2011-2017 qui conduit à une appréciation nuancée, mais qui va dans le même sens48.
 
@@ -1133,7 +1082,6 @@ Toutefois, à l’échelon régional, la Dreal PACA a mené une analyse portant 
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 Les communes non déficitaires (catégorie regroupant en l’espèce les communes non concernées par la loi SRU et les communes ayant dépassé le taux de 25 %°) représentent 25 % de la population régionale. Leur poids dans la production régionale de logement social diminue progressivement : de 19 % sur 2011-2013 à 11 % sur 2017-2018.
 
@@ -1146,7 +1094,6 @@ Au sein des communes carencées, qui représentaient 30 % du total national au t
 ###### Schéma n° 4 : analyse des effets de la carence entre 2011 et 2017 en PACA
 
 <!-- p. 53 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 DES MOYENS ET DES MÉTHODES DE CONTRÔLE À ADAPTER À LA COMPLEXITÉ DU DISPOSITIF ET À LA DIVERSITÉ DES ACTEURS
 
@@ -1164,7 +1111,6 @@ Le transfert à l’État des droits de réservation est considéré a priori co
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 Les difficultés techniques pour les services de l’État, tenant au mode de calcul du prélèvement, qu’il soit appliqué automatiquement dans toute commune déficitaire ou que son montant soit laissé à l’appréciation du préfet dans les communes carencées, ainsi qu’au suivi des sommes prélevées, ont été précédemment mentionnées.
 
@@ -1179,7 +1125,6 @@ Par ailleurs, les limites ou les améliorations nécessaires du dispositif de pr
 [^50]: 50 Entretien avec le maire de Marolles en Brie du 20 novembre 2019. 51 Entretien avec le maire du Perreux sur Marne.
 
 <!-- p. 55 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 DES MOYENS ET DES MÉTHODES DE CONTRÔLE À ADAPTER À LA COMPLEXITÉ DU DISPOSITIF ET À LA DIVERSITÉ DES ACTEURS
 
@@ -1197,12 +1142,9 @@ Le tableau qui suit l’illustre bien pour le département des Alpes-Maritimes :
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
-
-###### Tableau n° 4 : bilan du traitement des DIA dans les Alpes-Maritimes en 2018
 
 <!-- tableau id=p056-t137 pages=56 -->
-Tableau n° 4 : bilan du traitement des DIA dans les Alpes-Maritimes en 2018
+- **Titre** : Tableau n° 4 : bilan du traitement des DIA dans les Alpes-Maritimes en 2018
 
 | NOM COMMUNE | Nb DIA Sans suite | Nb DIA Étudiées | dont préemptions | Nb Renonciation s expresses | total | Nombre de logements (potentiel) | % de demandes de renonciation/nb de DIA |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1229,16 +1171,15 @@ Tableau n° 4 : bilan du traitement des DIA dans les Alpes-Maritimes en 2018
 | VENCE | 334 | 16 | 2 | 14 | 364 | 1 | 3,85 % |
 | VILLEFRANCHE-SUR-MER | 69 | 11 | 0 | 2 | 82 | 0 | 2,44 % |
 | TOTAL | 8144 | 145 | 10 | 435 | 8724 | >52 LLS |  |
-<!-- /tableau -->
 
-Source : DDTM des Alpes-Maritimes
+- **Source** : DDTM des Alpes-Maritimes
+<!-- /tableau -->
 
 Dans la pratique, cependant, les services déconcentrés « aménagent » le transfert. Ils établissent une relation de coopération et de dialogue avec les communes en leur confiant une large part du travail d’instruction des DIA. Ils demandent, par exemple, à la collectivité d’opérer une présélection et de leur transmettre un avis signalant les déclarations considérées comme les plus intéressantes en vue d’une préemption ultérieure60. Dans le même sens, les préfets délèguent par convention l’exercice du droit de préemption, le plus souvent à des établissements publics fonciers (EPF), car la plupart des communes ayant fait l’objet d’un arrêté de carence se situent dans le périmètre d’intervention d’un de ces établissements. Ces conventions passées entre l’État et l’EPF peuvent être signées au niveau régional61. Allant plus loin dans le sens de la collaboration entre tous les acteurs, en Île-de-France sont signés des « protocoles précisant les modalités de collaboration entre la commune, l’État et l’établissement public foncier régional (EPFIF) ». Ces assouplissements et aménagements permettent de donner plus d’effectivité au transfert du droit de préemption. Selon les déclarations effectuées par les services dans le cadre de l’enquête annuelle 2018, on compterait ainsi 1 286 logements sociaux
 
 60Entretien avec les représentants de la commune du Perreux-sur-Marne, 20 novembre 2019. 61 Par exemple, la convention cadre signée le 14 décembre 2015 entre le préfet de la région PACA et la directrice générale de l’EPF PACA.
 
 <!-- p. 57 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 DES MOYENS ET DES MÉTHODES DE CONTRÔLE À ADAPTER À LA COMPLEXITÉ DU DISPOSITIF ET À LA DIVERSITÉ DES ACTEURS
 
@@ -1260,7 +1201,6 @@ Il en va de même de la possibilité de conclure une convention avec un opérate
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 Cette diversité dans l’application se mesure aussi s’agissant des mesures pour lesquelles le préfet a compétence liée. Les taux de majoration varient selon les communes et leur situation, ce qui en soi ne contrevient pas aux dispositions prévues par le législateur.
 
@@ -1279,7 +1219,6 @@ De même, il peut veiller à donner une cohérence régionale s’agissant de l�
 [^67]: 67 Source : DHUP.
 
 <!-- p. 59 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 DES MOYENS ET DES MÉTHODES DE CONTRÔLE À ADAPTER À LA COMPLEXITÉ DU DISPOSITIF ET À LA DIVERSITÉ DES ACTEURS
 
@@ -1301,7 +1240,6 @@ Cet ensemble de documents vise à présenter les textes et à en préciser le co
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 C’est le cas par exemple du sujet de l’exemption pour laquelle la direction générale de l’aménagement, du logement et de la nature (DGALN) a présenté une « grille d’analyse de la situation des communes ». Celle-ci précise le contenu des critères énoncés par la loi, mais indique aussi les autres éléments d’appréciation de la situation des communes qui doivent être pris en considération : taux de tension sur la demande de logement social ; mobilité au sein des bassins de vie et d’emplois ; volontarisme des communes70. Cette grille rappelle implicitement le caractère nécessaire, mais non suffisant, des trois critères énoncés par le législateur, conformément à la jurisprudence du Conseil d’État71. À la lumière de la procédure conduite en 2017, il était apparu en effet que 57 communes avaient été proposées à l’exemption avec avis favorable des préfets de région, propositions fondées exclusivement sur l’application du critère de « mauvaise desserte des transports en commun », alors qu’elles étaient situées dans des intercommunalités au sein desquelles s’exprimait une très forte tension sur la demande de logement social.
 
@@ -1318,7 +1256,6 @@ La loi relative à l’égalité et à la citoyenneté a nettement renforcé ses
 [^70]: 70 Flash DGALN n°08-2019. SRU-Présentation des modalités et du calendrier de mise en œuvre, en 2019, de la procédure d’exemption pour la période 2020-2022. 31 juillet 2019. 71 Cf. Chapitre I II -B - du présent rapport. 72 DHUP. Annexe technique à l’instruction relative à la procédure de bilan à mener au titre de la cinquième période triennale 2014-2016. 73 Son rôle et ses missions sont définis à l’article L. 302-9-1-1 II du CCH.
 
 <!-- p. 61 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 DES MOYENS ET DES MÉTHODES DE CONTRÔLE À ADAPTER À LA COMPLEXITÉ DU DISPOSITIF ET À LA DIVERSITÉ DES ACTEURS
 
@@ -1342,7 +1279,6 @@ Dans ce cadre, certains préfets ont proposé des communes à la carence, puis �
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 Une autre divergence d’appréciation concerne l’application de l’exemption. Certains préfets proposent parfois l’exemption car une commune est sur une trajectoire permettant d’atteindre à terme les 20 % ou 25 % de logements sociaux. La commission s’oppose à cette position, en considérant qu’il est discutable d’exempter une commune simplement parce qu’elle respecte la loi75.
 
@@ -1357,7 +1293,6 @@ Si l’on se réfère au texte du CCH, le préfet de région et les services ré
 [^75]: 75 Entretien avec le Président de la commission nationale, le 17 décembre 2019. La position de la commission sur ce point est partagée par la Fondation Abbé Pierre. 76 Cf. amendement déposé au Sénat, article additionnel après l’article 46 bis B.
 
 <!-- p. 63 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 DES MOYENS ET DES MÉTHODES DE CONTRÔLE À ADAPTER À LA COMPLEXITÉ DU DISPOSITIF ET À LA DIVERSITÉ DES ACTEURS
 
@@ -1377,7 +1312,6 @@ Sans remettre en cause les compétences confiées au préfet de département ni 
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 ###### ___________________ CONCLUSION ET RECOMMANDATIONS __________________
 
@@ -1402,7 +1336,6 @@ La Cour formule ainsi les recommandations suivantes :
 \4. améliorer les outils de recensement et de suivi des situations locales dans un objectif de simplification et de fiabilisation (DHUP) ;
 
 <!-- p. 65 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 DES MOYENS ET DES MÉTHODES DE CONTRÔLE À ADAPTER À LA COMPLEXITÉ DU DISPOSITIF ET À LA DIVERSITÉ DES ACTEURS
 
@@ -1413,7 +1346,6 @@ DES MOYENS ET DES MÉTHODES DE CONTRÔLE À ADAPTER À LA COMPLEXITÉ DU DISPOSI
 \6. préciser au niveau national les conditions de l’utilisation des moyens de l’État en cas de carence en assurant la diffusion des éléments de doctrine ainsi que de l’information sur les expériences et les initiatives positives menées dans les différents départements (DHUP).
 
 <!-- p. 67 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 # Chapitre III
 
@@ -1435,7 +1367,6 @@ L’instruction du gouvernement relative aux conditions de réalisation du bilan
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 Sur l’ensemble du territoire métropolitain, alors que les logements sociaux produits sur la période 2014-2016 dans les communes SRU ont augmenté d’environ 25 % par rapport à 2011-2013, ce qui peut témoigner des dynamiques en place, la part de ces communes n’ayant pas atteint leur objectif de rattrapage et qui sont donc « sanctionnables » à ce titre est passée de 39 à 45 %. Au terme du triennal 2017-2019, la progression n’est que de 12 % et le nombre de communes n’ayant pas atteint leur objectif demeure de 550, soit 53 % des communes soumises SRU81.
 
@@ -1458,7 +1389,6 @@ Le troisième, « quelles hypothèses pour obtenir 25 % en 2025 », repose sur d
 [^81]: 81 Source : DHUP. 83 Grégoire Fauconnier, La loi SRU, un objectif inaccessible ?, politique du logement-analyses et débats, 15 juin 2020. 84 Cf. par exemple l’entretien avec le maire de Lambersart. 85 Analyse citée dans le cadre d’une enquête menée par une formation inter juridictions de la Cour portant sur la territorialisation de la politique du logement. 86 Dreal-PACA : Mobilisation des outils de production du logement social en vue de l’atteinte des objectifs SRU-Quel bilan en Provence –Alpes-Côte d’Azur ?
 
 <!-- p. 69 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 LES AJUSTEMENTS NÉCESSAIRES DU DISPOSITIF FACE À L’ÉCHÉANCE DE 2025
 
@@ -1482,7 +1412,6 @@ Depuis la loi Égalité et citoyenneté, qui a traduit la volonté du législate
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 La situation actuelle n’est donc pas satisfaisante. Elle alimente un soupçon exprimé à l’encontre des préfets, comme l’expriment les mentions de « laxisme » évoqué par la Fondation Abbé Pierre ou les divergences avec certaines positions de la commission nationale SRU relatives à l’exemption ou à la mise en carence. Ces faiblesses placent les services déconcentrés de l’État dans une situation délicate en les conduisant à ne pas appliquer strictement la loi, avec l’assentiment implicite de l’administration centrale. Enfin, l’impossibilité effective d’atteindre l’objectif fixé dans le délai établi peut conduire à décourager de nombreux élus.
 
@@ -1499,7 +1428,6 @@ Il semble toutefois nécessaire de porter des adaptations à la loi. Premier imp
 [^90]: 90 Cf. Grégoire Fauconnier, Loi SRU : un objectif inaccessible, Politique du logement-analyses et débats, 15 juin 2020. 91 Même si, pour éviter cette conséquence, l’AdCF propose d’assortir l’objectif de logements en flux d’un objectif de rattrapage sur le stock à définir (courrier du 9 décembre 2020 adressé à la Cour des comptes).
 
 <!-- p. 71 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 LES AJUSTEMENTS NÉCESSAIRES DU DISPOSITIF FACE À L’ÉCHÉANCE DE 2025
 
@@ -1527,7 +1455,6 @@ De fait, l’objectif de mixité sociale, pourtant affiché dans de nombreuses p
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 Les effets de l’article 55 de la SRU sur l’amélioration de la mixité sociale ne sont d’ailleurs pas réellement évalués. L’analyse des bilans triennaux établis par le commission SRU met en lumière que le dispositif de l’article 55 a permis d’engager un effort de rattrapage dans les communes en déficit, insistant ainsi sur l’aspect quantitatif de la production du logement social, avec une vision en stock. Mais les déséquilibres dans la répartition des logements sociaux entre territoires restent importants96, y compris au sein même des communes97. L’étude précitée de Grégoire Fauconnier, réalisée dans le département des Yvelines entre 2002 et 2016, tend à montrer que « la loi SRU se traduit bel et bien par l’implantation de logements sociaux dans les communes déficitaires. Cependant, le pourcentage de logements sociaux n’augmente que modérément à cause de la construction parallèle de logements privés. Enfin, il y a de quoi s’interroger sur la nature « sociale » des logements réalisés dans le cadre de l’application de la loi SRU tant leurs caractéristiques semblent en fait limiter la mixité »98.
 
@@ -1538,7 +1465,6 @@ Par ailleurs, les dépenses consacrées par les collectivités à la correction 
 [^96]: 96 Cour des comptes, Les communes défavorisées d’Île-de-France : des difficultés structurelles appelant des réformes d’ampleur,chapitre du rapport public annuel 2019,février 2019-. 97 D’après le bilan triennal 2014-2016 de la commission SRU, à Paris, cinq arrondissements dépassent le seuil de 20 % tandis que quatre ont des taux inférieurs à 4 %, à Lyon, les 8ème et 9éme arrondissement ont des taux élevés alors que le 6ème a un taux très faible. 98 Grégoire Fauconnier, Logement social et application de la loi SRU : la lettre plutôt que l’esprit, métro politiques.eu.
 
 <!-- p. 73 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 LES AJUSTEMENTS NÉCESSAIRES DU DISPOSITIF FACE À L’ÉCHÉANCE DE 2025
 
@@ -1558,7 +1484,6 @@ Ainsi, la mise en œuvre d’une politique de droit au logement tournée vers le
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 L’objectif de mixité sociale paraît ainsi particulièrement difficile à décliner dans une stratégie opérationnelle cohérente. Il est donc nécessaire que les stratégies locales de peuplement soient partagées par tous les acteurs locaux, qu’elles fassent l’objet d’une forte appropriation politique, qu’elles soient appliquées avec constance et dans la durée en résistant, le cas échéant, aux décisions d’urgence et que dans l’aire urbaine existent des alternatives pour continuer de proposer des solutions aux ménages qui sont les plus en difficulté. La loi Égalité et citoyenneté du 27 janvier 2017 vise ainsi à clarifier les critères d’attribution des logements sociaux et à atteindre une meilleure répartition du parc de logement social au sein des villes et des quartiers.
 
@@ -1581,7 +1506,6 @@ Nombre de maires font valoir qu’en dépit de leur volonté d’appliquer la lo
 [^101]: 101 Le logement social est pensé, dans ce cadre, en dehors des mécanismes du marché. 102 Dreal PACA, Septembre 2019, Mobilisation des outils de production du logement social en vue de l’atteinte des objectifs SRU – Quel bilan en Provence-Alpes-Côte d’Azur ?
 
 <!-- p. 75 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 LES AJUSTEMENTS NÉCESSAIRES DU DISPOSITIF FACE À L’ÉCHÉANCE DE 2025
 
@@ -1603,7 +1527,6 @@ Autre proposition d’extension de l’inventaire, certains maires suggèrent d�
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 De façon plus générale, il est suggéré de prolonger le calendrier de réalisation des objectifs au-delà de la date butoir de 2025 ou d’étendre la période de référence du bilan de trois à cinq ans, les opérations de construction de logements sociaux, souvent longues à monter au plan local, s’étalant fréquemment sur des temps supérieurs à la période triennale.
 
@@ -1626,7 +1549,6 @@ Même si son rôle est consultatif, et si les maires ont parfois le sentiment de
 [^106]: 106 Art. L. 302-6 du CCH. 107 Art. L. 302-9-1-1. du CCH. 108 Entretien avec les services de l’État du département du Nord, 26 novembre 2019.
 
 <!-- p. 77 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 LES AJUSTEMENTS NÉCESSAIRES DU DISPOSITIF FACE À L’ÉCHÉANCE DE 2025
 
@@ -1646,12 +1568,9 @@ Initialement, cet outil était conçu comme destiné prioritairement aux commune
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
-
-###### Tableau n° 5 : nombre des communes ayant un contrat de mixité sociale par région
 
 <!-- tableau id=p078-t138 pages=78 -->
-Tableau n° 5 : nombre des communes ayant un contrat de mixité sociale par région
+- **Titre** : Tableau n° 5 : nombre des communes ayant un contrat de mixité sociale par région
 
 | Région | Nombre de communes soumises à l'article 55 en 2019 | Nombre des communes ayant un CMS en 2018 | Nombre des communes carencée sur la période 2014-2016 ayant un CMS en cours en 2018 |
 | --- | --- | --- | --- |
@@ -1674,14 +1593,13 @@ Tableau n° 5 : nombre des communes ayant un contrat de mixité sociale par rég
 | Réunion | 12 | 0 | 0 |
 | Mayotte | 2 | 0 | 0 |
 | Total France entière | 1065 | 213 | 89 |
-<!-- /tableau -->
 
-Source : DHUP - Données des DDT pour le bilan annuel 2019 - prélèvement 2019 en référence à l'inventaire au 1e janvier 2018
+- **Source** : DHUP - Données des DDT pour le bilan annuel 2019 - prélèvement 2019 en référence à l'inventaire au 1e janvier 2018
+<!-- /tableau -->
 
 Le rapprochement du nombre de contrats de mixité sociale conclus avec le nombre de communes « soumises SRU » montre que ce dispositif a été relativement peu utilisé. La comparaison avec le nombre total de communes carencées (269 communes après le triennal 2014-2016, 280 pour 2017-2019) indique en outre qu’elle a concerné faiblement les communes qui en auraient eu le plus besoin et constituaient la cible privilégiée lors de la mise en place du
 
 <!-- p. 79 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 LES AJUSTEMENTS NÉCESSAIRES DU DISPOSITIF FACE À L’ÉCHÉANCE DE 2025
 
@@ -1707,7 +1625,6 @@ Au total, conçus comme des instruments de dialogue et de mobilisation des outil
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 à écarter le constat de carence d’une commune, ces contrats de mixité sociale gagneraient à être plus précis dans leur contenu, qu’il s’agisse des engagements de l’État comme de la commune quant aux outils qu’elle mobilisera dans le cadre du PLU, mais aussi des objectifs de production qui doivent être chiffrés très explicitement117. Trop souvent en effet ces contrats se limitent à une simple revue des projets en cours. Ce chiffrage figurant dans les contrats permettrait d’éviter un détournement de leur usage et une signature par un exécutif local peu disposé à mettre en œuvre les actions nécessaires.
 
@@ -1726,7 +1643,6 @@ Cependant ce dispositif avait pu être détourné dans son application, permetta
 [^117]: 117 Cette position est notamment partagée par la Commission nationale SRU dans son récent rapport de janvier 2021 sur l'après-2025. 118 Cf. Chapitre I I -A -. 119 Cela a notamment été le cas de l’intercommunalité d’Aix-Marseille Provence.
 
 <!-- p. 81 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 LES AJUSTEMENTS NÉCESSAIRES DU DISPOSITIF FACE À L’ÉCHÉANCE DE 2025
 
@@ -1746,7 +1662,6 @@ C’est notamment le cas de la communauté urbaine du Grand Poitiers.
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 Une expérience originale : la demande d’exemption des obligations SRU
 
@@ -1767,7 +1682,6 @@ Plutôt que de devoir renoncer à toute mutualisation des objectifs de la loi SR
 En définitive et en utilisant conjointement le contrat de mixité sociale signé entre la commune et l’État et l’implication de la structure intercommunale dans l’application de l’article 55, il serait possible d’avoir une application différenciée du calendrier d’atteinte du taux de logements sociaux et d’accepter une échéance plus lointaine pour certaines communes. En d’autres termes, si un pourcentage uniforme demeurerait fixé au niveau national, le délai d’atteinte de cet objectif pourrait varier selon les collectivités. Un pas supplémentaire d’évolution consisterait à abandonner le taux uniforme et à accepter des taux différenciés selon les communes. Toutefois, un tel changement porterait une atteinte excessive à l’article 55, à son principe et son objectif.
 
 <!-- p. 83 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 LES AJUSTEMENTS NÉCESSAIRES DU DISPOSITIF FACE À L’ÉCHÉANCE DE 2025
 
@@ -1789,7 +1703,6 @@ Par ailleurs, ce contrat est également signé par la métropole et les bailleur
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 ###### ___________________ CONCLUSION ET RECOMMANDATIONS __________________
 
@@ -1810,7 +1723,6 @@ La Cour formule ainsi les recommandations suivantes :
 \9. prévoir pour certaines communes une application différenciée du calendrier d’atteinte du taux de logements sociaux, s’inscrivant dans une perspective intercommunale équilibrée et s’appuyant sur la signature d’un contrat de mixité sociale précis quant à ses objectifs et ses engagements et mobilisant l’ensemble des instruments dont disposent les signataires (DHUP).
 
 <!-- p. 85 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 ## Conclusion générale
 
@@ -1826,14 +1738,12 @@ Mais si le nombre de logements locatifs sociaux a progressé, il n’en va pas d
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 Sans remettre en cause cet article dans son principe ni ses objectifs, et en conservant à l’esprit les résultats déjà obtenus, la principale voie d’adaptation qui est proposée à l’issue de cette enquête est de prendre en compte de façon plus fine les spécificités des communes concernées et de retenir une application différenciée du dispositif selon les situations locales. Une telle orientation est susceptible de s’intégrer dans le cadre d’évolutions législatives futures.
 
 Plus largement, les observations relatives à l’objectif de mixité sociale, à la difficulté de le définir et de le mesurer, doivent également conduire, dans la perspective de « l’après 2025 », à ouvrir la réflexion sur le dispositif destiné à succéder à l’article 55. Ce nouveau cadre devrait intégrer l’évolution sociale de la population et sa répartition territoriale, en affinant la distinction entre les zones de tension et les zones peu tendues ainsi que les nouveaux équilibres de compétences entre les collectivités territoriales.
 
 <!-- p. 87 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 ## Annexes
 
@@ -1849,7 +1759,6 @@ Plus largement, les observations relatives à l’objectif de mixité sociale, �
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 ##### Annexe n° 1 : liste des personnes et organismes rencontrés
 
@@ -1902,7 +1811,6 @@ Directeur de la cohésion sociale et du développement urbain
 Délégué général
 
 <!-- p. 89 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 ANNEXES
 
@@ -1974,7 +1882,6 @@ Nice et conseillère métropolitaine déléguée de la métropole Nice Côte d�
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 Commune Le Cannet
 
@@ -2037,7 +1944,6 @@ Commune Le Cannet
 - Responsable politique locale de l’habitat au service habitat
 
 <!-- p. 91 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 ANNEXES
 
@@ -2095,14 +2001,12 @@ Délégué du président pour l’urbanisme et l’aménagement de l'espace -Com
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 ##### Annexe n° 2 : schéma de fonctionnement de l’article 55 de la loi SRU
 
 Source : CGEDD, Expertise de l'application de l'article 55 de la loi relative à la solidarité et au renouvellement urbains, Octobre 2015 –Le fonds national des aides à la pierre (FNAP) a été créé en 2016 et le fonds d'aménagement urbain (FAU) a été supprimé.
 
 <!-- p. 93 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 ANNEXES
 
@@ -2112,12 +2016,10 @@ ANNEXES
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 ##### Annexe n° 4 : carte des 280 communes carencées – 2017-2019
 
 <!-- p. 95 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 ANNEXES
 
@@ -2126,7 +2028,6 @@ ANNEXES
 ##### Annexe n° 5 : liste des logements retenus dans l’inventaire SRU
 
 <!-- p. 97 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 ANNEXES
 
@@ -2136,12 +2037,10 @@ Source : DHUP, « Guide pratique de la mise en œuvre de l’article 55 de la lo
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 ##### Annexe n° 6 : bilan 2017-2019 actualisé en 2020 (source DHUP)
 
 <!-- p. 99 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 ANNEXES
 
@@ -2149,12 +2048,10 @@ ANNEXES
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 ##### Annexe n° 7 : situation des communes vis-à-vis de l’échéance 2025 (Source DHUP)
 
 <!-- p. 101 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 ANNEXES
 
@@ -2162,7 +2059,6 @@ ANNEXES
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes L’application de l’article 55 de la loi SRU - février 2021 -->
 
 Pour les communes devant atteindre 20 % de part de LLS en 2025, il faudrait cinq ans en moyenne pour atteindre l’objectif selon le scénario haut et 14 ans dans le scénario moyen. Le nombre d’années nécessaire augmente en fonction de l’écart en points à l’objectif. À titre d’exemple, pour les 13 communes dont l’écart de points est compris entre 10 et 11 points, 10 années sont nécessaires dans le scénario haut, 24 dans le scénario moyen.
 

@@ -32,7 +32,6 @@ errata: []
 ##### Avril 2025
 
 <!-- p. 3 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Sommaire
 
@@ -63,7 +62,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- sommaire -->
 - Chapitre III Les dépenses de l’État — p. 81
@@ -89,7 +87,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Procédures et méthodes
 
@@ -105,7 +102,6 @@ Prévu par le 4° de l’article 58 de la loi organique relative aux lois de fin
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Ces rapports ainsi que l’acte de certification des comptes de l’État
 
@@ -122,7 +118,6 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication. Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Le rapport d’instruction, comme les projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles.
 
 <!-- p. 7 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 PROCÉDURES ET MÉTHODES
 
@@ -144,7 +139,6 @@ Ces documents contiennent une analyse approfondie de l’exécution budgétaire 
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Ces 61 notes sont consultables sur le site internet de la Cour des
 
@@ -155,7 +149,6 @@ Le rapport de la Cour des comptes sur le budget de l’État est accessible en l
 Il est également diffusé par La Documentation française.
 
 <!-- p. 9 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Délibéré
 
@@ -175,7 +168,6 @@ Ont été entendus :
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - en ses observations orales, sans avoir pris part au délibéré,
 
@@ -186,7 +178,6 @@ Mme Wirgin, secrétaire générale, assurait le secrétariat de la chambre du co
 Fait à la Cour, le 9 avril 2025.
 
 <!-- p. 11 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Synthèse
 
@@ -206,7 +197,6 @@ Le résultat budgétaire est en amélioration de 17,1 Md€ par rapport à 2023 
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Ce niveau toujours très élevé de déficit tient d’abord et principalement à des faiblesses imputables à la loi de finances initiale pour 2024.
 
@@ -221,7 +211,6 @@ Dans ces conditions, il eût été logique qu’une fois connus ces résultats, 
 Le Gouvernement, ayant fait le choix de ne pas déposer un tel PLFR pendant l’hiver 2024, s’est privé du seul vecteur qui eût permis un ajustement des recettes et a déployé, à défaut, une stratégie de gestion serrée et sous tension des crédits des ministères. Il s’en est suivi un pilotage erratique des crédits et une succession de reports, gels, surgels et « rabots » avec, à la clé, des résultats visibles en termes de maîtrise de la dépense, mais peu d’économies pérennes.
 
 <!-- p. 13 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SYNTHÈSE
 
@@ -243,7 +232,6 @@ Cette dégradation de la situation financière de l’État intervient dans un c
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Des recettes fiscales en légère augmentation par rapport à 2023 du fait de hausses d’impôts mais très inférieures aux prévisions
 
@@ -262,7 +250,6 @@ L’évolution spontanée plus faible que prévu a pesé sur les recettes fiscal
 En sens inverse, les mesures nouvelles, de périmètre et de transfert de fiscalité ont conduit à augmenter les recettes fiscales nettes de 3,6 Md€ en 2024, soit 5,6 Md€ au-dessus de la prévision de la LFI pour 2024.
 
 <!-- p. 15 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SYNTHÈSE
 
@@ -282,7 +269,6 @@ L’année 2024 a en outre été caractérisée par une gestion serrée des cré
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Ce pilotage de la dépense erratique et peu lisible avait pour objectif, faute de loi de finances rectificative, de mettre sous tension les dépenses de l’État en réaction aux moins-values de recettes fiscales constatées dès le début de l’exercice. Il a permis d’annuler un total de 17,8 Md€ de crédits sur l’année et de couvrir ainsi des dépassements sur plusieurs postes de dépenses, à hauteur de 8,0 Md€. La différence, soit près de 9,8 Md€, a permis de limiter la dégradation du déficit budgétaire.
 
@@ -293,7 +279,6 @@ Il s’agit là d’un résultat notable sur 2024, mais il doit être relevé qu
 Enfin, la Cour relève le montant très élevé des restes à payer (c’est-à-dire des dépenses d’ores et déjà engagées mais pas encore décaissées), qui s’élèvent en fin d’exercice à 217 Md€ (hors amortissement budgétaire de la dette covid, dont le mécanisme de comptabilisation a été opportunément modifié en LFI 2025), soit l’équivalent de presque trois années de dépenses ministérielles hors masse salariale. La rigidification du budget de l’État qui en résulte sur les années à venir est d’autant plus importante que le présent rapport évalue entre 260 et 320 Md€ les autres engagements pluriannuels souscrits par l’État sous des formes variées et plus ou moins contraignantes (lois de programmation sectorielles, contrats de plan État-Régions, contrats d’objectifs et de moyens conclus avec des opérateurs, stratégies pluriannuelles diverses, etc.) qui s’ajoutent aux restes à payer déjà comptabilisés.
 
 <!-- p. 17 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SYNTHÈSE
 
@@ -304,7 +289,6 @@ L’ensemble des analyses proposées par le présent travail sur les 443,4 Md€
 Afin de conforter ces évolutions, dans le contexte du plan d’action pour améliorer le pilotage des finances publiques annoncé par le Gouvernement en mars 2025, il serait souhaitable d’inclure dans les documents budgétaires, pour chaque mission, et sur la base d’une méthodologie exposée de manière transparente, un tableau récapitulant l’évolution de la dépense entre la loi de finances initiale de l’exercice N et le projet de loi de finances (PLF) pour N+1, selon trois composantes : l’évolution tendancielle des dépenses, les dépenses nouvelles et les économies proposées.
 
 <!-- p. 19 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Récapitulatif des recommandations
 
@@ -323,7 +307,6 @@ Afin de conforter ces évolutions, dans le contexte du plan d’action pour amé
 \7. Inclure dans le projet annuel de performance associé à chaque mission budgétaire un tableau récapitulatif de l’évolution de la dépense entre la LFI N et le PLF N+1 faisant apparaître les montants respectifs (1) de l’évolution tendancielle des dépenses, (2) des dépenses nouvelles (3) et des économies proposées dans le cadre du PLF (recommandation nouvelle).
 
 <!-- p. 21 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Introduction
 
@@ -339,7 +322,6 @@ Le deuxième chapitre présente les recettes fiscales et non fiscales du budget 
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le troisième chapitre analyse les dépenses du budget général. En baisse par rapport à 2023 sous l’effet de facteurs conjoncturels, de « bonnes surprises » sur les dépenses non pilotables et d’une gestion serrée des crédits en cours d’année à défaut de véritables économies pérennes, leur niveau demeure très élevé, et n’a pas permis d’éviter le dérapage du solde budgétaire. Ce chapitre comporte également une analyse de la rigidification du budget de l’État pour l’année 2025 et les suivantes, du fait de l’accumulation d’engagements pluriannuels de natures diverses, qui représentent d’ores et déjà près de trois années de dépenses ministérielles hors masse salariale pour les seuls restes à payer déjà comptabilisés.
 
@@ -356,7 +338,6 @@ De plus, le projet de loi de règlement et d’approbation des comptes de l’ex
 Enfin, le Parlement a adopté la loi spéciale n° 2024-1188 du 20 décembre 2024, dite « services votés », dans l’attente de l’adoption de la loi de finances pour 2025, finalement intervenue le 14 février 2025.
 
 <!-- p. 23 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre I
 
@@ -370,7 +351,6 @@ Le déficit budgétaire constaté en exécution s’élève à - 155,9 Md€ en 
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En comptabilité nationale, le déficit de l’État s’établit à 152,3 Md€2, soit l’équivalent de 5,2 points de produit intérieur brut. Il est quasiment inchangé en euros courants par rapport à 2023, où il avait atteint 151,9 Md€.
 
@@ -383,7 +363,6 @@ Les résultats de l’exercice 2023 ayant rendu les cibles de la LFI 2024 quasi-
 [^2]: 2 Certaines opérations financières ont un impact sur le solde budgétaire, et non sur le solde en comptabilité nationale (prises de participation, prêts accordés par l’État, etc.) ; elles améliorent le solde en comptabilité nationale de 5,1 Md€. A l’inverse, la prise en compte en comptabilité nationale des « droits constatés » (prise en compte différée ou anticipée de certaines dépenses ou recettes) dégrade le solde en comptabilité nationale de 7,0 Md€. Enfin, la prise en compte différenciée des intérêts courus non échus, pour la partie des emprunts indexée sur l’inflation, vient améliorer le solde en comptabilité nationale de 5,7 Md€.
 
 <!-- p. 25 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RÉSULTATS DE L’EXERCICE 2024
 
@@ -405,14 +384,11 @@ Analyser le niveau atteint par le déficit budgétaire implique cependant de rev
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 De plus, il convient de relever le paradoxe qui a vu le Gouvernement réviser sa prévision de croissance à 1,0 % dès le mois de février 2024 sans déposer pour autant de projet de loi de finances rectificative (PLFR), qui seul aurait permis d’actualiser les prévisions de recettes et les plafonds de dépenses. La moins-value de recettes fiscales héritée de l’exercice 2023, elle aussi connue en début d’année, aurait déjà dû justifier à elle seule un tel PLFR eu égard à son impact par « effet de base » sur l’exécution 2024.
 
-###### Tableau n° 1 : solde budgétaire de l’État en 2024 , Md€
-
 <!-- tableau id=p026-t295 pages=26 -->
-Tableau n° 1 : solde budgétaire de l’État en 2024 , Md€
+- **Titre** : Tableau n° 1 : solde budgétaire de l’État en 2024 , Md€
 
 |  | Exécution | LFI | LFG | Exécution |
 | --- | --- | --- | --- | --- |
@@ -439,12 +415,11 @@ Tableau n° 1 : solde budgétaire de l’État en 2024 , Md€
 | Solde comptes d'opérations monétaires | 64 | 110 | 110 | 82 |
 | Solde comptes spéciaux (l) | - 5 101 | - 5 728 | - 3 901 | - 2 350 |
 | Solde général (j + k + l) | - 172 972 | - 146 891 | - 162 404 | - 155 930 |
+
+- **Source** : direction du budget et système d’information Chorus
 <!-- /tableau -->
 
-Source : direction du budget et système d’information Chorus
-
 <!-- p. 27 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RÉSULTATS DE L’EXERCICE 2024
 
@@ -458,12 +433,9 @@ Le solde des comptes spéciaux (hors opérations avec le Fonds monétaire intern
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 2 : solde détaillé des comptes d’affectation spéciale et des comptes de concours financiers
 
 <!-- tableau id=p028-t210 pages=28 -->
-Tableau n° 2 : solde détaillé des comptes d’affectation spéciale et des comptes de concours financiers
+- **Titre** : Tableau n° 2 : solde détaillé des comptes d’affectation spéciale et des comptes de concours financiers
 
 | En M€ | Exéc. 2022 | Exéc. 2023 | LFI 2024 | Exéc. 2024 |
 | --- | --- | --- | --- | --- |
@@ -492,12 +464,11 @@ Tableau n° 2 : solde détaillé des comptes d’affectation spéciale et des co
 | Total comptes de commerce | 110 | 319 | - 173 | 411 |
 | Total comptes d'opérations monétaires | - 493 | 64 | 110 | 82 |
 | Total comptes spéciaux hors FMI | 6 726 | - 5 101 | - 5 728 | - 2 350 |
+
+- **Source** : direction du budget et Chorus
 <!-- /tableau -->
 
-Source : direction du budget et Chorus
-
 <!-- p. 29 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RÉSULTATS DE L’EXERCICE 2024
 
@@ -517,12 +488,9 @@ Cette légère hausse, qui fait suite à une nette baisse en 2023 (- 7,4 Md€, 
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 3 : prévision et exécution des recettes fiscales nettes de l’État en 2024, Md€
 
 <!-- tableau id=p030-t210 pages=30 -->
-Tableau n° 3 : prévision et exécution des recettes fiscales nettes de l’État en 2024, Md€
+- **Titre** : Tableau n° 3 : prévision et exécution des recettes fiscales nettes de l’État en 2024, Md€
 
 |  | Exécution 2023 | PLF 2024 | LFI 2024 | Révisé 2024* | LFG 2024 | Exécution 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -532,9 +500,9 @@ Tableau n° 3 : prévision et exécution des recettes fiscales nettes de l’Ét
 | Taxe sur la valeur ajoutée nette | 95,2 | 100,4 | 100,8 | 96,1 | 95,6 | 96,8 |
 | Autres recettes fiscales nettes | 65,5 | 66,3 | 66,9 | 65,1 | 65,9 | 67,5 |
 | Recettes fiscales nettes | 322,9 | 349,4 | 348,5 | 322,5 | 323,3 | 325,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après direction du budget Note de lecture : en application de la loi organique du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques, les recettes fiscales nettes correspondent désormais à la différence entre les recettes fiscales brutes et les remboursements et dégrèvements d’impôts d’État uniquement. Les remboursements et dégrèvements d’impôts locaux sont comptabilisés en dépenses. *Prévisions 2024 retenues par l’administration au moment de la présentation du projet de loi de finances pour 2025.
+- **Source** : Cour des comptes d’après direction du budget Note de lecture : en application de la loi organique du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques, les recettes fiscales nettes correspondent désormais à la différence entre les recettes fiscales brutes et les remboursements et dégrèvements d’impôts d’État uniquement. Les remboursements et dégrèvements d’impôts locaux sont comptabilisés en dépenses. *Prévisions 2024 retenues par l’administration au moment de la présentation du projet de loi de finances pour 2025.
+<!-- /tableau -->
 
 Cette progression modérée des recettes fiscales résulte de plusieurs mouvements de sens contraires : une évolution spontanée négative (- 0,8 Md€) ; la poursuite des transferts de fiscalité à d’autres administrations publiques (- 2,8 Md€) ; l’incidence positive des mesures nouvelles (+ 6,4 Md€) et en particulier des hausses d’impôt.
 
@@ -543,7 +511,6 @@ Au-delà de la faible progression des recettes fiscales par rapport à l’anné
 Une analyse approfondie de ces écarts figure au chapitre II du présent rapport.
 
 <!-- p. 31 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RÉSULTATS DE L’EXERCICE 2024
 
@@ -553,10 +520,8 @@ LES RÉSULTATS DE L’EXERCICE 2024
 
 Les dépenses de l’État, nettes des remboursement et dégrèvements d’impôts nationaux, se sont établies à 443,4 Md€ en 2024, en recul de 11,2 Md€ par rapport à 2023 et 9,8 Md€ en dessous de la LFI 2024. Hors fonds de concours (FDC), les dépenses se sont élevées à 435,4 Md€, en baisse de 13 Md€ par rapport à 2023 et 10,4 Md€ en deçà de la LFI 2024.
 
-###### Tableau n° 4 : évolution des dépenses de l’État entre 2023 et 2024, Md€
-
 <!-- tableau id=p031-t328 pages=31 -->
-Tableau n° 4 : évolution des dépenses de l’État entre 2023 et 2024, Md€
+- **Titre** : Tableau n° 4 : évolution des dépenses de l’État entre 2023 et 2024, Md€
 
 |  | Exécution 2024 | LFI 2024 | Écart | Exécution 2023 | Écart |
 | --- | --- | --- | --- | --- | --- |
@@ -564,9 +529,9 @@ Tableau n° 4 : évolution des dépenses de l’État entre 2023 et 2024, Md€
 | Périmètre de dépenses de l’État (norme, hors FDC)* | 484,7 | 491,9 | - 7,2 | 489,1 | - 4,4 |
 | Budget général hors R&D d’impôts nationaux** | 443,4 | 453,2 | - 9,8 | 454,6 | - 11,2 |
 | Budget général hors R&D d’impôts nationaux et hors FDC** | 435,4 | 445,8 | - 10,4 | 448,4 | - 13,0 |
-<!-- /tableau -->
 
-Source : Chorus - calculs Cour des comptes * La loi de programmation pour 2023 à 2027 prévoit une norme de dépenses intitulée « périmètre des dépenses de l’État », qui recouvre toutes les dépenses nettes du budget général, à l’exception de la charge d’intérêts et des contributions au CAS des pensions, tous les prélèvements sur recettes, les dépenses de la plupart des comptes spéciaux, du compte d’avance à l’audiovisuel public et des budgets annexes, enfin le montant plafonné des taxes affectées aux opérateurs de l’État. **Périmètre d’analyse du RBDE.
+- **Source** : Chorus - calculs Cour des comptes * La loi de programmation pour 2023 à 2027 prévoit une norme de dépenses intitulée « périmètre des dépenses de l’État », qui recouvre toutes les dépenses nettes du budget général, à l’exception de la charge d’intérêts et des contributions au CAS des pensions, tous les prélèvements sur recettes, les dépenses de la plupart des comptes spéciaux, du compte d’avance à l’audiovisuel public et des budgets annexes, enfin le montant plafonné des taxes affectées aux opérateurs de l’État. **Périmètre d’analyse du RBDE.
+<!-- /tableau -->
 
 La tenue des dépenses par rapport à la LFI 2024 correspond d’abord à une baisse des dépenses non pilotables4, c’est-à-dire à des sous-exécutions constatées sur plusieurs dispositifs (MaPrimeRénov’ notamment), au redimensionnement de certains dispositifs (aide publique au développement, fonds verts) et enfin à différentes formes de rabot appliqué sur les crédits des ministères. Si cette méthode a pu produire quelques effets, ce résultat ne repose pas, en revanche sur des économies pérennes significatives.
 
@@ -574,7 +539,6 @@ La tenue des dépenses par rapport à la LFI 2024 correspond d’abord à une ba
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### 1 - Une LFI 2024 qui manquait d’ambition en matière de dépense
 
@@ -593,7 +557,6 @@ Par ailleurs, comme en 2023, la LFI 2024 ne tenait pas compte du risque budgéta
 [^5]: 5 L’effet sur 2024 de la réforme des retraites s’élève à 0,2 Md€ sur les dépenses de l’État, mais il ne s’agit pas d’une mesure d’économie nouvelle en 2024.
 
 <!-- p. 33 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RÉSULTATS DE L’EXERCICE 2024
 
@@ -605,10 +568,8 @@ LES RÉSULTATS DE L’EXERCICE 2024
 
 La norme de dépense a été respectée puisque le périmètre des dépenses s’est élevé à 485 Md€ (contre 492 Md€ prévus en LFI 2024).
 
-###### Tableau n° 5 : détail de la norme de dépense en LFI et en exécution, Md€
-
 <!-- tableau id=p033-t398 pages=33 -->
-Tableau n° 5 : détail de la norme de dépense en LFI et en exécution, Md€
+- **Titre** : Tableau n° 5 : détail de la norme de dépense en LFI et en exécution, Md€
 
 |  | LFI 2024 | Exécution 2024 | Écart |
 | --- | --- | --- | --- |
@@ -619,9 +580,9 @@ Tableau n° 5 : détail de la norme de dépense en LFI et en exécution, Md€
 | Prélèvements sur recettes | 67 | 68 | \+ 1 |
 | Retraitement des flux internes | - 6 | - 6 |  |
 | Total - Périmètre des dépenses de l'État (PDE) | 492 | 485 | - 7 |
-<!-- /tableau -->
 
-Source : direction du budget Note : le périmètre de l’État est défini par la loi de programmation des finances publiques. S’agissant des crédits budgétaires des ministères, le PDE intègre les missions du budget général nettes des versements au CAS Pensions et ne comprend pas la charge d’intérêts de la dette ni l’amortissement de la dette covid ainsi que les remboursements et dégrèvements locaux.
+- **Source** : direction du budget Note : le périmètre de l’État est défini par la loi de programmation des finances publiques. S’agissant des crédits budgétaires des ministères, le PDE intègre les missions du budget général nettes des versements au CAS Pensions et ne comprend pas la charge d’intérêts de la dette ni l’amortissement de la dette covid ainsi que les remboursements et dégrèvements locaux.
+<!-- /tableau -->
 
 Cette réduction des dépenses a reposé essentiellement sur des économies conjoncturelles, peu ou pas consolidables au cours des prochaines années.
 
@@ -629,7 +590,6 @@ En premier lieu, le Gouvernement a bénéficié en cours de gestion de plusieurs
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Par ailleurs, le Gouvernement a opéré plusieurs prélèvements sur la trésorerie de ses opérateurs, pour un montant total de 2,7 Md€7. Il a également mobilisé le solde comptable du compte d’affectation spéciale Participations financières de l’État pour 1,5 Md€. Ce type d’opération réduit de manière ponctuelle les dépenses du budget général de l’État, mais ne peut être réalisé qu’une seule fois.
 
@@ -642,7 +602,6 @@ Enfin, le reste des annulations a procédé d’une logique de « rabot », qui 
 [^6]: 6 Porté par le programme 345 Service public de l’énergie. 7 1,4 Md€ sur les opérateurs de la mission Investir pour la France de 2030 ; 0,6 Md€ sur l’agence nationale de l’habitat (ANAH) ; 0,1 Md€ sur l’agence nationale de la cohésion des territoires (ANCT) ; 0,2 Md€ sur l’agence de financement des infrastructures de transport de France (AFITF) ; 0,2 Md€ sur les opérateurs du programme 149 (France Agrimer et l’agence des services de paiement - ASP) ; 0,14 Md€ sur le fonds national des aides à la pierre (FNAP) ; 0,1 Md€ sur l’agence du service civique (ASC). 8 Cour des comptes, La politique d’accueil du jeune enfant, décembre 2024.
 
 <!-- p. 35 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RÉSULTATS DE L’EXERCICE 2024
 
@@ -662,7 +621,6 @@ Source : Cour des comptes d’après le compte général de l’État
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En premier lieu, certaines opérations d’investissement ont un impact en comptabilité budgétaire mais n’en ont pas sur le solde en comptabilité générale, car elles sont directement inscrites au bilan (acquisitions d’actifs, dépenses relatives aux participations financières de l’État). Ces opérations représentent un montant cumulé de 16,2 Md€, qui allège d’autant le solde en comptabilité générale. En sens inverse, les dotations aux amortissements (7,3 Md€) pèsent sur le résultat en compatibilité générale, mais pas sur le solde budgétaire puisqu’elles ne correspondent pas à des décaissements.
 
@@ -677,7 +635,6 @@ Les produits régaliens nets, c’est-à-dire principalement les impôts, diminu
 [^9]: 9 Par comparaison, les recettes fiscales nettes de l’État en comptabilité budgétaire ont augmenté de 2,8 Md€ (322,9 Md€ en 2023 à 325,7 Md€ en 2024).
 
 <!-- p. 37 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RÉSULTATS DE L’EXERCICE 2024
 
@@ -699,7 +656,6 @@ S’il est impossible de rapprocher en toute rigueur les montants eux-mêmes, ce
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## III - Une situation financière de l’État qui se détériore, marquée par un endettement toujours croissant
 
@@ -716,7 +672,6 @@ Source : Cour des comptes, à partir du compte général de l’État
 [^11]: 11 Ce chiffre est moins dégradé que le résultat car les effets de la revalorisation de certains actifs, par exemple en fonction d’un indice lié à l’inflation pour les actifs routiers ou en fonction des résultats des sociétés dans lesquelles l’État détient une participation ou qu’il contrôle, sont enregistrés en situation nette.
 
 <!-- p. 39 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RÉSULTATS DE L’EXERCICE 2024
 
@@ -740,14 +695,11 @@ Source : Cour des comptes
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le besoin de financement constaté en 2024 est supérieur de près de 8,5 Md€ aux prévisions de la LFI pour 2024 (297,2 Md€). Cette dégradation s’explique principalement par l’augmentation du déficit à financer (+ 9,0 Md€).
 
-###### Tableau n° 6 : besoin de financement, prévision et exécution, Md€
-
 <!-- tableau id=p040-t258 pages=40 -->
-Tableau n° 6 : besoin de financement, prévision et exécution, Md€
+- **Titre** : Tableau n° 6 : besoin de financement, prévision et exécution, Md€
 
 | Besoin de financement | 2019 | 2020 | 2021 | 2022 | 2023 | LFI 2024 | Exéc 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -759,23 +711,20 @@ Tableau n° 6 : besoin de financement, prévision et exécution, Md€
 | Déficit budgétaire | 92,7 | 178,1 | 170,7 | 151,5 | 173,3 | 146,9 | 156,3 |
 | Autres besoins de trésorerie* | - 2,4 | - 6,9 | - 5,1 | - 20,2 | - 11,3 | - 7,7 | - 8,5 |
 | Total | 220,5 | 309,5 | 285,2 | 280,0 | 314,6 | 297,2 | 305,7 |
-<!-- /tableau -->
 
-Source : Agence France Trésor (AFT) * Les « autres besoins de trésorerie » correspondent au retraitement des dépenses budgétaires non décaissées, donc sans impact en trésorerie et qui ne correspondent donc pas à un besoin de financement sur l’exercice. Il s’agit principalement de la provision pour charge des OAT indexées. Celle-ci est comprise dans le déficit budgétaire mais ne sera décaissée qu’avec le remboursement en principal de chaque titre indexé sur l’inflation. Ces « autres besoins de trésorerie » viennent diminuer le besoin de financement de 8,1 Md€ en exécution 2024, soit de façon légèrement plus marquée que ce qui avait été anticipé en LFI (- 7,7 Md€).
+- **Source** : Agence France Trésor (AFT) * Les « autres besoins de trésorerie » correspondent au retraitement des dépenses budgétaires non décaissées, donc sans impact en trésorerie et qui ne correspondent donc pas à un besoin de financement sur l’exercice. Il s’agit principalement de la provision pour charge des OAT indexées. Celle-ci est comprise dans le déficit budgétaire mais ne sera décaissée qu’avec le remboursement en principal de chaque titre indexé sur l’inflation. Ces « autres besoins de trésorerie » viennent diminuer le besoin de financement de 8,1 Md€ en exécution 2024, soit de façon légèrement plus marquée que ce qui avait été anticipé en LFI (- 7,7 Md€).
+<!-- /tableau -->
 
 La principale ressource de financement de l’État est constituée, encore davantage que les années précédentes, par les émissions de titres de moyen et long terme (MLT), qui atteignent un pic historique à 285 Md€ en 2024, soit une augmentation de 15 Md€ par rapport à 2023, 85 Md€ par rapport à 2019 et 100 Md€ par rapport à 2017.
 
 <!-- p. 41 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RÉSULTATS DE L’EXERCICE 2024
 
 41
 
-###### Tableau n° 7 : ressources de financement, prévision et exécution, Md€
-
 <!-- tableau id=p041-t198 pages=41 -->
-Tableau n° 7 : ressources de financement, prévision et exécution, Md€
+- **Titre** : Tableau n° 7 : ressources de financement, prévision et exécution, Md€
 
 | Ressources de financement | 2019 | 2020 | 2021 | 2022 | 2023 | LFI 2024 | Exec 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -786,9 +735,9 @@ Tableau n° 7 : ressources de financement, prévision et exécution, Md€
 | Variation des disponibilités du Trésor et des placements de trésorerie de l’État* | - 5,7 | - 63,4 | - 4,4 | 35,2 | 47,6 | 0 | - 3,4 |
 | Autres ressources de trésorerie | 20,6 | 30,4 | 17,2 | - 11,4 | - 18,8 | 0,5 | - 8,4 |
 | Total | 220,5 | 309,5 | 285,2 | 280,0 | 314,6 | 297,2 | 305,7 |
-<!-- /tableau -->
 
-Source : Agence France Trésor (AFT) Note : Il s’agit bien de ressources dans la mesure où c’est une utilisation des disponibilités du compte, cette utilisation se traduisant ensuite par une dégradation du solde du compte.
+- **Source** : Agence France Trésor (AFT) Note : Il s’agit bien de ressources dans la mesure où c’est une utilisation des disponibilités du compte, cette utilisation se traduisant ensuite par une dégradation du solde du compte.
+<!-- /tableau -->
 
 L’exercice 2024 est également marqué par la moindre capacité de mobilisation des « autres ressources de trésorerie ». D’une part en effet, la trésorerie excédentaire accumulée lors des exercices 2020 et 2021 a globalement été consommée en 2022 et 2023 et ne constitue plus une ressource de financement mobilisable. D’autre part, l’enregistrement de 13,6 Md€ de décotes à l’émission, incluses dans les autres ressources de trésorerie12, vient diminuer d’autant les ressources disponibles.
 
@@ -798,7 +747,6 @@ Pour faire face à ses besoins de trésorerie de court terme entre deux émissio
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 b) … et destiné majoritairement au fonctionnement
 
@@ -806,10 +754,8 @@ et aux interventions de l’État
 
 La comptabilité générale de l’État permet d’établir un tableau de ses flux de financement, complémentaire à celui présenté en loi de finances. À la différence des tableaux n° 6 et 7 ci-dessus, il classe l’ensemble des flux selon leur fonction et leur destination (fonctionnement de l’État, investissement, financement). Ces données étant établies selon le référentiel de la comptabilité générale, elles présentent quelques différences avec celles du tableau de financement.
 
-###### Tableau n° 8 : tableau des flux de financement de l’État, à partir des données de la comptabilité générale, Md€
-
 <!-- tableau id=p042-t344 pages=42 -->
-Tableau n° 8 : tableau des flux de financement de l’État, à partir des données de la comptabilité générale, Md€
+- **Titre** : Tableau n° 8 : tableau des flux de financement de l’État, à partir des données de la comptabilité générale, Md€
 
 | En Md€ | 2024 |
 | --- | --- |
@@ -836,12 +782,11 @@ Tableau n° 8 : tableau des flux de financement de l’État, à partir des donn
 | Variation de trésorerie (D) = (A) + (B) + (C) | 9,1 |
 | Trésorerie nette à l’ouverture | - 129,7 |
 | Trésorerie nette à la clôture | - 120,6 |
+
+- **Source** : Cour des comptes à partir des données de comptabilité générale de l’État
 <!-- /tableau -->
 
-Source : Cour des comptes à partir des données de comptabilité générale de l’État
-
 <!-- p. 43 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RÉSULTATS DE L’EXERCICE 2024
 
@@ -861,7 +806,6 @@ Source : Agence France Trésor (AFT)
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Alors que se sont amenuisées les sources annexes de financement (primes nettes, dépôts des correspondants), le besoin de financement de l’État repose désormais quasi exclusivement sur l’endettement de marché, y compris à court terme. Cette dépendance se renforce dans un contexte de double vulnérabilité. En premier lieu, la moindre capacité à utiliser les ressources de financement alternatives à l’endettement intervient alors que les émissions nettes de dette – qui sont donc le volume de titres que les investisseurs doivent acheter chaque année – sont à un pic historique.
 
@@ -876,7 +820,6 @@ Sur les titres de court terme, les évolutions des taux ont été plutôt favora
 En revanche, les taux d’emprunt à long terme de l’État français, qui intègrent une prime de risque, n’ont pas suivi le même mouvement. Le taux à 10 ans français a augmenté tout au long de l’année 2024, passant de 2,57 % à 3,20 % sur l’exercice, soit une augmentation de plus de 60 points de base. Cette évolution s’est faite en deux temps : jusqu’au printemps 2024, les taux français ont progressé au même rythme que les taux
 
 <!-- p. 45 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RÉSULTATS DE L’EXERCICE 2024
 
@@ -896,7 +839,6 @@ Sur ce total, le changement le plus notable est le renforcement progressif des i
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La baisse de la charge budgétaire de la dette totale s’explique uniquement par celle de la charge d’indexation des titres indexés, de 15,8 Md€ en 2023 à 6,9 Md€ en 202419, qui, contrairement aux intérêts, ne représente pas une charge décaissée. La cause de la diminution de la charge de la dette n’est donc pas à rechercher dans une amélioration de la situation financière de l’État, au contraire, mais dans la donnée exogène que constitue la baisse de l’inflation en 2024, qui a permis de diminuer la charge relative aux titres indexés.
 
@@ -911,7 +853,6 @@ En comptabilité générale, l’effet favorable du ralentissement de l’inflat
 [^19]: 19 Il faut ensuite tenir compte des recettes sur le compte de la dette de l’État, hors trésorerie, de près de 3 Md€ en 2023 et 4 Md€ en 2024 et de recettes de trésorerie de 0,5 Md€ en 2023 et de 0,1 Md€ en 2024.
 
 <!-- p. 47 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RÉSULTATS DE L’EXERCICE 2024
 
@@ -929,7 +870,6 @@ En 2024, l’augmentation de la provision liée à l’évolution de l’inflati
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### ______________________ CONCLUSION ______________________
 
@@ -948,7 +888,6 @@ Les dépenses de l’État, 443,4 Md€ en 2024, nettes des remboursements et d�
 La baisse de la dépense par rapport à 2023 correspond à l’extinction de mesures exceptionnelles (- 17,4 Md€), compensée en partie par une hausse des dépenses ordinaires de l’État (+ 6,3 Md€). En neutralisant la baisse des dépenses non pilotables, il apparaît que la dépense courante de l’État augmente en 2024 au même rythme qu’en 2023 (10,8 Md€ contre 12,9 Md€ en 2023).
 
 <!-- p. 49 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RÉSULTATS DE L’EXERCICE 2024
 
@@ -961,7 +900,6 @@ La principale ressource de financement de l’État est constituée, encore dava
 À fin 2024, l’encours de la dette négociable de l’État atteignait 2 602 Md€, en progression de 1 075 Md€ en 10 ans dont près de 780 Md€ depuis 2019.
 
 <!-- p. 51 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre II
 
@@ -973,12 +911,9 @@ Les recettes nettes du budget général ont augmenté de 3,1 Md€ par rapport �
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 9 : recettes du budget général de l’État en 2024, Md€
 
 <!-- tableau id=p052-t198 pages=52 -->
-Tableau n° 9 : recettes du budget général de l’État en 2024, Md€
+- **Titre** : Tableau n° 9 : recettes du budget général de l’État en 2024, Md€
 
 | En M€ | Exécution 2023 | LFI 2024 | LFG 2024 | Exécution 2024 |
 | --- | --- | --- | --- | --- |
@@ -989,9 +924,9 @@ Tableau n° 9 : recettes du budget général de l’État en 2024, Md€
 | PSR au profit des collectivités territoriales | - 44 254 | - 45 058 | - 44 944 | - 45 457 |
 | Fonds de concours et att. de produits | 6 492 | 7 399 | 7 399 | 8 309 |
 | Recettes nettes, après PSR et y compris fonds de concours et attributions de produits | 286 406 | 311 917 | 287 144 | 289 467 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données direction du budget
+- **Source** : Cour des comptes d’après données direction du budget
+<!-- /tableau -->
 
 En 2024, 30 prélèvements sur recettes (PSR) ont été versés aux collectivités territoriales, contre 26 en 2023, pour un montant total de 45 457 M€, soit 1,2 Md€ (ou 2,7 %) de plus qu’en 2023 et 399 M€ de plus par rapport à la LFI 2024 (ou 0,9 %).
 
@@ -1002,7 +937,6 @@ Le prélèvement sur les recettes du budget général de l’État en faveur de 
 [^21]: 21 Cf. note d’analyse de l’exécution budgétaire (NEB) consacrée aux prélèvements sur recettes au profit des collectivités territoriales, Cour des comptes, avril 2025.
 
 <!-- p. 53 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1024,7 +958,6 @@ Les produits dits « régaliens »23 s’établissent à 345,6 Md€ en 2024, co
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les produits d’intervention correspondent aux contributions reçues de
 
@@ -1039,7 +972,6 @@ Dans ce chapitre sont successivement examinés les recettes fiscales (I), les re
 Après une augmentation très marquée en 2021 (+ 39,8 Md€ soit + 15,5 %) et en 2022 (+ 27,5 Md€ soit + 9,3 %), le produit des recettes fiscales nettes a connu une diminution significative en 2023 (- 7,4 Md€, soit - 2,2 %), puis une légère hausse en 2024 (+ 2,8 Md€, soit + 0,9 %), qui l’a porté à 325,7 Md€. Le niveau « record » de l’exercice 2022 (330,3 Md€) n’a néanmoins pas été retrouvé en 2024.
 
 <!-- p. 55 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1055,12 +987,9 @@ Ce léger ressaut est nourri par l’évolution positive des recettes d’impôt
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 11 : recettes fiscales nettes de l’État, Md€
 
 <!-- tableau id=p056-t198 pages=56 -->
-Tableau n° 11 : recettes fiscales nettes de l’État, Md€
+- **Titre** : Tableau n° 11 : recettes fiscales nettes de l’État, Md€
 
 |  | Exécution 2023 | Évolution spontanée | Mesures nouvelles et de transfert | Exécution 2024 | Écart 2023-2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -1070,16 +999,15 @@ Tableau n° 11 : recettes fiscales nettes de l’État, Md€
 | Taxe sur la valeur ajoutée nette | 95,2 | \+ 0,9 | \+ 0,7 | 96,8 | \+ 1,6 |
 | Autres recettes fiscales nettes | 65,5 | - 1,1 | \+ 3,1 | 67,5 | \+ 2,0 |
 | Recettes fiscales nettes | 322,9 | - 0,8 | \+ 3,6 | 325,7 | \+ 2,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après documents budgétaires et direction du budget pour l’exercice 2024
+- **Source** : Cour des comptes d’après documents budgétaires et direction du budget pour l’exercice 2024
+<!-- /tableau -->
 
 ###### Graphique n° 11 : part des différents impôts dans les recettes fiscales nettes de l’État entre 2007 et 2024, Md€
 
 Source : Cour des comptes d’après documents budgétaires et direction du budget pour l’exercice 2024
 
 <!-- p. 57 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1101,14 +1029,11 @@ Note de lecture : l’élasticité élevée en 2009 et en 2020 ne traduit pas un
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le repli spontané des recettes fiscales nettes résulte notamment de celui de l’impôt sur le revenu et de l’impôt sur les sociétés, ainsi que de la faible progression spontanée de la TVA nette.
 
-###### Tableau n° 12 : évolution spontanée des recettes fiscales nettes par impôt en 2024, Md€ et en %
-
 <!-- tableau id=p058-t258 pages=58 -->
-Tableau n° 12 : évolution spontanée des recettes fiscales nettes par impôt en 2024, Md€ et en %
+- **Titre** : Tableau n° 12 : évolution spontanée des recettes fiscales nettes par impôt en 2024, Md€ et en %
 
 |  | En Md€ | En % |
 | --- | --- | --- |
@@ -1118,16 +1043,15 @@ Tableau n° 12 : évolution spontanée des recettes fiscales nettes par impôt e
 | TVA | 0,9 | 0,9 |
 | Autres recettes fiscales nettes | - 1,1 | - 1,6 |
 | Recettes fiscales nettes | - 0,8 | - 0,2 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la souveraineté industrielle et numérique, calculs Cour des comptes
+- **Source** : ministère de l’économie, des finances et de la souveraineté industrielle et numérique, calculs Cour des comptes
+<!-- /tableau -->
 
 Selon les documents budgétaires, la dynamique spontanée de l’impôt sur le revenu a été contenue par l’indexation de son barème sur la forte inflation de l’année précédente, ce qui a limité son rendement à hauteur de 6,1 Md€27. Les recettes reculent ainsi de 0,6 % en 2024, du fait d’un moindre solde versé en 2024 au titre des revenus de l’année 2023, en raison d’une baisse des revenus réels en 2023. L’administration signale par ailleurs un recours plus massif à des dispositifs de réduction et crédit d’impôt. Le prélèvement à la source recouvré en 2024 a en outre été affecté par une moindre progression de la masse salariale cette même année. Enfin, les recettes d’impôt sur les plus-values immobilières ont baissé de 1,2 Md€ en 2023 à 0,9 Md€ en 2024, en lien avec la diminution simultanée des prix de l’immobilier et du nombre de transactions. La période récente montre les effets de l’indexation du barème de l’impôt sur le revenu sur l’inflation de l’année précédente, alors que le prélèvement à la source est supposé être contemporain : cette indexation retardée a créé un effet d’aubaine pour l’État en 2022, du fait d’une forte inflation et d’une faible indexation et à l’inverse en faveur des contribuables en 2024, en raison d’une faible inflation et d’une forte indexation.
 
 [^27]: 27 Source : évaluation préalable des articles du PLF pour 2024.
 
 <!-- p. 59 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1143,7 +1067,6 @@ La TVA ne progresse que faiblement à législation inchangée en 2024 (+ 0,9 %).
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 dans un contexte de rebond à la fois de la croissance et de l’inflation, a conduit à une augmentation du stock de créances de TVA. Dans un contexte de hausse des charges d’intérêts des entreprises36, ces créances de TVA ont été mobilisées par les entreprises pour soutenir leur trésorerie, au détriment de celle de l’État. D’après le Gouvernement, des effets de composition entre les trois taux de TVA ont également pu jouer. Les données qui permettront une analyse précise des effets de structure37 ne sont pas encore disponibles.
 
@@ -1156,16 +1079,13 @@ Les mesures de transfert opérées en 2024 diminuent les recettes de l’État d
 [^36]: 36 La part des intérêts nets versés dans l’EBE des SNF a dépassé au cours des premiers trimestres de l’année 2024 les 14 %, un niveau qu’elle n’avait pas connu depuis la fin des années 1990, sauf très temporairement en 2008. 37 Impact sur les recettes de la TVA de la déformation entre deux années de la consommation en faveur de produits plus ou moins taxés (services immobiliers, notamment loyers, exonérés de TVA). Les effets de structure avaient été particulièrement élevés en 2021, sous l’effet d’un contrecoup de la déformation de la consommation en 2020 en faveur des dépenses incompressibles pendant les confinements. 38 Après que les compensations aux collectivités territoriales en contrepartie de la budgétisation des taxes locales d’électricité ont été octroyées, en 2023, via le compte d’avances aux collectivités territoriales – la diminution des recettes liée à la mise en place du bouclier tarifaire faisant obstacle à ce que ces compensations soient effectuées depuis la ligne 1753 du budget de l’État –, l’augmentation, en 2024, des recettes de cette ligne budgétaire, à la suite de la suppression progressive du bouclier tarifaire, a permis d’effectuer cette compensation directement depuis le budget général, l’effet sur les recettes fiscales nettes s’élevant à - 2,4 Md€. Le solde du compte d’avances aux collectivités territoriales s’améliore du même montant.
 
 <!-- p. 61 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
 61
 
-###### Tableau n° 13 : mesures de transfert en 2024 et effets sur les recettes fiscales nettes, Md€
-
 <!-- tableau id=p061-t210 pages=61 -->
-Tableau n° 13 : mesures de transfert en 2024 et effets sur les recettes fiscales nettes, Md€
+- **Titre** : Tableau n° 13 : mesures de transfert en 2024 et effets sur les recettes fiscales nettes, Md€
 
 | Impôt | Mesure | Montant |
 | --- | --- | --- |
@@ -1179,15 +1099,14 @@ Tableau n° 13 : mesures de transfert en 2024 et effets sur les recettes fiscale
 |  | Autres transferts | - 0,3 |
 | › Autres RFN | Compensation de la budgétisation des taxes locales d’électricité | - 2,4 |
 | Total |  | - 2,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après direction du budget
+- **Source** : Cour des comptes d’après direction du budget
+<!-- /tableau -->
 
 [^39]: 39 Le montant de 0,5 Md€ correspond intégralement à un ajustement technique qui vise à conserver des évolutions spontanées de TVA par sous-secteur équivalentes. En effet, les transferts de TVA étant des fractions, et les mesures nouvelles étant affectées en première approche à l’État, un ajustement de la répartition de l’effet des mesures nouvelles par sous-secteur est opéré. 40 Ce transfert remplace des dotations antérieures si bien que son impact sur le solde du budget de l’État est neutre. 41 Agence de financement des infrastructures de transport en France.
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Après les importantes affectations de fiscalité intervenues, à compter de 2018, au bénéfice des organismes de protection sociale42, des collectivités territoriales43 et des entreprises de l’audiovisuel public44, les mesures de transfert de TVA subissent peu d’évolutions et se maintiennent donc à un niveau très élevé. Le montant de TVA affecté à l’audiovisuel public a connu cependant une augmentation de 0,2 Md€, qui l’a porté à hauteur de 4 Md€. Cette affectation avait été critiquée, dès 2023, tant par la Cour45, que par le Conseil des prélèvements obligatoires (CPO), lequel recommandait « d’éviter les affectations de TVA en dehors du champ des organismes de protection sociale et des collectivités territoriales » 46. Si l’article 2 de la LOLF a été modifié, en 202447, afin de consolider la base juridique de ce mécanisme d’affectation d’une fraction de la TVA au secteur de l’audiovisuel public, il n’en constitue pas moins une singularité en Europe.
 
@@ -1196,7 +1115,6 @@ En conséquence de ces affectations, les recettes de TVA sont, de même qu’en 
 42 Transfert de TVA, en 2019, de 31,2 Md€ en contrepartie de l’augmentation des allègements de cotisations sociales et de l’affectation à l’État d’une partie des prélèvements sociaux sur les revenus du capital. 43 Transferts de TVA, en 2021, de 9,7 Md€ aux régions afin de compenser le manque à gagner, pour celles-ci, de la baisse de la Cotisation sur la valeur ajoutée des entreprises (CVAE), et de 23 Md€ aux départements et aux établissements publics de coopération intercommunale afin, d’une part, de financer la suppression de la taxe d’habitation sur les résidences principales, et, d’autre part, de compenser la réaffectation des recettes de la taxe foncière sur les propriétés bâties aux communes. Voir sur ce point la NEB Relations aux collectivités territoriales de la Cour des comptes, et L’évolution de la répartition des impôts locaux entre ménages et entreprises et de la (dé)territorialisation de l’impôt, communication à la commission des finances de l’Assemblée nationale, janvier 2025. 44 Transfert de TVA, en 2022, de 3,6 Md€ afin de compenser les pertes de recettes résultant de la suppression de la contribution à l’audiovisuel public. 45 Cour des comptes, Le budget de l’État en 2022. Résultats et gestion, avril 2023. 46 Conseil des prélèvements obligatoires, La taxe sur la valeur ajoutée, un impôt à recentrer sur son objectif de rendement pour les finances publiques, février 2023. 47 Par la loi organique du 13 décembre 2024 portant réforme du financement de l’audiovisuel public.
 
 <!-- p. 63 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1216,7 +1134,6 @@ Les modifications des règles d’assiette ou de calcul de l’impôt ont entra�
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - les mesures issues des lois de finances antérieures à la loi de finances pour 2024, qui ont continué à produire des effets en 2024 (+ 1,3 Md€) ;
 
@@ -1227,7 +1144,6 @@ La multiplication, au cours des derniers exercices, des mesures portant sur les 
 Enfin, la création, en 2022, de l’accise sur les énergies, regroupant les anciennes TICPE, TICFE et TICGN, rend caduque la distinction, dans la nomenclature utilisée dans les documents budgétaires, entre les composantes « gaz naturels » et « électricité », traitées parmi les « autres recettes fiscales », et la composante « produits énergétiques », qui fait l’objet d’une catégorie d’impôt autonome. Un regroupement de l’ensemble des composantes de l’accise sur les énergies sous une seule catégorie pourrait donc être envisagé, tout en renforçant la granularité de l’information sur chacune des composantes de l’accise dans les prochains documents budgétaires.
 
 <!-- p. 65 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1245,7 +1161,6 @@ Cet écart de - 22,8 Md€ par rapport à la loi de finances initiale dépasse c
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 15 : écarts entre l’exécution et les prévisions (LFI, LFR de fin d’année et LFG) pour les recettes fiscales nettes (en %)
 
@@ -1256,7 +1171,6 @@ L’écart entre l’exécution et la prévision des recettes fiscales nettes s�
 [^50]: 50 En particulier, l’écart entre la prévision de croissance du PIB en volume retenue dans la LFI pour 2024 (1,4 %) et la réalisation (1,1 %) est resté limité à - 0,3 point. Cet écart est inférieur, en valeur absolue, à celui observé en moyenne sur longue période entre la prévision du Gouvernement et la réalisation. Sur vingt ans, même hors exercices 2009, 2020 et 2021 marqués par les crises financière et sanitaire, l’écart moyen entre les prévisions du Gouvernement et la croissance observée s’élève à 0,40 point (source : Secrétariat permanent du HCFP, É. Dubois, G. Gilquin : « Les prévisions macroéconomiques et de finances publiques du Gouvernement et leur réalisation », Note d’étude n°2024 - 2, Septembre 2024).
 
 <!-- p. 67 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1266,10 +1180,8 @@ LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
 Source : Cour des comptes
 
-###### Tableau n° 14 : décomposition de l’écart entre l’exécution et les prévisions de la LFI pour 2024, Md€
-
 <!-- tableau id=p067-t502 pages=67 -->
-Tableau n° 14 : décomposition de l’écart entre l’exécution et les prévisions de la LFI pour 2024, Md€
+- **Titre** : Tableau n° 14 : décomposition de l’écart entre l’exécution et les prévisions de la LFI pour 2024, Md€
 
 |  | 2024 LFI 2024 (a) | 2024 Exécution (b) | Écart 2024 (c) = b - a = d + e | Effet du report en base 2023 (d) | Effet attribuable à 2024 (e) | Effet de la révision des mesures nouvelles, de périmètre et de transfert (f) | Effet de la révision de la croissance spontanée (g) = e - f |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1279,22 +1191,19 @@ Tableau n° 14 : décomposition de l’écart entre l’exécution et les prévi
 | TVA | 100,8 | 96,8 | - 4,0 | - 1,1 | - 2,9 | 0,0 | - 2,9 |
 | Autres recettes fiscales nettes | 66,9 | 67,5 | 0,7 | - 1,9 | 2,6 | 4,8 | - 2,2 |
 | Recettes fiscales nettes | 348,5 | 325,7 | - 22,8 | - 9,2 | - 13,6 | 5,6 | - 19,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### 1 - Un effet de base défavorable du fait des résultats de l’année 2023
 
 Les moins-values de recettes enregistrées en 2023 jouent défavorablement en base sur les recettes fiscales nettes de 2024, pour 9,2 Md€.
 
-###### Tableau n° 15 : écart entre l’exécution et la prévision révisée pour 2023, Md€
-
 <!-- tableau id=p068-t284 pages=68 -->
-Tableau n° 15 : écart entre l’exécution et la prévision révisée pour 2023, Md€
+- **Titre** : Tableau n° 15 : écart entre l’exécution et la prévision révisée pour 2023, Md€
 
 |  | Révisé 2023 dans le PLF 2024 (h) | Exécution 2023 (i) | Écart (d) = i - h |
 | --- | --- | --- | --- |
@@ -1304,9 +1213,9 @@ Tableau n° 15 : écart entre l’exécution et la prévision révisée pour 202
 | TVA | 96,3 | 95,2 | - 1,1 |
 | Autres recettes fiscales nettes | 67,4 | 65,5 | - 1,9 |
 | Recettes fiscales nettes | 332,1 | 322,9 | - 9,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 L’écart entre la réalisation des recettes fiscales nettes pour 2023 et son évaluation révisée s’explique notamment par un rendement très inférieur aux attentes de :
 
@@ -1323,7 +1232,6 @@ L’écart entre la réalisation des recettes fiscales nettes pour 2023 et son �
 [^51]: 51 Pour rappel, le produit de la CRI avait été estimé, pour 2023, à 12,3 Md€ en LFI pour 2023, sur la base des prix de l’électricité d’août 2022, très élevés. Il avait été révisé à 3,7 Md€ en 2023 dans le PLF pour 2024 présenté en septembre 2023, puis à 2,7 Md€ en LFG. Il a finalement atteint 0,6 Md€ en 2023. 52 La masse salariale était attendue en hausse de 6,5 % dans les branches marchandes non agricoles en moyenne annuelle en 2023 dans le PLF pour 2024. Elle a finalement augmenté de 5,3 %.
 
 <!-- p. 69 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1343,7 +1251,6 @@ Source : Cour des comptes
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le détail par impôt montre que l’effet de la révision spontanée se concentre sur trois grands prélèvements.
 
@@ -1362,7 +1269,6 @@ Ainsi, il ressort de l’analyse que l’écart associé à une évolution spont
 [^55]: 55 L. Bach, Faibles recettes de l’impôt sur les sociétés : qui aurait pu prédire ?, Institut des politiques publiques, novembre 2024. 56 En particulier, l’écart entre la hausse prévue et réalisée de la consommation des ménages a notamment atteint 0,9 point, supérieur à l’écart moyen entre les prévisions du Gouvernement et l’évolution observée, qui s’élève à 0,6 point sur la période 2004-2023 hors exercices 2009, 2020 et 2021 (source : Secrétariat permanent du HCFP, É. Dubois, G. Gilquin, Op. Cit.).
 
 <!-- p. 71 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1378,7 +1284,6 @@ Les principales révisions concernent la contribution sur la rente infra-margina
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En matière de recettes, l’exercice 2024 présente deux traits saillants qui appellent à la vigilance.
 
@@ -1395,7 +1300,6 @@ De plus, compte tenu de leur poids croissant et de leur volatilité, il est néc
 Les recettes non fiscales se composent principalement des produits des participations financières et du domaine de l’État, des remboursements et intérêts des prêts et du produit des amendes, sanctions, pénalités et frais de poursuite. S’y ajoutent des produits divers qui, depuis 2021 avec les versements de l’Union européenne au titre du financement du plan national de relance et de résilience (PNRR), représentent près de la moitié de ses recettes.
 
 <!-- p. 73 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1411,7 +1315,6 @@ Enfin, la procédure des attributions de produits correspond aux recettes tirée
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### A - Des versements de l’Union européenne au titre du plan de relance en diminution
 
@@ -1434,7 +1337,6 @@ Les recettes provenant de la vente de biens et services ont également diminué 
 0,3 Md€, principalement en raison de l’augmentation des amendes prononcées par les autorités de la concurrence (+ 0,4 Md€).
 
 <!-- p. 75 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1460,7 +1362,6 @@ Cette progression s’explique essentiellement par trois facteurs : l’évoluti
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Surtout, l’ampleur de l’impact des changements de méthode illustre la difficulté à suivre dans le temps et évaluer avec précision le coût des dépenses fiscales (classements dans la notion même de « dépense fiscale », méthodes d’évaluation des coûts). Elle étaye également un constat sans appel : les dépenses fiscales sont globalement sous-évaluées et, à chaque fois que les méthodes d’évaluation progressent et s’affinent, elles révèlent un coût plus élevé qu’attendu.
 
@@ -1469,7 +1370,6 @@ Le changement le plus marquant est le retraitement des dépenses fiscales relati
 Ce choix présente de nombreux inconvénients. D’abord, l’État demeure l’autorité prescriptrice de ces dépenses et il est donc normal de prendre en compte l’intégralité de leur incidence budgétaire. Ensuite, il est pertinent de donner une vision globale du manque à gagner pour l’ensemble des administrations publiques des taux réduits de TVA, ce qui était le cas jusqu’au PLF pour 2023. Scinder ainsi les dépenses fiscales attachées à la TVA est de surcroît incohérent par rapport à celles attachées à d’autres impositions partagées entre plusieurs affectataires (accises sur l’énergie), qui sont retenues en totalité dans les chiffrages du Gouvernement. Enfin, cette modification introduit une rupture de série car les chiffrages des années passées n’ont pas été revus sur la base de la nouvelle convention et ne sont donc pas comparables à ceux présentés dans le PLF 2025.
 
 <!-- p. 77 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1485,21 +1385,18 @@ Le volume des dépenses fiscales, s’il croît à un rythme modéré, semble n�
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 16 : dépenses fiscales de 2023 à 2024 et dépenses fiscales rapportées aux recettes fiscales nettes et au produit intérieur brut
 
 <!-- tableau id=p078-t210 pages=78 -->
-Tableau n° 16 : dépenses fiscales de 2023 à 2024 et dépenses fiscales rapportées aux recettes fiscales nettes et au produit intérieur brut
+- **Titre** : Tableau n° 16 : dépenses fiscales de 2023 à 2024 et dépenses fiscales rapportées aux recettes fiscales nettes et au produit intérieur brut
 
 | Année | 2023 | 2024* | Écart |
 | --- | --- | --- | --- |
 | Dépenses fiscales nouvelle convention TVA (Md€) | 82,92 | 83,29 | \+ 0,37 |
 | Part des recettes fiscales nettes (%) | 25,7 % | 25,8 % | \+ 0,15 |
 | Part du PIB (%) | 2,9 % | 2,8 % | - 0,09 |
-<!-- /tableau -->
 
-Source : Insee (PIB 2022-2023), PLF (PIB 2024, recettes fiscales nettes), retraitements Cour des comptes * Par homogénéité de traitement, les dépenses fiscales et les recettes fiscales nettes sont les valeurs 2024 révisées contenues dans le PLF 2025. Le montant des recettes fiscales nettes définitives pour 2024 est de 325,7 Md€, contre 322,5 Md€ « révisé » dans le PLF 2025.
+- **Source** : Insee (PIB 2022-2023), PLF (PIB 2024, recettes fiscales nettes), retraitements Cour des comptes * Par homogénéité de traitement, les dépenses fiscales et les recettes fiscales nettes sont les valeurs 2024 révisées contenues dans le PLF 2025. Le montant des recettes fiscales nettes définitives pour 2024 est de 325,7 Md€, contre 322,5 Md€ « révisé » dans le PLF 2025.
+<!-- /tableau -->
 
 Cette augmentation constante des dépenses fiscales, qui atteignent désormais le quart des recettes fiscales, a deux effets principaux.
 
@@ -1510,7 +1407,6 @@ D’autre part, elle laisse se multiplier un nombre important de dispositifs don
 Enfin, les dépenses fiscales demeurent mal connues (leur coût est inconnu pour 14 % d’entre elles, le nombre de bénéficiaires pour 43 %) et leur évaluation reste insuffisante. La Cour a présenté dans les notes d’exécution budgétaire relatives aux dépenses fiscales pour les exercices 2023 et 2024 une analyse approfondie de ces points.
 
 <!-- p. 79 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1532,7 +1428,6 @@ S’agissant de la convention de calcul du montant des dépenses fiscales associ
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La Cour formule les recommandations suivantes :
 
@@ -1543,7 +1438,6 @@ La Cour formule les recommandations suivantes :
 \3. réintégrer l’ensemble des dépenses fiscales relatives à la TVA, y compris pour les parts attribuées à d’autres administrations publiques que l’État, dans le montant total des dépenses fiscales figurant dans le projet de loi de finances (recommandation reformulée).
 
 <!-- p. 81 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre III
 
@@ -1559,7 +1453,6 @@ Les dépenses nettes y compris sur fonds de concours61 du budget général se so
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 20 : dépenses nettes de l’État, Md€ courants
 
@@ -1575,7 +1468,6 @@ Les décisions prises en début de gestion 2024 apparaissent insuffisamment prud
 
 <!-- p. 83 -->
 <!-- entete-page: LES DÉPENSES DE L’ÉTAT 83 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les arbitrages rendus à partir de juin pour préparer la fin de gestion 2024 ont entretenu un pilotage des dépenses de l’État à coups de « rabot », alors qu’il était désormais trop tard pour rattraper l’absence de réformes structurelles en LFI. Cette méconnaissance des marges de manœuvre réellement disponibles sur le budget de l’État a permis de maîtriser pour partie la dépense mais n’a pas débouché sur une contribution durable de la dépense à la réduction du déficit.
 
@@ -1593,7 +1485,6 @@ L’article 14 de la LOLF prévoit que « Afin de prévenir une détérioration 
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Par ailleurs, aux termes de l’article 34 de la LOLF, les « crédits
 
@@ -1615,7 +1506,6 @@ Le deuxième facteur est lié à la contrainte tirée du choix de ne pas recouri
 
 <!-- p. 85 -->
 <!-- entete-page: LES DÉPENSES DE L’ÉTAT 85 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Enfin, le troisième facteur, tiré de ce que la LFI ne comportait aucune mesure structurelle, est qu’une maîtrise de la dépense par « rabot » budgétaire transversal s’est imposée de fait, en lieu et place d’une stratégie de réduction de la dépense publique fondée sur des économies pérennes ciblées. Dans cette optique, plus la mise sous tension était forte en début d’année et plus les dépenses de l’État pouvaient être contenues.
 
@@ -1635,7 +1525,6 @@ Dans ces conditions, il n’est pas possible de reconstituer la chronologie des 
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En fin d’année, les annulations de crédits gelés par la loi de fin de gestion (LFG), soit 6,5 Md€, ont essentiellement permis de couvrir les divers surcoûts budgétaires (4,6 Md€) intervenus en cours d’année et qui n’avaient pu être couverts par des redéploiements internes67. Au total, la LFG a contribué à hauteur de 1,8 Md€ à la réduction du déficit. Ce chiffre ne représente que 10 % des crédits gelés au cours du second semestre. Si le surgel massif qui a caractérisé la gestion de la deuxième moitié de l’année a pu contribuer à ralentir la dépense, in fine son impact sur le déficit budgétaire est resté modeste.
 
@@ -1647,7 +1536,6 @@ Source : Cour des comptes sur données Chorus
 
 <!-- p. 87 -->
 <!-- entete-page: LES DÉPENSES DE L’ÉTAT 87 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### 3 - Sur l’ensemble de l’année, des arbitrages parfois contradictoires, un traitement différencié des ministères
 
@@ -1657,10 +1545,8 @@ Analysée sur l’ensemble de l’année 2024, la succession des séquences de r
 
 Pour sept de ces programmes, les ouvertures en fin de gestion ont même été supérieures aux annulations, ce qui confirme que des dispositifs sous-budgétisés avaient subi des gels, voire des surgels, peu réalistes.
 
-###### Tableau n° 17 : montants annulés, gelés et réouverts en 2024 pour sept programmes en tension budgétaire, M€
-
 <!-- tableau id=p087-t452 pages=87 -->
-Tableau n° 17 : montants annulés, gelés et réouverts en 2024 pour sept programmes en tension budgétaire, M€
+- **Titre** : Tableau n° 17 : montants annulés, gelés et réouverts en 2024 pour sept programmes en tension budgétaire, M€
 
 | Programme | + | Crédits annulés en février | Surgels (février et juillet) | Crédits ouverts en LFG |
 | --- | --- | --- | --- | --- |
@@ -1672,13 +1558,12 @@ Tableau n° 17 : montants annulés, gelés et réouverts en 2024 pour sept progr
 | 137 | Égalité entre les femmes et les hommes | - 7,01 | - 2,04 | 28,5 |
 | 138 | Emploi outre-mer | - 3,9 | - 70,8 | 26,2 |
 |  | Total | - 409,2 | - 1 078,9 | 1 180,1 |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Autre incohérence relevée : parmi les 31 programmes ayant fait l’objet d’annulations en cours de gestion puis ayant bénéficié d’une ouverture de crédits en LFG, cinq ont finalement massivement sous-exécuté les crédits disponibles68. Pour ces programmes, la somme des crédits non consommés en fin d’année (2,1 Md€) est supérieure de 1 Md€ aux crédits ouverts en loi de fin de gestion. Soit la LFG reposait sur une prévision d’exécution erronée, soit les ouvertures sont arrivées trop tardivement. À l’inverse, sur les 84 programmes dont les crédits ont été en partie annulés en LFG (pour un total de 6,5 Md€), 70 avaient bénéficié de reports de 2023 pour un montant de 7,2 Md€.
 
@@ -1690,12 +1575,9 @@ Il en ressort des taux d’exécution extrêmement différenciés d’une missio
 
 <!-- p. 89 -->
 <!-- entete-page: LES DÉPENSES DE L’ÉTAT 89 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 18 : taux d’exécution des crédits des missions du budget général par rapport à la LFI (hors FDC)
 
 <!-- tableau id=p089-t210 pages=89 -->
-Tableau n° 18 : taux d’exécution des crédits des missions du budget général par rapport à la LFI (hors FDC)
+- **Titre** : Tableau n° 18 : taux d’exécution des crédits des missions du budget général par rapport à la LFI (hors FDC)
 
 | Missions | Exécution par rapport à la LFI (%) |
 | --- | --- |
@@ -1732,13 +1614,12 @@ Tableau n° 18 : taux d’exécution des crédits des missions du budget génér
 | › Économie | 118,6 % |
 | › Plan de relance | 158,1 % |
 | Total général | 97,7 % |
-<!-- /tableau -->
 
-Source : calculs Cour des comptes sur données Chorus
+- **Source** : calculs Cour des comptes sur données Chorus
+<!-- /tableau -->
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### B - Une gestion sous tension, qui n’a pas permis d’amorcer une réduction des dépenses de l’État
 
@@ -1750,10 +1631,8 @@ La mise en réserve initiale arbitrée en 2024 s’élevait à 8,9 Md€, soit u
 
 Comme en 2023, mais de façon beaucoup plus massive, le montant des crédits gelés a progressivement augmenté en cours d’année à la faveur de surgels, pour atteindre un total de 28,2 Md€, soit presque le double du niveau constaté en 2023. Cette augmentation a très majoritairement concerné la réserve appliquée aux crédits hors masse salariale.
 
-###### Tableau n° 19 : réserve de précaution en 2023 et 2024, Md€
-
 <!-- tableau id=p090-t519 pages=90 -->
-Tableau n° 19 : réserve de précaution en 2023 et 2024, Md€
+- **Titre** : Tableau n° 19 : réserve de précaution en 2023 et 2024, Md€
 
 | 2024 | Crédits de personnel | Crédits hors personnel | Total |
 | --- | --- | --- | --- |
@@ -1763,15 +1642,14 @@ Tableau n° 19 : réserve de précaution en 2023 et 2024, Md€
 | Rappel 2023 | 0,1 | 5,5 | 5,6 |
 | Total | 1,8 | 26,3 | 28,2 |
 | Rappel 2023 | 0,8 | 13,6 | 14,4 |
-<!-- /tableau -->
 
-Source : calculs Cour des comptes sur données direction du budget
+- **Source** : calculs Cour des comptes sur données direction du budget
+<!-- /tableau -->
 
 [^70]: 70 Les crédits évaluatifs ; les programmes de France 2030 et du plan de relance ; les crédits de la mission Crédits non répartis et de la mission Pouvoirs publics.
 
 <!-- p. 91 -->
 <!-- entete-page: LES DÉPENSES DE L’ÉTAT 91 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Une telle mobilisation de la réserve de précaution n’avait jamais été réalisée sur la période récente.
 
@@ -1785,7 +1663,6 @@ D’une part, les déterminants de la répartition des efforts entre ministères
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 23 : évolution en 2024 du taux appliqué à chacune des 34 missions entre la mise en réserve initiale et les surgels (février et juillet)
 
@@ -1797,7 +1674,6 @@ D’autre part, la répartition opérationnelle des annulations par programme, n
 
 <!-- p. 93 -->
 <!-- entete-page: LES DÉPENSES DE L’ÉTAT 93 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### 2 - Un calendrier des annulations et ouvertures de crédits qui a compliqué la gestion des dépenses
 
@@ -1815,7 +1691,6 @@ La modification de certains dispositifs sous contrainte d’annulation des créd
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les décisions successives relatives au leasing « social » constituent
 
@@ -1831,16 +1706,13 @@ La complexité de la gestion 2024, les tensions en trésorerie apparues sur cert
 
 <!-- p. 95 -->
 <!-- entete-page: LES DÉPENSES DE L’ÉTAT 95 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### A - Une augmentation des dépenses de l’État, hors repli des dispositifs exceptionnels et des dépenses non pilotables
 
 Hors repli de dispositifs exceptionnels et diminution opportune de dépenses non discrétionnaires (les dépenses dites « non pilotables », comme la charge de la dette), la dépense de l’État a augmenté de 10,4 Md€ entre 2023 et 2024, soit le même ordre de grandeur que la progression de 12,9 Md€ constatée entre 2022 et 2023. L’année 2024 ne constitue pas une rupture dans la progression tendancielle de la dépense courante.
 
-###### Tableau n° 20 : décomposition de l’évolution de la dépense entre 2023 et 2024, Md€
-
 <!-- tableau id=p095-t352 pages=95 -->
-Tableau n° 20 : décomposition de l’évolution de la dépense entre 2023 et 2024, Md€
+- **Titre** : Tableau n° 20 : décomposition de l’évolution de la dépense entre 2023 et 2024, Md€
 
 |  | Réalisé 2023 | Réalisé 2024 |
 | --- | --- | --- |
@@ -1851,15 +1723,14 @@ Tableau n° 20 : décomposition de l’évolution de la dépense entre 2023 et 2
 | dont dépenses non pilotables | 1,5 | - 4,2 |
 | dont dépenses pilotables | 12,9 | 10,6 |
 | Exécution n | 454,6 | 443,4 |
-<!-- /tableau -->
 
-Source : calculs Cour des comptes * L’évolution tendancielle agrège des hausses et des baisses de crédits dont l’exécution n’est pas suivie de façon détaillée par la direction du budget (voir méthodologie retenue infra).
+- **Source** : calculs Cour des comptes * L’évolution tendancielle agrège des hausses et des baisses de crédits dont l’exécution n’est pas suivie de façon détaillée par la direction du budget (voir méthodologie retenue infra).
+<!-- /tableau -->
 
 Par rapport à l’exécution 2023, les deux différences notables constatées en 2024 sont l’absence de mesures nouvelles significatives en dépense et la diminution des dépenses non pilotables, notamment de la charge de la dette.
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### La méthode retenue pour calculer l’évolution tendancielle de la dépense
 
@@ -1881,12 +1752,9 @@ Une baisse des dépenses est constatée en 2024 par rapport à l’année 2023, 
 
 <!-- p. 97 -->
 <!-- entete-page: LES DÉPENSES DE L’ÉTAT 97 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 21 : dépenses du budget général par nature, Md€
 
 <!-- tableau id=p097-t198 pages=97 -->
-Tableau n° 21 : dépenses du budget général par nature, Md€
+- **Titre** : Tableau n° 21 : dépenses du budget général par nature, Md€
 
 |  |  | Exéc. 2023 | Exéc. 2024 | 2023-2024 › En › Md€ | 2023-2024 › En › % |
 | --- | --- | --- | --- | --- | --- |
@@ -1898,9 +1766,9 @@ Tableau n° 21 : dépenses du budget général par nature, Md€
 | Titre 6 : Intervention |  | 158,3 | 141,7 | - 16,6 | - 10,5 % |
 | Titre 7 : Opérations financières |  | 2,7 | 1,1 | - 1,6 | - 59 % |
 |  | Total | 454,6 | 443,4 | 11,2 | - 2,4% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données Chorus
+- **Source** : Cour des comptes, d’après données Chorus
+<!-- /tableau -->
 
 ##### 1 - Des dépenses de fonctionnement à nouveau en hausse
 
@@ -1912,7 +1780,6 @@ Parmi les six missions qui voient leurs dépenses de fonctionnement se contracte
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### 2 - Une diminution des dépenses d’intervention
 
@@ -1932,7 +1799,6 @@ L’analyse de l’évolution des charges constatées dans la comptabilité gén
 
 <!-- p. 99 -->
 <!-- entete-page: LES DÉPENSES DE L’ÉTAT 99 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Nettes des produits qui leur sont rattachés, les charges de l’État ont
 
@@ -1952,7 +1818,6 @@ Les charges de fonctionnement s’établissent à 236,8 Md€ fin 2024, soit une
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les charges de personnel augmentent en comptabilité générale de
 
@@ -1978,7 +1843,6 @@ Enfin, les interventions en faveur des collectivités et des autres organisation
 
 <!-- p. 101 -->
 <!-- entete-page: LES DÉPENSES DE L’ÉTAT 101 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### B - La poursuite de la hausse de la masse salariale en raison des mesures de revalorisation décidées en 2023
 
@@ -1990,19 +1854,17 @@ L’augmentation des dépenses du titre 2 (y compris les contributions au CAS) e
 
 La dynamique sous-jacente d’augmentation des coûts salariaux moyens, avec l’effet des mesures générales et catégorielles décidées en 2023 et l’augmentation de la part des contractuels, nécessite de la part des ministères une plus grande vigilance sur le pilotage de leur masse salariale par le respect de leurs schémas d’emplois.
 
-###### Tableau n° 22 : évolution des effectifs et de la masse salariale de l’État depuis 2007 (hors budgets annexes)
-
 <!-- tableau id=p101-t480 pages=101 -->
-Tableau n° 22 : évolution des effectifs et de la masse salariale de l’État depuis 2007 (hors budgets annexes)
+- **Titre** : Tableau n° 22 : évolution des effectifs et de la masse salariale de l’État depuis 2007 (hors budgets annexes)
 
 |  | 2007 | 2012 | 2017 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Effectifs (en milliers) | 2 245 | 1 897 | 1 900 | 1 904 | 1 913 | 1 954 |
 | Dépenses de titre 2 (en Md€) | 118,4 | 118,9 | 127,6 | 138,8 | 144,8 | 152,8 |
 | Part des dépenses de titre 2 dans le budget général | 43,8 % | 39,7 % | 39,0 % | 31,1 % | 32,2 % | 34,5 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 En effet, la progression des effectifs de l’État se poursuit, avec 1 954 921 ETPT79 (1 965 629 ETPT en intégrant les budgets annexes), ce qui représente un coût supplémentaire de 0,5 Md€ alors qu’en 2023, l’effet sur la masse salariale du schéma d’emplois était légèrement négatif (- 49 M€).
 
@@ -2010,7 +1872,6 @@ En effet, la progression des effectifs de l’État se poursuit, avec 1 954 921 
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### 1 - Des difficultés à contenir la dynamique plus importante que prévue des dépenses de masse salariale
 
@@ -2026,7 +1887,6 @@ Une faible partie de cette augmentation (6 %) s’explique par le solde du gliss
 
 <!-- p. 103 -->
 <!-- entete-page: LES DÉPENSES DE L’ÉTAT 103 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La dynamique de la masse salariale est principalement liée au coût des mesures salariales décidées en juin 2023, qui explique 53 % de la hausse globale de 8,0 Md€ : l’effet en année pleine de l’augmentation de 1,5 % de la valeur du point d’indice entrée en vigueur au 1er juillet 2023 (+ 0,7 Md€) et surtout le coût des mesures catégorielles décidées en 2023 (+ 3,6 Md€), comprenant l’attribution de 5 points d’indice à tous les agents à partir de janvier 2024 (+ 0,7 Md€).
 
@@ -2038,7 +1898,6 @@ Source : Cour des comptes, données direction du budget
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Par rapport à la LFI, les crédits de rémunération consommés (hors contribution au CAS Pensions) ont été très légèrement supérieurs aux crédits prévus (+ 0,03 Md€). Ce dépassement est principalement imputable au ministère de l’intérieur et des outre-mer sur la mission Sécurités dont l’augmentation structurelle des dépenses de personnel reflète une hausse tendancielle des primes pour les forces de sécurité intérieure. Le poids des mesures indemnitaires a de surcroît été amplifié par les mesures exceptionnelles prises dans le cadre des Jeux olympiques et paralympiques et des événements survenus en Nouvelle-Calédonie. Pour permettre la liquidation de la paie en décembre, un abondement de 356 M€ sur le programme Police nationale et 48,8 M€ sur le programme Gendarmerie, complété par un transfert de crédits de CAS Pensions, ont été nécessaires.
 
@@ -2052,7 +1911,6 @@ Les difficultés constatées proviennent notamment d’une insuffisante prise en
 
 <!-- p. 105 -->
 <!-- entete-page: LES DÉPENSES DE L’ÉTAT 105 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### 2 - Une poursuite de la hausse des effectifs nécessitant une plus grande vigilance sur le respect des schémas d’emplois
 
@@ -2070,12 +1928,9 @@ L’exécution des schémas d’emplois aboutit à une croissance globale de 6 7
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-###### Tableau n° 23 : évolution des schémas d’emplois des ministères (ETP)
 
 <!-- tableau id=p106-t210 pages=106 -->
-Tableau n° 23 : évolution des schémas d’emplois des ministères (ETP)
+- **Titre** : Tableau n° 23 : évolution des schémas d’emplois des ministères (ETP)
 
 |  | LFI 2023 | LFI 2024 | Exécution 2024 | Écart schéma d'emploi /LFI |
 | --- | --- | --- | --- | --- |
@@ -2095,9 +1950,9 @@ Tableau n° 23 : évolution des schémas d’emplois des ministères (ETP)
 | Transition écologique et cohésion des territoires | \+ 6 | \+ 417 | \+ 122 | - 295 |
 | Travail, plein emploi et insertion | \+ 60 | \+ 7 | - 123 | - 123 |
 | Total budget général | \+ 8 975 | \+ 6 682 | \+ 6 719 | \+ 37 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les chiffres transmis par les ministères dans les notes d’exécution budgétaire * Pour le ministère de l’éducation nationale, le chiffre tient compte du schéma d’emploi cible revu après intégration du report des créations d’ETP non réalisés en 2023.
+- **Source** : Cour des comptes d’après les chiffres transmis par les ministères dans les notes d’exécution budgétaire * Pour le ministère de l’éducation nationale, le chiffre tient compte du schéma d’emploi cible revu après intégration du report des créations d’ETP non réalisés en 2023.
+<!-- /tableau -->
 
 Les cibles de créations d’emplois ont été respectées par le ministère de la culture et le ministère de l’Europe et des affaires étrangères.
 
@@ -2105,7 +1960,6 @@ Six ministères ont dépassé le schéma d’emplois prévu en LFI 2024 : le min
 
 <!-- p. 107 -->
 <!-- entete-page: LES DÉPENSES DE L’ÉTAT 107 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 À l’inverse, quatre ministères n’ont pas procédé aux recrutements prévus. Pour certains, ce décalage entre l’exécution et la prévision reflète des problèmes récurrents d’attractivité. Ainsi, le ministère de l’éducation nationale affiche un écart entre le schéma d’emplois cible et celui exécuté de - 485 ETP hors accompagnants d’élèves en situation de handicap (AESH) et de - 2 221 ETP y compris AESH.
 
@@ -2117,7 +1971,6 @@ Le CAS Pensions retrace l’ensemble des recettes et des dépenses des régimes 
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le CAS présente pour la troisième année consécutive un solde déficitaire de 3,2 Md€ qui vient s’imputer sur le solde cumulé, permettant de respecter l’obligation d’équilibre imposée par la loi organique. Le solde cumulé reste positif à hauteur de 4,6 Md€ au 31 décembre 2024 (7,8 Md€ l’année précédente), ce qui équivaut à 0,81 mois de dépenses contre 1,45 en 2023.
 
@@ -2131,7 +1984,6 @@ Dans ce contexte, la Cour renouvelle, dans la note d’analyse de l’exécution
 
 <!-- p. 109 -->
 <!-- entete-page: LES DÉPENSES DE L’ÉTAT 109 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### C - Des investissements qui restent faibles en 2024 et orientés vers l’armement
 
@@ -2153,7 +2005,6 @@ L’actif immobilisé de l’État est passé de 1 063 Md€ fin 2023 à 1 076 M
 
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 27 : actif immobilisé de l’État au 31 décembre 2024, Md€
 
@@ -2169,7 +2020,6 @@ La publication de la loi de finances pour 2025 le 15 février 2025 a mis fin à 
 
 <!-- p. 111 -->
 <!-- entete-page: LES DÉPENSES DE L’ÉTAT 111 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Pour autant, l’alerte lancée par la Cour dans son rapport sur la situation d’ensemble des finances publiques en février quant au caractère déterminant de l’exercice 2025 s’applique au budget de l’État. Alors que les circonstances politiques ont conduit à l’adoption d’une loi de finances moins ambitieuse en termes de réduction du déficit qu’il n’était proposé à l’automne 2024, que les prévisions de croissance pour 2025 s’assombrissent et que le contexte géopolitique pourrait exiger la programmation d’investissements de défense supplémentaires, l’inflexion des dépenses courantes de l’État apparaît encore peu marquée, d’autant que certains des reports de charge opérés de 2024 sur 2025 viendront en tout ou partie annuler l’effet des quelques économies programmées.
 
@@ -2187,7 +2037,6 @@ Parmi les solutions identifiées pour matérialiser une baisse de la dépense en
 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Quelques dispositifs ont bien été identifiés par le Gouvernement comme pouvant faire l’objet d’économies (baisse des aides à l'apprentissage, de l’aide publique au développement, révision des modalités de soutien à l’acquisition de véhicules électriques, économies sur le service national universel, possible fusion d’opérateurs). Mais dans son avis sur le budget 2025, le HCFP a estimé que l’essentiel des économies allait être réalisé par « rabot »86.
 
@@ -2201,7 +2050,6 @@ Un ensemble de textes règlementaires a été publié pour mettre en place la ge
 
 <!-- p. 113 -->
 <!-- entete-page: LES DÉPENSES DE L’ÉTAT 113 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La circulaire du 12 décembre 2024 a notamment précisé que ce
 
@@ -2221,7 +2069,6 @@ Ces dispositions constituent le fondement organique du principe de l’annualit�
 
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### 1 - Des sous-consommations de crédits massives depuis 2020
 
@@ -2241,14 +2088,11 @@ Le même procédé a été utilisé sur l’exercice 2024 : 16,1 Md€ (13,5 Md�
 
 <!-- p. 115 -->
 <!-- entete-page: LES DÉPENSES DE L’ÉTAT 115 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Sur un périmètre plus large intégrant les reports sur budgets annexes et comptes spéciaux, le volume total des crédits reportés suit la même tendance, partant de 28,9 Md€ de 2022 sur 2023 pour décroître à 23,5 Md€ de 2023 à 2024 et à 16,8 Md€ de 2024 à 2025.
 
-###### Tableau n° 24 : évolution des crédits reportés, Md€, hors AENE90
-
 <!-- tableau id=p115-t258 pages=115 -->
-Tableau n° 24 : évolution des crédits reportés, Md€, hors AENE90
+- **Titre** : Tableau n° 24 : évolution des crédits reportés, Md€, hors AENE90
 
 |  | Reports 2022 vers 2023 › AE | Reports 2022 vers 2023 › CP | Reports 2023 vers 2024 › AE | Reports 2023 vers 2024 › CP | Reports 2024 vers 2025 › AE | Reports 2024 vers 2025 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2260,9 +2104,9 @@ Tableau n° 24 : évolution des crédits reportés, Md€, hors AENE90
 | Reports généraux | 9,2 | 10,2 | 7,0 | 7,4 | 4,7 | 5,2 |
 | Reports sur fonds de concours | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
 | Total | 33,4 | 28,9 | 20,7 | 23,5 | 20,7 | 16,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des arrêtés de reports
+- **Source** : Cour des comptes à partir des arrêtés de reports
+<!-- /tableau -->
 
 Comme les années précédentes, ces reports de crédits sont majoritairement appliqués sur les missions « classiques » du budget général et ne peuvent plus être justifiés par la gestion de crises.
 
@@ -2274,7 +2118,6 @@ Ces choix ont aussi eu pour conséquence de présenter dans les tableaux d’éq
 
 <!-- p. 116 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Sur les années 2021, 2022, 2023 et 2024, compte tenu du montant très élevé de reports, les crédits ouverts dans les lois de finances de l’année (LFI, LFR et LFG) ne reflétaient qu’imparfaitement la prévision de dépenses de l’année, même si les exposés des motifs des LFR pour 2021 et 2022 présentaient des prévisions tenant compte des reports de crédit et mentionnaient donc des montants de dépenses plus élevés et des soldes plus dégradés.
 
@@ -2294,7 +2137,6 @@ Les restes à payer (A) correspondent en effet aux dépenses qui ont déjà ét�
 
 <!-- p. 117 -->
 <!-- entete-page: LES DÉPENSES DE L’ÉTAT 117 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 À ces deux premiers cercles de dépenses futures déjà précisément quantifiées s’ajoute un troisième ensemble aux contours plus flous qui correspond à divers plans, programmes ou contrats pluriannuels (C), dont la portée juridique est variable mais qui obèrent d’ores et déjà les marges de manœuvre futures si l’État honore les engagements correspondants.
 
@@ -2306,7 +2148,6 @@ Source : Cour des comptes. Les restes à payer sont comptabilisés hors amortiss
 
 <!-- p. 118 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En 2024, les obligations financières de l’État, inscrites ou non dans la comptabilité, s’échelonneraient ainsi entre 479 Md€ et 534 Md€, indépendamment des provisions et des autres engagements hors bilan de la comptabilité générale94.
 
@@ -2326,7 +2167,6 @@ Ces engagements hors bilan, qui s’élèvent à 3 900 Md€ en 2024, sont de pl
 
 <!-- p. 119 -->
 <!-- entete-page: LES DÉPENSES DE L’ÉTAT 119 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### 1 - Des restes à payer portés par sept missions
 
@@ -2342,7 +2182,6 @@ La mission Défense porte près de la moitié des restes à payer (99 Md€) du 
 
 <!-- p. 120 -->
 <!-- entete-page: 120 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Concernant les autres lois de programmation, la mission Justice comprend 11,4 Md€ de restes à payer, soit 4,8 Md€ de plus depuis 2018, du fait des opérations immobilières et du renouvellement de contrats de longue durée pour l’entretien, l’hébergement et la restauration des prisons98 jusqu’en 2031. La mission Aide publique au développement voit ses restes à payer stabilisés, à 14 Md€, après un doublement depuis 2018 des aides économiques et financières bilatérales99, dont 6,3 Md€ seront payées au-delà de 2027. La mission Sécurités comprend 5,9 Md€ de restes à payer, au titre de ses programmes immobiliers (Issy-les-Moulineaux, Levallois, etc.), des marchés pluriannuels de fonctionnement ou des équipements, notamment aéronautiques100.
 
@@ -2354,7 +2193,6 @@ La mission Écologie, développement et mobilité durables affiche 13,9 Md€ de
 
 <!-- p. 121 -->
 <!-- entete-page: LES DÉPENSES DE L’ÉTAT 121 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Classiquement, la mission Travail et emploi est concernée par 9 Md€ de restes à payer, notamment pour les aides à l’apprentissage et les pactes régionaux d’investissement dans les compétences. Ce niveau relativement stable, en dépit d’une légère réduction de 0,6 Md€ par rapport à 2023, traduit le « soclage » de dépenses qui devraient être normalement corrélées à la situation du marché de l’emploi104.
 
@@ -2372,7 +2210,6 @@ En tenant compte des échéanciers actuels, le paiement des restes à payer vena
 
 <!-- p. 122 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 30 : échéancier de paiements des restes à payer, Md€
 
@@ -2390,7 +2227,6 @@ Les autorisations d’engagement qui « constituent la limite supérieure des d�
 
 <!-- p. 123 -->
 <!-- entete-page: LES DÉPENSES DE L’ÉTAT 123 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Sauf annulation, les autorisations d’engagement affectées non engagées constituent des dépenses futures, non encore retracées dans les restes à payer. La mission Défense est principalement concernée du fait du rythme d’ouverture des tranches fonctionnelles des plus grosses opérations d’armement. Ses autorisations d’engagement affectées non engagées, constituant à moyen terme de futurs restes à payer en sus des 99 Md€ comptabilisés en 2024, s’élèvent à 32,6 Md€.
 
@@ -2412,7 +2248,6 @@ La contractualisation avec des tiers, opérateurs, sociétés ou collectivités 
 
 <!-- p. 124 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - les projets de contrats d’objectifs et de moyens de l’audiovisuel public pour 2024 à 2028, qui concernent quatre sociétés (France Télévisions, Radio France, France Médias Monde et l’Institut national de l’audiovisuel), s’élèvent à 16,7 Md€, soit 4,1 Md€ par an ;
 
@@ -2422,10 +2257,8 @@ La contractualisation avec des tiers, opérateurs, sociétés ou collectivités 
 
 Le deuxième sous-ensemble de ces quasi-engagements est constitué des lois de programmation sectorielles, qui représentent déjà plus de 22 % des crédits du budget général. Les autorisations d’engagements et les crédits de paiement prévus par ces lois au titre des années 2025 à 2027 n’ont, par construction, pas encore été consommés mais ils donneront lieu, sauf remise en cause de la programmation prévue, à autant de dépenses au cours des années ultérieures.
 
-###### Tableau n° 25 : crédits de paiement exécutés dans le champ des lois de programmation sectorielles en 2023 et 2024, Md€
-
 <!-- tableau id=p124-t439 pages=124 -->
-Tableau n° 25 : crédits de paiement exécutés dans le champ des lois de programmation sectorielles en 2023 et 2024, Md€
+- **Titre** : Tableau n° 25 : crédits de paiement exécutés dans le champ des lois de programmation sectorielles en 2023 et 2024, Md€
 
 |  | 2023 | 2024 | Évolution |
 | --- | --- | --- | --- |
@@ -2436,13 +2269,12 @@ Tableau n° 25 : crédits de paiement exécutés dans le champ des lois de progr
 | Total | 93,6 | 98,7 | 5,4 % |
 | Crédits du budget général | 454,6 | 443,4 | - 2,5 % |
 | Part des crédits sous loi de programmation | 20,6 % | 22,3 % |  |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données de la direction du budget La loi n° 2021-1031 de programmation relative au développement solidaire et à la lutte contre les inégalités mondiales ne prévoyant pas de trajectoire budgétaire en valeur au-delà de 2022, elle n’a pas été comptabilisée. Son poids représente 1 % des crédits du budget général.
+- **Source** : Cour des comptes, d’après les données de la direction du budget La loi n° 2021-1031 de programmation relative au développement solidaire et à la lutte contre les inégalités mondiales ne prévoyant pas de trajectoire budgétaire en valeur au-delà de 2022, elle n’a pas été comptabilisée. Son poids représente 1 % des crédits du budget général.
+<!-- /tableau -->
 
 <!-- p. 125 -->
 <!-- entete-page: LES DÉPENSES DE L’ÉTAT 125 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les trajectoires prévues dans les lois de programmation correspondent à une hausse des dépenses de 5,1 Md€ en 2024, soit 5,4 %, du fait des missions Défense (3,3 Md€), Sécurités et Immigration, asile et intégration (1,5 Md€), et Justice (0,8 Md€), avec une légère réduction de 0,5 Md€ pour la mission Recherche et enseignement supérieur. Par comparaison, les crédits du budget général ont été réduits de 2,5 %.
 
@@ -2460,13 +2292,11 @@ Au total, les trois « cercles » d’engagements pluriannuels identifiés par l
 
 <!-- p. 126 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 C’est moins le niveau total de cette dépense qui inspire l’inquiétude que la difficulté qui en résulte pour dégager chaque année des économies nettes sur le budget de l’État. Même sans nouveaux projets et en mobilisant la totalité des moyens ministériels, hors dépenses de personnel et reports, il faudrait trois ans et demi pour honorer les engagements budgétaires déjà souscrits ; en tenant compte des trajectoires prévues dans les contractualisations et autres programmations pluriannuelles, qui peuvent cependant être amendées, il faudrait plus de six ans et demi.
 
 <!-- p. 127 -->
 <!-- entete-page: LES DÉPENSES DE L’ÉTAT 127 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -2482,7 +2312,6 @@ Les économies réalisées correspondent en majorité à des solutions ponctuell
 
 <!-- p. 128 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’année 2025 sera une nouvelle année tendue si aucune réforme structurelle n’est mise en œuvre pour freiner la progression tendancielle des dépenses. Au-delà, l’importance des restes à payer, l’évolution spontanée des dépenses de pensions des fonctionnaires, ou encore de la charge de la dette vont représenter des facteurs de hausse significative de la dépense.
 
@@ -2499,7 +2328,6 @@ La Cour formule les recommandations suivantes :
 \7. inclure dans le projet annuel de performance associé à chaque mission budgétaire un tableau récapitulatif de l’évolution de la dépense entre la LFI N et le PLF N+1 faisant apparaître les montants respectifs (1) de l’évolution tendancielle des dépenses, (2) des dépenses nouvelles et (3) des économies proposées dans le cadre du PLF (recommandation nouvelle).
 
 <!-- p. 129 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Suivi des recommandations
 
@@ -2523,7 +2351,6 @@ La Cour relève néanmoins que la loi de finances de fin de gestion a ouvert pr�
 
 <!-- p. 130 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La recommandation n° 3 reprend la seconde partie de la recommandation n°1 du précédent rapport. Elle invite, conformément au principe d’annualité budgétaire, à limiter strictement les reports de crédits sur l’exercice suivant.
 
@@ -2540,7 +2367,6 @@ La direction du budget indique avoir diffusé fin 2019 une circulaire visant à 
 La Cour constate toutefois une nouvelle augmentation des restes à payer fin 2024 (cf. chapitre III). Elle maintient donc sa recommandation n° 4.
 
 <!-- p. 131 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SUIVI DES RECOMMANDATIONS
 
@@ -2560,7 +2386,6 @@ La Cour considère que cette recommandation a été partiellement mise en œuvre
 
 <!-- p. 132 -->
 <!-- entete-page: 132 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- tableau id=p132-t176 pages=132 -->
 | Numéro | Recommandation | Appréciation du degré de mise en œuvre |
@@ -2582,7 +2407,6 @@ La recommandation n° 1 appelait la direction du budget à se conformer au princ
 La direction du budget souligne, d’une part, la baisse tendancielle des reports de 2023 vers 2024 (- 20 % à 23,5 Md€) et de 2024 sur 2025 (- 30 % à 16,8 Md€), et d’autre part, la réduction du nombre de programmes autorisés à un déplafonnement des reports par la loi de finances pour 2025 (passage de 43 à 23 programmes).
 
 <!-- p. 133 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SUIVI DES RECOMMANDATIONS
 
@@ -2608,7 +2432,6 @@ La direction du budget indique partager cette recommandation et indique que les 
 
 <!-- p. 134 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La Cour appelle toutefois la direction du budget à adopter une position plus ferme vis-à-vis des ministères concernés en vue de la fermeture effective de toute tranche fonctionnelle devenue sans objet.
 
@@ -2629,7 +2452,6 @@ Pour la direction du budget, cette recommandation est désormais satisfaite puis
 Pour la Cour, l’existence du fichier ne répond pas à la recommandation, puisque le chiffrage des dépenses fiscales dans les documents budgétaires est amputé de la part qui concerne d’autres affectataires et est donc artificiellement minoré. La Cour reformule cette recommandation.
 
 <!-- p. 135 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SUIVI DES RECOMMANDATIONS
 
@@ -2647,7 +2469,6 @@ Enfin, s’agissant de la recommandation n° 7, qui appelait à mettre fin à la
 
 <!-- p. 136 -->
 <!-- entete-page: 136 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- tableau id=p136-t176 pages=136 -->
 | Numéro | Recommandation | Appréciation du degré de mise en œuvre |
@@ -2666,14 +2487,13 @@ Enfin, s’agissant de la recommandation n° 7, qui appelait à mettre fin à la
 L’analyse de l’exécution budgétaire de l’exercice 2023 a donné lieu à la formulation de 181 recommandations au sein des 61 NEB, soit presque trois recommandations par NEB. Parmi les recommandations formulées en 2023, 25 font l’objet d’une mise en œuvre totale et 60 d’une mise en œuvre partielle. A contrario, 52 % des recommandations n’ont pas été mises en œuvre. Les recommandations devenues sans objet représentent 1 % du total.
 
 <!-- p. 137 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SUIVI DES RECOMMANDATIONS
 
 137
 
 <!-- tableau id=p137-t218 pages=137 -->
-Parmi les 181 recommandations formulées sur l’exécution 2023, la Cour a décidé de reconduire ou de reformuler 118 d’entre elles au titre de l’exécution 2024.
+- **Titre** : Parmi les 181 recommandations formulées sur l’exécution 2023, la Cour a décidé de reconduire ou de reformuler 118 d’entre elles au titre de l’exécution 2024.
 
 | Recommandations des NEB | Suivi 2023 | En % |
 | --- | --- | --- |
@@ -2685,7 +2505,6 @@ Parmi les 181 recommandations formulées sur l’exécution 2023, la Cour a déc
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Liste des abréviations
 
@@ -2693,17 +2512,13 @@ AE ....................... Autorisation d'engagement AFD ..................... A
 
 <!-- p. 140 -->
 <!-- entete-page: 140 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 IS ......................... Impôt sur les sociétés LFI....................... Loi de finances initiale LFR ..................... Loi de finances rectificative LFSS ................... Loi de financement de la sécurité sociale LOLF ................... Loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances LPFP ................... Loi de programmation des finances publiques NEB ..................... Note d’analyse de l’exécution budgétaire (Cour des comptes) OAT .................... Obligations assimilables du Trésor Odete ................... Objectif de dépenses totales de l’État Ondam ................. Objectif national de dépenses d’assurance maladie OPAS .................. Offre publique d’achat simplifiée PAP ..................... Projet annuel de performances PGE ..................... Prêt garanti par l’État PIA ...................... Programme d’investissements d’avenir PIB ...................... Produit intérieur brut PLF ...................... Projet de loi de finances PLFSS ................. Projet de loi de financement de la sécurité sociale PLPFP ................. projet de loi de programmation des finances publiques PSR ..................... Prélèvements sur recettes Ralfss ................... Rapport annuel de la Cour des comptes sur l’application des lois de financement de la sécurité sociale RAP ..................... Rapport annuel de performance RBDE ..................... Rapport annuel de la Cour des comptes sur le budget de l’État prévu par le 4° de l’article 58 de la LOLF (présent rapport) RNB .................... Revenu national brut RSPFP ................. Rapport annuel de la Cour des comptes sur la situation et les perspectives des finances publiques, prévu par le 3° de l’article 58 de la LOLF SIRS .................... Syndicat intercommunal de regroupement scolaire SIVOS ................. Syndicat intercommunal à vocation scolaire T2 ........................ Titre 2 (dépenses de personnel) TICPE ................. Taxe intérieure de consommation sur les produits énergétiques TICFE ................. Taxe intérieure sur la consommation finale d’électricité SIVOM ................ Syndicat intercommunal à vocation multiple SIVU ................... Syndicat intercommunal à vocation unique SMGF .................. Syndicat mixte de gestion forestière UE ....................... Union européenne TVA .................... Taxe sur la valeur ajoutée
 
 <!-- p. 141 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-# Annexes
 
 <!-- tableau id=p141-t274 pages=141 -->
-Annexes
+- **Titre** : Annexes
 
 | Annexe n° 1 : | les subventions exceptionnelles accordées aux communes ....................................................................142 |
 | --- | --- |
@@ -2712,7 +2527,6 @@ Annexes
 
 <!-- p. 142 -->
 <!-- entete-page: 142 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### Annexe n° 1 : les subventions exceptionnelles accordées aux communes
 
@@ -2720,10 +2534,8 @@ En application de l’article L. 132-2 du code des juridictions financières, «
 
 Les articles L. 2335-2 et D. 2335-3 du code général des collectivités territoriales (CGCT) prévoient que des subventions exceptionnelles de fonctionnement peuvent être attribuées, par arrêté conjoint des ministres de l’intérieur et de l’économie et des finances, aux communes « dans lesquelles des circonstances anormales entraînent des difficultés particulières ». L’article L. 2335-2 du CGCT est applicable aux établissements publics de coopération intercommunale par renvoi à l’article L. 5211-36 du même code.
 
-###### Tableau n° 26 : collectivités ayant reçu une subvention exceptionnelle (article L. 2335-2 CGCT, alinéa 1)
-
 <!-- tableau id=p142-t436 pages=142 -->
-Tableau n° 26 : collectivités ayant reçu une subvention exceptionnelle (article L. 2335-2 CGCT, alinéa 1)
+- **Titre** : Tableau n° 26 : collectivités ayant reçu une subvention exceptionnelle (article L. 2335-2 CGCT, alinéa 1)
 
 | Collectivité | Département | Montant |
 | --- | --- | --- |
@@ -2750,12 +2562,11 @@ Tableau n° 26 : collectivités ayant reçu une subvention exceptionnelle (artic
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
 <!-- tableau id=p143-t176 pages=143-144 -->
-143
+- **Titre** : 143
 
 | Collectivité | Département | Montant |
 | --- | --- | --- |
@@ -2825,23 +2636,19 @@ ANNEXES
 
 <!-- p. 144 -->
 <!-- entete-page: 144 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le champ des subventions exceptionnelles a été étendu aux communes forestières, pour lesquelles des circonstances anormales affectent les conditions de gestion des forêts et entraînent des difficultés financières particulières112.
 
 [^112]: 112 Loi n° 2021-1900 du 30 décembre 2021 - art. 194 (V).
 
 <!-- p. 145 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
 145
 
-###### Tableau n° 27 : communes forestières ayant reçu une subvention exceptionnelle (article L. 2335-2 CGCT, alinéa 2)
-
 <!-- tableau id=p145-t210 pages=145-146 -->
-Tableau n° 27 : communes forestières ayant reçu une subvention exceptionnelle (article L. 2335-2 CGCT, alinéa 2)
+- **Titre** : Tableau n° 27 : communes forestières ayant reçu une subvention exceptionnelle (article L. 2335-2 CGCT, alinéa 2)
 
 | Collectivité | Département | Montant |
 | --- | --- | --- |
@@ -2931,15 +2738,13 @@ Tableau n° 27 : communes forestières ayant reçu une subvention exceptionnelle
 
 <!-- p. 146 -->
 <!-- entete-page: 146 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- p. 147 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
 <!-- tableau id=p147-t176 pages=147-148 -->
-147
+- **Titre** : 147
 
 | Collectivité | Département | Montant |
 | --- | --- | --- |
@@ -3027,15 +2832,13 @@ ANNEXES
 
 <!-- p. 148 -->
 <!-- entete-page: 148 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- p. 149 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
 <!-- tableau id=p149-t176 pages=149-150 -->
-149
+- **Titre** : 149
 
 | Collectivité | Département | Montant |
 | --- | --- | --- |
@@ -3128,15 +2931,13 @@ ANNEXES
 
 <!-- p. 150 -->
 <!-- entete-page: 150 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- p. 151 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
 <!-- tableau id=p151-t176 pages=151 -->
-151
+- **Titre** : 151
 
 | Collectivité | Département | Montant |
 | --- | --- | --- |
@@ -3183,7 +2984,6 @@ ANNEXES
 
 <!-- p. 152 -->
 <!-- entete-page: 152 COUR DES COMPTES -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### Annexe n° 2 : les engagements hors bilan
 
@@ -3198,7 +2998,6 @@ La baisse des engagements est portée par celle de l’engagement de l’État a
 [^113]: 113 Les engagements ici détaillés sont les engagements donnés par l’État. L’État reçoit également des engagements qui pourraient produire des encaissements dans le futur. Ceux-ci sont bien moins élevés (92 Md€ en 2024). 114 Le taux d’actualisation repose sur le taux OAT€i de référence. En 2023, le taux OAT€i 2036 était utilisé, en 2024 c’est le taux OAT€i 2047 qui a été retenu.
 
 <!-- p. 153 -->
-<!-- pied-page: Le budget de l’État en 2024 - Résultats et gestion - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 

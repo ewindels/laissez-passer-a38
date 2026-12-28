@@ -296,10 +296,8 @@ Comparativement au dépassement de 354,16 M€ en CP en 2014 à périmètre cons
 <!-- p. 13 -->
 <!-- entete-page: MISSION ÉGALITE DES TERRITOIRES ET LOGEMENT 13 -->
 
-###### Tableau n° 1 : Synthèse des évènements intervenus en gestion pour les programmes de la mission – AE et CP
-
 <!-- tableau id=p013-t216 pages=13 -->
-Tableau n° 1 :  Synthèse des évènements intervenus en gestion pour les programmes de la mission – AE et CP
+- **Titre** : Tableau n° 1 :  Synthèse des évènements intervenus en gestion pour les programmes de la mission – AE et CP
 
 | Autorisations d'engagements (en M€) | P 177 | P 109 | P 135 | P 337 | Mission | Mission hors P 337 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -428,10 +426,8 @@ En 2015, les crédits en loi de finances initiale du programme entièrement posi
 
 Le programme 337 a subi une évolution continue à la baisse depuis sa création :
 
-###### Tableau n° 2 : Evolution des plafonds d’emplois et dépenses programmées (T2) du programme 337
-
 <!-- tableau id=p019-t363 pages=19 -->
-Tableau n° 2 :  Evolution des plafonds d’emplois et dépenses programmées (T2) du programme 337
+- **Titre** : Tableau n° 2 :  Evolution des plafonds d’emplois et dépenses programmées (T2) du programme 337
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -440,9 +436,9 @@ Tableau n° 2 :  Evolution des plafonds d’emplois et dépenses programmées (T
 | Dépenses (M€) | 816,13 | 804,00 | 777,00 |
 | Evolution du plafond d'emplois (ETPT) | - | -717 | -670 |
 | Evolution des dépenses prévisionnelles (M€) | - | -12,13 | -27,00 |
-<!-- /tableau -->
 
-Source : PAP 2013, 2014, 2015
+- **Source** : PAP 2013, 2014, 2015
+<!-- /tableau -->
 
 Entre 2014 et 2015 les crédits de titre 2 alloués au ministère du logement s’inscrivent en baisse de 3,36 % après une baisse de 1,49% entre 2013 et 2014. Cette évolution s’explique par les répercussions de la mise en œuvre, en 2014, des réformes de la mission d’appui technique pour des raisons de solidarité en matière d’aménagement du territoire (ATESAT) et de l’instruction, pour le compte des communes, des actes d’urbanisme (ADS) qui se traduisent dans les schémas d’emplois de 2014 et 2015 :
 
@@ -498,10 +494,8 @@ Les dépenses d’intervention constituent l’essentiel des crédits de la miss
 <!-- p. 23 -->
 <!-- entete-page: MISSION ÉGALITE DES TERRITOIRES ET LOGEMENT 23 -->
 
-###### Tableau n° 3 : catégorisation des dépenses d’intervention en 2015
-
 <!-- tableau id=p023-t194 pages=23 -->
-Tableau n° 3 :  catégorisation des dépenses d’intervention en 2015
+- **Titre** : Tableau n° 3 :  catégorisation des dépenses d’intervention en 2015
 
 | En M€ | 2015 à périmètre courant |
 | --- | --- |
@@ -519,9 +513,9 @@ Tableau n° 3 :  catégorisation des dépenses d’intervention en 2015
 | Autres dépenses | 2,52 |
 | Total dotations réglementées | 639,33 |
 | Total dépenses d’intervention | 12 740,28 |
-<!-- /tableau -->
 
-Source : DHUP, DGCS, retraitement Cour des comptes
+- **Source** : DHUP, DGCS, retraitement Cour des comptes
+<!-- /tableau -->
 
 La progression de la part des dépenses de guichet sur l’ensemble du titre 6 de la mission (92,12 % au lieu de 81 % en 2014) relève en grande part de la mesure de périmètre intervenue en budgétisation initiale sur le programme 109 et consistant à réintégrer dans les dépenses du FNAL la part de l’APL autrefois prise en charge par le FNPF, ainsi qu’à rationaliser le financement du fonds en rebudgétisant une partie de ses ressources (cf. supra).
 
@@ -543,10 +537,8 @@ Au global, les dépenses d’intervention de la mission s’inscrivent en nette 
 <!-- p. 25 -->
 <!-- entete-page: MISSION ÉGALITE DES TERRITOIRES ET LOGEMENT 25 -->
 
-###### Tableau n° 4 : Evolution des dépenses d’intervention de la mission 2012-2015 à périmètre courant
-
 <!-- tableau id=p025-t206 pages=25 -->
-Tableau n° 4 :  Evolution des dépenses d’intervention de la mission 2012-2015 à périmètre courant
+- **Titre** : Tableau n° 4 :  Evolution des dépenses d’intervention de la mission 2012-2015 à périmètre courant
 
 | En M€ (à périmètre courant) | 2012 | 2013 | 2014 | 15/14 | 2015 | 15/12 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -567,9 +559,9 @@ Tableau n° 4 :  Evolution des dépenses d’intervention de la mission 2012-201
 | Autres dépenses |  |  | 3,03 | -17% | 2,52 |  |
 | Total dotations réglementées | 683,50 | 681,33 | 696,85 | -8% | 639,33 | -6% |
 | Total dépenses d’intervention | 7 937,61 | 7 543,78 | 7 528,14 | 69% | 12 740,28 | 61% |
-<!-- /tableau -->
 
-Source : DHUP, DGCS, retraitement Cour des comptes
+- **Source** : DHUP, DGCS, retraitement Cour des comptes
+<!-- /tableau -->
 
 Toutes les dépenses d’intervention de la mission ne connaissent pas une évolution similaire en 2015. Alors que les dépenses d’hébergement et de logement adapté continuent sur une pente très dynamique (+ 9 %) en 2015 par rapport à 2014, les dépenses d’aide à la pierre financées par le programme 135 s’inscrivent quant à elle, une fois encore, en net recul (- 25 %). Hors FNAL, l’évolution des principales dépenses d’intervention de la mission témoignent donc d’un emballement des dépenses du programme 177 et d’un recul des dépenses de crédits budgétaires de l’Etat sur les aides à la pierre.
 
@@ -871,9 +863,9 @@ Tableau n° 5 : Principales dépenses fiscales de la mission
 | 210321 | Eco prêt à taux zéro | 90 | 107 | 120 | 110 | -8,3% | 22,2% |
 | Total |  | 12 750 | 12 738 | 12 488 | 11 782 | -5,7% | -7,6% |
 | % des dépenses fiscales de la mission |  | - | 94% | 93% | 94% | - | - |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 39 -->
 <!-- entete-page: MISSION ÉGALITE DES TERRITOIRES ET LOGEMENT 39 -->

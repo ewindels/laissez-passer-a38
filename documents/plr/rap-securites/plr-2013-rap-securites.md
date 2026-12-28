@@ -154,10 +154,8 @@ En matière de soutien, et dans le cadre de la modernisation de l’action publi
 
 ### OBJECTIF : Réduire l’insécurité
 
-### Indicateur 176-1.1 : Évolution du nombre de crimes et délits en matière d’atteintes aux biens constatés en zone police
-
 <!-- tableau id=p010-t212 pages=10 -->
-Indicateur 176-1.1 : Évolution du nombre de crimes et délits en matière d’atteintes aux biens constatés en zone police
+- **Titre** : Indicateur 176-1.1 : Évolution du nombre de crimes et délits en matière d’atteintes aux biens constatés en zone police
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 176) | Unité | Réalisation 2013 |
 | --- | --- | --- |
@@ -166,10 +164,8 @@ Indicateur 176-1.1 : Évolution du nombre de crimes et délits en matière d’a
 | Taux de délinquance en matière d’atteintes aux biens en zone police (pour 1000 habitants) | ‰ | 49,02 |
 <!-- /tableau -->
 
-### Indicateur 176-1.2 : Évolution du nombre de crimes et délits en matière d’atteintes volontaires à l’intégrité physique des personnes constatés en zone police
-
 <!-- tableau id=p010-t337 pages=10 -->
-Indicateur 176-1.2 : Évolution du nombre de crimes et délits en matière d’atteintes volontaires à l’intégrité physique des personnes constatés en zone police
+- **Titre** : Indicateur 176-1.2 : Évolution du nombre de crimes et délits en matière d’atteintes volontaires à l’intégrité physique des personnes constatés en zone police
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 176) | Unité | Réalisation 2013 |
 | --- | --- | --- |
@@ -179,10 +175,8 @@ Indicateur 176-1.2 : Évolution du nombre de crimes et délits en matière d’a
 
 ### OBJECTIF : Renforcer l’efficacité dans la lutte contre l’insécurité routière
 
-### Indicateur 176-3.1 : Nombre d’accidents, des tués et des blessés (ATB) en zone Police
-
 <!-- tableau id=p010-t484 pages=10 -->
-Indicateur 176-3.1 : Nombre d’accidents, des tués et des blessés (ATB) en zone Police
+- **Titre** : Indicateur 176-3.1 : Nombre d’accidents, des tués et des blessés (ATB) en zone Police
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 3 du programme n° 176) | Unité | Réalisation 2013 |
 | --- | --- | --- |
@@ -196,10 +190,8 @@ Indicateur 176-3.1 : Nombre d’accidents, des tués et des blessés (ATB) en zo
 
 ### OBJECTIF : Améliorer le taux d’élucidation des crimes et délits
 
-### Indicateur 176-4.1 : Taux détaillé d’élucidation (principaux indicateurs de la délinquance)
-
 <!-- tableau id=p010-t667 pages=10 -->
-Indicateur 176-4.1 : Taux détaillé d’élucidation (principaux indicateurs de la délinquance)
+- **Titre** : Indicateur 176-4.1 : Taux détaillé d’élucidation (principaux indicateurs de la délinquance)
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 4 du programme n° 176) | Unité | Réalisation 2013 |
 | --- | --- | --- |
@@ -213,10 +205,8 @@ Indicateur 176-4.1 : Taux détaillé d’élucidation (principaux indicateurs de
 
 ### OBJECTIF : Réduire l’insécurité
 
-### Indicateur 152-1.1 : Evolution du nombre de crimes et délits en matière d’atteintes aux biens constatés en zone gendarmerie
-
 <!-- tableau id=p011-t188 pages=11 -->
-Indicateur 152-1.1 : Evolution du nombre de crimes et délits en matière d’atteintes aux biens constatés en zone gendarmerie
+- **Titre** : Indicateur 152-1.1 : Evolution du nombre de crimes et délits en matière d’atteintes aux biens constatés en zone gendarmerie
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 152) | Unité | Réalisation 2013 |
 | --- | --- | --- |
@@ -225,10 +215,8 @@ Indicateur 152-1.1 : Evolution du nombre de crimes et délits en matière d’at
 | Taux de délinquance en matière d’atteintes aux biens en zone gendarmerie (pour 1000 habitants) | ‰ | 21,8 |
 <!-- /tableau -->
 
-### Indicateur 152-1.2 : Evolution du nombre de crimes et délits en matière d’atteintes volontaires à l’intégrité physique des personnes constatés en zone gendarmerie
-
 <!-- tableau id=p011-t322 pages=11 -->
-Indicateur 152-1.2 : Evolution du nombre de crimes et délits en matière d’atteintes volontaires à l’intégrité physique des personnes constatés en zone gendarmerie
+- **Titre** : Indicateur 152-1.2 : Evolution du nombre de crimes et délits en matière d’atteintes volontaires à l’intégrité physique des personnes constatés en zone gendarmerie
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 152) | Unité | Réalisation 2013 |
 | --- | --- | --- |
@@ -238,10 +226,8 @@ Indicateur 152-1.2 : Evolution du nombre de crimes et délits en matière d’at
 
 ### OBJECTIF : Renforcer l’efficacité dans la lutte contre l’insécurité routière
 
-### Indicateur 152-3.1 : Nombre des accidents, des tués et des blessés (ATB) en zone Gendarmerie
-
 <!-- tableau id=p011-t469 pages=11 -->
-Indicateur 152-3.1 : Nombre des accidents, des tués et des blessés (ATB) en zone Gendarmerie
+- **Titre** : Indicateur 152-3.1 : Nombre des accidents, des tués et des blessés (ATB) en zone Gendarmerie
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 3 du programme n° 152) | Unité | Réalisation 2013 |
 | --- | --- | --- |
@@ -255,10 +241,8 @@ Indicateur 152-3.1 : Nombre des accidents, des tués et des blessés (ATB) en zo
 
 ### OBJECTIF : Améliorer le taux d’élucidation des crimes et délits
 
-### Indicateur 152-4.1 : Taux détaillé d’élucidation (principaux indicateurs de la délinquance)
-
 <!-- tableau id=p011-t652 pages=11 -->
-Indicateur 152-4.1 : Taux détaillé d’élucidation (principaux indicateurs de la délinquance)
+- **Titre** : Indicateur 152-4.1 : Taux détaillé d’élucidation (principaux indicateurs de la délinquance)
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 4 du programme n° 152) | Unité | Réalisation 2013 |
 | --- | --- | --- |
@@ -487,10 +471,8 @@ De manière globale, par ailleurs, l’objectif de renforcement des synergies et
 <!-- p. 21 -->
 <!-- entete-page: PLR 2013 RAPPORT ANNUEL DE PERFORMANCES Programme n° 176 Police nationale 21 -->
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p021-t151 pages=21 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -580,7 +562,7 @@ Evolution du nombre de crimes et délits en matière d’atteintes volontaires �
 ### INDICATEUR 1.3 : Évolution du nombre de crimes et délits en matière d’escroqueries et d’infractions économiques et financières constatés en zone police
 
 <!-- tableau id=p023-t532 pages=23 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -606,7 +588,7 @@ Evolution du nombre de crimes et délits en matière d’escroqueries et infract
 ### INDICATEUR 1.4 : Indice d’évolution de l’efficacité de la surveillance générale sur les atteintes aux biens
 
 <!-- tableau id=p024-t201 pages=24 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -626,7 +608,7 @@ Dénominateur : rapport du nombre de faits constatés annuels des index de l’a
 ### INDICATEUR 1.5 : Taux d’engagement des effectifs sur le terrain
 
 <!-- tableau id=p024-t507 pages=24 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -643,7 +625,7 @@ Le calcul de cet indicateur s'appuie sur les données de la main courante inform
 ### INDICATEUR 1.6 : Délai moyen d’intervention de nuit
 
 <!-- tableau id=p025-t148 pages=25 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -670,7 +652,7 @@ Le taux d’engagement des effectifs sur le terrain connaît en 2013 une intensi
 ### INDICATEUR 2.1 : Indice d’efficacité de l’emploi des CRS en sécurité générale
 
 <!-- tableau id=p026-t362 pages=26 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -688,7 +670,7 @@ Source des données : L’indicateur est renseigné par la Direction centrale de
 ### INDICATEUR 2.2 : Indice de disponibilité des forces de maintien de l’ordre
 
 <!-- tableau id=p026-t597 pages=26 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -742,7 +724,7 @@ Le décompte des ATB (accidents/tués /blessés) est fourni par les services d'o
 ### INDICATEUR 3.2 : Indice d’efficacité du dépistage d’alcoolémie sur les accidents corporels dus à l’alcool
 
 <!-- tableau id=p028-t148 pages=28 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -762,7 +744,7 @@ Sources des données : DCSP, DCCRS et PP
 ### INDICATEUR 3.3 : Indice d’efficacité du dépistage des stupéfiants sur les accidents corporels impliquant l’usage de stupéfiants
 
 <!-- tableau id=p028-t392 pages=28 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -780,7 +762,7 @@ Sources des données : DCSP, DCCRS et Préfecture de Police.
 ### INDICATEUR 3.4 : Indice d’efficacité des opérations de contrôle de vitesse dans les zones accidentogènes
 
 <!-- tableau id=p028-t607 pages=28 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -827,7 +809,7 @@ Les prévisions des taux d’élucidation des principaux indicateurs de la déli
 ### INDICATEUR 4.2 : Taux d’identification des traces papillaires exploitables recueillies sur les scènes d’infraction
 
 <!-- tableau id=p030-t160 pages=30 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -847,7 +829,7 @@ Source des données: DCPJ
 ### INDICATEUR 4.3 : Taux de signalisation au Fichier National d’Analyse des Empreintes Génétiques (FNAEG) des individus mis en cause
 
 <!-- tableau id=p030-t433 pages=30 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -874,7 +856,7 @@ Toutefois, un effort significatif est porté sur la police technique et scientif
 ### INDICATEUR 5.1 : Taux de disponibilité des véhicules
 
 <!-- tableau id=p031-t302 pages=31 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -891,7 +873,7 @@ En raison des différences de référencement des informations contenues dans le
 ### INDICATEUR 5.2 : Taux de réalisation des formations institutionnelles prioritaires
 
 <!-- tableau id=p031-t582 pages=31 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -916,10 +898,8 @@ Les résultats obtenus par la police nationale en matière d’optimisation de l
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p033-t254 pages=33 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -942,10 +922,8 @@ Les résultats obtenus par la police nationale en matière d’optimisation de l
 | Total des AE consommées |  |  | 8 421 546 741 | 842 961 372 | 231 140 338 | 58 607 714 | 9 554 256 165 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p033-t525 pages=33 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -973,10 +951,8 @@ Les résultats obtenus par la police nationale en matière d’optimisation de l
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p034-t255 pages=34 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -996,10 +972,8 @@ Les résultats obtenus par la police nationale en matière d’optimisation de l
 | Total des AE consommées |  |  | 8 269 363 095 | 671 867 687 | 146 624 349 | 39 818 449 |  | 9 127 673 580 |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p034-t511 pages=34 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1043,10 +1017,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 36 -->
 <!-- entete-page: 36 Police nationale Programme n° 176 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p036-t236 pages=36 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2012 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Consommées en 2013 (*) | Crédits de paiement › Consommés en 2012 (*) | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Consommés en 2013 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1073,10 +1045,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p036-t672 pages=36 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2012 | Autorisations d’engagement › Prévues en LFI pour 2013 | Crédits de paiement › Ouvertes en 2013 | Crédits de paiement › Ouverts en 2012 | Crédits de paiement › Prévus en LFI pour 2013 | Crédits de paiement › Ouverts en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1090,10 +1060,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p037-t274 pages=37 -->
-DÉCRETS  DE TRANSFERT
+- **Titre** : DÉCRETS  DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1104,10 +1072,8 @@ DÉCRETS  DE TRANSFERT
 | Total | 1 045 200 | 36 242 | 1 045 200 | 36 242 |  | 7 353 000 |  | 7 353 000 |
 <!-- /tableau -->
 
-### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p037-t427 pages=37 -->
-DÉCRETS  DE VIREMENT
+- **Titre** : DÉCRETS  DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1116,20 +1082,16 @@ DÉCRETS  DE VIREMENT
 | Total |  | 1 589 262 |  | 2 123 494 | 551 607 |  | 551 607 |  |
 <!-- /tableau -->
 
-### DÉCRETS D’AVANCE
-
 <!-- tableau id=p037-t556 pages=37 -->
-DÉCRETS D’AVANCE
+- **Titre** : DÉCRETS D’AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 28/11/2013 |  |  |  |  | 33 303 784 |  | 33 303 784 |  |
 <!-- /tableau -->
 
-### DÉCRETS D’ANNULATION
-
 <!-- tableau id=p037-t664 pages=37 -->
-DÉCRETS D’ANNULATION
+- **Titre** : DÉCRETS D’ANNULATION
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1142,20 +1104,16 @@ DÉCRETS D’ANNULATION
 <!-- p. 38 -->
 <!-- entete-page: 38 Police nationale Programme n° 176 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p038-t137 pages=38 -->
-ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 28/03/2013 |  | 7 546 925 |  | 7 546 925 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p038-t246 pages=38 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1163,10 +1121,8 @@ ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUI
 | Total |  | 260 527 411 |  | 14 216 580 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p038-t363 pages=38 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1182,10 +1138,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 | Total | 0 | 2 064 802 | 0 | 2 064 802 |  |  |  |  |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE D’ATTRIBUTION DE PRODUITS
-
 <!-- tableau id=p038-t576 pages=38 -->
-OUVERTURES PAR VOIE D’ATTRIBUTION DE PRODUITS
+- **Titre** : OUVERTURES PAR VOIE D’ATTRIBUTION DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1206,20 +1160,16 @@ OUVERTURES PAR VOIE D’ATTRIBUTION DE PRODUITS
 <!-- p. 39 -->
 <!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 176 Police nationale 39 -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p039-t137 pages=39 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/12/2013 |  |  |  |  | 85 205 582 | 44 627 592 | 85 205 582 | 39 197 848 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p039-t246 pages=39 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1235,10 +1185,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2013 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2013. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2013.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p040-t342 pages=40 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p040-t342 pages=40 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -1256,10 +1205,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p041-t221 pages=41 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1329,10 +1276,8 @@ Sur le hors titre 2, le montant de la réserve initiale en 2013 était de 60,5 M
 <!-- p. 44 -->
 <!-- entete-page: 44 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p044-t143 pages=44 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › LFI › 2013 | Emplois (ETPT) › Transferts de gestion › 2013 | Emplois (ETPT) › Réalisation › 2013 | Emplois (ETPT) › Écart à LFI › 2013 (après transferts | Emplois (ETPT) › Mesures diverses (cf. tableau | Emplois (ETPT) › Impact des schémas d’emploi | Dépenses › Réalisation › 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1368,7 +1313,7 @@ Le plafond d’emplois du programme a été impacté par des mesures de transfer
 -un transfert interne au programme de -183 ETPT vers le nouvel opérateur issu de la fusion de l’École nationale supérieure de la police (ENSP) et de l’École nationale supérieure des officiers de police (ENSOP) ;
 
 <!-- tableau id=p044-t615 pages=44 -->
--des transferts externes vers ou en provenance d’autres programmes pour un total de +29 ETPT répartis comme suit :
+- **Titre** : -des transferts externes vers ou en provenance d’autres programmes pour un total de +29 ETPT répartis comme suit :
 
 | Objet du transfert | Programme concerné | ETPT |
 | --- | --- | --- |
@@ -1385,10 +1330,8 @@ Par ailleurs, 20 ETPT ont été transférés en gestion vers le programme 176 da
 <!-- p. 45 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 45 -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p045-t137 pages=45 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | Prévision LFI (AE = CP) | Consommation (AE = CP) |
 | --- | --- | --- |
@@ -1398,10 +1341,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 | Prestations sociales et allocations diverses | 40 184 014 | 43 205 532 |
 <!-- /tableau -->
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p045-t277 pages=45 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p045-t277 pages=45 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre prog. du ministère | Mois moyen des entrées | Schéma d’emplois Réalisation | Schéma d’emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1422,10 +1364,8 @@ La consommation ETPT de l'année 2013 s’élève à 142 286, pour un plafond é
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p046-t162 pages=46 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | LFI 2013 › ETPT | Réalisation 2013 › ETPT | ETP au 31/12/2013 |
 | --- | --- | --- | --- |
@@ -1440,10 +1380,8 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 
 La ligne "Autres" comprend principalement les directions zonales des compagnies républicaines de sécurité, la sous-direction de la lutte contre la criminalité organisée et la délinquance de la direction centrale de la police judiciaire, les délégations interrégionales de formation, les centres de préparation aux concours et de formations de la sous-direction de la formation et du développement des compétences, le RAID, l'unité de coordination de la lutte antiterroriste (UCLAT) et le service de protection des hautes personnalités (SPHP). A compter du 1er octobre 2013, la ligne "Autres" comprend le service de la protection (SDLP), issu de la fusion du SPHP du service de sécurité du ministère de l'intérieur (SSMI) et du service central automobile (SCA), ces deux dernières entités étant comptabilisées jusqu'au 30 septembre 2013 dans la ligne "Administration centrale". A compter du 1er janvier 2013, l'école nationale supérieure des officiers de police (ENSOP) et l'école nationale supérieure de la police (ENSP) fusionnent au profit d'un opérateur unique. En conséquence, seuls les élèves officiers demeurent sous plafond du programme 176.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p046-t501 pages=46 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | LFI 2013 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
@@ -1491,10 +1429,8 @@ La catégorie « Débasage de dépenses au profil atypique » comprend les dépe
 <!-- p. 48 -->
 <!-- entete-page: 48 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p048-t135 pages=48 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 |  | Catégorie d’emplois | Coûts d’entrée (*) › Prévision | Coûts d’entrée (*) › Réalisation | Coûts de sortie (*) › Prévision | Coûts de sortie (*) › Réalisation |
 | --- | --- | --- | --- | --- | --- |
@@ -1508,7 +1444,7 @@ COÛTS ENTRÉE-SORTIE
 <!-- /tableau -->
 
 <!-- tableau id=p048-t299 pages=48 -->
-(*) y compris charges sociales hors CAS Pensions.
+- **Titre** : (*) y compris charges sociales hors CAS Pensions.
 
 | Catégorie | Coût entrée CAS compris | Coût sortie CAS compris |
 | --- | --- | --- |
@@ -1522,7 +1458,7 @@ COÛTS ENTRÉE-SORTIE
 <!-- /tableau -->
 
 <!-- tableau id=p048-t449 pages=48 -->
-Le coût moyen de l’ETPT s’établit à 40 282 € hors CAS et à 59 187 € CAS compris. Par catégorie d’emploi les coûts moyens sont les suivants :
+- **Titre** : Le coût moyen de l’ETPT s’établit à 40 282 € hors CAS et à 59 187 € CAS compris. Par catégorie d’emploi les coûts moyens sont les suivants :
 
 | Catégorie | Coût moyen hors CAS | Coût moyen CAS compris |
 | --- | --- | --- |
@@ -1548,10 +1484,8 @@ Le montant dépensé en 2013 au titre de l’indemnité de garantie individuelle
 <!-- p. 49 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 49 -->
 
-### PRINCIPALES MESURES CATÉGORIELLES
-
 <!-- tableau id=p049-t135 pages=49 -->
-PRINCIPALES MESURES CATÉGORIELLES
+- **Titre** : PRINCIPALES MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2013 | Coût 2013 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1586,10 +1520,8 @@ Au total le GVT solde est inférieur de 28,7 M€ par rapport à la prévision.
 <!-- p. 50 -->
 <!-- entete-page: 50 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p050-t137 pages=50 -->
-CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
+- **Titre** : CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
 
 |  | Réalisation 2012 | LFI 2013 | Réalisation 2013 |
 | --- | --- | --- | --- |
@@ -1603,10 +1535,8 @@ CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
 
 En 2013, les versements au fonds national d’aide au logement (FNAL) se sont élevés à 16,4 M€. Par ailleurs 170,4 M€ ont été versés au titre des allocations familiales. Les taux appliqués en 2013 ont été les suivants : - contribution employeur personnel militaire : 121,55 % ; - contribution employeur personnels civil : 74,28 % ; - contribution allocation temporaire d’invalidité : 0,33 % ; - contribution employeur ouvrier d’Etat : 33 %. La baisse du taux de CAS pensions des personnels civils employés dans les ministères au titre du mois de décembre 2013 (passage de 74,28 % à 44,28 %) a entraîné une moindre dépense de l’ordre de 94 M€ sur ces crédits.
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p050-t433 pages=50 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -1624,10 +1554,8 @@ Par rapport à 2012, la variation des dépenses est liée à trois facteurs : - 
 <!-- p. 51 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 51 -->
 
-### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p051-t150 pages=51 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Réalisation Titre 3 | Réalisation Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -1684,7 +1612,9 @@ L’opération de Sélestat concerne la construction d’un hôtel de police pou
 <!-- p. 53 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 53 -->
 
-<!-- tableau id=p053-t120 pages=53 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+<!-- tableau id=p053-t120 pages=53 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Unité** : (en millions d’euros)
+
 |  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation | 2013 | 2013 › Prévision | 2013 › Consommation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | Autorisations d’engagement |  | 5 | 8 |  | 0 | 0 |  | 0 | 0 |
@@ -1699,7 +1629,9 @@ L’opération de Sélestat concerne la construction d’un hôtel de police pou
 
 L’opération de Saint Louis correspond à la construction d’un hôtel de police pour 65 agents. Cet immeuble de 1 700 m² de surface hors œuvre nette, pour un montant total de 11,6 M€, a été livré le 1er mars 2011. La convention cadre a été signée en 2007 et la LOA est conclue jusqu’en 2041.
 
-<!-- tableau id=p053-t337 pages=53 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+<!-- tableau id=p053-t337 pages=53 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Unité** : (en millions d’euros)
+
 |  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation | 2013 | 2013 › Prévision | 2013 › Consommation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | Autorisations d’engagement |  | 5 | 5 |  | 0 | 0 |  | 0 | 0 |
@@ -1714,7 +1646,9 @@ L’opération de Saint Louis correspond à la construction d’un hôtel de pol
 
 L’opération de Meaux comprend la construction d’une annexe des services de la sécurité publique, pour 257 agents, et d’un cantonnement de CRS de 155 chambres. Les bâtiments, d’un coût global de 63 M€ TTC, de plus de 8 810 m² de surface hors œuvre nette (SHON), ont été livrés en septembre 2008. La LOA est conclue jusqu’en 2026.
 
-<!-- tableau id=p053-t552 pages=53 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+<!-- tableau id=p053-t552 pages=53 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Unité** : (en millions d’euros)
+
 |  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation | 2013 | 2013 › Prévision | 2013 › Consommation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | Autorisations d’engagement |  | 34 | 34 |  | 0 | 0 |  | 0 | 0 |
@@ -1734,7 +1668,9 @@ L’opération de Montereau, dont le coût global est de 19 M€ TTC, correspond
 
 L’opération de Château Thierry concerne la construction d’un commissariat de police de 1 879 m² pour 77 agents, pour un montant global de 18 M€ TTC. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027. L’opération de Voiron, pour un montant total de 15,3 M€ TTC, comprend la construction d’un commissariat de police de 1 590 m² de SHON, pour 90 agents. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027. L’opération de Meyzieu concerne la construction d’un commissariat de police de 2 324 m² de SHON, pour 90 agents, pour une dépense totale de 16,3 M€ TTC. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027.
 
-<!-- tableau id=p054-t270 pages=54 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+<!-- tableau id=p054-t270 pages=54 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Unité** : (en millions d’euros)
+
 |  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation | 2013 | 2013 › Prévision | 2013 › Consommation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | Autorisations d’engagement |  | 41 | 41 |  | 0 | 0 |  | 0 | 0 |
@@ -1749,7 +1685,9 @@ L’opération de Château Thierry concerne la construction d’un commissariat 
 
 L’opération de Saint Cyr au Mont-d’Or, d’une surface totale de 1 962 m² SHON, comprend 50 chambres pour la partie résidence, 2 salles de 30 places (modulables) et un amphithéâtre de 50 places pour la partie formation. Le coût global est de 14,5 M€ TTC La notification du contrat est intervenue en mai 2006 et le bâtiment a été livré en avril 2008. La LOA est conclue jusqu’en 2026.
 
-<!-- tableau id=p054-t511 pages=54 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+<!-- tableau id=p054-t511 pages=54 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Unité** : (en millions d’euros)
+
 |  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation | 2013 | 2013 › Prévision | 2013 › Consommation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | Autorisations d’engagement |  | 9 | 9 |  | 0 | 0 |  | 0 | 0 |
@@ -1767,7 +1705,9 @@ L’opération de Mulhouse, dont le coût global est de 76,5 M€, correspond à
 <!-- p. 55 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 55 -->
 
-<!-- tableau id=p055-t120 pages=55 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+<!-- tableau id=p055-t120 pages=55 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Unité** : (en millions d’euros)
+
 |  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation | 2013 | 2013 › Prévision | 2013 › Consommation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | Autorisations d’engagement |  | 24 | 33 |  | 0 | 0 |  | 0 | 0 |
@@ -1782,8 +1722,9 @@ L’opération de Mulhouse, dont le coût global est de 76,5 M€, correspond à
 
 L’opération de Strasbourg, dont le coût global est de 108 M€, correspond à la construction d’un hôtel de police pour 1 083 agents (sécurité publique, service régional de police judiciaire, renseignement intérieur, service départemental d’information général, brigade de surveillance du territoire, secrétariat général pour l’administration de la police).
 
-<!-- tableau id=p055-t366 pages=55 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
-La livraison de cette construction de 15 500 m² de surface hors œuvre nette (SHON) a été effectuée en février 2002. La LOA est conclue jusqu’en 2025.
+<!-- tableau id=p055-t366 pages=55 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Titre** : La livraison de cette construction de 15 500 m² de surface hors œuvre nette (SHON) a été effectuée en février 2002. La LOA est conclue jusqu’en 2025.
+- **Unité** : (en millions d’euros)
 
 |  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation | 2013 | 2013 › Prévision | 2013 › Consommation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1984,10 +1925,8 @@ Le solde des engagements non couverts par des CP au 31/12/2013 est de 764 M€ c
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Ordre public et protection de la souveraineté
-
 <!-- tableau id=p060-t204 pages=60 -->
-ACTION n° 01 : Ordre public et protection de la souveraineté
+- **Titre** : ACTION n° 01 : Ordre public et protection de la souveraineté
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1999,10 +1938,8 @@ ACTION n° 01 : Ordre public et protection de la souveraineté
 
 18 715 ETPT contribuent aux activités de l’action 1 “Ordre public et protection de la souveraineté ” qui recouvre deux fonctions : "maintien de l’ordre et protection spécialisée" et "renseignement". Les 14 820 ETPT de la fonction “ maintien de l’ordre et protection spécialisée ” sont ainsi répartis : - une partie des effectifs des compagnies républicaines de sécurité (CRS), de la sécurité publique et de la préfecture de police (en particulier de la direction de l’ordre public et de la circulation) pour un total de 13 216 ETPT ; - la totalité (par convention) des effectifs du service de recherche assistance intervention et dissuasion (RAID), du service de la protection (SDLP), et de l’unité de coordination de la lutte anti-terroriste (UCLAT), pour un total de 1 604 ETPT. Les effectifs CRS, sécurité publique et préfecture de police figurent à titre indicatif sur cette action sur la base des informations issues de la main courante informatisée en ce qui concerne la sécurité publique et la préfecture de police et sur la base des données du système WinSG s’agissant des CRS. La fonction “ renseignement ” (3 895 ETPT) intègre par convention la totalité des effectifs de la direction centrale du renseignement intérieur (DCRI). A Paris et dans les départements de la Petite Couronne, la fonction “ renseignement ” est en outre assurée par une partie des effectifs de la direction du renseignement de la préfecture de police. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p060-t622 pages=60 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2014,20 +1951,16 @@ L’intégralité des dépenses hors titre 2 devait être exécutée sur l’act
 <!-- p. 61 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 61 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p061-t150 pages=61 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Transferts aux autres collectivités | 0 |  | 0 |  |
 <!-- /tableau -->
 
-### ACTION n° 02 : Sécurité et paix publiques
-
 <!-- tableau id=p061-t256 pages=61 -->
-ACTION n° 02 : Sécurité et paix publiques
+- **Titre** : ACTION n° 02 : Sécurité et paix publiques
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2039,10 +1972,8 @@ ACTION n° 02 : Sécurité et paix publiques
 
 L’action 2 “ Sécurité et paix publiques ” regroupe 51 003 ETPT sur des fonctions de lutte contre la délinquance générale et d'accueil des citoyens. Ces effectifs sont composés de : - 34 478 ETPT pour la sécurité publique ; - 11 990 ETPT pour la préfecture de police (en particulier de la direction de la sécurité de proximité de l’agglomération parisienne) ; - 4 535 ETPT pour les CRS. Cette répartition indicative des effectifs est issue des données restituées par la main courante informatisée en ce qui concerne la sécurité publique et la préfecture de police et sur la base de données du système WinSG s’agissant des CRS. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p061-t575 pages=61 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2051,10 +1982,8 @@ DÉPENSES D’INVESTISSEMENT
 
 L’intégralité des dépenses hors titre 2 devait être exécutée sur l’action 6 à compter de 2013. Les crédits consommés en AE sur l’action 2 sont des erreurs d’imputations qu’il n’a pas été possible de corriger en gestion.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p061-t709 pages=61 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2064,10 +1993,8 @@ DÉPENSES D’INTERVENTION
 <!-- p. 62 -->
 <!-- entete-page: 62 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### ACTION n° 03 : Sécurité routière
-
 <!-- tableau id=p062-t147 pages=62 -->
-ACTION n° 03 : Sécurité routière
+- **Titre** : ACTION n° 03 : Sécurité routière
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2081,10 +2008,8 @@ L’action 3 “ Sécurité routière ” regroupe 8 252 ETPT. Ces effectifs son
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p062-t422 pages=62 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement C › Prévision LFI | Autorisations d’engagement C › Consommation | rédits de paiement › Prévision LFI | rédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2111,10 +2036,8 @@ Par convention, la totalité des effectifs de la police aux frontières (PAF) es
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p063-t193 pages=63 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2136,10 +2059,8 @@ L’action 5 “ Missions de police judiciaire et concours à la justice ” reg
 
 Par convention, la totalité des effectifs de la direction centrale de la police judiciaire (DCPJ) et de la direction de la police judiciaire de la préfecture de police sont affectés à cette action. Une partie des effectifs de la direction centrale de la sécurité publique (DCSP), de la direction de la police urbaine de proximité et de la direction de l'ordre public et de la circulation contribue également à cette action, sur la base des restitutions de la main courante informatisée. Figurent également sur cette action, les effectifs affectés à l'Institut National de Police Scientifique (INPS), établissement public administratif créé en 2005 et érigé en opérateur. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p063-t658 pages=63 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2151,10 +2072,8 @@ L’intégralité des dépenses hors titre 2 devait être exécutée sur l’act
 <!-- p. 64 -->
 <!-- entete-page: 64 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### ACTION n° 06 : Commandement, ressources humaines et logistique
-
 <!-- tableau id=p064-t147 pages=64 -->
-ACTION n° 06 : Commandement, ressources humaines et logistique
+- **Titre** : ACTION n° 06 : Commandement, ressources humaines et logistique
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2166,10 +2085,8 @@ ACTION n° 06 : Commandement, ressources humaines et logistique
 
 L’action 6 “Commandement, ressources humaines et logistique” regroupe 12 157 ETPT. Par convention, ces effectifs comprennent principalement ceux : - du cabinet de la direction générale de la police nationale (DGPN), y compris les services rattachés tel que le service central automobile ; - de la direction de la coopération internationale (DCI) ; - de l’inspection générale de la police nationale (IGPN), y compris l’Inspection générale des services (IGS) à Paris; - de la direction des ressources et des compétences de la police nationale (DRCPN), ainsi que des secrétariats généraux pour l’administration de la police (SGAP) et des services administratifs et techniques de la police (SATP outre-mer) ; - des écoles nationales de police, des centres de formation et des directions régionales du recrutement et de la formation (DRRF) ; - d’une partie des effectifs de la préfecture de police (secrétariat général pour l’administration : direction des ressources humaines, direction des finances, de la commande publique et de la performance, direction opérationnelle des services techniques et logistiques (DOSTL), service des affaires immobilières). Les ETPT de l’action 6 comprennent également les élèves en formation dans les écoles de police. Par convention, y figurent enfin les personnels placés dans une position statutaire particulière (mises à disposition externes, décharges d’activité…). ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p064-t567 pages=64 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2246,10 +2163,8 @@ Les 2 axes de la politique de logement ont enregistré une baisse de la consomma
 <!-- p. 68 -->
 <!-- entete-page: 68 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p068-t150 pages=68 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2275,10 +2190,8 @@ En 2013, les crédits d’investissement immobilier engagés représentent 171,7
 
 Les acquisitions de véhicules légers et lourds prennent en compte la taille du parc de véhicules de la police nationale et les critères techniques de renouvellement. Les critères techniques de réforme du parc léger sont le kilométrage (170 000 km) ou l’âge du véhicule (8 ans). Le critère prépondérant est le roulage : ainsi, un véhicule de patrouille atteint ses limites en termes de roulage entre 5 et 6 ans. Pour le parc lourd, les critères sont de 220 000 km ou de 11 ans. Le besoin de renouvellement est donc régulier et important. Toutefois, compte tenu des conditions d’exécution 2013, seuls 1 924 véhicules légers ont été renouvelés (au lieu des 2 108 véhicules prévus) pour une dépense de 33,6 M€. Parallèlement, 4,8 M€ en AE et 3,7 M€ ont été consacrés au renouvellement d’une partie du parc lourd roulant soit une commande de 129 véhicules (dont 88 fourgons de reconnaissance CRS). L’impact de la réduction du nombre de véhicules a été atténué notamment par le report de certains aménagements sur 2014 et par la baisse des segments commandés.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p069-t321 pages=69 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2308,10 +2221,8 @@ Les dépenses d’intervention ont été exécutées à hauteur de 57,8 M€ en 
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p070-t197 pages=70 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Réalisation 2012 (RAP 2012) › Autorisations d’engagement | Réalisation 2012 (RAP 2012) › Crédits de paiement | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2333,10 +2244,8 @@ Enfin, l’agence nationale de la recherche (ANR) a reçu une subvention de 0,3 
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p070-t597 pages=70 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | Prévision 2013 (3) › ETPT rémunérés par ce programme | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats | Réalisation 2013 › ETPT rémunérés par ce programme | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2354,10 +2263,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- p. 71 -->
 <!-- entete-page: PLR 2013 OPÉRATEURS Programme n° 176 Police nationale 71 -->
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p071-t150 pages=71 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | 2012 (*) › Emplois sous plafond au 31 décembre en ETP | Solde des transferts T2/T3 | Solde des transferts internes | Solde des transferts externes | Corrections techniques | Vacances de poste | Abattements techniques | Solde net des créations ou suppressions d'emplois | 2013 › Emplois sous plafond au 31 décembre en ETP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2438,10 +2345,9 @@ Conformément aux instructions interministérielles, l’ENSP s’est également
 
 L’ENSP a poursuivi en 2013, dans son nouveau périmètre, la rationalisation de ses dépenses de fonctionnement. Sur le site de Cannes Ecluse, un processus d’externalisation de missions a été engagé pour prendre effet le 1er janvier 2014. Enfin, l’ENSP s’est engagée dans une démarche de réduction des achats publics de 10 % d’ici à fin 2014 par la définition d’un plan d’action des achats.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p074-t449 pages=74 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p074-t449 pages=74 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2012 (RAP 2012) › Autorisations d’engagement | Réalisation 2012 (RAP 2012) › Crédits de paiement | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2455,7 +2361,7 @@ La subvention versée pour 2013 (23,495 M€) est supérieure de 0,533 M€ à c
 ### COMPTE FINANCIER 2013 DE L’OPÉRATEUR
 
 <!-- tableau id=p074-t638 pages=74 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget prévisionnel | Compte financier (1) | Produits | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2475,7 +2381,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLR 2013 OPÉRATEURS Programme n° 176 Police nationale 75 -->
 
 <!-- tableau id=p075-t157 pages=75 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Compte financier (1) | Ressources | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2495,8 +2401,9 @@ Les dépenses de l’ENSP se caractérisent par la part importante de la masse s
 
 Avertissement
 
-<!-- tableau id=p075-t528 pages=75 unite="(en milliers d’euros)" -->
-Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p075-t528 pages=75 -->
+- **Titre** : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2505,10 +2412,8 @@ Les dépenses 2013 présentées par destination n’incluent pas les charges non
 
 Plus de 80 % des dépenses de l’Ecole sont destinées au personnel. Les 20 % restant couvrent les dépenses de fonctionnement et d’investissement. L’Ecole n’a pas de dépenses d’intervention.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p075-t656 pages=75 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2012 (1) › ETP | Réalisation 2012 (1) › ETPT | Prévision 2013 (2) › ETP | Prévision 2013 (2) › ETPT | Réalisation 2013 › ETP | Réalisation 2013 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2554,10 +2459,9 @@ La formalisation du dialogue et des relations avec la tutelle s'est poursuivie, 
 <!-- p. 78 -->
 <!-- entete-page: 78 Police nationale Programme n° 176 OPÉRATEURS PLR 2013 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p078-t159 pages=78 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p078-t159 pages=78 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2012 (RAP 2012) › Autorisations d’engagement | Réalisation 2012 (RAP 2012) › Crédits de paiement | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2571,7 +2475,7 @@ Les grandes catégories de ressources 2013 de l’INPS sont réparties de la man
 ### COMPTE FINANCIER 2013 DE L’OPÉRATEUR
 
 <!-- tableau id=p078-t563 pages=78 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget prévisionnel | Compte financier (1) | Produits | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2591,7 +2495,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLR 2013 OPÉRATEURS Programme n° 176 Police nationale 79 -->
 
 <!-- tableau id=p079-t131 pages=79 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget prévisionnel | Compte financier (1) | Ressources | Budget prévisionnel | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2609,8 +2513,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p079-t385 pages=79 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
-Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p079-t385 pages=79 lignes=Prévision|Consommation -->
+- **Titre** : Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2620,10 +2525,8 @@ Les dépenses 2013 présentées par destination n’incluent pas les charges non
 
 Plus de 90 % des dépenses de l’INPS sont destinées au fonctionnement de l’établissement et servent principalement à l’achat de consommables informatiques.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p079-t512 pages=79 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2012 (1) › ETP | Réalisation 2012 (1) › ETPT | Prévision 2013 (2) › ETP | Prévision 2013 (2) › ETPT | Réalisation 2013 › ETP | Réalisation 2013 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2681,10 +2584,9 @@ RESSOURCES HUMAINES
 
 P309 Entretien des bâtiments de l’État
 
-### PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
-
-<!-- tableau id=p080-t621 pages=80 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
+<!-- tableau id=p080-t621 pages=80 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -2705,7 +2607,7 @@ PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 Note explicative
 
 <!-- tableau id=p081-t202 pages=81 -->
-Seuls sont listés les décrets de transfert considérés en CAC. Le montant des dépenses considérées en analyse des coûts est exprimé en milliers d’euros et fait l’objet d’un commentaire.
+- **Titre** : Seuls sont listés les décrets de transfert considérés en CAC. Le montant des dépenses considérées en analyse des coûts est exprimé en milliers d’euros et fait l’objet d’un commentaire.
 
 | Date de signature | Numéro de décret de transfert | Impact total en CP du DT sur le programme | Part considérée en analyse des coûts | Commentaire |
 | --- | --- | --- | --- | --- |
@@ -2719,7 +2621,9 @@ Note explicative
 
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
-<!-- tableau id=p081-t482 pages=81 unite="(en milliers d’euros)" -->
+<!-- tableau id=p081-t482 pages=81 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé de l’action | Exécution 2013 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Ordre public et protection de la souveraineté | 1 107 495 | \+134 298 | \+54 408 | 1 296 201 | \+17 % |
@@ -2731,7 +2635,9 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 | Total | 9 345 469 | 0 | \+249 915 | 9 595 384 | \+2,7 % |
 <!-- /tableau -->
 
-<!-- tableau id=p081-t661 pages=81 unite="(en milliers d’euros)" -->
+<!-- tableau id=p081-t661 pages=81 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |  |
 | --- | --- | --- |
 | * Ventilation des dépenses indirectes vers les programmes partenaires bénéficiaires (+) | -249 915 |  |
@@ -2748,10 +2654,9 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- p. 82 -->
 <!-- entete-page: 82 Police nationale Programme n° 176 ANALYSE DES COÛTS PLR 2013 -->
 
-### TABLEAU DE SYNTHÈSE DES RÉSULTATS
-
-<!-- tableau id=p082-t169 pages=82 unite="(en milliers d’euros)" -->
-TABLEAU DE SYNTHÈSE DES RÉSULTATS
+<!-- tableau id=p082-t169 pages=82 -->
+- **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’action | LFI › 2013 › Crédits complets | Exécution › 2013 › Dépenses complètes | Exécution › 2012 › Dépenses complètes | Variation entre › LFI directe et LFI complète › 2013 | Variation entre › Dépenses directes et complètes 2013 | Écart entre › LFI complète et dépenses complètes 2013 | Variation entre › LFI complète et dépenses complètes 2013 | Variation entre › dépenses complètes › 2012-2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2791,7 +2696,9 @@ La restitution des coûts complets vise à enrichir l’information budgétaire 
 
 L'objectif constitutionnel de transparence et de qualité des comptes publics a abouti en 2012 au basculement de la comptabilité générale dans CHORUS. Cette trajectoire de progrès se poursuit au RAP 2013 par le déploiement de la CAC dans CHORUS. À titre d’information, la démarche s’accompagne d’un dispositif progressif d’homogénéisation des pratiques et de renforcement des critères de sélection automatique des données à intégrer dans le périmètre des coûts directs. Dans ce contexte de transition, la comparaison entre les coûts complets des exercices 2012 et 2013 peut faire apparaître des écarts de résultats liés au passage d’une production manuelle bureautique à une production industrialisée et traçable dans CHORUS.
 
-<!-- tableau id=p083-t257 pages=83 unite="(en milliers d’euros)" -->
+<!-- tableau id=p083-t257 pages=83 -->
+- **Unité** : (en milliers d’euros)
+
 | Intitulé de l’action | Coûts directs › 2013 | Ventilation des indirects* › au sein du programme | Ventilation des indirects* › entre programmes | Coûts complets › 2013 | Variation entre (a) et (b) | Coûts complets › 2012 | Écart entre n et n-1 coûts complets › [(c) et (b)] | Variation entre n et n-1 coûts complets › [(c) et (b)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (a) |  |  | (b) |  | (c) |  |  |
@@ -2804,7 +2711,9 @@ L'objectif constitutionnel de transparence et de qualité des comptes publics a 
 | Total | 9 465 538 | 0 | \+224 879 | 9 690 417 | \+2,4 % | 9 553 751 | \+136 666 | \+1,4 % |
 <!-- /tableau -->
 
-<!-- tableau id=p083-t464 pages=83 unite="(en milliers d’euros)" -->
+<!-- tableau id=p083-t464 pages=83 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | *Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) | -224 879 |
@@ -2824,7 +2733,9 @@ Avertissement
 
 Sont présentés ci-après, les éléments du programme qui illustrent la dimension économique et financière, prospective et significative des coûts directs. Il convient de préciser qu'au RAP 2013, la construction automatisée des coûts directs n’intègre pas les reprises sur provisions et dépréciations.
 
-<!-- tableau id=p083-t698 pages=83 unite="(en milliers d’euros)" -->
+<!-- tableau id=p083-t698 pages=83 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation | CAC RAP 2012 (1) | CAC RAP 2013 (2) | Écart entre (1) et (2) | Variation entre (1) et (2) |
 | --- | --- | --- | --- | --- |
 | Dotations aux amortissements | 0 | 114 752 | 114 752 | 0 % |
@@ -2935,7 +2846,7 @@ Le programme gendarmerie nationale a exécuté son titre 2 sans mouvement régle
 ### INDICATEUR 1.1 : Evolution du nombre de crimes et délits en matière d’atteintes aux biens constatés en zone gendarmerie
 
 <!-- tableau id=p089-t271 pages=89 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 | indicateur de la mission | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2973,7 +2884,7 @@ Ces données incluent également les faits enregistrés par la gendarmerie marit
 ### INDICATEUR 1.3 : Evolution du nombre de crimes et délits en matière d’escroqueries et d’infractions économiques et financières constatés en zone gendarmerie
 
 <!-- tableau id=p090-t564 pages=90 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2995,7 +2906,7 @@ Ces données incluent également les faits enregistrés par la gendarmerie marit
 ### INDICATEUR 1.4 : Indice d’évolution de l’efficacité de la surveillance générale sur les atteintes aux biens
 
 <!-- tableau id=p091-t287 pages=91 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3009,7 +2920,7 @@ Cet indicateur met en relation l’évolution de la part de la surveillance gén
 ### INDICATEUR 1.5 : Taux d’engagement des effectifs sur le terrain
 
 <!-- tableau id=p091-t641 pages=91 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3030,7 +2941,7 @@ Les heures d'activité produite par les unités élémentaires de la gendarmerie
 ### INDICATEUR 1.6 : Délai moyen d’intervention de nuit
 
 <!-- tableau id=p092-t247 pages=92 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3082,7 +2993,7 @@ La réactivité des unités est primordiale. Aussi, la rénovation du maillage t
 ### INDICATEUR 2.1 : Indice d’efficacité de l’emploi de la gendarmerie mobile en sécurité générale
 
 <!-- tableau id=p094-t203 pages=94 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3096,7 +3007,7 @@ Cet indicateur mesure l'efficacité de l'action de la gendarmerie mobile en séc
 ### INDICATEUR 2.2 : Taux de capacité opérationnelle des escadrons de gendarmerie mobile (EGM) en ordre public
 
 <!-- tableau id=p094-t525 pages=94 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3151,7 +3062,7 @@ Les données concernent la métropole et les 4 départements d’outre-mer (Guad
 ### INDICATEUR 3.2 : Indice d’efficacité du dépistage d’alcoolémie sur les accidents corporels dus à l’alcool
 
 <!-- tableau id=p096-t235 pages=96 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3165,7 +3076,7 @@ Cet indicateur met en relation l’évolution du nombre d’infractions relevée
 ### INDICATEUR 3.3 : Indice d’efficacité du dépistage des stupéfiants sur les accidents corporels impliquant l’usage de stupéfiants
 
 <!-- tableau id=p096-t601 pages=96 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3184,7 +3095,7 @@ Mode de calcul : Indice = rapport entre le nombre d’infractions de conduite so
 ### INDICATEUR 3.4 : Indice d’efficacité des opérations de contrôle de vitesse dans les zones accidentogènes
 
 <!-- tableau id=p097-t293 pages=97 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3245,7 +3156,7 @@ Cet indicateur mesure les taux d’élucidation des crimes et délits en matièr
 ### INDICATEUR 4.2 : Taux d’identification des traces papillaires exploitables recueillies sur les scènes d’infraction
 
 <!-- tableau id=p099-t528 pages=99 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3262,7 +3173,7 @@ Cet indicateur donne une vision quantitative et qualitative du recours à la cri
 ### INDICATEUR 4.3 : Taux de signalisation au Fichier National d’Analyse des Empreintes Génétiques (FNAEG) des individus mis en cause
 
 <!-- tableau id=p100-t160 pages=100 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3297,7 +3208,7 @@ Le taux de signalisation au fichier national d’analyse des empreintes généti
 ### INDICATEUR 5.1 : Taux de disponibilité des véhicules
 
 <!-- tableau id=p101-t344 pages=101 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3317,7 +3228,7 @@ Source des données : l’information est extraite de la base VULCAIN. Le résul
 ### INDICATEUR 5.2 : Taux de vacance moyen des logements
 
 <!-- tableau id=p101-t601 pages=101 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3338,7 +3249,7 @@ Source des données : l’information est extraite de la base GEAUDE 2G AI (GEst
 ### INDICATEUR 5.3 : Evolution du coût global des loyers hors caserne
 
 <!-- tableau id=p102-t148 pages=102 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3377,7 +3288,7 @@ Le résultat obtenu est meilleur que l’objectif fixé en gestion. Il s’inscr
 ### INDICATEUR 6.1 : Taux d’engagement des unités dans les missions militaires de protection et de contrôle gouvernemental
 
 <!-- tableau id=p103-t325 pages=103 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3410,7 +3321,7 @@ En 2013, le résultat obtenu par cet indicateur progresse très légèrement (+0
 ### INDICATEUR 7.1 : Nombre de jours OPEX
 
 <!-- tableau id=p104-t308 pages=104 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3445,10 +3356,8 @@ De l'étranger, nos militaires participent à la sécurité intérieure de la Fr
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p106-t254 pages=106 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3469,10 +3378,8 @@ De l'étranger, nos militaires participent à la sécurité intérieure de la Fr
 | Total des AE consommées |  |  | 6 825 973 435 | 1 081 481 451 | 73 366 090 | 3 744 357 | 7 984 565 333 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p106-t525 pages=106 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3500,10 +3407,8 @@ Consommations sur le titre 4 : 1 483
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p107-t255 pages=107 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3523,10 +3428,8 @@ Consommations sur le titre 4 : 1 483
 
 Consommations sur le titre 4 : 1 483
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p107-t498 pages=107 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3567,10 +3470,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 109 -->
 <!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 152 Gendarmerie nationale 109 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p109-t236 pages=109 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2012 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Consommées en 2013 (*) | Crédits de paiement › Consommés en 2012 (*) | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Consommés en 2013 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3598,10 +3499,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p109-t687 pages=109 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2012 | Autorisations d’engagement › Prévues en LFI pour 2013 | Crédits de paiement › Ouvertes en 2013 | Crédits de paiement › Ouverts en 2012 | Crédits de paiement › Prévus en LFI pour 2013 | Crédits de paiement › Ouverts en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3615,10 +3514,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p110-t274 pages=110 -->
-DÉCRETS  DE TRANSFERT
+- **Titre** : DÉCRETS  DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3630,30 +3527,24 @@ DÉCRETS  DE TRANSFERT
 | Total | 90 000 | 1 221 106 | 90 000 | 1 221 106 |  |  |  | 770 000 |
 <!-- /tableau -->
 
-### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p110-t439 pages=110 -->
-DÉCRETS  DE VIREMENT
+- **Titre** : DÉCRETS  DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 09/12/2013 |  |  |  |  |  | 1 589 262 |  | 1 589 262 |
 <!-- /tableau -->
 
-### DÉCRETS D’ANNULATION
-
 <!-- tableau id=p110-t547 pages=110 -->
-DÉCRETS D’ANNULATION
+- **Titre** : DÉCRETS D’ANNULATION
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 06/03/2014 |  |  |  |  |  | 160 |  | 160 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p110-t656 pages=110 -->
-ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3663,20 +3554,16 @@ ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
 <!-- p. 111 -->
 <!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 152 Gendarmerie nationale 111 -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p111-t137 pages=111 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/03/2013 |  | 221 295 244 |  | 5 091 719 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p111-t246 pages=111 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3689,10 +3576,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 | Total | 0 | 1 829 385 | 0 | 1 829 385 |  |  |  |  |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE D’ATTRIBUTION DE PRODUITS
-
 <!-- tableau id=p111-t423 pages=111 -->
-OUVERTURES PAR VOIE D’ATTRIBUTION DE PRODUITS
+- **Titre** : OUVERTURES PAR VOIE D’ATTRIBUTION DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3710,10 +3595,8 @@ OUVERTURES PAR VOIE D’ATTRIBUTION DE PRODUITS
 | Total | 65 526 458 | 35 984 962 | 65 526 458 | 35 984 962 |  |  |  |  |
 <!-- /tableau -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p111-t659 pages=111 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3723,10 +3606,8 @@ LOIS DE FINANCES RECTIFICATIVES
 <!-- p. 112 -->
 <!-- entete-page: 112 Gendarmerie nationale Programme n° 152 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p112-t137 pages=112 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3742,10 +3623,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2013 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2013. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2013.
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT (2)
-
-<!-- tableau id=p113-t342 pages=113 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
+<!-- tableau id=p113-t342 pages=113 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -3767,10 +3647,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p114-t221 pages=114 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3849,10 +3727,8 @@ Précisions méthodologiques
 
 La mesure de correction technique (+1 045 ETPT) intègre dans le plafond d’emplois du programme les effectifs mis à la disposition de divers organismes (EDF, Banque de France, SNCF…).
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p116-t692 pages=116 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | Prévision LFI (AE = CP) | Consommation (AE = CP) |
 | --- | --- | --- |
@@ -3866,10 +3742,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 <!-- p. 117 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 117 -->
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p117-t162 pages=117 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p117-t162 pages=117 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre prog. du ministère | Mois moyen des entrées | Schéma d’emplois Réalisation | Schéma d’emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3884,10 +3759,8 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p117-t364 pages=117 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | LFI 2013 › ETPT | Réalisation 2013 › ETPT | ETP au 31/12/2013 |
 | --- | --- | --- | --- |
@@ -3935,10 +3808,8 @@ Les entrées en 2013 ont diminué par rapport aux prévisions indiquées dans le
 
 Les sorties constatées en 2013 ont été inférieures aux prévisions indiquées dans le PAP 2013.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p118-t308 pages=118 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | LFI 2013 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
@@ -3953,10 +3824,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 Cette répartition prend en compte les règles suivantes. Pour les unités dont l'activité est exclusivement dédiée à une action (ex : section de recherche pour l'action 3) l'intégralité des ETPT alimente l'action concernée. Pour unités multiaction (ex : brigades territoriales) une ventilation des ETPT est effectuée selon la même proportion que la répartition horaire de l'activité de ces unités pour les 5 actions.
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p118-t518 pages=118 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
@@ -3998,10 +3867,8 @@ Les coûts moyens de sortie sont les suivants : - pour les officiers, de 68 894 
 
 Les coûts moyens sont les suivants : - pour les officiers, de 63 631 € hors CAS pension, soit 117 262 € CAS Pension compris ; - pour les sous-officiers, de 39 374 € hors CAS pension, soit 75 267 € CAS Pension compris ; - pour les gendarmes adjoints volontaires, de 14 598 € hors CAS pension, soit 26 290 € CAS Pension compris ; - pour les personnels civils « administratifs », de 30 148 € hors CAS, soit 42 945 € CAS Pension compris ; - pour les personnels civils « techniques », de 29 396 € hors CAS, soit 42 585 € CAS Pension compris.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p119-t498 pages=119 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emplois | Coûts d’entrée (*) › Prévision | Coûts d’entrée (*) › Réalisation | Coûts de sortie (*) › Prévision | Coûts de sortie (*) › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -4015,10 +3882,8 @@ COÛTS ENTRÉE-SORTIE
 
 (*) y compris charges sociales hors CAS Pensions.
 
-### PRINCIPALES MESURES CATÉGORIELLES
-
 <!-- tableau id=p119-t677 pages=119 -->
-PRINCIPALES MESURES CATÉGORIELLES
+- **Titre** : PRINCIPALES MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2013 | Coût 2013 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4043,10 +3908,8 @@ L’indemnité dite de garantie du pouvoir d’achat (GIPA), prévue par le déc
 
 -Le GVT positif est déterminé par comparaison de la masse salariale des présents-présents, corrigée des mesures de budgétisation liées à l’évolution de la valeur du point et aux mesures catégorielles. - Le GVT positif est valorisé à +51,8 M€ (le GVT positif indiciaire est de 1,69 %). - Le GVT négatif est valorisé à -49,94 M€, il résulte principalement du remplacement des départs définitifs par des primo-recrutements. - Le GVT solde est valorisé à 1,86 M€.
 
-### CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p120-t523 pages=120 -->
-CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
+- **Titre** : CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
 
 |  | Réalisation 2012 | LFI 2013 | Réalisation 2013 |
 | --- | --- | --- | --- |
@@ -4063,10 +3926,8 @@ La baisse du taux de CAS Pensions des personnels civils employés dans les minis
 <!-- p. 121 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 121 -->
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p121-t150 pages=121 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -4110,7 +3971,9 @@ L’AOT concerne un ensemble immobilier à usage de logements (194 logements et 
 
 Date de signature des documents contractuels : 19 décembre 2007. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 91 M€ courants. Mise à disposition du bien immobilier : 19 janvier 2010.
 
-<!-- tableau id=p122-t293 pages=122 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+<!-- tableau id=p122-t293 pages=122 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Unité** : (en millions d’euros)
+
 |  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation | 2013 | 2013 › Prévision | 2013 › Consommation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | Autorisations d’engagement |  | 36 | 36 |  | 1 | 1 |  | 1 | 1 |
@@ -4127,7 +3990,9 @@ L’AOT concerne le groupement de gendarmerie départementale et ses unités sub
 
 Date de signature des documents contractuels : 18 février 2008. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 64 M€ courants. Mise à disposition du bien immobilier : 12 janvier 2010.
 
-<!-- tableau id=p122-t544 pages=122 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+<!-- tableau id=p122-t544 pages=122 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Unité** : (en millions d’euros)
+
 |  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation | 2013 | 2013 › Prévision | 2013 › Consommation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | Autorisations d’engagement |  | 37 | 37 |  | 0 | 0 |  | 0 | 0 |
@@ -4147,7 +4012,9 @@ Date de signature des documents contractuels : 18 juillet 2008. Durée du contra
 <!-- p. 123 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 123 -->
 
-<!-- tableau id=p123-t120 pages=123 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+<!-- tableau id=p123-t120 pages=123 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Unité** : (en millions d’euros)
+
 |  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation | 2013 | 2013 › Prévision | 2013 › Consommation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | Autorisations d’engagement |  | 68 | 68 |  | 0 | 0 |  | 0 | 0 |
@@ -4164,7 +4031,9 @@ Date de signature des documents contractuels : 18 juillet 2008. Durée du contra
 
 L’AOT concerne un ensemble immobilier au profit du nouveau pôle régional de la gendarmerie sur l’emprise du quartier Maréchal de Castellane à Sathonay-Camp (Rhône). Cet ensemble comprend des zones de bureaux, de locaux techniques (ateliers, magasins de stockage, station de carburants, stand de tir, station de lavage, stationnement, cabine de peinture, soute à munitions, chenil), des logements (422 logements et 102 hébergements pour les gendarmes adjoints volontaires) et des locaux d’environnement (centre médical, gymnase, pôle alimentation, hôtellerie, aires de sports). Date de signature des documents contractuels : 27 mai 2009. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 414,1 M€ courants (actualisation annuelle). Mise à disposition du bien immobilier : 27 juillet 2012.
 
-<!-- tableau id=p123-t438 pages=123 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+<!-- tableau id=p123-t438 pages=123 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Unité** : (en millions d’euros)
+
 |  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation | 2013 | 2013 › Prévision | 2013 › Consommation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | Autorisations d’engagement |  | 185 | 185 |  | 0 | 0 |  | 0 | 8 |
@@ -4184,7 +4053,9 @@ Date de signature des documents contractuels : 24 mars 2010. Durée du contrat :
 <!-- p. 124 -->
 <!-- entete-page: 124 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-<!-- tableau id=p124-t120 pages=124 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+<!-- tableau id=p124-t120 pages=124 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Unité** : (en millions d’euros)
+
 |  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation | 2013 | 2013 › Prévision | 2013 › Consommation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | Autorisations d’engagement |  | 21 | 21 |  | 0 | 0 |  | 0 | 0 |
@@ -4201,7 +4072,9 @@ L’AOT concerne une caserne de la gendarmerie nationale comprenant notamment le
 
 Date de signature des documents contractuels : septembre 2012. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 133 M€ courants. Mise à disposition du bien immobilier : 2015
 
-<!-- tableau id=p124-t406 pages=124 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+<!-- tableau id=p124-t406 pages=124 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Unité** : (en millions d’euros)
+
 |  |  | Années antérieures | Années antérieures › Prévision | Années antérieures › Consommation | 2012 | 2012 › Prévision | 2012 › Consommation | 2013 | 2013 › Prévision | 2013 › Consommation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | Autorisations d’engagement |  | 0 | 0 |  | 48 | 48 |  | 0 | 0 |
@@ -4215,7 +4088,7 @@ Date de signature des documents contractuels : septembre 2012. Durée du contrat
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p124-t580 pages=124 -->
-Génération CPER 2007-2013
+- **Titre** : Génération CPER 2007-2013
 
 | Action | PAP 2013 › Rappel du montant initial | Prévision 2013 › Autorisations d’engagement | Prévision 2013 › Crédits de paiement | Consommation 2013 › Autorisations d’engagement | Consommation 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
@@ -4228,7 +4101,7 @@ Génération CPER 2007-2013
 <!-- /tableau -->
 
 <!-- tableau id=p124-t737 pages=124 -->
-Consommation 2013 (synthèse)
+- **Titre** : Consommation 2013 (synthèse)
 
 | Autorisations d’engagement | Crédits de paiement |  |
 | --- | --- | --- |
@@ -4238,10 +4111,8 @@ Consommation 2013 (synthèse)
 <!-- p. 125 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 125 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p125-t170 pages=125 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -4252,7 +4123,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p125-t409 pages=125 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4285,10 +4156,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Ordre et sécurité publics
-
 <!-- tableau id=p127-t204 pages=127 -->
-ACTION n° 01 : Ordre et sécurité publics
+- **Titre** : ACTION n° 01 : Ordre et sécurité publics
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4296,20 +4165,16 @@ ACTION n° 01 : Ordre et sécurité publics
 | Crédits de paiement | 3 219 547 904 | 0 | 3 219 547 904 | 3 182 161 265 |  | 0 | 3 182 161 265 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p127-t310 pages=127 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Transferts aux autres collectivités | 0 |  | 0 |  |
 <!-- /tableau -->
 
-### ACTION n° 02 : Sécurité routière
-
 <!-- tableau id=p127-t416 pages=127 -->
-ACTION n° 02 : Sécurité routière
+- **Titre** : ACTION n° 02 : Sécurité routière
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4317,10 +4182,8 @@ ACTION n° 02 : Sécurité routière
 | Crédits de paiement | 817 399 809 | 0 | 817 399 809 | 763 230 706 |  | 0 | 763 230 706 |
 <!-- /tableau -->
 
-### ACTION n° 03 : Missions de police judiciaire et concours à la justice
-
 <!-- tableau id=p127-t533 pages=127 -->
-ACTION n° 03 : Missions de police judiciaire et concours à la justice
+- **Titre** : ACTION n° 03 : Missions de police judiciaire et concours à la justice
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4328,10 +4191,8 @@ ACTION n° 03 : Missions de police judiciaire et concours à la justice
 | Crédits de paiement | 1 762 847 355 | 0 | 1 762 847 355 | 1 758 363 502 |  | 0 | 1 758 363 502 |
 <!-- /tableau -->
 
-### ACTION n° 04 : Commandement, ressources humaines et logistique
-
 <!-- tableau id=p127-t650 pages=127 -->
-ACTION n° 04 : Commandement, ressources humaines et logistique
+- **Titre** : ACTION n° 04 : Commandement, ressources humaines et logistique
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4344,10 +4205,8 @@ ACTION n° 04 : Commandement, ressources humaines et logistique
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p128-t193 pages=128 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4427,20 +4286,16 @@ Maintien en condition opérationnelle (MCO) des hélicoptères Le parc d’héli
 <!-- p. 133 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 133 -->
 
-### CHARGES DE LA DETTE DE L’ÉTAT
-
 <!-- tableau id=p133-t150 pages=133 -->
-CHARGES DE LA DETTE DE L’ÉTAT
+- **Titre** : CHARGES DE LA DETTE DE L’ÉTAT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Charges financières diverses |  | 0 |  | 1 483 |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p133-t246 pages=133 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4470,10 +4325,8 @@ Achat de matériel lourds et matériels de police technique et scientifique 1,5 
 
 En 2013, les dépenses de titre 5 consacrées à l’immobilier s'élèvent à 37,3 M€ en AE et 83,1 M€ en CP. Construction sous procédure de financement innovant AOT/LOA 8,5 M€ en AE et 7,5 M€ en CP ont été consommés sur l'investissement des opérations en AOT de la gendarmerie pour une prévision de 1,5 M€ en AE et 8,8 M€ en CP. Les écarts constatés entre la prévision et l'exécution (+7 M€ en AE et -1,3 M€ en CP) tiennent : - à l'engagement en 2013 de 8,3 M€ d’AE affectées mais non engagées à fin 2012. Ces AE devaient initialement faire l'objet d'un engagement pluriannuel jusqu'en 2018 sur le loyer L2 (GER - Maintenance lourde) de l'AOT de Sathonay. Ces AE ont finalement été engagées en une fois afin d'éviter les reports successifs de ces crédits sur 5 ans ; - à une actualisation de l'imputation comptable des dépenses à hauteur de -1,3 M€ en AE et CP qui devaient initialement être consommés sur le périmètre T5 des AOT et qui ont finalement été consommés sur le périmètre T3 HFC. Constructions domaniales Par rapport à une prévision de 0 M€ en AE et 43,2 M€ en CP, 3,2 M€ en AE et 43,7 M€ en CP ont été consacrés au financement d’opérations nouvelles, principalement pour la poursuite des travaux d’installation du pôle judiciaire de la gendarmerie nationale et du groupement de gendarmerie départementale du Val-d’Oise à Pontoise. L'écart entre la prévision et la dépense constatée d'engagement tient compte des AE affectées mais non engagées en 2012 qui ont été reportées en 2013. Maintenance lourde Par rapport à une prévision de 4,6 M€ en AE et 36,7 M€ en CP, 25,6 M€ en AE et 31,9 M€ en CP ont été consacrés à la maintenance lourde immobilière pour la réhabilitation et la restructuration des casernes de gendarmerie. L'écart constaté entre les prévisions d'engagement tient compte des AE affectées mais non engagées en 2012 qui ont été reportées en 2013 et de la consommation d'AE issues des crédits dégelés en fin de gestion 2013 et qui étaient initialement gelés sur d'autres périmètres que l'immobilier. Ces crédits ont été principalement destinés à la réalisation d’opérations de mise aux normes d’emprises domaniales (électricité, amiante, ascenseurs, distributions d’eau potable dans les départements et collectivités d’outre-mer) et à l’amélioration des conditions de travail et de vie des gendarmes (équipements sanitaires, de chauffage et de confort, isolation).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p134-t668 pages=134 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4507,7 +4360,7 @@ L’analyse des coûts (art.27 de la LOLF) présente les dépenses et les coûts
 INTÉRIEUR DÉFENSE
 
 <!-- tableau id=p136-t335 pages=136 -->
-MISSION SÉCURITÉ MISSION DÉFENSE
+- **Titre** : MISSION SÉCURITÉ MISSION DÉFENSE
 
 |  |
 | --- |
@@ -4547,10 +4400,9 @@ Conduite et pilotage des politiques de l’Intérieur
 
 Entretien des bâtiments de l’Etat
 
-### PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
-
-<!-- tableau id=p136-t645 pages=136 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
+<!-- tableau id=p136-t645 pages=136 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -4571,7 +4423,9 @@ Note explicative
 
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
-<!-- tableau id=p137-t239 pages=137 unite="(en milliers d’euros)" -->
+<!-- tableau id=p137-t239 pages=137 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé de l’action | Exécution 2013 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Ordre et sécurité publics | 3 182 161 | \+942 503 | \+119 241 | 4 243 906 | \+33,4 % |
@@ -4582,7 +4436,9 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 | Total | 8 050 025 | 0 | \+157 212 | 8 207 237 | \+2 % |
 <!-- /tableau -->
 
-<!-- tableau id=p137-t398 pages=137 unite="(en milliers d’euros)" -->
+<!-- tableau id=p137-t398 pages=137 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | * Ventilation des dépenses indirectes vers les programmes partenaires bénéficiaires (+) ou en provenance des programmes partenaires contributeurs (−) | -157 212 |
@@ -4595,10 +4451,9 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 | 309 / Entretien des bâtiments de l’État | -6 078 |
 <!-- /tableau -->
 
-### TABLEAU DE SYNTHÈSE DES RÉSULTATS
-
-<!-- tableau id=p137-t602 pages=137 unite="(en milliers d’euros)" -->
-TABLEAU DE SYNTHÈSE DES RÉSULTATS
+<!-- tableau id=p137-t602 pages=137 -->
+- **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’action | LFI 2013 Crédits complets (2) | Exécution 2013 Dépenses complètes (5) | Exécution 2012 Dépenses complètes (7) | Variation entre LFI directe et LFI complète 2013 [(1) et (2)] (3) | Variation entre Dépenses directes et complètes 2013 [(4) et (5)] (6) | Écart entre LFI complète et dépenses complètes 2013 [(2) et (5)] | Variation entre LFI complète et dépenses complètes 2013 [(2) et (5)] | Variation entre dépenses complètes 2012-2013 [(7) et (5)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4633,7 +4488,9 @@ La restitution des coûts complets vise à enrichir l’information budgétaire 
 
 L'objectif constitutionnel de transparence et de qualité des comptes publics a abouti en 2012 au basculement de la comptabilité générale dans CHORUS. Cette trajectoire de progrès se poursuit au RAP 2013 par le déploiement de la CAC dans CHORUS. À titre d’information, la démarche s’accompagne d’un dispositif progressif d’homogénéisation des pratiques et de renforcement des critères de sélection automatique des données à intégrer dans le périmètre des coûts directs. Dans ce contexte de transition, la comparaison entre les coûts complets des exercices 2012 et 2013 peut faire apparaître des écarts de résultats liés au passage d’une production manuelle bureautique à une production industrialisée et traçable dans CHORUS.
 
-<!-- tableau id=p138-t592 pages=138 unite="(en milliers d’euros)" -->
+<!-- tableau id=p138-t592 pages=138 -->
+- **Unité** : (en milliers d’euros)
+
 | Intitulé de l’action | Coûts directs › 2013 | Ventilation des indirects* › au sein du programme | Ventilation des indirects* › entre programmes | Coûts complets › 2013 | Variation entre (a) et (b) | Coûts complets › 2012 | Écart entre n et n-1 coûts complets › [(c) et (b)] | Variation entre n et n-1 coûts complets › [(c) et (b)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (a) |  |  | (b) |  | (c) |  |  |
@@ -4648,7 +4505,9 @@ L'objectif constitutionnel de transparence et de qualité des comptes publics a 
 <!-- p. 139 -->
 <!-- entete-page: PLR 2013 ANALYSE DES COÛTS Programme n° 152 Gendarmerie nationale 139 -->
 
-<!-- tableau id=p139-t123 pages=139 unite="(en milliers d’euros)" -->
+<!-- tableau id=p139-t123 pages=139 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | *Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) | -294 221 |
@@ -4668,7 +4527,9 @@ Avertissement
 
 Sont présentés ci-après, les éléments du programme qui illustrent la dimension économique et financière, prospective et significative des coûts directs. Il convient de préciser qu'au RAP 2013, la construction automatisée des coûts directs n’intègre pas les reprises sur provisions et dépréciations.
 
-<!-- tableau id=p139-t357 pages=139 unite="(en milliers d’euros)" -->
+<!-- tableau id=p139-t357 pages=139 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation | CAC RAP 2012 (1) | CAC RAP 2013 (2) | Écart entre (1) et (2) | Variation entre (1) et (2) |
 | --- | --- | --- | --- | --- |
 | Dotations aux amortissements | 0 | 81 284 | 81 284 | 0 % |
@@ -4751,7 +4612,7 @@ Le bilan provisoire 2013 de l’accidentalité routière fait état de 3 258 per
 ### INDICATEUR 1.1 : Nombre annuel des tués à trente jours (France métropolitaine et départements d’outre-mer)
 
 <!-- tableau id=p144-t280 pages=144 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4771,7 +4632,7 @@ Les données communiquées pour 2013 sont provisoires. Tout accident corporel de
 ### INDICATEUR 1.2 : Caractérisation de la mortalité routière selon des catégories d’usagers de la route
 
 <!-- tableau id=p144-t577 pages=144 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4824,7 +4685,7 @@ Les estimations provisoires de la mortalité routière pour l'année 2013 font �
 ### INDICATEUR 2.1 : Délai d’attente moyen annuel pour un candidat entre sa première et sa deuxième présentation à l’examen pratique du permis de conduire B
 
 <!-- tableau id=p146-t338 pages=146 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4844,7 +4705,7 @@ A la date d’élaboration du présent document, les informations des mois de no
 ### INDICATEUR 2.2 : Coût unitaire d’obtention du permis de conduire pour l’administration relevant du ministère chargé de la sécurité routière
 
 <!-- tableau id=p146-t576 pages=146 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4867,7 +4728,7 @@ Le dénominateur (nombre de permis) correspond au nombre de permis de conduire d
 <!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 207 Sécurité et éducation routières 147 -->
 
 <!-- tableau id=p147-t135 pages=147 -->
-Le tableau ci-dessous présente les valeurs ayant permis le calcul de l’indicateur 2.2 « Hors postes vacants ».
+- **Titre** : Le tableau ci-dessous présente les valeurs ayant permis le calcul de l’indicateur 2.2 « Hors postes vacants ».
 
 |  | Intitulé | 2012 Réalisation | 2013 Prévision | 2013 Prévision actualisée | 2013 Réalisation |
 | --- | --- | --- | --- | --- | --- |
@@ -4886,7 +4747,7 @@ Pour ces mêmes raisons, les données communiquées comme étant la réalisation
 ### INDICATEUR 2.3 : Taux de conducteurs novices impliqués dans un accident corporel
 
 <!-- tableau id=p147-t389 pages=147 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 | 2013 Réalisation | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4929,10 +4790,8 @@ Avertissements Les données définitives de la base de données de l’accidenta
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p149-t254 pages=149 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4950,10 +4809,8 @@ Avertissements Les données définitives de la base de données de l’accidenta
 | Total des AE consommées |  |  | 79 476 406 | 30 424 729 | 3 490 847 | 8 741 611 | 122 133 593 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p149-t484 pages=149 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4976,10 +4833,8 @@ Avertissements Les données définitives de la base de données de l’accidenta
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p150-t255 pages=150 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4994,10 +4849,8 @@ Avertissements Les données définitives de la base de données de l’accidenta
 | Total des AE consommées |  |  | 36 664 290 | 2 464 169 | 10 848 514 |  | 49 976 973 |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p150-t447 pages=150 lignes="Prévision LFI 2012|Consommation 2012" -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5033,10 +4886,8 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- p. 152 -->
 <!-- entete-page: 152 Sécurité et éducation routières Programme n° 207 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p152-t236 pages=152 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2012 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2013 | Autorisations d’engagement › Consommées en 2013 (*) | Crédits de paiement › Consommés en 2012 (*) | Crédits de paiement › Ouverts en LFI pour 2013 | Crédits de paiement › Consommés en 2013 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5063,10 +4914,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p152-t672 pages=152 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2012 | Autorisations d’engagement › Prévues en LFI pour 2013 | Crédits de paiement › Ouvertes en 2013 | Crédits de paiement › Ouverts en 2012 | Crédits de paiement › Prévus en LFI pour 2013 | Crédits de paiement › Ouverts en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5080,10 +4929,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p153-t274 pages=153 -->
-DÉCRETS  DE TRANSFERT
+- **Titre** : DÉCRETS  DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5092,40 +4939,32 @@ DÉCRETS  DE TRANSFERT
 | Total |  | 1 068 |  | 1 068 | 187 191 | 787 866 | 187 191 | 787 866 |
 <!-- /tableau -->
 
-### DÉCRETS D’AVANCE
-
 <!-- tableau id=p153-t403 pages=153 -->
-DÉCRETS D’AVANCE
+- **Titre** : DÉCRETS D’AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 28/11/2013 | 2 998 896 |  | 2 998 896 |  |  |  |  |  |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p153-t511 pages=153 -->
-ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 28/03/2013 |  | 16 361 |  | 16 361 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p153-t620 pages=153 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/03/2013 |  | 1 021 622 |  | 722 474 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p153-t728 pages=153-154 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5145,20 +4984,16 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 <!-- p. 154 -->
 <!-- entete-page: 154 Sécurité et éducation routières Programme n° 207 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p154-t326 pages=154 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/12/2013 |  |  |  |  |  | 8 369 634 |  | 8 369 634 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p154-t435 pages=154 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5170,10 +5005,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p155-t221 pages=155 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5269,10 +5102,8 @@ Par ailleurs, le programme 207 n’étant doté de dépenses de personnels et de
 <!-- p. 158 -->
 <!-- entete-page: 158 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p158-t137 pages=158 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | Prévision LFI (AE = CP) | Consommation (AE = CP) |
 | --- | --- | --- |
@@ -5282,10 +5113,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 | Prestations sociales et allocations diverses | 96 728 | 99 633 |
 <!-- /tableau -->
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p158-t277 pages=158 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p158-t277 pages=158 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre prog. du ministère | Mois moyen des entrées | Schéma d’emplois Réalisation | Schéma d’emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5299,10 +5129,8 @@ Le schéma d’emplois du programme 207, initialement fixé à –36 ETP, a ét�
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p158-t489 pages=158 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | LFI 2013 › ETPT | Réalisation 2013 › ETPT | ETP au 31/12/2013 |
 | --- | --- | --- | --- |
@@ -5322,10 +5150,8 @@ Les personnels œuvrant à la politique de sécurité et d’éducation routièr
 
 Par ailleurs, 731 ETPT demeurent budgétés sur le programme 217 « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer » (action-miroir n° 9 du programme) et travaillent également dans les services précités, au titre des autres missions du programme « Sécurité et éducation routières », ainsi que dans les services du réseau scientifique et technique [centre d’études sur les réseaux, les transports, l’urbanisme et les constructions publiques (CERTU) et le service d’études sur les transports, les routes et leurs aménagements (SETRA)] ; 217 ETPT (budgétés sur l’action-miroir n° 14 du programme 217) œuvrent également dans les centres d’études techniques de l’équipement (CETE) pour réaliser les missions du programme 207.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p159-t234 pages=159 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | LFI 2013 ETPT | Réalisation ETPT |
 | --- | --- | --- | --- |
@@ -5336,10 +5162,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 Les personnels affectés sur le programme 207 « Sécurité et éducation routières » (à hauteur de 1 445 ETPT) ainsi que ceux budgétés sur les actions miroirs n° 9 et 14 du programme 217 « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer » (à hauteur de 948 ETPT) contribuent à la réalisation des actions du programme « Sécurité et éducation routières » qui recouvrent : - les observations, la prospective et la réglementation (collecte, exploitation et diffusion des données de sécurité routière – observatoires départementaux et régionaux de sécurité routière, connaissance de l’accidentologie) à hauteur de 718 ETPT ; - les démarches interministérielles et la communication (participation à la politique locale de sécurité routière ; participation et suivi des plans départementaux d’actions de sécurité routière (PDASR) ; préparation et suivi du Comité interministériel de sécurité routière (CISR) et élaboration des campagnes de communication nationales) à hauteur de 196 ETPT ; - l’éducation routière (examens du permis de conduire, développement de l’éducation routière, actions de formation et d’information) à hauteur de 1 479 ETPT.
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p159-t504 pages=159 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
@@ -5369,10 +5193,8 @@ La ligne « Rebasage de dépenses au profil atypique – hors GIPA » comprend l
 <!-- p. 160 -->
 <!-- entete-page: 160 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p160-t135 pages=160 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emplois | Coûts moyens PAP 2013 (*) › Prévision | Coûts d’entrée (*) › Réalisation | Coûts de sortie (*) › Réalisation |
 | --- | --- | --- | --- |
@@ -5387,10 +5209,8 @@ COÛTS ENTRÉE-SORTIE
 
 L’indemnité dite « garantie individuelle du pouvoir d’achat » (GIPA), prévue par le décret n° 2008-539 du 6 juin 2008, s’est élevée à 0,13 M€ en 2013.
 
-### PRINCIPALES MESURES CATÉGORIELLES
-
 <!-- tableau id=p160-t368 pages=160 -->
-PRINCIPALES MESURES CATÉGORIELLES
+- **Titre** : PRINCIPALES MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2013 | Coût 2013 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5413,10 +5233,8 @@ Le programme 207 est doté de crédits de titre 2 à compter de l’exercice 201
 <!-- p. 161 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 207 Sécurité et éducation routières 161 -->
 
-### CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p161-t137 pages=161 -->
-CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
+- **Titre** : CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
 
 |  | Réalisation 2012 | LFI 2013 | Réalisation 2013 |
 | --- | --- | --- | --- |
@@ -5430,10 +5248,8 @@ CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
 
 Les effectifs imputés sur le programme 207 ne concernent que des personnels civils. Cependant, le recrutement d’emplois réservés dans le corps des inspecteurs du permis de conduire et de la sécurité routière explique le montant de 92 362 € au titre du CAS Pensions des militaires. En revanche, il n’y a aucune cotisation employeur au fonds spécial des pensions des ouvriers des établissements industriels de l’État. La baisse du taux de CAS Pensions des personnels civils au titre du mois de décembre 2013 (passage de 74,28 % à 44,28 %) a entraîné une moindre dépense de l’ordre de 0,9 M€ sur ces crédits.
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p161-t379 pages=161 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -5448,10 +5264,8 @@ PRESTATIONS SOCIALES
 
 Dans la mesure où les crédits de titre 2 ont été transférés du programme 217 « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer » vers le programme 207 « Sécurité et éducation routières », il n’avait pas été possible de réaliser une prévision du nombre de bénéficiaires et des montants à répartir. Il s’avère que l’exécution 2013 démontre que la dépense la plus importante en matière de prestations sociales concerne le remboursement domicile/travail qui constitue les deux-tiers des crédits consommés. Les dépenses « autres » comprennent le versement d’allocations familiales et d’autres charges de personnel.
 
-### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p161-t638 pages=161 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Réalisation Titre 3 | Réalisation Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -5485,7 +5299,7 @@ Les personnels affectés sur le programme 207 « Sécurité et éducation routi�
 ### Répartition par action des 2 393 ETPT travaillant à la mise en œuvre du programme 207 en 2013 :
 
 <!-- tableau id=p163-t307 pages=163 -->
-Au total, les 2 393 ETPT œuvrant à la politique de sécurité et d’éducation routières se répartissent entre le programme 207 et le programme 217 comme suit :
+- **Titre** : Au total, les 2 393 ETPT œuvrant à la politique de sécurité et d’éducation routières se répartissent entre le programme 207 et le programme 217 comme suit :
 
 |  | Action 1 | Action 2 | Action 3 | Total |
 | --- | --- | --- | --- | --- |
@@ -5644,10 +5458,8 @@ Ils seront réglés en 2014.
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Observation, prospective, réglementation et soutien au programme
-
 <!-- tableau id=p166-t204 pages=166 -->
-ACTION n° 01 : Observation, prospective, réglementation et soutien au programme
+- **Titre** : ACTION n° 01 : Observation, prospective, réglementation et soutien au programme
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5660,7 +5472,7 @@ Les données ci-dessus ne tiennent pas compte, hors titre 2, des erreurs d’imp
 En 2013, 2 393 ETPT ont œuvré à la mise en œuvre du programme « Sécurité et éducation routières », qu’ils soient rattachés budgétairement au programme 207 ou au programme support du MEDDE (programme 217).
 
 <!-- tableau id=p166-t487 pages=166 -->
-30 % de ces effectifs étaient rattachés à l’action 1 dans le cadre de leurs activités, soit 718 ETPT, et se répartissent ainsi au sein des services :
+- **Titre** : 30 % de ces effectifs étaient rattachés à l’action 1 dans le cadre de leurs activités, soit 718 ETPT, et se répartissent ainsi au sein des services :
 
 |  |  |
 | --- | --- |
@@ -5668,7 +5480,7 @@ En 2013, 2 393 ETPT ont œuvré à la mise en œuvre du programme « Sécurité 
 | Effectifs imputés sur le programme 217 « CPPEEDM » (actions miroirs 9 et 14 : services déconcentrés et RST*) | 675 |
 | Total | 718 |
 
-* Réseau scientifique et technique Le personnel rattaché aux services déconcentrés travaille dans les domaines suivants : - encadrement des cellules sécurité routière ; - observatoires départementaux et régionaux (portail accident) ; - gestion de la police de la circulation et des transports exceptionnels ; - signalisation et sécurité des infrastructures routières. Concernant le réseau scientifique et technique, sont comptabilisés les agents du centre d'études sur les réseaux, les transports, l'urbanisme et les constructions (CERTU) et du service d’études sur les transports, les routes et leurs aménagements (SETRA) et des centres d’études techniques de l’équipement (CETE) travaillant sur des domaines rattachés à l’action 1 du programme 207.
+- **Note** : * Réseau scientifique et technique Le personnel rattaché aux services déconcentrés travaille dans les domaines suivants : - encadrement des cellules sécurité routière ; - observatoires départementaux et régionaux (portail accident) ; - gestion de la police de la circulation et des transports exceptionnels ; - signalisation et sécurité des infrastructures routières. Concernant le réseau scientifique et technique, sont comptabilisés les agents du centre d'études sur les réseaux, les transports, l'urbanisme et les constructions (CERTU) et du service d’études sur les transports, les routes et leurs aménagements (SETRA) et des centres d’études techniques de l’équipement (CETE) travaillant sur des domaines rattachés à l’action 1 du programme 207.
 <!-- /tableau -->
 
 <!-- p. 167 -->
@@ -5676,10 +5488,8 @@ En 2013, 2 393 ETPT ont œuvré à la mise en œuvre du programme « Sécurité 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p167-t193 pages=167 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5701,10 +5511,8 @@ Fonctionnement courant du programme : 235 822 € en AE et 251 273 € en CP Apr
 
 Dépenses de fonctionnement liées à la politique publique du programme : 259 994 € en AE et 240 703 € en CP Ont été financés : - l’impression, le stockage et le routage de la documentation institutionnelle de la DSCR destinée aux acteurs locaux de la sécurité routière, tant publics qu’associatifs, à hauteur de 137 994 € en AE et 118 703 € en CP ; - le versement d’une participation auprès de l’organisme chargé des œuvres sociales des personnels spécifiques à la sécurité routière (CAES) pour 122 000 € en AE et en CP.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p168-t239 pages=168 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5713,10 +5521,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Après correction, le montant des dépenses d’investissement considérées comme relevant, en 2013, de l’action 01 a été estimé à 53 824 € en AE et à 39 766 € en CP. Dans le cadre des études confiées au service d’études sur les transports, les routes et leurs aménagements (SETRA) et au centre d’études sur les réseaux, les transports, l’urbanisme et les constructions publiques (CERTU), des dépenses d’investissement ont été imputées sur le poste « études » au titre de l’acquisition de logiciels informatiques.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p168-t424 pages=168 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5730,10 +5536,8 @@ Après correction, le montant des dépenses d’intervention considérées comme
 <!-- p. 169 -->
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 207 Sécurité et éducation routières 169 -->
 
-### ACTION n° 02 : Démarches interministérielles et communication
-
 <!-- tableau id=p169-t147 pages=169 -->
-ACTION n° 02 : Démarches interministérielles et communication
+- **Titre** : ACTION n° 02 : Démarches interministérielles et communication
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5752,15 +5556,13 @@ En 2013, 2 393 ETPT ont œuvré à la mise en œuvre du programme « Sécurité 
 | Effectifs imputés sur le programme 217 « CPPEEDM » (actions miroirs 9 et 14 : services déconcentrés et RST*) | 162 |
 | Total | 196 |
 
-* Réseau scientifique et technique Le personnel rattaché aux services déconcentrés travaille à la mise en œuvre de la politique interministérielle de sécurité routière localement. Il contribue à la mise en place des Plans départementaux d’actions de sécurité routière (PDASR) et participe à la mise en œuvre de ses actions.
+- **Note** : * Réseau scientifique et technique Le personnel rattaché aux services déconcentrés travaille à la mise en œuvre de la politique interministérielle de sécurité routière localement. Il contribue à la mise en place des Plans départementaux d’actions de sécurité routière (PDASR) et participe à la mise en œuvre de ses actions.
 <!-- /tableau -->
 
 Concernant le RST, sont comptabilisés les agents du CERTU, du SETRA et des CETE travaillant sur des domaines rattachés à l’action 2 du programme 207. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p169-t599 pages=169 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5796,10 +5598,8 @@ L’écart à la prévision (6,63 M€ en AE et en CP) est de - 1,28 M€ en AE 
 
 Financement d’actions de sécurité routière dans les collectivités d’outre-mer : 46 000 € en AE et en CP La totalité des crédits délégués au Haut-commissaire de la République en Polynésie Française pour mener à bien des actions de sécurité routière a été consommée. Politique locale sous maîtrise d’ouvrage centrale : 86 054 € en AE et en CP Ce poste a permis la prise en charge par les centres d’études techniques de l’équipement de la gestion du point d’appui national des outils de formation pour les acteurs locaux de la sécurité routière (PANGOF). Ce point d’appui vise à planifier les sessions de formation au niveau national dans le domaine de la sécurité routière, à améliorer le travail des acteurs de la sécurité routière et la diffusion des savoir-faire en la matière.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p171-t276 pages=171 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5808,10 +5608,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Après correction, le montant des dépenses d’investissement considérées comme relevant, en 2013, de l’action 02 a été estimé à 53 584 euros en AE et en CP. Ces dépenses s’inscrivent dans le cadre de la mise en œuvre des Plans départementaux d’actions de sécurité routière.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p171-t422 pages=171 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5848,7 +5646,7 @@ Les données ci-dessus ne tiennent pas compte, hors titre 2, des erreurs d’imp
 En 2013, 2 393 ETPT ont œuvré à la mise en œuvre du programme « Sécurité et éducation routières », qu’ils soient rattachés budgétairement au programme 207 ou au programme support du MEDDE (programme 217).
 
 <!-- tableau id=p172-t530 pages=172 -->
-62 % de ces effectifs étaient rattachés à l’action 3 dans le cadre de leurs activités, soit 1 479 ETPT, et se répartissaient ainsi au sein des services :
+- **Titre** : 62 % de ces effectifs étaient rattachés à l’action 3 dans le cadre de leurs activités, soit 1 479 ETPT, et se répartissaient ainsi au sein des services :
 
 |  |  |
 | --- | --- |
@@ -5856,7 +5654,7 @@ En 2013, 2 393 ETPT ont œuvré à la mise en œuvre du programme « Sécurité 
 | Effectifs imputés sur le programme 217 « CPPEEDM » (actions miroirs 9 et 14 : services déconcentrés et RST*) | 0 |
 | Total | 1 479 |
 
-* Réseau scientifique et technique Dans les services déconcentrés, le personnel œuvrant à l’action 3 travaille au sein des cellules d’éducation routière. Il est chargé, essentiellement, d’assurer le passage des examens théoriques et pratiques du permis de conduire. Il s’agit des inspecteurs et délégués du permis de conduire et de la sécurité routière.
+- **Note** : * Réseau scientifique et technique Dans les services déconcentrés, le personnel œuvrant à l’action 3 travaille au sein des cellules d’éducation routière. Il est chargé, essentiellement, d’assurer le passage des examens théoriques et pratiques du permis de conduire. Il s’agit des inspecteurs et délégués du permis de conduire et de la sécurité routière.
 <!-- /tableau -->
 
 Les agents du RST qui travaillent sur le domaine de l'éducation routière sont imputés sur l'action 1 au titre des études et recherches.
@@ -5866,10 +5664,8 @@ Les agents du RST qui travaillent sur le domaine de l'éducation routière sont 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p173-t193 pages=173 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5889,10 +5685,8 @@ L’écart à la prévision (9,14 M€ en AE et en CP) est de - 0,39 M€ en AE 
 
 Formation initiale des DPCSR et IPCSR : 1 572 918 € en AE et 1 944 168 € en CP Il s'agit des dépenses relatives à la formation initiale post-concours des délégués au permis de conduire et à la sécurité routière (DPCSR) et des inspecteurs du permis de conduire et de la sécurité routière (IPCSR) assurée dans le cadre de deux conventions signées avec l'institut national de sécurité routière et de recherches (INSERR). En 2013, 10 DPCSR et 49 IPCSR ont suivi cette formation initiale. Le coût moyen de la formation initiale pour un DPCSR est de 33 549 € et pour un IPCSR de 25 254 €. Ces coûts n'intègrent pas les frais de déplacement des stagiaires qui sont comptabilisés dans les frais de déplacement des cellules éducation routière des services déconcentrés d’affectation. Formation continue des personnels des services déconcentrés : 400 154 € en AE et 416 956 € en CP L'INSERR a assuré, dans le cadre de conventions, des formations destinées aux IPCSR et DPCSR. Les principales formations continues organisées sont celles relatives aux permis poids-lourds, aux qualifications à faire passer les épreuves des permis poids-lourds (C, D et EC) et aux nouvelles technologies de conduite des poids-lourds pour un montant total de 0,39 M€ en AE et 0,3 M€ en CP. Animation et fonctionnement du réseau éducation routière : 1 414 298 € en AE et 1 536 160 € en CP Ce budget, en partie au service de la mise en œuvre de la 3e directive européenne de la dématérialisation du permis de conduire (FAETON) a permis de financer les besoins relatifs à l’activité récurrente des services (ex : application informatique métier), ainsi que la mise en œuvre « matérielle » de la réforme du permis de conduire. Ont été prises en charge : - les dépenses liées à l'acquisition des nouveaux matériels pour le passage des examens du permis de conduire (postes nomades et mallettes de dispositifs de réponse à l'épreuve théorique générale du permis de conduire) pour un total de 0,97 M€ en AE et 1,16 M€ en CP ; - l’acquisition des carnets de certificat d'examen du permis de conduire et les consommables des boîtiers utilisés pour le passage de l'ETG pour un total de 0,15 M€ en AE et 0,09 M€ en CP ; - l'organisation des épreuves d'admission et d'admissibilité du brevet d'aptitude à la formation des moniteurs d'enseignement de la conduite des véhicules terrestres à moteur (BAFM) pour 0,15 M€ en AE et CP ; - les frais de réseau liés aux applications nationales ainsi que l’acquisition de licences pour l’utilisation de logiciels, de matériel informatique et la souscription de contrats de maintenance pour un montant total de 0,09 M€ en AE et CP ; - le suivi des applications informatiques métier (AURIGE-EUCLIDE et RAFAEL) et leur adaptation aux nouvelles épreuves du permis de conduire, assuré par le centre de prestations et d’ingénierie informatiques (CPII), maître d’œuvre de ces applications, pour 0,05 M€ en AE et CP.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p174-t601 pages=174 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5917,10 +5711,8 @@ Les dépenses d'investissements liées aux opérations de rénovation et de cons
 
 Des dépenses d'investissement incorporelles ont été effectuées dans le cadre du suivi des applications informatiques AURIGE-EUCLIDE et RAFAEL assuré par le centre de prestation et d’ingénierie (CPII).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p175-t290 pages=175 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5968,7 +5760,7 @@ Le montant des dépenses destinées à la rénovation et à la construction des 
 <!-- /tableau -->
 
 <!-- tableau id=p176-t636 pages=176 -->
-Les dépenses en titre 5 se répartissent ainsi :
+- **Titre** : Les dépenses en titre 5 se répartissent ainsi :
 
 |  | Crédits de paiement |
 | --- | --- |
@@ -5982,7 +5774,7 @@ Les dépenses en titre 5 se répartissent ainsi :
 <!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 207 Sécurité et éducation routières 177 -->
 
 <!-- tableau id=p177-t135 pages=177 -->
-Les centres concernés par les dépenses présentées ci-dessus figurent dans le tableau ci-dessous :
+- **Titre** : Les centres concernés par les dépenses présentées ci-dessus figurent dans le tableau ci-dessous :
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -6072,10 +5864,9 @@ P217 Conduite et pilotage des politiques De l’écologie, de l’énergie, du d
 
 durable et de la mer
 
-### PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
-
-<!-- tableau id=p178-t583 pages=178 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
+<!-- tableau id=p178-t583 pages=178 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -6094,7 +5885,9 @@ Note explicative
 
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
-<!-- tableau id=p179-t218 pages=179 unite="(en milliers d’euros)" -->
+<!-- tableau id=p179-t218 pages=179 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé de l’action | Exécution 2013 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Observation, prospective, réglementation et soutien au programme | 82 246 | -82 246 | \+69 780 | 69 780 | -15,2 % |
@@ -6103,7 +5896,9 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 | Total | 123 495 | 0 | \+89 990 | 213 485 | \+72,9 % |
 <!-- /tableau -->
 
-<!-- tableau id=p179-t352 pages=179 unite="(en milliers d’euros)" -->
+<!-- tableau id=p179-t352 pages=179 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | * Ventilation des dépenses indirectes vers les programmes partenaires bénéficiaires (+) ou en provenance des programmes partenaires contributeurs (−) | -89 990 |
@@ -6113,10 +5908,9 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 | 217 / Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de la mer | -89 957 |
 <!-- /tableau -->
 
-### TABLEAU DE SYNTHÈSE DES RÉSULTATS
-
-<!-- tableau id=p179-t525 pages=179 unite="(en milliers d’euros)" -->
-TABLEAU DE SYNTHÈSE DES RÉSULTATS
+<!-- tableau id=p179-t525 pages=179 -->
+- **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’action | LFI 2013 Crédits complets (2) | Exécution 2013 Dépenses complètes (5) | Exécution 2012 Dépenses complètes (7) | Variation entre LFI directe et LFI complète 2013 [(1) et (2)] (3) | Variation entre Dépenses directes et complètes 2013 [(4) et (5)] (6) | Écart entre LFI complète et dépenses complètes 2013 [(2) et (5)] | Variation entre LFI complète et dépenses complètes 2013 [(2) et (5)] | Variation entre dépenses complètes 2012-2013 [(7) et (5)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6151,7 +5945,9 @@ La restitution des coûts complets vise à enrichir l’information budgétaire 
 
 L'objectif constitutionnel de transparence et de qualité des comptes publics a abouti en 2012 au basculement de la comptabilité générale dans CHORUS. Cette trajectoire de progrès se poursuit au RAP 2013 par le déploiement de la CAC dans CHORUS. À titre d’information, la démarche s’accompagne d’un dispositif progressif d’homogénéisation des pratiques et de renforcement des critères de sélection automatique des données à intégrer dans le périmètre des coûts directs. Dans ce contexte de transition, la comparaison entre les coûts complets des exercices 2012 et 2013 peut faire apparaître des écarts de résultats liés au passage d’une production manuelle bureautique à une production industrialisée et traçable dans CHORUS.
 
-<!-- tableau id=p180-t647 pages=180 unite="(en milliers d’euros)" -->
+<!-- tableau id=p180-t647 pages=180 -->
+- **Unité** : (en milliers d’euros)
+
 | Intitulé de l’action | Coûts directs › 2013 | Ventilation des indirects* › au sein du programme | Ventilation des indirects* › entre programmes | Coûts complets › 2013 | Variation entre (a) et (b) | Coûts complets › 2012 | Écart entre n et n-1 coûts complets › [(c) et (b)] | Variation entre n et n-1 coûts complets › [(c) et (b)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (a) |  |  | (b) |  | (c) |  |  |
@@ -6164,7 +5960,9 @@ L'objectif constitutionnel de transparence et de qualité des comptes publics a 
 <!-- p. 181 -->
 <!-- entete-page: PLR 2013 ANALYSE DES COÛTS Programme n° 207 Sécurité et éducation routières 181 -->
 
-<!-- tableau id=p181-t123 pages=181 unite="(en milliers d’euros)" -->
+<!-- tableau id=p181-t123 pages=181 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | *Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) | -90 920 |
@@ -6181,7 +5979,9 @@ Avertissement
 
 Sont présentés ci-après, les éléments du programme qui illustrent la dimension économique et financière, prospective et significative des coûts directs. Il convient de préciser qu'au RAP 2013, la construction automatisée des coûts directs n’intègre pas les reprises sur provisions et dépréciations.
 
-<!-- tableau id=p181-t326 pages=181 unite="(en milliers d’euros)" -->
+<!-- tableau id=p181-t326 pages=181 -->
+- **Unité** : (en milliers d’euros)
+
 | Désignation | CAC RAP 2012 (1) | CAC RAP 2013 (2) | Écart entre (1) et (2) | Variation entre (1) et (2) |
 | --- | --- | --- | --- | --- |
 | Dotations aux amortissements | 42 | 85 | 43 | 102,4 % |

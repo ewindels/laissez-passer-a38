@@ -185,10 +185,8 @@ Les six programmes de la mission, dont la maquette est demeurée stable, finance
 
 Le décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique établit la liste des documents de programmation et de suivi budgétaire qui doivent être adressés par les ministères au CBCM. Le calendrier de transmission de ces documents est fixé par l’arrêté du 26 décembre 2013 modifié relatif au cadre de la gestion budgétaire du ministère de l’éducation nationale et du ministère de l’enseignement supérieur, de la recherche et de l’innovation.
 
-###### Tableau n° 2 : transmission des documents de programmation et de suivi au CBCM du ministère de l’éducation nationale
-
 <!-- tableau id=p013-t429 pages=13 -->
-Tableau n° 2 : transmission des documents de programmation et de suivi au CBCM du ministère de l’éducation nationale
+- **Titre** : Tableau n° 2 : transmission des documents de programmation et de suivi au CBCM du ministère de l’éducation nationale
 
 |  | Date limite de transmission au CBCM | Date d'envoi par le ministère |
 | --- | --- | --- |
@@ -197,9 +195,9 @@ Tableau n° 2 : transmission des documents de programmation et de suivi au CBCM 
 | › Document prévisionnel de gestion des emplois et des crédits de personnels (DPGECP) | 15/02/2020 | 03/03/2020 |
 | › Compte rendu de gestion | 15/05/2020 | 25/05/2020 (HT2) 02/06/2020 (T2) |
 | › | 15/09/2020 | 21/09/2020 (HT2) 22/09/2020 (T2) |
-<!-- /tableau -->
 
-Source : documents transmis par le CBCM
+- **Source** : documents transmis par le CBCM
+<!-- /tableau -->
 
 ###### Les programmes relevant du ministère de l’éducation nationale, de la jeunesse et des sports
 
@@ -325,10 +323,8 @@ Le montant total des reports de crédits s’est élevé à 197,72 M€ en AE (d
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-###### Tableau n° 4 : les reports de crédits pour 2020 (en M€)
-
 <!-- tableau id=p022-t231 pages=22 -->
-Tableau n° 4 : les reports de crédits pour 2020 (en M€)
+- **Titre** : Tableau n° 4 : les reports de crédits pour 2020 (en M€)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -337,9 +333,9 @@ Tableau n° 4 : les reports de crédits pour 2020 (en M€)
 | dont T2 | 2,75 | 2,75 |
 | Crédits généraux | 12,85 | 11,36 |
 | Total reports | 197,72 | 80,66 |
-<!-- /tableau -->
 
-Source : MENJS et MAA
+- **Source** : MENJS et MAA
+<!-- /tableau -->
 
 Outre les AENE évoquées plus haut, les reports concernent principalement des crédits de fonds de concours non consommés en 2019, en particuliers ceux relatifs à l’action « Innovation numérique pour l’excellence éducative » du plan d’investissement d’avenir (PIA) des programmes 139, 141 et 214 pour un total de 45,6 M€ en AE et 62 M€ en CP. Les crédits généraux reportés incluent notamment des projets informatiques ou immobiliers du programme 214. Un seul report concerne le titre 2. Il s’agit du fonds de concours de l’expérimentation PROFAN a été alimenté par un report de 2,75 M€ en AE et CP.
 
@@ -521,10 +517,8 @@ Concernant le programme 141, la sur-exécution trouve partiellement sa source da
 
 2019/202032 a également apporté des souplesses aux chefs d’établissement dans le second degré permettant de limiter le recours aux contractuels.
 
-###### Tableau n° 10 : évolution du schéma d’emplois 2017/2020
-
 <!-- tableau id=p034-t231 pages=34 -->
-Tableau n° 10 : évolution du schéma d’emplois 2017/2020
+- **Titre** : Tableau n° 10 : évolution du schéma d’emplois 2017/2020
 
 |  | Exécution 2017 | Exécution 2018 | Exécution 2019 | Exécution 2020 |
 | --- | --- | --- | --- | --- |
@@ -585,10 +579,8 @@ Source : RAP et NEB 2019, réponse des ministères pour 2020
 
 Au sein du MENJS, la masse salariale a continué à croître alors que les emplois consommés diminuaient. Ce différentiel illustre une augmentation du niveau de rémunération de l’emploi moyen.
 
-###### Tableau n° 15 : les différentes composantes de l’évolution de la masse salariale au MENJS (en M€)
-
 <!-- tableau id=p037-t438 pages=37 -->
-Tableau n° 15 : les différentes composantes de l’évolution de la masse salariale au MENJS (en M€)
+- **Titre** : Tableau n° 15 : les différentes composantes de l’évolution de la masse salariale au MENJS (en M€)
 
 |  |  |
 | --- | --- |
@@ -600,9 +592,9 @@ Tableau n° 15 : les différentes composantes de l’évolution de la masse sala
 | GVT positif (mesures individuelles) | 547,22 |
 | Mesures diverses | -122,91 |
 | Exécution 2020 | 47 149,2 |
-<!-- /tableau -->
 
-Source : MENJS
+- **Source** : MENJS
+<!-- /tableau -->
 
 Le glissement vieillesse technicité (GVT) est l’une des composantes essentielles de l’effet valeur qui est observé ci-dessus sur la masse salariale et qui s’ajoute à l’effet volume, résultant de l’évolution du volume d’emplois à rémunérer et des heures supplémentaires. En 2020, le GVT solde est évalué à 324,8 M€, supérieur de 22,4 M€ à la LFI (soit + 30,9 M€ en incluant le paiement de la GIPA non inclus en LFI et la variation de l’IC-CSG entre 2019 et 2020).
 
@@ -632,10 +624,8 @@ Ainsi, depuis 2017 le coût de ce dispositif aura dépassé le milliard d'euros 
 
 Cour, la nécessité de contrepartie peut et doit être mieux prise en compte dans la politique salariale du MENJS. A ce titre, les mesures sur le métier d’enseignant projetées à la suite du Grenelle de l’éducation doivent être une occasion à saisir par le ministère.
 
-###### Tableau n° 16 : part du dispositif PPCR au sein des mesures catégorielles
-
 <!-- tableau id=p039-t267 pages=39 -->
-Tableau n° 16 : part du dispositif PPCR au sein des mesures catégorielles
+- **Titre** : Tableau n° 16 : part du dispositif PPCR au sein des mesures catégorielles
 
 |  | 2017 | 2018 | 2019 | 2020 | Cumul |
 | --- | --- | --- | --- | --- | --- |
@@ -703,19 +693,17 @@ Les crédits de l’action 3 « inclusion scolaire des élèves en situation de 
 
 Pour l’assistance éducative, le MAA emploie 1 248 ETPT d’assistants d’éducation pour un montant exécuté de 34,86 M€ (+ 3,2 % par rapport à 2019). Les crédits dédiés au financement des personnels d’inclusion scolaire sont également en hausse sensible puisqu’ils passent de 11,82 M€ à 15,99 M€. Ils ont quasiment doublé depuis 2018 (+93,6 %) en raison de l'augmentation du nombre de jeunes en situation de handicap dans l'enseignement agricole.
 
-###### Tableau n° 18 : répartition des effectifs et de la masse salariale des assistants d’éducation et des AESH hors T2
-
 <!-- tableau id=p043-t347 pages=43 -->
-Tableau n° 18 : répartition des effectifs et de la masse salariale des assistants d’éducation et des AESH hors T2
+- **Titre** : Tableau n° 18 : répartition des effectifs et de la masse salariale des assistants d’éducation et des AESH hors T2
 
 |  | Exécution 2019 › ETPT | Exécution 2019 › Crédits (en M€) | LFI 2020 › ETPT | LFI 2020 › Crédits (en M€) | Exécution 2020 › ETPT | Exécution 2020 › Crédits (en M€) |
 | --- | --- | --- | --- | --- | --- | --- |
 | AED Action 01 | 49 300 | 1 356,19 | 49 625 | 1 399,6 | 49 004 | 1 398,7 |
 | AESH Action 03 | 15 704 | 403,30 | 31 093 | 807,2 | 32 346 | 863,6 |
 | Total | 65 004 | 1 759,49 | 49 625 | 2 206,8 | 81 350 | 2 262,3 |
-<!-- /tableau -->
 
-Source : réponse du MENJS
+- **Source** : réponse du MENJS
+<!-- /tableau -->
 
 L’exclusion des assistants d’éducation et d’une partie des assistants d’élèves en situation de handicap des plafonds d’emplois contribue à rendre encore plus complexe une maquette budgétaire déjà dense et à masquer l’importance des effectifs réels alloués à la mission alors que plus de 80 000 ETPT relèvent de ces catégories.
 
@@ -753,10 +741,8 @@ Ce sujet est traité dans la partie consacrée aux opérateurs (point 3.2.2.).
 
 Cette année encore, les crédits exécutés de la mission dépassent le plafond fixé par la dernière loi de programmation des finances publiques 2018-2022 dont la portée a été largement limitée par les conséquences de la crise sanitaire. Pour l’exercice 2020, le dépassement est moins élevé que l’année précédente (1,14 Md€) mais son ampleur (0,33 Md€) est plus importante qu’escomptée en LFI.
 
-###### Tableau n° 20 : LPFP et exécution des crédits pour la MIES
-
 <!-- tableau id=p045-t304 pages=45 -->
-Tableau n° 20 : LPFP et exécution des crédits pour la MIES
+- **Titre** : Tableau n° 20 : LPFP et exécution des crédits pour la MIES
 
 | CP hors CAS (en Md€) › LPFP 2014-2019 | CP hors CAS (en Md€) › Plafond LPFP | 2014* › LFI 2014 | 2014* › LFI 2014 (format 2015) | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -878,10 +864,8 @@ En termes de crédits, l’incidence de la crise sanitaire est davantage percept
 <!-- p. 51 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 51 -->
 
-###### Tableau n° 21 : les crédits de formation des personnels enseignants (programmes 139,140 et 141, HT2, en CP, consommés en 2019 et 2020)
-
 <!-- tableau id=p051-t204 pages=51 -->
-Tableau n° 21 : les crédits de formation des personnels enseignants (programmes 139,140 et 141, HT2, en CP, consommés en 2019 et 2020)
+- **Titre** : Tableau n° 21 : les crédits de formation des personnels enseignants (programmes 139,140 et 141, HT2, en CP, consommés en 2019 et 2020)
 
 | Période d’observation | Formation initiale › 2019 | Formation initiale › 2020 | Formation continue › 2019 | Formation continue › 2020 |
 | --- | --- | --- | --- | --- |
@@ -1056,10 +1040,8 @@ Sur une période plus resserrée (2018-2020), la tendance est également à la b
 <!-- p. 59 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 59 -->
 
-###### Tableau n° 23 : dépenses fiscales depuis 2018, en M€
-
 <!-- tableau id=p059-t192 pages=59 -->
-Tableau n° 23 : dépenses fiscales depuis 2018, en M€
+- **Titre** : Tableau n° 23 : dépenses fiscales depuis 2018, en M€
 
 |  | N° dispositif › Programme 141 |  |  | Dépenses fiscales contribuant au programme de manière › principale › 2018 | Dépenses fiscales contribuant au programme de manière › principale | Dépenses fiscales contribuant au programme de manière › principale › 2019 | Dépenses fiscales contribuant au programme de manière › principale | Dépenses fiscales contribuant au programme de manière › principale › 2020 | Dépenses fiscales contribuant au programme de manière | Dépenses fiscales contribuant au programme de manière › subsidiaire › 2018 | Dépenses fiscales contribuant au programme de manière › subsidiaire | Dépenses fiscales contribuant au programme de manière › subsidiaire › 2019 | Dépenses fiscales contribuant au programme de manière › subsidiaire | Dépenses fiscales contribuant au programme de manière › subsidiaire › 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1069,9 +1051,9 @@ Tableau n° 23 : dépenses fiscales depuis 2018, en M€
 | › 110215 |  | Réduction d’impôt pour frais de scolarité dans l’enseignement secondaire * | 173 |  | 170 |  | 205 |  |  |  |  |  |  |  |
 | › 730207 |  | Taux de 10 % pour les recettes provenant de la fourniture des repas par les cantines d'entreprises ou d'administrations, et taux de |  |  |  |  |  |  | 909 |  | 423 |  | 317 |  |
 |  |  | 5,5 % pour la fourniture de repas par des prestataires dans les établissements publics ou privés d'enseignement du 1er et 2nd degré ainsi que pour les repas livrés par des fournisseurs extérieurs aux cantines scolaires et universitaires |  |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : réponses du MENJS. Exécutions 2018, 2019 et prévision 2020 figurant dans le tome 2 de l’annexe « Voies et Moyens » aux PLF 2019 et 2020. Les données d’exécution 2020 ne peuvent être fournies à ce stade.
+- **Source** : réponses du MENJS. Exécutions 2018, 2019 et prévision 2020 figurant dans le tome 2 de l’annexe « Voies et Moyens » aux PLF 2019 et 2020. Les données d’exécution 2020 ne peuvent être fournies à ce stade.
+<!-- /tableau -->
 
 * La réduction d'impôt pour frais de scolarité dans l'enseignement secondaire est également rattachée au programme 143 à titre subsidiaire, Le montant rattaché à chaque programme n'est pas connu.
 
@@ -1109,10 +1091,8 @@ L’exécution des COP fera l’objet d’examens annuels par des comités de tu
 
 Les ressources allouées aux opérateurs atteignent 154,23 M€ en 2020, soit environ 0,2 % des dépenses de la mission. La contribution des opérateurs à la maîtrise des dépenses de l’État s’est traduite par une réduction des subventions pour charges de service public (SCSP) allouées de 11,7 M€ par rapport à 2019.
 
-###### Tableau n° 24 : mission enseignement scolaire - subventions pour charges de service public (SCSP) et dotations en fonds propres
-
 <!-- tableau id=p061-t390 pages=61 -->
-Tableau n° 24 : mission enseignement scolaire - subventions pour charges de service public (SCSP) et dotations en fonds propres
+- **Titre** : Tableau n° 24 : mission enseignement scolaire - subventions pour charges de service public (SCSP) et dotations en fonds propres
 
 | Tous opérateurs de la mission | LFI 2019 | Exéc. 2019 | LFI 2019 format 2020 | Exéc. 2019 format 2020 | LFI 2020 | Exéc. 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1123,9 +1103,9 @@ Tableau n° 24 : mission enseignement scolaire - subventions pour charges de ser
 | CNED - Centre national d'enseignement à distance à distance | 28,57 | 31,56 | 28,57 | 31,56 | 28,57 | 31,64 |
 | ONISEP- Office national d'information sur les enseignements et les professions | 29,58 | 29,53 | 29,58 | 29,53 | 27,55 | 27,61 |
 | Réseau Canopé | 90,21 | 91,85 | 90,21 | 91,85 | 87,08 | 87,84 |
-<!-- /tableau -->
 
-Source : réponses du MENJS
+- **Source** : réponses du MENJS
+<!-- /tableau -->
 
 Cette diminution a été portée pour près de la moitié (5,7 M€) par FEi (en raison de sa situation financière favorable au 31 décembre 2019), pour un tiers (4,0 M€)57 par Réseau Canopé et enfin par l’ONISEP (1,9 M€).
 
@@ -1148,10 +1128,8 @@ Réseau Canopé a bénéficié pour le développement de projets relevant de la 
 
 Le nombre d’emplois sou plafond des opérateurs inscrits au programme 214 atteint 2 888 ETPT en 2020. Son évolution traduit la contribution des opérateurs à la maîtrise des dépenses publiques. Ainsi, les mesures relevant du tendanciel (PPCR, GVT) n’ont pas été financées et la LFI 2020 présentait une diminution de 93 ETPT de ce plafond par rapport à la LFI 2019.
 
-###### Tableau n° 25 : emplois sous plafond législatif, opérateurs de l’enseignement scolaire, en ETPT
-
 <!-- tableau id=p062-t594 pages=62 -->
-Tableau n° 25 : emplois sous plafond législatif, opérateurs de l’enseignement scolaire, en ETPT
+- **Titre** : Tableau n° 25 : emplois sous plafond législatif, opérateurs de l’enseignement scolaire, en ETPT
 
 | Tous opérateurs de la mission | LFI 2019 | Exéc. 2019 | LFI 2019 format 2020 | Exéc. 2019 format 2020 | LFI 2020 | Exéc. 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1300,10 +1278,8 @@ En intégrant les redéploiements de crédits intervenus depuis 2016, l’action
 
 Les chiffres d’exécution 2020 (17,3 M€ en AE et 26 M€ en CP) figurent dans le tableau ci-après.
 
-###### Tableau n° 27 : crédits versés en 2020 au titre des actions INEE, en euros
-
 <!-- tableau id=p070-t456 pages=70 -->
-Tableau n° 27 : crédits versés en 2020 au titre des actions INEE, en euros
+- **Titre** : Tableau n° 27 : crédits versés en 2020 au titre des actions INEE, en euros
 
 | Pro-gramme | Référentiel de programmation | AE | CP |
 | --- | --- | --- | --- |
@@ -1320,9 +1296,9 @@ Tableau n° 27 : crédits versés en 2020 au titre des actions INEE, en euros
 | › | 021404DI0208 INEE – ENIR | 2 443 955 | 6 478 521 |
 | › | 021404DI0209 INEE – BOYD | 370 042 | 299 077 |
 | TOTAL |  | 17 270 469 | 26 022 450 |
-<!-- /tableau -->
 
-Source : MENJS
+- **Source** : MENJS
+<!-- /tableau -->
 
 <!-- p. 71 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 71 -->
@@ -1537,10 +1513,8 @@ Enfin, le chiffrage précis des dépenses du PIA 3, pour l’exercice 2020, au p
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
 
-##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
-
 <!-- tableau id=p084-t245 pages=84 -->
-Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
+- **Titre** : Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
 | Titre de la publication | Date de la publication |
 | --- | --- |
@@ -1561,10 +1535,8 @@ Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien a
 
 MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 85
 
-##### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2019
-
 <!-- tableau id=p085-t201 pages=85 -->
-Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2019
+- **Titre** : Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2019
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2019 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -1575,7 +1547,7 @@ Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution b
 <!-- p. 86 -->
 
 <!-- tableau id=p086-t175 pages=86 -->
-86 COUR DES COMPTES
+- **Titre** : 86 COUR DES COMPTES
 
 |  |  | précise que le recrutement et la rémunération des AED par les EPLE sont justifiés « par la nécessité de recruter et de gérer « au plus près des besoins » ces personnels dédiés à des fonctions d’encadrement et de surveillance des élèves, à l’accompagnement pédagogique et à l’aide de l’utilisation des technologies de l'information et de la communication pour l'enseignement ». Ce dispositif mis en œuvre dans la gestion des AED demeure également appliqué aux AESH recrutés en CDD. Les ministères indiquent que seule la rémunération des AESH en CDI est transférée sur le titre 2. |  |  |
 | --- | --- | --- | --- | --- |
@@ -1586,7 +1558,7 @@ Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution b
 <!-- p. 87 -->
 
 <!-- tableau id=p087-t175 pages=87 -->
-MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 87
+- **Titre** : MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 87
 
 |  |  | un ensemble d’indications, de précautions et d’avertissements qui ne permettrait pas une analyse aisée, ni une comparaison immédiatement accessible ». Le MAA précise que « le programme 143 dispose des informations requises, et peut répondre à la demande. Il est favorable à l'établissement d'une méthodologie commune à l'ensemble de la mission, mais cela impliquera probablement une révision de sa méthodologie actuelle. Il attire toutefois l'attention sur les risques de cette approche par les coûts sans prise en compte du service rendu, conduisant à un pilotage vers le moins disant et non vers le meilleur arbitrage qualité/prix. » |  |  |
 | --- | --- | --- | --- | --- |
@@ -1598,10 +1570,8 @@ MISSION INTERMINISTÉRIELLE ENSEIGNEMENT SCOLAIRE 87
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
 
-##### Annexe n° 3 : les décrets de transfert et de virement
-
 <!-- tableau id=p088-t217 pages=88 -->
-Annexe n° 3 : les décrets de transfert et de virement
+- **Titre** : Annexe n° 3 : les décrets de transfert et de virement
 
 | Référence du décret | Nature | Motif | Programme | T2 | HT2 |
 | --- | --- | --- | --- | --- | --- |
@@ -1702,10 +1672,8 @@ Source : MENJS
 
 ##### Annexe n° 6 : les opérateurs
 
-###### Versements de SCSP à partir des programmes relevant de la MIES
-
 <!-- tableau id=p093-t221 pages=93 -->
-Versements de SCSP à partir des programmes relevant de la MIES
+- **Titre** : Versements de SCSP à partir des programmes relevant de la MIES
 
 | En € | Exécution 2019 | Exécution 2020 | écart € | écart % |
 | --- | --- | --- | --- | --- |
@@ -1715,14 +1683,12 @@ Versements de SCSP à partir des programmes relevant de la MIES
 | ONISEP- Office national d'information sur les enseignements et les professions | 29 527 566 | 27 610 729 | -1 916 837 | -6,5 |
 | Réseau Canopé | 91 846 951 | 87 837 133 | -4 009 818 | -4,4 |
 | TOTAL | 165 968 057 | 154 230 729 | -11 737 328 | -7,1 |
+
+- **Source** : MENJS
 <!-- /tableau -->
 
-Source : MENJS
-
-###### Emplois des opérateurs, en ETPT
-
 <!-- tableau id=p093-t411 pages=93 -->
-Emplois des opérateurs, en ETPT
+- **Titre** : Emplois des opérateurs, en ETPT
 
 | Établissements | Emplois | RAP 2018 | RAP 2019 | 2020 | variation 2020-2018 |
 | --- | --- | --- | --- | --- | --- |

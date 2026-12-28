@@ -208,10 +208,8 @@ La mission Solidarité, insertion et égalité des chances représente 12 371,61
 
 ##### La mission Solidarité, insertion et égalité des chances dans la
 
-##### LFI 2011
-
 <!-- tableau id=p012-t285 pages=12 -->
-LFI 2011
+- **Titre** : LFI 2011
 
 | Programme | AE (en M€) | CP (en M€) | (en %) |
 | --- | --- | --- | --- |
@@ -221,9 +219,9 @@ LFI 2011
 | 137 | 21,16 | 21,16 | 0,2 % |
 | 124 | 1 527,88 | 1 525,04 | 12,3 % |
 | TOTAL | 12 371,61 | 12 365,71 | 100,0 % |
-<!-- /tableau -->
 
-Source: Cour des comptes, d’après la LFI pour 2011
+- **Source** : Cour des comptes, d’après la LFI pour 2011
+<!-- /tableau -->
 
 ### C - Une forte concentration des dotations budgétaires
 
@@ -244,10 +242,8 @@ Ces mécanismes massifs coexistent avec un nombre élevé d’autres dispositifs
 
 #### 1 - Tableaux de synthèse de l’exécution en AE et CP
 
-##### Exécution 2011 et écarts par rapport à la LFI (en M€)
-
 <!-- tableau id=p013-t343 pages=13 -->
-Exécution 2011 et écarts par rapport à la LFI (en M€)
+- **Titre** : Exécution 2011 et écarts par rapport à la LFI (en M€)
 
 | Progr. | Autorisations d’engagement › Crédits LFI Dépenses ouverts | Crédits de paiement › LFI | Crédits de paiement › Crédits ouverts | Crédits de paiement › Dépenses |
 | --- | --- | --- | --- | --- |
@@ -257,9 +253,9 @@ Exécution 2011 et écarts par rapport à la LFI (en M€)
 | ›› 137 | 21,16 20,19 19,89 (-0,98) (-1,27) | 21,16 20,19 19,86 (-0,97) (-1,30) |  |  |
 | ›› 124 | 1 527,88 1 525,27 1 508,77 (-2,61) (-19,11) | 1 525,04 1 522,41 1 504,88 (-2,63) (-20,15) |  |  |
 | Total | 12 371,61 12 389,18 12 341,63 (+17,57) (-29,98) | 12 365,71 12 389,61 12 353,91 (+23,90) (-11,80) |  |  |
-<!-- /tableau -->
 
-Source : INDIA-LOLF
+- **Source** : INDIA-LOLF
+<!-- /tableau -->
 
 #### 2 - Des crédits disponibles légèrement supérieurs globalement à la LFI, résultant d’importants mouvements entre les programmes
 
@@ -461,10 +457,8 @@ La Cour renouvelle sa recommandation de prendre en compte dans la construction d
 
 #### 1 - Analyse du niveau d’exécution des dépenses par programme
 
-##### Exécution 2011 - Autorisations d’engagement en M€
-
 <!-- tableau id=p021-t291 pages=21 -->
-Exécution 2011 - Autorisations d’engagement en M€
+- **Titre** : Exécution 2011 - Autorisations d’engagement en M€
 
 | Programmes | LFI | Crédits ouverts | en % des en % de Dépenses crédits la LFI ouverts |
 | --- | --- | --- | --- |
@@ -474,14 +468,12 @@ Exécution 2011 - Autorisations d’engagement en M€
 | 137 | 21,16 | 20,19 | 19,89 94,0 % 98,5 % |
 | 124 | 1 527,88 | 1 525,27 | 1 508,77 98,7 % 98,9 % |
 | TOTAL | 12 371,61 | 12 389,18 | 12 341,63 99,8 % 99,6 % |
+
+- **Source** : INDIA-LOLF
 <!-- /tableau -->
 
-Source : INDIA-LOLF
-
-##### Exécution 2011 - Crédits de paiement en M€
-
 <!-- tableau id=p021-t461 pages=21 -->
-Exécution 2011 - Crédits de paiement en M€
+- **Titre** : Exécution 2011 - Crédits de paiement en M€
 
 | Programmes | LFI | Crédits ouverts | en % des en % de Dépenses crédits la LFI ouverts |
 | --- | --- | --- | --- |
@@ -491,9 +483,9 @@ Exécution 2011 - Crédits de paiement en M€
 | 137 | 21,16 | 20,19 | 19,86 93,9% 98,4 % |
 | 124 | 1 525,04 | 1 522,41 | 1 504,88 98,7 % 98,8 % |
 | TOTAL | 12 365,71 | 12 389,61 | 12 353,91 99,9 % 99,7 % |
-<!-- /tableau -->
 
-Source : INDIA-LOLF a) Un taux d’exécution élevé, en très légère progression par rapport
+- **Source** : INDIA-LOLF a) Un taux d’exécution élevé, en très légère progression par rapport
+<!-- /tableau -->
 
 à 2010
 
@@ -641,10 +633,8 @@ Sur le programme 157, les cibles 2010 quant aux délais de traitement des dossie
 
 L’exécution sur les trois années de la programmation 2009-2011 s’est traduite par un dépassement de +1,58 Md€ en AE et +1,55 Md€ en CP en cumulé par rapport aux prévisions, comme indiqué dans le tableau suivant :
 
-##### Exécution comparée au budget triennal 2009-2011
-
 <!-- tableau id=p027-t598 pages=27 -->
-Exécution comparée au budget triennal 2009-2011
+- **Titre** : Exécution comparée au budget triennal 2009-2011
 
 | (en Md€) | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- |
@@ -678,10 +668,8 @@ Ce rebasage va dans le sens des recommandations de la Cour tenant à la prise en
 
 L’exécution 2011 au titre de la première année de la programmation 2011-2013 s’est traduite par des dépenses en recul de 0,18 Md€ en AE et 0,17 Md€ en CP par rapport aux prévisions, comme indiqué dans le tableau suivant :
 
-##### Exécution comparée au budget triennal 2011-2013
-
 <!-- tableau id=p028-t518 pages=28 -->
-Exécution comparée au budget triennal 2011-2013
+- **Titre** : Exécution comparée au budget triennal 2011-2013
 
 | (en Md€) | 2011 |
 | --- | --- |
@@ -689,9 +677,9 @@ Exécution comparée au budget triennal 2011-2013
 | › Budget triennal | 12,52 12,52 |
 | ›› Dépenses | 12,34 12,35 |
 | › Ecarts | - 0,18 - 0,17 |
-<!-- /tableau -->
 
-Source : DAFIIS, LPFP, INDIA-LOLF
+- **Source** : DAFIIS, LPFP, INDIA-LOLF
+<!-- /tableau -->
 
 Ces écarts doivent toutefois prendre en considération que, par rapport à la programmation pluriannuelle (12,52 Md€ en AE et en CP), la LFI 2011 s’est établie à 12,37 Md€ en AE et en CP, suite aux changements de périmètre touchant principalement à la suppression de l’API (0,14 Md€ pris en compte dans la programmation pluriannuelle11).
 
@@ -826,10 +814,8 @@ Les dotations inscrites sur le titre 6 (dépenses d’intervention) de la missio
 
 ##### Poids du titre 6 dans les dotations de la LFI 2011 (en AE) et
 
-##### principaux dispositifs
-
 <!-- tableau id=p033-t564 pages=33-34 -->
-principaux dispositifs
+- **Titre** : principaux dispositifs
 
 | Programmes | LFI 2011 dont titre 6 (en M€) | Principaux dispositifs |
 | --- | --- | --- |
@@ -863,10 +849,8 @@ Les dépenses du titre 6 ont globalement progressé de +13,7 % sur la période. 
 
 Le tableau suivant indique l’évolution des principales dépenses d’intervention. Les dispositifs du programme 157 enregistrent des progressions soutenues (+33 % pour l’AAH, +12,7 % pour l’aide au poste et +8,5 % pour la dotation aux ESAT).
 
-##### Evolution des principales dépenses d’intervention
-
 <!-- tableau id=p035-t246 pages=35 -->
-Evolution des principales dépenses d’intervention
+- **Titre** : Evolution des principales dépenses d’intervention
 
 | (en M€) › Subvention au FNSA › « Prime de Noël » RMI, RSA | 2007 2008 2009 2010 2011 › - - 80 1.089 475 › 280 379 340 377 - |
 | --- | --- |
@@ -875,9 +859,9 @@ Evolution des principales dépenses d’intervention
 | Dotation aux ESAT | 1 289 1 325 1 360 1 383 1 399 |
 | Aide au poste | 1 006 1 071 1 145 1 150 1 134 |
 | ASI | 300 295 275 243 257 |
-<!-- /tableau -->
 
-Source: DGCS, RAP
+- **Source** : DGCS, RAP
+<!-- /tableau -->
 
 Compte tenu d’une dépense moins élevée que prévu du RSA « activité » financé par le FNSA et du changement des modalités de versement de la « prime de Noël », le rythme de la dépense sur le programme 304 est irrégulier.
 
@@ -947,10 +931,8 @@ En LFI 2011, les subventions destinées aux opérateurs rattachés à la mission
 
 En LFI 2011, les opérateurs de la mission comptent un total de 9 739 ETP. Le poids des emplois des opérateurs représente ainsi 44 % du total des ETP financés par la mission.
 
-##### Poids des opérateurs en emplois et en crédits
-
 <!-- tableau id=p037-t564 pages=37 -->
-Poids des opérateurs en emplois et en crédits
+- **Titre** : Poids des opérateurs en emplois et en crédits
 
 |  | Emplois Gestion LFI 2011 2011 | LFI 2011 Gestion (en M€) 2011 |
 | --- | --- | --- |
@@ -965,9 +947,9 @@ Poids des opérateurs en emplois et en crédits
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | en % des dotations de la mission | 44,1 % | 43,6 % | 4,6 % | 4,8 % |
-<!-- /tableau -->
 
-Source : PLF, DAFIIS
+- **Source** : PLF, DAFIIS
+<!-- /tableau -->
 
 c) Un champ dépassant celui de la mission pour les ARS
 
@@ -993,10 +975,8 @@ e) L’évolution des subventions versées aux opérateurs
 
 La mise en place des ARS à partir de 2010 marque une rupture dans le rythme globalement décroissant des subventions versées aux opérateurs, comme le montre le tableau suivant :
 
-##### Evolution des subventions versées aux opérateurs
-
 <!-- tableau id=p038-t653 pages=38-39 -->
-Evolution des subventions versées aux opérateurs
+- **Titre** : Evolution des subventions versées aux opérateurs
 
 | (en M€) | 2007 2008 2009 2010 2011 |
 | --- | --- |

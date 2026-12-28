@@ -358,7 +358,7 @@ France Télévisions ayant rempli l'objectif d'adaptation de l'ensemble de ses p
 ### INDICATEUR 1.1 : Progression des investissements dans la création rapportée à la progression des recettes nettes disponibles
 
 <!-- tableau id=p017-t619 pages=17 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -379,7 +379,7 @@ Sources des données : France Télévisions et COM 2011-2015.
 <!-- entete-page: 18 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 <!-- tableau id=p018-t130 pages=18 -->
-Indicateur de suivi 1-1-1 : Part des investissements dans la création consacrés à l’écriture et au développement
+- **Titre** : Indicateur de suivi 1-1-1 : Part des investissements dans la création consacrés à l’écriture et au développement
 
 |  | Unité | Réalisation 2008 | Réalisation 2009 | Réalisation 2010 | Réalisation 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -395,7 +395,7 @@ Source des données : France Télévisions.
 ### INDICATEUR 1.2 : Part des dépenses de programmes dans les dépenses totales
 
 <!-- tableau id=p018-t248 pages=18 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -413,7 +413,7 @@ Sources des données : France Télévisions et COM 2011-2015.
 ### INDICATEUR 1.3 : Part de l’offre proposée en délinéarisé
 
 <!-- tableau id=p018-t423 pages=18 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -431,7 +431,7 @@ Sources des données : France Télévisions.
 ### INDICATEUR 1.4 : Nombre de programmes audiodécrits diffusés
 
 <!-- tableau id=p018-t654 pages=18 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -505,7 +505,7 @@ Pourcentage des téléspectateurs ayant regardé les chaînes du groupe France T
 Sources des données : Médiamétrie, France Télévisions et COM 2011-2015.
 
 <!-- tableau id=p020-t402 pages=20 -->
-Indicateur de suivi 2-1-1 : Part de l’audience des chaînes de France Télévisions dans celle des chaînes du même univers
+- **Titre** : Indicateur de suivi 2-1-1 : Part de l’audience des chaînes de France Télévisions dans celle des chaînes du même univers
 
 |  | Unité | Réalisation 2008 | Réalisation 2009 | Réalisation 2010 | Réalisation 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -532,7 +532,7 @@ Pour France 4 et France 5 :
 Sources des données : Médiamétrie et France Télévisions.
 
 <!-- tableau id=p020-t645 pages=20 -->
-Indicateur de suivi 2-1-2 : Structure de l’audience du groupe France Télévisions
+- **Titre** : Indicateur de suivi 2-1-2 : Structure de l’audience du groupe France Télévisions
 
 |  | Unité | Réalisation 2008 | Réalisation 2009 | Réalisation 2010 | Réalisation 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -548,7 +548,7 @@ Sources des données : Médiamétrie et France Télévisions.
 ### INDICATEUR 2.2 : Nombre de visites des sites Internet
 
 <!-- tableau id=p020-t756 pages=20 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -600,7 +600,7 @@ Dans le cadre de la suppression partielle de la publicité sur France Télévisi
 ### INDICATEUR 3.1 : Part des charges de personnel dans les charges d’exploitation
 
 <!-- tableau id=p022-t227 pages=22 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -616,7 +616,7 @@ A compter de 2009, le périmètre retenu est uniquement celui de l’entreprise 
 Sources des données : France Télévisions et COM 2011-2015.
 
 <!-- tableau id=p022-t405 pages=22 -->
-Indicateur de suivi 3-1-1 : Part de l’emploi non permanent dans l’emploi total pour France Télévisions
+- **Titre** : Indicateur de suivi 3-1-1 : Part de l’emploi non permanent dans l’emploi total pour France Télévisions
 
 |  | Unité | Réalisation 2008 | Réalisation 2009 | Réalisation 2010 | Réalisation 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -632,7 +632,7 @@ Sources des données : France Télévisions.
 ### INDICATEUR 3.2 : Part des charges de fonctionnement hors programmes et hors personnels rapportée aux charges opérationnelles hors coût de diffusion
 
 <!-- tableau id=p022-t528 pages=22 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -650,7 +650,7 @@ Source des données : France Télévisions et COM 2011-2015.
 ### INDICATEUR 3.3 : Part des ressources propres rapportées aux ressources totales
 
 <!-- tableau id=p022-t728 pages=22 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -669,7 +669,7 @@ Ressources propres (publicité, parrainage, recettes diverses des diffuseurs et 
 Source des données : France Télévisions et COM 2011-2015.
 
 <!-- tableau id=p023-t208 pages=23 -->
-Indicateur de suivi 3-2-1 : Ressources propres hors publicité
+- **Titre** : Indicateur de suivi 3-2-1 : Ressources propres hors publicité
 
 |  | Unité | Réalisation 2008 | Réalisation 2009 | Réalisation 2010 | Réalisation 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -689,10 +689,8 @@ Source des données : France Télévisions.
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p024-t254 pages=24 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
@@ -700,10 +698,8 @@ Source des données : France Télévisions.
 | Total |  | 2 243 117 423 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p024-t379 pages=24 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
@@ -716,10 +712,8 @@ Source des données : France Télévisions.
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p025-t255 pages=25 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- |
@@ -727,10 +721,8 @@ Source des données : France Télévisions.
 | Total |  | 2 131 399 421 |  |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p025-t379 pages=25 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- |
@@ -741,10 +733,8 @@ Source des données : France Télévisions.
 <!-- p. 26 -->
 <!-- entete-page: 26 France Télévisions Programme n° 841 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p026-t237 pages=26 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -762,10 +752,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2013 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2013. L'impact des dispositions fiscales de ce dernier sur les recettes 2013 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (4)
-
-<!-- tableau id=p027-t342 pages=27 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (4)
+<!-- tableau id=p027-t342 pages=27 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (4)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -797,10 +786,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (4)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p028-t221 pages=28 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -813,10 +800,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (4)
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2012
-
 <!-- tableau id=p029-t196 pages=29 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2012
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2012
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -875,10 +860,8 @@ AE nouvelles en 2013
 
 Totaux 2 243 117 423 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
-
 <!-- tableau id=p029-t500 pages=29 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -892,10 +875,8 @@ Les crédits ouverts en LFI sont intégralement consommés en année N. Il n’y
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 France Télévisions
-
 <!-- tableau id=p030-t213 pages=30 -->
-ACTION n° 01 France Télévisions
+- **Titre** : ACTION n° 01 France Télévisions
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -905,10 +886,8 @@ ACTION n° 01 France Télévisions
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p030-t354 pages=30 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1068,7 +1047,7 @@ Est conservé comme indicateur de suivi, la part des programmes adaptés au publ
 ### INDICATEUR 1.1 : Progression des investissements dans la création rapportée à la progression de la ressource publique
 
 <!-- tableau id=p037-t423 pages=37 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1088,7 +1067,7 @@ Prévision actualisée 2012 : elle est inférieure à la prévision du PAP 2012 
 Sources des données : ARTE France, COM 2007-2011, COM 2012-2016, et modifications de la trajectoire financière à partir de 2013 suite à la participation au redressement des finances publiques.
 
 <!-- tableau id=p037-t642 pages=37 -->
-Indicateur de suivi 1-1-1 : Part du chiffre d’affaires investi dans la production d’œuvres cinématographiques françaises et européennes
+- **Titre** : Indicateur de suivi 1-1-1 : Part du chiffre d’affaires investi dans la production d’œuvres cinématographiques françaises et européennes
 
 |  | Unité | Réalisation 2008 | Réalisation 2009 | Réalisation 2010 | Réalisation 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -1104,7 +1083,7 @@ Réalisation 2010 : le chiffre diffère de celui  RAP 2010 car les comptes défi
 Sources des données : ARTE France, COM 2007-2011 et COM 2012-2016
 
 <!-- tableau id=p037-t757 pages=37 -->
-Indicateur de suivi 1-1-2 : Part des investissements dans la création consacrés à l’écriture et au développement
+- **Titre** : Indicateur de suivi 1-1-2 : Part des investissements dans la création consacrés à l’écriture et au développement
 
 |  | Unité | Réalisation 2008 | Réalisation 2009 | Réalisation 2010 | Réalisation 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -1121,7 +1100,7 @@ Part des investissements dans la création audiovisuelle et cinématographique f
 Sources des données : ARTE France
 
 <!-- tableau id=p038-t170 pages=38 -->
-Indicateur de suivi 1-1-3 : Part des programmes de création européenne dans les programmes de création diffusés
+- **Titre** : Indicateur de suivi 1-1-3 : Part des programmes de création européenne dans les programmes de création diffusés
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Réalisation | 2011 Réalisation |
 | --- | --- | --- | --- | --- | --- |
@@ -1139,7 +1118,7 @@ Sources des données : ARTE GEIE.
 ### INDICATEUR 1.2 : Part des dépenses de programmes dans les dépenses totales
 
 <!-- tableau id=p038-t296 pages=38 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1153,7 +1132,7 @@ Les dépenses de programmes sont comparées au total des dépenses hors coûts d
 ### INDICATEUR 1.3 : Part des films de la filiale ARTE France Cinéma pourvus d’une version en audiodecription
 
 <!-- tableau id=p038-t497 pages=38 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1190,7 +1169,7 @@ Cet indicateur permet d'apprécier les résultats de la politique d'extension mu
 ### INDICATEUR 2.1 : Audience
 
 <!-- tableau id=p039-t360 pages=39 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1208,7 +1187,7 @@ Les premiers résultats sont au rendez-vous en 2012.  ARTE mettra en oeuvre tous
 Sources des données : Médiamétrie
 
 <!-- tableau id=p039-t542 pages=39 -->
-Indicateur de suivi 2-1-1 : Part d'audience France
+- **Titre** : Indicateur de suivi 2-1-1 : Part d'audience France
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Réalisation | 2011 Réalisation |
 | --- | --- | --- | --- | --- | --- |
@@ -1222,7 +1201,7 @@ Part d’audience d’ARTE 24h/24 en 03h00-27h00, France entière, auprès des i
 Sources des données : Médiamétrie
 
 <!-- tableau id=p039-t640 pages=39 -->
-Indicateur de suivi 2-1-2 : Audience cumulée Europe
+- **Titre** : Indicateur de suivi 2-1-2 : Audience cumulée Europe
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Réalisation | 2011 Réalisation |
 | --- | --- | --- | --- | --- | --- |
@@ -1243,7 +1222,7 @@ Sources des données : Médiamétrie, GfK et chaînes publiques partenaires en B
 ### INDICATEUR 2.2 : Audience multimédia d’Arte
 
 <!-- tableau id=p040-t148 pages=40 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1266,7 +1245,7 @@ La maîtrise des coûts des organismes de l’audiovisuel public rend nécessair
 ### INDICATEUR 3.1 : Part des charges de personnel dans les charges d’exploitation
 
 <!-- tableau id=p040-t456 pages=40 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1284,7 +1263,7 @@ Du fait de la modification de la trajectoire financière à partir de 2013, suit
 Sources des données : ARTE France
 
 <!-- tableau id=p040-t678 pages=40 -->
-Indicateur de suivi 3-1-1 : Nombre d'ETP permanents et non-permanents
+- **Titre** : Indicateur de suivi 3-1-1 : Nombre d'ETP permanents et non-permanents
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Réalisation | 2011 Réalisation |
 | --- | --- | --- | --- | --- | --- |
@@ -1304,7 +1283,7 @@ Sources des données : ARTE France - rapports de gestion
 ### INDICATEUR 3.2 : Part des frais généraux dans les charges d’exploitation
 
 <!-- tableau id=p041-t148 pages=41 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1328,10 +1307,8 @@ Sources des données : ARTE France
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p042-t254 pages=42 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
@@ -1339,10 +1316,8 @@ Sources des données : ARTE France
 | Total |  | 268 358 731 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p042-t379 pages=42 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
@@ -1355,10 +1330,8 @@ Sources des données : ARTE France
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p043-t255 pages=43 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- |
@@ -1366,10 +1339,8 @@ Sources des données : ARTE France
 | Total |  | 269 166 230 |  |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p043-t379 pages=43 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- |
@@ -1380,10 +1351,8 @@ Sources des données : ARTE France
 <!-- p. 44 -->
 <!-- entete-page: 44 ARTE France Programme n° 842 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p044-t237 pages=44 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -1397,10 +1366,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p045-t221 pages=45 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1413,10 +1380,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2012
-
 <!-- tableau id=p046-t196 pages=46 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2012
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2012
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1475,10 +1440,8 @@ AE nouvelles en 2013
 
 Totaux 268 358 731 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
-
 <!-- tableau id=p046-t500 pages=46 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1492,10 +1455,8 @@ Les crédits ouverts en LFI sont intégralement consommés en année N. Il n’y
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 ARTE France
-
 <!-- tableau id=p047-t213 pages=47 -->
-ACTION n° 01 ARTE France
+- **Titre** : ACTION n° 01 ARTE France
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1505,10 +1466,8 @@ ACTION n° 01 ARTE France
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p047-t354 pages=47 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1545,7 +1504,7 @@ Les priorités stratégiques d'ARTE France sont les  suivantes :
 Pour l’année 2013, les ajustements nécessaires pour tenir compte de la hausse de la contribution à ARTE GEIE concernent les programmes et les frais de structure, du fait des économies engendrées par la renégociation anticipée du bail du siège social d'ARTE France. La contribution au compte de soutien du CNC baisse par ailleurs mécaniquement du fait de la réduction du chiffre d'affaires.
 
 <!-- tableau id=p048-t352 pages=48 -->
-Au total, les charges d’ARTE France diminueront de 0,6 % par rapport au budget 2012, soit 1,6 M€.
+- **Titre** : Au total, les charges d’ARTE France diminueront de 0,6 % par rapport au budget 2012, soit 1,6 M€.
 
 | Tableau budgétaire ARTE France › (en millions d'euros hors taxes) |  | Réalisé › 2011 |  | Budget › 2012 |  | PLF › 2013 | Evolution 2013/2011 › Écart | Evolution 2013/2011 | Evolution 2013/2011 › Évolution | Evolution 2013/2012 › Écart | Evolution 2013/2012 › Évolution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1679,7 +1638,7 @@ La part de l’offre des antennes de Radio France proposée en délinéarisé pr
 ### INDICATEUR 1.1 : Diversité de la programmation musicale sur les antennes de Radio France
 
 <!-- tableau id=p052-t702 pages=52-53 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1701,7 +1660,7 @@ Sources des données : services Musicast et Progcast de Yacast (moyennes de sema
 ### INDICATEUR 1.2 : Part de l’offre des antennes proposée en délinéarisé
 
 <!-- tableau id=p053-t267 pages=53 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1753,7 +1712,7 @@ Radio France s'est engagée dans son COM 2010-2014 à attirer un plus large publ
 ### INDICATEUR 2.1 : Audience des antennes de Radio France
 
 <!-- tableau id=p054-t605 pages=54 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1790,7 +1749,7 @@ La cible pour 2015 correspond à celle du COM 2010-2014, à l'exception de celle
 Sources des données : Médiamétrie (étude 126 000 radio pour France Inter, France Bleu, France Info et Le Mouv’, Médialocales 126 000 pour FIP et panel de Médiamétrie pour France Culture et France Musique), Radio France, rapports d’exécution du COM 2010-2014.
 
 <!-- tableau id=p055-t272 pages=55 -->
-Indicateur de suivi 2-1-1 : Part de l’audience des stations généralistes de Radio France au sein de l’audience des stations généralistes
+- **Titre** : Indicateur de suivi 2-1-1 : Part de l’audience des stations généralistes de Radio France au sein de l’audience des stations généralistes
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1827,7 +1786,7 @@ Comme sur l'année précédente, environ un cinquième du public de France Inter
 ### INDICATEUR 2.2 : Nombre de podcasts téléchargés
 
 <!-- tableau id=p055-t554 pages=55 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1843,7 +1802,7 @@ Sources des données : Médiamétrie e-stat, Radio France, COM 2010-2014.
 ### INDICATEUR 2.3 : Fréquentation des concerts des formations musicales
 
 <!-- tableau id=p055-t709 pages=55 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1884,7 +1843,7 @@ Radio France a également pour objectif d’accroître le niveau de ses ressourc
 ### INDICATEUR 3.1 : Part des charges de personnel dans les charges d’exploitation
 
 <!-- tableau id=p056-t689 pages=56 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1901,7 +1860,7 @@ Les charges salariales totales, comprenant personnels permanents, occasionnels e
 Sources des données : Radio France, comptes 2010 et 2011, rapports d’exécution du COM 2010-2014.
 
 <!-- tableau id=p057-t149 pages=57 -->
-Indicateur de suivi 3-1-1 : Nombre d'ETP permanents et non-permanents
+- **Titre** : Indicateur de suivi 3-1-1 : Nombre d'ETP permanents et non-permanents
 
 |  | Unité | 2009 Réalisation | 2010 Réalisation | 2011 Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1917,7 +1876,7 @@ Sources des données : Radio France, rapports d’exécution du COM 2010-2014.
 ### INDICATEUR 3.2 : Volume d’heures produites et diffusées, rapporté au total des effectifs permanents
 
 <!-- tableau id=p057-t266 pages=57 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1935,7 +1894,7 @@ Sources des données : Radio France, rapports de gestion 2010 et 2011, COM 2010-
 ### INDICATEUR 3.3 : Part des ressources propres dans les ressources totales
 
 <!-- tableau id=p057-t432 pages=57 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1955,10 +1914,8 @@ Sources des données : Radio France, comptes 2010 et 2011, rapports d’exécuti
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p058-t254 pages=58 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
@@ -1966,10 +1923,8 @@ Sources des données : Radio France, comptes 2010 et 2011, rapports d’exécuti
 | Total |  | 624 555 910 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p058-t379 pages=58 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
@@ -1982,10 +1937,8 @@ Sources des données : Radio France, comptes 2010 et 2011, rapports d’exécuti
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p059-t255 pages=59 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- |
@@ -1993,10 +1946,8 @@ Sources des données : Radio France, comptes 2010 et 2011, rapports d’exécuti
 | Total |  | 627 721 010 |  |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p059-t379 pages=59 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- |
@@ -2007,10 +1958,8 @@ Sources des données : Radio France, comptes 2010 et 2011, rapports d’exécuti
 <!-- p. 60 -->
 <!-- entete-page: 60 Radio France Programme n° 843 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p060-t237 pages=60 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -2028,10 +1977,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2013 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2013. L'impact des dispositions fiscales de ce dernier sur les recettes 2013 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p061-t342 pages=61 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p061-t342 pages=61 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -2051,10 +1999,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p062-t221 pages=62 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2067,10 +2013,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2012
-
 <!-- tableau id=p063-t196 pages=63 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2012
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2012
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2129,10 +2073,8 @@ AE nouvelles en 2013
 
 Totaux 624 555 910 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
-
 <!-- tableau id=p063-t500 pages=63 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2146,10 +2088,8 @@ Les crédits ouverts en LFI sont intégralement consommés en année N. Il n’y
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 Radio France
-
 <!-- tableau id=p064-t213 pages=64 -->
-ACTION n° 01 Radio France
+- **Titre** : ACTION n° 01 Radio France
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -2159,10 +2099,8 @@ ACTION n° 01 Radio France
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p064-t354 pages=64 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2257,10 +2195,8 @@ Les objectifs et indicateurs de performance relatifs à l'AEF fusionnée et à T
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p069-t254 pages=69 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
@@ -2268,10 +2204,8 @@ Les objectifs et indicateurs de performance relatifs à l'AEF fusionnée et à T
 | Total |  | 169 243 179 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p069-t387 pages=69 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
@@ -2284,10 +2218,8 @@ Les objectifs et indicateurs de performance relatifs à l'AEF fusionnée et à T
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p070-t255 pages=70 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- |
@@ -2295,10 +2227,8 @@ Les objectifs et indicateurs de performance relatifs à l'AEF fusionnée et à T
 | Total |  | 169 243 179 |  |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p070-t387 pages=70 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- |
@@ -2309,10 +2239,8 @@ Les objectifs et indicateurs de performance relatifs à l'AEF fusionnée et à T
 <!-- p. 71 -->
 <!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 844 Contribution au financement de l’action audiovisuelle extérieure 71 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p071-t237 pages=71 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -2326,10 +2254,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p072-t221 pages=72 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2342,10 +2268,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2012
-
 <!-- tableau id=p073-t196 pages=73 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2012
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2012
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2404,10 +2328,8 @@ AE nouvelles en 2013
 
 Totaux 169 243 179 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
-
 <!-- tableau id=p073-t500 pages=73 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2421,10 +2343,8 @@ Les crédits ouverts en LFI sont intégralement consommés en année N. Il n’y
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 Contribution au financement d’action audiovisuelle extérieure
-
 <!-- tableau id=p074-t213 pages=74 -->
-ACTION n° 01 Contribution au financement d’action audiovisuelle extérieure
+- **Titre** : ACTION n° 01 Contribution au financement d’action audiovisuelle extérieure
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -2450,10 +2370,8 @@ Créée en 1984, la chaîne généraliste francophone est l’expression d’un 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p074-t740 pages=74 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2680,7 +2598,7 @@ L’objectif est de restituer au public, dans le respect des ayants droit, les i
 ### INDICATEUR 1.1 : Part des fonds menacés de dégradation sauvegardée en numérique
 
 <!-- tableau id=p082-t456 pages=82 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2694,7 +2612,7 @@ Nombre d’heures sauvegardées sur support numérique rapportées au nombre d�
 ### INDICATEUR 1.2 : Nombre d’heures accessibles en ligne pour le grand public
 
 <!-- tableau id=p082-t608 pages=82 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2715,7 +2633,7 @@ Cet objectif répond à un nouvel axe fort du développement de l'INA détaillé
 ### INDICATEUR 2.1 : Taux d’insertion professionnelle des diplômés
 
 <!-- tableau id=p083-t275 pages=83 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2739,7 +2657,7 @@ Trois indicateurs de performance permettent de mesurer ces éléments :
 ### INDICATEUR 3.1 : Part des charges de personnels dans les charges d’exploitation
 
 <!-- tableau id=p083-t707 pages=83 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2765,7 +2683,7 @@ Sources des données : INA, rapports d’exécution du COM 2005-2009 et COM 2010
 ### INDICATEUR 3.2 : Frais généraux rapportés aux charges d’exploitation
 
 <!-- tableau id=p084-t330 pages=84 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2779,7 +2697,7 @@ Les frais généraux correspondent aux dépenses d'énergie, charges locatives e
 ### INDICATEUR 3.3 : Part des ressources propres rapportées aux ressources totales
 
 <!-- tableau id=p084-t510 pages=84 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2793,7 +2711,7 @@ Recettes commerciales rapportées aux recettes totales (recettes d'exploitation 
 La part des ressources propres rapportées aux ressources totales est prévue à 29 % en 2013. La conjoncture difficile pour les clients historiques de l’INA et la diminution des moyens alloués ne permettent pas à l’INA de maintenir son niveau de chiffre d’affaires au niveau de celui prévu en 2012. De ce fait, les recettes commerciales de l’INA sont estimées en retrait de 10 % entre le budget 2012 et les prévisions 2013. La contribution publique totale est quant à elle de 90,5 M€ en 2013, soit -0,5 % par rapport au budget 2012.
 
 <!-- tableau id=p084-t688 pages=84 -->
-Sources des données : INA, rapports d’exécution du COM 2005-2009 et COM 2010-2014.
+- **Titre** : Sources des données : INA, rapports d’exécution du COM 2005-2009 et COM 2010-2014.
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation |
 | --- | --- | --- | --- |
@@ -2809,10 +2727,8 @@ Sources des données : INA, rapports d’exécution du COM 2005-2009 et COM 2010
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p085-t254 pages=85 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
@@ -2820,10 +2736,8 @@ Sources des données : INA, rapports d’exécution du COM 2005-2009 et COM 2010
 | Total |  | 92 405 809 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p085-t379 pages=85 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
@@ -2836,10 +2750,8 @@ Sources des données : INA, rapports d’exécution du COM 2005-2009 et COM 2010
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p086-t255 pages=86 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- |
@@ -2847,10 +2759,8 @@ Sources des données : INA, rapports d’exécution du COM 2005-2009 et COM 2010
 | Total |  | 92 870 160 |  |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p086-t379 pages=86 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- |
@@ -2861,10 +2771,8 @@ Sources des données : INA, rapports d’exécution du COM 2005-2009 et COM 2010
 <!-- p. 87 -->
 <!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 845 Institut national de l’audiovisuel 87 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p087-t237 pages=87 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -2882,10 +2790,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2013 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2013. L'impact des dispositions fiscales de ce dernier sur les recettes 2013 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p088-t342 pages=88 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p088-t342 pages=88 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -2905,10 +2812,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p089-t221 pages=89 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2921,10 +2826,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2012
-
 <!-- tableau id=p090-t196 pages=90 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2012
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2012
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2983,10 +2886,8 @@ AE nouvelles en 2013
 
 Totaux 92 405 809 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
-
 <!-- tableau id=p090-t500 pages=90 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3000,10 +2901,8 @@ Les crédits ouverts en LFI sont intégralement consommés en année N. Il n’y
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 Institut national de l’audiovisuel
-
 <!-- tableau id=p091-t213 pages=91 -->
-ACTION n° 01 Institut national de l’audiovisuel
+- **Titre** : ACTION n° 01 Institut national de l’audiovisuel
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -3013,10 +2912,8 @@ ACTION n° 01 Institut national de l’audiovisuel
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p091-t354 pages=91 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |

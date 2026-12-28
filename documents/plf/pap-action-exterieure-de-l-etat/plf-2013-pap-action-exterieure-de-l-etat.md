@@ -186,10 +186,8 @@ Afin d’accompagner ces évolutions, le réseau culturel sera doté des moyens 
 <!-- p. 10 -->
 <!-- entete-page: 10 Action extérieure de l’État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2013 -->
 
-### ÉVOLUTION DES CRÉDITS POUR 2013-2015
-
 <!-- tableau id=p010-t163 pages=10 -->
-ÉVOLUTION DES CRÉDITS POUR 2013-2015
+- **Titre** : ÉVOLUTION DES CRÉDITS POUR 2013-2015
 
 |  | LFI 2012 au format 2013 (1) CP | PLF 2013 CP | 2014 CP | 2015 CP |
 | --- | --- | --- | --- | --- |
@@ -263,10 +261,8 @@ La satisfaction de ces derniers passe naturellement par des délais rapides de t
 
 ### OBJECTIF : Construire l’Europe
 
-### Indicateur 105-1.1 : Présence des Français et usage du français dans l’Union européenne
-
 <!-- tableau id=p013-t176 pages=13 -->
-Indicateur 105-1.1 : Présence des Français et usage du français dans l’Union européenne
+- **Titre** : Indicateur 105-1.1 : Présence des Français et usage du français dans l’Union européenne
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 105) | Unité | Prévision 2013 |
 | --- | --- | --- |
@@ -276,10 +272,8 @@ Indicateur 105-1.1 : Présence des Français et usage du français dans l’Unio
 
 ### OBJECTIF : Renforcer l’influence de la France en Europe et dans le monde
 
-### Indicateur 185-1.3 : Augmentation de l’attractivité de la France en direction des élites étrangères
-
 <!-- tableau id=p013-t305 pages=13 -->
-Indicateur 185-1.3 : Augmentation de l’attractivité de la France en direction des élites étrangères
+- **Titre** : Indicateur 185-1.3 : Augmentation de l’attractivité de la France en direction des élites étrangères
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 185) | Unité | Prévision 2013 |
 | --- | --- | --- |
@@ -289,10 +283,8 @@ Indicateur 185-1.3 : Augmentation de l’attractivité de la France en direction
 
 ### OBJECTIF : Assurer un service consulaire de qualité
 
-### Indicateur 151-1.1 : Délais de traitement des documents administratifs et des demandes de titres
-
 <!-- tableau id=p013-t461 pages=13 -->
-Indicateur 151-1.1 : Délais de traitement des documents administratifs et des demandes de titres
+- **Titre** : Indicateur 151-1.1 : Délais de traitement des documents administratifs et des demandes de titres
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 151) | Unité | Prévision 2013 |
 | --- | --- | --- |
@@ -810,7 +802,7 @@ Perspectives : les efforts porteront notamment sur :
 ### INDICATEUR 2.1 : Evaluation de la politique de coopération, de sécurité et de défense
 
 <!-- tableau id=p031-t335 pages=31 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -832,7 +824,7 @@ Perspectives :
 - former des hauts potentiels étrangers afin de renforcer et renouveler nos vecteurs d’influence.
 
 <!-- tableau id=p031-t682 pages=31 -->
-Tableau complémentaire intégrant la présentation quantitative par ETP proposée pour l’indicateur
+- **Titre** : Tableau complémentaire intégrant la présentation quantitative par ETP proposée pour l’indicateur
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -850,7 +842,7 @@ Nota 2 : Formés dans les écoles militaires, dans les écoles de police, de la 
 ### INDICATEUR 2.2 : Veiller à la sécurité des Français à l’étranger
 
 <!-- tableau id=p032-t196 pages=32 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -953,7 +945,7 @@ Perspectives : œuvrer à une amélioration du fonctionnement du Conseil des dro
 ### INDICATEUR 3.1 : Présence des Français et usage du français dans les organisations internationales
 
 <!-- tableau id=p035-t148 pages=35 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -999,7 +991,7 @@ Perspectives : assurer la stabilité du taux.
 ### INDICATEUR 3.2 : Evaluation du poids politique de la France dans les organisations internationales
 
 <!-- tableau id=p036-t254 pages=36 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1019,7 +1011,7 @@ Objectif : L’objectif reste que la France soit en mesure d'être à l'origine 
 ### INDICATEUR 3.3 : Assurer la paix et la sécurité dans le monde
 
 <!-- tableau id=p036-t480 pages=36 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1149,7 +1141,7 @@ Le sous indicateur « coût des travaux structurants »  est sans objet pour le 
 ### INDICATEUR 4.4 : Respect des coûts et délais des grands projets d’investissement
 
 <!-- tableau id=p039-t276 pages=39 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1177,7 +1169,7 @@ La préparation du déploiement du nouveau système d’information des ressourc
 <!-- entete-page: 40 Action de la France en Europe et dans le monde Programme n° 105 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 <!-- tableau id=p040-t133 pages=40 -->
-Grands projets immobiliers
+- **Titre** : Grands projets immobiliers
 
 | Pays | Projet | Année d’initialisation du projet | Durée initiale du projet an | Durée révisée du projet an | Écart durée an | Coût initial du projet M€ | Coût révisé du projet M€ | Ecart M€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1235,10 +1227,8 @@ Explication des valeurs cibles :
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p042-t254 pages=42 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1251,10 +1241,8 @@ Explication des valeurs cibles :
 | Total |  | 587 634 341 | 344 254 719 | 11 605 000 | 913 066 051 | 1 856 560 111 | 2 070 000 |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p042-t450 pages=42 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1272,10 +1260,8 @@ Explication des valeurs cibles :
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p043-t255 pages=43 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1288,10 +1274,8 @@ Explication des valeurs cibles :
 | Total |  | 555 081 597 | 339 868 803 | 13 730 000 | 872 633 871 | 1 781 314 271 |  |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p043-t451 pages=43 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1307,10 +1291,8 @@ Explication des valeurs cibles :
 <!-- p. 44 -->
 <!-- entete-page: 44 Action de la France en Europe et dans le monde Programme n° 105 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p044-t237 pages=44 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -1335,10 +1317,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p045-t221 pages=45 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1353,10 +1333,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### MODIFICATIONS DE MAQUETTE
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p045-t488 pages=45 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2013 | Emplois (ETPT) › Effet des › corrections techniques pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés pour 2013 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1382,10 +1360,9 @@ DÉPENSES DE PERSONNEL
 <!-- p. 46 -->
 <!-- entete-page: 46 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p046-t137 pages=46 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p046-t137 pages=46 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1402,7 +1379,7 @@ Le nombre prévisionnel de départs en retraite pour l’année 2013 est de 265 
 ### REMARQUES LIMINAIRES CONCERNANT L’ENSEMBLE DES PROGRAMMES DE LA MISSION « ACTION EXTÉRIEURE DE L’ÉTAT » ET LE PROGRAMME « SOLIDARITÉ À L’ÉGARD DES PAYS EN DÉVELOPPEMENT »
 
 <!-- tableau id=p046-t453 pages=46 -->
-1 - L’évolution du plafond d’emplois du ministère des affaires étrangères pour l’année 2013 découle en premier lieu de la mise en œuvre du schéma d’emplois suivant (en ETP) :
+- **Titre** : 1 - L’évolution du plafond d’emplois du ministère des affaires étrangères pour l’année 2013 découle en premier lieu de la mise en œuvre du schéma d’emplois suivant (en ETP) :
 
 |  | ETP | Programme LOLF | Programme LOLF | Programme LOLF | Programme LOLF | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1443,7 +1420,7 @@ Portugal, Russie) dans le cadre de la mise en œuvre de la fusion des services d
 - 1 ETPT (G1 du programme 105) est transféré à l’Agence nationale de la sécurité des systèmes d’information (ANSSI) + 6 ETPT (G5 du programme 185) correspondent à l’annulation du transfert opéré en 2012 au bénéfice de l’Institut Français (créé par la loi n° 2010-873 du 27 juillet 2010) pour la mise en place de l’expérimentation en Syrie du rattachement du réseau culturel à l’Institut ; cette annulation résulte de la fermeture de la représentation diplomatique dans ce pays ; + 8 ETPT (5 ETPT G1 et 3 ETPT G3 du programme 209) sont transférés depuis le programme 301 « Développement solidaire » de la mission « Immigration, asile et intégration » dans le cadre du transfert de ce programme vers le périmètre du ministère des affaires étrangères. 3 - Enfin, des mesures d’ajustement entre programmes et entre catégories ont été effectuées comme chaque année, afin de prendre en compte notamment les évolutions locales des dispositifs en place. La répartition par catégorie du plafond d’emplois est également impactée par les conséquences de la mise en œuvre de la loi Sauvadet qui permet, sous conditions, de transformer des contrats à durée déterminée (CDD) en contrats à durée indéterminée (CDI). Les agents et les emplois correspondants impactés par ces transformations sont donc transférés, sans changement de programme, de la catégorie G3 (CDD) à la catégorie G1 (titulaires/CDI en administration centrale) ou G2 (titulaires/CDI à l’étranger) selon leur lieu d’affectation. Parmi les candidats éligibles au dispositif, 36 agents du ministère ont accepté leur passage en CDI : 3 en poste à l’administration centrale et 33 à l’étranger. Au total, les 36 ETPT de G3 sont transformés en 3 ETPT de G1 et 33 ETPT de G2. Le détail de ces différentes étapes de l’évolution du plafond d’emplois est retracé dans les tableaux suivants :
 
 <!-- tableau id=p047-t438 pages=47-48 -->
-1 - PLAFOND 2012
+- **Titre** : 1 - PLAFOND 2012
 
 |  | G1 | G2 | G3 | G4 | G5 | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1516,10 +1493,8 @@ Au niveau ministériel, le remplacement des sortants sera assuré dans la limite
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p049-t247 pages=49 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | ETPT LFI 2012 | ETPT PLF 2013 |
 | --- | --- | --- |
@@ -1534,10 +1509,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Les personnels relevant des catégories G3 « CDD et volontaires internationaux » et G4 « Militaires » pouvant être affectés soit en administration centrale soit à l’étranger, il n’est pas possible de les ventiler selon cet axe de prévision. Ils sont donc inscrits par défaut dans la rubrique « Autres ».
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p049-t452 pages=49 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -1588,10 +1561,8 @@ Les 8 168 ETPT du programme rassemblent les personnels servant dans les directio
 
 -Personnels servant au support d’autres programmes du MAE et, dans certains cas, au support d’autres ministères, lorsque localement les nécessités du service l’exigent.
 
-### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p050-t367 pages=50 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios gestionnaires / effectifs gérés |  | Effectifs gérés, en ETP (inclus dans le plafond d'emplois) › intégralement | Effectifs gérés, en ETP (inclus dans le plafond d'emplois) › partiellement | Effectifs gérés, en ETP (inclus dans le plafond d'emplois) › Total |
 | --- | --- | --- | --- | --- |
@@ -1608,10 +1579,8 @@ Le ratio global gérants/gérés, qui s’établit à 2,28 %, fait l’objet d�
 <!-- p. 51 -->
 <!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 51 -->
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p051-t324 pages=51 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 |  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
@@ -1638,10 +1607,8 @@ La ligne « Autres » regroupe les dépenses liées au compte épargne temps, à
 <!-- p. 52 -->
 <!-- entete-page: 52 Action de la France en Europe et dans le monde Programme n° 105 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p052-t135 pages=52 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (1) | Coût de sortie (1) |
 | --- | --- | --- |
@@ -1662,10 +1629,8 @@ La méthode de calcul des coûts d’entrée et de sortie par catégorie d’emp
 
 Dans le cadre du PLF 2013, des mesures en faveur des bas salaires ont été programmées à hauteur de 1,75 M€. Ces mesures bénéficient en premier lieu aux personnels de droit local dont la norme d’évolution de la masse salariale a été relevée à + 3,5 % par an pour le triennal 2013-2015 (la norme retenue dans le cadre du précédent triennal était de + 2,5 %) afin, notamment, de compenser l’impact de l’inflation locale sur les salaires. Elles permettent également s’assurer le relèvement du minimum de traitement dans la fonction publique et l’attribution de points d’indice majoré à certains personnels civils de l’État. La GIPA a été valorisée, pour le programme 105, à 96 k€.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p052-t532 pages=52 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Mois | Coût 2013 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1699,10 +1664,8 @@ La gestion des corps, des concours, des entrées et des sorties se faisant au ni
 
 L’impact du GVT solde pour le ministère est estimé à + 1,27 M€, dont + 4,7 M€ de GVT positif et - 3,44 M€ de GVT négatif.
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p053-t410 pages=53 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2012 | PLF 2013 |
 | --- | --- | --- |
@@ -1716,10 +1679,8 @@ COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales (CNAF) pour les personnels titulaires et non titulaires du ministère est de 5,4 M€ pour le ministère, dont 3,9 M€ pour le programme 105. Le montant de la cotisation employeur au Fonds National d’Aide au Logement (FNAL) est de 1,2 M€ pour le ministère, dont 0,6 M€ pour le programme 105. Le montant de la contribution employeur au compte d’affectation spéciale « Pensions » est de 168,76 M€ pour l’ensemble du ministère, dont 140,21 M€ au titre des personnels civils et ATI et 28,56 M€ au titre des personnels militaires. En ce qui concerne le programme 105, la contribution totale est de 105,8 M€, dont 77,24 M€ au titre des pensions civiles et ATI et 28,56 M€ au titre des personnels militaires.
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p053-t676 pages=53 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2013 |
 | --- | --- | --- |
@@ -1737,10 +1698,8 @@ PRESTATIONS SOCIALES
 
 Les montants sont renseignés au périmètre du programme. Les montants figurant dans la rubrique « Autres » correspondent à des prestations attribuées aux militaires et aux agents de droit local, pour lesquels les prestations sont déterminées localement par les postes. Le nombre de bénéficiaires n’est donc pas connu avec précision.
 
-### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p054-t213 pages=54 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -1764,10 +1723,8 @@ Les crédits prévus pour la restauration concernent la participation du minist�
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2012
-
 <!-- tableau id=p055-t196 pages=55 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2012
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2012
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1826,10 +1783,8 @@ AE nouvelles en 2013
 
 Totaux 1 278 111 770 7 387 510 4 959 724 112 825 972
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
-
 <!-- tableau id=p055-t500 pages=55 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1844,7 +1799,7 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 ### ACTION n° 01 Coordination de l’action diplomatique
 
 <!-- tableau id=p056-t213 pages=56 -->
-4,8 %
+- **Titre** : 4,8 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1854,10 +1809,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 
 Hors personnel, les dépenses de l’action 01 « Coordination de l’action diplomatique » se décomposent en crédits de fonctionnement (24 971 363 €) et en crédits d’interventions (2 315 000 €). Cette action regroupe les dépenses du centre de crise, les dépenses de l’Etat-major du ministère, du service du protocole et de la communication. Les crédits inscrits en PLF 2013 au titre des dépenses de fonctionnement augmentent de 5 763 768 € par rapport à la LFI 2012. Cette augmentation s’explique par la budgétisation, à hauteur de 7 000 000 €, du sommet France-Afrique en 2013. En dehors de cette dépense exceptionnelle, les dépenses de fonctionnement enregistrent donc une diminution de - 1 236 232 € par rapport à la LFI 2012 (- 6,4 %). Les crédits de fonctionnement des services d’Etat-major (cabinet du ministre, ministres délégués et secrétaire général), du protocole et de communication diminuent de – 7 % conformément à l’objectif gouvernemental de réduction des dépenses publiques inscrit dans le cadre de la préparation du budget pluriannuel 2013-2015. Les crédits de fonctionnement courant du centre de crise ont en revanche été préservés et diminuent seulement de – 1 % afin de permettre de faire face à des dépenses prioritaires inéluctables. Les crédits inscrits en PLF 2013 au titre des dépenses d’intervention diminuent de 105 000 € par rapport à la LFI 2012. Cette diminution de - 4 % résulte d'évolutions contrastées : les subventions des cabinets ministériels et celles de la direction de la prospective (DP) sont stabilisées au niveau de la LFI 2012, alors que les subventions versées aux associations de la presse diplomatique diminuent de – 8 % et celles versées par le centre de crise de - 80 000 €. Enfin, le programme 105 reçoit 950 000 € de fonds de concours au titre de l’action 01 : 100 000 € sont budgétisés au titre de la valorisation des espaces du Quai d’Orsay et 850 000 € seront perçus pour la première fois en 2013 en vertu du partenariat de gestion conclu avec la Commission européenne pour la mise en place d’actions de communication sur l’Europe. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p056-t630 pages=56 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1955,10 +1908,8 @@ Cette dotation financera les dépenses suivantes :
 
 - 200 000 € d’achats en France pour assurer le financement d’équipements destinés aux postes et le fonctionnement courant du centre. Le centre de crise contractera en début d’année 2013 un nouveau marché public de fournitures et de services permettant de répondre aux besoins des postes à l’étranger en matière de réseaux de communication de sécurité. Ce marché devrait permettre une homogénéisation du parc radio déployé, induisant une réduction du nombre de fournisseurs de matériel et une optimisation des équipements. Il est également prévu de mettre en place un système de supervision des réseaux radios et satellites permettant une bonne appréhension des équipements à distance et une capacité d’anticipation et de réactivité en cas de panne.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p059-t303 pages=59 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1968,7 +1919,7 @@ DÉPENSES D’INTERVENTION
 Les crédits d’intervention de cette action s’élèvent globalement à 2 315 000 € (AE=CP) et se décomposent de la manière suivante : Les dépenses d’interventions du cabinet du ministre des affaires étrangères s’élèvent à 830 000 €. Ces crédits lui permettront d’accorder des subventions à une trentaine d’associations. 1 160 000 € sont prévus pour la direction de la prospective, qui en consacrera plus de 60 % (730 000 €) au programme d’invitation des personnalités d’avenir (PIPA). Ce programme prévoit la prise en charge en France de jeunes responsables étrangers appelés à exercer une influence croissante dans les affaires de leur pays et dans les relations de celui-ci avec la France. Depuis sa création en 1989, 1 500 personnes environ ont bénéficié de séjours d’études personnalisés dans le cadre du PIPA. Le centre de crise consacrera 50 000 € à des dépenses d’intervention. Ces crédits permettront de verser des subventions à des associations, comme par exemple la Fédération nationale des victimes d’accidents collectifs (FENVAC), l'Institut national d’aide aux victimes et de médiation (INAVEM) et l’Association française des victimes du terrorisme (AFVT). L’enveloppe consacrée aux interventions en matière de presse représente 275 000 €, en diminution de – 8 % par rapport à la LFI 2012. Ces crédits correspondent à la contribution du MAE au Centre d’accueil de la presse étrangère (CAPE) et aux subventions à deux associations, l’Association de la presse étrangère (APE) et l’Association de la presse diplomatique française (APDF) dont le ministre des affaires étrangères est le président d’honneur. ACTION n° 02 Action européenne
 
 <!-- tableau id=p059-t634 pages=59 -->
-2,6 %
+- **Titre** : 2,6 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1983,10 +1934,8 @@ Hors personnel, les dépenses de l’action 02 « Action européenne » se déco
 
 Des crédits d’intervention couvrent les subventions du cabinet du secrétaire d’État chargé des affaires européennes et le coût de la desserte aérienne de Strasbourg. Les subventions du cabinet du secrétaire d’État chargé des affaires européennes sont en baisse de - 7 % par rapport à la LFI 2012. La ligne budgétaire de la desserte aérienne de Strasbourg est en diminution de – 56 % en CP, passant de 4 150 000 € en 2012 à 1 840 000 € en 2013 correspondant au solde du financement du contrat triennal en cours. Enfin, 37 417 273 € sont réservés aux contributions européennes. Ces crédits connaissent une baisse globale de   3 % par rapport à la LFI 2012. La maquette de l’action 02 n’est pas modifiée. Pour l’année 2013, aucun fond de concours ni attribution de produit ne sont attendus. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p060-t334 pages=60 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2003,10 +1952,8 @@ Ces crédits financent la moitié du budget de fonctionnement du Centre franco-a
 
 - Les actions d’information et de communication du ministre délégué auprès du ministre, chargé des affaires européennes : 15 000 €.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p060-t540 pages=60 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2038,7 +1985,7 @@ Par ailleurs, le MAE accorde une subvention de 75 000 € au Centre d’informat
 La contribution prévue pour l’Union de l’Europe Occidentale (UEO) (versement des retraites des anciens agents) augmente fortement, passant de 550 000 € en 2012 à 1 174 764 € en 2013, suite à la fermeture définitive de l’organisation et au départ en retraite des derniers agents. Cette hausse est compensée par la diminution de la contribution au Conseil de l’Europe (34 042 509 € en 2013 contre 35 950 000 € en 2012) du fait d’une réduction de notre quote-part et de reliquats importants qui viendront en déduction de notre contribution. ACTION n° 04 Contributions internationales
 
 <!-- tableau id=p061-t543 pages=61 -->
-45,6 %
+- **Titre** : 45,6 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -2071,10 +2018,8 @@ Le montant effectif des versements à opérer au titre des opérations de mainti
 
 1 EUR = 1,32 USD ; 1 EUR = 1,43 CHF. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p062-t712 pages=62 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2137,7 +2082,7 @@ Enfin, le tableau ci-dessous adopte une présentation budgétaire comprenant les
 ### ACTION n° 05 Coopération de sécurité et de défense
 
 <!-- tableau id=p064-t159 pages=64 -->
-4,9 %
+- **Titre** : 4,9 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -2147,10 +2092,8 @@ Enfin, le tableau ci-dessous adopte une présentation budgétaire comprenant les
 
 Hors personnel, l’action 05 concerne les crédits de la direction de la coopération de sécurité et de défense (DCSD) qui se décomposent en 5 676 661 € de crédits de fonctionnement et 26 277 081 € de crédits d’intervention (en AE et CP). La coopération de sécurité et de défense est une composante incontournable de l’action diplomatique de la France. Le ministère des affaires étrangères est chargé de l’étude, de l’élaboration et de la mise en œuvre d’actions de coopération structurelle dans des domaines à sensibilité politique marquée : formation, séminaires de haut niveau, conseil et expertise, soutien aux exportations, équipement et soutien logistique par aide directe, suivi des accords de coopération de défense, gestion des demandes d’escales et de survols… Avec un budget de fonctionnement pour l’appui logistique et les frais de missions, ainsi que des crédits d’intervention au titre de la formation des élites et cadres militaires et de l’ingénierie de sécurité et de défense, le MAE assure des projets de coopération de défense et différentes actions dans les domaines de la sécurité intérieure et de la protection civile. Il s’appuie sur un réseau de coopérants militaires, gendarmes et experts techniques internationaux déployés dans 54 pays, et contribue à la formation de plus de 3 500 stagiaires en France et dans son réseau d’écoles à nationales à vocation régionale (ENVR) déployées en Afrique. Depuis plusieurs années, le MAE rationalise son dispositif pour répondre autant aux nouveaux enjeux de la coopération de sécurité et de défense qu’aux impératifs de diminution des coûts budgétaires. Pour l’année 2013, la baisse de – 7 % par rapport à la LFI 2012 représente 2 405 121 euros. Aussi, le MAE a du faire des choix de priorité sur ses actions traditionnelles et privilégier les projets relatifs aux grands enjeux sécuritaires (terrorisme, trafics, insécurité maritime…), ceux qui relèvent de l’influence (conseil de haut niveau, formation) et le soutien aux exportations. La maquette de l’action 05 n’est pas modifiée. Pour l’année 2013, aucun fond de concours ni attribution de produit ne sont attendus. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p064-t614 pages=64 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2174,10 +2117,8 @@ Les crédits consacrés à l’appui logistique à l’assistance technique s’
 | Total | 5 676 661 | 5 676 661 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p065-t278 pages=65 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2264,7 +2205,7 @@ En outre, une formation d’experts formateurs est dispensée au Centre internat
 - Enfin, 602 041 € en AE = CP sont consacrés au «Soutien aux priorités d’action», poste qui comprend le soutien des assistants techniques et coopérants militaires techniques (CMT), lorsque les pays partenaires ne sont pas en mesure de satisfaire ce besoin. ACTION n° 06 Soutien
 
 <!-- tableau id=p067-t332 pages=67 -->
-12,1 %
+- **Titre** : 12,1 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -2287,20 +2228,16 @@ Hors personnel, les dépenses de l’action 06 « Soutien » se décomposent en 
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p068-t196 pages=68 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel | 110 637 689 | 115 533 689 |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT COURANT DES SERVICES D’ADMINISTRATION CENTRALE
-
 <!-- tableau id=p068-t281 pages=68 -->
-DÉPENSES DE FONCTIONNEMENT COURANT DES SERVICES D’ADMINISTRATION CENTRALE
+- **Titre** : DÉPENSES DE FONCTIONNEMENT COURANT DES SERVICES D’ADMINISTRATION CENTRALE
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -2330,7 +2267,7 @@ Dans le cadre du plan « État exemplaire », la poursuite d’une meilleure ma�
 ### VALISE DIPLOMATIQUE
 
 <!-- tableau id=p069-t644 pages=69 -->
-6 130 130 € en AE et CP seront consacrés au fonctionnement de la valise diplomatique.
+- **Titre** : 6 130 130 € en AE et CP seront consacrés au fonctionnement de la valise diplomatique.
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -2350,10 +2287,8 @@ Le total des dépenses prévues par le service de la valise diplomatique sera de
 
 - transitaire valise fret En 2013, certaines dépenses, jusqu'alors hors marchés, seront désormais couvertes par un accord-cadre du Service des achats de l’état : l'utilisation de DHL est remplacée par celle de TNT Express, ce qui devrait permettre une réduction de ce pôle de dépenses.
 
-### RESSOURCES HUMAINES
-
 <!-- tableau id=p070-t269 pages=70 -->
-RESSOURCES HUMAINES
+- **Titre** : RESSOURCES HUMAINES
 
 |  | AE =CP |
 | --- | --- |
@@ -2413,10 +2348,8 @@ Le détail de l’action sociale du ministère est présenté en fin de justific
 
 Diverses dépenses de ressources humaines, dont les frais des contentieux relatifs aux recrutés locaux, s’élèvent à 450 000 €, sans changement par rapport à 2012.
 
-### INFORMATIQUE
-
 <!-- tableau id=p071-t506 pages=71 -->
-INFORMATIQUE
+- **Titre** : INFORMATIQUE
 
 |  | AE =CP |
 | --- | --- |
@@ -2555,10 +2488,8 @@ Les dépenses de fonctionnement relatives à la direction du service sont répar
 
 - pilotage de la DSI assurée par la mission stratégie et architecture (urbanisation du système d’information, développement de la démarche qualité, amélioration de la sécurité du Système d’Information, amélioration de la performance globale de la DSI, communication interne et externe de la DSI).
 
-### IMMOBILIER
-
 <!-- tableau id=p074-t294 pages=74 -->
-IMMOBILIER
+- **Titre** : IMMOBILIER
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -2591,10 +2522,8 @@ IMMOBILIER
 <!-- p. 75 -->
 <!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 105 Action de la France en Europe et dans le monde 75 -->
 
-### SÉCURITÉ
-
 <!-- tableau id=p075-t140 pages=75 -->
-SÉCURITÉ
+- **Titre** : SÉCURITÉ
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -2612,20 +2541,16 @@ Les crédits de titre 3 se rattachant aux dépenses de sécurité s’élèvent 
 
 - Le ministère a l’obligation légale de respecter des « normes incendie », comme par exemple la présence de vigiles dans les locaux (une seule et même entreprise est en charge de la sécurité incendie et du gardiennage). Les crédits nécessaires pour ce marché de sécurité incendie en 2013, sur les sites parisiens, s’élèvent à 2 142 380 €.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p075-t451 pages=75 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses pour immobilisations corporelles de l’État | 5 050 000 | 7 500 000 |
 <!-- /tableau -->
 
-### INFORMATIQUE
-
 <!-- tableau id=p075-t534 pages=75 -->
-INFORMATIQUE
+- **Titre** : INFORMATIQUE
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -2637,7 +2562,7 @@ INFORMATIQUE
 <!-- /tableau -->
 
 <!-- tableau id=p075-t677 pages=75-76 -->
-Les dépenses d’informatique et de télécommunication relevant du titre 5 représentent 4 550 000 € en autorisations d’engagement et 7 000 000 € en crédits de paiement :
+- **Titre** : Les dépenses d’informatique et de télécommunication relevant du titre 5 représentent 4 550 000 € en autorisations d’engagement et 7 000 000 € en crédits de paiement :
 
 | Titre 5 | AE | CP |
 | --- | --- | --- |
@@ -2682,7 +2607,7 @@ Les dépenses d’investissement sont consacrées au renforcement de la sécurit
 500 000 € (en AE et en CP) seront consacrés au renouvellement du parc automobile, notamment à l’achat de véhicules électriques et/ou hybrides conformément au plan gouvernemental en la matière. ACTION n° 07 Réseau diplomatique
 
 <!-- tableau id=p076-t751 pages=76 -->
-30,1 %
+- **Titre** : 30,1 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -2718,10 +2643,8 @@ Hors dépenses de personnel, l’action 07 « Réseau diplomatique » regroupe l
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p078-t196 pages=78 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2731,7 +2654,7 @@ DÉPENSES DE FONCTIONNEMENT
 ### FONCTIONNEMENT DES AMBASSADES
 
 <!-- tableau id=p078-t322 pages=78 -->
-Les dépenses de titre 3 relatives au fonctionnement des ambassades s’élèvent, après transferts, à 70 381 954 € en AE et en CP. Elles se décomposent de la manière suivante :
+- **Titre** : Les dépenses de titre 3 relatives au fonctionnement des ambassades s’élèvent, après transferts, à 70 381 954 € en AE et en CP. Elles se décomposent de la manière suivante :
 
 |  | AE=CP |
 | --- | --- |
@@ -2757,10 +2680,8 @@ Les dépenses de fonctionnement du réseau font l’objet d’une priorité poli
 
 Compte tenu de l’évolution en hausse des tarifs aériens, le maintien de la dotation à 12,11 M€ permettra de financer les voyages statutaires et, a minima, les voyages de mission strictement nécessaires au bon fonctionnement des postes à l’étranger. S’agissant des petits matériels (dotation 2013 : 2,14 M€), l’état de certains équipements implique des remplacements s’ajoutant aux opérations programmées. Les crédits dédiés aux consommables informatiques sont stabilisés au niveau de la LFI 2012. Le plan visant à encourager les postes à réduire leur parc d'imprimantes pourrait en effet voir son rendement ralentir : d'une part, certaines applications "métiers" (consulaires notamment) consomment encore des ressources matérielles importantes et, d'autre part, les solutions alternatives, comme la mise en place de photocopieurs réseau, rencontrent parfois des difficultés à l’étranger liées à des raisons de configuration sécuritaire et d’inadaptation des locaux dans certains postes. Le maintien des crédits de la formation linguistique  au niveau de la LFI 2012 vise à permettre de répondre à une demande importante des postes en matière de formation des personnels de recrutement local et expatriés. En effet, cette offre de formation demeure essentielle à l’adaptation des agents à leur environnement de travail. Les crédits dédiés aux achats en France sont essentiellement réservés au renouvellement partiel et échelonné des stocks des résidences en porcelaine, verrerie et orfèvrerie. Les gratifications dues aux stagiaires sont désormais spécifiquement identifiées et budgétées à hauteur de 0,50 M€. Outre la contribution, souvent indispensable, fournie par les stagiaires au bon fonctionnement des postes, le ministère se doit en retour de prendre part, dans le cadre très spécifique de ses missions, à la formation d’étudiants, dont un certain nombre fait ensuite le choix de se présenter aux concours du MAE. La mise en place des services communs de gestion au 1er janvier 2011 implique de procéder à des transferts de crédits relatifs à la globalisation des charges communes en provenance des programmes des différents ministères ayant un réseau à l’étranger. Au vu des dépenses effectuées en 2012, le montant des charges communes a été réajusté pour l’exercice 2013. Le programme 105 a donc bénéficié d’un transfert complémentaire en base de 13 080 €. La fusion des Services de coopération et d’action culturelle (SCAC) et des Établissements à autonomie financière (EAF) implique des transferts de personnels. Cette procédure s’accompagne d’un transfert des charges de fonctionnement du programme 105 vers le programme 185 à hauteur de 142 028 € au titre de 2013.
 
-### IMMOBILIER
-
 <!-- tableau id=p079-t590 pages=79 -->
-IMMOBILIER
+- **Titre** : IMMOBILIER
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -2789,10 +2710,8 @@ Le montant de cette dotation est lié au nombre de mouvements de personnels, ain
 
 84 % de l’enveloppe est consacrée au versement des indemnités forfaitaires de changement de résidence aux agents affectés à l’étranger ou qui, en poste à l’étranger, reçoivent une nouvelle affectation à l’étranger ou en France. 13 % de l’enveloppe globale de ces crédits financent les titres de transports liés aux voyages de mutation et aux voyages de congés des ayants droits résidents en France. Les voyages de congés des agents et de leurs ayants droits en postes et leur trajet retour vers l’administration centrale sont financés par les postes sur leurs crédits délégués. Le solde de l’enveloppe est destiné à la prise en charge du coût réel du transport des bagages des volontaires internationaux et des personnes relevant de la Convention de coopération franco-tunisienne du 29 mai 1985.
 
-### SÉCURITE À L’ÉTRANGER
-
 <!-- tableau id=p080-t371 pages=80 -->
-SÉCURITE À L’ÉTRANGER
+- **Titre** : SÉCURITE À L’ÉTRANGER
 
 |  | AE=CP |
 | --- | --- |
@@ -2814,20 +2733,16 @@ SÉCURITE À L’ÉTRANGER
 
 - Les déplacements à l’étranger des gendarmes ouvrent droit à une indemnisation de déménagement calculée en fonction de la réglementation applicable aux personnels militaires. Ces dépenses sont estimées à 2,2 M€.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p081-t304 pages=81 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses pour immobilisations corporelles de l’État | 6 555 000 | 6 555 000 |
 <!-- /tableau -->
 
-### DÉPENSES D’ÉQUIPEMENT
-
 <!-- tableau id=p081-t390 pages=81 -->
-DÉPENSES D’ÉQUIPEMENT
+- **Titre** : DÉPENSES D’ÉQUIPEMENT
 
 |  | AE=CP |
 | --- | --- |
@@ -2836,10 +2751,8 @@ DÉPENSES D’ÉQUIPEMENT
 
 Ces crédits concernent l’achat de matériels de plus de 10 000 € (groupes électrogènes) et principalement l’achat de véhicules de fonction et de service (non blindés) pour les postes. Ces crédits doivent permettre de poursuivre le rajeunissement du parc automobile afin de le doter de véhicules plus économiques et moins polluants (l’âge moyen du parc est de 6 ans). L’effort de rationalisation du parc se poursuit également avec des réductions en volume dans les postes sur-dotés. Dans ce cas, un seul véhicule sur deux radiés est remplacé.
 
-### DÉPENSES D’IMMOBILIER
-
 <!-- tableau id=p081-t527 pages=81 -->
-DÉPENSES D’IMMOBILIER
+- **Titre** : DÉPENSES D’IMMOBILIER
 
 |  | AE=CP |
 | --- | --- |
@@ -2848,10 +2761,8 @@ DÉPENSES D’IMMOBILIER
 
 Depuis le 1er janvier 2010, les dépenses d’investissement immobilier (entretien lourd), en France comme à l’Étranger, sont financées par les produits de cession immobilière alimentant le compte d’affectation spéciale « Gestion du patrimoine immobilier de l’État » - programme 723. En 2013, une enveloppe supplémentaire de 2,3 M€ est prévue compte tenu des besoins exceptionnels en crédits de maintenance pour des raisons de sécurité et du besoin de lancer des opérations urgentes, notamment au titre de la remise aux normes de sécurité.
 
-### SECURITE
-
 <!-- tableau id=p081-t677 pages=81 -->
-SECURITE
+- **Titre** : SECURITE
 
 |  | AE=CP |
 | --- | --- |
@@ -2918,10 +2829,8 @@ P309 Entretien des bâtiments de l’Etat
 <!-- p. 83 -->
 <!-- entete-page: PLF 2013 Action de la France en Europe et dans le monde ANALYSE DES COÛTS Programme n° 105 83 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p083-t147 pages=83 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -3030,10 +2939,8 @@ Le programme 105 déverse sur les autres programmes à hauteur de 246 M € dont
 
 L’action 6 « Soutien » à caractère transversal se déverse à hauteur de 51 % et l’action 7 « réseau diplomatique » déverse 21,2 % de ses crédits vers les actions des programmes 151, 185 et 209. La ventilation des crédits de Pilotage sont à la baisse de 1,7 % par rapport au PLF 2012.
 
-### VARIATION DES CRÉDITS APRÈS RETRAITEMENT CAC
-
 <!-- tableau id=p085-t348 pages=85 -->
-VARIATION DES CRÉDITS APRÈS RETRAITEMENT CAC
+- **Titre** : VARIATION DES CRÉDITS APRÈS RETRAITEMENT CAC
 
 | Programmes | Crédits directs PLF 2013 | PLF 2013 après ventilation | Variation % |
 | --- | --- | --- | --- |
@@ -3157,7 +3064,7 @@ Développer l’influence de la France à l’étranger est une composante essen
 ### INDICATEUR 1.1 : Fréquentation et efficience du site dédié à la base de connaissances produite par les services scientifiques
 
 <!-- tableau id=p091-t585 pages=91 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3189,7 +3096,7 @@ Aussi est-il raisonnable de prévoir un nombre de visites stable pour 2013 sans,
 ### INDICATEUR 1.2 : Nombre d’inscrits dans les cursus francophones
 
 <!-- tableau id=p092-t396 pages=92 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3239,7 +3146,7 @@ Les ambitions de notre pays dans le domaine de la coopération culturelle, scien
 ### INDICATEUR 2.1 : Dynamisation des ressources externes
 
 <!-- tableau id=p094-t458 pages=94 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3260,7 +3167,7 @@ Périmètre : Cet indicateur concerne les établissements en gestion directe (EG
 ### INDICATEUR 2.2 : Evaluation de la performance des opérateurs par rapport aux engagements des contrats d’objectifs et de moyens (COM) ou des contrats d’objectifs et de performance (COP)
 
 <!-- tableau id=p095-t466 pages=95 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3300,7 +3207,7 @@ Le contrat d’objectifs 2011-2013 de l’AEFE a été adopté par le conseil d�
 ### INDICATEUR 2.3 : Coût moyen par élève pour l’État (AEFE)
 
 <!-- tableau id=p096-t317 pages=96 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3343,10 +3250,8 @@ La prévision 2013-2015 tient compte du financement du surcoût des pensions civ
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p097-t254 pages=97 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3359,10 +3264,8 @@ La prévision 2013-2015 tient compte du financement du surcoût des pensions civ
 | Total |  | 82 172 206 | 525 296 800 | 140 136 422 | 747 605 428 |  |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p097-t467 pages=97 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3380,10 +3283,8 @@ La prévision 2013-2015 tient compte du financement du surcoût des pensions civ
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p098-t255 pages=98 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3396,10 +3297,8 @@ La prévision 2013-2015 tient compte du financement du surcoût des pensions civ
 | Total |  | 83 971 135 | 523 510 386 | 144 209 008 | 751 690 529 |  |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p098-t467 pages=98 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3415,10 +3314,8 @@ La prévision 2013-2015 tient compte du financement du surcoût des pensions civ
 <!-- p. 99 -->
 <!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 185 Diplomatie culturelle et d’influence 99 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p099-t237 pages=99 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -3440,10 +3337,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p100-t221 pages=100 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3456,10 +3351,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 | Total |  | 82 172 206 | 665 433 222 | 747 605 428 | 82 172 206 | 665 433 222 | 747 605 428 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p100-t471 pages=100 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2013 | Emplois (ETPT) › Effet des › corrections techniques pour 2013 | Emplois (ETPT) › Variation 2013 / 2012 | Crédits › Demandés pour 2013 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3484,10 +3377,9 @@ DÉPENSES DE PERSONNEL
 <!-- p. 101 -->
 <!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 185 Diplomatie culturelle et d’influence 101 -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p101-t149 pages=101 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p101-t149 pages=101 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3517,7 +3409,7 @@ La ventilation de la masse salariale par programme se fonde sur la répartition 
 <!-- entete-page: 102 Diplomatie culturelle et d’influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 <!-- tableau id=p102-t142 pages=102 -->
-Les coûts moyens annuels 2013 par catégorie d’emploi pour le programme 185 sont détaillés dans le tableau suivant :
+- **Titre** : Les coûts moyens annuels 2013 par catégorie d’emploi pour le programme 185 sont détaillés dans le tableau suivant :
 
 | Catégorie d’emploi | Catégorie 21 | Catégorie 22 | Coût moyen |
 | --- | --- | --- | --- |
@@ -3532,10 +3424,8 @@ Les coûts moyens annuels 2013 par catégorie d’emploi pour le programme 185 s
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p102-t498 pages=102 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | ETPT LFI 2012 | ETPT PLF 2013 |
 | --- | --- | --- |
@@ -3550,10 +3440,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Les personnels relevant des catégories G3 « CDD et volontaires internationaux » et G4 « Militaires » pouvant être affectés soit en administration centrale soit à l’étranger, il n’est pas possible de les ventiler selon cet axe de prévision. Ils sont donc inscrits par défaut dans la rubrique « Autres ».
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p102-t703 pages=102 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -3589,10 +3477,8 @@ Ces 973 ETPT, sont regroupés au sein de l’action 6 et correspondent au périm
 <!-- p. 104 -->
 <!-- entete-page: 104 Diplomatie culturelle et d’influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p104-t150 pages=104 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés, en ETP (inclus dans la plafond d'emplois) › intégralement | Effectifs gérés, en ETP (inclus dans la plafond d'emplois) › partiellement | Effectifs gérés, en ETP (inclus dans la plafond d'emplois) › Total |
 | --- | --- | --- | --- | --- |
@@ -3609,10 +3495,8 @@ Le ratio global gérants/gérés, qui s’établit à 2,28 %, fait l’objet d�
 <!-- p. 105 -->
 <!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 185 Diplomatie culturelle et d’influence 105 -->
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p105-t137 pages=105 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 |  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
@@ -3636,10 +3520,8 @@ Le ratio global gérants/gérés, qui s’établit à 2,28 %, fait l’objet d�
 
 La ligne « Autres » regroupe les dépenses liées au compte épargne temps, à la journée de carence, aux mesures de restructuration et à la variation des prestations sociales. Au cours des précédents exercices, un décalage croissant a été constaté en fin de gestion entre la répartition des crédits de titre 2 prévue en loi de finances initiale et la réalité de l’exécution. Afin de corriger cette distorsion, le PLF 2013, première annuité du budget triennal 2013-2015, intègre un rebasage des crédits par programme reposant sur l’exécution prévisionnelle 2012. Ainsi l’augmentation des crédits de titre 2 sur le périmètre du ministère entre la LFI 2012 et le PLF 2013 (y compris CAS) a notamment fait l’objet de la répartition suivante : une baisse de - 12,3 M€ sur le programme 209 et des hausses de + 32,5 M€ sur le programme 105 et de + 12 M€ sur le programme 151. Ces chiffres tiennent compte des facteurs d’évolution de la masse salariale spécifiques à l’année 2013, notamment le schéma d’emplois.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p105-t537 pages=105 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (1) | Coût de sortie (1) |
 | --- | --- | --- |
@@ -3673,10 +3555,8 @@ Pour les quatre programmes du ministère des affaires étrangères, le montant t
 
 La gestion des corps, des concours, des entrées et des sorties se faisant au niveau du ministère, le GVT est calculé pour l’ensemble des programmes du ministère. L’impact du GVT solde pour le ministère est estimé à 1,27 M€, dont 4,7 M€ de GVT positif et - 3,44 M€ de GVT négatif.
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p106-t576 pages=106 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2012 | PLF 2013 |
 | --- | --- | --- |
@@ -3693,10 +3573,8 @@ Le montant de la cotisation employeur à la Caisse nationale d’allocations fam
 <!-- p. 107 -->
 <!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 185 Diplomatie culturelle et d’influence 107 -->
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p107-t150 pages=107 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2013 |
 | --- | --- | --- |
@@ -3908,20 +3786,16 @@ Le nouvel opérateur de la mobilité étudiante étrangère en France regroupe l
 <!-- p. 114 -->
 <!-- entete-page: 114 Diplomatie culturelle et d’influence Programme n° 185 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p114-t170 pages=114 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Engagements sur années antérieures non couverts par des paiements au 31/12/2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Travaux de fin de gestion postérieurs au RAP 2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › AE LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › CP LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Évaluation des engagements non couverts par des paiements au 31/12/2012 |
 | --- | --- | --- | --- | --- |
 | 1 394 050 |  | 667 452 006 | 667 676 061 |  |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p114-t303 pages=114 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au | CP 2013 › CP demandés sur AE antérieures à 2013 | CP 2014 › Estimation des CP 2014 sur AE antérieures à 2013 | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2013 | CP au-delà de 2015 › Estimation des CP au delà de 2015 sur AE antérieures à 2013 |
 | --- | --- | --- | --- | --- |
@@ -3946,7 +3820,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 ### ACTION n° 01 Animation du réseau
 
 <!-- tableau id=p115-t213 pages=115 -->
-6,4 %
+- **Titre** : 6,4 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -3973,10 +3847,8 @@ Par ailleurs, dans le cadre des objectifs fixés pour le budget triennal 2013-20
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p116-t196 pages=116 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3987,7 +3859,7 @@ DÉPENSES DE FONCTIONNEMENT
 ### SOUS-ACTION 02 « ANIMATION DU RÉSEAU» : 3 867 895 €
 
 <!-- tableau id=p116-t331 pages=116 -->
-Le montant de la dotation prévue pour 2013 au titre de l’animation du réseau et du fonctionnement des services centraux s’établit comme suit :
+- **Titre** : Le montant de la dotation prévue pour 2013 au titre de l’animation du réseau et du fonctionnement des services centraux s’établit comme suit :
 
 | rubriques de JPE | PLF 2013 |
 | --- | --- |
@@ -4067,10 +3939,8 @@ La dotation pour frais de justice correspond à une provision permettant de couv
 
 ### SOUS-ACTION 03 : « APPUI GÉNÉRAL AU RÉSEAU » : 42 288 448 €
 
-### Dépenses de fonctionnement autres que celles de personnel
-
 <!-- tableau id=p117-t695 pages=117 -->
-Dépenses de fonctionnement autres que celles de personnel
+- **Titre** : Dépenses de fonctionnement autres que celles de personnel
 
 | rubriques de JPE | PLF 2013 |
 | --- | --- |
@@ -4097,10 +3967,8 @@ Ces crédits contribueront à accompagner les postes dans la mise en œuvre des 
 
 Il s’agit en particulier de dépenses liées au déménagement et à l’aménagement des espaces des établissements, à leur informatisation et au financement de départs volontaires des agents de droit local (ADL). Ceux-ci sont négociés dans le cadre de plans de restructuration destinés à pérenniser certains dispositifs en assurant une meilleure adéquation entre les missions et les ressources.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p118-t664 pages=118 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4124,10 +3992,8 @@ Le soutien apporté par les SCAC aux alliances françaises locales, au titre de 
 
 ### COÛTS SYNTHÉTIQUES
 
-### ELEMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p119-t388 pages=119 -->
-ELEMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ELEMENTS DE LA DÉPENSE PAR NATURE
 
 | Sous-action |  | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -4145,7 +4011,7 @@ ELEMENTS DE LA DÉPENSE PAR NATURE
 ### ACTION n° 02 Coopération culturelle et promotion du français
 
 <!-- tableau id=p119-t566 pages=119 -->
-10,3 %
+- **Titre** : 10,3 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -4182,10 +4048,8 @@ Le développement des technologies numériques et d’Internet constitue l’une
 
 Les Instituts français et les Alliances françaises à l’étranger contribuent de manière essentielle à l’influence de la France. Ils participent à la modernisation de l’image de sa culture, de son économie et de sa société en lien avec des partenaires locaux. Cette action est développée en particulier dans les pays émergents où la culture française demeure finalement mal connue notamment dans ses expressions contemporaines. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p120-t580 pages=120 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4227,10 +4091,8 @@ Soutien aux actions de coopération : (1 309 493 €)
 
 Cette rubrique permet essentiellement d’apporter un soutien logistique à l’organisation d’événements culturels. Une description de l’utilisation de ces crédits est présentée dans la partie « éléments synthétiques transversaux ».
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p121-t528 pages=121 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4307,10 +4169,8 @@ Le MAE subventionne en particulier des associations professionnelles dans le dom
 
 D’autres subventions ou commandes correspondent à des opérations ponctuelles mises en œuvre par les services centraux ou par les SCAC. Elles visent à renforcer la présence et la visibilité des artistes français à l’étranger et se traduisent par l’organisation de salons, d’expositions, de festivals, etc. Enfin, le développement de partenariats avec les acteurs locaux constitue une autre composante de la politique culturelle extérieure. Parmi les organismes et événements qui seront subventionnés en 2013 dans le cadre de la diffusion culturelle figurent notamment : - Marseille Provence 2013 (la cité phocéenne sera capital de la culture l’année prochaine ; environ 400 événements sont organisés : expositions, concerts, parcours artistiques etc.) ; - La fondation Anna Lindh œuvrant en faveur du rapprochement des populations des deux côtés de la Méditerranée en vue d’améliorer le respect mutuel entre les cultures ; - La commission franco-québécoise sur les lieux de mémoire communs. COÛTS SYNTHÉTIQUES
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p123-t678 pages=123 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Sous-action |  | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -4332,7 +4192,7 @@ D’autres subventions ou commandes correspondent à des opérations ponctuelles
 ### ACTION n° 03 Enjeux globaux
 
 <!-- tableau id=p124-t183 pages=124 -->
-1,3 %
+- **Titre** : 1,3 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -4367,10 +4227,8 @@ Enfin, la défense des droits des femmes et de l’égalité femmes-hommes est u
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p125-t322 pages=125 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4381,10 +4239,8 @@ Soutien aux actions de coopération : (254 445 €) Les crédits de soutien aux 
 
 Une description de leur utilisation est présentée dans la partie « coûts synthétiques transversaux ».
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p125-t496 pages=125 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4419,7 +4275,7 @@ Les autres moyens bilatéraux d’influence permettent de réaliser des interven
 ### ACTION n° 04 Attractivité et recherche
 
 <!-- tableau id=p126-t555 pages=126 -->
-14,2 %
+- **Titre** : 14,2 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -4471,10 +4327,8 @@ Plusieurs instruments permettent à la France d’être un acteur important dans
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p128-t196 pages=128 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4483,10 +4337,8 @@ DÉPENSES DE FONCTIONNEMENT
 | Total | 10 171 703 | 10 171 703 |
 <!-- /tableau -->
 
-### SOUS-ACTION 01 « ATTRACTIVITÉ ET ENSEIGNEMENT SUPÉRIEUR » : 4 394 411 €
-
 <!-- tableau id=p128-t320 pages=128 -->
-SOUS-ACTION 01 « ATTRACTIVITÉ ET ENSEIGNEMENT SUPÉRIEUR » : 4 394 411 €
+- **Titre** : SOUS-ACTION 01 « ATTRACTIVITÉ ET ENSEIGNEMENT SUPÉRIEUR » : 4 394 411 €
 
 | rubriques de JPE | PLF 2013 |
 | --- | --- |
@@ -4527,10 +4379,8 @@ Soutien aux actions de coopération : (176 386 €) Ces crédits sont destinés 
 <!-- p. 129 -->
 <!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 185 Diplomatie culturelle et d’influence 129 -->
 
-### SOUS-ACTION 02 « RECHERCHE SCIENTIFIQUE » : 5 777 292 €
-
 <!-- tableau id=p129-t140 pages=129 -->
-SOUS-ACTION 02 « RECHERCHE SCIENTIFIQUE » : 5 777 292 €
+- **Titre** : SOUS-ACTION 02 « RECHERCHE SCIENTIFIQUE » : 5 777 292 €
 
 | rubriques de JPE | PLF 2012 |
 | --- | --- |
@@ -4544,10 +4394,8 @@ Soutien aux actions de coopération : (289 097 €) Cette rubrique permet de sou
 
 Ces crédits servent à financer l’intégralité des dépenses de fonctionnement, hors programmes de recherche, des 27 IFRE, soit une dotation moyenne de 203 266 € par institut.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p129-t384 pages=129 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4556,10 +4404,8 @@ DÉPENSES D’INTERVENTION
 | Total | 95 999 242 | 95 999 242 |
 <!-- /tableau -->
 
-### SOUS-ACTION 01 « ATTRACTIVITÉ ET ENSEIGNEMENT SUPÉRIEUR » : 67 601 889 €
-
 <!-- tableau id=p129-t495 pages=129 -->
-SOUS-ACTION 01 « ATTRACTIVITÉ ET ENSEIGNEMENT SUPÉRIEUR » : 67 601 889 €
+- **Titre** : SOUS-ACTION 01 « ATTRACTIVITÉ ET ENSEIGNEMENT SUPÉRIEUR » : 67 601 889 €
 
 | rubriques de JPE | PLF 2013 |
 | --- | --- |
@@ -4592,10 +4438,8 @@ Dotations pour opérations aux EAF et aux établissements de recherche : (2 374 
 
 Ces crédits sont destinés à renforcer l’attractivité universitaire de la France par l’intermédiaire de contributions aux réseaux universitaires bilatéraux (universités franco-allemande, université française en Arménie, université Saint-Joseph au Liban, université des Sciences et des Technologies de Hanoi au Vietnam) et par le soutien aux formations supérieures délocalisées, en Russie et au Brésil, par exemple. Ainsi, en 2012, l’Université franco-allemande (UFA) a été financée à hauteur de 2 950 000 €. Cette subvention lui permet de promouvoir les relations et les échanges entre les établissements d’enseignement supérieur français et allemands, notamment à travers l’octroi de bourses (2 475 boursiers pour 2010-2011).
 
-### SOUS-ACTION 02 « RECHERCHE SCIENTIFIQUE » : 28 397 353 €
-
 <!-- tableau id=p130-t478 pages=130 -->
-SOUS-ACTION 02 « RECHERCHE SCIENTIFIQUE » : 28 397 353 €
+- **Titre** : SOUS-ACTION 02 « RECHERCHE SCIENTIFIQUE » : 28 397 353 €
 
 | rubriques de JPE | PLF 2013 |
 | --- | --- |
@@ -4626,10 +4470,8 @@ Cette dotation permet de mobiliser des financements dans le cadre de partenariat
 
 Ces crédits sont utilisés par les services de l’administration centrale, les Services de coopération et d’action culturelle (SCAC) et les Services scientifiques et technologiques (SST) sous forme de subventions versées à des acteurs dans le domaine de la coopération scientifique tel que le Centre Franco-Indien pour la promotion de la recherche avancée (CEFIPRA) en Inde par exemple. Cette rubrique comprend par ailleurs les crédits destinés à la mise en place de partenariats pour la coopération scientifique et universitaire. Par exemple, le programme ARCUS constitue une action spéciale de coopération décentralisée avec les régions en direction de pays partenaires stratégiques. Créé en 2005 par le MAE, le programme ARCUS soutient des offres de formation supérieure et de recherche. Il est destiné à de groupements scientifiques régionaux en coopération avec certains pays partenaires stratégiques (Russie, Inde, Chine, pays du pourtour méditerranéen, Afrique du Sud, pays d’Amérique latine, pays du sud-est asiatique) ou de nouveaux États membres de l’Union européenne. Ce partenariat labellise des projets pluridisciplinaires pour une durée de 3 ans, après une évaluation conduite par la mission d’expertise du ministère de l’Enseignement supérieur et de la recherche. Ces projets sont financés à hauteur d’environ 500 000€ sur le principe du partage des coûts avec les régions. Les autres moyens bilatéraux d’influence regroupent aussi les contributions à la mise en place de partenariats d’évaluation et de pilotage de la coopération scientifique tels que le programme COFECUB avec le Brésil ou le programme ECOS avec les pays d’Amérique du Sud. COÛTS SYNTHÉTIQUES
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p131-t625 pages=131 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Sous-action |  | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -4651,7 +4493,7 @@ Ces crédits sont utilisés par les services de l’administration centrale, les
 ### ACTION n° 05 Agence pour l’enseignement français à l’étranger
 
 <!-- tableau id=p132-t159 pages=132 -->
-56,8 %
+- **Titre** : 56,8 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -4673,10 +4515,8 @@ Le Plan d’orientation stratégique (2010-2013) et le Contrat d’objectifs (20
 
 La priorité donnée à l’éducation par le président de la République se traduit par le renforcement des moyens accordés à l’agence. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p132-t556 pages=132 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4701,7 +4541,7 @@ Le budget de l’AEFE est présenté en détail dans la partie « Opérateurs »
 ### ACTION n° 06 Dépenses de personnel concourant au programme "Diplomatie culturelle et d’influence"
 
 <!-- tableau id=p133-t316 pages=133 -->
-11 %
+- **Titre** : 11 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -4714,10 +4554,8 @@ Le budget de l’AEFE est présenté en détail dans la partie « Opérateurs »
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p134-t203 pages=134 -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4729,10 +4567,8 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p134-t405 pages=134 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT rémunérés par ce programme | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › dont | LFI 2012 › ETPT rémunérés par ce programme | LFI 2012 › ETP rémunérés par les opérateurs › sous | LFI 2012 › ETP rémunérés par les opérateurs › hors | LFI 2012 › ETP rémunérés par les opérateurs › dont | PLF 2013 › ETPT rémunérés par ce programme | PLF 2013 › ETP rémunérés par les opérateurs › sous | PLF 2013 › ETP rémunérés par les opérateurs › hors | PLF 2013 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4746,16 +4582,14 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 
 (1)  La réalisation 2011 reprend la présentation du RAP 2011. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p134-t619 pages=134 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 | LFI 2012* › Emplois sous plafond en ETP | Solde des transferts T2/T3 | Solde des transferts internes | Solde des transferts externes | Corrections techniques | Solde net des créations ou suppressions d'emplois | PLF 2013 › Emplois sous plafond en ETP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 6 767 | -6 | \+25 |  |  | -8 | 6 778 |
 
-* Plafond voté en LFI 2012 ou le cas échéant en LFR
+- **Note** : * Plafond voté en LFI 2012 ou le cas échéant en LFR
 <!-- /tableau -->
 
 <!-- p. 135 -->
@@ -4813,10 +4647,9 @@ Le montant de la dotation du ministère des Affaires étrangères à l’Agence 
 <!-- p. 137 -->
 <!-- entete-page: PLF 2013 Diplomatie culturelle et d’influence OPÉRATEURS Programme n° 185 137 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p137-t144 pages=137 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p137-t144 pages=137 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2011 › Autorisations d’engagement | Réalisation 2011 › Crédits de paiement | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4833,7 +4666,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET PRÉVISIONNEL 2012 DE L’OPÉRATEUR
 
 <!-- tableau id=p137-t374 pages=137 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2011 (1) | Budget prévisionnel 2012 | Produits | Compte financier 2011 (1) | Budget prévisionnel 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -4850,7 +4683,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p137-t564 pages=137 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2011 (1) | Budget prévisionnel 2012 | Ressources | Compte financier 2011 (1) | Budget prévisionnel 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -4875,8 +4708,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p138-t384 pages=138 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p138-t384 pages=138 -->
+- **Titre** : Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -4888,10 +4722,8 @@ Avertissement : Les dépenses 2012 présentées par destination n’incluent pas
 
 Le programme 151 regroupe les dépenses d’aides à la scolarité. Les charges de fonctionnement des services chargés d’instruire les dossiers d’aide sont supportées par le programme 185. Le financement des « bourses Excellence-Major » s’effectue en totalité, depuis 2011, à partir des crédits du programme 185 (au lieu du programme 209 précédemment). Cette dépense s’élève à 3,549 M€ en 2012.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p138-t566 pages=138 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2011 (1) | LFI 2012 | PLF 2013 |
 | --- | --- | --- | --- |
@@ -4963,10 +4795,9 @@ SCSP versée à Campus France inscrite en PLF 2013 est de 1 900 000 € (AE et C
 
 - à l’action 02 « Coopération bilatérale », du programme 209 « Solidarité à l’égard des pays en développement », au sein de laquelle le montant des bourses et échanges d’expertise est estimé à 9 966 727 € (AE et CP) en PLF 2013.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p140-t495 pages=140 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p140-t495 pages=140 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2011 › Autorisations d’engagement | Réalisation 2011 › Crédits de paiement | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5001,7 +4832,7 @@ La subvention pour charges de service public de l’EPIC Campus France sur le pr
 ### BUDGET PRÉVISIONNEL 2012 DE L’OPÉRATEUR
 
 <!-- tableau id=p141-t340 pages=141 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2011 (1) | Budget prévisionnel 2012 | Produits | Compte financier 2011 (1) | Budget prévisionnel 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -5018,7 +4849,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p141-t530 pages=141 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2011 (1) | Budget prévisionnel 2012 | Ressources | Compte financier 2011 (1) | Budget prévisionnel 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -5041,8 +4872,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p142-t195 pages=142 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p142-t195 pages=142 -->
+- **Titre** : Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -5051,10 +4883,8 @@ Avertissement : Les dépenses 2012 présentées par destination n’incluent pas
 
 Les charges non décaissables (compte 68) ont été déduites du fonctionnement pour un montant de 1 411 K€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p142-t294 pages=142 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2011 (1) | LFI 2012 | PLF 2013 |
 | --- | --- | --- | --- |
@@ -5114,10 +4944,9 @@ L’Institut français est rattaché :
 
 - et, d’autre part, à l’action 6 « Action culturelle internationale » du programme 224 « Transmission des savoirs et démocratisation de la culture », pour laquelle la dotation inscrite en PLF 2013 au titre des transferts versés à l'Institut français est de 1 360 000 € (en AE et CP). L’Institut français participe à la réalisation de l’objectif 1 « renforcer l’influence de la France en Europe et dans le monde » et de l’objectif 2 « améliorer le pilotage et l’efficience dans la gestion des crédits » du programme 185.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p144-t308 pages=144 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p144-t308 pages=144 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2011 › Autorisations d’engagement | Réalisation 2011 › Crédits de paiement | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5140,7 +4969,7 @@ La baisse de 4,7 M€ de la subvention du MAE sur le programme 185 entre la LFI 
 ### BUDGET PRÉVISIONNEL 2012 DE L’OPÉRATEUR
 
 <!-- tableau id=p144-t612 pages=144 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2011 (1) | Budget prévisionnel 2012 | Produits | Compte financier 2011 (1) | Budget prévisionnel 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -5160,7 +4989,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLF 2013 Diplomatie culturelle et d’influence OPÉRATEURS Programme n° 185 145 -->
 
 <!-- tableau id=p145-t131 pages=145 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2011 (1) | Budget prévisionnel 2012 | Ressources | Compte financier 2011 (1) | Budget prévisionnel 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -5180,8 +5009,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p145-t499 pages=145 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p145-t499 pages=145 -->
+- **Titre** : Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -5190,10 +5020,8 @@ Avertissement : Les dépenses 2012 présentées par destination n’incluent pas
 
 Les charges non décaissables (compte 68) ont été déduites du fonctionnement pour un montant de 1 179 K€.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p145-t611 pages=145 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2011 (1) | LFI 2012 | PLF 2013 |
 | --- | --- | --- | --- |
@@ -5275,10 +5103,8 @@ développement
 <!-- p. 148 -->
 <!-- entete-page: 148 Diplomatie culturelle et d’influence Programme n° 185 ANALYSE DES COÛTS PLF 2013 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p148-t147 pages=148 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -5343,10 +5169,8 @@ Les travaux conduisent à la répartition d’une quote-part des crédits des ac
 
 Le programme 185 reçoit ainsi 45,7 M€ du programme 105 ; Le programme 185 reçoit ainsi 0,6 M€ du programme 151. Le programme 185 déverse ainsi 3,6 M€ sur le programme 105 ; Le programme 185 déverse ainsi 0,2 M€ sur le programme 151 ; Le programme 185 déverse ainsi 1,5 M€ sur le programme 209.
 
-### VARIATION DES CRÉDITS APRES RETRAITEMENT CAC
-
 <!-- tableau id=p149-t615 pages=149 -->
-VARIATION DES CRÉDITS APRES RETRAITEMENT CAC
+- **Titre** : VARIATION DES CRÉDITS APRES RETRAITEMENT CAC
 
 | Programmes | Crédits directs PLF 2013 | PLF 2013 après ventilation | Variation % |
 | --- | --- | --- | --- |
@@ -5431,7 +5255,7 @@ Les volumes en jeu ont justifié la création d’un outil informatique de suivi
 ### INDICATEUR 1.1 : Délais de traitement des documents administratifs et des demandes de titres
 
 <!-- tableau id=p155-t378 pages=155 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 | indicateur de la mission | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5454,7 +5278,7 @@ Visas Le délai moyen de délivrance des visas de court séjour correspond à la
 ### INDICATEUR 1.2 : Coût par type de document
 
 <!-- tableau id=p156-t356 pages=156 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5486,7 +5310,7 @@ L’indicateur relatif à l’exploitation des actes établis est toujours calcu
 ### INDICATEUR 1.3 : Nombre de documents délivrés par ETPT
 
 <!-- tableau id=p157-t316 pages=157 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5507,10 +5331,8 @@ Précisions méthodologiques
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p158-t254 pages=158 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5520,10 +5342,8 @@ Précisions méthodologiques
 | Total |  | 212 494 967 | 14 361 800 | 130 112 000 | 356 968 767 | 769 900 |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p158-t413 pages=158 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5538,10 +5358,8 @@ Précisions méthodologiques
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p159-t255 pages=159 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5551,10 +5369,8 @@ Précisions méthodologiques
 | Total |  | 200 450 297 | 22 282 727 | 145 666 700 | 368 399 724 | 2 255 000 |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p159-t413 pages=159 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5567,10 +5383,8 @@ Précisions méthodologiques
 <!-- p. 160 -->
 <!-- entete-page: 160 Français à l’étranger et affaires consulaires Programme n° 151 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p160-t237 pages=160 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -5593,10 +5407,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p161-t221 pages=161 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5606,10 +5418,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 | Total |  | 212 494 967 | 144 473 800 | 356 968 767 | 212 494 967 | 144 473 800 | 356 968 767 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p161-t400 pages=161 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2013 | Emplois (ETPT) › Effet des › corrections techniques pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés pour 2013 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5635,10 +5445,9 @@ DÉPENSES DE PERSONNEL
 <!-- p. 162 -->
 <!-- entete-page: 162 Français à l’étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p162-t137 pages=162 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p162-t137 pages=162 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5671,7 +5480,7 @@ La ventilation de la masse salariale par programme se fonde sur la répartition 
 <!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et affaires consulaires 163 -->
 
 <!-- tableau id=p163-t143 pages=163 -->
-Les coûts moyens annuels 2013 par catégorie d’emploi pour le programme 151 sont détaillés dans le tableau suivant :
+- **Titre** : Les coûts moyens annuels 2013 par catégorie d’emploi pour le programme 151 sont détaillés dans le tableau suivant :
 
 | Catégorie d’emploi | Catégorie 21 | Catégorie 22 | Coût moyen |
 | --- | --- | --- | --- |
@@ -5688,10 +5497,8 @@ hors transferts en provenance d’autres ministères) La rémunération des expa
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p163-t520 pages=163 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | ETPT LFI 2012 | ETPT PLF 2013 |
 | --- | --- | --- |
@@ -5706,10 +5513,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Les personnels relevant des catégories G3 « CDD et volontaires internationaux » et G4 « Militaires » pouvant être affectés soit en administration centrale soit à l’étranger, il n’est pas possible de les ventiler selon cet axe de prévision. Ils sont donc inscrits par défaut dans la rubrique « Autres ».
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p163-t738 pages=163 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -5727,10 +5532,8 @@ Les emplois des actions « Offre d’un service public de qualité aux Français
 
 a. Sécurité des Français établis ou de passage à l'étranger : les services consulaires sont en charge de toutes les questions relatives à la protection et la sécurité des personnes sur le terrain, en liaison avec l’action du centre de crise. b. Fourniture de services administratifs aux Français de l’étranger : plus de 1.600.000 personnes sont inscrites au registre mondial des Français établis hors de France, sur environ deux millions de Français résidant à l’étranger. Chaque année, 190 000 passeports, 90 000 cartes nationales d’identité et plus de 2 millions de documents d'état civil sont établis ou délivrés. Les consulats assurent également l’inscription sur les listes électorales, l'organisation des élections, les affaires notariales hors UE, le recensement des jeunes et l'organisation des journées de défense et citoyenneté. c. Aide sociale en faveur de certains de nos compatriotes à l'étranger, à travers les comités consulaires pour la protection et l’action sociale et aux Français de passage en difficulté. d. A travers les comités consulaires pour l'emploi et la formation professionnelle, les consulats peuvent aussi aider nos compatriotes à trouver un emploi ou à obtenir une formation professionnelle. e. Outre ces activités de services, les consulats ont une importante fonction d'analyse et d'influence : contacts étroits avec les autorités politiques, les acteurs économiques, culturels et sociaux des pays de résidence, sous l'autorité des ambassadeurs. 2) Les effectifs qui concourent à l’action 02 « Accès des élèves français au réseau AEFE » sont intégrés à l’action 01 dans la mesure où les agents en charge du traitement des dossiers d’attribution de bourses scolaires et de prise en charge des frais de scolarité sont polyvalents. 3) L’activité d’instruction et de délivrance des visas concerne plus de 2 400 000 demandes de visas qui sont instruites chaque année : activité d'instruction des dossiers pour les postes consulaires, de conseil aux postes, de gestion des recours et de participation à l’élaboration des normes.
 
-### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p164-t656 pages=164 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios gestionnaires / effectifs gérés ETP | Ratios gestionnaires / effectifs gérés ETP | Effectifs gérés, en ETP (inclus dans le plafond d'emplois) › Intégralement | Effectifs gérés, en ETP (inclus dans le plafond d'emplois) › Partiellement | Effectifs gérés, en ETP (inclus dans le plafond d'emplois) › Total |
 | --- | --- | --- | --- | --- |
@@ -5747,10 +5550,8 @@ INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 Le ratio global gérants/gérés, qui s’établit à 2,28 %, fait l’objet d’une méthodologie commune à tous les ministères. La gestion administrative des agents du ministère des affaires étrangères est très centralisée et s’opère par corps et par catégorie du plafond d’emplois ministériel. Tous les gestionnaires appartiennent au programme 105. Les effectifs gérés se répartissent entre tous les programmes. Il n’est donc pas pertinent de distinguer un ratio différent pour chaque programme. Aussi les ratios ci-dessus s’appliquent-ils à l’ensemble du plafond d’emplois ministériel. Le périmètre des effectifs gestionnaires est limité à la direction des ressources humaines (DRH) en centrale. A l’étranger, seuls quelques actes de gestion courante des agents expatriés sont assurés, ainsi que la gestion des effectifs de recrutement local, par des agents dont la gestion administrative ne constitue le plus souvent qu’une fraction du travail. Les effectifs consacrés au pilotage et à la politique des compétences correspondent à la sous-direction de la politique des ressources humaines. Les effectifs consacrés aux conditions de travail sont ceux de la mission pour l’action sociale (MAS). Les effectifs organisant la formation sont ceux du département de la formation et de l’Institut de formation aux affaires administratives et consulaires. Les autres agents de la DRH sont rassemblés dans les effectifs administrant et gérant. Le périmètre des effectifs partiellement gérés comprend les militaires hors budget et les policiers, gérés dans le cadre d’une convention de délégation de gestion avec les ministères de la défense et de l’intérieur. Dans ces deux cas, la gestion statutaire et une part significative de l’affectation sont assurées par les ministères d’origine. Les autres agents, détachés sur emploi ou sur contrat, nécessitent également la prise d’actes de gestion courante, même s’ils demeurent, pour leur gestion, rattachés à leur administration d’origine. Enfin, la gestion administrative des agents assurée par les gestionnaires concerne également des agents hors plafond d’emplois : ainsi, à la date du 1er août 2012, le MAE comptait 252 agents en disponibilité, 158 agents affectés dans des services extérieurs dans le cadre de conventions de délégation de gestion (secrétariat général de l’immigration et de l’intégration, AEFE, SFACT), 102 détachés sortants, 54 agents mis à disposition d’autres ministères, 10 agents en congés formation, 28 en congé parental, 32 en congés de longue durée et 1 agent en congé sans traitement. Ces agents suscitent tous une activité de gestion administrative et statutaire, ceux qui sont affectés au secrétariat général de l’immigration et de l’intégration génèrent également au ministère des affaires étrangères des activités d’affectation. Toutes les données sont exprimées en ETP.
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p165-t662 pages=165-166 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 |  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
@@ -5777,10 +5578,8 @@ Le ratio global gérants/gérés, qui s’établit à 2,28 %, fait l’objet d�
 
 La ligne « Autres » regroupe les dépenses liées au compte épargne temps, à la journée de carence, aux mesures de restructuration et à la variation des prestations sociales. Au cours des précédents exercices, un décalage croissant a été constaté en fin de gestion entre la répartition des crédits de titre 2 prévue en loi de finances initiale et la réalité de l’exécution. Afin de corriger cette distorsion, le PLF 2013, première annuité du budget triennal 2013-2015, intègre un rebasage des crédits par programme reposant sur l’exécution prévisionnelle 2012. Ainsi l’augmentation des crédits de titre 2 sur le périmètre du ministère entre la LFI 2012 et le PLF 2013 (y compris CAS) a notamment fait l’objet de la répartition suivante : une baisse de - 12,3 M€ sur le programme 209 et des hausses de + 32,5 M€ sur le programme 105 et de + 12 M€ sur le programme 151. Ces chiffres tiennent compte des facteurs d’évolution de la masse salariale spécifiques à l’année 2013, notamment le schéma d’emplois.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p166-t429 pages=166 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (1) | Coût de sortie (1) |
 | --- | --- | --- |
@@ -5814,10 +5613,8 @@ La gestion des corps, des concours, des entrées et des sorties se faisant au ni
 
 L’impact du GVT solde pour le ministère est estimé à + 1,27 M€, dont + 4,7 M€ de GVT positif et - 3,44 M€ de GVT négatif.
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p167-t502 pages=167 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2012 | PLF 2013 |
 | --- | --- | --- |
@@ -5838,10 +5635,8 @@ Le montant de la contribution employeur au compte d’affectation spéciale « P
 <!-- p. 168 -->
 <!-- entete-page: 168 Français à l’étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p168-t150 pages=168 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2013 |
 | --- | --- | --- |
@@ -5867,10 +5662,8 @@ L’intégralité des crédits d’action sociale pour le périmètre du minist�
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2012
-
 <!-- tableau id=p169-t196 pages=169 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2012
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2012
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5929,10 +5722,8 @@ AE nouvelles en 2013
 
 Totaux 144 473 800 5 196 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
-
 <!-- tableau id=p169-t500 pages=169 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5949,7 +5740,7 @@ Le montant de 5 196 € correspond à des prestations effectuées pour la Maison
 ### ACTION n° 01 Offre d’un service public de qualité aux Français à l’étranger
 
 <!-- tableau id=p170-t213 pages=170 -->
-56,4 %
+- **Titre** : 56,4 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -5965,10 +5756,8 @@ Les dépenses de l’action 01 « Offre d’un service public de qualité aux Fr
 
 - 14 900 € pour la Maison des Français de l’étranger : ces crédits proviennent du renouvellement des abonnements au Comité d’informations médicales (CIMED), soit 9 450 €, et de la participation au Colloque du CIMED (chèques libellés par les participants à l’ordre du Trésor Public), soit 5 450 €. Cette estimation est basée sur les données de l’année 2011. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p170-t709 pages=170 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5978,10 +5767,8 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- p. 171 -->
 <!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 151 Français à l’étranger et affaires consulaires 171 -->
 
-### SOUS-ACTION 01 : SERVICES PUBLICS ADMINISTRATIFS OFFERTS AUX FRANÇAIS
-
 <!-- tableau id=p171-t137 pages=171 -->
-SOUS-ACTION 01 : SERVICES PUBLICS ADMINISTRATIFS OFFERTS AUX FRANÇAIS
+- **Titre** : SOUS-ACTION 01 : SERVICES PUBLICS ADMINISTRATIFS OFFERTS AUX FRANÇAIS
 
 | Activité | + | Unité | Volume | Dotation 2013 › AE=CP (en €) |
 | --- | --- | --- | --- | --- |
@@ -6056,10 +5843,8 @@ Pour 2013, il est prévu d’engager des dépenses à hauteur de 1 360 000 € c
 <!-- p. 174 -->
 <!-- entete-page: 174 Français à l’étranger et affaires consulaires Programme n° 151 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p174-t178 pages=174 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6070,10 +5855,8 @@ DÉPENSES D’INTERVENTION
 
 ### SOUS-ACTION 02 : SERVICES PUBLICS ADMINISTRATIFS OFFERTS AUX FRANÇAIS
 
-### d. Pôle social
-
 <!-- tableau id=p174-t312 pages=174 -->
-d. Pôle social
+- **Titre** : d. Pôle social
 
 | Activité | Unité | Volume | Dotation 2013 en AE=CP |
 | --- | --- | --- | --- |
@@ -6150,7 +5933,7 @@ Dans ce contexte, le MAE doit rester vigilant, notamment vis-à-vis des opérati
 - Subventions aux centres médico-sociaux : 279 000 € La dotation de 279 000 € permettra le versement de subventions à 15 centres médico-sociaux situés dans des pays très démunis en Afrique et dans l’Océan Indien. L’objectif de ces centres médico-sociaux (services intégrés aux postes ou associations de droit local) est de renforcer la sécurité sanitaire de nos compatriotes résidant dans des pays où les structures locales ne permettent pas d’assurer les soins de la vie quotidienne et la préparation d'évacuations sanitaires dans des conditions satisfaisantes. ACTION n° 02 Accès des élèves français au réseau AEFE
 
 <!-- tableau id=p176-t661 pages=176 -->
-30,9 %
+- **Titre** : 30,9 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -6165,10 +5948,8 @@ En raison de la suppression de la prise en charge partielle, sans condition de r
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p177-t193 pages=177 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6192,7 +5973,7 @@ La suppression de la PEC ne constitue que la première étape d’une réforme p
 Ce projet, qui fera l’objet d’une concertation avec l’ensemble des partenaires concernés et d’un dialogue avec les parlementaires, a pour objectif la mise en place, dans le cadre des dotations budgétaires arrêtées sur la période 2013-2015, d’un nouveau système de bourses devant entrer en vigueur pour l’année scolaire 2013/2014 du « rythme nord » et 2014 du « rythme sud ». ACTION n° 03 Instruction des demandes de visa
 
 <!-- tableau id=p177-t648 pages=177 -->
-12,7 %
+- **Titre** : 12,7 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -6207,10 +5988,8 @@ L’action 03 « Instruction des demandes de visa » porte les crédits de titre
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p178-t221 pages=178 -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -6266,10 +6045,8 @@ développement
 <!-- p. 180 -->
 <!-- entete-page: 180 Français à l’étranger et affaires consulaires Programme n° 151 ANALYSE DES COÛTS PLF 2013 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p180-t171 pages=180 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -6354,10 +6131,8 @@ Le programme 151 déverse ainsi 10,7 M€ sur le programme 105 ; Le programme 15
 
 La ventilation des crédits de Pilotage sont à la baisse de 0,5 M€ par rapport au PLF 2012.
 
-### VENTILATION DES CRÉDITS APRÈS RETRAITEMENT CAC
-
 <!-- tableau id=p182-t219 pages=182 -->
-VENTILATION DES CRÉDITS APRÈS RETRAITEMENT CAC
+- **Titre** : VENTILATION DES CRÉDITS APRÈS RETRAITEMENT CAC
 
 | Programmes | Crédits directs PLF 2013 | PLF 2013 après ventilation | Variation % |
 | --- | --- | --- | --- |

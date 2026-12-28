@@ -206,7 +206,7 @@ Majorations de rentes, Dotation en capital du MES et Recapitalisation de Dexia a
 ### 2 - Aperçu général de l’exécution 2012
 
 <!-- tableau id=p009-t282 pages=9 -->
-L’exécution de la mission Engagements financiers de l’Etat sur l’exercice 2012 s’établit comme suit en crédits de paiement.
+- **Titre** : L’exécution de la mission Engagements financiers de l’Etat sur l’exercice 2012 s’établit comme suit en crédits de paiement.
 
 | Crédits de paiement (CP) en M€ | PGM 117 | PGM 114 | PGM 145 | PGM 168 | PGM 336 | PGM 339 | Mission |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -226,7 +226,7 @@ Source : direction générale du Trésor
 ### 3 - Examen de la trajectoire pluriannuelle
 
 <!-- tableau id=p009-t485 pages=9 -->
-Sur la période 2008 – 2012, l’exécution des programmes composant la mission Engagements financiers de l’Etat a évolué comme suit en crédits de paiement :
+- **Titre** : Sur la période 2008 – 2012, l’exécution des programmes composant la mission Engagements financiers de l’Etat a évolué comme suit en crédits de paiement :
 
 | Crédits de paiement (CP) en M€ | PGM 117 | PGM 114 | PGM 145 | PGM 168 | PGM 336 | PGM 339 | Mission |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -235,9 +235,9 @@ Sur la période 2008 – 2012, l’exécution des programmes composant la missio
 | Exécution 2010 | 40 503 | 111,1 | 1 337,5 | 204,1 | n/a | n/a | 42 155,7 |
 | Exécution 2011 | 46 256 | 598,6 | 697,0 | 194,7 | n/a | n/a | 47 746,3 |
 | Exécution 2012 | 46 303 | 121,8 | 653,8 | 183,3 | 6 523,5 | 2 585,0 | 56 370,1 |
-<!-- /tableau -->
 
-Source : direction générale du Trésor
+- **Source** : direction générale du Trésor
+<!-- /tableau -->
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
@@ -267,10 +267,8 @@ La charge de la dette de l’Etat s’est élevée en 2012 à 46,303 Md€, soit
 
 La charge de la dette a fait l’objet de trois révisions à la baisse en loi de finances rectificative. Ces révisions ont porté sur un total de 2,4 Md€.
 
-#### Aperçu général de l'exécution 2012 (AE=CP) en €
-
 <!-- tableau id=p011-t432 pages=11 -->
-Aperçu général de l'exécution 2012 (AE=CP) en €
+- **Titre** : Aperçu général de l'exécution 2012 (AE=CP) en €
 
 |  | Programme Charge de la dette et trésorerie de l'Etat | Action › n° 1 › Dette négociable | Action › n° 2 › Dette non négociable | Action › n° 3 › Trésorerie de l’Etat |
 | --- | --- | --- | --- | --- |
@@ -297,10 +295,8 @@ Le dispositif d’analyse de la performance du programme 117 est en tout point i
 
 MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 13
 
-#### Les indicateurs de performance du programme
-
 <!-- tableau id=p013-t182 pages=13 -->
-Les indicateurs de performance du programme
+- **Titre** : Les indicateurs de performance du programme
 
 | Objectif | Indicateur › N° | Indicateur › Intitulé | Cibles › 2010 | Cibles › 2011 | Cibles › 2012 | Résultats › 2010 | Résultats › 2011 | Résultats › 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -320,7 +316,7 @@ Les indicateurs de performance du programme
 <!-- p. 14 -->
 
 <!-- tableau id=p014-t146 pages=14 -->
-14 COUR DES COMPTES
+- **Titre** : 14 COUR DES COMPTES
 
 | Objectif | Indicateur › N° | Indicateur › Intitulé | Cibles › 2010 | Cibles › 2011 | Cibles › 2012 | Résultats › 2010 | Résultats › 2011 | Résultats › 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -390,7 +386,7 @@ L’action n°05 autres garanties regroupe, quant à elle, les dispositifs qui n
 ### 1 - L’exécution des crédits en 2012
 
 <!-- tableau id=p019-t228 pages=19 -->
-Entre 2008 et 2012, l’exécution du programme 114 – Appels en garantie de l’Etat s’est établie comme suit :
+- **Titre** : Entre 2008 et 2012, l’exécution du programme 114 – Appels en garantie de l’Etat s’est établie comme suit :
 
 | € | Exécution 2008 | Exécution 2009 | Exécution 2010 | Exécution 2011 | Exécution 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -400,9 +396,9 @@ Entre 2008 et 2012, l’exécution du programme 114 – Appels en garantie de l�
 | 04 Développement international de l’économie française | 37 700 000 | 67 900 000 | 82 500 500 | 99 600 000 | 116 400 000 |
 | 05 Autres garanties | 174 047 535 | 83 140 000 | 472 697 | 461 750 209 | 284 296 |
 | Programme 114 | 233 981 527 | 189 931 000 | 111 076 570 | 598 642 430 | 121 784 296 |
-<!-- /tableau -->
 
-Source : direction générale du Trésor
+- **Source** : direction générale du Trésor
+<!-- /tableau -->
 
 Après une exécution 2011 exceptionnelle16, le programme 114 retrouve en 2012 une exécution en phase avec sa trajectoire budgétaire de longue période. Le montant global des appels en garantie s’établit en nette diminution à 121,8 M€ contre 226,8 M€ en moyenne sur la période 2008 – 2011.
 
@@ -428,9 +424,9 @@ Entre 2010 et 2012, la comparaison de l’exécution du programme 114 – Appels
 | 04 Développement international de l’économie française | 86 100 000 | 82 500 500 | 122 500 000 | 99 600 000 | 130 500 000 | 116 400 000 |
 | 05 Autres garanties | 134 400 000 | 472 697 | 74 900 000 | 461 750 209 | 40 900 000 | 284 296 |
 | Programme 114 | 247 800 000 | 111 076 570 | 227 300 000 | 598 642 430 | 189 400 000 | 121 784 296 |
-<!-- /tableau -->
 
-Source : direction générale du Trésor
+- **Source** : direction générale du Trésor
+<!-- /tableau -->
 
 Sur l’exercice 2010, la programmation des crédits en LFI avait largement excédé leur exécution, essentiellement du fait que l’action n°05 avait été excessivement dotée d’environ 134 M€.
 
@@ -444,7 +440,7 @@ L’exercice 2012 marque le retour à un écart positif entre programmation init
 b) Comparaison de l’exécution à la programmation triennale
 
 <!-- tableau id=p021-t258 pages=21 -->
-La comparaison de l’exécution du programme 114 – Appels en garantie de l’Etat avec la programmation triennale 2011 – 2013 fait également apparaître des écarts significatifs.
+- **Titre** : La comparaison de l’exécution du programme 114 – Appels en garantie de l’Etat avec la programmation triennale 2011 – 2013 fait également apparaître des écarts significatifs.
 
 | € | LFI 2011 | Exécution 2011 | Triennal 2012 | Exécution 2012 | Triennal 2013 | LFI 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -454,9 +450,9 @@ La comparaison de l’exécution du programme 114 – Appels en garantie de l’
 | 04 Développement international de l’économie française | 122 500 000 | 99 600 000 | 131 100 000 | 116 400 000 | 150 000 000 | 137 600 000 |
 | 05 Autres garanties | 74 900 000 | 461 750 209 | 72 400 000 | 284 296 | 89 000 000 | 51 600 000 |
 | Programme 114 | 227 300 000 | 598 642 430 | 209 400 000 | 121 784 296 | 244 800 000 | 207 900 000 |
-<!-- /tableau -->
 
-Source : PAP 2011, PAP 2013
+- **Source** : PAP 2011, PAP 2013
+<!-- /tableau -->
 
 Alors que l’exercice 2011 a été marqué, comme souligné supra, par une surconsommation de crédits par rapport aux montants inscrits en LFI, l’exercice 2012 a donné lieu à une exécution inférieure au niveau attendu des dépenses dans la programmation triennale (87,6 M€ d’écart). Pour l’exercice 2013, 207,9 M€ de crédits de paiement ont été inscrits au PLF contre 244,8 M€ prévus au triennal 2011 – 2013, soit une correction de 36,9 M€.
 
@@ -481,9 +477,9 @@ Sur la période 2008 – 2012, les encours garantis au titre de ces différents 
 | Encours garanti Caisse régionale de crédit agricole de Corse | 11 500 000 | 14 000 000 | 14 000 000 | 8 200 000 | 7 975 854 |
 | Encours garanti Conseil interprofessionnel du vin de Bordeaux | 15 232 008 | 14 405 230 | 13 578 451 | 12 751 673 | 11 924 895 |
 | Encours garanti Interprofession du Beaujolais | 0 | 0 | 0 | 0 | 0 |
-<!-- /tableau -->
 
-Source : direction générale du Trésor
+- **Source** : direction générale du Trésor
+<!-- /tableau -->
 
 Dotée de 1,1 M€ de crédits en loi de finances initiale, l’action n°01 n’a pas donné lieu à une consommation de crédit sur l’exercice 2012. Au titre de la loi de finances initiale pour 2013, elle bénéficie d’une dotation en progression, s’établissant à 1,5 M€, suite notamment au rattachement à cette action de la garantie octroyée aux opérateurs de la filière bois suite à la tempête Klaus19.
 
@@ -497,7 +493,7 @@ Dotée de 1,1 M€ de crédits en loi de finances initiale, l’action n°01 n�
 L’action n°02 du programme 114 rassemble divers dispositifs de garantie mobilisés pour soutenir des politiques sociales au sens large20. Leurs encours varient entre quelques dizaines de milliers d’euros pour les prêts aux rapatriés et plusieurs centaines de milliards pour la protection des épargnants.
 
 <!-- tableau id=p023-t306 pages=23 -->
-Au sein de cet agrégat hétéroclite, seule la garantie octroyée aux prêts garantis par le Fonds de garantie pour l’accession sociale à la propriété a donné lieu à des dépenses budgétaires en 201221.
+- **Titre** : Au sein de cet agrégat hétéroclite, seule la garantie octroyée aux prêts garantis par le Fonds de garantie pour l’accession sociale à la propriété a donné lieu à des dépenses budgétaires en 201221.
 
 | M€ | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -548,9 +544,9 @@ Depuis le 1er janvier 2010, l’encours garanti par l’Etat au titre des émiss
 | Dette garantie SFEF en euros | 13 | 48 | 40 | 29 | 15 |
 | Dette garantie SFEF en devises | 0 | 29,3 | 29,4 | 24,4 | 8,7 |
 | TOTAL | 13 | 77,3 | 69,4 | 53,4 | 23,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Comme attendu s’agissant d’une garantie à visée systémique, octroyée afin de stabiliser les conditions de financement du secteur financier, la garantie accordée à la SFEF ne s’est pas traduite par des dépenses budgétaires en 2012 comme durant les exercices précédents25.
 
@@ -577,9 +573,9 @@ Entre 2008 et 2012, les encours des garanties distribuées par la Coface et Nati
 | Encours garanti au titre de la garantie du risque exportateur | 1 188 | 2 130 | 1 944 | 2 000 | 1950 |
 | Encours garanti au titre de la garantie des investissements | 551 | 511 | 705 | 531 | 580 |
 | Encours en garantie du taux d’intérêt | 5 336 | 5 338 | 6 095 | 7 761 | 8 832 |
-<!-- /tableau -->
 
-Source : direction générale du Trésor
+- **Source** : direction générale du Trésor
+<!-- /tableau -->
 
 Cœur de métier de la Coface et produit mobilisé dans les opérations aux plus forts enjeux, l’assurance-crédit a vu la forte croissance que son encours avait connue depuis 2008 s’interrompre en 2012, laissant la place à une légère diminution (-0,45 %).
 
@@ -627,9 +623,9 @@ Conformément aux dispositions du code des assurances, les abondements budgétai
 | Dépenses au titre de la garantie du risque économique | 1,6 | 7,5 | 4,4 | 1,3 | 1,7 |
 | Dépenses au titre de la garantie du risque exportateur | 0 | 6,8 | 6,4 | 0,4 | 10 |
 | Total des dépenses | 37,7 | 67,8 | 82,5 | 99,6 | 116,4 |
-<!-- /tableau -->
 
-Source : direction générale du Trésor
+- **Source** : direction générale du Trésor
+<!-- /tableau -->
 
 Sans surprise, l’analyse du résultat technique des procédures de soutien au commerce extérieur ressort en ligne avec les données budgétaires retraçant l’exécution de l’action n°04 développement international de l’économie française. A la lumière des résultats de la gestion 2012, il est d’ores et déjà possible de chiffrer le montant des contributions budgétaires 2013 pour cette action à 106,7 M€27.
 
@@ -654,9 +650,9 @@ Entre 2008 et 2012, la procédure de garantie du taux d’intérêt ayant été 
 | Total de la rémunération budgétaire | 28,6 | 26,0 | 26,2 | 33,1 | 32,6 |
 | Pour information : total rémunération Coface | 68,8 | 61,8 | 64,7 | 62,2 | 60 |
 | Pour information : part budgétaire dans la rémunération | 41,6 % | 42,1 % | 40,5 % | 53,2 % | 47,3 % |
-<!-- /tableau -->
 
-Source : direction générale du Trésor
+- **Source** : direction générale du Trésor
+<!-- /tableau -->
 
 L’analyse fait ressortir qu’entre 2008 et 2012, la part budgétaire de la rémunération de la Coface a varié entre 40,5 % (minimum atteint sur l’exercice 2010) et 53,2 % (maximum atteint sur l’exercice 2011). Pour l’exercice 2012, elle s’est établie à 47,3 %, en net repli par rapport à l’exercice 2011 où, pour la première fois, elle avait représenté la majeure partie de la rémunération totale de la Coface.
 
@@ -670,7 +666,7 @@ L’action n°05 autres garanties a vocation à rassembler les garanties ne rele
 <!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t221 pages=30 -->
-Entre 2008 et 2012, les encours des principaux dispositifs relevant de l’action n°05 du programme 114 ont évolué comme suit :
+- **Titre** : Entre 2008 et 2012, les encours des principaux dispositifs relevant de l’action n°05 du programme 114 ont évolué comme suit :
 
 | M€, au 31 décembre | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -941,16 +937,16 @@ Le programme 145 – Epargne comprend deux actions, l’une à portée général
 ### 1 - L’exécution des crédits en 2012
 
 <!-- tableau id=p041-t547 pages=41 -->
-Entre 2008 et 2012, l’exécution du programme 145 – Epargne s’est établie comme suit :
+- **Titre** : Entre 2008 et 2012, l’exécution du programme 145 – Epargne s’est établie comme suit :
 
 | € | Exécution 2008 | Exécution 2009 | Exécution 2010 (CP) | Exécution 2011 | Exécution 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01. Epargne logement | 1 270 566°000 | 1 156 440 684 | 1 332 454 006 | 692 640 632 | 650 133 061 |
 | 02. Instruments de financement du logement | 8 233 000 | 6 059 316 | 5 007 993 | 4 327 757 | 3 643 530 |
 | Programme 145 | 1 278 799 000 | 1 162 500 000 | 1 337 461 999 | 696 968 389 | 653 776 591 |
-<!-- /tableau -->
 
-Source : direction générale du Trésor
+- **Source** : direction générale du Trésor
+<!-- /tableau -->
 
 [^40]: 40 Plan épargne logement, compte épargne logement. 41 Prêts spéciaux du CFF, prêts aux fonctionnaires, amélioration de l’habitat rural, etc. 42 Livret A, livret de développement durable, livret d’épargne populaire.
 
@@ -964,32 +960,32 @@ Après s’être maintenus jusqu’en 2010, les crédits du programme 145 – Ep
 a) Comparaison de l’exécution à la programmation en LFI
 
 <!-- tableau id=p042-t331 pages=42 -->
-Entre 2010 et 2012, la comparaison de l’exécution du programme 145 – Epargne avec sa programmation en loi de finances initiale (LFI) fait ressortir des écarts d’ampleur significative.
+- **Titre** : Entre 2010 et 2012, la comparaison de l’exécution du programme 145 – Epargne avec sa programmation en loi de finances initiale (LFI) fait ressortir des écarts d’ampleur significative.
 
 | € | LFI 2010 | Exécution 2010 (CP) | LFI 2011 | Exécution 2011 | LFI 2012 | Exécution 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01. Epargne logement | 1 250 000 000 | 1 332 454 006 | 1 116 535 993 | 692 640 632 | 769 469 091 | 650 133 061 |
 | 02. Instruments de financement du logement | 4 400 000 | 5 007 993 | 4 977 790 | 4 327 757 | 4 307 500 | 3 643 530 |
 | Programme 145 | 1 254 400 000 | 1 337 461 999 | 1 121 513 783 | 696 968 389 | 773 776 591 | 653 776 591 |
-<!-- /tableau -->
 
-Source : direction générale du Trésor
+- **Source** : direction générale du Trésor
+<!-- /tableau -->
 
 En 2010, les crédits exécutés avaient été légèrement sous-estimés de 83 M€. A l’inverse, les exécutions 2011 et 2012 ont été marquées par une surestimation importante en LFI des montants in fine exécutés, de 424,6 M€ en 2011 et de 120 M€ en 2012.
 
 b) Comparaison de l’exécution à la programmation triennale
 
 <!-- tableau id=p042-t585 pages=42 -->
-La comparaison de l’exécution du programme 145 – Epargne avec la programmation triennale 2011 – 2013 fait également apparaître des écarts importants.
+- **Titre** : La comparaison de l’exécution du programme 145 – Epargne avec la programmation triennale 2011 – 2013 fait également apparaître des écarts importants.
 
 | € | LFI 2011 | Exécution 2011 | Triennal 2012 | Exécution 2012 | Triennal 2013 | LFI 2013 (CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01. Epargne logement | 1 116 535 993 | 692 640 632 | 1 125 086 677 | 650 133 061 | 1 109 301 909 | 721 096 893 |
 | 02. Instruments de financement du logement | 4 977 790 | 4 327 757 | 4 515 530 | 3 643 530 | 4 130 180 | 3 494 065 |
 | Programme 145 | 1 121 513 783 | 696 968 389 | 1 129 602 207 | 653 776 591 | 1 113 432 089 | 724 590 958 |
-<!-- /tableau -->
 
-Source : direction générale du Trésor
+- **Source** : direction générale du Trésor
+<!-- /tableau -->
 
 <!-- p. 43 -->
 <!-- entete-page: MISSION ENGAGEMENTS FINANCIERS DE L’ETAT 43 -->
@@ -1026,9 +1022,9 @@ Entre 2008 et 2012, les encours des comptes d’épargne logement (CEL) et des p
 | --- | --- | --- | --- | --- | --- |
 | Encours des comptes épargne logement (CEL) | 37 070 | 36 870 | 36 388 | 36 380 | 36 768 |
 | Encours des plans épargne logement (PEL) | 172 090 | 174 830 | 185 324 | 185 840 | 188 891 |
-<!-- /tableau -->
 
-Source : direction générale du Trésor
+- **Source** : direction générale du Trésor
+<!-- /tableau -->
 
 Depuis plusieurs années, les encours des comptes d’épargne logement connaissent une quasi-stagnation tandis que ceux des plans d’épargne bénéficient d’une croissance régulière, plus particulièrement accélérée entre 2009 et 2010 (+ 6 %).
 
@@ -1037,14 +1033,14 @@ b) Les primes versées et le solde du compte de l’Etat
 au Crédit foncier de France
 
 <!-- tableau id=p044-t381 pages=44 -->
-En 2008 et 2012, le montant des primes d’épargne logement réglées par le Crédit foncier de France s’est établi comme suit.
+- **Titre** : En 2008 et 2012, le montant des primes d’épargne logement réglées par le Crédit foncier de France s’est établi comme suit.
 
 | M€ | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- |
 | Montant des primes d’épargne logement réglées par le Crédit foncier de France | 1588,1 | 907,7 | 628,0 | 669,7 | 700,7 |
-<!-- /tableau -->
 
-Source : direction générale du Trésor
+- **Source** : direction générale du Trésor
+<!-- /tableau -->
 
 Après s’être fortement replié entre 2008 et 2010, le montant des primes d’épargne logement a connu une augmentation de +6,7 % en 2011 puis de +4,6 % en 2012. Cette hausse est imputable à l’augmentation du versement des primes d’épargne-logement au titre du PEL, les primes versées au titre du CEL connaissant un repli sur la même période.
 
@@ -1065,24 +1061,24 @@ Les crédits de l’action n°01 n’ayant pas intégralement couvert les dépen
 | M€ | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- |
 | Solde du compte de l’Etat auprès du Crédit foncier de France (au 31 décembre) | - 963,0 | -719,2 | -99,4 | \+ 5,3 | -46,4 |
-<!-- /tableau -->
 
-Source : direction générale du Trésor
+- **Source** : direction générale du Trésor
+<!-- /tableau -->
 
 Ainsi, après avoir brièvement présenté un encours positif en 2011, le compte de l’Etat au Crédit foncier de France retrouve un caractère débiteur (-46,4 M€), dans des proportions toutefois sans commune mesure avec les déficits de la période 2006 – 2008, dont le montant avoisinait le milliard d’euros.
 
 d) Rémunération du Crédit foncier de France
 
 <!-- tableau id=p045-t441 pages=45 -->
-Entre 2008 et 2012, les frais perçus par le Crédit foncier de France au titre de sa gestion de l’épargne-logement ont évolué comme suit.
+- **Titre** : Entre 2008 et 2012, les frais perçus par le Crédit foncier de France au titre de sa gestion de l’épargne-logement ont évolué comme suit.
 
 | En € | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- |
 | Frais perçus par le Crédit foncier de France au titre de la gestion | 710 497 | 690 646 | 626 378 | 572 214 | 551 578 |
 | Frais informatiques perçus par le CFF au titre du contrôle des homonymies | n/a | n/a | n/a | 68 417 | n/a |
-<!-- /tableau -->
 
-Source : direction générale du Trésor
+- **Source** : direction générale du Trésor
+<!-- /tableau -->
 
 Les frais perçus par le Crédit foncier de France ont été financés par des crédits du titre 3, c’est-à-dire des dépenses de fonctionnement. Leur montant, dont l’évolution est orientée à la baisse, n’appelle pas d’observation particulière.
 
@@ -1098,14 +1094,14 @@ A partir des années 1950, l’État a mis en place des prêts aidés à destina
 Ces prêts bénéficiaient d’avantages financiers sous forme de bonifications ou de subventions ainsi que de la garantie de l’État45. Ils étaient financés et distribués par le Crédit foncier de France (CFF).
 
 <!-- tableau id=p046-t258 pages=46 -->
-Les dispositifs relevant du secteur aidé étant fermés depuis septembre 1995, le stock des prêts au secteur aidé est géré en extinction par le Crédit foncier de France.
+- **Titre** : Les dispositifs relevant du secteur aidé étant fermés depuis septembre 1995, le stock des prêts au secteur aidé est géré en extinction par le Crédit foncier de France.
 
 | M€ | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- |
 | Encours des prêts du secteur aidé du Crédit foncier de France | 1 449 | 1 130 | 861 | 658 | 500 |
-<!-- /tableau -->
 
-Source : direction générale du Trésor
+- **Source** : direction générale du Trésor
+<!-- /tableau -->
 
 Malgré la réduction significative des encours intervenue sur la période 2008 – 2012 - pratiquement une division par trois – la disparition complète du secteur aidé pourrait n’intervenir qu’en 2024.
 
@@ -1131,9 +1127,9 @@ Entre 2008 et 2012, leur évolution s’est établie comme suit :
 | Rétrocession de 0,60 % | 1 083 | 711 | 301 | 0 | 0 |
 | dont prêts PAP – HLM | 0 | 0 | 0 | 0 | 0 |
 | Frais de gestion et de contrôle des prêts conventionnés (SGFAS) | 292 335 | 264 069 | 249 582 | 257 813 | 257 379 |
-<!-- /tableau -->
 
-Source : direction générale du Trésor
+- **Source** : direction générale du Trésor
+<!-- /tableau -->
 
 La dépense en intervention se réduit sur l’ensemble des dispositifs dont certains, telles les primes versées au titre de l’amélioration de l’habitat rural, sont en extinction.
 
@@ -1186,7 +1182,7 @@ L’abondement dynamique de l’épargne réglementée et de l’épargne salari
 b) Les dépenses fiscales attachées au programme 145 – Epargne
 
 <!-- tableau id=p049-t324 pages=49 -->
-Le coût total des dépenses fiscales rattachées au programme 145 – Epargne est estimé à 3,3 Md€ en 2011, 3,8 Md€ en 2012 et à 4,9 Md€ en 2013. Il s’établit comme suit :
+- **Titre** : Le coût total des dépenses fiscales rattachées au programme 145 – Epargne est estimé à 3,3 Md€ en 2011, 3,8 Md€ en 2012 et à 4,9 Md€ en 2013. Il s’établit comme suit :
 
 | M€ | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -1250,7 +1246,7 @@ a) Evolution des indicateurs du programme 145 – Epargne
 Le programme 145 – Epargne est accompagné d’un large éventail d’indicateurs (huit au total) couvrant l’ensemble de son champ d’application, y compris la dépense fiscale.
 
 <!-- tableau id=p052-t391 pages=52-53 -->
-Entre 2008 et 2012, ces indicateurs ont évolué comme suit.
+- **Titre** : Entre 2008 et 2012, ces indicateurs ont évolué comme suit.
 
 | Indicateur | + | Réalisé 2008 | Réalisé 2009 | Réalisé 2010 | Réalisé 2011 | Cible 2012 | Prévision mi 2012 | Réalisé 2012 | Cible 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1384,15 +1380,15 @@ Le programme 168 – Majorations de rentes repose sur une action unique : partic
 ### 1 - L’exécution des crédits en 2012
 
 <!-- tableau id=p058-t430 pages=58 -->
-Entre 2008 et 2012, l’exécution du programme 168 – Majorations de rentes s’est établie comme suit :
+- **Titre** : Entre 2008 et 2012, l’exécution du programme 168 – Majorations de rentes s’est établie comme suit :
 
 | € | Exécution 2008 | Exécution 2009 | Exécution 2010 | Exécution 2011 | Exécution 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01. Participation de l’Etat aux majorations de rentes viagères | 221 792 820 | 209 036 105 | 204 104 500 | 194 722 957 | 183 284 829 |
 | › Programme 168 | 221 792 820 | 209 036 105 | 204 104 500 | 194 722 957 | 183 284 829 |
-<!-- /tableau -->
 
-Source : direction générale du Trésor
+- **Source** : direction générale du Trésor
+<!-- /tableau -->
 
 Abondant des dispositifs anciens, gérés en extinction, les crédits du programme 168 connaissent, sans surprise, une décroissance progressive en exécution. Ainsi, entre 2008 et 2012, ils sont progressivement passés de 221,8 M€ à 183,3 M€.
 
@@ -1413,22 +1409,22 @@ Entre 2010 et 2012, la comparaison de l’exécution du programme 168 – Majora
 | 01. Participation de l’Etat aux (AE) |  | 204 104 500 |  | 194 722 957 |  | 183 284 829 |
 | majorations de rentes viagères | 204 337 636 |  | 195 010 848 |  | 185 000 000 |  |
 | (CP) |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : direction générale du Trésor
+- **Source** : direction générale du Trésor
+<!-- /tableau -->
 
 b) Comparaison de l’exécution à la programmation triennale
 
 <!-- tableau id=p059-t379 pages=59 -->
-La comparaison de l’exécution du programme 168 – Majoration de rentes avec la programmation triennale 2011 – 2013 fait également apparaître des écarts de faible amplitude
+- **Titre** : La comparaison de l’exécution du programme 168 – Majoration de rentes avec la programmation triennale 2011 – 2013 fait également apparaître des écarts de faible amplitude
 
 | € | LFI 2011 | Exécution 2011 | Triennal 2012 | Exécution 2012 | Triennal 2013 | LFI 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01. Participation de l’Etat aux majorations de rentes viagères | 196 000 000 | 194 722 957 | 185 000 000 | 183 284 829 | 177 000 000 | 181 000 000 |
 | › Programme 168 | 196 000 000 | 194 722 957 | 185 000 000 | 183 284 829 | 177 000 000 | 181 000 000 |
-<!-- /tableau -->
 
-Source : PAP2011, PLF 2013
+- **Source** : PAP2011, PLF 2013
+<!-- /tableau -->
 
 Alors que la programmation triennale a tendu en 2011 puis 2012 à très légèrement surestimer le montant des dépenses du programme, le projet de loi de finances pour 2013 prévoit, quant à lui, une exécution supérieure à la prévision triennale établie en 2010 (181 M€ contre 177 M€).
 
@@ -1446,16 +1442,16 @@ Contrairement à l’exercice 2011, l’exercice 2012 n’a donné lieu à aucun
 Les compagnies d’assurance constituent la majeure partie des organismes débirentiers opérant des versements aux personnes physiques au titre de contrats de rente viagère contractés avant 1987. Elles concentrent pratiquement les trois quarts des crédirentiers. En part des versements opérés, leur contribution est encore plus forte puisqu’elle représentait 92,4 % du total des montants distribués en 2012.
 
 <!-- tableau id=p060-t371 pages=60 -->
-Entre 2008 et 2012, le nombre des compagnies d’assurance débirentières, celui des crédirentiers qu’elles servent et le montant des versements afférents ont évolué comme suit :
+- **Titre** : Entre 2008 et 2012, le nombre des compagnies d’assurance débirentières, celui des crédirentiers qu’elles servent et le montant des versements afférents ont évolué comme suit :
 
 | € | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- |
 | Nombre d’établissements débirentiers actifs | 34 | 32 | 33 | 29 | 30 |
 | Nombre de crédirentiers | 392 474 | 375 253 | 343 851 | 327 860 | 303 131 |
 | Versements | 204 393 558 | 191 697 977 | 187 707 548 | 180 148 583 | 169 427 536 |
-<!-- /tableau -->
 
-Source : RAP et exécution 2012
+- **Source** : RAP et exécution 2012
+<!-- /tableau -->
 
 Entre 2008 et 2012, le nombre des compagnies d’assurance assurant effectivement la fonction de débirentier s’est très légèrement réduit, passant de 34 à 30. Le nombre des crédirentiers concernés a également fléchi, de 392 474 à 303 313 mais reste, dans l’absolu, élevé.
 
@@ -1474,9 +1470,9 @@ Les mutuelles représentent environ le quart des organismes débirentiers et gè
 | Nombre d’établissements débirentiers actifs | 12 | 12 | 12 | 11 | 11 |
 | Nombre de crédirentiers | 82 972 | 76 500 | 79 465 | 77 506 | 73 893 |
 | Versements | 17 399 262 | 17 338 127 | 16 396 952 | 14 574 374 | 13 857 293 |
-<!-- /tableau -->
 
-Sources : RAP et exécution 2012
+- **Source** : RAP et exécution 2012
+<!-- /tableau -->
 
 Le montant annuel des versements qu’elles opèrent est en revanche très inférieur à celui réalisé par les compagnies d’assurance. Il s’établissait en 2012 à 187,5 €, en baisse par rapport à 2008, année où sa valeur atteignait 209,7 €.
 
@@ -1569,15 +1565,15 @@ La loi de finances rectificative du 14 mars 2012 a doté le programme 336 de 16,
 − Le montant des autorisations d’engagement correspondait à la quote-part française de 20,3856 % dans le capital appelé du mécanisme européen de stabilité (80 Md€ au total) que la France s’est engagée à apporter, par cinquième, d’ici la mi-2014.
 
 <!-- tableau id=p064-t559 pages=64 -->
-− Le montant des crédits de paiement correspondait aux deux premières tranches que la France a versées en 2012 (cf. infra).
+- **Titre** : − Le montant des crédits de paiement correspondait aux deux premières tranches que la France a versées en 2012 (cf. infra).
 
 | € | LFR 14 mars 2012 AE | LFR 14 mars 2012 CP | Exécution 2012 | LFI 2013 |
 | --- | --- | --- | --- | --- |
 | 01. Dotation en capital du Mécanisme européen de stabilité | 16 310 000 000 | 6 523 488 000 | 6 523 488 000 | 6 523 488 000 |
 | › Programme 336 | 16 310 000 000 | 6 523 488 000 | 6 523 488 000 | 6 523 488 000 |
-<!-- /tableau -->
 
-Source : direction générale du Trésor
+- **Source** : direction générale du Trésor
+<!-- /tableau -->
 
 [^56]: 56 Cf. la loi n° 2012-324 du 7 mars 2012 autorisant la ratification du traité instituant le mécanisme européen de stabilité ainsi que la notification en date du 2 avril 2012 de cette ratification au Conseil Européen.
 
@@ -1688,9 +1684,9 @@ Venant financer une opération ponctuelle, le programme 339 n’a pas vocation �
 | --- | --- | --- | --- |
 | 01. Recapitalisation de Dexia | 2 585 000 000 | 2 585 000 000 | 0 |
 | › Programme 339 | 2 585 000 000 | 2 585 000 000 | 0 |
-<!-- /tableau -->
 
-Source : LFR du 29 décembre 2012
+- **Source** : LFR du 29 décembre 2012
+<!-- /tableau -->
 
 Les crédits du programme 339 – Recapitalisation de Dexia ont été intégralement consommés au 31 décembre 2012.
 

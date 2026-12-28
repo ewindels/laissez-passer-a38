@@ -121,10 +121,8 @@ La hausse continue de la demande depuis 2008 qui fait de la France le premier pa
 
 Pour garantir ce droit d’asile, l’enjeu consiste donc en premier lieu à s’engager dans des actions de réduction des délais de traitement et à rationaliser les moyens financiers consacrés à la prise en charge des demandeurs d’asile. Cette exigence s’avère d’autant plus importante qu’une directive européenne en cours d’adoption devrait accroître les garanties procédurales des demandeurs d’asile ce qui comporte le risque d’allonger dans le même temps la procédure d’instruction de la demande par l'Office français de protection des réfugiés et apatrides (OFPRA).
 
-### ÉVOLUTION DES CRÉDITS POUR 2013-2015
-
 <!-- tableau id=p009-t224 pages=9 -->
-ÉVOLUTION DES CRÉDITS POUR 2013-2015
+- **Titre** : ÉVOLUTION DES CRÉDITS POUR 2013-2015
 
 |  | LFI 2012 au format 2013 (1) CP | PLF 2013 CP | 2014 CP | 2015 CP |
 | --- | --- | --- | --- | --- |
@@ -166,10 +164,8 @@ La maîtrise de la langue française est un facteur d'intégration incontestable
 
 ### OBJECTIF : Réduire les délais de traitement de la demande d’asile
 
-### Indicateur 303-2.1 : Délai de l’examen d’une demande d’asile par l’OFPRA
-
 <!-- tableau id=p010-t618 pages=10 -->
-Indicateur 303-2.1 : Délai de l’examen d’une demande d’asile par l’OFPRA
+- **Titre** : Indicateur 303-2.1 : Délai de l’examen d’une demande d’asile par l’OFPRA
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 2 du programme n° 303) | Unité | Prévision 2013 |
 | --- | --- | --- |
@@ -316,10 +312,8 @@ De multiples facteurs politiques, économiques et sociaux, aussi bien en France 
 <!-- p. 18 -->
 <!-- entete-page: 18 Immigration et asile Programme n° 303 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p018-t150 pages=18 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -352,7 +346,7 @@ Le flux de demandeurs d'asile a continué à progresser en 2011 de plus de 8 %. 
 ### INDICATEUR 1.1 : Pourcentage d’hébergement en CADA des demandeurs d’asile en cours de procédure remplissant les conditions d’accès à cet hébergement
 
 <!-- tableau id=p020-t160 pages=20 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -384,7 +378,7 @@ Malgré la hausse importante des DA (voir le RAP 2011), le travail important con
 ### INDICATEUR 1.2 : Pourcentage des places de CADA occupées au 31 décembre par des demandeurs d’asile et autres personnes autorisées
 
 <!-- tableau id=p020-t585 pages=20 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -455,7 +449,7 @@ La lutte contre l'immigration irrégulière relève de l'action des services de 
 ### INDICATEUR 3.1 : Nombre de mesures de reconduites effectives à la frontière
 
 <!-- tableau id=p022-t585 pages=22 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -489,7 +483,7 @@ Cet indicateur est notamment tributaire :
 ### INDICATEUR 3.2 : Nombre d’interpellations de trafiquants et de facilitateurs
 
 <!-- tableau id=p023-t299 pages=23 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -507,10 +501,8 @@ Source des données : ministère de l'intérieur – direction générale de la 
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p024-t254 pages=24 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -521,10 +513,8 @@ Source des données : ministère de l'intérieur – direction générale de la 
 | Total |  | 110 780 000 | 8 100 000 | 478 030 000 | 596 910 000 | 15 178 813 |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p024-t434 pages=24 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -540,10 +530,8 @@ Source des données : ministère de l'intérieur – direction générale de la 
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p025-t255 pages=25 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -554,10 +542,8 @@ Source des données : ministère de l'intérieur – direction générale de la 
 | Total |  | 108 125 881 | 18 886 000 | 388 172 700 | 515 184 581 | 15 030 042 |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p025-t434 pages=25 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -571,10 +557,8 @@ Source des données : ministère de l'intérieur – direction générale de la 
 <!-- p. 26 -->
 <!-- entete-page: 26 Immigration et asile Programme n° 303 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p026-t237 pages=26 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -598,10 +582,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p027-t221 pages=27 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -619,20 +601,16 @@ A compter de 2013, les dépenses de titre 2 et les ETPT précédemment inscrits 
 <!-- p. 28 -->
 <!-- entete-page: 28 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p028-t170 pages=28 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Engagements sur années antérieures non couverts par des paiements au 31/12/2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Travaux de fin de gestion postérieurs au RAP 2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › AE LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › CP LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Évaluation des engagements non couverts par des paiements au 31/12/2012 |
 | --- | --- | --- | --- | --- |
 | 31 784 517 |  | 564 590 730 | 551 717 998 | 27 155 234 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p028-t304 pages=28 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2012 | CP 2013 › CP demandés sur AE antérieures à 2013 | CP 2014 › Estimation des CP 2014 sur AE antérieures à 2013 | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2013 | CP au-delà de 2015 › Estimation des CP au delà de 2015 sur AE antérieures à 2013 |
 | --- | --- | --- | --- | --- |
@@ -662,7 +640,7 @@ L’échéancier de CP à couvrir sur le période 2013-2015 porte sur :
 ### ACTION n° 01 Circulation des étrangers et politique des visas
 
 <!-- tableau id=p029-t213 pages=29 -->
-0,3 %
+- **Titre** : 0,3 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -672,10 +650,8 @@ L’échéancier de CP à couvrir sur le période 2013-2015 porte sur :
 
 Conformément à l’article 3 du décret n° 2012-771 du 24 mai 2012, le ministre de l’intérieur est responsable, conjointement avec le ministre des affaires étrangères, de la politique d’attribution des visas. A ce titre, les deux ministères animent le réseau des services des visas des postes diplomatiques et consulaires français qui, en 2011, ont traité 2 430 647 demandes de visa. Le ministre de l’intérieur s’appuie sur la sous-direction des visas, placée au sein du secrétariat général à l’immigration et à l’intégration, qui traite l’ensemble des questions relatives aux visas d’entrée et de séjour en France et sur la sous-direction du séjour et du travail chargée de l'immigration professionnelle et du regroupement familial. Cette action a pour objectif de répondre de manière générale aux besoins de circulation des personnes, mais aussi de privilégier l’attractivité de la France dans ses domaines d’excellence et de faciliter le déplacement de tous les acteurs jouant un rôle de premier plan dans le cadre des relations bilatérales que la France entretient avec les pays étrangers. L’enjeu majeur de cette action consiste en la mise en place de dispositifs visant à simplifier les procédures de délivrance des visas aux étrangers de bonne foi tout en maintenant un contrôle approprié sur les garanties apportées en matière migratoire et sécuritaire. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p029-t554 pages=29 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -698,7 +674,7 @@ La dotation de fonctionnement courant de la sous-direction des visas résulte d�
 Les dépenses liées à la mise en œuvre de la politique des visas dans les postes diplomatiques et consulaires concernent l’achat et le renouvellement des stations de travail ainsi que l’utilisation des réseaux de communication de données. ACTION n° 02 Garantie de l’exercice du droit d’asile
 
 <!-- tableau id=p030-t220 pages=30 -->
-84 %
+- **Titre** : 84 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -729,10 +705,8 @@ L’objectif de l’ATA est de répondre, conformément aux directives communaut
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p031-t197 pages=31 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -743,10 +717,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Si l’augmentation de la demande d’asile en 2012 (+1 % sur les 8 premiers mois) se confirmait, il s’agirait de la 5ème année consécutive de hausse, après un accroissement de +61 % entre 2007 et 2011. Malgré les progrès importants réalisés par l’OFPRA en termes de productivité, une dégradation progressive des délais de traitement de la demande d’asile et une augmentation des stocks ont été observés entre 2008 et 2010. Pour enrayer ces évolutions, qui ont une incidence directe sur le coût de la prise en charge des demandeurs d’asile, les contrats de 30 officiers de protection (OP) supplémentaires recrutés par l’OFPRA, pour une durée de 18 mois à compter du 1er janvier 2011 et de 10 emplois de soutien supplémentaires ont été pérennisés. Par ailleurs, l’OFPRA a bénéficié de 5 emplois supplémentaires en 2012. Malgré une augmentation de +8,7 % de la demande d’asile en 2011, les délais de traitement globaux ont pu être réduits au cours de cet exercice. Afin de donner les moyens à l’OFPRA de maîtriser de manière accrue les délais d’instruction des dossiers déposés par les demandeurs d’asile, la subvention pour charges de service public qui lui sera versée en 2013 a été portée à 37,10 M€ en AE et CP, soit une augmentation de 2,75 M€ par rapport à la LFI 2012, et son plafond d'emplois relevé de 10 nouveaux ETP. Le montant prévisionnel de la rémunération des agents de l’OFPRA en 2013 s’élève à 26,93 M€. La présentation de l’Office est détaillée dans la partie « Opérateurs ».
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p031-t598 pages=31 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -817,7 +789,7 @@ Un montant de 230 000 € permettra de financer plusieurs actions de prise en ch
 5/ Fonds de concours : Créé pour la période 2008-2013, par la décision n° 573/2007/CE du Parlement européen et du Conseil du 23 mai 2007, le Fonds européen pour les réfugiés a pour objectif général de soutenir et d'encourager les efforts consentis par les États membres pour accueillir des demandeurs d’asile, des réfugiés et des personnes déplacées et supporter les conséquences de cet accueil. Dans ce cadre, il permet notamment, au sein de ce programme, de financer des actions en faveur des demandeurs d’asile. La prévision de rattachement de crédits du Fonds européen pour les réfugiés (FER) en 2013 est arrêtée à 6 866 442 € en AE et CP sur la présente action (le solde étant rattaché à l’action 04 relative au soutien du programme). Elle est estimée sur la base de l’avance du programme 2013 et du solde du programme 2009. Les crédits du FER rattachés à cette action permettent notamment de financer des projets d’accueil et d’accompagnement social des demandeurs d’asile tels que les plates-formes de premier accueil pilotés par l’Office français de l’immigration (OFII), des dispositifs de prise en charge des mineurs ou encore des actions de prise en charge des demandeurs d’asile victime de torture. ACTION n° 03 Lutte contre l’immigration irrégulière
 
 <!-- tableau id=p035-t419 pages=35 -->
-11,7 %
+- **Titre** : 11,7 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -831,10 +803,8 @@ Elle inclut notamment les opérations de réacheminement et d’éloignement du 
 
 Elle intègre une dimension sociale et humanitaire au travers des actions conduites notamment par l'OFII, la CIMADE (comité inter-mouvements auprès des évacués), l'Ordre de Malte, Forum Réfugiés, France Terre d'Asile et l'association service social familial migrants (ASSFAM) en centre de rétention administrative (CRA), et par la Croix Rouge Française et l'association nationale d'assistance aux frontières pour les étrangers (ANAFE) en zone d’attente. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p035-t722 pages=35 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -904,10 +874,8 @@ La prévision de rattachement de crédits du Fonds européen pour le retour (FR)
 <!-- p. 38 -->
 <!-- entete-page: 38 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p038-t150 pages=38 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -927,10 +895,8 @@ Le Fonds européen pour les frontières extérieures (FFE), créé pour la péri
 <!-- p. 39 -->
 <!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 303 Immigration et asile 39 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p039-t180 pages=39 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -963,7 +929,7 @@ Les personnes retenues dans les CRA doivent, suivant les termes des articles L. 
 Ces crédits constituent un transfert aux autres collectivités. Les dépenses de coopération policière font partie des "frais d'éloignement des migrants en situation irrégulière" (financement des accords de coopération policière avec des pays tiers), correspondant à des actions concourant à la lutte contre l'immigration irrégulière. Suite à l'accord bipartite signé le 10 janvier 2010 avec le Burkina Faso dans lequel la France s'engage notamment à apporter une expertise policière en matière de prévention et de lutte contre l'immigration irrégulière et la fraude documentaire, il a été prévu un soutien financier sur 3 ans. Le montant inscrit permet d'honorer les engagements de la France auprès de ce pays et donc de couvrir la dernière tranche. ACTION n° 04 Soutien
 
 <!-- tableau id=p040-t656 pages=40 -->
-4,1 %
+- **Titre** : 4,1 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -986,10 +952,8 @@ Divers objectifs sont poursuivis dans le cadre de cette action, consistant à :
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p041-t323 pages=41 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1193,10 +1157,8 @@ SOUTIEN INFORMATIQUE DU SGII Autorisations d’engagement : 1 870 000 € Crédi
 
 - les consommables informatiques.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p045-t371 pages=45 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1212,10 +1174,8 @@ Ces crédits constituent des dépenses pour immobilisations incorporelles de l�
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p046-t221 pages=46 -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1227,10 +1187,8 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 Le programme 303 versera en 2013 une subvention pour charges de service public à l’OFPRA de 37,1 M€. CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p046-t462 pages=46 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT rémunérés par ce programme | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › dont | LFI 2012 › ETPT rémunérés par ce programme | LFI 2012 › ETP rémunérés par les opérateurs › sous | LFI 2012 › ETP rémunérés par les opérateurs › hors | LFI 2012 › ETP rémunérés par les opérateurs › dont | PLF 2013 › ETPT rémunérés par ce programme | PLF 2013 › ETP rémunérés par les opérateurs › sous | PLF 2013 › ETP rémunérés par les opérateurs › hors | PLF 2013 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1242,16 +1200,14 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 
 (1)  La réalisation 2011 reprend la présentation du RAP 2011. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère. Les 21 ETPT rémunérés par le programme 303 sont transférés à partir de 2013, à l’instar de l’ensemble des ETPT du programme 303, sur le programme 216 « Conduite et pilotage des politiques de l’intérieur » de la mission « Administration générale et territoriale de l’État ».
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p046-t668 pages=46 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 | LFI 2012* › Emplois sous plafond en ETP | Solde des transferts T2/T3 | Solde des transferts internes | Solde des transferts externes | Corrections techniques | Solde net des créations ou suppressions d'emplois | PLF 2013 › Emplois sous plafond en ETP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 455 |  |  |  |  | \+10 | 465 |
 
-* Plafond voté en LFI 2012 ou le cas échéant en LFR
+- **Note** : * Plafond voté en LFI 2012 ou le cas échéant en LFR
 <!-- /tableau -->
 
 <!-- p. 47 -->
@@ -1284,10 +1240,9 @@ Enfin, l’établissement procède actuellement à la mise en place du contrôle
 
 La subvention pour charges de service public destinée à l’établissement s’élèvera en 2013 à 37,10 M€.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p048-t352 pages=48 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p048-t352 pages=48 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2011 › Autorisations d’engagement | Réalisation 2011 › Crédits de paiement | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1306,7 +1261,7 @@ La subvention pour charges de service public prévue en LFI 2012 s’élevait à
 ### BUDGET PRÉVISIONNEL 2012 DE L’OPÉRATEUR
 
 <!-- tableau id=p048-t605 pages=48 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2011 (1) | Budget prévisionnel 2012 | Produits | Compte financier 2011 (1) | Budget prévisionnel 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -1326,7 +1281,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLF 2013 OPÉRATEURS Programme n° 303 Immigration et asile 49 -->
 
 <!-- tableau id=p049-t131 pages=49 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2011 (1) | Budget prévisionnel 2012 | Ressources | Compte financier 2011 (1) | Budget prévisionnel 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -1342,8 +1297,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p049-t347 pages=49 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p049-t347 pages=49 -->
+- **Titre** : Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1426,10 +1382,8 @@ P309 Entretien des bâtiments de l’Etat
 <!-- p. 51 -->
 <!-- entete-page: PLF 2013 ANALYSE DES COÛTS Programme n° 303 Immigration et asile 51 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p051-t147 pages=51 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -1595,7 +1549,7 @@ Le second objectif est que la réforme se fasse en maintenant la qualité des d�
 ### INDICATEUR 2.1 : Efficacité de la procédure d’instruction d’un dossier de naturalisation
 
 <!-- tableau id=p058-t258 pages=58 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2010 Réalisation | 2011 Réalisation | 2012 Prévision PAP 2012 | 2012 Prévision actualisée | 2013 Prévision | 2015 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1632,10 +1586,8 @@ S’agissant d’un nouveau sous-indicateur, les valeurs 2010, 2011 et du PAP 20
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p059-t254 pages=59 -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -1646,10 +1598,8 @@ S’agissant d’un nouveau sous-indicateur, les valeurs 2010, 2011 et du PAP 20
 | Total |  | 15 336 500 | 50 300 000 | 65 636 500 | 14 006 179 |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p059-t442 pages=59 -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -1665,10 +1615,8 @@ S’agissant d’un nouveau sous-indicateur, les valeurs 2010, 2011 et du PAP 20
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2012 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p060-t255 pages=60 -->
-2012 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2012 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -1679,10 +1627,8 @@ S’agissant d’un nouveau sous-indicateur, les valeurs 2010, 2011 et du PAP 20
 | Total |  | 24 770 715 | 53 667 325 | 78 438 040 | 11 489 329 |
 <!-- /tableau -->
 
-### 2012 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p060-t442 pages=60 -->
-2012 / CRÉDITS DE PAIEMENT
+- **Titre** : 2012 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2012 | Prévisions FDC et ADP 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -1696,10 +1642,8 @@ S’agissant d’un nouveau sous-indicateur, les valeurs 2010, 2011 et du PAP 20
 <!-- p. 61 -->
 <!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 104 Intégration et accès à la nationalité française 61 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p061-t237 pages=61 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2012 | Autorisations d’engagement › Demandées pour 2013 | Crédits de paiement › Ouverts en LFI pour 2012 | Crédits de paiement › Demandés pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -1725,10 +1669,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2013 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2013. L'impact des dispositions fiscales de ce dernier sur les recettes 2013 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p062-t342 pages=62 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p062-t342 pages=62 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2011 | Chiffrage › pour 2012 | Chiffrage › pour 2013 |
 | --- | --- | --- | --- | --- |
@@ -1747,10 +1690,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p063-t221 pages=63 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1768,10 +1709,8 @@ Il n’y a pas de modification de maquette en 2013 sur le programme 104 « Inté
 <!-- p. 64 -->
 <!-- entete-page: 64 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p064-t170 pages=64 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Engagements sur années antérieures non couverts par des paiements au 31/12/2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Travaux de fin de gestion postérieurs au RAP 2011 | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › AE LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › CP LFI 2012 + reports 2011 vers 2012 + LFR 2012–1 + LFR 2012–2 + prévision de FDC | ESTIMATION DES RESTES À PAYER AU 31/12/2012 › Évaluation des engagements non couverts par des paiements au 31/12/2012 |
 | --- | --- | --- | --- | --- |
@@ -1830,10 +1769,8 @@ AE nouvelles en 2013
 
 Totaux 66 200 000 563 500 563 500 3 097 800
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
-
 <!-- tableau id=p064-t500 pages=64 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2013
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1850,7 +1787,7 @@ La consommation des crédits sur le programme 104 se fait généralement sur l�
 ### ACTION n° 11 Actions nationales d’accueil des étrangers primo arrivants et de formation linguistique
 
 <!-- tableau id=p065-t213 pages=65 -->
-17,7 %
+- **Titre** : 17,7 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1862,10 +1799,8 @@ L'action 11 porte la subvention pour charges de service public de l’Office fra
 
 L’engagement d’actions spécifiques auprès des étrangers dès leur arrivée en France est une condition primordiale pour une bonne intégration. Il est en effet essentiel d'accompagner ces personnes à un moment où elles sont souvent fragilisées et en recherche de repères, et où des besoins spécifiques s’expriment en matière d’apprentissage de la langue française, d’emploi, de connaissance des institutions administratives et des règles civiques, des modalités de la vie en France ou d’accès aux droits sociaux. C’est l’objet du contrat d’accueil et d’intégration, rendu obligatoire en 2006 et mis en œuvre par l’OFII. Par ailleurs, l’OFII est chargé du dispositif national de formations linguistiques à destination des étrangers non primo-arrivants, pour les accompagner en particulier vers l'accès à l'emploi et, quand ils le souhaitent et en ont besoin, à la nationalité française. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p065-t570 pages=65 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1913,7 +1848,7 @@ En outre, ces taxes étant notamment assises sur la délivrance de titres de sé
 L’OFII bénéfice, pour ses dépenses d’intervention, de crédits en provenance du Fonds européen d’intégration (FEI). Créé pour la période 2007-2013 par la décision n° 574/2007/CE du Parlement européen et du Conseil, le Fonds européen d’intégration a pour objet de soutenir et d'encourager les efforts consentis par les États membres pour permettre aux ressortissants de pays tiers de remplir les conditions de séjour et pour faciliter leur intégration dans les sociétés européennes. La prévision de rattachement de crédits du Fonds européen d’intégration en 2013 est arrêtée à 3 115 159 € en AE/CP sur la présente action. Elle est estimée sur la base de l’avance du programme 2013 et du solde du programme 2009. Les crédits du FEI rattachés à cette action permettent notamment de financer des prestations d’accueil et d’intégration des migrants, comprenant des prestations de formation linguistique visant à l’apprentissage du français, dispensées dans le cadre et hors du contrat d’accueil et d’intégration. ACTION n° 12 Actions d’intégration des étrangers en situation régulière
 
 <!-- tableau id=p067-t568 pages=67 -->
-58,7 %
+- **Titre** : 58,7 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -1932,10 +1867,8 @@ la formation linguistique des immigrés déjà installés (actions linguistiques
 
 l’accès à l’emploi : établissement de partenariats avec le monde économique, formation des professionnels de l’emploi et de la formation professionnelle, soutien à des actions d’information et de formation ; l’accès aux droits des femmes immigrées et des personnes âgées immigrées. Le programme apporte en outre un appui à l’évolution des représentations sur l’immigration, les immigrés et leur apport à la société française, en particulier à travers l'établissement public “Cité nationale de l’histoire de l’immigration”. Enfin, le programme accompagne le plan de traitement des foyers de travailleurs migrants par des mesures de soutien aux gestionnaires et aux occupants, dont certaines sont déconcentrées. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p068-t307 pages=68 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1951,10 +1884,8 @@ Ces crédits constituent une subvention pour charges de service public Instituti
 
 La prévision de subvention pour charges de service public de la CNHI inscrite au programme 104 pour 2013 s’élève à 2,60 M€, contre 2,78 M€ en LFI 2012. La diminution de cette subvention vise d'une part à prendre en compte l'augmentation attendue des recettes propres de la CNHI (droits d'entrée, mécénat, locations d'espace, coproductions), et d'autre part à faire contribuer l'établissement à la maîtrise des dépenses publiques.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p069-t216 pages=69 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2020,7 +1951,7 @@ L’aide transitoire au logement (ATL) sert par ailleurs à rendre solvables les
 Les actions décrites ci-dessus peuvent bénéficier de cofinancements au titre du Fonds européen d’intégration (FEI) dont les caractéristiques sont décrites à l’action 11. La prévision de rattachement de crédits du Fonds européen d’intégration en 2013 est arrêtée à 7 714 597 € en AE/CP sur la présente action. Elle est estimée sur la base de l’avance du programme 2013 et du solde du programme 2009. Les crédits du FEI rattachés à cette action permettent notamment de financer des actions d’intégration au niveau national et déconcentré, telles que la promotion des principes, des usages et des valeurs de la société française, des actions en faveur des femmes, des migrants âgés, la mise en réseau de partenaires associatifs pour faciliter les parcours d’intégration, etc. ACTION n° 14 Naturalisation et accès à la nationalité
 
 <!-- tableau id=p071-t722 pages=71 -->
-1,7 %
+- **Titre** : 1,7 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -2040,10 +1971,8 @@ Cette action a pour finalité de garantir une réponse efficace à la demande d'
 
 - les étrangers mariés à un conjoint français et voulant obtenir la nationalité (procédure de déclaration à raison du mariage : 22 999 dossiers reçus en 2011). L’activité de la sous-direction inclut les décisions de naturalisation et les déclarations après mariage (87 937 en 2011) ainsi qu’une participation à l’attestation de la nationalité française au profit des Français naturalisés qui veulent en apporter la preuve (15 804 en 2011). ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p072-t435 pages=72 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2058,7 +1987,7 @@ La sous-direction de l'accès à la nationalité française a été délocalisé
 <!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 104 Intégration et accès à la nationalité française 73 -->
 
 <!-- tableau id=p073-t539 pages=73 -->
-21,9 %
+- **Titre** : 21,9 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- |
@@ -2085,10 +2014,8 @@ Les actions d’intégration en faveur des réfugiés sont menées par :
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p074-t197 pages=74 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2133,10 +2060,8 @@ Créé pour la période 2008-2013 par la décision n° 573/2007/CE du Parlement 
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p076-t221 pages=76 -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2148,10 +2073,8 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 Les crédits versés par le programme 104 au titre des subventions pour charges de service public correspondent à la dotation de 11,6 M€ versée à l’OFII et à celle de 2,6 M€ allouée à la CNHI. Les crédits de transfert (T6) correspondent aux crédits perçus au titre du Fonds européen d’intégration (FEI) et du Fonds européen pour les réfugiés (FER). Ces crédits européens sont versés à l’OFII par l’Etat, après rattachement par voie de fonds de concours. CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p076-t483 pages=76 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT rémunérés par ce programme | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › dont | LFI 2012 › ETPT rémunérés par ce programme | LFI 2012 › ETP rémunérés par les opérateurs › sous | LFI 2012 › ETP rémunérés par les opérateurs › hors | LFI 2012 › ETP rémunérés par les opérateurs › dont | PLF 2013 › ETPT rémunérés par ce programme | PLF 2013 › ETP rémunérés par les opérateurs › sous | PLF 2013 › ETP rémunérés par les opérateurs › hors | PLF 2013 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2163,10 +2086,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 
 (1)  La réalisation 2011 reprend la présentation du RAP 2011. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
-### EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
-
 <!-- tableau id=p076-t648 pages=76-77 -->
-EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
+- **Titre** : EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
 | Intitulé de l’opérateur programme chef de file | Réalisation 2011 (1) › ETPT rémunérés par ce programme | Réalisation 2011 (1) › ETP rémunérés par les opérateurs (3) › sous | Réalisation 2011 (1) › ETP rémunérés par les opérateurs (3) › hors | Réalisation 2011 (1) › ETP rémunérés par les opérateurs (3) › dont | LFI 2012 › ETPT rémunérés par ce programme | LFI 2012 › ETP rémunérés par les opérateurs (3) › sous | LFI 2012 › ETP rémunérés par les opérateurs (3) › hors | LFI 2012 › ETP rémunérés par les opérateurs (3) › dont | PLF 2013 › ETPT rémunérés par ce programme | PLF 2013 › ETP rémunérés par les opérateurs (3) › sous | PLF 2013 › ETP rémunérés par les opérateurs (3) › hors | PLF 2013 › ETP rémunérés par les opérateurs (3) › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2182,16 +2103,14 @@ EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
 (1)  La réalisation 2011 reprend la présentation du RAP 2011. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3)  Selon les informations fournies dans le PAP du programme chef de file.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p077-t266 pages=77 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 | LFI 2012* › Emplois sous plafond en ETP | Solde des transferts T2/T3 | Solde des › transferts internes | Solde des › transferts externes | Corrections techniques | Solde net des créations ou suppressions d'emplois | PLF 2013 › Emplois sous plafond en ETP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 820 |  |  |  |  | -15 | 805 |
 
-* Plafond voté en LFI 2012 ou le cas échéant en LFR
+- **Note** : * Plafond voté en LFI 2012 ou le cas échéant en LFR
 <!-- /tableau -->
 
 <!-- p. 78 -->
@@ -2203,10 +2122,9 @@ PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 L’établissement public du palais de la porte dorée (Cité nationale de l'histoire de l'immigration – CNHI – et aquarium) est un établissement public administratif créé par le décret n° 2006-1388 du 16 novembre 2006. Il est placé sous la tutelle des ministères chargés de la culture, de l'intégration, de l'éducation nationale et de la recherche. Opérateur de l'Etat, il est principalement financé à partir du programme 224 "Transmission des savoirs et démocratisation de la culture", chef de file, et du programme 104 "Intégration et accès à la nationalité française".
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p078-t332 pages=78 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p078-t332 pages=78 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2011 › Autorisations d’engagement | Réalisation 2011 › Crédits de paiement | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2223,10 +2141,8 @@ FINANCEMENT DE L’ÉTAT
 | Total | 6 184 | 6 184 | 5 770 | 5 770 | 4 833 | 4 833 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p078-t608 pages=78 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2011 (1) | LFI 2012 | PLF 2013 |
 | --- | --- | --- | --- |
@@ -2277,10 +2193,9 @@ Les activités de l’OFII sont financées en majeure partie par des ressources 
 <!-- p. 81 -->
 <!-- entete-page: PLF 2013 Intégration et accès à la nationalité française OPÉRATEURS Programme n° 104 81 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p081-t144 pages=81 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p081-t144 pages=81 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Réalisation 2011 › Autorisations d’engagement | Réalisation 2011 › Crédits de paiement | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2303,7 +2218,7 @@ La subvention allouée à l'OFII au titre des aides à la réinstallation des mi
 ### BUDGET PRÉVISIONNEL 2012 DE L’OPÉRATEUR
 
 <!-- tableau id=p081-t519 pages=81 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2011 (1) | Budget prévisionnel 2012 | Produits | Compte financier 2011 (1) | Budget prévisionnel 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -2323,7 +2238,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: 82 Intégration et accès à la nationalité française Programme n° 104 OPÉRATEURS PLF 2013 -->
 
 <!-- tableau id=p082-t131 pages=82 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2011 (1) | Budget prévisionnel 2012 | Ressources | Compte financier 2011 (1) | Budget prévisionnel 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -2339,8 +2254,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p082-t524 pages=82 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p082-t524 pages=82 -->
+- **Titre** : Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2353,10 +2269,8 @@ Avertissement : Les dépenses 2012 présentées par destination n’incluent pas
 | Total | 46 200 | 14 337 | 105 936 | 6 605 | 173 078 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p082-t682 pages=82 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2011 (1) | LFI 2012 | PLF 2013 |
 | --- | --- | --- | --- |
@@ -2422,10 +2336,8 @@ P216 Conduite et pilotage des politiques de l’intérieur
 <!-- p. 84 -->
 <!-- entete-page: 84 Intégration et accès à la nationalité française Programme n° 104 ANALYSE DES COÛTS PLF 2013 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p084-t147 pages=84 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |

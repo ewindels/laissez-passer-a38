@@ -247,10 +247,8 @@ Trésor (prêts de liquidités garantis par une mise en pension auprès du Trés
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p016-t255 pages=16 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 4 Charges de la dette de l’Etat | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
@@ -260,10 +258,8 @@ Trésor (prêts de liquidités garantis par une mise en pension auprès du Trés
 | Totaux 39 191 000 000 |  |  |  |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p016-t403 pages=16 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 4 Charges de la dette de l’Etat | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
@@ -278,10 +274,8 @@ Trésor (prêts de liquidités garantis par une mise en pension auprès du Trés
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p017-t255 pages=17 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 4 Charges de la dette de l’Etat | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
@@ -291,10 +285,8 @@ Trésor (prêts de liquidités garantis par une mise en pension auprès du Trés
 | Totaux 39 028 600 000 |  |  |  |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p017-t402 pages=17 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 4 Charges de la dette de l’Etat | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
@@ -307,10 +299,8 @@ Trésor (prêts de liquidités garantis par une mise en pension auprès du Trés
 <!-- p. 18 -->
 <!-- entete-page: 18 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 CRÉDITS DU PROGRAMME PLF 2007 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p018-t237 pages=18 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -326,10 +316,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p019-t236 pages=19 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -466,20 +454,16 @@ Même si l’Etat, en tant que trésorier et émetteur de titres de créance, es
 
 Le programme d’émission est majoritairement couvert par des adjudications, auxquelles participent les banques spécialistes en valeurs du Trésor (SVT). L’objectif premier de l’AFT est donc que ces opérations assurent la couverture du besoin de financement au long de l’année, avec une marge de sécurité suffisante. En conséquence, l’indicateur n° 1 est défini comme le nombre d’adjudications non couvertes, avec pour objectif 0. Par ailleurs, il est possible de mesurer le coefficient de sécurité des adjudications en comparant le volume des soumissions enregistrées au montant adjugé. Il convient de distinguer les BTF qui en moyenne enregistrent des taux de couverture supérieurs, des OAT et BTAN (indicateur n° 2). L’AFT a pu couvrir toutes ses adjudications en 2005 avec un taux de couverture élevé, de 236 % sur le moyen et long terme. Ce résultat tient à la relation de confiance établie avec les SVT, aux contacts réguliers avec les investisseurs français et internationaux et à la préparation de chaque adjudication. Les seuils fixés pour les taux de couverture des adjudications correspondent à ceux au-dessus desquels une adjudication est considérée par le marché, en l’état actuel, comme bien couverte. Le comportement de soumission aux adjudications dépend du contexte, notamment de l’appétit des investisseurs finaux et de la concurrence entre intermédiaires, aussi ces seuils peuvent-ils évoluer avec le temps. Par défaut, l’AFT a fixé comme objectif de long terme les niveaux qualifiés de bons par le marché actuel.
 
-### INDICATEUR 1.1 : Adjudications non couvertes ( 31 juillet 2005).
-
 <!-- tableau id=p029-t459 pages=29 -->
-INDICATEUR 1.1 : Adjudications non couvertes ( 31 juillet 2005).
+- **Titre** : INDICATEUR 1.1 : Adjudications non couvertes ( 31 juillet 2005).
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre | 0 | 0 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### INDICATEUR 1.2 : Taux de couverture moyen des adjudications ( 31 juillet 2005).
-
 <!-- tableau id=p029-t578 pages=29 -->
-INDICATEUR 1.2 : Taux de couverture moyen des adjudications ( 31 juillet 2005).
+- **Titre** : INDICATEUR 1.2 : Taux de couverture moyen des adjudications ( 31 juillet 2005).
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -494,10 +478,8 @@ Dans le cadre d’un exercice budgétaire, le besoin de financement de l’Etat 
 <!-- p. 31 -->
 <!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) 31 -->
 
-### INDICATEUR 2.1 : Indicateur temps.
-
 <!-- tableau id=p031-t143 pages=31 -->
-INDICATEUR 2.1 : Indicateur temps.
+- **Titre** : INDICATEUR 2.1 : Indicateur temps.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -506,10 +488,8 @@ INDICATEUR 2.1 : Indicateur temps.
 
 Précisions méthodologiques : En partant de l’ensemble des obligations émises au cours d’une année (en respectant les maturités et les volumes associés), l’automate compare les taux résultant de la politique d’émission réelle par rapport à ce qu’aurait donné une réalisation linéaire et quotidienne du programme d’émission. C’est-à-dire que l’automate émet chaque jour ouvré sur l’ensemble des maturités un volume constant de façon à ce qu’en fin d’année il ait émis sur chaque maturité le même encours que l’Agence. Dans ce cas, la sous (sur)-performance de l’Agence mise en évidence par cet indicateur viendra des choix concernant le calendrier des opérations, mais aussi, mécaniquement, de l’existence même, pour des raisons opérationnelles, des dates d’adjudication prédéterminées. C’est pourquoi l’AFT tente actuellement, en complément, de mesurer l’ordre de grandeur théorique de l’effet statistiquement imputable à l’existence de dates d’adjudication fixées. Un écart de - 4,6 signifie que le programme réalisé par l'Agence, traduit dans son équivalent 10 ans (c'est à dire traduit en un endettement sur 10 ans seulement) est moins coûteux en charge d'intérêt de 4,6 points de base que le programme de référence (endettement réalisé de manière linéaire tous les jours) traduit dans son équivalent 10 ans.
 
-### INDICATEUR 2.2 : Indicateur allocation.
-
 <!-- tableau id=p031-t391 pages=31 -->
-INDICATEUR 2.2 : Indicateur allocation.
+- **Titre** : INDICATEUR 2.2 : Indicateur allocation.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -523,10 +503,8 @@ Les taux d’intérêt à court terme étant en général moins élevés que les
 <!-- p. 32 -->
 <!-- entete-page: 32 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
-### INDICATEUR 3.1 : Durée de vie moyenne de la dette après swap.
-
 <!-- tableau id=p032-t621 pages=32 -->
-INDICATEUR 3.1 : Durée de vie moyenne de la dette après swap.
+- **Titre** : INDICATEUR 3.1 : Durée de vie moyenne de la dette après swap.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -555,10 +533,8 @@ Précisions méthodologiques : La durée de vie moyenne de la dette est calculé
 
 La dette financière non négociable est essentiellement composée de titres non dématérialisés. Contrairement à la dette négociable, le remboursement au souscripteur n’intervient pas automatiquement à l’échéance de l’emprunt. En effet, le paiement du capital et des intérêts s’effectue sur présentation du bénéficiaire au guichet d’un organisme habilité (réseau du Trésor Public, de la Poste et certains établissements bancaires). Après la date d’échéance de l’emprunt, certains titres demeurent donc non remboursés. En l’absence de présentation du souscripteur, les titres sont prescrits 30 ans après la date d’échéance de l’emprunt en ce qui concerne le capital et 5 ans après pour les intérêts. Compte tenu de l’ancienneté des titres et de la complexité de la réglementation, il a été décidé en cours d’année 2003 de renforcer les outils destinés à gérer les opérations de remboursement des emprunts non dématérialisés dont le volume est le plus significatif (bons du Trésor sur formules, emprunt obligatoire 1983 et emprunt libératoire 1976). Le volume de la dette financière non négociable représente moins de 0,04 % du total de la dette financière de l’Etat. Elle a vocation à s’éteindre progressivement soit par remboursement au souscripteur, soit par prescription. Ces opérations doivent être réalisées dans des conditions de sécurité optimum.
 
-### INDICATEUR 4.1 : Taux d’anomalie sur les opérations de remboursement de la dette non négociable.
-
 <!-- tableau id=p033-t533 pages=33 -->
-INDICATEUR 4.1 : Taux d’anomalie sur les opérations de remboursement de la dette non négociable.
+- **Titre** : INDICATEUR 4.1 : Taux d’anomalie sur les opérations de remboursement de la dette non négociable.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -580,10 +556,8 @@ En application de l’article 101 du Traité instituant les Communautés europé
 
 Par ailleurs, la baisse régulière du solde du compte a été rendue possible par l’amélioration du pilotage du compte et par la meilleure anticipation des mouvements financiers qui l’affectent (infra, objectif n°7). En effet, la nécessité absolue de maintenir un solde créditeur en fin de journée impose que toute réduction des encours présents sur le compte soit accompagnée par un renforcement de la visibilité sur les opérations financières exécutées quotidiennement. En 2005, ces flux atteignaient près de 22,5 Md€ par jour (en recettes comme en dépenses) pour un objectif cible de solde du compte de 100 M€ en fin de journée. Au total, l’objectif de l’AFT est de parvenir à atteindre en 2007 le solde moyen de 100 M€ après un niveau de 102 M€ en 2005. Il n’est pas prévu de modifier en 2007 le niveau de 100 M€ pour l’objectif de solde en fin de journée. A ce stade, tout progrès est, en effet, tributaire d’une nette amélioration de la prévisibilité des mouvements de trésorerie de l’Etat, en particulier des recettes fiscales et des versements de l’Etat à ses correspondants, qui ne devrait pas être opérationnelle avant mi-2007.
 
-### INDICATEUR 5.1 : Solde du compte de l’Etat à la Banque de France en fin de journée.
-
 <!-- tableau id=p034-t484 pages=34 -->
-INDICATEUR 5.1 : Solde du compte de l’Etat à la Banque de France en fin de journée.
+- **Titre** : INDICATEUR 5.1 : Solde du compte de l’Etat à la Banque de France en fin de journée.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -620,20 +594,16 @@ Ces résultats ont été obtenus en faisant usage de l’ensemble des instrument
 <!-- p. 36 -->
 <!-- entete-page: 36 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
-### INDICATEUR 6.1 : Rémunération des opérations de dépôts (prêts de liquidités) réalisées avec les Spécialistes en Valeur du Trésor (SVT).
-
 <!-- tableau id=p036-t155 pages=36 -->
-INDICATEUR 6.1 : Rémunération des opérations de dépôts (prêts de liquidités) réalisées avec les Spécialistes en Valeur du Trésor (SVT).
+- **Titre** : INDICATEUR 6.1 : Rémunération des opérations de dépôts (prêts de liquidités) réalisées avec les Spécialistes en Valeur du Trésor (SVT).
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | EONIA + 0,002 | EONIA | EONIA + 0,0011 | EONIA | EONIA | EONIA |
 <!-- /tableau -->
 
-### INDICATEUR 6.2 : Rémunération des opérations de pensions livrées réalisées avec les Spécialistes en Valeur du Trésor (prêts de liquidités garantis par une mise en pension auprès du Trésor de titres d’Etat d’un montant équivalent).
-
 <!-- tableau id=p036-t286 pages=36 -->
-INDICATEUR 6.2 : Rémunération des opérations de pensions livrées réalisées avec les Spécialistes en Valeur du Trésor (prêts de liquidités garantis par une mise en pension auprès du Trésor de titres d’Etat d’un montant équivalent).
+- **Titre** : INDICATEUR 6.2 : Rémunération des opérations de pensions livrées réalisées avec les Spécialistes en Valeur du Trésor (prêts de liquidités garantis par une mise en pension auprès du Trésor de titres d’Etat d’un montant équivalent).
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -649,10 +619,8 @@ La gestion de la trésorerie de l’Etat est fortement tributaire de la qualité
 
 En 2006, l’AFT a poursuivi ses efforts de meilleure anticipation des flux venant s’imputer sur le compte du Trésor, en vue de réduire drastiquement l’encaisse de précaution constituée avant les amortissements de BTAN et d’OAT. Eu égard à l’incertitude maximale de 10 Mds€ constatée entre des prévisions à trois semaines et le réalisé, l’Etat établissait, en effet, une encaisse de même montant, afin de garantir en toutes circonstances l’amortissement des titres publics. Lors de sa conférence de presse du 19 mai 2006, le Ministre a annoncé une modification sensible de l’orientation du pilotage de la trésorerie de l’Etat. A cette fin, il a demandé à ses services d’améliorer sensiblement les remontées d’information à l’AFT, une démarche initiée par l’adoption d’une circulaire du Ministre du 7 avril 2006. A fin juin 2006, avaient ainsi été mis en œuvre une annonce systématique des mouvements de trésorerie par la DGTPE (contributions internationales, flux liés aux participations de l’Etat, flux liés aux relations avec le secteur bancaire), par l’agence comptable des impôts de Paris (virements internationaux) et par l’agence comptable centrale du Trésor. A la même date, étaient en cours la construction d’une prévision en trésorerie du recouvrement des recettes fiscales avec la DGI, la DGCP et la DGDDI, ainsi que l’instauration pour les établissements publics nationaux, par voie réglementaire, d’un régime d’annonce obligatoire similaire à celui établi pour les collectivités locales Enfin, dans le cadre de la maîtrise de l’endettement public, le Ministre des Finances a annoncé, lors du conseil d’orientation des finances publiques du mardi 20 juin 2006, la création du comité interministériel sur la trésorerie des administrations publiques. Les missions qui ont été données au comité interministériel sont de trois ordres : (i) améliorer et centraliser la prévision des flux de trésorerie des administrations publiques ; (ii) réfléchir à la cohérence des gestions de trésorerie des administrations publiques ; (iii) identifier et impulser la mise en place de nouvelles procédures administratives et de nouveaux instruments informatiques de suivi de la gestion des fonds publics ou de prévision des flux de trésorerie. Un premier comité s’est réuni mercredi 12 juillet 2006. L’indicateur est constitué par le taux d’annonce préalable des opérations financières des seules collectivités locales. Ce choix s’explique par l’adoption dans la loi de finances rectificative pour 2004 d’un dispositif législatif définissant le principe et les modalités de l’annonce préalable des opérations financières des collectivités locales. Celles-ci représentent, par ailleurs, une partie très significative des flux financiers exécutés au bénéfice des correspondants (plus de 1,65 milliard d’€ chaque jour). Plus précisément, le champ considéré est celui des opérations financières de plus d’un million d’euros qui doivent être annoncées la veille avant 16 heures, en conformité avec le décret du 5 juillet 2004 qui porte application de l’article 117 de la loi de finances pour 2004 établissant le principe d’une information préalable. Cet indicateur a vocation à être étendu progressivement aux autres correspondants au fur et à mesure de la mise en place de dispositifs d’effets équivalents, ce qui irait dans le sens d’une sécurisation de la gestion de la trésorerie de l’Etat. Il est ainsi prévu d’inclure en 2007 dans le champ de l’indicateur les établissements publics nationaux, ainsi que les services de l’Etat. Les résultats obtenus dépendent au premier chef du comportement des collectivités locales, lesquelles ne sont pas tenues par le programme. Il reste que l’action des services de l’Etat joue également un rôle majeur, dont le taux d’annonce préalable peut constituer un indicateur de résultat pertinent. Les comptes des collectivités locales sont, en effet, tenus par le réseau de la direction générale de la comptabilité publique, l’information sur les annonces est transmise par les comptables du réseau, la supervision de la qualité de cette transmission est exercée conjointement par les services centraux de la direction générale de la comptabilité publique et par l’AFT. A cet égard, le mécanisme des annonces préalables donne lieu à l’organisation de journées d’études animées par la direction générale de la comptabilité publique et l’AFT dans les trésoreries générales de région. Au total, l’efficacité et la fluidité du dispositif administratif de l’Etat sont donc bien des facteurs du succès du système d’annonce, aussi bien que la coopération des collectivités locales.
 
-### INDICATEUR 7.1 : Taux d’annonce par les collectivités locales de leurs opérations financières supérieures à un million d’euros et affectant le compte du Trésor.
-
 <!-- tableau id=p037-t690 pages=37 -->
-INDICATEUR 7.1 : Taux d’annonce par les collectivités locales de leurs opérations financières supérieures à un million d’euros et affectant le compte du Trésor.
+- **Titre** : INDICATEUR 7.1 : Taux d’annonce par les collectivités locales de leurs opérations financières supérieures à un million d’euros et affectant le compte du Trésor.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -807,10 +775,8 @@ L’AFT est dépendante pour la bonne exécution de ses opérations des diligenc
 <!-- p. 42 -->
 <!-- entete-page: 42 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
-### INDICATEUR 8.1 : Qualité du système de contrôle (occurrence des incidents ou infractions).
-
 <!-- tableau id=p042-t143 pages=42 -->
-INDICATEUR 8.1 : Qualité du système de contrôle (occurrence des incidents ou infractions).
+- **Titre** : INDICATEUR 8.1 : Qualité du système de contrôle (occurrence des incidents ou infractions).
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -822,10 +788,8 @@ INDICATEUR 8.1 : Qualité du système de contrôle (occurrence des incidents ou 
 | Notation externe du contrôle interne : Système de documentation et d’information | Note entre 1 et 4 | 1 | 1 | 1 | 1 | 1 | 1 |
 <!-- /tableau -->
 
-### INDICATEUR 8.2 : Nombre d’incidents d’exécution des opérations de dette et de trésorerie.
-
 <!-- tableau id=p042-t381 pages=42 -->
-INDICATEUR 8.2 : Nombre d’incidents d’exécution des opérations de dette et de trésorerie.
+- **Titre** : INDICATEUR 8.2 : Nombre d’incidents d’exécution des opérations de dette et de trésorerie.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -839,10 +803,8 @@ INDICATEUR 8.2 : Nombre d’incidents d’exécution des opérations de dette et
 
 # JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p043-t221 pages=43 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’acti › / sous-action | Autorisations d’engagement › on Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -888,7 +850,7 @@ La hausse des taux courts a donc été bien plus soutenue que celle des taux lon
 4 des économistes et anticipations de marché
 
 <!-- tableau id=p044-t205 pages=44 -->
-Évolution des taux d’intérêt, prévisions du « Consensus Forecast »
+- **Titre** : Évolution des taux d’intérêt, prévisions du « Consensus Forecast »
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1007,7 +969,7 @@ L’indicateur d’écarts de taux ou de « spread »7, qui apprécie le coût d
 <!-- entete-page: 46 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p046-t182 pages=46 -->
-Taux moyen pondéré des émissions d’OAT et BTAN de l’année
+- **Titre** : Taux moyen pondéré des émissions d’OAT et BTAN de l’année
 
 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | au 30/06/2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1016,10 +978,8 @@ Taux moyen pondéré des émissions d’OAT et BTAN de l’année
 
 ### 2. INDICATEURS DE CONTEXTE BUDGÉTAIRE
 
-### 2.1 Évolution du besoin de financement de l’État : tableau de financement prévisionnel pour 2006 et 2007 et projection illustrative jusqu’en 2010 (en Md€)
-
 <!-- tableau id=p046-t336 pages=46-47 -->
-2.1 Évolution du besoin de financement de l’État : tableau de financement prévisionnel pour 2006 et 2007 et projection illustrative jusqu’en 2010 (en Md€)
+- **Titre** : 2.1 Évolution du besoin de financement de l’État : tableau de financement prévisionnel pour 2006 et 2007 et projection illustrative jusqu’en 2010 (en Md€)
 
 |  | 2005 (PLF) | 2006 (PLF) | 2006 (décembre 2005)9 | 2006 (estimation septembre) | 2007 (PLF) | 2008 (projection) | 2009 (projection) | 2010 (projection) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1185,7 +1145,7 @@ En l’absence de données cohérentes relatives à la dette de l’État, cette
 <!-- entete-page: PLF 2007 Charge de la dette et trésorerie de l’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 49 -->
 
 <!-- tableau id=p049-t129 pages=49 -->
-Dette publique en % du PIB au sein des pays de l’Union Européenne
+- **Titre** : Dette publique en % du PIB au sein des pays de l’Union Européenne
 
 |  | 2002 | 2003 | 2004 | 2005 |
 | --- | --- | --- | --- | --- |
@@ -1197,7 +1157,7 @@ Dette publique en % du PIB au sein des pays de l’Union Européenne
 La dette publique française s’est accrue en part de PIB en 2005, tout comme pour la zone euro et au-delà, l’Union Européenne à 25 pays. Ce sont surtout les principaux pays de la zone en termes d’endettement qui ont vu leur dette s’accroître, comme la France, l’Allemagne et l’Italie. 2.5 Composantes budgétaires du programme « Charge de la dette et trésorerie de l’État » : la charge de la dette Au sein de la mission «  Engagements financiers de l'État », le programme « Charge de la dette et trésorerie de l'État » est mis en œuvre par l’Agence France Trésor. Au plan budgétaire, le programme « Charge de la dette et trésorerie de l'État » retrace les crédits relatifs à la charge nette de la dette de l'État. Ces crédits sont eux-mêmes le solde des différents produits et charges liés à la gestion de la dette et de la trésorerie : charge d'intérêts mais aussi recettes de placements, produits des contrats d'échange de taux (swaps), etc. Ces différentes opérations sont détaillées dans un compte de commerce « Gestion de la dette et de la trésorerie de l’État » (cf. encadré) prévu explicitement par la loi organique. Le document de présentation du compte de commerce comporte, de ce fait, des informations détaillées relatives aux opérations financières retracées sur le compte de commerce et une justification de l’autorisation de découvert.
 
 <!-- tableau id=p049-t464 pages=49 -->
-BUDGET GENERAL
+- **Titre** : BUDGET GENERAL
 
 |  |
 | --- |
@@ -1229,7 +1189,7 @@ Solde : Découvert limitatif
 <!-- entete-page: 50 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p050-t132 pages=50 -->
-Charge budgétaire constatée en exécution et/ou prévue (en millions d’euros)
+- **Titre** : Charge budgétaire constatée en exécution et/ou prévue (en millions d’euros)
 
 | 17 Composantes du programme | 2002 Résultat | 2003 Résultat | 2004 Résultat | 2005 Résultat | 2006 LFI | 2007 PLF |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1256,10 +1216,8 @@ Ces chiffres représentent la charge budgétaire en 2007 liée à la dette de l�
 <!-- p. 51 -->
 <!-- entete-page: PLF 2007 Charge de la dette et trésorerie de l’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 51 -->
 
-### 2.6 Une présentation du détail de la charge de la dette de l’État en optique budgétaire
-
 <!-- tableau id=p051-t139 pages=51 -->
-2.6 Une présentation du détail de la charge de la dette de l’État en optique budgétaire
+- **Titre** : 2.6 Une présentation du détail de la charge de la dette de l’État en optique budgétaire
 
 | Comptabilité budgétaire (en millions d’euros) | Recettes | Dépenses | Solde* |
 | --- | --- | --- | --- |
@@ -1286,7 +1244,7 @@ Ces chiffres représentent la charge budgétaire en 2007 liée à la dette de l�
 | Divers | -35 | 59 | 24 |
 | ENSEMBLE | -5 007,6 | 43 931,6 | 38 924 |
 
-* Dépenses - recettes (valeur négative si recettes > dépenses)
+- **Note** : * Dépenses - recettes (valeur négative si recettes > dépenses)
 <!-- /tableau -->
 
 Les programmes successifs « Gestion de la dette et de la trésorerie de l’État » annexés aux projets de loi de finances pour 2003 à 2005, puis le projet annuel de performances du programme « Charge de la dette et trésorerie de l’État » annexé au projet de loi de finances pour 2006, comportaient une évaluation de la charge de la dette en comptabilité d’exercice. A compter de l’année 2006, cette information est disponible pour l’année écoulée dans le compte de résultat établi selon le plan comptable des établissements de crédit rendu public par l’agence France Trésor dans son rapport annuel. La charge de la dette sera également présentée en comptabilité d’exercice dans le compte général de l’État qui sera établi pour la première fois pour l’exercice 2006. Il a donc été considéré qu’il n’était plus nécessaire d’inclure cette information dans la documentation budgétaire.
@@ -1301,7 +1259,7 @@ L’Agence France Trésor, créée le 8 février 2001 par arrêté du ministre d
 …sur les crédits du programme « Conduite et pilotage des politiques économique, financière et industrielle » s’agissant du fonctionnement  (missions, représentations, fournitures) et de l’investissement (matériel et applications informatiques). Il est à noter que l’unité opérationnelle (UO) gérée par l’AFT ne comprend que les crédits relatifs aux prestations externes.
 
 <!-- tableau id=p052-t211 pages=52 -->
-Répartition des dépenses de fonctionnement de l’AFT (en millions d’euros)
+- **Titre** : Répartition des dépenses de fonctionnement de l’AFT (en millions d’euros)
 
 |  | 2002 Résultat | 2003 Résultat | 2004 Résultat | 2005 Résultat | 2006 Prévision | 2007 Prévision |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1370,10 +1328,8 @@ CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE, FINANCIÈRE ET INDUSTRIELLE
 <!-- p. 54 -->
 <!-- entete-page: 54 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 ANALYSE DES COÛTS PLF 2007 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p054-t171 pages=54 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1480,10 +1436,8 @@ Assurance crédit : le montant de promesses de garanties délivrées en 2005 s�
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p060-t255 pages=60 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
@@ -1500,10 +1454,8 @@ Assurance crédit : le montant de promesses de garanties délivrées en 2005 s�
 | Totaux 292 600 000 |  |  |  |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p060-t523 pages=60 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
@@ -1525,10 +1477,8 @@ Assurance crédit : le montant de promesses de garanties délivrées en 2005 s�
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p061-t255 pages=61 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
@@ -1545,10 +1495,8 @@ Assurance crédit : le montant de promesses de garanties délivrées en 2005 s�
 | Totaux 283 900 000 |  |  |  |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p061-t522 pages=61 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
@@ -1568,10 +1516,8 @@ Assurance crédit : le montant de promesses de garanties délivrées en 2005 s�
 <!-- p. 62 -->
 <!-- entete-page: 62 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 CRÉDITS DU PROGRAMME PLF 2007 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p062-t237 pages=62 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1585,10 +1531,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p063-t236 pages=63 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1758,10 +1702,8 @@ Cette action retrace les dépenses liées à la mise en jeu de la garantie de l�
 
 Pour concourir à une gestion équilibrée à moyen terme du risque pris par l’Etat au travers de ses garanties et ses promesses de garanties, tout en servant au mieux les besoins et la demande des entreprises, il convient ne pas concentrer les prises en garantie sur les plus mauvaises catégories de risques. Les niveaux de primes facturées aux entreprises traduisent déjà les différentes qualités de risques garantis par l’Etat et concourent ainsi à l’équilibre des procédures. Toutefois, il paraît utile d’observer le maintien d’un indice moyen pondéré de risque pays du portefeuille garanti, ainsi qu’un indice moyen pondéré des flux de prise en garantie sur l’année. L’OCDE classe chaque année tous les pays en sept catégories de risques, du meilleur au plus dégradé, et une catégorie comprise entre 1 et 7 peut ainsi être associée à chaque prise en garantie effectuée par la Coface pour le compte de l’Etat, permettant ensuite le calcul des indices moyens pondérés présentés à l’indicateur n° 1. La cible d’un indice maintenu entre les niveaux 2 et 4,5 parait appropriée : les meilleures catégories OCDE doivent être prises en charge par le marché privé quand il le peut, et un indice trop élevé conduit à un risque global budgétairement difficilement maîtrisable à moyen terme.
 
-### INDICATEUR 1.1 : Indice moyen pondéré du portefeuille des risques de l’assurance-crédit (risque pays).
-
 <!-- tableau id=p071-t445 pages=71 -->
-INDICATEUR 1.1 : Indice moyen pondéré du portefeuille des risques de l’assurance-crédit (risque pays).
+- **Titre** : INDICATEUR 1.1 : Indice moyen pondéré du portefeuille des risques de l’assurance-crédit (risque pays).
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1776,10 +1718,8 @@ Un des critères principaux de sélection des dossiers est la concurrence au mom
 <!-- p. 72 -->
 <!-- entete-page: 72 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
-### INDICATEUR 2.1 : Position nette réévaluée (valeur du portefeuille risque/couverture au 31/12 de l’année).
-
 <!-- tableau id=p072-t143 pages=72 -->
-INDICATEUR 2.1 : Position nette réévaluée (valeur du portefeuille risque/couverture au 31/12 de l’année).
+- **Titre** : INDICATEUR 2.1 : Position nette réévaluée (valeur du portefeuille risque/couverture au 31/12 de l’année).
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1788,10 +1728,8 @@ INDICATEUR 2.1 : Position nette réévaluée (valeur du portefeuille risque/couv
 
 Précisions méthodologiques : La position nette réévaluée correspond à la valeur de marché du portefeuille de risque de la Coface, c'est-à-dire la valeur des couvertures mises en place diminuée des indemnités futures évaluées à partir des données du marché des changes. Source des données : Coface.
 
-### INDICATEUR 2.2 : Nombre d’entreprises ayant bénéficié d’une garantie de change, dont nombre de PME.
-
 <!-- tableau id=p072-t281 pages=72 -->
-INDICATEUR 2.2 : Nombre d’entreprises ayant bénéficié d’une garantie de change, dont nombre de PME.
+- **Titre** : INDICATEUR 2.2 : Nombre d’entreprises ayant bénéficié d’une garantie de change, dont nombre de PME.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1810,10 +1748,8 @@ L’assurance-prospection donne lieu à l’ouverture annuelle de crédits éval
 <!-- p. 73 -->
 <!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 73 -->
 
-### INDICATEUR 3.1 : Effet de levier de l’assurance-prospection.
-
 <!-- tableau id=p073-t143 pages=73 -->
-INDICATEUR 3.1 : Effet de levier de l’assurance-prospection.
+- **Titre** : INDICATEUR 3.1 : Effet de levier de l’assurance-prospection.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1822,10 +1758,8 @@ INDICATEUR 3.1 : Effet de levier de l’assurance-prospection.
 
 (*) Ratio (exportations générées/indemnités versées) Précisions méthodologiques : Somme des exportations générées par les prospections sur la durée de vie entière de la garantie (durée d’indemnisation et d’amortissement) divisée par le montant total des indemnités versées aux entreprises pour les contrats s’achevant au cours de l’année considérée. Source des données : Coface.
 
-### INDICATEUR 3.2 : Taux de retour en fin de période de garantie.
-
 <!-- tableau id=p073-t291 pages=73 -->
-INDICATEUR 3.2 : Taux de retour en fin de période de garantie.
+- **Titre** : INDICATEUR 3.2 : Taux de retour en fin de période de garantie.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1839,10 +1773,8 @@ Précisions méthodologiques : Rapport entre la somme des chiffres d’affaires 
 
 # JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p074-t221 pages=74 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1872,10 +1804,8 @@ En application de l’article 10 de la loi organique, le programme supporte les 
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Agriculture et environnement
-
 <!-- tableau id=p075-t231 pages=75 -->
-ACTION n° 01 : Agriculture et environnement
+- **Titre** : ACTION n° 01 : Agriculture et environnement
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1885,10 +1815,8 @@ ACTION n° 01 : Agriculture et environnement
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p075-t366 pages=75 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1911,10 +1839,8 @@ La dotation de l’action correspond aux appels en garantie au titre de la proc�
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p076-t167 pages=76 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1944,10 +1870,8 @@ DÉPENSES D’INTERVENTION
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p077-t167 pages=77 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1973,10 +1897,8 @@ DÉPENSES D’INTERVENTION
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p077-t616 pages=77 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2008,10 +1930,8 @@ Les crédits inscrits sur cette action pour 2007 devraient couvrir les appels é
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p078-t648 pages=78 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2108,10 +2028,8 @@ DEVELOPPEMENT DES ENTREPRISES
 <!-- p. 81 -->
 <!-- entete-page: PLF 2007 Appels en garantie de l’État (crédits évaluatifs) ANALYSE DES COÛTS Programme n° 114 81 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p081-t171 pages=81 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2220,10 +2138,8 @@ La finalité du programme est d’accompagner les dispositifs de financement du 
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p087-t255 pages=87 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
@@ -2232,10 +2148,8 @@ La finalité du programme est d’accompagner les dispositifs de financement du 
 | Totaux 1 149 000 000 |  |  |  |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p087-t398 pages=87 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
@@ -2249,10 +2163,8 @@ La finalité du programme est d’accompagner les dispositifs de financement du 
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p088-t255 pages=88 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
@@ -2261,10 +2173,8 @@ La finalité du programme est d’accompagner les dispositifs de financement du 
 | Totaux 1 200 000 000 |  |  |  |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p088-t398 pages=88 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
@@ -2276,10 +2186,8 @@ La finalité du programme est d’accompagner les dispositifs de financement du 
 <!-- p. 89 -->
 <!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 145 Épargne 89 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p089-t237 pages=89 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2294,10 +2202,9 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉVALUATION DES DÉPENSES FISCALES18
 
-### DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
-
-<!-- tableau id=p090-t254 pages=90-91 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+<!-- tableau id=p090-t254 pages=90-91 -->
+- **Titre** : DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+- **Unité** : (En millions d’euros)
 
 | Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
@@ -2347,10 +2254,8 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p092-t236 pages=92 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2398,7 +2303,7 @@ Le programme comprend deux actions :
 <!-- entete-page: 94 Épargne Programme n° 145 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 <!-- tableau id=p094-t126 pages=94 -->
-Encours à fin décembre 2005
+- **Titre** : Encours à fin décembre 2005
 
 | Unités : M€ | Encours | dont Intérêts capitalisés |
 | --- | --- | --- |
@@ -2412,7 +2317,7 @@ Encours à fin décembre 2005
 | Livret Bleu PP | 16.970 | 344 |
 | Totaux | 595.144 | 17.785 |
 
-* Intérêts accumulés dans l'année sur CEL et PEL confondus, primes d’Etat PEL comprises. RÉCAPITULATION DES ACTIONS
+- **Note** : * Intérêts accumulés dans l'année sur CEL et PEL confondus, primes d’Etat PEL comprises. RÉCAPITULATION DES ACTIONS
 <!-- /tableau -->
 
 ACTION n° 01 : Épargne logement
@@ -2456,10 +2361,8 @@ L’Etat assure également d’éventuelles dotations d’équilibre du fonds de
 
 Il s’agit de s’assurer de l’accès privilégié des organismes de logement social à une ressource attractive. Les dispositifs de financement du logement social par l’épargne réglementée pilotés par le ministère chargé de l’économie doivent poursuivre cet objectif. La part des Fonds d’Epargne employée au financement des organismes de logement social ou au refinancement des banques prêtant à ces organismes pour financer des programmes de logements sociaux est un indicateur de l’accessibilité de la ressource (indicateur n° 1). Le ministère chargé de l’économie détermine les taux des prêts accordés sur Fonds d’Epargne, ce qui constitue son principal levier d’action. Le Prêt Locatif Social (PLS) est un prêt aux organismes de logement social, qui se financent auprès d’établissements de crédit ayant réservé une enveloppe de refinancement sur ressource des Fonds d’Epargne, au cours d’une adjudication, sous la responsabilité de la direction générale du Trésor et de la politique économique. Les établissements de crédit répercutent sur le taux des prêts aux organismes sociaux la marge qu’ils prennent sur le taux de refinancement. Le niveau de cette marge constitue donc un indicateur de l’efficacité du dispositif (indicateur n° 2). Plus le niveau est faible, plus le produit est efficace. Le levier d’action est constitué par le calibrage technique du produit, qui détermine son attractivité pour les banques.
 
-### INDICATEUR 1.1 : Pourcentage des ressources des Fonds d’Epargne employé au financement du logement social (flux de l’année).
-
 <!-- tableau id=p097-t470 pages=97 -->
-INDICATEUR 1.1 : Pourcentage des ressources des Fonds d’Epargne employé au financement du logement social (flux de l’année).
+- **Titre** : INDICATEUR 1.1 : Pourcentage des ressources des Fonds d’Epargne employé au financement du logement social (flux de l’année).
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2468,10 +2371,8 @@ INDICATEUR 1.1 : Pourcentage des ressources des Fonds d’Epargne employé au fi
 
 Précisions méthodologiques : Sources des données : les données sont issues du rapport annuel de la Caisse des dépôts et consignations (CDC). L’indicateur est construit en rapportant l’encours des prêts accordés sur Fonds d’épargne dédiés au financement du logement social à l’encours total des fonds disponibles collectés par l'intermédiaires des livrets A et Bleu. Maintenir un seuil minimum permet d’illustrer que la ressource est adaptée à des financements attractifs pour les organismes de logement social.
 
-### INDICATEUR 1.2 : Marge moyenne des établissements de crédit sur les prêts locatifs sociaux (PLS).
-
 <!-- tableau id=p097-t647 pages=97 -->
-INDICATEUR 1.2 : Marge moyenne des établissements de crédit sur les prêts locatifs sociaux (PLS).
+- **Titre** : INDICATEUR 1.2 : Marge moyenne des établissements de crédit sur les prêts locatifs sociaux (PLS).
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2487,10 +2388,8 @@ Précisions méthodologiques : Sources des données : la source des données est
 
 Etre propriétaire d’un logement est l’un des objectifs principaux des ménages. Certains dispositifs d’épargne décrits dans le programme ont pour finalité de faciliter l’accession à la propriété, en incitant les ménages à un comportement d’épargne qui leur permette de constituer un apport personnel avant d’emprunter (comme le PEL), en offrant à certains locataires de logement social la possibilité d’en devenir propriétaire (comme le PSLA), ou en octroyant des prêts à l’accession sociale à des ménages sous certaines conditions de ressources, leur permettant de réaliser un investissement sans apport personnel (PAS). L’indicateur de marge sur Prêt Social de Location Accession (PSLA) (indicateur n°1) traduit l’efficacité sociale du dispositif refinancé par la Caisse des dépôts et consignations : les établissements de crédit réservent une enveloppe de refinancement à la CDC, financent des prêts PSLA aux organismes sociaux, qui les transfèrent aux locataires-accédants si ceux-ci souhaitent lever leur option d’accession. Plus la marge sur PSLA est faible, plus les conditions de levée de l’option sont favorables au ménage locataire-accédant. Le dispositif est récent : il a été mis en place en 2004. L’indicateur de sinistralité sur PAS (indicateur n°2) traduit l’efficacité du dispositif du prêt à l’accession sociale. Le programme finance les frais de gestion et le contrôle des prêts conventionnés auxquels l’État apporte sa garantie. Maintenir un faible taux de sinistralité sur PAS témoigne de l’efficacité du produit et de son juste calibrage par les services du ministère chargé de l’économie. La dépense budgétaire liée à l’épargne logement (paiement des primes) dépend essentiellement de la décision des détenteurs de PEL de clore ou non leur plan et de la manière dont ils usent des nombreuses options attachées à ce produit. L’optimisation du contrôle de la mono-détention du PEL par les détenteurs de produits d’épargne logement (indicateur n°3) permet de s’assurer du respect de la réglementation et de prévenir des versements multiples de primes à une même personne, dans des conditions non prévues par la réglementation. Le taux de multi-détenteurs doit s’amenuiser à mesure que les procédures de contrôle élaborées sous l’égide des services du ministère chargé de l’économie sont mises en œuvre. Eliminer les multi-détenteurs de PEL permet de s’assurer de l’efficacité de la dépense budgétaire : les primes dues aux épargnants leur sont payées dans le strict respect de la réglementation. La réorganisation de ce contrôle se poursuit avec le CFF et les établissements de crédit. Enfin, le taux de transformation des dépôts d’épargne logement en prêts (indicateur n°4) permet de mesurer dans quelle proportion ces produits sont utilisés conformément à leur vocation initiale et de juger parallèlement des effets de la réforme intervenue en 2002, conditionnant l’octroi de la prime à la souscription d’un prêt au logement.
 
-### INDICATEUR 2.1 : Marge moyenne des établissements de crédit sur le financement des prêts sociaux de location-accession (PSLA) accordés sur les ressources des fonds d’épargne.
-
 <!-- tableau id=p098-t590 pages=98 -->
-INDICATEUR 2.1 : Marge moyenne des établissements de crédit sur le financement des prêts sociaux de location-accession (PSLA) accordés sur les ressources des fonds d’épargne.
+- **Titre** : INDICATEUR 2.1 : Marge moyenne des établissements de crédit sur le financement des prêts sociaux de location-accession (PSLA) accordés sur les ressources des fonds d’épargne.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2499,10 +2398,8 @@ INDICATEUR 2.1 : Marge moyenne des établissements de crédit sur le financement
 
 Précisions méthodologiques : Sources des données : la source des données est constituée par les résultats de l’adjudication de l’enveloppe de refinancement PSLA tenue en début d’année à la Caisse des dépôts et consignations. L’indicateur est construit en effectuant la moyenne des marges des établissements de crédit sur les enveloppes de refinancement, pondérée par leur poids dans l’enveloppe réservée à la CDC. Le taux pour l’épargnant dépend directement du taux des prêts des établissements de crédit aux organismes sociaux.
 
-### INDICATEUR 2.2 : Taux de sinistralité sur prêts « accession sociale » bénéficiant de la garantie de l’État.
-
 <!-- tableau id=p098-t756 pages=98 -->
-INDICATEUR 2.2 : Taux de sinistralité sur prêts « accession sociale » bénéficiant de la garantie de l’État.
+- **Titre** : INDICATEUR 2.2 : Taux de sinistralité sur prêts « accession sociale » bénéficiant de la garantie de l’État.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2514,10 +2411,8 @@ INDICATEUR 2.2 : Taux de sinistralité sur prêts « accession sociale » béné
 
 Précisions méthodologiques : Sources des données : les données sont fournies par la SGFGAS. Tout prêt garanti par le Fonds de garantie pour l’accession sociale à la propriété (FGAS) sur lequel survient un sinistre peut faire l’objet, à condition que l’établissement de crédit prêteur fasse la déclaration de sinistre, d’une indemnisation par le FGAS. Est considéré comme sinistre toute perte actuarielle liée à un événement particulier intervenant dans la vie du prêt. Tout dossier de sinistre fait l’objet d’une instruction par la Société de gestion du FGAS (SGFGAS) voire d’un contrôle de l’inspection de la SGFGAS. Pour les générations 2007 et suivantes, un nouveau mécanisme de garantie des prêts sera mis en œuvre en 2007. Il est envisagé que la SGFGAS en poursuive le suivi statistique.
 
-### INDICATEUR 2.3 : Taux de régularisation des multi-détentions de PEL dans les établissements contrôlés.
-
 <!-- tableau id=p099-t263 pages=99 -->
-INDICATEUR 2.3 : Taux de régularisation des multi-détentions de PEL dans les établissements contrôlés.
+- **Titre** : INDICATEUR 2.3 : Taux de régularisation des multi-détentions de PEL dans les établissements contrôlés.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2526,10 +2421,8 @@ INDICATEUR 2.3 : Taux de régularisation des multi-détentions de PEL dans les �
 
 Précisions méthodologiques : La multi détention de PEL se traduit par des homonymies dans les destinataires des primes versées par l’Etat sur ce produit. L’indicateur proposé mesure la diminution du nombre de multi détentions, qui résulte de la régularisation des primes indues. L’indicateur est construit en rapportant le cumul des primes régularisées auprès du Crédit Foncier de France (CFF) par les établissements de crédit depuis 2002 au stock de primes homonymes intra bancaires existant à fin 2002. Sources des données : les données sont fournies par certaines banques, la CDC, et le Crédit Foncier de France (qui assurent le paiement des primes et le contrôle des détenteurs de PEL).
 
-### INDICATEUR 2.4 : Taux de transformation des dépôts d’épargne logement en prêts.
-
 <!-- tableau id=p099-t447 pages=99 -->
-INDICATEUR 2.4 : Taux de transformation des dépôts d’épargne logement en prêts.
+- **Titre** : INDICATEUR 2.4 : Taux de transformation des dépôts d’épargne logement en prêts.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2543,10 +2436,8 @@ Le programme recense tous les produits d’épargne réglementée dont la collec
 <!-- p. 100 -->
 <!-- entete-page: 100 Épargne Programme n° 145 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
-### INDICATEUR 3.1 : Résultat net des fonds d’épargne.
-
 <!-- tableau id=p100-t290 pages=100 -->
-INDICATEUR 3.1 : Résultat net des fonds d’épargne.
+- **Titre** : INDICATEUR 3.1 : Résultat net des fonds d’épargne.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2555,10 +2446,8 @@ INDICATEUR 3.1 : Résultat net des fonds d’épargne.
 
 Précisions méthodologiques : Source des données : Fonds d’épargne. Mode de calcul : Résultat net tel que publié dans les comptes annuels des Fonds d'épargne. NB : la valeur de la réalisation 2004 a été actualisée par rapport au projet annuel de performances pour 2006
 
-### INDICATEUR 3.2 : Indicateur de liquidité globale.
-
 <!-- tableau id=p100-t438 pages=100 -->
-INDICATEUR 3.2 : Indicateur de liquidité globale.
+- **Titre** : INDICATEUR 3.2 : Indicateur de liquidité globale.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2572,10 +2461,8 @@ Précisions méthodologiques : Source des données : Rapport annuel de la CDC. M
 
 # JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p101-t221 pages=101 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2589,10 +2476,8 @@ Précisions méthodologiques : Source des données : Rapport annuel de la CDC. M
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Épargne logement
-
 <!-- tableau id=p102-t231 pages=102 -->
-ACTION n° 01 : Épargne logement
+- **Titre** : ACTION n° 01 : Épargne logement
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2602,10 +2487,8 @@ ACTION n° 01 : Épargne logement
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p102-t366 pages=102 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2671,10 +2554,8 @@ Montant (en M€)
 
 Exécution (M€) Inscription LFI (M€) Nombre de primes payées
 
-### ACTION n° 02 : Instruments de financement du logement
-
 <!-- tableau id=p103-t637 pages=103 -->
-ACTION n° 02 : Instruments de financement du logement
+- **Titre** : ACTION n° 02 : Instruments de financement du logement
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2689,10 +2570,8 @@ ACTION n° 02 : Instruments de financement du logement
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p104-t171 pages=104 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2793,10 +2672,8 @@ CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE, FINANCIÈRE ET INDUSTRIELLE
 <!-- p. 107 -->
 <!-- entete-page: PLF 2007 ANALYSE DES COÛTS Programme n° 145 Épargne 107 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p107-t184 pages=107 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2875,10 +2752,8 @@ La participation de l’Etat aux majorations légales de rentes viagères est n�
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p113-t255 pages=113 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
@@ -2886,10 +2761,8 @@ La participation de l’Etat aux majorations légales de rentes viagères est n�
 | Totaux 230 000 000 |  |  |  |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p113-t386 pages=113 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
@@ -2902,10 +2775,8 @@ La participation de l’Etat aux majorations légales de rentes viagères est n�
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p114-t255 pages=114 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
@@ -2913,10 +2784,8 @@ La participation de l’Etat aux majorations légales de rentes viagères est n�
 | Totaux 237 000 000 |  |  |  |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p114-t385 pages=114 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
@@ -2927,10 +2796,8 @@ La participation de l’Etat aux majorations légales de rentes viagères est n�
 <!-- p. 115 -->
 <!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 168 Majoration de rentes 115 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p115-t237 pages=115 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2945,10 +2812,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p116-t236 pages=116 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2985,10 +2850,8 @@ Caisse Nationale de Prévoyance (CNP) et 80 % pour les contrats souscrits auprè
 
 # JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p119-t221 pages=119 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3001,10 +2864,8 @@ Caisse Nationale de Prévoyance (CNP) et 80 % pour les contrats souscrits auprè
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Participation de l’État aux majorations de rentes viagères
-
 <!-- tableau id=p120-t231 pages=120 -->
-ACTION n° 01 : Participation de l’État aux majorations de rentes viagères
+- **Titre** : ACTION n° 01 : Participation de l’État aux majorations de rentes viagères
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3014,10 +2875,8 @@ ACTION n° 01 : Participation de l’État aux majorations de rentes viagères
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p120-t369 pages=120 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3034,10 +2893,8 @@ Le versement par l’Etat de la part des majorations légales de rentes viagère
 <!-- p. 121 -->
 <!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 168 Majoration de rentes 121 -->
 
-### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p121-t147 pages=121 -->
-ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
+- **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
 
 | Autorisations d’engagement › Affectées non engagées au 31/12/2005 | Autorisations d’engagement › Engagements sur années antérieures non couverts par des paiements au 31/12/2005 | Autorisations d’engagement › LFI 2006 + reports | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › LFI 2006 + reports | Crédits de paiement › Demandés sur autorisations d’engagement antérieures | Crédits de paiement › Demandés sur autorisations d’engagement nouvelles | Différence |
 | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -36,7 +36,6 @@ errata: []
 www.securite-sociale.fr
 
 <!-- p. 3 -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Autonomie • 3 -->
 
 L'article L0111-4 du code de la sécurité sociale prévoit que « sont jointes au projet de loi de financement de la sécurité sociale de l'année des annexes présentant, pour les années à venir, les programmes de qualité et d'efficience relatifs aux dépenses et aux recettes de chaque branche de la sécurité sociale ; ces programmes comportent un diagnostic de situation appuyé notamment sur les données sanitaires et sociales de la population, des objectifs retracés au moyen d'indicateurs précis dont le choix est justifié, une présentation des moyens mis en œuvre pour réaliser ces objectifs et l'exposé des résultats atteints lors des deux derniers exercices clos et, le cas échéant, lors de l'année en cours ». Les six rapports d’évaluation des politiques de sécurité sociale (REPSS), qui prennent la suite des programmes de qualité et d’efficience (PQE), sont ainsi destinés à mesurer la performance des politiques de sécurité sociale et leur impact sur les conditions de vie des Français. Ils se composent de trois parties:
 
@@ -48,7 +47,6 @@ L'article L0111-4 du code de la sécurité sociale prévoit que « sont jointes 
 
 <!-- p. 4 -->
 <!-- entete-page: Sommaire -->
-<!-- pied-page: 4 • Rapport d'évaluation des politiques de sécurité sociale - Autonomie -->
 
 ## SOMMAIRE
 
@@ -80,7 +78,6 @@ L'article L0111-4 du code de la sécurité sociale prévoit que « sont jointes 
 
 <!-- p. 5 -->
 <!-- entete-page: Sommaire -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Autonomie • 5 -->
 
 <!-- sommaire -->
   - 2.2. Réduire les disparités territoriales de prise en charge des personnes handicapées — p. 52
@@ -101,7 +98,6 @@ L'article L0111-4 du code de la sécurité sociale prévoit que « sont jointes 
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Autonomie • 7 -->
 
 ## OBJECTIF N°1 : SYNTH ESE
 
@@ -123,7 +119,6 @@ Par ailleurs, la crise liée au coronavirus a profondément affecté les établi
 
 <!-- p. 8 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: 8 • Rapport d'évaluation des politiques de sécurité sociale - Autonomie -->
 
 La loi ASV a aussi réformé l’allocation personnalisée pour l’autonomie (APA) à domicile à compter du 1er mars 2016, en revalorisant notamment les plafonds nationaux des plans d’aide, et en renforçant l’aide pour les plus modestes et les personnes ayant les plans d’aide les plus lourds. Cette réforme a été accompagnée d’une reconnaissance du rôle des proches aidants et du droit au répit, via le financement d’un hébergement temporaire, d’un accueil de jour ou de nuit ou encore via un renforcement de l’aide à domicile, jusqu’à 500 € par an au-delà des plafonds des plans d’aide. Enfin, la loi ASV a réformé la tarification et le pilotage des EHPAD à partir du 1er janvier 2017, en développant des contrats pluriannuels d’objectifs et de moyens (CPOM) et en mettant en place un système de financement des établissements reposant sur l’évaluation des besoins en soins et du niveau de dépendance des résidents, plus rémunérateur pour une majorité des établissements. Ce nouveau système devait progressivement monter en charge jusqu’en 2023. La LFSS pour 2019 a accéléré cette montée en charge concernant le forfait global de soins pour atteindre le tarif plafond cible de tarification dès 2021 (et non plus 2023), tout en garantissant un maintien des financements existants pour la minorité d’EHPAD qui auraient perdu des ressources avec le nouveau système. Cela permettra ainsi aux établissements de bénéficier de moyens complémentaires pour renforcer les équipes soignantes. A la suite du rapport de Dominique Libault sur le Grand âge et l’autonomie, l’ONDAM 2020 prévoyait une augmentation des moyens alloués aux EHPAD afin d’accroître la présence de personnel auprès des patients notamment au travers d’un nouveau pas de convergence tarifaire qui représente 240 M€ supplémentaires en 2020. De plus, 130 M€ sont prévus pour les plans d’aide à l’investissement (PAI) pour les établissements en 2020. Des moyens ont également été intégrés en 2020 dans le budget de la CNSA pour soutenir l’amélioration de l’offre d’accompagnement des services d’aide à domicile, et le financement des formations. Enfin, le congé proche aidant sera indemnisé. Cette mesure illustre la volonté du Gouvernement d’apporter un soutien plus important aux proches aidants. Le Rapport d’évaluation des politiques de sécurité sociale « Autonomie » comporte quatre objectifs principaux :
 
@@ -135,7 +130,6 @@ puis 93 € au 1er mars 2021. La revalorisation atteindra 160 € dans le secteu
 
 <!-- p. 9 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Autonomie • 9 -->
 
 Les prestations d’invalidité visent à assurer les travailleurs contre le risque de perte ou de diminution des revenus à la suite d’un accident ou d’une maladie d’origine non professionnelle. Pour les personnes dont la pension d’invalidité ne serait pas suffisante pour leur garantir un minimum de ressources, l’État assure un filet de protection à travers le financement de l'allocation supplémentaire d’invalidité (ASI). Cette prestation non contributive, qui complète la pension d’invalidité, est attribuée sous condition d’invalidité, de résidence et de ressources. En 2019, 9,2 % des titulaires d’une pension d’invalidité ont bénéficié de l’ASI (indicateur n°2-1). Cette part a globalement diminué entre 2010 et 2017, passant de 13,3 % à 9,0 %. Cette évolution traduit la progression des ressources des titulaires, du fait de l’amélioration des carrières. Entre 2017 et 2019, cette part s’est stabilisée. Elle atteint 9,16 % en 2019. Après une première revalorisation au 1er avril 2020, le PLFSS 2021 prévoit une nouvelle augmentation de l’ASI garantissant un niveau de ressources de 800 € par mois pour une personne seule contre 750 € en 2020. Objectif n°2 : Répondre au besoin d’autonomie des personnes handicapées
 
@@ -147,7 +141,6 @@ Champ : hors ESAT Source : Finess, Insee, traitements CNSA. Les politiques du ha
 
 <!-- p. 10 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: 10 • Rapport d'évaluation des politiques de sécurité sociale - Autonomie -->
 
 En 2060, selon l’Insee, 2,45 millions de personnes seraient en situation de perte d’autonomie, contre 1,6 million en 2030. L’offre de places en établissements et services médico-sociaux pour les personnes âgées en perte d’autonomie apparaît répartie de façon plus homogène sur le territoire que celle destinée aux personnes handicapées (hors services d’aide et d’accompagnement à domicile - ou SAAD, non financés par des crédits d’assurance maladie). Les disparités des taux d’équipement en établissements et services se réduisent depuis 2006 (indicateur n°2-5). Sur la période 2006-2019, près de 140 000 places ont ainsi été créées (indicateur n°1-7). Les disparités qui subsistent se concentrent toujours sur l’offre en institution (qui représente 80 % de l’offre médico-sociale pour personnes âgées), tandis que la progression du nombre de places en services de soins réduit les écarts territoriaux. Cependant, les taux d’équipement apparaissent les plus faibles là où les densités d’infirmiers sont les plus fortes ce qui est susceptible de compenser en partie les déséquilibres observés. Enfin pour faciliter l’accès aux structures et simplifier les démarches administratives des usagers, le dossier unique d’admission en EHPAD, prend désormais en compte les volets permanent et temporaire de l’accueil. Comme pour les personnes handicapées, le maintien à domicile des personnes âgées constitue un axe majeur des politiques de prise en charge de la perte d’autonomie. Hors SAAD, la part des dispositifs qui favorisent le maintien à domicile des personnes âgées – services de soins infirmiers à domicile, accueil de jour et hébergement temporaire – dans l’ensemble des structures médico-sociales accueillant des personnes âgées s’établit en 2019 à 20 %, en hausse de 5 points depuis 2006 (indicateur n°2-6, cf. graphique 2).
 
@@ -161,7 +154,6 @@ Source : Drees. Par ailleurs, la loi ASV a contribué à apporter un soutien aux
 
 <!-- p. 11 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Autonomie • 11 -->
 
 Jusqu’en 2021, les ressources de la CNSA proviennent essentiellement de la composante médico-sociale de l’objectif national de dépenses d’assurance maladie (ONDAM) et de la contribution de solidarité pour l’autonomie (CSA). Cette contribution, assise sur les salaires et les revenus du capital au taux de 0,3 %, a été instaurée à la mi-2004 afin de pérenniser le financement de l’APA, de contribuer à la construction d’établissements médico-sociaux pour les personnes âgées et handicapées et de financer la PCH. Depuis le 1er avril 2013, la CSA est complétée par une nouvelle contribution additionnelle de solidarité pour l’autonomie (CASA), prélevée sur les pensions de retraite et d’invalidité, et affectée à la CNSA. Ce prélèvement finance notamment le renforcement de l’APA entré en vigueur le 1er mars 2016 dans le cadre de la loi ASV. La LFSS pour 2019 est venue modifier une partie des recettes de la CNSA : la CNSA perçoit désormais une part de la contribution sociale généralisée (CSG), à la place des prélèvements sociaux sur les revenus du capital et de la contribution de solidarité pour l’autonomie, pour sa partie patrimoine seulement. La CNSA finance les établissements médico-sociaux accueillant des personnes handicapées ou âgées via une enveloppe appelée « objectif global de dépenses » (OGD). Cette enveloppe est abondée jusqu’en 2020 par les ressources du sous-objectif médico-social de l’ONDAM versées par la branche maladie, ainsi que par un financement sur les ressources propres de la CNSA. En 2019, les recettes de la CNSA sont égales aux dépenses réalisées sur l’ensemble du champ des personnes handicapées et des personnes âgées (taux d’adéquation des recettes aux dépenses de 100 %, cf. indicateur n°2-10). A partir de 2021, la nouvelle 5ème branche autonomie, pilotée par la CNSA, prendra en charge l’intégralité de l’OGD, qui atteindrait 25,9 Md€ en 2021, en forte augmentation compte tenu des mesures de revalorisation des personnels prévus dans le cadre du Ségur de la santé. Cette nouvelle branche serait à l’équilibre. La CNSA cofinance, avec les départements, les prestations de compensation du handicap (PCH) et de prise en charge de la perte d’autonomie (APA). Concernant l’APA, la part apportée par la CNSA s’établit à 40,1 % en 2019. (indicateur n°2-11). La compensation intégrale de la réforme de l’APA par un apport de la CASA (nouvelle contribution additionnelle de solidarité pour l’autonomie) expliquait cette hausse en 2016. S’agissant de la PCH, le taux de couverture des dépenses par la CNSA s’établit à 29,1 % en 2019, traduisant l’augmentation du coût de cette prestation (indicateur n°2-11).
 
@@ -183,7 +175,6 @@ Les indicateurs du présent rapport de qualité et d’efficience permettent de 
 
 <!-- p. 16 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 16 • Rapport d'évaluation des politiques de sécurité sociale - Autonomie -->
 
 ### 1.1. Population en situation de handicap ou de perte d’autonomie
 
@@ -197,7 +188,6 @@ Les prestations destinées aux personnes en situation de handicap ou de perte d�
 
 <!-- p. 17 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Autonomie • 17 -->
 
 <!-- tableau id=p017-t067 pages=17 -->
 | Tableau 1 ● Règles d’attribution des différentes aides › AEEH › AAH | - Tableau 1<br>- Règles d’attribution des différentes aides › Conditions d’accès › Age › < 20 ans › De 20 ans à l’âge de départ en retraite | - Tableau 1<br>- Règles d’attribution des différentes aides › Conditions d’accès › Niveau de handicap/taux d’incapacité › Taux d'incapacité ≥ 80% | - Tableau 1<br>- Règles d’attribution des différentes aides › Conditions d’accès › Conditions de ressources › Non › Oui | - Tableau 1<br>- Règles d’attribution des différentes aides › Type d’aide › Allocation mensuelle forfaitaire | - Tableau 1<br>- Règles d’attribution des différentes aides › Montant variable selon les Oui | - Tableau 1<br>- Règles d’attribution des différentes aides › Montant variable selon l’incapacité › Non | - Tableau 1<br>- Règles d’attribution des différentes aides › Prestations complémentaires › Complément d'AEEH ou PCH › Complément de ressources / majoration pour la vie autonome | - Tableau 1<br>- Règles d’attribution des différentes aides › Financeur › Sécurité sociale › Etat |
@@ -218,7 +208,6 @@ Sources des données : La description des aides présentées dans cet indicateur
 
 <!-- p. 18 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 18 • Rapport d'évaluation des politiques de sécurité sociale - Autonomie -->
 
 ### 1.2. Dépenses publiques liées au handicap et à la perte d’autonomie
 
@@ -228,12 +217,9 @@ La Sécurité sociale assume 51 % des dépenses publiques au titre de la protect
 
 <!-- p. 19 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Autonomie • 19 -->
-
-##### Tableau 1 ● Financements dédiés à la prise en charge des personnes âgées en perte d’autonomie
 
 <!-- tableau id=p019-t067 pages=19 -->
-Tableau 1 ● Financements dédiés à la prise en charge des personnes âgées en perte d’autonomie
+- **Titre** : Tableau 1 ● Financements dédiés à la prise en charge des personnes âgées en perte d’autonomie
 
 | Dépenses en faveur des personnes âgées en perte d'autonomie | Montants 2019 (millions €) | Part, en % |
 | --- | --- | --- |
@@ -276,10 +262,8 @@ Tableau 1 ● Financements dédiés à la prise en charge des personnes âgées 
 *aide à domicile employée par un particulier fragile, par une association ou une entreprise auprès d'une personne fragile. **données 2017. Sources: CNSA, DGCS, DGFiP, Drees et DSS ; calculs DSS (cf. précisions méthodologiques).
 <!-- /tableau -->
 
-##### Tableau 2 ● Financements dédiés à la prise en charge des personnes handicapées
-
 <!-- tableau id=p019-t443 pages=19 -->
-Tableau 2 ● Financements dédiés à la prise en charge des personnes handicapées
+- **Titre** : Tableau 2 ● Financements dédiés à la prise en charge des personnes handicapées
 
 | Dépenses en faveur des personnes handicapées | Montants 2019 (millions €) | Part, en % |
 | --- | --- | --- |
@@ -323,7 +307,6 @@ Tableau 2 ● Financements dédiés à la prise en charge des personnes handicap
 
 <!-- p. 20 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 20 • Rapport d'évaluation des politiques de sécurité sociale - Autonomie -->
 
 #### Des financements en hausse de près de 20 % depuis 2010
 
@@ -393,7 +376,6 @@ Sources: CNSA, DGCS, DGFiP, Drees, DSS, et AGEFIPH/FIPHFP ; calculs DSS (cf. pr�
 
 <!-- p. 21 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Autonomie • 21 -->
 
 ##### Précisions méthodologiques
 
@@ -401,7 +383,6 @@ Sources des données : Les sommes allouées à la protection sociale des personn
 
 <!-- p. 22 -->
 <!-- entete-page: 1 • Données de cadrage Obj ectif n°3 : Personnes en situation de handicap -->
-<!-- pied-page: 22 • Rapport d'évaluation des politiques de sécurité sociale - Autonomie -->
 
 ### 1.3. Equipements et services en faveur des enfants et adultes handicapés
 
@@ -417,7 +398,6 @@ Près des deux tiers des départements présentent, en 2019, un taux d’équipe
 
 <!-- p. 23 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Autonomie • 23 -->
 
 ##### Graphique 1 ● Répartition des places installées par catégorie d’établissements et services sociaux et médico-sociaux, en 2019
 
@@ -431,7 +411,6 @@ Source : Finess, traitements CNSA, Insee. Champ : France métropolitaine.
 
 <!-- p. 24 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 24 • Rapport d'évaluation des politiques de sécurité sociale - Autonomie -->
 
 ##### Cartes ● Taux d’équipement en établissements et services médico-sociaux, par département, en 2019
 
@@ -451,7 +430,6 @@ Indications complémentaires : Les lits ou places (hors accueil temporaire en é
 
 <!-- p. 25 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Autonomie • 25 -->
 
 ### 1.4. Bénéficiaires de l'allocation aux adultes handicapés (AAH)
 
@@ -471,7 +449,6 @@ En 2019, 37 personnes sur 1000 âgées de 20 ans ou plus, bénéficient de l’A
 
 <!-- p. 26 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 26 • Rapport d'évaluation des politiques de sécurité sociale - Autonomie -->
 
 ##### Graphique 1 ● Bénéficiaires de l'allocation aux adultes handicapés (AAH)
 
@@ -489,12 +466,11 @@ Source : Cnaf, MSA. ©geofla 2019
 
 <!-- p. 27 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Autonomie • 27 -->
 
 ##### Précisions méthodologiques
 
 <!-- tableau id=p027-t106 pages=27 -->
-Sources des données : Données sur les bénéficiaires de l’AAH de la Cnaf et de la MSA. Précisions sur le dispositif :
+- **Titre** : Sources des données : Données sur les bénéficiaires de l’AAH de la Cnaf et de la MSA. Précisions sur le dispositif :
 
 | Conditions d'attribution | Conditions d'attribution |
 | --- | --- |
@@ -513,7 +489,6 @@ Montant de l'AAH. L’AAH est une prestation différentielle, calculée par réf
 
 <!-- p. 28 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 28 • Rapport d'évaluation des politiques de sécurité sociale - Autonomie -->
 
 ### 1.5. Bénéficiaires de la prestation de compensation du handicap (PCH) et de l'allocation compensatrice pour tierce personne (ACTP)
 
@@ -553,7 +528,6 @@ En 2018 en France, 4,7 personnes sur 1 000 sont bénéficiaires de la PCH. Elles
 
 <!-- p. 29 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Autonomie • 29 -->
 
 ##### Graphique 1 ● Nombre de bénéficiaires de la PCH et de l’ACTP
 
@@ -571,7 +545,6 @@ Champ : France métropolitaine et DROM, hors Mayotte.
 
 <!-- p. 30 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 30 • Rapport d'évaluation des politiques de sécurité sociale - Autonomie -->
 
 ##### Précisions méthodologiques
 
@@ -595,7 +568,6 @@ Précisions sur le dispositif : Créée par la loi du 11 février 2005, et entr�
 
 <!-- p. 31 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Autonomie • 31 -->
 
 #### 1.5.2. Composition de la prestation de compensation du handicap (PCH)
 
@@ -611,12 +583,9 @@ Qu’il s’agisse des aides techniques, des aménagements du logement ou du vé
 
 <!-- p. 32 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 32 • Rapport d'évaluation des politiques de sécurité sociale - Autonomie -->
-
-##### Tableau 1 ● Répartition au sein de la prestation, en nombre d’éléments attribués en 2018
 
 <!-- tableau id=p032-t091 pages=32 -->
-Tableau 1 ● Répartition au sein de la prestation, en nombre d’éléments attribués en 2018
+- **Titre** : Tableau 1 ● Répartition au sein de la prestation, en nombre d’éléments attribués en 2018
 
 | Eléments de la PCH * | Répartition des éléments de la PCH attribués – en % |
 | --- | --- |
@@ -641,7 +610,6 @@ Sources des données : Depuis 2006, date de l’entrée en vigueur de la prestat
 
 <!-- p. 33 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Autonomie • 33 -->
 
 ### 1.6. Bénéficiaires de l’allocation d’éducation de l’enfant handicapé (AEEH)
 
@@ -661,7 +629,6 @@ le nombre de bénéficiaires de l’AEEH aurait augmenté de 7,8 %, au lieu de 1
 
 <!-- p. 34 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 34 • Rapport d'évaluation des politiques de sécurité sociale - Autonomie -->
 
 ##### Graphique 1 ● Nombre d’enfants bénéficiaires de l’AEEH par type d’allocation perçue
 
@@ -755,10 +722,9 @@ Source : données Cnaf (données juin 2019, arrêtées fin décembre). Champ : F
 
 <!-- p. 35 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Autonomie • 35 -->
 
 <!-- tableau id=p035-t054 pages=35 -->
-Tableau 1 ● Barème de l’AEEH en vigueur au 1er avril 2020
+- **Titre** : Tableau 1 ● Barème de l’AEEH en vigueur au 1er avril 2020
 
 |  | AEEH › en % de la BMPF(1) | AEEH › Montant mensuel au 01/04/2020 | Majoration parent isolé › en % de la BMPF(1) | Majoration parent isolé › Montant mensuel au 01/04/2020 |
 | --- | --- | --- | --- | --- |
@@ -769,15 +735,14 @@ Tableau 1 ● Barème de l’AEEH en vigueur au 1er avril 2020
 | ››› Complément 4 | 142,57% | 590,81 € | 57% | 236,10 € |
 | ››› Complément 5 | 182,21% | 755,08 € | 73% | 302,36 € |
 | ›› Complément 6 | MTP (2) | 1 125,29 € | 107% | 443,20 € |
-<!-- /tableau -->
 
-Source : Réglementation (barème en vigueur depuis le 01/04/2020). (1) La BMAF est la base mensuelle de calcul des allocations familiales qui sert à fixer le montant des prestations familiales, elle est fixée à 414,20 € depuis le 01/04/2019 ; (2) Majoration pour tierce personne. Note de lecture : Un parent élevant seul son enfant handicapé qui bénéficie d’un complément de type 4 percevra 132,61+590,81+236,10=959,52 € mensuels.
+- **Source** : Réglementation (barème en vigueur depuis le 01/04/2020). (1) La BMAF est la base mensuelle de calcul des allocations familiales qui sert à fixer le montant des prestations familiales, elle est fixée à 414,20 € depuis le 01/04/2019 ; (2) Majoration pour tierce personne. Note de lecture : Un parent élevant seul son enfant handicapé qui bénéficie d’un complément de type 4 percevra 132,61+590,81+236,10=959,52 € mensuels.
+<!-- /tableau -->
 
 - Précisions méthodologiques Sources des données : Le dénombrement des familles et enfants bénéficiaires de l’AEEH est centralisé par la Cnaf qui le restitue dans ses publications périodiques. Le nombre de familles comptabilisé est nécessairement inférieur à celui du nombre d’enfants, une famille pouvant compter plusieurs enfants handicapés. Les effectifs présentés dans cet indicateur sont le nombre d’enfants. Les données de bénéficiaires sont produites par la Cnaf et couvrent l’ensemble des régimes de sécurité sociale à l’exception des régimes agricoles sur le champ France entière. Les 7 200 familles qui bénéficient de l’AEEH versée par la MSA en 2018 ne sont pas inclues dans l’analyse. Indications complémentaires sur le dispositif : Les commissions des droits et de l’autonomie des personnes en situation de handicap (CDAPH) au sein des maisons départementales des personnes handicapées (MDPH) sont en charge des décisions d’attribution de l’AEEH, de ses compléments et de la PCH. Les CAF interviennent ensuite pour le versement de l’AEEH auprès des familles. La PCH est versée par le conseil départemental. Pour en savoir plus : L’accueil du jeune enfant en 2017, données statistiques et recherches qualitatives, Rapport 2018 de l’Observation national de la petite enfance. Publications Cnaf. Organismes responsables de la production de l’indicateur : CNAF/DSS
 
 <!-- p. 36 -->
 <!-- entete-page: 1 • Données de cadrage Obj ectif n°4 : Personnes âgées en perte d'autonomie -->
-<!-- pied-page: 36 • Rapport d'évaluation des politiques de sécurité sociale - Autonomie -->
 
 ### 1.7. Equipements et services en faveur des personnes âgées de plus de 75 ans
 
@@ -797,7 +762,6 @@ L’activité des infirmiers libéraux intervenant au domicile des personnes âg
 
 <!-- p. 37 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Autonomie • 37 -->
 
 ##### Graphique 1 ● Répartition des places installées par catégorie d’établissements et services pour personnes âgées en 2019, financées ou non par l’assurance maladie (hors SAAD)
 
@@ -809,7 +773,6 @@ Source : Drees pour données 2006 (enquête EHPA), Finess, traitements CNSA pour
 
 <!-- p. 38 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 38 • Rapport d'évaluation des politiques de sécurité sociale - Autonomie -->
 
 ##### Carte 1 ● Taux d’équipement en établissement et services médico-sociaux en 2019 Établissements Services
 
@@ -829,7 +792,6 @@ Sources des données : On distingue parmi les structures bénéficiant d’un fi
 
 <!-- p. 39 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Autonomie • 39 -->
 
 ### 1.8. Bénéficiaires de l'allocation personnalisée d'autonomie (APA)
 
@@ -845,7 +807,6 @@ Près de 90 % des bénéficiaires de l’APA ont 75 ans ou plus, fin 2018. Sur l
 
 <!-- p. 40 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 40 • Rapport d'évaluation des politiques de sécurité sociale - Autonomie -->
 
 ##### Graphique 1 ● Évolution du nombre de bénéficiaires de l’APA* par type d’hébergement
 
@@ -863,7 +824,6 @@ Champ : France métropolitaine et DROM (Hors Mayotte).
 
 <!-- p. 41 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Autonomie • 41 -->
 
 ##### Carte 1 ● Nombre de bénéficiaires de l’APA, fin décembre 2018
 
@@ -887,7 +847,6 @@ Précisions sur le dispositif : La grille AGGIR (autonomie gérontologique, grou
 
 <!-- p. 42 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 42 • Rapport d'évaluation des politiques de sécurité sociale - Autonomie -->
 
 ### 1.9. Personnes suivies pour maladie d’Alzheimer, maladie de Parkinson et sclérose en plaques
 
@@ -911,12 +870,9 @@ Compte tenu du vieillissement de la population, les études prévoient une augme
 
 <!-- p. 43 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Autonomie • 43 -->
-
-##### Tableau 1 ● Prises en charge de la maladie d’Alzheimer, la maladie de Parkinson et la sclérose en plaques
 
 <!-- tableau id=p043-t078 pages=43 -->
-Tableau 1 ● Prises en charge de la maladie d’Alzheimer, la maladie de Parkinson et la sclérose en plaques
+- **Titre** : Tableau 1 ● Prises en charge de la maladie d’Alzheimer, la maladie de Parkinson et la sclérose en plaques
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -929,9 +885,9 @@ Tableau 1 ● Prises en charge de la maladie d’Alzheimer, la maladie de Parkin
 | Sclérose en plaques | 85 200 | 87 200 | 90 000 | 92 700 | 95 400 | 98 200 | 101 200 |
 | dont femmes | 62 000 | 63 500 | 65 600 | 67 600 | 69 600 | 71 700 | 73 900 |
 | dont hommes | 23 300 | 23 700 | 24 400 | 25 100 | 25 800 | 26 500 | 27 300 |
-<!-- /tableau -->
 
-Source : Source : SNDS, régime général et sections locales mutualistes. Cartographie médicalisée version G7. Effectifs arrondis à la centaine près.
+- **Source** : Source : SNDS, régime général et sections locales mutualistes. Cartographie médicalisée version G7. Effectifs arrondis à la centaine près.
+<!-- /tableau -->
 
 ##### Graphique 1 ● Patients atteints de la maladie d'Alzheimer ou d'autres démences
 
@@ -964,7 +920,6 @@ Source : United Nations World Population Prospects : The 2015 Revision ; The Eco
 
 <!-- p. 44 -->
 <!-- entete-page: 1 • Données de cadrage Obj ectif n°5 : Personnes i nvali des -->
-<!-- pied-page: 44 • Rapport d'évaluation des politiques de sécurité sociale - Autonomie -->
 
 ### 1.10. Bénéficiaires et dépenses de pensions d’invalidité
 
@@ -986,7 +941,6 @@ Concernant le régime général, à compter de 2011, la réforme des retraites d
 
 <!-- p. 45 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Autonomie • 45 -->
 
 ##### Graphique 2 ● Répartition des dépenses d’invalidité en 2019, par régime
 
@@ -1042,7 +996,6 @@ Source : CCSS septembre 2020, Cnam. Champ : France entière
 
 <!-- p. 46 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 46 • Rapport d'évaluation des politiques de sécurité sociale - Autonomie -->
 
 - Précisions méthodologiques Sources des données : Les effectifs présentés sont identiques à ceux des rapports de la Commission des comptes de la sécurité sociale (CCSS) pour les régimes spéciaux, les fonctionnaires, et la MSA. Pour le régime général, ils sont issus des données fournies annuellement par les services statistiques de la Cnam. La structure des pensionnés d’invalidité par catégorie (du régime général) provient également des données de la Cnam. Les montants de dépenses correspondent à ceux du compte « prestations légales invalidité » de la branche maladie de l’ensemble des régimes étudiés. Ils concernent les dépenses d’invalidité agrégées, pensions et allocations supplémentaires (qui font l’objet d’un indicateur spécifique, cf. indicateur n°2-1) et peuvent aussi mêler les pensions des ex-invalides notamment pour celles relevant des régimes de la fonction publique, de la SNCF, et de la RATP. Ces montants sont identiques à ceux présentés dans les rapports de la CCSS. Ils sont cependant exprimés ici en millions d’euros constants. Les effectifs et montants qui figurent ici couvrent la France entière. Précisions sur le dispositif : Les catégories d’invalidité du régime général peuvent se décomposer de la manière suivante :
 
@@ -1072,12 +1025,9 @@ Source : CCSS septembre 2020, Cnam. Champ : France entière
 
 <!-- p. 49 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Autonomie • 49 -->
-
-## LISTE DES INDICATEURS D’OBJECTIFS/RESULTATS
 
 <!-- tableau id=p049-t140 pages=49 -->
-LISTE DES INDICATEURS D’OBJECTIFS/RESULTATS
+- **Titre** : LISTE DES INDICATEURS D’OBJECTIFS/RESULTATS
 
 | Objectif | Indicateurs | Cibles | Producteurs techniques | Responsables administratifs portant les politiques à titre principal |
 | --- | --- | --- | --- | --- |
@@ -1096,7 +1046,6 @@ LISTE DES INDICATEURS D’OBJECTIFS/RESULTATS
 
 <!-- p. 50 -->
 <!-- entete-page: 2 • Objectifs / Résultats Obj ectif n°1 : Assurer un ni veau de vi e adapté aux personnes i nvali des -->
-<!-- pied-page: 50 • Rapport d'évaluation des politiques de sécurité sociale - Autonomie -->
 
 ### 2.1. Assurer aux bénéficiaires de pensions d’invalidité des ressources suffisantes pour qu’ils n’aient pas besoin de l’allocation supplémentaire d’invalidité (ASI)
 
@@ -1108,7 +1057,6 @@ Source : Cnam (DSES) - données France métropolitaine. Lecture : en 2019, le no
 
 <!-- p. 51 -->
 <!-- entete-page: Objectif n°1 : Assurer un niveau de vie adapté aux personnes invalides 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Autonomie • 51 -->
 
 ##### Graphique 2 ● Part des bénéficiaires de l’ASI parmi l’ensemble des pensionnés d’invalidité
 
@@ -1118,7 +1066,6 @@ Organisme responsable de la production de l’indicateur : DSS
 
 <!-- p. 52 -->
 <!-- entete-page: 2 • Objectifs / Résultats Obj ectif n°2 : Répondre au besoin d’ autonomie des personnes handicapées -->
-<!-- pied-page: 52 • Rapport d'évaluation des politiques de sécurité sociale - Autonomie -->
 
 ### 2.2. Réduire les disparités territoriales de prise en charge des personnes handicapées
 
@@ -1138,7 +1085,6 @@ Finalité L’indicateur contribue à mesurer la réduction des disparités d’
 
 <!-- p. 53 -->
 <!-- entete-page: Objectif n°2 : Répondre au besoin d’autonomie des personnes handicapées 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Autonomie • 53 -->
 
 Analyse des disparités de capacités d’accueil Les écarts interdépartementaux sont en très légère baisse de - 0,2 point sur la période 2006-2019. Après une hausse modérée des écarts entre 2018 et 2019, la dispersion des écarts est d’environ 32,2 % autour de la moyenne. Les écarts interrégionaux diminuent entre 2006 et 2015 (- 1,2 point) et entre 2016 et 2017 (- 0,1 point). La légère hausse des écarts entre 2010 et 2012 s’explique notamment par une progression des disparités de l’offre de service pour enfants (SESSAD). Les écarts se sont ensuite réduits avec une dispersion de 14 % suite à la réforme territoriale de 2016. En 2019, les 10 départements les mieux dotés comptent 1,78 places en ESMS pour 100 enfants handicapés contre 0,75 pour les 10 départements les moins bien dotés. L’évolution depuis 2007 des écarts territoriaux dans les champs des enfants et des adultes handicapés repose sur différents leviers d’action : pour les enfants handicapés, secteur où l’offre est beaucoup moins dispersée que pour les adultes, la répartition des moyens, essentiellement en SESSAD, permet de corriger significativement les déséquilibres observés entre les régions/départements. Il faut rappeler que le programme 2008-2012 de création de places destinait environ 30 % des créations en faveur des enfants. Analyse des disparités financières L’analyse comparée de cet indicateur de dispersion sur le secteur de l’enfance met en évidence une situation très contrastée en termes de moyens financiers dépensés pour l’offre médico-sociale. Mesurée en euros pour 1 000 enfants, l’hétérogénéité de la dépense entre départements reste assez forte et s’explique principalement par la diversité des structures installées. Celles-ci ont des coûts à la place très différents et/ou des politiques locales assez hétérogènes en termes de choix de programmation, de politique de coût, de diversification de l’offre et de connaissance des besoins. Les écarts interdépartementaux ont fortement baissé entre 2006 et 2007 (- 3,6 points) puis sont restés relativement constants sur les périodes 2007- 2008 et 2009-2010. La hausse constatée en 2011 et 2012, s’atténue entre 2013 et 2017 par une inflexion totale de 4,9 points. Entre 2017 et 2019 les écarts repartent à la hausse (+2,6 points). Sur l’ensemble de la période étudiée, les écarts interdépartementaux sont orientés à la baisse entre 2006 et 2019 (- 3,6 points). Les écarts interrégionaux, eux, sont stables entre 2006 et 2014 et apparaissent en légère hausse en 2015 en partie dû aux services de l’enfance. Ils baissent ensuite pour atteindre 13,3 % en 2016 en raison de la réforme territoriale avant de repartir en légère hausse en de 2017 jusqu’en 2019.
 
@@ -1148,7 +1094,6 @@ Organisme responsable de la production de l’indicateur : CNSA
 
 <!-- p. 54 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 54 • Rapport d'évaluation des politiques de sécurité sociale - Autonomie -->
 
 #### 2.2.2. Écarts d’équipements à destination des adultes entre régions et entre départements
 
@@ -1166,7 +1111,6 @@ Sources : CNSA/Cnam, dépenses de l’assurance maladie concernant les ESMS pour
 
 <!-- p. 55 -->
 <!-- entete-page: Objectif n°2 : Répondre au besoin d’autonomie des personnes handicapées 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Autonomie • 55 -->
 
 Analyse des disparités de capacités d’accueil Les indicateurs de dispersion mettent en évidence une situation inégalement répartie des structures pour adultes handicapés, même si la tendance observée depuis 2006 est à la réduction des écarts interdépartementaux et des écarts interrégionaux. La diminution des écarts d’équipement entre départements est particulièrement notable : les écarts à la moyenne nationale ont fortement diminué, passant de 110 % à 71 % entre 2006 et 2014. Ceci peut s’expliquer par une situation historiquement très hétérogène sur ce secteur, la priorité mise sur le développement des places pour adultes dans les plans nationaux permettant progressivement de rééquilibrer l’offre au profit des territoires faiblement équipés. En 2015, la tendance s’interrompt et se caractérise par une hausse respective de 1,8 et 1,0 point des disparités départementales et régionales. Les disparités entre départements se concentrent significativement sur l'offre en institution, à savoir les maisons d’accueil spécialisé et foyers d’accueil médicalisé (MAS-FAM ou EAM). Les disparités sont stables depuis 2016 sur ces deux maillages pour atteindre 10 % au niveau interrégional et 69 % au niveau interdépartemental qui résulte de la réforme territoriale. La décomposition de la variance totale sur le secteur des adultes handicapés en 2019 montre que 97,9 % de la variance des taux d’équipement s’explique par une grande hétérogénéité à l’intérieur même des régions. L’évolution des écarts territoriaux depuis 2006 ne repose pas sur les mêmes leviers d’action s’agissant des enfants handicapés et des adultes. Pour les adultes handicapés, le rééquilibrage s’opère progressivement, étant donné le point de départ initial, par des créations de places en MAS-FAM, ainsi que le développement des services d’accompagnement médico-social pour adultes handicapés et des services de soins infirmiers à domicile (SAMSAH-SSIAD). Analyse des disparités financières Cet indicateur de dispersion met en évidence une situation très contrastée, avec une dépense en euros pour 1 000 habitants plus dispersée sur le secteur des adultes handicapés que sur celui des enfants. Par ailleurs, on observe plus globalement sur l’ensemble du secteur des personnes handicapées une grande hétérogénéité entre les départements. Les écarts interrégionaux et interdépartementaux se sont globalement réduits sur la période 2006-2019. Toutefois, en 2015, les écarts enregistrent une progression par rapport à 2014. Cette évolution à la hausse des écarts entre régions se caractérise par l’offre en services pour adultes. De 2017 à 2019, la tendance s’inverse à la baisse et permet de réduire les écarts entre départements qui en moyenne nationale sont de 95,4 % notamment suite à l’intégration des ESAT. Comme pour l’analyse en taux d’équipement, les disparités entre régions ont moins diminué que celles entre départements ce qui s’explique d’une part par l’implantation historique des structures sur le territoire, et d’autre part par la diversité de l’offre du secteur caractérisée par des coûts à la place assez inégaux. Construction de l’indicateur Les disparités d’équipement et financières concernant les établissements et services pour personnes handicapées sont mesurées par les coefficients de variation des taux d’équipement et de la dépense pour 1 000 adultes. Le coefficient de variation correspond à l’écart-type des taux d’équipement pour 1 000 adultes, mesuré alternativement entre les départements et les régions, rapporté à la moyenne globale de la France métropolitaine et exprimé en pourcentage. L'écart type est la mesure de dispersion la plus couramment utilisée en statistique pour mesurer la dispersion de valeurs autour de la moyenne. Le périmètre retenu est la France métropolitaine car, de par leur spécificité, les DROM étant à la fois des régions et des départements (région avec un seul département), il n’est pas possible de calculer de variance intra-régionale. Les indicateurs portent sur le périmètre des établissements et services médico-sociaux pour adultes handicapés financés par la CNSA (identique à celui retenu dans l’indicateur de cadrage n°6). Le taux d’équipement pour 1 000 adultes est calculé en rapportant le nombre total de places en établissements et services médico-sociaux en faveur des personnes handicapées de ces territoires (données comptables Cnam) à la population par tranche d’âge (20-59 ans pour les adultes handicapés – source estimation Insee pour chaque année au 14 janvier 2020) multiplié par 1 000. La dépense en euros pour 1 000 adultes est calculée en rapportant les versements aux établissements et services médico-sociaux en faveur des personnes handicapées effectués sur ces territoires (données comptables Cnam) à la population par tranche d’âge (20-59 ans pour les adultes handicapés – source estimation Insee pour chaque année au 14 janvier 2020) multiplié par 1 000. Il s’agit donc d’une dépense effective, comptablement enregistrée dans les comptes de l’assurance maladie. La réforme territoriale, prise en compte dans le calcul des indicateurs à partir de 2016, a eu un impact exclusivement sur les régions. Précisions méthodologiques : Les indicateurs de dispersion du taux d’équipement sont calculés à partir de données reflétant l’équipement réellement installé et ne tiennent pas compte des autorisations en cours. L’interprétation des indicateurs peut être altérée par l’hétérogénéité des pratiques locales sur le terrain (en termes de choix de programmation, de politique de coût ou de diversification de l’offre, de choix de promoteurs et de délais de réalisation…). Par ailleurs, le recours à l’offre de service d'accompagnement à la vie sociale (SAVS) financée par les départements vient compléter l’offre d’équipement existante relative à l’accompagnement des personnes handicapées dans le secteur des adultes. Les dépenses d’assurance maladie, fournies par l’agence comptable de la Cnam. La réforme territoriale, prise en compte dans le calcul des indicateurs à partir de 2016, a eu un impact exclusivement sur les régions. Les SAAD (Services d’aide et d’accompagnement à domicile) ne sont pas pris en compte, faute de données disponibles (cf. indicateurs n°1-2 et 1-3). Ainsi, la représentation de l’offre est partielle.
 
@@ -1174,7 +1118,6 @@ Organisme responsable de la production de l’indicateur : CNSA
 
 <!-- p. 56 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 56 • Rapport d'évaluation des politiques de sécurité sociale - Autonomie -->
 
 ### 2.3. Diversifier l’offre d’accompagnement en développant des services pour personnes handicapées, enfants et adultes, dans les structures médico-sociales
 
@@ -1190,7 +1133,6 @@ Source : Finess, traitements CNSA. Champ : France métropolitaine. *: valeurs r�
 
 <!-- p. 57 -->
 <!-- entete-page: Objectif n°2 : Répondre au besoin d’autonomie des personnes handicapées 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Autonomie • 57 -->
 
 L’objectif de renforcement de l’offre de services inscrit dans les plans nationaux connaît une traduction réelle sur l’ensemble du territoire depuis 2006. La part des services est toujours plus élevée dans le secteur des enfants handicapés, même si l’offre de services pour adultes a considérablement progressé depuis 2006. Ainsi, dans le secteur de l’enfance, 33,3 % des places installées concernent la prise en charge à domicile ou en milieu scolaire (SESSAD), ce qui illustre la priorité gouvernementale de développement de la scolarisation des enfants handicapés. D’une manière générale, on observe une tendance à la baisse des écarts territoriaux tant au niveau régional que départemental depuis 2006. La progression tendancielle de la part des services se confirme avec une augmentation des équipements et une meilleure répartition interdépartementale. Pour le secteur des adultes, le poids relatif des SAMSAH-SSIAD dans l’offre globale s’élève à 18 % en 2019 (en baisse par rapport à 2018). Après une période de forte montée en charge (il ne représentait que 2 % en 2006), il s’est stabilisé depuis 2010. Cette moyenne recouvre une hétérogénéité importante sur l’ensemble du territoire entre régions comme entre départements. Si les disparités tendent à se réduire, elles restent importantes. Elles s’expliquent notamment par la montée en charge relativement récente et disparate de ce type d’accompagnement sur le territoire. Elles s’expliquent également par la nécessité de coordonner l’action des ARS et des Conseils départementaux pour l’autorisation et l’installation de ces services. Précisions sur le dispositif Cet indicateur vise à quantifier la diversification de l’offre de structures accueillant des personnes handicapées mise en place au travers des programmes interdépartementaux d’accompagnement des personnes âgées et handicapées (PRIAC) depuis 2006. Construction de l’indicateur Pour les enfants handicapés, la part des services est mesurée en rapportant le nombre de places de SESSAD au nombre total de lits et places en établissements médico-sociaux pour enfants financés totalement ou partiellement par l’assurance maladie. Pour les adultes handicapés, la part des services rapporte le nombre de places de SSIAD et SAMSAH au nombre total de lits et places en établissements médico-sociaux pour adultes. Les écarts interdépartementaux et interrégionaux sont mesurés par des coefficients de variation (cf. indicateur n°2-2 pour plus de détails). Précisions méthodologique Les structures accueillant des enfants et adultes handicapés sont les mêmes que celles définies à l’indicateur n°1-7. Les lits ou places pris en compte concernent les structures bénéficiant d’un financement total ou partiel de l’assurance maladie :
 
@@ -1202,7 +1144,6 @@ Organisme responsable de la production de l’indicateur : CNSA
 
 <!-- p. 58 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 58 • Rapport d'évaluation des politiques de sécurité sociale - Autonomie -->
 
 ### 2.4. Diminuer le délai moyen de traitement de l'AEEH
 
@@ -1220,21 +1161,18 @@ L’AEEH est – avec la « PCH-enfant » dans une moindre mesure – la seule a
 
 <!-- p. 59 -->
 <!-- entete-page: Objectif n°2 : Répondre au besoin d’autonomie des personnes handicapées 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Autonomie • 59 -->
-
-##### Résultats Tableau 1 ● Délai moyen de traitement des demandes d’AEEH
 
 <!-- tableau id=p059-t078 pages=59 -->
-Résultats Tableau 1 ● Délai moyen de traitement des demandes d’AEEH
+- **Titre** : Résultats Tableau 1 ● Délai moyen de traitement des demandes d’AEEH
 
 |  | 2010 | 2012 | 2013 | 2014 | 2015 | 2016 2017 2018 2019 Objectif | 2016 2017 2018 2019 Objectif | 2016 2017 2018 2019 Objectif | 2016 2017 2018 2019 Objectif | 2016 2017 2018 2019 Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai moyen de traitement des demandes de l’AEEH (en nombre de mois) | 3,1 | 3,3 | 3,5 | 3,4 | 3,4 | 3,6 | 3,7 | 4,1 | 4,0 | Réduction |
 | Taille d’échantillon (nombre de MDPH) | 52 | 66 | 72 | 78 | 73 | 79 | 71 | 84 | 88 |  |
 | Dispersion (écart à la moyenne – en nombre de mois) | nd | 0,97 | 1,08 | 1,10 | 1,04 | 1,10 | 1,20 | 1,23 | 1,35 |  |
-<!-- /tableau -->
 
-Source : CNSA, Résultats de l’enquête annuelle adressée aux MDPH. Note : Données 2011 non disponibles. En 2019, quatre mois sont nécessaires en moyenne pour qu’une famille dispose de la décision de la CDAPH relative à la demande d’AEEH qu’elle a formulée. Ce délai est à nuancer pour au moins deux raisons :
+- **Source** : CNSA, Résultats de l’enquête annuelle adressée aux MDPH. Note : Données 2011 non disponibles. En 2019, quatre mois sont nécessaires en moyenne pour qu’une famille dispose de la décision de la CDAPH relative à la demande d’AEEH qu’elle a formulée. Ce délai est à nuancer pour au moins deux raisons :
+<!-- /tableau -->
 
 - la question de la distinction entre demande déposée et demande recevable : le délai moyen de traitement est calculé dans la majorité des MDPH sur la base de la date du dépôt de la demande alors que rigoureusement il devrait être obtenu à partir de la date de recevabilité. La date de dépôt d’une demande peut ne pas permettre le démarrage de l’instruction. Calculé à partir de la date de dépôt, le délai moyen de traitement des demandes est donc majoré d’un délai qui n’incombe pas à la MDPH, qui est le délai de réception des pièces obligatoires. Le délai moyen de traitement, de par sa construction, inclut en outre, les délais d’attente de pièces complémentaires qui incombent aux personnes ;
 
@@ -1246,7 +1184,6 @@ Organisme responsable de la production de l’indicateur : CNSA
 
 <!-- p. 60 -->
 <!-- entete-page: 2 • Objectifs / Résultats Obj ectif n°3 : Répondre au besoin d’ autonomie des personnes âgées -->
-<!-- pied-page: 60 • Rapport d'évaluation des politiques de sécurité sociale - Autonomie -->
 
 ### 2.5. Réduire les disparités territoriales de prise en charge de la perte d’autonomie chez les personnes âgées de plus de 75 ans
 
@@ -1270,7 +1207,6 @@ Source : CNSA/Cnam - dépenses assurance maladie en euros pour 1 000 personnes �
 
 <!-- p. 61 -->
 <!-- entete-page: Objectif n°3 : Répondre au besoin d’autonomie des personnes âgées 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Autonomie • 61 -->
 
 - du champ médico-social : maisons de retraite (médicalisées - dont lits en établissement d’hébergement des personnes âgées dépendantes (EHPAD) et en sections de cure médicale - ou non médicalisées), ex-logements-foyers (médicalisés uniquement), services de soins infirmiers à domicile (SSIAD), service polyvalent d'aide et de soins à domicile (SPASAD), accueil de jour et hébergement temporaire [en équipement et en dépense] - du champ sanitaire : unités de soins de longue durée (USLD) [en équipement et en dépense] - du champ soins de ville: actes infirmiers de soins (AIS) pour les personnes âgés de 75 ans et plus [en dépense] Le taux d’équipement pour 1 000 personnes âgées de 75 ans et plus est calculé en rapportant le nombre total de places en établissements et services médico-sociaux en faveur des personnes âgées de ces territoires (données Agence comptable Cnam) à la population des 75 ans et plus, estimée par l’Insee pour chaque année au 14 janvier 2020 et multiplié par 1 000. La dépense en euros pour 1 000 personnes âgées est calculée en rapportant la dépense d’assurance maladie relative à la prise en charge de la perte d’autonomie en faveur des personnes âgées (données Cnam) à la population âgée de 75 ans et plus (source Insee estimée chaque année au 14 janvier 2020). Précisions méthodologiques L’interprétation des évolutions des dispersions du taux d’équipement peut être affectée par l’hétérogénéité des pratiques locales pour la création de places nouvelles (en termes de choix de programmation, de politique de coût ou de diversification de l’offre, de choix de promoteurs et de délais de réalisation,…). Par ailleurs, le recours aux actes infirmiers de soins (AIS) pour les bénéficiaires de plus de 75 ans, financés par les soins de ville, vient compléter l’offre d’équipement existante relative à la prise en charge des personnes âgées. La dépense d’assurance maladie concerne l’ensemble des dépenses relatives à la prise en charge de la perte d’autonomie (source : Cnam) soit les versements aux établissements et services médico-sociaux financés par la CNSA (EHPAD, EHPA, AJ-HT, SSIAD, SPASAD), la dépense en USLD et la dépense relative aux AIS réalisés en secteur libéral sur les personnes âgées de 75 ans plus. La réforme territoriale, prise en compte dans le calcul des indicateurs à partir de 2016, a eu un impact exclusivement sur les régions. Les SAAD (Services d’aide et d’accompagnement à domicile) ne sont pas pris en compte, faute de données disponibles (cf. indicateurs n° 1-3 et 1-7). Ainsi, la représentation de l’offre est partielle.
 
@@ -1278,7 +1214,6 @@ Organisme responsable de la production de l’indicateur : CNSA
 
 <!-- p. 62 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 62 • Rapport d'évaluation des politiques de sécurité sociale - Autonomie -->
 
 ### 2.6. Diversifier l’offre d’accompagnement en étendant la part des services pour personnes âgées de plus de 75 ans dans les structures médico-sociales
 
@@ -1294,7 +1229,6 @@ Organisme responsable de la production de l’indicateur : CNSA
 
 <!-- p. 63 -->
 <!-- entete-page: Objectif n°3 : Répondre au besoin d’autonomie des personnes âgées 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Autonomie • 63 -->
 
 ### 2.7. Permettre aux personnes âgées en perte d’autonomie de vivre plus souvent à domicile
 
@@ -1354,16 +1288,13 @@ Organisme responsable de la production de l’indicateur : DREES
 
 <!-- p. 64 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 64 • Rapport d'évaluation des politiques de sécurité sociale - Autonomie -->
 
 ### 2.8. Mieux prendre en charge les personnes souffrant de maladies neuro-dégénératives
 
 Finalité Le plan maladies neuro-dégénératives (PMND) est un socle commun dans la lutte contre les maladies neuro-dégénératives, tout en prenant en compte les spécificités de chaque maladie. Depuis le lancement du PMND en 2014, le nombre de personnes atteintes par l’une des trois maladies principalement concernées par le plan n’a cessé de croître. Le nombre de malades d’Alzheimer et les maladies apparentées est compris entre 900 000 et 1,2 million (+225 000 cas/an), 160 000 de la maladie de Parkinson (+25 000 cas par an) et de 100 000 pour la Sclérose en plaques (SEP). Le PMND est une démarche transversale et constitue une innovation et un défi, à la frontière entre un plan de santé ciblé sur une maladie et une stratégie globale. Il s’articule autour de 3 grandes priorités, 4 axes stratégiques, 12 enjeux et 96 mesures Le plan s’est achevé en décembre 2019 et à ce stade, il n’a pas été pris de décision quant aux suites à donner à l’évaluation présentée dans cette fiche. Résultats La mise en œuvre du plan a permis de poursuivre les actions non finalisées du plan Alzheimer précédent (notamment la couverture territoriale en dispositifs spécifiques), d’obtenir l’adhésion des acteurs (administrations, associations de personnes malades et professionnels) autour du périmètre élargi aux maladies neuro-dégénératives, et d’améliorer la structuration des parcours de santé des personnes atteintes de MND dans leur environnement. Cette mobilisation n’a toutefois pas été suffisante pour permettre la réalisation de la totalité des objectifs des 96 mesures. Les mesures dont le taux de réalisation est le plus élevé concernent à titre principal le maillage du territoire en dispositifs de soins et d’accompagnement qui bénéficiaient de financements ciblés (UHR, PASA, centres experts pour la SEP, MAIA), mais aussi des travaux spécifiques menés à leur terme, notamment ceux visant à faciliter le recours à l’HAD, à inscrire les MND parmi les pathologies éligibles aux pratiques avancées (sauf la SEP) ou encore l’appropriation régionale du PMND grâce à la mise en œuvre des assises régionales. Le développement de l’offre en programmes d’éducation thérapeutique, la réflexion éthique et l’action en direction des aidants sont aussi à mentionner parmi les mesures dont les objectifs ont été globalement atteints. Pour les mesures relatives à la formation, le bilan est insuffisant, de même que pour les actions en matière de prévention et celles relatives aux évolutions des bases de données en particulier la Base de données Nationale française Alzheimer (BNA). Enfin, un petit groupe de mesures apparait non réalisées ou avec un niveau très insuffisant. Il s’agit des mesures plus « sociétales », comme l’atténuation des impacts économiques des MND, la société inclusive, le logement, l’emploi… Ces mesures ont souffert d’une absence de mobilisation des pilotes et d’une absence de financement identifié. En termes de gouvernance et de méthodologie, l’une des préoccupations essentielles concerne la pérennisation de certaines organisations mises en place par la mobilisation du fonds d'intervention régional (FIR); cette source de financement pourrait disparaitre avec le plan (fléchée vers d’autres priorités) alors que l’évaluation prévue au titre de la mesure 89 n’a pas permis de repérer et évaluer ce qui aurait mérité d’être généralisé et intégré dans une stratégie future.
 
-##### Tableau 1 ● Taux d'avancement de chacun des 12 enjeux regroupant 96 mesures du PMND
-
 <!-- tableau id=p064-t472 pages=64 -->
-Tableau 1 ● Taux d'avancement de chacun des 12 enjeux regroupant 96 mesures du PMND
+- **Titre** : Tableau 1 ● Taux d'avancement de chacun des 12 enjeux regroupant 96 mesures du PMND
 
 | N° | Enjeu | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -1387,16 +1318,13 @@ Organisme responsable de la production de l’indicateur : SGMAS
 
 <!-- p. 65 -->
 <!-- entete-page: Objectif n°3 : Répondre au besoin d’autonomie des personnes âgées 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Autonomie • 65 -->
 
 ### 2.9. Limiter le reste à charge des personnes âgées en perte d’autonomie
 
 Finalité  Les personnes âgées en perte d’autonomie sont accompagnées et prises en charge soit à leur domicile, soit en établissement. Le recours à l’une ou l’autre de ces possibilités dépend de plusieurs facteurs, notamment du degré de perte d’autonomie de la personne âgée (lourde ou légère), de sa situation familiale (isolée ou non), ou encore de son niveau de revenu. Selon sa situation, la personne âgée en perte d’autonomie peut bénéficier de différentes aides publiques : des aides directes telles que l’allocation personnalisée d’autonomie (APA) à domicile ou en établissement, les aides au logement, mais aussi des aides indirectes à l’instar des exonérations de cotisations sociales lorsque la personne âgée dépendante emploie une personne à domicile, ou des crédits d’impôt1. Dans certains cas, le recours à l’aide sociale (aide extralégale des caisses de retraite, aide sociale à l’hébergement en établissement, aides sociales diverses des départements ou des communes…) permet de compléter ces dispositifs lorsque le bénéficiaire a des ressources faibles. Résultats
 
-##### Tableau 1 ● Montant d’aide versé aux personnes âgées dépendante selon la sévérité de la perte d’autonomie et le lieu de résidence
-
 <!-- tableau id=p065-t265 pages=65 -->
-Tableau 1 ● Montant d’aide versé aux personnes âgées dépendante selon la sévérité de la perte d’autonomie et le lieu de résidence
+- **Titre** : Tableau 1 ● Montant d’aide versé aux personnes âgées dépendante selon la sévérité de la perte d’autonomie et le lieu de résidence
 
 |  | Domicile Établissement GIR 1 GIR 4 GIR 1 GIR 4 | Objectif |
 | --- | --- | --- |
@@ -1405,7 +1333,7 @@ Tableau 1 ● Montant d’aide versé aux personnes âgées dépendante selon la
 | ›› APL (aide personnalisée au logement) ou ALS (allocation de logement social) | Varie selon les ressources du bénéficiaire, la composition du foyer et la zone géographique | Diminution du reste à charge |
 | ›› Crédit d'impôt (domicile) Réduction d’impôt (établissement) | 6 000 €/an (cas général) 2 500 €/an |  |
 
-* Montant mensuel du plan d’aide en vigueur au 01/01/2020. Les montants des plans d’aide de l’APA à domicile notifiés aux bénéficiaires sont déterminés après évaluation de leurs besoins par les équipes médico-sociales des Conseils départementaux. Ces montants sont attribués dans la limite des plafonds nationaux selon le niveau de dépendance (GIR) des bénéficiaires. Le modèle de microsimulation Autonomix de la Drees permet d’étudier les dépenses et les ressources des personnes âgées dépendantes. Selon ce modèle2, la dépense mensuelle moyenne par résident en établissement est d’environ 2 382 € par mois. Avec une aide publique à hauteur de 419 € par mois en moyenne (dont 325 € au titre de l’APA, 42 € d’aides au logement et 52 € de réduction d’impôt) le reste à charge des personnes résidant en établissement est estimé à 1 965 € par mois. Leur reste à vivre est globalement négatif (- 417 € par mois en moyenne). Les dépenses liées à l’hébergement constituent l’essentiel de leur reste à charge, à hauteur de 1 772 € en moyenne, contre 191 € pour les dépenses de dépendance. Lorsque les personnes âgées ne disposent pas de moyens suffisants pour couvrir les dépenses liées à l’hébergement, elles peuvent avoir recours à l’aide sociale à l’hébergement (ASH).
+- **Note** : * Montant mensuel du plan d’aide en vigueur au 01/01/2020. Les montants des plans d’aide de l’APA à domicile notifiés aux bénéficiaires sont déterminés après évaluation de leurs besoins par les équipes médico-sociales des Conseils départementaux. Ces montants sont attribués dans la limite des plafonds nationaux selon le niveau de dépendance (GIR) des bénéficiaires. Le modèle de microsimulation Autonomix de la Drees permet d’étudier les dépenses et les ressources des personnes âgées dépendantes. Selon ce modèle2, la dépense mensuelle moyenne par résident en établissement est d’environ 2 382 € par mois. Avec une aide publique à hauteur de 419 € par mois en moyenne (dont 325 € au titre de l’APA, 42 € d’aides au logement et 52 € de réduction d’impôt) le reste à charge des personnes résidant en établissement est estimé à 1 965 € par mois. Leur reste à vivre est globalement négatif (- 417 € par mois en moyenne). Les dépenses liées à l’hébergement constituent l’essentiel de leur reste à charge, à hauteur de 1 772 € en moyenne, contre 191 € pour les dépenses de dépendance. Lorsque les personnes âgées ne disposent pas de moyens suffisants pour couvrir les dépenses liées à l’hébergement, elles peuvent avoir recours à l’aide sociale à l’hébergement (ASH).
 <!-- /tableau -->
 
 Les taux d’effort diffèrent peu selon le GIR (groupe iso-ressources de niveau de dépendance - le GIR 1 correspond à la perte d’autonomie la plus importante, le 6 la moins importante), ils sont très élevés au début de la distribution des revenus, avec – avant prise en compte de l’ASH - des dépenses équivalentes au double des ressources des bénéficiaires lorsque celles-ci sont proches du montant l’ASPA (environ 800 € par mois). Les dépenses décroissent progressivement à mesure que le niveau de revenu augmente. Le reste à vivre reste ainsi globalement négatif jusqu’à 1 800 € par mois.
@@ -1416,7 +1344,6 @@ Source : modèle Autonomix, simulation pour fin d’année 2017. 1 Jusqu’au 1e
 
 <!-- p. 66 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 66 • Rapport d'évaluation des politiques de sécurité sociale - Autonomie -->
 
 S’agissant de la prise en charge à domicile, il est difficile d’appréhender le niveau du reste à charge des personnes dépendantes, en raison notamment du poids important des aides indirectes : crédits d’impôt et exonérations de cotisations sociales, recours à des aidants informels, etc.… Dans de récents travaux, la Drees a néanmoins souhaité évaluer la part des dépenses inscrites dans les plans d’aide des bénéficiaires de l’APA à domicile restant à la charge de ces derniers en se plaçant après réforme du barème de l’ allocation de solidarité aux personnes agées (ASPA) et bascule de la réduction vers le crédit d’impôt. Selon les résultats de cette étude, un montant moyen de 55 € par mois resterait à la charge des bénéficiaires de l’APA à domicile. En tenant compte des seules dépenses inscrites dans les plans d’aide APA, la Drees estime la dépense mensuelle moyenne à 520 €, se décomposant de la manière suivante : 406 € par mois d’APA, 33 € de réduction d’impôt, et 81 € de participation du bénéficiaire. Les travaux menés par la Drees pour le Haut conseil de la famille, de l’enfance et de l’âge montrent que la participation augmente avec le niveau de dépendance : elle s’établit en moyenne à 117 € en GIR 1, à 92 € en GIR 2, à 64 € en GIR 3 et 37 € en GIR 4, avec le nouveau barème de l’APA à domicile (en vigueur à partir de 2016).
 
@@ -1441,7 +1368,6 @@ Le ticket modérateur, c’est-à-dire la participation laissée à la charge du
 
 <!-- p. 67 -->
 <!-- entete-page: Objectif n°3 : Répondre au besoin d’autonomie des personnes âgées 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Autonomie • 67 -->
 
 -les bénéficiaires dont les ressources mensuelles sont inférieures ou égales à 0,725 fois le montant mensuel de la majoration pour l’aide constante d’une tierce personne (MTP) soit 815,84 € depuis le 1er avril 2020, sont exonérés de toute participation financière.
 
@@ -1459,16 +1385,13 @@ Organisme responsable de la production de l’indicateur : DREES/DSS
 
 <!-- p. 68 -->
 <!-- entete-page: 2 • Objectifs / Résultats Obj ectif n°4 : Gar antir la pérenni té financièr e des actions portées sur le champ de l’ autonomi e -->
-<!-- pied-page: 68 • Rapport d'évaluation des politiques de sécurité sociale - Autonomie -->
 
 ### 2.10. Garantir l’équilibre financier de la Caisse nationale de solidarité pour l’autonomie (CNSA)
 
 Finalité Cet indicateur vise à mesurer le taux d’adéquation des fonds alloués à la CNSA pour répondre au financement des établissements ou services sociaux et médico-sociaux. Il compare les recettes comptables (produits constatés) de la CNSA obtenues à ce titre aux dépenses réalisées (charges constatées). Résultats Le tableau suivant présente le taux d’adéquation des recettes aux dépenses de la CNSA relatives au financement des établissements ou services sociaux et médico-sociaux pour la période de 2006 à 2019. Outre le taux d’utilisation global des fonds, sont successivement présentés les taux d’adéquation des produits aux charges finançant les établissements accueillant des personnes handicapées et des personnes âgées.
 
-##### Tableau 1 ● Taux d’adéquation des recettes aux dépenses de la CNSA
-
 <!-- tableau id=p068-t228 pages=68 -->
-Tableau 1 ● Taux d’adéquation des recettes aux dépenses de la CNSA
+- **Titre** : Tableau 1 ● Taux d’adéquation des recettes aux dépenses de la CNSA
 
 |  | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1479,9 +1402,9 @@ Tableau 1 ● Taux d’adéquation des recettes aux dépenses de la CNSA
 | Taux d’adéquation secteur personnes âgées | 111,2% | 109,1% | 105,9% | 98,4% | 101,3% | 101,9% | 102,0% | 101,8% | 100,2% | 99,6% | 99,3% | 99,8% | 100,1% | 100,4% |  |
 | › Produits (Md €) | 5,2 | 5,7 | 6,4 | 7,1 | 8,1 | 8,5 | 9 | 9,3 | 9,5 | 9,6 | 9,8 | 10,1 | 10,4 | 10,8 |  |
 | › Charges (Md €) | 4,7 | 5,2 | 6,1 | 7,3 | 8 | 8,3 | 8,8 | 9,2 | 9,5 | 9,7 | 9,8 | 10,1 | 10,4 | 10,7 |  |
-<!-- /tableau -->
 
-Source : Comptes de résultat de la CNSA. Jusqu’en 2008, les produits constatés, s’agissant du financement des établissements ou services sociaux et médico-sociaux ont été supérieurs aux charges enregistrées à cet effet. Ceci s’explique par le fait qu’une nouvelle recette, la contribution solidarité autonomie (CSA), dont une part (52,74 % en 2006 et 2007 et 54 % depuis 2008) est allouée au financement des établissements et services, est affectée à la Caisse depuis mi-2004. Dans le contexte de la croissance rapide du nombre de places en établissements et services pour personnes handicapées et âgées, les financements attribués par la CNSA n’avaient pas été systématiquement utilisés au cours de l’exercice budgétaire, compte tenu des délais d’installation des places nouvelles. A partir de 2009, des décisions ont mis fin à cette situation en réduisant significativement et durablement le risque de sous consommation de l’objectif global de dépenses (OGD). La restitution de 150 M€ de crédits médico-sociaux à l’assurance maladie en 2009 a conduit à ce que le taux d’adéquation global des dépenses médico-sociales de la CNSA soit pour la première fois inférieur à 100 %. En 2010, selon la même logique, la contribution à l’assurance maladie a été in fine réduite de 100 M€. Le taux d’adéquation entre les recettes et les dépenses a été régulièrement voisin de 100 % pour les dépenses afférentes aux personnes handicapées. Il est inférieur à 100 % en 2010 en raison d’une surconsommation significative de l’OGD personnes handicapées (+ 191 M€). De 2011 à 2013, le taux d’adéquation des recettes et des dépenses de la CNSA relatives au financement des établissements ou services sociaux et médico-sociaux s'est maintenu au-dessus de 100 %. Cette période s'est caractérisée par des tendances contraires sur les secteurs des personnes âgées et des personnes handicapées :
+- **Source** : Comptes de résultat de la CNSA. Jusqu’en 2008, les produits constatés, s’agissant du financement des établissements ou services sociaux et médico-sociaux ont été supérieurs aux charges enregistrées à cet effet. Ceci s’explique par le fait qu’une nouvelle recette, la contribution solidarité autonomie (CSA), dont une part (52,74 % en 2006 et 2007 et 54 % depuis 2008) est allouée au financement des établissements et services, est affectée à la Caisse depuis mi-2004. Dans le contexte de la croissance rapide du nombre de places en établissements et services pour personnes handicapées et âgées, les financements attribués par la CNSA n’avaient pas été systématiquement utilisés au cours de l’exercice budgétaire, compte tenu des délais d’installation des places nouvelles. A partir de 2009, des décisions ont mis fin à cette situation en réduisant significativement et durablement le risque de sous consommation de l’objectif global de dépenses (OGD). La restitution de 150 M€ de crédits médico-sociaux à l’assurance maladie en 2009 a conduit à ce que le taux d’adéquation global des dépenses médico-sociales de la CNSA soit pour la première fois inférieur à 100 %. En 2010, selon la même logique, la contribution à l’assurance maladie a été in fine réduite de 100 M€. Le taux d’adéquation entre les recettes et les dépenses a été régulièrement voisin de 100 % pour les dépenses afférentes aux personnes handicapées. Il est inférieur à 100 % en 2010 en raison d’une surconsommation significative de l’OGD personnes handicapées (+ 191 M€). De 2011 à 2013, le taux d’adéquation des recettes et des dépenses de la CNSA relatives au financement des établissements ou services sociaux et médico-sociaux s'est maintenu au-dessus de 100 %. Cette période s'est caractérisée par des tendances contraires sur les secteurs des personnes âgées et des personnes handicapées :
+<!-- /tableau -->
 
 - une sous-consommation de l'OGD personnes âgées qui a progressivement diminué au cours de cette période, passant de 245 M€ en 2011 à 156 M€ en 2013 ;
 
@@ -1489,7 +1412,6 @@ Source : Comptes de résultat de la CNSA. Jusqu’en 2008, les produits constat�
 
 <!-- p. 69 -->
 <!-- entete-page: Objectif n°4 : Garantir la pérennité financière des actions portées sur le champ de l’autonomie 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Autonomie • 69 -->
 
 L’année 2016 est semblable à 2015 en terme de taux d’adéquation global, au-dessus de 99 %. Toutefois, en 2016, l’OGD a été sous consommé de 72,1 M€ par rapport au dernier arrêté du 27 décembre 2016 rectifiant l’OGD. Les dépenses sont néanmoins en croissance par rapport à l’année 2015 : +1,93 % pour le secteur « personnes âgées » et + 1,32 % pour le secteur « personnes handicapées ». L’année 2017 est marquée par une hausse des dépenses et des recettes relatives au financement des établissements ou services sociaux et médicaux-sociaux. En effet, alors que durant les dernières années, l’évolution des charges était d’environ 3 % (puis 1 % entre 2016 et 2017), une hausse de 11 % est constatée entre 2016 et 2017. Cette évolution qui touche en particulier le champ des personnes handicapées (+18 %) s’explique par le transfert décidé par l’assurance maladie de la gestion des ESAT dans l’OGD et le soutien à la création de places. Concernant le champ des personnes âgées, l’évolution traduit la mise en œuvre de la réforme du financement des établissements d'hébergement pour personnes âgées dépendantes (Ehpad). En 2017, malgré une sous-consommation de 78,2 M€ de l’OGD rectifié fin 2017, l’ajustement de l’ONDAM aboutit à un taux d’adéquation des ressources aux charges extrêmement proche de 100 %, tant sur le champ des personnes handicapées que celui des personnes âgées. Malgré l’apport d’une recette nouvelle, la contribution additionnelle de solidarité pour l’autonomie (Casa), l’année 2018 reste très proche d’un taux d’adéquation de 100 %, à l’instar de l’année 2017. En effet, si les recettes ont augmenté par rapport à l’année 2017, les dépenses l’ont été dans des proportions identiques, pour un montant proche de la prévision ; la sous-consommation de l’OGD a été historiquement faible en 2018 (31 M€). La contribution de la CNSA aux dépenses de la section I a donc été limitée cette année (5 M€). En 2019, une quote part de CSG est venue remplacer les produits des prélèvements sociaux sur les revenus du capital ainsi que la part patrimoine de la CSA. Ce changement de recettes n’a pas perturbé les équilibres financiers, le taux d’adéquation global pour 2019 est de 100 %. Construction de l’indicateur La première section du budget de la CNSA est consacrée au financement des établissements ou services médico-sociaux : elle est elle-même subdivisée en deux sous-sections, la première traite des établissements accueillant des personnes handicapées et la seconde concerne les établissements accueillant des personnes âgées dépendantes. Ce sont ces deux sous-sections qui sont prises en compte pour le calcul de l’indicateur. Le taux d’adéquation des recettes aux dépenses de la CNSA relatif au financement des établissements ou services sociaux et médico-sociaux est obtenu en rapportant les produits aux charges relevant de la première section. Figurent au numérateur la contribution solidarité autonomie, les droits tabacs (jusqu’en 2016), les prélèvements sociaux sur les revenus du capital (depuis 2017), la contribution additionnelle de solidarité pour l’autonomie (depuis 2018), les transferts des régimes d’assurance maladie (ONDAM) au titre du médico-social et les éventuels produits exceptionnels ou excédents des années précédentes (non provisionnés antérieurement). Les reprises sur provisions sont exclues de ces produits. Le dénominateur comprend les dépenses d’assurance maladie au titre de l’OGD, les charges liées au financement de divers organismes : les groupes d’entraide mutuelle (GEM), l’agence nationale d’évaluation des établissements et services médico-sociaux (ANESM) jusqu’en 2017, l’agence nationale d’appui à la performance (ANAP), l’agence technique de l’information sur l’hospitalisation (ATIH), le financement des nouvelles Maisons pour l’Autonomie et l’Intégration des malades d’Alzheimer (MAIA, devenues Méthodes d'action pour l'intégration des services d'aides et de soins dans le champ de l'autonomie en 2016) ainsi que l’atténuation de recettes par rapport aux recettes constatées. Sont exclues des charges, les contributions de la section 1 aux sections 4, 5 et 6, ces dernières étant consacrées respectivement à « La promotion des actions innovantes et à la formation et à la professionnalisation des métiers du secteur », aux « Autres dépenses en faveur des personnes en perte d’autonomie » et aux « Frais de gestion de la caisse » et les charges liées aux frais de collecte. Précisions méthodologiques Les données utilisées pour la réalisation de cet indicateur sont issues, pour la période de 2006 à 2018, des différents comptes de résultat de la CNSA tels qu’approuvés par son Conseil.
 
@@ -1497,16 +1419,13 @@ Organisme responsable de la production de l’indicateur : CNSA
 
 <!-- p. 70 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 70 • Rapport d'évaluation des politiques de sécurité sociale - Autonomie -->
 
 ### 2.11. Assurer le financement des dépenses d’APA et de PCH
 
 Finalité L’allocation personnalisée d’autonomie (APA) et la prestation de compensation du handicap (PCH) sont gérées par les départements et cofinancées par la CNSA et les départements. Cet indicateur vise à évaluer la part des dépenses relatives à l’APA et à la PCH financée par la Caisse nationale de solidarité pour l’autonomie (CNSA), le restant étant à la charge des départements. Résultats
 
-##### Tableau 1 ● Part des dépenses d’APA et de PCH financée par la CNSA
-
 <!-- tableau id=p070-t187 pages=70 -->
-Tableau 1 ● Part des dépenses d’APA et de PCH financée par la CNSA
+- **Titre** : Tableau 1 ● Part des dépenses d’APA et de PCH financée par la CNSA
 
 | Type de prestation (M€) | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1517,13 +1436,12 @@ Tableau 1 ● Part des dépenses d’APA et de PCH financée par la CNSA
 | › Dépenses de PCH versées par les départements | 843 | 1 078 | 1 241 | 1 397 | 1 511 | 1 599 | 1 699 | 1 810 | 1 901 | 2 006 | 2 118 | charge achevée) |
 | › dont concours versés par la CNSA aux départements au titre de la PCH | 510 | 502 | 528 | 545 | 549 | 547 | 555 | 565 | 590 | 605 | 616 |  |
 | Part des dépenses de PCH financée par la CNSA | 60,4% | 46,6% | 42,5% | 39,0% | 36,3% | 34,2% | 32,7% | 31,2% | 31,0% | 30,1% | 29,1% |  |
-<!-- /tableau -->
 
-Source : CNSA - comptes de résultat et notifications définitives des concours- chiffres arrondis. Après une diminution entre 2009 et 2010, la part des dépenses relative à l’allocation personnalisée d’autonomie financée par la CNSA évolue favorablement depuis 2010. En 2010, elle s’est établi à un point bas de 29,6 %, du fait de la contraction de 30 M€ des recettes de la CNSA. En 2011, le taux est remonté de plus d’un point à 30,8 % (soit le niveau de 2009) en lien avec une dynamique satisfaisante des recettes (+ 4,8 %) et une hausse limitée des dépenses (+ 1,6 %). En 2012, le taux s’est stabilisé à 30,8 %, les dépenses ayant augmenté à un rythme équivalent aux recettes (2 %). En 2013, le taux augmente encore à 32,1 % en raison du dynamisme des recettes (+ 4,2 %)  de la contribution sociale généralisée (CSG) et de la contribution additionnelle de solidarité pour l’autonomie (CASA) supérieur à celui des dépenses. Cette dynamique se poursuit en 2014 (32,4 %), où les recettes de CSA, CSG et CASA augmentant à nouveau plus vite (+ 3 %) que les dépenses d’APA (+ 1,7 %). En 2015, il est quasiment stable à 32,3 %. La mise en œuvre de la loi du 28 décembre 2015 relative à l’adaptation de la société au vieillissement (Loi AVS) s’accompagne de l’affectation à la section II du budget de la CNSA d’une fraction fixée (en année pleine) à 70,5 % du produit de la contribution additionnelle de solidarité pour l’autonomie (CASA). Ceci afin de garantir un financement durable et évolutif des mesures nouvelles, liées notamment à la revalorisation des plafonds des plans d’aide et à la diminution du reste à charge des bénéficiaires dont les plans d’aide sont les plus lourds. Conformément aux prévisions, ces recettes ont permis de dynamiser le taux de couverture des dépenses d’APA par la CNSA en 2016 (35,7 %), résultat plus élevé que prévu. Au sein des concours versés par la CNSA, à compter de l’année 2016, l’APA contient la part « historique », dite première part, mais également la seconde part de l’APA. En 2017, l’addition des deux parts du concours APA couvre 38,8 % des dépenses, ce qui constitue une importante progression du taux de couverture de la dépense. Cette évolution découle notamment de la « mesure de faveur » (décret du 13 septembre 2017) qui permet de verser une seconde part du concours APA plus importante que celle issue des modalités de calcul du dispositif initial. Cette nouvelle disposition permet de soutenir les départements les plus avancés dans la mise en œuvre de la réforme dont la montée en puissance se poursuit en 2017, comme traduit dans la progression plus soutenue des dépenses d’APA (+ 2,6 %). En 2018, on constate un tassement de la progression des dépenses d’APA (+ 1,4 % par rapport à l’année 2017) . Malgré l’absence de reconduction de la mesure de faveur qui avait permis en 2017 d’augmenter la seconde part du concours APA, le taux de couverture du concours APA augmente encore pour atteindre 39,3 % des dépenses effectuées par les départements. L’année 2019 enregistre une progression du montant des concours APA, notamment dû au montant définitif de la seconde part du concours APA au titre de 2019 en forte croissance (387,4 M€ en 2019 contre 296,6 M€ en 2018) découlant de la dynamique des dépenses d’APA à domicile de l’ensemble des départements. Entre 2006 et 2009, la prestation de compensation du handicap est fortement montée en charge, les dépenses afférentes à cette prestation étant multipliées par 10,6 (de 79 M€ à 843 M€). De 2009 à 2012, la progression des dépenses reste élevée, de + 66 % puis passe à + 22 % entre 2012 et 2015. Parallèlement, la part des dépenses de PCH financée par la CNSA a diminué régulièrement à compter de 2009, malgré un concours en augmentation de + 16 % entre 2009 et 2017. En cumulé, compte tenu des excédents des années 2006 et 2007, la part des dépenses de PCH financées par la CNSA depuis sa création s'est élevée en 2015 à 52 %. En 2013, le taux de couverture des dépenses de PCH par le concours de la CNSA a diminué de près de 3 points, passant de 39,0 % à 36,3 %. Net de la baisse de l'allocation compensatrice pour tierce personne (ACTP) en 2013, il s'élevait à 44 %. Même si les dépenses augmentaient moins vite (+ 8,2 % en 2013 après + 12,5 % en 2012), la faible progression des recettes « nettes » de la contribution solidarité autonomie (CSA) de + 0,8 % n'a pas permis d’atténuer cette baisse.
+- **Source** : CNSA - comptes de résultat et notifications définitives des concours- chiffres arrondis. Après une diminution entre 2009 et 2010, la part des dépenses relative à l’allocation personnalisée d’autonomie financée par la CNSA évolue favorablement depuis 2010. En 2010, elle s’est établi à un point bas de 29,6 %, du fait de la contraction de 30 M€ des recettes de la CNSA. En 2011, le taux est remonté de plus d’un point à 30,8 % (soit le niveau de 2009) en lien avec une dynamique satisfaisante des recettes (+ 4,8 %) et une hausse limitée des dépenses (+ 1,6 %). En 2012, le taux s’est stabilisé à 30,8 %, les dépenses ayant augmenté à un rythme équivalent aux recettes (2 %). En 2013, le taux augmente encore à 32,1 % en raison du dynamisme des recettes (+ 4,2 %) de la contribution sociale généralisée (CSG) et de la contribution additionnelle de solidarité pour l’autonomie (CASA) supérieur à celui des dépenses. Cette dynamique se poursuit en 2014 (32,4 %), où les recettes de CSA, CSG et CASA augmentant à nouveau plus vite (+ 3 %) que les dépenses d’APA (+ 1,7 %). En 2015, il est quasiment stable à 32,3 %. La mise en œuvre de la loi du 28 décembre 2015 relative à l’adaptation de la société au vieillissement (Loi AVS) s’accompagne de l’affectation à la section II du budget de la CNSA d’une fraction fixée (en année pleine) à 70,5 % du produit de la contribution additionnelle de solidarité pour l’autonomie (CASA). Ceci afin de garantir un financement durable et évolutif des mesures nouvelles, liées notamment à la revalorisation des plafonds des plans d’aide et à la diminution du reste à charge des bénéficiaires dont les plans d’aide sont les plus lourds. Conformément aux prévisions, ces recettes ont permis de dynamiser le taux de couverture des dépenses d’APA par la CNSA en 2016 (35,7 %), résultat plus élevé que prévu. Au sein des concours versés par la CNSA, à compter de l’année 2016, l’APA contient la part « historique », dite première part, mais également la seconde part de l’APA. En 2017, l’addition des deux parts du concours APA couvre 38,8 % des dépenses, ce qui constitue une importante progression du taux de couverture de la dépense. Cette évolution découle notamment de la « mesure de faveur » (décret du 13 septembre 2017) qui permet de verser une seconde part du concours APA plus importante que celle issue des modalités de calcul du dispositif initial. Cette nouvelle disposition permet de soutenir les départements les plus avancés dans la mise en œuvre de la réforme dont la montée en puissance se poursuit en 2017, comme traduit dans la progression plus soutenue des dépenses d’APA (+ 2,6 %). En 2018, on constate un tassement de la progression des dépenses d’APA (+ 1,4 % par rapport à l’année 2017) . Malgré l’absence de reconduction de la mesure de faveur qui avait permis en 2017 d’augmenter la seconde part du concours APA, le taux de couverture du concours APA augmente encore pour atteindre 39,3 % des dépenses effectuées par les départements. L’année 2019 enregistre une progression du montant des concours APA, notamment dû au montant définitif de la seconde part du concours APA au titre de 2019 en forte croissance (387,4 M€ en 2019 contre 296,6 M€ en 2018) découlant de la dynamique des dépenses d’APA à domicile de l’ensemble des départements. Entre 2006 et 2009, la prestation de compensation du handicap est fortement montée en charge, les dépenses afférentes à cette prestation étant multipliées par 10,6 (de 79 M€ à 843 M€). De 2009 à 2012, la progression des dépenses reste élevée, de + 66 % puis passe à + 22 % entre 2012 et 2015. Parallèlement, la part des dépenses de PCH financée par la CNSA a diminué régulièrement à compter de 2009, malgré un concours en augmentation de + 16 % entre 2009 et 2017. En cumulé, compte tenu des excédents des années 2006 et 2007, la part des dépenses de PCH financées par la CNSA depuis sa création s'est élevée en 2015 à 52 %. En 2013, le taux de couverture des dépenses de PCH par le concours de la CNSA a diminué de près de 3 points, passant de 39,0 % à 36,3 %. Net de la baisse de l'allocation compensatrice pour tierce personne (ACTP) en 2013, il s'élevait à 44 %. Même si les dépenses augmentaient moins vite (+ 8,2 % en 2013 après + 12,5 % en 2012), la faible progression des recettes « nettes » de la contribution solidarité autonomie (CSA) de + 0,8 % n'a pas permis d’atténuer cette baisse.
+<!-- /tableau -->
 
 <!-- p. 71 -->
 <!-- entete-page: Objectif n°4 : Garantir la pérennité financière des actions portées sur le champ de l’autonomie 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Autonomie • 71 -->
 
 Le taux de couverture a diminué de 2 points en 2014 à 34,2 % ; net de la baisse de l’ACTP, il se situait à 42 %. Les dépenses qui augmentaient moins vite en 2014 (+ 5,8 %) ne permettaient pas de compenser la faible augmentation des recettes de CSA (+ 0,8 %). Le taux de couverture a diminué de 1,5 point en 2015 à 32,7 % ; net de la baisse de l’ACTP, il se situe à 40,1 %. Le taux de couverture continue à diminuer en 2016 pour atteindre 31,2 % (- 1,5 point). La dynamique de la dépense des départements (+ 6,5 % entre 2015 et 2016) est en effet supérieure à celle du concours versé la même année (+ 2 %).  En 2017, la progression des dépenses de 5 % dépasse légèrement la croissance du concours. Le taux de couverture de la dépense par le concours régresse donc très légèrement. Les évolutions constatées en 2017 se poursuivent en 2018. Avec un taux de progression du concours (+ 2,4 %) soutenant une dépense en augmentation de + 5,5 %, le taux de couverture du concours PCH s’établit à 30,1 % en 2018. La tendance se poursuit en 2019 pour les dépenses comme pour le montant du concours. Ce dernier, malgré sa progression, n’atteint pas le taux d’évolution des dépenses de PCH générant un léger repli du taux de couverture. Construction de l’indicateur L’indicateur est construit comme le rapport entre les concours au titre de l’APA et de la PCH figurant dans les tableaux emplois-ressources de la CNSA pour l’année considérée (plus les provisions et moins les reprises sur provisions éventuelles) et l’ensemble des charges relatives à ces prestations payées par les départements aux bénéficiaires (dépenses nettes). Précisions méthodologiques Les montants des dépenses globales d’APA et de PCH des départements proviennent des données transmises par les conseils départementaux à la CNSA. La répartition des concours d’APA et de PCH entre départements est réalisée sur la base des données suivantes des départements, par ordre d’importance du critère (les pondérations apparaissent entre parenthèses) : Pour l’APA première part (taux ×2) :
 
@@ -1540,7 +1458,6 @@ Le décret n°2017-1337 du 13 septembre 2017 est venu modifier les règles de ca
 Organisme responsable de la production de l’indicateur : CNSA
 
 <!-- p. 73 -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - Autonomie • 73 -->
 
 ## LISTE DES SIGLES UTILISES
 
@@ -1579,10 +1496,8 @@ Organisme responsable de la production de l’indicateur : CNSA
 | › DSS | Direction de la Sécurité sociale |
 <!-- /tableau -->
 
-#### E
-
 <!-- tableau id=p073-t264 pages=73 -->
-E
+- **Titre** : E
 
 |  |  |
 | --- | --- |
@@ -1594,10 +1509,8 @@ E
 | › ETP | Éducation thérapeutique du patient |
 <!-- /tableau -->
 
-#### F
-
 <!-- tableau id=p073-t388 pages=73 -->
-F
+- **Titre** : F
 
 | B |  | FAM | Foyer d'accueil médicalisé |
 | --- | --- | --- | --- |
@@ -1671,7 +1584,6 @@ CSG Contribution sociale généralisée
 
 <!-- p. 74 -->
 <!-- entete-page: Liste des sigles utilisés -->
-<!-- pied-page: 74 • Rapport d'évaluation des politiques de sécurité sociale - Autonomie -->
 
 <!-- tableau id=p074-t083 pages=74 -->
 | L |  |  |  |

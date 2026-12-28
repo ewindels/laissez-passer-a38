@@ -300,8 +300,9 @@ Pour mémoire, la mission se décompose en quatre programmes :
 
 - enfin, le programme 124 « Conduite et soutien des politiques sanitaires et sociales » constitue le programme d’appui et de soutien aux politiques du ministère des solidarités et de la santé, portant l’ensemble des emplois de la mission. Il finance également la subvention pour charges de service public allouée aux agences régionales de santé (ARS). Les crédits demandés pour 2024 s’élèvent à 1,25 milliard d’euros en AE, soit une hausse de 0,91 %, et 1,35 milliard d’euros en CP, soit une hausse de 1,0 % par rapport à la LFI 2023 à périmètre courant.
 
-<!-- tableau id=p014-t440 pages=14 unite="(en milliers d’euros et en pourcentage)" -->
-Les crédits des programmes de la mission « Solidarité, insertion et égalité des chances » en LFI 2023 et en PLF 2024 à périmètre courant
+<!-- tableau id=p014-t440 pages=14 -->
+- **Titre** : Les crédits des programmes de la mission « Solidarité, insertion et égalité des chances » en LFI 2023 et en PLF 2024 à périmètre courant
+- **Unité** : (en milliers d’euros et en pourcentage)
 
 | Programme | LFI 2023 › AE | LFI 2023 › CP | PLF 2024 › AE | PLF 2024 › CP | Variation 2024/2023 › AE | Variation 2024/2023 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -310,9 +311,9 @@ Les crédits des programmes de la mission « Solidarité, insertion et égalité
 | Programme 137 « Égalité entre les femmes et les hommes » | 62 158,0 | 65 378,8 | 76 008,7 | 76 008,7 | \+ 22,28 % | \+ 16,26 % |
 | Programme 124 « Conduite et soutien des politiques sanitaires et sociales » | 1 243 799,1 | 1 338 493,1 | 1 255 086,1 | 1 351 814,9 | \+ 0,91 % | \+ 1,00 % |
 | TOTAL | 29 378 505,7 | 29 477 717,0 | 30 747 479,7 | 30 845 369,9 | \+ 4,66 % | \+ 4,64 % |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après les documents budgétaires
+- **Source** : commission des finances du Sénat, d’après les documents budgétaires
+<!-- /tableau -->
 
 <!-- p. 15 -->
 <!-- entete-page: - 15 - -->
@@ -329,8 +330,9 @@ Le programme 124 comporte deux transferts sortants et un transfert sortant de ti
 
 Évolution à périmètre constant des crédits de la mission
 
-<!-- tableau id=p015-t496 pages=15 unite="(en millions d’euros et en pourcentage)" -->
-« Solidarité, insertion et égalité des chances »
+<!-- tableau id=p015-t496 pages=15 -->
+- **Titre** : « Solidarité, insertion et égalité des chances »
+- **Unité** : (en millions d’euros et en pourcentage)
 
 |  |  | LFI 2023 | PLF 2024 courant | PLF 2024 constant | Evolution PLF 2024 / LFI 2023 (volume) | Evolution PLF 2024 / LFI 2023 (%) | FDC et ADP attendus en 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -395,8 +397,9 @@ Les difficultés du Gouvernement pour prévoir avec fiabilité les dépenses de 
 
 Évolution des crédits de la mission « Solidarité, insertion et égalité des chances »
 
-<!-- tableau id=p017-t538 pages=17 unite="(en millions d’euros et en pourcentage)" -->
-par rapport aux prévision de la LFI et à l’exécution attendue pour 2023
+<!-- tableau id=p017-t538 pages=17 -->
+- **Titre** : par rapport aux prévision de la LFI et à l’exécution attendue pour 2023
+- **Unité** : (en millions d’euros et en pourcentage)
 
 |  |  | LFI 2023 | PLFG 2023 | PLF 2024 constant | Evolution PLF 2024 / LFI 2023 (volume) | Evolution PLF 2024 / LFI 2023 (%) | Evolution PLF 2024 / PLFG 2023 (volume) | Evolution PLF 2024 / PLFG 2023 (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -410,9 +413,9 @@ par rapport aux prévision de la LFI et à l’exécution attendue pour 2023
 |  | CP | 1 338,5 | 1 317,4 | 1 351,2 | \+ 12,7 | \+ 1,0 | \+ 33,8 | \+ 0,0 |
 |  | AE | 29 378,5 | 29 824,4 | 30 734,4 | \+ 1 355,9 | \+ 4,6 | \+ 910,0 | \+ 3,1 |
 | Total mission | CP | 29 477,7 | 29 917,2 | 30 832,3 | \+ 1 354,6 | \+ 4,6 | \+ 915,1 | \+ 3,1 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après les documents budgétaire et le PLFG pour 2023
+- **Source** : commission des finances du Sénat, d’après les documents budgétaire et le PLFG pour 2023
+<!-- /tableau -->
 
 <!-- p. 18 -->
 <!-- entete-page: - 18 - -->
@@ -911,8 +914,9 @@ Le projet de loi de finances pour 2024 prévoit d’ouvrir 142,5 millions d’eu
 
 Évolution des crédits nationaux en faveur de l’aide alimentaire
 
-<!-- tableau id=p042-t318 pages=42 unite="(en millions d’euros)" -->
-entre la LFI 2023 et le PLF 2024
+<!-- tableau id=p042-t318 pages=42 -->
+- **Titre** : entre la LFI 2023 et le PLF 2024
+- **Unité** : (en millions d’euros)
 
 |  | LFI 2023 | PLF 2024 | Évolution |
 | --- | --- | --- | --- |
@@ -924,9 +928,9 @@ entre la LFI 2023 et le PLF 2024
 | dont aide alimentaire déconcentrée | 18,7 | 19,3 | \+ 3,2 % |
 | dont subvention pour charge de service public à FranceAgriMer | 2,9 | 2,9 | - |
 | dont Fonds pour les nouvelles solidarités alimentaires et Programme "Mieux manger pour tous" | 60,0 | 70,0 | \+ 16,7 % |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après les documents budgétaires
+- **Source** : commission des finances du Sénat, d’après les documents budgétaires
+<!-- /tableau -->
 
 Toutefois, l’augmentation des crédits est concentrées sur deux postes de dépenses qui ne sont pas mobilisables pour répondre à l’urgence.
 
@@ -1084,16 +1088,17 @@ Au sein du programme 137, les financements spécifiquement alloués aux politiqu
 
 Évolution des crédits destinés spécifiquement à la lutte
 
-<!-- tableau id=p050-t150 pages=50 unite="(en millions d’euros)" -->
-contre les violences faites aux femmes
+<!-- tableau id=p050-t150 pages=50 -->
+- **Titre** : contre les violences faites aux femmes
+- **Unité** : (en millions d’euros)
 
 |  | 2019 › AE | 2019 › CP | 2020 › AE | 2020 › CP | 2021 › AE | 2021 › CP | 2022 › AE | 2022 › CP | 2023 › AE | 2023 › CP | 2024 › AE | 2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Crédits ouverts en LFI | 13,7 | 13,5 | 13,5 | 13,8 | 29,5 | 22,3 | 24,9 | 28 | 35,2 | 38,4 | 38 | 38 |
 | Crédits consommés | 13,9 | 13,3 | 19,9 | 20,1 | 32,1 | 25,5 | 30 | 33,2 |  |  |  |  |
-<!-- /tableau -->
 
-Source :commission des finances du Sénat, d’après les documents budgétaires et les réponses au questionnaire des rapporteurs spéciaux
+- **Source** : commission des finances du Sénat, d’après les documents budgétaires et les réponses au questionnaire des rapporteurs spéciaux
+<!-- /tableau -->
 
 Cette hausse des crédits, particulièrement sensible entre 2020 et 2021 (+ 115,3 % en AE et + 65,2 % en CP) s’explique notamment par le financement de deux mesures du Grenelle de lutte contre les violences conjugales du 25 novembre 2019 :
 
@@ -1211,7 +1216,7 @@ La Caisse nationale d’allocations familiales (CNAF) aurait indiqué que le mon
 Hypothèses du nombre de bénéficiaires et du taux de non-recours
 
 <!-- tableau id=p055-t343 pages=55 -->
-en fonction des montants de l’aide à enveloppe constante
+- **Titre** : en fonction des montants de l’aide à enveloppe constante
 
 | Montant budgété | Montant budgété | Montant budgété |
 | --- | --- | --- |
@@ -1219,9 +1224,9 @@ en fonction des montants de l’aide à enveloppe constante
 | Montant mensuel de l’aide pour une personne seule | Nombre de bénéficiaires à enveloppe constante | Taux de non-recours |
 | › 607 euros | 21 464 | 87,89 % |
 | › 400 euros | 32 571 | 81,63 % |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat
+- **Source** : commission des finances du Sénat
+<!-- /tableau -->
 
 Au vu de la faiblesse du montant budgété, il semblerait que le Gouvernement table, soit sur un important taux de non-recours, soit sur la fixation d’un montant trop faible pour « l’aide universelle d’urgence ».
 
@@ -1291,8 +1296,9 @@ Le Gouvernement a également retenu son propre amendement n° II- 4107, qui vise
 
 Evolution des crédits de la mission « Solidarité, insertion et égalité des chances »
 
-<!-- tableau id=p060-t150 pages=60 unite="(en millions d’euros)" -->
-entre le texte déposé à l’Assemblée nationale et le texte transmis au Sénat
+<!-- tableau id=p060-t150 pages=60 -->
+- **Titre** : entre le texte déposé à l’Assemblée nationale et le texte transmis au Sénat
+- **Unité** : (en millions d’euros)
 
 |  |  |  | PLF 2024 déposé | PLF 2024 déposé | Modifications AN | Modifications AN | PLF 2024 transmis | PLF 2024 transmis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1304,9 +1310,9 @@ entre le texte déposé à l’Assemblée nationale et le texte transmis au Sén
 | › |  | CP |  | 1 351,8 |  | - 13,7 |  | 1 338,1 |
 | › Total mission |  | AE |  | 30 747,5 |  | 2,7 |  | 30 750,2 |
 | ›› |  | CP |  | 30 845,4 |  | 2,7 |  | 30 848,1 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat
+- **Source** : commission des finances du Sénat
+<!-- /tableau -->
 
 <!-- p. 61 -->
 <!-- entete-page: - 61 - -->
@@ -1460,19 +1466,19 @@ Dans ce cas, les personnes auparavant bénéficiaire de l’AAH subirait un effe
 
 Impact de la réforme des retraites sur l’éligibilité à l’AAH
 
-<!-- tableau id=p068-t552 pages=68 unite="(en euros)" -->
-et aux prestations associées (MVA et CR)
+<!-- tableau id=p068-t552 pages=68 -->
+- **Titre** : et aux prestations associées (MVA et CR)
+- **Unité** : (en euros)
 
 |  | Montant de la pension (max ASPA) | Montant de l’AAH | Montant de la MVA | TOTAL |
 | --- | --- | --- | --- | --- |
 | Avant la réforme | 961,08 | 10,29 | 104,7 | 1076,07 |
 | Après la réforme | 1061,08 | 0 | 0 | 1061,08 |
 | Après la réforme (maintien MVA) | 1161,08 | 0 | 104,7 | 1265,78 |
+
+- **Note** : hypothèse d’un retraité bénéficiaire de l’allocation de solidarité pour les personnes âgées (ASPA), perçue à son montant maximal (961,08 euros par mois), et de la majoration pour la vie autonome (MVA), perçue au montant forfaitaire de 104,7 euros.
+- **Source** : commission des finances du Sénat
 <!-- /tableau -->
-
-Note : hypothèse d’un retraité bénéficiaire de l’allocation de solidarité pour les personnes âgées (ASPA), perçue à son montant maximal (961,08 euros par mois), et de la majoration pour la vie autonome (MVA), perçue au montant forfaitaire de 104,7 euros.
-
-Source : commission des finances du Sénat
 
 <!-- p. 69 -->
 <!-- entete-page: - 69 - -->

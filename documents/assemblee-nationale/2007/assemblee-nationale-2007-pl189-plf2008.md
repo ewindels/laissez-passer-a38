@@ -214,7 +214,7 @@ Dans le but d’harmoniser les pratiques fiscales entre les différents types d�
 #### II. L’ÉQUILIBRE BUDGÉTAIRE DU PROJET DE LOI DE FINANCES POUR 2008
 
 <!-- tableau id=p013-t280 pages=13 -->
-\1.  Le solde budgétaire Le solde budgétaire atteint  - 41,7 milliards €, en amélioration de 0,3 milliard € par rapport à la loi de finances pour 2007 :
+- **Titre** : 1.  Le solde budgétaire Le solde budgétaire atteint  - 41,7 milliards €, en amélioration de 0,3 milliard € par rapport à la loi de finances pour 2007 :
 
 | (En milliards €) | LFI 2007 | 2007 Révisé | PLF 2008 |
 | --- | --- | --- | --- |
@@ -263,7 +263,7 @@ La prise en compte des mesures de périmètre, détaillées au V du présent exp
 Par rapport à la LFI 2007, les recettes fiscales présentées en PLF 2008 s’accroissent d’environ 6,3 milliards € à périmètre courant. Cette évolution est la conséquence de l’accroissement spontané de 18,5 milliards € des recettes fiscales et des mesures décidées en PLF 2008, mais aussi de la loi en faveur du travail, de l’emploi et du pouvoir d’achat. L’accroissement spontané des recettes fiscales entre la LFI 2007 et le PLF 2008 résulte de la révision à la hausse des recettes 2007 et de l’évolution spontanée des recettes fiscales 2008. Par ailleurs, les recettes non fiscales atteindraient environ 28,1 milliards € en PLF 2008.
 
 <!-- tableau id=p014-t373 pages=14 -->
-L’évolution des recettes fiscales en PLF 2008 :
+- **Titre** : L’évolution des recettes fiscales en PLF 2008 :
 
 |  | En milliards € | En % |
 | --- | --- | --- |
@@ -344,7 +344,7 @@ Au-delà de la compensation totale de ces exonérations et allègements, le Gouv
 Par ailleurs, 1,3 milliard € de recettes (657 millions € de TIPP et 649 millions € de taxe sur les conventions d'assurance) va être affecté aux collectivités territoriales en compensation des compétences qui leur sont transférées dans le cadre des lois de décentralisation.
 
 <!-- tableau id=p016-t611 pages=16 -->
-A structure courante et après prise en compte des mesures nouvelles, la prévision de recettes fiscales nettes s’établit ainsi à 272,1 milliards € en  2008 :
+- **Titre** : A structure courante et après prise en compte des mesures nouvelles, la prévision de recettes fiscales nettes s’établit ainsi à 272,1 milliards € en  2008 :
 
 |  | Exécuté 2006 | LFI 2007 | Révisé 2007 * | PLF 2008 : évolution spontanée | Variation de périmètre | Impact total des mesures nouvelles | PLF 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -355,7 +355,7 @@ A structure courante et après prise en compte des mesures nouvelles, la prévis
 | Autres | 14,4 | 11,1 | 11,1 | 12,4 | -1,2 | -5,4 | 5,8 |
 | Total | 267,9 | 265,7 | 267,9 | 282,6 | -4,6 | -6,0 | 272,1 |
 
-* Y compris impacts de la loi TEPA et des transferts de recettes à la sécurité sociale qui seront proposés dans le cadre du PLFR pour 2007, pour - 1,6 milliard €.
+- **Note** : * Y compris impacts de la loi TEPA et des transferts de recettes à la sécurité sociale qui seront proposés dans le cadre du PLFR pour 2007, pour - 1,6 milliard €.
 <!-- /tableau -->
 
 <!-- p. 17 -->
@@ -470,8 +470,9 @@ Deux mesures doivent être soulignées :
 
 - l’extension en 2008 du dispositif des loyers budgétaires aux immeubles majoritairement de bureaux de tous les services de l’État en Île-de France, ainsi qu’aux dix plus grandes agglomérations de province et aux départements expérimentant la fusion des directions départementales de l’équipement et de l’agriculture.
 
-<!-- tableau id=p020-t704 pages=20-22 unite="(En millions €)" -->
-Les modifications de périmètre relatives aux dépenses du budget général :
+<!-- tableau id=p020-t704 pages=20-22 -->
+- **Titre** : Les modifications de périmètre relatives aux dépenses du budget général :
+- **Unité** : (En millions €)
 
 | Mission | Objet | Loyers budgétaires | TVA – taxe sur les salaires | Dépenses Modification affectation de taxes | Relations État / Autres personnes morales | Fonds de concours et autres |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -540,10 +541,8 @@ Les modifications de périmètre en recettes : Un certain nombre de modification
 
 \4. La typologie des changements de périmètre depuis 2004 Le tableau ci-dessous recense par catégorie des différentes mesures intervenues depuis la loi de finances pour 2004, ayant eu une incidence sur le périmètre des dépenses de l’État :
 
-#### Typologie des changements de périmètre intervenus depuis la LFI pour 2004
-
 <!-- tableau id=p023-t338 pages=23-24 -->
-Typologie des changements de périmètre intervenus depuis la LFI pour 2004
+- **Titre** : Typologie des changements de périmètre intervenus depuis la LFI pour 2004
 
 | 1. Modification procédure d’affectation entre le budget général et les comptes spéciaux et budgets annexes | LFI 2004 › 1 582,2 M€ Suppression du FNE (CAS n° 902-00), du FNDVA (CAS n° 902-20) et budgétisation des dépenses d’investissement de régénération de RFF et de la contribution à la dette de RFF (CAS n° 902-24) | LFI 2005 › 241,2 M€ Suppression du FIATA (CAS n° 902-25) Budgétisation du financement des retraites anticipées de Charbonnages de France (CAS n° 902-24) | LFI 2006 › -9 578,1 M€ Incidence création CAS Pensions Suppression FNDS et Fonds de modernisation de la presse Budgétisation activités régalienne budget annexe « Contrôle et exploitation aériens » Budgétisation dotation de l’AFITF Dotation en capital Mines de potasse d’Alsace | LFI 2007 › 6,7 M€ Reprise progressive de dépenses financées par Charbonnages de France au profit du BRGM Transfert interne DGAC du budget annexe vers budget général | PLF 2008 › 318,0 M€ Reprise de dépenses financées par Charbonnages de France au profit du BRGM, de l’ANGDM et du budget général |
 | --- | --- | --- | --- | --- | --- |
@@ -573,8 +572,9 @@ La capacité de l’État à stabiliser dans la durée ses dépenses constitue u
 <!-- p. 29 -->
 <!-- entete-page: PLF 2008 EXPOSÉ GÉNÉRAL DES MOTIFS Projet de loi de finances 29 -->
 
-<!-- tableau id=p029-t126 pages=29 unite="(En millions €)" -->
-Évaluation des recettes du budget général pour 2008
+<!-- tableau id=p029-t126 pages=29 -->
+- **Titre** : Évaluation des recettes du budget général pour 2008
+- **Unité** : (En millions €)
 
 | Désignation des recettes | Évaluations initiales pour 2007 | Évaluations révisées pour 2007 | Évaluations pour 2008 |
 | --- | --- | --- | --- |
@@ -685,7 +685,7 @@ I. – Le I de l’article 197 du code général des impôts est ainsi modifié 
 1
 
 <!-- tableau id=p035-t269 pages=35 -->
-Les montants figurant dans l’article 200 sexies du code général des impôts sont remplacés par les montants suivants :
+- **Titre** : Les montants figurant dans l’article 200 sexies du code général des impôts sont remplacés par les montants suivants :
 
 |  | Anciens montants | Nouveaux montants |
 | --- | --- | --- |
@@ -1136,7 +1136,7 @@ Exposé des motifs : A la suite des travaux de la conférence nationale des fina
 Le tableau figurant au I de l’article 40 de la loi de finances pour 2006 (n° 2005-1719 du 30 décembre 2005) est remplacé par le tableau suivant :
 
 <!-- tableau id=p052-t280 pages=52 -->
-1
+- **Titre** : 1
 
 | RÉGION | Gazole | Supercarburant sans plomb |
 | --- | --- | --- |
@@ -1444,7 +1444,7 @@ Exposé des motifs : Depuis 1986, l’État verse aux régions, au titre du tran
 Pour 2008, les prélèvements opérés sur les recettes de l’État au profit des collectivités territoriales sont évalués à 51 178 409 000 € qui se répartissent comme suit :
 
 <!-- tableau id=p060-t305 pages=60 -->
-1
+- **Titre** : 1
 
 | INTITULÉ DU PRÉLÈVEMENT | MONTANT (en milliers d’euros) |
 | --- | --- |
@@ -1795,8 +1795,9 @@ I. ─ Pour 2008, les ressources affectées au budget évaluées dans l’état 
 
 1
 
-<!-- tableau id=p078-t349 pages=78 unite="(En millions d’euros)" -->
-2
+<!-- tableau id=p078-t349 pages=78 -->
+- **Titre** : 2
+- **Unité** : (En millions d’euros)
 
 |  | RESSOURCES | CHARGES | SOLDES |
 | --- | --- | --- | --- |
@@ -1838,7 +1839,7 @@ II. ─ Pour 2008 : 1° Les ressources et les charges de trésorerie qui concour
 (En milliards d’euros)
 
 <!-- tableau id=p079-t179 pages=79 -->
-5
+- **Titre** : 5
 
 | Besoin de financement |  |
 | --- | --- |
@@ -1980,7 +1981,7 @@ Exposé des motifs : Les autorisations de découvert au titre des comptes de com
 Le plafond des autorisations d’emplois pour 2008, exprimé en équivalents temps plein travaillé, est réparti comme suit :
 
 <!-- tableau id=p085-t350 pages=85 -->
-1
+- **Titre** : 1
 
 | DÉSIGNATION DU MINISTÈRE OU DU BUDGET ANNEXE | PLAFOND exprimé en ETPT |
 | --- | --- |
@@ -2607,7 +2608,9 @@ et de la fonction publique
 
 ### I. BUDGET GÉNÉRAL
 
-<!-- tableau id=p116-t210 pages=116 unite="(En milliers d’euros)" -->
+<!-- tableau id=p116-t210 pages=116 -->
+- **Unité** : (En milliers d’euros)
+
 | Numéro de ligne | Intitulé de la recette › 1. Recettes fiscales | Évaluation pour 2008 |
 | --- | --- | --- |
 |  | 11. Impôt sur le revenu | 60 495 000 |
@@ -2654,7 +2657,9 @@ et de la fonction publique
 <!-- p. 117 -->
 <!-- entete-page: PLF 2008 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 117 -->
 
-<!-- tableau id=p117-t116 pages=117-119 unite="(En milliers d’euros)" -->
+<!-- tableau id=p117-t116 pages=117-119 -->
+- **Unité** : (En milliers d’euros)
+
 | Numéro de ligne | (En › Intitulé de la recette | (En milliers d’euros) › Évaluation pour 2008 |
 | --- | --- | --- |
 | 1716 | Recettes diverses et pénalités | 110 000 |
@@ -2803,7 +2808,9 @@ et de la fonction publique
 <!-- p. 120 -->
 <!-- entete-page: 120 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2008 -->
 
-<!-- tableau id=p120-t116 pages=120 unite="(En milliers d’euros)" -->
+<!-- tableau id=p120-t116 pages=120 -->
+- **Unité** : (En milliers d’euros)
+
 | Numéro de ligne | Intitulé de la recette › 4. Fonds de concours | Évaluation pour 2008 |
 | --- | --- | --- |
 |  | Évaluation des fonds de concours | 3 437 697 |
@@ -2812,10 +2819,9 @@ et de la fonction publique
 <!-- p. 121 -->
 <!-- entete-page: PLF 2008 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 121 -->
 
-### Récapitulation des recettes du budget général
-
-<!-- tableau id=p121-t152 pages=121 unite="(En milliers d’euros)" -->
-Récapitulation des recettes du budget général
+<!-- tableau id=p121-t152 pages=121 -->
+- **Titre** : Récapitulation des recettes du budget général
+- **Unité** : (En milliers d’euros)
 
 | Numéro de ligne | Intitulé de la rubrique | Évaluation pour 2008 |
 | --- | --- | --- |
@@ -2848,10 +2854,9 @@ Récapitulation des recettes du budget général
 <!-- p. 122 -->
 <!-- entete-page: 122 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2008 -->
 
-### II. BUDGETS ANNEXES
-
-<!-- tableau id=p122-t162 pages=122 unite="(En euros)" -->
-II. BUDGETS ANNEXES
+<!-- tableau id=p122-t162 pages=122 -->
+- **Titre** : II. BUDGETS ANNEXES
+- **Unité** : (En euros)
 
 | Numéro de ligne | Désignation des recettes › Contrôle et exploitation aériens | Évaluation pour 2008 |
 | --- | --- | --- |
@@ -2884,7 +2889,9 @@ II. BUDGETS ANNEXES
 <!-- p. 123 -->
 <!-- entete-page: PLF 2008 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 123 -->
 
-<!-- tableau id=p123-t144 pages=123 unite="(En euros)" -->
+<!-- tableau id=p123-t144 pages=123 -->
+- **Unité** : (En euros)
+
 | Numéro de ligne | Désignation des recettes › Publications officielles et information administrative | Évaluation pour 2008 |
 | --- | --- | --- |
 | 7000 | Ventes de produits fabriqués, prestations de services, marchandises | 196 783 500 |
@@ -2906,10 +2913,9 @@ II. BUDGETS ANNEXES
 <!-- p. 124 -->
 <!-- entete-page: 124 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2008 -->
 
-### III. COMPTES D’AFFECTATION SPÉCIALE
-
-<!-- tableau id=p124-t142 pages=124 unite="(En euros)" -->
-III. COMPTES D’AFFECTATION SPÉCIALE
+<!-- tableau id=p124-t142 pages=124 -->
+- **Titre** : III. COMPTES D’AFFECTATION SPÉCIALE
+- **Unité** : (En euros)
 
 | Numéro de ligne | Désignation des recettes | Évaluation pour 2008 |
 | --- | --- | --- |
@@ -2956,7 +2962,7 @@ III. COMPTES D’AFFECTATION SPÉCIALE
 Numéro de ligne Désignation des recettes Évaluation
 
 <!-- tableau id=p125-t181 pages=125 -->
-pour 2008
+- **Titre** : pour 2008
 
 |  |  |  |
 | --- | --- | --- |
@@ -2996,7 +3002,9 @@ pour 2008
 <!-- p. 126 -->
 <!-- entete-page: 126 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2008 -->
 
-<!-- tableau id=p126-t116 pages=126-127 unite="(En euros)" -->
+<!-- tableau id=p126-t116 pages=126-127 -->
+- **Unité** : (En euros)
+
 | Numéro de ligne | Désignation des recettes | Évaluation pour 2008 |
 | --- | --- | --- |
 | 52 | Personnels militaires : contributions des employeurs : agents détachés dans une administration de l’État sur un emploi ne conduisant pas à pension | 0 |
@@ -3049,10 +3057,9 @@ pour 2008
 <!-- p. 128 -->
 <!-- entete-page: 128 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2008 -->
 
-### IV. COMPTES DE CONCOURS FINANCIERS
-
-<!-- tableau id=p128-t142 pages=128 unite="(En euros)" -->
-IV. COMPTES DE CONCOURS FINANCIERS
+<!-- tableau id=p128-t142 pages=128 -->
+- **Titre** : IV. COMPTES DE CONCOURS FINANCIERS
+- **Unité** : (En euros)
 
 | Numéro de ligne | Désignation des recettes | Évaluation pour 2008 |
 | --- | --- | --- |
@@ -3111,10 +3118,9 @@ Total 92 704 672 678
 <!-- p. 132 -->
 <!-- entete-page: 132 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2008 -->
 
-### BUDGET GÉNÉRAL
-
-<!-- tableau id=p132-t142 pages=132-135 unite="(En euros)" -->
-BUDGET GÉNÉRAL
+<!-- tableau id=p132-t142 pages=132-135 -->
+- **Titre** : BUDGET GÉNÉRAL
+- **Unité** : (En euros)
 
 | Mission | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3367,10 +3373,9 @@ BUDGET GÉNÉRAL
 <!-- p. 138 -->
 <!-- entete-page: 138 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2008 -->
 
-### BUDGETS ANNEXES
-
-<!-- tableau id=p138-t142 pages=138 unite="(En euros)" -->
-BUDGETS ANNEXES
+<!-- tableau id=p138-t142 pages=138 -->
+- **Titre** : BUDGETS ANNEXES
+- **Unité** : (En euros)
 
 | Mission | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3405,10 +3410,9 @@ BUDGETS ANNEXES
 <!-- p. 140 -->
 <!-- entete-page: 140 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2008 -->
 
-### COMPTES D’AFFECTATION SPÉCIALE
-
-<!-- tableau id=p140-t142 pages=140 unite="(En euros)" -->
-COMPTES D’AFFECTATION SPÉCIALE
+<!-- tableau id=p140-t142 pages=140 -->
+- **Titre** : COMPTES D’AFFECTATION SPÉCIALE
+- **Unité** : (En euros)
 
 | Mission | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3441,10 +3445,9 @@ COMPTES D’AFFECTATION SPÉCIALE
 <!-- p. 141 -->
 <!-- entete-page: PLF 2008 ÉTATS LÉGISLATIFS ANNEXÉS Projet de loi de finances 141 -->
 
-### COMPTES DE CONCOURS FINANCIERS
-
-<!-- tableau id=p141-t142 pages=141 unite="(En euros)" -->
-COMPTES DE CONCOURS FINANCIERS
+<!-- tableau id=p141-t142 pages=141 -->
+- **Titre** : COMPTES DE CONCOURS FINANCIERS
+- **Unité** : (En euros)
 
 | Mission | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3487,10 +3490,9 @@ COMPTES DE CONCOURS FINANCIERS
 <!-- p. 144 -->
 <!-- entete-page: 144 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2008 -->
 
-### I. COMPTES DE COMMERCE
-
-<!-- tableau id=p144-t175 pages=144 unite="(En euros)" -->
-I. COMPTES DE COMMERCE
+<!-- tableau id=p144-t175 pages=144 -->
+- **Titre** : I. COMPTES DE COMMERCE
+- **Unité** : (En euros)
 
 | Numéro du compte | Intitulé du compte | Autorisation de découvert |
 | --- | --- | --- |
@@ -3509,10 +3511,9 @@ I. COMPTES DE COMMERCE
 |  | Total | 17 933 609 800 |
 <!-- /tableau -->
 
-### II. COMPTES D’OPÉRATIONS MONÉTAIRES
-
-<!-- tableau id=p144-t424 pages=144 unite="(En euros)" -->
-II. COMPTES D’OPÉRATIONS MONÉTAIRES
+<!-- tableau id=p144-t424 pages=144 -->
+- **Titre** : II. COMPTES D’OPÉRATIONS MONÉTAIRES
+- **Unité** : (En euros)
 
 | Numéro du compte | Intitulé du compte | Autorisation de découvert |
 | --- | --- | --- |
@@ -3539,10 +3540,8 @@ II. COMPTES D’OPÉRATIONS MONÉTAIRES
 
 ## Présentation des recettes et dépenses budgétaires pour 2008 en une section de fonctionnement et une section d’investissement
 
-### I. Section de fonctionnement
-
 <!-- tableau id=p148-t221 pages=148 -->
-I. Section de fonctionnement
+- **Titre** : I. Section de fonctionnement
 
 | Recettes pour 2008 | (En Md€) | Dépenses pour 2008 | (En Md€) |
 | --- | --- | --- | --- |
@@ -3571,10 +3570,8 @@ I. Section de fonctionnement
 <!-- p. 149 -->
 <!-- entete-page: PLF 2008 INFORMATIONS ANNEXES Projet de loi de finances 149 -->
 
-### II. Section d’investissement
-
 <!-- tableau id=p149-t190 pages=149 -->
-II. Section d’investissement
+- **Titre** : II. Section d’investissement
 
 | (En Md€) › Recettes pour 2008 |  | Dépenses pour 2008 | (En Md€) › Dépenses pour 2008 |
 | --- | --- | --- | --- |
@@ -3599,7 +3596,9 @@ II. Section d’investissement
 
 ### 1. Tableau de comparaison, à structure 2008, par mission et programme, des crédits proposés pour 2008 à ceux votés pour 2007 (hors fonds de concours)
 
-<!-- tableau id=p153-t234 pages=153-156 unite="(En €)" -->
+<!-- tableau id=p153-t234 pages=153-156 -->
+- **Unité** : (En €)
+
 | Mission / Programme |  | Autorisations d’engagement › LFI 2007 (à structure 2008) | Autorisations d’engagement › PLF 2008 | Crédits de paiement › LFI 2007 (à structure 2008) | Crédits de paiement › PLF 2008 |
 | --- | --- | --- | --- | --- | --- |
 | Missions constituées de dotations |  |  |  |  |  |
@@ -3812,7 +3811,7 @@ II. Section d’investissement
 ### 2. Tableau de comparaison, à structure 2008, par titre, mission et programme, des crédits proposés pour 2008 à ceux votés pour 2007 (hors fonds de concours)
 
 <!-- tableau id=p157-t223 pages=157 -->
-Titre 1. Dotations des pouvoirs publics (en €)
+- **Titre** : Titre 1. Dotations des pouvoirs publics (en €)
 
 | Mission / Programme | Autorisations d’engagement › LFI 2007 (à structure 2008) | Autorisations d’engagement › PLF 2008 | Crédits de paiement › LFI 2007 (à structure 2008) | Crédits de paiement › PLF 2008 |
 | --- | --- | --- | --- | --- |
@@ -3871,7 +3870,7 @@ Liens entre la nation et son armée 165 260 914 163 463 281 165 260 914 163 463 
 <!-- entete-page: PLF 2008 INFORMATIONS ANNEXES Projet de loi de finances 161 -->
 
 <!-- tableau id=p161-t114 pages=161-164 -->
-Titre 2. Dépenses de personnel (en €)
+- **Titre** : Titre 2. Dépenses de personnel (en €)
 
 | Mission / Programme | Autorisations d’engagement › LFI 2007 (à structure 2008) | Autorisations d’engagement › PLF 2008 | Crédits de paiement › LFI 2007 (à structure 2008) | Crédits de paiement › PLF 2008 |
 | --- | --- | --- | --- | --- |
@@ -4011,7 +4010,7 @@ Titre 2. Dépenses de personnel (en €)
 <!-- entete-page: 164 Projet de loi de finances INFORMATIONS ANNEXES PLF 2008 -->
 
 <!-- tableau id=p164-t255 pages=164-167 -->
-Titre 3. Dépenses de fonctionnement (en €)
+- **Titre** : Titre 3. Dépenses de fonctionnement (en €)
 
 | Mission / Programme | Autorisations d’engagement › LFI 2007 (à structure 2008) | Autorisations d’engagement › PLF 2008 | Crédits de paiement › LFI 2007 (à structure 2008) | Crédits de paiement › PLF 2008 |
 | --- | --- | --- | --- | --- |
@@ -4231,7 +4230,7 @@ Titre 3. Dépenses de fonctionnement (en €)
 Autorisations d’engagement Crédits de paiement Mission / Programme LFI 2007 (à structure 2008) PLF 2008 LFI 2007 (à structure 2008) PLF 2008
 
 <!-- tableau id=p171-t200 pages=171-174 -->
-logement
+- **Titre** : logement
 
 | Titre 5. Dépenses d’investissement (en €) | Titre 5. Dépenses d’investissement (en €) | Titre 5. Dépenses d’investissement (en €) | Titre 5. Dépenses d’investissement (en €) | Titre 5. Dépenses d’investissement (en €) |
 | --- | --- | --- | --- | --- |
@@ -4366,7 +4365,7 @@ logement
 <!-- entete-page: 174 Projet de loi de finances INFORMATIONS ANNEXES PLF 2008 -->
 
 <!-- tableau id=p174-t460 pages=174-177 -->
-Titre 6. Dépenses d’intervention (en €)
+- **Titre** : Titre 6. Dépenses d’intervention (en €)
 
 | Mission / Programme | Autorisations d’engagement › LFI 2007 (à structure 2008) | Autorisations d’engagement › PLF 2008 | Crédits de paiement › LFI 2007 (à structure 2008) | Crédits de paiement › PLF 2008 |
 | --- | --- | --- | --- | --- |
@@ -4599,7 +4598,9 @@ Titre 6. Dépenses d’intervention (en €)
 
 ### 3. Tableau de comparaison, à structure 2008, par titre et catégorie, des crédits proposés pour 2008 à ceux votés pour 2007 (hors fonds de concours)
 
-<!-- tableau id=p183-t234 pages=183 unite="(En €)" -->
+<!-- tableau id=p183-t234 pages=183 -->
+- **Unité** : (En €)
+
 | Titre / Catégorie | Autorisations d’engagement › LFI 2007 | Autorisations d’engagement › PLF 2008 | Crédits de paiement › LFI 2007 | Crédits de paiement › PLF 2008 |
 | --- | --- | --- | --- | --- |
 | Titre 1er. Dotations des pouvoirs publics | 918 701 950 | 939 152 706 | 918 701 950 | 939 152 706 |
@@ -4790,7 +4791,9 @@ Titre 6. Dépenses d’intervention (en €)
 
 ### 5. Tableau de comparaison, à structure 2008, par mission et programme, des évaluations de crédits de fonds de concours pour 2008 à celles de 2007
 
-<!-- tableau id=p189-t234 pages=189-192 unite="(En €)" -->
+<!-- tableau id=p189-t234 pages=189-192 -->
+- **Unité** : (En €)
+
 | Mission / Programme |  | Autorisations d’engagement › LFI 2007 (à structure 2008) | Autorisations d’engagement › PLF 2008 | Crédits de paiement › LFI 2007 (à structure 2008) | Crédits de paiement › PLF 2008 |
 | --- | --- | --- | --- | --- | --- |
 | Missions constituées de dotations |  |  |  |  |  |
@@ -4925,7 +4928,9 @@ Titre 6. Dépenses d’intervention (en €)
 
 ### 6. Présentation, regroupée par ministère, des crédits proposés pour 2008 par programme (hors dotations)
 
-<!-- tableau id=p193-t234 pages=193-195 unite="(En €)" -->
+<!-- tableau id=p193-t234 pages=193-195 -->
+- **Unité** : (En €)
+
 | Ministère / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Affaires étrangères et européennes | 4 645 797 154 | 4 534 574 608 |
@@ -5091,10 +5096,9 @@ Titre 6. Dépenses d’intervention (en €)
 <!-- p. 199 -->
 <!-- entete-page: PLF 2008 INFORMATIONS ANNEXES Projet de loi de finances 199 -->
 
-#### Solde des comptes spéciaux
-
-<!-- tableau id=p199-t201 pages=199 unite="(En euros)" -->
-Solde des comptes spéciaux
+<!-- tableau id=p199-t201 pages=199 -->
+- **Titre** : Solde des comptes spéciaux
+- **Unité** : (En euros)
 
 |  | LFI 2007 | PLF 2008 |
 | --- | --- | --- |
@@ -5112,10 +5116,9 @@ Solde des comptes spéciaux
 
 (+ : excédent ; - : charge)
 
-#### Autorisations de découvert des comptes spéciaux
-
-<!-- tableau id=p199-t513 pages=199 unite="(En euros)" -->
-Autorisations de découvert des comptes spéciaux
+<!-- tableau id=p199-t513 pages=199 -->
+- **Titre** : Autorisations de découvert des comptes spéciaux
+- **Unité** : (En euros)
 
 |  | LFI 2007 | PLF 2008 |
 | --- | --- | --- |

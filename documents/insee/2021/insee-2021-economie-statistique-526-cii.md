@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 526-527, 2021 113 -->
 
 # Évaluation du crédit d’impôt innovation
 
@@ -37,7 +36,6 @@ Codes JEL / JEL Classification : C21, D22, H32, L25, O31, 038 Mots‑clés�
 Citation: Bunel, S. & Hadjibeyli, B. (2021). An Evaluation of the Innovation Tax Credit. Economie et Statistique / Economics and Statistics, 526‑527, 113–135. doi: 10.24187/ecostat.2021.526d.2055
 
 <!-- p. 2 -->
-<!-- pied-page: 114 ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 526-527, 2021 -->
 
 # L
 
@@ -55,7 +53,6 @@ D’autres dispositifs français d’aide à la RDI ont été évalués. Tout d�
 
 <!-- p. 3 -->
 <!-- entete-page: Évaluation du crédit d’impôt innovation -->
-<!-- pied-page: ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 526-527, 2021 115 -->
 
 du début des travaux. En particulier, les innova­ tions de service, de procédé, d’organisation ou de mode de commercialisation sont exclues du dispositif. Ainsi, le CII a pour objectif d’aider à améliorer les performances d’un produit à des fins de mise sur le marché, alors que le CIR a pour objectif de lever un verrou technologique en faisant progresser l’état des connaissances scientifiques et techniques disponibles aux débuts des travaux. Le CII complète donc le CIR en favorisant la valorisation économique d’une technologie, là où le CIR favorisait son développement expérimental. Par conséquent, le CII apparaît plus en aval du processus d’inno­ vation, alors que le CIR joue plus en amont. Par construction, ces deux crédits d’impôts sont donc, a priori, complémentaires. Toutefois, si des externalités positives semblent induites par le CIR, via le conditionnement de l’éligi­ bilité des dépenses à l’objectif de progrès des connaissances scientifiques et techniques autour d’une technologie, l’existence de ces externalités semble plus difficile à envisager dans le cas du CII, qui vise la conception d’un prototype ou une installation pilote d’un produit nouveau au sein d’une entreprise. Au total, le CII constitue un dispositif original de soutien à la R&D et à l’innovation, en raison de son objectif principal de développement de produits, de la nature des dépenses éligibles qui interviennent relativement tard au cours du processus de R&D et du faible nombre d’externalités positives générées autour des bénéficiaires.
 
@@ -74,7 +71,6 @@ L’objectif principal du CII, exprimé dans la loi de finances pour 2013 instau
 Le nouveau produit, issu des travaux d’innova­ tion donnant droit au CII, doit se distinguer des produits du marché de référence (les concurrents de l’entreprise) par des performances supérieures sur le plan technique, des fonctionnalités, de l’er­ gonomie ou de l’écoconception, et ceci à la date économique étant très important en Allemagne en comparaison des autres pays européens, et l’industrie étant un secteur fortement innovant. Si, par exemple, Balcone & Schweitzer (2019) montrent que la composition sectorielle influe fortement sur le niveau de dépenses de R&D, elle semble cependant moins bien expliquer les écarts en termes d’innovation, comme le suggèrent Duc & Ralle (2019). En effet, les entreprises allemandes sont généralement plus innovantes et introduisent davantage de nouveaux produits que celles des autres pays européens, mais la structure sectorielle ne semble expliquer qu’une faible part de cet écart, tout comme la structure par taille d’entreprises. Dès lors, la propension des PME à lancer de nouveaux produits s’ex­ plique probablement davantage par des facteurs liés au processus d’innovation. Le soutien aux dépenses d’innovation à l’aide d’une incitation fiscale demeure une particularité, mais certains pays ont introduit des dispositifs similaires, notamment l’Espagne, avec un crédit d’impôt de 12 % sur les innovations technologiques.
 
 <!-- p. 4 -->
-<!-- pied-page: 116 ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 526-527, 2021 -->
 
 d’exploitation, investissement, endettement, etc.) issues des fichiers Fare afin d’étudier les effets du dispositif sur ces variables. Ces données sont enrichies des déclarations annuelles de données sociales (DADS), qui fournissent, pour chaque entreprise, des données sur l’emploi et les salaires. L’appartenance éventuelle à un groupe fiscal est prise en compte en utilisant les liaisons financières entre sociétés (Lifi). Enfin, l’utilisation des données de l’Atlas des brevets nous permet d’étudier l’activité d’inno­ vation des entreprises, et l’enquête annuelle de production (EAP) permet d’étudier l’évolution du nombre de produits fabriqués par catégorie de produits et par entreprise au sein de l’industrie manufacturière. Ces diverses sources de données sont présentées plus en détail dans l’Annexe en ligne C1 (lien à la fin de l’article).
 
@@ -86,25 +82,21 @@ Le montant annuel de CII ainsi que le nombre de bénéficiaires ont augmenté en
 
 Nous disposons de la liste des entreprises ayant bénéficié du CIR ou du CII et du montant de la créance octroyée chaque année, ainsi que de toutes les informations contenues dans la décla­ ration de CIR (base de gestion du CIR, Gecir). Cela nous permet d’identifier les bénéficiaires du CII, mais aussi les PME bénéficiaires du CIR qui n’ont pas demandé le CII à la suite de sa créa­ tion. L’enquête R&D nous permet par ailleurs d’identifier des entreprises susceptibles de mener des activités d’innovation avant la création du CII. Nous apparions ces données avec les données comptables annuelles des entreprises (chiffre d’affaires, total du bilan, excédent brut
 
-#### Tableau 1 – Nombre de bénéficiaires et montants annuels de CII
-
 <!-- tableau id=p004-t571 pages=4 -->
-Tableau 1 – Nombre de bénéficiaires et montants annuels de CII
+- **Titre** : Tableau 1 – Nombre de bénéficiaires et montants annuels de CII
 
 |  | Nombre de bénéficiaires | Montant total de créance (M€) | Montant moyen de créance (k€) |
 | --- | --- | --- | --- |
 | 2013 | 4 092 | 83 | 20 |
 | 2014 | 5 286 | 120 | 23 |
-<!-- /tableau -->
 
-Source : DGFiP‑Mesri, base Gecir (2013‑2014).
+- **Source** : DGFiP‑Mesri, base Gecir (2013‑2014).
+<!-- /tableau -->
 
 #### Tableau 2 – Répartition sectorielle des bénéficiaires du CII et des montants de CII et de CIR accordés
 
-#### aux PME en 2014 (en %)
-
 <!-- tableau id=p004-t659 pages=4 -->
-aux PME en 2014 (en %)
+- **Titre** : aux PME en 2014 (en %)
 
 |  | Nombre de bénéficiaires du CII | Montant de CII | Montant de CIR accordé aux PME |
 | --- | --- | --- | --- |
@@ -114,13 +106,12 @@ aux PME en 2014 (en %)
 | Commerce, réparation d’automobiles et de motocycles | 8 | 7 | 5 |
 | Autres | 8 | 6 | 5 |
 | Total | 100 | 100 | 100 |
-<!-- /tableau -->
 
-Source : DGFiP‑Mesri, base GECIR ; Insee, base Fare.
+- **Source** : DGFiP‑Mesri, base GECIR ; Insee, base Fare.
+<!-- /tableau -->
 
 <!-- p. 5 -->
 <!-- entete-page: Évaluation du crédit d’impôt innovation -->
-<!-- pied-page: ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 526-527, 2021 117 -->
 
 n’est pas négligeable : pour les PME ayant moins de cinq emplois, qui représentent 27 % des béné­ ficiaires en 2014, le montant de CII représente 8 % de leur chiffre d’affaires en moyenne.
 
@@ -138,10 +129,8 @@ Le taux d’investissement4 moyen s’établit à 6 %. Le taux d’investissem
 
 4.  Le taux d’investissement est défini comme le ratio entre les investisse­ ments corporels bruts hors apports et la valeur ajoutée.
 
-#### Tableau 3 – Principales caractéristiques des PME bénéficiaires du CIR ou du CII en 2014
-
 <!-- tableau id=p005-t533 pages=5 -->
-Tableau 3 – Principales caractéristiques des PME bénéficiaires du CIR ou du CII en 2014
+- **Titre** : Tableau 3 – Principales caractéristiques des PME bénéficiaires du CIR ou du CII en 2014
 
 |  | Nombre de bénéficiaires › Total | Âge (années) › Médian | Nombre de salariés (ETP) › Moyen | Nombre de salariés (ETP) › Médian | Montant de CIR (k€) › Moyen | Montant de CII (k€) › Moyen |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -153,10 +142,8 @@ Tableau 3 – Principales caractéristiques des PME bénéficiaires du CIR ou 
 
 Source et champ : DGFiP‑Mesri, base GECIR ; Insee, DADS, Fare, Sirus. PME bénéficiaires du CIR ou du CII en 2014.
 
-#### Tableau 4 – Données comptables et ratios financiers des bénéficiaires du CII en 2014
-
 <!-- tableau id=p005-t657 pages=5 -->
-Tableau 4 – Données comptables et ratios financiers des bénéficiaires du CII en 2014
+- **Titre** : Tableau 4 – Données comptables et ratios financiers des bénéficiaires du CII en 2014
 
 |  | Moyenne | Médiane | Écart‑type |
 | --- | --- | --- | --- |
@@ -167,12 +154,11 @@ Tableau 4 – Données comptables et ratios financiers des bénéficiaires du 
 | Dette (k€) | 566 | 139 | 1 742 |
 | Capitaux propres (k€) | 1 405 | 427 | 5 233 |
 | Taux d’investissement | 6.2 | 1.9 | 12.0 |
+
+- **Source** : DGFiP‑Mesri, base GECIR ; Insee, Fare. PME bénéficiaires du CII en 2014.
 <!-- /tableau -->
 
-Source : DGFiP‑Mesri, base GECIR ; Insee, Fare. PME bénéficiaires du CII en 2014.
-
 <!-- p. 6 -->
-<!-- pied-page: 118 ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 526-527, 2021 -->
 
 caractéristiques observables X, l’évolution des entreprises n’ayant pas bénéficié de la mesure fournit un bon contrefactuel de l’évolution poten­ tielle des bénéficiaires, si elles n’en avaient pas bénéficié. Cette hypothèse est forte. Elle traduit le fait qu’en dehors des observables X, il n’existe pas d’autres caractéristiques qui influent à la fois sur les évolutions futures et le choix du traitement.
 
@@ -206,7 +192,6 @@ Y T X i i i 0 ⊥ |
 
 <!-- p. 7 -->
 <!-- entete-page: Évaluation du crédit d’impôt innovation -->
-<!-- pied-page: ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 526-527, 2021 119 -->
 
 que les non bénéficiaires (non traitées). Dès lors, l’échantillon total se limite aux entreprises pour lesquelles les données sont disponibles chaque année sur la période 2009‑2016. Le choix de 2009 comme première année de notre panel résulte d’un arbitrage entre un nombre d’années avant la mise en place du CII (i) suffisant pour tester l’hypothèse de tendance commune entre le groupe traité et le groupe de contrôle et (ii) assez restreint pour conserver un nombre suffisamment important de bénéficiaires. Nous obtenons donc finalement un panel cylindré sur la période 2009‑2016, avec une année en moins pour les données d’emploi (2009‑2015). Cette restriction n’est pas sans conséquence sur l’échantillon des PME bénéficiaires effective­ ment étudié dans la suite de cet article. En effet, d’après les données fiscales, 6 574 PME sont bénéficiaires du CII au moins une fois en 2013 ou 2014. Parmi ces 6 574 PME, on en retrouve 5 594 dans les bases de données DADS et Fare pour l’année 2012. En appliquant la condition de disponibilité des données sur 2009‑2016, on se limite à 2 908 PME bénéficiaires. Ces deux derniers sous‑échantillons d’entreprises traitées
 
@@ -214,10 +199,8 @@ sont décrits dans le tableau 5. Les entreprises finalement sélectionnées so
 
 Toutefois, la condition de proximité avec le processus d’innovation mentionnée plus haut n’est pas suffisante pour assurer une dyna­ mique similaire entre groupe traité et groupe de contrôle ainsi constitués avant mise en place du CII. En effet, la figure I présente l’évolution de l’emploi et du chiffre d’affaires dans le groupe de bénéficiaires du CII et dans le groupe de contrôle avant appariement. On observe assez nettement qu’avant la mise en place du CII les
 
-#### Tableau 5 – Statistiques descriptives des bénéficiaires
-
 <!-- tableau id=p007-t395 pages=7 -->
-Tableau 5 – Statistiques descriptives des bénéficiaires
+- **Titre** : Tableau 5 – Statistiques descriptives des bénéficiaires
 
 |  | Données brutes › Moyenne | Données brutes › Écart‑type | Données brutes › Médiane | Données finales › Moyenne | Données finales › Écart‑type | Données finales › Médiane |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -230,9 +213,9 @@ Tableau 5 – Statistiques descriptives des bénéficiaires
 | Date de création | 1 998 | 14 | 2 002 | 1 993 | 15 | 1 997 |
 | Montant de CIR (k€) | 56 | 141 | 21 | 55 | 101 | 24 |
 | Nombre d’observations |  | 5 594 |  |  | 2 908 |  |
-<!-- /tableau -->
 
-Note : on considère ici l’investissement corporel brut hors apports. Source : DGFiP‑Mesri, base GECIR ; Insee, Fare (2012).
+- **Note** : on considère ici l’investissement corporel brut hors apports. Source : DGFiP‑Mesri, base GECIR ; Insee, Fare (2012).
+<!-- /tableau -->
 
 #### Figure I – Évolution des variables dans les groupes traité et de contrôle
 
@@ -293,7 +276,6 @@ Contrôle
 Source et champ : DGFiP‑Mesri, base GECIR ; Insee, DADS, FARE. PME bénéficiaires du CII et PME non bénéficiaires avant appariement.
 
 <!-- p. 8 -->
-<!-- pied-page: 120 ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 526-527, 2021 -->
 
 ### caractéristiques des deux groupes ne suivent pas la même tendance, justifiant la nécessité de mettre en place d’une méthode d’appariement.
 
@@ -329,10 +311,8 @@ e Une fois le score de propension estimé pour chaque PME, plusieurs méthodes e
 
 Les variables en niveau strictement positives (emploi, chiffre d’affaires) sont considérées sous forme logarithmique, tout comme le montant total de CIR perçu entre 2009 et 2012. Les variables intensives (part de l’emploi technique, taux d’endettement, taux d’investissement)
 
-#### Tableau 6 – Variables de contrôle pour l’estimation du score de propension
-
 <!-- tableau id=p008-t582 pages=8 -->
-Tableau 6 – Variables de contrôle pour l’estimation du score de propension
+- **Titre** : Tableau 6 – Variables de contrôle pour l’estimation du score de propension
 
 | Variable | Spécification | Source |
 | --- | --- | --- |
@@ -354,7 +334,6 @@ Tableau 6 – Variables de contrôle pour l’estimation du score de propensio
 
 <!-- p. 9 -->
 <!-- entete-page: Évaluation du crédit d’impôt innovation -->
-<!-- pied-page: ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 526-527, 2021 121 -->
 
 sont considérées directement dans l’apparie­ ment. L’emploi technique est défini comme la somme des effectifs des catégories socio‑­ professionnelles ‘ingénieurs et cadres techniques d’entreprises’ (38) et ‘techniciens’ (47). Le taux d’endettement est défini comme le ratio entre l’endettement total et les capitaux propres de l’entreprise, tandis que le taux d’investissement est défini comme le rapport entre les investisse­ ments corporels bruts hors apports et la valeur ajoutée. On ne conserve dans l’échantillon de 2 908 PME bénéficiaires décrit précédemment que les entreprises ayant un taux d’investis­ sement et un taux d’endettement positifs ou nuls. On supprime également les observations pour lesquelles le taux d’endettement n’est pas défini (capitaux propres nuls). L’excédent brut d’exploitation pouvant prendre des valeurs positives ou négatives, on construit pour cette variable des déciles annuels. Enfin, les autres variables (année de création, appartenance à un groupe, secteur d’activité, nombre de brevets, part de l’emploi technique, bénéficiaire du CIR entre 2009 et 2012, exposition au CICE) sont utilisées sans retraitement.
 
@@ -373,7 +352,6 @@ Après appariement Avant appariement
 Note : la ligne en pointillé à 0.2 correspond à la valeur maximale des différences préconisée par Rubin (2001). Source : DGFiP‑Mesri, base GECIR ; Insee, Fare.
 
 <!-- p. 10 -->
-<!-- pied-page: 122 ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 526-527, 2021 -->
 
 # 3. Résultats
 
@@ -403,7 +381,6 @@ Comme nous l’avons précédemment évoqué, les estimations ne portent que sur
 
 <!-- p. 11 -->
 <!-- entete-page: Évaluation du crédit d’impôt innovation -->
-<!-- pied-page: ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 526-527, 2021 123 -->
 
 #### Figure III – Estimation des effets
 
@@ -522,7 +499,6 @@ Nous observons une augmentation plus impor­ tante du chiffre d’affaires chez 
 Nous avons vu dans la section 2.2 que l’appa­ riement sectoriel était réalisé au niveau A10 de la nomenclature d’activité NAF. Si ce choix de niveau de nomenclature peut paraître grossier, il provient d’un arbitrage entre une similarité sectorielle suffisante entre bénéficiaires et non bénéficiaires et, au sein de chaque secteur, un nombre suffisant d’entreprises non bénéficiaires par p X p X ( ) − ( ) ( ) / 1 afin d’estimer l’effet du traitement. Avec cette spécification, l’hypothèse de tendance commune n’est plus vérifiée pour l’emploi, le total du bilan et le taux d’investis­ sement (voir annexe, tableau A‑6). Les résultats obtenus sur les autres variables demeurent toute­ fois proches de ceux présentés dans la section 3.1 à quelques exceptions près : de nouveau l’écart demeure significativement positif sur la part d’emploi technique entre groupe traité et de contrôle, tout comme la probabilité de déposer un brevet. L’écart sur le salaire moyen est négatif et significatif sur l’ensemble de la période 2013‑2015.
 
 <!-- p. 12 -->
-<!-- pied-page: 124 ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 526-527, 2021 -->
 
 ayant un score de propension suffisamment proche de chaque bénéficiaire pour que les deux groupes soient effectivement comparables. Afin de nous assurer que les résultats présentés ne sont pas uniquement dus à ce choix de niveau de nomenclature, nous reconduisons nos estimations en considérant cette fois un appariement strict sur le niveau le plus fin de la NAF. Les résultats (présentés en annexe dans le tableau A‑2) sont très proches de ceux obtenus dans le tableau A‑1, mais on constate toutefois un effet positif à court terme sur le taux d’investissement. La nature des investissements étant spécifique à chaque secteur d’activité, il est possible qu’un niveau trop gros­ sier de nomenclature conduise à ne pas mettre en évidence un effet sur l’investissement des entre­ prises bénéficiaires à court terme. Une seconde façon de tester la robustesse des résultats obtenus consiste à apparier chaque entreprise traitée, avec plusieurs entreprises du groupe de contrôle. Nous effectuons donc l’appariement sur deux et trois plus proches voisins pour chaque entreprise bénéficiaire du CII (voir annexe, tableaux A‑3 et A‑4). Les hypothèses de tendance commune sur 2009‑2012 sont vérifiées, à l’exception de la probabilité de déposer un brevet sur 2011‑2012 dans l’appariement avec trois plus proches voisins. Là encore, les résultats obtenus sont très largement similaires à ceux présentés dans le tableau A‑1, mais on note toutefois un écart, cette fois persistant dans le temps, entre groupes bénéficiaire et non bénéficiaire concernant la part d’emploi technique.
 
@@ -538,7 +514,6 @@ L’évaluation préalable à la mise en place du CII insiste sur l’importance
 
 <!-- p. 13 -->
 <!-- entete-page: Évaluation du crédit d’impôt innovation -->
-<!-- pied-page: ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 526-527, 2021 125 -->
 
 au sein du secteur de l’industrie est de 45, contre 27 pour les bénéficiaires de l’ensemble des secteurs. Les entreprises bénéficiaires du CII fabriquent en moyenne deux produits en 2012, quel que soit le niveau de nomenclature considéré.
 
@@ -554,10 +529,8 @@ Conformément au champ des enquêtes EAP, nous nous limitons au secteur industri
 
 7.  Évaluations préalables des articles du projet de loi de finances 2013, article 55.
 
-#### Tableau 7 – Statistiques descriptives des bénéficiaires ‑ Secteur de l’industrie (2012)
-
 <!-- tableau id=p013-t596 pages=13 -->
-Tableau 7 – Statistiques descriptives des bénéficiaires ‑ Secteur de l’industrie (2012)
+- **Titre** : Tableau 7 – Statistiques descriptives des bénéficiaires ‑ Secteur de l’industrie (2012)
 
 |  | Moyenne | Écart‑type | Médiane |
 | --- | --- | --- | --- |
@@ -573,12 +546,11 @@ Tableau 7 – Statistiques descriptives des bénéficiaires ‑ Secteur de l�
 | Nombre de produits – niveau intermédiaire | 2 | 1 | 1 |
 | Nombre de produits – niveau agrégé | 2 | 1 | 1 |
 | Nombre d’observations |  | 818 |  |
+
+- **Source** : DGFiP‑Mesri, base GECIR ; Insee, DADS, FARE, EAP.
 <!-- /tableau -->
 
-Source : DGFiP‑Mesri, base GECIR ; Insee, DADS, FARE, EAP.
-
 <!-- p. 14 -->
-<!-- pied-page: 126 ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 526-527, 2021 -->
 
 #### Figure IV – Estimations sur le nombre de produits
 
@@ -674,16 +646,13 @@ Contrairement au CIR, le CII s’adresse aux seules PME. Néanmoins, si les déc
 
 <!-- p. 15 -->
 <!-- entete-page: Évaluation du crédit d’impôt innovation -->
-<!-- pied-page: ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 526-527, 2021 127 -->
 
 #### Tableau 8 – Estimation de l’effet moyen sur les traitées – Dépenses de recherche
 
 grandes entreprises. Une seconde interprétation serait celle d’un effet de re‑labellisation d’une partie des dépenses de recherche en dépenses d’innovation. Ces dépenses re‑labellisées correspondraient bien en réalité à des dépenses d’innovation : le taux du CII (20 %) étant plus faible que celui du CIR (30 %), rien n’inciterait financièrement les entreprises à re‑labelliser leurs dépenses en dépenses d’innovation si elles n’en étaient pas réellement.
 
-#### déclarées pour le CIR
-
 <!-- tableau id=p015-t105 pages=15 -->
-déclarées pour le CIR
+- **Titre** : déclarées pour le CIR
 
 | T i, 2011 › T i, 2013 › T i, 2014 › Constante | Dépenses de recherche › 0.0302 (0.0186) › ‑0.290** (0.118) › ‑0.408*** (0 .150) › 12.21*** (0.0291) |
 | --- | --- |
@@ -726,7 +695,6 @@ L’interprétation de ces résultats comme des effets causaux du CII sur les va
 Une première interprétation possible de ce résultat serait que le processus de R&D peut prendre fin pour mener à une phase de mise sur le marché, remplaçant donc des dépenses de recherche soutenues par le CIR par des dépenses d’innovation soutenues par le CII. Cela serait d’autant plus plausible que les bénéficiaires du CII sont des PME, développant sans doute moins de projets en parallèle que des ETI ou des choix d’y recourir. En ce sens, et même si de nombreuses variables observables sont prises en compte dans l’appariement pour limiter ce risque, la possibilité que certaines entreprises aient recours au dispositif en prétextant des dépenses d’innovation éligibles qui auraient eu lieu avec ou sans l’existence du CII, ne peut être totalement exclue8. Dès lors, l’absence de certitude concernant l’équilibre des variables inobservables conjuguée à l’existence potentielle d’un effet d’aubaine partiel incite à interpréter les estimations présentées comme une borne supérieure de l’effet du CII sur les entreprises bénéficiaires.
 
 <!-- p. 16 -->
-<!-- pied-page: 128 ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 526-527, 2021 -->
 
 peut s’interpréter soit en termes de cyclicité de l’activité d’innovation, soit en termes de re‑labellisation des dépenses de recherche en dépenses d’innovation.
 
@@ -744,12 +712,10 @@ Angrist, J. D., Imbens, G. W. & Rubin, D. B. (1996). Identification of cau
 
 <!-- p. 17 -->
 <!-- entete-page: Évaluation du crédit d’impôt innovation -->
-<!-- pied-page: ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 526-527, 2021 129 -->
 
 Giret, J.‑F., Bernela, B., Bonnard, C., Calmand, J. & Bonnal, L. (2018). Une évaluation des effets du dispo­ sitif Jeunes docteurs sur l’accès aux emplois de R&D. Rapport pour la Cnepi. https://www.strategie.gouv.fr/sites/strategie.gouv.fr/files/atoms/files/rapport_giret_et_al_djd_cir_version_ octobre_2018.pdf. Givord, P. (2014). Méthodes économétriques pour l’évaluation de politiques publiques. Économie & prévision, 204-205, 1–28. http://dx.doi.org/10.3406/ecop.2014.8141. Hallépée, S. & Houlou‑Garcia, A. (2012). Évaluation du dispositif JEI. DGCIS. https://www.entreprises.gouv.fr/files/files/directions_services/politique‑et‑enjeux/innovation/evalua­ tion‑du‑dispositif‑JEI.pdf. Ben Hassine, H. & Mathieu, C. (2017). Évaluation de la politique des pôles de compétitivité : la fin d’une malédiction. Insee, Document de travail N° 2017‑3. https://www.strategie.gouv.fr/sites/strategie.gouv.fr/files/atoms/files/dt‑poles_de_competitivite‑ok.pdf. Insee (2016). Les entreprises en France. Insee Références. https://www.insee.fr/fr/statistiques/2497179. Lelarge, C. (2008). L’impact du dispositif JEI. Les 4 pages du Sessi. https://www.epsilon.insee.fr/jspui/bitstream/1/56373/1/4p245.pdf. Lelarge, C. (2009). Les déterminants du comportement d’innovation des entreprises: facteurs internes et externes. Dissertation de thèse, Université de Paris. https://bdr.u‑paris10.fr/theses/internet/2009PA100021.pdf. Lopez, J. & Mairesse, J. (2018). Impact du CIR sur les principaux indicateurs d’innovation des enquêtes CIS et la productivité des entreprises. Rapport pour la Cnepi. https://www.strategie.gouv.fr/sites/strategie.gouv.fr/files/atoms/files/lopez_et_mairesse_rapport_ final_14122018.pdf. Margolis, D. & Miotti, L. (2015). Évaluation de l’impact du dispositif ‘jeunes docteurs’ du crédit d’impôt recherche. Rapport au MENESR. https://cache.media.enseignementsup‑recherche.gouv.fr/file/CIR/73/5/jeune_docteur_et_CIR_520735.pdf. Mulkay, B. & Mairesse, J. (2018). Nouveaux résultats sur l’impact du crédit d’impôt recherche. Étude pour le MESRI. https://cache.media.enseignementsup‑recherche.gouv.fr/file/Rapports/82/8/RAPPORT_NOUVEAUX_ RESULTATS_IMPACTS_DU_CIR_1089828.pdf. Quantin, S. (2018). Estimation avec le score de propension sous R. Insee, Document de travail N° 2018/01. http://www.epsilon.insee.fr/jspui/bitstream/1/76714/1/m1801.pdf. Rosenbaum, P. R. & Rubin, D. B. (1983). The central role of the propensity score in observational studies for causal effects. Biometrika, 70(1), 41–55. http://dx.doi.org/10.1093/biomet/70.1.41. Rosenbaum, P. R. & Rubin, D. B. (1985). Constructing a control group using multivariate matched sampling methods that incorporate the propensity score. The American Statistician, 39(1), 33–38. http://dx.doi.org/10.2307/2683903. Rubin, D. B. (2001). Using propensity scores to help design observational studies: application to the tobacco litigation. Health Services and Outcomes Research Methodology, 2(3), 169–188. http://dx.doi.org/10.1017/CBO9780511810725.030.
 
 <!-- p. 18 -->
-<!-- pied-page: 130 ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 526-527, 2021 -->
 
 ANNEXE_______________________________________________________________________________________________
 
@@ -871,7 +837,6 @@ Source et champ : DGFiP‑Mesri, base GECIR ; Insee, DADS, FARE ; Mesri, A
 
 <!-- p. 19 -->
 <!-- entete-page: Évaluation du crédit d’impôt innovation -->
-<!-- pied-page: ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 526-527, 2021 131 -->
 
 #### Figure A‑III – Nature des dépenses déclarées au titre du CII
 
@@ -906,12 +871,9 @@ Différences de moyennes standardisées
 Après appariement Avant appariement
 
 <!-- p. 20 -->
-<!-- pied-page: 132 ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 526-527, 2021 -->
-
-#### Tableau A‑1 – Estimations sur les variables économiques globales
 
 <!-- tableau id=p020-t085 pages=20 -->
-Tableau A‑1 – Estimations sur les variables économiques globales
+- **Titre** : Tableau A‑1 – Estimations sur les variables économiques globales
 
 | T i 2009 › T i 2010 › T i 2011 | (1) › Emploi › 0.00140 (0.0135) › ‑0.00264 (0.00920) › ‑0.000862 (0.00614) | (2) › Part d’emploi technique › ‑0.000113 (0.00499) › 0.00522 (0.00436) › ‑0.00219 (0.00336) | (3) › Salaire moyen › 0.000670 (0.00720) › ‑0.00476 (0.00588) › 0.00336 (0.00507) | (4) › Total du bilan › ‑0.000708 (0.0157) › ‑0.00832 (0.0116) › ‑0.00197 (0.00802) | (5) › Taux d’investissement › 0.00470 (0.00653) › 0.0102 (0.0156) › ‑0.00324 (0.00542) | (6) › Chiffre d’affaires › ‑0.00470 (0.0127) › ‑0.00730 (0.00960) › 0.00157 (0.00666) | (7) › Probabilité de déposer un brevet › ‑0.00297 (0.00735) › ‑0.00507 (0.00727) › 0.00874 (0.00725) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -922,14 +884,12 @@ Tableau A‑1 – Estimations sur les variables économiques globales
 | Constante | 2.713*** (0.00221) | 0.372*** (0.00119) | 3.706*** (0.00163) | 6.926*** (0.00309) | 0.0650*** (0.00166) | 7.798*** (0.00256) | 0.0635*** (0.00242) |
 | Observations | 40 110 | 40 110 | 40 110 | 45 840 | 45 840 | 45 840 | 40 110 |
 | R² | 0.130 | 0.006 | 0.028 | 0.261 | 0.000 | 0.176 | 0.001 |
+
+- **Note** : erreur type entre parenthèses. Estimations avec des clusters au niveau des entreprises. * p < 0.1, ** p < 0.05, *** p < 0.01. Lecture : l’écart d’évolution de l’emploi entre le groupe traité et le groupe contrefactuel sur la période 2012‑2015 est de 4.96 points de pourcentage.
 <!-- /tableau -->
 
-Note : erreur type entre parenthèses. Estimations avec des clusters au niveau des entreprises. * p < 0.1, ** p < 0.05, *** p < 0.01. Lecture : l’écart d’évolution de l’emploi entre le groupe traité et le groupe contrefactuel sur la période 2012‑2015 est de 4.96 points de pourcentage.
-
-#### Tableau A‑2 – Estimations ‑ Appariement sectoriel exact au niveau le plus fin de nomenclature NAF
-
 <!-- tableau id=p020-t399 pages=20 -->
-Tableau A‑2 – Estimations ‑ Appariement sectoriel exact au niveau le plus fin de nomenclature NAF
+- **Titre** : Tableau A‑2 – Estimations ‑ Appariement sectoriel exact au niveau le plus fin de nomenclature NAF
 
 | T i 2009 › T i 2010 › T i 2011 | (1) › Emploi › ‑0.00754 (0.0148) › ‑0.0103 (0.0102) › ‑0.0105 (0.00666) | (2) › Part d’emploi technique › ‑0.00254 (0.00561) › 0.00453 (0.00495) › 0.00310 (0.00390) | (3) › Salaire moyen › 0.00364 (0.00823) › ‑0.00108 (0.00681) › 0.00789 (0.00561) | (4) › Total du bilan › ‑0.0127 (0.0172) › ‑0.0202 (0.0127) › ‑0.0112 (0.00888) | (5) › Taux d’investissement › ‑0.00175 (0.00513) › 0.0206 (0.0193) › 0.00134 (0.00647) | (6) › Chiffre d’affaires › ‑0.0112 (0.0145) › ‑0.0122 (0.0106) › ‑0.00524 (0.00721) | (7) › Probabilité de déposer un brevet › 0.00264 (0.00699) › ‑0.00309 (0.00718) › ‑0.00309 (0.00731) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -940,18 +900,15 @@ Tableau A‑2 – Estimations ‑ Appariement sectoriel exact au niveau le plus 
 | Constante | 2.674*** (0.00252) | 0.405*** (0.00134) | 3.727*** (0.00194) | 6.852*** (0.00358) | 0.0589*** (0.00210) | 7.714*** (0.00294) | 0.0421*** (0.00235) |
 | Observations | 31 766 | 31 766 | 31 766 | 36 304 | 36 304 | 36 304 | 31 766 |
 | R² | 0.117 | 0.007 | 0.028 | 0.240 | 0.000 | 0.165 | 0.002 |
-<!-- /tableau -->
 
-Note : erreur type entre parenthèses. Estimations avec des clusters au niveau des entreprises. * p < 0.1, ** p < 0.05, *** p < 0.01.
+- **Note** : erreur type entre parenthèses. Estimations avec des clusters au niveau des entreprises. * p < 0.1, ** p < 0.05, *** p < 0.01.
+<!-- /tableau -->
 
 <!-- p. 21 -->
 <!-- entete-page: Évaluation du crédit d’impôt innovation -->
-<!-- pied-page: ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 526-527, 2021 133 -->
-
-#### Tableau A‑3 – Deux plus proches voisins
 
 <!-- tableau id=p021-t085 pages=21 -->
-Tableau A‑3 – Deux plus proches voisins
+- **Titre** : Tableau A‑3 – Deux plus proches voisins
 
 | T i 2009 › T i 2010 › T i 2011 | (1) › Emploi › ‑0.00241 (0.0116) › ‑0.00936 (0.00800) › ‑0.00528 (0.00541) | (2) › Part d’emploi technique › ‑0.00208 (0.00435) › 0.00327 (0.00386) › 0.000664 (0.00296) | (3) › Salaire moyen › 0.00255 (0.00650) › ‑0.00396 (0.00511) › 0.00433 (0.00451) | (4) › Total du bilan › ‑0.00453 (0.0135) › ‑0.00641 (0.00988) › ‑0.00571 (0.00690) | (5) › Taux d’investissement › 0.00112 (0.00664) › 0.00782 (0.0160) › ‑0.00553 (0.00525) | (6) › Chiffre d’affaires › ‑0.00312 (0.0110) › ‑0.0106 (0.00811) › ‑0.00340 (0.00565) | (7) › Probabilité de déposer un brevet › ‑0.00142 (0.00614) › ‑0.000709 (0.00625) › 0.00910 (0.00628) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -962,14 +919,12 @@ Tableau A‑3 – Deux plus proches voisins
 | Constante | 2.706*** (0.00177) | 0.374*** (0.000977) | 3.708*** (0.00135) | 6.921*** (0.00264) | 0.0646*** (0.00139) | 7.791*** (0.00211) | 0.0586*** (0.00195) |
 | Observations | 59 255 | 59 255 | 59 255 | 67 720 | 67 720 | 67 720 | 59 255 |
 | R² | 0.122 | 0.004 | 0.031 | 0.225 | 0.000 | 0.170 | 0.001 |
+
+- **Note** : cf. tableau A‑2.
 <!-- /tableau -->
 
-Note : cf. tableau A‑2.
-
-#### Tableau A‑4 – Trois plus proches voisins
-
 <!-- tableau id=p021-t390 pages=21 -->
-Tableau A‑4 – Trois plus proches voisins
+- **Titre** : Tableau A‑4 – Trois plus proches voisins
 
 | T i 2009 › T i 2010 › T i 2011 | (1) › Emploi › ‑0.00381 (0.0107) › ‑0.0109 (0.00750) › ‑0.00630 (0.00514) | (2) › Part d’emploi technique › ‑0.00164 (0.00409) › 0.00225 (0.00367) › ‑0.000461 (0.00281) | (3) › Salaire moyen › 0.00134 (0.00600) › ‑0.00309 (0.00482) › 0.00439 (0.00441) | (4) › Total du bilan › ‑0.00113 (0.0126) › ‑0.00767 (0.00923) › ‑0.00482 (0.00645) | (5) › Taux d’investissement › ‑0.00141 (0.00644) › 0.00497 (0.0160) › ‑0.00597 (0.00507) | (6) › Chiffre d’affaires › 0.00106 (0.0102) › ‑0.00728 (0.00755) › ‑0.00137 (0.00527) | (7) › Probabilité de déposer un brevet › 0.000803 (0.00575) › ‑0.000862 (0.00586) › 0.0108* (0.00593) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -980,17 +935,14 @@ Tableau A‑4 – Trois plus proches voisins
 | Constante | 2.720*** (0.00154) | 0.372*** (0.000840) | 3.706*** (0.00116) | 6.927*** (0.00229) | 0.0637*** (0.00118) | 7.803*** (0.00184) | 0.0584*** (0.00166) |
 | Observations | 78 463 | 78 463 | 78 463 | 89 672 | 89 672 | 89 672 | 78 463 |
 | R² | 0.115 | 0.004 | 0.030 | 0.222 | 0.000 | 0.160 | 0.001 |
+
+- **Note** : cf. tableau A‑2.
 <!-- /tableau -->
 
-Note : cf. tableau A‑2.
-
 <!-- p. 22 -->
-<!-- pied-page: 134 ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 526-527, 2021 -->
-
-#### Tableau A‑5 – Condition stricte sur CIR avant 2012
 
 <!-- tableau id=p022-t085 pages=22 -->
-Tableau A‑5 – Condition stricte sur CIR avant 2012
+- **Titre** : Tableau A‑5 – Condition stricte sur CIR avant 2012
 
 | T i 2009 › T i 2010 › T i 2011 | (1) › Emploi › ‑0.00399 (0.0134) › ‑0.00919 (0.00911) › ‑0.00688 (0.00620) | (2) › Part d’emploi technique › 0.000398 (0.00496) › 0.00485 (0.00443) › ‑0.00133 (0.00343) | (3) › Salaire moyen › 0.00347 (0.00803) › ‑0.00588 (0.00605) › 0.00492 (0.00523) | (4) › Total du bilan › 0.0134 (0.0156) › 0.00124 (0.0115) › 0.00188 (0.00794) | (5) › Taux d’investissement › 0.00734 (0.00679) › 0.0105 (0.0157) › ‑0.00813 (0.00596) | (6) › Chiffre d’affaires › 0.000831 (0.0128) › ‑0.00431 (0.00980) › 0.00307 (0.00666) | (7) › Probabilité de déposer un brevet › 0.000705 (0.00735) › ‑2.79e‑15 (0.00721) › 0.00829 (0.00719) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1001,14 +953,12 @@ Tableau A‑5 – Condition stricte sur CIR avant 2012
 | Constante | 3.046 (128 019.7) | 0.417 (47 648.6) | 4.169 (153 458.4) | 6.934 (15 660.9) | 0.0653 (2 858.9) | 7.791 (21 974.3) | 0.0822 (27 908.4) |
 | Observations | 39 725 | 39 725 | 39 725 | 45 400 | 45 400 | 45 400 | 39 725 |
 | R² | 0.128 | 0.006 | 0.025 | 0.262 | 0.000 | 0.168 | 0.002 |
+
+- **Note** : cf. tableau A‑2.
 <!-- /tableau -->
 
-Note : cf. tableau A‑2.
-
-#### Tableau A‑6 – Pondération par l’inverse de la probabilité de traitement
-
 <!-- tableau id=p022-t390 pages=22 -->
-Tableau A‑6 – Pondération par l’inverse de la probabilité de traitement
+- **Titre** : Tableau A‑6 – Pondération par l’inverse de la probabilité de traitement
 
 | T i 2009 › T i 2010 › T i 2011 | (1) › Emploi › ‑0.00591 (0.0117) › ‑0.0120 (0.00795) › ‑0.0102** (0.00521) | (2) › Part d’emploi technique › ‑0.000590 (0.00427) › 0.00324 (0.00378) › ‑0.000328 (0.00291) | (3) › Salaire moyen › ‑0.00134 (0.00654) › ‑0.00384 (0.00513) › 0.00226 (0.00435) | (4) › Total du bilan › ‑0.00507 (0.0135) › ‑0.0148 (0.00989) › ‑0.0132** (0.00668) | (5) › Taux d’investissement › 0.00259 (0.00793) › 0.0000190 (0.0159) › ‑0.00908* (0.00513) | (6) › Chiffre d’affaires › ‑0.00710 (0.0113) › ‑0.0134 (0.00828) › ‑0.00606 (0.00545) | (7) › Probabilité de déposer un brevet › ‑0.000650 (0.00619) › 0.00191 (0.00608) › 0.00953 (0.00618) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1019,18 +969,15 @@ Tableau A‑6 – Pondération par l’inverse de la probabilité de traitement
 | Constante | 2.716*** (0.00190) | 0.369*** (0.00102) | 3.702*** (0.00142) | 6.923*** (0.00261) | 0.0662*** (0.00170) | 7.798*** (0.00219) | 0.0661*** (0.00206) |
 | Observations | 110 264 | 110 264 | 110 264 | 126 016 | 126 016 | 126 016 | 110 264 |
 | R² | 0.133 | 0.006 | 0.025 | 0.253 | 0.000 | 0.174 | 0.002 |
-<!-- /tableau -->
 
-Note : cf. tableau A‑2.
+- **Note** : cf. tableau A‑2.
+<!-- /tableau -->
 
 <!-- p. 23 -->
 <!-- entete-page: Évaluation du crédit d’impôt innovation -->
-<!-- pied-page: ECONOMIE ET STATISTIQUE / ECONOMICS AND STATISTICS N° 526-527, 2021 135 -->
-
-#### Tableau A‑7 – Période 2011‑2015
 
 <!-- tableau id=p023-t085 pages=23 -->
-Tableau A‑7 – Période 2011‑2015
+- **Titre** : Tableau A‑7 – Période 2011‑2015
 
 | T i 2011 › T i 2013 › T i 2014 | (1) › Emploi › ‑0.00794 (0.00578) › 0.0299*** (0.00545) › 0.0577*** (0.00814) | (2) › Part d’emploi technique › ‑0.00149 (0.00326) › 0.00992*** (0.00295) › 0.0165*** (0.00363) | (4) › Total du bilan › 0.00511 (0.00973) › 0.0204** (0.00855) › 0.0436*** (0.0114) | (6) › Chiffre d’affaires › ‑0.00214 (0.00799) › 0.0237*** (0.00692) › 0.0354*** (0.00930) | (7) › Probabilité de déposer un brevet › ‑0.00446 (0.0112) › 0.00131 (0.0112) › 0.00643 (0.0111) |
 | --- | --- | --- | --- | --- | --- |
@@ -1038,12 +985,12 @@ Tableau A‑7 – Période 2011‑2015
 | Constante | 2.620*** (0.00224) | 0.371*** (0.00106) | 6.795*** (0.00324) | 7.656*** (0.00257) | 0.0923*** (0.00351) |
 | Observations | 38 180 | 38 180 | 38 180 | 38 180 | 38 180 |
 | R² | 0.044 | 0.002 | 0.096 | 0.040 | 0.000 |
+
+- **Note** : cf. tableau A‑2.
 <!-- /tableau -->
 
-Note : cf. tableau A‑2.
-
 <!-- tableau id=p023-t330 pages=23 -->
-Tableau A‑8 – Produits Tableau A‑9 – Pondération par l’inverse de la probabilité de traitement
+- **Titre** : Tableau A‑8 – Produits Tableau A‑9 – Pondération par l’inverse de la probabilité de traitement
 
 | T i 2009 › T i 2010 | (1) › Niveau fin › 0.00877 (0.0497) › ‑0.0213 (0.0402) | (2) › Niveau moyen › ‑0.00376 (0.0269) › ‑0.00251 (0.0233) | (3) › Niveau agrégé › ‑0.00627 (0.0252) › 0.00501 (0.0220) | T i 2009 › T i 2010 | (1) › Niveau fin › ‑0.0153 (0.0521) › ‑0.0318 (0.0385) | (2) › Niveau moyen › ‑0.0144 (0.0268) › ‑0.0246 (0.0233) | (3) › Niveau agrégé › ‑0.0225 (0.0252) › ‑0.0194 (0.0218) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1055,6 +1002,6 @@ Tableau A‑8 – Produits Tableau A‑9 – Pondération par l’inverse de la 
 | Constante | 2.231*** (0.0159) | 1.560*** (0.00806) | 1.496*** (0.00737) | Constante | 2.315*** (0.0148) | 1.600*** (0.00765) | 1.529*** (0.00702) |
 | Observations | 12 776 | 12 776 | 12 776 | Observations | 35 472 | 35 472 | 35 472 |
 | R² | 0.015 | 0.029 | 0.028 | R² | 0.013 | 0.029 | 0.029 |
-<!-- /tableau -->
 
-Note : cf. tableau A‑2.
+- **Note** : cf. tableau A‑2.
+<!-- /tableau -->

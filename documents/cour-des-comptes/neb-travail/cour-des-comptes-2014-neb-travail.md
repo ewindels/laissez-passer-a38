@@ -44,10 +44,8 @@ errata: []
 
 ### Programme 155 – Conception, gestion et évaluation des politiques de l’emploi et du travail
 
-### Programme 412 – Formations et mutations économiques
-
 <!-- tableau id=p002-t423 pages=2 -->
-Programme 412 – Formations et mutations économiques
+- **Titre** : Programme 412 – Formations et mutations économiques
 
 | LFI | + | Crédits ouverts | Exécution |
 | --- | --- | --- | --- |
@@ -211,10 +209,8 @@ L'exercice 2014 a donné lieu à une sous-consommation des crédits votés en LF
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
 
-###### Aperçu général de l’exécution 2014
-
 <!-- tableau id=p010-t191 pages=10 -->
-Aperçu général de l’exécution 2014
+- **Titre** : Aperçu général de l’exécution 2014
 
 | Autorisations d'engagement (AE) en M€ | programme 102 | programme 103 | programme 111 | programme 155 | programme 412 | mission |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -227,16 +223,14 @@ Aperçu général de l’exécution 2014
 | › Crédits disponibles (a) | 7 292,47 | 2 756,78 | 63,83 | 774,90 | 126,00 | 11 013,98 |
 | › Crédits consommés | 7 193,79 | 2 552,51 | 60,29 | 741,38 | 126,00 | 10 673,97 |
 | › (a) LFI + solde des mouvements de toutes natures + fonds de concours et attributions de produits |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Direction des finances, des achats et des services (DFAS)
+- **Source** : Direction des finances, des achats et des services (DFAS)
+<!-- /tableau -->
 
 ###### Programmation et exécution des crédits de la mission Travail
 
-###### et emploi en 2014
-
 <!-- tableau id=p010-t410 pages=10 -->
-et emploi en 2014
+- **Titre** : et emploi en 2014
 
 | Autorisations d'engagements (en M€) | Programme 102 | Programme 103 | Programme 111 | Programme 155 | Programme 412 | Mission |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -271,9 +265,9 @@ et emploi en 2014
 | Fonds de concours et att. produits | 18,12 | 20,83 | 0,00 | 17,33 | 0,00 | 56,28 |
 | Total des crédits disponibles | 7 292,47 | 2 756,78 | 63,83 | 774,90 | 126,00 | 11 013,98 |
 | Crédits consommés | 7 193,79 | 2 552,51 | 60,29 | 741,38 | 126,00 | 10 673,97 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 <!-- p. 11 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 11 -->
@@ -288,10 +282,8 @@ Les reports et fonds de concours sont stables par rapport à 2013.
 
 Les crédits consommés sont en diminution par rapport à 2013 sur les autorisations d’engagement et en légère augmentation sur les crédits de paiement :
 
-###### Evolution des crédits consommés depuis 2011
-
 <!-- tableau id=p011-t427 pages=11 -->
-Evolution des crédits consommés depuis 2011
+- **Titre** : Evolution des crédits consommés depuis 2011
 
 | Mission | 2011 › AE | 2011 › CP | 2012 › AE | 2012 › CP | 2013 › AE | 2013 › CP | 2014 › AE | 2014 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -330,10 +322,8 @@ L’économie générale de la réforme du financement de l’apprentissage est 
 
 ###### Financement de la formation professionnelle et de l’apprentissage sur crédits budgétaires, dépenses fiscales et taxes
 
-###### affectées en 2014
-
 <!-- tableau id=p013-t235 pages=13 -->
-affectées en 2014
+- **Titre** : affectées en 2014
 
 | En M€ | 2014 |
 | --- | --- |
@@ -350,12 +340,10 @@ affectées en 2014
 | › Crédit d’impôt en faveur des entreprises | 435 |
 | Total des financements | 5 391 |
 
-* compensées sur les crédits du programme 103
-
-** montant estimé
+- **Note** : * compensées sur les crédits du programme 103
+- **Note** : ** montant estimé
+- **Source** : DGEFP
 <!-- /tableau -->
-
-Source : DGEFP
 
 La DGD « formation professionnelle » est appelée à disparaître :
 
@@ -406,10 +394,8 @@ Comme le montre le tableau ci-dessous les paramètres réels de prise en charge 
 
 ###### Evolution des paramètres de prise en charge des contrats aidés
 
-###### et emplois d’avenir réalisés entre 2010 et 2014
-
 <!-- tableau id=p016-t203 pages=16 -->
-et emplois d’avenir réalisés entre 2010 et 2014
+- **Titre** : et emplois d’avenir réalisés entre 2010 et 2014
 
 |  |  | 2010 | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -430,9 +416,9 @@ et emplois d’avenir réalisés entre 2010 et 2014
 | Emplois d'avenir | charge du SMIC |  |  | 73,5% | 72,6% | 65,4% |
 |  | durée totale (mois) |  |  | 24,60 | 22,83 | 21,61 |
 |  | durée hebdomadaire (heures) |  |  | 34,59 | 31,73 | 33,73 |
-<!-- /tableau -->
 
-Source : DGEFP
+- **Source** : DGEFP
+<!-- /tableau -->
 
 De manière générale, l’absence d’actualisation des estimations de coûts sur des dispositifs très sensibles à la conjoncture et à enjeux financiers importants (contrats aidés ou en alternance, allocation spécifique de solidarité) fait peser des risques sur le schéma de fin de gestion, en l’absence de prise en compte en cours d’année en LFR. La DGEFP considère cependant que cela lui permet de mettre sous tension les services déconcentrés et de parvenir à un pilotage plus efficace.
 
@@ -620,10 +606,8 @@ Sur le programme 102, deux levées de réserve16 sont intervenues au cours du mo
 
 Sur le programme 103, une annulation de 50,5 M€ en AE et CP a été faite sur la réserve initiale en loi de finances rectificative du 8 août 2014 au titre de la compensation d’exonérations de charges sociales sur les contrats d’apprentissage, puis des mouvements de « surgel » sont intervenus fin novembre (91,45 M€), portant la réserve à 205 M€ en AE et 242 M€ en CP. Ces crédits ont été annulés dans le cadre du décret d’avance du 2 décembre 2014 (- 453,2 M€ en AE et - 150,4 M€ en CP) et la loi de finances rectificative du 29 décembre 2014 (- 372 M€ en AE et - 40 M€ en CP).
 
-###### Réserve de précaution sur les programmes 102 et 103
-
 <!-- tableau id=p026-t348 pages=26 -->
-Réserve de précaution sur les programmes 102 et 103
+- **Titre** : Réserve de précaution sur les programmes 102 et 103
 
 |  |
 | --- |
@@ -649,10 +633,8 @@ Au global, l’ensemble des mouvements de crédits intervenus par voie législat
 
 ###### Récapitulatif de l’ensemble des mouvements de crédits sur la
 
-###### mission Travail et emploi en 2014
-
 <!-- tableau id=p027-t300 pages=27 -->
-mission Travail et emploi en 2014
+- **Titre** : mission Travail et emploi en 2014
 
 |  | LFI 2014 › AE | LFI 2014 › CP | reports › AE | reports › CP | LFR › AE | LFR › CP | DA › AE | DA › CP | mouvements › AE | mouvements › CP | FdC/AdP › AE | FdC/AdP › CP | crédits disponibles › AE | crédits disponibles › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -663,9 +645,9 @@ mission Travail et emploi en 2014
 | 155 | 776,07 | 786,14 | 12,92 | 25,76 | -3,25 | -3,25 | -5,86 | -6,09 | -33,82 | -44,99 | 17,33 | 17,33 | 763,40 | 774,90 |
 | dt T2 | 639,55 | 639,55 | 0,00 | 0,00 | -2,24 | -2,24 | 0,00 | 0,00 | -5,00 | -5,00 | 0,00 | 0,00 | 632,31 | 632,31 |
 | 412 | 150,00 | 150,00 | 0,00 | 0,00 | -24,00 | -24,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 126,00 | 126,00 |
-<!-- /tableau -->
 
-Source : Cour des comptes (en M€)
+- **Source** : Cour des comptes (en M€)
+<!-- /tableau -->
 
 a) Des mouvements de crédits importants en 2014
 
@@ -673,10 +655,8 @@ Des mouvements de crédits significatifs sont intervenus pour modifier en cours 
 
 ###### Détail des ouvertures et annulations des lois de finances
 
-###### rectificatives et du décret d’avance en 2014
-
 <!-- tableau id=p027-t558 pages=27 -->
-rectificatives et du décret d’avance en 2014
+- **Titre** : rectificatives et du décret d’avance en 2014
 
 |  | LFR 8/8/14 › AE | LFR 8/8/14 › CP | LFR 8/8/14 › AE | LFR 8/8/14 › CP | DA 2/12/14 › AE | DA 2/12/14 › CP | DA 2/12/14 › AE | DA 2/12/14 › CP | LFR 29/12/14 › AE | LFR 29/12/14 › CP | LFR 29/12/14 › AE | LFR 29/12/14 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -687,9 +667,9 @@ rectificatives et du décret d’avance en 2014
 | 155 |  |  | -1,01 | -1,01 |  |  | -5,86 | -6,09 |  |  | -2,24 | -2,24 |
 | dt T2 |  |  |  |  |  |  |  |  |  |  | -2,24 | -2,24 |
 | 412 |  |  |  |  |  |  |  |  |  |  | -24,00 | -24,00 |
-<!-- /tableau -->
 
-Source : Cour des comptes(en M€)
+- **Source** : Cour des comptes(en M€)
+<!-- /tableau -->
 
 La première loi de finances rectificative du 8 août 2014 a procédé à l’annulation de 127,5 M€ sur le programme 103 au titre de la compensation d’exonérations de charges sociales sur les contrats d’apprentissage en raison d’un nombre de contrats moins important que prévu en LFI. Le nombre des contrats de génération, également inférieur à la LFI (22 000 contrats signés au lieu de 40 000 prévus), aurait pu justifier des annulations supplémentaires dès l’été 2014, mais celles-ci ne sont finalement intervenues qu’en décembre17.
 
@@ -774,22 +754,18 @@ La DGEFP veille à ce que le niveau du fonds de roulement de Pôle emploi soit c
 
 ###### L’inscription dans la loi de programmation des finances
 
-###### publiques
-
 <!-- tableau id=p032-t308 pages=32 -->
-publiques
+- **Titre** : publiques
 
 | En Md€ (hors PIA) | LFI 2013* | LPFP 2014* | PLF 2014 au format LPFP* | PLF 2014* | PLF 2014 | LFI 2014* | LFI 2014 | LPFP 2015* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AE |  |  |  | 11,948 | 12,140 |  | 12,271 | 9,740 |
 | CP | 10,125 | 9,675 | 10,805 | 10,802 | 10,994 |  | 11,125 | 9,740 |
 
-* hors contribution de l’Etat au CAS Pensions
+- **Note** : * hors contribution de l’Etat au CAS Pensions
+- **Note** : Des changements de périmètre sont intervenus entre la LPFP pour 2012-2017 et la LFI pour 2014. Les montants de l’annuité 2014 de la LPFP ne sont donc pas rigoureusement identiques à ceux qui apparaissent dans la loi de programmation (ils sont calculés au format de la LFI 2014).
+- **Source** : PAP 2014
 <!-- /tableau -->
-
-NB : Des changements de périmètre sont intervenus entre la LPFP pour 2012-2017 et la LFI pour 2014. Les montants de l’annuité 2014 de la LPFP ne sont donc pas rigoureusement identiques à ceux qui apparaissent dans la loi de programmation (ils sont calculés au format de la LFI 2014).
-
-Source : PAP 2014
 
 Le budget triennal 2013-2015 fixait un plafond de dépenses hors CAS Pensions à 9,7 Md€ pour 2014. Le montant des dépenses de la mission Travail et emploi (hors CAS Pensions) voté en LFI s’est élevé à 10,8 M€, soit un écart de 1,1 Md€ (en CP).
 
@@ -848,10 +824,8 @@ La répartition des effectifs est la suivante : environ 1 100 agents en administ
 
 ###### Evolution et exécution du plafond d’emplois 2012-2014 (en
 
-###### ETPT)
-
 <!-- tableau id=p035-t203 pages=35 -->
-ETPT)
+- **Titre** : ETPT)
 
 | En ETPT | 2012 | 2013 | 2014 | 2014/2013 |
 | --- | --- | --- | --- | --- |
@@ -859,11 +833,10 @@ ETPT)
 | Transferts prévus en gestion |  | 14 | 13 | - 1 |
 | Exécution du plafond d’emplois | 9 865 | 9 986 | 9 846 | - 140 |
 | Ecart entre plafond et exécution | - 34 | - 100 | - 67 |  |
+
+- **Source** : DFAS
+- **Note** : Le solde important constaté en 2013 s'explique principalement par les importants départs constatés sur les premiers mois de l'année dans le contexte de réorganisation de l'administration centrale (directions support et délégation générale à l'emploi et à la formation professionnelle) et sur lesquels le remplacement n'est intervenu que très tardivement en 2013 ou en 2014.
 <!-- /tableau -->
-
-Source : DFAS
-
-NB : Le solde important constaté en 2013 s'explique principalement par les importants départs constatés sur les premiers mois de l'année dans le contexte de réorganisation de l'administration centrale (directions support et délégation générale à l'emploi et à la formation professionnelle) et sur lesquels le remplacement n'est intervenu que très tardivement en 2013 ou en 2014.
 
 Sur la période 2013-2015, le plafond d’emplois de la mission aura connu une baisse de 322 ETPT pour atteindre 9 750 ETPT en LFI 2015. L’effort de maîtrise des effectifs se traduit par une diminution de 332 ETPT des emplois sous plafond (- 185 ETPT en 2014 et - 147 ETPT prévus en 2015), à laquelle il convient d’ajouter le solde des transfert entrants (+ 16 ETPT en 2014) et sortants (- 3 ETPT en 2014 et en 2015) pour obtenir la variation des effectifs.
 
@@ -924,10 +897,8 @@ Les données relatives à l’exécution 2014 n’ont pas encore été communiqu
 
 ###### Evolution et exécution du plafond d’emploi des opérateurs
 
-###### 2012-2014 (en ETP)
-
 <!-- tableau id=p038-t217 pages=38 -->
-2012-2014 (en ETP)
+- **Titre** : 2012-2014 (en ETP)
 
 | En ETP | 2012 | 2013 | 2014 | 2014/2013 |
 | --- | --- | --- | --- | --- |
@@ -944,18 +915,16 @@ Les données relatives à l’exécution 2014 n’ont pas encore été communiqu
 | Plafond d’emplois opérateurs mission (LFI) | 47 362 | 49 270 | 51 251 | \+ 1 981 |
 | Exécution opérateurs mission | 47 694 | 50 580 |  |  |
 | Ecart plafond - exécution | - 332 | - 1 310 |  |  |
-<!-- /tableau -->
 
-Source : DFAS *Les opérateurs ASP, ANSES et CEREQ sont imputés sur plusieurs programmes, les programmes de la mission Travail et emploi n’étant pas chefs de file).
+- **Source** : DFAS *Les opérateurs ASP, ANSES et CEREQ sont imputés sur plusieurs programmes, les programmes de la mission Travail et emploi n’étant pas chefs de file).
+<!-- /tableau -->
 
 #### B - Les autres dépenses de fonctionnement
 
 Hors masse salariale, les dépenses de fonctionnement de la mission Travail et emploi sont en constante diminution à périmètre constant :
 
-###### Dépenses de fonctionnement (catégorie 31)
-
 <!-- tableau id=p038-t602 pages=38 -->
-Dépenses de fonctionnement (catégorie 31)
+- **Titre** : Dépenses de fonctionnement (catégorie 31)
 
 | en M€ | Exec. 2012 | Exec. 2013 | LFI 2014 | Exec. 2014 |
 | --- | --- | --- | --- | --- |
@@ -963,9 +932,9 @@ Dépenses de fonctionnement (catégorie 31)
 | Dépenses à périmètre constant P 111 | 18 340 967 | 4 915 380 | 9 137 321 | 2 769 100 |
 | Dépenses à périmètre constant P 155 | 139 086 253 | 131 664 125 | 123 553 233 | 88 710 700 |
 | Total mission Travail et emploi | 284 942 023 | 234 036 329 | 221 124 421 | 169 704 298 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 Les dépenses de fonctionnement du programme 103 (53 M€ en AE et CP) correspondent au programme « compétences clés », au bénéfice de personnes en difficulté d’insertion professionnelle et qui fait l’objet d’un marché public transféré aux régions à compter du 1er janvier 2015. L’Etat participe à hauteur de 80 % du coût des formations, dans le cadre de partenariats avec Pôle emploi, les missions locales et les Cap emploi.
 
@@ -991,10 +960,8 @@ Les dépenses d’intervention de la mission (79 % des AE et 77 % des CP) sont t
 
 L’exercice 2014 est caractérisé par une forte baisse des dépenses de guichet (-1,2 Md€), qui s’explique par la diminution de la dotation de décentralisation pour les primes d’apprentissage, et une forte augmentation des dépenses discrétionnaires due à l’augmentation du coût des contrats aidés de toutes natures.
 
-###### Dépenses d’intervention par catégorie (en M€)
-
 <!-- tableau id=p040-t313 pages=40 -->
-Dépenses d’intervention par catégorie (en M€)
+- **Titre** : Dépenses d’intervention par catégorie (en M€)
 
 | Catégorie | Exec. 2012 | Exec. 2013 | LFI 2014 | Exec. 2014 |
 | --- | --- | --- | --- | --- |
@@ -1005,20 +972,17 @@ Dépenses d’intervention par catégorie (en M€)
 | Dépenses "règlementées" P111 | 43,30 | 37,96 | 36,70 | 34,47 |
 | Total des dépenses d'intervention | 7 899,74 | 8 081,53 | 8 453,55 | 8 108,20 |
 
-* dépenses obligatoires et inéluctables au sens du décret GBCP.
+- **Note** : * dépenses obligatoires et inéluctables au sens du décret GBCP.
+- **Source** : DFAS
 <!-- /tableau -->
-
-Source : DFAS
 
 Le tableau page suivante présente le détail des dépenses de guichet et des dépenses discrétionnaires financées par les programmes de la mission Travail et emploi :
 
 <!-- p. 41 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 41 -->
 
-###### Dépenses d’intervention par catégorie – Crédits de paiement (en M€)
-
 <!-- tableau id=p041-t191 pages=41 -->
-Dépenses d’intervention par catégorie – Crédits de paiement (en M€)
+- **Titre** : Dépenses d’intervention par catégorie – Crédits de paiement (en M€)
 
 | Catégorie | Dépenses d'intervention | 2013 | 2014 |
 | --- | --- | --- | --- |
@@ -1081,9 +1045,9 @@ Dépenses d’intervention par catégorie – Crédits de paiement (en M€)
 |  | Fonds national de soutien relatif à la pénibilité |  |  |
 | Total 111 |  |  | 34,47 |
 | Total des dépenses d’intervention de la mission Travail et emploi |  |  | 8 108,64 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
@@ -1127,10 +1091,8 @@ Selon le classement opéré par la DGEFP, les dépenses de guichet comprennent n
 
 L’évolution des dépenses de guichet entre 2013 et 2014 (- 1,2 Md€) est marquée par une forte diminution de la DGD formation professionnelle en raison de la réforme du financement des primes d’apprentissage, mais de l’augmentation de la subvention d’équilibre versée au Fonds de solidarité :
 
-###### Evolution des dépenses et des recettes du fonds de solidarité
-
 <!-- tableau id=p043-t539 pages=43 -->
-Evolution des dépenses et des recettes du fonds de solidarité
+- **Titre** : Evolution des dépenses et des recettes du fonds de solidarité
 
 | En M€ | 2011 › LFI | 2011 › exécution | 2012 › LFI | 2012 › exécution | 2013 › LFI | 2013 › exécution | 2014 › LFI | 2014 › exécution | 2015 › LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1142,9 +1104,9 @@ Evolution des dépenses et des recettes du fonds de solidarité
 | - Divers | 123,3 | 136,9 | 125,5 | 139,3 | 149,6 | 124,1 | 141,2 | NC * | - |
 | - Subvention |  |  |  |  |  |  |  |  |  |
 | d’équilibre | 1 146,25 | 1 159,3 | 905,9 | 851,6 | 834,2 | 1 128,2 | 1116,7 | 1 279,5 | 1 694,9 |
-<!-- /tableau -->
 
-Source : DGEFP
+- **Source** : DGEFP
+<!-- /tableau -->
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
@@ -1166,10 +1128,8 @@ Il est à noter que la réforme du financement des structures de l’IAE (cf. ci
 
 ###### Evolution des volumes25 et dépenses des contrats aidés de 2010
 
-###### à 2014 (en M€)
-
 <!-- tableau id=p045-t203 pages=45 -->
-à 2014 (en M€)
+- **Titre** : à 2014 (en M€)
 
 | CAE Contrats d'avenir CUI CAE › SOUS-TOTAL NON-MARCHAND › CIE CUI CIE | 2010 › LFI Physique AE CP › 547 547 199 199 360 000 1 185 1 185 › 360 000 1 931 1 931 › 166 166 50 000 92 92 | 2010 › Réalisé Physique AE CP › 786 786 173 173 374 667 1 878 1 878 › 374 667 2 837 2 837 › 96 96 113 495 440 440 | 2011 › LFI Physique AE CP › 41 41 22 22 340 000 1 699 2 326 › 340 000 1 762 2 389 › 24 24 50 000 234 303 | 2011 › Réalisé Physique AE CP › 101 101 31 31 393 083 2 147 1 774 › 393 083 2 279 1 906 › 15 15 53 362 293 184 |
 | --- | --- | --- | --- | --- |
@@ -1184,9 +1144,9 @@ Il est à noter que la réforme du financement des structures de l’IAE (cf. ci
 | SOUS-TOTAL MARCHAND | 45 000 226 149 | 50 501 200 163 | 50 000 201 186 | 51 291 126 64 | 40 000 165 136 | 49 124 142 124 |
 | TOTAL | 385 000 1 955 1 895 | 479 795 2 169 1 815 | 390 000 1 927 1 665 | 455 502 2 258 1 641 | 380 000 2 336 1 944 | 359 225 1 984 1 839 |
 | Emplois d'avenir | Mise en œuvre initialement prévu en 2013 | 2 289 140 140 | 100 000 1 660 319 | 92 385 1 828 296 | 50 000 1 216 1 291 | 97 147 1 728 1 057 |
-<!-- /tableau -->
 
-Source : DGEFP
+- **Source** : DGEFP
+<!-- /tableau -->
 
 b) La réforme du financement des structures de l’insertion par
 
@@ -1272,19 +1232,17 @@ Si les critères de sélection des projets demeurent proches de ceux en vigueur 
 
 Les dépenses d’investissement sont imputées au programme 155 dit « support » et correspondent à des dépenses d’équipement (0,985 M€ en AE) couvrant surtout les acquisitions de véhicules, et des dépenses informatiques (2,15 M€ en AE) en immobilisations corporelles (serveurs, matériels de visioconférence…) et incorporelles (achats de logiciels, coûts de développement…).
 
-###### Dépenses d’investissement (en M€)
-
 <!-- tableau id=p049-t520 pages=49 -->
-Dépenses d’investissement (en M€)
+- **Titre** : Dépenses d’investissement (en M€)
 
 | en M€ | Exécution 2012 › AE | Exécution 2012 › CP | Exécution 2013 › AE | Exécution 2013 › CP | LFI 2014 › AE | LFI 2014 › CP | Exécution 2014 › AE | Exécution 2014 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | P111 | 0,45 | 0,45 | 0,18 | 0,42 | 0,00 | 0,00 | 0,26 | 0,06 |
 | P155 | 5,64 | 7,14 | 4,82 | 4,73 | 3,14 | 4,01 | 3,47 | 3,68 |
 | Total | 6,09 | 7,60 | 5,00 | 5,15 | 3,14 | 4,01 | 3,73 | 3,74 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 [^30]: 30 Comité paritaire interprofessionnel national pour l’emploi et la formation, issu de la loi du 5 mars 2014 relative à l’emploi, à la formation professionnelle et à la démocratie sociale.
 
@@ -1295,10 +1253,8 @@ Source : DFAS
 
 Les opérateurs rattachés à la mission Travail et emploi constituent un ensemble très hétérogène, par les missions comme par les budgets et les effectifs. Trois cas très différents sont illustrés : Pôle emploi, l’EPIDe et le CEE.
 
-###### Financement des opérateurs par la mission Travail et emploi
-
 <!-- tableau id=p050-t298 pages=50 -->
-Financement des opérateurs par la mission Travail et emploi
+- **Titre** : Financement des opérateurs par la mission Travail et emploi
 
 | En M€ | Exécution 2013 | LFI 2014 | Exécution 2014 | LFI 2015 |
 | --- | --- | --- | --- | --- |
@@ -1316,10 +1272,9 @@ Financement des opérateurs par la mission Travail et emploi
 | › Crédits budgétaires | 2 758,66 | 2 772,47 | 2 885,20 | 3 078,88 |
 | › Taxes affectées | 1 498,25 | 1 541,35 | 1 435,94 | 1 250,00 |
 
-* le CEREQ est porté par le programme 214 "soutien de la politique de l'éducation nationale" de la mission "Enseignement scolaire". Pour 2014, il a reçu une subvention du programme 155 de 1,1 M€ et une autre du programme 214 de 7,2 M€, comme en LFI 2013.
+- **Note** : * le CEREQ est porté par le programme 214 "soutien de la politique de l'éducation nationale" de la mission "Enseignement scolaire". Pour 2014, il a reçu une subvention du programme 155 de 1,1 M€ et une autre du programme 214 de 7,2 M€, comme en LFI 2013.
+- **Source** : DFAS
 <!-- /tableau -->
-
-Source : DFAS
 
 <!-- p. 51 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 51 -->
@@ -1425,7 +1380,7 @@ Taux de 10 % de TVA pour les services d'aide à la personne fournis à titre exc
 195 165 - 30
 
 <!-- tableau id=p055-t354 pages=55 -->
-Programme 111 - Amélioration de la qualité de l'emploi et des relations du travail
+- **Titre** : Programme 111 - Amélioration de la qualité de l'emploi et des relations du travail
 
 | Principales dépenses fiscales (d'un montant supérieur à 100 M€) | Coût 2013 (M€) | Prévision 2014 (M€) | Evolution 2013/2014 (M€) |
 | --- | --- | --- | --- |
@@ -1433,9 +1388,9 @@ Programme 111 - Amélioration de la qualité de l'emploi et des relations du tra
 | 120111 Exonération d’impôt sur le revenu de la participation des employeurs au financement des titres-restaurant | 315 | 330 | 15 |
 | 120113 Exonération partielle d’impôt sur le revenu de la prise en charge par l'employeur des frais de transport entre le domicile et le lieu de travail | 100 | 100 | 0 |
 | Taux de 10 % de TVA pour les recettes provenant de la fourniture des repas par les cantines d'entreprises ou d'administrations, et taux de 5 % pour la fourniture de repas par des prestataires dans les établissements 730207 publics ou privés d'enseignement du premier et du second degré ainsi que pour les repas livrés par des fournisseurs extérieurs aux cantines, scolaires et universitaires notamment, qui restent exonérées de TVA | 830 | 760 | -70 |
-<!-- /tableau -->
 
-Source : DLF / Tome II des voies et moyens annexé au PLF 2015
+- **Source** : DLF / Tome II des voies et moyens annexé au PLF 2015
+<!-- /tableau -->
 
 La direction de la législation fiscale considère que l’évaluation de l’efficacité et de l’efficience des dispositifs fiscaux de leur ressort incombe à titre principal aux responsables des programmes auxquels ceux-ci sont rattachés et qu’il appartient donc à ceux-ci au premier chef d’émettre des propositions de réduction et de recentrage des dispositifs fiscaux, même si la DLF peut également proposer des réformes de son côté. Mais la DGEFP est peu outillée en ce domaine et le pilotage de certaines dépenses lui échappe totalement (prime pour l’emploi par exemple, qui est pourtant en 2014 la dépense fiscale la plus importante rattachée à la mission Travail et emploi).
 
@@ -1550,10 +1505,8 @@ Mais ce type d’indicateurs mesure à la fois, sans distinction, l’effet des 
 
 C’est notamment le cas pour l’indicateur 1.1. du programme 102 « accès à l’emploi », qui porte sur le retour à l’emploi pour l’ensemble des demandeurs d’emploi et pour certains publics en particulier :
 
-###### Taux de retour à l’emploi
-
 <!-- tableau id=p060-t564 pages=60 -->
-Taux de retour à l’emploi
+- **Titre** : Taux de retour à l’emploi
 
 | en % (reprise d'emploi pour les inscrits à Pôle emploi en catégorie A, B ou C) | réalisation 2011 | réalisation 2012 | réalisation 2013 | cible 2014 | prévision 2014 - PAP 2014 | prévision 2014 - PAP 2015 | réalisation 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1564,9 +1517,9 @@ Taux de retour à l’emploi
 | bénéficiaires de l'ASS | 1,3 | 1,2 | 1,1 | nd | nd | 1,2 | 1 |
 | travailleurs handicapés | 2,1 | 1,9 | 1,7 | 2,1 | 2,1 | 1,8 | 1,6 |
 | personnes résidant en ZUS | 3,8 | 3,5 | 3,1 | nd | nd | 3,4 | 3 |
-<!-- /tableau -->
 
-Source : PAP 2014 et projet de RAP 2014
+- **Source** : PAP 2014 et projet de RAP 2014
+<!-- /tableau -->
 
 <!-- p. 61 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 61 -->
@@ -1625,19 +1578,17 @@ La lutte contre le chômage a conduit à renforcer depuis 2012 les moyens allou�
 
 a) Les renforts accordés à Pôle emploi
 
-###### Evolution des effectifs rémunérés par Pôle emploi
-
 <!-- tableau id=p063-t507 pages=63 -->
-Evolution des effectifs rémunérés par Pôle emploi
+- **Titre** : Evolution des effectifs rémunérés par Pôle emploi
 
 | En ETP | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- |
 | Effectifs sous plafond | 42 351 | 43 104 | 46 094 | 46 339 |
 | Effectifs hors plafond | 3 067 | 2 703 | 3 219 | 3 063 |
 | Total | 45 418 | 45 807 | 49 313 | 49 402 |
-<!-- /tableau -->
 
-Source : RAP (et projet de RAP 2014)
+- **Source** : RAP (et projet de RAP 2014)
+<!-- /tableau -->
 
 Le renforcement des moyens, complété par des mesures internes, a permis à Pôle emploi de faire face à l’afflux de nouveaux demandeurs d’emploi et de mettre en œuvre de nouvelles modalités de suivi, visant à moduler davantage le contenu de l’accompagnement en fonction de la situation du demandeur d’emploi (distance par rapport au marché du travail / autonomie dans la recherche d’emploi).
 
@@ -1678,10 +1629,8 @@ Une moitié de l’augmentation est due aux contrats prescrits en 201341 (voire 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
 
-###### Restes à payer mission Travail et emploi
-
 <!-- tableau id=p066-t197 pages=66 -->
-Restes à payer mission Travail et emploi
+- **Titre** : Restes à payer mission Travail et emploi
 
 | en M€ | 2013 | 2014 |
 | --- | --- | --- |
@@ -1691,9 +1640,9 @@ Restes à payer mission Travail et emploi
 | Total | 3 462,22 | 4 352,55 |
 |  | 2013 | 2014 |
 | AE affectées non engagées P111 | 0,00 | 0,03 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 Les marchés pour la formation professionnelle de certains publics spécifiques (P 102) et le marché compétences clés (P 103), décentralisés aux conseils régionaux, génèrent aussi des restes à payer identifiés à hauteur de 40 M€.
 

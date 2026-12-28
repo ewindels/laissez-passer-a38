@@ -412,10 +412,8 @@ Le ministère a ouvert ainsi 106,4 M€ de crédits supplémentaires destinés a
 <!-- p. 23 -->
 <!-- entete-page: MISSION CULTURE 23 -->
 
-###### Tableau n° 1 : Mesures d’urgence 2020 - mission Culture (en M€, CP)
-
 <!-- tableau id=p023-t206 pages=23 -->
-Tableau n° 1 : Mesures d’urgence 2020 - mission Culture (en M€, CP)
+- **Titre** : Tableau n° 1 : Mesures d’urgence 2020 - mission Culture (en M€, CP)
 
 |  | montant en M€ | objectifs | type de mesure |
 | --- | --- | --- | --- |
@@ -432,9 +430,9 @@ Tableau n° 1 : Mesures d’urgence 2020 - mission Culture (en M€, CP)
 | P224 total P224 | 10 | été culturel et apprenant | LFR3 |
 | + | 10 |  |  |
 | TOTAL | 148,4 | Dont 106,4 de crédits ouverts supplémentaires |  |
-<!-- /tableau -->
 
-Source : direction du budget - ministère des comptes publics. Sur fond bleu les crédits ouverts
+- **Source** : direction du budget - ministère des comptes publics. Sur fond bleu les crédits ouverts
+<!-- /tableau -->
 
 ###### 1.2.1.4 L’analyse du CBCM sur les aléas de gestion
 
@@ -464,10 +462,8 @@ Conformément à la circulaire du 12 décembre 201919, le taux de mise en réser
 
 La même circulaire prévoyait un taux de gel pondéré pour les opérateurs prenant en compte les dépenses de personnel supportées par les organismes (0,5 % pour la part de la SCSP assimilée à la couverture des dépenses de personnel, 4 % pour le reste de la subvention).
 
-###### Tableau n° 2 : Évolution de la réserve de précaution au cours de l’année (en M€)
-
 <!-- tableau id=p025-t415 pages=25 -->
-Tableau n° 2 : Évolution de la réserve de précaution au cours de l’année (en M€)
+- **Titre** : Tableau n° 2 : Évolution de la réserve de précaution au cours de l’année (en M€)
 
 | Mouvements sur crédits gelés | P 224 HT2 › AE | P 224 HT2 › CP | P 224 T2 › AE | P 224 T2 › CP | P 131 › AE | P 131 › CP | P175 › AE | P175 › CP | P175 › CP | AE | Total › Mission › Culture | Total › Mission › Culture › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -476,9 +472,9 @@ Tableau n° 2 : Évolution de la réserve de précaution au cours de l’année 
 | Dégel de fin de gestion | -3,6 | -3,6 |  |  |  |  |  |  |  |  | -3,6 | -3,6 |
 | Annulation crédits LFR | -13,5 | -13,3 | -10,0 | -10,0 |  |  |  |  |  |  | -23,6 | -23,3 |
 | Total | 0 | 0 | -6,7 | -6,7 | 0 | 0 | 0 |  | 0 |  | -6,7 | -6,7 |
-<!-- /tableau -->
 
-Source : ministère de la Culture – retraitement Cour des comptes.
+- **Source** : ministère de la Culture – retraitement Cour des comptes.
+<!-- /tableau -->
 
 Pour le programme 131 « Création », la ventilation de la réserve de précaution, d’un montant initial de 28 244 550 € en AE, 27 142 401 € en CP était la suivante :
 
@@ -700,10 +696,8 @@ Ces soldes positifs constituent un renversement de tendance par rapport aux ann�
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-###### Tableau n° 3 : Crédits votés en LFI et crédits disponibles (en M€)
-
 <!-- tableau id=p034-t197 pages=34 -->
-Tableau n° 3 : Crédits votés en LFI et crédits disponibles (en M€)
+- **Titre** : Tableau n° 3 : Crédits votés en LFI et crédits disponibles (en M€)
 
 |  |  | AE › LFI 2020 | CP › LFI 2020 | AE › Crédits disponibles | CP › Crédits disponibles |
 | --- | --- | --- | --- | --- | --- |
@@ -738,10 +732,8 @@ Les rétablissements de crédits les plus élevés pour le programme 175 portent
 
 Vue d’ensemble
 
-###### Graphique n° 6 : Aperçu général de l’exécution 2020 (CP en M€)
-
 <!-- tableau id=p035-t243 pages=35 -->
-Graphique n° 6 : Aperçu général de l’exécution 2020 (CP en M€)
+- **Titre** : Graphique n° 6 : Aperçu général de l’exécution 2020 (CP en M€)
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -765,10 +757,8 @@ Source Chorus et RAP 2018 et 2019
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
 
-###### Tableau n° 5 : Exécution des crédits (CP, M€)
-
 <!-- tableau id=p036-t193 pages=36 -->
-Tableau n° 5 : Exécution des crédits (CP, M€)
+- **Titre** : Tableau n° 5 : Exécution des crédits (CP, M€)
 
 | CP en M€ | 2020 › P131 | 2020 › P175 | 2020 › P224 | 2020 › Total Mission Culture | 2019 › Mission Culture | 2018 › Mission Culture |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -785,10 +775,8 @@ Les crédits consommés en 2020 sont inférieurs logiquement aux crédits dispon
 
 L’exécution de 2020, marquée par la crise sanitaire confirme la tendance ininterrompue d’augmentation des crédits consommés tant en AE qu’en CP depuis 2015, après des années marquées par une tendance inverse entre 2012 et 2014.
 
-###### Tableau n° 6 : Évolution annuelle des crédits consommés entre 2014 et 2020
-
 <!-- tableau id=p036-t535 pages=36 -->
-Tableau n° 6 : Évolution annuelle des crédits consommés entre 2014 et 2020
+- **Titre** : Tableau n° 6 : Évolution annuelle des crédits consommés entre 2014 et 2020
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -803,10 +791,8 @@ Source Chorus et RAP 2018 et 2019 – retraitement Cour des comptes.
 
 ###### 1.3.1.4 Les taux d’exécution des programmes de la mission
 
-###### Tableau n° 7 : Taux d’exécution des programmes de la mission
-
 <!-- tableau id=p037-t221 pages=37 -->
-Tableau n° 7 : Taux d’exécution des programmes de la mission
+- **Titre** : Tableau n° 7 : Taux d’exécution des programmes de la mission
 
 | Programmes | Taux de consommation* › AE | Taux de consommation* › CP |
 | --- | --- | --- |
@@ -846,10 +832,8 @@ Chorus-Cour des comptes
 
 Deux titres représentent une part prépondérante des crédits consommés, les dépenses de fonctionnement (dont les SCSP des 68 opérateurs du ministère) et les dépenses d’intervention.
 
-###### Tableau n° 8 : Exécution des crédits de la mission Culture depuis 2015 en AE (y compris fonds de concours)
-
 <!-- tableau id=p038-t556 pages=38 -->
-Tableau n° 8 : Exécution des crédits de la mission Culture depuis 2015 en AE (y compris fonds de concours)
+- **Titre** : Tableau n° 8 : Exécution des crédits de la mission Culture depuis 2015 en AE (y compris fonds de concours)
 
 | AE en M€ | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | var° 2020/2019 | var° 2020/2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -859,19 +843,17 @@ Tableau n° 8 : Exécution des crédits de la mission Culture depuis 2015 en AE 
 | Titre 6 - dépenses d'intervention | 762,38 | 833,66 | 872,22 | 933,84 | 982,03 | 1113,88 | 13,43 % | 46,11 % |
 | Titre 7 - dépenses d'opérations financières | 138,14 | 146,57 | 183,17 | 212,53 | 262,56 | 186,02 | -29,15 % | 34,66 % |
 | Total | 2 588,14 | 2 729,89 | 2 908,02 | 2 975,53 | 3 120,65 | 3 160,91 | 1,29 % | 22,13 % |
-<!-- /tableau -->
 
-Source : données Chorus – retraitement Cour des comptes
+- **Source** : données Chorus – retraitement Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 39 -->
 <!-- entete-page: MISSION CULTURE 39 -->
 
 La progression de 21,6 % des crédits exécutés depuis 2015 (en CP) tient principalement à la progression rapide des crédits d’intervention et des dotations en fonds propres des opérateurs (titre 7) et des dépenses de fonctionnement.
 
-###### Tableau n° 9 : Exécution des crédits de la mission Culture depuis 2015 en CP (y compris fonds de concours)
-
 <!-- tableau id=p039-t274 pages=39 -->
-Tableau n° 9 : Exécution des crédits de la mission Culture depuis 2015 en CP (y compris fonds de concours)
+- **Titre** : Tableau n° 9 : Exécution des crédits de la mission Culture depuis 2015 en CP (y compris fonds de concours)
 
 | CP en M€ | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | var° 2020/2019 | var° 2020/2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -881,9 +863,9 @@ Tableau n° 9 : Exécution des crédits de la mission Culture depuis 2015 en CP 
 | Titre 6 - dépenses d'intervention | 788,24 | 840,53 | 870,05 | 895,07 | 935,43 | 1085,56 | 15,77% | 37,39% |
 | Titre 7 - dépenses d'opérations financières | 127,98 | 148,72 | 165,03 | 195,41 | 165,53 | 237,4 | 43,42% | 85,50% |
 | Total | 2 601,29 | 2 740,62 | 2 849,11 | 2913,01 | 2947,28 | 3163,04 | 7,32% | 21,60% |
-<!-- /tableau -->
 
-Source : Chorus et ministère de la Culture
+- **Source** : Chorus et ministère de la Culture
+<!-- /tableau -->
 
 ###### Graphique n° 8 : Les dépenses 2015-2020 de la mission par titre y compris fonds de concours (CP, en M€)
 
@@ -992,7 +974,7 @@ Source   LRF du 1er décembre 2020 – ministère de la Culture – retraitement
 ###### Tableau n° 10 : Évolution de la sous-exécution des plafonds d’ETPT
 
 <!-- tableau id=p042-t206 pages=42 -->
-2015-2020
+- **Titre** : 2015-2020
 
 | en ETPT | 2015 | 2015 | 2016 | 2016 | 2017 | 2017 | 2018 | 2018 | 2019 | 2019 | 2020 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1006,9 +988,9 @@ Source   LRF du 1er décembre 2020 – ministère de la Culture – retraitement
 |  | Hors Sauvadet | Sauvadet inclus | Hors Sauvadet | Sauvadet inclus | Hors Sauvadet | Sauvadet inclus | Hors Sauvadet | Sauvadet inclus | Hors Sauvadet | Sauvadet inclus | Hors Sauvadet | Sauvadet inclus |
 | › PE Opérateurs ( LFI) | 14 597 |  | 14 539 |  | 14 470 |  | 14 223 |  | 14 461 |  | 15 477** |  |
 | › Exécution | 14 901 |  | 13 955 |  | 13 867 |  | 13 849 |  | 13 945** |  | 14 736 |  |
-<!-- /tableau -->
 
-Source : ministère de la Culture – retraitement Cour des comptes *Écart entre plafond et exécution (plafond d’emplois+ transferts en gestion – exécution) **La sous-exécution en 2019 du plafond des opérateurs par rapport à la LFI résulte pour partie d’un mouvement retardé de délégation de gestion, ce qui s’est traduit par une augmentation du plafond autorisé en 2020.
+- **Source** : ministère de la Culture – retraitement Cour des comptes *Écart entre plafond et exécution (plafond d’emplois+ transferts en gestion – exécution) **La sous-exécution en 2019 du plafond des opérateurs par rapport à la LFI résulte pour partie d’un mouvement retardé de délégation de gestion, ce qui s’est traduit par une augmentation du plafond autorisé en 2020.
+<!-- /tableau -->
 
 Comme en 2019, il n’est pas possible à la Cour d’apprécier le respect du plafond d’emplois des opérateurs en février, cette donnée n’étant pas disponible à cette époque de l’année (voir réponse ministérielle en annexe n° 2). Le rapport annuel de performance publié en avril 2021 mentionne une sous-exécution de 741 ETPT.
 
@@ -1042,10 +1024,8 @@ relative aux lois de finances, ne peut excéder de plus de 1 % la consommation d
 
 prévue. En 2019, l’exécution était de - 63,2 ETP au lieu de - 50 ETP en LFI, en 2020, l’exécution est de - 158 ETP au lieu de – 15 en LFI :
 
-###### Tableau n° 11 : Évolution du schéma d’emplois depuis 2015
-
 <!-- tableau id=p044-t233 pages=44 -->
-Tableau n° 11 : Évolution du schéma d’emplois depuis 2015
+- **Titre** : Tableau n° 11 : Évolution du schéma d’emplois depuis 2015
 
 | Schéma d'emplois en ETP | Exécution 2015 | Exécution 2016 | Exécution 2017 | Exécution 2018 | LFI 2019 | Exécution 2019 | LFI 2020 | Exécution 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1053,16 +1033,14 @@ Tableau n° 11 : Évolution du schéma d’emplois depuis 2015
 | dont sorties pour retraite | 313 | 340 | 307,5 | 339,9 | 342 | 351,6 | 295 | 290 |
 | Entrées | 795 | 767 | 793 | 740,9 | 763 | 820,4 | 728 | 623 |
 | Variation des ETP | -50 | 4 | 3 | -110,5 | -50 | -63,2 | -15 | -146 |
-<!-- /tableau -->
 
-Source : ministère de la Culture.
+- **Source** : ministère de la Culture.
+<!-- /tableau -->
 
 La tendance déjà observée en 2019 se répète, le solde négatif porte non seulement sur les emplois administratifs dont la prévision était de - 15 ETP en LFI et exécuté à hauteur de - 30 ETP, mais également sur les autres filières dont la prévision du solde du schéma d’emplois en ETP était nulle.
 
-###### Tableau n° 12 : Exécution du solde de schéma d’emplois par filière (en ETP et ETPT)
-
 <!-- tableau id=p044-t436 pages=44 -->
-Tableau n° 12 : Exécution du solde de schéma d’emplois par filière (en ETP et ETPT)
+- **Titre** : Tableau n° 12 : Exécution du solde de schéma d’emplois par filière (en ETP et ETPT)
 
 | Filière LOLF | solde ETP LFI 2020 | Solde ETP Exécuté | Solde ETPT LFI | Solde ETPT Exécuté |
 | --- | --- | --- | --- | --- |
@@ -1073,9 +1051,9 @@ Tableau n° 12 : Exécution du solde de schéma d’emplois par filière (en ETP
 | Surveillance | 0 | -36 | -4 | -25 |
 | Scientifique | 0 | -52 | 11 | -33 |
 | Total | -15 | -146 | 2 | -125 |
-<!-- /tableau -->
 
-Source : Ministère de la Culture – Cour des comptes
+- **Source** : Ministère de la Culture – Cour des comptes
+<!-- /tableau -->
 
 Le Ministère a pris du retard dans les recrutements nouveaux, notamment sur les filières de surveillance, technique et scientifique, en raison de sessions de concours reportées ou de processus de recrutement suspendus pendant les confinements.
 
@@ -1107,10 +1085,8 @@ Les dépenses de catégorie 31 correspondent à toutes les dépenses de fonction
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
 
-###### Tableau n° 13 : Évolution des dépenses de fonctionnement entre 2015 et 2019 - cat. 31 (CP, M€).
-
 <!-- tableau id=p046-t205 pages=46 -->
-Tableau n° 13 : Évolution des dépenses de fonctionnement entre 2015 et 2019 - cat. 31 (CP, M€).
+- **Titre** : Tableau n° 13 : Évolution des dépenses de fonctionnement entre 2015 et 2019 - cat. 31 (CP, M€).
 
 |  | Exécution 2015 | Exécution 2016 | Exécution 2017 | LFI 2018 | Exécution 2018 | LFI 2019 | Exécution. 2019 | LFI 2020 | Exécution 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1145,10 +1121,8 @@ Sur le programme 224, les dépenses d’intervention progressent de 1,6 % en 202
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
 
-###### Tableau n° 14 : Évolution des dépenses d’intervention entre 2015 et 2020 (CP, M€)
-
 <!-- tableau id=p048-t257 pages=48 -->
-Tableau n° 14 : Évolution des dépenses d’intervention entre 2015 et 2020 (CP, M€)
+- **Titre** : Tableau n° 14 : Évolution des dépenses d’intervention entre 2015 et 2020 (CP, M€)
 
 | En M€ | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | Variation 2020/2019 | Variation 2020/2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1156,23 +1130,21 @@ Tableau n° 14 : Évolution des dépenses d’intervention entre 2015 et 2020 (C
 | Programme 131 | 433,2 | 426,5 | 440,2 | 440,2 | 445,3 | 581,22 | 30,5% | 34,2% |
 | Programme 224 | 173,6 | 192,7 | 203,7 | 235,5 | 238,2 | 271,16 | 1,1% | 56,2% |
 | Mission Culture | 788,2 | 840,5 | 870,0 | 895,1 | 903,6 | 1 083 | 19,8% | 37,4% |
+
+- **Source** : ministère de la Culture retraitement Cour des comptes et RAP 2020
 <!-- /tableau -->
 
-Source : ministère de la Culture retraitement Cour des comptes et RAP 2020
-
-###### Tableau n° 15 : Composantes des dépenses d’intervention (CP exécutés en M€)
-
 <!-- tableau id=p048-t440 pages=48 -->
-Tableau n° 15 : Composantes des dépenses d’intervention (CP exécutés en M€)
+- **Titre** : Tableau n° 15 : Composantes des dépenses d’intervention (CP exécutés en M€)
 
 | Catégorie | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses de guichet | 30,14 | 0,00 | 35,68 | 25,65 | 35,55 | 83,13 |
 | Dépenses discrétionnaires | 758,10 | 840,53 | 834,37 | 869,43 | 899,88 | 999,86 |
 | Total des dépenses d'intervention | 788,24 | 840,53 | 870,05 | 895,07 | 935,43 | 1 082,99 |
-<!-- /tableau -->
 
-Source : ministère de la Culture et RAP 2020
+- **Source** : ministère de la Culture et RAP 2020
+<!-- /tableau -->
 
 La présentation retenue par le ministère ne classe pas le Pass Culture parmi les dépenses de guichet en raison des modalités de leur exécution (subvention à la société du Pass Culture). En revanche, les 10 M€ attribués aux fonds d’urgence des artistes et intermittents du spectacle, via les crédits de « soutien à l’emploi et accompagnement professionnels des artistes » relèvent de dépenses de guichet tout comme le FONPEPS, ou la compensation de la CSG des artistes-auteurs. Pour plus de détails, cf. annexe n°6.
 
@@ -1185,10 +1157,8 @@ On note également une progression importante en 2020 des dépenses discrétionn
 
 Les investissements conduits par le ministère et ses opérateurs peuvent être portés par des crédits de titre 5, mais également par des crédits de titre 6 (subventions en investissement versées par les services déconcentrés DRAC pour la restauration de monuments historiques n’appartenant pas à l’État) et, surtout, par des crédits de titre 7 (subventions d’investissement sous forme de dotations en fonds propres aux opérateurs). Les dépenses d’investissement ont pâti de la crise sanitaire. Des travaux ont été retardés en raison des deux confinements, en particulier le premier pendant lequel les chantiers ont été interrompus.
 
-###### Tableau n° 16 : Exécution 2020 de l’investissement (T5 et T7)
-
 <!-- tableau id=p049-t348 pages=49 -->
-Tableau n° 16 : Exécution 2020 de l’investissement (T5 et T7)
+- **Titre** : Tableau n° 16 : Exécution 2020 de l’investissement (T5 et T7)
 
 |  | AE en M€ | CP en M€ |
 | --- | --- | --- |
@@ -1208,9 +1178,9 @@ Tableau n° 16 : Exécution 2020 de l’investissement (T5 et T7)
 | Total mission Culture exécution | 297 | 353,1 |
 | dont T5 | 110,9 | 115,6 |
 | dont T7 | 185,9 | 237,5 |
-<!-- /tableau -->
 
-Source : ministère de la Culture et PAP 2020
+- **Source** : ministère de la Culture et PAP 2020
+<!-- /tableau -->
 
 L’examen de l’exécution du titre 5 permet de confirmer une tendance déjà notée les années antérieures : les dépenses d’investissement direct par le Ministère de la Culture ont tendance à être sous-exécutées, d’autant plus que la LFI n’intègre pas par définition les fonds de concours et attributions de produits apparus en gestion mais retient une estimation basse de ceux-ci.
 
@@ -1234,10 +1204,8 @@ Avec l’adoption en décembre 2020 du schéma directeur relatif au Centre natio
 
 Pour plus de détails sur l’avancement des grands travaux, cf. annexe 7.
 
-###### Tableau n° 17 : Programmation des grands travaux (>20 M€ HT)
-
 <!-- tableau id=p051-t388 pages=51 -->
-Tableau n° 17 : Programmation des grands travaux (>20 M€ HT)
+- **Titre** : Tableau n° 17 : Programmation des grands travaux (>20 M€ HT)
 
 | Opération | Prog. | Année début | Année fin | Coût global en M€ | Coût MC (hors EP) |  | Exécuté avant › 2020 › AE | Exécuté avant › 2020 | Exécuté avant › 2020 › CP | Exécuté 2020 | Exécuté 2020 › AE | Exécuté 2020 | Exécuté 2020 › CP |  | Crédits restant à mobiliser après 2020 › AE | Crédits restant à mobiliser après 2020 | Crédits restant à mobiliser après 2020 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1273,9 +1241,9 @@ Tableau n° 17 : Programmation des grands travaux (>20 M€ HT)
 | Traitement des façades CND | 131 | 2017 | 2019 | 20,00 | 20,00 | 2,00 | 0,25 |  |  | 18,00 | 19,75 |
 | Centre national d'art et de culture (CNAC-GP) | 175 | 2023 | 2026 | 210,00 | 209,00 | 14,91 | 14,91 | 3,75 | 3,75 | 191,35 | 190,35 |
 | TOTAL |  |  |  | 1489,14 | 1031,89 | 571,03 | 353,27 | 29,64 | 64,43 | 432,22 | 614,20 |
-<!-- /tableau -->
 
-Source : ministère de la Culture – retraitement Cour des comptes
+- **Source** : ministère de la Culture – retraitement Cour des comptes
+<!-- /tableau -->
 
 Le secrétariat général estime que « sa gouvernance immobilière » est un objectif central qui fait l’objet d’une préoccupation constante. Il précise que beaucoup de travaux arriveront à maturité entre 2020 et 2035, faisant aboutir des réflexions déjà anciennes comme celles qui ont prévalu à l’élaboration du schéma directeur de Versailles.
 
@@ -1315,10 +1283,8 @@ Aucune autre dépense 2021 n’a été anticipée et financée en 2020 sur les p
 
 ###### 1.4.1.2 Les charges à payer (CAP)
 
-###### Tableau n° 18 : Les charges à payer en fin d’exercice de 2012 à 2020 (en M€)
-
 <!-- tableau id=p054-t298 pages=54 -->
-Tableau n° 18 : Les charges à payer en fin d’exercice de 2012 à 2020 (en M€)
+- **Titre** : Tableau n° 18 : Les charges à payer en fin d’exercice de 2012 à 2020 (en M€)
 
 | montants des dépenses obligatoires transmis par l'AIFE | Fin 2012 | Fin 2013 | Fin 2014 | Fin 2015 | Fin 2016 | Fin 2017 | Fin 2018 | Fin 2019 | Fin 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1328,9 +1294,9 @@ Tableau n° 18 : Les charges à payer en fin d’exercice de 2012 à 2020 (en M�
 | Mission Culture | 44,10 | 18,82 | 29,21 | 24,58 | 20,72 | 12,88 | 15,73 | 13,66 | 22,11 |
 | › Central | 6,98 | 4,21 | 16,56 | 15,36 | 9,29 | 2,61 | 4,63 | 3,50 | 6,2 |
 | › Déconcentré | 37,12 | 16,81 | 12,65 | 9,22 | 12,67 | 10,27 | 11,1 | 10,16 | 15,9 |
-<!-- /tableau -->
 
-Source : ministère de la Culture
+- **Source** : ministère de la Culture
+<!-- /tableau -->
 
 Les charges à payer de la mission Culture correspondent aux futures dépenses dont le service fait a été constaté au 31/12/2020 mais pour lesquelles la demande de paiement n’a pas encore été enregistrée par le comptable à cette date et devront être payées sur l’exercice 2021. Fin 2020 les charges à payer s’établissent à 22,1 M€.
 
@@ -1339,10 +1305,8 @@ Les charges à payer de la mission Culture correspondent aux futures dépenses d
 <!-- p. 55 -->
 <!-- entete-page: MISSION CULTURE 55 -->
 
-###### Tableau n° 19 : Évolution des restes à payer en fin d’exercice de 2014 à 2020 (AE en M€)
-
 <!-- tableau id=p055-t206 pages=55 -->
-Tableau n° 19 : Évolution des restes à payer en fin d’exercice de 2014 à 2020 (AE en M€)
+- **Titre** : Tableau n° 19 : Évolution des restes à payer en fin d’exercice de 2014 à 2020 (AE en M€)
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1350,9 +1314,9 @@ Tableau n° 19 : Évolution des restes à payer en fin d’exercice de 2014 à 2
 | Programme 131 | 79,23 | 61,15 | 55,8 | 52,09 | 106,58 | 117,75 | 137,84 |
 | Programme 224 | 62,75 | 73,08 | 54,13 | 59,47 | 65,57 | 111,25 | 109,75 |
 | Mission Culture | 718,78 | 705,37 | 694,83 | 750,31 | 808,43 | 981,52 | 980,05 |
-<!-- /tableau -->
 
-Source : ministère de la Culture – restitution Chorus INF-BUD-42 « État des restes à payer (04/01/2021) ».
+- **Source** : ministère de la Culture – restitution Chorus INF-BUD-42 « État des restes à payer (04/01/2021) ».
+<!-- /tableau -->
 
 Fin 2020, les restes à payer (RAP)27qui correspondent au solde des engagements (AE) n’ayant pas donné lieu à consommation de crédits de paiements au 31 décembre sont estimés à 980,05 M€, soit un niveau identique à celui de fin 2019. La hausse de l’agrégat observée depuis 2016 traduit la reprise des grands chantiers patrimoniaux, en effet pour l’essentiel les restes à payer sont constitués d’engagements anciens du P175 qui représentent entre 2/3 et 3/4 du total annuel depuis 2011.
 
@@ -1427,10 +1391,8 @@ Pour l’essentiel cependant la différence résulte majoritairement des mesures
 
 Le ministère a été sollicité afin de mener le travail de comparaison à périmètre constant, mais a estimé ne pas être en mesure de fournir une reconstitution fiable.
 
-###### Tableau n° 20 : Différences constatées entre LPFP et exécution 2020
-
 <!-- tableau id=p059-t245 pages=59 -->
-Tableau n° 20 : Différences constatées entre LPFP et exécution 2020
+- **Titre** : Tableau n° 20 : Différences constatées entre LPFP et exécution 2020
 
 | en M€ › Programme | Annuité 2020 de la LPFP 2018-2022 › AE | Annuité 2020 de la LPFP 2018-2022 › CP | Transferts PLF 2020 › AE | Transferts PLF 2020 › CP | Amendements 2020 › AE | Amendements 2020 › CP | LFI 2020 › AE | LFI 2020 › CP | Exécution 2020 (y compris fonds de concours) › AE | Exécution 2020 (y compris fonds de concours) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1439,9 +1401,9 @@ Tableau n° 20 : Différences constatées entre LPFP et exécution 2020
 | "Transmission savoirs et démocratisation de la culture" P224 | 648,93 | 583,74 | -41,45 | -41,3 | -5,96 | -5,96 | 508,75 | 502,78 | 502,69 | 504,89 |
 | P224 - Dépenses de personnel | 709,71 | 709,71 | -61,93 | -61,93 |  |  | 661,07 | 661,07 | 650,62 | 650,62 |
 | Mission Culture | 3 024,85 | 2 976,77 | -3,69 | -3,35 | 2,04 | 2,04 | 2 994,72 | 2 961,18 | 3 161,44 | 3 161,62 |
-<!-- /tableau -->
 
-Source : ministère de la Culture – retraitement Cour des comptes.
+- **Source** : ministère de la Culture – retraitement Cour des comptes.
+<!-- /tableau -->
 
 ###### 1.4.2.2 Les évolutions de périmètre au PLF 2021
 
@@ -1531,7 +1493,7 @@ Les données d’atterrissage en trésorerie des différents opérateurs ne sero
 ###### Tableau n° 21 : Besoins de trésorerie des principaux opérateurs du Patrimoine en situation critique dès la fin 2020 (LFR 3)
 
 <!-- tableau id=p065-t259 pages=65 -->
-Arbitrage
+- **Titre** : Arbitrage
 
 | M€ › PPI) 1 | Trésorerie au 31/12/2019 › PPI) 1 | dont Niveau de trésorerie prudentielle (1 mois) › PPI) 1 | dont trésorerie fléchée (provisions, réserves, › PPI) 1 | Dépenses 2019 (hors invest) › 4 = 1 + 2 + 2 3 3 | Variation de trésorerie prévue au BI 2020 › 4 = 1 + 2 + 2 3 3 | Impact crise Covid › 4 = 1 + 2 + 2 3 3 | Trésorerie prev. au 31/12/2020 › 4 = 1 + 2 + 2 3 3 | Niveau de trésorerie prudentielle (45 jours) | Besoins additionnels en gestion 2020 | Tréso. au 31/12/2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1541,9 +1503,9 @@ Arbitrage
 | INRAP | 22 | 13,2 | 22,2 | 157,8 | 5,8 | -22,5 | 5,2 | 19,7 | 14,5 | 19,7 |
 | Centre Pompidou | 32,2 | 9,1 | 29,6 | 109,6 | -9,9 | -17,6 | 4,7 | 13,7 | 9 | 13,7 |
 | Sous-total P175 Patrimoines | 143,9 | 37,9 | 91,9 | 455,2 | -25,4 | -133,6 | 14,5 | 56,9 | 42,4 | 56,9 |
-<!-- /tableau -->
 
-Source : Direction du budget
+- **Source** : Direction du budget
+<!-- /tableau -->
 
 Pour 2021, le ministère répond qu’en « l’absence de perspectives de réouverture à court terme, des mesures de soutien à la trésorerie des établissements pourront intervenir. Ces dernières sont déterminées en concertation avec le ministère de l’économie, des finances et de la relance et les services du Premier ministre ».
 
@@ -1578,7 +1540,7 @@ Les grands opérateurs du spectacle vivant ont également souffert de la chute d
 ###### Tableau n° 22 : Besoins de trésorerie des opérateurs de la création en situation critique dès la fin 2020 (en LFR3)
 
 <!-- tableau id=p067-t350 pages=67 -->
-Arbitrage
+- **Titre** : Arbitrage
 
 | M€ | Trésorerie au 31/12/2019 | dont Niveau de trésorerie prudentielle (1 mois) | dont trésorerie fléchée (provisions, réserves, | Dépenses 2019 (hors invest)* | Variation de trésorerie prévue au BI 2020 | Impact crise Covid | Trésorerie prev. au 31/12/2020 | Niveau de trésorerie prudentielle (45 jours) | Besoins additionnels en gestion 2020 | Tréso au 31/12/2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1589,9 +1551,9 @@ Arbitrage
 | Caisse de retraite de la Comédie française |  | 0,5 |  | 6,2 |  |  | 0,3 | 0,8 | 0,5 | 0,8 |
 | Caisse de retraite de l'Opéra de Paris |  | 2,5 |  | 30 |  |  | 0,5 | 3,8 | 3,2 | 3,8 |
 | Sous-total P131 Création | 20,3 | 13,5 | 2,9 | 161,3 | -2,0 |  | 7,2 | 20,2 | 13 | 20,2 |
-<!-- /tableau -->
 
-Source : Direction du Budget
+- **Source** : Direction du Budget
+<!-- /tableau -->
 
 L’Opéra National de Paris illustre les difficultés des opérateurs dont l’équilibre économique est fortement dépendant des recettes de billetterie. Cet opérateur a abordé l’année 2020 dans un contexte de crise sociale sans précédent liée à la réforme des retraites. L’effet conjugué des annulations de représentations en raison du mouvement social et de la crise sanitaire a affecté ses perspectives de recettes de billetterie en 2020 (10 M€ en budget rectificatif 3 de l’établissement au lieu de 73,2 M€). Pour mémoire, la subvention pour charges de services public de l’État était de 97,2 M€ en 2020.
 
@@ -1842,10 +1804,8 @@ L’Établissement Public chargé de la conservation et de Restauration de la ca
 <!-- p. 81 -->
 <!-- entete-page: MISSION CULTURE 81 -->
 
-###### Tableau n° 23 : Évolution des moyens alloués aux Opérateurs de la mission Culture, à périmètre courant (CP en M€)
-
 <!-- tableau id=p081-t206 pages=81 -->
-Tableau n° 23 : Évolution des moyens alloués aux Opérateurs de la mission Culture, à périmètre courant (CP en M€)
+- **Titre** : Tableau n° 23 : Évolution des moyens alloués aux Opérateurs de la mission Culture, à périmètre courant (CP en M€)
 
 | Tous opérateurs de la mission | Exécution › 2015 | Exécution › 2016 | Exécution › 2017 | Exécution › 2018 | Exécution › 2019 | Exécution › 2020 | variation › 20/19 | variation › 20/15 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1946,10 +1906,8 @@ Pour les trois programmes Patrimoines, Création et Transmission des Savoirs et 
 
 Dès 2021, le plan de relance prévoit le versement de la totalité des AE et de 572,6 M€ de crédits de paiement (dont 236,75 M€ pour des dépenses d’investissement). Le ministère de la Culture, interrogé sur la méthodologie retenue pour l’élaboration du plan de relance n’a pas apporté de réponse dans le temps imparti pour l’instruction de la présente note.
 
-###### Tableau n° 24 : Le plan de relance (champ de la mission Culture)
-
 <!-- tableau id=p084-t286 pages=84-85 -->
-Tableau n° 24 : Le plan de relance (champ de la mission Culture)
+- **Titre** : Tableau n° 24 : Le plan de relance (champ de la mission Culture)
 
 | Programme 2020 d'origine | Intitulé de la mesure financée par le programme P 363 Compétitivité | AE 2021 | CP 2021 | CP 2022 | CP 2023 | AE 2020-2023 | CP 2020-2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1983,10 +1941,8 @@ Le ministère interrogé sur le circuit de la dépense, précise que « le contr
 
 L’annexe 4 de la convention précise la liste prévisionnelle des organismes recevant des dotations du plan de relance depuis le BOP 0363-CMCC (la dénomination du BOP créé pour ce plan). Il s’agit du détail des crédits accordés aux opérateurs mentionnés dans le tableau n°25. Ce tableau ne comprend pas les crédits d’intervention (T6).
 
-###### Tableau n° 25 : Détail des dotations aux opérateurs de la mission Culture (CP, M€) prévues par le plan de relance en 2021
-
 <!-- tableau id=p085-t537 pages=85-86 -->
-Tableau n° 25 : Détail des dotations aux opérateurs de la mission Culture (CP, M€) prévues par le plan de relance en 2021
+- **Titre** : Tableau n° 25 : Détail des dotations aux opérateurs de la mission Culture (CP, M€) prévues par le plan de relance en 2021
 
 |  | 2021 - fonctionnement | 2021 - investissement | TOTAL 2021 |
 | --- | --- | --- | --- |
@@ -2095,7 +2051,7 @@ Annexe 10 - Dépenses fiscales relevant à titre principal de la Mission Culture
 #### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
 
 <!-- tableau id=p091-t252 pages=91 -->
-Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
+- **Titre** : Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
 
 | n° Reco. | Libellé recommandation | Observation de l'administration | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- |
@@ -2163,10 +2119,8 @@ administrations, notamment au regard des buts initiaux poursuivis par le législ
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
 
-#### Annexe n° 3 : Programmation et exécution des crédits en 2020
-
 <!-- tableau id=p098-t217 pages=98 -->
-Annexe n° 3 : Programmation et exécution des crédits en 2020
+- **Titre** : Annexe n° 3 : Programmation et exécution des crédits en 2020
 
 | En € | Programme 131 › AE | Programme 131 › CP | Programme 175 › AE | Programme 175 › CP | Programme 224 › AE | Programme 224 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2193,10 +2147,8 @@ Annexe n° 3 : Programmation et exécution des crédits en 2020
 <!-- p. 99 -->
 <!-- entete-page: MISSION CULTURE 99 -->
 
-#### Annexe n° 4 : Mouvements de transferts du titre 2
-
 <!-- tableau id=p099-t202 pages=99 -->
-Annexe n° 4 : Mouvements de transferts du titre 2
+- **Titre** : Annexe n° 4 : Mouvements de transferts du titre 2
 
 | Gestion 2020 | + | T2 › AE=CP | T2 › AE=CP | AE=CP | Dont T2 hors CAS › AE=CP | Don t T2 CAS › AE= › CP | Justification |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2238,9 +2190,9 @@ Annexe n° 4 : Mouvements de transferts du titre 2
 | › Transfert CNSMDL (Fongibilité asymétrique) | -10 000 € | -10 000 € | -10 000 € |  | Fongibilité asymétrique au profit de l’établissement public du Conservatoire national supérieur de musique et de danse de Lyon, au titre de l’accompagnement de la mise en œuvre du plan de rattrapage indemnitaire. |
 | › Total crédits ouverts |  |  | 461 291 374 € |  |  |
 | › | 650 621 843 € | 650 621 843€ |  | 189 330 469 € |  |
-<!-- /tableau -->
 
-Source : ministère de la Culture
+- **Source** : ministère de la Culture
+<!-- /tableau -->
 
 <!-- p. 101 -->
 <!-- entete-page: MISSION CULTURE 101 -->
@@ -2250,7 +2202,7 @@ Source : ministère de la Culture
 Note transmise par le ministère de la Culture
 
 <!-- tableau id=p101-t261 pages=101 -->
-L’enveloppe de crédits disponibles en 2020 pour le financement des mesures catégorielles s’élevait à 8,37 M€. Les principales mesures sont présentées ci-dessous :
+- **Titre** : L’enveloppe de crédits disponibles en 2020 pour le financement des mesures catégorielles s’élevait à 8,37 M€. Les principales mesures sont présentées ci-dessous :
 
 | Intitulé de la mesure | Intitulé de la mesure | Intitulé de la mesure | Catégorie et corps concernés | Coût 2020 |
 | --- | --- | --- | --- | --- |
@@ -2276,7 +2228,7 @@ L’enveloppe de crédits disponibles en 2020 pour le financement des mesures ca
 #### Annexe n° 6 : Dépenses d’intervention 2020 par catégories (CP, en M€)
 
 <!-- tableau id=p102-t219 pages=102 -->
-Tableau transmis par le ministère de la Culture
+- **Titre** : Tableau transmis par le ministère de la Culture
 
 | Catégorie | Dispositifs | Bénéficiaires | Montant 2020 |
 | --- | --- | --- | --- |
@@ -2800,10 +2752,8 @@ ASA, d’augmentation des moyens CDD dans le cadre de la reprise et de mesures s
 <!-- p. 126 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
 
-#### Annexe n° 10 : Dépenses fiscales 2020 relevant à titre principal de la Mission Culture
-
 <!-- tableau id=p126-t216 pages=126 -->
-Annexe n° 10 : Dépenses fiscales 2020 relevant à titre principal de la Mission Culture
+- **Titre** : Annexe n° 10 : Dépenses fiscales 2020 relevant à titre principal de la Mission Culture
 
 | numéro | libellé législatif | Prévision Exécution 2019 PLF 2021 | Prévision Exécution 2020 PLF 2020 (M€) | Prévision Exécution 2020 PLF 2021 (M€) | catégorie de bénéficiaires | Nombre de bénéficiaires | Montant moyen |
 | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -903,18 +903,16 @@ UNE PROTECTION SIGNIFICATIVE, AU PRIX D’UNE DÉPENSE BUDGÉTAIRE ÉLEVÉE
 
 63
 
-###### Tableau n° 1 : effet des mesures sur la facture et le taux d’effort énergétique moyens
-
 <!-- tableau id=p063-t206 pages=63 -->
-Tableau n° 1 : effet des mesures sur la facture et le taux d’effort énergétique moyens
+- **Titre** : Tableau n° 1 : effet des mesures sur la facture et le taux d’effort énergétique moyens
 
 |  | Hausse 2022 de la facture énergétique moyenne TTC | Hausse 2022 du taux d’effort énergétique moyen |
 | --- | --- | --- |
 | Scénario sans mesures | \+ 1 190 € (+ 41 %) | \+ 2,8 pts |
 | › Scénario avec mesures | \+ 680 € (+ 24 %) | \+ 1,6 pts |
-<!-- /tableau -->
 
-Source : Commissariat général au développement durable (CGDD). Ces estimations sont faites à volume de consommation 2019, sans tenir compte des baisses de consommation enregistrées en 2022. En ce qui concerne le prix du gaz, elles sont fondées sur les TRVg, sans tenir compte de la proportion de contrats à prix fixes ni de la situation spécifique des ménages en habitat collectif (copropriétés ou logements sociaux).
+- **Source** : Commissariat général au développement durable (CGDD). Ces estimations sont faites à volume de consommation 2019, sans tenir compte des baisses de consommation enregistrées en 2022. En ce qui concerne le prix du gaz, elles sont fondées sur les TRVg, sans tenir compte de la proportion de contrats à prix fixes ni de la situation spécifique des ménages en habitat collectif (copropriétés ou logements sociaux).
+<!-- /tableau -->
 
 L’Observatoire français des conjonctures économiques (OFCE) parvient à un ordre de grandeur comparable46 : pour lui, sans le bouclier tarifaire et la remise à la pompe, la perte de pouvoir d’achat immédiate aurait été de l’ordre de 1 310 € par ménage en 2022.
 
@@ -1197,10 +1195,8 @@ Au titre de 2023, les dernières estimations de la CRE concluent à un reverseme
 
 La CRE anticipe également des charges de service public de l’énergie (SPE) négatives au titre de 2024, en raison de la persistance de prix de l’électricité élevés, si bien que sur la période 2022-2024, le cumul des charges de services public de l’énergie au périmètre des énergies renouvelables (EnR) électriques et des moyens thermiques en métropole se traduirait par des recettes nettes pour l’État à hauteur de 8,8 Md€. Si on compare ces évaluations actuelles aux charges de SPE anticipables avant crise pour la période 2021-2024 (cf. annexe n°14), il en ressort un moindre besoin de financement cumulé de 28,5 Md€.
 
-###### Tableau n° 2 : moindres besoins de financement sur les charges de SPE classiques
-
 <!-- tableau id=p081-t531 pages=81 -->
-Tableau n° 2 : moindres besoins de financement sur les charges de SPE classiques
+- **Titre** : Tableau n° 2 : moindres besoins de financement sur les charges de SPE classiques
 
 | M€ | 2021 | 2022 | 2023 (p) | 2024 (p) | cumul |
 | --- | --- | --- | --- | --- | --- |
@@ -1214,7 +1210,7 @@ Tableau n° 2 : moindres besoins de financement sur les charges de SPE classique
 | Charges évaluées par la CRE * | 2 291 | 2 658 | 2 622 | 2 406 |  |
 | Écart aux anticipations d’avant crise * | \+ 145 | \+ 360 | \+ 300 | \+ 100 | \+ 905 |
 
-* inclut l’impact du bouclier tarifaire électricité dans les ZNI : sans bouclier tarifaire, les charges de SPE au titre des ZNI auraient été inférieures d’environ 1,3 Md€ en 2023. Source : Cour des comptes d’après données CRE et hypothèses propres sur le scénario contrefactuel b) Des surcroîts de recettes liées aux enchères de quotas carbone neutralisés par le coût des compensations aux électro-intensifs
+- **Note** : * inclut l’impact du bouclier tarifaire électricité dans les ZNI : sans bouclier tarifaire, les charges de SPE au titre des ZNI auraient été inférieures d’environ 1,3 Md€ en 2023. Source : Cour des comptes d’après données CRE et hypothèses propres sur le scénario contrefactuel b) Des surcroîts de recettes liées aux enchères de quotas carbone neutralisés par le coût des compensations aux électro-intensifs
 <!-- /tableau -->
 
 <!-- p. 82 -->
@@ -1290,10 +1286,8 @@ La contribution temporaire de solidarité (CTS)77 est un prélèvement fiscal ex
 
 Au total, l’addition des coûts bruts des différentes mesures pour le budget de l’État et des sources de financement que l’on peut y associer, qu’elles soient spontanées ou issus de mesures adoptées pour l’occasion, laisseraient un besoin de financement net de plus de 36 Md€.
 
-###### Tableau n° 3 : synthèse des impacts budgétaires associés aux mesures exceptionnelles
-
 <!-- tableau id=p086-t375 pages=86 -->
-Tableau n° 3 : synthèse des impacts budgétaires associés aux mesures exceptionnelles
+- **Titre** : Tableau n° 3 : synthèse des impacts budgétaires associés aux mesures exceptionnelles
 
 |  | 2021 | 2022 | 2023 | 2024 | cumul |
 | --- | --- | --- | --- | --- | --- |
@@ -1304,7 +1298,7 @@ Tableau n° 3 : synthèse des impacts budgétaires associés aux mesures excepti
 | Recettes de la CTS |  | - 200 |  |  | - 200 |
 | Besoin de financement net | - 1 043 | 14 931 | 23 084 | - 573 | 36 398 |
 
-* le rendement de la CRI telle que prolongée par la LFI 2024 (cf. infra) n’a pas été estimé. Note de lecture : les totaux sont justes aux arrondis près. Source : Cour des comptes d’après données des administrations et organismes concernés
+- **Note** : * le rendement de la CRI telle que prolongée par la LFI 2024 (cf. infra) n’a pas été estimé. Note de lecture : les totaux sont justes aux arrondis près. Source : Cour des comptes d’après données des administrations et organismes concernés
 <!-- /tableau -->
 
 Encore peut-on discuter le fait de considérer que les moindres charges de service public de l’énergie ou la hausse des redevances hydroélectriques seraient intégralement à associer aux mesures exceptionnelles, plutôt qu’à considérer comme de simples effets des hausses de prix de gros, au même titre que, de manière certes plus indirecte, les hausses de dépenses supportées par l’État sur différents postes à raison des prix de l’énergie et de l’inflation induite, qui, elles, ne sont pas intégrées dans ce décompte. Par ailleurs, ce bilan ne tient pas compte des effets qu’auraient induits indirectement les mesures de soutien sur le niveau des recettes fiscales nettes de l’État, à la hausse par l’impact positif qu’elles auraient eu sur la croissance en volume du PIB (cf. supra),  ; à la baisse en raison de la réduction de l’inflation globale et donc de la valeur du PIB.
@@ -1800,10 +1794,8 @@ Source : Commission européenne
 
 Selon les données utilisées par la Commission, la France se distingue de la moyenne des États-membres par un recours nettement plus important aux mesures de baisse de prix non ciblées (près de 90 % en 2022 comme en 2023), les mesures de soutien au revenu étant beaucoup moins utilisées (8 %) mais toutes ciblées. Néanmoins, la part importante des mesures de soutien au revenu, à l’échelle de l’UE, résulte en partie du classement de 85 % du soutien public allemand 2023 en mesures non ciblées en faveur du revenu, incluant les « freins » électriques et gaziers mis en place en 2023, alors qu’ils visent à caper les prix payés par les consommateurs. Sous cette réserve, la France ne serait pas si éloignée des choix majoritairement opérés par les États-membres pour calibrer leurs soutiens.
 
-###### Tableau n° 4 : répartition du coût des mesures de soutien public pour chaque État-membre selon les types d’aides
-
 <!-- tableau id=p125-t355 pages=125-126 -->
-Tableau n° 4 : répartition du coût des mesures de soutien public pour chaque État-membre selon les types d’aides
+- **Titre** : Tableau n° 4 : répartition du coût des mesures de soutien public pour chaque État-membre selon les types d’aides
 
 |  | Impact budgétaire net en 2022 En % du PIB | Mesures de réduction de prix › Non ciblées › Part du soutien total (somme = 100%) | Mesures de réduction de prix › Ciblées › Part du soutien total (somme = 100%) | Mesures de soutien au revenu › Non ciblées › Part du soutien total (somme = 100%) | Mesures de soutien au revenu › Ciblées › Part du soutien total (somme = 100%) | Total ciblé |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2116,10 +2108,8 @@ C’est ce même règlement qui prévoit la mise en œuvre par les États membre
 <!-- p. 141 -->
 <!-- entete-page: ANNEXES 141 -->
 
-### Annexe n° 4 : synthèse provisoire des coûts pour l’État des mesures exceptionnelles
-
 <!-- tableau id=p141-t223 pages=141-142 -->
-Annexe n° 4 : synthèse provisoire des coûts pour l’État des mesures exceptionnelles
+- **Titre** : Annexe n° 4 : synthèse provisoire des coûts pour l’État des mesures exceptionnelles
 
 |  | Coût au titre de chaque année › 2021 | Coût au titre de chaque année › 2022 | Coût au titre de chaque année › 2023 | Coût au titre de chaque année › 2024 | Cumul | Commentaires › Avec une fixation à 21 €/MWh |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2184,10 +2174,8 @@ Note de lecture : les coûts sont millésimés selon l’année de consommation 
 <!-- p. 143 -->
 <!-- entete-page: ANNEXES 143 -->
 
-### Annexe n° 5 : synthèse provisoire des coûts budgétaires des mesures
-
 <!-- tableau id=p143-t223 pages=143-144 -->
-Annexe n° 5 : synthèse provisoire des coûts budgétaires des mesures
+- **Titre** : Annexe n° 5 : synthèse provisoire des coûts budgétaires des mesures
 
 |  | Exécution budgétaire › 2021 | Exécution budgétaire › 2022 | Prévisions d'exécution › 2023 | Prévisions d'exécution › 2024 |
 | --- | --- | --- | --- | --- |
@@ -2342,10 +2330,8 @@ Source : DGCCRF
 
 De son côté, la DGEC a effectué des contrôles dans 180 stations lors des premiers jours du dispositif, par l’intermédiaire des directions régionales de l’environnement, de l’aménagement et du logement (DREAL). Entre le 31 mars et le 1er avril 2022, elle a constaté une baisse moyenne des prix de 17 c€/l pour le gazole et de 16 c€/l pour le sp 95-e5, ce qui témoigne d’une bonne prise en compte de la remise (cf. tableau suivant).
 
-###### Tableau n° 5 : contrôle des prix par la DGEC le 1er avril 2022
-
 <!-- tableau id=p153-t279 pages=153 -->
-Tableau n° 5 : contrôle des prix par la DGEC le 1er avril 2022
+- **Titre** : Tableau n° 5 : contrôle des prix par la DGEC le 1er avril 2022
 
 |  | Gazole | sp95-e5 |
 | --- | --- | --- |
@@ -2355,9 +2341,9 @@ Tableau n° 5 : contrôle des prix par la DGEC le 1er avril 2022
 | Baisse maximale (c€/l) | 0,58 | 0,31 |
 | Pourcentage de stations n'ayant pas changé leur prix | 15% | 15% |
 | Baisse moyenne des stations appliquant une baisse (c€/l) | 0,20 | 0,19 |
-<!-- /tableau -->
 
-Source : DGEC
+- **Source** : DGEC
+<!-- /tableau -->
 
 La DGEC a ensuite effectué quotidiennement une synthèse du niveau général des prix à partir d’un panel de 100 stations-service issues du site « prix des carburants » (stations vendant au moins 500 m3 par an) et permettant de prendre en compte la diversité des territoires et des types de stations.
 
@@ -2368,18 +2354,16 @@ La DGEC a ainsi constaté des écarts moyens proches des montants de la remise T
 <!-- p. 154 -->
 <!-- entete-page: 154 COUR DES COMPTES -->
 
-###### Tableau n° 6 : écart moyen entre prix théoriques et prix réels TTC des carburants en France du 1er avril au 15 novembre 2022
-
 <!-- tableau id=p154-t210 pages=154 -->
-Tableau n° 6 : écart moyen entre prix théoriques et prix réels TTC des carburants en France du 1er avril au 15 novembre 2022
+- **Titre** : Tableau n° 6 : écart moyen entre prix théoriques et prix réels TTC des carburants en France du 1er avril au 15 novembre 2022
 
 | c€/l TTC | gazole | sp95 | sp95-e10 | SP98 | e85 | GPLc | Montant de la remise |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01/04 au 31/08 | 19 | 18 | 19 | 18 | 19 | 05 | 18 |
 | 01/09 au 15/11 | 31 | 33 | 34 | 34 | 22 | 08 | 30 |
-<!-- /tableau -->
 
-Source : DGEC
+- **Source** : DGEC
+<!-- /tableau -->
 
 La DGEC a toutefois complété cette analyse par une prise en compte des variations des coûts de transport et distribution. Cela n’aurait pas été nécessaire si ces coûts étaient restés fixes, mais ils ont connu des variations significatives en 2022 en raison de nombreux aléas économiques et politiques. Une fois pris en compte cet impact, il apparaît que les prix observés sont restés très proches de ce qu’ils auraient été avec une répercussion complète de la remise à partir des prix théoriques calculés par la DGEC (cf. graphique suivant).
 
@@ -2401,7 +2385,7 @@ Les prix de vente au détail HT de l’électricité fixés dans les contrats en
 À travers les prix HT, les fournisseurs répercutent ainsi sur leurs clients leurs coûts d’achat de l’électricité en gros auprès des producteurs ou sur les marchés, en énergie et en garanties de capacités, coûts qui peuvent varier selon le profil de consommation des clients. Hormis pour les plus gros consommateurs (dits profil C1) qui acquittent le TURPE directement auprès les gestionnaires de réseau, les fournisseurs répercutent également à leurs clients le coût du tarif d’utilisation du réseau public d’électricité (TURPE), qui varie selon la puissance et la tension de raccordement.
 
 <!-- tableau id=p155-t469 pages=155 -->
-Ramenés aux volumes d’électricité consommés, ces différentes composantes du prix de détail se répartissaient comme suit en 2021 :
+- **Titre** : Ramenés aux volumes d’électricité consommés, ces différentes composantes du prix de détail se répartissaient comme suit en 2021 :
 
 | En €/MWh | Ensemble des ménages | Ensemble des clients professionnels | Dont gros consommateurs (> 150 GWh) |
 | --- | --- | --- | --- |
@@ -2410,9 +2394,9 @@ Ramenés aux volumes d’électricité consommés, ces différentes composantes 
 | Taxes hors TVA | 36,9 | 17,8 | 1,7 |
 | Total HTVA | 165,4 | 105,7 | 66,1 |
 | TVA | 28,0 |  |  |
-<!-- /tableau -->
 
-Source : données Eurostat
+- **Source** : données Eurostat
+<!-- /tableau -->
 
 La composante approvisionnement reflète les prix auxquels les fournisseurs achètent l’électricité en gros. À ce titre, elle intègre l’accès régulé à l’électricité nucléaire historique (ARENH) au prix de 42 €/MWh pour une part dépendant des droits ARENH de leurs clients, dans la limité du plafonnement global du volume annuel d’ARENH. Cette part dépend du profil de consommation des clients finals, qui détermine le volume de droits ARENH d’un fournisseur. Les droits ARENH couvraient ainsi, jusqu’en 2023, autour de 67 % du volume de consommation annuel pour les ménages et peuvent dépasser 80 % pour les entreprises. Cependant, le plafonnement à 100 TWh des volumes globaux d’ARENH cédés annuellement aux fournisseurs conduit à écrêter les volumes attribués à chaque fournisseur dès lors que la demande globale de ces derniers excède ce plafond. Cet écrêtement réduit alors la part de consommation effectivement couverte par l’ARENH. Pour 2022, cette part aurait ainsi été d’environ 42 % pour les ménages et environ 50 % pour les entreprises, sans l’ouverture d’un guichet additionnel en mars 2022 dans le cadre des mesures exceptionnelles de soutien. Au-delà de la part ARENH, la composante d’approvisionnement traduit la stratégie d’achat et de couverture du fournisseur sur les marchés de gros ou directement auprès des producteurs, par exemple dans le cadre de contrat de long terme.
 
@@ -2430,10 +2414,8 @@ Au 30 septembre 2021, les données recueillies par la CRE sur les contrats de fo
 <!-- p. 157 -->
 <!-- entete-page: ANNEXES 157 -->
 
-###### Tableau n° 7 : répartition des différents types de contrats (en volumes de consommation)
-
 <!-- tableau id=p157-t206 pages=157 -->
-Tableau n° 7 : répartition des différents types de contrats (en volumes de consommation)
+- **Titre** : Tableau n° 7 : répartition des différents types de contrats (en volumes de consommation)
 
 |  | Sites résidentiels | Petits professionnels (puissance < 36 kVA) | Moyens et grands professionnels |
 | --- | --- | --- | --- |
@@ -2444,9 +2426,9 @@ Tableau n° 7 : répartition des différents types de contrats (en volumes de co
 | ›› Fixe un an | 1,8 % | 13,2 % | 8,5 % |
 | › Fixe deux ans ou plus | 13,5 % | 27,5 % | 40,1 % |
 | › Autres | 1,4 % | 2,8 % | 6,4 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données CRE
+- **Source** : Cour des comptes d’après données CRE
+<!-- /tableau -->
 
 Près de 80 % de la consommation des ménages, et près de 55 % de celle des petits professionnels est ainsi dirigée en termes de prix par les tarifs réglementés de vente. Ces derniers sont établis deux fois par an (en janvier et en juillet) par la CRE depuis 2015 par empilement de différentes composantes de coûts visant à refléter les conditions d’approvisionnement auxquels font face les fournisseurs d’électricité :
 
@@ -2472,10 +2454,8 @@ Pour le TRV 2023, les calculs de la CRE ont tenu compte de la forte augmentation
 <!-- p. 159 -->
 <!-- entete-page: ANNEXES 159 -->
 
-###### Tableau n° 8 : déterminants des évolutions des TRV bleus résidentiels avant et après mesures exceptionnelles sur 2021-2023 (en €/MWh)
-
 <!-- tableau id=p159-t222 pages=159 -->
-Tableau n° 8 : déterminants des évolutions des TRV bleus résidentiels avant et après mesures exceptionnelles sur 2021-2023 (en €/MWh)
+- **Titre** : Tableau n° 8 : déterminants des évolutions des TRV bleus résidentiels avant et après mesures exceptionnelles sur 2021-2023 (en €/MWh)
 
 | Bleu résidentiel | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -2503,9 +2483,9 @@ Tableau n° 8 : déterminants des évolutions des TRV bleus résidentiels avant 
 | › Marge | 3,8 | 3,8 | 3,5 |
 | › Coût de commercialisation | 11,9 | 11,5 | 13,3 |
 | › Tarif d'approvisionnement et de commercialisation | 74,4 | 106,0 | 133,9 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après délibérations de la CRE * hors augmentation de 10% du TRV effectif à partir du 1er août 2023
+- **Source** : Cour des comptes d’après délibérations de la CRE * hors augmentation de 10% du TRV effectif à partir du 1er août 2023
+<!-- /tableau -->
 
 Par rapport à ces évolutions théoriques, les mesures adoptées par le gouvernement ont permis de réduire de 32,4 €/MWh le niveau HT du TRV 2022, dont la moitié grâce à l’attribution de 20 TWh supplémentaire d’ARENH aux fournisseurs alternatifs en mars 2022, au prix de
 
@@ -2525,10 +2505,8 @@ C’est la baisse du tarif d’accise de la TICFE (- 24,7 €/MWh) qui a permis 
 <!-- p. 161 -->
 <!-- entete-page: ANNEXES 161 -->
 
-###### Tableau n° 9 : évolution des composantes des TRV bleus résidentiels théoriques et appliqués sur 2021-2023 (en €/MWh)
-
 <!-- tableau id=p161-t210 pages=161 -->
-Tableau n° 9 : évolution des composantes des TRV bleus résidentiels théoriques et appliqués sur 2021-2023 (en €/MWh)
+- **Titre** : Tableau n° 9 : évolution des composantes des TRV bleus résidentiels théoriques et appliqués sur 2021-2023 (en €/MWh)
 
 |  | 2021 S2 | théorique 2022 S1 | appliqué 2022 S1 | théorique 2022 S2 | appliqué 2022 S2 | théorique 2023 S1 | appliqué 2023 S1 | théorique 2023 S2 | appliqué 2023 S2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2541,7 +2519,7 @@ Tableau n° 9 : évolution des composantes des TRV bleus résidentiels théoriqu
 | TICFE | 32,0 | 32,0 | 7,3 | 32,5 | 7,3 | 32,5 | 1,0 | 32,5 | 1,0 |
 | total HTVA * | 171,5 | 230,0 | 179,4 | 211,3 | 179,6 | 380,6 | 205,8 | 384,4 | 226,0 |
 
-* pour le montant HTVA, la CTA est calculée de façon approchée comme 20 % du montant du TURPE. Source : Cour des comptes d’après délibérations de la CRE
+- **Note** : * pour le montant HTVA, la CTA est calculée de façon approchée comme 20 % du montant du TURPE. Source : Cour des comptes d’après délibérations de la CRE
 <!-- /tableau -->
 
 ###### L’impact sur les autres contrats de fourniture
@@ -2551,10 +2529,8 @@ Sur l’ensemble des ménages, le prix moyen HTVA de l’électricité a augment
 <!-- p. 162 -->
 <!-- entete-page: 162 COUR DES COMPTES -->
 
-###### Tableau n° 10 : évolution des prix moyens avant et après mesures sur 2021-2023 (en €/MWh)
-
 <!-- tableau id=p162-t210 pages=162 -->
-Tableau n° 10 : évolution des prix moyens avant et après mesures sur 2021-2023 (en €/MWh)
+- **Titre** : Tableau n° 10 : évolution des prix moyens avant et après mesures sur 2021-2023 (en €/MWh)
 
 |  | Tous ménages | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- |
@@ -2580,9 +2556,9 @@ Tableau n° 10 : évolution des prix moyens avant et après mesures sur 2021-202
 | avant mesures | prix HTVA | 105,7 | 167,1 | 246,0 |
 | + | composante approvisionnement et coûts commerciaux | 62,4 | 119,3 | 197,8 |
 | + | hors coûts commerciaux | 54,9 | 111,8 | 189,6 |
-<!-- /tableau -->
 
-Note : les prix moyens 2023 pour les ménages reflètent une hypothèse de TRV intégrant la hausse de 10 % opérée au 1er août 2023. * hypothèse de stabilité des prix pour les contrats non indexés sur les TRV. ** tenant compte de la hausse de 10% du TRV au 01/08/2023. *** prix sur le premier semestre 2023. Source : calculs Cour des comptes d’après données Eurostat, CRE et Insee
+- **Note** : les prix moyens 2023 pour les ménages reflètent une hypothèse de TRV intégrant la hausse de 10 % opérée au 1er août 2023. * hypothèse de stabilité des prix pour les contrats non indexés sur les TRV. ** tenant compte de la hausse de 10% du TRV au 01/08/2023. *** prix sur le premier semestre 2023. Source : calculs Cour des comptes d’après données Eurostat, CRE et Insee
+<!-- /tableau -->
 
 Pour les entreprises, ces hypothèses aboutissent à une progression moyenne prévisionnelle de 61 % sur le prix HTVA entre 2022 et 2023 après mesures. Les données mensuelles de l’indice des prix à production128 montrent pour l’instant une hausse de 64 % sur les neuf premiers mois de 2023 par rapport à 2022, qui semble confirmer cette tendance.
 
@@ -2597,10 +2573,8 @@ Pour les entreprises, ces hypothèses aboutissent à une progression moyenne pr�
 
 Comme pour l’électricité, les prix TTC du gaz payés dans le cadre des contrats entre fournisseur et clients finals comportent une composante d’approvisionnement en énergie et de couverture des coûts commerciaux des fournisseurs, une composante couvrant les coûts de stockage, transport et distribution (fixée par arrêté) et enfin des taxes : accise sur l’énergie (TICGN), CTA et TVA (cf. annexe n°13). Ramenés aux volumes consommés, ces différentes composantes se répartissait comme suit en 2021 :
 
-###### Tableau n° 11 : composantes du prix TTC du gaz
-
 <!-- tableau id=p163-t357 pages=163 -->
-Tableau n° 11 : composantes du prix TTC du gaz
+- **Titre** : Tableau n° 11 : composantes du prix TTC du gaz
 
 | En €/MWh | Ensemble des ménages | Ensemble des clients professionnels | Dont gros consommateurs (>4000 TJ) |
 | --- | --- | --- | --- |
@@ -2609,9 +2583,9 @@ Tableau n° 11 : composantes du prix TTC du gaz
 | Taxes hors TVA | 10,8 | 5,3 | 0,4 |
 | Total HTVA | 66,8 | 42,9 | 43,5 |
 | TVA | 10,7 |  |  |
-<!-- /tableau -->
 
-Source : données Eurostat
+- **Source** : données Eurostat
+<!-- /tableau -->
 
 La composante d’approvisionnement traduit la stratégie d’achat et de couverture du fournisseur sur les marchés de gros. Dans le cas d’Engie pour la fourniture des tarifs réglementés de vente (TRVg) en vigueur jusqu’au 30 juin 2023, la stratégie d’achat était reflétée par les références de prix de marché utilisées pour la révision mensuelle de la part « énergie » du TRVg. Ils répercutent ainsi directement les variations de ces prix et aurait dû connaître, sans la mise en place d’un « bouclier tarifaire », des hausses parallèles à ceux-ci.
 
@@ -2661,10 +2635,8 @@ Les autres clients finals peuvent conclure avec les fournisseurs des contrats in
 
 Le bouclier tarifaire a consisté à « geler » la part variable du TRVg à son niveau d’octobre 2021, et à compenser les fournisseurs de la différence entre la part variable « théorique » issues de l’application de la formule tarifaire et ce niveau « gelé ». Le montant unitaire de compensation a évolué comme indiqué dans le tableau ci-après.
 
-###### Tableau n° 12 : paramètres de calcul du bouclier gaz depuis octobre 2021 (en €/MWh)
-
 <!-- tableau id=p165-t351 pages=165 -->
-Tableau n° 12 : paramètres de calcul du bouclier gaz depuis octobre 2021 (en €/MWh)
+- **Titre** : Tableau n° 12 : paramètres de calcul du bouclier gaz depuis octobre 2021 (en €/MWh)
 
 |  | part variable du TRV HT de la formule tarifaire B1/du tarif de référence calculé par la CRE à partir de juillet 2023 | TRV appliqué/prix cible à partir de juillet 2023 | écarts | montant unitaire d'aide publié par la CRE |
 | --- | --- | --- | --- | --- |
@@ -2692,19 +2664,17 @@ Tableau n° 12 : paramètres de calcul du bouclier gaz depuis octobre 2021 (en �
 | juil-23 | 59,9 | 78,4 | - 18,5 |  |
 | août-23 | 61,7 | 78,4 | - 16,7 |  |
 | sept-23 | 60,1 | 78,4 | - 18,3 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données CRE
+- **Source** : Cour des comptes d’après données CRE
+<!-- /tableau -->
 
 <!-- p. 166 -->
 <!-- entete-page: 166 COUR DES COMPTES -->
 
 Cette différence étant devenue négative à partir de mai 2023, la CRE a fixé à zéro le montant unitaire de compensation pour mai et juin 2023. En pratique, les clients au TRVg et l’ensemble des ménages en contrat gaz individuels ont connu les évolutions de prix suivantes.
 
-###### Tableau n° 13 : effets du bouclier gaz sur les prix de détail payés par les ménages (en €/MWh)
-
 <!-- tableau id=p166-t267 pages=166 -->
-Tableau n° 13 : effets du bouclier gaz sur les prix de détail payés par les ménages (en €/MWh)
+- **Titre** : Tableau n° 13 : effets du bouclier gaz sur les prix de détail payés par les ménages (en €/MWh)
 
 | TRVg (B1 P2 20 MWh) | S1 2021 | S2 2021 | S1 2022 | S2 2022 | S1 2023 |
 | --- | --- | --- | --- | --- | --- |
@@ -2715,9 +2685,9 @@ Tableau n° 13 : effets du bouclier gaz sur les prix de détail payés par les m
 | prix moyen HTVA après mesures | 62,2 | 71,4 | 76,8 | 90,7 | 92,4 |
 | effet moyen bouclier |  | 7,8 | 14,8 | 48,9 | 20,7 |
 | prix moyen HTVA avant mesures | 62,2 | 79,2 | 91,7 | 139,6 | 113,1 |
-<!-- /tableau -->
 
-Sources : Cour des comptes d’après données CRE et Eurostat
+- **Source** : Cour des comptes d’après données CRE et Eurostat
+<!-- /tableau -->
 
 ###### Graphique n° 30 : évolution comparée du TRVg théorique et du TRVg « bloqué » (en €/MWh)
 
@@ -2910,10 +2880,8 @@ Les seuils unitaires au-delà desquels les revenus sont taxables ont été fixé
 <!-- p. 181 -->
 <!-- entete-page: ANNEXES 181 -->
 
-###### Tableau n° 15 : seuils unitaires par technologie
-
 <!-- tableau id=p181-t198 pages=181 -->
-Tableau n° 15 : seuils unitaires par technologie
+- **Titre** : Tableau n° 15 : seuils unitaires par technologie
 
 | Technologie de production | Puissance électrique installée › (en mégawatts) | Seuil unitaire (en euros par mégawattheure) |
 | --- | --- | --- |
@@ -2930,9 +2898,9 @@ Tableau n° 15 : seuils unitaires par technologie
 |  | De 12 à 100 | 85 |
 |  | Supérieure à 100 | 60 |
 | Autres | - | 100 |
-<!-- /tableau -->
 
-Source : LFI 2023
+- **Source** : LFI 2023
+<!-- /tableau -->
 
 Selon la CRE, les seuils des filières EnR ont été fixés à des niveaux correspondant aux majorants des tarifs d’achat des installations ayant résilié leurs contrats d’obligation d’achat par anticipation pour échapper aux remboursements de charges de SPE (cf. annexe n° 14).
 
@@ -2967,10 +2935,8 @@ L’impact de l’ARENH additionnel est finalement venu neutraliser plus de la m
 <!-- p. 184 -->
 <!-- entete-page: 184 COUR DES COMPTES -->
 
-###### Tableau n° 16 : décomposition de la baisse d’EBITDA en 2022
-
 <!-- tableau id=p184-t198 pages=184 -->
-Tableau n° 16 : décomposition de la baisse d’EBITDA en 2022
+- **Titre** : Tableau n° 16 : décomposition de la baisse d’EBITDA en 2022
 
 |  | Effet EBITDA 2022 / 2021 |
 | --- | --- |
@@ -2981,7 +2947,7 @@ Tableau n° 16 : décomposition de la baisse d’EBITDA en 2022
 | ›› Autres effets * | - 7,1 Md€ |
 | TOTAL | - 30,5 Md€ |
 
-* notamment 2,8 Md€ de pertes sur un instrument de couverture lié à l’ARENH Source : Cour des comptes d’après données EDF
+- **Note** : * notamment 2,8 Md€ de pertes sur un instrument de couverture lié à l’ARENH Source : Cour des comptes d’après données EDF
 <!-- /tableau -->
 
 En revanche, le résultat 2022 d’EDF n’a pas été affecté par le bouclier tarifaire en lui-même dans la mesure où ses comptes tiennent compte d’une compensation par l’État des moindres recettes induites par le bouclier. La Cour note toutefois que la prise en compte d’une compensation dès l’exercice 2022 sur le périmètre des clients au TRV, qui concerne un montant de 1,4 Md€, ne va pas de soi.
@@ -3079,19 +3045,17 @@ Les taxes locales ont été récemment intégrées au sein de la TICFE par l’a
 <!-- p. 191 -->
 <!-- entete-page: ANNEXES 191 -->
 
-###### Tableau n° 17 : taux normaux de TICFE hors minorations exceptionnelles
-
 <!-- tableau id=p191-t198 pages=191 -->
-Tableau n° 17 : taux normaux de TICFE hors minorations exceptionnelles
+- **Titre** : Tableau n° 17 : taux normaux de TICFE hors minorations exceptionnelles
 
 | Tarif normal en €/MWh | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
 | Ménages et assimilés (puissance souscrite < 36 kVA) | 22,5 | 25,6875 | 32,0625 |
 | PME (36 kVA < puissance < 250 kVA) | 22,5 | 23,5625 | 25,6875 |
 | Haute puissance > 250 kVA | 22,5 | 22,5 | 22,5 |
-<!-- /tableau -->
 
-Source : guide 2023 sur la fiscalité des énergies
+- **Source** : guide 2023 sur la fiscalité des énergies
+<!-- /tableau -->
 
 Certains usages sont exonérés de TICFE (électrolyse, consommation pour les besoins de la production électrique, pertes sur les réseaux, etc.) tandis que des taux réduits sont par ailleurs applicables à certaines entreprises :
 
@@ -3101,19 +3065,17 @@ Certains usages sont exonérés de TICFE (électrolyse, consommation pour les be
 
 Le produit annuel de la TICFE (hors taxes locales) dépasse les 7 Md€ depuis 2017 :
 
-###### Tableau n° 18 : évolution de la recette de TICFE et des taxes locales entre 2017 et 2021
-
 <!-- tableau id=p191-t543 pages=191 -->
-Tableau n° 18 : évolution de la recette de TICFE et des taxes locales entre 2017 et 2021
+- **Titre** : Tableau n° 18 : évolution de la recette de TICFE et des taxes locales entre 2017 et 2021
 
 | En M€ | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- |
 | Recettes de TICFE | 7 859 | 7 710 | 7 837 | 7 354 | 7 381 |
 | Recettes de TDCFE |  |  | 685 | 676 | 723 |
 | Recettes de TCCFE |  |  | 1 618 | 1 587 | 1 671 |
-<!-- /tableau -->
 
-Source : projets de loi de finances et rapports de l’observatoire des finances locales
+- **Source** : projets de loi de finances et rapports de l’observatoire des finances locales
+<!-- /tableau -->
 
 [^149]: 149 La formulation des critères d’électro-intensivité a été modifiée récemment par l’ordonnance n° 2021-1843 du 22 décembre 2021 portant partie législative du code des impositions sur les biens et services et transposant diverses normes du droit de l'Union européenne. 150 Cf. article L.312-65 du code des impositions sur les biens et services. 151 Au sens de la communication 2012/C158/04 de la Commission européenne relative aux lignes directrices concernant certaines aides d’État dans le contexte du SEQE-UE après 2012.
 
@@ -3126,29 +3088,25 @@ Afin de contribuer à contenir la hausse des factures payées par les clients fi
 
 L’article 64 de la LFI 2023 a prolongé cet abaissement pour la période du 1er février 2023 au 31 janvier 2024, par rapport à des taux normaux intégrant cette fois l’ancienne TCCFE.
 
-###### Tableau n° 19 : taux de TICFE applicables
-
 <!-- tableau id=p192-t361 pages=192 -->
-Tableau n° 19 : taux de TICFE applicables
+- **Titre** : Tableau n° 19 : taux de TICFE applicables
 
 | Tarif applicable au cas général en €/MWh | Janvier 2022 | Février 2022 – décembre 2023 | Janvier 2023 | Février 2023 – janvier 2024 |
 | --- | --- | --- | --- | --- |
 | Ménages et assimilés (puissance souscrite <36 kVA) | 25,6875 | 1 | 7,375 | 1 |
 | PME (36 kVA < puissance <250 kVA) | 23,5625 | 0,5 | 6,875 | 0,5 |
 | Haute puissance >250 kVA | 22,5 | 0,5 | 6,875 | 0,5 |
-<!-- /tableau -->
 
-Source : guide 2023 sur la fiscalité des énergies
+- **Source** : guide 2023 sur la fiscalité des énergies
+<!-- /tableau -->
 
 La baisse de TICFE ainsi consentie par rapport aux taux applicables hors mesures exceptionnelle se déclinent ainsi selon les différentes catégories de clients finals et d’usages :
 
 <!-- p. 193 -->
 <!-- entete-page: ANNEXES 193 -->
 
-###### Tableau n° 20 : baisse de TICFE selon le tarif initial
-
 <!-- tableau id=p193-t198 pages=193 -->
-Tableau n° 20 : baisse de TICFE selon le tarif initial
+- **Titre** : Tableau n° 20 : baisse de TICFE selon le tarif initial
 
 | baisse de tarif induit par la mesure (€/MWh) | février 2022 - janvier 2023 | février 2023 - janvier 2024 |
 | --- | --- | --- |
@@ -3177,9 +3135,9 @@ Tableau n° 20 : baisse de TICFE selon le tarif initial
 | › relevant de certains secteurs d’activité exposés à la concurrence internationale et dont le niveau d’électro-intensivité est au moins égal à 13,5 % | 0 | 0 |
 | Tarifs particuliers pour certains produits |  |  |
 | › Électricité d’origine renouvelable produite par de petites installations et consommée par le producteur | 0 | 0 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après donnés DGEC et DLF
+- **Source** : Cour des comptes d’après donnés DGEC et DLF
+<!-- /tableau -->
 
 <!-- p. 194 -->
 <!-- entete-page: 194 COUR DES COMPTES -->
@@ -3188,10 +3146,8 @@ Les ménages, dont la consommation en électricité a représenté 155 TWh en 20
 
 Sur la base de la répartition des volumes de consommation selon les taux normaux de TICFE en 2020, fourni par la DGEC152,  le bénéfice global de baisse de TICFE pour les clients finals hors ménages peut être estimé à 3,5 Md€ en 2022 puis, en supposant une consommation stable entre 2022 et 2023, 4 Md€ en 2023.
 
-###### Tableau n° 21 : gains de TICFE pour les clients finals / coût pour l’État*
-
 <!-- tableau id=p194-t373 pages=194 -->
-Tableau n° 21 : gains de TICFE pour les clients finals / coût pour l’État*
+- **Titre** : Tableau n° 21 : gains de TICFE pour les clients finals / coût pour l’État*
 
 | En M€ | Février 2022 – décembre 2022 | Janvier 2023 | Février 2023 – décembre 2023 | Janvier 2024 |
 | --- | --- | --- | --- | --- |
@@ -3244,17 +3200,15 @@ Selon la trajectoire d’augmentation de la composante carbone des accises sur l
 
 Le montant global de recettes de la TICGN (tous usages y compris comme carburant) a évolué comme suit depuis 2016 :
 
-###### Tableau n° 22 : évolution de la recette de TICGN entre 2016 et 2021
-
 <!-- tableau id=p196-t445 pages=196 -->
-Tableau n° 22 : évolution de la recette de TICGN entre 2016 et 2021
+- **Titre** : Tableau n° 22 : évolution de la recette de TICGN entre 2016 et 2021
 
 | En M€ | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Recettes de TICGN | 1 128 | 1 622 | 2 205 | 2 411 | 2 190 | 2 298 |
-<!-- /tableau -->
 
-Source : projets de loi de finances
+- **Source** : projets de loi de finances
+<!-- /tableau -->
 
 Dans le cadre des mesures exceptionnelles adoptées pour lutter contre la hausse des prix de l’énergie depuis l’automne 2021, l’article 29 de la LFI 2022 a autorisé le gouvernement à abaisser le tarif de la TICGN au minimum de 1,08 €/MWh, pour les usages de combustibles, afin de contribuer à réduire la facture TTC supportée par les ménages en 2022. Le gouvernement n’a cependant pas eu recours à cette possibilité.
 
@@ -3367,10 +3321,8 @@ Sur le secteur du gaz, la production de biométhane à fin d’injection dans le
 
 La délibération de la CRE n°2023-200 du 13 juillet 2023 a constaté les charges de service public de l’énergie au titre de l’année 2022, réévalué les charges au titre de l’année 2023 et fourni une première estimation des charges au titre de 2024. En tenant compte des charges qui avaient déjà été constatées par la CRE au titre de l’année 2021 dans sa délibération du 13 juillet 2022, ces éléments permettent d’apprécier les effets des hausses des prix de l’énergie (gaz et électricité) sur les charges de SPE, en comparant les charges constatées 2021 et 2022 à celles qui étaient prévues en juillet 2021, avant la crise des prix de l’énergie, et en comparant les charges estimées 2023 et 2024 à un scénario contrefactuel reconduisant pour l’essentiel le niveau des charges 2022 estimées en juillet 2021 (moyennant une hypothèse de hausse des volumes soutenus, surtout sur les compléments de rémunération et le biométhane).
 
-###### Tableau n° 27 : évaluation des charges de SPE en juillet 2023 comparée aux prévisions initiales
-
 <!-- tableau id=p203-t495 pages=203-204 -->
-Tableau n° 27 : évaluation des charges de SPE en juillet 2023 comparée aux prévisions initiales
+- **Titre** : Tableau n° 27 : évaluation des charges de SPE en juillet 2023 comparée aux prévisions initiales
 
 |  | délibération de juillet 2021 › 2021 | délibération de juillet 2021 › 2022 | hypothèses contrefactuelles › 2023 | hypothèses contrefactuelles › 2024 | délibérations de juillet 2022 et juillet 2023 › 2021 | délibérations de juillet 2022 et juillet 2023 › 2022 | délibérations de juillet 2022 et juillet 2023 › 2023 | délibérations de juillet 2022 et juillet 2023 › 2024 | écarts › 2021 | écarts › 2022 | écarts › 2023 | écarts › 2024 cumul | écarts › 2024 cumul |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3443,10 +3395,8 @@ Au total, le coût de production national se situerait, selon ces calculs, à 32
 
 Pour 2023, à ce stade, l’estimation consiste à considérer un majorant du coût unitaire attendu, sur la base d’une production nucléaire rétablie à au moins 310 TWh, une production hydraulique, photovoltaïque et éolienne supérieure à celle de 2022164 et une production des centrales à gaz en recul165. Dans ces conditions, le coût unitaire de production national ne devrait pas dépasser 83 €/MWh en 2023, soit un coût de 40 Md€ pour 480 TWh produits.
 
-###### Tableau n° 28 : évaluation du coût de production national entre 2021 et 2023 – données de référence
-
 <!-- tableau id=p207-t337 pages=207 -->
-Tableau n° 28 : évaluation du coût de production national entre 2021 et 2023 – données de référence
+- **Titre** : Tableau n° 28 : évaluation du coût de production national entre 2021 et 2023 – données de référence
 
 | Prix de marché | Prix de marché | Technologie | Amortissement et OPEX fixes* (€/kW/an) | OPEX variables** (€/MWh) |
 | --- | --- | --- | --- | --- |
@@ -3463,9 +3413,8 @@ Tableau n° 28 : évaluation du coût de production national entre 2021 et 2023 
 |  |  | Eolien terrestre | 168 |  |
 |  |  | Eolien terrestre | 168 |  |
 
-* utilisés par RTE pour son rapport sur les Futurs énergétiques 2050, ajusté à la hausse (215 contre 186) sur le nucléaire existant pour aboutir à un coût égal au coût comptable 2021 estimé par la Cour dans l'EPP sur l'organisation des marchés de l'électricité.
-
-** utilisés par RTE pour son rapport sur les Futurs énergétiques 2050, et considéré comme compatible avec les bas prix du gaz, du charbon constatés avant crise, et un prix nul pour le CO2. Source :  Cour des comptes
+- **Note** : * utilisés par RTE pour son rapport sur les Futurs énergétiques 2050, ajusté à la hausse (215 contre 186) sur le nucléaire existant pour aboutir à un coût égal au coût comptable 2021 estimé par la Cour dans l'EPP sur l'organisation des marchés de l'électricité.
+- **Note** : ** utilisés par RTE pour son rapport sur les Futurs énergétiques 2050, et considéré comme compatible avec les bas prix du gaz, du charbon constatés avant crise, et un prix nul pour le CO2. Source : Cour des comptes
 <!-- /tableau -->
 
 [^164]: 164 D’après les données de RTE, sur les 10 premiers mois de 2023, la production éolienne est déjà en hausse de 28 % (+5 TWh) par rapport à la même période 2022 ; les hausses sont de 10 % sur l’hydraulique et 15 % sur le photovoltaïque. 165 D’après les données de RTE, sur les 10 premiers mois de 2023, la production thermique fossile est déjà en recul de 33 % par rapport à la même période 2022.
@@ -3473,10 +3422,8 @@ Tableau n° 28 : évaluation du coût de production national entre 2021 et 2023 
 <!-- p. 208 -->
 <!-- entete-page: 208 COUR DES COMPTES -->
 
-###### Tableau n° 29 : évaluation du coût de production national en 2021
-
 <!-- tableau id=p208-t198 pages=208 -->
-Tableau n° 29 : évaluation du coût de production national en 2021
+- **Titre** : Tableau n° 29 : évaluation du coût de production national en 2021
 
 | Prix de marché | Prix de marché |  | OPEX variables | Puissance installée | Production* | Coût de production | Coût de production |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3494,13 +3441,11 @@ Tableau n° 29 : évaluation du coût de production national en 2021
 |  |  | Eolien terrestre |  | 18,7 | 36,9 | 3 142 |  |
 |  |  | TOTAL |  |  | 522 | 32 330 | 62 |
 
-* données RTE et CRE Source :  Cour des comptes
+- **Note** : * données RTE et CRE Source : Cour des comptes
 <!-- /tableau -->
 
-###### Tableau n° 30 : évaluation du coût de production national en 2022
-
 <!-- tableau id=p208-t433 pages=208 -->
-Tableau n° 30 : évaluation du coût de production national en 2022
+- **Titre** : Tableau n° 30 : évaluation du coût de production national en 2022
 
 | Prix d’achat moyen** |  |  | OPEX variables | Puissance installée | Production* | Coût de production | Coût de production |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3518,16 +3463,14 @@ Tableau n° 30 : évaluation du coût de production national en 2022
 |  |  | Eolien terrestre |  | 21,2 | 38,7 | 3 562 |  |
 |  |  | TOTAL |  |  | 447 | 37 481 | 84 |
 
-* données RTE et CRE ** 50% spot et 50% à terme N-1 Source :  Cour des comptes
+- **Note** : * données RTE et CRE ** 50% spot et 50% à terme N-1 Source : Cour des comptes
 <!-- /tableau -->
 
 <!-- p. 209 -->
 <!-- entete-page: ANNEXES 209 -->
 
-###### Tableau n° 31 : évaluation du coût de production national en 2023
-
 <!-- tableau id=p209-t198 pages=209 -->
-Tableau n° 31 : évaluation du coût de production national en 2023
+- **Titre** : Tableau n° 31 : évaluation du coût de production national en 2023
 
 | Prix d’achat moyen** gaz (€/MWh) 107 | Technologies | OPEX variables › €/MWh | Puissance installée › GW | Production* › TWh | Coût de production › M€ | Coût de production › €/MWh |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3544,7 +3487,7 @@ Tableau n° 31 : évaluation du coût de production national en 2023
 |  | Eolien terrestre |  | 23,0 | 44 | 3 864 |  |
 |  | TOTAL |  |  | >480 | < 40 000 | < 83 |
 
-* données RTE et CRE ** 50% spot et 50% à terme N-1 Source :  Cour des comptes
+- **Note** : * données RTE et CRE ** 50% spot et 50% à terme N-1 Source : Cour des comptes
 <!-- /tableau -->
 
 <!-- p. 210 -->
@@ -3561,10 +3504,8 @@ Pour 2022, les volumes de consommation et les prix moyens hors taxe sont ceux co
 <!-- p. 211 -->
 <!-- entete-page: ANNEXES 211 -->
 
-###### Tableau n° 32 : éléments de bilan électrique monétaire
-
 <!-- tableau id=p211-t198 pages=211 -->
-Tableau n° 32 : éléments de bilan électrique monétaire
+- **Titre** : Tableau n° 32 : éléments de bilan électrique monétaire
 
 |  | 2022 - France métropolitaine (estimations) › factures HT clients résidentiels (1) | 2022 - France métropolitaine (estimations) › factures HT clients non résidentiels (2) | 2022 - France métropolitaine (estimations) › pertes réseaux et autres consommations (3) | 2022 - France métropolitaine (estimations) › compensation Etat des fournisseurs (4) | 2022 - France métropolitaine (estimations) › CSPE classique métropole ** (5) | 2022 - France métropolitaine (estimations) › dépenses en couverture des imports, des coûts de production et de commercialisation (1)+(2)+(3)+(4)+(5) | 2022 - France métropolitaine (estimations) › coûts de commercialisation | 2022 - France métropolitaine (estimations) › imports nets**** | 2022 - France métropolitaine (estimations) › production |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3577,9 +3518,9 @@ Tableau n° 32 : éléments de bilan électrique monétaire
 | prix* / coût unitaire (€/MWh) | 133,4 | 179,9 | > 130 |  |  | > 190 |  |  | < 83 |
 | volumes (TWh) | 143 | 240 | 56 |  |  | 439 |  | <-40 | >480 |
 | masses financières (Md€) | 19,1 | 43,2 | 7,3 | 20,2 | -5,4 | > 84,4 | 4,6 | <-3 | < 40 |
-<!-- /tableau -->
 
-Source : calculs Cour des comptes * hors taxe, hors acheminement, mais yc coûts commerciaux ** charges au titre de l'année pour les EnR électriques et la cogénération *** au titre de l'année calendaire, yc amortisseur et aides à l'habitat collectif **** donnée monétaire issues de la balance commerciale France
+- **Source** : calculs Cour des comptes * hors taxe, hors acheminement, mais yc coûts commerciaux ** charges au titre de l'année pour les EnR électriques et la cogénération *** au titre de l'année calendaire, yc amortisseur et aides à l'habitat collectif **** donnée monétaire issues de la balance commerciale France
+<!-- /tableau -->
 
 <!-- p. 212 -->
 <!-- entete-page: 212 COUR DES COMPTES -->
@@ -3890,10 +3831,8 @@ La DGEC considère que « pour l’immense majorité des cas, les deux dispositi
 
 Par ailleurs, la DGEC estime que le cumul ne serait pas un problème dans la mesure où la demande d’aide à l’habitat collectif pour le compte d’une copropriété couverte par le bouclier tarifaire se ferait en tenant compte d’un prix de contrat réduit du bénéfice du bouclier. Pourtant, même dans cette configuration, il y aurait bien un risque d’octroi d’une aide de l’État globalement supérieure à celle qui aurait été versée avec le seul bénéfice de l’aide à l’habitat collectif, surtout pour les contrats renouvelés à prix élevé fin 2022, comme dans l’exemple illustratif ci-dessous :
 
-###### Tableau n° 33 : effet d’un cumul bouclier/aide à l’habitat collectif
-
 <!-- tableau id=p224-t524 pages=224 -->
-Tableau n° 33 : effet d’un cumul bouclier/aide à l’habitat collectif
+- **Titre** : Tableau n° 33 : effet d’un cumul bouclier/aide à l’habitat collectif
 
 | demande d'aide à l'habitat collectif seule | demande d'aide à l'habitat collectif seule | cumul bouclier et aide à l'habitat collectif | cumul bouclier et aide à l'habitat collectif |
 | --- | --- | --- | --- |
@@ -3904,9 +3843,9 @@ Tableau n° 33 : effet d’un cumul bouclier/aide à l’habitat collectif
 |  | 60 | total des aides (€/MWh) | 102 |
 | TRV théorique février 2023 | 137 | TRV théorique février 2023 | 137 |
 | TRV bloqué | 78,5 | TRV bloqué | 78,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 225 -->
 <!-- entete-page: ANNEXES 225 -->
@@ -3924,10 +3863,8 @@ Or, l’exploitation des demandes reçues au 1er juillet 2023, pour les période
 <!-- p. 226 -->
 <!-- entete-page: 226 COUR DES COMPTES -->
 
-###### Tableau n° 34 : montants d’aide à l’habitat collectif associés aux demandes reçues au 01/07/2023
-
 <!-- tableau id=p226-t210 pages=226 -->
-Tableau n° 34 : montants d’aide à l’habitat collectif associés aux demandes reçues au 01/07/2023
+- **Titre** : Tableau n° 34 : montants d’aide à l’habitat collectif associés aux demandes reçues au 01/07/2023
 
 | Type de clients | Période du 01/11/2021 au 30/06/2022 › Nombre de clients | Période du 01/11/2021 au 30/06/2022 › Consommation gaz/chaleur en MWh | Période du 01/11/2021 au 30/06/2022 › Somme de montants déclarés en € | Période du 01/11/2021 au 30/06/2022 › aide moyenne (€/MWh) | Période du 01/07/2022 au 31/12/2022 › Nombre de clients | Période du 01/07/2022 au 31/12/2022 › Consommation gaz/chaleur en MWh | Période du 01/07/2022 au 31/12/2022 › Somme de montants déclarés en € | Période du 01/07/2022 au 31/12/2022 › aide moyenne (€/MWh) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3939,9 +3876,9 @@ Tableau n° 34 : montants d’aide à l’habitat collectif associés aux demand
 | Propriétaire unique d’un immeuble collectif | 983 | 156 427 | 3 382 983 | 21,6 | 5 502 | 982 956 | 62 047 151 | 63,1 |
 | Syndicat de copropriétaires | 27 733 | 10 460 803 | 296 009 180 | 28,3 | 35 608 | 6 078 820 | 366 482 330 | 60,3 |
 | Total de demandes reçues et traitées au 01/07/2023 | 58 387 | 21 259 096 | 580 524 335 | 27,3 | 76 219 | 11 423 102 | 703 781 030 | 61,6 |
-<!-- /tableau -->
 
-Source : ASP
+- **Source** : ASP
+<!-- /tableau -->
 
 Au final, le coût du dispositif au titre de 2021-2022 pourrait donc être inférieur à 1,5 Md€, et son estimation à 1,2 Md€ au titre de 2023 un majorant, au vu par ailleurs des baisses de prix du gaz enregistrées depuis le printemps 2023.
 
@@ -4192,10 +4129,8 @@ Le dispositif se présente sous la forme d’une aide versée a posteriori et en
 <!-- p. 237 -->
 <!-- entete-page: ANNEXES 237 -->
 
-###### Tableau n° 35 : calendrier de dépôts de demande d’aide au paiement des factures d’énergie
-
 <!-- tableau id=p237-t279 pages=237 -->
-Tableau n° 35 : calendrier de dépôts de demande d’aide au paiement des factures d’énergie
+- **Titre** : Tableau n° 35 : calendrier de dépôts de demande d’aide au paiement des factures d’énergie
 
 | 2022 | + | 2023 | 2023 |
 | --- | --- | --- | --- |
@@ -4206,9 +4141,9 @@ Tableau n° 35 : calendrier de dépôts de demande d’aide au paiement des fact
 | ›››› Novembre et décembre 2022 | Du 16 janvier 2023 au 31 mars 2023 | Juillet et août 2023 | Du 18 septembre 2023 au 31 décembre 2023 |
 | ›››› Régularisation énergie au titre de mars à décembre 2022 | Du 16 janvier 2023 au 31 mars 2023 | Septembre et octobre 2023 | Du 20 novembre 2023 au 29 février 2024 |
 | ››› Régularisation chaud froid au titre de mars à août 2022 | Du 16 janvier 2023 au 31 mars 2023 | Novembre et décembre 2023 | Du 17 janvier 2024 au 30 avril 2024 |
-<!-- /tableau -->
 
-Source : DGE
+- **Source** : DGE
+<!-- /tableau -->
 
 <!-- p. 238 -->
 <!-- entete-page: 238 COUR DES COMPTES -->
@@ -4219,10 +4154,8 @@ Les dossiers de demande sont instruits de façon centralisée à la DDFiP du Var
 
 Les niveaux d’aide dépendent de l’ampleur de la hausse de prix subie par les bénéficiaires, et, pour les aides renforcées, de la part de cette hausse dans la dégradation de l’excédent brut d’exploitation.
 
-###### Tableau n° 36 : critères et paramètres de l’aide au paiement des factures
-
 <!-- tableau id=p238-t321 pages=238 -->
-Tableau n° 36 : critères et paramètres de l’aide au paiement des factures
+- **Titre** : Tableau n° 36 : critères et paramètres de l’aide au paiement des factures
 
 | De septembre › 2022 décembre | Critères d’accès | Montant d’aide | Plafond |
 | --- | --- | --- | --- |
@@ -4237,9 +4170,9 @@ Tableau n° 36 : critères et paramètres de l’aide au paiement des factures
 | ›› Situations atypiques | Situation exceptionnelle (Conso 2021 non représentative en raison d’un évènement exceptionnel) | 50 % x Q x (P-1,5 x P_réf) |  |
 | › | Prix unitaire payé +50% vs 2021 |  |  |
 | › | Dépenses d’énergie sur la période de demande > 3% CA 2021 |  |  |
-<!-- /tableau -->
 
-Source : DGE
+- **Source** : DGE
+<!-- /tableau -->
 
 <!-- p. 239 -->
 <!-- entete-page: ANNEXES 239 -->
@@ -4370,19 +4303,17 @@ Une convention a été signée entre l’ASP et le MTE le 30/03/22 (et un avenan
 
 Des montants différents ont été fixés pour la ristourne sur les trois périodes.
 
-###### Tableau n° 37 : montants hors taxe de la ristourne carburant par périodes
-
 <!-- tableau id=p243-t416 pages=243 -->
-Tableau n° 37 : montants hors taxe de la ristourne carburant par périodes
+- **Titre** : Tableau n° 37 : montants hors taxe de la ristourne carburant par périodes
 
 | Carburants | 01/04/22 – 31/09/22 | 01/09/22 – 15/11/22 | 16/11/22 – 31/12/22 |
 | --- | --- | --- | --- |
 | Gazole, essence, GNR, E85, B100, ED95 | 15 €/hL | 25 €/hL | 8,33 €/hL |
 | › Gaz naturels carburant | 15 €/MWh | 25 €/MWh | 8,33 €/MWh |
 | ›› Gaz de pétrole liquéfiés carburants (GPL) | 29,13 €/100 kg net | 48,55 €/100 kg net | 16,18 €/100 kg net |
-<!-- /tableau -->
 
-Source : décrets n°2022-423, 2022-1168 et 2022-1355
+- **Source** : décrets n°2022-423, 2022-1168 et 2022-1355
+<!-- /tableau -->
 
 L’avance remboursable a été de 3 000 € pour les stations-service ayant vendu moins de 500 hl en moyenne mensuelle en 2021, et de 6 000 € pour celles entre 500 et 1 000 hl/mois. L’aide complémentaire a ensuite été des mêmes montants pour les deux mêmes catégories de stations-service. Les volumes retenus étaient ceux mis à la consommation et transmis à la DGDDI pour les mois de février et mars 2022.
 
@@ -4513,10 +4444,8 @@ L’aide est calculée en fonction du nombre et de la catégorie des véhicules 
 <!-- p. 248 -->
 <!-- entete-page: 248 COUR DES COMPTES -->
 
-###### Tableau n° 38 : barème de l’aide aux entreprises de transport
-
 <!-- tableau id=p248-t198 pages=248 -->
-Tableau n° 38 : barème de l’aide aux entreprises de transport
+- **Titre** : Tableau n° 38 : barème de l’aide aux entreprises de transport
 
 | Catégories de véhicules et montant unitaire (en €) | Marchandises et voyageurs |  | Animaux vivants |
 | --- | --- | --- | --- |
@@ -4528,9 +4457,9 @@ Tableau n° 38 : barème de l’aide aux entreprises de transport
 | Véhicules porteurs de transport routier de PTAC égal ou supérieur à 26T | 750 |  |  |
 | Remorques de transport d’un poids égal ou supérieur à 12 tonnes, hors semi-remorques | 550 |  |  |
 | Véhicules tracteurs de transport routier | 1 300 |  |  |
-<!-- /tableau -->
 
-Source :décrets. PTAC : poids total autorisé en charge
+- **Source** : décrets. PTAC : poids total autorisé en charge
+<!-- /tableau -->
 
 ###### Volumétrie et coût
 
@@ -4852,18 +4781,16 @@ Le chèque « fioul » a concerné les ménages chauffés au fioul domestique au
 
 Le chèque « bois » a été adressé aux ménages chauffés au bois au RFR/UC inférieur à 27 500 € (les sept premiers déciles de revenu), pour un montant de 50, 100 ou 200 €, en fonction des revenus, de la composition du ménage et du type de combustible bois utilisé (cf. tableau ci-dessous).
 
-###### Tableau n° 39 : barème du chéque « bois »
-
 <!-- tableau id=p260-t266 pages=260 -->
-Tableau n° 39 : barème du chéque « bois »
+- **Titre** : Tableau n° 39 : barème du chéque « bois »
 
 |  | RFR / UC < 14 400 € | 14 400 € ≤ RFR / UC < 27 500 € |
 | --- | --- | --- |
 | Bûches ou autres combustibles bois | ( 100 | 50 |
 | Granulés de bois | 200 | 100 |
-<!-- /tableau -->
 
-Source : décret n°2022-1609
+- **Source** : décret n°2022-1609
+<!-- /tableau -->
 
 ###### Articulation avec les autres mesures
 

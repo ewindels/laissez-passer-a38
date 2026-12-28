@@ -2124,7 +2124,7 @@ Il paraît nécessaire de confier à l’Autorité des marchés financiers un r�
 - la troisième enfin repose sur l’expérience de l’AMF en matière de contrôle des investissements atypiques, l’autorité de régulation ayant développé des outils qui pourraient être utilement mis à profit pour la détection d’offres frauduleuses en matière d’investissement locatif.
 
 <!-- tableau id=p119-t472 pages=119 -->
-Ces outils s’articulent autour d’un double volet préventif et répressif :
+- **Titre** : Ces outils s’articulent autour d’un double volet préventif et répressif :
 
 | Volet préventif | Volet répressif |
 | --- | --- |

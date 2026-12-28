@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: Institut de recherche et documentation en économie de la santé -->
 
 # n° 301 - Juin 2025
 
@@ -52,7 +51,6 @@ Côte d’Azur (ORS-Paca). d	 Université Paris-Est Créteil (Upec).
 
 <!-- p. 2 -->
 <!-- entete-page: Comment les médecins généralistes s'adaptent-ils à la sous-densité médicale ? -->
-<!-- pied-page: Questions d’économie de la santé nnnnnnnnnnnnnnnnnn 2 -->
 
 # Repères
 
@@ -84,7 +82,6 @@ Le phénomène de moindre ressource médi­ cale dans un contexte de vieillissem
 
 <!-- p. 3 -->
 <!-- entete-page: Comment les médecins généralistes s'adaptent-ils à la sous-densité médicale ? -->
-<!-- pied-page: 3 Questions d’économie de la santé nnnnnnnnnnnnnnnnnn -->
 
 MG lorsqu'elles se sont appuyées sur les MSP (Chevillard et Mousquès, 2020). D'autres séries de mesures visent à libérer du temps médical en organisant les soins différemment (assistants médicaux, exercice pluriprofession­ nel coordonné en MSP et centres de santé, coopération et délégation de tâches avec des professions paramédicales, infirmières Asalée, infirmières en pratique avancée (IPA)), avec pour partie des résultats positifs en termes de capacité à suivre un plus grand nombre de patients inscrits médecin traitant, ou de file active prise en charge (Rivière, 2024 ; Cassou et al., 2021 ; Loussouarn et al., 2019), et éga­ lement en termes de qualité des soins (Gilles de La Londe et al., 2021). Lorsqu'elle orga­ nise une véritable coopération entre les pro­ fessionnels des soins primaires, la MSP offre des conditions de travail et d'organisation per­ mettant d'attirer de jeunes médecins dans les zones sous-dotées (Vezinat, 2020 ; Chevillard et Mousquès, 2020). Enfin, à compter de sep­ tembre 2025, des territoires très mal dotés représentant 3 % de la population française pourraient bénéficier de l'appui de MG volontaires pour exercer deux jours par mois dans ces zones.
 
@@ -130,7 +127,6 @@ Adaptation 4 Les soins, les pratiques
 
 <!-- p. 4 -->
 <!-- entete-page: Comment les médecins généralistes s'adaptent-ils à la sous-densité médicale ? -->
-<!-- pied-page: Questions d’économie de la santé nnnnnnnnnnnnnnnnnn 4 -->
 
 ## G1 F2
 
@@ -190,17 +186,15 @@ De plus, Silhol et al. (2020) se sont intéres­ sés aux zones qui sont devenue
 | Quintile 3 | 51,2 | 24,6 | 24,1 | 11,5 |
 | Quintile 4 | 50,8 | 25,3 | 23,9 | 11,6 |
 | Quintile 5 | 51,0 | 26,9 | 22,1 | 11,3 |
+
+- **Lecture** : Sur la période 2016-2022, dans les territoires appartenant au premier quintile d’APL en 2016, en moyenne, 47,8 % des MG libéraux sont toujours actifs en 2022, 25,1 % se sont installés depuis 2016, 27,1 % sont sortis avec, plus spécifiquement, un taux de 13,0 % de sortie pour un motif autre que la retraite.
+- **Source** : SNDS ; traitement : Irdes, 2023. 🖱 Télécharger les données
 <!-- /tableau -->
-
-Lecture : Sur la période 2016-2022, dans les territoires appartenant au premier quintile d’APL en 2016, en moyenne, 47,8 % des MG libéraux sont toujours actifs en 2022, 25,1 % se sont installés depuis 2016, 27,1 % sont sortis avec, plus spécifiquement, un taux de 13,0 % de sortie pour un motif autre que la retraite.
-
-Source : SNDS ; traitement : Irdes, 2023. 🖱 Télécharger les données
 
 [^4]: 4 Autrement dit, la stratégie permettait d'éviter une partie du biais d'auto-sélection, avec des médecins qui se seraient installés dans les zones sous-dotées en toute connaissance de cause.
 
 <!-- p. 5 -->
 <!-- entete-page: Comment les médecins généralistes s'adaptent-ils à la sous-densité médicale ? -->
-<!-- pied-page: 5 Questions d’économie de la santé nnnnnnnnnnnnnnnnnn -->
 
 ## M éthode
 
@@ -256,7 +250,6 @@ médecins qui baisse, mais ce nombre par rapport à la taille (grandissante) de 
 
 <!-- p. 6 -->
 <!-- entete-page: Comment les médecins généralistes s'adaptent-ils à la sous-densité médicale ? -->
-<!-- pied-page: Questions d’économie de la santé nnnnnnnnnnnnnnnnnn 6 -->
 
 ritoire d'exercice en réorganisant, à volume horaire de travail hebdomadaire constant, la composition de leur temps de travail (entre nombre de consultations par patient, nombre de patients et durée des consultations [Silhol, 2020]). Cette évolution peut être favorisée par un nouveau mode d'organisation des soins impliquant une coopération avec d'autres professionnels, en déléguant certaines tâches assurées auparavant. Ainsi, la coopération entre des médecins et des infirmières permet non seulement, dans une logique de complé­ mentarité, d'améliorer la qualité de la prise en charge des patients chroniques (Gilles de La Londe et al., 2021), mais aussi, grâce à la substitution de temps médical par du temps infirmier, d'augmenter la taille de la file active des médecins généralistes (Loussouarn et al., 2019). L'exercice collectif pluriprofes­ sionnel, en centre de santé pour les méde­ cins salariés (Legrand et Pitti, 2024) ou en maison de santé pour les médecins libéraux (Loussouarn, 2023), favorise ces coopéra­ tions, qui concernent également d'autres pro­ fessionnels de santé (kinés, pharmaciens...). L'exercice en maison de santé pluriprofession­ nelle (MSP) permet d'augmenter le nombre de patients suivis (Cassou, 2021 ; Loussouarn, 2023) et le volume de soins produits par les jeunes médecins (Loussouarn, 2023). Plus récemment, le développement des infirmières en pratique avancée (Luan et Fournier, 2023) ou des assistants médicaux (Rivière, 2024), bien que d'ampleur modeste en comparaison à d'autres pays, vise à encourager ces nouvelles formes d'organisation dans le but de recentrer le temps du MG sur du temps exclusivement médical.
 
@@ -280,7 +273,6 @@ Des travaux plus récents dans le cadre de Rosam, à partir du dernier Panel Dre
 
 <!-- p. 7 -->
 <!-- entete-page: Comment les médecins généralistes s'adaptent-ils à la sous-densité médicale ? -->
-<!-- pied-page: 7 Questions d’économie de la santé nnnnnnnnnnnnnnnnnn -->
 
 niveau individuel, et parfois dans le cadre de (ré)organisations collectives.
 
@@ -306,7 +298,6 @@ Malgré la croissance de l'exercice dans des structures pluriprofessionnelles, l
 
 <!-- p. 8 -->
 <!-- entete-page: Comment les médecins généralistes s'adaptent-ils à la sous-densité médicale ? -->
-<!-- pied-page: Questions d’économie de la santé nnnnnnnnnnnnnnnnnn 8 -->
 
 # Pour en savoir plus
 

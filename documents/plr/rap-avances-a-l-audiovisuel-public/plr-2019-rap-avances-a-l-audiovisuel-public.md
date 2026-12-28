@@ -173,7 +173,7 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 ### Indicateur 1.1 : Audiences de France Télévisions (P841)
 
 <!-- tableau id=p009-t303 pages=9 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -186,7 +186,7 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 ### Indicateur 2.1 : Audience des antennes de Radio France (P843)
 
 <!-- tableau id=p009-t497 pages=9 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -287,7 +287,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | Total Prévision | 3 859 620 069 | 3 859 620 069 |  |
 | Total Exécution | 3 859 620 069 | 3 859 620 069 |  |
 
-* Répartition indicative par programme du plafond ministériel d’emplois
+- **Note** : * Répartition indicative par programme du plafond ministériel d’emplois
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -463,7 +463,7 @@ L’ensemble de ces mesures doit permettre que chaque citoyen trouve demain dans
 ### INDICATEUR 1.1 Part des dépenses de programmes dans les dépenses totales
 
 <!-- tableau id=p019-t289 pages=19 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -483,7 +483,7 @@ Source des données :  France Télévisions.
 ### INDICATEUR 1.2 Qualité des programmes de fiction et d'information
 
 <!-- tableau id=p019-t514 pages=19 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -509,7 +509,7 @@ Source des données  : Harris et IFOP.
 <!-- entete-page: 20 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 <!-- tableau id=p020-t141 pages=20 -->
-Indicateur de suivi 1-2-1 : Volume d’heures de fiction diffusées sur les antennes de France Télévisions
+- **Titre** : Indicateur de suivi 1-2-1 : Volume d’heures de fiction diffusées sur les antennes de France Télévisions
 
 |  | Unité | 2016 Réalisation | 201 7 Réalisation | 2018 Prévision PAP 2018 | 2018 Réalisation | 2019 Réalisation | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -527,7 +527,7 @@ Sur le périmètre France 2, France 3 et France 5, qui prévaudra à compter de 
 Source des données : rapports d’exécution du cahier des charges de France Télévisions.
 
 <!-- tableau id=p020-t305 pages=20 -->
-Indicateur de suivi 1-2-2 : Dépenses en faveur de la production d'œuvres audiovisuelles européennes et d'expression originale française
+- **Titre** : Indicateur de suivi 1-2-2 : Dépenses en faveur de la production d'œuvres audiovisuelles européennes et d'expression originale française
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Réalisation | 2019 Réalisation | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -541,7 +541,7 @@ Mode de calcul  : Dépenses réglementaires consacrées à la production d’œ
 Source des données : France Télévisions.
 
 <!-- tableau id=p020-t464 pages=20 -->
-Indicateur de suivi 1-2-3 : Mesure de la qualité de l’information par type de programme
+- **Titre** : Indicateur de suivi 1-2-3 : Mesure de la qualité de l’information par type de programme
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Réalisation | 2019 Réalisation | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -614,7 +614,7 @@ Le maintien d’un niveau conséquent de confiance envers l’offre d’informat
 ### INDICATEUR 2.1 mission
 
 <!-- tableau id=p022-t572 pages=22 -->
-Audiences de France Télévisions (du point de vue du citoyen)
+- **Titre** : Audiences de France Télévisions (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -642,7 +642,7 @@ Source des données : France Télévisions, AT Internet.
 <!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 23 -->
 
 <!-- tableau id=p023-t152 pages=23 -->
-Indicateur de suivi 2-1-1 : Audience 4 écrans
+- **Titre** : Indicateur de suivi 2-1-1 : Audience 4 écrans
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Réalisation | 2019 Réalisation | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -656,7 +656,7 @@ Mode de calcul : Taux de couverture mensuelle 4 écrans. Ce nouvel indicateur la
 Source des données  : Médiamétrie et France Télévisions.
 
 <!-- tableau id=p023-t303 pages=23 -->
-Indicateur de suivi 2-1-2 : Structure de l'audience de France Télévisions par tranche d'âge
+- **Titre** : Indicateur de suivi 2-1-2 : Structure de l'audience de France Télévisions par tranche d'âge
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Réalisation | 2019 Réalisation | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -715,7 +715,7 @@ Cette nouvelle stratégie conduit ainsi France Télévisions à porter désormai
 ### INDICATEUR 3.1 Maîtrise des charges
 
 <!-- tableau id=p025-t208 pages=25 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -735,7 +735,7 @@ Source des données : France Télévisions.
 ### INDICATEUR 3.2 Ressources propres
 
 <!-- tableau id=p025-t482 pages=25 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -749,7 +749,7 @@ Mode de calcul : Somme des lignes « publicité et parrainage », autres recett
 Source des données : France Télévisions.
 
 <!-- tableau id=p025-t657 pages=25 -->
-Indicateur de suivi 3-2-1 : Développement des recettes commerciales
+- **Titre** : Indicateur de suivi 3-2-1 : Développement des recettes commerciales
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Réalisation | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -768,7 +768,7 @@ Source des données :    France Télévisions.
 ### INDICATEUR 3.3 Résultat net
 
 <!-- tableau id=p026-t182 pages=26 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -823,10 +823,8 @@ Le résultat net 2019 est bénéficiaire de 26,4 M€, ce qui s’explique nota
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p028-t262 pages=28 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -838,10 +836,8 @@ Le résultat net 2019 est bénéficiaire de 26,4 M€, ce qui s’explique nota
 | Total des AE consommées |  | 2 543 117 594 | 2 543 117 594 |  |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p028-t450 pages=28 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -858,10 +854,8 @@ Le résultat net 2019 est bénéficiaire de 26,4 M€, ce qui s’explique nota
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2018 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p029-t259 pages=29 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -871,10 +865,8 @@ Le résultat net 2019 est bénéficiaire de 26,4 M€, ce qui s’explique nota
 | Total des AE consommées |  | 2 567 907 594 |  | 2 567 907 594 |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p029-t407 pages=29 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -894,7 +886,7 @@ Le résultat net 2019 est bénéficiaire de 26,4 M€, ce qui s’explique nota
 | Total hors FdC et AdP |  | 2 543 117 594 |  |  | 2 543 117 594 |  |
 | Total* | 2 567 907 594 | 2 543 117 594 | 2 543 117 594 | 2 567 907 594 | 2 543 117 594 | 2 543 117 594 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 30 -->
@@ -914,10 +906,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
-
-<!-- tableau id=p030-t406 pages=30 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
+<!-- tableau id=p030-t406 pages=30 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif 2018 | Chiffrage initial 2019 | Chiffrage actualisé 2019 |
 | --- | --- | --- | --- |
@@ -934,10 +925,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p031-t264 pages=31 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -949,13 +938,11 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (3)
 | Total des crédits consommés |  |  | 2 543 117 594 | 2 543 117 594 |  | 2 543 117 594 | 2 543 117 594 |
 | Crédits ouverts - crédits consommés |  |  |  |  |  |  |  |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p031-t494 pages=31 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -967,10 +954,8 @@ PASSAGE DU PLF À LA LFI
 <!-- p. 32 -->
 <!-- entete-page: 32 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p032-t157 pages=32 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2019 |  | CP 2019 |
 | --- | --- | --- | --- |
@@ -980,10 +965,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2019 (E4 = E1 – E2 – E3) | 0 | dont CP consommés en 2019 sur engagements 2019 (P4) | 0 |
 <!-- /tableau -->
 
-### RESTES À PAYER
-
 <!-- tableau id=p032-t400 pages=32 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1009,10 +992,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### Action 01
 
-### France Télévisions
-
 <!-- tableau id=p033-t218 pages=33 -->
-France Télévisions
+- **Titre** : France Télévisions
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1020,10 +1001,8 @@ France Télévisions
 | Crédits de paiement |  | 2 543 117 594 | 2 543 117 594 |  | 2 543 117 594 | 2 543 117 594 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p033-t361 pages=33 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1194,7 +1173,7 @@ La dotation publique allouée à ARTE France en 2019 est en diminution nette de 
 ### INDICATEUR 1.1 Part des investissements dans les programmes dans les dépenses totales
 
 <!-- tableau id=p042-t284 pages=42 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1208,7 +1187,7 @@ Commentaires techniques
 Le montant total des investissements programmes est comparé au total des dépenses hors coûts de diffusion et hors contribution à ARTE GEIE. Par ailleurs, le budget d’ARTE GEIE (financé à parité par ARTE France et ARTE Deutschland) intègre aussi le financement de programmes.
 
 <!-- tableau id=p042-t481 pages=42 -->
-Indicateur de suivi 1-1-1 : engagement de production d'œuvres audiovisuelles, cinématographiques et multimédias européennes
+- **Titre** : Indicateur de suivi 1-1-1 : engagement de production d'œuvres audiovisuelles, cinématographiques et multimédias européennes
 
 |  | 2016 Réalisation | 2017 Réalisation | 2018 Prévision | 2018 Réalisation | 2019 Réalisation | 2020 Cible (*) PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1224,7 +1203,7 @@ Total des productions européennes programmes hors acquisitions et productions n
 ### INDICATEUR 1.2 Volume horaire de programmes inédits engagés par ARTE France
 
 <!-- tableau id=p042-t664 pages=42 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1263,7 +1242,7 @@ ARTE France poursuit le déploiement de sa stratégie d’investissements dans l
 ### INDICATEUR 2.1 Audiences linéaire et non linéaire
 
 <!-- tableau id=p043-t682 pages=43 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1306,7 +1285,7 @@ L’intérêt du public pour des programmes culturels de qualité ne cesse de s�
 ### INDICATEUR 3.1 Maîtrise des charges
 
 <!-- tableau id=p044-t672 pages=44 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1328,7 +1307,7 @@ Sources des données : ARTE France.
 <!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 842 ARTE France 45 -->
 
 <!-- tableau id=p045-t146 pages=45 -->
-Indicateur de suivi n°3-1-1 : Équivalents temps plein (ETP) :  Le nombre d'ETP correspond à l’effectif moyen pondéré de l’année.
+- **Titre** : Indicateur de suivi n°3-1-1 : Équivalents temps plein (ETP) :  Le nombre d'ETP correspond à l’effectif moyen pondéré de l’année.
 
 |  | 2016 › Réalisation | 2017 › Réalisation | 2018 › Prévision actualisée | 2018 › Réalisation* | 2019 › Réalisation* |
 | --- | --- | --- | --- | --- | --- |
@@ -1358,10 +1337,8 @@ La bonne gestion des charges courantes de la société s’accompagne de la mise
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p046-t262 pages=46 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -1373,10 +1350,8 @@ La bonne gestion des charges courantes de la société s’accompagne de la mise
 | Total des AE consommées |  | 283 330 563 | 283 330 563 |  |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p046-t450 pages=46 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -1393,10 +1368,8 @@ La bonne gestion des charges courantes de la société s’accompagne de la mise
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2018 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p047-t259 pages=47 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -1406,10 +1379,8 @@ La bonne gestion des charges courantes de la société s’accompagne de la mise
 | Total des AE consommées |  | 285 372 563 |  | 285 372 563 |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p047-t407 pages=47 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -1429,7 +1400,7 @@ La bonne gestion des charges courantes de la société s’accompagne de la mise
 | Total hors FdC et AdP |  | 283 330 563 |  |  | 283 330 563 |  |
 | Total* | 285 372 563 | 283 330 563 | 283 330 563 | 285 372 563 | 283 330 563 | 283 330 563 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 48 -->
@@ -1439,10 +1410,8 @@ La bonne gestion des charges courantes de la société s’accompagne de la mise
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p048-t264 pages=48 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1454,13 +1423,11 @@ La bonne gestion des charges courantes de la société s’accompagne de la mise
 | Total des crédits consommés |  |  | 283 330 563 | 283 330 563 |  | 283 330 563 | 283 330 563 |
 | Crédits ouverts - crédits consommés |  |  |  |  |  |  |  |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p048-t494 pages=48 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1472,10 +1439,8 @@ PASSAGE DU PLF À LA LFI
 <!-- p. 49 -->
 <!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 49 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p049-t157 pages=49 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2019 |  | CP 2019 |
 | --- | --- | --- | --- |
@@ -1485,10 +1450,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2019 (E4 = E1 – E2 – E3) | 0 | dont CP consommés en 2019 sur engagements 2019 (P4) | 0 |
 <!-- /tableau -->
 
-### RESTES À PAYER
-
 <!-- tableau id=p049-t400 pages=49 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1514,10 +1477,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### Action 01
 
-### ARTE France
-
 <!-- tableau id=p050-t218 pages=50 -->
-ARTE France
+- **Titre** : ARTE France
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1525,10 +1486,8 @@ ARTE France
 | Crédits de paiement |  | 283 330 563 | 283 330 563 |  | 283 330 563 | 283 330 563 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p050-t361 pages=50 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1668,7 +1627,7 @@ Note : les éléments transmis ici sont issus des projets d’arrêté des compt
 ### INDICATEUR 1.1 Proposer une offre radiophonique et culturelle de service public
 
 <!-- tableau id=p060-t289 pages=60 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1690,7 +1649,7 @@ Sources des données : Radio France, Données issues du logiciel de billetterie 
 ### INDICATEUR 1.2 Nombre d'évènements produits à la Maison de la radio
 
 <!-- tableau id=p060-t563 pages=60 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1742,7 +1701,7 @@ Ces résultats illustrent le statut de média public de référence et d’acteu
 ### INDICATEUR 2.1 mission
 
 <!-- tableau id=p062-t208 pages=62 -->
-Audience des antennes de Radio France (du point de vue du citoyen)
+- **Titre** : Audience des antennes de Radio France (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1764,7 +1723,7 @@ Sources des données : Médiamétrie (étude 126 000 radio et Médialocales 126
 ### INDICATEUR 2.2 Audience des offres numériques
 
 <!-- tableau id=p062-t539 pages=62 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1788,7 +1747,7 @@ Sources des données : OJD pour les visites, Médiamétrie pour les podcasts, A
 ### INDICATEUR 2.3 Fréquentation des évènements produits à la Maison de la radio
 
 <!-- tableau id=p063-t158 pages=63 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1851,7 +1810,7 @@ Avec plus de 14,8 millions d’auditeurs quotidiens et près de 200 millions de 
 ### INDICATEUR 3.1 Charges de personnel
 
 <!-- tableau id=p064-t596 pages=64 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1872,7 +1831,7 @@ Source des données : Radio France, comptes 2017 et 2018, budget 2019 et projet 
 ### INDICATEUR 3.2 Ressources propres
 
 <!-- tableau id=p065-t163 pages=65 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1890,7 +1849,7 @@ Source des données : Radio France, comptes 2017 et 2018, budget 2019 et projet 
 ### INDICATEUR 3.3 Evolution du résultat net
 
 <!-- tableau id=p065-t379 pages=65 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1939,10 +1898,8 @@ Le développement des ressources propres et des autres produits d’exploitation
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p067-t262 pages=67 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -1954,10 +1911,8 @@ Le développement des ressources propres et des autres produits d’exploitation
 | Total des AE consommées |  | 604 707 670 | 604 707 670 |  |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p067-t450 pages=67 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -1974,10 +1929,8 @@ Le développement des ressources propres et des autres produits d’exploitation
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2018 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p068-t259 pages=68 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -1987,10 +1940,8 @@ Le développement des ressources propres et des autres produits d’exploitation
 | Total des AE consommées |  | 608 791 670 |  | 608 791 670 |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p068-t407 pages=68 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -2010,7 +1961,7 @@ Le développement des ressources propres et des autres produits d’exploitation
 | Total hors FdC et AdP |  | 604 707 670 |  |  | 604 707 670 |  |
 | Total* | 608 791 670 | 604 707 670 | 604 707 670 | 608 791 670 | 604 707 670 | 604 707 670 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 69 -->
@@ -2030,10 +1981,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p069-t406 pages=69 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p069-t406 pages=69 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage définitif 2018 | Chiffrage initial 2019 | Chiffrage actualisé 2019 |
 | --- | --- | --- | --- |
@@ -2048,10 +1998,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p070-t264 pages=70 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2063,13 +2011,11 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 | Total des crédits consommés |  |  | 604 707 670 | 604 707 670 |  | 604 707 670 | 604 707 670 |
 | Crédits ouverts - crédits consommés |  |  |  |  |  |  |  |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p070-t494 pages=70 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2081,10 +2027,8 @@ PASSAGE DU PLF À LA LFI
 <!-- p. 71 -->
 <!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 71 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p071-t157 pages=71 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2019 |  | CP 2019 |
 | --- | --- | --- | --- |
@@ -2094,10 +2038,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2019 (E4 = E1 – E2 – E3) | 0 | dont CP consommés en 2019 sur engagements 2019 (P4) | 0 |
 <!-- /tableau -->
 
-### RESTES À PAYER
-
 <!-- tableau id=p071-t400 pages=71 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2123,10 +2065,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### Action 01
 
-### Radio France
-
 <!-- tableau id=p072-t218 pages=72 -->
-Radio France
+- **Titre** : Radio France
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2134,19 +2074,17 @@ Radio France
 | Crédits de paiement |  | 604 707 670 | 604 707 670 |  | 604 707 670 | 604 707 670 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p072-t361 pages=72 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
 | Titre 7 : Dépenses d’opérations financières | 604 707 670 | 604 707 670 | 604 707 670 | 604 707 670 |
 | Prêts et avances | 604 707 670 | 604 707 670 | 604 707 670 | 604 707 670 |
 | Total | 604 707 670 | 604 707 670 | 604 707 670 | 604 707 670 |
-<!-- /tableau -->
 
-Note : les éléments transmis ici sont issus des projets d’arrêté des comptes et du rapport financier 2019. À la date d’élaboration du RAP, ces éléments n’ont pas encore été définitivement validés, ni présentés et approuvés par les organes de gouvernance compétents de Radio France. Ils doivent donc être considérés comme provisoires.
+- **Note** : les éléments transmis ici sont issus des projets d’arrêté des comptes et du rapport financier 2019. À la date d’élaboration du RAP, ces éléments n’ont pas encore été définitivement validés, ni présentés et approuvés par les organes de gouvernance compétents de Radio France. Ils doivent donc être considérés comme provisoires.
+<!-- /tableau -->
 
 L’année 2019 a été marquée pour Radio France par des résultats d’audiences historiques enregistrés par ses offres, tant en broadcast (plus de 14,8 millions d’auditeurs quotidiens rassemblés sur ses sept antennes) que sur le numérique (près de 200 millions de visites par mois).
 
@@ -2216,7 +2154,7 @@ Les investissements hors réhabilitation (moyens techniques, développements num
 Le montant des investissements consacrés aux travaux de la réhabilitation s’élève à 30,9 M€ dont 4,2 M€ au titre des nouvelles opérations.
 
 <!-- tableau id=p075-t293 pages=75 -->
-Le tableau ci-dessous présente le financement de l’investissement nécessaire à la réhabilitation de la Maison de la radio (budget et réalisé 2019) :
+- **Titre** : Le tableau ci-dessous présente le financement de l’investissement nécessaire à la réhabilitation de la Maison de la radio (budget et réalisé 2019) :
 
 | Financement de l'investissement nécessaire à la réhabilitation de la Maison de la radio | Budget 2019 | Réalisé 2019 |
 | --- | --- | --- |
@@ -2316,7 +2254,7 @@ Après prise en compte de ces coûts, la société enregistre un résultat net n
 ### INDICATEUR 1.1 Part des dépenses de programmes dans les charges d'exploitation
 
 <!-- tableau id=p080-t284 pages=80 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2334,7 +2272,7 @@ Source des données  : France Médias Monde.
 ### INDICATEUR 1.2 Opinions favorables évaluant les valeurs d'expertise, d'objectivité et de référence
 
 <!-- tableau id=p080-t523 pages=80 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2409,7 +2347,7 @@ En 2019, les résultats d’opinions favorables de France 24, RFI et MCD évalua
 ### INDICATEUR 2.1 Volume de contacts pour France Médias Monde (audience linéaire et numérique)
 
 <!-- tableau id=p082-t208 pages=82 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2435,7 +2373,7 @@ L’empreinte numérique prend en compte : les visiteurs uniques sur les enviro
 ### INDICATEUR 2.2 Audience réelle totale hebdomadaire
 
 <!-- tableau id=p082-t545 pages=82 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2558,7 +2496,7 @@ Nombre de pays sondés Stable
 <!-- entete-page: 84 France Médias Monde Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 <!-- tableau id=p084-t141 pages=84 -->
-Indicateur de suivi 2-2-2 : Evolution des audiences numériques sur les environnements propres de la société
+- **Titre** : Indicateur de suivi 2-2-2 : Evolution des audiences numériques sur les environnements propres de la société
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Réalisation | 2018 Réalisation | 2019 Réalisation | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2585,7 +2523,7 @@ Les indicateurs du nombre de visites et du nombre de démarrages ne tiennent don
 Source des données  : Digital Analytix de ComScore jusqu’en Septembre 2017, depuis octobre 2017 AT Internet et Youtube Analytics.
 
 <!-- tableau id=p084-t527 pages=84 -->
-Indicateur de suivi 2-2-3 : Consommation de l’offre de programmes délinéarisés (tous environnements confondus)
+- **Titre** : Indicateur de suivi 2-2-3 : Consommation de l’offre de programmes délinéarisés (tous environnements confondus)
 
 | Consommation de l’offre de programmes délinéarisés (nombre de démarrages par mois) | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Réalisation | 2016 Réalisation | 2017 Réalisation | 2018 Réalisation | 2019 Réalisation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2601,7 +2539,7 @@ Nombre de programmes vidéo et audio consultés, y compris via les partenaires, 
 Sources des données : AT Internet - Analytics d’agrégateurs de contenus.
 
 <!-- tableau id=p084-t702 pages=84 -->
-Indicateur de suivi 2-2-4 : Evolution de la notoriété de France 24 et RFI
+- **Titre** : Indicateur de suivi 2-2-4 : Evolution de la notoriété de France 24 et RFI
 
 | Notoriété totale – Populations leaders d’opinion | Unité | Réalisation 2013 | Réalisation 2014 | Réalisation 2015 | Réalisation 2016 | Réalisation 2017 | Réalisation 2018 | Réalisation 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2717,7 +2655,7 @@ En 2019, les résultats de notoriété de France 24 et de RFI mesurés sur les p
 ### INDICATEUR 3.1 Maîtrise des charges
 
 <!-- tableau id=p087-t723 pages=87 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2738,7 +2676,7 @@ Tout comme pour les effectifs, les charges de personnel prennent en compte l'imp
 Source des données  : France Médias Monde
 
 <!-- tableau id=p088-t290 pages=88 -->
-Indicateur de suivi 3-1-1 : Nombre d'ETP permanents et non permanents
+- **Titre** : Indicateur de suivi 3-1-1 : Nombre d'ETP permanents et non permanents
 
 |  |  | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2760,7 +2698,7 @@ Sources de données  : France Médias Monde
 ### INDICATEUR 3.2 Ressources propres
 
 <!-- tableau id=p088-t601 pages=88 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2787,7 +2725,7 @@ Source des données : France Médias Monde.
 ### INDICATEUR 3.3 Résultat net
 
 <!-- tableau id=p089-t276 pages=89 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2836,10 +2774,8 @@ FMM a dégagé en 2019 un résultat opérationnel positif de 2,6 M€ grâce à
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p091-t262 pages=91 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -2851,10 +2787,8 @@ FMM a dégagé en 2019 un résultat opérationnel positif de 2,6 M€ grâce à
 | Total des AE consommées |  | 261 529 150 | 261 529 150 |  |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p091-t450 pages=91 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -2871,10 +2805,8 @@ FMM a dégagé en 2019 un résultat opérationnel positif de 2,6 M€ grâce à
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2018 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p092-t259 pages=92 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -2884,10 +2816,8 @@ FMM a dégagé en 2019 un résultat opérationnel positif de 2,6 M€ grâce à
 | Total des AE consommées |  | 263 162 750 |  | 263 162 750 |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p092-t407 pages=92 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -2907,7 +2837,7 @@ FMM a dégagé en 2019 un résultat opérationnel positif de 2,6 M€ grâce à
 | Total hors FdC et AdP |  | 261 529 150 |  |  | 261 529 150 |  |
 | Total* | 263 162 750 | 261 529 150 | 261 529 150 | 263 162 750 | 261 529 150 | 261 529 150 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 93 -->
@@ -2917,10 +2847,8 @@ FMM a dégagé en 2019 un résultat opérationnel positif de 2,6 M€ grâce à
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p093-t264 pages=93 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2932,13 +2860,11 @@ FMM a dégagé en 2019 un résultat opérationnel positif de 2,6 M€ grâce à
 | Total des crédits consommés |  |  | 261 529 150 | 261 529 150 |  | 261 529 150 | 261 529 150 |
 | Crédits ouverts - crédits consommés |  |  |  |  |  |  |  |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p093-t494 pages=93 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2950,10 +2876,8 @@ PASSAGE DU PLF À LA LFI
 <!-- p. 94 -->
 <!-- entete-page: 94 France Médias Monde Programme n° 844 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p094-t157 pages=94 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2019 |  | CP 2019 |
 | --- | --- | --- | --- |
@@ -2963,10 +2887,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2019 (E4 = E1 – E2 – E3) | 0 | dont CP consommés en 2019 sur engagements 2019 (P4) | 0 |
 <!-- /tableau -->
 
-### RESTES À PAYER
-
 <!-- tableau id=p094-t400 pages=94 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2992,10 +2914,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### Action 01
 
-### France Médias Monde
-
 <!-- tableau id=p095-t218 pages=95 -->
-France Médias Monde
+- **Titre** : France Médias Monde
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3003,10 +2923,8 @@ France Médias Monde
 | Crédits de paiement |  | 261 529 150 | 261 529 150 |  | 261 529 150 | 261 529 150 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p095-t361 pages=95 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -3249,7 +3167,7 @@ Note : Sont présentées ci-dessous les données prévisionnelles d’arrêté 
 ### INDICATEUR 1.1 Part des fonds menacés de dégradation sauvegardée en numérique
 
 <!-- tableau id=p103-t272 pages=103 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3269,7 +3187,7 @@ Source des données :  INA.
 ### INDICATEUR 1.2 Nombre de vidéos vues en ligne par le grand public
 
 <!-- tableau id=p103-t512 pages=103 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3325,7 +3243,7 @@ Après la très forte hausse des années 2017 et 2018, en particulier sur Facebo
 ### INDICATEUR 2.1 Taux d'insertion professionnelle des diplômés
 
 <!-- tableau id=p105-t208 pages=105 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3366,7 +3284,7 @@ On peut remarquer au travers de l’étude sur l’insertion professionnelle des
 ### INDICATEUR 3.1 Maîtrise des charges
 
 <!-- tableau id=p106-t208 pages=106 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3385,7 +3303,7 @@ Mode de calcul :
 Source des données : INA.
 
 <!-- tableau id=p106-t420 pages=106 -->
-Indicateur de suivi 3.1.1 : Nombre d’ETP permanents et non-permanents
+- **Titre** : Indicateur de suivi 3.1.1 : Nombre d’ETP permanents et non-permanents
 
 |  | Unité | Réalisation 2015 | Réalisation 2016 | Réalisation 2017 | Réalisation 2018 | Réalisation 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3396,7 +3314,7 @@ Indicateur de suivi 3.1.1 : Nombre d’ETP permanents et non-permanents
 ### INDICATEUR 3.2 Ressources propres
 
 <!-- tableau id=p106-t567 pages=106 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3410,7 +3328,7 @@ Mode de calcul :  Recettes commerciales totales de l’INA
 Source des données  : INA, rapports d’exécution du COM4, et rapports de gestion des exercices clôturés pour les réalisations 2015-2019.
 
 <!-- tableau id=p106-t715 pages=106 -->
-Indicateur de suivi 3-2-1 : Chiffres d’affaires des activités de formation et de cessions des droits
+- **Titre** : Indicateur de suivi 3-2-1 : Chiffres d’affaires des activités de formation et de cessions des droits
 
 |  | Unité | Réalisation 2015 | Réalisation 2016 | Réalisation 2017 | Réalisation 2018 | Réalisation 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3466,10 +3384,8 @@ Parallèlement, l’INA poursuit sa politique de maîtrise de ses charges d’ex
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p108-t262 pages=108 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -3481,10 +3397,8 @@ Parallèlement, l’INA poursuit sa politique de maîtrise de ses charges d’ex
 | Total des AE consommées |  | 89 185 942 | 89 185 942 |  |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p108-t450 pages=108 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -3501,10 +3415,8 @@ Parallèlement, l’INA poursuit sa politique de maîtrise de ses charges d’ex
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2018 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p109-t259 pages=109 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -3514,10 +3426,8 @@ Parallèlement, l’INA poursuit sa politique de maîtrise de ses charges d’ex
 | Total des AE consommées |  | 90 411 142 |  | 90 411 142 |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p109-t407 pages=109 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -3537,7 +3447,7 @@ Parallèlement, l’INA poursuit sa politique de maîtrise de ses charges d’ex
 | Total hors FdC et AdP |  | 89 185 942 |  |  | 89 185 942 |  |
 | Total* | 90 411 142 | 89 185 942 | 89 185 942 | 90 411 142 | 89 185 942 | 89 185 942 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 110 -->
@@ -3557,10 +3467,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p110-t406 pages=110 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p110-t406 pages=110 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage définitif 2018 | Chiffrage initial 2019 | Chiffrage actualisé 2019 |
 | --- | --- | --- | --- |
@@ -3575,10 +3484,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p111-t264 pages=111 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3590,13 +3497,11 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 | Total des crédits consommés |  |  | 89 185 942 | 89 185 942 |  | 89 185 942 | 89 185 942 |
 | Crédits ouverts - crédits consommés |  |  |  |  |  |  |  |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p111-t494 pages=111 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3608,10 +3513,8 @@ PASSAGE DU PLF À LA LFI
 <!-- p. 112 -->
 <!-- entete-page: 112 Institut national de l'audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p112-t157 pages=112 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2019 |  | CP 2019 |
 | --- | --- | --- | --- |
@@ -3621,10 +3524,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2019 (E4 = E1 – E2 – E3) | 0 | dont CP consommés en 2019 sur engagements 2019 (P4) | 0 |
 <!-- /tableau -->
 
-### RESTES À PAYER
-
 <!-- tableau id=p112-t400 pages=112 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3650,10 +3551,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### Action 01
 
-### Institut national de l'audiovisuel
-
 <!-- tableau id=p113-t218 pages=113 -->
-Institut national de l'audiovisuel
+- **Titre** : Institut national de l'audiovisuel
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3661,10 +3560,8 @@ Institut national de l'audiovisuel
 | Crédits de paiement |  | 89 185 942 | 89 185 942 |  | 89 185 942 | 89 185 942 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p113-t361 pages=113 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -3834,7 +3731,7 @@ En 2019, l’action de TV5 Monde s’est principalement concentrée sur les deux
 ### INDICATEUR 1.1 Part des dépenses de programmes dans les charges d'exploitation totales
 
 <!-- tableau id=p121-t289 pages=121 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3883,7 +3780,7 @@ A compter du second semestre 2019, TV5MONDE a préparé la réorientation progre
 ### INDICATEUR 2.1 Audience réelle
 
 <!-- tableau id=p122-t400 pages=122 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3913,7 +3810,7 @@ Asie – Gallup ; BARC
 <!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 847 TV5 Monde 123 -->
 
 <!-- tableau id=p123-t130 pages=123 -->
-Indicateur de suivi 2-1-1 : notoriété totale
+- **Titre** : Indicateur de suivi 2-1-1 : notoriété totale
 
 | Notoriété totale | Unité | Réalisation 2013 | Réalisation 2014 | Réalisation 2015 | Réalisation 2016 | Réalisation 2017 | Réalisation 2018 | Réalisation 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3934,7 +3831,7 @@ Le pourcentage de notoriété totale est obtenu en divisant le nombre de répond
 ### INDICATEUR 2.2 Audience des offres numériques
 
 <!-- tableau id=p123-t430 pages=123 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3995,7 +3892,7 @@ Les audiences sont en forte augmentation tant sur les offres linéaires que num�
 ### INDICATEUR 3.1 Evolution des ressources propres
 
 <!-- tableau id=p125-t208 pages=125 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4027,7 +3924,7 @@ Ce ratio permet de suivre l’évolution des ressources provenant des financemen
 ### INDICATEUR 3.2 Maîtrise des charges
 
 <!-- tableau id=p125-t564 pages=125 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2019 Réalisation | 2020 Cible PAP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4049,7 +3946,7 @@ Source des données  : TV5 Monde
 <!-- entete-page: 126 TV5 Monde Programme n° 847 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 <!-- tableau id=p126-t141 pages=126 -->
-Indicateur de suivi 3-2-1 : Nombre d'ETP permanents et non permanents
+- **Titre** : Indicateur de suivi 3-2-1 : Nombre d'ETP permanents et non permanents
 
 |  |  | Réalisation 2014 | Réalisation 2015 | Réalisation 2016 | Réalisation 2017 | Réalisation 2018 | Réalisation 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4126,10 +4023,8 @@ D’une manière générale, les efforts de maîtrise des coûts et des effectif
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p128-t262 pages=128 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -4141,10 +4036,8 @@ D’une manière générale, les efforts de maîtrise des coûts et des effectif
 | Total des AE consommées |  | 77 749 150 | 77 749 150 |  |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p128-t450 pages=128 lignes="Prévision LFI 2019|Consommation 2019" -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- |
@@ -4161,10 +4054,8 @@ D’une manière générale, les efforts de maîtrise des coûts et des effectif
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2018 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p129-t259 pages=129 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -4174,10 +4065,8 @@ D’une manière générale, les efforts de maîtrise des coûts et des effectif
 | Total des AE consommées |  | 78 974 350 |  | 78 974 350 |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p129-t407 pages=129 lignes="Prévision LFI 2018|Consommation 2018" -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
@@ -4197,7 +4086,7 @@ D’une manière générale, les efforts de maîtrise des coûts et des effectif
 | Total hors FdC et AdP |  | 77 749 150 |  |  | 77 749 150 |  |
 | Total* | 78 974 350 | 77 749 150 | 77 749 150 | 78 974 350 | 77 749 150 | 77 749 150 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 130 -->
@@ -4207,10 +4096,8 @@ D’une manière générale, les efforts de maîtrise des coûts et des effectif
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p130-t264 pages=130 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4222,13 +4109,11 @@ D’une manière générale, les efforts de maîtrise des coûts et des effectif
 | Total des crédits consommés |  |  | 77 749 150 | 77 749 150 |  | 77 749 150 | 77 749 150 |
 | Crédits ouverts - crédits consommés |  |  |  |  |  |  |  |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p130-t494 pages=130 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4240,10 +4125,8 @@ PASSAGE DU PLF À LA LFI
 <!-- p. 131 -->
 <!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Programme n° 847 TV5 Monde 131 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p131-t157 pages=131 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2019 |  | CP 2019 |
 | --- | --- | --- | --- |
@@ -4253,10 +4136,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2019 (E4 = E1 – E2 – E3) | 0 | dont CP consommés en 2019 sur engagements 2019 (P4) | 0 |
 <!-- /tableau -->
 
-### RESTES À PAYER
-
 <!-- tableau id=p131-t400 pages=131 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4282,10 +4163,8 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 ### Action 01
 
-### TV5 Monde
-
 <!-- tableau id=p132-t218 pages=132 -->
-TV5 Monde
+- **Titre** : TV5 Monde
 
 | (y.c. FdC et AdP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4293,10 +4172,8 @@ TV5 Monde
 | Crédits de paiement |  | 77 749 150 | 77 749 150 |  | 77 749 150 | 77 749 150 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p132-t361 pages=132 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |

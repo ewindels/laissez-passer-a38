@@ -239,7 +239,7 @@ Le SGPFUE coordonnera, en lien avec les différents ministères concernés, l’
 ### Indicateur 1.1 : Taux d'application des lois (P129)
 
 <!-- tableau id=p010-t421 pages=10 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -252,7 +252,7 @@ Le SGPFUE coordonnera, en lien avec les différents ministères concernés, l’
 ### Indicateur 1.2 : Taux de déficit de transposition des directives européennes (P129)
 
 <!-- tableau id=p010-t604 pages=10 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -267,7 +267,7 @@ Le SGPFUE coordonnera, en lien avec les différents ministères concernés, l’
 ### Indicateur 2.1 : Niveau de sécurité des systèmes d'information de l'État (P129)
 
 <!-- tableau id=p011-t183 pages=11 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -582,7 +582,7 @@ L’organisation du suivi de la transposition des directives au plan interne ré
 ### INDICATEUR mission 1.1 – Taux d'application des lois
 
 <!-- tableau id=p021-t334 pages=21 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -613,7 +613,7 @@ Les résultats sont obtenus à partir du quotient suivant :
 - Dénominateur : nombre total de mesures nécessaires à l’application des lois promulguées entre le début de la XVe législature et le 30 juin de l’année N.
 
 <!-- tableau id=p021-t679 pages=21-22 -->
-Décomposition par ministère - Réalisé 2020
+- **Titre** : Décomposition par ministère - Réalisé 2020
 
 |  |  |
 | --- | --- |
@@ -662,7 +662,7 @@ Une cible ne peut être fixée pour le taux d’application des lois de plus de 
 ### INDICATEUR mission 1.2 – Taux de déficit de transposition des directives européennes
 
 <!-- tableau id=p022-t589 pages=22 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -691,7 +691,7 @@ Les résultats sont obtenus à partir du quotient suivant :
 981 directives.
 
 <!-- tableau id=p023-t183 pages=23 -->
-Ministères Avant échéance Retard compris entre 0 et 6 mois Retard compris entre 6 et 12 mois Retard supérieur à 12 mois Total
+- **Titre** : Ministères Avant échéance Retard compris entre 0 et 6 mois Retard compris entre 6 et 12 mois Retard supérieur à 12 mois Total
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -777,7 +777,7 @@ Le sondage grand public réalisé sur la période du précédent plan gouverneme
 ### INDICATEUR 2.1 – Niveau d'information sur l'action du gouvernement
 
 <!-- tableau id=p024-t613 pages=24 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -846,7 +846,7 @@ Pour ces raisons, la prévision 2022 est réévaluée à 300 millions de visites
 ### INDICATEUR 2.2 – Niveau de connaissance des citoyens sur le danger des drogues
 
 <!-- tableau id=p026-t158 pages=26 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -893,7 +893,7 @@ L'indicateur retenu au titre de cet objectif stratégique permet de mesurer la p
 ### INDICATEUR 3.1 – Niveau de mobilisation des partenaires locaux dans la lutte contre les drogues
 
 <!-- tableau id=p027-t248 pages=27 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -938,7 +938,7 @@ France Stratégie apporte également son appui (gestion des ressources humaines,
 ### INDICATEUR 4.1 – Apport des travaux stratégiques et prospectifs pour éclairer l'action des pouvoirs publics et préparer les réformes
 
 <!-- tableau id=p028-t301 pages=28 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1021,7 +1021,7 @@ Le ressenti réel des utilisateurs est par ailleurs souvent lié au débit dispo
 ### INDICATEUR mission 5.1 – Niveau de sécurité des systèmes d'information de l'État
 
 <!-- tableau id=p030-t545 pages=30 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1097,7 +1097,7 @@ Ce taux tient compte du déploiement planifié ou non de nouveaux équipements (
 ### INDICATEUR 5.2 – Taux de sites sensibles ayant subi un incident dont la durée globale est supérieure à 4h
 
 <!-- tableau id=p032-t583 pages=32 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1148,7 +1148,7 @@ Le sous-indicateur « Nombre d’API référencées sur API.gouv.fr » vise à
 ### INDICATEUR 6.1 – Ouverture et diffusion des données publiques
 
 <!-- tableau id=p033-t724 pages=33 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1205,7 +1205,7 @@ L’assiette des démarches pour le calcul de l’indice change au fur et à mes
 7.1 – Ratio d'efficience bureautique (du point de vue du contribuable)
 
 <!-- tableau id=p035-t240 pages=35 -->
-* "Ratio d'efficience bureautique"
+- **Titre** : * "Ratio d'efficience bureautique"
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1265,7 +1265,7 @@ Par ailleurs, les effectifs assurant le déploiement et le soutien des postes on
 7.2 – Efficience de la gestion immobilière (du point de vue du contribuable)
 
 <!-- tableau id=p036-t431 pages=36 -->
-* "Efficience de la gestion immobilière"
+- **Titre** : * "Efficience de la gestion immobilière"
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1328,7 +1328,7 @@ La prévision 2022 (206,75€/m²) est liée à la volonté de lancer l’ensemb
 7.3 – Ratio d'efficience de la gestion des ressources humaines (du point de vue du contribuable)
 
 <!-- tableau id=p037-t534 pages=37 -->
-* "Efficience de la gestion des ressources humaines"
+- **Titre** : * "Efficience de la gestion des ressources humaines"
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1397,7 +1397,7 @@ D’une manière générale, le poids relatif de cet indicateur doit être mis e
 7.4 – Respect des coûts et délais des grands projets d'investissement (du point de vue du contribuable)
 
 <!-- tableau id=p039-t175 pages=39 -->
-* "Respect des coûts et délais des grands projets"
+- **Titre** : * "Respect des coûts et délais des grands projets"
 
 | Taux d'écart calendaire agrégé (projets immobiliers) | Unité › % | 2019 Réalisation › Non applicable | 2020 Réalisation › Non connu | 2021 Prévision PAP 2021 › Non déterminé | 2021 Prévision actualisée › Non déterminé | 2022 Prévision › Non déterminé | 2023 Cible › Non déterminé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1461,7 +1461,7 @@ Enfin, il convient de souligner les effets positifs des différentes actions d�
 7.5 – Efficience de la fonction achat (du point de vue du contribuable)
 
 <!-- tableau id=p040-t303 pages=40 -->
-* "Efficience de la fonction achat"
+- **Titre** : * "Efficience de la fonction achat"
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1500,7 +1500,7 @@ Par ailleurs, un plan d’envergure des achats de l’État a été lancé en 20
 7.6 – Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987 (du point de vue du citoyen)
 
 <!-- tableau id=p041-t175 pages=41 -->
-* "Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987"
+- **Titre** : * "Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987"
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1540,7 +1540,7 @@ Le CIVEN est une autorité administrative indépendante chargée d'indemniser le
 ### INDICATEUR 8.1 – Délais moyens d’instruction et de paiement des demandes d’indemnisation des victimes des essais nucléaires
 
 <!-- tableau id=p042-t189 pages=42 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1583,10 +1583,8 @@ Par ailleurs, en matière de gestion des délais de paiement des indemnisations,
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p043-t262 pages=43 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1601,10 +1599,8 @@ Par ailleurs, en matière de gestion des délais de paiement des indemnisations,
 | Total | 247 827 253 | 278 853 105 | 131 896 991 | 47 803 372 | 2 449 089 | 708 829 810 | 21 961 469 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p043-t522 pages=43 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1624,10 +1620,8 @@ Par ailleurs, en matière de gestion des délais de paiement des indemnisations,
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p044-t263 pages=44 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1642,10 +1636,8 @@ Par ailleurs, en matière de gestion des délais de paiement des indemnisations,
 | Total | 236 548 927 | 287 023 697 | 148 039 738 | 46 721 305 | 2 549 089 | 720 882 756 | 21 450 000 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p044-t522 pages=44 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1663,10 +1655,8 @@ Par ailleurs, en matière de gestion des délais de paiement des indemnisations,
 <!-- p. 45 -->
 <!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Coordination du travail gouvernemental Programme n° 129 45 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p045-t226 pages=45 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1705,10 +1695,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable («nc») en 2022, le montant pris en compte dans le total 2022 correspond au dernier chiffrage connu (montant 2021 ou 2020); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
-
-<!-- tableau id=p046-t425 pages=46 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
+<!-- tableau id=p046-t425 pages=46 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
@@ -1724,10 +1713,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p047-t286 pages=47 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1751,10 +1738,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
 
 Le programme 129 « Coordination du travail gouvernemental » ne connaît pas d’évolution de périmètre en 2022.
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p049-t257 pages=49 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1770,10 +1755,8 @@ TRANSFERTS EN CRÉDITS
 | Comité interministériel de la laïcité | ► 216 | -163 757 | -53 856 | -217 613 | -77 000 | -77 000 | -294 613 | -294 613 |
 <!-- /tableau -->
 
-### TRANSFERTS EN ETPT
-
 <!-- tableau id=p049-t505 pages=49 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -1822,10 +1805,9 @@ Les crédits hors titre 2 font l’objet d’un transfert sortant vers le progra
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p050-t588 pages=50 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p050-t588 pages=50 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2021 (1) | Effet des mesures de périmètre pour 2022 (2) | Effet des mesures de transfert pour 2022 (3) | Effet des corrections techniques pour 2022 (4) | Impact des schémas d’emplois pour 2022 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2021 sur 2022 | dont impact des schémas d'emplois 2022 sur 2022 | Plafond demandé pour 2022 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1846,10 +1828,9 @@ Le plafond d'emplois du programme 129 pour 2022 s'élève à 2 870 ETPT, en haus
 <!-- p. 51 -->
 <!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 51 -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p051-t178 pages=51 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p051-t178 pages=51 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1877,10 +1858,9 @@ Le schéma d'emplois du programme 129 s'élève à +107 ETP pour 2022, répartis
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p051-t616 pages=51 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p051-t616 pages=51 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2021 | PLF 2022 | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2022 | Dont extension en année pleine du schéma d'emplois 2021 sur 2022 | Dont impact du schéma d'emplois 2022 sur 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1888,7 +1868,9 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 2 758,00 | 2 870,05 | \+2,00 | 0,00 | 0,00 | \+110,05 | \+31,00 | \+79,05 |
 <!-- /tableau -->
 
-<!-- tableau id=p051-t720 pages=51 unite="(en ETP)" -->
+<!-- tableau id=p051-t720 pages=51 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois (Prévision PAP) | ETP au 31/12/2022 (Prévision PAP) |
 | --- | --- | --- |
 | Administration centrale | \+107,00 | 2 838,00 |
@@ -1898,10 +1880,8 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 <!-- p. 52 -->
 <!-- entete-page: 52 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p052-t178 pages=52 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l'action ou de la sous-action | ETPT |
 | --- | --- |
@@ -1923,10 +1903,8 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 Les indicateurs de gestion des ressources humaines sont présentés dans le volet « Performance ».
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p053-t221 pages=53 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2021 | PLF 2022 |
 | --- | --- | --- |
@@ -1947,10 +1925,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 Le montant de la contribution employeur au compte d'affectation spéciale (CAS) "Pensions" est de 30,63  M€ au titre des personnels civils (taux de cotisation de 74,6 %) et de 4,92 M€ au titre des personnels militaires (taux de cotisation de 126,07 %).
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p053-t529 pages=53-54 unite="(en millions d'euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p053-t529 pages=53-54 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors | CAS Pensions |
 | --- | --- |
@@ -2008,10 +1985,8 @@ Le rebasage des dépenses au profil atypique hors GIPA correspond au rembourseme
 
 Les autres variations de dépenses de personnel s'élèvent à 0,66 M€ et comprennent notamment la variation des prestations sociales et allocations diverses (0,12 M€) et le financement de la protection sociale complémentaire des agents (0,54 M€).
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p054-t691 pages=54 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2027,10 +2002,8 @@ COÛTS ENTRÉE-SORTIE
 
 Les coûts d'entrée supérieurs aux coûts de sortie des contractuels résultent de la haute qualification des contractuels entrants qui sont également de plus en plus expérimentés.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p055-t200 pages=55 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2022 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2040,10 +2013,8 @@ MESURES CATÉGORIELLES
 | Total |  |  |  |  |  | 800 000 | 800 000 |
 <!-- /tableau -->
 
-### ACTION SOCIALE - HORS TITRE 2
-
 <!-- tableau id=p055-t390 pages=55 -->
-ACTION SOCIALE - HORS TITRE 2
+- **Titre** : ACTION SOCIALE - HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -2100,7 +2071,7 @@ Au-delà de ce premier projet « FranceConnect », un projet « FranceConnect ph
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p057-t152 pages=57 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2019 et années précédentes › AE | 2019 et années précédentes › CP | 2020 Exécution › AE | 2020 Exécution › CP | 2021 Prévision › AE | 2021 Prévision › CP | 2022 Prévision › AE | 2022 Prévision › CP | 2023 et années suivantes › AE | 2023 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2110,7 +2081,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p057-t274 pages=57 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -2139,10 +2110,8 @@ Ces gains sont répartis entre toutes les administrations (FranceConnect est uti
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p058-t188 pages=58 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) |  | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | AE (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | CP (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -2189,10 +2158,8 @@ Service d’information du gouvernement : 7,8 M€. Ce montant correspond prin
 
 ### ACTION 14,0 %
 
-### 01 – Coordination du travail gouvernemental
-
 <!-- tableau id=p060-t242 pages=60 -->
-01 – Coordination du travail gouvernemental
+- **Titre** : 01 – Coordination du travail gouvernemental
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2241,10 +2208,8 @@ Les crédits de titre 2 inscrits sur l'action 01 permettent le financement de st
 
 Le comité d’indemnisation des victimes des essais nucléaires (CIVEN) a été créé par la loi n° 2010-2 du 5 janvier 2010 relative à la reconnaissance et à l'indemnisation des victimes des essais nucléaires français. Depuis la loi de finances initiale pour 2014 et le rattachement de ce comité au programme 129, les crédits de l’action 01 prennent en charge les indemnisations versées sous forme de capital aux victimes ainsi que les frais d’expertise médicale y afférents.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p061-t251 pages=61 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2315,10 +2280,8 @@ La consommation des crédits est fonction du nombre de demandes déposées par l
 
 ### ACTION 53,1 %
 
-### 02 – Coordination de la sécurité et de la défense
-
 <!-- tableau id=p062-t529 pages=62 -->
-02 – Coordination de la sécurité et de la défense
+- **Titre** : 02 – Coordination de la sécurité et de la défense
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2359,10 +2322,8 @@ Créé par décret n° 2002-497 du 12 avril 2002, le groupement interministérie
 
 Le GIC est adossé administrativement et financièrement au SGDSN depuis le 1 er mai 2016. Cette évolution a été actée par le décret n° 2016-1772 du 20 décembre 2016 qui a fait du GIC un service à compétence nationale, rattaché au Premier ministre.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p063-t573 pages=63 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2495,10 +2456,8 @@ Le SGDSN prévoit une dotation de 2,6 M€ en AE et 2,4 M€ en CP pour les d�
 
 ### ACTION 2,4 %
 
-### 03 – Coordination de la politique européenne
-
 <!-- tableau id=p067-t175 pages=67 -->
-03 – Coordination de la politique européenne
+- **Titre** : 03 – Coordination de la politique européenne
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2526,10 +2485,8 @@ Sa mission de coordination interministérielle sur les dossiers européens s’�
 
 Le SGAE est également compétent pour connaître des questions traitées dans le cadre d’autres institutions ou organisations internationales, lorsqu’elles relèvent de la compétence communautaire et font, à ce titre, l’objet d’une coordination communautaire (Organisation mondiale du commerce – OMC –, Cnuced, etc.).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p067-t638 pages=67 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2567,10 +2524,8 @@ Le soutien financier du SGAE au groupement d’intérêt économique « Toute l�
 
 ### ACTION 14,6 %
 
-### 10 – Soutien
-
 <!-- tableau id=p068-t566 pages=68 -->
-10 – Soutien
+- **Titre** : 10 – Soutien
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2601,10 +2556,8 @@ La DSAF exerce le soutien notamment administratif du Premier ministre et de son 
 
 Cette direction peut se voir confier l'animation, la coordination et le pilotage opérationnel de la mise en œuvre de politiques et de projets qui intéressent plusieurs services et autorités budgétairement rattachés au Premier ministre. Elle identifie et met en œuvre les projets de modernisation et de mutualisation des fonctions transversales. Elle propose et met en œuvre une stratégie de développement durable des services du Premier ministre.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p069-t293 pages=69 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2809,10 +2762,8 @@ Les crédits d’intervention prévus pour 2022 s’élèvent à 9,7 M€ en AE
 
 ### ACTION 3,2 %
 
-### 11 – Stratégie et prospective
-
 <!-- tableau id=p073-t164 pages=73 -->
-11 – Stratégie et prospective
+- **Titre** : 11 – Stratégie et prospective
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2939,10 +2890,8 @@ Il peut rendre des avis sur des politiques déjà adoptées, et indiquer ce qui 
 
 Il peut également fournir des propositions pour informer l’ensemble des acteurs du débat politique, le Gouvernement, les parlementaires et les citoyens.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p076-t253 pages=76 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3032,10 +2981,8 @@ Enfin 0,5 M€ est prévu au titre d'appels à projet de recherche.
 
 ### ACTION 3,9 %
 
-### 13 – Ordre de la Légion d'honneur
-
 <!-- tableau id=p078-t175 pages=78 -->
-13 – Ordre de la Légion d'honneur
+- **Titre** : 13 – Ordre de la Légion d'honneur
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3043,10 +2990,8 @@ Enfin 0,5 M€ est prévu au titre d'appels à projet de recherche.
 | Crédits de paiement | 0 | 27 949 089 | 27 949 089 | 0 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p078-t314 pages=78 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3061,10 +3006,8 @@ L'action de la Grande chancellerie de la Légion d'honneur est détaillée dans 
 
 ### ACTION 2,3 %
 
-### 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives
-
 <!-- tableau id=p078-t544 pages=78 -->
-15 – Mission interministérielle de lutte contre les drogues et les conduites addictives
+- **Titre** : 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3106,10 +3049,8 @@ Ce volet doit permettre d’améliorer la connaissance des routes de la drogue e
 <!-- p. 80 -->
 <!-- entete-page: 80 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p080-t150 pages=80 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3196,10 +3137,8 @@ Le montant prévisionnel du fonds de concours pour 2022 est de 20 M€, en prog
 
 ### ACTION 6,3 %
 
-### 16 – Coordination de la politique numérique
-
 <!-- tableau id=p082-t388 pages=82 -->
-16 – Coordination de la politique numérique
+- **Titre** : 16 – Coordination de la politique numérique
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3222,10 +3161,8 @@ Ces missions appellent une grande variété de métiers et de formats d’action
 <!-- p. 83 -->
 <!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Coordination du travail gouvernemental Programme n° 129 83 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p083-t150 pages=83 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3370,10 +3307,8 @@ Le fonds de concours n° 1-2-00336 « Participation au programme VITAM » ser
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p087-t226 pages=87 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3392,10 +3327,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p087-t550 pages=87 -->
-EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2021 › ETPT rémunérés par d’autres programmes (1) | LFI 2021 › ETPT rémunérés par ce programme (1) | LFI 2021 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2021 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2021 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2021 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2022 › ETPT rémunérés par d’autres programmes (1) | PLF 2022 › ETPT rémunérés par ce programme (1) | PLF 2022 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2022 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2022 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2022 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3410,10 +3343,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 <!-- p. 88 -->
 <!-- entete-page: 88 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p088-t140 pages=88 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -3505,7 +3436,9 @@ D’autre part, l’institution poursuit les projets relatifs à ses missions pr
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p090-t626 pages=90 unite="(en ETPT)" -->
+<!-- tableau id=p090-t626 pages=90 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 405 | 405 |
@@ -3581,10 +3514,9 @@ En 2022, l’IHEDN consolidera le modèle de sa nouvelle offre de formation asso
 <!-- p. 92 -->
 <!-- entete-page: 92 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLF 2022 -->
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p092-t150 pages=92 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p092-t150 pages=92 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3599,7 +3531,9 @@ L’État, et le Secrétariat général de la défense et de la sécurité natio
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p092-t427 pages=92 unite="(en ETPT)" -->
+<!-- tableau id=p092-t427 pages=92 -->
+- **Unité** : (en ETPT)
+
 | Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | LFI 2021 (1) › 83 83 | PLF 2022 › 71 71 |
 | --- | --- | --- |
 | Autres emplois en fonction dans l’opérateur : | 12 | 12 |
@@ -3629,10 +3563,9 @@ L’assemblée générale du GIP se réunit trois fois par an. La MILDECA assure
 
 Le programme pluriannuel de travail 2022-2024 fait l’objet de consultation avec les membres du GIP et le collège scientifique (renouvelé en mars 2021) pour une finalisation en fin d’année 2021.
 
-### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p093-t372 pages=93 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p093-t372 pages=93 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | LFI 2021 › Autorisations d’engagement | LFI 2021 › Crédits de paiement | PLF 2022 › Autorisations d’engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3662,7 +3595,9 @@ Un transfert de 90 000 € est prévu en provenance des services de l'État sui
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p094-t167 pages=94 unite="(en ETPT)" -->
+<!-- tableau id=p094-t167 pages=94 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2021 (1) | PLF 2022 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 29 | 29 |
@@ -3908,7 +3843,7 @@ Le sous-indicateur CNIL 1.6 précise le niveau de suivi, par les responsables de
 ### INDICATEUR 1.1 – Nombre de dossiers et de réclamations traités par an et par un ETP d'agent traitant
 
 <!-- tableau id=p102-t427 pages=102 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4031,7 +3966,7 @@ Les actions organisationnelles et techniques conduites par le SRP pour l’accom
 ### INDICATEUR 1.2 – Nombre de déclarations de responsables publics contrôlées par la HATVP
 
 <!-- tableau id=p105-t158 pages=105 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4057,7 +3992,7 @@ Aucune élection n’est à ce jour prévue en 2023. La Haute Autorité s’atta
 ### INDICATEUR 1.3 – Délai moyen d'instruction des dossiers
 
 <!-- tableau id=p105-t677 pages=105-106 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4213,7 +4148,7 @@ L’effet des mesures mises en place dès 2019 ainsi que l’effort sur l’inst
 ### INDICATEUR 1.4 – Nombre de contrôles réalisés
 
 <!-- tableau id=p109-t322 pages=109 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4276,7 +4211,7 @@ En tablant sur un « retour à la normale » sur le plan sanitaire, prévision
 ### INDICATEUR 1.5 – Délai moyen de publication des rapports du CGLPL
 
 <!-- tableau id=p110-t641 pages=110 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4323,7 +4258,7 @@ Cet indicateur, déjà suivi en interne, présente une évolution positive, comm
 ### INDICATEUR 1.6 – Taux d'effectivité du suivi des prises de position des AAI
 
 <!-- tableau id=p111-t454 pages=111 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4412,7 +4347,7 @@ Il a également pour missions de veiller à l’accessibilité des programmes de
 ### INDICATEUR 2.1 – Développer et offrir une expertise reconnue permettant d'éclairer avec réactivité la décision politique ou le débat public
 
 <!-- tableau id=p114-t189 pages=114 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4624,7 +4559,7 @@ Enfin, la CNIL poursuit les efforts entrepris pour se conformer à la loi du 10 
 3.1 – Ratio d'efficience bureautique (du point de vue du contribuable)
 
 <!-- tableau id=p119-t215 pages=119 -->
-* "Ratio d'efficience bureautique"
+- **Titre** : * "Ratio d'efficience bureautique"
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4713,7 +4648,7 @@ Le ratio est ainsi revu à 1 600€ par poste de travail pour l’année 2021, 
 3.2 – Efficience de la gestion immobilière (du point de vue du contribuable)
 
 <!-- tableau id=p120-t715 pages=120 -->
-* "Efficience de la gestion immobilière"
+- **Titre** : * "Efficience de la gestion immobilière"
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4761,7 +4696,7 @@ Les ratios indiqués pour 2022 et 2023 ne prennent pas en compte le potentiel d�
 3.3 – Ratio d'efficience de la gestion des ressources humaines (du point de vue du contribuable)
 
 <!-- tableau id=p121-t618 pages=121 -->
-* "Efficience de la gestion des ressources humaines"
+- **Titre** : * "Efficience de la gestion des ressources humaines"
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4847,7 +4782,7 @@ En 2021, la prévision du ratio d’efficience de la gestion des ressources huma
 3.4 – Part des bénéficiaires de l'obligation d'emploi prévue par la loi n°87-517 du 10 juillet 1987 (du point de vue du citoyen)
 
 <!-- tableau id=p123-t313 pages=123 -->
-* "Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987"
+- **Titre** : * "Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987"
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4935,10 +4870,8 @@ Pour illustration, la CNIL qui a porté le total des bénéficiaires de ce dispo
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p125-t262 pages=125 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4953,10 +4886,8 @@ Pour illustration, la CNIL qui a porté le total des bénéficiaires de ce dispo
 | Total | 53 761 644 | 15 870 568 | 820 000 | 46 682 781 | 117 134 993 | 0 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p125-t526 pages=125 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4976,10 +4907,8 @@ Pour illustration, la CNIL qui a porté le total des bénéficiaires de ce dispo
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p126-t263 pages=126 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4994,10 +4923,8 @@ Pour illustration, la CNIL qui a porté le total des bénéficiaires de ce dispo
 | Total | 50 779 259 | 15 464 543 | 225 240 | 37 495 829 | 103 964 871 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p126-t527 pages=126 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2021 | FdC et AdP prévus en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5015,10 +4942,8 @@ Pour illustration, la CNIL qui a porté le total des bénéficiaires de ce dispo
 <!-- p. 127 -->
 <!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Protection des droits et libertés Programme n° 308 127 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p127-t226 pages=127 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5043,10 +4968,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p128-t286 pages=128 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5070,10 +4993,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 Le projet de loi relatif à la régulation et à la protection de l’accès aux œuvres culturelles à l’ère numérique, en cours d’adoption par le Parlement, prévoit notamment la fusion du CSA et de la Haute Autorité pour la diffusion des œuvres et la protection des droits sur internet (Hadopi dont les crédits sont inscrits sur le programme 334) au sein d’une autorité renommée Autorité de régulation de la communication audiovisuelle et numérique (ARCOM), intégrée au programme 308, à compter du 1er janvier 2022.
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p130-t296 pages=130 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5083,10 +5004,8 @@ TRANSFERTS EN CRÉDITS
 | Transferts sortants |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
-### TRANSFERTS EN ETPT
-
 <!-- tableau id=p130-t447 pages=130 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -5108,10 +5027,9 @@ Les crédits hors titre 2 font l'objet d'un transfert entrant à hauteur de 8 30
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p131-t198 pages=131 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p131-t198 pages=131 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2021 (1) | Effet des mesures de périmètre pour 2022 (2) | Effet des mesures de transfert pour 2022 (3) | Effet des corrections techniques pour 2022 (4) | Impact des schémas d’emplois pour 2022 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2021 sur 2022 | dont impact des schémas d'emplois 2022 sur 2022 | Plafond demandé pour 2022 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5133,10 +5051,9 @@ Le plafond d'emplois du programme 308  « Protection des droits et libertés �
 
 - une correction technique de +15 ETPT à la suite de la création de la plateforme anti-discrimination du Défenseur des droits durant l'année 2021.
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p131-t556 pages=131 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p131-t556 pages=131 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5163,10 +5080,9 @@ Le schéma d'emplois pour 2022 est de +30 ETP et correspond aux éléments suiva
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p132-t226 pages=132 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p132-t226 pages=132 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2021 | PLF 2022 | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2022 | Dont extension en année pleine du schéma d'emplois 2021 sur 2022 | Dont impact du schéma d'emplois 2022 sur 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5174,17 +5090,17 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 621,00 | 673,96 | \+2,00 | 0,00 | 15,00 | \+35,96 | \+13,00 | \+22,96 |
 <!-- /tableau -->
 
-<!-- tableau id=p132-t330 pages=132 unite="(en ETP)" -->
+<!-- tableau id=p132-t330 pages=132 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois (Prévision PAP) | ETP au 31/12/2022 (Prévision PAP) |
 | --- | --- | --- |
 | Administration centrale | \+30,00 | 652,00 |
 | Total | \+30,00 | 652,00 |
 <!-- /tableau -->
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p132-t482 pages=132 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l'action ou de la sous-action | ETPT |
 | --- | --- |
@@ -5210,10 +5126,8 @@ Nombre d'apprentis pour l'année scolaire 2021-2022 :  5,00
 
 Les indicateurs de gestion des ressources humaines sont présentés dans le volet « Performance ».
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p133-t688 pages=133-134 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2021 | PLF 2022 |
 | --- | --- | --- |
@@ -5237,10 +5151,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 Le montant de la cotisation employeur au compte d'affectation spéciale (CAS) "Pensions" est de 4 384 932  € au titre des personnels civils (taux de cotisation de 74,6 %) et de 274 671 € au titre des personnels militaires (taux de cotisation de 126,07 %) qui concerne le Contrôleur général des lieux de privation de liberté ainsi que la Commission nationale de contrôle des techniques de renseignement.
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p134-t336 pages=134 unite="(en millions d'euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p134-t336 pages=134 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors | CAS Pensions |
 | --- | --- |
@@ -5300,10 +5213,8 @@ Le rebasage des dépenses de profil atypique - hors GIPA correspond au rembourse
 
 Les autres variations de personnel s'élèvent à 0,30 M€ et sont constituées de prestations sociales et allocations diverses de catégorie 23 pour un montant de 0,18 M€ et d'une enveloppe prévue pour le financement de la protection sociale complémentaire des agents (0,13 M€).
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p135-t454 pages=135 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5318,10 +5229,8 @@ Les coûts d'entrée supérieurs aux coûts de sortie des contractuels résulten
 
 S'agissant des catégories B, la faiblesse des flux fait que la comparaison entrants-sortants n’est pas pertinente.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p135-t674 pages=135 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2022 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5337,10 +5246,8 @@ MESURES CATÉGORIELLES
 
 Le montant des mesures catégorielles est de 205 403 € pour 2022 et comprend notamment la continuation de la mise en œuvre de mesures de résorption des écarts de rémunérations femmes/hommes.
 
-### ACTION SOCIALE - HORS TITRE 2
-
 <!-- tableau id=p136-t210 pages=136 -->
-ACTION SOCIALE - HORS TITRE 2
+- **Titre** : ACTION SOCIALE - HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -5362,20 +5269,16 @@ Le montant global de l'action sociale relative au programme 308 s'élève à 251
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p137-t297 pages=137 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) | 2 344 520 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | 0 | AE (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | 54 450 886 | CP (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | 53 887 904 | Évaluation des engagements non couverts par des paiements au 31/12/2021 | 1 860 159 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p137-t413 pages=137 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2022 |  | CP 2023 |  | CP 2024 |  | CP au-delà de 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5387,10 +5290,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 Totaux 63 833 159 1 400 349 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
-
 <!-- tableau id=p137-t648 pages=137 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 | CP 2022 demandés sur AE nouvelles en 2022 / AE 2022 | CP 2023 sur AE nouvelles en 2022 / AE 2022 | CP 2024 sur AE nouvelles en 2022 / AE 2022 | CP au-delà de 2024 sur AE nouvelles en 2022 / AE 2022 |
 | --- | --- | --- | --- |
@@ -5408,10 +5309,8 @@ L'écart entre AE et CP résulte du réengagement pour trois années en 2021 du 
 
 ### ACTION 20,8 %
 
-### 02 – Commission nationale de l'informatique et des libertés
-
 <!-- tableau id=p138-t242 pages=138 -->
-02 – Commission nationale de l'informatique et des libertés
+- **Titre** : 02 – Commission nationale de l'informatique et des libertés
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -5432,10 +5331,8 @@ La régulation des données personnelles portée par la CNIL se veut donc équil
 <!-- p. 139 -->
 <!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 139 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p139-t173 pages=139 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5505,10 +5402,8 @@ Les dépenses d’intervention sont constituées des cotisations versées à des
 
 ### ACTION 39,8 %
 
-### 03 – Autorité de régulation de la communication audiovisuelle et numérique
-
 <!-- tableau id=p141-t247 pages=141 -->
-03 – Autorité de régulation de la communication audiovisuelle et numérique
+- **Titre** : 03 – Autorité de régulation de la communication audiovisuelle et numérique
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -5543,10 +5438,8 @@ Enfin, le projet de loi relatif à la régulation et à la protection de l’acc
 
 Cette fusion implique un transfert en base des crédits de la Hadopi en provenance du programme 334 dont le ministère de la Culture a la charge (8,3 M€ en AE et en CP).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p142-t403 pages=142 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5580,10 +5473,8 @@ En investissement, au-delà des projets déjà en cours (poursuite du déploieme
 
 ### ACTION 4,3 %
 
-### 05 – Contrôleur général des lieux de privation de liberté
-
 <!-- tableau id=p143-t408 pages=143 -->
-05 – Contrôleur général des lieux de privation de liberté
+- **Titre** : 05 – Contrôleur général des lieux de privation de liberté
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -5610,10 +5501,8 @@ En parallèle, le CGLPL traite environ 3 400 courriers par an, la plupart éman
 
 Depuis 2017, le Contrôleur général des lieux de privation de liberté a stabilisé ses effectifs à 34  ETPT, présentant la décomposition fonctionnelle suivante : un Contrôleur général, un secrétaire général, vingt-cinq contrôleurs et six emplois administratifs (deux directeurs, une documentaliste également en charge du suivi des rapports et recommandations et trois assistants de direction). En 2021, l’institution a reçu l’autorisation de recruter un contrôleur en charge du traitement des saisines de personnes privées de liberté supplémentaire.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p144-t431 pages=144 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5645,10 +5534,8 @@ Les prévisions de dépenses en crédits de paiements se répartissent en trois
 
 ### ACTION 3,4 %
 
-### 06 – Autres autorités indépendantes
-
 <!-- tableau id=p145-t178 pages=145 -->
-06 – Autres autorités indépendantes
+- **Titre** : 06 – Autres autorités indépendantes
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -5724,10 +5611,8 @@ Depuis 1988, elle décerne chaque année le « Prix des droits de l’homme de l
 <!-- p. 147 -->
 <!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Protection des droits et libertés Programme n° 308 147 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p147-t150 pages=147 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5771,10 +5656,8 @@ Les dépenses d'intervention figurant sur cette action correspondent à la remi
 
 ### ACTION 20,8 %
 
-### 09 – Défenseur des droits
-
 <!-- tableau id=p148-t178 pages=148 -->
-09 – Défenseur des droits
+- **Titre** : 09 – Défenseur des droits
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -5805,10 +5688,8 @@ Par ailleurs, au titre de la promotion de l’égalité et de l’accès aux dro
 
 En matière de lutte contre les discriminations, son rôle est encore renforcé par le déploiement de la plateforme anti-discriminations qui est dédiée à l'accompagnement des luttes contre toute forme de discrimination.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p149-t291 pages=149 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5842,10 +5723,8 @@ La répartition prévisionnelle des crédits, pour 2022, se décline ainsi :
 
 ### ACTION 7,8 %
 
-### 10 – Haute autorité pour la transparence de la vie publique
-
 <!-- tableau id=p150-t312 pages=150 -->
-10 – Haute autorité pour la transparence de la vie publique
+- **Titre** : 10 – Haute autorité pour la transparence de la vie publique
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -5900,10 +5779,8 @@ Pour assurer ses missions, la Haute Autorité compte une soixantaine d’agents 
 
 La dotation pour 2022 intègre une augmentation des ressources à hauteur de 0,74  M€ en AE et de 0,76 M€ en CP afin de supporter les nouvelles dépenses informatiques liées à la refonte des systèmes d’information de la HATVP ainsi que des dépenses immobilières au titre de la prise à bail de surfaces locatives supplémentaires.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p151-t607 pages=151 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5939,10 +5816,8 @@ La répartition prévisionnelle des crédits de fonctionnement pour 2022 se déc
 
 ### ACTION 2,6 %
 
-### 12 – Commission nationale de contrôle des techniques de renseignement
-
 <!-- tableau id=p152-t390 pages=152 -->
-12 – Commission nationale de contrôle des techniques de renseignement
+- **Titre** : 12 – Commission nationale de contrôle des techniques de renseignement
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -5952,10 +5827,8 @@ La répartition prévisionnelle des crédits de fonctionnement pour 2022 se déc
 
 La loi n° 2015-912 du 24 juillet 2015 relative au renseignement a remplacé la Commission nationale de contrôle des interceptions de sécurité (CNCIS) par la Commission nationale de contrôle des techniques de renseignement (CNCTR), autorité administrative indépendante dotée d'un périmètre d'action élargi.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p152-t567 pages=152 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5991,10 +5864,8 @@ Les autres dépenses (énergie, entretien des locaux, entretien du véhicule, fo
 
 ### ACTION 0,5 %
 
-### 13 – Commission du secret de la Défense nationale
-
 <!-- tableau id=p153-t424 pages=153 -->
-13 – Commission du secret de la Défense nationale
+- **Titre** : 13 – Commission du secret de la Défense nationale
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -6004,10 +5875,8 @@ Les autres dépenses (énergie, entretien des locaux, entretien du véhicule, fo
 
 La Commission du secret de la défense nationale (CSDN), créée par la loi n° 98-567 du 8 juillet 1998, est chargée de donner un avis à l’autorité administrative sur la déclassification et la communication d’informations ayant fait l’objet d’une classification en application des dispositions de l’article L. 413-9 du Code pénal, à l’exclusion des informations dont les règles de classification ne relèvent pas des seules autorités françaises. L’avis de la CSDN est rendu à la suite de la demande motivée d’une juridiction française. Le président de la CSDN exerce en outre certaines compétences particulières dans les perquisitions intervenant dans des locaux abritant des informations protégées au titre du secret de la défense nationale.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p153-t649 pages=153 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6109,7 +5978,7 @@ La présidence tournante offre à l’État-membre la possibilité de laisser so
 ### INDICATEUR 1.1 – Emissions de gaz à effet de serre
 
 <!-- tableau id=p158-t302 pages=158 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6144,7 +6013,7 @@ Les émissions totales liées aux réunions en France métropolitaine sont donc 
 ### INDICATEUR 2.1 – Taux de satisfaction des  participants
 
 <!-- tableau id=p159-t223 pages=159 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6166,7 +6035,7 @@ La cible est d’atteindre un taux de satisfaction de 4,5/5. Ce taux est légèr
 ### INDICATEUR 2.2 – Coût par participant
 
 <!-- tableau id=p159-t522 pages=159 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6194,10 +6063,8 @@ Le nombre de participants n’est pas connu avec précision pour tous les évén
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p160-t262 pages=160 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- |
@@ -6207,10 +6074,8 @@ Le nombre de participants n’est pas connu avec précision pour tous les évén
 | Total | 2 294 323 | 21 106 628 | 23 400 951 | 350 000 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p160-t403 pages=160 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total pour 2022 | FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- |
@@ -6225,10 +6090,8 @@ Le nombre de participants n’est pas connu avec précision pour tous les évén
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p161-t263 pages=161 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | FdC et AdP prévus en 2021 |
 | --- | --- | --- |
@@ -6238,10 +6101,8 @@ Le nombre de participants n’est pas connu avec précision pour tous les évén
 | Total | 125 964 751 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p161-t403 pages=161 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 3 Dépenses de fonctionnement | FdC et AdP prévus en 2021 |
 | --- | --- | --- |
@@ -6254,10 +6115,8 @@ Le nombre de participants n’est pas connu avec précision pour tous les évén
 <!-- p. 162 -->
 <!-- entete-page: 162 Présidence française du Conseil de l'Union européenne en 2022 Programme n° 359 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p162-t226 pages=162 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6276,10 +6135,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p163-t286 pages=163 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6302,10 +6159,9 @@ Par ailleurs, les ministères des armées et de l’intérieur mettront à dispo
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p164-t347 pages=164 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p164-t347 pages=164 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2021 (1) | Effet des mesures de périmètre pour 2022 (2) | Effet des mesures de transfert pour 2022 (3) | Effet des corrections techniques pour 2022 (4) | Impact des schémas d’emplois pour 2022 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2021 sur 2022 | dont impact des schémas d'emplois 2022 sur 2022 | Plafond demandé pour 2022 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6316,10 +6172,8 @@ Le personnel affecté au SGPFUE est mis à disposition par d’autres administra
 
 Par ailleurs, les ministères des armées et de l’intérieur mettront à disposition du SGPFUE des gendarmes, des militaires et des policiers (actifs ou réservistes) pour assurer la conduite d’autorités et de délégations européennes pendant les évènements les plus importants de la présidence.
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p164-t569 pages=164 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2021 | PLF 2022 |
 | --- | --- | --- |
@@ -6341,10 +6195,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 <!-- p. 165 -->
 <!-- entete-page: PLF 2022 Présidence française du Conseil de l'Union européenne en 2022 JUSTIFICATION AU PREMIER EURO Programme n° 359 165 -->
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p165-t141 pages=165 unite="(en millions d'euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p165-t141 pages=165 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors | CAS Pensions |
 | --- | --- |
@@ -6380,7 +6233,7 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 Les crédits de personnel inscrits sans emploi sur le programme 359 ont vocation à rembourser la mise à disposition de gendarmes, de militaires et de policiers (actifs ou réservistes) pour la conduite d’autorités et de délégations européennes dans le cadre des évènements les plus importants de la PFUE.
 
 <!-- tableau id=p165-t608 pages=165 -->
-Les crédits ont été estimés sur les bases suivantes :
+- **Titre** : Les crédits ont été estimés sur les bases suivantes :
 
 | Catégorie | Jours-hommes | Taux journalier moyen (en euros) | Montant (en euros) |
 | --- | --- | --- | --- |
@@ -6396,10 +6249,8 @@ Les crédits ont été estimés sur les bases suivantes :
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p166-t301 pages=166 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) |  | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | AE (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | CP (LFI + LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -6425,10 +6276,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 ### ACTION 37,4 %
 
-### 01 – Activités obligatoires et traditionnelles de la Présidence
-
 <!-- tableau id=p167-t242 pages=167 -->
-01 – Activités obligatoires et traditionnelles de la Présidence
+- **Titre** : 01 – Activités obligatoires et traditionnelles de la Présidence
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -6444,10 +6293,8 @@ Compte tenu du déroulement d’un grand nombre d’évènements au premier trim
 
 Les crédits de paiement demandés (37,7 M€) permettront de solder les restes à payer à fin 2021 et de couvrir les paiements 2022.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p167-t563 pages=167 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6458,10 +6305,8 @@ Les crédits de paiement demandés (37,7 M€) permettront de solder les restes
 
 ### ACTION 45,2 %
 
-### 02 – Manifestations correspondant à l'initiative propre de la Présidence
-
 <!-- tableau id=p167-t728 pages=167 -->
-02 – Manifestations correspondant à l'initiative propre de la Présidence
+- **Titre** : 02 – Manifestations correspondant à l'initiative propre de la Présidence
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -6482,10 +6327,8 @@ permettront de prendre en charge les engagements résiduels de 2022.
 
 Les crédits de paiement demandés (48,5 M€) permettent de solder les restes à payer à fin 2021 et de couvrir les paiements 2022.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p168-t357 pages=168 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6496,10 +6339,8 @@ Les crédits de paiement demandés (48,5 M€) permettent de solder les restes 
 
 ### ACTION 17,3 %
 
-### 03 – Fonctionnement du SGPFUE et « biens collectifs »
-
 <!-- tableau id=p168-t522 pages=168 -->
-03 – Fonctionnement du SGPFUE et « biens collectifs »
+- **Titre** : 03 – Fonctionnement du SGPFUE et « biens collectifs »
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -6520,10 +6361,8 @@ Les crédits de paiement demandés (16,3 M€) permettront de solder les restes
 <!-- p. 169 -->
 <!-- entete-page: PLF 2022 Présidence française du Conseil de l'Union européenne en 2022 JUSTIFICATION AU PREMIER EURO Programme n° 359 169 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p169-t160 pages=169 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |

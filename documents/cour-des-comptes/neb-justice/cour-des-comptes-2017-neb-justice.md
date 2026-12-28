@@ -178,10 +178,8 @@ La mission Justice fait partie des missions prioritaires depuis 2012 et connait 
 
 ##### A) Les crédits de paiement
 
-###### Tableau n° 1 Tendanciel de la mission Justice
-
 <!-- tableau id=p011-t287 pages=11 -->
-Tableau n° 1 Tendanciel de la mission Justice
+- **Titre** : Tableau n° 1 Tendanciel de la mission Justice
 
 | En M€ | LFI 2016 | Mesures de périmètre et de transfert | Tendanciel et mesures nouvelles | LFI 2017 |
 | --- | --- | --- | --- | --- |
@@ -189,9 +187,9 @@ Tableau n° 1 Tendanciel de la mission Justice
 | CAS pensions | 1 621 | 3,4 | 66,6 | 1 691 |
 | HT2 | 3 119 | 20,5 | 83,5 | 3 223 |
 | total mission hors CAS | 6 573 | 24,4 | 253,6 | 6 851 |
-<!-- /tableau -->
 
-Source: Cour des comptes d'après LFI
+- **Source** : Cour des comptes d'après LFI
+<!-- /tableau -->
 
 ###### 1. Les mesures de transferts et de périmètre
 
@@ -225,10 +223,8 @@ La mission Justice a bénéficié en loi de finances initiale d’une forte haus
 
 Les programmes relatifs à l’administration pénitentiaire (P 107) et à l’accès au droit (P 101) marquent les plus fortes hausses en AE, ceux relatifs à la conduite et au pilotage de la justice (P 310) et à l’accès au droit (P 101) bénéficient des plus fortes hausses en CP.
 
-###### Tableau n°2 Crédits programmés en LFI
-
 <!-- tableau id=p013-t257 pages=13 -->
-Tableau n°2 Crédits programmés en LFI
+- **Titre** : Tableau n°2 Crédits programmés en LFI
 
 | Crédits en M€ | LFI 2016 › AE | LFI 2016 › CP | LFI 2017 › AE | LFI 2017 › CP | Évolution LFI 17 /16 › AE | Évolution LFI 17 /16 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -239,9 +235,9 @@ Tableau n°2 Crédits programmés en LFI
 | P310 Conduite et pilotage de la politique | 412,14 | 344,41 | 361,37 | 376,99 | -12,32% | 9,46% |
 | P335 Conseil supérieur de la magistrature | 3,45 | 4,41 | 3,77 | 4,55 | 9,34% | 2,97% |
 | TOTAL | 8 565,65 | 8 193,17 | 10 795,87 | 8 542,95 | 26,04% | 4,27% |
-<!-- /tableau -->
 
-Source: Cour des comptes (LFI)
+- **Source** : Cour des comptes (LFI)
+<!-- /tableau -->
 
 La progression des crédits de la mission Justice (en CP) est la plus importante de ces dernières années, en quatre années ces crédits auront progressé de 11 %, passant de 7,69 Md€ à 8,54 Md€.
 
@@ -301,10 +297,8 @@ Ces crédits sont détaillés dans le tableau suivant, qui fait également état
 
 ###### Tableau n°3 Montant des crédits liés à la lutte contre le
 
-###### terrorisme et la radicalisation en 2017 (HT2)
-
 <!-- tableau id=p015-t341 pages=15 -->
-terrorisme et la radicalisation en 2017 (HT2)
+- **Titre** : terrorisme et la radicalisation en 2017 (HT2)
 
 | En M€ › Programme | AE › LFI 2017 | AE › Reports 2016 | AE › Total 2017 | AE › Consommé | AE › Taux | CP › LFI 2017 | CP › Reports 2016 | CP › Total 2017 | CP › Consommé | CP › Taux |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -317,9 +311,9 @@ terrorisme et la radicalisation en 2017 (HT2)
 | Sous-total PLAT 2 | 223,81 | 86,08 | 309,89 | 116,73 | 38% | 164,59 | 43,29 | 207,88 | 122,45 | 59% |
 | Sous-total PART | 29,54 | 0 | 29,54 | 9,59 | 32% | 19,64 | 0 | 19,64 | 8,00 | 41% |
 | Total mission | 287,60 | 88,09 | 375,69 | 157,65 | 42% | 222,98 | 65,08 | 288,06 | 166,72 | 58% |
-<!-- /tableau -->
 
-Source: ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 La répartition par poste de dépenses des crédits et emplois liés à la lutte contre le terrorisme est détaillée en annexe 1.
 
@@ -377,10 +371,8 @@ Le rappel de la nécessité de conformité aux dispositions de la LOLF reste don
 
 Le tableau ci-dessous récapitule les différents mouvements de crédits par programme, depuis l’ouverture des crédits jusqu’à leur consommation finale.
 
-###### Tableau n°4 Des crédits initiaux aux crédits consommés
-
 <!-- tableau id=p019-t277 pages=19 -->
-Tableau n°4 Des crédits initiaux aux crédits consommés
+- **Titre** : Tableau n°4 Des crédits initiaux aux crédits consommés
 
 | En M€ | Prog 101 › AE | Prog 101 › CP | Prog 107 › AE | Prog 107 › CP | Prog 166 › AE | Prog 166 › CP | Prog 182 › AE | Prog 182 › CP | Prog 310 › AE | Prog 310 › CP | Prog 335 › AE | Prog 335 › CP | Total Mission › AE | Total Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -404,9 +396,9 @@ Tableau n°4 Des crédits initiaux aux crédits consommés
 | Crédits consommés | 380,7 | 379,3 | 4 247,4 | 3 532,0 | 3 273,7 | 3 291,9 | 821,8 | 812,9 | 329,0 | 355,0 | 3,2 | 4,1 | 9 055,8 | 8 375,2 |
 | Écart disponible/exécuté | 0,6 | 0,1 | 1 976,0 | 0,3 | 334,6 | 4,7 | 19,9 | 3,9 | 114,8 | 2,9 | 0,9 | 0,9 | 2 446,8 | 13,4 |
 | Taux de consommation | 99,8% | 100,0% | 68,2% | 100,0% | 90,7% | 99,9% | 97,6% | 99,5% | 74,1% | 99,2% | 78,0% | 82,0% | 78,7% | 99,8% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les textes et les extractions Chorus
+- **Source** : Cour des comptes d’après les textes et les extractions Chorus
+<!-- /tableau -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
@@ -487,10 +479,8 @@ Le programme 101- Accès au droit et à la justice porte quant à lui près de 1
 
 Les principaux postes ayant porté ces mouvements ont été, au-delà de la réserve, les dépenses de personnels et les dépenses immobilières, qui sont pourtant les postes signalés en tension par le ministère.
 
-###### Tableau n° 5 Ouvertures et annulations de crédits en 2016 et 2017
-
 <!-- tableau id=p024-t484 pages=24 -->
-Tableau n° 5 Ouvertures et annulations de crédits en 2016 et 2017
+- **Titre** : Tableau n° 5 Ouvertures et annulations de crédits en 2016 et 2017
 
 | En M€ | En M€ | Crédits LFI | Ouvertures › Décrets | Ouvertures › LFR | Ouvertures › Total | Ouvertures › % LFI | annulations › Décrets | annulations › LFR | annulations › Total | annulations › % LFI | Mvts cumulés › Cumul | Mvts cumulés › % LFI | Solde/ LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -500,9 +490,9 @@ Tableau n° 5 Ouvertures et annulations de crédits en 2016 et 2017
 |  | 2016 | 8 193,2 | 45,9 | 0 | 45,9 | 0,60% | 133,0 | 0 | 133 | -1,60% | 178,9 | 2,20% | -1,06% |
 | CP | 2017 | 8 542,8 | 0 | 0 | 0 | 0 | 237,7 | 0,5 | 238,2 | -2,79% | 238,2 | 2,79% | -2,79% |
 |  | Différence | 349,6 | -45,9 | 0 | -45,9 |  | 104,7 | 0,5 | 105,2 |  | 59,3 |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 25 -->
 <!-- entete-page: MISSION JUSTICE 25 -->
@@ -513,19 +503,17 @@ Source : Cour des comptes
 
 Que ce soit à périmètre constant ou à périmètre courant, l’exécution des crédits marque une nette progression en 2017. Le montant des crédits consommés progresse de 4 % en AE comme en CP.
 
-###### Tableau n°6 Évolution de l’exécution des crédits entre 2016 et 2017
-
 <!-- tableau id=p025-t326 pages=25 -->
-Tableau n°6 Évolution de l’exécution des crédits entre 2016 et 2017
+- **Titre** : Tableau n°6 Évolution de l’exécution des crédits entre 2016 et 2017
 
 | En M€ | 2016 › AE | 2016 › CP | 2017 › AE | 2017 › CP | Différence › AE | Différence › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Périmètre courant (FDC et ADP inclus) | 7 759 | 8 042 | 9 056 | 8 375 | 1 297 | 333 |
 | Périmètre constant (hors FDC et ADP ) | 7 748 | 8 032 | 9 034 | 8 353 | 1 286 | 321 |
 | Différence | 11 | 10 | 22 | 22 | 11 | 12 |
-<!-- /tableau -->
 
-Source: Loi de règlement 2017 et données Chorus au 18/02/2018
+- **Source** : Loi de règlement 2017 et données Chorus au 18/02/2018
+<!-- /tableau -->
 
 ##### B) Le respect de la norme de dépense
 
@@ -538,10 +526,8 @@ La mission Justice n’a donc pas contribué globalement à l’atteinte de l’
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-###### Tableau n°7 Exécution des crédits 2017 par rapport à la LPFP 2014-2019
-
 <!-- tableau id=p026-t206 pages=26 -->
-Tableau n°7 Exécution des crédits 2017 par rapport à la LPFP 2014-2019
+- **Titre** : Tableau n°7 Exécution des crédits 2017 par rapport à la LPFP 2014-2019
 
 | En CP (Md€) | 2017 |
 | --- | --- |
@@ -553,9 +539,9 @@ Tableau n°7 Exécution des crédits 2017 par rapport à la LPFP 2014-2019
 | Contribution de la mission au CAS Pensions ( e) | 1,67 |
 | Exécution 2017 hors fonds de concours et pensions (II=c-d-e) | 6,68 |
 | Écart Exécution - LPFP (III=I-II) | 0,31 |
-<!-- /tableau -->
 
-Source : Cour des comptes selon les données LPFP 2014-2017 et CBCM
+- **Source** : Cour des comptes selon les données LPFP 2014-2017 et CBCM
+<!-- /tableau -->
 
 ##### C) Les ressources extrabudgétaires
 
@@ -580,33 +566,29 @@ La mission bénéficie également de crédits de fonds de concours relatifs au p
 
 Le montant des reports de crédits entrants connait une hausse de plus de 30 % s’élevant à 75,5 M€ en 2017.
 
-###### Tableau n° 8 Évolution des reports de CP entre 2016 et 2017
-
 <!-- tableau id=p027-t311 pages=27 -->
-Tableau n° 8 Évolution des reports de CP entre 2016 et 2017
+- **Titre** : Tableau n° 8 Évolution des reports de CP entre 2016 et 2017
 
 | En M€ | 2016 | 2017 | Évolution |
 | --- | --- | --- | --- |
 | Reports entrants | 58 | 75,54 | 17,54 |
-<!-- /tableau -->
 
-Source : Arrêtés de reports 2016 et 2017
+- **Source** : Arrêtés de reports 2016 et 2017
+<!-- /tableau -->
 
 Les reports sur fonds de concours, qui ne constituent qu’une part minime (3,4 M€ soit 4,5 %) de ce total, sont les seuls qui soient reportables de droit. Le montant élevé des reports constitue donc un risque pour la mission quant à la soutenabilité des dépenses engagées, ces crédits étant susceptibles d’être gelés l’année suivante. C’est précisément ce qui s’est passé en 2017 puisque l’ensemble des reports a fait l’objet de gel à la fin du mois d’avril entrainant de fait l’absorption des dépenses de 2016 sur l’exercice 2017.
 
-###### Tableau n°9 Montant des reports de CP HT2 en 2017
-
 <!-- tableau id=p027-t507 pages=27 -->
-Tableau n°9 Montant des reports de CP HT2 en 2017
+- **Titre** : Tableau n°9 Montant des reports de CP HT2 en 2017
 
 | En M€ | P166 | P107 | P182 | P310 | P335 |
 | --- | --- | --- | --- | --- | --- |
 | Crédits LFI 2017 HT2 | 1018 | 1504 | 332 | 270 | 0,8 |
 | Reports HT2 | 7,9 | 45,7 | 4,2 | 17 | 0,7 |
 | % reports/LFI HT2 | 0,78% | 3,04% | 1,27% | 6,30% | 87,50% |
-<!-- /tableau -->
 
-Source : LFI et arrêtés de reports 2017
+- **Source** : LFI et arrêtés de reports 2017
+<!-- /tableau -->
 
 Le montant total des reports de 2016 représente 2,2 % des crédits de la LFI 2017, soit un montant inférieur au seuil de 3 % imposé par l’article 15-II de la LOLF. Trois programmes présentent en revanche des taux dérogatoires : les programmes 310 - Conduite et pilotage de la politique de la justice (6,3 %), 335 - Conseil supérieur de la magistrature (87,5 %) et 107 – Administration pénitentiaire (6,3 %). L’article 59 de la LFI 2017 a donc été requis pour majorer ce taux, conformément aux dispositions organiques du recueil des règles de comptabilité budgétaire13.
 
@@ -634,10 +616,8 @@ Pour l’administration pénitentiaire, les CAP s’élèvent à 135,2 M€, ell
 
 Pour les services de la protection judiciaire, le montant des CAP reste limité s’élevant à 12,3 M€ mais il a plus que doublé en un an, essentiellement sur le secteur associatif, et est justifié par le ministère par la contrainte budgétaire suite aux annulations de crédits.
 
-###### Tableau n°10 Charges à payer constatées en fin d’année
-
 <!-- tableau id=p029-t431 pages=29 -->
-Tableau n°10 Charges à payer constatées en fin d’année
+- **Titre** : Tableau n°10 Charges à payer constatées en fin d’année
 
 | En M€ | 2015 | 2016 | 2017 | Évolution/2016 |
 | --- | --- | --- | --- | --- |
@@ -648,9 +628,9 @@ Tableau n°10 Charges à payer constatées en fin d’année
 | P310 Conduite et pilotage de la politique | 24,3 | 22,2 | 15,4 | -31% |
 | P335 Conseil supérieur de la magistrature | 0,04 | 0,02 | 0,01 | -50% |
 | TOTAL | 346,14 | 380,92 | 428,71 | 13% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données ministère de la justice
+- **Source** : Cour des comptes d’après données ministère de la justice
+<!-- /tableau -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
@@ -663,10 +643,8 @@ Les restes à payer correspondent à la part des autorisations d’engagements e
 
 Le montant des restes à payer estimé à fin 2017 est de 6,66 Md€. Ce montant progresse sensiblement en 2017 alors qu’il s’était stabilisé depuis 2015. Le programme 107 - Administration pénitentiaire porte les 2/3 de ces RAP. Ceux-ci concernent majoritairement les loyers dus au titre des contrats de PPP (1,5 Md€), les marchés dont ceux en gestion déléguée des centres pénitentiaires (1,4 Md€) et les opérations immobilières (1 Md€). Les services judiciaires représentent près du quart de ces crédits, le montant réalisé pour 2017 est en diminution (163 M€) par rapport à l’année précédente. Ces crédits concernent essentiellement les dépenses immobilières (PPP).
 
-###### Tableau n°11 Évolution des restes à payer entre 2016 et 2017
-
 <!-- tableau id=p030-t431 pages=30 -->
-Tableau n°11 Évolution des restes à payer entre 2016 et 2017
+- **Titre** : Tableau n°11 Évolution des restes à payer entre 2016 et 2017
 
 | En M€ | 2016 | 2017 | Évolution |
 | --- | --- | --- | --- |
@@ -677,9 +655,9 @@ Tableau n°11 Évolution des restes à payer entre 2016 et 2017
 | P 310 | 316 | 321 | 1,6% |
 | P 335 | 1,20 | 0,46 | -61,7% |
 | TOTAL | 6 126,15 | 6 662,70 | 8,8% |
-<!-- /tableau -->
 
-Source: RAP 2017 et PAP 2018
+- **Source** : RAP 2017 et PAP 2018
+<!-- /tableau -->
 
 Pour l’administration pénitentiaire, la part des CP correspondants aux restes à payer est de plus de 46 % en 2017 ce qui obère nettement les marges de manœuvre du responsable du programme sur ses nouveaux engagements. Et ce d’autant que 2, 35 Md€ de CP devront être ouverts au-delà de 2019 pour honorer les engagements (selon l’échéancier des CP à ouvrir).
 
@@ -694,17 +672,15 @@ Ces données restent en outre à mettre en rapport avec les modalités de compta
 
 Le reports d’AE de 2016 à 2017 marquent une très nette progression (près de 300 M€ supplémentaires) en 2017. Ils représentent 17 % des AE HT2 de l’exercice. Si ce taux est en baisse par rapport aux années précédentes (18,5 % en 2016 et 21 % en 2015), cette contraction est à mettre en rapport avec la forte progression budgétaire.
 
-###### Tableau n°12 Évolution des reports d’AE depuis 2015
-
 <!-- tableau id=p031-t454 pages=31 -->
-Tableau n°12 Évolution des reports d’AE depuis 2015
+- **Titre** : Tableau n°12 Évolution des reports d’AE depuis 2015
 
 | En M€ | 2015 | 2016 | 2017 | Évolution 16-17 |
 | --- | --- | --- | --- | --- |
 | Reports AE entrants | 899,6 | 646,2 | 939,2 | 45,3% |
-<!-- /tableau -->
 
-Source : arrêtés de reports
+- **Source** : arrêtés de reports
+<!-- /tableau -->
 
 La progression est très importante pour le programme 310 - Pilotage et conduite de la politique de la justice, avec plus d’un doublement, les AE de reports représentant plus de 50 % des AE HT2 de la LFI. Cette proportion est de 21 % pour les services judiciaires et 17 % pour l’administration pénitentiaire.
 
@@ -732,10 +708,8 @@ Le montant des reports sortant (de 2017 sur 2018) à fin mars 2018 s’élève �
 
 Ces créations sont pour les 2/3 liées à la lutte contre le terrorisme et la radicalisation : 1 403 emplois ont été créés à ce titre, dont 660 pour l’administration pénitentiaire, 568 pour les services judiciaires et 145 pour les services de protection judiciaire de la jeunesse.
 
-###### Tableau n°13 Évolution du plafond d’emplois par programme
-
 <!-- tableau id=p033-t445 pages=33 -->
-Tableau n°13 Évolution du plafond d’emplois par programme
+- **Titre** : Tableau n°13 Évolution du plafond d’emplois par programme
 
 |  | 2016 | 2017 | % programme | Évolution |
 | --- | --- | --- | --- | --- |
@@ -745,9 +719,9 @@ Tableau n°13 Évolution du plafond d’emplois par programme
 | P310 Conduite et pilotage de la politique | 1 989 | 2 157 | 3% | 8% |
 | P335 Conseil supérieur de la magistrature | 22 | 22 | 0% | 0% |
 | TOTAL | 80 988 | 83 216 | 100% | 3% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après la LFI
+- **Source** : Cour des comptes d’après la LFI
+<!-- /tableau -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
@@ -795,10 +769,8 @@ Source : Cour des comptes d’après données du ministère de la justice
 
 Les schémas d’emplois de la LFI 2017 prévoyait une hausse de 2100 ETPT ; la réalisation est proche de la prévision puisque ce sont finalement 1841 ETPT supplémentaires qui ont été réalisés (soit un écart de 259).
 
-###### Tableau n°14 Exécution du schéma d’emplois de 2015 à 2017
-
 <!-- tableau id=p035-t274 pages=35 -->
-Tableau n°14 Exécution du schéma d’emplois de 2015 à 2017
+- **Titre** : Tableau n°14 Exécution du schéma d’emplois de 2015 à 2017
 
 |  | Exécution 2015 | Exécution 2016 | LFI 2017 | Exécution 2017 |
 | --- | --- | --- | --- | --- |
@@ -806,9 +778,9 @@ Tableau n°14 Exécution du schéma d’emplois de 2015 à 2017
 | dont retraites | 1 573 | 1 712 | 2 052 | 1906 |
 | Entrées | 7 766 | 8 867 | 7 866 | 10 028 |
 | Variation des ETP (entrées moins sorties totales) | 1 361 | 2 292 | 2 100 | 1 841 |
-<!-- /tableau -->
 
-Source: ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 Pour le programme 166 - Justice judiciaire, le schéma d’emploi est quasi réalisé. Des créations d’emplois à hauteur de 600 étaient prévues au PLF 2017, essentiellement au titre du PLAT (568). En neutralisant les gages au titre des dépassements de 2016, le différentiel n’est que de 25 ETP Ce sont ainsi 568 emplois qui ont été créés sur l’année. Le nombre d’effectifs de magistrats en activité progresse légèrement (données ministère de la justice) : 8 172 contre 8 068 en 2016 (sont neutralisés les auditeurs de l’ENM, les détachements et les positions hors activité).
 
@@ -855,10 +827,8 @@ Au sein du programme 166 - Justice judiciaire, cette sous-consommation a permis 
 
 ###### Tableau n°15 Décomposition de l’évolution de la masse
 
-###### salariale par programme
-
 <!-- tableau id=p038-t484 pages=38 -->
-salariale par programme
+- **Titre** : salariale par programme
 
 | En M€ | P166 | P107 | P182 | P310 | P335 | Total mission |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -869,9 +839,9 @@ salariale par programme
 | GVT-solde | 2,93 | -1,26 | 2,13 | 0,68 | 0,00 | 4,48 |
 | Autres mesures/ rebasage | 28,82 | 16,72 | -0,39 | 0,40 | 0,00 | 45,55 |
 | Dépenses de personnel 2017 | 1 588,03 | 1 523,24 | 355,70 | 114,17 | 2,06 | 3 583,20 |
-<!-- /tableau -->
 
-Source : ministère de la Justice (données prévisionnelles)
+- **Source** : ministère de la Justice (données prévisionnelles)
+<!-- /tableau -->
 
 <!-- p. 39 -->
 <!-- entete-page: MISSION JUSTICE 39 -->
@@ -880,10 +850,8 @@ Source : ministère de la Justice (données prévisionnelles)
 
 Un effort de maitrise des dépenses de titre 3 avait été réalisé en LFI, leur montant étant réduit de près de 10 % (soit 912 M€). L’exécution de l’exercice montre que cette enveloppe était insuffisante pour couvrir les besoins de crédits, d’autant que la réserve a accru la contrainte, des abondements ont ainsi été nécessaires en cours de gestion par décret d’avances et par transferts de crédits du titre 2. Les frais de justice, qui expliquent en partie cette contrainte, restent une problématique importante pour la mission Justice.
 
-###### Tableau n°16 Évolution des consommations de titre 3 de 2015 à 2017
-
 <!-- tableau id=p039-t327 pages=39 -->
-Tableau n°16 Évolution des consommations de titre 3 de 2015 à 2017
+- **Titre** : Tableau n°16 Évolution des consommations de titre 3 de 2015 à 2017
 
 | En M€ | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- |
@@ -891,9 +859,9 @@ Tableau n°16 Évolution des consommations de titre 3 de 2015 à 2017
 | Crédits exécutés | 1909 | 2026 | 2064 | 1988 |
 | Écart | 5 | -18 | 57 | -82 |
 | Taux de consommation | 99,7% | 100,9% | 97,3% | 104,3% |
-<!-- /tableau -->
 
-Source : Cour des comptes d'après Chorus
+- **Source** : Cour des comptes d'après Chorus
+<!-- /tableau -->
 
 ##### A) Les frais de justice
 
@@ -1057,10 +1025,8 @@ Source : Cour des comptes d’après PAP
 
 Les crédits d’AE marquent une très forte progression en 2017 : culminant à plus de 2 Md€, ils font plus que doubler par rapport à 2016. Ces crédits sont destinés pour plus d’1,5 Md€ à la construction d’établissements pénitentiaires (dont 1 158 M€ pour le lancement d’un nouveau programme comprenant à la fois la réalisation de quartiers de préparation à la sortie (QPS) et de nouvelles maisons d’arrêt)). Les crédits de CP progressent beaucoup plus modérément (3,5 %) s’établissant à 530,5 M€.
 
-###### Tableau n° 17 : Consommation des crédits d’investissements en 2017
-
 <!-- tableau id=p047-t559 pages=47 -->
-Tableau n° 17 : Consommation des crédits d’investissements en 2017
+- **Titre** : Tableau n° 17 : Consommation des crédits d’investissements en 2017
 
 | En M€ | P 166 › AE | P 166 › CP | P 107 › AE | P 107 › CP | Autres programmes › AE | Autres programmes › CP | TOTAL › AE | TOTAL › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1068,9 +1034,9 @@ Tableau n° 17 : Consommation des crédits d’investissements en 2017
 | Exécution | -76,4 | 120,5 | 601 | 248 | 29 | 42 | 554 | 411 |
 | Écart en M€ | 321 | 35 | 1 152 | 40 | 54 | 45 | 1 527 | 120 |
 | Taux de consommation | -31,3% | 77,7% | 34,3% | 86,1% | 34,9% | 48,3% | 26,6% | 77,5% |
-<!-- /tableau -->
 
-Source: Cour des comptes d'après données Chorus et RAP 2017
+- **Source** : Cour des comptes d'après données Chorus et RAP 2017
+<!-- /tableau -->
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
@@ -1125,19 +1091,17 @@ Source : Cour des comptes d’après données Chorus
 
 Les contrats de PPP sont une composante importante de l’immobilier de la justice. Ils représentent 45 % des crédits de titre 5. Comme l’a démontré le récent rapport de la Cour consacré à l’immobilier de la justice, leur emprise financière obère les budgets d’investissements (qui financent les parts relatives à l’investissement et au financement) mais aussi de fonctionnement de l’immobilier judiciaire ayant, de par leurs couts induits, un effet d’éviction certain sur les nouveaux projets ou les dépenses d’entretien des infrastructures35.
 
-###### Tableau n° 18 : Dépenses relatives aux PPP en 2017
-
 <!-- tableau id=p049-t327 pages=49 -->
-Tableau n° 18 : Dépenses relatives aux PPP en 2017
+- **Titre** : Tableau n° 18 : Dépenses relatives aux PPP en 2017
 
 | En M€ | Investissement › AE | Investissement › CP | Fonctionnement › AE | Fonctionnement › CP | Financement › AE | Financement › CP | Fiches modifs › AE | Fiches modifs › CP | Déps annexes › AE | Déps annexes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 166 | 4,17 | 4,31 | 9,15 | 3,47 | 21,46 | 8,87 | 12,57 | 8,44 | 0,31 | 0 | 47,66 | 25,09 |
 | Programme 107 | 8,33 | 38,75 | 55,62 | 81,77 | 20,22 | 40,34 | nc | nc | 0 | 0 | 84,17 | 160,86 |
 | Total | 12,5 | 43,06 | 64,77 | 85,24 | 41,68 | 49,21 | 12,57 | 8,44 | 0,31 | 0 | 131,83 | 185,95 |
-<!-- /tableau -->
 
-Source : Cour des comptes d'après données du ministère de la justice
+- **Source** : Cour des comptes d'après données du ministère de la justice
+<!-- /tableau -->
 
 Pour le programme 166 - Justice judicaire, deux PPP sont en cours en 2017 :  le PPP du tribunal de Paris dont la livraison est intervenue le 11 août 2017 et le nouveau palais de justice de Caen a été livré en juillet 2015.
 
@@ -1171,10 +1135,8 @@ Le tableau suivant précise ainsi les différentes données de couts relatives a
 <!-- p. 51 -->
 <!-- entete-page: MISSION JUSTICE 51 -->
 
-###### Tableau n°19 État des lieux sur les projets informatiques de la mission
-
 <!-- tableau id=p051-t194 pages=51 -->
-Tableau n°19 État des lieux sur les projets informatiques de la mission
+- **Titre** : Tableau n°19 État des lieux sur les projets informatiques de la mission
 
 | En M€ | AE consommées en 2017 | CP consommés en 2017 | Cout total estimé* | Année de lancement | Surcouts | Dépassement des délais |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1197,12 +1159,11 @@ Tableau n°19 État des lieux sur les projets informatiques de la mission
 | › T5 | 3 | 1,8 |  |  |  |  |
 | › T3 | 0,2 | 0,6 |  |  |  |  |
 
+- **Note** : ** Hors V2 lancée en 2018
+- **Source** : PAP 2018 et extractions Chorus
+
 *Y compris T2
-
-** Hors V2 lancée en 2018
 <!-- /tableau -->
-
-Sources : PAP 2018 et extractions Chorus
 
 Les surcouts des projets informatique, ajoutés aux dépenses des contrats de PPP produisent un effet d’éviction certains sur les crédits d’investissements de la mission Justice.
 
@@ -1223,10 +1184,8 @@ Aucune modification n’a affecté l’organisation ou les missions des opérate
 
 Compte-tenu du niveau élevé du fonds de roulement de l’ENM, la subvention versée à l’établissement a été réduite en fin d’exercice de 2014 à 2016. Ce dernier s’établit désormais à 2,5 mois de fonctionnement. Celui de l’ENAP se situe également au même niveau.
 
-###### Tableau n°20 Subventions de charges de service public prévues et exécutées en 2016 et 2017
-
 <!-- tableau id=p052-t485 pages=52 -->
-Tableau n°20 Subventions de charges de service public prévues et exécutées en 2016 et 2017
+- **Titre** : Tableau n°20 Subventions de charges de service public prévues et exécutées en 2016 et 2017
 
 | En M€ | 2016 › LFI | 2016 › Exécution | 2017 › LFI | 2017 › Exécution |
 | --- | --- | --- | --- | --- |
@@ -1236,28 +1195,26 @@ Tableau n°20 Subventions de charges de service public prévues et exécutées e
 | EPPJP | 2 | 2 | 2 | 1,8 |
 | MRDJ | 0,5 | 0,2 | 0,5 | 0,4 |
 | TOTAL | 71,7 | 69,8 | 80 | 73,9 |
-<!-- /tableau -->
 
-Source : LFI et extraction Chorus 28/02/18
+- **Source** : LFI et extraction Chorus 28/02/18
+<!-- /tableau -->
 
 Depuis 2015, les deux écoles bénéficient d’emplois supplémentaires dans le cadre des plans de lutte contre le terrorisme afin d’accompagner les recrutements d’élèves supplémentaires. L’ENM a ainsi bénéficié de près d’une cinquantaine de postes en trois ans et l’ENAP d’une trentaine.
 
 <!-- p. 53 -->
 <!-- entete-page: MISSION JUSTICE 53 -->
 
-###### Tableau n° 21 : Plafond d’emplois prévisionnels et exécutés de 2015 à 2017
-
 <!-- tableau id=p053-t206 pages=53 -->
-Tableau n° 21 : Plafond d’emplois prévisionnels et exécutés de 2015 à 2017
+- **Titre** : Tableau n° 21 : Plafond d’emplois prévisionnels et exécutés de 2015 à 2017
 
 |  | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- |
 | Plafond emploi | 509 | 554 | 565 |
 | Exécution | 502 | 543 | 561 |
 | Différentiel | 7 | 11 | 18 |
-<!-- /tableau -->
 
-Source: ministère de la justice
+- **Source** : ministère de la justice
+<!-- /tableau -->
 
 La trésorerie de l’AGRASC reste stable en 2017 avec un excédent de 86 560 € grâce aux intérêts perçus sur les fonds déposés à la Caisse des dépôts et consignations et à une sous-exécution des dépenses de fonctionnement, et ce, malgré un prélèvement de 4,5 M€ destiné à abonder le fonds de concours « lutte contre la délinquance et la criminalité ».
 
@@ -1286,17 +1243,15 @@ Les dépenses fiscales de la mission Justice concernent uniquement le programme 
 
 La principale mesure concerne la franchise en base pour les avocats et les avocats au Conseil d’État et à la Cour de cassation dont le chiffre d’affaires n’excède pas 42 600 € (cf. article 293 B du CGI). Cette dépense, estimée à 39 M€ en 2017 est en nette progression en 2017 (30%).
 
-###### Tableau n°22 : Évolution du coût de la franchise fiscale (en M€)
-
 <!-- tableau id=p054-t391 pages=54 -->
-Tableau n°22 : Évolution du coût de la franchise fiscale (en M€)
+- **Titre** : Tableau n°22 : Évolution du coût de la franchise fiscale (en M€)
 
 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- |
 | 28 | 29 | 28 | 29 | 39 |
-<!-- /tableau -->
 
-Source : données ministère de la Justice
+- **Source** : données ministère de la Justice
+<!-- /tableau -->
 
 <!-- p. 55 -->
 <!-- entete-page: MISSION JUSTICE 55 -->
@@ -1312,10 +1267,8 @@ Quatre mesures fiscales en faveur des victimes décédées du terrorisme ou des 
 
 Le ministère de la justice présente dans son programme annuel performance quatre indicateurs emblématiques de ses missions.
 
-###### Tableau n°23 Indicateurs stratégiques de la mission justice
-
 <!-- tableau id=p056-t326 pages=56 -->
-Tableau n°23 Indicateurs stratégiques de la mission justice
+- **Titre** : Tableau n°23 Indicateurs stratégiques de la mission justice
 
 |  | Objectif | Indicateur |
 | --- | --- | --- |
@@ -1323,9 +1276,9 @@ Tableau n°23 Indicateurs stratégiques de la mission justice
 | › P107 Administration pénitentiaire | Favoriser la réinsertion | Pourcentage de personnes placées sous écrou et condamnées bénéficiant d'un aménagement de peine ou d'une libération sous contrainte |
 | ›› P107 Administration pénitentiaire | Améliorer les conditions de détention des personnes sous main de justice ainsi que les conditions de sécurité et de travail des personnels pénitentiaires | Taux d'occupation des établissements pénitentiaires |
 | ›› P182 Protection judiciaire de la jeunesse | Garantir une aide à la décision efficace et améliorer la qualité des prises en charge éducatives | Part des jeunes âgés de moins de 17 ans à la clôture d’une mesure pénale qui n’ont ni récidivé, ni réitéré dans l'année qui a suivi |
-<!-- /tableau -->
 
-Source : PAP 2017
+- **Source** : PAP 2017
+<!-- /tableau -->
 
 La Cour a demandé dans la précédente NEB que soit inséré un nouvel indicateur relatif à la réponse pénale qui permettrait de mesurer le taux de récidive par catégories de peine. Cet indicateur n’a pas été introduit dans les PAP 2017 et 2018. La recommandation est donc réitérée.
 
@@ -1342,10 +1295,8 @@ Par ailleurs des moyens supplémentaires sont mis sur les moyens de fonctionneme
 
 ###### Tableau n°22 Évolution des délais moyens de traitement des
 
-###### procédures civiles depuis 2015
-
 <!-- tableau id=p057-t386 pages=57 -->
-procédures civiles depuis 2015
+- **Titre** : procédures civiles depuis 2015
 
 |  | Réalisation 2015 | Réalisation 2016 | PAP 2017 | Réalisation 2017 |
 | --- | --- | --- | --- | --- |
@@ -1356,9 +1307,9 @@ procédures civiles depuis 2015
 | Tribunaux d’instance (dont justice de proximité) | 5,9 | 5,8 | 5,7 | 5,9 |
 | Conseils de prud’hommes | 16,6 | 17 | 16,3 | 17,3 |
 | Tribunaux de commerce | 8,4 | 8,4 | 8,2 | 8,3 |
-<!-- /tableau -->
 
-Source : RAP 2017 et PAP 2018
+- **Source** : RAP 2017 et PAP 2018
+<!-- /tableau -->
 
 Les résultats prévisionnels pour 2017 montrent une dégradation quasi générale des délais des procédures. Le délai de jugement des TGI s’allonge ainsi et ce alors qu’il s’agit de la juridiction de droit commun de première instance. Cet allongement des délais est le fruit de facteurs multiples tels que le développement du nombre des contentieux, les évolutions législatives et la priorisation des moyens de l’activité pénale, au détriment du civil.
 
@@ -1369,17 +1320,15 @@ Les résultats prévisionnels pour 2017 montrent une dégradation quasi généra
 
 L’amélioration des conditions de détention est également un objectif prioritaire du ministère de la justice. Sujet extrêmement sensible, il pose des questions de responsabilités au regard des droits humains, du respect de la loi et sous-tend également une partie des mouvements sociaux du ministère. Cet objectif d’amélioration est notamment porté par un plan de construction de 15 000 places de prisons supplémentaires, doté de crédits et d’effectifs supplémentaires significatifs. Des réformes engagées telles que le développement des aménagements de peines et la surveillance électronique doivent permettre de réduire ce taux.
 
-###### Tableau n°23 Évolution du taux d’occupation des places en maison d’arrêt depuis 2015
-
 <!-- tableau id=p058-t355 pages=58 -->
-Tableau n°23 Évolution du taux d’occupation des places en maison d’arrêt depuis 2015
+- **Titre** : Tableau n°23 Évolution du taux d’occupation des places en maison d’arrêt depuis 2015
 
 | Nb détenus/nb de places | Réalisation 2015 | Réalisation 2016 | PAP 2017 | Estimation 2017 |
 | --- | --- | --- | --- | --- |
 | Taux d'occupation des places en maison d'arrêt | 134 | 136 | 132 | 138 |
-<!-- /tableau -->
 
-Source : RAP 2017
+- **Source** : RAP 2017
+<!-- /tableau -->
 
 Le résultat prévisionnel de 2017 est moins bon que la cible (qui était de 131) et marque même une détérioration continue. L’administration pénitentiaire fait valoir la forte augmentation du nombre des détenus en 2017 (2 000 personnes supplémentaires). Les retards de livraison des nouveaux bâtiments peuvent également expliquer le phénomène. L’ouverture annoncée de 2 047 places nettes en 2018 devrait améliorer l’indicateur.
 
@@ -1455,10 +1404,8 @@ Au vu des éléments d’analyse, la réalisation des recommandations est évalu
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
 
-###### Tableau n°24 Mise en œuvre des recommandations de la Cour
-
 <!-- tableau id=p062-t211 pages=62 -->
-Tableau n°24 Mise en œuvre des recommandations de la Cour
+- **Titre** : Tableau n°24 Mise en œuvre des recommandations de la Cour
 
 | n° | Libellé recommandation | Cotation |
 | --- | --- | --- |
@@ -1486,10 +1433,8 @@ Améliorer la connaissance des frais de justice en optimisant les outils de gest
 
 ##### emplois relatifs à la lutte contre le terrorisme en 2017
 
-##### Les crédits
-
 <!-- tableau id=p064-t235 pages=64-65 -->
-Les crédits
+- **Titre** : Les crédits
 
 | En M€ › Programme | En M€ › action ou brique budgétaire | AE › Programmés | AE › Consommés | AE › Taux | CP › Programmés | CP › Consommés | CP › Taux |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1526,10 +1471,8 @@ Les crédits
 
 Source: Ministère de la justice
 
-##### Les emplois
-
 <!-- tableau id=p065-t476 pages=65 -->
-Les emplois
+- **Titre** : Les emplois
 
 |  | Prévisionnels | Réalisés | Taux |
 | --- | --- | --- | --- |
@@ -1538,9 +1481,9 @@ Les emplois
 | P 182 - Protection Judiciaire Jeunesse | 145 | 139 | 95,86% |
 | P 101 - Accès au droit et à la justice | non concerné |  |  |
 | P 310 - Conduite et pilotage de la politique de la justice | 30 | 53 | 176,67% |
-<!-- /tableau -->
 
-Source: Ministère de la justice
+- **Source** : Ministère de la justice
+<!-- /tableau -->
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
@@ -1618,7 +1561,7 @@ Le décalage constaté dans la date de prise de possession, intervenue le 11 ao�
 Le nouveau palais de justice de Caen a été livré en juillet 2015. Seules les parts investissement et financement sont payées sur le BOP 166-CIMM.
 
 <!-- tableau id=p068-t554 pages=68 -->
-Les consommations 2017 en AE et en CP sont décrites ci-dessous :
+- **Titre** : Les consommations 2017 en AE et en CP sont décrites ci-dessous :
 
 | PPP CAEN | AE 2017 | CP 2017 |
 | --- | --- | --- |
@@ -1635,7 +1578,7 @@ Le retrait de 152 K€ d’AE sur la part investissement corresponds aux indemni
 ###### Direction de l’administration pénitentiaire
 
 <!-- tableau id=p069-t248 pages=69 -->
-Pour le programme 107, les crédits consommés en 2017 au titre des contrats de PPP se répartissent comme suit :
+- **Titre** : Pour le programme 107, les crédits consommés en 2017 au titre des contrats de PPP se répartissent comme suit :
 
 | Nom du PPP | Bâtiment | Montant investissement › AE | Montant investissement › CP | Montant fonctionnement › AE | Montant fonctionnement › CP | Montant financement › AE | Montant financement › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |

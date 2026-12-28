@@ -106,7 +106,7 @@ Pour les recettes non fiscales, dont les déterminants sont très variés, des d
 Pour chacune des recettes, cette édition comprend trois éléments : le retour sur l’exécution 2022, la révision de l’évaluation pour l’année 2023 et les prévisions associées au projet de loi de finances pour 2024.
 
 <!-- tableau id=p008-t419 pages=8 -->
-Les prévisions de recettes de l’État pour 2023 et 2024 s’établissent comme suit dans le présent PLF :
+- **Titre** : Les prévisions de recettes de l’État pour 2023 et 2024 s’établissent comme suit dans le présent PLF :
 
 | En Md€ | Exécution 2022 | LFI 2023 | Révisé 2023 | Écart révisé 2023 / LFI 2023 | PLF 2024 | Écart 2024 / révisé 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -118,12 +118,12 @@ Les prévisions de recettes de l’État pour 2023 et 2024 s’établissent comm
 | › Autres recettes fiscales nettes | 60,3 | 74,3 | 67,4 | -6,9 | 66,3 | -1,1 |
 | Recettes non fiscales | 23,9 | 30,9 | 26,0 | -5,0 | 22,6 | -3,3 |
 | Recettes de l’État | 354,2 | 359,1 | 358,0 | -1,1 | 372,1 | 14,0 |
+
+- **Note** : pour permettre la comparaison entre les différents exercices, l’exécution 2022 est retraitée et n’intègre donc pas les remboursements et dégrèvements d’impôts locaux (P201).
 <!-- /tableau -->
 
-Note : pour permettre la comparaison entre les différents exercices, l’exécution 2022 est retraitée et n’intègre donc pas les remboursements et dégrèvements d’impôts locaux (P201).
-
 <!-- tableau id=p008-t685 pages=8 -->
-Pour rappel sont présentées ci-dessous les hypothèses macroéconomiques sous-jacentes aux prévisions de recettes fiscales nettes, ainsi que l’évolution spontanée et l’élasticité de ces recettes :
+- **Titre** : Pour rappel sont présentées ci-dessous les hypothèses macroéconomiques sous-jacentes aux prévisions de recettes fiscales nettes, ainsi que l’évolution spontanée et l’élasticité de ces recettes :
 
 |  | PIB en valeur (1) | PIB en volume | IPC hors tabac* | Évolution spontanée des RFN (2) | Élasticité des RFN (2)/(1) |
 | --- | --- | --- | --- | --- | --- |
@@ -238,7 +238,7 @@ L’assiette imposable est considérée au niveau du foyer fiscal et résulte de
 - bénéfices agricoles.
 
 <!-- tableau id=p012-t687 pages=12 -->
-Le barème proposé dans le cadre du présent PLF (impôt sur les revenus 2023) est le suivant (par rapport à l’impôt sur les revenus 2022, les seuils des tranches sont revalorisés avec l’inflation) :
+- **Titre** : Le barème proposé dans le cadre du présent PLF (impôt sur les revenus 2023) est le suivant (par rapport à l’impôt sur les revenus 2022, les seuils des tranches sont revalorisés avec l’inflation) :
 
 | Revenu imposable par part | Taux |
 | --- | --- |
@@ -369,9 +369,9 @@ En 2024, les recettes d’impôt sur le revenu pour 2024 seraient en hausse de +
 | PFO/PFU | 5,8 | 6,4 | 6,8 |
 | R&D IR | -20,8 | -22,7 | -23,5 |
 | Impôt net sur le revenu | 89,0 | 90,7 | 94,1 |
-<!-- /tableau -->
 
-Note : les R&D d’impôt sur le revenu ne sont pas comparables entre 2022 et 2023. En effet, à compter de 2023, les R&D relatifs au prélèvement de solidarité sont isolés dans une nouvelle ligne budgétaire et intégrés aux Autres recettes fiscales nettes, au même titre que le prélèvement de solidarité. En revanche, ils font partie des R&D d’impôt sur le revenu en 2022.
+- **Note** : les R&D d’impôt sur le revenu ne sont pas comparables entre 2022 et 2023. En effet, à compter de 2023, les R&D relatifs au prélèvement de solidarité sont isolés dans une nouvelle ligne budgétaire et intégrés aux Autres recettes fiscales nettes, au même titre que le prélèvement de solidarité. En revanche, ils font partie des R&D d’impôt sur le revenu en 2022.
+<!-- /tableau -->
 
 <!-- p. 17 -->
 <!-- entete-page: PLF 2024 Autres impôts directs perçus par voie d'émission de rôles Voies et moyens tome I Recettes fiscales 17 -->
@@ -815,9 +815,9 @@ La prévision de TVA nette État budgétaire pour 2024 s’établit à 100,4 Md
 | Transferts aux collectivités territoriales* | -40,9 | -52,3 | -55,0 |
 | Compensation CAP | -3,6 | -3,8 | -4,0 |
 | TVA nette État (en comptabilité budgétaire) | 100,8 | 96,3 | 100,4 |
-<!-- /tableau -->
 
-Note : (*) Le taux d’évolution annuelle des transferts aux collectivités territoriales retenu est de +3,7 % en prévision 2023 et de +4,5 % en prévision 2024.
+- **Note** : (*) Le taux d’évolution annuelle des transferts aux collectivités territoriales retenu est de +3,7 % en prévision 2023 et de +4,5 % en prévision 2024.
+<!-- /tableau -->
 
 <!-- p. 35 -->
 <!-- entete-page: PLF 2024 Enregistrement, timbre, autres contributions et taxes indirectes Voies et moyens tome I Recettes fiscales 35 -->
@@ -880,7 +880,7 @@ La prévision des recettes nettes s’établit à 1 430 M€ en 2023, en moins
 #### L’ÉVALUATION PROPOSÉE POUR 2024
 
 <!-- tableau id=p036-t552 pages=36 -->
-La prévision des recettes nettes s’établit à 2 059 M € en 2024, un facteur significatif d’évolution résidant dans la fin des restitutions liées au bouclier tarifaire à la TICFE.
+- **Titre** : La prévision des recettes nettes s’établit à 2 059 M € en 2024, un facteur significatif d’évolution résidant dans la fin des restitutions liées au bouclier tarifaire à la TICFE.
 
 | En M€ | Exécution 2022 | Prévision 2023 | Prévision 2024 |
 | --- | --- | --- | --- |
@@ -1923,7 +1923,9 @@ Cette ligne retrace principalement le produit des prélèvements sur fonds de ro
 
 ## Prélèvements sur les recettes de l'État au profit des collectivités territoriales
 
-<!-- tableau id=p074-t218 pages=74-75 unite="(en milliers d'euros)" -->
+<!-- tableau id=p074-t218 pages=74-75 -->
+- **Unité** : (en milliers d'euros)
+
 |  | Exécution 2022 | Évaluation initiale pour 2023 | Évaluation révisée pour 2023 | Évaluation proposée pour 2024 |
 | --- | --- | --- | --- | --- |
 | Prélèvements sur les recettes de l'État au profit des collectivités territoriales | 42 905 049 | 45 590 013 | 44 498 284 | 44 842 463 |
@@ -2298,7 +2300,9 @@ L’État s’engage à compenser intégralement, dès 2024, l’ensemble des co
 
 ## Prélèvement sur les recettes de l'État au profit de l'Union européenne
 
-<!-- tableau id=p087-t198 pages=87 unite="(en milliers d'euros)" -->
+<!-- tableau id=p087-t198 pages=87 -->
+- **Unité** : (en milliers d'euros)
+
 |  | Exécution 2022 | Évaluation initiale pour 2023 | Évaluation révisée pour 2023 | Évaluation proposée pour 2024 |
 | --- | --- | --- | --- | --- |
 | Prélèvement sur les recettes de l'État au profit de l'Union européenne | 24 229 678 | 24 994 163 | 24 436 832 | 21 609 624 |
@@ -2365,7 +2369,9 @@ Le prélèvement sur recettes au profit de l’Union européenne est évalué à
 
 ## Fonds de concours et attributions de produits
 
-<!-- tableau id=p090-t198 pages=90-94 unite="(en milliers d'euros)" -->
+<!-- tableau id=p090-t198 pages=90-94 -->
+- **Unité** : (en milliers d'euros)
+
 | Mission / Programme | Autorisations d’engagement › LFI 2023 | Autorisations d’engagement › PLF 2024 | Crédits de paiement › LFI 2023 | Crédits de paiement › PLF 2024 |
 | --- | --- | --- | --- | --- |
 | Action extérieure de l'État | 7 120 | 7 305 | 7 120 | 7 305 |
@@ -2636,7 +2642,7 @@ Cette évolution s’explique notamment par :
 - la création d’une taxe affectée plafonnée (cf. tableau infra) pour un montant total de 600 M€.
 
 <!-- tableau id=p100-t219 pages=100 -->
-Taxes dont le plafond augmente aux termes du PLF 2024
+- **Titre** : Taxes dont le plafond augmente aux termes du PLF 2024
 
 | Affectataires | Ressources | Évolution en M€ |
 | --- | --- | --- |
@@ -2657,7 +2663,7 @@ Taxes dont le plafond augmente aux termes du PLF 2024
 <!-- /tableau -->
 
 <!-- tableau id=p100-t750 pages=100 -->
-Création de taxe affectée
+- **Titre** : Création de taxe affectée
 
 | Affectataires | Ressources | Évolution en M€ |
 | --- | --- | --- |
@@ -2669,7 +2675,7 @@ Création de taxe affectée
 <!-- entete-page: PLF 2024 Produit des impôts affectés à des personnes morales autres que l’État Présentation Voies et moyens tome I 101 -->
 
 <!-- tableau id=p101-t145 pages=101 -->
-Taxes dont le plafond diminue aux termes du PLF 2024
+- **Titre** : Taxes dont le plafond diminue aux termes du PLF 2024
 
 | Affectataires | Ressources | Évolution en M€ |
 | --- | --- | --- |
@@ -2719,8 +2725,9 @@ Parmi les bénéficiaires, la CADES, le Fonds de financement de la CMU et les é
 
 Les montants figurant dans les tableaux sont arrondis au millier d’euros le plus proche. Par conséquent, un montant de recettes inférieur à 0,5  k€ n'y apparaît pas. Les montants affichés sont les cumuls des montants disponibles. Il faut se reporter aux listes détaillées (liste des taxes affectées dématérialisée ou une des listes aux chapitres plus loin).
 
-<!-- tableau id=p102-t410 pages=102 unite="(en milliers d'euros)" -->
-Une case est vide si aucun bénéficiaire n'existe pour la nature juridique en regard.
+<!-- tableau id=p102-t410 pages=102 -->
+- **Titre** : Une case est vide si aucun bénéficiaire n'existe pour la nature juridique en regard.
+- **Unité** : (en milliers d'euros)
 
 | Secteur / Catégorie juridique | Exécution 2022 | Prévision 2023 | Prévision 2024 |
 | --- | --- | --- | --- |
@@ -2755,8 +2762,9 @@ Avertissement
 
 Le tableau suivant est un extrait de la "Liste des taxes affectées" dématérialisée qui intègre les voies et moyens. Cet extrait restitue la prévision des affectations plafonnées en 2023 et 2024 réparties selon l'ordre chronologique de la mise en place de la mesure de plafonnement. La même information pour 2022 est disponible dans la liste dématérialisée.
 
-<!-- tableau id=p103-t284 pages=103-109 unite="(en milliers d'euros)" -->
-Chaque total partiel et le total général d'un produit cumulent le produit des taxes avec un plafond pour l'année (un produit sans plafond n'est pas totalisé).
+<!-- tableau id=p103-t284 pages=103-109 -->
+- **Titre** : Chaque total partiel et le total général d'un produit cumulent le produit des taxes avec un plafond pour l'année (un produit sans plafond n'est pas totalisé).
+- **Unité** : (en milliers d'euros)
 
 | Loi fixant le plafonnement Taxe et bénéficiaire | 2023 › Produit | 2023 › Plafond | 2023 › Reversement | 2024 › Produit | 2024 › Plafond | 2024 › Reversement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2876,10 +2884,9 @@ Les symboles ou abréviations suivants signifient :
 
 Une case est grisée quand la taxe n'existe pas.
 
-### Organismes d'administration centrale
-
-<!-- tableau id=p110-t450 pages=110-115 unite="(en milliers d'euros)" -->
-Organismes d'administration centrale
+<!-- tableau id=p110-t450 pages=110-115 -->
+- **Titre** : Organismes d'administration centrale
+- **Unité** : (en milliers d'euros)
 
 | Catégorie juridique Bénéficiaire / Taxe | Exécution 2022 | Prévision 2023 | Prévision 2024 |
 | --- | --- | --- | --- |
@@ -3016,10 +3023,9 @@ Organismes d'administration centrale
 <!-- p. 115 -->
 <!-- entete-page: PLF 2024 Produit des impôts affectés à des personnes morales autres que l’État Taxes affectées classées par bénéficiaire Voies et moyens tome I (en milliers d'euros) 115 -->
 
-### Secteur social
-
-<!-- tableau id=p115-t592 pages=115-117 unite="(en milliers d'euros)" -->
-Secteur social
+<!-- tableau id=p115-t592 pages=115-117 -->
+- **Titre** : Secteur social
+- **Unité** : (en milliers d'euros)
 
 | Catégorie juridique Bénéficiaire / Taxe | Exécution 2022 | Prévision 2023 | Prévision 2024 |
 | --- | --- | --- | --- |
@@ -3092,10 +3098,9 @@ Secteur social
 | CAAA - Caisses d'assurances d'accidents agricoles d'Alsace-Moselle - Cotisation au profit des caisses d’assurances d’accidents agricoles d’Alsace-Moselle - | Néant Néant | Néant Néant | Néant Néant |
 <!-- /tableau -->
 
-### Secteur local
-
-<!-- tableau id=p118-t313 pages=118 unite="(en milliers d'euros)" -->
-Secteur local
+<!-- tableau id=p118-t313 pages=118 -->
+- **Titre** : Secteur local
+- **Unité** : (en milliers d'euros)
 
 | Catégorie juridique Bénéficiaire / Taxe | Exécution 2022 | Prévision 2023 | Prévision 2024 |
 | --- | --- | --- | --- |
@@ -3228,10 +3233,9 @@ Secteur local
 <!-- p. 122 -->
 <!-- entete-page: 122 Produit des impôts affectés à des personnes morales autres que l’État Voies et moyens tome I Taxes affectées classées par bénéficiaire PLF 2024 (en milliers d'euros) -->
 
-### Autres bénéficiaires
-
-<!-- tableau id=p122-t670 pages=122-125 unite="(en milliers d'euros)" -->
-Autres bénéficiaires
+<!-- tableau id=p122-t670 pages=122-125 -->
+- **Titre** : Autres bénéficiaires
+- **Unité** : (en milliers d'euros)
 
 | Catégorie juridique Bénéficiaire / Taxe | Exécution 2022 | Prévision 2023 | Prévision 2024 |
 | --- | --- | --- | --- |

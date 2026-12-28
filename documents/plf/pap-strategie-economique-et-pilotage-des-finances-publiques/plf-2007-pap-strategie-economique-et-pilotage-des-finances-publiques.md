@@ -223,10 +223,8 @@ La finalité du programme est d’aider l’exécutif à concevoir et à mettre 
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p016-t255 pages=16 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -238,10 +236,8 @@ La finalité du programme est d’aider l’exécutif à concevoir et à mettre 
 | Totaux |  | 117 720 828 | 210 870 000 | 40 700 000 | 150 000 | 369 440 828 |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p016-t476 pages=16 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -258,10 +254,8 @@ La finalité du programme est d’aider l’exécutif à concevoir et à mettre 
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p017-t255 pages=17 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -273,10 +267,8 @@ La finalité du programme est d’aider l’exécutif à concevoir et à mettre 
 | Totaux |  | 112 958 403 | 228 275 659 | 283 000 000 | 50 000 | 624 284 062 |  |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p017-t476 pages=17 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -291,10 +283,8 @@ La finalité du programme est d’aider l’exécutif à concevoir et à mettre 
 <!-- p. 18 -->
 <!-- entete-page: 18 Stratégie économique et financière et réforme de l’État Programme n° 221 CRÉDITS DU PROGRAMME PLF 2007 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p018-t237 pages=18 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -317,10 +307,9 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## ÉVALUATION DES DÉPENSES FISCALES1
 
-## DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
-
-<!-- tableau id=p019-t254 pages=19 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+<!-- tableau id=p019-t254 pages=19 -->
+- **Titre** : DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+- **Unité** : (En millions d’euros)
 
 | Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
@@ -344,10 +333,8 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p020-t236 pages=20 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -559,10 +546,8 @@ La sincérité de la loi de finances implique que la qualité des prévisions fo
 
 - sur la fiabilité des prévisions de recettes fiscales, l’indicateur présente l’écart entre les prévisions de l’année précédente et les réalisations.
 
-## INDICATEUR 1.1 : Fiabilité comparée, au vu des réalisations, des prévisions du Gouvernement présentées dans le RESF et de celles des instituts de conjoncture.
-
 <!-- tableau id=p030-t460 pages=30 -->
-INDICATEUR 1.1 : Fiabilité comparée, au vu des réalisations, des prévisions du Gouvernement présentées dans le RESF et de celles des instituts de conjoncture.
+- **Titre** : INDICATEUR 1.1 : Fiabilité comparée, au vu des réalisations, des prévisions du Gouvernement présentées dans le RESF et de celles des instituts de conjoncture.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -574,10 +559,8 @@ INDICATEUR 1.1 : Fiabilité comparée, au vu des réalisations, des prévisions 
 
 Précisions méthodologiques : Source des données : Pour 2005 (respectivement 2006), les prévisions sont extraites du rapport économique social et financier 2005 (respectivement 2006). Les prévisions des instituts de conjoncture correspondent aux prévisions du groupe technique. A l’heure d’impression des projets annuels de performances, les prévisions 2007 du Gouvernement en matière de croissance et d’inflation n’ont pas encore été arrêtées.
 
-## INDICATEUR 1.2 : Fiabilité des prévisions de recettes fiscales.
-
 <!-- tableau id=p030-t683 pages=30 -->
-INDICATEUR 1.2 : Fiabilité des prévisions de recettes fiscales.
+- **Titre** : INDICATEUR 1.2 : Fiabilité des prévisions de recettes fiscales.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -594,10 +577,8 @@ Précisions méthodologiques : Sources des données : Il s’agit des recettes f
 
 Les délais de codification et de production des textes d’application de la législation fiscale permettent de mesurer la qualité du service rendu par le programme dans ce domaine. Chaque année, la direction de la législation fiscale met à jour le code général des impôts (CGI) en y intégrant les dispositions législatives et réglementaires en vigueur au premier janvier de l’année en cours. Cet effort de codification contribue de façon essentielle à la qualité et à la lisibilité de la norme fiscale et constitue donc un élément important de l’accessibilité au droit. Pour répondre pleinement à ces objectifs, la version actualisée du CGI doit être élaborée dans les meilleurs délais en début d’année. Il a donc été décidé de retenir la date d’achèvement du CGI applicable au premier janvier comme l’un des indicateurs de qualité de la norme fiscale. Le second sous-indicateur retient le pourcentage de textes d’application publiés dans le délai de six mois après l’entrée en vigueur du texte appliqué. Il traduit ainsi les efforts réalisés par l’administration pour garantir, dans les meilleurs délais, l’applicabilité des dispositions fiscales adoptées par le Parlement.
 
-## INDICATEUR 2.1 : Délais de codification et de production des textes d’application.
-
 <!-- tableau id=p031-t401 pages=31 -->
-INDICATEUR 2.1 : Délais de codification et de production des textes d’application.
+- **Titre** : INDICATEUR 2.1 : Délais de codification et de production des textes d’application.
 
 | Date d’achèvement du code applicable au 1er janvier | Unité date | 2003 Réalisation › 2 avril 2003 | 2004 Prévision | 2004 Réalisation › 30 mars 2004 | 2005 Réalisation › 8 avril 2005 | 2007 Prévision › 1er avril 2006 | 2007 Cible › 1er avril 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -613,10 +594,8 @@ Les normes européennes contribuent à renforcer l’harmonisation des condition
 
 Le premier indicateur mesure la réduction du flux de directives non transposées dans les délais et le second indicateur la diminution du stock de directives non transposées dans les délais. La lecture des résultats des années antérieures montre que l’effort de transposition porte dans un premier temps sur la résorption du stock de directives à transposer. L’objectif est de parvenir en 2008 à un apurement complet du stock et la transposition des directives l’année même où les délais de transposition arrivent à échéance. Il convient néanmoins de relever que le calendrier des transpositions par voie législative peut échapper aux services qui ne maîtrisent pas l’inscription à l’ordre du jour parlementaire.
 
-## INDICATEUR 3.1 : Pourcentage de directives dont la date limite de transposition a été dépassée en cours d’année sans transposition.
-
 <!-- tableau id=p032-t265 pages=32 -->
-INDICATEUR 3.1 : Pourcentage de directives dont la date limite de transposition a été dépassée en cours d’année sans transposition.
+- **Titre** : INDICATEUR 3.1 : Pourcentage de directives dont la date limite de transposition a été dépassée en cours d’année sans transposition.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -628,10 +607,8 @@ INDICATEUR 3.1 : Pourcentage de directives dont la date limite de transposition 
 
 Précisions méthodologiques : Source des données : SGAE (ex-SGCI), DGTPE L’indicateur est construit à partir d’un tableau de bord des textes de transposition des directives communautaires relevant du périmètre de compétence de la DGTPE. Les transpositions par voie législative correspondent aux transpositions législatives stricto sensu ainsi qu’aux textes réglementaires d’application. Les transpositions par voie réglementaire correspondent aux directives ne nécessitant pas l’adoption de mesures de nature législative. Le flux est constitué par l’ensemble des directives dont la date de transposition arrive à échéance l’année considérée.
 
-## INDICATEUR 3.2 : Nombre de directives restant à transposer et dont la date de transposition est dépassée.
-
 <!-- tableau id=p032-t539 pages=32 -->
-INDICATEUR 3.2 : Nombre de directives restant à  transposer et dont la date de transposition est dépassée.
+- **Titre** : INDICATEUR 3.2 : Nombre de directives restant à  transposer et dont la date de transposition est dépassée.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -650,10 +627,8 @@ Précisions méthodologiques : Source des données : SGAE (ex SGCI). L’indicat
 
 La DGME est chargée d’animer et de conduire, en liaison avec les ministères, les travaux interministériels de modernisation de l’État : modernisation de la gestion publique, simplification des procédures administratives, amélioration de la qualité de service, développement de l’administration électronique, conduite du programme d’audits de modernisation. Elle travaille avec toutes les administrations, services centraux et services déconcentrés de l’État, établissements publics et collectivités territoriales, pour construire les référentiels et le cadre de la modernisation, accompagner les expérimentations et veiller à leur généralisation, mutualiser les bonnes pratiques. En entretenant un contact permanent et étroit avec les différentes administrations, en portant des initiatives interministérielles et en coordonnant les chantiers ministériels de modernisation de l’État, la DGME s’efforce d’ajuster en permanence le rythme de ses travaux et les offres d’appui qu’elle propose aux besoins précis des ministères. L’indicateur proposé porte sur l’appui apporté aux administrations par la DGME pour la conduite des travaux de modernisation de l’État, au travers d’actions telles que des sites Internet et extranet, des lettres d’information, l’animation des réseaux interministériels, les rencontres régionales de la modernisation, les trophées de la qualité, des modules de formation, des guides méthodologiques, l’élaboration de référentiels, un appui technique, la participation aux séminaires organisés par les administrations, etc. Compte tenu de la création récente de la DGME, par le décret n°2005-1792 du 30 décembre 2005, le renseignement de cet indicateur n’est possible que pour juin 2005 et seulement sur le champ d’activité de l’ancienne direction de la réforme budgétaire (DRB). La première enquête couvrant le périmètre des missions de la DGME sera réalisée à l’automne 2006. Dans ce contexte l’année cible est fixée à 2008.
 
-## INDICATEUR 4.1 : Pourcentage des personnels d’encadrement de l’Etat estimant que la DGME apporte un appui efficace à la modernisation de l’Etat à travers ses actions.
-
 <!-- tableau id=p033-t469 pages=33 -->
-INDICATEUR 4.1 : Pourcentage des personnels d’encadrement de l’Etat estimant que la DGME apporte un appui efficace à la modernisation de l’Etat à travers ses actions.
+- **Titre** : INDICATEUR 4.1 : Pourcentage des personnels d’encadrement de l’Etat estimant que la DGME apporte un appui efficace à la modernisation de l’Etat à travers ses actions.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -669,10 +644,8 @@ Pour accélérer la mise en œuvre de l’administration de service centrée sur
 
 L’indicateur « État d’avancement du programme Adèle » rend compte de l’efficacité des actions d’animation, de coordination et d’impulsion pour la mise en œuvre du programme « Adèle » par les différentes administrations.
 
-## INDICATEUR 5.1 : Etat d’avancement du programme ADELE.
-
 <!-- tableau id=p034-t205 pages=34 -->
-INDICATEUR 5.1 : Etat d’avancement du programme ADELE.
+- **Titre** : INDICATEUR 5.1 : Etat d’avancement du programme ADELE.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -691,10 +664,8 @@ Pour le passage à la gestion de la loi de finances en mode LOLF à compter du 1
 
 - utilisateurs : ensemble des acteurs qui utilisent les applications du « Palier 2006 » (gestionnaires et comptables) et notamment l’application ACCORD LOLF. L’enquête est réalisée à partir d’un questionnaire informatisé via l’intranet ACCORD LOLF disponible pour l’ensemble des populations concernées.
 
-## INDICATEUR 6.1 : Indice de satisfaction des bénéficiaires des prestations de l’A.I.F.E.
-
 <!-- tableau id=p034-t743 pages=34 -->
-INDICATEUR 6.1 : Indice de satisfaction des bénéficiaires des prestations de l’A.I.F.E.
+- **Titre** : INDICATEUR 6.1 : Indice de satisfaction des bénéficiaires des prestations de l’A.I.F.E.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -708,10 +679,8 @@ L’indicateur étant basé sur une enquête de satisfaction mise en œuvre depu
 
 Avec la LOLF, le budget de l’État s’enrichit d’un volet performance dans les projets annuels de performance et les rapports annuels de performances. L’enjeu est de produire des documents budgétaires pleinement conformes à la logique de responsabilisation promue par la LOLF, et d’en améliorer progressivement la lisibilité. Les attentes des deux assemblées parlementaires sont très fortes, comme en témoignent les rapports de l’Assemblée nationale (rapport d’information n°3165 déposé le 15 avril 2006) et du Sénat (rapport d’information n°312 déposé le 12 avril 2006). Les enjeux pour 2007 portent sur la réalisation des premiers rapports annuels de performances et sur l’amélioration des projets annuels de performances, en particulier sur les volets objectifs et indicateurs, et justification au premier euro. Il s’agit d’un objectif transversal car la direction du budget ne maîtrise pas seule la qualité des documents budgétaires, mais compte sur l’ensemble des responsables de programme et des directeurs financiers pour l’améliorer. Pour 2006 et 2007, l'indicateur porte sur un périmètre restreint : seule la qualité des indicateurs du budget général est appréciée par cinq sous-indicateurs. Le périmètre de cet indicateur sera élargi : la direction du budget engage la construction d'un indicateur synthétique s'appuyant sur l'avis des utilisateurs principaux que sont les parlementaires, portant sur un périmètre élargi aux objectifs et à la justification au premier euro.
 
-## INDICATEUR 7.1 : Qualité des objectifs, des indicateurs et de la JPE des programmes du budget de l’Etat.
-
 <!-- tableau id=p035-t484 pages=35 -->
-INDICATEUR 7.1 : Qualité des objectifs, des indicateurs et de la JPE des programmes du budget de l’Etat.
+- **Titre** : INDICATEUR 7.1 : Qualité des objectifs, des indicateurs et de la JPE des programmes du budget de l’Etat.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -729,10 +698,8 @@ Précisions méthodologiques Ces cinq sous-indicateurs sont calculés en proport
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p036-t221 pages=36 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -744,10 +711,8 @@ Précisions méthodologiques Ces cinq sous-indicateurs sont calculés en proport
 | Totaux |  | 117 720 828 | 251 720 000 | 369 440 828 | 117 720 828 | 296 429 000 | 414 149 828 |
 <!-- /tableau -->
 
-## DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p036-t475 pages=36 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Exécution › 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés › pour | Emplois exprimés en ETPT › Demandés › 2007 |  | Variation › 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -784,10 +749,8 @@ Toutefois, s’agissant de la première année d’application de la loi organiq
 
 C’est à partir de la répartition ci-dessus, plus fidèle à la réalité, que sont indiqués les différents éléments mentionnés ci-après (hypothèse de flux d’entrées et de sorties, calcul du GVT, calcul des coûts moyens). Pour 2007, le plafond d’emplois du programme s’élève à 1.559 ETPT qui se répartissent pour 29,44% en agents de catégorie A+, 37,52% de catégorie A, 13,60% de catégorie B et 19,44% d’agents de catégorie C. Les coûts moyens des agents du programme sont de 92.528 euros pour un agent de catégorie A+, 58.569 euros pour un agent de catégorie A, 42.283 euros pour un agent de catégorie B, et 34.281 euros pour un agent de catégorie C. Ces coûts s’entendent rémunérations indiciaires, indemnitaires et cotisations sociales comprises, mais hors contribution employeur au compte d’affectation spéciale « pensions » et hors prestations sociales. Le programme connaît une augmentation de son plafond d’emplois par rapport à 2006 de 31 ETPT. Pour l’année 2007, l’évolution des effectifs est retracée dans les tableaux ci-après :
 
-## HYPOTHESES DE SORTIES
-
 <!-- tableau id=p037-t443 pages=37 -->
-HYPOTHESES DE SORTIES
+- **Titre** : HYPOTHESES DE SORTIES
 
 | (en ETP) | Catégorie A+ | Catégorie A | Catégorie B | Catégorie C |
 | --- | --- | --- | --- | --- |
@@ -798,10 +761,8 @@ HYPOTHESES DE SORTIES
 
 Toutes catégories confondues, 76 départs définitifs sont prévus, dont 7 au titre des départs en retraite et 69 au titre des autres départs définitifs (décès, démissions, fins de contrats…). Par ailleurs, 49 autres départs temporaires sont attendus (détachements, disponibilités...) Les dates moyennes de sortie sont estimées  au 1er mars pour les agents de catégorie A+, au 1er mai pour les agents de catégorie A, au 1er juillet pour les agents de catégorie B, et au 1er juillet pour les agents de catégorie C.
 
-## HYPOTHESES D’ENTREES
-
 <!-- tableau id=p037-t621 pages=37 -->
-HYPOTHESES D’ENTREES
+- **Titre** : HYPOTHESES D’ENTREES
 
 | (en ETP) | Catégorie A+ | Catégorie A | Catégorie B | Catégorie C |
 | --- | --- | --- | --- | --- |
@@ -851,10 +812,8 @@ Publique provisionnées à hauteur de 0,07 million d’euros ;
 <!-- p. 39 -->
 <!-- entete-page: PLF 2007 Stratégie économique et financière et réforme de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 39 -->
 
-## EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p039-t150 pages=39 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action ETPT | Numéro et intitulé de l’action / sous-action ETPT | Numéro et intitulé de l’action / sous-action ETPT |
 | --- | --- | --- |
@@ -898,10 +857,8 @@ L’action sociale du MINÉFI est mise en œuvre dans le cadre d’une politique
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen
-
 <!-- tableau id=p041-t243 pages=41 -->
-ACTION n° 01 : Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen
+- **Titre** : ACTION n° 01 : Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -909,10 +866,8 @@ ACTION n° 01 : Définition et mise en oeuvre de la politique économique et fin
 | Crédits de paiement | 50 913 371 | 153 310 000 | 204 223 371 |
 <!-- /tableau -->
 
-## VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p041-t371 pages=41 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT |
 | --- | --- |
@@ -925,10 +880,8 @@ VENTILATION DES EFFECTIFS
 
 Cette action supporte 694 ETPT de la direction générale du Trésor et de la politique économique (DGTPE) issue de la fusion de la direction du Trésor, de la direction des relations économiques extérieures et de la direction de la prévision et de l’analyse économique. Les moyens en personnel regroupés dans cette action participent également aux programmes « Développement des entreprises », « Aide économique et financière au développement », « Charge de la dette et trésorerie de l’Etat », « Epargne », « Appels en garantie de l’Etat » et « Majoration de rentes ». Ils sont également amenés à gérer les programmes de comptes spéciaux suivants : « Opérations en capital intéressant les participations financières de l’Etat », « Désendettement de l’Etat et d’établissements publics de l’Etat », « Prêts à l’AFD en vue de favoriser le développement économique et social dans des Etats étrangers », « Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure », « Prêts à des États étrangers pour consolidation de dettes envers la France », « Relations avec les banques centrales liées à la France par un accord international », « Avances à divers services de l'Etat ou organismes gérant des services publics », « Avances aux collectivités et établissements publics, territoires, établissements et états d'outre-mer » et « Prêts et avances à des particuliers ou à des organismes privés ». JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p041-t734 pages=41 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -969,10 +922,8 @@ Les moyens de fonctionnement courant de la direction générale du Trésor et de
 
 Moyens de fonctionnement de l’Agence France Trésor (Service à compétence nationale Agence de la dette, 1,67 million d’euros en AE et en CP) : Ces crédits correspondent principalement au coût des abonnements de l’agence aux réseaux d’information financière et à des frais de publicité des valeurs du Trésor.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p043-t217 pages=43 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -990,10 +941,8 @@ Le montant correspond à la subvention annuelle que s’est engagé à verser l�
 | Crédits de paiement | 24 102 122 | 1 689 000 | 25 791 122 |
 <!-- /tableau -->
 
-## VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p043-t524 pages=43 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT |
 | --- | --- |
@@ -1006,10 +955,8 @@ VENTILATION DES EFFECTIFS
 
 Cette action supporte 316 ETPT affectés à la direction du Budget. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p043-t731 pages=43 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1038,10 +985,8 @@ Sur le présent programme est inscrite une dotation de modernisation des outils 
 | Crédits de paiement | 12 793 382 | 0 | 12 793 382 |
 <!-- /tableau -->
 
-## VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p044-t431 pages=44 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT |
 | --- | --- |
@@ -1061,10 +1006,8 @@ Les dépenses concourant à cette action sont inscrites au sein de l’action so
 <!-- p. 45 -->
 <!-- entete-page: PLF 2007 Stratégie économique et financière et réforme de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 45 -->
 
-## ACTION n° 04 : Modernisation de l’Etat
-
 <!-- tableau id=p045-t151 pages=45 -->
-ACTION n° 04 : Modernisation de l’Etat
+- **Titre** : ACTION n° 04 : Modernisation de l’Etat
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1072,10 +1015,8 @@ ACTION n° 04 : Modernisation de l’Etat
 | Crédits de paiement | 14 510 039 | 50 000 000 | 64 510 039 |
 <!-- /tableau -->
 
-## VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p045-t279 pages=45 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT |
 | --- | --- |
@@ -1088,10 +1029,8 @@ VENTILATION DES EFFECTIFS
 
 Cette action supporte 160 ETPT affectés à la direction générale de la modernisation de l’État (DGME). JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p045-t473 pages=45 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1103,7 +1042,7 @@ La dotation de fonctionnement d’un montant 54,54 millions d’euros en AE et d
 ### 1. Pilotage transversal et support
 
 <!-- tableau id=p045-t640 pages=45 -->
-Ce domaine comprend l’ensemble des activités transversales et de support de la DGME. Il regroupe plus particulièrement les opérations suivantes :
+- **Titre** : Ce domaine comprend l’ensemble des activités transversales et de support de la DGME. Il regroupe plus particulièrement les opérations suivantes :
 
 | Postes de dépenses | AE | CP |
 | --- | --- | --- |
@@ -1155,7 +1094,7 @@ Les travaux de réingénierie des processus budgétaires et comptables, lancés 
 ### 3. Qualité et simplification
 
 <!-- tableau id=p047-t326 pages=47 -->
-Le développement de la qualité de service et la simplification des procédures permettent d’améliorer la relation à l’usager et de mieux répondre à ses attentes.
+- **Titre** : Le développement de la qualité de service et la simplification des procédures permettent d’améliorer la relation à l’usager et de mieux répondre à ses attentes.
 
 | Postes de dépenses | AE | CP |
 | --- | --- | --- |
@@ -1202,10 +1141,8 @@ La généralisation de l’administration électronique permet d’offrir de nou
 <!-- p. 49 -->
 <!-- entete-page: PLF 2007 Stratégie économique et financière et réforme de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 49 -->
 
-## ACTION n° 05 : Systèmes d’information financière de l’Etat
-
 <!-- tableau id=p049-t177 pages=49 -->
-ACTION n° 05 : Systèmes d’information financière de l’Etat
+- **Titre** : ACTION n° 05 : Systèmes d’information financière de l’Etat
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1213,10 +1150,8 @@ ACTION n° 05 : Systèmes d’information financière de l’Etat
 | Crédits de paiement | 15 401 914 | 91 430 000 | 106 831 914 |
 <!-- /tableau -->
 
-## VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p049-t305 pages=49 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT |
 | --- | --- |
@@ -1229,10 +1164,8 @@ VENTILATION DES EFFECTIFS
 
 Cette action supporte 200 ETPT affectés au Service à compétence nationale « Agence pour l’informatique financière de l’État » (AIFE). JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p049-t511 pages=49 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1244,10 +1177,8 @@ En 2005 et en 2006, les moyens budgétaires de fonctionnement alloués directeme
 <!-- p. 50 -->
 <!-- entete-page: 50 Stratégie économique et financière et réforme de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p050-t141 pages=50 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1296,10 +1227,8 @@ Le projet CHORUS, destiné à remplacer l’ensemble des applications figurant d
 <!-- p. 52 -->
 <!-- entete-page: 52 Stratégie économique et financière et réforme de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-## ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p052-t147 pages=52 -->
-ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
+- **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
 
 | Autorisations d’engagement › Affectées non engagées au 31/12/2005 | Autorisations d’engagement › Engagements sur années antérieures non couverts par des paiements au 31/12/2005 | Autorisations d’engagement › LFI 2006 + reports | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › LFI 2006 + reports | Crédits de paiement › Demandés sur autorisations d’engagement antérieures | Crédits de paiement › Demandés sur autorisations d’engagement nouvelles | Différence |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1311,10 +1240,8 @@ Les crédits demandés sur le programme Stratégie économique et financière et
 <!-- p. 53 -->
 <!-- entete-page: PLF 2007 Stratégie économique et financière et réforme de l’État OPÉRATEURS Programme n° 221 53 -->
 
-# OPÉRATEURS
-
 <!-- tableau id=p053-t127 pages=53 -->
-OPÉRATEURS
+- **Titre** : OPÉRATEURS
 
 |  |
 | --- |
@@ -1331,10 +1258,8 @@ OPÉRATEURS
 
 L’AMF est une autorité publique indépendante qui a succédé en 2005 à la Commission des opérations de bourse, au conseil des marchés financiers et au conseil de discipline de la gestion financière, dont elle a repris les missions et les effectifs afin d’assurer les missions nouvelles qui lui ont été confiées par la loi n° 2003-706 de sécurité financière du 1er août 2003 (345 ETPT en 2005, 356 en 2006 et 360 en 2007), à savoir : la protection de l'épargne investie dans les instruments financiers et tout autre placement donnant lieu à appel public à l'épargne ; l'information des investisseurs ; le bon fonctionnement des marchés d'instruments financiers. La Commission de contrôle des assurances, des mutuelles et des institutions de prévoyance a changé de nom en vertu de l'article 14 de la loi n°2005-1564 du 15 décembre 2005 et est devenue l'Autorité de contrôle des assurances et des mutuelles (ACAM). Pour remplir l'ensemble de ses missions, l'ACAM s’appuie sur plusieurs services dirigés par le Secrétaire général de l'Autorité. A côté des commissaires-contrôleurs, l'ACAM dispose du personnel administratif lui permettant de remplir les autres missions qui lui sont confiées (établissement des statistiques du marché de l'assurance, échanges d'information dans le cadre européen) ainsi que d'un bureau des relations avec les assurés.
 
-## 2005 / EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p053-t652 pages=53 -->
-2005 / EMPLOIS DES OPÉRATEURS
+- **Titre** : 2005 / EMPLOIS DES OPÉRATEURS
 
 |  | ETPT | ETP (à défaut) | Effectifs employés (à défaut) |
 | --- | --- | --- | --- |
@@ -1401,10 +1326,8 @@ Systèmes d’information financière de l’État
 <!-- p. 55 -->
 <!-- entete-page: PLF 2007 Stratégie économique et financière et réforme de l’État ANALYSE DES COÛTS Programme n° 221 55 -->
 
-## PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p055-t168 pages=55 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1570,10 +1493,8 @@ RESANE répond, d’une part, au besoin d‘information au niveau européen et  
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p063-t255 pages=63 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1585,10 +1506,8 @@ RESANE répond, d’une part, au besoin d‘information au niveau européen et  
 | Totaux |  | 370 975 578 | 53 690 459 | 3 300 000 | 18 797 034 | 446 763 071 | 20 000 000 |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p063-t444 pages=63 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1605,10 +1524,8 @@ RESANE répond, d’une part, au besoin d‘information au niveau européen et  
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p064-t255 pages=64 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1620,10 +1537,8 @@ RESANE répond, d’une part, au besoin d‘information au niveau européen et  
 | Totaux |  | 382 759 916 | 56 493 330 | 2 888 000 | 18 653 727 | 460 794 973 | 20 810 000 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p064-t443 pages=64 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1638,10 +1553,8 @@ RESANE répond, d’une part, au besoin d‘information au niveau européen et  
 <!-- p. 65 -->
 <!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 220 Statistiques et études économiques 65 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p065-t237 pages=65 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1667,10 +1580,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p066-t236 pages=66 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1829,10 +1740,8 @@ Cette action regroupe l’ensemble des activités contribuant aux autres actions
 
 Le délai de fourniture des données économiques globales relatives à la France est essentiel au pilotage macroéconomique national, européen et international. Cet objectif vise la qualité et la rapidité de la production des informations de comptabilité nationale. Les engagements pris en considération sont ceux du plan d’action de l’Union économique et monétaire (UEM), lorsqu’ils sont plus exigeants que ceux des règlements. L’objectif est rempli lorsque l’indicateur est positif. En réalisation, le nombre moyen de jours d’écart est de zéro en 2003, de un jour en 2004 et quatre jours en 2005. En prévision, la cible est de continuer à fournir ces informations en avance par rapport au délai prévu par les engagements européens. Afin de concilier les exigences de délai et de fiabilité, trois versions successives des comptes nationaux sont publiées pour chaque exercice : l’estimation précoce du PIB, les comptes simplifiés et les comptes détaillés. L’objectif prend en compte l’observation de retards qui seraient dus à des effets calendaires (week-end, jours fériés, etc). Le rapport annuel de performance commentera les retards lorsqu’ils sont significatifs, c’est-à-dire supérieurs à deux jours.
 
-## INDICATEUR 1.1 : Ecart moyen entre les dates de diffusion des comptes nationaux trimestriels prévues dans les engagements européens et les dates effectives de diffusion.
-
 <!-- tableau id=p073-t448 pages=73 -->
-INDICATEUR 1.1 : Ecart moyen entre les dates de diffusion des comptes nationaux trimestriels prévues dans les engagements européens et les dates effectives de diffusion.
+- **Titre** : INDICATEUR 1.1 : Ecart moyen entre les dates de diffusion des comptes nationaux trimestriels prévues dans les engagements européens et les dates effectives de diffusion.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1846,30 +1755,26 @@ Cet objectif vise la qualité et la rapidité de la production des indicateurs �
 <!-- p. 74 -->
 <!-- entete-page: 74 Statistiques et études économiques Programme n° 220 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
-## INDICATEUR 2.1 : Ecart (retards cumulés en jours) entre les dates de diffusion des indices sectoriels mensuels et les dates prévues dans les engagements européens.
-
 <!-- tableau id=p074-t155 pages=74 -->
-INDICATEUR 2.1 : Ecart (retards cumulés en jours) entre les dates de diffusion des indices sectoriels mensuels et les dates prévues dans les engagements européens.
+- **Titre** : INDICATEUR 2.1 : Ecart (retards cumulés en jours) entre les dates de diffusion des indices sectoriels mensuels et les dates prévues dans les engagements européens.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Jours | 15 | 2 | 3 | 12 * | 12 | 10 |
 
-* En 2006, prise en compte d’une modification de délai de diffusion dans le Règlement européen (EC) n° 1165/98 du 19 mai 1998 Précisions méthodologiques : L’indicateur est annuel et représente le cumul des dépassements de délai en jours pour les 6 indices suivants : Indice de la production industrielle Indice des commandes reçues dans l’industrie Indice de chiffre d’affaires dans l’industrie Indice de chiffre d’affaires dans le commerce de détail Indice de chiffre d’affaires dans le commerce de gros et les services Indices des prix à la production dans l’industrie Source des données : -INSEE-fichiers de résultats -Publication des « Info-rapides » sur le site Internet de l’INSEE (Livraisons) -Publication des Press-release d’Eurostat. OBJECTIF n° 3 :  Améliorer, d’ici 2008, la précision des estimations de population par commune (du point de vue de l’usager)
+- **Note** : * En 2006, prise en compte d’une modification de délai de diffusion dans le Règlement européen (EC) n° 1165/98 du 19 mai 1998 Précisions méthodologiques : L’indicateur est annuel et représente le cumul des dépassements de délai en jours pour les 6 indices suivants : Indice de la production industrielle Indice des commandes reçues dans l’industrie Indice de chiffre d’affaires dans l’industrie Indice de chiffre d’affaires dans le commerce de détail Indice de chiffre d’affaires dans le commerce de gros et les services Indices des prix à la production dans l’industrie Source des données : -INSEE-fichiers de résultats -Publication des « Info-rapides » sur le site Internet de l’INSEE (Livraisons) -Publication des Press-release d’Eurostat. OBJECTIF n° 3 : Améliorer, d’ici 2008, la précision des estimations de population par commune (du point de vue de l’usager)
 <!-- /tableau -->
 
 Le recensement de la population a deux principaux objectifs : la détermination de la population légale de toutes les communes et la description des caractéristiques démographiques et sociales de la population et des logements. La population légale ne sera produite chaque année qu’à partir de fin 2008 pour toutes les communes. Entre 2004 et 2008, l’augmentation de la quantité d’information collectée permettra d’accroître progressivement la précision des estimations de population, ce qui rendra possible la publication de ces résultats pour un nombre croissant de communes, à raison de +20% par an.
 
-## INDICATEUR 3.1 : Pourcentage cumulé de communes (de moins de 10.000 habitants) ayant bénéficié depuis 2004 d’une estimation de population de qualité suffisante pour permettre sa publication.
-
 <!-- tableau id=p074-t582 pages=74 -->
-INDICATEUR 3.1 : Pourcentage cumulé de communes (de moins de 10.000 habitants) ayant bénéficié depuis 2004 d’une estimation de population de qualité suffisante pour permettre sa publication.
+- **Titre** : INDICATEUR 3.1 : Pourcentage cumulé de communes (de moins de 10.000 habitants) ayant bénéficié depuis 2004 d’une estimation de population de qualité suffisante pour permettre sa publication.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008* Cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 20 | 40 | 40 | 60 | 80 | 100 |
 
-* En 2008, l’indicateur intègrera également les communes de plus de 10 000 habitants pour lesquelles le calcul de la population se fonde sur le cumul de plusieurs années de collecte (cinq au maximum). Précisions méthodologiques : Chaque année, l’enquête exhaustive conduite par rotation sur 20% des communes de moins de 10 000 habitants doit permettre de publier l’effectif de population recensée de ces communes. Source des données : INSEE-fichiers de résultats
+- **Note** : * En 2008, l’indicateur intègrera également les communes de plus de 10 000 habitants pour lesquelles le calcul de la population se fonde sur le cumul de plusieurs années de collecte (cinq au maximum). Précisions méthodologiques : Chaque année, l’enquête exhaustive conduite par rotation sur 20% des communes de moins de 10 000 habitants doit permettre de publier l’effectif de population recensée de ces communes. Source des données : INSEE-fichiers de résultats
 <!-- /tableau -->
 
 <!-- p. 75 -->
@@ -1879,10 +1784,8 @@ INDICATEUR 3.1 : Pourcentage cumulé de communes (de moins de 10.000 habitants) 
 
 La rapidité d’immatriculation au répertoire SIRENE est essentielle pour le démarrage d’une entreprise. L’entreprise communique son dossier de création au centre de formalités des entreprises, qui en envoie copie à l’INSEE pour inscription. L’indicateur recouvre le seul délai de traitement imputable à l’INSEE. L’amélioration de ce délai dépend pour partie de l’INSEE, pour partie du développement de l’emploi des télé-procédures par les centres de formalités des entreprises. L’indicateur ne vise pas à rendre compte des délais extrêmes. Ces délais correspondent généralement à des dossiers non automatisés qui comportent des anomalies bloquantes au regard de la qualité (incertitude sur les données d’identification transmises pouvant entraîner l’attribution de deux numéros SIREN à une même entreprise ou l’attribution d’informations concernant une entreprise à une autre entreprise). Les prévisions et les cibles 2006-2008 sont assouplies malgré le résultat obtenu en 2005 qui est exceptionnel et non reproductible dans la durée. La révision de la prévision 2006 à 0,18 au lieu de 0,15 constitue une cible de progrès significatif. Un rythme annuel comparable est retenu pour la détermination des cibles en 2007 (0,16) et 2008 (0,15). La prudence qui s’exprime dans la détermination des nouvelles prévisions et de la cible est justifiée par le fait que la gestion du répertoire subira en 2007 et 2008 l’impact du changement de la nomenclature d’activité économique française (NAF Rév. 2), consécutif au changement de la nomenclature d’activité économique européenne (NACE Rév. 2). Une part importante de l’activité des équipes concernées sera absorbée en 2007 par la préparation de l’attribution des nouveaux codes d’activité (APE) aux unités du répertoire et en 2008 par les travaux de double codification et la résolution des litiges provoqués par la recodification.
 
-## INDICATEUR 4.1 : Taux de rotation des stocks de création d’entreprises.
-
 <!-- tableau id=p075-t432 pages=75 -->
-INDICATEUR 4.1 : Taux de rotation des stocks de création d’entreprises.
+- **Titre** : INDICATEUR 4.1 : Taux de rotation des stocks de création d’entreprises.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1896,10 +1799,8 @@ L'allégement de la charge de réponse des entreprises est une préoccupation de
 <!-- p. 76 -->
 <!-- entete-page: 76 Statistiques et études économiques Programme n° 220 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
-## INDICATEUR 5.1 : Pourcentage de variables-entreprises transmises par les entreprises via Internet dans le cadre du suivi mensuel et annuel de la production et des entrées de commandes.
-
 <!-- tableau id=p076-t155 pages=76 -->
-INDICATEUR 5.1 : Pourcentage de variables-entreprises transmises par les entreprises via Internet dans le cadre du suivi mensuel et annuel de la production et des entrées de commandes.
+- **Titre** : INDICATEUR 5.1 : Pourcentage de variables-entreprises transmises par les entreprises via Internet dans le cadre du suivi mensuel et annuel de la production et des entrées de commandes.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1910,10 +1811,8 @@ Précisions méthodologiques : L'indicateur d'une année prend en compte les ré
 
 La fiabilité des résultats obtenus à partir des enquêtes par sondage réalisées auprès de ménages dépend de la quantité d’information collectée. L’indicateur reflète l’efficience globale des concepteurs, des informaticiens, des gestionnaires et des enquêteurs de l’INSEE. La stabilité de l’indicateur avec un intervalle de confiance de 10 %, traduit le maintien de la qualité des enquêtes pour un coût donné, dans le contexte évoqué plus haut de difficultés croissantes à obtenir les réponses aux enquêtes adressées aux ménages.
 
-## INDICATEUR 6.1 : Variation du ratio : volume de l’information collectée / coût direct global des enquêtes auprès des ménages.
-
 <!-- tableau id=p076-t489 pages=76 -->
-INDICATEUR 6.1 : Variation du ratio : volume de l’information collectée / coût direct global des enquêtes auprès des ménages.
+- **Titre** : INDICATEUR 6.1 : Variation du ratio : volume de l’information collectée / coût direct global des enquêtes auprès des ménages.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1927,10 +1826,8 @@ Précisions méthodologiques : Cet indicateur est calculé pour la première foi
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p077-t221 pages=77 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1942,10 +1839,8 @@ Précisions méthodologiques : Cet indicateur est calculé pour la première foi
 | Totaux |  | 370 975 578 | 75 787 493 | 446 763 071 | 370 975 578 | 74 987 493 | 445 963 071 |
 <!-- /tableau -->
 
-## DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p077-t427 pages=77 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Exécution › 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés › pour | Emplois exprimés en ETPT › Demandés › 2007 |  | Variation › 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1982,10 +1877,8 @@ Toutefois, s’agissant de la première année d’application de la loi organiq
 
 C’est à partir de la répartition ci-dessus, plus fidèle à la réalité, que sont indiqués les différents éléments mentionnés ci-après (hypothèse de flux d’entrée et de sortie, calcul du GVT, calcul des coûts moyens). Pour 2007, le plafond d’emplois du programme s’élève à 6242 ETPT qui se répartissent pour 8,5% en catégorie A+, 19,7% en catégorie A, 34,5 % en B et 37,3% en C. 53% des agents de l’INSEE ont plus de 50 ans. Les coûts moyens des agents du programme sont de 84 158 euros pour un agent de catégorie A+, 50 502 euros pour un agent de catégorie A, 36 233 euros pour un agent de catégorie B, et 31 250 euros pour un agent de catégorie C. Ces coûts s’entendent rémunérations indiciaires, indemnitaires et cotisations sociales comprises, mais hors contribution employeur au compte d’affectation spéciale « pensions » et hors prestations sociales. Le programme connaît une diminution de son plafond d’emplois par rapport à 2006 de 241 ETPT. Pour l’année 2007, l’évolution des effectifs est retracée dans les tableaux ci-après :
 
-## HYPOTHÈSES DE SORTIES
-
 <!-- tableau id=p078-t517 pages=78 -->
-HYPOTHÈSES DE SORTIES
+- **Titre** : HYPOTHÈSES DE SORTIES
 
 | (en ETP) | Catégorie A+ | Catégorie A | Catégorie B | Catégorie C |
 | --- | --- | --- | --- | --- |
@@ -2001,10 +1894,8 @@ Toutes catégories confondues, 198 départs définitifs sont prévus, dont 175 a
 
 12 ETPT Santé (programme 124) 1 ETPT Premier ministre (programme 129) 1 ETPT Premier ministre (programme 165) 46 ETPT MINEFI DGTPE (programme 221) 5 ETPT MINEFI DGEMP (programme 134) 5 ETPT MINEFI DCASPL (programme 134) 1 ETPT MINEFI Douane (programme 199) 1 ETPT MINEFI DGCCRF (programme 199) 5 ETPT MINEFI DGI (programme 156) 3 ETPT MINEFI DGCP (programme 156) 9 ETPT MINEFI BUDGET (programme 221) Les personnels transférés continuent à être gérés par l’INSEE dans le cadre de délégations de gestion. Par ailleurs, 9 emplois mis à disposition d’organismes tiers sont supprimés dans le cadre de la mise en place de détachements. Les dates moyennes de sortie sont estimées à août pour les agents de catégorie A+ et les agents de catégorie A, à mai pour les agents de catégorie B et C.
 
-## HYPOTHÈSES D’ENTRÉES
-
 <!-- tableau id=p079-t407 pages=79 -->
-HYPOTHÈSES D’ENTRÉES
+- **Titre** : HYPOTHÈSES D’ENTRÉES
 
 | (en ETP) | Catégorie A+ | Catégorie A | Catégorie B | Catégorie C |
 | --- | --- | --- | --- | --- |
@@ -2046,10 +1937,8 @@ Fonction publique, provisionnées à hauteur de 0,55 millions d’euros ;
 
 - la mise en œuvre d’un plan de requalification des emplois destiné à adapter la structure des emplois aux besoins du programme, - la prise en considération de la performance par un intéressement lié aux résultats.
 
-## EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p080-t564 pages=80 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -2093,10 +1982,8 @@ L’action sociale du MINÉFI est mise en œuvre dans le cadre d’une politique
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Infrastructure statistique
-
 <!-- tableau id=p082-t231 pages=82 -->
-ACTION n° 01 : Infrastructure statistique
+- **Titre** : ACTION n° 01 : Infrastructure statistique
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2104,10 +1991,8 @@ ACTION n° 01 : Infrastructure statistique
 | Crédits de paiement | 116 984 422 | 39 495 251 | 156 479 673 |
 <!-- /tableau -->
 
-## VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p082-t346 pages=82 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT |
 | --- | --- |
@@ -2120,10 +2005,8 @@ VENTILATION DES EFFECTIFS
 
 Pour mémoire, les crédits de titre 2 rattachés à cette action représentent 116 984 422 €. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p082-t540 pages=82 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2151,10 +2034,8 @@ L’action Infrastructure statistique regroupe d’autres activités à caractè
 
 - une augmentation attendue du nombre de litiges liés à la tenue en 2007 de deux ou trois scrutins électoraux générant un nombre important de mouvements à enregistrer (1,26 million d’euros). S’agissant de la diffusion d’information, le recentrage de cette dernière sur le site www.insee.fr conduit à une tendance à la réduction des coûts de mise à disposition des données collectées et des résultats d’études, aux niveaux régional, national et international (0,429 M€ en AE et CP).
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p083-t600 pages=83 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2166,10 +2047,8 @@ Une dotation forfaitaire de recensement est versée chaque année aux communes c
 <!-- p. 84 -->
 <!-- entete-page: 84 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-## ACTION n° 02 : Information sur les entreprises et synthèses économiques
-
 <!-- tableau id=p084-t151 pages=84 -->
-ACTION n° 02 : Information sur les entreprises et synthèses économiques
+- **Titre** : ACTION n° 02 : Information sur les entreprises et synthèses économiques
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2177,10 +2056,8 @@ ACTION n° 02 : Information sur les entreprises et synthèses économiques
 | Crédits de paiement | 64 894 759 | 8 584 885 | 73 479 644 |
 <!-- /tableau -->
 
-## VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p084-t266 pages=84 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT |
 | --- | --- |
@@ -2189,14 +2066,12 @@ VENTILATION DES EFFECTIFS
 | B | 365 |
 | C | 370 |
 | Total | 1 109 |
+
+- **Note** : le SESSI perçoit, par voie d’attribution de produits, des recettes perçues en contrepartie de travaux statistiques et du produit de la vente de ses publications, en application de la procédure prévue dans l’article 17-III de la loi organique relative aux lois de finances. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 <!-- /tableau -->
 
-Remarque : le SESSI perçoit, par voie d’attribution de produits, des recettes perçues en contrepartie de travaux statistiques et du produit de la vente de ses publications, en application de la procédure prévue dans l’article 17-III de la loi organique relative aux lois de finances. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p084-t484 pages=84 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2219,10 +2094,8 @@ Afin d’alléger la charge de réponse aux enquêtes statistiques des entrepris
 | Crédits de paiement | 58 213 900 | 4 875 267 | 63 089 167 |
 <!-- /tableau -->
 
-## VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p085-t330 pages=85 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT |
 | --- | --- |
@@ -2235,10 +2108,8 @@ VENTILATION DES EFFECTIFS
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p085-t511 pages=85 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2275,10 +2146,8 @@ Les enquêtes auprès de ménages sont le plus souvent réalisées en partenaria
 | Crédits de paiement | 19 547 968 | 3 052 167 | 22 600 135 |
 <!-- /tableau -->
 
-## VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p086-t520 pages=86 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT |
 | --- | --- |
@@ -2287,19 +2156,17 @@ VENTILATION DES EFFECTIFS
 | B | 38 |
 | C | 37 |
 | Total | 304 |
-<!-- /tableau -->
 
-Remarque : le Groupement des écoles perçoit, par voie d’attribution de produits, des recettes en rémunération de services rendus au titre de la fourniture de prestations liées à l’organisation de la scolarité et de concours, prévue par le décret n° 2006-420 du 7 avril 2006, et selon la procédure définie à l’article 17-III de la loi organique relative aux lois de finances. De même, est rattachée au budget du Groupement des écoles, par voie de fonds de concours, la participation de certains employeurs au financement de la formation professionnelle continue et des formations professionnelles et technologiques initiales dispensées par l’ENSAE, ainsi que la contribution d’organismes européens au financement des études en Europe d’étudiants et de professeurs du GENES.
+- **Note** : le Groupement des écoles perçoit, par voie d’attribution de produits, des recettes en rémunération de services rendus au titre de la fourniture de prestations liées à l’organisation de la scolarité et de concours, prévue par le décret n° 2006-420 du 7 avril 2006, et selon la procédure définie à l’article 17-III de la loi organique relative aux lois de finances. De même, est rattachée au budget du Groupement des écoles, par voie de fonds de concours, la participation de certains employeurs au financement de la formation professionnelle continue et des formations professionnelles et technologiques initiales dispensées par l’ENSAE, ainsi que la contribution d’organismes européens au financement des études en Europe d’étudiants et de professeurs du GENES.
+<!-- /tableau -->
 
 <!-- p. 87 -->
 <!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 220 Statistiques et études économiques 87 -->
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p087-t171 pages=87 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2316,10 +2183,8 @@ Les crédits demandés en fonctionnement, pour cette action, se montent à 1,330
 
 Les dépenses informatiques du Groupe des Écoles nationales de l’économie et de la statistique (1,045 million d’euros en AE et en CP) traduisent un maintien de l’équipement existant dont la performance donne satisfaction aux élèves, enseignants et chercheurs.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p087-t651 pages=87 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2331,10 +2196,8 @@ DÉPENSES D’INTERVENTION
 <!-- p. 88 -->
 <!-- entete-page: 88 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-## ACTION n° 05 : Soutien
-
 <!-- tableau id=p088-t151 pages=88 -->
-ACTION n° 05 : Soutien
+- **Titre** : ACTION n° 05 : Soutien
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2342,10 +2205,8 @@ ACTION n° 05 : Soutien
 | Crédits de paiement | 111 334 529 | 18 979 923 | 130 314 452 |
 <!-- /tableau -->
 
-## VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p088-t266 pages=88 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 |  | ETPT |
 | --- | --- |
@@ -2358,10 +2219,8 @@ VENTILATION DES EFFECTIFS
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p088-t447 pages=88 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2381,10 +2240,8 @@ Les dépenses de fonctionnement imputées à cette action relèvent des travaux 
 
 Les dépenses informatiques de soutien correspondent aux dépenses relatives aux applications de gestion et à l’infrastructure informatique transversale du programme. Sur un total de dépenses informatiques du programme de 17,45 millions d’euros en AE et 20,47 millions d’euros en CP, celles affectées au soutien s’élèvent à 3,94 millions d’euros en AE et 4,96 millions d’euros en CP. La plupart de ces dépenses correspondent au maintien de l’existant. Hormis les dépenses reconductibles d’une année à l’autre (maintenance de matériels, coût des réseaux, maintenance logicielle, coût des fournitures et consommables, achats de formations), les opérations les plus significatives concernent les réseaux locaux à haut débit, la passerelle sécurisée de communication externe, la consolidation globale de l’infrastructure de production.
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p089-t283 pages=89 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2409,10 +2266,8 @@ Les AE engagées avant 2007 correspondent aux opérations ayant déjà fait l’
 
 - 0,390 million d’euros pour la première phase de la rénovation de la DR du Limousin, le complément (0,300 million d’euros) étant demandé avec la seconde phase en 2008 (0,300 + 0,20 million d’euros) et 2009 (0,700 million d’euros) - 0,500 million d’euros pour les gros travaux sur les équipements des bâtiments ; Il n’y a pas de CP prévus en 2007 pour les rénovations des DR de Picardie et de Bourgogne, les deux opérations étant repoussées d’un an en dépenses effectives.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p089-t733 pages=89 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2494,10 +2349,8 @@ Soutien
 <!-- p. 92 -->
 <!-- entete-page: 92 Statistiques et études économiques Programme n° 220 ANALYSE DES COÛTS PLF 2007 -->
 
-## PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p092-t171 pages=92 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

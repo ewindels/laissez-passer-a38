@@ -105,10 +105,8 @@ Le présent chapitre décrit, ministère par ministère, les actions menées en 
 
 Les crédits explicitement et exclusivement destinés aux PME sont distingués de ceux s’adressant à un public plus large, qui comprend les PME, mais sans qu’il soit possible de les isoler.
 
-#### RÉCAPITULATION DES CRÉDITS BUDGÉTAIRES
-
 <!-- tableau id=p007-t203 pages=7 -->
-RÉCAPITULATION DES CRÉDITS BUDGÉTAIRES
+- **Titre** : RÉCAPITULATION DES CRÉDITS BUDGÉTAIRES
 
 | En M€ | Exécution 2021 › AE | Exécution 2021 › CP | LFI 2022 › AE | LFI 2022 › CP | PLF 2023 › AE | PLF 2023 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -329,7 +327,7 @@ Les crédits budgétaires consacrés au développement des PME par le ministère
 ### COMMERCE, ARTISANAT, SERVICES ET TOURISME
 
 <!-- tableau id=p015-t314 pages=15 -->
-•  COMMERCE, ARTISANAT, SERVICES ET TOURISME   
+- **Titre** : •  COMMERCE, ARTISANAT, SERVICES ET TOURISME
 
 | Mission Économie | Mission Économie | Mission Économie | Mission Économie | Mission Économie | Mission Économie | Mission Économie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -342,7 +340,7 @@ Les crédits budgétaires consacrés au développement des PME par le ministère
 ### INDUSTRIE
 
 <!-- tableau id=p015-t492 pages=15 -->
-•  INDUSTRIE   
+- **Titre** : •  INDUSTRIE
 
 | Mission Économie | Mission Économie | Mission Économie | Mission Économie | Mission Économie | Mission Économie | Mission Économie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -434,22 +432,22 @@ Encours de crédits aux entreprises résidentes
 | Ensemble (hors SCI) | 1 321 081 | 1 052,5 | 3,0 | 3,9 |
 | SCI et divers | 669 523 | 219,1 | 10,8 | 10,2 |
 | Total | 1 990 604 | 1 271,6 | 4,3 | 4,9 |
-<!-- /tableau -->
 
-Source : Banque de France, données mensuelles sur les crédits par taille d’entreprises.
+- **Source** : Banque de France, données mensuelles sur les crédits par taille d’entreprises.
+<!-- /tableau -->
 
 \2. Les demandes de crédits de trésorerie se stabilisent à leurs niveaux d’avant crise tandis que les demandes de  nouveaux crédits d’investissement n'ont pas encore retrouvé leur niveau d'avant-crise Selon l’enquête trimestrielle de la Banque de France auprès d'entreprises sur leur accès au financement bancaire, un an après le pic atteint au T2 2020, les demandes de nouveaux crédits de trésorerie se stabilisent à leurs niveaux d'avant crise : au T2 2022, 5 % des TPE, 7 % des PME ainsi que 10 % des ETI ont fait une demande au cours des trois derniers mois. Le taux d’obtention de ces nouveaux crédits en proportion des demandes (en totalité ou à plus de 75 %) demeure élevé (cf. supra). Les demandes de nouveaux crédits d’investissement ont significativement augmenté en 2021 et 2022, mais restent en deçà de leurs niveaux d'avant crise avec, au T2 2022, 6 % des TPE, 21 % des PME et 27 % des ETI ayant fait une demande. Le taux d'obtention demeure très élevé. La part des PME ayant demandé des lignes de crédit au cours des 12 derniers mois diminue de nouveau et s'établit à 33 %. Parmi les ETI, 45 % ont effectué des demandes, contre 36 % au premier trimestre 2022. Ces demandes sont toujours largement  satisfaites (en totalité ou à plus de 75 %), dans 96 % des cas pour les PME et 98 % pour les ETI. Au deuxième trimestre 2022, 53 % des PME ont mobilisé des lignes de crédit. Parmi les ETI, 55 % ont tiré sur leurs lignes de crédit. Enfin, les taux de crédits bancaires restent relativement bas. En revanche, on observe une remontée des taux moyens des crédits bancaires, plus marquée depuis avril 2022.
 
 <!-- tableau id=p018-t626 pages=18 -->
-Taux moyen des crédits nouveaux des sociétés non financières (hors découverts)
+- **Titre** : Taux moyen des crédits nouveaux des sociétés non financières (hors découverts)
 
 |  | nov-21 | déc-21 | janv-22 | févr-22 | mars-22 | avr-22 | mai-22 | juin 2022(*) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Crédits < ou = 1 M€ | 1,36 | 1,35 | 1,35 | 1,36 | 1,39 | 1,46 | 1,46 | 1,60 |
 | Crédits > 1 M€ | 1,29 | 1,34 | 1,21 | 1,42 | 1,18 | 1,17 | 1,17 | 1,69 |
-<!-- /tableau -->
 
-Source : Banque de France, donnés mensuelle sur les crédits par taille d’entreprises. (*) Données provisoires pour juin 2022.
+- **Source** : Banque de France, donnés mensuelle sur les crédits par taille d’entreprises. (*) Données provisoires pour juin 2022.
+<!-- /tableau -->
 
 <!-- p. 19 -->
 <!-- entete-page: PLF 2023 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 19 -->
@@ -666,10 +664,8 @@ Sur la base des entreprises identifiées en octobre 2021 par « Signaux faibles 
 <!-- p. 28 -->
 <!-- entete-page: 28 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2023 -->
 
-### ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE
-
 <!-- tableau id=p028-t167 pages=28 -->
-ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE
+- **Titre** : ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE
 
 | En M€ | Exécution 2021 › AE | Exécution 2021 › CP | LFI 2022 › AE | LFI 2022 › CP | PLF 2023 › AE | PLF 2023 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -751,10 +747,8 @@ et décarbonation des mobilités,
 <!-- p. 31 -->
 <!-- entete-page: PLF 2023 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 31 -->
 
-### TRAVAIL, PLEIN EMPLOI et INSERTION
-
 <!-- tableau id=p031-t153 pages=31 -->
-TRAVAIL, PLEIN EMPLOI et INSERTION
+- **Titre** : TRAVAIL, PLEIN EMPLOI et INSERTION
 
 | En M€ | Exécution 2021 › AE | Exécution 2021 › CP | LFI 2022 › AE | LFI 2022 › CP | PLF 2023 › AE | PLF 2023 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -958,10 +952,8 @@ la  stratégie des PME. Par ailleurs, une enveloppe spécifique « Covid 19 : Ac
 <!-- p. 39 -->
 <!-- entete-page: PLF 2023 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 39 -->
 
-### SANTE ET PREVENTION
-
 <!-- tableau id=p039-t153 pages=39 -->
-SANTE ET PREVENTION
+- **Titre** : SANTE ET PREVENTION
 
 | En M€ | + | Exécution 2021 › AE | Exécution 2021 › CP | LFI 2022 › AE | LFI 2022 › CP | PLF 2023 › AE | PLF 2023 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -986,10 +978,8 @@ Les crédits de la mission « Solidarité, insertion et égalité des chances »
 <!-- p. 41 -->
 <!-- entete-page: PLF 2023 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE 41 -->
 
-### ARMÉES
-
 <!-- tableau id=p041-t152 pages=41 -->
-ARMÉES
+- **Titre** : ARMÉES
 
 | En M€ |  | Exécution 2021 | Exécution 2021 › AE | Exécution 2021 | Exécution 2021 › CP | LFI 2022 | LFI 2022 › AE | LFI 2022 | LFI 2022 › CP | PLF 2023 | PLF 2023 › AE | PLF 2023 | PLF 2023 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1073,9 +1063,9 @@ Ce soutien prend la forme d’aides directes et indirectes prises en charge par 
 | › Action 1 « Livre et lecture » |  | 9,42 | 9,42 |  | 6,86 | 6,86 |  | 8,96 | 8,96 |
 | › Action 2 « Industries culturelles » |  | 170,73 | 170,85 |  | 27,32 | 27,49 |  | 29,05 | 29,05 |
 | TOTAL MINISTERE |  | 443,84 | 388,87 |  | 216,67 | 212,00 |  | 268,82 | 263,76 |
-<!-- /tableau -->
 
-NB : En ce qui concerne le programme 131 « Création », la méthode de calcul consiste à retenir toutes les dépenses relevant de la catégorie 62 (transferts aux entreprises) au vu de la difficulté à identifier au sein de ces dépenses celles qui se rapportent aux actions destinées spécifiquement aux PME.
+- **Note** : En ce qui concerne le programme 131 « Création », la méthode de calcul consiste à retenir toutes les dépenses relevant de la catégorie 62 (transferts aux entreprises) au vu de la difficulté à identifier au sein de ces dépenses celles qui se rapportent aux actions destinées spécifiquement aux PME.
+<!-- /tableau -->
 
 <!-- p. 46 -->
 <!-- entete-page: 46 Effort financier de l’État en faveur des petites et moyennes entreprises PRÉSENTATION PAR MINISTÈRE PLF 2023 -->
@@ -1350,7 +1340,7 @@ Soit un total de 675,12 M€ en 2020, 575,12 M€ en 2021 et 525,12 M€ en 2022
 #### Budgets consolidés du réseau des établissements consulaires
 
 <!-- tableau id=p057-t120 pages=57 -->
-■ Budgets consolidés du réseau des établissements consulaires
+- **Titre** : ■ Budgets consolidés du réseau des établissements consulaires
 
 | (en M€) | 2013 | 2014 | 2015* | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1363,10 +1353,8 @@ Soit un total de 675,12 M€ en 2020, 575,12 M€ en 2021 et 525,12 M€ en 2022
 | › Résultat net | 210 | -125 | -2 | 51 | 148 | -38 | 63 | 89 | 82 |
 <!-- /tableau -->
 
-##### Le résultat net, de 82 M€ en 2021, se décompose ainsi :
-
 <!-- tableau id=p057-t320 pages=57 -->
-Le résultat net, de 82 M€ en 2021, se décompose ainsi :
+- **Titre** : Le résultat net, de 82 M€ en 2021, se décompose ainsi :
 
 | en M€ | Exploitation | Financier | Exceptionnel | Total |
 | --- | --- | --- | --- | --- |
@@ -1494,18 +1482,16 @@ Les charges du réseau sont essentiellement constituées de charges de personnel
 <!-- p. 61 -->
 <!-- entete-page: PLF 2023 Effort financier de l’État en faveur des petites et moyennes entreprises AUTRES TYPES DE CONCOURS 61 -->
 
-##### Budget consolidé du réseau des chambres de métiers et de l’artisanat (années 2009 à 2020)
-
 <!-- tableau id=p061-t183 pages=61 -->
-Budget consolidé du réseau des chambres de métiers et de l’artisanat (années 2009 à 2020)
+- **Titre** : Budget consolidé du réseau des chambres de métiers et de l’artisanat (années 2009 à 2020)
 
 | (en M€) | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Tot. dépenses CMA France CRMA CMA CMAR11 CMAD + CM + CMAI12 | 747,2 18,3 33,9 695 763,7 19,6 35,4 708,7 16,5 1,3 1,5 13,8 306,85 234,16 18,80 | 786,4 18,9 36,9 730,6 794 20,5 37,7 735,8 7,6 1,6 0,8 5,2 310,1 236,71 18,27 | 777,7 18,1 22 141,8 595,8 789,4 19,3 24,8 143,8 601,5 11,7 1,2 2,8 2,0 5,7 317,94 246,61 15,99 | 795,3 18.4 42,2 144,8 589,9 796.9 18,6 42,4 145,6 590,5 1.6 0,2 0,2 0,8 0,6 317,96 244,7 18,6 | 813,4 18,5 58,9 144,6 591,3 817,2 20,1 62,2 144,6 590,4 3,8 1,6 3,3 0,0 -0,9 328,49 255,3 17,58 | 817,9 19,2 62,5 148,4 587,8 827,4 19,3 64,9 148,7 594,5 9,5 0,1 2,4 0,3 6,7 319,58 245,0 17,38 | 817,7 19,4 45,3 271,0 482,0 838,2 20,3 45,2 280,3 492,4 20,5 0,9 -0,1 9,3 10,4 319,69 244,01 17,34 | 842,6 21,1 61,7 157,9 601,9 856,8 21,9 62,8 160,3 611,8 14,2 0,8 1,1 2,4 9,9 315,48 243,018 18,3 | 862,5 21,5 73,4 161,4 606,2 871,6 22,3 73,1 161,1 615,1 9,1 0,8 -0,3 -0,3 8,9 314,91 243,018 17,9 | 854,6 20,4 58,1 238,7 537,4 865,1 20,9 52,1 242,3 549,8 10,5 0,5 -6,0 3,6 12,4 226,33 203,149 17,9 | 838,9 20,7 61,3 250,9 505,9 854,5 22,6 70,1 252,4 509,4 15,5 1,8 8,7 1,5 3,5 227,49 203,149 17,2 | 867,9 20,6 60,6 291,4 495,2 939,6 22,3 63,2 310,7 543,4 71,7 1,6 2,6 19,2 48,3 232,69 203,149 9,96 |
 | Tot. recettes CMA France CRMA CMA CMAR CMAD + CM+ CMAI Résultats nets CMA France CRMA CMA CMAR CMAD+ CM+CMAI Ressources spécifiques -dont taxe pour frais de CM13 -dont redev. RM |  |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Sources : Données des budgets exécutés déclarées par les établissements du réseau des CMA. Pour la taxe pour frais de chambres de métiers : données DGFIP.
+- **Source** : Données des budgets exécutés déclarées par les établissements du réseau des CMA. Pour la taxe pour frais de chambres de métiers : données DGFIP.
+<!-- /tableau -->
 
 [^11]: 11 La loi consulaire n° 2010-853 du 23 juillet 2010 a créé à compter du 1er janvier 2011 les CMAR (chambres de métiers et de l’artisanat de région). Les données consolidées de la CMAR de Mayotte sont jointes sur cette ligne.
 
@@ -1597,10 +1583,8 @@ L’ordonnance n° 2021-1843 du 22 décembre 2021 a notamment créé le Titre VI
 
 Les organismes sous tutelle du ministre chargé de l’industrie ont bénéficié en 2021 d’un total cumulé de taxes affectées de 164,55M€ (cf. tableau ci-dessous) et de 131,65 M€ en 2020. En 2021, aucune taxe affectée n’était plus soumise à plafonnement.
 
-#### Montants des taxes collectées et reversés
-
 <!-- tableau id=p065-t176 pages=65 -->
-Montants des taxes collectées et reversés
+- **Titre** : Montants des taxes collectées et reversés
 
 | CTI/CPDE (TFA en M€) | Taxes collectées et conservées 2020 | Plafond 2020 | Taxes collectées et conservées 2021 | Plafond 2021 |
 | --- | --- | --- | --- | --- |

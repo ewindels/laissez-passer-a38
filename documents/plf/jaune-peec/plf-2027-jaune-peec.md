@@ -33,7 +33,6 @@ errata: []
 # 2027
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 # NOTICE EXPLICATIVE
 
@@ -56,7 +55,6 @@ errata: []
 ## -L’ensemble des emplois de la Participation des Employeurs à l’Effort de Construction (PEEC) destinés au financement des politiques nationales.
 
 <!-- p. 4 -->
-<!-- pied-page: 4 -->
 
 # Table des matières
 
@@ -90,7 +88,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 # I. ORGANISATION D’ACTION LOGEMENT
 
@@ -125,7 +122,6 @@ Les commissaires du gouvernement exercent un contrôle sur Action Logement en ve
 [^1]: 1 Le rôle spécifique de la société immobilière des chemins de fer français (SICF), a été maintenu dans le cadre de la réforme, en faisant le seul collecteur encore agréé à collecter la PEEC en dehors d’ALS.
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 -Les commissaires du gouvernement assistent aux séances du conseil d'administration de chaque instance et peuvent se faire communiquer tous documents nécessaires au suivi des activités du groupe ;
 
@@ -158,7 +154,6 @@ L’État et les partenaires sociaux d’Action Logement ont conduit à partir d
 [^5]: 5 Action Logement : un premier bilan de la réforme. Cour des comptes, 04/10/2021.
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 -une structuration renforcée du groupe et une articulation plus fluide entre la structure de tête ALG et ses principales filiales ALI et ALS ;
 
@@ -183,7 +178,6 @@ Conformément aux engagements de l’État, la fusion des fonds d’ALS en un fo
 [^6]: 6 Le comité des partenaires, composé de trois collèges représentants respectivement le groupe Action logement, les collectivités territoriales et l’Union sociale pour l’habitat, est chargé d'émettre des avis sur les orientations et le suivi de la distribution par Action Logement des emplois de la PEEC relatifs au soutien à la construction, à la réhabilitation et à l'acquisition de logements locatifs sociaux (Article L313-17-2 du CCH). Il doit veiller au respect du principe de non-discrimination entre les personnes morales éligibles, notamment au regard de l’existence de liens capitalistiques directs ou indirects entre le groupe Action logement et les personnes morales bénéficiaires, et à une répartition des aides adaptée aux besoins de chaque territoire. Depuis la réforme de 2016, l’État a pris les textes nécessaires à l’installation du comité des partenaires, avec le décret en Conseil d’État du 22 mai 2019 définissant les modalités de fonctionnement du comité des partenaires, ainsi que l’arrêté du 10 janvier 2022 de désignation des membres du comité. Toutefois, le Comité n’a jamais été réuni à ce jour. Les discussions relatives à sa mise en place effective ont été relancées en 2024. Une proposition conjointe de révision des modalités d’organisation du comité a été transmise à l’administration par Action Logement et l’USH. En accord avec l’ensemble des parties prenantes, et dans le but de faciliter la mise en œuvre rapide du comité des partenaires, la mise en place des modifications réglementaires nécessaires à court terme a été décidée. Le Conseil d’Etat a rendu, le 09 septembre 2025, un avis favorable au projet de décret.
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 # II. RESSOURCES ET EMPLOIS D’ACTION LOGEMENT
 
@@ -196,7 +190,7 @@ La convention quinquennale du 16 janvier 2018 entre l’État et Action Logement
 Les ressources d’Action Logement sont constituées de la collecte de la PEEC auprès des entreprises assujetties – depuis la loi PACTE (2019) seules les entreprises de plus de 50 salariés sont assujetties à la PEEC, contre 20 auparavant – et des retours de prêts, correspondant aux différents prêts contractés auprès d’Action Logement par des personnes morales et physiques au cours des exercices précédents.
 
 <!-- tableau id=p008-t330 pages=8 -->
-Le total cumulé des ressources sur la période 2018-2022 s’établit à 14,5Md€.
+- **Titre** : Le total cumulé des ressources sur la période 2018-2022 s’établit à 14,5Md€.
 
 | Ressources PEEC (en M€)7 |  | 2018 | 2019 | 2020 | 2021 | 2022 | Cumul 2018-2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -209,16 +203,15 @@ Le total cumulé des ressources sur la période 2018-2022 s’établit à 14,5Md
 |  | Retours prêts personnes physiques | 696 | 649 | 589 | 562 | 514 | 3 001 |
 | Compensation État8 |  | 0 | 0 | 238 | 0 | 0 | 238 |
 | Total Ressources PEEC |  | 3022 | 2 989 | 3028 | 2 678 | 2 770 | 14 497 |
-<!-- /tableau -->
 
-Sources : Ancols (RASF 2022 paru en 2024)
+- **Source** : Ancols (RASF 2022 paru en 2024)
+<!-- /tableau -->
 
 [^7]: 7 Les ressources sont composées de la collecte et des retours de prêts de la PEEC, de la PEAEC et de la PSEEC.
 
 [^8]: 8 La compensation Etat correspond à une compensation financière mise en place par l’Etat suite à la loi PACTE et le rehaussement du seuil des entreprises assujetties à la PEEC, lequel a entraîné une perte de ressources pour Action Logement.
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 Ces ressources ont été renforcées par le recours à l’emprunt obligataire à partir de 2019 via un programme d’émission obligataire Euro MediumTerm Note.
 
@@ -237,9 +230,9 @@ Avec le recours à l’emprunt, le total des ressources de la période 2018-2022
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action Logement Services | 3,62 |  | 4,01 |  | 5,61 |  | 4,21 |  | 2,61 |  | 2,80 |  |
 | Dont Fonds PEEC |  | 2,75 |  | 2,84 |  | 4,54 |  | 3,03 |  | 1,14 |  | 1,21 |
-<!-- /tableau -->
 
-Source : ALS, comptes consolidés 2022.
+- **Source** : ALS, comptes consolidés 2022.
+<!-- /tableau -->
 
 La baisse de la trésorerie ne recouvre pas exactement la différence emplois-ressources du fait d’un décalage temporel dans l’exécution des emplois qui est parfois de plusieurs années entre l’engagement et le décaissement définitif, et des périmètres mouvants de comptabilité. Ainsi, une partie du déficit de ressources 2018-2022 est couverte par des emprunts réalisés pendant la période 2023-2027 (cf. II.3.a).
 
@@ -264,7 +257,6 @@ S’agissant des emplois, le total cumulé des emplois engagés sur la période 
 9Réservations de crédit AFL : 140M€ de prêts au titre du NPNRU, lesquels ont été entièrement engagés en 2023.
 
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
 
 <!-- tableau id=p010-t071 pages=10 -->
 |  |  |  |  |  |  |  |  |  |
@@ -292,9 +284,9 @@ S’agissant des emplois, le total cumulé des emplois engagés sur la période 
 | Total PIV |  | 8 | 2 696 | 3 301 | 2 053 | 8 058 | 8 927 | 90% |
 | TOTAL |  |  |  |  |  | 23 |  |  |
 |  | 2 471 | 2 467 | 5 512 | 7 303 | 6 075 | 828 | 25 421 | 94% |
-<!-- /tableau -->
 
-Source : Action Logement (bilan d’exécution 2018-2022). Données exprimées en engagements comptables.
+- **Source** : Action Logement (bilan d’exécution 2018-2022). Données exprimées en engagements comptables.
+<!-- /tableau -->
 
 ## 2. La convention entre l’État et Action Logement 2023-2027 du 16 juin 2023
 
@@ -311,7 +303,6 @@ La convention quinquennale entre l'État et Action Logement pour 2023-2027, fixa
 [^13]: 13 Réservations de crédits AFL : 200M€ de prêts au titre de l’habitat indigne, lesquels ont été entièrement engagés en 2023.
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 définit les emplois de la PEEC, dans le respect de quatre principes majeurs, qui étaient déjà rappelés dans la convention quinquennale 2018-2022 :
 
@@ -334,7 +325,6 @@ Au-delà de ces principes, les emplois de la PEEC s’inscrivent dans une dynami
 [^15]: 15 Rapport annuel statistique et financier pour l’exercice 2024, juillet 2026.
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
 
 ### b. Les emplois et ressources
 
@@ -398,14 +388,13 @@ Aides aux personnes physiques :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 Tableau Emplois – Ressources annexé à la convention quinquennale 2023-2027.
 
 Les ressources d’Action Logement sont constituées de la collecte de la PEEC auprès des entreprises assujetties – depuis la loi PACTE (2019) seules les entreprises de plus de 50 salariés sont assujetties à la PEEC, contre 20 auparavant – et des retours de prêts, correspondant aux différents prêts contractés auprès d’Action Logement par des personnes morales et physiques au cours des exercices précédents.
 
 <!-- tableau id=p013-t330 pages=13 -->
-Les prévisions de ressources inscrites dans la convention quinquennale 2023-2027 sont les suivantes :
+- **Titre** : Les prévisions de ressources inscrites dans la convention quinquennale 2023-2027 sont les suivantes :
 
 | Montants en M€ | 2023 | 2024 | 2025 | 2026 | 2027 | Cumul 2023-2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -425,7 +414,6 @@ La convention quinquennale prévoit également :
 -Un retour à l’équilibre du compte de résultat d’ALS à compter de 2024. Conformément à ces exigences, le résultat de l’exercice 2024 s’établit à 3M€ (contre -248M€ en 2023). Cet équilibre a été maintenu en 2025, avec un résultat net de 2 M€. - Un recours à l’endettement dans la limite de 3,3 Md€ sur 2023-2027. Le financement des activités d’Action Logement Services (ALS) au titre du Plan d’Investissement Volontaire (PIV) de 2019 et du Plan de relance de 2021 repose sur le recours d’ALS à de la dette externe, levée sur les marchés financiers pour un montant estimé initialement à 11,3Mds€ sur la période 2018-2027. Un premier programme d’émission obligataire d’ALS de 6,2Md€ a été mis en place lors de la conclusion du PIV et a été intégralement réalisé sur la période 2019-2023. La finalisation des engagements pris jusqu’à fin 2022 nécessitait d’étendre ce programme pour un montant additionnel pouvant aller jusqu’à 5,1Md€. Dans le contexte de requalification d’ALS en administration publique par l’INSEE, et dans un souci de maitrise du niveau d’endettement public, la convention quinquennale 2023-2027 a limité à 3,3Mds€ le programme d’émission obligataire d’ALS. À fin 2025, 2,5 Md€ avaient été mobilisés au titre de ce programme, soit 1 Md€ en 2023, 500 M€ en 2024 et 1 Md€ en 2025. Le solde restant, soit 800 M€, a été mobilisé à l’occasion d’une émission obligataire effectuée en juillet 2026 (cf. II.3.a). - Un suivi des frais de fonctionnement, via des indicateurs de pilotage, avec un indicateur de maîtrise des coûts d’activité, correspondant à la maîtrise des coûts engagés pour le développement de l’activité et lié au chiffre d’affaires du groupe, et un second indicateur relatif aux fonctions supports (frais de structure). - La mise en œuvre de la fusion des cinq fonds d’ALS en un fonds unique, prévue par l’article 182 de la loi de finances pour 2024 et rendue effective par le décret publié au Journal officiel du 23 juin 2024. Cette réforme a permis notamment de mutualiser les ressources et les fonds propres d’ALS et participé à la maîtrise de son besoin de financement (cf. I.5).
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 ## 3. Bilan d’exécution de la convention quinquennale sur l’exercice 2025
 
@@ -471,15 +459,12 @@ Les emplois réalisés en 2025 s’élèvent à 3 145M€.  Ils représentent 10
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 [^16]: 16 Les ressources sont composées de la collecte et des retours de prêts de la PEEC, de la PEAEC et de la PSEEC.
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 Source : ALS, rapport de gestion 2025. Données exprimées en engagements comptables.
 
@@ -500,7 +485,6 @@ L'Agence nationale pour la rénovation urbaine (ANRU) est un établissement publ
 [^17]: 17 Dans le cadre du PNRQAD, l'ANAH peut bénéficier de subventions d'Action Logement pour des actions de soutien à l'amélioration du parc privé (réhabilitation, amélioration des performances énergétiques des bâtiments et lutte contre l'habitat indigne (article L. 313-3 du CCH). En revanche, la convention quinquennale 2023-2027 (comme celle de 2018-2022) n'a prévu aucune enveloppe consacrée à ces actions, via des subventions à l'ANAH.
 
 <!-- p. 16 -->
-<!-- pied-page: 16 -->
 
 L’ANRU mutualise, pour le financement du PNRU, les contributions financières de l’État, d’Action Logement, de la Caisse des dépôts et consignations (CDC) et des bailleurs sociaux via la Caisse de garantie du logement locatif social (CGLLS). L’essentiel de ses ressources est versé par Action Logement et provient de la PEEC. L’agence est sous la tutelle conjointe du ministère chargé de la politique de la ville (DGCL) et du ministère chargé du logement (DGALN/DHUP).
 
@@ -522,16 +506,15 @@ La convention quinquennale 2018-2022 et ses avenants prévoyaient le financement
 | Subventions |  | 476 |  | 475 |  | 445 |  | 390 |  | 324 |  | 2 110 |  | 2 110 |  | 100% |
 | Prêts (valeur nominale) | 12 |  | 45 |  | 184 |  | 258 |  | 418 |  | 917 |  | 779 |  | 118% |  |
 | Total |  | 488 |  | 520 |  | 629 |  | 648 |  | 742 |  | 3 027 |  | 2 889 |  | 105% |
-<!-- /tableau -->
 
-Source : Rapport AL d’exécution de la convention quinquennale au titre des programmes de rénovation urbaine. Source : Rapport d’activité 2022 d’Action Logement.
+- **Source** : Rapport AL d’exécution de la convention quinquennale au titre des programmes de rénovation urbaine. Source : Rapport d’activité 2022 d’Action Logement.
+<!-- /tableau -->
 
 Concernant le NPNRU uniquement, la convention 2023-2027 prévoit une contribution totale d’Action Logement de 3,8 Md€, dont 2,2 Md€ en subventions sur la période, sur sa contribution globale de 10,1Md€ de concours financiers. Une convention tripartite ente l’État, Action Logement et l’ANRU précise ces engagements, elle a été signée le 28 juin 2024. En contrepartie du financement issu de la PEEC, Action Logement obtient des droits de réservation sur les futurs logements ainsi que des terrains ou des droits à construire dans les quartiers au profit de l’AFL et des filiales ESH du groupe.
 
 [^18]: 18 Chiffre arrondi
 
 <!-- p. 17 -->
-<!-- pied-page: 17 -->
 
 <!-- tableau id=p017-t079 pages=17 -->
 | Engagements d'AL (M€) | 2023 | 2024 | 2025 | 2026 | 2027 | Objectif › 2023-2027 |
@@ -569,7 +552,6 @@ La convention quinquennale 2018-2022 prévoyait initialement le versement de 50 
 Action Cœur de Ville est un programme national multi partenarial piloté par l’État, via l’Agence Nationale de la Cohésion des Territoires (ANCT). Il vise à soutenir le développement durable des villes « moyennes », en investissant dans la redynamisation de leur centre-ville (logements, commerces, services et activités) et en limitant l’étalement urbain et les implantations en périphérie de façon générale.
 
 <!-- p. 18 -->
-<!-- pied-page: 18 -->
 
 La convention quinquennale 2018-2022 prévoyait une participation d’Action Logement au financement du programme à hauteur de 1,5 Md€ sur les 5 Md€ prévus par le programme.
 

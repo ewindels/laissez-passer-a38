@@ -32,7 +32,6 @@ errata: []
 #### Avril 2020
 
 <!-- p. 3 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Sommaire
 
@@ -56,7 +55,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La certification des comptes de l’État par la Cour des comptes
 
@@ -78,7 +76,6 @@ La collégialité intervient pour conclure les principales étapes des procédur
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 S’agissant de l’acte de certification, les vérifications sont confiées à des
 
@@ -93,7 +90,6 @@ Ne prennent pas part aux délibérations des formations collégiales, quelles qu
 L’acte de certification des comptes de l’État est, comme les autres rapports sur les finances publiques, accessible en ligne sur le site internet de la Cour des comptes et des chambres régionales et territoriales des comptes : www.ccomptes.fr. Il est diffusé par La Documentation Française.
 
 <!-- p. 7 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Délibéré
 
@@ -117,7 +113,6 @@ Fait le 22 avril 2020.
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le projet d’acte de certification soumis à la chambre du conseil a été préparé par une formation interchambres présidée par M. Charpy, président de chambre, et composée de MM. Barbé, Guibert, Viola, Laboureix, Mme Périn, MM. Rolland, Dubois, Chailland, Mme Mattéi, M. Giannesini, Mme de Mazières, conseillers maîtres, et M. Guéné, conseiller maître en service extraordinaire.
 
@@ -146,7 +141,6 @@ Le contre-rapporteur était M. Viola, conseiller maître.
 Le projet de rapport a été examiné et approuvé, le 14 avril 2020, par le comité du rapport public et des programmes de la Cour des comptes, composé de Mme Moati, doyenne des présidents de chambre, Mme Pappalardo, rapporteure générale du comité, MM. Andréani, Terrien, Mme Podeur, M. Charpy, présidents de chambre, M. Barbé, Mme Latare, présidents de section, Mme Hirsch de Kersauson, procureure générale, entendue en ses avis.
 
 <!-- p. 9 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Introduction
 
@@ -168,7 +162,6 @@ La certification est une opinion écrite et motivée que la Cour formule sous sa
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Pour exprimer cette opinion, la Cour se fonde sur son jugement professionnel et se conforme aux modalités de présentation applicables en matière d’audit d’états financiers. Celles-ci prévoient qu’une certification, assortie d’une ou plusieurs réserves, est formulée si des difficultés significatives – désaccords avec le producteur des comptes ou limitations dans l’étendue des vérifications – sont identifiées et non résolues à l’issue de l’audit. Lorsque les données nécessaires à l’expression d’une opinion ne sont pas disponibles ou que le faible niveau de fiabilité des comptes le justifie, il peut aussi être formulé une impossibilité ou un refus de certifier.
 
@@ -181,7 +174,6 @@ La position de la Cour est motivée de manière détaillée, afin de signaler to
 Enfin, la Cour rend compte de la nature et de l’étendue des vérifications qu’elle a réalisées en application des normes internationales d’audit auxquelles elle se réfère afin d’arrêter sa position sur les comptes de l’État (voir III – Le compte-rendu des vérifications infra).
 
 <!-- p. 11 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 INTRODUCTION 11
 
@@ -201,7 +193,6 @@ Le compte général de l’État est accompagné d’un rapport de présentation
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’audit des comptes de l’État de l’exercice 2019 et les constats auxquels ils conduisent s’inscrivent dans la continuité de ceux des années précédentes.
 
@@ -222,7 +213,6 @@ Outre l’adaptation de certaines procédures d’échange avec le producteur de
 Plusieurs constats d’audit formulés antérieurement sont levés, en nombre moindre que pour l’exercice précédent, au cours duquel avaient abouti différents travaux d’envergure engagés pour certains d’entre eux de longue date. Ces levées ont été rendues possibles par des avancées réalisées par l’administration sur des points significatifs au regard de fiabilité des comptes, s’agissant notamment de l’inventaire des stocks du ministère des armées ou de la comptabilisation des digues. Les travaux en cours, en particulier sur les participations de l’État et ceux précités sur la norme n° 6,
 
 <!-- p. 13 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 INTRODUCTION 13
 
@@ -243,7 +233,6 @@ Le calendrier de dépôt du projet de loi de règlement, auquel sont joints le c
 Cette évolution est positive dans son principe, mais elle ne pourra se poursuivre qu’à deux conditions : que des dispositions nouvelles, notamment d’organisation et de procédure, soient mises en place afin d’assurer la production de comptes fiables dans un calendrier encore plus resserré ; que les délais incompressibles nécessaires à l’exercice par la Cour de sa mission d’audit des comptes de l’État soient préservés.
 
 <!-- p. 15 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # I - La position sur les comptes
 
@@ -270,7 +259,6 @@ Cette évolution est positive dans son principe, mais elle ne pourra se poursuiv
 [^1]: 1 Chaque paragraphe grisé correspond à un constat d’audit, c’est-à-dire à une anomalie ou une incertitude relevée dans les comptes.
 
 <!-- p. 17 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # II - Les motivations détaillées
 
@@ -292,7 +280,6 @@ Cette évolution est positive dans son principe, mais elle ne pourra se poursuiv
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \10. Les travaux conduits depuis 2008 à la direction de la maintenance aéronautique (DMAé) lui ont permis de fiabiliser le prix unitaire de la presque totalité des pièces de rechange entrées en stock, pris en compte dans l’estimation de la valeur de ce dernier (§ 67).
 
@@ -301,7 +288,6 @@ Cette évolution est positive dans son principe, mais elle ne pourra se poursuiv
 \12. Après avoir fiabilisé l’inventaire physique des digues, l’administration a évalué puis comptabilisé ces infrastructures pour la première fois dans le compte général de l’État. La valeur brute des immobilisations corporelles a ainsi été réévaluée à hauteur de 2,1 Md€ à l’actif du bilan de l’État (§ 84 et suivants).
 
 <!-- p. 19 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## B - Les réserves sur les comptes de l’exercice 2019
 
@@ -329,7 +315,6 @@ Cette évolution est positive dans son principe, mais elle ne pourra se poursuiv
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### 1 - Réserve n° 1 - Les limites générales dans l’étendue des vérifications
 
@@ -349,7 +334,6 @@ Cette évolution est positive dans son principe, mais elle ne pourra se poursuiv
 
 <!-- p. 21 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 21 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \23. À défaut d’une telle analyse, le risque d'erreurs est d'autant plus élevé que, d'une part, les restitutions maintenant disponibles de toutes les écritures d'origine manuelle ne sont pas pleinement exploitées et que, d'autre part, le nombre d'utilisateurs ayant accès à Chorus est important. Or, si le contrôle des habilitations est désormais opéré de manière satisfaisante, les vérifications destinées à limiter les risques résultant de la réalisation, par une même personne, d'opérations qui relèvent de fonctions distinctes sont encore insuffisantes. L’incertitude qui en résulte ne pourra être levée que si l’outil de contrôle automatique des habilitations, actuellement en phase de test, permet effectivement d’identifier ce type de situations et de les corriger.
 
@@ -363,7 +347,6 @@ Cette évolution est positive dans son principe, mais elle ne pourra se poursuiv
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \28. Ces modalités d’échange n’ont, pour la plupart des applications, pas évolué par la suite, ce qui oblige aujourd’hui encore le producteur des comptes à administrer simultanément deux référentiels comptables – celui utilisé par les applications remettantes et celui dans Chorus – et à gérer des traitements de recodification des écritures de l’un à l’autre, d’autant plus difficiles à suivre qu’ils sont, chacun, régulièrement mis à jour. De plus, le suivi technique quotidien par les comptables locaux de l’intégration dans Chorus des écritures produites par les applications remettantes n’est pas suffisant pour s’assurer de leur bien-fondé.
 
@@ -375,7 +358,6 @@ Cette évolution est positive dans son principe, mais elle ne pourra se poursuiv
 
 <!-- p. 23 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 23 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### L’efficacité du contrôle interne
 
@@ -397,7 +379,6 @@ Pour être efficace, le contrôle interne doit par ailleurs répondre à des imp
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - la majorité des administrations disposent toujours de cartes distinctes, qui ne sont parfois pas articulées entre elles, et n'abordent dès lors pas les risques de manière globale. Cela est d'autant plus préjudiciable que les outils disponibles ne permettent pas d'apprécier le niveau de maîtrise des risques sur l'ensemble des processus significatifs des ministères. Ainsi, l'État ne connaît pas le taux d'anomalies qui affectent les opérations effectuées et comptabilisées au titre du processus « Rémunérations » (148 Md€) ;
 
@@ -413,7 +394,6 @@ Pour être efficace, le contrôle interne doit par ailleurs répondre à des imp
 
 <!-- p. 25 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 25 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \36. Par ailleurs, si la documentation et le suivi du contrôle interne ont continué d'être améliorés en 2019, notamment au ministère de la justice, ils ne portent toujours pas sur l'ensemble des processus significatifs et se limitent encore souvent à apprécier la diffusion des outils de contrôle plutôt qu'à faire le compte-rendu des résultats obtenus et à identifier les axes d'amélioration pour les prochains exercices. Lorsque des taux d'anomalies ont été mesurés, ils révèlent souvent des écarts importants avec les objectifs fixés, voire une dégradation par rapport à l'année précédente, comme dans les ministères financiers, au ministère des affaires sociales et au ministère de l'Europe et des affaires étrangères.
 
@@ -429,7 +409,6 @@ Pour être efficace, le contrôle interne doit par ailleurs répondre à des imp
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### 2 - Réserve n°2 - Les anomalies relatives aux stocks militaires et aux immobilisations corporelles
 
@@ -449,7 +428,6 @@ Il comporte aussi des stocks, d'une valeur nette de 28,3 Md€ (valeur brute de 
 
 <!-- p. 27 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 27 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \47. Prévu initialement par l’arrêté du 21 février 2012, à la suite des nouvelles directives adoptées par l’état-major des armées, cet inventaire doit intervenir selon un plan biennal dans le cas des matériels et quinquennal dans celui des stocks. Malgré les progrès réalisés, notamment pour recenser les matériels, tous les services gestionnaires concernés ne sont pas encore en mesure de satisfaire à cette obligation.
 
@@ -467,7 +445,6 @@ Or, les contrôles effectués par le niveau central de la DMAé, complété par 
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \52. Fin 2019, l’évaluation des stocks et des matériels militaires ne tient pas toujours compte de manière complète de leur état physique ou des circonstances qui limitent leur utilisation. De plus, dans certains cas, elle n’est pas suffisamment justifiée.
 
@@ -485,7 +462,6 @@ Or, les contrôles effectués par le niveau central de la DMAé, complété par 
 
 <!-- p. 29 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 29 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Leur comptabilisation est effectuée à partir des appels de fonds réalisés sur les programmes. Faute de présenter une information complète sur l’avancement des travaux et la ventilation des coûts, ces documents ne permettent toujours pas au ministère de déterminer correctement les montants à enregistrer. Il en résulte une incertitude sur la valeur des immobilisations, des encours et des avances inscrites dans les comptes de l’État au titre de ces opérations. Les travaux engagés pour corriger la valeur des encours résultant des opérations précédemment enregistrées devraient permettre de remédier partiellement à cet état de fait.
 
@@ -503,7 +479,6 @@ Leur comptabilisation est effectuée à partir des appels de fonds réalisés su
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \64. La Cour n’est pas en mesure de se prononcer avec une assurance raisonnable sur la fiabilité de la valeur d’une part importante du parc immobilier de l’État situé en France.
 
@@ -525,7 +500,6 @@ Les normes comptables de l’État définissent la valeur vénale comme le monta
 
 <!-- p. 31 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 31 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - dans de nombreux cas, les valeurs vénales sont déterminées sur le fondement de données de marché trop anciennes ou insuffisamment comparables, ou minorées selon des règles hétérogènes et peu documentées ;
 
@@ -547,7 +521,6 @@ Les normes comptables de l’État définissent la valeur vénale comme le monta
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - à ne plus suivre en valeur vénale des bâtiments pourtant à usage principal d’habitation ou de bureaux ;
 
@@ -566,7 +539,6 @@ De fait, le montant de la provision (0,8 Md€) était sous-évalué en 2018. Il
 \75. Par ailleurs, les bâtiments contrôlés par l’État qui sont concernés par le risque d’amiante ne sont pas correctement recensés, faute notamment pour les ministères de retenir des périmètres homogènes. La Cour n’est dès lors toujours pas en mesure de se prononcer sur le caractère exhaustif des provisions constituées fin 2019 (31 M€) au titre des coûts de désamiantage.
 
 <!-- p. 33 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 33
 
@@ -584,7 +556,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 33
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \81. L’état d’urgence sanitaire entré en vigueur le 24 mars 2020 a induit une impossibilité pour certaines entités relevant des participations financières de l’État de réunir leur conseil d’administration dans des délais compatibles avec le calendrier de l’arrêté des comptes de l'État. Dès lors, à titre exceptionnel et dérogatoire, la comptabilisation de ces participations4 a été appréciée cette année en se fondant sur les rapports provisoires de commissaire aux comptes chaque fois que les éléments définitifs n’étaient pas disponibles à la date du présent acte.
 
@@ -602,7 +573,6 @@ Faute, selon le cas, d’un retraitement des comptes des principales entités co
 
 <!-- p. 35 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 35 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \85. La Cour dispose d’une assurance limitée sur la fiabilité des comptes de 481 entités représentant, fin 2019, une valeur de 32,5 Md€ à l’actif du bilan de l’État.
 
@@ -628,7 +598,6 @@ Faute, selon le cas, d’un retraitement des comptes des principales entités co
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \89. Les principaux constats sont les  suivants :
 
@@ -654,7 +623,6 @@ Sur le fondement de la convention conclue à cet effet par les deux entités, et
 
 <!-- p. 37 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 37 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### Les autres immobilisations financières
 
@@ -669,7 +637,6 @@ Sur le fondement de la convention conclue à cet effet par les deux entités, et
 \97. Le Fonds d’épargne, géré par la Caisse des dépôts et consignations, est toujours présenté indistinctement de celle-ci parmi les participations financières de l’État. Or, d’une part, il n’est pas compris dans le périmètre de consolidation de la Caisse et, d’autre part, il ne dispose pas de la personnalité juridique, condition pourtant posée par la norme no 7 du recueil des normes comptables de l’État (RNCE) pour qu’une entité puisse être qualifiée de participation. Le Fonds d’épargne devrait donc être reclassé parmi les fonds sans personnalité juridique à l’actif du bilan de l’État et être, dès lors, évalué à hauteur de sa dernière situation nette comptable connue, soit 12,0 Md€ fin 2018, plutôt qu’à celle à la date de son entrée dans le patrimoine de l’État, soit 7,7 Md€.
 
 <!-- p. 38 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 38
 
@@ -697,7 +664,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 38
 
 <!-- p. 39 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 39 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \104. Les vérifications réalisées en 2019 dans six ministères confirment une situation d’ensemble dans laquelle l’efficacité du contrôle interne du processus de rémunération reste inégale d’un ministère à l’autre et n’atteint pas toujours un degré de maturité propre à garantir la fiabilité des actes de gestion auxquels il s’applique. Dans quatre d’entre eux, des progrès significatifs ont été réalisés :
 
@@ -717,7 +683,6 @@ Dans les deux autres ministères audités, la situation n’a pas sensiblement �
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - au ministère de la culture, la situation est inchangée : l’application
 
@@ -737,7 +702,6 @@ En ce qui concerne ces derniers, une dette de 2,9 Md€ aurait dû être comptab
 
 <!-- p. 41 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 41 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 De même, les subventions versées en 2019 par l’État à SNCF Réseau (2,6 Md€9) et SNCF Mobilités (0,5 Md€10) ont été comptabilisées en charges de fonctionnement indirect, alors qu’elles ont la nature de charges d’intervention ; de plus, les engagements pluriannuels correspondants, qui s’élèvent, respectivement, à 23,0 Md€ et 0,2 Md€ fin 2019, ne sont, à tort, pas retracés dans l’annexe aux comptes de l’État.
 
@@ -757,7 +721,6 @@ De même, les subventions versées en 2019 par l’État à SNCF Réseau (2,6 Md
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### Les produits régaliens
 
@@ -773,7 +736,6 @@ De même, les subventions versées en 2019 par l’État à SNCF Réseau (2,6 Md
 
 <!-- p. 43 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 43 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \117. Cette situation fait courir un risque élevé d’erreurs dans les comptes et nécessite un contrôle interne renforcé tant à l’égard des traitements mis en œuvre que des données qui en sont l’objet. Elle rend aussi indispensables l’analyse et la justification des enregistrements comptables qui en résultent. Or, en dépit des efforts engagés depuis plusieurs exercices pour décrire les processus de la gestion fiscale et les référentiels de contrôle associés (organigrammes fonctionnels, guides de procédure, référentiels), le contrôle interne n’intègre toujours pas l’ensemble des traitements automatiques ainsi que les procédures d’évaluation des écritures de fin d’exercice.
 
@@ -787,7 +749,6 @@ De même, les subventions versées en 2019 par l’État à SNCF Réseau (2,6 Md
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \122. La Cour relève une incertitude significative sur l’évaluation des créances fiscales à la clôture de l’exercice.
 
@@ -806,7 +767,6 @@ Or, cette dépréciation est déterminée sans que le millésime des créances f
 \128. Par ailleurs, les acomptes versés à l’État au titre de cette contribution, dans l’attente de la détermination de son montant définitif, sont enregistrés en produits, au lieu d’être inscrits parmi les dettes non financières.
 
 <!-- p. 45 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # III - Le compte-rendu des vérifications
 
@@ -828,7 +788,6 @@ Or, cette dépréciation est déterminée sans que le millésime des créances f
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - ISA 510 « Missions d’audit initiales – Soldes d’ouverture », cette norme ayant seulement concerné jusqu’à présent les vérifications spécifiques réalisées en 2006 lors du premier établissement des comptes de l’État et celles réalisées en 2012 lors du passage à Chorus ;
 
@@ -845,7 +804,6 @@ Or, cette dépréciation est déterminée sans que le millésime des créances f
 \135. Les vérifications relatives à la démarche de maîtrise des risques des ministères se sont appliquées notamment aux leviers de pilotage du contrôle interne et aux moyens mis en œuvre pour en évaluer l’efficacité, parmi lesquels en particulier la fonction d’audit interne.
 
 <!-- p. 47 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE COMPTE-RENDU DES VÉRIFICATIONS
 
@@ -887,7 +845,6 @@ LE COMPTE-RENDU DES VÉRIFICATIONS
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - le parc immobilier ;
 
@@ -920,7 +877,6 @@ LE COMPTE-RENDU DES VÉRIFICATIONS
 \140. Afin d’apprécier l'organisation du système comptable et financier et la fiabilité des comptes des entités contrôlées par l'État, la Cour s'est appuyée sur les rapports de commissaire aux comptes de ces entités lorsqu’ils étaient disponibles ainsi que sur les rapports des audits réalisés par la mission risques et audits (MRA) de la DGFiP et par le contrôle général économique et financier (CGefi).
 
 <!-- p. 49 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE COMPTE-RENDU DES VÉRIFICATIONS
 
@@ -930,10 +886,8 @@ LE COMPTE-RENDU DES VÉRIFICATIONS
 
 - au directeur général des finances publiques, à la directrice du budget, à la directrice générale du Trésor et à la directrice de l’Agence pour l’informatique financière de l’État, une synthèse des vérifications intermédiaires à laquelle étaient annexés dix rapports comportant cent vingt-deux recommandations. L’administration a mis en œuvre ou pris en compte 79 d’entre elles, conduisant in fine aux ajustements suivants dans les comptes :
 
-##### Tableau n° 1 : incidence des recommandations de mission intermédiaire
-
 <!-- tableau id=p049-t345 pages=49 -->
-Tableau n° 1 : incidence des recommandations de mission intermédiaire
+- **Titre** : Tableau n° 1 : incidence des recommandations de mission intermédiaire
 
 | En Md€ | Ajustement à la hausse | Ajustement à la baisse | Net |
 | --- | --- | --- | --- |
@@ -942,9 +896,9 @@ Tableau n° 1 : incidence des recommandations de mission intermédiaire
 | Engagements hors bilan | 6,6 | -0,9 | 5,7 |
 | Reclassements au bilan | N/A | N/A | 0,0 |
 | Décompensation de charges et de produits | N/A | N/A | 0,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 - aux secrétaires généraux, aux responsables des missions ministérielles d’audit interne et aux contrôleurs budgétaires et comptables des ministères concernés, cinq notes complètes d’évaluation du contrôle interne ministériel (NEC), qui contenaient cinquante-trois recommandations, et cinq notes de suivi ;
 
@@ -952,7 +906,6 @@ Source : Cour des comptes
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## B - Les vérifications finales
 
@@ -967,7 +920,6 @@ Source : Cour des comptes
 \146. Ces vérifications ont été complétées par une analyse des données de comptabilité générale conduite sur la totalité des comptes de gestion des postes comptables centralisateurs, en collaboration avec le bureau « Contrôle de la qualité des comptes » de la direction générale des finances publiques. Cette analyse a consisté à identifier des écritures comptables qui présentent une nature particulière ou un montant significatif et à collecter ensuite des éléments probants permettant d’en justifier le bien-fondé. La Cour a examiné la correcte intégration des comptes des Pouvoirs publics dans ceux de l’État et la fiabilité des données reprises à cette occasion au titre de l’exercice clos le 31 décembre 2019.
 
 <!-- p. 51 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE COMPTE-RENDU DES VÉRIFICATIONS
 
@@ -987,14 +939,11 @@ Par ailleurs :
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \149. Au terme des vérifications sur les comptes de l’exercice 2019, 21 observations d’audit12 ont été formulées, soit 6 de plus que sur les comptes provisoires de l’exercice précédent. L’incidence des 16 observations qui ont conduit à une modification satisfaisante des comptes est la suivante :
 
-##### Tableau n° 2 : incidence des corrections comptabilisées
-
 <!-- tableau id=p052-t266 pages=52 -->
-Tableau n° 2 : incidence des corrections comptabilisées
+- **Titre** : Tableau n° 2 : incidence des corrections comptabilisées
 
 | En Md€ | Ajustement à la hausse | Ajustement à la baisse | Net |
 | --- | --- | --- | --- |
@@ -1003,9 +952,9 @@ Tableau n° 2 : incidence des corrections comptabilisées
 | Engagements hors bilan | 1,3 | -12,9 | -11,6 |
 | Reclassements au compte de résultat | N/A | N/A | 0,6 |
 | Reclassements au bilan | N/A | N/A | 2,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 \150. Les anomalies détectées dans les comptes dont l’enjeu individuel ne dépassait pas 100 M€ et qui n’avaient pas d’incidence significative de manière cumulée n’ont pas fait l’objet d’observations d’audit, mais ont néanmoins été signalées à la DGFiP. Il en a été de même des désaccords ou anomalies déjà relevés les années précédentes et au titre desquels la Cour n’a pas eu connaissance de la survenance d’éléments nouveaux en 2019.
 
@@ -1016,7 +965,6 @@ Source : Cour des comptes.
 [^12]: 12 Une observation d’audit permet de porter à la connaissance de l’administration toute incertitude ou anomalie potentielle relevée dans les comptes provisoires. Si elle n’est pas prise en compte, elle peut donner lieu à un constat d’audit dans l’acte.
 
 <!-- p. 53 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE COMPTE-RENDU DES VÉRIFICATIONS
 
@@ -1031,16 +979,13 @@ LE COMPTE-RENDU DES VÉRIFICATIONS
 \155. Enfin, la Cour a examiné les événements significatifs intervenus entre le 31 décembre 2019 et le 22 avril 2020, date d’approbation de l’acte de certification par la chambre du conseil, afin de vérifier que, le cas échéant, leurs incidences ont été correctement traitées dans les comptes de l’État de l’exercice 2019. Elle a pu constater, en particulier, que ceux-ci comportent en annexe une mention faisant état des premières mesures adoptées à cette date dans le cadre de l’état d’urgence sanitaire entré en vigueur le 24 mars 2020, ainsi que des principaux postes des états financiers susceptibles d’en être affectés.
 
 <!-- p. 55 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Annexes
 
 ## A - Les comptes de l’exercice 2019 (hors notes annexes)
 
-#### Le bilan au 31 décembre 2019 (en M€)
-
 <!-- tableau id=p055-t362 pages=55 -->
-Le bilan au 31 décembre 2019 (en M€)
+- **Titre** : Le bilan au 31 décembre 2019 (en M€)
 
 |  | Note | 31/12/2019 › Brut | 31/12/2019 › Amortissement Dépréciations | 31/12/2019 › s Net | 31/12/2018 Retraité Net * | Variation |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1095,12 +1040,9 @@ Le bilan au 31 décembre 2019 (en M€)
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-#### Le compte de résultat de 2019 (en M€)
 
 <!-- tableau id=p056-t195 pages=56 -->
-Le compte de résultat de 2019 (en M€)
+- **Titre** : Le compte de résultat de 2019 (en M€)
 
 | Note › Charges de personnel 18 Achats, variations de stocks et prestations externes 18 NETTES Dotations aux amortissements, aux provisions et aux dépréciations 19 Autres charges de fonctionnement direct 18 FONCTIONNEMENT Total des charges de fonctionnement direct (I) Subventions pour charges de service public 18 Autres charges de fonctionnement indirect 18 Total des charges de fonctionnement indirect (II) Total des charges de fonctionnement (III = I + II) DE Ventes de produits et prestations de service 18 CHARGES Production stockée et immobilisée 18 Reprises sur provisions et sur dépréciations 19 Autres produits de fonctionnement 18 Total des produits de fonctionnement (IV) | 2019 › 147 848 24 142 57 409 7 962 237 360 30 891 3 410 34 301 | 2018 retraité* Variation › 145 914 1 933 23 044 1 098 55 563 1 846 7 825 136 232 347 5 013 30 648 243 3 037 373 33 685 616 |
 | --- | --- | --- |
@@ -1122,10 +1064,9 @@ Le compte de résultat de 2019 (en M€)
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- tableau id=p057-t176 pages=57 -->
-ANNEXES 57
+- **Titre** : ANNEXES 57
 
 | Note › Impôt sur le revenu 24 Impôt sur les sociétés 24 Taxe intérieure de consommation sur les produits énergétiques 24 Taxe sur la valeur ajoutée 24 Enregistrement, timbre, autres contributions et taxes indirectes 24 Autres produits de nature fiscale et assimilés 24 | 2019 › 76 218 27 173 18 123 124 976 31 604 25 830 | 2018 retraité* Variation › 78 030 -1 812 27 353 -180 18 623 -500 156 977 -32 001 30 688 916 13 602 12 228 |
 | --- | --- | --- |
@@ -1148,12 +1089,9 @@ ANNEXES 57
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-#### Les engagements hors bilan au 31 décembre 2019 (en M€)
 
 <!-- tableau id=p058-t195 pages=58 -->
-Les engagements hors bilan au 31 décembre 2019 (en M€)
+- **Titre** : Les engagements hors bilan au 31 décembre 2019 (en M€)
 
 | ENGAGEMENTS DONNÉS Note 31/12/2019 31/12/2018 Variation exprimés en M€ * retraité |  | ENGAGEMENTS DONNÉS Note 31/12/2019 31/12/2018 Variation exprimés en M€ * retraité | ENGAGEMENTS DONNÉS Note 31/12/2019 31/12/2018 Variation exprimés en M€ * retraité | ENGAGEMENTS DONNÉS Note 31/12/2019 31/12/2018 Variation exprimés en M€ * retraité |
 | --- | --- | --- | --- | --- |
@@ -1207,10 +1145,9 @@ Les engagements hors bilan au 31 décembre 2019 (en M€)
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- tableau id=p059-t176 pages=59 -->
-ANNEXES 59
+- **Titre** : ANNEXES 59
 
 | ENGAGEMENTS REÇUS Note 31/12/2019 31/12/2018 Variation exprimés en M€ * retraité |  | ENGAGEMENTS REÇUS Note 31/12/2019 31/12/2018 Variation exprimés en M€ * retraité | ENGAGEMENTS REÇUS Note 31/12/2019 31/12/2018 Variation exprimés en M€ * retraité | ENGAGEMENTS REÇUS Note 31/12/2019 31/12/2018 Variation exprimés en M€ * retraité |
 | --- | --- | --- | --- | --- |
@@ -1237,12 +1174,10 @@ ANNEXES 59
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## B - La position de la Cour sur les comptes des exercices 2006 à 2019
 
 <!-- p. 61 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES 61
 
@@ -1283,7 +1218,7 @@ l’État
 l'État
 
 <!-- tableau id=p061-t252 pages=61 -->
-l’État
+- **Titre** : l’État
 
 |  |
 | --- |
@@ -1314,7 +1249,7 @@ la dette sociale
 stocks des ministères civils
 
 <!-- tableau id=p061-t567 pages=61 -->
-10 Le parc immobilier Les comptes de trésorerie Les comptes de trésorerie
+- **Titre** : 10 Le parc immobilier Les comptes de trésorerie Les comptes de trésorerie
 
 |  |
 | --- |
@@ -1332,7 +1267,6 @@ publics n° Réserves sur les comptes de 2010
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2019 – avril 2020 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Réserves sur les comptes
 
@@ -1401,7 +1335,7 @@ Les participations et les autres
 immobilisations financières Le patrimoine immobilier
 
 <!-- tableau id=p062-t399 pages=62 -->
-d'intervention
+- **Titre** : d'intervention
 
 |  |
 | --- |
@@ -1413,7 +1347,7 @@ d'intervention
 l'État Le patrimoine immobilier
 
 <!-- tableau id=p062-t457 pages=62 -->
-8
+- **Titre** : 8
 
 |  |
 | --- |

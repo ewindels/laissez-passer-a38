@@ -252,15 +252,15 @@ CP
 0
 
 <!-- tableau id=p011-t524 pages=11 -->
-P 149 P 206 P 215 P 381 P 382 Total mission
+- **Titre** : P 149 P 206 P 215 P 381 P 382 Total mission
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | AE | 2865,99 | 804,74 | 593,49 | 433,00 | 0,38 | 4697,60 |
 | CP | 2907,93 | 770,29 | 597,40 | 433,00 | 0,33 | 4708,95 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 13 -->
 
@@ -278,10 +278,8 @@ En neutralisant le transfert de l’action 28 « pêche et aquaculture » au pro
 
 Les crédits ouverts pour chaque programme de la mission ont évolué comme suit :
 
-###### Tableau n° 1 : évolution des crédits par programme en LFI (en M€)
-
 <!-- tableau id=p013-t464 pages=13 -->
-Tableau n° 1 :  évolution des crédits par programme en LFI (en M€)
+- **Titre** : Tableau n° 1 :  évolution des crédits par programme en LFI (en M€)
 
 | En M€ | 2022 › AE | 2022 › CP | 2023 › AE | 2023 › CP | Évolution 2023/2022 › AE | Évolution 2023/2022 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -294,9 +292,9 @@ Tableau n° 1 :  évolution des crédits par programme en LFI (en M€)
 | Programme 382 | - | - | 1 | 1 | - | - |
 | Total mission | 3 030 | 3 005 | 3 883 | 3 858 | 28,15% | 28,40% |
 | dont T2 | 897 | 897 | 952 | 952 | 6,13% | 6,13% |
-<!-- /tableau -->
 
-Source : Cour des comptes Note : Les montants en LFI sont retraités en 2022 pour apparaître à périmètre constant (retraitement de l’action 28 transférée en 2023 au programme 205 – 48 M€ en LFI 2022 en AE et CP).
+- **Source** : Cour des comptes Note : Les montants en LFI sont retraités en 2022 pour apparaître à périmètre constant (retraitement de l’action 28 transférée en 2023 au programme 205 – 48 M€ en LFI 2022 en AE et CP).
+<!-- /tableau -->
 
 Deux évolutions représentent, à elles seules, 428 M€ de crédits supplémentaires, en AE et CP, par rapport à 2022 :
 
@@ -505,10 +503,8 @@ Dans un contexte de croissance des dépenses de crise, la réserve de précautio
 
 Les mouvements d’ouverture de crédits infra-annuels ont principalement concerné les programmes 149 (683,82 M€ en AE et 640,53 M€ en CP) et 206 (351,35 M€ en AE et 333,53 M€ en CP).
 
-###### Tableau n° 2 : de la LFI à l’exécution par programme en 2023 (en M€)
-
 <!-- tableau id=p020-t217 pages=20 -->
-Tableau n° 2 :  de la LFI à l’exécution par programme en 2023 (en M€)
+- **Titre** : Tableau n° 2 :  de la LFI à l’exécution par programme en 2023 (en M€)
 
 | En M€ | P.149 › AE | P.149 › CP | P.206 › AE | P.206 › CP | P.215 › AE | P.215 › CP | P.381 › AE | P.381 › CP | P.382 › AE | P.382 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -523,9 +519,9 @@ Tableau n° 2 :  de la LFI à l’exécution par programme en 2023 (en M€)
 | LFG | 642,18 | 574,54 | 289,17 | 275,79 | -13,88 | -20,19 | 6,00 | 6,00 | 0,00 | 0,00 | 923,47 | 836,13 |
 | Total des crédits ouverts | 2 983,22 | 3 033,60 | 1 008,89 | 988,15 | 704,58 | 673,00 | 433,00 | 433,00 | 1,00 | 1,00 | 5 130,70 | 5 128,75 |
 | Crédits consommés | 2 865,99 | 2 907,93 | 804,74 | 770,29 | 593,49 | 597,40 | 433,00 | 433,00 | 0,38 | 0,33 | 4 697,59 | 4 708,94 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 L’évolution la plus importante de la programmation résulte de la LFG (+ 923 M€ en AE et + 863 M€ en CP). Ces ouvertures de crédits concernent notamment les mesures économiques de la crise IAHP (414 M€), les soutiens à la filière bio (107 M€), les soutiens à la filière viticole (130 M€), le paiement d’une partie des refus d’apurements (128,5 M€) et la campagne de vaccination IAHP 2023 – 2024 (95,6 M€).
 
@@ -605,10 +601,8 @@ Le programme 149 présente une consommation diminuée de 399 M€ en AE et 375 M
 
 #### Un programme 149 toujours sous la pression des aléas sanitaires et climatiques
 
-###### Tableau n° 3 : évolution des crédits disponibles et consommés du programme 149, par action
-
 <!-- tableau id=p022-t233 pages=22 -->
-Tableau n° 3 :  évolution des crédits disponibles et consommés du programme 149, par action
+- **Titre** : Tableau n° 3 :  évolution des crédits disponibles et consommés du programme 149, par action
 
 |  | Crédits LFI | Crédits LFI | Crédits ouverts | Crédits ouverts | Crédits consommés | Crédits consommés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -622,9 +616,9 @@ Tableau n° 3 :  évolution des crédits disponibles et consommés du programme 
 | › Action 26 – Gestion durable de la forêt et développement de la filière bois | 288,62 | 296,42 | 285,57 | 284,14 | 274,12 | 277,67 |
 | › Action 27 – Moyens de mise en œuvre des politiques publiques et gestion des interventions | 455,77 | 455,77 | 635,79 | 635,79 | 541,04 | 541,42 |
 | Total | 2 108,40 | 2 100,71 | 2 983,23 | 3 033,60 | 2 865,99 | 2 907,93 |
-<!-- /tableau -->
 
-Source : MASA, Cour des comptes
+- **Source** : MASA, Cour des comptes
+<!-- /tableau -->
 
 L’exécution du programme 149 s’est établie à 2,91 Md€ en CP, en baisse de 0,38 Md€ par rapport à 2022, inversant les tendances de hausse de 2021 et 202216. En tenant compte de l’évolution de périmètre concernant la pêche et l’aquaculture, le différentiel est de - 0,28 Md €.
 
@@ -643,19 +637,17 @@ L’action 22 présente une consommation supérieure aux crédits ouverts, notam
 
 Au titre de l’action 27, la consommation de la PPA s’établit à 226,5 M€, soit une consommation de 71 % des crédits ouverts (incluant 86 M€ en AE et 79 M€ en CP transférés depuis la sous-action FNGRA).
 
-###### Tableau n° 4 : évolution des crédits disponibles et consommés de la provision pour aléas - apurement communautaire (en M€)
-
 <!-- tableau id=p023-t379 pages=23 -->
-Tableau n° 4 :  évolution des crédits disponibles et consommés de la provision pour aléas - apurement communautaire (en M€)
+- **Titre** : Tableau n° 4 :  évolution des crédits disponibles et consommés de la provision pour aléas - apurement communautaire (en M€)
 
 |  | Crédits LFI | Crédits LFI | Crédits ouverts | Crédits ouverts | Crédits consommés | Crédits consommés |
 | --- | --- | --- | --- | --- | --- | --- |
 | En M€ |  |  |  |  |  |  |
 |  | AE | CP | AE | CP | AE | CP |
 | › 014927000801 -Provision pour aléas - Apurement communautaire | 125,00 | 125,00 | 317,63 | 317,63 | 226,47 | 226,47 |
-<!-- /tableau -->
 
-Source : MASA, Cour des comptes
+- **Source** : MASA, Cour des comptes
+<!-- /tableau -->
 
 Toutefois, le montant des crédits non consommés s’élève en fin d’exercice à 91 M€. Il s’agit d’un niveau de report potentiel conséquent, surtout si on le compare aux 125 M€ de crédits ouverts en LFI 2023. La logique d’ensemble des actions de gestion de la PPA interroge. La diminution de la PPA en programmation a dû être compensée par des dotations importantes durant l’exercice, alors même qu’une partie des refus d’apurements est anticipable et que la récurrence des crises, annéee après année, est établie. On observe parallèlement des transferts et des ouvertures en fin de gestion, qui ont finalement conduit à une sous-consommation supérieure au montant des transferts effectués, donc à des reports potentiels élevés. Enfin, le responsable de programme indique avoir effectué un transfert de 11 M€ depuis la sous-action ICHN qui n’apparaît pas dans l’exécution.
 
@@ -664,10 +656,8 @@ Toutefois, le montant des crédits non consommés s’élève en fin d’exercic
 
 #### La saturation des capacités de réponse du programme 206 aux crises sanitaires
 
-###### Tableau n° 5 : évolution des crédits disponibles et consommés du programme 206 par action, hors titre 2
-
 <!-- tableau id=p024-t177 pages=24 -->
-Tableau n° 5 :  évolution des crédits disponibles et consommés du programme 206 par action, hors titre 2
+- **Titre** : Tableau n° 5 :  évolution des crédits disponibles et consommés du programme 206 par action, hors titre 2
 
 | En M€ | Crédits LFI › AE | Crédits LFI › CP | Crédits ouverts › AE | Crédits ouverts › CP | Crédits consommés › AE | Crédits consommés › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -679,9 +669,9 @@ Tableau n° 5 :  évolution des crédits disponibles et consommés du programme 
 | Action 6 – Mise en œuvre de la politique de sécurité et de qualité sanitaires de l’alimentation | 0,90 | 0,90 | 0,91 | 0,91 | 0,90 | 1,03 |
 | Action 8 – Qualité de l’alimentation et offre alimentaire | 5,91 | 5,91 | 5,98 | 5,98 | 6,25 | 4,88 |
 | Total | 296,38 | 293,45 | 647,74 | 627,00 | 467,08 | 432,63 |
-<!-- /tableau -->
 
-Source : MASA, Cour des comptes
+- **Source** : MASA, Cour des comptes
+<!-- /tableau -->
 
 L’exécution du programme 206, hors titre 2, s’établit à 467 M€ en AE et 433 M€ en CP, comparable à celle de 2022 (474 M€ en AE et 468 M€ en CP). Hors titre 2, la LFI prévoyait 296 M€ en AE et 293 M€ en CP. Les crédits ouverts sont supérieurs de 119 % en AE et 114 % en CP (648 M€ en AE et 627 M€ en CP).
 
@@ -698,10 +688,8 @@ Alors qu’ils ont été augmentés en gestion, les crédits n’ont pas été c
 
 #### Les dépenses des fonctions supports sous-exécutées du fait de report de projets d’investissement
 
-###### Tableau n° 6 : évolution des crédits disponibles. et consommés du programme 215 par action, hors titre 2
-
 <!-- tableau id=p025-t302 pages=25 -->
-Tableau n° 6 :  évolution des crédits disponibles. et consommés du programme 215 par action, hors titre 2
+- **Titre** : Tableau n° 6 :  évolution des crédits disponibles. et consommés du programme 215 par action, hors titre 2
 
 | En M€ | Crédits LFI › AE | Crédits LFI › CP | Crédits ouverts › AE | Crédits ouverts › CP | Crédits consommés › AE | Crédits consommés › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -710,9 +698,9 @@ Tableau n° 6 :  évolution des crédits disponibles. et consommés du programme
 | Action 3 – Moyens directions régionales | 7,55 | 7,76 | 11,62 | 13,75 | 9,45 | 9,55 |
 | Action 4 – Moyens communs | 21,35 | 18,18 | 78,13 | 40,53 | 33,06 | 33,88 |
 | Total | 53,00 | 54,57 | 122,65 | 91,07 | 73,18 | 77,08 |
-<!-- /tableau -->
 
-Source : MASA, Cour des comptes
+- **Source** : MASA, Cour des comptes
+<!-- /tableau -->
 
 Les crédits votés en LFI ont été abondés au cours de l’année à hauteur de 27 M€ en AE et 7,5 M€ en CP. Les reports de 2022 ont représenté 22 M€ en AE et 11 M€ en CP. Ils ont été complétés par des fonds de concours à hauteur de 8,3 M€ en AE et CP, au titre de l’assistance technique du Fonds européen agricole pour le développement rural (FEADER) et des études statistiques.
 
@@ -759,7 +747,7 @@ Les dépenses de personnel restent stables.
 0 500 1000 1500 2000 2500 3000 3500 4000 4500 5000
 
 <!-- tableau id=p027-t290 pages=27 -->
-2017 2018 2019 2020 2021 2022 2023
+- **Titre** : 2017 2018 2019 2020 2021 2022 2023
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -768,9 +756,9 @@ Les dépenses de personnel restent stables.
 | Investissement (T5) | 9,09 | 8,34 | 12,92 | 5,93 | 7,31 | 10,25 | 50,70 |
 | Fonctionnement (T3) | 1474,79 | 916,4 | 830,27 | 777,71 | 847,03 | 932,82 | 1012,32 |
 | Personnel (T2) | 880,41 | 862,33 | 856,83 | 859,82 | 849,55 | 844,67 | 857,97 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 #### Des dépenses d’intervention stable intégrant le financement des allègements de charge
 
@@ -866,15 +854,15 @@ L’exécution budgétaire de 2023 permet d’identifier un montant de 433 M€ 
 0,00
 
 <!-- tableau id=p030-t519 pages=30 -->
-2016 2017 2018 2019 2020 2021 2022 2023
+- **Titre** : 2016 2017 2018 2019 2020 2021 2022 2023
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AE 388,20 | 37,10 | 79,70 | 21,60 | 84,23 | 399,65 | 251,68 | 433,11 |
 | CP 284,90 | 99,60 | 81,10 | 29,50 | 135,98 | 402,70 | 337,45 | 419,81 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les reports sont conformes à l’article 15 de la LOLF. Il serait cependant plus respectueux des principes d’annualité et de sincérité budgétaires que le MASA ouvre les crédits pour les besoins résiduels du seul exercice en cours, et non pour des besoins prévisionnels de l’exercice à venir.
 
@@ -912,16 +900,16 @@ Les restes à payer de la mission ont atteint 1,11 Md€ au 31 décembre 2023, s
 0,00
 
 <!-- tableau id=p031-t339 pages=31 -->
-2017 2018 2019 2020 2021 2022 2023
+- **Titre** : 2017 2018 2019 2020 2021 2022 2023
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | P 215 53,76 | 47,31 | 39,75 | 39,18 | 35,07 | 41,41 | 37,48 |
 | P 206 59,01 | 57,28 | 54,97 | 57,17 | 60,96 | 66,64 | 101,09 |
 | P 149 1837,49 | 1179,81 | 1020,92 | 1090,43 | 1073,03 | 1054,87 | 971,23 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après CBCM
+- **Source** : Cour des comptes d’après CBCM
+<!-- /tableau -->
 
 ### L’incidence des dépenses sur l’environnement
 
@@ -1067,7 +1055,7 @@ Exécuté 2022
 LFI 2023
 
 <!-- tableau id=p033-t352 pages=33 -->
-Exécuté 2023
+- **Titre** : Exécuté 2023
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -1130,10 +1118,8 @@ L’exercice 2023 a été marqué par de nouvelles mesures de crise, avec en par
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
-###### Tableau n° 7 : crédits de crise exécutés en 2022 et 2023 sur le programme 149
-
 <!-- tableau id=p038-t105 pages=38 -->
-Tableau n° 7 :  crédits de crise exécutés en 2022 et 2023 sur le programme 149
+- **Titre** : Tableau n° 7 :  crédits de crise exécutés en 2022 et 2023 sur le programme 149
 
 | Type de crise | + | Enveloppes | CP exécutés › 2021 | CP exécutés › 2022 | CP exécutés › 2023 |
 | --- | --- | --- | --- | --- | --- |
@@ -1163,9 +1149,9 @@ Tableau n° 7 :  crédits de crise exécutés en 2022 et 2023 sur le programme 1
 | › Producteurs de cerises et/ou de noix |  | 10 | 0 | 0 | 2 |
 | › Intempéries mai-juin 2023 - fonds d'urgence Tarn et Garonne |  | 1 | 0 | 0 | 1 |
 |  | Total | 3 743 | 122,5 | 1 488 | 1 052 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après CBCM
+- **Source** : Cour des comptes d’après CBCM
+<!-- /tableau -->
 
 Contrairement au programme 206, la gestion a pu se dérouler sans difficultés majeures, grâce à la mobilisation temporaire de crédits relatifs à des dispositifs non urgents et aisément pilotables (TO-DE, PPA et FNGRA). La tendance constatée les dernières années se poursuit : comme pour le programme 206, les dépenses du programme 149 sont pilotées par les mesures de crise.
 
@@ -1384,17 +1370,15 @@ En dehors des SCSP, les opérateurs comme l’Agence Bio, l’ANSES, FAM, ont b�
 
 Le produit des taxes affectées aux opérateurs de la mission s’établit à 53,5 M€, en diminution de 11,7 M€ par rapport à 2022, pour un plafond fixé en LFI 2023 à 49,2 M€32.
 
-###### Tableau n° 8 : taxes affectées aux opérateurs de la mission
-
 <!-- tableau id=p046-t186 pages=46 -->
-Tableau n° 8 :  taxes affectées aux opérateurs de la mission
+- **Titre** : Tableau n° 8 :  taxes affectées aux opérateurs de la mission
 
 | En M€ | Exécution 2022 | Reversement État 2021 | Plafond LFI 2023 | Exécution 2023 prévision |
 | --- | --- | --- | --- | --- |
 | Taxes affectées | 65,2 | - | 49,2 | 53,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes, MASA
+- **Source** : Cour des comptes, MASA
+<!-- /tableau -->
 
 Les taxes affectées à l’ANSES ont progressé de 1,4 M€ par rapport à 2022, retrouvant le niveau de 2021, essentiellement grâce à la hausse de la taxe liée aux dossiers de demande concernant les médicaments vétérinaires ou les établissements pharmaceutiques vétérinaires et à la taxe pour l'évaluation et le contrôle de la mise sur le marché de produits phytopharmaceutiques et des matières fertilisantes.
 
@@ -1412,10 +1396,8 @@ LES MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE LA MISSION
 
 47
 
-###### Tableau n° 9 : effectifs des opérateurs de la mission, variations 2022-2023 (en EPTP)
-
 <!-- tableau id=p047-t120 pages=47 -->
-Tableau n° 9 :  effectifs des opérateurs de la mission, variations 2022-2023 (en EPTP)
+- **Titre** : Tableau n° 9 :  effectifs des opérateurs de la mission, variations 2022-2023 (en EPTP)
 
 |  | LFI2023 | Prévision d'exécution 2023 | Variation LFI 2023-2022 | Variation Exécuté 2023-2022 |
 | --- | --- | --- | --- | --- |
@@ -1430,9 +1412,9 @@ Tableau n° 9 :  effectifs des opérateurs de la mission, variations 2022-2023 (
 | ODEADOM | 41 | 41 | 0 | 1 |
 | ONF | 8 140 | 7 598 | -95 | -127 |
 | TOTAL AAFAR | 13 414 | 12 872 | -45 | -1 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après MASA
+- **Source** : Cour des comptes, d’après MASA
+<!-- /tableau -->
 
 Seuls les plafonds d’emplois de l’IFCE et de l’ONF sont en baisse par rapport à 2022.
 
@@ -1449,10 +1431,8 @@ Le poids relatif des soutiens apportés par la mission AAFAR aux budgets des dif
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
 
-###### Tableau n° 10 : part des subventions pour charges de service public par opérateur
-
 <!-- tableau id=p048-t110 pages=48 -->
-Tableau n° 10 :  part des subventions pour charges de service public par opérateur
+- **Titre** : Tableau n° 10 :  part des subventions pour charges de service public par opérateur
 
 |  | SCSP AAFAR | Autres crédits AAFAR | Fiscalité affectée du périmètre AAFAR | Financements hors mission et hors ressources propres | Ressources propres |
 | --- | --- | --- | --- | --- | --- |
@@ -1467,9 +1447,9 @@ Tableau n° 10 :  part des subventions pour charges de service public par opéra
 | ODEADOM | 5 274 161 | 79 900 000 |  | 6 900 000 | 90 000 |
 | ONF | 169 743 240 | 41 125 000 |  | 800 000 | 475 000 000 |
 | Total | 521 125 937 | 189 393 199 | 53 500 000 | 14 191 000 | 541 079 820 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après MASA
+- **Source** : Cour des comptes, d’après MASA
+<!-- /tableau -->
 
 ### Les fonds sans personnalité juridique
 
@@ -1515,10 +1495,8 @@ Source : Cour des comptes, d’après MASA
 
 Fin 2022, le solde de trésorerie du FNGRA s’élevait à 283,86 M€.
 
-###### Tableau n° 11 : évolution du solde du FNGRA 2017-2023
-
 <!-- tableau id=p049-t390 pages=49 -->
-Tableau n° 11 :  évolution du solde du FNGRA 2017-2023
+- **Titre** : Tableau n° 11 :  évolution du solde du FNGRA 2017-2023
 
 |  | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1529,9 +1507,9 @@ Tableau n° 11 :  évolution du solde du FNGRA 2017-2023
 | Dépenses | 49,2 | 182,6 | 154,7 | 193,7 | 402,5* | 221,1 | 234,1 |
 | Résultat | 12,2 | - 46,7 | - 1,2 | 20,8 | 147,8 | 94,4 | 51,6 |
 | Solde de trésorerie | 68,7 | 22 | 20,8 | 41,6 | 189,4 | 283,8 | 335,4* |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données MASA.  *En rouge, données provisoires au 18 décembre 2023.
+- **Source** : Cour des comptes, d’après données MASA. *En rouge, données provisoires au 18 décembre 2023.
+<!-- /tableau -->
 
 Malgré les différentes crises, le solde du FNGRA n’a cessé de croître depuis 2020. Il s’élève aujourd’hui à plus de 335 M€, soit plus que les dépenses respectives de 2022 et 2023. On note également que les 250 M€ versés par l’État fin 2022, pour couvrir les indemnisations de début d’année 2023, sont nettement supérieurs aux 192 M€ qui correspondent au reste à payer des années antérieures et aux indemnisations pour calamités agricoles non encore réalisées pour 2022 et 2023. Le ministère indique que le solde de trésorerie au 31 décembre 2023, « permettra le financement des dépenses qui interviendront de façon massive dès les premières semaines de l’année 2024 et qui ne pourront être financées par la seule affectation des produits de la contribution additionnelle, qui intervient à partir de février seulement ». Le montant de ces dépenses n’est pas précisé.
 
@@ -1544,10 +1522,8 @@ Déjà en 2022, la Cour avait jugé souhaitable que le MASA transmette au CBCM, 
 
 Le plan « France 2030 » s’est poursuivi en 2023. 90 M€ en AE et CP en provenance du programme 424 « Financement des investissements stratégiques » de la mission « Investir pour la France de 2030 », ont été transférés sur le programme 149, au titre du financement des dispositifs de guichet. Ces crédits ont été globalement sous-consommés (69,959 M€ en AE et 69,477 M€ en CP). En particulier, l’enveloppe de 20 M€ relative au soutien aux filières n’a fait l’objet d’aucune consommation. Inversement, les deux guichets de 20 M€ relatifs à la mise en œuvre de programmes d’aide aux investissements en exploitations pour la protection contre les aléas climatiques (transferts depuis le programme 362 « Écologie »), ont été intégralement consommés.
 
-###### Tableau n° 12 : part exécutée des actions de France 2030 (en M€)
-
 <!-- tableau id=p050-t285 pages=50 -->
-Tableau n° 12 :  part exécutée des actions de France 2030 (en M€)
+- **Titre** : Tableau n° 12 :  part exécutée des actions de France 2030 (en M€)
 
 | 2022 | Enveloppe | Exécution CP 2022 | Exécution CP 2023 | Part exécutée |
 | --- | --- | --- | --- | --- |
@@ -1558,9 +1534,9 @@ Tableau n° 12 :  part exécutée des actions de France 2030 (en M€)
 | Protection contre les aléas climatiques | 20 | 0 | 20 | 100 % |
 | Protection contre les aléas climatiques | 20 | 0 | 20 | 100 % |
 | Agroéquipement | 40 |  | 0 | 0 % |
-<!-- /tableau -->
 
-Source : CBCM
+- **Source** : CBCM
+<!-- /tableau -->
 
 Plusieurs dispositifs du Plan de relance viennent renforcer ou compléter certaines actions financées par le programme 149 ou par certains opérateurs. Ainsi, le Fonds « Avenir Bio » géré par l’Agence Bio, est renforcé par une dotation du Plan de relance, en complément des moyens déjà engagés dans le cadre de la PAC ou à travers la fiscalité. Les crédits du volet « forêt » du Plan de relance viennent renforcer les actions mises en place par l’Office national des forêts (ONF) pour les forêts domaniales.
 
@@ -1574,10 +1550,8 @@ LES MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE LA MISSION
 
 51
 
-###### Tableau n° 13 : consommations en AE et CP au titre du Plan de relance et de France 2030 (2021-2023, en M€)
-
 <!-- tableau id=p051-t134 pages=51 -->
-Tableau n° 13 :  consommations en AE et CP au titre du Plan de relance et de France 2030 (2021-2023, en M€)
+- **Titre** : Tableau n° 13 :  consommations en AE et CP au titre du Plan de relance et de France 2030 (2021-2023, en M€)
 
 | En M€ | 2021 › AE | 2021 › CP | 2022 › AE | 2022 › CP | 2023 › AE | 2023 › CP | Total général › AE | Total général › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1585,9 +1559,9 @@ Tableau n° 13 :  consommations en AE et CP au titre du Plan de relance et de Fr
 | Plan de Relance | 0 | 0 | 69,4 | 5 | 0 | 64,4 | 69,4 | 69,4 |
 | Plan de Relance & France 2030 | 0 | 0 | 0 | 0 | 40,6 | 40 | 40,6 | 40,0 |
 | Total | 65,8 | 12,7 | 90,2 | 18,2 | 40,6 | 129,4 | 196,6 | 160,3 |
-<!-- /tableau -->
 
-Source : CBCM
+- **Source** : CBCM
+<!-- /tableau -->
 
 ### L’évolution des dépenses publiques agricoles
 
@@ -1754,10 +1728,8 @@ Le ministère indique que « le respect du cadrage triennal s’est traduit par 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
 
-##### suivi des recommandations formulées au titre de l’exécution budgétaire 2022
-
 <!-- tableau id=p060-t133 pages=60 -->
-suivi des recommandations formulées au titre de l’exécution budgétaire 2022
+- **Titre** : suivi des recommandations formulées au titre de l’exécution budgétaire 2022
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2022 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -1765,5 +1737,5 @@ suivi des recommandations formulées au titre de l’exécution budgétaire 2022
 | 2 | (MASA et MCP) Poursuivre l’évaluation des dépenses fiscales en donnant la priorité à celles arrivant à échéance et chiffrer les dépenses fiscales pour lesquelles seul un ordre de grandeur est disponible (recommandation réitérée). | Pas de réponse | Deux dépenses fiscales ont été évaluées selon le MASA, mais les rapports ne sont pas publiés. L’une d’entre elle est supprimée. Il est donc proposé de maintenir la recommandation. | Non mise en œuvre |
 | 3 | (MASA et DB) Réintroduire un indicateur mesurant la performance de la gestion des aides agricoles inscrites au programme 149. (recommandation réitérée). | Pas de réponse | L’indicateur n’a pas été réintroduit. Il est donc proposé de maintenir la recommandation. | Non mise en œuvre |
 
-* Totalement mise en œuvre, mise en œuvre partielle, non mise en œuvre, recommandation devenue sans objet
+- **Note** : * Totalement mise en œuvre, mise en œuvre partielle, non mise en œuvre, recommandation devenue sans objet
 <!-- /tableau -->

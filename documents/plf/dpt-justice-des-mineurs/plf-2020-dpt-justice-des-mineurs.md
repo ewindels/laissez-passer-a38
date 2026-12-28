@@ -431,7 +431,7 @@ L’objectif vise à développer le dispositif national d’alerte sur les situa
 ### INDICATEUR P304-2255-2253
 
 <!-- tableau id=p019-t323 pages=19 -->
-Taux d'appels traités par le Service national téléphonique de l'enfance en danger (SNATED) (du point de vue de l'usager)
+- **Titre** : Taux d'appels traités par le Service national téléphonique de l'enfance en danger (SNATED) (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -517,7 +517,7 @@ Dans la même optique, l’article 17 de la loi du 14 mars 2016 relative à la p
 ### INDICATEUR P166-483-483
 
 <!-- tableau id=p022-t455 pages=22 -->
-Alternatives aux poursuites (TJ) (du point de vue du citoyen)
+- **Titre** : Alternatives aux poursuites (TJ) (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -604,7 +604,7 @@ Leur progression récente permet d’estimer un recours accru à cette mesure, q
 ### INDICATEUR P182-2670-2868
 
 <!-- tableau id=p024-t249 pages=24 -->
-Délais moyens de prise en charge (imputables aux services du secteur public et du secteur associatif habilité) (du point de vue de l'usager)
+- **Titre** : Délais moyens de prise en charge (imputables aux services du secteur public et du secteur associatif habilité) (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -644,7 +644,7 @@ Compte tenu des délais moyens observés au premier semestre 2019, les prévisio
 ### INDICATEUR P182-2670-11701
 
 <!-- tableau id=p025-t297 pages=25 -->
-Taux d'inscription des jeunes pris en charge dans un dispositif d'insertion sociale et professionnelle ou de formation (du point de vue de l'usager)
+- **Titre** : Taux d'inscription des jeunes pris en charge dans un dispositif d'insertion sociale et professionnelle ou de formation (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -706,7 +706,7 @@ Enfin, les modalités d’exécution des mesures doivent pouvoir être comparée
 ### INDICATEUR P166-473-473
 
 <!-- tableau id=p027-t501 pages=27 -->
-Délai moyen de traitement des procédures civiles, hors procédures courtes (du point de vue de l'usager)
+- **Titre** : Délai moyen de traitement des procédures civiles, hors procédures courtes (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -890,7 +890,7 @@ Suivant la tendance de la baisse régulière des affaires nouvelles, avec les ma
 ### INDICATEUR P166-473-479
 
 <!-- tableau id=p033-t158 pages=33 -->
-Délai moyen de traitement des procédures pénales (du point de vue de l'usager)
+- **Titre** : Délai moyen de traitement des procédures pénales (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1002,7 +1002,7 @@ Il faut rappeler que la hausse régulière des affaires nouvelles et du nombre d
 ### INDICATEUR P166-473-2853
 
 <!-- tableau id=p035-t720 pages=35-36 -->
-Nombre d'affaires pénales traitées par magistrat du siège et du parquet (du point de vue du contribuable)
+- **Titre** : Nombre d'affaires pénales traitées par magistrat du siège et du parquet (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1084,7 +1084,7 @@ Pour les tribunaux judiciaires, le calcul des ratios par anticipation n’est pa
 ### INDICATEUR P182-506-507
 
 <!-- tableau id=p037-t544 pages=37 -->
-Taux d'occupation et de prescription des établissements (du point de vue du contribuable)
+- **Titre** : Taux d'occupation et de prescription des établissements (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1164,10 +1164,8 @@ Dans le cadre de ses nouvelles orientations, la DPJJ s’attachera à améliorer
 
 ### PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
-### P101 ACCÈS AU DROIT ET À LA JUSTICE
-
 <!-- tableau id=p041-t269 pages=41 -->
-P101 ACCÈS AU DROIT ET À LA JUSTICE
+- **Titre** : P101 ACCÈS AU DROIT ET À LA JUSTICE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1219,7 +1217,7 @@ Le programme 101 participe à la justice des mineur par :
 L’aide juridictionnelle s’adresse aux personnes physiques dont les ressources sont insuffisantes pour faire valoir leurs droits en justice. Les prestations sont versées directement aux auxiliaires de justice.
 
 <!-- tableau id=p042-t260 pages=42 -->
-Entre 2017 et 2018, les admissions à l’aide juridictionnelle au sens strict prononcées au bénéfice de mineurs se décomposaient ainsi :
+- **Titre** : Entre 2017 et 2018, les admissions à l’aide juridictionnelle au sens strict prononcées au bénéfice de mineurs se décomposaient ainsi :
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -1285,10 +1283,8 @@ La loi n° 2016-1541 du 18 novembre 2016 de modernisation de la justice dispose
 
 En 2018, le ministère de la justice a subventionné 281 associations, 116 gérant exclusivement un service de médiation familiale, 69 gérant exclusivement un espace de rencontre parent(s) / enfants et 96 associations gérant les deux types d’activité. Les espaces de rencontre ont accueilli plus de 32 000 enfants en 2018.
 
-### P107 ADMINISTRATION PÉNITENTIAIRE
-
 <!-- tableau id=p044-t577 pages=44 -->
-P107 ADMINISTRATION PÉNITENTIAIRE
+- **Titre** : P107 ADMINISTRATION PÉNITENTIAIRE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1389,7 +1385,7 @@ Après la construction des EPM, cette adaptation du parc immobilier passe égale
 Champ : France entière
 
 <!-- tableau id=p046-t665 pages=46 -->
-Source : Statistique mensuelle (DAP-Me5)
+- **Titre** : Source : Statistique mensuelle (DAP-Me5)
 
 | Au 1er janvier | Nombre de détenus mineurs en EPM | Ensemble des détenus mineurs | Nombre de PSE mineurs | Nombre d’écroués mineurs |
 | --- | --- | --- | --- | --- |
@@ -1413,7 +1409,7 @@ Champ : France entière
 Source : 2006-2014 - Structure FND appliquée à la statistique trimestrielle (DAP-Me5)
 
 <!-- tableau id=p047-t201 pages=47 -->
-2015-2016 - Rupture statistique, Infocentre pénitentiaire (DAP-Me5)
+- **Titre** : 2015-2016 - Rupture statistique, Infocentre pénitentiaire (DAP-Me5)
 
 | Personnes placées sous écrou | mineurs | majeurs | non déclarés | Total | Part des mineurs parmi les personnes placées sous écrou |
 | --- | --- | --- | --- | --- | --- |
@@ -1443,7 +1439,7 @@ Source : 2006-2014 - Structure FND appliquée à la statistique trimestrielle (
 2015-2016 - Rupture statistique, Infocentre pénitentiaire (DAP-Me5)
 
 <!-- tableau id=p047-t542 pages=47 -->
-Population moyenne : Statistique mensuelle (DAP-Me5)
+- **Titre** : Population moyenne : Statistique mensuelle (DAP-Me5)
 
 | Année | Population moyenne de mineurs | Placements sous écrou de mineurs | Durée moyenne sous écrou des mineurs (en mois)* |
 | --- | --- | --- | --- |
@@ -1465,7 +1461,7 @@ Population moyenne : Statistique mensuelle (DAP-Me5)
 | 2017 | 776 | 3 376 | 2,8 |
 | 2018 | 783 | 3 289 | 2,9 |
 
-* Durée moyenne sous écrou (en mois) = [(population moyenne) / (placements sous écrou)] x 12
+- **Note** : * Durée moyenne sous écrou (en mois) = [(population moyenne) / (placements sous écrou)] x 12
 <!-- /tableau -->
 
 <!-- p. 48 -->
@@ -1476,7 +1472,7 @@ Population moyenne : Statistique mensuelle (DAP-Me5)
 Champ : France entière
 
 <!-- tableau id=p048-t201 pages=48 -->
-Source : Structure Infocentre pénitentiaire appliquée à la statistique mensuelle (DAP-Me5)
+- **Titre** : Source : Structure Infocentre pénitentiaire appliquée à la statistique mensuelle (DAP-Me5)
 
 | Année au 1er janvier | Condamnation correctionnelle | Condamnation criminelle | Total |
 | --- | --- | --- | --- |
@@ -1504,10 +1500,8 @@ Source : Structure Infocentre pénitentiaire appliquée à la statistique mensu
 
 [2] Trois EPM sont dotés d’une unité filles : les EPM de Lavaur, de Meyzieu et de Quiévrechain.
 
-### P141 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
-
 <!-- tableau id=p048-t590 pages=48 -->
-P141 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
+- **Titre** : P141 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1553,10 +1547,8 @@ La prise en charge des élèves par les enseignants est réalisée par groupes d
 
 En général, sont également abordés l’éducation à la santé et à la sécurité routière. Pour les plus âgés, des projets à visée plus professionnelle sont élaborés.
 
-### P152 GENDARMERIE NATIONALE
-
 <!-- tableau id=p050-t373 pages=50 -->
-P152 GENDARMERIE NATIONALE
+- **Titre** : P152 GENDARMERIE NATIONALE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1646,10 +1638,8 @@ Par ailleurs, la brigade numérique, inaugurée le 27 février 2018, permet de r
 
 Enfin, pour lutter contre la cyber-violence impliquant notamment des mineurs tant en qualité de victimes (ex : pédopornographie) que d’auteurs (ex : harcèlement via les réseaux sociaux), la gendarmerie a créé un réseau d’enquêteurs spécialisés, répartis sur l’ensemble du territoire national. Pour les cas les plus complexes, la gendarmerie dispose de sept groupes spécialisés dans la lutte contre la cybercriminalité implantés au sein des sections de recherche chef-lieu d’une juridiction interrégionale spécialisée (JIRS) et d’une unité implantée au niveau central (le Centre de lutte Contre les Criminalités Numériques constitué de 38 enquêteurs).
 
-### P166 JUSTICE JUDICIAIRE
-
 <!-- tableau id=p053-t309 pages=53 -->
-P166 JUSTICE JUDICIAIRE
+- **Titre** : P166 JUSTICE JUDICIAIRE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1749,10 +1739,8 @@ Cette évolution a deux facteurs sous-jacents :
 
 Concernant le PLF 2020, l'estimation du montant alloué à la justice des mineurs s'établit à 194,6 M€ en AE-CP et s'inscrit dans la continuité des moyens budgétaires consacrés en 2019 (194,8 M€) notamment s’agissant des dépenses de personne qui progressent de 1,9 % sur l’action n° 1.
 
-### P176 POLICE NATIONALE
-
 <!-- tableau id=p056-t261 pages=56 -->
-P176 POLICE NATIONALE
+- **Titre** : P176 POLICE NATIONALE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1868,10 +1856,8 @@ LA POLICE NATIONALE ACCOMPAGNE LES VICTIMES MINEURS
 
 Au niveau départemental, des policiers correspondants « aide aux victimes » veillent aux conditions d’accueil et de prise en charge des victimes. Par ailleurs, chaque commissariat dispose d’une boîte aux lettres électronique dédiée à l’aide aux victimes, grâce à laquelle les usagers (particuliers, associations) peuvent transmettre leurs messages (demandes de renseignements, requêtes, remarques). Des intervenants sociaux et des psychologues sont également associés à la démarche et complètent ce dispositif de soutien. (161 intervenants sociaux – dont une partie est mutualisée avec la gendarmerie nationale – et 74 psychologues au sein des services de sécurité publique, dont 22 psychologues et 18 intervenants sociaux à la préfecture de police). Des permanences d’associations d’aide aux victimes sont aussi implantées dans les commissariats de police afin d’assurer un accueil et un accompagnement de qualité des enfants victimes et de leurs familles. Le but est d’assurer une prise en charge rapide et complète des personnes pour lesquelles l’intervention policière classique ne serait que partielle. À cet effet, la police nationale s’est dotée de salles d’auditions dédiées aux mineurs victimes.
 
-### P182 PROTECTION JUDICIAIRE DE LA JEUNESSE
-
 <!-- tableau id=p059-t403 pages=59 -->
-P182 PROTECTION JUDICIAIRE DE LA JEUNESSE
+- **Titre** : P182 PROTECTION JUDICIAIRE DE LA JEUNESSE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2141,10 +2127,8 @@ L’ENPJJ et l’ENAP proposent également chaque année une formation dédiée 
 
 Enfin, des formations sont ouvertes à de nombreux agents du service public dans le cadre du réseau des écoles de service public.
 
-### P304 INCLUSION SOCIALE ET PROTECTION DES PERSONNES
-
 <!-- tableau id=p067-t516 pages=67 -->
-P304 INCLUSION SOCIALE ET PROTECTION DES PERSONNES
+- **Titre** : P304 INCLUSION SOCIALE ET PROTECTION DES PERSONNES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2207,10 +2191,8 @@ Le numéro d’appel 119 « Allo Enfance en Danger » géré par le SNATED peu
 
 Enfin, dans le cadre de la Stratégie interministérielle de prévention et de lutte contre la pauvreté, l’une des mesures retenues vise le renforcement des actions de prévention spécialisée pour « aller-vers » les jeunes de 18 à 25 ans en grande difficulté sociale, afin de faciliter leur remobilisation et leur orientation vers un parcours d’insertion. Ainsi, une enveloppe de 3 M€ sera déployée au titre de la prévention spécialisée dans le cadre de la contractualisation avec les conseils départementaux, et 2 M€ supplémentaires seront mobilisés par l’intermédiaire des préfets pour couvrir les quartiers très prioritaires de la politique de la ville.
 
-### P310 CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE
-
 <!-- tableau id=p069-t245 pages=69 -->
-P310 CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE
+- **Titre** : P310 CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |

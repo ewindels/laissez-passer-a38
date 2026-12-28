@@ -143,10 +143,9 @@ En vue d'une appréhension plus fiable et plus transparente de l’activité con
 
 En vue de dégager des marges de manœuvre au profit de la présence sur le terrain et de l'investissement, la mutualisation des fonctions de soutien et opérationnelles, la refondation des organisations et le recentrage sur le cœur de métier seront poursuivis en 2015 pour générer des économies substantielles, en termes de moyens, et des gains d’efficience pour les services territoriaux concernés. Le service de l'achat, de l'équipement et de la logistique de la sécurité intérieure (SAELSI) regroupe désormais les services et les moyens de logistique de la police et de la gendarmerie nationales et de la sécurité civile. Ce service a vocation à poursuivre la mutualisation des fonctions support tant au plan central qu’au plan territorial. La maîtrise des coûts d'exploitation des hélicoptères EC 145 de la gendarmerie et de la sécurité civile en métropole s'effectuera par le biais d'une mutualisation engagée depuis 2011 de leur maintenance, en cohérence avec les initiatives interministérielles, et de marchés de soutien commun aux deux flottes. Après la création du service des technologies et des systèmes d'information de la sécurité intérieure (ST(SI)²) et du SAELSI, l'année 2015 sera la première année de fonctionnement des secrétariats généraux pour l'administration du ministère de l'intérieur (SGAMI) créés le 1er mai 2014. La création des SGAMI s’inscrit dans le cadre du programme de modernisation et de simplification du ministère et dans la continuité du Livre blanc pour la défense et la sécurité nationale. Elle doit renforcer la cohérence des missions du ministère de l’intérieur au niveau zonal et poursuivre un objectif d’efficience à travers la mutualisation de fonctions support de la police, de la gendarmerie, de la sécurité civile et des préfectures. Les SGAMI, dont les moyens budgétaires sont regroupés sur le programme 176 « Police nationale », sont placés sous la responsabilité des préfets de zone de défense et de sécurité.
 
-### ÉVOLUTION DES CRÉDITS POUR 2015-2017
-
-<!-- tableau id=p010-t562 pages=10 unite="(en millions d’euros)" -->
-ÉVOLUTION DES CRÉDITS POUR 2015-2017
+<!-- tableau id=p010-t562 pages=10 -->
+- **Titre** : ÉVOLUTION DES CRÉDITS POUR 2015-2017
+- **Unité** : (en millions d’euros)
 
 |  | LFI 2014 au format 2015 (1) CP | PLF 2015 CP | 2016 CP | 2017 CP |
 | --- | --- | --- | --- | --- |
@@ -167,7 +166,7 @@ En vue de dégager des marges de manœuvre au profit de la présence sur le terr
 ### Indicateur P176.1.1 : Évolution du nombre de crimes et délits et de victimes en matière d’atteintes volontaires à l’intégrité physique (AVIP) constatés en zone police
 
 <!-- tableau id=p011-t279 pages=11 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -180,7 +179,7 @@ En vue de dégager des marges de manœuvre au profit de la présence sur le terr
 ### Indicateur P176.1.2 : Évolution du nombre de crimes et délits en matière d’atteintes aux biens (AAB) constatés en zone police
 
 <!-- tableau id=p011-t466 pages=11 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -197,7 +196,7 @@ En vue de dégager des marges de manœuvre au profit de la présence sur le terr
 ### Indicateur P176.2.1 : Taux d’élucidation ciblés
 
 <!-- tableau id=p011-t667 pages=11 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -216,7 +215,7 @@ En vue de dégager des marges de manœuvre au profit de la présence sur le terr
 ### Indicateur P176.4.1 : Nombre de tués en zone police
 
 <!-- tableau id=p012-t178 pages=12 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -230,7 +229,7 @@ En vue de dégager des marges de manœuvre au profit de la présence sur le terr
 ### Indicateur P152.1.1 : Evolution du nombre de crimes et délits et de victimes en matière d’atteintes volontaires à l’intégrité physique (AVIP) constatés en zone gendarmerie
 
 <!-- tableau id=p012-t324 pages=12 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -243,7 +242,7 @@ En vue de dégager des marges de manœuvre au profit de la présence sur le terr
 ### Indicateur P152.1.2 : Evolution du nombre de crimes et délits en matière d’atteintes aux biens (AAB) constatés en zone gendarmerie
 
 <!-- tableau id=p012-t511 pages=12 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -260,7 +259,7 @@ En vue de dégager des marges de manœuvre au profit de la présence sur le terr
 ### Indicateur P152.2.1 : Taux d’élucidation ciblés
 
 <!-- tableau id=p012-t712 pages=12 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -279,7 +278,7 @@ En vue de dégager des marges de manœuvre au profit de la présence sur le terr
 ### Indicateur P152.4.1 : Nombre de tués en zone Gendarmerie
 
 <!-- tableau id=p013-t178 pages=13 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -293,7 +292,7 @@ En vue de dégager des marges de manœuvre au profit de la présence sur le terr
 ### Indicateur P161.2.1 : Taux de disponibilité des hélicoptères par flotte en base
 
 <!-- tableau id=p013-t312 pages=13 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -307,7 +306,7 @@ En vue de dégager des marges de manœuvre au profit de la présence sur le terr
 ### Indicateur P161.1.1 : Efficacité du dispositif de protection des forêts pendant la campagne "saison feux"
 
 <!-- tableau id=p013-t467 pages=13 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -321,7 +320,7 @@ En vue de dégager des marges de manœuvre au profit de la présence sur le terr
 ### Indicateur P161.3.1 : Taux d’évolution des stocks collectés de munitions anciennes (explosive ordonnance disposal ou EOD)
 
 <!-- tableau id=p013-t622 pages=13 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -338,7 +337,7 @@ En vue de dégager des marges de manœuvre au profit de la présence sur le terr
 ### Indicateur P161.4.1 : Taux d’utilisation de la réserve nationale par les préfectures et les SDIS
 
 <!-- tableau id=p014-t178 pages=14 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -655,7 +654,7 @@ Afin de réorienter à la hausse les taux d’élucidation, la police nationale 
 ### INDICATEUR 2.2 : Lutte contre les filières
 
 <!-- tableau id=p025-t445 pages=25 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -679,7 +678,7 @@ Pour orienter à la hausse le nombre de procédures réalisées à l’encontre 
 ### INDICATEUR 2.3 : Bilan des avoirs criminels saisis
 
 <!-- tableau id=p026-t198 pages=26 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -697,7 +696,7 @@ Afin de poursuivre la hausse de la valeur des saisies d’avoirs criminels, la p
 ### INDICATEUR 2.4 : Généralisation de la police technique et scientifique
 
 <!-- tableau id=p026-t448 pages=26 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -736,7 +735,7 @@ Afin d’orienter à la hausse le taux de couverture des cambriolages et les tau
 ### INDICATEUR 2.5 : Recentrage des forces sur leur coeur de métier
 
 <!-- tableau id=p027-t223 pages=27 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -757,7 +756,7 @@ Afin d’orienter à la baisse le volume et le taux des missions périphériques
 ### INDICATEUR 2.6 : Taux d’engagement des effectifs sur le terrain
 
 <!-- tableau id=p027-t535 pages=27 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -778,7 +777,7 @@ Afin de maintenir un taux de présence en dehors des locaux gage de qualité du 
 ### INDICATEUR 2.7 : Délai moyen d’intervention de nuit
 
 <!-- tableau id=p028-t208 pages=28 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -802,7 +801,7 @@ L’indice d’engagement des forces mobiles en prévention de proximité permet
 ### INDICATEUR 3.1 : Indice d’engagement des forces mobiles en prévention de proximité
 
 <!-- tableau id=p028-t650 pages=28 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -825,7 +824,7 @@ La police nationale, en permettant la réversibilité des CRS, optimise l’empl
 ### INDICATEUR 3.2 : Nombre de jours de déplacements de longue distance
 
 <!-- tableau id=p029-t309 pages=29 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -882,7 +881,7 @@ Afin de maintenir à la baisse les accidents mortels de la circulation routière
 ### INDICATEUR 4.2 : Indice d’efficacité du dépistage d’alcoolémie sur les accidents corporels dus à l’alcool
 
 <!-- tableau id=p030-t696 pages=30 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -903,7 +902,7 @@ Afin de maintenir cet indice, la police nationale mène ou soutient des actions 
 ### INDICATEUR 4.3 : Indice d’efficacité du dépistage des stupéfiants sur les accidents corporels impliquant l’usage de stupéfiants
 
 <!-- tableau id=p031-t356 pages=31 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -921,7 +920,7 @@ Afin de maintenir cet indice, la police nationale mène ou soutient des actions 
 ### INDICATEUR 4.4 : Indice d’efficacité des opérations de contrôle de vitesse
 
 <!-- tableau id=p031-t644 pages=31 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -948,7 +947,7 @@ L’amélioration de la disponibilité des véhicules est recherchée par l’ac
 ### INDICATEUR 5.1 : Taux de disponibilité technique des véhicules
 
 <!-- tableau id=p032-t452 pages=32 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -970,10 +969,8 @@ Afin d’atteindre un taux de disponibilité des véhicules supérieur à 95 %, 
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p033-t254 pages=33 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -986,10 +983,8 @@ Afin d’atteindre un taux de disponibilité des véhicules supérieur à 95 %, 
 | Total |  | 8 718 418 488 | 720 124 382 | 182 781 011 | 41 548 168 | 9 662 872 049 | 25 295 000 |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p033-t467 pages=33 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1007,10 +1002,8 @@ Afin d’atteindre un taux de disponibilité des véhicules supérieur à 95 %, 
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p034-t255 pages=34 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1023,10 +1016,8 @@ Afin d’atteindre un taux de disponibilité des véhicules supérieur à 95 %, 
 | Total |  | 8 708 632 049 | 681 640 389 | 160 350 000 | 41 548 168 | 9 592 170 606 | 25 400 000 |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p034-t467 pages=34 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1042,10 +1033,8 @@ Afin d’atteindre un taux de disponibilité des véhicules supérieur à 95 %, 
 <!-- p. 35 -->
 <!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 176 Police nationale 35 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p035-t237 pages=35 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -1075,10 +1064,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2015 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2015. L'impact des dispositions fiscales de ce dernier sur les recettes 2015 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p036-t342 pages=36 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p036-t342 pages=36 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -1097,10 +1085,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p037-t221 pages=37 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1122,10 +1108,8 @@ L’augmentation des crédits de paiement du PLF 2015 par rapport à la LFI 2014
 <!-- p. 38 -->
 <!-- entete-page: 38 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p038-t143 pages=38 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des mesures de périmètre pour 2015 | Emplois (ETPT) › Effet des mesures de transfert pour 2015 | Emplois (ETPT) › Effet des corrections techniques pour 2015 | Emplois (ETPT) › Impact des schémas d’emploi pour 2015 | Emplois (ETPT) › Plafond demandé pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1140,10 +1124,8 @@ DÉPENSES DE PERSONNEL
 | Total | 143 606 |  | 565 | 30 | \+996 | 145 197 | 8 718 418 488 |
 <!-- /tableau -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p038-t401 pages=38 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | AE = CP |
 | --- | --- |
@@ -1178,7 +1160,7 @@ Précision méthodologique : Le tableau ci-dessus ne recense pas les mouvements 
 <!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 39 -->
 
 <!-- tableau id=p039-t152 pages=39 -->
-Le tableau ci-dessous présente l’évolution nette du schéma d’emplois en prenant les mouvements internes entre catégories d’emplois liés aux changements de corps par concours interne :
+- **Titre** : Le tableau ci-dessous présente l’évolution nette du schéma d’emplois en prenant les mouvements internes entre catégories d’emplois liés aux changements de corps par concours interne :
 
 | Catégorie d’emplois | Evolution du schéma d'emplois (en ETP) |
 | --- | --- |
@@ -1243,10 +1225,8 @@ Dans le tableau de l'évolution des emplois à périmètre constant, les 7 254 e
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p040-t468 pages=40 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2014 ETPT | PLF 2015 ETPT |
 | --- | --- | --- |
@@ -1264,10 +1244,8 @@ La catégorie « services régionaux » regroupe les services interrégionaux et
 <!-- p. 41 -->
 <!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 41 -->
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p041-t186 pages=41 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -1284,10 +1262,8 @@ La ventilation par action des ETPT du programme « Police nationale » est fond�
 
 La prévision analytique 2015 tient compte de la répartition des activités en 2013 et des objectifs assignés aux services pour 2015.
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p041-t424 pages=41 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
@@ -1330,10 +1306,8 @@ Ces trois dernières indemnités font l’objet pour la première fois d’une i
 <!-- p. 42 -->
 <!-- entete-page: 42 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p042-t135 pages=42 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (*) | Coût de sortie (*) |
 | --- | --- | --- |
@@ -1347,7 +1321,7 @@ COÛTS ENTRÉE-SORTIE
 <!-- /tableau -->
 
 <!-- tableau id=p042-t313 pages=42 -->
-(*) y compris charges sociales hors CAS Pensions. Les coûts moyens d’entrée et de sortie CAS compris sont les suivants :
+- **Titre** : (*) y compris charges sociales hors CAS Pensions. Les coûts moyens d’entrée et de sortie CAS compris sont les suivants :
 
 | Catégorie d’emploi | Coût d’entrée CAS compris | Coût de sortie CAS compris |
 | --- | --- | --- |
@@ -1361,7 +1335,7 @@ COÛTS ENTRÉE-SORTIE
 <!-- /tableau -->
 
 <!-- tableau id=p042-t461 pages=42 -->
-Les coûts moyens du programme sont les suivants :
+- **Titre** : Les coûts moyens du programme sont les suivants :
 
 | Catégorie d’emploi | Coût moyen Hors CAS | Coût moyen CAS compris |
 | --- | --- | --- |
@@ -1383,10 +1357,8 @@ Le PLF 2015 a été construit en prenant en compte une valeur du point fonction 
 <!-- p. 43 -->
 <!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 43 -->
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p043-t135 pages=43 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2015 | Coût 2015 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1408,10 +1380,8 @@ Une enveloppe de 20,88 M€ hors CAS pensions est prévue pour les mesures caté
 
 Un glissement vieillesse technicité (GVT) positif de 1,6 % a été retenu. Il représente une progression de la masse salariale hors pensions de 70,6 M€. Le GVT négatif minore la masse salariale de 51,7 M€. Le GVT solde ressort ainsi à 18,9 M€.
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p043-t504 pages=43 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2014 | PLF 2015 |
 | --- | --- | --- |
@@ -1434,10 +1404,8 @@ Les taux de contribution employeur au CAS pensions pour 2015 sont de :
 <!-- p. 44 -->
 <!-- entete-page: 44 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p044-t150 pages=44 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2015 |
 | --- | --- | --- |
@@ -1452,10 +1420,8 @@ PRESTATIONS SOCIALES
 
 Les prestations sociales et allocations diverses s’élèvent pour le programme à 43,2 M€. Dans la catégorie « Autres » figurent les allocations familiales et le complément familial, les prestations facultatives d’action sociale (qui comprennent les secours versés par les préfectures) ainsi que l’allocation temporaire d’invalidité. Les montants par catégorie indiqués sont ventilés sur la base de l’exécution 2013.
 
-### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p044-t362 pages=44 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -1531,7 +1497,9 @@ Dans le cadre de sa reprise de maîtrise d’œuvre, la composante alphanumériq
 
 L’opération de Sélestat concerne la construction d’un hôtel de police pour un montant de 15,5 M€. Cette construction de 675 m2 de surface hors œuvre nette a été livrée le 31 mars 2011. La convention cadre a été signée en 2006 et la LOA est conclue jusqu’en 2049.
 
-<!-- tableau id=p047-t582 pages=47 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+<!-- tableau id=p047-t582 pages=47 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Unité** : (en millions d’euros)
+
 |  |  | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | Autorisations d’engagement | 5,1 | 0 | 0 | 0 | 0 | 0 |  | 5,1 |
@@ -1549,7 +1517,9 @@ L’opération de Saint Louis correspond à la construction d’un hôtel de pol
 <!-- p. 48 -->
 <!-- entete-page: 48 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-<!-- tableau id=p048-t113 pages=48 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+<!-- tableau id=p048-t113 pages=48 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Unité** : (en millions d’euros)
+
 |  |  | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | Autorisations d’engagement | 5 | 0 | 0 | 0 | 0 | 0 |  | 5 |
@@ -1564,7 +1534,9 @@ L’opération de Saint Louis correspond à la construction d’un hôtel de pol
 
 L’opération de Meaux comprend la construction d’une annexe des services de la sécurité publique, pour 257 agents, et d’un cantonnement de CRS de 155 chambres. Les bâtiments, d’un coût global de 61,7 M€ TTC, de plus de 8 810 m² de surface hors œuvre nette (SHON), ont été livrés en septembre 2008. La LOA est conclue jusqu’en 2026.
 
-<!-- tableau id=p048-t321 pages=48 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+<!-- tableau id=p048-t321 pages=48 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Unité** : (en millions d’euros)
+
 |  |  | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | Autorisations d’engagement | 33,9 | 0 | 0 | 0 | 0 | 0,1 |  | 34 |
@@ -1582,7 +1554,9 @@ L’opération de Montereau, dont le coût global est de 17 M€ TTC, correspond
 <!-- p. 49 -->
 <!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 49 -->
 
-<!-- tableau id=p049-t113 pages=49 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+<!-- tableau id=p049-t113 pages=49 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Unité** : (en millions d’euros)
+
 |  |  | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | Autorisations d’engagement | 40,2 | 0 | 0 | 0 | 0 | 0,1 |  | 40,3 |
@@ -1597,7 +1571,9 @@ L’opération de Montereau, dont le coût global est de 17 M€ TTC, correspond
 
 L’opération de Saint Cyr au Mont-d’Or, d’une surface totale de 1 962 m² de SHON, comprend 50 chambres pour la partie résidence, 2 salles de 30 places (modulables) et un amphithéâtre de 50 places pour la partie formation. Le coût global est de 14,5 M€ TTC La notification du contrat est intervenue en mai 2006 et le bâtiment a été livré en avril 2008. La LOA est conclue jusqu’en 2026.
 
-<!-- tableau id=p049-t346 pages=49 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+<!-- tableau id=p049-t346 pages=49 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Unité** : (en millions d’euros)
+
 |  |  | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | Autorisations d’engagement | 8,5 | 0 | 0 | 0 | 0 | 0 |  | 8,5 |
@@ -1612,7 +1588,9 @@ L’opération de Saint Cyr au Mont-d’Or, d’une surface totale de 1 962 m² 
 
 L’opération de Mulhouse, dont le coût global est de 83,2 M€, correspond à la construction d’un hôtel de police pour 424 agents (sécurité publique et police judiciaire). La livraison de cette construction de 8.383 m2 de surface hors œuvre nette (SHON) a été effectuée le 3 octobre 2011. La convention cadre a été signée en 2006. La LOA est conclue jusqu’en 2054.
 
-<!-- tableau id=p049-t579 pages=49 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+<!-- tableau id=p049-t579 pages=49 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Unité** : (en millions d’euros)
+
 |  |  | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | Autorisations d’engagement | 24,5 | 0 | 0 | 0 | 0 | 0 |  | 24,5 |
@@ -1626,10 +1604,9 @@ L’opération de Mulhouse, dont le coût global est de 83,2 M€, correspond à
 <!-- p. 50 -->
 <!-- entete-page: 50 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p050-t153 pages=50 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p050-t153 pages=50 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur(s) financé(s) | AE PLF 2015 | CP PLF 2015 |
 | --- | --- | --- |
@@ -1645,20 +1622,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2014
-
 <!-- tableau id=p051-t196 pages=51 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2014
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2014
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | Évaluation des engagements non couverts par des paiements au 31/12/2014 |
 | --- | --- | --- | --- | --- |
 | 764 056 847 |  | 994 434 232 | 953 927 160 | 804 563 919 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p051-t313 pages=51 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2014 | CP 2015 › CP demandés sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP au-delà de 2017 sur AE antérieures à 2015 |
 | --- | --- | --- | --- | --- |
@@ -1671,10 +1644,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2014
 | Totaux | 1 003 768 847 | 184 000 000 | 83 548 107 | 502 995 526 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
-
 <!-- tableau id=p051-t531 pages=51 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
 | CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
@@ -1691,7 +1662,7 @@ Le solde des engagements non couverts par des CP au 31/12/2014 est calculé comm
 ### ACTION n° 01 Ordre public et protection de la souveraineté
 
 <!-- tableau id=p052-t213 pages=52 -->
-11,9 %
+- **Titre** : 11,9 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -1719,7 +1690,7 @@ L’action « ordre public et protection de la souveraineté » rassemble les ac
 ### ACTION n° 02 Sécurité et paix publiques
 
 <!-- tableau id=p053-t159 pages=53 -->
-32 %
+- **Titre** : 32 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -1744,7 +1715,7 @@ L’action 2 “ Sécurité et paix publiques ” regroupe 51 487 ETPT sur des f
 - 4 621 ETPT pour les CRS. Cette répartition indicative des effectifs est issue des données restituées par la main courante informatisée en ce qui concerne la sécurité publique et la préfecture de police et sur la base de données du système WinSG s’agissant des CRS. ACTION n° 03 Sécurité routière
 
 <!-- tableau id=p053-t574 pages=53 -->
-5,2 %
+- **Titre** : 5,2 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -1772,7 +1743,7 @@ L’action 3 “ Sécurité routière ” regroupe 8 342 ETPT. Ces effectifs son
 - 1 924 ETPT des CRS. Cette répartition indicative des effectifs est issue des données restituées par la main courante informatisée en ce qui concerne la sécurité publique et la préfecture de police et des données du système WinSG s’agissant des CRS. ACTION n° 04 Police des étrangers et sûreté des transports internationaux
 
 <!-- tableau id=p054-t354 pages=54 -->
-6,7 %
+- **Titre** : 6,7 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -1790,7 +1761,7 @@ L’action 4 “Police des étrangers et sûreté des transports internationaux 
 ### ACTION n° 05 Missions de police judiciaire et concours à la justice
 
 <!-- tableau id=p055-t159 pages=55 -->
-25,5 %
+- **Titre** : 25,5 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -1805,7 +1776,7 @@ L’action « missions de police judiciaire et concours à la justice » rassemb
 L’action 5 “ Missions de police judiciaire et concours à la justice ” regroupe 40 995 ETPT sur des missions d'investigations, d'enquêtes et de recherche, de coopération internationale en matière judiciaire et de police technique et scientifique. Par convention, la totalité des effectifs de la direction centrale de la police judiciaire (DCPJ) et de la direction de la police judiciaire de la préfecture de police sont affectés à cette action. Une partie des effectifs de la direction centrale de la sécurité publique (DCSP), de la direction de la police urbaine de proximité et de la direction de l'ordre public et de la circulation contribue également à cette action, sur la base des restitutions de la main courante informatisée. Figurent également sur cette action, les effectifs affectés à l'Institut national de police scientifique (INPS), établissement public administratif créé en 2005 et érigé en opérateur. ACTION n° 06 Commandement, ressources humaines et logistique
 
 <!-- tableau id=p055-t619 pages=55 -->
-18,8 %
+- **Titre** : 18,8 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -1979,10 +1950,9 @@ Au total, 25,3 M€ devraient être perçus au cours de l’exercice 2015 sur le
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p063-t216 pages=63 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p063-t216 pages=63 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | PLF 2015 › Autorisations d’engagement |
 | --- | --- | --- | --- |
@@ -1998,10 +1968,8 @@ Crédits de paiement
 
 31 724 CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p063-t410 pages=63 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT rémunérés par ce programme | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2014 › ETPT rémunérés par ce programme | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2015 › ETPT rémunérés par ce programme | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › sous l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › hors l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2016,10 +1984,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 
 (1)  La réalisation 2013 reprend la présentation du RAP 2013. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p063-t614 pages=63 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -2129,10 +2095,9 @@ Le maintien actuel de deux sites ne permettra pas de dégager des économies sub
 
 Par ailleurs, l’ENSP entend développer ses recettes par une progression annuelle des recettes propres de formation. La cohérence du dispositif de formation des commissaires et des officiers ainsi que les efforts budgétaires renforceront le positionnement de l’ENSP dans le réseau des écoles de service public (RESP) ainsi que sur la scène européenne notamment dans le cadre du partenariat avec le collège européen de police (CEPOL).
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p066-t258 pages=66 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p066-t258 pages=66 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2144,7 +2109,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET PRÉVISIONNEL 2014 DE L’OPÉRATEUR
 
 <!-- tableau id=p066-t411 pages=66 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2013 (1) | Budget prévisionnel 2014 | Produits | Compte financier 2013 (1) | Budget prévisionnel 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -2161,7 +2126,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p066-t601 pages=66 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2013 (1) | Budget prévisionnel 2014 | Ressources | Compte financier 2013 (1) | Budget prévisionnel 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -2179,7 +2144,7 @@ Tableau de financement abrégé (en milliers d’euros)
 <!-- entete-page: PLF 2015 OPÉRATEURS Programme n° 176 Police nationale 67 -->
 
 <!-- tableau id=p067-t144 pages=67 -->
-Cette réduction s'explique notamment par les mesures nouvelles suivantes :
+- **Titre** : Cette réduction s'explique notamment par les mesures nouvelles suivantes :
 
 | Masse salariale. › En conséquence de l'externalisation des missions de garde et de surveillance au 1er janvier 2015, la masse salariale pour 2015 se trouvera diminuée de : › Glissement vieillesse technicité au titre de 2015 | - 1, 716 M€ › - 1, 966 M€ › \+ 0, 250 M€ |
 | --- | --- |
@@ -2190,18 +2155,17 @@ Cette réduction s'explique notamment par les mesures nouvelles suivantes :
 
 ### DÉPENSES 2014 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p067-t344 pages=67 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p067-t344 pages=67 -->
+- **Titre** : Avertissement : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 |  | 19 604 | 4 040 |  | 802 | 24 446 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p067-t430 pages=67 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2013 (1) › ETP | Réalisation 2013 (1) › ETPT | LFI 2014 (2) › ETP | LFI 2014 (2) › ETPT | PLF 2015 › ETPT |
 | --- | --- | --- | --- | --- | --- |
@@ -2246,10 +2210,9 @@ Dans le cadre de la circulaire du Premier ministre du 26 mars 2010 relative au p
 
 Parallèlement à cette déclinaison de la gouvernance des opérateurs, l’INPS a réorganisé ses laboratoires pour la prise en compte de domaines à faible sollicitation, en déterminant des "pôles uniques" permettant de rationaliser les équipements et de maintenir les savoir-faire. La réduction des frais de fonctionnement et la meilleure allocation des ressources sont intégrées dans le fonctionnement quotidien de l’Institut qui a, depuis 2011, considérablement réduit ses coûts moyens par dossier pour tenter, à budget constant, d’augmenter son activité en fonction de la demande des services enquêteurs et des magistrats. C’est dans le domaine de la biologie génétique, activité à la fois la plus coûteuse et générant la majorité des sollicitations, que les efforts d’optimisation des dépenses ont prioritairement porté. En traces génétiques, la mise au point d’un nouveau protocole d’extraction avec recours à un kit moins onéreux a permis de ramener le coût moyen d’analyse d’un prélèvement de 24 à 20 €. Dans le domaine des analyses « individus » l’optimisation de l’utilisation des réactifs a apporté des gains de production de 40 centimes par carte FTA analysée soit 12,10 € par carte au lieu de 12,50 €.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p069-t329 pages=69 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p069-t329 pages=69 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2261,7 +2224,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET PRÉVISIONNEL 2014 DE L’OPÉRATEUR
 
 <!-- tableau id=p069-t482 pages=69 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2013 (1) | Budget prévisionnel 2014 | Produits | Compte financier 2013 (1) | Budget prévisionnel 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -2278,7 +2241,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p069-t672 pages=69 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2013 (1) | Budget prévisionnel 2014 | Ressources | Compte financier 2013 (1) | Budget prévisionnel 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -2297,18 +2260,17 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2014 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p070-t208 pages=70 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p070-t208 pages=70 -->
+- **Titre** : Avertissement : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 |  |  | 10 936 |  | 800 | 11 736 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p070-t294 pages=70 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2013 (1) › ETP | Réalisation 2013 (1) › ETPT | LFI 2014 (2) › ETP | LFI 2014 (2) › ETPT | PLF 2015 › ETPT |
 | --- | --- | --- | --- | --- | --- |
@@ -2372,10 +2334,9 @@ A l’intérieur du programme, les déversements internes sont matérialisés pa
 <!-- p. 72 -->
 <!-- entete-page: 72 Police nationale Programme n° 176 ANALYSE DES COÛTS PLF 2015 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
-<!-- tableau id=p072-t157 pages=72 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+<!-- tableau id=p072-t157 pages=72 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2387,10 +2348,12 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 | 06 - Commandement, ressources humaines et logistique | 1 871 264 | -1 864 426 | -6 838 | 0 | -100 % |
 | Total | 9 722 187 | 0 | \+277 297 | 9 999 484 | \+2,9 % |
 
-* Les données de ventilation sont alimentées par CHORUS.
+- **Note** : * Les données de ventilation sont alimentées par CHORUS.
 <!-- /tableau -->
 
-<!-- tableau id=p072-t361 pages=72 unite="(en milliers d’euros)" -->
+<!-- tableau id=p072-t361 pages=72 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) ou en provenance des programmes partenaires contributeurs (−) | -277 297 |
@@ -2405,10 +2368,8 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 
 ### OBSERVATIONS
 
-### INTERDÉPENDANCES DU PROGRAMME MIXTE (ÉMETTEUR/RÉCEPTEUR)
-
 <!-- tableau id=p072-t581 pages=72 -->
-INTERDÉPENDANCES DU PROGRAMME MIXTE (ÉMETTEUR/RÉCEPTEUR)
+- **Titre** : INTERDÉPENDANCES DU PROGRAMME MIXTE (ÉMETTEUR/RÉCEPTEUR)
 
 |  |  |
 | --- | --- |
@@ -2417,10 +2378,8 @@ INTERDÉPENDANCES DU PROGRAMME MIXTE (ÉMETTEUR/RÉCEPTEUR)
 | Programmes partenaires d’autres ministères | OUI |
 <!-- /tableau -->
 
-### OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
-
 <!-- tableau id=p072-t666 pages=72 -->
-OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
+- **Titre** : OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
 
 | Objet | Nombre | Observation |
 | --- | --- | --- |
@@ -2735,7 +2694,7 @@ Les prévisions et la cible ont été déterminées en tenant compte des orienta
 ### INDICATEUR 2.2 : Lutte contre les filières
 
 <!-- tableau id=p084-t568 pages=84 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2765,7 +2724,7 @@ Les prévisions et la cible ont été déterminées en tenant compte des orienta
 ### INDICATEUR 2.3 : Bilan des avoirs criminels saisis
 
 <!-- tableau id=p085-t321 pages=85 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2783,7 +2742,7 @@ Les prévisions et la cible ont été déterminées en tenant compte des orienta
 ### INDICATEUR 2.4 : Généralisation de la police technique et scientifique
 
 <!-- tableau id=p085-t595 pages=85 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2814,7 +2773,7 @@ Afin d’orienter à la hausse le taux de couverture des cambriolages et les tau
 ### INDICATEUR 2.5 : Recentrage des forces sur le coeur de métier
 
 <!-- tableau id=p086-t298 pages=86 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2837,7 +2796,7 @@ Les prévisions et la cible ont été déterminées en tenant compte des orienta
 ### INDICATEUR 2.6 : Taux d’engagement des effectifs sur le terrain
 
 <!-- tableau id=p086-t675 pages=86 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2864,7 +2823,7 @@ Les prévisions et la cible ont été déterminées en tenant compte des orienta
 ### INDICATEUR 2.7 : Délai moyen d’intervention de nuit
 
 <!-- tableau id=p087-t314 pages=87 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2905,7 +2864,7 @@ L’indicateur 3.2 « nombre de jours de déplacements de longue distance » mes
 ### INDICATEUR 3.1 : Indice d’engagement des forces mobiles en prévention de proximité
 
 <!-- tableau id=p088-t380 pages=88 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2929,7 +2888,7 @@ Les prévisions et la cible ont été déterminées en tenant compte des résult
 ### INDICATEUR 3.2 : Nombre de jours de déplacements de longue distance
 
 <!-- tableau id=p088-t732 pages=88 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3011,7 +2970,7 @@ Les prévisions et la cible ont été déterminées en tenant compte des orienta
 ### INDICATEUR 4.2 : Indice d’efficacité du dépistage d’alcoolémie sur les accidents corporels dus à l’alcool
 
 <!-- tableau id=p090-t592 pages=90 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3036,7 +2995,7 @@ Les prévisions et la cible ont été déterminées en tenant compte des orienta
 ### INDICATEUR 4.3 : Indice d’efficacité du dépistage des stupéfiants sur les accidents corporels impliquant l’usage de stupéfiants
 
 <!-- tableau id=p091-t271 pages=91 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3058,7 +3017,7 @@ Les prévisions et la cible ont été déterminées en tenant compte des orienta
 ### INDICATEUR 4.4 : Indice d’efficacité des opérations de contrôle de vitesse
 
 <!-- tableau id=p091-t596 pages=91 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3081,7 +3040,7 @@ Cet objectif vise à maintenir la capacité opérationnelle des unités en tiran
 ### INDICATEUR 5.1 : Taux de disponibilité technique des véhicules
 
 <!-- tableau id=p092-t549 pages=92 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3120,7 +3079,7 @@ Afin de contenir la baisse du taux de disponibilité des véhicules liée au vie
 ### INDICATEUR 5.2 : Taux de vacance moyen des logements
 
 <!-- tableau id=p093-t225 pages=93 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3146,7 +3105,7 @@ Les prévisions et la cible ont été déterminées en tenant compte des résult
 ### INDICATEUR 5.3 : Evolution du coût global des loyers hors caserne
 
 <!-- tableau id=p093-t564 pages=93 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3191,7 +3150,7 @@ La loi du 3 août 2009 relative à la gendarmerie nationale rappelle son statut 
 ### INDICATEUR 6.1 : Taux d’engagement des unités dans les missions militaires
 
 <!-- tableau id=p094-t731 pages=94 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3214,7 +3173,7 @@ Les prévisions et la cible ont été déterminées en tenant compte des résult
 ### INDICATEUR 6.2 : Nombre de jours OPEX
 
 <!-- tableau id=p095-t374 pages=95 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3246,10 +3205,8 @@ Les prévisions et la cible ont été déterminées en tenant compte des résult
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p096-t254 pages=96 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3261,10 +3218,8 @@ Les prévisions et la cible ont été déterminées en tenant compte des résult
 | Total |  | 6 848 898 820 | 1 093 183 535 | 129 618 412 | 6 000 000 | 8 077 700 767 | 37 585 637 |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p096-t438 pages=96 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3281,10 +3236,8 @@ Les prévisions et la cible ont été déterminées en tenant compte des résult
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p097-t255 pages=97 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3296,10 +3249,8 @@ Les prévisions et la cible ont été déterminées en tenant compte des résult
 | Total |  | 6 816 550 374 | 1 074 387 974 | 53 921 416 | 6 000 000 | 7 950 859 764 | 33 566 904 |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p097-t438 pages=97 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3314,10 +3265,8 @@ Les prévisions et la cible ont été déterminées en tenant compte des résult
 <!-- p. 98 -->
 <!-- entete-page: 98 Gendarmerie nationale Programme n° 152 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p098-t237 pages=98 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -3345,10 +3294,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2015 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2015. L'impact des dispositions fiscales de ce dernier sur les recettes 2015 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT (2)
-
-<!-- tableau id=p099-t342 pages=99 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
+<!-- tableau id=p099-t342 pages=99 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -3373,10 +3321,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p100-t221 pages=100 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3411,10 +3357,8 @@ Pour réhabiliter le parc immobilier de la gendarmerie nationale, malgré un con
 <!-- p. 101 -->
 <!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 101 -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p101-t143 pages=101 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des mesures de périmètre pour 2015 | Emplois (ETPT) › Effet des mesures de transfert pour 2015 | Emplois (ETPT) › Effet des corrections techniques pour 2015 | Emplois (ETPT) › Impact des schémas d’emploi pour 2015 | Emplois (ETPT) › Plafond demandé pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3428,10 +3372,8 @@ DÉPENSES DE PERSONNEL
 | Total | 97 167 |  | -117 | 3 | \+162 | 97 215 | 6 848 898 820 |
 <!-- /tableau -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p101-t348 pages=101 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | AE = CP |
 | --- | --- |
@@ -3441,10 +3383,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 | Prestations sociales et allocations diverses | 20 350 001 |
 <!-- /tableau -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p101-t483 pages=101 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p101-t483 pages=101 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3507,10 +3448,8 @@ Par rapport à 2014, le plafond d’emplois fait l’objet d’une augmentation 
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p103-t162 pages=103 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2014 ETPT | PLF 2015 ETPT |
 | --- | --- | --- |
@@ -3537,10 +3476,8 @@ Dans la ligne « Autres » figurent notamment les emplois :
 
 - des forces aériennes de la gendarmerie : 472 ETPT. Cette répartition par action repose, d’une part, sur la ventilation dans leur totalité des unités à dominantes (ex : section de recherche) et d’autre part, sur la ventilation proportionnelle à la clé des statistiques d’activités pour les unités polyvalentes, comme des brigades territoriales.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p103-t495 pages=103 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -3592,10 +3529,8 @@ La ligne « Autres variations des dépenses de personnel » comprend notamment l
 
 Le surcoût de rémunérations liées aux opérations extérieures (OPEX) fait l’objet d’une provision de 11 M€ hors CAS pensions.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p104-t429 pages=104 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (*) | Coût de sortie (*) |
 | --- | --- | --- |
@@ -3619,10 +3554,8 @@ Personnels militaires Le coût moyen (hors CAS pensions) des personnels militair
 
 Un montant de 2,4 M€ est prévu au titre de l’indemnité dite de garantie individuelle de pouvoir d’achat (GIPA) prévue par le décret n° 2009-539 du 6 juin 2009.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p105-t401 pages=105 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2015 | Coût 2015 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3651,10 +3584,8 @@ Le GVT positif est déterminé par comparaison de la masse salariale des présen
 <!-- p. 106 -->
 <!-- entete-page: 106 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p106-t150 pages=106 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2014 | PLF 2015 |
 | --- | --- | --- |
@@ -3672,10 +3603,8 @@ La contribution employeur au fonds nationale d’aide au logement est de 10,7 M�
 
 La cotisation auprès de la CNAF représente 5,25 % de la solde, des traitements de la métropole et de la nouvelle bonification indiciaire (NBI). Le montant prévu est de 112,3 M€ pour les personnels titulaires et non titulaires du programme.
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p106-t388 pages=106 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2015 |
 | --- | --- | --- |
@@ -3728,8 +3657,9 @@ Durée du contrat : 30 ans à compter de la mise à disposition du bien immobili
 
 Partenaire : CENTOR 36 SNC
 
-<!-- tableau id=p108-t456 pages=108 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
-Modification du contrat : le contrat n’a pas été modifié depuis sa signature.
+<!-- tableau id=p108-t456 pages=108 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Titre** : Modification du contrat : le contrat n’a pas été modifié depuis sa signature.
+- **Unité** : (en millions d’euros)
 
 |  |  | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3760,7 +3690,9 @@ Modification du contrat  le contrat n’a pas été modifié depuis sa signature
 <!-- p. 109 -->
 <!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 109 -->
 
-<!-- tableau id=p109-t113 pages=109 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
+<!-- tableau id=p109-t113 pages=109 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Unité** : (en millions d’euros)
+
 |  |  | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | Autorisations d’engagement | 36,6 | 0 | 0 | 0 | 0 | 2,5 |  | 39,1 |
@@ -3785,8 +3717,9 @@ Durée du contrat : 30 ans à compter de la mise à disposition du bien immobili
 
 Partenaire : SAS CLAUDE DECAEN
 
-<!-- tableau id=p109-t479 pages=109 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
-Modification du contrat   Le contrat n’a pas été modifié depuis sa signature.
+<!-- tableau id=p109-t479 pages=109 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Titre** : Modification du contrat   Le contrat n’a pas été modifié depuis sa signature.
+- **Unité** : (en millions d’euros)
 
 |  |  | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3817,8 +3750,9 @@ Durée du contrat : 30 ans à compter de la mise à disposition du bien immobili
 
 Partenaire : SATHONAY CAMP SEVICES SAS
 
-<!-- tableau id=p110-t198 pages=110 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
-Modification du contrat   Le contrat n’a pas été modifié depuis sa signature.
+<!-- tableau id=p110-t198 pages=110 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Titre** : Modification du contrat   Le contrat n’a pas été modifié depuis sa signature.
+- **Unité** : (en millions d’euros)
 
 |  |  | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3844,8 +3778,9 @@ Durée du contrat : 30 ans à compter de la mise à disposition du bien immobili
 
 ### Partenaire : SAS AUREA
 
-<!-- tableau id=p110-t605 pages=110 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
-Modification du contrat : le contrat n’a pas été modifié depuis sa signature.
+<!-- tableau id=p110-t605 pages=110 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Titre** : Modification du contrat : le contrat n’a pas été modifié depuis sa signature.
+- **Unité** : (en millions d’euros)
 
 |  |  | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3874,8 +3809,9 @@ Durée du contrat : 30 ans à compter de la mise à disposition du bien immobili
 
 Partenaire : SA HLM ERILIA
 
-<!-- tableau id=p111-t362 pages=111 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
-Modification du contrat   le contrat n’a pas été modifié depuis sa signature.
+<!-- tableau id=p111-t362 pages=111 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Titre** : Modification du contrat   le contrat n’a pas été modifié depuis sa signature.
+- **Unité** : (en millions d’euros)
 
 |  |  | 2013 et avant | 2014 | 2015 | 2016 | 2017 | 2018 et après | Total |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3890,20 +3826,16 @@ Modification du contrat   le contrat n’a pas été modifié depuis sa signatur
 <!-- p. 112 -->
 <!-- entete-page: 112 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p112-t170 pages=112 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Évaluation des engagements non couverts par des paiements au 31/12/2014 |
 | --- | --- | --- | --- | --- |
 | 659 625 888 |  | 1 175 450 876 | 1 227 282 613 | 602 691 378 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p112-t313 pages=112 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2014 | CP 2015 › CP demandés sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP au-delà de 2017 sur AE antérieures à 2015 |
 | --- | --- | --- | --- | --- |
@@ -3916,10 +3848,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Totaux | 1 250 240 184 | 197 649 938 | 32 856 286 | 388 332 554 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
-
 <!-- tableau id=p112-t535 pages=112 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
 | CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
@@ -3938,7 +3868,7 @@ Fin 2015, 219,5 M€ AE ouvertes en 2015 ne seront pas couvertes par des CP : le
 ### ACTION n° 01 Ordre et sécurité publics
 
 <!-- tableau id=p113-t213 pages=113 -->
-39,5 %
+- **Titre** : 39,5 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -3949,7 +3879,7 @@ Fin 2015, 219,5 M€ AE ouvertes en 2015 ne seront pas couvertes par des CP : le
 ### ACTION n° 02 Sécurité routière
 
 <!-- tableau id=p113-t332 pages=113 -->
-9,5 %
+- **Titre** : 9,5 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -3960,7 +3890,7 @@ Fin 2015, 219,5 M€ AE ouvertes en 2015 ne seront pas couvertes par des CP : le
 ### ACTION n° 03 Missions de police judiciaire et concours à la justice
 
 <!-- tableau id=p113-t452 pages=113 -->
-22 %
+- **Titre** : 22 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -3971,7 +3901,7 @@ Fin 2015, 219,5 M€ AE ouvertes en 2015 ne seront pas couvertes par des CP : le
 ### ACTION n° 04 Commandement, ressources humaines et logistique
 
 <!-- tableau id=p113-t571 pages=113 -->
-27 %
+- **Titre** : 27 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -3984,10 +3914,8 @@ L’action 04 comprend l’ensemble des fonctions de commandement et de soutien 
 <!-- p. 114 -->
 <!-- entete-page: 114 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p114-t149 pages=114 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4154,7 +4082,7 @@ En application du décret n° 93-130 du 28 janvier 1993, une subvention d'invest
 Au total, 37,6 M€ devraient être perçus au cours de l’exercice 2015 sur les fonds de concours et attributions de produits du programme 152. Ces abondements concernent différents domaines : - cofinancement par le fonds frontières extérieures (FFE) des opérations de lutte contre l'immigration irrégulière menées par la gendarmerie nationale (0,08 M€ AE/CP) ; - participation financière d’EDF dans le cadre de la promotion et la maîtrise de l'énergie (0,4 M€ AE/CP) ; - remboursement des prestations de services d'ordre et de relations publiques (5,3 M€ AE/CP) ; - cessions de véhicules aux domaines (2 M€ AE/CP) - rémunération de prestations (EDF, SNCF, Banque de France… / 29,3 M€ AE/CP) - instruction de stagiaires étrangers (0,5 M€ AE/CP). ACTION n° 05 Exercice des missions militaires
 
 <!-- tableau id=p119-t320 pages=119 -->
-1,9 %
+- **Titre** : 1,9 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -4173,10 +4101,8 @@ Sont reconstitués en comptabilité d’analyse des coûts (CAC) les crédits pr
 
 ### INTÉRIEUR DÉFENSE
 
-### MISSION SÉCURITÉS MISSION DÉFENSE
-
 <!-- tableau id=p120-t331 pages=120 -->
-MISSION SÉCURITÉS MISSION DÉFENSE
+- **Titre** : MISSION SÉCURITÉS MISSION DÉFENSE
 
 |  |
 | --- |
@@ -4198,10 +4124,8 @@ Gendarmerie nationale
 
 5- Exercice des missions militaires
 
-### ÉCONOMIE ET FINANCES
-
 <!-- tableau id=p120-t488 pages=120 -->
-ÉCONOMIE ET FINANCES
+- **Titre** : ÉCONOMIE ET FINANCES
 
 |  |
 | --- |
@@ -4226,10 +4150,9 @@ La flèche rouge épaisse « entrante » formalise ici les déversements dont b�
 <!-- p. 121 -->
 <!-- entete-page: PLF 2015 ANALYSE DES COÛTS Programme n° 152 Gendarmerie nationale 121 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
-<!-- tableau id=p121-t157 pages=121 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+<!-- tableau id=p121-t157 pages=121 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -4240,10 +4163,12 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 | 05 - Exercice des missions militaires | 156 640 | \+58 704 | \+5 429 | 220 773 | \+40,9 % |
 | Total | 8 099 139 | 0 | \+184 892 | 8 284 031 | \+2,3 % |
 
-* Les données de ventilation sont alimentées par CHORUS.
+- **Note** : * Les données de ventilation sont alimentées par CHORUS.
 <!-- /tableau -->
 
-<!-- tableau id=p121-t332 pages=121 unite="(en milliers d’euros)" -->
+<!-- tableau id=p121-t332 pages=121 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) | -184 892 |
@@ -4259,10 +4184,8 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 
 ### OBSERVATIONS
 
-### INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
-
 <!-- tableau id=p121-t553 pages=121 -->
-INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
+- **Titre** : INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 
 |  |  |
 | --- | --- |
@@ -4271,10 +4194,8 @@ INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 | Programmes partenaires d’autres ministères | OUI |
 <!-- /tableau -->
 
-### OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
-
 <!-- tableau id=p121-t637 pages=121 -->
-OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
+- **Titre** : OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
 
 | Objet | Nombre | Observation |
 | --- | --- | --- |
@@ -4381,7 +4302,7 @@ Cet objectif traduit la performance globale de la politique de sécurité routi�
 ### INDICATEUR 1.1 : Nombre annuel des tués (France métropolitaine et départements d’outre-mer)
 
 <!-- tableau id=p126-t428 pages=126 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4431,7 +4352,7 @@ L'objectif est également d’augmenter le taux de réussite des candidats dès 
 ### INDICATEUR 2.1 : Délai d’attente moyen annuel pour un candidat entre sa première et sa deuxième présentation à l’examen pratique du permis de conduire B (du point de vue de l’usager) (nouvel indicateur)
 
 <!-- tableau id=p127-t364 pages=127 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4468,7 +4389,7 @@ La réduction des délais de passage du permis de conduire B constitue l’un de
 ### INDICATEUR 2.2 : Coût unitaire d’obtention du permis de conduire pour l’administration relevant du ministère chargé de la sécurité routière
 
 <!-- tableau id=p128-t160 pages=128 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4490,7 +4411,7 @@ Le coût total intègre la masse salariale (hors postes vacants) correspondant a
 Le nombre de permis inclut les permis moto, poids lourds et permis B délivrés suite aux examens pratiques.
 
 <!-- tableau id=p128-t379 pages=128 -->
-Le tableau ci-dessous présente les valeurs connues et prévisionnelles permettant le calcul de l’indicateur 2.2 « hors postes vacants » :
+- **Titre** : Le tableau ci-dessous présente les valeurs connues et prévisionnelles permettant le calcul de l’indicateur 2.2 « hors postes vacants » :
 
 |  | Intitulé | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4522,7 +4443,7 @@ Les quatre variables de cet indicateur sont les suivantes :
 ### INDICATEUR 2.3 : Taux de conducteurs novices parmi les conducteurs impliqués dans un accident corporel
 
 <!-- tableau id=p129-t148 pages=129 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4554,10 +4475,8 @@ Les mesures engagées dans le cadre de la réforme du permis de conduire, notamm
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p130-t254 pages=130 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4567,10 +4486,8 @@ Les mesures engagées dans le cadre de la réforme du permis de conduire, notamm
 | Total |  | 30 636 000 | 3 300 000 | 10 908 000 | 44 844 000 | 100 000 |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p130-t421 pages=130 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4585,10 +4502,8 @@ Les mesures engagées dans le cadre de la réforme du permis de conduire, notamm
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p131-t255 pages=131 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4598,10 +4513,8 @@ Les mesures engagées dans le cadre de la réforme du permis de conduire, notamm
 | Total |  | 31 250 713 | 3 800 000 | 12 655 500 | 47 706 213 |  |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p131-t421 pages=131 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4614,10 +4527,8 @@ Les mesures engagées dans le cadre de la réforme du permis de conduire, notamm
 <!-- p. 132 -->
 <!-- entete-page: 132 Sécurité et éducation routières Programme n° 207 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p132-t237 pages=132 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -4641,10 +4552,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p133-t221 pages=133 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4656,10 +4565,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### MODIFICATIONS DE MAQUETTE
-
 <!-- tableau id=p133-t437 pages=133 -->
-MODIFICATIONS DE MAQUETTE
+- **Titre** : MODIFICATIONS DE MAQUETTE
 
 | Programmes 2014 | LFI 2014 non retraitée › Autorisations d’engagement | LFI 2014 non retraitée › Crédits de paiement | LFI 2014 retraitée › Autorisations d’engagement | LFI 2014 retraitée › Crédits de paiement | Programmes 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -4672,20 +4579,16 @@ A l’occasion du rattachement de la politique de sécurité et d’éducation r
 <!-- p. 134 -->
 <!-- entete-page: 134 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p134-t170 pages=134 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Évaluation des engagements non couverts par des paiements au 31/12/2014 |
 | --- | --- | --- | --- | --- |
 | 8 120 384 |  | 47 776 843 | 46 793 316 | 9 103 911 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p134-t313 pages=134 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2014 | CP 2015 › CP demandés sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP au-delà de 2017 sur AE antérieures à 2015 |
 | --- | --- | --- | --- | --- |
@@ -4698,10 +4601,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Totaux | 44 944 000 | 9 103 911 | 0 | 0 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
-
 <!-- tableau id=p134-t535 pages=134 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
 | CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
@@ -4718,7 +4619,7 @@ Les restes à payer au 31/12/2014 seront intégralement réglés en 2015. Ces en
 ### ACTION n° 01 Observation, prospective, réglementation et soutien au programme
 
 <!-- tableau id=p135-t213 pages=135 -->
-7,4 %
+- **Titre** : 7,4 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -4796,7 +4697,7 @@ La DSCR confie à des partenaires publics et privés la conduite d’études per
 ### ACTION n° 02 Démarches interministérielles et communication
 
 <!-- tableau id=p137-t183 pages=137 -->
-44,5 %
+- **Titre** : 44,5 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -4880,7 +4781,7 @@ La DSCR prévoit de subventionner en 2015 entre 30 et 40 associations œuvrant e
 La DSCR contribuera en 2015 au financement du FIPD à hauteur de 0,95 M€. Cette contribution doit permettre au FIPD de développer les actions menées par le tissu associatif visant à prévenir la délinquance, notamment routière. ACTION n° 03 Éducation routière
 
 <!-- tableau id=p139-t587 pages=139 -->
-48,1 %
+- **Titre** : 48,1 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -4979,7 +4880,7 @@ Ce dispositif permet aux jeunes de 16 à 25 ans d’étaler le coût de leur for
 Dans le cadre de la réforme du permis de conduire annoncée le 13 juin 2014, l’État a décidé d’accentuer son effort sur ce dispositif en l’ouvrant aux candidats ayant subi un échec à l’examen et en créant un prêt de « complément » de 300 €, éventuellement cumulable avec les montants des quatre tranches existantes (600, 800, 1 000 et 1 200 €). Ces deux mesures, qui devraient être effectives à l’automne 2014, auront un impact sur le nombre de dossiers financés et sur la répartition entre tranche de prêts par rapport aux précédents exercices. L’objectif, pour l’exercice 2015, est de financer 23 750 prêts par trimestre, soit 95 000 prêts par an, dont 1 000 cautionnés par l’État. Paiement des intérêts aux organismes bancaires : 4,95 M€ en AE et en CP Sur la base de cet objectif et d’une hypothèse d’un taux de référence (emprunts d’État à 2 ans) à 0,75 % sur l’année 2015, le budget prévisionnel destiné au paiement des intérêts est de 4,95 M€. Cautionnement des prêts par l’État : 0,1 M€ en AE et en CP Pour les jeunes exclus du crédit bancaire et inscrits dans une démarche de formation ou d’accès à l’emploi, l’État prend également en charge le cautionnement du prêt « Permis à un euro par jour ». Ce cautionnement est assuré par la Caisse des dépôts et consignations (CDC) à travers le fonds de cohésion sociale. Une dotation annuelle est versée à la CDC afin de couvrir :
 
 <!-- tableau id=p142-t276 pages=142 -->
-T4 2014 T1 2015 T2 2015 T3 2015 TOTAL 2015
+- **Titre** : T4 2014 T1 2015 T2 2015 T3 2015 TOTAL 2015
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -5054,7 +4955,9 @@ A l’intérieur du programme, les déversements internes sont matérialisés pa
 
 Premier ministre et 309 « Entretien des bâtiments de l’État » du ministère de l’économie et des finances, concourent à l’action du programme 207. PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-<!-- tableau id=p144-t206 pages=144 unite="(en milliers d’euros)" -->
+<!-- tableau id=p144-t206 pages=144 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Observation, prospective, réglementation et soutien au programme | 3 304 | -66 245 | \+69 640 | 6 699 | \+102,7 % |
@@ -5062,10 +4965,12 @@ Premier ministre et 309 « Entretien des bâtiments de l’État » du ministèr
 | 03 - Éducation routière | 21 572 | \+63 295 | \+89 803 | 174 670 | \+709,7 % |
 | Total | 44 944 | 0 | \+182 238 | 227 182 | \+405,5 % |
 
-* Les données de ventilation sont alimentées par CHORUS.
+- **Note** : * Les données de ventilation sont alimentées par CHORUS.
 <!-- /tableau -->
 
-<!-- tableau id=p144-t356 pages=144 unite="(en milliers d’euros)" -->
+<!-- tableau id=p144-t356 pages=144 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) ou en provenance des programmes partenaires contributeurs (−) | -182 238 |
@@ -5081,10 +4986,8 @@ Premier ministre et 309 « Entretien des bâtiments de l’État » du ministèr
 
 ### OBSERVATIONS
 
-### INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
-
 <!-- tableau id=p144-t598 pages=144 -->
-INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
+- **Titre** : INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 
 |  |  |
 | --- | --- |
@@ -5093,10 +4996,8 @@ INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 | Programmes partenaires d’autres ministères | OUI |
 <!-- /tableau -->
 
-### OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
-
 <!-- tableau id=p144-t683 pages=144 -->
-OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
+- **Titre** : OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
 
 | Objet | Nombre | Observation |
 | --- | --- | --- |
@@ -5242,7 +5143,7 @@ La valeur de 96 % de feux ne dépassant pas 5 hectares correspond à un niveau s
 ### INDICATEUR 1.2 : Rapport entre les dépenses de maintenance non programmées et les dépenses totales programmées du marché de maintenance
 
 <!-- tableau id=p152-t262 pages=152 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5303,7 +5204,7 @@ La disponibilité à hauteur de 95 % des hélicoptères en base sur l’année c
 ### INDICATEUR 2.2 : Rapport entre le nombre de missions médicalisées et le nombre total de missions de secours
 
 <!-- tableau id=p153-t401 pages=153 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5358,7 +5259,7 @@ La réduction du stock des munitions anciennes dépend de trois éléments : le 
 ### INDICATEUR 3.2 : Interventions sur objets suspects dans les délais (Improvised explosive devices disposal ou IEDD)
 
 <!-- tableau id=p154-t585 pages=154 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5431,7 +5332,7 @@ Cet objectif vise à promouvoir les orientations prioritaires de la sécurité c
 ### INDICATEUR 5.1 : Coût de la journée stagiaire officier de sapeur pompier à l’ENSOSP en budget de fonctionnement
 
 <!-- tableau id=p156-t321 pages=156 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5457,7 +5358,7 @@ Les cibles sont en décroissance sur la période traduisant une gestion rational
 ### INDICATEUR 5.2 : Taux d’adhésion des SDIS à l’infrastructure complémentaire Acropole-Antarès
 
 <!-- tableau id=p156-t618 pages=156 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5488,10 +5389,8 @@ Quoiqu’en fin d’élaboration, le déploiement d’Antarès à un niveau de 1
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p158-t254 pages=158 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5502,10 +5401,8 @@ Quoiqu’en fin d’élaboration, le déploiement d’Antarès à un niveau de 1
 | Total |  | 166 611 496 | 93 638 593 | 35 647 198 | 101 417 830 | 3 713 553 | 401 028 670 | 13 150 000 |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p158-t443 pages=158 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5521,10 +5418,8 @@ Quoiqu’en fin d’élaboration, le déploiement d’Antarès à un niveau de 1
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p159-t255 pages=159 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2014 | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5535,10 +5430,8 @@ Quoiqu’en fin d’élaboration, le déploiement d’Antarès à un niveau de 1
 | Total |  | 162 759 801 | 293 416 148 | 25 151 967 | 103 418 828 | 3 790 000 | 588 536 744 | 11 759 000 |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p159-t444 pages=159 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2014 | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5552,10 +5445,8 @@ Quoiqu’en fin d’élaboration, le déploiement d’Antarès à un niveau de 1
 <!-- p. 160 -->
 <!-- entete-page: 160 Sécurité civile Programme n° 161 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p160-t237 pages=160 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -5587,10 +5478,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2015 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2015. L'impact des dispositions fiscales de ce dernier sur les recettes 2015 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (2)
-
-<!-- tableau id=p161-t342 pages=161 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
+<!-- tableau id=p161-t342 pages=161 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -5614,10 +5504,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p162-t221 pages=162 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5668,10 +5556,8 @@ Par lettre de mission en date du 19 septembre 2013 du directeur général de la 
 | Total | 2 440 |  | -11 |  | -25 | 2 404 | 166 611 496 |
 <!-- /tableau -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p163-t696 pages=163 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | AE = CP |
 | --- | --- |
@@ -5684,10 +5570,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 <!-- p. 164 -->
 <!-- entete-page: 164 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p164-t137 pages=164 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p164-t137 pages=164 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5721,10 +5606,8 @@ Au total, le schéma d’emplois du programme s’établit à –24 ETP à péri
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p165-t162 pages=165 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2014 ETPT | PLF 2015 ETPT |
 | --- | --- | --- |
@@ -5739,10 +5622,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Sont comptabilisés dans la rubrique « Autres » les personnels des services délocalisés de la sécurité civile (unités d’instruction et d’intervention de la sécurité civile, centres de déminage, bases d’avions, centres de maintenance et bases d’hélicoptères, établissements de soutien opérationnel et logistique), ainsi que les militaires affectés dans les états-majors de zone.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p165-t405 pages=165 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -5785,10 +5666,8 @@ Suite à une réorganisation interne de certaines fonctions support, un transfer
 
 La ligne « Rebasage de dépenses au profil atypique » concerne l’indemnisation des jours CET (614 752 €). La ligne  « Autres variations de dépenses de personnels » comprend notamment  le remboursement au ministère de la Défense de personnels mis à disposition, la prévision d’exécution des indemnités de service en campagne (ISC), la prévision d’exécution de l’indemnité de départ des personnels militaires non officiers (IDPNO) et la prévision d’exécution des indemnités de secourisme et de concours.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p166-t329 pages=166 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (*) | Coût de sortie (*) |
 | --- | --- | --- |
@@ -5820,10 +5699,8 @@ Un montant de 329 127 € est prévu au titre de l’indemnité dite de garantie
 <!-- p. 167 -->
 <!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 167 -->
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p167-t135 pages=167 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2015 | Coût 2015 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5846,10 +5723,8 @@ Le GVT positif (ou effet de carrière) est estimé à 2,65 % en 2015, ce qui rep
 <!-- p. 168 -->
 <!-- entete-page: 168 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p168-t150 pages=168 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2014 | PLF 2015 |
 | --- | --- | --- |
@@ -5871,10 +5746,8 @@ Le montant de la cotisation employeur à la caisse nationale d’allocations fam
 
 Le montant de la cotisation employeur au fonds national d’aide au logement est de 338 100 € (taux de 0,5 %) pour les personnels titulaires et non titulaires.
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p168-t546 pages=168 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2015 |
 | --- | --- | --- |
@@ -5916,10 +5789,8 @@ Afin de garantir une cohérence d'ensemble et de couvrir les 1 743 bassins de ri
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2014
-
 <!-- tableau id=p171-t196 pages=171 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2014
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2014
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5966,10 +5837,8 @@ au-delà de 2017 sur AE nouvelles en 2015
 
 Totaux 286 089 170 55 703 033 48 113 014 121 827 192
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
-
 <!-- tableau id=p171-t531 pages=171 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
 | CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
@@ -5979,7 +5848,7 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 L’évaluation des engagements sur années antérieures non couverts par des paiements au 31/12/2014 s’élèvent à 264,17 M€ et correspondent aux restes à payer de l’année 2014 du programme 161  « Sécurité civile ».
 
 <!-- tableau id=p171-t651 pages=171 -->
-Les CP demandés pour 2015 sur les AE antérieures à 2014 se répartissent de la manière suivante :
+- **Titre** : Les CP demandés pour 2015 sur les AE antérieures à 2014 se répartissent de la manière suivante :
 
 |  |  |
 | --- | --- |
@@ -5999,7 +5868,7 @@ Les CP demandés pour 2015 sur les AE antérieures à 2014 se répartissent de l
 ### ACTION n° 11 Prévention et gestion de crises
 
 <!-- tableau id=p172-t213 pages=172 -->
-7,1 %
+- **Titre** : 7,1 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -6118,7 +5987,7 @@ En complément de son action opérationnelle, l'État participe financièrement 
 ### ACTION n° 12 Préparation et interventions spécialisées des moyens nationaux
 
 <!-- tableau id=p176-t159 pages=176 -->
-59,4 %
+- **Titre** : 59,4 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -6141,10 +6010,8 @@ L’action 12 « Préparation et Interventions spécialisées des moyens nationa
 <!-- p. 177 -->
 <!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 177 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p177-t149 pages=177 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6230,7 +6097,7 @@ Le protocole interministériel d’emploi des deux hélicoptères de service pub
 Consacrés au remplacement et au perfectionnement du matériel de la réserve nationale, les crédits seront dédiés en 2015 à l'acquisition de tentes pour l'hébergement d'urgence, de CELTE U-F (traitement de l'eau), de barrages anti-inondation ou encore au complément de dotation de la réserve nationale mise en place dans les Antilles. ACTION n° 13 Soutien aux acteurs de la sécurité civile
 
 <!-- tableau id=p179-t632 pages=179 -->
-32,7 %
+- **Titre** : 32,7 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -6316,7 +6183,7 @@ Les frais de fonctionnement du service interdépartemental de la protection civi
 Le montant de la subvention de fonctionnement de l’École nationale supérieure des officiers de sapeurs-pompiers s’élève, pour 2015, à 4,682 M€. Depuis 2011, l’ENSOSP n’étant plus considérée comme un opérateur de l’État, la subvention apparaît sous la forme d’une dépense d’intervention. Par ailleurs, 3,71 M€ en AE et en CP sont destinés au remboursement par l’ENSOSP de son emprunt contracté pour la construction de ses nouveaux locaux à Aix-en-Provence. Subvention à des associations et organismes concourant à la mission de sécurité civile (0,25 M€ en AE = CP) Des subventions sont versées notamment à la Société nationale de sauvetage en mer, à la Fédération nationale de protection civile et à la Fédération nationale des radioamateurs au service de la sécurité civile. Leur montant total s’établit 0,25 M€ en 2015. ACTION n° 14 Fonctionnement, soutien et logistique
 
 <!-- tableau id=p182-t548 pages=182 -->
-0,8 %
+- **Titre** : 0,8 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -6333,10 +6200,8 @@ L’action 14 “Soutien à la politique de sécurité civile” comprend les fo
 <!-- p. 183 -->
 <!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 183 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p183-t149 pages=183 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6417,10 +6282,9 @@ En effet, l’activité des programmes 176 « Police nationale » de la mission 
 <!-- p. 185 -->
 <!-- entete-page: PLF 2015 ANALYSE DES COÛTS Programme n° 161 Sécurité civile 185 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
-<!-- tableau id=p185-t157 pages=185 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+<!-- tableau id=p185-t157 pages=185 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -6430,10 +6294,12 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 | 14 - Fonctionnement, soutien et logistique | 3 274 | -305 | \+8 | 2 977 | -9,1 % |
 | Total | 452 701 | 0 | \+14 306 | 467 007 | \+3,2 % |
 
-* Les données de ventilation sont alimentées par CHORUS.
+- **Note** : * Les données de ventilation sont alimentées par CHORUS.
 <!-- /tableau -->
 
-<!-- tableau id=p185-t312 pages=185 unite="(en milliers d’euros)" -->
+<!-- tableau id=p185-t312 pages=185 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) | -14 306 |
@@ -6448,10 +6314,8 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 
 ### OBSERVATIONS
 
-### INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
-
 <!-- tableau id=p185-t520 pages=185 -->
-INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
+- **Titre** : INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 
 |  |  |
 | --- | --- |
@@ -6460,10 +6324,8 @@ INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 | Programmes partenaires d’autres ministères | OUI |
 <!-- /tableau -->
 
-### OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
-
 <!-- tableau id=p185-t604 pages=185 -->
-OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
+- **Titre** : OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
 
 | Objet | Nombre | Observation |
 | --- | --- | --- |

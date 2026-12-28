@@ -36,7 +36,6 @@ errata: []
 ## Novembre 2019 g AVERTISSEMENT
 
 <!-- p. 2 -->
-<!-- pied-page: 2 -->
 
 Cette synthèse est destinée à faciliter la lecture et l’utilisation du rapport de la Cour des comptes.
 
@@ -45,7 +44,6 @@ Les réponses des administrations et des organismes concernés figurent à la su
 Synthèse du Rapport public thématique de la Cour des comptes
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 # Sommaire
 
@@ -70,7 +68,6 @@ La prise de décision au sein des MDPH et des CDAPH se fait désormais selon un 
 ## Recommandations�����������������������������������������������������������������������21
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 # Introduction
 
@@ -94,7 +91,6 @@ La Cour des comptes a déjà consacré plusieurs publications à l’AAH depuis 
 
 <!-- p. 6 -->
 <!-- entete-page: Introduction -->
-<!-- pied-page: 6 -->
 
 Croissance comparée du nombre des allocataires de l’AAH et de la population
 
@@ -141,7 +137,6 @@ Synthèse du Rapport public thématique de la Cour des comptes
 Source : Cour des comptes d’après DREES 2018 et Insee
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 ## La notion de handicap a considérablement évolué depuis le début des années 2000
 
@@ -154,7 +149,6 @@ Synthèse du Rapport public thématique de la Cour des comptes
 [^1]: 1 Loi n° 2005-102 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées du 11 février 2005.
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 L’élargissement de la notion de handicap se heurte au besoin de disposer de critères d’attribution les plus objectifs possibles
 
@@ -167,7 +161,6 @@ Le niveau de connaissance des bénéficiaires de l’allocation et de leurs hand
 Synthèse du Rapport public thématique de la Cour des comptes
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 Une forme originale mais aussi contraignante de co-gestion avec les associations représentant les personnes handicapées
 
@@ -178,7 +171,6 @@ En 2005, la nouvelle loi d’orientation sur le handicap a revu les conditions d
 Synthèse du Rapport public thématique de la Cour des comptes
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 La prise de décision au sein des MDPH et des CDAPH se fait désormais selon un processus qui peut être qualifié de traitement de masse, dans lequel l’État ne joue plus qu’un rôle de financeur
 
@@ -189,7 +181,6 @@ Synthèse du Rapport public thématique de la Cour des comptes
 Source : Cour des comptes
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 ## La prise de décision au sein des MDPH et des CDAPH
 
@@ -202,7 +193,6 @@ Les CDAPH valident ainsi sans examen en séance 95 % à 98 % des pré-décisions
 Le cœur du dispositif d’attribution repose donc en fait sur la seule instruction effectuée au préalable par les équipes d’évaluation au sein des MDPH. La composition de ces équipes est très variable en nombre (souvent un binôme, parfois une personne seule, parfois une équipe plus large) et en profils (la présence d’un médecin est loin d’être systématique). Elles examinent les pièces fournies (formulaire rempli par le demandeur, formulaire médical rempli par un médecin librement choisi par le demandeur et le cas échéant résultats d’examens médicaux). Le temps d’instruction peut être compris entre cinq minutes et vingt minutes par dossier. L’organisation de visites médicales ou même d’entretiens est devenue rare, voire exceptionnelle, les MDPH rencontrant de surcroît d’importantes difficultés pour recruter et retenir des médecins. Lorsqu’ils ont lieu, ils concernent souvent la prestation de compensation du handicap. Au terme de cette procédure, largement dématérialisée, les propositions des MDPH sont en réalité des pré-décisions validées globalement par les CDAPH sans intervention particulière des représentants de l’État.
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 ## L’absence de mécanismes de détection des demandes frauduleuses
 
@@ -215,7 +205,6 @@ Le présent rapport conclut à l’existence d’un « angle mort » en term
 Synthèse du Rapport public thématique de la Cour des comptes
 
 <!-- p. 17 -->
-<!-- pied-page: 17 -->
 
 L’AAH est au cœur de difficultés liées à la répartition des compétences entre l’État et les départements
 
@@ -271,7 +260,6 @@ sont importants
 
 <!-- p. 18 -->
 <!-- entete-page: L’AAH est au cœur de difficultés liées -->
-<!-- pied-page: 18 -->
 
 ## à la répartition des compétences entre l’État et les départements
 
@@ -280,7 +268,6 @@ L’État s’efforce néanmoins de piloter le dispositif de l’AAH au niveau n
 Synthèse du Rapport public thématique de la Cour des comptes laquelle son droit de regard est très limité, voire inexistant, alors qu’elle augmente de 400 M€ tous les ans. Les départements et associations de personnes handicapées ne sont pas directement concernés par la dimension budgétaire du dispositif dans son ensemble et par la croissance annuelle rapide de son coût. En matière d’AAH, aucun acteur ne semble être le gardien de la juste utilisation des deniers publics et de l’équité territoriale.
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
 
 ## Des réformes paraissent indispensables
 
@@ -293,7 +280,6 @@ Quelles que soient les orientations prises, la Cour identifie les recomman­ dat
 Synthèse du Rapport public thématique de la Cour des comptes
 
 <!-- p. 21 -->
-<!-- pied-page: 21 -->
 
 # Recommandations
 

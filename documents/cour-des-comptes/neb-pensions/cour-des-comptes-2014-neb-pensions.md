@@ -177,10 +177,8 @@ Le programme 743 - Pensions militaires d’invalidité et des victimes de guerre
 
 #### A - Comme en 2013, un solde en excédent
 
-###### Tableau n°1 : Équilibre du CAS Pensions
-
 <!-- tableau id=p009-t278 pages=9 -->
-Tableau n°1 : Équilibre du CAS Pensions
+- **Titre** : Tableau n°1 : Équilibre du CAS Pensions
 
 | En M€ | 2014 › Recettes › LFI | 2014 › Recettes › Exécution | 2014 › Dépenses › LFI | 2014 › Dépenses › Exécution | 2014 › solde d’exécution prévisionnel | 2014 › solde d’exécution |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -188,9 +186,9 @@ Tableau n°1 : Équilibre du CAS Pensions
 | P. 742 | 1 865,2 | 1 864,6 | 1 905,2 | 1 908,6 | -40,0 | -44,0 |
 | P. 743 | 2 280,5 | 2 263,4 | 2 280,5 | 2 223,8 | 0,0 | 39,6 |
 | TOTAL | 57 257,0 | 56 912,7 | 56 500,2 | 56 279,0 | 756,7 | 633,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 L’exécution 2014 s’est achevée pour la mission Pensions avec un solde de 634 M€ contre la prévision d’un excédent de 757 M€. Ce résultat s’explique par deux séries de facteurs :
 
@@ -218,10 +216,8 @@ Deux paramètres interviennent principalement dans la budgétisation des crédit
 <!-- p. 11 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPECIALE PENSIONS 11 -->
 
-###### Tableau n° 2 : Écarts entre les principales hypothèses de budgétisation et la réalisation du programme 741
-
 <!-- tableau id=p011-t209 pages=11 -->
-Tableau n° 2 : Écarts entre les principales hypothèses de budgétisation et la réalisation du programme 741
+- **Titre** : Tableau n° 2 : Écarts entre les principales hypothèses de budgétisation et la réalisation du programme 741
 
 |  | Prévision en LFI 2014 | Réalisation | Impact sur la dépense |
 | --- | --- | --- | --- |
@@ -237,9 +233,9 @@ Tableau n° 2 : Écarts entre les principales hypothèses de budgétisation et l
 | › dont entrées en paiement 2014 | 15 000 | 11 770 | - 42 M€ |
 | › Sorties pensions civiles | 50 400 | 50 200 |  |
 | › Sorties pensions militaires | 17 800 | 18 400 | - 6 M€ |
-<!-- /tableau -->
 
-Source : SRE et DB
+- **Source** : SRE et DB
+<!-- /tableau -->
 
 i. La revalorisation des pensions
 
@@ -267,10 +263,8 @@ Ces écarts à la prévision difficiles à réduire, selon le ministère du budg
 <!-- p. 13 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPECIALE PENSIONS 13 -->
 
-##### Tableau n°3 : Prévisions et réalisations d’entrées en paiement de pensions civiles du programme 741
-
 <!-- tableau id=p013-t201 pages=13 -->
-Tableau n°3 : Prévisions et réalisations d’entrées en paiement de pensions civiles du programme 741
+- **Titre** : Tableau n°3 : Prévisions et réalisations d’entrées en paiement de pensions civiles du programme 741
 
 | Année | Prévision (LFI) | Réalisation | Écart en effectifs | Écart |
 | --- | --- | --- | --- | --- |
@@ -283,19 +277,17 @@ Tableau n°3 : Prévisions et réalisations d’entrées en paiement de pensions
 | 2012 | 55 900 | 49 265 | -6 635 | -12% |
 | 2013 | 61 800 | 55 887 | -5 913 | -10% |
 | 2014 | 52 472 | 54 306 | 1 834 | 3% |
-<!-- /tableau -->
 
-Source : Cour des comptes. * Hors prise en compte de la réforme de 2010.
+- **Source** : Cour des comptes. * Hors prise en compte de la réforme de 2010.
+<!-- /tableau -->
 
 L’écart entre les prévisions et la réalisation d’entrées en paiement des pensions militaires se révèlent encore plus importants, avec une surestimation de 22% en 2014.
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-##### Tableau n°4 : Entrées en paiement de pensions militaires de droit direct du programme 741
-
 <!-- tableau id=p014-t199 pages=14 -->
-Tableau n°4 : Entrées en paiement de pensions militaires de droit direct du programme 741
+- **Titre** : Tableau n°4 : Entrées en paiement de pensions militaires de droit direct du programme 741
 
 | Année | Prévision (LFI) | Réalisation | Écart en effectifs | Écart en % |
 | --- | --- | --- | --- | --- |
@@ -308,9 +300,9 @@ Tableau n°4 : Entrées en paiement de pensions militaires de droit direct du pr
 | 2012 | 12 500 | 11 415 | -1 085 | - 9% |
 | 2013 | 13 500 | 11 830 | -1 670 | - 12% |
 | 2014 | 15 000 | 11 770 | -3 230 | - 22% |
-<!-- /tableau -->
 
-Source : Cour des comptes (d’après DB et SRE). * Hors prise en compte de la réforme de 2010.
+- **Source** : Cour des comptes (d’après DB et SRE). * Hors prise en compte de la réforme de 2010.
+<!-- /tableau -->
 
 Quant aux « sorties de pensions », provenant des décès, elles se sont révélées légèrement supérieures à la prévision, induisant une réduction des dépenses de 6 M€.
 
@@ -323,10 +315,8 @@ Avec 52 147 M€ en dépenses et 52 785 M€ en recettes, le programme 741 prés
 <!-- p. 15 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPECIALE PENSIONS 15 -->
 
-##### Tableau n°5 : Les dépenses du programme 741
-
 <!-- tableau id=p015-t187 pages=15 -->
-Tableau n°5 : Les dépenses du programme 741
+- **Titre** : Tableau n°5 : Les dépenses du programme 741
 
 | Dépenses P.741 (en M€) | Exécution 2012 | Exécution 2013 | LFI 2014 | Exécution 2014 | Écart à la LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -342,9 +332,9 @@ Tableau n°5 : Les dépenses du programme 741
 | Dont autres dépenses | 0 | 0 | 0 | 0 | 0 |
 | Action 3 (charges liées aux ATI) | 143 | 143 | 144 | 143 | -1 |
 | Total programme 741 | 50 115 | 51 336 | 52 315 | 52 147 | -168 |
-<!-- /tableau -->
 
-Source : SRE et DB
+- **Source** : SRE et DB
+<!-- /tableau -->
 
 Les dépenses de pensions sont inférieures de 195 M€ aux crédits de la LFI, soit de 0,38 %. Cette sous-exécution concerne en priorité les dépenses de pensions de militaires (- 153 M€), mais également, dans une moindre mesure, les pensions civiles (- 42 M€).
 
@@ -390,10 +380,8 @@ L’exercice 2014 s’est conclu pour le programme 742 avec un solde négatif de
 
 Les dépenses du programme ont été supérieures de 3,4 M€ par rapport aux crédits ouverts par la LFI.
 
-###### Tableau n°6 : Les dépenses du programme 742
-
 <!-- tableau id=p017-t215 pages=17 -->
-Tableau n°6 : Les dépenses du programme 742
+- **Titre** : Tableau n°6 : Les dépenses du programme 742
 
 | en M€ | Exécution 2012 | Exécution 2013 | LFI 2014 | Exécution 2014 | Écart à la LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -402,9 +390,9 @@ Tableau n°6 : Les dépenses du programme 742
 | Action 4 Gestion du régime | 8,2 | 8,2 | 8,2 | 8,0 | -0,2 |
 | Action 5 RATOCEM | 59,7 | 56,4 | 58,9 | 57,4 | -1,5 |
 | Total dépenses programme 742 | 1 878,2 | 1 898,5 | 1 905,2 | 1 908,6 | 3,4 |
-<!-- /tableau -->
 
-Source : DB et SRE
+- **Source** : DB et SRE
+<!-- /tableau -->
 
 Ce surcroît de dépenses est essentiellement dû aux effectifs des pensionnés qui se sont révélés plus importants en raison de départs en retraite plus importants que prévus et d’une mortalité un peu plus faible. Toutefois, l’impact de la sous-estimation des effectifs de pensionnés est en partie compensé par l’effet du gel au 1er octobre 20148 des pensions supérieures à 1 200 € prévu par la LFRSS 2014 combinée à une absence de revalorisation des pensions inférieures à 1 200 €, du fait d’une faible inflation, l’ensemble ayant conduit à minorer les dépenses du programme d’environ 4 M€ par rapport à la LFI.
 
@@ -483,18 +471,16 @@ propres ou des personnels de l’État détachés ou affectés) et les collectiv
 
 Les assiettes des contributions assises sur les traitements des personnels civils ont été inférieures aux prévisions de 312 M€ soit une baisse de 0,8 %. Cette érosion, plus forte que celle déjà observée en 2011 et en 2012 alors comprise entre 100 et 200 M€, est inférieure à celle de 2013 qui s’élevait à 437 M€.
 
-###### Tableau n° 8 : Comparaison entre la prévision et l’exécution des assiettes ministérielles de cotisations au CAS Pensions en 2013
-
 <!-- tableau id=p022-t306 pages=22 -->
-Tableau n° 8 : Comparaison entre la prévision et l’exécution des assiettes ministérielles de cotisations au CAS Pensions en 2013
+- **Titre** : Tableau n° 8 : Comparaison entre la prévision et l’exécution des assiettes ministérielles de cotisations au CAS Pensions en 2013
 
 | en M€ | LFI 2014 | Exécution 2014 | Écart | Écart en % |
 | --- | --- | --- | --- | --- |
 | assiettes « civiles » | 39 352 | 39 040 | -312 | -0,8% |
 | assiettes « militaires » | 7 473 | 7 430 | -43 | -0,6% |
-<!-- /tableau -->
 
-Source : ministère du budget
+- **Source** : ministère du budget
+<!-- /tableau -->
 
 Dans une moindre mesure, les contributions des employeurs d’agents de l’État détachés ou employés en propre (établissements publics, collectivités territoriales …) se sont avérées inférieures à la prévision de 15 M€.
 
@@ -505,10 +491,8 @@ a) Le programme 741 : une érosion des assiettes contributives moins
 
 forte que les années précédentes
 
-###### Tableau n°9 : Recettes du programme 741
-
 <!-- tableau id=p023-t234 pages=23 -->
-Tableau n°9 : Recettes du programme 741
+- **Titre** : Tableau n°9 : Recettes du programme 741
 
 | en M€ | Excécution 2012 | Exécution 2013 | LFI 2014 | Exécution 2014 | Écart |
 | --- | --- | --- | --- | --- | --- |
@@ -535,9 +519,9 @@ Tableau n°9 : Recettes du programme 741
 | CNRACL | 543 | 534 | 562,1 | 581 | 19 |
 | Autres | 350 | 6 | 0 | 3 | 3 |
 | Total recettes P.741 | 49 860 | 51 538 | 53 111 | 52 785 | -326 |
-<!-- /tableau -->
 
-Source : DB et SRE
+- **Source** : DB et SRE
+<!-- /tableau -->
 
 Les recettes du programme ont été inférieures de 326 M€ par rapport aux crédits ouverts par la LFI. L’érosion des assiettes explique majoritairement l’écart de 289 M€ sur les contributions employeur. Ces contributions représentent 87,7 % des recettes prévues en LFI. Cependant, les recettes du programme ont également été impactées par les recettes de cotisations salariales d’Orange S.A. qui se sont avérées inférieures de 43 M€ par rapport à la LFI alors que les contributions employeur étaient supérieures de 11 M€ en raison de la différence de taux concurrentiel18 finalement utilisé (46,10 % en LFI contre 48,45 % en exécution).
 
@@ -548,10 +532,8 @@ Les recettes du programme ont été inférieures de 326 M€ par rapport aux cr�
 
 b) Le programme 742 : des recettes en ligne avec la prévision
 
-###### Tableau n° 10 : Recettes du programme 742
-
 <!-- tableau id=p024-t216 pages=24 -->
-Tableau n° 10 : Recettes du programme 742
+- **Titre** : Tableau n° 10 : Recettes du programme 742
 
 | en M€ | Exécution 2012 | Exécution 2013 | LFI 2014 | Exécution 2014 | Écart |
 | --- | --- | --- | --- | --- | --- |
@@ -561,9 +543,9 @@ Tableau n° 10 : Recettes du programme 742
 | Recettes diverses | 4,8 | 3,1 | 2,1 | 2,7 | 0,6 |
 | Autres financement : FSV, FSI et cotisations rétroactives | 0,3 | 0,3 | 3,2 | 0,3 | -2,9 |
 | Total Recettes 742 | 1 896,1 | 1 946,5 | 1 865,2 | 1 864,6 | -0,6 |
-<!-- /tableau -->
 
-Source : DB et SRE
+- **Source** : DB et SRE
+<!-- /tableau -->
 
 Les recettes du programme ont été inférieures de 0,6 M€ au montant inscrit en LFI.
 
@@ -580,10 +562,8 @@ c) Le programme 743 : quelques écarts à la prévision qui s’annulent
 
 pratiquement à l’échelle du programme
 
-###### Tableau n°11 : Recettes du programme 743
-
 <!-- tableau id=p025-t234 pages=25 -->
-Tableau n°11 : Recettes du programme 743
+- **Titre** : Tableau n°11 : Recettes du programme 743
 
 | En M€ | Exécution 2012 | Exécution 2013 | LFI 2014 | Exécution 2014 | Écart à la LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -641,10 +621,8 @@ Il n’y a pas eu d’annulations de crédits en LFR 2014. Les seules mesures qu
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-###### Tableau n°12 : Mouvements de crédits sur le CAS Pensions25
-
 <!-- tableau id=p028-t197 pages=28 -->
-Tableau n°12 : Mouvements de crédits sur le CAS Pensions25
+- **Titre** : Tableau n°12 : Mouvements de crédits sur le CAS Pensions25
 
 | Autorisations d'engagements | Programme | Programme | Programme |  |
 | --- | --- | --- | --- | --- |
@@ -662,9 +640,9 @@ Tableau n°12 : Mouvements de crédits sur le CAS Pensions25
 | Fonds de concours et att. produits |  |  |  | - |
 | Total des crédits disponibles | 53 020,9 | 1 945,2 | 2 301,3 | 57 267,4 |
 | Crédits consommés | 52 146,6 | 1 908,6 | 2 223,8 | 56 279,0 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Le CAS Pensions doit respecter la condition d’équilibre mentionnée à l’article 21-II de la LOLF, aux termes duquel, « en cours d’année, le total des dépenses engagées ou ordonnancées au titre d’un compte d’affectation spéciale ne peut excéder le total des recettes constatées, sauf pendant les trois mois suivant sa création ».
 
@@ -694,10 +672,8 @@ La loi n° 2012-1558 du 31 décembre 2012 de programmation des finances publique
 
 montants pour les années 2014 à 2017. Le tableau n°3 reproduit les crédits prévus en LFI et les crédits consommés entre 2011 et 2013, la LFI 2014, et les prévisions associées à la LFI 2015, pour les trois programmes du CAS Pensions.
 
-##### Tableau n°13 : Dépenses du CAS Pensions par rapport aux crédits ouverts sur le CAS Pensions (M€ courants)
-
 <!-- tableau id=p030-t255 pages=30 -->
-Tableau n°13 : Dépenses du CAS Pensions par rapport aux crédits ouverts sur le CAS Pensions (M€ courants)
+- **Titre** : Tableau n°13 : Dépenses du CAS Pensions par rapport aux crédits ouverts sur le CAS Pensions (M€ courants)
 
 |  | Dépenses M€, périmètre courant | CAS Pensions | pgm 741 | pgm 742 | pgm 743 |
 | --- | --- | --- | --- | --- | --- |
@@ -722,9 +698,9 @@ Tableau n°13 : Dépenses du CAS Pensions par rapport aux crédits ouverts sur l
 | 2017 | LPFP 2012-2017 | n.d. | n.d. | n.d. | n.d. |
 |  | PLPFP 2014-2019 | 59 137,2 | 55 253,4 | 1 981,4 | 1 906,5 |
 |  | Écart |  |  |  |  |
-<!-- /tableau -->
 
-Source : DB et SRE Nota : Les dépenses 2016 et 2017 sont présentées à titre indicatif mais seront soumises à révision du fait de nombreux aléas (modification des comportements de départ à la retraite notamment).
+- **Source** : DB et SRE Nota : Les dépenses 2016 et 2017 sont présentées à titre indicatif mais seront soumises à révision du fait de nombreux aléas (modification des comportements de départ à la retraite notamment).
+<!-- /tableau -->
 
 Les écarts constatés entre la LPFP et l’exécution restent d’une ampleur limitée à l’échelle du CAS Pensions et s’expliquent par la révision des paramètres sous-jacents à l’évolution des dépenses de pensions (inflation et ajustements de départs).
 
@@ -783,10 +759,8 @@ Beaucoup d’indicateurs de la mission sont des indicateurs de suivi, et non de 
 
 Les seuls indicateurs d’efficience véritable concernent le coût de gestion des pensions. Pour le programme 741, ils ont surtout pâti du fait que les coûts pris en compte ne concernaient que le SRE et les centres de gestion des retraites (CGR) de la DGFiP et excluaient ceux des ministères employeurs. Cet inconvénient a été levé depuis le PLF 2015. Le PAP et le RAP calculent désormais un coût global par ressortissant (SRE et centres de gestion des retraites  + ministères employeurs) et un coût circonscrit à la DGFiP.
 
-###### Tableau n°14 : Coût de gestion d’un ressortissant du régime des pensions civiles et militaires de retraite (PAP 2015) 32
-
 <!-- tableau id=p033-t475 pages=33 -->
-Tableau n°14 : Coût de gestion d’un ressortissant du régime des pensions civiles et militaires de retraite (PAP 2015) 32
+- **Titre** : Tableau n°14 : Coût de gestion d’un ressortissant du régime des pensions civiles et militaires de retraite (PAP 2015) 32
 
 | en € | 2012 | 2013 | Prév. 2014 | Prév. 2014 actualisée | Prév. 2015 | Cible 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -855,10 +829,8 @@ Parallèlement aux leviers classiques d’augmentation des taux, la réforme des
 
 Selon les données de la DGFiP, qui n’ont pas été contre-expertisées par la Cour dans le cadre de cette NEB, l’ensemble de ces mesures devrait se traduire par un impact de 2,73 Md€ en 2017 (1,77 Md€ d’économie, 0,96 Md€ de recettes supplémentaires).
 
-###### Tableau n°15 : Les effets de la réforme de 2010
-
 <!-- tableau id=p036-t458 pages=36 -->
-Tableau n°15 : Les effets de la réforme de 2010
+- **Titre** : Tableau n°15 : Les effets de la réforme de 2010
 
 | Impact réforme de 2010 * en Md€ courants | Réalisé › 2011 | Réalisé › 2012 | Réalisé › 2013 | Projections actualisées › 2014 | Projections actualisées › 2015 | Projections actualisées › 2016 | Projections actualisées › 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -869,9 +841,9 @@ Tableau n°15 : Les effets de la réforme de 2010
 | › Mesures de convergence public / privé | 0,17 | 0,24 | 0,17 | 0,12 | 0,04 | -0,05 | -0,14 |
 | Impacts en recette | 0,16 | 0,32 | 0,48 | 0,64 | 0,81 | 0,97 | 0,96 |
 | › Alignement taux de cotisation | 0,16 | 0,32 | 0,48 | 0,65 | 0,81 | 0,97 | 0,96 |
-<!-- /tableau -->
 
-Source : FPE : DGFIP – Service des retraites de l’État. * Hors effet de l’extension du dispositif de « retraite anticipée pour carrière longue » prévue par le décret n° 2012-847 du 2 juillet 2012
+- **Source** : FPE : DGFIP – Service des retraites de l’État. * Hors effet de l’extension du dispositif de « retraite anticipée pour carrière longue » prévue par le décret n° 2012-847 du 2 juillet 2012
+<!-- /tableau -->
 
 L’année 2013 (réalisé) ainsi que les projections jusqu’en 2016 sont en ligne avec les estimations d’impact de la réforme de l’an passé et n’appellent pas de remarque particulière. Sur le début de période, à l’instar de l’exercice 2011, le rendement de la réforme est ajusté en 2012 par rapport aux prévisions précédentes du fait de l’impact transitoire de l’aménagement de l’extinction du dispositif de départ anticipé des parents de trois enfants ayant effectué 15 années de service ; cette mesure n’est finalement entrée en vigueur qu’au 1er juillet 2011, et un peu plus de 15 000 départs anticipés de fonctionnaires de l’État parents de trois enfants ont été recensés en 2011 (soit environ 10 500 de plus qu’en 2010). Par ailleurs, le dispositif est encore ouvert aux agents qui étaient à moins de cinq années de l’âge d’ouverture des droits au 1er janvier 2011. Le coût de la phase transitoire de cette mesure ira ainsi en s’estompant jusqu’en 2015.
 

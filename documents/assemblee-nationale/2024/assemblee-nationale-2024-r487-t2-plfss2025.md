@@ -257,17 +257,18 @@ D’UN EXCÉDENT EN 2025
 
 En 2023, les Asso ont enregistré un excédent de 13,2 milliards d’euros, soit 0,5 point de PIB. L’article liminaire du PLFSS 2025 indique que le solde des Asso serait quasiment à l’équilibre en 2024, avec des recettes de 775,7 milliards d’euros et des dépenses de 776,4 milliards d’euros, et positif en 2025 à hauteur de 0,2 point de PIB, les recettes atteignant 800,6 et les dépenses 795 milliards d’euros.
 
-<!-- tableau id=p013-t396 pages=13 unite="(en milliards d’euros ; en points de PIB)" -->
-RECETTES, DÉPENSES ET SOLDE DES ASSO POUR 2023 À 2025 (P)
+<!-- tableau id=p013-t396 pages=13 -->
+- **Titre** : RECETTES, DÉPENSES ET SOLDE DES ASSO POUR 2023 À 2025 (P)
+- **Unité** : (en milliards d’euros ; en points de PIB)
 
 |  | 2023 › Valeur | 2023 › Volume | 2024 › Valeur | 2024 › Volume | 2025 › Valeur | 2025 › Volume |
 | --- | --- | --- | --- | --- | --- | --- |
 | Recettes | 748,5 | 26,7 | 775,7 | 26,6 | 800,6 | 26,7 |
 | Dépenses | 735,3 | 26,2 | 776,4 | 26,6 | 795,0 | 26,4 |
 | Solde | 13,2 | 0,5 | – 0,6 | ≈ 0,0 | 5,6 | 0,2 |
-<!-- /tableau -->
 
-Sources : projet de loi d’approbation des comptes de la sécurité sociale de l’année 2023 ; comptes de l’Insee pour les administrations publiques en 2023 (juin 2024) ; rapports sur la dette des APU et sur la situation et les perspectives économiques, sociales et financières (RESF) de la Nation (1); calculs en valeur de la commission des affaires sociales.
+- **Source** : projet de loi d’approbation des comptes de la sécurité sociale de l’année 2023 ; comptes de l’Insee pour les administrations publiques en 2023 (juin 2024) ; rapports sur la dette des APU et sur la situation et les perspectives économiques, sociales et financières (RESF) de la Nation (1); calculs en valeur de la commission des affaires sociales.
+<!-- /tableau -->
 
 Seront abordés le contexte économique dans lequel ces données s’inscrivent et l’avis du Haut Conseil des finances publiques (HCFP) à leur propos (A), puis leurs points saillants pour ce qui touche aux finances sociales (B).
 
@@ -307,8 +308,9 @@ L’estimation de masse salariale de l’exécutif repose sur la combinaison d�
 
 Enfin, le rapporteur général salue le fait que contrairement à une tendance des années précédentes, les hypothèses du Gouvernement sont assez en ligne avec celles des instituts comme le Consensus forecast, l’Observatoire français des conjonctures économiques (OFCE) ou le Centre de recherche pour l’expansion de l’économie et le développement des entreprises (Rexecode).
 
-<!-- tableau id=p015-t308 pages=15 unite="(en pourcentage)" -->
-PRINCIPALES HYPOTHÈSES MACROÉCONOMIQUES SUCCESSIVEMENT RETENUES PAR LE GOUVERNEMENT POUR 2024
+<!-- tableau id=p015-t308 pages=15 -->
+- **Titre** : PRINCIPALES HYPOTHÈSES MACROÉCONOMIQUES SUCCESSIVEMENT RETENUES PAR LE GOUVERNEMENT POUR 2024
+- **Unité** : (en pourcentage)
 
 |  | PLF et PLFSS pour 2024 | PSTAB pour 2024 à 2027 | PLF et PLFSS pour 2025 |
 | --- | --- | --- | --- |
@@ -324,8 +326,9 @@ PRINCIPALES HYPOTHÈSES MACROÉCONOMIQUES SUCCESSIVEMENT RETENUES PAR LE GOUVERN
 | › Exportations | 3,5 % | \+ 2,1 % | 2,1 % |
 <!-- /tableau -->
 
-<!-- tableau id=p015-t474 pages=15 unite="(en pourcentage)" -->
-PRINCIPALES HYPOTHÈSES MACROÉCONOMIQUES SUCCESSIVEMENT RETENUES PAR LE GOUVERNEMENT POUR 2025
+<!-- tableau id=p015-t474 pages=15 -->
+- **Titre** : PRINCIPALES HYPOTHÈSES MACROÉCONOMIQUES SUCCESSIVEMENT RETENUES PAR LE GOUVERNEMENT POUR 2025
+- **Unité** : (en pourcentage)
 
 |  | PLF et PLFSS pour 2024 | PSTAB pour 2024 à 2027 | PLF et PLFSS pour 2025 |
 | --- | --- | --- | --- |
@@ -339,9 +342,9 @@ PRINCIPALES HYPOTHÈSES MACROÉCONOMIQUES SUCCESSIVEMENT RETENUES PAR LE GOUVERN
 | ›› Investissement des APU | n. c. | n. c. | – 0,7 % |
 | ››› Importations |  | 3,1 % | 2,6 % |
 | ›› Exportations |  | 3,9 % | 3,4 % |
-<!-- /tableau -->
 
-Note : la masse salariale est celle des branches marchandes non agricoles (BMNA). Source : RESF joints aux PLF pour 2024 et 2025 ; programme de stabilité pour les années 2024 à 2027.
+- **Note** : la masse salariale est celle des branches marchandes non agricoles (BMNA). Source : RESF joints aux PLF pour 2024 et 2025 ; programme de stabilité pour les années 2024 à 2027.
+<!-- /tableau -->
 
 <!-- p. 16 -->
 <!-- entete-page: — 16 — -->
@@ -415,8 +418,9 @@ Le tableau suivant compare les prévisions de recettes, de dépenses et de solde
 <!-- p. 20 -->
 <!-- entete-page: — 20 — -->
 
-<!-- tableau id=p020-t098 pages=20 unite="(en milliards d’euros)" -->
-COMPARAISON DES PRÉVISIONS DU PLFSS 2025 AVEC CELLES DE LA LFSS 2024
+<!-- tableau id=p020-t098 pages=20 -->
+- **Titre** : COMPARAISON DES PRÉVISIONS DU PLFSS 2025 AVEC CELLES DE LA LFSS 2024
+- **Unité** : (en milliards d’euros)
 
 |  | Prévisions 2024 (LFSS 2024) › Recettes | Prévisions 2024 (LFSS 2024) › Dépenses | Prévisions 2024 (LFSS 2024) › Solde | Rectification 2024 (PLFSS 2024) › Recettes | Rectification 2024 (PLFSS 2024) › Dépenses | Rectification 2024 (PLFSS 2024) › Solde | É cart à la prévision › Recettes | É cart à la prévision › Dépenses | É cart à la prévision › Solde |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -431,9 +435,9 @@ COMPARAISON DES PRÉVISIONS DU PLFSS 2025 AVEC CELLES DE LA LFSS 2024
 | Total incluant | 631,5 | 642 |  | 625,3 | 643,4 |  |  |  |  |
 |  |  |  | -10,5 |  |  | -18 | -6,2 | 1,4 | -7,5 |
 | le FSV |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Note : en raison de l’arrondi, le solde indiqué peut être différent de la somme des éléments qui le composent. Source : commission des affaires sociales à partir des données de la loi de financement de la sécurité sociale pour 2024 et du projet de loi de financement de la sécurité sociale pour 2025.
+- **Note** : en raison de l’arrondi, le solde indiqué peut être différent de la somme des éléments qui le composent. Source : commission des affaires sociales à partir des données de la loi de financement de la sécurité sociale pour 2024 et du projet de loi de financement de la sécurité sociale pour 2025.
+<!-- /tableau -->
 
 \1.  Un effondrement des recettes lié à des estimations trop optimistes sur leur élasticité à la croissance
 
@@ -791,7 +795,7 @@ Tandis que les deux premières cotisations s’appliquent aux revenus pris dans 
 TAUX DE COTISATIONS DES NON-SALARIÉS AGRICOLES ET DES TRAVAILLEURS
 
 <!-- tableau id=p038-t096 pages=38 -->
-INDÉPENDANTS DU RÉGIME GÉNÉRAL
+- **Titre** : INDÉPENDANTS DU RÉGIME GÉNÉRAL
 
 |  | Chef d’exploitation à titre principal ou exclusif | Chef d’exploitation à titre secondaire | Collaborateur et membre de famille à titre principal ou exclusif | Collaborateur et membre de famille à titre secondaire | Travailleur indépendant au régime général |
 | --- | --- | --- | --- | --- | --- |
@@ -888,7 +892,7 @@ La trajectoire de hausse des taux de cotisation est décrite à l’annexe 9 du 
 TRAJECTOIRE D’ÉVOLUTION PROGRESSIVE DES TAUX DE COTISATIONS
 
 <!-- tableau id=p042-t400 pages=42 -->
-DES NON-SALARIÉS AGRICOLES
+- **Titre** : DES NON-SALARIÉS AGRICOLES
 
 |  | Chef d’exploitation à titre principal ou exclusif | Chef d’exploitation à titre secondaire | Collaborateur et membre de famille à titre principal ou exclusif | Collaborateur et membre de famille à titre secondaire |
 | --- | --- | --- | --- | --- |
@@ -898,9 +902,9 @@ DES NON-SALARIÉS AGRICOLES
 |  | 17,87 % |  |  |  |
 | › 2028 |  |  | 16,87 % |  |
 | › 2029 |  |  | 17,87 % |  |
-<!-- /tableau -->
 
-Source : annexe 9 au projet de loi de financement de la sécurité sociale pour 2025.
+- **Source** : annexe 9 au projet de loi de financement de la sécurité sociale pour 2025.
+<!-- /tableau -->
 
 (1) Si celle-ci s’applique aux personnes demandant la liquidation de leur retraite à compter du 1er janvier 2026, elle ne sera toutefois opérationnelle qu’à compter du 1er janvier 2028. Cela implique un mécanisme complexe de double liquidation qui fait l’objet d’une présentation au commentaire de l’article 22.
 
@@ -1019,16 +1023,16 @@ L’article L. 741-16 du code rural et de la pêche maritime a depuis lors toujo
 HISTORIQUE DES MODIFICATIONS DE L’ASSIETTE DE L’EXONÉRATION DITE TO-DE
 
 <!-- tableau id=p048-t341 pages=48 -->
-DE 2000 À 2019
+- **Titre** : DE 2000 À 2019
 
 |  | Base légale | Champ | Contrats éligibles |
 | --- | --- | --- | --- |
 | 2000-2010 | Art. 8 de la loi de financement de la sécurité sociale pour 2008 ; art. 27 de la loi du 5 janvier 2006 (2) | Exonération totale de cotisations familiales pour les rémunérations inférieures ou égales à 1,5 fois le Smic ; taux réduit de moitié pour les rémunérations entre 1,5 et 1,6 fois le Smic | Travailleurs occasionnels : CDD Demandeurs d’emploi : CDD ou CDI intermittents |
 | 2010-2013 | Art. 13 de la loi de finances rectificative pour 2010 ; art. 144 de la loi de finances initiale pour 2011 | Exonération totale pour les rémunérations inférieures ou égales à 2,5 fois le Smic ; dégressive pour les rémunérations entre 2,5 et 3 fois le Smic | Travailleurs occasionnels : CDD saisonniers ou d’usage |
 | 2013-2019 | Art. 93 de la loi de finances initiale pour 2013 | Exonération totale pour les rémunérations inférieures ou égales à 1,25 fois le Smic ; dégressive pour les rémunérations entre 1,25 et 1,5 fois le Smic | Demandeurs d’emploi : CDD ou CDI intermittents dans un groupement d’employeurs |
-<!-- /tableau -->
 
-Source : tome II du rapport n° 339 de Mme Stéphanie Rist, rapporteure générale, sur le projet de loi de financement de la sécurité sociale pour 2023.
+- **Source** : tome II du rapport n° 339 de Mme Stéphanie Rist, rapporteure générale, sur le projet de loi de financement de la sécurité sociale pour 2023.
+<!-- /tableau -->
 
 (1) Prise sur le fondement de l’habilitation donnée au 1° de l’article 1er de la loi n° 99-1071 du
 
@@ -1734,7 +1738,7 @@ Source : Antoine Bozio et Etienne Wasmer, rapport précité, p. 30.
 COMPARAISON ENTRE LES DISPOSITIFS EN VIGUEUR, LA RÉFORME PROPOSÉE ET LE
 
 <!-- tableau id=p079-t096 pages=79 -->
-« SCÉNARIO CENTRAL » PRÉSENTÉ DANS LE RAPPORT « BOZIO-WASMER »
+- **Titre** : « SCÉNARIO CENTRAL » PRÉSENTÉ DANS LE RAPPORT « BOZIO-WASMER »
 
 |  |  | Droit en vigueur |  | Rapport Bozio- |  | Projet de loi de |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1747,9 +1751,9 @@ COMPARAISON ENTRE LES DISPOSITIFS EN VIGUEUR, LA RÉFORME PROPOSÉE ET LE
 | › | Niveaux de rémunérations concernés par une augmentation ou par une baisse du taux de cotisation | n/a | Augmentation : de 1 à 1,2 Smic ; à partir de 1,9 Smic Baisse : de 1,2 à 1,9 Smic |  | Augmentation : de 1 à 1,3 Smic ; à partir de 1,9 Smic Baisse : de 1,3 à 1,8 Smic |  |
 | › Effets sur l’emploi |  | n/a | \+ 9 460 (création de 37 630 emplois rémunérés au moins 1,2 Smic ; destructions de 29 000 emplois rémunérés au-dessous de 1,2 Smic) |  | Non documentés dans les documents annexés (l’estimation varie selon l’hypothèse d’élasticité de l’emploi à son coût) |  |
 | › Incidence financière |  | n/a | \+ 0,3 milliard d’euros |  | \+ 4 milliards d’euros en 2025 dans le champ des Robss après la rétrocession à l’État d’une fraction de TVA correspondant à l’effet retour négatif de la mesure sur le rendement de l’IS |  |
-<!-- /tableau -->
 
-Source : commission des affaires sociales sur la base du rapport précité d’Antoine Bozio et d’Étienne Wasmer et de l’annexe 9 du projet de loi de financement de la sécurité sociale pour 2025.
+- **Source** : commission des affaires sociales sur la base du rapport précité d’Antoine Bozio et d’Étienne Wasmer et de l’annexe 9 du projet de loi de financement de la sécurité sociale pour 2025.
+<!-- /tableau -->
 
 <!-- p. 80 -->
 <!-- entete-page: — 80 — -->
@@ -2267,8 +2271,9 @@ Le rapporteur général note toutefois que les économies attendues de 263 milli
 
 SUIVI DES ÉCARTS DU RENDEMENT DE LA RÉFORME DES RETRAITES
 
-<!-- tableau id=p103-t101 pages=103 unite="(en millions d’euros)" -->
-POUR LE RÉGIME DE LA FONCTION PUBLIQUE DE L’ÉTAT
+<!-- tableau id=p103-t101 pages=103 -->
+- **Titre** : POUR LE RÉGIME DE LA FONCTION PUBLIQUE DE L’ÉTAT
+- **Unité** : (en millions d’euros)
 
 |  | LFSS 2024 (a) | PLFSS 2025 (b) | Évolution du montant à affecter à la branche vieillesse par rapport à l’année précédente | Différence de rendement attendu (b-a) |
 | --- | --- | --- | --- | --- |
@@ -2276,9 +2281,9 @@ POUR LE RÉGIME DE LA FONCTION PUBLIQUE DE L’ÉTAT
 | 2025 | 333 | 263 | 69 | – 70 |
 | › 2026 | 405 | n.a. | n.a. | n.a |
 | 2027 | 520 | n.a. | n.a. | n.a. |
-<!-- /tableau -->
 
-Source : commission des affaires sociales à partir des données annexées à la loi de financement de la sécurité sociale pour 2024 et au projet de loi de financement de la sécurité sociale pour 2025.
+- **Source** : commission des affaires sociales à partir des données annexées à la loi de financement de la sécurité sociale pour 2024 et au projet de loi de financement de la sécurité sociale pour 2025.
+<!-- /tableau -->
 
 \2.  L’adaptation des modalités de plafonnement de la compensation par l’Acoss à l’Unedic du coût de la réduction générale de cotisations sur les bas salaires (Acoss-Unedic)
 
@@ -2305,17 +2310,18 @@ Depuis l’entrée en vigueur de la loi de financement de la sécurité sociale 
 
 MONTANT REPRIS PAR L’ÉTAT AU TITRE DE LA COMPENSATION PARTIELLE DE LA
 
-<!-- tableau id=p104-t265 pages=104 unite="(en milliards d’euros)" -->
-RÉDUCTION DÉGRESSIVE SUR LES COTISATIONS D’ASSURANCE CHÔMAGE
+<!-- tableau id=p104-t265 pages=104 -->
+- **Titre** : RÉDUCTION DÉGRESSIVE SUR LES COTISATIONS D’ASSURANCE CHÔMAGE
+- **Unité** : (en milliards d’euros)
 
 |  | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- |
 | Montants prévus dans le document de cadrage envoyé aux partenaires sociaux | 2 | Entre 2,5 et 2,7 | Entre 3 et 3,2 | Entre 3,5 et 4 |
 | › Montants prévus à l’arrêté du 27 décembre 2023 | 2 | 2,6 | 3,35 | 4,1 |
 | Écart par rapport à la borne supérieure | 0 | 0,1 | 0,15 | 0,1 |
-<!-- /tableau -->
 
-Source : commission des affaires sociales à partir de l’arrêté du 27 décembre 2023 et du document de cadrage envoyé aux partenaires sociaux chargés de négocier les règles de l’assurance chômage.
+- **Source** : commission des affaires sociales à partir de l’arrêté du 27 décembre 2023 et du document de cadrage envoyé aux partenaires sociaux chargés de négocier les règles de l’assurance chômage.
+<!-- /tableau -->
 
 En contrepartie, la part de TVA affectée à l’Acoss est réduite d’un montant fixé par la loi de finances de l’année à l’article L. 131-8 du code de la sécurité sociale. En 2024, la part de TVA affectée par l’État à l’Acoss s’élèvera ainsi finalement à 5,18 points de TVA dont sont déduits 2,6 milliards d’euros. Pour l’année 2025, le projet de loi de finances prévoit de porter cette minoration à 3,35 milliards d’euros. Ce montant pourra être réutilisé au titre des politiques de soutien à l’emploi menés par l’État.
 
@@ -2427,7 +2433,7 @@ Les mouvements concernant la part de TVA affectée à la sécurité sociale sont
 <!-- entete-page: — 109 — -->
 
 <!-- tableau id=p109-t088 pages=109 -->
-RÉSUMÉ DES TRANSFERTS DE TVA
+- **Titre** : RÉSUMÉ DES TRANSFERTS DE TVA
 
 | (en millions d’euros) | Montant | Points de TVA |
 | --- | --- | --- |
@@ -2483,8 +2489,9 @@ Le rapporteur général déposera donc un amendement en ce sens en prévision de
 <!-- p. 111 -->
 <!-- entete-page: — 111 — -->
 
-<!-- tableau id=p111-t098 pages=111 unite="(en millions d’euros)" -->
-IMPACT FINANCIER DES MESURES DE TRANSFERT (EN DROITS CONSTATÉS)
+<!-- tableau id=p111-t098 pages=111 -->
+- **Titre** : IMPACT FINANCIER DES MESURES DE TRANSFERT (EN DROITS CONSTATÉS)
+- **Unité** : (en millions d’euros)
 
 | Organismes impactés (régime, branche, fonds) | Année › 2024 | Année › 2025 | Année › 2026 | Année › 2027 | Année › 2028 |
 | --- | --- | --- | --- | --- | --- |
@@ -2494,9 +2501,9 @@ IMPACT FINANCIER DES MESURES DE TRANSFERT (EN DROITS CONSTATÉS)
 | › - Famille |  | – 250 | – 240 | – 240 | – 240 |
 | › - Vieillesse |  | – 460 | – 460 | – 450 | – 370 |
 | - Autonomie |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : annexe 9 du projet de loi de financement de la sécurité sociale pour 2025.
+- **Source** : annexe 9 du projet de loi de financement de la sécurité sociale pour 2025.
+<!-- /tableau -->
 
 * *     *
 
@@ -2559,7 +2566,7 @@ En dépit d’un relèvement significatif du seuil de déclenchement de la claus
 LA CONTRIBUTION AU TITRE DE LA CLAUSE DE SAUVEGARDE DU MÉDICAMENT SE
 
 <!-- tableau id=p115-t096 pages=115 -->
-SYSTÉMATISE ET SON RENDEMENT EST CROISSANT
+- **Titre** : SYSTÉMATISE ET SON RENDEMENT EST CROISSANT
 
 | Année | Seuil de déclenchement de la clause de sauvegarde du médicament (M) | Produit de la clause de sauvegarde |
 | --- | --- | --- |
@@ -2573,9 +2580,9 @@ SYSTÉMATISE ET SON RENDEMENT EST CROISSANT
 | 2022 | 24,50 Md€ (soit 2,1 % de plus que le seuil 2021) | 1 090 M€ |
 | 2023 | 24,9 Md€ (soit 0,4 % de plus que le seuil 2022) | - (1) |
 | 2024 | 26,4 Mds€ (soit 7,2 % de plus que le seuil 2023) (2) | - |
-<!-- /tableau -->
 
-Source : LFSS 2015 à 2024 et rapport de la commission d’enquête du Sénat sur la pénurie de médicaments.
+- **Source** : LFSS 2015 à 2024 et rapport de la commission d’enquête du Sénat sur la pénurie de médicaments.
+<!-- /tableau -->
 
 FORTE HAUSSE DU RENDEMENT DE LA CLAUSE DE SAUVEGARDE DU MÉDICAMENT
 
@@ -2589,7 +2596,7 @@ Source : commission d’enquête du Sénat sur la pénurie de médicaments.
 <!-- entete-page: — 116 — -->
 
 <!-- tableau id=p116-t087 pages=116 -->
-LA CLAUSE DE SAUVEGARDE DES DISPOSITIFS MÉDICAUX N’A JAMAIS ÉTÉ DÉCLENCHÉE
+- **Titre** : LA CLAUSE DE SAUVEGARDE DES DISPOSITIFS MÉDICAUX N’A JAMAIS ÉTÉ DÉCLENCHÉE
 
 | Année | Seuil de déclenchement (Z) | Évolution |
 | --- | --- | --- |
@@ -2597,9 +2604,9 @@ LA CLAUSE DE SAUVEGARDE DES DISPOSITIFS MÉDICAUX N’A JAMAIS ÉTÉ DÉCLENCHÉ
 | 2021 | 2,09 Md€ | 3 % |
 | 2022 | 2,15 Md€ | 2,9 % |
 | 2023 | 2,31 Md€ (1) | 7,4 % |
-<!-- /tableau -->
 
-Source : LFSS 2020 à 2024.
+- **Source** : LFSS 2020 à 2024.
+<!-- /tableau -->
 
 B.  JUGÉES TROP COMPLEXES ET INSUFFISAMMENT PRÉVISIBLES, LES
 
@@ -3165,8 +3172,9 @@ Le tableau suivant compare les données du tableau d’équilibre pour 2025 avec
 
 COMPARAISON DE LA PRÉVISION POUR 2025 AVEC LES PRÉVISIONS
 
-<!-- tableau id=p142-t262 pages=142 unite="(en milliards d’euros)" -->
-DES DEUX EXERCICES ANTÉRIEURS
+<!-- tableau id=p142-t262 pages=142 -->
+- **Titre** : DES DEUX EXERCICES ANTÉRIEURS
+- **Unité** : (en milliards d’euros)
 
 |  | Prévisions en LRFSS 2023 (annexe A) › Recettes | Prévisions en LRFSS 2023 (annexe A) › Dépenses | Prévisions en LRFSS 2023 (annexe A) › Solde | Prévisions en LFSS 2024 (annexe A) › Recettes | Prévisions en LFSS 2024 (annexe A) › Dépenses | Prévisions en LFSS 2024 (annexe A) › Solde | Prévisions en PLFSS 2025 (article 11) › Recettes | Prévisions en PLFSS 2025 (article 11) › Dépenses | Prévisions en PLFSS 2025 (article 11) › Solde |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3212,8 +3220,9 @@ Les mesures décrites dans le tableau suivant font l’objet de commentaires dé
 
 IMPACT FINANCIER DES MESURES NOUVELLES EN 2024 SUR L’ENSEMBLE DES RÉGIMES
 
-<!-- tableau id=p144-t101 pages=144 unite="(en milliards d’euros)" -->
-OBLIGATOIRES DE BASE ET LE FSV
+<!-- tableau id=p144-t101 pages=144 -->
+- **Titre** : OBLIGATOIRES DE BASE ET LE FSV
+- **Unité** : (en milliards d’euros)
 
 | Mesures en recettes | Mesures en recettes |
 | --- | --- |
@@ -3240,9 +3249,9 @@ OBLIGATOIRES DE BASE ET LE FSV
 | › Ajustement de la fraction de TVA | – 1 |
 | Effet total de ces mesures nouvelles |  |
 | 12,4 |  |
-<!-- /tableau -->
 
-Source : commission des affaires sociales, à partir de l’annexe 3 du projet de loi de financement de la sécurité sociale pour 2025.
+- **Source** : commission des affaires sociales, à partir de l’annexe 3 du projet de loi de financement de la sécurité sociale pour 2025.
+<!-- /tableau -->
 
 S’agissant des mesures nouvelles, le présent projet de loi traduit des ambitions beaucoup plus fortes que les précédentes lois de financement. L’ensemble des mesures conduirait à une amélioration du solde « toutes branches + FSV » de 12,4 milliards d’euros.
 
@@ -3270,8 +3279,9 @@ B.  LE DÉFICIT SE RÉDUIRAIT LÉGÈREMENT PAR RAPPORT À L’EXERCICE 2024
 
 - Le tableau suivant compare cette fois les prévisions pour 2025 aux prévisions pour 2024 rectifiées par l’article 2.
 
-<!-- tableau id=p146-t150 pages=146 unite="(en milliards d’euros)" -->
-COMPARAISON DE LA PRÉVISION POUR 2025 AVEC L’EXERCICE PRÉCÉDENT
+<!-- tableau id=p146-t150 pages=146 -->
+- **Titre** : COMPARAISON DE LA PRÉVISION POUR 2025 AVEC L’EXERCICE PRÉCÉDENT
+- **Unité** : (en milliards d’euros)
 
 |  | Rectification pour 2024 (annexe A) › Recettes | Rectification pour 2024 (annexe A) › Dépenses | Rectification pour 2024 (annexe A) › Solde | Prévisions pour 2025 (article 11) › Recettes | Prévisions pour 2025 (article 11) › Dépenses | Prévisions pour 2025 (article 11) › Solde | Évolution › Recettes | Évolution › Dépenses | Évolution › Solde |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3290,9 +3300,9 @@ COMPARAISON DE LA PRÉVISION POUR 2025 AVEC L’EXERCICE PRÉCÉDENT
 | Toutes branches* | 625,3 | 643,4 |  | 645,4 | 661,5 |  | 20,1 | 18,1 |  |
 | + |  |  | -18 |  |  | -16 |  |  | 2 |
 | incluant le FSV |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Note : en raison d’arrondis, le solde inscrit dans le tableau peut ne pas correspondre à la différence entre les recettes et les dépenses. Source : loi de financement rectificative de la sécurité sociale pour 2023, loi de financement de la sécurité sociale pour 2022 et projet de loi de financement de la sécurité sociale pour 2025.
+- **Note** : en raison d’arrondis, le solde inscrit dans le tableau peut ne pas correspondre à la différence entre les recettes et les dépenses. Source : loi de financement rectificative de la sécurité sociale pour 2023, loi de financement de la sécurité sociale pour 2022 et projet de loi de financement de la sécurité sociale pour 2025.
+<!-- /tableau -->
 
 Le solde est en légère amélioration de 2 milliards d’euros à la faveur de recettes (+ 3,2 %) qui augmentent plus vite que les dépenses (+ 2,8 %). Les recettes seraient tirées par la hausse de la masse salariale du secteur privé (+ 2,8 %) avec un effet remarquable sur les cotisations qui progresseraient plus vite que la masse salariale (+ 5,1 %) du fait des mesures relatives aux exonérations de cotisations prévues dans le présent projet de loi de financement. Les recettes de CSG ralentiraient toutefois assez nettement (+ 2,3 % contre + 5,8 % en 2024) du fait du contrecoup de l’effet de périmètre lié à l’affectation de 0,15 point de CSG supplémentaire à la branche autonomie en 2024 mais également par le ralentissement de la masse salariale qui atténue la dynamique de la CSG portant sur les revenus d’activité. Le rendement des recettes fiscales s’infléchirait à la baisse (+ 1,1 % contre + 2,8 % en 2024), sous l’effet principal de l’ajustement de la part de TVA affectée à la sécurité sociale (1).
 
@@ -3329,8 +3339,9 @@ La branche AT-MP conserverait un excédent (0,2 milliard d’euros), en baisse d
 
 CHARGES ET PRODUITS NETS DES RÉGIMES DE BASE, PAR BRANCHE, DU FSV ET DE
 
-<!-- tableau id=p149-t101 pages=149 unite="(en milliards d’euros)" -->
-L’ENSEMBLE CONSOLIDÉ RÉGIMES DE BASE ET FSV EN 2025
+<!-- tableau id=p149-t101 pages=149 -->
+- **Titre** : L’ENSEMBLE CONSOLIDÉ RÉGIMES DE BASE ET FSV EN 2025
+- **Unité** : (en milliards d’euros)
 
 |  | Maladie | Vieillesse | Famille | AT- MP | Autonomie | Régimes de base | % | FSV | ROBSS › \+ FSV | % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3381,9 +3392,9 @@ L’ENSEMBLE CONSOLIDÉ RÉGIMES DE BASE ET FSV EN 2025
 |  |  |  |  |  |  | 17 | 3,20 % |  | 17 | 3,20 % |
 |  |  |  |  |  | -0,4 |  |  | 0,7 |  |  |
 | RÉSULTAT NET | - 1,4 | -3,1 | 0 | 0,2 |  | - 16,7 |  |  | - 16,0 |  |
-<!-- /tableau -->
 
-Source : annexe 3 du projet de loi de financement de la sécurité sociale pour 2025.
+- **Source** : annexe 3 du projet de loi de financement de la sécurité sociale pour 2025.
+<!-- /tableau -->
 
 * *     *
 
@@ -3432,8 +3443,9 @@ au titre de ceux de la branche vieillesse et 1,2 milliard d’euros au titre de 
 
 11 janvier 2023. Elle s’est achevée en 2024 avec un montant de dette repris de 8,8 milliards d’euros en application du décret n° 2024-176 du 6 mars 2024 (1).
 
-<!-- tableau id=p152-t135 pages=152 unite="(en euros)" -->
-REPRISE DE DETTE RÉALISÉE EN 2024 PAR LA CADES
+<!-- tableau id=p152-t135 pages=152 -->
+- **Titre** : REPRISE DE DETTE RÉALISÉE EN 2024 PAR LA CADES
+- **Unité** : (en euros)
 
 | Date du versement | Versement de la CADES à l’ACOSS | Dont affectation à la branche maladie |
 | --- | --- | --- |
@@ -3441,9 +3453,9 @@ REPRISE DE DETTE RÉALISÉE EN 2024 PAR LA CADES
 | 26-juin-24 | 4 982 082 490,99 | 4 982 082 490,99 |
 | 20-sept-24 | 1 594 266 397,11 | 1 594 266 397,11 |
 | Total | 8 768 465 184,14 | 8 768 465 184,14 |
-<!-- /tableau -->
 
-Source : décret n° 2024-176 du 6 mars 2024 précité.
+- **Source** : décret n° 2024-176 du 6 mars 2024 précité.
+<!-- /tableau -->
 
 Dans les conditions actuelles et au regard des données fournies par le président du conseil d’administration de la Cades au rapporteur général, la cible d’amortissement pour 2025 semble atteignable. La satisfaction de cet objectif mènerait la Cades en 2025 à un amortissement cumulé de 275 milliards d’euros pour un total de dette reprise de 396,5 milliards d’euros. La situation nette de la Cades, obtenue en faisant la différence entre le total de dette reprise et l’amortissement cumulé, serait alors de – 121,5 milliards d’euros, un montant toujours plus élevé qu’en 2020.
 
@@ -3684,8 +3696,9 @@ COMPARAISON DES TRAJECTOIRES PRÉVUES EN LOI DE FINANCEMENT DE LA SÉCURITÉ
 
 SOCIALE POUR 2024 ET DANS LE PROJET DE LOI DE FINANCEMENT DE LA SÉCURITÉ
 
-<!-- tableau id=p165-t171 pages=165 unite="(en milliards d’euros)" -->
-SOCIALE POUR 2025
+<!-- tableau id=p165-t171 pages=165 -->
+- **Titre** : SOCIALE POUR 2025
+- **Unité** : (en milliards d’euros)
 
 | LFSS 2024 | 2022 | 2023 (p) | 2024 (p) | 2025 (p) | 2026 (p) | 2027 (p) |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3698,9 +3711,9 @@ SOCIALE POUR 2025
 | Solde | – 19,7 | – 10,8 | – 18 | – 16 | – 17,7 | – 17,2 | – 19,9 |
 | Écart de solde | 0 |  |  |  |  |  | n.a. |
 |  |  | – 2,1 | – 7,5 | – 0,6 | – 0,9 | 0 |  |
-<!-- /tableau -->
 
-Source : annexe A de la loi de financement de la sécurité sociale pour 2024.
+- **Source** : annexe A de la loi de financement de la sécurité sociale pour 2024.
+<!-- /tableau -->
 
 - En 2024, la forte croissance des prestations induite par l’inflation constatée en 2023 et la revalorisation de 5,3 % des prestations sociales sont le principal facteur accélérateur des dépenses. Le ralentissement de la masse salariale (+ 3,2 % contre + 5,7 % en 2023) contribue à l’inverse à freiner l’évolution spontanée des recettes portant sur les revenus d’activité, notamment les cotisations et la contribution sociale généralisée (CSG).
 
@@ -3733,7 +3746,7 @@ Les principaux déterminants du scénario macro-économique qui sous-tend ces pr
 <!-- entete-page: — 167 — -->
 
 <!-- tableau id=p167-t096 pages=167 -->
-PRINCIPALES HYPOTHÈSES MACRO-ÉCONOMIQUES QUI SOUS-TENDENT LES ÉVOLUTIONS PRÉVISIONNELLES DÉCRITES DANS L’ANNEXE A (2022-2027)
+- **Titre** : PRINCIPALES HYPOTHÈSES MACRO-ÉCONOMIQUES QUI SOUS-TENDENT LES ÉVOLUTIONS PRÉVISIONNELLES DÉCRITES DANS L’ANNEXE A (2022-2027)
 
 | LFSS 2024 | 2022 | 2023 | 2024 (p) | 2025 (p) | 2026 (p) | 2027 (p) |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3749,7 +3762,7 @@ PRINCIPALES HYPOTHÈSES MACRO-ÉCONOMIQUES QUI SOUS-TENDENT LES ÉVOLUTIONS PRÉ
 | › Inflation hors tabac | 5,3 % |  |  |  |  |  | 1,75 % |
 | › |  | 4,8 % | 2,0 % | 1,8 % | 1,75 % | 1,75 % |  |
 
-* Masse salariale du secteur privé hors prime exceptionnelle de pouvoir d’achat et prime de partage de la valeur ajoutée. Source : annexes A du présent projet de loi de financement de la sécurité sociale.
+- **Note** : * Masse salariale du secteur privé hors prime exceptionnelle de pouvoir d’achat et prime de partage de la valeur ajoutée. Source : annexes A du présent projet de loi de financement de la sécurité sociale.
 <!-- /tableau -->
 
 On peut toutefois s’interroger sur le caractère réaliste de ces prévisions. Comme le rappelle le Haut Conseil des finances publiques dans son avis sur les projets de loi de finances et de financement de la sécurité sociale pour l’année 2025, « la prévision de croissance pour 2025 (1,1 %) apparaît en premier lieu un peu élevée compte tenu de l’orientation restrictive du scénario de finances publiques associé, qui se traduit notamment par un repli de la demande publique et des mesures de hausse des prélèvements obligatoires atteignant un point de PIB. Pour compenser cet impact restrictif, la prévision de croissance pour 2025 retient des hypothèses favorables sur le commerce mondial, l’investissement des entreprises et la baisse du taux d’épargne des ménages, qui correspondraient à une nette accélération de l’activité sans ajustement budgétaire ».
@@ -3766,15 +3779,15 @@ Par ailleurs, il convient de rappeler que, en application du troisième alinéa 
 la loi de programmation des finances publiques en vigueur. À titre d’exemple, la loi de programmation des finances publiques pour les années 2023 à 2027 (1) prévoit au II de son article 18 une évolution des dépenses des régimes obligatoires de base de sécurité sociale et des organismes concourant à leur financement – le FSV – ne pouvant excéder les montants qui figurent dans le tableau ci-après.
 
 <!-- tableau id=p168-t160 pages=168 -->
-ÉVOLUTION DES OBJECTIFS DE DÉPENSES POUR LE CHAMP « ROBSS + FSV » (2023-2027)
+- **Titre** : ÉVOLUTION DES OBJECTIFS DE DÉPENSES POUR LE CHAMP « ROBSS + FSV » (2023-2027)
 
 | Robss + FSV | 2023 | 2024 | 2025 | 2026 | 2027 |
 | --- | --- | --- | --- | --- | --- |
 | En % du produit intérieur brut | 21,7 | 21,9 | 21,9 | 21,9 | 21,8 |
 | En milliards d’euros courants | 610,9 | 641,8 | 665,2 | 685,8 | 705,4 |
-<!-- /tableau -->
 
-Source : projet de loi de programmation des finances publiques pour les années 2023 à 2027.
+- **Source** : projet de loi de programmation des finances publiques pour les années 2023 à 2027.
+<!-- /tableau -->
 
 L’exercice 2024 est donc le premier à comporter un tel écart des compteurs. L’analyse de ces écarts fait apparaître des constats divergents. L’année 2024 se distingue par le non-respect des plafonds inscrits en loi de programmation des finances publiques. Cet écart d’1,6 milliard d’euros reflète essentiellement la révision à la hausse de l’Ondam prévue par l’article 2 de présent projet de loi de financement.
 
@@ -3784,17 +3797,18 @@ La révision à la baisse des prévisions d’inflation exercerait également un
 
 RÉVISION DES DÉPENSES ENTRE LA LOI DE PROGRAMMATION DES FINANCES PUBLIQUES ET LE PROJET DE LOI DE FINANCEMENT DE LA SÉCURITÉ SOCIALE
 
-<!-- tableau id=p168-t470 pages=168 unite="(en milliards d’euros)" -->
-(ÉCART DES COMPTEURS)
+<!-- tableau id=p168-t470 pages=168 -->
+- **Titre** : (ÉCART DES COMPTEURS)
+- **Unité** : (en milliards d’euros)
 
 |  | 2023 | 2024 | 2025 | 2026 | 2027 |
 | --- | --- | --- | --- | --- | --- |
 | Dépenses prévues dans la LPFP 2023-2027 (1) | 610,9 | 641,8 | 665,2 | 685,8 | 705,4 |
 | Dépenses prévues dans le PLFSS 2025 (2) | 610,7 | 643,4 | 661,5 | 681,4 | 701,6 |
 | Écarts (2) – (1) | – 0,2 | 1,6 | – 3,7 | – 4,4 | – 3,9 |
-<!-- /tableau -->
 
-Source : annexe A du projet de loi de financement de la sécurité sociale pour 2025.
+- **Source** : annexe A du projet de loi de financement de la sécurité sociale pour 2025.
+<!-- /tableau -->
 
 La trajectoire sous-jacente au présent projet de loi de financement conduirait ainsi à des dépenses moindres de l’ordre de 10,6 milliards d’euros en cumulé.
 
@@ -3854,14 +3868,14 @@ En outre, l’objectif national de dépenses d’assurance maladie (Ondam) conna
 Les mesures nouvelles prévues par le présent projet de loi de financement conduisent à limiter la croissance de l’Ondam lors de l’exercice à venir à hauteur d’1,9 point, par rapport au tendanciel qui se traduirait par une hausse de 4,7 %, tirée en partie par les effets de la nouvelle convention médicale signée en juin 2024 et de la hausse du taux des cotisations dues par les employeurs à la Caisse nationale de retraites des agents des collectivités locales (CNRACL).
 
 <!-- tableau id=p171-t172 pages=171 -->
-VARIATION DE L’ONDAM HORS DÉPENSES DE CRISE (2023-2028)
+- **Titre** : VARIATION DE L’ONDAM HORS DÉPENSES DE CRISE (2023-2028)
 
 | 2023 | 2024 (p) | 2025 (p) | 2026 (p) | 2027 (p) | 2028 (p) |
 | --- | --- | --- | --- | --- | --- |
 | 0,3 % (a) | 3,3 % | 2,8 % | 2,9 % | 2,9 % | 2,9 % |
-<!-- /tableau -->
 
-Note : les dépenses supplémentaires liées à la mise en œuvre du Ségur de la santé sont prises en compte dans cette présentation. (a) y compris dépenses de crise sanitaire, lesquelles ont chuté de plus de 10 milliards en 2022 à 1,1 milliard en 2023. Sans prise en compte de ces dépenses, l’Ondam a progressé de 4,8 % en 2023. Source : annexe A du présent projet de loi de financement de la sécurité sociale.
+- **Note** : les dépenses supplémentaires liées à la mise en œuvre du Ségur de la santé sont prises en compte dans cette présentation. (a) y compris dépenses de crise sanitaire, lesquelles ont chuté de plus de 10 milliards en 2022 à 1,1 milliard en 2023. Sans prise en compte de ces dépenses, l’Ondam a progressé de 4,8 % en 2023. Source : annexe A du présent projet de loi de financement de la sécurité sociale.
+<!-- /tableau -->
 
 - La réforme des retraites issue de la loi de financement rectificative de la sécurité sociale pour 2023 précitée améliore les perspectives de solde de la branche vieillesse de 6,3 milliards d’euros à l’horizon 2027. Par rapport aux prévisions de la loi de financement de la sécurité sociale pour 2024, la nouvelle trajectoire intègre plusieurs mesures inscrites dans le présent projet de loi de financement aux effets pérennes sur le solde de la branche :
 
@@ -5228,14 +5242,14 @@ De nombreux départements se sont portés volontaires pour participer à l’exp
 Au cours de l’année 2024, vingt-sept départements se sont portés candidats pour participer à l’expérimentation dès le 1er janvier 2025. Certains d’entre eux ont exprimé le souhait d’entrer dans l’expérimentation avant le 30 avril 2024, mais sans être en mesure de transmettre la délibération du conseil départemental avant cette date. De plus, trois d’entre eux n’ont manifesté leur intérêt pour l’expérimentation qu’après le 30 avril 2024.
 
 <!-- tableau id=p238-t306 pages=238 -->
-DÉPARTEMENTS AYANT SOUHAITÉ PARTICIPER À L’EXPÉRIMENTATION
+- **Titre** : DÉPARTEMENTS AYANT SOUHAITÉ PARTICIPER À L’EXPÉRIMENTATION
 
 | Liste des vingt-quatre départements ayant manifesté leur souhait de participer à l’expérimentation avant le 30 avril 2024 | Aude ; Cantal ; Charente-Maritime ; Corrèze ; Côtes d’Armor ; Creuse ; Finistère ; Guyane ; Haute-Garonne ; Haute-Marne ; La Réunion ; Landes ; Lot ; Lot-et-Garonne ; Lozère ; Maine-et-Loire ; Mayenne ; Métropole de Lyon ; Morbihan ; Nièvre ; Pas-de-Calais ; Pyrénées-Orientales ; Savoie ; Seine-Saint-Denis. |
 | --- | --- |
 | Liste des trois départements ayant manifesté leur souhait de participer à l’expérimentation après le 30 avril 2024 | Aisne ; Loire-Atlantique ; Vaucluse. |
-<!-- /tableau -->
 
-Source : commission des affaires sociales d’après la fiche d’impact de l’article 21 du PLFSS 2025.
+- **Source** : commission des affaires sociales d’après la fiche d’impact de l’article 21 du PLFSS 2025.
+<!-- /tableau -->
 
 <!-- p. 239 -->
 <!-- entete-page: — 239 — -->
@@ -5314,8 +5328,9 @@ Au total, l’expérimentation engendrerait un surcoût pour la sécurité socia
 
 - le financement de la convergence des points GIR départementaux dans les départements expérimentateurs à hauteur du troisième décile de la distribution nationale des valeurs de point GIR constatée en 2024 (25 millions d’euros).
 
-<!-- tableau id=p241-t314 pages=241 unite="(en millions d’euros)" -->
-DÉCOMPOSITION DES TRANSFERTS FINANCIERS RELATIFS À L’EXPÉRIMENTATION
+<!-- tableau id=p241-t314 pages=241 -->
+- **Titre** : DÉCOMPOSITION DES TRANSFERTS FINANCIERS RELATIFS À L’EXPÉRIMENTATION
+- **Unité** : (en millions d’euros)
 
 |  | 2025 | 2025 | 2026 | 2026 | 2027 | 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5327,9 +5342,9 @@ DÉCOMPOSITION DES TRANSFERTS FINANCIERS RELATIFS À L’EXPÉRIMENTATION
 | dont coût résultant de la prise en charge, dans un établissement expérimentateur, de résidents originaires d’un département non-expérimentateur | – 85 |  | – 87 |  | – 90 |  |
 | dont convergence des points GIR pour 2025 |  | – 25 |  | – 25 |  | – 26 |
 | dont écart de dynamique entre dépenses et recettes reprises | 0 |  | – 10 |  | – 19 |  |
-<!-- /tableau -->
 
-Source : commission des affaires sociales d’après la fiche d’impact de l’article 21 du PLFSS.
+- **Source** : commission des affaires sociales d’après la fiche d’impact de l’article 21 du PLFSS.
+<!-- /tableau -->
 
 * *     *
 
@@ -5762,15 +5777,16 @@ FAIT L’OBJET DE PLUSIEURS ÉVOLUTIONS DANS LE PASSÉ
 
 ÉCONOMIES GÉNÉRÉES PAR LE DÉCALAGE DE LA DATE DE REVALORISATION
 
-<!-- tableau id=p260-t430 pages=260 unite="(en milliards d’euros)" -->
-ANNUELLE DES PENSIONS AU 1ER OCTOBRE
+<!-- tableau id=p260-t430 pages=260 -->
+- **Titre** : ANNUELLE DES PENSIONS AU 1ER OCTOBRE
+- **Unité** : (en milliards d’euros)
 
 | Année | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- |
 | Économies générées | 0,9 | 1,2 | 1,2 |
-<!-- /tableau -->
 
-Source : commission des affaires sociales.
+- **Source** : commission des affaires sociales.
+<!-- /tableau -->
 
 Dans un objectif de clarification, la loi de financement de la sécurité sociale pour 2018 a harmonisé les dates de revalorisation des pensions de retraite et de l’Aspa au 1er janvier de chaque année (3). Cette modification a notamment eu pour conséquence d’anticiper la mise en œuvre de l’augmentation du montant de l’Aspa prévu par cette même loi. L’on rappellera toutefois que l’article 41 de la loi de financement pour 2018 a également prévu l’absence d’indexation des pensions de retraite pour l’année 2018.
 
@@ -5884,14 +5900,14 @@ En effet, si la revalorisation intervenait en juillet 2025, alors le coefficient
 ÉVOLUTION DES PÉRIODES DE RÉFÉRENCE PRISES EN COMPTE POUR LA
 
 <!-- tableau id=p265-t258 pages=265 -->
-REVALORISATION DES PENSIONS DE RETRAITE
+- **Titre** : REVALORISATION DES PENSIONS DE RETRAITE
 
 | Revalorisation le 1er janvier 2025 | Revalorisation le 1er juillet 2025 |
 | --- | --- |
 | Moyenne des IPCHT de novembre 2023 à octobre 2024 divisé par Moyenne des IPCHT de novembre 2022 à octobre 2023 | Moyenne des IPCHT de mai 2024 à avril 2025 divisé par Moyenne des IPCHT de mai 2023 à avril 2024 |
-<!-- /tableau -->
 
-Source : commission des affaires sociales.
+- **Source** : commission des affaires sociales.
+<!-- /tableau -->
 
 Or, ce changement conduit à exclure du calcul du coefficient de revalorisation l’évolution de l’inflation constatée entre novembre 2022 et avril 2023, laquelle était encore très dynamique comme le démontre le graphique suivant. Ainsi, sur les six premiers mois de la période de référence actuelle (novembre 2022 à avril 2023), l’IPCHT a augmenté de 2,7 % tandis qu’il n’a augmenté que de 0,9 % sur les six premiers mois de la future période de référence (mai 2023 à octobre 2023).
 
@@ -6049,8 +6065,9 @@ D’autre part, l’article L. 434-1 du même code prévoit que son montant est 
 
 À partir des chiffres donnés au 1er avril 2016 par l’article D. 434-1 du code de la sécurité sociale s’obtient le barème forfaitaire ci-après, qui montre une hausse de 4,6 % entre 2023 et 2024.
 
-<!-- tableau id=p271-t153 pages=271 unite="(en euros)" -->
-MONTANT DE L’INDEMNITÉ EN CAPITAL SELON LE TAUX D’INCAPACITÉ PERMANENTE DEPUIS LE 1ER AVRIL 2024
+<!-- tableau id=p271-t153 pages=271 -->
+- **Titre** : MONTANT DE L’INDEMNITÉ EN CAPITAL SELON LE TAUX D’INCAPACITÉ PERMANENTE DEPUIS LE 1ER AVRIL 2024
+- **Unité** : (en euros)
 
 | Taux d’incapacité permanente | Montant de l’indemnité en capital |
 | --- | --- |
@@ -6063,9 +6080,9 @@ MONTANT DE L’INDEMNITÉ EN CAPITAL SELON LE TAUX D’INCAPACITÉ PERMANENTE DE
 | 7 % | 3 358,99 |
 | 8 % | 4 007,52 |
 | 9 % | 4 714,69 |
-<!-- /tableau -->
 
-Source : assurance maladie.
+- **Source** : assurance maladie.
+<!-- /tableau -->
 
 - Si l’incapacité permanente de l’assuré atteint ou dépasse 10 %, ce dernier perçoit une rente viagère calculée sur la base du salaire des douze derniers mois précédant l’arrêt, multiplié par le taux d’incapacité utile, c’est-à-dire réduit de moitié pour la partie de taux ne dépassant pas 50 % et augmenté de moitié pour la partie supérieure à ce seuil, ainsi que le prévoit l’article R. 434-2 du même code (1).
 
@@ -6356,7 +6373,7 @@ Il s’agirait d’un forfait tiré là encore du référentiel dit Mornet.
 - Le 8° modifie la première phrase du premier alinéa de l’article L. 452-3 du même code pour réaffirmer que peut être sollicitée auprès du juge la réparation complémentaire, par l’employeur, de « l’ensemble des préjudices n’ayant pas fait l’objet d’une réparation forfaitaire » par la sécurité sociale (a) et pour préciser qu’une telle demande ne pourra concerner, pour les souffrances physiques et morales, que celles « endurées avant la date de consolidation » de la victime (b), ce qui est cohérent puisque les préjudices personnels ultérieurs sont intégrés dans la part de la rente ou de l’indemnité liée au déficit fonctionnel permanent.
 
 <!-- tableau id=p283-t226 pages=283 -->
-RÉCAPITULATION DES PARAMÈTRES D’INDEMNISATION DE L’INCAPACITÉ PERMANENTE AVANT ET APRÈS L’ARTICLE 24 DU PLFSS
+- **Titre** : RÉCAPITULATION DES PARAMÈTRES D’INDEMNISATION DE L’INCAPACITÉ PERMANENTE AVANT ET APRÈS L’ARTICLE 24 DU PLFSS
 
 | Alinéas du I | Droit existant | Dispositif proposé |
 | --- | --- | --- |
@@ -6366,9 +6383,9 @@ RÉCAPITULATION DES PARAMÈTRES D’INDEMNISATION DE L’INCAPACITÉ PERMANENTE 
 | Réparation après intervention du juge |  |  |
 | › Majoration pour FIE (7°) | Taux d’IP professionnelle réel x salaire annuel réel Plusieurs règles de plafonnement | Part professionnelle majorée Taux d’IP professionnelle réel x salaire annuel réel Part fonctionnelle majorée Taux d’IP fonctionnelle x référentiel dit Mornet |
 | ›› Réparation complémentaire par l’employeur (8°) | Souffrances physiques et morales | Souffrances physiques et morales endurées avant la consolidation |
-<!-- /tableau -->
 
-Source : commission des affaires sociales d’après l’article 24 et l’annexe 9 du projet de loi de financement de la sécurité sociale.
+- **Source** : commission des affaires sociales d’après l’article 24 et l’annexe 9 du projet de loi de financement de la sécurité sociale.
+<!-- /tableau -->
 
 <!-- p. 284 -->
 <!-- entete-page: — 284 — -->
@@ -6402,8 +6419,9 @@ S’agissant des recettes, l’annexe 9 du projet de loi de financement de la s�
 
 Les données du tableau ci-après concernent le régime général et celui des salariés agricoles pour les dépenses, mais seulement le premier pour les recettes.
 
-<!-- tableau id=p285-t198 pages=285 unite="(en millions d’euros)" -->
-INCIDENCE FINANCIÈRE DE L’ARTICLE 24 DU PLFSS DE 2025 À 2028 (P)
+<!-- tableau id=p285-t198 pages=285 -->
+- **Titre** : INCIDENCE FINANCIÈRE DE L’ARTICLE 24 DU PLFSS DE 2025 À 2028 (P)
+- **Unité** : (en millions d’euros)
 
 |  | 2025 | 2026 | 2027 | 2028 |
 | --- | --- | --- | --- | --- |
@@ -6416,9 +6434,9 @@ INCIDENCE FINANCIÈRE DE L’ARTICLE 24 DU PLFSS DE 2025 À 2028 (P)
 | rentes |  | \+ 1 | \+ 3 | \+ 4 |
 | Recettes – régime général |  | \+ 30 | \+ 60 | \+ 60 |
 | Coût net – régime général |  | \+ 21,3 | \+ 48,9 | \+ 65,9 |
-<!-- /tableau -->
 
-Note : en 2026, n’est concerné que le second semestre. Source : annexe 9 du projet de loi de financement de la sécurité sociale pour 2026 à 2028.
+- **Note** : en 2026, n’est concerné que le second semestre. Source : annexe 9 du projet de loi de financement de la sécurité sociale pour 2026 à 2028.
+<!-- /tableau -->
 
 * *     *
 
@@ -6473,17 +6491,18 @@ Le tableau ci-après rend compte de l’évolution de la dotation du FMIS, issue
 <!-- p. 288 -->
 <!-- entete-page: — 288 — -->
 
-<!-- tableau id=p288-t090 pages=288 unite="(en millions d’euros)" -->
-ÉVOLUTION DES DOTATIONS DU FMIS
+<!-- tableau id=p288-t090 pages=288 -->
+- **Titre** : ÉVOLUTION DES DOTATIONS DU FMIS
+- **Unité** : (en millions d’euros)
 
 |  | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- |
 | Dotation branche maladie | 1 032 | 1 035 | 1 062 | 894 | 633 |
 | Dotation branche autonomie | 100 | 90 | 87 | 90 | 86 |
 | Dotation globale | 1 132 | 1 125 | 1 149 | 984 | 719 |
-<!-- /tableau -->
 
-Sources : lois de financement de la sécurité sociale.
+- **Source** : lois de financement de la sécurité sociale.
+<!-- /tableau -->
 
 - Dans le secteur médico-social, le FMIS finance à titre principal le programme « ESMS numérique » qui vise à généraliser l’utilisation du numérique dans ces établissements, via le déploiement d’un dossier usager informatisé (DUI) pour chaque personne accompagnée et l’accélération de la mise en conformité des logiciels métier. Ce programme est financé à hauteur de 600 millions d’euros sur la période 2021-2025, dont 423 millions d’euros issus du Ségur de la santé. Il est actuellement en phase de généralisation, ce qui doit permettre d’en faire bénéficier un peu plus de 36 000 établissements.
 
@@ -6506,15 +6525,16 @@ Enfin, la CNSA contribue au développement de l’habitat inclusif, comme altern
 
 Après plusieurs années d’augmentation, il est prévu que la dotation de la branche autonomie au FIR soit stabilisée à 190 millions d’euros pour 2025.
 
-<!-- tableau id=p289-t196 pages=289 unite="(en millions d’euros)" -->
-ÉVOLUTION DE LA CONTRIBUTION DE LA CNSA AU FIR
+<!-- tableau id=p289-t196 pages=289 -->
+- **Titre** : ÉVOLUTION DE LA CONTRIBUTION DE LA CNSA AU FIR
+- **Unité** : (en millions d’euros)
 
 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- |
 | 141,44 | 168,3 | 178,4 | 190 | 190 |
-<!-- /tableau -->
 
-Source : lois de financement de la sécurité sociale.
+- **Source** : lois de financement de la sécurité sociale.
+<!-- /tableau -->
 
 III.  LA DOTATION DE LA BRANCHE MALADIE À L’ONIAM
 
@@ -6537,15 +6557,16 @@ Pour 2024, cette dotation avait été augmentée de plus de 25 millions d’euro
 
 Pour 2025, la dotation de l’assurance maladie sera portée à 181,2 millions d’euros. L’exposé des motifs indique que ce montant « a été calculé en fonction de la prévision de dépenses pour 2024 ». L’annexe 2 du présent projet de loi (1) indique en effet que le résultat de l’Oniam sera négatif en 2024, à hauteur de 28,8 millions d’euros. En l’absence de capacité d’autofinancement, l’équilibre des comptes de l’Oniam repose maintenant intégralement sur les dotations votées en lois de finances et de financement de la sécurité sociale, sous réserve des recouvrements de créances, estimés à 18 millions d’euros pour l’an prochain.
 
-<!-- tableau id=p290-t297 pages=290 unite="(en millions d’euros)" -->
-ÉVOLUTION DE LA DOTATION DE L’ASSURANCE MALADIE À L’ONIAM
+<!-- tableau id=p290-t297 pages=290 -->
+- **Titre** : ÉVOLUTION DE LA DOTATION DE L’ASSURANCE MALADIE À L’ONIAM
+- **Unité** : (en millions d’euros)
 
 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- |
 | 130 | 135 | 135 | 160,2 | 181,23 |
-<!-- /tableau -->
 
-Source : lois de financement de la sécurité sociale.
+- **Source** : lois de financement de la sécurité sociale.
+<!-- /tableau -->
 
 IV.  LES DOTATIONS AUX FONDS D’INDEMNISATION ET DE PRISE EN
 
@@ -6666,17 +6687,18 @@ Les dotations de la branche AT-MP et de l’État ainsi que les produits issus d
 
 Le rapporteur se félicite de lire dans le projet annuel de performances (PAP) de la mission Santé du projet de loi de finances (PLF) pour 2025 que le Fiva a pu accélérer ses délais de traitement en 2024, présentant aux victimes une décision dans le délai de six mois pour 88 % des cas, contre 67 % en 2023, et augmenter la part des offres qu’il paie en moins de deux mois, pour 97 % des dossiers, contre 95 %.
 
-<!-- tableau id=p293-t221 pages=293 unite="(en millions d’euros)" -->
-MONTANT DES DOTATIONS AU FIVA DE 2017 À 2025 (P)
+<!-- tableau id=p293-t221 pages=293 -->
+- **Titre** : MONTANT DES DOTATIONS AU FIVA DE 2017 À 2025 (P)
+- **Unité** : (en millions d’euros)
 
 |  | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | État | 7,36 | 7,36 | 7,76 | 7,68 | 7,68 | 7,68 | 7,52 | 7,56 | 8,00 |
 | Br. AT-MP | 250,00 | 270,00 | 260,00 | 260,00 | 220,00 | 220,00 | 220,00 | 353,00 | 465,00 |
 | Total | 257,36 | 277,36 | 267,76 | 267,68 | 227,68 | 227,68 | 227,52 | 360,56 | 473,00 |
-<!-- /tableau -->
 
-Note : la dotation de l’État, affichée à 8 millions d’euros, devrait comme chaque année faire l’objet d’une mise en réserve (1). Source : commission des affaires sociales d’après le rapport d’activité du Fiva pour 2023, les annexes des projets de loi de finances (PLF) pour 2024 et 2025 et le PLFSS 2025.
+- **Note** : la dotation de l’État, affichée à 8 millions d’euros, devrait comme chaque année faire l’objet d’une mise en réserve (1). Source : commission des affaires sociales d’après le rapport d’activité du Fiva pour 2023, les annexes des projets de loi de finances (PLF) pour 2024 et 2025 et le PLFSS 2025.
+<!-- /tableau -->
 
 B.  LE FONDS DE CESSATION ANTICIPÉE DES TRAVAILLEURS DE
 
@@ -6761,7 +6783,7 @@ La dotation pour 2025 financerait cette tendance et comblerait le résultat cumu
 <!-- entete-page: — 295 — -->
 
 <!-- tableau id=p295-t088 pages=295 -->
-RÉPARTITION DE LA DOTATION DE LA BRANCHE AT-MP AU FCAATA DE 2021 À 2025 (P)
+- **Titre** : RÉPARTITION DE LA DOTATION DE LA BRANCHE AT-MP AU FCAATA DE 2021 À 2025 (P)
 
 |  | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -6771,9 +6793,9 @@ RÉPARTITION DE LA DOTATION DE LA BRANCHE AT-MP AU FCAATA DE 2021 À 2025 (P)
 | Compensation des départs dérogatoires | 75 | 66 | 58 | 67 | 72 |
 | Charges de gestion | 5 | 4 | 4 | 5 | 5 |
 | Total | 408 | 373 | 364 | 389 | 404 |
-<!-- /tableau -->
 
-Source : rapport à la Commission des comptes de la sécurité sociale (octobre 2024).
+- **Source** : rapport à la Commission des comptes de la sécurité sociale (octobre 2024).
+<!-- /tableau -->
 
 V.  UNE FRANCHE REVALORISATION DU TRANSFERT À LA BRANCHE
 
@@ -7010,8 +7032,9 @@ Entre 2024 et 2028, les dépenses augmenteraient plus vite que les recettes au c
 
 DE LA BRANCHE MALADIE DES ROBSS DE 2022 À 2028 (P)
 
-<!-- tableau id=p306-t116 pages=306 unite="(en milliards d’euros ; en pourcentage)" -->
-DE LA LFSS 2024 AU PLFSS 2025
+<!-- tableau id=p306-t116 pages=306 -->
+- **Titre** : DE LA LFSS 2024 AU PLFSS 2025
+- **Unité** : (en milliards d’euros ; en pourcentage)
 
 |  | 2022 › Première prévision – LFSS 2024 | 2023 › Première prévision – LFSS 2024 | 2024 › Première prévision – LFSS 2024 | 2025 › Première prévision – LFSS 2024 | 2026 › Première prévision – LFSS 2024 | 2027 › Première prévision – LFSS 2024 | 2028 › Première prévision – LFSS 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7024,9 +7047,9 @@ DE LA LFSS 2024 AU PLFSS 2025
 | Dépenses | s. o. | 243,9 | 253,6 | 260,8 | 268,3 | 276,2 | 284,4 |
 | Variation |  | 0,7 % | 4,0 % | 2,8 % | 2,9 % | 2,9 % | 3,0 % |
 | Solde |  | – 11,1 | – 14,6 | – 13,4 | – 14,2 | – 14,3 | – 14,9 |
-<!-- /tableau -->
 
-Note : le taux de variation indiqué court d’un exercice à l’autre, non entre la prévision et la rectification. Sources : annexe A de la LFSS 2024 et du PLFSS 2025.
+- **Note** : le taux de variation indiqué court d’un exercice à l’autre, non entre la prévision et la rectification. Sources : annexe A de la LFSS 2024 et du PLFSS 2025.
+<!-- /tableau -->
 
 * *     *
 
@@ -7199,8 +7222,9 @@ Source : annexe 5 du projet de loi de financement de la sécurité sociale.
 
 Si l’épidémie de covid-19 n’entraîne pas de surcoût par rapport à l’exercice en cours (a), plusieurs déterminants de l’Ondam appellent un commentaire (b).
 
-<!-- tableau id=p313-t295 pages=313 unite="(en milliards d’euros ; en pourcentage)" -->
-MONTANT DES SOUS-OBJECTIFS DE L’ONDAM EN 2025 (P)
+<!-- tableau id=p313-t295 pages=313 -->
+- **Titre** : MONTANT DES SOUS-OBJECTIFS DE L’ONDAM EN 2025 (P)
+- **Unité** : (en milliards d’euros ; en pourcentage)
 
 |  | 2024 retraité | 2025 | Évolution |
 | --- | --- | --- | --- |
@@ -7214,9 +7238,9 @@ MONTANT DES SOUS-OBJECTIFS DE L’ONDAM EN 2025 (P)
 | Hors covid-19 | sans objet | 263,4 | sans objet |
 | Hors covid-19 et Ségur de la santé | à champ | 254,4 | à champ |
 | Hors covid-19, Ségur et inflation exceptionnelle | constant | 241,6 | constant |
-<!-- /tableau -->
 
-Source : annexe 5 du projet de loi de financement de la sécurité sociale.
+- **Source** : annexe 5 du projet de loi de financement de la sécurité sociale.
+<!-- /tableau -->
 
 # a. Un effort stable pour la crise sanitaire
 
@@ -7233,8 +7257,9 @@ Le PLFSS 2025 comprend dans le champ de l’Ondam des mesures nouvelles ayant un
 
 Le rapporteur général commentera certaines d’entre elles, dans l’ordre du tableau ci-après plutôt que dans celui des six sous-objectifs de l’Ondam.
 
-<!-- tableau id=p314-t135 pages=314 unite="(en milliards d’euros)" -->
-EFFET DES MESURES NOUVELLES SUR L’ONDAM POUR 2025
+<!-- tableau id=p314-t135 pages=314 -->
+- **Titre** : EFFET DES MESURES NOUVELLES SUR L’ONDAM POUR 2025
+- **Unité** : (en milliards d’euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -7255,9 +7280,9 @@ EFFET DES MESURES NOUVELLES SUR L’ONDAM POUR 2025
 | › Régulation des produits de santé |  | – 1,6 |
 | › Baisse de prix |  | – 1,2 |
 | › Maîtrise des volumes |  | – 0,4 |
-<!-- /tableau -->
 
-Source : commission des affaires sociales d’après l’annexe 5 du projet de loi de financement de la sécurité sociale.
+- **Source** : commission des affaires sociales d’après l’annexe 5 du projet de loi de financement de la sécurité sociale.
+<!-- /tableau -->
 
 - Le déficit passé de la Caisse nationale de retraites des agents des collectivités locales (CNRACL), à laquelle sont aussi affiliés les membres de la fonction publique hospitalière (FPH), comme son niveau prévisionnel pour l’année en cours et celles à venir (cf. supra le commentaire des articles 11 et 13) invitent l’autorité réglementaire à relever de 4 points le taux de la cotisation des employeurs pour ce régime obligatoire (Robss) servant des prestations de vieillesse distinctes de celles du régime général. Cela fait partie d’une des solutions envisagées dans un rapport inter-inspections publié à la faveur des « revues de dépenses » (1).
 
@@ -7335,10 +7360,8 @@ Le rapporteur général sera extrêmement vigilant quant aux amendements que le 
 
 Article 28 Objectif de dépenses de la branche accidents du travail
 
-# et maladies professionnelles
-
 <!-- tableau id=p318-t111 pages=318 -->
-et maladies professionnelles
+- **Titre** : et maladies professionnelles
 
 |  |
 | --- |
@@ -7444,8 +7467,9 @@ Les années 2026 à 2028 enregistreraient un déficit de 0,5 milliard d’euros 
 
 ÉVOLUTION DES PRÉVISIONS DES RECETTES, DES DÉPENSES ET DU SOLDE
 
-<!-- tableau id=p322-t102 pages=322 unite="(en milliards d’euros)" -->
-DE LA BRANCHE AT-MP DES ROBSS DE 2019 À 2028 (P)
+<!-- tableau id=p322-t102 pages=322 -->
+- **Titre** : DE LA BRANCHE AT-MP DES ROBSS DE 2019 À 2028 (P)
+- **Unité** : (en milliards d’euros)
 
 |  |  | Placss 2023 | 2019 › Placss 2023 | Placss 2023 | 2020 › Placss 2023 | Placss 2023 | 2021 › Placss 2023 | Placss 2023 | 2022 › Placss 2023 | Placss 2023 | 2023 › Placss 2023 | LFSS 2024 | 2024 › LFSS 2024 | LFSS 2024 | 2025 › LFSS 2024 | LFSS 2024 | 2026 › LFSS 2024 | LFSS 2024 | 2027 › LFSS 2024 | s. o. | 2028 s. o. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7456,9 +7480,9 @@ DE LA BRANCHE AT-MP DES ROBSS DE 2019 À 2028 (P)
 | › Recettes |  | s. o. |  |  |  |  |  |  |  |  |  | 16,7 |  | 17,1 |  | 17,0 |  | 17,6 |  | 18,1 |  |
 | › Dépenses |  |  |  |  |  |  |  |  |  |  |  | 16,0 |  | 17,0 |  | 17,4 |  | 18,2 |  | 18,6 |  |
 |  | Solde |  |  |  |  |  |  |  |  |  |  |  | 0,7 |  | 0,2 |  | – 0,4 |  | – 0,6 |  | – 0,5 |
-<!-- /tableau -->
 
-Source : annexe A de la loi de financement de la sécurité sociale pour 2024 ; projet de loi d’approbation des comptes de la sécurité sociale (Placss) de l’année 2023 ; annexe A du projet de loi de financement de la sécurité sociale pour 2025.
+- **Source** : annexe A de la loi de financement de la sécurité sociale pour 2024 ; projet de loi d’approbation des comptes de la sécurité sociale (Placss) de l’année 2023 ; annexe A du projet de loi de financement de la sécurité sociale pour 2025.
+<!-- /tableau -->
 
 * *     *
 
@@ -7466,7 +7490,7 @@ Source : annexe A de la loi de financement de la sécurité sociale pour 2024 ; 
 <!-- entete-page: — 323 — -->
 
 <!-- tableau id=p323-t099 pages=323 -->
-Article 29 Objectif de dépenses de la branche vieillesse pour 2025
+- **Titre** : Article 29 Objectif de dépenses de la branche vieillesse pour 2025
 
 |  |
 | --- |
@@ -7522,16 +7546,17 @@ Les régimes spéciaux connaissent quant à eux une progression plus modérée d
 <!-- p. 326 -->
 <!-- entete-page: — 326 — -->
 
-<!-- tableau id=p326-t092 pages=326 unite="(en milliards d’euros)" -->
-LES COMPTES DE LA BRANCHE VIEILLESSE EN 2023 ET 2024
+<!-- tableau id=p326-t092 pages=326 -->
+- **Titre** : LES COMPTES DE LA BRANCHE VIEILLESSE EN 2023 ET 2024
+- **Unité** : (en milliards d’euros)
 
 |  | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
 | 2023 | 272,5 | 275,1 | – 2,6 |
 | 2024 | 287,4 | 293,7 | – 6,3 |
-<!-- /tableau -->
 
-Source : projet de loi de financement de la sécurité sociale pour 2025.
+- **Source** : projet de loi de financement de la sécurité sociale pour 2025.
+<!-- /tableau -->
 
 Ces prévisions prennent en compte les effets de la réforme des retraites adoptée en loi de financement rectificative de la sécurité sociale pour 2023. Comme le rappelle le rapport à la Commission des comptes de la sécurité sociale d’octobre, la combinaison des effets de la réforme pour l’année 2024 induirait des dépenses supplémentaires de l’ordre de 400 millions d’euros en 2024 essentiellement liées à la revalorisation du minimum contributif.
 
@@ -7552,17 +7577,18 @@ A.  DES DÉPENSES LIÉES PRINCIPALEMENT À LA FORTE REVALORISATION DES PRESTATIO
 
 ÉVOLUTION DES MONTANTS ET DE L’OBJECTIF DE DÉPENSES
 
-<!-- tableau id=p327-t103 pages=327 unite="(en milliards d’euros)" -->
-DE LA BRANCHE VIEILLESSE DES ROBSS
+<!-- tableau id=p327-t103 pages=327 -->
+- **Titre** : DE LA BRANCHE VIEILLESSE DES ROBSS
+- **Unité** : (en milliards d’euros)
 
 |  | 2021 | 2022 | 2023 | 2024 (p) | 2025 (p) |
 | --- | --- | --- | --- | --- | --- |
 | Montants et objectifs des dépenses | 250,5 | 263,3 | 275,1 | 293,7 | 300,2 |
 | Augmentation d’un exercice à l’autre (euros) | 4,4 | 12,8 | 11,8 | 18,6 | 6,5 |
 | Augmentation d’un exercice à l’autre (pourcentage) | 1,8 % | 5,1 % | 4,4 % | 6,8 % | 2,2 % |
-<!-- /tableau -->
 
-Source : annexe B du projet de loi de financement de la sécurité sociale pour 2023 et annexe A du projet de loi de financement de la sécurité sociale pour 2025.
+- **Source** : annexe B du projet de loi de financement de la sécurité sociale pour 2023 et annexe A du projet de loi de financement de la sécurité sociale pour 2025.
+<!-- /tableau -->
 
 - Ce coup de frein s’explique essentiellement par la mesure prévue à l’article 23 du présent projet de loi, lequel organise le décalage de la date de revalorisation des pensions du 1er janvier au 1er juillet. Comme cela est précisé au commentaire dudit article 23, cette mesure contribue à freiner les dépenses via un double effet :
 
@@ -7581,17 +7607,18 @@ La rapporteure pour la branche vieillesse ne peut naturellement que constater qu
 <!-- p. 328 -->
 <!-- entete-page: — 328 — -->
 
-<!-- tableau id=p328-t095 pages=328 unite="(en milliards d’euros)" -->
-ÉVOLUTION DES RECETTES, DÉPENSES ET SOLDE DE L’ASSURANCE VIEILLESSE (ROBSS)
+<!-- tableau id=p328-t095 pages=328 -->
+- **Titre** : ÉVOLUTION DES RECETTES, DÉPENSES ET SOLDE DE L’ASSURANCE VIEILLESSE (ROBSS)
+- **Unité** : (en milliards d’euros)
 
 |  | 2023 | 2024 | 2025 | 2026 | 2027 | 2028 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Recettes | 272,5 | 287,4 | 297,1 | 307,6 | 315,9 | 322,1 |
 | Dépenses | 275,1 | 293,7 | 300,2 | 309,3 | 318,6 | 328,2 |
 | Solde | -2,6 | -6,3 | -3,1 | -1,7 | -2,7 | -6,1 |
-<!-- /tableau -->
 
-Source : annexe A du projet de loi de financement de la sécurité sociale pour 2025.
+- **Source** : annexe A du projet de loi de financement de la sécurité sociale pour 2025.
+<!-- /tableau -->
 
 ÉVOLUTION DU SOLDE DE L’ASSURANCE VIEILLESSE (ROBSS HORS FSV)
 
@@ -7720,7 +7747,7 @@ Les recettes de la branche famille s’établiraient à 59,67 milliards d’euro
 ÉVOLUTION DES DÉPENSES ET DES RECETTES DE LA BRANCHE FAMILLE
 
 <!-- tableau id=p332-t275 pages=332 -->
-ENTRE 2023 ET 2025
+- **Titre** : ENTRE 2023 ET 2025
 
 |  | 2023 › Montant (M€) | 2024 (p) › Montant (M€) | 2024 (p) › Évolution 2024/2023 (M€) | 2024 (p) › Évolution 2024/2023 (%) | 2025 (p) › Montant (M€) | 2025 (p) › Évolution 2025/2024 (M€) | 2025 (p) › Évolution 2025/2024 (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7736,9 +7763,9 @@ ENTRE 2023 ET 2025
 | › Transferts | 190 | 201 | 11 | 5,7 % | 207 | 6 | 3,2 % |
 | › Autres produits | 829 | 921 | 92 | 11,1 % | 915 | – 6 | – 0,6 % |
 | SOLDE | 1 016 | 287 | – 729 | – 72 % | – 61 | – 348 | – 121 % |
-<!-- /tableau -->
 
-Note : M€ = millions d’euros. Source : Rapport à la Commission des comptes de la sécurité sociale, octobre 2024.
+- **Note** : M€ = millions d’euros. Source : Rapport à la Commission des comptes de la sécurité sociale, octobre 2024.
+<!-- /tableau -->
 
 (1) Le bandeau famille correspond à une réduction du taux des cotisations d’allocations familiales à la charge de l’employeur pour les salariés dont la rémunération annuelle n’excède pas 3,5 Smic.
 
@@ -7817,7 +7844,7 @@ En 2025, la branche autonomie demeurerait excédentaire, avec un solde positif q
 ÉVOLUTION DES DÉPENSES ET DES RECETTES DE LA BRANCHE AUTONOMIE
 
 <!-- tableau id=p336-t096 pages=336 -->
-ENTRE 2023 ET 2025
+- **Titre** : ENTRE 2023 ET 2025
 
 |  | 2023 › Montant (M€) | 2024 › Montant (M€) | 2024 › Évolution 2024/2023 (M€) | 2024 › Évolution 2024/2023 (%) | 2025 › Montant (M€) | 2025 › Évolution 2025/2024 (M€) | 2025 › Évolution 2025/2024 (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7844,10 +7871,9 @@ ENTRE 2023 ET 2025
 | Autres produits | 38 | 17 | - 21 | - 55 % | 38 | 21 | - 124 % |
 | SOLDE | - 575 | 930 | 1 505 | – | 178 | - 752 | - 81 % |
 
-* Fonds d’intervention régional.
+- **Note** : * Fonds d’intervention régional.
+- **Source** : commission des affaires sociales d’après rapport à la Commission des comptes de la sécurité sociale, octobre 2024.
 <!-- /tableau -->
-
-Source : commission des affaires sociales d’après rapport à la Commission des comptes de la sécurité sociale, octobre 2024.
 
 II.  LES OBJECTIFS DE DÉPENSES DE LA BRANCHE AUTONOMIE
 
@@ -7870,15 +7896,16 @@ I.  UN SOLDE EN EXCÉDENT POUR LA TROISIÈME ANNÉE CONSÉCUTIVE
 
 - Entre 2021 et 2022, le solde du Fonds de solidarité vieillesse (FSV) s’est amélioré de 2,8 milliards d’euros pour redevenir excédentaire à 1,3 milliard d’euros. La légère dégradation survenue en 2023 (1,1 milliard d’euros) se poursuivrait en 2024.
 
-<!-- tableau id=p337-t301 pages=337 unite="(en milliards d’euros)" -->
-EXÉCUTION ET PRÉVISIONS DE SOLDE DU FONDS DE SOLIDARITÉ VIEILLESSE
+<!-- tableau id=p337-t301 pages=337 -->
+- **Titre** : EXÉCUTION ET PRÉVISIONS DE SOLDE DU FONDS DE SOLIDARITÉ VIEILLESSE
+- **Unité** : (en milliards d’euros)
 
 |  | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | 2028 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Solde | 1,3 | 1,1 | 0,8 | 0,7 | 0,9 | 1,9 | 3,1 |
-<!-- /tableau -->
 
-Source : annexe A du projet de loi de financement de la sécurité sociale pour 2025.
+- **Source** : annexe A du projet de loi de financement de la sécurité sociale pour 2025.
+<!-- /tableau -->
 
 Si aucune mesure de la loi de financement de la sécurité sociale pour 2023 ne concernait directement le FSV, la réforme des retraites adoptée en loi de financement rectificative (1) comportait plusieurs dispositions qui affectent l’activité du FSV :
 
@@ -7967,7 +7994,7 @@ Dans le détail, le rendement de la CSG sur les revenus du capital augmenterait 
 CONTRIBUTION DES PRINCIPAUX FACTEURS À L’ÉVOLUTION DES CHARGES
 
 <!-- tableau id=p341-t096 pages=341 -->
-ET PRODUITS NETS
+- **Titre** : ET PRODUITS NETS
 
 |  | 2022 | 2023 | 2024 (p) | 2025 (p) |
 | --- | --- | --- | --- | --- |
@@ -7986,9 +8013,9 @@ ET PRODUITS NETS
 | Impôts et autres contributions | -0,1 | 0,1 | 0,0 | 0,0 |
 | Charges liées au recouvrement | -0,2 | -0,1 | 0,0 | 0,0 |
 | Autres produits nets dont avantages de retraite et de préretraite | 0,1 | 0,1 | 0,0 | 0,0 |
-<!-- /tableau -->
 
-Source : rapport à la Commission des comptes de la sécurité sociale, octobre 2024.
+- **Source** : rapport à la Commission des comptes de la sécurité sociale, octobre 2024.
+<!-- /tableau -->
 
 - Au total, l’annexe A du projet de loi de financement anticipe un solde excédentaire de 800 millions d’euros pour 2025.
 
@@ -8235,7 +8262,7 @@ Par ailleurs, le rapporteur général a reçu une contribution écrite de Nères
 ANNEXE N° 2 : TEXTES SUSCEPTIBLES D’ÊTRE ABROGÉS OU MODIFIÉS
 
 <!-- tableau id=p351-t143 pages=351-354 -->
-À L’OCCASION DE L’EXAMEN DU PROJET DE LOI
+- **Titre** : À L’OCCASION DE L’EXAMEN DU PROJET DE LOI
 
 | Projet de loi › Article | Dispositions en vigueur modifiées › Codes et lois | Dispositions en vigueur modifiées › Numéro d’article |
 | --- | --- | --- |

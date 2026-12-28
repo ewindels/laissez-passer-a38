@@ -93,7 +93,6 @@ Couverture : Manuelle Salathé et Helga Mondésir – ONISR Visuels titres chapi
 
 <!-- p. 5 -->
 <!-- entete-page: Chiffres clés 2024 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### de la sécurité routière
 
@@ -203,7 +202,6 @@ PRÈS DE PRÈS DE 1 TUÉ SUR 2 1 TUÉ SUR 2 2 BLESSÉS 2 BLESSÉS GRAVES SUR 3 G
 
 <!-- p. 6 -->
 <!-- entete-page: Sommaire -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 <!-- sommaire -->
   - Le fichier national des données BAAC – Labellisation — p. 2
@@ -272,7 +270,6 @@ PRÈS DE PRÈS DE 1 TUÉ SUR 2 1 TUÉ SUR 2 2 BLESSÉS 2 BLESSÉS GRAVES SUR 3 G
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- pied-page: Sommaire -->
 
 <!-- sommaire -->
 - Les risques selon le mode de déplacement (suite) — p. 104
@@ -344,7 +341,6 @@ PRÈS DE PRÈS DE 1 TUÉ SUR 2 1 TUÉ SUR 2 2 BLESSÉS 2 BLESSÉS GRAVES SUR 3 G
 
 <!-- p. 8 -->
 <!-- entete-page: 6 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Index des notions clés
 
@@ -426,7 +422,6 @@ PRÈS DE PRÈS DE 1 TUÉ SUR 2 1 TUÉ SUR 2 2 BLESSÉS 2 BLESSÉS GRAVES SUR 3 G
 
 <!-- p. 9 -->
 <!-- entete-page: 7 -->
-<!-- pied-page: Index des notions clés -->
 
 ###### Malaise, 11,107,125,126,127,134,135,157,159,167
 
@@ -534,7 +529,6 @@ En France métropolitaine, 3 193 personnes sont décédées sur les routes (2 46
 
 <!-- p. 12 -->
 <!-- entete-page: 10 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Vision d’ensemble
 
@@ -542,10 +536,8 @@ En France métropolitaine, 3 193 personnes sont décédées sur les routes (2 46
 
 ###### En Outre-mer, la mortalité routière 2023 est en lé-gère hausse de + 3,5 % avec 239 décès.
 
-###### Bilan de l'accidentalité en France métropolitaine
-
 <!-- tableau id=p012-t147 pages=12 -->
-Bilan de l'accidentalité en France métropolitaine
+- **Titre** : Bilan de l'accidentalité en France métropolitaine
 
 |  |  | Accidents corporels › BAAC | Accidents corporels › Estimés | Blessés (toutes gravités) ( › BAAC | Blessés (toutes gravités) ( › Estimés | Blessés graves MAIS3+) › Estimés | Tués à 30 jours |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -559,10 +551,8 @@ Bilan de l'accidentalité en France métropolitaine
 | ' |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
-###### Bilan de l'accidentalité Outre-mer
-
 <!-- tableau id=p012-t285 pages=12 -->
-Bilan de l'accidentalité Outre-mer
+- **Titre** : Bilan de l'accidentalité Outre-mer
 
 | 2024 2023 2010 Evolution 2024 / 2010 Evolution | nb % nb | Accidents corporels BAAC Estimés 3 344 ND 3 181 ND 2 853 ND + 491 ND + 17,2% ND + 163 ND | Blessés (toutes gravités) BAAC Estimés 4 300 ND 4 200 ND 3 706 ND + 594 ND + 16,0% ND + 100 ND | Tués à 30 jours 239 231 281 - 42 - 14,9% + 8 |
 | --- | --- | --- | --- | --- |
@@ -644,7 +634,6 @@ Chez les seniors, le nombre de personnes tuées âgées de 75-84 ans est en haus
 
 <!-- p. 13 -->
 <!-- entete-page: 11 -->
-<!-- pied-page: Panorama - Vision d’ensemble -->
 
 ###### Évolution de la mortalité par type d’usagers 2010-2024 (en cumul 12 mois)
 
@@ -800,12 +789,9 @@ En 2024, 3 193 personnes sont décédées sur la route. On estime à 16 000 le n
 
 <!-- p. 14 -->
 <!-- entete-page: 12 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
-
-### Aide-mémoire de l’accidentalité en France
 
 <!-- tableau id=p014-t063 pages=14 -->
-Aide-mémoire de l’accidentalité en France
+- **Titre** : Aide-mémoire de l’accidentalité en France
 
 |  | Nombre de personnes tuées en 2024 | Part dans la mortalité en 2024 | Evolution de la mortalité 2024/2023 › Nombre | Evolution de la mortalité 2024/2023 › % | Evolution de la mortalité 2024/2019 | Evolution de la mortalité 2024/2010 | Evolution de la mortalité 2010/2000 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -863,9 +849,9 @@ Aide-mémoire de l’accidentalité en France
 | › avec taux d'alcool supérieur 0,5g/l | 922 | 28,9% | - 23 | - 2,4% | - 12,4% | - 30,1% | - 47,5% |
 | › avec test positif aux stupéfiants | 624 | 19,6% | \+ 39 | \+ 6,6% | - 14,6% | - 43,6% | ND |
 | › usager non ou mal ceinturé | 386 | 22,6% | - 1 | - 0,3% | - 4,5% | - 28,5% | - 63,6% |
-<!-- /tableau -->
 
-Source : Fichier national des accidents corporels enregistrés par les forces de l’ordre, ONISR. * Données non labellisées.
+- **Source** : Fichier national des accidents corporels enregistrés par les forces de l’ordre, ONISR. * Données non labellisées.
+<!-- /tableau -->
 
 Tués
 
@@ -925,7 +911,6 @@ Source : tués : données BAAC ; blessés MAIS3+ et séquelles 1 an après l’a
 
 <!-- p. 15 -->
 <!-- entete-page: 13 -->
-<!-- pied-page: Panorama - Aide-mémoire de l’accidentalité en France -->
 
 <!-- tableau id=p015-t065 pages=15 -->
 |  | Nombre de blessés (MAIS1+) en 2024 | Part dans le total de blessés MAIS1+ en 2024 | Evolution du nombre de blessés MAIS1+ 2024/2023 | Evolution du nombre de blessés MAIS1+ 2024/2019 | Evolution du nombre de blessés MAIS1+ 2024/2010 |
@@ -981,9 +966,9 @@ Source : tués : données BAAC ; blessés MAIS3+ et séquelles 1 an après l’a
 | › Autoroutes | 1 074 | 6,7% | 5,4% | - 0,6% | - 6,1% |
 | › Routes hors agglomération | 7 578 | 47,6% | 8,2% | - 0,6% | \+ 0,4% |
 | › Agglomération | 7 272 | 45,7% | 5,9% | \+ 0,5% | - 3,8% |
-<!-- /tableau -->
 
-Source : Estimation Univ.Eiffel pour 2010 et ONISR pour 2019 et 2024 sur la base des données des BAAC et du Registre du Rhône (cf. p192)
+- **Source** : Estimation Univ.Eiffel pour 2010 et ONISR pour 2019 et 2024 sur la base des données des BAAC et du Registre du Rhône (cf. p192)
+<!-- /tableau -->
 
 Tués
 
@@ -1067,7 +1052,6 @@ Source : tués : données BAAC ; blessés MAIS3+ et séquelles 1 an après l’a
 
 <!-- p. 16 -->
 <!-- entete-page: 14 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les victimes non responsables
 
@@ -1243,7 +1227,6 @@ Piétons Vélos EDPm Cyclos Motos VT VU PL TC Autres
 
 <!-- p. 17 -->
 <!-- entete-page: 15 -->
-<!-- pied-page: Panorama - Les victimes non responsables -->
 
 ###### Répartition des « présumés responsables » pour les victimes piétons, vélos, EDPm, motos, VT et VU/PL
 
@@ -1409,7 +1392,6 @@ Parmi les 282 femmes tuées dans un véhicule, 134 étaient passagères du condu
 
 <!-- p. 18 -->
 <!-- entete-page: 16 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### La gravité des blessures
 
@@ -1468,7 +1450,7 @@ Les données enregistrées dans les BAAC sous-esti-ment le nombre de blessés ca
 Au niveau national, 66 % des blessés MAIS3+ se-raient des usagers vulnérables (piétons, cyclistes, usagers d’EDPm et 2RM). En 2024, les usagers de 2RM qui ne représentent que 1,3 % temps total de déplacement tous modes confondus3, comptent 5 100 blessés graves, soit 300 de plus que les automobi-listes, qui cumulent pourtant 69,7 % du temps total de déplacement (VU compris). Depuis 2018, le nombre de cyclistes blessés graves dépasse celui des pié-tons. En 2024, 2 600 cyclistes sont blessés graves, contre 2 000 piétons, bien qu’ils ne représentent que 2,3 % et 18,1 % du temps total de déplacement.
 
 <!-- tableau id=p018-t498 pages=18 -->
-Estimation du nombre de blessés en France métropolitaine en 2024
+- **Titre** : Estimation du nombre de blessés en France métropolitaine en 2024
 
 |  |  |  | MAIS 3+ | MAIS 1-2 | % MAIS 3+ / Total MAIS |
 | --- | --- | --- | --- | --- | --- |
@@ -1504,7 +1486,6 @@ La proportion de blessés graves parmi l’ensemble des blessés est plus import
 
 <!-- p. 19 -->
 <!-- entete-page: 17 -->
-<!-- pied-page: Source : Université Gustave Eiffel, Registre du Rhône Fréquence <20% <50% <75% ≥ 75% Panorama - La gravité des blessures -->
 
 ###### Localisation des lésions selon leur gravité et le mode de déplacement du blessé léger ou grave (Registre du Rhône 2017-2021)
 
@@ -1582,7 +1563,6 @@ L’hémorragie et la détresse respiratoire dues aux traumatismes du thorax son
 
 <!-- p. 20 -->
 <!-- entete-page: 18 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les séquelles traumatiques
 
@@ -1618,10 +1598,8 @@ FCI1 FCI2 FCI3 FCI4
 
 Source : Registre du Rhône (2017-2021, victimes non décédées, part des victimes avec séquelles sur chacune des zones ; le total dépasse 100%, une victime pouvant être atteinte sur plusieurs zones).
 
-###### Estimation du nombre de blessés avec séquelles à l’échelle nationale selon l’âge, le genre et le mode de déplacement
-
 <!-- tableau id=p020-t417 pages=20 -->
-Estimation du nombre de blessés avec séquelles à l’échelle nationale selon l’âge, le genre et le mode de déplacement
+- **Titre** : Estimation du nombre de blessés avec séquelles à l’échelle nationale selon l’âge, le genre et le mode de déplacement
 
 |  | Nombre estimés en 2024 | Part en 2024 | Evolution 2024/2023 |
 | --- | --- | --- | --- |
@@ -1668,14 +1646,11 @@ Au niveau national, près de 22 300 blessés vont conserver des séquelles encor
 
 <!-- p. 21 -->
 <!-- entete-page: 19 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Le coût de l’insécurité routière
 
-###### Estimation du coût total de l’insécurité routière en 2024 selon le rapport Quinet et le rapport VALOR
-
 <!-- tableau id=p021-t086 pages=21 -->
-Estimation du coût total de l’insécurité routière en 2024 selon le rapport Quinet et le rapport VALOR
+- **Titre** : Estimation du coût total de l’insécurité routière en 2024 selon le rapport Quinet et le rapport VALOR
 
 | 2024 | 2024 | Nombre | Quinet | VALOR |
 | --- | --- | --- | --- | --- |
@@ -1745,7 +1720,6 @@ Toutefois, cette estimation ne couvre pas l’ensemble des coûts associés aux 
 
 <!-- p. 22 -->
 <!-- entete-page: 20 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### La sécurité routière dans le monde
 
@@ -1783,7 +1757,6 @@ La législation constitue par ailleurs un domaine d’action clé. L’OMS souli
 
 <!-- p. 23 -->
 <!-- entete-page: 21 -->
-<!-- pied-page: Panorama - La sécurité routière dans le monde -->
 
 ###### « Agir sur les vitesses : un guide de sécurité routière pour les décideurs et les techniciens » (OMS, 2023)
 
@@ -1885,7 +1858,6 @@ Cette diminution est observée dans 26 des 35 pays de l’IRTAD, notamment en Co
 
 <!-- p. 24 -->
 <!-- entete-page: 22 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### La France dans l’Europe de la sécurité routière
 
@@ -2071,7 +2043,6 @@ En ce qui concerne la population des seniors (65 ans et plus), la situation en F
 
 <!-- p. 25 -->
 <!-- entete-page: 23 -->
-<!-- pied-page: Panorama - La France dans l’Europe de la sécurité routière -->
 
 ###### Données de contexte
 
@@ -2090,7 +2061,7 @@ En ce qui concerne la population des seniors (65 ans et plus), la situation en F
 | Parc 2RM (millions véh. ; données 2021) | 4,8 | 5,7 | 3,8** | 10,1 | 1,9 | 37,2 |
 | VMA autoroute | 130 conseillé | 120 | 110-130 | 110-130 | 100-130 | / |
 
-Source : Commission européenne, EU Transports in Figures - Statistical pocketbook 2024, 2024. France : données France métropolitaine
+- **Source** : Commission européenne, EU Transports in Figures - Statistical pocketbook 2024, 2024. France : données France métropolitaine
 
 *Données IGN
 
@@ -2102,7 +2073,7 @@ Depuis 2000, la mortalité routière en France se situe dans la moyenne europée
 La France présente des spécificités territoriales qui rendent les comparaisons difficiles. Sa population est équivalente à celle de l’Italie, et inférieure à celle de l’Allemagne. Pourtant la superficie de la France et la longueur du réseau routier français sont beaucoup plus importantes : entretenir et améliorer un tel réseau rou-tier représente un coût conséquent pour le contri-buable français et limite la part de réseau qu’il est pos-sible de passer à haut niveau de service. Le volume de trafic global en France est moindre qu’en Allemagne mais supérieur à celui de l’Italie ou de l’Espagne. Mais de par sa taille, le réseau routier français est mieux à-même de l’absorber. La circulation est moins dense, ce qui favorise des vitesses pratiquées plus élevées. En Allemagne, malgré des vitesses maximales autorisées supérieures à celles de la France sur routes hors ag-glomération, les vitesses y sont souvent assez con-traintes dans les faits par la congestion et la densité de circulation. Presque 60 % de la mortalité intervient en France sur les routes hors agglomération, un taux similaire à celui de l’Allemagne mais supérieur à ceux des autres pays cités (Espagne, Italie et Pays-Bas). En 2023, les autoroutes comptent pour 8,5 % de la morta-lité routière en France, ce qui est similaire à la moyenne UE, mais inférieur à ce qui est observé en Allemagne (10,8 %) ou en Espagne (19,1 %). L’Italie présente la mortalité la plus importante rapportée au linéaire : 32 tués pour 1 000 km d’autoroute, contre 23 en France et 22 en moyenne des pays de l’UE.
 
 <!-- tableau id=p025-t306 pages=25 -->
-Mortalité par million d’habitants
+- **Titre** : Mortalité par million d’habitants
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2113,11 +2084,11 @@ Mortalité par million d’habitants
 | En 2023 | 34 | 37 | 48 | 52 | 38 | 46 |
 | Estimation 2024 | 33 | 36 | 48 | 51 | 38 | 45 |
 
-Source : ETSC, 19th Annual Road Safety Performance Index (PIN) Report, juin 2025.
+- **Source** : ETSC, 19th Annual Road Safety Performance Index (PIN) Report, juin 2025.
 <!-- /tableau -->
 
 <!-- tableau id=p025-t396 pages=25 -->
-Mortalité routière par âge
+- **Titre** : Mortalité routière par âge
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2134,13 +2105,13 @@ Mortalité routière par âge
 | Tués ≥ 65 ans / Total | 37,7% | 25,7% | 28,0% | 34,3% | 43,8% | 29,9% |
 | Population ≥ 65 ans / Total | 22,2% | 20,1% | 21,1% | 24,0% | 20,2% | 21,3% |
 
-Source : CARE database, données 2023.
+- **Source** : CARE database, données 2023.
 <!-- /tableau -->
 
 En 2023, la part des usagers de deux-roues motori-sés dans la mortalité en France (22 %) est supérieure à la moyenne de l’UE (19 %). Elle est certes inférieure à celle de l’Italie (26 %) ou de l’Espagne (27 %), mais le parc 2RM français est nettement moindre (estimé en 2022 à 3,8 millions de véhicules en France contre 5,7 millions en Espagne et 10,1 millions en Italie).
 
 <!-- tableau id=p025-t586 pages=25 -->
-Mortalité routière par réseau
+- **Titre** : Mortalité routière par réseau
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2151,13 +2122,13 @@ Mortalité routière par réseau
 | Autoroutes | 302 | 345 | 269 | 239 | 59 | 1 700 |
 | Tués autoroutes / total | 10,6% | 19,1% | 8,5% | 7,9% | 9,7% | 8,3% |
 
-Source : CARE database, données 2023.
+- **Source** : CARE database, données 2023.
 <!-- /tableau -->
 
 Le nombre de tués à vélo en France est en nette aug-mentation depuis plusieurs années. En 2024, il est 2,5 fois supérieur au nombre de cyclistes tués en Es-pagne, mais 2 fois inférieur à celui de l’Allemagne. En France, les cyclistes représentent 7 % de la mortalité routière, ce qui est nettement inférieur aux taux alle-mands (16 %) et surtout néerlandais (34 %).
 
 <!-- tableau id=p025-t668 pages=25 -->
-Mortalité routière par catégorie d’usagers
+- **Titre** : Mortalité routière par catégorie d’usagers
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2171,7 +2142,7 @@ Mortalité routière par catégorie d’usagers
 | Tués piétons / Total | 16% | 5% | 14% | 16% | 12% | 18% |
 | Total 2022 | 2 839 | 1 806 | 3 167 | 3 039 | 608 | 20 389 |
 
-Source : CARE database, données 2023.
+- **Source** : CARE database, données 2023.
 <!-- /tableau -->
 
 ###### En France, les enjeux concernent les 18-24 ans, les usagers de 2RM et les routes hors agglomération.
@@ -2180,7 +2151,6 @@ La mortalité des 65 ans et plus augmente en France comme dans l’ensemble des 
 
 <!-- p. 26 -->
 <!-- entete-page: 24 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Histoire de la sécurité routière et perspectives
 
@@ -2280,7 +2250,6 @@ La politique de sécurité routière s’organise : création du comité intermi
 
 <!-- p. 27 -->
 <!-- entete-page: 25 -->
-<!-- pied-page: Panorama - Histoire de la sécurité routière et perspectives -->
 
 ###### Nombre de vies épargnées en France métropolitaine par rapport à la mortalité routière de 2002
 
@@ -2304,20 +2273,18 @@ La politique de sécurité routière s’organise : création du comité intermi
 
 2024
 
-###### Scenario INSEE de répartition de la population en France métropolitaine par classe d’âge en 2030
-
 <!-- tableau id=p027-t235 pages=27 -->
-Scenario INSEE de répartition de la population en France métropolitaine par classe d’âge en 2030
+- **Titre** : Scenario INSEE de répartition de la population en France métropolitaine par classe d’âge en 2030
 
 | 0-13 ans | 14-17 ans | 18-24 ans | 25-34 ans | 35-44 ans | 45-54 ans | 55-64 ans | 65-74 ans | 75 ans et + |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 15,9% | 4,7% | 8,3% | 11,7% | 12,1% | 11,6% | 12,2% | 11,1% | 12,3% |
+
+- **Source** : INSEE scenario central 2060
 <!-- /tableau -->
 
-Source : INSEE scenario central 2060
-
 <!-- tableau id=p027-t300 pages=27 -->
-Structure de la mortalité routière en France métropolitaine en 2010 et 2023, et projection 2030
+- **Titre** : Structure de la mortalité routière en France métropolitaine en 2010 et 2023, et projection 2030
 
 | Année | 2010 | 2024 | 2030 |
 | --- | --- | --- | --- |
@@ -2358,7 +2325,6 @@ Par ailleurs, l’Europe inscrit l’évolution des mobilités dans une stratég
 
 <!-- p. 28 -->
 <!-- entete-page: 26 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### L’approche systémique en France
 
@@ -2432,7 +2398,6 @@ Les collectivités sont concernées par la sécurité rou-tière à divers titre
 
 <!-- p. 29 -->
 <!-- entete-page: 27 -->
-<!-- pied-page: Panorama - L’approche systémique de la France -->
 
 ##### Quelles données pour un Système Sûr durable ? Mieux caractériser l’accident, notamment :
 
@@ -2474,7 +2439,6 @@ Depuis 1995, le registre du Rhône recense les victimes d’accidents de la rout
 
 <!-- p. 30 -->
 <!-- entete-page: 28 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les acteurs de la sécurité routière
 
@@ -2504,7 +2468,6 @@ Le ministère de l’Intérieur intègre, outre les directions générales de la
 
 <!-- p. 31 -->
 <!-- entete-page: 29 -->
-<!-- pied-page: Panorama - Les acteurs de la sécurité routière -->
 
 ##### Document Général d’Orientations (DGO)
 
@@ -2552,7 +2515,6 @@ Les partenaires agissent en matière de prévention (as-surances et associations
 
 <!-- p. 32 -->
 <!-- entete-page: 30 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### La sécurité des usagers de la route
 
@@ -2596,7 +2558,6 @@ dès 15 ans, il prévoit, après obtention du code et 20h de conduite en auto-é
 
 <!-- p. 33 -->
 <!-- entete-page: 31 -->
-<!-- pied-page: Panorama - La sécurité des usagers de la route -->
 
 ##### Campagnes 2024 – Temps forts
 
@@ -2642,7 +2603,6 @@ Pour assurer un meilleur respect des règles, il est nécessaire de prévoir des
 
 <!-- p. 34 -->
 <!-- entete-page: 32 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### La sécurité des véhicules
 
@@ -2724,7 +2684,6 @@ Le nouveau règlement 2019/2144 adopté par l’UE en mars 2019 introduit de nou
 
 <!-- p. 35 -->
 <!-- entete-page: 33 -->
-<!-- pied-page: Panorama - La sécurité des véhicules -->
 
 Le plan d’investissement France 2030 soutient l’innovation technologique, en particulier pour répondre aux défis de la transition écologique. L’appel à projet Industries des Véhicules Intermédiaires, intégré au programme eXtrême Défi, vise à développer un écosystème d’acteurs industriels pour de nouvelles solutions de transport en urbain et surtout en rural.
 
@@ -2818,7 +2777,6 @@ Source: Society of Automotive Engineers-SAE, https://eur-lex.europa.eu/legal-con
 
 <!-- p. 36 -->
 <!-- entete-page: 34 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### La sécurité des infrastructures
 
@@ -2852,7 +2810,6 @@ La gestion du réseau routier s’exerce à différents niveaux. Les acteurs les
 
 <!-- p. 37 -->
 <!-- entete-page: 35 -->
-<!-- pied-page: Panorama - La sécurité des infrastructures -->
 
 ###### Communes à 30 km/h (en partie ou totalement)
 
@@ -2860,18 +2817,16 @@ Le concept de la ville 30 se développe en France depuis une quinzaine d’anné
 
 Source : Cerema
 
-###### Départements avec des routes départementales avec une VMA à 90 km/h (en partie ou totalement)
-
 <!-- tableau id=p037-t196 pages=37 -->
-Départements avec des routes départementales avec une VMA à 90 km/h (en partie ou totalement)
+- **Titre** : Départements avec des routes départementales avec une VMA à 90 km/h (en partie ou totalement)
 
 | 2020 |  | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- |
 | Départements à 90 km/h | 28 | 39 | 45 | 48 | 48 |
 | Part du réseau à 90 km/h 8 % |  | 9 % | 14 % | 14 % | 14 % |
-<!-- /tableau -->
 
-Source : ONISR
+- **Source** : ONISR
+<!-- /tableau -->
 
 ###### État du schéma national des véloroutes en 2024
 
@@ -2914,14 +2869,13 @@ En rase campagne, les aménagements des voies de circulation sont très majorita
 | Pays de la Loire | 7 125 | 4,4 % | 2,44 |
 | Provence-Alpes-Côté d'Azur | 4 268 | 4,7 % | 1,14 |
 
-* Le taux de cyclabilité de la voirie est le rapport entre le linéaire de voirie dite cyclable et celui de la voirie existante (donc potentiellement cyclable.) Source : Atlas régionaux, Vélo et Territoires, données de juin 2024
+- **Note** : * Le taux de cyclabilité de la voirie est le rapport entre le linéaire de voirie dite cyclable et celui de la voirie existante (donc potentiellement cyclable.) Source : Atlas régionaux, Vélo et Territoires, données de juin 2024
 <!-- /tableau -->
 
 Le plan Vélo et Marche 2023-2027 prévoit d’atteindre 80 000 km de pistes cyclables en 2027 et 100 000 km en 2030. Les contrats de plan État-Région (CPER) 2023-2027 contribuent au développement du mail-lage territorial. Les atlas régionaux décrivent l’avan-cement du maillage cyclable. La LOM rend obligatoire l'aménagement d'itinéraires cyclables lors de la créa-tion ou de la rénovation de voies urbaines (code de l'environnement, art. L228-2) et fixe l’objectif de tripler la part modale du vélo pour atteindre 12 % des dépla-cements du quotidien en 2030.
 
 <!-- p. 38 -->
 <!-- entete-page: 36 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les secours et soins aux blessés
 
@@ -2963,7 +2917,6 @@ L’orientation des blessés s’effectue en fonction du niveau de gravité des 
 
 <!-- p. 39 -->
 <!-- entete-page: 37 -->
-<!-- pied-page: Panorama - Les secours et soins aux blessés -->
 
 ##### Evaluation en temps réel de l’état des victimes – Projet iSafe-Virtual-Human
 
@@ -3047,16 +3000,13 @@ En 2024 en France métropolitaine, on compte 48 tués pour 1 million d’habitan
 
 <!-- p. 42 -->
 <!-- entete-page: 40 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les régions de la France métropolitaine
 
 ###### Mortalité routière dans les régions de la France métropolitaine (2020-2024)
 
-###### Répartition des personnes tuées selon le mode de déplacement (2020-2024)
-
 <!-- tableau id=p042-t387 pages=42 -->
-Répartition des personnes tuées selon le mode de déplacement (2020-2024)
+- **Titre** : Répartition des personnes tuées selon le mode de déplacement (2020-2024)
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -3092,12 +3042,9 @@ Les accidents sans tiers représentent 41 % des décès. Ce taux varie de 27 % e
 
 <!-- p. 43 -->
 <!-- entete-page: 41 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
-
-### Indicateurs régionaux de sécurité routière
 
 <!-- tableau id=p043-t064 pages=43 -->
-Indicateurs régionaux de sécurité routière
+- **Titre** : Indicateurs régionaux de sécurité routière
 
 |  | Personnes tuées › Total 2024 | Personnes tuées › Évolutions › 2024/ 2023 | Personnes tuées › Évolutions › 2024/ 2019 | Personnes tuées › Tx. moyen 2020-2024 par M hab. de la classe d'âge › tous âges | Personnes tuées › Tx. moyen 2020-2024 par M hab. de la classe d'âge › des 18-24 ans | Personnes tuées › Tx. moyen 2020-2024 par M hab. de la classe d'âge › des 25-34 ans | Personnes tuées › Tx. moyen 2020-2024 par M hab. de la classe d'âge › des 65 ans et plus | Part moyenne sur la période 2020-2024 dans la mortalité… › en 2RM | Part moyenne sur la période 2020-2024 dans la mortalité… › ds acc avec cond. novice (> 2 ans) | Part moyenne sur la période 2020-2024 dans la mortalité… › ds acc avec cond. alcoolisé / alcool connu | Part moyenne sur la période 2020-2024 dans la mortalité… › ds acc avec cond. alcoolisé ou drogué/ alcool-drogue connu* | Part moyenne sur la période 2020-2024 dans la mortalité… › ds acc avec véhicule seul sans piéton |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3116,7 +3063,7 @@ Indicateurs régionaux de sécurité routière
 | Provence-Alpes-Côte d'Azur | 297 | \+15 % | -2 % | 53 | 127 | 74 | 51 | 38 % | 21 % | 29 % | 43 % | 40 % |
 | France métropolitaine | 3 193 | \+1 % | -2 % | 46 | 93 | 56 | 57 | 22 % | 19 % | 30 % | 41 % | 41 % |
 
-* Données non labellisées
+- **Note** : * Données non labellisées
 <!-- /tableau -->
 
 Population 2024 : source INSEE Exemple de lecture, pour la région Auvergne-Rhône-Alpes :
@@ -3148,7 +3095,6 @@ Exemple de lecture, pour la région Auvergne-Rhône-Alpes :
 
 <!-- p. 44 -->
 <!-- entete-page: 42 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les départements de France métropolitaine
 
@@ -3190,7 +3136,6 @@ La part des tués dans un accident impliquant un conducteur sous l’influence d
 
 <!-- p. 45 -->
 <!-- entete-page: 43 -->
-<!-- pied-page: Analyses territoriales - Les départements de France métropolitaine -->
 
 ###### Nombre de 18-24 ans tués par million d’habitants de cette classe d’âge (2020-2024)
 
@@ -3206,12 +3151,9 @@ La part des tués dans un accident impliquant un conducteur sous l’influence d
 
 <!-- p. 46 -->
 <!-- entete-page: 44 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
-
-### Indicateurs départementaux et des territoires d’Outre-mer
 
 <!-- tableau id=p046-t082 pages=46 -->
-Indicateurs départementaux et des territoires d’Outre-mer
+- **Titre** : Indicateurs départementaux et des territoires d’Outre-mer
 
 |  |  | Personnes tuées › Total 2024 | Personnes tuées › Total 2023 | Personnes tuées › Evolution 2024/2019 | Personnes tuées › taux moyen 2020-2024 › tous âges pour 1 million habitants (pop. 2024) | Personnes tuées › taux moyen 2020-2024 › des 18-24 ans pour 1 million de 18-24 ans (pop. 2024) | Personnes tuées › taux moyen 2020-2024 › des 25-34 ans pour 1 million de 25-34 ans (pop. 2024) | Personnes tuées › taux moyen 2020-2024 › des 65 ans et plus pour 1 million de 65 ans et plus (pop. 2024) | en moyenne 2020-2024 part dans la mortalité des personnes tuées … › en 2RM | en moyenne 2020-2024 part dans la mortalité des personnes tuées … › dans un accident avec conducteur novice moins de 2 ans | en moyenne 2020-2024 part dans la mortalité des personnes tuées … › dans un accident avec conducteur alcoolisé / alcool connu | en moyenne 2020-2024 part dans la mortalité des personnes tuées … › dans un accident avec conducteur drogué ou alcoolisé / alcool drogue connu | en moyenne 2020-2024 part dans la mortalité des personnes tuées … › dans un accident avec un véhicule seul sans piéton |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3277,7 +3219,6 @@ Indicateurs départementaux et des territoires d’Outre-mer
 
 <!-- p. 47 -->
 <!-- entete-page: 45 -->
-<!-- pied-page: Analyses territoriales - Indicateurs départementaux et des territoires d’Outre-mer -->
 
 <!-- tableau id=p047-t062 pages=47 -->
 |  |  | Personnes tuées › total 2024 | Personnes tuées › total 2023 | Personnes tuées › Evolution 2024/2019 | Personnes tuées › taux moyen 2020-2024 › tous âges pour 1 million habitants (pop. 2024) | Personnes tuées › taux moyen 2020-2024 › des 18-24 ans pour 1 million de 18-24 ans (pop. 2024) | Personnes tuées › taux moyen 2020-2024 › des 25-34 ans pour 1 million de 25-34 ans (pop. 2024) | Personnes tuées › taux moyen 2020-2024 › des 65 ans et plus pour 1 million de 65 ans et plus (pop. 2024) | en moyenne 2020-2024 part dans la mortalité des personnes tuées … › en 2RM | en moyenne 2020-2024 part dans la mortalité des personnes tuées … › dans un accident avec conducteur novice moins de 2 ans | en moyenne 2020-2024 part dans la mortalité des personnes tuées … › dans un accident avec conducteur alcoolisé / alcool connu | en moyenne 2020-2024 part dans la mortalité des personnes tuées … › dans un accident avec conducteur drogué ou alcoolisé / alcool drogue connu | en moyenne 2020-2024 part dans la mortalité des personnes tuées … › dans un accident avec un véhicule seul sans piéton |
@@ -3338,13 +3279,12 @@ Indicateurs départementaux et des territoires d’Outre-mer
 | Total OM* |  | 239 | 231 | - 6 % | 89 | 192 | 187 | 84 | 35 % | 14 % | 51 % | 64 % | 39 % |
 | France métropolitaine+DROM |  | 3 353 | 3 302 | - 2 % | 47 | 94 | 59 | 57 | 23 % | 19 % | 31 % | 42 % | 41 % |
 | France métropolitaine+OM* |  | 3 432 | 3 398 | - 2 % | 47 | 97 | 62 | 58 | 23 % | 19 % | 31 % | 42 % | 41 % |
-<!-- /tableau -->
 
-Source : Insee-Population 2024 estimée au 1er janvier 2025. Remarques : certains départements ou COM ont un nombre de personnes tuées qui est faible. Les conclusions seront donc à nuancer, notam-ment pour Mayotte, Saint-Barthélemy, Saint-Martin, Saint-Pierre-et-Miquelon et Wallis-et-Futuna. * Données non labellisées concernant la drogue et pour tous les indicateurs sur les COM-NC. ** Population du dernier recensement : 2021 pour Saint-Pierre-et-Miquelon, Saint-Barthélemy et Saint-Martin, 2023 pour Wallis-et-Futuna, 2019 pour la Nouvelle-Calédonie, 2022 pour la Polynésie française.
+- **Source** : Insee-Population 2024 estimée au 1er janvier 2025. Remarques : certains départements ou COM ont un nombre de personnes tuées qui est faible. Les conclusions seront donc à nuancer, notam-ment pour Mayotte, Saint-Barthélemy, Saint-Martin, Saint-Pierre-et-Miquelon et Wallis-et-Futuna. * Données non labellisées concernant la drogue et pour tous les indicateurs sur les COM-NC. ** Population du dernier recensement : 2021 pour Saint-Pierre-et-Miquelon, Saint-Barthélemy et Saint-Martin, 2023 pour Wallis-et-Futuna, 2019 pour la Nouvelle-Calédonie, 2022 pour la Polynésie française.
+<!-- /tableau -->
 
 <!-- p. 48 -->
 <!-- entete-page: 46 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les familles de départements
 
@@ -3384,7 +3324,7 @@ Les 6 départements à très forte densité de popula-tion représentent 10 % de
 Paris et sa petite couronne se caractérisent par une mortalité en forte augmentation par rapport à 2023 et un taux de mortalité par million d’habitants trois fois inférieur à la moyenne nationale. Les usagers vulné-rables tués (piétons, cyclistes, EDPm et 2RM) sont sur-représentés (82 % contre 45 % en moyenne). La part des présumés responsables parmi les tués est la plus élevée pour les RM et les EDPm (80 % et 94 %).
 
 <!-- tableau id=p048-t596 pages=48 -->
-¹ au sens de circonscriptions administratives
+- **Titre** : ¹ au sens de circonscriptions administratives
 
 |  | Personnes tuées › 2024 › total par famille | Personnes tuées › 2024 › en moy. par dépt de la famille | Personnes tuées › Evolutions › 2024/ 2023 | Personnes tuées › Evolutions › 2024/ 2019 | Personnes tuées › Taux moyen 2020-2024 pour 1 million d'hab de la catégorie d'âge (pop. 2024) › tous âges | Personnes tuées › Taux moyen 2020-2024 pour 1 million d'hab de la catégorie d'âge (pop. 2024) › des 18-24 ans | Personnes tuées › Taux moyen 2020-2024 pour 1 million d'hab de la catégorie d'âge (pop. 2024) › des 25-34 ans | Personnes tuées › Taux moyen 2020-2024 pour 1 million d'hab de la catégorie d'âge (pop. 2024) › des 65 ans et plus | En moyenne 2020-2024, part dans la mortalité des personnes tuées… › en 2RM | En moyenne 2020-2024, part dans la mortalité des personnes tuées… › dans un accident avec conducteur novice moins de 2 ans | En moyenne 2020-2024, part dans la mortalité des personnes tuées… › dans un accident avec conducteur alcoolisé / alcool connu | En moyenne 2020-2024, part dans la mortalité des personnes tuées… › dans un accident avec conducteur drogué ou alcoolisé / alcool drogue connu* | En moyenne 2020-2024, part dans la mortalité des personnes tuées… › dans un accident avec un véhicule seul sans piéton |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3397,19 +3337,15 @@ Paris et sa petite couronne se caractérisent par une mortalité en forte augmen
 | 7 - Paris et PC | 106 | 27 | \+ 18 % | - 9 % | 16 | 24 | 20 | 25 | 33 % | 16 % | 25 % | 41 % | 24 % |
 | France métropolitaine | 3 193 | 33 | \+ 1 % | - 2 % | 46 | 93 | 56 | 57 | 22 % | 19 % | 30 % | 41 % | 41 % |
 
-* er ’
-
-* Données non labélisées. Population de la France métropolitaine au 1er janvier 2024. Estimations de l’Insee arrêtées à fin 2024.
+- **Note** : * er ’
+- **Note** : * Données non labélisées. Population de la France métropolitaine au 1er janvier 2024. Estimations de l’Insee arrêtées à fin 2024.
 <!-- /tableau -->
 
 <!-- p. 49 -->
 <!-- entete-page: 47 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
-
-### Indicateurs urbains de sécurité routière (hors autoroute)
 
 <!-- tableau id=p049-t064 pages=49 -->
-Indicateurs urbains de sécurité routière (hors autoroute)
+- **Titre** : Indicateurs urbains de sécurité routière (hors autoroute)
 
 | Communautés d'agglomération, urbaines et métropoles (plus de 150 000 hab en France métropolitaine, principales CA des DROM) (population 2021) * | Population municipale 2022, au 1er janvier 2024 | Personnes tuées … › en 2024 | Personnes tuées … › en 2023 | Personnes tuées … › en 2022 | Personnes tuées … › en 2021 | Personnes tuées … › en 2020 | Moyenne T 2020-2024 | Tués par million d'habitants moyenne annuelle 2020 - 2024 | En moyenne 2020-2024, part dans la mortalité des personnes tuées… › piétons | En moyenne 2020-2024, part dans la mortalité des personnes tuées… › en vélo | En moyenne 2020-2024, part dans la mortalité des personnes tuées… › en 2RM | En moyenne 2020-2024, part dans la mortalité des personnes tuées… › dans un accident avec cond. novice (< 2 ans de permis) | En moyenne 2020-2024, part dans la mortalité des personnes tuées… › dans un accident avec cond. alcoolisé / alcool connu |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3482,16 +3418,13 @@ CA : Communauté d’Agglomération - CU : Communauté Urbaine - SMAU : Syndicat
 
 <!-- p. 50 -->
 <!-- entete-page: 48 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### L’accidentalité dans les grands centres urbains
 
 ###### En 2024, 567 personnes sont décédées dans les grands centres urbains dont les trois quarts sur des voies en agglomération.
 
-###### Evolution de la mortalité depuis 2019
-
 <!-- tableau id=p050-t128 pages=50 -->
-Evolution de la mortalité depuis 2019
+- **Titre** : Evolution de la mortalité depuis 2019
 
 | 2024 2023 | 2019 | Evol. 2019-2024 | Evol. 2023-2024 |
 | --- | --- | --- | --- |
@@ -3506,10 +3439,8 @@ Evolution de la mortalité depuis 2019
 
 ###### Nombre de personnes tuées dans les grands centres urbains selon l’âge et le mode
 
-###### Répartition des personnes tuées dans les grands centres urbains selon le type de route
-
 <!-- tableau id=p050-t451 pages=50 -->
-Répartition des personnes tuées dans les grands centres urbains selon le type de route
+- **Titre** : Répartition des personnes tuées dans les grands centres urbains selon le type de route
 
 |  | En agglo | Hors agglo | Autoroute | Tous milieux |
 | --- | --- | --- | --- | --- |
@@ -3552,7 +3483,6 @@ Parmi les 420 décès en agglomération, 69 % le sont sur voies communales, 19 %
 
 <!-- p. 51 -->
 <!-- entete-page: 49 -->
-<!-- pied-page: Analyses territoriales - L’accidentalité dans les grands centres urbains -->
 
 Les grands centres urbains en France métropolitaine
 
@@ -3602,16 +3532,13 @@ En 2024, les communes de plus de 50 000 habitants concentrent les deux tiers des
 
 <!-- p. 52 -->
 <!-- entete-page: 50 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### L’accidentalité dans les communes de densité intermédiaire
 
 ###### Dans les communes de densité intermédiaire, 41 % des personnes sont tuées en aggloméra-tion.
 
-###### Evolution de la mortalité dans les communes de den-sité intermédiaire depuis 2019
-
 <!-- tableau id=p052-t130 pages=52 -->
-Evolution de la mortalité dans les communes de den-sité intermédiaire depuis 2019
+- **Titre** : Evolution de la mortalité dans les communes de den-sité intermédiaire depuis 2019
 
 | 2024 2023 | 2019 | Evol. 2019-2024 | Evol. 2023-2024 |
 | --- | --- | --- | --- |
@@ -3639,10 +3566,8 @@ Evolution de la mortalité dans les communes de den-sité intermédiaire depuis 
 | 0-13 14-17 18-24 25-34 35-44 45-54 55-64 65-74 75-84 85 ans ans ans ans ans ans ans ans ans ans et plus Marche Vélo EDPm Cyclo Moto VT VU Autres |
 <!-- /tableau -->
 
-###### Répartition des personnes tuées dans les communes de densité intermédiaire selon le type de route
-
 <!-- tableau id=p052-t442 pages=52 -->
-Répartition des personnes tuées dans les communes de densité intermédiaire selon le type de route
+- **Titre** : Répartition des personnes tuées dans les communes de densité intermédiaire selon le type de route
 
 |  | En agglo | Hors agglo | Autoroute | Tous milieux |
 | --- | --- | --- | --- | --- |
@@ -3655,10 +3580,8 @@ Répartition des personnes tuées dans les communes de densité intermédiaire s
 | › Tous réseaux | 41 % | 49 % | 10 % | 100 % |
 <!-- /tableau -->
 
-###### Répartition des personnes tuées selon le type de collision (hors autoroute
-
 <!-- tableau id=p052-t607 pages=52 -->
-Répartition des personnes tuées selon le type de collision (hors autoroute
+- **Titre** : Répartition des personnes tuées selon le type de collision (hors autoroute
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3687,7 +3610,6 @@ Les tués dans les accidents à deux véhicules en col-lisions frontales et en c
 
 <!-- p. 53 -->
 <!-- entete-page: 51 -->
-<!-- pied-page: Analyses territoriales - L’accidentalité dans les communes de densité intermédiaire -->
 
 ###### Zonage des communes de densité intermédiaire en 2024, selon le critère INSEE de densité de population
 
@@ -3700,7 +3622,7 @@ Répartition des tués en agglomération hors autoroute selon le mode dans les t
 33 %
 
 <!-- tableau id=p053-t550 pages=53 -->
-10 %
+- **Titre** : 10 %
 
 |  | Marche | Vélo | EDPm | Cyclo | Moto | VT | VU | PL | Autre | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3763,16 +3685,13 @@ Parmi les 79 personnes tuées sur autoroute, 43 % avaient entre 25 et 44 ans et 
 
 <!-- p. 54 -->
 <!-- entete-page: 52 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### L’accidentalité dans les communes rurales
 
 ###### Dans les communes rurales, 16 % des personnes tuées (291) le sont en agglomération.
 
-###### Évolution de la mortalité dans les communes rurales depuis 2019
-
 <!-- tableau id=p054-t119 pages=54 -->
-Évolution de la mortalité dans les communes rurales depuis 2019
+- **Titre** : Évolution de la mortalité dans les communes rurales depuis 2019
 
 | 2024 2023 2019 | Evol. 2019-2024 | Evol. 2023-2024 |
 | --- | --- | --- |
@@ -3809,10 +3728,8 @@ Parmi les 79 personnes tuées sur autoroute, 43 % avaient entre 25 et 44 ans et 
 
 Lecture : en 2024, dans les communes rurales, parmi les 1848 per-sonnes tuées, 22 avaient 13 ans ou moins et étaient principalement dans un véhicule de tourisme.
 
-###### Répartition des personnes tuées dans les communes rurales selon le type de route
-
 <!-- tableau id=p054-t457 pages=54 -->
-Répartition des personnes tuées dans les communes rurales selon le type de route
+- **Titre** : Répartition des personnes tuées dans les communes rurales selon le type de route
 
 |  | En agglo | Hors agglo | Autoroute | Tous milieux |
 | --- | --- | --- | --- | --- |
@@ -3823,9 +3740,9 @@ Répartition des personnes tuées dans les communes rurales selon le type de rou
 | ›› Route métropolitaine | / | 1 % | / | 1 % |
 | ›› Autre | / | 1 % | / | 1 % |
 | › Tous réseaux | 16 % | 79 % | 5 % | 100 % |
-<!-- /tableau -->
 
-Lecture : en 2024, dans les communes rurales, 11 % des personnes tuées l’ont été sur route départementale en agglomération.
+- **Lecture** : en 2024, dans les communes rurales, 11 % des personnes tuées l’ont été sur route départementale en agglomération.
+<!-- /tableau -->
 
 ###### Répartition des personnes tuées selon le type de collision (hors autoroute)
 
@@ -3877,7 +3794,6 @@ classées et communes touristiques. https://www.entreprises.gouv.fr/espace-entre
 
 <!-- p. 55 -->
 <!-- entete-page: 53 -->
-<!-- pied-page: Analyses territoriales - L’accidentalité dans les communes rurales -->
 
 ###### Les communes rurales en France métropolitaine
 
@@ -3950,7 +3866,7 @@ Sur les routes hors agglomération des communes ru-rales, l’enjeu principal co
 #### Mortalité et niveaux de ruralité
 
 <!-- tableau id=p055-t756 pages=55 -->
-Parmi les 1 848 décès dans les communes rurales, 697 décès ont eu lieu dans des bourgs ruraux, 938 dans des communes à habitat dispersé et 213 dans des communes à habitat très dispersé.
+- **Titre** : Parmi les 1 848 décès dans les communes rurales, 697 décès ont eu lieu dans des bourgs ruraux, 938 dans des communes à habitat dispersé et 213 dans des communes à habitat très dispersé.
 
 |  | Marche | Vélo | EDPm | Cyclo | Moto | VT | VU | PL | Autre | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3959,7 +3875,6 @@ Parmi les 1 848 décès dans les communes rurales, 697 décès ont eu lieu dans 
 
 <!-- p. 56 -->
 <!-- entete-page: 54 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Le réseau routier
 
@@ -3980,11 +3895,9 @@ Parmi les 1 848 décès dans les communes rurales, 697 décès ont eu lieu dans 
 |  | Voies communales hors territoire des métropoles urbaines | 654 075 |
 |  | Ensemble | 1 106 117 |
 
-(1) Hors RD non transférées aux métropoles au 1er janvier 2023
-
-(2) Chiffres au 01/01/2022
-
-(3) Chiffres de 2018 à 2024 selon les informations disponibles par commune
+- **Note** : (1) Hors RD non transférées aux métropoles au 1er janvier 2023
+- **Note** : (2) Chiffres au 01/01/2022
+- **Note** : (3) Chiffres de 2018 à 2024 selon les informations disponibles par commune
 <!-- /tableau -->
 
 80 % des routes nationales sont hors agglomération, 78 % des routes départementales et 63 % des voies communales (Estimation PTV pour la DSR, 2017)
@@ -4023,10 +3936,8 @@ Tués Accidents
 
 (4) Linéaire : RD = Ensemble des RD dont métropoles (5) Circulation : RN = RN sans RT, données SDES provisoires Sources : SDES, 2024, Cerema, DGCL
 
-###### Accidentalité selon la catégorie de route en France métropolitaine en 2024
-
 <!-- tableau id=p056-t573 pages=56 -->
-Accidentalité selon la catégorie de route en France métropolitaine en 2024
+- **Titre** : Accidentalité selon la catégorie de route en France métropolitaine en 2024
 
 | BAAC 2024 | Accidents corporels | Tués |
 | --- | --- | --- |
@@ -4069,7 +3980,6 @@ Le linéaire de routes sur le territoire des métropoles urbaines correspond aux
 
 <!-- p. 57 -->
 <!-- entete-page: 55 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Indicateurs des gestionnaires de réseaux routiers
 
@@ -4120,7 +4030,7 @@ Quads et tracteurs agricoles 0 0% 0 0% 13 1% 0 0% 11 3%
 Autres 1 0% 0 0% 10 0% 0 0% 9 2%
 
 <!-- tableau id=p057-t294 pages=57 -->
-Selon l'âge
+- **Titre** : Selon l'âge
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4160,7 +4070,7 @@ Selon l'âge
 | › fatigué ou ayant eu un malaise | 40 | 15% | 26 | 21% | 248 | 13% | 25 | 9% | 97 | 20% |
 | › de VU ou de PL | 93 | 35% | 50 | 40% | 420 | 21% | 38 | 14% | 91 | 18% |
 
-* Estimation sur l'ensemble de la mortalité à partir des personnes pour lesquelles l'information est renseignée. Pour la ceinture, les pourcentages se rapportent aux usagers des véhicules soumis à l'obligation de ceinture.
+- **Note** : * Estimation sur l'ensemble de la mortalité à partir des personnes pour lesquelles l'information est renseignée. Pour la ceinture, les pourcentages se rapportent aux usagers des véhicules soumis à l'obligation de ceinture.
 <!-- /tableau -->
 
 En 2024, 71 tués l’ont été dans un accident sur un réseau avec un gestionnaire non décrit ici (parking commerciaux, port, …).
@@ -4169,7 +4079,6 @@ En 2024, 71 tués l’ont été dans un accident sur un réseau avec un gestionn
 
 <!-- p. 58 -->
 <!-- entete-page: 56 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Le réseau routier national (DIR et concessionnaires)
 
@@ -4285,14 +4194,11 @@ dans l’aire d’attraction d’une ville », Insee Focus, 211. https://www.ins
 
 <!-- p. 59 -->
 <!-- entete-page: 57 -->
-<!-- pied-page: Analyses territoriales - Le réseau routier national (DIR et concessionnaires) -->
 
 ###### Localisation des accidents mortels du réseau routier national de la France métropolitaine en 2024
 
-###### Indicateurs typologiques des accidents du réseau routier national de la France métropolitaine en 2024
-
 <!-- tableau id=p059-t418 pages=59 -->
-Indicateurs typologiques des accidents du réseau routier national de la France métropolitaine en 2024
+- **Titre** : Indicateurs typologiques des accidents du réseau routier national de la France métropolitaine en 2024
 
 | Part des accidents… | Part des accidents… | Part des accidents… | RN hors agglomération › RCS | RN hors agglomération › RCU | RN en agglomération › ≤ 5000 hab. | RN en agglomération › > 5000 hab. | Autoroutes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4321,7 +4227,6 @@ Lors du projet GSIR (gestion de la sécurité des infrastructures routières), c
 
 <!-- p. 60 -->
 <!-- entete-page: 58 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les réseaux routiers départementaux
 
@@ -4340,7 +4245,7 @@ Lors du projet GSIR (gestion de la sécurité des infrastructures routières), c
 20%
 
 <!-- tableau id=p060-t277 pages=60 -->
-59%
+- **Titre** : 59%
 
 |  | Marche | Vélo | EDPm | Cyclo | Moto | VT | VU | Autre | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4378,10 +4283,8 @@ Tués 122 44 4 29 86 130 12 11 438
 | 0-13 14-17 18-24 25-34 35-44 45-54 45-64 65-74 75-84 85 ans ans ans ans ans ans ans ans ans ans et plus En Agglomération Hors agglomération |
 <!-- /tableau -->
 
-###### Nombre de tués sur le réseau géré par les départements selon le milieu et le mois
-
 <!-- tableau id=p060-t674 pages=60 -->
-Nombre de tués sur le réseau géré par les départements selon le milieu et le mois
+- **Titre** : Nombre de tués sur le réseau géré par les départements selon le milieu et le mois
 
 |  |
 | --- |
@@ -4420,12 +4323,9 @@ dans l’aire d’attraction d’une ville », Insee Focus, 211. https://www.ins
 
 <!-- p. 61 -->
 <!-- entete-page: 59 -->
-<!-- pied-page: Analyses territoriales - Le réseau routier géré par les départements -->
-
-### Indicateurs de sécurité routière sur le réseau routier géré par les départements
 
 <!-- tableau id=p061-t086 pages=61 -->
-Indicateurs de sécurité routière sur le réseau routier géré par les départements
+- **Titre** : Indicateurs de sécurité routière sur le réseau routier géré par les départements
 
 |  |  | 2024 › Acc1 | 2024 › Tués1 | Personnes tuées sur la période 2020-2024 › piétons | Personnes tuées sur la période 2020-2024 › en vélo (dont | Lin. (km)2 |  | 2024 › Acc1 | 2024 › Tués1 | Personnes tuées sur la période 2020-2024 › piétons | Personnes tuées sur la période 2020-2024 › en vélo (dont | Lin. (km)2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4487,7 +4387,6 @@ du territoire des métropoles et hors Paris. 2 Linéaire au 1er janvier 2020. Le
 
 <!-- p. 62 -->
 <!-- entete-page: 60 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Sécurité routière – Mémento du maire
 
@@ -4553,7 +4452,6 @@ A la demande des associations d’élus, cette nouvelle édition du Memento cons
 
 <!-- p. 63 -->
 <!-- entete-page: Plans de mobilité simplifiés 61 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 <!-- tableau id=p063-t059 pages=63 -->
 | Equipes | Cerema |
@@ -4578,10 +4476,8 @@ Source : Google maps, réalisation Cerema
 
 #### Le développement des nouvelles mobilités
 
-###### Caractéristiques des 11 territoires observés
-
 <!-- tableau id=p063-t402 pages=63 -->
-Caractéristiques des 11 territoires observés
+- **Titre** : Caractéristiques des 11 territoires observés
 
 | Pays | Commune | Population | Densité (hab./km²) |
 | --- | --- | --- | --- |
@@ -4636,7 +4532,6 @@ Source : Cerema
 
 <!-- p. 64 -->
 <!-- entete-page: 62 L’accidentalité des EDP en Normandie -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 niste. -->
 
 <!-- tableau id=p064-t059 pages=64 -->
 |  |  |
@@ -4764,12 +4659,9 @@ La moitié des conducteurs d’EDP impliqués sont présumés responsables (51 %
 
 <!-- p. 65 -->
 <!-- entete-page: 63 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
-
-### Pacifier les abords des écoles à Marseille
 
 <!-- tableau id=p065-t064 pages=65 -->
-Pacifier les abords des écoles à Marseille
+- **Titre** : Pacifier les abords des écoles à Marseille
 
 |  |  |
 | --- | --- |
@@ -4801,14 +4693,11 @@ L’étude1 s’enrichit des retours d’expérience d’autres collectivités. 
 
 <!-- p. 66 -->
 <!-- entete-page: 64 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les Outre-mer
 
-###### Population et victimes dans les accidents enregistrés par les forces de l’ordre en Outre-mer en 2024
-
 <!-- tableau id=p066-t097 pages=66 -->
-Population et victimes dans les accidents enregistrés par les forces de l’ordre en Outre-mer en 2024
+- **Titre** : Population et victimes dans les accidents enregistrés par les forces de l’ordre en Outre-mer en 2024
 
 |  | Population › en milliers d'hab | Population › 14-24 ans (%) | 65 ans et + (%) | Tués | Blessés |
 | --- | --- | --- | --- | --- | --- |
@@ -4922,7 +4811,6 @@ En 2024, le bilan des 5 COM et de la Nouvelle-Calé-donie, qui représentent ens
 
 <!-- p. 67 -->
 <!-- entete-page: 65 -->
-<!-- pied-page: Analyses territoriales - Les Outre-mer -->
 
 ###### Mortalité moyenne annuelle par million d’habitants Outre-mer (période 2022-2024)
 
@@ -5194,7 +5082,6 @@ Sur 2022-2024, 82 % des personnes tuées outre-mer sont de sexe masculin, contre
 
 <!-- p. 68 -->
 <!-- entete-page: 66 -->
-<!-- pied-page: Analyses territoriales - Les Outre-mer -->
 
 ###### Personnes tuées par territoire ultramarin* selon le mode de déplacement (2022 à 2024)
 
@@ -5548,7 +5435,6 @@ En agglomération, 39 % des tués sont en 2RM, 26 % en VT, 25 % à pied et 6 % �
 
 <!-- p. 69 -->
 <!-- entete-page: 65 67 -->
-<!-- pied-page: Analyses territoriales - Les Outre-mer -->
 
 ###### Nombre de personnes tuées après un choc contre obstacle fixe en Outre-mer (2022 et 2024)
 
@@ -5692,14 +5578,13 @@ En Outre-mer, 24 % des usagers de 2RM tués ne por-taient pas de casque, contre 
 
 <!-- p. 70 -->
 <!-- entete-page: 68 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Observatoire des vitesses et comportements en Outre-mer
 
 En 2024, l’observatoire des vitesses et des comportements mis en œuvre par l’ONISR a élargi son champ d’observation à 6 territoires d’Outre-mer, afin de mieux comprendre leurs dynamiques de circulation. Taux de dépassement de la VMA par les véhicules de tourisme, selon le type de réseau et la période
 
 <!-- tableau id=p070-t175 pages=70 -->
-Guadeloupe
+- **Titre** : Guadeloupe
 
 | VMA | Jour | Jour |  | Nuit | Nuit |
 | --- | --- | --- | --- | --- | --- |
@@ -5732,10 +5617,8 @@ La mesure 35 du Comité interministériel de sé-curité routière de juillet 20
 
 En 2024, les moyennes des vitesses observées dans les six territoires ultramarins présentent des écarts notables selon les types de réseaux et les contextes territoriaux (infrastructures, conditions de circulation, etc.). Les vitesses les plus élevées sont relevées sur les routes bidirectionnelles et aux entrées-sorties d’agglomération, notamment à La Réunion, en Guyane et en Guadeloupe. A l’inverse, Mayotte et la Polynésie française affichent des vitesses globale-ment plus faibles, en particulier hors agglomération. Dans les artères de centre-ville, les vitesses prati-quées demeurent modérées en journée (34 à 41 km/h selon les territoires), à l’exception de la Po-lynésie française où elles atteignent 55 km/h en moyenne, et augmentent à 61 km/h la nuit. Les routes en traversée de petite agglomération figu-rent parmi les segments présentant les taux de dé-passement de la vitesse maximale autorisée (VMA) les plus critiques, de jour comme de nuit. Les dépas-sements y atteignent des niveaux particulièrement élevés, notamment en Guadeloupe, en Guyane, et surtout en Polynésie française où ils atteignent 90 % la nuit. Les artères en centre-ville d’agglomération présentent également des taux préoccupants, en par-ticulier en Martinique et à La Réunion de nuit.
 
-###### Vitesses moyennes pratiquées par les véhicules de tourisme en 2024, selon le type de réseau et la période
-
 <!-- tableau id=p070-t654 pages=70 -->
-Vitesses moyennes pratiquées par les véhicules de tourisme en 2024, selon le type de réseau et la période
+- **Titre** : Vitesses moyennes pratiquées par les véhicules de tourisme en 2024, selon le type de réseau et la période
 
 |  |  | Guadeloupe › Jour | Guadeloupe › Nuit | Martinique › Jour | Martinique › Nuit | Guyane › Jour | Guyane › Nuit | La Réunion › Jour | La Réunion › Nuit | Mayotte › Jour | Mayotte › Nuit | Polynésie française › Jour | Polynésie française › Nuit |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5748,7 +5631,6 @@ Vitesses moyennes pratiquées par les véhicules de tourisme en 2024, selon le t
 
 <!-- p. 71 -->
 <!-- entete-page: 69 -->
-<!-- pied-page: Analyses territoriales – Observatoire des vitesses et comportements Outre-mer -->
 
 ###### Taux de port de la ceinture arrière selon l’âge
 
@@ -5927,7 +5809,6 @@ En moyenne, entre 20 et 26 % des deux-roues motorisés transportent un passager 
 
 <!-- p. 74 -->
 <!-- entete-page: 72 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### La démographie
 
@@ -5960,9 +5841,9 @@ Source : Insee - population par âge et sexe, au 1er janvier, projection de la p
 | ››› 75-84 ans | 6% 4,0 7% 4 | ,7 9% 6,0 9% 6,8 |
 | ›› 85 ans et + | 2% 1,6 3% 2 | ,2 4% 2,5 7% 4,8 |
 | › Total | 62,8 66 | ,2 68,5 72,3 |
-<!-- /tableau -->
 
-Source : Insee - population, au 1er janvier, projection de la population 2007-2060 scénario central, traitement ONISR
+- **Source** : Insee - population, au 1er janvier, projection de la population 2007-2060 scénario central, traitement ONISR
+<!-- /tableau -->
 
 ###### Part de la population âgée de 65 ans ou plus en 2024 par département en France métropolitaine
 
@@ -5990,7 +5871,6 @@ Dans 46 % des départements métropolitains, la part des 65 ans ou plus constitu
 
 <!-- p. 75 -->
 <!-- entete-page: 73 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les risques selon l’âge
 
@@ -6068,10 +5948,8 @@ Hommes Femmes
 
 250 150 50 50 150
 
-###### Nombre de personnes tuées ou blessées par million d’habitants, et nombre de personnes tuées pour 100 blessés, selon la classe d’âge
-
 <!-- tableau id=p075-t310 pages=75 -->
-Nombre de personnes tuées ou blessées par million d’habitants, et nombre de personnes tuées pour 100 blessés, selon la classe d’âge
+- **Titre** : Nombre de personnes tuées ou blessées par million d’habitants, et nombre de personnes tuées pour 100 blessés, selon la classe d’âge
 
 | 2024 | Nombre de victimes par million d'habitants › Tués | Nombre de victimes par million d'habitants › MAIS | Nombre de victimes par million d'habitants › 3+ MAIS1-2 | Nb de tués pour 100 MAIS3+ | Nb de MAIS3+ pour 100 MAIS1-2 |
 | --- | --- | --- | --- | --- | --- |
@@ -6180,7 +6058,6 @@ Les motocyclistes représentent 17 % des tués en moyenne, et atteint plus du do
 
 <!-- p. 76 -->
 <!-- entete-page: 74 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Évolution tout au long de la vie des hommes
 
@@ -6394,7 +6271,7 @@ Sans tiers
 Total Autres
 
 <!-- tableau id=p076-t669 pages=76 -->
-∅
+- **Titre** : ∅
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6424,7 +6301,6 @@ Lecture : 168 hommes piétons ont été tués dans un accident où l’antagonis
 
 <!-- p. 77 -->
 <!-- entete-page: 75 -->
-<!-- pied-page: Risques - Évolution tout au long de la vie des hommes -->
 
 #### Avant 18 ans
 
@@ -6505,7 +6381,6 @@ conducteur VT passager VT
 
 <!-- p. 78 -->
 <!-- entete-page: 76 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Évolution tout au long de la vie des femmes
 
@@ -6721,7 +6596,7 @@ Sans tiers
 ∅
 
 <!-- tableau id=p078-t663 pages=78 -->
-Total Autres
+- **Titre** : Total Autres
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6751,7 +6626,6 @@ Lecture : 92 femmes piétonnes ont été tués dans un accident où l’antagoni
 
 <!-- p. 79 -->
 <!-- entete-page: 77 -->
-<!-- pied-page: Risques - Évolution tout au long de la vie des femmes -->
 
 #### Avant 18 ans
 
@@ -6838,7 +6712,6 @@ conductrice VT passagère VT
 
 <!-- p. 80 -->
 <!-- entete-page: 78 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les enfants (0-13 ans) et les adolescents (14-17 ans)
 
@@ -6846,10 +6719,8 @@ conductrice VT passagère VT
 
 ###### La moitié des adolescents tués sont décédés alors qu’ils circulaient à 2RM.
 
-###### Evolution de la mortalité des 0-17 ans
-
 <!-- tableau id=p080-t139 pages=80 -->
-Evolution de la mortalité des 0-17 ans
+- **Titre** : Evolution de la mortalité des 0-17 ans
 
 | 2024 2023 | 2019 | 2019-2024 | 2023-2024 |
 | --- | --- | --- | --- |
@@ -6908,7 +6779,7 @@ Autres
 11%
 
 <!-- tableau id=p080-t570 pages=80 -->
-0%
+- **Titre** : 0%
 
 |  | Piéton | Vélo | EDPm | Cyclo | Moto | VT | Autres | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6972,7 +6843,6 @@ Parmi les 18 piétons tués, 12 ont été percutés par un VT (dont 1 enfant et 
 
 <!-- p. 81 -->
 <!-- entete-page: 79 -->
-<!-- pied-page: Risques - Les enfants (0-13 ans) et les adolescents (14-17 ans) -->
 
 ###### Répartition du nombre d'enfants et d’adolescents tués et blessés estimés selon le milieu routier
 
@@ -7118,7 +6988,6 @@ Sur la même période, le pourcentage de tués lors d’un trajet domicile-trava
 
 <!-- p. 82 -->
 <!-- entete-page: 80 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les conducteurs novices (permis de moins de deux ans)
 
@@ -7161,10 +7030,8 @@ Conducteurs novices tués Tués dans un accident impliquant un conducteur novice
 
 16 17 18 19 20 21 22 23 24 25 26 27 28 29 Motocyclistes Automobilistes
 
-###### Nombre de conducteurs novices impliqués dans un accident mortel selon l’ancienneté du permis
-
 <!-- tableau id=p082-t587 pages=82 -->
-Nombre de conducteurs novices impliqués dans un accident mortel selon l’ancienneté du permis
+- **Titre** : Nombre de conducteurs novices impliqués dans un accident mortel selon l’ancienneté du permis
 
 | Trimestres de permis | 1er | 2è | 3e | 4e | 5e | 6e | 7e | 8e | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7191,10 +7058,8 @@ L'évolution des tués dans un accident impliquant un conducteur novice entre 20
 
 ###### On observe un pic de conducteurs novices tués à 18-20 ans pour les automobilistes, ce pic s’est accen-tué en 2024 (+16 tués par rapport à 2023).
 
-###### Nombre de conducteurs tués selon le mode et l’âge, pour les novices et les expérimentés
-
 <!-- tableau id=p082-t671 pages=82 -->
-Nombre de conducteurs tués selon le mode et l’âge, pour les novices et les expérimentés
+- **Titre** : Nombre de conducteurs tués selon le mode et l’âge, pour les novices et les expérimentés
 
 |  | Conducteurs novices tués | Conducteurs novices tués | Conducteurs novices tués | Conducteurs expérimentés tués | Conducteurs expérimentés tués | Conducteurs expérimentés tués |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7208,10 +7073,9 @@ Nombre de conducteurs tués selon le mode et l’âge, pour les novices et les e
 
 <!-- p. 83 -->
 <!-- entete-page: 81 -->
-<!-- pied-page: Risques - Les conducteurs novices (permis de moins de deux ans) -->
 
 <!-- tableau id=p083-t087 pages=83 -->
-Nombre de conducteurs novices selon leur responsabilité présumée dans les accidents mortels
+- **Titre** : Nombre de conducteurs novices selon leur responsabilité présumée dans les accidents mortels
 
 |  | Conducteurs novices › Responsabilité présumée › Oui | Conducteurs novices › Responsabilité présumée › Non | Conducteurs novices › Responsabilité présumée › Part de responsables présumés | Conducteurs expérimentés 20-34 ans › Part de responsables présumés |
 | --- | --- | --- | --- | --- |
@@ -7222,10 +7086,8 @@ Nombre de conducteurs novices selon leur responsabilité présumée dans les acc
 | TOTAL | 440 | 178 | 71% | 70% |
 <!-- /tableau -->
 
-###### Nombre de conducteurs novices selon le facteur de vitesse excessive dans les accidents mortels
-
 <!-- tableau id=p083-t274 pages=83 -->
-Nombre de conducteurs novices selon le facteur de vitesse excessive dans les accidents mortels
+- **Titre** : Nombre de conducteurs novices selon le facteur de vitesse excessive dans les accidents mortels
 
 |  | Conducteurs novices Facteur Facteur Part vitesse vitesse non facteur identifié identifié vitesse | Conducteurs novices Facteur Facteur Part vitesse vitesse non facteur identifié identifié vitesse | Conducteurs novices Facteur Facteur Part vitesse vitesse non facteur identifié identifié vitesse | Conducteurs expérimentés 20-34 ans Part facteur vitesse |
 | --- | --- | --- | --- | --- |
@@ -7298,16 +7160,13 @@ En 2024, les conditions météo ou la luminosité n’in-duisent pas de différe
 
 <!-- p. 84 -->
 <!-- entete-page: 82 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les jeunes adultes (18-24 ans)
 
 Les jeunes adultes sont majoritairement tués la nuit et en fin de semaine. Leur mortalité par million d’habitants (97) est deux fois supérieure à celle de l’ensemble de la population.
 
-###### Les jeunes adultes représentent 20 % des présumés responsables d’accidents mortels, 17 % des tués, 19 % des blessés qui garderont des séquelles, pour 8 % de la population française.
-
 <!-- tableau id=p084-t189 pages=84 -->
-Les jeunes adultes représentent 20 % des présumés responsables d’accidents mortels, 17 % des tués, 19 % des blessés qui garderont des séquelles, pour 8 % de la population française.
+- **Titre** : Les jeunes adultes représentent 20 % des présumés responsables d’accidents mortels, 17 % des tués, 19 % des blessés qui garderont des séquelles, pour 8 % de la population française.
 
 | Tués › 2024 2023 | 2019 |  | Evolution › 2019-2024 | Evolution | Evolution › 2023-2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -7447,7 +7306,6 @@ Le taux de non-port de la ceinture de sécurité chez les jeunes adultes conduct
 
 <!-- p. 85 -->
 <!-- entete-page: 83 -->
-<!-- pied-page: Risques - Les jeunes adultes (18-24 ans) -->
 
 #### Temporalité
 
@@ -7571,16 +7429,13 @@ Accidents sans tiers Accidents avec tiers
 
 <!-- p. 86 -->
 <!-- entete-page: 84 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les seniors (65 ans et plus)
 
 Les seniors sont tués principalement en journée, plus souvent en agglomération que les jeunes. Avec l’âge, la gravité des accidents augmente, comme la part des piétons dans la mortalité.
 
-###### Les 85 ans et plus représentent 4 % des présu-més responsables d’accidents mortels et 6 % des tués (respectivement 8 % et 11 % pour les 75-84 ans, ainsi que 9 % et 11 % pour les 65-74 ans).
-
 <!-- tableau id=p086-t176 pages=86 -->
-Les 85 ans et plus représentent 4 % des présu-més responsables d’accidents mortels et 6 % des tués (respectivement 8 % et 11 % pour les 75-84 ans, ainsi que 9 % et 11 % pour les 65-74 ans).
+- **Titre** : Les 85 ans et plus représentent 4 % des présu-més responsables d’accidents mortels et 6 % des tués (respectivement 8 % et 11 % pour les 75-84 ans, ainsi que 9 % et 11 % pour les 65-74 ans).
 
 | Tués › 2024 2023 | 2019 | Evolution › 2019-2024 | Evolution › 2023-2024 |
 | --- | --- | --- | --- |
@@ -7728,7 +7583,6 @@ La part de personnes tuées de nuit est plus faible pour les seniors (20 %) que 
 
 <!-- p. 87 -->
 <!-- entete-page: 85 -->
-<!-- pied-page: Risques - Les seniors (65 ans et plus) -->
 
 ###### Répartition des automobilistes et piétons tués selon le milieu routier et la classe d’âge senior
 
@@ -7918,7 +7772,6 @@ Le nombre de conducteurs présumés responsables rapporté au million d’habita
 
 <!-- p. 88 -->
 <!-- entete-page: 86 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les accidents selon les professions et catégories socio-professionnelles
 
@@ -7939,9 +7792,9 @@ En 2024, les professions et catégories socio-professionnelles (PCS) des personn
 | Chômeurs | 97 | 3% | 129 | 4% |
 | Sans activité | 110 | 3% | 137 | 5% |
 | Étudiants, sco. | 203 | 6% | 237 | 8% |
-<!-- /tableau -->
 
-NB : Les professions et catégories socioprofessionnelles (PCS) retenues dans le BAAC diffèrent légèrement de la nomenclature l’INSEE. Par exemple, la catégorie « retraité » est utilisée ici.
+- **Note** : Les professions et catégories socioprofessionnelles (PCS) retenues dans le BAAC diffèrent légèrement de la nomenclature l’INSEE. Par exemple, la catégorie « retraité » est utilisée ici.
+<!-- /tableau -->
 
 ###### Nombre de personnes tuées par PCS selon le mode de déplacement en 2024
 
@@ -8011,7 +7864,6 @@ Enfin, en termes de motifs de déplacement, « l’utilisation professionnelle �
 
 <!-- p. 89 -->
 <!-- entete-page: 87 -->
-<!-- pied-page: présumés responsables d’accidents mortels. Risques - Les accidents selon les professions et catégories socio-professionnelles -->
 
 ###### Répartition des conducteurs tués par PCS selon le permis de conduire en 2024
 
@@ -8143,10 +7995,8 @@ Cond. pro.
 
 Positif à l'alcool Positif aux stupéfiants
 
-###### Principaux facteurs pour les PR d’accidents mortels selon la PCS en 2024
-
 <!-- tableau id=p089-t625 pages=89 -->
-Principaux facteurs pour les PR d’accidents mortels selon la PCS en 2024
+- **Titre** : Principaux facteurs pour les PR d’accidents mortels selon la PCS en 2024
 
 |  |
 | --- |
@@ -8191,14 +8041,11 @@ Les principaux facteurs observés pour les présumés responsables d’accidents
 
 <!-- p. 90 -->
 <!-- entete-page: 88 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les accidents liés au travail
 
-###### En 2024, 42 % des décès se produisent dans un accident dont au moins un usager circule au cours d’un trajet lié au travail et dans lequel le motif de trajet est connu pour tous les protago-nistes.
-
 <!-- tableau id=p090-t130 pages=90 -->
-En 2024, 42 % des décès se produisent dans un accident dont au moins un usager circule au cours d’un trajet lié au travail et dans lequel le motif de trajet est connu pour tous les protago-nistes.
+- **Titre** : En 2024, 42 % des décès se produisent dans un accident dont au moins un usager circule au cours d’un trajet lié au travail et dans lequel le motif de trajet est connu pour tous les protago-nistes.
 
 | Tués 2024 202 › Dans un accident Impliquant une personne en trajet lié au travail | Tués 2024 202 › 1 349 1 3 | 3 2019 › 84 1 446 |
 | --- | --- | --- |
@@ -8374,7 +8221,6 @@ Les décès dans un trajet lié au travail interviennent dans 9 cas sur 10 en jo
 
 <!-- p. 91 -->
 <!-- entete-page: 89 -->
-<!-- pied-page: Risques - Les accidents liés au travail -->
 
 ###### Répartition des décès lors d’un trajet lié au travail et pour les autres motifs de trajet, selon le milieu
 
@@ -8494,7 +8340,6 @@ D’après les analyses CNAM/MSA en 2023 (voir ci-contre), 1 tué sur 10 concern
 
 <!-- p. 92 -->
 <!-- entete-page: 90 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### La mobilité et les déplacements
 
@@ -8654,7 +8499,6 @@ Selon les analyses de données de fréquentation cyclables3, l’usage observé 
 
 <!-- p. 93 -->
 <!-- entete-page: 91 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les risques selon l’âge et le mode de déplacement
 
@@ -8779,14 +8623,11 @@ Le risque de décéder dans un accident de la route sans en être présumé resp
 
 <!-- p. 94 -->
 <!-- entete-page: 92 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### La circulation routière
 
-###### Répartition de la circulation par type de véhicule en milliards de véhicules-kilomètres
-
 <!-- tableau id=p094-t085 pages=94 -->
-Répartition de la circulation par type de véhicule en milliards de véhicules-kilomètres
+- **Titre** : Répartition de la circulation par type de véhicule en milliards de véhicules-kilomètres
 
 |  | 1990 | 2010 | 2014 | 2019 | 2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -8809,10 +8650,8 @@ Répartition de la circulation par type de véhicule en milliards de véhicules-
 | Ensemble | 425,3 | 587,5 | 599,1 | 632,2 | 607,9 |
 <!-- /tableau -->
 
-###### Parc des véhicules immatriculés en France hors 2RM, en milliers de véhicules
-
 <!-- tableau id=p094-t293 pages=94 -->
-Parc des véhicules immatriculés en France hors 2RM, en milliers de véhicules
+- **Titre** : Parc des véhicules immatriculés en France hors 2RM, en milliers de véhicules
 
 | au 1er janvier | 1990 | 2010 | 2014 | 2019 | 2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -8874,13 +8713,12 @@ En 2024, 46 millions de véhicules (hors 2RM) sont immatriculés en France, dont
 | › Ré | Ensemble du réseau national | 105,6 | 131,2 | 161,2 | 178,7 | 191,4 | 195,4 | 211,3 | 169,9 | 201,8 | 217,7 | 215,0 |
 |  | Autres routes (4) | 319,7 | 342,9 | 366,5 | 389,3 | 396,1 | 403,6 | 420,9 | 349,8 | 370,9 | 389,0 | 392,9 |
 |  | Ensemble | 425,3 | 474,1 | 527,7 | 568,0 | 587,5 | 599,1 | 632,2 | 519,8 | 572,7 | 606,7 | 607,9 |
-<!-- /tableau -->
 
-Source : Bilan 2024 de la circulation, SDES 2025 et bulletins mensuels et trimestriels des transports, SDES 2025. Toutes les données de parc et de circulation ont été rebasées de 1990 à 2024.
+- **Source** : Bilan 2024 de la circulation, SDES 2025 et bulletins mensuels et trimestriels des transports, SDES 2025. Toutes les données de parc et de circulation ont été rebasées de 1990 à 2024.
+<!-- /tableau -->
 
 <!-- p. 95 -->
 <!-- entete-page: 93 -->
-<!-- pied-page: * hors vélo et EDPm La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Matrice de collision, responsables et tués non responsables
 
@@ -8933,10 +8771,8 @@ Lecture : 260 piétons ont été tuées dans un accident où l’antagoniste pri
 
 ###### Parmi les présumés responsables d’accidents mortels, 83 % sont des hommes. Plus de la moitié des conducteurs présumés responsables sont des conducteurs de VT. Les trois quarts des présumés responsables conducteurs de VT sont des hommes, dont près de la moitié ont entre 18 et 34 ans.
 
-###### Nombre de présumés responsables d’accidents mortels (vivants ou décédés) selon le mode, le genre et l’âge
-
 <!-- tableau id=p095-t417 pages=95 -->
-Nombre de présumés responsables d’accidents mortels (vivants ou décédés) selon le mode, le genre et l’âge
+- **Titre** : Nombre de présumés responsables d’accidents mortels (vivants ou décédés) selon le mode, le genre et l’âge
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8960,10 +8796,8 @@ H : hommes, F : femmes, NC : non connu (conducteurs en fuite non retrouvé) Pers
 
 Parmi les 3 193 personnes décédées en 2024, 63 % étaient présumées responsables de leur accident, 4 % étaient victimes non responsables mais le PR n’a pas survécu, et 32 % étaient victimes non responsables alors que leur PR a survécu à l’accident. Les personnes tuées non présumées responsables comptent 302 des piétons (26 %), 344 conducteurs de véhicules* (29 %) et 418 passagers de véhicules* (34 %).
 
-###### Nombre de tués non responsables selon le mode et l’âge
-
 <!-- tableau id=p095-t668 pages=95 -->
-Nombre de tués non responsables selon le mode et l’âge
+- **Titre** : Nombre de tués non responsables selon le mode et l’âge
 
 | Piéton |  | vélo › cond | vélo › pass | EDPm › cond | EDPm › pass | 2RM › cond | 2RM › pass | VT › cond | VT › pass | VU › cond | VU › pass | PL › cond | PL › pass | Autres › cond | Autres › pass | Sous-total › cond | Sous-total › pass | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8982,7 +8816,6 @@ Nombre de tués non responsables selon le mode et l’âge
 
 <!-- p. 96 -->
 <!-- entete-page: 94 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les accidents des piétons
 
@@ -8990,10 +8823,8 @@ Nombre de tués non responsables selon le mode et l’âge
 
 ###### Il y a autant d’hommes que de femmes parmi les piétons tués seniors.
 
-###### Hors agglomération, la moitié des piétons tués sont des hommes âgés de 18 à 54 ans, la nuit.
-
 <!-- tableau id=p096-t154 pages=96 -->
-Hors agglomération, la moitié des piétons tués sont des hommes âgés de 18 à 54 ans, la nuit.
+- **Titre** : Hors agglomération, la moitié des piétons tués sont des hommes âgés de 18 à 54 ans, la nuit.
 
 |  | Tués › 2024 | Tués › 2023 | Tués › 2019 | Évolution › 2019-2024 | Évolution › 2023-2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -9113,7 +8944,6 @@ En lien avec les vitesses pratiquées, la gravité des accidents piétons est pa
 
 <!-- p. 97 -->
 <!-- entete-page: 95 -->
-<!-- pied-page: Risques - Les accidents des piétons -->
 
 ###### Taux d'utilisation d'un distracteur par type lors des traversées piétonnes en agglomération selon l'âge
 
@@ -9279,7 +9109,6 @@ Sur autoroute, la moitié des piétons tués l’est par un véhicule de tourism
 
 <!-- p. 98 -->
 <!-- entete-page: 96 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les accidents à vélo
 
@@ -9453,7 +9282,6 @@ Dans les accidents sans tiers, 57 % des cyclistes tués le sont hors agglomérat
 
 <!-- p. 99 -->
 <!-- entete-page: 97 -->
-<!-- pied-page: Risques - Les accidents à vélo -->
 
 ###### Principaux facteurs des présumés responsables d’un accident mortel en bicyclette, VAE ou EDPm (2022- 2024)
 
@@ -9609,7 +9437,6 @@ Hors agglomération, la mortalité cycliste recule de - 8 % en 2024 par rapport 
 
 <!-- p. 100 -->
 <!-- entete-page: 98 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### L’utilisation des véhicules en libre-service
 
@@ -9623,20 +9450,16 @@ Source : Baromètre annuel des mobilités partagées, Fluctuo, 2024.
 
 Source : Baromètre annuel des mobilités partagées, Fluctuo, 2024.
 
-###### Estimation de la flotte de véhicules en libre-service en France en 2024 (114 000 véhicules)
-
 <!-- tableau id=p100-t525 pages=100 -->
-Estimation de la flotte de véhicules en libre-service en France en 2024 (114 000 véhicules)
+- **Titre** : Estimation de la flotte de véhicules en libre-service en France en 2024 (114 000 véhicules)
 
 | Vélo avec borne | Vélo sans borne | Trottinette | Cyclo | Voiture |
 | --- | --- | --- | --- | --- |
 | 55 000 | 34 000 | 17 000 | 3 700 | 3 900 |
 <!-- /tableau -->
 
-###### Évolution de la flotte en France et Benelux - 2024 vs. 2023
-
 <!-- tableau id=p100-t567 pages=100 -->
-Évolution de la flotte en France et Benelux - 2024 vs. 2023
+- **Titre** : Évolution de la flotte en France et Benelux - 2024 vs. 2023
 
 | Vélo avec borne | Vélo sans borne | Trottinette | Cyclo | Voiture |
 | --- | --- | --- | --- | --- |
@@ -9673,7 +9496,6 @@ En un an, les vélos sans borne progressent fortement en Europe (+ 18 % pour la 
 
 <!-- p. 101 -->
 <!-- entete-page: 99 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les accidents en engin de déplacement personnel motorisé
 
@@ -9683,10 +9505,8 @@ L’accidentalité relative aux engins de déplacement motorisés (EDPm) est ava
 
 Les engins de déplacement personnel motorisés regroupent les trottinettes électriques, gyropodes, hoverboards, mono-roues, fauteuils roulants électriques, etc. Le parc de trottinettes électriques personnelles est estimé à 3,8M fin 2023 (Smart mobility lab) et le parc de trottinettes partagées à 22 000 début 2024 (enquête ADEME).
 
-###### Évolution de la mortalité et du nombre de blessés estimés en EDPm depuis 2019
-
 <!-- tableau id=p101-t283 pages=101 -->
-Évolution de la mortalité et du nombre de blessés estimés en EDPm depuis 2019
+- **Titre** : Évolution de la mortalité et du nombre de blessés estimés en EDPm depuis 2019
 
 |  | 2024 | 2023 | 2019 | évolution 2019-2024 |
 | --- | --- | --- | --- | --- |
@@ -9780,7 +9600,6 @@ Parmi les 124 usagers d’EDPm tués entre 2022 et 2024, 44 % l’ont été dans
 
 <!-- p. 102 -->
 <!-- entete-page: 100 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Le parc deux-roues motorisés des ménages
 
@@ -9954,7 +9773,6 @@ Les 18-24 ans en 2RM roulent très majoritairement en cyclomoteur (47 %). La cyl
 
 <!-- p. 103 -->
 <!-- entete-page: 101 -->
-<!-- pied-page: Risques - Le parc deux-roues motorisés des ménages -->
 
 ###### Kilométrage moyen parcouru par le parc roulant* de 2RM selon la cylindrée et la période
 
@@ -10172,16 +9990,13 @@ L’âge moyen des conducteurs de 2RM augmente depuis 2010 (+ 4 ans). En 2023, i
 
 <!-- p. 104 -->
 <!-- entete-page: 102 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les accidents en deux-roues motorisés (2RM)
 
 ###### Les usagers de 2RM représentent 23 % de la mortalité routière, 32 % des blessés graves MAIS3+. Les hommes représentent 94 % des tués en 2RM.
 
-###### Dans 46 % des cas, le décès intervient dans une collision sans tiers.
-
 <!-- tableau id=p104-t151 pages=104 -->
-Dans 46 % des cas, le décès intervient dans une collision sans tiers.
+- **Titre** : Dans 46 % des cas, le décès intervient dans une collision sans tiers.
 
 |  | Tués › 2024 2023 | 2019 | Évolution › 2019-2024 | Évolution › 2023-2024 |
 | --- | --- | --- | --- | --- |
@@ -10274,7 +10089,6 @@ En 2024, 70 % des conducteurs de 2RM sont présumés responsables des accidents 
 
 <!-- p. 105 -->
 <!-- entete-page: 103 -->
-<!-- pied-page: Risques - Les accidents en deux-roues motorisés -->
 
 ###### Répartition des usagers de 2RM tués selon le milieu
 
@@ -10395,7 +10209,6 @@ Le nombre de conducteurs de 2RM alcoolisés impliqués dans les accidents corpor
 
 <!-- p. 106 -->
 <!-- entete-page: 104 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Le parc automobile des ménages
 
@@ -10445,10 +10258,8 @@ Une voiture Deux voitures ou plus Total
 
 1991 1994 1998 2002 2006 2010 2014 2018 2022 2023 Age Durée de détention (années) Kilométrage au compteur
 
-###### Evolutions des segments dans le parc VT (%)
-
 <!-- tableau id=p106-t501 pages=106 -->
-Evolutions des segments dans le parc VT (%)
+- **Titre** : Evolutions des segments dans le parc VT (%)
 
 |  |
 | --- |
@@ -10500,7 +10311,6 @@ Les marques françaises demeurent majoritaires dans le parc automobile (60 %), m
 
 <!-- p. 107 -->
 <!-- entete-page: 105 -->
-<!-- pied-page: Risques - Le parc automobile des ménages -->
 
 ###### Répartition des kilomètres parcourus par les véhicules selon l’âge de l’utilisateur principal
 
@@ -10690,16 +10500,13 @@ La possession du permis de conduire est quasi-généralisée à partir de 25 ans
 
 <!-- p. 108 -->
 <!-- entete-page: 106 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les accidents impliquant un véhicule de tourisme (VT)
 
 En 2024, 2 252 personnes ont été tuées dans un accident impliquant un VT. La moitié des occupants de véhicules de tourisme tués décèdent dans un accident sans tiers. Cette proportion atteint 69 % sur les routes hors agglomération.
 
-###### Chez les hommes, les facteurs vitesse et alcool sont les plus fréquents pour les conducteurs de VT présumés responsables dans les accidents mortels.
-
 <!-- tableau id=p108-t195 pages=108 -->
-Chez les hommes, les facteurs vitesse et alcool sont les plus fréquents pour les conducteurs de VT présumés responsables dans les accidents mortels.
+- **Titre** : Chez les hommes, les facteurs vitesse et alcool sont les plus fréquents pour les conducteurs de VT présumés responsables dans les accidents mortels.
 
 |  | 2024 | Tués › 2023 | 2019 | Évolution › 2019-2024 | Évolution › 2023-2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -10807,7 +10614,6 @@ En 2024, les conducteurs novices1 représentent 16 % des conducteurs de véhicul
 
 <!-- p. 109 -->
 <!-- entete-page: 107 -->
-<!-- pied-page: Risques - Les accidents impliquant un véhicule de tourisme (VT) -->
 
 ###### Nombre d’occupants de VT tués selon le type de conflit et le milieu routier
 
@@ -10918,14 +10724,11 @@ Chez les femmes PR, la vitesse intervient dans 19 % des cas, l’inattention dan
 
 <!-- p. 110 -->
 <!-- entete-page: 108 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les voiturettes, taxis, tracteurs agricoles et ambulances
 
-###### Évolution de l’accidentalité des voiturettes
-
 <!-- tableau id=p110-t075 pages=110 -->
-Évolution de l’accidentalité des voiturettes
+- **Titre** : Évolution de l’accidentalité des voiturettes
 
 |  | 2024 | 2023 | 2019 | Evolution › 2019-2024 | Evolution › 2023-2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -10977,10 +10780,8 @@ En 2019, les voiturettes ont été mal identifiées dans le fichier BAAC et ont 
 
 0
 
-###### Évolution de l’accidentalité des taxis
-
 <!-- tableau id=p110-t513 pages=110 -->
-Évolution de l’accidentalité des taxis
+- **Titre** : Évolution de l’accidentalité des taxis
 
 |  | 2024 | 2023 | 2019 | Evolution › 2019-2024 | Evolution › 2023-2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -10989,10 +10790,8 @@ En 2019, les voiturettes ont été mal identifiées dans le fichier BAAC et ont 
 | Tués dans le taxi | 2 | 4 | 2 | 0 | - 2 |
 <!-- /tableau -->
 
-###### Localisation des accidents impliquant un taxi en 2024
-
 <!-- tableau id=p110-t592 pages=110 -->
-Localisation des accidents impliquant un taxi en 2024
+- **Titre** : Localisation des accidents impliquant un taxi en 2024
 
 |  | Accidents corporels | Personnes tuées |
 | --- | --- | --- |
@@ -11031,12 +10830,9 @@ Bien que non obligatoire pour les conducteurs de taxis en service (article R412-
 
 <!-- p. 111 -->
 <!-- entete-page: 109 -->
-<!-- pied-page: Risques - Les voiturettes, taxis, tracteurs agricoles et ambulances -->
-
-###### Évolution des accidents impliquant un tracteur
 
 <!-- tableau id=p111-t076 pages=111 -->
-Évolution des accidents impliquant un tracteur
+- **Titre** : Évolution des accidents impliquant un tracteur
 
 |  | 2024 | 2023 | 2019 | Evolution 2019-2024 2023-2024 | Evolution 2019-2024 2023-2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -11069,10 +10865,8 @@ Bien que non obligatoire pour les conducteurs de taxis en service (article R412-
 
 0
 
-###### Évolution des accidents impliquant une ambulance
-
 <!-- tableau id=p111-t464 pages=111 -->
-Évolution des accidents impliquant une ambulance
+- **Titre** : Évolution des accidents impliquant une ambulance
 
 |  | 2024 | 2023 | 2019 | Evolution 2019-2024 | Evolution 2023-2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -11115,7 +10909,6 @@ Les deux tiers des conducteurs d’ambulances impliqués sont âgés de 18 à 44
 
 <!-- p. 112 -->
 <!-- entete-page: 110 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les accidents impliquant un véhicule utilitaire
 
@@ -11136,7 +10929,7 @@ En 2024, 338 personnes sont tuées dans un accident impliquant un véhicule util
 | dont tués dans le VU |  |  |  | \+ 4,1 % | - 4,3 % |  |
 | Tous tués |  |  |  | - 0,3 % | - 2,3 % |  |
 
-* Lecture : entre 2010 et 2019, le nombre d’usagers de VU tués a diminué en moyenne de - 4,3 % par an.
+- **Note** : * Lecture : entre 2010 et 2019, le nombre d’usagers de VU tués a diminué en moyenne de - 4,3 % par an.
 <!-- /tableau -->
 
 ###### Évolution du nombre de personnes tuées dans un accident impliquant un VU selon le milieu routier
@@ -11218,7 +11011,6 @@ En 2024, les 120 tués en VU sont pour la moitié morts dans un accident sans ti
 
 <!-- p. 113 -->
 <!-- entete-page: 111 -->
-<!-- pied-page: Risques - Les accidents impliquant un véhicule utilitaire -->
 
 ###### Répartition des personnes tuées dans un accident impliquant un VU, y compris celles dans un VU, selon le milieu routier
 
@@ -11353,7 +11145,6 @@ Les facteurs d’accidents mortels liés aux conducteurs de VU varient selon le 
 
 <!-- p. 114 -->
 <!-- entete-page: 112 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les accidents impliquant un poids lourd
 
@@ -11479,7 +11270,6 @@ rable à ce qui est observé chez les VU et les VT (respectivement 40 % et 41 %)
 
 <!-- p. 115 -->
 <!-- entete-page: 113 -->
-<!-- pied-page: Risques - Les accidents impliquant un poids lourd -->
 
 ###### Répartition des personnes tuées dans un accident impliquant un PL, y compris celles dans un PL, selon le milieu routier
 
@@ -11575,10 +11365,8 @@ En agglomération Hors agglomération Autoroute
 
 En agglomération Hors agglomération Autoroute
 
-###### Facteurs des présumés responsables d’accidents mortels en PL selon le milieu routier
-
 <!-- tableau id=p115-t632 pages=115 -->
-Facteurs des présumés responsables d’accidents mortels en PL selon le milieu routier
+- **Titre** : Facteurs des présumés responsables d’accidents mortels en PL selon le milieu routier
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -11626,12 +11414,11 @@ Pour l’ensemble des accidents mortels, la vitesse ex-cessive ou inadaptée et 
 
 <!-- p. 116 -->
 <!-- entete-page: 114 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les accidents impliquant un autocar
 
 <!-- tableau id=p116-t139 pages=116 -->
-Dans les accidents impliquant un autocar, 2 personnes tuées sur 5 sont des usagers vulnérables. Évolution de la mortalité dans les accidents impliquant un autocar
+- **Titre** : Dans les accidents impliquant un autocar, 2 personnes tuées sur 5 sont des usagers vulnérables. Évolution de la mortalité dans les accidents impliquant un autocar
 
 |  | 2024 | Tués** 2023 | Blessés BAAC** 2019 2024 2023 2019 | Blessés BAAC** 2019 2024 2023 2019 | Blessés BAAC** 2019 2024 2023 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -11641,7 +11428,7 @@ Dans les accidents impliquant un autocar, 2 personnes tuées sur 5 sont des usag
 | Blessés dans acc. d'autocar |  |  | \+ 7,2 % |  |  |
 | Tous blessés |  |  | - 1,7 % |  |  |
 
-* Lecture : entre 2019 et 2024, le nombre de blessés dans un accident impliquant un autocar a augmenté en moyenne de + 7,2 % par an.
+- **Note** : * Lecture : entre 2019 et 2024, le nombre de blessés dans un accident impliquant un autocar a augmenté en moyenne de + 7,2 % par an.
 <!-- /tableau -->
 
 ###### Evolution du nombre de personnes tuées dans un accident d’autocar depuis 2019**
@@ -11681,7 +11468,7 @@ voiturette
 2%
 
 <!-- tableau id=p116-t630 pages=116 -->
-9% 45%
+- **Titre** : 9% 45%
 
 |  | Marche | Vélo | EDPm | Cyclo | Moto | VT | VU | Car | Voiturette | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11722,7 +11509,6 @@ Les accidents corporels d’autocar surviennent princi-palement du lundi au vend
 
 <!-- p. 117 -->
 <!-- entete-page: 115 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les accidents impliquant un autobus
 
@@ -11736,7 +11522,7 @@ Entre 2020 et 2024**, dans les accidents d’autobus, 71 % des tués sont des us
 | Blessés dans acc. |  |  | \+ 2,7 % |  |  |
 | Tous blessés |  |  | - 1,7 % |  |  |
 
-* Lecture : entre 2019 et 2024, le nombre de blessés dans un accident d'autobus a augmenté en moyenne de + 2,7 % par an.
+- **Note** : * Lecture : entre 2019 et 2024, le nombre de blessés dans un accident d'autobus a augmenté en moyenne de + 2,7 % par an.
 <!-- /tableau -->
 
 ###### Evolution du nombre de personnes tuées dans un accident d’autobus depuis 2019**
@@ -11772,7 +11558,7 @@ Entre 2020 et 2024**, dans les accidents d’autobus, 71 % des tués sont des us
 18%
 
 <!-- tableau id=p117-t621 pages=117 -->
-2% 9% 2% 9%
+- **Titre** : 2% 9% 2% 9%
 
 |  | Marche | Vélo | EDP m | Cyclo | Moto | VT | VU | Bus | Quad lourd | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11817,7 +11603,6 @@ Entre 2020 et 2024**, dans les 96 accidents mortels impliquant un autobus, 38 co
 
 <!-- p. 118 -->
 <!-- entete-page: 116 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les accidents impliquant un train
 
@@ -11905,7 +11690,6 @@ Certains accidents, propres au ferroviaire, ne sont pas recensés dans le fichie
 
 <!-- p. 119 -->
 <!-- entete-page: 117 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les accidents impliquant un tramway
 
@@ -11914,7 +11698,7 @@ Certains accidents, propres au ferroviaire, ne sont pas recensés dans le fichie
 2023 2019 Evolution 2024
 
 <!-- tableau id=p119-t120 pages=119 -->
-2019-2024 2023-2024
+- **Titre** : 2019-2024 2023-2024
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -12024,7 +11808,6 @@ Les données des BAAC diffèrent des données diffusées par le STRMTG d’aprè
 
 <!-- p. 120 -->
 <!-- entete-page: 118 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les accidents impliquant un véhicule étranger
 
@@ -12038,10 +11821,8 @@ quant un véhicule étranger
 
 175 68
 
-###### Immatriculation des véhicules étrangers impliqués dans un accident corporel
-
 <!-- tableau id=p120-t161 pages=120 -->
-Immatriculation des véhicules étrangers impliqués dans un accident corporel
+- **Titre** : Immatriculation des véhicules étrangers impliqués dans un accident corporel
 
 |  | 2024 › VT | 2024 › PL TC | 2024 › VU | 2024 › Moto | 2024 › Autres | 2024 › Total | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12062,7 +11843,7 @@ Immatriculation des véhicules étrangers impliqués dans un accident corporel
 | Autres* | 85 | 50 | 15 | 15 | 18 | 183 | 154 |
 | Total | 931 | 488 | 160 | 197 | 99 | 1875 | 1 817 |
 
-* « Autres pays » comprend 43 pays différents
+- **Note** : * « Autres pays » comprend 43 pays différents
 <!-- /tableau -->
 
 ###### Répartition des tués dans un accident impliquant un véhicule étranger et ensemble des tués selon le milieu routier
@@ -12199,7 +11980,6 @@ En 2024, parmi les 14,2 millions d’avis de contravention envoyés pour des inf
 
 <!-- p. 121 -->
 <!-- entete-page: 119 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les accidents des personnes de nationalité étrangère
 
@@ -12217,9 +11997,9 @@ En 2024, 259 étrangers sont décédés dans des accidents de la route en France
 | Amérique | 314 | 0,5% | 31 | 0,3% | 49 | 0,5% |
 | Asie | 685 | 1,0% | 83 | 0,9% | 82 | 0,8% |
 | Océanie | 6 | 0,0% | 2 | 0,0% | 2 | 0,0% |
-<!-- /tableau -->
 
-Source : Insee-pop. estimée pour les étrangers vivant en France au 1er de l’an-née suivante pour la France (y compris outre-mer). Population moyenne : an-nées de référence 2021-2023.
+- **Source** : Insee-pop. estimée pour les étrangers vivant en France au 1er de l’an-née suivante pour la France (y compris outre-mer). Population moyenne : an-nées de référence 2021-2023.
+<!-- /tableau -->
 
 ###### Étrangers tués en France métropolitaine selon leur mode de déplacement et l’âge, 2022-2024
 
@@ -12453,7 +12233,6 @@ Dans les accidents mortels, la vitesse excessive ou inadaptée et l’alcool res
 
 <!-- p. 124 -->
 <!-- entete-page: 122 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les facteurs de risque
 
@@ -12503,7 +12282,6 @@ En France, l’étude FLAM sur les facteurs déclenchants des accidents mortels 
 
 <!-- p. 125 -->
 <!-- entete-page: 123 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les indicateurs clés de performance
 
@@ -12516,9 +12294,9 @@ Les KPIs (Key Performance Indicators) sont des indi-cateurs chiffrés permettant
 | --- | --- | --- | --- | --- | --- | --- |
 | Réseau | VMA (km/h) | Jour | Nuit | VMA (km/h) | Jour | Nuit |
 | › Autoroutes de liaison Routes à 2 ou 3 voies hors agglomération Artères en centre-ville d'agglomération moyenne | 130 80-90 50 | 114,0 77,7 43,7 | 114,7 80,6 48,4 | 90 80 50 | 81,8 74,0 41,3 | 82,9 77,7 50,8 |
-<!-- /tableau -->
 
-Source : Observatoire des vitesses - Résultats de l’année 2024, ONISR, 2025. Part des occupants de véhicules avec la ceinture de sécurité attachée selon le mode, le réseau, l’âge, la place dans le véhicule, France métropolitaine, 2024
+- **Source** : Observatoire des vitesses - Résultats de l’année 2024, ONISR, 2025. Part des occupants de véhicules avec la ceinture de sécurité attachée selon le mode, le réseau, l’âge, la place dans le véhicule, France métropolitaine, 2024
+<!-- /tableau -->
 
 <!-- tableau id=p125-t292 pages=125 -->
 | Réseau | VT › Avant | VT › Arrière › Adultes | VT › Arrière › Enfants | VU (avant) | Ces K mains ture (1 |
@@ -12529,10 +12307,8 @@ Source : Observatoire des vitesses - Résultats de l’année 2024, ONISR, 2025.
 | Le re Source : Observatoire des comportements - Résultats de l’année 2024 ONISR 2025 |  |  |  |  |  |
 <!-- /tableau -->
 
-###### Part des usagers de deux-roues portant un casque selon le mode et le réseau, France métropolitaine, 2024
-
 <!-- tableau id=p125-t466 pages=125 -->
-Part des usagers de deux-roues portant un casque selon le mode et le réseau, France métropolitaine, 2024
+- **Titre** : Part des usagers de deux-roues portant un casque selon le mode et le réseau, France métropolitaine, 2024
 
 | Réseau | 2RM | Cyclistes |
 | --- | --- | --- |
@@ -12541,7 +12317,7 @@ Part des usagers de deux-roues portant un casque selon le mode et le réseau, Fr
 <!-- /tableau -->
 
 <!-- tableau id=p125-t564 pages=125 -->
-Source : Observatoire des comportements - Résultats de l’année 2024, ONISR, 2025. Part des conducteurs utilisant un téléphone selon le mode et le réseau, France métropolitaine, 2024
+- **Titre** : Source : Observatoire des comportements - Résultats de l’année 2024, ONISR, 2025. Part des conducteurs utilisant un téléphone selon le mode et le réseau, France métropolitaine, 2024
 
 | Réseau | Cyclistes | VT | VU | PL |
 | --- | --- | --- | --- | --- |
@@ -12575,7 +12351,6 @@ Enfin, l’indicateur de prise en charge post-accident correspond au délai moye
 
 <!-- p. 126 -->
 <!-- entete-page: 124 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les présumés responsables (PR)
 
@@ -12632,7 +12407,7 @@ Tous véhicules
 85% 33% 29% 45% 56% 55% 74% 77%
 
 <!-- tableau id=p126-t647 pages=126 -->
-* : attention, faible effectif Personnes tuées et présumés responsables (PR)
+- **Titre** : * : attention, faible effectif Personnes tuées et présumés responsables (PR)
 
 |  | Total | Hommes | Femmes | % Hommes |
 | --- | --- | --- | --- | --- |
@@ -12648,9 +12423,9 @@ Tous véhicules
 | Homme | 110 | 73 | 37 | 66% |
 | Femme | 16 | 10 | 6 | 63% |
 | sans PR | 20 | 16 | 4 | 80% |
-<!-- /tableau -->
 
-Lecture : 384 femmes sont tuées par un présumé responsable vivant
+- **Lecture** : 384 femmes sont tuées par un présumé responsable vivant
+<!-- /tableau -->
 
 Les usagers de modes doux sont le moins souvent pré-sumés responsables des accidents mortels dans les-quels ils sont impliqués : les piétons dans 32 % de leurs accidents mortels et les cyclistes dans 54 % (dont seu-lement 29 % chez les femmes). Une exception cepen-dant pour les usagers d’EDPm qui sont PR de 71 % des accidents mortels (dont 88 % chez les femmes). En re-vanche les usagers de VU, de cyclomoteurs, de VT et de motocyclettes restent très souvent présumés res-ponsables dans les accidents mortels où ils sont impli-qués (respectivement 68 %, 63 %, 69 % et 72 %). Les conducteurs de poids lourds restent, parmi les véhicules carrossés, les moins présumés responsables d’acci-dents mortels avec 38 % dont 5 % seuls.
 
@@ -12676,7 +12451,6 @@ En 2024, 3 161 présumés responsables sont identi-fiés, dont 31 en fuite et do
 
 <!-- p. 127 -->
 <!-- entete-page: 125 -->
-<!-- pied-page: Facteurs d’accidents - Les présumés responsables (PR) -->
 
 ###### Plus de la moitié des présumés responsables (PR) décèdent (64 %), mais presque un quart (22 %) est indemne après l’accident.
 
@@ -12798,7 +12572,6 @@ Le graphe ci-dessous est établi sur un effectif d’au moins 700 présumés res
 
 <!-- p. 128 -->
 <!-- entete-page: 126 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les principaux facteurs des présumés responsables
 
@@ -12826,10 +12599,8 @@ Marche
 
 PR morts F PR vivants F PR morts H PR vivants H
 
-###### Facteurs principaux d’accidents mortels des PR par sexe en 2024
-
 <!-- tableau id=p128-t252 pages=128 -->
-Facteurs principaux d’accidents mortels des PR par sexe en 2024
+- **Titre** : Facteurs principaux d’accidents mortels des PR par sexe en 2024
 
 | Facteurs identifiés dans un accident mortel | H | F | Total |
 | --- | --- | --- | --- |
@@ -12851,7 +12622,7 @@ Facteurs principaux d’accidents mortels des PR par sexe en 2024
 | Cause indéterminée | 11% | 17% | 13% |
 | Nombre de PR | 2 625 | 505 | 3 161 |
 
-* Au moins un facteur de non-respect des règles de circulation dans un accident mortel : 22 % PR hommes et 30 % PR femmes Facteurs principaux d’accidents mortels des hommes PR selon l’âge (2022-2024)
+- **Note** : * Au moins un facteur de non-respect des règles de circulation dans un accident mortel : 22 % PR hommes et 30 % PR femmes Facteurs principaux d’accidents mortels des hommes PR selon l’âge (2022-2024)
 <!-- /tableau -->
 
 <!-- tableau id=p128-t504 pages=128 -->
@@ -12974,7 +12745,6 @@ Tous
 
 <!-- p. 129 -->
 <!-- entete-page: 127 -->
-<!-- pied-page: Facteurs d’accidents - Les principaux facteurs des présumés responsables -->
 
 ###### Principaux facteurs dans les accidents mortels selon l’âge et le sexe du PR pour la période 2022-2024
 
@@ -12992,14 +12762,11 @@ Dans les accidents mortels où le PR est une femme d’au moins 55 ans, le facte
 
 <!-- p. 130 -->
 <!-- entete-page: 128 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### La vitesse
 
-###### Les sanctions pour dépassement de la VMA en 2024
-
 <!-- tableau id=p130-t075 pages=130 -->
-Les sanctions pour dépassement de la VMA en 2024
+- **Titre** : Les sanctions pour dépassement de la VMA en 2024
 
 | Dépassement de la VMA › Entre 1 et 19 km/h | Perte de points › 0 pour excès entre 1 et 4 km/h 1 pour excès entre 5 et 19 km/h | Amende › Si VMA ≤ à 50km/h ou en agglo. : 135 €, ou 90 € si payée dans les 15 jours › Si VMA > à 50km/h , hors agglo. : 68 €, ou 45 € si payée dans les 15 jours |
 | --- | --- | --- |
@@ -13009,7 +12776,7 @@ Les sanctions pour dépassement de la VMA en 2024
 | 50 km/h ou plus | 6* | jusqu'à 1500 €, et confiscation possible du véhicule |
 | 50 km/h ou plus avec récidive | 6* | 3750 €, peine de prison, et confiscation obligatoire du véhicule |
 
-* Jusqu’à 3 ans de suspension du permis, obligation d'accomplir un stage de sensibilisation à la sécurité routière, interdiction de conduire certains véhicules pour 3 à 5 ans ou plus
+- **Note** : * Jusqu’à 3 ans de suspension du permis, obligation d'accomplir un stage de sensibilisation à la sécurité routière, interdiction de conduire certains véhicules pour 3 à 5 ans ou plus
 <!-- /tableau -->
 
 La loi d'orientation des mobilités (LOM), promulguée le 23 décembre 2019, introduit la possibilité du relèvement à 90 km/h sur les routes bidirectionnelles hors agglomération « pour les sections de routes hors agglomération relevant de [la] compétence [du] président du conseil départemental ou, lorsqu'il est l'autorité détentrice du pouvoir de police de la circulation, le maire ou le président de l'établissement public de coopération intercommunale et ne comportant pas au moins 2 voies affectées à un même sens de circulation ».
@@ -13074,7 +12841,6 @@ Selon les informations relatives à la responsabilité présumée dans les accid
 
 <!-- p. 131 -->
 <!-- entete-page: 129 -->
-<!-- pied-page: Facteurs d’accidents - La vitesse -->
 
 ###### Vitesses moyennes pratiquées de jour par les véhicules de tourisme (VT), par réseau
 
@@ -13258,14 +13024,11 @@ En France, la mise en œuvre du contrôle automatisé a permis de baisser les vi
 
 <!-- p. 132 -->
 <!-- entete-page: 130 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### L’alcool
 
-###### Dans 29 % des décès, un conducteur est alcoo-lisé. Cette part s’élève à 48 % la nuit.
-
 <!-- tableau id=p132-t096 pages=132 -->
-Dans 29 % des décès, un conducteur est alcoo-lisé. Cette part s’élève à 48 % la nuit.
+- **Titre** : Dans 29 % des décès, un conducteur est alcoo-lisé. Cette part s’élève à 48 % la nuit.
 
 | Evolution moyenne annuelle* | 2023 à 2024 | 2019 à 2024 | 2010 à 2019 |
 | --- | --- | --- | --- |
@@ -13273,23 +13036,19 @@ Dans 29 % des décès, un conducteur est alcoo-lisé. Cette part s’élève à 
 | › Tués dans acc sans alcool | \+ 2,1 % | \+ 0,3 % | - 2,9 % |
 | › Tous tués | \+ 0,8 % | - 0,4 % | - 2,3 % |
 
-* Lecture : entre 2010 et 2019, le nombre de tués dans un accident avec alcool a diminué en moyenne de - 2,1 % par an.
+- **Note** : * Lecture : entre 2010 et 2019, le nombre de tués dans un accident avec alcool a diminué en moyenne de - 2,1 % par an.
 <!-- /tableau -->
 
-###### Évolution du nombre de personnes tuées par an dans un accident avec ou sans alcool
-
 <!-- tableau id=p132-t203 pages=132 -->
-Évolution du nombre de personnes tuées par an dans un accident avec ou sans alcool
+- **Titre** : Évolution du nombre de personnes tuées par an dans un accident avec ou sans alcool
 
 | 2 500 2 000 1 500 1 000 500 0 |  |  |
 | --- | --- | --- |
 |  | avec alcool | sans alcool |
 <!-- /tableau -->
 
-###### Nombre de personnes tuées dans les accidents…
-
 <!-- tableau id=p132-t334 pages=132 -->
-Nombre de personnes tuées dans les accidents…
+- **Titre** : Nombre de personnes tuées dans les accidents…
 
 |  | 2010 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13320,9 +13079,9 @@ Lecture : en 2024, 2 370 personnes ont été tuées dans un accident où l’alc
 | › Quotidien | 10,6% | 8,0% | 7,0% | -13% | 10,4% | 3,8% |
 | › API* dans le mois | 16,2% | 16,5% | 14,9% | -10% | 22,1% | 8,1% |
 | › API* dans la semaine | 4,6% | 4,7% | 4,5% | -4% | 7,3% | 2,0% |
-<!-- /tableau -->
 
-Lecture : 16,2% des adultes ont déclaré avoir eu une *alcoolisation ponctuelle importante (API) au moins une fois dans le mois en 2017. Source : OFDT « Baromètres de Santé publique France 2017-2021, Enquête EROPP 2023 ».
+- **Lecture** : 16,2% des adultes ont déclaré avoir eu une *alcoolisation ponctuelle importante (API) au moins une fois dans le mois en 2017. Source : OFDT « Baromètres de Santé publique France 2017-2021, Enquête EROPP 2023 ».
+<!-- /tableau -->
 
 Les Français de plus de 15 ans ont consommé en 2019 en moyenne 11,3 litres d’alcool pur par personne (18,0 L pour les hommes, 5,1 L pour les femmes) ; la France est le 16e pays le plus consommateur au Monde. Les Italiens ont consommé 8 L (hommes 12,7 L / femmes 3,5 L). Source : OMS « Statistiques mondiales de la santé 2022 ».
 
@@ -13348,7 +13107,6 @@ Selon l’âge, la part de l’alcool seul varie de 41 % pour les 25-34 ans à 6
 
 <!-- p. 133 -->
 <!-- entete-page: 131 -->
-<!-- pied-page: Facteurs d’accidents - L’alcool -->
 
 ###### Part de conducteurs alcoolisés parmi ceux au taux d’alcool connu, selon le mode de déplacement
 
@@ -13430,10 +13188,8 @@ Impliqués dans un accident corporel Impliqués dans un accident mortel
 
 Lundi Mardi Mercredi Jeudi Vendredi Samedi Dimanche
 
-###### Part des conducteurs/piétons alcoolisés parmi les impliqués testés du même âge dans un accident mortel selon le mode de déplacement
-
 <!-- tableau id=p133-t636 pages=133 -->
-Part des conducteurs/piétons alcoolisés parmi les impliqués testés du même âge dans un accident mortel selon le mode de déplacement
+- **Titre** : Part des conducteurs/piétons alcoolisés parmi les impliqués testés du même âge dans un accident mortel selon le mode de déplacement
 
 |  |  |  |
 | --- | --- | --- |
@@ -13482,14 +13238,11 @@ L'alcoolémie des piétons tués est connue pour 55 % d’entre eux (250 personn
 
 <!-- p. 134 -->
 <!-- entete-page: 132 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les stupéfiants
 
-###### Dans 20 % des accidents mortels, un conducteur est positif aux stupéfiants. Cette part atteint 31 % la nuit au cours du week-end.
-
 <!-- tableau id=p134-t106 pages=134 -->
-Dans 20 % des accidents mortels, un conducteur est positif aux stupéfiants. Cette part atteint 31 % la nuit au cours du week-end.
+- **Titre** : Dans 20 % des accidents mortels, un conducteur est positif aux stupéfiants. Cette part atteint 31 % la nuit au cours du week-end.
 
 | Evolution moyenne annuelle* | 2023 à 2024 | 2019 à 2024 | 2010 à 2019 |
 | --- | --- | --- | --- |
@@ -13497,7 +13250,7 @@ Dans 20 % des accidents mortels, un conducteur est positif aux stupéfiants. Cet
 | › Tués dans acc sans stup. | \+ 1,2 % | \+ 1,1 % | \+ 1,4 % |
 | › Tous tués | \+ 0,8 % | - 0,3 % | - 2,3 % |
 
-* Lecture : entre 2010 et 2019, le nombre de tués dans un accident avec stupéfiant a diminué en moyenne de 0,6 % par an.
+- **Note** : * Lecture : entre 2010 et 2019, le nombre de tués dans un accident avec stupéfiant a diminué en moyenne de 0,6 % par an.
 <!-- /tableau -->
 
 ###### Évolution de la proportion de personnes tuées dans un accident avec stupéfiants
@@ -13506,10 +13259,8 @@ Dans 20 % des accidents mortels, un conducteur est positif aux stupéfiants. Cet
 
 parmi les accidents où l'information stupéfiants est connue parmi l'ensemble des accidents mortels
 
-###### Nombre de personnes tuées dans les accidents…
-
 <!-- tableau id=p134-t341 pages=134 -->
-Nombre de personnes tuées dans les accidents…
+- **Titre** : Nombre de personnes tuées dans les accidents…
 
 |  | 2010 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13520,17 +13271,15 @@ Nombre de personnes tuées dans les accidents…
 | › mortalité | 3 992 | 3 244 | 2 541 | 2 944 | 3 267 | 3 167 | 3 193 |
 <!-- /tableau -->
 
-###### Part de la mortalité dans les accidents avec stupéfiants…
-
 <!-- tableau id=p134-t460 pages=134 -->
-Part de la mortalité dans les accidents avec stupéfiants…
+- **Titre** : Part de la mortalité dans les accidents avec stupéfiants…
 
 |  | 2010 | 2019 | 2020 | 2021 2022 | 2023 2024 |
 | --- | --- | --- | --- | --- | --- |
 | parmi les accidents où l'information stupéfiants est connue parmi l'ensemble des accidents mortels | 26 % 13 % | 23 % 15 % | 21 % 15 % | 21 % 21 % 15 % 15 % | 18 % 20 % 13 % 14 % |
-<!-- /tableau -->
 
-Lecture : en 2024, 2 230 personnes ont été tuées dans un accident où l’information sur la consommation de stupéfiants était connue. Parmi elles, 436 l’ont été dans un accident avec présence de stupé-fiants. 436/2230 = 20 %. Parmi l’ensemble des 3 193 personnes tuées en 2024, les 436 qui l’ont été dans un accident avec présence de stupéfiants en représentent : 436/3193 = 14 %.
+- **Lecture** : en 2024, 2 230 personnes ont été tuées dans un accident où l’information sur la consommation de stupéfiants était connue. Parmi elles, 436 l’ont été dans un accident avec présence de stupé-fiants. 436/2230 = 20 %. Parmi l’ensemble des 3 193 personnes tuées en 2024, les 436 qui l’ont été dans un accident avec présence de stupéfiants en représentent : 436/3193 = 14 %.
+<!-- /tableau -->
 
 ###### Evolution de l’usage au cours des 12 derniers mois des principales drogues illicites hors cannabis entre 1992 et 2023 parmi les 18-64 ans (en %)
 
@@ -13554,7 +13303,6 @@ En 2024, 57 % des accidents non mortels et 70 % des accidents mortels du fichier
 
 <!-- p. 135 -->
 <!-- entete-page: 133 -->
-<!-- pied-page: Facteurs d’accidents - Les stupéfiants -->
 
 ###### Proportion de conducteurs positifs à au moins un stupéfiant parmi ceux contrôlés, par mode
 
@@ -13619,10 +13367,8 @@ Lecture : parmi les conducteurs âgés de 25 à 34 ans impliqués dans un accide
 
 Lundi Mardi Mercredi Jeudi Vendredi Samedi Dimanche
 
-###### Proportion d’accidents avec conducteur positif aux stupéfiants parmi les accidents mortels renseignés
-
 <!-- tableau id=p135-t505 pages=135 -->
-Proportion d’accidents avec conducteur positif aux stupéfiants parmi les accidents mortels renseignés
+- **Titre** : Proportion d’accidents avec conducteur positif aux stupéfiants parmi les accidents mortels renseignés
 
 |  | Jours ouvrés | Week-end | Ensemble |
 | --- | --- | --- | --- |
@@ -13630,7 +13376,7 @@ Proportion d’accidents avec conducteur positif aux stupéfiants parmi les acci
 <!-- /tableau -->
 
 <!-- tableau id=p135-t576 pages=135 -->
-Exemple de lecture : le week-end, la nuit, dans 31 % des accidents mortels, au moins un conducteur est contrôlé positif aux stupéfiants. Usage de drogues parmi les 18-64 ans (en %)
+- **Titre** : Exemple de lecture : le week-end, la nuit, dans 31 % des accidents mortels, au moins un conducteur est contrôlé positif aux stupéfiants. Usage de drogues parmi les 18-64 ans (en %)
 
 | Consommation ces | 12 derniers mois | 2017 › 18-64 ans | 18-64 ans | H | F | 2023 › 18-24 ans | 2023 › 25-34 ans | 35-44 ans | 45-54 ans | 55-64 ans |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13678,7 +13424,6 @@ Les accidents mortels avec stupéfiants sont égale-ment plus souvent présents 
 
 <!-- p. 136 -->
 <!-- entete-page: 134 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### L’état de santé
 
@@ -13812,14 +13557,11 @@ Certains cas sont simples (soudaineté des symptômes incapacitants, solutions a
 
 <!-- p. 137 -->
 <!-- entete-page: 135 -->
-<!-- pied-page: Facteurs d’accidents - L’état de santé -->
 
 Le questionnaire FACE (Formule pour Apprécier la Consommation d'alcool en Entretien), recommandé par la Haute Autorité de Santé, permet aux professionnels de santé de premier secours d'identifier les consommations d'alcool à risque ou la dépendance chez un patient, afin de proposer une intervention brève adaptée. Le questionnaire CAST (Cannabis) joue le même rôle de repérage précoce pour la consommation problématique de cannabis.
 
-###### Présumés responsables d’accidents mortels conduc-teurs de VT avec le facteur « malaise » ou « somno-lence / fatigue », selon l’âge et le genre, en 2020-2024
-
 <!-- tableau id=p137-t233 pages=137 -->
-Présumés responsables d’accidents mortels conduc-teurs de VT avec le facteur « malaise » ou « somno-lence / fatigue », selon l’âge et le genre, en 2020-2024
+- **Titre** : Présumés responsables d’accidents mortels conduc-teurs de VT avec le facteur « malaise » ou « somno-lence / fatigue », selon l’âge et le genre, en 2020-2024
 
 | Classe d'âge | Facteur F % | Facteur F % | Malaise H % | Malaise H % | Facteur somnol./fatigue F % H | Facteur somnol./fatigue F % H | % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13898,7 +13640,6 @@ La dégradation de la vigilance peut provenir d’un trajet long et monotone, de
 
 <!-- p. 138 -->
 <!-- entete-page: 136 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Le défaut d’attention
 
@@ -13958,10 +13699,8 @@ En 2024, un défaut d’attention (inattention ou usage de téléphone ou de dis
 
 attention concentrée : temps de réaction de 0,5 seconde attention normale : temps de réaction d'1 seconde attention diffuse : temps de réaction de 2 secondes
 
-###### Sources de distraction spécifiques chez les conducteurs
-
 <!-- tableau id=p138-t350 pages=138 -->
-Sources de distraction spécifiques chez les conducteurs
+- **Titre** : Sources de distraction spécifiques chez les conducteurs
 
 | Catégories de distraction | % de conducteurs |
 | --- | --- |
@@ -13976,9 +13715,9 @@ Sources de distraction spécifiques chez les conducteurs
 | ›› Fumer | 0,9% |
 | › Autre distraction | 25,6% |
 | › Distraction indéfinie | 8,6% |
-<!-- /tableau -->
 
-Source : Stutts et coll. (2001), étude citée dans le rapport "Défaillances d'attention en conduite", Comité des experts du CNSR, mars 2016.
+- **Source** : Stutts et coll. (2001), étude citée dans le rapport "Défaillances d'attention en conduite", Comité des experts du CNSR, mars 2016.
+<!-- /tableau -->
 
 ###### Utilisation du téléphone selon le type de réseau et d'usagers en 20243
 
@@ -14038,16 +13777,13 @@ En 2024, 27 % des piétons qui traversent la chaussée utilisent un distracteur,
 
 <!-- p. 139 -->
 <!-- entete-page: 137 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### La ceinture de sécurité
 
 ###### En 2024, sur l’ensemble des tués dans des véhi-cules où le port de la ceinture est obligatoire, 22 % étaient non ceinturés.
 
-###### Part des usagers tués sans ceinture parmi ceux dont le port est connu, selon le mode et la place dans le véhicule
-
 <!-- tableau id=p139-t141 pages=139 -->
-Part des usagers tués sans ceinture parmi ceux dont le port est connu, selon le mode et la place dans le véhicule
+- **Titre** : Part des usagers tués sans ceinture parmi ceux dont le port est connu, selon le mode et la place dans le véhicule
 
 | 2022-2024 | VT | 2022-2024 › VU | PL |
 | --- | --- | --- | --- |
@@ -14081,10 +13817,8 @@ L’arrêté du 28 juin 1973 a rendu obligatoire, hors ag-glomération, le port 
 
 Italique : effectifs faibles
 
-###### Part des conducteurs de VT tués sans ceinture parmi ceux dont le port est connu, selon le sexe et l’âge (2022-2024)
-
 <!-- tableau id=p139-t441 pages=139 -->
-Part des conducteurs de VT tués sans ceinture parmi ceux dont le port est connu, selon le sexe et l’âge (2022-2024)
+- **Titre** : Part des conducteurs de VT tués sans ceinture parmi ceux dont le port est connu, selon le sexe et l’âge (2022-2024)
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -14136,7 +13870,6 @@ Les observations de VT en journée montrent que le non-port de la ceinture aux p
 
 <!-- p. 140 -->
 <!-- entete-page: 138 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### L’équipement du cycliste et de l’utilisateur d’EDPm
 
@@ -14222,7 +13955,6 @@ Chez les cyclistes et les utilisateurs d’EDPm les lé-sions sont à plus de 50
 
 <!-- p. 141 -->
 <!-- entete-page: 139 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### L’équipement en deux-roues motorisé
 
@@ -14304,7 +14036,6 @@ L’airbag motocycliste, filaire ou électronique, assure quant à lui une prote
 
 <!-- p. 142 -->
 <!-- entete-page: 140 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les comportements déclarés des conducteurs
 
@@ -14398,7 +14129,6 @@ Pour les usagers vulnérables, la cohabitation avec les automobiles est vécue c
 
 <!-- p. 143 -->
 <!-- entete-page: 141 -->
-<!-- pied-page: Facteurs d’accidents - Les comportements déclarés des conducteurs -->
 
 ###### Evolution de la part de Français se permettant des écarts par rapport au code de la route (2021 vs. 2025)
 
@@ -14458,16 +14188,13 @@ Dans le détail, les mauvaises pratiques sont les mêmes quel que soit l’âge 
 
 <!-- p. 144 -->
 <!-- entete-page: 142 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les infractions
 
 ###### En 2024, 27,6 millions d’infractions (en baisse de - 8,6 % par rapport à 2023) au code de la route sont relevées par les forces de l’ordre nationales (FO), le contrôle automatisé (CA) et les polices municipales (PM).
 
-###### Nombre d’infractions en 2024 et évolution 2023-2024
-
 <!-- tableau id=p144-t141 pages=144 -->
-Nombre d’infractions en 2024 et évolution 2023-2024
+- **Titre** : Nombre d’infractions en 2024 et évolution 2023-2024
 
 |  | Délits |  | Contraventions |  |
 | --- | --- | --- | --- | --- |
@@ -14490,7 +14217,7 @@ Nombre d’infractions en 2024 et évolution 2023-2024
 | Autres | 4 638 | \+3% | 6 692 | -18% |
 | Total | 1 050 369 | \+10% | 26 512 161 | -9% |
 
-* Défaut de permis, non-assurance et fausses plaques pour les délits.
+- **Note** : * Défaut de permis, non-assurance et fausses plaques pour les délits.
 <!-- /tableau -->
 
 ###### Répartition des contraventions hors stationnement entre forces nationales et polices municipales
@@ -14579,20 +14306,17 @@ Parmi les 1,2 millions de dépistages de stupéfiants réalisés en 2024 (11,1 %
 
 <!-- p. 145 -->
 <!-- entete-page: 143 -->
-<!-- pied-page: Facteurs d’accidents - Les infractions -->
-
-###### Contrôle automatisé : nombre de radars fixes
 
 <!-- tableau id=p145-t074 pages=145 -->
-Contrôle automatisé : nombre de radars fixes
+- **Titre** : Contrôle automatisé : nombre de radars fixes
 
 | Radars | CA vitesse fixe | CA vitesse autonome (chantier) | CA franchissement (feux rouges et passages à niveau) |
 | --- | --- | --- | --- |
 | 2023 | 2 591 | 330 | 715 |
 | 2024 | 2 708 | 396 | 717 |
-<!-- /tableau -->
 
-Source : DSR-DCA, effectifs posés au 31 décembre
+- **Source** : DSR-DCA, effectifs posés au 31 décembre
+<!-- /tableau -->
 
 ###### Répartition des contraventions, du trafic et des PR d'accidents mortels par type de véhicule en 2024
 
@@ -14736,14 +14460,11 @@ En 2024, la part des excès de vitesse inférieurs à 5 km/h prend plus d’impo
 
 <!-- p. 146 -->
 <!-- entete-page: 144 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Le permis à points
 
-###### En 2024, 11,7 millions de points ont été retirés.
-
 <!-- tableau id=p146-t082 pages=146 -->
-En 2024, 11,7 millions de points ont été retirés.
+- **Titre** : En 2024, 11,7 millions de points ont été retirés.
 
 |  | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- |
@@ -14754,7 +14475,7 @@ En 2024, 11,7 millions de points ont été retirés.
 | Capital initial rétabli après 2 ou 3 ans | 5 653 047 | 5 903 163 | 7 833 624 |
 | Récupération d’un point au bout de 6 mois / 1 an * | 6 565 660 | 6 574 960 | 6 872 238 |
 
-* sans nouvelle infraction entraînant un retrait de 1 point. Source : Les infractions au code de la route, l’impact sur le permis à points - Bilan 2024, ONISR, 2025.
+- **Note** : * sans nouvelle infraction entraînant un retrait de 1 point. Source : Les infractions au code de la route, l’impact sur le permis à points - Bilan 2024, ONISR, 2025.
 <!-- /tableau -->
 
 ###### Comparaison entre le nombre de points détenus par les auteurs présumés d’accident mortel (APAM) et le nombre de points de l’ensemble des conducteurs
@@ -14871,14 +14592,11 @@ N.B : Les données sur les infractions relevées par les forces de l’ordre son
 
 <!-- p. 147 -->
 <!-- entete-page: 145 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les condamnations
 
-###### Cette synthèse est basée sur les données provi-soires 2023 fournies par le Ministère de la Jus-tice.
-
 <!-- tableau id=p147-t106 pages=147 -->
-Cette synthèse est basée sur les données provi-soires 2023 fournies par le Ministère de la Jus-tice.
+- **Titre** : Cette synthèse est basée sur les données provi-soires 2023 fournies par le Ministère de la Jus-tice.
 
 |  | Poursuites | Total | % |
 | --- | --- | --- | --- |
@@ -14978,7 +14696,6 @@ Les blessures et homicides involontaires concernent principalement les 25-34 ans
 
 <!-- p. 148 -->
 <!-- entete-page: 146 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Défaut de permis, non-assurance et délits de fuite dans les accidents
 
@@ -15064,12 +14781,11 @@ Un véhicule est en fuite dans 3 % des accidents mortels et 4 % des accidents co
 
 <!-- p. 149 -->
 <!-- entete-page: 147 -->
-<!-- pied-page: Facteurs d’accidents - Défaut de permis, non-assurance et délits de fuite dans les accidents -->
 
 ###### Part des conducteurs non assurés, selon l’âge et le sexe, pour la période 2020-2024
 
 <!-- tableau id=p149-t099 pages=149 -->
--5% -3% -1% 1% 3% 5% 7%
+- **Titre** : -5% -3% -1% 1% 3% 5% 7%
 
 |  |
 | --- |
@@ -15294,24 +15010,19 @@ La part des conducteurs de VT et de VU non assurés positifs à l’alcool est d
 
 <!-- p. 150 -->
 <!-- entete-page: 148 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les facteurs d’accidents liés aux véhicules
 
-###### Part de véhicules accidentés avec un facteur véhicule identifié selon le milieu routier en 2024
-
 <!-- tableau id=p150-t095 pages=150 -->
-Part de véhicules accidentés avec un facteur véhicule identifié selon le milieu routier en 2024
+- **Titre** : Part de véhicules accidentés avec un facteur véhicule identifié selon le milieu routier en 2024
 
 | Autoroutes | Hors agglomérattion | En agglomération |
 | --- | --- | --- |
 | 13% | 12% | 21% |
 <!-- /tableau -->
 
-###### Part de véhicules accidentés avec un facteur véhicule identifié selon la famille de départements
-
 <!-- tableau id=p150-t164 pages=150 -->
-Part de véhicules accidentés avec un facteur véhicule identifié selon la famille de départements
+- **Titre** : Part de véhicules accidentés avec un facteur véhicule identifié selon la famille de départements
 
 | Famille de départements | EDPm | VT | PL | TC | Tous Véh. |
 | --- | --- | --- | --- | --- | --- |
@@ -15355,7 +15066,7 @@ Elément endommagé dans la
 cabine ou la carroserie
 
 <!-- tableau id=p150-t499 pages=150 -->
-Source : Contrôle technique périodique des véhicules légers - Rapport d'activité annuel 2024, UTAC/OTC, janvier 2025
+- **Titre** : Source : Contrôle technique périodique des véhicules légers - Rapport d'activité annuel 2024, UTAC/OTC, janvier 2025
 
 | Déficiences préexistantes à l’accident relevées chez les 26 % de 2RM considérés comme dangereux et à dommages antérieurs en 2021 |  |
 | --- | --- |
@@ -15364,9 +15075,9 @@ Source : Contrôle technique périodique des véhicules légers - Rapport d'acti
 | › Eléments d’éclairage et de signalisation | 15% |
 | › Fourche, moteur ou transmission | 10% |
 | › Pneumatiques, des disques et plaquettes de frein | 8% |
-<!-- /tableau -->
 
-Source : BCA Expertise
+- **Source** : BCA Expertise
+<!-- /tableau -->
 
 En 2024, 17 % des véhicules impliqués dans un accident de la circulation ont un facteur lié au véhicule (ci-après « facteur »). Ils sont impliqués dans le décès de 564 usagers, dont 365 occupants des véhicules concernés. Cette proportion est particulièrement élevée pour les véhicules non assurés (25 %). Les EDPm constituent la catégorie de véhicules pour laquelle la présence d’un facteur est la plus fréquente (23 %).
 
@@ -15384,10 +15095,8 @@ La fréquence du facteur visibilité restreinte depuis l’habitacle s’accroit
 
 ###### Les facteurs pneu usé et éclatement de pneu se distinguent par leur gravité : alors qu’ils ne concernent que 0,5 % de l’ensemble véhicules accidentés, ils représentent 2 % de l’ensemble des décès des occupants de véhicules, soit 52 personnes, dont 36 usagers de VT et 7 de motos lourdes.
 
-###### Nombre de véhicules présentant un facteur lié au véhicule et de tués parmi leurs occupants dans les accidents corporels de la circulation, selon la catégorie de véhicule et le type de facteur véhicule.
-
 <!-- tableau id=p150-t665 pages=150 -->
-Nombre de véhicules présentant un facteur lié au véhicule et de tués parmi leurs occupants dans les accidents corporels de la circulation, selon la catégorie de véhicule et le type de facteur véhicule.
+- **Titre** : Nombre de véhicules présentant un facteur lié au véhicule et de tués parmi leurs occupants dans les accidents corporels de la circulation, selon la catégorie de véhicule et le type de facteur véhicule.
 
 | n : Nombre de véhicules › T :Tués dans les véhicules | Vélo › n | Vélo › T | EDPm › n | EDPm › T | 2RM › n | 2RM › T | VT › n | VT › T | VU › n | VU › T | PL › n | PL › T |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15407,7 +15116,6 @@ Nombre de véhicules présentant un facteur lié au véhicule et de tués parmi 
 
 <!-- p. 151 -->
 <!-- entete-page: 149 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 – ONISR 2025 -->
 
 ### L’ancienneté des véhicules
 
@@ -15535,7 +15243,6 @@ En 2024, l’ancienneté moyenne des VU accidentés en 2024 est de 8 ans (contre
 
 <!-- p. 152 -->
 <!-- entete-page: 150 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les caractéristiques techniques des véhicules
 
@@ -15549,9 +15256,9 @@ La cylindrée moyenne des motos accidentées est supérieure à celle du parc, e
 |  | VT accidentés | 5% | 40% |  | 26% |  | 6% |  |  | 19% |
 | › | 1 - Petites citadines 2 - Citadines 5 - Routières 6 - Limousines |  |  | 3 - Compactes 7 - Sport |  |  |  | 4 - 8 - | Familiales SUV |  |
 | › Puissance du conducteur |  | des VT accidentés |  |  | selon | le sexe |  |  |  | et l’âge |
-<!-- /tableau -->
 
-Lecture : 35 % des VT accidentés sont conduits par des femmes. 17 % des VT des femmes ont une puissance inférieure à 70 ch.
+- **Lecture** : 35 % des VT accidentés sont conduits par des femmes. 17 % des VT des femmes ont une puissance inférieure à 70 ch.
+<!-- /tableau -->
 
 ###### Masse à vide des VT accidentés selon le sexe et l’âge du conducteur
 
@@ -15595,7 +15302,6 @@ Les motos conduites par des femmes sont beaucoup moins puissantes (471 cm3 en mo
 
 <!-- p. 153 -->
 <!-- entete-page: 151 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les accidents selon la motorisation
 
@@ -15745,7 +15451,6 @@ En agglomération, les VU électriques sont particuliè-rement impliqués dans d
 
 <!-- p. 154 -->
 <!-- entete-page: 152 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les facteurs d’accidents mortels liés aux lieux, à l’infrastructure et à l’environnement
 
@@ -15829,7 +15534,6 @@ En 2024, 9 personnes ont été tuées dans un acci-dent impliquant un animal, do
 
 <!-- p. 155 -->
 <!-- entete-page: 153 -->
-<!-- pied-page: Facteurs d’accidents - Les facteurs d’accidents mortels liés aux lieux, à l’infrastructure et à l’environnement -->
 
 ###### Facteurs déclenchants liés à l’Infrastructure ou aux conditions de circulation selon le milieu
 
@@ -15908,7 +15612,7 @@ En agglomération Hors agglomération Autoroute
 Source : Base FLAM sur les accidents mortels en 2015, Cerema, 2020. Les pourcentages se rapportent aux 2 878 accidents mortels présents dans la base.
 
 <!-- tableau id=p155-t397 pages=155 -->
-Répartition des accidents mortels de VT contre obs-tacles fixes sur routes bidirectionnelles hors agglo-mération, selon la distance entre l'obstacle et le bord de chaussée
+- **Titre** : Répartition des accidents mortels de VT contre obs-tacles fixes sur routes bidirectionnelles hors agglo-mération, selon la distance entre l'obstacle et le bord de chaussée
 
 |  |  |  |
 | --- | --- | --- |
@@ -15918,9 +15622,9 @@ Répartition des accidents mortels de VT contre obs-tacles fixes sur routes bidi
 | 8 % |  |  |
 | › 5 % | 3 % | 6 % |
 | ›› 0 à 1 1 à 2 2 à 3 3 à 4 4 à 5 5 à 6 Distance (en mètres) | 6 à 7 | > 7 |
-<!-- /tableau -->
 
-Lecture : Dans 30 % des accidents mortels contre obstacles fixes, l’obstacle est situé entre 1 et 2 mètres du bord de la chaussée. Source : Accidents mortels contre obstacles fixes – CETE Norman-die-Centre ; CEESAR - Setra - mars 1999. Importance des configurations accidentogènes sur routes à chaussées séparées ou à chaussée unique ayant fait l’objet d’un diagnostic d’itinéraire dans le cadre de la démarche SURE
+- **Lecture** : Dans 30 % des accidents mortels contre obstacles fixes, l’obstacle est situé entre 1 et 2 mètres du bord de la chaussée. Source : Accidents mortels contre obstacles fixes – CETE Norman-die-Centre ; CEESAR - Setra - mars 1999. Importance des configurations accidentogènes sur routes à chaussées séparées ou à chaussée unique ayant fait l’objet d’un diagnostic d’itinéraire dans le cadre de la démarche SURE
+<!-- /tableau -->
 
 Sur l'ensemble des itinéraires diagnostiqués
 
@@ -15951,9 +15655,9 @@ Installés pour protéger d’un choc contre un obstacle, les dispositifs de ret
 | ›› Accotement | 3 % | 14 % |
 | ›› Chocs frontaux | 0 % | 19 % |
 | › Ralentissement soudain | 16 % | 0 % |
-<!-- /tableau -->
 
-Lecture : la part d’accidents où il y a eu perte d’adhérence est de 13 % sur route à chaussées séparées, 7 % sur route à chaussée unique. Source : Directive européenne sur la sécurité des infrastructures rou-tières – analyse des diagnostics SURE – avril 2021 (Cerema)
+- **Lecture** : la part d’accidents où il y a eu perte d’adhérence est de 13 % sur route à chaussées séparées, 7 % sur route à chaussée unique. Source : Directive européenne sur la sécurité des infrastructures rou-tières – analyse des diagnostics SURE – avril 2021 (Cerema)
+<!-- /tableau -->
 
 #### Diagnostics d’itinéraires
 
@@ -15961,7 +15665,6 @@ La démarche SURE (cf. page 34) prévoit l’analyse des accidents par itinérai
 
 <!-- p. 156 -->
 <!-- entete-page: 154 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Périodes de forte accidentalité
 
@@ -16072,7 +15775,6 @@ Sur les 3 011 accidents mortels survenus en 2024 : − 1 accident compte 7 perso
 
 <!-- p. 157 -->
 <!-- entete-page: 155 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les accidents selon les conditions météorologiques
 
@@ -16109,10 +15811,8 @@ Le nombre de déplacements quotidiens est peu in-fluencé par la météo, hors c
 | Total | 3 022 | 100 % | 63 506 | 100 % | 5 luie De |  |
 <!-- /tableau -->
 
-###### Parts des personnes tuées selon les conditions météorologiques et le mode (2020 à 2024)
-
 <!-- tableau id=p157-t447 pages=157 -->
-Parts des personnes tuées selon les conditions météorologiques et le mode (2020 à 2024)
+- **Titre** : Parts des personnes tuées selon les conditions météorologiques et le mode (2020 à 2024)
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16159,12 +15859,11 @@ Parmi les jeunes de 18 à 24 ans, une majorité dé-cède de nuit (63 %), notamm
 
 <!-- p. 158 -->
 <!-- entete-page: 156 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les facteurs d’accidents sur les autoroutes
 
 <!-- tableau id=p158-t119 pages=158 -->
-Sur autoroute, une personne tuée sur deux est un occupant de véhicule de tourisme. Une personne tuée sur quatre est un passager et 29 % des décès intervient dans un accident sans tiers.
+- **Titre** : Sur autoroute, une personne tuée sur deux est un occupant de véhicule de tourisme. Une personne tuée sur quatre est un passager et 29 % des décès intervient dans un accident sans tiers.
 
 | 2024 | 2023 | 2019 | Évolution 2024-2023 | Évolution 2024-2019 |
 | --- | --- | --- | --- | --- |
@@ -16173,7 +15872,7 @@ Sur autoroute, une personne tuée sur deux est un occupant de véhicule de touri
 | Tués sur autoroute - 1,9% + 0,3% |  |  |  |  |
 | Ensemble Tués - 0,3% - 2,3% |  |  |  |  |
 
-* Lecture : entre 2019 et 2024, le nombre de tués sur autoroute a baissé en moyenne de - 1,9 % par an.
+- **Note** : * Lecture : entre 2019 et 2024, le nombre de tués sur autoroute a baissé en moyenne de - 1,9 % par an.
 <!-- /tableau -->
 
 ###### Répartition des tués et des blessés graves selon le mode de déplacement
@@ -16243,7 +15942,7 @@ Sans tiers
 Total Autres
 
 <!-- tableau id=p158-t617 pages=158 -->
-∅
+- **Titre** : ∅
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16295,7 +15994,6 @@ Lecture : 22 piétons ont été tués sur autoroute dans un accident où l’ant
 
 <!-- p. 159 -->
 <!-- entete-page: 157 -->
-<!-- pied-page: Facteurs d’accidents - Les facteurs d’accidents sur les autoroutes -->
 
 ###### Répartition des présumés responsables et des tués non PR selon leur mode de déplacement en 2024
 
@@ -16436,14 +16134,11 @@ Le facteur « vitesse excessive ou inadaptée » est relevé chez 14 % des jeune
 
 <!-- p. 160 -->
 <!-- entete-page: 158 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les facteurs d’accidents sur les routes hors agglomération
 
-###### En 2024, 60 % des personnes tuées en France le sont sur routes hors agglomération et 43 % des décès sur ces routes le sont sans tiers impliqué.
-
 <!-- tableau id=p160-t107 pages=160 -->
-En 2024, 60 % des personnes tuées en France le sont sur routes hors agglomération et 43 % des décès sur ces routes le sont sans tiers impliqué.
+- **Titre** : En 2024, 60 % des personnes tuées en France le sont sur routes hors agglomération et 43 % des décès sur ces routes le sont sans tiers impliqué.
 
 | 2024 2023 2019 Évolution 2024-2023 | 2024 2023 2019 Évolution 2024-2023 | Évolution 2024-2019 |
 | --- | --- | --- |
@@ -16452,7 +16147,7 @@ En 2024, 60 % des personnes tuées en France le sont sur routes hors agglomérat
 | ›› Tués hors agglomération | - 0,2% | - 3,2% |
 | ›› Ensemble Tués | - 0,3% | - 2,3% |
 
-* Lecture : entre 2010 et 2019, le nombre de tués hors agglomération a diminué en moyenne de - 3.2 % par an.
+- **Note** : * Lecture : entre 2010 et 2019, le nombre de tués hors agglomération a diminué en moyenne de - 3.2 % par an.
 <!-- /tableau -->
 
 Cette fiche concerne les routes hors aggloméra-tions au sens de l’article R110-2 du code de la route, c’est à dire hors des zones délimitées par les panneaux d’entrée (EB10) et de sortie (EB20) d’agglomération. Les autoroutes sont exclues.
@@ -16526,7 +16221,7 @@ Sans tiers
 Total Autres
 
 <!-- tableau id=p160-t615 pages=160 -->
-∅
+- **Titre** : ∅
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16578,7 +16273,6 @@ Lecture : 60 piétons ont été tués hors agglomération dans un accident où l
 
 <!-- p. 161 -->
 <!-- entete-page: 159 -->
-<!-- pied-page: Facteurs d’accidents - Les facteurs d’accidents sur les routes hors agglomération -->
 
 ###### Victimes tuées selon leur âge et la luminosité
 
@@ -16736,16 +16430,13 @@ Hors agglomération, les facteurs humains sont pré-sents dans 90 % des accident
 
 <!-- p. 162 -->
 <!-- entete-page: 160 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les facteurs d’accidents sur les voies en agglomération
 
 ###### Les accidents en agglomération contribuent pour 32 % des tués, 46 % des blessés graves MAIS3+ et 53 % des blessés légers ou modérés.
 
-###### En agglomération, 67 % des tués et 83 % des blessés graves sont des usagers vulnérables.
-
 <!-- tableau id=p162-t137 pages=162 -->
-En agglomération, 67 % des tués et 83 % des blessés graves sont des usagers vulnérables.
+- **Titre** : En agglomération, 67 % des tués et 83 % des blessés graves sont des usagers vulnérables.
 
 | 2024 2023 2019 Évolution 2024-2023 |  | Évolution 2024-2019 |
 | --- | --- | --- |
@@ -16754,7 +16445,7 @@ En agglomération, 67 % des tués et 83 % des blessés graves sont des usagers v
 | ›› Tués en agglomération | - 0,1% | - 1,0% |
 | ›› Ensemble Tués | - 0,3% | - 2,3% |
 
-* Lecture : de 2019 à 2024, le nombre de victimes tuées en agglomé-ration a baissé en moyenne de -0,1 % par an.
+- **Note** : * Lecture : de 2019 à 2024, le nombre de victimes tuées en agglomé-ration a baissé en moyenne de -0,1 % par an.
 <!-- /tableau -->
 
 ###### Répartition des tués et des blessés graves selon le mode de déplacement
@@ -16824,7 +16515,7 @@ Tués
 Sans tiers ∅
 
 <!-- tableau id=p162-t629 pages=162 -->
-Total Autres
+- **Titre** : Total Autres
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16876,7 +16567,6 @@ Lecture : 178 piétons ont été tués sur les voies en agglomération dans un a
 
 <!-- p. 163 -->
 <!-- entete-page: 161 -->
-<!-- pied-page: Facteurs d’accidents - Les facteurs d’accidents sur les voies en agglomération -->
 
 ###### Victimes tuées selon leur âge et la luminosité
 
@@ -17032,7 +16722,6 @@ Enfin, les malaises touchent fortement les popula-tions les plus âgées. Prése
 
 <!-- p. 166 -->
 <!-- entete-page: 164 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### La recherche et les études
 
@@ -17070,7 +16759,6 @@ L’Université Gustave Eiffel et le Cerema sont les principaux acteurs du rése
 
 <!-- p. 167 -->
 <!-- entete-page: 165 -->
-<!-- pied-page: Les études - La recherche et les études -->
 
 Bilan des deux premières années de l’appel à projets d’études et de recherches 2023-2027 de la DSR
 
@@ -17122,12 +16810,9 @@ Le développement de l’intelligence artificielle (IA) devient aussi un enjeu d
 
 <!-- p. 168 -->
 <!-- entete-page: 166 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
-
-### Améliorer la sécurité du passage piéton : le projet ZEBRA
 
 <!-- tableau id=p168-t064 pages=168 -->
-Améliorer la sécurité du passage piéton : le projet ZEBRA
+- **Titre** : Améliorer la sécurité du passage piéton : le projet ZEBRA
 
 |  |  |
 | --- | --- |
@@ -17167,7 +16852,6 @@ ZEBRA constitue un outil d’aide à la décision pour les collectivités et leu
 
 <!-- p. 169 -->
 <!-- entete-page: 167 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les Jeux olympiques 2024 et l’accidentalité routière
 
@@ -17179,10 +16863,8 @@ Chiffres clés JOP - 9 millions de Français sur le passage de la flamme olympiq
 
 - 5 millions de personnes sur les 166 fan zones JO et les 74 fan zones JP.
 
-###### Bilan du trafic sur la période JO (du 26 juillet au 11 août 2024)
-
 <!-- tableau id=p169-t217 pages=169 -->
-Bilan du trafic sur la période JO (du 26 juillet au 11 août 2024)
+- **Titre** : Bilan du trafic sur la période JO (du 26 juillet au 11 août 2024)
 
 |  | Fréquentation sur les voies hors VRJOP | Fréquentation sur l’ensemble des voies, dont VRJOP |
 | --- | --- | --- |
@@ -17192,14 +16874,12 @@ Bilan du trafic sur la période JO (du 26 juillet au 11 août 2024)
 | ››› Autoroute A1 Au niveau du Bourget | entre -15% et -30% | de -5 à -15% |
 | ›› Autoroute A1 | Dans le sens Province-Paris : -40% Paris-Province : -30% | Absence de données du fait d’une panne de capteur |
 | ›› Au niveau du tunnel de Landy |  |  |
+
+- **Source** : DGITM TDM JOP – GT TDM n°13 du 30/09/2024
 <!-- /tableau -->
 
-Source : DGITM TDM JOP – GT TDM n°13 du 30/09/2024
-
-###### Bilan du trafic sur la première semaine des JP (du 26 au 30 août 2024)
-
 <!-- tableau id=p169-t392 pages=169 -->
-Bilan du trafic sur la première semaine des JP (du 26 au 30 août 2024)
+- **Titre** : Bilan du trafic sur la première semaine des JP (du 26 au 30 août 2024)
 
 |  | Fréquentation sur les voies hors VRJOP | Fréquentation sur l’ensemble des voies, dont VRJOP |
 | --- | --- | --- |
@@ -17209,9 +16889,9 @@ Bilan du trafic sur la première semaine des JP (du 26 au 30 août 2024)
 | ››› Autoroute A1 Au niveau du Bourget | -20% à -35% | -15% à -20% |
 | ›› Autoroute A1 | -5% à -40% | Absence de données du fait d’une panne de capteur |
 | ›› Au niveau du tunnel de Landy |  |  |
-<!-- /tableau -->
 
-Source : DGITM TDM JOP – GT TDM n°13 du 30/09/2024
+- **Source** : DGITM TDM JOP – GT TDM n°13 du 30/09/2024
+<!-- /tableau -->
 
 ###### Nombre de blessés du 1er juillet au 8 septembre en 2024 et en moyenne de 2019 à 2023 à Paris
 
@@ -17305,12 +16985,9 @@ En France métropolitaine, le nombre de blessés enregistrés par les forces de 
 
 <!-- p. 170 -->
 <!-- entete-page: 168 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
-
-### Améliorer la sécurité des 2RM : les ARAS, aides à la conduite
 
 <!-- tableau id=p170-t064 pages=170 -->
-Améliorer la sécurité des 2RM : les ARAS, aides à la conduite
+- **Titre** : Améliorer la sécurité des 2RM : les ARAS, aides à la conduite
 
 | Équipe projet | A. Ait-Moula, E. Riahi, C. Naude, T. Serre |
 | --- | --- |
@@ -17389,12 +17066,9 @@ Les ARAS offrent un fort potentiel de sécurité. Toute-fois, leur intégration 
 
 <!-- p. 171 -->
 <!-- entete-page: 169 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
-
-### Evaluation de la circulation des 2RM en inter-files
 
 <!-- tableau id=p171-t064 pages=171 -->
-Evaluation de la circulation des 2RM en inter-files
+- **Titre** : Evaluation de la circulation des 2RM en inter-files
 
 | Pilotage | Cerema (Mathis Beltrami, Thérésien Esbérard, Benoît Hiron) |
 | --- | --- |
@@ -17441,12 +17115,9 @@ Les évaluations montrent la nécessité de contrôler la pratique pour faire re
 
 <!-- p. 172 -->
 <!-- entete-page: 170 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
-
-### CraVAT motos : Caractéristiques des véhicules accidentés selon la typologie des accidents des motos
 
 <!-- tableau id=p172-t084 pages=172 -->
-CraVAT motos : Caractéristiques des véhicules accidentés selon la typologie des accidents des motos
+- **Titre** : CraVAT motos : Caractéristiques des véhicules accidentés selon la typologie des accidents des motos
 
 |  |  |
 | --- | --- |
@@ -17491,7 +17162,6 @@ Les conducteurs de motos de faible cylindrée et/ou avec les performances les pl
 
 <!-- p. 173 -->
 <!-- entete-page: 171 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### CraVAT VT : Caractéristiques des véhicules accidentés selon la typologie des accidents des véhicules de tourisme
 
@@ -17709,7 +17379,6 @@ Petites citadines Citadines Compactes Familiales Routières Limousines Sport SUV
 
 <!-- p. 174 -->
 <!-- entete-page: 172 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Obtenir le permis B et conduire à 17 ans
 
@@ -17822,7 +17491,6 @@ Parmi les conducteurs dont l’âge du permis est renseigné dans le BAAC, 30 pe
 
 <!-- p. 175 -->
 <!-- entete-page: 173 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Colère et agressivité au volant
 
@@ -17882,12 +17550,9 @@ Des actions de formation fondées sur le développement de stratégies d’autoc
 
 <!-- p. 176 -->
 <!-- entete-page: 174 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
-
-### CESIR IV / Tarpon II – influence de la consommation de médicaments sur le risque d’accidents de la route
 
 <!-- tableau id=p176-t084 pages=176 -->
-CESIR IV / Tarpon II – influence de la consommation de médicaments sur le risque d’accidents de la route
+- **Titre** : CESIR IV / Tarpon II – influence de la consommation de médicaments sur le risque d’accidents de la route
 
 |  |  |
 | --- | --- |
@@ -17990,12 +17655,9 @@ Des analyses complémentaires basées sur les données de l'Agence nationale de 
 
 <!-- p. 177 -->
 <!-- entete-page: 175 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
-
-### Evaluation de l’éthylotest anti-démarrage
 
 <!-- tableau id=p177-t064 pages=177 -->
-Evaluation de l’éthylotest anti-démarrage
+- **Titre** : Evaluation de l’éthylotest anti-démarrage
 
 |  |  |
 | --- | --- |
@@ -18087,7 +17749,7 @@ Enfin, le dispositif EAD est jugé onéreux par l’ensemble des parties prenant
 Évolution de la mortalité en France métropolitaine entre 1924 et 2024
 
 <!-- tableau id=p178-t547 pages=178 -->
-(Source : ONISR)
+- **Titre** : (Source : ONISR)
 
 |  |  |  |
 | --- | --- | --- |
@@ -18142,7 +17804,6 @@ Enfin, le dispositif EAD est jugé onéreux par l’ensemble des parties prenant
 
 <!-- p. 180 -->
 <!-- entete-page: 178 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 <!-- tableau id=p180-t055 pages=180 -->
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -18222,7 +17883,6 @@ Enfin, le dispositif EAD est jugé onéreux par l’ensemble des parties prenant
 
 <!-- p. 181 -->
 <!-- entete-page: 179 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Le fichier national des accidents de la route
 
@@ -18248,7 +17908,6 @@ Au niveau national, le Cerema Sud-Ouest procède à un 1er niveau de contrôle q
 
 <!-- p. 182 -->
 <!-- entete-page: 180 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### La gravité des lésions et des séquelles
 
@@ -18256,10 +17915,8 @@ Au niveau national, le Cerema Sud-Ouest procède à un 1er niveau de contrôle q
 
 L’échelle AIS (Abbreviated Injury Scale, version 2005) est une classification internationale utilisée en trauma-tologie. Elle permet de coder chaque lésion selon son siège et sa nature et de lui attribuer un score de gravité allant de 1 (lésion mineure) à 6 (lésion mortelle). Ce score de gravité immédiate, appelé score AIS, prend en compte divers paramètres tels que le risque vital, la rapidité, la complexité et la durée attendue des soins. Grâce à cette classification, il est possible de calculer l’AIS maximal (MAIS), score de la lésion la plus grave chez une victime présentant plusieurs lésions. Les personnes considérées comme gravement blessées ont un score supérieur ou égal à 3 (MAIS 3+)1.
 
-###### Codification AIS (Abbreviated Injury Scale) : lésions les plus fréquentes par niveau de gravité AIS et en fonction de la région corporelle.
-
 <!-- tableau id=p182-t208 pages=182 -->
-Codification AIS (Abbreviated Injury Scale) : lésions les plus fréquentes par niveau de gravité AIS et en fonction de la région corporelle.
+- **Titre** : Codification AIS (Abbreviated Injury Scale) : lésions les plus fréquentes par niveau de gravité AIS et en fonction de la région corporelle.
 
 | AIS | Gravité | Tête | Face | Cou | Thorax | Abdomen | Colonne | Membres supérieurs | Membres inférieurs, bassin | Peau |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18275,10 +17932,8 @@ Codification AIS (Abbreviated Injury Scale) : lésions les plus fréquentes par 
 
 Adossé à l’AIS version 2005, l’indice de capacité fonctionnelle (FCI), défini par un processus itératif auprès d’un panel d’experts, permet de déterminer les lésions responsables de déficiences fonctionnelles pro-bables à 1 an, et les classes selon un niveau de 1 (déficit total) à 5 (absence de déficit). Le FCI est basé sur dix dimensions2 : l’alimentation, l’excrétion, la sexualité, la déambulation, la préhension, la flexion et le levage, la vision, l’audition, la parole et la cognition. La douleur n’en fait pas partie.
 
-###### Codification FCI (Functional Capacity Index) : lésions les plus fréquentes responsables de séquelles par niveau de déficience FCI et en fonction de la région corporelle.
-
 <!-- tableau id=p182-t580 pages=182 -->
-Codification FCI (Functional Capacity Index) : lésions les plus fréquentes responsables de séquelles par niveau de déficience FCI et en fonction de la région corporelle.
+- **Titre** : Codification FCI (Functional Capacity Index) : lésions les plus fréquentes responsables de séquelles par niveau de déficience FCI et en fonction de la région corporelle.
 
 | FCI | Déficit fonctionnel | Tête | Face | Cou | Abdomen | Colonne | Membres supérieurs | Membres inférieurs / bassin |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18286,15 +17941,14 @@ Codification FCI (Functional Capacity Index) : lésions les plus fréquentes res
 | 2 | Grave | Œdème cérébral | Lésion de l'oreille interne | Plaie artère vertébrale avec déficit neurologique | Rupture colon / rupture urètre | Arrachement racine nerveuse | Rupture plusieurs tendons de la main | Fracture articulaire plateau tibial |
 | 3 | Modéré | Contusions cérébrales multiples | Lésions de l'oreille (sans autre précision) | Lésions cordes vocales | Rupture intestin grêle / plaie reins |  | Fracture articulaire olécrane | Fracture articulaire acétabulum |
 | 4 | Léger |  | Lésion de l'oreille interne avec vertiges |  | Rupture veine iliaque | Contusion plexus brachial | Fracture articulaire du radius | Fracture malléole externe |
-<!-- /tableau -->
 
-Source : Registre du Rhône
+- **Source** : Registre du Rhône
+<!-- /tableau -->
 
 [^1]: 1 Concernant la version 2005 de l’AIS : un certain nombre de lésions qui étaient d’AIS3 dans la version 1990 sont passées AIS2, conduisant à une diminution de la proportion de blessés MAIS3+ selon cette nouvelle définition. 2 L’échelle des séquelles adossée à l’AIS version 1990, l’Injury Impairment Scale (IIS), prenait en compte des éléments différents tels que les atteintes esthétiques ou la douleur. En particulier pour les accidents de la route, la lésion la plus fréquente chez les automobilistes, le « coup du lapin », ne présente pas de déficit fonctionnel (FCI=5) alors qu’elle est source de douleurs (IIS=1, séquelle mineure).
 
 <!-- p. 183 -->
 <!-- entete-page: 181 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les grandes dates de la sécurité routière
 
@@ -18444,7 +18098,6 @@ Les mesures de lutte contre l'alcoolémie et stupéfiants
 
 <!-- p. 184 -->
 <!-- entete-page: 182 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 1893 : Définition du certificat de capacité valable pour conduire des véhicules.
 
@@ -18580,7 +18233,6 @@ Les mesures de lutte contre l'alcoolémie et stupéfiants
 
 <!-- p. 185 -->
 <!-- entete-page: 183 -->
-<!-- pied-page: Annexes - Les grandes dates de la sécurité routière -->
 
 2007 : Décret sur le permis de conduire permettant :
 
@@ -18694,30 +18346,24 @@ Les mesures de lutte contre l'alcoolémie et stupéfiants
 
 <!-- p. 186 -->
 <!-- entete-page: 184 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Comparaisons internationales – Tableaux IRTAD
 
-#### Vitesses maximales autorisées (VMA)
-
 <!-- tableau id=p186-t100 pages=186 -->
-Vitesses maximales autorisées (VMA)
+- **Titre** : Vitesses maximales autorisées (VMA)
 
 | Pays | En agglomération | Routes hors agglomérations | Autoroutes |
 | --- | --- | --- | --- |
 | Allemagne Argentine Australie Autriche Belgique Bosnie Herzégovine Canada Chili Colombie Corée du Sud Costa Rica Danemark Espagne Etats Unis Finlande France Grèce Hongrie Irlande Islande Israël Italie Japon Lettonie Luxembourg Maroc Mexique Norvège Nouvelle-Zélande Pays Bas Pologne Portugal République tchèque Royaume-Uni Serbie Slovénie Suède Suisse | 50 km/h 40 – 60 km/h Buenos Aires : 20 – 70 km/h 50 km/h (par défaut) 60-80 (artères principales) 40 km/h ou moins si nombreux piétons 50 km/h 30 – 50 km/h 50 km/h 40 – 70 km/h 50 km/h (ou moins selon la voie) 30 km/h près des écoles 50 km/h 50 km/h 40 km/h (sauf présence d'un panneau 50 km/h) 50 km/h (sections à 30, 40 ou 60 km/h) 20 (rues à chaussée unique avec trottoir), 30 km/h (rues avec 1 voie dans chaque direction) ou 50 km/h (rue à 2 voies ou plus dans chaque direction) Défini par chaque Etat 30 à 60 km/h 50 par défaut, 30 (dans certaines zones urbaines / rues), 70 (exceptionnellement sous certains conditions) 50 km/h 50 km/h (sections à 30, 40, 60 ou 70 km/h) <=60 km/h (60 km/h sur artères principales, 30 km/h en agglomération) 50 km/h 30 ou 50 50 km/h 40, 50 ou 60 km/h 50 km/h 50 km/h 60 km/h (30 km/h en zone résidentielle) 10 – 80 km/h (20 km/h près des écoles) 50 km/h (30 km/h rues résidentielles) 50 km/h (la VMA peut être inférieure ou supérieure sur certains axes) 30 – 50 km/h 50 km/h 50 km/h 50 km/h 30 mph (48 km/h) 20mph au Pays de Galles 50 km/h 50 km/h 30, 40 ou 50 km/h 50 km/h | 100 km/h 110 km/h 100 ou 110 km/h 100 km/h 70 – 90 km/h 80 ou 100 km/h 80 – 90 km/h 90 km/h (cars en milieu rural, PL, transports scolaires) 100 km/h (VT et cars en interurbain) 90 km/h 60 – 80 km/h 40 - 100 km/h (60km/h s'il n'y a pas de panneau) 80 km/h (sections à 60, 70 ou 90km/h) 90 km/h Défini par chaque Etat 80 ou 100 km/h 80 km/h (90 km/h sur créneaux de dépassements) ; 70 km/h ou 90 km/h selon décision locale 110 km/h sur 2x2 voies 90 km/h 90 km/h 80 km/h ou 100 km/h 90 km/h routes bitumées 80 km/h routes de graviers 80, 90 km/h 70 – 90 km/h (110 km/h sur certaines 2x2 voies) 50 ou 60 km/h 90 km/h (80 km/h sur route de graviers) 90 km/h 70, 80, 90, 100 km/h selon le type de véhicule 60-110 km/h (60 sur réseau secondaire) 80 km/h (70 sur routes à haut risque et 90 sur routes avec un très faible traffic) 100 km/h (la VMA peut être inférieure sur certains axes spécifiques) 60 – 80 km/h 90, 100 (120 km/h sur voie rapide) 90 km/h 90 km/h 60 ou 70 mph (96 ou 113km/h) 80 ou 100 km/h 90 km/h 60, 70, 80, 90 ou 100 km/h 80 km/h | Pas de limite, mais 130 km/h recommandé 120 – 130 km/h 100 km/h par défaut, mais souvent porté à 110 km/h (voire 130 km/h dans le Territoire du Nord) 130 km/h 120 km/h 130 km/h 100 – 110 km/h 120 km/h par défaut, varie jusqu'à 100 km/h sur certaines sections 120 km/h 110 km/h (100 km/h en zone urbaine), pas d'autoroutes 110 ou 130 km/h 120 km/h 55 – 80 mph (88 – 129 km/h) Défini par chaque Etat 100 ou 120 km/h 130 km/h (110 km/h par temps de pluie ou pour les conducteurs novices) 130 km/h 130 km/h (110 km/h sur routes express) 120 km/h pas d'autoroutes 100, 110, 120 km/h 130 km/h ; 110 km/h par temps de pluie ; 100 km/h pour conducteurs novices ; jusqu'à 150 km/h si contraintes remplies 100 km/h 120 km/h ( 110 km/h en hiver) 130 km/h (110 km/h par temps de pluie) 120 km/h maximum, varie selon le type de véhicule 110 km/h (95 pour les bus, 80 pour le transport de marchandises sur routes et aurotourtes sous jurisdiction fédérale) 90,100 ou 110 km/h 100 km/h (110 km/h sur certaines sections) 100 km/h entre 6h et 19, 100, 120 ou 130 km/h entre 19h et 6h 140 km/h (120 sur voie rapide) 120 km/h 130 km/h 70 mph (113 km/h) 130 km/h 130 km/h (110 km/h sur routes express) 110 km/h ou 120 km/h 120 km/h (100 km/h sur routes express) |
-<!-- /tableau -->
 
-Source: IRTAD, Road Safety Annual Report, 2024.
+- **Source** : IRTAD, Road Safety Annual Report, 2024.
+<!-- /tableau -->
 
 <!-- p. 187 -->
 <!-- entete-page: 185 -->
-<!-- pied-page: Annexes - Comparaisons internationales - Tableaux IRTAD -->
-
-#### Alcool et conduite – Seuils
 
 <!-- tableau id=p187-t085 pages=187 -->
-Alcool et conduite – Seuils
+- **Titre** : Alcool et conduite – Seuils
 
 | Pays | Seuil d'alcoolémie - Général | Seuil d'alcoolémie - Conducteurs novices et conducteurs professionnels |
 | --- | --- | --- |
@@ -18760,18 +18406,15 @@ Alcool et conduite – Seuils
 | ›› Slovenie | 0,5 g/l | 0,0 g/l pour novices (3 premières années) et conducteurs professionnels |
 | ›› Suède | 0,2 g/l | n.a. |
 | ›› Suisse | 0,5 g/l | 0,0 g/l pour novices (3 premières années) et conducteurs professionnels |
-<!-- /tableau -->
 
-Source: IRTAD, Road Safety Annual Report, 2024.
+- **Source** : IRTAD, Road Safety Annual Report, 2024.
+<!-- /tableau -->
 
 <!-- p. 188 -->
 <!-- entete-page: 186 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
-
-#### Port de la ceinture de sécurité
 
 <!-- tableau id=p188-t085 pages=188 -->
-Port de la ceinture de sécurité
+- **Titre** : Port de la ceinture de sécurité
 
 | Pays | Sièges avant › Date d'application | Sièges avant › Taux de port en circulation (2023) | Sièges arrière › Date d'application | Sièges arrière › Taux de port en circulation (2023) |
 | --- | --- | --- | --- | --- |
@@ -18812,18 +18455,15 @@ Port de la ceinture de sécurité
 | Slovénie | 1982 |  | 1998 | 78% adultes (données 2018) |
 | Suède | 1975 | 97% | 1986, 1988 dispositifs enfants | 94% (données 2017) |
 | Suisse | 1981 | 96% (conducteur), 94% (passagers) | 1994 | 85% |
-<!-- /tableau -->
 
-Source: IRTAD, Road Safety Annual Report, 2024. / *ONISR, Observatoire des comportements de l’année 2024 (France métropolitaine), 2025
+- **Source** : IRTAD, Road Safety Annual Report, 2024. / *ONISR, Observatoire des comportements de l’année 2024 (France métropolitaine), 2025
+<!-- /tableau -->
 
 <!-- p. 189 -->
 <!-- entete-page: 187 -->
-<!-- pied-page: Annexes - Comparaisons internationales - Tableaux IRTAD -->
-
-#### Port d’un casque de protection
 
 <!-- tableau id=p189-t085 pages=189 -->
-Port d’un casque de protection
+- **Titre** : Port d’un casque de protection
 
 | Pays › Allemagne › Argentine › Australie | Deux-roues motorisés › Législation sur le port du casque › Oui | Deux-roues motorisés › Taux de port en circulation (2023) › 99% (conducteurs et passagers) › 69% (conducteur),42% (premier passager), 21% (passagers supplémentaires) (en agglo) › 99% conducteurs (données 2018) | Cyclistes › Législation sur le port du casque › Non › Oui | Cyclistes › Taux de port en circulation (2023) › 40% (en agglo y/c cyclistes sportifs, 34% en les excluant › 8% (données 2018) › --- |
 | --- | --- | --- | --- | --- |
@@ -18867,14 +18507,11 @@ Port d’un casque de protection
 
 <!-- p. 190 -->
 <!-- entete-page: 188 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les séries longues du BAAC1
 
-#### Personnes tuées en France métropolitaine (1954-2024, données brutes)
-
 <!-- tableau id=p190-t092 pages=190 -->
-Personnes tuées en France métropolitaine (1954-2024, données brutes)
+- **Titre** : Personnes tuées en France métropolitaine (1954-2024, données brutes)
 
 | Année | Janv. | Févr | Mars | Avr | Mai | Juin | Juil | Août | Sept | Oct | Nov | Déc | Total | Évol. en % |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18955,10 +18592,9 @@ Personnes tuées en France métropolitaine (1954-2024, données brutes)
 
 <!-- p. 191 -->
 <!-- entete-page: 189 -->
-<!-- pied-page: Annexes - Les séries longues du BAAC -->
 
 <!-- tableau id=p191-t102 pages=191 -->
-Personnes tuées par classe d’âge, France métropolitaine (1967-2024, données brutes)
+- **Titre** : Personnes tuées par classe d’âge, France métropolitaine (1967-2024, données brutes)
 
 | Année | Age ind | 0-13 ans | 14-17 ans | 18-24 ans | 25-44 ans | 45-64 ans | 65-74 ans | 75-84 ans | 85 ans et + | Total |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19025,12 +18661,9 @@ Personnes tuées par classe d’âge, France métropolitaine (1967-2024, donnée
 
 <!-- p. 192 -->
 <!-- entete-page: 190 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
-
-#### Personnes tuées selon le mode de déplacement, France métropolitaine (1954-2024, données brutes)
 
 <!-- tableau id=p192-t102 pages=192 -->
-Personnes tuées selon le mode de déplacement, France métropolitaine (1954-2024, données brutes)
+- **Titre** : Personnes tuées selon le mode de déplacement, France métropolitaine (1954-2024, données brutes)
 
 | Année | Marche | Vélo | EDPm* | Cyclo | Moto | VT | VU | PL | TC | Autre | Ensemble |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19107,19 +18740,16 @@ Personnes tuées selon le mode de déplacement, France métropolitaine (1954-202
 | › 2024 | 456 | 224 | 45 | 123 | 597 | 1 518 | 120 | 30 | 7 | 73 | 3 193 |  |
 | › Var 2024/2023 | \+3,9% | \+1,4% | \+2,3% | \+29,5% | -2,3% | \+0,4% | -4,0% | -33,3% | - | \+4,3% | \+0,8% |  |
 
-* Depuis l'année 2019, le fichier BAAC distingue les Engins de Déplacement Personnel motorisés
+- **Note** : * Depuis l'année 2019, le fichier BAAC distingue les Engins de Déplacement Personnel motorisés
 <!-- /tableau -->
 
 <!-- p. 193 -->
 <!-- entete-page: 189 191 -->
-<!-- pied-page: Annexes - Les séries longues du BAAC -->
 
 #### Accidentalité dans les départements et régions d'Outre-mer
 
-###### Personnes tuées selon le mode de déplacement, 2010-2024
-
 <!-- tableau id=p193-t096 pages=193 -->
-Personnes tuées selon le mode de déplacement, 2010-2024
+- **Titre** : Personnes tuées selon le mode de déplacement, 2010-2024
 
 | Année | Marche | Vélo | EDPm | Cyclo | Moto | VT | VU | PL | TC | Autre | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19141,10 +18771,8 @@ Personnes tuées selon le mode de déplacement, 2010-2024
 | › Var 2024/2023 | 17,2% | NS | - | 15,4% | 30,0% | 21,7% | NS | NS | - | NS | 18,5% |
 <!-- /tableau -->
 
-###### Personnes tuées par classe d'âge, 2010-2024
-
 <!-- tableau id=p193-t276 pages=193 -->
-Personnes tuées par classe d'âge, 2010-2024
+- **Titre** : Personnes tuées par classe d'âge, 2010-2024
 
 | Année | 0-13 ans | 14-17 ans | 18-24 ans | 25-44 ans | 45-64 ans | 65-74 ans | 75-84 ans | 85 ans et + | Total | Évol. en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19168,10 +18796,8 @@ Personnes tuées par classe d'âge, 2010-2024
 
 #### Accidentalité dans les Outre-mer hors DROM*
 
-###### Personnes tuées* selon le mode de déplacement, 2010-2024
-
 <!-- tableau id=p193-t472 pages=193 -->
-Personnes tuées* selon le mode de déplacement, 2010-2024
+- **Titre** : Personnes tuées* selon le mode de déplacement, 2010-2024
 
 | Année | Marche | Vélo | EDPm | Cyclo | Moto | VT | VU | PL | TC | Autre | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19193,10 +18819,8 @@ Personnes tuées* selon le mode de déplacement, 2010-2024
 | › Var 2024/2023 | 10,0% | NS | NS | 55,6% | -25,0% | -21,1% | -36,4% | - | - | NS | -17,7% |
 <!-- /tableau -->
 
-###### Personnes tuées* par classe d'âge, 2010-2024
-
 <!-- tableau id=p193-t642 pages=193 -->
-Personnes tuées* par classe d'âge, 2010-2024
+- **Titre** : Personnes tuées* par classe d'âge, 2010-2024
 
 | Année | 0-13 ans | 14-17 ans | 18-24 ans | 25-44 ans | 45-64 ans | 65-74 ans | 75-84 ans | 85 ans et + | Total | Évol. en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19222,16 +18846,13 @@ Personnes tuées* par classe d'âge, 2010-2024
 
 <!-- p. 194 -->
 <!-- entete-page: 192 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les données estimées du nombre de blessés, France métropolitaine
 
 Les données de blessés présentées dans ces  tableaux proviennent initialement des travaux de modélisation réalisés par l’Université Gustave Eiffel jusqu’en 2016 à partir des données des BAAC et du Registre du Rhône. Les données annuelles1 pour les blessés graves (MAIS3+) et blessés légers ou modérés (MAIS1-2) sont estimées par l’ONISR pour l’année 2017 et les années suivantes, d’après une méthodologie simplifiée basée sur des coefficients de redressement calculés à partir de la modélisation 2012-2016 de l‘Université Gustave Eiffel (pour plus de détails sur la méthodologie utilisée, voir le site internet de l’ONISR2 et sur l’échelle AIS (Abbreviated Injury Scale) des lésions, voir page 180).
 
-#### Les blessés selon le mode de déplacement
-
 <!-- tableau id=p194-t197 pages=194 -->
-Les blessés selon le mode de déplacement
+- **Titre** : Les blessés selon le mode de déplacement
 
 |  | MAIS1-2 › Marche | MAIS1-2 › Vélo | MAIS1-2 › EDPm | MAIS1-2 › 2RM | MAIS1-2 › Voiture | MAIS1-2 › Autre | MAIS1-2 › Total | MAIS3+ › Marche | MAIS3+ › Vélo | MAIS3+ › EDPm | MAIS3+ › 2RM | MAIS3+ › Voiture | MAIS3+ › Autre | MAIS3+ › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19252,10 +18873,8 @@ Les blessés selon le mode de déplacement
 | 2024p | 14 786 | 37 923 | 20 234 | 46 481 | 93 062 | 7 200 | 219 687 | 1 977 | 2 577 | 833 | 5 071 | 4 817 | 649 | 15 924 |
 <!-- /tableau -->
 
-#### Les blessés selon l’âge
-
 <!-- tableau id=p194-t402 pages=194 -->
-Les blessés selon l’âge
+- **Titre** : Les blessés selon l’âge
 
 |  | MAIS1-2 › 0-13 | MAIS1-2 › 14-17 | MAIS1-2 › 18-24 | MAIS1-2 › 25-34 | MAIS1-2 › 35-44 | MAIS1-2 › 45-54 | MAIS1-2 › 55-64 | MAIS1-2 › 65-74 | MAIS1-2 › 75 + | MAIS3+ › 0-13 | MAIS3+ › 14-17 | MAIS3+ › 18-24 | MAIS3+ › 25-34 | MAIS3+ › 35-44 | MAIS3+ › 45-54 | MAIS3+ › 55-64 | MAIS3+ › 65-74 | MAIS3+ › 75 + |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19269,10 +18888,8 @@ Les blessés selon l’âge
 | 2024p | 13 546 | 22 252 | 50 461 | 43 087 | 29 640 | 25 156 | 17 865 | 9 960 | 7 721 | 726 | 1 585 | 2 790 | 2 443 | 1 908 | 1 956 | 1 781 | 1 416 | 1 318 |
 <!-- /tableau -->
 
-#### Les blessés selon le milieu
-
 <!-- tableau id=p194-t525 pages=194 -->
-Les blessés selon le milieu
+- **Titre** : Les blessés selon le milieu
 
 | MAIS1-2 | Marche › A | Marche › HAHA | Marche › EAHA | Vélo › HAHA | Vélo › EAHA | EDPm › HAHA | EDPm › EAHA | 2RM › A | 2RM › HAHA | 2RM › EAHA | Voiture › A | Voiture › HAHA | Voiture › EAHA | Autre › A | Autre › HAHA | Autre › EAHA | Total › A | Total › HAHA | Total › EAHA |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19301,12 +18918,9 @@ Les blessés selon le milieu
 
 <!-- p. 195 -->
 <!-- entete-page: 193 -->
-<!-- pied-page: Annexes - Les données estimées du nombre de blessés -->
-
-#### Les blessés selon la présence d’une personne impliquée extérieure (tiers)
 
 <!-- tableau id=p195-t084 pages=195 -->
-Les blessés selon la présence d’une personne impliquée extérieure (tiers)
+- **Titre** : Les blessés selon la présence d’une personne impliquée extérieure (tiers)
 
 | MAIS12 | Piéton | Vélo | Vélo | EDPm | EDPm | 2RM | 2RM | VT | VT | Autre | Autre | Total | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19345,10 +18959,8 @@ Les blessés selon la présence d’une personne impliquée extérieure (tiers)
 | › 2024p | 1 977 | 945 | 1 632 | 319 | 513 | 2 888 | 2 183 | 2 555 | 2 263 | 278 | 371 | 8 961 | 6 963 |
 <!-- /tableau -->
 
-#### Les blessés selon le genre et l’âge
-
 <!-- tableau id=p195-t492 pages=195 -->
-Les blessés selon le genre et l’âge
+- **Titre** : Les blessés selon le genre et l’âge
 
 | MAIS1-2 | 00-13 › F | 00-13 › H | 14-17 › F | 14-17 › H | 18-24 › F | 18-24 › H | 25-34 › F | 25-34 › H | 35-44 › F | 35-44 › H | 45-54 › F | 45-54 › H | 55-64 › F | 55-64 › H | 65-74 › F | 65-74 › H | 75+ › F | 75+ › H | Total › F | Total › H |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19375,14 +18987,11 @@ F : Femme, H : Homme Lecture : il est estimé que près de 2 000 hommes âgés d
 
 <!-- p. 196 -->
 <!-- entete-page: 194 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Les résultats bruts du BAAC
 
-#### Accidentalité par département ou territoire
-
 <!-- tableau id=p196-t100 pages=196 -->
-Accidentalité par département ou territoire
+- **Titre** : Accidentalité par département ou territoire
 
 |  |  | Accidents corporels › GN | Accidents corporels › SP | Accidents corporels › CRS | Accidents corporels › PPP | Tués › GN | Tués › SP | Tués › CRS | Tués › PPP |  |  | Accidents corporels › GN | Accidents corporels › SP | Accidents corporels › CRS | Accidents corporels › PPP | Tués › GN | Tués › SP | Tués › CRS PPP | Tués › CRS PPP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19450,14 +19059,11 @@ GN : Gendarmerie nationale ; SP : Sécurité Publique ; CRS : Compagnies Républ
 
 <!-- p. 197 -->
 <!-- entete-page: 195 -->
-<!-- pied-page: Annexes - Les résultats bruts du BAAC -->
 
 #### Les données brutes des victimes des accidents de la circulation
 
-#### Victimes selon le mode de déplacement
-
 <!-- tableau id=p197-t108 pages=197 -->
-Victimes selon le mode de déplacement
+- **Titre** : Victimes selon le mode de déplacement
 
 |  |  | France métropolitaine › Tués | France métropolitaine › Blessés | DROM › Tués | DROM › Blessés | COM-NC * › Tués | COM-NC * › Blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19519,12 +19125,9 @@ L’Université Gustave Eiffel a mis en évidence que le nombre d’accidents co
 
 <!-- p. 198 -->
 <!-- entete-page: 196 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
-
-#### Victimes selon l'âge et le sexe
 
 <!-- tableau id=p198-t090 pages=198 -->
-Victimes selon l'âge et le sexe
+- **Titre** : Victimes selon l'âge et le sexe
 
 |  | France métropolitaine › Hommes › Tués Blessés | France métropolitaine › Femmes › Tués | France métropolitaine › Femmes › Blessés | Hommes › Tués | DROM › Hommes › Blessés | DROM › Femmes › Tués | Femmes › Blessés | Hommes › Tués | COM-NC * › Hommes › Blessés | COM-NC * › Femmes › Tués | Femmes › Blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19552,10 +19155,8 @@ Victimes selon l'âge et le sexe
 | Total | 2 465 42 247 | 728 | 22 288 | 135 | 2 375 | 25 | 1 297 | 63 | 452 | 16 | 176 |
 <!-- /tableau -->
 
-#### Victimes tous modes de déplacement, dont la marche (hors COM-NC)
-
 <!-- tableau id=p198-t432 pages=198 -->
-Victimes tous modes de déplacement, dont la marche (hors COM-NC)
+- **Titre** : Victimes tous modes de déplacement, dont la marche (hors COM-NC)
 
 |  | Tous › France métropolitaine › Tués | modes de France métropolitaine › Blessés | déplacement › DROM › Tués | déplacement › DROM › Blessés | France métropolitaine › Tués | Marche à pied › France métropolitaine › Blessés | Marche à pied › DROM › Tués | Dont marche › DROM › Blessés | Dont marche › France métropolitaine › Tués | EDP sans France métropolitaine › Blessés | moteur › DROM › Tués | DROM › Blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19588,12 +19189,9 @@ Victimes tous modes de déplacement, dont la marche (hors COM-NC)
 
 <!-- p. 199 -->
 <!-- entete-page: 197 -->
-<!-- pied-page: Annexes - Les résultats bruts du BAAC -->
-
-#### Victimes en bicyclette, VAE ou EDPm (hors COM-NC)
 
 <!-- tableau id=p199-t090 pages=199 -->
-Victimes en bicyclette, VAE ou EDPm (hors COM-NC)
+- **Titre** : Victimes en bicyclette, VAE ou EDPm (hors COM-NC)
 
 |  | France métropolitaine › Tués | Bicyclette › France métropolitaine › Blessés | Bicyclette › DROM › Tués | DROM › Blessés | France métropolitaine › Tués | VAE › France métropolitaine › Blessés | VAE › DROM › Tués | DROM › Blessés | France métropolitaine › Tués | EDP motorisé › France métropolitaine › Blessés | EDP motorisé › DROM › Tués | DROM › Blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19622,10 +19220,8 @@ Victimes en bicyclette, VAE ou EDPm (hors COM-NC)
 | Total | 192 | 4 280 | 8 | 166 | 32 | 672 | 0 | 12 | 45 | 2 462 | 1 | 155 |
 <!-- /tableau -->
 
-#### Victimes en deux-roues motorisé ou véhicule de tourisme (hors COM-NC)
-
 <!-- tableau id=p199-t443 pages=199 -->
-Victimes en deux-roues motorisé ou véhicule de tourisme (hors COM-NC)
+- **Titre** : Victimes en deux-roues motorisé ou véhicule de tourisme (hors COM-NC)
 
 |  | France métropolitaine › Tués | Cyclomoteur › France métropolitaine › Blessés | Cyclomoteur › DROM › Tués | DROM › Blessés | France métropolitaine › Tués | Motocyclette › France métropolitaine › Blessés | Motocyclette › DROM › Tués | DROM › Blessés | France métropolitaine › Tués | Véhicule de tourisme › France métropolitaine › Blessés | Véhicule de tourisme › DROM › Tués | DROM › Blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19652,22 +19248,19 @@ Victimes en deux-roues motorisé ou véhicule de tourisme (hors COM-NC)
 | 95 ans et + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 11 | 0 | 0 |
 | › Âge indét. | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 5 | 0 | 1 |
 | Total | 123 | 4 265 | 15 | 613 | 597 | 11 013 | 39 | 672 | 1 518 | 28 986 | 56 | 1 500 |
-<!-- /tableau -->
 
-Source : ONISR, fichier national des accidents corporels de la circulation enregistrés par les forces de l’ordre, BAAC 2024.
+- **Source** : ONISR, fichier national des accidents corporels de la circulation enregistrés par les forces de l’ordre, BAAC 2024.
+<!-- /tableau -->
 
 <!-- p. 200 -->
 <!-- entete-page: 198 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 #### Les données brutes des conducteurs impliqués dans les accidents corporels de la circulation, France métropolitaine
 
 #### Conducteurs présumés responsables en véhicule de tourisme
 
-##### Accidents mortels
-
 <!-- tableau id=p200-t137 pages=200 -->
-Accidents mortels
+- **Titre** : Accidents mortels
 
 | Accidents avec un conducteur de VT présumé responsable* | Nombre d'acci-dents mortels | Tués parmi ces conducteurs présumés responsables* | Autres tués dans l'accident par mode de déplacement (dont conducteurs non présumés responsables) › En agglomération › Marche | Autres tués dans l'accident par mode de déplacement (dont conducteurs non présumés responsables) › En agglomération › Vélos / EDPm | Autres tués dans l'accident par mode de déplacement (dont conducteurs non présumés responsables) › En agglomération › Cyclos | Autres tués dans l'accident par mode de déplacement (dont conducteurs non présumés responsables) › En agglomération › Motos | Autres tués dans l'accident par mode de déplacement (dont conducteurs non présumés responsables) › En agglomération › VT | Autres tués dans l'accident par mode de déplacement (dont conducteurs non présumés responsables) › En agglomération › VU | Autres tués dans l'accident par mode de déplacement (dont conducteurs non présumés responsables) › En agglomération › PL | Autres tués dans l'accident par mode de déplacement (dont conducteurs non présumés responsables) › En agglomération › Autres | Autres tués dans l'accident par mode de déplacement (dont conducteurs non présumés responsables) › Hors agglomération ou sur autoroute › Marche | Autres tués dans l'accident par mode de déplacement (dont conducteurs non présumés responsables) › Hors agglomération ou sur autoroute › Vélos / EDPm | Autres tués dans l'accident par mode de déplacement (dont conducteurs non présumés responsables) › Hors agglomération ou sur autoroute › Cyclos | Autres tués dans l'accident par mode de déplacement (dont conducteurs non présumés responsables) › Hors agglomération ou sur autoroute › Motos | Autres tués dans l'accident par mode de déplacement (dont conducteurs non présumés responsables) › Hors agglomération ou sur autoroute › VT | Autres tués dans l'accident par mode de déplacement (dont conducteurs non présumés responsables) › Hors agglomération ou sur autoroute › VU | Autres tués dans l'accident par mode de déplacement (dont conducteurs non présumés responsables) › Hors agglomération ou sur autoroute › PL | Autres tués dans l'accident par mode de déplacement (dont conducteurs non présumés responsables) › Hors agglomération ou sur autoroute › Autres | Total de tués |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19685,10 +19278,8 @@ Accidents mortels
 | Tous âges | 1 778 | 1 043 | 155 | 40 | 11 | 34 | 74 | 1 | 0 | 0 | 53 | 32 | 31 | 102 | 343 | 10 | 2 | 4 | 1 935 |
 <!-- /tableau -->
 
-##### Accidents corporels
-
 <!-- tableau id=p200-t324 pages=200 -->
-Accidents corporels
+- **Titre** : Accidents corporels
 
 | Accidents avec un conducteur de VT présumé responsable* | Nombre d'acci-dents corporels | Blessés parmi ces conducteurs présumés responsables* | Autres blessés dans l'accident par mode de déplacement (dont conducteurs non présumés responsables) › En agglomération › Marche | Autres blessés dans l'accident par mode de déplacement (dont conducteurs non présumés responsables) › En agglomération › Vélos / EDPm | Autres blessés dans l'accident par mode de déplacement (dont conducteurs non présumés responsables) › En agglomération › Cyclos | Autres blessés dans l'accident par mode de déplacement (dont conducteurs non présumés responsables) › En agglomération › Motos | Autres blessés dans l'accident par mode de déplacement (dont conducteurs non présumés responsables) › En agglomération › VT | Autres blessés dans l'accident par mode de déplacement (dont conducteurs non présumés responsables) › En agglomération › VU | Autres blessés dans l'accident par mode de déplacement (dont conducteurs non présumés responsables) › En agglomération › PL | Autres blessés dans l'accident par mode de déplacement (dont conducteurs non présumés responsables) › En agglomération › Autres | Autres blessés dans l'accident par mode de déplacement (dont conducteurs non présumés responsables) › Hors agglomération ou sur autoroute › Marche | Autres blessés dans l'accident par mode de déplacement (dont conducteurs non présumés responsables) › Hors agglomération ou sur autoroute › Vélos / EDPm | Autres blessés dans l'accident par mode de déplacement (dont conducteurs non présumés responsables) › Hors agglomération ou sur autoroute › Cyclos | Autres blessés dans l'accident par mode de déplacement (dont conducteurs non présumés responsables) › Hors agglomération ou sur autoroute › Motos | Autres blessés dans l'accident par mode de déplacement (dont conducteurs non présumés responsables) › Hors agglomération ou sur autoroute › VT | Autres blessés dans l'accident par mode de déplacement (dont conducteurs non présumés responsables) › Hors agglomération ou sur autoroute › VU | Autres blessés dans l'accident par mode de déplacement (dont conducteurs non présumés responsables) › Hors agglomération ou sur autoroute › PL | Autres blessés dans l'accident par mode de déplacement (dont conducteurs non présumés responsables) › Hors agglomération ou sur autoroute › Autres | Total de blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19706,10 +19297,8 @@ Accidents corporels
 | Tous âges | 29 926 | 10 903 | 4 624 | 2 665 | 1 166 | 2 512 | 6 347 | 236 | 26 | 281 | 275 | 360 | 235 | 1 324 | 8 855 | 472 | 66 | 139 | 40 486 |
 <!-- /tableau -->
 
-#### Part des conducteurs présumés responsables selon l'âge (tous véhicules)
-
 <!-- tableau id=p200-t514 pages=200 -->
-Part des conducteurs présumés responsables selon l'âge (tous véhicules)
+- **Titre** : Part des conducteurs présumés responsables selon l'âge (tous véhicules)
 
 | Classe d'âge | Accidents mortels › Présumés responsables * | Accidents mortels › Total conducteurs | Accidents mortels › % présumés responsables * | Accidents corporels › Présumés responsables * | Accidents corporels › Total conducteurs | Accidents corporels › % présumés responsables * |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19739,12 +19328,9 @@ Part des conducteurs présumés responsables selon l'âge (tous véhicules)
 
 <!-- p. 201 -->
 <!-- entete-page: 199 -->
-<!-- pied-page: Annexes - Les résultats bruts du BAAC -->
-
-#### Nombre de piétons et de véhicules impliqués, par milieu et type d’accident
 
 <!-- tableau id=p201-t083 pages=201 -->
-Nombre de piétons et de véhicules impliqués, par milieu et type d’accident
+- **Titre** : Nombre de piétons et de véhicules impliqués, par milieu et type d’accident
 
 |  |  | En agglomération › EDP SM seul avec ou sans piéton | En agglomération › Un véhic. seul | En agglomération › Un véhic. seul et un piéton | En agglomération › Au moins 2 véhic. | Hors agglomération › EDP SM seul avec ou sans piéton | Hors agglomération › Un véhic. seul | Hors agglomération › Un véhic. seul et un piéton | Hors agglomération › Au moins 2 véhic. | Autoroutes › Un véhic. seul | Autoroutes › Un véhic. seul et un piéton | Autoroutes › Au moins 2 véhic. | Ensemble réseaux › EDP SM seul avec ou sans piéton | Ensemble réseaux › Un véhic. seul | Ensemble réseaux › Un véhic. seul et un piéton | Ensemble réseaux › Au moins 2 véhic. | Ensemble réseaux › Total piétons et véhic. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19795,10 +19381,8 @@ Nombre de piétons et de véhicules impliqués, par milieu et type d’accident
 | ’ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
-#### Alcool dans les accidents mortels selon le mode de déplacement et l’âge
-
 <!-- tableau id=p201-t637 pages=201 -->
-Alcool dans les accidents mortels selon le mode de déplacement et l’âge
+- **Titre** : Alcool dans les accidents mortels selon le mode de déplacement et l’âge
 
 | Conducteurs impliqués dans les accidents mortels | Vélos › Nb* | Vélos › % avec alcool** | Cyclos › Nb* | Cyclos › % avec alcool** | Motos › Nb* | Motos › % avec alcool** | Véhicules de tourisme › Nb* | Véhicules de tourisme › % avec alcool** | Poids lourds › Nb* | Poids lourds › % avec alcool** | Autres véhicules*** › Nb* | Autres véhicules*** › % avec alcool** | Tous les conducteurs › Nb* | Tous les conducteurs › % avec alcool** | Piétons › Nb* | Piétons › % avec alcool** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19814,12 +19398,11 @@ Alcool dans les accidents mortels selon le mode de déplacement et l’âge
 | N/C (en fuite) | 0 | 0% | 0 | 0% | 1 | 0% | 15 | 0% | 7 | 0% | 11 | 0% | 34 | 0% | 0 | 0% |
 | Total | 248 | 4% | 127 | 29% | 637 | 24% | 2638 | 20% | 384 | 0% | 594 | 15% | 4628 | 17% | 492 | 19% |
 
-* Nb : nombre total de conducteurs (ou piétons) impliqués dans un accident mortel. ** % avec alcool : part de conducteurs (ou piétons) ayant un taux supérieur à 0,5 g/l parmi les conducteurs (ou piétons) testés impliqués dans un accident mortel. Source : ONISR, fichier national des accidents corporels de la circulation enregistrés par les forces de l’ordre, BAAC 2024.
+- **Note** : * Nb : nombre total de conducteurs (ou piétons) impliqués dans un accident mortel. ** % avec alcool : part de conducteurs (ou piétons) ayant un taux supérieur à 0,5 g/l parmi les conducteurs (ou piétons) testés impliqués dans un accident mortel. Source : ONISR, fichier national des accidents corporels de la circulation enregistrés par les forces de l’ordre, BAAC 2024.
 <!-- /tableau -->
 
 <!-- p. 202 -->
 <!-- entete-page: 200 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Glossaire et sigles
 
@@ -19881,7 +19464,6 @@ Vélo à assistance électrique (VAE) : vélo électrique (France) : vélo équi
 
 <!-- p. 203 -->
 <!-- entete-page: 201 -->
-<!-- pied-page: Annexes - Glossaire et sigles -->
 
 #### Sigles
 
@@ -19889,7 +19471,6 @@ ADEME : Agence de l’environnement et de la maîtrise de l’énergie ANSM : Ag
 
 <!-- p. 204 -->
 <!-- entete-page: 202 -->
-<!-- pied-page: La sécurité routière en France - bilan de l’année 2024 - ONISR 2025 -->
 
 ### Liens utiles et sources
 
@@ -19911,7 +19492,6 @@ https://www.univ-gustave-eiffel.fr/ • Projet « Sécurité des usagers de la r
 
 <!-- p. 205 -->
 <!-- entete-page: 203 -->
-<!-- pied-page: Annexes – Liens utiles et sources, mentions -->
 
 ### Mentions
 

@@ -215,7 +215,7 @@ I.  LES DYSFONCTIONNEMENTS DANS LA GESTION DES TAXES FONCIÈRES : DES ERREURS D�
 2017 2018 2019 2020 2021 2022 2023 2024
 
 <!-- tableau id=p008-t268 pages=8 -->
-Montant Nombre
+- **Titre** : Montant Nombre
 
 |  |
 | --- |
@@ -689,7 +689,7 @@ Si le produit des taxes foncières constitue une recette solide et dynamique pou
 ENSEMBLE DES DISPOSITIFS D’EXONÉRATION OU DE RÉDUCTION DES TAXES
 
 <!-- tableau id=p027-t096 pages=27 -->
-FONCIÈRES (1)
+- **Titre** : FONCIÈRES (1)
 
 |  |  |  |
 | --- | --- | --- |
@@ -706,9 +706,9 @@ FONCIÈRES (1)
 | ›› | Exonérations temporaires | Les terrains ensemencés, plantés ou replantés en bois pendant les trente premières années du semis, de la plantation ou de la replantation |
 | ›› | Dégrèvements spéciaux | Disparition d’un immeuble non bâti par suite d’un événement extraordinaire |
 | ›› |  | Dégrèvement proportionnel aux parcelles atteintes par des pertes de récoltes sur pied par suite de grêle, gelée, inondation, incendie ou autres événements extraordinaires |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 Comme le souligne la Cour des comptes, les documents annexés aux projets de loi de finances « ne permettent pas de distinguer précisément les compensations liées aux différents dispositifs ». En effet, il n’est pas possible d’isoler les informations qui relèvent des taxes foncières au sein du prélèvement sur recettes au profit des collectivités territoriales.
 
@@ -793,8 +793,9 @@ Entre 2017 et 2024, les dégrèvements consécutifs à des contentieux d’attri
 <!-- p. 30 -->
 <!-- entete-page: — 30 — -->
 
-<!-- tableau id=p030-t106 pages=30 unite="(en millions d’euros)" -->
-DESTINATION DES CRÉDITS DE L’ACTION 02 TAXES FONCIÈRES DU PROGRAMME 201 REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS LOCAUX EN 2023
+<!-- tableau id=p030-t106 pages=30 -->
+- **Titre** : DESTINATION DES CRÉDITS DE L’ACTION 02 TAXES FONCIÈRES DU PROGRAMME 201 REMBOURSEMENTS ET DÉGRÈVEMENTS D’IMPÔTS LOCAUX EN 2023
+- **Unité** : (en millions d’euros)
 
 |  |  |
 | --- | --- |
@@ -809,9 +810,9 @@ DESTINATION DES CRÉDITS DE L’ACTION 02 TAXES FONCIÈRES DU PROGRAMME 201 REMB
 | TFPNB / associations foncières pastorales | <0,5 |
 | Cotisation < à 12 € | 11 |
 | Total action 02 Taxes foncières | 2 069 |
-<!-- /tableau -->
 
-Source : rapport spécial sur les crédits de la mission Remboursements et dégrèvements de Mme Christine Pirès Beaune (projet de loi de finances pour 2025).
+- **Source** : rapport spécial sur les crédits de la mission Remboursements et dégrèvements de Mme Christine Pirès Beaune (projet de loi de finances pour 2025).
+<!-- /tableau -->
 
 ÉVOLUTION DES CONTENTIEUX D’ATTRIBUTION
 
@@ -1300,14 +1301,14 @@ Jusqu’à 32 ETP (formateurs, agents « métier » et agents de la maîtrise d�
 NOMBRE D’ETP AFFECTÉS PAR LA DGFIP AU DÉPLOIEMENT DE GMBI
 
 <!-- tableau id=p048-t295 pages=48 -->
-(unités)
+- **Titre** : (unités)
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | ETP | 3 | 10 | 11 | 20 | 32 | 27 |
-<!-- /tableau -->
 
-Source : DGFiP.
+- **Source** : DGFiP.
+<!-- /tableau -->
 
 \2.  Une mise en place difficile qui a provoqué la confusion des propriétaires et la surcharge des services de la DGFiP
 
@@ -1499,7 +1500,7 @@ SOLLICITATIONS ADRESSÉES À LA DGFIP VIA E-CONTACT AU SUJET DU SERVICE « BIENS
 IMMOBILIERS » (*)
 
 <!-- tableau id=p057-t440 pages=57 -->
-(unités)
+- **Titre** : (unités)
 
 | Années | 2021 | 2022 | 2023 | Évolution 2021-2023 |
 | --- | --- | --- | --- | --- |
@@ -1523,7 +1524,7 @@ DEMANDES D’INFORMATION ET RÉCLAMATIONS ADRESSÉES À LA DGFIP VIA
 E-CONTACT AU SUJET DES IMPÔTS LOCAUX (*)
 
 <!-- tableau id=p058-t191 pages=58 -->
-(unités)
+- **Titre** : (unités)
 
 |  | 2021 | 2022 | 2023 | Évolution 2021-2023 |
 | --- | --- | --- | --- | --- |
@@ -1544,14 +1545,14 @@ Le nombre d’appels décrochés par les centres de contact a nettement augment�
 NOMBRE D’APPELS DÉCROCHÉS PAR UN CONSEILLER D’UN CENTRE DE CONTACT
 
 <!-- tableau id=p058-t471 pages=58 -->
-(unités)
+- **Titre** : (unités)
 
 |  | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
 | Nombre d’appels | 2 753 540 | 2 694 342 | 3 726 062 |
-<!-- /tableau -->
 
-Source : DGFiP.
+- **Source** : DGFiP.
+<!-- /tableau -->
 
 Face à cette surcharge de travail, les organisations syndicales ont confié aux rapporteurs que certains services avaient été contraints de prendre l’initiative de couper leur ligne téléphonique pour se concentrer sur les réponses aux sollicitations écrites.
 
@@ -1638,7 +1639,7 @@ Cette augmentation considérable des montants dégrevés est directement liée a
 ÉVOLUTION DU NOMBRE D’AVIS ET DE DÉGRÈVEMENTS DE THRS ET MONTANTS MIS EN
 
 <!-- tableau id=p062-t249 pages=62 -->
-RECOUVREMENT ET DÉGREVÉS ENTRE 2022 ET 2023 (*)
+- **Titre** : RECOUVREMENT ET DÉGREVÉS ENTRE 2022 ET 2023 (*)
 
 |  | Nombre d’avis de THRS | Montants mis en recouvrement (en millions d’euros) | Nombre de de contentieux | Montants dégrevés (en millions d’euros) | Part du nombre de dégrèvement dans les avis émis (en %) | Part des montants dégrevés dans les montants recouvrés (en %) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1705,7 +1706,7 @@ Les montants de THLV et de TLV dégrevés ont augmenté encore plus fortement, p
 ÉVOLUTION DU NOMBRE D’AVIS ET DE DÉGRÈVEMENTS DE THLV ET MONTANTS MIS EN
 
 <!-- tableau id=p064-t387 pages=64 -->
-RECOUVREMENT ET DÉGREVÉS ENTRE 2022 ET 2023 (*)
+- **Titre** : RECOUVREMENT ET DÉGREVÉS ENTRE 2022 ET 2023 (*)
 
 |  | Nombre d’avis de THLV | Montants mis en recouvrement (en millions d’euros) | Nombre de de contentieux | Montants dégrevés (en millions d’euros) | Part du nombre de dégrèvement dans les avis émis (en %) | Part des montants dégrevés dans les montants recouvrés (en %) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1723,7 +1724,7 @@ RECOUVREMENT ET DÉGREVÉS ENTRE 2022 ET 2023 (*)
 ÉVOLUTION DU NOMBRE D’AVIS ET DE DÉGRÈVEMENTS DE TLV ET MONTANTS MIS EN
 
 <!-- tableau id=p065-t096 pages=65 -->
-RECOUVREMENT ET DÉGREVÉS ENTRE 2022 ET 2023 (*)
+- **Titre** : RECOUVREMENT ET DÉGREVÉS ENTRE 2022 ET 2023 (*)
 
 |  | Nombre d’avis de TLV | Montants mis en recouvrement (en millions d’euros) | Nombre de de contentieux | Montants dégrevés (en millions d’euros) | Part du nombre de dégrèvement dans les avis émis (en %) | Part des montants dégrevés dans les montants recouvrés (en %) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1757,7 +1758,7 @@ L’État a ainsi pris à sa charge 1,4 milliard d’euros de dégrèvement de T
 ÉVOLUTION DU NOMBRE DE DÉGRÈVEMENTS ET DU MONTANT DÉGREVÉ DE THRS, DE
 
 <!-- tableau id=p066-t134 pages=66 -->
-THLV ET DE TLV ENTRE 2022 ET 2023 (*)
+- **Titre** : THLV ET DE TLV ENTRE 2022 ET 2023 (*)
 
 |  | Nombre de de contentieux | Montants dégrevés (en millions d’euros) |
 | --- | --- | --- |
@@ -1971,7 +1972,7 @@ Signe d’une taxation de meilleure qualité, le nombre d’avis de THRS émis a
 ÉVOLUTION DU NOMBRE D’AVIS DE THRS, DE TLV ET DE THLV ENTRE 2022 ET 2024 (*)
 
 <!-- tableau id=p073-t304 pages=73 -->
-(unités)
+- **Titre** : (unités)
 
 |  | 2022 | 2023 | Évolution 2022/2023 | 2024 | Évolution 2023/2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -1993,8 +1994,9 @@ peuvent majorer leur THRS d’un pourcentage compris entre 5 % et 60 %.
 
 ÉVOLUTION DES MONTANTS DE THRS, DE TLV ET DE THLV MIS EN RECOUVREMENT
 
-<!-- tableau id=p074-t106 pages=74 unite="(en millions d’euros)" -->
-ENTRE 2022 ET 2024 (*)
+<!-- tableau id=p074-t106 pages=74 -->
+- **Titre** : ENTRE 2022 ET 2024 (*)
+- **Unité** : (en millions d’euros)
 
 |  | 2022 | 2023 | Évolution 2022/2023 | 2024 | Évolution 2023/2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -2064,8 +2066,9 @@ Par ailleurs, la TLV et la THLV ne sont pas dues lorsque la vacance du logement 
 
 ÉVOLUTION DES MONTANTS DÉGREVÉS DE THRS, DE TLV ET DE THLV ET DES TAUX DE
 
-<!-- tableau id=p075-t417 pages=75 unite="(en millions d’euros / %)" -->
-DÉGRÈVEMENT ENTRE 2022 ET 2024 (*)
+<!-- tableau id=p075-t417 pages=75 -->
+- **Titre** : DÉGRÈVEMENT ENTRE 2022 ET 2024 (*)
+- **Unité** : (en millions d’euros / %)
 
 |  | Montants dégrevés › 2022 | Montants dégrevés › 2023 | Montants dégrevés › 2024 | Taux de dégrèvement › 2022 | Taux de dégrèvement › 2023 | Taux de dégrèvement › 2024 |
 | --- | --- | --- | --- | --- | --- | --- |

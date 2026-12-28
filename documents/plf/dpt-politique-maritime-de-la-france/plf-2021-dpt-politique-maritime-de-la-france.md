@@ -318,7 +318,7 @@ En ce qui concerne la formation maritime, le programme 205 « Affaires maritimes
 ## INDICATEUR P162-10936-12689
 
 <!-- tableau id=p015-t473 pages=15 -->
-Exposition des populations de Martinique et de Guadeloupe à la chlordécone via les denrées alimentaires consommées ou mises sur le marché (du point de vue du citoyen)
+- **Titre** : Exposition des populations de Martinique et de Guadeloupe à la chlordécone via les denrées alimentaires consommées ou mises sur le marché (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -357,7 +357,7 @@ Les résultats observés pour la production halieutique sont plus fluctuants et 
 ## INDICATEUR P159-582-14816
 
 <!-- tableau id=p016-t393 pages=16 -->
-Performance des modèles de prévision numérique du temps et de la procédure de vigilance météorologique (du point de vue de l'usager)
+- **Titre** : Performance des modèles de prévision numérique du temps et de la procédure de vigilance météorologique (du point de vue de l'usager)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -465,7 +465,7 @@ L'organisation et la mise en œuvre de la surveillance des activités et des mil
 ## INDICATEUR P113-10812-11823
 
 <!-- tableau id=p019-t639 pages=19 -->
-Effort de protection des espaces naturels terrestres et maritimes (du point de vue du citoyen)
+- **Titre** : Effort de protection des espaces naturels terrestres et maritimes (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -508,7 +508,7 @@ Au total, la concrétisation des projets prévus pourrait permettre d’atteindr
 ## INDICATEUR P205-857-857
 
 <!-- tableau id=p020-t523 pages=20 -->
-Ratio entre le nombre de personnes sauvées et le nombre de personnes impliquées dans un accident maritime après une opération de sauvetage coordonnée par les CROSS (du point de vue du citoyen)
+- **Titre** : Ratio entre le nombre de personnes sauvées et le nombre de personnes impliquées dans un accident maritime après une opération de sauvetage coordonnée par les CROSS (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -541,7 +541,7 @@ La cible est maintenue à un niveau égal ou supérieur à 98 % mais n’a pas 
 ## INDICATEUR P205-857-860
 
 <!-- tableau id=p021-t218 pages=21 -->
-Contrôle des navires (du point de vue du citoyen)
+- **Titre** : Contrôle des navires (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -574,7 +574,7 @@ Pour le sous-indicateur n°2 , le renforcement des contrôles environnementaux d
 ## INDICATEUR P205-857-859
 
 <!-- tableau id=p021-t722 pages=21 -->
-Taux d'identification des sources à l'origine de rejets illicites et polluants en mer (du point de vue du citoyen)
+- **Titre** : Taux d'identification des sources à l'origine de rejets illicites et polluants en mer (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -615,7 +615,7 @@ L’amélioration des techniques d’identification des navires pollueurs a eu u
 ## INDICATEUR P162-2391-13060
 
 <!-- tableau id=p022-t582 pages=22 -->
-Concentration moyenne en nitrates des cours d'eau des baies du plan algues vertes (du point de vue du citoyen)
+- **Titre** : Concentration moyenne en nitrates des cours d'eau des baies du plan algues vertes (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -658,7 +658,7 @@ C’est un point essentiel à prendre en compte pour toute évaluation des actio
 ## INDICATEUR P205-865-865
 
 <!-- tableau id=p023-t565 pages=23 -->
-Taux d'infractions constatées à la pêche (du point de vue du citoyen)
+- **Titre** : Taux d'infractions constatées à la pêche (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -688,7 +688,7 @@ La recherche constante d’un meilleur ciblage des contrôles est de nature à m
 ## INDICATEUR P149-12524-4507
 
 <!-- tableau id=p024-t244 pages=24 -->
-Contrôles menés dans le cadre de la politique commune des pêches (du point de vue du citoyen)
+- **Titre** : Contrôles menés dans le cadre de la politique commune des pêches (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -772,7 +772,7 @@ Pour 2020, le chiffrage des mesures considérées comme des "modalités de calcu
 ## INDICATEUR P203-852-853
 
 <!-- tableau id=p027-t287 pages=27 -->
-Part de marché des grands ports maritimes (du point de vue du citoyen)
+- **Titre** : Part de marché des grands ports maritimes (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -854,7 +854,7 @@ La situation du marché de l’emploi incite à actualiser le taux des actifs ma
 ## INDICATEUR P205-861-4425
 
 <!-- tableau id=p029-t158 pages=29 -->
-Evolution de l'emploi et de la flotte de commerce maritime (du point de vue du citoyen)
+- **Titre** : Evolution de l'emploi et de la flotte de commerce maritime (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -904,7 +904,7 @@ La cible fin 2020 est fixée à 80 % des marins et des armateurs. La dématéri
 ## INDICATEUR P197-11084-712
 
 <!-- tableau id=p030-t226 pages=30 -->
-Coût unitaire d'une primo liquidation de pension retraite (du point de vue du contribuable)
+- **Titre** : Coût unitaire d'une primo liquidation de pension retraite (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -968,7 +968,7 @@ Le programme 302 « Facilitation et sécurisation des échanges » du ministère
 ## INDICATEUR P302-253-11012
 
 <!-- tableau id=p032-t519 pages=32 -->
-Efficacité des contrôles douaniers et fiscaux (du point de vue du contribuable)
+- **Titre** : Efficacité des contrôles douaniers et fiscaux (du point de vue du contribuable)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1120,10 +1120,8 @@ Programme supprimé de la nomenclature 2021
 
 ## PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
-## P105 ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE
-
 <!-- tableau id=p037-t269 pages=37 -->
-P105 ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE
+- **Titre** : P105 ACTION DE LA FRANCE EN EUROPE ET DANS LE MONDE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1157,10 +1155,8 @@ Au titre du PLF 2021, la France est partie des organisations internationales sui
 
 - Programme pour l’environnement des Caraïbes (PNUE-F-790 PEC) : 250 386 € (AE=CP)
 
-## P110 AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT
-
 <!-- tableau id=p037-t704 pages=37 -->
-P110 AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT
+- **Titre** : P110 AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1187,10 +1183,8 @@ Depuis sa création en 1994 jusqu’à la fin 2019, le FFEM a engagé 46 projets
 
 La stratégie 2019-2022 du FFEM a été adoptée par le comité de pilotage le 23 novembre 2018. Il permet à la France de souligner ses priorités géographiques (Afrique et Méditerranée, qui concentrent au moins les deux tiers des ressources allouées), tout en inscrivant son action en complément des objectifs du Fonds pour l’environnement mondial (FEM) et, plus largement, dans le cadre des engagements souscrits au titre des conventions internationales dans le domaine de l’environnement couvertes par le FFEM. La totalité des fonds alloués au FFEM ont été insérés dans le tableau mais la gestion intégrée et la résilience des zones littorales et maritimes n’est qu’une des cinq thématiques prioritaires de concentration. Il est important de noter également que les autorisations d’engagement sont inscrites tous les quatre ans en loi de finances.
 
-## P112 IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
-
 <!-- tableau id=p038-t505 pages=38 -->
-P112 IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
+- **Titre** : P112 IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1225,10 +1219,8 @@ Le programme 112 participe à la politique interministérielle de l’État en f
 
 Par ailleurs, l’Agence nationale de la cohésion des territoires (ANCT), opérateur placé sous la tutelle des ministres en charge de l’aménagement du territoire, des collectivités locales et de la Ville, participe également au suivi et à la mise en place des politiques de cohésion des territoires marins.
 
-## P113 PAYSAGES, EAU ET BIODIVERSITÉ
-
 <!-- tableau id=p039-t493 pages=39 -->
-P113 PAYSAGES, EAU ET BIODIVERSITÉ
+- **Titre** : P113 PAYSAGES, EAU ET BIODIVERSITÉ
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1448,10 +1440,8 @@ La croissance des crédits affectés à ces politiques en 2018 est liée à l’
 
 Pour mettre en place l’ensemble des politiques décrites ci-dessus, le programme 113 s’appuie sur plusieurs opérateurs, que sont l’AFB (OFB à compter de 2020), le CELRL, les trois parcs nationaux disposant d’un territoire maritime, et l’EPMP.
 
-## - L'office français de la biodiversité (OFB) - Agence française pour la biodiversité en 2019 –Programme 113
-
 <!-- tableau id=p045-t636 pages=45 -->
-\- L'office français de la biodiversité (OFB) - Agence française pour la biodiversité en 2019 –Programme 113
+- **Titre** : - L'office français de la biodiversité (OFB) - Agence française pour la biodiversité en 2019 –Programme 113
 
 | Dépenses exécutées 2019 | Dépenses prévues 2020 | Dépenses prévues 2021 |
 | --- | --- | --- |
@@ -1477,10 +1467,8 @@ Le lancement fin 2017 du projet LIFE intégré sur les habitats naturels marins 
 
 L’année 2019 a été consacrée en partie à la révision de la « stratégie nationale   aires marines protégées », et aux premiers travaux sur la mise en place d’un système d’information milieux marins.
 
-## Les parcs nationaux – Programme 113
-
 <!-- tableau id=p046-t555 pages=46 -->
-Les parcs nationaux – Programme 113
+- **Titre** : Les parcs nationaux – Programme 113
 
 | Dépenses exécutées 2019 | Dépenses prévues 2020 | Dépenses prévues 2021 |
 | --- | --- | --- |
@@ -1606,10 +1594,8 @@ L'EPMP participe à une convention de collaboration de recherche (ONCFS/LPO/EPMP
 
 [1]  Les fonds de concours portent sur la protection du littoral. En 2019, les dépenses financées par ces crédits ont représenté 5,11 M€. Les ressources en 2020 et 2021 devraient représenter 5 M€.
 
-## P119 CONCOURS FINANCIERS AUX COLLECTIVITÉS TERRITORIALES ET À LEURS GROUPEMENTS
-
 <!-- tableau id=p051-t699 pages=51 -->
-P119 CONCOURS FINANCIERS AUX COLLECTIVITÉS TERRITORIALES ET À LEURS GROUPEMENTS
+- **Titre** : P119 CONCOURS FINANCIERS AUX COLLECTIVITÉS TERRITORIALES ET À LEURS GROUPEMENTS
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1631,7 +1617,7 @@ Les six actions du programme 119 visent deux objectifs principaux :
 DÉPENSES BUDGÉTAIRES DES PROGRAMMES
 
 <!-- tableau id=p052-t285 pages=52 -->
-Action 6 : Dotation générale de décentralisation concours particuliers
+- **Titre** : Action 6 : Dotation générale de décentralisation concours particuliers
 
 | Crédits exécutés 2019 | Crédits LFI 2020 | Crédits PLF 2021 |
 | --- | --- | --- |
@@ -1644,10 +1630,8 @@ Ce concours vise à financer le transfert des ports à toute collectivité terri
 
 Par ailleurs, l’article 22 de la loi n° 2015-991 du 07 août 2015 portant nouvelle organisation territoriale de la République (loi NOTRe) prévoit la possibilité pour les départements de transférer la compétence relative aux ports aux collectivités territoriales qui demanderont à l’exercer. En application du B du III de l’article 89 de la loi de finances pour 2016, la compensation de ces transferts entre des départements et d’autres collectivités territoriales ou groupements de collectivités territoriales, est assurée par une dotation de compensation des charges transférées versée par le département qui perd la compétence et dont le montant est déterminé sur la base des travaux de la commission locale d’évaluation des charges et des ressources transférées (CLECRT). Ces transferts sont sans impact sur les montants versés par l’État par le biais du programme 119 : les départements conservent le bénéfice du concours particulier de la DGD relatif aux ports.
 
-## P123 CONDITIONS DE VIE OUTRE-MER
-
 <!-- tableau id=p052-t661 pages=52 -->
-P123 CONDITIONS DE VIE OUTRE-MER
+- **Titre** : P123 CONDITIONS DE VIE OUTRE-MER
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1768,10 +1752,8 @@ Ainsi, au titre du FEI 2019, ont été engagés :
 <!-- p. 56 -->
 <!-- entete-page: 56 Politique maritime de la France DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
-## P129 COORDINATION DU TRAVAIL GOUVERNEMENTAL
-
 <!-- tableau id=p056-t152 pages=56 -->
-P129 COORDINATION DU TRAVAIL GOUVERNEMENTAL
+- **Titre** : P129 COORDINATION DU TRAVAIL GOUVERNEMENTAL
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1785,10 +1767,8 @@ Le SGMER a consommé des crédits de titre 2 à hauteur de 1 396 303 M€ en 2
 
 La hausse par rapport aux années 2017 et 2018 s’explique notamment par le recrutement d’un agent via un fonds de concours n°1-1-00501 (Une personne recrutée sur le poste de chargée de projet WestMOPoCo - sur fonds de concours européen) qui a été rémunéré à hauteur de 45 147 € en 2019 et dont un report de 29 853 € sur 2020 a été demandé.
 
-## P146 ÉQUIPEMENT DES FORCES
-
 <!-- tableau id=p056-t532 pages=56 -->
-P146 ÉQUIPEMENT DES FORCES
+- **Titre** : P146 ÉQUIPEMENT DES FORCES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1809,10 +1789,8 @@ Les vedettes protégées de défense militaire et portuaire (VPDMP) participent 
 
 Les patrouilleurs outre-mer (POM), intégrés dans l’activité « Patrouilleur futur », sont destinés à l’action de l’État en mer sur les zones maritimes de Nouvelle-Calédonie, de la Réunion et de Polynésie française. Équipés de drones, ils permettront de naviguer dans les grands espaces océaniques. Ces bâtiments ont une longueur de 79,9 mètres, un tonnage d’environ 1 300 tonnes et une vitesse maximale de 24 nœuds. Les six POM commandés en décembre 2019 devraient être livrés entre 2022 et 2025.
 
-## P149 COMPÉTITIVITÉ ET DURABILITÉ DE L'AGRICULTURE, DE L'AGROALIMENTAIRE, DE LA FORÊT, DE LA PÊCHE ET DE L'AQUACULTURE
-
 <!-- tableau id=p057-t423 pages=57 -->
-P149 COMPÉTITIVITÉ ET DURABILITÉ DE L'AGRICULTURE, DE L'AGROALIMENTAIRE, DE LA FORÊT, DE LA PÊCHE ET DE L'AQUACULTURE
+- **Titre** : P149 COMPÉTITIVITÉ ET DURABILITÉ DE L'AGRICULTURE, DE L'AGROALIMENTAIRE, DE LA FORÊT, DE LA PÊCHE ET DE L'AQUACULTURE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1851,10 +1829,8 @@ La mise en œuvre de la programmation 2021-2027 de la PCP pourra, comme c’est 
 
 DÉPENSES BUDGÉTAIRES DES PROGRAMMES
 
-## Action 28 du P149 : "Pêche et aquaculture" – sous-action 28-01 « Suivi scientifique et des données »
-
 <!-- tableau id=p058-t353 pages=58 -->
-Action 28 du P149 : "Pêche et aquaculture" – sous-action 28-01 « Suivi scientifique et des données »
+- **Titre** : Action 28 du P149 : "Pêche et aquaculture" – sous-action 28-01 « Suivi scientifique et des données »
 
 | Crédits exécutés 2019 | Crédits LFI 2020 | Crédits PLF 2021 |
 | --- | --- | --- |
@@ -1871,10 +1847,8 @@ Cette sous-action bénéficie, pour partie, de financements de l’UE, désormai
 
 DÉPENSES BUDGÉTAIRES DES PROGRAMMES
 
-## Action 28 du P149 : "Pêche et aquaculture" – sous-action 28-02 « Contrôle des pêches »
-
 <!-- tableau id=p058-t718 pages=58 -->
-Action 28 du P149 : "Pêche et aquaculture" – sous-action 28-02 « Contrôle des pêches »
+- **Titre** : Action 28 du P149 : "Pêche et aquaculture" – sous-action 28-02 « Contrôle des pêches »
 
 | Crédits exécutés 2019 | Crédits LFI 2020 | Crédits PLF 2021 |
 | --- | --- | --- |
@@ -1892,10 +1866,8 @@ Par ailleurs il faut retenir que l’enveloppe dédiée au contrôle des pêches
 
 DÉPENSES BUDGÉTAIRES DES PROGRAMMES
 
-## Action 28 du P149 : "Pêche et aquaculture" – sous-action 28-04 « Interventions socio économiques »
-
 <!-- tableau id=p059-t331 pages=59 -->
-Action 28 du P149 : "Pêche et aquaculture" – sous-action 28-04 « Interventions socio économiques »
+- **Titre** : Action 28 du P149 : "Pêche et aquaculture" – sous-action 28-04 « Interventions socio économiques »
 
 | Crédits exécutés 2019 | Crédits LFI 2020 | Crédits PLF 2021 |
 | --- | --- | --- |
@@ -1906,10 +1878,8 @@ Elles couvrent la participation de l’État au financement des caisses chômage
 
 Ce système permet de couvrir l’absence de revenu en cas d’intempéries et de diminuer la prise de risque des marins (moins de sorties par gros temps), ce métier restant l’un des plus accidentogènes en France. Le nombre de marins cotisants est relativement stable depuis plusieurs années. Une réflexion est en cours sur des dispositifs alternatifs.
 
-## Action 28 du P149 : "Pêche et aquaculture" – sous-action 28-05 « Interventions économiques non cofinancées par l’UE »
-
 <!-- tableau id=p059-t560 pages=59 -->
-Action 28 du P149 : "Pêche et aquaculture" – sous-action 28-05 « Interventions économiques non cofinancées par l’UE »
+- **Titre** : Action 28 du P149 : "Pêche et aquaculture" – sous-action 28-05 « Interventions économiques non cofinancées par l’UE »
 
 | Crédits exécutés 2019 | Crédits LFI 2020 | Crédits PLF 2021 |
 | --- | --- | --- |
@@ -1920,10 +1890,8 @@ Ces interventions concernent le financement du repeuplement en anguilles, les me
 
 DÉPENSES BUDGÉTAIRES DES PROGRAMMES
 
-## Action 28 du P149 : "Pêche et aquaculture" – sous-action 28-06 « Interventions économiques cofinancées par l’UE »
-
 <!-- tableau id=p059-t754 pages=59 -->
-Action 28 du P149 : "Pêche et aquaculture" – sous-action 28-06 « Interventions économiques cofinancées par l’UE »
+- **Titre** : Action 28 du P149 : "Pêche et aquaculture" – sous-action 28-06 « Interventions économiques cofinancées par l’UE »
 
 | Crédits exécutés 2019 | Crédits LFI 2020 | Crédits PLF 2021 |
 | --- | --- | --- |
@@ -1951,10 +1919,8 @@ Le FEAMP est doté d’une enveloppe de 588 M€ de subvention européenne sur 
 
 DÉPENSES BUDGÉTAIRES DES PROGRAMMES
 
-## Action 28 du P149 : "Pêche et aquaculture" – sous-action 28- 03 « Appui technique »
-
 <!-- tableau id=p060-t427 pages=60 -->
-Action 28 du P149 : "Pêche et aquaculture" – sous-action 28- 03 « Appui technique »
+- **Titre** : Action 28 du P149 : "Pêche et aquaculture" – sous-action 28- 03 « Appui technique »
 
 | Crédits exécutés 2019 | Crédits LFI 2020 | Crédits PLF 2021 |
 | --- | --- | --- |
@@ -1976,10 +1942,8 @@ Dans le cadre de la préparation du futur fonds européen pour les affaires mari
 <!-- p. 61 -->
 <!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique maritime de la France DPT 61 -->
 
-## P152 GENDARMERIE NATIONALE
-
 <!-- tableau id=p061-t152 pages=61 -->
-P152 GENDARMERIE NATIONALE
+- **Titre** : P152 GENDARMERIE NATIONALE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2070,10 +2034,8 @@ Les ETPT correspondent principalement :
 
 Les crédits dédiés à la politique transversale par le programme 152 correspondent à une partie des  actions 01 « Ordre et sécurité publics » et 03 « Missions de police judiciaire et concours à la justice ».
 
-## P159 EXPERTISE, INFORMATION GÉOGRAPHIQUE ET MÉTÉOROLOGIE
-
 <!-- tableau id=p063-t364 pages=63 -->
-P159 EXPERTISE, INFORMATION GÉOGRAPHIQUE ET MÉTÉOROLOGIE
+- **Titre** : P159 EXPERTISE, INFORMATION GÉOGRAPHIQUE ET MÉTÉOROLOGIE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2106,10 +2068,8 @@ Le volet recherche dédié au domaine marin concerne l’activité de deux servi
 
 - l’équipe IOGA (Interaction Océan Glaces et Atmosphère) du Centre National de Recherches Météorologiques (CNRM) dont l’activité porte sur l’étude des interactions océan / atmosphère, de l’échelle locale à l’échelle globale, et qui contribue aux travaux de modélisation climatique pour le GIEC et pour la prévision saisonnière.
 
-## P161 SÉCURITÉ CIVILE
-
 <!-- tableau id=p064-t441 pages=64 -->
-P161 SÉCURITÉ CIVILE
+- **Titre** : P161 SÉCURITÉ CIVILE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2136,10 +2096,8 @@ Le programme 161 a participé à l’action de lutte contre les algues Sargasse 
 
 Est également déployée auprès de SDIS volontaires la CAPINAV ‘capacité nationale de renfort pour les interventions à bord des navires (Formation-équipements spécifiques).
 
-## P162 INTERVENTIONS TERRITORIALES DE L'ÉTAT
-
 <!-- tableau id=p065-t327 pages=65 -->
-P162 INTERVENTIONS TERRITORIALES DE L'ÉTAT
+- **Titre** : P162 INTERVENTIONS TERRITORIALES DE L'ÉTAT
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2160,7 +2118,7 @@ L'action 09 "Plan Littoral 21" traduit la mobilisation de l’État en faveur du
 ## DÉPENSES BUDGÉTAIRES DES PROGRAMMES
 
 <!-- tableau id=p065-t760 pages=65 -->
-Action 02 : eau et agriculture en Bretagne
+- **Titre** : Action 02 : eau et agriculture en Bretagne
 
 | Crédits exécutés 2019 | Crédits LFI 2020 | Crédits PLF 2021 |
 | --- | --- | --- |
@@ -2177,7 +2135,7 @@ Au vu des résultats atteints par le « plan d’urgence nitrates » marqué p
 Les crédits consacrés à la lutte contre la prolifération des algues vertes relèvent de dépenses d’intervention pour soutenir les huit chartes de territoires, signées entre 2011 et 2013, par les financeurs du plan, les collectivités locales et le président de la chambre départementale d’agriculture concernée. Les mesures mises en œuvre encouragent par la voie contractuelle et volontaire une évolution des systèmes de production vers des systèmes adaptés aux enjeux locaux de réduction des flux de nitrates et accompagnent les communes pour le ramassage et le transport des algues vertes échouées. Elles sont financées par un transfert, en cours de gestion, en provenance du ministère de l’agriculture à hauteur de 5M€.
 
 <!-- tableau id=p066-t365 pages=66 -->
-Action 08 : volet territorialisé du plan national d’action chlordécone
+- **Titre** : Action 08 : volet territorialisé du plan national d’action chlordécone
 
 | Crédits exécutés 2019 | Crédits LFI 2020 | Crédits PLF 2021 |
 | --- | --- | --- |
@@ -2201,7 +2159,7 @@ Les trois premiers plans d’action (2008-2010 ; 2011-2013 et 2014-2020) ont pe
 Le plan chlordécone IV (2021-2027) s’articulera autour des stratégies proposées par les groupes de travail locaux afin d’informer la population de manière transparente  et précise pour contribuer collectivement à la lutte contre la chlordécone et mieux protéger la population et l’environnement, améliorer les connaissances sur l’impact humain, environnemental, social et économique de la chlordécone, sensibiliser le public scolaire, les professionnels de santé ainsi que les professionnels (agriculteurs, éleveurs, pêcheurs) aux problématiques liées à la chlordécone, maîtriser les productions locales, contrôler et produire sainement, connaître, suivre et prévenir les expositions et les impacts sanitaires et environnementaux pour protéger la santé et réduire la pollution.
 
 <!-- tableau id=p066-t738 pages=66 -->
-Action 09 : plan littoral 21
+- **Titre** : Action 09 : plan littoral 21
 
 | Crédits exécutés 2019 | Crédits LFI 2020 | Crédits PLF 2021 |
 | --- | --- | --- |
@@ -2223,10 +2181,8 @@ L’action 08 « plan littoral 21 », particulièrement variée dans les domai
 
 - Axe 3 : Pour un littoral symbole d’attractivité, d’accueil et de cohésion.
 
-## P172 RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES
-
 <!-- tableau id=p067-t381 pages=67 -->
-P172 RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES
+- **Titre** : P172 RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2250,10 +2206,8 @@ Seules , les subventions pour charges de service public versées aux principaux 
 <!-- p. 68 -->
 <!-- entete-page: 68 Politique maritime de la France DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
-## Action 12 : Diffusion, valorisation et transfert des connaissances et des technologies
-
 <!-- tableau id=p068-t147 pages=68 -->
-Action 12 : Diffusion, valorisation et transfert des connaissances et des technologies
+- **Titre** : Action 12 : Diffusion, valorisation et transfert des connaissances et des technologies
 
 | Crédits exécutés 2019 | Crédits LFI 2020 | Crédits PLF 2021 |
 | --- | --- | --- |
@@ -2262,10 +2216,8 @@ Action 12 : Diffusion, valorisation et transfert des connaissances et des techno
 
 Les priorités nationales liées à l’information scientifique et technique sont portées par la « Bibliothèque scientifique numérique » (BSN) mise en place en 2011 pour relever les enjeux de l’internationalisation de la recherche, accélérée notamment par les dispositifs numériques de diffusion des publications scientifiques, et pour répondre au besoin de mesure des résultats de la science. La BSN constitue un outil de pilotage partagé des problématiques de l’information scientifique et technique (IST) en France et une instance de coordination de l’ensemble des opérateurs de l’enseignement supérieur et de la recherche (ESR) en matière d’IST : les principaux opérateurs ayant un volet maritime ou littoral sont Ifremer, CNRS et IRD sans oublier le Réseau des universités marines qui rassemble 15 universités fortement impliquées dans l’enseignement et la recherche en sciences marines.
 
-## Action 13 : Grandes infrastructures de recherche
-
 <!-- tableau id=p068-t360 pages=68 -->
-Action 13 : Grandes infrastructures de recherche
+- **Titre** : Action 13 : Grandes infrastructures de recherche
 
 | Crédits exécutés 2019 | Crédits LFI 2020 | Crédits PLF 2021 |
 | --- | --- | --- |
@@ -2278,10 +2230,8 @@ La recherche marine repose largement sur de telles infrastructures de recherche,
 
 Depuis janvier 2018, l’ensemble des moyens consacrés à la flotte océanographique sont confiés à l’Ifremer qui les met à disposition des communautés scientifiques, à travers un pilotage partagé avec les autres opérateurs, le CNRS et l’IRD.
 
-## Action 14 : Moyens généraux et d’appui à la recherche
-
 <!-- tableau id=p068-t598 pages=68 -->
-Action 14 : Moyens généraux et d’appui à la recherche
+- **Titre** : Action 14 : Moyens généraux et d’appui à la recherche
 
 | Crédits exécutés 2019 | Crédits LFI 2020 | Crédits PLF 2021 |
 | --- | --- | --- |
@@ -2290,10 +2240,8 @@ Action 14 : Moyens généraux et d’appui à la recherche
 
 Cette action concerne les moyens confiés aux opérateurs de recherche pour gérer et optimiser les processus de production des connaissances et des technologies, qui viennent en appui à l’activité de recherche pour assurer son efficacité et sa performance, sans se confondre avec elle. Cette action représente les coûts indirects qui ne sont pas a priori imputables à un domaine de recherche particulier. Les principaux opérateurs concernés par le présent DPT sont : Ifremer, CNRS et IRD
 
-## Action 17 : Recherches scientifiques et technologiques dans le domaine de l’énergie
-
 <!-- tableau id=p068-t762 pages=68 -->
-Action 17 : Recherches scientifiques et technologiques dans le domaine de l’énergie
+- **Titre** : Action 17 : Recherches scientifiques et technologiques dans le domaine de l’énergie
 
 | Crédits exécutés 2019 | Crédits LFI 2020 | Crédits PLF 2021 |
 | --- | --- | --- |
@@ -2309,10 +2257,8 @@ L’opérateur principal de cette action est le CNRS. Des écoles d’ingénieur
 
 L’Alliance pour la recherche sur l’énergie, Ancre dont font partis Ifremer, INRAE, IRD, CNRS, favorise la convergence programmatique des grands opérateurs dans  le domaine. Elle a constitué un groupe thématique consacré aux énergies marines, hydrauliques et éoliennes, le GP 51 où participe Ifremer..
 
-## Action 18 : Recherches scientifiques et technologiques dans le domaine de l’environnement
-
 <!-- tableau id=p069-t289 pages=69 -->
-Action 18 : Recherches scientifiques et technologiques dans le domaine de l’environnement
+- **Titre** : Action 18 : Recherches scientifiques et technologiques dans le domaine de l’environnement
 
 | Crédits exécutés 2019 | Crédits LFI 2020 | Crédits PLF 2021 |
 | --- | --- | --- |
@@ -2334,10 +2280,8 @@ Membres fondateurs d’ALLENVI, l’Ifremer, le CNRS et l’IRD développent un 
 
 L’action repose largement sur de grandes infrastructures de recherche nationales, européennes (notamment celles inscrites dans feuille de route du Forum pour la Stratégie Européenne en matière d’Infrastructures de  Recherche (ESFRI)) et internationales pour toutes les observations et expérimentations des enveloppes terrestres : terre interne, atmosphère, océans, eaux, surfaces continentales, écosystèmes et biodiversité, et sur des programmes de recherche internationaux (World Climate Research Program (WCRP) et le programme mondial «  Future Earth » dont une partie du secrétariat exécutif est porté par la France).
 
-## Action 19 : Recherches scientifiques et technologiques en sciences humaines et sciences sociales
-
 <!-- tableau id=p070-t249 pages=70 -->
-Action 19 : Recherches scientifiques et technologiques en sciences humaines et sciences sociales
+- **Titre** : Action 19 : Recherches scientifiques et technologiques en sciences humaines et sciences sociales
 
 | Crédits exécutés 2019 | Crédits LFI 2020 | Crédits PLF 2021 |
 | --- | --- | --- |
@@ -2350,10 +2294,8 @@ L’alliance ATHENA a pour mission de structurer le domaine des Sciences Humaine
 
 ## Les opérateurs du programme 172 :
 
-### Centre national de la recherche scientifique (CNRS)
-
 <!-- tableau id=p070-t452 pages=70 -->
-Centre national de la recherche scientifique (CNRS)
+- **Titre** : Centre national de la recherche scientifique (CNRS)
 
 | Crédits exécutés 2019 | Crédits LFI 2020 | Crédits PLF 2021 |
 | --- | --- | --- |
@@ -2373,10 +2315,8 @@ Le CNRS participe à de nombreuses infrastructures de recherche, à l’échelle
 <!-- p. 71 -->
 <!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique maritime de la France DPT 71 -->
 
-### Institut français de recherche pour l’exploration de la mer (Ifremer)
-
 <!-- tableau id=p071-t161 pages=71 -->
-Institut français de recherche pour l’exploration de la mer (Ifremer)
+- **Titre** : Institut français de recherche pour l’exploration de la mer (Ifremer)
 
 | Crédits exécutés 2019 | Crédits LFI 2020 | Crédits PLF 2021 |
 | --- | --- | --- |
@@ -2401,10 +2341,8 @@ Présents sur toutes les façades maritimes de l’hexagone et des outremers, se
 
 Ouverts sur la communauté scientifique européenne et internationale, ses 1500 chercheurs, ingénieurs et techniciens font progresser les connaissances sur l’une des dernières frontières inexplorées de notre planète ; ils contribuent à éclairer les politiques publiques et à l’innovation pour une économie bleue durable. Leur mission consiste aussi à sensibiliser le grand public aux enjeux maritimes.
 
-### Institut de recherche pour le développement (IRD)
-
 <!-- tableau id=p071-t752 pages=71 -->
-Institut de recherche pour le développement (IRD)
+- **Titre** : Institut de recherche pour le développement (IRD)
 
 | Crédits exécutés 2019 | Crédits LFI 2020 | Crédits PLF 2021 |
 | --- | --- | --- |
@@ -2428,10 +2366,8 @@ Le département soutient les systèmes d’observations, les plateformes d’ana
 
 Au cœur de l’agenda international pour le développement durable, l’IRD contribue notamment à la Task Force française auprès de l’ONU pour un instrument international juridiquement contraignant (ILBI) pour la conservation et l'utilisation durable de la diversité biologique des Zones au-delà des juridictions nationales et se mobilise pour contribuer, d’une part à l’initiative de Programme pilote de recherche (PPR) Océans et climat, lancée par le Président de la République fin 2019 et d’autre part pour faire avancer avec l’Ifremer, le CNRS et le réseau des universités, les discussions autour de la flotte océanographique française, un instrument essentiel pour la recherche sur les océans.
 
-## P176 POLICE NATIONALE
-
 <!-- tableau id=p072-t639 pages=72 -->
-P176 POLICE NATIONALE
+- **Titre** : P176 POLICE NATIONALE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2496,10 +2432,8 @@ Au 1er juin 2020 :
 
 Confronté à des flux significatifs d’immigration clandestine, le département de Mayotte fait l’objet d’une attention particulière : 28 453 étrangers en situation irrégulière y ont été appréhendés en 2019, dont 23 180 par la PAF. Sur place, la brigade nautique de la police aux frontières est composée de 22 agents et est équipée de trois bateaux lui permettant de se projeter en mer afin d’intercepter quotidiennement, de jour comme de nuit, les embarcations légères « kwassa-kwassa » utilisées pour l’immigration illégale sur Mayotte depuis l’île d’Anjouan, distante de 70 km. Dans le cadre du plan de lutte contre l’immigration clandestine par voie maritime (plan LIC-MER), le renouvellement de ces embarcations a été décidé. Les deux premières unités ont été livrées, l’acquisition d’une troisième est en projet.
 
-## P178 PRÉPARATION ET EMPLOI DES FORCES
-
 <!-- tableau id=p074-t494 pages=74 -->
-P178 PRÉPARATION ET EMPLOI DES FORCES
+- **Titre** : P178 PRÉPARATION ET EMPLOI DES FORCES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2559,10 +2493,8 @@ La marine nationale contribue également à la sécurité maritime avec :
 <!-- p. 76 -->
 <!-- entete-page: 76 Politique maritime de la France DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
-## P181 PRÉVENTION DES RISQUES
-
 <!-- tableau id=p076-t172 pages=76 -->
-P181 PRÉVENTION DES RISQUES
+- **Titre** : P181 PRÉVENTION DES RISQUES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2572,10 +2504,8 @@ P181 PRÉVENTION DES RISQUES
 
 ## DÉPENSES BUDGÉTAIRES DES PROGRAMMES
 
-## Action 10 : Prévention des Risques Naturels et Hydrauliques
-
 <!-- tableau id=p076-t340 pages=76 -->
-Action 10 : Prévention des Risques Naturels et Hydrauliques
+- **Titre** : Action 10 : Prévention des Risques Naturels et Hydrauliques
 
 | Crédits exécutés 2019 | Crédits LFI 2020 | Crédits PLF 2021 |
 | --- | --- | --- |
@@ -2599,10 +2529,8 @@ Un fonds de concours spécifique a été créé en 2013 pour permettre au DRASSM
 <!-- p. 77 -->
 <!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique maritime de la France DPT 77 -->
 
-## P190 RECHERCHE DANS LES DOMAINES DE L'ÉNERGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
-
 <!-- tableau id=p077-t164 pages=77 -->
-P190 RECHERCHE DANS LES DOMAINES DE L'ÉNERGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
+- **Titre** : P190 RECHERCHE DANS LES DOMAINES DE L'ÉNERGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2622,10 +2550,8 @@ Le contexte budgétaire a conduit à revoir le mode de fonctionnement du CENALT 
 
 Par ailleurs, le ministère de l’intérieur développe les systèmes d’alerte descendante permettant de prévenir les populations littorales en cas de survenue d’un tsunami.
 
-## P193 RECHERCHE SPATIALE
-
 <!-- tableau id=p077-t638 pages=77 -->
-P193 RECHERCHE SPATIALE
+- **Titre** : P193 RECHERCHE SPATIALE
 
 | Numéro et intitulé du programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2641,10 +2567,8 @@ L’ESA assure également, pour le compte de l’Union Européenne, la maîtrise
 
 De nombreuses missions spatiales développées, opérées puis exploitées en bilatéral (ex. satellites SWOT avec la NASA ou CFOSat avec la Chine), via l’ESA (ex. Envisat, SMOS, Cryosat), l’Union Européenne (Copernicus) ou Eumetsat (ex. Jason CS) sont en partie financées par le programme P193 et apportent un soutien direct ou indirect à la politique maritime française.
 
-## CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE MARITIME
-
 <!-- tableau id=p078-t296 pages=78 -->
-CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE MARITIME
+- **Titre** : CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE MARITIME
 
 | Crédits exécutés 2019 | Crédits LFI 2020 | Crédits PLF 2021 |
 | --- | --- | --- |
@@ -2677,10 +2601,8 @@ Enfin, plusieurs services commerciaux reposant sur des données satellitaires so
 <!-- p. 80 -->
 <!-- entete-page: 80 Politique maritime de la France DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
-## P197 RÉGIMES DE RETRAITE ET DE SÉCURITÉ SOCIALE DES MARINS
-
 <!-- tableau id=p080-t172 pages=80 -->
-P197 RÉGIMES DE RETRAITE ET DE SÉCURITÉ SOCIALE DES MARINS
+- **Titre** : P197 RÉGIMES DE RETRAITE ET DE SÉCURITÉ SOCIALE DES MARINS
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2709,10 +2631,8 @@ L’ENIM dispose, par la durée de cinq ans que couvre la convention aujourd’h
 <!-- p. 81 -->
 <!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique maritime de la France DPT 81 -->
 
-## P203 INFRASTRUCTURES ET SERVICES DE TRANSPORTS
-
 <!-- tableau id=p081-t152 pages=81 -->
-P203 INFRASTRUCTURES ET SERVICES DE TRANSPORTS
+- **Titre** : P203 INFRASTRUCTURES ET SERVICES DE TRANSPORTS
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2753,7 +2673,7 @@ Les crédits consacrés à cette sous-action sont issus de fonds de concours (FD
 - la participation de l’État aux opérations portuaires non contractualisées dans ces contrats et relevant de l’État ou de ses établissements publics.
 
 <!-- tableau id=p082-t199 pages=82 -->
-En M€
+- **Titre** : En M€
 
 | Crédits FDC exécutés 2019 | Crédits FDC prévisionnels 2020 | Crédits 2021 (prévision FDC) |
 | --- | --- | --- |
@@ -2794,17 +2714,15 @@ L’État est également engagé au titre du protocole d’accord relatif au fin
 ## Les crédits affectés aux sous-actions 43-02, 43-03 et 43-04 sont des crédits budgétaires de la LFI (hors fonds de concours) :
 
 <!-- tableau id=p083-t253 pages=83 -->
-En M€
+- **Titre** : En M€
 
 | Crédits exécutés 2019 | Crédits LFI 2020 | Crédits PLF 2021 |
 | --- | --- | --- |
 | 102,1 | 95,7 | 99,9 |
 <!-- /tableau -->
 
-## P205 AFFAIRES MARITIMES
-
 <!-- tableau id=p083-t353 pages=83 -->
-P205 AFFAIRES MARITIMES
+- **Titre** : P205 AFFAIRES MARITIMES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2912,10 +2830,8 @@ La formation supérieure est assurée au sein de l’ENSM, établissement public
 
 Le taux d’emploi reste bon. La subvention pour charges de service public versée à l’ENSM finance, pour plus de 80%, la masse salariale de l’école. Elle permet d’assurer les obligations pédagogiques, le financement des stages obligatoires des élèves, l’entretien des équipements pédagogiques, le développement de nouvelles formations et le recours à des intervenants extérieurs dans des disciplines non spécifiquement maritimes. Cette subvention accompagne la transformation de l’école impulsée depuis quelques années et qui se traduit actuellement en particulier par la modification du décret portant statut de l’école afin de mieux prendre en compte notamment la stratégie de l’ENSM axée sur la diversification des formations, l’internationalisation et le développement de la recherche (via par exemple une modification de la composition de son conseil d’administration). Cette modernisation de l’établissement se traduit également par la poursuite de la réorganisation des sites et des services
 
-## P206 SÉCURITÉ ET QUALITÉ SANITAIRES DE L'ALIMENTATION
-
 <!-- tableau id=p087-t408 pages=87 -->
-P206 SÉCURITÉ ET QUALITÉ SANITAIRES DE L'ALIMENTATION
+- **Titre** : P206 SÉCURITÉ ET QUALITÉ SANITAIRES DE L'ALIMENTATION
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2961,10 +2877,8 @@ Le règlement (CE) n°854/2004 prévoit un classement des zones de production co
 
 L'IFREMER conserve néanmoins son rôle de laboratoire national de référence (LNR) pour la microbiologie des coquillages et poursuit ses actions d'études et d'appui méthodologique dans ce domaine.
 
-## P212 SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
-
 <!-- tableau id=p088-t575 pages=88 -->
-P212 SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
+- **Titre** : P212 SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3041,10 +2955,8 @@ En mai 2019, la ministre des armées a lancé le programme « Capacité Hydro-O
 
 Le SHOM continue en 2020 de consolider son implantation dans le paysage national et européen des politiques littorales et maritimes. Au plan européen, il participe par exemple aux réflexions menées en groupes internationaux autour de la déclinaison des directives telles que « INSPIRE », la directive cadre stratégie pour le milieu marin (direction générale environnement) et la directive planification de l’espace maritime (direction générale MARE).
 
-## P215 CONDUITE ET PILOTAGE DES POLITIQUES DE L'AGRICULTURE
-
 <!-- tableau id=p090-t321 pages=90 -->
-P215 CONDUITE ET PILOTAGE DES POLITIQUES DE L'AGRICULTURE
+- **Titre** : P215 CONDUITE ET PILOTAGE DES POLITIQUES DE L'AGRICULTURE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3056,10 +2968,8 @@ Le programme 215 est le programme de soutien transversal à l'ensemble des progr
 
 Concernant les crédits de fonctionnement ils s’élèvent 212 675 € (hors convention de gestion). Cette dotation est en réduction de 10 % par rapport à 2019 afin de contribuer à l'effort budgétaire collectif supporté par le programme 215. La principale source de ces dépenses concerne les frais de déplacement et de missions des agents de la DPMA. Concernant les effectifs, la DPMA a une dotation pour l'année 2020 de 74,7 ETP
 
-## P217 CONDUITE ET PILOTAGE DES POLITIQUES DE L'ÉCOLOGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
-
 <!-- tableau id=p090-t589 pages=90 -->
-P217 CONDUITE ET PILOTAGE DES POLITIQUES DE L'ÉCOLOGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
+- **Titre** : P217 CONDUITE ET PILOTAGE DES POLITIQUES DE L'ÉCOLOGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3082,10 +2992,8 @@ Les éléments relatifs à l'action 11 du programme 217 en effectifs et masse sa
 
 - PLF 2021 : 2 626 ETPT pour 184 990 251 €
 
-## P302 FACILITATION ET SÉCURISATION DES ÉCHANGES
-
 <!-- tableau id=p091-t267 pages=91 -->
-P302 FACILITATION ET SÉCURISATION DES ÉCHANGES
+- **Titre** : P302 FACILITATION ET SÉCURISATION DES ÉCHANGES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3154,10 +3062,8 @@ En mars 2019, la douane a déployé pour un mois la vedette de Nice (DF33) et un
 
 Les moyens déployés dans les opérations conjointes bénéficient de financement de fonds européens.
 
-## P354 ADMINISTRATION TERRITORIALE DE L'ÉTAT
-
 <!-- tableau id=p093-t351 pages=93 -->
-P354 ADMINISTRATION TERRITORIALE DE L'ÉTAT
+- **Titre** : P354 ADMINISTRATION TERRITORIALE DE L'ÉTAT
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3197,10 +3103,8 @@ Parmi les six actions du programme 354, la politique maritime s’inscrit dans l
 
 L’évaluation de la contribution financière de ces deux actions est calculée au prorata des effectifs en DDTM contributeurs, rapportés au total des effectifs soutenus par le programme. Ce prorata est appliqué sur les ressources hors titre 2 de ces actions, les effectifs concernés relevant pour la part T2 de leurs ministères de rattachement respectifs
 
-## P361 TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
-
 <!-- tableau id=p094-t518 pages=94 -->
-P361 TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
+- **Titre** : P361 TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | LFI + LFRs 2020 › Autorisations d'engagement | LFI + LFRs 2020 › Crédits de paiement | PLF 2021 › Autorisations d'engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |

@@ -202,10 +202,8 @@ P.137 P.124 P.304 P.157 Total mission
 
 Source : Cour des comptes, d’après Chorus
 
-###### Tableau n° 1 : part des programmes au sein de la mission Solidarité (en M€)
-
 <!-- tableau id=p010-t536 pages=10 -->
-Tableau n° 1 : part des programmes au sein de la mission Solidarité (en M€)
+- **Titre** : Tableau n° 1 : part des programmes au sein de la mission Solidarité (en M€)
 
 |  | LFI 2024 | Part des CP LFI | Exécution 2024 | Part des CP exécutés |
 | --- | --- | --- | --- | --- |
@@ -214,9 +212,9 @@ Tableau n° 1 : part des programmes au sein de la mission Solidarité (en M€)
 | Programme 157 | 15 381,77 | 49,5 % | 15 315,37 | 49,4 % |
 | Programme 304 | 14 285,06 | 45,9 % | 14 323,26 | 46,2 % |
 | Total mission | 31 098,89 | 100,0 % | 31 030,87 | 100,0 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après LFI et Chorus
+- **Source** : Cour des comptes d’après LFI et Chorus
+<!-- /tableau -->
 
 <!-- p. 11 -->
 
@@ -356,10 +354,8 @@ Un gel supplémentaire a été appliqué au programme 304 à hauteur de 222,9 M�
 
 Le programme 157 a fait l’objet d’un gel supplémentaire à hauteur de 149,3 M€, entièrement levé en fin de gestion, tandis que la réserve de précaution initiale a été annulée (77 M€).
 
-###### Tableau n° 2 : mise en réserve, annulations et utilisation des crédits de la mission (en CP, en M€)
-
 <!-- tableau id=p017-t470 pages=17 -->
-Tableau n° 2 : mise en réserve, annulations et utilisation des crédits de la mission (en CP, en M€)
+- **Titre** : Tableau n° 2 : mise en réserve, annulations et utilisation des crédits de la mission (en CP, en M€)
 
 |  | Mission | programme 304 | programme 157 | programme 137 | programme 124 |
 | --- | --- | --- | --- | --- | --- |
@@ -372,9 +368,9 @@ Tableau n° 2 : mise en réserve, annulations et utilisation des crédits de la 
 | › Dégels en gestion | 695,1 | 542,9 | 149,3 |  | 2,89 |
 | › Annulations | 168,7 | 50,0 | 76,9 | 4,3 | 37,51 |
 | › Réserve en fin de gestion | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-<!-- /tableau -->
 
-Source : DGCS / DFAS
+- **Source** : DGCS / DFAS
+<!-- /tableau -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
@@ -513,10 +509,8 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
 21
 
-###### Tableau n° 3 : le schéma d’emplois 2019-2024
-
 <!-- tableau id=p021-t138 pages=21 -->
-Tableau n° 3 : le schéma d’emplois 2019-2024
+- **Titre** : Tableau n° 3 : le schéma d’emplois 2019-2024
 
 | Exécution du Schéma d'emplois (ETP) | 2019 | 2020 | 2021 | 2022 | 2023 | LFI 2024 | Exécution 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -524,9 +518,9 @@ Tableau n° 3 : le schéma d’emplois 2019-2024
 | dont sorties pour retraite | 367 | 323 | 237 | 213 | 183 | 224 | 160 |
 | Entrées | 952 | 980 | 792 | 1 009 | 997 | 946,5 | 973 |
 | Variation des ETP (entrées-sorties totales) | - 270 | - 264 | - 79 | 151 | 30 | 68 | 45 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 ###### 3 - Des dépenses de personnel en légère augmentation, mais inférieures à la budgétisation
 
@@ -543,19 +537,17 @@ Il est enfin à noter que d’importants redéploiements de crédits (8 M€, do
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-###### Tableau n° 4 : les dépenses de personnel 2023/2024 portées par le programme 124
-
 <!-- tableau id=p022-t138 pages=22 -->
-Tableau n° 4 : les dépenses de personnel 2023/2024 portées par le programme 124
+- **Titre** : Tableau n° 4 : les dépenses de personnel 2023/2024 portées par le programme 124
 
 | En M€ (AE=CP) | LFI 2023 | Exécution 2023 | LFI 2024 | Exécution 2024 |
 | --- | --- | --- | --- | --- |
 | Total Titre 2 | 422,9 | 428,2 | 450,6 | 433,9 |
 | dont crédits hors CAS Pensions | 320,1 | 333 | 345,4 | 338,7 |
 | dont crédits CAS Pensions | 102,9 | 95,2 | 105,3 | 95,1 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 La hausse des dépenses exécutées entre 2023 et 2024 (+ 1,3 %) s’explique par les mesures nouvelles relatives au pouvoir d’achat des exercices 2023 (hausse du point d’indice de la fonction publique à compter du 1er juillet 2023 avec un effet en année pleine en 2024) et 2024 (attribution de cinq points d’indice à les tous agents) ainsi que par les mesures catégorielles mises en place en 2024 (revalorisation du régime indemnitaire tenant compte des fonctions, des sujétions, de l'expertise et de l'engagement professionnel, revalorisation des agents contractuels, mesures spécifiques pour l’encadrement supérieur au titre de la réforme du corps des administrateurs de l’Etat, prime pour les personnels ayant travaillé sur les jeux olympiques et paralympiques de 2024 et prime de fidélisation pour les agents travaillant en Seine-Saint-Denis).
 
@@ -563,10 +555,8 @@ La hausse des dépenses exécutées entre 2023 et 2024 (+ 1,3 %) s’explique pa
 
 Les dépenses de fonctionnement de la mission se sont élevées à 862,69 M€ en CP (contre 859,56 M€ en 2023). Elles sont concentrées au sein du programme 124 (779,65 M€ en AE et 807,36 M€ en CP) qui assure notamment le versement de la subvention pour charges de service public aux ARS (609,14 M€).
 
-###### Tableau n° 5 : les dépenses de fonctionnement du programme 124
-
 <!-- tableau id=p022-t571 pages=22 -->
-Tableau n° 5 :  les dépenses de fonctionnement du programme 124
+- **Titre** : Tableau n° 5 :  les dépenses de fonctionnement du programme 124
 
 | (en M€) | Exécution 2023 › AE | Exécution 2023 › CP | Exécution 2024 › AE | Exécution 2024 › CP | 2023 / 2024 › AE | 2023 / 2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -590,9 +580,9 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 | Financement des ARS | 612,21 | 612,21 | 609,14 | 609,14 | - 1 % | - 1 % |
 | Politique des RH | 21,27 | 20,02 | 21,90 | 21,31 | 3 % | 6 % |
 | Total | 782,62 | 805,99 | 779,65 | 807,36 | 0 % | 0 % |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 La consommation est stable en AE et en CP sur le programme 124 par rapport à 2023.
 
@@ -617,10 +607,8 @@ Comme chaque année, la quasi-totalité des crédits de la mission est consommé
 
 Il est constaté une forte diminution globale des charges à payer entre les clôtures des gestions 2023 et 2024 qui passent de 16,3 M€ à 4,8 M€. Cette baisse est essentiellement le fait du programme support de la mission, notamment grâce à la baisse des charges à payer en matière d’immobilier.
 
-###### Tableau n° 6 : les charges à payer automatiques de la mission
-
 <!-- tableau id=p024-t333 pages=24 -->
-Tableau n° 6 :  les charges à payer automatiques de la mission
+- **Titre** : Tableau n° 6 :  les charges à payer automatiques de la mission
 
 | Programmes | Charges à payer automatiques au 31 décembre en € › 2023 | Charges à payer automatiques au 31 décembre en € › 2024 (provisoire) |
 | --- | --- | --- |
@@ -629,9 +617,9 @@ Tableau n° 6 :  les charges à payer automatiques de la mission
 | 157 | 84 213 | 80 117 |
 | 304 | 4 242 692 | 2 152 429 |
 | Total | 16 256 703 | 4 754 462 |
-<!-- /tableau -->
 
-Source : DFAS et DGCS
+- **Source** : DFAS et DGCS
+<!-- /tableau -->
 
 #### B - La soutenabilité budgétaire à moyen terme : des restes à payer en baisse, concentrés sur le programme support
 
@@ -657,10 +645,8 @@ Compte tenu des montants avancés, ainsi que des nombreux aléas et risques qui 
 
 Sur les autres programmes, les restes à payer sont moindres en raison de la structure même des dépenses, constituées quasi-exclusivement de dépenses d’intervention.
 
-###### Tableau n° 7 : les restes à payer de la mission
-
 <!-- tableau id=p025-t503 pages=25 -->
-Tableau n° 7 : les restes à payer de la mission
+- **Titre** : Tableau n° 7 : les restes à payer de la mission
 
 | Programmes | Restes à payer au 31 décembre en € et en CP › 2023 | Restes à payer au 31 décembre en € et en CP › 2024 |
 | --- | --- | --- |
@@ -669,9 +655,9 @@ Tableau n° 7 : les restes à payer de la mission
 | 157 | 2 914 263 | 2 914 263 |
 | 304 | 34 040 687 | 23 562 471 |
 | Total | 466 298 769 | 371 130 181 |
-<!-- /tableau -->
 
-Source : SCBCM, Chorus
+- **Source** : SCBCM, Chorus
+<!-- /tableau -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
@@ -793,10 +779,8 @@ La LFI 2022 permettait aux départements volontaires en métropole d’expérime
 
 Globalement les dépenses de RSA recentralisé (1 616 M€) s’établissent en augmentation de +1,8 % par rapport à l’exécution 2023. Cette évolution résulte à la fois de la revalorisation des barèmes intervenue en avril 2024 et d’une baisse du nombre des bénéficiaires. Afin de financer cette augmentation des dépenses par rapport à la LFI 2024, 57 M€ ont été ouverts en loi de fin de gestion 2024.
 
-###### Tableau n° 8 : les dépenses par département au titre du RSA recentralisé (en M€)
-
 <!-- tableau id=p032-t575 pages=32-33 -->
-Tableau n° 8 :  les dépenses par département au titre du RSA recentralisé (en M€)
+- **Titre** : Tableau n° 8 :  les dépenses par département au titre du RSA recentralisé (en M€)
 
 |  | LFI 2024 | Exécution 2024 |
 | --- | --- | --- |
@@ -841,18 +825,16 @@ Cette tendance intègre pour les services mandataires l’augmentation du nombre
 
 Le taux d’exécution de l’action 16 est de 99,6 % en AE et en CP, présentant donc une légère sous-exécution. Concernant les services tutélaires, l’écart à la LFI est de 2,9 M€ en AE et 2,8 M€ en CP. Il s’explique principalement par la sous-consommation de l’enveloppe dédiée au financement de projets et d’expérimentation (1,4 M€ consommés sur les 2,5 M€ programmés). Pour les crédits correspondant aux mandataires individuels, le taux d’exécution est de 99 % en AE et CP, en légère progression par rapport à l’exercice 2022 (97 %). Enfin, les crédits finançant l’information et le soutien des tuteurs familiaux ont connu un taux d’exécution de 94 % en AE et de 95 % en CP.
 
-###### Tableau n° 9 : nombre de mesures prises en charge par les services mandataires et les mandataires individuels depuis 2019
-
 <!-- tableau id=p034-t315 pages=34 -->
-Tableau n° 9 :  nombre de mesures prises en charge par les services mandataires et les mandataires individuels depuis 2019
+- **Titre** : Tableau n° 9 :  nombre de mesures prises en charge par les services mandataires et les mandataires individuels depuis 2019
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- |
 | Service de protection juridique des majeurs | 383 303 | 379 736 | 384 355 | 388 777 | 396 959 |
 | Mandataires individuels | 88 754 | 92 411 | 97 955 | 101 982 | 106 175 |
-<!-- /tableau -->
 
-Source : DGCS
+- **Source** : DGCS
+<!-- /tableau -->
 
 Sur les cinq dernières années, le nombre de mesures ne cesse de progresser : + 3,56 % pour les services de protection juridique des majeurs et + 19,6 % pour les mandataires individuels. Actuellement 56 % des personnes protégées bénéficient d’une prestation liée au handicap (AAH, PCH ou pension d’invalidité) et 50 % ont plus de 60 ans dont 22 % plus de 75 ans.
 
@@ -881,10 +863,8 @@ Le schéma de fin de gestion a induit une minoration des crédits de - 20 M€ s
 
 Le taux d’exécution est de 94,6 % en AE et en CP. Cependant, compte tenu des différents mouvements de crédits effectués durant l’année et compte tenu de la LFG, le taux d’exécution de l’action est de 99 %.
 
-###### Tableau n° 10 : crédits de l’action 17 protection et accompagnement des enfants, des jeunes et des familles vulnérables (CP) en €.
-
 <!-- tableau id=p035-t553 pages=35-36 -->
-Tableau n° 10 :  crédits de l’action 17 protection et accompagnement des enfants, des jeunes et des familles vulnérables (CP) en €.
+- **Titre** : Tableau n° 10 :  crédits de l’action 17 protection et accompagnement des enfants, des jeunes et des familles vulnérables (CP) en €.
 
 |  | LFI | LFG | Exécution 2024 |
 | --- | --- | --- | --- |
@@ -956,18 +936,16 @@ Source : Cour des comptes
 
 Après une baisse des flux d’arrivée initiée en 2019, la tendance est repartie à la hausse depuis 2021. En gestion 2024, 61,9 M€ ont été versés à l’ASP en charge de la gestion de la contribution forfaitaire de l’Etat aux dépenses engagées par les départements au titre de la phase d’évaluation et mise à l’abri. Elle représente 99,5 % des crédits ouverts, tels que défini en schéma de fin de gestion.
 
-###### Tableau n° 11 : nombre d’évaluations et de mises à l’abri de mineurs non accompagnés
-
 <!-- tableau id=p037-t547 pages=37 -->
-Tableau n° 11 :  nombre d’évaluations et de mises à l’abri de mineurs non accompagnés
+- **Titre** : Tableau n° 11 :  nombre d’évaluations et de mises à l’abri de mineurs non accompagnés
 
 |  | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
 | Nombre d’évaluations remboursées au titre de l’année | 31 096 | 32 183 | 40 874 |
 | Nombre de mises à l’abri | 39 149 | 40 325 | 49 348 |
-<!-- /tableau -->
 
-Note : le département dispose d’un an à compter de la fin de chaque trimestre pour demander le remboursement de la contribution forfaitaire, les données relatives au dernier exercice ne sont donc pas exhaustives. Source : DGCS
+- **Note** : le département dispose d’un an à compter de la fin de chaque trimestre pour demander le remboursement de la contribution forfaitaire, les données relatives au dernier exercice ne sont donc pas exhaustives. Source : DGCS
+<!-- /tableau -->
 
 Si la budgétisation a été un peu supérieure à l’exécuté, elle l’a notamment été à cause d’un amendement parlementaire qui a augmenté de 32,3 M€ l’enveloppe des crédits dédiés au financement des mineurs non accompagnés qui était prévue en PLF 2024. Ainsi la budgétisation a gagné en pertinence après plusieurs exercices au cours desquels avaient été relevées des difficultés de prévision au regard de la forte variabilité des arrivées.
 
@@ -1029,10 +1007,8 @@ Les programmes 137 et 124 sont également mis à contribution dans le cadre du p
 
 Avec 202 M€ de crédits exécutés en AE et 198,9 M€ en CP, les taux d’exécution de l’action 23 en 2024 atteignent 98 % en AE et 97 % en CP par rapport à la LFI et 100 % des crédits disponibles après imputation des mesures d’économie. L’action 23 a, en effet, fait l’objet d’une mesure d’économie de - 5,3 M€ répartie sur les alliances locales (-2 M€), le plan adapté aux spécificités de l’Outre-Mer (- 1,5 M€), le fonds d’innovation pour la petite enfance (- 0,7 M€) et le Pass colo (- 1,1 M€).
 
-###### Tableau n° 12 : programmation et consommation des crédits de l’action 23 Pacte des solidarités
-
 <!-- tableau id=p039-t565 pages=39-40 -->
-Tableau n° 12 :  programmation et consommation des crédits de l’action 23 Pacte des solidarités
+- **Titre** : Tableau n° 12 :  programmation et consommation des crédits de l’action 23 Pacte des solidarités
 
 |  | LFI 2024 › AE | LFI 2024 › CP | Exécution 2024 › AE | Exécution 2024 › CP | Taux de consommation › AE | Taux de consommation › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1115,10 +1091,8 @@ L’aide alimentaire consiste en la mise à disposition de denrées aux personne
 
 - le programme Mieux manger pour tous (PMMPT) créé en LFI 2023 et doté de 70 M€ en 2024 (contre 60 M€ en AE/CP en 2023). Le volet national, ouvert aux associations dites « têtes de réseau », vise l'achat de denrées de qualité, plus durables et privilégiant les approvisionnements locaux. Le volet local, mis en œuvre par les services déconcentrés sur la base d'un appel à projets, a vocation à favoriser le développement d'alliances locales de solidarité alimentaire « producteurs-associations-collectivités » ou en améliorant la couverture des zones blanches, actuellement peu couvertes en aide alimentaire. Le PMMPT est une des actions du Pacte des solidarités initié en 2023 mais s’agissant d’aide alimentaire, son financement est inscrit sur l’action 14 du programme 304.
 
-###### Tableau n° 13 : les dépenses d’aide d’alimentaire en LFI /exécution en €
-
 <!-- tableau id=p042-t545 pages=42-43 -->
-Tableau n° 13 :  les dépenses d’aide d’alimentaire en LFI /exécution en €
+- **Titre** : Tableau n° 13 :  les dépenses d’aide d’alimentaire en LFI /exécution en €
 
 |  | LFI 2024 › AE | LFI 2024 › CP | Exécution 2024 › AE | Exécution 2024 › CP |
 | --- | --- | --- | --- | --- |
@@ -1251,17 +1225,15 @@ Depuis fin 2013, la croissance des effectifs de l’AAH est quasi exclusivement 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
 
-###### Tableau n° 14 : impacts de la déconjugalisation jusqu’en 2028
-
 <!-- tableau id=p048-t138 pages=48 -->
-Tableau n° 14 :  impacts de la déconjugalisation jusqu’en 2028
+- **Titre** : Tableau n° 14 :  impacts de la déconjugalisation jusqu’en 2028
 
 |  | 2024 | 2025 | 2026 | 2027 | 2028 |
 | --- | --- | --- | --- | --- | --- |
 | Dépenses totales annuelles liées à la déconjugalisation de l’AAH, exprimées en M € | 290 | 330 | 360 | 380 | 410 |
-<!-- /tableau -->
 
-Source : Note DANSE 2024-036 du 28 octobre 2024 ; Prévisions actualisées de dépenses de l’AAH à l’horizon 2028
+- **Source** : Note DANSE 2024-036 du 28 octobre 2024 ; Prévisions actualisées de dépenses de l’AAH à l’horizon 2028
+<!-- /tableau -->
 
 #### B - Une hausse de l’enveloppe consacrée à l’emploi
 
@@ -1514,18 +1486,16 @@ En hausse de 6,4 M€ par rapport à son montant de 2023 (615,38 M€ en AE/CP),
 
 Au total, les crédits alloués aux ARS, soit la somme des subventions pour charges de service public et des subventions pour charges d’investissement, s’élevaient à 630,2 M€ en LFI 2024 (contre 624,15 M€ en LFI 2023).
 
-###### Tableau n° 15 : crédits alloués aux ARS
-
 <!-- tableau id=p060-t540 pages=60 -->
-Tableau n° 15 : crédits alloués aux ARS
+- **Titre** : Tableau n° 15 : crédits alloués aux ARS
 
 | En M€ | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI | 594,8 | 590 | 562,1 | 594,2 | 593,1 | 624,15 | 630,2 |
 | Exécution | 584,1 | 567 | 574,9 | 592,7 | 582,8 | 612,9 | 609,1 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 Après retrait de la réserve de précaution65 (7,1 M€) et des mouvements certains (9,0 M€ transférés à la direction du numérique des ministères sociaux pour le financement annuel des
 
@@ -1543,10 +1513,8 @@ Le niveau de trésorerie des agences est estimé à 15 jours à fin 2024 contre 
 
 ###### 2 - Une hausse du plafond d’emplois du fait du renforcement des moyens dédiés aux missions d’autonomie et de sécurité sanitaire et aux jeux olympiques et paralympiques
 
-###### Tableau n° 16 : plafond et schéma d’emplois des ARS
-
 <!-- tableau id=p061-t390 pages=61 -->
-Tableau n° 16 : plafond et schéma d’emplois des ARS
+- **Titre** : Tableau n° 16 : plafond et schéma d’emplois des ARS
 
 | En ETPT | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1556,9 +1524,9 @@ Tableau n° 16 : plafond et schéma d’emplois des ARS
 | Corrections et transferts | 42 | - 14 |  | 101 | 134,5 | 16,5 |
 | Plafond d'emplois année n | 8 168 | 8 122 | 8 473 | 8 349 | 8 298 | 8 342 |
 | Exécution | 8 032 | 8 029 | 8 299 | 8 153 | 8 196 | - |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 La LFI 2024 a fixé le plafond d’emplois des ARS à 8 342 ETPT, soit une hausse de 44 ETPT par rapport à la LFI 2023 (8 298 ETPT). Cette augmentation traduit l’impact du schéma d’emploi des ARS pour renforcer les missions d’autonomie et de sécurité sanitaire des agences (+ 22,5 ETPT), le renforcement des missions de contrôle des ARS dans le champ du handicap
 
@@ -1739,10 +1707,8 @@ ANNEXES
 
 69
 
-##### Annexe n° 2 : la gestion 2024 des programmes de la mission Solidarité, insertion et égalité des chances
-
 <!-- tableau id=p069-t160 pages=69 -->
-Annexe n° 2 : la gestion 2024 des programmes de la mission Solidarité, insertion et égalité des chances
+- **Titre** : Annexe n° 2 : la gestion 2024 des programmes de la mission Solidarité, insertion et égalité des chances
 
 | En M€ LFI (a) LFR (b) dont ouvertures dont annulations Reports de crédits de -1 (c) dont hors FDC et ADP dont FDC et ADP FDC & ADP (hors reports) (d) Autres mouvements (e) Décrets de virements Décrets de transferts Décret d'avance Annulations Répartitions (art. 11 de la LOLF) art. 21 de la LOLF LFG (f) dont ouvertures dont annulations Solde des crédits ouverts et annulés (*) (a)+(b)+(c)+(d)+(e)+(f) Exécution (crédits consommés) | N° de programme ou de dotation : 124 | N° de programme ou de dotation : 124 | N° de programme ou de dotation : 137 AE CP 77,41 77,41 0,00 0,00 0,00 0,00 0,00 0,00 0,15 0,90 0,14 0,89 0,01 0,01 1,98 1,98 -7,03 -7,03 0,00 0,00 -0,02 -0,02 0,00 0,00 -7,01 -7,01 0,00 0,00 0,00 0,00 28,55 28,55 28,55 28,55 0,00 0,00 101,07 101,82 100,84 101,06 | N° de programme ou de dotation : 157 | N° de programme ou de dotation : 157 | N° de programme ou de dotation : 304 AE CP 14 283,90 14 285,06 0,00 0,00 0,00 0,00 0,00 0,00 55,83 87,20 54,04 85,41 1,79 1,79 0,36 0,36 -78,36 -77,36 -4,90 -3,90 -23,47 -23,47 0,00 0,00 -50,00 -50,00 0,00 0,00 0,00 0,00 58,74 56,53 60,43 58,23 -1,70 -1,70 14 320,46 14 351,79 14 312,79 14 323,26 | Total des programmes et dotations AE CP 31 001,00 31 098,89 0,00 0,00 0,00 0,00 0,00 0,00 84,46 127,44 67,68 104,95 16,78 22,49 22,49 22,49 -353,17 -350,63 0,00 0,00 -46,15 -43,62 0,00 0,00 -307,01 -307,01 0,00 0,00 0,00 0,00 228,75 203,33 247,79 245,58 -19,03 -42,26 30 983,54 31 101,52 30 959,57 31 030,87 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1758,10 +1724,8 @@ Source : LFI, infocentre Chorus
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
 
-##### Annexe n° 3 : le suivi des recommandations formulées au titre de l’exécution budgétaire 2023
-
 <!-- tableau id=p070-t161 pages=70 -->
-Annexe n° 3 : le suivi des recommandations formulées au titre de l’exécution budgétaire 2023
+- **Titre** : Annexe n° 3 : le suivi des recommandations formulées au titre de l’exécution budgétaire 2023
 
 | Recommandation formulée au sein de la note d’exécution budgétaire 2023 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- |

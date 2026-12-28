@@ -496,7 +496,7 @@ La mission s’étonne de ces écarts : il conviendra de rester attentif aux bil
 Décomposition de la hausse attendue des prestations
 
 <!-- tableau id=p021-t588 pages=21 -->
-de complémentaires santé en 2024
+- **Titre** : de complémentaires santé en 2024
 
 | Facteurs | Chiffrage bas | Chiffrage médian | Chiffrage haut |
 | --- | --- | --- | --- |
@@ -504,9 +504,9 @@ de complémentaires santé en 2024
 | › Dérive attendue de l’Ondam |  | 1,1 % |  |
 | ›› Mesures nouvelles pour les complémentaires santé | 1,9 % | 2,7 % | 3,6 % |
 | Total | 4,4 % | 5,4 % | 6,5 % |
-<!-- /tableau -->
 
-Source : Mission d’information, calcul sur la base de données de la Drees et des contributions écrites
+- **Source** : Mission d’information, calcul sur la base de données de la Drees et des contributions écrites
+<!-- /tableau -->
 
 <!-- p. 22 -->
 <!-- entete-page: - 22 - -->
@@ -1480,7 +1480,7 @@ Cette organisation contraste avec le choix fait par d’autres pays, illustré d
 <!-- entete-page: - 64 - -->
 
 <!-- tableau id=p064-t125 pages=64 -->
-Paniers de soins pris en charge par l’AMO dans les principaux pays européens
+- **Titre** : Paniers de soins pris en charge par l’AMO dans les principaux pays européens
 
 |  | France | Allemagne | Suisse | Pays-Bas | Espagne | Royaume- Uni |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1649,7 +1649,7 @@ L’application du tiers payant diffère substantiellement selon le type de soin
 La pratique du tiers payant par les professionnels de santé
 
 <!-- tableau id=p070-t424 pages=70 -->
-(2e trimestre 2022)
+- **Titre** : (2e trimestre 2022)
 
 | Taux de tiers payant par catégorie de professionnels de santé (en volume d’actes) | Ensemble des patients (% tiers payant intégral |
 | --- | --- |
@@ -1665,9 +1665,9 @@ La pratique du tiers payant par les professionnels de santé
 | › Total médecins (omnipraticiens et spécialistes) | 44,9 % |
 | ›› Dentistes | 18,4 % |
 | TOTAL | 89,8 % |
-<!-- /tableau -->
 
-Source : DSS, La complémentaire santé solidaire, rapport annuel 2023
+- **Source** : DSS, La complémentaire santé solidaire, rapport annuel 2023
+<!-- /tableau -->
 
 [^1]: 1 Article L. 861-3 du code de la sécurité sociale. 2 Article L. 251-2 du code de la sécurité sociale. 3 Article L. 432-1 du code de la sécurité sociale. 4 Article L. 162-21-1 du code de la sécurité sociale. 5 Article L. 162-4-5 du code de la sécurité sociale. 6 Article L. 162-1-21 du code de la sécurité sociale.
 
@@ -2340,7 +2340,7 @@ Toute personne travaillant ou, lorsqu’elle n’exerce pas d’activité profes
 Ces plafonds sont majorés de 50 % au titre du deuxième membre du foyer, de 30 % au titre du troisième et du quatrième membre et de 40 % par membre supplémentaire à compter du cinquième5. Ils font également l’objet d’une majoration de 11,3 % en Guadeloupe, en Guyane, en Martinique, à La Réunion, à Saint-Barthélemy et à Saint-Martin6.
 
 <!-- tableau id=p100-t500 pages=100 -->
-Plafonds de ressources applicables à la C2S dans l’Hexagone
+- **Titre** : Plafonds de ressources applicables à la C2S dans l’Hexagone
 
 | Nombre de personnes composant le foyer | C2S gratuite › Plafond annuel | C2S gratuite › Plafond mensuel | C2S avec participation › Plafond annuel | C2S avec participation › Plafond mensuel |
 | --- | --- | --- | --- | --- |
@@ -2349,9 +2349,9 @@ Plafonds de ressources applicables à la C2S dans l’Hexagone
 | › 3 | 18 298 € | 1 525 € | 24 703 € | 2 059 € |
 | › 4 | 21 348 € | 1 779 € | 28 820 € | 2 402 € |
 | › Par personne supplémentaire | \+ 4 066 € | \+ 339 € | \+ 5 490 € | \+ 458 € |
-<!-- /tableau -->
 
-Source : Articles L. 861-1, D. 861-1 et R. 861-3 du code de la sécurité sociale ; arrêté du 26 mars 2024 fixant le montant du plafond de ressources de la protection complémentaire en matière de santé, article 1er
+- **Source** : Articles L. 861-1, D. 861-1 et R. 861-3 du code de la sécurité sociale ; arrêté du 26 mars 2024 fixant le montant du plafond de ressources de la protection complémentaire en matière de santé, article 1er
+<!-- /tableau -->
 
 [^1]: 1 Loi n° 2018-1203 du 22 décembre 2018 de financement de la sécurité sociale pour 2019, article 52. 2 Arrêté du 26 mars 2024 fixant le montant du plafond de ressources de la protection complémentaire en matière de santé, article 1er. 3 Arrêté du 21 juin 2019 fixant les montants de la participation financière à la protection complémentaire en matière de santé et la majoration application aux organismes complémentaires au titre des frais de gestion, article 1er. 4 Article L. 861-1 du code de la sécurité sociale. 5 Article R. 861-3 du code de la sécurité sociale. 6 Article D. 861-1 du code de la sécurité sociale.
 
@@ -2361,7 +2361,7 @@ Source : Articles L. 861-1, D. 861-1 et R. 861-3 du code de la sécurité social
 Les tarifs de la C2S avec participation sont compris, selon l’âge du bénéficiaire, entre 8 et 30 euros par mois – les contributions financières étant minorées pour les ressortissants du régime local d’Alsace-Moselle, afin de tenir compte des spécificités des taux de remboursement de celui-ci.
 
 <!-- tableau id=p101-t196 pages=101 -->
-Tarif de la C2S avec participation par assuré couvert
+- **Titre** : Tarif de la C2S avec participation par assuré couvert
 
 | Âge au 1er janvier de l’année d’attribution de la C2S | Hexagone et outre-mer › Montant mensuel | Hexagone et outre-mer › Montant annuel | Alsace-Moselle › Montant mensuel | Alsace-Moselle › Montant annuel |
 | --- | --- | --- | --- | --- |
@@ -2370,9 +2370,9 @@ Tarif de la C2S avec participation par assuré couvert
 | › 50 à 59 ans | 21 € | 252 € | 7,30 € | 87,60 € |
 | › 60 à 69 ans | 25 € | 300 € | 8,70 € | 104,40 € |
 | 70 ans et plus | 30 € | 360 € | 10,50 € | 126 € |
-<!-- /tableau -->
 
-Source : Arrêté du 21 juin 2019 fixant les montants de la participation financière à la protection complémentaire en matière de santé et la majoration application aux organismes complémentaires au titre des frais de gestion, articles 1er et 2
+- **Source** : Arrêté du 21 juin 2019 fixant les montants de la participation financière à la protection complémentaire en matière de santé et la majoration application aux organismes complémentaires au titre des frais de gestion, articles 1er et 2
+<!-- /tableau -->
 
 Le droit à la C2S est ouvert pour une durée d’un an1. Elle doit donc être renouvelée chaque année, la demande de renouvellement devant intervenir entre 4 et 2 mois avant l’expiration du droit en cours2.
 
@@ -2585,7 +2585,7 @@ Une enquête conduite par la direction de la sécurité sociale montre une augme
 <!-- entete-page: - 109 - -->
 
 <!-- tableau id=p109-t119 pages=109 -->
-Tarif des contrats de sortie de la C2S
+- **Titre** : Tarif des contrats de sortie de la C2S
 
 | Âge au 1er janvier de l’année | Hexagone et outre-mer › Montant mensuel | Hexagone et outre-mer › Montant annuel | Alsace-Moselle › Montant mensuel | Alsace-Moselle › Montant annuel |
 | --- | --- | --- | --- | --- |
@@ -2594,9 +2594,9 @@ Tarif des contrats de sortie de la C2S
 | › 50 à 59 ans | 42 € | 504 € | 14,60 € | 175,20 € |
 | › 60 à 69 ans | 50 € | 600 € | 17,40 € | 208,80 € |
 | 70 ans et plus | 60 € | 720 € | 21 € | 252 € |
-<!-- /tableau -->
 
-Source : Arrêté du 27 décembre 2019 fixant les montants maximaux des tarifs des contrats proposés aux personnes dont le droit à la protection complémentaire en matière de santé arrivé à expiration, articles 1er et 2
+- **Source** : Arrêté du 27 décembre 2019 fixant les montants maximaux des tarifs des contrats proposés aux personnes dont le droit à la protection complémentaire en matière de santé arrivé à expiration, articles 1er et 2
+<!-- /tableau -->
 
 De fait, les contrats de sortie coûtent le double des contrats de C2S payante1 : l’effet de seuil est donc non négligeable, tant en sortie de C2S gratuite qu’en sortie de C2S avec contribution.
 
@@ -2833,16 +2833,16 @@ En Allemagne, où les caisses d’AMO peuvent décider d’une cotisation suppl�
 des recettes du Fonds de santé et des dépenses de l’Office fédéral
 
 <!-- tableau id=p119-t450 pages=119 -->
-de la sécurité sociale depuis 2016
+- **Titre** : de la sécurité sociale depuis 2016
 
 | Année | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux moyen supplémentaire des caisses d’AMO | \+ 1,08 % | \+ 1,11 % | \+ 1,08 % | \+ 0,99 % | \+ 1,00 % | \+ 1,28 % | \+ 1,3 % | \+ 1,6 % | \+ 1,7 % |
 | › Recettes du Fonds de santé (en Mds d’€) | 219,6 | 229,6 | 238,2 | 246,4 | 264,3 | 293,4 | 311,3 | - | - |
 | › Dépenses de l’Office fédéral de la sécurité sociale (en Mds d’€) | 218,1 | 225,6 | 234,4 | 247,3 | 257,4 | 272,0 | 286,7 | 299,9 | - |
-<!-- /tableau -->
 
-Source : Ambassade de France en Allemagne
+- **Source** : Ambassade de France en Allemagne
+<!-- /tableau -->
 
 [^1]: 1 Source : compte rendu de l’audition des associations de consommateurs, 27 mars 2024.
 
@@ -3259,7 +3259,7 @@ Pour le seul exercice libéral, les avenants aux conventions conclues engagent d
 Impact des revalorisations conventionnelles sur les prestations à verser
 
 <!-- tableau id=p139-t444 pages=139 -->
-par les complémentaires santé
+- **Titre** : par les complémentaires santé
 
 | Revalorisation | Chiffrage approximatif par la mission après montée en charge |
 | --- | --- |
@@ -3272,9 +3272,9 @@ par les complémentaires santé
 | › Convention des masseurs-kinésithérapeutes | 100 millions d’euros |
 | ›› Conventions avec les autres professionnels de santé | 15 millions d’euros |
 | Total mesures conventionnelles nouvelles 2023 et 2024 | 858 millions d’euros |
-<!-- /tableau -->
 
-Source : Mission d’information sur la base des contributions écrites reçues et des données Drees
+- **Source** : Mission d’information sur la base des contributions écrites reçues et des données Drees
+<!-- /tableau -->
 
 [^1]: 1 Voir infra.
 
@@ -3716,15 +3716,15 @@ Il est toutefois remarquable que les chiffres de l’Unocam pour 2021 s’éloig
 Dépenses des Ocam par secteur du 100 % santé en 2021 et 2022
 
 <!-- tableau id=p160-t224 pages=160 -->
-selon la Drees
+- **Titre** : selon la Drees
 
 |  | Audiologie | Optique | Dentaire | Total |
 | --- | --- | --- | --- | --- |
 | 2021 | 750 | 5 095 | 4 268 | 10 113 |
 | 2022 | 829 | 4 807 | 3 997 | 9 633 |
-<!-- /tableau -->
 
-Source : Drees
+- **Source** : Drees
+<!-- /tableau -->
 
 Si les hausses de dépenses se sont donc concrétisées en audiologie, avec un doublement des prestations AMC, et en dentaire, toutes deux ont largement excédé les prévisions. Quant au secteur de l’optique, il n’a finalement pour ainsi dire pas été pourvoyeur d’économies pour l’AMC, avec une diminution des prestations de seulement 40 millions d’euros en deux ans.
 
@@ -4482,7 +4482,7 @@ Les dépenses nouvelles pour les Ocam retracées par la mission découlent des t
 Impact estimé des mesures nouvelles sur les prestations
 
 <!-- tableau id=p195-t132 pages=195 -->
-des complémentaires santé en 2024
+- **Titre** : des complémentaires santé en 2024
 
 | Mesures nouvelles | Chiffrage bas | Chiffrage médian | Chiffrage haut |
 | --- | --- | --- | --- |
@@ -4495,9 +4495,9 @@ des complémentaires santé en 2024
 | ›››› Transfert de charges des soins dentaires | 350 M€ | 394 M€ | 500 M€ |
 | ›› Total mesures nouvelles dépensières pour 2024 | 645 M€ | 934 M€ | 1 250 M€ |
 | ››› En % des cotisations | 1,9 % | 2,7 % | 3,6 % |
-<!-- /tableau -->
 
-Source : Mission d’information, calcul sur la base de données de la Drees et des contributions écrites transmises à la mission, notamment celles des fédérations de complémentaires santé
+- **Source** : Mission d’information, calcul sur la base de données de la Drees et des contributions écrites transmises à la mission, notamment celles des fédérations de complémentaires santé
+<!-- /tableau -->
 
 Ces chiffres n’intègrent que les mesures nouvelles en dépenses. Moins scrutées, les mesures nouvelles d’économies et de régulation affectant les complémentaires santé, que les pouvoirs publics s’efforcent d’inscrire dans la loi ou dans les conventions, ne font pas l’objet d’un chiffrage spécifique. L’effet de ces mesures est donc intégré dans la composante « Ondam » de la décomposition présentée supra – ce qui revient à faire l’hypothèse forte que les économies générées affectent les Ocam et l’AMO selon les mêmes proportions.
 
@@ -4511,7 +4511,7 @@ La mission peut donc expliquer, à l’aune des évolutions tendancielles et des
 Décomposition de la hausse attendue des prestations de
 
 <!-- tableau id=p196-t132 pages=196 -->
-complémentaires santé en 2024
+- **Titre** : complémentaires santé en 2024
 
 | Facteurs | Chiffrage bas | Chiffrage médian | Chiffrage haut |
 | --- | --- | --- | --- |
@@ -4519,9 +4519,9 @@ complémentaires santé en 2024
 | › Dérive attendue de l’Ondam |  | 1,1% |  |
 | ›› Mesures nouvelles pour les complémentaires santé | 1,9% | 2,7% | 3,6% |
 | Total | 4,4% | 5,4% | 6,5% |
-<!-- /tableau -->
 
-Source : Mission d’information, calcul sur la base de données de la Drees et des contributions écrites
+- **Source** : Mission d’information, calcul sur la base de données de la Drees et des contributions écrites
+<!-- /tableau -->
 
 Ces montants sont nettement inférieurs à ceux communiqués par les complémentaires santé. Une partie de l’écart est explicable du fait d’un possible effet de rattrapage lié à l’insuffisante prise en compte des mesures dépensières pour 2023 et à une sous-tarification des cotisations pour cette année-là.
 

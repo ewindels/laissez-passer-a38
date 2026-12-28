@@ -42,12 +42,10 @@ Dès lors, en l’absence de révision des prévisions macroéconomiques sur les
 [^13]: 13 MARS 2023
 
 <!-- p. 2 -->
-<!-- pied-page: 2 -->
 
-##### Tableau d’équilibre des régimes obligatoires de base de sécurité sociale et du Fonds de solidarité vieillesse pour l’année 2023
-
-<!-- tableau id=p002-t099 pages=2 unite="(en milliards d’euros)" -->
-Tableau d’équilibre des régimes obligatoires de base de sécurité sociale et du Fonds de solidarité vieillesse pour l’année 2023
+<!-- tableau id=p002-t099 pages=2 -->
+- **Titre** : Tableau d’équilibre des régimes obligatoires de base de sécurité sociale et du Fonds de solidarité vieillesse pour l’année 2023
+- **Unité** : (en milliards d’euros)
 
 |  | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
@@ -58,9 +56,9 @@ Tableau d’équilibre des régimes obligatoires de base de sécurité sociale e
 | Autonomie | 36,3 | 37,5 | - 1,3 |
 | Toutes branches (hors transferts entre branches) | 593,2 | 602,1 | - 8,8 |
 | Toutes branches (hors transferts entre branches) y compris Fonds de solidarité vieillesse | 594,9 | 602,4 | - 7,5 |
-<!-- /tableau -->
 
-Source : Projet de loi de financement rectificative de la sécurité sociale pour 2023
+- **Source** : Projet de loi de financement rectificative de la sécurité sociale pour 2023
+<!-- /tableau -->
 
 De même, la trajectoire quadriennale des comptes de la sécurité sociale, qui figure en annexe A du présent PLFRSS, n’affiche que de légères variations par rapport à la loi de financement initiale. Ainsi, le solde prévu en 2026 pour l’ensemble des régimes obligatoires de base de sécurité sociale (Robss) et le Fonds de solidarité vieillesse (FSV) s’établit à - 12,3 milliards d’euros, au lieu de 11,6 milliards d’euros à l’automne. Encore faut-il noter que les effets de l’augmentation de l’Ondam 2023 de 750 millions d’euros proposée par le Gouvernement à l’Assemblée nationale n’ont pas été intégrés dans ces chiffres, les députés n’étant pas parvenus à l’examen du présent article.
 
@@ -73,7 +71,6 @@ La commission partage cet objectif, non par dogmatisme financier mais parce que 
 Comme le montre le graphique suivant, l’examen tronqué de ce texte par l’Assemblée nationale en première lecture rend incertaine l’atteinte de cet objectif, compte tenu des amendements déposés ou acceptés par le Gouvernement à l’occasion de cette lecture.
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 ##### Solde prévisionnel du système de retraite en 2030 avant et après mesures du présent PLFRSS
 
@@ -100,12 +97,9 @@ Cela souligne l’étroitesse des marges de manœuvre pour adopter de nouvelles 
 - de reporter de deux ans l’âge de départ en retraite au titre de la catégorie super-active de façon à atteindre 54 ans à compter de la génération 1978.
 
 <!-- p. 4 -->
-<!-- pied-page: 4 -->
-
-##### Calendrier de montée en charge du relèvement de l’âge d’ouverture des droits de droit commun
 
 <!-- tableau id=p004-t087 pages=4 -->
-Calendrier de montée en charge du relèvement de l’âge d’ouverture des droits de droit commun
+- **Titre** : Calendrier de montée en charge du relèvement de l’âge d’ouverture des droits de droit commun
 
 |  | Âge d’ouverture des droits | Âge d’ouverture des droits |
 | --- | --- | --- |
@@ -127,10 +121,8 @@ Toutefois, la durée de services à la justification de laquelle est conditionn�
 
 D’autre part, conformément aux préconisations formulées de longue date par le Sénat, le Gouvernement propose d’accélérer l’allongement de la durée d’assurance requise pour l’obtention du taux plein, voté en 2014, de façon à atteindre 43 annuités à compter de la génération 1965 au lieu de la génération 1973.
 
-##### Calendrier de montée en charge de l’allongement de la durée d’assurance requise pour l’obtention du taux plein
-
 <!-- tableau id=p004-t540 pages=4-5 -->
-Calendrier de montée en charge de l’allongement de la durée d’assurance requise pour l’obtention du taux plein
+- **Titre** : Calendrier de montée en charge de l’allongement de la durée d’assurance requise pour l’obtention du taux plein
 
 |  | Durée d’assurance requise | Durée d’assurance requise |
 | --- | --- | --- |
@@ -152,7 +144,6 @@ Calendrier de montée en charge de l’allongement de la durée d’assurance re
 <!-- /tableau -->
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 En tout état de cause, contrairement à la réforme des retraites de 2010, le PLFRSS pour 2023 ne reculerait pas l’âge d’annulation de la décote, qui resterait fixé à 67 ans.
 
@@ -171,7 +162,6 @@ Plusieurs autres mesures seraient également mises en œuvre dans la fonction pu
 - la possibilité, pour les enseignants atteignant la limite d’âge qui leur est applicable en cours d’année scolaire, de partir en retraite sans attendre la fin de l’année scolaire.
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 #### D. UNE DÉCISION TROP TARDIVE POUR RAMENER LE SYSTÈME DE RETRAITE À L’ÉQUILIBRE À MOYEN TERME
 
@@ -188,7 +178,6 @@ Les rapporteurs relèvent toutefois que les projections financières du Gouverne
 Néanmoins, la réforme devrait entraîner une augmentation du produit des cotisations sociales autres que les cotisations de retraite et des recettes fiscales de l’ordre de 15 milliards d’euros au terme de sa montée en charge. Les rapporteurs jugent souhaitable que ces ressources soient affectées prioritairement à la consolidation de l’équilibre du système de retraite.
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 ### 3. LA JUSTICE DU SYSTÈME DE RETRAITE DOIT ÊTRE GARANTIE
 
@@ -217,7 +206,6 @@ Après plusieurs années de sous-indexation des pensions, le Gouvernement est co
 ##### Distribution de la pension mensuelle brute de droit direct (y compris majoration pour trois enfants ou plus) des retraités résidant en France, fin 2016
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 L’article 10 prévoit donc, pour les pensions de retraite prenant effet à compter du 1er septembre 2023, une revalorisation du montant du minimum contributif (MiCo) de base des régimes alignés (conditionné au bénéfice du taux plein) à hauteur de 25 euros et du MiCo majoré (conditionné à la justification d’au moins 120 trimestres cotisés) à hauteur de 75 euros, de façon à atteindre une pension brute globale égale à 85 % du Smic net, soit 1 193 euros à cette date, pour une carrière complète cotisée au niveau du Smic. Ces montants seront réduits au prorata de la durée d’assurance accomplie par l’assuré par rapport à la durée requise pour l’obtention du taux plein.
 
@@ -238,7 +226,6 @@ En parallèle, le seuil de récupération sur succession des sommes versées au 
 Enfin, les critères d’éligibilité à certains dispositifs et minima de pension du régime des non-salariés agricoles, notamment le complément différentiel de points de retraite complémentaire (CDRCO), qui garantit une pension égale à 85 % du Smic pour une carrière complète accomplie en qualité de chef d’exploitation ou d’entreprise agricole, seraient assouplies. La condition de durée d’assurance requise pour l’obtention du taux plein serait remplacée par une condition de bénéfice du taux plein, ce qui en ouvrirait l’accès aux assurés bénéficiant du taux plein autrement que par la durée d’assurance, notamment les assurés partis en retraite au titre de l’invalidité, de l’inaptitude au travail, de l’incapacité permanente, du handicap ou de la pénibilité, ceux qui ont liquidé leur pension après avoir atteint l’âge d’annulation de la décote et les bénéficiaires de l’allocation aux adultes handicapés (AAH).
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 En sus de ces mesures, la commission propose d’étendre aux professionnels libéraux le bénéfice de la majoration de 10 % du montant de la pension des parents de trois enfants.
 
@@ -271,7 +258,6 @@ En outre, les trimestres validés au titre de l’AVPF et de l’AVA seraient d�
 Ces dispositions représenteraient un coût de 600 millions d’euros à l’horizon 2030.
 
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
 
 # Il est nécessaire de récompenser les difficultés professionnelles subies par les mères de famille du fait de l’éducation des enfants.
 
@@ -302,7 +288,6 @@ En outre, le seuil d’exposition aux facteurs de risques professionnels permett
 La commission propose de maintenir à 60 ans l’âge minimum de départ en retraite anticipée pour incapacité permanente en inscrivant cette condition d’âge dans la loi.
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 #### B. LES DISPOSITIFS DE PRÉVENTION ET DE COMPENSATION DE LA PÉNIBILITÉ SERAIENT AMÉLIORÉS
 
@@ -321,7 +306,6 @@ L’article 9 introduit par ailleurs des dispositifs dédiés à la prévention 
 Les manutentions manuelles sont à l’origine de 50 % des accidents du travail et les troubles musculo-squelettiques (TMS) représentent la grande majorité des maladies professionnelles. Constatant toutefois une prise en compte à géométrie variable des facteurs de risques professionnels, la commission propose de prendre en compte les agents chimiques dangereux, également exclus du C2P en 2017, dans le cadre des dispositifs créés par cet article.
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
 
 La commission a adopté un amendement visant à imposer aux branches professionnelles une négociation périodique en vue d’établir les listes de métiers particulièrement exposés sur lesquelles se baseront les orientations du FIPU. Elle a également entendu préciser le mode de fonctionnement du fonds afin que ses interventions ne contournent pas les acteurs de la prévention.
 
@@ -350,7 +334,6 @@ L’article 11 prévoit l’assimilation rétroactive à des trimestres cotisés
 Si le taux d’emploi des 55-64 ans a fortement progressé depuis le début des années 2000, de 37,7 % en 2003 à 56,1 % en 2021, il demeure relativement faible comparativement à celui observé dans les pays européens. En France, la forte diminution du taux d’emploi après 60 ans s’explique par les règles actuelles de l’assurance vieillesse ainsi que par de nombreux freins au maintien en emploi et au recrutement de seniors : réticences des entreprises, offre de formation professionnelle insuffisamment adaptée, plus faible mobilité géographique, etc. Dès lors, la sortie de l’emploi d’un salarié de plus de 50 ans est souvent définitive, exposant les seniors qui perdent leur emploi au chômage et à la précarité.
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 Taux d’emploi des 55-64 ans en France en 2020
 
@@ -373,7 +356,6 @@ Pour favoriser le recrutement de salariés seniors, la commission souhaite égal
 # Le « contrat de fin de carrière », CDI ouvert aux salariés d’au moins 60 ans, incitera au recrutement de seniors et les maintiendra en emploi jusqu’à l’obtention d’une retraite à taux plein.
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 Afin d’inciter les employeurs à maintenir les seniors en emploi, la commission a approuvé l’article 2 bis qui harmonise à 30 % le taux de la contribution assise sur les indemnités de mise à la retraite d’un salarié à l’initiative de l’employeur et sur celles versées à l’occasion d’une rupture conventionnelle. Il n’était pas justifié que, du point de vue du régime social, la rupture conventionnelle soit plus avantageuse que la mise à la retraite du salarié.
 
@@ -402,7 +384,6 @@ Dans le but d’assurer l’attractivité du dispositif, la commission a adopté
 [^1]: 1 Pour cumuler intégralement sa pension et ses revenus d’activité, l’assuré doit avoir liquidé ses pensions de retraite personnelles auprès de la totalité des régimes obligatoires de base et complémentaires dont il a relevé et doit avoir atteint l’âge légal de départ en retraite et justifier de la durée d’assurance requise pour l’obtention du taux plein, soit avoir atteint l’âge d’annulation de la décote.
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 ##### Effectifs de retraités en situation de cumul d’une activité avec la retraite de 2014 à 2020
 
@@ -419,7 +400,6 @@ Les principaux amendements des rapporteurs, adoptés par la commission, permette
 -aux salariés de plus de 60 ans de conclure un contrat à durée indéterminée de fin de carrière exonéré de cotisations famille, afin de soutenir l’emploi des seniors et de réduire pour l’employeur le différentiel de coût lié à une expérience plus importante.
 
 <!-- p. 16 -->
-<!-- pied-page: 16 -->
 
 ## EN SÉANCE
 
@@ -460,7 +440,6 @@ Afin de lutter contre la fraude et de conforter le pacte social :
 Le Sénat a adopté le projet de loi ainsi modifié.
 
 <!-- p. 17 -->
-<!-- pied-page: Commission des affaires sociales ✉ contact.sociales@senat.fr -->
 
 Catherine Deroche Sénatrice (LR) de Maine-et-Loire
 

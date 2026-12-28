@@ -379,10 +379,8 @@ La mission EDMD porte des politiques publiques variées dans les domaines de tra
 
 ###### Tableau n° 1 : Évolution des crédits initiaux à périmètre courant
 
-###### et à périmètre constant
-
 <!-- tableau id=p020-t401 pages=20 -->
-et à périmètre constant
+- **Titre** : et à périmètre constant
 
 | (en M€) | Autorisations d’engagements › LFI 2017 | Autorisations d’engagements › LFI 2016 | Autorisations d’engagements › évol. périmètre courant | Autorisations d’engagements › évol. périmètre constant | Crédits de paiement › LFI 2017 | Crédits de paiement › LFI 2016 | Crédits de paiement › évol. périmètre courant | Crédits de paiement › évol. périmètre constant |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -401,9 +399,9 @@ et à périmètre constant
 | Total Mission | 9 562,22 | 9 182,35 | 4,14% | -0,49% | 9 619,76 | 9 163,96 | 4,97% | 0,30% |
 | dont HT2 | 7 515.96 | 7 196.87 | 4,43% | - 0,99% | 7 573,49 | 7 178.48 | 5,50% | 0,01% |
 | dont T2 | 2 046,26 | 1 985,48 | 3,06% | 1,38% | 2 046,26 | 1 985,48 | 3,06% | 1,38% |
-<!-- /tableau -->
 
-Source : Cour des comptes - les retraitements effectués pour disposer d’une structure constante ont consisté à retraiter les montants de la LFI 2016 au format 2017, en tenant compte de la mesure de périmètre et des transferts observés en LFI 2017.
+- **Source** : Cour des comptes - les retraitements effectués pour disposer d’une structure constante ont consisté à retraiter les montants de la LFI 2016 au format 2017, en tenant compte de la mesure de périmètre et des transferts observés en LFI 2017.
+<!-- /tableau -->
 
 <!-- p. 21 -->
 <!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 21 -->
@@ -500,10 +498,8 @@ Au final, le montant total des crédits mis en réserve pour la mission s’éta
 
 ###### Tableau n° 2 : Taux de mise en réserve initiale et de surgel par
 
-###### rapport aux crédits de LFI (2013-2017)
-
 <!-- tableau id=p027-t460 pages=27 -->
-rapport aux crédits de LFI (2013-2017)
+- **Titre** : rapport aux crédits de LFI (2013-2017)
 
 |  | AE hors titre 2 | CP hors titre 2 | Titre 2 (AE-CP) |
 | --- | --- | --- | --- |
@@ -512,9 +508,9 @@ rapport aux crédits de LFI (2013-2017)
 | › 2015 | 7,77% | 7,74% | 0,72% |
 | › 2014 | 7,70% | 7,52% | 0,86% |
 | 2013 | 9,52% | 9,17% | 0,96% |
-<!-- /tableau -->
 
-Source : Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 Rapporté à l’ensemble des crédits ouverts durant l’exercice, le montant total des mises en réserve s’est élevé à 6,54% des crédits ouverts en AE et 6,94% des crédits ouverts en CP.
 
@@ -615,10 +611,8 @@ Au total, les crédits annulés en gestion14 (décrets d’avance, d’annulatio
 
 ###### Tableau n° 3 : Volume et taux d’annulations de gestion par
 
-###### programmes en 2017
-
 <!-- tableau id=p034-t211 pages=34 -->
-programmes en 2017
+- **Titre** : programmes en 2017
 
 |  | Annulations de gestion HT2 (en M€) | Annulations de gestion HT2 (en M€) › AE | Annulations de gestion HT2 (en M€) › CP | Taux d’annulation HT2 /LFI | Taux d’annulation HT2 /LFI › AE | Taux d’annulation HT2 /LFI › CP | Taux d’annulation › /Crédits ouverts › HT2 › AE | Taux d’annulation › /Crédits ouverts › HT2 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -633,9 +627,9 @@ programmes en 2017
 | Total 2017 |  | 432,41 | 433,61 |  | 5,75% | 5,73% | 4,27% | 4,57% |
 | P.m. 2016 |  | 382,85 | 361,14 |  | 4,2% | 3,9% | 2,9% | 3,1% |
 | P.m. 2015 |  | 463,64 | 439,16 |  | 8,0% | 8,4% | 5,6% | 6,0% |
-<!-- /tableau -->
 
-Source : Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 Si pour l’ensemble de la mission, le montant de ces annulations est en apparence inférieur au montant des crédits placés initialement en réserve de précaution (557,09 M€ en AE et 561,69 M€ en CP), ce résultat masque en réalité des situations très variées. En effet, le programme 345 ne supporte que 1,13 M€ d’annulation en CP pour 203,6 M€ placés en réserve de précaution). Pour les autres programmes de la mission, les annulations ont toutes été supérieures à la mise en réserve initiale.
 
@@ -663,10 +657,8 @@ Le taux de consommation des CP du programme 181 procède essentiellement d’un 
 
 ##### 1.3.2 Une exécution inférieure de 1,1 Md€ à l’annuité 2017 de la LPFP à périmètre 2017
 
-###### Tableau n° 4 : Comparaison LPFP – Exécution 2017
-
 <!-- tableau id=p036-t241 pages=36 -->
-Tableau n° 4 : Comparaison LPFP – Exécution 2017
+- **Titre** : Tableau n° 4 : Comparaison LPFP – Exécution 2017
 
 | En CP (M€) | Total mission › 2017 |
 | --- | --- |
@@ -679,9 +671,9 @@ Tableau n° 4 : Comparaison LPFP – Exécution 2017
 | Contribution de la mission au CAS pensions (e) | 890,67 |
 | Exécution 2017 hors fonds de concours et pensions (II = c-d-e) | 9 306,70 |
 | Écart Exécution-LPFP (III=I-II) | 1 100,45 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données Chorus et ministère. Hors redéploiements PIA sur le programme 181.
+- **Source** : Cour des comptes, d’après données Chorus et ministère. Hors redéploiements PIA sur le programme 181.
+<!-- /tableau -->
 
 ##### 1.3.3 Moins de la moitié des politiques publiques de la mission, financées par des crédits budgétaires
 
@@ -728,10 +720,8 @@ Au total, le montant des charges à payer de la mission au titre de 2017 s’él
 
 ###### Tableau n° 5 : Montant des charges à payer (automatiques,
 
-###### complémentaires et supplémentaires) 2016 -2017
-
 <!-- tableau id=p038-t296 pages=38 -->
-complémentaires et supplémentaires) 2016 -2017
+- **Titre** : complémentaires et supplémentaires) 2016 -2017
 
 | En M€ | 2016 › CAP auto. | 2016 › CAP compl. +suppl. | 2016 › Total des CAP | 2017 › CAP auto. | 2017 › CAP compl. +suppl. | 2017 › Total des CAP | % des CAP 2017 | Évol. › 2016-2017 en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -744,9 +734,9 @@ complémentaires et supplémentaires) 2016 -2017
 | P 217 | 5,46 | 39,16 | 44,61 | 11,09 | 31,47 | 42,56 | 4,73% | -4,6% |
 | P 345 | - | 675,56 | 675,56 | 0,08 | 644,09 | 644,17 | 71,61% | -4,6% |
 | Total mission | 135,31 | 781,08 | 916,40 | 174,73 | 724,80 | 899,53 | 100% | -1,8% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après DCM.
+- **Source** : Cour des comptes, d’après DCM.
+<!-- /tableau -->
 
 À ces 899,53 M€, s’ajoutent des factures comptabilisées qui n’ont pas été décaissées avant la fin de gestion18. Elles représentent pour 2017, 152,53 M€ (dont 148,6 M€ pour le programme 203). Au total, les dépenses obligatoires de la mission représentent 1 052,06 M€.
 
@@ -755,10 +745,8 @@ Source : Cour des comptes, d’après DCM.
 <!-- p. 39 -->
 <!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 39 -->
 
-###### Tableau n° 6 : Dépenses obligatoires par programme en 2017
-
 <!-- tableau id=p039-t209 pages=39 -->
-Tableau n° 6 :  Dépenses obligatoires par programme en 2017
+- **Titre** : Tableau n° 6 :  Dépenses obligatoires par programme en 2017
 
 | Programme | CAP 2017 (M€) | Factures comptabilisées hors CAP (M€) | Dépenses obligatoires (M€) |
 | --- | --- | --- | --- |
@@ -771,9 +759,9 @@ Tableau n° 6 :  Dépenses obligatoires par programme en 2017
 | 217 | 42,56 | 0,50 | 43,06 |
 | 345 | 644,17 | 0,00 | 644,17 |
 | Total mission | 899,53 | 152,53 | 1 052,06 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après AIFE.
+- **Source** : Cour des comptes, d’après AIFE.
+<!-- /tableau -->
 
 À l’exclusion du programme 345 dont le montant des dépenses obligatoires est inhérent au dispositif mis en place, le ministère attribue ce montant essentiellement à des arbitrages de fin de gestion jugés peu soutenables.
 
@@ -786,10 +774,8 @@ En fin de gestion 2017, les restes à payer (RAP)19 atteignent 5,56 Md€ contre
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
 
-###### Tableau n° 7 : Évolution du montant des restes à payer
-
 <!-- tableau id=p040-t199 pages=40 -->
-Tableau n° 7 : Évolution du montant des restes à payer
+- **Titre** : Tableau n° 7 : Évolution du montant des restes à payer
 
 | En M€ | 2016 | 2017 | Evol. 2016-2017 en % | Evol. 2016-2017 en valeur | % de la mission | % de la LFI HT2 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -802,9 +788,9 @@ Tableau n° 7 : Évolution du montant des restes à payer
 | P 217 | 887,47 | 749,59 | -15,5% | -137,88 | 13,47% | 33,03% |
 | P 345 | 0 | 1,14 | ns | 1,14 | 0,02% | 0,04% |
 | Total mission | 5 907,39 | 5 562,94 | -5,8% | -344,45 | 100,00% | 57,83% |
-<!-- /tableau -->
 
-Source : Cour des comptes, Chorus. N.B. : Le responsable du programme 205 indique que, sans les restes à payer de la part « pêche et aquaculture » (transférée en 2018 sur le programme 149 – Compétitivité et durabilité de l’agriculture, de l’agroalimentaire, de la forêt, de la pêche et de l’aquaculture), les restes à payer du programme s’élèvent à 18,63 M€.
+- **Source** : Cour des comptes, Chorus. N.B. : Le responsable du programme 205 indique que, sans les restes à payer de la part « pêche et aquaculture » (transférée en 2018 sur le programme 149 – Compétitivité et durabilité de l’agriculture, de l’agroalimentaire, de la forêt, de la pêche et de l’aquaculture), les restes à payer du programme s’élèvent à 18,63 M€.
+<!-- /tableau -->
 
 La diminution très importante des restes à payer sur le programme 174 entre 2016 et 2017 résulte de la prise en compte, en 2016, de l’enveloppe spéciale de transition énergétique (ESTE). Après retraitement, le montant des restes à payer réels sur le programme 174 s’élève à 271,44 M€ au lieu de 510,51 M€ en 2016. Les restes à payer du programme augmentent donc en réalité de 5 % en 2017.
 
@@ -834,10 +820,8 @@ Le montant total des requêtes des contentieux non provisionnés en 2017 s’él
 
 ###### Tableau n° 8 : Risques contentieux provisionnés et montant des
 
-###### requêtes, non provisionné au 31 décembre 2017
-
 <!-- tableau id=p042-t211 pages=42 -->
-requêtes, non provisionné au 31 décembre 2017
+- **Titre** : requêtes, non provisionné au 31 décembre 2017
 
 | En M€ | Provisionnés | Non provisionnés | Total | Taux de provision |
 | --- | --- | --- | --- | --- |
@@ -848,9 +832,9 @@ requêtes, non provisionné au 31 décembre 2017
 | P 205 | 3,57 | 3,84 | 7,41 | 48% |
 | P 217 | 7,52 | 4,97 | 12,49 | 60% |
 | Total | 147,60 | 739,50 | 887,10 | 17% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après fichiers du ministère sur les contentieux provisionnés et les contentieux non provisionnés.
+- **Source** : Cour des comptes, d’après fichiers du ministère sur les contentieux provisionnés et les contentieux non provisionnés.
+<!-- /tableau -->
 
 Enfin, les échanges avec le ministère ont mis en lumière l’existence de contentieux formés avant la promulgation de la loi n°2017-1839 du 30 décembre 2017 mettant fin à la recherche ainsi qu’à l’exploitation des hydrocarbures et portant diverses dispositions relatives à l’énergie et à l’environnement. Si la loi met fin à l’octroi de nouveaux permis de recherche d’hydrocarbures et organise une cessation progressive, d’ici 2040, de la recherche et de l’exploitation des gisements d’hydrocarbures, l’État avait, dans la période précédant l’adoption de celle-ci, sursis à répondre aux demandes d’octroi de nouveaux permis de recherche d’hydrocarbures. Dans le cadre de contentieux introduits par certains demandeurs, l’État avait été enjoint à leur répondre, sous peine d’astreintes. Le montant de celles-ci pourrait s’élever à 2 M€.
 
@@ -1021,9 +1005,9 @@ Alors que ce schéma d’endettement de la société de projet est désormais of
 | --- | --- | --- |
 | LFI 2017 | 2 046,26 | 29 103 |
 | Exécution 2017 | 2 812,30 | 41 088 |
-<!-- /tableau -->
 
-Source : Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 Le titre 2 représente 24,2 % des AE et 23,6 % des CP consommés de la mission.
 
@@ -1076,17 +1060,15 @@ Le tableau ci-dessous retrace le bilan des options exercées par les ouvriers mi
 
 ###### Tableau n° 9 : Bilan des options exercées par les ouvriers mis à
 
-###### disposition des collectivités territoriales
-
 <!-- tableau id=p055-t295 pages=55 -->
-disposition des collectivités territoriales
+- **Titre** : disposition des collectivités territoriales
 
 |  | Total OPA concernés | Options 2015 | Options 2016 | Options 2017 | Options individuelles 2018 | Total options 2015-2017 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’OPA | 4 010 | 1 955 | 755 | 619 | 7 | 3 336 |
-<!-- /tableau -->
 
-Source : Ministère.
+- **Source** : Ministère.
+<!-- /tableau -->
 
 ##### 2.1.2 La gestion des emplois : des effectifs toujours en-dessous du plafond autorisé et dont la diminution est toujours supérieure à l’objectif fixé
 
@@ -1115,10 +1097,8 @@ La mission présente donc une sous-exécution du plafond d’emplois de - 970 ET
 
 ###### Tableau n° 10 : Évolution plafond d’emplois (au périmètre
 
-###### EDMD et ETL)
-
 <!-- tableau id=p056-t372 pages=56 -->
-EDMD et ETL)
+- **Titre** : EDMD et ETL)
 
 | en ETPT | 2015 | 2016 | 2017 | Évolution 2017/2016 |
 | --- | --- | --- | --- | --- |
@@ -1127,9 +1107,9 @@ EDMD et ETL)
 | Gel budgétaire au bénéfice de la Société du Grand Paris | -10 |  |  |  |
 | Exécution du plafond d’emplois | 43 561 | 42 257 | 41 088 | -1 169 |
 | Écart entre plafond et exécution | -873 | -784 | -970 |  |
-<!-- /tableau -->
 
-Source : ministère NB : Les écarts entre les plafonds d’emplois votés et exécutés tiennent compte, en 2015, du gel de 10 ETPT pour le renfort de la SGP.
+- **Source** : ministère NB : Les écarts entre les plafonds d’emplois votés et exécutés tiennent compte, en 2015, du gel de 10 ETPT pour le renfort de la SGP.
+<!-- /tableau -->
 
 <!-- p. 57 -->
 <!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 57 -->
@@ -1138,10 +1118,8 @@ Le détail de la consommation du plafond par politique publique, qui est reconst
 
 ###### Tableau n° 11 : Détail de la consommation du plafond d’emplois
 
-###### par politiques publiques sur le programme 217
-
 <!-- tableau id=p057-t260 pages=57 -->
-par politiques publiques sur le programme 217
+- **Titre** : par politiques publiques sur le programme 217
 
 | En ETPT | LFI (a) | Transferts en Gestion (b) | Réalisé (c) | Écart c-(a+b) |
 | --- | --- | --- | --- | --- |
@@ -1160,9 +1138,9 @@ par politiques publiques sur le programme 217
 | Action 26 : ACNUSA | 12 |  | 12 | 0 |
 | Action 27 : CRE | 149 |  | 144 | -5 |
 | Total | 29 519 | 12 955 | 40 682 | -954 |
-<!-- /tableau -->
 
-Source : Ministère, sur la base de l’outil de suivi d’activités du ministère (SALSA), complété par des données issues d’autres outils de suivi des effectifs (enquêtes, VisioM-Postes) lorsque les données SALSA sont incomplètes ou manquantes (effectifs décentralisés, notamment) ou pour les services pour lesquels l’outil n’a pas été déployé en 2017.
+- **Source** : Ministère, sur la base de l’outil de suivi d’activités du ministère (SALSA), complété par des données issues d’autres outils de suivi des effectifs (enquêtes, VisioM-Postes) lorsque les données SALSA sont incomplètes ou manquantes (effectifs décentralisés, notamment) ou pour les services pour lesquels l’outil n’a pas été déployé en 2017.
+<!-- /tableau -->
 
 Des écarts parfois significatifs sont constatés entre la prévision et la réalisation des actions-miroirs27.
 
@@ -1175,10 +1153,8 @@ Des écarts parfois significatifs sont constatés entre la prévision et la réa
 
 L’objectif du schéma d’emplois et de recrutement ministériel (SERM) a été fixé à - 660 ETP28. Le ministère estime que ces écarts s’expliquent en partie par les réaffectations réalisées en cours d’année par les chefs de service dans le cadre de la gestion de leurs priorités.
 
-###### Tableau n° 12 : Évolution du schéma d’emploi entre 2015 et 2017
-
 <!-- tableau id=p058-t284 pages=58 -->
-Tableau n° 12 : Évolution du schéma d’emploi entre 2015 et 2017
+- **Titre** : Tableau n° 12 : Évolution du schéma d’emploi entre 2015 et 2017
 
 | Schéma d’emplois en ETP | Exécution 2015 | Exécution 2016 | LFI 2017 | Exécution 2017 2017 |
 | --- | --- | --- | --- | --- |
@@ -1186,9 +1162,9 @@ Tableau n° 12 : Évolution du schéma d’emploi entre 2015 et 2017
 | dont sorties pour retraite | 1 564 | 1 490 | 1 476 | 1 671 |
 | Entrées | 2 445 | 2 249 | 2 405 | 2 631 |
 | Variation des ETP (entrées moins sorties totales) | -828 | -890 | -660 | -722 |
-<!-- /tableau -->
 
-Source : ministère.
+- **Source** : ministère.
+<!-- /tableau -->
 
 En gestion, le schéma d’emploi a été fixé à - 670 compte tenu :
 
@@ -1211,9 +1187,9 @@ Ce schéma d’emploi a été de nouveau exécuté au-delà de sa cible puisque 
 | C | -459 | -296 | \+163 |
 | OPA | 0 | -57 | -57 |
 | TOTAL | -670 | -722 | -52 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après chiffres communiqués par le ministère.
+- **Source** : Cour des comptes, d’après chiffres communiqués par le ministère.
+<!-- /tableau -->
 
 Un facteur d’explication résulte des flux sortants. Le nombre de départs en retraite s’est révélé plus difficile à prévoir en 2017 qu’en 201630. Alors que c’est l’hypothèse basse qui a été retenue dans le SERM (1 476), le nombre effectif de départs en retraite s’est élevé à 1 671 (alors que l’hypothèse haute du ministère, non retenue par le CBCM était de 1 559).
 
@@ -1232,9 +1208,9 @@ L’exécution des schémas d’emplois 2014, 2015 et 2016 s’était traduite p
 | B | -128 | -108 | -25 | -37 | -298 |
 | C | \+312 | \+125 | \+155 | \+163 | \+755 |
 | OPA | -24 | -16 | -43 | -57 | -140 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère. Note de lecture : les nombres mentionnés correspondent à l’écart entre la cible de schéma d’emplois initial et le schéma d’emplois réalisé par catégories.
+- **Source** : Cour des comptes, d’après ministère. Note de lecture : les nombres mentionnés correspondent à l’écart entre la cible de schéma d’emplois initial et le schéma d’emplois réalisé par catégories.
+<!-- /tableau -->
 
 [^30]: 30 En 2016, le nombre de départs en retraite s’est avéré très proche de l’hypothèse retenue dans le cadre du SERM.
 
@@ -1344,18 +1320,16 @@ Le ministère n’a pas été en mesure de fournir à la Cour, lors de l’instr
 
 Dans sa réponse aux observations provisoires de la Cour, le CBCM près le ministère indique que les facteurs d’évolution de la masse salariale ont contribué à un phénomène de sous consommation des crédits ouverts. Il note que ce « phénomène a été largement commenté entre le contrôle et la direction des ressources humaines à l’occasion des travaux de début d’année 2018, consacrés au visa du DPGECP » et relève qu’il a « incité la DRH à fournir une explication convaincante des facteurs de sous-consommation des crédits ».
 
-### 2.2 Les dépenses de fonctionnement de l’État
-
 <!-- tableau id=p065-t581 pages=65 -->
-2.2 Les dépenses de fonctionnement de l’État
+- **Titre** : 2.2 Les dépenses de fonctionnement de l’État
 
 | En M€ | AE | CP |
 | --- | --- | --- |
 | LFI 2017 | 473,91 | 529,59 |
 | Exécution 2017 | 561,55 | 856,00 |
-<!-- /tableau -->
 
-Source : Cour des comptes. Données recouvrant exclusivement les dépenses de fonctionnement autres que celles de personnel (catégorie 31).
+- **Source** : Cour des comptes. Données recouvrant exclusivement les dépenses de fonctionnement autres que celles de personnel (catégorie 31).
+<!-- /tableau -->
 
 Seules sont analysées dans cette partie les dépenses de la catégorie budgétaire 31, les subventions pour charges de service public (catégorie budgétaire 32) étant analysées dans la partie relative aux opérateurs de l’État dans la présente Note.
 
@@ -1428,18 +1402,16 @@ Pour faciliter le rattachement des factures aux avenants et aux exercices de ré
 
 La Cour ne peut qu’insister sur la nécessité de stabiliser les modalités de calcul et de suivi des frais de gestion prélevés par l’ASP au titre du dispositif du chèque énergie.
 
-### 2.3 Les dépenses d’intervention
-
 <!-- tableau id=p070-t447 pages=70 -->
-2.3 Les dépenses d’intervention
+- **Titre** : 2.3 Les dépenses d’intervention
 
 | En M€ | AE | CP |
 | --- | --- | --- |
 | LFI 2017 | 5 854,23 | 5 847,64 |
 | Exécution 2017 | 6 373,89 | 6 298,10 |
-<!-- /tableau -->
 
-Source : Cour des comptes. Exécution retraitée des rétablissements de crédits (50 M€ en AE-CP).
+- **Source** : Cour des comptes. Exécution retraitée des rétablissements de crédits (50 M€ en AE-CP).
+<!-- /tableau -->
 
 En 2017, les crédits votés en titre 6 représentent 5,85 Md€ en AE (61,2% des AE de la mission) et 5,87 Md€ en CP (61 % des CP de la mission). À périmètre constant, ces crédits sont en diminution de 2,21% en AE (soit 132,4 M€) et de 0,4% en CP (soit 24 M€) par rapport à 2016.
 
@@ -1458,10 +1430,8 @@ Les dépenses d’intervention de la mission sont composées à plus de 90 % par
 
 ###### Tableau n° 16 : Répartition des dépenses d’intervention de la
 
-###### mission en 2017 par catégories
-
 <!-- tableau id=p071-t516 pages=71 -->
-mission en 2017 par catégories
+- **Titre** : mission en 2017 par catégories
 
 |  | AE › En M€ | AE › En % | CP › En M€ | CP › En % |
 | --- | --- | --- | --- | --- |
@@ -1472,9 +1442,9 @@ mission en 2017 par catégories
 | Transferts aux collectivités territoriales | 158,63 | 3% | 91,67 | 1% |
 | Transferts aux autres collectivités | 141,02 | 2% | 142,26 | 2% |
 | Total | 6 323,89 | 100% | 6 248,10 | 100% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Chorus.
+- **Source** : Cour des comptes, d’après Chorus.
+<!-- /tableau -->
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
@@ -1498,19 +1468,17 @@ Au sein du système tarifaire de SNCF Réseau46, l’État assure la couverture 
 
 ###### Tableau n° 17 : Évolution des concours de l’État au titre des
 
-###### péages de RFF puis SNCF Réseau, hors fret
-
 <!-- tableau id=p073-t260 pages=73 -->
-péages de RFF puis SNCF Réseau, hors fret
+- **Titre** : péages de RFF puis SNCF Réseau, hors fret
 
 | En M€ | 2012 › AE=CP | 2013 › AE=CP | 2014 › AE=CP | 2015 › AE=CP | 2016 › AE=CP | 2017 › AE=CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | TER | 1 560,20 | 1 627,20 | 1 637,60 | 1662,4 | 1659,68 | 1650,25 |
 | TET | 454,48 | 474,02 | 517,52 | 525,18 | 529,41 | 521,92 |
 | Total | 2 014,68 | 2 101,22 | 2 155,12 | 2 187,58 | 2 189,09 | 2 172,17 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère et Chorus.
+- **Source** : Cour des comptes, d’après ministère et Chorus.
+<!-- /tableau -->
 
 En incluant la compensation fret et le concours fret, le total des concours de l’État à l’équilibre de SNCF Réseau atteint 2 233,85 M€, pour une LFI programmée à 2 431,43 M€. En effet, outre l’écart constaté entre la LFI et l’exécution pour les concours TER et TET, il est possible de constater, en 2017 comme les années précédentes, une forte sous-consommation des lignes fret (cf. infra).
 
@@ -1531,10 +1499,8 @@ En 2017, le programme 203 n’a versé que 61,68 M€ pour un montant budgété 
 
 ###### Tableau n° 18 : Évolution des concours de l’État au fret
 
-###### ferroviaire au profit de RFF, puis SNCF Réseau
-
 <!-- tableau id=p074-t354 pages=74 -->
-ferroviaire au profit de RFF, puis SNCF Réseau
+- **Titre** : ferroviaire au profit de RFF, puis SNCF Réseau
 
 | En M€ | 2012 › AE=CP | 2013 › AE=CP | 2014 › AE=CP | 2015 › AE=CP | 2016 › AE=CP | 2017 › AE=CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1545,9 +1511,9 @@ ferroviaire au profit de RFF, puis SNCF Réseau
 | Exécution Concours fret | 62,98 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 | Total exécution fret ferroviaire | 320,12 | 137,12 | 136,27 | 37,32 | 90,00 | 61,68 |
 | Taux de consommation de la LFI | 61% | 32% | 42% | 13% | 35% | 27% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère et Chorus.
+- **Source** : Cour des comptes, d’après ministère et Chorus.
+<!-- /tableau -->
 
 Comme observé les années précédentes, les contributions de l’État au fret ferroviaire ont donc une nouvelle fois supporté les deux tiers des annulations de crédits du programme 203 (164,65 M€ sur 247,53 M€).
 
@@ -1645,10 +1611,8 @@ Source : Cour des comptes.
 
 Les dépenses d’intervention du programme 345 se répartissent entre dépenses de guichet (environ 20%) et dépenses discrétionnaires (environ 80%). L’ensemble des dépenses dédiées à la lutte contre la précarité énergétique (action n°2) sont considérées, par la DGEC, comme des dépenses de guichet.
 
-###### Tableau n° 19 : Dépenses d’intervention du programme 345
-
 <!-- tableau id=p079-t568 pages=79 -->
-Tableau n° 19 :  Dépenses d’intervention du programme 345
+- **Titre** : Tableau n° 19 :  Dépenses d’intervention du programme 345
 
 | En M€ (AE=CP) | LFI 2016 | Exéc. 2016 | LFI 2017 | Exéc. 2017 |
 | --- | --- | --- | --- | --- |
@@ -1657,9 +1621,9 @@ Tableau n° 19 :  Dépenses d’intervention du programme 345
 | discrétionnaires |  |  | 2 042,77 |  |
 | Total des dépenses | 2 043,90 | 1949,70 |  | 2 541,96 |
 | d’intervention |  |  | 2 539,67 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Chorus et ministère.
+- **Source** : Cour des comptes, d’après Chorus et ministère.
+<!-- /tableau -->
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
@@ -1679,18 +1643,16 @@ Dans le cadre de la LFI 2018, les montants ont été calculés sur la base des c
 
 ###### Tableau n° 20 : Évolution des crédits dédiés à la péréquation
 
-###### tarifaire
-
 <!-- tableau id=p081-t221 pages=81 -->
-tarifaire
+- **Titre** : tarifaire
 
 | En M€ | Exécution 2016 | LFI 2017 | AE = CP exécutés 2017 | LFI 2018 |
 | --- | --- | --- | --- | --- |
 | Total | 1 051,1 | 1 380,3 | 1 490, 8 | 1 506,8 |
 | Prévisions CRE au titre de l’année | 1 492,4 | 1 380,3 |  | 1 516,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après documents budgétaires.
+- **Source** : Cour des comptes, d’après documents budgétaires.
+<!-- /tableau -->
 
 Dans tous les cas, ces charges dépendent essentiellement des prix des combustibles et du niveau du recours aux installations thermiques, qui est lui-même fonction des conditions d’hydraulicité de l’année donnée (les installations hydrauliques ayant des coûts de production moins élevés). Elles sont donc difficilement prévisibles et leur évolution d’une année sur l’autre peut être significative.
 
@@ -1707,10 +1669,8 @@ L’exécution budgétaire 2017 sur l’ensemble des dispositifs sociaux peut ê
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
 
-###### Tableau n° 21 : Dispositifs sociaux de l’électricité et du gaz
-
 <!-- tableau id=p082-t199 pages=82 -->
-Tableau n° 21 : Dispositifs sociaux de l’électricité et du gaz
+- **Titre** : Tableau n° 21 : Dispositifs sociaux de l’électricité et du gaz
 
 | En M€ | Exécutés 2016 | LFI 2017 | Prévision CRE au titre de 2017 | AE Exécutés 2017 (€) | CP Exécutés 2017 (€) | LFI 2018 | Prévision CRE au titre de 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1722,9 +1682,9 @@ Tableau n° 21 : Dispositifs sociaux de l’électricité et du gaz
 | Chèque énergie | 21,7 | 56,7 | - | 25,6 | 24,5 | 581,1 | - |
 | dont frais de l’ASP | 2,7 | 2 | - | 3,0 | 1,9 | 13 | - |
 | Total | 327,8 | 496,9 |  | 471,9 | 470,8 | 753,6 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après DGEC et documents budgétaires.
+- **Source** : Cour des comptes, d’après DGEC et documents budgétaires.
+<!-- /tableau -->
 
 Globalement, les charges liées aux dispositifs sociaux de l’énergie ont sensiblement augmenté entre 2016 et 2017, passant de 327,8 M€ à 470,8 M€ soit +44% en raison d’une augmentation du nombre de bénéficiaires des tarifs sociaux de l’électricité55 et du gaz (cf. infra), et dans
 
@@ -1750,19 +1710,17 @@ Pour l’année 2018, année de la généralisation du chèque énergie à l’e
 
 ###### Tableau n° 22 : Comparaison des dispositifs : tarifs sociaux et
 
-###### chèque énergie
-
 <!-- tableau id=p084-t250 pages=84 -->
-chèque énergie
+- **Titre** : chèque énergie
 
 | Dispositifs › Conditions requises › Nombre d’ayants droits › Nombre de bénéficiaires réels › Montants de l’aide | Tarifs sociaux [tarif de première nécessité (électricité) et tarif spécial de solidarité (gaz naturel)] › Accordé sous conditions de ressources, il faut que l’une au moins des deux conditions suivantes soit réunie : le revenu fiscal de référence annuel doit être inférieur à 2175 € par part fiscale et les ressources annuelles du foyer doivent permettent de bénéficier de la Couverture maladie universelle complémentaire (CMU-C) ou de l’Aide complémentaire de santé (ACS). › 4 500 000 en 2016 › 3 200 000 en 2016 › 71€ à 316€ selon le mode de chauffage et la composition du ménage | Chèque énergie › Le chèque énergie est attribué aux ménages dont le revenu fiscal de référence annuel par unité de consommation ne dépasse pas 7 700 € par an. Pour l’évaluer, il est tenu compte de la composition du foyer. Le plafond passe ainsi à 11 550 € pour un couple. Il faut ensuite rajouter 2 310 € par personne en plus dans le foyer. › 4 000 000 prévus en 2018 › - Avec un taux de recours de 78% (observé sur l’expérimentation) transposé au nombre de ménages ayant reçu le chèque, une estimation de 3 120 000 ménages l’utiliseraient. - Avec un taux de recours de 94% (taux utilisé pour la budgétisation), une estimation de 3 760 000 ménages l’utiliserait. › 48 € minimum à 227 € maximum selon le revenu fiscal et la composition du ménage |
 | --- | --- | --- |
 | Montant moyen de l’aide par ménage | 114 € | 150 € |
 | › Enveloppe globale (M€) | 448,2 M€ exécutés en 2017 | 581,1 M€ budgétisés en 2018 (dont 563,4 M€ pour la valeur des chèques et 4,7 M€ de coûts relatifs aux services de protections) |
 | ›› Frais de gestion | 15,5 M€ en 2017 soit 3,5 % du dispositif | 13 M€ en 2018 soit 2,2% de l’enveloppe globale allouée |
-<!-- /tableau -->
 
-Source : Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 [^59]: 59 Le taux de non-recours observé durant l’expérimentation s’élevait à environ 20%. La DGEC a donc choisi de prendre en compte un taux de non-recours prudentiel à 6% pour la budgétisation.
 
@@ -1861,10 +1819,8 @@ Le suivi extrabudgétaire du dispositif réalisé par la CDC, en lien avec les s
 <!-- p. 91 -->
 <!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 91 -->
 
-###### Tableau n° 23 : Bilan des emplois de l’ESTE (2015-2017)
-
 <!-- tableau id=p091-t218 pages=91 -->
-Tableau n° 23 :  Bilan des emplois de l’ESTE (2015-2017)
+- **Titre** : Tableau n° 23 :  Bilan des emplois de l’ESTE (2015-2017)
 
 | En M€ | 2016 › "Affecté" cumulé | 2016 › Engagé cumulé | 2016 › Payé cumulé | 2017 › "Affecté" cumulé net | 2017 › Engagé 2017 net | 2017 › Payé 2017 net | 2017 › Engagé cumulé net | 2017 › Payé cumulé net | 2017 › Reste à payer |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1881,9 +1837,9 @@ Tableau n° 23 :  Bilan des emplois de l’ESTE (2015-2017)
 | Programmes de recherche | 7,00 | - | - | 4,90 | 4,88 | 2,17 | 4,88 | 2,17 | 2,71 |
 | Frais de gestion CDC | 1,05 | 1,05 | 0,70 | 1,05 | 0,00 | 0,35 | 1,05 | 1,05 | 0,00 |
 | Total | 750,00 | 406,32 | 102,18 | 700,00 | 292,47 | 70,62 | 698,79 | 172,81 | 525,98 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère. Tableau après désaffectation de 50 M€ en 2017, correspondant au rétablissement de crédits pour le versement d’une subvention de 50 M€ au profit de l’ANAH par le programme 174.
+- **Source** : Cour des comptes, d’après ministère. Tableau après désaffectation de 50 M€ en 2017, correspondant au rétablissement de crédits pour le versement d’une subvention de 50 M€ au profit de l’ANAH par le programme 174.
+<!-- /tableau -->
 
 Il en résulte des écarts significatifs entre la comptabilité budgétaire de l’État d’une part, et la comptabilité générale de l’État et la comptabilité du compte de tiers de l’ESTE d’autre part :
 
@@ -1953,19 +1909,17 @@ Le financement par l’État des mesures foncières décidées dans le cadre des
 
 ###### Tableau n° 24 : Évolution des concours de l’État aux mesures
 
-###### foncières des PPRT (2015-2017)
-
 <!-- tableau id=p095-t504 pages=95 -->
-foncières des PPRT (2015-2017)
+- **Titre** : foncières des PPRT (2015-2017)
 
 |  | 2015 › AE | 2015 › CP | 2016 › AE | 2016 › CP | 2017 › AE | 2017 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI (en M€) | 93,6 | 34,6 | 93,0 | 28,6 | 47,29 | 33,46 |
 | Exécution (en M€) | 25,9 | 14,8 | 48,7 | 38,8 | 35,1 | 26,4 |
 | % exécution/LFI | 27,7 | 42,77 | 52,4 | 135,6 | 61,5 | 63,6 |
-<!-- /tableau -->
 
-Sources : LFI et CHORUS.
+- **Source** : LFI et CHORUS.
+<!-- /tableau -->
 
 Selon le ministère, la croissance des besoins en AE et CP au titre des PPRT devrait se poursuivre dans les prochaines années compte tenu de l’état d’avancement des procédures (les derniers PPRT approuvés ont souvent des mesures foncières associées d’un montant élevé) et des actions engagées pour faciliter et accélérer la mise en œuvre effective des mesures prévues par les PPRT approuvés, et notamment : l’ordonnance n° 2015-1324 du 22 octobre 2015 ; l’instruction du Gouvernement du 31 mars 2016 sur l’achèvement de la phase d’élaboration des PPRT ; une note technique du 7 novembre 2017 relative à la mise en œuvre des mesures alternatives des PPRT.
 
@@ -1997,18 +1951,16 @@ L’exercice 2017 constitue la dernière année de prise en charge par le progra
 
 Enfin, la subvention du programme à la société nationale de sauvetage en mer (SNSM) a été portée à 4,2 M€, soit 0,7 M€ de plus que la subvention récurrente (3,5 M€). Par ailleurs, par amendement au projet de loi de finances rectificative pour 2016, une partie de la fiscalité sur les casinos flottants a été affectée à la SNSM.
 
-### 2.4 Les dépenses d’investissement et d’opérations financières
-
 <!-- tableau id=p097-t456 pages=97 -->
-2.4 Les dépenses d’investissement et d’opérations financières
+- **Titre** : 2.4 Les dépenses d’investissement et d’opérations financières
 
 | En M€ | AE | CP |
 | --- | --- | --- |
 | LFI 2017 | 146,87 | 155,25 |
 | Exécution 2017 | 962,05 | 1 025,68 |
-<!-- /tableau -->
 
-Source : Cour des comptes. Ces données concernent uniquement les dépenses d’investissement et non les dépenses d’opérations financières (0,90 M€ en AE et 2,14 M€ en CP).
+- **Source** : Cour des comptes. Ces données concernent uniquement les dépenses d’investissement et non les dépenses d’opérations financières (0,90 M€ en AE et 2,14 M€ en CP).
+<!-- /tableau -->
 
 Les dépenses d’investissement étaient programmées en LFI à hauteur de 146,87 M€ en AE et 155,25 M€ en CP – en nette baisse par rapport à 2016 (-42,10 M€ en AE et -33,62 M€ en CP en raison principalement d’une plus faible budgétisation des crédits d’investissement en faveur du réseau routier national sur le programme 203 – Infrastructures et services de transports).
 
@@ -2053,10 +2005,8 @@ Les programmes de la mission ont participé à l’obligation d’évaluation pr
 
 ###### Tableau n° 25 : Avis du CGI sur les projets d’investissement du
 
-###### ministère relevant d’une contre-expertise (2014-2017)
-
 <!-- tableau id=p100-t492 pages=100 -->
-ministère relevant d’une contre-expertise (2014-2017)
+- **Titre** : ministère relevant d’une contre-expertise (2014-2017)
 
 | Avis du CGI | Nombre de projets | Montant des projets (M€) |
 | --- | --- | --- |
@@ -2066,9 +2016,9 @@ ministère relevant d’une contre-expertise (2014-2017)
 | Recommandations | 1 | 400 |
 | Favorable avec recommandations | 6 | 12 234 |
 | Total général | 17 | 32 863 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après CGI.
+- **Source** : Cour des comptes, d’après CGI.
+<!-- /tableau -->
 
 En 2017, le CGI a réalisé une contre-expertise sur quatre projets relevant du périmètre du ministère : le pôle d’échange multimodal Lyon Part-Dieu (avis favorable avec recommandations) ; le projet d’augmentation de puissance du super calculateur de Météo France (avis favorable avec une recommandation) le projet de construction de la gare nouvelle de Bry-
 
@@ -2227,10 +2177,8 @@ La renégociation des CPER en 2016-217 à l’issue de la réforme régionale et
 
 ###### Engagements des CPER 2015-2020 à l’issue des avenants négociés
 
-###### en 2016 et 2017
-
 <!-- tableau id=p110-t493 pages=110 -->
-en 2016 et 2017
+- **Titre** : en 2016 et 2017
 
 |  | Programme 203 › Routes | Programme 203 › Transports ferroviaire et collectif | Programme 203 › Fluvial | Programme 203 › Portuaire | Programme 203 › Total | Autres programmes | Total général |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2238,9 +2186,9 @@ en 2016 et 2017
 | CPIER Seine | 0,00 | 51,36 | 0,00 | 90,32 | 141,68 |  | 141,68 |
 | CPIER Rhône | 0,00 | 0,00 | 0,00 | 14,16 | 14,16 |  | 14,16 |
 | Total | 3 332,00 | 3 525,31 | 2,40 | 359,80 | 7 219,52 | 179,31 | 7 398,83 |
-<!-- /tableau -->
 
-Source : ministère, projets annuels de performance.
+- **Source** : ministère, projets annuels de performance.
+<!-- /tableau -->
 
 Pour le programme 203, le niveau d’exécution du CPER 2015-2020 semble en-deçà des estimations initiales d’engagement et de paiement : selon le ministère, les opérations auraient été engagées en AE à hauteur de 29 % (dont 9,7 % en 2017, soit 702 M€) et les paiements cumulés atteindraient 9 % de l’enveloppe totale (dont 5 % en 2017, soit 374 M€).
 
@@ -2259,10 +2207,8 @@ En 2017, les financements sur crédits budgétaires en provenance des programmes
 
 ###### Tableau n° 26 : Évolution des ressources des opérateurs
 
-###### principaux de la mission (périmètre courant)
-
 <!-- tableau id=p111-t600 pages=111 -->
-principaux de la mission (périmètre courant)
+- **Titre** : principaux de la mission (périmètre courant)
 
 | En M€ | LFI 2016 | Exe. 2016 | LFI 2017 | Exe. 2017 |
 | --- | --- | --- | --- | --- |
@@ -2271,9 +2217,9 @@ principaux de la mission (périmètre courant)
 | Dotations en fonds propres | 1 | 71,5 | 71,5 | 71,95 |
 | Taxes affectées | 5 742,2 | 5 869,2 | 6 067,56 | 6 403,50 |
 | Total | 7 175,6 | 7 226,8 | 7 570,24 | 7 782,57 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données du MEEM.
+- **Source** : Cour des comptes, d’après données du MEEM.
+<!-- /tableau -->
 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
@@ -2514,10 +2460,8 @@ L’État est de très loin le premier bénéficiaire de l’AFITF, puisqu’il 
 
 ###### Tableau n° 27 : Évolution des dépenses par tiers bénéficiaires et
 
-###### par modes de transport
-
 <!-- tableau id=p124-t356 pages=124 -->
-par modes de transport
+- **Titre** : par modes de transport
 
 | En M€ | 2016 | 2017 | Écart 2017-2016 |
 | --- | --- | --- | --- |
@@ -2543,9 +2487,9 @@ par modes de transport
 | VNF | 81,78 | 78,00 | -3,78 |
 | › Fluvial et maritime | 81,78 | 78,00 | -3,78 |
 | Total général | 2 019,46 | 2 154,63 | \+135,17 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après AFITF.
+- **Source** : Cour des comptes, d’après AFITF.
+<!-- /tableau -->
 
 <!-- p. 125 -->
 <!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 125 -->
@@ -2580,10 +2524,8 @@ Les restes à payer sont concentrés sur le mode ferroviaire qui concentre 63 % 
 
 ###### Tableau n° 28 : Répartition des restes à payer fin 2017 par tiers
 
-###### bénéficiaires et par modes de transport
-
 <!-- tableau id=p127-t221 pages=127 -->
-bénéficiaires et par modes de transport
+- **Titre** : bénéficiaires et par modes de transport
 
 |  | en M€ | en % |
 | --- | --- | --- |
@@ -2617,9 +2559,9 @@ bénéficiaires et par modes de transport
 | Total fluvial et maritime | 167,09 | 1% |
 | Total routier | 2 461,45 | 20% |
 | Total transports collectifs | 1 295,34 | 11% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après AFITF.
+- **Source** : Cour des comptes, d’après AFITF.
+<!-- /tableau -->
 
 Sur ces restes à payer, plus de la moitié (6,39 Md€) présente une extrême rigidité, car liés à la mise en œuvre de contrats de partenariat public-privé (ou assimilés) consentis par l’État ou par SNCF Réseau et pour lesquels l’AFITF assure le financement. Pour l’État (1,13 Md€), c’est ainsi le cas pour la liaison autoroutière L2 à Marseille et pour les restes à payer de la sortie du contrat relatif à l’écotaxe poids lourds. Pour SNCF Réseau (5,26 Md€), il s’agit des PPP de la LGV BBL, CNM, des gares nouvelles de Nîmes et de Montpellier, de GSM-R, ainsi que de la subvention initiale d’investissement pour la concession de la LGV SEA.
 
@@ -2811,10 +2753,8 @@ Or, l’arrêté de reports de crédits de fonds de concours du 27 février 2017
 
 ###### Tableau n° 29 : Incidence du redéploiement PIA sur le schéma
 
-###### d’exécution du programme 181 en 2016
-
 <!-- tableau id=p139-t555 pages=139 -->
-d’exécution du programme 181 en 2016
+- **Titre** : d’exécution du programme 181 en 2016
 
 | En M€ en CP HT2 | Avant redéploiement PIA | Après redéploiement |
 | --- | --- | --- |
@@ -2824,9 +2764,9 @@ d’exécution du programme 181 en 2016
 | - dont fonds de concours en 2016 | 1,19 | nc |
 | Consommation 2016 (C) | 166,62 | -65,98 |
 | Disponible fin 2016 (D=B-C) | 22,52 | [22,25] |
-<!-- /tableau -->
 
-Source : Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 [^97]: 97 Publié par arrêté au JORF du 15 décembre 2015.
 
@@ -2852,10 +2792,8 @@ Les actions 2.05 chèque énergie et 05 médiateur de l’énergie ne relevant p
 
 ###### effectivement payables en année n, et les charges réellement
 
-###### payées
-
 <!-- tableau id=p141-t246 pages=141 -->
-payées
+- **Titre** : payées
 
 | En M€ | Compta. d’exercice | Compta. budgétaire | % écart par rapport aux charges payables |
 | --- | --- | --- | --- |
@@ -2884,9 +2822,9 @@ payées
 | › Charges payables + frais de gestion de la CDC | 2 536,5 | 2 847,0 |  |
 | › Écart entre prévisions de paiement et charges payables avec frais de gestion |  | -389,0 | -14% |
 | › Reste à payer sur 2019 | 619,8 |  |  |
-<!-- /tableau -->
 
-Source : Cour des Comptes d’après délibérations CRE et informations budgétaires.
+- **Source** : Cour des Comptes d’après délibérations CRE et informations budgétaires.
+<!-- /tableau -->
 
 <!-- p. 142 -->
 <!-- entete-page: 142 COUR DES COMPTES -->
@@ -2928,10 +2866,8 @@ Dans le périmètre de la mission, neuf fonds non dotés de la personnalité mor
 
 ###### Tableau n° 31 : Panorama des fonds sans personnalité morale
 
-###### relevant du périmètre de la mission
-
 <!-- tableau id=p145-t221 pages=145 -->
-relevant du périmètre de la mission
+- **Titre** : relevant du périmètre de la mission
 
 |  | Gestionn aire | Nature des recettes | Recettes annuelles (M€) | Dépense annuelle (M€) |
 | --- | --- | --- | --- | --- |
@@ -2942,9 +2878,9 @@ relevant du périmètre de la mission
 | Compte CSPE ancien | CDC | recouvrement d’anciennes contributions | 613,72* | 893,32* |
 | Compte TSSG | CDC | recouvrement d’anciennes contributions | nc | nc |
 | Fonds ANDRA | ANDRA | fiscales et volontaires réglementées | 143,9 | nc |
-<!-- /tableau -->
 
-Source : Cour des comptes. Données 2017 ou, *à défaut, 2016.
+- **Source** : Cour des comptes. Données 2017 ou, *à défaut, 2016.
+<!-- /tableau -->
 
 ###### 3.1.5.1 Le point commun de la transparence des fonds et de l’importance des frais de gestion
 
@@ -2968,10 +2904,8 @@ Pour la plupart des fonds sans personnalité morale, les frais de gestion préle
 <!-- p. 147 -->
 <!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 147 -->
 
-###### Tableau n° 32 : Frais de gestion rapportés aux dépenses gérées
-
 <!-- tableau id=p147-t236 pages=147 -->
-Tableau n° 32 :  Frais de gestion rapportés aux dépenses gérées
+- **Titre** : Tableau n° 32 :  Frais de gestion rapportés aux dépenses gérées
 
 | M€ | Gestionna ire | Dépense annuelle | Frais de gestion annuels | Taux de frais de gestion |
 | --- | --- | --- | --- | --- |
@@ -2979,9 +2913,9 @@ Tableau n° 32 :  Frais de gestion rapportés aux dépenses gérées
 | Fonds "Barnier" | CCR - DGFiP | 182,00 | 7,65 | 4,20 % |
 | Fonds commissaires enquêteurs | CDC | 16,20 | 0,53 | 3,28 % |
 | Compte SPE (2017) | CDC | 2 510 | 0,18 | 0,01 %103 |
-<!-- /tableau -->
 
-Source : Cour des comptes. Données 2017 ou, à défaut, 2016.
+- **Source** : Cour des comptes. Données 2017 ou, à défaut, 2016.
+<!-- /tableau -->
 
 ###### 3.1.5.2 Un cadre de gestion des fonds sans personnalité morale très hétérogène
 
@@ -3206,10 +3140,8 @@ information n’est pas systématiquement complétée, cela est notamment dû au
 
 ##### l’ASP liés au chèque énergie inscrits dans la convention et
 
-##### les avenants et exécution des crédits
-
 <!-- tableau id=p161-t263 pages=161 -->
-les avenants et exécution des crédits
+- **Titre** : les avenants et exécution des crédits
 
 | En € | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- |
@@ -3230,7 +3162,7 @@ les avenants et exécution des crédits
 | ›› Nombre de chèques émis / enveloppe allouée | 165 956 chèques émis | 173 143 chèques émis | 4 millions de chèques prévus |
 | Frais de gestion rapportés au nombre de chèques émis | 16,1 €/chèque | 11,5 €/chèque | 3,25 €/chèque budgétisés en LFI 2018 |
 
-* Les montants d’exécution 2016 et 2017 sont ajustés des dépenses de financement de la campagne de communication relative au chèque énergie financées sur cette ligne soit chaque année 48 578 € Source : Cour des comptes d’après convention ASP et extractions Chorus
+- **Note** : * Les montants d’exécution 2016 et 2017 sont ajustés des dépenses de financement de la campagne de communication relative au chèque énergie financées sur cette ligne soit chaque année 48 578 € Source : Cour des comptes d’après convention ASP et extractions Chorus
 <!-- /tableau -->
 
 <!-- p. 162 -->
@@ -3293,10 +3225,8 @@ L’action n°3 du programme « soutien à la cogénération » assure la compen
 
 ###### Tableau n° 33 : Évolutions des budgets programmés pour le
 
-###### soutien à la cogénération
-
 <!-- tableau id=p167-t502 pages=167 -->
-soutien à la cogénération
+- **Titre** : soutien à la cogénération
 
 | Total Action n°3 « soutien à la cogénération » (dont diesels dispatchables) (En M€) | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- |
@@ -3357,7 +3287,7 @@ Une réunion est programmée avec la CDC et la DB afin de clarifier ces points q
 <!-- entete-page: 172 COUR DES COMPTES -->
 
 <!-- tableau id=p172-t224 pages=172 -->
-Voici le récapitulatif des frais exposés à date par la CDC :
+- **Titre** : Voici le récapitulatif des frais exposés à date par la CDC :
 
 | Charges au titre | 2015 prév | 2015 constaté | 2016 prév | 2016 constaté (déclaration mars 2017) | prév 2017 (déclaration juillet 2016) | prév 2018 (déclaration mars 2017) |
 | --- | --- | --- | --- | --- | --- | --- |

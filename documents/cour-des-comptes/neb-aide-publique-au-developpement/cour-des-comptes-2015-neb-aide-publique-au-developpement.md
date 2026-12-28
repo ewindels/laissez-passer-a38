@@ -241,19 +241,17 @@ Les orientations de la politique d’APD sont décidées par le Comité intermin
 
 ###### 2. Masses budgétaires de la mission
 
-###### Tableau n° 1 : Les masses budgétaires de la mission (M€)
-
 <!-- tableau id=p009-t323 pages=9 -->
-Tableau n° 1 :  Les masses budgétaires de la mission (M€)
+- **Titre** : Tableau n° 1 :  Les masses budgétaires de la mission (M€)
 
 | Programmes | LFI AE | LFI CP |
 | --- | --- | --- |
 | 110 | 687,04 | 1 026,58 |
 | 209 | 1 793,45 | 1 771,77 |
 | Total | 2 480,49 | 2 798,35 |
-<!-- /tableau -->
 
-Source : Chorus, présentation Cour.
+- **Source** : Chorus, présentation Cour.
+<!-- /tableau -->
 
 Quatre fonds de concours alimentent le programme 209, qui regroupent des contributions, au profit de l’aide d’urgence, des collectivités territoriales (0,62 M€ hors reports) ou de tiers (0,24 M€), les crédits du partenariat de gestion avec la Commission européenne pour l’Année européenne pour le développement (0,44 M€) et la participation de gouvernements étrangers aux projets de coopération (3,5 M€).
 
@@ -299,10 +297,8 @@ Enfin, il convient de signaler que la mission a une nouvelle fois financé des d
 
 #### 1.1 L’exécution des crédits de la mission en 2015
 
-###### Tableau n° 2 : Exécution 2015 en AE et CP
-
 <!-- tableau id=p013-t291 pages=13 -->
-Tableau n° 2 :  Exécution 2015 en AE et CP
+- **Titre** : Tableau n° 2 :  Exécution 2015 en AE et CP
 
 | Autorisations d'engagement | Programme | Programme |  |
 | --- | --- | --- | --- |
@@ -316,7 +312,7 @@ Tableau n° 2 :  Exécution 2015 en AE et CP
 | Crédits disponibles* | 1 072,48 | 1 699,45 | 2 771,93 |
 | Crédits consommés | 989,00 | 1 666,18 | 2 655,17 |
 
-* LFI + solde des mouvements de toutes natures + fonds de concours et attributions de produits Source : Chorus, présentation Cour.
+- **Note** : * LFI + solde des mouvements de toutes natures + fonds de concours et attributions de produits Source : Chorus, présentation Cour.
 <!-- /tableau -->
 
 La mission a été exécutée à hauteur de 98,9 % (AE) et 94,9 % (CP) des crédits ouverts en LFI. Le tableau de synthèse des crédits initiaux, des mouvements et des crédits consommés se trouve en annexe n°1.
@@ -335,19 +331,17 @@ La consommation des AE du programme 11014 est supérieure aux crédits inscrits 
 
 #### 1.2 L’évolution des dépenses de la mission
 
-###### Tableau n° 3 : Évolution des dépenses exécutées depuis 2013
-
 <!-- tableau id=p015-t234 pages=15 -->
-Tableau n° 3 :  Évolution des dépenses exécutées depuis 2013
+- **Titre** : Tableau n° 3 :  Évolution des dépenses exécutées depuis 2013
 
 | M€ | Programme 110 › AE | Programme 110 › CP | Programme 209 › AE | Programme 209 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2013 | 383,55 | 1 094,11 | 1 852,12 | 1 872,68 | 2 235,67 | 2 966,80 |
 | 2014 | 2 008,93 | 1 033,53 | 1 718,69 | 1 719,29 | 3 720,68 | 2 752,82 |
 | 2015 | 789,71 | 989,00 | 1 662,97 | 1 666,18 | 2 452,68 | 2 655,17 |
-<!-- /tableau -->
 
-Sources : RAP 2013 et 2014, Chorus, présentation Cour.
+- **Source** : RAP 2013 et 2014, Chorus, présentation Cour.
+<!-- /tableau -->
 
 Des efforts ont été réalisés sur le programme 110 dans le cadre de la programmation en LFI 2015 (-83 M€)18. En exécution, la forte baisse des AE du programme 110 (-60,7 %) s’explique principalement par le mécanisme de reconstitutions pluriannuelles des fonds multilatéraux qui engendrent des pics de consommation d’AE tous les trois ou quatre ans (comme en 2014)19. Hors titre 7 (reconstitutions et annulations de dettes), les AE augmentent de 134,6 % (+433 M€)20.
 
@@ -477,9 +471,9 @@ Seul le programme 209 comporte une dépense en titre 2. Avec une masse salariale
 | 2013 | 210,09 | 208,89 | -1,19 |
 | 2014 | 206,16 | 197,89 | -8,28 |
 | 2015 | 201,79 | 200,82 | -0,97 |
-<!-- /tableau -->
 
-Source : MAEDI, Chorus présentation Cour.
+- **Source** : MAEDI, Chorus présentation Cour.
+<!-- /tableau -->
 
 La dotation en titre 2 prévue par la LFI continue de diminuer, alors que l’écart entre prévision et exécution reste limité (la différence constatée en 2014 était due à un taux de change favorable). Pour mémoire, depuis l’introduction de la LOLF, le MAEDI connaissait un déséquilibre récurrent des dotations du titre 2 par programme, la sur-dotation du programme 209 permettant d’effectuer de façon systématique des virements de crédits vers les autres programmes en fin de gestion, tout en gonflant artificiellement les dépenses de l’APD. L’analyse de la masse salariale, depuis 2012, montre une réduction de 9,3 % en LFI, qui s’explique, en partie, par cette sur-dotation.
 
@@ -494,34 +488,30 @@ L’exécution s’établit à 1 927 ETPT. Cette année encore, il ne serait pas
 
 À noter qu’un fonds de concours créé dans le cadre de l’Année européenne pour le développement est venu compléter la LFI (0,04 M€). Par ailleurs, un transfert a été réalisé à hauteur de 0,3 M€ s’agissant des compétences de trésorerie transférées aux ambassades38.
 
-###### Tableau n° 4 : L’exécution du plafond d’emplois depuis 2013
-
 <!-- tableau id=p024-t364 pages=24 -->
-Tableau n° 4 : L’exécution du plafond d’emplois depuis 2013
+- **Titre** : Tableau n° 4 : L’exécution du plafond d’emplois depuis 2013
 
 | ETPT | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- |
 | Plafond d’emploi | 2267 | 2162 | 2 065 |
 | Exécution | 2104 | 2002 | 1 927 |
-<!-- /tableau -->
 
-Source : MAEDI.
+- **Source** : MAEDI.
+<!-- /tableau -->
 
 #### 2.2 Les autres dépenses de fonctionnement
 
-###### Tableau n° 5 : L’exécution des dépenses de fonctionnement (CP)
-
 <!-- tableau id=p024-t499 pages=24 -->
-Tableau n° 5 :  L’exécution des dépenses de fonctionnement (CP)
+- **Titre** : Tableau n° 5 :  L’exécution des dépenses de fonctionnement (CP)
 
 | Titre 3 › M€ | Programme 110 › LFI | Programme 110 › Exécution | Programme 209 › LFI | Programme 209 › Exécution | Total mission › LFI | Total mission › Exécution |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2013 | 7,4 | 5,9 | 37,6 | 40,5 | 45,0 | 46,4 |
 | 2014 | 7,3 | 5,9 | 36,5 | 38,6 | 43,8 | 44,5 |
 | 2015 | 7,2 | 6,3 | 36,4 | 38,9 | 43,6 | 45,2 |
-<!-- /tableau -->
 
-Source : Chorus présentation Cour.
+- **Source** : Chorus présentation Cour.
+<!-- /tableau -->
 
 [^37]: 37 Note d’analyse de l’exécution budgétaire de la mission Action extérieure de l’État. 38 A l’occasion de son rapport annuel 2015, la Cour avait recommandé la suppression du coûteux réseau des trésoreries auprès des ambassades de France. Pour mémoire, le ministère des finances et des comptes publics disposait alors d’un réseau de 16 trésoreries à l’étranger, principalement situées en Afrique, dans quelques capitales européennes, aux États-Unis et en Chine. À côté de ce réseau, l’essentiel des dépenses de l’État à l’étranger était pris en charge par 193 régies, placées directement auprès des ambassades.
 
@@ -536,18 +526,16 @@ Les dépenses de fonctionnement du programme 209 représentent moins de 3 % du p
 
 Les dépenses d’intervention représentent 90 % de la mission. Les principaux postes de dépenses sont décrits en annexe n°2.
 
-###### Tableau n° 6 : Les dépenses d’intervention en LFI et en exécution
-
 <!-- tableau id=p025-t512 pages=25 -->
-Tableau n° 6 :  Les dépenses d’intervention en LFI et en exécution
+- **Titre** : Tableau n° 6 :  Les dépenses d’intervention en LFI et en exécution
 
 |  | LFI (P.110) › AE | LFI (P.110) › CP | Exécution (P.110) › AE | Exécution (P.110) › CP | LFI (P.209) › AE | LFI (P.209) › CP | Exécution (P.209) › AE | Exécution (P.209) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Titre 6 | 644,88 | 448,61 | 748,45 | 411,83 | 1560,76 | 1533,59 | 1428,86 | 1426,40 |
 | Titre 740 | 35,00 | 570,80 | 35,00 | 570,84 | - | - | - | - |
-<!-- /tableau -->
 
-Source : Chorus présentation Cour.
+- **Source** : Chorus présentation Cour.
+<!-- /tableau -->
 
 [^39]: 39 La sur-exécution s’explique selon le MAEDI par : la subvention d’équilibre de 0,9 M€ versée à Expertise France, non programmée en LFI ; le dégel obtenu au titre de la rémunération de l’AFD (2,16 M€) et du loyer de la Maison de la Francophonie (0,44 M€) ; erreurs d’imputation dans la saisie des dépenses par les postes (1,5 M€). 40 Crédits destinés à des institutions multilatérales de développement. En 2015, participation au groupe de la Banque mondiale et au Fonds monétaire international (322,7 M€ en CP), aux groupes des Banques régionales (177,3 M€ en CP) ; contribution aux fonds sectoriels (35,00 M€ en AE et 11,60 M€ en CP).
 
@@ -564,9 +552,9 @@ L’écart avec la programmation prévue initialement en LFI 2015 pour le progra
 | Dépenses de guichet/réglementées | 637,47 | 640,39 | 647,5 | 598,1 |
 | Dépenses discrétionnaires | 985,91 | 842,41 | 763,5 | 828,4 |
 | Total des dépenses d'intervention | 1 623,38 | 1 482,81 | 1 411,03 | 1 426,4 |
-<!-- /tableau -->
 
-Source : MAEDI.
+- **Source** : MAEDI.
+<!-- /tableau -->
 
 La trajectoire à la baisse des dépenses pour le programme 209 s’explique par l’évolution de la contribution au FED et par la diminution des moyens du programme (en LFI et en gestion). Les échéances dues à l’AFD au titre des C2D font également l’objet d’un lissage dans le temps pour les deux principaux contrats avec la Côte d’Ivoire et le Cameroun. Selon le MAEDI, cette ligne a vocation à fortement diminuer d’ici à 2017 (baisse de 90 M€ en 2014 à 48 M€ en 2017).
 
@@ -581,9 +569,9 @@ Dans son avis sur la programmation 2015 du programme 209, le CBCM constatait tou
 | Dépenses discrétionnaires | 96,92 | 76,19 | 59,07 | 55,25 |
 | Dotations réglementées | 371,37 | 363,85 | 389,55 | 356,59 |
 | Total des dépenses d'intervention | 468,29 | 440,04 | 448,61 | 411,83 |
-<!-- /tableau -->
 
-Source : DG Trésor.
+- **Source** : DG Trésor.
+<!-- /tableau -->
 
 Concernant le programme 110, les dépenses diminuent (-12 % de CP par rapport à l’exécution 2013), en raison notamment d’une diminution des dépenses discrétionnaires, principalement les ABG destinées à l’Afrique subsaharienne (20 M€ en 2015, contre 40 M€ en 2014, 64,5 M€ en 2013 et 85 M€ en 2012). Selon la DG Trésor, la marge de manœuvre est de plus en plus réduite et la baisse ne pourra pas être poursuivie indéfiniment.
 
@@ -663,10 +651,8 @@ Recommandation n°2 : Dans le cadre d’un réaménagement de l’architecture b
 
 ###### Annexe n° 1 : Exécution de la mission
 
-###### 1. Exécution générale de la mission
-
 <!-- tableau id=p033-t231 pages=33 -->
-\1. Exécution générale de la mission
+- **Titre** : 1. Exécution générale de la mission
 
 | En M€ | + | Programme 110 › AE | Programme 110 › CP | Programme 209 › AE | Programme 209 › CP | Total Mission › AE | Total Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -682,14 +668,12 @@ Recommandation n°2 : Dans le cadre d’un réaménagement de l’architecture b
 | Fonds de concours |  |  |  | 4,83 | 4,83 | 4,83 | 4,83 |
 | Total des crédits disponibles |  | 855,46 | 1 072,48 | 1 732,61 | 1 699,45 | 2 588,07 | 2 771,93 |
 | Crédits consommés |  | 789,71 | 989,00 | 1 662,97 | 1 666,18 | 2 452,68 | 2 655,17 |
+
+- **Source** : MAEDI, DG Trésor, Chorus présentation Cour.
 <!-- /tableau -->
 
-Source : MAEDI, DG Trésor, Chorus présentation Cour.
-
-###### 2. Exécution par titre
-
 <!-- tableau id=p033-t571 pages=33 -->
-\2. Exécution par titre
+- **Titre** : 2. Exécution par titre
 
 | M€ | Programme 110 › AE | Programme 110 › CP | Programme 209 › AE | Programme 209 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -699,17 +683,15 @@ Source : MAEDI, DG Trésor, Chorus présentation Cour.
 | Titre 6 | 748,69 | 411,83 | 1 428,86 | 1 426,40 | 2 177,55 | 1 838,23 |
 | Titre 7 | 35,00 | 570,84 | - | - | 35,00 | 570,84 |
 | Total | 789,71 | 989,00 | 1 662,97 | 1 666,18 | 2 452,68 | 2 655,17 |
-<!-- /tableau -->
 
-Source : MAEDI, DG Trésor, Chorus présentation Cour.
+- **Source** : MAEDI, DG Trésor, Chorus présentation Cour.
+<!-- /tableau -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-###### 3. Exécution par action et sous-action
-
 <!-- tableau id=p034-t194 pages=34 -->
-\3. Exécution par action et sous-action
+- **Titre** : 3. Exécution par action et sous-action
 
 | Programme 110 (en M€) | + | AE en € | CP en € |
 | --- | --- | --- | --- |
@@ -738,17 +720,15 @@ Source : MAEDI, DG Trésor, Chorus présentation Cour.
 | Action 07 | Coopération communautaire | 598,08 | 598,08 |
 | Action 09 | Actions de co-développement | 0,65 | 1,30 |
 | Total |  | 1 462,37 | 1 465,59 |
-<!-- /tableau -->
 
-Source : MAEDI, DG Trésor, Chorus présentation Cour.
+- **Source** : MAEDI, DG Trésor, Chorus présentation Cour.
+<!-- /tableau -->
 
 <!-- p. 35 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 35 -->
 
-###### 4. Exécution du titre 2 CAS et hors CAS
-
 <!-- tableau id=p035-t208 pages=35 -->
-\4. Exécution du titre 2 CAS et hors CAS
+- **Titre** : 4. Exécution du titre 2 CAS et hors CAS
 
 | En M€ | P209 |
 | --- | --- |
@@ -761,19 +741,17 @@ Source : MAEDI, DG Trésor, Chorus présentation Cour.
 | Ecart | 2,91 |
 | CAS | -0,42 |
 | hors CAS | 3,33 |
-<!-- /tableau -->
 
-Source : MAEDI.
+- **Source** : MAEDI.
+<!-- /tableau -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
 
 ###### Annexe n° 2 : Les dépenses d’interventions
 
-###### 1. Les dépenses d’intervention du programme 110
-
 <!-- tableau id=p036-t231 pages=36 -->
-\1. Les dépenses d’intervention du programme 110
+- **Titre** : 1. Les dépenses d’intervention du programme 110
 
 | En M€ › Catégorie | Exécution 2014 › AE | Exécution 2014 › CP | LFI 2015 › AE | LFI 2015 › CP | Exécution 2015 › AE | Exécution 2015 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -812,17 +790,15 @@ Source : MAEDI.
 | › Autres projets de coopération technique mis en œuvre par Expertise France + Institut pour la Méditerranée | 1,19 |
 | Sous-total | 356,59 |
 | TOTAL DES DEPENSES D’INTERVENTIONS | 411,83 |
-<!-- /tableau -->
 
-Source : DG Trésor.
+- **Source** : DG Trésor.
+<!-- /tableau -->
 
 <!-- p. 37 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 37 -->
 
-###### 2. Les dépenses d’intervention du programme 209
-
 <!-- tableau id=p037-t222 pages=37 -->
-\2. Les dépenses d’intervention du programme 209
+- **Titre** : 2. Les dépenses d’intervention du programme 209
 
 | En M€ (CP) | Exécution 2014 | LFI 2015 | Exécution 2015 |
 | --- | --- | --- | --- |
@@ -848,6 +824,6 @@ Source : DG Trésor.
 |  | Autres dépenses | 112,2 |
 | Total |  | 828,4 |
 | Total des dépenses d’intervention |  | 1 426,4 |
-<!-- /tableau -->
 
-Source : MAEDI.
+- **Source** : MAEDI.
+<!-- /tableau -->

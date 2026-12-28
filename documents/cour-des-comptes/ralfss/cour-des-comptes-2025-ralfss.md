@@ -29,7 +29,6 @@ errata: []
 ##### Mai 2025
 
 <!-- p. 3 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ## Sommaire
 
@@ -61,7 +60,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 <!-- sommaire -->
 - Chapitre II Des dérives continues dans l’exécution de l’Ondam, un pilotage efficace à retrouver — p. 87
@@ -91,7 +89,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 <!-- sommaire -->
   - SOMMAIRE — p. 5
@@ -124,7 +121,6 @@ errata: []
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 <!-- sommaire -->
 - Chapitre VIII La fraude aux retraites versées à l’étranger : des améliorations à poursuivre pour mieux la prévenir et la réduire — p. 255
@@ -156,7 +152,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 <!-- sommaire -->
   - SOMMAIRE — p. 7
@@ -195,7 +190,6 @@ errata: []
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 <!-- sommaire -->
 - III - Un retour à l’emploi à favoriser dans l’intérêt des assurés et des comptes sociaux — p. 433
@@ -214,7 +208,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ## Procédures et méthodes
 
@@ -230,7 +223,6 @@ La préparation du rapport est assurée, au sein de la Cour, par la chambre char
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 L’indépendance institutionnelle des juridictions financières et
 
@@ -249,7 +241,6 @@ Le rapporteur général était M. Fourrier, conseiller maître, et son adjoint �
 Le projet de rapport a été délibéré par la sixième chambre de la Cour les 23 octobre 2024, 22, 24 janvier 2025, 12, 13, 14, 17, 21 et 28 mars 2025.
 
 <!-- p. 11 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 PROCÉDURES ET MÉTHODES
 
@@ -275,7 +266,6 @@ Cour des comptes, composé de M. Moscovici, Premier président, M. Rolland, rapp
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 - le 1er avril 2025 par le comité du rapport public et des programmes de la
 
@@ -290,7 +280,6 @@ Les rapports publics de la Cour des comptes sont accessibles en ligne sur le sit
 Ils sont diffusés par La Documentation Française.
 
 <!-- p. 13 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ## Délibéré
 
@@ -314,14 +303,12 @@ MM. Bertucci, Michaut, Bonnaud, Mme Pailot-Bonnétat, membres de la chambre du c
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Mme Wirgin, secrétaire générale, assurait le secrétariat de la chambre du conseil.
 
 Fait à la Cour, le 21 mai 2025
 
 <!-- p. 15 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ## Récapitulatif des recommandations
 
@@ -343,7 +330,6 @@ un pilotage efficace à retrouver
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Chapitre 3. Maitriser la dynamique des allégements généraux
 
@@ -370,7 +356,6 @@ un dispositif à réguler
 \12. Interdire l’exercice professionnel en établissement sous le statut de micro-entrepreneur au personnel paramédical (ministère du travail, de la santé, des solidarités et des familles).
 
 <!-- p. 17 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 RÉCAPITULATIF DES RECOMMANDATIONS
 
@@ -402,7 +387,6 @@ des progrès encore insuffisants depuis la crise sanitaire
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Chapitre 7. Le cumul emploi-retraite : un coût élevé, une cohérence
 
@@ -427,7 +411,6 @@ Chapitre 9. La gestion des indus par les caisses de sécurité sociale du régim
 \27. Doter chaque branche d’un outil intégré de gestion permettant la constatation des indus sur toute la durée légale de la prescription et leur recouvrement à tous les stades de la procédure (ministère du travail, de la santé, des solidarités et des familles, caisses nationales d’assurance maladie, d’assurance vieillesse et des allocations familiales).
 
 <!-- p. 19 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 RÉCAPITULATIF DES RECOMMANDATIONS
 
@@ -453,7 +436,6 @@ face à des enjeux démographiques cruciaux
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Chapitre 11. Les pharmacies d’officine : un modèle en mutation
 
@@ -478,7 +460,6 @@ en charge rapide, une qualité de service en deçà des attentes
 \42. Rendre obligatoire la transmission à l’Agence de recouvrement et d’intermédiation des pensions alimentaires des données relatives au nombre des séparations extra-judiciaires enregistrées par les notaires, précisant l’existence d’enfants à charge et le montant d’éventuelles pensions alimentaires (ministère du travail, de la santé, des solidarités
 
 <!-- p. 21 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 RÉCAPITULATIF DES RECOMMANDATIONS
 
@@ -504,7 +485,6 @@ un retour à l’emploi favorisé
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Chapitre 14. La retraite des artistes-auteurs : une indispensable
 
@@ -517,7 +497,6 @@ restructuration de la gestion
 \51. Transférer à l’Urssaf Limousin les missions actuellement confiées à la sécurité sociale des artistes-auteurs (affiliation, gestion de l’action sociale et information) et confier à une instance nationale de représentation des artistes-auteurs le soin d’arbitrer les cas les plus complexes en matière d’affiliation et d’action sociale (ministère du travail, de la santé, de la solidarité et des familles, ministère de la culture, sécurité sociale des artistes-auteurs, Agence centrale des organismes de sécurité sociale).
 
 <!-- p. 23 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ## Introduction générale
 
@@ -545,7 +524,6 @@ Une aggravation continue est attendue, à 22,1 Md€ en 2025 et à 24,1 Md€ en
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 (CNRACL) permettront certes de stabiliser le déficit de la branche vieillesse autour de 5 Md€. Toutefois, le déficit de la branche maladie continuera à augmenter et devrait atteindre près de 17 Md€ en 2028 si l’objectif national de dépenses est respecté. Le résultat de la branche autonomie se dégradera progressivement et sera de près de - 3 Md€ en 2028.
 
@@ -568,7 +546,6 @@ sociales à mieux maîtriser
 Les allègements généraux de cotisations sociales ont pour objet de réduire le coût du travail pour les employeurs. Ces dernières années, leur montant a progressé plus rapidement que les recettes de la sécurité sociale
 
 <!-- p. 25 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 INTRODUCTION GÉNÉRALE
 
@@ -592,7 +569,6 @@ Pour limiter les dérives, l’exercice des fonctions à titre intérimaire a é
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Chapitre V - Le personnel non soignant à l’hôpital public :
 
@@ -617,7 +593,6 @@ une cohérence à établir
 Les possibilités pour des personnes à la retraite de cumuler leurs pensions avec les revenus d’une activité, poursuivie ou reprise, ont été
 
 <!-- p. 27 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 INTRODUCTION GÉNÉRALE
 
@@ -641,7 +616,6 @@ Pour réduire le montant des indus, les caisses de sécurité sociale du régime
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ##### Partie III - Services financés par la sécurité sociale :
 
@@ -658,7 +632,6 @@ La branche autonomie, créée en 2020, est gérée par la caisse nationale de so
 Face aux enjeux du vieillissement de la population et de l’accélération de la dépendance dans les vingt prochaines années, il est nécessaire de disposer de projections fiables sur l’évolution des besoins et des conditions de leur financement. La CNSA devrait, a minima, mieux
 
 <!-- p. 29 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 INTRODUCTION GÉNÉRALE
 
@@ -688,7 +661,6 @@ La généralisation de ce service public a suscité de fortes contraintes opéra
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Chapitre XIII - Les pensions d’invalidité : des évolutions nécessaires, un retour à l’emploi à favoriser
 
@@ -705,14 +677,12 @@ Les artistes-auteurs constituent une population composite, aux revenus disparate
 Il apparaît nécessaire de revoir certaines règles spécifiques aux artistes-auteurs en matière de retraite dans une perspective de simplification et de meilleure équité entre les artistes-auteurs et les autres professions, et de poursuivre la restructuration engagée pour davantage d’efficience.
 
 <!-- p. 31 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ## Première partie
 
 ## Une trajectoire des comptes sociaux hors de contrôle
 
 <!-- p. 33 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ## Chapitre I
 
@@ -723,7 +693,6 @@ Il apparaît nécessaire de revoir certaines règles spécifiques aux artistes-a
 ## vigoureuses de redressement
 
 <!-- p. 35 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -738,7 +707,6 @@ Le chapitre analyse les causes du déficit constaté en 2024, en présentant les
 [^2]: 2 L’ensemble des Robss (régime général, régimes agricoles et régimes spéciaux) est regroupé dans cinq branches : maladie, maternité, invalidité et décès (branche maladie) ; accidents du travail et maladies professionnelles ; vieillesse et veuvage (branche vieillesse) ; famille et, depuis 2021, autonomie. Le FSV assure le financement du minimum vieillesse et d’autres prestations de solidarité. Il sera supprimé en 2026 en application de la loi de financement pour 2025. 3 Voir le chapitre II du présent rapport : « Des dérives continues dans l’exécution de l’Ondam, un pilotage efficace à retrouver ». 4 Cour des comptes, La situation financière de la sécurité sociale, un déficit devenu structurel malgré les mesures envisagées pour 2025, communication à la Commission des affaires sociales de l’Assemblée nationale et à la Commission des affaires sociales du Sénat, octobre 2024.
 
 <!-- p. 37 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 UN FINANCEMENT DE LA SÉCURITÉ SOCIALE NON ASSURÉ À TERME SAUF MESURES VIGOUREUSES DE REDRESSEMENT
 
@@ -758,16 +726,13 @@ Note : La loi de financement de la sécurité sociale (LFSS) pour 2022 a été a
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 La branche maladie porte, à elle seule, 90 % du déficit (- 13,8 Md€), et explique la totalité de l’écart par rapport à la prévision initiale pour 2024. L’amélioration constatée en 2023 résultait en totalité de la fin des dépenses covid, marge qui a disparu en 2024.
 
 La dégradation du solde de la branche vieillesse par rapport à 2023, due au mécanisme de revalorisation des pensions, était prévue. La réduction de l’excédent de la branche accidents du travail et maladies professionnelles résulte d’un transfert de cotisations au profit de la branche vieillesse, décidé par la loi de financement rectificative d’avril 2023 portant réforme des retraites. Le résultat de la branche famille, dont les recettes étaient sous-estimées en loi de financement initiale, est comparable à celui de 2023. Enfin, le retour en 2024 à une situation excédentaire pour la branche autonomie résulte de l’attribution à cette branche de 0,15 point supplémentaire de contribution sociale généralisée (effet de 2,6 Md€)5.
 
-###### Tableau n° 1 : soldes des régimes obligatoires de base de la sécurité sociale et du fonds de solidarité vieillesse (en Md€)
-
 <!-- tableau id=p038-t397 pages=38 -->
-Tableau n° 1 : soldes des régimes obligatoires de base de la sécurité sociale et du fonds de solidarité vieillesse (en Md€)
+- **Titre** : Tableau n° 1 : soldes des régimes obligatoires de base de la sécurité sociale et du fonds de solidarité vieillesse (en Md€)
 
 |  | Réalisé 2024 | LFSS 2024 | Écart à la prévision | Réalisé 2023 | Écart 2024/ 2023 |
 | --- | --- | --- | --- | --- | --- |
@@ -780,16 +745,15 @@ Tableau n° 1 : soldes des régimes obligatoires de base de la sécurité social
 | FSV | 1,1 | 0,8 | 0,3 | 1,1 | 0,0 |
 | Vieillesse + FSV | - 4,5 | - 5,0 | 0,5 | - 1,5 | - 3,0 |
 | Total Robss + FSV | - 15,3 | - 10,5 | - 4,8 | - 10,8 | - 4,5 |
-<!-- /tableau -->
 
-Note : l’ordre de mention des branches est celui de l’article L. 200-2 du code de la sécurité sociale. Source : Cour des comptes d’après la LFSS pour 2024 et les comptes définitifs 2022 et 2023
+- **Note** : l’ordre de mention des branches est celui de l’article L. 200-2 du code de la sécurité sociale. Source : Cour des comptes d’après la LFSS pour 2024 et les comptes définitifs 2022 et 2023
+<!-- /tableau -->
 
 L’aggravation du déficit constaté par rapport à la prévision initiale en loi de financement de la sécurité sociale tient, pour les trois quarts, au moindre rendement des recettes, en particulier de TVA, et pour le solde, à une dynamique plus forte des dépenses, notamment de la branche maladie.
 
 [^5]: 5 Transfert prévu par la loi du 7 août 2020 relative à la dette sociale et à l’autonomie.
 
 <!-- p. 39 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 UN FINANCEMENT DE LA SÉCURITÉ SOCIALE NON ASSURÉ À TERME SAUF MESURES VIGOUREUSES DE REDRESSEMENT
 
@@ -799,10 +763,8 @@ UN FINANCEMENT DE LA SÉCURITÉ SOCIALE NON ASSURÉ À TERME SAUF MESURES VIGOUR
 
 En 2024, les produits des régimes obligatoires de base et du fonds de solidarité vieillesse, nets de charges pour non-recouvrement, se sont élevés à 627,8 Md€. Ce montant de produits nets représente une hausse de 4,6 % par rapport à 2023 mais il est inférieur de 0,6 % à celui prévu par la loi de financement pour 2024.
 
-###### Tableau n° 2 : produits nets par nature de recettes (en Md€)
-
 <!-- tableau id=p039-t297 pages=39 -->
-Tableau n° 2 : produits nets par nature de recettes (en Md€)
+- **Titre** : Tableau n° 2 : produits nets par nature de recettes (en Md€)
 
 |  | Réalisé 2024 | LFSS 2024 | Écart à la prévision | Écart à la prévision | Réalisé 2023 | Écart 24 / 23 | Écart 24 / 23 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -815,9 +777,9 @@ Tableau n° 2 : produits nets par nature de recettes (en Md€)
 | Transferts nets reçus | 12,3 | 12,1 | 0,2 | 1,5 % | 12,7 | - 0,4 | - 3,3 % |
 | Autres produits nets | 17,7 | 17,5 | 0,2 | 1,1 % | 16,2 | 1,5 | 9,3 % |
 | Total Robss + FSV | 627,8 | 631,5 | - 3,7 | - 0,6 % | 600,0 | 27,8 | 4,6 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après la LFSS pour 2024 et les comptes définitifs 2023 et 2024
+- **Source** : Cour des comptes d’après la LFSS pour 2024 et les comptes définitifs 2023 et 2024
+<!-- /tableau -->
 
 Comme pour le budget de l’État6, la prévision des recettes fiscales attendues a été trop optimiste, principalement du fait d’une hypothèse de croissance de 1,4 % peu réaliste, ce qu’avait à l’époque souligné le Haut Conseil des finances publiques qui l’estimait « élevée »7. Elle a été réajustée à 1,0 % en avril 20248. Par ailleurs, l’hypothèse de progression de la masse salariale, sur laquelle reposent les prévisions de recettes des cotisations et de la plus grande partie de la CSG, a été plus élevée que la progression constatée, pour la deuxième année consécutive9.
 
@@ -825,7 +787,6 @@ Comme pour le budget de l’État6, la prévision des recettes fiscales attendue
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Les branches ont des structures de recettes différentes. Celle dont l’origine est la plus ancienne, accidents du travail et maladies professionnelles, est financée par des cotisations patronales10 et la plus récente, autonomie, par des taxes affectées. Les trois autres disposent d’une part variable de ces deux types de recettes et de transferts de l’État ou internes à la sécurité sociale. Seule la branche maladie perçoit une fraction de TVA.
 
@@ -842,7 +803,6 @@ Un deuxième effet jouant en sens contraire est que, en période d’inflation, 
 [^10]: 10 Le taux des cotisations dépend de la taille de l’entreprise, de son secteur d’activité et de son degré de sinistralité. 11 Voir sur ce point le rapport à la commission des comptes de la sécurité sociale d’octobre 2024, fiche éclairage 3.1 Impacts du choc d’inflation 2022-2023 sur les comptes des régimes de base et du FSV. 12 Voir le chapitre III du présent rapport Maîtriser la dynamique des allègements généraux de cotisations sociales, contribuer à l’équilibre financier de la sécurité sociale.
 
 <!-- p. 41 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 UN FINANCEMENT DE LA SÉCURITÉ SOCIALE NON ASSURÉ À TERME SAUF MESURES VIGOUREUSES DE REDRESSEMENT
 
@@ -860,12 +820,9 @@ Le rendement du forfait social14 a légèrement diminué (- 0,9 %), alors qu’u
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
-
-###### Tableau n° 3 : produits nets par branches (en Md€)
 
 <!-- tableau id=p042-t198 pages=42 -->
-Tableau n° 3 : produits nets par branches (en Md€)
+- **Titre** : Tableau n° 3 : produits nets par branches (en Md€)
 
 |  | Réalisé 2024 | LFSS 2024 | Écart à la prévision | Écart à la prévision | Réalisé 2023 | Écart 2024 / 2023 | Écart 2024 / 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -877,18 +834,16 @@ Tableau n° 3 : produits nets par branches (en Md€)
 | Total Robss | 626,4 | 630,3 | - 3,9 | - 0,6 % | 598,5 | 27,9 | 4,7 % |
 | FSV | 21,6 | 21,4 | 0,2 | 0,9 % | 20,4 | 1,2 | 5,9 % |
 | Robss + FSV | 627,8 | 631,5 | - 3,7 | - 0,6 % | 600,0 | 27,8 | 4,6 % |
-<!-- /tableau -->
 
-Note : les cinq lignes des branches, qui comprennent des transferts entre branches, ne doivent pas être additionnées (ce qui conduirait à des doubles comptes). La comparaison de ce tableau avec le suivant relatif aux charges permet de retrouver les soldes présentés dans le tableau n° 1. Source : Cour des comptes d’après la LFSS 2024 et les comptes définitifs 2023 et 2024
+- **Note** : les cinq lignes des branches, qui comprennent des transferts entre branches, ne doivent pas être additionnées (ce qui conduirait à des doubles comptes). La comparaison de ce tableau avec le suivant relatif aux charges permet de retrouver les soldes présentés dans le tableau n° 1. Source : Cour des comptes d’après la LFSS 2024 et les comptes définitifs 2023 et 2024
+<!-- /tableau -->
 
 #### C - Une hausse des dépenses due à la revalorisation des prestations et au rythme d’évolution de l’Ondam
 
 Les charges nettes des régimes obligatoires de base et du FSV s’élèvent en 2024 à 643,1 Md€, en augmentation de 5,3 % par rapport à 2023, avec des évolutions contrastées entre branches.
 
-###### Tableau n° 4 : charges nettes par branches (en Md€)
-
 <!-- tableau id=p042-t521 pages=42 -->
-Tableau n° 4 : charges nettes par branches (en Md€)
+- **Titre** : Tableau n° 4 : charges nettes par branches (en Md€)
 
 |  | Réalisé 2024 | LFSS 2024 | Écart à la prévision | Écart à la prévision | Réalisé 2023 | Écart 2024 / 2023 | Écart 2024 / 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -905,7 +860,6 @@ Tableau n° 4 : charges nettes par branches (en Md€)
 Même note que pour le tableau n° 3 sur la non-addition des lignes. Source : Cour des comptes d’après la LFSS 2024 et les comptes définitifs 2023 et 2024
 
 <!-- p. 43 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 UN FINANCEMENT DE LA SÉCURITÉ SOCIALE NON ASSURÉ À TERME SAUF MESURES VIGOUREUSES DE REDRESSEMENT
 
@@ -927,7 +881,6 @@ Hors Ondam, les dépenses des branches maladie et accidents du travail - maladie
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Les prestations d’incapacité permanente de la branche accidents du travail – maladies professionnelles s’établissent à 4,7 Md€, en hausse de 3,8 %, l’effet de la revalorisation étant en partie compensé par une baisse du nombre de bénéficiaires. Les autres dépenses de la branche (2,7 Md€, en baisse globale de 2 %) sont constituées de compensations et de transferts à d’autres régimes, notamment une contribution au profit de la branche maladie au titre de la sous-déclaration des accidents du travail et maladies professionnelles (1,2 Md€ en 2024, comme en 2023), en application de l’article L. 176-1 du code de la sécurité sociale.
 
@@ -937,10 +890,8 @@ Les dépenses de la branche vieillesse s’élèvent à 293,8 Md€ pour tous le
 
 Pour les assurés du régime général (au nombre de 15,4 millions au 31 décembre 2024, soit + 1 %), les prestations légales vieillesse atteignent 160,9 Md€, soit 56 % des prestations légales de l’ensemble des régimes de base et 80 % des prestations légales de cet ensemble hors fonctionnaires.
 
-###### Tableau n° 5 : prestations légales de la branche vieillesse du régime général (en Md€)
-
 <!-- tableau id=p044-t547 pages=44 -->
-Tableau n° 5 : prestations légales de la branche vieillesse du régime général (en Md€)
+- **Titre** : Tableau n° 5 : prestations légales de la branche vieillesse du régime général (en Md€)
 
 |  | 2024 › Droits › propres | 2024 › Droits › dérivés | 2024 › Total | 2023 › Droits › propres | 2023 › Droits › dérivés | 2023 › Total | Écart › 2024/2023 | Écart › (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -948,12 +899,11 @@ Tableau n° 5 : prestations légales de la branche vieillesse du régime génér
 | Minimum vieillesse | 3,8 | 0,2 | 4,0 | 3,5 | 0,2 | 3,6 | 0,4 | 9,7 % |
 | Majorations | 5,8 | 0,8 | 6,6 | 4,7 | 0,7 | 5,4 | 1,2 | 22,0 % |
 | Total | 147,0 | 13,9 | 160,9 | 136,3 | 13,2 | 149,6 | 11,3 | 7,5 % |
+
+- **Source** : comptes de la branche vieillesse du régime général
 <!-- /tableau -->
 
-Source : comptes de la branche vieillesse du régime général
-
 <!-- p. 45 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 UN FINANCEMENT DE LA SÉCURITÉ SOCIALE NON ASSURÉ À TERME SAUF MESURES VIGOUREUSES DE REDRESSEMENT
 
@@ -971,12 +921,9 @@ En 2024, les charges nettes de la branche famille s’élèvent à 57,8 Md€19,
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
-
-###### Tableau n° 6 : prestations versées par la branche famille (en Md€)
 
 <!-- tableau id=p046-t198 pages=46 -->
-Tableau n° 6 : prestations versées par la branche famille (en Md€)
+- **Titre** : Tableau n° 6 : prestations versées par la branche famille (en Md€)
 
 |  | 2024 | 2023 | Écart 2024/2023 | Écart 2024/2023 |
 | --- | --- | --- | --- | --- |
@@ -986,9 +933,9 @@ Tableau n° 6 : prestations versées par la branche famille (en Md€)
 | Total prestations légales | 33,7 | 32,7 | 1,0 | 3,1 % |
 | Prestations extra-légales | 7,0 | 6,5 | 0,5 | 7,6 % |
 | Total prestations branche famille | 40,7 | 39,2 | 1,5 | 3,9 % |
-<!-- /tableau -->
 
-Source : comptes de la branche famille
+- **Source** : comptes de la branche famille
+<!-- /tableau -->
 
 La croissance des prestations résulte surtout de la revalorisation légale de la base mensuelle de calcul des allocations familiales (+ 4,6 % au 1er avril 2024). Un deuxième facteur est que les plafonds de ressources pour bénéficier des allocations ont augmenté plus rapidement que les ressources des allocataires en 2022, année de référence pour le calcul des allocations 2024, du fait de la forte inflation (l’inverse avait été constaté en 2023). Enfin, le dynamisme (+ 7,2 %) des allocations de soutien familial versées aux parents isolés (3,3 Md€) provient en partie de la généralisation, début 2023, de l’intermédiation des pensions alimentaires21, qui contribue à augmenter l’effectif éligible à ces prestations.
 
@@ -999,7 +946,6 @@ Ces hausses sont atténuées par la diminution des naissances (de 2,5 % en 2024,
 [^21]: 21 Cf. chapitre XII du présent rapport : Le service public des pensions alimentaires : une montée en charge rapide, une qualité de service en deçà des attentes.
 
 <!-- p. 47 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 UN FINANCEMENT DE LA SÉCURITÉ SOCIALE NON ASSURÉ À TERME SAUF MESURES VIGOUREUSES DE REDRESSEMENT
 
@@ -1009,10 +955,8 @@ UN FINANCEMENT DE LA SÉCURITÉ SOCIALE NON ASSURÉ À TERME SAUF MESURES VIGOUR
 
 En 2024, les charges nettes de la branche autonomie s’élèvent à 39,9 Md€, en hausse de 6,7 % (après 6,8 % en 2023 et 8,1 % en 2022). Elles sont essentiellement constituées de prestations.
 
-###### Tableau n° 7 : prestations versées par la branche autonomie (Md€)
-
 <!-- tableau id=p047-t271 pages=47 -->
-Tableau n° 7 : prestations versées par la branche autonomie (Md€)
+- **Titre** : Tableau n° 7 : prestations versées par la branche autonomie (Md€)
 
 |  | 2024 | 2023 | Écart | Écart |
 | --- | --- | --- | --- | --- |
@@ -1021,9 +965,9 @@ Tableau n° 7 : prestations versées par la branche autonomie (Md€)
 | Autres concours et subventions | 1,7 | 1,2 | 0,5 | 40,4 % |
 | Allocation d’éducation de l’enfant handicapé | 1,6 | 1,5 | 0,1 | 8,5 % |
 | Total | 39,7 | 37,2 | 2,5 | 6,7% |
-<!-- /tableau -->
 
-Source : comptes de la branche autonomie
+- **Source** : comptes de la branche autonomie
+<!-- /tableau -->
 
 Les quatre cinquièmes des prestations correspondent au financement des établissements et services pour personnes âgées (16,1 Md€ en 2024, + 5 %) et pour personnes en situation de handicap (15,2 Md€, + 3,7 %), qui constituent deux sous-objectifs de l’Ondam. Les progressions résultent de la poursuite des revalorisations salariales, issues notamment du Ségur de la santé et de ses extensions, de la hausse précitée du point d’indice, et de plans visant à adapter et à transformer l’offre : médicalisation des établissements d’hébergement pour personnes âgées dépendantes, renforcement des services de soins infirmiers à domicile.
 
@@ -1035,7 +979,6 @@ Enfin, la branche finance l’allocation d’éducation de l’enfant handicapé
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ##### 6 - La compensation par la sécurité sociale de l’extension des allègements généraux de cotisations
 
@@ -1050,7 +993,6 @@ La loi de financement rectificative de la sécurité sociale d’avril 2023 port
 Sur longue période, la part des dépenses de sécurité sociale dans le produit intérieur brut progresse plus rapidement que celle des recettes. L’écart s’était réduit dans la décennie 2010 jusqu’à aboutir à une quasi résorption du déficit de la sécurité sociale en 2018 et en 2019. L’accroissement prévu du déficit, en l’absence de mesures de redressement, conduit à la progression continue d’une dette non financée, qui fragilise à terme la pérennité de la sécurité sociale.
 
 <!-- p. 49 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 UN FINANCEMENT DE LA SÉCURITÉ SOCIALE NON ASSURÉ À TERME SAUF MESURES VIGOUREUSES DE REDRESSEMENT
 
@@ -1068,12 +1010,9 @@ En deux ans, le déficit de la sécurité sociale aura ainsi plus que doublé. L
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
-
-###### Tableau n° 8 : comparaison des prévisions en loi de financement de la sécurité sociale 2025 et des réalisations 2024 (Md€)
 
 <!-- tableau id=p050-t210 pages=50 -->
-Tableau n° 8 : comparaison des prévisions en loi de financement de la sécurité sociale 2025 et des réalisations 2024 (Md€)
+- **Titre** : Tableau n° 8 : comparaison des prévisions en loi de financement de la sécurité sociale 2025 et des réalisations 2024 (Md€)
 
 |  | LFSS › 2025 | Réalisé › 2024 | Écart LFSS › 2025 / réalisé 2024 | Écart LFSS › 2025 / réalisé 2024 |
 | --- | --- | --- | --- | --- |
@@ -1085,9 +1024,9 @@ Tableau n° 8 : comparaison des prévisions en loi de financement de la sécurit
 | Famille | 0,4 | 1,1 | - 0,7 |  |
 | Autonomie | - 0,7 | 1,3 | - 2,0 |  |
 | Total soldes Robss + FSV | - 22,1 | - 15,3 | - 6,8 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après la LFSS 2025 et les comptes 2024
+- **Source** : Cour des comptes d’après la LFSS 2025 et les comptes 2024
+<!-- /tableau -->
 
 La communication précitée de la Cour, en octobre 2024, analysait les mesures d’économie envisagées pour 2025 par le PLFSS (15 Md€) ; elles ont été finalement réduites de 5,6 Md€ dans la loi de financement publiée le 28 février 2025 pour atteindre seulement 9,4 Md€.
 
@@ -1100,7 +1039,6 @@ Malgré cela, la tenue de l’objectif 2025 reste fragile. Elle suppose la réal
 Par ailleurs, une annulation des crédits des établissements publics de santé et médico-sociaux, mis en réserve pour couvrir un éventuel nouveau dérapage des dépenses de soins de ville, ne serait pas sans conséquence sur la situation financière dégradée de ces établissements.
 
 <!-- p. 51 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 UN FINANCEMENT DE LA SÉCURITÉ SOCIALE NON ASSURÉ À TERME SAUF MESURES VIGOUREUSES DE REDRESSEMENT
 
@@ -1122,7 +1060,6 @@ La progression des dépenses de la branche autonomie serait très supérieure à
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ##### 2 - Des prévisions économiques trop optimistes
 
@@ -1139,7 +1076,6 @@ L’aggravation prévue du déficit après 2025 viendra essentiellement du creus
 [^27]: 27 Haut Conseil des finances publiques, avis n° HCFP-2025-1, janvier 2025. 28 À l’occasion du rapport d’avancement annuel 2025 du plan budgétaire et structurel à moyen terme 2025-2029, qui remplace dorénavant le programme de stabilité. 29 Haut Conseil des finances publiques, avis n° HCFP-2025-3, avril 2025.
 
 <!-- p. 53 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 UN FINANCEMENT DE LA SÉCURITÉ SOCIALE NON ASSURÉ À TERME SAUF MESURES VIGOUREUSES DE REDRESSEMENT
 
@@ -1149,10 +1085,8 @@ UN FINANCEMENT DE LA SÉCURITÉ SOCIALE NON ASSURÉ À TERME SAUF MESURES VIGOUR
 
 L’annexe de la loi de financement pour 2025 donne la trajectoire prévisionnelle des régimes obligatoires de base et du FSV jusqu’en 2028.
 
-###### Tableau n° 9 : trajectoire 2025 - 2028 d’après la loi de financement de la sécurité sociale pour 2025 (Md€)
-
 <!-- tableau id=p053-t271 pages=53 -->
-Tableau n° 9 : trajectoire 2025 - 2028 d’après la loi de financement de la sécurité sociale pour 2025 (Md€)
+- **Titre** : Tableau n° 9 : trajectoire 2025 - 2028 d’après la loi de financement de la sécurité sociale pour 2025 (Md€)
 
 | Montant du solde | 2025 | 2026 | 2027 | 2028 |
 | --- | --- | --- | --- | --- |
@@ -1172,7 +1106,6 @@ Le déficit de la sécurité sociale continuerait à se creuser, à un rythme pl
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### Graphique n° 3 : trajectoire financière 2021-2028 des soldes des branches maladie et vieillesse + FSV (en Md€)
 
@@ -1183,7 +1116,6 @@ Par rapport à la précédente trajectoire publiée en loi de financement pour 2
 En effet, seule mesure prise à ce stade sur les 11 recommandations du rapport précité des inspections sur la CNRACL, la hausse de 12 points du taux de cotisation employeurs sur 4 ans rapporterait 7,3 Md€ en 2028. Le déficit de la caisse, estimé ainsi à 2,4 Md€ en 2025, se réduirait à 0,4 Md€ en 2028, mais se creuserait de nouveau ensuite, du fait de la dégradation continue du ratio entre cotisants et pensionnés.
 
 <!-- p. 55 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 UN FINANCEMENT DE LA SÉCURITÉ SOCIALE NON ASSURÉ À TERME SAUF MESURES VIGOUREUSES DE REDRESSEMENT
 
@@ -1203,7 +1135,6 @@ La trajectoire de dépenses de la branche, qui ne dispose pas de réserves, repo
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Dans son précédent rapport annuel sur l’application des lois de financement de la sécurité sociale31, la Cour relevait un point de bascule, le déficit devenant supérieur en 2027 à la capacité annuelle d’amortissement par la caisse d’amortissement de la dette sociale (16 Md€ en 2025, cf. infra) conduisant à une croissance continue de l’endettement. Ce constat est désormais fortement aggravé : le point de bascule de la hausse de l’endettement est atteint dès 2025 et la prévision de déficit 2027 est supérieure d’un tiers à ce qu’elle était en 2024.
 
@@ -1211,10 +1142,8 @@ Dans son précédent rapport annuel sur l’application des lois de financement 
 
 L’annexe de la loi de financement pour 2025 présente les principales hypothèses économiques sur lesquelles repose la trajectoire jusqu’en 2028.
 
-###### Tableau n° 10 : principales hypothèses de l’annexe de la LFSS 2025
-
 <!-- tableau id=p056-t374 pages=56 -->
-Tableau n° 10 : principales hypothèses de l’annexe de la LFSS 2025
+- **Titre** : Tableau n° 10 : principales hypothèses de l’annexe de la LFSS 2025
 
 |  | 2025 | 2026 | 2027 | 2028 |
 | --- | --- | --- | --- | --- |
@@ -1231,16 +1160,13 @@ Pour les années 2026-2028, le Haut Conseil des finances publiques a estimé en 
 [^31]: 31 « La situation financière de la sécurité sociale : une trajectoire de déficits non maîtrisés, un redressement nécessaire », rapport sur l’application de la loi de financement de la sécurité sociale 2024, chapitre I, mai 2024. 32 Avis n° HCFP-2024-4, octobre 2024.
 
 <!-- p. 57 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 UN FINANCEMENT DE LA SÉCURITÉ SOCIALE NON ASSURÉ À TERME SAUF MESURES VIGOUREUSES DE REDRESSEMENT
 
 57
 
-###### Tableau n° 11 : révision des hypothèses macroéconomiques en avril 2025 (en %)
-
 <!-- tableau id=p057-t210 pages=57 -->
-Tableau n° 11 :  révision des hypothèses macroéconomiques en avril 2025 (en %)
+- **Titre** : Tableau n° 11 :  révision des hypothèses macroéconomiques en avril 2025 (en %)
 
 |  | 2026 | 2027 | 2028 |
 | --- | --- | --- | --- |
@@ -1248,9 +1174,9 @@ Tableau n° 11 :  révision des hypothèses macroéconomiques en avril 2025 (en 
 | › (révision par rapport à la LFSS) | (- 0,2) | (- 0,1) | (- 0,1) |
 | › Inflation (hors tabac) | 1,4 % | 1,75 % | 1,75 % |
 | › (révision par rapport à la LFSS) | (- 0,35) | (0,0) | (0,0) |
-<!-- /tableau -->
 
-Source : annexes de la LFSS 2025, rapport d’avancement 2025 du plan budgétaire et structurel à moyen terne 2025-2029, et avis HCFP
+- **Source** : annexes de la LFSS 2025, rapport d’avancement 2025 du plan budgétaire et structurel à moyen terne 2025-2029, et avis HCFP
+<!-- /tableau -->
 
 #### C - Une dette croissante et non financée, qui appelle des mesures fortes de retour à l’équilibre
 
@@ -1266,12 +1192,9 @@ La loi n° 2020-992 du 7 août 2020 relative à la dette sociale et à l'autonom
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
-
-###### Tableau n° 12 : montants pris en charge par la Cades (en Md€)
 
 <!-- tableau id=p058-t198 pages=58 -->
-Tableau n° 12 :  montants pris en charge par la Cades (en Md€)
+- **Titre** : Tableau n° 12 :  montants pris en charge par la Cades (en Md€)
 
 |  | 2020 | 2021 | 2022 | 2023 | 2024 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1282,18 +1205,16 @@ Tableau n° 12 :  montants pris en charge par la Cades (en Md€)
 | Dotation établissements de santé |  | 5,0 | 5,0 | 3,0 |  | 13,0 |
 | Déficit branche maladie 2023 |  |  |  |  | 8,8 | 8,8 |
 | Total | 20,0 | 40,0 | 40,0 | 27,2 | 8,8 | 136,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les comptes des exercices 2020 et 2021 et les décrets n° 2020-1074 du 19 août 2020, n° 2021-40 du 19 janvier 2021, n° 2022-23 du 11 janvier 2022, n° 2023-12 du 11 janvier 2023, n° 2024-176 du 6 mars 2024 et n° 2024-952 du 23 octobre 2024.
+- **Source** : Cour des comptes d’après les comptes des exercices 2020 et 2021 et les décrets n° 2020-1074 du 19 août 2020, n° 2021-40 du 19 janvier 2021, n° 2022-23 du 11 janvier 2022, n° 2023-12 du 11 janvier 2023, n° 2024-176 du 6 mars 2024 et n° 2024-952 du 23 octobre 2024.
+<!-- /tableau -->
 
 Les 8,8 Md€ restant disponibles à la Cades en 2024 ont été utilisés pour couvrir une partie du déficit 2023 de la branche maladie (11,1 Md€).
 
 À partir de 2024, les déficits nouveaux ne peuvent plus être repris par la Cades, dont les ressources serviront à rembourser la dette sociale qui lui a été affectée jusqu’à la cessation de son activité, prévue en 2033. La dette sociale, incluant celle de la CNRACL dont la situation nette est devenue négative depuis 2022, continuerait ainsi à augmenter, sans perspective de résorption à terme, pour dépasser 180 Md€ en 2028, dont plus de 110 Md€ pèseraient alors sur l’Acoss.
 
-###### Tableau n° 13 : projection de la dette sociale jusqu’en 2028 (Md€)
-
 <!-- tableau id=p058-t510 pages=58 -->
-Tableau n° 13 : projection de la dette sociale jusqu’en 2028 (Md€)
+- **Titre** : Tableau n° 13 : projection de la dette sociale jusqu’en 2028 (Md€)
 
 |  | 2023 | 2024 | 2025 (p) | 2026 (p) | 2027 (p) | 2028 (p) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1304,12 +1225,11 @@ Tableau n° 13 : projection de la dette sociale jusqu’en 2028 (Md€)
 | dont pesant sur l’Acoss | 16,5 | 19,6 | 41,6 | 65 | 89 | 113 |
 | Encours moyen annuel Acoss | 19,1 | 26,6 | 46,0 | 70 | 90 | 115 |
 | Plafond d’emprunt Acoss | 45,0 | 45,0 | 65,0 | 90 | 110 | 135 |
+
+- **Note** : pour 2026-2028 les plafonds d’emprunt indiqués, qui ne figurent pas dans la trajectoire votée, sont une projection mécanique en fonction de l’encours moyen prévisible. Source : Cour des comptes d’après la LFSS 2025 et les projections Acoss, Cades et CNRACL
 <!-- /tableau -->
 
-Note : pour 2026-2028 les plafonds d’emprunt indiqués, qui ne figurent pas dans la trajectoire votée, sont une projection mécanique en fonction de l’encours moyen prévisible. Source : Cour des comptes d’après la LFSS 2025 et les projections Acoss, Cades et CNRACL
-
 <!-- p. 59 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 UN FINANCEMENT DE LA SÉCURITÉ SOCIALE NON ASSURÉ À TERME SAUF MESURES VIGOUREUSES DE REDRESSEMENT
 
@@ -1331,7 +1251,6 @@ L’agence est donc exposée au risque de taux des marchés à court-terme, susc
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Il faut distinguer le niveau annuel moyen d’endettement porté sur l’exercice et le pic d’emprunt, dont le montant est plafonné par la loi de financement. En 2025, l’Acoss doit pouvoir, sans risque particulier, porter un endettement moyen de 46 Md€ et un pic d’emprunt, prévu en décembre, qui approcherait le plafond de 65 Md€ fixé en loi de financement. Un endettement annuel moyen de 70 Md€ et un pic de 90 Md€ en 2026 comparable au niveau atteint au plus fort de la crise sanitaire (95 Md€ en 2020 et 2021) présentent un plus grand degré de risque qui supposerait un accueil positif des marchés pour lever les montants correspondants.
 
@@ -1346,7 +1265,6 @@ Le stock de dette de la sécurité sociale qui s’accumulerait d’ici 2028 sel
 [^37]: 37 Partie II : Des réformes nécessaires pour assurer un redressement pérenne des comptes sociaux.
 
 <!-- p. 61 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 UN FINANCEMENT DE LA SÉCURITÉ SOCIALE NON ASSURÉ À TERME SAUF MESURES VIGOUREUSES DE REDRESSEMENT
 
@@ -1358,7 +1276,6 @@ En février 2025, la Cour a ainsi transmis au Premier ministre une communication
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### ______________________ CONCLUSION ______________________
 
@@ -1373,7 +1290,6 @@ Cette dette va en effet reposer sur des financements à court terme de plus en p
 C’est pourquoi la Cour appelle à un rétablissement durable des comptes de la sécurité sociale par des mesures énergiques portant en premier lieu sur les dépenses. Elle a formulé en ce sens des propositions dans sa note de synthèse d’avril 2025 concernant l’objectif national de dépenses de l’assurance maladie, qui reprennent des propositions formulées dans ses précédents rapports, et détaille de nouvelles recommandations dans les chapitres de la partie II du présent rapport.
 
 <!-- p. 63 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ## Chapitre I Bis.
 
@@ -1386,7 +1302,6 @@ C’est pourquoi la Cour appelle à un rétablissement durable des comptes de la
 ## de la sécurité sociale pour 2024
 
 <!-- p. 65 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -1405,7 +1320,6 @@ Sous certaines observations portant sur leur réalisation, sur leur présentatio
 [^39]: 39 La combinaison désigne la consolidation des comptes d’entités sans lien en capital entre elles, mais entretenant des relations suffisamment étroites pour justifier que soient établis des comptes communs dans lesquels sont éliminées leurs opérations réciproques.
 
 <!-- p. 67 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU DE SITUATION PATRIMONIALE DE LA SÉCURITÉ SOCIALE POUR 2024
 
@@ -1427,7 +1341,6 @@ Pour l’application de ces dispositions, sont soumis à l’approbation du Parl
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Le tableau d’équilibre de l’ensemble des régimes obligatoires de base regroupe les données du régime général et celles de trente-et-un régimes spéciaux, dont le détail est récapitulé en annexe au présent chapitre.
 
@@ -1446,16 +1359,13 @@ En 2024, selon les tableaux d’équilibre établis par la DSS au 23 avril 2025,
 [^42]: 42 Comme c’est le cas, par exemple, dans la comptabilité budgétaire de l’État. 43 Depuis 1996, les organismes de sécurité sociale doivent tenir leur comptabilité en droits constatés. 44 Selon les données du projet de loi d’approbation des comptes de la sécurité sociale pour 2023, déposé le 31 mai 2024 et non adopté par le Parlement.
 
 <!-- p. 69 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU DE SITUATION PATRIMONIALE DE LA SÉCURITÉ SOCIALE POUR 2024
 
 69
 
-###### Tableau n° 14 : tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale au titre de 2024 (en Md€)
-
 <!-- tableau id=p069-t210 pages=69 -->
-Tableau n° 14 :  tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale au titre de 2024 (en Md€)
+- **Titre** : Tableau n° 14 :  tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale au titre de 2024 (en Md€)
 
 |  | Recettes | Dépenses | Soldes |
 | --- | --- | --- | --- |
@@ -1473,14 +1383,14 @@ Tableau n° 14 :  tableau d’équilibre de l’ensemble des régimes obligatoir
 ###### Tableau n° 15 : tableau d’équilibre des organismes concourant au financement des régimes obligatoires de base de sécurité sociale
 
 <!-- tableau id=p069-t461 pages=69 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
 | Fonds de solidarité vieillesse | 21,6 | 20,5 | 1,1 |
-<!-- /tableau -->
 
-Source : DSS
+- **Source** : DSS
+<!-- /tableau -->
 
 #### B - Avis de la Cour
 
@@ -1490,7 +1400,6 @@ Conformément aux dispositions de l’article LO. 111-4-6 du code de la sécurit
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 À cette fin, la Cour s’assure du correct établissement des tableaux d’équilibre à partir des données comptables des entités entrant dans leur champ, de l’élimination de l’ensemble des produits et des charges réciproques de ces entités, de la pertinence des autres retraitements effectués au regard des principes comptables et de la permanence des méthodes mises en œuvre. De manière générale, elle apprécie la qualité de l’information procurée au Parlement à travers et à l’appui des tableaux d’équilibre.
 
@@ -1503,7 +1412,6 @@ En application de l’article LO. 111-4-6 du code de la sécurité sociale, auqu
 [^46]: 46 Sur cette question, voir C- 1 infra.
 
 <!-- p. 71 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU DE SITUATION PATRIMONIALE DE LA SÉCURITÉ SOCIALE POUR 2024
 
@@ -1531,7 +1439,6 @@ Cette opinion affecte l’appréciation qui peut être portée sur la ligne « f
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Dans ses opinions sur les comptes des autres branches du régime général de sécurité sociale, la Cour a constaté des anomalies comptables de moindre importance, ainsi que des insuffisances d’éléments probants à l’appui des montants comptabilisés dues à l’insuffisante capacité des dispositifs de contrôle interne à prévenir ou à détecter les erreurs d’attribution et de calcul des prestations sociales.
 
@@ -1548,16 +1455,13 @@ Dans ses opinions sur les comptes des autres branches du régime général de s�
 [^48]: 48 Mentionnés dans la liste figurant en annexe 1 au PLFSS pour 2025. 49 Régimes gérés par la Caisse des dépôts et consignations, à l’exception de la CNRACL, ainsi que le régime de retraite de la Banque de France.
 
 <!-- p. 73 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU DE SITUATION PATRIMONIALE DE LA SÉCURITÉ SOCIALE POUR 2024
 
 73
 
-###### Tableau n° 16 : synthèse des opinions exprimées par les auditeurs externes sur les états financiers de l’exercice 2024 des régimes obligatoires de base et du FSV
-
 <!-- tableau id=p073-t222 pages=73 -->
-Tableau n° 16 :  synthèse des opinions exprimées par les auditeurs externes sur les états financiers de l’exercice 2024 des régimes obligatoires de base et du FSV
+- **Titre** : Tableau n° 16 :  synthèse des opinions exprimées par les auditeurs externes sur les états financiers de l’exercice 2024 des régimes obligatoires de base et du FSV
 
 |  | Branches du régime général | Autres régimes | En % des charges brutes 2024 |
 | --- | --- | --- | --- |
@@ -1576,7 +1480,6 @@ S’agissant des autres régimes, la Cour constate que leurs comptes ont été c
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ##### 2 - Des modalités d’élaboration des tableaux d’équilibre non conformes au cadre normatif en vigueur
 
@@ -1605,7 +1508,6 @@ De ce fait, elles minorent les montants des produits et des charges par rapport 
 En application de l’article LO. 111-3-13 du code de la sécurité sociale, est soumis à l’approbation du Parlement un rapport figurant en annexe du projet de loi d’approbation des comptes de la sécurité sociale, qui retrace la situation patrimoniale, au 31 décembre 2024, des régimes
 
 <!-- p. 75 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU DE SITUATION PATRIMONIALE DE LA SÉCURITÉ SOCIALE POUR 2024
 
@@ -1627,12 +1529,9 @@ Le tableau de situation patrimoniale au 31 décembre 2024 reflète une légère 
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
-
-###### Tableau n° 17 : tableau de situation patrimoniale au 31 décembre 2024 (en Md€)
 
 <!-- tableau id=p076-t209 pages=76-77 -->
-Tableau n° 17 : tableau de situation patrimoniale au 31 décembre 2024 (en Md€)
+- **Titre** : Tableau n° 17 : tableau de situation patrimoniale au 31 décembre 2024 (en Md€)
 
 | ACTIF (en Md€) | 2024 | 2023 | PASSIF (en Md€) | 2024 | 2023 |
 | --- | --- | --- | --- | --- | --- |
@@ -1687,13 +1586,11 @@ Tableau n° 17 : tableau de situation patrimoniale au 31 décembre 2024 (en Md�
 
 <!-- p. 77 -->
 <!-- entete-page: AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU DE SITUATION PATRIMONIALE DE LA SÉCURITÉ SOCIALE POUR 2024 77 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Note : Les sous-totaux et totaux affichés ne correspondent pas systématiquement à la somme des montants, en raison de l’application des règles d’arrondis. Source : DSS
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Par analogie avec la présentation du compte général de l’État, le montant des fonds propres (- 93,4 Md€ au 31 décembre 2024, contre - 92,2 Md€ fin 2023) pourrait être assimilé à la situation nette consolidée des entités entrant dans le champ des LFSS.
 
@@ -1712,7 +1609,6 @@ L’endettement financier net de la sécurité sociale, qui correspond à la dif
 [^54]: 54 Pour l’essentiel, l’endettement social est porté par la Cades et par l’Acoss. 55 Les actifs financiers sont principalement détenus par le FRR (20,4 Md€), la Cades (6,4 Md€), le régime de retraites de la Banque de France (11,8 Md€), non doté de la personnalité morale, l’Acoss (27,0 Md€) et la MSA (2,6 Md€). 56 Du fait notamment de la diminution des titres de créances négociables (- 1,7 Md€). 57 Sous l’effet de l’augmentation des disponibilités (+3,6 Md€) tandis que les dépôts de garantie ont diminué (- 1,6 Md€).
 
 <!-- p. 79 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU DE SITUATION PATRIMONIALE DE LA SÉCURITÉ SOCIALE POUR 2024
 
@@ -1734,7 +1630,6 @@ En application du 2° de l'article LO. 111-4-6 du code de la sécurité sociale,
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 La fiabilité des données comptables intégrées au tableau de situation
 
@@ -1755,7 +1650,6 @@ Par ailleurs, la Cour appelle l’attention sur les six éléments suivants, né
 [^61]: 61 Avis n° 2003-07 du conseil national de la comptabilité (CNC), modifié par l’avis n° 2008-10 du 5 juin 2008.
 
 <!-- p. 81 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU DE SITUATION PATRIMONIALE DE LA SÉCURITÉ SOCIALE POUR 2024
 
@@ -1775,7 +1669,6 @@ en contrepartie du transfert à cette caisse, décidé par le conseil général 
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 #### C - Motivations détaillées de l’avis de la Cour
 
@@ -1788,7 +1681,6 @@ S’agissant des entités comprises dans le champ du tableau de situation patrim
 [^67]: 67 Des retraitements ont, par ailleurs, été effectués par rapport au bilan combiné certifié afin d’intégrer uniquement les données comptables relatives au régime de base. 68 Le rapport des commissaires aux comptes 2024 de la Cades a été remis le 24 avril 2025, avant la publication par la Cour, en mai, du rapport de certification des comptes du régime général pour l’exercice 2024.
 
 <!-- p. 83 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU DE SITUATION PATRIMONIALE DE LA SÉCURITÉ SOCIALE POUR 2024
 
@@ -1814,12 +1706,9 @@ La Cour formule ainsi les recommandations suivantes au ministère de la santé, 
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
-
-##### Annexe : régimes intégrés au tableau d’équilibre
 
 <!-- tableau id=p084-t195 pages=84 -->
-Annexe : régimes intégrés au tableau d’équilibre
+- **Titre** : Annexe : régimes intégrés au tableau d’équilibre
 
 |  | Risque Maladie-Invalidité | Risque AT-MP | Risque Vieillesse |
 | --- | --- | --- | --- |
@@ -1829,23 +1718,21 @@ Annexe : régimes intégrés au tableau d’équilibre
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU DE SITUATION PATRIMONIALE DE LA SÉCURITÉ SOCIALE POUR 2024
 
 <!-- tableau id=p085-t176 pages=85 -->
-85
+- **Titre** : 85
 
 |  | Risque Maladie-Invalidité | Risque AT-MP | Risque Vieillesse |
 | --- | --- | --- | --- |
 | Caisse de retraites du personnel de la Comédie Française (CRPCF) Régime d’indemnisation des sapeurs-pompiers communaux non professionnels (Risp) Rentes accidents du travail des ouvriers civils des établissements militaires (Ratocem) Paris (Mairie, Département, AP-HP) |  | X X | X X |
 | › Préfecture du Haut-Rhin CRFCE (agents des chemins de fer d’Éthiopie) CRRFOM (agents des chemins de fer d’outre-mer) |  |  | X X X |
+
+- **Note** : les tableaux reposent sur la notion de branche et non de risque. Par conséquent, les prestations effectivement prises en charge peuvent varier entre les régimes identifiés comme disposant d’une même branche. Il en résulte que le risque invalidité est conventionnellement inclus dans la branche maladie pour les personnes n’ayant pas encore atteint l’âge légal de départ à la retraite et dans la branche vieillesse après. Certains régimes d’assurance vieillesse servent des pensions d’invalidité ou de rentes : lorsque ce sont les seules prestations incluses dans les comptes de la branche, il est indiqué *. Source : tableau 1 - liste des régimes, annexe 1 au PLFSS 2025
 <!-- /tableau -->
 
-Note : les tableaux reposent sur la notion de branche et non de risque. Par conséquent, les prestations effectivement prises en charge peuvent varier entre les régimes identifiés comme disposant d’une même branche. Il en résulte que le risque invalidité est conventionnellement inclus dans la branche maladie pour les personnes n’ayant pas encore atteint l’âge légal de départ à la retraite et dans la branche vieillesse après. Certains régimes d’assurance vieillesse servent des pensions d’invalidité ou de rentes : lorsque ce sont les seules prestations incluses dans les comptes de la branche, il est indiqué *. Source : tableau 1 - liste des régimes, annexe 1 au PLFSS 2025
-
 <!-- p. 87 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ## Chapitre II
 
@@ -1856,7 +1743,6 @@ Note : les tableaux reposent sur la notion de branche et non de risque. Par cons
 ## efficace à retrouver
 
 <!-- p. 89 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -1871,7 +1757,6 @@ Le présent chapitre caractérise l’évolution de l’Ondam en 2024 en analysa
 [^69]: 69 256,4 Md€ avec dépenses covid, en progression de 3,3 %. Les données provisoires des comptes de l’exercice seront consolidées en mars 2026. 70 Cour des comptes, L’Objectif national des dépenses d’assurance maladie (Ondam) : maîtriser sa progression en veillant à la qualité des soins, avril 2025.
 
 <!-- p. 91 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 DES DÉRIVES CONTINUES DANS L’EXÉCUTION DE L’ONDAM, UN PILOTAGE EFFICACE À RETROUVER
 
@@ -1895,7 +1780,6 @@ Lecture : l’Ondam comprend six sous-objectifs correspondant aux secteurs de l�
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ### I - En 2024, une occasion manquée de retour à une maîtrise de l’exécution de l’Ondam
 
@@ -1905,18 +1789,16 @@ Avant la crise sanitaire, de 2011 à 2019, l’Ondam fixé en loi de financement
 
 L’exécution de l’Ondam n’est toujours pas revenue sous contrôle comme avant la crise sanitaire. Le constat des dépenses 2023 a été révisé nettement et tardivement. En 2024, un nouveau dépassement a été constaté malgré des conditions normales d’exécution.
 
-###### Tableau n° 18 : évolution de l’Ondam en 2024 (en Md€)
-
 <!-- tableau id=p092-t428 pages=92 -->
-Tableau n° 18 : évolution de l’Ondam en 2024 (en Md€)
+- **Titre** : Tableau n° 18 : évolution de l’Ondam en 2024 (en Md€)
 
 |  | LFSS | Constat mars 2025 | Écart | Écart en % |
 | --- | --- | --- | --- | --- |
 | Ondam | 254,9 | 256,4 | 1,5 | 0,6 % |
 | Ondam hors covid | 254,7 | 256,0 | 1,3 | 0,5 % |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données de la direction de la sécurité sociale
+- **Source** : Cour des comptes à partir des données de la direction de la sécurité sociale
+<!-- /tableau -->
 
 ##### 1 - Une révision tardive à la hausse du dépassement au titre de 2023
 
@@ -1927,7 +1809,6 @@ Le surcroît de dépenses 2023 apparu tardivement n’a pas été intégré en c
 [^72]: 72 + 0,2 M€ de provisions sur créances, + 0,1 M€ de produits de santé, + 0,1 M€ sur la part tarif des établissements de santé, + 0,1 M€ de dépenses des conventions internationales.
 
 <!-- p. 93 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 DES DÉRIVES CONTINUES DANS L’EXÉCUTION DE L’ONDAM, UN PILOTAGE EFFICACE À RETROUVER
 
@@ -1949,7 +1830,6 @@ Enfin, contrairement aux années précédentes, aucun aléa externe n’est venu
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 La provision spécifique inscrite en mesure nouvelle et destinée à prendre en compte le risque d’inflation exceptionnelle constituait aussi une marge (0,7 Md€)74.
 
@@ -1964,7 +1844,6 @@ Cette dégradation, qualifiée par le comité d’alerte de « point de fuite ma
 [^74]: 74 La construction de l’Ondam 2024 a provisionné les charges liées à une hypothèse d’inflation de 2,5 % en deux étages. Le tendanciel a intégré, par convention, une prévision d’inflation de 1 %, soit la moyenne 2010-2019. Une provision supplémentaire a été répartie entre les sous-objectifs des soins de ville (0,3 Md€), des établissements de santé (0,3 Md€) et les établissements et services médico-sociaux (0,1 Md€). 75 Avis du comité d’alerte de l’Ondam du 15 avril 2025.
 
 <!-- p. 95 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 DES DÉRIVES CONTINUES DANS L’EXÉCUTION DE L’ONDAM, UN PILOTAGE EFFICACE À RETROUVER
 
@@ -1984,7 +1863,6 @@ Dans son avis du 26 juillet 2024, le comité d’alerte de l’Ondam avait appel
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Bien qu’accrues par rapport aux années précédentes, les mesures de régulation sont toutefois restées encore insuffisantes en 2024.
 
@@ -1999,7 +1877,6 @@ En 2024, selon des informations disponibles partiellement, les mesures de maîtr
 [^78]: 78 Elle vise à réduire les dépenses de santé inutiles, redondantes voire délétères, sans porter atteinte à la qualité des soins (par exemple : prescriptions injustifiées de transport sanitaire, d’indemnités journalières ou de produits de santé inadaptés). Elle se concrétise par des mesures incitatives pour améliorer les prescriptions. Voir Cour des comptes, La maîtrise médicalisée des dépenses de santé : une régulation inaboutie, Ralfss 2023. 79 L’objectif de la maîtrise médicalisée des dépenses de santé de 775 M€ a été réalisé à hauteur de 167 M€ en 2022, dernière année renseignée. Voir annexe Ondam du PLFSS 2022 et rapport d’évaluation des programmes de sécurité sociale maladie du Placss 2023.
 
 <!-- p. 97 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 DES DÉRIVES CONTINUES DANS L’EXÉCUTION DE L’ONDAM, UN PILOTAGE EFFICACE À RETROUVER
 
@@ -2015,7 +1892,6 @@ La régulation des dépenses de l’Ondam a été, en partie, renforcée sur les
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 a) Des mises en réserve de crédits en partie inopérantes
 
@@ -2034,7 +1910,6 @@ La mise en œuvre d’une partie des autres mesures nouvelles aurait pu être su
 [^80]: 80 L’article 20 de la loi de programmation des finances publiques pour les années 2023 à 2027 prévoit que « À compter du 1er janvier 2024, une fraction représentant 0,3 % du montant de l’Ondam est mise en réserve au début de chaque exercice ». 81 Les autres annulations de crédits ont concerné les établissements et services médico-sociaux (134 M€) et diverses autres rubriques (127 M€).
 
 <!-- p. 99 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 DES DÉRIVES CONTINUES DANS L’EXÉCUTION DE L’ONDAM, UN PILOTAGE EFFICACE À RETROUVER
 
@@ -2060,7 +1935,6 @@ De 2021 à 2024, le cumul des dépassements de l’Ondam en exécution par rappo
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 La reprise de ces dépassements, année après année, dans le socle de dépenses, sans remise en cause ni atténuation des mesures nouvelles, conduit à une augmentation mécanique des dépenses de l’Ondam. Par conséquent, il est essentiel à l’avenir d’éviter tout dépassement de l’Ondam en exécution.
 
@@ -2077,7 +1951,6 @@ Au-delà de 2025, la trajectoire inscrite en LFSS pour 2025 prévoit un ralentis
 [^84]: 84 Voir aussi le rapport à la commission des comptes de la sécurité sociale, octobre 2024, fiche 3.2 « Retour sur l’évolution de l’Ondam entre 2019 et 2023 » qui détaille l’évolution de l’Ondam entre dépenses exceptionnelles et évolutions courantes.
 
 <!-- p. 101 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 DES DÉRIVES CONTINUES DANS L’EXÉCUTION DE L’ONDAM, UN PILOTAGE EFFICACE À RETROUVER
 
@@ -2095,7 +1968,6 @@ De 2023 à 2024, la progression de l’Ondam hors covid de 3,4 % recouvre des é
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### Graphique n° 8 : exécution de l'Ondam hors covid par sous-objectif (en Md€)
 
@@ -2106,16 +1978,13 @@ Source : lois de financement de la sécurité sociale, mise en forme Cour des co
 Entre les sous-objectifs de l’Ondam, les dépenses des soins de ville sont celles qui ont le plus progressé en 2024 (+ 4,4 %, soit + 4,7 Md€). Cette progression est encore plus marquée hors produits de santé (+ 4,6 %). Les plus fortes hausses concernent notamment les indemnités journalières (+ 8 %) et certaines dépenses d’honoraires, en particulier des masseurs-kinésithérapeutes (+ 5,2 %), des infirmiers (+ 4,9 %) et des médecins spécialistes (+ 4,6 %). Les importantes revalorisations conventionnelles signées en 2023, avec des effets financiers sur 2024, auraient dû être l’occasion d’une meilleure régulation.
 
 <!-- p. 103 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 DES DÉRIVES CONTINUES DANS L’EXÉCUTION DE L’ONDAM, UN PILOTAGE EFFICACE À RETROUVER
 
 103
 
-###### Tableau n° 19 : exécution 2024 des soins de ville (en Md€)
-
 <!-- tableau id=p103-t198 pages=103 -->
-Tableau n° 19 : exécution 2024 des soins de ville (en Md€)
+- **Titre** : Tableau n° 19 : exécution 2024 des soins de ville (en Md€)
 
 | En Md€ | Réalisé 2024 provisoire | Réalisé 2023 définitif | Écart 2024/2023 | Écart 2024/2023 |
 | --- | --- | --- | --- | --- |
@@ -2142,13 +2011,12 @@ Tableau n° 19 : exécution 2024 des soins de ville (en Md€)
 | Total produits de santé en soins de ville | 34,3 | 33,0 | 1,3 | 3,8 % |
 | Total soins de ville | 109,9 | 105,6 | 4,4 | 4,2 % |
 | Total soins de ville hors covid | 109,6 | 105,0 | 4,7 | 4,4 % |
-<!-- /tableau -->
 
-Source : direction de la sécurité sociale, mise en forme Cour des comptes
+- **Source** : direction de la sécurité sociale, mise en forme Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ##### 1 - Une progression exceptionnelle et atypique des indemnités journalières
 
@@ -2167,7 +2035,6 @@ Toujours sur le périmètre du régime général, de 2019 à 2023, les indemnit�
 [^88]: 88 Les IJ pour maternité et invalidité ne sont pas comptabilisées dans l’Ondam. 89 Drees, Arrêts maladie : au-delà des effets de la crise sanitaire, une accélération depuis 2019, décembre 2024.
 
 <!-- p. 105 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 DES DÉRIVES CONTINUES DANS L’EXÉCUTION DE L’ONDAM, UN PILOTAGE EFFICACE À RETROUVER
 
@@ -2185,12 +2052,9 @@ La progression des dépenses de ces seules professions a globalement atteint 3,5
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
-
-###### Tableau n° 20 : décomposition de l’évolution des honoraires des professionnels de santé bénéficiant de nouvelles dispositions conventionnelles ou arbitrales depuis 2023
 
 <!-- tableau id=p106-t222 pages=106 -->
-Tableau n° 20 : décomposition de l’évolution des honoraires des professionnels de santé bénéficiant de nouvelles dispositions conventionnelles ou arbitrales depuis 2023
+- **Titre** : Tableau n° 20 : décomposition de l’évolution des honoraires des professionnels de santé bénéficiant de nouvelles dispositions conventionnelles ou arbitrales depuis 2023
 
 | en M€ | Variation honoraires 2023-2024 | % | Effet 2024 des conventions signées en 2023 | % | Dynamique des dépenses d’honoraires | % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2205,12 +2069,11 @@ Tableau n° 20 : décomposition de l’évolution des honoraires des professionn
 | Transporteurs sanitaires | 232 | 3,8 % | 205 | 3,3 % | 27 | 0,4 % |
 | Autres conventions | 31 | 10,6 % | 31 | 9,7 % | 0 | - 0,1 % |
 | Total honoraires (hors produits de santé et hors covid) | 2 014 | 3,5 % | 961 | 1,6 % | 1 052 | 1,8 % |
+
+- **Note** : les effets des conventions sont des estimations ; la dynamique des dépenses d’honoraires est calculée comme le résidu entre la variation des honoraires et l’effet estimé des conventions. Source : Cour des comptes à partir des données de la direction de la sécurité sociale
 <!-- /tableau -->
 
-Note : les effets des conventions sont des estimations ; la dynamique des dépenses d’honoraires est calculée comme le résidu entre la variation des honoraires et l’effet estimé des conventions. Source : Cour des comptes à partir des données de la direction de la sécurité sociale
-
 <!-- p. 107 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 DES DÉRIVES CONTINUES DANS L’EXÉCUTION DE L’ONDAM, UN PILOTAGE EFFICACE À RETROUVER
 
@@ -2234,7 +2097,6 @@ En 2024, les dépenses du sous-objectif des établissements de santé s’élèv
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ##### 1 - Un retour au niveau d’activité d’avant la crise sanitaire
 
@@ -2251,7 +2113,6 @@ La dégradation du résultat a porté sur l’exploitation, dont le déficit est
 [^92]: 92 Données sur le champ de l’activité séjours en médecine, chirurgie et obstétrique en incluant les séances d’une durée inférieure à 24 heures, hors actes et consultations externes et hospitalisation à domicile. 93 Voir aussi le rapport à la commission des comptes de la Sécurité sociale, octobre 2024, fiche 3.3 Analyse de l’activité hospitalière après la crise sanitaire. 94 Le montant des sommes à payer à ce titre en fin d’exercice, selon les comptes combinés des hôpitaux publics, est passé de 3,8 Md€ en 2019 à 5,3 Md€ en 2023. 95 Les données de ce paragraphe sont issues de l’application Diamant de la DGFIP et encore provisoires pour 2024.
 
 <!-- p. 109 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 DES DÉRIVES CONTINUES DANS L’EXÉCUTION DE L’ONDAM, UN PILOTAGE EFFICACE À RETROUVER
 
@@ -2269,7 +2130,6 @@ La situation financière est devenue intenable et rend nécessaire une réorgani
 
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### Des aides à l’investissement hospitalier à prioriser (Ségur de la santé)
 
@@ -2290,7 +2150,6 @@ En 2023, le déficit de l’ensemble des établissements et services pour person
 [^98]: 98 Cour des comptes, La situation financière des hôpitaux après la crise sanitaire, 2023. 99 En 2023, il existe 7 062 Ehpad, 4 350 ESMS pour personnes adultes en situation de handicap et 2 589 pour enfants. Les données financières de 2024 ne sont pas disponibles.
 
 <!-- p. 111 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 DES DÉRIVES CONTINUES DANS L’EXÉCUTION DE L’ONDAM, UN PILOTAGE EFFICACE À RETROUVER
 
@@ -2310,7 +2169,6 @@ Les aides financières ponctuelles mobilisées depuis 2023 ont été mises en œ
 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 En amont, une meilleure coordination est à rechercher entre les acteurs (établissements de santé, médico-sociaux, services de soins infirmiers à domicile) afin d’améliorer la qualité des soins aux personnes fragilisées par l’âge ou le handicap, d’éviter les passages aux urgences et les prises en charge tardives plus couteuses.
 
@@ -2327,7 +2185,6 @@ Les dépenses brutes de produits de santé sont diminuées par les recettes att�
 [^103]: 103 La dépense nette prise en charge par l’assurance maladie est celle après remises et clause de sauvegarde versées par les entreprises pharmaceutiques. 104 Des remises conventionnelles sont reversées annuellement par les entreprises pharmaceutiques en fonction des ventes réalisées et des clauses conventionnelles négociées par le comité économique des produits de santé (CEPS). Les montants de l’année n sont arrêtés et versés en novembre de l’année n+1. 105 La clause de sauvegarde prévoit que lorsque l’activité du secteur, mesurée par son chiffre d’affaires, dépasse un certain seuil défini annuellement en LFSS, une contribution soit versée par les entreprises du secteur. Le rendement de cette contribution est plafonné à 1,6 Md€ en 2024 et en 2025 ainsi que la contribution individuelle due par chaque entreprise, qui ne peut excéder 10 % de son chiffre d’affaires hors taxes réalisé en France.
 
 <!-- p. 113 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 DES DÉRIVES CONTINUES DANS L’EXÉCUTION DE L’ONDAM, UN PILOTAGE EFFICACE À RETROUVER
 
@@ -2345,7 +2202,6 @@ Source : direction de la sécurité sociale, mise en forme Cour des comptes
 
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ##### 2 - De nouveaux enjeux de souveraineté sanitaire, une régulation par les prix moins efficace
 
@@ -2362,7 +2218,6 @@ Cela implique un renforcement et un suivi plus resserré des actions de maîtris
 [^107]: 107 Depuis la LFSS pour 2025 (art. 75), le comité économique des produits de santé doit intégrer la sécurisation des approvisionnements dans ses critères de tarification. 108 Des « avoirs » sur remises sont accordés, minorant les montants de remises versées par les entreprises qui produisent en France. 109 D’après le CEPS, cet objectif pourrait être majoré de 0,4 Md€ en l’absence d’accord entre le Gouvernement et les industries de santé sur un effort d’économie supplémentaire de 600 M€ sur le médicament.
 
 <!-- p. 115 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 DES DÉRIVES CONTINUES DANS L’EXÉCUTION DE L’ONDAM, UN PILOTAGE EFFICACE À RETROUVER
 
@@ -2381,7 +2236,6 @@ La Cour adresse, en conséquence, les recommandations suivantes au ministère de
 \5. dans la perspective du projet de loi de financement de la sécurité sociale pour 2026, préparer un programme pluriannuel de mesures de maîtrise sur la progression des dépenses de l’Ondam en développant la prévention en santé, en réorganisant l’offre de soins des établissements de santé et des établissements et services médico-sociaux et en recherchant un partage des efforts entre les acteurs du système de santé.
 
 <!-- p. 117 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ## Chapitre III
 
@@ -2394,7 +2248,6 @@ La Cour adresse, en conséquence, les recommandations suivantes au ministère de
 ## de la sécurité sociale
 
 <!-- p. 119 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -2411,7 +2264,6 @@ Dans les années récentes, le marché du travail s’est amélioré, permettant
 Le présent chapitre examine principalement les enjeux financiers des allègements généraux de cotisations sociales patronales pour la sécurité sociale, leur efficacité sur l’emploi et sur la compétitivité étant analysée en détail dans d’autres travaux. Dans cette perspective, il caractérise l’insuffisance des moyens de pilotage pour maîtriser leur dynamique (I). Malgré le principe de compensation financière, les allègements généraux fragilisent l’équilibre financier de la sécurité sociale et appellent des mesures de régulation (II).
 
 <!-- p. 121 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 MAÎTRISER LA DYNAMIQUE DES ALLÈGEMENTS GÉNÉRAUX DE COTISATIONS SOCIALES, CONTRIBUER À L’ÉQUILIBRE FINANCIER DE LA SÉCURITÉ SOCIALE
 
@@ -2435,7 +2287,6 @@ La perte de recettes pour la sécurité sociale, les régimes de retraite compl�
 
 <!-- p. 122 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### Graphique n° 11 : taux de cotisations sociales patronales (sécurité sociale, retraites complémentaires obligatoires, assurance chômage) par rapport au salaire brut en 2024 (en %)
 
@@ -2450,7 +2301,6 @@ Au gré des réformes, les allègements généraux de cotisations sociales patro
 Les allègements généraux de cotisations sociales reposent sur des objectifs et des dispositifs qui se sont progressivement superposés. Ils n’ont été ni soumis à condition ni encadrés financièrement.
 
 <!-- p. 123 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 MAÎTRISER LA DYNAMIQUE DES ALLÈGEMENTS GÉNÉRAUX DE COTISATIONS SOCIALES, CONTRIBUER À L’ÉQUILIBRE FINANCIER DE LA SÉCURITÉ SOCIALE
 
@@ -2480,7 +2330,6 @@ Un des volets de la politique de l’emploi en France est de réduire les cotisa
 
 <!-- p. 124 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Selon la direction de l'animation de la recherche, des études et des statistiques (Dares) du ministère chargé du travail, les allègements généraux de cotisations sociales patronales sont devenus le premier instrument financier de la politique de l’emploi112 pour représenter 39 % de son montant total (179 Md€ en 2022).
 
@@ -2493,7 +2342,6 @@ Les allègements généraux de cotisations sociales patronales ne sont soumis ni
 [^112]: 112 Dares, Résultats n° 44, 2024. Les autres mesures sont les aides sectorielles et géographiques, les contrats aidés, le soutien du revenu en cas d’absence d’emploi ou de réduction d’activité, l’accompagnement des personnes en recherche d’emploi, les dépenses de formation et d’incitations à l’activité. 113 Assemblée nationale, rapport de la mission d’évaluation et de contrôle des lois de financement de la sécurité sociale sur le contrôle de l’efficacité des exonérations de cotisations sociales, MM. Marc Ferracci et Jérôme Guedj, députés, 2023.
 
 <!-- p. 125 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 MAÎTRISER LA DYNAMIQUE DES ALLÈGEMENTS GÉNÉRAUX DE COTISATIONS SOCIALES, CONTRIBUER À L’ÉQUILIBRE FINANCIER DE LA SÉCURITÉ SOCIALE
 
@@ -2513,7 +2361,6 @@ Note : la forte hausse en 2019 tient à un effet de périmètre résultant de la
 
 <!-- p. 126 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Une telle évolution recouvre deux effets principaux. En premier lieu, elle correspond à des réformes successives : baisse des cotisations d’allocations familiales en 2015 (+ 7,1 Md€) ; baisse des cotisations d’assurance maladie et extension de la réduction générale dégressive aux cotisations Agirc-Arrco et Unédic en 2019 en contrepartie de la suppression du crédit d’impôt pour la compétitivité et l’emploi (CICE) (+ 26,6 Md€). En second lieu, à partir de 2021, les dispositifs d’allègements généraux de cotisations sociales ont révélé leur sensibilité aux créations d’emplois et à l’inflation : le montant des allègements généraux de cotisations (sécurité sociale, Agirc-Arrco, Unédic) a progressé de 18 Md€.
 
@@ -2526,7 +2373,6 @@ Source : données Acoss, mise en forme Cour des comptes
 Ces trois dernières années, la progression supplémentaire d’un point des allègements généraux par rapport à la masse salariale est la conséquence des revalorisations successives du Smic qui a crû plus rapidement que les salaires. Le nombre de salariés rémunérés entre 1 et 1,6 Smic a mécaniquement augmenté, ce qui s’est traduit par une hausse du montant des allègements généraux.
 
 <!-- p. 127 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 MAÎTRISER LA DYNAMIQUE DES ALLÈGEMENTS GÉNÉRAUX DE COTISATIONS SOCIALES, CONTRIBUER À L’ÉQUILIBRE FINANCIER DE LA SÉCURITÉ SOCIALE
 
@@ -2544,7 +2390,6 @@ Paradoxalement, comme le rapport Bozio-Wasmer115 l’a analysé, les revalorisat
 
 <!-- p. 128 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### La réforme des allègements généraux dans la LFSS pour 2025
 
@@ -2559,7 +2404,6 @@ La loi de programmation des finances publiques 2023-2027 a fixé un plafond d’
 [^119]: 119 Le pouvoir réglementaire peut ajuster le plafond d’éligibilité de la réduction générale dégressive entre 3 Smic au 1er janvier 2024 et 3 Smic en vigueur. 120 Article 21 de la loi n °2023-1195 du 18 décembre 2023 de programmation des finances publiques 2023-2027, équivalent à l’article 21 de la précédente loi pour 2018-2022. 121 En annexe 4 au PLFSS pour 2025 sur les exonérations et les exemptions de cotisations sociales, le ratio rapporte les seules exonérations de cotisations sociales aux recettes de la sécurité sociale, sans prendre en compte les exemptions de cotisations.
 
 <!-- p. 129 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 MAÎTRISER LA DYNAMIQUE DES ALLÈGEMENTS GÉNÉRAUX DE COTISATIONS SOCIALES, CONTRIBUER À L’ÉQUILIBRE FINANCIER DE LA SÉCURITÉ SOCIALE
 
@@ -2579,7 +2423,6 @@ Les allègements généraux de cotisations sociales patronales font l’objet d�
 
 <!-- p. 130 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 La première évaluation du comité d’évaluation des dépenses fiscales et des niches sociales (2011) concluait à l’efficacité des allègements généraux sur les bas salaires122. Des études postérieures ont pointé le besoin d’une analyse plus précise des conséquences à terme sur les bas salaires, la structure des qualifications et la capacité productive.
 
@@ -2596,7 +2439,6 @@ Parmi les travaux récents d’analyse de l’efficacité des allègements gén�
 [^122]: 122 Rapport du comité d’évaluation des dépenses fiscales et des niches sociales, 2011. 538 mesures dérogatoires fiscales et sociales ont fait l'objet d'un bilan coût/efficacité. 123 Institut des politiques publiques, Évaluation d’impact de la bascule du crédit d’impôt pour la compétitivité et l’emploi (CICE) en allègement de cotisations employeur, Antoine Bozio, Sophie Cottet, Clément Malgouyres, 2022. 124 Yannick L’Horty, Philippe Martin et Thierry Mayer, Op.cit. 125 Marc Ferracci et Jérôme Guedj, Députés, Op.cit. 126 Antoine Bozio et Étienne Wasmer, Op.cit. 127 Rapport annuel du groupe d’experts sur le Smic présidé par Stéphane Carcillo, 2024. 128 B. Lhommeau, V. Rémy, Les politiques d'allégements ont-elles un effet sur la mobilité salariale des travailleurs à bas salaire ? 2009 ; C. Malgouyres. Coût du travail et exportations : analyses sur données d'entreprises, 2019 ; J. Gautié, F. Lerais, Politiques d'exonération sur les bas salaires : usages et effets potentiels, 2024.
 
 <!-- p. 131 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 MAÎTRISER LA DYNAMIQUE DES ALLÈGEMENTS GÉNÉRAUX DE COTISATIONS SOCIALES, CONTRIBUER À L’ÉQUILIBRE FINANCIER DE LA SÉCURITÉ SOCIALE
 
@@ -2616,7 +2458,6 @@ Source : données de l’Acoss et du rapport à la Caisse de Compensation des Se
 
 <!-- p. 132 -->
 <!-- entete-page: 132 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Le bénéfice des allègements généraux varie donc fortement par secteur économique en fonction du niveau des salaires. Le ratio de la réduction générale dégressive aux cotisations rapportée au salaire atteint un maximum de 53 % dans l’hébergement et la restauration, secteur à forte main d’œuvre, et s’établit à 19 % dans les activités juridiques et d’ingénierie et 15 % dans la fabrication de produits informatiques. Cette hétérogénéité est à nuancer : les entreprises de ces derniers secteurs se fournissent auprès de secteurs à forte main d’œuvre et bénéficient indirectement des salaires plus faibles130.
 
@@ -2629,7 +2470,6 @@ Par rapport aux autres pays de l’OCDE, les allègements généraux de cotisati
 [^130]: 130 Conseil d’analyse économique, op.cit. 131 Antoine Bozio et Étienne Wasmer citant les résultats issus du modèle TaxBEN, Op.cit.
 
 <!-- p. 133 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 MAÎTRISER LA DYNAMIQUE DES ALLÈGEMENTS GÉNÉRAUX DE COTISATIONS SOCIALES, CONTRIBUER À L’ÉQUILIBRE FINANCIER DE LA SÉCURITÉ SOCIALE
 
@@ -2649,7 +2489,6 @@ Les simulations d’allègements de cotisations sociales sur l’emploi dans le 
 
 <!-- p. 134 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 En conséquence, le rapport préconise d’atténuer les allègements
 
@@ -2666,7 +2505,6 @@ En cas d’exonération de cotisations sociales, la loi du 25 juillet 1994132 di
 [^132]: 132 Article L. 131-7 du code de la sécurité sociale. Depuis la loi organique relative aux lois de financement de la sécurité sociale du 2 août 2005, seule la LFSS peut modifier une exonération existante, en créer une nouvelle ou prévoir la non-compensation d’une exonération. La Lolfss du 14 mars 2022 a renforcé ces dispositions.
 
 <!-- p. 135 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 MAÎTRISER LA DYNAMIQUE DES ALLÈGEMENTS GÉNÉRAUX DE COTISATIONS SOCIALES, CONTRIBUER À L’ÉQUILIBRE FINANCIER DE LA SÉCURITÉ SOCIALE
 
@@ -2690,23 +2528,20 @@ En second lieu, il a été décidé que les allègements de cotisations d’assu
 
 <!-- p. 136 -->
 <!-- entete-page: 136 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 De 2019 à 2021, la sécurité sociale a bénéficié d’un excédent de compensation de TVA. Depuis, la progression de la TVA a été moins dynamique que celle des allègements généraux de cotisations. Il en a résulté une charge croissante pour la sécurité sociale. En 2024, elle atteint 1,3 Md€, dont 0,8 Md€ pour l’Agirc-Arrco, supporté par la branche vieillesse, et 0,5 Md€ pour l’Unédic, réparti entre les trois branches excédentaires (autonomie, famille et AT-MP).
 
-###### Tableau n° 21 : évolution du solde de la compensation intégrale à l’Unédic et à l’Agirc-Arrco, à la charge de la sécurité sociale (en Md€)
-
 <!-- tableau id=p136-t374 pages=136 -->
-Tableau n° 21 : évolution du solde de la compensation intégrale à l’Unédic et à l’Agirc-Arrco, à la charge de la sécurité sociale (en Md€)
+- **Titre** : Tableau n° 21 : évolution du solde de la compensation intégrale à l’Unédic et à l’Agirc-Arrco, à la charge de la sécurité sociale (en Md€)
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Solde pour la sécurité sociale | 0,2 | 0,3 | 0,5 | - 0,5 | - 1,5 | - 1,3 |
 | dont Unédic | 0,2 | 0,0 | 0,2 | - 0,2 | - 0,6 | - 0,5 |
 | dont Agirc-Arrco | 0,0 | 0,3 | 0,3 | - 0,3 | - 0,9 | - 0,8 |
-<!-- /tableau -->
 
-Source : comptes combinés annuels de l’Acoss, estimations pour 2024
+- **Source** : comptes combinés annuels de l’Acoss, estimations pour 2024
+<!-- /tableau -->
 
 Cette « tuyauterie » financière n’est pas satisfaisante. Elle contribue à dégrader le déficit de la sécurité sociale sans levier de pilotage correspondant. Afin de clarifier les responsabilités, il serait préférable que l’État, qui a décidé le principe de la compensation intégrale à l’Agirc-Arrco et à l’Unédic, en assume seul la charge139.
 
@@ -2715,7 +2550,6 @@ En troisième lieu, la baisse de six points de cotisations d’assurance maladie
 [^138]: 138 La mise en œuvre du dispositif a fait l’objet de conventions de l’Acoss avec la Caisse centrale de la mutualité sociale agricole (CCMSA) et Pôle emploi, le 23 janvier 2019, et avec l’Agirc-Arrco, le 30 janvier 2019. 139 Par ailleurs, dans le cadre des relations financières entre l’État et l’Unédic, la loi a prévu un abattement forfaitaire appliquée à la compensation de l’État à l’Unédic de 2 Md€ en 2023 et de 2,6 Md€ en 2025.
 
 <!-- p. 137 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 MAÎTRISER LA DYNAMIQUE DES ALLÈGEMENTS GÉNÉRAUX DE COTISATIONS SOCIALES, CONTRIBUER À L’ÉQUILIBRE FINANCIER DE LA SÉCURITÉ SOCIALE
 
@@ -2731,7 +2565,6 @@ Lecture : la sous-compensation du surcoût de la baisse de 6 points de cotisatio
 
 <!-- p. 138 -->
 <!-- entete-page: 138 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 La direction du budget, en se fondant sur des champs différents et sur des périodes d’analyse plus longues, conclut à l’absence de sous-compensation. En tout état de cause, il est nécessaire de définir une méthode partagée pour chiffrer la compensation et de renforcer le suivi annuel.
 
@@ -2746,7 +2579,6 @@ Source : Cour des comptes
 En 2024, ces écarts se concentraient sur la branche maladie (2,5 Md€) et sur la branche vieillesse (2,2 Md€). Ils représentaient 16 % du déficit de la branche maladie et 42 % de celui de la branche vieillesse et du fonds de solidarité vieillesse. Selon ces calculs, de 2019 à 2024, le cumul de la sous-compensation a engendré une dette sociale d’environ 18 Md€.
 
 <!-- p. 139 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 MAÎTRISER LA DYNAMIQUE DES ALLÈGEMENTS GÉNÉRAUX DE COTISATIONS SOCIALES, CONTRIBUER À L’ÉQUILIBRE FINANCIER DE LA SÉCURITÉ SOCIALE
 
@@ -2766,7 +2598,6 @@ En revanche, cette présentation ne s’accompagne pas du suivi de la compensati
 
 <!-- p. 140 -->
 <!-- entete-page: 140 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 dispositifs d’allègement existants en une réduction générale dégressive unique à compter de 2026 pourrait constituer le point de départ de ce travail de suivi et de transparence.
 
@@ -2789,7 +2620,6 @@ Les compléments de salaire ne sont pas intégrés à l’assiette de la rémun�
 [^146]: 146 Cette rétrocession est justifiée au titre de la perte de recettes sur l’impôt sur les sociétés. Une hausse des cotisations sociales diminue en effet le bénéfice des entreprises et donc le montant d’impôt sur les sociétés. 147 Cet effet n’avait pas été pris en compte dans le chiffrage des économies proposées dans le PLFSS pour 2025.
 
 <!-- p. 141 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 MAÎTRISER LA DYNAMIQUE DES ALLÈGEMENTS GÉNÉRAUX DE COTISATIONS SOCIALES, CONTRIBUER À L’ÉQUILIBRE FINANCIER DE LA SÉCURITÉ SOCIALE
 
@@ -2811,7 +2641,6 @@ Conformément à l’objectif visé, les secteurs qui en bénéficient le plus s
 
 <!-- p. 142 -->
 <!-- entete-page: 142 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 En conséquence, ces travaux proposent de réduire le plafond d’éligibilité de la baisse de cotisations d’allocations familiales à 2,5 Smic pour renforcer les allègements sur les rémunérations de niveau inférieur ou pour atténuer leur coût pour les finances publiques. Il appartient aux pouvoirs publics d’apprécier les modalités de mise en œuvre d’une telle piste, au regard des effets financiers des allègements généraux pour la sécurité sociale et de la situation des finances publiques.
 
@@ -2824,7 +2653,6 @@ Cette mesure d’ordre technique pourrait permettre de dégager une économie su
 [^151]: 151 Les rapports du Conseil d’analyse économique (2019), de la commission des affaires sociales de l’Assemblée nationale (2023) et des économistes Bozio-Wasmer (2024) convergent sur ce point. Op.cit.
 
 <!-- p. 143 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 MAÎTRISER LA DYNAMIQUE DES ALLÈGEMENTS GÉNÉRAUX DE COTISATIONS SOCIALES, CONTRIBUER À L’ÉQUILIBRE FINANCIER DE LA SÉCURITÉ SOCIALE
 
@@ -2843,14 +2671,12 @@ La Cour formule les recommandations suivantes au ministère du travail, de la sa
 \7. faire assumer directement et intégralement par l’État la compensation des allègements généraux de cotisations sociales patronales à l’Agirc-Arrco et à l’Unédic.
 
 <!-- p. 145 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ## Deuxième partie
 
 ## Des réformes nécessaires pour un redressement pérenne des comptes sociaux
 
 <!-- p. 147 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ## Chapitre IV
 
@@ -2861,7 +2687,6 @@ La Cour formule les recommandations suivantes au ministère du travail, de la sa
 ## un dispositif à réguler
 
 <!-- p. 149 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -2878,7 +2703,6 @@ Pour réaliser l’enquête dont est issue le présent chapitre, la Cour a analy
 La Cour a examiné les modalités et les causes du recours croissant à l’intérim paramédical (I). Elle alerte sur l’augmentation de la dépense et sur les effets induits pour le système de santé (II). Les solutions pour endiguer cette évolution passent par un encadrement renforcé et aussi par une évolution des pratiques (III).
 
 <!-- p. 151 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 L’INTÉRIM PARAMÉDICAL DANS LES ÉTABLISSEMENTS DE SANTÉ : UN DISPOSITIF À RÉGULER
 
@@ -2914,7 +2738,6 @@ Selon l’article L. 1251-1 du code du travail, « Le recours au travail tempora
 
 <!-- p. 152 -->
 <!-- entete-page: 152 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Ce principe est rappelé, s’agissant de la fonction publique, par l’article 21 de la loi du 3 août 2009 relative à la mobilité et aux parcours professionnels dans la fonction publique, précisé par une circulaire du 3 août 2010. Les cas de recours doivent être exceptionnels et ne pas remettre en cause le principe de l’occupation des emplois permanents par des fonctionnaires. Ils sont limitativement définis par l’article L. 1251-60 du code du travail : remplacement momentané d’un agent, notamment en raison d’un congé, hors congés annuels, vacance temporaire d’emploi ne pouvant être immédiatement pourvu par un agent titulaire, accroissement temporaire d’activité et besoin occasionnel ou saisonnier.
 
@@ -2929,7 +2752,6 @@ Les procédures de remplacement dans les établissements de santé prévoient de
 [^153]: 153 L’équipe de suppléance, aussi appelée pool de remplacement, est un service support interne à l’établissement, composé de soignants intervenant dans les services de soins. 154 Le contrat court, juridiquement non défini, s’entend comme un contrat de moins de 31 jours selon l’approche retenue par le ministère du travail.
 
 <!-- p. 153 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 L’INTÉRIM PARAMÉDICAL DANS LES ÉTABLISSEMENTS DE SANTÉ : UN DISPOSITIF À RÉGULER
 
@@ -2949,7 +2771,6 @@ Toutefois, le recours aux vacataires peut avoir d’importants effets négatifs 
 
 <!-- p. 154 -->
 <!-- entete-page: 154 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 L’exécution de missions successives conduit parfois les entreprises de travail temporaire à proposer à certains intérimaires des contrats à durée indéterminée157.
 
@@ -2966,7 +2787,6 @@ Ces plateformes concurrencent directement les entreprises de travail temporaire 
 [^157]: 157 Articles L. 1251-58-1 et suivants du code du travail. 158 Par exemple, la systématisation de la rémunération des heures supplémentaires plutôt que la récupération ultérieure des heures accomplies. 159 En application de la loi n° 2014-626 du 18 juin 2014 relative à l'artisanat, au commerce et aux très petites entreprises, dite Loi Pinel, les régimes d’auto-entrepreneur et de micro-entrepreneur ont fusionné à compter du 1er janvier 2016 pour former un seul statut : celui de la micro-entreprise.
 
 <!-- p. 155 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 L’INTÉRIM PARAMÉDICAL DANS LES ÉTABLISSEMENTS DE SANTÉ : UN DISPOSITIF À RÉGULER
 
@@ -2992,7 +2812,6 @@ Le manque de professionnels a une incidence directe sur le recours à l’intér
 
 <!-- p. 156 -->
 <!-- entete-page: 156 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Une récente enquête de la Fédération hospitalière de France (FHF)164 a mis en évidence une baisse du taux de vacance en 2023 dans la filière infirmière. Ce ratio a été ramené à 3 % contre 5,70 % en avril 2022, ce qui pourrait signifier qu’une partie des difficultés de recrutement ont été conjoncturelles.
 
@@ -3007,7 +2826,6 @@ Ces tendances sont proches de celles observées au niveau national pour le secte
 [^164]: 164 Enquête de la FHF, Situation des ressources humaines à l’hôpital public en 2023, octobre 2024. 165 Ibid. 166 DGAFP, Temps et organisation du temps de travail dans la fonction publique en 2023 - Faits et chiffres, édition 2024.
 
 <!-- p. 157 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 L’INTÉRIM PARAMÉDICAL DANS LES ÉTABLISSEMENTS DE SANTÉ : UN DISPOSITIF À RÉGULER
 
@@ -3035,7 +2853,6 @@ Jusqu’en 2018, la dépense d’intérim paramédical dans les établissements 
 
 <!-- p. 158 -->
 <!-- entete-page: 158 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### Graphique n° 20 : évolution des dépenses d’intérim paramédical dans les hôpitaux publics (en M€)
 
@@ -3050,7 +2867,6 @@ L’augmentation de la dépense pour les hôpitaux publics est constatée dans l
 [^168]: 168 La dépense est inexistante dans les outremers, hormis à la Réunion dans des proportions limitées (moins d’un million d’euros en 2023). 169 Les vingt établissements ayant les dépenses les plus importantes regroupent un peu plus de la moitié de la dépense d’intérim.
 
 <!-- p. 159 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 L’INTÉRIM PARAMÉDICAL DANS LES ÉTABLISSEMENTS DE SANTÉ : UN DISPOSITIF À RÉGULER
 
@@ -3066,7 +2882,6 @@ En Île-de-France, le taux élevé des dépenses s’explique par la concurrence
 
 <!-- p. 160 -->
 <!-- entete-page: 160 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Les déterminants de la hausse des dépenses d’intérim sont identiques dans les cliniques privées des régions Île-de-France et Auvergne-Rhône-Alpes.
 
@@ -3083,7 +2898,6 @@ Source : Dares-Drees
 [^170]: 170 Dares-Drees, À l’hôpital, un recours faible à l’intérim, mais en nette hausse depuis 6 ans, septembre 2023. 171 Les taux de recours à l’intérim sont calculés en rapportant le nombre d’intérimaires paramédicaux présents à la fin de chaque trimestre au total de personnels paramédicaux des établissements de santé. Ce taux est mesuré chaque trimestre du 1er trimestre 2017 au 1er trimestre 2023. 172 Par comparaison, le taux de recours dans le secteur tertiaire s’élevait fin mars 2023 à 1,7 %.
 
 <!-- p. 161 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 L’INTÉRIM PARAMÉDICAL DANS LES ÉTABLISSEMENTS DE SANTÉ : UN DISPOSITIF À RÉGULER
 
@@ -3105,7 +2919,6 @@ En sus de l’impact des mécanismes de facturation des entreprises de travail t
 
 <!-- p. 162 -->
 <!-- entete-page: 162 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### Des conditions de rémunération potentiellement plus avantageuses pour les intérimaires exerçant dans les hôpitaux publics
 
@@ -3124,7 +2937,6 @@ Par ailleurs, alors que le montant de la rémunération des intérimaires interv
 [^175]: 175 Exemple : 30 € au lieu de 21,71 € pour un infirmier de bloc. 176 Dans cette hypothèse, le différentiel de rémunération est supporté exclusivement par l’entreprise de travail temporaire.
 
 <!-- p. 163 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 L’INTÉRIM PARAMÉDICAL DANS LES ÉTABLISSEMENTS DE SANTÉ : UN DISPOSITIF À RÉGULER
 
@@ -3146,7 +2958,6 @@ Par ailleurs la multiplication des situations de cumul d’emplois par les profe
 
 <!-- p. 164 -->
 <!-- entete-page: 164 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Le cumul d’emplois peut conduire au non-respect des règles relatives au temps de travail180, d’autant que certains intérimaires peuvent exercer simultanément dans plusieurs entreprises de travail temporaire. Aucune donnée ne permet toutefois de mesurer l’ampleur du phénomène.
 
@@ -3159,7 +2970,6 @@ Alors que le phénomène est connu, les employeurs publics se limitent souvent �
 [^180]: 180 Durées maximales quotidienne et hebdomadaire de travail, temps de repos quotidien. 181 Meilleure prévisibilité des plannings, gains de journées non travaillées, économies sur les frais de transport et de garde d’enfants, etc. 182 La rémunération complémentaire est une moyenne qui occulte des disparités importantes selon les agents qui cumulent plusieurs activités. 183 Décret n° 2023-936 du 10 octobre 2023 relatif à la consultation par les établissements publics de santé du fichier national de déclaration à l’embauche.
 
 <!-- p. 165 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 L’INTÉRIM PARAMÉDICAL DANS LES ÉTABLISSEMENTS DE SANTÉ : UN DISPOSITIF À RÉGULER
 
@@ -3183,7 +2993,6 @@ La question d’un lien entre le recours à l’intérim et la qualité des soin
 
 <!-- p. 166 -->
 <!-- entete-page: 166 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Plusieurs études186 ont montré que les effets potentiels de l’intérim sur la qualité des soins seraient davantage liés à l’ampleur du recours à des personnels remplaçants peu au fait des organisations et des pratiques de l’établissement qu’à l’intérim en tant que tel. L’intervention dans certains établissements d’intérimaires dits fidélisés limiterait certains de ces risques.
 
@@ -3200,7 +3009,6 @@ Compte tenu de son coût croissant et de ses conséquences potentielles sur l’
 [^186]: 186 Dall’Ora C et al., Temporary Staffing and Patient Death in Acute Care Hospitals: A Retrospective Longitudinal Study, mars 2020 et Senek M et al., The association between care left undone and temporary Nursing staff ratios in acute settings : a cross- sectional survey of registered nurse, juillet 2020. 187 Intérimaires, mais aussi vacataires et membres du service de suppléance interne. 188 Au sein du critère de certification 32-03 intitulé « L’établissement pilote l’adéquation entre les ressources humaines disponibles et la qualité et la sécurité des prises en charge ».
 
 <!-- p. 167 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 L’INTÉRIM PARAMÉDICAL DANS LES ÉTABLISSEMENTS DE SANTÉ : UN DISPOSITIF À RÉGULER
 
@@ -3228,7 +3036,6 @@ Depuis août 2023, une expérience professionnelle préalable de deux ans en ét
 
 <!-- p. 168 -->
 <!-- entete-page: 168 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Contrairement à ce qui était envisagé initialement, le dispositif instauré par la loi du 29 décembre 2023 ne limite pas l’exercice en intérim aux seuls professionnels en début de carrière. Il s’applique à tous les professionnels qui exerçaient en intérim antérieurement, quelle que soit la date d’obtention de leur diplôme.
 
@@ -3243,7 +3050,6 @@ Le calendrier de publication des textes retenu a pu poser des difficultés, la p
 [^191]: 191 Un arrêté du 28 juin 2024 prévoit un dispositif transitoire reposant sur des attestations sur l’honneur pour les contrats de mise à disposition conclus entre le 1er juillet et le 31 décembre 2024. 192 Les directeurs généraux des ARS pourraient prononcer une sanction financière ne pouvant être supérieure à 5 % du chiffre d’affaires réalisé lors du dernier exercice clos ou des recettes. 193 Cour des comptes, Les missions d’inspection-contrôle des agences régionales de santé, une action à réaffirmer, une approche à rénover, observations définitives, avril 2025. Le rapport souligne les limites concernant la capacité des agences régionales de santé à exercer des inspections-contrôles.
 
 <!-- p. 169 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 L’INTÉRIM PARAMÉDICAL DANS LES ÉTABLISSEMENTS DE SANTÉ : UN DISPOSITIF À RÉGULER
 
@@ -3263,7 +3069,6 @@ L’article 70 de la loi de financement de la sécurité sociale pour 2025 a ét
 
 <!-- p. 170 -->
 <!-- entete-page: 170 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Afin d’objectiver les situations, la direction générale de l’offre de soins (DGOS) doit réaliser en 2025 une enquête auprès des établissements de santé. La détermination du juste niveau de plafonnement à retenir par grade apparaît cruciale eu égard au risque d’alignement sur les rémunérations les plus élevées.
 
@@ -3280,7 +3085,6 @@ Selon la direction générale des finances publiques, compte tenu du nombre annu
 [^198]: 198 Cour des comptes, Intérim médical et permanence des soins, juillet 2024. Le décret n° 2024-1133 du 4 décembre 2024 a durci les conditions de recours à ce type de contrats. 199 Contrairement à la procédure prévue par l’article 38 du décret n° 2012-1246 du 7 novembre 2012, les ordonnateurs ne pourront pas requérir les comptables pour qu’ils procèdent au paiement. 200 Selon l’instruction interministérielle du 17 mars 2023 relative au contrôle des dépenses d’intérim médical dans les hôpitaux publics, le contrôle opéré par le comptable public doit en principe être exhaustif.
 
 <!-- p. 171 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 L’INTÉRIM PARAMÉDICAL DANS LES ÉTABLISSEMENTS DE SANTÉ : UN DISPOSITIF À RÉGULER
 
@@ -3300,7 +3104,6 @@ Selon la direction de la recherche, des études, de l’évaluation et des stati
 
 <!-- p. 172 -->
 <!-- entete-page: 172 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Le maintien des étudiants en formation et l’amélioration des taux de réussite sont des enjeux majeurs pour les années à venir. S’agissant des infirmiers206, l’amélioration des conditions d’accueil et l’encadrement des stagiaires sont des chantiers prioritaires dans la perspective d’une future insertion professionnelle. Un plan d’action visant à « refonder le métier d’infirmier », impliquant une importante actualisation du référentiel de formation de 2009207, a été annoncé par le ministre de la santé en mai 2023. À ce jour, il n’a pas été mis en œuvre.
 
@@ -3317,7 +3120,6 @@ Ces contrats se développent : 6 615 contrats d’allocation d’études ont ét
 [^206]: 206 Selon la Drees, malgré l’augmentation récente des quotas (+ 7 246 entre 2021 et 2024), le nombre de diplômés infirmiers pourrait ne pas dépasser 26 000 en cas de nouvelle détérioration du taux d’interruption de scolarité, alors que les besoins seraient d’environ 43 200 infirmiers par an. 207 Ce référentiel a été élaboré en 2009 dans le cadre de l’intégration universitaire des instituts de formation en soins infirmiers conformément au processus de Bologne instaurant le système LMD (licence-master-doctorat).
 
 <!-- p. 173 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 L’INTÉRIM PARAMÉDICAL DANS LES ÉTABLISSEMENTS DE SANTÉ : UN DISPOSITIF À RÉGULER
 
@@ -3341,7 +3143,6 @@ Par ailleurs, un dispositif de surmajoration des heures supplémentaires a été
 
 <!-- p. 174 -->
 <!-- entete-page: 174 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Ces mesures représentent une charge supplémentaire et croissante pour les finances publiques du fait de l’élargissement de leur champ d’application. Pour le seul secteur hospitalier, la mise en œuvre du protocole d’accord a coûté 19,9 Md€ sur la période 2020-2023 dont 6,41 Md€ en 2023.
 
@@ -3356,7 +3157,6 @@ La promotion professionnelle tout au long de la carrière constitue aussi un lev
 [^212]: 212 Remboursement des frais de transport, accès réservé à des places de parking, en particulier pour les personnels de nuit, offre de restauration collective à des tarifs préférentiels, places en crèche avec des amplitudes horaires élargies, réductions sur le prix des activités culturelles, etc. 213 Accès direct en deuxième année de formation infirmière pour les aides-soignants, passerelle vers la deuxième ou troisième année des études de médecine pour les professionnels paramédicaux, etc. 214 Cour des comptes, L’accès aux études de santé, communication à la commission des affaires sociales du Sénat, décembre 2024. 215 Reconnue en France pour les infirmiers par la loi n° 2016-41 du 26 janvier 2016 de modernisation de notre système de santé, la pratique avancée permet à des professionnels paramédicaux d’exercer des missions et des compétences plus poussées, jusque-là dévolues aux seuls médecins (suivi de patients, prescriptions d’examens complémentaires, demande d’actes de suivi et de prévention, renouvellement ou adaptation de certaines prescriptions médicales, etc.). 216 3 080 infirmiers en pratique avancée formés fin 2024 contre un objectif de 5 000.
 
 <!-- p. 175 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 L’INTÉRIM PARAMÉDICAL DANS LES ÉTABLISSEMENTS DE SANTÉ : UN DISPOSITIF À RÉGULER
 
@@ -3376,7 +3176,6 @@ L’optimisation de la charge de travail constitue un autre facteur majeur d’a
 
 <!-- p. 176 -->
 <!-- entete-page: 176 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -3399,7 +3198,6 @@ La Cour adresse, en conséquence, au ministère du travail, de la santé, des so
 \12. interdire l’exercice professionnel en établissement sous le statut de micro-entrepreneur au personnel paramédical.
 
 <!-- p. 177 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ## Chapitre V
 
@@ -3410,7 +3208,6 @@ La Cour adresse, en conséquence, au ministère du travail, de la santé, des so
 ## repenser les fonctions support
 
 <!-- p. 179 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -3425,7 +3222,6 @@ L’examen des activités du personnel non soignant confirme qu’il est indispe
 [^219]: 219 Cette plateforme, ouverte chaque année au mois de septembre, permet à toute personne de proposer des thèmes de contrôle et d’enquête à inscrire au programme des juridictions financières. 220 Amendement n° 2298 de M. Philippe Vigier, adopté lors de la première lecture du projet de loi à l’Assemblée nationale, abandonné du fait de la censure du Gouvernement sur ce texte. L’amendement renvoyait à un décret en Conseil d’État la fixation de la liste des professions considérées comme soignantes et non soignantes. 221 Personnel concourant à la réalisation des soins pour le dépistage, le diagnostic et la thérapeutique (techniciens de laboratoire, manipulateurs d’électroradiologie, personnel de pharmacie, etc.).
 
 <!-- p. 181 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LE PERSONNEL NON SOIGNANT À L’HÔPITAL PUBLIC : REPENSER LES FONCTIONS SUPPORT
 
@@ -3457,7 +3253,6 @@ Les fonctions support sont indispensables au fonctionnement de l’hôpital publ
 
 <!-- p. 182 -->
 <!-- entete-page: 182 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ##### 1 - Des fonctions diverses, une évolution de l’effectif contenue
 
@@ -3470,7 +3265,6 @@ Source : Cour des comptes d’après les données issues du système d'informati
 [^224]: 224 Le bionettoyage désigne l’ensemble des opérations réalisées afin d’assainir un environnement et d’éviter le risque d’infection ou de contamination. 225 Les agents des services hospitaliers qualifiés fournissent les repas aux patients mais si une assistance à la prise de repas est nécessaire, elle est assurée par un aide-soignant. 226 Ce graphique a été établi à partir des données sociales issues de la base SIASP, disponibles jusqu’en 2021, plutôt qu’à partir des données de la SAE qui présentaient un biais. En effet, les observations de terrain réalisées dans le cadre de cette enquête ont montré que, dès lors qu’elles ont servi de référence pour l’octroi d’un complément de financement en 2020, les données ont été renseignées de manière plus exhaustive par les établissements dans la SAE, ce qui fausse l’évolution entre les deux périodes 2011-2019 et 2020-2023.
 
 <!-- p. 183 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LE PERSONNEL NON SOIGNANT À L’HÔPITAL PUBLIC : REPENSER LES FONCTIONS SUPPORT
 
@@ -3480,10 +3274,8 @@ Entre 2014 et 2019, l’effectif du personnel non soignant a peu évolué sous l
 
 Entre 2014 et 2021, la part du personnel non soignant dans la masse salariale nette du personnel hospitalier est restée stable, à 23 %. Le montant des dépenses correspondantes est passé de 6,2 Md€ en 2014 à 7,3 Md€ en 2021. Les données d’effectif 2023 pour les hôpitaux publics sont récapitulées dans le tableau ci-dessous.
 
-###### Tableau n° 22 : effectif en équivalent temps plein dans les hôpitaux publics en 2023
-
 <!-- tableau id=p183-t373 pages=183 -->
-Tableau n° 22 : effectif en équivalent temps plein dans les hôpitaux publics en 2023
+- **Titre** : Tableau n° 22 : effectif en équivalent temps plein dans les hôpitaux publics en 2023
 
 | Catégorie de personnel | ETP | Part dans les effectifs totaux |
 | --- | --- | --- |
@@ -3494,9 +3286,9 @@ Tableau n° 22 : effectif en équivalent temps plein dans les hôpitaux publics 
 | Total personnel non soignant | 265 129 | 29 % |
 | Total personnel soignant | 645 418 | 71 % |
 | dont personnel médical | 126 118 | 14 % |
-<!-- /tableau -->
 
-Note : Effectif moyen annuel rémunéré Source : Cour des comptes à partir des données de la SAE 2023
+- **Note** : Effectif moyen annuel rémunéré Source : Cour des comptes à partir des données de la SAE 2023
+<!-- /tableau -->
 
 La proportion de personnel non soignant dans les hôpitaux publics varie entre 26 et 32 % selon la région227. La taille de l’établissement n’est pas un facteur explicatif de ces variations, qui tiennent à des choix d’organisation, entre régie ou externalisation.
 
@@ -3504,7 +3296,6 @@ La proportion de personnel non soignant dans les hôpitaux publics varie entre 2
 
 <!-- p. 184 -->
 <!-- entete-page: 184 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ##### 2 - Des statistiques à interpréter avec prudence
 
@@ -3525,7 +3316,6 @@ L’Organisation de coopération et de développement économiques (OCDE) publie
 [^228]: 228 Drees, Panorama des établissements de santé, 2024. 229 Cette difficulté se retrouve quelle que soit la base de données considérée, SAE ou SIASP. 230 Un GIE est un cadre juridique qui permet à ses membres de se regrouper pour faciliter ou développer leur activité économique par la mise en commun de moyens et de compétences. 231 OCDE, Panorama de la santé 2023, décembre 2023. 232 Pour la France, les données sont renseignées par la Drees.
 
 <!-- p. 185 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LE PERSONNEL NON SOIGNANT À L’HÔPITAL PUBLIC : REPENSER LES FONCTIONS SUPPORT
 
@@ -3547,7 +3337,6 @@ En Grande-Bretagne, dans un contexte de crise du National Health Service (NHS) e
 
 <!-- p. 186 -->
 <!-- entete-page: 186 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Au Danemark, le métier polyvalent d’assistant social et sanitaire
 
@@ -3568,7 +3357,6 @@ Le parcours d’un patient, tel que schématisé ci-dessous, est complexe.
 [^236]: 236 Autorité danoise des données de santé, Les employés des hôpitaux publics, 2024. 237 Données 2024 de l’association nationale pour la formation permanente du personnel hospitalier, à partir d’extractions issues des entretiens professionnels saisis par les établissements. Cette association est l’organisme paritaire agréé, collecteur de fonds de formation de la fonction publique hospitalière. 238 Dans la SAE, la Drees classe les agents de services hospitaliers qualifiés dans le personnel soignant, à la différence des données transmises à l’OCDE.
 
 <!-- p. 187 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LE PERSONNEL NON SOIGNANT À L’HÔPITAL PUBLIC : REPENSER LES FONCTIONS SUPPORT
 
@@ -3586,7 +3374,6 @@ En 2024, la Cour a appelé les hôpitaux à recentrer les équipes soignantes su
 
 <!-- p. 188 -->
 <!-- entete-page: 188 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Pour redonner du temps au personnel soignant et garantir une affectation adaptée des moyens humains, l’agence nationale d’appui à la performance des établissements de santé et médico-sociaux (Anap) a élaboré en 2023 un guide sur les activités logistiques dans les étages241. Partant du constat que les organisations étaient disparates d’un hôpital à un autre, elle a mis au point un applicatif242 mesurant le temps passé par le personnel soignant à des tâches autres que du soin. Cette donnée est ensuite exprimée en équivalent temps plein pour permettre aux hôpitaux de réexaminer leur organisation en fonction de leurs besoins.
 
@@ -3599,7 +3386,6 @@ De la même manière, l’Assistance publique-Hôpitaux de Paris s’est dotée 
 [^240]: 240 Cour des comptes, La réduction du nombre de lits à l’hôpital – Entre stratégie et contraintes, rapport annuel sur l’application des lois de financement de la sécurité sociale, chapitre VIII, mai 2024. 241 Anap, Logistique d’étage – Libérez du temps pour les soignants, décembre 2023. 242 Cet applicatif (Effilog) doit être mis à disposition des établissements début 2025. 243 Plan d’actions 30 leviers pour agir ensemble, janvier 2023.
 
 <!-- p. 189 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LE PERSONNEL NON SOIGNANT À L’HÔPITAL PUBLIC : REPENSER LES FONCTIONS SUPPORT
 
@@ -3619,7 +3405,6 @@ Les hôpitaux doivent aussi répondre aux nouveaux enjeux de responsabilité soc
 
 <!-- p. 190 -->
 <!-- entete-page: 190 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Par ailleurs la multiplication des cyberattaques dans les hôpitaux les conduit à renforcer leur niveau de sécurité avec des équipes qualifiées249, comme l’exige la règlementation européenne250.
 
@@ -3636,7 +3421,6 @@ Les directions recherche et appui recherche des Hospices civils de Lyon comptaie
 [^249]: 249 Cour des comptes, La sécurité informatique des établissements de santé, observations définitives, janvier 2025. 250 Directives UE 2016/1148, dite NIS 1 et 2022/2555, dite NIS 2.
 
 <!-- p. 191 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LE PERSONNEL NON SOIGNANT À L’HÔPITAL PUBLIC : REPENSER LES FONCTIONS SUPPORT
 
@@ -3660,7 +3444,6 @@ Deux bases de recensement des unités d’œuvre existent aujourd’hui : la bas
 
 <!-- p. 192 -->
 <!-- entete-page: 192 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 La Cour a relevé en 2023254 que les comptes des établissements de santé publics et privés ne sont ni structurés de la même manière ni transmis automatiquement à l’ATIH, du fait de l’absence de décret d’application de l’article L. 6161-3 du code de la santé publique255. En effet, de manière générale, les établissements privés ne transmettent pas systématiquement leurs comptes aux agences régionales de santé (ARS)256 et ces dernières ne les exigent que ponctuellement quand un établissement exprime une demande d’aide pour assurer son équilibre budgétaire.
 
@@ -3673,7 +3456,6 @@ La recherche d’efficience amène les hôpitaux à externaliser leurs fonctions
 [^254]: 254 Cour des comptes, La tarification à l’activité, observations définitives, juillet 2023. Recommandation n°2 : Harmoniser dès 2024, pour l’ensemble des établissements publics et privés, les règles de la comptabilité analytique hospitalière et les rendre obligatoires, afin de permettre, d’une part, à chaque établissement de comparer ses coûts aux tarifs et, d’autre part, de favoriser les comparaisons des coûts entre les établissements de santé. 255 Article L. 6161-3 du code de la santé publique : « Les comptes certifiés par le commissaire aux comptes des établissements de santé privés ainsi que ceux de leurs organismes gestionnaires sont transmis à l'autorité chargée de la tarification de ces établissements pour les besoins de leur contrôle. Ils sont transmis à l'agence régionale de santé ainsi qu'aux services d'inspection et de contrôle dans le cadre de leurs contrôles, dans des conditions fixées par voie réglementaire […] ». 256 L’ARS Bretagne est celle qui déclare recevoir le plus de comptes des établissements privés (70 %).
 
 <!-- p. 193 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LE PERSONNEL NON SOIGNANT À L’HÔPITAL PUBLIC : REPENSER LES FONCTIONS SUPPORT
 
@@ -3699,7 +3481,6 @@ Afin d’assister les hôpitaux dans leurs démarches d’externalisation du bio
 
 <!-- p. 194 -->
 <!-- entete-page: 194 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Le volume financier des externalisations conduites dans les hôpitaux par type d’activité n’est aujourd’hui pas connu. En 2022, dans le cadre de la collecte des données de la SAE, la Drees avait cherché à recenser le personnel intermédié, employé par des tiers (groupements, prestataires externes, etc.) et réalisant des missions pour un hôpital. Face aux difficultés rencontrées en termes d’exhaustivité et de fiabilité des données collectées, elle n’a pas reconduit leur recueil.
 
@@ -3714,7 +3495,6 @@ La possibilité de créer des groupements hospitaliers de territoire (GHT), pré
 [^259]: 259 Le GCS peut être de droit public ou de droit privé, en fonction de la nature juridique de ses membres majoritaires, ce qui détermine les règles budgétaires et comptables qui lui sont appliquées. Les GCS de moyens ne sont pas considérés comme des hôpitaux. 260 À sa création, ce GCS comprenait 6 hôpitaux ; il compte dorénavant 34 membres, dont 12 hôpitaux et 9 établissements médico-sociaux. 261 Chambre régionale des comptes Occitanie, Groupement de coopération sanitaire « Groupement audois de prestations mutualisées médico-logistiques », 2019. 262 L’article L. 6132-3 du code de la santé publique inclut dans les fonctions devant être obligatoirement assurées par l’établissement support la mise en œuvre d’un système d’information hospitalier commun et la fonction achats et, dans les fonctions pouvant être facultativement mutualisées, le groupement d’activités administratives, logistiques, techniques et médico-techniques.
 
 <!-- p. 195 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LE PERSONNEL NON SOIGNANT À L’HÔPITAL PUBLIC : REPENSER LES FONCTIONS SUPPORT
 
@@ -3734,7 +3514,6 @@ Le constat d’une certaine pesanteur du cadre administratif de l’hôpital pub
 
 <!-- p. 196 -->
 <!-- entete-page: 196 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Dès 2007, le centre hospitalier de Valenciennes a mis en place un large périmètre de délégation au profit des pôles269, qui concerne 90 % des prérogatives de sa direction générale, dans les domaines budgétaires et des ressources humaines médicales et non médicales. Cette délégation visait à responsabiliser les acteurs par la signature de contrats en leur accordant davantage d’autonomie pour l’atteinte des objectifs assignés. Elle a permis à l’ensemble du personnel de s’impliquer davantage dans la gestion de leur pôle d’activité. Avec cette nouvelle gouvernance, l’hôpital a enregistré une croissance d’activité de 45 % en cumul entre 2008 et 2024. Sur la même période, le personnel a augmenté de 26 %, dont 19 % pour le personnel non soignant. Sa situation financière est excédentaire270.
 
@@ -3747,7 +3526,6 @@ L’amélioration de la contribution des services support au parcours du patient
 [^269]: 269 Les 60 services de l’hôpital ont été regroupés en 15 pôles hospitaliers : deux administratifs, trois médico-techniques (imagerie, biologie, pharmacie) et 10 cliniques (chirurgie, urgences-réanimation-anesthésie, médecine interne, etc.). 270 Dans son rapport de 2022, la chambre régionale et territoriale des comptes des Hauts-de-France notait l’organisation originale mise en place tout en relevant la nécessité d’une meilleure supervision de certaines fonctions par la direction générale et le pôle chargé des moyens. Elle qualifiait la situation financière de satisfaisante. 271 Circulaire du 6 août 2021 de la direction générale de l’offre de soins déjà citée. 272 Le directeur général du centre hospitalier universitaire de Nice, en poste depuis janvier 2023, est l’ancien directeur du centre hospitalier de Valenciennes.
 
 <!-- p. 197 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LE PERSONNEL NON SOIGNANT À L’HÔPITAL PUBLIC : REPENSER LES FONCTIONS SUPPORT
 
@@ -3771,7 +3549,6 @@ Selon la DGFiP, cinq ans après son lancement, le taux de déploiement de ce dis
 
 <!-- p. 198 -->
 <!-- entete-page: 198 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Un autre dispositif vise à simplifier et à sécuriser le tiers-payant sur la part complémentaire en remplaçant l’ensemble des échanges papiers ou dématérialisés existants avec les organismes complémentaires par un format national unique d’échanges en temps réel. Selon la DGFiP, fin 2023, ce dispositif était utilisé par 300 établissements, soit moins de 23 % du total des hôpitaux publics. 137 virements ont été effectués en novembre 2023 par le canal de cet outil, soit seulement 0,007 % des flux.
 
@@ -3788,7 +3565,6 @@ Toutefois, aucun financement spécifique n’a été prévu dans le cadre du Sé
 [^275]: 275 Anap, Panorama des métiers en émergence à l’international, janvier 2025, et Haute autorité de santé, Sixième version du référentiel de certification des établissements de santé, janvier 2025, applicable à partir de septembre 2025.
 
 <!-- p. 199 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LE PERSONNEL NON SOIGNANT À L’HÔPITAL PUBLIC : REPENSER LES FONCTIONS SUPPORT
 
@@ -3810,7 +3586,6 @@ L’association nationale pour la formation permanente du personnel hospitalier 
 
 <!-- p. 200 -->
 <!-- entete-page: 200 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Une démarche plus analytique et plus prospective de l’évolution des métiers non soignants doit être engagée afin de promouvoir des axes de formation adaptés.
 
@@ -3819,7 +3594,6 @@ Une question devra faire l’objet d’un examen attentif : dans le cas d’une 
 [^278]: 278 Les archives du répertoire des métiers ne sont pas accessibles avant cette date. 279 Pour le personnel soignant, des compléments de traitement indiciaire sont versés pour les études favorisant la promotion professionnelle et préparant aux diplômes ou certificats du secteur sanitaire et social, ou en cas de préparation à un reclassement sur des fonctions non soignantes. L’article 42 de la loi n° 2021-1754, qui a complété l’article 48 de la loi de financement de la sécurité sociale pour 2021, prévoit ces compléments, qui ne concernent pas le personnel non soignant. 280 Inspection générale des affaires sociales et inspection générale de l’éducation, du sport et de la recherche, La formation continue dans la fonction publique hospitalière, décembre 2021.
 
 <!-- p. 201 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LE PERSONNEL NON SOIGNANT À L’HÔPITAL PUBLIC : REPENSER LES FONCTIONS SUPPORT
 
@@ -3844,7 +3618,6 @@ La Cour formule les recommandations suivantes :
 \16. ouvrir les appels à projets financés dans le cadre du numérique en santé à des applications relatives aux fonctions support (ministère du travail, de la santé, des solidarités et des familles).
 
 <!-- p. 203 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ## Chapitre VI
 
@@ -3855,7 +3628,6 @@ La Cour formule les recommandations suivantes :
 ## insuffisants depuis la crise sanitaire
 
 <!-- p. 205 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -3868,7 +3640,6 @@ Toutefois, la DGS n’a qu’incomplètement formalisé une doctrine de gestion 
 Il est nécessaire de définir les orientations stratégiques et d’adapter les outils opérationnels pour garantir la pérennité du stock et la disponibilité des masques dans les années à venir, d’autant que le coût est élevé pour les finances publiques.
 
 <!-- p. 207 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA GESTION DU STOCK STRATÉGIQUE DE MASQUES : DES PROGRÈS ENCORE INSUFFISANTS DEPUIS LA CRISE SANITAIRE
 
@@ -3894,7 +3665,6 @@ Santé publique France (SPF) a constitué, sur les instructions de la direction 
 
 <!-- p. 208 -->
 <!-- entete-page: 208 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ##### 1 - Un stock important et hétéroclite, constitué pendant la crise sanitaire
 
@@ -3913,16 +3683,13 @@ Santé publique France stocke également en janvier 2024 42,5 millions de masque
 [^284]: 284 Masques qui ne répondent pas aux normes européennes mais à des normes américaines ou chinoises. 285 Masques importés de Chine au début de la crise sanitaire et déclarés impropres à toute utilisation après avoir été testés à leur réception en France.
 
 <!-- p. 209 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA GESTION DU STOCK STRATÉGIQUE DE MASQUES : DES PROGRÈS ENCORE INSUFFISANTS DEPUIS LA CRISE SANITAIRE
 
 209
 
-###### Tableau n° 23 : nombre de masques stockés en janvier 2024 (en millions)
-
 <!-- tableau id=p209-t210 pages=209 -->
-Tableau n° 23 : nombre de masques stockés en janvier 2024 (en millions)
+- **Titre** : Tableau n° 23 : nombre de masques stockés en janvier 2024 (en millions)
 
 | Masques | Stock cible | Stock mobilisable | Stock non mobilisable |
 | --- | --- | --- | --- |
@@ -3931,9 +3698,9 @@ Tableau n° 23 : nombre de masques stockés en janvier 2024 (en millions)
 | FFP3 |  | 0,1 | 0,0 |
 | Chirurgicaux pédiatriques |  | 4,4 | 61,5 |
 | Total | 1 000 | 1 351,5 | 748,9 |
-<!-- /tableau -->
 
-Source : Santé publique France
+- **Source** : Santé publique France
+<!-- /tableau -->
 
 ##### 2 - Une réorganisation géographique et logistique
 
@@ -3943,7 +3710,6 @@ L’expérience de la crise sanitaire a entraîné d’importants réaménagemen
 
 <!-- p. 210 -->
 <!-- entete-page: 210 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### Carte n° 2 : zonage de distribution des plateformes de SPF en 2024
 
@@ -3954,7 +3720,6 @@ Dans les départements et régions d’outre-mer, des sites de pré-positionneme
 [^286]: 286 L’État est pleinement compétent en matière de santé publique dans les départements et régions d’outre-mer (Guadeloupe, Martinique, Guyane, La Réunion, Mayotte) ; en Polynésie et en Nouvelle-Calédonie, il n’est pas compétent dans le domaine ; à Wallis-et-Futuna, Saint-Pierre-et-Miquelon, Saint-Martin et Saint-Barthélemy, malgré des particularités locales, il reste compétent en ce qui concerne la protection sanitaire des populations.
 
 <!-- p. 211 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA GESTION DU STOCK STRATÉGIQUE DE MASQUES : DES PROGRÈS ENCORE INSUFFISANTS DEPUIS LA CRISE SANITAIRE
 
@@ -3978,7 +3743,6 @@ Note : Les projections ne prennent pas en compte l’instruction de la DGS du 5 
 
 <!-- p. 212 -->
 <!-- entete-page: 212 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Ce stock obsolète pose un problème de gestion à Santé publique France. L’espace de stockage sera saturé à 97 % dès 2025 du fait de l’acquisition de masques neufs (voir infra). En l’absence de toute distribution, il faudra soit augmenter la taille des plateformes288, soit détruire les masques périmés. Le coût de destruction de 1,4 milliard de masques chirurgicaux serait de 5 M€ et celui de 700 millions de masques FFP2 de 4 M€.
 
@@ -3989,7 +3753,6 @@ Des études américaines ont estimé que des masques ne perdent pas leurs propri
 [^288]: 288 Cette solution supposerait de regrouper les masques périmés dans des zones spécifiques des plateformes. 289 Par exemple, National Institute for Occupational Safety and Health (États-Unis) Inhalation and exhalation resistance and filtration performance of stockpiled air-purifying respirators, 25 mars 2020. L’étude portait sur près de 4000 masques fabriqués entre 7 à 17 ans auparavant. Elle concluait que 98 % d’entre eux avaient conservé leurs propriétés.
 
 <!-- p. 213 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA GESTION DU STOCK STRATÉGIQUE DE MASQUES : DES PROGRÈS ENCORE INSUFFISANTS DEPUIS LA CRISE SANITAIRE
 
@@ -4013,7 +3776,6 @@ L’instruction de la DGS a requis que les masques soient d’origine européenn
 
 <!-- p. 214 -->
 <!-- entete-page: 214 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Une étude de sourçage auprès de 22 fabricants français a confirmé que leurs capacités de production étaient limitées. Santé publique France a donc opté pour une multi-attribution à trois titulaires chacun pour les masques chirurgicaux et FFP2, interdisant aux candidats de postuler sur les deux lots. Après autorisation du conseil d’administration, l’appel d’offres a été publié en octobre 2022292. 52 offres ont été déposées et 34 retenues après vérification de leur conformité.
 
@@ -4030,7 +3792,6 @@ Si les acquisitions avaient été réalisées auparavant au fil de l’eau, à d
 [^292]: 292 Bulletin officiel des annonces des marchés publics du 7 octobre 2022 et journal officiel de l’Union européenne du 10 octobre 2022. 293 Il semble que les entreprises européennes ont tendance à privilégier leur marché national, dans un contexte où plusieurs pays essayent de structurer leur propre filière de masques. Le poids des critères sociaux et environnementaux par rapport au critère de prix a pu aussi décourager des entreprises non françaises. 294 Ils ont été notifiés aux fournisseurs désignés respectivement le 17 mars et le 26 avril. 295 Tableau n° 11 du rapport d’observations définitives adressé le 2 décembre 2021 à la DGS et à Santé publique France concernant les achats liés à la crise sanitaire financés par les dotations exceptionnelles de l’assurance maladie à Santé publique France.
 
 <!-- p. 215 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA GESTION DU STOCK STRATÉGIQUE DE MASQUES : DES PROGRÈS ENCORE INSUFFISANTS DEPUIS LA CRISE SANITAIRE
 
@@ -4052,7 +3813,6 @@ Après autorisation du conseil d’administration de Santé publique France, le 
 
 <!-- p. 216 -->
 <!-- entete-page: 216 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### Graphique n° 24 : état du stock de masques sanitaires mobilisables de SPF et projection jusqu’en janvier 2029 (en millions)
 
@@ -4067,7 +3827,6 @@ Entre le premier marché de 2022 et le deuxième marché de 2024, les prix unita
 Dans le rapport précité de 2021, la Cour avait critiqué l’absence de définition par la DGS d’une doctrine sur le niveau du stock de masques et sur les conditions de leur distribution. Pendant la crise sanitaire, le stock avait été fixé à 1 milliard de masques, dont 800 millions chirurgicaux et 200 millions FFP2, sans que ce niveau ait été clairement rapporté aux besoins de populations-cibles ni rattaché à un schéma directeur de distribution dont la logistique aurait été préalablement définie et organisée.
 
 <!-- p. 217 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA GESTION DU STOCK STRATÉGIQUE DE MASQUES : DES PROGRÈS ENCORE INSUFFISANTS DEPUIS LA CRISE SANITAIRE
 
@@ -4091,14 +3850,11 @@ Une réunion, présidée par la directrice de cabinet du ministre chargé de la 
 
 <!-- p. 218 -->
 <!-- entete-page: 218 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 La DGS a proposé, dans deux notes au ministre chargé de la santé, du 12 janvier et du 10 février 2023, de doubler le stock stratégique à deux milliards de masques. La proportion de FFP2 devait passer de 20 % à 30 %, soit 600 millions de masques, au lieu de 200 millions, auxquels devait s’ajouter 2 % de FFP3 (soit 40 millions d’unités). Le stock stratégique devait correspondre à sept semaines de consommation, les établissements de santé, médico-sociaux, professionnels libéraux, etc. devant constituer des stocks correspondant à trois semaines de crise. Parmi les personnes précaires, seules les 300 000 personnes sans domicile fixe devaient être protégés297. Enfin, pour les personnes malades et les cas contacts, la protection prévue correspondait à deux semaines de consommation après la période de quarantaine.
 
-###### Tableau n° 24 : dimensionnement du stock État à 2 milliards de masques par catégories de populations (en millions d’unités)
-
 <!-- tableau id=p218-t421 pages=218 -->
-Tableau n° 24 : dimensionnement du stock État à 2 milliards de masques par catégories de populations (en millions d’unités)
+- **Titre** : Tableau n° 24 : dimensionnement du stock État à 2 milliards de masques par catégories de populations (en millions d’unités)
 
 | Catégorie | Chirurgicaux | FFP2 | FFP3 | Semaines de crise |
 | --- | --- | --- | --- | --- |
@@ -4108,16 +3864,15 @@ Tableau n° 24 : dimensionnement du stock État à 2 milliards de masques par ca
 | Personnes à risque | 210,0 | 210,0 | 0,0 | 7 |
 | Personnes très précaires | 60,0 | 0,0 | 0,0 | 10 |
 | Total | 1 358,3 | 604,6 | 40,0 |  |
-<!-- /tableau -->
 
-Source : direction générale de la santé
+- **Source** : direction générale de la santé
+<!-- /tableau -->
 
 La DGS prévoyait en conséquence de demander, par circulaire, aux agences régionales de santé (ARS) d’imposer aux établissements de santé, médico-sociaux, et aux professionnels libéraux, de constituer trois semaines de stock. Une campagne de communication devait encourager les familles à stocker à domicile une boîte de 50 masques ou 10 masques réutilisables en tissu.
 
 [^297]: 297 Pour les autres personnes en situation de précarité (9 millions), la solution envisagée était l’envoi de masques lavables et réutilisables.
 
 <!-- p. 219 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA GESTION DU STOCK STRATÉGIQUE DE MASQUES : DES PROGRÈS ENCORE INSUFFISANTS DEPUIS LA CRISE SANITAIRE
 
@@ -4139,7 +3894,6 @@ Le besoin total de couverture pour faire face à une crise sanitaire de dix sema
 
 <!-- p. 220 -->
 <!-- entete-page: 220 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 #### B - Une nécessaire régularité d’acquisition et de rotation dynamique des masques
 
@@ -4152,16 +3906,13 @@ Le marché d’achat engagé en 2024 par Santé publique France sur instruction 
 [^298]: 298 L’instruction précédente de 2013 du SGDSN à destination des employeurs concernant la « doctrine de protection des travailleurs face aux maladies hautement pathogènes à transmission respiratoire » n’était pas accompagnée d’obligations spécifiques ni de contrôles. Un droit souple a été jusqu’ici favorisé au détriment des mesures contraignantes pour les employeurs, avec néanmoins la référence à l’obligation générale du code du travail sur la protection des employés. 299 Deux lots n’ont pas reçu de réponse satisfaisante, ce qui représente 83 millions de masques en moins en 2025.
 
 <!-- p. 221 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA GESTION DU STOCK STRATÉGIQUE DE MASQUES : DES PROGRÈS ENCORE INSUFFISANTS DEPUIS LA CRISE SANITAIRE
 
 221
 
-###### Tableau n° 25 : nombre de masques commandés par l’appel d’offres de 2024 (en millions)
-
 <!-- tableau id=p221-t210 pages=221 -->
-Tableau n° 25 : nombre de masques commandés par l’appel d’offres de 2024 (en millions)
+- **Titre** : Tableau n° 25 : nombre de masques commandés par l’appel d’offres de 2024 (en millions)
 
 | Dénomination | Achat 2025 | Achats annuels 2026 à 2028 | Total acheté |
 | --- | --- | --- | --- |
@@ -4171,9 +3922,9 @@ Tableau n° 25 : nombre de masques commandés par l’appel d’offres de 2024 (
 | FFP2 | 243 | 101 à 243 | 546 à 972 |
 | FFP3 | 20 | 8 à 20 | 44 à 80 |
 | Total | 917 | 368 à 917 | 2 022 à 3 668 |
-<!-- /tableau -->
 
-Lecture : les achats totaux seront compris entre 2 022 et 3 668 millions de de masques, dont 917 millions en 2025 et le solde entre 2026 et 2028. Source : Cour des comptes d’après Santé publique France
+- **Lecture** : les achats totaux seront compris entre 2 022 et 3 668 millions de de masques, dont 917 millions en 2025 et le solde entre 2026 et 2028. Source : Cour des comptes d’après Santé publique France
+<!-- /tableau -->
 
 Les volumes à acheter entre 2026 et 2028 dépendront ainsi des instructions données par la DGS et de la capacité des fournisseurs à livrer les masques de la première tranche dans les délais avant fin décembre 2025. L’intervalle entre le minimum et le maximum du marché, important, permet de viser une cible de 2 à 3,7 milliards de masques mobilisables en 2028.
 
@@ -4185,7 +3936,6 @@ La perspective de commandes annuelles régulières et prévisibles serait une op
 
 <!-- p. 222 -->
 <!-- entete-page: 222 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ##### 2 - Une gestion du stock à rendre dynamique
 
@@ -4202,7 +3952,6 @@ Une telle évolution supposerait, toutefois, une modification du code général 
 L’article 94 de la loi de financement de la sécurité sociale pour 2022, issu d’un amendement parlementaire, a étendu l’exception du CGPPP aux biens meubles de Santé publique France dans le cadre des missions qui lui sont confiées et au profit des établissements publics de l’État, des collectivités territoriales, de leurs groupements et établissements publics,
 
 <!-- p. 223 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA GESTION DU STOCK STRATÉGIQUE DE MASQUES : DES PROGRÈS ENCORE INSUFFISANTS DEPUIS LA CRISE SANITAIRE
 
@@ -4226,7 +3975,6 @@ Santé publique France est organisée pour assurer des livraisons via des interm
 
 <!-- p. 224 -->
 <!-- entete-page: 224 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Le relèvement de l’objectif de stock stratégique doit conduire à une actualisation de la stratégie de distribution. Le compte rendu de la réunion interministérielle du 3 juillet 2024 invite ainsi à « travailler à définir les modalités de stockage, d'acheminement et de distribution du stock stratégique », précisant que, « à ce stade, ces modalités ne sont pas définies […], ce qui expose l'État au risque de ne pouvoir répondre aux besoins de la population en temps utile. » La mise à jour des schémas et des documents stratégiques devrait permettre de clarifier les rôles et les responsabilités des différents acteurs au niveau national et territorial.
 
@@ -4239,7 +3987,6 @@ Pour pallier ces limites, Santé publique France a acquis pendant la crise un se
 Le contrat d’objectif et de performance de Santé publique France pour la période 2024-2028, signé en juin 2024, prévoit le développement d’un nouveau progiciel de gestion de ses stocks pour son établissement pharmaceutique, intégré avec sa comptabilité (de type enterprise resource planning). Le marché d’acquisition est en cours de préparation, pour une application prévue à la fin du contrat, en 2028.
 
 <!-- p. 225 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA GESTION DU STOCK STRATÉGIQUE DE MASQUES : DES PROGRÈS ENCORE INSUFFISANTS DEPUIS LA CRISE SANITAIRE
 
@@ -4255,7 +4002,6 @@ En période de crise sanitaire, l’interfaçage serait complémentaire de la mi
 
 <!-- p. 226 -->
 <!-- entete-page: 226 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -4274,7 +4020,6 @@ L’État doit donc formaliser une doctrine d’emploi du stock stratégique et 
 \20. étendre le circuit de distribution des masques en cas de crise sanitaire au-delà des seuls hôpitaux publics et pharmacies. ________________________________________
 
 <!-- p. 227 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ## Chapitre VII
 
@@ -4283,7 +4028,6 @@ L’État doit donc formaliser une doctrine d’emploi du stock stratégique et 
 ## un coût élevé, une cohérence à établir
 
 <!-- p. 229 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -4298,7 +4042,6 @@ Pour autant, de nombreux pays de l’OCDE prévoient un plafonnement des revenus
 La réglementation du cumul emploi-retraite apparaît aujourd’hui complexe et mise en œuvre de manière insatisfaisante (I). Le recours croissant à ce cumul pose au système de protection sociale des problèmes de cohérence qui doivent être résolus (II).
 
 <!-- p. 231 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LE CUMUL EMPLOI-RETRAITE : UN COÛT ÉLEVÉ, UNE COHÉRENCE À ÉTABLIR
 
@@ -4320,7 +4063,6 @@ En 2020, les retraités en cumul emploi-retraite affiliés au régime général 
 
 <!-- p. 232 -->
 <!-- entete-page: 232 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ### I - Une réglementation confuse et mise en œuvre de manière peu efficiente
 
@@ -4343,7 +4085,6 @@ Beaucoup de pays ont ainsi mis en place un dispositif de cumul emploi-retraite q
 Dans la plupart des pays de l’OCDE, le cumul emploi-retraite est autorisé sans plafond de revenus à partir de l’âge légal de la retraite, qui correspond à l’âge d’obtention automatique du taux plein en France, soit 67 ans. Celui-ci est de 65 ans au Japon et en Nouvelle-Zélande, 66 ans en Belgique et au Royaume-Uni, 67 ans au Danemark, aux États-Unis et Italie. Le cumul emploi-retraite demeure plafonné même après 67 ans en Espagne.
 
 <!-- p. 233 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LE CUMUL EMPLOI-RETRAITE : UN COÛT ÉLEVÉ, UNE COHÉRENCE À ÉTABLIR
 
@@ -4365,7 +4106,6 @@ La loi du 21 août 2003 portant réforme des retraites a instauré un mécanisme
 
 <!-- p. 234 -->
 <!-- entete-page: 234 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 La loi de financement de la sécurité sociale pour 2009 a autorisé le cumul « intégral » (sans plafond) des revenus d’activité pour les retraités ayant liquidé au taux plein l’ensemble de leurs droits à retraite ou ayant atteint l’âge de l’obtention automatique du taux plein306. La reprise d’activité leur a été permise sans délai, y compris chez le même employeur. Pour les retraités ne justifiant pas de la durée d’assurance ou de l’âge d’obtention automatique du taux plein, le cumul reste plafonné dans des conditions inchangées et la reprise d’activité chez le même employeur soumise à un délai de six mois.
 
@@ -4378,7 +4118,6 @@ La loi de financement de la sécurité sociale pour 2009 a autorisé le cumul «
 [^305]: 305 Soit un plafond minimum de 34 595 € brut annuel en novembre 2024. 306 Soit 65 ans à l’époque, 67 ans depuis la loi du 9 novembre 2010.
 
 <!-- p. 235 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LE CUMUL EMPLOI-RETRAITE : UN COÛT ÉLEVÉ, UNE COHÉRENCE À ÉTABLIR
 
@@ -4398,7 +4137,6 @@ Selon la Cnav, 79 000 assurés pourraient y être éligibles chaque année. Tout
 
 <!-- p. 236 -->
 <!-- entete-page: 236 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Les droits nouvellement acquis sont destinés à être versés sous la forme d’une seconde pension calculée sur la base des trimestres cotisés pendant la période de cumul, servie à taux plein et plafonnée à 5 % du plafond annuel de la sécurité sociale par régime310. La loi exclut la liquidation d’une troisième pension.
 
@@ -4417,7 +4155,6 @@ En comparaison internationale, la règlementation française du cumul emploi-ret
 [^310]: 310 Décret n° 2023-753 du 10 août 2023. Soit 2 319,9 € brut par an en 2024. 311 Sous réserve qu’il n’ait pas repris d’activité moins de six mois après la liquidation de sa première pension chez son dernier employeur. 312 Pour les fonctionnaires retraités, les mêmes conditions de cumul intégral et de cumul plafonné s’appliquent à l’exception d’un plafond d’écrêtement spécifique de 7 950,07 € (en 2024) augmenté d’un tiers de la pension.
 
 <!-- p. 237 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LE CUMUL EMPLOI-RETRAITE : UN COÛT ÉLEVÉ, UNE COHÉRENCE À ÉTABLIR
 
@@ -4443,7 +4180,6 @@ Le système d’information de la Cnav n’a pas été paramétré pour exploite
 
 <!-- p. 238 -->
 <!-- entete-page: 238 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Le respect des conditions du cumul plafonné n’est pas intégré dans les contrôles périodiques de la Cnav. Des vérifications sont effectuées en cas de signalement des assurés ou de manière aléatoire et la Cnav indique travailler à l’élaboration d’un plan de contrôle. Au demeurant, la réglementation ne comporte pas de sanction spécifique d’une non-déclaration de reprise d’activité. Ce n’est qu’en cas de détection d’une volonté délibérée d’omission par un assuré que le processus habituel de traitement des situations frauduleuses est activé ; il est rarement mis en œuvre en l’espèce. Néanmoins, si l’intéressé ne répond pas aux demandes d’information, la pension est suspendue.
 
@@ -4456,7 +4192,6 @@ Au total, l’évolution des revenus en cas de cumul plafonné n’est suivie ni
 [^314]: 314 Par exemple, l’exercice de la profession de médecin libéral doit être déclaré à l’assurance maladie, et c’est sur cette source d’informations que la Caisse autonome de retraite des médecins de France (Carmf) se fonde pour opérer ses contrôles. La Caisse interprofessionnelle de prévoyance et d’assurance vieillesse (Cipav), principale caisse de retraite des professionnels libéraux, utilise quant à elle les informations issues du centre de formalités des entreprises. À la Caisse autonome de retraite et de prévoyance des infirmiers, masseurs-kinésithérapeutes, pédicures-podologues, orthophonistes et orthoptistes (Carpimko), tout affilié faisant liquider ses retraites doit indiquer s’il cesse ou non définitivement son activité. Si la précision n’est pas apportée, le nouveau retraité se voit appeler une cotisation forfaitaire.
 
 <!-- p. 239 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LE CUMUL EMPLOI-RETRAITE : UN COÛT ÉLEVÉ, UNE COHÉRENCE À ÉTABLIR
 
@@ -4480,7 +4215,6 @@ La disponibilité de ces informations devrait faciliter la liquidation des secon
 
 <!-- p. 240 -->
 <!-- entete-page: 240 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 En croisant les données issues de la DSN avec celles détenues par les caisses concernant les retraités, il serait aussi possible d’automatiser le contrôle du respect de la réglementation du cumul emploi-retraite. Les reprises d’activité des retraités pourraient être repérées en mettant en place des notifications du RGCU à destination du système informatique de la Cnav. L’utilisation du RGCU permettrait aussi de recenser les reprises d’activité chez le même employeur et de connaître les revenus d’activité associés. Enfin, le rapprochement des systèmes de gestion des pensions avec ces flux de données rendrait possible l’automatisation des écrêtements découlant des dépassements du plafond de cumul.
 
@@ -4497,7 +4231,6 @@ Les caractéristiques sociales des personnes qui recourent au cumul emploi-retra
 [^315]: 315 Caractéristiques liées à l’employeur, à l’âge de l’assuré, à la durée d’assurance et à ses revenus.
 
 <!-- p. 241 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LE CUMUL EMPLOI-RETRAITE : UN COÛT ÉLEVÉ, UNE COHÉRENCE À ÉTABLIR
 
@@ -4519,7 +4252,6 @@ Plus d’un quart des retraités en cumul emploi-retraite a bénéficié d’une
 
 <!-- p. 242 -->
 <!-- entete-page: 242 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Le montant annuel moyen de la pension totale des retraités en cumul emploi-retraite était 20 % plus élevé (21 577 €) que celui de l’ensemble des retraités (18 384 €) en 2020.
 
@@ -4536,7 +4268,6 @@ La pénurie croissante de médecins constatée depuis plusieurs années a créé
 [^317]: 317 22,6 % bénéficiaient même d’une surcote. 318 Ces données ne prennent pas en compte les médecins retraités exerçant uniquement en tant que médecin remplaçant ou régulateur dans le cadre de la permanence des soins ou en tant qu’expert, qui ont demandé une dispense d’affiliation à la caisse de retraite des médecins, ni ceux exerçant en tant que salariés. Le nombre réel de médecins retraités demeurant en activité est donc significativement plus élevé.
 
 <!-- p. 243 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LE CUMUL EMPLOI-RETRAITE : UN COÛT ÉLEVÉ, UNE COHÉRENCE À ÉTABLIR
 
@@ -4554,7 +4285,6 @@ Ces disparités se retrouvent entre les quatre profils-types de retraités du r�
 
 <!-- p. 244 -->
 <!-- entete-page: 244 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### Schéma n° 3 : les quatre profils types de retraités du régime général exerçant une activité salariée en 2020
 
@@ -4567,7 +4297,6 @@ Le deuxième groupe, féminin à près de 70 %, concerne des personnes qui ont e
 Le troisième groupe, masculin à près de 80 %, rassemble les personnes qui ont commencé à travailler tôt, avec des niveaux de rémunération intermédiaires, et qui ont majoritairement bénéficié de la retraite anticipée pour carrière longue. Leurs salaires en cumul emploi-retraite sont plus élevés que la moyenne.
 
 <!-- p. 245 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LE CUMUL EMPLOI-RETRAITE : UN COÛT ÉLEVÉ, UNE COHÉRENCE À ÉTABLIR
 
@@ -4591,7 +4320,6 @@ Permettre à des retraités modestes de compléter leur pension grâce à une ac
 
 <!-- p. 246 -->
 <!-- entete-page: 246 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 #### B - Une remise en ordre nécessaire
 
@@ -4610,7 +4338,6 @@ Des garde-fous ont limité les abus permis par cette législation. Depuis le 1er
 La pension d’invalidité est transformée en pension de retraite pour inaptitude au travail, servie à taux plein, à l’âge minimal d’ouverture des droits (62 ans, âge inchangé par la réforme de 2023). Cela est justifié par le fait que les bénéficiaires sont reconnus hors d’état de travailler. Leur ouvrir la possibilité, comme le permet la réglementation actuelle, de cumuler sans limite leur pension avec des revenus d’activité est donc contradictoire dans la mesure où cela suppose qu’ils soient aptes au travail.
 
 <!-- p. 247 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LE CUMUL EMPLOI-RETRAITE : UN COÛT ÉLEVÉ, UNE COHÉRENCE À ÉTABLIR
 
@@ -4632,7 +4359,6 @@ L’augmentation de l’âge effectif de départ à la retraite est l’objectif
 
 <!-- p. 248 -->
 <!-- entete-page: 248 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### Surcote et retraite progressive
 
@@ -4649,7 +4375,6 @@ Par exemple, un non-cadre du secteur privé qui souhaite prolonger son activité
 [^326]: 326 L’accord national interprofessionnel du 14 novembre 2024 prévoit que l’âge minimal d’ouverture du droit à retraite progressive soit maintenu à 60 ans, alors qu’il devait passer progressivement à 62 ans à la suite de la réforme des retraites de 2023, ce qui suppose une modification règlementaire du code de la sécurité sociale. 327 Avec un taux d’actualisation, permettant d’estimer la valeur actuelle de montants financiers futurs, égal à 3,4 %.
 
 <!-- p. 249 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LE CUMUL EMPLOI-RETRAITE : UN COÛT ÉLEVÉ, UNE COHÉRENCE À ÉTABLIR
 
@@ -4671,7 +4396,6 @@ Environ 2,5 % des personnes en cumul emploi-retraite salarié en 2020 (soit 3 80
 
 <!-- p. 250 -->
 <!-- entete-page: 250 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 20 % d’entre eux avaient 62 ou 63 ans, dont beaucoup continuaient
 
@@ -4692,7 +4416,6 @@ Les personnes ayant bénéficié d’un départ avant l’âge minimum d’ouver
 [^330]: 330 Le droit à seconde pension, conditionné au cumul intégral, serait alors ouvert pour les périodes d’activité en cumul emploi-retraite postérieures à cet âge. 331 En cas de bénéfice d’une retraite anticipée, certains pays, comme l’Italie, prévoient la suspension de la pension en cas de reprise d’activité avant l’âge légal.
 
 <!-- p. 251 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LE CUMUL EMPLOI-RETRAITE : UN COÛT ÉLEVÉ, UNE COHÉRENCE À ÉTABLIR
 
@@ -4710,7 +4433,6 @@ Par ailleurs, le plafond actuel fonctionne de manière différentielle : son dé
 
 <!-- p. 252 -->
 <!-- entete-page: 252 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### Schéma n° 4 : fonctionnement du plafonnement simplifié du cumul emploi-retraite de droit commun proposé par la Cour
 
@@ -4723,7 +4445,6 @@ En supposant que les retraités ayant les revenus d’activité les moins élev�
 [^333]: 333 Moins de 20 000 € de revenu d’activité par an.
 
 <!-- p. 253 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LE CUMUL EMPLOI-RETRAITE : UN COÛT ÉLEVÉ, UNE COHÉRENCE À ÉTABLIR
 
@@ -4743,7 +4464,6 @@ Grâce à l’utilisation du dispositif de ressources mensuelles ou du répertoi
 
 <!-- p. 254 -->
 <!-- entete-page: 254 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -4758,7 +4478,6 @@ Afin de permettre la poursuite de l’augmentation de l’âge effectif de liqui
 \22. organiser l’automatisation du contrôle des revenus d’activité et de l’écrêtement des pensions servies (ministère du travail, de la santé, des solidarités et des familles). ____________________________________
 
 <!-- p. 255 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ## Chapitre VIII
 
@@ -4771,7 +4490,6 @@ Afin de permettre la poursuite de l’augmentation de l’âge effectif de liqui
 ## et la réduire
 
 <!-- p. 257 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -4786,7 +4504,6 @@ Face à ces risques, les régimes de retraite ont mis en place des moyens de ma�
 [^336]: 336 Les régimes agricoles et spéciaux en sont exclus.
 
 <!-- p. 259 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA FRAUDE AUX RETRAITES VERSÉES À L’ÉTRANGER : DES AMÉLIORATIONS À POURSUIVRE POUR MIEUX LA PRÉVENIR ET LA RÉDUIRE
 
@@ -4808,7 +4525,6 @@ Algérie, Portugal, Espagne, Italie, Maroc, Belgique par ordre d’importance, s
 
 <!-- p. 260 -->
 <!-- entete-page: 260 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ### I - Des enjeux concentrés dans quelques pays, des risques de fraude mieux appréhendés
 
@@ -4829,7 +4545,6 @@ Selon la Cnav, à partir de 2030, le nombre de retraités résidant à l’étra
 [^337]: 337 Près de – 91 500 retraités en Algérie, - 35 500 en Espagne et – 23 700 en Italie ces dix dernières années.
 
 <!-- p. 261 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA FRAUDE AUX RETRAITES VERSÉES À L’ÉTRANGER : DES AMÉLIORATIONS À POURSUIVRE POUR MIEUX LA PRÉVENIR ET LA RÉDUIRE
 
@@ -4855,7 +4570,6 @@ Parmi les retraités résidant à l’étranger, près de la moitié vit en Euro
 
 <!-- p. 262 -->
 <!-- entete-page: 262 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Les trois quarts des retraités percevant une pension française résident dans six pays, et représentent chaque année 3 Md€ de dépenses de retraite de base et 1 Md€ de retraite complémentaire.
 
@@ -4868,7 +4582,6 @@ Les retraités résidant à l’étranger composent une population plus âgée q
 [^340]: 340 Cette classe d’âge est surreprésentée car les étrangers ayant travaillé en France après la seconde guerre mondiale et jusque dans les années 60, aujourd’hui retraités, sont plus nombreux que les cohortes suivantes et les droits pour réversion acquis le sont généralement à des assurés ayant déjà un certain âge. 341 Ces 2 445 centenaires ont perçu 10 M€ en 2022. 342 L’absence de classe creuse liée à la première guerre mondiale contribue à cet écart : la plupart des retraités résidant à l’étranger sont également nés à l’étranger, dans des zones dans lesquelles la baisse de la fécondité liée à la première guerre mondiale a été moins marquée.
 
 <!-- p. 263 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA FRAUDE AUX RETRAITES VERSÉES À L’ÉTRANGER : DES AMÉLIORATIONS À POURSUIVRE POUR MIEUX LA PRÉVENIR ET LA RÉDUIRE
 
@@ -4888,7 +4601,6 @@ Le principal risque de fraude est l’omission de la déclaration du décès344 
 
 <!-- p. 264 -->
 <!-- entete-page: 264 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Un deuxième risque tient à l’identification des assurés nés à l’étranger, qui composent, pour le régime général, 89 % des retraités ne résidant pas en France à l’âge de la retraite. Pour les titulaires de droits propres, des déclarations approximatives ou incomplètes peuvent être faites par les employeurs345. Pour les demandes de pensions de réversion, des veuves qui n’ont jamais résidé en France font l’objet d’une première inscription à la sécurité sociale française.
 
@@ -4905,7 +4617,6 @@ Un audit de la direction centrale de la police aux frontières, entrepris en 202
 [^345]: 345 Les assurés hispanophones, par exemple, ont fréquemment vu leurs noms ou prénoms francisés ou tronqués du fait de l’immatriculation effectuée par leurs employeurs successifs et/ou des pratiques de l’état-civil en France jusqu’à la fin des années 1980. 346 Le NIR est l'identifiant unique des personnes inscrites au répertoire national d'identification des personnes physiques. 347 Dans le répertoire national d’identification des personnes physiques, l’Insee délègue au Sandia les personnes nées hors de France et dans certains territoires et collectivités d’Outre-Mer (Wallis et Futuna, Nouvelle Calédonie, terres australes et antarctiques françaises).
 
 <!-- p. 265 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA FRAUDE AUX RETRAITES VERSÉES À L’ÉTRANGER : DES AMÉLIORATIONS À POURSUIVRE POUR MIEUX LA PRÉVENIR ET LA RÉDUIRE
 
@@ -4925,7 +4636,6 @@ Des échanges de données informatisés d’état civil entre les organismes de 
 
 <!-- p. 266 -->
 <!-- entete-page: 266 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Mis en place à partir de 2021, ces échanges mutualisés couvraient en 2023 près de 50 % des pensions versées à l’étranger par le régime général et 45 % de celles versées par l’Agirc-Arrco. Ils sont opérationnels pour sept pays européens353.
 
@@ -4942,7 +4652,6 @@ Le GIP Union Retraite opère, dans un premier temps, un traitement de lecture op
 [^352]: 352 La normalisation des fichiers limite considérablement les rejets. Les flux de données sont chiffrés pour s’assurer que les informations ne peuvent être lues par une personne ou une entité malveillante. 353 Par ordre d’importance des retraités y résidant : l’Espagne, la Belgique, l’Allemagne, le Portugal, la Suisse et le Luxembourg. Depuis octobre 2024, les échanges mutualisés couvrent aussi le Danemark. 354 En France, les décès sont centralisés par l’Insee, ce qui explique qu’aucun certificat ne soit demandé aux retraités. 355 Le service des retraites des fonctionnaires de l'État, des magistrats et des militaires devrait être raccordé en 2025. 356 Créé par la loi n° 2014-40 du 20 janvier 2014, il réunit les organismes de retraite obligatoire, de base et complémentaire.
 
 <!-- p. 267 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA FRAUDE AUX RETRAITES VERSÉES À L’ÉTRANGER : DES AMÉLIORATIONS À POURSUIVRE POUR MIEUX LA PRÉVENIR ET LA RÉDUIRE
 
@@ -4962,7 +4671,6 @@ Source : Cour des comptes d’après les données de la Cnav
 
 <!-- p. 268 -->
 <!-- entete-page: 268 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 L’extrapolation des non-conformités constatées en moyenne sur les certificats d’existence reconnus par le traitement optique aux pensions versées par le régime général et par l’Agirc-Arrco entre 2020 et 2023 – en excluant les retraites versées dans les pays procédant à des échanges de données informatisés – conduit à une estimation du risque de paiement à tort de 200 M€, dont 130 M€ pour le régime général et 70 M€ pour le régime complémentaire.
 
@@ -4977,7 +4685,6 @@ En l’absence d’échange informatisé des données de décès, la vérificati
 [^359]: 359 Lors de la convocation, un contrôle de cohérence est effectué entre l’aspect de la personne, la photo et l’âge figurant sur les pièces d’état civil produites, permettant d’affirmer qu’il s’agit du même individu. 360 En Algérie, la Cnav expérimente son propre dispositif au sein du consulat de France à Alger ciblant des assurés âgés de plus de 90 ans relevant du régime général. 361 Depuis 2020, le GIP Union retraite, la Cnav et l’Agirc-Arrco ont, chacun, mené une expérimentation, en Algérie ou au Maroc.
 
 <!-- p. 269 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA FRAUDE AUX RETRAITES VERSÉES À L’ÉTRANGER : DES AMÉLIORATIONS À POURSUIVRE POUR MIEUX LA PRÉVENIR ET LA RÉDUIRE
 
@@ -4999,7 +4706,6 @@ Selon les résultats des expérimentations, en moyenne près de 40 % des assuré
 
 <!-- p. 270 -->
 <!-- entete-page: 270 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Parmi les assurés qui ne se sont pas présentés, des décès non signalés avant et après le contrôle sont portés à la connaissance des régimes. Ils représentent entre 3 % et 22 % de l’échantillon convoqué. Le taux le plus élevé a été observé lors d’une opération de convocation systématique de tous les assurés de plus de 85 ans menée par la Cnav au consulat de France à Alger. Sur les 588 décès constatés, la moitié était antérieure à la date de convocation de l’assuré. Le préjudice pour la Cnav a été de 1 M€.
 
@@ -5012,7 +4718,6 @@ Une dernière modalité consiste en des contrôles sur pièces renforcés. Depui
 [^364]: 364 La convention relative à l’expérimentation n’ayant pas été signée par toutes les parties, la Cnav ne souhaitait pas procéder aux suspensions de paiement. 365 Rémunération des partenaires locaux ou des agents effectuant ces contrôles. 366 Pour les décès découverts à l’occasion de ces convocations, le préjudice constaté correspond aux mensualités versées à tort entre la date du décès et celle à laquelle les régimes l’ont appris et ont procédé à l’arrêt des versements. 367 Le préjudice évité correspond aux mensualités qui n’ont pas été versées depuis la date de suspension de la pension jusqu’à fin mai 2024. 368 L’assuré est tenu d’adresser, par correspondance et sous trois mois, des pièces justificatives de son identité et de son existence (certificat d’existence, pièce d’identité en cours de validité, original de l’acte de naissance avec mentions marginales datant de moins de trois mois). Passé ce délai, la pension est suspendue.
 
 <!-- p. 271 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA FRAUDE AUX RETRAITES VERSÉES À L’ÉTRANGER : DES AMÉLIORATIONS À POURSUIVRE POUR MIEUX LA PRÉVENIR ET LA RÉDUIRE
 
@@ -5036,7 +4741,6 @@ La stratégie de lutte contre la fraude de la branche vieillesse et de l’Agirc
 
 <!-- p. 272 -->
 <!-- entete-page: 272 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 L’outil de restitution de la lutte contre la fraude de l’Agirc-Arrco ne délivre pas d’information spécifique sur les fraudes et fautes relatives aux retraites versées à l’étranger. Celui de la Cnav le permet seulement depuis 2023. L’Agirc-Arrco n’a donc pas pu fournir le nombre de contrôles ni chiffrer les préjudices subis et évités relatifs aux seules pensions de retraite versées à l’étranger.
 
@@ -5049,7 +4753,6 @@ La Cnav réalise une estimation de la fraude sur l’ensemble des pensions qu’
 [^370]: 370 Les préjudices subis et évités correspondent aux fautes et fraudes décelées par les organismes. Seuls les préjudices subis font l’objet d’une constatation d’indu, les caisses ayant versé des prestations à tort. 371 Pour l’ensemble des dossiers de la branche vieillesse contrôlés en 2023 (comprenant les 373 dossiers portant sur les seules prestations servies à l’étranger), 48,4 % ont conduit à identifier des préjudices. La part des fraudes est de 24,5 % et celles des fautes de 75,5 %. 372 En 2022, à partir d’un échantillon aléatoire de 2 000 pensions, la Cnav a évalué le préjudice annuel des fraudes ou fautes à 0, 2 Md€ pour l’ensemble des pensions de retraite. Seize cas de fraude avaient été décelés sur les 2 000 pensions contrôlées, dont quatre concernaient des étrangers (une fraude à l’existence et trois pensions soumises à condition de résidence en France versées à l’étranger).
 
 <!-- p. 273 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA FRAUDE AUX RETRAITES VERSÉES À L’ÉTRANGER : DES AMÉLIORATIONS À POURSUIVRE POUR MIEUX LA PRÉVENIR ET LA RÉDUIRE
 
@@ -5073,7 +4776,6 @@ Même si la situation s’est nettement améliorée ces dernières années, des 
 
 <!-- p. 274 -->
 <!-- entete-page: 274 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ##### 1 - Des partenariats à étendre pour mieux détecter les départs non signalés à l’étranger
 
@@ -5090,7 +4792,6 @@ Dans la gestion courante des dossiers d’allocation de solidarité aux personne
 [^375]: 375 La condition de résidence en France est de neuf mois depuis le 1er septembre 2023, contre six précédemment.
 
 <!-- p. 275 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA FRAUDE AUX RETRAITES VERSÉES À L’ÉTRANGER : DES AMÉLIORATIONS À POURSUIVRE POUR MIEUX LA PRÉVENIR ET LA RÉDUIRE
 
@@ -5112,14 +4813,11 @@ Comme en France, l’Allemagne dispense ses pensionnés résidant à l’étrang
 
 <!-- p. 276 -->
 <!-- entete-page: 276 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Les données d’identification et d’état civil ne coïncident pas entre les régimes de retraite français et étrangers, ce qui explique que les assurés ne soient pas tous reconnus par ces échanges. En 2023, les échanges dématérialisés mutualisés dans le cadre du GIP Union Retraite ont permis d’identifier en moyenne 72 % des assurés et ayants droit par les pays contractants partenaires. Ce taux s’est inscrit dans une échelle de 64,2 % (Portugal) à 88,7 % (Suisse).
 
-###### Tableau n° 26 : pourcentage d’assurés identifiés par les échanges mutualisés de données informatisés sur les décès en 2023
-
 <!-- tableau id=p276-t307 pages=276 -->
-Tableau n° 26 : pourcentage d’assurés identifiés par les échanges mutualisés de données informatisés sur les décès en 2023
+- **Titre** : Tableau n° 26 : pourcentage d’assurés identifiés par les échanges mutualisés de données informatisés sur les décès en 2023
 
 | Pays | Mise en service des échanges | Nombre d’assurés interrogés | Nombre d’assurés identifiés | Taux d’identification |
 | --- | --- | --- | --- | --- |
@@ -5130,9 +4828,9 @@ Tableau n° 26 : pourcentage d’assurés identifiés par les échanges mutualis
 | Espagne | 30/09/2022 | 260 614 | 176 976 | 67,9 % |
 | Portugal | 30/09/2023 | 33 145 | 21 258 | 64,2 % |
 | Total |  | 435 180 | 313 437 | 72,0 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après le GIP Union Retraite
+- **Source** : Cour des comptes d’après le GIP Union Retraite
+<!-- /tableau -->
 
 L’amélioration des taux d’identification est nécessaire pour accroître la fiabilisation des données d’état civil, la qualité des services rendus aux pensionnés et la performance du système. Elle implique une meilleure convergence des données entre les pays380 et, notamment, l’élimination des numéros d’identification en doublon au répertoire des personnes physiques (NIR).
 
@@ -5141,7 +4839,6 @@ La France doit par ailleurs veiller à la pérennité de l’infrastructure héb
 [^380]: 380 Des divergences sont constatées dans les règles d’identification appliquées et dans les différences de valeurs accordées aux critères d'identité transmis. Par exemple, la France attribue une valeur forte au nom de naissance lors du processus d'identification, qui est peu utilisé par les partenaires. L'Allemagne accorde une valeur forte à l'adresse de résidence, qui ne fait pas partie en France des informations constitutives de l'identité.
 
 <!-- p. 277 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA FRAUDE AUX RETRAITES VERSÉES À L’ÉTRANGER : DES AMÉLIORATIONS À POURSUIVRE POUR MIEUX LA PRÉVENIR ET LA RÉDUIRE
 
@@ -5161,7 +4858,6 @@ Contrairement aux branches du régime général, l’Agirc-Arrco ne bénéficie 
 
 <!-- p. 278 -->
 <!-- entete-page: 278 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ##### 4 - Renforcer la collaboration entre les régimes en aval des contrôles sur place
 
@@ -5176,7 +4872,6 @@ Au Maroc, les assurés qui n’ont pas répondu à la convocation dans les trois
 [^384]: 384 Algérie : 50 000 convocations d’assurés en 2025 puis 60 000 convocations annuelles à compter de 2026 ; Maroc : 8 000 convocations annuelles dès 2024 ; Turquie : 800 contrôles sur pièces et sur place à partir de 2024 ; Tunisie : 2 000 contrôles sur pièces en 2025. 385 Si un assuré ne s’est pas présenté, une notification d’existence non vérifiée est inscrite dans la base de mutualisation des contrôles d’existence et adressée à tous les régimes. 386 En retenant le taux moyen de non présentation issu des expérimentations, la Cour estime que 17 000 retraités verraient leurs pensions suspendues en 2025, dont 15 000 en Algérie. 387 Le marché prévoit que la prestation de convocation au guichet de la banque algérienne est facturée à l’unité à l’Agirc-Arrco.
 
 <!-- p. 279 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA FRAUDE AUX RETRAITES VERSÉES À L’ÉTRANGER : DES AMÉLIORATIONS À POURSUIVRE POUR MIEUX LA PRÉVENIR ET LA RÉDUIRE
 
@@ -5198,7 +4893,6 @@ Comme les contrôles d’existence seront, pour l’essentiel, confiés à des t
 
 <!-- p. 280 -->
 <!-- entete-page: 280 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Les prochains contrôles physiques d’existence au guichet des banques en Algérie, menés pour le compte de l’Agirc-Arrco, justifieraient le partage d’indicateurs de suivi et de pilotage avec les autres régimes. Ces indicateurs devraient concerner notamment le nombre d’assurés représentés par des tiers, ainsi que les remises en paiement selon les procédures utilisées (nouvelle convocation, envoi de pièces justificatives etc.). La coordination pourrait être plus poussée entre les dispositifs de contrôle de la Cnav d’une part et de l’Agirc-Arrco d’autre part. Les contrôles réalisés au consulat de France à Alger, de meilleure qualité que ceux du réseau des agences bancaires, pourraient être spécialisés sur les dossiers signalés ou ceux pour lesquels une remise en paiement est demandée après une longue période de suspension.
 
@@ -5215,7 +4909,6 @@ Les indus sont des montants versés à tort aux assurés. Quand cela est possibl
 Le taux de recouvrement à 24 mois des indus sur les pensions versées à des résidents à l’étranger atteignait 88 % en 2021. Il était supérieur de 14 points à celui des indus relatifs aux pensions versées en
 
 <!-- p. 281 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA FRAUDE AUX RETRAITES VERSÉES À L’ÉTRANGER : DES AMÉLIORATIONS À POURSUIVRE POUR MIEUX LA PRÉVENIR ET LA RÉDUIRE
 
@@ -5237,7 +4930,6 @@ Une entraide internationale est prévue pour recouvrer les créances de sécurit
 
 <!-- p. 282 -->
 <!-- entete-page: 282 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Pour les pays hors d’Europe, la France n’est pas dotée de formulaires électroniques permettant la mise en œuvre de l’entraide. Elle supposerait, en outre, au préalable de signer un avenant aux conventions internationales. Une analyse du bénéfice attendu sur le recouvrement pourrait être réalisée pour les pays à fort enjeu.
 
@@ -5252,7 +4944,6 @@ L’Agirc-Arrco ne prévoit pas de sanctions administratives à l’encontre des
 [^392]: 392 Article D. 114-5 du code de la sécurité sociale. Le seuil est de 15 456 € en 2024. 393 Contre 22 pénalités dont une pour faute et 21 pour fraude en 2019 pour un montant total de 11 600 € prononcés par trois Carsat. 394 La Cnav indique que les probabilités qu’une telle plainte prospère à l’étranger sont trop faibles pour la déposer. 395 Accord National Interprofessionnel du 17 novembre 2017.
 
 <!-- p. 283 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA FRAUDE AUX RETRAITES VERSÉES À L’ÉTRANGER : DES AMÉLIORATIONS À POURSUIVRE POUR MIEUX LA PRÉVENIR ET LA RÉDUIRE
 
@@ -5262,7 +4953,6 @@ Le bénéfice coût-avantages de la mise en place de sanctions administratives p
 
 <!-- p. 284 -->
 <!-- entete-page: 284 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -5281,7 +4971,6 @@ La Cour formule les recommandations suivantes :
 \26. améliorer l’outil de gestion des créances afin de pouvoir suivre les indus par millésime, par pays ainsi que par catégories de prestations et le raccorder à l’outil de gestion des fraudes (Caisse nationale d’assurance vieillesse, Agirc-Arrco).
 
 <!-- p. 285 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ## Chapitre IX
 
@@ -5294,7 +4983,6 @@ La Cour formule les recommandations suivantes :
 ## un recouvrement à optimiser
 
 <!-- p. 287 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -5311,7 +4999,6 @@ Les indus sont élevés, non systématiquement détectés et recouvrés, ce qui 
 [^396]: 396 Déjà examinés dans le cadre d’une précédente enquête (Cour des comptes, « Les litiges des particuliers et des entreprises avec les organismes du régime général de sécurité sociale », rapport sur l’application des lois de financement de la sécurité sociale, chapitre XI, mai 2023), les litiges portés devant les juridictions administratives ou judiciaires sont exclus du champ de ce chapitre.
 
 <!-- p. 289 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA GESTION DES INDUS PAR LES CAISSES DE SÉCURITÉ SOCIALE DU RÉGIME GÉNÉRAL : UNE DÉTECTION À RENFORCER, UN RECOUVREMENT À OPTIMISER
 
@@ -5335,7 +5022,6 @@ L’estimation des indus non détectés (8,6 Md€) ne distingue pas les risques
 
 <!-- p. 290 -->
 <!-- entete-page: 290 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ### I - Des indus élevés, non systématiquement détectés ni recouvrés
 
@@ -5354,16 +5040,13 @@ Les indus enregistrés au cours de l’exercice résultent des contrôles opér�
 [^399]: 399 La liquidation correspond à la vérification des droits et au calcul des prestations avant le paiement.
 
 <!-- p. 291 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA GESTION DES INDUS PAR LES CAISSES DE SÉCURITÉ SOCIALE DU RÉGIME GÉNÉRAL : UNE DÉTECTION À RENFORCER, UN RECOUVREMENT À OPTIMISER
 
 291
 
-###### Tableau n° 27 : indus mis en recouvrement et remboursés en 2023 (en Md€)
-
 <!-- tableau id=p291-t213 pages=291 -->
-Tableau n° 27 : indus mis en recouvrement et remboursés en 2023 (en Md€)
+- **Titre** : Tableau n° 27 : indus mis en recouvrement et remboursés en 2023 (en Md€)
 
 | Branche | Prestations versées (flux) | Au cours de l’exercice (flux) › Indus mis en recouvrement | Au cours de l’exercice (flux) › Indus recouvrés | Au 31 décembre (stock) › Restes à recouvrer (valeur brute) | Au 31 décembre (stock) › Restes à recouvrer (valeur |
 | --- | --- | --- | --- | --- | --- |
@@ -5372,9 +5055,9 @@ Tableau n° 27 : indus mis en recouvrement et remboursés en 2023 (en Md€)
 | Famille | 91 | 3,8 | 3,1 | 2,1 | 1,9 |
 | Vieillesse | 150 | 0,3* | 0,2** | 0,5 | 0,3 |
 | TOTAL | 385 | 10,3 | 9,0 | 3,9 | 2,7 |
-<!-- /tableau -->
 
-Note : les montants de la branche maladie ne comprennent ni les participations et franchises, ni les recours contre tiers, ni les facturations des hôpitaux * Indus constatés dans l’année à défaut de disposer des indus mis en recouvrement. **Montant correspondant au recouvrement annuel sur 12 mois des indus constatés en 2023 par la branche vieillesse. Source : Cour des comptes d’après les données des caisses nationales
+- **Note** : les montants de la branche maladie ne comprennent ni les participations et franchises, ni les recours contre tiers, ni les facturations des hôpitaux * Indus constatés dans l’année à défaut de disposer des indus mis en recouvrement. **Montant correspondant au recouvrement annuel sur 12 mois des indus constatés en 2023 par la branche vieillesse. Source : Cour des comptes d’après les données des caisses nationales
+<!-- /tableau -->
 
 Le montant total des indus décelés par les caisses et mis en recouvrement au cours de l’exercice 2023 s’est élevé à 10,3 Md€. Il reste modéré, allant de 0,2 % des prestations versées par la branche vieillesse à 4,5 % pour les branches maladie et AT-MP. L’essentiel des indus constatés est recouvré au cours du même exercice (environ 9 Md€ en 2023, soit près de 90 %).
 
@@ -5386,7 +5069,6 @@ Toutes les branches peuvent mettre en place des retenues d’office sur les pres
 
 <!-- p. 292 -->
 <!-- entete-page: 292 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Ces mécanismes permettent de recouvrer une grande partie des indus notifiés : 78 % dans la branche famille, 93 % dans la branche maladie401. La quotité saisissable402 constitue en principe une limite, sauf lorsque les caisses obtiennent l’accord des assurés pour aller au-delà, à leur détriment.
 
@@ -5405,7 +5087,6 @@ Les conventions d’objectifs et de gestion conclues entre l’État et les bran
 [^400]: 400 Dès lors que les assurés ne sont pas exonérés ou ne font pas l’objet d’une remise de dette automatique du fait d’erreur de la caisse ou de la précarité financière des assurés. 401 Cette donnée n’est pas disponible dans la branche vieillesse du fait des insuffisances de son système d’information. 402 Part des rémunérations pouvant être saisie. La législation prévoit de laisser à un assuré le bénéfice d’une somme au moins égale au montant mensuel du revenu de solidarité active prévu pour un allocataire seul. 403 Douze mois pour les branches vieillesse et maladie selon l’art. L 133-4-1 du code de la sécurité sociale. L’art. L 553-2 du même code ne prévoit pas de délai pour la branche famille.
 
 <!-- p. 293 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA GESTION DES INDUS PAR LES CAISSES DE SÉCURITÉ SOCIALE DU RÉGIME GÉNÉRAL : UNE DÉTECTION À RENFORCER, UN RECOUVREMENT À OPTIMISER
 
@@ -5413,10 +5094,8 @@ LA GESTION DES INDUS PAR LES CAISSES DE SÉCURITÉ SOCIALE DU RÉGIME GÉNÉRAL 
 
 branches. Avant 2023, la branche vieillesse n’avait même aucun indicateur. Depuis 2023, elle a mis en place un indicateur unique404 qui ne distingue pas, contrairement aux deux autres branches, les indus courants et les indus frauduleux.
 
-###### Tableau n° 28 : résultats des indicateurs sur le recouvrement des indus courants à 24 mois de 2019 à 2023
-
 <!-- tableau id=p293-t267 pages=293 -->
-Tableau n° 28 : résultats des indicateurs sur le recouvrement des indus courants à 24 mois de 2019 à 2023
+- **Titre** : Tableau n° 28 : résultats des indicateurs sur le recouvrement des indus courants à 24 mois de 2019 à 2023
 
 | Branche | COG 2018-2022 › Résultat › 2019 | COG 2018-2022 › Résultat › 2022 | COG 2018-2022 › Cible › 2022 | COG 2018-2022 › Atteinte cible › 2022 | COG 2023-2027 › Cible › 2023 | COG 2023-2027 › Résultat › 2023 | COG 2023-2027 › Atteinte cible › 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5435,7 +5114,6 @@ Les différences constatées entre les caisses locales illustrent l’existence 
 
 <!-- p. 294 -->
 <!-- entete-page: 294 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ##### 2 - Des pertes d’indus en forte croissance
 
@@ -5450,7 +5128,6 @@ Note : les données de la branche vieillesse n’incluent pas l’allocation de 
 [^406]: 406 Une des caisses visitées a indiqué ne pas avoir pu traiter ses admissions en non-valeur tous les ans, faute de personnel.
 
 <!-- p. 295 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA GESTION DES INDUS PAR LES CAISSES DE SÉCURITÉ SOCIALE DU RÉGIME GÉNÉRAL : UNE DÉTECTION À RENFORCER, UN RECOUVREMENT À OPTIMISER
 
@@ -5472,7 +5149,6 @@ Un cadre juridique unique pourrait être appliqué au régime des remises de det
 
 <!-- p. 296 -->
 <!-- entete-page: 296 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ##### 4 - Des admissions en non-valeur des indus reflétant les limites des pratiques de recouvrement
 
@@ -5489,7 +5165,6 @@ La prescription légale éteint l’indu résultant de l'inaction de la caisse a
 [^411]: 411 Art. L.133-3 alinéa 2 et Art. D.133-3-2 du code de la sécurité sociale : elle est prononcée par décision conjointe du directeur et du directeur comptable et financier et doit concerner une créance de plus d’un an. 412 Dans la branche famille, qui est la seule à disposer de la répartition des ANV, le premier motif est l’insolvabilité de l’assuré (47 %) pour la période de 2019 à 2023. 413 Art. 2219 du code civil. Hors indus nés de fraude ou de fausses déclarations, les actions en recouvrement des caisses envers les particuliers se prescrivent en deux ans, contre trois ans pour celles envers les professionnels et établissements de santé. Le délai est porté à cinq ans pour les indus en cas de décès ou pour les franchises et participations forfaitaires.
 
 <!-- p. 297 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA GESTION DES INDUS PAR LES CAISSES DE SÉCURITÉ SOCIALE DU RÉGIME GÉNÉRAL : UNE DÉTECTION À RENFORCER, UN RECOUVREMENT À OPTIMISER
 
@@ -5511,7 +5186,6 @@ Note : Les données correspondent aux indicateurs suivants : famille - erreurs s
 
 <!-- p. 298 -->
 <!-- entete-page: 298 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Chaque branche a ses propres indicateurs en fonction des caractéristiques des prestations qu’elle verse.
 
@@ -5530,7 +5204,6 @@ Malgré des progrès depuis 2019, les indus frauduleux417 comptabilisés, d’un
 [^415]: 415 Par exemple, la branche famille distingue les indus issus de données déclaratives erronées de ceux issus d’un traitement erroné par ses propres caisses. Seul le résultat de l’indicateur sur les données déclarées mesurant les indus non identifiés vingt-quatre mois après leur liquidation est retenu. 416 Cour des comptes, rapports de certification des comptes du régime général de sécurité sociale, publiés chaque année en mai. 417 La notion d’indus frauduleux recouvre dans le chapitre les indus fautifs. Une fraude est un acte intentionnel entraînant un préjudice pour l’organisme ayant versé les prestations. Une faute occasionne aussi un préjudice, mais l’intentionnalité n’est pas démontrée. 418 Cour des comptes, rapport sur l’application des lois de financement de la sécurité sociale, chapitre VII, mai 2023.
 
 <!-- p. 299 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA GESTION DES INDUS PAR LES CAISSES DE SÉCURITÉ SOCIALE DU RÉGIME GÉNÉRAL : UNE DÉTECTION À RENFORCER, UN RECOUVREMENT À OPTIMISER
 
@@ -5538,10 +5211,8 @@ LA GESTION DES INDUS PAR LES CAISSES DE SÉCURITÉ SOCIALE DU RÉGIME GÉNÉRAL 
 
 Pour la branche maladie, un rehaussement de l’objectif au tiers des montants estimés le porterait à 1,5 Md€ par an. L’atteinte de l’objectif impliquerait une augmentation des moyens alloués à cette lutte.
 
-###### Tableau n° 29 : écart entre les indus frauduleux* estimés et ceux mis en recouvrement en 2023 (en Md€)
-
 <!-- tableau id=p299-t261 pages=299 -->
-Tableau n° 29 : écart entre les indus frauduleux* estimés et ceux mis en recouvrement en 2023 (en Md€)
+- **Titre** : Tableau n° 29 : écart entre les indus frauduleux* estimés et ceux mis en recouvrement en 2023 (en Md€)
 
 | Branche | Montant estimé | Montant détecté (préjudices subis) | Montant mis en recouvrement (flux) | Restes à recouvrer (stock) |
 | --- | --- | --- | --- | --- |
@@ -5561,7 +5232,6 @@ Les montants moyens individuels d’indus frauduleux sont généralement plus é
 
 <!-- p. 300 -->
 <!-- entete-page: 300 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 En plus des pénalités, dans la branche maladie, les Cpam peuvent décider de sanctionner la fraude commise par un professionnel de santé en le déconventionnant, ce qui conduit à l’exclure du droit à remboursement de ses actes.
 
@@ -5582,7 +5252,6 @@ Dans la branche maladie, les objectifs n’ont pas été atteints de 2020 à 202
 [^420]: 420 Cette majoration, conduisant à une retenue mensuelle plus importante que celle appliquée à un assuré non fraudeur, est prévue par la législation. Elle est doublée en cas de récidive. 421 Tenir compte d’une année supplémentaire entraîne de facto un meilleur taux de recouvrement.
 
 <!-- p. 301 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA GESTION DES INDUS PAR LES CAISSES DE SÉCURITÉ SOCIALE DU RÉGIME GÉNÉRAL : UNE DÉTECTION À RENFORCER, UN RECOUVREMENT À OPTIMISER
 
@@ -5608,7 +5277,6 @@ Pour les pensions de droits propres (49 % des anomalies en montant), 24 % des an
 
 <!-- p. 302 -->
 <!-- entete-page: 302 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 La Cnam a recensé les dix principales causes ou familles d’anomalies à partir des résultats de ses indicateurs de risque financier résiduel. Pour les prestations en nature, elles sont, en nombre, la non-conformité des données de facturation au référentiel national des transporteurs et les surfacturations kilométriques et en montant, les facturations incomplètes ou illisibles et les erreurs de saisie interne. Pour les prestations en espèces, les pièces justificatives non conformes ou absentes représentent les deux principales anomalies en nombre et en montant, suivies par les erreurs dans les revenus de référence pour le calcul de l’indemnité journalière.
 
@@ -5625,7 +5293,6 @@ Dans la branche vieillesse, chaque année, les caisses d’assurance retraite et
 [^424]: 424 Le solde est constitué des erreurs sur la reconstitution de carrière, qui sont plutôt à l’origine de rappels.
 
 <!-- p. 303 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA GESTION DES INDUS PAR LES CAISSES DE SÉCURITÉ SOCIALE DU RÉGIME GÉNÉRAL : UNE DÉTECTION À RENFORCER, UN RECOUVREMENT À OPTIMISER
 
@@ -5649,7 +5316,6 @@ Le nombre d’indus liés aux erreurs des caisses et des assurés devrait ainsi 
 
 <!-- p. 304 -->
 <!-- entete-page: 304 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ##### 2 - Renforcer les contrôles avant paiement
 
@@ -5662,7 +5328,6 @@ Pour la branche maladie, les contrôles a priori sur les assurés, les professio
 [^427]: 427 Données issues du plan de contrôle interne diffusé en 2024, annexe 4 du bilan 2023. On peut relever que, parmi tous les contrôles réalisés par les directions et financières de la branche, les contrôles « métier » ont augmenté de 4 % entre 2019 et 2023, la baisse ayant porté sur les contrôles « données entrantes ».
 
 <!-- p. 305 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA GESTION DES INDUS PAR LES CAISSES DE SÉCURITÉ SOCIALE DU RÉGIME GÉNÉRAL : UNE DÉTECTION À RENFORCER, UN RECOUVREMENT À OPTIMISER
 
@@ -5684,7 +5349,6 @@ La mutualisation du recouvrement des indus entre caisses locales n’est pas app
 
 <!-- p. 306 -->
 <!-- entete-page: 306 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 À l’inverse, dans la branche famille, lorsqu’un bénéficiaire change de département, les créances doivent être transférées de la caisse qui les a constatées à celle de son nouveau domicile. Cependant, au titre de sa mission de certification des comptes, la Cour a déjà relevé que des délais de traitement importants nuisent à l’efficacité du recouvrement et à la maîtrise des risques de prescription. Lors de ses déplacements dans les CAF, la Cour a pu constater l’existence de retards voire d’absences de transmission de créances d’une caisse à l’autre.
 
@@ -5701,7 +5365,6 @@ La Cnaf ne contrôle pas la qualité et la correcte mise en œuvre de ces action
 [^430]: 430 Associations, mairies, autres organismes de sécurité sociale, etc. 431 Ateliers de sensibilisation, formations, campagnes d’appels.
 
 <!-- p. 307 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA GESTION DES INDUS PAR LES CAISSES DE SÉCURITÉ SOCIALE DU RÉGIME GÉNÉRAL : UNE DÉTECTION À RENFORCER, UN RECOUVREMENT À OPTIMISER
 
@@ -5725,7 +5388,6 @@ L’amélioration du recouvrement implique de rénover les outils de gestion et 
 
 <!-- p. 308 -->
 <!-- entete-page: 308 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ##### 1 - Une rénovation des outils de gestion et de pilotage des créances
 
@@ -5740,7 +5402,6 @@ La Cnam ne dispose pas d’un tableau de bord lui permettant de piloter les acti
 [^434]: 434 Années de la créance dans le système d’information. 435 Chapitre VIII du présent rapport sur l’application des lois de financement de la sécurité sociale 2025, sur « la fraude aux retraites versées à l’étranger : des améliorations à poursuivre pour mieux la prévenir et la réduire ». 436 Procédures coercitives unilatérales visant à mettre en œuvre des procédures d’exécution forcée, comme des saisies. 437 Une Cpam n’utilise aucun outil de gestion des créances. 438 La Cnam a indiqué qu’un complément serait apporté à cette application à l’issue de sa diffusion dans les Cpam pour améliorer le pilotage national.
 
 <!-- p. 309 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA GESTION DES INDUS PAR LES CAISSES DE SÉCURITÉ SOCIALE DU RÉGIME GÉNÉRAL : UNE DÉTECTION À RENFORCER, UN RECOUVREMENT À OPTIMISER
 
@@ -5758,7 +5419,6 @@ La mise en place d’un dispositif similaire avec d’autres entités publiques 
 
 <!-- p. 310 -->
 <!-- entete-page: 310 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Les organismes confient une partie de leur recouvrement à des commissaires de justice. Les indicateurs de performance de ces partenaires ne sont pas définis ou le sont insuffisamment par les caisses nationales. Dans les caisses visitées, leur performance ne fait pas l’objet d’un suivi régulier, qui permettrait d’augmenter le recouvrement.
 
@@ -5777,7 +5437,6 @@ Les caisses se heurtent à une même difficulté à recruter et à former, la te
 [^442]: 442 La chute de 29 % constatée depuis est due à une nouvelle méthode de comptabilisation.
 
 <!-- p. 311 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA GESTION DES INDUS PAR LES CAISSES DE SÉCURITÉ SOCIALE DU RÉGIME GÉNÉRAL : UNE DÉTECTION À RENFORCER, UN RECOUVREMENT À OPTIMISER
 
@@ -5797,7 +5456,6 @@ Le montant des participations et franchises restant à recouvrer s’élève à 
 
 <!-- p. 312 -->
 <!-- entete-page: 312 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Reprendre le recouvrement pour l’ensemble des franchises et participations devrait rapporter entre 0,5 Md€ et 1 Md€ à la branche, en fonction du niveau des annulations et dépréciations de ces créances.
 
@@ -5814,7 +5472,6 @@ Dans les branches maladie et famille, les indus frauduleux sont constatés et mi
 [^445]: 445 Cour des comptes, « La lutte contre les fraudes aux prestations sociales », rapport sur l’application des lois de financement de la sécurité sociale chapitre VII, 2023.
 
 <!-- p. 313 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA GESTION DES INDUS PAR LES CAISSES DE SÉCURITÉ SOCIALE DU RÉGIME GÉNÉRAL : UNE DÉTECTION À RENFORCER, UN RECOUVREMENT À OPTIMISER
 
@@ -5837,7 +5494,6 @@ La Cour formule ainsi les quatre recommandations suivantes :
 \30. mettre en recouvrement l’ensemble des participations et franchises dues par les assurés de la branche maladie (ministère du travail, de la santé, des solidarités et des familles, caisse nationale d’assurance maladie).
 
 <!-- p. 315 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 # Troisième partie
 
@@ -5848,7 +5504,6 @@ La Cour formule ainsi les quatre recommandations suivantes :
 # à renforcer
 
 <!-- p. 317 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ## Chapitre X
 
@@ -5859,7 +5514,6 @@ La Cour formule ainsi les quatre recommandations suivantes :
 ## démographiques cruciaux
 
 <!-- p. 319 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -5876,7 +5530,6 @@ Un nouveau risque et une nouvelle branche de sécurité sociale ont été reconn
 [^446]: 446 Par deux lois du 7 août 2020, l’une organique n°2020-991, l’autre ordinaire n°2020-992, relatives à la dette sociale et à l’autonomie.
 
 <!-- p. 321 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 UNE BRANCHE AUTONOMIE AUX LEVIERS INSUFFISANTS POUR FAIRE FACE À DES ENJEUX DÉMOGRAPHIQUES CRUCIAUX
 
@@ -5912,7 +5565,6 @@ Bénéficiaires de prestations au 31 décembre 2023 (direction de la recherche, 
 
 <!-- p. 322 -->
 <!-- entete-page: 322 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ### I - La reconnaissance d’un risque, une branche aux réalisations encore limitées
 
@@ -5933,7 +5585,6 @@ Le risque de perte d’autonomie ne correspond à aucun des risques identifiés 
 [^448]: 448 Ces risques sont la maladie, l’invalidité, le décès, les accidents du travail et maladies professionnelles, la vieillesse, la famille dans le périmètre de la sécurité sociale ; la pauvreté, le logement et le chômage, hors de ce périmètre.
 
 <!-- p. 323 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 UNE BRANCHE AUTONOMIE AUX LEVIERS INSUFFISANTS POUR FAIRE FACE À DES ENJEUX DÉMOGRAPHIQUES CRUCIAUX
 
@@ -5957,7 +5608,6 @@ Son périmètre est plus limité qu’envisagé en préfiguration. Seul le finan
 
 <!-- p. 324 -->
 <!-- entete-page: 324 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Les dotations de la branche aux établissements et services médico-sociaux figurent dans la loi de financement de la sécurité sociale (LFSS) sous la forme de deux sous-objectifs de l’objectif national de dépenses de l’assurance maladie (Ondam), pour les personnes âgées et pour les personnes handicapées450.
 
@@ -5972,7 +5622,6 @@ Les dispositions organiques relatives aux LFSS déterminent dorénavant les pré
 [^450]: 450 Le maintien de ce rattachement a pour justification le fait que ces dotations ont pour objet de financer des dépenses de soin. 451 L'APA est une aide financière destinée aux personnes âgées de 60 ans et plus en perte d'autonomie. Elle finance des services d'aide à domicile (« APA à domicile ») ou d'hébergement en établissement (« APA en établissement »). 452 La PCH est une aide financière destinée aux personnes en situation de handicap en vue d'adapter leur environnement et d'améliorer leur quotidien (aide humaine, matériel, aménagement du logement, etc.). Les maisons départementales des personnes handicapées évaluent les besoins et attribuent la prestation. 453 Une péréquation tenant compte des écarts de richesse entre départements est appliquée, modifiant le taux de couverture des dépenses d’APA par la CNSA selon les départements. 454 La CSA (0,3 % des salaires bruts), versée par les employeurs, est la contrepartie de la « journée de solidarité » travaillée mais non payée. La CASA, créée par la LFSS pour 2013, est prélevée au même taux sur certains avantages de vieillesse et d'invalidité.
 
 <!-- p. 325 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 UNE BRANCHE AUTONOMIE AUX LEVIERS INSUFFISANTS POUR FAIRE FACE À DES ENJEUX DÉMOGRAPHIQUES CRUCIAUX
 
@@ -5994,7 +5643,6 @@ L’intégration à la sécurité sociale devait se traduire par une meilleure p
 
 <!-- p. 326 -->
 <!-- entete-page: 326 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ##### 1 - Une forte progression des dépenses
 
@@ -6009,7 +5657,6 @@ Source : Cour des comptes d’après comptes 2020 à 2024 et LFSS 2025
 [^458]: 458 Revalorisations notamment issues du Ségur de la santé et de ses extensions ainsi que de la revalorisation du point d’indice de la fonction publique. 459 La participation de la CNSA à ces dépenses est corrélée à ses recettes, qui ont augmenté sur la période. La contribution de la CNSA a donc davantage progressé que celle des départements.
 
 <!-- p. 327 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 UNE BRANCHE AUTONOMIE AUX LEVIERS INSUFFISANTS POUR FAIRE FACE À DES ENJEUX DÉMOGRAPHIQUES CRUCIAUX
 
@@ -6031,7 +5678,6 @@ Les actions de contrôle interne de la CNSA sur les financements attribués, ren
 
 <!-- p. 328 -->
 <!-- entete-page: 328 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 De premiers travaux de cartographie des risques ont été lancés en 2024, les actions concrètes de maîtrise des risques restant à engager. Pour la lutte contre la fraude, également obligatoire (art. L. 114-9 du code de la sécurité sociale), un plan d’action est annoncé par la CNSA en 2025.
 
@@ -6052,7 +5698,6 @@ Le GIR (groupe iso-ressources) correspond au degré de perte d’autonomie d’u
 [^462]: 462 Cour des comptes, La CNSA : des missions mieux assurées, des progrès à poursuivre, rapport public annuel, février 2018. 463 Son montant varie de 3 792 € à 8 533 € en 2022 pour une moyenne de 4 985 €. 464 L’allocation est attribuée selon des critères d’âge et de perte d’autonomie. Son montant dépend des ressources de la personne en perte d’autonomie. 465 Les personnes appartenant au même groupe iso ressources disposent de capacités fonctionnelles similaires pour accomplir les actes de la vie quotidienne.
 
 <!-- p. 329 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 UNE BRANCHE AUTONOMIE AUX LEVIERS INSUFFISANTS POUR FAIRE FACE À DES ENJEUX DÉMOGRAPHIQUES CRUCIAUX
 
@@ -6074,7 +5719,6 @@ La proportion des établissements déficitaires, tous statuts confondus, est pas
 
 <!-- p. 330 -->
 <!-- entete-page: 330 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 #### C - Un cadre actuel trop complexe
 
@@ -6093,7 +5737,6 @@ Le constat est ancien : l’autorisation, le financement et le contrôle des Ehp
 [^467]: 467 En 2023, selon le baromètre d’opinion de la Drees, 69 % des personnes âgées de plus de 65 ans estiment qu’il n’est pas envisageable pour elles de vivre à l’avenir dans un Ehpad contre 60 % en 2013.
 
 <!-- p. 331 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 UNE BRANCHE AUTONOMIE AUX LEVIERS INSUFFISANTS POUR FAIRE FACE À DES ENJEUX DÉMOGRAPHIQUES CRUCIAUX
 
@@ -6113,7 +5756,6 @@ Concernant le financement des Ehpad, une simplification a été prévue en LFSS 
 
 <!-- p. 332 -->
 <!-- entete-page: 332 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 De nouveaux contrats pluriannuels d’objectifs et de moyens472 ont été conclus entre certains établissements et les ARS pour fixer des objectifs de qualité et d’efficience, en contrepartie de perspectives pluriannuelles de financement. Cette réforme a pu avoir un effet structurant dans le champ du handicap, mais elle ne produit pas les effets escomptés dans le secteur des Ehpad, dont les problématiques d’équilibre financier viennent complexifier et ralentir la négociation de ces contrats. Ce contexte rend plus difficile l’élaboration d’une réflexion partagée par les ARS, les départements et les gestionnaires sur le renouvellement du modèle économique et qualitatif de l’Ehpad de demain.
 
@@ -6130,7 +5772,6 @@ Ce constat a conduit la CNSA à engager en 2024 la préfiguration d’un service
 [^472]: 472 Tous les ESMS avaient l’obligation d’avoir conclu ces contrats avec les autorités ayant délivré leur autorisation au 1er janvier 2017. Cette échéance a été reportée à fin 2022, puis fin 2024, puis fin 2026, aucune ARS n’ayant pu atteindre l’objectif malgré un rythme soutenu de négociation. 473 Les données transmises par la CNSA montrent notamment une moindre participation des départements ultra-marins, pourtant affectés par un sous-équipement en ESMS. 474 www.pour-les-personnes-agees.gouv.fr/; www.monparcourshandicap.gouv.fr/
 
 <!-- p. 333 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 UNE BRANCHE AUTONOMIE AUX LEVIERS INSUFFISANTS POUR FAIRE FACE À DES ENJEUX DÉMOGRAPHIQUES CRUCIAUX
 
@@ -6152,7 +5793,6 @@ Compte tenu de ce précédent, le législateur a privilégié la voie d’un sys
 
 <!-- p. 334 -->
 <!-- entete-page: 334 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Les difficultés de déploiement de ces deux projets illustrent la complexité d’un pilotage de la branche par la donnée, pourtant identifié comme un objectif stratégique lors de sa création. Une consolidation pertinente des outils informatiques reste à accomplir par la CNSA, avec la validation de ses tutelles quant aux délais et moyens pour y parvenir. L’utilisation de ces outils devrait être opposable aux différents acteurs.
 
@@ -6169,7 +5809,6 @@ La branche ne dispose pas d’une projection des besoins, qui devraient fortemen
 La tranche des personnes âgées de 75 à 85 ans s’est accrue de 2 millions entre 2020 et 2025 pour atteindre 6,1 millions de personnes. Celles encore vivantes entre 2030 et 2040 auront alors entre 85 et 95 ans et seront, pour leur plus grande part, en perte d’autonomie.
 
 <!-- p. 335 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 UNE BRANCHE AUTONOMIE AUX LEVIERS INSUFFISANTS POUR FAIRE FACE À DES ENJEUX DÉMOGRAPHIQUES CRUCIAUX
 
@@ -6187,7 +5826,6 @@ La prévention, l’allongement de la durée de vie en bonne santé et les progr
 
 <!-- p. 336 -->
 <!-- entete-page: 336 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### Perte d’autonomie : des projections allant du simple au double
 
@@ -6206,7 +5844,6 @@ De 2014 à 2023, l’effort national de soutien à l’autonomie à destination 
 [^479]: 479 Projections du modèle lieux de vie et autonomie (Livia) de la Drees, actualisé en 2024, reposant sur une hypothèse intermédiaire d’évolution de la dépendance qui partage le gain d’espérance de vie entre autonomie et état de dépendance en deux parts égales. 480 Le soutien à l’autonomie des personnes âgées à horizon 2030, Haut Conseil de la famille, de l’enfance et de l’âge, 2018. 481 Vie Quotidienne et Santé 2014 et Care-Ménages 2015. 482 « Personnes âgées dépendantes : les dépenses de prise en charge pourraient doubler en part de PIB d’ici à 2060 », Romain Roussel, Études et Résultats de la Drees n°1032, octobre 2017. Projection actualisée dans le rapport Libault précité (2019).
 
 <!-- p. 337 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 UNE BRANCHE AUTONOMIE AUX LEVIERS INSUFFISANTS POUR FAIRE FACE À DES ENJEUX DÉMOGRAPHIQUES CRUCIAUX
 
@@ -6232,7 +5869,6 @@ L’hypothèse de virage domiciliaire retenue suppose, en outre, de renforcer fo
 
 <!-- p. 338 -->
 <!-- entete-page: 338 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Selon la direction de la sécurité sociale, ces mesures coûteraient 1,2 Md€ d’ici 2030, auquel s’ajouteraient 2,7 Md€ pour la création de 50 000 postes de personnel en Ehpad. La branche autonomie ne dispose pas des marges pour financer ces développements, son déficit prévisionnel passant de 0,7 Md€ en 2025 à 2,8 Md€ en 2028 selon la LFSS pour 2025.
 
@@ -6249,7 +5885,6 @@ Malgré les enjeux démographiques affectant la branche à compter de 2030, il n
 [^485]: 485 Perte d’autonomie des personnes âgées : quels besoins et quels coûts pour accompagner le virage domiciliaire ? Institut des politiques publiques, Pauline Mendras, novembre 2023. Une étude Insee de septembre 2013 confirme ces ordres de grandeur (L’allocation personnalisée d’autonomie à horizon 2040, Analyses n° 11).
 
 <!-- p. 339 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 UNE BRANCHE AUTONOMIE AUX LEVIERS INSUFFISANTS POUR FAIRE FACE À DES ENJEUX DÉMOGRAPHIQUES CRUCIAUX
 
@@ -6271,7 +5906,6 @@ En retenant l’hypothèse d’un taux d’entrée en Ehpad se maintenant à 37 
 
 <!-- p. 340 -->
 <!-- entete-page: 340 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ##### 3 - Une sous-estimation des besoins à la croisée des champs du grand âge et du handicap
 
@@ -6284,7 +5918,6 @@ Comme l’a souligné la Cour492, l’augmentation du nombre de personnes en sit
 [^489]: 489 Selon les données de l’Institut de recherche et de documentation en économie de la santé, la France compte 9,7 millions de personnes atteintes de limitations motrices et 3,5 millions de troubles psychiques, intellectuels ou cognitifs. Il n’est pas possible de distinguer dans les statistiques les personnes en situation de handicap vieillissantes parmi celles qui ont plus de 60 ans. 490 Plus d’un million de personnes sont touchées par la maladie d’Alzheimer et autres démences, 175 000 sont traitées pour la maladie de Parkinson, 2 300 nouveaux cas sont déclarés par an de maladies du motoneurone, dont la principale cause est la sclérose latérale amyotrophique selon Santé Publique France. 491 La Drees estimait en 2016, qu’un tiers des personnes de 75 ans ou plus hébergées en établissement souffrait de la maladie d’Alzheimer ou d’une maladie assimilée, contre 4 % des personnes du même âge vivant à domicile. 492 Cour des comptes, L’accompagnement des personnes en situation de handicap vieillissantes, septembre 2023.
 
 <!-- p. 341 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 UNE BRANCHE AUTONOMIE AUX LEVIERS INSUFFISANTS POUR FAIRE FACE À DES ENJEUX DÉMOGRAPHIQUES CRUCIAUX
 
@@ -6304,7 +5937,6 @@ En 2000, cinq ans avant que la première génération du baby-boom n'atteigne l�
 
 <!-- p. 342 -->
 <!-- entete-page: 342 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ##### 2 - Au minimum, mieux assurer les missions de la CNSA
 
@@ -6321,7 +5953,6 @@ L’animation par la CNSA du réseau des ARS et conseils départementaux, depuis
 [^493]: 493 Il est actuellement l’un des trois conseils spécialisés du Haut Conseil de la famille, de l’enfance et de l’âge, placé auprès du Premier ministre et qui a pour missions « d’animer le débat public et d’apporter aux pouvoirs publics une expertise prospective et transversale sur les questions liées (…) à l’avancée en âge, à l’adaptation de la société au vieillissement et à la bientraitance, dans une approche intergénérationnelle » (art. L. 142-1 du code de l’action sociale et des familles).
 
 <!-- p. 343 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 UNE BRANCHE AUTONOMIE AUX LEVIERS INSUFFISANTS POUR FAIRE FACE À DES ENJEUX DÉMOGRAPHIQUES CRUCIAUX
 
@@ -6347,7 +5978,6 @@ Les concours financiers aux départements ont été regroupés et simplifiés pa
 
 <!-- p. 344 -->
 <!-- entete-page: 344 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Le gain de visibilité qui en résulte pour les départements devrait avoir pour contrepartie l’engagement de communiquer à la CNSA en temps utile des données relatives aux titulaires de prestations, sans lesquelles elle ne peut identifier les disparités de traitement sur le territoire. Faute de respect de cet engagement, le taux de participation de la CNSA aux dépenses nouvelles devrait être minoré.
 
@@ -6364,7 +5994,6 @@ Avec le virage domiciliaire et l'augmentation du nombre de personnes dépendante
 [^497]: 497 Comme les schémas départementaux d’organisation sociale et médico-sociaux prévus au L. 312-5 du code de l’action sociale et des familles ou dans le nouveau cadre de coopération mis en place par la CNSA.
 
 <!-- p. 345 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 UNE BRANCHE AUTONOMIE AUX LEVIERS INSUFFISANTS POUR FAIRE FACE À DES ENJEUX DÉMOGRAPHIQUES CRUCIAUX
 
@@ -6382,7 +6011,6 @@ Une telle évolution permettrait de clarifier le rôle de chaque acteur en assur
 
 <!-- p. 346 -->
 <!-- entete-page: 346 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -6401,7 +6029,6 @@ La Cour formule ainsi les recommandations suivantes au ministère du travail, de
 \34. affecter au financement d’un panier-socle de prestations d’aide à l’autonomie à domicile, à définir, le montant actuel des concours versés par la Caisse nationale de solidarité pour l’autonomie aux départements pour l’allocation personnalisée d’autonomie.
 
 <!-- p. 347 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ## Chapitre XI
 
@@ -6410,7 +6037,6 @@ La Cour formule ainsi les recommandations suivantes au ministère du travail, de
 ## un modèle en mutation
 
 <!-- p. 349 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -6429,7 +6055,6 @@ Plusieurs facteurs peuvent aujourd’hui fragiliser ce modèle officinal : l’�
 [^499]: 499 Cour des comptes, « Le coût de la distribution des médicaments : une dépense importante, des gains d’efficience nécessaires », rapport sur l’application des lois de financement de la sécurité sociale, chapitre IX, septembre 2017.
 
 <!-- p. 351 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LES PHARMACIES D’OFFICINE : UN MODÈLE EN MUTATION
 
@@ -6457,7 +6082,6 @@ La France bénéficie d’un maillage officinal encore dense. Toutefois, des fer
 
 <!-- p. 352 -->
 <!-- entete-page: 352 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 #### A - Un maillage territorial encore équilibré malgré une érosion du nombre d’officines
 
@@ -6474,7 +6098,6 @@ Le rythme annuel de fermetures a plus que doublé dans la période 2015-2023 (21
 [^500]: 500 Les bassins de vie sont les plus petits territoires au sein desquels les habitants ont accès aux équipements et aux services les plus courants. 501 Données issues du logiciel « Pharma SI » de télédéclaration par chaque pharmacie de son chiffre d’affaires et de son effectif à l’agence régionale de santé.
 
 <!-- p. 353 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LES PHARMACIES D’OFFICINE : UN MODÈLE EN MUTATION
 
@@ -6492,7 +6115,6 @@ Entre les périodes 2015-2019 et 2019-2021, le rythme annuel moyen des fermeture
 
 <!-- p. 354 -->
 <!-- entete-page: 354 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Cette évolution du réseau peut être expliquée par une perte d’attractivité professionnelle de certaines officines rurales. Le pharmacien y est souvent seul, dans des officines de petite taille et sans véritable perspective de progression financière, surtout en cas d’absence de médecin à proximité. De fait, près de la moitié des pharmacies situées dans des zones à habitat dispersé ont un chiffre d’affaires inférieur à 1,1 M€, contre moins d’un quart dans les zones urbaines et moins d’une sur cinq dans les bourgs ruraux. L’impossibilité de financer, ou même d’attirer, un pharmacien-adjoint restreint l’amplitude des horaires d’ouverture ainsi que le chiffre d’affaires, et n’attire pas les potentiels repreneurs.
 
@@ -6505,7 +6127,6 @@ Au 1er janvier 2024, la France comptait 25 301 pharmaciens titulaires et 28 873 
 [^508]: 508 Pharmacies allemandes, Figures, Data, Facts, 2024. 509 Effectif de salariés et de libéraux, comprenant les pharmaciens titulaires, les pharmaciens-adjoints et les préparateurs ; données de l’Insee (2021). 510 Drees, « Quelle démographie récente et à venir pour les professions médicales et pharmaceutique ? Constat et projections démographiques », Les dossiers de la Drees n° 76, mars 2021.
 
 <!-- p. 355 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LES PHARMACIES D’OFFICINE : UN MODÈLE EN MUTATION
 
@@ -6527,7 +6148,6 @@ Pour prévenir l’apparition de « déserts pharmaceutiques », deux dispositif
 
 <!-- p. 356 -->
 <!-- entete-page: 356 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ##### 1 - Les « territoires fragiles », un zonage inadapté à son objectif
 
@@ -6544,7 +6164,6 @@ Il serait plus pertinent de recenser les pharmacies fragiles et essentielles, pa
 [^516]: 516 Décret n° 2024-756 relatif aux conditions de détermination des territoires au sein desquels l’accès au médicament pour la population n’est pas assuré de manière satisfaisante et arrêté du 7 juillet 2024. 517 Classement du territoire en zones sous-denses pour les médecins ; récurrence de la participation des officines au service de garde et d’urgence ; nombre de pharmacies exploitées par un seul pharmacien titulaire ; nombre de pharmacies exploitées par un seul pharmacien titulaire de plus de 65 ans. 518 Ces textes ont été publiés plus de six ans après l’ordonnance du 3 janvier 2018 qui les rendait possibles et moins de trois mois après l’adoption par le Sénat de la proposition de loi n° 355 tendant à préserver l’accès aux pharmacies dans les communes rurales. 519 Union régionale des pharmaciens d’Auvergne-Rhône-Alpes, Étude exploratoire sur les pharmacies essentielles en Auvergne-Rhône-Alpes, novembre 2023.
 
 <!-- p. 357 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LES PHARMACIES D’OFFICINE : UN MODÈLE EN MUTATION
 
@@ -6564,7 +6183,6 @@ Comme les autres commerces, les pharmacies bénéficient des exonérations fisca
 
 <!-- p. 358 -->
 <!-- entete-page: 358 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Les conseils régionaux peuvent ajouter leurs propres aides524. Les montants et les bénéficiaires de tous ces soutiens financiers ne sont que partiellement connus du ministère de la santé et de la caisse nationale d’assurance maladie (Cnam), en particulier s’agissant des exonérations sociales. La Cour n’a pas pu obtenir ces données. Ces aides financières se cumulent sans vision d’ensemble ni objectif précis sur le plan de la dispensation des produits de santé.
 
@@ -6577,7 +6195,6 @@ Sur le modèle d’autres États européens, un critère tel que le temps d’ac
 [^524]: 524 Le conseil régional d’Auvergne-Rhône-Alpes propose une aide à l’investissement des officines rurales pour un montant maximal de 30 000 €. 525 Code de la santé publique, art. L. 5132-3 : le directeur général de l’ARS peut utiliser la notion de quartier pour appuyer sa décision d’autoriser ou non l’installation ou le transfert d’une officine. 526 Entre 2000 et 2018, le code de la santé publique (art. L. 5125-6) permettait au directeur général de l’ARS (ou, avant 2010, au préfet) d’imposer une distance minimale entre l’emplacement de la future officine et celui de l’officine la plus proche. Cette faculté a été supprimée par l’ordonnance du 3 janvier 2018 relative à l’adaptation des conditions de création, transfert, regroupement et cession des officines de pharmacie.
 
 <!-- p. 359 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LES PHARMACIES D’OFFICINE : UN MODÈLE EN MUTATION
 
@@ -6597,12 +6214,9 @@ En 2023, le chiffre d’affaires total des pharmacies a atteint 45 Md€, toutes
 
 <!-- p. 360 -->
 <!-- entete-page: 360 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
-
-###### Tableau n° 30 : composantes du chiffre d’affaires du secteur officinal en 2023
 
 <!-- tableau id=p360-t210 pages=360 -->
-Tableau n° 30 :  composantes du chiffre d’affaires du secteur officinal en 2023
+- **Titre** : Tableau n° 30 :  composantes du chiffre d’affaires du secteur officinal en 2023
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -6616,9 +6230,9 @@ Tableau n° 30 :  composantes du chiffre d’affaires du secteur officinal en 20
 | ›› Vente de dispositifs médicaux (compresses, seringues, attelles...) | 9,5 % |  |  |
 | ›› Autres prestations (astreinte, vaccination, tests angines…) | 0,5 % | Parapharmacie (nutrition, hygiène, beauté, cosmétique) | 8 % |
 | › Covid (vaccins, tests) | 0,5 % |  |  |
-<!-- /tableau -->
 
-Sources : Cour des comptes, à partir des données de la Cnam pour les prestations remboursées, du Gers (Groupement d’intérêt économique pour l’élaboration et la réalisation de statistiques, créé par les industriels pharmaceutiques) pour les ventes en officine et de la direction générale des finances publiques (déclarations fiscales de 2023, entités soumises à l’impôt sur les sociétés et assujetties à la TVA à 2,1 %)
+- **Source** : Cour des comptes, à partir des données de la Cnam pour les prestations remboursées, du Gers (Groupement d’intérêt économique pour l’élaboration et la réalisation de statistiques, créé par les industriels pharmaceutiques) pour les ventes en officine et de la direction générale des finances publiques (déclarations fiscales de 2023, entités soumises à l’impôt sur les sociétés et assujetties à la TVA à 2,1 %)
+<!-- /tableau -->
 
 Le chiffre d’affaires, qui n’a que peu augmenté de 2015 à 2020, a crû de 5 % par an de 2020 à 2023. La poursuite de sa croissance en 2023, malgré le repli de la pandémie de covid 19527, a mis au jour des facteurs structurels d’augmentation.
 
@@ -6627,7 +6241,6 @@ Les médicaments onéreux ont assuré près d’un tiers de la hausse du chiffre
 [^527]: 527 La pandémie a engendré un chiffre d’affaires de 2 Md€ en 2021 et en 2022. 528 Médicaments dont le prix fabricant hors taxes (PFHT) est supérieur à 1 930 € (source : Gers) ; par exemple, certains traitements anticancéreux, antiviraux, immunosuppresseurs, anciennement délivrés à l’hôpital uniquement. 529 Comité économique des produits de santé (CEPS), rapport d’activité 2022.
 
 <!-- p. 361 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LES PHARMACIES D’OFFICINE : UN MODÈLE EN MUTATION
 
@@ -6641,7 +6254,6 @@ La performance économique globale du secteur demeure néanmoins satisfaisante, 
 
 <!-- p. 362 -->
 <!-- entete-page: 362 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ##### 2 - Une hausse de la rémunération officinale provenant de l’assurance maladie, depuis 2019
 
@@ -6652,7 +6264,6 @@ La marge réglementée perçue sur le prix de vente des médicaments a été pro
 [^535]: 535 Notamment à l’occasion des avenants de 2017 à la convention de 2012, et de 2024 à celle de 2022. 536 Tarif de 1,02 € par boîte délivrée, majoré si le conditionnement dépasse un mois de traitement. 537 Tarif de 0,61 € par ordonnance exécutée, majoré pour les ordonnances complexes ou comportant des médicaments spécifiques, ou concernant des patients de plus de 70 ans ou de moins de trois ans. 538 Les indicateurs portent sur le développement des outils et des échanges numériques, de l’exercice coordonné pour améliorer l’accès aux soins, et sur le bon usage des produits de santé (détection des ordonnances frauduleuses, substitution de génériques). 539 Honoraires pour la réalisation de tests ou la remise de lots de dépistage, la prescription et l’administration de vaccins, la réalisation d’entretiens pharmaceutiques, l’aide à la téléconsultation, l’activité d’astreinte en soirée, la nuit et en fin de semaine.
 
 <!-- p. 363 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LES PHARMACIES D’OFFICINE : UN MODÈLE EN MUTATION
 
@@ -6672,7 +6283,6 @@ L’évolution favorable de la rémunération officinale, appréciée globalemen
 
 <!-- p. 364 -->
 <!-- entete-page: 364 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 #### B - Une offre de soins renforcée depuis la crise sanitaire
 
@@ -6687,7 +6297,6 @@ La pandémie de covid a conduit, par nécessité, les pouvoirs publics à s’ap
 [^542]: 542 Code de la santé publique (CSP), art. L. 5125-1-1 A. et L. 1411-11. 543 Loi n° 2009-879 du 21 juillet 2009 (dite « hôpital, patients, santé, territoires »). 544 LFSS pour 2019 ; au sein de l’Union européenne, la vaccination officinale a été introduite en 2002 au Royaume-Uni et en 2007 au Portugal. 545 Loi n° 2020-290 du 23 mars 2020 d’urgence pour faire face à l’épidémie de covid 19 et loi n° 2020-856 du 9 juillet 2020 organisant la sortie de l’état d’urgence sanitaire. 546 Décret n° 2024-550 du 17 juin 2024 relatif à la délivrance sans ordonnance de certains médicaments, après réalisation d’un test rapide d’orientation diagnostique par les pharmaciens d’officine.
 
 <!-- p. 365 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LES PHARMACIES D’OFFICINE : UN MODÈLE EN MUTATION
 
@@ -6701,7 +6310,6 @@ Les entretiens pharmaceutiques au profit des patients atteints de pathologies ch
 
 <!-- p. 366 -->
 <!-- entete-page: 366 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ##### 2 - Des freins à lever
 
@@ -6714,7 +6322,6 @@ Par ailleurs, le dispositif du pharmacien correspondant qui permet à celui-ci, 
 [^551]: 551 Les décrets n° 2024-1132 du 4 décembre 2024 et n° 2023-736 du 8 août 2023 autorisent la vaccination, respectivement, par les préparateurs en pharmacie et par les étudiants de troisième cycle en stage en officine. 552 Les domaines de compétence listés dans les décrets n° 2023-564 du 5 juillet 2023 et n° 2024-855 du 31 juillet 2024 ne traitent pas des nouveaux services en officine. 553 Selon l’Insee, la surface moyenne des officines a augmenté de 11 % entre 2015 et 2021, avec un écart favorable aux bourgs ruraux par rapport aux zones urbaines. 554 Décret n° 2021-685 du 28 mai 2021 relatif au pharmacien correspondant ; seulement 60 pharmaciens correspondants en France en 2022 selon la direction de la sécurité sociale (DSS).
 
 <!-- p. 367 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LES PHARMACIES D’OFFICINE : UN MODÈLE EN MUTATION
 
@@ -6738,7 +6345,6 @@ Le rôle accru conféré au pharmacien a facilité l’accès à des soins de pr
 
 <!-- p. 368 -->
 <!-- entete-page: 368 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 De même, en 2022, l’évaluation intermédiaire de l’expérimentation Orientation dans le système de soins (Osys)560, démarrée en 2021 et toujours en cours, a mis en évidence des bénéfices probants. Ce dispositif permet d’éviter le recours inapproprié aux urgences ou, à l’inverse, à l’automédication, de libérer du temps médical et, s’agissant des angines et des cystites, de respecter les standards médicaux connus en matière de délivrance d’antibiotiques. La Cour a déjà invité à l’accélération de son évaluation en vue d’une possible généralisation561. Malgré une entrée partielle dans le droit commun en 2024 (parcours angines et cystites), l’expérimentation, qui souffre d’une adhésion encore faible des médecins, a été prolongée jusqu’à fin 2025.
 
@@ -6751,7 +6357,6 @@ La première serait d’accroître le rôle du pharmacien dans la prise en charg
 [^560]: 560 Inspiré du dispositif suisse Netcare, le projet intègre le pharmacien aux parcours de soins de premier recours pour gérer les affections bénignes quand l’accès à un médecin est difficile, par référence à un protocole de prise en charge. 561 Cour des comptes, « Expérimenter pour réformer l’organisation et la tarification des soins », rapport sur l’application des lois de financement de la sécurité sociale, chapitre IV, mai 2023. 562 La Cnam suit le résultat de certaines actions des pharmaciens, telles l’évolution de la couverture vaccinale ou le nombre de tests de dépistage du cancer colorectal réalisés, selon leurs modalités de délivrance ; une évaluation de la réalisation des tests rapides d’orientation diagnostique en pharmacie est inscrite au programme d’étude de la Drees de 2025. 563 Le Royaume-Uni a lancé en 2024 le programme « Pharmacy First » qui permet l’orientation électronique prioritaire vers le pharmacien et la dispensation de médicaments sans ordonnance pour sept pathologies courantes. 564 Plaie simple, piqûre de tique, conjonctivite, brûlure du 1er degré.
 
 <!-- p. 369 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LES PHARMACIES D’OFFICINE : UN MODÈLE EN MUTATION
 
@@ -6771,7 +6376,6 @@ Cette proportion est contradictoire avec les objectifs de réduction de la conso
 
 <!-- p. 370 -->
 <!-- entete-page: 370 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### Graphique n° 35 : part des composantes de la rémunération officinale (%)
 
@@ -6780,7 +6384,6 @@ Source : Cour des comptes à partir des données de la Cnam (CEPS pour les remis
 [^570]: 570 La Cnam estime le coût de ces mesures à 70 M€ par an (60 M€ d’augmentation de marge et 10 M€ de rémunération sur objectifs de santé publique ciblant les molécules pour lesquelles la substitution offre le plus d’économie). Elle estime à environ 1,2 Md€ par an la dépense évitée par la consommation des médicaments génériques en substitution des princeps. Le niveau autorisé des remises sur les génériques, octroyées par les fabricants aux pharmaciens, contribue aussi à la réalisation de ces gains. 571 Si le patient exige le princeps en dehors de toute mention de contre-indication à la substitution sur l’ordonnance, il ne lui est remboursé par l’assurance maladie obligatoire que par rapport au prix du générique correspondant le plus cher (LFSS pour 2020). 572 Arrêté du 5 juillet 2024 (garantie de marge) et LFSS pour 2025 (possibilité de remises, l’arrêté encadrant leur niveau n’étant pas publié).
 
 <!-- p. 371 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LES PHARMACIES D’OFFICINE : UN MODÈLE EN MUTATION
 
@@ -6804,12 +6407,9 @@ La propriété des officines est réservée aux seuls pharmaciens diplômés574,
 
 <!-- p. 372 -->
 <!-- entete-page: 372 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
-
-###### Tableau n° 31 : forme juridique des officines en 2023
 
 <!-- tableau id=p372-t198 pages=372 -->
-Tableau n° 31 : forme juridique des officines en 2023
+- **Titre** : Tableau n° 31 : forme juridique des officines en 2023
 
 |  | Forme juridique | Proportion d’officines |
 | --- | --- | --- |
@@ -6817,9 +6417,9 @@ Tableau n° 31 : forme juridique des officines en 2023
 | › Société en nom collectif |  | 3,8 % |
 | › Société anonyme ou entreprise unipersonnelle à responsabilité limitée |  | 11,7 % |
 | › Société d’exercice libéral |  | 72,5 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données du conseil national de l’ordre des pharmaciens
+- **Source** : Cour des comptes d’après données du conseil national de l’ordre des pharmaciens
+<!-- /tableau -->
 
 Cette évolution résulte de la volonté de mise en commun des compétences et de partage des risques, en réponse aux contraintes de la profession (nouvelles missions requérant une présence accrue au contact du patient, équilibre entre vie professionnelle et vie privée, investissement financier nécessaire à la reprise d’une officine et à l’installation).
 
@@ -6832,7 +6432,6 @@ La croissance du nombre d’adjoints parmi les pharmaciens (+ 4,9 % entre 2018 e
 [^576]: 576 Loi n° 90-1258 du 31 décembre 1990 relative à l’exercice sous forme de sociétés des professions libérales soumises à un statut législatif ou réglementaire ou dont le titre est protégé et aux sociétés de participations financières de professions libérales et ordonnance n° 2023-77 du 8 février 2023 du 8 février 2023 relative à l’exercice en société des professions libérales réglementées. 577 Une SEL exploitant une officine peut détenir des parts dans quatre autres SEL et un pharmacien titulaire peut détenir des participations dans quatre autres SEL. 578 Code de la santé publique, art. L. 5125-13. 579 Conseil national de l’ordre des pharmaciens, Démographie des pharmaciens, Panorama 2023.
 
 <!-- p. 373 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LES PHARMACIES D’OFFICINE : UN MODÈLE EN MUTATION
 
@@ -6852,7 +6451,6 @@ Cependant, des apporteurs extérieurs, tels que des fonds d’investissement pri
 
 <!-- p. 374 -->
 <!-- entete-page: 374 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### La financiarisation de l’offre de soins
 
@@ -6865,7 +6463,6 @@ Le développement de la société d’exercice libéral par actions simplifiée5
 [^582]: 582 Cf. notamment le rapport d’information du Sénat sur la financiarisation de l’offre de soins, septembre 2024, et les rapports Charges et produits pour 2024 et pour 2025 de la Cnam. Une mission conjointe de l’inspection générale des affaires sociales et de l’inspection générale des finances a été lancée sur ce sujet en 2024. 583 À ce jour, le mécanisme de conversion ne peut pas être mis en œuvre du fait des règles de détention du capital des officines ; les primes de non-conversion sont censées compenser cette impossibilité. 584 D’après Pharma SI, 2 % des sociétés d’exercice libéral étaient des sociétés par actions simplifiée au 30 novembre 2024.
 
 <!-- p. 375 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LES PHARMACIES D’OFFICINE : UN MODÈLE EN MUTATION
 
@@ -6889,7 +6486,6 @@ La parapharmacie, au sens large, représente une activité dynamique pour les gr
 
 <!-- p. 376 -->
 <!-- entete-page: 376 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ##### 2 - Une adhésion généralisée à des groupements multiformes
 
@@ -6904,7 +6500,6 @@ Aucune supervision du rôle des groupements n’est opérée par les acteurs du 
 [^589]: 589 Via les marques de distributeurs des enseignes (30 % d’officines sont sous enseigne, selon la direction générale des entreprises et l’étude Xerfi Les Pharmacies, 2024). 590 Selon les données de la chambre syndicale des groupements et enseignes Federgy et de la direction générale des entreprises. 591 Fourchette de 50 à 500 € mensuels, selon Federgy. L’adhésion peut s’accompagner de l’affiliation à une enseigne. 592 Elles permettent aux officines de grouper leurs achats auprès de l’industrie pharmaceutique pour bénéficier de tarifs plus attractifs (code de la santé publique, art. D. 5125-24-1).
 
 <!-- p. 377 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LES PHARMACIES D’OFFICINE : UN MODÈLE EN MUTATION
 
@@ -6926,7 +6521,6 @@ Les autorités de régulation peinent à obtenir la transparence sur les remises
 
 <!-- p. 378 -->
 <!-- entete-page: 378 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ##### 1 - Des mécanismes de remises peu transparents
 
@@ -6939,7 +6533,6 @@ Des contrôles réalisés par la direction générale de la concurrence, de la c
 [^597]: 597 Code de la santé publique, art. L. 138-9, et arrêté du 22 août 2014 fixant les plafonds de remises, ristournes et autres avantages commerciaux et financiers assimilés prévus à cet article : le droit de remise s’applique aux princeps dans la limite de 2,5 % du prix fabricant hors taxes, mais aussi aux génériques dans la limite de 40 % du prix fabricant hors taxes. 598 Remises complémentaires sur les ventes de médicaments princeps ou de dispositifs médicaux consenties par les laboratoires ou les grossistes-répartiteurs (leur montant a été estimé par la direction de la sécurité sociale à 0,8 Md€ en 2019, sans donnée plus récente), et remises sur les médicaments biosimilaires et hybrides. 599 Tels que des cadeaux octroyés par un laboratoire pour 55 M€ entre 2015 et 2021 à 8 700 officines (condamné à l’issue de poursuites pénales). 600 Code de la santé publique, art. L. 1453-3 à L. 1454-10. 601 En 2023, 17 108 dossiers ont été examinés dont 80 % de déclarations ; 1 731 recommandations (804 en 2022) et cinq refus (comme en 2022) ont été émis.
 
 <!-- p. 379 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LES PHARMACIES D’OFFICINE : UN MODÈLE EN MUTATION
 
@@ -6957,7 +6550,6 @@ Le manque de systèmes d’information partagés ne facilite pas la collaboratio
 
 <!-- p. 380 -->
 <!-- entete-page: 380 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -6982,7 +6574,6 @@ La place des pharmaciens par rapport aux autres professions de santé devrait, e
 \40. soumettre la validité juridique des actes contractuels déterminant l’installation d’un pharmacien à leur approbation préalable par l’ordre des pharmaciens (ministère du travail, de la santé, des solidarités et des familles, conseil national de l’ordre des pharmaciens).
 
 <!-- p. 381 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ## Chapitre XII
 
@@ -6995,7 +6586,6 @@ La place des pharmaciens par rapport aux autres professions de santé devrait, e
 ## en deçà des attentes
 
 <!-- p. 383 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -7014,7 +6604,6 @@ La Cour a examiné les conditions et les effets du déploiement du service publi
 [^604]: 604 L’agence a été créée sous de nom d’« Agence de recouvrement des impayés de pensions alimentaires » et est devenue l’Agence de recouvrement et d’intermédiation des pensions alimentaires en 2021.
 
 <!-- p. 385 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LE SERVICE PUBLIC DES PENSIONS ALIMENTAIRES : UNE MONTÉE EN CHARGE RAPIDE, UNE QUALITÉ DE SERVICE EN DEÇÀ DES ATTENTES
 
@@ -7040,7 +6629,6 @@ L’article 371-2 du code civil dispose que « chacun des parents contribue à l
 
 <!-- p. 386 -->
 <!-- entete-page: 386 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 La partie de cette contribution due en espèces, appelée pension
 
@@ -7063,7 +6651,6 @@ En outre, les CAF et la MSA interviennent depuis 1984 dans la relation entre les
 [^606]: 606 Les contributions en nature à l’entretien et à l’éducation de l’enfant, ainsi que la prestation compensatoire éventuellement versée à l’ex-conjoint n’entrent pas dans le champ de l’intermédiation financière des pensions alimentaires. 607 Décision du Conseil constitutionnel n° 2019-778 DC du 21 mars 2019.
 
 <!-- p. 387 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LE SERVICE PUBLIC DES PENSIONS ALIMENTAIRES : UNE MONTÉE EN CHARGE RAPIDE, UNE QUALITÉ DE SERVICE EN DEÇÀ DES ATTENTES
 
@@ -7083,7 +6670,6 @@ Une garantie contre les impayés de pension alimentaire a donc été expériment
 
 <!-- p. 388 -->
 <!-- entete-page: 388 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ##### 2 - Une extension rapide du dispositif à partir de 2017
 
@@ -7104,7 +6690,6 @@ Les caisses gestionnaires continuent de verser au parent créancier l’ASF reco
 [^608]: 608 Loi n° 2016-1827 du 23 décembre 2016 de financement de la sécurité sociale pour 2017. 609 Au sein du régime général, lorsque l’ASF est non recouvrable, elle n’est gérée par l’Aripa que dans deux cas particuliers : lorsque la pension alimentaire fait l’objet d’un titre exécutoire et en cas d’accord de gré à gré passé entre CAF. En revanche, à la MSA, l’ASF non recouvrable est intégrée au périmètre d’intervention de l’Aripa.
 
 <!-- p. 389 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LE SERVICE PUBLIC DES PENSIONS ALIMENTAIRES : UNE MONTÉE EN CHARGE RAPIDE, UNE QUALITÉ DE SERVICE EN DEÇÀ DES ATTENTES
 
@@ -7126,18 +6711,15 @@ Toutefois, le dispositif n’a pas rencontré le succès escompté. L’Aripa n�
 
 <!-- p. 390 -->
 <!-- entete-page: 390 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
-
-###### Tableau n° 32 : principales étapes de la généralisation de l’intermédiation financière (2017-2023)
 
 <!-- tableau id=p390-t271 pages=390 -->
-Tableau n° 32 : principales étapes de la généralisation de l’intermédiation financière (2017-2023)
+- **Titre** : Tableau n° 32 : principales étapes de la généralisation de l’intermédiation financière (2017-2023)
 
 |  | Janvier 2017 | Octobre 2020 | Janvier 2021 | Mars 2022 | Janvier 2023 |
 | --- | --- | --- | --- | --- | --- |
 | Conditions d’accès à l’intermédiation | En cas de violences conjugales* | En cas d’impayés** | Même sans impayé** | Dans tous les cas de divorce*** | Pour toutes les sépa-rations*** |
 
-* sur décision du juge ** à la demande d’un des parents *** sauf choix contraire des deux parents Source : Cour des comptes
+- **Note** : * sur décision du juge ** à la demande d’un des parents *** sauf choix contraire des deux parents Source : Cour des comptes
 <!-- /tableau -->
 
 La lutte contre les impayés de pension alimentaire est ainsi devenue en 2023 une politique prioritaire du Gouvernement, faisant l’objet d’un pilotage particulier. Tous les parents qui se séparent à compter de cette date sont réputés opter pour l’intermédiation financière de la pension alimentaire, qui est donc automatiquement mise en place. Le législateur a toutefois assorti cette disposition d’une possibilité pour les ex-conjoints d’en refuser le bénéfice d’un commun accord (clause dite d’opt-out, exclue en cas de violences intra-familiales), afin de conserver ouverte la voie d’un versement direct entre les parties.
@@ -7147,7 +6729,6 @@ Ce dispositif est à maints égards plus proche de celui instauré il y a plus d
 [^613]: 613 Était demandée la mise en place d’une « agence publique de "tiers payant" pour les pensions alimentaires, à l’image de ce qui se fait au Québec », Rapport de la commission des affaires sociales de l’Assemblée nationale sur le projet de loi de financement de la sécurité sociale pour 2022.
 
 <!-- p. 391 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LE SERVICE PUBLIC DES PENSIONS ALIMENTAIRES : UNE MONTÉE EN CHARGE RAPIDE, UNE QUALITÉ DE SERVICE EN DEÇÀ DES ATTENTES
 
@@ -7169,7 +6750,6 @@ Source : Cour des comptes, d’après données Cnaf
 
 <!-- p. 392 -->
 <!-- entete-page: 392 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Le nombre de demandes d’intermédiation adressées à l’Aripa par le biais des greffes des tribunaux, des avocats, des notaires ou directement par les parents a également fortement augmenté avec la généralisation de l’intermédiation financière en janvier 2023, pour atteindre 127 404 en 2024.
 
@@ -7190,7 +6770,6 @@ La loi du 18 novembre 2016, qui permet aux ex-conjoints et à leurs avocats de s
 [^614]: 614 Ministère de la justice, Références Statistiques Justice, 2016. 615 Art. 229-1 du code civil. 616 Des enquêtes ont été réalisées par le Conseil supérieur du notariat en 2019, 2020 et 2021, dont les taux de réponse n’étaient que d’environ 20 %.
 
 <!-- p. 393 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LE SERVICE PUBLIC DES PENSIONS ALIMENTAIRES : UNE MONTÉE EN CHARGE RAPIDE, UNE QUALITÉ DE SERVICE EN DEÇÀ DES ATTENTES
 
@@ -7210,7 +6789,6 @@ Les dissolutions intervenant par acte notarié lui parviennent via un registre d
 
 <!-- p. 394 -->
 <!-- entete-page: 394 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Enfin, le nombre de ruptures d’unions libres n’est pas connu. Une étude de l’Insee620 estimait que 210 000 enfants mineurs avaient été concernés chaque année entre 2011 et 2014, soit plus que pour les divorces (149 000) ou les ruptures de Pacs (20 000). Une nouvelle vague de l’enquête Familles, programmée en 2025 soit près de 15 ans après la précédente, devrait permettre d’actualiser ces informations.
 
@@ -7229,7 +6807,6 @@ La Cour relevait déjà en 2010, à l’occasion d’une enquête sur les aides 
 [^620]: 620 Vianney Costemalle, Formations et ruptures d’unions : quelles sont les spécificités des unions libres ? Insee Références, 2017. 621 Cf. Raphaël Lardeux, « Un quart des parents non gardiens solvables ne déclarent pas verser de pension alimentaire à la suite d’une rupture de Pacs ou d’un divorce », Drees Études et Résultats n° 1179, 2021 ; Bruno Jeandidier, Cécile Bourreau-Dubois et Julie Mansuy, « Séparation parentale avant les quatre ans de l’enfant ELFE et complétude de la mise en œuvre de l’obligation alimentaire par le parent débiteur », HAL n° hal-03437613, 2021 ; Benoît Ceroux et Marion Manier, Les parents formalisent-ils la prise en charge de leurs enfants ? Une analyse quantitative des expériences de mères récemment séparées, Informations Sociales, n° 207, Cnaf, 2022. 622 Cour des comptes, « Les aides publiques apportées aux familles monoparentales », rapport sur l’application des lois de financement de la sécurité sociale, chapitre XVI, 2010.
 
 <!-- p. 395 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LE SERVICE PUBLIC DES PENSIONS ALIMENTAIRES : UNE MONTÉE EN CHARGE RAPIDE, UNE QUALITÉ DE SERVICE EN DEÇÀ DES ATTENTES
 
@@ -7251,7 +6828,6 @@ Comme relevé plus haut, le caractère lacunaire de la statistique publique emp�
 
 <!-- p. 396 -->
 <!-- entete-page: 396 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Afin de renforcer le pilotage stratégique du service public des pensions alimentaires, la collecte des informations statistiques relatives aux séparations, aux pensions alimentaires et aux montants d’impayés doit être organisée.
 
@@ -7272,7 +6848,6 @@ Sur le plan opérationnel, l’agence s’appuie sur les services et le réseau 
 [^626]: 626 Une convention cadre du 1er mars 2021 organise la collaboration entre la Cnaf et la CCMSA. 627 La caisse de MSA Sud-Champagne prend en charge les dossiers des parents créanciers affiliés au régime agricole, même si ce n’est pas le cas du parent débiteur.
 
 <!-- p. 397 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LE SERVICE PUBLIC DES PENSIONS ALIMENTAIRES : UNE MONTÉE EN CHARGE RAPIDE, UNE QUALITÉ DE SERVICE EN DEÇÀ DES ATTENTES
 
@@ -7298,7 +6873,6 @@ Les dossiers transmis par l’Aripa représentaient environ 10 % des dossiers de
 
 <!-- p. 398 -->
 <!-- entete-page: 398 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ##### 2 - Des partenariats encore fragiles avec les acteurs du monde de la justice
 
@@ -7319,7 +6893,6 @@ Si l’apport de ce portail est largement reconnu630, certaines difficultés tec
 [^629]: 629 Art. 1074-4 du code de procédure civile. 630 Ministère de la justice, Rapport sur la mise en œuvre au sein des juridictions de l’intermédiation financière des pensions alimentaires, décembre 2022.
 
 <!-- p. 399 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LE SERVICE PUBLIC DES PENSIONS ALIMENTAIRES : UNE MONTÉE EN CHARGE RAPIDE, UNE QUALITÉ DE SERVICE EN DEÇÀ DES ATTENTES
 
@@ -7345,7 +6918,6 @@ Le comité de pilotage a aussi écarté certaines demandes. Il a ainsi rejeté l
 
 <!-- p. 400 -->
 <!-- entete-page: 400 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 D’autres arbitrages renvoyant au partage des responsabilités entre les acteurs du service public des pensions alimentaires n’ont toutefois pas encore été rendus, nuisant au bon fonctionnement de ce service.
 
@@ -7362,7 +6934,6 @@ Une autre difficulté réside dans la coexistence de deux barèmes distincts pro
 [^632]: 632 Cette période varie actuellement de 6 à 24 mois selon la durée du défaut de paiement.
 
 <!-- p. 401 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LE SERVICE PUBLIC DES PENSIONS ALIMENTAIRES : UNE MONTÉE EN CHARGE RAPIDE, UNE QUALITÉ DE SERVICE EN DEÇÀ DES ATTENTES
 
@@ -7384,12 +6955,9 @@ Les montants qui suivent approchent ces coûts par défaut. Les dépenses de per
 
 <!-- p. 402 -->
 <!-- entete-page: 402 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
-
-###### Tableau n° 33 : estimation du coût du service public des pensions alimentaires (en M€)
 
 <!-- tableau id=p402-t210 pages=402 -->
-Tableau n° 33 : estimation du coût du service public des pensions alimentaires (en M€)
+- **Titre** : Tableau n° 33 : estimation du coût du service public des pensions alimentaires (en M€)
 
 |  | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7398,9 +6966,9 @@ Tableau n° 33 : estimation du coût du service public des pensions alimentaires
 | Investissements SI Cnaf | 0 | 0 | 0,4 | 3,7 | 7,1 | 6,2 | 5,5 | 3,7 |
 | Affranchissement (min. justice) | n.c. | n.c. | n.c. | n.c. | n.c. | 1,8 | 1,8 | 2,0 |
 | Total | 10,7 | 12,7 | 13,4 | 24,4 | 32,0 | 42,6 | 46,6 | 45,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données de la Cnaf, de la MSA et du ministère de la justice
+- **Source** : Cour des comptes, d’après les données de la Cnaf, de la MSA et du ministère de la justice
+<!-- /tableau -->
 
 Du fait de sa généralisation, le coût de gestion annuel de l’intermédiation financière est passé de 10,7 M€ en 2017 à 46,6 M€ en 2023, avant de revenir à 45,5M€ en 2024. Dans les années à venir, les frais de personnel sont susceptibles d’évoluer à la hausse du fait de l’augmentation du nombre de dossiers, et à la baisse grâce à l’automatisation de leur traitement. De même, les dépenses d’investissement pourraient diminuer à un horizon encore incertain, une fois les développements informatiques finalisés.
 
@@ -7415,7 +6983,6 @@ La branche famille et le ministère de la justice ont dû procéder, dans des d�
 [^633]: 633 En toute rigueur, il conviendrait d’ajouter à ces masses financières la part de l’ASF recouvrable versée pour des impayés de pensions alimentaires qui n’ont pas encore été recouvrés. Ce montant n’a pu être déterminé.
 
 <!-- p. 403 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LE SERVICE PUBLIC DES PENSIONS ALIMENTAIRES : UNE MONTÉE EN CHARGE RAPIDE, UNE QUALITÉ DE SERVICE EN DEÇÀ DES ATTENTES
 
@@ -7435,7 +7002,6 @@ Sous la pression du calendrier, la Cnaf a fait le choix en 2019 d’une technolo
 
 <!-- p. 404 -->
 <!-- entete-page: 404 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 La Cnaf prévoit de compléter cette application par un module destiné à améliorer la gestion du recouvrement amiable puis du recouvrement forcé des impayés de pensions alimentaires. La date de déploiement de ce module n’a pas encore été fixée.
 
@@ -7450,7 +7016,6 @@ Les publics visés par l’intermédiation des pensions alimentaires sont, du fa
 [^634]: 634 Gaia pour gérer l’intermédiation financière sans impayés, Nims pour le paiement de l’ASF et NSF pour le recouvrement des impayés de pensions alimentaires. 635 Certaines des recommandations de la Cnil (n° 2020-086 du 3 septembre 2020 et n° 2022-018 du 17 février 2022) ne sont pas encore mises en œuvre, en particulier concernant l’information des enfants majeurs, le recours à un prestataire européen plutôt qu’américain pour l’hébergement des données, la suppression des comptes inactifs ou inutilisés et l’affichage de l’identité des responsables de traitement. 636 Les taux d’anomalies ont même augmenté dans les années récentes, passant de 14 % en 2020 à 20 % en 2024.
 
 <!-- p. 405 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LE SERVICE PUBLIC DES PENSIONS ALIMENTAIRES : UNE MONTÉE EN CHARGE RAPIDE, UNE QUALITÉ DE SERVICE EN DEÇÀ DES ATTENTES
 
@@ -7476,7 +7041,6 @@ Ce taux reflète l’efficacité des mesures de recouvrement engagées par l’A
 
 <!-- p. 406 -->
 <!-- entete-page: 406 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 La Cour considère plus judicieux de prendre aussi en compte, parmi les créances à recouvrer, les montants d’impayés pour lesquels l’agence ne parvient pas à mettre en place une procédure de recouvrement amiable ou forcé auprès du parent débiteur640, soit 293 M€ en 2023. En ce cas, le taux de recouvrement pour 2023 n’est que de 38 %641.
 
@@ -7497,7 +7061,6 @@ Une fois l’intermédiation financière mise en œuvre, la pension alimentaire 
 [^640]: 640 Certification des comptes du régime général de sécurité sociale. Exercice 2023. 641 39,5 % à la MSA selon la même méthode. 642 Concernant l’ASF, ces taux diminuent depuis 2021.
 
 <!-- p. 407 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LE SERVICE PUBLIC DES PENSIONS ALIMENTAIRES : UNE MONTÉE EN CHARGE RAPIDE, UNE QUALITÉ DE SERVICE EN DEÇÀ DES ATTENTES
 
@@ -7523,7 +7086,6 @@ Deux tiers des parents estiment aisée la navigation sur le site internet, et pl
 
 <!-- p. 408 -->
 <!-- entete-page: 408 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 En revanche, les délais de mise en œuvre de l’intermédiation financière sont perçus comme longs et, en cas d’impayé, l’information fournie par l’Aripa est jugée insuffisante. 42 % des parents créanciers déclarent ne pas savoir vers qui se tourner en cas de problème relatif à leur dossier, ce taux atteignant 58 % pour les débiteurs. Un tiers des parents n’a pas entendu parler de la plateforme téléphonique 32-38, canal privilégié pour contacter l’Aripa.
 
@@ -7538,7 +7100,6 @@ La satisfaction des usagers dépend de leur statut (créancier ou débiteur) et 
 Source : Dossier d’études Cnaf, n° 233, 2024.
 
 <!-- p. 409 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LE SERVICE PUBLIC DES PENSIONS ALIMENTAIRES : UNE MONTÉE EN CHARGE RAPIDE, UNE QUALITÉ DE SERVICE EN DEÇÀ DES ATTENTES
 
@@ -7560,7 +7121,6 @@ Conformément à l’objectif inscrit dans la convention d’objectifs et de ges
 
 <!-- p. 410 -->
 <!-- entete-page: 410 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -7577,7 +7137,6 @@ Au ministère du travail, de la santé, des solidarités et de la famille, au mi
 Au ministère du travail, de la santé, des solidarités et de la famille, au ministère de la justice, au ministère de l’Europe et des affaires étrangères, à la Caisse nationale des allocations familiales et à la Caisse centrale de la mutualité sociale agricole,
 
 <!-- p. 411 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LE SERVICE PUBLIC DES PENSIONS ALIMENTAIRES : UNE MONTÉE EN CHARGE RAPIDE, UNE QUALITÉ DE SERVICE EN DEÇÀ DES ATTENTES
 
@@ -7590,7 +7149,6 @@ LE SERVICE PUBLIC DES PENSIONS ALIMENTAIRES : UNE MONTÉE EN CHARGE RAPIDE, UNE 
 \44. enrichir l’information mise à disposition des usagers et les tenir informés, en temps réel, de l’évolution de leur situation, afin de réduire le volume d’appels reçus par l’Agence de recouvrement et d’intermédiation des pensions alimentaires.
 
 <!-- p. 413 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ## Chapitre XIII
 
@@ -7601,7 +7159,6 @@ LE SERVICE PUBLIC DES PENSIONS ALIMENTAIRES : UNE MONTÉE EN CHARGE RAPIDE, UNE 
 ## un retour à l’emploi à favoriser
 
 <!-- p. 415 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -7616,7 +7173,6 @@ Le nombre élevé de bénéficiaires de pensions d’invalidité, dont la majori
 [^648]: 648 La capacité de gain désigne la capacité de l’assuré à se procurer « la rémunération soumise à cotisations et contributions sociales qu'il percevait dans la profession qu'il exerçait avant la date de l'interruption de travail suivie d'invalidité ou la date de la constatation médicale de l'invalidité » (article L 341-1 du code de la sécurité sociale). 649 Part de la dépense de santé restant à la charge de l’assuré. 650 Cour des comptes, « Les pensions d’invalidité : une modernisation indispensable au service d’un accompagnement renforcé des assurés », rapport sur l’application des lois de financement de la sécurité sociale, chapitre IV, 2019.
 
 <!-- p. 417 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LES PENSIONS D’INVALIDITÉ : DES ÉVOLUTIONS NÉCESSAIRES UN RETOUR À L’EMPLOI À FAVORISER
 
@@ -7642,7 +7198,6 @@ La reconnaissance de l’invalidité est soumise à des conditions à la fois ad
 
 <!-- p. 418 -->
 <!-- entete-page: 418 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ##### 1 - Un rôle central du médecin-conseil de l’assurance maladie dans le placement en invalidité
 
@@ -7663,7 +7218,6 @@ Le montant de la pension dépend de la catégorie d’invalidité. Il est calcul
 [^653]: 653 Article L. 341-1 et suivants du code de la sécurité sociale et règlement du régime d’assurance invalidité-décès des travailleurs indépendants. 654 600 heures de travail ou des cotisations équivalentes à celles dues sur un salaire correspondant à 2 030 fois le Smic horaire. 655 Les recours amiables et contentieux contre les décisions relatives aux pensions d’invalidité sont limités, avec des taux inférieurs respectivement à 3 % et à 1 % en 2023. Le juge a donné tort à l’assurance maladie dans 0,2 % des contentieux.
 
 <!-- p. 419 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LES PENSIONS D’INVALIDITÉ : DES ÉVOLUTIONS NÉCESSAIRES UN RETOUR À L’EMPLOI À FAVORISER
 
@@ -7671,41 +7225,36 @@ LES PENSIONS D’INVALIDITÉ : DES ÉVOLUTIONS NÉCESSAIRES UN RETOUR À L’EMP
 
 dix meilleures années de la carrière, dans la limite du plafond de la sécurité sociale. La pension est encadrée par un minimum et un maximum. Elle est revalorisée annuellement en fonction de l’inflation observée. Les personnes en invalidité de catégorie 3 perçoivent, en outre, 1 288,13 € au titre de la majoration pour tierce personne (MTP), qui compense forfaitairement leurs besoins spécifiques d’accompagnement au quotidien.
 
-###### Tableau n° 34 : barème des pensions d’invalidité dans le régime général au 1er avril 2025
-
 <!-- tableau id=p419-t295 pages=419 -->
-Tableau n° 34 : barème des pensions d’invalidité dans le régime général au 1er avril 2025
+- **Titre** : Tableau n° 34 : barème des pensions d’invalidité dans le régime général au 1er avril 2025
 
 | Catégorie | Part du salaire de référence | Minimum mensuel | Maximum mensuel |
 | --- | --- | --- | --- |
 | 1 | 30 % | 335,29 € | 1 177,50 € |
 | 2 | 50 % | 335,29 € | 1 962,50 € |
 | 3 | 50 % + MTP | 1 623,42 € | 3 250,63 € |
-<!-- /tableau -->
 
-Source : Cnam
+- **Source** : Cnam
+<!-- /tableau -->
 
 Les montants moyens de pension d’invalidité augmentent avec la catégorie, compte tenu du barème (fraction croissante du salaire de référence et, pour la catégorie 3, majoration pour tierce personne). Les femmes perçoivent des pensions plus faibles en moyenne que celles des hommes en raison des écarts de salaire de référence.
 
-###### Tableau n° 35 : montant mensuel moyen de la pension d’invalidité par genre et par catégorie dans le régime général en décembre 2023
-
 <!-- tableau id=p419-t498 pages=419 -->
-Tableau n° 35 : montant mensuel moyen de la pension d’invalidité par genre et par catégorie dans le régime général en décembre 2023
+- **Titre** : Tableau n° 35 : montant mensuel moyen de la pension d’invalidité par genre et par catégorie dans le régime général en décembre 2023
 
 |  | Catégorie 1 | Catégorie 2 | Catégorie 3 (*) |
 | --- | --- | --- | --- |
 | Femmes | 576 € | 850 € | 2 094 € |
 | › Hommes | 675 € | 1 060 € | 2 184 € |
 | › Ensemble | 612 € | 945 € | 2 149 € |
-<!-- /tableau -->
 
-Note : hors allocation supplémentaire d’invalidité, (*) y compris majoration pour tierce personne. Source : Cnam
+- **Note** : hors allocation supplémentaire d’invalidité, (*) y compris majoration pour tierce personne. Source : Cnam
+<!-- /tableau -->
 
 Le titulaire d’une pension peut demander à bénéficier d’une allocation supplémentaire d’invalidité. Cette prestation différentielle garantit un montant mensuel minimum de revenus.
 
 <!-- p. 420 -->
 <!-- entete-page: 420 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### L’allocation supplémentaire d’invalidité
 
@@ -7720,7 +7269,6 @@ Le niveau des dépenses d’invalidité reste élevé en raison d’un nombre de
 [^656]: 656 Les revalorisations de cette allocation en 2020 et 2021 n’ont pas permis de porter son montant (899,56 € en 2024) au niveau de celui de l’allocation aux adultes handicapés (AAH), soit 1 016,05 €. En 2023, 75 % des bénéficiaires de l’allocation supplémentaire d’invalidité ont complété cette allocation avec l’AAH. 657 Selon le baromètre du centre technique des institutions de prévoyance et de l’institut de sondage Ifop d’octobre 2023. La convention collective nationale de retraite et de prévoyance des cadres prévoit une couverture complémentaire obligatoire en cas de décès mais facultative pour ce qui concerne l’invalidité. 658 Centre technique des institutions de prévoyance, Les accords de branche en prévoyance, 2024. 659 Drees, « Le profil des bénéficiaires d’une pension d’invalidité », Les retraités et les retraites, édition 2024.
 
 <!-- p. 421 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LES PENSIONS D’INVALIDITÉ : DES ÉVOLUTIONS NÉCESSAIRES UN RETOUR À L’EMPLOI À FAVORISER
 
@@ -7742,7 +7290,6 @@ Un tel effet ne se produira pas à la suite de la réforme de 2023 qui a repouss
 
 <!-- p. 422 -->
 <!-- entete-page: 422 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### Graphique n° 41 : répartition par âge et par genre des bénéficiaires d’une pension d’invalidité du régime général en décembre 2023
 
@@ -7757,7 +7304,6 @@ L’évolution du nombre de bénéficiaires de pensions d’invalidité devrait 
 [^661]: 661 Drees, Arrêts maladie : au-delà des effets de la crise sanitaire, une accélération depuis 2019, Études et Résultats n° 1321, décembre 2024. 662 Hors l’effet de l’intégration des travailleurs indépendants au régime général.
 
 <!-- p. 423 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LES PENSIONS D’INVALIDITÉ : DES ÉVOLUTIONS NÉCESSAIRES UN RETOUR À L’EMPLOI À FAVORISER
 
@@ -7783,7 +7329,6 @@ Note : y compris majoration pour tierce personne, hors allocation supplémentair
 
 <!-- p. 424 -->
 <!-- entete-page: 424 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ##### 3 - Un coût annuel total pour le régime général d’environ 10 Md€
 
@@ -7802,7 +7347,6 @@ La gestion de l’invalidité par la Cnam est fragilisée par une organisation c
 [^665]: 665 L’invalidité donne aussi droit à des avantages au régime complémentaire Agirc-Arrco (attribution de points au titre des périodes d’invalidité et annulation des coefficients d’abattement). 666 La commission sur la sous-déclaration des AT-MP (article L. 176-2 du code de la sécurité sociale) n’évalue pas ces dépenses, qui sont difficiles à identifier, en raison de conditions d’accès différentes aux dispositifs de rente AT-MP et de pension d’invalidité.
 
 <!-- p. 425 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LES PENSIONS D’INVALIDITÉ : DES ÉVOLUTIONS NÉCESSAIRES UN RETOUR À L’EMPLOI À FAVORISER
 
@@ -7826,7 +7370,6 @@ Au total, les coûts de gestion de l’invalidité évalués par la Cnam sur un 
 
 <!-- p. 426 -->
 <!-- entete-page: 426 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ##### 2 - Une disparité de moyens alloués, partiellement mutualisés
 
@@ -7843,7 +7386,6 @@ Un projet d’intégration du service médical au sein des Cpam est en cours. Il
 [^670]: 670 Axe 4 de la convention d’objectifs et de gestion 2014-2017 de la Cnam. 671 216 équivalents temps plein étaient chargés du processus invalidité dans les échelons locaux du service médical en 2023.
 
 <!-- p. 427 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LES PENSIONS D’INVALIDITÉ : DES ÉVOLUTIONS NÉCESSAIRES UN RETOUR À L’EMPLOI À FAVORISER
 
@@ -7865,7 +7407,6 @@ Le logiciel Scapin, utilisé pour l’instruction, la gestion et le paiement des
 
 <!-- p. 428 -->
 <!-- entete-page: 428 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Le déploiement du dispositif de ressources mensuelles674, qui permettrait de préremplir les déclarations sur l’honneur des ressources, initialement prévu en 2024, n’interviendra pas avant 2026, avec le nouvel outil de gestion administrative de l’invalidité.
 
@@ -7884,7 +7425,6 @@ Malgré un effort de supervision des dossiers d’invalidité par les médecins-
 [^674]: 674 Base de données relatives aux revenus connus de l’administration fiscale. 675 En l’absence d’informations disponibles sur le nombre d’assurés dans chaque département, ce taux rapporte le nombre de personnes en invalidité à la population active âgée de 15 à 64 ans, fournie par l’Insee pour l’année 2021.
 
 <!-- p. 429 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LES PENSIONS D’INVALIDITÉ : DES ÉVOLUTIONS NÉCESSAIRES UN RETOUR À L’EMPLOI À FAVORISER
 
@@ -7900,7 +7440,6 @@ Les catégories d’invalidité attribuées peuvent, par ailleurs, être en déc
 
 <!-- p. 430 -->
 <!-- entete-page: 430 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### Graphique n° 43 : proportion de salariés invalides exerçant une activité professionnelle (2018-2024)
 
@@ -7911,7 +7450,6 @@ La direction de la sécurité sociale a cherché à réformer les catégories d�
 [^676]: 676 Cette activité peut toutefois être très partielle. Pour les travailleurs indépendants, le taux d’emploi était plus élevé encore : 79 % en catégorie 1, 54 % en catégorie 2 et 21 % en catégorie 3.
 
 <!-- p. 431 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LES PENSIONS D’INVALIDITÉ : DES ÉVOLUTIONS NÉCESSAIRES UN RETOUR À L’EMPLOI À FAVORISER
 
@@ -7933,7 +7471,6 @@ Pour mesurer la capacité d’un assuré à occuper un emploi, le médecin-conse
 
 <!-- p. 432 -->
 <!-- entete-page: 432 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 La mise en place d’une commission pluridisciplinaire pour assister le médecin-conseil dans sa prise de décision a été expérimentée en 2023 à l’initiative de la direction de la sécurité sociale et de la Cnam. Cette commission, composée d’un médecin du travail et d’un représentant du réseau des Cap emploi679, spécialistes du maintien en emploi, devait éclairer le médecin-conseil dans les cas jugés complexes.
 
@@ -7950,7 +7487,6 @@ Toutefois, le faible nombre de réexamens ne garantit pas la représentativité 
 [^679]: 679 Réseau chargé de l’accompagnement dans et vers l’emploi des personnes en invalidité ou en situation de handicap.
 
 <!-- p. 433 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LES PENSIONS D’INVALIDITÉ : DES ÉVOLUTIONS NÉCESSAIRES UN RETOUR À L’EMPLOI À FAVORISER
 
@@ -7974,7 +7510,6 @@ La Cour a recommandé en 2019 de réformer les modalités de cumul des pensions 
 
 <!-- p. 434 -->
 <!-- entete-page: 434 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 #### A - Des conditions de cumul invalidité-emploi rendues plus incitatives
 
@@ -7991,7 +7526,6 @@ La suspension de la pension d’invalidité en raison d’un dépassement du sal
 [^680]: 680 Le risque était d’autant plus important que les salaires sont assujettis à un taux de prélèvements sociaux de 21 %, alors que ce taux est de 6,7 % pour les pensions d’invalidité. 681 Il s’agit du montant maximum entre le salaire annuel moyen des dix meilleures années et celui de la dernière année d’activité précédant le passage en invalidité. 682 Soit un montant annuel égal à 70 650 € au 1er janvier 2025.
 
 <!-- p. 435 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LES PENSIONS D’INVALIDITÉ : DES ÉVOLUTIONS NÉCESSAIRES UN RETOUR À L’EMPLOI À FAVORISER
 
@@ -8017,7 +7551,6 @@ Jusqu’à la loi du 2 août 2021 portant renforcement de la santé au travail, 
 
 <!-- p. 436 -->
 <!-- entete-page: 436 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 La loi a ouvert la possibilité d’un rendez-vous de liaison684 organisé à l’initiative de l’employeur ou du salarié, au cours duquel sont évoquées, entre autres, les conditions d’un retour en emploi. Cette possibilité est toutefois encore mal connue et les rendez-vous sont peu nombreux selon Presanse685. Ce dispositif mériterait de faire l’objet d’une campagne d’information et de communication auprès des acteurs.
 
@@ -8032,7 +7565,6 @@ L’employeur pourrait avoir l’obligation d’informer le service de santé au
 [^684]: 684 Possible dès le trentième jour d’arrêt maladie continu ou discontinu. 685 Organisme représentatif des services de prévention et de santé au travail interentreprises. 686 Depuis le décret n° 2022-372 du 16 mars 2022, cette visite est obligatoire à l’issue de 60 jours au moins d’arrêt de travail contre 30 jours auparavant. À cette occasion l’infirmier ou le médecin du travail peut émettre un avis d’inaptitude. 687 Au lieu de trois mois avant l’entrée en vigueur du décret du 16 mars 2022. 688 Direction générale du travail, L’activité des services de prévention et de santé au travail en 2023.
 
 <!-- p. 437 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LES PENSIONS D’INVALIDITÉ : DES ÉVOLUTIONS NÉCESSAIRES UN RETOUR À L’EMPLOI À FAVORISER
 
@@ -8054,7 +7586,6 @@ La loi du 2 août 2021 a créé un cadre de partenariat entre l’assurance mala
 
 <!-- p. 438 -->
 <!-- entete-page: 438 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Ces dispositions ne sont toutefois toujours pas mises en œuvre car des difficultés d’ordre juridique et technique ont retardé l’élaboration des décrets d’application de la loi. Trois ans après la promulgation de celle-ci, ces textes doivent être pris dans les meilleurs délais.
 
@@ -8069,7 +7600,6 @@ La mise en invalidité reste aujourd’hui tardive. Alors que de telles situatio
 [^690]: 690 Les indemnités journalières sont égales à 50 % du salaire de référence, contre 30 % pour la pension d’invalidité de catégorie 1, et le salaire de référence est calculé sur les trois derniers mois d’activité pour ces indemnités, contre les dix meilleures années pour les pensions d’invalidité. Le plafond de salaire retenu pour le calcul des indemnités journalières (3 243 € bruts mensuels) est toutefois plus faible que celui utilisé pour les pensions d’invalidité (3 864 €).
 
 <!-- p. 439 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LES PENSIONS D’INVALIDITÉ : DES ÉVOLUTIONS NÉCESSAIRES UN RETOUR À L’EMPLOI À FAVORISER
 
@@ -8079,7 +7609,6 @@ Afin de limiter le nombre des mises en invalidité tardives et de favoriser le r
 
 <!-- p. 440 -->
 <!-- entete-page: 440 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -8100,7 +7629,6 @@ Pour favoriser le retour vers l’emploi des personnes souffrant de problèmes d
 \48. rendre obligatoire la convocation des salariés absents depuis plus de 30 jours pour raison médicale à une visite de préreprise ; à cet effet, prévoir la transmission des informations nécessaires par leur employeur à la médecine du travail (ministère du travail, de la santé, des solidarités et des familles).
 
 <!-- p. 441 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ## Chapitre XIV
 
@@ -8111,7 +7639,6 @@ Pour favoriser le retour vers l’emploi des personnes souffrant de problèmes d
 ## de la gestion
 
 <!-- p. 443 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### _____________________ PRÉSENTATION _____________________
 
@@ -8126,7 +7653,6 @@ Dans ce contexte, la Cour a souhaité évaluer les principales évolutions de la
 La population des artistes-auteurs se distingue par une grande diversité en termes d’activités et de revenus, à l’origine de la complexité et des spécificités de leur système de retraite (I). Des progrès notables ont été accomplis en matière de gestion par l’Urssaf Limousin et par l’Ircec mais les insuffisances graves et persistantes de la SSAA nécessitent de poursuivre la restructuration engagée en 2019 (II).
 
 <!-- p. 445 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA RETRAITE DES ARTISTES-AUTEURS : UNE INDISPENSABLE RESTRUCTURATION DE LA GESTION
 
@@ -8154,7 +7680,6 @@ En vertu de l’article L. 382-1 du code de la sécurité sociale, les artistes-
 
 <!-- p. 446 -->
 <!-- entete-page: 446 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Les revenus artistiques principaux sont tirés de la conception ou de la création, de l’utilisation ou de la diffusion d’une œuvre, lorsque ces activités ne sont pas exercées sous la forme du salariat. Les revenus artistiques accessoires (issus de cours donnés par l’artiste-auteur ou de sa participation à des rencontres publiques, etc.), sans être issus par eux-mêmes d’une activité de création, présentent un lien avec le revenu artistique principal déclaré.
 
@@ -8169,7 +7694,6 @@ L’observatoire des revenus et de l’activité des artistes-auteurs, créé en
 [^693]: 693 Le droit d’auteur comprend un droit moral incessible (une œuvre appartient à son créateur) et un droit patrimonial qui permet l’utilisation de l’œuvre en contrepartie d’une rémunération proportionnelle aux recettes d’exploitation. 694 Salaires des secteurs privé et public, revenus des travailleurs indépendants et des auto-entrepreneurs, mais pas les retraites, ni les minima sociaux et les autres revenus. 695 Cette majoration correspond approximativement à l’ajout des cotisations sociales, afin d’obtenir une assiette de cotisation brute.
 
 <!-- p. 447 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA RETRAITE DES ARTISTES-AUTEURS : UNE INDISPENSABLE RESTRUCTURATION DE LA GESTION
 
@@ -8187,7 +7711,6 @@ Les revenus des artistes-auteurs sont complétés par d’autres revenus d’act
 
 <!-- p. 448 -->
 <!-- entete-page: 448 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### Graphique n° 45 : répartition des artistes-auteurs selon la perception ou non d’autres revenus d’activité en 2022
 
@@ -8204,7 +7727,6 @@ Les artistes-auteurs ont été rattachés au régime général pour leur couvert
 [^696]: 696 Loi n° 75-1348 du 31 décembre 1975 relative à la sécurité sociale des artistes-auteurs d’œuvres littéraires et dramatiques, musicales et chorégraphiques, audiovisuelles et cinématographiques, graphiques et plastiques.
 
 <!-- p. 449 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA RETRAITE DES ARTISTES-AUTEURS : UNE INDISPENSABLE RESTRUCTURATION DE LA GESTION
 
@@ -8226,7 +7748,6 @@ Le précompte des cotisations sociales par les diffuseurs est obligatoire pour l
 
 <!-- p. 450 -->
 <!-- entete-page: 450 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### Les organismes de gestion collective des droits d’auteur
 
@@ -8245,7 +7766,6 @@ Fin 2023, 71 078 artistes-auteurs, soit moins de 20 % des affiliés au régime g
 [^700]: 700 900 fois le Smic horaire (10 142 € en 2024 pour les revenus de 2023) pour le RAAP et 3 089,54 € pour le RACL.
 
 <!-- p. 451 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA RETRAITE DES ARTISTES-AUTEURS : UNE INDISPENSABLE RESTRUCTURATION DE LA GESTION
 
@@ -8265,7 +7785,6 @@ Compte tenu de la variabilité dans le temps de leurs revenus, les artistes-aute
 
 <!-- p. 452 -->
 <!-- entete-page: 452 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Les producteurs d’œuvres audiovisuelles prennent en charge 25 % de la cotisation au régime des artistes-auteurs professionnels et de celle au régime des auteurs et compositeurs dramatiques de leurs auteurs. Les écrivains, traducteurs littéraires ou illustrateurs peuvent bénéficier d’une prise en charge de 50 % de leurs cotisations au régime des artistes-auteurs professionnels par la société française des intérêts des auteurs de l'écrit (Sofia) au titre du droit de prêt en bibliothèque704, sous certaines conditions705.
 
@@ -8282,7 +7801,6 @@ D’après la Cnav, la pension de base perçue par les artistes-auteurs s’éle
 [^704]: 704 Le droit de prêt permet aux auteurs et aux éditeurs d’être rémunérés au titre du prêt de leurs livres en bibliothèque. 705 En application de l’article L. 382-12 du code de la sécurité sociale, pour ceux tirant plus de 50 % de leurs revenus de droits d’auteur pour des livres, sous certaines limites. 706 Des cotisations de solidarité sont dues au RACD et au RACL mais il n’est plus possible d’acquérir de droits quand la retraite est liquidée. 707 Les artistes-auteurs à la retraite sont fondus parmi les retraités du régime général et difficiles à identifier. La Cnav recensait, en avril 2024, 39 225 retraités du régime général ayant eu une période d’activité cotisée en tant qu’artiste-auteur.
 
 <!-- p. 453 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA RETRAITE DES ARTISTES-AUTEURS : UNE INDISPENSABLE RESTRUCTURATION DE LA GESTION
 
@@ -8304,7 +7822,6 @@ La nouvelle organisation de la gestion de la retraite de base résulte d’un pr
 
 <!-- p. 454 -->
 <!-- entete-page: 454 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ##### 1 - Une restructuration mal accompagnée de la gestion de la couverture de base
 
@@ -8319,7 +7836,6 @@ C’est seulement après la réforme de 2019 que la gouvernance de la retraite d
 [^709]: 709 La Maison des artistes appelait toutes les cotisations auprès de ses adhérents, à hauteur des revenus artistiques déclarés pour la plupart d’entre eux en bénéfices non commerciaux, alors que les cotisations sur les revenus artistiques des artistes-auteurs relevant de l’Agessa, principalement déclarés en traitements et salaires, étaient précomptés par leurs diffuseurs et organismes de gestion collective, à l’exception de la cotisation vieillesse plafonnée, faute de connaître l’intégralité des revenus. 710 En mai 2016, les associations agréées ont demandé des moyens supplémentaires pour refondre leur système d’informations afin d’assurer le recouvrement des cotisations vieillesse plafonnées. Les ministères de tutelle n’ont pas donné suite à cette demande.
 
 <!-- p. 455 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA RETRAITE DES ARTISTES-AUTEURS : UNE INDISPENSABLE RESTRUCTURATION DE LA GESTION
 
@@ -8337,7 +7853,6 @@ La réforme ayant été mal anticipée, sa mise en œuvre a été marquée par d
 
 <!-- p. 456 -->
 <!-- entete-page: 456 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Cette réforme n’a pas non plus fait l’objet d’un accompagnement suffisant auprès des artistes-auteurs, dans un contexte marqué par des mesures spécifiques liées à la pandémie de covid 19. Ceux-ci ont été confrontés à de nombreuses difficultés techniques et administratives durant les premières années suivant la réforme, tandis que l’Urssaf Limousin, physiquement moins accessible que la Maison des artistes et l’Agessa, situées à Paris, devenait leur principal interlocuteur. Les organisations professionnelles et les organismes de gestion collective ont été fortement mobilisés pour expliquer la réforme et accompagner les artistes-auteurs dans leurs démarches.
 
@@ -8352,7 +7867,6 @@ Malgré une comitologie abondante, avec soixante administrateurs en fonction dan
 [^713]: 713 L’Ircec a quitté le groupe Berri, qu’elle avait créé en 1959 avec trois autres caisses de l’organisation autonome d’assurance vieillesse des professions libérales, le 1er octobre 2015.
 
 <!-- p. 457 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA RETRAITE DES ARTISTES-AUTEURS : UNE INDISPENSABLE RESTRUCTURATION DE LA GESTION
 
@@ -8372,7 +7886,6 @@ La gestion financière des réserves de chaque régime est déléguée à des ge
 
 <!-- p. 458 -->
 <!-- entete-page: 458 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ###### Des rendements élevés
 
@@ -8393,7 +7906,6 @@ Concernant les cotisations au régime de base, les revenus perçus en 2019 n’o
 [^714]: 714 L’espérance de vie à 65 ans (âge moyen de départ à la retraite en 2022 dans les trois régimes) est selon l’Insee d’environ 19 ans pour les hommes et 23 ans pour les femmes. 715 Système d'intelligence artificielle capable de produire du texte, des images ou d'autres médias.
 
 <!-- p. 459 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA RETRAITE DES ARTISTES-AUTEURS : UNE INDISPENSABLE RESTRUCTURATION DE LA GESTION
 
@@ -8419,7 +7931,6 @@ Entre 2019 et 2023, les coûts de recouvrement sont restés constants pour le RA
 
 <!-- p. 460 -->
 <!-- entete-page: 460 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ##### 2 - La régularisation de cotisations arriérées, un dispositif complexe et peu utilisé
 
@@ -8438,7 +7949,6 @@ Ces régularisations sont une réponse apportée par le législateur au fait que
 Depuis 2019, une offre d’accueil des artistes-auteurs s’est déployée au sein de l’Urssaf Limousin. Elle s’organise autour d’un canal d’entrée unique, le site https://www.artistes-auteurs.urssaf.fr, et d’un portail spécifique, accessible via le site https://www.urssaf.fr aux artistes-auteurs et aux diffuseurs. Chaque cotisant dispose d’un espace personnel lui permettant d’effectuer différentes démarches, de s’informer sur ses droits
 
 <!-- p. 461 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA RETRAITE DES ARTISTES-AUTEURS : UNE INDISPENSABLE RESTRUCTURATION DE LA GESTION
 
@@ -8460,7 +7970,6 @@ La répartition inefficiente des missions entre la sécurité sociale des artist
 
 <!-- p. 462 -->
 <!-- entete-page: 462 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ##### 1 - Une répartition inefficiente des missions avec le régime général
 
@@ -8479,7 +7988,6 @@ En termes d’information, la SSAA a mis en place une relation multicanale de bo
 [^718]: 718 Le seuil était égal à 900 fois le Smic horaire avant 2021.
 
 <!-- p. 463 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA RETRAITE DES ARTISTES-AUTEURS : UNE INDISPENSABLE RESTRUCTURATION DE LA GESTION
 
@@ -8503,7 +8011,6 @@ Les procédures de la commande publique n’ont pas toujours été appliquées a
 
 <!-- p. 464 -->
 <!-- entete-page: 464 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ##### 3 - Un statu quo impossible
 
@@ -8514,7 +8021,6 @@ Il reviendrait à une instance nationale de représentation des artistes-auteurs
 La gestion des régimes complémentaires des artistes-auteurs resterait du ressort de l’Ircec et le pilotage de ces régimes et de leurs réserves du ressort de leurs conseils d’administration.
 
 <!-- p. 465 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LA RETRAITE DES ARTISTES-AUTEURS : UNE INDISPENSABLE RESTRUCTURATION DE LA GESTION
 
@@ -8537,7 +8043,6 @@ La Cour formule les trois recommandations suivantes :
 \51. transférer à l’Urssaf Limousin les missions actuellement confiées à la sécurité sociale des artistes-auteurs (affiliation, gestion de l’action sociale et information) et confier à une instance nationale de représentation des artistes-auteurs le soin d’arbitrer les cas les plus complexes en matière d’affiliation et d’action sociale (ministère du travail, de la santé, de la solidarité et des familles, ministère de la culture, sécurité sociale des artistes-auteurs, Agence centrale des organismes de sécurité sociale).
 
 <!-- p. 467 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 ## Liste des abréviations
 
@@ -8549,12 +8054,10 @@ et des commissaires aux comptes
 
 <!-- p. 468 -->
 <!-- entete-page: 468 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 Cavimac .......Caisse d’assurance vieillesse, invalidité et maladie des cultes Cavom .......... Caisse d’assurance vieillesse des officiers ministériels, des officiers publics et des compagnies judiciaires CAVP ........... Caisse d’assurance vieillesse des pharmaciens CCMSA ........ Caisse centrale de la mutualité sociale agricole CEPS ............ Comité économique des produits de santé CGPPP ......... Code général de la propriété des personnes publiques CICE ............ Crédit d’impôt pour la compétitivité et l’emploi CHU ............. Centre hospitalier universitaire Cipav ............ Caisse interprofessionnelle de prévoyance et d’assurance vieillesse Cnaf .............. Caisse nationale des allocations familiales Cnam ............ Caisse nationale d’assurance maladie Cnav ............. Caisse nationale d’assurance vieillesse CNAVPL ...... Caisse nationale d’assurance vieillesse des professions libérales CNBF ........... Caisse nationale des Barreaux français Cnieg ............ Caisse nationale des industries électriques et gazières Cnil ............... Commission nationale de l’informatique et des libertés Cnis .............. Conseil national de l’investissement en santé CNMSS ........ Caisse nationale militaire de sécurité sociale CNRACL ..... Caisse nationale de retraites de agents des collectivités locales CNSA ........... Caisse nationale de solidarité pour l’autonomie COG ............. Convention d’objectifs et de gestion CPAM .......... Caisse primaire d’assurance maladie CRPCF ......... Caisse de retraite du personnel de la Comédie-Française CPRPSNCF .. Caisse de prévoyance et de retraite du personnel de la société nationale des chemins de fer Cropera ......... Caisse de retraites des personnels de l’Opéra national de Paris CRP-RATP ... Caisse de retraite du personnel de la régie autonome des transports parisiens CASA ........... Contribution additionnelle de solidarité pour l’autonomie CSA .............. Contribution de solidarité pour l’autonomie CSG .............. Contribution sociale généralisée CRDS ........... Contribution à la réduction de la dette sociale CSIS ............. Conseil scientifique de l’investissement en santé Dares ............ Direction de l’animation de la recherche, des études et des statistiques DGFiP .......... Direction générale des finances publiques DGOS ........... Direction générale de l’offre de soins
 
 <!-- p. 469 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LISTE DES ABRÉVIATIONS
 
@@ -8564,12 +8067,10 @@ DGS .............. Direction générale de la santé Drees ............ Directio
 
 <!-- p. 470 -->
 <!-- entete-page: 470 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 LACSS ......... Loi d’approbation des comptes de la sécurité sociale LFSS ............ Loi de financement de la sécurité sociale LPFP ............ Loi de programmation des finances publiques M€ ................ Millions d’euros Md€ .............. Milliards d’euros MTP ............. Majoration pour tierce personne MSA ............. Mutualité sociale agricole NIR ............... Numéro d’inscription au répertoire OCDE ........... Organisation de coopération et de développement économiques Ondam .......... Objectif national des dépenses d’assurance maladie Pacs .............. Pacte civil de solidarité PCG .............. Plan comptable général PIB ............... Produit intérieur brut PLACSS ....... Projet de loi d’approbation des comptes de la sécurité sociale PLFSS .......... Projet de loi de financement de la sécurité sociale PME ............. Petites et moyennes entreprises PPV .............. Prime de partage de la valeur RAAP ........... Régime des artistes-auteurs professionnels RACD .......... Régime des auteurs et compositeurs dramatiques, auteurs de spectacle vivant et auteurs de films RACL ........... Régime des auteurs et compositeurs lyriques Ralfss ............ Rapport sur l’application des lois de financement de la sécurité sociale Ratocem ....... Rentes d’accidents du travail des ouvriers civils des établissements miliaires RGCU .......... Répertoire de gestion des carrières unique Risp .............. Régime d’indemnisation des sapeurs-pompiers communaux non-professionnels Robss ............ Régimes obligatoires de base de la sécurité sociale RSA .............. Revenu de solidarité active SAE .............. Statistique annuelle des établissements de santé SACD ........... Société des auteurs et compositeurs dramatiques Sacem ........... Société des auteurs, compositeurs et éditeurs de musique Sandia ........... Service administratif national d’immatriculation des assurés Saspa ............ Service de l’allocation spéciale aux personnes âgées Scam ............. Société civile des auteurs multimédia SEL .............. Société d’exercice libéral SGDSN ........ Secrétariat général de la défense et de la sécurité nationale
 
 <!-- p. 471 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Sécurité sociale 2025 – mai 2025 -->
 
 <!-- tableau id=p471-t143 pages=471 -->
 |  |  |

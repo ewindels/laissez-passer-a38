@@ -436,7 +436,7 @@ Le nouveau programme national de renouvellement urbain (NPNRU) concerne tant des
 ### INDICATEUR 1.1 Suivi de la reconstitution de l'offre de logements locatifs sociaux dans le cadre des programmes de rénovation urbaine [Programme 147]
 
 <!-- tableau id=p021-t294 pages=21 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -488,7 +488,7 @@ Le programme « Habiter Mieux » permet également, pour un gain énergétique d
 ### INDICATEUR 2.1 Performance des dispositifs de l'ANAH traitant des principaux enjeux de l'habitat privé [Programme 135]
 
 <!-- tableau id=p023-t183 pages=23 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -538,7 +538,7 @@ Enfin, la loi relative à l’égalité et à la citoyenneté du 27 janvier 2017
 ### Atteinte des objectifs annuels de financement de logements locatifs sociaux (LLS) dans les communes soumises à l'article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (SRU) [Programme 135]
 
 <!-- tableau id=p025-t208 pages=25 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -568,7 +568,7 @@ Les prévisions du tableau intègrent les effets du décret n° 2017-1810 du 28 
 ### INDICATEUR 3.2 Pourcentage de logements locatifs sociaux financés (en PLUS, PLAI) et agréés (en PLS) par zone [Programme 135]
 
 <!-- tableau id=p026-t183 pages=26 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -593,7 +593,7 @@ Compte tenu de la nécessité de poursuivre l’effort de production avec un obj
 ### Part des attributions de logements sociaux hors QPV dédiées aux demandeurs de logements sociaux du premier quartile de ressources ou à des personnes relogées dans le cadre d’une opération de renouvellement urbain [Programme 135]
 
 <!-- tableau id=p026-t679 pages=26 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -709,7 +709,7 @@ L’indicateur renseigne la densité d’établissements (pour 1 000 habitants) 
 ### Écart entre la densité d'établissements exerçant une activité d'industrie et de commerce dans les territoires entrepreneurs et celle constatée dans les unités urbaines correspondantes [Programme 147]
 
 <!-- tableau id=p030-t604 pages=30 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -758,7 +758,7 @@ Programme 102 : Accès et retour à l'emploi
 ### INDICATEUR 5.1 Taux de retour à l’emploi des personnes résidant en ZUS/QPV  [Programme 102]
 
 <!-- tableau id=p032-t273 pages=32 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision DPT 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -831,7 +831,7 @@ Programme 152 : Gendarmerie nationale
 ### Évolution du nombre de crimes et délits, et de victimes, en matière d’atteintes volontaires à l’intégrité physique (AVIP) constatés en zone Gendarmerie dans les communes comptant au moins un QPV [Programme 152]
 
 <!-- tableau id=p035-t195 pages=35 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision DPT 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -877,7 +877,7 @@ Afin d’orienter à la baisse les AAB et particulièrement les cambriolages, la
 ### INDICATEUR 6.2 Evolution du nombre de crimes et délits en matière d’atteintes aux biens (AAB) constatés en zone gendarmerie dans les communes comptant au moins un QPV [Programme 152]
 
 <!-- tableau id=p036-t395 pages=36 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision DPT 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -925,7 +925,7 @@ La mesure de l’évolution du nombre de victimes de violences physiques non cra
 ### Évolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) constatés en zone police dans les communes comptant au moins un QPV [Programme 176]
 
 <!-- tableau id=p037-t608 pages=37 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision DPT 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -968,7 +968,7 @@ Le suivi du nombre de victimes de violences physiques non crapuleuses et sexuell
 ### INDICATEUR 6.4 Évolution du nombre de crimes et délits en matière d'atteintes aux biens (AAB) constatés en zone police dans les communes comptant au moins un QPV [Programme 176]
 
 <!-- tableau id=p038-t451 pages=38 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision DPT 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1021,7 +1021,7 @@ L’indicateur permet de mesurer l’évolution de signaux d’alerte particuli�
 ### INDICATEUR 7.1 Proportion d’actes de violence grave signalés [Programme 230]
 
 <!-- tableau id=p039-t501 pages=39 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1217,7 +1217,7 @@ Instauré dans le cadre du plan de cohésion sociale et de la loi n° 2005-32 du
 ### INDICATEUR 10.1 Évolution des chances de réussite scolaire des élèves scolarisés en collège REP+ dans un quartier prioritaire de la politique de la ville (QPV) [Programme 147]
 
 <!-- tableau id=p047-t183 pages=47 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1254,7 +1254,7 @@ A l'horizon 2020, la cible fixée est ambitieuse puisqu'elle vise une réduction
 ### INDICATEUR 10.2 Écart de taux de réussite au diplôme national du brevet (DNB) entre éducation prioritaire (EP) et hors EP [Programme 141]
 
 <!-- tableau id=p048-t183 pages=48 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1294,7 +1294,7 @@ Guidé par un objectif général d’équité inscrit au cœur de la loi n° 201
 ### INDICATEUR 11.1 Écarts de taux d’encadrement à l'école primaire entre éducation prioritaire (EP) et hors EP et proportion d'enseignants avec 5 ans et plus d'ancienneté en EP [Programme 140]
 
 <!-- tableau id=p049-t587 pages=49 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1339,7 +1339,7 @@ La stabilisation des équipes pédagogiques, gage de réussite à long terme des
 ### INDICATEUR 11.2 Écart de taux d’encadrement au collège entre éducation prioritaire (EP) et hors EP et proportion des enseignants de 5 ans d’ancienneté et plus en EP [Programme 141]
 
 <!-- tableau id=p051-t183 pages=51 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1382,7 +1382,7 @@ La participation du ministère à la politique de la ville se concrétise princi
 ### INDICATEUR 12.1 Proportion des crédits de la part territoriale du CNDS affectée aux quartiers prioritaires de la politique de la ville (QPV) [Programme 219]
 
 <!-- tableau id=p052-t552 pages=52 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision DPT 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1396,7 +1396,7 @@ Source des données : Base de données ORASSAMIS du CNDS
 ### INDICATEUR 12.2 Pratique sportive des publics prioritaires [Programme 219]
 
 <!-- tableau id=p052-t731 pages=52 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision DPT 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1443,7 +1443,7 @@ Les actions d'EAC soutenues par le ministère bénéficient à un nombre croissa
 ### INDICATEUR 13.1 Effort de développement de l'éducation artistique et culturelle dans les territoires prioritaires [Programme 224]
 
 <!-- tableau id=p054-t244 pages=54 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1496,7 +1496,7 @@ L’agence Erasmus+Jeunesse&Sport, l’Office franco-allemand pour la Jeunesse (
 ### INDICATEUR 14.1 Part des jeunes des quartiers de la politique de la ville parmi les volontaires en service civique [Programme 163]
 
 <!-- tableau id=p055-t548 pages=55 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision DPT 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1598,7 +1598,9 @@ La part de la population des jeunes issus des quartiers prioritaires de la polit
 
 ### PRÉSENTATION DES PRINCIPALES DÉPENSES FISCALES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
-<!-- tableau id=p059-t237 pages=59 unite="(en millions d’euros)" -->
+<!-- tableau id=p059-t237 pages=59 -->
+- **Unité** : (en millions d’euros)
+
 | Dépenses fiscales concourant à la politique transversale | Chiffrage pour 2017 | Chiffrage pour 2018 | Chiffrage pour 2019 |
 | --- | --- | --- | --- |
 | 050106 Abattement en faveur des immeubles en ZUS (jusqu'en 2015) puis situés dans les quartiers prioritaires de la ville (à compter de 2016) Taxe foncière sur les propriétés bâties Bénéficiaires 2017 : 1 600 000 entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 2000 - Dernière modification : 2017 - Fin d'incidence budgétaire : 2020 - Fin du fait générateur : 2020 - CGI : 1388 bis | 67 | 67 | nc |
@@ -1613,10 +1615,8 @@ La part de la population des jeunes issus des quartiers prioritaires de la polit
 
 ### PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
-### POLITIQUE DE LA VILLE (147)
-
 <!-- tableau id=p060-t278 pages=60 -->
-POLITIQUE DE LA VILLE (147)
+- **Titre** : POLITIQUE DE LA VILLE (147)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1671,10 +1671,8 @@ Les délégués du préfet représentent l’État dans les quartiers les plus p
 
 Enfin, cette action porte également la contribution de la France au Programme européen de coopération territoriale Urbact III. L'action 04 porte la contribution apportée par l’État au financement du nouveau programme national de renouvellement urbain (NPNRU) mis en place par l’Agence nationale de rénovation urbaine. Les moyens affectés au nouveau programme, fixés initialement à 5 Md€ d’équivalent subvention, s’élèvent désormais à 10 Md€ d’équivalent subvention. L'État contribuera au doublement du programme, à hauteur de 1 Md€. Ce programme est destiné à améliorer les conditions de vie des habitants des quartiers qui présentent les dysfonctionnements urbains les plus importants (216 quartiers d’intérêt national et 264 quartiers d’intérêt régional). Sur le quinquennat, le financement apporté par l’État sera de 200 M€, dont 15 M€ en 2018 et 185 M€ en 2019 en autorisations d’engagement, et de 15 M€ en 2018, 25 M€ en 2019, 35 M€ en 2020, 50 M€ en 2021 et 75 M€ en 2022 en crédits de paiement.
 
-### URBANISME, TERRITOIRES ET AMÉLIORATION DE L'HABITAT (135)
-
 <!-- tableau id=p062-t325 pages=62 -->
-URBANISME, TERRITOIRES ET AMÉLIORATION DE L'HABITAT (135)
+- **Titre** : URBANISME, TERRITOIRES ET AMÉLIORATION DE L'HABITAT (135)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1746,10 +1744,8 @@ Le troisième appel à projets « Transports collectifs et mobilité durable » 
 
 - pour le ministère chargé des transports, la direction générale des infrastructures, des transports et de la mer (DGITM), et le Centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement (CEREMA). Cette politique mobilise traditionnellement, d’une part, les moyens de l’AFITF et, d’autre part, des participations des collectivités locales et des autorités organisatrices de transport. Pour mémoire, l’AFITF est un établissement public à caractère administratif, créé par le décret n° 2004-1317 du 26 novembre 2004, modifié par le décret n° 2006-894 du 18 juillet 2006 qui, soit apporte son cofinancement directement au maître d’ouvrage pour les grands projets de SNCF Réseau ou des autorités organisatrices de transport, soit les reverse sous forme de fonds de concours au programme 203 pour contribuer à la réalisation notamment des CPER. Les Assises nationales de la mobilité, organisées à l’automne 2017, ont rassemblé l’ensemble des acteurs – collectivités, usagers, monde économique, opérateurs, ONG – afin de préparer les grands choix en matière de mobilités qui seront concrétisés dans un projet de loi d’orientation des mobilités (LOM). L’objectif est de définir les mobilités de demain qui devront mieux satisfaire les besoins des populations et des territoires, et d’identifier les leviers, afin que ces mobilités du futur soient notamment plus solidaires et permettent de réduire les fractures territoriales. Le Gouvernement a également souhaité pouvoir disposer d’une stratégie à long terme des investissements à mener dans le domaine des transports et des mobilités sur les dix prochaines années. A cet effet, un Conseil d’orientation des infrastructures (COI) a analysé et proposé des éléments de cette stratégie de programmation. Il a remis son rapport le 1er février 2018 à la ministre chargée des transports. Ses analyses permettront d’éclairer les choix qui seront concrétisés à travers le volet programmation de la loi d’orientation des mobilités (LOM) qui sera présentée au Parlement au premier semestre 2019.
 
-### CONDITIONS DE VIE OUTRE-MER (123)
-
 <!-- tableau id=p065-t722 pages=65 -->
-CONDITIONS DE VIE OUTRE-MER (123)
+- **Titre** : CONDITIONS DE VIE OUTRE-MER (123)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1868,10 +1864,8 @@ La Direction générale des Outre-mer est chargée des deux programmes. Les remo
 <!-- p. 69 -->
 <!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Ville DPT 69 -->
 
-### ACCÈS ET RETOUR À L'EMPLOI (102)
-
 <!-- tableau id=p069-t164 pages=69 -->
-ACCÈS ET RETOUR À L'EMPLOI (102)
+- **Titre** : ACCÈS ET RETOUR À L'EMPLOI (102)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2123,10 +2117,8 @@ Le programme 134 « Développement des entreprises et régulations » a pour fin
 
 L’AFE assure le pilotage ou le co-pilotage de ces projets, qui seront réalisés sur trois ans par des consortiums d’acteurs locaux. À la suite du discours du président de la République sur la politique de la ville à Tourcoing en novembre 2017, la reprise des missions de l’AFE par Bpifrance a été décidée, avec un objectif de mise en œuvre opérationnelle dès janvier 2019. Ce rapprochement de l’AFE et de Bpifrance vise à simplifier les dispositifs publics de soutien à l’entrepreneuriat, avec un interlocuteur public unique, en particulier pour le soutien des entrepreneurs issus des QPV. L’objectif est de construire une offre globale qui réponde dans la durée aux besoins des porteurs de projet et des entreprises en matière d’information, d’orientation, d’accompagnement et de financement.
 
-### ACCÈS AU DROIT ET À LA JUSTICE (101)
-
 <!-- tableau id=p076-t680 pages=76 -->
-ACCÈS AU DROIT ET À LA JUSTICE (101)
+- **Titre** : ACCÈS AU DROIT ET À LA JUSTICE (101)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2213,10 +2205,8 @@ Le soutien apporté par la justice aux associations œuvrant dans le domaine de 
 
 Au-delà du soutien à la parentalité, ces dispositifs constituent également une composante essentielle de la prévention du décrochage social voire de la délinquance.
 
-### PROTECTION JUDICIAIRE DE LA JEUNESSE (182)
-
 <!-- tableau id=p079-t409 pages=79 -->
-PROTECTION JUDICIAIRE DE LA JEUNESSE (182)
+- **Titre** : PROTECTION JUDICIAIRE DE LA JEUNESSE (182)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2319,10 +2309,8 @@ Enfin, de nouvelles instances de travail s’inscrivant dans le cadre de la poli
 
 Outre la prise en compte de cette thématique sur l’ensemble des manifestations nationales éducatives, sportives et/ou culturelles, un accord-cadre tripartite entre la DPJJ, la DAP et la direction du service national et de la jeunesse (DSNJ) portant sur l’organisation de la journée défense citoyenneté (JDC) pour les publics relevant de la justice et les mineurs sous main de justice a été signé le 1er mars 2016. Ce partenariat a pour objectif de sensibiliser les jeunes concernés au respect des obligations du service national et de favoriser l’organisation des JDC au profit des mineurs et des jeunes majeurs au sein des établissements pénitentiaires.
 
-### ADMINISTRATION PÉNITENTIAIRE (107)
-
 <!-- tableau id=p084-t275 pages=84 -->
-ADMINISTRATION PÉNITENTIAIRE (107)
+- **Titre** : ADMINISTRATION PÉNITENTIAIRE (107)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2377,10 +2365,8 @@ Crédits contribuant à la politique transversale (mode de calcul et d’évalua
 *les dépenses d’alimentation sont intégralement prises en charge par l’ENAP
 <!-- /tableau -->
 
-### POLICE NATIONALE (176)
-
 <!-- tableau id=p086-t408 pages=86 -->
-POLICE NATIONALE (176)
+- **Titre** : POLICE NATIONALE (176)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2468,10 +2454,8 @@ D’autres dispositifs bénéficient d’un bilan positif et permettent d’appu
 
 - les partenariats avec les bailleurs sociaux, qui permettent d’améliorer la sécurité dans les quartiers d’habitat social ; ceux-ci portent notamment sur la retransmission aux services de police d'images filmées dans les parties communes d'immeubles d'habitation en cas d'événements graves affectant la sécurité des personnes et des biens.
 
-### GENDARMERIE NATIONALE (152)
-
 <!-- tableau id=p089-t564 pages=89 -->
-GENDARMERIE NATIONALE (152)
+- **Titre** : GENDARMERIE NATIONALE (152)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2517,7 +2501,7 @@ En 2015, dans le cadre de la circulaire des ministères de l'Intérieur et de la
 Au delà du dispositif des intervenants sociaux dans les unités, la gendarmerie accueille aussi les permanences d'associations d'aide aux victimes, généralistes ou spécialisées dans la lutte contre les violences faites aux femmes, afin d'offrir aux victimes une écoute et une prise en charge dès le début de la procédure judiciaire. Crédits contribuant à la politique transversale (mode de calcul et d’évaluation adoptés pour rendre compte de la contribution du programme à la politique de la ville) :
 
 <!-- tableau id=p091-t337 pages=91 -->
-Droit commun de base
+- **Titre** : Droit commun de base
 
 | Exécution 2017 › Autorisation d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisation d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisation d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
@@ -2561,10 +2545,8 @@ La DSNJ, précédemment Direction du service national (DSN), est depuis 2009, en
 
 La JDC concourt également à la montée en puissance des différentes formes d’engagement, et notamment, du service civique : en 2017, 71 446 jeunes (dont 4 705 outre-mer) ont manifesté un intérêt pour ce dispositif, soit 9,1 % des jeunes présents (contre 8,6 % en 2016 et 8,5 % en 2015). De la même manière depuis le début de l’année 2016, la DSNJ transmet à la délégation aux réserves de l’armée de terre le fichier des jeunes désireux d’avoir une information complémentaire sur la réserve opérationnelle, dans le cadre de la création de la garde nationale. En 2017, 7,2 % des jeunes ont manifesté leur intérêt pour la réserve. Le service national a également accueilli 30 volontaires du service civique (dont 4 outre-mer) au sein de ses centres afin d’accompagner, notamment, les jeunes qui ont été détectés en difficulté dans leurs démarches.
 
-### PRÉPARATION ET EMPLOI DES FORCES (178)
-
 <!-- tableau id=p092-t596 pages=92 -->
-PRÉPARATION ET EMPLOI DES FORCES (178)
+- **Titre** : PRÉPARATION ET EMPLOI DES FORCES (178)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2615,10 +2597,8 @@ Organisme habilité et certifiant, le SMV va désormais pouvoir s’inscrire en 
 
 Enfin, le programme 178 contribue quotidiennement à l’organisation de la journée défense et citoyenneté (786 515 jeunes en 2017) en mettant à disposition du personnel, d’active et de réserve, des locaux, voire du matériel, au titre de la conduite ou de l’animation de ces journées.
 
-### SOUTIEN DE LA POLITIQUE DE LA DÉFENSE (212)
-
 <!-- tableau id=p094-t463 pages=94 -->
-SOUTIEN DE LA POLITIQUE DE LA DÉFENSE (212)
+- **Titre** : SOUTIEN DE LA POLITIQUE DE LA DÉFENSE (212)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2644,10 +2624,8 @@ En outre, la commission armées-jeunesse (CAJ) en animant un réseau de plus de 
 
 - le remboursement des bourses à l'Éducation nationale selon une procédure définie par une convention. En 2017, les dépenses liées au soutien apporté à certains élèves des lycées militaires sont en augmentation. Cette augmentation est due au nombre de plus en plus important d’élèves ultramarins dont le coût est plus élevé (ex : dépense de mobilité du domicile vers la métropole).
 
-### ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ (140)
-
 <!-- tableau id=p095-t416 pages=95 -->
-ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ (140)
+- **Titre** : ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ (140)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2693,10 +2671,8 @@ Les modalités de calcul de la contribution de l’Éducation nationale à la po
 
 - de dépenses spécifiques relatives à l’accompagnement éducatif.
 
-### ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ (141)
-
 <!-- tableau id=p096-t689 pages=96 -->
-ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ (141)
+- **Titre** : ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ (141)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2739,10 +2715,8 @@ Contribution à la politique transversale : Les modalités de calcul de la contr
 
 - de dépenses spécifiques relatives à l’accompagnement éducatif, à l’accompagnement continu en classe de sixième dans les REP+ et au déploiement du dispositif « devoirs faits ».
 
-### ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS (139)
-
 <!-- tableau id=p098-t342 pages=98 -->
-ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS (139)
+- **Titre** : ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS (139)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2754,10 +2728,8 @@ Le programme « Enseignement privé du premier et du second degrés » regroupe 
 <!-- p. 99 -->
 <!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Ville DPT 99 -->
 
-### VIE DE L'ÉLÈVE (230)
-
 <!-- tableau id=p099-t164 pages=99 -->
-VIE DE L'ÉLÈVE (230)
+- **Titre** : VIE DE L'ÉLÈVE (230)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2779,10 +2751,8 @@ Contribution du programme à la politique transversale : Les modalités de calcu
 
 - de dépenses spécifiques relatives à l’accompagnement éducatif et désormais au dispositif « devoirs faits ».
 
-### SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE (214)
-
 <!-- tableau id=p100-t331 pages=100 -->
-SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE (214)
+- **Titre** : SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE (214)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2910,10 +2880,8 @@ L’ingénierie pédagogique et réglementaire de 2 filières (design et métier
 <!-- p. 106 -->
 <!-- entete-page: 106 Ville DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
-### FONCTION PUBLIQUE (148)
-
 <!-- tableau id=p106-t164 pages=106 -->
-FONCTION PUBLIQUE (148)
+- **Titre** : FONCTION PUBLIQUE (148)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2948,10 +2916,8 @@ En ce qui concerne plus particulièrement les actions menées en faveur de la pr
 
 S’agissant spécifiquement des CPI des IRA, un partenariat a été mis en place avec des instituts et des centres de préparation à l’administration générale (IPAG/CPAG) qui bénéficient de subventions annuelles représentant un montant total de l’ordre de 312 715 € en 2017. À la suite des comités interministériels « Égalité et citoyenneté » de mars et octobre 2015, le nombre de CPI a augmenté. Depuis 2016, les 25 écoles de service public accueillent, dans leurs 27 CPI, 570 élèves (contre 476 en 2014). Installées au plus près des viviers de candidats et des bassins de recrutement et d’emploi, les CPI offrent à tout candidat, grâce à ce maillage territorial, la possibilité de se préparer aux concours de la fonction publique dans le cadre de son bassin de vie. En second lieu, la DGAFP gère également le dispositif des allocations pour la diversité dans la fonction publique (aides pour la préparation aux concours de catégorie A ou B pour les étudiants ou les demandeurs d’emploi, sous conditions de ressources). En 2017, 2 626 000 € en crédits de paiements et 2 899 000 € euros en autorisations d’engagement ont été consacrés à ce dispositif. Crédits contribuant à la politique transversale (mode de calcul et d’évaluation adoptés pour rendre compte de la contribution du programme à la politique de la ville) Les allocations pour la diversité dans la fonction publique sont reconduites pour la douzième année consécutive en septembre 2018. Elles constituent une part importante des actions menées en faveur de la promotion de l’égalité des chances dans la fonction publique. Il s’agit d’allocations de 2 000 € annuels permettant à des demandeurs d’emploi et à des étudiants sélectionnés sur des critères socio-économiques et de mérite de préparer des concours externes ou des 3ème concours dans de bonnes conditions. Leur versement est également conditionné à des critères d’assiduité des candidats dans leur préparation au concours. En PLF 2019, les allocations pour la diversité dans la fonction publique ont été financées à hauteur de 3 000 000 €, portant ainsi le nombre d’allocations à 1 500 (contre 1 124 en 2015-2016). En PLF 2019, 400 000 € ont permis de financer les 26 instituts et centres de préparation à l’administration générale (IPAG/CPAG) dans le cadre de la formation interministérielle. Le partenariat avec les IPAG/CPAG revêt une importance croissante au regard de l’ouverture de places supplémentaires en CPI et dans la perspective d’entrée dans le monde universitaire.
 
-### TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE (224)
-
 <!-- tableau id=p107-t588 pages=107 -->
-TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE (224)
+- **Titre** : TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE (224)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3090,10 +3056,8 @@ Le ministère chargé de la Culture poursuit une politique active dans ce domain
 <!-- p. 114 -->
 <!-- entete-page: 114 Ville DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
-### SPORT (219)
-
 <!-- tableau id=p114-t164 pages=114 -->
-SPORT (219)
+- **Titre** : SPORT (219)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3141,10 +3105,8 @@ S’agissant du soutien fédéral, des évolutions sont attendues en 2019 avec l
 <!-- p. 116 -->
 <!-- entete-page: 116 Ville DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
-### JEUNESSE ET VIE ASSOCIATIVE (163)
-
 <!-- tableau id=p116-t164 pages=116 -->
-JEUNESSE ET VIE ASSOCIATIVE (163)
+- **Titre** : JEUNESSE ET VIE ASSOCIATIVE (163)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3399,10 +3361,8 @@ La prévention, promotion de la santé, constitue le premier axe de la Stratégi
 
 Les rapports de l’observatoire national de la politique de la ville montrent que ces publics sont surreprésentés dans les quartiers prioritaires de la ville.  La population de ces quartiers est plus jeune, moins souvent scolarisée et plus souvent étrangère, les familles monoparentales y sont plus fréquentes que dans les agglomérations où ces quartiers se situent. Les formes d’emploi y sont plus précaires. Ces constats appellent la mise en œuvre précoce d’actions de prévention et d’éducation à la santé renforcées en direction notamment des jeunes. Il s’agit par ailleurs de développer l’accompagnement des migrants en difficulté dans leur accès à la santé. C’est pourquoi, les actions  menées  en faveur de la santé des publics des quartiers prioritaires visent prioritairement la jeunesse et la prévention et éducation santé avec pour thématiques principales, outre le soutien aux conseils locaux de santé mentale (CLSM), notamment le dépistage des cancers féminins, le dépistage du VIH et des IST et la santé sexuelle. D’après une étude menée par la direction générale de la santé (DGS) en 2017, les contrats locaux de santé (CLS) signés entre les agences régionales de santé (ARS) et les collectivités locales recouvrent 474 quartiers prioritaires au regard des politiques de la ville, soit plus d’un tiers de ceux-ci, soit une surreprésentation des populations de ces quartiers puisque les CLS ne concernent qu’un quart de la population française. Les crédits engagés par les ARS dans ce cadre émargent sur le fonds d’intervention régional (FIR). Parallèlement, dans le cadre du programme 204, la DGS soutient les têtes de réseau, associations nationales œuvrant en direction de publics en précarité et ou sur des thématiques de santé prioritaires concernant les publics des quartiers en politique de la ville. Des actions visent à faciliter la prise en charge financière de la contraception avec, notamment, la gratuité des contraceptifs pour les adolescentes ; l’amélioration de la prévention des grossesses non désirées surtout auprès des personnes les plus fragiles, le soutien aux actions pour la santé de jeunes particulièrement vulnérables: jeunes migrants en situation de précarité, de prostitution, de traite des êtres humains, jeunes en insertion, personnes sous main de justice. D’autres visent à la prévention et/ou l’accompagnement aux soins relatifs notamment au VIH et aux hépatites virales, tournés vers des personnes françaises ou étrangères, originaires de pays de forte endémie, en situation régulière ou non, notamment celles et ceux vivant dans des conditions de précarité. Globalement, l’effort financier prévu par la DGS contribuant à la prévention promotion de la santé dans le cadre du programme 204, au bénéfice des publics en situation de précarité et ou de vulnérabilité et concernant donc notamment les quartiers en politique de la ville s’élève à 1,85 M€. Cette somme représente 13,6 % des crédits alloués par la DGS au financement du secteur associatif (13,55 M€).
 
-### CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE (124)
-
 <!-- tableau id=p127-t557 pages=127 -->
-CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE (124)
+- **Titre** : CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE (124)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3430,10 +3390,8 @@ RESPONSABLE DU PROGRAMME
 
 La responsable du programme 124 est Valérie DELAHAYE-GUILLOCHEAU, directrice des finances, des achats et des services (DFAS) au secrétariat général des ministères sociaux.
 
-### ADMINISTRATION TERRITORIALE (307)
-
 <!-- tableau id=p128-t463 pages=128 -->
-ADMINISTRATION TERRITORIALE (307)
+- **Titre** : ADMINISTRATION TERRITORIALE (307)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3458,10 +3416,8 @@ Crédits contribuant à la politique transversale (mode de calcul et d’évalua
 
 - des agents de préfectures et des directions départementales interministérielles (DDI) (sous plafond d'emplois du programme 307) participant à la mise en œuvre de la politique de la ville, identifiables par le dispositif de comptabilité analytique des préfectures (Anapref) (en 2017 : 86 ETPT en préfecture, 46 ETPT en sous-préfecture, 154 ETPT en DDI). L'ensemble des dépenses de hors titre 2 afférentes à ces agents sont intégrées dans l'évaluation financière (sur la base du calcul d'un coût moyen de fonctionnement et de structure par agent et de l'intégration des frais de représentation propres à chaque profil des fonctions du corps préfectoral, au prorata du temps respectif qu'ils consacrent à la politique de la ville). La contribution du programme 307 est en augmentation en 2018 compte tenu du renforcement des préfectures sur leurs missions prioritaires en matière de coordination territoriale des politiques publiques, conformément au plan préfectures nouvelle génération.
 
-### COORDINATION DU TRAVAIL GOUVERNEMENTAL (129)
-
 <!-- tableau id=p129-t555 pages=129 -->
-COORDINATION DU TRAVAIL GOUVERNEMENTAL (129)
+- **Titre** : COORDINATION DU TRAVAIL GOUVERNEMENTAL (129)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3476,10 +3432,8 @@ Placé sous la responsabilité du Secrétaire Général du Gouvernement, le prog
 
 Contribution à la politique transversale : Cette politique publique implique une vingtaine de départements ministériels ainsi que leurs services déconcentrés. Elle couvre de multiples volets qu’il s’agisse de la prévention, de la formation, de la prise en charge sanitaire et sociale, de la réduction des risques, de la lutte contre le trafic, de la recherche et de l’action internationale. Elle nécessite de ce fait une coordination interministérielle forte, assurée par la Mission Interministérielle de Lutte contre les Drogues et les Conduites Addictives (MILDECA), notamment à travers le plan gouvernemental approuvé par le Premier ministre. Ce plan gouvernemental se fonde sur une approche intégrée de la lutte contre les conduites addictives. C’est-à-dire que le respect de la loi et la promotion de la santé se complètent et les objectifs de santé et de sécurité publique ne sont pas en opposition. Les crédits LFI ouverts chaque année à la MILDECA permettent ainsi, d’une part, de financer les actions de recherche, de santé et de prévention de portée nationale et, d’autre part, d’allouer une enveloppe de 8,5 M€, soit 75 % de la dotation, pour les actions locales menées par ses chefs de projet, directeurs de cabinet des préfets. Dans ce cadre, la MILDECA contribue largement à la politique de la ville en finançant des mesures de prévention spécifiques aux problématiques territoriales existantes. Crédits contribuant à la politique transversale (mode de calcul et d’évaluation adoptés pour rendre compte de la contribution du programme à la politique de la ville) : A l’instar de 2017, la part des crédits 2018 concourant à la mise en œuvre de politiques publiques sur les territoires prioritaires de la politique de la ville est évaluée à 60 % du montant total des dotations territoriales déléguées. Pour 2019, ce ratio prévisionnel est maintenu sur la base d’une enveloppe territoriale reconduite à hauteur de 8,5 M€. Les calculs des pourcentages et montants figurant dans le présent DPT sont effectués à partir du rapport d’activité des chefs de projet MILDECA qui ventilent les crédits alloués à la mise en œuvre territoriale de la politique de lutte contre les conduites addictives selon les territoires et thématiques d’affectation des crédits. Enfin, la MILDECA et le Commissariat général à l’égalité des territoires(CGET) ont engagé plusieurs séquences de concertation destinées à concevoir selon quelles modalités de nouvelles synergies pouvaient être mises en œuvre afin de mieux coordonner leurs objectifs et réseaux d’acteurs respectifs : état des lieux des cofinancements mutuels, échanges entre l’Observatoire National de la Politique de la Ville et l’Observatoire Français des Drogues et des Toxicomanies, réflexion autour des Ateliers Santé Ville, etc. La MILDECA est ainsi intervenue, sur proposition du CGET, aux journées d’animation du réseau des préfets délégués pour l’égalité des chances et sous-préfets délégués à la cohésion Sociale du 11 juin 2018.
 
-### IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE (112)
-
 <!-- tableau id=p130-t624 pages=130 -->
-IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE (112)
+- **Titre** : IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE (112)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3526,10 +3480,8 @@ Au sein du CGET, la direction de la ville et de la cohésion urbaine est chargé
 
 Le CGET, s’appuie, au plan territorial, sur l’action des préfets de région et de département, des secrétaires généraux pour les affaires régionales (SGAR) et des délégués du préfet pour la politique de la ville.
 
-### CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR (216)
-
 <!-- tableau id=p132-t229 pages=132 -->
-CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR (216)
+- **Titre** : CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR (216)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3913,10 +3865,8 @@ En novembre 2015, l’État, la Caisse des Dépôts, le CGI et l’ANRU ont sign
 
 Il convient aussi de souligner que les actions et les réflexions conjointes menées entre la Caisse des Dépôts et EPARECA ont donné lieu à une convention de partenariat, signée entre les deux établissements lors du congrès des maires en juin 2016. Cela se traduit par un partenariat renforcé à la fois sur les sujets du commerce, mais également sur ce qui concerne les locaux artisanaux dont les premiers dossiers traités semblent prometteurs dans ces territoires.
 
-### Tableau récapitulatif des engagements en fonds propres de la Caisse des Dépôts
-
 <!-- tableau id=p147-t299 pages=147 -->
-Tableau récapitulatif des engagements en fonds propres de la Caisse des Dépôts
+- **Titre** : Tableau récapitulatif des engagements en fonds propres de la Caisse des Dépôts
 
 | Convention 2014 – 2020 En M€ | Accompagnement Politique de la Ville | Développement Economique et Economie Sociale et Solidaire | Investissements immobiliers | Total période |
 | --- | --- | --- | --- | --- |
@@ -4038,7 +3988,7 @@ Parmi les 686 communes éligibles, 17 sont nouvellement éligibles à la DSU en 
 En revanche, 6 communes perdent cette année leur éligibilité à la DSU contre 86 en 2017. Cette forte diminution du nombre de communes concernées s’explique par l’application pour la deuxième année de la réforme de la DSU votée en loi de finances pour 2017. De ce fait, le resserrement des conditions d’éligibilité et le changement des pondérations de l’indice synthétique s’appliquent de la même manière qu’en 2017 ; les effets de rupture s’en trouvent donc bien moins nombreux cette année. Le montant des garanties de sortie attribuées à ces 6 communes s’élève à 1 454 570 €.
 
 <!-- tableau id=p151-t527 pages=151 -->
-La composition de l’indice de la première et de la dernière commune éligible à la DSU comparée à l’ensemble des communes de plus de 10 000 habitants est la suivante :
+- **Titre** : La composition de l’indice de la première et de la dernière commune éligible à la DSU comparée à l’ensemble des communes de plus de 10 000 habitants est la suivante :
 
 |  | Potentiel financier par habitant | Part des logements sociaux dans les logements TH | Part des bénéficiaires d'allocations logements dans les logements TH | Revenu par habitant | Valeur de l’indice synthétique |
 | --- | --- | --- | --- | --- | --- |
@@ -4063,7 +4013,7 @@ Parmi les 123 communes éligibles, 5 sont nouvellement éligibles à la DSU en 2
 En revanche, 3 communes perdent cette année leur éligibilité à la DSU (dont une en raison de son changement de strate démographique à la baisse) contre 8 en 2017. Ces 3 communes perçoivent néanmoins des garanties de sortie s’élevant à 1 360 213 €.
 
 <!-- tableau id=p152-t374 pages=152 -->
-La composition de l’indice de la première et de la dernière commune éligible à la DSU comparée à l’ensemble des communes de 5 000 à 9 999 habitants est la suivante :
+- **Titre** : La composition de l’indice de la première et de la dernière commune éligible à la DSU comparée à l’ensemble des communes de 5 000 à 9 999 habitants est la suivante :
 
 |  | Potentiel financier par habitant | Part des logements sociaux dans les logements TH | Part des bénéficiaires d'allocations logements dans les logements TH | Revenu par habitant | Valeur de l’indice synthétique |
 | --- | --- | --- | --- | --- | --- |
@@ -4175,10 +4125,8 @@ Afin de garantir aux communes éligibles avant la réforme du FSRIF une certaine
 
 Une commune peut être à la fois contributrice et bénéficiaire. A ce titre, 6 communes en 2018 sont à la fois contributrices et bénéficiaires.
 
-### Tableau récapitulatif des crédits au titre de 2017 et 2018
-
 <!-- tableau id=p155-t520 pages=155 -->
-Tableau récapitulatif des crédits au titre de 2017 et 2018
+- **Titre** : Tableau récapitulatif des crédits au titre de 2017 et 2018
 
 | Dotation ou fonds de péréquation (en M€) | 2017 | 2018 | Variation 2017-2018 | Prévisions PLF 2019 | Prévision d'évolution |
 | --- | --- | --- | --- | --- | --- |
@@ -4252,7 +4200,7 @@ L’Union européenne constitue un partenaire financier de la politique de la vi
 - L’objectif « coopération territoriale européenne » succédait à INTERREG et incluait un programme URBACT II renforcé d’échange d’expériences entre villes, à l’échelle européenne, que la France continue de gérer et animer. La politique de cohésion, et les fonds FEDER (Fonds européen de développement régional) et FSE (Fonds social européen) qui lui étaient dédiés, étaient les instruments essentiels de cette action. Ils visaient notamment à mettre en œuvre des projets ciblés sur les zones urbaines défavorisées. Les autorités nationales françaises avaient fixé en 2007 les grandes orientations de cette approche urbaine. Le FEDER soutenait ainsi des stratégies urbaines intégrées bénéficiant aux quartiers prioritaires de la politique de la ville et à leurs habitants. Le FEDER est intervenu ainsi dans le champ de la politique de la ville essentiellement par le biais d’appels à projets régionaux ciblés sur les Contrats urbains de cohésion sociale (CUCS), qui avaient été lancés pour la plupart courant 2008. En France métropolitaine, une soixantaine de projets urbains intégrés (PUI) avaient ainsi été sélectionnés, pour un montant FEDER d’environ 575 M€ sur la totalité de la période de programmation 2007-2013.
 
 <!-- tableau id=p158-t566 pages=158 -->
-État des paiements des crédits FEDER 2007-2013 (exécution au 09/08/2017) pour Volet urbain de la politique européenne de cohésion 2007-2013 Projets urbains intégrés et volets urbains DOM
+- **Titre** : État des paiements des crédits FEDER 2007-2013 (exécution au 09/08/2017) pour Volet urbain de la politique européenne de cohésion 2007-2013 Projets urbains intégrés et volets urbains DOM
 
 | FEDER maquetté | FEDER Programmé | % | FEDER payé | % |
 | --- | --- | --- | --- | --- |
@@ -4415,10 +4363,8 @@ Pour établir le coût pour l’État des exonérations dont bénéficient les e
 
 - 0 M€ au titre de la TFPB.
 
-### Régime des différentes aides ainsi que les montants estimés des exonérations
-
 <!-- tableau id=p164-t333 pages=164 -->
-Régime des différentes aides ainsi que les montants estimés des exonérations
+- **Titre** : Régime des différentes aides ainsi que les montants estimés des exonérations
 
 |  |  |  |
 | --- | --- | --- |
@@ -4449,9 +4395,9 @@ Régime des différentes aides ainsi que les montants estimés des exonérations
 |  | Exonération d’impôt sur les bénéfices : |  |
 | › |  | - 44 octies : 32 M€ en 2017, nc en 2018 et en 2019. |
 |  |  | - 44 octies A : 182 M€ en 2017, 184 M€ en 2018 et 183 M€ en 2019. |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 <!-- p. 165 -->
 <!-- entete-page: PLF 2019 ANNEXES 165 Ville DPT -->
@@ -4463,7 +4409,7 @@ Source : DGFIP
 - Pour la CFE :
 
 <!-- tableau id=p165-t223 pages=165 -->
-sur un total de 26 982 entreprises bénéficiaires représentant un coût de 13,3 M€, les activités concernées sont les suivantes :
+- **Titre** : sur un total de 26 982 entreprises bénéficiaires représentant un coût de 13,3 M€, les activités concernées sont les suivantes :
 
 | A21 | Gain entreprise en k€ | Nombre d'entreprises bénéficiaires |
 | --- | --- | --- |
@@ -4492,7 +4438,7 @@ sur un total de 26 982 entreprises bénéficiaires représentant un coût de 13,
 - Pour la CVAE :
 
 <!-- tableau id=p165-t552 pages=165 -->
-sur un total de 1 375 entreprises bénéficiaires représentant un coût de 0,9 M€, les principales activités concernées sont les suivantes:
+- **Titre** : sur un total de 1 375 entreprises bénéficiaires représentant un coût de 0,9 M€, les principales activités concernées sont les suivantes:
 
 |  | Gain entreprise en k€ | Nombre d'entreprises bénéficiaires |
 | --- | --- | --- |
@@ -4522,7 +4468,7 @@ sur un total de 1 375 entreprises bénéficiaires représentant un coût de 0,9 
 - Pour l’article 44 octies du CGI (DFI n°220101) :
 
 <!-- tableau id=p166-t172 pages=166 -->
-Montants en millions d'euros
+- **Titre** : Montants en millions d'euros
 
 | Secteurs d'activité A10 | Nombre d'entreprises bénéficiaires | Déduction ZFU pour les entreprises bénéficiaires | Coût IS - IR (BIC-BNC) | Effectif total de personnel |
 | --- | --- | --- | --- | --- |
@@ -4542,7 +4488,7 @@ Montants en millions d'euros
 - pour l’article 44 octies A du CGI (DFI n° 220102) :
 
 <!-- tableau id=p166-t418 pages=166 -->
-Montants en millions d'euros
+- **Titre** : Montants en millions d'euros
 
 | Secteurs d'activité A10 | Nombre d'entreprises bénéficiaires | Déduction ZFU pour les entreprises bénéficiaires | Coût IS - IR (BIC-BNC) | Effectif total de personnel |
 | --- | --- | --- | --- | --- |
@@ -4679,10 +4625,8 @@ De même, tant pour les établissements qui font l’objet d’une création que
 
 ### MONTANT DES EXONÉRATIONS FISCALES ET RÉPARTITIONS PAR TYPE D’IMPÔT
 
-### Régime des différentes aides ainsi que les montants estimés des exonérations
-
 <!-- tableau id=p171-t446 pages=171 -->
-Régime des différentes aides ainsi que les montants estimés des exonérations
+- **Titre** : Régime des différentes aides ainsi que les montants estimés des exonérations
 
 |  |  |
 | --- | --- |

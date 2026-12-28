@@ -288,10 +288,9 @@ Le programme 175 « Patrimoines » finance les politiques de préservation et 
 
 - investir dans la rénovation et la modernisation des établissements culturels, avec notamment le rehaussement de la subvention d’investissement du Centre des monuments nationaux (+3 M€) ou le renforcement des capacités d’investissement du musée d’Orsay (+1,5 M€).
 
-##### TAXES AFFECTÉES PLAFONNÉES
-
-<!-- tableau id=p011-t734 pages=11 unite="(en millions d'euros)" -->
-TAXES AFFECTÉES PLAFONNÉES
+<!-- tableau id=p011-t734 pages=11 -->
+- **Titre** : TAXES AFFECTÉES PLAFONNÉES
+- **Unité** : (en millions d'euros)
 
 | Programme | Taxe | Plafond 2022 | Plafond 2023 |
 | --- | --- | --- | --- |
@@ -308,7 +307,7 @@ TAXES AFFECTÉES PLAFONNÉES
 ##### Indicateur 1.1 : Fréquentation des lieux subventionnés (P131)
 
 <!-- tableau id=p012-t254 pages=12 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -371,7 +370,7 @@ L’accueil du public scolaire constitue une part importante de l’effort des �
 ##### Indicateur 2.1 : Fréquentation des institutions patrimoniales et architecturales (P175)
 
 <!-- tableau id=p013-t642 pages=13 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -419,7 +418,7 @@ Il convient de noter que l’essentiel de la fréquentation est concentré sur u
 ##### Indicateur 3.1 : Taux d'insertion professionnelle des diplômés de l'enseignement supérieur Culture (P361)
 
 <!-- tableau id=p015-t183 pages=15 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -434,7 +433,7 @@ Il convient de noter que l’essentiel de la fréquentation est concentré sur u
 ##### Indicateur 4.1 : Part des enfants et adolescents ayant bénéficié d'une action d'éducation artistique et culturelle (P361)
 
 <!-- tableau id=p015-t395 pages=15 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -837,7 +836,7 @@ Pour assurer la mission de protection du patrimoine, le ministère de la Culture
 #### 1.1 – Part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques
 
 <!-- tableau id=p028-t397 pages=28 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -870,7 +869,7 @@ L’indicateur 1.1 « Part des crédits de conservation préventive par rappor
 #### 1.2 – Archéologie préventive : Proportion des dossiers d'aménagement reçus faisant l'objet d'un arrêté de prescription de diagnostic et/ou d'un arrêté de prescription de fouilles préventives
 
 <!-- tableau id=p029-t244 pages=29 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -910,7 +909,7 @@ L’indicateur 1.2 relatif à l’archéologie préventive permet de suivre les
 #### 1.3 – Qualité de la maîtrise d'ouvrage État
 
 <!-- tableau id=p030-t170 pages=30 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -944,7 +943,7 @@ La diffusion et la transmission du savoir relatif aux œuvres patrimoniales cons
 #### 2.1 – Fréquentation des institutions patrimoniales et architecturales
 
 <!-- tableau id=p030-t692 pages=30 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1008,7 +1007,7 @@ Si ce premier sous-indicateur mesure la fréquentation en valeur absolue, il con
 #### 2.2 – Accessibilité des collections au public
 
 <!-- tableau id=p032-t274 pages=32 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1062,7 +1061,7 @@ Parallèlement à la fréquentation physique des sites et des collections, le mi
 #### 2.3 – Taux de satisfaction du public des institutions et des sites patrimoniaux
 
 <!-- tableau id=p033-t170 pages=33 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1098,7 +1097,7 @@ Le ministère de la Culture réaffirme sa volonté d’élargir les sources d’
 #### 3.1 – Effet de levier de la participation financière de l’État dans les travaux de restauration des monuments historiques qui ne lui appartiennent pas
 
 <!-- tableau id=p033-t719 pages=33 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1131,7 +1130,7 @@ S’agissant des travaux de restauration des monuments historiques, il convient 
 #### 3.2 – Taux de ressources propres des institutions patrimoniales et architecturales
 
 <!-- tableau id=p034-t448 pages=34 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1198,10 +1197,8 @@ Les leviers d’action pour y parvenir sont la politique tarifaire dans le respe
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2022 ET 2023
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p036-t263 pages=36 lignes="LFI 2022|PLF 2023" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1221,10 +1218,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 555 899 136 | 247 411 393 | 307 372 669 | 0 | 1 110 683 198 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p036-t505 pages=36 lignes="LFI 2022|PLF 2023" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1247,10 +1242,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 37 -->
 <!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Programme n° 175 Patrimoines 37 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
-
 <!-- tableau id=p037-t226 pages=37 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1276,10 +1269,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 <!-- p. 38 -->
 <!-- entete-page: 38 Patrimoines Programme n° 175 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
-
 <!-- tableau id=p038-t222 pages=38 lignes="LFI 2022|PLF 2023" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1327,10 +1318,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable («nc») en 2023, le montant pris en compte dans le total 2023 correspond au dernier chiffrage connu (montant 2022 ou 2021); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-##### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (12)
-
-<!-- tableau id=p039-t425 pages=39-40 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (12)
+<!-- tableau id=p039-t425 pages=39-40 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (12)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
 | --- | --- | --- | --- | --- |
@@ -1359,10 +1349,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (12)
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p041-t258 pages=41 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1377,10 +1365,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (12)
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-##### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p041-t552 pages=41 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1399,10 +1385,8 @@ TRANSFERTS EN CRÉDITS
 <!-- p. 42 -->
 <!-- entete-page: 42 Patrimoines Programme n° 175 Justification au premier euro PLF 2023 -->
 
-##### TRANSFERTS EN ETPT
-
 <!-- tableau id=p042-t136 pages=42 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -1449,7 +1433,9 @@ La construction du centre de conservation et de ressources (CCR) du Musée des c
 
 Le bâtiment du CCR du MuCEM a été livré le 31 août 2012. Le coût du projet a été revu à la hausse à la suite de la livraison du bâtiment et l’échéancier du PPP a été actualisé afin de prendre en compte les dépenses réellement effectuées. Le versement des loyers a débuté en 2012. Le montant du loyer prend en compte le financement de l’investissement et du dédit (34,7 M€ en AE et 29,9 M€ en CP), des frais financiers (21,9 M€) et du fonctionnement pendant les 25 années du contrat (35,6 M€), soit un coût total de 92,2 M€ à l’issue de celui-ci en 2037.
 
-<!-- tableau id=p043-t436 pages=43 unite="(en millions d'euros)" lignes=AE|CP -->
+<!-- tableau id=p043-t436 pages=43 lignes=AE|CP -->
+- **Unité** : (en millions d'euros)
+
 |  |  | 2020 et années précédentes | 2021 | 2022 | 2023 | 2024 | 2025 et années suivantes | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | AE | 29,90 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 29,90 |
@@ -1471,7 +1457,7 @@ Les coûts du PPP se répartissent comme suit :
 ##### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p043-t711 pages=43-44 -->
-Génération CPER 2015-2020
+- **Titre** : Génération CPER 2015-2020
 
 | Action / Opérateur | Rappel du montant contractualisé | Consommation au 31/12/2022 › Autorisations d'engagement | Consommation au 31/12/2022 › Crédits de paiement | Prévision 2023 › Autorisations d'engagement | Prévision 2023 › Crédits de paiement | 2024 et après › CP sur engagements à couvrir |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1487,7 +1473,7 @@ Génération CPER 2015-2020
 <!-- entete-page: 44 Patrimoines Programme n° 175 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p044-t288 pages=44 -->
-Génération CPER 2021-2027
+- **Titre** : Génération CPER 2021-2027
 
 |  |  | Consommation au 31/12/2022 | Consommation au 31/12/2022 | Prévision 2023 | Prévision 2023 | 2024 et après |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1495,7 +1481,7 @@ Génération CPER 2021-2027
 <!-- /tableau -->
 
 <!-- tableau id=p044-t381 pages=44 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | Génération | CP demandés pour 2023 | CP sur engagements à couvrir après 2023 |
 | --- | --- | --- |
@@ -1530,20 +1516,16 @@ Grand-Est, de la cathédrale Notre-Dame et Saint-Véran de Cavaillon ainsi que l
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2022
-
 <!-- tableau id=p045-t276 pages=45 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2022
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2022
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 (RAP 2021) | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 y.c. travaux de fin de gestion postérieurs au RAP 2021 | AE (LFI + LFR + Décret d’avance) 2022 + Reports 2021 vers 2022 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance) 2022 + Reports 2021 vers 2022 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2022 |
 | --- | --- | --- | --- | --- |
 | 728 443 508 | 0 | 1 127 145 278 | 1 059 150 626 | 777 895 649 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p045-t390 pages=45 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2022 | CP 2023 › CP demandés sur AE antérieures à 2023 CP PLF CP FdC et AdP | CP 2024 › Estimation des CP 2024 sur AE antérieures à 2023 | CP 2025 › Estimation des CP 2025 sur AE antérieures à 2023 | CP au-delà de 2025 › Estimation des CP au-delà de 2025 sur AE antérieures à 2023 |
 | --- | --- | --- | --- | --- |
@@ -1555,10 +1537,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2022
 | Totaux | 1 099 016 198 | 243 853 702 | 147 406 086 | 398 302 861 |
 <!-- /tableau -->
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
-
 <!-- tableau id=p045-t620 pages=45 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
 
 | CP 2023 demandés sur AE nouvelles en 2023 / AE 2023 | CP 2024 sur AE nouvelles en 2023 / AE 2023 | CP 2025 sur AE nouvelles en 2023 / AE 2023 | CP au-delà de 2025 sur AE nouvelles en 2023 / AE 2023 |
 | --- | --- | --- | --- |
@@ -1572,10 +1552,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
 
 #### ACTION (44,2 %)
 
-#### 01 – Monuments Historiques et patrimoine monumental
-
 <!-- tableau id=p046-t213 pages=46 -->
-01 – Monuments Historiques et patrimoine monumental
+- **Titre** : 01 – Monuments Historiques et patrimoine monumental
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1622,10 +1600,8 @@ Une politique de diversification des publics est systématiquement conduite dans
 
 Cette mission d’ouverture à un large public est partagée par le Centre des monuments nationaux (CMN), mais également par les établissements comme Versailles, le Louvre, la Cité de l’architecture et du patrimoine, Fontainebleau, Chambord, ainsi que les services à compétence nationale de Compiègne ou de Pau, qui assurent eux-mêmes l’accueil du public. La Médiathèque de l’architecture et de la photographie (MPP) (intitulé qui a remplacé le 27 mai 2022 celui de « Médiathèque de l’architecture et du patrimoine ») assure quant à elle la collecte, la conservation et la communication au public et aux chercheurs d’une documentation très riche sur les monuments historiques.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p047-t494 pages=47 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1658,10 +1634,8 @@ L’action « Monuments historiques et patrimoine monumental » se divise en d
 
 - les autres crédits du patrimoine monumental qui détaillent essentiellement les moyens de fonctionnement accordés aux dispositifs et aux institutions œuvrant dans le domaine du patrimoine : 84,74 M€ en AE et en CP
 
-##### A) ENTRETIEN ET RESTAURATION DES MONUMENTS HISTORIQUES
-
 <!-- tableau id=p048-t260 pages=48-49 -->
-A) ENTRETIEN ET RESTAURATION DES MONUMENTS HISTORIQUES
+- **Titre** : A) ENTRETIEN ET RESTAURATION DES MONUMENTS HISTORIQUES
 
 | Tableau général des crédits consacrés à l’entretien et à la restauration des monuments historiques Par destination des crédits (en M€) | AE | CP |
 | --- | --- | --- |
@@ -1846,7 +1820,7 @@ Pour de plus amples détails, se reporter au volet « Opérateurs » du PAP.
 - Dépenses de fonctionnement courant : 2,74 M€ en AE en CP
 
 <!-- tableau id=p052-t374 pages=52 -->
-Les crédits de fonctionnement courant regroupent uniquement des crédits centraux et se décomposent ainsi :
+- **Titre** : Les crédits de fonctionnement courant regroupent uniquement des crédits centraux et se décomposent ainsi :
 
 | Destination des crédits | AE = CP |
 | --- | --- |
@@ -1858,7 +1832,7 @@ Les crédits de fonctionnement courant regroupent uniquement des crédits centra
 - Subventions pour charges de service public : 80,14 M€ en AE=CP
 
 <!-- tableau id=p052-t529 pages=52 -->
-Ces crédits correspondent à la subvention de fonctionnement du Centre des monuments nationaux et du château de Versailles selon la décomposition suivante :
+- **Titre** : Ces crédits correspondent à la subvention de fonctionnement du Centre des monuments nationaux et du château de Versailles selon la décomposition suivante :
 
 | Opérateurs | AE = CP |
 | --- | --- |
@@ -1889,10 +1863,8 @@ Les dépenses d’intervention s’élèvent à 1,72 M€ en AE=CP. Elles sont 
 
 #### ACTION (3,2 %)
 
-#### 02 – Architecture et sites patrimoniaux
-
 <!-- tableau id=p053-t383 pages=53 -->
-02 – Architecture et sites patrimoniaux
+- **Titre** : 02 – Architecture et sites patrimoniaux
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1979,10 +1951,8 @@ Le plan national « Action cœur de ville », lancé le 17 avril 2018, est des
 
 Le plan national « petites villes de demain » (PVD) lancé le 1er octobre 2020, vise à améliorer les conditions de vie des habitants des petites communes et des territoires alentour, en accompagnant les collectivités dans des trajectoires dynamiques et respectueuses de l’environnement. Le programme a pour objectif de renforcer les moyens des élus des villes et leurs intercommunalités de moins de 20 000 habitants exerçant des fonctions de centralités pour bâtir et concrétiser les moyens de concrétiser leurs projets de territoire, tout au long de leur mandat, jusqu’à 2026. Parmi les plus de 1600 communes et intercommunalités lauréates du programme, 83 % sont concernées par une protection au titre des abords de monuments historiques, 16 % sont dotés d’un site patrimonial remarquable, et plus de 63 % disposent d’un fort potentiel patrimonial pour une future élaboration d’un SPR. Les Petites villes de demain retenues peuvent bénéficier des crédits de la relance pour le financement de leurs projets qui contribueront aux trois priorités du Plan que sont l’écologie, la compétitivité et la cohésion. Le patrimoine étant une action thématique prioritaire du programme et un levier de développement de la revitalisation des petites villes, le Plan PVD bénéficie de la forte mobilisation du ministère de la Culture, tant au niveau national que déconcentré, de partenaires financeurs, et de l’appui des partenaires patrimoniaux du ministère de la Culture. En particulier, une convention tripartite entre le ministère de la cohésion des territoires et des relations avec les collectivités territoriales, le ministère de la Culture et la Fondation du patrimoine a notamment pour objet l’attribution de 100 labels spécifiques dans les communes PVD.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p056-t510 pages=56 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2052,10 +2022,8 @@ La subvention pour charges d’investissement en faveur de la Cité de l’archi
 
 #### ACTION (34,9 %)
 
-#### 03 – Patrimoine des musées de France
-
 <!-- tableau id=p058-t345 pages=58 -->
-03 – Patrimoine des musées de France
+- **Titre** : 03 – Patrimoine des musées de France
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2121,10 +2089,8 @@ La politique territoriale des musées vise à irriguer les régions de projets c
 <!-- p. 60 -->
 <!-- entete-page: 60 Patrimoines Programme n° 175 Justification au premier euro PLF 2023 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p060-t177 pages=60 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2193,7 +2159,7 @@ Les missions principales de ces opérateurs sont de trois ordres :
 - l’enrichissement des collections publiques.
 
 <!-- tableau id=p061-t482 pages=61 -->
-Les subventions pour charges de service public de ces opérateurs s’élèvent à 182,79 M€ en AE=CP répartis comme suit :
+- **Titre** : Les subventions pour charges de service public de ces opérateurs s’élèvent à 182,79 M€ en AE=CP répartis comme suit :
 
 | M€ › Opérateur | Fonctionnement › AE=CP |
 | --- | --- |
@@ -2226,7 +2192,7 @@ Les établissements suivants bénéficient de mesures nouvelles pour 2023 : le 
 ##### b) Les opérateurs ayant une activité non exclusivement muséale : Centre national d’art et de culture – Georges-Pompidou, les Arts décoratifs et l’EPPPD-CNHI.
 
 <!-- tableau id=p062-t318 pages=62 -->
-Les crédits de fonctionnement pour charges de service public de ces opérateurs s’élèvent à 93,62 M€ en AE=CP et se répartissent comme suit :
+- **Titre** : Les crédits de fonctionnement pour charges de service public de ces opérateurs s’élèvent à 93,62 M€ en AE=CP et se répartissent comme suit :
 
 | M€ › Opérateur | Fonctionnement › AE=CP |
 | --- | --- |
@@ -2239,7 +2205,7 @@ Les crédits de fonctionnement pour charges de service public de ces opérateurs
 ##### c) Les opérateurs non « musées » : Institut national d’histoire de l’art et Réunion des musées nationaux– Grand- Palais
 
 <!-- tableau id=p062-t482 pages=62 -->
-Les crédits de subvention pour charges de service public de ces opérateurs s’élèvent à 26,60 M€ en AE=CP.
+- **Titre** : Les crédits de subvention pour charges de service public de ces opérateurs s’élèvent à 26,60 M€ en AE=CP.
 
 | M€ › Opérateur | Fonctionnement › AE=CP |
 | --- | --- |
@@ -2272,7 +2238,7 @@ Les investissements des services à compétence nationale représentent 11,09 M
 2,20 M€ en AE et 3,40 M€ en CP sont programmés pour le centre de conservation et de réserves du Musée des civilisations de l’Europe et de la Méditerranée (MuCEM). Dédiée au stockage et à l’étude des collections, cette opération fait l’objet d’un partenariat public-privé (PPP) détaillé ci-dessus (« Éléments transversaux au programme », partie « Partenariats public-privé »).
 
 <!-- tableau id=p063-t316 pages=63 -->
-17,92 M€ en AE et 22,52 M€ en CP (dont +4,1 M€ au titre de la hausse des prix) sont destinés aux opérations d’investissement des opérateurs suivants :
+- **Titre** : 17,92 M€ en AE et 22,52 M€ en CP (dont +4,1 M€ au titre de la hausse des prix) sont destinés aux opérations d’investissement des opérateurs suivants :
 
 | M€ › Opérateur | AE | CP |
 | --- | --- | --- |
@@ -2326,10 +2292,8 @@ Par ailleurs, des subventions spécifiques à hauteur de 4,52 M € en AE=CP s
 
 #### ACTION (2,6 %)
 
-#### 04 – Patrimoine archivistique
-
 <!-- tableau id=p064-t488 pages=64 -->
-04 – Patrimoine archivistique
+- **Titre** : 04 – Patrimoine archivistique
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2369,10 +2333,8 @@ Le cadre élaboré pour la période 2020-2024 identifie les priorités suivante
 <!-- p. 66 -->
 <!-- entete-page: 66 Patrimoines Programme n° 175 Justification au premier euro PLF 2023 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p066-t177 pages=66 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2404,7 +2366,7 @@ Les dépenses de fonctionnement courant (crédits centraux), prévues à hauteur
 Ces dépenses comprennent notamment les dépenses de conditionnement des archives servant à garantir la protection des documents contre les dommages causés par le temps et par les manipulations lors de la consultation.
 
 <!-- tableau id=p066-t600 pages=66 -->
-Les dépenses de fonctionnement courant sont réparties de la façon suivante entre ces services :
+- **Titre** : Les dépenses de fonctionnement courant sont réparties de la façon suivante entre ces services :
 
 | Destination des crédits ( M€) | AE | CP |
 | --- | --- | --- |
@@ -2421,7 +2383,7 @@ Ces crédits permettent également de poursuivre la mise en œuvre du projet de 
 <!-- entete-page: PLF 2023 Justification au premier euro Programme n° 175 Patrimoines 67 -->
 
 <!-- tableau id=p067-t152 pages=67 -->
-Les crédits destinés aux charges de fonctionnement courant des AN, ANMT, ANOM et du CNMN sont répartis comme suit :
+- **Titre** : Les crédits destinés aux charges de fonctionnement courant des AN, ANMT, ANOM et du CNMN sont répartis comme suit :
 
 | Destination des crédits (AE=CP) ( M€) | AN › AE | AN › CP | ANMT › AE | ANMT › CP | ANOM › AE | ANOM › CP | CNMN › AE=CP | TOTAL › AE | TOTAL › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2475,10 +2437,8 @@ Ces crédits sont majoritairement des crédits de fonctionnement consacrés à d
 
 #### ACTION (0,9 %)
 
-#### 08 – Acquisition et enrichissement des collections publiques
-
 <!-- tableau id=p068-t178 pages=68 -->
-08 – Acquisition et enrichissement des collections publiques
+- **Titre** : 08 – Acquisition et enrichissement des collections publiques
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2509,10 +2469,8 @@ Afin de conforter l’attractivité des musées de France sur le territoire, le 
 <!-- p. 69 -->
 <!-- entete-page: PLF 2023 Justification au premier euro Programme n° 175 Patrimoines 69 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p069-t190 pages=69 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2557,7 +2515,7 @@ Les crédits centraux et comprennent :
 <!-- entete-page: 70 Patrimoines Programme n° 175 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p070-t128 pages=70 -->
-Récapitulatif des dépenses d’investissement (en M€) – Crédits centraux AE = CP
+- **Titre** : Récapitulatif des dépenses d’investissement (en M€) – Crédits centraux AE = CP
 
 |  |  |  |
 | --- | --- | --- |
@@ -2574,7 +2532,7 @@ Total 2,55
 Les subventions pour charges d’investissement des établissements publics au titre de l’enrichissement des collections s’élèvent à 3,25 M€ en AE=CP et se répartissent de la façon suivante :
 
 <!-- tableau id=p070-t295 pages=70 -->
-Récapitulatif des dépenses d’opérations financières (en M€) - Opérateurs AE=CP
+- **Titre** : Récapitulatif des dépenses d’opérations financières (en M€) - Opérateurs AE=CP
 
 |  |  |  |
 | --- | --- | --- |
@@ -2619,10 +2577,8 @@ Les crédits déconcentrés dédiés aux acquisitions s’élèvent à 1,75 M�
 
 #### ACTION (14,2 %)
 
-#### 09 – Patrimoine archéologique
-
 <!-- tableau id=p071-t161 pages=71 -->
-09 – Patrimoine archéologique
+- **Titre** : 09 – Patrimoine archéologique
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2675,10 +2631,8 @@ Dans ce cadre, les efforts de l’État en matière d’archéologie visent nota
 
 - garantir une gestion de qualité des collections archéologiques, de leur conservation préventive et d’en faciliter les études par la création de centres de conservation et d’études du patrimoine archéologique sur l’ensemble du territoire.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p072-t510 pages=72 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2713,7 +2667,7 @@ Les crédits de l’action 9 « Patrimoine archéologique » se répartissent 
 Ces crédits sont destinés à financer les opérations d’archéologie préventive.
 
 <!-- tableau id=p073-t248 pages=73 -->
-Tableau général des crédits dédiés aux opérations d’archéologie préventive
+- **Titre** : Tableau général des crédits dédiés aux opérations d’archéologie préventive
 
 | - Par nature de crédits (en M€) | AE | CP |
 | --- | --- | --- |
@@ -2785,10 +2739,8 @@ Les crédits d’intervention centraux sont constitués de 0,60 M€ en AE=CP
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p075-t231 pages=75-76 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2883,10 +2835,8 @@ Le montant 2023 des subventions pour charges de service public comprend
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p077-t220 pages=77 -->
-EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2022 › ETPT rémunérés par d’autres programme s (1) | LFI 2022 › ETPT rémunérés par ce programm e (1) | LFI 2022 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2022 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2022 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2022 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2023 › ETPT rémunérés par d’autres programme s (1) | PLF 2023 › ETPT rémunérés par ce programm e (1) | PLF 2023 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2023 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2023 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2023 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2916,10 +2866,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 <!-- p. 78 -->
 <!-- entete-page: 78 Patrimoines Programme n° 175 Justification au premier euro PLF 2023 -->
 
-##### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p078-t140 pages=78 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -2990,10 +2938,9 @@ La convention de mandat de gestion au profit des utilisateurs du palais de Chail
 
 L’année sera enfin marquée par la préparation des JO de 2024, le Trocadéro étant un site de cérémonies.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p080-t494 pages=80 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p080-t494 pages=80 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3014,7 +2961,9 @@ Le niveau de la subvention pour charges d’investissement est en reconduction p
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p081-t167 pages=81 unite="(en ETPT)" -->
+<!-- tableau id=p081-t167 pages=81 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 142 | 133 |
@@ -3065,10 +3014,9 @@ L’établissement poursuivra en 2023 la réalisation d’un plan de restauratio
 
 Le CMN poursuivra également, pour une ouverture prévue en mai 2023, les travaux de restauration du logis royal et du bâtiment du Jeu de Paume du château de Villers-Cotterêts, ainsi que la restauration du clos-couvert des bâtiments des communs, dans le cadre du projet présidentiel de restauration du château et de création en son sein d’une Cité internationale de la langue française.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p082-t628 pages=82 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p082-t628 pages=82 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3105,7 +3053,9 @@ En crédits de paiement, la subvention pour charges d’investissement augmente 
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p083-t450 pages=83 unite="(en ETPT)" -->
+<!-- tableau id=p083-t450 pages=83 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 1 507 | 1 507 |
@@ -3158,10 +3108,9 @@ Faisant suite à l’avis de la commission ministérielle des projets immobilier
 
 Le Centre a lancé en 2021 une procédure de marché de partenariat pour la réalisation, à Massy, du nouveau pôle d’accueil de ses réserves, actuellement hébergées dans des locaux pris à bail situés boulevard Ney, dans le nord de Paris, dont la saturation était imminente. La phase de dialogue compétitif se poursuit actuellement. Si les conditions de sa signature sont réunies, le contrat devrait être finalisé en fin d’année 2022 ou début 2023 avec un lancement des travaux en 2023. L’objectif est celui d’un achèvement des nouvelles réserves et d’une ouverture au public au printemps 2026. La « Fabrique de l’art » accueillera, au sein d’un bâtiment de 25 000 m², des réserves visitables du musée national d’art moderne et du musée national Picasso-Paris ainsi qu’un espace culturel de 2 500 m².
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p085-t264 pages=85 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p085-t264 pages=85 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3179,7 +3128,9 @@ La subvention pour charges d’investissement augmente de 1 000 k€ par rappo
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p085-t579 pages=85 unite="(en ETPT)" -->
+<!-- tableau id=p085-t579 pages=85 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 1 074 | 1 074 |
@@ -3242,10 +3193,9 @@ La crise sanitaire ayant accéléré la transition numérique des établissement
 
 Enfin, dans la continuité de la restitution à la République du Bénin fin 2021, de 26 œuvres issues des collections du musée, constituant une partie du trésor d’Abomey, les travaux et projets de recherche, majoritairement en collaboration avec des professionnels des pays d’origine des œuvres, se poursuivent en 2022 et s’intensifieront encore en 2023 afin de poursuivre les recherches sur la provenance des œuvres. Le musée du Quai Branly-Jacques Chirac continuera de jouer un rôle primordial au niveau national et international dans la recherche scientifique, la formation et plus globalement la coopération culturelle pour les thématiques qu’il aborde.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p087-t572 pages=87 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p087-t572 pages=87 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3271,7 +3221,9 @@ La subvention pour charges d’investissement (285 k€ en AE=CP) est en recond
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p088-t278 pages=88 unite="(en ETPT)" -->
+<!-- tableau id=p088-t278 pages=88 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 250 | 250 |
@@ -3311,10 +3263,9 @@ Le conseil d’administration associe État et collectivités territoriales. Il 
 
 L’année 2023 sera consacrée à la poursuite de l’installation, prévue fin 2022, de la nouvelle concession de service public chargée du stationnement et des transports publics, au développement du site du Mont-Saint-Michel et de son rayonnement culturel, économique, touristique et environnemental et à l’entretien et l’exploitation des infrastructures contribuant au rétablissement du caractère maritime et des ouvrages d’accès au Mont-Saint-Michel, tout en assurant la soutenabilité du modèle économique de l’EPIC. En lien avec le Centre des monuments nationaux, l’établissement proposera une programmation culturelle pour le millénaire de l’abbatiale.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p089-t450 pages=89 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p089-t450 pages=89 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3333,7 +3284,9 @@ En 2023, l’État continuera de contribuer au financement de l’EPIC du Mont-S
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p090-t167 pages=90 unite="(en ETPT)" -->
+<!-- tableau id=p090-t167 pages=90 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 4 | 6 |
@@ -3403,10 +3356,9 @@ L’établissement poursuivra également la mise en œuvre sa politique relative
 
 Enfin, l’EPPPD poursuivra, en concertation avec ses tutelles, l’élaboration de son plan pluriannuel d’investissement permettant la mise en œuvre des opérations de restauration et de mise aux normes du bâtiment.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p092-t230 pages=92 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p092-t230 pages=92 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3429,7 +3381,9 @@ La subvention pour charges d’investissement versée par le programme 175 augme
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p092-t607 pages=92 unite="(en ETPT)" -->
+<!-- tableau id=p092-t607 pages=92 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 75 | 76 |
@@ -3485,10 +3439,9 @@ L’année 2023 devrait également voir la poursuite d’actions de valorisation
 
 Enfin, la cathédrale et ses environs fédérant de nombreux acteurs (clergé affectataire, Centre des monuments nationaux, préfecture de région-DRAC, ville de Paris, association de riverains), il revient à l’EP-RNDP de renforcer, en liaison avec le ministère de la culture, la concertation avec ces différents partenaires pour assurer le succès des projets qu’il développe.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p094-t242 pages=94 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p094-t242 pages=94 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3505,7 +3458,9 @@ Au total, à fin 2021, l’établissement s’est vu verser 120,9 M€ au titre
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p094-t597 pages=94 unite="(en ETPT)" -->
+<!-- tableau id=p094-t597 pages=94 -->
+- **Unité** : (en ETPT)
+
 | Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | LFI 2022 (1) › 39 39 | PLF 2023 › 39 39 |
 | --- | --- | --- |
 | Autres emplois en fonction dans l’opérateur : | 1 | 1 |
@@ -3564,10 +3519,9 @@ Les travaux de mise en sécurité du reste du corps central du château (centre 
 
 L’année 2023 devrait également voir la poursuite de plusieurs opérations de restauration financées par des mécènes (restauration du salon de l’Œil-de-bœuf, restauration du Buffet d’eau du Grand Trianon) ou par l’État et les collectivités territoriales avec l’achèvement de la restauration du clos et du couvert des ailes de la Grande Écurie en accompagnement de l’installation du Campus d’excellence, en partenariat avec l’Académie de Versailles.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p096-t370 pages=96 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p096-t370 pages=96 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3592,7 +3546,9 @@ La subvention pour charges d’investissement augmente de 1 596 k€ en AE=CP 
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p097-t167 pages=97 unite="(en ETPT)" -->
+<!-- tableau id=p097-t167 pages=97 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 1 022 | 1 022 |
@@ -3638,10 +3594,9 @@ L’établissement continuera, parallèlement, à maîtriser ses dépenses de fo
 
 L’établissement poursuivra la mise en œuvre de la phase 2 du schéma directeur de rénovation du château qui comprend l’achèvement de la mise en sécurité du château, le lancement du chantier des réserves, ainsi qu’un programme de rénovation des jardins et du parc.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p098-t450 pages=98 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p098-t450 pages=98 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3666,7 +3621,9 @@ La subvention pour charges d’investissement diminue de 33 877 k€ en autori
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p099-t167 pages=99 unite="(en ETPT)" -->
+<!-- tableau id=p099-t167 pages=99 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 17 | 6 |
@@ -3729,10 +3686,9 @@ Les enjeux de l’année 2023 seront les suivants :
 
 - poursuivre la mise en œuvre des engagements actés par l’Autorité de la concurrence dans sa décision n° 17-D-09 du 1er juin 2017.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p100-t550 pages=100 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p100-t550 pages=100 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3764,7 +3720,9 @@ La subvention pour charges de service public aux fins de recherche (489 k€) e
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p101-t332 pages=101 unite="(en ETPT)" -->
+<!-- tableau id=p101-t332 pages=101 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 2 035 | 2 020 |
@@ -3829,10 +3787,9 @@ L’année 2023 sera aussi l’occasion de poursuivre les nombreux projets de re
 
 Le MuCEM poursuivra cette année encore son ambitieuse politique d’acquisitions, permettant notamment de compléter les collections nationales, notamment par le biais des travaux de recherche spécifiques, dits les enquêtes-collectes, réalisées directement en lien avec des artistes ou leurs ayants-droit.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p103-t322 pages=103 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p103-t322 pages=103 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3850,7 +3807,9 @@ La subvention pour charges d’investissement (381 k€ en AE=CP) est en recond
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p103-t625 pages=103 unite="(en ETPT)" -->
+<!-- tableau id=p103-t625 pages=103 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 80 | 81 |
@@ -3906,10 +3865,9 @@ L’effet de la crise sanitaire sur la fréquentation des deux musées a été p
 
 En matière d’investissement, l’EPMO-VGE poursuivra la préparation des travaux d’aménagement du centre de ressources et de recherche au sein de l’hôtel de Mailly-Nesle. En outre, il fera mettre à jour le diagnostic et le calendrier des opérations qui devront intervenir sur le clos et couvert du musée d’Orsay dans les dix prochaines années.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p105-t379 pages=105 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p105-t379 pages=105 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3936,7 +3894,9 @@ Une subvention pour charges d’investissement est créée en PLF 2023, à haute
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p106-t167 pages=106 unite="(en ETPT)" -->
+<!-- tableau id=p106-t167 pages=106 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 674 | 691 |
@@ -3983,10 +3943,9 @@ Le développement de la fréquentation des musées sera poursuivi au moyen d’u
 
 L’association mènera par ailleurs trois projets d’investissement muséographiques en faveur du musée des arts décoratifs : le réaménagement du cabinet d’arts graphiques, la réorganisation des réserves externes et la révision du parcours de visite. Le musée Nissim de Camondo fera en outre l’objet de travaux de mise aux normes.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p107-t334 pages=107 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p107-t334 pages=107 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4004,7 +3963,9 @@ La subvention pour charges d’investissement (1 155 k€ en AE=CP) est en rec
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p107-t637 pages=107 unite="(en ETPT)" -->
+<!-- tableau id=p107-t637 pages=107 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 306 | 263 |
@@ -4055,10 +4016,9 @@ Le Louvre poursuivra les travaux préalables à la création du département des
 
 Le Louvre poursuivra la rénovation du palais sur le plan technique (mise aux normes de sécurité des équipements, etc.), ainsi que les travaux d’entretien du jardin des Tuileries. Le Hall Napoléon fera l’objet de travaux à partir de la fin du mois de janvier 2023 jusqu’au début de l’automne 2024.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p109-t216 pages=109 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p109-t216 pages=109 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4082,7 +4042,9 @@ La subvention pour charges d’investissement augmente de 2 000 k€ par rappo
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p109-t573 pages=109 unite="(en ETPT)" -->
+<!-- tableau id=p109-t573 pages=109 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 2 029 | 2 024 |
@@ -4130,10 +4092,9 @@ Le Musée Guimet maintiendra en 2023 ses efforts en matière de programmation cu
 
 Le musée continuera à renforcer son rôle de tête de réseau en tant que Grand département patrimonial en consolidant un réseau actif de musées-partenaires au niveau national et international.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p110-t674 pages=110 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p110-t674 pages=110 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4158,7 +4119,9 @@ La subvention pour charges d’investissement augmente de 142 k€ par rapport 
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p111-t332 pages=111 unite="(en ETPT)" -->
+<!-- tableau id=p111-t332 pages=111 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 50 | 49 |
@@ -4201,10 +4164,9 @@ L’établissement inaugurera une exposition sur le thème du Moyen-Age au musé
 
 L’établissement souhaite par ailleurs lancer en 2023 deux projets visant le retour à l’état d’origine du musée Gustave Moreau : le remplacement des verrières des grands ateliers et la restauration de la collection de dessins.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p112-t360 pages=112 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p112-t360 pages=112 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4222,7 +4184,9 @@ La subvention pour charges d’investissement (50 k€ en AE=CP) est en recondu
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p112-t649 pages=112 unite="(en ETPT)" -->
+<!-- tableau id=p112-t649 pages=112 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 5 | 5 |
@@ -4278,10 +4242,9 @@ Les expositions prévues dans le cadre de la Célébration Picasso aborderont di
 
 Afin d’assurer son équilibre financier, l’établissement poursuivra en 2023 sa politique de maîtrise des dépenses et de développement de ses recettes, notamment par le développement de sa politique de mécénat.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p114-t432 pages=114 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p114-t432 pages=114 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4306,7 +4269,9 @@ La subvention pour charges d’investissement augmente de 76 k€ par rapport 
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p115-t167 pages=115 unite="(en ETPT)" -->
+<!-- tableau id=p115-t167 pages=115 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 57 | 64 |
@@ -4371,10 +4336,9 @@ La Rmn-GP poursuivra par ailleurs la programmation d’expositions au musée du 
 
 L’établissement poursuivra en 2023 sa politique de maîtrise des dépenses et de développement de ses recettes. Il continuera le déploiement du plan d’actions relatif aux librairie-boutiques.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p116-t690 pages=116-117 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p116-t690 pages=116-117 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4400,7 +4364,9 @@ La subvention pour charges d’investissement augmente de 1 M€ en autorisatio
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p117-t467 pages=117 unite="(en ETPT)" -->
+<!-- tableau id=p117-t467 pages=117 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 962 | 961 |
@@ -4553,7 +4519,7 @@ Le ministère de la Culture favorise la création et la production d’œuvres e
 #### 1.1 – Place de la création dans la programmation des structures de production subventionnées
 
 <!-- tableau id=p123-t360 pages=123 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4592,7 +4558,7 @@ Les indicateurs présentés mesurent l’équilibre financier des principaux op�
 #### 2.1 – Équilibre financier des opérateurs
 
 <!-- tableau id=p124-t296 pages=124 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4640,7 +4606,7 @@ La cible 2022 supérieure à 35 % qui avait été fixée dans le PAP 2022 n’a
 #### 2.2 – Promotion de l'emploi artistique
 
 <!-- tableau id=p125-t282 pages=125 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4688,7 +4654,7 @@ Le ministère de la Culture entend développer la fréquentation des lieux cultu
 #### 3.1 – Fréquentation des lieux subventionnés
 
 <!-- tableau id=p126-t342 pages=126 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4758,7 +4724,7 @@ La France est aujourd’hui bien équipée en lieux de diffusion. En partenariat
 #### 4.1 – Effort de diffusion territoriale
 
 <!-- tableau id=p128-t194 pages=128 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4804,7 +4770,7 @@ Le second sous-indicateur mesure et évalue la capacité des FRAC à remplir deu
 #### 4.2 – Intensité de représentation et de diffusion des spectacles
 
 <!-- tableau id=p129-t200 pages=129 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4842,10 +4808,8 @@ La cible 2022 est fixée à 2,8 représentations par spectacle, jusqu’à prév
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2022 ET 2023
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p130-t263 pages=130 lignes="LFI 2022|PLF 2023" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4859,10 +4823,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 313 324 584 | 86 637 891 | 611 026 247 | 0 | 1 010 988 722 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p130-t441 pages=130 lignes="LFI 2022|PLF 2023" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4879,10 +4841,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 131 -->
 <!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Programme n° 131 Création 131 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
-
 <!-- tableau id=p131-t226 pages=131 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -4908,10 +4868,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 <!-- p. 132 -->
 <!-- entete-page: 132 Création Programme n° 131 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
-
 <!-- tableau id=p132-t222 pages=132 lignes="LFI 2022|PLF 2023" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -4958,10 +4916,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable («nc») en 2023, le montant pris en compte dans le total 2023 correspond au dernier chiffrage connu (montant 2022 ou 2021); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-##### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (12)
-
-<!-- tableau id=p133-t425 pages=133-134 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (12)
+<!-- tableau id=p133-t425 pages=133-134 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (12)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
 | --- | --- | --- | --- | --- |
@@ -4986,10 +4943,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (12)
 <!-- p. 135 -->
 <!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Programme n° 131 Création 135 -->
 
-##### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
-
-<!-- tableau id=p135-t179 pages=135 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
+<!-- tableau id=p135-t179 pages=135 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
 | --- | --- | --- | --- | --- |
@@ -5007,10 +4963,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p136-t258 pages=136 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5022,10 +4976,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-##### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p136-t520 pages=136 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5034,10 +4986,8 @@ TRANSFERTS EN CRÉDITS
 | Transferts sortants |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
-##### TRANSFERTS EN ETPT
-
 <!-- tableau id=p136-t656 pages=136 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -5056,7 +5006,7 @@ Le solde des transferts concernant le programme 131 « Création » s’élèv
 ##### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p137-t248 pages=137 -->
-Génération CPER 2015-2020
+- **Titre** : Génération CPER 2015-2020
 
 | Action / Opérateur | Rappel du montant contractualisé | Consommation au 31/12/2022 › Autorisations d'engagement | Consommation au 31/12/2022 › Crédits de paiement | Prévision 2023 › Autorisations d'engagement | Prévision 2023 › Crédits de paiement | 2024 et après › CP sur engagements à couvrir |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5066,7 +5016,7 @@ Génération CPER 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p137-t417 pages=137 -->
-Génération CPER 2021-2027
+- **Titre** : Génération CPER 2021-2027
 
 |  |  | Consommation au 31/12/2022 | Consommation au 31/12/2022 | Prévision 2023 | Prévision 2023 | 2024 et après |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5074,7 +5024,7 @@ Génération CPER 2021-2027
 <!-- /tableau -->
 
 <!-- tableau id=p137-t511 pages=137 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | Génération | CP demandés pour 2023 | CP sur engagements à couvrir après 2023 |
 | --- | --- | --- |
@@ -5108,7 +5058,7 @@ Les prévisions correspondent aux montants contractualisés à ce jour.
 ##### CONTRAT DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
 <!-- tableau id=p138-t467 pages=138 -->
-Contrat de convergence et de transformation 2019-2022
+- **Titre** : Contrat de convergence et de transformation 2019-2022
 
 | Action / Opérateur | Rappel du montant contractualisé | Consommation au 31/12/2022 › Autorisations d'engagement | Consommation au 31/12/2022 › Crédits de paiement | Prévision 2023 › Autorisations d'engagement | Prévision 2023 › Crédits de paiement | 2024 et après › CP sur engagements à couvrir |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5129,20 +5079,16 @@ Sur l’action 01  : 0,09 M€ en CP sont prévus pour la restauration des sal
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2022
-
 <!-- tableau id=p139-t194 pages=139 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2022
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2022
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 (RAP 2021) | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 y.c. travaux de fin de gestion postérieurs au RAP 2021 | AE (LFI + LFR + Décret d’avance) 2022 + Reports 2021 vers 2022 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance) 2022 + Reports 2021 vers 2022 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2022 |
 | --- | --- | --- | --- | --- |
 | 175 207 561 | 0 | 928 363 059 | 924 346 852 | 179 223 768 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p139-t308 pages=139 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2022 | CP 2023 › CP demandés sur AE antérieures à 2023 CP PLF CP FdC et AdP | CP 2024 › Estimation des CP 2024 sur AE antérieures à 2023 | CP 2025 › Estimation des CP 2025 sur AE antérieures à 2023 | CP au-delà de 2025 › Estimation des CP au-delà de 2025 sur AE antérieures à 2023 |
 | --- | --- | --- | --- | --- |
@@ -5154,10 +5100,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2022
 | Totaux | 1 006 161 609 | 81 961 430 | 58 110 324 | 43 979 127 |
 <!-- /tableau -->
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
-
 <!-- tableau id=p139-t538 pages=139 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
 
 | CP 2023 demandés sur AE nouvelles en 2023 / AE 2023 | CP 2024 sur AE nouvelles en 2023 / AE 2023 | CP 2025 sur AE nouvelles en 2023 / AE 2023 | CP au-delà de 2025 sur AE nouvelles en 2023 / AE 2023 |
 | --- | --- | --- | --- |
@@ -5171,10 +5115,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
 
 #### ACTION (80,9 %)
 
-#### 01 – Soutien à la création, à la production et à la diffusion du spectacle vivant
-
 <!-- tableau id=p140-t213 pages=140 -->
-01 – Soutien à la création, à la production et à la diffusion du spectacle vivant
+- **Titre** : 01 – Soutien à la création, à la production et à la diffusion du spectacle vivant
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -5199,10 +5141,8 @@ Le ministère intervient également dans le champ du spectacle vivant par l’ad
 <!-- p. 141 -->
 <!-- entete-page: PLF 2023 Justification au premier euro Programme n° 131 Création 141 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p141-t156 pages=141 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5485,10 +5425,8 @@ Les subventions en investissement versées aux opérateurs précédemment en dot
 
 #### ACTION (12,9 %)
 
-#### 02 – Soutien à la création, à la production et à la diffusion des arts visuels
-
 <!-- tableau id=p151-t504 pages=151 -->
-02 – Soutien à la création, à la production et à la diffusion des arts visuels
+- **Titre** : 02 – Soutien à la création, à la production et à la diffusion des arts visuels
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -5515,10 +5453,8 @@ Le soutien aux lieux de production ainsi que les aides attribuées par le CNAP e
 
 Le soutien aux entreprises de la création (métiers d’art, arts appliqués, design, mode, etc.) constitue un axe fort et un atout essentiel pour l’économie de notre pays. Ces savoir-faire, favorisés par les politiques publiques de formation à la création et à la restauration et par l’environnement riche de musées et de centres d’art, participent de façon décisive à la création d’emplois et à l’exportation. Le Mobilier national et la Cité de la céramique – Sèvres et Limoges constituent des institutions de référence dans le domaine des métiers d’art de la création.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p152-t518 pages=152 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5735,10 +5671,8 @@ Les subventions en investissement versées aux opérateurs précédemment en dot
 
 #### ACTION (6,2 %)
 
-#### 06 – Soutien à l'emploi et structurations des professions
-
 <!-- tableau id=p159-t642 pages=159 -->
-06 – Soutien à l'emploi et structurations des professions
+- **Titre** : 06 – Soutien à l'emploi et structurations des professions
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -5782,10 +5716,8 @@ Enfin, les aides aux organisations professionnelles d’employeurs et syndicales
 <!-- p. 161 -->
 <!-- entete-page: PLF 2023 Justification au premier euro Programme n° 131 Création 161 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p161-t156 pages=161 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5906,10 +5838,8 @@ Les crédits demandés correspondent au montant de la compensation estimée en 2
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p164-t222 pages=164-165 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5982,10 +5912,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p165-t558 pages=165-166 -->
-EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2022 › ETPT rémunérés par d’autres programme s (1) | LFI 2022 › ETPT rémunérés par ce programm e (1) | LFI 2022 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2022 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2022 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2022 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2023 › ETPT rémunérés par d’autres programme s (1) | PLF 2023 › ETPT rémunérés par ce programm e (1) | PLF 2023 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2023 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2023 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2023 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6012,10 +5940,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
-##### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p166-t365 pages=166 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -6066,10 +5992,9 @@ Enfin, l’année 2023 devrait permettre de lancer le chantier de restauration d
 <!-- p. 168 -->
 <!-- entete-page: 168 Création Programme n° 131 Opérateurs PLF 2023 -->
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p168-t150 pages=168 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p168-t150 pages=168 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -6097,7 +6022,9 @@ Les subventions pour charges d’investissement sont quant à elles reconduites 
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p168-t596 pages=168 unite="(en ETPT)" -->
+<!-- tableau id=p168-t596 pages=168 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 47 | 47 |
@@ -6139,10 +6066,9 @@ L’établissement poursuivra par ailleurs le développement de sa stratégie nu
 
 Afin de poursuivre les travaux de rénovation de son bâtiment, le théâtre a noué des partenariats avec des structures franciliennes et une structure en région, ce qui permettra la diffusion de spectacles « hors les murs » lors de la fermeture de la salle Jean Vilar. Cela aura un impact sur les ressources propres (recettes de billetterie) de l’établissement. L’équipement restera néanmoins ouvert sur toute la durée des travaux (salle Gémier, studio Béjart et Grand foyer) et disposera, à terme, d’un outil de travail modernisé et exemplaire pour l’accueil les artistes.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p169-t678 pages=169 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p169-t678 pages=169 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -6163,7 +6089,9 @@ La subvention pour charges d’investissement est quant à elle reconduite à ha
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p170-t266 pages=170 unite="(en ETPT)" -->
+<!-- tableau id=p170-t266 pages=170 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 141 | 137 |
@@ -6207,10 +6135,9 @@ Son action de soutien vis-à-vis du secteur professionnel aboutira à différent
 
 Enfin, des programmes artistiques et éducatifs viendront médiatiser et enrichir les actions du Cnap avec notamment des webinaires professionnels avec artistes, pour les galeries d’art, les éditeurs et les maisons de production (ressource professionnelle), la conception d’une web-application à destination des collectivités territoriales, sur le territoire national, pour valoriser leurs collections d’art contemporain dans l’espace public.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p171-t508 pages=171 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p171-t508 pages=171 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -6235,7 +6162,9 @@ La subvention pour charges d’investissement est quant à elle reconduite à ha
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p172-t167 pages=172 unite="(en ETPT)" -->
+<!-- tableau id=p172-t167 pages=172 -->
+- **Unité** : (en ETPT)
+
 | Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | LFI 2022 (1) › 20 20 | PLF 2023 › 20 20 |
 | --- | --- | --- |
 | Autres emplois en fonction dans l’opérateur : | 51 | 57 |
@@ -6287,10 +6216,9 @@ L’établissement nécessite des travaux de restauration et de rénovation éne
 
 Par ailleurs, l’antenne de Lyon (deux studios) fera l’objet d’une réflexion pour la faire évoluer au regard de ses activités et de son écosystème régional.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p173-t448 pages=173 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p173-t448 pages=173 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -6311,7 +6239,9 @@ La subvention pour charges d’investissement est quant à elle reconduite à ha
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p174-t167 pages=174 unite="(en ETPT)" -->
+<!-- tableau id=p174-t167 pages=174 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 100 | 99 |
@@ -6357,10 +6287,9 @@ Dans le cadre de sa mission d’initiation et de sensibilisation du public scola
 
 Enfin, le théâtre poursuivra en 2023 les importants chantiers immobiliers (hors Cité du théâtre) déjà engagés en 2021 et 2022, dont notamment la rénovation énergétique des ateliers et du site Richelieu.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p175-t444 pages=175 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p175-t444 pages=175 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -6381,7 +6310,9 @@ La subvention pour charges d’investissement s’établit quant à elle à 556�
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p176-t167 pages=176 unite="(en ETPT)" -->
+<!-- tableau id=p176-t167 pages=176 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 399 | 399 |
@@ -6429,10 +6360,9 @@ L’ensemble continuera d’assurer sa présence en milieu scolaire : une nouve
 
 Enfin, il est à noter que la saison 2022-2023 sera marquée par la création d’un cursus «  Artist Diploma Création interprétation » au Conservatoire national supérieur de musique et de danse de Paris, auquel l’EIC contribuera significativement. Cette action vient en complément des actions pédagogiques menées avec Manifeste et la Julliard School of New York.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p177-t318 pages=177 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p177-t318 pages=177 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -6448,7 +6378,9 @@ Le montant de la subvention pour charges de service public s’élève à 4 070
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p177-t581 pages=177 unite="(en ETPT)" -->
+<!-- tableau id=p177-t581 pages=177 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 48 | 46 |
@@ -6489,10 +6421,9 @@ En 2023, en matière d’investissement, les études relatives aux réserves de 
 <!-- p. 179 -->
 <!-- entete-page: PLF 2023 Opérateurs Programme n° 131 Création 179 -->
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p179-t150 pages=179 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p179-t150 pages=179 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -6514,7 +6445,9 @@ La subvention pour charges d’investissement est quant à elle reconduite à ha
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p179-t481 pages=179 unite="(en ETPT)" -->
+<!-- tableau id=p179-t481 pages=179 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 55 | 45 |
@@ -6564,10 +6497,9 @@ Démos, dispositif d’éducation musicale et orchestrale à vocation sociale, s
 <!-- p. 181 -->
 <!-- entete-page: PLF 2023 Opérateurs Programme n° 131 Création 181 -->
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p181-t150 pages=181 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p181-t150 pages=181 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -6585,7 +6517,9 @@ La subvention pour charges d’investissement est quant à elle reconduite à ha
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p181-t441 pages=181 unite="(en ETPT)" -->
+<!-- tableau id=p181-t441 pages=181 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 481 | 489 |
@@ -6629,10 +6563,9 @@ En matière d’investissement, l’EPPGHV porte un vaste plan pluriannuel avec
 
 Concernant les Micro-Folies, la sécurisation des moyens nécessaires à la structuration et l’animation de ce programme dans la durée constitue à nouveau un enjeu majeur pour 2023.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p182-t678 pages=182 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p182-t678 pages=182 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -6653,7 +6586,9 @@ La subvention pour charges d’investissement s’établit quant à elle à 5 0
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p183-t304 pages=183 unite="(en ETPT)" -->
+<!-- tableau id=p183-t304 pages=183 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 206 | 206 |
@@ -6709,10 +6644,9 @@ Conformément au décret n° 2021-1890 du 29 décembre 2021 portant création d
 
 D’un point de vue bâtimentaire, il est à noter qu’un nouveau schéma directeur immobilier (SDI) est en cours de finalisation et que la manufacture de tapis de Lodève verra débuter le chantier de rénovation de ses façades.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p184-t668 pages=184 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p184-t668 pages=184 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -6743,7 +6677,9 @@ La subvention pour charges d’investissement s’élève quant à elle à 2 41
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p185-t370 pages=185 unite="(en ETPT)" -->
+<!-- tableau id=p185-t370 pages=185 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 10 | 348 |
@@ -6794,10 +6730,9 @@ Pour le volet transmission, la Maîtrise populaire de l’Opéra-Comique poursui
 
 En 2023, l’Opéra-Comique finalisera la refonte de la grille de rémunérations et poursuivra l’examen de son organisation des ressources humaines à la suite de l’arrivée d’une administratrice et dans le cadre des travaux initiés en 2021 et 2022 avec la tutelle.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p186-t658 pages=186 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p186-t658 pages=186 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -6818,7 +6753,9 @@ La subvention pour charges d’investissement s’établit quant à elle à 400�
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p187-t278 pages=187 unite="(en ETPT)" -->
+<!-- tableau id=p187-t278 pages=187 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 92 | 92 |
@@ -6872,10 +6809,9 @@ La création contemporaine occupera une place de choix dans la saison de ballets
 
 Grâce à « L’Opéra chez soi », la programmation dans les cinémas, sur les tablettes ou en plein air, l’Opéra national de Paris s’invitera par ailleurs dans toutes les régions de France et à l’international, permettant de toucher de nouveaux publics.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p188-t566 pages=188 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p188-t566 pages=188 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -6896,7 +6832,9 @@ La subvention pour charges d’investissement est quant à elle reconduite à ha
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p189-t167 pages=189 unite="(en ETPT)" -->
+<!-- tableau id=p189-t167 pages=189 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 1 580 | 1 499 |
@@ -6942,10 +6880,9 @@ Par ailleurs, la Colline devrait poursuivre ses actions en faveur de la jeunesse
 
 Enfin, la Colline devrait, conformément à son schéma pluriannuel de stratégie immobilière 2021-2025, connaître d’importants chantiers de rénovation, d’aménagement et d’optimisation des espaces de son site principal, dans la continuité des études lancées en 2022.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p190-t346 pages=190 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p190-t346 pages=190 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -6963,7 +6900,9 @@ La subvention pour charges d’investissement est quant à elle reconduite à ha
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p190-t637 pages=190 unite="(en ETPT)" -->
+<!-- tableau id=p190-t637 pages=190 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 105 | 95 |
@@ -7012,10 +6951,9 @@ En matière d’éducation artistique et culturelle, l’Odéon entend poursuivr
 
 Enfin, l’Odéon porte un vaste plan pluriannuel d’investissements (hors Cité du théâtre) avec la poursuite des travaux d’accessibilité, le remplacement des fenêtres de l’Odéon, la remise aux normes énergétiques des ateliers Berthier, ainsi que la poursuite des investissements scéno-techniques à Berthier, pour un coût évalué à 2,7  M€ en 2023 et 2,1 M€ en 2024.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p192-t242 pages=192 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p192-t242 pages=192 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -7033,7 +6971,9 @@ La subvention pour charges d’investissement est quant à elle reconduite à ha
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p192-t533 pages=192 unite="(en ETPT)" -->
+<!-- tableau id=p192-t533 pages=192 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 136 | 131 |
@@ -7082,10 +7022,9 @@ L’indisponibilité des salles Gignoux et Koltès à partir de mi-avril et jusq
 
 Le TNS sera amené à poursuivre la mise en œuvre de son projet de réhabilitation des locaux de l’ancien Palais de la Diète, qui doit permettre au TNS de répondre à la fois à la problématique du manque d’espace pour l’école, mais également de conforter et déployer de nouvelles activités, en lien avec des partenaires publics et privés.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p194-t230 pages=194 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p194-t230 pages=194 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -7103,7 +7042,9 @@ La subvention pour charges d’investissement est quant à elle reconduite à ha
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p194-t521 pages=194 unite="(en ETPT)" -->
+<!-- tableau id=p194-t521 pages=194 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 122 | 97 |
@@ -7315,7 +7256,7 @@ Selon l’enquête 2022 sur l’insertion des diplômés 2018 de l’ESC, l’in
 #### 1.1 – Taux d'insertion professionnelle des diplômés de l'enseignement supérieur Culture
 
 <!-- tableau id=p201-t584 pages=201 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7382,7 +7323,7 @@ Les actions d'EAC soutenues par le ministère bénéficient à un nombre croissa
 #### 2.1 – Taux d’inscription au pass Culture
 
 <!-- tableau id=p203-t190 pages=203 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7405,7 +7346,7 @@ Désormais, le pass Culture doit confirmer cette notoriété et maintenir ce for
 #### 2.2 – Part des enfants et adolescents ayant bénéficié d'une action d'éducation artistique et culturelle
 
 <!-- tableau id=p203-t622 pages=203 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7432,7 +7373,7 @@ Le déploiement de la part collective du pass Culture dans les classe de 4 e et 
 #### 2.3 – Mesure de l'effort en faveur des territoires prioritaires (% des crédits)
 
 <!-- tableau id=p204-t388 pages=204 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7485,7 +7426,7 @@ Universcience accueille, sur ses deux sites, une part très importante de jeune 
 #### 3.1 – Évolution du nombre annuel de visiteurs physiques d'Universcience, opérateur de la culture scientifique et technique
 
 <!-- tableau id=p205-t419 pages=205 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7507,7 +7448,7 @@ La crise sanitaire a eu en 2020 et 2021 un impact marqué sur la fréquentation 
 #### 3.2 – Taux de satisfaction des visiteurs d'Universcience
 
 <!-- tableau id=p205-t749 pages=205 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7538,7 +7479,7 @@ Le ministère de la Culture encourage ses opérateurs à améliorer le taux de l
 #### 4.1 – Part des ressources propres d'Universcience, opérateur de la culture scientifique et technique
 
 <!-- tableau id=p206-t528 pages=206 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7568,10 +7509,8 @@ En cohérence avec les prévisions retenues en matière d’activité et de fré
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2022 ET 2023
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p207-t263 pages=207 lignes="LFI 2022|PLF 2023" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7587,10 +7526,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 258 327 547 | 35 325 299 | 507 026 154 | 0 | 800 679 000 | 2 730 000 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p207-t470 pages=207 lignes="LFI 2022|PLF 2023" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7609,10 +7546,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 208 -->
 <!-- entete-page: 208 Transmission des savoirs et démocratisation de la culture Programme n° 361 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
-
 <!-- tableau id=p208-t226 pages=208 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -7638,10 +7573,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 <!-- p. 209 -->
 <!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Transmission des savoirs et démocratisation de la culture Programme n° 361 209 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
-
 <!-- tableau id=p209-t222 pages=209 lignes="LFI 2022|PLF 2023" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -7679,10 +7612,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p210-t258 pages=210 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7695,10 +7626,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-##### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p210-t541 pages=210 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7714,10 +7643,8 @@ TRANSFERTS EN CRÉDITS
 <!-- p. 211 -->
 <!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Justification au premier euro Programme n° 361 211 -->
 
-##### TRANSFERTS EN ETPT
-
 <!-- tableau id=p211-t136 pages=211 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -7753,7 +7680,7 @@ Le solde des transferts sortants du programme concerne :
 ##### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p212-t259 pages=212 -->
-Génération CPER 2015-2020
+- **Titre** : Génération CPER 2015-2020
 
 | Action / Opérateur | Rappel du montant contractualisé | Consommation au 31/12/2022 › Autorisations d'engagement | Consommation au 31/12/2022 › Crédits de paiement | Prévision 2023 › Autorisations d'engagement | Prévision 2023 › Crédits de paiement | 2024 et après › CP sur engagements à couvrir |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7764,7 +7691,7 @@ Génération CPER 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p212-t441 pages=212 -->
-Génération CPER 2021-2027
+- **Titre** : Génération CPER 2021-2027
 
 | Action / Opérateur | Rappel du montant contractualisé | Consommation au 31/12/2022 › Autorisations d'engagement | Consommation au 31/12/2022 › Crédits de paiement | Prévision 2023 › Autorisations d'engagement | Prévision 2023 › Crédits de paiement | 2024 et après › CP sur engagements à couvrir |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7773,7 +7700,7 @@ Génération CPER 2021-2027
 <!-- /tableau -->
 
 <!-- tableau id=p212-t580 pages=212 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | Génération | CP demandés pour 2023 | CP sur engagements à couvrir après 2023 |
 | --- | --- | --- |
@@ -7790,7 +7717,7 @@ En 2023, plusieurs opérations initiées au titre de la génération de contrats
 ##### CONTRAT DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
 <!-- tableau id=p213-t168 pages=213 -->
-Contrat de convergence et de transformation 2019-2022
+- **Titre** : Contrat de convergence et de transformation 2019-2022
 
 | Action / Opérateur | Rappel du montant contractualisé | Consommation au 31/12/2022 › Autorisations d'engagement | Consommation au 31/12/2022 › Crédits de paiement | Prévision 2023 › Autorisations d'engagement | Prévision 2023 › Crédits de paiement | 2024 et après › CP sur engagements à couvrir |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7806,20 +7733,16 @@ Contrat de convergence et de transformation 2019-2022
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2022
-
 <!-- tableau id=p214-t214 pages=214 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2022
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2022
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 (RAP 2021) | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 y.c. travaux de fin de gestion postérieurs au RAP 2021 | AE (LFI + LFR + Décret d’avance) 2022 + Reports 2021 vers 2022 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance) 2022 + Reports 2021 vers 2022 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2022 |
 | --- | --- | --- | --- | --- |
 | 75 343 120 | 0 | 765 296 678 | 752 278 526 | 88 361 272 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p214-t329 pages=214 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2022 | CP 2023 › CP demandés sur AE antérieures à 2023 CP PLF CP FdC et AdP | CP 2024 › Estimation des CP 2024 sur AE antérieures à 2023 | CP 2025 › Estimation des CP 2025 sur AE antérieures à 2023 | CP au-delà de 2025 › Estimation des CP au-delà de 2025 sur AE antérieures à 2023 |
 | --- | --- | --- | --- | --- |
@@ -7831,10 +7754,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2022
 | Totaux | 800 911 718 | 40 473 368 | 28 679 025 | 21 706 161 |
 <!-- /tableau -->
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
-
 <!-- tableau id=p214-t558 pages=214 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
 
 | CP 2023 demandés sur AE nouvelles en 2023 / AE 2023 | CP 2024 sur AE nouvelles en 2023 / AE 2023 | CP 2025 sur AE nouvelles en 2023 / AE 2023 | CP au-delà de 2025 sur AE nouvelles en 2023 / AE 2023 |
 | --- | --- | --- | --- |
@@ -7848,10 +7769,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
 
 #### ACTION (36,7 %)
 
-#### 01 – Soutien aux établissements d'enseignement supérieur et insertion professionnelle
-
 <!-- tableau id=p215-t213 pages=215 -->
-01 – Soutien aux établissements d'enseignement supérieur et insertion professionnelle
+- **Titre** : 01 – Soutien aux établissements d'enseignement supérieur et insertion professionnelle
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -7927,10 +7846,8 @@ Plusieurs mesures sont mises en œuvre :
 <!-- p. 217 -->
 <!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Justification au premier euro Programme n° 361 217 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p217-t156 pages=217 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8236,10 +8153,8 @@ Les conseils régionaux, départementaux et, parfois, les communes et leurs grou
 
 #### ACTION (48,2 %)
 
-#### 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle
-
 <!-- tableau id=p225-t625 pages=225 -->
-02 – Soutien à la démocratisation et à l'éducation artistique et culturelle
+- **Titre** : 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -8250,10 +8165,8 @@ Les conseils régionaux, départementaux et, parfois, les communes et leurs grou
 <!-- p. 226 -->
 <!-- entete-page: 226 Transmission des savoirs et démocratisation de la culture Programme n° 361 Justification au premier euro PLF 2023 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p226-t156 pages=226 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8565,10 +8478,8 @@ L’EPCC a été créé en 2015, qui associe à l’État, le conseil départeme
 
 #### ACTION (0,5 %)
 
-#### 03 – Langue française et langues de France
-
 <!-- tableau id=p235-t565 pages=235 -->
-03 – Langue française et langues de France
+- **Titre** : 03 – Langue française et langues de France
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -8601,10 +8512,8 @@ S’agissant du plurilinguisme, les actions mises en œuvre par la DGLFLF visent
 
 - observer les pratiques linguistiques : la politique linguistique doit pouvoir s’appuyer sur un ensemble de données scientifiques destinées à connaître la place et l’évolution des langues parlées en France. Les travaux de l’observatoire des pratiques linguistiques y contribuent, dans une perspective de diffusion du savoir et de dialogue avec les responsables institutionnels et les élus.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p236-t492 pages=236 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8668,10 +8577,8 @@ Une consolidation de l’action interministérielle et un dialogue renouvelé av
 
 #### ACTION (14,6 %)
 
-#### 04 – Recherche culturelle et culture scientifique et technique
-
 <!-- tableau id=p237-t537 pages=237 -->
-04 – Recherche culturelle et culture scientifique et technique
+- **Titre** : 04 – Recherche culturelle et culture scientifique et technique
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -8850,10 +8757,8 @@ Il s’agit de crédits d’intervention en grande partie réservés aux program
 
 - Recherches thématiques menées par les structures : 1,32 M€ en AE et en CP. Hors accord-cadre avec le CNRS, les crédits d’intervention en faveur de la recherche pluridisciplinaire, d’un montant de 1,32 M€ en AE=CP permettront de soutenir, d’une part, des projets transversaux s’inscrivant dans le domaine des programmes de recherche transdisciplinaires, sur la base des enjeux d’intérêt majeur (patrimoine immatériel, IA, transitions écologique et sociétale) portés par le ministère de la Culture. Seront également mis en place de nouveaux programmes de recherche et développement dans le domaine des sciences du numérique, dans le cadre de la convention entre le ministère et l’Institut National de Recherche en Informatique et en Automatique (INRIA), notamment pour la mise au point des nouvelles technologies et de nouveaux outils faisant appel à l’intelligence artificielle (ex. sciences du langage, architecture et villes connectées, etc.). Enfin, le lancement des programmes de recherche favorisant la participation de la société civile sera une priorité, en s’appuyant notamment sur le réseau Particip’Arc ou d’autres réseaux, ainsi que sur les dispositifs et programmes SAPS de l’ANR et de l’UE, en lien avec les mesures « Science avec et pour la société » inscrites dans la LPR 2021/2030.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p244-t614 pages=244 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8875,10 +8780,8 @@ Il s’agit de crédits d’intervention en grande partie réservés aux program
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p245-t208 pages=245-246 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -8962,10 +8865,8 @@ Les subventions pour charge de service public des opérateurs sont complétées 
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p247-t199 pages=247 -->
-EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2022 › ETPT rémunérés par d’autres programme s (1) | LFI 2022 › ETPT rémunérés par ce programm e (1) | LFI 2022 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2022 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2022 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2022 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2023 › ETPT rémunérés par d’autres programme s (1) | PLF 2023 › ETPT rémunérés par ce programm e (1) | PLF 2023 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2023 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2023 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2023 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8987,10 +8888,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
-##### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p247-t625 pages=247 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -9043,10 +8942,9 @@ Le CNAC renforcera ses dispositifs d’insertion professionnelle et poursuivra l
 
 Enfin, il engagera plusieurs chantiers pour adapter l’offre de formation professionnelle à l’évolution des pratiques artistiques, repenser le contenu et les modalités d’organisation du diplôme d’État de professeur de cirque, engager des actions de prévention pour lutter contre les violences sexistes et sexuelles dans les pratiques pédagogiques, développer des partenariats à l’international et conduire la transition numérique des enseignements.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p249-t268 pages=249 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p249-t268 pages=249 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -9064,7 +8962,9 @@ La subvention pour charges d’investissement s’établit quant à elle à 99 
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p249-t579 pages=249 unite="(en ETPT)" -->
+<!-- tableau id=p249-t579 pages=249 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 40 | 40 |
@@ -9111,10 +9011,9 @@ Le CNSAD-PSL sera par ailleurs confronté à des enjeux immobiliers importants. 
 <!-- p. 251 -->
 <!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 251 -->
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p251-t150 pages=251 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p251-t150 pages=251 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -9132,7 +9031,9 @@ La subvention pour charges d’investissement s’établit quant à elle à 128�
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p251-t461 pages=251 unite="(en ETPT)" -->
+<!-- tableau id=p251-t461 pages=251 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 42 | 42 |
@@ -9182,10 +9083,9 @@ S’agissant des études chorégraphiques, conformément à la lettre de mission
 
 L’établissement poursuivra le développement de partenariats au sein des réseaux internationaux et de recherche artistique. Après la signature d’une convention de partenariat avec le Conservatoire national supérieur de musique et de danse de Paris en 2020, le CNSMDL renforcera ses liens avec l’ANESCAS, l’association des pôles d’enseignement supérieur du spectacle vivant, dans l’objectif de revoir l’articulation des différents niveaux de formation au plan national.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p253-t254 pages=253 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p253-t254 pages=253 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -9203,7 +9103,9 @@ La subvention pour charges d’investissement est quant à elle reconduite à ha
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p253-t553 pages=253 unite="(en ETPT)" -->
+<!-- tableau id=p253-t553 pages=253 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 207 | 207 |
@@ -9254,10 +9156,9 @@ Le CNSMDP amplifiera par ailleurs son action pour prévenir et lutter contre les
 
 Après avoir conduit un important chantier de rénovation des façades en pierre qui s’est achevé en 2022, le CNSMDP poursuivra enfin son ambitieux plan pluriannuel d’investissements avec la rénovation des espaces intérieurs du bâtiment (espaces pédagogiques et salle de concert Rémy Pflimlin).
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p255-t216 pages=255 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p255-t216 pages=255 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -9275,7 +9176,9 @@ La subvention pour charges d’investissement s’établit quant à elle à 1 7
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p255-t527 pages=255 unite="(en ETPT)" -->
+<!-- tableau id=p255-t527 pages=255 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 358 | 358 |
@@ -9335,10 +9238,9 @@ Une commission paritaire présidée par la directrice de l’École a été mise
 
 Par ailleurs, l’école a réussi à mener à bien son projet « École du Louvre 2021 – 2022 » pour le réaménagement de ses espaces. L’inauguration du 11 mars 2022 a marqué la fin des travaux menés avec succès par les équipes. Ils ont ainsi permis d’adapter le fonctionnement de la bibliothèque, de créer un centre de recherche avec une politique propre de recherche et de valorisation et d’améliorer l’installation de différents services. 2023 sera ainsi l’occasion de poursuivre la politique de recherche particulièrement réamorcée depuis cette année par le biais du centre de recherche.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p257-t468 pages=257 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p257-t468 pages=257 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -9359,7 +9261,9 @@ La subvention pour charges d’investissement (245 k€ en AE=CP) est en recond
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p258-t167 pages=258 unite="(en ETPT)" -->
+<!-- tableau id=p258-t167 pages=258 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 39 | 40 |
@@ -9440,10 +9344,9 @@ Le lancement d’un plan d’action pluriannuel en faveur du bien-être et de la
 <!-- p. 261 -->
 <!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 261 -->
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p261-t150 pages=261 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p261-t150 pages=261 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -9473,7 +9376,9 @@ La subvention pour charges d’investissement augmente de 1 M€ en PLF 2023 po
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p261-t631 pages=261 unite="(en ETPT)" -->
+<!-- tableau id=p261-t631 pages=261 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 808 | 791 |
@@ -9539,10 +9444,9 @@ L’École nationale supérieure d’art et de design de Nancy est dirigée par 
 
 Enfin, Sylvain Lizon a pris la direction de la Villa Arson le 13 septembre 2018. Sa présidente, Sandra Hegedus, a été nommée le 5 décembre 2019.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p263-t282 pages=263 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p263-t282 pages=263 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -9568,7 +9472,9 @@ La subvention pour charges d’investissement est quant à elle reconduite à ha
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p263-t637 pages=263 unite="(en ETPT)" -->
+<!-- tableau id=p263-t637 pages=263 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 101 | 102 |
@@ -9620,10 +9526,9 @@ Côté recherche, le conseil d’administration de l’ENSAD a voté, lors de sa
 
 Enfin, 2023 permettra de poser les pierres du projet d’extension immobilière. Le début des travaux, sous maîtrise d’ouvrage OPPIC, est prévu pour l’été 2023 pour une mise en service du bâtiment au second semestre de l’année 2024.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p265-t316 pages=265 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p265-t316 pages=265 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -9641,7 +9546,9 @@ La subvention pour charges d’investissement est quant à elle reconduite à ha
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p265-t629 pages=265 unite="(en ETPT)" -->
+<!-- tableau id=p265-t629 pages=265 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 161 | 161 |
@@ -9687,10 +9594,9 @@ L’ENSBA a par ailleurs intégré le consortium PSL pour répondre au PIA4 Comp
 <!-- p. 267 -->
 <!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 267 -->
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p267-t150 pages=267 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p267-t150 pages=267 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -9708,7 +9614,9 @@ La subvention pour charges d’investissement s’établit quant à elle à 592�
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p267-t461 pages=267 unite="(en ETPT)" -->
+<!-- tableau id=p267-t461 pages=267 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 113 | 113 |
@@ -9751,10 +9659,9 @@ L’école a obtenu le financement de deux projets au titre du plan de Relance n
 
 La première phase du schéma directeur de l’ENSCI s’est achevée fin 2022 grâce aux crédits obtenus sur le plan de Relance. En 2023, le schéma directeur de l’ENSCI entrera donc dans sa deuxième phase et concernera des travaux de gros entretien et renouvellement (GER) ainsi que le clos et couvert.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p268-t592 pages=268 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p268-t592 pages=268 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -9780,7 +9687,9 @@ La subvention pour charges d’investissement est quant à elle reconduite à ha
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p269-t242 pages=269 unite="(en ETPT)" -->
+<!-- tableau id=p269-t242 pages=269 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 72 | 72 |
@@ -9834,10 +9743,9 @@ Le COP, dont les objectifs s’organisent en 7 axes, a été réalisé à 60 % 
 
 Forte de son expérience en matière de cinéma et de séries, l’École va poursuivre son développement en s’appuyant sur les opportunités créées par les appels à projet de France 2030 (« Compétences et Métiers d’Avenir » et « Grande Fabrique de l’Image ») et répondre ainsi à l’essor de la production cinématographique et audiovisuelle résultant de la croissance des abonnements aux plateformes et évolutions de la réglementation. Dans une logique de contribution à rendre la France plus compétitive par la formation dans des métiers en carence ou en tension d’ici 2030, il s’agira notamment de concrétiser des e-formations (dans le domaine de la série et de la médiation culturelle appliquée à l’exploitation cinématographique) et d’initier de nouvelles formations comme dans le domaine de la série et de la fabrication de décors, in situ ou en régions, ainsi qu’en partenariats avec des acteurs de renom de la formation et du secteur, formations qui seront destinées à des talents, techniciens, auteurs et/ou personnels, étudiants ainsi qu’à des jeunes issus de la diversité ou dans une logique d’inclusion et reconversion.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p270-t612 pages=270 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p270-t612 pages=270 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -9858,7 +9766,9 @@ Ses subventions de fonctionnement et d’investissement sont versées par le Cen
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p271-t190 pages=271 unite="(en ETPT)" -->
+<!-- tableau id=p271-t190 pages=271 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 62 | 62 |
@@ -9912,10 +9822,9 @@ L’Institut fait évoluer ses formations, au fil du temps, pour répondre de ma
 
 Il poursuivra son partenariat avec la fondation Culture & Diversité, dans le cadre du programme «  Égalité des chances » visant à accompagner des étudiants des métiers d’arts issus de milieux modestes vers la préparation du concours d’entrée au département des restaurateurs de l’INP.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p272-t660 pages=272 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p272-t660 pages=272 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -9940,7 +9849,9 @@ La subvention pour charges d’investissement (98 k€ en AE=CP) est en recondu
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p273-t306 pages=273 unite="(en ETPT)" -->
+<!-- tableau id=p273-t306 pages=273 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 67 | 67 |
@@ -9999,10 +9910,9 @@ L’instruction amont du projet de rénovation de la Cité des sciences et de l�
 <!-- p. 275 -->
 <!-- entete-page: PLF 2023 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 275 -->
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p275-t150 pages=275 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p275-t150 pages=275 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -10020,7 +9930,9 @@ Par ailleurs, un mouvement de sincérisation d’imputation entre la subvention 
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p275-t484 pages=275 unite="(en ETPT)" -->
+<!-- tableau id=p275-t484 pages=275 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 1 034 | 1 034 |
@@ -10170,7 +10082,7 @@ Mis à part le premier indicateur, propre à quelques ministères, l’ensemble 
 #### 1.1 – Coût des fonctions soutien par ETP (hors charges immobilières)
 
 <!-- tableau id=p283-t463 pages=283 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10270,10 +10182,8 @@ Pas d’objectif fixé par la DAE connu à jour.
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2022 ET 2023
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p286-t263 pages=286 lignes="LFI 2022|PLF 2023" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10285,10 +10195,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 713 384 098 | 80 748 887 | 11 249 277 | 8 074 895 | 813 457 157 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p286-t419 pages=286 lignes="LFI 2022|PLF 2023" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10303,10 +10211,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 287 -->
 <!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Soutien aux politiques du ministère de la culture Programme n° 224 287 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
-
 <!-- tableau id=p287-t226 pages=287 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -10335,10 +10241,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 <!-- p. 288 -->
 <!-- entete-page: 288 Soutien aux politiques du ministère de la culture Programme n° 224 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
-
 <!-- tableau id=p288-t222 pages=288 lignes="LFI 2022|PLF 2023" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -10377,10 +10281,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p289-t258 pages=289 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10391,10 +10293,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-##### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p289-t482 pages=289-290 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10425,10 +10325,8 @@ TRANSFERTS EN CRÉDITS
 <!-- p. 290 -->
 <!-- entete-page: 290 Soutien aux politiques du ministère de la culture Programme n° 224 Justification au premier euro PLF 2023 -->
 
-##### TRANSFERTS EN ETPT
-
 <!-- tableau id=p290-t279 pages=290 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -10487,10 +10385,9 @@ Les transferts sortants (T2 et hors T2) du programme atteignent un total de -22�
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-##### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p291-t609 pages=291 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p291-t609 pages=291 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2022 (1) | Effet des mesures de périmètre pour 2023 (2) | Effet des mesures de transfert pour 2023 (3) | Effet des corrections techniques pour 2023 (4) | Impact des schémas d’emplois pour 2023 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2022 sur 2023 | dont impact des schémas d'emplois 2023 sur 2023 | Plafond demandé pour 2023 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10534,10 +10431,9 @@ Les transferts sortants représentent 342 ETPT et se décomposent comme suit :
 
 - 1 ETPT transféré vers le programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture » au titre du transfert d’un poste d’enseignant vers le plafond de l’École nationale supérieure d’art de Limoges,
 
-##### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p292-t545 pages=292 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p292-t545 pages=292 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10569,10 +10465,9 @@ Du point de vue des sorties, celles-ci sont prévues en moyenne début du mois d
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-##### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p293-t306 pages=293 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p293-t306 pages=293 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2022 | PLF 2023 | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2023 | dont extension en année pleine du schéma d'emplois 2022 sur 2023 | dont impact du schéma d'emplois 2023 sur 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10583,7 +10478,9 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 9 434,13 | 9 109,00 | -323,00 | 0,00 | 0,00 | -2,13 | -7,13 | \+5,00 |
 <!-- /tableau -->
 
-<!-- tableau id=p293-t441 pages=293 unite="(en ETP)" -->
+<!-- tableau id=p293-t441 pages=293 -->
+- **Unité** : (en ETP)
+
 | Service | Service |  | Schéma d’emplois | Schéma d’emplois | ETP au 31/12/2023 | ETP au 31/12/2023 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Administration centrale |  |  |  | \+4,00 |  | 1 474,00 |  |  |  |  |  |  |  |  |  |  |
@@ -10606,10 +10503,8 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 <!-- p. 294 -->
 <!-- entete-page: 294 Soutien aux politiques du ministère de la culture Programme n° 224 Justification au premier euro PLF 2023 -->
 
-##### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p294-t161 pages=294 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Action / Sous-action | ETPT |
 | --- | --- |
@@ -10618,20 +10513,16 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 | Total | 9 109,00 |
 <!-- /tableau -->
 
-##### RECENSEMENT DU NOMBRE D'APPRENTIS
-
 <!-- tableau id=p294-t279 pages=294 -->
-RECENSEMENT DU NOMBRE D'APPRENTIS
+- **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
 
 | Nombre d’apprentis pour l’année scolaire 2022-2023 | Dépenses de titre 2 Coût total chargé (en M€) | Dépenses hors titre 2 Coût total (en M€) |
 | --- | --- | --- |
 | 186,00 | 2,41 | 0,35 |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p294-t387 pages=294 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2022 | PLF 2023 |
 | --- | --- | --- |
@@ -10656,7 +10547,9 @@ Le taux de cotisation employeur au titre des pensions de retraite des personnels
 
 (en millions d'euros)
 
-<!-- tableau id=p295-t133 pages=294-295 unite="(en millions d'euros)" -->
+<!-- tableau id=p295-t133 pages=294-295 -->
+- **Unité** : (en millions d'euros)
+
 | Principaux facteurs d'évolution de la masse salariale hors | CAS Pensions |
 | --- | --- |
 | Socle Exécution 2022 retraitée | 485,20 |
@@ -10714,10 +10607,8 @@ Les autres variations de dépenses de personnel comprennent les mesures issues d
 <!-- p. 296 -->
 <!-- entete-page: 296 Soutien aux politiques du ministère de la culture Programme n° 224 Justification au premier euro PLF 2023 -->
 
-##### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p296-t136 pages=296 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10727,10 +10618,8 @@ COÛTS ENTRÉE-SORTIE
 | Filière scientifique | 58 023 | 63 539 | 62 702 | 49 091 | 54 338 | 53 449 |
 <!-- /tableau -->
 
-##### MESURES CATÉGORIELLES
-
 <!-- tableau id=p296-t298 pages=296 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2023 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10765,20 +10654,16 @@ Les dépenses hors-titre 2 de l’action sociale sont détaillées dans la justi
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2022
-
 <!-- tableau id=p297-t272 pages=297 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2022
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2022
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 (RAP 2021) | 32 244 394 | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 y.c. travaux de fin de gestion postérieurs au RAP 2021 | 0 | AE (LFI + LFR + Décret d’avance) 2022 + Reports 2021 vers 2022 + Prévision de FdC et AdP | 94 141 301 | CP (LFI + LFR + Décret d’avance) 2022 + Reports 2021 vers 2022 + Prévision de FdC et AdP | 95 178 898 | Évaluation des engagements non couverts par des paiements au 31/12/2022 | 30 261 552 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p297-t385 pages=297 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2023 |  | CP 2024 |  | CP 2025 |  | CP au-delà de 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10790,10 +10675,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2022
 
 Totaux 99 146 610 19 083 380 6 960 157 5 144 464
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
-
 <!-- tableau id=p297-t618 pages=297 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
 
 | CP 2023 demandés sur AE nouvelles en 2023 / AE 2023 | CP 2024 sur AE nouvelles en 2023 / AE 2023 | CP 2025 sur AE nouvelles en 2023 / AE 2023 | CP au-delà de 2025 sur AE nouvelles en 2023 / AE 2023 |
 | --- | --- | --- | --- |
@@ -10807,10 +10690,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
 
 #### ACTION (1,0 %)
 
-#### 06 – Action culturelle internationale
-
 <!-- tableau id=p298-t213 pages=298 -->
-06 – Action culturelle internationale
+- **Titre** : 06 – Action culturelle internationale
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -10833,10 +10714,8 @@ L’action européenne et internationale du ministère de la Culture comprend qu
 
 Enfin, l’action internationale du ministère de la Culture ne se limite pas aux actions financées sur les crédits budgétaires du programme 224, compte tenu notamment des initiatives internationales et de coopération engagées par les établissements publics placés sous sa tutelle ou par les autres institutions (labels et réseaux de la création artistique par exemple) auxquels le ministère apporte son soutien.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p299-t414 pages=299 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10887,10 +10766,8 @@ Enfin, après un premier cycle de financement (2017-2022) de l’Alliance, le Go
 
 #### ACTION (99,0 %)
 
-#### 07 – Fonctions de soutien du ministère
-
 <!-- tableau id=p301-t275 pages=301 -->
-07 – Fonctions de soutien du ministère
+- **Titre** : 07 – Fonctions de soutien du ministère
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -10906,10 +10783,8 @@ Les crédits hors titre 2 de l’action 7 sont des dépenses contraintes et obli
 
 Hors titre 2, les crédits de l’action 7 sont en progression de 4,5 M€ en AE et CP par rapport à 2021. Ces moyens nouveaux sont mobilisés afin de poursuivre le renforcement des outils informatiques et numériques du ministère.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p301-t549 pages=301 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11057,10 +10932,8 @@ Cette provision en dépenses d’investissement peut être affectée à certains
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p306-t208 pages=306 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -11075,10 +10948,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p306-t487 pages=306 -->
-EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2022 › ETPT rémunérés par d’autres programme s (1) | LFI 2022 › ETPT rémunérés par ce programm e (1) | LFI 2022 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2022 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2022 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2022 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2023 › ETPT rémunérés par d’autres programme s (1) | PLF 2023 › ETPT rémunérés par ce programm e (1) | PLF 2023 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2023 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2023 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2023 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11091,10 +10962,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 <!-- p. 307 -->
 <!-- entete-page: PLF 2023 Soutien aux politiques du ministère de la culture Justification au premier euro Programme n° 224 307 -->
 
-##### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p307-t140 pages=307 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -11157,10 +11026,9 @@ Il continuera également les opérations ponctuelles de restauration ou de réam
 
 L’OPPIC est fortement engagé dans la mise en œuvre du plan de relance gouvernemental. A ce titre, la restauration des toitures, verrières et menuiseries de l’école nationale supérieure d’architecture de Versailles (livraison 2023), la réhabilitation du bâtiment conçu par Oscar Niemeyer à Saint-Denis pour le journal L’Humanité (livraison fin 2024) sont inscrits au plan de charge de l’OPPIC suite à l’appel à projets de la DIE destiné à améliorer les performances énergétiques des bâtiments publics. Le plan de relance permet également de conforter des opérations déjà identifiées telles que le confortement du grand canal de Fontainebleau (livraison 2023), le réaménagement partiel de l’école nationale supérieure de la création industrielle (livraison 2022), les travaux de réaménagement de l’aile de Flore de l’école du Louvre (livraison fin 2021), la rénovation de la toiture de l’école nationale d’art de Limoges (livraison 2022) ou encore les travaux sur le site Malaquais (livraison 2022).
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p309-t548 pages=309 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p309-t548 pages=309 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -11179,7 +11047,9 @@ En PLF 2023, la subvention pour charges de service public est en reconduction pa
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p310-t167 pages=310 unite="(en ETPT)" -->
+<!-- tableau id=p310-t167 pages=310 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2022 (1) | PLF 2023 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 129 | 129 |

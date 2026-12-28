@@ -32,7 +32,6 @@ errata: []
 ## Le suivi de la mise en œuvre des recommandations des juridictions financières
 
 <!-- p. 3 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 # Sommaire
 
@@ -62,7 +61,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 3 Les infrastructures numériques de l’enseignement supérieur et de la recherche : une consolidation nécessaire ................................................... 213
 
@@ -75,14 +73,12 @@ Le suivi des recommandations formulées par la Cour ........................... 
 Le suivi des recommandations des chambres régionales et territoriales des comptes ........................................................................... 271
 
 <!-- p. 5 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 # Deuxième partie
 
 # Le numérique au service de la transformation de l’action publique
 
 <!-- p. 7 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 # Introduction
 
@@ -94,7 +90,6 @@ Le sujet retenu pour ce premier exercice est « le numérique au service de la t
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Les chapitres de cette deuxième partie prolongent des travaux antérieurs des juridictions financières sur la numérisation du service public1, son accessibilité2, les plateformes3 et les grands systèmes d’information ministériels4 ou encore les données publiques5.
 
@@ -107,7 +102,6 @@ Ces évolutions des modalités de l’action publique nécessitent également un
 [^1]: 1 Cour des comptes, Le service public numérique pour l’éducation : un concept sans stratégie, un déploiement inachevé, rapport public thématique, La Documentation française, juillet 2019, disponible sur www.ccomptes.fr. 2 Cour des comptes, L’accès aux services publics dans les territoires ruraux, communication au comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale, mars 2019, disponible sur www.ccomptes.fr. 3 Cour des comptes, Admission Post-bac et accès à l’enseignement supérieur, un dispositif contesté à réformer, rapport public thématique, La Documentation française, octobre 2017, disponible sur www.ccomptes.fr. 4 Cour des comptes, Les systèmes d’information de la DGFiP et de la DGDDI, investir d’avantage, gérer autrement, communication à la commission des finances de l’Assemblée nationale, avril 2019, disponible sur www.ccomptes.fr. 5 Cour des comptes, La valorisation des données de Météo-France, de l’Institut géographique national (IGN) et du Centre d'études et d'expertise sur les risques, l'environnement, la mobilité et l'aménagement (Céréma) : l’enjeu de l’ouverture des données publiques, référé adressé au Premier ministre le 11 décembre 2018, mars 2019, disponible sur www.ccomptes.fr.
 
 <!-- p. 9 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LE NUMÉRIQUE AU SERVICE DE LA TRANSFORMATION DE L’ACTION PUBLIQUE
 
@@ -133,7 +127,6 @@ Si l’ouverture des données de masse et la facilitation de leur utilisation co
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 En particulier, de manière générale, l’équilibre reste difficile à trouver pour les acteurs publics entre protection de la vie privée et ouverture des données : on constate ainsi des lacunes dans l’application des dispositions du règlement général sur la protection des données (RGPD) dans les chapitres sur la numérisation de la demande de logement social, sur les services numériques de Pôle emploi ou sur le dossier pharmaceutique.
 
@@ -148,7 +141,6 @@ Les gains d’efficacité qui résultent de cette transformation numérique, ess
 Par ailleurs, l’intelligence artificielle et un meilleur usage des bases de données disponibles ou à constituer permettent de mettre à disposition des acteurs publics de nouveaux outils pour la conduite des politiques publiques. Pour une meilleure détection des épidémies, la Cour encourage ainsi une clarification du cadre juridique relatif aux données de suivi sanitaire issues du dossier pharmaceutique et une meilleure articulation entre cette base et celles de la plateforme des données de santé créée en 2019.
 
 <!-- p. 11 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LE NUMÉRIQUE AU SERVICE DE LA TRANSFORMATION DE L’ACTION PUBLIQUE
 
@@ -170,7 +162,6 @@ Dans la mise au point des projets, la partie numérique n’est pas toujours la 
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 La réussite de la transformation numérique de l’administration nécessite par ailleurs des investissements importants. Le chapitre sur les infrastructures numériques du ministère de l’enseignement supérieur et de la recherche souligne ainsi la nécessité de l’acquisition de calculateurs et d’équipements de stockage des données plus puissants mais aussi mieux sécurisés. Quant au chapitre sur Pôle emploi, il met en évidence que l’investissement dans l’acquisition de nouveaux matériels et le développement de nouveaux logiciels ne doivent pas conduire à négliger la maintenance des logiciels plus anciens qui constituent la base des systèmes d’information de nos organisations, comme le relevait également le rapport récent de la Cour consacré à la DGFiP.
 
@@ -181,7 +172,6 @@ De manière plus générale, la dématérialisation des services peut aussi pose
 [^7]: 7 Cour des comptes, L’accès aux services publics dans les territoires ruraux, communication au comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale, mars 2019, disponible sur www.ccomptes.fr.
 
 <!-- p. 13 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LE NUMÉRIQUE AU SERVICE DE LA TRANSFORMATION DE L’ACTION PUBLIQUE
 
@@ -192,7 +182,6 @@ Enfin, si le développement du numérique peut participer positivement à la tra
 Même le ministère de la transition écologique et solidaire, pourtant chargé de la transformation écologique, n’a pas encore mis en place de dispositif de gestion de l’empreinte carbone de ses activités numériques et la Cour l’y invite en vue d’une généralisation à toutes les administrations.
 
 <!-- p. 15 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 # L’apport du numérique en matière de service rendu aux usagers
 
@@ -203,7 +192,6 @@ Même le ministère de la transition écologique et solidaire, pourtant chargé 
 #### - Le dossier pharmaceutique : un outil au service de la santé publique
 
 <!-- p. 17 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 # 1 Gains de productivité et qualité de services : la dématérialisation de la délivrance de titres par les préfectures
 
@@ -219,7 +207,6 @@ Les objectifs de restructuration des services préfectoraux ont été globalemen
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ### I - Des objectifs atteints malgré une préparation insuffisante et une mise en œuvre difficile
 
@@ -238,7 +225,6 @@ Détaillé quant à ses objectifs de gains de productivité et de calendrier, le
 Au moment où la décision a été prise de dématérialiser la délivrance des titres, les difficultés d’accès des Français aux services numériques étaient bien connues : persistance d’un illettrisme fort en France (7 % de la population adulte selon l’Insee) et d’un bien plus fort « illectronisme », fait de réticences culturelles et de difficultés persistantes face au numérique, notamment de la part de personnes âgées ou en situation de handicap. Le ministère de l’intérieur, sans ignorer ces données, n’a pas conduit d’évaluation détaillée des conséquences d’une dématérialisation intégrale pour cette partie des usagers, ni conçu de réponse structurée à leurs besoins.
 
 <!-- p. 19 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 GAINS DE PRODUCTIVITÉ ET QUALITÉ DE SERVICES : LA DÉMATÉRIALISATION DE LA DÉLIVRANCE DE TITRES PAR LES PRÉFECTURES
 
@@ -262,7 +248,6 @@ Les opérations de traitement des CERT laissent aux préfectures une multitude d
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Ces missions de proximité n’avaient pas été assez précisément identifiées ni évaluées au démarrage du plan ; alors que la liste de 2016 tenait sur une page et demie, la plus récente remplit six pages pour environ 80 missions de nature très diverse. Leur importance et leur nombre, largement sous-estimés, ne vont pas diminuer. Dans de telles conditions, ces missions résiduelles n’ont pas pu être correctement anticipées ni prises en charge par les préfectures.
 
@@ -277,7 +262,6 @@ Cette pratique a conduit à conforter artificiellement un réseau dont la Cour a
 [^8]: 8 Commission départementale d’aménagement commercial. 9 Cour des comptes, « Le réseau des sous-préfectures : entre statu quo et expérimentation », in Rapport public annuel 2015, La Documentation française, février 2015 ; Les services déconcentrés de l’État, rapport public thématique, La Documentation française, décembre 2017 ; disponibles sur www.ccomptes.fr.
 
 <!-- p. 21 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 GAINS DE PRODUCTIVITÉ ET QUALITÉ DE SERVICES : LA DÉMATÉRIALISATION DE LA DÉLIVRANCE DE TITRES PAR LES PRÉFECTURES
 
@@ -299,12 +283,9 @@ Elle a nécessité la réalisation simultanée de plusieurs grands projets infor
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
-
-###### Tableau n° 1 : processus de production des titres sécurisés par les différents acteurs
 
 <!-- tableau id=p022-t210 pages=22 -->
-Tableau n° 1 : processus de production des titres sécurisés par les différents acteurs
+- **Titre** : Tableau n° 1 : processus de production des titres sécurisés par les différents acteurs
 
 |  |  |  |  |  |  |  |  | Fabrica- | Déploiement | Déploiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -316,16 +297,15 @@ Tableau n° 1 : processus de production des titres sécurisés par les différen
 | ››››› Carte nationale d’identité | TES (titres électroniques sécurisés) | DLPAJ | ANTS | ANTS | ANTS | DSIC | ANTS | DSIC | DSIC | ANTS |
 | ›››››› Permis de conduire | SNPC-FAETON (système national du permis de conduire) | DSCR | DSIC ANTS | DSIC ANTS | DSIC ANTS | DSIC | Sans objet | Imprimerie Nationale | ANTS | ANTS |
 | ››››››› Certificat d’immatri-culation | SIV (système d’immatricula-tion des véhicules) | DSCR | ANTS | ANTS | DSIC | DSIC | Sans objet | Imprimerie Nationale | ANTS | ANTS |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après DSIC du ministère de l’intérieur. DSIC = Direction des systèmes d’information et de communication, DLPAJ = Direction des libertés publiques et des affaires juridiques, DSCR = Délégation à la sécurité et à la circulation routières
+- **Source** : Cour des comptes d’après DSIC du ministère de l’intérieur. DSIC = Direction des systèmes d’information et de communication, DLPAJ = Direction des libertés publiques et des affaires juridiques, DSCR = Délégation à la sécurité et à la circulation routières
+<!-- /tableau -->
 
 ###### 1 - La gestion défaillante de la délivrance des cartes grises
 
 La délivrance des cartes grises repose sur le système d’immatriculation des véhicules (SIV), application qui identifie chacun des plus de 40 millions de véhicules circulant en France. Le SIV, qui sert aussi à la perception des taxes sur les véhicules, au versement de certaines aides (prime à la conversion…), à l’émission des amendes, à l’identification des véhicules volés, à la sécurisation des transactions automobiles, et à l’information de nombreux professionnels, est fortement sollicité (30 à 40 millions de consultations par an), ce qui rend toute évolution du système extrêmement complexe.
 
 <!-- p. 23 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 GAINS DE PRODUCTIVITÉ ET QUALITÉ DE SERVICES : LA DÉMATÉRIALISATION DE LA DÉLIVRANCE DE TITRES PAR LES PRÉFECTURES
 
@@ -347,7 +327,6 @@ En matière de permis de conduire, la difficulté du projet informatique tenait 
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Les problèmes rencontrés ont essentiellement touché les agents des préfectures et n’ont eu qu’un faible impact sur l’usager. La mise en ligne progressive des procédures numériques à partir de juin 2016 a permis une montée en puissance de la dématérialisation avant la fermeture définitive des guichets. Cette transition réussie n’a cependant pas corrigé l’obsolescence croissante du système informatique.
 
@@ -360,7 +339,6 @@ Par ailleurs, l’État soutient annuellement les communes équipées d’un dis
 L’adaptation des logiciels a consisté, pour les passeports, en un simple paramétrage du logiciel existant (TES). Pour les cartes d’identité, la solution la plus efficiente consistait à intégrer leur gestion dans le même logiciel, ce qui soulevait la question de l’acceptabilité sociale d’un fichier unique pour les deux titres. Face à ces craintes, un audit de sécurité du système a conclu à sa conformité globale et formulé 11 recommandations, parmi lesquelles la possibilité, effective mais très peu utilisée par les usagers, de refuser la numérisation de leurs empreintes. Quant au nouveau processus de gestion des cartes d’identité, il a pu utilement être testé sur une grande échelle un an avant la fermeture des guichets.
 
 <!-- p. 25 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 GAINS DE PRODUCTIVITÉ ET QUALITÉ DE SERVICES : LA DÉMATÉRIALISATION DE LA DÉLIVRANCE DE TITRES PAR LES PRÉFECTURES
 
@@ -400,7 +378,6 @@ Les premiers objectifs ont été atteints mais ce n’est qu’au cours de l’a
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ###### 1 - Des objectifs de restructuration atteints
 
@@ -419,7 +396,6 @@ Les choix de départ pour l’organisation matérielle du travail en CERT10 ont 
 [^10]: 10 Les CERT emploient très majoritairement des agents de catégorie C (81,6 % de leurs effectifs contre 45,3 % pour les préfectures dans leur ensemble au 31 décembre 2018).
 
 <!-- p. 27 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 GAINS DE PRODUCTIVITÉ ET QUALITÉ DE SERVICES : LA DÉMATÉRIALISATION DE LA DÉLIVRANCE DE TITRES PAR LES PRÉFECTURES
 
@@ -445,7 +421,6 @@ Le PPNG s’est par ailleurs accompagné d’un « repyramidage » des emplois (
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 En définitive, le risque est fort que, pour certaines des missions prioritaires initiales, les conditions d’exercice continuent de se dégrader. C’est en particulier le cas des fonctions de contrôle de légalité et budgétaire, dont la Cour avait demandé la consolidation sur la base de critères objectifs11, et qui ont peu bénéficié des redéploiements. En revanche, la mission de sécurité et de gestion des crises et la lutte contre la fraude semblent avoir été effectivement renforcées dans de nombreux départements.
 
@@ -464,7 +439,6 @@ Si l’accès au numérique pose de réels problèmes à certains usagers, la d�
 [^11]: 11 Cour des comptes, « Le contrôle de légalité et le contrôle budgétaire : une place à trouver dans la nouvelle organisation de l’État », in Rapport public annuel 2016, La Documentation française, février 2016, disponible sur www.ccomptes.fr.
 
 <!-- p. 29 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 GAINS DE PRODUCTIVITÉ ET QUALITÉ DE SERVICES : LA DÉMATÉRIALISATION DE LA DÉLIVRANCE DE TITRES PAR LES PRÉFECTURES
 
@@ -484,7 +458,6 @@ L’ANTS a amélioré sa visibilité sur internet, même si les noms de domaine 
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Enfin, la disponibilité des procédures digitales est fragilisée par le fait que l’ANTS ne dispose pas d’un plan de continuité d’activité éprouvé, et opérationnel en cas de panne de ses systèmes d’information. Cette lacune crée un risque de rupture du service public de délivrance des titres. Elle doit être comblée sans délai.
 
@@ -501,7 +474,6 @@ Ces écarts s’expliquent en partie par une logique d’aménagement du territo
 Il est plus surprenant de constater l’existence d’un grand nombre de DR sous-utilisés dans les départements les plus peuplés, notamment en Île-de-France. Il s’agit souvent de DR supplémentaires ajoutés, de manière non justifiée, dans des communes qui disposaient déjà d’un ou de plusieurs de ces derniers. Par ailleurs, la Cour note que la région Île-de-France a été globalement privilégiée. Elle est dotée de 827 DR pour 12 millions d’habitants (un pour 14 600 habitants environ) alors que la région Hauts-de-France ne dispose, par exemple, que de 295 DR pour six millions d’habitants (un pour 20 400 habitants environ).
 
 <!-- p. 31 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 GAINS DE PRODUCTIVITÉ ET QUALITÉ DE SERVICES : LA DÉMATÉRIALISATION DE LA DÉLIVRANCE DE TITRES PAR LES PRÉFECTURES
 
@@ -521,7 +493,6 @@ Les délais de délivrance des titres avant et après la dématérialisation ne 
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Sur la période récente, en l’absence de demande complémentaire adressée à l’usager, le délai moyen de mise à disposition est de 15 jours pour les passeports et 16 jours pour les permis de conduire et les cartes d’identité. Mais, lorsqu’une demande complémentaire doit être adressée à l’usager, ces délais passent respectivement à 22, 23 et 24,5 jours. Or, le taux de demandes complémentaires est élevé, 37 % par exemple pour les permis de conduire. Il témoigne de l’adaptation limitée des usagers aux procédures dématérialisées, de la complexité des procédures, et de l’inadaptation des outils de communication de l’ANTS. À l’avenir, la réduction du délai de délivrance des titres résultera avant tout d’une simplification de la réglementation et d’une amélioration des interfaces internet, notamment de leur lisibilité pour les usagers.
 
@@ -532,7 +503,6 @@ Ces délais moyens peuvent connaître de fortes disparités géographiques. Ains
 La disparité des performances des différents CERT montre que l’accroissement des effectifs ne se justifie pas, des progrès étant encore possibles en matière de productivité. Ainsi pour les permis de conduire, en excluant les cas de l’outre-mer et de Paris, l’écart de productivité entre le CERT le plus performant et le moins performant est de 35 %. L’alignement sur les meilleures pratiques serait un moyen d’améliorer, d’une part, une productivité qui, après avoir crû dans les premiers mois suivant l’installation des CERT, ne progresse plus significativement et, d’autre part, le service rendu aux usagers des départements concernés.
 
 <!-- p. 33 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 GAINS DE PRODUCTIVITÉ ET QUALITÉ DE SERVICES : LA DÉMATÉRIALISATION DE LA DÉLIVRANCE DE TITRES PAR LES PRÉFECTURES
 
@@ -556,7 +526,6 @@ En 2017, pour mieux répondre aux difficultés que rencontrent les usagers les p
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Cette démarche intègre peu à peu l’évaluation régulière de la satisfaction des usagers face aux procédures de délivrance des titres. Les premiers résultats, encourageants, devront être suivis dans le temps. Une étude des réactions des usagers face aux pages internet a aussi été menée en 2018, afin d’en faire évoluer l’ergonomie. Cette démarche, bienvenue mais limitée à trois procédures liées aux cartes grises, a vocation à s’étendre.
 
@@ -569,7 +538,6 @@ L’année 2018 a vu se redresser le taux de réponse : globalement 71 % des app
 En matière de temps d’attente au téléphone des usagers, les performances sont par ailleurs très contrastées selon les titres. Pour les cartes grises, elles sont mauvaises, avec un temps d’attente moyen en 2018 de 11 minutes pour les particuliers et de 14 minutes pour les professionnels. Pour les permis de conduire, le temps d’attente des particuliers était de 8 minutes en moyenne en 2018, alors que celui des auto-écoles a été de moins de 3 minutes la même année. Pour les passeports, les particuliers ont attendu en moyenne moins de 2 minutes en 2018.
 
 <!-- p. 35 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 GAINS DE PRODUCTIVITÉ ET QUALITÉ DE SERVICES : LA DÉMATÉRIALISATION DE LA DÉLIVRANCE DE TITRES PAR LES PRÉFECTURES
 
@@ -589,7 +557,6 @@ La législation s’appliquant à l’immatriculation des véhicules est particu
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 La numérisation intégrale de procédures aussi complexes aurait justifié un travail approfondi de simplification préalable. Or, le ministère a conclu dès 2015 que celle-ci n’était pas compatible avec le calendrier du projet. Ce choix explique largement les difficultés rencontrées en 2018.
 
@@ -604,7 +571,6 @@ L’un des échecs de la réforme concerne l’échange des permis étrangers et
 Cette erreur résulte d’une double sous-estimation, d’une part, du nombre de dossiers, calculé sur les dossiers validés et non sur les demandes déposées, et, d’autre part, des effectifs consacrés à ces tâches dans les préfectures, calculés à partir de déclarations systématiquement minorées. Faute de temps, aucun outil n’a été initialement créé pour automatiser les procédures. Enfin, l’instruction donnée aux préfectures d’apurer leurs stocks à l’instruction avant la bascule a conduit ces dernières à repousser l’enregistrement de nouvelles demandes, créant un afflux massif de demandes sur le CERT de Nantes, engorgé dès les premiers jours.
 
 <!-- p. 37 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 GAINS DE PRODUCTIVITÉ ET QUALITÉ DE SERVICES : LA DÉMATÉRIALISATION DE LA DÉLIVRANCE DE TITRES PAR LES PRÉFECTURES
 
@@ -628,7 +594,6 @@ Les quatre titres concernés par la réforme du PPNG y sont particulièrement se
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 La dématérialisation de la délivrance des titres, à l’origine de défis nouveaux à relever pour le ministère, lui a permis de développer de nouveaux outils de sécurisation et de détection, et de mieux organiser la lutte contre la fraude, qui s’est adaptée à la nouvelle configuration créée par le PPNG et le déploiement des CERT.
 
@@ -647,7 +612,6 @@ La sensibilisation et la formation du personnel des mairies à la lutte contre l
 Les référents fraude départementaux doivent élaborer un plan de contrôle de ces tiers de confiance afin de vérifier la sécurisation de leurs processus de délivrance, mais également leur participation active à la lutte
 
 <!-- p. 39 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 GAINS DE PRODUCTIVITÉ ET QUALITÉ DE SERVICES : LA DÉMATÉRIALISATION DE LA DÉLIVRANCE DE TITRES PAR LES PRÉFECTURES
 
@@ -674,12 +638,9 @@ La Cour formule les recommandations suivantes à l’État :
 \6. définir une stratégie nationale de lutte contre la fraude à l’identité, à l’immatriculation et aux droits à conduire, permettant notamment de veiller au déploiement et au renforcement des outils numériques de contrôle et de détection, avec une attention particulière pour les « tiers de confiance ».
 
 <!-- p. 41 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
-
-## Réponses
 
 <!-- tableau id=p041-t219 pages=41 -->
-Réponses
+- **Titre** : Réponses
 
 |  |
 | --- |
@@ -693,7 +654,6 @@ Réponses
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ###### RÉPONSE DU MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
@@ -708,7 +668,6 @@ S’agissant des relations avec les usagers, le ministère de l’action et des 
 À cet égard, le travail qu’ont commencé à mener depuis plusieurs mois le ministère de l’intérieur et son opérateur mérite d’être salué. Il conviendra néanmoins de rester vigilant sur les évolutions à venir.
 
 <!-- p. 43 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 GAINS DE PRODUCTIVITÉ ET QUALITÉ DE SERVICES : LA DÉMATÉRIALISATION DE LA DÉLIVRANCE DE TITRES PAR LES PRÉFECTURES
 
@@ -728,7 +687,6 @@ S'agissant de la cinquième recommandation, préconisant de revenir sur la gratu
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 <!-- tableau id=p044-t154 pages=44 -->
 |  |
@@ -748,7 +706,6 @@ Quant à l’indemnisation par la dotation spécifique, elle est toujours loin d
 Enfin, la promotion de l’utilisation des dispositifs de recueil mobiles que vous préconisez correspond à une demande faite avec insistance par l’AMF depuis 2016. Toutefois, les modalités d’utilisation de ces équipements, parfois déficients, n’ont jamais été sérieusement étudiées et les maires des communes équipées en DR estiment, à juste titre, que leurs agents ne sont ni habilités ni juridiquement protégés pour effectuer des déplacements dans d’autres communes que les leurs. Ce point fondamental devra être revu au préalable dans le cadre plus général des réflexions sur l’accès aux services publics par des moyens mobiles.
 
 <!-- p. 45 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 # 2 La transformation numérique au ministère de la transition écologique et solidaire : un engagement à confirmer
 
@@ -762,7 +719,6 @@ Si elle constate une réelle volonté du ministère de la transition écologique
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ### I - Un engagement réel du ministère et de ses opérateurs dans la transformation numérique
 
@@ -779,7 +735,6 @@ Les coûts complets de la collecte, de la gestion et de la diffusion des donnée
 [^13]: 13 Un système d’information est un ensemble organisé de ressources (matériels, logiciels, personnels, données et procédures) qui permet de regrouper, classifier, traiter et diffuser de l’information dans un environnement donné. 14 Une interface de programmation applicative (ou API) est un ensemble de fonctions informatiques par lesquelles deux logiciels interagissent et échangent automatiquement des données par internet en flux continu. 15 Dans ce montant, la part des dépenses de personnel, qui est de 35 %, correspond à la mise en œuvre de réseaux de mesure, à l’animation, au contrôle de la qualité des données et à leur interprétation au service de la politique de l’eau, en particulier par les services de terrain de l’État et de ses établissements publics.
 
 <!-- p. 47 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LA TRANSFORMATION NUMÉRIQUE AU MINISTÈRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE : UN ENGAGEMENT À CONFIRMER
 
@@ -799,7 +754,6 @@ Dans le cadre de l’ouverture des données publiques16, l’IGN propose, depuis
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ###### Carte n° 1 : exemple de carte du Géoportail (littoral vendéen)
 
@@ -810,7 +764,6 @@ Les statistiques d’utilisation de Géoportail, fournies par l’IGN pour le pr
 [^17]: 17 Les données géographiques souveraines sont celles dont l’État a besoin pour exercer ses missions en matière de défense, de sécurité, de fiscalité, de protection de l’environnement, de transports, par exemple. Elles font dès lors référence et sont certifiées.
 
 <!-- p. 49 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LA TRANSFORMATION NUMÉRIQUE AU MINISTÈRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE : UN ENGAGEMENT À CONFIRMER
 
@@ -832,7 +785,6 @@ Le ministère a mis au point en 2018 un outil permettant de connaître instantan
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Autre exemple : Vigicrues, le site de prévision des crues, est une base de données ouverte au public dont l’utilisation est simple et intuitive et dont la fréquentation est importante (12 millions de visiteurs pour les trois dernières années)23. L’objectif à moyen terme, actuellement à l’étude, est de disposer sur le site d’avertissements personnalisés et de développer une version pour téléphone portable.
 
@@ -849,7 +801,6 @@ La solution « trackdéchets », en cours de développement avec la fabrique num
 [^23]: 23 www.vigicrues.gouv.fr. 24 cobot.beta.gouv.fr. 25 L’amiante, les déchets d’activités de soins à risque infectieux, les véhicules hors d'usage, les fluides frigorigènes.
 
 <!-- p. 51 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LA TRANSFORMATION NUMÉRIQUE AU MINISTÈRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE : UN ENGAGEMENT À CONFIRMER
 
@@ -869,7 +820,6 @@ Les projets qui bénéficient de la fabrique numérique sont de taille modeste. 
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Les enjeux, pour ces dispositifs innovants de taille modeste, sont celui du déploiement à grande échelle et celui de l’articulation avec l’infrastructure informatique ministérielle. Le secrétariat général du ministère dispose à cet effet d’experts chargés de veiller à cette cohérence26.
 
@@ -882,7 +832,6 @@ Le secrétariat général a élaboré le plan de transformation numérique du mi
 26 Le conseil général de l’environnement et du développement durable, a relevé le risque, toutefois faible, d’une mauvaise conciliation des couches applicatives, des techniques et des infrastructures, grâce à une appréhension satisfaisante de la cartographie applicative, des interopérabilités et des infrastructures (CGEDD, juin 2019, audit de la gouvernance des systèmes d’information et de la transformation numérique au MTES). 27 L’administrateur général des données a été institué par le décret n° 2014-1050 du 16 septembre 2014. Placé sous l’autorité du Premier ministre, il coordonne l’action des administrations en matière d’inventaire, de gouvernance, de production, de circulation et d’exploitation des données. À la DINSIC a succédé la direction interministérielle du numérique (DINUM), créée par un décret du 25 octobre 2019. 28 Le plan définit en 16 fiches-actions une stratégie numérique autour de trois axes : favoriser l’évolution des pratiques numériques ; activer la donnée au bénéfice des utilisateurs, des métiers et du pilotage ministériel ; accélérer la transformation numérique de l’administration centrée sur les utilisateurs. 29 La méthode agile est un mode de développement de projets (fréquemment informatiques) reposant sur des itérations fréquentes avec les commanditaires. En se dispensant de cahiers des charges détaillés, la méthode agile recherche la satisfaction des besoins du commanditaire avec une forte mobilisation de ce dernier dans les tests des versions successives du produit final.
 
 <!-- p. 53 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LA TRANSFORMATION NUMÉRIQUE AU MINISTÈRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE : UN ENGAGEMENT À CONFIRMER
 
@@ -906,7 +855,6 @@ En application du principe du guichet unique, les demandes de permis de construi
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Le coût global du projet de dématérialisation est estimé à 5,7 M€ sur
 
@@ -925,7 +873,6 @@ Le secrétariat général ne dispose cependant que depuis 2018 d’une vision gl
 Or les opérateurs du ministère y sont engagés à des degrés divers. La Cour avait souligné en 2018, dans un référé portant sur la valorisation des données de trois de ces opérateurs (Météo-France, l’IGN et le Centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement – Cerema), l’importance des conséquences de cette
 
 <!-- p. 55 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LA TRANSFORMATION NUMÉRIQUE AU MINISTÈRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE : UN ENGAGEMENT À CONFIRMER
 
@@ -945,7 +892,6 @@ Pourtant, la DINSIC a mis à disposition des services de l’État une « métho
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 En principe, tous les projets d’un montant supérieur à 9 M€ y sont obligatoirement soumis31. Mais, à ce jour, seuls quatre projets numériques du ministère ont fait l’objet d’une telle analyse : les deux projets interministériels (OSHIMAE32 et RENOIRH), le Géoportail développé par l’IGN et la solution « T3P » d’enregistrement des véhicules de tourisme avec chauffeur (en cours de lancement).
 
@@ -960,7 +906,6 @@ Le MTES devrait se doter d’outils de ce type, cohérents avec le programme « 
 [^31]: 31 Ils sont obligatoirement soumis pour avis conforme à la DINSIC selon l’article 3 du décret n° 2014-879 du 1er août 2014 et l’arrêté du 14 novembre 2014. 32 Le projet OSHIMAE pour « offre de services d’hébergement interministériels mutualisés agriculture écologie », est porté par le ministère de l’agriculture et de l’alimentation et financé par quatre entités partenaires : le MAA, le ministère de la transition écologique et solidaire, l’IGN et la Caisse des dépôts et consignations au titre des plans d'investissements d'avenir. 33 Green Tech : évaluer et optimiser la prise en compte du développement durable dans les politiques d’achat et les choix techniques opérés.
 
 <!-- p. 57 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LA TRANSFORMATION NUMÉRIQUE AU MINISTÈRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE : UN ENGAGEMENT À CONFIRMER
 
@@ -985,12 +930,9 @@ Le ministère devra, par ailleurs, se doter d’outils de suivi et d’évaluati
 [^34]: 34 Ademe, Le potentiel de contribution du numérique à la réduction des impacts environnementaux : état des lieux et enjeux pour la prospective, décembre 2016.
 
 <!-- p. 59 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
-
-## Réponses
 
 <!-- tableau id=p059-t219 pages=59 -->
-Réponses
+- **Titre** : Réponses
 
 |  |
 | --- |
@@ -998,10 +940,8 @@ Réponses
 | Réponse du président du conseil d’administration de l’Agence de l’environnement et de la maîtrise de l’énergie ..................................... 61 |
 <!-- /tableau -->
 
-#### Destinataires n’ayant pas d’observation
-
 <!-- tableau id=p059-t333 pages=59 -->
-Destinataires n’ayant pas d’observation
+- **Titre** : Destinataires n’ayant pas d’observation
 
 |  |
 | --- |
@@ -1011,7 +951,6 @@ Destinataires n’ayant pas d’observation
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ###### RÉPONSE DU PREMIER MINISTRE
 
@@ -1024,7 +963,6 @@ Suite à la diffusion de votre rapport provisoire, un travail a d’ores et déj
 En parallèle, le ministère, sur proposition de la DINUM animera l’action GreenTech du programme interministériel du numérique Tech.Gouv.
 
 <!-- p. 61 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LA TRANSFORMATION NUMÉRIQUE AU MINISTÈRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE : UN ENGAGEMENT À CONFIRMER
 
@@ -1056,7 +994,6 @@ La stratégie numérique de l’Ademe, au service de la réalisation de ses miss
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Ce modèle reproductible se veut être le nouveau standard des transformations numériques que l’Ademe pourrait promouvoir.
 
@@ -1069,7 +1006,6 @@ Pour cela, l’Ademe doit aussi se connecter à de nouveaux acteurs, différents
 [^38]: 38 Baromètre du Numérique 2019 : Enquête sur la diffusion des technologies de l’information et de la communication dans la société française en 2019 (ARCEP, Conseil général de l’économie, Mission Société numérique). En dix ans, la proportion de Français voyant le numérique comme une opportunité s’est inversée. Ils sont maintenant 44 % à considérer le numérique comme une menace (contre 35 % en 2008 – 38 % le voient comme une chance). La moitié des interrogés appréhende les impacts environnementaux du numérique tout en s’estimant mal informés. 8 Français sur 10 ont ainsi envie de réduire l’empreinte environnementale de leurs équipements et 69 % souhaitent réduire l’impact de leurs usages.
 
 <!-- p. 63 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 # 3 Le dossier pharmaceutique : un outil au service de la santé publique
 
@@ -1085,7 +1021,6 @@ Dix ans après sa généralisation dans les pharmacies d’officine, la Cour a d
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ### I - Une montée en charge rapide au prix de l’acceptation de certaines imperfections
 
@@ -1102,7 +1037,6 @@ Le dossier pharmaceutique est un outil professionnel mis à la disposition des p
 Source : Cour des comptes
 
 <!-- p. 65 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LE DOSSIER PHARMACEUTIQUE : UN OUTIL AU SERIVICE DE LA SANTÉ PUBLIQUE
 
@@ -1120,7 +1054,6 @@ Le DP-Patient a été conçu pour sécuriser la dispensation des médicaments en
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Le recours au dossier pharmaceutique est particulièrement utile pour les patients qui consomment plusieurs médicaments ou qui sont atteints de maladies chroniques, et les personnes qui fréquentent plusieurs pharmacies, par exemple lors de déplacements ou d’achats de médicaments dans une pharmacie de garde. Il permet aussi de sécuriser la dispensation en cas d’oubli d’ordonnance.
 
@@ -1137,7 +1070,6 @@ Au total, 334 rappels ont été réalisés depuis 2011 ; ils ont essentiellement
 [^47]: 47 La prise en compte des officines qui ont désactivé leur connexion au dossier pharmaceutique porte ce taux à 98,45 % d’officines effectivement connectées au 31 mars 2019.
 
 <!-- p. 67 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LE DOSSIER PHARMACEUTIQUE : UN OUTIL AU SERIVICE DE LA SANTÉ PUBLIQUE
 
@@ -1159,7 +1091,6 @@ Dès la conception du dossier pharmaceutique, le CNOP a anticipé les différent
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Un audit informatique conduit par la Cour48 a permis de constater que le système informatique prenait en compte les meilleurs standards technologiques actuels et répondait aux exigences très fortes de disponibilité de l’outil, qui doit être utilisable en permanence et produire des résultats en quelques secondes. Le développement et l’hébergement du système informatique sont externalisés auprès d’un hébergeur de données de santé certifié. Plusieurs mesures de sécurité garantissent, par ailleurs, le respect des exigences de sécurité et de confidentialité des données du dossier pharmaceutique. Ces dernières sont chiffrées. L’accès aux dossiers individuels est réservé aux professionnels de santé, soumis au secret professionnel. Il repose aujourd’hui sur un système de double authentification par la présentation simultanée de la carte de professionnel de santé et de la carte Vitale du patient. Les accès des collaborateurs du CNOP et de l’hébergeur aux données sont étroitement encadrés.
 
@@ -1170,7 +1101,6 @@ Enfin, le budget du dossier pharmaceutique est équilibré ou excédentaire depu
 [^48]: 48 La Cour a réalisé un audit informatique fondé sur la norme ISO 27001, le référentiel COBIT et des référentiels de l’Agence nationale de la sécurité des systèmes d’information. Ont notamment été examinées la sécurité physique et logique des données, la politique de gestion des risques et les relations entre le CNOP et son prestataire informatique. 49 L’excédent était de l’ordre de 400 000 € en 2018.
 
 <!-- p. 69 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LE DOSSIER PHARMACEUTIQUE : UN OUTIL AU SERIVICE DE LA SANTÉ PUBLIQUE
 
@@ -1192,7 +1122,6 @@ En 2018, 60 % de la population disposait d’un dossier pharmaceutique actif50. 
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ###### Graphique n° 2 : part de la population ayant un dossier pharmaceutique actif par tranche d’âge
 
@@ -1205,7 +1134,6 @@ Par ailleurs, le DP-Patient ne contient pas l’ensemble des médicaments déliv
 Alors que la Cour avait déjà constaté l’absence d’évaluation des effets du DP-Patient sur la prévention des effets indésirables des médicaments, il n’y a pas eu, jusqu’à aujourd’hui, d’études suffisantes sur la valeur ajoutée en matière de santé et de dépenses d’assurance maladie des différentes fonctionnalités du dossier pharmaceutique.
 
 <!-- p. 71 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LE DOSSIER PHARMACEUTIQUE : UN OUTIL AU SERIVICE DE LA SANTÉ PUBLIQUE
 
@@ -1227,7 +1155,6 @@ Ainsi, le patient doit consentir à l’ouverture de son dossier pharmaceutique 
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Toutefois, la portée réelle de cette procédure et son respect sont difficiles à documenter. La CNIL a été saisie d’une quinzaine de plaintes d’usagers et de pharmaciens pour des ouvertures sans consentement. Ce faible nombre pourrait s’expliquer par le déficit d’information des patients, qui ignorent souvent s’ils disposent ou non d’un dossier pharmaceutique. Par ailleurs, les deux contrôles menés auprès de l’hébergeur du dossier pharmaceutique par la CNIL en 2015 ont révélé l’existence de 7 362 dossiers inactifs53 (sur plus de 38 millions de dossiers actifs), qui auraient dû être supprimés54.
 
@@ -1242,7 +1169,6 @@ La relance par la Caisse nationale d’assurance maladie (CNAM) du DMP invite à
 [^53]: 53 Un dossier est dit inactif lorsqu’il n’a pas été consulté ni alimenté depuis 36 mois. 54 Ces dossiers ont été supprimés en 2016, à la suite de ces contrôles. 55 Cour des comptes, Le coût du dossier médical personnel depuis sa mise en place, communication à la commission des finances de l’Assemblée nationale, juillet 2012, disponible sur www.ccomptes.fr.
 
 <!-- p. 73 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LE DOSSIER PHARMACEUTIQUE : UN OUTIL AU SERIVICE DE LA SANTÉ PUBLIQUE
 
@@ -1264,7 +1190,6 @@ En outre, la durée de consultation des données par le pharmacien, limitée à 
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ###### 3 - Développer l’usage du dossier pharmaceutique dans les établissements de santé
 
@@ -1279,7 +1204,6 @@ L’usage du dossier pharmaceutique dans les établissements de santé se heurte
 [^60]: 60 La rétrocession hospitalière désigne la dispensation par des pharmacies à usage intérieur de médicaments à des patients non hospitalisés.
 
 <!-- p. 75 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LE DOSSIER PHARMACEUTIQUE : UN OUTIL AU SERIVICE DE LA SANTÉ PUBLIQUE
 
@@ -1301,7 +1225,6 @@ De plus, les grossistes-répartiteurs et les établissements de santé n’utili
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ###### 2 - Encourager l’exploitation du DP-Suivi sanitaire dans un cadre juridique clarifié
 
@@ -1316,7 +1239,6 @@ De plus, les pouvoirs publics n’ont pas défini les modalités d’articulatio
 [^62]: 62 Informations sur les médicaments (code identifiant de présentation (CIP), quantité et date de dispensation), sexe et âge des patients, département de dispensation, indicateurs d’activité des officines et référentiels externes (sur la population, sur des événements environnementaux comme les pics de pollution, etc.). 63 Cette base est alimentée quotidiennement alors que les données de remboursement de l’assurance maladie ne sont accessibles qu’avec un décalage de 4,3 jours.
 
 <!-- p. 77 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LE DOSSIER PHARMACEUTIQUE : UN OUTIL AU SERIVICE DE LA SANTÉ PUBLIQUE
 
@@ -1336,7 +1258,6 @@ Le CNOP a adopté une approche volontariste, faisant du dossier pharmaceutique u
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Par ailleurs, certaines complémentarités entre les deux outils sont trop peu exploitées. Ainsi, alors que la CNAM développe un module de rappel vaccinal dans le DMP, qui sera alimenté à titre volontaire par les professionnels de santé et les patients, les données du dossier pharmaceutique concernant les vaccins66 pourraient être utilisées pour ce projet. La CNAM expérimente aussi la prescription électronique, qui fournira des données sur les prescriptions et les délivrances de médicaments, proches de celles du dossier pharmaceutique. La généralisation de la prescription électronique de médicaments est prévue pour 2020. L’intégration dans le dossier pharmaceutique des données des prescriptions électroniques procurerait aux pharmaciens et aux médecins des établissements de santé des informations utiles sur les prescriptions passées, en attendant que le dossier médical partagé les leur fournisse.
 
@@ -1349,7 +1270,6 @@ La loi du 24 juillet 2019 prévoit l’ouverture aux patients de leurs données 
 [^66]: 66 Par décret du 24 février 2015 pris en application de l’article 47 de la loi de financement de la sécurité sociale pour 2014, les informations relatives aux vaccins sont consultables pendant 21 ans pour permettre aux pharmaciens de contribuer au suivi vaccinal de la population.
 
 <!-- p. 79 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LE DOSSIER PHARMACEUTIQUE : UN OUTIL AU SERIVICE DE LA SANTÉ PUBLIQUE
 
@@ -1369,7 +1289,6 @@ En tout état de de cause, les évolutions futures devraient garantir l’accès
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -1388,7 +1307,6 @@ C’est pourquoi la Cour formule les recommandations suivantes à l’attention 
 \3. faciliter la création et étendre l’utilisation des dossiers pharmaceutiques individuels en autorisant des créations automatiques sauf opposition du patient, en supprimant l’obligation d’utiliser la carte Vitale pour y accéder et en augmentant la durée de consultation des données ;
 
 <!-- p. 81 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LE DOSSIER PHARMACEUTIQUE : UN OUTIL AU SERIVICE DE LA SANTÉ PUBLIQUE
 
@@ -1403,12 +1321,9 @@ LE DOSSIER PHARMACEUTIQUE : UN OUTIL AU SERIVICE DE LA SANTÉ PUBLIQUE
 \7. réaliser de manière prioritaire le raccordement du dossier pharmaceutique au dossier médical partagé et à l’espace numérique de santé.
 
 <!-- p. 83 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
-
-## Réponses
 
 <!-- tableau id=p083-t219 pages=83 -->
-Réponses
+- **Titre** : Réponses
 
 |  |
 | --- |
@@ -1422,7 +1337,6 @@ Réponses
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ###### RÉPONSE DE LA MINISTRE DES SOLIDARITÉS ET DE LA SANTÉ
 
@@ -1439,7 +1353,6 @@ Enfin nous partageons le constat ayant conduit aux recommandations n° 5 et n° 
 [^68]: 68 Rendre obligatoire le recours aux fonctionnalités du DP-Ruptures et DP-Rappels pour les grossistes-répartiteurs et améliorer les informations échangées en matière de rupture d’approvisionnement ; Favoriser l’utilisation des données issues du dossier pharmaceutique en améliorant la qualité des données.
 
 <!-- p. 85 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LE DOSSIER PHARMACEUTIQUE : UN OUTIL AU SERIVICE DE LA SANTÉ PUBLIQUE
 
@@ -1459,7 +1372,6 @@ La Cnam partage l’analyse de la Cour concernant la nécessité de raccorder le
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Par ailleurs au sujet du carnet de vaccination, le rapport indique « alors que la CNAM développe un module de rappel vaccinal dans le DMP, qui sera alimenté à titre volontaire par les professionnels de santé et les patients, les données du dossier pharmaceutique concernant les vaccins pourraient être utilisées pour ce projet ». Il convient de préciser que les données relatives aux vaccins dans le dossier pharmaceutique concernent les vaccins délivrés en officines, sans indication sur leur réelle injection. Le module en cours de développement dans le DMP permettrait lui d’avoir l’information sur la date et l’identité du professionnel ayant vacciné le patient.
 
@@ -1474,7 +1386,6 @@ Nous estimons que le rapport, qui résume les échanges que nous avons eus penda
 - Le recours au dossier pharmaceutique est particulièrement utile pour les patients qui consomment plusieurs médicaments ou qui sont atteints de maladies chroniques, et les personnes qui fréquentent plusieurs pharmacies, par exemple lors de déplacements ou d’achats de médicaments dans une pharmacie de garde. Il permet aussi de sécuriser la dispensation en cas d’oubli d’ordonnance.
 
 <!-- p. 87 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LE DOSSIER PHARMACEUTIQUE : UN OUTIL AU SERIVICE DE LA SANTÉ PUBLIQUE
 
@@ -1496,7 +1407,6 @@ Enfin nous nous réjouissons qu’un audit informatique conduit par la Cour ait 
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Sur le fait qu’une clarification du cadre juridique du DP Suivi sanitaire est une condition indispensable au développement de son utilisation et que cette base de données anonymes, mise en place par le CNOP, n’a fait l’objet d’aucune autorisation légale ni d’autorisation de la CNIL, ni d’information des pharmaciens ou des patients lors de l’ouverture de leur DP : il s’agit effectivement pour nous d’une base conçue pour suivre des volumes de médicaments dispensés, sans référence à des patients. En cela elle est très comparable à la base Medic’AM mise en libre accès par l’Assurance Maladie sur internet, à ceci près que les données de la BDA du CNOP sont disponibles dès J+1.
 
@@ -1511,7 +1421,6 @@ Recommandation n° 2 : conforter le dossier pharmaceutique en inscrivant toutes 
 Nous serions favorables à ce que la mise en œuvre des services DP-Rappels, DP-Alertes et DP-Ruptures vienne compléter de manière plus détaillée les missions de l’Ordre dans le Code de la Santé Publique, tout
 
 <!-- p. 89 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LE DOSSIER PHARMACEUTIQUE : UN OUTIL AU SERIVICE DE LA SANTÉ PUBLIQUE
 
@@ -1537,7 +1446,6 @@ Le CNOP adhère à cette recommandation. Des travaux sont en cours pour fournir 
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Recommandation n° 6 : favoriser l’utilisation des données issues du dossier pharmaceutique en améliorant la qualité des données et en intégrant la base de données anonymes dans la plateforme des données de santé ;
 
@@ -1550,7 +1458,6 @@ Le CNOP adhère à cette recommandation générale et souhaite rappeler que l’
 L’Ordre a entrepris des travaux visant à développer un accès direct des patients à leur DP, ce qui leur permettrait de gérer directement l’édition du contenu et des traces d’intervention, la suppression de leur DP et l’entrée ou la sortie de la liste d’opposition. Dans ce contexte, nous nous réjouissons de l’arrivée annoncée de l’ENS qui donnera un cadre aux patients qui le souhaitent pour interconnecter entre elles les différentes applications de santé qui les concernent, dont le DP.
 
 <!-- p. 91 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 # Les moyens numériques au service de l’efficacité des acteurs publics
 
@@ -1563,7 +1470,6 @@ L’Ordre a entrepris des travaux visant à développer un accès direct des pat
 #### - Les données du ministère de l’agriculture et de l’alimentation : un potentiel à mieux exploiter
 
 <!-- p. 93 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 # 1 Les services numériques de Pôle emploi : une transformation stratégique, des défis importants
 
@@ -1579,7 +1485,6 @@ Il ressort des investigations menées par la Cour sur la période 2012-2019, que
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ### I - Le développement de l’offre de services numériques : un axe stratégique majeur, des points de vigilance
 
@@ -1596,7 +1501,6 @@ Le développement des services numériques constitue une des réponses à la ges
 Source : données Pôle emploi
 
 <!-- p. 95 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES SERVICES NUMÉRIQUES DE PÔLE EMPLOI : UNE TRANSFORMATION STRATÉGIQUE, DES DÉFIS IMPORTANTS
 
@@ -1616,7 +1520,6 @@ Le développement des services numériques répond non seulement à la nécessit
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 b) Une transformation numérique cohérente avec la stratégie
 
@@ -1635,7 +1538,6 @@ Ainsi, par la dématérialisation complète de la procédure d’inscription, un
 [^73]: 73 Les demandeurs d’emploi qui entrent dans le champ de l’accompagnement sont placés dans trois catégories : les plus autonomes (33 % environ) sont en « suivi » ; les personnes dans une situation intermédiaire (48 %) sont en accompagnement « guidé » ; les plus en difficulté (16 %) sont en accompagnement « renforcé ».
 
 <!-- p. 97 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES SERVICES NUMÉRIQUES DE PÔLE EMPLOI : UNE TRANSFORMATION STRATÉGIQUE, DES DÉFIS IMPORTANTS
 
@@ -1657,7 +1559,6 @@ Au-delà des importants services de base accessibles depuis l’espace personnel
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 b) Les services d’aide au recrutement
 
@@ -1676,7 +1577,6 @@ En sa qualité d’opérateur de service public, Pôle emploi met aujourd’hui 
 [^74]: 74 Enquête Médiamétrie, mars 2019 : Pôle emploi (10,7 million), Indeed (6,5 million), Regionsjob (2,4 millions), Juritravail (2,1 millions), Leboncoin (1,7 millions).
 
 <!-- p. 99 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES SERVICES NUMÉRIQUES DE PÔLE EMPLOI : UNE TRANSFORMATION STRATÉGIQUE, DES DÉFIS IMPORTANTS
 
@@ -1694,7 +1594,6 @@ Enfin, par l’essor du numérique, Pôle emploi souhaite promouvoir l’approch
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ###### 4 - Un positionnement et une image modifiés sous l’effet du numérique
 
@@ -1709,7 +1608,6 @@ Pôle emploi utilise, en outre, sa transformation numérique comme levier d’é
 [^80]: 80 Il s’agit du taux de satisfaction des demandeurs d’emploi concernant le suivi dont ils bénéficient, du taux de satisfaction des demandeurs d’emploi concernant les informations sur les sujets liés aux allocations, du taux de satisfaction concernant le traitement de la dernière opération de recrutement par Pôle emploi et enfin du taux de satisfaction des demandeurs d’emploi et des employeurs sur les services numériques. En 2018, le taux de satisfaction des utilisateurs sur les services numériques mesuré par l’institut de sondage auquel recourt Pôle emploi était de 90 %, en hausse de 17,3 points depuis 2014, chiffre supérieur aux autres taux de satisfaction de l’opérateur qui avoisinent 70 %. 81 Étude cabinet Gartner : comparaison de la maturité des services numériques offerts par sept services publics européens portant sur l’activité de l’année 2017.
 
 <!-- p. 101 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES SERVICES NUMÉRIQUES DE PÔLE EMPLOI : UNE TRANSFORMATION STRATÉGIQUE, DES DÉFIS IMPORTANTS
 
@@ -1733,7 +1631,6 @@ En outre, au-delà de cette question, l’approche que développe aujourd’hui 
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ###### 2 - Le bilan décevant de l’« emploi store »
 
@@ -1750,7 +1647,6 @@ La mise en place d’un véritable pilotage de l’offre de services d’aide à
 [^84]: 84 Il s’agit dans l’ordre de : « La bonne boîte », « CVDesignR », « Information sur le marché du travail », « La bonne formation », « Recherche d’offres ».
 
 <!-- p. 103 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES SERVICES NUMÉRIQUES DE PÔLE EMPLOI : UNE TRANSFORMATION STRATÉGIQUE, DES DÉFIS IMPORTANTS
 
@@ -1776,7 +1672,6 @@ Mise en place en 2016, la dématérialisation complète de la procédure d’ins
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Une autre évolution importante, en partie liée à la transformation numérique, est la modification des horaires d’ouverture au public des agences. Jusqu’en 201586, l’accueil « sur flux » en agence était ouvert toute la journée aux demandeurs d’emploi. Depuis cette date, Pôle emploi a restreint l’accueil des agences à la matinée : les après-midi sont désormais consacrés aux rendez-vous planifiés avec les demandeurs d’emploi et aux ateliers d’aide à la recherche d’emploi. En contrepartie, les demandeurs d’emploi disposent de l’adresse électronique de leur conseiller avec lequel ils peuvent correspondre par courriel.
 
@@ -1791,7 +1686,6 @@ Les données les plus précises dont dispose Pôle emploi en matière de gains d
 [^86]: 86 La décision a été prise lors de la séance du conseil d’administration du 20 mai 2015.
 
 <!-- p. 105 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES SERVICES NUMÉRIQUES DE PÔLE EMPLOI : UNE TRANSFORMATION STRATÉGIQUE, DES DÉFIS IMPORTANTS
 
@@ -1813,7 +1707,6 @@ La transformation numérique est appelée à se poursuivre et elle devrait offri
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Le développement numérique offre également l’occasion d’optimiser l’organisation territoriale de Pôle emploi. Le numérique rend possible de nouvelles formes d’organisation, comme la mutualisation des activités entre agences, les différents canaux de communication avec les bénéficiaires et le télétravail des conseillers. Dans un contexte de réaffirmation des besoins de proximité des services publics, les possibilités offertes par le numérique invitent à réfléchir à une évolution de l’organisation territoriale de Pôle emploi. La permanence de conseillers de Pôle emploi au sein des maisons France services89, comme l’élargissement des mutualisations d’activité entre agences, pourraient être explorés dans ce cadre.
 
@@ -1826,7 +1719,6 @@ Il serait utile, par exemple, de mieux mesurer l’usage des services numérique
 [^88]: 88 L’opérateur a d’ailleurs été retenu pour un projet fondé sur cette technologie (Intelligence emploi), dans le cadre du premier appel à projets du fonds pour la transformation de l’action publique (FTAP). 89 Le nouveau nom des Maisons de services au public (MSAP).
 
 <!-- p. 107 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES SERVICES NUMÉRIQUES DE PÔLE EMPLOI : UNE TRANSFORMATION STRATÉGIQUE, DES DÉFIS IMPORTANTS
 
@@ -1850,7 +1742,6 @@ Le développement du numérique et les enjeux de professionnalisation et de pers
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 La transformation numérique pousse ainsi à de profondes modifications du contenu des métiers et de l’environnement de travail en agence. Pôle emploi a accompagné ces changements par la mise en place d’une organisation spécifique et par un important effort de formation, des salariés comme de l’encadrement. Les derniers résultats du baromètre social 2018 révèlent cependant une difficulté des salariés à suivre le rythme soutenu des transformations90, pourtant appelées à se poursuivre.
 
@@ -1865,7 +1756,6 @@ Outre l’évolution de l’organisation, Pôle emploi a également fait le choi
 [^90]: 90 En 2018, le rythme de transformation semble trop rapide à 68 % des salariés de Pôle emploi (contre 59 % en 2017). 91 La trajectoire d’évolution du système d’information (TESI). 92 La direction de l’expérience utilisateur du digital (DEUD) a été créée au sein de la direction générale chargée de l’offre de services. 93 La méthode agile est un mode de développement de projets (fréquemment informatiques) reposant sur des itérations fréquentes avec les commanditaires. En se dispensant de cahiers des charges détaillés, la méthode agile recherche la satisfaction des besoins du commanditaire avec une forte mobilisation de ce dernier dans les tests des versions successives du produit final.
 
 <!-- p. 109 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES SERVICES NUMÉRIQUES DE PÔLE EMPLOI : UNE TRANSFORMATION STRATÉGIQUE, DES DÉFIS IMPORTANTS
 
@@ -1889,7 +1779,6 @@ Deux autres défis d’importance méritent également d’être soulignés. En 
 
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Enfin, le volume des données produites renforce les enjeux relatifs à la mise en conformité au règlement général sur la protection des données (RGPD). La mise en conformité au RGPD, fixée au 25 mai 2018, n’était pas encore finalisée en juillet 2019. Compte tenu de la sensibilité particulière de cette question, elle doit être une priorité des prochains mois.
 
@@ -1914,12 +1803,9 @@ En conséquence, la Cour formule les recommandations suivantes :
 \5. mettre en place un plan d’action en matière de gestion et de pilotage des données, en associant l’État et l’Unédic (Pôle emploi, ministères sociaux, Unédic).
 
 <!-- p. 111 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
-
-## Réponses
 
 <!-- tableau id=p111-t219 pages=111 -->
-Réponses
+- **Titre** : Réponses
 
 |  |
 | --- |
@@ -1932,7 +1818,6 @@ Réponses
 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ###### RÉPONSE DE LA MINISTRE DU TRAVAIL
 
@@ -1943,7 +1828,6 @@ Je note tout d’abord avec satisfaction qu’il ressort de vos investigations q
 Je constate ensuite que les défis que vous cernez pour Pôle emploi pour les prochaines années recoupent très largement ceux identifiés par le ministère. Tout d’abord, je relève la nécessité pour l’opérateur de continuer à orienter les demandeurs d’emploi dans l’utilisation de ses services en ligne, en autonomie chaque fois que cela est possible ; et de les accompagner lorsqu’ils rencontrent des difficultés avec le numérique.
 
 <!-- p. 113 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES SERVICES NUMÉRIQUES DE PÔLE EMPLOI : UNE TRANSFORMATION STRATÉGIQUE, DES DÉFIS IMPORTANTS
 
@@ -1955,7 +1839,6 @@ Je partage ensuite votre constat sur le caractère prioritaire à donner aux inv
 
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 En dernier point, s’agissant de votre recommandation à Pôle emploi, aux ministères sociaux et à l’Unedic de mettre en œuvre un plan d'action en matière de gestion et de pilotage des données, j’indiquerais que les services des ministères sociaux collaborent effectivement avec Pôle emploi et l’Unedic dans un souci de fluidification des échanges de données permettant d’assurer une meilleure articulation des services des différents acteurs des politiques de l’emploi, de la formation professionnelle et de la cohésion sociale tout en garantissant le respect de la réglementation protectrice des droits des individus en matière de gestion des données personnelles. Notre ambition est d’améliorer les modalités de communication entre systèmes d’information afin de permettre un pilotage partagé des politiques et d’optimiser la prise en charge des publics dans la perspective du principe « dites-le nous une fois ».
 
@@ -1968,7 +1851,6 @@ En conclusion, il me semble que le développement du numérique au cours de la p
 La Cour reconnait que cette transformation, initiée par Pôle emploi en 2015, a permis de mettre à la disposition des demandeurs d’emploi et des entreprises une offre de services variée. Elle note aussi que, grâce à cette transformation numérique, Pôle emploi a pu différencier et personnaliser l’accompagnement des demandeurs d’emploi, rendre plus autonomes dans leur recherche d’emploi les demandeurs d’emploi qui en ont les capacités, renforcer l’appui aux demandeurs d’emploi les plus en
 
 <!-- p. 115 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES SERVICES NUMÉRIQUES DE PÔLE EMPLOI : UNE TRANSFORMATION STRATÉGIQUE, DES DÉFIS IMPORTANTS
 
@@ -1990,7 +1872,6 @@ Je regrette que la Cour juge le bilan de l’Emploi store « décevant ». Je ne
 
 <!-- p. 116 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 L’utilisation de l’Emploi store répond à un vrai besoin. Comme l’étude restituée dans Eclairages et Synthèse #49 l’indique, en 2018 un quart des demandeurs d’emploi recherchant un emploi via internet avaient déjà consulté l’Emploi store (contre 12 % en 2016). Cette approche évaluative paraît plus convaincante que l’analyse de la fréquentation du site sur un mois réalisée par la Cour.
 
@@ -2003,7 +1884,6 @@ Au sujet de l’affirmation de la Cour, selon laquelle « l’action de Pôle em
 Par ailleurs, la Cour considère, à tort, que « pour une partie significative des demandeurs d’emploi, l’obligation de moyens de l’opérateur reposerait désormais moins sur le retour à l’emploi lui-même que sur les outils qu’il leur aura mis à disposition », arguant des quatre indicateurs stratégiques portant sur la satisfaction de nos publics. D’une part, la mesure de la satisfaction des publics est légitime, s’agissant d’un opérateur de services. D’autre part, l’obligation de résultats de Pôle emploi ne se limite pas à la satisfaction de ses usagers : quatre indicateurs stratégiques mesurent le retour à l’emploi (de manière globale et à la suite d’une formation) et orientent fortement l’action des agences locales.
 
 <!-- p. 117 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES SERVICES NUMÉRIQUES DE PÔLE EMPLOI : UNE TRANSFORMATION STRATÉGIQUE, DES DÉFIS IMPORTANTS
 
@@ -2021,7 +1901,6 @@ S’agissant de la qualité de service délivrée aux demandeurs d’emploi et a
 
 <!-- p. 118 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ###### 2.5. Sur la modernisation du socle applicatif et technique de Pôle emploi (recommandation n° 4)
 
@@ -2034,7 +1913,6 @@ Je tiens enfin à souligner que l’augmentation du parc informatique est ponctu
 La maîtrise et le pilotage des données sont un enjeu identifié et sur lequel Pôle emploi s’est organisé en mettant en place une gouvernance de la donnée permettant dans un premier temps de piloter notre politique d’ouverture des données, et plus récemment de mettre en place toutes les conditions d’une réelle maîtrise de nos données (référentiels, identification, qualités mais aussi organisation et moyens). Des travaux ont d’ores et déjà lieu avec l’État et de l’Unedic sur certains aspects
 
 <!-- p. 119 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES SERVICES NUMÉRIQUES DE PÔLE EMPLOI : UNE TRANSFORMATION STRATÉGIQUE, DES DÉFIS IMPORTANTS
 
@@ -2054,7 +1932,6 @@ En effet, la détection des demandeurs d’emploi en difficulté avec le numéri
 
 <!-- p. 120 -->
 <!-- entete-page: 120 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Aussi, faudra-t-il rester vigilant aux aspects de développement de l’autonomie, d’adéquation avec les besoins des demandeurs d’emploi accompagnés et des usages du numérique. À ce sujet, nous avons publié en juillet 2019 une étude sur « L’autonomie vue par les demandeurs d’emploi » mettant en évidence la différence entre autonomie dans la recherche d’emploi et autonomie dans l’usage du numérique.
 
@@ -2067,7 +1944,6 @@ En second lieu, au sujet des recommandations émises au titre du fonctionnement 
 Comme le mentionne la Cour dans son rapport, les systèmes d’information qui sont en voie d’obsolescence concernent essentiellement l’indemnisation et le recouvrement avec des risques forts pesant sur la continuité de la production et la connexion avec les données sociales nominatives. Par conséquent, au regard de la responsabilité légale de l’Unédic sur ces domaines et de sa contribution élevée au financement de Pôle emploi, il est essentiel que l’Unédic soit associée au projet de résorption de la dette technique et applicative afin que ses priorités et impératifs soient pleinement pris en compte.
 
 <!-- p. 121 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES SERVICES NUMÉRIQUES DE PÔLE EMPLOI : UNE TRANSFORMATION STRATÉGIQUE, DES DÉFIS IMPORTANTS
 
@@ -2080,7 +1956,6 @@ En définitive, nous insistons sur la nécessité d’un pilotage et d’un part
 Enfin, il nous semble important que Pôle emploi puisse être en capacité fonctionnelle et technique d’être connecté à son écosystème (sphère de l’emploi, du travail et de la protection sociale) à des fins d’optimisation des processus métiers de l’Assurance chômage (demande d’allocation, calcul du droit, liquidation, financement des retraites complémentaires, connaissance des fins de contrats de travail ou des embauches).
 
 <!-- p. 123 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 # 2 La numérisation de la demande de logement social : une procédure simplifiée pour les demandeurs, une gestion à fiabiliser
 
@@ -2096,7 +1971,6 @@ Des données du SNE, il ressort que moins d’une demande sur quatre (23 %) est 
 
 <!-- p. 124 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Le délai d’attribution d’un logement est en moyenne de 17 mois à l’échelle nationale mais il varie en réalité fortement, de deux à 47 mois selon le département. Si cette durée dépend d’abord de la tension locale entre offre et demande de logements, elle justifie le souhait largement exprimé d’une procédure plus simple et plus transparente.
 
@@ -2113,7 +1987,6 @@ La demande d’un logement social suit une procédure réglementaire stricte, d�
 [^98]: 98 Cf. Cour des comptes, La Caisse de garantie du logement locatif social, communication à la commission des finances du Sénat, mars 2019, disponible sur www.ccomptes.fr.
 
 <!-- p. 125 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LA NUMÉRISATION DE LA DEMANDE DE LOGEMENT SOCIAL : UNE PROCÉDURE SIMPLIFIÉE POUR LES DEMANDEURS, UNE GESTION À FIABILISER
 
@@ -2131,7 +2004,6 @@ La loi n° 98-657 du 29 juillet 1998 a imposé une certification du dépôt des 
 
 <!-- p. 126 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 L’État a confié depuis 2015 la gestion de ce SNE à un groupement d’intérêt public (GIP) soutenu par les services techniques du ministère chargé du logement. Outre l’enregistrement des demandes, le SNE attribue à chacune d’elles le numéro unique départemental et informe les demandeurs de l’obligation de renouvellement annuel de leur demande. Ce classement chronologique permet à chaque demandeur de faire valoir, auprès des commissions d’attribution, les droits liés à l’ancienneté de sa demande. La demande, une fois satisfaite, est radiée du fichier du département considéré mais cette radiation ne tient pas compte des éventuelles demandes formulées par le demandeur dans d’autres départements, sous d’autres numéros, ce qui explique la présence de doublons dans le fichier.
 
@@ -2146,7 +2018,6 @@ Depuis la loi Alur de 2014, il est possible de déposer, d’actualiser et de re
 [^99]: 99 www.demande-logement-social.gouv.fr.
 
 <!-- p. 127 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LA NUMÉRISATION DE LA DEMANDE DE LOGEMENT SOCIAL : UNE PROCÉDURE SIMPLIFIÉE POUR LES DEMANDEURS, UNE GESTION À FIABILISER
 
@@ -2170,7 +2041,6 @@ Les informations que le SNE est censé contenir ne sont pas complètes, en mati�
 
 <!-- p. 128 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Le demandeur doit produire une simple copie de sa pièce d’identité, soumise à un contrôle minimal de cohérence et il peut renouveler sa demande sans mettre à jour son dossier. En conséquence, des demandeurs inéligibles (par exemple en raison de leurs revenus) peuvent être comptabilisés et augmenter indûment le nombre de demandes de logement social. Légitime, cette recherche de simplicité pour l’usager nuit aujourd’hui à la fiabilité globale du SNE et à sa mission statistique prévue par la loi.
 
@@ -2183,7 +2053,6 @@ Le remplacement des numérotations départementales par une série nationale uni
 Le SNE, développé et hébergé par les services informatiques du ministère chargé du logement, applique la politique de sécurité des systèmes d’information de ce ministère. Un audit réalisé en 2018, lors du contrôle du SNE par la Cour, a confirmé la faiblesse du processus d'attribution des habilitations et celle des mécanismes de protection des données personnelles. Le plan d’action destiné à remédier à ces faiblesses est toujours en cours de mise en œuvre.
 
 <!-- p. 129 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LA NUMÉRISATION DE LA DEMANDE DE LOGEMENT SOCIAL : UNE PROCÉDURE SIMPLIFIÉE POUR LES DEMANDEURS, UNE GESTION À FIABILISER
 
@@ -2201,7 +2070,6 @@ La Cour a notamment relevé que les mentions légales requises par le règlement
 
 <!-- p. 130 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ##### C - Les limites de la relation en ligne avec le demandeur
 
@@ -2216,7 +2084,6 @@ Le ministère chargé du logement a choisi de développer prioritairement l’ac
 [^103]: 103 Auprès de 420 demandeurs en ligne.
 
 <!-- p. 131 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LA NUMÉRISATION DE LA DEMANDE DE LOGEMENT SOCIAL : UNE PROCÉDURE SIMPLIFIÉE POUR LES DEMANDEURS, UNE GESTION À FIABILISER
 
@@ -2240,7 +2107,6 @@ Au vu des données de gestion figurant dans le SNE, alors que la part des demand
 
 <!-- p. 132 -->
 <!-- entete-page: 132 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ###### Graphique n° 1 : répartition des attributions selon les modalités de dépôt de la demande
 
@@ -2253,7 +2119,6 @@ Par ailleurs, parmi toutes celles déposées à un guichet107, les demandes fait
 [^106]: 106 Situation des demandes déposées en 2018 à la date du 30 juin 2019. 107 Les guichets enregistreurs sont des services auprès desquels peut être présentée une demande de logement social (bailleurs sociaux, collectivités territoriales, EPCI, services territoriaux de l’État ou tout service commun d’enregistrement rassemblant plusieurs de ces entités).
 
 <!-- p. 133 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LA NUMÉRISATION DE LA DEMANDE DE LOGEMENT SOCIAL : UNE PROCÉDURE SIMPLIFIÉE POUR LES DEMANDEURS, UNE GESTION À FIABILISER
 
@@ -2267,10 +2132,8 @@ Les données produites à la Cour ne fournissent que des constats de ces différ
 
 Aussi on constate que les guichets sont davantage sollicités par les publics les plus fragiles. Les demandeurs déclarant un revenu fiscal annuel de référence inférieur à 5 000 € représentent 39 % des demandes en guichet, contre 24 % des demandes en ligne.
 
-###### Tableau n° 1 : revenus des demandeurs
-
 <!-- tableau id=p133-t423 pages=133 -->
-Tableau n° 1 : revenus des demandeurs
+- **Titre** : Tableau n° 1 : revenus des demandeurs
 
 | Revenu fiscal de référence annuel | Demandes au guichet | Demandes au guichet | Demandes sur internet | Demandes sur internet |
 | --- | --- | --- | --- | --- |
@@ -2280,9 +2143,9 @@ Tableau n° 1 : revenus des demandeurs
 | Entre 25 000 € et 40 000 € | 32 198 | 9 % | 17 673 | 7 % |
 | Supérieur à 40 000 € | 4 852 | 1 % | 3 669 | 1 % |
 | Nombre total de demandes | 342 924 | 100 % | 259 730 | 100 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, données du ministère chargé du logement, extraites de l’infocentre SNE, pour les seuls demandeurs ayant déclaré un revenu fiscal de référence.
+- **Source** : Cour des comptes, données du ministère chargé du logement, extraites de l’infocentre SNE, pour les seuls demandeurs ayant déclaré un revenu fiscal de référence.
+<!-- /tableau -->
 
 Pour autant, rien n’établit que les demandeurs passant par un guichet seraient davantage prioritaires pour l’accès au logement. De même, rien ne confirme l’hypothèse, avancée par différents bailleurs sociaux, selon laquelle les demandes au guichet émaneraient plus souvent de locataires déjà bénéficiaires d’un logement social, qui obtiendraient plus facilement satisfaction à leur demande de mutation. Il en va de même pour la thèse selon laquelle les demandeurs en ligne refuseraient davantage les logements et exprimeraient une demande plus « opportuniste ».
 
@@ -2290,7 +2153,6 @@ Pour autant, rien n’établit que les demandeurs passant par un guichet seraien
 
 <!-- p. 134 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Les bailleurs sociaux interrogés par la Cour jugent en majorité (58 %) les données saisies via le portail moins fiables que celles qui sont enregistrées au guichet. Ils précisent que les dossiers les mieux renseignés ont plus de chances d’être retenus lors de la préparation des commissions d’attribution. Mais les données réelles du SNE ne corroborent pas cette explication. À titre d’illustration, le revenu fiscal de référence est davantage renseigné dans les dossiers déposés en ligne.
 
@@ -2307,7 +2169,6 @@ Dans tous les cas, il est nécessaire d’élucider les raisons de cet écart et
 Le SNE permet de connaître toutes les demandes de logement social concernant une commune. Or, la moitié seulement des organismes HLM interrogés par la Cour déclarent consulter l’ensemble des demandesdéposées auprès d’autres guichets (autre bailleur, organisme réservataire, Action Logement) portant sur les communes d’implantation de leur parc social. Près de la moitié (45 %) incitent les utilisateurs du portail numérique à compléter leur demande par un entretien. De même, les bailleurs sociaux déclarent en majorité qu’ils traitent les demandes dans leur logiciel avant de les transmettre au SNE, alors que celui-ci a pourtant vocation à recevoir directement les demandes. Dans les faits, du point de vue des bailleurs, le SNE n'est pas un outil de gestion de la demande mais un simple outil d'enregistrement de celle-ci.
 
 <!-- p. 135 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LA NUMÉRISATION DE LA DEMANDE DE LOGEMENT SOCIAL : UNE PROCÉDURE SIMPLIFIÉE POUR LES DEMANDEURS, UNE GESTION À FIABILISER
 
@@ -2333,7 +2194,6 @@ Le SNE n’a pas été conçu comme un outil de préparation des commissions d�
 
 <!-- p. 136 -->
 <!-- entete-page: 136 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Depuis 2014, ces bailleurs doivent développer une gestion partagée de la demande110. La loi Alur prévoit que tout établissement public de coopération intercommunale (EPCI) disposant d’un programme local de l’habitat adopte un plan de gestion partagée de la demande et d’information du demandeur. Le décret n° 2015-523 du 12 mai 2015 prévoit la mise en commun, via le SNE, d’informations relatives aux critères de priorité – droit au logement opposable (DALO), accords collectifs, plan départemental d’action pour le logement et l’hébergement des personnes défavorisées, aux contingents de réservation mobilisables et aux évènements intervenus dans le traitement du dossier.
 
@@ -2346,7 +2206,6 @@ Le ministère chargé du logement souligne que le caractère sensible des inform
 [^110]: 110 Art. L. 441-2-7 et 441-2-8 du CCH. 111 Un système d’information est un ensemble organisé de ressources (matériels, logiciels, personnels, données et procédures) qui permet de regrouper, classifier, traiter et diffuser de l’information dans un environnement donné. 112 Art. L. 441 du code la construction et de l’habitation.
 
 <!-- p. 137 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LA NUMÉRISATION DE LA DEMANDE DE LOGEMENT SOCIAL : UNE PROCÉDURE SIMPLIFIÉE POUR LES DEMANDEURS, UNE GESTION À FIABILISER
 
@@ -2366,7 +2225,6 @@ La loi du 27 janvier 2017 confie au GIP SNE la mission de produire des statistiq
 
 <!-- p. 138 -->
 <!-- entete-page: 138 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Grâce aux données qu’il produit, le SNE contribue à la définition des politiques publiques locales, en complément d’autres acteurs (Observatoire de l’Habitat, Agence d’urbanisme, ADIL, etc.). Pour être utilisées  sans risque,   ces données doivent être mieux fiabilisées.
 
@@ -2377,7 +2235,6 @@ Le dispositif prévu à l’article 55115 de la loi n° 2000-1208 du 13 décembr
 [^115]: 115 Cet article impose l’obligation pour certaines communes de disposer d’un taux minimum de logements sociaux, selon des critères définis par le code de la construction et de l’habitation (CCH). 116 Article L. 302-5. al. 2 du CCH. 117 Seuil fixé par décret.
 
 <!-- p. 139 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LA NUMÉRISATION DE LA DEMANDE DE LOGEMENT SOCIAL : UNE PROCÉDURE SIMPLIFIÉE POUR LES DEMANDEURS, UNE GESTION À FIABILISER
 
@@ -2395,7 +2252,6 @@ Selon les éléments recueillis par la Cour, notamment à partir des études men
 
 <!-- p. 140 -->
 <!-- entete-page: 140 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Plutôt que l’accès informatique, le ministère s’attache à améliorer l’accessibilité des textes et des formulaires de son domaine de compétences en recourant au « français facile à lire et à comprendre » (FALC). Ce projet, qui inclut le numérique sans s’y limiter, est soutenu par la direction interministérielle des systèmes d'information et de communication de l'État (DINSIC)124, avec laquelle le ministère chargé du logement coopère pour améliorer la lisibilité des pages en ligne du portail grand public, du formulaire Cerfa numérique, des messages sms adressés aux usagers et des courriels de confirmation.
 
@@ -2406,7 +2262,6 @@ Les études de type « client mystère » confirment que la qualité de l’accu
 [^122]: 122 Nécessité de garantir la confidentialité des échanges, de communiquer en visioconférence avec des conseillers. La mise en place de trente bornes interactives a été évaluée à 570 000 €, et celle de trente ordinateurs en libre-service à 113 400 €. 123 La numérisation de l’inscription à Pôle Emploi a été accompagnée de mesures destinées aux publics éloignés du numérique. Des postes informatiques ont été installés dans chaque agence et 3 200 volontaires du service civique ont été mobilisés afin d’aider les demandeurs d’emplois. 124 À laquelle a succédé la direction interministérielle du numérique (DINUM), créée par un décret du 25 octobre 2019. 125 Progression du « score ressenti des visiteurs mystères » entre les trois campagnes d’enquêtes : passage d’un taux de satisfaction de 61 % à 67 % puis 69 % en 2018.
 
 <!-- p. 141 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LA NUMÉRISATION DE LA DEMANDE DE LOGEMENT SOCIAL : UNE PROCÉDURE SIMPLIFIÉE POUR LES DEMANDEURS, UNE GESTION À FIABILISER
 
@@ -2428,7 +2283,6 @@ Les bailleurs sociaux du Puy-de-Dôme ont quasiment atteint leur objectif de num
 
 <!-- p. 142 -->
 <!-- entete-page: 142 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -2453,12 +2307,9 @@ Ces constats conduisent la Cour à formuler les recommandations suivantes adress
 \5. modifier l’article R. 441-9 du Code de la construction et de l’habitat pour imposer l’exploitation des données issues du SNE lors de l’examen des demandes par les commissions d’attribution de logement.
 
 <!-- p. 143 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
-
-## Réponses
 
 <!-- tableau id=p143-t219 pages=143 -->
-Réponses
+- **Titre** : Réponses
 
 |  |
 | --- |
@@ -2471,7 +2322,6 @@ Réponses
 
 <!-- p. 144 -->
 <!-- entete-page: 144 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ###### RÉPONSE COMMUNE DE LA MINISTRE DE LA COHÉSION
 
@@ -2492,7 +2342,6 @@ Le renouvellement de l’homologation du SNE, conforme aux exigences du référe
 Le nouveau Portail Grand Public (PGP) proposera une connexion avec France Connect dès avril 2020, puis bénéficiera de la mise à disposition des données de la Direction Générale des Finances Publiques (pour le revenu fiscal de référence), du Groupement d'Intérêt Public Modernisation des Déclarations Sociales (pour les derniers salaires) et de la Caisse nationale d’assurance maladie (pour certifier le Numéro d'Inscription au Répertoire - NIR) selon le principe « dites-le-nous une fois » à l’automne 2020.
 
 <!-- p. 145 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LA NUMÉRISATION DE LA DEMANDE DE LOGEMENT SOCIAL : UNE PROCÉDURE SIMPLIFIÉE POUR LES DEMANDEURS, UNE GESTION À FIABILISER
 
@@ -2522,7 +2371,6 @@ C’est pourquoi une réflexion sur les moyens permettant de corriger les dysfon
 
 <!-- p. 146 -->
 <!-- entete-page: 146 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Le GIP SNE a en outre recruté en septembre 2019 un expert qui va suivre et analyser en continu les données de traitement des demandes de logement social en fonction du canal de dépôt. Les premiers résultats statistiques seront approfondis par une étude qualitative.
 
@@ -2535,7 +2383,6 @@ Imposer aux commissions d’attribution un examen de l’ensemble des demandes d
 Le ministère va en revanche rechercher le moyen d’imposer aux systèmes de traitement de la demande de prendre en compte, au moment de la sélection des candidats, les données issues du SNE qui leur sont transmises quotidiennement.
 
 <!-- p. 147 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 # 3 Les données du ministère de l’agriculture et de l’alimentation :
 
@@ -2555,7 +2402,6 @@ Le ministère de l’agriculture et de l’alimentation ainsi que ses opérateur
 
 <!-- p. 148 -->
 <!-- entete-page: 148 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 La diversité croissante des données, la forte augmentation de leur volume et la complexité de leurs régimes juridiques imposent au ministère de l’agriculture la mise en œuvre d’une politique cohérente de la donnée qui concilie circulation des données et protection de la vie privée, obligation renforcée par le règlement général sur la protection des données (RGPD) entré en vigueur en 2018.
 
@@ -2570,7 +2416,6 @@ Le ministère de l’agriculture et de l’alimentation (MAA) est détenteur d�
 [^127]: 127 Les données sont des informations de toute nature : mesures, observations, résultats de calculs, renseignements déclaratifs, statistiques, fréquemment conservées électroniquement sous la forme de bases de données, destinées à être exploitées aux fins de prise de décision, notamment par des traitements automatisés informatiques. On rencontre fréquemment les expressions « big data » pour données en masse et « open data » pour données publiques.
 
 <!-- p. 149 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES DONNÉES DU MINISTÈRE DE L’AGRICULTURE ET DE L’ALIMENTATION : UN POTENTIEL À MIEUX EXPLOITER
 
@@ -2604,7 +2449,6 @@ Le MAA et ses opérateurs répertorient dans leurs bases de données un grand no
 
 <!-- p. 150 -->
 <!-- entete-page: 150 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Le registre parcellaire graphique (RPG), base de données consacrée
 
@@ -2619,7 +2463,6 @@ Le cadre juridique relatif à l’utilisation des données doit concilier le pri
 [^129]: 129 Un système d’information est un ensemble organisé de ressources (matériels, logiciels, personnels, données et procédures) qui permet de regrouper, classifier, traiter et diffuser de l’information dans un environnement donné. 130 Pour mémoire, l’ouverture des données publiques poursuit trois objectifs : renforcer la transparence de l’action administrative et de la vie publique, identifier des leviers d’amélioration de la gestion publique et susciter l’innovation économique. 131 Sont notamment protégés le secret statistique, le secret de la vie privée, les secrets des affaires, et ne sont communicables qu’à l’intéressé les informations portant une appréciation ou un jugement de valeur sur une personne physique, ou faisant apparaitre un comportement dont la divulgation pourrait lui porter préjudice (article L. 311-6 du CRPA).
 
 <!-- p. 151 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES DONNÉES DU MINISTÈRE DE L’AGRICULTURE ET DE L’ALIMENTATION : UN POTENTIEL À MIEUX EXPLOITER
 
@@ -2639,7 +2482,6 @@ La protection des secrets (par exemple celui de la vie privée ou celui des affa
 
 <!-- p. 152 -->
 <!-- entete-page: 152 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Ainsi, la CADA a rendu des avis très protecteurs du respect de la vie
 
@@ -2656,7 +2498,6 @@ Ainsi, afin de pouvoir diffuser les résultats d’inspection de restaurants, en
 [^134]: 134 Avis CADA n° 20163985 du 20 octobre 2016 ASP, délégation du Limousin. 135 Conseil CADA n° 20172154 du 22 juin 2017, direction départementale de la protection des populations du Finistère.
 
 <!-- p. 153 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES DONNÉES DU MINISTÈRE DE L’AGRICULTURE ET DE L’ALIMENTATION : UN POTENTIEL À MIEUX EXPLOITER
 
@@ -2678,7 +2519,6 @@ L’action du MAA et de ses opérateurs se traduit, pour les usagers, par le rec
 
 <!-- p. 154 -->
 <!-- entete-page: 154 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Cette modernisation repose sur l’utilisation automatique des données au moyen de petits programmes informatiques appelés « interfaces de programmation applicatives » (API)138 dans les systèmes d’information. La mise en commun des bases de données publiques, leur accessibilité et le bon fonctionnement des API permettent aux applications de rechercher, de manière autonome, les informations utiles via internet.
 
@@ -2695,7 +2535,6 @@ Les échanges entre les bases de données du ministère, celles de ses opérateu
 [^138]: 138 Une interface de programmation applicative (ou API) est un ensemble de fonctions informatiques par lesquelles deux logiciels interagissent et échangent automatiquement des données par internet en flux continu.
 
 <!-- p. 155 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES DONNÉES DU MINISTÈRE DE L’AGRICULTURE ET DE L’ALIMENTATION : UN POTENTIEL À MIEUX EXPLOITER
 
@@ -2717,7 +2556,6 @@ Ces quelques réalisations illustrent bien les évolutions que l’on est en dro
 
 <!-- p. 156 -->
 <!-- entete-page: 156 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ##### B - Exploiter les données, une source d’innovation pour les politiques publiques
 
@@ -2732,7 +2570,6 @@ Tel est le cas du projet « iAlim », lauréat en 2018 d’un appel à projets d
 Dans le cadre de la programmation de la PAC post-2020, à la demande de la Commission européenne, l’Agence de services et de paiement devra mettre en œuvre un suivi automatisé du couvert des parcelles aidées au titre des mesures du FEAGA. Nommée « monitoring », cette opération sera réalisée par le MAA, l’IGN et l’ASP au moyen du traitement automatisé par l’intelligence artificielle d’images satellites issues du programme Copernicus. Le système d’information, encore au stade expérimental à l’heure actuelle, devra reconnaître automatiquement le type de couvert végétal des parcelles et déterminer si l’activité agricole ainsi menée est bien éligible aux dispositifs d’aides sollicités.
 
 <!-- p. 157 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES DONNÉES DU MINISTÈRE DE L’AGRICULTURE ET DE L’ALIMENTATION : UN POTENTIEL À MIEUX EXPLOITER
 
@@ -2750,7 +2587,6 @@ Sources : Images Copernicus/ Service de surveillance terrestre
 
 <!-- p. 158 -->
 <!-- entete-page: 158 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 L’application Alim’confiance est un service à destination du public. Cette application lui permet de consulter le résultat des inspections sanitaires des établissements de restauration (y compris de restauration collective) et des commerces alimentaires à partir d’une simple géolocalisation139. Les résultats d’inspection, disponibles pendant un an, sont présentés sous forme de quatre pictogrammes allant de « très satisfaisant » à « à améliorer d’urgence ». Le ministère a fait le choix, pour cette application, d’une solution achetée « sur étagère » plutôt que de développer un produit spécifique140.
 
@@ -2759,7 +2595,6 @@ Le MAA, appliquant le principe d’ouverture des données publiques, a aussi pub
 [^139]: 139 La Cour des comptes a récemment examiné, dans son rapport annuel, les conditions de contrôle de la sécurité sanitaire de l’alimentation (Cour des comptes, « Le contrôle de la sécurité sanitaire de l’alimentation : des progrès à consolider », in Rapport public annuel 2019, La Documentation française, février 2019, disponible sur www.ccomptes.fr). 140 Le coût de ce service varie entre 30 000 et 50 000 € par an selon le volume des données.
 
 <!-- p. 159 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES DONNÉES DU MINISTÈRE DE L’AGRICULTURE ET DE L’ALIMENTATION : UN POTENTIEL À MIEUX EXPLOITER
 
@@ -2775,7 +2610,6 @@ Dans le domaine agricole, « l’internet des objets »141 produit des données 
 
 <!-- p. 160 -->
 <!-- entete-page: 160 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 À l’étranger, de grandes entreprises commercialisent des engins dotés de capteurs : les données ainsi collectées appartiennent à l’entreprise, qui en autorise l’usage aux agriculteurs mais qui les valorise surtout pour son propre bénéfice, notamment auprès de compagnies d’assurance ou d’intervenants sur les marchés financiers. Cet usage des données peut ne pas être dans l’intérêt des agriculteurs, qui par exemple se retrouvent en position de faiblesse lors de la négociation de leurs prix par rapport aux acheteurs, du fait de l’asymétrie d’information entre eux. En France, de grandes compagnies internationales offrent déjà des outils intégrés collectant et analysant l’ensemble des données disponibles sur une exploitation, issues de matériels ou de bases de données extérieures.
 
@@ -2794,7 +2628,6 @@ API-AGRO est lauréat de l’appel à projets de 2013 « Recherche finalisée et
 [^142]: 142 La souveraineté numérique repose sur l’implantation sur le territoire national des serveurs hébergeant les bases de données et sur l’utilisation de solutions logicielles françaises (notamment les algorithmes).
 
 <!-- p. 161 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES DONNÉES DU MINISTÈRE DE L’AGRICULTURE ET DE L’ALIMENTATION : UN POTENTIEL À MIEUX EXPLOITER
 
@@ -2818,7 +2651,6 @@ La Cour a d’ailleurs constaté, lors d’un précédent contrôle portant sur 
 
 <!-- p. 162 -->
 <!-- entete-page: 162 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 L’objectif d’achèvement de ces chantiers est fixé à 2022. Toutefois, à mi-2019, ces divers projets n’en étaient qu’à leur commencement, les calendriers détaillés n’étaient pas arrêtés et les moyens spécifiques ne leur étaient pas affectés. Il est vrai que la délégation au numérique du ministère ne compte que quatre agents.
 
@@ -2837,7 +2669,6 @@ L’« État-plateforme », caractérisé par des flux de données échangées p
 [^143]: 143 Selon les informations du site d’Etalab www.data.gouv.fr de septembre 2019.
 
 <!-- p. 163 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES DONNÉES DU MINISTÈRE DE L’AGRICULTURE ET DE L’ALIMENTATION : UN POTENTIEL À MIEUX EXPLOITER
 
@@ -2859,7 +2690,6 @@ La seule disponibilité sur internet des données ne suffit pas à garantir leur
 
 <!-- p. 164 -->
 <!-- entete-page: 164 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -2876,12 +2706,9 @@ La Cour formule donc les recommandations suivantes à l’État :
 \2. réguler et sécuriser les échanges via des interfaces de programmation applicative (API) entre les opérateurs publics (DINUM).
 
 <!-- p. 165 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
-
-## Réponses
 
 <!-- tableau id=p165-t219 pages=165 -->
-Réponses
+- **Titre** : Réponses
 
 |  |
 | --- |
@@ -2893,7 +2720,6 @@ Réponses
 
 <!-- p. 166 -->
 <!-- entete-page: 166 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ###### RÉPONSE DU PREMIER MINISTRE
 
@@ -2910,7 +2736,6 @@ Le MAA utilise l’API entreprises qui est l’une des sources alimentant le sys
 Comme le souligne la Cour, ce développement des interactions entre systèmes d’information, dont le fonctionnement est de plus en plus dépendant de la circulation effective des données, impose aussi une gouvernance interministérielle forte. La gouvernance interministérielle du numérique a été en conséquence renforcée dans le cadre de la stratégie TECH.GOUV. Elle se trouve désormais facilitée à deux niveaux : stratégique, au niveau des secrétaires généraux des ministères (Comité d’orientation stratégique interministériel du numérique) et opérationnelle, au niveau des directions du numérique (DNUM) et DSI (Comité interministériel du numérique).
 
 <!-- p. 167 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES DONNÉES DU MINISTÈRE DE L’AGRICULTURE ET DE L’ALIMENTATION : UN POTENTIEL À MIEUX EXPLOITER
 
@@ -2936,7 +2761,6 @@ La DINUM porte également une attention toute particulière à la diffusion des 
 
 <!-- p. 168 -->
 <!-- entete-page: 168 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 De même, l’identité numérique est aussi un moyen de faciliter la circulation de l’information. France Connect a été mis en place au service des particuliers. Pour les entreprises, la stratégie TECH.GOUV prévoit de développer et déployer Pro Connect et l’écosystème associé. Les prochaines étapes seront de développer l’outil Pro Connect et de faire émerger un réseau d’acteurs concernés (fournisseurs d’identité, de services et de données, éditeurs).
 
@@ -2953,12 +2777,11 @@ La publication de données sur le portail interministériel de mise à dispositi
 Il n’y a pas d’obligation d’informer en retour le producteur de donnée sur les réutilisations réalisées, obligation qui pourrait être vécue par certains acteurs comme une surveillance de leur action et un frein à celle-ci. C’est pourquoi l’inventaire exhaustif des réutilisations des données publiques, que la Cour appelle de ses vœux, ne me semble pas opportune.
 
 <!-- p. 169 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES DONNÉES DU MINISTÈRE DE L’AGRICULTURE ET DE L’ALIMENTATION : UN POTENTIEL À MIEUX EXPLOITER
 
 <!-- tableau id=p169-t163 pages=169 -->
-169
+- **Titre** : 169
 
 |  |
 | --- |
@@ -2975,7 +2798,6 @@ En premier lieu, en ce qui concerne l’information du public en matière enviro
 En second lieu, il y a lieu de distinguer, en matière d’information du public, le mode de communication. En effet, si la protection des données à caractère personnel n’intervient qu’au titre de la protection de la vie privée pour la communication d'un document ou d'une information à une personne, les dispositions de l'article L. 312-1-2 du code des relations entre le public et l'administration prévoient que, sauf disposition contraire, ne peuvent faire l'objet d'une diffusion publique, généralement entendue comme une mise en ligne, que les documents qui ne comportent aucune mention relevant d'un secret protégé et qui ne comportent aucune donnée à caractère personnel, à l’exception de ceux qui figureraient dans la liste des documents définie par l’article D. 312-1-3  de ce code.
 
 <!-- p. 171 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 # Les conditions de réussite de la transformation numérique de l’action publique
 
@@ -2988,7 +2810,6 @@ transformation numérique : l’exemple des ministères économiques et financie
 #### - Les infrastructures numériques de l’enseignement supérieur et de la recherche : une consolidation nécessaire
 
 <!-- p. 173 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 # 1 Disposer des personnels qualifiés
 
@@ -3006,7 +2827,6 @@ Elle tient compte de la stratégie de transformation numérique adoptée par l�
 
 <!-- p. 174 -->
 <!-- entete-page: 174 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Au terme de son enquête la Cour constate que les ministères économiques et financiers rencontrent des difficultés pour recruter et fidéliser les personnels informaticiens (I). Pour mener à bien leur transformation numérique, ils doivent mettre en place de nouveaux modes de recrutement et renforcer ceux qui existent (II) mais aussi développer leur attractivité (III).
 
@@ -3023,16 +2843,13 @@ Premier employeur civil de cette filière professionnelle dans l’État, les mi
 [^146]: 146 Après avoir assuré le déploiement du système financier de l’État, Chorus, l’AIFE est désormais en charge de sa maintenance.
 
 <!-- p. 175 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 DISPOSER DES PERSONNELS QUALIFIÉS POUR RÉUSSIR LA TRANSFORMATION NUMÉRIQUE : L’EXEMPLE DES MINISTÈRES ÉCONOMIQUES ET FINANCIERS
 
 175
 
-###### Tableau n° 1 : effectifs physiques des personnels chargés des système d’information en 2018 (ETP)
-
 <!-- tableau id=p175-t213 pages=175 -->
-Tableau n° 1 : effectifs physiques des personnels chargés des système d’information en 2018 (ETP)
+- **Titre** : Tableau n° 1 : effectifs physiques des personnels chargés des système d’information en 2018 (ETP)
 
 |  | DGFiP | DGDDI | Secrétariat général* | Autres directions et services** | Total MEF |
 | --- | --- | --- | --- | --- | --- |
@@ -3040,9 +2857,9 @@ Tableau n° 1 : effectifs physiques des personnels chargés des système d’inf
 | Contractuels | 82 | 41 | 213 | 15 | 351 |
 | Total | 3 890 | 500 | 525 | 416 | 5 331 |
 | Part | 73,0 % | 9,4 % | 9,8 % | 7,8 % | 100 % |
-<!-- /tableau -->
 
-Source : Secrétariat général des ministères économiques et financiers * Notamment AIFE. ** Notamment Insee et DGCCRF.
+- **Source** : Secrétariat général des ministères économiques et financiers * Notamment AIFE. ** Notamment Insee et DGCCRF.
+<!-- /tableau -->
 
 Les directions à réseau gèrent en quasi autonomie leurs personnels chargés des systèmes d’information. Le service informatique du secrétariat général assure, pour sa part, l’informatique des directions dites « d’état-major » du ministère telles que la direction du budget et la direction générale du Trésor.
 
@@ -3056,7 +2873,6 @@ En 2018, l’âge moyen du personnel chargé des systèmes d’information des m
 
 <!-- p. 176 -->
 <!-- entete-page: 176 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 À la DGFiP, 70 % du personnel chargé des systèmes d’information est affecté au sein du réseau territorial du service des systèmes d’information : sept directions des services informatiques auxquelles sont rattachés 36 établissements des services informatiques (ESI). Parmi les effectifs exerçant en administration centrale, 24 % relèvent de la direction des systèmes d’information, et 6 % du service à compétence nationale Cap Numérique, chargé de la maîtrise d’ouvrage des projets informatiques.
 
@@ -3071,7 +2887,6 @@ Le marché de l’emploi des personnels chargés des systèmes d’information e
 [^148]: 148 Cour des comptes, Les systèmes d’information de la DGFiP et de la DGDDI, communication à la commission des finances de l’Assemblée nationale, avril 2019, disponible sur www.ccomptes.fr. 149 France Stratégie et Dares, Talents du numérique, juillet 2014. 150 À laquelle a succédé la direction interministérielle du numérique (DINUM), créée par un décret du 25 octobre 2019.
 
 <!-- p. 177 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 DISPOSER DES PERSONNELS QUALIFIÉS POUR RÉUSSIR LA TRANSFORMATION NUMÉRIQUE : L’EXEMPLE DES MINISTÈRES ÉCONOMIQUES ET FINANCIERS
 
@@ -3089,12 +2904,9 @@ Ainsi, à la DGFiP, près de 35 % des postes de programmeurs (catégorie B) ouve
 
 <!-- p. 178 -->
 <!-- entete-page: 178 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
-
-###### Tableau n° 2 : nombre de postes offerts et pourvus aux concours
 
 <!-- tableau id=p178-t198 pages=178 -->
-Tableau n° 2 : nombre de postes offerts et pourvus aux concours
+- **Titre** : Tableau n° 2 : nombre de postes offerts et pourvus aux concours
 
 | Année › Concours | 2016 › Postes offerts | 2016 › Postes non pourvus | 2017 › Postes offerts | 2017 › Postes non pourvus | 2018 › Postes offerts | 2018 › Postes non pourvus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3103,9 +2915,9 @@ Tableau n° 2 : nombre de postes offerts et pourvus aux concours
 | DGDDI – Programmeurs systèmes d’exploitation (catégorie A) | 32 | 17 | 27 | 14 | 32 | 27 |
 | DGFiP – Programmeurs (catégorie B) | 107 | 44 | 103 | 43 | 105 | 41 |
 | DGDDI – Programmeurs (catégorie B) | - | - | - | - | 28 | 21 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données DGFiP et DGDDI Le concours de programmeurs (catégorie B) de la DGDDI a été créé en 2018.
+- **Source** : Cour des comptes à partir des données DGFiP et DGDDI Le concours de programmeurs (catégorie B) de la DGDDI a été créé en 2018.
+<!-- /tableau -->
 
 Cette difficulté n’est pas propre aux ministères économiques et financiers. Ainsi, le ministère des armées compte 20 à 25 % de postes non honorés en sortie de concours de catégorie A, et 75 % pour les catégories B.
 
@@ -3114,7 +2926,6 @@ Cette difficulté n’est pas propre aux ministères économiques et financiers.
 À la DGFiP, la moyenne d’âge des informaticiens recrutés par concours en 2018 est de 39 ans pour les catégories A et 33 ans pour les catégories B. À la DGDDI, le nombre de candidats inscrits aux concours externes a baissé de 25 % entre 2011 et 2018 alors même que ceux inscrits via la voie interne progressaient de 25 %.
 
 <!-- p. 179 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 DISPOSER DES PERSONNELS QUALIFIÉS POUR RÉUSSIR LA TRANSFORMATION NUMÉRIQUE : L’EXEMPLE DES MINISTÈRES ÉCONOMIQUES ET FINANCIERS
 
@@ -3128,9 +2939,9 @@ DISPOSER DES PERSONNELS QUALIFIÉS POUR RÉUSSIR LA TRANSFORMATION NUMÉRIQUE : 
 |  |
 | --- |
 | DGFiP - DGFiP - DGDDI - DGFiP - DGDDI - Programmeurs Programmeurs Analystes-Programmeurs Programmeurs systèmes systèmes développeurs (catégorie B) (catégorie B) (catégorie A) d’exploitation d’exploitation (catégorie A) (catégorie A) 2016 2017 2018 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données de la DGDDI et DGFiP Le concours de programmeurs (catégorie B) de la DGDDI a été créé en 2018.
+- **Source** : Cour des comptes à partir des données de la DGDDI et DGFiP Le concours de programmeurs (catégorie B) de la DGDDI a été créé en 2018.
+<!-- /tableau -->
 
 D’une étude réalisée pour les ministères économiques et financiers au début de l’année 2019 auprès d’étudiants dans la filière ingénieur (60 % en cycle universitaire et 40 % en école d’ingénieurs), il ressort que sur 229 interrogés, la moitié déclare n’avoir jamais envisagé de travailler pour eux.
 
@@ -3146,7 +2957,6 @@ Le turnover du personnel chargé des systèmes d’information, qui s’établit
 
 <!-- p. 180 -->
 <!-- entete-page: 180 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 84,4 % des départs en 2018 (96 % dans les autres administrations), les périodes de vacances sur certains postes pouvant atteindre 18 mois. Dès lors, à la Douane, les effectifs chargés des systèmes d'information (2,9 % des effectifs totaux) sont inférieurs aux besoins.
 
@@ -3163,7 +2973,6 @@ Si des efforts ont été faits pour mieux rémunérer les contractuels au moment
 Modifié par la loi du 6 août 2019 de transformation de la fonction publique, le nouvel article 4 de la loi du 11 janvier 1984 élargit le recours aux contractuels, notamment pour les personnels chargés des systèmes d’information, puisqu’il permet leur recrutement lorsque la nature des
 
 <!-- p. 181 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 DISPOSER DES PERSONNELS QUALIFIÉS POUR RÉUSSIR LA TRANSFORMATION NUMÉRIQUE : L’EXEMPLE DES MINISTÈRES ÉCONOMIQUES ET FINANCIERS
 
@@ -3187,7 +2996,6 @@ La Cour recommande aux ministères économiques et financiers d’augmenter leur
 
 <!-- p. 182 -->
 <!-- entete-page: 182 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ###### 2 - Financer les études d’ingénieurs des systèmes d’information contre l’engagement de servir l’État
 
@@ -3208,7 +3016,6 @@ Le concours « flash » des ingénieurs des systèmes d’information et de comm
 [^153]: 153 À l’époque, direction générale des impôts et direction générale de la comptabilité publique.
 
 <!-- p. 183 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 DISPOSER DES PERSONNELS QUALIFIÉS POUR RÉUSSIR LA TRANSFORMATION NUMÉRIQUE : L’EXEMPLE DES MINISTÈRES ÉCONOMIQUES ET FINANCIERS
 
@@ -3228,7 +3035,6 @@ Les ministères économiques et financiers emploient peu d’ISIC, seulement 49 
 
 <!-- p. 184 -->
 <!-- entete-page: 184 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ##### C - Accroître le nombre de contractuels
 
@@ -3236,18 +3042,16 @@ Dans les directions ou services disposant de corps de fonctionnaires, le recrute
 
 Les flux de recrutement sur contrat n’ont pas connu d’accélération dans la période récente. Ainsi, entre 2016 et 2018, la DGFiP et la DGDDI ont recruté chacune 17 contractuels.
 
-###### Tableau n° 3 : nombre de contractuels recrutés dans le domaine informatique de 2016 à 2018
-
 <!-- tableau id=p184-t382 pages=184 -->
-Tableau n° 3 : nombre de contractuels recrutés dans le domaine informatique de 2016 à 2018
+- **Titre** : Tableau n° 3 : nombre de contractuels recrutés dans le domaine informatique de 2016 à 2018
 
 | Année | 2016 | 2017 | 2018 | Total |
 | --- | --- | --- | --- | --- |
 | DGFiP | 7 | 4 | 6 | 17 |
 | DGDDI | 5 | 6 | 6 | 17 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données DGFiP-DGDDI
+- **Source** : Cour des comptes à partir des données DGFiP-DGDDI
+<!-- /tableau -->
 
 Comme recommandé dans le récent rapport précité de la Cour des comptes154, le nombre de contractuels dans cette filière devrait être accru.
 
@@ -3256,7 +3060,6 @@ Les salaires proposés dans le cadre du dispositif propre aux ministères écono
 [^154]: 154 Cour des comptes, Les systèmes d’information de la DGFiP et de la DGDDI, communication à la commission des finances de l’Assemblée nationale, avril 2019. 155 Instruction du secrétariat général des MEF de décembre 2017.
 
 <!-- p. 185 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 DISPOSER DES PERSONNELS QUALIFIÉS POUR RÉUSSIR LA TRANSFORMATION NUMÉRIQUE : L’EXEMPLE DES MINISTÈRES ÉCONOMIQUES ET FINANCIERS
 
@@ -3280,7 +3083,6 @@ Ils devraient mieux mettre en valeur le fait qu’ils sont maîtres d’ouvrage 
 
 <!-- p. 186 -->
 <!-- entete-page: 186 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 À ce jour, ces ministères n’ont pas conclu de partenariat avec des écoles d’ingénieurs. De même, alors qu’ils assurent la tutelle de l’École nationale de la statistique et de l’administration (ENSAE) et des écoles des Mines qui forment des talents dans les domaines du traitement de l’information, aucune action particulière pour le recrutement de jeunes diplômés (en dehors de ceux recrutés à l’Insee) n’avait été mise en œuvre jusqu’à récemment.
 
@@ -3293,7 +3095,6 @@ La nouvelle génération de professionnels des systèmes d’information est hab
 [^159]: 159 Aux États-Unis, le « Challenge.gov » a été doté d’un prix de 30 000 $ en 2018 pour exploiter les données disponibles sur l’utilisation des opiacées. En France, Dassault Aviation a organisé en 2019 un challenge inter-écoles d’ingénieurs consistant notamment à programmer un drone pour qu’il effectue sa mission de manière autonome. 160 La méthode agile est un mode de développement de projets (fréquemment informatiques) reposant sur des itérations fréquentes avec les commanditaires. En se dispensant de cahiers des charges détaillés, la méthode agile recherche la satisfaction des besoins du commanditaire avec une forte mobilisation de ce dernier dans les tests des versions successives du produit final. Cf. The Agile Manifesto (août 2001). La transformation numérique au travail, rapport de Bruno Mettling à l’attention de la ministre du travail, septembre 2015, La documentation française.
 
 <!-- p. 187 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 DISPOSER DES PERSONNELS QUALIFIÉS POUR RÉUSSIR LA TRANSFORMATION NUMÉRIQUE : L’EXEMPLE DES MINISTÈRES ÉCONOMIQUES ET FINANCIERS
 
@@ -3309,7 +3110,6 @@ En ce qui concerne le télétravail, un décret du Premier ministre162 l’autor
 
 <!-- p. 188 -->
 <!-- entete-page: 188 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ##### C - Mettre en place un pilotage ministériel renforcé
 
@@ -3328,7 +3128,6 @@ Face à un marché de l’emploi numérique en tension, ces ministères communiq
 [^164]: 164 Décret n° 2010-444 du 30 avril 2010 relatif aux attributions du secrétariat général des ministères économiques et financiers. 165 Cour des comptes, Les secrétaires généraux et les secrétariats généraux des ministères, référé, juillet 2014 ; Les systèmes d’information de la DGFiP et de la DGDDI, communication à la commission des finances de l’Assemblée nationale, avril 2019 ; disponibles sur www.ccomptes.fr.
 
 <!-- p. 189 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 DISPOSER DES PERSONNELS QUALIFIÉS POUR RÉUSSIR LA TRANSFORMATION NUMÉRIQUE : L’EXEMPLE DES MINISTÈRES ÉCONOMIQUES ET FINANCIERS
 
@@ -3353,7 +3152,6 @@ En conséquence, la Cour formule les recommandations suivantes à l’attention 
 \5. renforcer l’attractivité des ministères économiques et financiers comme employeur, en mobilisant l’ensemble des leviers au-delà des seules questions de rémunérations, notamment la marque employeur et l’environnement de travail.
 
 <!-- p. 191 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ## Réponse
 
@@ -3361,7 +3159,6 @@ En conséquence, la Cour formule les recommandations suivantes à l’attention 
 
 <!-- p. 192 -->
 <!-- entete-page: 192 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ###### RÉPONSE DU PREMIER MINISTRE
 
@@ -3380,7 +3177,6 @@ Par ailleurs, si la question du rôle du Secrétariat général des ministères 
 S’agissant des recommandations préconisant une augmentation du recours aux ingénieurs des systèmes d’information et de communication, aux contractuels et aux apprentis, il conviendra d’examiner leur soutenabilité. Des précisions de cadrage peuvent d’ores et déjà être apportées :
 
 <!-- p. 193 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 DISPOSER DES PERSONNELS QUALIFIÉS POUR RÉUSSIR LA TRANSFORMATION NUMÉRIQUE : L’EXEMPLE DES MINISTÈRES ÉCONOMIQUES ET FINANCIERS
 
@@ -3397,7 +3193,6 @@ Par ailleurs, la circulaire précise qu’une concertation est en cours entre le
 Les travaux sont donc bien engagés et les directions des ministères économiques et financiers très impliquées dans la mise en œuvre des actions destinées à améliorer la situation existante.
 
 <!-- p. 195 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 # 2 Le système d’information
 
@@ -3417,7 +3212,6 @@ Programme ambitieux, SIRHEN a connu une conduite heurtée provoquant des dérive
 
 <!-- p. 196 -->
 <!-- entete-page: 196 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ### I - Un ambitieux programme à la conduite chaotique et finalement arrêté
 
@@ -3432,7 +3226,6 @@ Si le programme a été engagé à la fin de l’année 2006, c’est seulement 
 [^166]: 166 L’opérateur national de paie (ONP) était un projet destiné à moderniser la fonction « paye » de l’ensemble des agents des administrations de l’État grâce au développement d’une application interministérielle. SIRHEN devait y être raccordé.
 
 <!-- p. 197 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LE SYSTÈME D’INFORMATION DES RESSOURCES HUMAINES DE L’ÉDUCATION NATIONALE : UNE MODERNISATION DANS L’IMPASSE
 
@@ -3456,7 +3249,6 @@ Ce dernier schéma est retenu en 2015, dans la conviction qu’il est impossible
 
 <!-- p. 198 -->
 <!-- entete-page: 198 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ##### C - En dépit d’une tentative de refondation, un programme désormais arrêté mais sans perspective définie
 
@@ -3473,7 +3265,6 @@ Malgré ces réalisations, au second semestre 2017, des inquiétudes se font rap
 [^167]: 167 Sur le fondement de l’article 3 du décret du 1er août 2014 relatif au système d’information et de communication de l’État. À la DINSIC a succédé la direction interministérielle du numérique (DINUM), créée par un décret du 25 octobre 2019.
 
 <!-- p. 199 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LE SYSTÈME D’INFORMATION DES RESSOURCES HUMAINES DE L’ÉDUCATION NATIONALE : UNE MODERNISATION DANS L’IMPASSE
 
@@ -3495,7 +3286,6 @@ Depuis son lancement, les modalités du pilotage du programme ont été l’obje
 
 <!-- p. 200 -->
 <!-- entete-page: 200 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Le pilotage stratégique s’est révélé incapable de suivre et faire respecter le cadrage calendaire et budgétaire du programme tout comme il s’est montré inapte à garantir l’alignement durable des acteurs et le suivi des prestations réalisées par des entreprises extérieures.
 
@@ -3514,7 +3304,6 @@ Les prestataires extérieurs ont été chargés par la voie de marchés publics 
 L’ampleur des prestations externalisées a privé le ministère d’une maîtrise suffisante de l’outil qu’il construisait. Cette perte de contrôle est telle que les missions de maîtrise d’ouvrage les plus classiques ont dû elles-mêmes être parfois confiées à des tiers, comme l’architecture du SIRH, son pilotage et son suivi financier. Alors que le ministère s’était engagé à réinternaliser les compétences lors de la refondation, le rythme des dépenses annuelles externalisées s’est accéléré : de 35 M€ par an depuis 2012, celles-ci ont atteint 38,3 M€ en 2016 et 44,8 M€ en 2017.
 
 <!-- p. 201 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LE SYSTÈME D’INFORMATION DES RESSOURCES HUMAINES DE L’ÉDUCATION NATIONALE : UNE MODERNISATION DANS L’IMPASSE
 
@@ -3536,7 +3325,6 @@ Au total, l’inadaptation persistante du suivi financier n’a pas permis de ga
 
 <!-- p. 202 -->
 <!-- entete-page: 202 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ##### C - Malgré des défauts trop tardivement corrigés, un premier déploiement réussi
 
@@ -3551,7 +3339,6 @@ Finalement, comme le confirment les enquêtes réalisées par le ministère, l�
 Ce n’est qu’en octobre 2018 qu’une communication interne a officialisé l’arrêt du programme et de facto le gel du déploiement en vue de l’intégration des nouvelles populations dans SIRHEN. Depuis existe une certaine opacité sur les suites qui seront données à la modernisation des systèmes d’information des ressources humaines. Aussi une remobilisation des gestionnaires s’avère indispensable.
 
 <!-- p. 203 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LE SYSTÈME D’INFORMATION DES RESSOURCES HUMAINES DE L’ÉDUCATION NATIONALE : UNE MODERNISATION DANS L’IMPASSE
 
@@ -3573,7 +3360,6 @@ Surtout, la décision a été prise en l’absence de stratégie alternative. Pl
 
 <!-- p. 204 -->
 <!-- entete-page: 204 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ##### B - La sécurisation des SIRH enfin engagée
 
@@ -3592,7 +3378,6 @@ Il est peu compréhensible que ces travaux d’un coût très modéré, pour un 
 Son sort n’est pas complètement scellé à court terme. Si la DINUM plaide pour son arrêt définitif et le redéploiement des 18 000 effectifs gérés sur d’autres applications, le ministère préfèrerait préserver l’outil SIRHEN existant en continuant d’y gérer les personnels déjà intégrés. Toutefois, à terme SIRHEN est voué à disparaître compte tenu de sa complexité, de sa propre obsolescence et de ses coûts de maintenance très élevés : l’investissement réalisé de 400 M€ n’aura alors servi à rien.
 
 <!-- p. 205 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LE SYSTÈME D’INFORMATION DES RESSOURCES HUMAINES DE L’ÉDUCATION NATIONALE : UNE MODERNISATION DANS L’IMPASSE
 
@@ -3608,7 +3393,6 @@ En l’absence d’indication précise concernant la ventilation de cette envelo
 
 <!-- p. 206 -->
 <!-- entete-page: 206 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -3625,7 +3409,6 @@ Dans la perspective d’une modernisation toujours nécessaire, la Cour formule 
 \3. remobiliser par une communication large et réactive l’ensemble des acteurs et utilisateurs des systèmes d’information des ressources humaines en veillant à la transparence des décisions prises.
 
 <!-- p. 207 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ## Réponse
 
@@ -3633,7 +3416,6 @@ Dans la perspective d’une modernisation toujours nécessaire, la Cour formule 
 
 <!-- p. 208 -->
 <!-- entete-page: 208 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ###### RÉPONSE DU PREMIER MINISTRE
 
@@ -3652,7 +3434,6 @@ Depuis lors, des actions importantes ont été initiées par le ministère de l�
 - la couverture de processus de gestion des ressources humaines, peu ou partiellement couverts par les outils actuels mais fortement attendus par les directions métiers et les académies (par exemple la
 
 <!-- p. 209 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LE SYSTÈME D’INFORMATION DES RESSOURCES HUMAINES DE L’ÉDUCATION NATIONALE : UNE MODERNISATION DANS L’IMPASSE
 
@@ -3676,7 +3457,6 @@ Les équipes en charge du pilotage du projet ont à cet effet été fortement re
 
 <!-- p. 210 -->
 <!-- entete-page: 210 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 L’action du ministère de l’éducation nationale et de la jeunesse s’inscrit donc en pleine cohérence avec les trois recommandations formulées par la Cour en conclusion de son projet d’insertion :
 
@@ -3689,7 +3469,6 @@ Elle conduira à une migration de la population AGORA en 2022 et de SIRHEN en 20
 - enfin, en réponse à la recommandation n° 3 de « remobiliser par une communication large et réactive l’ensemble des acteurs et utilisateurs des SI RH en veillant à la transparence des décisions prises », la validation d’une nouvelle trajectoire était la première étape de cette remobilisation. Le recrutement d’un responsable de la conduite du changement fait partie des recrutements priorisés mentionnés ci-dessus afin de pouvoir opérationnaliser très rapidement diverses actions en ce sens.
 
 <!-- p. 211 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LE SYSTÈME D’INFORMATION DES RESSOURCES HUMAINES DE L’ÉDUCATION NATIONALE : UNE MODERNISATION DANS L’IMPASSE
 
@@ -3702,7 +3481,6 @@ Cette nouvelle trajectoire sera donc intégralement financée par redéploiement
 Cette trajectoire et ses éléments d’organisation prennent donc en compte les recommandations structurantes de la DINUM et de la Cour des Comptes. Elle concrétise la volonté du Gouvernement de s’inscrire dans cette démarche de convergence progressive des SIRH du ministère sur un socle pérenne, tout en assurant une maîtrise des coûts et la sécurisation à court terme de la gestion.
 
 <!-- p. 213 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 # 3 Les infrastructures numériques de l’enseignement supérieur et de la recherche : une consolidation nécessaire
 
@@ -3716,12 +3494,10 @@ Les infrastructures numériques constituent ainsi la couche basse des systèmes 
 
 <!-- p. 214 -->
 <!-- entete-page: 214 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Source : Cour des comptes
 
 <!-- p. 215 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES INFRASTRUCTURES NUMÉRIQUES DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE : UNE CONSOLIDATION NÉCESSAIRE
 
@@ -3741,7 +3517,6 @@ La recherche est à l’origine du développement de l’informatique et a forti
 
 <!-- p. 216 -->
 <!-- entete-page: 216 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 En France, en effet, l’enseignement supérieur est resté plus attentiste que la recherche face au développement du numérique. Les initiatives pédagogiques recourant au numérique (examens en ligne, classes inversées, simulation virtuelle pour les études de santé, cours en podcast, télésurveillance des examens, etc.) ne se sont multipliées que récemment et ne sont pas généralisées. De ce fait, elles n’ont pas encore modifié en profondeur la pédagogie, ainsi que le relevait en 2018 l’inspection générale de l'administration de l'éducation nationale et de la recherche (IGAENR)170.
 
@@ -3758,7 +3533,6 @@ Renater171 assure l’interconnexion sécurisée à très haut débit entre les 
 [^170]: 170 IGAENR, Les innovations pédagogiques numériques et la transformation des établissements d’enseignement supérieur, juin 2018. 171 Renater a été créé le 3 février 1993 sous forme de groupement d’intérêt public (GIP) associant l’État, la conférence des présidents d’université et les principaux organismes de recherche. Le GIP a alors fédéré les initiatives qui préexistaient.
 
 <!-- p. 217 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES INFRASTRUCTURES NUMÉRIQUES DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE : UNE CONSOLIDATION NÉCESSAIRE
 
@@ -3778,7 +3552,6 @@ En juin 2019, les trois supercalculateurs du Genci étaient ainsi classés parmi
 
 <!-- p. 218 -->
 <!-- entete-page: 218 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 c) Des infrastructures hétérogènes selon les établissements
 
@@ -3791,7 +3564,6 @@ Cette modernisation des infrastructures réseaux ne s’est toutefois pas accomp
 [^176]: 176 N’existent en moyenne que 17 prises électriques pour 100 places assises en amphithéâtre d’après les données recueillies par la Cour lors de son enquête.
 
 <!-- p. 219 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES INFRASTRUCTURES NUMÉRIQUES DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE : UNE CONSOLIDATION NÉCESSAIRE
 
@@ -3815,7 +3587,6 @@ Si les réussites de Renater et Genci sont à saluer, l’élaboration des infra
 
 <!-- p. 220 -->
 <!-- entete-page: 220 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 En dépit d’une stratégie numérique formalisée par le Mesri en 2013179 et d’un plan d’actions pour la modernisation des infrastructures et services numériques établi en 2015180, les objectifs de rationalisation des capacités de calcul et de stockage des données peinent à se concrétiser. D’autant que les instances de pilotage prévues dysfonctionnent. Le comité d’orientation du numérique, Codornum, ne se réunit plus depuis mars 2017. Les comités de pilotage (formation, systèmes d’information de l’ESR, science ouverte, infrastructures numériques) sont maintenus mais dépourvus de leur instance décisionnelle. Et une nouvelle feuille de route numérique ministérielle demeure en attente de publication.
 
@@ -3830,7 +3601,6 @@ Alors que la simulation numérique est devenue, aux côtés de la théorie et de
 [^179]: 179 MESRI, Agenda stratégique « France Europe 2020 », 2013. 180 Celui-ci prônait « la transformation du modèle actuel vers un modèle mutualisant davantage renforcé et propre à soutenir un véritable changement d’échelle ».
 
 <!-- p. 221 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES INFRASTRUCTURES NUMÉRIQUES DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE : UNE CONSOLIDATION NÉCESSAIRE
 
@@ -3852,7 +3622,6 @@ D’une part, étant donné la sensibilité des informations qui peuvent transit
 
 <!-- p. 222 -->
 <!-- entete-page: 222 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 D’autre part, les établissements s’emparent trop peu de l’enjeu de la sécurité. Lors de l’enquête de la Cour, seuls 40 % des établissements d’enseignement supérieur ont déclaré disposer d’un document propre formalisant la politique de sécurité des systèmes d’information. La conservation des données critiques, notamment de la recherche, est un des points faibles. En effet, la très forte dispersion des salles machines ne permet pas des conditions de sécurité satisfaisantes (risque d’intrusion physique, d’incendie ou d’inondation, enjeu du maintien en conditions opérationnelles, etc.).
 
@@ -3871,7 +3640,6 @@ La cible de mutualisation retenue par le ministère, qui conduirait à doter cha
 [^182]: 182 Au sens du décret du 23 mai 2018 relatif à la sécurité des réseaux et systèmes d'information des opérateurs de services essentiels et des fournisseurs de service numérique.
 
 <!-- p. 223 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES INFRASTRUCTURES NUMÉRIQUES DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE : UNE CONSOLIDATION NÉCESSAIRE
 
@@ -3893,7 +3661,6 @@ En dépit de l’accroissement notable des capacités, Genci estime toujours le 
 
 <!-- p. 224 -->
 <!-- entete-page: 224 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 C’est à cette fin que le ministère et Genci cherchent à promouvoir une logique de « pyramide de calcul », articulant les différents niveaux de ressources en calcul (européen, national, mutualisé, local). Au-delà des capacités techniques, l’enjeu principal est d’accompagner les chercheurs vers le calcul scientifique, d’offrir une diversité et une souplesse des solutions techniques et de s’assurer de l’adéquation entre les besoins et les moyens utilisés. Les mésocentres jouent un rôle déterminant dans ce schéma grâce à leur proximité avec les équipes de recherche et la souplesse d’accès qu’ils offrent. Mais il n’existe à ce jour ni définition ni liste de ces derniers alors que tous ne répondent pas aux critères attendus. Des moyens de calcul ont ainsi parfois été acquis sans se soucier des conditions nécessaires à leur exploitation, notamment en termes de moyens humains.
 
@@ -3906,7 +3673,6 @@ L’exigence de continuité des activités et les perspectives de développement
 [^183]: 183 La satisfaction des besoins pour les simulations sur l’évolution du climat nécessiterait une multiplication par 30 des heures de calcul allouées.
 
 <!-- p. 225 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES INFRASTRUCTURES NUMÉRIQUES DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE : UNE CONSOLIDATION NÉCESSAIRE
 
@@ -3926,7 +3692,6 @@ Moderniser les infrastructures numériques de l’ESR nécessite d’adapter leu
 
 <!-- p. 226 -->
 <!-- entete-page: 226 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ##### A - Des coûts à évaluer, des modèles économiques à définir
 
@@ -3937,7 +3702,6 @@ Ces données permettent seulement d’apprécier un ordre de grandeur, à consid
 [^186]: 186 Le « numérique » comprend ici les infrastructures, l’équipement courant, les solutions logicielles et les moyens associés aux usages. 187 33,4 M€ soit 3,7 % pour l’Inserm, 14,7 M€ soit 6,1 % pour l’Inria spécialisé dans le domaine du numérique, 76,6 M€ soit 2,3 % pour le CNRS selon les regroupements fonctionnels de son référentiel budgétaire (2017) et 93 M€ soit 2,9 % pour le CEA civil selon sa nomenclature budgétaire. 188 En considérant 4 % des charges d’exploitation des établissements d’enseignement supérieur financés par le programme 150 du budget de l’État et des organismes de recherche financés par le programme 172. 189 Pour les établissements d’enseignement supérieur de l’échantillon, le coût du numérique est composé à 56 % de masse salariale, 24 % de coûts de fonctionnement et 20 % d’investissements.
 
 <!-- p. 227 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES INFRASTRUCTURES NUMÉRIQUES DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE : UNE CONSOLIDATION NÉCESSAIRE
 
@@ -3957,7 +3721,6 @@ En outre, dans les CPER, l’investissement dans les infrastructures numériques
 
 <!-- p. 228 -->
 <!-- entete-page: 228 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 S’agissant du PIA, peu d’actions jusqu’à présent ont ciblé les infrastructures numériques, en dehors de quelques cas isolés, à l’image des équipements d’excellence equip@meso et stockage. Des moyens ont été alloués à la modernisation d’infrastructures numériques mais dans le cadre de projets génériques du PIA, ce qui rend leur identification impossible. Des actions futures du PIA 3 seront en revanche réservées à cet objectif : 105 M€ de l’action « Programmes prioritaires de recherche » sont ainsi destinés au financement du plan en faveur de l’intelligence artificielle et 350 M€ sont affectés à l’action « équipements structurants pour la recherche » consacrée « au soutien d’équipements en lien direct avec la transition numérique ». Le secrétariat général pour l’investissement entend faire du modèle économique des projets un critère d’évaluation. Cette orientation est à soutenir au vu des écueils constatés par exemple pour le secteur de la bio-santé, confronté à l’absence de modèle économique de substitution lors de l’arrêt de financements du PIA en 2019.
 
@@ -3972,7 +3735,6 @@ D’une part, le modèle économique de Genci n’est pas conçu, à l’heure a
 [^190]: 190 C’est-à-dire capables d’effectuer plus d’un milliard de milliard d’opérations à la seconde.
 
 <!-- p. 229 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES INFRASTRUCTURES NUMÉRIQUES DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE : UNE CONSOLIDATION NÉCESSAIRE
 
@@ -3994,7 +3756,6 @@ Cette programmation des moyens financiers récurrents doit s’accompagner d’u
 
 <!-- p. 230 -->
 <!-- entete-page: 230 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -4011,7 +3772,6 @@ Dans ce contexte, la Cour formule quatre recommandations à l’attention des po
 \4. proposer à la communauté scientifique un portail recensant les services numériques publics existants (Mesri).
 
 <!-- p. 231 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ## Réponses
 
@@ -4030,7 +3790,6 @@ Destinataire n’ayant pas d’observation Administrateur général du Commissar
 
 <!-- p. 232 -->
 <!-- entete-page: 232 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ###### RÉPONSE DU MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
@@ -4043,7 +3802,6 @@ En ce qui concerne, ensuite, le morcellement et le déficit de pilotage global d
 S’agissant des audits de sécurité de l’Agence nationale de la sécurité des systèmes d’information que vous recommandez, ils semblent plus judicieux à court et moyen terme que la qualification de Renater en « opérateur de services essentiels » au sens du décret du 23 mai 2018. Il convient en effet de rappeler que la protection en confidentialité des informations transportées sur différents réseaux relève des services qualifiés des ministères traitant l’information. Par souci de cohérence, ces mesures de protection, notamment par des moyens de
 
 <!-- p. 233 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES INFRASTRUCTURES NUMÉRIQUES DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE : UNE CONSOLIDATION NÉCESSAIRE
 
@@ -4059,7 +3817,6 @@ Je souhaite remercier la Cour pour l’important travail de consolidation qu’e
 
 <!-- p. 234 -->
 <!-- entete-page: 234 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Les analyses développées par la Cour et les recommandations formulées en conclusion de ce projet d’insertion appellent de ma part les observations suivantes.
 
@@ -4080,7 +3837,6 @@ L’organisation particulière de l’ESRI suppose d’accompagner de manière c
 - d’accompagner les transformations numériques engagées par les sites qui ont déjà initié des services mutualisés par du soutien permettant de poursuivre et d’étendre leur projet de mutualisation ;
 
 <!-- p. 235 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES INFRASTRUCTURES NUMÉRIQUES DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE : UNE CONSOLIDATION NÉCESSAIRE
 
@@ -4108,7 +3864,6 @@ De ce fait, les infrastructures supportent sans difficulté l’élargissement �
 
 <!-- p. 236 -->
 <!-- entete-page: 236 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Le Mesri prend note de la remarque de la Cour relative au manque d’affirmation du pilotage de la transformation numérique, et veillera à renforcer cette gouvernance pour poursuivre et conforter la démarche engagée.
 
@@ -4125,7 +3880,6 @@ Il s’agira pour le Mesri de s’assurer que l’évolution des besoins des com
 Par ailleurs, pour que ce dialogue puisse s’établir sur la base d’éléments objectifs, les opérateurs de l’ESRI doivent au préalable se mettre en capacité de rendre compte, par des outils de comptabilité analytique, des moyens consacrés non seulement à l’investissement, mais aussi au fonctionnement des infrastructures numériques.
 
 <!-- p. 237 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES INFRASTRUCTURES NUMÉRIQUES DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE : UNE CONSOLIDATION NÉCESSAIRE
 
@@ -4151,7 +3905,6 @@ La Cour fait également le constat que la gouvernance actuelle des infrastructur
 
 <!-- p. 238 -->
 <!-- entete-page: 238 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 - la mise en place de financements pérennes pour les infrastructures et les grands projets du numérique serait l’occasion de dédier des moyens à l’élévation du niveau de sécurité numérique des projets et acteurs du secteur.
 
@@ -4174,7 +3927,6 @@ Cette lettre vise à préciser certains éléments du chapitre destiné à figur
 Genci tient à souligner l’intérêt scientifique et économique lié aux machines Exascale, un intérêt notamment reconnu par l’ensemble des États Membres et la Commission Européenne qui a contribué à la création de l’initiative EuroHPC (Joint Undertaking consacré aux développements de machines Exascale dédiées au calcul à haute performance, au traitement de données massives et à l’intelligence artificielle). Comme indiqué (ci-après) dans le plan stratégique de Genci adopté le 9 avril 2019 :
 
 <!-- p. 239 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES INFRASTRUCTURES NUMÉRIQUES DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE : UNE CONSOLIDATION NÉCESSAIRE
 
@@ -4190,7 +3942,6 @@ LES INFRASTRUCTURES NUMÉRIQUES DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCH
 
 <!-- p. 240 -->
 <!-- entete-page: 240 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 - Enfin, dans un contexte de forte compétition internationale et de guerre commerciale naissante dans le domaine des technologies, l’accès à des systèmes Exascale permettra aux scientifiques français et européens de continuer à développer des compétences en matière de technologies (matérielles, logicielles et applicatives) ou de cyber-sécurité. De tels systèmes seront en outre un accélérateur de technologies et d’infrastructures propres, assurant un accès souverain à des moyens de calcul et de stockage de données aux chercheurs scientifiques et industriels européens.
 
@@ -4205,7 +3956,6 @@ Par ailleurs, la comparaison semble confondre flux et volume de données. Le flu
 Concernant les défis de données auxquels participent de façon majeure les équipes françaises, nous proposons de considérer : LHC Haute luminosité, LSST, et les synchrotrons de 4ème génération (ESRF-EBS, XFEL, etc.).
 
 <!-- p. 241 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES INFRASTRUCTURES NUMÉRIQUES DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE : UNE CONSOLIDATION NÉCESSAIRE
 
@@ -4225,7 +3975,6 @@ Comme la Cour, le CNRS déplore l’absence d’une réelle « gouvernance du nu
 
 <!-- p. 242 -->
 <!-- entete-page: 242 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 La création du département « services et infrastructures numériques » est trop récente (mission créée au 1/07/2019, nomination du responsable fin octobre ou début novembre) pour reprocher au ministère le retard de publication d’une feuille de route numérique.
 
@@ -4244,7 +3993,6 @@ La performance de bout en bout des connexions réseau, seule perçue par l’uti
 De telles actions supposeraient d’élargir les missions de Renater et de revoir la répartition des financements.
 
 <!-- p. 243 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES INFRASTRUCTURES NUMÉRIQUES DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE : UNE CONSOLIDATION NÉCESSAIRE
 
@@ -4268,7 +4016,6 @@ Cette offre s’appuie sur un socle national au CINES (Datacenter national labé
 
 <!-- p. 244 -->
 <!-- entete-page: 244 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 2 Nous avons rencontré le département « services et infrastructures numériques » du MESRI en octobre. À cette occasion nous avons renouvelé notre engagement total et notre disponibilité (dans la continuité de notre participation depuis 2016 aux CoPil et ateliers InfraNum) pour participer à la construction et au pilotage d’une stratégie ESR partagée.
 
@@ -4289,7 +4036,6 @@ En préambule, nous tenons à remercier la Cour pour le travail d’enquête et 
 Nous partageons pleinement le constat de la Cour d’une fragmentation des moyens consacrés par l’ESR aux infrastructures numériques matérielles, que ce soit pour leur développement, leur maintien en conditions opérationnelles ou leur évolution. C’est pourquoi nous avons engagé, à l’échelle d’Inria, une démarche de rationalisation.
 
 <!-- p. 245 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES INFRASTRUCTURES NUMÉRIQUES DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE : UNE CONSOLIDATION NÉCESSAIRE
 
@@ -4309,7 +4055,6 @@ Partageant le constat de la Cour sur la fragmentation des moyens consacrés par 
 
 <!-- p. 246 -->
 <!-- entete-page: 246 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Cette démarche de mutualisation respecte la pyramide de calcul portée par GENCI : selon les besoins des équipes de recherche, nous les accompagnerons vers des infrastructures nationales dédiées comme GENCI, vers une infrastructure nationale distribuée comme Grid’5000, ou alors vers des infrastructures régionales comme les mésocentres, et in fine vers une infrastructure de centre. Ce choix ne doit plus être dicté par l’origine des financements mais bien par le niveau de service attendu.
 
@@ -4326,7 +4071,6 @@ La création de telles infrastructures logicielles nécessite de disposer en gra
 Ces offres n’ont, à ce stade, pas percé dans la recherche publique, probablement notamment en raison de l’offre de services interne aux établissements d’ESR. Mais il y a clairement un enjeu fort à rationaliser l’investissement public dans les infrastructures logicielles, aussi bien que dans les infrastructures matérielles. Contrairement aux infrastructures numériques matérielles, cet investissement correspond à des dépenses de personnel et non à des achats.
 
 <!-- p. 247 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LES INFRASTRUCTURES NUMÉRIQUES DE L’ENSEIGNEMENT SUPÉRIEUR ET DE LA RECHERCHE : UNE CONSOLIDATION NÉCESSAIRE
 
@@ -4343,7 +4087,6 @@ L’ESR pourrait jouer un rôle majeur dans l’émergence d’une offre frança
 Si l’État lui confiait ce rôle en tant qu’institut national de recherche en sciences du numérique sous double tutelle du ministère de la recherche et de l’industrie, et en tant que coordinateur du plan IA, Inria pourrait porter cette politique pour l’ensemble de l’ESR, et expérimenter, à son échelle, l’impact financier, organisationnel et environnemental d’un tel recours au Cloud.
 
 <!-- p. 249 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 # Troisième partie
 
@@ -4358,7 +4101,6 @@ Les juridictions financières se livrent ainsi chaque année à un exercice de m
 Le degré de mise en œuvre des recommandations formulées par les juridictions financières constitue par ailleurs l’un des indicateurs du projet annuel de performances (PAP) du programme du budget de l’État qui leur est consacré. La cible à atteindre pour l’ensemble des juridictions financières est de 75 % de recommandations totalement ou partiellement mises en œuvre. Le résultat pour 2019 est de 75,1 %, qui se décompose en 75,6 % pour la Cour et 74,9 % pour les CRTC.
 
 <!-- p. 251 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 # Le suivi des recommandations formulées par la Cour
 
@@ -4378,7 +4120,6 @@ L’année 2019 a été marquée par une révision de ce périmètre de suivi, d
 
 <!-- p. 252 -->
 <!-- entete-page: 252 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 La Cour a décidé que le suivi annuel des recommandations ne porterait que sur les recommandations d’une seule année, l’année n-3, soit en 2019 les recommandations formulées dans les publications de l’année 2016. Ce périmètre permet en effet à la Cour de vérifier l’application de ses recommandations dans leur état « définitif » de mise en œuvre, à un horizon temporel qui laisse un temps raisonnable à leurs destinataires pour les appliquer ou, tout du moins, pour engager les réformes qu’elles induisent.
 
@@ -4395,7 +4136,6 @@ Plus précisément, l’indicateur de suivi est défini comme la part, dans ces 
 [^193]: 193 Indicateur de performance du Programme 164 – Cour des comptes et autres juridictions financières.
 
 <!-- p. 253 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LE SUIVI DE LA MISE EN ŒUVRE DES RECOMMANDATIONS DES JURIDICTIONS FINANCIÈRES
 
@@ -4411,10 +4151,8 @@ recommandations pour lesquelles la mise en œuvre n’est que partielle dans son
 
 Ce système de cotation permet ainsi de refléter, le plus précisément possible, la réalité du processus de mise en œuvre des recommandations par les administrations concernées.
 
-###### Tableau n° 1 : évolution de l’indicateur de suivi pour les trois derniers exercices, à périmètre constant*
-
 <!-- tableau id=p253-t431 pages=253 -->
-Tableau n° 1 : évolution de l’indicateur de suivi pour les trois derniers exercices, à périmètre constant*
+- **Titre** : Tableau n° 1 : évolution de l’indicateur de suivi pour les trois derniers exercices, à périmètre constant*
 
 |  | 2017 Suivi des recommandations formulées en 2014 | 2018 Suivi des recommandations formulées en 2015 | 2019 Suivi des recommandations formulées en 2016 |
 | --- | --- | --- | --- |
@@ -4422,22 +4160,19 @@ Tableau n° 1 : évolution de l’indicateur de suivi pour les trois derniers ex
 | dont recommandations partiellement ou totalement mises en œuvre (b) | 418 | 431 | 473 |
 | Soit (b/a) | 74,5 %* | 77,9 %* | 75,6 % |
 | Pour mémoire : indicateur ancien périmètre de suivi | 72,7 % | 72,4 % | - |
-<!-- /tableau -->
 
-Source : Cour des comptes * L’indicateur des exercices 2017 et 2018 a été recalculé sur la base de la définition de l’indicateur modifiée en 2019, c’est-à-dire sur le suivi des publications de l’année n-3. Il s’agit donc du suivi des recommandations des publications de 2014 pour le suivi 2017 et les recommandations des publications de 2015 pour le suivi 2018.
+- **Source** : Cour des comptes * L’indicateur des exercices 2017 et 2018 a été recalculé sur la base de la définition de l’indicateur modifiée en 2019, c’est-à-dire sur le suivi des publications de l’année n-3. Il s’agit donc du suivi des recommandations des publications de 2014 pour le suivi 2017 et les recommandations des publications de 2015 pour le suivi 2018.
+<!-- /tableau -->
 
 <!-- p. 254 -->
 <!-- entete-page: 254 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 À périmètre constant, l’augmentation du nombre de recommandations suivies en 2019, alors qu’il était plutôt stable lors des deux exercices précédents, s’explique notamment par un plus grand nombre de publications en 2016. Le cycle des travaux de la Cour l’a en effet conduite à publier davantage que l’année précédente, le nombre de rapports publics thématiques ou de rapports au Parlement étant variable d’une année sur l’autre.
 
 Cette augmentation du nombre de recommandations à suivre n’a pas de conséquence directe sur le niveau de l’indicateur de suivi dont on constate une légère baisse par rapport à l’année dernière. Ainsi, 75,6 % des recommandations sont totalement ou partiellement mises en œuvre, contre 77,9 % en 2018, à périmètre constant. L’indicateur est en revanche supérieur au niveau constaté en 2017 (74,5 %).
 
-###### Tableau n° 2 : cotation des recommandations suivies au cours des trois derniers exercices
-
 <!-- tableau id=p254-t385 pages=254 -->
-Tableau n° 2 : cotation des recommandations suivies au cours des trois derniers exercices
+- **Titre** : Tableau n° 2 : cotation des recommandations suivies au cours des trois derniers exercices
 
 | Cotation | 2017 › Suivi des recommandations formulées en 2014 › Nombre | 2017 › Suivi des recommandations formulées en 2014 › % | 2018 › Suivi des recommandations formulées en 2015 › Nombre | 2018 › Suivi des recommandations formulées en 2015 › % | 2019 › Suivi des recommandations formulées en 2016 › Nombre | 2019 › Suivi des recommandations formulées en 2016 › % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4448,16 +4183,15 @@ Tableau n° 2 : cotation des recommandations suivies au cours des trois derniers
 | Devenue sans objet | 17 | 3,0 % | 15 | 2,4 % | 32 | 5,1 % |
 | Refus de mise en œuvre | 40 | 7,1 % | 37 | 6,7 % | 40 | 6,4 % |
 | Total | 561 | 100 % | 553 | 100 % | 626 | 100 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 En 2019, on constate que 473 recommandations sont, trois ans après leur publication, soit totalement mises en œuvre (31,3 %) soit partiellement mises en œuvre, que leur mise en œuvre soit en cours (28 %) ou incomplète (16,3 %).
 
 La part des recommandations totalement mises en œuvre fléchit légèrement par rapport à l’année précédente, mais s’établit en moyenne à un tiers des recommandations suivies sur la moyenne des trois dernières années.
 
 <!-- p. 255 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LE SUIVI DE LA MISE EN ŒUVRE DES RECOMMANDATIONS DES JURIDICTIONS FINANCIÈRES
 
@@ -4491,14 +4225,11 @@ Ainsi, alors que respectivement 72,2 % et 78,8 % des recommandations de gestion 
 
 <!-- p. 256 -->
 <!-- entete-page: 256 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 En effet, les recommandations de gestion sont en général plus aisées et plus rapides à appliquer que les recommandations de politique publique qui nécessitent, pour la plupart, des évolutions législatives et réglementaires ou des négociations avec les représentants des groupes sociaux et professionnels concernés. En revanche, la mise en œuvre des recommandations de gestion, si elle appelle des évolutions des systèmes d’information ou des organisations internes, dépend des seuls organismes sociaux et de leurs autorités de tutelle.
 
-###### Tableau n° 3 : mise en œuvre des recommandations des domaines « social » et « santé / sécurité sociale » par nature de recommandation
-
 <!-- tableau id=p256-t319 pages=256 -->
-Tableau n° 3 : mise en œuvre des recommandations des domaines « social » et « santé / sécurité sociale » par nature de recommandation
+- **Titre** : Tableau n° 3 : mise en œuvre des recommandations des domaines « social » et « santé / sécurité sociale » par nature de recommandation
 
 | Recommandations 2016 | Domaine « social » › Gestion publique | Domaine « social » › Politique publique | Domaine « social » › Total | Domaine « santé / sécurité sociale » › Gestion publique | Domaine « santé / sécurité sociale » › Politique publique | Domaine « santé / sécurité sociale » › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4511,14 +4242,13 @@ Tableau n° 3 : mise en œuvre des recommandations des domaines « social » et 
 | Devenue sans objet | 0 | 1 | 1 | 7 | 9 | 16 |
 | Taux d'absence de mise en œuvre | 27,8 % | 35,3 % | 33,3 % | 21,4 % | 42,1 % | 29,8 % |
 | Total général | 18 | 51 | 69 | 84 | 57 | 141 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 À cet égard, les conventions d’objectifs et de gestion (COG) pluriannuelles des régimes de sécurité sociale avec l’État contribuent à assurer la mise en œuvre des recommandations de la Cour. Ainsi, la COG 2018-2022 de l’agence centrale des organismes de sécurité sociale (ACOSS), tête de réseau des URSSAF, comporte des orientations qui
 
 <!-- p. 257 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LE SUIVI DE LA MISE EN ŒUVRE DES RECOMMANDATIONS DES JURIDICTIONS FINANCIÈRES
 
@@ -4540,7 +4270,6 @@ Deux recommandations formulées dans le RBDE 2016 ont été largement mises en �
 
 <!-- p. 258 -->
 <!-- entete-page: 258 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 En effet, le périmètre des normes de dépenses a été profondément revu dans le cadre de la loi de programmation des finances publiques196 en distinguant :
 
@@ -4563,7 +4292,6 @@ Ainsi, contrairement à la direction du budget, la Cour estime que, si certaines
 [^196]: 196 Cf. article 9 de la loi n° 2018-32 du 22 janvier 2018 de programmation des finances publiques pour les années 2018 à 2022.
 
 <!-- p. 259 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LE SUIVI DE LA MISE EN ŒUVRE DES RECOMMANDATIONS DES JURIDICTIONS FINANCIÈRES
 
@@ -4583,7 +4311,6 @@ Dans certains cas, les recommandations de la Cour sont prises en compte par le l
 
 <!-- p. 260 -->
 <!-- entete-page: 260 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ##### A - La modification de certaines normes
 
@@ -4598,7 +4325,6 @@ Dans le domaine de la santé, la Cour avait constaté des faiblesses préoccupan
 [^197]: 197 Cour des comptes, « La fusion Transdev-Veolia Transport : une opération mal conçue, de lourdes pertes à ce jour pour la Caisse des dépôts et consignations », in Rapport public annuel 2016, La Documentation française, février 2016, disponible sur www.ccomptes.fr. 198 Cour des comptes, Les opérations extérieures de la France (Opex), communication à la commission des finances du Sénat, octobre 2016, disponible sur www.ccomptes.fr. 199 Cour des comptes, Les politiques de lutte contre le tabagisme, rapport d’évaluation pour le comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale, décembre 2012, disponible sur www.ccomptes.fr.
 
 <!-- p. 261 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LE SUIVI DE LA MISE EN ŒUVRE DES RECOMMANDATIONS DES JURIDICTIONS FINANCIÈRES
 
@@ -4614,7 +4340,6 @@ En 2016, la Cour203 avait aussi appelé les pouvoirs publics et l’assurance ma
 
 <!-- p. 262 -->
 <!-- entete-page: 262 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 La nouvelle convention, conclue le 21 juin 2018, a ainsi pour ambition de réorienter l’exercice des chirurgiens-dentistes vers davantage de prévention et de soins de conservation, en particulier pour les jeunes et les populations les plus fragiles. Ainsi, l’assurance maladie obligatoire prendra en charge à 100 % la réalisation d’un examen bucco-dentaire supplémentaire pour les jeunes, âgés de 21 ans et de 24 ans, et l’application de vernis fluoré pour les enfants présentant un risque élevé de caries. Par ailleurs, cette convention entend lever les obstacles financiers à des soins prothétiques indispensables, par la fixation de plafonds de facturation pour certains actes et la création d’un panier de soins prothétiques sans reste à charge pour l’assuré, dit « 100 % santé », qui entrera en vigueur de manière graduelle en 2020 et 2021. Pour ce panier, l’intervention combinée de l’assurance maladie et des assurances complémentaires ne laissera aucun reste à charge pour les assurés sociaux. Selon la CNAM, 70 % des actes prothétiques réalisés bénéficieraient d’un tarif opposable maximal, parmi lesquels plus de la moitié seront pris en charge à 100 %.
 
@@ -4631,7 +4356,6 @@ Trois ans et demi après la publication, en mars 2016, du rapport le concernant2
 [^204]: 204 Cour des comptes, rapport particulier sur le grand port maritime du Havre, mars 2016, disponible sur www.ccomptes.fr.
 
 <!-- p. 263 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LE SUIVI DE LA MISE EN ŒUVRE DES RECOMMANDATIONS DES JURIDICTIONS FINANCIÈRES
 
@@ -4645,10 +4369,8 @@ Même si, dans sa réponse, l’établissement public a indiqué qu’il profite
 
 Dans le secteur de la culture, la Cour a publié en 2016 six rapports dont cinq concernaient directement des organismes culturels, et plus particulièrement des théâtres nationaux205, qui ont fait l’objet de 59 recommandations sur leur gestion.
 
-###### Tableau n° 4 : la mise en œuvre des recommandations de la Cour par les théâtres nationaux et l’Opéra national de Paris
-
 <!-- tableau id=p263-t433 pages=263 -->
-Tableau n° 4 : la mise en œuvre des recommandations de la Cour par les théâtres nationaux et l’Opéra national de Paris
+- **Titre** : Tableau n° 4 : la mise en œuvre des recommandations de la Cour par les théâtres nationaux et l’Opéra national de Paris
 
 | Mise en œuvre des recommandations | La Comédie française | Les théâtres nationaux | L'Opéra national de Paris | Théâtre national de la Colline | Théâtre national de Strasbourg | Total général | En % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4659,15 +4381,14 @@ Tableau n° 4 : la mise en œuvre des recommandations de la Cour par les théât
 | Mise en œuvre en cours | 3 | 3 | 7 | 2 | 3 | 18 | 30,5 |
 | Mise en œuvre incomplète | 4 | 1 | 1 | 1 | 4 | 11 | 18,6 |
 | Total général | 14 | 9 | 16 | 9 | 11 | 59 | 100 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 [^205]: 205 Cour des comptes, rapports particuliers sur la Comédie française, sur le Théâtre national de la Colline, sur le Théâtre national de Strasbourg et sur l’Opéra national de Paris ; « Les théâtres nationaux : des scènes d’excellence, des établissements fragilisés », in Rapport public annuel 2016, La Documentation française, février 2016, disponible sur www.ccomptes.fr.
 
 <!-- p. 264 -->
 <!-- entete-page: 264 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 83 % de ces recommandations sont aujourd’hui totalement (34 %) ou partiellement mises en œuvre (49 %), la proportion des recommandations totalement mises en œuvre variant d’un établissement à l’autre. Les améliorations constatées concernent aussi bien la mise en place d’un contrôle budgétaire et comptable que la maîtrise de la masse salariale, la gouvernance ou encore les ressources propres.
 
@@ -4684,7 +4405,6 @@ Trois rapports portant sur la politique en faveur de l’emploi des jeunes ont �
 [^206]: 206 Cour des comptes, « Le contrat de génération : les raisons d’un échec », in Rapport public annuel 2016, La Documentation française, février 2016, disponible sur www.ccomptes.fr ; Cour des comptes, Les dispositifs et les crédits mobilisés en faveur des jeunes sortis sans qualification du système scolaire, communication à la commission des finances de l’Assemblée nationale, janvier 2016, disponible sur www.ccomptes.fr ; Cour des comptes, L’accès des jeunes à l’emploi, rapport public thématique, La Documentation française, octobre 2016, disponible sur www.ccomptes.fr.
 
 <!-- p. 265 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LE SUIVI DE LA MISE EN ŒUVRE DES RECOMMANDATIONS DES JURIDICTIONS FINANCIÈRES
 
@@ -4704,7 +4424,6 @@ Par ailleurs, les recommandations de la Cour visaient également à rationaliser
 
 <!-- p. 266 -->
 <!-- entete-page: 266 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Enfin, le contrat de génération, créé par la loi du 1er mars 2013, avait pour objectif de favoriser simultanément le recrutement des jeunes et le maintien dans l’emploi de salariés séniors, tout en préservant les compétences dans les entreprises grâce à leur transmission entre les générations. Dans son insertion au rapport public annuel 2016, la Cour avait constaté les limites inhérentes à la conception même de ce dispositif et l’écart très important entre les réalisations et les objectifs initiaux. Elle avait recommandé, s’il était décidé de le maintenir, de le réformer en profondeur. Le contrat de génération a été supprimé par l’ordonnance n° 2017-1387 du 22 septembre 2017.
 
@@ -4719,7 +4438,6 @@ La Cour avait notamment recommandé d’améliorer la gouvernance territoriale d
 Ces contrats de programme n’ont pas vu le jour. En revanche, depuis 2017, il est prévu dans le code du travail que l’État établisse, en concertation avec les régions et en associant les autres collectivités, des orientations stratégiques relatives à la mise en œuvre du droit à l’accompagnement des jeunes confrontés à un risque d’exclusion professionnelle. Ainsi, si la mise en œuvre de cette recommandation n’est pas complète, on peut considérer que les actions mises en œuvre vont dans le sens de l’amélioration de la gouvernance territoriale préconisée par la Cour.
 
 <!-- p. 267 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LE SUIVI DE LA MISE EN ŒUVRE DES RECOMMANDATIONS DES JURIDICTIONS FINANCIÈRES
 
@@ -4739,7 +4457,6 @@ Certaines recommandations font quant à elles l’objet d’un refus de mise en 
 
 <!-- p. 268 -->
 <!-- entete-page: 268 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 En 2020, la Cour examinera à nouveau cette politique publique.
 
@@ -4758,7 +4475,6 @@ En revanche, certaines recommandations n’ont pas même connu un début de mise
 [^208]: 208 Cour des comptes, La gestion de l’impôt et les régimes fiscaux dérogatoires en Corse, référé, septembre 2016, disponible sur www.ccomptes.fr.
 
 <!-- p. 269 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LE SUIVI DE LA MISE EN ŒUVRE DES RECOMMANDATIONS DES JURIDICTIONS FINANCIÈRES
 
@@ -4784,7 +4500,6 @@ C’est également le cas de la recommandation formulée dans l’insertion au r
 
 <!-- p. 270 -->
 <!-- entete-page: 270 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ###### ______________________ CONCLUSION ______________________
 
@@ -4795,7 +4510,6 @@ Le bilan général du suivi des recommandations en 2019 peut être considéré c
 Des premiers enseignements positifs peuvent également être tirés de la redéfinition du périmètre du suivi annuel des recommandations, désormais concentré sur les recommandations de l’année n-3, soit l’année 2016 pour le présent exercice. Ce changement a en effet permis à la Cour de cibler davantage et de recentrer ses contrôles sur un nombre de recommandations plus restreint et, donc, d’effectuer un examen encore plus approfondi des réponses et déclarations des administrations.
 
 <!-- p. 271 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 # Le suivi des recommandations des chambres régionales et territoriales des comptes
 
@@ -4811,7 +4525,6 @@ Conformément à la loi, la période retenue cette année par les chambres régi
 
 <!-- p. 272 -->
 <!-- entete-page: 272 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ###### Schéma n° 1 : élaboration du rapport de synthèse du suivi des recommandations des CRTC
 
@@ -4826,16 +4539,13 @@ Ces synthèses établies par les CRTC reposent en principe sur l’exploitation 
 Durant la période retenue, 348 rapports d’observations définitives (ROD) étaient concernés.
 
 <!-- p. 273 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LE SUIVI DE LA MISE EN ŒUVRE DES RECOMMANDATIONS DES JURIDICTIONS FINANCIÈRES
 
 273
 
-###### Tableau n° 1 : rapports de suivi transmis conformément à la loi NOTRé
-
 <!-- tableau id=p273-t198 pages=273 -->
-Tableau n° 1 : rapports de suivi transmis conformément à la loi NOTRé
+- **Titre** : Tableau n° 1 : rapports de suivi transmis conformément à la loi NOTRé
 
 | CRTC | Nombre de rapports soumis à l’obligation de suivi sur la période | Nombre de rapports de suivi transmis par les collectivités | % des rapports transmis | Nombre de recommandations effectivement suivies |
 | --- | --- | --- | --- | --- |
@@ -4858,15 +4568,14 @@ Tableau n° 1 : rapports de suivi transmis conformément à la loi NOTRé
 | Nouvelle-Calédonie | 5 | 4 | 80 % | 78 |
 | Polynésie française | 3 | 3 | 100 % | 28 |
 | Total | 348 | 332 | 95 % | 2 182 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les CRTC ont reçu 332 rapports de suivi des ordonnateurs, lesquels fondent les synthèses de chaque CRTC qui viennent elles-mêmes alimenter la présente synthèse du rapport annuel. Celle-ci porte, au total, sur 2 182 recommandations effectivement suivies.
 
 <!-- p. 274 -->
 <!-- entete-page: 274 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 16 ordonnateurs n’ont pas satisfait à l’obligation légale de transmission de leur rapport de suivi : la région Hauts-de-France, la collectivité territoriale de Guyane (973), les départements de l’Eure (27) et de la Guadeloupe (971), la métropole Aix-Marseille-Provence (13), la communauté d’agglomération région Dieppoise (76), la communauté de communes du Pays Fertois (61), la communauté intercommunale du nord de la Réunion (974) et les communes des Andelys (27), de Bruay-la-Buissière (62), de Calvi (2B), de Léry (27), de Mortain puis Mortain-Bocage (51), de Port-de-Barques (17), de La Penne-sur-Huveaune (13) et de Maré (Nouvelle-Calédonie).
 
@@ -4883,7 +4592,6 @@ En tout état de cause, il ressort des synthèses des CRTC que les ordonnateurs 
 82 % des rapports reçus par la CRC Normandie présentent ainsi les mesures réalisées pour chaque recommandation. Dans sa synthèse, la CRC Bretagne constate, quant à elle, que les rapports de suite appuyés de pièces justificatives représentaient 58 % des rapports qu’elle a reçus ; cette part atteint 70 % en Nouvelle-Aquitaine (50 % pour l’exercice précédent). Enfin, plusieurs organismes ont même entendu rendre compte du suivi de simples observations (et non pas de recommandations) comme, par exemple, les communes de Biarritz (64) ou de Sées (61).
 
 <!-- p. 275 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LE SUIVI DE LA MISE EN ŒUVRE DES RECOMMANDATIONS DES JURIDICTIONS FINANCIÈRES
 
@@ -4897,19 +4605,17 @@ La nomenclature retenue par les CRTC permet de classer les recommandations de de
 
 En premier lieu, il est possible de distinguer les recommandations liées à la régularité de celles relatives à la performance de la gestion. Sur les 2 182 recommandations ayant donné lieu à des rapports de suivi, 59 % avaient ainsi pour objet de rappeler les règles applicables, tandis que 41 % visaient à apprécier la qualité de la gestion, sans qu’une règle ne soit mise en cause.
 
-###### Tableau n° 2 : recommandations par nature
-
 <!-- tableau id=p275-t419 pages=275 -->
-Tableau n° 2 : recommandations par nature
+- **Titre** : Tableau n° 2 : recommandations par nature
 
 | Classement | Nombre de recommandations › 2016-2017 | Nombre de recommandations › 2017-2018 | En % du nombre de recommandations › 2016-2017 | En % du nombre de recommandations › 2017-2018 |
 | --- | --- | --- | --- | --- |
 | Régularité | 1 121 | 1 296 | 57 % | 59 % |
 | Performance | 830 | 886 | 43 % | 41 % |
 | Total | 1 951 | 2 182 | 100 % | 100 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 En matière de régularité, ressortent deux catégories de recommandations récurrentes : d’une part, celles portant sur la fiabilité des comptes et la qualité de l’information financière (constitution de provisions, rattachement des écritures à l’exercice concerné, production des états annexes au budget, obligations en matière de débat d’orientation budgétaire etc.) ; d’autre part, celles relatives à la gestion des ressources humaines et visant à remédier au non-respect de la durée légale du temps de travail ou aux irrégularités des primes et indemnités versées.
 
@@ -4917,14 +4623,11 @@ Une plus grande diversité caractérise les recommandations relevant de la perfo
 
 <!-- p. 276 -->
 <!-- entete-page: 276 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 En second lieu, les recommandations, de régularité comme de performance, peuvent être réparties par domaine en distinguant les recommandations liées aux ressources humaines, à la comptabilité, aux achats, à la gouvernance interne, à la situation financière, à la situation patrimoniale et aux relations avec les tiers.
 
-###### Tableau n° 3 : recommandations par domaine
-
 <!-- tableau id=p276-t299 pages=276 -->
-Tableau n° 3 : recommandations par domaine
+- **Titre** : Tableau n° 3 : recommandations par domaine
 
 | Cotation | Nombre de recommandations suivies › 2016-2017 | Nombre de recommandations suivies › 2017-2018 | En % du nombre de recommandations › 2016-2017 | En % du nombre de recommandations › 2017-2018 |
 | --- | --- | --- | --- | --- |
@@ -4936,14 +4639,13 @@ Tableau n° 3 : recommandations par domaine
 | Situation patrimoniale | 122 | 120 | 6 % | 5 % |
 | Relations avec les tiers | 194 | 284 | 10 % | 13 % |
 | Total | 1 951 | 2 182 | 100 % | 100 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Plus de 28 % des recommandations suivies concernaient la comptabilité. Lors de leurs contrôles, les chambres régionales et territoriales ont en effet constaté une maîtrise inégale des règles et méthodes comptables. Ces dernières sont pourtant essentielles à l’information de l’assemblée délibérante et du citoyen, par la mise à disposition d’une information sincère sur les comptes, ainsi qu’à la fiabilité des analyses de la situation financière des collectivités concernées. Elles font aussi peser un risque sur la gestion, certaines irrégularités ayant une incidence directe sur la qualité de la gestion financière.
 
 <!-- p. 277 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LE SUIVI DE LA MISE EN ŒUVRE DES RECOMMANDATIONS DES JURIDICTIONS FINANCIÈRES
 
@@ -4963,12 +4665,9 @@ Cette année, 74,9 % des recommandations suivies par les chambre ont été mises
 
 <!-- p. 278 -->
 <!-- entete-page: 278 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
-
-###### Tableau n° 4 : cotation des recommandations suivies en 2016, 2017 et 2018
 
 <!-- tableau id=p278-t206 pages=278 -->
-Tableau n° 4 : cotation des recommandations suivies en 2016, 2017 et 2018
+- **Titre** : Tableau n° 4 : cotation des recommandations suivies en 2016, 2017 et 2018
 
 | Cotation | Nombre de recommandations suivies › 2016-2017 | Nombre de recommandations suivies › 2017-2018 | En % du nombre de recommandations › 2016-2017 | En % du nombre de recommandations › 2017-2018 |
 | --- | --- | --- | --- | --- |
@@ -4979,16 +4678,15 @@ Tableau n° 4 : cotation des recommandations suivies en 2016, 2017 et 2018
 | Devenue sans objet* | 45 | 58 | 2,3 % | 2,7 % |
 | Refus de mise en œuvre | 36 | 87 | 1,8 % | 4 % |
 | Total | 1951 | 2 182 | 100 % | 100 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 * Une recommandation devient sans objet lorsque des circonstances de fait ou de droit ont pour conséquence que la recommandation est désormais inopérante et n’a donc pas à faire l’objet d’un suivi. Il s’agit, le plus souvent, des effets de l’intervention de mesures réglementaires, de la modification des périmètres institutionnels ou de transferts de compétences
 
 Il convient de rappeler que les 2 182 recommandations suivies ne sont pas toutes de même nature, ni de même importance. Un taux de près de 74,9 % de mise en œuvre totale, en cours ou incomplète (78,9 % l’exercice précédent) ne saurait occulter le fait que des recommandations essentielles peuvent parfois ne pas avoir été suivies.
 
 <!-- p. 279 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LE SUIVI DE LA MISE EN ŒUVRE DES RECOMMANDATIONS DES JURIDICTIONS FINANCIÈRES
 
@@ -5032,7 +4730,6 @@ Sans préjudice des vérifications effectuées à l’occasion de ce suivi, seul
 
 <!-- p. 280 -->
 <!-- entete-page: 280 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 Il n’en demeure pas moins que l’analyse des rapports de suites met en lumière des améliorations significatives de gestion réalisées par les collectivités et organismes contrôlés, dans des délais parfois brefs.
 
@@ -5055,7 +4752,6 @@ Le suivi des recommandations formulées par les CRTC en 2017-2018 permet d’ill
 44,4 % des recommandations ont pu être considérées par les CRTC comme totalement mises en œuvre (41,1 % sur le précédent exercice).
 
 <!-- p. 281 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LE SUIVI DE LA MISE EN ŒUVRE DES RECOMMANDATIONS DES JURIDICTIONS FINANCIÈRES
 
@@ -5075,7 +4771,6 @@ S’agissant des performances, il convient de mentionner, d’une part, le redre
 
 <!-- p. 282 -->
 <!-- entete-page: 282 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ###### 3 - Des exemples de recommandations partiellement mises en œuvre
 
@@ -5092,7 +4787,6 @@ La CRC Nouvelle-Aquitaine avait ainsi recommandé à la commune de Bordeaux (33)
 En deuxième lieu, lorsque le processus de mise en œuvre était engagé mais inabouti (constitution d’un groupe de travail, lancement d’une étude, etc.), les CRTC ont classé la recommandation dans la catégorie « mise en œuvre en cours ». Ainsi, la commune de Tergnier (02) a chiffré la valorisation des mises à disposition d’agents municipaux à des associations mais sans préciser si les modifications ont été apportées aux conventions.
 
 <!-- p. 283 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 LE SUIVI DE LA MISE EN ŒUVRE DES RECOMMANDATIONS DES JURIDICTIONS FINANCIÈRES
 
@@ -5116,7 +4810,6 @@ Ainsi, à La Réunion, la commune de Saint-Denis a indiqué n’avoir pas souhai
 
 <!-- p. 284 -->
 <!-- entete-page: 284 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2020 – février 2020 -->
 
 ###### ______________________ CONCLUSION ______________________
 

@@ -212,10 +212,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p015-t255 pages=15 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
@@ -224,10 +222,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 | Totaux 727 440 521 |  |  |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p015-t406 pages=15 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
@@ -241,10 +237,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p016-t255 pages=16 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
@@ -253,10 +247,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 | Totaux 792 006 832 |  |  |  |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p016-t406 pages=16 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
@@ -268,10 +260,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- p. 17 -->
 <!-- entete-page: PLF 2007 Concours financiers aux communes et groupements de communes CRÉDITS DU PROGRAMME Programme n° 119 17 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p017-t237 pages=17 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -285,10 +275,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p018-t236 pages=18 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -362,10 +350,8 @@ Celle-ci doit être au moins égale au taux d'investissement des administrations
 
 - Le délai séparant la décision de subvention de la fin de réalisation du projet.
 
-## INDICATEUR 1.1 : Evolution du volume des investissements des collectivités locales réalisés grâce aux subventions DGE ou DDR comparée à l’évolution de la FBCF.
-
 <!-- tableau id=p021-t449 pages=21 -->
-INDICATEUR 1.1 : Evolution du volume des investissements des collectivités locales réalisés grâce aux subventions DGE ou DDR comparée à l’évolution de la FBCF.
+- **Titre** : INDICATEUR 1.1 : Evolution du volume des investissements des collectivités locales réalisés grâce aux subventions DGE ou DDR comparée à l’évolution de la FBCF.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -378,10 +364,8 @@ INDICATEUR 1.1 : Evolution du volume des investissements des collectivités loca
 
 Précisions méthodologiques : Sources des données : Préfectures. Explications sur la construction de l’indicateur : Les relevés réalisés auprès de chaque préfecture permettent de mesurer le volume des investissements ayant bénéficié de subventions. Le taux d'évolution de la formation brute de capital fixe  (FBCF) correspond au taux d'investissement des administrations publiques. Cet indicateur est renseigné annuellement. Ces données sont connues avec un décalage de 2 ans. Il n’y a pas d’objectif adressé aux préfectures sur cet indicateur qui est une illustration de l’effet de levier des deux dotations, DGE des communes et DDR.
 
-## INDICATEUR 1.2 : Pourcentage de projets bénéficiant d’un taux de subvention compris entre 25% et 35%.
-
 <!-- tableau id=p021-t677 pages=21 -->
-INDICATEUR 1.2 : Pourcentage de projets bénéficiant d’un taux de subvention compris entre 25% et 35%.
+- **Titre** : INDICATEUR 1.2 : Pourcentage de projets bénéficiant d’un taux de subvention compris entre 25% et 35%.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -396,10 +380,8 @@ Précisions méthodologiques : Sources des données : Préfectures.
 
 Explications sur la construction de l’indicateur : Les relevés réalisés auprès de chaque préfecture permettent de connaître les montants des projets subventionnés et les montants des subventions accordées. Cet indicateur est renseigné annuellement. Ces données sont connues avec un décalage de 2 ans par rapport au PLF. Ces informations sont établies à partir d’une comptabilisation du nombre de dossiers se situant dans une fourchette de taux de subvention compris entre 25% et 35%. L’objectif fixé est adressé aux préfectures.
 
-## INDICATEUR 1.3 : Délai séparant la décision de subvention de la fin de réalisation du projet
-
 <!-- tableau id=p022-t201 pages=22 -->
-INDICATEUR 1.3 : Délai séparant la décision de subvention de la fin de réalisation du projet
+- **Titre** : INDICATEUR 1.3 : Délai séparant la décision de subvention de la fin de réalisation du projet
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -414,10 +396,8 @@ Précisions méthodologiques : Sources des données : Préfectures. Explications
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p023-t221 pages=23 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -439,10 +419,8 @@ L’ensemble des effectifs et des crédits du titre 2 de la mission « relations
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Soutien aux projets des communes et groupements de communes
-
 <!-- tableau id=p024-t231 pages=24 -->
-ACTION n° 01 : Soutien aux projets des communes et groupements de communes
+- **Titre** : ACTION n° 01 : Soutien aux projets des communes et groupements de communes
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -452,10 +430,8 @@ ACTION n° 01 : Soutien aux projets des communes et groupements de communes
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p024-t369 pages=24 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -505,10 +481,8 @@ L'article 102 de la LFR pour 2004 prévoit que les communes et groupements de co
 <!-- p. 26 -->
 <!-- entete-page: 26 Concours financiers aux communes et groupements de communes Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-## ACTION n° 02 : Dotation générale de décentralisation
-
 <!-- tableau id=p026-t177 pages=26 -->
-ACTION n° 02 : Dotation générale de décentralisation
+- **Titre** : ACTION n° 02 : Dotation générale de décentralisation
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -518,10 +492,8 @@ ACTION n° 02 : Dotation générale de décentralisation
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p026-t315 pages=26 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -557,17 +529,15 @@ L’action n°2 regroupe l’allocation de DGD attribuée aux communes et à leu
 | dont crédits de paiement au titre des engagements nouveaux | 126.625.521 |
 <!-- /tableau -->
 
-## ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p027-t393 pages=27 -->
-ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
+- **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
 
 | Autorisations d’engagement › Affectées non engagées au 31/12/2005 | Autorisations d’engagement › Engagements sur années antérieures non couverts par des paiements au 31/12/2005 | Autorisations d’engagement › LFI 2006 + reports | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › LFI 2006 + reports | Crédits de paiement › Demandés sur autorisations d’engagement antérieures | Crédits de paiement › Demandés sur autorisations d’engagement nouvelles | Différence |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 0 | 1 102 755 112 | 793 048 335 | 727 440 521 | 727 114 335 | 439 580 750 | 217 172 771 | 1 239 376 112 |
-<!-- /tableau -->
 
-N.B. : Le chiffre inscrit dans la colonne « Différence » correspond au montant théorique lié aux opérations ouvertes dans les applications informatiques de suivi de dépense : s’agissant d’opérations d’investissement, toutes n’ont pas vocation à se réaliser pour le montant initialement prévu (abandon d’opérations, réalisation à moindre coût…).
+- **Note** : Le chiffre inscrit dans la colonne « Différence » correspond au montant théorique lié aux opérations ouvertes dans les applications informatiques de suivi de dépense : s’agissant d’opérations d’investissement, toutes n’ont pas vocation à se réaliser pour le montant initialement prévu (abandon d’opérations, réalisation à moindre coût…).
+<!-- /tableau -->
 
 <!-- p. 29 -->
 <!-- entete-page: PLF 2007 Concours financiers aux départements Programme n° 120 29 -->
@@ -610,10 +580,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p031-t255 pages=31 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
@@ -622,10 +590,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 | Totaux 796 458 306 |  |  |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p031-t406 pages=31 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
@@ -639,10 +605,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p032-t255 pages=32 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
@@ -651,10 +615,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 | Totaux 786 043 390 |  |  |  |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p032-t406 pages=32 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
@@ -666,10 +628,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- p. 33 -->
 <!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 120 Concours financiers aux départements 33 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p033-t237 pages=33 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -683,10 +643,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p034-t236 pages=34 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -740,10 +698,8 @@ Cette action reprend une partie des dotations destinées à compenser les charge
 
 La DGE des départements (206,8 M€ en 2006) a un réel rôle incitatif à l’élaboration de projets de développement local, en raison du niveau de son taux de concours (12,63% en 2005 pour la fraction principale). Elle doit plus particulièrement contribuer à soutenir la réalisation de travaux d’aménagement foncier et d’équipement rural. Pour illustrer cet objectif, un indicateur a été retenu : l’évolution du volume des investissements des collectivités locales réalisés grâce aux subventions au titre de la seconde part de la DGE, comparée à l’évolution moyenne du taux de FBCF des administrations publiques qui sert de référence pour indexer la DGE (article L. 3334-14 du code général des collectivités territoriales).
 
-## INDICATEUR 1.1 : Evolution du volume des investissements des départements soutenus par la DGE comparée à l’évolution de la FBCF.
-
 <!-- tableau id=p037-t372 pages=37 -->
-INDICATEUR 1.1 : Evolution du volume des investissements des départements soutenus par la DGE comparée à l’évolution de la FBCF.
+- **Titre** : INDICATEUR 1.1 : Evolution du volume des investissements des départements soutenus par la DGE comparée à l’évolution de la FBCF.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -759,10 +715,8 @@ Précisions méthodologiques : Sources des données : Préfectures. Explications
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p038-t221 pages=38 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -784,10 +738,8 @@ L’ensemble des effectifs et des crédits de titre 2 de la mission « relations
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Aides à l’équipement des départements
-
 <!-- tableau id=p039-t231 pages=39 -->
-ACTION n° 01 : Aides à l’équipement des départements
+- **Titre** : ACTION n° 01 : Aides à l’équipement des départements
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -797,10 +749,8 @@ ACTION n° 01 : Aides à l’équipement des départements
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p039-t369 pages=39 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -849,10 +799,8 @@ En matière d’investissement, le transfert de compétences des collèges est c
 <!-- p. 41 -->
 <!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 120 Concours financiers aux départements 41 -->
 
-## ACTION n° 02 : Dotation générale de décentralisation
-
 <!-- tableau id=p041-t151 pages=41 -->
-ACTION n° 02 : Dotation générale de décentralisation
+- **Titre** : ACTION n° 02 : Dotation générale de décentralisation
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -862,10 +810,8 @@ ACTION n° 02 : Dotation générale de décentralisation
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p041-t289 pages=41 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -888,7 +834,7 @@ L’action n°2 regroupe l’allocation de DGD attribuée aux départements afin
 <!-- entete-page: 42 Concours financiers aux départements Programme n° 120 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p042-t156 pages=42 -->
-La dotation générale de décentralisation (AE et CP) progresse annuellement comme la DGF. Pour 2007, l’hypothèse de croissance de la DGF s’établit à + 2,50%.
+- **Titre** : La dotation générale de décentralisation (AE et CP) progresse annuellement comme la DGF. Pour 2007, l’hypothèse de croissance de la DGF s’établit à + 2,50%.
 
 | Dotation globale de décentralisation | Titre 6 – catégorie 3 |
 | --- | --- |
@@ -897,17 +843,15 @@ La dotation générale de décentralisation (AE et CP) progresse annuellement co
 | dont crédits de paiement au titre des engagements nouveaux | 250.476.306 |
 <!-- /tableau -->
 
-## ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p042-t282 pages=42 -->
-ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
+- **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
 
 | Autorisations d’engagement › Affectées non engagées au 31/12/2005 | Autorisations d’engagement › Engagements sur années antérieures non couverts par des paiements au 31/12/2005 | Autorisations d’engagement › LFI 2006 + reports | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › LFI 2006 + reports | Crédits de paiement › Demandés sur autorisations d’engagement antérieures | Crédits de paiement › Demandés sur autorisations d’engagement nouvelles | Différence |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 0 | 225 545 152 | 803 214 723 | 796 458 306 | 864 591 232 | 181 622 120 | 601 725 186 | 177 279 643 |
-<!-- /tableau -->
 
-N.B. : Le chiffre inscrit dans la colonne « Différence » correspond au montant théorique lié aux opérations ouvertes dans les applications informatiques de suivi de dépense : s’agissant d’opérations d’investissement, toutes n’ont pas vocation à se réaliser pour le montant initialement prévu (abandon d’opérations, réalisation à moindre coût…).
+- **Note** : Le chiffre inscrit dans la colonne « Différence » correspond au montant théorique lié aux opérations ouvertes dans les applications informatiques de suivi de dépense : s’agissant d’opérations d’investissement, toutes n’ont pas vocation à se réaliser pour le montant initialement prévu (abandon d’opérations, réalisation à moindre coût…).
+<!-- /tableau -->
 
 <!-- p. 45 -->
 <!-- entete-page: PLF 2007 Concours financiers aux régions Programme n° 121 45 -->
@@ -945,10 +889,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p047-t255 pages=47 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
@@ -957,10 +899,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 | Totaux 1 447 459 165 |  |  |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p047-t398 pages=47 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
@@ -974,10 +914,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p048-t255 pages=48 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
@@ -986,10 +924,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 | Totaux 1 397 802 245 |  |  |  |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p048-t398 pages=48 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
@@ -1001,10 +937,8 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- p. 49 -->
 <!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 121 Concours financiers aux régions 49 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p049-t237 pages=49 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1018,10 +952,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p050-t236 pages=50 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1067,10 +999,8 @@ Cette action reprend une partie des dotations destinées à compenser les charge
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p053-t221 pages=53 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1092,10 +1022,8 @@ L’ensemble des effectifs et des crédits de titre 2 de la mission « relations
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Aides à l’équipement des régions
-
 <!-- tableau id=p054-t231 pages=54 -->
-ACTION n° 01 : Aides à l’équipement des régions
+- **Titre** : ACTION n° 01 : Aides à l’équipement des régions
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1105,10 +1033,8 @@ ACTION n° 01 : Aides à l’équipement des régions
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p054-t369 pages=54 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1144,10 +1070,8 @@ L'action n°1 regroupe les crédits affectés à la dotation régionale d’équ
 | dont crédits de paiement au titre des engagements nouveaux | 276.745.140 |
 <!-- /tableau -->
 
-## ACTION n° 02 : Dotation générale de décentralisation
-
 <!-- tableau id=p055-t447 pages=55 -->
-ACTION n° 02 : Dotation générale de décentralisation
+- **Titre** : ACTION n° 02 : Dotation générale de décentralisation
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1157,10 +1081,8 @@ ACTION n° 02 : Dotation générale de décentralisation
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p055-t586 pages=55 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1192,17 +1114,15 @@ L’action n°2 regroupe l’allocation de DGD attribuée aux régions, visant �
 | dont crédits de paiement au titre des engagements nouveaux | 788.542.165 |
 <!-- /tableau -->
 
-## ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p056-t607 pages=56 -->
-ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
+- **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
 
 | Autorisations d’engagement › Affectées non engagées au 31/12/2005 | Autorisations d’engagement › Engagements sur années antérieures non couverts par des paiements au 31/12/2005 | Autorisations d’engagement › LFI 2006 + reports | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › LFI 2006 + reports | Crédits de paiement › Demandés sur autorisations d’engagement antérieures | Crédits de paiement › Demandés sur autorisations d’engagement nouvelles | Différence |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 0 | 474 148 856 | 1 400 371 591 | 1 447 459 165 | 1 381 961 591 | 365 737 000 | 1 065 287 165 | 508 993 856 |
-<!-- /tableau -->
 
-N.B. : Le chiffre inscrit dans la colonne « Différence » correspond au montant théorique lié aux opérations ouvertes dans les applications informatiques de suivi de dépense : s’agissant d’opérations d’investissement, toutes n’ont pas vocation à se réaliser pour le montant initialement prévu (abandon d’opérations, réalisation à moindre coût…).
+- **Note** : Le chiffre inscrit dans la colonne « Différence » correspond au montant théorique lié aux opérations ouvertes dans les applications informatiques de suivi de dépense : s’agissant d’opérations d’investissement, toutes n’ont pas vocation à se réaliser pour le montant initialement prévu (abandon d’opérations, réalisation à moindre coût…).
+<!-- /tableau -->
 
 <!-- p. 59 -->
 <!-- entete-page: PLF 2007 Concours spécifiques et administration Programme n° 122 59 -->
@@ -1266,10 +1186,8 @@ Au-delà des dotations versées de manière régulière, l’Etat assume une mis
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p061-t255 pages=61 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1279,10 +1197,8 @@ Au-delà des dotations versées de manière régulière, l’Etat assume une mis
 | Totaux |  | 8 405 610 | 1 555 145 | 1 115 000 | 196 652 691 | 207 728 446 | 580 377 |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p061-t427 pages=61 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1297,10 +1213,8 @@ Au-delà des dotations versées de manière régulière, l’Etat assume une mis
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p062-t255 pages=62 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1309,10 +1223,8 @@ Au-delà des dotations versées de manière régulière, l’Etat assume une mis
 | Totaux |  | 8 141 627 | 1 071 000 | 1 930 000 | 242 481 750 | 253 624 377 | 604 458 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p062-t406 pages=62 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1324,10 +1236,8 @@ Au-delà des dotations versées de manière régulière, l’Etat assume une mis
 <!-- p. 63 -->
 <!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 122 Concours spécifiques et administration 63 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p063-t237 pages=63 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1352,10 +1262,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p064-t236 pages=64 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1460,10 +1368,8 @@ Précisions méthodologiques : Le délai doit être inférieur à 3 ans. Le pour
 
 La qualité du travail normatif conduit par la DGCL dépend notamment de sa capacité à réaliser, dans des délais raisonnables, les textes d'application rendus nécessaires par les dispositions législatives concernant les collectivités locales. En ce qui concerne les textes réglementaires dont elle est responsable en propre, l'objectif est de parvenir à réduire le délai de parution de ces dispositions à compter de la publication de la loi. Ce délai ne devra pas excéder 6 mois à compter de la publication de la loi.
 
-## INDICATEUR 2.1 : Délais réels de parution des textes réglementaires relevant de la responsabilité de la DGCL.
-
 <!-- tableau id=p068-t676 pages=68 -->
-INDICATEUR 2.1 : Délais réels de parution des textes réglementaires relevant de la responsabilité de la DGCL.
+- **Titre** : INDICATEUR 2.1 : Délais réels de parution des textes réglementaires relevant de la responsabilité de la DGCL.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1485,10 +1391,8 @@ Il s’agit de maximiser l’exactitude des montants de dotations notifiés aux 
 
 - les dates de communication des dotations sur Internet.
 
-## INDICATEUR 3.1 : Nombre, montant moyen et volume total des rectifications opérées en cours d’année.
-
 <!-- tableau id=p069-t355 pages=69 -->
-INDICATEUR 3.1 : Nombre, montant moyen et volume total des rectifications opérées en cours d’année.
+- **Titre** : INDICATEUR 3.1 : Nombre, montant moyen et volume total des rectifications opérées en cours d’année.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1499,10 +1403,8 @@ INDICATEUR 3.1 : Nombre, montant moyen et volume total des rectifications opér�
 
 Précisions méthodologiques : cet indicateur prend en compte les rectifications relatives à la DGF (et toutes ses composantes) et au Fonds de Solidarité de la Région Ile de France au cours d’un exercice donné, qu’elles se rattachent ou non à cet exercice. Les rectifications sans incidence financière ne sont pas comptabilisées. Source des données : cet indicateur est renseigné annuellement par la DGCL.
 
-## INDICATEUR 3.2 : Nombre de rectifications liées à la prise en compte d’une donnée erronée dans les calculs (pour les principaux critères de répartition utilisés).
-
 <!-- tableau id=p069-t525 pages=69 -->
-INDICATEUR 3.2 : Nombre de rectifications liées à la prise en compte d’une donnée erronée dans les calculs (pour les principaux critères de répartition utilisés).
+- **Titre** : INDICATEUR 3.2 : Nombre de rectifications liées à la prise en compte d’une donnée erronée dans les calculs (pour les principaux critères de répartition utilisés).
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1511,10 +1413,8 @@ INDICATEUR 3.2 : Nombre de rectifications liées à la prise en compte d’une d
 
 Précisions méthodologiques : Sources des données : cet indicateur est renseigné annuellement par la DGCL. Explications sur la construction de l’indicateur : pour les principaux critères de répartition utilisés, il indique le nombre de rectifications opérées en cours de gestion à la suite de la prise en compte erronée du critère.
 
-## INDICATEUR 3.3 : Dates de communication des dotations.
-
 <!-- tableau id=p069-t683 pages=69 -->
-INDICATEUR 3.3 : Dates de communication des dotations.
+- **Titre** : INDICATEUR 3.3 : Dates de communication des dotations.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1531,10 +1431,8 @@ Précisions méthodologiques : Source des données : cet indicateur est renseign
 
 La qualité du droit passe également par son accessibilité et sa visibilité. Cette préoccupation anime la DGCL qui s'attache à rendre accessibles à la fois les instruments juridiques et financiers utiles aux gestionnaires des collectivités territoriales mais aussi les données en sa possession sur la décentralisation, l'intercommunalité et la démocratie locale. Cette information se manifeste par de nombreux échanges écrits ou téléphoniques entre la DGCL et un certain nombre de représentants institutionnels (Parlement, Cour des Comptes, préfectures…) et par l’anticipation de ces besoins d'information. A cet égard, la politique de publication de la DGCL est désormais relayée par une utilisation croissante de ses sites Internet et intranet. L'objectif que se fixe la DGCL est d'améliorer les taux de réponse aux saisines de ces interlocuteurs. La DGCL poursuit également l'objectif d'accroître le volume des mises en ligne dont l'intérêt sera révélé par le nombre de visites de ses sites Internet et intranet avec mention du pourcentage de consultations supérieures à une minute.
 
-## INDICATEUR 4.1 : Réponses aux pouvoirs publics (Parlement, Cour des comptes, préfectures…).
-
 <!-- tableau id=p070-t368 pages=70 -->
-INDICATEUR 4.1 : Réponses aux pouvoirs publics (Parlement, Cour des comptes, préfectures…).
+- **Titre** : INDICATEUR 4.1 : Réponses aux pouvoirs publics (Parlement, Cour des comptes, préfectures…).
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1546,10 +1444,8 @@ INDICATEUR 4.1 : Réponses aux pouvoirs publics (Parlement, Cour des comptes, pr
 
 Précisions méthodologiques : Sources des données : mode de collecte des données de base : à partir du système automatisé “ portail et système d'informations ” (PSI). Cet indicateur est renseigné annuellement.
 
-## INDICATEUR 4.2 : Nombre de visites des sites intranet et internet de la DGCL avec mention du pourcentage de consultations supérieures à une minute.
-
 <!-- tableau id=p070-t569 pages=70 -->
-INDICATEUR 4.2 : Nombre de visites des sites intranet et internet de la DGCL avec mention du pourcentage de consultations supérieures à une minute.
+- **Titre** : INDICATEUR 4.2 : Nombre de visites des sites intranet et internet de la DGCL avec mention du pourcentage de consultations supérieures à une minute.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1564,10 +1460,8 @@ Précisions méthodologiques : Sources des données : mode de collecte des donn�
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p071-t221 pages=71 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1577,10 +1471,8 @@ Précisions méthodologiques : Sources des données : mode de collecte des donn�
 | Totaux |  | 8 405 610 | 199 322 836 | 207 728 446 | 8 405 610 | 190 322 836 | 198 728 446 |
 <!-- /tableau -->
 
-## DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p071-t418 pages=71 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Exécution › 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés › pour | Emplois exprimés en ETPT › Demandés › 2007 |  | Variation › 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1634,10 +1526,8 @@ Une enveloppe globale de 127 300 € est prévue pour le programme au titre des 
 <!-- p. 73 -->
 <!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 122 Concours spécifiques et administration 73 -->
 
-## EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p073-t137 pages=73 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -1660,10 +1550,8 @@ Les prestations sociales (congés de fin d’activité, congés longue durée, a
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Aides exceptionnelles aux collectivités territoriales
-
 <!-- tableau id=p074-t231 pages=74 -->
-ACTION n° 01 : Aides exceptionnelles aux collectivités territoriales
+- **Titre** : ACTION n° 01 : Aides exceptionnelles aux collectivités territoriales
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1673,10 +1561,8 @@ ACTION n° 01 : Aides exceptionnelles aux collectivités territoriales
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p074-t369 pages=74 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1716,10 +1602,8 @@ L’action 1 du programme “ concours spécifiques et administration ” porte 
 | dont crédits de paiement au titre des engagements nouveaux | 6.200.000 |
 <!-- /tableau -->
 
-## ACTION n° 02 : Administration des relations avec les collectivités territoriales
-
 <!-- tableau id=p075-t473 pages=75 -->
-ACTION n° 02 : Administration des relations avec les collectivités territoriales
+- **Titre** : ACTION n° 02 : Administration des relations avec les collectivités territoriales
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1736,10 +1620,8 @@ Le programme comprend 173 ETPT. Il est rappelé que la gestion des trois premier
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p076-t171 pages=76 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1804,10 +1686,8 @@ Les dépenses d’informatique concernent plusieurs projets et se répartissent 
 
 Il s’agit tout d’abord de capitaliser les expériences de transmission par voie dématérialisée des documents nécessaires au contrôle de légalité (projet Actes) et aux relations entre ordonnateurs et comptables (programme Hélios). Avec ce module, les documents budgétaires des collectivités locales pourront être transmis simultanément au comptable (système Hélios) et sous le même format aux agents en charge du contrôle budgétaire dans les préfectures (système Actes). Le système expert vise, à partir d’un site de stockage (infocentre) de ces documents budgétaires, à analyser systématiquement et en masse, à partir d’un système de ratios et d’écarts-type d’une année sur l’autre, les grands agrégats et postes d’équilibre des budgets locaux. Ce contrôle pratiqué automatiquement par un module expert, sur requête, permettra aux agents des préfectures et sous-préfectures de se concentrer sur les budgets repérés par ailleurs avec des difficultés et qui réclament une approche individualisée. Le marché qui recouvre en fait une véritable application informatique (infocentre, modules de requête et expert) devra être lancé fin 2006 pour une mise en œuvre opérationnelle en 2008. Un tel applicatif permettra d’une part un traitement de masse réalisé automatiquement et  d’autre part de redéployer des agents pour se concentrer sur les contrôles nécessitant une réelle technicité. 3. Le ministère de l’intérieur et de l’aménagement du territoire est responsable de près de 45 milliards d’euros versés par prélèvement sur recettes (essentiellement DGF dans toutes ses composantes mais aussi amendes de police, dotation élu local, dotation spéciale instituteurs, etc…) dont la répartition est enserrée dans des délais très contraints et obéit à des règles complexes. 40 000 collectivités bénéficient de ces dotations. Le recensement des données ainsi qu’une partie des calculs s’appuient sur le système “ Colbert ”. Les applications “ Colbert ” et “ Colbertweb ”, applications informatiques essentielles de la DGCL, mises en œuvre dès 1994, permettent d’assurer la répartition annuelle des dotations de l’Etat aux collectivités locales et de réaliser l’ensemble des études et calculs statistiques sur la fiscalité ou les finances locales. La refonte du système (projet Colbert 2) constitue une des priorités définies par le ministère dans le plan stratégique des systèmes d’information et de communication 2003-2006. Le projet "Colbert départemental" vise à assurer une plus grande fiabilité des échanges de données entre les préfectures et la DGCL grâce à un système garantissant l'absence de ruptures dans la chaîne informatique d'une part, et à assurer la mise à disposition des préfectures sous un format dématérialisé, de toutes les données utilisées pour la répartition de la DGF. Entrée en phase active à compter de mai 2005, la réalisation de Colbert départemental est en cours de finalisation. S’agissant de la collecte des données nécessaires à la répartition de la DGF, Colbert départemental sera opérationnel dès octobre 2006. S’agissant de la notification et de la liquidation des dotations, 14 préfectures-pilotes utiliseront la nouvelle application dès 2007, avant une généralisation à l’ensemble du territoire en 2008. Colbert départemental permettra alors aux préfectures de disposer d’un infocentre, contenant les données nécessaires à la répartition des dotations pour les collectivités de leur département. Après une phase d’audit et de diagnostic en 2006 sur l’application de calcul et la base de données utilisées pour la répartition des dotations, ce projet sera complété d'un second volet en 2007, portant sur "Colbert central". Il consistera à mettre en place des versions plus récentes des logiciels servant de base à la répartition, afin de garantir la pérennité du système. Enfin, s’agissant de l’analyse de la qualité de la péréquation, une convention est en cours de signature entre le ministère de l’intérieur et le CNRS pour acquérir le module économétrique nécessaire à l’actualisation de l’étude de 2004 menée par le commissariat général du Plan et les professeurs Gilbert et Guenguant. Ce projet permettra d’étudier régulièrement l’impact des réformes de la DGF sur la qualité et l’intensité de la péréquation et d’en rendre compte au Parlement par le biais des indicateurs de performance du projet annuel de performances (annexe).
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p078-t692 pages=78 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1819,10 +1699,8 @@ Les crédits d’investissement de l’action sont destinés à couvrir des dép
 <!-- p. 79 -->
 <!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 122 Concours spécifiques et administration 79 -->
 
-## ACTION n° 03 : Dotation générale de décentralisation
-
 <!-- tableau id=p079-t151 pages=79 -->
-ACTION n° 03 : Dotation générale de décentralisation
+- **Titre** : ACTION n° 03 : Dotation générale de décentralisation
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1832,10 +1710,8 @@ ACTION n° 03 : Dotation générale de décentralisation
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p079-t289 pages=79 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1869,9 +1745,9 @@ Ce nouveau concours particulier comprend deux fractions :
 | Autorisations d’engagement › Affectées non engagées au 31/12/2005 | Autorisations d’engagement › Engagements sur années antérieures non couverts par des paiements au 31/12/2005 | Autorisations d’engagement › LFI 2006 + reports | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › LFI 2006 + reports | Crédits de paiement › Demandés sur autorisations d’engagement antérieures | Crédits de paiement › Demandés sur autorisations d’engagement nouvelles | Différence |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 110 057 | 348 656 458 | 254 503 624 | 207 728 446 | 200 556 142 | 0 | 198 728 446 | 411 713 997 |
-<!-- /tableau -->
 
-N.B. : Le chiffre inscrit dans la colonne « Différence » correspond au montant théorique lié aux opérations ouvertes dans les applications informatiques de suivi de dépense : s’agissant d’opérations d’investissement, toutes n’ont pas vocation à se réaliser pour le montant initialement prévu (abandon d’opérations, réalisation à moindre coût…).
+- **Note** : Le chiffre inscrit dans la colonne « Différence » correspond au montant théorique lié aux opérations ouvertes dans les applications informatiques de suivi de dépense : s’agissant d’opérations d’investissement, toutes n’ont pas vocation à se réaliser pour le montant initialement prévu (abandon d’opérations, réalisation à moindre coût…).
+<!-- /tableau -->
 
 <!-- p. 81 -->
 <!-- entete-page: PLF 2007 Concours spécifiques et administration ANALYSE DES COÛTS Programme n° 122 81 -->
@@ -1935,10 +1811,8 @@ DE L’INTÉRIEUR
 <!-- p. 82 -->
 <!-- entete-page: 82 Concours spécifiques et administration Programme n° 122 ANALYSE DES COÛTS PLF 2007 -->
 
-## PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p082-t171 pages=82 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2007,10 +1881,8 @@ Il s’agit, parallèlement à la couverture du territoire par des EPCI à fisca
 
 - Le rapport entre la population regroupée dans des EPCI à taxe professionnelle unique (TPU) et la population totale regroupée en EPCI. Les groupements à TPU constituent la forme la plus intégrée de groupements. A la mutualisation des dépenses s’ajoute en effet une mutualisation de la taxe professionnelle, soit la principale ressource des communes. Cette mutualisation est le signe d’une solidarité renforcée et se traduit par la disparition de la concurrence fiscale entre communes au titre de la taxe professionnelle. L’indicateur proposé vise à mesurer le rôle incitatif des mécanismes et règles de répartition de la dotation globale de fonctionnement des EPCI sur l’intégration des groupements.
 
-## INDICATEUR 1.1 : Niveau du CIF (communautés d’agglomération, communautés de communes à taxe professionnelle unique et à fiscalité additionnelle)
-
 <!-- tableau id=p087-t456 pages=87 -->
-INDICATEUR 1.1 : Niveau du CIF (communautés d’agglomération, communautés de communes à taxe professionnelle unique et à fiscalité additionnelle)
+- **Titre** : INDICATEUR 1.1 : Niveau du CIF (communautés d’agglomération, communautés de communes à taxe professionnelle unique et à fiscalité additionnelle)
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2021,10 +1893,8 @@ INDICATEUR 1.1 : Niveau du CIF (communautés d’agglomération, communautés de
 
 Précisions méthodologiques : Le CIF mesure l’intégration d’un EPCI à travers le rapport entre la fiscalité qu’il lève et la totalité de la fiscalité levée sur son territoire. Cet indicateur est renseigné annuellement. La loi de finances pour 2005 a simplifié le CIF en supprimant les dépenses de transfert pour les communautés de communes à fiscalité additionnelle. Pour les communautés de communes à TPU et les communautés d’agglomération, la définition des dépenses de transfert est désormais concentrée sur les deux dépenses de transfert les plus importantes : l’attribution de compensation (AC) et la dotation de solidarité communautaire (DSC) prise en compte à hauteur de 50%. La loi de finances pour 2005 a également prévu que les dépenses de transfert soient prises en compte à hauteur de 75% dès 2005 – contre 60% prévus pour 2005 avant la réforme – et à hauteur de 100% en 2006. Cette nouvelle disposition explique la baisse enregistrée par le niveau du CIF moyen des communautés d’agglomération en 2005 et en 2006, malgré une cible de maintien du CIF qui traduisait un objectif d’amélioration du niveau d’intégration des communautés d’agglomération.
 
-## INDICATEUR 1.2 : Rapport entre la population regroupée dans des EPCI à taxe professionnelle unique (TPU) et la population totale regroupée en EPCI
-
 <!-- tableau id=p087-t699 pages=87 -->
-INDICATEUR 1.2 : Rapport entre la population regroupée dans des EPCI à taxe professionnelle unique (TPU) et la population totale regroupée en EPCI
+- **Titre** : INDICATEUR 1.2 : Rapport entre la population regroupée dans des EPCI à taxe professionnelle unique (TPU) et la population totale regroupée en EPCI
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2042,10 +1912,8 @@ L’émiettement communal français pose la question de la mise en commun des mo
 
 - La proportion de la population et du nombre de communes couvertes par l’intercommunalité. Cet indicateur permet de savoir dans quelle mesure les incitations au regroupement intercommunal portent leurs fruits.
 
-## INDICATEUR 2.1 : Proportion de la population et des communes couvertes par l’intercommunalité
-
 <!-- tableau id=p088-t274 pages=88 -->
-INDICATEUR 2.1 : Proportion de la population et des communes couvertes par l’intercommunalité
+- **Titre** : INDICATEUR 2.1 : Proportion de la population et des communes couvertes par l’intercommunalité
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2061,10 +1929,8 @@ L’objectif de péréquation des ressources financières des collectivités loc
 
 - Une étude quinquennale évaluant l’efficacité des dotations en termes de réduction des inégalités mesurées par un indicateur synthétique des inégalités entre communes.
 
-## INDICATEUR 3.1 : Volumes financiers relatifs consacrés à la péréquation
-
 <!-- tableau id=p088-t689 pages=88 -->
-INDICATEUR 3.1 : Volumes financiers relatifs consacrés à la péréquation
+- **Titre** : INDICATEUR 3.1 : Volumes financiers relatifs consacrés à la péréquation
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2101,10 +1967,8 @@ L’objectif de péréquation des ressources financières des collectivités loc
 
 - Une étude quinquennale évaluant l’efficacité des dotations en termes de réduction des inégalités mesurées par un indicateur synthétique des inégalités entre départements.
 
-## INDICATEUR 1.1 : Volumes financiers relatifs consacrés à la péréquation
-
 <!-- tableau id=p090-t456 pages=90 -->
-INDICATEUR 1.1 : Volumes financiers relatifs consacrés à la péréquation
+- **Titre** : INDICATEUR 1.1 : Volumes financiers relatifs consacrés à la péréquation
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2136,10 +2000,8 @@ L’objectif de péréquation des ressources financières des collectivités loc
 
 - Une étude quinquennale évaluant l’efficacité des dotations en termes de réduction des inégalités mesurées par un indicateur synthétique des inégalités entre régions.
 
-## INDICATEUR 1.1 : Volumes financiers relatifs consacrés à la péréquation
-
 <!-- tableau id=p091-t445 pages=91 -->
-INDICATEUR 1.1 : Volumes financiers relatifs consacrés à la péréquation
+- **Titre** : INDICATEUR 1.1 : Volumes financiers relatifs consacrés à la péréquation
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2148,10 +2010,8 @@ INDICATEUR 1.1 : Volumes financiers relatifs consacrés à la péréquation
 
 Précisions méthodologiques : L’indicateur traduit l’effort spécifique fourni en faveur de la redistribution. Ces dotations étant les plus efficaces pour réduire les inégalités, l'augmentation de leur poids relatif se traduit par un renforcement structurel de la portée péréquatrice des dotations. Explications sur la construction de l’indicateur : sont comptabilisés au numérateur le montant des dotations de péréquation et au dénominateur le montant total de la DGF notifiée aux régions. Cet indicateur est renseigné annuellement.
 
-## INDICATEUR 1.2 : Etude quinquennale évaluant l’efficacité des dotations en termes de réduction des inégalités mesurées par un indicateur synthétique des inégalités entre régions
-
 <!-- tableau id=p091-t600 pages=91 -->
-INDICATEUR 1.2 : Etude quinquennale évaluant l’efficacité des dotations en termes de réduction des inégalités mesurées par un indicateur synthétique des inégalités entre régions
+- **Titre** : INDICATEUR 1.2 : Etude quinquennale évaluant l’efficacité des dotations en termes de réduction des inégalités mesurées par un indicateur synthétique des inégalités entre régions
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2252,9 +2112,9 @@ Précisions méthodologiques : La méthodologie appliquée est celle retenue par
 | dont TIPP | 995 | 1.486 |
 | dont TSCA | 247 | 913 |
 | Total | 15.756 | 17.274 |
-<!-- /tableau -->
 
-NB : certaines estimations sont provisoires à la date de mise sous presse de ce document et susceptibles d’évoluer dans des documents budgétaires postérieurs.
+- **Note** : certaines estimations sont provisoires à la date de mise sous presse de ce document et susceptibles d’évoluer dans des documents budgétaires postérieurs.
+<!-- /tableau -->
 
 <!-- p. 96 -->
 <!-- entete-page: 96 Collectivités locales et collectivité territoriale de Corse Annexe 2 PLF 2007 -->
@@ -2262,7 +2122,7 @@ NB : certaines estimations sont provisoires à la date de mise sous presse de ce
 ## RESSOURCES SPÉCIFIQUES ATTRIBUÉES À LA COLLECTIVITÉ TERRITORIALE DE CORSE
 
 <!-- tableau id=p096-t195 pages=96 -->
-(Application des lois n°91-428 du 13 mai 1991, n°94-1131 du 27 décembre 1994 et n°2002-92 du 22 janvier 2002)
+- **Titre** : (Application des lois n°91-428 du 13 mai 1991, n°94-1131 du 27 décembre 1994 et n°2002-92 du 22 janvier 2002)
 
 | (En milliers d’euros) LFI pour 2006 PLF pour 2007 | (En milliers d’euros) LFI pour 2006 PLF pour 2007 | (En milliers d’euros) LFI pour 2006 PLF pour 2007 |
 | --- | --- | --- |
@@ -2290,10 +2150,8 @@ L’article 120 de la loi n° 84-1208 du 29 décembre 1984 portant loi de financ
 
 ## TABLEAU 1
 
-## TAXES SUR LES CERTIFICATS D'IMMATRICULATION DES VÉHICULES [OU CARTES GRISES] (2 )
-
 <!-- tableau id=p097-t524 pages=97-98 -->
-TAXES SUR LES CERTIFICATS D'IMMATRICULATION DES VÉHICULES [OU CARTES GRISES] (2 )
+- **Titre** : TAXES SUR LES CERTIFICATS D'IMMATRICULATION DES VÉHICULES [OU CARTES GRISES] (2 )
 
 | Régions (et départements) pour 2005 | Rendement effectif pour 2005 |
 | --- | --- |
@@ -2341,10 +2199,8 @@ TAXES SUR LES CERTIFICATS D'IMMATRICULATION DES VÉHICULES [OU CARTES GRISES] (2
 <!-- p. 99 -->
 <!-- entete-page: PLF 2007 Collectivités locales et collectivité territoriale de Corse Annexe 2 99 -->
 
-## TABLEAU 2 DROIT DÉPARTEMENTAL D'ENREGISTREMENT ET TAXE DE PUBLICITÉ FONCIÈRE, AU TITRE DE L’ANNÉE 2005 ( 3)
-
 <!-- tableau id=p099-t186 pages=99 -->
-TABLEAU 2 DROIT DÉPARTEMENTAL D'ENREGISTREMENT ET TAXE DE PUBLICITÉ FONCIÈRE, AU TITRE DE L’ANNÉE 2005 ( 3)
+- **Titre** : TABLEAU 2 DROIT DÉPARTEMENTAL D'ENREGISTREMENT ET TAXE DE PUBLICITÉ FONCIÈRE, AU TITRE DE L’ANNÉE 2005 ( 3)
 
 | Département | Rendement effectif |
 | --- | --- |
@@ -2467,10 +2323,8 @@ TABLEAU 2 DROIT DÉPARTEMENTAL D'ENREGISTREMENT ET TAXE DE PUBLICITÉ FONCIÈRE,
 <!-- p. 101 -->
 <!-- entete-page: PLF 2007 Collectivités locales et collectivité territoriale de Corse Annexe 2 101 -->
 
-## TABLEAU 3 TAXE SUR LES VÉHICULES À MOTEUR (VIGNETTE) ( 4)
-
 <!-- tableau id=p101-t174 pages=101 -->
-TABLEAU 3 TAXE SUR LES VÉHICULES À MOTEUR (VIGNETTE) ( 4)
+- **Titre** : TABLEAU 3 TAXE SUR LES VÉHICULES À MOTEUR (VIGNETTE) ( 4)
 
 | Département | Rendement effectif (en euros) |
 | --- | --- |
@@ -2587,10 +2441,8 @@ TABLEAU 3 TAXE SUR LES VÉHICULES À MOTEUR (VIGNETTE) ( 4)
 <!-- p. 102 -->
 <!-- entete-page: 102 Collectivités locales et collectivité territoriale de Corse Annexe 2 PLF 2007 -->
 
-## TABLEAU 4 MONTANT PRÉVISIONNEL POUR 2006 DU PRODUIT DES IMPÔTS TRANSFÉRÉS AUX COLLECTIVITÉS LOCALES
-
 <!-- tableau id=p102-t183 pages=102 -->
-TABLEAU 4 MONTANT PRÉVISIONNEL POUR 2006 DU PRODUIT DES IMPÔTS TRANSFÉRÉS AUX COLLECTIVITÉS LOCALES
+- **Titre** : TABLEAU 4 MONTANT PRÉVISIONNEL POUR 2006 DU PRODUIT DES IMPÔTS TRANSFÉRÉS AUX COLLECTIVITÉS LOCALES
 
 | Impôt | Collectivité bénéficiaire | (En millions d’euros) Montant prévisionnel |
 | --- | --- | --- |

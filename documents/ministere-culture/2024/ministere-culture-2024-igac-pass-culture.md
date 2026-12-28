@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: — -->
 
 N°2024-15 INSPECTION GÉNÉRALE DES AFFAIRES CULTURELLES Les impacts de la part individuelle du pass Culture
 
@@ -29,19 +28,16 @@ Guy Amsellem Inspecteur général des affaires culturelles
 Nicolas Orsini Inspecteur des affaires culturelles
 
 <!-- p. 2 -->
-<!-- pied-page: C1 Données Internes -->
 
 ###### RELECTEUR Philippe Chantepie, Inspecteur général des affaires culturelles
 
 Crédit photo : Façade Valois © Didier Plowy
 
 <!-- p. 3 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 3 -->
 
 #### LETTRE DE MISSION
 
 <!-- p. 5 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 5 -->
 
 #### FICHE SIGNALETIQUE DE L’ETABLISSEMENT
 
@@ -57,12 +53,10 @@ Crédit photo : Façade Valois © Didier Plowy
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 7 -->
 
 #### CHIFFRES-CLES DE LA PART INDIVIDUELLE DU PASS CULTURE
 
 <!-- p. 9 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 9 -->
 
 #### SYNTHESE
 
@@ -91,7 +85,6 @@ Un sondage, confié par la mission à l’institut CSA, afin de recueillir les r
 [^1]: 1 Il faut cependant noter que l’adresse déclarée lors de l’inscription au pass Culture peut-être différente de l’adresse recensée, notamment pour les jeunes qui partent étudier dans des grandes villes. 2 Source : INJEP, Cour des comptes, calcul DEPS.
 
 <!-- p. 10 -->
-<!-- pied-page: 10 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 - les répondants expriment une grande satisfaction du dispositif.
 
@@ -104,7 +97,6 @@ La capacité du pass Culture à transformer les pratiques culturelles apparaît 
 [^3]: 3 La part prédominante du livre s'explique en partie par le fait qu’un livre donné génère en moyenne 60 offres disponibles dans différentes librairies ; pour les titres les plus populaires, ce chiffre peut dépasser les 2 000 offres. 4 Le prix moyen de l’achat d’un instrument sur la plateforme est de 165 euros, bien au-delà des prix moyens des autres catégories. 5 Ce taux correspond à la part des répondants déclarant avoir téléchargé l’application.
 
 <!-- p. 11 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 11 -->
 
 Ainsi, les usages du pass Culture ne semblent pas redistribuer les régularités observées dans les pratiques hors pass, ce qui pourrait s’interpréter comme une incapacité à transformer ces pratiques, fortement affectées par les transformations anthropologiques produites par le numérique.
 
@@ -139,7 +131,6 @@ Enfin, les systèmes algorithmiques de l’application mobile et web à laquelle
 [^6]: 6 Le taux de non-téléchargement (part des répondants déclarant ne pas avoir téléchargé l’application) est de 33 % chez les répondants dont les parents ont le certificat d’études primaires et de 13 % chez ceux dont les parents sont diplômés de l’enseignement supérieur, soit un rapport de 2,54 à 1.
 
 <!-- p. 12 -->
-<!-- pied-page: 12 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 La mission s’est appuyée sur l’analyse du PEReN qui, à sa demande, a procédé à l’audit algorithmique de l’application pass Culture. Il en ressort que les recommandations manuelle et algorithmique peuvent être rendues plus performantes. L’éditorialisation7 (recommandation manuelle) présente plusieurs caractéristiques :
 
@@ -158,7 +149,6 @@ La mission s’est appuyée sur l’analyse du PEReN qui, à sa demande, a proc�
 [^7]: 7 Les listes d’offres sont composées manuellement par les équipes de la SAS ; les listes éditorialisées sont ensuite placées sur la page d’accueil générale ou sur les pages d’accueil thématiques (cinéma, musique…) de l’application, sous la forme de carrousels d’offres. 8 Le taux de conversion est calculé en divisant le nombre de réservations issues de la recommandation par le nombre de recommandations. 9 La liste d’offres n’est pas composée manuellement, mais automatiquement générée par l’algorithme en fonction de l’utilisateur. 10 On appelle métadonnées les données associées aux offres présentes dans le catalogue du pass Culture qui permettent d’apporter plus de détails à l’utilisateur et qui peuvent être utilisées par les modèles de recommandation. 11 L’ISBN (International Standard Book Number) est un numéro international normalisé permettant l’identification d’un livre dans une édition donnée. Ce numéro doit figurer sur tous les exemplaires d’une même œuvre dans une même édition.
 
 <!-- p. 13 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 13 -->
 
 #### LISTE DES PRECONISATIONS
 
@@ -201,7 +191,6 @@ Optimiser la performance et le pilotage de l’éditorialisation des offres par 
 Rendre l’algorithme de recommandation plus efficace en améliorant la précision du modèle, en incluant les métadonnées et en étiquetant plus finement tous les types d'offres.
 
 <!-- p. 14 -->
-<!-- pied-page: 14 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 ###### Préconisation 8 …………………………………………………………………………………….……………………p. 62
 
@@ -212,7 +201,6 @@ Préconisation 9 ………………………………………………………
 Préconisation 10 ……………………………………………………………………………………………….……….p. 63 Mieux connaître les pratiques et les préférences des nouveaux utilisateurs afin d’affiner le modèle de sélection et de classement des offres lors de la phase initiale de réservation.
 
 <!-- p. 15 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 15 -->
 
 #### SOMMAIRE
 
@@ -261,7 +249,6 @@ Préconisation 10 ……………………………………………………�
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- pied-page: 16 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 <!-- sommaire -->
     - 2. Une recommandation par l’algorithme qui pourrait être plus efficace — p. 58
@@ -282,7 +269,6 @@ Préconisation 10 ……………………………………………………�
 <!-- /sommaire -->
 
 <!-- p. 17 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 17 -->
 
 #### INTRODUCTION
 
@@ -309,7 +295,6 @@ S’agissant des bénéficiaires du pass Culture, la mission s’est appuyée su
 [^12]: 12 Décret n°2019-66 du 1 er février 2019. 13 Finistère, Hérault, Bas-Rhin, Seine-Saint-Denis, Guyane. 14 Répartis dans 6 régions hexagonales et 1 DROM : 4 départements en Bretagne (Côtes-d’Armor, Finistère, Ille-et-Vilaine, Morbihan), 3 départements en Bourgogne-Franche-Comté (Doubs, Nièvre, Saône-et-Loire), 2 départements en Grand-Est (Bas-Rhin, Ardennes), 2 départements en Ile-de-France (Seine-Saint-Denis, Val-de-Marne), 1 département en Occitanie (Hérault), 1 département en PACA (Vaucluse) et 1 DROM (Guyane). 15 Décret n° 2021-628 du 20 mai 2021 relatif au « pass Culture ». 16 Selon l’article 13 de l’arrêté du 6 novembre 2021 portant application du décret n° 2021-1453 du 6 novembre 2021 relatif à l’extension du « pass Culture » aux jeunes en âge d’être scolarisés au collège et au lycée, à compter du 10 janvier 2022 pour les personnes âgées de dix-sept ans, du 20 janvier 2022 pour les personnes âgées de seize ans, du 31 janvier 2022 pour les personnes âgées de quinze ans. 17 Politique intitulée « Faciliter pour chaque jeune l'accès à la culture, au patrimoine et à la création contemporaine », rattachée à l’axe « Garantir l'égalité des chances et favoriser l’excellence ».
 
 <!-- p. 18 -->
-<!-- pied-page: 18 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 1) Une analyse transversale des données transactionnelles du pass Culture
 
@@ -346,7 +331,6 @@ Enfin, une série d’entretiens a permis d’interroger les principaux acteurs 
 - équipes de la SAS Pass Culture ;
 
 <!-- p. 19 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 19 -->
 
 - représentants des bénéficiaires du dispositif. La mission a souhaité associer à ses réflexions des représentants du programme « Ambassadeurs du pass Culture » mis en place par la SAS, à l’occasion d’un échange collectif qui a rassemblé une vingtaine de jeunes situés sur l’ensemble du territoire national ;
 
@@ -365,7 +349,6 @@ Qu’ils soient ici chaleureusement remerciés pour leur précieuse contribution
 Après un préambule méthodologique sur les données du pass Culture, le rapport présente ses constats et préconisations sur les impacts du dispositif (I) et sur les systèmes algorithmiques de l’application mobile et web à laquelle il est adossé (II).
 
 <!-- p. 21 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 21 -->
 
 #### PREAMBULE METHODOLOGIQUE : DES DONNEES A DOCUMENTER, ENRICHIR ET PARTAGER
 
@@ -398,7 +381,6 @@ Cette situation impose de réviser régulièrement le code en y ajoutant les com
 Le contexte du pass Culture a été marqué par les spécificités liées à son lancement par une startup d'État. L'évolution des équipes chargées du développement du code et du schéma de données, le développement continu de l'application, ainsi que le manque de documentation, ont abouti à ce que la connaissance historique repose essentiellement sur une personne, le responsable du pôle « données », arrivé au sein de la structure en 2022, qui pilote une équipe de 3 équivalents temps plein (ETP) ; lui seul détient aujourd’hui l'expertise métier nécessaire pour comprendre pleinement le fonctionnement technique de l'application, ce qui rend le service vulnérable.
 
 <!-- p. 22 -->
-<!-- pied-page: 22 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 En outre, le caractère limité des effectifs du service entrave sa capacité à répondre aux demandes courantes, assurer un maintien sécurisé et exploiter pleinement le potentiel des données.
 
@@ -431,7 +413,6 @@ Divers obstacles - manque de consentement aux « cookies », défauts dans les r
 Cette situation nécessite le développement de pratiques d'itération et d'amélioration incrémentale, ainsi que la mise en place d’une culture du pilotage par la donnée (cf. infra II).
 
 <!-- p. 23 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 23 -->
 
 Dans cette perspective, l’A/B testing ou test fractionné (cf. infra II.B.2) pourrait être plus systématiquement utilisé pour améliorer, de façon continue, la donnée et le code.
 
@@ -454,7 +435,6 @@ Les données collectées et produites par la SAS peuvent être considérées com
 [^18]: 18 Accès que les protocoles techniques internes de la SAS ne permettent pas. 19 Le projet VIDOC vise à fournir un outil et un accompagnement permettant aux services, après le chargement de leurs données, de réaliser des restitutions de type cartes ou tableaux de bords, ergonomiques et facilement compréhensibles.
 
 <!-- p. 24 -->
-<!-- pied-page: 24 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 L’obligation du concessionnaire (la SAS) de fournir gratuitement au concédant (le ministère de la Culture) les données essentielles à l’exécution de sa mission de service public est reprise par la convention portant sur la gestion du pass Culture, signée le 18 décembre 2019, dont les articles 8.1 et 8.2 précisent que :
 
@@ -477,7 +457,6 @@ Ainsi, aucun obstacle juridique ou technique ne s’oppose à la mise en place d
 ###### Organiser le transfert des données transactionnelles liées à l’utilisation du crédit de la part individuelle du pass Culture vers le ministère de la Culture, en mettant en place une interface de programmation d’application (API).
 
 <!-- p. 25 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 25 -->
 
 #### I - DES IMPACTS CONTRASTES SUR LES BENEFICIAIRES, LEURS PRATIQUES ET LES ACTEURS QUI LES ACCOMPAGNENT
 
@@ -514,7 +493,6 @@ Conditions 1) Être âgé de quinze à dix-huit ans. 2) Être ressortissant :
 - 15-17 ans : les crédits ouverts annuellement (20 € pour l’utilisateur de 15 ans, 30 € pour les utilisateurs de 16 et 17 ans) sont consommables jusqu’à la date du 18e anniversaire. Source : mission
 
 <!-- p. 26 -->
-<!-- pied-page: 26 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 Le dispositif a été généralisé aux jeunes de 18 ans le 21 mai 2021 et aux jeunes de 17, 16 et 15 ans en janvier 2022.
 
@@ -531,7 +509,7 @@ Trois types de parcours sont possibles, selon l’âge des bénéficiaires :
 La répartition des bénéficiaires selon les trois types de parcours est retracée dans le tableau 1 ci-dessous.
 
 <!-- tableau id=p026-t352 pages=26 -->
-Tableau 1 – Effectif ayant activé un crédit du pass Culture entre le 21 mai 2021 et le 30 août 2023 selon le type de parcours au 30 août 2023
+- **Titre** : Tableau 1 – Effectif ayant activé un crédit du pass Culture entre le 21 mai 2021 et le 30 août 2023 selon le type de parcours au 30 août 2023
 
 | Type de parcours | Effectif | Répartition |
 | --- | --- | --- |
@@ -539,9 +517,9 @@ Tableau 1 – Effectif ayant activé un crédit du pass Culture entre le 21 mai 
 | Parcours 15-17 ans | 1 207 693 | 38 % |
 | Parcours 15-17 puis 18 ans | 783 723 | 24 % |
 | Total | 3 217 458 | 100 % |
-<!-- /tableau -->
 
-Source : Base pass Culture ; calculs DEPS Champ : Individus ayant activé des crédits du pass Culture entre le 21 mai 2021 et le 30 août 2023
+- **Source** : Base pass Culture ; calculs DEPS Champ : Individus ayant activé des crédits du pass Culture entre le 21 mai 2021 et le 30 août 2023
+<!-- /tableau -->
 
 La photographie du nombre de bénéficiaires du pass Culture, à l’instant t, agrège donc trois groupes de populations, affectées de différents flux :
 
@@ -550,7 +528,6 @@ La photographie du nombre de bénéficiaires du pass Culture, à l’instant t, 
 [^20]: 20 Activer un crédit signifie ici être inscrit sur le pass Culture, faire une demande de crédits et obtenir la validation de cette demande.
 
 <!-- p. 27 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 27 -->
 
 - jeunes ayant entre 15 et 17 ans ayant activé au moins l’un des trois crédits de 20, 30 et 30 euros. Dans la mesure où les crédits de ce type sont cumulables entre eux, se renouvellent automatiquement à la date d’anniversaire et expirent la veille des 18 ans, la population concernée peut, selon les termes du DEPS, être « en pause », c’est-à-dire n’avoir pas encore activé ses crédits de 18 ans. Enfin, il faut déduire les jeunes qui sortent du dispositif car ils ont atteint la fin de validité de leur crédit ou ne sont plus éligibles21 ;
 
@@ -559,7 +536,7 @@ La photographie du nombre de bénéficiaires du pass Culture, à l’instant t, 
 Les effectifs correspondant à ces trois groupes et à ces flux sont retracés dans le tableau 2 ci-dessous.
 
 <!-- tableau id=p027-t309 pages=27 -->
-Tableau 2 – Effectif ayant activé un crédit du pass Culture entre le 21 mai 2021 et le 30 août 2023 selon le type de parcours et le statut du parcours au 30 août 2023
+- **Titre** : Tableau 2 – Effectif ayant activé un crédit du pass Culture entre le 21 mai 2021 et le 30 août 2023 selon le type de parcours et le statut du parcours au 30 août 2023
 
 | Type de parcours / Statut | En cours | En pause | Sortis du dispositif | Total |
 | --- | --- | --- | --- | --- |
@@ -567,9 +544,9 @@ Tableau 2 – Effectif ayant activé un crédit du pass Culture entre le 21 mai 
 | 15-17 ans uniquement | 1 159 223 | 9 627 | 38 843 | 1 207 693 |
 | 15-17 puis 18 ans | 783 723 | Non concerné | 0 | 783 723 |
 | Total | 2 647 730 | 9 627 | 560 101 | 3 217 458 |
-<!-- /tableau -->
 
-Source : Base pass Culture ; calculs DEPS Champ : Individus ayant activé des crédits du pass Culture entre le 21 mai 2021 et le 30 août 2023
+- **Source** : Base pass Culture ; calculs DEPS Champ : Individus ayant activé des crédits du pass Culture entre le 21 mai 2021 et le 30 août 2023
+<!-- /tableau -->
 
 Au 30 août 2023, sur les 3 217 458 personnes ayant activé leurs crédits :
 
@@ -590,7 +567,6 @@ Deux approches sont possibles pour mesurer le taux de recours au pass Culture :
 [^21]: 21 Pour les crédits de type 18 ans, chaque individu, même s’il a bénéficié d’un crédit de type 15-17 ans, doit effectuer une nouvelle demande entre le jour de ses 18 ans et la veille de ses 19 ans. Le DEPS, sur la base de ses échanges avec les équipes de la SAS, considère que les crédits de 18 ans ne font pas l’objet d’un renouvellement automatique et, donc, que des bénéficiaires des crédits de 15-17 ans peuvent sortir du dispositif sans avoir activé leurs crédits de 18 ans. 22 Le dispositif 15-17 ans ayant été mis en place en janvier 2022, il faudra attendre de disposer des données de l’année 2024 pour connaître la population des premiers bénéficiaires des deux dispositifs (15-17 ans puis 18 ans) qui en sont sortis.
 
 <!-- p. 28 -->
-<!-- pied-page: 28 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 Deux observations peuvent être formulées sur le taux de recours :
 
@@ -621,10 +597,9 @@ La répartition des bénéficiaires du pass Culture, selon la grille communale d
 [^23]: 23 Il est possible que cette sous-représentation résulte notamment de l’existence de variations intra-catégorielles au sein de la population des 15-24 ans, entre les choix résidentiels des 15-19 ans et des 20-24 ans, les seconds habitant davantage dans les grands centres urbains.
 
 <!-- p. 29 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 29 -->
 
 <!-- tableau id=p029-t091 pages=29 -->
-Tableau 3 – Répartition de la population selon la grille communale de densité (en %)
+- **Titre** : Tableau 3 – Répartition de la population selon la grille communale de densité (en %)
 
 | Grille communale de densité | Bénéficiaires pass | Population 15 ans et plus | Population 15-24 ans |
 | --- | --- | --- | --- |
@@ -636,9 +611,9 @@ Tableau 3 – Répartition de la population selon la grille communale de densit�
 | Rural à habitat dispersé | 13 | 15 | 12 |
 | Rural à habitat très dispersé | 2 | 3 | 2 |
 | Total | 100 | 100 | 100 |
-<!-- /tableau -->
 
-Source : Base pass Culture ; Recensement de la population en 2020 (Insee) ; calculs DEPS Champ : Individus ayant activé des crédits du pass Culture entre le 21 mai 2021 et le 30 août 2023
+- **Source** : Base pass Culture ; Recensement de la population en 2020 (Insee) ; calculs DEPS Champ : Individus ayant activé des crédits du pass Culture entre le 21 mai 2021 et le 30 août 2023
+<!-- /tableau -->
 
 Il faut cependant noter que l’adresse déclarée peut-être différente de l’adresse recensée, notamment pour les jeunes résidant hors des villes étudiantes qui partent étudier dans des grandes villes. Or, la variable « adresse » de la base de données de la SAS ne précise pas s’il s’agit de l’adresse du domicile parental ou de celle du lieu d’étude. Il est possible que les données de la SAS contiennent des sous-estimations24 ou des surestimations25 du taux de bénéficiaires dans les grandes villes.
 
@@ -651,7 +626,6 @@ Pour la génération 2003, au regard du taux moyen constaté de 73 % (cf. supra)
 [^24]: 24 Si certains jeunes sont comptés sur leur lieu d’étude dans le recensement et chez leur parent par la SAS. 25 Si certains jeunes sont comptés chez leurs parents dans le recensement et sur leur lieu d’étude par la SAS. 26 Le calcul de la proportion de bénéficiaires du pass Culture dans les quartiers prioritaires de la politique de la ville (QPV) nécessite de connaître les adresses des populations concernées, information dont le DEPS ne dispose pas.
 
 <!-- p. 30 -->
-<!-- pied-page: 30 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 Carte 1 – Taux de recours au pass Culture pour la génération 2003, par département
 
@@ -678,7 +652,6 @@ S’agissant du suivi de cohortes, la mission a pris acte des limites associées
 27Le panel de la DEPP (Direction de l’évaluation, de la prospective et de la performance, Ministère de l’Education Nationale et de la Jeunesse) est constitué d’élèves entrés en cours préparatoire en 2011. Il permet le suivi et l’évaluation des compétences cognitives et conatives en longitudinal d’une cohorte composée de 15 000 élèves qui, pour la majorité d’entre eux, sont entrés en classe de terminale à la rentrée 2022. 28Le panel ELFE, qui porte sur le bien-être des enfants, la santé et l’environnement, est constitué de 18 000 enfants nés en 2011, qui ont 12 ans en 2023 (entrée en 5e) et qui seront suivis jusqu’à l’âge adulte. Il est piloté par l’INED et l’INSERM, en panel DEPP s’arrête en 2023 et les jeunes qui le constituent ne seront plus réinterrogés et ne feront plus l’objet d’un suivi.
 
 <!-- p. 31 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 31 -->
 
 L’hypothèse de la constitution d’un panel spécifique porté par le DEPS, n’était pas compatible avec les contraintes de calendrier la mission. Elle pourrait cependant être envisagée pour l’avenir.
 
@@ -701,7 +674,6 @@ Les principaux résultats du sondage (présentés dans l’annexe 1) sont résum
 partenariat avec l’Établissement Français du Sang (EFS), ainsi qu’un un ensemble de ministères (dont le ministère de la Culture) et d’institutions publiques.
 
 <!-- p. 32 -->
-<!-- pied-page: 32 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 ###### a. La culture est présente dans le quotidien des jeunes
 
@@ -786,7 +758,6 @@ Les femmes vont nettement plus dans les lieux patrimoniaux que les hommes (64 % 
 La fréquentation des musées et des théâtres est corrélée positivement à trois variables : habiter dans une grande ville, avoir des parents appartenant à une CSP + et ayant un niveau d’études élevé.
 
 <!-- p. 33 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 33 -->
 
 Graphique 2 – Sorties culturelles des jeunes
 
@@ -875,7 +846,6 @@ Les jeunes choisissent leurs loisirs culturels grâce aux conseils de leur entou
 Les jeunes qui ont le plus téléchargé l’application sont étudiants, ont des parents ayant fait des études supérieures, vivent en résidence étudiante ou chez leurs parents.
 
 <!-- p. 34 -->
-<!-- pied-page: 34 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 Les jeunes qui n’ont pas téléchargé l’application sont plus souvent des hommes, sont davantage au foyer, au chômage ou travaillent, ont plus souvent des parents ouvriers ou agriculteurs.
 
@@ -916,7 +886,6 @@ Le pass Culture a suscité l’envie, chez trois quarts des jeunes, de sortir, d
 S’agissant des améliorations à apporter au dispositif, les jeunes aimeraient pouvoir recharger eux-mêmes leur pass (43 %), prolonger la durée d’utilisation des crédits au- delà de 24 mois (34 %), utiliser leur crédit avant 18 ans et après 21 ans (33 %), pouvoir inviter plus d’une personne à un spectacle (24 %) et ne pas être limités à 100 € pour les offres numériques (24 %).
 
 <!-- p. 35 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 35 -->
 
 ##### B. Des impacts contrastés sur les pratiques culturelles
 
@@ -931,7 +900,6 @@ La part prédominante du livre s'explique en partie par le fait qu’un livre do
 Les analyses du PEReN, sur une période plus récente, d’octobre 2023 à février 2024, confirment la domination du livre, mais dans une moindre proportion (84 % des offres). Elles mettent également en lumière la montée en puissance de la musique enregistrée qui, avec 15 % des offres, figure au second rang (cf. graphique 3 ci-dessous).
 
 <!-- p. 36 -->
-<!-- pied-page: 36 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 Graphique 3 - Répartition des offres par catégorie, sous-catégorie et genre si disponible
 
@@ -940,7 +908,6 @@ Source : PEReN
 Hors livre et musique enregistrée, les 1 % de l’offre restante se répartissent à hauteur de 53 % pour le cinéma, 12 % pour les beaux-arts, 10 % pour le film, 7 % pour le spectacle, 7 % pour les achats d’instruments, 5 % pour la musique live, les autres catégories représentant 1 % chacune (cf. graphique 4 ci-dessous).
 
 <!-- p. 37 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 37 -->
 
 Graphique 4 - Répartition des offres hors livre et musique enregistrée par catégorie, sous-catégorie et genre si disponible
 
@@ -951,10 +918,9 @@ Le spectacle représente 7 % des offres hors livre et musique enregistrée, mais
 Dans cet ensemble, le théâtre représente environ un tiers de l’offre (21 547 offres sur la période sous revue), devant la catégorie « humour/café-théâtre » et la danse (cf. tableau 4 ci-dessous).
 
 <!-- p. 38 -->
-<!-- pied-page: 38 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 <!-- tableau id=p038-t092 pages=38 -->
-Tableau 4 – Répartition des offres de spectacle vivant par sous-catégories
+- **Titre** : Tableau 4 – Répartition des offres de spectacle vivant par sous-catégories
 
 | Offres de spectacle vivant par sous-catégories | Nombre | Répartition |
 | --- | --- | --- |
@@ -975,9 +941,9 @@ Tableau 4 – Répartition des offres de spectacle vivant par sous-catégories
 | Vente à distance | 179 | 0,3% |
 | Non déterminé | 10 198 | 15,9% |
 | Total | 64 104 | 100,0% |
-<!-- /tableau -->
 
-Source : PEReN et mission
+- **Source** : PEReN et mission
+<!-- /tableau -->
 
 La concentration sur le livre et la musique enregistrée de la quasi-totalité de l’offre globale, tout comme la part prépondérante de la recherche dans les consultations (cf. infra), nécessitent une action volontariste pour renforcer la « découvrabilité » des offres de spectacle, par le truchement de la recommandation de l’application (cf. infra II).
 
@@ -996,7 +962,6 @@ Améliorer l’analyse de l’offre proposée sur l’application, en travaillan
 [^29]: 29 Pour pleinement exploiter les données d'offre et le choix qui s'offre aux bénéficiaires au moment de leur utilisation du pass Culture, il faudrait disposer des dates d'apparition et de « disparition » de l'offre (suite au retrait de l’offre, de son expiration – une fois passée la date d’un spectacle par exemple - ou de l’épuisement des stocks).
 
 <!-- p. 39 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 39 -->
 
 ###### b. La part prépondérante de la recherche dans les consultations
 
@@ -1015,7 +980,7 @@ Les données analysées par le PEReN sur une période de 4 mois - d’octobre 20
 Les résultats auxquels aboutissent les analyses de ces deux services – retracés dans le tableau 5 ci-dessous - sont cohérents : homogènes pour le livre, avec cependant quelques écarts s’agissant notamment du cinéma et des achats d’instruments. Ces écarts  peuvent résulter de la montée en charge du dispositif et de l’évolution des offres sur l’ensemble de la période d’une part, d’effets de saisonnalité qui peuvent influencer les réservations observées par le PERen sur 4 mois de l’année (octobre à février) d’autre part.
 
 <!-- tableau id=p039-t478 pages=39 -->
-Tableau 5 - Réservations par catégorie et sous-catégorie selon les données DEPS et PEReN
+- **Titre** : Tableau 5 - Réservations par catégorie et sous-catégorie selon les données DEPS et PEReN
 
 | Catégories et sous-catégories | Données DEPS (mai 2021-novembre 2023) › Nombre Total 24 millions | Données DEPS (mai 2021-novembre 2023) › Montant (€) Total 400 M€ | Données PEReN (octobre 2023-février2024) › Nombre Total 2,8 millions | Données PEReN (octobre 2023-février2024) › Montant (€) Total 50,2 M€ |
 | --- | --- | --- | --- | --- |
@@ -1036,12 +1001,11 @@ Tableau 5 - Réservations par catégorie et sous-catégorie selon les données D
 | ›› Matériel Beaux-Arts | 1,6 % | 2,2 % | 2 % | 3 % |
 | ›› Carte musée | 0,7 % | 0,5 % | 1 % | 1 % |
 | › Spectacle | 0,7 % | 1,3 % | 1 % | 1 % |
+
+- **Source** : DEPS, PEReN et mission
 <!-- /tableau -->
 
-Source : DEPS, PEReN et mission
-
 <!-- p. 40 -->
-<!-- pied-page: 40 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 Plusieurs observations peuvent être faites :
 
@@ -1072,7 +1036,6 @@ La part des autres secteurs est inférieure à 3 % du nombre total de réservati
 [^30]: 30 Le Syndicat de la librairie française (SLF) réalise, en partenariat avec la SAS, une étude sur le pass Culture et le livre, qui sera présentée lors des Rencontres nationales de la librairie, les 16 et 17 juin 2024 à Strasbourg. Le SLF revendique 750 adhérents (sur un total national d’environ 3 500 librairies) qui, selon lui, réalisent 50 % du chiffre d’affaires national.
 
 <!-- p. 41 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 41 -->
 
 Graphique 5 - Répartition des réservations (en nombre) par catégorie, sous-catégorie et genre si disponible
 
@@ -1091,14 +1054,13 @@ Le faible taux de conversion des offres de théâtre plaide pour la mise en plac
 [^31]: 31 L’existence d’un ratio supérieur à 100 % s’explique par le fait qu’une partie des offres de cette catégorie figure dans les offres « non déterminées ».
 
 <!-- p. 42 -->
-<!-- pied-page: 42 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 ###### Préconisation 5
 
 ###### Favoriser l’amplification des réservations de certaines catégories peu consommées et jugées prioritaires, en renforçant les actions de médiation spécifiques, co-construites avec les lieux et les opérateurs culturels.
 
 <!-- tableau id=p042-t236 pages=42 -->
-Tableau 6 - Répartition des réservations de spectacle et ratio de conversion réservations/offres par sous-catégories
+- **Titre** : Tableau 6 - Répartition des réservations de spectacle et ratio de conversion réservations/offres par sous-catégories
 
 | Réservations et offres de spectacle vivant (en nombre) | Réservations | Offres | Réservations/offres |
 | --- | --- | --- | --- |
@@ -1114,9 +1076,9 @@ Tableau 6 - Répartition des réservations de spectacle et ratio de conversion r
 | Divers (festivals, abonnements, vente à distance…) |  | 4 771 | - |
 | Non déterminé | 157 | 10 198 | - |
 | Total | 16 264 | 64 104 | 25 % |
-<!-- /tableau -->
 
-Source : PEReN et mission
+- **Source** : PEReN et mission
+<!-- /tableau -->
 
 ###### b. Montant des réservations : livre et cinéma représentent les trois-quarts du total
 
@@ -1131,7 +1093,6 @@ Le spectacle (1 %) et les musées (1 %) occupent une place marginale.
 [^32]: 32 Le prix moyen de l’achat d’un instrument sur la plateforme est de 165 euros, bien au-delà des prix moyens des autres catégories.
 
 <!-- p. 43 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 43 -->
 
 Graphique 6 - Répartition des réservations (en montant dépensé) par catégorie, sous-catégorie et genre si disponible
 
@@ -1148,7 +1109,6 @@ S’agissant de l’Outre-mer, les données sont non-significatives (car comptan
 L'analyse des déplacements inter-départements pour les réservations révèle que les départements qui consomment le moins « en leur sein » sont les 7 départements franciliens hors Paris et les départements ruraux (Alpes-de-Haute-Provence, Ardèche, Ariège, Creuse, Eure, Gers...). Hors territoires ultramarins, 17 départements consomment moins de 50 % de leurs réservations en leur sein. En approchant les déplacements entre départements par la part consommée des utilisateurs originaires d’un département A dans un département B, l’analyse du PEReN met au jour que 23 départements33 (hors territoires ultramarins) sont liés à 11 autres départements.
 
 <!-- p. 44 -->
-<!-- pied-page: 44 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 Ces résultats peuvent manifester l’existence d’un effet de la disponibilité de l’offre culturelle sur la consommation.
 
@@ -1177,7 +1137,6 @@ Selon les enquêtes « Pratiques culturelles des Français 35», les pratiques c
 [^33]: 33 Notamment les 7 départements de l’Ile-de-France « couplés » avec Paris. 34 Pierre Bourdieu écrit ainsi dans L’amour de l’art, en 1966 : « La statistique révèle que l’accès aux œuvres est le privilège de la classe cultivée ». Dans La Distinction (1970), Bourdieu défend l’idée que la capacité à apprécier l’art, loin d’être innée, implique de posséder des outils cognitifs de déchiffrement. Cette compétence ne relève pas seulement d’un apprentissage ; elle est aussi le résultat d’un « habitus », d’une disposition savante transmise par l’école et la famille. 35 Voir la comparaison effectuée par Olivier Donat (Les pratiques culturelles des Français à l’ère numérique. Enquête 2008, Paris, La Découverte, 2009) sur les quatre vagues d’enquête « pratiques culturelles » (1973, 1981, 1988, 1997).
 
 <!-- p. 45 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 45 -->
 
 La critique des théories de Bourdieu dans les années 1990 s’est articulée autour du modèle de l’ « omnivorité »36, selon lequel ce qui distingue désormais les classes supérieures des classes populaires est la richesse et la diversité du panel des goûts culturels, davantage que la nature de ces goûts.
 
@@ -1198,7 +1157,6 @@ Sur l’ensemble des répondants, le taux de téléchargement40 de l’applicati
 [^36]: 36 Ce modèle, développé par Peterson et Kern (« Changing highbrow taste : From snob to omnivore », American sociological review, 1996) a été largement repris par la sociologie française (par ex. Philippe Coulangeon, Les métamorphoses de la distinction, Grasset, 2011). 37 Philippe Coulangeon, Sociologie des pratiques culturelles, Paris, La Découverte, 2010. Voir notamment le chapitre « Pratiques culturelles et stratification sociale ». 38 Christine Détrez, Sociologie de la culture, Paris, Armand Colin, 2020. Voir notamment le chapitre 3 sur l’efficacité du concept d’éclectisme. 39 Nicolas Baumard, Directeur de recherche CNRS, Institut Jean Nicod, Département d’études cognitives, Ecole Normale Supérieure. 40 Ce taux correspond à la part des répondants déclarant avoir téléchargé l’application. 41 Le taux de non-téléchargement (part des répondants déclarant ne pas avoir téléchargé l’application) est de 33 % chez les répondants dont les parents ont le certificat d’études primaires et de 13 % chez ceux dont les parents sont diplômés de l’enseignement supérieur, soit un rapport de 2,54 à 1.
 
 <!-- p. 46 -->
-<!-- pied-page: 46 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 2) La continuité avec les pratiques culturelles juvéniles à l’ère numérique.
 
@@ -1229,7 +1187,6 @@ La mission a cherché à évaluer l’impact du dispositif à l’aune de ses ob
 [^42]: 42 Voir Sylvie Octobre, Christine Détrez, Pierre Mercklé, Nathalie Berthomier, L’enfance des loisirs. Trajectoires communes et parcours individuels de la fin de l’enfance à la grande adolescence, Paris, ministère de la Culture/DEPS, 2010. Voir également Sylvie Octobre (dir.), Enfance et culture. Transmission, appropriation et représentation, Paris, ministère de la Culture et de la Communication, DEPS, La Documentation française, 2010. 43 Christine Détrez, « Les pratiques culturelles des adolescents à l’ère du numérique : évolution ou révolution ? », Revue des politiques sociales et familiales, n°125, 2017. 44 Aurélien Djakouane, « Un portable sinon rien ? », L’Observatoire, n°60, avril 2023.
 
 <!-- p. 47 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 47 -->
 
 Le sondage CSA réalisé dans le cadre de la mission (cf. supra I-A) semble établir l’existence d’une certaine intensification des pratiques culturelles des bénéficiaires, liée à l’utilisation du pass Culture comme outil de découverte : une majorité des jeunes déclarent avoir pu se rendre dans de nouveaux lieux avec le pass Culture et les avoir de nouveau visités sans utiliser leur pass Culture.
 
@@ -1258,7 +1215,6 @@ Dans le cadre du partenariat noué avec le département d’études cognitives d
 - la création de graphes des co-réservations, qui permettent de révéler la similarité cachée entre des consommations qui semblent a priori éloignées (par exemple le regroupement aventures/action/thriller, ou encore droit/psychologie/bien-être intérieur/polar) ;
 
 <!-- p. 48 -->
-<!-- pied-page: 48 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 - le modèle d’écart à la prédiction, qui consiste à mesurer à quel point le jeune s’écarte de sa consommation la plus probable. L’erreur de prédiction du modèle est alors une mesure de diversité.
 
@@ -1287,7 +1243,6 @@ En septembre 2023, l’espace professionnel « pass Culture Pro » recensait que
 [^45]: 45 Synthèse pass Culture - Région Occitanie, septembre 2023. 46 Les partenaires culturels actifs sont les offreurs ayant eu au moins une offre réservable (collective ou individuelle) sur les 12 derniers mois. En septembre 2023, les partenaires culturels actifs représentaient 85,3% des offreurs inscrits sur le service. 47 Sur 2061 établissements actifs – Chiffres CNC.
 
 <!-- p. 49 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 49 -->
 
 classés « Art et Essai » (sur 1 282 établissements de ce type enregistrés auprès du CNC48) qui représentent ainsi plus de la moitié des salles de cinéma référencées sur l'application.
 
@@ -1314,7 +1269,6 @@ De manière générale, les acteurs du secteur du livre sont activement impliqu�
 [^48]: 48 En 2021. 49 dont 434 bénéficient du label LIR (Librairies Indépendantes de Référence) et sur les 3500 librairies répertoriées en France. Source : Syndicat de la Librairie Française (SLF) 50 Source : étude du DEPS. 51 Source : étude sectorielle de la SAS. 52 Sur les plus de 2000 festivals toutes disciplines confondues organisés entre le 21 juillet et le 5 septembre. – Source : France Festival/Cepel/DEPS, 2022
 
 <!-- p. 50 -->
-<!-- pied-page: 50 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 propositions d'offres ont recueilli 100 000 réservations, contribuant à un chiffre d'affaires estimé à environ 7,8 millions d'euros pour le secteur53.
 
@@ -1335,7 +1289,6 @@ Les acteurs des musiques actuelles estiment que le pass Culture devrait jouer un
 [^53]: 53 Source : étude sectorielle de la SAS.
 
 <!-- p. 51 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 51 -->
 
 4) Les acteurs du spectacle vivant
 
@@ -1366,7 +1319,6 @@ De manière générale, les institutions et opérateurs culturels identifient pl
 [^54]: 54 Le « spectacle vivant » fait référence à l’ensemble des offres d’abonnement, de représentations, ou de festivals de spectacle accessibles depuis les volets individuel et collectif du pass Culture. Source : étude sectorielle de la SAS.
 
 <!-- p. 52 -->
-<!-- pied-page: 52 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 politique adéquate. Ils estiment que le pass Culture devrait davantage les accompagner dans l’observation et la compréhension des habitudes et des pratiques des jeunes publics, même s’ils admettent ne pas avoir entrepris d’actions pour adapter et alimenter leurs propres outils de gestion et d'analyse des fréquentations.
 
@@ -1391,7 +1343,6 @@ Signalons également le programme des ambassadeurs du pass Culture mis en place 
 [^55]: 55 L'envoi manuel des billets s'avère être une tâche particulièrement chronophage, obligeant certains opérateurs à envoyer plusieurs milliers de billets en seulement quelques heures.
 
 <!-- p. 53 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 53 -->
 
 Le programme des Ambassadeurs du pass Culture
 
@@ -1412,7 +1363,6 @@ Si certains acteurs redoutaient que la part individuelle du pass Culture n’ent
 En ce qui concerne la visibilité des offres dans le catalogue, les opérateurs culturels des collectivités territoriales signalent que certains acteurs privés, dans les secteurs du cinéma et du livre, s’approprient pleinement le dispositif grâce à l’interfaçage technique facilité avec la plateforme numérique. Ils regrettent que les acteurs publics du secteur du spectacle vivant et des musées ne parviennent pas à tirer pleinement parti du dispositif.
 
 <!-- p. 54 -->
-<!-- pied-page: 54 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 Parmi les pistes d’amélioration identifiées, les collectivités souhaitent rendre certaines offres plus visibles et estiment que l’algorithme du pass Culture pourrait accroitre les offres de service public proposées par les musées et les lieux de lecture publique – notamment ceux situés à proximité des « quartiers prioritaires de la politique de la ville » (QPV). Par ailleurs, certaines collectivités estimeraient opportun d'intégrer au dispositif un indice d'écoresponsabilité permettant de privilégier la visibilité des offres responsables et de favoriser les acteurs engagés dans la transition écologique, enjeu central pour les jeunes.
 
@@ -1431,7 +1381,6 @@ Concernant la politique de la ville, certaines collectivités notent que dans de
 En conclusion, les collectivités territoriales n’ont pas constaté de transfert de crédits ni de désengagement au détriment de dispositifs spécifiques depuis le lancement du pass Culture. Elles souhaitent disposer de davantage de données afin d'optimiser l'articulation de leurs politiques en faveur de la jeunesse avec les offres du pass Culture et de mesurer l'impact du dispositif sur certains secteurs économiques, notamment ceux liés au tourisme, comme par exemple l’effet sur les campings situés à proximité de festivals.
 
 <!-- p. 55 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 55 -->
 
 #### II – DES SYSTEMES ALGORITHMIQUES A AMELIORER
 
@@ -1460,12 +1409,11 @@ La recherche est à l’origine de 85 % des réservations, contre 8 % pour la re
 [^56]: 56 Les données, initialement présélectionnées par l’équipe de la SAS sur la base des échanges avec la mission, ont été complétées au fil des demandes du PEReN. Ces données incluent : - la table des offres et des utilisateurs (anonymisés) du pass ; - les données des réservations sur la plateforme (détails, origine, diversification) ; - des données d’utilisation de la plateforme (sessions, interactions) ; - des données sur les recommandations générées par la plateforme (le contexte, le modèle, les offres). Les modèles de classement et d’extraction ainsi que le code permettant d’interagir avec ces modèles ont été également mis à disposition. 57 Modèle dit « Gradient boosting tree ».
 
 <!-- p. 56 -->
-<!-- pied-page: 56 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 L’éditorialisation et la recommandation ont une performance similaire en termes de nombre de réservations (respectivement 310 000 et 283 000 réservations). Elles suscitent plus de réservations d’offres gratuites que la recherche (respectivement 198 415 et 79 459 réservations, contre 57 367).
 
 <!-- tableau id=p056-t186 pages=56 -->
-Tableau 7 – Performance comparée de la recherche, de la recommandation et de l’éditorialisation en termes de nombre de réservations
+- **Titre** : Tableau 7 – Performance comparée de la recherche, de la recommandation et de l’éditorialisation en termes de nombre de réservations
 
 | Réservations par catégories et source de consultation | Recherche | Recommandation | Editorialisation |
 | --- | --- | --- | --- |
@@ -1493,9 +1441,9 @@ Tableau 7 – Performance comparée de la recherche, de la recommandation et de 
 | › Abonnement presse en ligne |  | 2 % | 3 % |
 | › Jeux en ligne |  | 1 % | 2 % |
 | Podcast |  | 1 % | 3 % |
-<!-- /tableau -->
 
-Source : PEReN et mission
+- **Source** : PEReN et mission
+<!-- /tableau -->
 
 ###### 1. Une éditorialisation (recommandation manuelle) qui gagnerait à être pilotée par la donnée
 
@@ -1510,7 +1458,6 @@ S’agissant des catégories d’offres consommées via l’éditorialisation, l
 L’ensemble (livre + cinéma) représente à peu près la même part des réservations pour les trois sources de consultations : 85 % pour l’éditorialisation, 83 % pour la recommandation, 86 % pour la recherche. L’éditorialisation parvient donc à rééquilibrer le poids respectif du livre et du cinéma dans les réservations, mais pas à développer la part des autres catégories d’offres.
 
 <!-- p. 57 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 57 -->
 
 Par ailleurs, l’éditorialisation propose proportionnellement moins de contenu gratuit que la recommandation, alors les offres gratuites constituent pourtant un puissant outil de diversification des pratiques.
 
@@ -1533,7 +1480,6 @@ Ainsi, la page consacrée à la « Fashion week » a été massivement montrée,
 [^58]: 58 Le taux de conversion est calculé en divisant le nombre de réservations issues de la recommandation par le nombre de recommandations.
 
 <!-- p. 58 -->
-<!-- pied-page: 58 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 Cette situation plaide pour un pilotage de l’éditorialisation par la donnée, qui permettrait de sélectionner les pages d’accueil les plus performantes en fonction des objectifs choisis et de corriger le plus rapidement possible le contenu proposé.
 
@@ -1564,7 +1510,6 @@ Un utilisateur est sans doute plus à même de réserver une offre recommandée 
 [^59]: 59 On peut avancer deux hypothèses pour l’expliquer : - d’une part, les offres virtuelles peuvent être proposées à l’ensemble des utilisateurs et ne sont pas limitées géographiquement contrairement aux offres physiques ; - par ailleurs, une part substantielle des offres virtuelles sont gratuites (38 %, contre seulement 0,05 % des offres physiques).
 
 <!-- p. 59 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 59 -->
 
 ###### b. Un modèle qui pourrait être amélioré
 
@@ -1595,7 +1540,6 @@ Il serait intéressant d’étiqueter d'autres types d'offres (par exemple le th
 [^60]: 60 On appelle métadonnées les données liées aux offres présentes dans le catalogue du pass Culture qui permettent d’apporter plus de détails à l’utilisateur et qui peuvent être utilisées par les modèles de recommandation.
 
 <!-- p. 60 -->
-<!-- pied-page: 60 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 ###### Préconisation 7
 
@@ -1628,7 +1572,6 @@ Notons enfin la très faible part du spectacle, qui contribue au gain de diversi
 Le sondage CSA (cf. supra) rappelle le rôle central du réseau des proches dans la prescription. Or, il apparaît difficile de développer des préférences que l’on ne peut pas partager autour de soi.
 
 <!-- p. 61 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 61 -->
 
 Graphique 8 - Contribution au gain de diversification par source de réservation
 
@@ -1647,7 +1590,6 @@ La prise en compte des lieux à un grain très fin (le point de vente, ce qui ve
 [^61]: 61 Voir par exemple la notion de « true diversity », présentée dans l’article de recherche doctorale (en anglais) dans ce lien : https://arxiv.org/abs/2001.01296
 
 <!-- p. 62 -->
-<!-- pied-page: 62 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 La répartition des lieux sur un arbre du même type que pour le genre, avec plusieurs niveaux de hiérarchies, semble nécessaire.
 
@@ -1682,7 +1624,6 @@ Une politique d’A/B testing plus rigoureuse permettrait d’améliorer tous le
 ###### Mieux répondre aux attentes des utilisateurs par une politique plus rigoureuse de tests d’efficacité.
 
 <!-- p. 63 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 63 -->
 
 ###### 3. Augmenter l’efficacité du démarrage à froid (« cold start »)
 
@@ -1701,7 +1642,6 @@ Si l’on entend recommander un contenu pertinent dès la première utilisation,
 [^62]: 62 Par défaut, le seuil est fixé à 2 réservations ou 25 consultations d'offres, selon le premier des deux paliers qui est atteint. 63 Cela peut évidemment décourager certains utilisateurs. Mais étant donné le faible taux d'abandon aujourd'hui et le fait que l'inscription permet tout de même d'accéder à un crédit substantiel, il serait intéressant de développer cette stratégie et d'observer si le taux d'abandon est affecté.
 
 <!-- p. 65 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 65 -->
 
 #### CONCLUSION
 
@@ -1726,7 +1666,6 @@ Mais elle ne dispenserait pas, pour certaines catégories d’offres jugées pri
 Enfin, l’analyse des impacts du pass Culture gagnerait à être complétée par une évaluation de son insertion dans la politique nationale d’éducation culturelle et artistique.
 
 <!-- p. 67 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 67 -->
 
 #### LISTE DES PERSONNES RENCONTREES
 
@@ -1771,7 +1710,6 @@ Enfin, l’analyse des impacts du pass Culture gagnerait à être complétée pa
 ##### BENEDICTE DE BOISGELIN Chargée de mission
 
 <!-- p. 68 -->
-<!-- pied-page: 68 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 ###### Direction régionale des affaires culturelles d’Ile-de-France
 
@@ -1808,7 +1746,6 @@ PHILIPPE BON Conseiller territorial à l’action culturelle, cinémas et média
 ##### JEAN-FRANÇOIS HATTE Sous-directeur de la Stratégie interministérielle du développement de l’activité physique et sportive
 
 <!-- p. 69 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 69 -->
 
 ##### CENTRE NATIONAL DU CINEMA ET DE L’IMAGE ANIMEE
 
@@ -1851,7 +1788,6 @@ PHILIPPE BON Conseiller territorial à l’action culturelle, cinémas et média
 ##### GASPARD DEFREVILLE Data scientist
 
 <!-- p. 70 -->
-<!-- pied-page: 70 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 ##### LUCAS SERRANO Lead génie logiciel
 
@@ -1878,7 +1814,6 @@ KARINE GLOANEC-MAURIN Présidente de la Communauté de Communes des Collines du 
 ##### SEBASTIEN FERRIBY Conseiller Éducation et Culture
 
 <!-- p. 71 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 71 -->
 
 ##### INTERCOMMUNALITES DE FRANCE
 
@@ -1919,7 +1854,6 @@ NICOLAS DUFETEL Adjoint au Maire à la Culture et au Patrimoine Conseiller Commu
 ##### ALEXANDRA BOBES Directrice
 
 <!-- p. 72 -->
-<!-- pied-page: 72 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 ##### ELISA MOREL Chargée de mission coordination du réseau
 
@@ -1962,7 +1896,6 @@ Directeur général délégué, Petit Bain
 BEATRICE DESGRANGES Membre du conseil d’administration Directrice, Marsatac
 
 <!-- p. 73 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 73 -->
 
 YANN RIVOAL Membre du conseil d’administration Directeur, La Vapeur
 
@@ -2005,12 +1938,9 @@ Président par intérim du comité stratégique de la SAS Pass Culture
 ##### EMMANUEL VERGES Co-directeur
 
 <!-- p. 75 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 75 -->
-
-#### GLOSSAIRE
 
 <!-- tableau id=p075-t110 pages=75-76 -->
-GLOSSAIRE
+- **Titre** : GLOSSAIRE
 
 | TERMES | DEFINITIONS |
 | --- | --- |
@@ -2047,10 +1977,8 @@ GLOSSAIRE
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- pied-page: 76 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 <!-- p. 78 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 79 -->
 
 #### LISTE DES ANNEXES
 
@@ -2061,12 +1989,10 @@ ANNEXE 2 : NOTE D’ANALYSE DU DEPS ............................................
 ANNEXE 3 : NOTE D’ANALYSE DU PEREN ................................................................. 129
 
 <!-- p. 80 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 81 -->
 
 ##### ANNEXE 1 : RESULTATS DU SONDAGE DE L’INSTITUT CSA
 
 <!-- p. 104 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 105 -->
 
 ##### ANNEXE 2 : NOTE D’ANALYSE DU DEPS
 
@@ -2085,7 +2011,6 @@ En novembre 2023, la SAS pass Culture a transmis au département des études, de
 1- Présentation des données : modalités de transmission et contenu
 
 <!-- p. 105 -->
-<!-- pied-page: 106 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 Le 8 novembre 2023, et après plusieurs mois d’échange, une convention relative à la transmission des données du pass Culture a été signée entre le Département des études, de la prospective, des statistiques et de la documentation (DEPS) du Ministère de la Culture et la SAS pass Culture. Au préalable, une demande de transmission de données administratives à destination de services statistiques ministériels (SSM) à des fins d’établissement de statistiques avait été formulée par le DEPS auprès du Conseil national de l’information statistique (Cnis), demande qui a été jugée conforme à l’article 7 bis de la loi du 7 juin 195164.
 
@@ -2106,7 +2031,6 @@ Ce dernier point a permis d’aboutir à une nouvelle livraison de données le 2
 [^64]: 64 L’article 7bis de la loi du 7 juin 1951 est relatif à « la cession au système statistique public (Insee et services statistiques ministériels) des données produites par une administration, une personne morale de droit public ou de droit privé gérant un service public à des fins exclusives d’établissement de statistiques ». Il précise les modalités de cette cession, qui doit intervenir « sur demande du ministre chargé de l’Économie après avis du Conseil national de l’information statistique et sauf disposition législative contraire » et implique que le SSM restitue en retour le résultat de ces traitements sous la forme de publications statistiques. 65 Cette déconnexion résulte directement des choix de périmètre que le DEPS a fait lors de l’établissement de la première convention avec la SAS, et qui pourront facilement évoluer lors des prochaines demandes de transmission des données.
 
 <!-- p. 106 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 107 -->
 
 D’après la variable d’appartenance à un QPV calculée par la SAS et transmise au DEPS le 16 mai66, 8 % des bénéficiaires inscrits entre le 21 mai 2021 et le 30 août 2023 ont déclaré une adresse localisée en QPV au moment de l’inscription.
 
@@ -2127,12 +2051,11 @@ Trois types de parcours sont possibles, nous les définissons ainsi :
 [^66]: 66 Du fait de la livraison tardive de cette variable, il n’a pas été possible à ce stade, de mener une analyse spécifique sur ces bénéficiaires. 67 « Activer un crédit » signifie être inscrit sur le pass Culture, faire une demande de crédits et que celle-ci soit validée
 
 <!-- p. 107 -->
-<!-- pied-page: 108 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 Une personne peut être comptabilisée dans un type de parcours à un instant T puis être comptabilisée dans un autre type de parcours en T+1. Par exemple, un jeune qui a activé des crédits à l’âge de 17 ans en T sera dans le « parcours 15-17 ans » en revanche si en T+1 ce même jeune active les crédits de 300 euros à 18 ans alors il sera désormais comptabilisé dans le « parcours 15-17 puis 18 ans ». En ce sens il est important de préciser la date à laquelle nous faisons cette photographie des effectifs par parcours car les effectifs de chacune de ces catégories ne sont pas figés.
 
 <!-- tableau id=p107-t249 pages=107 -->
-Tableau 1 – Effectif ayant activé un crédit du pass Culture entre le 21 mai 2021 et le 30 août 2023 selon le type de parcours au 30 août 2023
+- **Titre** : Tableau 1 – Effectif ayant activé un crédit du pass Culture entre le 21 mai 2021 et le 30 août 2023 selon le type de parcours au 30 août 2023
 
 |  | Effectif | Répartition de l’effectif en % |
 | --- | --- | --- |
@@ -2140,11 +2063,10 @@ Tableau 1 – Effectif ayant activé un crédit du pass Culture entre le 21 mai 
 | Parcours 15-17 ans | 1 207 693 | 38 |
 | Parcours 15-17 puis 18 ans | 783 723 | 24 |
 | Total | 3 217 458 | 100 |
+
+- **Source** : Base pass culture ; calculs Deps
+- **Champ** : Individus ayant activé des crédits du pass Culture entre le 21 mai 2021 et le 30 août 2023
 <!-- /tableau -->
-
-Source : Base pass culture ; calculs Deps
-
-Champ : Individus ayant activé des crédits du pass Culture entre le 21 mai 2021 et le 30 août 2023
 
 Le parcours 15-17 ans a été mis en place 8 mois après la généralisation du dispositif (janvier 2022) donc moins de jeunes ont pu en profiter et encore moins ont pu à la fois bénéficier de ce parcours puis de celui de 18 ans.
 
@@ -2153,12 +2075,11 @@ Au sein d’un même parcours il peut y avoir différents statuts de parcours :
 -En cours : lorsqu’une personne a activé des crédits et qu’ils ne sont pas encore arrivés à leur date de fin. - En pause : lorsqu’une personne a activé des crédits de type 15-17 ans, qu’ils sont arrivés à leur date de fin et donc qu’elle a 18 ans mais n’a pas encore activé les crédits de 18 ans. - Sortis : Lorsqu’une personne a atteint la date de fin d’un crédit et n’est plus éligible à aucun crédit.
 
 <!-- p. 108 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 109 -->
 
 Lors de nos échanges avec l’équipe analytics de la SAS pass Culture, il nous a été indiqué que les crédits de type 15-17 ans sont cumulables entre eux, se renouvellent automatiquement à la date d’anniversaire et expirent la veille des 18 ans. Pour les crédits de type 18 ans, même si on a bénéficié d’un crédit de type 15-17 ans, il faut effectuer une nouvelle demande entre le jour de ses 18 ans et la veille de ses 19 ans et ils expirent 24 mois après leur activation. Néanmoins, nous ne savons pas si cette règle est stable dans le temps (par exemple : les crédits de 18 ans ne font-ils pas désormais l’objet d’un renouvellement automatique ?) et la façon dont l’évolution potentielle de cette règle se traduit dans les données.  Des échanges supplémentaires avec la SAS permettront d’éclaircir ce point.
 
 <!-- tableau id=p108-t242 pages=108 -->
-Tableau 2 – Effectif ayant activé un crédit du pass Culture entre le 21 mai 2021 et le 30 août 2023 selon le type de parcours et le statut du parcours au 30 août 2023
+- **Titre** : Tableau 2 – Effectif ayant activé un crédit du pass Culture entre le 21 mai 2021 et le 30 août 2023 selon le type de parcours et le statut du parcours au 30 août 2023
 
 | Type de parcours / Statut | En cours | En pause (pas encore activé les crédits 18 ans et éligibles) | Sortis du dispositif (durée d’utilisation dépassé ou plus éligible) | Total |
 | --- | --- | --- | --- | --- |
@@ -2166,11 +2087,10 @@ Tableau 2 – Effectif ayant activé un crédit du pass Culture entre le 21 mai 
 | 15-17 ans uniquement | 1 159 223 | 9 627 | 38 843 | 1 207 693 |
 | 15-17 puis 18 ans | 783 723 | Non concerné | 0 | 783 723 |
 | Total | 2 647 730 | 9 627 | 560 101 | 3 217 458 |
+
+- **Source** : Base pass culture ; calculs Deps
+- **Champ** : Individus ayant activé des crédits du pass culture entre le 21 mai 2021 et le 30 août 2023
 <!-- /tableau -->
-
-Source : Base pass culture ; calculs Deps
-
-Champ : Individus ayant activé des crédits du pass culture entre le 21 mai 2021 et le 30 août 2023
 
 Au 30 août 2023, 521 258 personnes, inscrites après le 21 mai 2021, sont sorties du dispositif pass Culture après avoir bénéficié d’un crédit de 300 euros à l’âge de 18 ans. Ces personnes-là ont donc dépassé les 24 mois d’utilisation et il sera particulièrement intéressant d’étudier leurs réservations car elles ont un parcours « complet ».
 
@@ -2189,7 +2109,6 @@ Sortis du dispositif (durée d’utilisation dépassé ou plus éligible)
 Total
 
 <!-- p. 109 -->
-<!-- pied-page: 110 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 <!-- tableau id=p109-t073 pages=109 -->
 |  |  |  |  |  |
@@ -2197,14 +2116,13 @@ Total
 | 18 ans uniquement | 57 % | Non concerné | 43 % | 100 % |
 | › 15-17 ans uniquement | 96 % | 1 % | 3 % | 100 % |
 | 15-17 puis 18 ans | 100 % | Non concerné | 0 % | 100 % |
+
+- **Source** : Base pass Culture ; calculs Deps
+- **Champ** : Individus ayant activé des crédits du pass Culture entre le 21 mai 2021 et le 30 août 2023
 <!-- /tableau -->
 
-Source : Base pass Culture ; calculs Deps
-
-Champ : Individus ayant activé des crédits du pass Culture entre le 21 mai 2021 et le 30 août 2023
-
 <!-- tableau id=p109-t273 pages=109 -->
-Tableau 4 – Effectif ayant activé un crédit du pass culture entre le 21 mai 2021 et le 30 août 2023 selon le type de parcours et le statut du parcours au 30 août 2023 (en pourcentage colonne)
+- **Titre** : Tableau 4 – Effectif ayant activé un crédit du pass culture entre le 21 mai 2021 et le 30 août 2023 selon le type de parcours et le statut du parcours au 30 août 2023 (en pourcentage colonne)
 
 | Type de parcours / Statut | En cours | En pause (pas encore activé les crédits 18 ans et éligibles) | Sortis du dispositif (durée d’utilisation dépassé ou plus éligible) |
 | --- | --- | --- | --- |
@@ -2212,11 +2130,10 @@ Tableau 4 – Effectif ayant activé un crédit du pass culture entre le 21 mai 
 | › 15-17 ans uniquement | 44 % | 100 % | 7 % |
 | › 15-17 puis 18 ans | 29 % | Non concerné | 0 % |
 | Total | 100 % | 100 % | 100 % |
+
+- **Source** : Base pass Culture ; calculs Deps
+- **Champ** : Individus ayant activé des crédits du pass Culture entre le 21 mai 2021 et le 30 août 2023
 <!-- /tableau -->
-
-Source : Base pass Culture ; calculs Deps
-
-Champ : Individus ayant activé des crédits du pass Culture entre le 21 mai 2021 et le 30 août 2023
 
 B) Taux de recours au pass Culture par génération
 
@@ -2229,7 +2146,6 @@ Cela implique de définir plusieurs notions :
 [^68]: 68 Les personnes n'ayant pas la nationalité française et vivant sur le territoire français depuis plus d'un an sont éligibles au pass Culture. Aussi, il est nécessaire de présenter un document d'identité en cours de validité (passeport, titre de séjour, carte d'identité).
 
 <!-- p. 110 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 111 -->
 
 -Période : La période d’éligibilité d’un individu pour activer un type de crédit donné est d’un an (par exemple, pour le crédit de 300 euros elle dure du jour de ses 18 ans au jour de ses 19 ans), en revanche la période d’utilisation peut varier (par exemple elle est de deux ans pour le crédit reçu à 18 ans, elle dure du jour d’activation des crédits jusqu’à 24 mois après cette date d’activation). Plutôt qu’une approche par période, nous avons retenu ici une approche par génération, elle nous permet d’éviter les problèmes de temporalités différentes et de mieux maîtriser les enseignements de ces chiffres.
 
@@ -2238,7 +2154,7 @@ Pour calculer le taux de bénéficiaire, nous avons ainsi adopté une approche g
 Pour que l’estimation de ce taux soit « définitive » il faut que la génération ne soit plus éligible au moment où on le calcule, c’est-à-dire que qu’elle ait 18 ans ou plus pour les crédits de type 15-17 et qu’elle ait 19 ans ou plus pour les crédits de type 18. Sinon, nous parlerons d’estimation « partielle » car le taux calculé sera révisé à la hausse à chaque fois qu’un crédit sera activé au-delà de la date d’observation.
 
 <!-- tableau id=p110-t399 pages=110 -->
-Tableau 5 – Période d’éligibilité à l’activation des crédits du pass Culture selon la génération et le type de crédits
+- **Titre** : Tableau 5 – Période d’éligibilité à l’activation des crédits du pass Culture selon la génération et le type de crédits
 
 | Génération née en : | Période d’activation possible des crédits de type 15-17 ans | Période d’activation possible des crédits de type 18 ans |
 | --- | --- | --- |
@@ -2256,12 +2172,11 @@ Remarque sur le tableau 5 :
 -En jaune : les couples génération-type de crédit pour lesquels seule une partie de la génération a pu bénéficier des crédits, l’autre partie avait déjà dépassé l’âge d’éligibilité au moment de la mise en place du dispositif ;
 
 <!-- p. 111 -->
-<!-- pied-page: 112 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 -En vert : les couples génération-type de crédit pour lesquels, au 30 août 2023, toute la génération n’est plus éligible au type de crédit (a dépassé l’âge) et donc sur lesquels nous pouvons établir une estimation « définitive » du taux de recours ; - En rouge : les couples génération-type de crédit pour lesquels, au 30 août 2023, la génération est encore éligible au type de crédit (n’a pas encore dépassé l’âge) et donc sur lesquels nous pouvons établir une estimation « partielle » du taux de bénéficiaire, qui sera révisée à la hausse. - Les cellules grisées correspondent aux cas pour lesquels nous n’avons encore aucune observation. - Nous remarquons qu’entre les générations 2004 et 2007 le nombre d’années d’éligibilité au dispositif 15-17 augmente. C’est normal car la génération 2004 avait 17 ans au moment de la mise en place de ce dispositif et donc n’a pu profiter des crédits à 15 et 16 ans tandis que la génération 2007 avait 14 ans et donc pourra bénéficier de tous les crédits.
 
 <!-- tableau id=p111-t307 pages=111 -->
-Tableau 6 – Taux de recours au pass Culture selon la génération et le type de crédit au 30 août 2023
+- **Titre** : Tableau 6 – Taux de recours au pass Culture selon la génération et le type de crédit au 30 août 2023
 
 | Génération | A activé les crédits de type… (source : données SAS pass Culture) (a) › 15-17 ans | A activé les crédits de type… (source : données SAS pass Culture) (a) › 18 ans | A activé les crédits de type… (source : données SAS pass Culture) (a) › 15-17 et/ou 18 ans | Nombre de naissance dans l’année (source : RP 2020, Insee) (b) | Nombre de naissance corrigé par le nombre de personnes réellement éligibles (b’)69 | Taux de bénéficiaire de type… En % (a / b) › 15-17 ans | Taux de bénéficiaire de type… En % (a / b) › 18 ans | Taux de bénéficiaire de type… En % (a / b) › 15-17 et/ou 18 ans |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2277,7 +2192,6 @@ Tableau 6 – Taux de recours au pass Culture selon la génération et le type d
 [^69]: 69 Le dispositif pass Culture a été mis en place en cours d’année, seule une partie de la génération 2002 a été éligible aux crédits « 18 ans » (l’autre partie avait déjà 19 ans) et seule une partie de la génération 2004 a été éligible au dispositif « 15-17 ans » (l’autre partie avait déjà 18 ans). Le nombre de naissances corrigé permet donc d’avoir le nombre de personnes réellement éligibles.
 
 <!-- p. 112 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 113 -->
 
 Source : Base pass Culture ; Recensement de la population en 2020 (Insee) ; calculs Deps
 
@@ -2300,14 +2214,13 @@ i) Analyse urbain/rural
 [^70]: 70 Voir « Table d’appartenance géographique des IRIS », Insee (https://www.insee.fr/fr/information/7708995 )
 
 <!-- p. 113 -->
-<!-- pied-page: 114 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 Nous avons apparié les données de l’application pass Culture avec la grille communale de densité (2023) de l’Insee. Nous obtenons une répartition de l’ensemble des personnes qui ont activé leurs crédits entre le 21 mai 2021 et le 30 août 2023, selon l’adresse déclarée classifiée via la grille communale de densité.
 
 La répartition des bénéficiaires du pass semble comparable à celle des 15-24 ans avec toutefois une légère sous-représentation des grands centres urbains (41 % contre 47 %) qui est compensée par une surreprésentation des habitants des ceintures urbaines (11 % contre 5 %) (tableau 7).
 
 <!-- tableau id=p113-t371 pages=113 -->
-Tableau 7 – Répartition de la population selon la grille communale de densité (en %)
+- **Titre** : Tableau 7 – Répartition de la population selon la grille communale de densité (en %)
 
 | Grille communale de densité / population | Bénéficiaires pass | Population totale 15 ans et plus (RP 2020) | Population 15-24 ans (RP 2020) |
 | --- | --- | --- | --- |
@@ -2319,16 +2232,14 @@ Tableau 7 – Répartition de la population selon la grille communale de densit�
 | Rural à habitat dispersé | 13 | 15 | 12 |
 | Rural à habitat très dispersé | 2 | 3 | 2 |
 | Total | 100 | 100 | 100 |
+
+- **Source** : Base pass Culture ; Recensement de la population en 2020 (Insee) ; calculs Deps
+- **Champ** : Individus ayant activé des crédits du pass culture entre le 21 mai 2021 et le 30 août 2023
 <!-- /tableau -->
-
-Source : Base pass Culture ; Recensement de la population en 2020 (Insee) ; calculs Deps
-
-Champ : Individus ayant activé des crédits du pass culture entre le 21 mai 2021 et le 30 août 2023
 
 ii) Analyse des quartiers prioritaires de la ville (QPV)
 
 <!-- p. 114 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 115 -->
 
 Le niveau géographique le plus fin dont nous disposons est l’IRIS mais la correspondance IRIS-QPV n’est pas évidente. Effectivement, un QPV peut être sur plusieurs IRIS et certains IRIS peuvent avoir seulement une partie de leur territoire qui appartient à un QPV. Pour mesurer précisément l’appartenance d’un bénéficiaire à un QPV il faudrait disposer de son adresse, information que nous n’avons pas. En l’absence d’adresse, une autre façon de faire serait d’obtenir la part de l’IRIS qui appartient à un QPV mais cela est assez coûteux méthodologiquement.
 
@@ -2343,7 +2254,6 @@ En l’attente d’information complémentaire de la part de la SAS, il n’est 
 iii) Répartition départementale du taux de recours pour la génération 2003
 
 <!-- p. 115 -->
-<!-- pied-page: 116 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 L’analyse du taux de recours au pass Culture, par département – sous réserve encore une fois de la fiabilité de l’information sur l’adresse du jeune-, et pour la génération 2003, met en lumière des variations territoriales.
 
@@ -2362,12 +2272,10 @@ Note : nous avons utilisé le RP 2020 pour le nombre de personnes éligibles, sa
 \3. Présentation de l’offre
 
 <!-- p. 116 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 117 -->
 
 A) Généralités sur les données d’offre
 
 <!-- p. 117 -->
-<!-- pied-page: 118 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 Nous disposons de données sur l’ensemble des offres qui ont été créées par les acteurs culturels et validées par la SAS (donc hors offres refusées) entre le 29 juin 2018 et le 30 août 2023. Néanmoins il n’est pas possible de déterminer l’état du stock de l’offre c’est-à-dire : sur quelle(s) période(s) elle a été proposée et en quelle quantité. Il s’agit d’un cumul de stock.
 
@@ -2376,7 +2284,7 @@ Notons aussi que si une même consommation est proposée par différents offreur
 Si on retire les livres de l’analyse, la catégorie la plus proposée est le cinéma (35 %) suivi de la « musique enregistrée » (32 %) et des beaux-arts (8 %) (tableau 9). Notons que ces offres sont soumises aux mêmes difficultés que les livres, dès lors qu’une même consommation est proposée par différents offreurs, alors elle est comptabilisée plusieurs fois. Aussi, cette nomenclature des catégories a été proposée par la SAS, des investissements et de nouveaux échanges sont nécessaires pour bien comprendre comment elle est construite et ce que recouvre chaque catégorie.
 
 <!-- tableau id=p117-t428 pages=117 -->
-Tableau 8 – Répartition des offres proposées sur le pass culture entre le 29 juin 2018 et le 30 août 2023 (hors livres)
+- **Titre** : Tableau 8 – Répartition des offres proposées sur le pass culture entre le 29 juin 2018 et le 30 août 2023 (hors livres)
 
 |  | Catégorie (hors livre) |  | Part de l’offre (en %) |
 | --- | --- | --- | --- |
@@ -2397,7 +2305,6 @@ Tableau 8 – Répartition des offres proposées sur le pass culture entre le 29
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 119 -->
 
 Source : Base pass Culture ; calculs Deps
 
@@ -2418,7 +2325,6 @@ Des travaux d’investissements sont possibles pour améliorer l’analyse de l�
 A) Le statut des réservations
 
 <!-- p. 119 -->
-<!-- pied-page: 120 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 Une réservation peut avoir plusieurs statuts :
 
@@ -2431,7 +2337,7 @@ Utilisé : la réservation a été effectivement “consommée” (le jeune a re
 Confirmé : la réservation n’a pas été annulée, ou ne peut plus être annulée
 
 <!-- tableau id=p119-t314 pages=119 -->
-Tableau 9 – Répartition des réservations selon leur statut (en %)
+- **Titre** : Tableau 9 – Répartition des réservations selon leur statut (en %)
 
 | Statut de la réservation | Part des réservations |
 | --- | --- |
@@ -2440,16 +2346,14 @@ Tableau 9 – Répartition des réservations selon leur statut (en %)
 | › Utilisé | 3 % |
 | › Confirmé | 3 % |
 | Total | 100 % |
+
+- **Source** : Base pass Culture ; calculs Deps
+- **Champ** : Individus ayant activé des crédits du pass culture entre le 21 mai 2021 et le 30 août 2023
 <!-- /tableau -->
-
-Source : Base pass Culture ; calculs Deps
-
-Champ : Individus ayant activé des crédits du pass culture entre le 21 mai 2021 et le 30 août 2023
 
 B) Le cumul des réservations effectivement consommées
 
 <!-- p. 120 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 121 -->
 
 Pour cette partie, les résultats sont filtrés sur les consommations réellement consommées (qui ont donc comme statut « remboursé » ou « utilisé »).
 
@@ -2458,7 +2362,6 @@ Entre le 21 mai 2021 et le 20 novembre 2023, 24 millions de réservations ont é
 En valeur, cela correspond à 400 millions d’euros de réservation sur cette même période et par ces mêmes bénéficiaires. Le poids du livre en valeur est de 52 % des offres réservées.
 
 <!-- p. 121 -->
-<!-- pied-page: 122 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 Si on se concentre sur la catégorie « livre », nous pouvons regarder les sous-catégories les plus consommées. Des investissements sont nécessaires pour comprendre comment la SAS a construit ces sous-catégories et ce qu’elles recouvrent exactement.  La sous-catégorie la plus réservée est « bandes dessinées / comics / mangas » avec 42 % des réservations de livre suivie de la catégorie littérature (26 %). Autrement dit, plus de la moitié des réservations (58 %) n’appartiennent pas à la catégorie « bande dessinées / comics / mangas » ce qui représente plus de 8 millions de livres réservés.
 
@@ -2471,7 +2374,6 @@ Source : Base pass Culture ; calculs Deps
 Champ : Réservations effectuées entre le 21 mai 2021 et le 20 novembre 2023 via l’application Pass culture, effectivement consommées, par les utilisateurs ayant activé des crédits du pass culture entre le 21 mai 2021 et le 30 août 2023
 
 <!-- p. 122 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 123 -->
 
 \5. Focus sur les premiers sortants (18 ans)
 
@@ -2488,26 +2390,24 @@ Le statut d’activité le plus déclaré est « étudiant » (48 %) suivi de ly
 B) Nombre de réservations et montant dépensé par les sortants
 
 <!-- p. 123 -->
-<!-- pied-page: 124 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 Les indicateurs présentés ici portent sur environ 500 000 « sortants » qui ont réalisé au moins une réservation sur l’application.
 
 En moyenne, les sortants ont effectué 15 réservations et ont dépensés 254 euros. Plus de la moitié a dépensé au moins 285 euros (52 %).
 
 <!-- tableau id=p123-t200 pages=123 -->
-Tableau 11 – Montant dépensés par les sortants
+- **Titre** : Tableau 11 – Montant dépensés par les sortants
 
 | Ont dépensé | 300 euros | Entre 295 et 300 euros | Entre 290 et 300 euros | Entre 285 et 300 euros |
 | --- | --- | --- | --- | --- |
 | Part des sortants | 3 % | 34 % | 46 % | 52 % |
+
+- **Source** : Base pass Culture ; calculs Deps
+- **Champ** : Les sortants (ont activé le crédit 18 ans depuis plus de 24 mois) parmi ceux qui se sont inscrits entre le 21 mai 2021 et le 30 août 2023
 <!-- /tableau -->
 
-Source : Base pass Culture ; calculs Deps
-
-Champ : Les sortants (ont activé le crédit 18 ans depuis plus de 24 mois) parmi ceux qui se sont inscrits entre le 21 mai 2021 et le 30 août 2023
-
 <!-- tableau id=p123-t389 pages=123 -->
-Tableau 12 - Nombre moyen de réservations effectuées et montant moyen des dépenses réalisées selon le statut déclaré pour les premiers sortants
+- **Titre** : Tableau 12 - Nombre moyen de réservations effectuées et montant moyen des dépenses réalisées selon le statut déclaré pour les premiers sortants
 
 |  | Nombre moyen de réservation | Montant moyen dépensé (en euros) |
 | --- | --- | --- |
@@ -2518,16 +2418,14 @@ Tableau 12 - Nombre moyen de réservations effectuées et montant moyen des dép
 | Inactif | 15,4 | 243,3 |
 | Lycéen | 14,8 | 254,4 |
 | Total | 14,6 | 254,0 |
+
+- **Source** : Base pass Culture ; calculs Deps
+- **Champ** : Les sortants (ont activé le crédit 18 ans depuis plus de 24 mois) parmi ceux qui se sont inscrits entre le 21 mai 2021 et le 30 août 2023
 <!-- /tableau -->
-
-Source : Base pass Culture ; calculs Deps
-
-Champ : Les sortants (ont activé le crédit 18 ans depuis plus de 24 mois) parmi ceux qui se sont inscrits entre le 21 mai 2021 et le 30 août 2023
 
 Tableau 13 - Nombre moyen de réservations effectuées et montant moyen des dépenses réalisées selon le statut déclaré pour les premiers sortants
 
 <!-- p. 124 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 125 -->
 
 <!-- tableau id=p124-t073 pages=124 -->
 |  | Nombre moyen de réservation | Montant moyen dépensé (en euros) |
@@ -2535,23 +2433,21 @@ Tableau 13 - Nombre moyen de réservations effectuées et montant moyen des dép
 | Homme | 14,4 | 248,8 |
 | Femme | 14,9 | 258,3 |
 | Total | 14,6 | 254,0 |
+
+- **Source** : Base pass Culture ; calculs Deps
+- **Champ** : Les sortants (ont activé le crédit 18 ans depuis plus de 24 mois) parmi ceux qui se sont inscrits entre le 21 mai 2021 et le 30 août 2023
 <!-- /tableau -->
-
-Source : Base pass Culture ; calculs Deps
-
-Champ : Les sortants (ont activé le crédit 18 ans depuis plus de 24 mois) parmi ceux qui se sont inscrits entre le 21 mai 2021 et le 30 août 2023
 
 C) Part des sortants qui a consommé au moins une fois chacune des catégories
 
 <!-- p. 125 -->
-<!-- pied-page: 126 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 Pour rappel, les catégories de classification des réservations sont celles données par la SAS. Cette classification sera expertisée.
 
 La catégorie la plus réservée avec le pass Culture est le livre puisque 77 % des sortants ont acheté au moins un livre, suivie du cinéma (51 % des sortants).
 
 <!-- tableau id=p125-t222 pages=125 -->
-Tableau 14 – Part des sortants ayant fait au moins une réservation selon la catégorie de l’offre
+- **Titre** : Tableau 14 – Part des sortants ayant fait au moins une réservation selon la catégorie de l’offre
 
 | Catégorie | Part des sortants ayant fait au moins une réservation |
 | --- | --- |
@@ -2569,23 +2465,20 @@ Tableau 14 – Part des sortants ayant fait au moins une réservation selon la c
 | › Conférence | 1 % |
 | › Pratique art | 1 % |
 | › Cartes jeunes | < 1 % |
+
+- **Source** : Base pass Culture ; calculs Deps
+- **Champ** : Les sortants (ont activé le crédit 18 ans depuis plus de 24 mois) parmi ceux qui se sont inscrits entre le 21 mai 2021 et le 30 août 2023
 <!-- /tableau -->
-
-Source : Base pass Culture ; calculs Deps
-
-Champ : Les sortants (ont activé le crédit 18 ans depuis plus de 24 mois) parmi ceux qui se sont inscrits entre le 21 mai 2021 et le 30 août 2023
 
 \5. Préconisations et travaux prévus côté Deps
 
 Pour des analyses plus solides, plusieurs investissements méthodologiques sont possibles. Chacun de ces investissements prend du temps et ils seront traités selon les priorités. Il s’agit notamment de mener les chantiers suivants :
 
 <!-- p. 126 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 127 -->
 
 a) Analyse de l’adresse déclarée : une comparaison entre la commune de résidence déclarée et les principaux lieux de consommations permettra de faire des hypothèses sur la différence entre « adresse déclarée » et « lieu de vie principal ». b) Identification et classification de l’offre : une exploration des offres sera nécessaire pour mieux les identifier, mieux comprendre les différentes catégories et éventuellement en proposer de nouvelles. c) Analyse en termes d’évolution : en raison de la montée en charge et du peu d’historique des données (seulement deux années complètes 2022 et 2023) il est à ce stade difficile de faire des analyses en termes d’évolution. Effectivement, nous ne connaissons pas encore la saisonnalité des séries statistiques (plus d’inscription en septembre ? plus de consommation en décembre ou en fin de dispositif ?). Nous préconisons donc une vigilance sur les analyses en évolution. Ce champ pourra être investi dès que les séries statistiques auront suffisamment d’historique. d) Stabiliser les définitions des indicateurs statistiques et être transparents sur ces mêmes définitions. En ce sens les travaux d’estimation du taux de recours au dispositif se poursuivront.
 
 <!-- p. 127 -->
-<!-- pied-page: 128 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture -->
 
 ANNEXE 1 – Description des données livrées
 
@@ -2594,13 +2487,11 @@ Sept tables de données ont été transmises par la SAS. Elles contiennent entre
 ###### Figure 1 - Modèle des données livrées par la SAS Pass Culture
 
 <!-- p. 128 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 129 -->
 
 ##### ANNEXE 3 : NOTE D’ANALYSE DU PEREN
 
 <!-- p. 129 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: 130 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 1 -->
 
 ### Pôle d’Expertise de la Régulation Numérique PEReN
 
@@ -2608,7 +2499,6 @@ Sept tables de données ont été transmises par la SAS. Elles contiennent entre
 
 <!-- p. 130 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 131 2 -->
 
 ### Table des matières
 
@@ -2657,7 +2547,6 @@ Sept tables de données ont été transmises par la SAS. Elles contiennent entre
 
 <!-- p. 131 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: 132 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 3 -->
 
 <!-- sommaire -->
   - Calcul approximatif de l'événement "l'utilisateur a vu la recommandation" — p. 36
@@ -2676,7 +2565,6 @@ Sept tables de données ont été transmises par la SAS. Elles contiennent entre
 
 <!-- p. 132 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 133 4 -->
 
 # Résumé
 
@@ -2706,7 +2594,6 @@ Les modèles de classement et d’extraction ainsi que du code permettant d’in
 
 <!-- p. 133 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: 134 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 5 -->
 
 Des 23vues34 Metabase (outil permettant d’éditer et visualiser des tableaux de bords) ont également été partagées3: quelques vues sur le pilotage général du pass et des vues spécifiques à la recommandation.
 
@@ -2724,7 +2611,6 @@ L'analyse des données d'usage montre que les sessions des utilisateurs sont tr�
 
 <!-- p. 134 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 135 6 -->
 
 La durée des sessions est calculée en prenant la différence temporelle entre le premier et le dernier événements disponibles pour chaque session. Cette mesure est approximative et la présence de valeurs aberrantes relativise3la précision des durées présentées ici.
 
@@ -2736,7 +2622,6 @@ Parmi les illustrations clefs sur les usages de l’application, nous pouvons in
 
 <!-- p. 135 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: 136 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 7 -->
 
 - La majorité des consultations d’offres (613%) se fait via la recherche
 
@@ -2746,13 +2631,11 @@ Parmi les illustrations clefs sur les usages de l’application, nous pouvons in
 
 <!-- p. 136 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 137 8 -->
 
 - La part des évènements et clics depuis la page d’accueil (23Home34) est stable.
 
 <!-- p. 137 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: 138 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 9 -->
 
 - Quelques tendances3se dégagent sur la période : la recherche diminue légèrement, tandis que d’autres évènements comme le partage et la mise en favori augmentent légèrement également.
 
@@ -2760,7 +2643,6 @@ Parmi les illustrations clefs sur les usages de l’application, nous pouvons in
 
 <!-- p. 138 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 139 10 -->
 
 ### Commentaires sur les données disponibles
 
@@ -2786,7 +2668,6 @@ Pour l’éditorialisation, des listes d’offres sont composées manuellement p
 
 <!-- p. 139 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: 140 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 11 -->
 
 d’accueil thématiques (e.g. cinéma, musique) sous la forme de carrousels d’offres. Le choix d’afficher ces carrousels peut être fait de manière programmatique, sur la base de critères d’âge par exemple.
 
@@ -2796,7 +2677,6 @@ Pour la recommandation, il n’y a pas besoin de composer la liste manuellement 
 
 <!-- p. 140 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 141 12 -->
 
 Capture d'écran des recommandations en bas d’une page offre – utilisateur non authentifié,
 
@@ -2816,7 +2696,6 @@ Le catalogue du pass Culture comprend plus de 100 millions d’offres
 
 <!-- p. 141 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: 142 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 13 -->
 
 d’23items34 (produits culturels génériques, e.g. le titre d’un livre). Le processus de recommandation fait un tri parmi toutes ces offres pour n’en proposer que 40 à l’utilisateur sur l’application, et ce en quelques secondes au maximum. Pour atteindre ce nombre avec ce niveau de performance, la recommandation se fait au moyen de plusieurs filtres.
 
@@ -2848,7 +2727,6 @@ Chaque tour utilise des caractéristiques propres aux objets qu’elles représe
 
 <!-- p. 142 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 143 14 -->
 
 Pour projeter les deux types d’objets dans un même espace, le modèle utilise des données d’interaction entre items et utilisateurs, typiquement les clics et les réservations.
 
@@ -2897,7 +2775,7 @@ Il se démarque des algorithmes de type 2 Forêt d'arbres décisionnels
 chaque arbre de l'ensemble est entraîné séquentiellement pour corriger l'erreur de l'arbre précédent.
 
 <!-- tableau id=p142-t705 pages=142 -->
-Il s’agit d’un modèle couramment utilisé pour réaliser un exercice de classement comme
+- **Titre** : Il s’agit d’un modèle couramment utilisé pour réaliser un exercice de classement comme
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -2907,7 +2785,6 @@ Il s’agit d’un modèle couramment utilisé pour réaliser un exercice de cla
 
 <!-- p. 143 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: 144 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 15 -->
 
 ici.
 
@@ -2971,7 +2848,6 @@ lequel il se trouve),
 
 <!-- p. 144 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 145 16 -->
 
 ### Les données pré-entraînées
 
@@ -3007,7 +2883,6 @@ On peut cependant remettre en question le dernier encodage qui se base sur la co
 
 <!-- p. 145 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: 146 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 17 -->
 
 ## Analyse du catalogue d’offres
 
@@ -3017,7 +2892,6 @@ Le catalogue est très largement dominé par le livre papier (843% des offres), 
 
 <!-- p. 146 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 147 18 -->
 
 Les réservations sont également principalement faites pour des livres papier (713% des réservations, 183% pour les seuls mangas). Les films (au cinéma ou en VOD, 153%) et la musique (enregistrée ou live, 73%) sont aussi des postes de réservations importants.
 
@@ -3025,7 +2899,6 @@ On notera aussi la part non négligeable de réservations dédiées à l'achat d
 
 <!-- p. 147 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: 148 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 19 -->
 
 La part du spectacle dans les réservations est très faible (0,63%).
 
@@ -3033,7 +2906,6 @@ Pour ce qui est des recommandations, il semble que la partie "diversification" d
 
 <!-- p. 148 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 149 20 -->
 
 ### Exploration du catalogue
 
@@ -3049,14 +2921,11 @@ On notera aussi le fait que plus de 20% des offres INSTRUMENT et BEAUX_ARTS ont 
 
 <!-- p. 149 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: 150 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 21 -->
 
 ### Performance de la recommandation
 
-###### Par catégorie
-
 <!-- tableau id=p149-t154 pages=149 -->
-Par catégorie
+- **Titre** : Par catégorie
 
 | Catégorie | Part des Part des Part des Part des Taux de réservations réservations offres recommandations conversion (en nombre) (en valeur) la catégorie |  | Part des réservations issues de la recommandation au sein de |
 | --- | --- | --- | --- |
@@ -3091,7 +2960,6 @@ D’un autre côté, l'offre "physique", toutes catégories confondues (billette
 
 <!-- p. 150 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 151 22 -->
 
 ###### Offres virtuelles ou physiques
 
@@ -3123,7 +2991,6 @@ Comme le modèle est entraîné pour optimiser les réservations et qu’il pren
 
 <!-- p. 151 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: 152 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 23 -->
 
 # Diagnostics et préconisations
 
@@ -3143,7 +3010,6 @@ Par exemple, le type des offres est souvent absent et est remplacé par le lieu 
 
 <!-- p. 152 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 153 24 -->
 
 ### Recourir à une métrique plus généralisable
 
@@ -3163,7 +3029,6 @@ La prise en compte des lieux à un grain aussi fin rend impossible toute analyse
 
 <!-- p. 153 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: 154 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 25 -->
 
 ### Piloter via des métriques simples
 
@@ -3185,7 +3050,6 @@ L'A/B testing, (ou test fractionné), est une méthode expérimentale utilisée 
 
 <!-- p. 154 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 155 26 -->
 
 ### État des lieux des pratiques
 
@@ -3213,7 +3077,6 @@ coordonnées géographiques de l’utilisateur, gratuité de l’offre – à l�
 
 <!-- p. 155 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: 156 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 27 -->
 
 ## Éditorialisation
 
@@ -3229,7 +3092,6 @@ L’éditorialisation propose 2,6 fois moins de contenu gratuit que la recommand
 
 <!-- p. 156 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 157 28 -->
 
 ### Les offres consommées
 
@@ -3237,7 +3099,6 @@ Quant aux catégories d’offres consommées via l’éditorialisation, le ciné
 
 <!-- p. 158 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 159 30 -->
 
 ### Exploration des performance de certaines pages d’accueil
 
@@ -3253,7 +3114,6 @@ En l’absence d’A/B testing généralisé, ces observations de performance so
 
 <!-- p. 159 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: 160 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 31 -->
 
 - Les homes thématiques (cinéma, lecture, musique) affichent des performances respectivement 20, 10 et 4 fois supérieures à celles de la home principale, mais sont au moins 10 fois moins montrées.
 
@@ -3279,7 +3139,6 @@ Notons que dans le cas des utilisateurs qui n’ont pas consenti au pistage sur 
 
 <!-- p. 160 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 161 32 -->
 
 ### Analyse du temps du cold start
 
@@ -3309,7 +3168,6 @@ Ces résultats différents pour les 15-17 ans ne sont pas surprenants, ces derni
 
 <!-- p. 161 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: 162 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 33 -->
 
 Pour les 18-20 ans,  contrairement à ce qu'aurait pu faire croire l'analyse de la période du cold start, il semble qu'il compte tout de même pour la moitié des recommandations vues sur la plateforme. Le modèle personnalisé est toutefois bien plus efficace avec un taux de conversion presque 9 fois supérieur et un impact légèrement plus positif sur le plan de la diversification.
 
@@ -3337,7 +3195,6 @@ A noter que ces informations supplémentaires pourraient non seulement aider le 
 
 <!-- p. 162 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 163 34 -->
 
 ###### Retours d’utilisateurs au fil du temps
 
@@ -3365,7 +3222,6 @@ Il est possible également de chercher à augmenter l’engagement en utilisant 
 
 <!-- p. 163 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: 164 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 35 -->
 
 ## Les problématiques du modèle de classement
 
@@ -3395,7 +3251,6 @@ Cela permettrait de mener des analyses plus poussées de comparaison des probabi
 
 <!-- p. 164 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 165 36 -->
 
 12 par exemple). On pourrait également comparer la
 
@@ -3425,7 +3280,6 @@ Dans certains cas donc, le modèle estime à tort que certaines recommandations 
 
 <!-- p. 165 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: 166 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 37 -->
 
 Inversement, le modèle omet certaines recommandations qui ont bien été vues par l’utilisateur. C’est le cas notamment à chaque fois que l’utilisateur parcourt un carrousel de recommandations mais ne clique sur aucune de ses offres.
 
@@ -3441,7 +3295,6 @@ Si l’on approfondit l’analyse en s’intéressant aux seuils de décision ut
 
 <!-- p. 166 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 167 38 -->
 
 ###### utilisateurs basés à Paris. Toutes choses égales par ailleurs, le modèle fait un tri différent des offres selon que l’utilisateur est à Paris ou en province. Tout cela peut sans doute s’expliquer par la prévalence des données 23parisiennes34 dans les données d’entraînement du modèle, du simple fait de la densité d’utilisateurs supérieure en région
 
@@ -3463,7 +3316,6 @@ L'analyse après croisement des bases de données sur les utilisateurs, les offr
 
 <!-- p. 167 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: 168 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 39 -->
 
 ### La consommation d’offres numériques
 
@@ -3486,7 +3338,6 @@ Les données sont non-significatives (car trop peu d’effectifs) sur certains t
 
 <!-- p. 168 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 169 40 -->
 
 ### Les déplacements entre départements
 
@@ -3528,7 +3379,6 @@ De même, la catégorie 23Musique enregistrée34 bénéficie d’une synchronisa
 
 <!-- p. 169 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: 170 Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 41 -->
 
 Pour le reste des catégories, fournir tous les détails correspondant aux offres mises en ligne est à la charge de l’offreur.
 
@@ -3558,7 +3408,6 @@ Une notion de genre existe aussi pour la musique (via le champ offer_type_label)
 
 <!-- p. 170 -->
 <!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
-<!-- pied-page: Ministère de la Culture – IGAC 2024 – N° 2024-15 Les impacts de la part individuelle du pass Culture 171 42 -->
 
 Il serait intéressant d'utiliser ces champs ainsi que d‘étiqueter d'autres types d'offres avec une notion similaire (e.g. le théâtre) et voir si cela contribue à l'amélioration du modèle.
 

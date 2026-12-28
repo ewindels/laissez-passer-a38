@@ -182,7 +182,7 @@ Un observatoire des publics a été lancé en mars 2022 pour développer l’éc
 ##### Indicateur 1.1 : Accès aux informations et aux démarches administratives
 
 <!-- tableau id=p010-t334 pages=10 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -244,7 +244,7 @@ L’intégration progressive des différentes améliorations du site service-pub
 ##### Indicateur 1.2 : Diffusion de la norme juridique
 
 <!-- tableau id=p012-t268 pages=12 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -288,7 +288,7 @@ Par ailleurs, la création à terme de comptes utilisateurs personnalisés, qui 
 ##### Indicateur 1.3 : Transparence du débat public
 
 <!-- tableau id=p013-t365 pages=13 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -338,8 +338,9 @@ Avec la mise en valeur des contenus et la mise en place d’actions de communica
 
 ## Présentation budgétaire
 
-<!-- tableau id=p015-t192 pages=15 unite="(en millions d'euros)" -->
-Activité courante
+<!-- tableau id=p015-t192 pages=15 -->
+- **Titre** : Activité courante
+- **Unité** : (en millions d'euros)
 
 | Dépenses par titre (crédits de paiement prévus) | Recettes | Recettes |
 | --- | --- | --- |
@@ -371,10 +372,8 @@ Activité courante
 <!-- p. 16 -->
 <!-- entete-page: 16 Publications officielles et information administrative Mission Évaluation des recettes PLF 2023 -->
 
-## Évaluation des recettes d'activité
-
 <!-- tableau id=p016-t177 pages=16 -->
-Évaluation des recettes d'activité
+- **Titre** : Évaluation des recettes d'activité
 
 | Recettes | 2022 | 2023 | Variation 2023 / 2022 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -391,10 +390,8 @@ Activité courante
 | Total des recettes d'activité | 164 000 000 | 167 200 000 | \+1,95 % | 167 300 000 | 169 198 000 |
 <!-- /tableau -->
 
-##### PRÉVISIONS DE RECETTES BUDGÉTAIRES 2023
-
 <!-- tableau id=p016-t427 pages=16 -->
-PRÉVISIONS DE RECETTES BUDGÉTAIRES 2023
+- **Titre** : PRÉVISIONS DE RECETTES BUDGÉTAIRES 2023
 
 | Libellé | Exécuté 2020 | LFI 2021 | Exécuté 2021 | LFI 2022 | PLF 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -664,7 +661,7 @@ A noter qu’avec l’arrêt de la rotative fin 2022, la gâche papier diminuera
 #### 1.1 – Contribution au développement de l'accès à la commande publique
 
 <!-- tableau id=p025-t400 pages=25 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -712,7 +709,7 @@ En parallèle du nombre de visites, on note une augmentation depuis plusieurs an
 #### 1.2 – Optimiser et sécuriser la production du Journal officiel (JO)
 
 <!-- tableau id=p026-t510 pages=26 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -751,7 +748,7 @@ Pour favoriser l’appropriation de ces actions qualité par les agents, les ind
 #### 1.3 – Améliorer la productivité et réduire l'impact environnemental
 
 <!-- tableau id=p027-t518 pages=27 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -786,10 +783,8 @@ Afin de réduire l’impact environnemental lié à l’utilisation du papier, u
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2022 ET 2023
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p029-t263 pages=29 lignes="LFI 2022|PLF 2023" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -801,10 +796,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 34 271 386 | 11 602 331 | 45 873 717 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p029-t419 pages=29 lignes="LFI 2022|PLF 2023" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -819,10 +812,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 30 -->
 <!-- entete-page: 30 Édition et diffusion Programme n° 623 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
-
 <!-- tableau id=p030-t226 pages=30 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -840,10 +831,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 | + | Prévision indicative 2025 | 41 564 141 |  | 42 642 104 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
-
 <!-- tableau id=p030-t517 pages=30 lignes="LFI 2022|PLF 2023" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -868,10 +857,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p031-t258 pages=31 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -882,10 +869,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-##### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p031-t482 pages=31 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -902,10 +887,8 @@ TRANSFERTS EN CRÉDITS
 
 ##### GRANDS PROJETS INFORMATIQUES
 
-##### NOPN
-
 <!-- tableau id=p032-t276 pages=32 -->
-NOPN
+- **Titre** : NOPN
 
 | Année de lancement du projet | 2021 |
 | --- | --- |
@@ -916,7 +899,7 @@ NOPN
 ##### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p032-t365 pages=32 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2020 et années précédentes › AE | 2020 et années précédentes › CP | 2021 Exécution › AE | 2021 Exécution › CP | 2022 Prévision › AE | 2022 Prévision › CP | 2023 Prévision › AE | 2023 Prévision › CP | 2024 et années suivantes › AE | 2024 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -926,7 +909,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p032-t488 pages=32 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -937,7 +920,7 @@ Coût détaillé par nature (en millions d'euros)
 ##### GAINS DU PROJET
 
 <!-- tableau id=p032-t607 pages=32 -->
-Évaluation des gains quantitatifs du projet
+- **Titre** : Évaluation des gains quantitatifs du projet
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -1032,20 +1015,16 @@ Il est à noter enfin que, compte tenu de l’effet diffus de la réduction de l
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2022
-
 <!-- tableau id=p036-t194 pages=36 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2022
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2022
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 (RAP 2021) | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 y.c. travaux de fin de gestion postérieurs au RAP 2021 | AE (LFI + LFR + Décret d’avance) 2022 + Reports 2021 vers 2022 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance) 2022 + Reports 2021 vers 2022 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2022 |
 | --- | --- | --- | --- | --- |
 | 17 932 495 | 0 | 55 857 684 | 46 290 514 | 24 802 141 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p036-t308 pages=36 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2022 | CP 2023 › CP demandés sur AE antérieures à 2023 CP PLF CP FdC et AdP | CP 2024 › Estimation des CP 2024 sur AE antérieures à 2023 | CP 2025 › Estimation des CP 2025 sur AE antérieures à 2023 | CP au-delà de 2025 › Estimation des CP au-delà de 2025 sur AE antérieures à 2023 |
 | --- | --- | --- | --- | --- |
@@ -1057,10 +1036,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2022
 | Totaux | 46 891 320 | 14 843 686 | 6 014 110 | 2 926 742 |
 <!-- /tableau -->
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
-
 <!-- tableau id=p036-t535 pages=36 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
 
 | CP 2023 demandés sur AE nouvelles en 2023 / AE 2023 | CP 2024 sur AE nouvelles en 2023 / AE 2023 | CP 2025 sur AE nouvelles en 2023 / AE 2023 | CP au-delà de 2025 sur AE nouvelles en 2023 / AE 2023 |
 | --- | --- | --- | --- |
@@ -1084,10 +1061,8 @@ Parmi les investissements, les CP demandés en 2023 au titre des autorisations d
 
 #### ACTION (65,1 %)
 
-#### 01 – Accès au droit et diffusion légale
-
 <!-- tableau id=p037-t213 pages=37 -->
-01 – Accès au droit et diffusion légale
+- **Titre** : 01 – Accès au droit et diffusion légale
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1137,7 +1112,7 @@ La DILA poursuit également les évolutions continues du site Légifrance dont l
 L’application BOAMPweb, qui est le site de saisie des avis de marchés publics et de captation des annonces transmises par les concentrateurs, sera refondue en 2023, en lien avec le programme de transformation numérique de la commande publique.
 
 <!-- tableau id=p038-t406 pages=38 -->
-Le tableau ci-dessous présente les projets d’investissement programmés sur la sous-action 1 :
+- **Titre** : Le tableau ci-dessous présente les projets d’investissement programmés sur la sous-action 1 :
 
 | PROJETS INVESTISSEMENT | PRÉVISIONS 2023 › AE | PRÉVISIONS 2023 › CP |
 | --- | --- | --- |
@@ -1201,7 +1176,7 @@ Les investissements (titre 5) portés par la sous-action 2 « Infrastructure et 
 Les immobilisations incorporelles correspondent aux évolutions des applications de soutien (PGI Oracle, Business object) pour un total de 270 000 € en AE et en CP.
 
 <!-- tableau id=p039-t662 pages=39 -->
-Le tableau ci-dessous retrace l’intégralité des projets d’investissement de la sous-action 2 :
+- **Titre** : Le tableau ci-dessous retrace l’intégralité des projets d’investissement de la sous-action 2 :
 
 | PROJETS INVESTISSEMENT | AE | CP |
 | --- | --- | --- |
@@ -1219,10 +1194,8 @@ Le tableau ci-dessous retrace l’intégralité des projets d’investissement d
 <!-- p. 40 -->
 <!-- entete-page: 40 Édition et diffusion Programme n° 623 Justification au premier euro PLF 2023 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p040-t179 pages=40 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1236,10 +1209,8 @@ Le tableau ci-dessous retrace l’intégralité des projets d’investissement d
 
 #### ACTION (34,9 %)
 
-#### 02 – Information administrative et vie publique
-
 <!-- tableau id=p040-t390 pages=40 -->
-02 – Information administrative et vie publique
+- **Titre** : 02 – Information administrative et vie publique
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1298,7 +1269,7 @@ Les crédits en T5 font l’objet de transferts budgétaires dans le cadre de pa
 <!-- entete-page: 42 Édition et diffusion Programme n° 623 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p042-t156 pages=42 -->
-Le tableau ci-dessous présente les projets programmés sur la sous-action 1 :
+- **Titre** : Le tableau ci-dessous présente les projets programmés sur la sous-action 1 :
 
 | PROJETS INVESTISSEMENT | PRÉVISIONS 2023 › AE | PRÉVISIONS 2023 › CP |
 | --- | --- | --- |
@@ -1353,7 +1324,7 @@ Les autres dépenses sont prévues pour 197 400 € en AE et 157 400 € en 
 Le montant global des investissements imputés sur la sous-action 2 « Édition publique, publications et imprimerie » s’établit à 900 000 € en AE et 962 500 € en CP. Ils concernent le paiement des investissements liés à l’évolution du site « vie-publique.fr » pour 500 000 € en AE et 562 500 € en CP d’une part, et ceux liés aux investissements de l’imprimerie pour 400 000 € en AE et en CP d’autre part.
 
 <!-- tableau id=p043-t272 pages=43 -->
-Le tableau ci-après détaille les investissements inscrits sur la sous-action 2 :
+- **Titre** : Le tableau ci-après détaille les investissements inscrits sur la sous-action 2 :
 
 | PROJETS INVESTISSEMENT | AE | CP |
 | --- | --- | --- |
@@ -1362,10 +1333,8 @@ Le tableau ci-après détaille les investissements inscrits sur la sous-action 2
 | Sous-action 2 Édition publique, publications et imprimerie | 900 000 | 962 500 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p043-t405 pages=43 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1492,10 +1461,8 @@ Ces travaux s’étaleront sur plusieurs années et l’impact sur le ratio de l
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2022 ET 2023
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p050-t263 pages=50 lignes="LFI 2022|PLF 2023" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1509,10 +1476,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 65 315 475 | 38 192 556 | 3 287 000 | 106 795 031 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p050-t441 pages=50 lignes="LFI 2022|PLF 2023" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1529,10 +1494,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 51 -->
 <!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Pilotage et ressources humaines Programme n° 624 51 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
-
 <!-- tableau id=p051-t226 pages=51 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1554,10 +1517,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 | + | Prévision indicative 2025 | 105 991 242 |  | 106 991 242 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
-
 <!-- tableau id=p051-t524 pages=51 lignes="LFI 2022|PLF 2023" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1588,10 +1549,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p052-t258 pages=52 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1604,10 +1563,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-##### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p052-t533 pages=52 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1616,10 +1573,8 @@ TRANSFERTS EN CRÉDITS
 | Transferts sortants |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
-##### TRANSFERTS EN ETPT
-
 <!-- tableau id=p052-t662 pages=52 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -1633,10 +1588,9 @@ TRANSFERTS EN ETPT
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-##### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p053-t204 pages=53 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p053-t204 pages=53 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2022 (1) | Effet des mesures de périmètre pour 2023 (2) | Effet des mesures de transfert pour 2023 (3) | Effet des corrections techniques pour 2023 (4) | Impact des schémas d’emplois pour 2023 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2022 sur 2023 | dont impact des schémas d'emplois 2023 sur 2023 | Plafond demandé pour 2023 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1656,10 +1610,9 @@ Le plafond d’emplois pour 2023 de la direction de l’information légale et a
 
 - d’un transfert entrant de 6 ETPT depuis le P129 « Coordination du travail gouvernemental » . 5 agents du secrétariat général du Gouvernement (SGG) seront rattachés fonctionnellement à la DILA à compter du 1 er janvier 2023 et un sixième agent sera affecté auprès du directeur de projet NOPN (nouveaux outils de production normative).
 
-##### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p053-t536 pages=53 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p053-t536 pages=53 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1690,10 +1643,9 @@ Ce dispositif repose sur le volontariat et donne aux salariés éligibles une la
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-##### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p054-t226 pages=54 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p054-t226 pages=54 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2022 | PLF 2023 | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2023 | dont extension en année pleine du schéma d'emplois 2022 sur 2023 | dont impact du schéma d'emplois 2023 sur 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1701,17 +1653,17 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 534,00 | 523,33 | \+6,00 | 0,00 | 0,00 | -16,67 | -6,00 | -10,67 |
 <!-- /tableau -->
 
-<!-- tableau id=p054-t330 pages=54 unite="(en ETP)" -->
+<!-- tableau id=p054-t330 pages=54 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois | ETP au 31/12/2023 |
 | --- | --- | --- |
 | Administration centrale | -15,00 | 468,50 |
 | Total | -15,00 | 468,50 |
 <!-- /tableau -->
 
-##### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p054-t467 pages=54 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Action / Sous-action | ETPT |
 | --- | --- |
@@ -1722,10 +1674,8 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 | Total | 523,33 |
 <!-- /tableau -->
 
-##### RECENSEMENT DU NOMBRE D'APPRENTIS
-
 <!-- tableau id=p054-t621 pages=54 -->
-RECENSEMENT DU NOMBRE D'APPRENTIS
+- **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
 
 | Nombre d’apprentis pour l’année scolaire 2022-2023 | Dépenses de titre 2 Coût total chargé (en M€) | Dépenses hors titre 2 Coût total (en M€) |
 | --- | --- | --- |
@@ -1737,10 +1687,8 @@ RECENSEMENT DU NOMBRE D'APPRENTIS
 <!-- p. 55 -->
 <!-- entete-page: PLF 2023 Justification au premier euro Pilotage et ressources humaines Programme n° 624 55 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p055-t136 pages=55 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2022 | PLF 2023 |
 | --- | --- | --- |
@@ -1767,10 +1715,9 @@ Les prestations sociales et allocations diverses prévues en 2023 portent sur la
 
 - la provision pour indemnités de chômage : 320 000 €.
 
-##### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p055-t492 pages=55-56 unite="(en millions d'euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p055-t492 pages=55-56 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |  |
 | --- | --- |
@@ -1843,10 +1790,8 @@ Les économies dégagées par le schéma d’emplois seront de l’ordre de 0,73
 <!-- p. 57 -->
 <!-- entete-page: PLF 2023 Justification au premier euro Pilotage et ressources humaines Programme n° 624 57 -->
 
-##### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p057-t136 pages=57 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1859,10 +1804,8 @@ COÛTS ENTRÉE-SORTIE
 
 Compte tenu du faible nombre d’entrées et de sorties par catégorie chaque année, les moyennes sont peu significatives et peuvent varier de manière importante d’une année sur l’autre.
 
-##### ACTION SOCIALE - HORS TITRE 2
-
 <!-- tableau id=p057-t334 pages=57 -->
-ACTION SOCIALE - HORS TITRE 2
+- **Titre** : ACTION SOCIALE - HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -1917,20 +1860,16 @@ Enfin, les frais de gestion dans le cadre la convention signée avec Pôle emplo
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2022
-
 <!-- tableau id=p059-t283 pages=59 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2022
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2022
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 (RAP 2021) | 3 681 743 | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 y.c. travaux de fin de gestion postérieurs au RAP 2021 | 0 | AE (LFI + LFR + Décret d’avance) 2022 + Reports 2021 vers 2022 + Prévision de FdC et AdP | 42 410 822 | CP (LFI + LFR + Décret d’avance) 2022 + Reports 2021 vers 2022 + Prévision de FdC et AdP | 41 812 527 | Évaluation des engagements non couverts par des paiements au 31/12/2022 | 3 479 491 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p059-t396 pages=59 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2023 |  | CP 2024 |  | CP 2025 |  | CP au-delà de 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1942,10 +1881,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2022
 
 Totaux 40 389 556 3 119 557 1 000 000 449 934
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
-
 <!-- tableau id=p059-t625 pages=59 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1963,10 +1900,8 @@ Par ailleurs, les CP 2023 demandés pour couvrir des AE antérieures à 2023 ser
 
 #### ACTION (10,0 %)
 
-#### 01 – Pilotage, modernisation et activités numériques
-
 <!-- tableau id=p060-t213 pages=60 -->
-01 – Pilotage, modernisation et activités numériques
+- **Titre** : 01 – Pilotage, modernisation et activités numériques
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2083,10 +2018,8 @@ Les travaux structurants s’inscrivent dans le cadre d’un schéma directeur i
 
 Enfin, ces travaux amélioreront la performance énergétique des bâtiments.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p063-t306 pages=63 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2097,10 +2030,8 @@ Enfin, ces travaux amélioreront la performance énergétique des bâtiments.
 | Total | 10 679 556 | 9 589 556 |
 <!-- /tableau -->
 
-#### ACTION 02 – Promotion et distribution des publications
-
 <!-- tableau id=p063-t502 pages=63 -->
-ACTION 02 – Promotion et distribution des publications
+- **Titre** : ACTION 02 – Promotion et distribution des publications
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2112,10 +2043,8 @@ Cette action n’a plus vocation à être utilisée en 2023.
 
 #### ACTION (61,2 %)
 
-#### 03 – Dépenses de personnel
-
 <!-- tableau id=p063-t698 pages=63 -->
-03 – Dépenses de personnel
+- **Titre** : 03 – Dépenses de personnel
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2128,10 +2057,8 @@ Les dépenses de personnel sont détaillées dans la rubrique relative aux élé
 <!-- p. 64 -->
 <!-- entete-page: 64 Pilotage et ressources humaines Programme n° 624 Justification au premier euro PLF 2023 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p064-t177 pages=64 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2144,10 +2071,8 @@ Les dépenses de personnel sont détaillées dans la rubrique relative aux élé
 
 #### ACTION (28,8 %)
 
-#### 04 – Convention Etat - Société anonyme de composition et d'impression des journaux officiels
-
 <!-- tableau id=p064-t371 pages=64 -->
-04 – Convention Etat - Société anonyme de composition et d'impression des journaux officiels
+- **Titre** : 04 – Convention Etat - Société anonyme de composition et d'impression des journaux officiels
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2180,10 +2105,8 @@ La programmation 2023 s’élève à 30 800 000 € en AE et en CP et est r�
 <!-- p. 65 -->
 <!-- entete-page: PLF 2023 Justification au premier euro Pilotage et ressources humaines Programme n° 624 65 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p065-t156 pages=65 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |

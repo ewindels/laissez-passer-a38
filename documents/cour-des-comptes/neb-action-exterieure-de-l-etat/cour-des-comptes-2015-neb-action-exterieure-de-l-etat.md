@@ -329,10 +329,8 @@ Contrairement à l’exécution 2014 qui n’avait pas posé de problème partic
 
 #### 1.1 L’exécution des crédits de la mission en 2015
 
-###### Tableau n° 2 : Exécution 2015 en AE et CP
-
 <!-- tableau id=p011-t265 pages=11 -->
-Tableau n° 2 :  Exécution 2015 en AE et CP
+- **Titre** : Tableau n° 2 :  Exécution 2015 en AE et CP
 
 | Autorisations d'engagement (AE) en M€ | P. 105 | P. 185 | P. 151 | P. 341 | Mission |
 | --- | --- | --- | --- | --- | --- |
@@ -344,10 +342,10 @@ Tableau n° 2 :  Exécution 2015 en AE et CP
 | › Crédits 2 050,71 736,07 346,77 47,44 disponibles* |  |  |  |  | 3 180,99 |
 | › Crédits 1 846,95 730,36 344,23 27,90 consommés |  |  |  |  | 2 949,45 |
 
+- **Source** : Chorus, présentation Cour.
+
 *LFI + solde des mouvements de toutes natures + fonds de concours et attributions de produits
 <!-- /tableau -->
-
-Source : Chorus, présentation Cour.
 
 ###### 1.1.1 Une hausse relative des dotations à périmètre courant
 
@@ -500,9 +498,9 @@ Le ministère ne fait état d’aucune dépense inhabituelle effectuée en fin d
 | Programme 151 | 118,7 | 118,1 |
 | Programme 185 | 655,0 | 655,2 |
 | Programme 341 | 179,7 | 40,7 |
-<!-- /tableau -->
 
-Source : MAEDI.
+- **Source** : MAEDI.
+<!-- /tableau -->
 
 Pour atteindre ces cibles, plusieurs actions ont été mises en œuvre, notamment des reports sur 2016, telles que le paiement d’une partie du dernier appel de fond de l’opérateur Campus France (programme 185) et des OMP pour le deuxième semestre 2015 (programme 105). La différence entre les ressources de la mission et les cibles fixées a été en outre bloquée pour annulation ou pour reports.
 
@@ -623,10 +621,8 @@ Les crédits de fonctionnement de la mission s’élèvent à 916,93 M€ en CP 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-###### Tableau n° 3 : Dépenses de fonctionnement des programmes 105, 151 et 185
-
 <!-- tableau id=p024-t206 pages=24 -->
-Tableau n° 3 : Dépenses de fonctionnement des programmes 105, 151 et 185
+- **Titre** : Tableau n° 3 : Dépenses de fonctionnement des programmes 105, 151 et 185
 
 | Titre 3 (CP en M€) | LFI 2014 | Exéc. 2014 | LFI 2015 | Exéc. 2015 | Écarts en exécution (en M€) |
 | --- | --- | --- | --- | --- | --- |
@@ -634,9 +630,9 @@ Tableau n° 3 : Dépenses de fonctionnement des programmes 105, 151 et 185
 | Progr. 151 | 17,94 | 15,70 | 11,69 | 10,66 | - 5,04 |
 | Progr. 185 | 510,45 | 498,94 | 524,15 | 522,11 | \+ 23,17 |
 | Total | 886,28 | 848,23 | 873,53 | 874,23 | \+ 26 |
-<!-- /tableau -->
 
-Source : MAEDI.
+- **Source** : MAEDI.
+<!-- /tableau -->
 
 ###### 2.2.2 De fortes contraintes pesant sur les dépenses de fonctionnement
 
@@ -708,17 +704,15 @@ Le montant des financements notifiés aux opérateurs de la mission (AEFE, Atout
 
 La LPFP pour 2014-2019 prévoit une maîtrise des subventions versées aux opérateurs sur la période27. Le montant exécuté a ainsi diminué de 1,03  % en 2015 (472,15 M€ en 2014). Le MAEDI indique que tous les opérateurs ont diminué leurs dépenses de fonctionnement (AEFE :-4 % en 201528, Atout France : -8,4 % en 2015, Campus France : -24,8 % entre 2013 et 2015, Institut Français : -18 % en 2015).
 
-###### Tableau n° 4 : Subventions pour charges de service public (SCSP)
-
 <!-- tableau id=p028-t470 pages=28 -->
-Tableau n° 4 :  Subventions pour charges de service public (SCSP)
+- **Titre** : Tableau n° 4 :  Subventions pour charges de service public (SCSP)
 
 | M€ | Exé 2013 | Exé 2014 | LFI 2015 | Exé 2015 |
 | --- | --- | --- | --- | --- |
 | Opérateurs de la mission | 464,7 | 472,15 | 472,53 | 467,64 |
-<!-- /tableau -->
 
-Source : Chorus, présentation Cour.
+- **Source** : Chorus, présentation Cour.
+<!-- /tableau -->
 
 [^27]: 27 Cependant, hormis l’appréciation des montants d’exécution de la dépense pour charge de service public, l’effectivité de la réduction des dépenses de fonctionnement des opérateurs ne peut être contrôlée dans le cadre de la NEB. 28 La direction du budget indique que les charges de fonctionnement de l’AEFE seraient toutefois passées de 325,9 M€ en 2014 à 323,8 M€ en 2015, soit une diminution de 0,7 %. Cette évolution recouvrerait toutefois une réalité différenciée : les dépenses de fonctionnement des établissements en gestion directe (82,5 % des dépenses de fonctionnement de l’Agence au compte financier 2015) auraient augmenté de 11,3 % de 2013 à 2015. Si ce montant comprend également les dotations aux amortissements et provisions et la participation des établissements à la rémunération des personnels, cette progression démontrerait l’absence d’application de la norme transversale de réduction des dépenses de fonctionnement dans le réseau de l’AEFE.
 
@@ -729,10 +723,8 @@ Source : Chorus, présentation Cour.
 
 Le plafond d’emplois fixé à 6 941 ETPT représente une diminution de 105 ETPT par rapport à la LFI 2014 : la LFI 2015 prévoit un abattement technique de 100 ETPT sous plafond pour l’AEFE, une réduction de 2 pour Atout France, de 2 pour Campus France et de 1 pour l’Institut français. Les emplois hors plafond restent stables à 4 748 ETPT.
 
-###### Tableau n° 5 : Plafonds d’emplois des opérateurs
-
 <!-- tableau id=p029-t283 pages=29 -->
-Tableau n° 5 : Plafonds d’emplois des opérateurs
+- **Titre** : Tableau n° 5 : Plafonds d’emplois des opérateurs
 
 | Opérateurs de la mission | LFI 2015 | Exec 2015 |
 | --- | --- | --- |
@@ -741,9 +733,9 @@ Tableau n° 5 : Plafonds d’emplois des opérateurs
 | Campus France | - | 225 |
 | Institut français | 141 | 136 |
 | Total | 6 941 | 6 797 |
-<!-- /tableau -->
 
-Source : MAEDI.
+- **Source** : MAEDI.
+<!-- /tableau -->
 
 #### 2.6 Les dépenses fiscales
 
@@ -769,7 +761,7 @@ Le CBCM avait émis un avis favorable sur l’ensemble de la programmation initi
 ###### 3.2.1 Les demandes de report, restes à payer et autorisations d’engagement affectées non engagées
 
 <!-- tableau id=p030-t587 pages=30 -->
-Les reports demandés de 2015 à 2016 s’élèvent à 222,4 M€ en AE et 221,18 M€ en CP au 31 décembre 2015 (contre 156,1 M€ en 2014, soit 42 % de plus).
+- **Titre** : Les reports demandés de 2015 à 2016 s’élèvent à 222,4 M€ en AE et 221,18 M€ en CP au 31 décembre 2015 (contre 156,1 M€ en 2014, soit 42 % de plus).
 
 | Reports (M€) | AE | CP |
 | --- | --- | --- |
@@ -777,9 +769,9 @@ Les reports demandés de 2015 à 2016 s’élèvent à 222,4 M€ en AE et 221,1
 | Programme 185 | 3,97 | 4,56 |
 | Programme 151 | 0,98 | 1,91 |
 | Programme 341 | 7,10 | 19,5 |
-<!-- /tableau -->
 
-Source : MAEDI.
+- **Source** : MAEDI.
+<!-- /tableau -->
 
 <!-- p. 31 -->
 <!-- entete-page: MISSION EXTERIEURE DE L’ÉTAT 31 -->
@@ -855,10 +847,8 @@ Recommandation n°3 : Dans le cadre d’un réaménagement de l’architecture b
 
 ###### Annexe n° 1 : Exécution de la mission
 
-###### 1. Exécution générale de la mission
-
 <!-- tableau id=p036-t216 pages=36 -->
-\1. Exécution générale de la mission
+- **Titre** : 1. Exécution générale de la mission
 
 | En M€ | + | Programme 105 › AE | Programme 105 › CP | Programme 185 › AE | Programme 185 › CP | Programme 151 › AE | Programme 151 › CP | Programme 341 › AE | Programme 341 › CP | Total Mission › AE | Total Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -882,14 +872,12 @@ Recommandation n°3 : Dans le cadre d’un réaménagement de l’architecture b
 | › Fonds de concours / att. de produits (y compris reports) |  | 8,48 | 8,89 | 2,52 | 2,52 | 1,45 | 1,45 | 3,78 | 3,78 | 16,22 | 16,63 |
 | Total des crédits disponibles |  | 2 052,1 | 2 050,7 | 735,9 | 736,1 | 347,2 | 346,7 | 182,9 | 47,4 | 3 318,1 | 3 181,0 |
 | Crédits consommés |  | 1 836,6 | 1 846,9 | 730,8 | 730,4 | 345,0 | 344,2 | 175,8 | 27,9 | 3 088,1 | 2 949,4 |
+
+- **Source** : MAEDI, Chorus présentation Cour.
 <!-- /tableau -->
 
-Source : MAEDI, Chorus présentation Cour.
-
-###### 2. Exécution par titre
-
 <!-- tableau id=p036-t558 pages=36 -->
-\2. Exécution par titre
+- **Titre** : 2. Exécution par titre
 
 | M€ | Programme 105 › AE | Programme 105 › CP | Programme 185 › AE | Programme 185 › CP | Programme 151 › AE | Programme 151 › CP | Programme 341 › AE | Programme 341 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -899,17 +887,15 @@ Source : MAEDI, Chorus présentation Cour.
 | T 6 | 859,66 | 860,06 | 131,93 | 131,74 | 106,04 | 105,99 | 6,86 | 6,54 | 1 104,5 | 1 104,3 |
 | T 7 | 0,18 | 0,18 | 0 | 0 | - | - | - | - | 0,18 | 0,18 |
 | Total | 1 836,6 | 1 846,9 | 730,76 | 730,4 | 345,0 | 344,2 | 175,8 | 27,9 | 3 088,1 | 2 949,4 |
-<!-- /tableau -->
 
-Source : MAEDI, Chorus présentation Cour.
+- **Source** : MAEDI, Chorus présentation Cour.
+<!-- /tableau -->
 
 <!-- p. 37 -->
 <!-- entete-page: MISSION EXTERIEURE DE L’ÉTAT 37 -->
 
-###### 3. Exécution par action et sous-action en hors titre 2
-
 <!-- tableau id=p037-t194 pages=37 -->
-\3. Exécution par action et sous-action en hors titre 2
+- **Titre** : 3. Exécution par action et sous-action en hors titre 2
 
 | (HT2) M€ | + | Exécution 2014 › AE | Exécution 2014 › CP | Exécution 2015 › AE | Exécution 2015 › CP | Évolution › AE | Évolution › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -936,17 +922,15 @@ Source : MAEDI, Chorus présentation Cour.
 | Action 2 | Organisation de la COP21 |  |  | 160,88 | 16,60 |  |  |
 | Action 3 | Accueil des délégations étrangères |  |  | 6,06 | 6,05 |  |  |
 | Total |  |  |  | 2 171,11 | 2 032,42 |  |  |
-<!-- /tableau -->
 
-Source : Chorus, présentation Cour.
+- **Source** : Chorus, présentation Cour.
+<!-- /tableau -->
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
-###### 4. Taux d’exécution des crédits disponibles en hors titre 2
-
 <!-- tableau id=p038-t194 pages=38 -->
-\4. Taux d’exécution des crédits disponibles en hors titre 2
+- **Titre** : 4. Taux d’exécution des crédits disponibles en hors titre 2
 
 | HT2 / M€ | + | Gestion 2014 › Crédits disponibles | Gestion 2014 › Crédits consommés | Gestion 2014 › Conso./crédits disp. | Gestion 2015 › Crédits disponibles | Gestion 2015 › Crédits consommés | Gestion 2015 › Conso./crédits disp. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -968,9 +952,9 @@ Source : Chorus, présentation Cour.
 | Missi |  |  |  |  | 2397,56 |  |  |
 |  | CP | 2038,92 | 1894,35 | 92,90 % |  | 2032,42 | 89,91 % |
 | on |  |  |  |  | 2260,46 |  |  |
-<!-- /tableau -->
 
-Source : MAEDI.
+- **Source** : MAEDI.
+<!-- /tableau -->
 
 <!-- p. 39 -->
 <!-- entete-page: MISSION EXTERIEURE DE L’ÉTAT 39 -->
@@ -1161,10 +1145,8 @@ Source : Chorus, RAP 2012, 2013, 2014.
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
 
-###### 3. Mesures catégorielles et mesures diverses en 2015
-
 <!-- tableau id=p044-t194 pages=44 -->
-\3. Mesures catégorielles et mesures diverses en 2015
+- **Titre** : 3. Mesures catégorielles et mesures diverses en 2015
 
 | MESURES | COÛT 2015 |
 | --- | --- |
@@ -1183,30 +1165,26 @@ Source : Chorus, RAP 2012, 2013, 2014.
 | Mesures de requalifications individuelles | 156 568 |
 | Mesures en faveur des ADL | 900 759 |
 | TOTAL | 2 733 383 |
+
+- **Source** : MAEDI.
 <!-- /tableau -->
 
-Source : MAEDI.
-
-###### 4. Dépenses de fonctionnement (en CP)
-
 <!-- tableau id=p044-t511 pages=44 -->
-\4. Dépenses de fonctionnement (en CP)
+- **Titre** : 4. Dépenses de fonctionnement (en CP)
 
 | Dépenses de fonctionnement | LFI 2013 | Exéc. 2013 | LFI 2014 | Exéc. 2014 | LFI 2015 | Exéc. 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses à périmètre courant | 885,95 | 876,87 | 880,4 | 848,2 | 873,53 | 874,23 |
 | Dépenses à périmètre constant | 888,81 | 874,01 | 881,3 | 849,5 | 836,42 | 840,94 |
-<!-- /tableau -->
 
-Source : MAEDI.
+- **Source** : MAEDI.
+<!-- /tableau -->
 
 <!-- p. 45 -->
 <!-- entete-page: MISSION EXTERIEURE DE L’ÉTAT 45 -->
 
-###### 5. Les contributions internationales (programme 105)
-
 <!-- tableau id=p045-t194 pages=45 -->
-\5. Les contributions internationales (programme 105)
+- **Titre** : 5. Les contributions internationales (programme 105)
 
 | Catégorie | Liste | AE =CP |
 | --- | --- | --- |
@@ -1251,10 +1229,8 @@ Contributions internationales en devises FAO 12,34 OMS 11,82 ONU 129 PNUE 9,2 TP
 
 Source : MAEDI.
 
-###### 6. Les dépenses d’intervention du programme 151 en 2015
-
 <!-- tableau id=p046-t366 pages=46 -->
-\6. Les dépenses d’intervention du programme 151 en 2015
+- **Titre** : 6. Les dépenses d’intervention du programme 151 en 2015
 
 | Catégorie | Liste | AE | CP |
 | --- | --- | --- | --- |
@@ -1264,19 +1240,17 @@ Source : MAEDI.
 | ›› dépense 2 | Aides sociales | 14,13 M€ | 14,13 M€ |
 | ››› dépense 3 | Autres OLES, RP, etc.) (rapatriements, CFE, CMS, | 2,44 M€ | 2,40 M€ |
 | › Total des dépenses d’intervention |  | 106,03 M€ | 105,99 M€ |
-<!-- /tableau -->
 
-Source : MAEDI.
+- **Source** : MAEDI.
+<!-- /tableau -->
 
 [^35]: 35 En incluant les deux conventions sur le patrimoine mondial. 36 Payés via une contribution en dollars et une contribution en francs suisses.
 
 <!-- p. 47 -->
 <!-- entete-page: MISSION EXTERIEURE DE L’ÉTAT 47 -->
 
-###### 7. Les dépenses d’intervention du programme 185 en 2015
-
 <!-- tableau id=p047-t194 pages=47 -->
-\7. Les dépenses d’intervention du programme 185 en 2015
+- **Titre** : 7. Les dépenses d’intervention du programme 185 en 2015
 
 | Catégorie › Dépenses de guichet ou réglementées | Liste › Aucune dépense de guichet | AE | CP |
 | --- | --- | --- | --- |
@@ -1285,14 +1259,12 @@ Source : MAEDI.
 | ›› | Dotations pour opérations aux EAF | 17,8 M€ | 17,8 M€ |
 | ››› | Autres dépenses | 66,3M€ | 66,1 M€ |
 | › TOTAL |  | 131,9 M€ | 131,7 M€ |
+
+- **Source** : MAEDI.
 <!-- /tableau -->
 
-Source : MAEDI.
-
-###### 8. Les dépenses d’intervention du programme 341 en 2015
-
 <!-- tableau id=p047-t376 pages=47 -->
-\8. Les dépenses d’intervention du programme 341 en 2015
+- **Titre** : 8. Les dépenses d’intervention du programme 341 en 2015
 
 | Catégorie | Liste | AE | CP |
 | --- | --- | --- | --- |
@@ -1302,17 +1274,15 @@ Source : MAEDI.
 | › dépense 1 | Subvention Campus | 0,71 M€ | 0,4 M€ |
 | ›› dépense 2 | Réserve parlementaire | 0,12 M€ | 0,12 M€ |
 | › Total |  | 6,86 M€ | 6,55 M€ |
-<!-- /tableau -->
 
-Source : MAEDI.
+- **Source** : MAEDI.
+<!-- /tableau -->
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
 
-###### 9. Les subventions pour charges de service public
-
 <!-- tableau id=p048-t194 pages=48 -->
-\9. Les subventions pour charges de service public
+- **Titre** : 9. Les subventions pour charges de service public
 
 | Programme 185 | En M€ | En % du montant total théorique des SCSP |
 | --- | --- | --- |
@@ -1335,6 +1305,6 @@ Source : MAEDI.
 | › Crédits rétablis en gestion et versés aux opérateurs Atout France | 1 |  |
 | › Crédits annulés |  |  |
 | Crédits restés sans emploi au terme de la gestion |  |  |
-<!-- /tableau -->
 
-Source : MAEDI.
+- **Source** : MAEDI.
+<!-- /tableau -->

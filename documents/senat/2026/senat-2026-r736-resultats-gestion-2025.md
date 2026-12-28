@@ -146,8 +146,9 @@ Alors que l’exercice 2024 avait constitué la première année de recul dans l
 <!-- p. 8 -->
 <!-- entete-page: - 8 - -->
 
-<!-- tableau id=p008-t137 pages=8 unite="(en millions d’euros)" -->
-Exécution des crédits de la mission
+<!-- tableau id=p008-t137 pages=8 -->
+- **Titre** : Exécution des crédits de la mission
+- **Unité** : (en millions d’euros)
 
 |  |  | Exécution 2024 | Prévision 2025 | Exécution 2025 | Taux d'exécution 2025 | Variation exécution 2025/2024 | Variation exécution 2025/2024 (absolue) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -169,9 +170,9 @@ Exécution des crédits de la mission
 | P142 | CP | 421 | 414 | 414 | 100,0% | -1,7% | - 7 |
 | TOTAL | AE | 31 496 | 30 944 | 30 827 | 99,6% | -2,1% | - 669 |
 | TOTAL | CP | 30 986 | 30 646 | 30 587 | 99,8% | -1,3% | - 399 |
-<!-- /tableau -->
 
-Source : commission des finances d’après la documentation budgétaire
+- **Source** : commission des finances d’après la documentation budgétaire
+<!-- /tableau -->
 
 En 2025, après la prise en compte des annulations en cours de gestion du fait notamment du décret d’annulation du 25 avril 20251 et de la loi de finances de fin de gestion, la consommation des crédits de la mission se révèle légèrement inférieure à la prévision en CP, mais l’on constate par contre une sous-exécution plus importante en AE qui atteint 117 millions d’euros.
 
@@ -337,8 +338,9 @@ Dans l’ensemble, les programmes ont peu évolué en gestion par rapport aux cr
 
 La loi de finances de fin de gestion a annulé 67,3 millions d’euros en AE et 66 millions d’euros en CP supplémentaires sur le programme 150. Le programme 231 a perdu 35,6 millions d’euros en AE et 33,9 millions d’euros en CP.
 
-<!-- tableau id=p018-t224 pages=18 unite="(en millions d’euros)" -->
-Exécution des crédits des programmes relatifs à l’enseignement supérieur en 2025
+<!-- tableau id=p018-t224 pages=18 -->
+- **Titre** : Exécution des crédits des programmes relatifs à l’enseignement supérieur en 2025
+- **Unité** : (en millions d’euros)
 
 |  |  | AE | CP |
 | --- | --- | --- | --- |
@@ -348,9 +350,9 @@ Exécution des crédits des programmes relatifs à l’enseignement supérieur e
 |  | LFI (hors fonds de concours) | 3 236,0 | 3 306,2 |
 | › Programme 231 | Ouvertures/ annulations | - 44,5 | - 43,5 |
 |  | Exécution | 3 234,1 | 3 205,8 |
-<!-- /tableau -->
 
-Source : commission des finances d’après les documents budgétaires
+- **Source** : commission des finances d’après les documents budgétaires
+<!-- /tableau -->
 
 A. LE PROGRAMME 150 : DES MOYENS INFÉRIEURS À LA MARCHE
 
@@ -485,8 +487,9 @@ En outre, le montant des bourses a été augmenté de 37 euros par mois pour l�
 <!-- p. 25 -->
 <!-- entete-page: - 25 - -->
 
-<!-- tableau id=p025-t208 pages=25 unite="(en millions d’euros)" -->
-Répartition par échelon des bourses sur critères sociaux en 2025
+<!-- tableau id=p025-t208 pages=25 -->
+- **Titre** : Répartition par échelon des bourses sur critères sociaux en 2025
+- **Unité** : (en millions d’euros)
 
 | Échelon | Montant annuel de la bourse | Nombre de boursiers | Proportion de boursiers |
 | --- | --- | --- | --- |
@@ -498,9 +501,9 @@ Répartition par échelon des bourses sur critères sociaux en 2025
 | 5 | 5 212 euros | 86 525 | 13,10 % |
 | 6 | 5 506 euros | 77 736 | 11,70 % |
 | 7 | 6 335 euros | 54 275 | 8,20 % |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après le SIES
+- **Source** : commission des finances du Sénat, d’après le SIES
+<!-- /tableau -->
 
 La question de l’évolution des bourses est cependant loin d’être close. « L’acte 2 » de la réforme des bourses, qui supposait une refonte intégrale du modèle, devait être en place à la rentrée 2025, avant d’être décalé à la rentrée 2026.
 

@@ -120,10 +120,8 @@ Les crédits exécutés de la mission se montent à 664,27 M€3 en AE (soit un 
 
 # 1 ANALYSE DE L’EXECUTION BUDGETAIRE
 
-##### Tableau n° 1 : Synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés (en M€)
-
 <!-- tableau id=p007-t257 pages=7 -->
-Tableau n° 1 :  Synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés (en M€)
+- **Titre** : Tableau n° 1 :  Synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés (en M€)
 
 | En M€ | Programme 126 › AE | Programme 126 › CP | Programme 165 › AE | Programme 165 › CP | Programme 164 › AE | Programme 164 › CP | Programme 340 › AE | Programme 340 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -135,9 +133,9 @@ Tableau n° 1 :  Synthèse des crédits initiaux, des mouvements de crédits et 
 | Réserve en fin de gestion avant LFR (e) = (a) + (b) - (c) - (d) Gel initial (a) Surgels (b) Dégels en gestion (c) Annulation de crédits gelés (d) | 0,16 0,33 0,17 | 0,16 0,33 0,17 | 0,77 4,17 3,40 | 0,77 3,75 2,98 | 1,76 1,76 | 1,72 1,72 | 0,00 0,00 | 0,00 0,00 | 0,93 6,27 5,34 | 0,93 5,80 4,87 |
 | Crédits disponibles | 42,48 | 42,48 | 437,71 | 422,79 | 225,25 | 223,94 | 0,45 | 0,45 | 705,89 | 689,66 |
 | Crédits consommés | 42,46 | 42,46 | 406,10 | 404,23 | 215,74 | 218,02 | 0,35 | 0,33 | 664,63 | 665,04 |
-<!-- /tableau -->
 
-Source : CHORUS
+- **Source** : CHORUS
+<!-- /tableau -->
 
 ### 1.1 La programmation initiale
 
@@ -361,10 +359,8 @@ Source : Cour des comptes
 <!-- p. 21 -->
 <!-- entete-page: MISSION CONSEIL ET CONTROLE DE L’ETAT 21 -->
 
-##### Tableau n° 2 : Évolution du plafond d’emplois et de son exécution
-
 <!-- tableau id=p021-t204 pages=21 -->
-Tableau n° 2 :  Évolution du plafond d’emplois et de son exécution
+- **Titre** : Tableau n° 2 :  Évolution du plafond d’emplois et de son exécution
 
 |  |  | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- |
@@ -381,7 +377,7 @@ Tableau n° 2 :  Évolution du plafond d’emplois et de son exécution
 | › PGR 340 | Plafond d'emplois en ETPT | 3 | 3 | 3 |
 |  | Exécution du plafond d'emplois en ETPT | 2,5 | 2,5 | 2,3 |
 
-* En LFR 2018, le plafond d’emplois a été réduit  de -22 ETPT pour le programme 165 ** En LFR 2018, le plafond d’emplois a été diminué de -44 ETPT pour le programme 164 Sources : CE, CESE, CC
+- **Note** : * En LFR 2018, le plafond d’emplois a été réduit de -22 ETPT pour le programme 165 ** En LFR 2018, le plafond d’emplois a été diminué de -44 ETPT pour le programme 164 Sources : CE, CESE, CC
 <!-- /tableau -->
 
 En 2018, les plafonds d’emplois sont restés stables pour les programmes 16411 (1 840 ETPT), 340 (3 ETPT) et pour le programme 126 (150 ETPT).
@@ -405,10 +401,8 @@ Pour le programme 340, le plafond d’emplois est maintenu à 3 ETPT. Sa consomm
 
 ###### 1.3.1.2 La gestion des crédits de titre 2
 
-##### Tableau n° 3 : Décomposition de l’évolution de la masse salariale (hors CAS « Pensions »)
-
 <!-- tableau id=p022-t441 pages=22 -->
-Tableau n° 3 :  Décomposition de l’évolution de la masse salariale (hors CAS « Pensions »)
+- **Titre** : Tableau n° 3 :  Décomposition de l’évolution de la masse salariale (hors CAS « Pensions »)
 
 | en M€ | PGR 165 | PGR 126 | PGR 164 | PGR 340 |
 | --- | --- | --- | --- | --- |
@@ -422,9 +416,9 @@ Tableau n° 3 :  Décomposition de l’évolution de la masse salariale (hors CA
 | GVT positif (mesures individuelles) | 3,18 | 0,12 | 2,02 | 0,01 |
 | Mesures diverses | 1,40 | 0,28 | 0,34 |  |
 | Exécution 2018 | 244,72 | 11,04 | 143,14 | 0,25 |
-<!-- /tableau -->
 
-Sources : CE, CESE, CC
+- **Source** : CE, CESE, CC
+<!-- /tableau -->
 
 Les dépenses de personnel s’élèvent à 561,17 M€ en 2018, soit 84,4 % des crédits consommés et 99 % des crédits prévus en LFI. Elles ont augmenté de 14,9 M€ (3 %) par rapport à 2017. La gestion de ces dépenses est apparue maîtrisée et soutenable pour tous les programmes de la mission.
 
@@ -444,10 +438,8 @@ Pour le programme 340, les crédits initiaux étaient de 0,42 M€ et les crédi
 
 #### 1.3.2 Les dépenses de fonctionnement de l’Etat
 
-##### Tableau n° 4 : Evolution des dépenses de fonctionnement
-
 <!-- tableau id=p024-t222 pages=24 -->
-Tableau n° 4 :  Evolution des dépenses de fonctionnement
+- **Titre** : Tableau n° 4 :  Evolution des dépenses de fonctionnement
 
 | En M€ | Exéc. 2017 format 2018 › AE | Exéc. 2017 format 2018 › CP | LFI 2018 › AE | LFI 2018 › CP | Exéc. 2018 › AE | Exéc. 2018 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -456,9 +448,9 @@ Tableau n° 4 :  Evolution des dépenses de fonctionnement
 | PGR 164 | 25,54 | 25,70 | 25,74 | 24,28 | 24,35 | 26,88 |
 | PGR 340 | 0,00 | 0,00 | 0,05 | 0,05 | 0,03 | 0,01 |
 | Total mission | 86,51 | 90,02 | 105,10 | 90,25 | 97,61 | 95,57 |
-<!-- /tableau -->
 
-Source : CHORUS
+- **Source** : CHORUS
+<!-- /tableau -->
 
 En 2018, les dépenses de fonctionnement s’élèvent à 97,6 M€ en AE et 95,6 M€ en CP, soit respectivement 14,4 % des AE et 14,7 % des CP consommés de la mission. La consommation représente 92,9 % en AE et 105,9 % en CP prévus en LFI. Elle augmente de 11,1 M€ (3 %) en AE (12,8 %) et 5,5 M€ en CP (6,2 %) par rapport à 2017.
 
@@ -488,10 +480,8 @@ La mission ne compte qu’une dépense d’intervention, sur le programme 164, q
 
 #### 1.3.4 Les dépenses d’investissement et d’opérations financières
 
-##### Tableau n° 5 : Évolution des dépenses d’investissement
-
 <!-- tableau id=p026-t330 pages=26 -->
-Tableau n° 5 : Évolution des dépenses d’investissement
+- **Titre** : Tableau n° 5 : Évolution des dépenses d’investissement
 
 | En M€ | Exéc. 2017 format 2018 › AE | Exéc. 2017 format 2018 › CP | LFI 2018 › AE | LFI 2018 › CP | Exéc. 2018 › AE | Exéc. 2018 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -499,9 +489,9 @@ Tableau n° 5 : Évolution des dépenses d’investissement
 | PGR 165 | 22,00 | 6,40 | 8,76 | 8,03 | 5,22 | 7,92 |
 | PGR 164 | 0,90 | 2,00 | 0,97 | 0,97 | 0,23 | 0,35 |
 | Total mission | 24,03 | 9,53 | 9,73 | 9,00 | 5,45 | 8,27 |
-<!-- /tableau -->
 
-Source : CHORUS
+- **Source** : CHORUS
+<!-- /tableau -->
 
 Pour la mission, les dépenses d’investissement sont peu importantes. Elles ne représentent, en effet, en exécution, que 5,45 M€ en AE, soit 0,8 % des AE consommées de la mission, et 8,27 M€ en CP, soit 1,2 % des CP consommés. Elles représentent un montant comparable en CP à celui de 2017. En revanche, la consommation d’AE a chuté entre 2017 et 2018 (-18,58 M€).
 

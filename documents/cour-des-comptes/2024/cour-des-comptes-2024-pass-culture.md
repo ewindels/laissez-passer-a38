@@ -26,7 +26,6 @@ errata: []
 ##### Décembre 2024
 
 <!-- p. 3 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 # Sommaire
 
@@ -57,7 +56,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 <!-- sommaire -->
   - A - Des dispositifs de recommandation multiples, mais non structurés autour d’une véritable politique éditoriale — p. 59
@@ -81,7 +79,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 # Procédures et méthodes
 
@@ -101,7 +98,6 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 Le présent rapport est issu d’une enquête conduite sur le fondement
 
@@ -128,7 +124,6 @@ Le rapport qui suit exploite trois principales sources de données :
 Chaque graphique figurant dans le présent rapport précise le périmètre des utilisateurs retenu.
 
 <!-- p. 7 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 PROCÉDURES ET MÉTHODES
 
@@ -146,14 +141,12 @@ Il a ensuite été examiné et approuvé, le 14 octobre 2024, par le comité du 
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 
 Ils sont diffusés par La Documentation Française.
 
 <!-- p. 9 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 # Synthèse
 
@@ -171,7 +164,6 @@ Ce réel succès en termes de couverture globale ne saurait toutefois occulter l
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 ##### Le livre reste plébiscité tandis que le cinéma et la musique progressent légèrement
 
@@ -184,7 +176,6 @@ Le pass Culture sert beaucoup aux jeunes pour réserver des places de cinéma et
 La part individuelle du pass Culture repose sur une totale liberté laissée à l’utilisateur dans le choix de ses pratiques. L’organisme en charge de ce pass, la société pass Culture, n’est en effet pas mandaté pour orienter la qualité des offres proposées au titre de la part individuelle. Cette absence de contrôle effectif du caractère réellement culturel de certaines offres a, par exemple, conduit au financement pour près de 16 M€ depuis le
 
 <!-- p. 11 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 SYNTHÈSE
 
@@ -202,7 +193,6 @@ D’une façon générale, le ministère de la culture ne s’est pas donné les
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 À plus long terme, la réussite du dispositif repose sur une articulation renforcée entre la part individuelle et la part collective, alors que ces deux volets fonctionnent aujourd’hui de façon séparée. Les prochaines cohortes de jeunes ne bénéficieront, en effet, de la part individuelle qu’à l’issue d’un parcours d’éducation artistique et culturelle démarré dès la classe de 6ème. La part individuelle deviendra ainsi le point d’aboutissement de ce parcours qui aura permis de sensibiliser les jeunes à la diversité des offres culturelles auxquelles ils pourront par la suite prétendre de façon autonome. Ce n’est qu’une fois que les jeunes auront suivi l’ensemble de ce parcours que les effets du dispositif pourront être pleinement évalués.
 
@@ -215,7 +205,6 @@ Or, sur le plan budgétaire, le pass Culture s’apparente à une dépense de gu
 La période de montée en charge du pass Culture (part individuelle), directement liée au déploiement rapide du dispositif, étant désormais achevée, des arbitrages doivent être pris pour mettre un terme à la croissance non maîtrisée des crédits budgétaires du pass Culture. Dans un contexte de finances publiques dégradées, plusieurs pistes d’économies peuvent être envisagées, parmi lesquelles : la réduction du montant du crédit alloué aux jeunes âgés de 18 ans ; la mise sous condition de ressources ; le ciblage des bénéficiaires selon des critères sociaux (boursiers) ou territoriaux (quartiers de la politique de la ville, milieu rural).
 
 <!-- p. 13 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 SYNTHÈSE
 
@@ -230,7 +219,6 @@ En outre, la gouvernance du pass Culture est à revoir en profondeur. Dans un pr
 Enfin, et en toute hypothèse, il n’apparaît pas opportun d’envisager une nouvelle extension de nouveaux axes de développement des missions du pass Culture dont le dispositif doit, avant tout, être consolidé et amélioré.
 
 <!-- p. 15 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 # Récapitulatif des recommandations
 
@@ -253,7 +241,6 @@ Enfin, et en toute hypothèse, il n’apparaît pas opportun d’envisager une n
 \1. Dans les secteurs plus éloignés des pratiques habituelles des utilisateurs (spectacle vivant, musées, etc.), développer avec les acteurs culturels des offres comportant un volet médiation et les mettre en avant sur l’application grâce aux dispositifs de recommandation (société pass Culture, ministère de la culture, 2025).
 
 <!-- p. 17 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 # Introduction
 
@@ -279,7 +266,6 @@ La part individuelle du  pass Culture prend la forme d’une application géoloc
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 L’activité peut être directement choisie et réservée depuis
 
@@ -289,10 +275,8 @@ Pour réserver, le pass Culture donne accès à un crédit individuel ouvert dè
 
 La part dite collective permet aux professeurs de financer des activités d’éducation artistique et culturelle pour leurs classes. Cette part s’applique aux élèves de la 6ème à la terminale des établissements publics et privés sous contrat. Les offres de la part collective couvrent les spectacles, concerts, ateliers, rencontres, conférences, expositions, visites, etc. Chaque établissement dispose d’un crédit attribué annuellement sur la base de ses effectifs. L'application ADAGE3 est l’interface dédiée à l’utilisation de la part collective du pass Culture au sein des établissements scolaires. Après ouverture des droits par le chef d'établissement, les professeurs utilisent l’application ADAGE pour géolocaliser et réserver les offres collectives.
 
-###### Tableau n° 1 : montants des crédits des parts individuelle et collective du pass Culture
-
 <!-- tableau id=p018-t443 pages=18 -->
-Tableau n° 1 : montants des crédits des parts individuelle et collective du pass Culture
+- **Titre** : Tableau n° 1 : montants des crédits des parts individuelle et collective du pass Culture
 
 | Part individuelle › Âge | Part individuelle › Montant | Durée de validité du crédit | Part collective › Classe | Part collective › Montant alloué par élève |
 | --- | --- | --- | --- | --- |
@@ -303,14 +287,13 @@ Tableau n° 1 : montants des crédits des parts individuelle et collective du pa
 |  | Total : 380 € |  | 2nde - CAP | 30 € |
 |  |  |  | 1ère | 20 € |
 |  |  |  | Terminale | 20 € |
-<!-- /tableau -->
 
-Source : Cour des comptes ; CAP : certificat d'aptitude professionnelle
+- **Source** : Cour des comptes ; CAP : certificat d'aptitude professionnelle
+<!-- /tableau -->
 
 [^3]: 3 Application dédiée à la généralisation de l'éducation artistique et culturelle.
 
 <!-- p. 19 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 INTRODUCTION
 
@@ -344,7 +327,6 @@ Le dispositif est susceptible d’évoluer dans un avenir proche. La ministre de
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 ###### Les chiffres clefs du pass Culture – part individuelle (septembre 2024) Jeunes bénéficiaires :
 
@@ -391,7 +373,6 @@ Nombre d’employés (en ETP) de la société pass Culture  : 176 (fin mai 2024)
 Source : Cour des comptes, d’après les données de la SAS Pass culture
 
 <!-- p. 21 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 # Chapitre I
 
@@ -407,7 +388,6 @@ Pour autant, ces résultats satisfaisants concernant la couverture globale ne do
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 #### A - Un taux de recours élevé qui masque des disparités territoriales et selon l’âge des utilisateurs
 
@@ -422,7 +402,6 @@ Source : SAS pass Culture, tableaux de bord « Metabase »
 [^4]: 4 Le taux de couverture du dispositif des jeunes âgés de 18 ans est calculé comme suit : nombre de jeunes inscrits ayant eu 19 ans dans les 12 derniers mois / nombre de jeunes ayant eu 19 ans en France dans les 12 derniers mois.
 
 <!-- p. 23 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 UNE MONTÉE EN CHARGE RAPIDE ET INÉGALE
 
@@ -434,10 +413,8 @@ En ce qui concerne le public cible « historique » du pass Culture, les jeunes 
 
 Tous âges confondus, le nombre d’utilisateurs est un peu plus élevé chez les jeunes filles (53 %) que chez les garçons (47 %). Les cartes réalisées par la société pass Culture révèlent une appropriation variable du dispositif selon les départements5 et selon les âges.
 
-###### Tableau n° 2 : taux de couverture par âge sur un échantillon de six départements métropolitains (juin 2024)
-
 <!-- tableau id=p023-t451 pages=23 -->
-Tableau n° 2 :  taux de couverture par âge sur un échantillon de six départements métropolitains (juin 2024)
+- **Titre** : Tableau n° 2 :  taux de couverture par âge sur un échantillon de six départements métropolitains (juin 2024)
 
 | Département | 15 ans | 16 ans | 17 ans | 18 ans |
 | --- | --- | --- | --- | --- |
@@ -447,15 +424,14 @@ Tableau n° 2 :  taux de couverture par âge sur un échantillon de six départe
 | › Finistère | 57 % | 73 % | 83 % | 90 % |
 | › Seine-Saint-Denis | 50 % | 66 % | 74 % | 81 % |
 | › Nord | 57 % | 71 % | 74 % | 80 % |
-<!-- /tableau -->
 
-Source : SAS pass Culture, retraité par Cour des comptes
+- **Source** : SAS pass Culture, retraité par Cour des comptes
+<!-- /tableau -->
 
 [^5]: 5 Département choisi par le bénéficiaire au moment de son inscription, ce qui ne permet pas de prendre en compte les éventuels changements de lieux de résidence du jeune bénéficiaire, par exemple dans le cadre de ses études.
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 ###### Carte n° 1 : taux de couverture par département pour les 15-17 ans
 
@@ -466,7 +442,6 @@ Sources : SAS pass Culture, tableaux de bord « Metabase »
 Sources : SAS pass Culture, tableaux de bord « Metabase »
 
 <!-- p. 25 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 UNE MONTÉE EN CHARGE RAPIDE ET INÉGALE
 
@@ -482,7 +457,6 @@ Comme pour le taux de couverture, ce taux d’utilisation à trois mois augmente
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 #### B - Un déploiement facilité par la simplicité d’accès au dispositif
 
@@ -501,7 +475,6 @@ Afin de ne pas constituer de frein à l’adhésion au dispositif, un nombre tr�
 [^9]: 9 Décrets n° 2021-628 du 20 mai 2021 relatif au « pass Culture » et n° 2021-1453 du 6 novembre 2021 relatif à l’extension du « pass Culture » aux jeunes en âge d’être scolarisés au collège et au lycée. Pour les ressortissants d’un pays hors Union européenne, une résidence légale d’une durée d’un an sur le territoire français est également requise. Depuis 2022, le nombre de jeunes bénéficiaires du pass Culture ressortissants de l’UE, de la Suisse et de pays tiers résidant en France depuis plus d’un an, est de 28 596. 10 Arrêtés du 20 mai 2021 portant application du décret n° 2021-628 du 20 mai 2021 relatif au « pass Culture » et du 6 novembre 2021 portant application du décret n°2021-1453 du 6 novembre 2021 relatif à l’extension du « pass Culture » aux jeunes en âge d’être scolarisés au collège et au lycée. 11 CGU utilisateurs - pass Culture
 
 <!-- p. 27 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 UNE MONTÉE EN CHARGE RAPIDE ET INÉGALE
 
@@ -517,7 +490,6 @@ Le graphique n° 2 ci-dessous présente les principaux facteurs sociaux-démogra
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 ###### Graphique n° 2 : proportion d'individus ayant débloqué leurs crédits pass Culture au regard des grandes variables sociodémographiques
 
@@ -530,7 +502,6 @@ Le sondage a ainsi révélé que le taux de téléchargement de l’application 
 Ces proportions sont cohérentes avec celles observées en 2023 sur le panel d’élèves suivis depuis 2011 par la direction de l’évaluation, de la prospective et de la performance (DEPP) : 65,6 % des élèves ayant déclaré
 
 <!-- p. 29 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 UNE MONTÉE EN CHARGE RAPIDE ET INÉGALE
 
@@ -552,7 +523,6 @@ Parmi les motifs de non-recours, les jeunes interrogés évoquent également une
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 #### D - La difficulté de toucher les jeunes les moins familiers des pratiques culturelles
 
@@ -569,7 +539,6 @@ Les demandeurs d’emploi et inactifs ne représentent que 4 % des utilisateurs,
 [^13]: 13 Qui signifie en anglais « Not in Education, Employment or Training » 14 Insee, Bilan emploi-formation 2022 : en 2021, les jeunes qui ne sont ni en emploi, ni en études, ni en formation (NEET) sont 1,2 % à 15 ans, 2,5 % à 16 ans, 3,9 % à 17 ans, et 8,3 % à 18 ans.
 
 <!-- p. 31 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 UNE MONTÉE EN CHARGE RAPIDE ET INÉGALE
 
@@ -589,7 +558,6 @@ Dans le même esprit, dans la région Grand Est, une lettre cosignée par le rec
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 La mobilisation de tous les relais d’information (parents, enseignants, réseaux socio-éducatifs, collectivités territoriales, etc.) est nécessaire pour toucher les jeunes les plus éloignés de la culture, qui constituent les publics prioritaires du pass Culture.
 
@@ -604,24 +572,21 @@ Tandis que le théâtre constitue la première utilisation de la part collective
 Les offres culturelles proposées par le pass Culture sont très nombreuses : dès sa généralisation en 2021, le stock d’offres en comprend 35 millions et atteint 95 millions en 2024 (cf. tableau n° 4). En cumulé depuis la création du pass, plus de 200 millions d’offres ont été créées.
 
 <!-- p. 33 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 UNE MONTÉE EN CHARGE RAPIDE ET INÉGALE
 
 33
 
-###### Tableau n° 3 : évolution du nombre d’offres individuelles proposées chaque année
-
 <!-- tableau id=p033-t210 pages=33 -->
-Tableau n° 3 :  évolution du nombre d’offres individuelles proposées chaque année
+- **Titre** : Tableau n° 3 :  évolution du nombre d’offres individuelles proposées chaque année
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | Au 30 sept. 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Offres gratuites | 2 490 | 2 494 | 14 886 | 12 571 | 13 504 | 12 686 |
 | Offres payantes | 236 833 | 1 253 216 | 35 635 830 | 26 243 065 | 32 212 988 | 140 000 000 |
-<!-- /tableau -->
 
-Source : SAS pass Culture – la forte croissance du nombre d’offres observée en 2024 est liée au développement des synchronisations informatiques des catalogues des offres disponibles sur l’application.
+- **Source** : SAS pass Culture – la forte croissance du nombre d’offres observée en 2024 est liée au développement des synchronisations informatiques des catalogues des offres disponibles sur l’application.
+<!-- /tableau -->
 
 Si le nombre d’offres est très hétérogène d’un secteur à l’autre, la faible sélectivité des offres doit être soulignée et conduit tout d’abord à s’interroger sur leur processus de validation.
 
@@ -639,7 +604,6 @@ Cependant, en comparant l’arrêté du 20 mai 2021 portant application du décr
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 Les offres de la part individuelle sont créées directement par les acteurs ; elles ne sont que dans de très rares cas co-construites avec les équipes en charge de la programmation de la société pass Culture .
 
@@ -654,7 +618,6 @@ Ainsi, seulement 9,6 % des offres font l’objet d’une réservation. Cette for
 [^18]: 18 Le ministère précise que des revues manuelles sont effectuées sur environ 20 % des offres : « ces offres sont expertisées car elles correspondent à des alertes mises en place par la SAS et ajustées en permanence ». 19 Part collective comprise. 20 Les réservations validées correspondent aux offres ayant fait l'objet d'un retrait auprès d'un partenaire culturel (ex : livre) ou aux offres réservées dont la période d'annulation est expirée.
 
 <!-- p. 35 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 UNE MONTÉE EN CHARGE RAPIDE ET INÉGALE
 
@@ -676,14 +639,12 @@ Le graphique n° 4 présente une ventilation des réservations effectuées par l
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 ###### Graphique n° 4 : répartition des réservations du pass Culture selon les catégories de biens culturels – évolution entre 2021 et 2024
 
 Source : données d’utilisation du pass Culture Légende : La catégorie « Musique » contient les places de concert, de festival, l’achat de musique sur des supports physiques ou numériques et l’achat d’instrument de musique. La catégorie « Audiovisuel » regroupe les séances de cinéma et les films achetés sur supports physiques ou numériques. Note de lecture : au premier trimestre 2024, 56 % des montants dépensés par les utilisateurs du pass Culture concernaient des achats de livre.
 
 <!-- p. 37 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 UNE MONTÉE EN CHARGE RAPIDE ET INÉGALE
 
@@ -699,7 +660,6 @@ Si les mangas représentaient près de 40 % des achats de livres dans le pass Cu
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 ###### Graphique n° 6 : réservation de livres sur le pass Culture par catégorie (%, montant)
 
@@ -712,7 +672,6 @@ En revanche, les secteurs des musées et du spectacle vivant apparaissent très 
 - la faible part des offres de musées recensées et réservées au sein du pass, s’explique pour grande partie par la politique de gratuité de ces
 
 <!-- p. 39 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 UNE MONTÉE EN CHARGE RAPIDE ET INÉGALE
 
@@ -730,7 +689,6 @@ L’absence de billetterie centralisée dans ce secteur ajoute une difficulté s
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 Une piste de réforme envisagée par le ministère consisterait à mettre en place au sein du panier disponible pour chaque jeune une sous-enveloppe fléchée sur les seules offres de spectacle vivant, afin d’inciter les utilisateurs à les réserver davantage qu’ils ne le font aujourd’hui.
 
@@ -745,7 +703,6 @@ Enfin, quelques difficultés d’ordre général sont régulièrement relayées 
 [^25]: 25 Cf. encadré infra présentant l’initiative « Caravelle » pour faciliter la prise en charge des coûts de transport 26 Les annulations concernent essentiellement les biens physiques qui nécessitent un déplacement dans le lieu culturel, la livraison étant exclue du pass Culture : si le jeune n’a pas retiré le bien culturel dans un délai de 10 jours (pour les livres) ou de 30 jours (pour les autres types de bien physique), la réservation s’annule automatiquement. À ce jour, les statistiques réelles du “no show” ne sont pas disponibles, car les réservations d’un événement sont considérées comme consommées une fois l'événement passé. Lorsque l’interfaçage du pass Culture avec l’ensemble des billetteries des lieux de visite et de spectacle vivant sera finalisé, les billets numériques seront scannés sur site, ce qui permettra un suivi précis de la consommation effective.
 
 <!-- p. 41 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 UNE MONTÉE EN CHARGE RAPIDE ET INÉGALE
 
@@ -773,7 +730,6 @@ est légèrement supérieure à celle en milieu rural (260 €). Les jeunes en m
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 ###### Carte n° 3 : dépense moyenne du pass Culture par jeune et par département (en €)
 
@@ -788,7 +744,6 @@ La mise en place du pass Culture français fut inspirée du Bonus Cultura, lanc�
 Les initiatives qui ont vu le jour en Europe après le pass Culture ont des conditions d’emploi et de dépenses plus contraintes.
 
 <!-- p. 43 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 UNE MONTÉE EN CHARGE RAPIDE ET INÉGALE
 
@@ -812,7 +767,6 @@ Sur les 36 000 offreurs référencés dans l’application (mai 2024), 24 000 co
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 Tous les opérateurs publics du patrimoine et du spectacle vivant ne sont pas pleinement engagés dans le pass Culture. Ainsi, dans le domaine du spectacle vivant, si la quasi-totalité des offreurs issus de lieux labelisés par l’État sont inscrits sur le pass Culture, ces derniers ne proposent que 6 000 offres environ sur les 60 000 répertoriées par an. Peu actifs également sur le pass Culture, les musées et les bibliothèques n’y inscrivent qu’un nombre limité d’offres, gratuites pour la plupart. Sur les 7 000 musées existant en France, 55 % sont inscrits dans l’application et seuls 1 200 y ont déjà présenté une offre. De même, les monuments et des centres d’art apparaissent marginalement dans l’application. Pour les bibliothèques, seules 1 200 sont inscrites au pass Culture en juin 2024, soit moins d’une sur dix.
 
@@ -825,7 +779,6 @@ Les collectivités territoriales, qui représentent les trois quarts des finance
 [^28]: 28 Sur 45,46 millions de réservations depuis le début du pass, 2 millions concernent des offres gratuites soit 4,5%. 29 Une complémentarité existe par ailleurs avec les offres payantes du pass Culture ; en effet la presse papier est disponible dans les bibliothèques alors qu’elle est non éligible dans le pass Culture.
 
 <!-- p. 45 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 UNE MONTÉE EN CHARGE RAPIDE ET INÉGALE
 
@@ -837,10 +790,8 @@ Par souci de cohérence, tous les acteurs financés par le ministère devraient 
 
 Le nombre de places proposées dans le pass Culture par les grands opérateurs nationaux du spectacle reste faible et baisse entre 2022 et 2023. Le tableau ci-après concerne les places du pass Culture uniquement ; ces chiffres ne recouvrent pas tous les tarifs jeunes proposés30.
 
-###### Tableau n° 4 : nombre de places proposées dans le cadre du pass Culture par les principaux opérateurs nationaux du spectacle vivant
-
 <!-- tableau id=p045-t367 pages=45 -->
-Tableau n° 4 :  nombre de places proposées dans le cadre du pass Culture par les principaux opérateurs nationaux du spectacle vivant
+- **Titre** : Tableau n° 4 :  nombre de places proposées dans le cadre du pass Culture par les principaux opérateurs nationaux du spectacle vivant
 
 |  | 2022 | 2023 |
 | --- | --- | --- |
@@ -852,9 +803,9 @@ Tableau n° 4 :  nombre de places proposées dans le cadre du pass Culture par l
 | Comédie Française | 113 | 888 |
 | Grande Halle La Villette (seulement spectacle) | 113 | 309 |
 | Philharmonie de Paris | 964 | 365 |
-<!-- /tableau -->
 
-Source : ministère de la culture, juin 2024
+- **Source** : ministère de la culture, juin 2024
+<!-- /tableau -->
 
 Partant de ce constat, la ministre de la culture a indiqué dans un courrier adressé aux grands théâtres nationaux en mai 2024 ne pas se satisfaire du très faible impact du pass Culture, sur les jeunes les plus éloignés de l’offre culturelle et sur la diversification des pratiques de ses bénéficiaires. Le courrier reprend, pour étayer cette affirmation, les chiffres particulièrement faibles de la place du spectacle vivant, qui représentait seulement 0,63% des réservations de la part individuelle en mars 2024. Les chiffres n’ont pas évolué depuis 2021 (0,7 %). La ministre31 souligne le rôle des opérateurs et labels nationaux « dans la lutte contre les inégalités sociales ».
 
@@ -862,7 +813,6 @@ Partant de ce constat, la ministre de la culture a indiqué dans un courrier adr
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 Les jeunes assistent souvent aux représentations grâce à la part collective du pass Culture, dans le cadre de l’éducation artistique et culturelle. Cependant, les jeunes réservent peu de places dans les théâtres sur leur part individuelle : seulement 400 en 2022 et 368 en 2023, soit une baisse de 8 %.
 
@@ -877,16 +827,13 @@ Un barème dégressif de remboursement aux offreurs a été instauré dès le d�
 [^31]: 31 La ministre a demandé en mai 2024 à ce que les théâtres nationaux mettent tout en œuvre pour renforcer le nombre d’offres de leur établissement référencées sur l’application (volet collectif et individuel) et créer des partenariats innovants avec la société pass Culture. D’après la ministre « les jeunes pourraient utiliser le pass Culture pour aller voir du spectacle vivant s’il y avait des offres. » 32 L’arrêté du 20 mai 2021 portant application du décret n° 2021-628 du 20 mai 2021 relatif au pass Culture a prévu la mise en place d’un barème de remboursement des offreurs.
 
 <!-- p. 47 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 UNE MONTÉE EN CHARGE RAPIDE ET INÉGALE
 
 47
 
-###### Tableau n° 5 : évolution du barème standard de remboursement des offreurs
-
 <!-- tableau id=p047-t210 pages=47 -->
-Tableau n° 5 :  évolution du barème standard de remboursement des offreurs
+- **Titre** : Tableau n° 5 :  évolution du barème standard de remboursement des offreurs
 
 | Chiffre d’affaires annuel de l’offreur sur le pass Culture | Taux de remboursement avant le 1er septembre 2021 | Taux de remboursement depuis le 1er septembre 2021 |
 | --- | --- | --- |
@@ -894,9 +841,9 @@ Tableau n° 5 :  évolution du barème standard de remboursement des offreurs
 | › Entre 20 000 et 40 000 euros | 95 % | 95 % |
 | ›› Entre 40 000 et 150 000 euros | 90 % | 92 % |
 | › Au-delà de 150 000 euros | 75 % | 90 % |
-<!-- /tableau -->
 
-Source : données de la SAS pass Culture
+- **Source** : données de la SAS pass Culture
+<!-- /tableau -->
 
 L’offreur s’engage à ne pas répercuter ce manque à gagner sur le jeune consommateur. Les règlements parviennent aux offreurs via la Caisse des dépôts et consignations dans les quinze jours après l’achat, plus rapide que le délai légal de paiement de 30 jours en vigueur dans le secteur public.
 
@@ -912,7 +859,6 @@ En 2023, les grands réseaux de cinéma ont obtenu de bénéficier de ces nouvea
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 La totale autonomie laissée aux jeunes pour choisir les offres vaut également pour les lieux d’achat ou de retraits des biens réservés. Les offreurs du secteur marchand qui bénéficient le plus de cet outil sont généralement ceux qui sont bien implantés au plan national et à même de proposer un large panel d’offres plébiscitées par les utilisateurs, souvent sensibles aux effets de mode propres à chaque génération.
 
@@ -920,10 +866,8 @@ La question de la juste contribution des offreurs fait l’objet de débats au s
 
 Le volume de réservations total ou chiffre d’affaires réalisé sur le pass Culture est de 708 M€ entre 2019 et la mi-2024. 678 M€ de ce montant a été remboursé aux offreurs, ce qui laisse une contribution au pass Culture de 30 M€ à leur charge, soit 4,3 % du total en moyenne.
 
-###### Tableau n° 6 : volumes de ventes réalisées par les dix principaux offreurs grâce au pass Culture et leurs contributions (en cumul entre 2019-mi 2024)
-
 <!-- tableau id=p048-t416 pages=48 -->
-Tableau n° 6 :  volumes de ventes réalisées par les dix principaux offreurs grâce au pass Culture et leurs contributions (en cumul entre 2019-mi 2024)
+- **Titre** : Tableau n° 6 :  volumes de ventes réalisées par les dix principaux offreurs grâce au pass Culture et leurs contributions (en cumul entre 2019-mi 2024)
 
 | Enseignes (nombre points de vente) | Chiffre d’affaires | Part du CA total | Contribution au Pass Culture | Remboursement net |
 | --- | --- | --- | --- | --- |
@@ -939,12 +883,11 @@ Tableau n° 6 :  volumes de ventes réalisées par les dix principaux offreurs g
 | Decitre (13) | 4,62 | 0,65 % | -0,19 | 4,44 |
 | Autres offreurs (23 877) | 419,15 | 59,15 % | -10,13 | 409,03 |
 | TOTAL (24 599) | 708,66 | 100,00 % | -30,53 | 678,13 |
+
+- **Source** : SAS, retraitement Cour des comptes, juin 2024
 <!-- /tableau -->
 
-Source : SAS, retraitement Cour des comptes, juin 2024
-
 <!-- p. 49 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 UNE MONTÉE EN CHARGE RAPIDE ET INÉGALE
 
@@ -958,7 +901,6 @@ D’une manière générale, le taux de contribution moyen des offreurs restant 
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 ###### ______________________ CONCLUSION ______________________
 
@@ -967,7 +909,6 @@ Le pass Culture a connu une forte montée en charge sur une période réduite pe
 Au-delà de cet état des lieux quantificatif, plusieurs constats révèlent des points de fragilité du dispositif. L’analyse des déterminants du non-recours au pass Culture met ainsi en évidence que ce sont généralement les personnes les plus éloignées de la culture qui l’utilisent le moins. De grands opérateurs du ministère de la culture proposent encore peu d’offres. Enfin, des secteurs comme les musées ou le spectacle vivant ne donnent lieu qu’à un nombre limité de réservations.
 
 <!-- p. 51 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 # Chapitre II
 
@@ -985,7 +926,6 @@ Affiché comme l’une des finalités du dispositif pass Culture, l’atteinte d
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 D’autre part, considérant qu’imposer un référentiel autour des pratiques culturelles représentatives de la culture « légitime » serait contraire à la philosophie du dispositif, le ministère de la culture ne s’est pas positionné sur ce sujet et n’a pas proposé de définition pour cet objectif qu’il a pourtant lui-même fixé. Tout au plus, les offres proposées dans le cadre du pass Culture doivent s’inscrire dans les cadres normatifs existants définis par le ministère35. Compte tenu de cette position de neutralité à l’égard des types de consommation culturelle, la poursuite de la diversification telle que conçue par la société pass Culture pourrait conduire à mettre sur le même plan un « escape game » (cf. point I.II.4 supra) avec un livre.
 
@@ -996,7 +936,6 @@ L’utilisateur bénéficie d’une totale liberté d’achat37. La stratégie d
 [^34]: 34 À l’exception des enquêtes du département des études, de la prospective, des statistiques et de la documentation (DEPS) sur les pratiques culturelles des Français, qui consacrent un volet aux pratiques culturelles des 15-20 ans, mais sur la base d’un échantillon réduit. 35 Secteurs couverts par le ministère, code du cinéma et de l’image animée pour le cinéma, règles de soutien du Centre national du cinéma et de l'image animée (CNC) au secteur du jeu vidéo, livres hors manuels scolaires et parascolaires, etc. Les domaines, activités et biens éligibles sont définis dans des annexes aux arrêtés du 20 mai et du 6 novembre 2021. 36 Statuts constitutifs de la société, signés le 23 juillet 2019 et révisés le 6 janvier 2022. 37 À l’exception des offres numériques pour lesquelles un plafond de 100€ a été fixé afin de privilégier l’orientation des jeunes vers les offres physiques de proximité.
 
 <!-- p. 53 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 UN IMPACT LIMITÉ ET DIFFICILEMENT MESURABLE SUR LA DIVERSIFICATION DES PRATIQUES CULTURELLES
 
@@ -1024,7 +963,6 @@ Enfin, la mesure de la diversification implique un suivi des pratiques culturell
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 Une étude de la société pass Culture39 a permis de réaliser une mesure des indices moyens de diversification des utilisateurs inscrits au moment de la généralisation, comme le reflète la carte n°4 ci-dessous élaborée à partir d’un échantillon d’utilisateurs plus large :
 
@@ -1039,7 +977,6 @@ D’une façon générale, la société pass Culture n’est pas aujourd’hui r
 [^39]: 39 Société pass Culture, Deux ans d’utilisation du pass Culture : analyse de la première cohorte de « sortant », mai 2023. 40 Société pass Culture, Pratiques culturelles initiales et réservations sur le pass Culture : quels écarts et pour quelles raisons ?, 4ème trimestre 2023.
 
 <!-- p. 55 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 UN IMPACT LIMITÉ ET DIFFICILEMENT MESURABLE SUR LA DIVERSIFICATION DES PRATIQUES CULTURELLES
 
@@ -1061,7 +998,6 @@ Néanmoins, le croisement et l’exploitation des données de la société pass 
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 - Les revenus disponibles : le sondage CSA indique que l’utilisation du pass Culture pour financer les loisirs est nettement plus élevée chez les étudiants et les jeunes issus de milieux favorisés ; 36 % des jeunes dont le parent de référence est diplômé de l’enseignement supérieur, contre 22 % de ceux dont ce parent n’a aucun diplôme ;
 
@@ -1074,7 +1010,6 @@ Population : utilisateurs de 18 ans ayant reçu 300 € lors d’une création d
 [^42]: 42 Pour chaque code postal a été calculé la moyenne du revenu communal à partir des revenus médians par Îlots regroupés pour l’Information statistique (IRIS), la maille de base de la diffusion infra communale standard utilisée par l’Insee, et ce revenu moyen a été associé à chaque utilisateur, pour avoir une idée approximative de son revenu moyen.
 
 <!-- p. 57 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 UN IMPACT LIMITÉ ET DIFFICILEMENT MESURABLE SUR LA DIVERSIFICATION DES PRATIQUES CULTURELLES
 
@@ -1090,12 +1025,9 @@ En moyenne, les montants dépensés sont relativement proches, mais le score moy
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
-
-###### Tableau n° 7 : niveaux de consommation du pass Culture dans un échantillon de dix villes
 
 <!-- tableau id=p058-t210 pages=58 -->
-Tableau n° 7 : niveaux de consommation du pass Culture dans un échantillon de dix villes
+- **Titre** : Tableau n° 7 : niveaux de consommation du pass Culture dans un échantillon de dix villes
 
 |  | Nombre d’habitants ayant entre 15 et 29 ans | Revenu moyen de la commune (en €) | Nombre de jeunes dans l’échantillon | Montant moyen dépensé (en €) | Score moyen de diversification |
 | --- | --- | --- | --- | --- | --- |
@@ -1109,9 +1041,9 @@ Tableau n° 7 : niveaux de consommation du pass Culture dans un échantillon de 
 | Lyon | 138 882 | 25 344 | 10 191 | 281,40 | 14.90 |
 | Saint-Denis | 24 873 | 16 371 | 1 220 | 279,21 | 13.97 |
 | Sarcelles | 14 118 | 16 648 | 1 032 | 278,20 | 12.90 |
-<!-- /tableau -->
 
-Source : Insee pour nombre d’habitants et revenu moyen, SAS pass Culture retraité par la Cour des comptes pour le nombre de jeunes dans l’échantillon, le montant moyen dépensé et le score moyen de diversification.
+- **Source** : Insee pour nombre d’habitants et revenu moyen, SAS pass Culture retraité par la Cour des comptes pour le nombre de jeunes dans l’échantillon, le montant moyen dépensé et le score moyen de diversification.
+<!-- /tableau -->
 
 ## III - Un impact très limité des dispositifs de recommandation sur la diversification des pratiques culturelles
 
@@ -1120,7 +1052,6 @@ Afin de se distinguer d’un simple « chèque culture », le pass Culture propo
 Pour autant, cette stratégie de la société pass Culture semble avoir eu jusque-là plutôt pour effet de renforcer des pratiques déjà bien ancrées dans l’univers culturel général des jeunes que de les inciter à s’engager dans d’autres pratiques plus éloignées.
 
 <!-- p. 59 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 UN IMPACT LIMITÉ ET DIFFICILEMENT MESURABLE SUR LA DIVERSIFICATION DES PRATIQUES CULTURELLES
 
@@ -1140,7 +1071,6 @@ Dans la mesure où dans sa configuration actuelle, la recommandation algorithmiq
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 Les grandes priorités de la politique éditoriale du pass Culture ne sont actuellement pas formalisées dans un document cadre qui pourrait également rappeler les grands principes déontologiques applicables45. Les équipes de la société réalisent en complète autonomie leur travail d’éditorialisation manuelle des offres qu’elles souhaitent mettre en avant sur l’application. De même, les acteurs culturels offreurs doivent approuver une « charte de qualité », qui ne concerne toutefois pas la politique éditoriale.
 
@@ -1155,24 +1085,21 @@ En moyenne depuis 2021, 88,6 % des réservations s’effectuent à partir du mot
 [^45]: 45 Les conditions générales d’utilisation pour les utilisateurs professionnels se contentent de mentionner (art. 2.3.1.) : « L’Offreur s’engage à ce que les [Offres] individuelles et les Offres collectives qu’il publie sur l’Application soient adaptées aux publics qu’elles visent ». 46 Chaque partenaire culturel possède une page spécifique dans l’application, appelée page partenaire ou page lieu. Cette page présente un descriptif du partenaire offreur ainsi que les offres les plus populaires de celui-ci. La société pass Culture a amélioré la visibilité de ces pages en créant des listes d’offres de partenaires sur la page d’accueil et le moteur de recherche.
 
 <!-- p. 61 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 UN IMPACT LIMITÉ ET DIFFICILEMENT MESURABLE SUR LA DIVERSIFICATION DES PRATIQUES CULTURELLES
 
 61
 
-###### Tableau n° 8 : évolution des volumes d’offres réservées selon les canaux de réservation
-
 <!-- tableau id=p061-t206 pages=61 -->
-Tableau n° 8 : évolution des volumes d’offres réservées selon les canaux de réservation
+- **Titre** : Tableau n° 8 : évolution des volumes d’offres réservées selon les canaux de réservation
 
 | Canaux de réservation | Septembre 2022 | Mars 2023 | Juin 2024 |
 | --- | --- | --- | --- |
 | Moteur de recherche | 93,4 % | 83,6 % | 78,5 % |
 | › Page d'accueil | 3,8 % | 10,2 % | 7,9 % |
-<!-- /tableau -->
 
-Source : SAS pass Culture, La diversification des pratiques culturelles sur le pass Culture, avril 2023 et tableaux de bord « Metabase » Lecture : en septembre 2022, 93,4 % des offres étaient réservées à partir du moteur de recherche.
+- **Source** : SAS pass Culture, La diversification des pratiques culturelles sur le pass Culture, avril 2023 et tableaux de bord « Metabase » Lecture : en septembre 2022, 93,4 % des offres étaient réservées à partir du moteur de recherche.
+<!-- /tableau -->
 
 Ces parcours au sein de l’application varient selon l’âge. Ainsi, entre septembre et novembre 2023, les réservations des jeunes de 15 ans provenaient à 47 % du moteur de recherche (contre 86 % pour les jeunes de 18 ans) et à 34 % des pages d’accueil (contre 6 % pour les 18 ans).
 
@@ -1184,7 +1111,6 @@ Champ : ensemble des utilisateurs depuis la généralisation. Source : données 
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 La question se pose dès lors de savoir si, pour les réservations découvertes par le biais des outils éditoriaux, un effet substantiel sur la diversité des biens consommés peut être observé. Les résultats sont ici plus probants, quelle que soit la composante de la diversité considérée. Ainsi, la réservation d’une offre découverte sur la page d’accueil concernera dans 30 % des cas un bien d’une catégorie que l’utilisateur n’a jamais réservé auparavant. Par comparaison, la fonctionnalité de recherche ne permet une diversification équivalente que dans 10 % des cas.
 
@@ -1195,7 +1121,6 @@ Champ : ensemble des utilisateurs depuis la généralisation. Sources : données
 Ces analyses convergent avec les indicateurs suivis par la société pass Culture pour mesurer le score de diversification obtenu en fonction de la modalité d’accès à l’offre. Ainsi, le score de diversification moyen d’une offre réservée via l’une des pages d’accueil est deux fois plus élevé (+ 2 points) que celui mesuré pour une offre réservée à partir du moteur de recherche (+ 1 point).
 
 <!-- p. 63 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 UN IMPACT LIMITÉ ET DIFFICILEMENT MESURABLE SUR LA DIVERSIFICATION DES PRATIQUES CULTURELLES
 
@@ -1211,7 +1136,6 @@ Les fonctionnalités de recommandations éditoriales apparaissent ainsi efficace
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 #### C - Un effet d’intensification des pratiques culturelles des jeunes difficile à mesurer sur la durée
 
@@ -1226,7 +1150,6 @@ Cette analyse confirme ainsi que le pass Culture a tendance à renforcer des pra
 Le sondage commandé par la Cour et l’IGAC a montré que la répartition des offres réservées dans le pass Culture reflétait les pratiques culturelles les plus répandues chez les jeunes (cf. point I.II. supra). Plus de la moitié (53 %) des jeunes interrogés a néanmoins déclaré avoir découvert de nouvelles pratiques culturelles grâce au pass Culture, et dans une proportion moindre (42 %), de nouveaux lieux culturels. Une proportion de 42 % des utilisateurs a utilisé le pass Culture pour exercer une activité culturelle qu’ils pratiquaient déjà.
 
 <!-- p. 65 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 UN IMPACT LIMITÉ ET DIFFICILEMENT MESURABLE SUR LA DIVERSIFICATION DES PRATIQUES CULTURELLES
 
@@ -1246,7 +1169,6 @@ En outre, cet effet d’intensification des pratiques établies apparaît relati
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 Dès lors, et en l’absence de suivi de cohorte des bénéficiaires sortis du dispositif, se pose la question du caractère durable de cette intensification des pratiques permise par le pass Culture, d’autant que 78 % des jeunes interrogés indiquent ne plus utiliser l’application, une fois les crédits consommés.
 
@@ -1261,7 +1183,6 @@ Parmi les outils de prescription mis à la disposition des utilisateurs, la soci
 Dans la même logique de recommandation par les pairs, la société pass Culture a récemment accompagné la création de clubs d’utilisateurs dans quatre secteurs (livres, musique, cinéma et spectacle vivant), afin d’encourager les jeunes à partager leurs recommandations, par exemple sous la forme de vidéos. Ces contenus sont accessibles sur l’application, mais également sur les comptes réseaux sociaux du pass Culture. De façon générale, la stratégie éditoriale de la société sur les réseaux sociaux consiste, au-delà de la promotion du dispositif, à positionner le pass Culture comme un média destiné aux jeunes.
 
 <!-- p. 67 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 UN IMPACT LIMITÉ ET DIFFICILEMENT MESURABLE SUR LA DIVERSIFICATION DES PRATIQUES CULTURELLES
 
@@ -1279,7 +1200,6 @@ Parce qu’elle fait jouer un rôle prépondérant aux enseignants, la partie co
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 #### A - Une part collective qui mobilise les établissements scolaires
 
@@ -1294,16 +1214,13 @@ Selon les données d’ADAGE, au cours de l’année scolaire 2021-2022, le nomb
 [^48]: 48 Décret n° 2021-1453 du 6 novembre 2021 sur l’extension du pass Culture ; arrêté d’application du 6 novembre 2021. 49 Établissements relevant des ministères de l’éducation nationale, de la mer, de l’agriculture et des armées.
 
 <!-- p. 69 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 UN IMPACT LIMITÉ ET DIFFICILEMENT MESURABLE SUR LA DIVERSIFICATION DES PRATIQUES CULTURELLES
 
 69
 
-###### Tableau n° 9 : données clés du déploiement de la part collective du pass Culture
-
 <!-- tableau id=p069-t210 pages=69 -->
-Tableau n° 9 :  données clés du déploiement de la part collective du pass Culture
+- **Titre** : Tableau n° 9 :  données clés du déploiement de la part collective du pass Culture
 
 | Tous ministères confondus | Nombre d’élèves ayant | % d’élèves par rapport au nombre | Nombre d’établissements ayant pré-réservé au moins une offre | Part d’établissements par |
 | --- | --- | --- | --- | --- |
@@ -1313,9 +1230,9 @@ Tableau n° 9 :  données clés du déploiement de la part collective du pass Cu
 | 2023-24 |  |  |  | lycées |
 |  | une offre | à la Terminale |  |  |
 | Total | 4 189 236 | 72 % | 10 820 | 93 % |
-<!-- /tableau -->
 
-Source : ADAGE
+- **Source** : ADAGE
+<!-- /tableau -->
 
 Le présent rapport n’a pas pour objet d’évaluer la part collective du pass Culture ; au demeurant, les parts individuelles et collectives du pass Culture fonctionnent de façon autonome l’une de l’autre. Cependant, ces deux programmes ne sont pas sans interactions. En effet, le lancement de la part collective début 2022 s’est parallèlement traduit, en pratique, par une évolution à la hausse du taux d’inscription de la part individuelles des jeunes de 15 à 17 ans, en raison de l’engagement des professeurs et des équipes pédagogiques. Le rôle de prescription, d’accompagnement voire de recommandation des enseignants peut jouer un rôle positif dans l’appropriation du dispositif par les plus jeunes bénéficiaires. Dans sa réponse aux observations de la Cour, le ministère de la culture indique que les territoires présentant les taux de couverture les plus élevés pour la part individuelle coïncident avec ceux dont plus de 80 % d’élèves ont bénéficié de la part collective.
 
@@ -1327,7 +1244,6 @@ La principale différence réside dans le travail de médiation réalisé par le
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 ###### Graphique n° 12 : domaines artistiques ayant l’objet de réservations en 2023-24 sur la part collective
 
@@ -1336,7 +1252,6 @@ Source : DGESCO
 À ce stade, les deux volets du pass Culture – part individuelle et part collective – fonctionnent en silo, tant du point de vue des outils que des processus d’engagement et de sélection des offres. Un travail a été engagé sur ce sujet par le ministère en charge de l’éducation nationale, notamment pour déterminer, au moyen de l’identifiant national élève, étudiant ou apprenti unique (INE) dans quelle mesure les expériences vécues grâce à la part collective influencent les comportements d’usage de la part individuelle. Dans sa réponse aux observations de la Cour, la société pass Culture a indiqué que des travaux étaient en cours avec le ministère de l’éducation nationale afin de suivre le parcours complet des jeunes bénéficiaires, à la fois dans la part individuelle et dans la part collective. Il serait, en effet, opportun de rapprocher les deux logiques, aujourd’hui étanches, dans le sens d’un parcours intégré des jeunes élèves.
 
 <!-- p. 71 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 UN IMPACT LIMITÉ ET DIFFICILEMENT MESURABLE SUR LA DIVERSIFICATION DES PRATIQUES CULTURELLES
 
@@ -1355,7 +1270,6 @@ La Cour formule la recommandation suivante :
 \1. Dans les secteurs éloignés des pratiques habituelles des utilisateurs (spectacle vivant, musées, etc.), développer avec les acteurs culturels des offres comportant un volet médiation et les mettre en avant dans l’application grâce aux dispositifs de recommandation  (société pass Culture, ministère de la culture, 2025).
 
 <!-- p. 73 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 # Chapitre III
 
@@ -1371,7 +1285,6 @@ La dépense budgétaire pour la part individuelle du pass Culture s’établissa
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 Ces montants représentent 25% des crédits du programme 361, ce qui n’est pas sans poser des difficultés de soutenabilité50.
 
@@ -1386,7 +1299,6 @@ En outre, le ministère de l’éducation nationale et de la jeunesse avait port
 [^50]: 50 La note d’analyse de l’exécution budgétaire 2023 de la mission « Culture » indique qu’en 2023, les aléas de gestion de ce dispositif d’intervention ont nécessité un dégel anticipé en novembre, un dégel en décembre et une ouverture de crédits en fin de gestion pour un montant total de 65,7 M€ en CP. 51 L’offre moyenne dont les jeunes ont bénéficié en 2021/2022 s’établissait à 13,21€, s’est élevée à 17,61 € en 2022/2023. Il faut rappeler que la part collective a été étendue aux élèves de 6ème et de 5ème à la rentrée scolaire de 2023 (chiffres direction du budget, juin 2024).
 
 <!-- p. 75 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 UN DISPOSITIF DE GUICHET PEU MAÎTRISÉ ET À RECADRER
 
@@ -1402,36 +1314,31 @@ Source : Cour des comptes, juin 2024
 
 Le tableau ci-après retrace les montants des enveloppes inscrits dans les lois de finances initiales (LFI) et les exécutions constatées. Celles-ci sont systématiquement supérieures aux dotations initiales.
 
-###### Tableau n° 10 : dotations budgétaires du ministère de la culture pour la part individuelle du pass Culture entre 2020 et 2024 (en M€)
-
 <!-- tableau id=p075-t589 pages=75 -->
-Tableau n° 10 : dotations budgétaires du ministère de la culture pour la part individuelle du pass Culture entre 2020 et 2024 (en M€)
+- **Titre** : Tableau n° 10 : dotations budgétaires du ministère de la culture pour la part individuelle du pass Culture entre 2020 et 2024 (en M€)
 
 | 2020 › LFI | 2020 › EXEC | 2021 › LFI | 2021 › EXEC | 2022 › LFI | 2022 › EXEC | 2023 › LFI | 2023 › EXEC | 2024 › LFI | 2024 › Prévision exécution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 24,7 | 39 | 59 | 93,7 | 199 | 199,6 | 209,5 | 240,1 | 210,5 | 244,4 |
-<!-- /tableau -->
 
-Source : direction du budget, mai 2024
+- **Source** : direction du budget, mai 2024
+<!-- /tableau -->
 
 La dotation initiale en 2024 s’est élevée à 210,5 M€, inférieure de 30 M€ au montant constaté l’année précédente, ce qui n’est pas cohérent et pose un problème de sincérité budgétaire. En effet, les prévisions sont réalisées selon plusieurs variables : la quantité de bénéficiaires inscrits, le taux de transformation52, et enfin, le panier moyen qui correspond au montant dépensé par les utilisateurs. Les hypothèses retenues pour 2024 auraient dû conduire à une augmentation de l’enveloppe dès la loi de finances initiale, puisque le nombre de bénéficiaires inscrits était estimé à 749 000 (+ 3,4 % par rapport à 2023) sur une génération de 870 000 jeunes, plus nombreuse qu’en 2023 (850 000). De plus, la société pass Culture prévoit une amélioration continue du recrutement de bénéficiaires grâce aux campagnes de communication, à la mise en place de partenariats et à l’impact de la part collective sur la notoriété du dispositif. De plus, la dépense moyenne des bénéficiaires de 18 ans dotés de 300 € sur l’ensemble du cycle de vie du dispositif était estimée à 267 € en mai 2024.
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
-
-###### Tableau n° 11 : le taux d’inscription des jeunes de 18 ans au pass Culture en 2023-2024
 
 <!-- tableau id=p076-t379 pages=76 -->
-Tableau n° 11 :  le taux d’inscription des jeunes de 18 ans au pass Culture en 2023-2024
+- **Titre** : Tableau n° 11 :  le taux d’inscription des jeunes de 18 ans au pass Culture en 2023-2024
 
 | Année | Nombre d’inscrits | Potentiel total | Pourcentage d’inscription |
 | --- | --- | --- | --- |
 | 2023 | 724 155 | 851 148 | 85,1 % |
 | 2024 | 749 016 | 870 247 | 86,1 % |
-<!-- /tableau -->
 
-Source : direction du budget, mai 2024
+- **Source** : direction du budget, mai 2024
+<!-- /tableau -->
 
 Pour l’exercice 2024, l’impasse est estimée à 25 M€ par le ministère de la culture, selon des projections ayant vocation à être affinées en fin d’exercice. La couverture de cette impasse en gestion nécessitera d’opérer des redéploiements internes au programme ou de dégel de la réserve de précaution (qui correspond en 2024 à 38 M€).
 
@@ -1440,7 +1347,6 @@ Or, la société pass Culture n’est pas dotée de fonds de roulement (le résu
 [^52]: 52 Le fait pour un bénéficiaire d’utiliser une partie de son crédit sur un mois donné. Ce taux correspond à la part des utilisateurs d’une même cohorte (inscrits le même mois) qui font une dépense sur un mois donné.
 
 <!-- p. 77 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 UN DISPOSITIF DE GUICHET PEU MAÎTRISÉ ET À RECADRER
 
@@ -1466,7 +1372,6 @@ Cette solution a déjà été appliquée en Allemagne et en Italie. Au regard de
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 - le ciblage des bénéficiaires selon des critères sociaux (jeunes boursiers) ou géographiques (quartiers de la politique de la ville, etc.).
 
@@ -1485,7 +1390,6 @@ La Cour a examiné en 2023 la mise en place du pass Culture dans l’urgence et 
 [^53]: 53 Cf. Observations définitives, Cour des comptes, Le pass Culture, création et mise en œuvre, 2023.
 
 <!-- p. 79 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 UN DISPOSITIF DE GUICHET PEU MAÎTRISÉ ET À RECADRER
 
@@ -1507,12 +1411,9 @@ Enfin, les coûts agrégés de fonctionnement, en pourcentage des dépenses tota
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
-
-###### Tableau n° 12 : évolution des produits et des charges de la société pass Culture (M€)
 
 <!-- tableau id=p080-t259 pages=80 -->
-Tableau n° 12 :  évolution des produits et des charges de la société pass Culture (M€)
+- **Titre** : Tableau n° 12 :  évolution des produits et des charges de la société pass Culture (M€)
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- |
@@ -1529,16 +1430,15 @@ Tableau n° 12 :  évolution des produits et des charges de la société pass Cu
 | dont masse salariale | 0,34 | 2,32 | 4,89 | 7,77 | 11,28 |
 | Sous-total des charges de fonctionnement (dont amortissements et charges exceptionnelles) | 0,63 | 12,00 | 22,54 | 31,62 | 31,10 |
 | Taux de structure (fonctionnement et invest. /intervention) (%) | 29 % | 55 % | 17 % | 12 % | 8 % |
-<!-- /tableau -->
 
-Sources : SAS pass Culture, retraitement Cour des comptes
+- **Source** : SAS pass Culture, retraitement Cour des comptes
+<!-- /tableau -->
 
 ##### 2 - Une forte croissance des emplois à endiguer
 
 La société pass Culture a constitué plusieurs pôles d’expertise, afin de déployer ses missions et le développement de l’application. Les profils recrutés sont, pour la plupart, très qualifiés, pourvus de compétences rares dans certaines directions (pôles engineering ou data par exemple), et partageant une même culture collective : fin 2022, la moyenne d’âge était de 32 ans et 62 % étaient des femmes.
 
 <!-- p. 81 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 UN DISPOSITIF DE GUICHET PEU MAÎTRISÉ ET À RECADRER
 
@@ -1558,7 +1458,6 @@ Plus de 170 salariés ont été recrutés en quatre ans. La masse salariale atte
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 La société pass Culture justifie cette évolution par l’internalisation de certaines compétences et l’intégration de prestations extérieures (dont les développeurs informatiques) et l’extension progressive des missions et des activités de la société. À la fin de l’année 2024, l’objectif en matière d’effectif pourrait avoisiner 186 ETP et 6 apprentis (représentant un coût supérieur à 14 M€). Les évolutions des années suivantes dépendront des projets et de la validation des besoins.
 
@@ -1577,7 +1476,6 @@ Alors même que la gestion du pass Culture a été confiée depuis juillet 2019 
 [^56]: 56 Une convention de gestion entre la société pass Culture et le ministère a été signée le 20 septembre 2021 dans la foulée de la généralisation de la part individuelle du dispositif.
 
 <!-- p. 83 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 UN DISPOSITIF DE GUICHET PEU MAÎTRISÉ ET À RECADRER
 
@@ -1591,10 +1489,8 @@ Ce contrat définit trois axes stratégiques pour le pass Culture et la structur
 
 -construire une équipe ambitieuse et compétente et une société solide et responsable.
 
-###### Tableau n° 13 : indicateurs du COP 2023-2025 relatifs aux axes n°1 et 2
-
 <!-- tableau id=p083-t300 pages=83 -->
-Tableau n° 13 : indicateurs du COP 2023-2025 relatifs aux axes n°1 et 2
+- **Titre** : Tableau n° 13 : indicateurs du COP 2023-2025 relatifs aux axes n°1 et 2
 
 | Axes | Indicateurs | réalisé 2022 | cible 2023 | réalisé à fin 2023 | cible 2024 | réalisé mai 2024 | cible 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1605,9 +1501,9 @@ Tableau n° 13 : indicateurs du COP 2023-2025 relatifs aux axes n°1 et 2
 | 1 | Indicateur n°5 : montant moyen dépensé par les jeunes (+ 18 ans) | * | 220 € | 254 € | 230 € | 254 € | 240 € |
 | 1 | Indicateur n°6 : diversification des pratiques culturelles des jeunes (pass +18) | 9 | 10 | 12 | 11 | / | 12 |
 | 2 | Indicateur n°7 : taux d'activation des partenaires culturels | 70% | 73% | 85% | 76% | 85% | 78% |
-<!-- /tableau -->
 
-Source : SAS pass Culture, juin 2024
+- **Source** : SAS pass Culture, juin 2024
+<!-- /tableau -->
 
 Hormis l’indicateur relatif à la progression du score de diversification, tous les indicateurs retenus sont de nature quantitative, et encore très focalisés sur la phase de déploiement du dispositif près de trois ans après sa généralisation.
 
@@ -1615,7 +1511,6 @@ En outre, au regard du rythme de déploiement rapide du dispositif, les indicate
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 Au-delà de ces indicateurs quantitatifs, il conviendrait d’ajouter quelques indicateurs de nature plus qualitative, permettant par exemple de suivre le nombre d’offres gratuites ou comprenant un volet de médiation, le nombre de partenariats noués par la société pass Culture avec des acteurs de l’insertion et du champ socio-éducatif.
 
@@ -1630,7 +1525,6 @@ La gouvernance actuelle, caractérisée par un rôle prépondérant du présiden
 Après une phase de montée en puissance, la société pass Culture doit désormais être mieux encadrée et pilotée par sa tutelle. À cette fin, la Cour avait recommandé, dans son rapport de 2023 précité, d’inscrire la société pass Culture dans la liste des opérateurs de l’État. La qualification de la
 
 <!-- p. 85 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 UN DISPOSITIF DE GUICHET PEU MAÎTRISÉ ET À RECADRER
 
@@ -1658,7 +1552,6 @@ Le ministère de la culture a pleinement vocation à mettre en place, suivre et 
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 ##### 1 - Des données devant être mises à la disposition du ministère de la culture, sécurisées et préservées
 
@@ -1675,7 +1568,6 @@ Les systèmes d’information de la société doivent pouvoir exporter plus faci
 D’une manière générale, il est impératif que la société pass Culture comme le ministère s’assurent que les données collectées sur les jeunes soient intégralement protégées et gardées confidentielles. Elles ne sauraient faire l’objet d’un partage ou d’une marchandisation auprès de quelque plateforme privée que ce soit. Il en va de la souveraineté et de la sécurité de données personnelles qui concernent des générations entières de jeunes.
 
 <!-- p. 87 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 UN DISPOSITIF DE GUICHET PEU MAÎTRISÉ ET À RECADRER
 
@@ -1695,7 +1587,6 @@ Ces équipes territorialisées travaillent en lien étroit avec les DRAC et sont
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 Si les relations de travail entre les équipes des DRAC et celles du pass Culture ne soulèvent pas de difficulté particulière sur le plan opérationnel, la coexistence de ces deux équipes pose la question de l’unicité et la cohérence de la politique culturelle de l’État à l’échelle du territoire régional, notamment vis-à-vis des collectivités territoriales :
 
@@ -1708,7 +1599,6 @@ En outre, les équipes des DRAC, au-delà des indicateurs très généraux figur
 Aussi, dans la mesure où le pass Culture apparaît comme un outil au service des politiques du ministère de la culture, les équipes territoriales de la société devraient être placées sous l’autorité fonctionnelle du directeur régional des affaires culturelles, représentant du ministère en région. Cette clarification de leur positionnement permettrait de renforcer la cohérence de l’action du ministère dans les territoires. Cette autorité fonctionnelle devrait être confortée par la mise à disposition des DRAC, par un accès direct, de l’ensemble des données relatives au déploiement du pass Culture sur leur territoire, qu’il s’agisse des acteurs culturels inscrits ou des montants de remboursement versés.
 
 <!-- p. 89 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 UN DISPOSITIF DE GUICHET PEU MAÎTRISÉ ET À RECADRER
 
@@ -1728,7 +1618,6 @@ Cependant, des disparités territoriales importantes existent dans ces régions.
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -1747,19 +1636,15 @@ La Cour adresse au ministère de la culture, au ministère du budget et des comp
 \5. mettre en place un partage avec le ministère de la culture de l’ensemble des données d’utilisation récoltées par la société  (société pass Culture, ministère de la culture, 2025).
 
 <!-- p. 91 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 # Liste des abréviations
 
 ASE .............. Aide sociale à l’enfance API ............... Application programming interface CBCM .......... Contrôleur budgétaire et comptable ministériel COP .............. Contrat d'objectifs et de performance CSA .............. Consumer, science & analytics DEPP ............ Direction de l'évaluation, de la prospective et de la performance DEPS ............ Département des études, de la prospective, des statistiques et de la documentation DRAC .......... Direction régionale des affaires culturelles EAC .............. Éducation artistique et culturelle ETP .............. Équivalent temps plein IGAC ............ Inspection générale des affaires culturelles INE ............... Identifiant national élève, étudiant ou apprenti unique LFI................ Lois de finances initiales MLDS .......... Missions académiques de lutte contre le décrochage scolaire NEET ........... « Not in Employment, Education or Training » en anglais, soit ni en emploi, ni en études, ni en formation PPG .............. Politiques prioritaires du Gouvernement QPV .............. Quartier prioritaire de la politique de la ville RGS .............. Référentiel Général de Sécurité SAS .............. Société par actions simplifiée UNIJ ............. Union nationale de l’information jeunesse
 
 <!-- p. 93 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
-
-# Annexes
 
 <!-- tableau id=p093-t268 pages=93 -->
-Annexes
+- **Titre** : Annexes
 
 | Annexe n° 1 : | le déploiement du pass Culture dans les territoires d’outre-mer .............................................94 |
 | --- | --- |
@@ -1771,7 +1656,6 @@ Annexes
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 ### Annexe n° 1 : le déploiement du pass Culture dans les territoires d’outre-mer
 
@@ -1781,10 +1665,8 @@ Depuis 2022, des campagnes de communication spécifiques ont été menées chaqu
 
 Source : SAS pass Culture
 
-###### Tableau n° 14 : taux de couverture par âge dans les territoires d’outre-mer (juin 2024)
-
 <!-- tableau id=p094-t587 pages=94 -->
-Tableau n° 14 :  taux de couverture par âge dans les territoires d’outre-mer (juin 2024)
+- **Titre** : Tableau n° 14 :  taux de couverture par âge dans les territoires d’outre-mer (juin 2024)
 
 |  | 15-17 ans | 18 ans et plus |
 | --- | --- | --- |
@@ -1792,12 +1674,11 @@ Tableau n° 14 :  taux de couverture par âge dans les territoires d’outre-mer
 | › Guyane | 34 % | 42 % |
 | › La Martinique | 69 % | 93 % |
 | › La Réunion | 52 % | 84 % |
+
+- **Source** : SAS pass Culture, tableaux de bord « Metabase »
 <!-- /tableau -->
 
-Source : SAS pass Culture, tableaux de bord « Metabase »
-
 <!-- p. 95 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 ANNEXES
 
@@ -1807,14 +1688,11 @@ Compte tenu du faible taux d’inscription constaté (7%) en octobre 2023 des je
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 ### Annexe n° 2 : les dix offres les plus réservées sur le pass Culture depuis son lancement (juin 2024)
 
-###### Tableau n° 15 : nombre de réservations des dix offres les plus réservées sur le pass Culture depuis son lancement (juin 2024)
-
 <!-- tableau id=p096-t263 pages=96 -->
-Tableau n° 15 :  nombre de réservations des dix offres les plus réservées sur le pass Culture depuis son lancement (juin 2024)
+- **Titre** : Tableau n° 15 :  nombre de réservations des dix offres les plus réservées sur le pass Culture depuis son lancement (juin 2024)
 
 |  |  |  |
 | --- | --- | --- |
@@ -1828,12 +1706,11 @@ Tableau n° 15 :  nombre de réservations des dix offres les plus réservées su
 | CinéCarte 1 Place Cinémas Pathé |  | 151 224 |
 | Carte CGR pass Culture 5 places |  | 131 719 |
 | CANAL+ : 3 mois d'abonnement à l'offre -26 ans |  | 126 377 |
+
+- **Source** : SAS pass Culture, tableaux de bord « Métabase »
 <!-- /tableau -->
 
-Source : SAS pass Culture, tableaux de bord « Métabase »
-
 <!-- p. 97 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 ANNEXES
 
@@ -1843,10 +1720,8 @@ ANNEXES
 
 Les tableaux ci-après indiquent le volume d’affaires généré par le pass Culture, global et dans trois secteurs particuliers : livre, cinéma et spectacle vivant.
 
-###### Tableau n° 16 : volumes d’affaires, contributions et remboursements nets des offreurs (2021)
-
 <!-- tableau id=p097-t322 pages=97 -->
-Tableau n° 16 :  volumes d’affaires, contributions et remboursements nets des offreurs (2021)
+- **Titre** : Tableau n° 16 :  volumes d’affaires, contributions et remboursements nets des offreurs (2021)
 
 | 2021 | Volume d’affaires global tous offreurs | Contributions totales | Remboursements nets |
 | --- | --- | --- | --- |
@@ -1854,14 +1729,12 @@ Tableau n° 16 :  volumes d’affaires, contributions et remboursements nets des
 | › Dont secteur livres | 55 856 159,43 € | 1 734 131,85 € | 54 122 027,58 € |
 | › Dont secteur cinéma | 17 836 904,27 € | 2 132 320,22 € | 15 704 584,05 € |
 | › Dont spectacle vivant (spectacle et musique live) | 2 861 443,80 € | 65 227,86 € | 2 796 215,94 € |
+
+- **Source** : SAS et retraitement Cour, juin 2024
 <!-- /tableau -->
 
-Source : SAS et retraitement Cour, juin 2024
-
-###### Tableau n° 17 : volumes d’affaires, contributions et remboursements nets des offreurs (2022)
-
 <!-- tableau id=p097-t472 pages=97 -->
-Tableau n° 17 : volumes d’affaires, contributions et remboursements nets des offreurs (2022)
+- **Titre** : Tableau n° 17 : volumes d’affaires, contributions et remboursements nets des offreurs (2022)
 
 | 2022 | Volume d’affaires global tous offreurs | Contributions totales | Remboursements nets |
 | --- | --- | --- | --- |
@@ -1869,20 +1742,17 @@ Tableau n° 17 : volumes d’affaires, contributions et remboursements nets des 
 | › Dont secteur livres | 92 215 379,63 € | 3 314 363,69 € | 88 901 015,94 € |
 | ›› Dont secteur cinéma | 34 540 708,93 € | 3 582 906,63 € | 30 957 802,30 € |
 | › Dont spectacle vivant (spectacle & musique live)58 | 20 658 456,21 € | 1 135 512,39 € | 19 522 943,82 € |
-<!-- /tableau -->
 
-Source : SAS et retraitement Cour, juin 2024
+- **Source** : SAS et retraitement Cour, juin 2024
+<!-- /tableau -->
 
 [^58]: 58 En 2022, le spectacle seul a bénéficié de 6 102 384,47€ de remboursements avec la part collective du pass Culture.
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
-
-###### Tableau n° 18 : volumes d’affaires, contributions et remboursements nets des offreurs (2023)
 
 <!-- tableau id=p098-t210 pages=98 -->
-Tableau n° 18 : volumes d’affaires, contributions et remboursements nets des offreurs (2023)
+- **Titre** : Tableau n° 18 : volumes d’affaires, contributions et remboursements nets des offreurs (2023)
 
 | 2023 | Volume d’affaires global tous offreurs | Contributions totales | Remboursements nets |
 | --- | --- | --- | --- |
@@ -1890,14 +1760,13 @@ Tableau n° 18 : volumes d’affaires, contributions et remboursements nets des 
 | › Dont secteur livres | 96 572 987,50 € | 3 506 940,89 € | 93 066 046,61 € |
 | ›› Dont secteur cinéma | 54 883 249,86 € | 5 534 943,10 € | 49 348 306,76 € |
 | › Dont spectacle vivant (spectacle & musique live59 | 30 899 643,22 € | 1 363 478,12 € | 29 536 165,10 € |
-<!-- /tableau -->
 
-Source : SAS et retraitement Cour, juin 2024
+- **Source** : SAS et retraitement Cour, juin 2024
+<!-- /tableau -->
 
 [^59]: 59 En 2023, le spectacle seul a bénéficié de 22 459 037,11€ de remboursements avec la part collective du pass Culture
 
 <!-- p. 99 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 ANNEXES
 
@@ -1913,7 +1782,6 @@ Pour parvenir à proposer un raisonnement contrefactuel robuste, plutôt que d�
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 Cette méthode présente cependant elle aussi un risque de biais de sélection : le fait de dépenser plus rapidement ses crédits pourrait être lié à un intérêt plus grand pour la culture. Serait ainsi mesurée non pas tant l’effet de la dépense des crédits, mais plutôt une disposition générale à la culture des individus qui se traduirait une dépense rapide de leur crédit. Une façon de se prémunir de ce biais est de tester l’effet d’avoir dépensé ses crédits sur une pratique culturelle pour laquelle il est établi que le pass Culture n’a pas d’impact, par exemple la visite d’un musée. En effet, les jeunes n’utilisent quasiment jamais leur pass Culture pour aller au musée, du fait de la gratuité pour cette tranche d’âge. Par ailleurs, la pratique des visites muséales étant très liée aux dispositions culturelles générales, la mesure d’un effet sur cette pratique révèlera un biais de sélection lié au capital culturel.
 
@@ -1922,16 +1790,13 @@ La comparaison entre un groupe d’utilisateurs ayant dépensé une large partie
 Dans le cadre du sondage commandé par la Cour à l’institut CSA, les jeunes étaient interrogés sur la prévalence simple (au moins une fois au cours des douze derniers mois) de quatre pratiques culturelles : le fait d’avoir lu un livre, d’être allé au cinéma, d’être allé voir un concert ou un spectacle, d’être allé au musée. Il n’est donc pas possible de distinguer les utilisateurs y allant rarement de ceux y allant souvent, ce qui ne permettra donc pas de conclure sur un éventuel effet du pass sur le volume des consommations. Cette méthode mesure simplement si un jeune a une pratique ou non, quelle que soit la fréquence.
 
 <!-- p. 101 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 ANNEXES
 
 101
 
-###### Tableau n° 19 : modélisation de la probabilité d’avoir lu un livre, d’être allé au cinéma, d’être allé à un spectacle ou un concert, ainsi que d’être allé au musée, au cours des douze mois
-
 <!-- tableau id=p101-t222 pages=101 -->
-Tableau n° 19 : modélisation de la probabilité d’avoir lu un livre, d’être allé au cinéma, d’être allé à un spectacle ou un concert, ainsi que d’être allé au musée, au cours des douze mois
+- **Titre** : Tableau n° 19 : modélisation de la probabilité d’avoir lu un livre, d’être allé au cinéma, d’être allé à un spectacle ou un concert, ainsi que d’être allé au musée, au cours des douze mois
 
 | Montant du pass dépensé : | Probabilité d’avoir réalisé l’une des pratiques suivantes au cours des 12 mois : › Lecture › Beta | Probabilité d’avoir réalisé l’une des pratiques suivantes au cours des 12 mois : › Lecture › p-valeur | Probabilité d’avoir réalisé l’une des pratiques suivantes au cours des 12 mois : › Cinéma › Beta | Probabilité d’avoir réalisé l’une des pratiques suivantes au cours des 12 mois : › Cinéma › p-valeur | Probabilité d’avoir réalisé l’une des pratiques suivantes au cours des 12 mois : › Spectacle ou concert › Beta | Probabilité d’avoir réalisé l’une des pratiques suivantes au cours des 12 mois : › Spectacle ou concert › p-valeur | Probabilité d’avoir réalisé l’une des pratiques suivantes au cours des 12 mois : › Musée › Beta | Probabilité d’avoir réalisé l’une des pratiques suivantes au cours des 12 mois : › Musée › p-valeur |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1940,88 +1805,76 @@ Tableau n° 19 : modélisation de la probabilité d’avoir lu un livre, d’êt
 | › 50 € |  |  | — |  | — |  | — |  |
 | › 50 € à 20 0€ | 0,03 | 0,3 | 0,08 | <0,001 | 0,02 | 0,4 | 0,01 | 0,8 |
 | › 200 € et plus | 0,06 | 0,033 | 0,07 | <0,001 | 0,04 | 0,2 | -0,01 | 0,8 |
-<!-- /tableau -->
 
-Champ : Jeunes de 18 à 20 ans ayant débloqué leurs crédits pass Culture depuis moins de 24 mois. N = 2292. Données : Sondage Cour des comptes – IGAC 2024. Données pondérées. Légende : Les coefficients significatifs au seuil de 95 % sont indiqués en gras. Note de lecture : Il s’agit de quatre modèles de probabilités linéaires, estimant la probabilité d’avoir effectué la pratique référencée en colonne au cours des douze mois. Sont également pris en compte dans les modèles l’âge, le sexe, le statut professionnel, la taille de la commune de résidence et l’origine sociale. Les coefficients de ces variables ne sont pas affichés pour plus de lisibilité. Les coefficients bêta s’interprètent comme une variation de probabilité par rapport à la situation de référence, elle-même symbolisée par une barre horizontale et une absence de coefficient. Par exemple, le fait d’avoir dépensé 200 € ou plus de son pass, plutôt que 50 € ou moins, augmente la probabilité d’être allé au cinéma de 0,07 à situation sociodémographique égale.
+- **Champ** : Jeunes de 18 à 20 ans ayant débloqué leurs crédits pass Culture depuis moins de 24 mois. N = 2292. Données : Sondage Cour des comptes – IGAC 2024. Données pondérées. Légende : Les coefficients significatifs au seuil de 95 % sont indiqués en gras. Note de lecture : Il s’agit de quatre modèles de probabilités linéaires, estimant la probabilité d’avoir effectué la pratique référencée en colonne au cours des douze mois. Sont également pris en compte dans les modèles l’âge, le sexe, le statut professionnel, la taille de la commune de résidence et l’origine sociale. Les coefficients de ces variables ne sont pas affichés pour plus de lisibilité. Les coefficients bêta s’interprètent comme une variation de probabilité par rapport à la situation de référence, elle-même symbolisée par une barre horizontale et une absence de coefficient. Par exemple, le fait d’avoir dépensé 200 € ou plus de son pass, plutôt que 50 € ou moins, augmente la probabilité d’être allé au cinéma de 0,07 à situation sociodémographique égale.
+<!-- /tableau -->
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 ### Annexe n° 5 : résultats du sondage de l’Institut CSA commandé par la Cour et l’IGAC
 
 <!-- p. 103 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 ANNEXES
 
 103
 
 <!-- p. 105 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 ANNEXES
 
 105
 
 <!-- p. 107 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 ANNEXES
 
 107
 
 <!-- p. 109 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 ANNEXES
 
 109
 
 <!-- p. 111 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 ANNEXES
 
 111
 
 <!-- p. 113 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 ANNEXES
 
 113
 
 <!-- p. 115 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 ANNEXES
 
 115
 
 <!-- p. 117 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 ANNEXES
 
 117
 
 <!-- p. 119 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 ANNEXES
 
 119
 
 <!-- p. 121 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 ANNEXES
 
 121
 
 <!-- p. 123 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Premier bilan du pass Culture - décembre 2024 -->
 
 ANNEXES
 

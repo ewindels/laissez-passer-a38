@@ -219,10 +219,8 @@ crédits votés en loi de finances initiale (75,4 M€) étaient ainsi inférieu
 
 Pour autant, les dépenses exécutées sur le CAS Pensions au 31 décembre 2021 se sont avérées moins importantes que la contribution du programme 169 en 2021, ce qui montre la difficulté de la prévision sur ces dépenses de guichet.
 
-###### Tableau n° 1 : Situation du CAS Pension « Programme 169 » (M€)
-
 <!-- tableau id=p012-t362 pages=12 -->
-Tableau n° 1 : Situation du CAS Pension « Programme 169 » (M€)
+- **Titre** : Tableau n° 1 : Situation du CAS Pension « Programme 169 » (M€)
 
 | Solde cumulé du CAS Pensions en M€ au titre du P169 au | 31/12/2018 | 31/12/2019 | 31/12/2020 | 31/12/2021 |
 | --- | --- | --- | --- | --- |
@@ -342,10 +340,8 @@ Dans ce rapport gouvernemental, les dépenses de la mission Anciens combattants,
 
 Le programme 158 « Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la Seconde Guerre mondiale » a bénéficié de crédits LFI à hauteur de 91,6 M€ en AE et CP, dont 1,48 M€ de crédits de titre 2, pour une exécution de 86,02 M€ en AE et CP (soit 94 %). La différence s’explique par des reports de crédits de 2020 à hauteur de 10 M€, une annulation de 9,9 M€ et un report de dépenses sur 2022 de 5,8 M€. La gestion de ce programme n’a pas soulevé de difficultés et a montré une sous-consommation des crédits, en partie annulés par la LFR.
 
-###### Tableau n° 3 : Exécution 2021 du programme 158 « Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la Seconde Guerre mondiale »
-
 <!-- tableau id=p020-t485 pages=20 -->
-Tableau n° 3 : Exécution 2021 du programme 158 « Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la Seconde Guerre mondiale »
+- **Titre** : Tableau n° 3 : Exécution 2021 du programme 158 « Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la Seconde Guerre mondiale »
 
 |  | Montant (M€) |
 | --- | --- |
@@ -429,10 +425,8 @@ Cette redotation montre que la réduction de crédits inscrite dans la loi de fi
 
 « dette viagère » ce qui soulève la question de la pertinence d’appliquer à la population des anciens combattants les tables démographiques établies par l’institut national de la statistique et des études économiques (INSEE). La Cour avait en effet demandé au ministère des armées, en 2014 pour la retraite du combattant17 et en 2018 pour la pension militaire d’invalidité et des victimes de guerre18, d’engager l’étude d’un suivi statistique permettant de mettre en évidence les caractéristiques de la population bénéficiaires de ces deux dispositifs. L’écart entre la prévision et l’exécution de la dépense, relevé pour l’exercice 2021, en souligne de nouveau toute la nécessité.
 
-###### Tableau n° 4 : Exécution 2021 du programme 169
-
 <!-- tableau id=p025-t332 pages=25 -->
-Tableau n° 4 : Exécution 2021 du programme 169
+- **Titre** : Tableau n° 4 : Exécution 2021 du programme 169
 
 |  | Montant (M€) |
 | --- | --- |
@@ -528,10 +522,8 @@ comptes lors de la campagne NEB 2017 et réitérée depuis, n’a pas été mise
 
 La mise en œuvre des dispositifs de la mission Anciens combattants, mémoire et liens avec la Nation s’appuient sur trois établissements publics : l’Office national des anciens combattants et des victimes de guerre (ONAC-VG), l’Institution nationale des invalides (INI) et, dans une moindre mesure, le Conseil national des communes « Compagnon de la Libération » (CNCCL). Ils sont rattachés au programme 169 Reconnaissance et réparation en faveur du monde combattant, dont ils perçoivent la subvention pour charges de service public (SCSP).
 
-###### Tableau n° 7 : Ressources et dépenses des opérateurs (données budgétaires, en M€)
-
 <!-- tableau id=p030-t537 pages=30 -->
-Tableau n° 7 :  Ressources et dépenses des opérateurs (données budgétaires, en M€)
+- **Titre** : Tableau n° 7 :  Ressources et dépenses des opérateurs (données budgétaires, en M€)
 
 | 2021 | ONAC-VG | INI | CNCCL |
 | --- | --- | --- | --- |
@@ -539,9 +531,9 @@ Tableau n° 7 :  Ressources et dépenses des opérateurs (données budgétaires,
 | Dont subvention pour charges de service public (SCSP) | 55.9 | 12.3 | 1.7 |
 | Dépenses | 122,5 | 41.4 | 1.8 |
 | Dont personnel (titre 2) | 49,9 | 27.9 | 0.9 |
-<!-- /tableau -->
 
-Source : Ministère des armées
+- **Source** : Ministère des armées
+<!-- /tableau -->
 
 ###### En 2021, le montant total des subventions pour charges de service public qui s’élève à 69.9 M€, est en hausse de 18% par rapport à 2020
 
@@ -554,10 +546,8 @@ Source : Ministère des armées
 
 Par ailleurs, en 2021, afin de contribuer au dispositif d’aide financière de solidarité à destination d’anciens harkis, moghaznis et personnels de différentes formations supplétives, la trésorerie de l’ONAC-VG a été mobilisée à hauteur de 2.9 M€, sans cependant affecter son importance puisque son niveau a augmenté de 30% par rapport à celui de 2020.
 
-###### Tableau n° 8 : ONAC-VG – Évolution, de 2019 à 2021, des principaux agrégats financiers (en M€)
-
 <!-- tableau id=p031-t409 pages=31 -->
-Tableau n° 8 :  ONAC-VG – Évolution, de 2019 à 2021, des principaux agrégats financiers (en M€)
+- **Titre** : Tableau n° 8 :  ONAC-VG – Évolution, de 2019 à 2021, des principaux agrégats financiers (en M€)
 
 |  | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- |
@@ -571,9 +561,9 @@ Tableau n° 8 :  ONAC-VG – Évolution, de 2019 à 2021, des principaux agréga
 | › Trésorerie | 41.3 | 19.3 | 25.1 |
 | › Prélèvement sur trésorerie | 2.9 | 22.0 |  |
 | › Abondement sur trésorerie |  |  | 5.8 |
-<!-- /tableau -->
 
-Source : ministère des armées. Pour 2019 et 2020, les données proviennent du compte financier de l’ONAC-VG. Les données 2021 sont issues du compte financier 2021 qui sera soumis au conseil d’administration le 10 mars 2022
+- **Source** : ministère des armées. Pour 2019 et 2020, les données proviennent du compte financier de l’ONAC-VG. Les données 2021 sont issues du compte financier 2021 qui sera soumis au conseil d’administration le 10 mars 2022
+<!-- /tableau -->
 
 Entre 2019 et 2021, le fonds de roulement de l’ONAC-VG a diminué de 39 % provoquant une baisse du même ordre de la trésorerie. L’ONAC-VG présentant originellement un niveau de trésorerie très élevé, la tutelle de l’établissement a souhaité le diminuer progressivement. En 2020, c’est une réduction du montant de la subvention qui a permis de consommer une partie de la trésorerie, la ramenant à un niveau suffisant pour assurer le fonctionnement de l’établissement. Les déficits affichés par l’ONAC-VG (-4.2 M€ en 2019 et - 17.6 M€ en 2020) ont été absorbés par le niveau de sa trésorerie.
 
@@ -581,10 +571,8 @@ Entre 2019 et 2021, le fonds de roulement de l’ONAC-VG a diminué de 39 % prov
 
 ###### 32 COUR DES COMPTES
 
-#### Annexe n° 1 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
-
 <!-- tableau id=p032-t202 pages=32 -->
-Annexe n° 1  : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
+- **Titre** : Annexe n° 1  : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2020 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |

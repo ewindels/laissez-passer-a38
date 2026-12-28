@@ -35,7 +35,6 @@ errata: []
 # RÉGIMES SOCIAUX ET DE RETRAITE
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -128,7 +127,9 @@ Avertissement
 
 Les montants reprennent les plafonds par mission hors contribution au compte d'affectation spéciale « Pensions » prévus à l'article 6 de la loi n° 2009-135 du 9 février 2009 de programmation des finances publiques pour les années 2009-2012.
 
-<!-- tableau id=p009-t453 pages=9 unite="(en milliards d’euros)" -->
+<!-- tableau id=p009-t453 pages=9 -->
+- **Unité** : (en milliards d’euros)
+
 |  | LFI 2009 / LPFP 2009 hors CAS Pensions | LPFP 2010 hors CAS Pensions | LPFP 2011 hors CAS Pensions |
 | --- | --- | --- | --- |
 | Plafond des autorisations d’engagement | 5,18 | 5,45 | 5,75 |
@@ -137,7 +138,9 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 
 ### 2010 / PLAFOND DE LA MISSION
 
-<!-- tableau id=p009-t608 pages=9 unite="(en millions d’euros)" -->
+<!-- tableau id=p009-t608 pages=9 -->
+- **Unité** : (en millions d’euros)
+
 |  | PLF 2010 au format LPFP (1) hors CAS Pensions | PLF 2010 (2) hors CAS Pensions | PLF 2010 |
 | --- | --- | --- | --- |
 | Plafond des autorisations d’engagement | 5 727 | 5 727 | 5 727 |
@@ -262,10 +265,8 @@ Mais l’État doit aussi s'assurer de l'efficacité des dispositifs spécifique
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p015-t254 pages=15 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
@@ -275,10 +276,8 @@ Mais l’État doit aussi s'assurer de l'efficacité des dispositifs spécifique
 | Total |  | 3 824 250 000 |  |
 <!-- /tableau -->
 
-### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p015-t413 pages=15 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
@@ -293,10 +292,8 @@ Mais l’État doit aussi s'assurer de l'efficacité des dispositifs spécifique
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p016-t255 pages=16 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- |
@@ -306,10 +303,8 @@ Mais l’État doit aussi s'assurer de l'efficacité des dispositifs spécifique
 | Total |  | 3 722 360 000 |  |
 <!-- /tableau -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p016-t413 pages=16 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- |
@@ -322,10 +317,8 @@ Mais l’État doit aussi s'assurer de l'efficacité des dispositifs spécifique
 <!-- p. 17 -->
 <!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 198 Régimes sociaux et de retraite des transports terrestres 17 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p017-t237 pages=17 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -340,10 +333,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p018-t236 pages=18 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -408,7 +399,7 @@ Ses ressources proviennent de revenus propres issus des cotisations des salarié
 <!-- /tableau -->
 
 <!-- tableau id=p020-t657 pages=20 -->
--Rapport entre les années validées et les années cotisées s’établit actuellement à :
+- **Titre** : -Rapport entre les années validées et les années cotisées s’établit actuellement à :
 
 |  |  |
 | --- | --- |
@@ -418,7 +409,7 @@ Ses ressources proviennent de revenus propres issus des cotisations des salarié
 <!-- /tableau -->
 
 <!-- tableau id=p020-t722 pages=20 -->
--Rapport entre la durée moyenne d’activité et la durée moyenne de service de la pension :
+- **Titre** : -Rapport entre la durée moyenne d’activité et la durée moyenne de service de la pension :
 
 |  |  |
 | --- | --- |
@@ -501,7 +492,7 @@ Cet objectif est rattaché à l’action n° 05 « Autres régimes ». Il est mi
 ### INDICATEUR 1.1 : Niveau des embauches de conducteurs en contrepartie des départs en CFA
 
 <!-- tableau id=p023-t564 pages=23 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -526,7 +517,7 @@ Cet objectif est rattaché à l’action n°03 « Régime de retraite du personn
 ### INDICATEUR 2.1 : Dépenses de gestion pour 1 € de prestations servies
 
 <!-- tableau id=p024-t453 pages=24 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -555,7 +546,7 @@ Les écarts entre les deux méthodes sont très faibles et non représentatifs. 
 ### INDICATEUR 2.2 : Coût unitaire d’une primo liquidation de pensions retraite
 
 <!-- tableau id=p025-t148 pages=25 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -579,7 +570,7 @@ Cet indicateur illustre cependant les limites de l’adoption d’une méthodolo
 ### INDICATEUR 2.3 : Taux de récupération des "indus"
 
 <!-- tableau id=p025-t554 pages=25 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -604,7 +595,7 @@ Cet objectif est rattaché à l’action n°04 « Régime de retraite du personn
 ### INDICATEUR 3.1 : Dépenses de gestion pour 1 € de prestations servies
 
 <!-- tableau id=p026-t524 pages=26 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -631,7 +622,7 @@ Après les ajustements liés aux premières années de gestion sous forme de cai
 ### INDICATEUR 3.2 : Coût unitaire d’une primo liquidation de pensions retraite
 
 <!-- tableau id=p027-t177 pages=27 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -653,7 +644,7 @@ La nette diminution du nombre de dossiers traités (3015 en 2008 contre 3672 en 
 ### INDICATEUR 3.3 : Taux de récupération des "indus"
 
 <!-- tableau id=p027-t487 pages=27 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -669,10 +660,8 @@ Un système de comptage automatique a permis de fournir pour la première fois d
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p028-t221 pages=28 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -695,10 +684,8 @@ Le montant de la dotation du programme est inférieur à celui résultant de la 
 <!-- p. 29 -->
 <!-- entete-page: PLF 2010 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 29 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p029-t173 pages=29 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -714,7 +701,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 0 |
 | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 0 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les crédits correspondant aux autorisations d’engagement ouvertes sont, sauf incident (retards dans la fourniture de justificatifs), payés au cours de l’exercice. Le solde de 975 033 € au titre des AE non couvertes au 31/12/08 correspondent au dispositif de prise en charge de cotisations des conjoints de bateliers. Ce dispositif est aujourd’hui fermé et une partie importante de ces ouvertures de crédits a vocation à être annulée.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les crédits correspondant aux autorisations d’engagement ouvertes sont, sauf incident (retards dans la fourniture de justificatifs), payés au cours de l’exercice. Le solde de 975 033 € au titre des AE non couvertes au 31/12/08 correspondent au dispositif de prise en charge de cotisations des conjoints de bateliers. Ce dispositif est aujourd’hui fermé et une partie importante de ces ouvertures de crédits a vocation à être annulée.
 <!-- /tableau -->
 
 <!-- p. 30 -->
@@ -722,10 +709,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 03 : Régime de retraite du personnel de la SNCF
-
 <!-- tableau id=p030-t207 pages=30 -->
-ACTION n° 03 : Régime de retraite du personnel de la SNCF
+- **Titre** : ACTION n° 03 : Régime de retraite du personnel de la SNCF
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -735,10 +720,8 @@ ACTION n° 03 : Régime de retraite du personnel de la SNCF
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p030-t346 pages=30 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -757,7 +740,7 @@ SNCF. A partir de ces hypothèses de construction, un compte de résultat prévi
 <!-- entete-page: PLF 2010 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 31 -->
 
 <!-- tableau id=p031-t128 pages=31 -->
-REGIME DE RETRAITE SNCF (en M€)
+- **Titre** : REGIME DE RETRAITE SNCF (en M€)
 
 |  | CHARGES 2010 |  | PRODUITS 2010 |
 | --- | --- | --- | --- |
@@ -773,10 +756,8 @@ REGIME DE RETRAITE SNCF (en M€)
 | Total CHARGES 5 255,0 |  | Total PRODUITS 5 255,0 |  |
 <!-- /tableau -->
 
-### ACTION n° 04 : Régime de retraite du personnel de la RATP
-
 <!-- tableau id=p031-t350 pages=31 -->
-ACTION n° 04 : Régime de retraite du personnel de la RATP
+- **Titre** : ACTION n° 04 : Régime de retraite du personnel de la RATP
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -786,10 +767,8 @@ ACTION n° 04 : Régime de retraite du personnel de la RATP
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p031-t489 pages=31 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -812,7 +791,7 @@ Les prévisions de recettes et de dépenses de la Caisse de retraite du personne
 <!-- entete-page: 32 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p032-t128 pages=32 -->
-REGIME DE RETRAITE RATP (en M€)
+- **Titre** : REGIME DE RETRAITE RATP (en M€)
 
 |  | CHARGES 2010 |  | PRODUITS 2010 |
 | --- | --- | --- | --- |
@@ -827,10 +806,8 @@ REGIME DE RETRAITE RATP (en M€)
 | Total CHARGES 965,5 |  | Total PRODUITS 965,5 |  |
 <!-- /tableau -->
 
-### ACTION n° 05 : Autres régimes
-
 <!-- tableau id=p032-t334 pages=32 -->
-ACTION n° 05 : Autres régimes
+- **Titre** : ACTION n° 05 : Autres régimes
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -839,20 +816,16 @@ ACTION n° 05 : Autres régimes
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p032-t473 pages=32 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Transferts aux ménages Transferts aux autres collectivités | 174 650 000 2 300 000 | 174 650 000 2 300 000 |
 <!-- /tableau -->
 
-### TRANSFERTS AUX MÉNAGES
-
 <!-- tableau id=p032-t572 pages=32 -->
-TRANSFERTS AUX MÉNAGES
+- **Titre** : TRANSFERTS AUX MÉNAGES
 
 | Subventions AGECFA-FONGECFA | Titre 6 – catégorie 1 |
 | --- | --- |
@@ -891,10 +864,8 @@ La Caisse Nationale d’Assurance-Vieillesse verse les pensions aux affiliés de
 
 - l’État pour le Chemin de fer de la Mure, - l’État, le département, et la communauté urbaine de Lyon pour les transports en commun de la région lyonnaise, l’État ne participant qu’à hauteur de 0,825 %. La population concernée est estimée à 214 en 2010, contre 229 en 2009.
 
-### TRANSFERTS AUX AUTRES COLLECTIVITÉS
-
 <!-- tableau id=p033-t443 pages=33 -->
-TRANSFERTS AUX AUTRES COLLECTIVITÉS
+- **Titre** : TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
 | Subventions CARCEPT | Titre 6 – catégorie 4 |
 | --- | --- |
@@ -973,10 +944,8 @@ L'objectif stratégique poursuivi par le programme « Régimes de retraite et de
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p038-t254 pages=38 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -985,10 +954,8 @@ L'objectif stratégique poursuivi par le programme « Régimes de retraite et de
 | Total |  | 10 620 000 | 781 880 000 | 792 500 000 |  |
 <!-- /tableau -->
 
-### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p038-t392 pages=38 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -1002,10 +969,8 @@ L'objectif stratégique poursuivi par le programme « Régimes de retraite et de
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p039-t255 pages=39 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- |
@@ -1014,10 +979,8 @@ L'objectif stratégique poursuivi par le programme « Régimes de retraite et de
 | Total |  | 747 400 000 |  |
 <!-- /tableau -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p039-t393 pages=39 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- |
@@ -1029,10 +992,8 @@ L'objectif stratégique poursuivi par le programme « Régimes de retraite et de
 <!-- p. 40 -->
 <!-- entete-page: 40 Régimes de retraite et de sécurité sociale des marins Programme n° 197 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p040-t237 pages=40 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -1048,10 +1009,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p041-t236 pages=41 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1087,7 +1046,7 @@ Le régime de sécurité sociale des marins géré par l’Établissement nation
 ### Présentation de la branche vieillesse
 
 <!-- tableau id=p042-t445 pages=42 -->
--Rapport nombre de marins en activité/nombre de pensionnés (y compris réversions) :
+- **Titre** : -Rapport nombre de marins en activité/nombre de pensionnés (y compris réversions) :
 
 |  | 2000 | 2005 | 2008 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -1211,7 +1170,7 @@ Si l’ENIM ne dispose pas d’une réelle marge de manœuvre sur l’évolution
 ### INDICATEUR 1.1 : Coût unitaire d’une primo liquidation de pension retraite
 
 <!-- tableau id=p046-t678 pages=46 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1230,7 +1189,7 @@ Il est à noter qu’à nombre d’agents constant, l’augmentation de la masse
 ### INDICATEUR 1.2 : Dépenses de gestion pour 1 € de dépenses de prestations obligatoires maladie, maternité, accidents du travail-maladies professionnelles, action sanitaire et sociale
 
 <!-- tableau id=p047-t217 pages=47 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1250,7 +1209,7 @@ Source des données : ENIM. Indicateur construit en 2003.
 ### INDICATEUR 1.3 : Délai moyen de traitement des aides financières individuelles aux marins et à leurs familles (secours)
 
 <!-- tableau id=p047-t454 pages=47 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1264,7 +1223,7 @@ Le calcul du délai de traitement des aides financières individuelles aux marin
 ### INDICATEUR 1.4 : Coût des fonctions informatiques
 
 <!-- tableau id=p047-t631 pages=47 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1281,7 +1240,7 @@ L’objectif est  d’évaluer le poids des dépenses informatiques dans le coû
 ### INDICATEUR 1.5 : Efficience de la fonction ressources humaines
 
 <!-- tableau id=p048-t148 pages=48 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1303,7 +1262,7 @@ Dans le cadre de sa mission de protection sociale des marins, l’ENIM a pour mi
 ### INDICATEUR 2.1 : Taux de recouvrement « global »
 
 <!-- tableau id=p048-t713 pages=48 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1323,7 +1282,7 @@ Le taux de recouvrement (à 3 mois, 1 an) est apprécié par rapport aux émissi
 ### INDICATEUR 2.2 : Taux de restes à recouvrer au 31/03 de l’exercice n+1
 
 <!-- tableau id=p049-t215 pages=49 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1339,10 +1298,8 @@ Source des données : ENIM. Le taux de restes à recouvrer calcule le montant de
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p050-t221 pages=50 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1354,10 +1311,8 @@ Source des données : ENIM. Le taux de restes à recouvrer calcule le montant de
 <!-- p. 51 -->
 <!-- entete-page: PLF 2010 Régimes de retraite et de sécurité sociale des marins JUSTIFICATION AU PREMIER EURO Programme n° 197 51 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p051-t173 pages=51 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -1373,7 +1328,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 0 |
 | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 0 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 <!-- /tableau -->
 
 <!-- p. 52 -->
@@ -1381,10 +1336,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Pensions de retraite des marins
-
 <!-- tableau id=p052-t207 pages=52 -->
-ACTION n° 01 : Pensions de retraite des marins
+- **Titre** : ACTION n° 01 : Pensions de retraite des marins
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1394,10 +1347,8 @@ ACTION n° 01 : Pensions de retraite des marins
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p052-t346 pages=52 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1416,10 +1367,8 @@ Les charges de gestion pour l’action 1 « Pensions de retraite des marins » r
 
 1 en ETP en rapportant les effectifs dédiés aux effectifs totaux. Coût des personnels du centre des pensions (CDP), 50% des personnels du centre national de liquidation des rôles d’équipage (CNLRE) et coûts du personnel support de l’action dans les autres services de l’ENIM (prorata du poids des personnels dédiés à l’action sur l’effectif total). 2, 3 et 4 : prorata des dépenses totales selon le poids des personnels de l’action sur l’effectif total
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p052-t571 pages=52 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1448,10 +1397,8 @@ Le régime social des marins est en déficit structurel avec une projection de 3
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p053-t366 pages=53 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1460,10 +1407,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les charges de gestion de l’action 3 « Action sanitaire et sociale » correspondent à des frais de personnel estimés pour 2010 à 0,313 M€. Les autres dépenses de gestion relatives à cette action sont imputées sur la branche maladie.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p053-t489 pages=53 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1479,10 +1424,8 @@ Des éléments de justification complémentaires figurent dans la partie « Opé
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p054-t203 pages=54 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1497,7 +1440,7 @@ Pour 2010, il a semblé préférable d’inscrire en titre 6 la subvention de l�
 Avertissement
 
 <!-- tableau id=p054-t458 pages=54 -->
-A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
+- **Titre** : A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opérateurs de l’État est fixé chaque année en loi de finances (article 64 de la LFI 2008).
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -1513,10 +1456,8 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 
 ### EMPLOIS DES OPÉRATEURS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p054-t668 pages=54 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2008 (1) › ETPT rémunérés par ce programme | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETPT rémunérés par ce programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › contrats | Prévision 2010 › ETPT rémunérés par ce programme | Prévision 2010 › ETP rémunérés par les opérateurs › sous | Prévision 2010 › ETP rémunérés par les opérateurs › hors | Prévision 2010 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1549,10 +1490,8 @@ Le régime de sécurité sociale des marins géré par l’Établissement nation
 
 - traduction de l’efficience du système par une diminution des effectifs de production génératrice de gains de productivité.
 
-### PRÉSENTATION SOMMAIRE DE LA SECTION FONCTIONNEMENT DU BUDGET 2009 (LFI) ET DU PROJET DE BUDGET 2010 (À TITRE INDICATIF) DE L’ENIM
-
 <!-- tableau id=p055-t603 pages=55-56 -->
-PRÉSENTATION SOMMAIRE DE LA SECTION FONCTIONNEMENT DU BUDGET 2009 (LFI) ET DU PROJET DE BUDGET 2010 (À TITRE INDICATIF) DE L’ENIM
+- **Titre** : PRÉSENTATION SOMMAIRE DE LA SECTION FONCTIONNEMENT DU BUDGET 2009 (LFI) ET DU PROJET DE BUDGET 2010 (À TITRE INDICATIF) DE L’ENIM
 
 | (en millions d’euros) | BP 2009 | BP 2010 | %Variation 2010/2009 |
 | --- | --- | --- | --- |
@@ -1574,16 +1513,15 @@ PRÉSENTATION SOMMAIRE DE LA SECTION FONCTIONNEMENT DU BUDGET 2009 (LFI) ET DU P
 | › Subvention régime général * | 188,35 | 230,73 | 22,50% |
 | TOTAL RECETTES | 1 579,24 | 1 629,12 | 3,16% |
 
-* Prise en charge de la part de la subvention correspondant à l’action prévoyance des marins par le régime général à partir du PLF 2006
+- **Note** : * Prise en charge de la part de la subvention correspondant à l’action prévoyance des marins par le régime général à partir du PLF 2006
 <!-- /tableau -->
 
 <!-- p. 56 -->
 <!-- entete-page: 56 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OPÉRATEURS PLF 2010 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p056-t331 pages=56 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p056-t331 pages=56 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2008 › Autorisations d’engagement | Exécution 2008 › Crédits de paiement | LFI 2009 › Autorisations d’engagement | LFI 2009 › Crédits de paiement | PLF 2010 › Autorisations d’engagement | PLF 2010 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1604,7 +1542,7 @@ Concernant l’exécution 2008, celle-ci est constituée des crédits obtenus en
 ### BUDGET PRÉVISIONNEL 2009 DE L’OPÉRATEUR
 
 <!-- tableau id=p057-t155 pages=57 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2008 | Budget prévisionnel 2009 | Recettes | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -1619,7 +1557,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p057-t332 pages=57 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2008 | Budget prévisionnel 2009 | Ressources | Exécution 2008 | Budget prévisionnel 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -1635,8 +1573,9 @@ Par construction, le compte de résultat de la branche maladie (ancienne action 
 
 ### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p057-t686 pages=57 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+<!-- tableau id=p057-t686 pages=57 -->
+- **Titre** : Avertissement : Les dépenses 2009 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actif.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1651,10 +1590,8 @@ Les dépenses de fonctionnement de l’action 3 « Action sanitaire et sociale �
 <!-- p. 58 -->
 <!-- entete-page: 58 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OPÉRATEURS PLF 2010 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p058-t137 pages=58 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2008 (1) | Budget prévisionnel 2009 | Prévision 2010 |
 | --- | --- | --- | --- |
@@ -1707,10 +1644,8 @@ Action sanitaire et sociale des marins
 
 Action sanitaire et sociale des marins
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p059-t584 pages=59 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -1792,10 +1727,8 @@ Les régimes spéciaux de retraite concernés par ce programme ont pour caracté
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p065-t254 pages=65 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
@@ -1809,10 +1742,8 @@ Les régimes spéciaux de retraite concernés par ce programme ont pour caracté
 | Total |  | 1 110 050 000 |  |
 <!-- /tableau -->
 
-### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p065-t499 pages=65 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
@@ -1831,10 +1762,8 @@ Les régimes spéciaux de retraite concernés par ce programme ont pour caracté
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p066-t255 pages=66 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -1848,10 +1777,8 @@ Les régimes spéciaux de retraite concernés par ce programme ont pour caracté
 | Total |  | 21 800 000 | 714 570 000 | 736 370 000 |  |
 <!-- /tableau -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p066-t499 pages=66 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 6 › Dépenses d’intervention | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -1868,10 +1795,8 @@ Les régimes spéciaux de retraite concernés par ce programme ont pour caracté
 <!-- p. 67 -->
 <!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 195 Régime de retraite des mines, de la SEITA et divers 67 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p067-t237 pages=67 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -1887,10 +1812,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p068-t236 pages=68 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1985,7 +1908,7 @@ L’objectif du régime minier est de stabiliser la valeur de l’indicateur dan
 ### INDICATEUR 1.1 : Coût unitaire d’une primoliquidation de pensions (tous droits)
 
 <!-- tableau id=p072-t634 pages=72 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2005,7 +1928,7 @@ L’indicateur du régime minier correspond ainsi à l’indicateur RE600 et rap
 ### INDICATEUR 1.2 : Rapport entre la rémunération versée par l’Etat et la masse des prestations servies (caisse des mines)
 
 <!-- tableau id=p073-t282 pages=73 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2021,7 +1944,7 @@ Cet indicateur est construit selon la méthodologie définie pour l’indicateur
 ### INDICATEUR 1.3 : Rapport entre la rémunération versée par l’Etat et la masse des prestations servies (régime SEITA)
 
 <!-- tableau id=p073-t508 pages=73 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2048,7 +1971,7 @@ Un recouvrement efficace est un objectif de performance et un moyen de bonne ges
 ### INDICATEUR 2.1 : Taux de récupération des indus et trop versés
 
 <!-- tableau id=p074-t224 pages=74 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2065,10 +1988,8 @@ Pour la Retraite des Mines, les trop-versés correspondent le plus souvent à de
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p075-t221 pages=75 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2081,10 +2002,8 @@ Pour la Retraite des Mines, les trop-versés correspondent le plus souvent à de
 | Total |  |  | 1 110 050 000 | 1 110 050 000 |  | 1 110 050 000 | 1 110 050 000 |
 <!-- /tableau -->
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p075-t472 pages=75 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2009 | Prévision 2010 |
 | --- | --- | --- |
@@ -2099,10 +2018,8 @@ COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 <!-- p. 76 -->
 <!-- entete-page: 76 Régime de retraite des mines, de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p076-t173 pages=76 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -2118,7 +2035,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 0 |
 | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 0 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Dans le cadre de ce programme destiné à assurer l’équilibre financier de régimes de retraite, autorisations d’engagement et crédits de paiement se confondent puisque la justification des crédits repose sur le résultat prévisionnel de chaque régime. Les crédits sont ordonnancés en fonction des prévisions de trésorerie que les régimes de retraite communiquent (mensuellement ou trimestriellement) au ministère du budget, des comptes publics, de la fonction publique et de la réforme de l’État.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Dans le cadre de ce programme destiné à assurer l’équilibre financier de régimes de retraite, autorisations d’engagement et crédits de paiement se confondent puisque la justification des crédits repose sur le résultat prévisionnel de chaque régime. Les crédits sont ordonnancés en fonction des prévisions de trésorerie que les régimes de retraite communiquent (mensuellement ou trimestriellement) au ministère du budget, des comptes publics, de la fonction publique et de la réforme de l’État.
 <!-- /tableau -->
 
 <!-- p. 77 -->
@@ -2126,10 +2043,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines
-
 <!-- tableau id=p077-t219 pages=77 -->
-ACTION n° 01 : Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines
+- **Titre** : ACTION n° 01 : Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2139,10 +2054,8 @@ ACTION n° 01 : Versements au fonds spécial de retraite de la caisse autonome n
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p077-t358 pages=77 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2152,7 +2065,7 @@ DÉPENSES D’INTERVENTION
 Dans le cas du versement d’une subvention d’équilibre à un régime de retraite démographiquement déficitaire comme celui des mines, la justification des crédits demandés se fait au regard du compte de résultat prévisionnel du régime de retraite. La différence entre les charges et les ressources prévisionnelles constitue le besoin de financement du régime et donc la justification des moyens d’équilibre qui y sont consacrés par le budget de l’État. Les éléments prospectifs présentés ci-dessous ont à ce stade de l’année et de la préparation du budget 2010 de la caisse des mines un caractère indicatif. Ils permettent de comprendre les équilibres qui ont servi à déterminer la subvention de l’État au régime de retraite. Le montant indiqué pour les sommes attendues au titre des cessions d’actifs est basé sur des estimations récentes du patrimoine immobilier de la caisse des mines. Cet objectif reste cependant très dépendant de l’évolution du marché de l’immobilier parisien. Il convient enfin de noter que la diminution par rapport à 2009 (816 M€) des ressources perçues au titre des compensations inter régimes résulte de la disparition progressive de la compensation spécifique. Cette diminution est intégralement compensée par la subvention versée par l’État.
 
 <!-- tableau id=p077-t582 pages=77 -->
-REGIME DE RETRAITE DES MINES (en M€)
+- **Titre** : REGIME DE RETRAITE DES MINES (en M€)
 
 | CHARGES 2010 | PRODUITS 2010 |
 | --- | --- |
@@ -2173,10 +2086,8 @@ REGIME DE RETRAITE DES MINES (en M€)
 <!-- p. 78 -->
 <!-- entete-page: 78 Régime de retraite des mines, de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
-### ACTION n° 02 : Régime de retraite de la SEITA
-
 <!-- tableau id=p078-t151 pages=78 -->
-ACTION n° 02 : Régime de retraite de la SEITA
+- **Titre** : ACTION n° 02 : Régime de retraite de la SEITA
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2186,10 +2097,8 @@ ACTION n° 02 : Régime de retraite de la SEITA
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p078-t290 pages=78 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2199,7 +2108,7 @@ DÉPENSES D’INTERVENTION
 Dans le cas du versement d’une subvention d’équilibre à un régime de retraite « fermé » comme celui de l’ex SEITA, la justification des crédits demandés se fait au regard du compte de résultat prévisionnel du régime de retraite. La différence entre les charges et les ressources prévisionnelles constitue le moyen d’équilibre du régime et donc la justification des crédits qui y sont consacrés par le budget de l’État. Les hypothèses de construction de l’équilibre du régime en 2010 sont traduites par le tableau ci-dessous, qui a un caractère indicatif. Il convient enfin de noter la nette diminution par rapport à 2009 (17,4 M€) des ressources perçues au titre des compensations inter régimes qui résulte de la disparition progressive de la compensation spécifique. Cette diminution est intégralement compensée par la subvention versée par l’État.
 
 <!-- tableau id=p078-t500 pages=78 -->
-REGIME DE RETRAITE DE LA SEITA (en M€)
+- **Titre** : REGIME DE RETRAITE DE LA SEITA (en M€)
 
 | CHARGES 2010 | PRODUITS 2010 |
 | --- | --- |
@@ -2217,10 +2126,8 @@ REGIME DE RETRAITE DE LA SEITA (en M€)
 | Total CHARGES 163 | Total PRODUITS 163 |
 <!-- /tableau -->
 
-### ACTION n° 03 : Caisse des retraites de l’Imprimerie nationale
-
 <!-- tableau id=p078-t731 pages=78 -->
-ACTION n° 03 : Caisse des retraites de l’Imprimerie nationale
+- **Titre** : ACTION n° 03 : Caisse des retraites de l’Imprimerie nationale
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2233,10 +2140,8 @@ ACTION n° 03 : Caisse des retraites de l’Imprimerie nationale
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p079-t196 pages=79 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2254,10 +2159,8 @@ Les crédits demandés au titre de cette action correspondent aux neufs pensions
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p079-t471 pages=79 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2275,10 +2178,8 @@ Les crédits demandés au titre de cette action correspondent aux pensions encor
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p079-t746 pages=79 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |

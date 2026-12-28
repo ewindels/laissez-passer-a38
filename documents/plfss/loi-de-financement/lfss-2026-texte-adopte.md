@@ -51,8 +51,9 @@ Sénat : 1re lecture : 122, 131, 126 et T.A. 23 (2025-2026). Commission mixte pa
 
 # Article liminaire
 
-<!-- tableau id=p003-t167 pages=3 unite="(En points de produit intérieur brut)" -->
-Les prévisions de dépenses, de recettes et de solde des administrations de sécurité sociale pour les années 2025 et 2026 s’établissent comme suit, au sens de la comptabilité nationale :
+<!-- tableau id=p003-t167 pages=3 -->
+- **Titre** : Les prévisions de dépenses, de recettes et de solde des administrations de sécurité sociale pour les années 2025 et 2026 s’établissent comme suit, au sens de la comptabilité nationale :
+- **Unité** : (En points de produit intérieur brut)
 
 |  | 2025 | 2026 |
 | --- | --- | --- |
@@ -69,8 +70,9 @@ PREMIÈRE PARTIE
 
 Au titre de l’année 2025, sont rectifiés :
 
-<!-- tableau id=p003-t453 pages=3 unite="(En milliards d’euros)" -->
-1° Les prévisions de recettes, les objectifs de dépenses et le tableau d’équilibre, par branche, de l’ensemble des régimes obligatoires de base de sécurité sociale ainsi qu’il suit :
+<!-- tableau id=p003-t453 pages=3 -->
+- **Titre** : 1° Les prévisions de recettes, les objectifs de dépenses et le tableau d’équilibre, par branche, de l’ensemble des régimes obligatoires de base de sécurité sociale ainsi qu’il suit :
+- **Unité** : (En milliards d’euros)
 
 |  | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
@@ -88,8 +90,9 @@ Au titre de l’année 2025, sont rectifiés :
 <!-- p. 4 -->
 <!-- entete-page: – 4 – -->
 
-<!-- tableau id=p004-t161 pages=4 unite="(En milliards d’euros)" -->
-2° Les prévisions de recettes, les prévisions de dépenses et le tableau d’équilibre des organismes concourant au financement des régimes obligatoires de base de sécurité sociale ainsi qu’il suit :
+<!-- tableau id=p004-t161 pages=4 -->
+- **Titre** : 2° Les prévisions de recettes, les prévisions de dépenses et le tableau d’équilibre des organismes concourant au financement des régimes obligatoires de base de sécurité sociale ainsi qu’il suit :
+- **Unité** : (En milliards d’euros)
 
 |  | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
@@ -104,8 +107,9 @@ Au titre de l’année 2025, sont rectifiés :
 
 # Article 2
 
-<!-- tableau id=p004-t366 pages=4 unite="(En milliards d’euros)" -->
-L’objectif national de dépenses d’assurance maladie de l’ensemble des régimes obligatoires de base au titre de l’année 2025 demeure inchangé. Ses sous-objectifs sont rectifiés ainsi qu’il suit :
+<!-- tableau id=p004-t366 pages=4 -->
+- **Titre** : L’objectif national de dépenses d’assurance maladie de l’ensemble des régimes obligatoires de base au titre de l’année 2025 demeure inchangé. Ses sous-objectifs sont rectifiés ainsi qu’il suit :
+- **Unité** : (En milliards d’euros)
 
 | Sous-objectif | Objectif de dépenses |
 | --- | --- |
@@ -819,7 +823,7 @@ I. – Le II de l’article L. 138-12 du code de la sécurité sociale, dans sa 
 « 3° À concurrence de 20 %, en fonction du lieu de production des médicaments que l’entreprise exploite, importe ou distribue au sein du montant total remboursé par l’assurance maladie défini au même I.
 
 <!-- tableau id=p032-t162 pages=32 -->
-« La fraction de la part de la contribution due en fonction du lieu de production est ainsi déterminée :
+- **Titre** : « La fraction de la part de la contribution due en fonction du lieu de production est ainsi déterminée :
 
 | Part des médicaments mentionnés à l’article L. 138-10 produits dans l’Union européenne | Coefficient | Part de la contribution de l’entreprise › Coefficient de l’entreprise / somme |
 | --- | --- | --- |
@@ -1191,8 +1195,9 @@ Est approuvé le montant de 9,1 milliards d’euros correspondant à la compensa
 
 # Article 47
 
-<!-- tableau id=p045-t302 pages=45 unite="(En milliards d’euros)" -->
-Pour l’année 2026 est approuvé le tableau d’équilibre, par branche, de l’ensemble des régimes obligatoires de base de sécurité sociale :
+<!-- tableau id=p045-t302 pages=45 -->
+- **Titre** : Pour l’année 2026 est approuvé le tableau d’équilibre, par branche, de l’ensemble des régimes obligatoires de base de sécurité sociale :
+- **Unité** : (En milliards d’euros)
 
 |  | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
@@ -1225,7 +1230,9 @@ III. – Pour l’année 2026, les prévisions de recettes par catégorie affect
 
 Sont habilités en 2026 à recourir à des ressources non permanentes afin de couvrir les besoins de financement des régimes dont ils gèrent la trésorerie les organismes mentionnés dans le tableau ci-dessous, dans les limites indiquées :
 
-<!-- tableau id=p046-t329 pages=46 unite="(En millions d’euros)" -->
+<!-- tableau id=p046-t329 pages=46 -->
+- **Unité** : (En millions d’euros)
+
 |  | Encours limites |
 | --- | --- |
 | Agence centrale des organismes de sécurité sociale .................... | 83 000 |
@@ -3382,8 +3389,9 @@ Pour l’année 2026, l’objectif de dépenses de la branche Maladie, maternit�
 
 # Article 109
 
-<!-- tableau id=p126-t318 pages=126 unite="(En milliards d’euros)" -->
-Pour l’année 2026, l’objectif national de dépenses d’assurance maladie de l’ensemble des régimes obligatoires de base et ses sous-objectifs sont fixés comme suit :
+<!-- tableau id=p126-t318 pages=126 -->
+- **Titre** : Pour l’année 2026, l’objectif national de dépenses d’assurance maladie de l’ensemble des régimes obligatoires de base et ses sous-objectifs sont fixés comme suit :
+- **Unité** : (En milliards d’euros)
 
 | Sous-objectif | Objectif de dépenses |
 | --- | --- |
@@ -3461,7 +3469,7 @@ I. – La loi de financement de la sécurité sociale pour 2026 s’inscrit dans
 L’hypothèse de croissance du produit intérieur brut (PIB) retenue pour 2026 est de 1,0 %, après une évolution de 0,7 % en 2025. À moyen terme, la croissance réelle du PIB atteindrait 1,3 % par an en 2028 et 2029. L’inflation serait faible en 2025 (1,0 % au sens de l’indice des prix à la consommation hors tabac en moyenne annuelle) et augmenterait légèrement en 2026 (1,3 %) pour se stabiliser à 1,75 % à compter de 2027. La masse salariale du secteur privé progresserait de 1,8 % en 2025 et de 2,3 % en 2026, puis continuerait d’accélérer pour atteindre 3,2 % en 2029.
 
 <!-- tableau id=p130-t267 pages=130 -->
-Le tableau ci-dessous détaille les principales hypothèses d’évolutions retenues pour l’élaboration des prévisions de recettes et des objectifs de dépenses décrits dans la présente annexe :
+- **Titre** : Le tableau ci-dessous détaille les principales hypothèses d’évolutions retenues pour l’élaboration des prévisions de recettes et des objectifs de dépenses décrits dans la présente annexe :
 
 |  | 2024 | 2025 (p) | 2026 (p) | 2027 (p) | 2028 (p) | 2029 (p) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3470,7 +3478,7 @@ Le tableau ci-dessous détaille les principales hypothèses d’évolutions rete
 | › Inflation hors tabac | 1,8 % | 1,0 % | 1,3 % | 1,75 % | 1,75 % | 1,75 % |
 | › ONDAM ** | 3,3 % | 3,6 % | 3,1 % | 2,9 % | 2,9 % | 2,9 % |
 
-* Masse salariale du secteur privé hors prime exceptionnelle de pouvoir d’achat et prime de partage de la valeur ajoutée. En incluant ces éléments de rémunération, la progression de la masse salariale s’est élevée à 2,8 % en 2024. En 2025, la prime de partage de la valeur ajoutée se stabiliserait à un niveau proche de son niveau de 2024, malgré son assujettissement à certains prélèvements sociaux, si bien qu’il n’y a pas de déformation attendue à ce titre. ** Évolution de l’ONDAM, y compris dépenses de crise sanitaire. Sans prise en compte de ces dépenses, l’évolution de l’ONDAM est de 3,5 % en 2024.
+- **Note** : * Masse salariale du secteur privé hors prime exceptionnelle de pouvoir d’achat et prime de partage de la valeur ajoutée. En incluant ces éléments de rémunération, la progression de la masse salariale s’est élevée à 2,8 % en 2024. En 2025, la prime de partage de la valeur ajoutée se stabiliserait à un niveau proche de son niveau de 2024, malgré son assujettissement à certains prélèvements sociaux, si bien qu’il n’y a pas de déformation attendue à ce titre. ** Évolution de l’ONDAM, y compris dépenses de crise sanitaire. Sans prise en compte de ces dépenses, l’évolution de l’ONDAM est de 3,5 % en 2024.
 <!-- /tableau -->
 
 <!-- p. 131 -->
@@ -3478,8 +3486,9 @@ Le tableau ci-dessous détaille les principales hypothèses d’évolutions rete
 
 II. – Prévisions des recettes, dépenses et soldes des régimes de base et du Fonds de solidarité vieillesse (FSV)
 
-<!-- tableau id=p131-t151 pages=131 unite="(En milliards d’euros)" -->
-Recettes, dépenses et soldes de l’ensemble des régimes obligatoires de base
+<!-- tableau id=p131-t151 pages=131 -->
+- **Titre** : Recettes, dépenses et soldes de l’ensemble des régimes obligatoires de base
+- **Unité** : (En milliards d’euros)
 
 |  | 2024 | 2025 (p) | 2026 (p) | 2027 (p) | 2028 (p) | 2029 (p) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3512,8 +3521,9 @@ Recettes, dépenses et soldes de l’ensemble des régimes obligatoires de base
 <!-- p. 132 -->
 <!-- entete-page: – 132 – -->
 
-<!-- tableau id=p132-t122 pages=132 unite="(En milliards d’euros)" -->
-Recettes, dépenses et soldes du Fonds de solidarité vieillesse
+<!-- tableau id=p132-t122 pages=132 -->
+- **Titre** : Recettes, dépenses et soldes du Fonds de solidarité vieillesse
+- **Unité** : (En milliards d’euros)
 
 |  | 2024 | 2025 | 2026 (p) | 2027 (p) | 2028 (p) | 2029 (p) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3524,8 +3534,9 @@ Recettes, dépenses et soldes du Fonds de solidarité vieillesse
 
 Recettes, dépenses et soldes des régimes obligatoires de base
 
-<!-- tableau id=p132-t254 pages=132 unite="(En milliards d’euros)" -->
-et du Fonds de solidarité vieillesse
+<!-- tableau id=p132-t254 pages=132 -->
+- **Titre** : et du Fonds de solidarité vieillesse
+- **Unité** : (En milliards d’euros)
 
 |  | 2024 | 2025 | 2026 (p) | 2027 (p) | 2028 (p) | 2029 (p) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3553,8 +3564,9 @@ Les écarts entre les prévisions de dépenses des régimes de base de sécurit�
 
 Révisions des dépenses, régimes de base de sécurité sociale
 
-<!-- tableau id=p133-t163 pages=133 unite="(En milliards d’euros)" -->
-+ Fonds de solidarité vieillesse
+<!-- tableau id=p133-t163 pages=133 -->
+- **Titre** : + Fonds de solidarité vieillesse
+- **Unité** : (En milliards d’euros)
 
 |  | 2023 | 2024 | 2025 (p) | 2026 (p) | 2027 (p) |
 | --- | --- | --- | --- | --- | --- |
@@ -3562,7 +3574,7 @@ Révisions des dépenses, régimes de base de sécurité sociale
 | Dépenses prévues dans le présent rapport (2) | 610,8 | 643,1 | 666,1 | 684,2 | 702,9 |
 | Écarts (2 - 1) | -0,1 | 1,3 | 0,9 | -1,8 | -2,7 |
 
-* Au sens du I de l’article 18 de la loi n° 2023-1195 du 18 décembre 2023 précitée. Le IV du même article 18 prévoyait par ailleurs que des économies issues du dispositif de revue de dépenses, réparties entre les dépenses des administrations de sécurité sociale, représentent 6 milliards d’euros par an pour les années 2025 à 2027, venant, pour la part relevant des régimes de base de sécurité sociale, en minoration de la trajectoire de dépenses. Ces 6 milliards d’euros n’ont toutefois pas fait l’objet d’une ventilation précise entre les régimes de base de sécurité sociale et les autres sous-secteurs du champ des administrations de sécurité sociale, au sens de la comptabilité nationale.
+- **Note** : * Au sens du I de l’article 18 de la loi n° 2023-1195 du 18 décembre 2023 précitée. Le IV du même article 18 prévoyait par ailleurs que des économies issues du dispositif de revue de dépenses, réparties entre les dépenses des administrations de sécurité sociale, représentent 6 milliards d’euros par an pour les années 2025 à 2027, venant, pour la part relevant des régimes de base de sécurité sociale, en minoration de la trajectoire de dépenses. Ces 6 milliards d’euros n’ont toutefois pas fait l’objet d’une ventilation précise entre les régimes de base de sécurité sociale et les autres sous-secteurs du champ des administrations de sécurité sociale, au sens de la comptabilité nationale.
 <!-- /tableau -->
 
 En 2025, l’essentiel de l’écart reflète le relèvement projeté des dépenses relevant de l’ONDAM (qui évoluerait de 3,6 % au lieu des 2,9 % prévus par la LPFP avant la ventilation des 6 milliards d’euros d’économies attendues du fait des revues de dépenses), qui s’élèvent à 3,4 milliards d’euros au dessus du niveau prévu par la LPFP (hors recettes atténuatives, non prises en compte dans ces chiffrages).

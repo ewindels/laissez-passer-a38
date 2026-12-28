@@ -377,10 +377,8 @@ La Cour avait relevé que les deux indicateurs du programme ne répondaient pas 
 
 En dépit d’une évolution de la maquette du volet performance du PAP 2020, les nouveaux indicateurs demeurent des indicateurs de résultat, dont l’atteinte ne pourra être connue qu’à l’issue des opérations de construction et de rénovation. Aucun des nouveaux indicateurs ne porte sur l’avancement des projets, l’indicateur relatif à la consommation des AE ayant été supprimé mais non remplacé par un indicateur alternatif.
 
-###### Tableau n° 1 : évolution des objectifs et des indicateurs de performance du programme
-
 <!-- tableau id=p025-t363 pages=25 -->
-Tableau n° 1 : évolution des objectifs et des indicateurs de performance du programme
+- **Titre** : Tableau n° 1 : évolution des objectifs et des indicateurs de performance du programme
 
 |  | LFI pour 2018 et pour 2019 | LFI pour 2020 | LFI pour 2020 |
 | --- | --- | --- | --- |
@@ -575,10 +573,8 @@ En outre, la création du programme 352 ne s’est pas traduite par l’adoption
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
-###### Tableau n° 2 : objectifs et indicateurs de performance retenus au titre du PAP pour 2020
-
 <!-- tableau id=p038-t205 pages=38 -->
-Tableau n° 2 : objectifs et indicateurs de performance retenus au titre du PAP pour 2020
+- **Titre** : Tableau n° 2 : objectifs et indicateurs de performance retenus au titre du PAP pour 2020
 
 |  | Objectifs de performance |  | Indicateurs de performance |
 | --- | --- | --- | --- |
@@ -621,16 +617,14 @@ Cour des comptes, Rapport sur la situation et les perspectives des finances publ
 
 40 COUR DES COMPTES
 
-### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2018
-
 <!-- tableau id=p040-t183 pages=40 -->
-Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2018
+- **Titre** : Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2018
 
 | N° 2018 | Recommandation formulée au sein de la note d’exécution budgétaire 2018 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Dans les PAP et les RAP, rapprocher les indicateurs de performance des outils de pilotage ministériels pour renforcer la cohérence avec les objectifs de la mission. | La DIE a supprimé, comme l’y invitait la Cour, l’indicateur mesurant le taux de consommation des crédits. Cependant, le décalage entre le calendrier de préparation du budget et celui de la sélection des projets n’a pas permis de lui substituer un indicateur alternatif portant sur l’avancement des projets. Il n’aurait pas été possible, faute de données, de définir des cibles cohérentes en termes de calendrier. L’adoption d’indicateurs de résultat a été privilégiée, orientés vers la performance énergétique et immobilière. La DB n’a pas fait évoluer le volet performance du programme 349. La transformation du sous-indicateur « délai d’instruction moyen des projets » en un sous-indicateur « délai d’instruction et de signature des contrats » aurait fait porter sur la seule DB l’atteinte d’un délai-cible reposant également sur d’autres administrations et sur le porteur du projet lui-même. | Pour ce qui concerne le programme 348, la Cour relève que les données disponibles permettraient, dès le PAP 2021, de construire un indicateur portant sur l’atteinte des cibles de dates de validation des programmes, de fin des consultations, de finalisation des études et de début des travaux. Ces données sont d’ailleurs suivies par la DIE. Pour ce qui relève du programme 349, la Cour estime nécessaire d’ajouter au délai d’instruction le délai de contractualisation, considérant qu’il revient à la direction du budget, en tant que chef de file, de s’assurer du respect de ces deux composantes. | Mise en œuvre incomplète |  |
 
-* Totalement mise en œuvre, mise en œuvre en cours, mise en œuvre incomplète, non mise en œuvre, refus, devenue sans objet ** recommandations faisant partie du référé n°2017-2207 du 19 juillet 2017.
+- **Note** : * Totalement mise en œuvre, mise en œuvre en cours, mise en œuvre incomplète, non mise en œuvre, refus, devenue sans objet ** recommandations faisant partie du référé n°2017-2207 du 19 juillet 2017.
 <!-- /tableau -->
 
 <!-- p. 41 -->

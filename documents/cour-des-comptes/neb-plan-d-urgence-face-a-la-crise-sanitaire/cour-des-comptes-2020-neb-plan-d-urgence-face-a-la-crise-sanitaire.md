@@ -358,9 +358,9 @@ Les crédits ouverts par LFR représentent 98,6 % des ressources de la mission. 
 | --- |
 | Graphique n° 3 : origine des crédits ouverts sur la mission (en Md€, en AE et CP) |
 | 80 70 60 TOTAL = 70,6 Md€ 50 40 69,59 30 20 10 0,88 0,10 0 LFR Dotation pour dépenses Fonds de concours accidentelles et imprévisibles (DDAI) |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus
+- **Source** : Cour des comptes d’après Chorus
+<!-- /tableau -->
 
 Le niveau des crédits ouverts sur la mission s’élève à environ 20 Md€ pour chacun des trois programmes 356 Activité partielle, 357 Fonds de solidarité et 358 Participations financières. Ils représentent, à eux trois, 88 % des ressources ouvertes sur la mission. Doté de 8,2 Md€, le programme 360 Compensation des exonérations présente, en comparaison, des ressources moins importantes.
 
@@ -587,10 +587,8 @@ Source : Cour des comptes d’après Chorus.
 
 La sous-consommation des crédits concerne les quatre programmes de la mission, dans des proportions toutefois différentes. Avec 11,7 Md€ de crédits non consommés, le programme 358 Participations financières présente l’écart le plus fort entre ressources et dépenses. Le plus faible écart (4,3 Md€) se situe sur le programme 360 Compensation des exonérations.
 
-###### Tableau n° 1 : mission Plan d’urgence – exécution 2020 par programme (en Md€)
-
 <!-- tableau id=p027-t280 pages=27 -->
-Tableau n° 1 : mission Plan d’urgence – exécution 2020 par programme (en Md€)
+- **Titre** : Tableau n° 1 : mission Plan d’urgence – exécution 2020 par programme (en Md€)
 
 | Programme | Crédits ouverts | Dépenses | Écart | en % |
 | --- | --- | --- | --- | --- |
@@ -599,9 +597,9 @@ Tableau n° 1 : mission Plan d’urgence – exécution 2020 par programme (en M
 | P 358 (participations financières) | 20,0 | 8,3 | 11,7 | 58% |
 | P 360 (exonérations de cotisations) | 8,2 | 3,9 | 4,3 | 52% |
 | Total | 70,6 | 41,8 | 28,8 | 41% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus
+- **Source** : Cour des comptes d’après Chorus
+<!-- /tableau -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
@@ -726,10 +724,8 @@ La Cour estime néanmoins qu’au-delà des incertitudes liées à la crise, les
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
 
-###### Tableau n° 2 : suivi de l’activité partielle et estimation du coût mensuel par la Dares en 2020 (au 2 février 2021)
-
 <!-- tableau id=p036-t204 pages=36 -->
-Tableau n° 2 : suivi de l’activité partielle et estimation du coût mensuel par la Dares en 2020 (au 2 février 2021)
+- **Titre** : Tableau n° 2 : suivi de l’activité partielle et estimation du coût mensuel par la Dares en 2020 (au 2 février 2021)
 
 |  | Mars | Avril | Mai | Juin | Juillet | Août | Sept. | Oct. | Nov. | Déc. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -739,9 +735,9 @@ Tableau n° 2 : suivi de l’activité partielle et estimation du coût mensuel 
 | › Nombre de salariés (millions) | 6,7 | 8,3 | 6,8 | 3,1 | 1,7 | 1,0 | 1,1 | 1,4 | 2,5 | 1,5 |
 | › Nombre d'heures (millions) | 313 | 809 | 422 | 187 | 106 | 57 | 65 | 68 | 196 | 126 |
 | › Montant total d’indemnisation estimé (en Md€) | 3,3 | 8,6 | 4,6 | 2,3 | 1,4 | 0,8 | 0,9 | 0,9 | 2,3 | 2,0 |
-<!-- /tableau -->
 
-Source : Dares - Situation sur le marché du travail durant la crise sanitaire au 2 février 2021
+- **Source** : Dares - Situation sur le marché du travail durant la crise sanitaire au 2 février 2021
+<!-- /tableau -->
 
 #### 2.1.5 Les indicateurs de performance
 
@@ -889,10 +885,8 @@ La participation des régions a fait l’objet, dès la création du fonds, de d
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
-###### Tableau n° 3 : contributions des collectivités territoriales au fonds de solidarité au 31 décembre 2020 (en M€)
-
 <!-- tableau id=p042-t204 pages=42 -->
-Tableau n° 3 : contributions des collectivités territoriales au fonds de solidarité au 31 décembre 2020 (en M€)
+- **Titre** : Tableau n° 3 : contributions des collectivités territoriales au fonds de solidarité au 31 décembre 2020 (en M€)
 
 | Régions | Montant prévu | Montant versé | Écart |
 | --- | --- | --- | --- |
@@ -902,9 +896,9 @@ Tableau n° 3 : contributions des collectivités territoriales au fonds de solid
 | dont Martinique | 2,2 | 2,0 | 0,2 |
 | Collectivités d'outre-mer | 3,3 | 3,2 | 0,1 |
 | TOTAL | 503,4 | 475,0 | 28,4 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après DGFiP
+- **Source** : Cour des comptes d’après DGFiP
+<!-- /tableau -->
 
 La Cour relève que, contrairement à la réglementation comptable et budgétaire, les contributions des régions ont été comptabilisées en dépenses d’investissement, alors qu’il s’agit de dépenses d’intervention normalement classées en section de fonctionnement. Cette pratique s’appuie sur une circulaire28 dépourvue de toute base légale, qui accorde aux collectivités territoriales une dérogation exceptionnelle visant à permettre aux collectivités concernées de financer cette dépense par l’emprunt. Compte tenu de son objet, la Cour estime, comme elle l’a indiqué dans le chapitre consacré au fonds de solidarité du rapport public annuel 202129, que la contribution des collectivités territoriales au fonds de solidarité devrait être comptabilisée en dépenses de fonctionnement dans leurs comptes 2020.
 
@@ -1264,10 +1258,8 @@ La LFR 4 a réévalué les crédits ouverts en LFR 3 au titre du premier confine
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
 
-###### Tableau n° 4 : Évolution des crédits ouverts sur le programme 360
-
 <!-- tableau id=p060-t192 pages=60 -->
-Tableau n° 4 : Évolution des crédits ouverts sur le programme 360
+- **Titre** : Tableau n° 4 : Évolution des crédits ouverts sur le programme 360
 
 | (en Md€) | + | Décomposition Crédits LFR 3 pour 2020 | Décomposition des crédits LFR 4 pour 2020 › Réévaluation de la prévision de la LFR 3 | Décomposition des crédits LFR 4 pour 2020 › Nouvelles mesures sanitaires septembre - décembre 2020 | TOTAL |
 | --- | --- | --- | --- | --- | --- |
@@ -1278,9 +1270,9 @@ Tableau n° 4 : Évolution des crédits ouverts sur le programme 360
 | › | Artistes-auteurs | - | 0,1 |  |  |
 |  | Aide au paiement | 1,6 | 0,1 | 1,3 | 3,0 |
 |  | TOTAL | 3,9 | 1,3 | 3,0 | 8,2 |
-<!-- /tableau -->
 
-Source : DSS
+- **Source** : DSS
+<!-- /tableau -->
 
 Les crédits ouverts en LFR 3 ont été majorés à hauteur de 0,4 Md€ pour les employeurs et de 0,9 Md€ au titre des travailleurs indépendants et des artistes-auteurs, dont le besoin budgétaire n’avait pas été pris en compte au stade de la LFR 3, soit 1,3 Md€ au total. S’agissant des employeurs, la révision reposait sur les données de masse salariale et de cotisations liquidées arrêtées au 1er septembre, ainsi que les modifications de répartition des secteurs S1 et S1 bis ; l’hypothèse de 50 % d’employeurs éligibles en S1 bis a été reconduite.
 
@@ -1314,10 +1306,8 @@ Pour les exonérations, 2,3 Md€ ont été versés à l’Acoss et à la CCMSA 
 
 Une convention du 23 octobre 2020 entre la DSS, la direction du budget (DB), l’Acoss, la CCMSA et d’autres organismes sociaux42 a chargé l’Acoss et la CCMSA de centraliser les versements des avances de l’État et de les répartir entre les différents attributaires sur la base d’une clé prévisionnelle de répartition fournie par la DSS. Chaque organisme attributaire établit a posteriori la facturation à l’État sur la base des montants constatés.
 
-###### Tableau n° 5 : répartition entre organismes des crédits budgétaires versés à titre d’avance pour la compensation des exonérations
-
 <!-- tableau id=p062-t303 pages=62 -->
-Tableau n° 5 : répartition entre organismes des crédits budgétaires versés à titre d’avance pour la compensation des exonérations
+- **Titre** : Tableau n° 5 : répartition entre organismes des crédits budgétaires versés à titre d’avance pour la compensation des exonérations
 
 | Attributaire | Quote part | Montant | 30-oct | 13-nov | 15-déc |
 | --- | --- | --- | --- | --- | --- |
@@ -1331,9 +1321,9 @@ Tableau n° 5 : répartition entre organismes des crédits budgétaires versés 
 | FNAL | 1,20% | 27 512 100,00 | 11 961 782,61 | 11 961 782,61 | 3 588 534,78 |
 | Unédic | 15,01% | 345 211 350,00 | 150 091 891,30 | 150 091 891,30 | 45 027 567,40 |
 | Total | 100,00% | 2 300 000 000 | 1 000 000 000 | 1 000 000 000 | 300 000 000 |
-<!-- /tableau -->
 
-Source : DSS
+- **Source** : DSS
+<!-- /tableau -->
 
 Pour l’aide au paiement, un arrêté du 29 octobre 2020 pris par la DSS a planifié le versement de 1,6 Md€ de crédits budgétaires avant le 31 décembre 2020 : 1 504 M€ versés en trois fractions égales pour l’Acoss le 30 octobre, le 13 novembre et le 15 décembre ; 96 M€ l’ont été à la CCMSA le 30 octobre. L’Acoss et la CCMSA assurent à leur niveau la répartition entre les régimes et les autres attributaires sociaux des crédits versés par l’État en fonction de l’aide au paiement utilisée par les bénéficiaires de cette mesure.
 
@@ -1374,10 +1364,8 @@ Les éléments d’analyse qui suivent, transmis par la direction de la sécurit
 <!-- p. 65 -->
 <!-- entete-page: MISSION PLAN D’URGENCE FACE À LA CRISE SANITAIRE 65 -->
 
-###### Tableau n° 6 : montants déclarés par les employeurs de salariés au titre du premier confinement – par secteur d’activité défini pour l’application des mesures d’exonération et d’aide au paiement44 :
-
 <!-- tableau id=p065-t216 pages=65 -->
-Tableau n° 6 : montants déclarés par les employeurs de salariés au titre du premier confinement – par secteur d’activité défini pour l’application des mesures d’exonération et d’aide au paiement44 :
+- **Titre** : Tableau n° 6 : montants déclarés par les employeurs de salariés au titre du premier confinement – par secteur d’activité défini pour l’application des mesures d’exonération et d’aide au paiement44 :
 
 | en M€ | Aide au paiement | Exonérations | Total | Soit |
 | --- | --- | --- | --- | --- |
@@ -1386,14 +1374,12 @@ Tableau n° 6 : montants déclarés par les employeurs de salariés au titre du 
 | S 2 | 179 | 108 | 287 | 9% |
 | Autres | 245 | 220 | 465 | 15% |
 | Total général | 1 675 | 1 387 | 3 062 | 100% |
+
+- **Source** : Acoss – données provisoires issues des DSN effectuées en 2020 et en janvier 2021
 <!-- /tableau -->
 
-Source : Acoss – données provisoires issues des DSN effectuées en 2020 et en janvier 2021
-
-###### Tableau n° 7 : montants déclarés par les employeurs de salariés au titre du premier confinement - selon la taille des entreprises45 :
-
 <!-- tableau id=p065-t377 pages=65 -->
-Tableau n° 7 : montants déclarés par les employeurs de salariés au titre du premier confinement - selon la taille des entreprises45 :
+- **Titre** : Tableau n° 7 : montants déclarés par les employeurs de salariés au titre du premier confinement - selon la taille des entreprises45 :
 
 | Salariés | Aide au paiement + exonérations | Soit | Aide au paiement | Soit | Exoné-rations | soit |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1404,9 +1390,9 @@ Tableau n° 7 : montants déclarés par les employeurs de salariés au titre du 
 | 100-249 | 358 | 12% | 154 | 9% | 204 | 15% |
 | > 250/ autres | 45 | 1% | 28 | 2% | 17 | 1% |
 | Total | 3 062 | 100% | 1675 | 100% | 1387 | 100% |
-<!-- /tableau -->
 
-Source : Acoss – données provisoires issues des DSN effectuées en 2020 et en janvier 2021
+- **Source** : Acoss – données provisoires issues des DSN effectuées en 2020 et en janvier 2021
+<!-- /tableau -->
 
 [^44]: 44 La répartition entre catégories « S1 », « S1 bis » et « S2 » est faite sur la base de listes de codes NAF qui ne peuvent être exhaustives étant donné l’absence de correspondance complète entre les activités éligibles et le nomenclature Insee et l’absence de liste limitative d’activités pour les secteurs « S2 ». Les activités catégorisées comme « autres » se répartissent pour l’essentiel entre les secteurs S1 bis et S2. 45 Certaines déclarations faites par des entreprises de plus de 250 salariés sont en cours d’analyse par l’Acoss et donneront lieu, le cas échéant, à des actions visant à s’assurer de l’éligibilité des établissements.
 
@@ -1694,10 +1680,8 @@ Certification des comptes 2019 du régime général de sécurité sociale, mai 2
 
 82 COUR DES COMPTES
 
-#### Annexe n° 2 : Tableaux de suivi de l’activité partielle (au 2 février 2021)
-
 <!-- tableau id=p082-t218 pages=82 -->
-Annexe n° 2 : Tableaux de suivi de l’activité partielle (au 2 février 2021)
+- **Titre** : Annexe n° 2 : Tableaux de suivi de l’activité partielle (au 2 février 2021)
 
 | Estimations au 21 décembre › Nombre de salariés effectivement placés en activité partielle (millions) Nombre d'EQTP effectivement placés en activité partielle (millions) Nombre d'heures (millions) Montant d'indemnisation (Md€) | mars-20 avr-20 mai-20 juin-20 juil-20 août-20 sept-20 oct-20 nov-20 › 6,9 8,4 7,0 3,6 2,0 1,2 1,3 1,8 3,1 2,4 2,3 4,7 3,1 1,6 0,7 0,5 0,5 0,6 1,7 1,1 321 816 429 219 124 68 80 84 233 197 3,3 8,6 4,6 2,3 1,4 0,8 0,9 0,9 2,3 2,0 | dec-20 › 6,9 8,4 7,0 3,6 2,0 1,2 1,3 1,8 3,1 2,4 2,3 4,7 3,1 1,6 0,7 0,5 0,5 0,6 1,7 1,1 321 816 429 219 124 68 80 84 233 197 3,3 8,6 4,6 2,3 1,4 0,8 0,9 0,9 2,3 2,0 |
 | --- | --- | --- |
@@ -1711,5 +1695,5 @@ Annexe n° 2 : Tableaux de suivi de l’activité partielle (au 2 février 2021)
 | Taux de transformation DI / DAP au 31 janvier |  |  |
 | Nombre de demandes Nombre de salariés | 92% 93% 83% 43% 45% 36% 38% 61% 76% 49% 59% 67% 53% 25% 20% 14% 15% 23% 33% 20% |  |
 
-Source : ASP-DGEFP-Dares – Extraction du SI APART du 01 février 2021, s’arrêtant aux données du 31 janvier 2021; enquête Acemo-Covid-19. Calculs :Dares. Champ : France.
+- **Source** : ASP-DGEFP-Dares – Extraction du SI APART du 01 février 2021, s’arrêtant aux données du 31 janvier 2021; enquête Acemo-Covid-19. Calculs :Dares. Champ : France.
 <!-- /tableau -->

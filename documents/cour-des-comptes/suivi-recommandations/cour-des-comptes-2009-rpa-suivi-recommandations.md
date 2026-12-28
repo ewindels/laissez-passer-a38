@@ -3572,10 +3572,8 @@ Le mouvement quantitatif s’est poursuivi depuis 2005, mais ne s’est pas ampl
 
 BILAN D'ÉTAPE DE L'INTERCOMMUNALITÉ EN FRANCE 217
 
-###### Les EPCI au 1er janvier 2008
-
 <!-- tableau id=p198-t191 pages=198 -->
-Les EPCI au 1er janvier 2008
+- **Titre** : Les EPCI au 1er janvier 2008
 
 | Type d’EPCI | Nombre d’EPCI | Nombre de communes regroupées | Population en millions d’habitants |
 | --- | --- | --- | --- |
@@ -3653,10 +3651,8 @@ BILAN D'ÉTAPE DE L'INTERCOMMUNALITÉ EN FRANCE 221
 
 Les groupements sans fiscalité propre, des syndicats de communes pour l’essentiel, représentent toujours plus de 86 % du nombre total des EPCI : ils étaient encore 16 098 au début de 2008. Leur nombre a donc peu baissé (- 2,3 %) depuis le 1er janvier 2005, bien moins qu’entre 1999 et 2005 (- 10,9 %), où il était passé de 18 504 à 16 486.
 
-###### Nombre de groupements sans fiscalité propre ou syndicats au 1er janvier 2008
-
 <!-- tableau id=p202-t306 pages=202 -->
-Nombre de groupements sans fiscalité propre ou syndicats au 1er janvier 2008
+- **Titre** : Nombre de groupements sans fiscalité propre ou syndicats au 1er janvier 2008
 
 |  |  |
 | --- | --- |
@@ -3830,10 +3826,8 @@ BILAN D'ÉTAPE DE L'INTERCOMMUNALITÉ EN FRANCE 231
 
 Mais a contrario les effectifs des communes n’ont pas été réduits ; ils ont même augmenté de 29 000 agents, sans qu’il soit possible de répartir cette augmentation en distinguant les communes membres d’une intercommunalité de celles qui demeurent isolées (environ 3 150).
 
-##### Evolution des effectifs des communes et des groupements de communes
-
 <!-- tableau id=p212-t291 pages=212 -->
-Evolution des effectifs des communes et des groupements de communes
+- **Titre** : Evolution des effectifs des communes et des groupements de communes
 
 | (au 31 décembre) | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3854,10 +3848,8 @@ Les recettes d’investissement des EPCI à fiscalité propre ont augmenté de 2
 
 ###### Les données publiées relatives à « l’équilibre financier » global des EPCI à fiscalité propre sont incomplètes, mais elles permettent néanmoins de constater un recours croissant à l’emprunt.
 
-###### (en M€)
-
 <!-- tableau id=p213-t281 pages=213 -->
-(en M€)
+- **Titre** : (en M€)
 
 |  | 2003 | 2004 | 2005 | 2006 | 2007* |
 | --- | --- | --- | --- | --- | --- |
@@ -3919,10 +3911,8 @@ La croissance du produit des impôts locaux prélevés par les communes et les E
 
 <!-- p. 216 -->
 
-##### Partage de l’augmentation du produit des impôts au sein du "bloc communal" au cours de la période 2003 – 2007
-
 <!-- tableau id=p216-t186 pages=216 -->
-Partage de l’augmentation du produit des impôts au sein du "bloc communal" au cours de la période 2003 – 2007
+- **Titre** : Partage de l’augmentation du produit des impôts au sein du "bloc communal" au cours de la période 2003 – 2007
 
 | En millions d’euros courants | En millions d’euros courants › Produits des impôts en 2002 | En millions d’euros courants › 2003 moins 2002 |  | En millions d’euros courants › 2004 moins 2002 | En millions d’euros courants › Produit des impôts 2005 moins 2002 | En millions d’euros courants › en 2006 moins 2002 | En millions d’euros courants › 2007 moins 2002 | En millions d’euros courants › Somme des différences |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4023,10 +4013,8 @@ C’est pourquoi, la Cour émet le souhait qu’à l’occasion des réflexions 
 
 BILAN D'ÉTAPE DE L'INTERCOMMUNALITÉ EN FRANCE 241
 
-###### Tableau 1 – EPCI à fiscalité propre – population regroupée (en millions d’habitants)
-
 <!-- tableau id=p222-t663 pages=222 -->
-Tableau 1 – EPCI à fiscalité propre – population regroupée (en millions d’habitants)
+- **Titre** : Tableau 1 – EPCI à fiscalité propre – population regroupée (en millions d’habitants)
 
 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -4039,10 +4027,8 @@ Tableau 1 – EPCI à fiscalité propre – population regroupée (en millions d
 
 242 COUR DES COMPTES
 
-###### Tableau 2 – Evolution du nombre d’EPCI à fiscalité propre de 1999 à 2008 et population couverte
-
 <!-- tableau id=p223-t169 pages=223 -->
-Tableau 2 – Evolution du nombre d’EPCI à fiscalité propre de 1999 à 2008 et population couverte
+- **Titre** : Tableau 2 – Evolution du nombre d’EPCI à fiscalité propre de 1999 à 2008 et population couverte
 
 | Résultats au 1er janvier | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4083,7 +4069,7 @@ Tableau 2 – Evolution du nombre d’EPCI à fiscalité propre de 1999 à 2008 
 <!-- p. 224 -->
 
 <!-- tableau id=p224-t152 pages=224 -->
-BILAN D'ÉTAPE DE L'INTERCOMMUNALITÉ EN FRANCE 243
+- **Titre** : BILAN D'ÉTAPE DE L'INTERCOMMUNALITÉ EN FRANCE 243
 
 | Communautés de villes* |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4102,7 +4088,7 @@ BILAN D'ÉTAPE DE L'INTERCOMMUNALITÉ EN FRANCE 243
 | › nombre de communes | 17 551 | 15 333 | 13 180 | 9 809 | 6 924 | 5 254 | 4 376 | 3 762 | 3 270 | 3 045 |
 | › population**totale | 27 619 239 | 24 574 146 | 21 304 032 | 16 625 913 | 12 960 479 | 11 199 336 | 10 034 150 | 9 063 190 | 8 466 158 | 8 378 892 |
 
-* la loi du 12 juillet 1999 prévoyait la disparition des districts et des communautés de villes qui se transforment en CU, CA ou CC au 1er janvier 2002 au plus tard. ** la population correspond à la population toale au recensement de 1999 corrigée des recensements complémentaires, le cas échéant TPU : Taxe Professionnel Unique
+- **Note** : * la loi du 12 juillet 1999 prévoyait la disparition des districts et des communautés de villes qui se transforment en CU, CA ou CC au 1er janvier 2002 au plus tard. ** la population correspond à la population toale au recensement de 1999 corrigée des recensements complémentaires, le cas échéant TPU : Taxe Professionnel Unique
 <!-- /tableau -->
 
 <!-- tableau id=p224-t299 pages=224 -->
@@ -4122,10 +4108,8 @@ BILAN D'ÉTAPE DE L'INTERCOMMUNALITÉ EN FRANCE 243
 <!-- p. 225 -->
 <!-- entete-page: 244 COUR DES COMPTES -->
 
-##### Tableau 3 – Evolution du nombre de syndicats de communes
-
 <!-- tableau id=p225-t214 pages=225 -->
-Tableau 3 – Evolution du nombre de syndicats de communes
+- **Titre** : Tableau 3 – Evolution du nombre de syndicats de communes
 
 |  | 1972 | 1999 | 2008 |
 | --- | --- | --- | --- |
@@ -4209,10 +4193,8 @@ Tableau 5 - Budgets 2008 des groupements de communes à fiscalité propre (dépe
 
 246 COUR DES COMPTES
 
-###### Tableau 5 - Budgets 2008 des groupements de communes à fiscalité propre (recettes)
-
 <!-- tableau id=p227-t167 pages=227 -->
-Tableau 5 - Budgets 2008 des groupements de communes à fiscalité propre (recettes)
+- **Titre** : Tableau 5 - Budgets 2008 des groupements de communes à fiscalité propre (recettes)
 
 | en millions d'euros | CU | CA | SAN | CC à TPU | CC 4 taxes | CA CU SAN | Toutes CC | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4464,10 +4446,8 @@ Les données communiquées par la DREES au 31 décembre 200782 font ressortir un
 <!-- p. 240 -->
 <!-- entete-page: 262 COUR DES COMPTES -->
 
-###### Tableau 1 Evolution des capacités installées d’après les données du Fichier national des établissements sanitaires et Sociaux (FINESS)
-
 <!-- tableau id=p240-t209 pages=240 -->
-Tableau 1 Evolution des capacités installées d’après les données du Fichier national des établissements sanitaires et Sociaux (FINESS)
+- **Titre** : Tableau 1 Evolution des capacités installées d’après les données du Fichier national des établissements sanitaires et Sociaux (FINESS)
 
 |  | 31/12/2003 EHPA2003 | 31/12/2007 FINESS (2) | Evolution |
 | --- | --- | --- | --- |
@@ -4482,10 +4462,8 @@ Tableau 1 Evolution des capacités installées d’après les données du Fichie
 
 L’évolution de ces capacités entre 2003 et 2007 ayant été moins rapide que celle de la population des personnes de 75 ans ou plus, il en résulte une nouvelle baisse des taux d’équipement sur cette période, forte pour les Unités de soins longue durée (USLD) et moins sensible pour les maisons de retraite.
 
-###### Tableau 2 - Evolution du taux d'équipement pour 1000 personnes de 75 ans ou plus
-
 <!-- tableau id=p240-t485 pages=240 -->
-Tableau 2 - Evolution du taux d'équipement pour 1000 personnes de 75 ans ou plus
+- **Titre** : Tableau 2 - Evolution du taux d'équipement pour 1000 personnes de 75 ans ou plus
 
 |  | EHPA2003 | FINESS 2007 |
 | --- | --- | --- |
@@ -4494,9 +4472,9 @@ Tableau 2 - Evolution du taux d'équipement pour 1000 personnes de 75 ans ou plu
 | Unités de soins de longue durée | 17 | 13 |
 | Autres établissements | 1 | 1 |
 | TOTAL | 143 | 133 |
-<!-- /tableau -->
 
-Source : DREES. N.B. : La population des personnes de 75 ans ou plus au 31/12/2007 n'étant pas encore disponible, la référence prise pour le calcul des taux d’équipement  est la population au 1er janvier pour que les taux d'équipements des deux années soient calculés de façon identique. Les taux d'équipement ainsi calculés sont donc un peu plus élevés que ceux basés sur la population au 31 décembre de l'année.
+- **Source** : DREES. N.B. : La population des personnes de 75 ans ou plus au 31/12/2007 n'étant pas encore disponible, la référence prise pour le calcul des taux d’équipement est la population au 1er janvier pour que les taux d'équipements des deux années soient calculés de façon identique. Les taux d'équipement ainsi calculés sont donc un peu plus élevés que ceux basés sur la population au 31 décembre de l'année.
+<!-- /tableau -->
 
 <!-- p. 241 -->
 
@@ -4762,10 +4740,8 @@ Néanmoins, et en dépit des avancées dans la connaissance et le chiffrage des 
 
 LA PRISE EN CHARGE DES PERSONNES AGÉES DÉPENDANTES 279
 
-###### Tableau 5 Coût du Plan solidarité grand âge99
-
 <!-- tableau id=p257-t191 pages=257 -->
-Tableau 5 Coût du Plan solidarité grand âge99
+- **Titre** : Tableau 5 Coût du Plan solidarité grand âge99
 
 | Mesure prévue par le PSGA | Chiffrage présenté à la presse (juin 2006) | Coût réévalué 100 |
 | --- | --- | --- |

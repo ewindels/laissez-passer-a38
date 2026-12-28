@@ -628,7 +628,9 @@ Le PLF 2026 prévoit une baisse de plafond de taxes affectées pour 4,6 M€. Il
 
 ## Évaluation des recettes du budget général
 
-<!-- tableau id=p027-t191 pages=27 unite="(en millions d'euros)" -->
+<!-- tableau id=p027-t191 pages=27 -->
+- **Unité** : (en millions d'euros)
+
 | Désignation des recettes | Évaluations › initiales (LFI) pour 2025 | Évaluations › révisées pour 2025 | Évaluations › pour 2026 |
 | --- | --- | --- | --- |
 | A. Recettes fiscales | 493 186 | 495 065 | 513 756 |
@@ -2045,7 +2047,7 @@ BARÈME EN PUISSANCE ADMINISTRATIVE POUR LES ANNÉES À COMPTER DE 2028
 (19) « Art. L. 421-66. – Pour le véhicule qui comporte au moins huit places assises et qui est détenu par une personne morale, est appliqué l’abattement suivant, exprimé en grammes par kilomètre ou en chevaux administratifs, et déterminé en fonction de la date de première immatriculation du véhicule au sens de l’article L. 421-5 :
 
 <!-- tableau id=p069-t299 pages=69 -->
-«
+- **Titre** : «
 
 | Date de première immatriculation du véhicule | Abattement (g/km) | Abattement (CV) |
 | --- | --- | --- |
@@ -2072,7 +2074,7 @@ BARÈME EN PUISSANCE ADMINISTRATIVE POUR LES ANNÉES À COMPTER DE 2028
 (25) « Art. L. 421-77. – Pour le véhicule qui comporte au moins huit places assises et qui est détenu par une personne morale, est appliqué l’abattement suivant, exprimé en kilogrammes et déterminé en fonction de la date de première immatriculation du véhicule au sens de l’article L. 421-5 :
 
 <!-- tableau id=p069-t596 pages=69 -->
-«
+- **Titre** : «
 
 | Date de première immatriculation du véhicule | Abattement (kg) |
 | --- | --- |
@@ -2107,7 +2109,7 @@ BARÈME EN PUISSANCE ADMINISTRATIVE POUR LES ANNÉES À COMPTER DE 2028
 (35) « Art. L. 421-79-1. – Le véhicule dont la source d’énergie comprend l’électricité ou l’hydrogène et ne relevant pas de l’article L. 421-79 fait l’objet d’une exonération ou d’un abattement, exprimé en kilogrammes, déterminé en fonction de la date de sa première immatriculation au sens de l’article L. 421-5 et de ses caractéristiques techniques, dans les conditions suivantes :
 
 <!-- tableau id=p070-t398 pages=70 -->
-«
+- **Titre** : «
 
 | Date de première immatriculation | Micro- hybride | Hybride non rechargeable | Hybride rechargeable | Électrique | Hydrogène |
 | --- | --- | --- | --- | --- | --- |
@@ -2118,7 +2120,7 @@ BARÈME EN PUISSANCE ADMINISTRATIVE POUR LES ANNÉES À COMPTER DE 2028
 | ›››› En 2027 | Aucun abattement | Abattement de 100 kg | Abattement de 200 kg* | Abattement de 600 kg | Exonération |
 | ›››› A compter du 1er janvier 2028 | Aucun abattement | Abattement de 100 kg | Abattement de 200 kg* | Abattement de 600 kg | Abattement de 600 kg |
 
-* dans la limite de 15 % de la masse en ordre de marche
+- **Note** : * dans la limite de 15 % de la masse en ordre de marche
 <!-- /tableau -->
 
 » ;
@@ -2211,8 +2213,9 @@ BARÈME EN PUISSANCE ADMINISTRATIVE
 
 (49) a) Au 1er janvier 2026 :
 
-<!-- tableau id=p072-t248 pages=72 unite="(En euros.)" -->
-«
+<!-- tableau id=p072-t248 pages=72 -->
+- **Titre** : «
+- **Unité** : (En euros.)
 
 | Catégorie d’émissions de polluants | Tarif annuel |
 | --- | --- |
@@ -2225,8 +2228,9 @@ BARÈME EN PUISSANCE ADMINISTRATIVE
 
 (50) b) Au 1er janvier 2027 :
 
-<!-- tableau id=p072-t389 pages=72 unite="(En euros.)" -->
-«
+<!-- tableau id=p072-t389 pages=72 -->
+- **Titre** : «
+- **Unité** : (En euros.)
 
 | Catégorie d’émissions de polluants | Tarif annuel |
 | --- | --- |
@@ -2239,8 +2243,9 @@ BARÈME EN PUISSANCE ADMINISTRATIVE
 
 (51) c) Au 1er janvier 2028 :
 
-<!-- tableau id=p072-t530 pages=72 unite="(En euros.)" -->
-«
+<!-- tableau id=p072-t530 pages=72 -->
+- **Titre** : «
+- **Unité** : (En euros.)
 
 | Catégorie d’émissions de polluants | Tarif annuel |
 | --- | --- |
@@ -2725,7 +2730,7 @@ Le présent article propose différents correctifs en matière de fiscalité des
 (2) 1° Les deux dernières lignes du tableau du second alinéa de l’article L. 312-24 sont remplacées par deux lignes ainsi rédigées :
 
 <!-- tableau id=p085-t253 pages=85 -->
-«
+- **Titre** : «
 
 |  |  |
 | --- | --- |
@@ -2750,7 +2755,7 @@ Carburéacteurs et essences 77,647
 (5) a) Le tableau du deuxième alinéa est ainsi rédigé :
 
 <!-- tableau id=p085-t428 pages=85 -->
-«
+- **Titre** : «
 
 | CATÉGORIE FISCALE (COMBUSTIBLE) | TARIF NORMAL EN 2025 (€/MWh) |
 | --- | --- |
@@ -2769,7 +2774,7 @@ Carburéacteurs et essences 77,647
 (9) b) Le tableau du deuxième alinéa est ainsi rédigé :
 
 <!-- tableau id=p085-t652 pages=85 -->
-«
+- **Titre** : «
 
 | CATÉGORIE FISCALE (ÉLECTRICITÉ) | TARIF NORMAL EN 2026 (€/MWh) |
 | --- | --- |
@@ -2832,7 +2837,7 @@ TARIF NORMAL EN 2027
 (24) b) Le tableau du second alinéa est ainsi rédigé :
 
 <!-- tableau id=p086-t540 pages=86 -->
-«
+- **Titre** : «
 
 | Exposition au prix de l’électricité ou à la concurrence internationale des activités industrielles | Conditions d’application | Tarif réduit (€/MWh) |
 | --- | --- | --- |
@@ -3178,8 +3183,9 @@ derniers
 
 (92) « Art. L. 433-56. – Le tarif, exprimé en euro par tonne et déterminé en fonction de la dangerosité des déchets, de l’année civile considérée et, le cas échéant, à compter de 2027, de l’application de l’indexation prévue au dernier l’article L. 433-55, est le suivant :
 
-<!-- tableau id=p094-t629 pages=94 unite="(en euros par tonne)" -->
-«
+<!-- tableau id=p094-t629 pages=94 -->
+- **Titre** : «
+- **Unité** : (en euros par tonne)
 
 | Dangerosité des déchets | Tarif en 2026 | Tarif en 2027 | Tarif en 2028 | Tarif en 2029 | Tarif en 2030 |
 | --- | --- | --- | --- | --- | --- |
@@ -3364,8 +3370,9 @@ derniers
 
 (175) « Art. L. 433-85. – Le tarif, exprimé en euro par tonne et déterminé en fonction de la dangerosité des déchets, de la performance de l’installation au sens de l’article L. 433-86, de l’année civile considérée et, le cas échéant, à compter de 2027, de l’application de l’indexation prévue au dernier alinéa de l’article L. 433-84, est le suivant :
 
-<!-- tableau id=p097-t586 pages=97 unite="(en euros par tonne)" -->
-«
+<!-- tableau id=p097-t586 pages=97 -->
+- **Titre** : «
+- **Unité** : (en euros par tonne)
 
 | Dangerosité des déchets | Performance de l’installation | Tarif en 2026 | Tarif en 2027 | Tarif en 2028 | Tarif en 2029 | Tarif en 2030 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3400,8 +3407,9 @@ derniers
 
 (185) « Art. L. 433-89. – Le tarif pour les résidus de tri performant prévu à l’article L. 433-88, exprimé en euro par tonne et déterminé en fonction de l’année civile considérée, est le suivant :
 
-<!-- tableau id=p098-t337 pages=98 unite="(en euros par tonne)" -->
-«
+<!-- tableau id=p098-t337 pages=98 -->
+- **Titre** : «
+- **Unité** : (en euros par tonne)
 
 | Tarif en 2026 | Tarif en 2027 | Tarif en 2028 | Tarif en 2029 | Tarif en 2030 |
 | --- | --- | --- | --- | --- |
@@ -3563,7 +3571,9 @@ derniers
 <!-- p. 101 -->
 <!-- entete-page: Projet de loi de finances 101 -->
 
-<!-- tableau id=p101-t129 pages=101 unite="(en euros par tonne)" -->
+<!-- tableau id=p101-t129 pages=101 -->
+- **Unité** : (en euros par tonne)
+
 | Tarif en 2026 | Tarif en 2027 | Tarif en 2028 | Tarif en 2029 | Tarif en 2030 |
 | --- | --- | --- | --- | --- |
 | 30 | 60 | 90 | 120 | 150 |
@@ -3915,7 +3925,7 @@ l’article 43 de la loi de finances pour 2000 précitée
 sont insérées cinq lignes ainsi rédigées :
 
 <!-- tableau id=p106-t204 pages=106 -->
-«
+- **Titre** : «
 
 |  |  |  |
 | --- | --- | --- |
@@ -4231,7 +4241,7 @@ Cette taxe temporaire permettra ainsi, dans l’attente d’une solution europé
 (90) « Art. L. 314-24-1. – Pour les années 2025 et 2026, les taux, tarifs et minima de perception de l’accise exigible en métropole pour les catégories fiscales définies aux articles L. 314-13 à L. 314-15-1 et, pour l’année 2026, l’application de l’indexation prévue à l’article L. 314-24 sont les suivants :
 
 <!-- tableau id=p114-t348 pages=114 -->
-«
+- **Titre** : «
 
 | CATÉGORIE FISCALE | PARAMÈTRES DE L’ACCISE | MONTANT APPLICABLE EN 2025 | MONTANT APPLICABLE EN 2026 |
 | --- | --- | --- | --- |
@@ -4257,7 +4267,7 @@ Cette taxe temporaire permettra ainsi, dans l’attente d’une solution europé
 <!-- entete-page: Projet de loi de finances 115 -->
 
 <!-- tableau id=p115-t129 pages=115 -->
-«
+- **Titre** : «
 
 | CATÉGORIE FISCALE | PARAMÈTRES DE L’ACCISE | MONTANT APPLICABLE EN 2026 |
 | --- | --- | --- |
@@ -4273,7 +4283,7 @@ Cette taxe temporaire permettra ainsi, dans l’attente d’une solution europé
 (92) « Art. L. 314-24-3. – Pour les années 2025 et 2026, les taux, tarifs et minima de perception de l’accise exigible en métropole, pour les catégories fiscales définies aux articles L. 314-16-1 et L. 314-16-2 et, pour l’année 2026, l’application de l’indexation prévue à l’article L. 314-24 sont les suivants :
 
 <!-- tableau id=p115-t400 pages=115 -->
-«
+- **Titre** : «
 
 | CATÉGORIE FISCALE | PARAMÈTRES DE L’ACCISE | MONTANT APPLICABLE EN 2025 | MONTANT APPLICABLE EN 2026 |
 | --- | --- | --- | --- |
@@ -4290,7 +4300,7 @@ Cette taxe temporaire permettra ainsi, dans l’attente d’une solution europé
 (93) « Art. L. 314-24-4. – Les taux de l’accise exigible en métropole, pour les catégories fiscales définies aux articles L. 314-17 et L. 314-18 sont, pour l’année 2026, les suivants :
 
 <!-- tableau id=p115-t690 pages=115 -->
-«
+- **Titre** : «
 
 | CATÉGORIE FISCALE | PARAMÈTRES DE L’ACCISE | MONTANT APPLICABLE EN 2026 |
 | --- | --- | --- |
@@ -4509,7 +4519,7 @@ Il est prévu une entrée en vigueur au 1er janvier 2026. En outre, afin de ne p
 (3) a) Le tableau du second alinéa du I est remplacé par le tableau suivant :
 
 <!-- tableau id=p121-t249 pages=121 -->
-«
+- **Titre** : «
 
 | Année d’évaluation | Chiffre d’affaires national total (en euros) | Chiffre d’affaires national afférent aux prestations de services de travaux immobiliers (en euros) |
 | --- | --- | --- |
@@ -5616,7 +5626,7 @@ En second lieu, il vise à abroger, afin de gager en partie le coût de la mesur
 ###### Évaluation des prélèvements opérés sur les recettes de l'État au profit des collectivités territoriales
 
 <!-- tableau id=p151-t231 pages=151-152 -->
-(1) Pour 2026, les prélèvements opérés sur les recettes de l’État au profit des collectivités territoriales sont évalués à 49 514 696 624 euros, à périmètre courant, et se répartissent comme suit :
+- **Titre** : (1) Pour 2026, les prélèvements opérés sur les recettes de l’État au profit des collectivités territoriales sont évalués à 49 514 696 624 euros, à périmètre courant, et se répartissent comme suit :
 
 | Intitulé du prélèvement | Montant |
 | --- | --- |
@@ -5694,7 +5704,9 @@ Le présent article évalue les prélèvements sur les recettes de l’État (PS
 
 (1) I. – Le produit des impositions de toutes natures mentionnées à la colonne B du tableau ci-après et dont le rendement prévisionnel est mentionné à la colonne E est affecté aux bénéficiaires suivants, autres que les collectivités territoriales, leurs établissements publics, les organismes de sécurité sociale et les organismes du secteur public de la communication audiovisuelle, le cas échéant, dans la limite du plafond au titre de 2026 prévu à la colonne F :
 
-<!-- tableau id=p154-t349 pages=154 unite="(En euros)" -->
+<!-- tableau id=p154-t349 pages=154 -->
+- **Unité** : (En euros)
+
 | Ligne | A. Impositions de toutes natures ou ressources affectées (références juridiques) › Art. L. 313-1 du code | B. Intitulé de la ressource › Participation des | C. Bénéficiaire actuel | D. Nouveau bénéficiaire éventuel | E. Rendement prévisionnel en 2026 (*) | F. Plafond d’affectation 2026 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | de la construction et de l’habitation | employeurs à l’effort de construction (PEEC) | Action Logement Services | - | 1 998 000 000 | Non plafonnée |
@@ -5926,7 +5938,7 @@ Le présent article évalue les prélèvements sur les recettes de l’État (PS
 | › 134 | Art. L. 136-1 à L. 136-8 du code de la sécurité sociale et 1600-0-C et 1600-0-D du code général des impôts | Contribution sociale généralisée (CSG) | UNEDIC | - | 17 100 000 000 | Non plafonnée |
 | › 135 | Art. L. 4316-1 1° et R. 4316-1 du code des transports | Redevance hydraulique | VNF - Voies navigables de France | - | 150 800 000 | 150 300 000 |
 
-* Le rendement prévisionnel est inscrit à titre indicatif.
+- **Note** : * Le rendement prévisionnel est inscrit à titre indicatif.
 <!-- /tableau -->
 
 <!-- p. 173 -->
@@ -5988,7 +6000,7 @@ Le présent article évalue les prélèvements sur les recettes de l’État (PS
 (27) VIII. – Le tableau du troisième alinéa du 1 du III bis de l’article 46 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012 est remplacé par le tableau suivant :
 
 <!-- tableau id=p174-t648 pages=174 -->
-«
+- **Titre** : «
 
 | A. Personne affectataire | B. Part du plafond global |
 | --- | --- |
@@ -6228,7 +6240,7 @@ Articles L. 337-3 à L. 337-3-6 De la loi n° 2025-127 du 14 février 2025 de fi
 est remplacée par les quatre lignes suivantes :
 
 <!-- tableau id=p183-t223 pages=183 -->
-«
+- **Titre** : «
 
 |  |  |
 | --- | --- |
@@ -6489,11 +6501,9 @@ Cet article ne concerne que la programmation 2014-2022, l’évolution du périm
 |  |  |  |  |  | -632 |
 |  | -124 358 |  |  |  |  |
 
-* Les montants figurant dans le présent tableau sont arrondis au million d'euros le plus proche ; il résulte de l'application de ce principe que le montant arrondi des totaux et sous-totaux peut ne pas être égal à la somme des montants arrondis entrant dans son calcul.
-
-** Recettes fiscales brutes, minorées des remboursements et dégrèvements d’impôts d’État (cf. état B, mission « Remboursements et dégrèvements », programme 200).
-
-*** Dépenses budgétaires brutes, minorées des remboursements et dégrèvements d’impôts d’État (cf. état B, mission « Remboursements et dégrèvements », programme 200).
+- **Note** : * Les montants figurant dans le présent tableau sont arrondis au million d'euros le plus proche ; il résulte de l'application de ce principe que le montant arrondi des totaux et sous-totaux peut ne pas être égal à la somme des montants arrondis entrant dans son calcul.
+- **Note** : ** Recettes fiscales brutes, minorées des remboursements et dégrèvements d’impôts d’État (cf. état B, mission « Remboursements et dégrèvements », programme 200).
+- **Note** : *** Dépenses budgétaires brutes, minorées des remboursements et dégrèvements d’impôts d’État (cf. état B, mission « Remboursements et dégrèvements », programme 200).
 <!-- /tableau -->
 
 <!-- p. 194 -->
@@ -6504,7 +6514,7 @@ Cet article ne concerne que la programmation 2014-2022, l’évolution du périm
 (3) 1° Les ressources et les charges de trésorerie qui concourent à la réalisation de l’équilibre financier sont évaluées comme suit :
 
 <!-- tableau id=p194-t388 pages=194 -->
-(4) (en milliards d’euros)
+- **Titre** : (4) (en milliards d’euros)
 
 | Besoin de financement | Besoin de financement |
 | --- | --- |
@@ -6671,7 +6681,7 @@ Conformément aux dispositions de l’article 43 de la loi organique n° 2001-69
 ###### ARTICLE 54 : Plafonds des autorisations d’emplois de l'État
 
 <!-- tableau id=p202-t296 pages=202 -->
-(1) Le plafond des autorisations des emplois de l’État, pour 2026, exprimé en équivalents temps plein travaillé, est réparti comme suit :
+- **Titre** : (1) Le plafond des autorisations des emplois de l’État, pour 2026, exprimé en équivalents temps plein travaillé, est réparti comme suit :
 
 | Désignation du ministère ou du budget annexe | Plafond exprimé en ETPT |
 | --- | --- |
@@ -6730,7 +6740,7 @@ Conformément aux dispositions de l’article 43 de la loi organique n° 2001-69
 ###### Plafonds des emplois des opérateurs de l'État
 
 <!-- tableau id=p204-t231 pages=204-206 -->
-(1) Le plafond des autorisations d’emplois des opérateurs de l’État, pour 2026, exprimé en équivalents temps plein travaillé, est fixé à 401 310 emplois. Ce plafond est réparti comme suit :
+- **Titre** : (1) Le plafond des autorisations d’emplois des opérateurs de l’État, pour 2026, exprimé en équivalents temps plein travaillé, est fixé à 401 310 emplois. Ce plafond est réparti comme suit :
 
 | Mission / Programme | Plafond exprimé en ETPT |
 | --- | --- |
@@ -7580,7 +7590,7 @@ Cet article prévoit le rétablissement de cette fraction de TVA en DGF. Celle-c
 (16) « Art. L. 6501. – I – Les dispositions du chapitre III du titre Ier du livre VI de la première partie mentionnées dans la colonne de gauche du tableau ci-après sont applicables à la Polynésie française, dans leur rédaction indiquée dans la colonne de droite du même tableau, sous réserve des adaptations prévues au II.
 
 <!-- tableau id=p235-t552 pages=235 -->
-«
+- **Titre** : «
 
 | DISPOSITIONS APPLICABLES | DANS LEUR REDACTION RÉSULTANT DE |
 | --- | --- |
@@ -8124,10 +8134,9 @@ En conséquence, le projet d’article prévoit également d’assurer la remont
 
 ## Etat A - Voies et moyens pour 2026 (Article 48 du projet de loi) : Voies et moyens
 
-### BUDGET GÉNÉRAL
-
-<!-- tableau id=p258-t251 pages=258-259 unite="(en euros)" -->
-BUDGET GÉNÉRAL
+<!-- tableau id=p258-t251 pages=258-259 -->
+- **Titre** : BUDGET GÉNÉRAL
+- **Unité** : (en euros)
 
 | Intitulé de la recette pour 2026 | Évaluation pour 2026 |
 | --- | --- |
@@ -8196,7 +8205,9 @@ BUDGET GÉNÉRAL
 <!-- p. 260 -->
 <!-- entete-page: 260 Projet de loi de finances -->
 
-<!-- tableau id=p260-t120 pages=260 unite="(en euros)" -->
+<!-- tableau id=p260-t120 pages=260 -->
+- **Unité** : (en euros)
+
 | Intitulé de la recette | Évaluation pour 2026 |
 | --- | --- |
 | 1711 Autres conventions et actes civils | 586 128 882 |
@@ -8238,7 +8249,9 @@ BUDGET GÉNÉRAL
 <!-- p. 261 -->
 <!-- entete-page: Projet de loi de finances 261 -->
 
-<!-- tableau id=p261-t120 pages=261 unite="(en euros)" -->
+<!-- tableau id=p261-t120 pages=261 -->
+- **Unité** : (en euros)
+
 | Intitulé de la recette pour 2026 | Évaluation pour 2026 |
 | --- | --- |
 | 1790 Redevance sur les paris hippiques en ligne | 0 |
@@ -8277,7 +8290,9 @@ BUDGET GÉNÉRAL
 <!-- p. 262 -->
 <!-- entete-page: 262 Projet de loi de finances -->
 
-<!-- tableau id=p262-t120 pages=262-263 unite="(en euros)" -->
+<!-- tableau id=p262-t120 pages=262-263 -->
+- **Unité** : (en euros)
+
 | Intitulé de la recette | Évaluation pour 2026 |
 | --- | --- |
 | 2402 Intérêts des prêts du fonds de développement économique et social | 26 383 753 |
@@ -8326,10 +8341,8 @@ BUDGET GÉNÉRAL
 <!-- p. 263 -->
 <!-- entete-page: Projet de loi de finances 263 -->
 
-###### Prélèvements sur les recettes de l'État
-
 <!-- tableau id=p263-t365 pages=263 -->
-Prélèvements sur les recettes de l'État
+- **Titre** : Prélèvements sur les recettes de l'État
 
 |  |  |
 | --- | --- |
@@ -8358,7 +8371,9 @@ Prélèvements sur les recettes de l'État
 <!-- p. 264 -->
 <!-- entete-page: 264 Projet de loi de finances -->
 
-<!-- tableau id=p264-t120 pages=264 unite="(en euros)" -->
+<!-- tableau id=p264-t120 pages=264 -->
+- **Unité** : (en euros)
+
 | Intitulé de la recette | Évaluation pour 2026 |
 | --- | --- |
 | 3134 Dotation de garantie des reversements des fonds départementaux de taxe professionnelle | 164 278 401 |
@@ -8382,10 +8397,9 @@ Prélèvements sur les recettes de l'État
 <!-- p. 265 -->
 <!-- entete-page: Projet de loi de finances 265 -->
 
-### Récapitulation des recettes du budget général
-
-<!-- tableau id=p265-t180 pages=265 unite="(en euros)" -->
-Récapitulation des recettes du budget général
+<!-- tableau id=p265-t180 pages=265 -->
+- **Titre** : Récapitulation des recettes du budget général
+- **Unité** : (en euros)
 
 | Intitulé de la recette pour 2026 | Évaluation pour 2026 |
 | --- | --- |
@@ -8419,10 +8433,9 @@ Récapitulation des recettes du budget général
 <!-- p. 266 -->
 <!-- entete-page: 266 Projet de loi de finances -->
 
-### BUDGETS ANNEXES
-
-<!-- tableau id=p266-t195 pages=266 unite="(en euros)" -->
-BUDGETS ANNEXES
+<!-- tableau id=p266-t195 pages=266 -->
+- **Titre** : BUDGETS ANNEXES
+- **Unité** : (en euros)
 
 | Intitulé de la recette | Évaluation pour 2026 |
 | --- | --- |
@@ -8455,10 +8468,9 @@ BUDGETS ANNEXES
 <!-- p. 267 -->
 <!-- entete-page: Projet de loi de finances 267 -->
 
-### COMPTES D'AFFECTATION SPÉCIALE
-
-<!-- tableau id=p267-t180 pages=267-271 unite="(en euros)" -->
-COMPTES D'AFFECTATION SPÉCIALE
+<!-- tableau id=p267-t180 pages=267-271 -->
+- **Titre** : COMPTES D'AFFECTATION SPÉCIALE
+- **Unité** : (en euros)
 
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2026 |
 | --- | --- | --- |
@@ -8580,10 +8592,9 @@ COMPTES D'AFFECTATION SPÉCIALE
 <!-- p. 272 -->
 <!-- entete-page: 272 Projet de loi de finances -->
 
-### COMPTES DE CONCOURS FINANCIERS
-
-<!-- tableau id=p272-t180 pages=272-274 unite="(en euros)" -->
-COMPTES DE CONCOURS FINANCIERS
+<!-- tableau id=p272-t180 pages=272-274 -->
+- **Titre** : COMPTES DE CONCOURS FINANCIERS
+- **Unité** : (en euros)
 
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2026 |
 | --- | --- | --- |
@@ -8663,10 +8674,9 @@ COMPTES DE CONCOURS FINANCIERS
 
 ## Etat B - Répartition des crédits pour 2026, par mission et programme, au titre du budget général (Article 49 du projet de loi) : Répartition, par mission et programme, des crédits du budget général
 
-### BUDGET GÉNÉRAL
-
-<!-- tableau id=p275-t287 pages=275-281 unite="(en euros)" -->
-BUDGET GÉNÉRAL
+<!-- tableau id=p275-t287 pages=275-281 -->
+- **Titre** : BUDGET GÉNÉRAL
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8894,10 +8904,9 @@ BUDGET GÉNÉRAL
 
 ## Etat C - Répartition des crédits pour 2026, par mission et programme, au titre des budgets annexes (Article 50 du projet de loi) : Répartition, par mission et programme, des crédits des budgets annexes
 
-### BUDGETS ANNEXES
-
-<!-- tableau id=p282-t271 pages=282 unite="(en euros)" -->
-BUDGETS ANNEXES
+<!-- tableau id=p282-t271 pages=282 -->
+- **Titre** : BUDGETS ANNEXES
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8918,10 +8927,9 @@ BUDGETS ANNEXES
 
 ## Etat D - Répartition des crédits pour 2026, par mission et programme, au titre des comptes spéciaux (Article 51 du projet de loi) : Répartition, par mission et programme, des crédits des comptes d'affectation spéciale et des comptes de concours financiers
 
-### COMPTES D'AFFECTATION SPÉCIALE
-
-<!-- tableau id=p283-t304 pages=283-284 unite="(en euros)" -->
-COMPTES D'AFFECTATION SPÉCIALE
+<!-- tableau id=p283-t304 pages=283-284 -->
+- **Titre** : COMPTES D'AFFECTATION SPÉCIALE
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8958,10 +8966,9 @@ COMPTES D'AFFECTATION SPÉCIALE
 <!-- p. 285 -->
 <!-- entete-page: Projet de loi de finances 285 -->
 
-### COMPTES DE CONCOURS FINANCIERS
-
-<!-- tableau id=p285-t180 pages=285-286 unite="(en euros)" -->
-COMPTES DE CONCOURS FINANCIERS
+<!-- tableau id=p285-t180 pages=285-286 -->
+- **Titre** : COMPTES DE CONCOURS FINANCIERS
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9014,10 +9021,9 @@ COMPTES DE CONCOURS FINANCIERS
 
 ## Etat E - Répartition des autorisations de découvert (Article 53 du projet de loi) : Répartition des autorisations de découvert
 
-### COMPTES DE COMMERCE
-
-<!-- tableau id=p287-t252 pages=287 unite="(en euros)" -->
-COMPTES DE COMMERCE
+<!-- tableau id=p287-t252 pages=287 -->
+- **Titre** : COMPTES DE COMMERCE
+- **Unité** : (en euros)
 
 | Numéro du compte | Intitulé du compte | Autorisation de découvert |
 | --- | --- | --- |
@@ -9035,10 +9041,9 @@ COMPTES DE COMMERCE
 |  | Total | 21 876 609 800 |
 <!-- /tableau -->
 
-### COMPTES D'OPÉRATIONS MONÉTAIRES
-
-<!-- tableau id=p287-t602 pages=287 unite="(en euros)" -->
-COMPTES D'OPÉRATIONS MONÉTAIRES
+<!-- tableau id=p287-t602 pages=287 -->
+- **Titre** : COMPTES D'OPÉRATIONS MONÉTAIRES
+- **Unité** : (en euros)
 
 | Numéro du compte | Intitulé du compte | Autorisation de découvert |
 | --- | --- | --- |
@@ -9053,10 +9058,8 @@ COMPTES D'OPÉRATIONS MONÉTAIRES
 
 ## Etat F - Répartition des moyens globaux alloués par mission : Répartition des moyens globaux alloués par mission
 
-### BUDGET GÉNÉRAL
-
 <!-- tableau id=p288-t241 pages=288-300 -->
-BUDGET GÉNÉRAL
+- **Titre** : BUDGET GÉNÉRAL
 
 |  |  |
 | --- | --- |
@@ -9483,10 +9486,8 @@ BUDGET GÉNÉRAL
 <!-- p. 300 -->
 <!-- entete-page: 300 Projet de loi de finances -->
 
-### BUDGETS ANNEXES
-
 <!-- tableau id=p300-t326 pages=300 -->
-BUDGETS ANNEXES
+- **Titre** : BUDGETS ANNEXES
 
 |  |  |
 | --- | --- |
@@ -12905,10 +12906,9 @@ Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 
 
 ## Tableaux d’évolution des dépenses et observations générales
 
-#### 1. Tableau de comparaison, par mission et programme du budget général, des crédits proposés pour 2026 à ceux votés pour 2025 (hors fonds de concours)
-
-<!-- tableau id=p346-t242 pages=346-353 unite="(en euros)" -->
-\1. Tableau de comparaison, par mission et programme du budget général, des crédits proposés pour 2026 à ceux votés pour 2025 (hors fonds de concours)
+<!-- tableau id=p346-t242 pages=346-353 -->
+- **Titre** : 1. Tableau de comparaison, par mission et programme du budget général, des crédits proposés pour 2026 à ceux votés pour 2025 (hors fonds de concours)
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations › LFI 2025 | d’engagement › PLF 2026 | Crédits de LFI 2025 | paiement › PLF 2026 |
 | --- | --- | --- | --- | --- |
@@ -13093,10 +13093,9 @@ Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 
 <!-- p. 354 -->
 <!-- entete-page: 354 Projet de loi de finances -->
 
-#### 2. Tableau de comparaison, par titre, mission et programme du budget général, des crédits proposés pour 2026 à ceux votés pour 2025 (hors fonds de concours)
-
-<!-- tableau id=p354-t213 pages=354 unite="(en euros)" -->
-\2. Tableau de comparaison, par titre, mission et programme du budget général, des crédits proposés pour 2026 à ceux votés pour 2025 (hors fonds de concours)
+<!-- tableau id=p354-t213 pages=354 -->
+- **Titre** : 2. Tableau de comparaison, par titre, mission et programme du budget général, des crédits proposés pour 2026 à ceux votés pour 2025 (hors fonds de concours)
+- **Unité** : (en euros)
 
 | Titre 1. Dotations des pouvoirs publics | Titre 1. Dotations des pouvoirs publics | Titre 1. Dotations des pouvoirs publics | Titre 1. Dotations des pouvoirs publics | Titre 1. Dotations des pouvoirs publics |
 | --- | --- | --- | --- | --- |
@@ -13104,10 +13103,8 @@ Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 
 | › | LFI 2025 | PLF 2026 | LFI 2025 | PLF 2026 |
 <!-- /tableau -->
 
-###### Missions constituées de dotations
-
 <!-- tableau id=p354-t322 pages=354 -->
-Missions constituées de dotations
+- **Titre** : Missions constituées de dotations
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -13127,7 +13124,9 @@ Missions constituées de dotations
 <!-- p. 355 -->
 <!-- entete-page: Projet de loi de finances 355 -->
 
-<!-- tableau id=p355-t133 pages=355-358 unite="(en euros)" -->
+<!-- tableau id=p355-t133 pages=355-358 -->
+- **Unité** : (en euros)
+
 | Titre 2. Dépenses de personnel › Mission / Programme | Titre 2. Dépenses de personnel › Autorisations d’engagement › LFI 2025 | Titre 2. Dépenses de personnel › Autorisations d’engagement › PLF 2026 | Crédits de LFI 2025 | paiement › PLF 2026 |
 | --- | --- | --- | --- | --- |
 | Missions constituées de dotations |  |  |  |  |
@@ -13217,7 +13216,9 @@ Missions constituées de dotations
 <!-- p. 359 -->
 <!-- entete-page: Projet de loi de finances 359 -->
 
-<!-- tableau id=p359-t150 pages=359-360 unite="(en euros)" -->
+<!-- tableau id=p359-t150 pages=359-360 -->
+- **Unité** : (en euros)
+
 | Titre › Mission / Programme | 3. Dépenses de Autorisations › LFI 2025 | fonctionnement d’engagement › PLF 2026 | Crédits de LFI 2025 | paiement › PLF 2026 |
 | --- | --- | --- | --- | --- |
 | Missions constituées de dotations |  |  |  |  |
@@ -13276,7 +13277,9 @@ Missions constituées de dotations
 <!-- p. 361 -->
 <!-- entete-page: Projet de loi de finances 361 -->
 
-<!-- tableau id=p361-t136 pages=361 unite="(en euros)" -->
+<!-- tableau id=p361-t136 pages=361 -->
+- **Unité** : (en euros)
+
 | Titre 3. Dépenses de Mission / Programme Autorisations › LFI 2025 | fonctionnement d’engagement › PLF 2026 | Crédits de LFI 2025 | paiement › PLF 2026 |
 | --- | --- | --- | --- |
 | Régimes sociaux et de retraite 17 787 501 | 16 166 807 | 17 787 501 | 16 166 807 |
@@ -13308,7 +13311,9 @@ Missions constituées de dotations
 <!-- p. 362 -->
 <!-- entete-page: 362 Projet de loi de finances -->
 
-<!-- tableau id=p362-t136 pages=362 unite="(en euros)" -->
+<!-- tableau id=p362-t136 pages=362 -->
+- **Unité** : (en euros)
+
 | Mission / Programme | Titre 3. Dépenses de | Titre 3. Dépenses de › Autorisations › LFI 2025 | fonctionnement d’engagement › PLF 2026 | Crédits de LFI 2025 | paiement › PLF 2026 |
 | --- | --- | --- | --- | --- | --- |
 | Vie politique |  | 23 858 884 | 204 404 435 | 25 778 576 | 205 767 829 |
@@ -13341,7 +13346,9 @@ Missions constituées de dotations
 <!-- p. 363 -->
 <!-- entete-page: Projet de loi de finances 363 -->
 
-<!-- tableau id=p363-t136 pages=363-364 unite="(en euros)" -->
+<!-- tableau id=p363-t136 pages=363-364 -->
+- **Unité** : (en euros)
+
 | Titre › Mission / Programme | 3. Dépenses de Autorisations › LFI 2025 | fonctionnement d’engagement › PLF 2026 | Crédits de LFI 2025 | paiement › PLF 2026 |
 | --- | --- | --- | --- | --- |
 | Statistiques et études économiques | 49 067 829 | 58 240 957 | 49 849 860 | 54 571 220 |
@@ -13399,7 +13406,9 @@ Missions constituées de dotations
 <!-- p. 365 -->
 <!-- entete-page: Projet de loi de finances 365 -->
 
-<!-- tableau id=p365-t144 pages=365 unite="(en euros)" -->
+<!-- tableau id=p365-t144 pages=365 -->
+- **Unité** : (en euros)
+
 | Titre 4. Charges de la dette de l’État | Titre 4. Charges de la dette de l’État | Titre 4. Charges de la dette de l’État | Titre 4. Charges de la dette de l’État | Titre 4. Charges de la dette de l’État |
 | --- | --- | --- | --- | --- |
 | Mission / Programme | Autorisations d’engagement |  | Crédits de paiement |  |
@@ -13410,10 +13419,8 @@ Missions constituées de dotations
 
 ###### Missions interministérielles
 
-###### Missions ministérielles
-
 <!-- tableau id=p365-t337 pages=365 -->
-Missions ministérielles
+- **Titre** : Missions ministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -13424,7 +13431,9 @@ Missions ministérielles
 <!-- p. 366 -->
 <!-- entete-page: 366 Projet de loi de finances -->
 
-<!-- tableau id=p366-t144 pages=366 unite="(en euros)" -->
+<!-- tableau id=p366-t144 pages=366 -->
+- **Unité** : (en euros)
+
 | Titre 5. Dépenses d’investissement | Titre 5. Dépenses d’investissement | Titre 5. Dépenses d’investissement | Titre 5. Dépenses d’investissement | Titre 5. Dépenses d’investissement |
 | --- | --- | --- | --- | --- |
 | Mission / Programme | Autorisations d’engagement |  | Crédits de paiement |  |
@@ -13433,10 +13442,8 @@ Missions ministérielles
 
 ###### Missions constituées de dotations
 
-###### Missions interministérielles
-
 <!-- tableau id=p366-t295 pages=366 -->
-Missions interministérielles
+- **Titre** : Missions interministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -13467,7 +13474,9 @@ Missions interministérielles
 <!-- p. 367 -->
 <!-- entete-page: Projet de loi de finances 367 -->
 
-<!-- tableau id=p367-t136 pages=367-369 unite="(en euros)" -->
+<!-- tableau id=p367-t136 pages=367-369 -->
+- **Unité** : (en euros)
+
 | Titre 5. Dépenses d’investissement › Mission / Programme | Titre 5. Dépenses d’investissement › Autorisations › LFI 2025 | Titre 5. Dépenses d’investissement › d’engagement › PLF 2026 | Crédits de LFI 2025 | paiement › PLF 2026 |
 | --- | --- | --- | --- | --- |
 | Recherche et enseignement supérieur | 616 397 678 | 694 258 795 | 574 954 389 | 585 479 817 |
@@ -13547,7 +13556,9 @@ Missions interministérielles
 <!-- p. 370 -->
 <!-- entete-page: 370 Projet de loi de finances -->
 
-<!-- tableau id=p370-t144 pages=370 unite="(en euros)" -->
+<!-- tableau id=p370-t144 pages=370 -->
+- **Unité** : (en euros)
+
 | Titre 6. Dépenses d’intervention | Titre 6. Dépenses d’intervention | Titre 6. Dépenses d’intervention | Titre 6. Dépenses d’intervention | Titre 6. Dépenses d’intervention |
 | --- | --- | --- | --- | --- |
 | Mission / Programme | Autorisations d’engagement |  | Crédits de paiement |  |
@@ -13556,10 +13567,8 @@ Missions interministérielles
 
 ###### Missions constituées de dotations
 
-###### Missions interministérielles
-
 <!-- tableau id=p370-t309 pages=370 -->
-Missions interministérielles
+- **Titre** : Missions interministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -13586,7 +13595,9 @@ Missions interministérielles
 <!-- p. 371 -->
 <!-- entete-page: Projet de loi de finances 371 -->
 
-<!-- tableau id=p371-t136 pages=371-372 unite="(en euros)" -->
+<!-- tableau id=p371-t136 pages=371-372 -->
+- **Unité** : (en euros)
+
 | Titre 6. Dépenses d’intervention › Mission / Programme | Titre 6. Dépenses d’intervention › Autorisations d’engagement › LFI 2025 | Titre 6. Dépenses d’intervention › Autorisations d’engagement › PLF 2026 | Crédits de LFI 2025 | paiement › PLF 2026 |
 | --- | --- | --- | --- | --- |
 | Écologie, développement et mobilité durables | 16 655 572 751 | 17 810 169 964 | 15 412 946 407 | 15 292 685 257 |
@@ -13629,10 +13640,8 @@ Missions interministérielles
 <!-- p. 372 -->
 <!-- entete-page: 372 Projet de loi de finances -->
 
-###### Missions ministérielles
-
 <!-- tableau id=p372-t518 pages=372 -->
-Missions ministérielles
+- **Titre** : Missions ministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -13652,7 +13661,9 @@ Missions ministérielles
 <!-- p. 373 -->
 <!-- entete-page: Projet de loi de finances 373 -->
 
-<!-- tableau id=p373-t136 pages=373-375 unite="(en euros)" -->
+<!-- tableau id=p373-t136 pages=373-375 -->
+- **Unité** : (en euros)
+
 | Titre 6. Dépenses d’intervention › Mission / Programme | Titre 6. Dépenses d’intervention › Autorisations d’engagement › LFI 2025 | Titre 6. Dépenses d’intervention › Autorisations d’engagement › PLF 2026 | Crédits de LFI 2025 | paiement › PLF 2026 |
 | --- | --- | --- | --- | --- |
 | Action extérieure de l'État | 1 120 204 556 | 1 066 831 102 | 1 120 262 756 | 1 066 831 102 |
@@ -13740,7 +13751,9 @@ Missions ministérielles
 <!-- p. 376 -->
 <!-- entete-page: 376 Projet de loi de finances -->
 
-<!-- tableau id=p376-t144 pages=376 unite="(en euros)" -->
+<!-- tableau id=p376-t144 pages=376 -->
+- **Unité** : (en euros)
+
 | Titre 7. Dépenses d’opérations financières | Titre 7. Dépenses d’opérations financières | Titre 7. Dépenses d’opérations financières | Titre 7. Dépenses d’opérations financières | Titre 7. Dépenses d’opérations financières |
 | --- | --- | --- | --- | --- |
 | Mission / Programme | Autorisations d’engagement |  | Crédits de paiement |  |
@@ -13749,10 +13762,8 @@ Missions ministérielles
 
 ###### Missions constituées de dotations
 
-###### Missions interministérielles
-
 <!-- tableau id=p376-t295 pages=376 -->
-Missions interministérielles
+- **Titre** : Missions interministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -13766,10 +13777,8 @@ Missions interministérielles
 | › Recherche dans les domaines de l'énergie, du développement et de la mobilité durables | 31 341 026 | 0 | 33 986 018 | 0 |
 <!-- /tableau -->
 
-###### Missions ministérielles
-
 <!-- tableau id=p376-t518 pages=376 -->
-Missions ministérielles
+- **Titre** : Missions ministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -13791,10 +13800,9 @@ Missions ministérielles
 <!-- p. 377 -->
 <!-- entete-page: Projet de loi de finances 377 -->
 
-#### 3. Tableau de comparaison, par titre et catégorie, des crédits proposés pour 2026 à ceux votés pour 2025 (budget général ; hors fonds de concours)
-
-<!-- tableau id=p377-t215 pages=377 unite="(en euros)" -->
-\3. Tableau de comparaison, par titre et catégorie, des crédits proposés pour 2026 à ceux votés pour 2025 (budget général ; hors fonds de concours)
+<!-- tableau id=p377-t215 pages=377 -->
+- **Titre** : 3. Tableau de comparaison, par titre et catégorie, des crédits proposés pour 2026 à ceux votés pour 2025 (budget général ; hors fonds de concours)
+- **Unité** : (en euros)
 
 | Titre / Catégorie | Autorisations d’engagement › LFI 2025 PLF 2026 | Crédits de LFI 2025 | paiement › PLF 2026 |
 | --- | --- | --- | --- |
@@ -13824,7 +13832,9 @@ Missions ministérielles
 <!-- p. 378 -->
 <!-- entete-page: 378 Projet de loi de finances -->
 
-<!-- tableau id=p378-t120 pages=378 unite="(en euros)" -->
+<!-- tableau id=p378-t120 pages=378 -->
+- **Unité** : (en euros)
+
 | Titre / Catégorie | Autorisations › LFI 2025 | d’engagement › PLF 2026 | Crédits de LFI 2025 | paiement › PLF 2026 |
 | --- | --- | --- | --- | --- |
 | Titre. 7. Dépenses d’opérations financières | 1 375 685 284 | 533 904 902 | 865 412 191 | 629 485 472 |
@@ -13837,10 +13847,9 @@ Missions ministérielles
 <!-- p. 379 -->
 <!-- entete-page: Projet de loi de finances 379 -->
 
-#### 4. Tableau d’évolution des plafonds d’emplois
-
-<!-- tableau id=p379-t185 pages=379-380 unite="(en ETPT)" -->
-\4. Tableau d’évolution des plafonds d’emplois
+<!-- tableau id=p379-t185 pages=379-380 -->
+- **Titre** : 4. Tableau d’évolution des plafonds d’emplois
+- **Unité** : (en ETPT)
 
 | Ministère ou budget annexe / Programme | Emplois 2025 | Emplois 2026 |
 | --- | --- | --- |
@@ -13920,10 +13929,9 @@ Missions ministérielles
 <!-- p. 381 -->
 <!-- entete-page: Projet de loi de finances 381 -->
 
-#### 5. Tableau de comparaison, par mission et programme du budget général, des évaluations de crédits de fonds de concours pour 2026 à celles de 2025
-
-<!-- tableau id=p381-t202 pages=381-382 unite="(en euros)" -->
-\5. Tableau de comparaison, par mission et programme du budget général, des évaluations de crédits de fonds de concours pour 2026 à celles de 2025
+<!-- tableau id=p381-t202 pages=381-382 -->
+- **Titre** : 5. Tableau de comparaison, par mission et programme du budget général, des évaluations de crédits de fonds de concours pour 2026 à celles de 2025
+- **Unité** : (en euros)
 
 | Mission / Programme | Autorisations › LFI 2025 | d’engagement › PLF 2026 | Crédits de LFI 2025 | paiement › PLF 2026 |
 | --- | --- | --- | --- | --- |
@@ -13963,10 +13971,8 @@ Missions ministérielles
 <!-- p. 382 -->
 <!-- entete-page: 382 Projet de loi de finances -->
 
-###### Missions ministérielles
-
 <!-- tableau id=p382-t374 pages=382 -->
-Missions ministérielles
+- **Titre** : Missions ministérielles
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -13994,7 +14000,9 @@ Missions ministérielles
 <!-- p. 383 -->
 <!-- entete-page: Projet de loi de finances 383 -->
 
-<!-- tableau id=p383-t120 pages=383-384 unite="(en euros)" -->
+<!-- tableau id=p383-t120 pages=383-384 -->
+- **Unité** : (en euros)
+
 | Mission / Programme | Autorisations › LFI 2025 | d’engagement › PLF 2026 | Crédits de LFI 2025 | paiement › PLF 2026 |
 | --- | --- | --- | --- | --- |
 | Culture | 1 000 000 | 1 205 000 | 1 000 000 | 1 205 000 |
@@ -14047,10 +14055,9 @@ Missions ministérielles
 <!-- p. 385 -->
 <!-- entete-page: Projet de loi de finances 385 -->
 
-#### 6. Présentation, regroupée par ministère, des crédits proposés pour 2026 par programme du budget général
-
-<!-- tableau id=p385-t202 pages=385-388 unite="(en euros)" -->
-\6. Présentation, regroupée par ministère, des crédits proposés pour 2026 par programme du budget général
+<!-- tableau id=p385-t202 pages=385-388 -->
+- **Titre** : 6. Présentation, regroupée par ministère, des crédits proposés pour 2026 par programme du budget général
+- **Unité** : (en euros)
 
 | Ministère / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -14216,10 +14223,9 @@ Missions ministérielles
 
 ## Tableaux de synthèse des comptes spéciaux
 
-###### Solde des comptes spéciaux
-
-<!-- tableau id=p389-t245 pages=389 unite="(en euros)" -->
-Solde des comptes spéciaux
+<!-- tableau id=p389-t245 pages=389 -->
+- **Titre** : Solde des comptes spéciaux
+- **Unité** : (en euros)
 
 |  | LFI 2025 | PLF 2026 |
 | --- | --- | --- |
@@ -14238,10 +14244,9 @@ Solde des comptes spéciaux
 
 (+ : excédent ; - : charge)
 
-###### Autorisations de découvert des comptes spéciaux
-
-<!-- tableau id=p389-t536 pages=389 unite="(en euros)" -->
-Autorisations de découvert des comptes spéciaux
+<!-- tableau id=p389-t536 pages=389 -->
+- **Titre** : Autorisations de découvert des comptes spéciaux
+- **Unité** : (en euros)
 
 |  | LFI 2025 | PLF 2026 |
 | --- | --- | --- |

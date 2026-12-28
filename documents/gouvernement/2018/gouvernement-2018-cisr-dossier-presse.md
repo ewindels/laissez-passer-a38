@@ -40,7 +40,6 @@ errata: []
 # Édouard Philippe, Premier ministre
 
 <!-- p. 4 -->
-<!-- pied-page: Comité interministériel de la sécurité routière – 9 janvier 2018 4 -->
 
 Ainsi  que  l’a  affirmé  le  Président  de  la  République  lors  de  son  discours  prononcé  le  5  septembre 2017  devant  les  préfets  :  "Il  faut  aussi  renforcer  l’efficacité́  de  la  prévention  et  de  la  lutte  contre l’insécurité́   routière.   (...)   J’ai   demandé́   qu’un   nouveau   plan   puisse   être   adopté   (...)   qui   devra engager   toute   la   sphère   publique   avec   des   mesures   très   concrètes   sur   lesquelles   vous   serez mobilisés  dans  les  prochaines  semaines."
 
@@ -111,14 +110,12 @@ Après  douze  années  de  baisse  continue  de  la  mortalité  routi
 Ces  trois  axes  renvoient  à  18  mesures  fortes  dont  la  baisse  de  la  vitesse  maximale  sur  les routes   à   double   sens   sans   séparateur   central,   une   plus   grande   sévérité   pour   les   conduites addictives  et  l’usage  des  téléphones  mobiles  en  conduisant,  et  une  protection  accrue  des  piétons. Lors  de  ce  comité,  le  Gouvernement  a  souhaité  engager  des  réflexions  plus  prospectives
 
 <!-- p. 5 -->
-<!-- pied-page: Comité interministériel de la sécurité routière – 9 janvier 2018 5 -->
 
 ### et également décidé que :
 
 -­‐ Les   démarches   engagées   pour   la   sécurisation   de   l’espace   routier   européen   seront poursuivies  afin  de  mieux  faire  respecter  les  règles  de  circulation  par  les  conducteurs  de véhicules  immatriculés  dans  un  État  membre  qui  circulent  dans  un  autre  État  membre. -­‐ En   lien   avec   le   ministère   en   charge   de   la   sécurité   routière,   le   ministère   chargé   des transports   évaluera   sous   6   mois   des   mesures   à   mettre   en   place   pour   renforcer   la protection  des  passages  à  niveau  qui  pourraient  consister  en  des  équipements  en  feu rouge,   en   des   renforcements   de   la   signalisation   et   en   l’augmentation   du   nombre   de radars  automatiques. -­‐ Les   mesures   décidées   lors   du   comité   s’appliqueront   intégralement   dans   les départements   d’outre-­mer.   Des   mesures   complémentaires,   liées   à   la   spécificité   de l’accidentalité   dans   chacun   des   territoires   (départements   et   collectivités),   seront présentées   au   deuxième   trimestre   2018,   en   lien   avec   les   travaux   conduits   depuis septembre  dernier  dans  le  cadre  des  Assises  des  outre-­mer.
 
 <!-- p. 6 -->
-<!-- pied-page: Comité interministériel de la sécurité routière – 9 janvier 2018 6 -->
 
 # SOMMAIRE
 
@@ -131,7 +128,6 @@ Ces  trois  axes  renvoient  à  18  mesures  fortes  dont  la  baisse
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- pied-page: Comité interministériel de la sécurité routière – 9 janvier 2018 7 -->
 
 # 1. L’ENGAGEMENT DE CHAQUE CITOYEN MESURE N°1 Objectif : La sécurité routière doit être l’affaire de tous.
 
@@ -144,7 +140,6 @@ L’objectif   est   de   mettre   en   place   des engagements  pérenne
 FAVORISER  UN  ENGAGEMENT  FORT  ET  GLOBAL  DES  CITOYENS  EN  FAVEUR  DE  LA SÉCURITÉ  ROUTIÈRE  : -­   auprès   des   jeunes   par   la   constitution   d’une   communauté   numérique   de   volontaires   du service  civique,  bénévoles  et  formés,  par  l’installation  de  simulateurs  de  conduite  dans  des missions  locales,  par  une  promotion  active  de  la  conduite  supervisée  et  un  renforcement  des actions  de  prévention  sur  les  conduites  dangereuses  voire  addictives  (alcool  et  cannabis). -­  auprès  des  étudiants  par  la  saisine  des  commissions  consultatives  ou  décisionnelles  des établissements  s’intéressant  à  la  vie  étudiante  et  par  une  inscription  de  la  problématique  de  la sécurité  routière  dans  la  circulaire  de  rentrée  du  ministère  de  l’enseignement  supérieur,  de  la recherche  et  de  l’innovation.  Ainsi,  dès  la  rentrée  prochaine,  des  formations  seront  offertes  aux responsables   des   associations   étudiantes   de   tous   les   établissements   d’enseignement supérieur. -­  auprès  des  seniors  par  un  programme  de  sensibilisation  sur  l’ensemble  du  territoire  des médecins  pour  qu’ils  abordent  des  messages  de  sécurité  routière  pendant  leurs  consultations. -­   auprès   des   partenaires   sociaux   pour   les   impliquer   davantage   dans   la   prévention   et   la sensibilisation  au  risque  routier  professionnel  et  plus  particulièrement  au  sein  des  branches  qui font  l’objet  d’une  forte  accidentalité  routière. -­   auprès   des   agents   de   l’État   avec   la   nomination   dans   chaque   administration   d’un   haut fonctionnaire  en  charge  de  la  sécurité  routière  pour  animer  la  politique  de  sécurité  routière  en faveur  de  la  protection  des  agents  de  l’administration. Cette   mesure   favorise   également   l’engagement   des   entreprises   en   faveur   de   la   sécurité routière,   et   plus   particulièrement   des   très   petites   et   moyennes   entreprises   du   territoire,   en mobilisant   les   organismes   de   protection   sociale   complémentaires   («   mutuelles complémentaires  obligatoires  »)  afin  qu’ils  engagent  une  démarche  de  prévention  auprès  de leurs  adhérents. Elle  institue  la  publication  régulière  d’indicateurs  de  suivi  du  risque  routier  professionnel  à  partir des  bases  de  données  de  sinistralité  disponibles  pour  améliorer  la  connaissance  de  la  première cause  de  mortalité  au  travail.
 
 <!-- p. 8 -->
-<!-- pied-page: Comité interministériel de la sécurité routière – 9 janvier 2018 8 -->
 
 MESURE  N°2 Objectif  :  Faire  prendre  conscience  aux  nouveaux  titulaires  du  permis  de  conduire  de l’ampleur  de  leurs  responsabilités. Les   accidents   de   la   route   sont   la première  cause  de  mortalité  des  jeunes de   18   à   25   ans.   Près   d’un   quart   des accidents corporels impliquent un conducteur  novice  (titulaire  d’un  permis  de conduire  depuis  moins  de  deux  ans).  718 personnes  ont  été  tuées  en  2016  dans  un accident  impliquant  un  conducteur  novice. Or,  l’ensemble  des  candidats  au  permis  de
 
@@ -163,7 +158,6 @@ conserver   un   comportement   responsable sur   nos   routes,   une   r
 Confier  au  Conseil  national  de  la  sécurité  routière  une  réflexion  relative  à  la valorisation  des  comportements  exemplaires  sur  la  route. Échéance  prévisionnelle  :  2019.
 
 <!-- p. 9 -->
-<!-- pied-page: Comité interministériel de la sécurité routière – 9 janvier 2018 9 -->
 
 MESURE  N°4 Objectif  :  Améliorer  la  prise  en  charge  des  victimes  d’accidents  de  la  route. En  2016,  75  000  personnes  ont  été  blessées  dans  un  accident  de  la  route  et  près  de  30  000 ont  dû  être  hospitalisées.
 
@@ -172,7 +166,6 @@ MESURE  N°4 Objectif  :  Améliorer  la  prise  en  charge  des  victi
 Dans  le  cadre  des  textes  financiers  pour  2019,  le  gouvernement  créera  un  fonds d’investissement   pour   la   modernisation   des   structures   sanitaires   et   médico-­ sociales  destinées  à  la  prise  en  charge  des  accidentés  de  la  route.  Ce  fonds  sera doté  de  l’intégralité  du  surplus  des  recettes  perçues  par  l’Etat  lié  à  l’abaissement des  vitesses  maximales. Échéance  prévisionnelle  :  début  2019
 
 <!-- p. 10 -->
-<!-- pied-page: Comité interministériel de la sécurité routière – 9 janvier 2018 10 -->
 
 # 2. PROTÉGER TOUS LES USAGERS DE LA ROUTEMESURE N°4 MESURES N°5, 6, 7 et 8
 
@@ -229,7 +222,6 @@ Vitesse  Maximale Autorisée  =  90
 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016
 
 <!-- p. 12 -->
-<!-- pied-page: Comité interministériel de la sécurité routière – 9 janvier 2018 12 -->
 
 # MESURE N°5
 
@@ -252,7 +244,6 @@ Développer  la  régulation  dynamique  des  vitesses  sur  certains  t
 Publier  sur  le  site  internet  de  la   Sécurité  routière  une  carte   présentant  l’implantation des   radars   automatiques   sur   le   territoire   français,   le   lien   avec   l'accidentalité   et   les recettes  générées,  pour  une  information  fiable  et  transparente  des  usagers  de  la  route. Le  CNSR  sera  saisi  de  ces  informations  pour  en  tirer  les  enseignements  nécessaires. Échéance  prévisionnelle  :    début  2018.
 
 <!-- p. 13 -->
-<!-- pied-page: Comité interministériel de la sécurité routière – 9 janvier 2018 13 -->
 
 # MESURE N°8
 
@@ -261,14 +252,12 @@ Publier  sur  le  site  internet  de  la   Sécurité  routière  une �
 Donner  la  possibilité  à  un  conducteur  contrôlé  en  excès  de  vitesse  de  plus  de  40  km/h  et faisant   l’objet   d’une   suspension   de   permis   de   continuer   à   conduire,   à   condition   de   ne conduire  qu’un  véhicule  équipé  d’un  contrôleur  électronique  de  vitesse. Échéance  prévisionnelle  :  2021
 
 <!-- p. 14 -->
-<!-- pied-page: Comité interministériel de la sécurité routière – 9 janvier 2018 14 -->
 
 MESURE  N°9 Objectif  :  Protéger  les  piétons. En  2016,  on  déplore  559  décès  de  piétons, soit   une   hausse   de   19%   par   rapport   à 2015.  Cela  correspond  à  91  décès  en  plus. L’augmentation   la   plus   forte   touche   les piétons   de   plus   de   75   ans,   les   jeunes piétons  de  18-­24  ans  et  les  enfants  piétons de  moins  de  14  ans.
 
 Cette   augmentation   de   la   mortalité   des piétons  et  le  vieillissement  programmé  de la   population   française   imposent   des mesures   fortes.   Cela   comprend   une adaptation  des  infrastructures  routières  et une  augmentation  des  sanctions  pour  ceux qui   ne   respectent   pas   ces   usagers vulnérables.
 
 <!-- p. 15 -->
-<!-- pied-page: Comité interministériel de la sécurité routière – 9 janvier 2018 15 -->
 
 ## LA MESURE
 
@@ -281,7 +270,6 @@ le  développement  d’itinéraires  dédiés  et  encadrés  (pedibus  
 Échéance  prévisionnelle  :  2018.
 
 <!-- p. 16 -->
-<!-- pied-page: Comité interministériel de la sécurité routière – 9 janvier 2018 16 -->
 
 MESURE  N°10 Objectif  :  Accompagner  le  développement  de  la  pratique  du  vélo  en  toute  sécurité. Si   la   pratique   du   vélo   présente   de nombreux   bénéfices   pour   la   santé   et l’environnement,   le   développement   de cette   pratique   en   France   s’accompagne malheureusement  d’une  augmentation  de l’accidentalité pour cette catégorie d’usagers   :   depuis   2010,   le   nombre   de cyclistes  tués  sur  les  routes  augmente en  moyenne  de  1,6%  par  an,  avec  une hausse   de   8,7%   pour   la   seule   année 2016. Il convient donc de mieux sensibiliser   ces   nouveaux   usagers   parmi
 
@@ -292,17 +280,14 @@ lesquels   on   distingue   deux   publics   :   les jeunes   scolarisés
 -pour  les  enfants  :  généraliser  le  «  savoir  rouler  »,  qui  existe  déjà  dans  certaines académies,  et  qui  viendrait  s’ajouter  aux  autres  savoirs  fondamentaux  que  les élèves  doivent  maîtriser  à  leur  entrée  en  6ème  à  l’image  du  «  savoir  lire  »,  «  savoir écrire   »,   «   savoir   nager   »…   afin   que   les   jeunes   puissent   acquérir   une   réelle autonomie  à  vélo  pour  l’entrée  au  collège. - pour   les   adultes   :   augmenter   la   pratique   de   la   «   remise   en   selle   »   en sensibilisant  davantage  les  personnes  souhaitant  acheter  ou  louer  un  vélo  aux bienfaits   et   au   bon   usage   en   toute   sécurité   de   ce   mode   de   transport,   par   de courtes  séances  de  sensibilisation,  animées  par  les  fédérations  concernées  ou les  vendeurs. Echéance  prévisionnelle  :  septembre  2018. - améliorer  les  connaissances  sur  les  bénéfices  de  nouveaux  équipements  (les casques  vélos  pliables,  les  bandeaux  de  protection  avec  airbags…)  et  poursuivre les  études  scientifiques  et  épidémiologiques  sur  les  apports  des  équipements  en termes  de  réduction  des  traumatismes  et  de  leur  gravité  chez  les  cyclistes.
 
 <!-- p. 17 -->
-<!-- pied-page: Comité interministériel de la sécurité routière – 9 janvier 2018 17 -->
 
 # MESURE N°11 Objectif : Lutter contre la conduite sous l’emprise de l’alcool.
 
 <!-- p. 18 -->
-<!-- pied-page: Comité interministériel de la sécurité routière – 9 janvier 2018 18 -->
 
 Une  alcoolémie  illégale  est  en  cause  en  2016  dans  plus  de  1  000  accidents  mortels,  et concerne  plus  particulièrement  les  hommes  et  les  jeunes  conducteurs  de  18  à  35  ans.  A  un taux  de  0,5g/l  de  sang,  le  risque  d’accident  pour  un  conducteur  qui  a  bu  est  multiplié  par  deux par   rapport   à   un   conducteur   sobre.   Les   alcoolémies   les   plus   excessives   sont   les   plus meurtrières   :   les   2/3   des   accidents   mortels   liés   à   l’alcool   se   produisent   avec   des conducteurs  dont  l’alcoolémie  dépasse  le  triple  du  seuil  légal,  soit  1,5g/l.  De  ce  fait,  faire évoluer  le  seuil  légal  d’alcoolémie  aurait  un  effet  très  limité  sur  l’accidentalité. Le   premier   objectif   du   Gouvernement   est   d’inciter   tous   les   usagers   de   la   route   à   l’auto-­ évaluation  en  leur  offrant  les  possibilités  de  le  faire.  Le  second  objectif  consiste  à  étendre l’usage  des  éthylotests  anti-­démarrage  (EAD).
 
 <!-- p. 19 -->
-<!-- pied-page: Comité interministériel de la sécurité routière – 9 janvier 2018 19 -->
 
 ## LA MESURE
 
@@ -322,7 +307,6 @@ Une  alcoolémie  illégale  est  en  cause  en  2016  dans  plus  de 
 -­‐ Rendre   obligatoire   la   pose   d’un   éthylotest   anti-­démarrage   (EAD)   avec   suivi médico-­psychologique   en   cas   de   récidive   d’infraction   de   conduite   en   état alcoolique. Échéance  prévisionnelle  :  2018. -­‐ Donner  la  possibilité  à  un  conducteur  contrôlé  avec  un  taux  d’alcool  supérieur à  0,8  g/l  dans  le  sang  dont  le  permis  a  été  suspendu  par  décision  préfectorale de  conduire  pendant  le  temps  de  cette  suspension  à  condition  de  ne  conduire qu’un  véhicule  équipé  d’un  EAD,  à  ses  frais. Échéance  prévisionnelle  :  2018.
 
 <!-- p. 20 -->
-<!-- pied-page: Comité interministériel de la sécurité routière – 9 janvier 2018 20 -->
 
 MESURE  N°12 Objectif   :   Permettre   aux   forces   de   l’ordre,   à   leur   demande,   de   suspendre temporairement   les   systèmes   de   localisation   de   leur   contrôle   d’alcoolémie   et   de stupéfiants. 29  %  des  accidents  mortels  en  2016  ont pour  origine  l'alcool  au  volant  et  environ 22   %   seraient   liés   à   l'usage   de stupéfiants.  Le  signalement  de  la  position des  forces  de  l'ordre  au  bord  de  route  nuit gravement   à   l'efficacité   des   contrôles
 
@@ -333,14 +317,12 @@ visant   à   interpeller   les   auteurs   de   ces comportements   part
 Permettre   aux   forces   de   l’ordre,   à   leur   demande,   de   suspendre   temporairement   la localisation   de   leur   contrôle   d’alcoolémie   et   de   stupéfiants.   Ce   dispositif   pourra   être appliqué  également  pour  des  opérations  de  lutte  contre  le  terrorisme  et  la  criminalité. Ce  dispositif  a  été  discuté  avec  les  opérateurs  des  services  de  navigation.  Les  forces  de l'ordre  leur  communiqueront  le  périmètre  des  zones  pour  lesquelles  leur  localisation  ne devra  pas  être  répercutée. Echéance  prévisionnelle  :  fin  2018.
 
 <!-- p. 21 -->
-<!-- pied-page: Comité interministériel de la sécurité routière – 9 janvier 2018 21 -->
 
 MESURE  N°13 Objectif  :  Mieux  faire  respecter  l’interdiction  de  la  tenue  en  main  du  téléphone  pendant la  conduite. La  conversation  téléphonique  est  la  cause d’un   accident   corporel   sur   10,   et   les nouveaux   usages   liés   à   la   généralisation des   smartphones   (lecture   et   écriture   de sms,  mails...)  multiplient  par  au  moins  23  le risque   de   provoquer   un   tel   accident.
 
 Le   CISR   entend   mieux   faire   respecter l’interdiction   de   la   tenue   en   main   du téléphone  durant  la  conduite  en  autorisant dans  un  certain  nombre  de  circonstances la  suspension,  par  le  préfet,  du  permis  de conduire.
 
 <!-- p. 22 -->
-<!-- pied-page: Comité interministériel de la sécurité routière – 9 janvier 2018 22 -->
 
 ## LA MESURE
 
@@ -357,14 +339,12 @@ MESURE  N°14 Objectif  :  Placer  immédiatement  en  fourrière  le  v
 Priver  immédiatement  l’auteur  d’une  infraction  grave  au  Code  de  la  route  (conduite sans   permis,   usage   de   stupéfiants,   conduite   avec   un   taux   d’alcool   supérieur délictuel)  de  la  libre  disposition  de  son  véhicule.  Sur  décision  préfectorale,  celui-­ci pourra   être  placé  immédiatement  en  fourrière,  pour   une   durée   de   7  jours.  Pour rappel,   pour   pouvoir   récupérer   son   véhicule,   il   faudra   s'acquitter   des   frais   de fourrière,  présenter  le  permis  de  conduire  et  l'attestation  d'assurance  du  véhicule. Échéance  prévisionnelle  :  2019.
 
 <!-- p. 23 -->
-<!-- pied-page: Comité interministériel de la sécurité routière – 9 janvier 2018 23 -->
 
 MESURE  N°15 Objectif  :  Protéger  et  responsabiliser  les  usagers  de  deux-­roues  motorisés. Les  cyclomotoristes,  les  motocyclistes,  les scootéristes   et,   depuis   quelques   années maintenant,   les   tricyclistes   sont   une catégorie d’usagers particulièrement exposée au risque routier : ils représentent 21% de la mortalité routière   et   44%   des   accidents   graves pour  moins  de  2%  du  trafic  motorisé. Depuis   l’an   2000,   la   catégorie   des motocyclistes   est   celle   qui,   avec   les piétons, a le moins bénéficié de
 
 l’amélioration   de   la   sécurité   routière.   De plus,  avec  688  tués  entre  novembre  2016 et   novembre   2017,   la   mortalité   des motocyclistes   est   en   forte   hausse   sur   les 12  derniers  mois,  la  ramenant  au  niveau  de 2012.   Il   est   donc   indispensable   de continuer   à   améliorer   la   pratique   du motocyclisme,  en  agissant  à  la  fois  sur  la formation,  l’équipement  et  la  visibilité  des motocyclistes   mais   aussi   de   tous   les usagers  de  deux-­roues  motorisés.
 
 <!-- p. 24 -->
-<!-- pied-page: Comité interministériel de la sécurité routière – 9 janvier 2018 24 -->
 
 ## LA MESURE
 
@@ -375,7 +355,6 @@ l’amélioration   de   la   sécurité   routière.   De plus,  avec  6
 -­ Moderniser  les  modalités  d’examen  pour  les  catégories  A1  et  A2  et  le  contenu des  formations  de  7  heures  pour  la  conduite  des  motocyclettes. Échéance  prévisionnelle  :  2019. -­ Expérimenter   un   rendez-­vous   pédagogique   pour   les   parents   d’un   enfant mineur  qui  se  présente  au  permis  AM  réservé  au  cyclomoteur  sur  le  même modèle  que  celui  qui  existe  pour  la  conduite  accompagnée. Échéance  prévisionnelle  :  2018.
 
 <!-- p. 25 -->
-<!-- pied-page: Comité interministériel de la sécurité routière – 9 janvier 2018 25 -->
 
 MESURE  N°16 Objectif  :  Protéger  les  acheteurs  d’un  véhicule  d’occasion. Des   affaires   retentissantes   mettant   en lumière   des   expertises   frauduleuses   de véhicules   gravement   endommagés   remis en  circulation  alors  qu’ils  étaient  dangereux imposent  un  renforcement  de  l’information des consommateurs sur l’état des véhicules   qu’ils   se   préparent   à   acquérir
 
@@ -396,7 +375,6 @@ précédemment   au   moins   un   stage   de sensibilisation   à   la �
 Augmenter  la  durée  des  stages  de  sensibilisation  à  la  conduite  de  2  à  3  jours  pour  les usagers  qui  ont  déjà  suivi  deux  stages  au  cours  d’une  période  de  cinq  ans.  Consacrer cette  journée  supplémentaire  de  stage  à  l’examen  de  questions  comportementales  et psychologiques  centrées  sur  la  récidive. Échéance  prévisionnelle  :  2019.
 
 <!-- p. 26 -->
-<!-- pied-page: Comité interministériel de la sécurité routière – 9 janvier 2018 -->
 
 # 3. ANTICIPER LES NOUVELLES TECHNOLOGIES AU SERVICE DE LA SÉCURITÉ ROUTIÈRE
 

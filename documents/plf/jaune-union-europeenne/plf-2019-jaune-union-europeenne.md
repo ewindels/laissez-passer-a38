@@ -257,10 +257,8 @@ Source : direction du budget, règlement CFP.
 
 #### Comparaison avec le CFP 2007-2013
 
-##### Comparaison entre les CFP
-
 <!-- tableau id=p010-t370 pages=10 -->
-Comparaison entre les CFP
+- **Titre** : Comparaison entre les CFP
 
 | CE en Md€ | 2007-2013 | 2014-2020 | Ecart en Md€ | Ecart en % |
 | --- | --- | --- | --- | --- |
@@ -388,10 +386,8 @@ Lorsque la Commission considère qu’il est nécessaire de recourir à ces inst
 
 Elle doit au préalable examiner les possibilités préalables de redéploiements au sein des rubriques concernées avant de les mobiliser, en tenant compte d’une éventuelle sous-consommation des crédits12.
 
-##### Plafond du cadre financier 2014-2020 des instruments spéciaux
-
 <!-- tableau id=p014-t343 pages=14 -->
-Plafond du cadre financier 2014-2020 des instruments spéciaux
+- **Titre** : Plafond du cadre financier 2014-2020 des instruments spéciaux
 
 | En M€ | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -400,9 +396,9 @@ Plafond du cadre financier 2014-2020 des instruments spéciaux
 | FSUE | 531 | 541 | 552 | 563 | 574 | 586 | 598 | 3 945 |
 | Instrument de flexibilité | 500 | 510 | 520 | 676 | 689 | 703 | 717 | 4 315 |
 | Total instruments spéciaux | 1 487 | 1 516 | 1 547 | 1 746 | 1 781 | 1 816 | 1 853 | 11 745 |
-<!-- /tableau -->
 
-Source : direction du budget ; règlement CFP ; révision à mi-parcours du cadre financier pluriannuel.
+- **Source** : direction du budget ; règlement CFP ; révision à mi-parcours du cadre financier pluriannuel.
+<!-- /tableau -->
 
 [^12]: 12 L’AII ne prévoit toutefois pas explicitement cet examen pour le FEM.
 
@@ -978,10 +974,8 @@ La nouvelle DRP diminue le taux de retenue sur les RPT de 25 % à 20 %, ce qui r
 <!-- p. 44 -->
 <!-- entete-page: Relations Financières avec l’Union européenne 44 -->
 
-##### Tableau comparatif des rabais accordés selon la DRP 2007-2013 et la DRP 2014-2020
-
 <!-- tableau id=p044-t131 pages=44 -->
-Tableau comparatif des rabais accordés selon la DRP 2007-2013 et la DRP 2014-2020
+- **Titre** : Tableau comparatif des rabais accordés selon la DRP 2007-2013 et la DRP 2014-2020
 
 | Correction britannique et "rabais sur le rabais" › Rabais forfaitaires sur le RNB (en M€ 2004 pour la DRP 2007 et en M€ 2011 pour la DRP 2014) › Taux d'appel réduits de TVA | DRP 2007-2013 DRP 2014-2020 › Inchangé › 2 États membres bénéficient d'un rabais forfaitaire : Pays-Bas : 605 M€ Suède : 150 M€ › 0,225 % pour l’Autriche 0,15 % pour l’Allemagne 0,10 % pour les Pays-Bas et la Suède | DRP 2007-2013 DRP 2014-2020 › Inchangé › Les Pays Bas et la Suède gardent leur rabais : Pays-Bas : 695 M€ Suède : 185 M€ 2 autres États membres obtiennent un rabais : Autriche : 30 M€ en 2014, 20 M€ en 2015, 10 M€ en 2016 Danemark : 130 M€ › 0,15 % au lieu de 0,30 % pour l'Allemagne, les Pays-Bas et la Suède |
 | --- | --- | --- |
@@ -1013,10 +1007,8 @@ Sur le long terme, la diminution de la part des ressources propres traditionnell
 <!-- p. 45 -->
 <!-- entete-page: Partie 1. Le cadre financier pluriannuel et son financement 45 -->
 
-##### Évolution des recettes du budget de l’Union européenne entre 1994 et 2018
-
 <!-- tableau id=p045-t191 pages=45 -->
-Évolution des recettes du budget de l’Union européenne entre 1994 et 2018
+- **Titre** : Évolution des recettes du budget de l’Union européenne entre 1994 et 2018
 
 | En Md€ | 1994 | 1995 | 1996 | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1026,7 +1018,7 @@ Sur le long terme, la diminution de la part des ressources propres traditionnell
 | Ressource RNB | 17,7 | 14,2 | 21,1 | 26,9 | 35,0 | 37,5 | 37,6 | 34,9 | 45,9 | 51,2 | 69,0 | 70,9 | 70,1 | 73,9 | 74,5 | 82,0 | 91,1 | 88,4 | 98,2 | 110,2 | 99,1 | 101,0 | 95,6 | 78,6 | 104,7 |
 | Total | 66,0 | 75,0 | 81,4 | 80,7 | 84,5 | 87,1 | 92,8 | 94,3 | 95,4 | 93,5 | 103,5 | 107,1 | 108,4 | 117,6 | 121,6 | 117,6 | 127,8 | 130,0 | 139,5 | 149,5 | 143,9 | 146,0 | 144,1 | 139,0 | 144,8 |
 
-* 2018 : prévisions. Source : Commission, rapport financier 2017 ; budget 2018 (dont BR 1 à 3)
+- **Note** : * 2018 : prévisions. Source : Commission, rapport financier 2017 ; budget 2018 (dont BR 1 à 3)
 <!-- /tableau -->
 
 ##### Composition des recettes du budget de l’Union européenne entre 1994 et 2018 (en %)
@@ -1038,10 +1030,8 @@ Sur le long terme, la diminution de la part des ressources propres traditionnell
 
 #### Contribution des États membres au financement du budget de l’UE
 
-##### Les ressources propres par État membre selon le rapport financier 2017
-
 <!-- tableau id=p046-t167 pages=46 -->
-Les ressources propres par État membre selon le rapport financier 2017
+- **Titre** : Les ressources propres par État membre selon le rapport financier 2017
 
 | En M€ | Ressource propre TVA (1) | Ressource propre RNB * (2) | Correction britannique (3) | Contribution nationale (A)=(1)+(2)+(3) › En M€ | Contribution nationale (A)=(1)+(2)+(3) › En % | Ressources propres traditionnelles (RPT) (B) › En M€ | Ressources propres traditionnelles (RPT) (B) › En % | TOTAL (A)+(B) › En M€ | TOTAL (A)+(B) › En % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1075,16 +1065,14 @@ Les ressources propres par État membre selon le rapport financier 2017
 | Malte | 17 | 59 | 6 | 82 | 0,1% | 12 | 0,1% | 94 | 0,1% |
 | Total UE- 28 | 16 947 | 78 620 | \+ 103 ** | 95 670 | 100% | 20 459 | 100% | 116 129 | 100% |
 
-* Afin de simplifier la présentation, la ressource propre RNB inclut l’ajustement JAI (coût supporté par les autres États membres du fait de de la non-participation du Royaume-Uni, de l’Irlande et du Danemark à certains programmes). ** Le total des paiements de la correction britannique n’est pas égal à zéro, en raison de différences de taux de change. Source : calcul à partir des données établies par la Commission européenne dans son rapport financier annuel 2017. S'agissant des ressources propres, des écarts avec les chiffres en comptabilité budgétaire française (cf. supra) s'expliquent par des différences de comptabilisation. En 2017, l’Allemagne reste le premier contributeur en volume au budget de l’Union, suivie par la France et le Royaume-Uni (y compris rabais).
+- **Note** : * Afin de simplifier la présentation, la ressource propre RNB inclut l’ajustement JAI (coût supporté par les autres États membres du fait de de la non-participation du Royaume-Uni, de l’Irlande et du Danemark à certains programmes). ** Le total des paiements de la correction britannique n’est pas égal à zéro, en raison de différences de taux de change. Source : calcul à partir des données établies par la Commission européenne dans son rapport financier annuel 2017. S'agissant des ressources propres, des écarts avec les chiffres en comptabilité budgétaire française (cf. supra) s'expliquent par des différences de comptabilisation. En 2017, l’Allemagne reste le premier contributeur en volume au budget de l’Union, suivie par la France et le Royaume-Uni (y compris rabais).
 <!-- /tableau -->
 
 <!-- p. 47 -->
 <!-- entete-page: Partie 1. Le cadre financier pluriannuel et son financement 47 -->
 
-##### Part relative de la contribution nette de chaque État membre dans le financement du budget de l'Union (en %)
-
 <!-- tableau id=p047-t148 pages=47 -->
-Part relative de la contribution nette de chaque État membre dans le financement du budget de l'Union (en %)
+- **Titre** : Part relative de la contribution nette de chaque État membre dans le financement du budget de l'Union (en %)
 
 | (en %) | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 2018* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1131,10 +1119,8 @@ Données issues du rapport financier 2017. *Budget 2018 y compris BR n° 1 à 4/
 
 Le montant de la contribution française au profit de l’Union européenne, constituée du prélèvement sur recettes et des ressources propres traditionnelles (RPT) nettes des frais d’assiette et de perception, a été multiplié par cinq en valeur entre 1982 et 2019, passant de 4,1 Md€ en 1982 à 21,5 Md€ en 2019, à périmètre constant.
 
-##### La contribution de la France au budget de l’UE de 2006 à 2018
-
 <!-- tableau id=p048-t292 pages=48 -->
-La contribution de la France au budget de l’UE de 2006 à 2018
+- **Titre** : La contribution de la France au budget de l’UE de 2006 à 2018
 
 | en M€ | + | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1173,9 +1159,9 @@ La contribution de la France au budget de l’UE de 2006 à 2018
 | › | Contribution nette | 23 871 | 21 768 | 21 304 | 20 815 | 18 136 | 21 662 | 23 200 |
 | › | PSR-UE (nouveau périmètre) | 22 456 | 20 347 | 19 702 | 18 996 | 16 380 | 19 912 | 21 515 |
 |  | Part de la contribution nette dans les recettes fiscales nettes | 8,4% | 7,9% | 7,6% | 7,3% | 6,1% | 7,4% | 8,3% |
-<!-- /tableau -->
 
-Source : direction du budget. Depuis 2010, les ressources propres traditionnelles (droits de douane et cotisation sucre et isoglucose) ne sont plus intégrées au périmètre du PSR-UE. Celui-ci comprend uniquement la ressource TVA, la ressource RNB et les autres versements. Avant 2010, le PSR-UE intégrait les RPT ; son périmètre correspondait donc à celui de la contribution brute. La contribution nette est égale à la contribution brute diminuée des frais de perception reversés sous forme de recettes non fiscales au budget de l’État. N.B. : les versements exceptionnels de 2016 à 2019 correspondent au paiement de la part française de la première tranche de la facilité en faveur des réfugiés en Turquie.
+- **Source** : direction du budget. Depuis 2010, les ressources propres traditionnelles (droits de douane et cotisation sucre et isoglucose) ne sont plus intégrées au périmètre du PSR-UE. Celui-ci comprend uniquement la ressource TVA, la ressource RNB et les autres versements. Avant 2010, le PSR-UE intégrait les RPT ; son périmètre correspondait donc à celui de la contribution brute. La contribution nette est égale à la contribution brute diminuée des frais de perception reversés sous forme de recettes non fiscales au budget de l’État. N.B. : les versements exceptionnels de 2016 à 2019 correspondent au paiement de la part française de la première tranche de la facilité en faveur des réfugiés en Turquie.
+<!-- /tableau -->
 
 <!-- p. 49 -->
 <!-- entete-page: Partie 1. Le cadre financier pluriannuel et son financement 49 -->
@@ -1273,10 +1259,8 @@ Source : direction du budget. N.B : changement de périmètre à compter de 2010
 
 Le tableau ci-dessous détaille l’origine des écarts entre la LFI et l’exécution pour les exercices 2006 à 2017.
 
-##### Le prélèvement sur recettes au profit de l’UE : de la LFI à l’exécution de 2006 à 2017
-
 <!-- tableau id=p054-t160 pages=54 -->
-Le prélèvement sur recettes au profit de l’UE : de la LFI à l’exécution de 2006 à 2017
+- **Titre** : Le prélèvement sur recettes au profit de l’UE : de la LFI à l’exécution de 2006 à 2017
 
 | en M€ | 2006 | 2007 | 2008 | 2009 | 2010* | 2011* | 2012* | 2013* | 2014* | 2015* | 2016* | 2017* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1305,7 +1289,7 @@ Le prélèvement sur recettes au profit de l’UE : de la LFI à l’exécution 
 | Total des écarts | - 363 | -1 522 | 300 | 1 095 | - 556 | - 5 | 173 | 2 020 | 123 | -1 040 | -1 173 | -2 310 |
 | Exécution | 17 632 | 17 175 | 18 700 | 19 994 | 17 598 | 18 231 | 19 052 | 22 456 | 20 347 | 19 702 | 18 996 | 16 380 |
 
-* Le périmètre du prélèvement sur recettes exclut les RPT. Source : direction du budget.
+- **Note** : * Le périmètre du prélèvement sur recettes exclut les RPT. Source : direction du budget.
 <!-- /tableau -->
 
 #### Pour 2017, l’exécution du PSR-UE est inférieure de - 2 310 M€ au montant inscrit initialement en LFI
@@ -1369,10 +1353,8 @@ Source : direction du budget.
 
 Les retours des différents États membres sont présentés chaque année par la Commission dans son rapport sur la répartition des dépenses de l’Union européenne. Les données suivantes tiennent compte du rapport financier 2017.
 
-##### Retours en France au titre des principales politiques communes entre 2000 et 2017
-
 <!-- tableau id=p057-t217 pages=57 -->
-Retours en France au titre des principales politiques communes entre 2000 et 2017
+- **Titre** : Retours en France au titre des principales politiques communes entre 2000 et 2017
 
 | en M€ | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1416,9 +1398,9 @@ Retours en France au titre des principales politiques communes entre 2000 et 201
 | Instruments spéciaux | - | 26 | - | 2 |
 | Total | 13 479 | 14 468 | 11 275 | 13 505 |
 | en % du total UE | 10,5% | 11,1% | 9,6% | 12,1% |
-<!-- /tableau -->
 
-Source : Commission européenne, rapports financiers 2000-2017.
+- **Source** : Commission européenne, rapports financiers 2000-2017.
+<!-- /tableau -->
 
 En 2017, les dépenses réalisées en France se sont élevées à 13,5 Md€, ce qui représente 12,1 % du total des dépenses réparties de l’Union (dépenses administratives incluses), soit 111,6 Md€. En volume, les retours sont restés relativement stables depuis les années 2000. On observe néanmoins une augmentation importante du pourcentage des retours. Cette augmentation s’explique par la baisse historique du volume de paiements du budget européen en 2017, notamment en raison du faible niveau d’exécution de la politique de cohésion dont la France bénéficie peu.
 
@@ -1467,10 +1449,8 @@ Toutefois, cette amélioration du solde net français n’est qu’apparente et 
 
 En 2017, selon la méthode de la Commission, la France est le 3e contributeur net en volume, derrière l’Allemagne (- 10,7 Md€) et le Royaume-Uni (- 5,3 Md€), et devant l’Italie (- 3,6 Md€) et la Suède (- 1,4 Md€). Pour mémoire, la France était en 2016 le 2e contributeur net en volume derrière l’Allemagne. La France fait ainsi partie des principaux contributeurs nets au budget de l’Union, tant en valeur qu’en pourcentage de son RNB. La France, l’Allemagne et le Royaume-Uni représentent à eux seuls plus des deux tiers (69 %) de l’ensemble des contributions nettes au budget de l’Union.
 
-##### Solde net français de 2000 à 2017 en millions d’euros et en pourcentage du RNB
-
 <!-- tableau id=p060-t229 pages=60 -->
-Solde net français de 2000 à 2017 en millions d’euros et en pourcentage du RNB
+- **Titre** : Solde net français de 2000 à 2017 en millions d’euros et en pourcentage du RNB
 
 | en M€ | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1483,7 +1463,7 @@ Solde net français de 2000 à 2017 en millions d’euros et en pourcentage du R
 | Solde net selon la méthode dite de la « Commission » | - 677 | -2 043 | -2 218 | -1 976 | -3 051 | -3 012 | -3 012 | -4 127 | -3 843 | -5 873 | -5 535 | -6 406 | -8 298 | -8 446 | -7 763 | -6 210 | -8 174 | -4 569 |
 | en % du PNB/RNB | -0,05% | -0,13% | -0,14% | -0,12% | -0,18% | -0,17% | -0,17% | -0,22% | -0,20% | -0,31% | -0,28% | -0,31% | -0,40% | -0,40% | -0,36% | -0,28% | -0,36% | -0,20% |
 
-Source : Commission européenne, rapports financiers 2000-2017. S’agissant des ressources propres, les écarts avec les chiffres en
+- **Source** : Commission européenne, rapports financiers 2000-2017. S’agissant des ressources propres, les écarts avec les chiffres en
 <!-- /tableau -->
 
 comptabilité budgétaire française (cf. supra) s’expliquent par des différences de comptabilisation.
@@ -1675,10 +1655,8 @@ Le 24 mai 2018, la Commission a présenté son projet de budget pour 2019. Cette
 
 Le projet de budget de la Commission sert de référence aux discussions entre le Conseil et le Parlement européen. Traditionnellement, la position du Conseil renforce la discipline budgétaire afin de prendre en compte les conditions réalistes d’exécution du budget européen. Cela le conduit à adopter une position prévoyant un montant de crédits inférieur à celui proposé dans le projet de la Commission. De son côté, le Parlement européen considère généralement que le projet de budget de la Commission reste en deçà des besoins à satisfaire au niveau européen. Au cours des derniers exercices, il a ainsi souhaité augmenter les montants du projet de budget jusqu’à la limite des plafonds de crédits d’engagement et de paiement du CFP, voire au-delà.
 
-##### Tableau comparatif du budget 2018, du projet de budget 2019 et de la position du Conseil sur le projet de budget 2019
-
 <!-- tableau id=p065-t459 pages=65 -->
-Tableau comparatif du budget 2018, du projet de budget 2019 et de la position du Conseil sur le projet de budget 2019
+- **Titre** : Tableau comparatif du budget 2018, du projet de budget 2019 et de la position du Conseil sur le projet de budget 2019
 
 | en M€ | Budget 2018 (dont BR 1 à 3) › CE | Budget 2018 (dont BR 1 à 3) › CP | PB2019 C i i › - ommsson › CE | PB2019 C i i › - ommsson › CP | Position du Conseil sur PB 2019 › CE | Position du Conseil sur PB 2019 › CP | Ecart PB 2019 / › Budget 2018 voté › CE | Ecart PB 2019 / › Budget 2018 voté › CP | Ecart position Conseil / › Budget 2018 voté › CE | Ecart position Conseil / › Budget 2018 voté › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1803,10 +1781,8 @@ Source : Position du Conseil sur le projet de budget pour 2019.
 
 #### Sous-rubrique 1a : Compétitivité pour la croissance et l’emploi
 
-##### Projet de budget pour 2019 de la rubrique 1a
-
 <!-- tableau id=p069-t183 pages=69 -->
-Projet de budget pour 2019 de la rubrique 1a
+- **Titre** : Projet de budget pour 2019 de la rubrique 1a
 
 | En M€ | Bugdet 2018 › CE | Bugdet 2018 › CP | Projet de budget 2019 › CE | Projet de budget 2019 › CP | Position du Conseil › CE | Position du Conseil › CP | Evolution PB 2019 / Budget › CE | Evolution PB 2019 / Budget › CP | Evolution Position › CE | Evolution Position › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1835,9 +1811,9 @@ Projet de budget pour 2019 de la rubrique 1a
 | Marge globale en engagement | 763 |  | - |  | - |  |  |  |  |  |
 | Plafond | 21 239 |  | 23 082 |  | 23 082 |  |  |  |  |  |
 | Marge | - |  | 222 |  | 1 016 |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Projet de budget de la Commission et position du Conseil adoptée pour 2019
+- **Source** : Projet de budget de la Commission et position du Conseil adoptée pour 2019
+<!-- /tableau -->
 
 ##### Le projet de budget pour 2019 présenté par la Commission européenne
 
@@ -1858,10 +1834,8 @@ S’agissant de la sous-rubrique 1a « Compétitivité pour la croissance et l�
 
 #### Sous-rubrique 1b : Cohésion économique, sociale et territoriale
 
-##### Projet de budget pour 2019 de la rubrique 1b
-
 <!-- tableau id=p070-t262 pages=70 -->
-Projet de budget pour 2019 de la rubrique 1b
+- **Titre** : Projet de budget pour 2019 de la rubrique 1b
 
 | En M€ | Bugdet 2018 › CE | Bugdet 2018 › CP | Projet de budget 2019 › CE | Projet de budget 2019 › CP | Position du Conseil › CE | Position du Conseil › CP | Evolution PB 2019 / Budget › CE | Evolution PB 2019 / Budget › CP | Evolution Position › CE | Evolution Position › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1881,9 +1855,9 @@ Projet de budget pour 2019 de la rubrique 1b
 | Marge globale en engagement | 351 |  | 233 |  | 231 |  |  |  |  |  |
 | Plafond | 55 181 |  | 56 842 |  | 56 842 |  |  |  |  |  |
 | Marge | - |  | - |  | - |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Projet de budget de la Commission et position du Conseil adoptée pour 2019
+- **Source** : Projet de budget de la Commission et position du Conseil adoptée pour 2019
+<!-- /tableau -->
 
 ##### Le projet de budget pour 2019 présenté par la Commission européenne
 
@@ -1902,10 +1876,8 @@ Le montant de crédits d’engagement proposé par la Commission dans son projet
 
 #### Rubrique 2 : croissance durable : ressources naturelles
 
-##### Projet de budget pour 2019 de la rubrique 2
-
 <!-- tableau id=p071-t227 pages=71 -->
-Projet de budget pour 2019 de la rubrique 2
+- **Titre** : Projet de budget pour 2019 de la rubrique 2
 
 | En M€ | Bugdet 2018 › CE | Bugdet 2018 › CP | Projet de budget 2019 › CE | Projet de budget 2019 › CP | Position du Conseil › CE | Position du Conseil › CP | Evolution PB 2019 / Budget › CE | Evolution PB 2019 / Budget › CP | Evolution Position › CE | Evolution Position › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1922,9 +1894,9 @@ Projet de budget pour 2019 de la rubrique 2
 | Marge pour imprévu | - |  | - |  | - |  |  |  |  |  |
 | Plafond | 60 267 |  | 60 344 |  | 60 344 |  |  |  |  |  |
 | Marge | 982 |  | 345 |  | 655 |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Projet de budget de la Commission et position du Conseil adoptée pour 2019
+- **Source** : Projet de budget de la Commission et position du Conseil adoptée pour 2019
+<!-- /tableau -->
 
 ##### Le projet de budget pour 2019 présenté par la Commission européenne
 
@@ -1943,10 +1915,8 @@ On observe, entre la proposition de la Commission et la position du Conseil, une
 
 #### Rubrique 3 : Sécurité et citoyenneté
 
-##### Projet de budget pour 2019 de la rubrique 3
-
 <!-- tableau id=p072-t157 pages=72 -->
-Projet de budget pour 2019 de la rubrique 3
+- **Titre** : Projet de budget pour 2019 de la rubrique 3
 
 | En M€ | Bugdet 2018 › CE | Bugdet 2018 › CP | Projet de budget 2019 › CE | Projet de budget 2019 › CP | Position du Conseil › CE | Position du Conseil › CP | Evolution PB 2019 / Budget 2018 › CE | Evolution PB 2019 / Budget 2018 › CP | Evolution Position Conseil / Budget 2018 › CE | Evolution Position Conseil / Budget 2018 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1970,9 +1940,9 @@ Projet de budget pour 2019 de la rubrique 3
 | Marge pour imprévu | - |  | - |  | - |  |  |  |  |  |
 | Plafond | 2 656 |  | 2 801 |  | 2 801 |  |  |  |  |  |
 | Marge | - |  | - |  | - |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Projet de budget de la Commission et position du Conseil adoptée pour 2019
+- **Source** : Projet de budget de la Commission et position du Conseil adoptée pour 2019
+<!-- /tableau -->
 
 ##### Le projet de budget pour 2019 présenté par la Commission européenne
 
@@ -1991,10 +1961,8 @@ En raison de la priorité accordée aux défis des migrations, de la gestion des
 
 #### Rubrique 4 : L’Europe dans le monde
 
-##### Projet de budget pour 2019 de la rubrique 4
-
 <!-- tableau id=p073-t183 pages=73 -->
-Projet de budget pour 2019 de la rubrique 4
+- **Titre** : Projet de budget pour 2019 de la rubrique 4
 
 | En M€ | Bugdet 2018 › CE | Bugdet 2018 › CP | Projet de budget 2019 › CE | Projet de budget 2019 › CP | Position du Conseil › CE | Position du Conseil › CP | Evolution PB 2019 / Budget 2018 › CE | Evolution PB 2019 / Budget 2018 › CP | Evolution Position Conseil / Budget 2018 › CE | Evolution Position Conseil / Budget 2018 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2020,9 +1988,9 @@ Projet de budget pour 2019 de la rubrique 4
 | Marge globale en engagement | 244 |  | 1 116 |  | 810 |  |  |  |  |  |
 | Plafond | 9 825 |  | 10 268 |  | 10 268 |  |  |  |  |  |
 | Marge | - |  | - |  | - |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Projet de budget de la Commission et Position du Conseil adoptée pour 2019
+- **Source** : Projet de budget de la Commission et Position du Conseil adoptée pour 2019
+<!-- /tableau -->
 
 ##### Le projet de budget pour 2019 présenté par la Commission européenne
 
@@ -2039,10 +2007,8 @@ Pour cette rubrique, le Conseil a également fixé des montants très proches de
 
 #### Rubrique 5 : Administration
 
-##### Projet de budget pour 2019 de la rubrique 5
-
 <!-- tableau id=p074-t157 pages=74 -->
-Projet de budget pour 2019 de la rubrique 5
+- **Titre** : Projet de budget pour 2019 de la rubrique 5
 
 | en M€ | Budget 2018 CE | CP | Projet de budget 2019 CE | CP | Coupes Conseil CE | CP | Position du Conseil CE | CP | Evolution (M€) PB 2019 - Budget 2018 CE | CP | Evolution (M€) Position Conseil - Budget 2018 CE | CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2069,9 +2035,9 @@ Projet de budget pour 2019 de la rubrique 5
 | Plafond de la rubrique | 10 346 |  | 10 786 |  |  |  | 10 786 |  |  |  |  |  |
 | Compensation marge pour imprévu | -318 |  | -254 |  |  |  | -254 |  |  |  |  |  |
 | Marge de la rubrique | 362 |  | 575 |  |  |  | 641 |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Projet de budget de la Commission et Position du Conseil adoptée pour 2019
+- **Source** : Projet de budget de la Commission et Position du Conseil adoptée pour 2019
+<!-- /tableau -->
 
 ##### Le projet de budget pour 2019 présenté par la Commission européenne
 
@@ -2084,10 +2050,8 @@ S’agissant de la Commission, le projet de budget pour 2019 se caractérise en 
 <!-- p. 75 -->
 <!-- entete-page: Partie 2. Le cadre annuel : budgétisation, exécution, contrôle 75 -->
 
-##### Évolution des dépenses de la Commission européenne entre 2014 et 2019
-
 <!-- tableau id=p075-t137 pages=75 -->
-Évolution des dépenses de la Commission européenne entre 2014 et 2019
+- **Titre** : Évolution des dépenses de la Commission européenne entre 2014 et 2019
 
 | Crédits d'engagement, en M€ | Budget 2014 | Budget 2015 | Budget 2016 | Budget 2017 | Budget 2018 | Evolution PB 2019/ PB 2019 Budget 2018 | Evolution PB 2019/ PB 2019 Budget 2018 | Ecart PB 2019/ Budget 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2104,7 +2068,7 @@ S’agissant de la Commission, le projet de budget pour 2019 se caractérise en 
 | Fonctionnement courant | 294 | 286 | 289 | 294 | 299 | 297 | -0,5% | - 2 |
 | TOTAL | 3 261 3 275 3 357 |  |  | 3 498 | 3 565 | 3 637 | 2,0% | 72 |
 
-Source:Commission budgetspour2015à2018–projetdebudgetpour2019
+- **Source** : Commission budgetspour2015à2018–projetdebudgetpour2019
 <!-- /tableau -->
 
 Les crédits des autres institutions progressent de + 104 M€ par rapport au budget 2018 (soit + 2,6 %). Si certaines institutions ont réalisé un effort de maîtrise de leur budget, d’autres connaissent une forte progression (+ 16% pour le contrôleur européen de la protection des données, + 6,4 % pour le Médiateur européen, + 4,9 % pour la Cour de justice). L’augmentation du budget du Contrôleur européen de la protection des données (CEPD) s’explique essentiellement par l’attribution de nouvelles responsabilités au secrétariat mis en place en 2018 et de nouveaux besoins liés aux nouvelles règles de protection des données au sein des institutions. Enfin, s’agissant des deux branches de l’autorité budgétaire, le budget du Conseil augmente de + 1,8 % et celui du Parlement européen de + 2,5 %.
@@ -2169,16 +2133,16 @@ Deuxième étape : sur la base de ces informations, de l’examen du fonctionnem
 Troisième étape : le Parlement examine, à la suite du Conseil, les comptes, les bilans financiers et le rapport d’évaluation, ainsi que le rapport de la Cour des comptes accompagné des réponses des institutions contrôlées, des rapports spéciaux et de la déclaration d’assurance. Le Parlement peut ensuite donner la décharge. Celle-ci peut s’accompagner d’observations auxquelles la Commission est tenue de donner suite53. Le Parlement peut notamment assortir la décharge de recommandations à la Commission, lui demandant de prendre des mesures sur certains aspects. La Commission présente les mesures prises en réponse à ces recommandations, dans un rapport de suivi et un plan d'action qu'elle transmet au Parlement et au Conseil.
 
 <!-- tableau id=p078-t264 pages=78 -->
-Cette procédure de décharge peut donner lieu à trois situations : l’octroi, l’ajournement ou le refus de la décharge.
+- **Titre** : Cette procédure de décharge peut donner lieu à trois situations : l’octroi, l’ajournement ou le refus de la décharge.
 
 | Année N 1er janvier 31 décembre | Ouverture des comptes Clôture des comptes |
 | --- | --- |
 | Année N+1 dans l'année le 30 juin au plus tard le 15 octobre au plus tard le 15 novembre au plus tard | La Commission publie les comptes de l'année N et un rapport d'évaluation des finances de l'Union La Cour des comptes porte à la connaissance de la Commission et des institutions concernées les observations qui lui paraissent de nature à devoir figurer dans le rapport annuel Toutes les institutions adressent leurs réponses à la Cour des comptes La Cour des comptes transmet aux autorités responsables de la décharge et aux autres institutions son rapport annuel |
 | › Année N+2 dans les 60 jours 28 février | Les Etats membres adressent leurs réponses à la Commission La Commission transmet une synthèse de ces informations à la Cour des comptes, au Parlement et au Conseil Recommandation du Conseil Décision du Parlement européen |
 | ° |  |
-<!-- /tableau -->
 
-Source : TFUE et règlement financier n° 2018/1046 du 18 juillet 2018.
+- **Source** : TFUE et règlement financier n° 2018/1046 du 18 juillet 2018.
+<!-- /tableau -->
 
 La déclaration d’assurance (DAS) de la Cour des comptes doit permettre de garantir que les états financiers donnent une image fidèle du patrimoine de l’Union et que les opérations sous-jacentes ne comportent pas d’erreur manifeste. Elle constitue une assurance raisonnable, mais non exhaustive, dans la mesure où la Cour fait nécessairement face à un risque d’audit. Elle repose notamment sur la notion d’importance relative, qui implique de définir un seuil de signification, c’est-à-dire un taux maximal d’irrégularité ou d’illégalité jugé acceptable en fonction du risque inhérent à chaque catégorie de dépenses ou de recettes (fixé à 2 %).
 
@@ -2230,10 +2194,8 @@ Enfin, le Parlement a octroyé la décharge à l’ensemble des agences décentr
 
 En 2017, après prise en compte de l’ensemble des budgets rectificatifs, reports et virements, le taux d’exécution de la sous-rubrique 1a « Compétitivité pour la croissance et l’emploi » s’élève à 99,9 % en crédits d’engagement et de 99,3 % en crédits de paiement, soient des niveaux d’exécution équivalents à ceux de 2016 (respectivement 99,9 % et 99,1 %).
 
-##### Exécution 2017 de la rubrique 1a
-
 <!-- tableau id=p080-t335 pages=80 -->
-Exécution 2017 de la rubrique 1a
+- **Titre** : Exécution 2017 de la rubrique 1a
 
 | en M€ | 2017 › Budget initial › CE | 2017 › Budget initial › CP | 2017 › Crédits ouverts* au 31/12/2017 › CE | 2017 › Crédits ouverts* au 31/12/2017 › CP | 2017 › Exécution › CE | 2017 › Exécution › CP | 2017 › Taux d'exécution › CE | 2017 › Taux d'exécution › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2258,16 +2220,14 @@ Exécution 2017 de la rubrique 1a
 | Agences décentralisées | 344 | 336 | 338 | 319 | 338 | 319 | 100,0% | 100,0% |
 | Total | 21 306 | 19 318 | 21 312 | 20 182 | 21 299 | 20 044 | 99,9% | 99,3% |
 
-* Crédits ouverts : budget initial modifié par les budgets rectificatifs + reports + virements Source : Commission, tableau d'exécution au 31/12/2017 Évolution du RAL Au 1er janvier 2018, la sous-rubrique 1a présentait un montant d’engagements restant à liquider (RAL) de 35,9 Md€, dont 56 % relevant du programme « Horizon 2020 ». Ainsi, au 1er janvier 2017, le RAL représentait 1,9 fois le montant des crédits de paiement inscrits au budget initial pour 2017 au niveau de cette sous-rubrique (19,3 Md€). Au cours de l’exercice 2017, le RAL a augmenté de 1 % (contre 3,3 % en 2016). Alors que le RAL avait augmenté de plus d’un milliard d’euros au cours de l’année 2016, il n’a progressé que de 364 M€ en 2017 en raison de la forte réduction de la croissance du RAL du fonds européens pour les investissements stratégiques (FEIS). Par rapport à 2016, la part du RAL de la sous-rubrique 1a dans le RAL total à la fin de l’exercice a légèrement diminué, passant de 14,9 % en 2016 à 13,4 % en 2017.
+- **Note** : * Crédits ouverts : budget initial modifié par les budgets rectificatifs + reports + virements Source : Commission, tableau d'exécution au 31/12/2017 Évolution du RAL Au 1er janvier 2018, la sous-rubrique 1a présentait un montant d’engagements restant à liquider (RAL) de 35,9 Md€, dont 56 % relevant du programme « Horizon 2020 ». Ainsi, au 1er janvier 2017, le RAL représentait 1,9 fois le montant des crédits de paiement inscrits au budget initial pour 2017 au niveau de cette sous-rubrique (19,3 Md€). Au cours de l’exercice 2017, le RAL a augmenté de 1 % (contre 3,3 % en 2016). Alors que le RAL avait augmenté de plus d’un milliard d’euros au cours de l’année 2016, il n’a progressé que de 364 M€ en 2017 en raison de la forte réduction de la croissance du RAL du fonds européens pour les investissements stratégiques (FEIS). Par rapport à 2016, la part du RAL de la sous-rubrique 1a dans le RAL total à la fin de l’exercice a légèrement diminué, passant de 14,9 % en 2016 à 13,4 % en 2017.
 <!-- /tableau -->
 
 <!-- p. 81 -->
 <!-- entete-page: Partie 2. Le cadre annuel : budgétisation, exécution, contrôle 81 -->
 
-##### Le reste à liquider (RAL) de la rubrique 1a « Compétitivité pour la croissance et l'emploi »
-
 <!-- tableau id=p081-t137 pages=81 -->
-Le reste à liquider (RAL) de la rubrique 1a « Compétitivité pour la croissance et l'emploi »
+- **Titre** : Le reste à liquider (RAL) de la rubrique 1a « Compétitivité pour la croissance et l'emploi »
 
 | RAL en M€ | Au 31/12/2014 | Au 31/12/2015 | Au 31/12/2016 | Au 31/12/2017 | Évolution |
 | --- | --- | --- | --- | --- | --- |
@@ -2291,9 +2251,9 @@ Le reste à liquider (RAL) de la rubrique 1a « Compétitivité pour la croissan
 | Projets pilotes et actions préparatoires | 34 | 33 | 41 | 66 | 25 |
 | Agences décentralisées | 31 | 38 | 31 | 55 | 24 |
 | Total | 33 546 | 34 428 | 35 564 | 35 928 | 364 |
-<!-- /tableau -->
 
-Source : Commission, tableau d'exécution au 31/12/2017
+- **Source** : Commission, tableau d'exécution au 31/12/2017
+<!-- /tableau -->
 
 #### Sous-rubrique 1b : Cohésion économique, sociale et territoriale
 
@@ -2304,10 +2264,8 @@ Conformément aux années précédentes, les crédits d’engagement de la polit
 <!-- p. 82 -->
 <!-- entete-page: Relations Financières avec l’Union européenne 82 -->
 
-##### Exécution 2017 de la rubrique 1b
-
 <!-- tableau id=p082-t128 pages=82 -->
-Exécution 2017 de la rubrique 1b
+- **Titre** : Exécution 2017 de la rubrique 1b
 
 | en M€ | Budget 2017 initial › CE | Budget 2017 initial › CP | Crédits ouverts 2017* › CE | Crédits ouverts 2017* › CP | Exécution au 31/12/17 › CE | Exécution au 31/12/17 › CP | Taux d'exécution par rapport aux crédits ouverts › CE | Taux d'exécution par rapport aux crédits ouverts › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2323,9 +2281,9 @@ Exécution 2017 de la rubrique 1b
 | Mécanisme d'Interconnexion en Europe | 1 593 | 383 | 1 593 | 290 | 1 593 | 290 | 100% | 100% |
 | Projets pilotes et actions préparatoires | 13 | 14 | 13 | 5 | 13 | 5 | 100% | 100% |
 | TOTAL R1b souverts:budgetinitialmodifiéparlesbudgetsrectificatifs+reports+virements | 53 567 | 37 190 | 54 087 | 29 789 | 54 057 | 29 765 | 100% | 100% |
-<!-- /tableau -->
 
-Source : Commission, tableau d'exécution au 31/12/2017
+- **Source** : Commission, tableau d'exécution au 31/12/2017
+<!-- /tableau -->
 
 ## Encadré n° 7 : Les difficultés de mises en œuvre de la politique de
 
@@ -2367,10 +2325,8 @@ L’importance du montant des engagements restant à liquider pour les programme
 <!-- p. 84 -->
 <!-- entete-page: Relations Financières avec l’Union européenne 84 -->
 
-##### Le reste à liquider (RAL) de la rubrique 1b « Cohésion économique, sociale et territoriale»
-
 <!-- tableau id=p084-t137 pages=84 -->
-Le reste à liquider (RAL) de la rubrique 1b « Cohésion économique, sociale et territoriale»
+- **Titre** : Le reste à liquider (RAL) de la rubrique 1b « Cohésion économique, sociale et territoriale»
 
 | RAL en M€ | Au 31/12/2014 | Au 31/12/2015 | Au 31/12/2016 | Au 31/12/2017 | Évolution |
 | --- | --- | --- | --- | --- | --- |
@@ -2386,9 +2342,9 @@ Le reste à liquider (RAL) de la rubrique 1b « Cohésion économique, sociale e
 | Mécanisme d'Interconnexion en Europe | - | 1 806 | 3 402 | 4 704 | 1 302 |
 | Projets pilotes et actions préparatoires | 11 | 11 | 15 | 22 | 7 |
 | Total | 46 073 | 126 376 | 139 319 | 161 262 | 21 943 |
-<!-- /tableau -->
 
-Source : Commission, tableau d'exécution au 31/12/2017
+- **Source** : Commission, tableau d'exécution au 31/12/2017
+<!-- /tableau -->
 
 #### Rubrique 2 : Croissance durable : ressources naturelles
 
@@ -2396,10 +2352,8 @@ Source : Commission, tableau d'exécution au 31/12/2017
 
 Conformément aux années précédentes, exception faite de l’année 2014 qui marquait le début de la nouvelle programmation 2014-2020, les crédits d’engagement de la rubrique 2 « Croissance durable : ressources naturelles » ont été consommés en quasi-intégralité. Le niveau très élevé d’exécution constaté sur ces deux lignes résulte de l’engagement automatique en début d’année des tranches annuelles prévues dans les programmations opérationnelles des Etats membres au titre des programmes FEADER et FEAMP. Les crédits de paiement de la rubrique 2 ont été exécutés à près de 100 %.
 
-##### Exécution 2017 de la rubrique 2
-
 <!-- tableau id=p084-t552 pages=84 -->
-Exécution 2017 de la rubrique 2
+- **Titre** : Exécution 2017 de la rubrique 2
 
 | en M€ | 2017 › Budget initial › CE | 2017 › Budget initial › CP | 2017 › Crédits ouverts* au 31/12/2017 › CE | 2017 › Crédits ouverts* au 31/12/2017 › CP | 2017 › Exécution › CE | 2017 › Exécution › CP | 2017 › Taux d'exécution › CE | 2017 › Taux d'exécution › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2414,7 +2368,7 @@ Exécution 2017 de la rubrique 2
 | Actions relevant des prérogatives et compétences spécifiques de la Commission | - | - | - | - | - | - |  |  |
 | Total | 58 566 | 54 897 | 59 002 | 55 101 | 58 525 | 54 514 | 99% | 99% |
 
-* Crédits ouverts : budget initial modifié par les budgets rectificatifs + reports + virements Source : Commission, tableau d'exécution au 31/12/2017
+- **Note** : * Crédits ouverts : budget initial modifié par les budgets rectificatifs + reports + virements Source : Commission, tableau d'exécution au 31/12/2017
 <!-- /tableau -->
 
 <!-- p. 85 -->
@@ -2424,10 +2378,8 @@ Exécution 2017 de la rubrique 2
 
 Au 1er janvier 2017, le RAL relevant de la rubrique 2s’élevait à 34 Md€. Il a augmenté de 3,9 Md€ durant l’année 2017 et s’élève au 31 décembre 2017 à 37,9 Md€, soit une hausse de 11,6 %. Par rapport à 2016, la part du RAL de la rubrique 2 dans le RAL total à la fin de l’exercice est restée à un niveau équivalent, puisqu’en 2017 comme en 2016, celle-ci était de 14,2 %. Cette augmentation s’explique notamment par le démarrage de la nouvelle programmation 2014-2020. En effet, le second pilier de la PAC est composé des programmes opérationnels FEADER, programmes pluriannuels dont les engagements au titre d’une année N vont être payés tout au long du cadre. Les clés de décaissement de ce type de programmes amènent donc mécaniquement à un accroissement du RAL, la totalité des crédits d’engagement étant consommée au cours d’un exercice mais donnant lieu à des paiements sur une période de plusieurs années. Ainsi, la part du second pilier de la PAC dans le RAL total de la rubrique s’élève à plus de 85 %.Par ailleurs, le RAL représentait 0,7 fois le montant des crédits de paiement inscrits au budget initial pour 2017 au niveau de cette rubrique (54,9 Md€).
 
-##### Le reste à liquider (RAL) de la rubrique 2 «Croissance durable : ressources naturelles»
-
 <!-- tableau id=p085-t335 pages=85 -->
-Le reste à liquider (RAL) de la rubrique 2 «Croissance durable : ressources naturelles»
+- **Titre** : Le reste à liquider (RAL) de la rubrique 2 «Croissance durable : ressources naturelles»
 
 | RAL en M€ | Au 31/12/2014 | Au 31/12/2015 | Au 31/12/2016 | Au 31/12/2017 | Évolution |
 | --- | --- | --- | --- | --- | --- |
@@ -2441,9 +2393,9 @@ Le reste à liquider (RAL) de la rubrique 2 «Croissance durable : ressources na
 | Projets pilotes et actions préparatoires | 42 | 30 | 21 | 20 | - 1 |
 | Actions relevant des prérogatives et compétences spécifiques de la Commission | 3 | 3 | 3 | 4 | 1 |
 | Total | 19 383 | 28 190 | 33 948 | 37 881 | 3 933 |
-<!-- /tableau -->
 
-Source : Commission, tableau d'exécution au 31/12/2017
+- **Source** : Commission, tableau d'exécution au 31/12/2017
+<!-- /tableau -->
 
 #### Rubrique 3 : Sécurité et citoyenneté
 
@@ -2454,10 +2406,8 @@ En 2017, le taux d’exécution des crédits de paiement de la rubrique 3 s’é
 <!-- p. 86 -->
 <!-- entete-page: Relations Financières avec l’Union européenne 86 -->
 
-##### Exécution 2017 de la rubrique 3
-
 <!-- tableau id=p086-t125 pages=86 -->
-Exécution 2017 de la rubrique 3
+- **Titre** : Exécution 2017 de la rubrique 3
 
 | en M€ | 2017 › Budget initial › CE | 2017 › Budget initial › CP | 2017 › Crédits ouverts* › CE | 2017 › Crédits ouverts* › CP | 2017 › Exécution › CE | 2017 › Exécution › CP | 2017 › Taux d'exécution › CE | 2017 › Taux d'exécution › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2479,17 +2429,15 @@ Exécution 2017 de la rubrique 3
 | Agences décentralisées | 863 | 864 | 858 | 765 | 858 | 764 | 100,0% | 99,9% |
 | Total | 4 245 | 3 758 | 4 286 | 2 804 | 4 037 | 2 777 | 94,2% | 99,0% |
 
-* Crédits ouverts : budget initial modifié par les budgets rectificatifs + reports + virements Source : Commission, tableau d'exécution au 31/12/2017
+- **Note** : * Crédits ouverts : budget initial modifié par les budgets rectificatifs + reports + virements Source : Commission, tableau d'exécution au 31/12/2017
 <!-- /tableau -->
 
 ##### Évolution du RAL
 
 Le montant du RAL de la rubrique 3 était, au 1er janvier 2017, de 4,2 Md€. Au cours de l’exercice, il a augmenté de + 1 Md€ pour atteindre un montant de 5,2 Md€, au 31 décembre 2017, soit une hausse de + 24,9 %. L’essentiel de l’évolution du RAL provient du FAMI et du FSI (respectivement + 713 M€ et + 230 M€), en raison de leurs parts prépondérantes au sein de la rubrique mais aussi du caractère pluriannuel des projets qu’ils financent. La part du RAL de la rubrique 3 dans le montant du RAL total a légèrement augmenté au cours de l’exercice, passant de 1,7 % en 2016 à 1,9 % en 2017.
 
-##### Le reste à liquider (RAL) de la rubrique 3 «Sécurité et Citoyenneté»
-
 <!-- tableau id=p086-t538 pages=86 -->
-Le reste à liquider (RAL) de la rubrique 3 «Sécurité et Citoyenneté»
+- **Titre** : Le reste à liquider (RAL) de la rubrique 3 «Sécurité et Citoyenneté»
 
 | RAL en M€ | Au 31/12/2014 | Au 31/12/2015 | Au 31/12/2016 | Au 31/12/2017 | Évolution |
 | --- | --- | --- | --- | --- | --- |
@@ -2510,9 +2458,9 @@ Le reste à liquider (RAL) de la rubrique 3 «Sécurité et Citoyenneté»
 | Projets pilotes et actions préparatoires | 26 | 29 | 31 | 24 | - 7 |
 | Agences décentralisées | 107 | 105 | 41 | 136 | 95 |
 | Total | 2 581 | 3 137 | 4 167 | 5 203 | 1 036 |
-<!-- /tableau -->
 
-Source : Commission, tableau d'exécution au 31/12/2017
+- **Source** : Commission, tableau d'exécution au 31/12/2017
+<!-- /tableau -->
 
 <!-- p. 87 -->
 <!-- entete-page: Partie 2. Le cadre annuel : budgétisation, exécution, contrôle 87 -->
@@ -2523,10 +2471,8 @@ Source : Commission, tableau d'exécution au 31/12/2017
 
 Le taux d’exécution global de la rubrique 4 « Europe dans le monde » atteint près de 100 % en crédits d’engagement, soit une légère amélioration par rapport aux années précédentes) et 96,3 % en crédits de paiement (soit + 0,8 point par rapport à 2016), dans un contexte marqué par une légère hausse des crédits d’engagement (+ 658 M€) et une légère baisse des crédits de paiement en cours d’année (- 424 M€). Le taux d’exécution de la politique étrangère et de sécurité commune (PESC) est en augmentation par rapport à l’année 2016 (99,7 % contre 95,6 %), sachant qu’entre 2015 et 2016, le taux d’exécution de cette politique avait déjà augmenté de + 11,5 points. Après une année 2016 difficile pour l’assistance macrofinancière qui avait vu son taux d’exécution en crédits de paiement chuter à 37 %, en 2017, ce dernier est remonté à 100 % comme en 2015.
 
-##### Exécution 2017 de la rubrique 4
-
 <!-- tableau id=p087-t324 pages=87 -->
-Exécution 2017 de la rubrique 4
+- **Titre** : Exécution 2017 de la rubrique 4
 
 | en M€ | 2017 › Budget initial › CE | 2017 › Budget initial › CP | 2017 › Crédits ouverts* au 31/12/2017 › CE | 2017 › Crédits ouverts* au 31/12/2017 › CP | 2017 › Exécution › CE | 2017 › Exécution › CP | 2017 › Taux d'exécution › CE | 2017 › Taux d'exécution › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2550,7 +2496,7 @@ Exécution 2017 de la rubrique 4
 | Agences décentralisées | 20 | 20 | 20 | 20 | 20 | 20 | 100,0% | 100,0% |
 | Total | 10 162 | 9 484 | 10 820 | 9 060 | 10 818 | 8 725 | 100,0% | 96,3% |
 
-* Crédits ouverts : budget initial modifié par les budgets rectificatifs + reports + virements Source : Commission, tableau d'exécution au 31/12/2017
+- **Note** : * Crédits ouverts : budget initial modifié par les budgets rectificatifs + reports + virements Source : Commission, tableau d'exécution au 31/12/2017
 <!-- /tableau -->
 
 <!-- p. 88 -->
@@ -2560,10 +2506,8 @@ Exécution 2017 de la rubrique 4
 
 Le montant du RAL de la rubrique 4 était, au 1er janvier 2017, de 25 Md€. Au cours de l’exercice, il a augmenté de + 1,5 Md€ pour atteindre un montant de 26,5 Md€, au 31 décembre 2017, soit une hausse de + 6 %. Cette hausse provient essentiellement de la hausse du RAL relatif à l’instrument de voisinage européen et à l’instrument pour la coopération au développement, puisqu’ils représentent,  à eux deux, plus de 60 % du RAL de la rubrique. Toutefois, la part du RAL de la rubrique 4 dans le montant du RAL total a légèrement diminué au cours de l’exercice, passant de 10,5 % en 2016 à 9,9 % en 2017.
 
-##### Le reste à liquider (RAL) de la rubrique 4 « L'Europe dans le monde »
-
 <!-- tableau id=p088-t285 pages=88 -->
-Le reste à liquider (RAL) de la rubrique 4 « L'Europe dans le monde »
+- **Titre** : Le reste à liquider (RAL) de la rubrique 4 « L'Europe dans le monde »
 
 | RAL en M€ | Au 31/12/2014 | Au 31/12/2015 | Au 31/12/2016 | Au 31/12/2017 | Évolution |
 | --- | --- | --- | --- | --- | --- |
@@ -2586,9 +2530,9 @@ Le reste à liquider (RAL) de la rubrique 4 « L'Europe dans le monde »
 | Projets pilotes et actions préparatoires | 35 | 35 | 23 | 22 | - 1 - |
 | Agences décentralisées | 2 | 2 | - | - |  |
 | Total | 23 736 | 24 612 | 24 975 | 26 477 | 1 502 |
-<!-- /tableau -->
 
-Source : Commission, tableau d'exécution au 31/12/2017
+- **Source** : Commission, tableau d'exécution au 31/12/2017
+<!-- /tableau -->
 
 <!-- p. 89 -->
 <!-- entete-page: Partie 2. Le cadre annuel : budgétisation, exécution, contrôle 89 -->
@@ -2597,10 +2541,8 @@ Source : Commission, tableau d'exécution au 31/12/2017
 
 ##### Exécution 2017
 
-##### Exécution 2017 de la rubrique 5 « Administration »
-
 <!-- tableau id=p089-t186 pages=89 -->
-Exécution 2017 de la rubrique 5 « Administration »
+- **Titre** : Exécution 2017 de la rubrique 5 « Administration »
 
 |  | En M€ | Budget 2017 initial › CE | Budget 2017 initial › CP | Crédits disponibles 2017* › CE | Crédits disponibles 2017* › CP | Exécution* › CE | Exécution* › CP | Taux d'exécution par rapport aux crédits ouverts › CE | Taux d'exécution par rapport aux crédits ouverts › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2665,10 +2607,8 @@ Sur le plan budgétaire, l’équilibre de la sous-rubrique a été fortement af
 <!-- p. 92 -->
 <!-- entete-page: Relations Financières avec l’Union européenne 92 -->
 
-##### Plafonds du cadre financier pluriannuel pour la sous-rubrique 1a
-
 <!-- tableau id=p092-t137 pages=92 -->
-Plafonds du cadre financier pluriannuel pour la sous-rubrique 1a
+- **Titre** : Plafonds du cadre financier pluriannuel pour la sous-rubrique 1a
 
 | en M€ | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2677,7 +2617,7 @@ Plafonds du cadre financier pluriannuel pour la sous-rubrique 1a
 | Mobilisation prévue de la marge globale en engagements | - | - | 543 | 1 439 | 762 | - | - | 2 744 |
 | Marge | 78 | 115 | - | 52 | - | 222 | 265 | 732 |
 
-Source: Commission, programmation financière jointe au projet de budget 2019. Les montants 2014 à 2018 sont ceux des budgets votés.
+- **Source** : Commission, programmation financière jointe au projet de budget 2019. Les montants 2014 à 2018 sont ceux des budgets votés.
 <!-- /tableau -->
 
 La création du FEIS et son extension se sont traduites par une réduction significative des marges de la sous-rubrique 1a, qui s’élèvent, pour la période 2014-2020, à 732 M€ dans la programmation financière de la Commission jointe au projet de budget pour 2019. Cette diminution importante est néanmoins fortement limitée par un recours massif à la marge globale en engagements, sollicitée à hauteur de 2 744 M€ au cours de la période.
@@ -2810,10 +2750,8 @@ Les crédits de la sous-rubrique contribuent également, dans des proportions va
 
 #### 3.1.2. Les retours français au titre des politiques de compétitivité
 
-##### Retours de la France en 2016 et 2017
-
 <!-- tableau id=p096-t221 pages=96 -->
-Retours de la France en 2016 et 2017
+- **Titre** : Retours de la France en 2016 et 2017
 
 | Retours français (M€) | 2016 › Total UE-28 | 2016 › France | 2016 › % du total UE-28 | 2017 › Total UE-28 | 2017 › France | 2017 › % du total UE-28 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2841,9 +2779,9 @@ Retours de la France en 2016 et 2017
 | Actions relevant des prérogatives et compétences spécifiques de la Commission | 108 | 8 | 7,8% | 111 | 9 | 8,0% |
 | TOTAL RUBRIQUE | 14 518 | 2 216 | 15,3% | 15 631 | 2 593 | 16,6% |
 | TOTAL hors grands projets d'infrastructure | 12 883 | 1 386 | 10,8% | 13 500 | 1 592 | 11,8% |
-<!-- /tableau -->
 
-Source : Commission européenne, rapports financiers.
+- **Source** : Commission européenne, rapports financiers.
+<!-- /tableau -->
 
 L’année 2017 est marquée par une augmentation du taux de retour français sur les dépenses de la sous-rubrique 1a, tel que mesuré à partir des données rendues disponibles par la Commission. Ce taux atteint 16,6 %, contre 15,3 % en 2016, soit 2,6 Md€ pour 15,6 Md€ de dépenses réparties entre les États membres. Cette augmentation ne permet pas d’égaliser le taux de retour de 2015 (17,0 %), ni le maximum de 2014 (18,6 %). Le taux de retour pour 2017 est néanmoins supérieur à la moyenne constatée au cours de la période 2007-2013 (13,8 %).
 
@@ -2866,10 +2804,8 @@ Ce constat doit toutefois être fortement nuancé. En effet, la sous-rubrique es
 
 - les trois programmes relatifs aux grands projets d’infrastructures sont particulièrement sujets à des biais résultant de la comptabilisation des retours à partir des dépenses versées par la Commission à un bénéficiaire dans cet État, car ils sont essentiellement mis en œuvre par deux entités. Ainsi, la France accueille le siège de l’Agence spatiale européenne, qui met en œuvre une part importante des programmes « Galileo » et « Copernicus », ce qui se traduit par des taux de retour très importants pour ces programmes qui ne bénéficient pas seulement à la France.
 
-##### Retours par État membre de 2016 et 2017 au titre de la sous-rubrique 1a
-
 <!-- tableau id=p097-t428 pages=97 -->
-Retours par État membre de 2016 et 2017 au titre de la sous-rubrique 1a
+- **Titre** : Retours par État membre de 2016 et 2017 au titre de la sous-rubrique 1a
 
 | État-membre | 2017 › €/hab | M€ | % du total | Rang par montant |  | État membre | 2016 › €/hab | M€ | % du total | Rang par montant |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2902,9 +2838,9 @@ Retours par État membre de 2016 et 2017 au titre de la sous-rubrique 1a
 | Croatie | 10 | 43,3 | 0,3% | 26 |  | Croatie | 9 | 39,0 | 0,3% | 25 |
 | Pologne | 6 | 215,0 | 1,4% | 16 |  | Pologne | 7 | 254,9 | 1,8% | 13 |
 | Roumanie | 5 | 101,2 | 0,6% | 22 |  | Roumanie | 6 | 126,6 | 0,9% | 18 |
-<!-- /tableau -->
 
-Source : Commission européenne, rapports financiers, Eurostat pour la population moyenne en 2017.
+- **Source** : Commission européenne, rapports financiers, Eurostat pour la population moyenne en 2017.
+<!-- /tableau -->
 
 <!-- p. 98 -->
 <!-- entete-page: Relations Financières avec l’Union européenne 98 -->
@@ -2936,10 +2872,8 @@ La politique de cohésion est le deuxième poste de dépenses du budget de l’U
 <!-- p. 99 -->
 <!-- entete-page: Partie 3. Les politiques et le fonctionnement de l’Union européenne 99 -->
 
-##### Plafonds du cadre financier pluriannuel pour la sous-rubrique 1b en crédits d’engagement
-
 <!-- tableau id=p099-t146 pages=99 -->
-Plafonds du cadre financier pluriannuel pour la sous-rubrique 1b en crédits d’engagement
+- **Titre** : Plafonds du cadre financier pluriannuel pour la sous-rubrique 1b en crédits d’engagement
 
 | en M€ | 2014 | 2015 | 2016 | 2017 | 2018 | PB 2019 | 2020 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2948,7 +2882,7 @@ Plafonds du cadre financier pluriannuel pour la sous-rubrique 1b en crédits d�
 | Marge globale en engagement (MGE) *** |  |  |  | 500 | 350 | 233 | 117 | 1 200 |
 | Instrument de flexibilité | 89 | 83 | - | - | - | - | - | 173 |
 
-* Accord du Conseil Européen des 7 et 8 février 2013. ** Programmation financière annexée au projet de budget pour 2019 de la Commission européenne, mai 2018 (incluant les effets de l’ajustement technique au titre des politiques de cohésion prévu par l’article 7 du règlement CFP). *** La MGE a été mobilisée à partir de 2017 afin de financer 1,2 Md€ de crédits d’engagement supplémentaires en faveur de l’initiative pour l’emploi des jeunes (IEJ), et ce conformément à l’accord intervenue sur la révision à mi-parcours. Les plafonds de la sous-rubrique pour les années 2017 à 2020 ont été revus à la hausse dans le cadre de l’ajustement technique des enveloppes de la cohésion prévu par l’article 7 du règlement CFP. Dans le cadre de cet ajustement technique, les enveloppes nationales allouées au titre de l’objectif « investissement pour la croissance et l’emploi » ont été recalculées, conformément à la méthode employée initialement par la Commission, sur la base des données statistiques les plus récentes. Dès lors qu’un pays présentait un écart cumulé de +/- 5 % par rapport au montant de son enveloppe initiale, celle-ci était alors réajustée en conséquence. Les plafonds en crédits d’engagement de la sous-rubrique 1b ont ainsi été rehaussés de 4,6 Md€courants, répartis à parts égales entre les années 2017 à 2020. L’enveloppe de la France n’a pas été modifiée car l’application de la méthode de la Commission conduisait à une variation de + 2,2 %, soit un taux inférieur au seuil de + 5 % prévu par le règlement.
+- **Note** : * Accord du Conseil Européen des 7 et 8 février 2013. ** Programmation financière annexée au projet de budget pour 2019 de la Commission européenne, mai 2018 (incluant les effets de l’ajustement technique au titre des politiques de cohésion prévu par l’article 7 du règlement CFP). *** La MGE a été mobilisée à partir de 2017 afin de financer 1,2 Md€ de crédits d’engagement supplémentaires en faveur de l’initiative pour l’emploi des jeunes (IEJ), et ce conformément à l’accord intervenue sur la révision à mi-parcours. Les plafonds de la sous-rubrique pour les années 2017 à 2020 ont été revus à la hausse dans le cadre de l’ajustement technique des enveloppes de la cohésion prévu par l’article 7 du règlement CFP. Dans le cadre de cet ajustement technique, les enveloppes nationales allouées au titre de l’objectif « investissement pour la croissance et l’emploi » ont été recalculées, conformément à la méthode employée initialement par la Commission, sur la base des données statistiques les plus récentes. Dès lors qu’un pays présentait un écart cumulé de +/- 5 % par rapport au montant de son enveloppe initiale, celle-ci était alors réajustée en conséquence. Les plafonds en crédits d’engagement de la sous-rubrique 1b ont ainsi été rehaussés de 4,6 Md€courants, répartis à parts égales entre les années 2017 à 2020. L’enveloppe de la France n’a pas été modifiée car l’application de la méthode de la Commission conduisait à une variation de + 2,2 %, soit un taux inférieur au seuil de + 5 % prévu par le règlement.
 <!-- /tableau -->
 
 #### Les fonds de la politique de cohésion
@@ -2976,7 +2910,7 @@ Le Fonds de cohésion ne bénéficie, quant à lui, qu’aux États membres dont
 #### La gestion des fonds structurels en France
 
 <!-- tableau id=p101-t177 pages=101-102 -->
-Au cours de la période 2014-2020, la France gère de façon partagée 53 programmes opérationnels (PO) au titre de la politique de cohésion.
+- **Titre** : Au cours de la période 2014-2020, la France gère de façon partagée 53 programmes opérationnels (PO) au titre de la politique de cohésion.
 
 |  | FEDER | FSE | Montant (M€) | Autorité de gestion |
 | --- | --- | --- | --- | --- |
@@ -3042,7 +2976,7 @@ Au cours de la période 2014-2020, la France gère de façon partagée 53 progra
 | PO FEDER CTE Interreg Europe | x |  | 359,3 | Conseil régional |
 | PO FEDER CTE URBACT III | x |  | 74,3 | Etat |
 
-* Programmes dont l'autorité de gestion (AG) est située en France, la France peut par ailleurs prendre part à des PO dont elle n'est pas l'AG. Source : www.europe-en-France.gouv.fr. Ces montants n’intèrent pas les 161 M€ d’IEJ supplémentaires octoyés à la France dans le cadre de la révision à mi-parcours.
+- **Note** : * Programmes dont l'autorité de gestion (AG) est située en France, la France peut par ailleurs prendre part à des PO dont elle n'est pas l'AG. Source : www.europe-en-France.gouv.fr. Ces montants n’intèrent pas les 161 M€ d’IEJ supplémentaires octoyés à la France dans le cadre de la révision à mi-parcours.
 <!-- /tableau -->
 
 <!-- p. 102 -->
@@ -3073,10 +3007,8 @@ Le total des dépenses réparties pour les 28 États membres s’élève, en 201
 
 Avec 1,2 Md€ de retours en 2017, la France connaît une légère hausse par rapport à 2016 (+ 200 M€). En part relative, ce résultat est également en légère hausse : la France représente, en 2017, près de 4,1 % des retours UE-28, contre 2,7 % en 2016 et 4,9 % en moyenne annuelle sur le cadre 2007-2013.
 
-##### Retours français 2017 et comparaison par rapport à 2015, 2016 et à 2007-2013
-
 <!-- tableau id=p103-t186 pages=103 -->
-Retours français 2017 et comparaison par rapport à 2015, 2016 et à 2007-2013
+- **Titre** : Retours français 2017 et comparaison par rapport à 2015, 2016 et à 2007-2013
 
 | en M€ | Moyenne annuelle 2007-2013 › France | Moyenne annuelle 2007-2013 › Total UE-28 | Moyenne annuelle 2007-2013 › Part France (%) | 2015 › France | 2015 › Total UE-28 | 2015 › Part France (%) | 2016 › France | 2016 › Total UE-28 | 2016 › Part France (%) | 2017 › France | 2017 › Total UE-28 | 2017 › Part France (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3091,10 +3023,10 @@ Retours français 2017 et comparaison par rapport à 2015, 2016 et à 2007-2013
 | Assistance technique & projets pilotes | 4 | 70 | 5,9% | 4 | 158 | 2,5% | 4 | 132 | 2,9% | 5 | 106 | 4,5% |
 | TOTAL R1b | 2 014 | 41 473 | 4,9% | 2 671 | 50 873 | 5,2% | 1 028 | 37 579 | 2,7% | 1 227 | 29 660 | 4,1% |
 
+- **Source** : Commission européenne, rapports financiers 2007 à 2017.
+
 *Ré i lt éi héi F il ’ itd dé t t t é i d’ t DROM
 <!-- /tableau -->
-
-Source : Commission européenne, rapports financiers 2007 à 2017.
 
 En 2017, la France se place en 10ème position des pays bénéficiaires des crédits de la politique de cohésion, loin derrière la Pologne, premier bénéficiaire en volume avec près de 7,5 Md€ (25 % du total). Le deuxième bénéficiaire, la République Tchèque, reçoit 66 % de moins que la Pologne avec une dotation de 2,6 Md€ (8,7 % du total).
 
@@ -3103,10 +3035,8 @@ L’appréciation des retours par pays peut néanmoins être nuancée en rapport
 <!-- p. 104 -->
 <!-- entete-page: Relations Financières avec l’Union européenne 104 -->
 
-##### Retours en valeur absolue, en valeur relative et en euros par habitant en 2017
-
 <!-- tableau id=p104-t136 pages=104 -->
-Retours en valeur absolue, en valeur relative et en euros par habitant en 2017
+- **Titre** : Retours en valeur absolue, en valeur relative et en euros par habitant en 2017
 
 | 2017 › Rang | 2017 › Pays | 2017 › Montant en M€ | 2017 › en % du total | 2017 › Rang | 2017 › Pays | 2017 › Montant en M€ | 2017 › en € / habitant |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3155,10 +3085,8 @@ Avec un plafond de 420 Md€ pour la période 2014-2020, la rubrique 2 « Croiss
 
 La rubrique 2 regroupe l’ensemble des dépenses relatives au soutien à l’agriculture, aux territoires ruraux, au secteur de la pêche et à l’environnement. La grande majorité des dépenses couvertes par cette rubrique relève de la politique agricole commune (PAC), qui regroupe les paiements directs, les dépenses relatives au marché agricole et le développement rural. Première politique de l’Union européenne, tant par sa date de création (1957) que par son poids budgétaire, c’est également la seule politique commune totalement intégrée.
 
-##### Plafonds du cadre financier pluriannuel pour la rubrique 2
-
 <!-- tableau id=p105-t379 pages=105 -->
-Plafonds du cadre financier pluriannuel pour la rubrique 2
+- **Titre** : Plafonds du cadre financier pluriannuel pour la rubrique 2
 
 | en M€ | 2014 | 2015 | 2016 | 2017 | 2018 | PB 2019 | 2020 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3168,7 +3096,7 @@ Plafonds du cadre financier pluriannuel pour la rubrique 2
 | Marge | - | 790 | 1 778 | 1 607 | 982 | 345 | 83 | 5 584 |
 | Marge disponible après transfert aux fins d'alimentation de la marge pour imprévus | - | 790 | 1 778 | 957 | 982 | 345 | 83 | 4 934 |
 
-* Accord du Conseil Européen des 7 et 8 février 2013. ** Modification du règlement n° 1311/2013 sur les plafonds 2014, 2015, 2016, 2017 et 2018 dans le cadre de l’ajustement technique du cadre financier pour 2019. ***P ti fi iè é td b d t 2019d l C i i é i 2018
+- **Note** : * Accord du Conseil Européen des 7 et 8 février 2013. ** Modification du règlement n° 1311/2013 sur les plafonds 2014, 2015, 2016, 2017 et 2018 dans le cadre de l’ajustement technique du cadre financier pour 2019. ***P ti fi iè é td b d t 2019d l C i i é i 2018
 <!-- /tableau -->
 
 #### Le premier pilier de la politique agricole commune : les aides directes et la gestion des marchés agricoles
@@ -3293,10 +3221,8 @@ Si la France reste le premier bénéficiaire en volume des aides du 1er pilier (
 
 Le taux de retour de la France au titre de la politique de développement rural augmente également, passant de 6 % en 2016 à 16 % en 2017, en raison d’un effet de rattrapage de la campagne 2015.
 
-##### Retours français en 2017 au titre de la rubrique 2
-
 <!-- tableau id=p109-t420 pages=109 -->
-Retours français en 2017 au titre de la rubrique 2
+- **Titre** : Retours français en 2017 au titre de la rubrique 2
 
 | en M€ Aides directes et dépenses de marché | Total 2007-2013 Total UE-28 Part France France (%) 57 598 277 089 20,8% | Total 2007-2013 Total UE-28 Part France France (%) 57 598 277 089 20,8% | Total 2007-2013 Total UE-28 Part France France (%) 57 598 277 089 20,8% | France 7 687 | 2014 UE-28 42 903 | Part France (%) 17,9% | France 8 130 | 2015 UE-28 43 861 | Part France (%) 18,5% | France 6 613 | 2016 UE-28 41 963 | Part France (%) 15,8% | France 7 338 | 2017 UE-28 42 611 | Part France (%) 17,2% |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3352,10 +3278,8 @@ Les nouveaux États membres, qui n’ont pas encore achevé leur phasing-in, re�
 <!-- p. 111 -->
 <!-- entete-page: Partie 3. Les politiques et le fonctionnement de l’Union européenne 111 -->
 
-##### Retours en valeur absolue, en valeur relative et en euros par habitant en 2017
-
 <!-- tableau id=p111-t131 pages=111 -->
-Retours en valeur absolue, en valeur relative et en euros par habitant en 2017
+- **Titre** : Retours en valeur absolue, en valeur relative et en euros par habitant en 2017
 
 | 2017 › Rang | 2017 › Pays | 2017 › Montant en M€ | 2017 › en % du total | 2017 › Rang | 2017 › Pays | 2017 › Montant en M€ | 2017 › en € / habitant |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3401,10 +3325,8 @@ Retours en valeur absolue, en valeur relative et en euros par habitant en 2017
 
 Les aides de la PAC sont versées aux bénéficiaires par des organismes payeurs agréés. Les dépenses sont préfinancées par l’État membre et remboursées par le budget européen le troisième jour ouvré du deuxième mois qui suit la dépense pour les dépenses du premier pilier. Pour le second pilier, elles sont remboursées sur facture à différentes échéances annuelles. Les aides payées par les offices agricoles sont calculées sur un exercice FEAGA ou FEADER, c’est-à-dire du 16 octobre d’une année au 15 octobre de l’année suivante.
 
-##### Répartition par les organismes payeurs71 des dépenses agricoles financées par le FEOGA section Garantie, puis par le FEADER et le FEAGA à partir de 2007*
-
 <!-- tableau id=p112-t280 pages=112 -->
-Répartition par les organismes payeurs71 des dépenses agricoles financées par le FEOGA section Garantie, puis par le FEADER et le FEAGA à partir de 2007*
+- **Titre** : Répartition par les organismes payeurs71 des dépenses agricoles financées par le FEOGA section Garantie, puis par le FEADER et le FEAGA à partir de 2007*
 
 | en M€ | 2003 | 2004 | 2005 | en M€ | 2006 | 2007 | 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3431,10 +3353,9 @@ Répartition par les organismes payeurs71 des dépenses agricoles financées par
 | ODARC | 9 | 15 | 7 | 13 | 16 | 14 | 16 | 1 | 23 | 19 |
 | TOTAL | 9 913 | 9 615 | 9 594 | 9 582 | 9 576 | 9 506 | 9 094 | 7 888 | 9 747 | 9 364 |
 
-*  Hors apurements et pénalités pour le FEAGA. * Les chiffres pour l'année 2018 sont des estimations (septembre 2017) et correspondent aux seules dépenses de la PAC, soit un périmètre plus réduit que la rubrique 2 du budget européen (exclusion des dépenses liées à la pêche et à l'environnement).
+- **Note** : * Hors apurements et pénalités pour le FEAGA. * Les chiffres pour l'année 2018 sont des estimations (septembre 2017) et correspondent aux seules dépenses de la PAC, soit un périmètre plus réduit que la rubrique 2 du budget européen (exclusion des dépenses liées à la pêche et à l'environnement).
+- **Source** : Agence de services et de paiement. Au titre de l’exercice financier agricole 2017 (16 octobre 2016 – 15 octobre 2017), les organismes payeurs ont alloué, en France, 9 364 M€, soit un montant en nette hausse par rapport à 2016 (+ 24 %). Cet écart de 1 589 M€ s’explique par le faible niveau de dépenses effectuées en 2016, résultant en grande partie, du retard pris dans le lancement de la nouvelle PAC72. Le rattrapage opéré depuis s’est ainsi traduit par une concentration des versements sur l’année 2017 (cf. supra).
 <!-- /tableau -->
-
-Source : Agence de services et de paiement. Au titre de l’exercice financier agricole 2017 (16 octobre 2016 – 15 octobre 2017), les organismes payeurs ont alloué, en France, 9 364 M€, soit un montant en nette hausse par rapport à 2016 (+ 24 %). Cet écart de 1 589 M€ s’explique par le faible niveau de dépenses effectuées en 2016, résultant en grande partie, du retard pris dans le lancement de la nouvelle PAC72. Le rattrapage opéré depuis s’est ainsi traduit par une concentration des versements sur l’année 2017 (cf. supra).
 
 [^71]: 71 ONIC : Office National Interprofessionnel des Céréales - ONIOL : Office National Interprofessionnel des Oléagineux, Protéagineux et Cultures Textiles - FIRS : Fonds d’intervention et de Régularisation du marché du Sucre - OFIVAL : Office National Interprofessionnel des Viandes de l’élevage et de l’aviculture - ONILAIT : Office National Interprofessionnel du Lait et des Produits Laitiers - ONIVINS : Office National Interprofessionnel des Vins - ONIFLHOR : Office National Interprofessionnel des Fruits, des Légumes et de l’Horticulture - ODEADOM : Office de développement de l´économie agricole des départements d'outre-mer - OFIMER : Office National Interprofessionnel des Produits de la mer et de l’aquaculture - CNASEA : Centre National pour l’Aménagement des Structures des Exploitations Agricoles - SDE : Services déconcentrés de l’État - AUP : Agence Unique de Paiement - ONIGC : Office National Interprofessionnel des Grandes Cultures - ONIEP : Office National Interprofessionnel de l’Élevage et de ses Produits - ASP : Agence de Services et de Paiement.
 
@@ -3499,10 +3420,8 @@ La chronique initiale des plafonds en crédits d’engagement de la rubrique a �
 
 En outre, afin de faire face aux dépenses liées à l’évolution de la situation migratoire en Europe (cf. encadré infra), les budgets 2015 à 2018 et le projet de budget 2019 recourent à l’instrument de flexibilité et/ou à la marge pour imprévus, pour un montant total de 5,0 Md€ au-delà des plafonds annuels du CFP. La dernière programmation financière de la Commission, présentée avec le projet de budget pour 2019, prévoit en outre des dépenses excédant de 0,6 Md€ les plafonds de l’année 2020. Ce dépassement se traduisent par des marges négatives qui requerront, pour garantir le respect des plafonds globaux du CFP, le recours à certaines des flexibilités prévues par le règlement CFP (cf. partie 1.1.3).
 
-##### Plafonds du cadre financier pluriannuel pour la rubrique 3
-
 <!-- tableau id=p115-t475 pages=115 -->
-Plafonds du cadre financier pluriannuel pour la rubrique 3
+- **Titre** : Plafonds du cadre financier pluriannuel pour la rubrique 3
 
 | CE (M€) |  | 2014 |  | 2015 |  | 2016 |  | 2017 |  | 2018 |  | 2019 |  | 2020 |  | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3511,9 +3430,9 @@ Plafonds du cadre financier pluriannuel pour la rubrique 3
 | Instrument de flexibilité |  | - |  | 66 |  | 1 530 |  | 530 |  | 837 |  | 927 |  | - |  | 3 891 |
 | Marge pour imprévus |  | - |  | - |  | - |  | 1 176 |  | - |  | - |  | - |  | 1 176 |
 | Marge sous plafond |  | 7 |  | - |  | 24 |  | - |  | - |  | - |  | - 639 |  | - 607 |
-<!-- /tableau -->
 
-Source : Règlement du Conseil du 21 avril 2015 modifiant le règlement (UE, Euratom) n° 1311/2013 fixant le cadre financier pluriannuel pour la période 2014-2020 modifié ; programmation financière annexée au projet de budget 2019. Les montants des années 2014 à 2018 sont les budgets votés, retraités de l’effet de la modification de la chronique des plafonds intervenue en 2015.
+- **Source** : Règlement du Conseil du 21 avril 2015 modifiant le règlement (UE, Euratom) n° 1311/2013 fixant le cadre financier pluriannuel pour la période 2014-2020 modifié ; programmation financière annexée au projet de budget 2019. Les montants des années 2014 à 2018 sont les budgets votés, retraités de l’effet de la modification de la chronique des plafonds intervenue en 2015.
+<!-- /tableau -->
 
 #### Les programmes liés à la migration, la sécurité et l’urgence
 
@@ -3574,10 +3493,8 @@ L’Autorité européenne de sécurité des aliments, créée en 2002 et dont le
 
 #### 3.4.2. Les retours français au titre des politiques de liberté, sécurité et justice et de citoyenneté
 
-##### Retours de la France en 2017 et 2016
-
 <!-- tableau id=p118-t176 pages=118 -->
-Retours de la France en 2017 et 2016
+- **Titre** : Retours de la France en 2017 et 2016
 
 | en M€ | 2016 › Total UE-28 | 2016 › France | 2016 › % du total UE-28 | 2017 › Total UE-28 | 2017 › France | 2017 › % du total UE-28 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3598,9 +3515,9 @@ Retours de la France en 2017 et 2016
 | Actions relevant des prérogatives et compétences spécifiques de la | 85 | 24 | 27,9% | 14 | 3 | 21,7% |
 | Projets pilotes et actions préparatoires | 9 | 2 | 20,4% | 88 | 23 | 25,7% |
 | TOTAL RUBRIQUE | 2 915 | 315 | 10,8% | 2 696 | 172 | 6,4% |
-<!-- /tableau -->
 
-Source : Commission Européenne
+- **Source** : Commission Européenne
+<!-- /tableau -->
 
 En 2017, les retours français représentent 172 M€, soit 6,4 % des dépenses réparties entre les États membres de l’UE, en très forte baisse par rapport à l’année précédente (315 M€ et 10,8 %). Ce taux de retour est à mettre en regard de la clé RNB de contribution française au budget de l’Union comprise entre 15 et 16 %. Les taux de retours les plus favorables proviennent notamment, comme pour la période 2007-2013, du programme « Europe créative » et des actions relevant des prérogatives et compétences spécifiques de la Commission, qui incluent les dépenses de communication de la Commission.
 
@@ -3617,10 +3534,8 @@ Il convient néanmoins de relativiser cette baisse des taux de retour puisque le
 <!-- p. 119 -->
 <!-- entete-page: Partie 3. Les politiques et le fonctionnement de l’Union européenne 119 -->
 
-##### Retours par État membre en valeur absolue et en valeur relative en 2016 et 2017
-
 <!-- tableau id=p119-t135 pages=119 -->
-Retours par État membre en valeur absolue et en valeur relative en 2016 et 2017
+- **Titre** : Retours par État membre en valeur absolue et en valeur relative en 2016 et 2017
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3654,9 +3569,9 @@ Retours par État membre en valeur absolue et en valeur relative en 2016 et 2017
 | › Roumanie | 2,2 | 44 | 1,5% | 18 | Allemagne | 2,0 | 162 | 6,0% | 8 |
 | › Royaume-Uni | 2,1 | 138 | 4,7% | 8 | Roumanie | 1,6 | 32 | 1,2% | 18 |
 | › Slovaquie | 2,0 | 11 | 0,4% | 28 | République tchèque | 1,5 | 16 | 0,6% | 22 |
-<!-- /tableau -->
 
-Source : Commission européenne, rapports financiers 2014, 2015 et 2016.
+- **Source** : Commission européenne, rapports financiers 2014, 2015 et 2016.
+<!-- /tableau -->
 
 En 2017, la France se situe, en montant, au sixième rang des États bénéficiaires des politiques de sécurité, liberté et justice et de citoyenneté, alors qu’elle était au second rang en 2016. Elle perçoit un montant par habitant inférieur à la moyenne européenne (2,6 €/habitant contre 5,3 €/habitant pour la moyenne européenne).
 
@@ -3693,10 +3608,8 @@ La rubrique 4 « Europe dans le monde » regroupe l’ensemble des instruments d
 
 La dotation financière maximale agrée lors du Conseil européen des 7 et 8 février 2013 s’élève à 66,3 Md€ pour la période 2014-2020, ce qui représente une progression de + 18 % par rapport au précédent cadre financier pluriannuel (CFP).
 
-##### Plafonds du cadre financier pluriannuel pour la rubrique 4
-
 <!-- tableau id=p122-t287 pages=122 -->
-Plafonds du cadre financier pluriannuel pour la rubrique 4
+- **Titre** : Plafonds du cadre financier pluriannuel pour la rubrique 4
 
 | CE (M€) | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3706,9 +3619,9 @@ Plafonds du cadre financier pluriannuel pour la rubrique 4
 | Marge pour imprévus |  |  |  | 730 |  |  |  | 730 |
 | Marge globale en engagement |  |  |  |  | 244 | 1 116 |  | 1 360 |
 | Marge sous plafond | 10 | 38 | - 0 | - | - 0 | - | 480 | 528 |
-<!-- /tableau -->
 
-Source : Projet de budget pour 2019; les montants indiqués dans la ligne « programmation financière » pour les années 2014 à 2018 sont ceux des budgets votés.
+- **Source** : Projet de budget pour 2019; les montants indiqués dans la ligne « programmation financière » pour les années 2014 à 2018 sont ceux des budgets votés.
+<!-- /tableau -->
 
 #### Les instruments de l’action extérieure de l’Union
 
@@ -3782,10 +3695,8 @@ réfugiés et des communautés d'accueil soient pris en compte de manière globa
 
 La rubrique 5 « Administration » regroupe les dépenses administratives (personnel et fonctionnement) des institutions de l’Union européenne (Commission, Conseil, Parlement européen, Cour de justice, Cour des comptes européenne, Médiateur européen, Comité économique et social, Comité des régions, Contrôleur européen de la protection des données et Service européen pour l’action extérieure) et des offices rattachés à la Commission, les pensions de l’ensemble des personnels ainsi que la contribution au budget des écoles européennes. Dotée de 69,6 Md€ dans le cadre financier pluriannuel (CFP) 2014-2020, la rubrique 5 représente 6 % des plafonds en crédits d’engagement du CFP, soit une augmentation de + 25 % par rapport au précédent CFP (2007-2013). Ainsi, les plafonds de rubrique 5 connaissent une progression particulièrement dynamique, de + 4,3 % par an en moyenne.
 
-##### Plafonds du cadre financier pluriannuel pour la rubrique 5
-
 <!-- tableau id=p126-t360 pages=126 -->
-Plafonds du cadre financier pluriannuel pour la rubrique 5
+- **Titre** : Plafonds du cadre financier pluriannuel pour la rubrique 5
 
 | en M€ | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3796,9 +3707,9 @@ Plafonds du cadre financier pluriannuel pour la rubrique 5
 | Marge | 316 | 416 | 532 | 16 | 363 | 575 | 747 | 2 966 |
 | dont compensation marge pour imprévus |  |  |  | -507 | -318 | -254 | -252 | -1 331 |
 | Sous-marge (dépenses administratives des institutions) | 258 | 410 | 544 | 81 | 462 | 691 | 875 | 3 321 |
-<!-- /tableau -->
 
-Source: Pour 2014 à 2017 : budget final adopté en crédits d'engagement. Pour 2018 à 2020, Commission européenne - Budget 2018 yc BR1, 2 et 3; projet de budget pour 2019 ; programmation financière pour 2020.
+- **Source** : Pour 2014 à 2017 : budget final adopté en crédits d'engagement. Pour 2018 à 2020, Commission européenne - Budget 2018 yc BR1, 2 et 3; projet de budget pour 2019 ; programmation financière pour 2020.
+<!-- /tableau -->
 
 Cette rubrique fait face à des enjeux budgétaires significatifs :
 
@@ -3862,10 +3773,8 @@ Le Conseil a accepté les effectifs proposés par la Commission dans son projet 
 <!-- p. 130 -->
 <!-- entete-page: Relations Financières avec l’Union européenne 130 -->
 
-##### Évolution des plafonds d'emplois du tableau des effectifs de fonctionnaires et agents temporaires des institutions et autres organismes entre 2012 et 2019
-
 <!-- tableau id=p130-t148 pages=130 -->
-Évolution des plafonds d'emplois du tableau des effectifs de fonctionnaires et agents temporaires des institutions et autres organismes entre 2012 et 2019
+- **Titre** : Évolution des plafonds d'emplois du tableau des effectifs de fonctionnaires et agents temporaires des institutions et autres organismes entre 2012 et 2019
 
 |  | 2012* | 2013 | Evolution 2012-2013 | 2014 | Evolution 2013-2014 | 2015 | Evolution 2014-2015 | 2016 | Evolution 2016-2015 | 2017 | Evolution 2017-2016 | 2018 | Evolution 2018-2017 | PB 2019 | Evolution 2012-2019 | Position Conseil | Ecart position Conseil - PB 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3887,7 +3796,7 @@ Le Conseil a accepté les effectifs proposés par la Commission dans son projet 
 | Sous total autres organismes | 6 502 | 6 893 | 6,0% | 6 962 | 1,0% | 7 005 | 0,6% | 7 166 | 2,3% | 7 440 | 3,8% | 7 633 | 2,6% | 8 000 | 23,0% | 8 000 | 367 |
 | Total institutions et autres organismes | 46 122 | 46 181 | 0,1% | 45 863 | -0,7% | 45 527 | -0,7% | 45 331 | -0,4% | 46 768 | 3,2% | 46 817 | 0,1% | 47 105 | 2,1% | 47 077 | 260 |
 
-* La base 2012 est retraitée dans le PB 2017 des 140 postes liés à l'élargissement à la Croatie et des 1015 postes des groupes politiques du PE ** dont plafond des deux agences autofinancées (hors Conseil de résolution unique créé en 2014) Source : Commission – projet de budget pour 2019, position du Conseil S’agissant du personnel externe, le projet de budget pour 2019 prévoit 21 534 équivalents temps plein (ETP), soit une hausse de + 7,2 % par rapport à 2018.
+- **Note** : * La base 2012 est retraitée dans le PB 2017 des 140 postes liés à l'élargissement à la Croatie et des 1015 postes des groupes politiques du PE ** dont plafond des deux agences autofinancées (hors Conseil de résolution unique créé en 2014) Source : Commission – projet de budget pour 2019, position du Conseil S’agissant du personnel externe, le projet de budget pour 2019 prévoit 21 534 équivalents temps plein (ETP), soit une hausse de + 7,2 % par rapport à 2018.
 <!-- /tableau -->
 
 S’agissant de la Commission européenne, en 2018, outre les 23 671 ETP décomptés dans son tableau des effectifs98 (fonctionnaires et agents temporaires), l’institution (hors agences exécutives) rémunère également 7 888 autres agents (ETP) (agents contractuels, agents de droit local, experts nationaux détachés et personnel des agences exécutives notamment), soit 28,6 % du total de ses effectifs. Selon le projet de budget pour 2019, le nombre de fonctionnaires et agents temporaires de la Commission s’établirait à 23 613 ETP (soit une baisse de - 58 ETP par rapport à 2018) et à 7 850 ETP pour les agents externes (soit une baisse de - 38 ETP).
@@ -3931,10 +3840,8 @@ Le projet de budget pour 2019 est construit sur la base des orientations fixées
 <!-- p. 133 -->
 <!-- entete-page: Partie 3. Les politiques et le fonctionnement de l’Union européenne 133 -->
 
-##### Position du Conseil sur la contribution de l'UE aux agences décentralisées dans le projet de budget 2019
-
 <!-- tableau id=p133-t131 pages=133 -->
-Position du Conseil sur la contribution de l'UE aux agences décentralisées dans le projet de budget 2019
+- **Titre** : Position du Conseil sur la contribution de l'UE aux agences décentralisées dans le projet de budget 2019
 
 | Crédits d'engagement, en M€ | 2018 › Budget › Recettes totales | 2018 › Budget › Dont Contribution totale de l'UE | 2018 › Budget › Contributions UE dont › Subvention budget UE | 2018 › Budget › Contributions UE dont › Recettes affectées | 2019 › Projet de budget › Recettes totales | 2019 › Projet de budget › Dont Contribution totale de l'UE | 2019 › Projet de budget › Contributions UE dont › Subvention budget UE | 2019 › Projet de budget › Contributions UE dont › Recettes affectées | 2019 › Position du Conseil › Subvention budget UE | Evolution E l ti › Classification PB 2019 Position du Conseil / Budget 2018 Evolution PB 2019 / Budget 2018 › Subvention budget UE | Evolution E l ti › Subvention budget UE | Evolution E l ti |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3987,9 +3894,9 @@ Position du Conseil sur la contribution de l'UE aux agences décentralisées dan
 | Sous-total Agences décentralisées - entièrement autofinancées | 7 329,5 | - | - | - | 7 531,7 | - | - | - | 0,0 | 0,0 | 0,0 |  |
 | TOTAL AGENCES DECENTRALISEES | 9 416,7 | 1 374,4 | 1 332,8 | 41,6 | 9 794,8 | 1 590,3 | 1 540,3 | 50,0 | 1 508,4 | 207,5 | 175,6 |  |
 | TOTAL AGENCES DECENTRALISEES (hors autofinancées) | 2 087,1 | 1 374,4 | 1 332,8 | 41,6 | 2 263,1 | 1 590,3 | 1 540,3 | 50,0 | 1 508,4 | 207,5 | 175,6 |  |
-<!-- /tableau -->
 
-Source : Commission, projet de budget pour 2019 ; Conseil, procédure budgétaire, position du Conseil
+- **Source** : Commission, projet de budget pour 2019 ; Conseil, procédure budgétaire, position du Conseil
+<!-- /tableau -->
 
 <!-- p. 134 -->
 <!-- entete-page: Relations Financières avec l’Union européenne 134 -->
@@ -4002,10 +3909,8 @@ En octobre 2013, la Commission a présenté au Parlement européen et au Conseil
 
 La délégation de gestion s’accompagne en 2019 d’une hausse des effectifs de + 90 équivalents temps plein (ETP), dont 14 agents décomptés du tableau des effectifs et 74 personnels externes (contractuels) et 2 experts nationaux détachés). En parallèle, la Commission a réduit ses propres effectifs de - 103 ETP, dont 60 agents inclus dans son tableau des effectifs et 42 personnels externes. Sur le périmètre global, les effectifs vont donc diminuer de - 13 ETP, conduisant à une économie de - 10,9 M€ en année pleine, conformément à l’objectif affiché de gains d’efficience.
 
-##### Position du Conseil sur la contribution de l'UE aux agences exécutives dans le projet de budget pour 2019
-
 <!-- tableau id=p134-t481 pages=134 -->
-Position du Conseil sur la contribution de l'UE aux agences exécutives dans le projet de budget pour 2019
+- **Titre** : Position du Conseil sur la contribution de l'UE aux agences exécutives dans le projet de budget pour 2019
 
 | CE=CP, en M€ | Budget 2017* | Budget 2018 | PB 2019 | Position du Conseil | Evolution PB 2019 / Budget 2018 | Evolution Conseil/ Budget 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4016,9 +3921,9 @@ Position du Conseil sur la contribution de l'UE aux agences exécutives dans le 
 | Agence exécutive du Conseil européen de la recherche (ERCEA) | 45,1 | 46,7 | 49,4 | 47,6 | \+ 1,6 | \+ 0,9 |
 | Agence exécutive pour la recherche (REA) | 62,6 | 65,7 | 71,4 | 65,9 | \+ 3,0 | \+ 0,2 |
 | TOTAL AGENCES EXECUTIVES | 234,3 | 239,3 | 255,8 | 243,6 | \+ 5,0 | \+ 4,3 |
-<!-- /tableau -->
 
-Source : Commission européenne, projet de budget pour 2019 ; position du Conseil du 26 juillet 2018.
+- **Source** : Commission européenne, projet de budget pour 2019 ; position du Conseil du 26 juillet 2018.
+<!-- /tableau -->
 
 Le montant de la contribution de l’Union européenne pour les agences exécutives proposé par la Commission augmente de + 5 M€ par rapport à 2018 (soit + 6,9 %) pour s’élever à 256 M€, ce qui traduit la mise en œuvre effective de la délégation de gestion des programmes.
 
@@ -4058,10 +3963,8 @@ Pour la période 2007-2013, sept entreprises communes avaient été créées et 
 
 Outre ces huit entreprises communes, a été créé en mars 2008, sur la base de l’article 173 du TFUE, l’Institut européen d’innovation et de technologie (EIT). Cet organisme, doté de la personnalité juridique et recevant une contribution du budget de l’UE, a pour objectif principal de contribuer à une croissance économique et une compétitivité européennes durables grâce au développement de la capacité d’innovation de l’Union et des États membres, en favorisant l’intégration du « triangle de la connaissance » (enseignement supérieur, recherche et innovation). L’EIT sélectionne et finance notamment des « communautés de la connaissance et de l’innovation », regroupant des établissements d’enseignement supérieur, des instituts de recherche, des entreprises et d’autres parties prenantes.
 
-##### Contribution de l'UE aux entreprises communes et autres organismes dans le projet de budget pour 2019
-
 <!-- tableau id=p136-t316 pages=136 -->
-Contribution de l'UE aux entreprises communes et autres organismes dans le projet de budget pour 2019
+- **Titre** : Contribution de l'UE aux entreprises communes et autres organismes dans le projet de budget pour 2019
 
 | en CE, en M€ | Budget 2017 › Recettes totales | Budget 2017 › Dont Budget 2017 Contribution UE * | Budget 2018 › Recettes totales prévues | Budget 2018 › Dont BG 2018 Contribution UE | PB 2019 › Recettes totales prévues | PB 2019 › Dont PB 2019 Contribution UE | Position du Conseil 2019 Contribution UE | Evolution (PB 2019/ Budget 2018) › Contribution UE | Evolution (Position Conseil / Budget 2018) › Contribution UE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4088,9 +3991,9 @@ Contribution de l'UE aux entreprises communes et autres organismes dans le proje
 | Institut européen d'innovation et de technologie | 337,0 | 300,4 | 431,1 | 396,2 | 494,9 | 456,1 | 421,1 | 60,0 | 25,0 |
 | SOUS-TOTAL AUTRES ORGANISMES | 337,0 | 300,4 | 431,1 | 396,2 | 494,9 | 456,1 | 421,1 | 60,0 | 25,0 |
 | TOTAL ENTREPRISES COMMUNES ET AUTRES ORGANISMES | 1 857,6 | 1 486,7 | 2 375,4 | 1 868,6 | 2 788,4 | 2 187,1 | 2 096,8 | 318,5 | 228,2 |
-<!-- /tableau -->
 
-Source : Commission, projet de budget pour 2019; Conseil, procédure budgétaire, position du Conseil
+- **Source** : Commission, projet de budget pour 2019; Conseil, procédure budgétaire, position du Conseil
+<!-- /tableau -->
 
 . Dans le projet de budget pour 2019, la contribution totale de l’Union européenne en faveur des entreprises communes et de l’Institut européen d’innovation et de technologie augmente de + 318 M€ (soit + 17 %) par rapport au budget 2018, pour s’établir à 2,2 Md€. Cette augmentation significative de la contribution globale de l'Union européenne aux entreprises communes s’explique par la montée en charge de Clean Sky2, IMI2, ITER-F4E et BBI.
 
@@ -4168,10 +4071,8 @@ Un arrêt du 17 septembre 2013 de la CJUE a précisé que la procédure budgéta
 
 ##### La procédure budgétaire annuelle
 
-##### Procédure budgétaire telle que prévue par le Traité de Lisbonne
-
 <!-- tableau id=p141-t174 pages=141 -->
-Procédure budgétaire telle que prévue par le Traité de Lisbonne
+- **Titre** : Procédure budgétaire telle que prévue par le Traité de Lisbonne
 
 |  |
 | --- |
@@ -4262,10 +4163,8 @@ Aux apurements de conformité s’ajoutent les apurements comptables, qui font s
 <!-- p. 144 -->
 <!-- entete-page: Relations Financières avec l’Union européenne 144 -->
 
-##### Corrections financières pour la France pour la période 1998-2017 (exercice financier agricole)
-
 <!-- tableau id=p144-t169 pages=144 -->
-Corrections financières pour la France pour la période 1998-2017 (exercice financier agricole)
+- **Titre** : Corrections financières pour la France pour la période 1998-2017 (exercice financier agricole)
 
 | en M€ | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | TOTAL 1998-2007 | Moyenne 1998-2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4284,9 +4183,9 @@ Corrections financières pour la France pour la période 1998-2017 (exercice fin
 | TOTAL corrections | 83 | 66 | 99 | 34 | 68 | 45 | 428 | 512 | 656 | 581 | 2 572 | 257 |
 | Soutiens reçus | 9 771 | 9 913 | 9 615 | 9 594 | 9 582 | 9 576 | 9 506 | 9 094 | 7 888 | 9 747 | 94 286 | 9 429 |
 | Corrections / soutiens reçus (en %) | 0,8% | 0,7% | 1,0% | 0,4% | 0,7% | 0,5% | 4,5% | 5,6% | 8,3% | 6,0% | 2,7% | 2,7% |
-<!-- /tableau -->
 
-Source : Agence de services et de paiement.
+- **Source** : Agence de services et de paiement.
+<!-- /tableau -->
 
 Le montant du refus d’apurement exigible au cours de l’exercice financier agricole 2017 s’élève à 581,3 M€, dont 581 M€ au titre de l’apurement de conformité et 0,3 M€ au titre de l’apurement comptable de l’exercice 2016108. Les montants relatifs à l’apurement comptable à la charge du budget national en année N concernent en effet les comptes de l’exercice N-1.
 
@@ -4301,10 +4200,8 @@ Compte tenu de l’ampleur de ces corrections, la France avait demandé à la Co
 
 En 2016, près de 327 M€ de corrections financières ont été notifiées à la France dans le cadre des apurements de conformité109, soit le montant le plus élevé juste après l’Espagne (337 M€). La France demeure également l’État membre dont le montant des corrections financières imputées entre 2007 et 2016 au titre des apurements de conformité est le plus élevé (2,3 Md€ contre 382 M€ en moyenne pour les autres États). Le montant des corrections financières notifiées à la France au cours de cette période représente, en moyenne, 2,5 % des retours du pays au titre de la PAC, contre 1,9 % seulement pour les autres États membres.
 
-##### Corrections financières notifiées aux États membres entre 2007 et 2016 dans le cadre des apurements de conformité
-
 <!-- tableau id=p145-t226 pages=145 -->
-Corrections financières notifiées aux États membres entre 2007 et 2016 dans le cadre des apurements de conformité
+- **Titre** : Corrections financières notifiées aux États membres entre 2007 et 2016 dans le cadre des apurements de conformité
 
 | 2007-2016 › Rang | 2007-2016 › Pays | 2007-2016 › Correction financières (M€) | 2007-2016 › en % des retours |
 | --- | --- | --- | --- |
@@ -4390,10 +4287,8 @@ Source : rapport financier 2017 * y compris retours au titre de la rubrique 4 «
 <!-- p. 149 -->
 <!-- entete-page: Partie 4. Annexes 149 -->
 
-##### Soldes nets des États membres en 2017 (définitions comptable, correction britannique et opérationnelle)
-
 <!-- tableau id=p149-t137 pages=149 -->
-Soldes nets des États membres en 2017 (définitions comptable, correction britannique et opérationnelle)
+- **Titre** : Soldes nets des États membres en 2017 (définitions comptable, correction britannique et opérationnelle)
 
 |  | Solde net 2017 définition comptable › en M€ | Solde net 2017 définition comptable › en €/habitant |  | Solde net 2017 définition correction UK › en M€ | Solde net 2017 définition correction UK › en €/habitant |  | Solde net 2017 définition opérationnelle › en M€ | Solde net 2017 définition opérationnelle › en €/habitant |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4425,9 +4320,9 @@ Soldes nets des États membres en 2017 (définitions comptable, correction brita
 | 26 Allemagne | - 12 756 | - 155 | 26 Danemark | - 777 | - 135 | 26 Danemark | - 703 | - 122 |
 | 27 Suède | - 1 651 | - 165 | 27 Allemagne | - 12 059 | - 146 | 27 Allemagne | - 10 675 | - 129 |
 | 28 Pays-Bas | - 3 431 | - 201 | 28 Suède | - 1 581 | - 158 | 28 Suède | - 1 404 | - 140 |
-<!-- /tableau -->
 
-Source : rapport financier 2017.
+- **Source** : rapport financier 2017.
+<!-- /tableau -->
 
 <!-- p. 150 -->
 <!-- entete-page: Relations Financières avec l’Union européenne 150 -->
@@ -4543,10 +4438,8 @@ Le ratio entre le RAL et les CP indique le temps nécessaire pour couvrir l’en
 
 La sous-rubrique 1b concentre plus de 60 % du stock de RAL avec un niveau estimé à 180 Md€ fin 2019. Les rubriques 1a, 2 et 4 affichent également des volumes importants de RAL avec respectivement 40 Md€, 43 Md€ et 30 Md€ estimés fin 2019. La principale difficulté tient à l’incertitude concernant le calendrier de paiement du RAL. Celui-ci, minoré d’éventuels dégagements d’office, est payé à moyen terme selon un rythme qui diffère fortement d’une rubrique à l’autre et qui évolue au cours de la programmation. Cette incertitude pèse sur l’estimation des besoins futurs de crédits de paiement.
 
-##### Évolution du RAL depuis le début du CFP
-
 <!-- tableau id=p151-t524 pages=151 -->
-Évolution du RAL depuis le début du CFP
+- **Titre** : Évolution du RAL depuis le début du CFP
 
 |  | RAL à fin 2014 | RAL à fin 2015 | RAL à fin 2016 | RAL à fin 2017 (1) | RAL à fin 2017 - RAL à fin 2016 | CE 2018 (2) | CP 2018 (3) | Estimation du RAL à fin 2018 (4)=(1)+(2)-(3) | RAL à fin 2018 - RAL à fin 2017 | CE 2019 (5) | CP 2019 (6) | Estimation du RAL à fin 2019 (7)=(4)+(5)-(6) | RAL à fin 2019 - RAL à fin 2018 | RAL à fin 2019 / CP 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4560,12 +4453,11 @@ La sous-rubrique 1b concentre plus de 60 % du stock de RAL avec un niveau estim�
 | Total dont instruments spéciaux | 189 585 | 217 693 | 238 758 | 267 258 | 28 500 | 160 711 | 144 779 | 283 190 | 15 932 | 165 619 | 148 675 | 300 134 | 16 944 | 2,0 |
 | Total hors instruments spéciaux | 189 585 | 217 692 | 238 758 | 267 258 | 28 500 | 160 046 | 144 261 | 283 043 | 15 785 | 165 042 | 148 263 | 299 822 | 16 779 | 2,0 |
 
+- **Note** : * hors instrument de flexibilité, marge globale en engagement et marge pour imprévus qui sont inclus dans les rubriques
+- **Source** : Commission, comptes annuels consolidés de l'Union européenne 2013 à 2017, budget 2018 voté y compris BR n° 1 à 3, projet de budget 2019 de la Commission. Ces chiffres peuvent différer marginalement de ceux présentés dans les parties consacrées aux politiques thématiques du fait des sources utilisées (tableaux d’exécution de la Commission pour les parties thématiques, comptes consolidés pour la présente annexe).
+
 *
-
-* hors instrument de flexibilité, marge globale en engagement et marge pour imprévus qui sont inclus dans les rubriques
 <!-- /tableau -->
-
-Source : Commission, comptes annuels consolidés de l'Union européenne 2013 à 2017, budget 2018 voté y compris BR n° 1 à 3, projet de budget 2019 de la Commission. Ces chiffres peuvent différer marginalement de ceux présentés dans les parties consacrées aux politiques thématiques du fait des sources utilisées (tableaux d’exécution de la Commission pour les parties thématiques, comptes consolidés pour la présente annexe).
 
 En 2018, le RAL devrait augmenter de + 16 Md€ par rapport à 2017 (+ 6 %), soit un accroissement un peu plus faible que celui constaté entre 2015 et 2017 (+10 % entre 2015 et 2016 et +12 % entre 2016 et 2017). Ce ralentissement de l’augmentation du RAL s’explique par la légère accélération des paiements de la nouvelle programmation, et en particulier de la rubrique 1b.
 
@@ -4578,10 +4470,8 @@ En 2019, le RAL devrait augmenter de + 17 Md€ (+ 6 %). Cette croissance simila
 
 Le RAL n’a cessé de croître, augmentant de + 91 Md€ entre 2006 et 2013, soit + 69 %. Il devrait atteindre un niveau record de plus de 283 Md€ en 2018. Si la sous-rubrique 1b représente toujours plus de la moitié du RAL, avec un net recul entre 2012 et 2014, les rubriques 1a, 2 et 3 sont celles qui ont progressé le plus rapidement.
 
-##### Évolution du RAL de 2006 à 2019
-
 <!-- tableau id=p152-t250 pages=152 -->
-Évolution du RAL de 2006 à 2019
+- **Titre** : Évolution du RAL de 2006 à 2019
 
 | volume (en M€) | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | Estimation 2018 | Estimation 2019 | Variation 2006 - 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4605,9 +4495,9 @@ Le RAL n’a cessé de croître, augmentant de + 91 Md€ entre 2006 et 2013, so
 | Total dont instruments spéciaux | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% |  |
 | Total hors instruments spéciaux | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 100% | 100% | 100% | 100% | 100% | 100% | 100% |  |
 |  | ' ° |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Commission, jusqu'en 2017 : comptes annuels consolidés ; 2018 : budget voté + BR n° 1 à 3 ; 2019 : projet de budget de la Commission. NB : Jusqu’en 2012, les instruments hors budget sont intégrés au sein des rubriques. Il y a donc un changement de périmètre entre 2012 et 2013.
+- **Source** : Commission, jusqu'en 2017 : comptes annuels consolidés ; 2018 : budget voté + BR n° 1 à 3 ; 2019 : projet de budget de la Commission. NB : Jusqu’en 2012, les instruments hors budget sont intégrés au sein des rubriques. Il y a donc un changement de périmètre entre 2012 et 2013.
+<!-- /tableau -->
 
 #### Les négociations du CFP 2014-2020 et le RAL
 
@@ -4649,10 +4539,8 @@ L’année 2017 est marquée par une stabilité du volume global des garanties q
 <!-- p. 154 -->
 <!-- entete-page: Relations Financières avec l’Union européenne 154 -->
 
-##### Risque total supporté par le budget de l’Union européenne au 31 décembre 2017
-
 <!-- tableau id=p154-t137 pages=154 -->
-Risque total supporté par le budget de l’Union européenne au 31 décembre 2017
+- **Titre** : Risque total supporté par le budget de l’Union européenne au 31 décembre 2017
 
 | (M€) | 31/12/2017 | 31/12/2016 | Variation % |
 | --- | --- | --- | --- |
@@ -4663,9 +4551,9 @@ Risque total supporté par le budget de l’Union européenne au 31 décembre 20
 | AMF | 3 924 | 2 964 | 32% |
 | Euratom | 250 | 252 | -1% |
 | Total | 97 167 | 96 350 | 1% |
-<!-- /tableau -->
 
-Source : Comptes annuels consolidés pour 2017.
+- **Source** : Comptes annuels consolidés pour 2017.
+<!-- /tableau -->
 
 #### Les instruments financiers au sein des programmes
 
@@ -4684,10 +4572,8 @@ Le tableau ci-dessous présente un panorama des instruments financiers créés p
 <!-- p. 155 -->
 <!-- entete-page: Partie 4. Annexes 155 -->
 
-##### Instruments financiers - Situation au 31 décembre 2017
-
 <!-- tableau id=p155-t137 pages=155 -->
-Instruments financiers - Situation au 31 décembre 2017
+- **Titre** : Instruments financiers - Situation au 31 décembre 2017
 
 | (M €) | CFP de création | Type | Instrument | Au 31 décembre 2017 › CE cumulés | Au 31 décembre 2017 › CP cumulés | Au 31 décembre 2016 › CE cumulés | Au 31 décembre 2016 › CP cumulés | Evolution en 2017 › CE cumulés | Evolution en 2017 › CP cumulés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4722,9 +4608,9 @@ Instruments financiers - Situation au 31 décembre 2017
 | + |  |  |  | 277 | 59 | 270 | 35 | 7 | 24 |
 | + |  |  |  | 13 | 13 | 39 | 39 | - 26 | - 26 |
 |  |  |  | Total | 10 476 | 7 047 | 9 227 | 6 342 | 1 249 | 705 |
-<!-- /tableau -->
 
-Source : Document de travail n°10 du projet de budget pour 2019.
+- **Source** : Document de travail n°10 du projet de budget pour 2019.
+<!-- /tableau -->
 
 Les instruments financiers relevant du précédent cadre financier pluriannuel ne font plus l’objet de dotations nouvelles en CE. Beaucoup d’entre eux disposent d’instruments « successeurs » dans le nouveau cadre financier. En 2017, les crédits budgétaires consacrés aux instruments financiers ont augmenté de + 1,3 Md€ en engagements et de + 0,7 Md€ en paiements.
 
@@ -4781,10 +4667,8 @@ Au 15 mai 2017, le budget de l’Union européenne participait à hauteur de 42 
 <!-- p. 158 -->
 <!-- entete-page: Relations Financières avec l’Union européenne 158 -->
 
-### ANNEXE N° 8 : GLOSSAIRE
-
 <!-- tableau id=p158-t158 pages=158 -->
-ANNEXE N° 8 : GLOSSAIRE
+- **Titre** : ANNEXE N° 8 : GLOSSAIRE
 
 | Sigle en français | Signification | Sigle en anglais |
 | --- | --- | --- |

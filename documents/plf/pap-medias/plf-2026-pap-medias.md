@@ -184,7 +184,7 @@ Enfin, le CNM a signé son premier contrat d’objectifs et de performance pour 
 ##### Indicateur 1.1 : Diffusion de la presse (P180)
 
 <!-- tableau id=p011-t211 pages=11 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -197,7 +197,7 @@ Enfin, le CNM a signé son premier contrat d’objectifs et de performance pour 
 ##### Indicateur 2.1 : Fréquentation des bibliothèques (P334)
 
 <!-- tableau id=p011-t394 pages=11 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -393,7 +393,7 @@ Le deuxième indicateur est un indicateur de gestion mesurant la croissance des 
 #### 1.1 – Développement de produits et de marchés à fort potentiel de croissance
 
 <!-- tableau id=p019-t430 pages=19 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -433,7 +433,7 @@ Les performances estimées sont diverses selon les régions et soumises à des i
 #### 1.2 – Croissance des charges
 
 <!-- tableau id=p020-t455 pages=20 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -466,7 +466,7 @@ Cet objectif est décliné à travers un indicateur qui vise, d’une part, à m
 #### 2.1 – Diffusion de la presse
 
 <!-- tableau id=p021-t278 pages=21 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -502,7 +502,7 @@ L’indicateur 3.2 « Effet de levier des aides directes d’investissement à l
 #### 3.1 – Taux de portage de la presse d'abonnés
 
 <!-- tableau id=p022-t277 pages=22 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -522,7 +522,7 @@ L’évolution des cibles répond à plusieurs facteurs : le décalage d’un an
 #### 3.2 – Effet de levier des aides directes d'investissement à la presse
 
 <!-- tableau id=p022-t515 pages=22 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -564,7 +564,7 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 #### 4.1 – Part des subventions sélectives au sein du Fonds de soutien à l'expression radiophonique
 
 <!-- tableau id=p024-t179 pages=24 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -588,10 +588,8 @@ La part du budget du FSER consacrée aux subventions sélectives traduit le cara
 
 ##### PRESENTATION DES CREDITS PAR ACTION ET TITRE POUR 2025 ET 2026
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p025-t251 pages=25 lignes="LFI 2025|PLF 2026" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -609,10 +607,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2026 | 23 322 179 | 324 407 532 | 347 729 711 | 0 |
 <!-- /tableau -->
 
-##### CREDITS DE PAIEMENTS
-
 <!-- tableau id=p025-t456 pages=25 lignes="LFI 2025|PLF 2026" -->
-CREDITS DE PAIEMENTS
+- **Titre** : CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -633,10 +629,8 @@ CREDITS DE PAIEMENTS
 <!-- p. 26 -->
 <!-- entete-page: 26 PLF – PAP – Budget général / Budget annexe -->
 
-##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
-
 <!-- tableau id=p026-t143 pages=26 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
-PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -654,10 +648,8 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 | + | Prévision indicative 2028 | 338 325 765 |  | 337 342 853 |  |
 <!-- /tableau -->
 
-##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
-
 <!-- tableau id=p026-t402 pages=26 lignes="LFI 2025|PLF 2026" -->
-PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -694,10 +686,9 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 
 Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc ») en 2026, le montant pris en compte dans le total 2026 correspond au dernier chiffrage connu (montant 2025 ou 2024); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-##### DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (5)
-
-<!-- tableau id=p027-t212 pages=27 unite="(en millions d'euros)" -->
-DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (5)
+<!-- tableau id=p027-t212 pages=27 -->
+- **Titre** : DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (5)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2024 | Chiffrage 2025 | Chiffrage 2026 |
 | --- | --- | --- | --- | --- |
@@ -709,10 +700,9 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (5)
 | Coût total des dépenses fiscales |  | 212 | 212 | 238 |
 <!-- /tableau -->
 
-##### DEPENSES FISCALES PRINCIPALES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
-
-<!-- tableau id=p027-t577 pages=27 unite="(en millions d'euros)" -->
-DEPENSES FISCALES PRINCIPALES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
+<!-- tableau id=p027-t577 pages=27 -->
+- **Titre** : DEPENSES FISCALES PRINCIPALES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | + | Chiffrage 2024 | Chiffrage 2025 | Chiffrage 2026 |
 | --- | --- | --- | --- | --- |
@@ -724,10 +714,9 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
 <!-- p. 28 -->
 <!-- entete-page: 28 PLF – PAP – Budget général / Budget annexe -->
 
-##### DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
-
-<!-- tableau id=p028-t142 pages=28 unite="(en millions d'euros)" -->
-DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
+<!-- tableau id=p028-t142 pages=28 -->
+- **Titre** : DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | + | Chiffrage 2024 | Chiffrage 2025 | Chiffrage 2026 |
 | --- | --- | --- | --- | --- |
@@ -743,10 +732,8 @@ DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p029-t238 pages=29 -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -765,20 +752,16 @@ DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES A PAYER AU 31/12/2025
-
 <!-- tableau id=p030-t230 pages=30 -->
-ESTIMATION DES RESTES A PAYER AU 31/12/2025
+- **Titre** : ESTIMATION DES RESTES A PAYER AU 31/12/2025
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 (RAP 2024) | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 y.c. travaux de fin de gestion postérieurs au RAP 2024 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2025 |
 | --- | --- | --- | --- | --- |
 | 46 801 772 | 0 | 359 996 272 | 359 013 360 | 19 956 898 |
 <!-- /tableau -->
 
-##### ÉCHEANCIER DES CP A OUVRIR
-
 <!-- tableau id=p030-t340 pages=30 -->
-ÉCHEANCIER DES CP A OUVRIR
+- **Titre** : ÉCHEANCIER DES CP A OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2025 | CP 2026 › CP demandés sur AE antérieures à 2026 CP PLF CP FdC et AdP | CP 2027 › Estimation des CP 2027 sur AE antérieures à 2026 | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2026 | CP au-delà de 2028 › Estimation des CP au-delà de 2028 sur AE antérieures à 2026 |
 | --- | --- | --- | --- | --- |
@@ -790,10 +773,8 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2025
 | Totaux | 346 746 799 | 10 166 927 | 6 254 419 | 4 518 464 |
 <!-- /tableau -->
 
-##### CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
-
 <!-- tableau id=p030-t557 pages=30 -->
-CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
+- **Titre** : CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
 
 | CP 2026 demandés sur AE nouvelles en 2026 / AE 2026 | CP 2027 sur AE nouvelles en 2026 / AE 2026 | CP 2028 sur AE nouvelles en 2026 / AE 2026 | CP au-delà de 2028 sur AE nouvelles en 2026 / AE 2026 |
 | --- | --- | --- | --- |
@@ -819,10 +800,8 @@ Le montant des AE 2026 devant donner lieu à des paiements sur les années ulté
 
 #### ACTION (42,3 %)
 
-#### 01 – Relations financières avec l'AFP
-
 <!-- tableau id=p031-t348 pages=31 -->
-01 – Relations financières avec l'AFP
+- **Titre** : 01 – Relations financières avec l'AFP
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -843,10 +822,8 @@ Le montant total présenté dans le projet de loi de finances initiale pour 2026
 
 #### ACTION (51,0 %)
 
-#### 02 – Aides à la presse
-
 <!-- tableau id=p032-t157 pages=32 -->
-02 – Aides à la presse
+- **Titre** : 02 – Aides à la presse
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -944,7 +921,7 @@ L’aide attribuée au titre de la 1re section bénéficie aux publications rép
 L’aide attribuée au titre de la 2e section bénéficie à des publications qui ont perçu une aide au titre de la première section pendant au moins trois années, mais ne peuvent plus en bénéficier du fait de leurs recettes publicitaires et dont les recettes de publicité représentent moins de 35 % des recettes totales de l’entreprise. Aucun titre n’en bénéficie actuellement.
 
 <!-- tableau id=p035-t459 pages=35 -->
-Le montant de crédits alloués en totalité en 2026 aux deux sections relatives aux publications hors quotidiens est inscrit en reconduction par rapport à 2025 à 4 M€.
+- **Titre** : Le montant de crédits alloués en totalité en 2026 aux deux sections relatives aux publications hors quotidiens est inscrit en reconduction par rapport à 2025 à 4 M€.
 
 |  | Nombre de bénéficiaires en 2024 | Aide versée en 2024 | Montant moyen de l’aide en 2024 |
 | --- | --- | --- | --- |
@@ -967,7 +944,7 @@ L’aide attribuée au titre de la 1re section bénéficie aux quotidiens locaux
 L’aide attribuée au titre de la 2e section bénéficie à des quotidiens locaux qui ne sont pas éligibles à la 1re section mais qui répondent tout de même à un certain nombre de conditions relatives au prix de vente, à la diffusion et au tirage moyens ainsi qu’au pourcentage de recettes de petites annonces dans leurs recettes publicitaires totales et dont plus du quart de la diffusion payée est assurée par voie d’abonnement postal.
 
 <!-- tableau id=p036-t193 pages=36 -->
-Le total des crédits pour financer l’aide aux QFRPA est fixé à 1,4 M€ en 2026, comme les années précédentes.
+- **Titre** : Le total des crédits pour financer l’aide aux QFRPA est fixé à 1,4 M€ en 2026, comme les années précédentes.
 
 |  | Nombre de bénéficiaires en 2024 | Aide versée en 2024 | Montant moyen de l’aide en 2024 |
 | --- | --- | --- | --- |
@@ -991,7 +968,7 @@ La 2e section est réservée aux publications qui, ayant satisfait aux condition
 La 3e section est ouverte aux publications éligibles autres que les hebdomadaires. Le décret n° 2014-659 du 23 juin 2014 portant réforme des aides à la presse prévoit que le bénéfice de l’aide à la PPR est plafonné pour un même groupe de presse à 25 % du total des crédits de ce dispositif.
 
 <!-- tableau id=p036-t621 pages=36 -->
-Le total des crédits pour financer l’aide au pluralisme de la presse périodique régionale et locale est fixé à 1,5 M€ en 2026, comme les années précédentes.
+- **Titre** : Le total des crédits pour financer l’aide au pluralisme de la presse périodique régionale et locale est fixé à 1,5 M€ en 2026, comme les années précédentes.
 
 |  | Nombre de bénéficiaires en 2024 | Montant de l’aide pour 2024 | Montant moyen de l’aide en 2024 |
 | --- | --- | --- | --- |
@@ -1019,7 +996,7 @@ Une bonification est accordée aux publications dont le chiffre d’affaires ré
 Les montants attribués sont encadrés par un double plafonnement : d’une part, le montant de l’aide attribuée à une publication ne peut dépasser 25 % de ses recettes totales, hors subventions publiques, de l’exercice précédant l’année d’attribution de l’aide ; d’autre part, la subvention accordée à une entreprise éditrice au titre d’une ou plusieurs publications ne peut dépasser 30 % de ses charges d’exploitation de l’exercice correspondant à l’année d’attribution de l’aide.
 
 <!-- tableau id=p037-t497 pages=37 -->
-Le total des crédits pour financer l’aide au pluralisme des titres ultramarins est fixée à 2 M€ en 2026, comme en 2025.
+- **Titre** : Le total des crédits pour financer l’aide au pluralisme des titres ultramarins est fixée à 2 M€ en 2026, comme en 2025.
 
 |  | Nombre de bénéficiaires en 2024 | Aide versée en 2024 | Montant moyen de l’aide en 2024 |
 | --- | --- | --- | --- |
@@ -1078,10 +1055,8 @@ Les appels à projets sont initiés par le Club des innovateurs, qui rassemble l
 
 #### ACTION (0,5 %)
 
-#### 05 – Soutien aux médias de proximité
-
 <!-- tableau id=p039-t509 pages=39 -->
-05 – Soutien aux médias de proximité
+- **Titre** : 05 – Soutien aux médias de proximité
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1103,10 +1078,8 @@ Compte tenu du succès rencontré par l’appel à projets « médias de proximi
 
 #### ACTION (5,6 %)
 
-#### 06 – Soutien à l'expression radiophonique locale
-
 <!-- tableau id=p040-t308 pages=40 -->
-06 – Soutien à l'expression radiophonique locale
+- **Titre** : 06 – Soutien à l'expression radiophonique locale
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1150,10 +1123,8 @@ L’origine des recettes des radios est très variable :
 
 #### ACTION (0,5 %)
 
-#### 07 – Compagnie internationale de radio et télévision (CIRT)
-
 <!-- tableau id=p042-t157 pages=42 -->
-07 – Compagnie internationale de radio et télévision (CIRT)
+- **Titre** : 07 – Compagnie internationale de radio et télévision (CIRT)
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1243,7 +1214,7 @@ L’accès du public aux bibliothèques et le développement de la lecture const
 #### 1.1 – Fréquentation des bibliothèques
 
 <!-- tableau id=p047-t461 pages=47 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1286,7 +1257,7 @@ Globalement l’année 2026 devrait confirmer le mouvement de reconquête des pu
 #### 1.2 – Amélioration de l'accès au document écrit
 
 <!-- tableau id=p048-t524 pages=48 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1321,7 +1292,7 @@ La diversité, la vitalité, l’exigence et la plus large diffusion possible de
 #### 2.1 – Renouvellement de la création éditoriale
 
 <!-- tableau id=p049-t588 pages=49 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1351,7 +1322,7 @@ Le nombre de nouveautés dans les secteurs dits de « vente lente » ne devrait 
 #### 2.2 – Part de marché des librairies indépendantes
 
 <!-- tableau id=p050-t405 pages=50 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1390,7 +1361,7 @@ Deux indicateurs permettent de mesurer l’engagement du CNM auprès des profess
 #### 3.1 – Soutien financier à la filière musicale et des variétés
 
 <!-- tableau id=p051-t425 pages=51 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1423,7 +1394,7 @@ Le nombre de structures soutenues financièrement devrait se stabiliser dans les
 #### 3.2 – Soutien non financier à la filière musicale et des variétés
 
 <!-- tableau id=p052-t240 pages=52 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1451,10 +1422,8 @@ L’indicateur 3.2 agrège les deux indicateurs de performance relatifs au souti
 
 ##### PRESENTATION DES CREDITS PAR ACTION ET TITRE POUR 2025 ET 2026
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p053-t251 pages=53 lignes="LFI 2025|PLF 2026" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1466,10 +1435,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2026 | 276 490 020 | 64 877 273 | 18 633 019 | 360 000 312 | 0 |
 <!-- /tableau -->
 
-##### CREDITS DE PAIEMENTS
-
 <!-- tableau id=p053-t395 pages=53 lignes="LFI 2025|PLF 2026" -->
-CREDITS DE PAIEMENTS
+- **Titre** : CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1484,10 +1451,8 @@ CREDITS DE PAIEMENTS
 <!-- p. 54 -->
 <!-- entete-page: 54 PLF – PAP – Budget général / Budget annexe -->
 
-##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
-
 <!-- tableau id=p054-t197 pages=54 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
-PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1509,10 +1474,8 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 | + | Prévision indicative 2028 | 326 074 716 |  | 344 286 482 |  |
 <!-- /tableau -->
 
-##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
-
 <!-- tableau id=p054-t491 pages=54 lignes="LFI 2025|PLF 2026" -->
-PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1541,10 +1504,8 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 <!-- p. 55 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 55 -->
 
-##### TAXES AFFECTEES PLAFONNEES
-
 <!-- tableau id=p055-t197 pages=55 -->
-TAXES AFFECTEES PLAFONNEES
+- **Titre** : TAXES AFFECTEES PLAFONNEES
 
 | Taxe | Bénéficiaire | Plafond 2025 | Plafond 2026 |
 | --- | --- | --- | --- |
@@ -1552,10 +1513,8 @@ TAXES AFFECTEES PLAFONNEES
 | Taxe sur les spectacles vivants, fraction perçue sur les spectacles de variétés (TSV, SV) | CNM - Centre national de la musique | 53 000 000 | 58 000 000 |
 <!-- /tableau -->
 
-##### TAXES AFFECTEES NON PLAFONNEES
-
 <!-- tableau id=p055-t372 pages=55 -->
-TAXES AFFECTEES NON PLAFONNEES
+- **Titre** : TAXES AFFECTEES NON PLAFONNEES
 
 | Taxe | Bénéficiaire | Prévision de › rendement 2025 | Prévision de › rendement 2026 |
 | --- | --- | --- | --- |
@@ -1596,10 +1555,9 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- p. 57 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 57 -->
 
-##### DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (6)
-
-<!-- tableau id=p057-t165 pages=57 unite="(en millions d'euros)" -->
-DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (6)
+<!-- tableau id=p057-t165 pages=57 -->
+- **Titre** : DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (6)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2024 | Chiffrage 2025 | Chiffrage 2026 |
 | --- | --- | --- | --- | --- |
@@ -1619,10 +1577,8 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (6)
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p058-t238 pages=58 -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1638,10 +1594,8 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (6)
 
 ##### GRANDS PROJETS INFORMATIQUES
 
-##### MISAOA
-
 <!-- tableau id=p059-t267 pages=59 -->
-MISAOA
+- **Titre** : MISAOA
 
 | Année de lancement du projet | 2022 |
 | --- | --- |
@@ -1652,7 +1606,7 @@ MISAOA
 ##### COUT ET DUREE DU PROJET
 
 <!-- tableau id=p059-t351 pages=59 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2023 et années précédentes › AE | 2023 et années précédentes › CP | 2024 Exécution › AE | 2024 Exécution › CP | 2025 Prévision › AE | 2025 Prévision › CP | 2026 Prévision › AE | 2026 Prévision › CP | 2027 et années suivantes › AE | 2027 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1666,20 +1620,16 @@ Coût détaillé par nature (en millions d'euros)
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES A PAYER AU 31/12/2025
-
 <!-- tableau id=p060-t186 pages=60 -->
-ESTIMATION DES RESTES A PAYER AU 31/12/2025
+- **Titre** : ESTIMATION DES RESTES A PAYER AU 31/12/2025
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 (RAP 2024) | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 y.c. travaux de fin de gestion postérieurs au RAP 2024 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2025 |
 | --- | --- | --- | --- | --- |
 | 46 219 158 | 0 | 346 962 166 | 340 208 055 | 51 134 000 |
 <!-- /tableau -->
 
-##### ÉCHEANCIER DES CP A OUVRIR
-
 <!-- tableau id=p060-t296 pages=60 -->
-ÉCHEANCIER DES CP A OUVRIR
+- **Titre** : ÉCHEANCIER DES CP A OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2025 | CP 2026 › CP demandés sur AE antérieures à 2026 › CP PLF › CP FdC et AdP | CP 2027 › Estimation des CP 2027 sur AE antérieures à 2026 | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2026 | CP au-delà de 2028 › Estimation des CP au-delà de 2028 sur AE antérieures à 2026 |
 | --- | --- | --- | --- | --- |
@@ -1691,10 +1641,8 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2025
 | Totaux | 343 435 994 | 16 754 728 | 12 711 766 | 38 231 824 |
 <!-- /tableau -->
 
-##### CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
-
 <!-- tableau id=p060-t509 pages=60 -->
-CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
+- **Titre** : CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
 
 | CP 2026 demandés sur AE nouvelles en 2026 / AE 2026 | CP 2027 sur AE nouvelles en 2026 / AE 2026 | CP 2028 sur AE nouvelles en 2026 / AE 2026 | CP au-delà de 2028 sur AE nouvelles en 2026 / AE 2026 |
 | --- | --- | --- | --- |
@@ -1718,10 +1666,8 @@ Les CP au-delà de 2028 sont demandés au titre du grand projet de construction 
 
 #### ACTION (94,0 %)
 
-#### 01 – Livre et lecture
-
 <!-- tableau id=p061-t200 pages=61 -->
-01 – Livre et lecture
+- **Titre** : 01 – Livre et lecture
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1804,10 +1750,8 @@ Ces crédits, inscrits aux sous-actions 3 « Développement de la lecture et des
 
 - à la Maison du dessin de presse, visant à affiner le programme scientifique et culturel, à concevoir le parcours muséographique, à faire vivre cette Maison avant son incarnation parisienne en 2027, au travers d’un site Internet, de l’organisation d’expositions et de manifestations culturelles, à Paris ou en régions, ou l’organisation d’un réseau de partenaires français et étrangers.
 
-##### Subventions pour charges de service public et subventions pour charges d’investissement (305 M€ en AE et 283,3 M€ en CP)
-
 <!-- tableau id=p064-t243 pages=64 -->
-Subventions pour charges de service public et subventions pour charges d’investissement (305 M€ en AE et 283,3 M€ en CP)
+- **Titre** : Subventions pour charges de service public et subventions pour charges d’investissement (305 M€ en AE et 283,3 M€ en CP)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1900,10 +1844,8 @@ Ces crédits ont principalement vocation à :
 
 #### ACTION (6,0 %)
 
-#### 02 – Industries culturelles
-
 <!-- tableau id=p067-t414 pages=67 -->
-02 – Industries culturelles
+- **Titre** : 02 – Industries culturelles
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1963,10 +1905,8 @@ L’établissement dispose des ressources de deux taxes affectées : la taxe sur
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
-
 <!-- tableau id=p070-t188 pages=70 -->
-RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
+- **Titre** : RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
 | Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1988,10 +1928,8 @@ RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
-
 <!-- tableau id=p070-t513 pages=70 -->
-EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes (1) | LFI 2025 › ETPT rémunérés par ce programme (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes (1) | PLF 2026 › ETPT rémunérés par ce programme (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2009,10 +1947,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 <!-- p. 71 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 71 -->
 
-##### SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
-
 <!-- tableau id=p071-t142 pages=71 -->
-SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
+- **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -2076,10 +2012,9 @@ Ainsi, la phase des travaux est prévue à compter du printemps 2026 pour une mi
 
 Enfin, en 2026, la BnF prépare les modalités opérationnelles, qui trouveront une traduction réglementaire, de mise en œuvre du dépôt légal numérique en concertation avec les déposants et en partenariat avec les autres dépositaires (INA, CNC).
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p073-t235 pages=73 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p073-t235 pages=73 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2101,10 +2036,9 @@ La subvention pour charges d’investissement reste stable en CP par rapport à 
 
 S’agissant du projet de construction du Centre de conservation et du Conservatoire national de la Presse d’Amiens, la BnF bénéficie d’une ouverture d’AE de 30 M€ afin de financer l’actualisation du coût lié notamment à l’inflation passée, et d’avancer les financements prévisionnels provenant des produits de cessions.
 
-##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
-
-<!-- tableau id=p073-t582 pages=73 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
+<!-- tableau id=p073-t582 pages=73 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
+- **Unité** : (en ETPT)
 
 |  | LFI 2025 (1) | PLF 2026 |
 | --- | --- | --- |
@@ -2154,10 +2088,9 @@ L’année 2026 sera marquée par l’arrivée d’un nouveau directeur ou d’u
 <!-- p. 75 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 75 -->
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p075-t142 pages=75 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p075-t142 pages=75 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2177,10 +2110,9 @@ Le montant de la subvention pour charges de service public est en reconduction p
 
 Le montant de la subvention pour charge d’investissement se voit complété par une dotation de 4,31 M€ en CP destinée au paiement des loyers dans le cadre du relogement temporaire.
 
-##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
-
-<!-- tableau id=p075-t440 pages=75 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
+<!-- tableau id=p075-t440 pages=75 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
+- **Unité** : (en ETPT)
 
 |  | LFI 2025 (1) | PLF 2026 |
 | --- | --- | --- |
@@ -2224,10 +2156,9 @@ Enfin, le contrat d’objectifs et de performance (COP) actuel, conclu avec le C
 
 Le projet d’installation d’une antenne de la Cinémathèque française à Marseille, inscrit dans le cadre du plan « Marseille en grand », se poursuivra en 2026 avec les préparatifs liés à l’ouverture et au recrutement de l’équipe. L’inauguration est prévue pour le début de l’année 2027. Enfin, face à la vétusté croissante et au manque d’espace des lieux de conservation des œuvres, la recherche de nouveaux sites d’accueil constitue désormais une priorité pour la Cinémathèque française. L’élaboration d’un schéma pluriannuel de stratégie immobilière (SPSI), en lien avec l’établissement du PPI et du contrat d’objectifs, est l’une des perspectives 2026.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p076-t649 pages=76-77 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p076-t649 pages=76-77 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2248,10 +2179,9 @@ FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
 La Cinémathèque française est financée par le CNC et ne reçoit aucun financement de l’État.
 
-##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
-
-<!-- tableau id=p077-t344 pages=77 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
+<!-- tableau id=p077-t344 pages=77 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
+- **Unité** : (en ETPT)
 
 |  | LFI 2025 (1) | PLF 2026 |
 | --- | --- | --- |
@@ -2310,10 +2240,9 @@ En 2026, cinq axes prioritaires structureront l’action du CNC :
 
 - inscrire le CNC dans un processus d’amélioration continue pour toujours réinterroger les dispositifs existants, les rénover et les rationaliser avec l’objectif de corriger les dysfonctionnements et d’adapter les soutiens aux évolutions du secteur.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p078-t552 pages=78 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p078-t552 pages=78 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2336,10 +2265,9 @@ Le CNC est financé entièrement par neuf taxes affectées : la taxe sur les ser
 
 Le rendement prévisionnel total de ces taxes pour 2026 est de 846,6 M€.
 
-##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
-
-<!-- tableau id=p079-t230 pages=79 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
+<!-- tableau id=p079-t230 pages=79 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
+- **Unité** : (en ETPT)
 
 |  | LFI 2025 (1) | PLF 2026 |
 | --- | --- | --- |
@@ -2388,10 +2316,9 @@ Le schéma pluriannuel de stratégie immobilière (SPSI) du CNL pour la période
 
 Enfin, la stratégie numérique du CNL pour la période 2024 à 2027 a été approuvée par le conseil d’administration le 27 juin 2024. Elle a pour objectif de guider les actions du CNL en mobilisant l’ensemble de ses agents, afin de répondre aux exigences attendues en termes de sécurité et de sobriété, tout en développant des outils efficaces pour ses utilisateurs et agents. Elle permettra ainsi d’accompagner d’avantage tous les acteurs du livre dans l’ensemble de leurs démarches de demandes de subvention, intégralement dématérialisées.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p080-t265 pages=80 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p080-t265 pages=80 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2411,10 +2338,9 @@ Le niveau de la subvention pour charges de service public 2025 est de 26 570 k�
 
 La subvention pour charges d’investissement est reconduite par rapport à 2025.
 
-##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
-
-<!-- tableau id=p080-t573 pages=80 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
+<!-- tableau id=p080-t573 pages=80 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
+- **Unité** : (en ETPT)
 
 |  | LFI 2025 (1) | PLF 2026 |
 | --- | --- | --- |
@@ -2487,10 +2413,9 @@ Les concertations menées en 2024 sur la refonte des dispositifs d’aide de l�
 
 Au deuxième semestre 2025, l’établissement a travaillé, en concertation avec l’ensemble de la filière et en lien avec les pouvoirs publics, à la refonte de sa gouvernance, dans un souci de précision du rôle des professionnels et réaffirmation du rôle d’instrument de politique publique du CNM, devant aboutir à des propositions d’évolution et de modernisation des instances de gouvernance de l’établissement que sont le conseil professionnel et le conseil d’administration (composition, modalités de fonctionnement, articulation) d’ici la fin de l’année. L’année 2026 sera consacrée à la mise en œuvre de cette nouvelle gouvernance.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p082-t234 pages=82 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p082-t234 pages=82 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2508,10 +2433,9 @@ FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
 Le montant de la subvention pour charge de service public allouée à l’établissement au PLF 2026 est baisse de -6,9 M€ par rapport à la LFI 2025. Cette diminution des ressources budgétaires est toutefois compensée par une augmentation de 8 M€ des plafonds des taxes affectées à l’opérateur.
 
-##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
-
-<!-- tableau id=p082-t523 pages=82 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
+<!-- tableau id=p082-t523 pages=82 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
+- **Unité** : (en ETPT)
 
 |  | LFI 2025 (1) | PLF 2026 |
 | --- | --- | --- |

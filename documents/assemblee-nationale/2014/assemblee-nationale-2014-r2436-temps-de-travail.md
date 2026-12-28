@@ -489,7 +489,7 @@ Après la crise économique de 1929, l’exacerbation de la concurrence commerci
 Les tendances observées sur le long terme indiquent que la durée annuelle du travail a connu une forte diminution depuis le siècle dernier. Le tableau ci-dessous indique que la durée annuelle du travail a presque été divisée par deux dans la plupart des grands pays industrialisés, passant par exemple de 2 900 heures environ en 1870 à 1 500 ou 1 600 heures en Europe à la fin des années quatre-vingt.
 
 <!-- tableau id=p024-t217 pages=24 -->
-POPULATION TOTALE, EMPLOI ET DURÉE ANNUELLE DU TRAVAIL EN LONGUE PÉRIODE
+- **Titre** : POPULATION TOTALE, EMPLOI ET DURÉE ANNUELLE DU TRAVAIL EN LONGUE PÉRIODE
 
 |  | Japon | Allemagne | France | États-Unis | Italie |
 | --- | --- | --- | --- | --- | --- |
@@ -502,9 +502,9 @@ POPULATION TOTALE, EMPLOI ET DURÉE ANNUELLE DU TRAVAIL EN LONGUE PÉRIODE
 | Durée annuelle du travail (en heures) |  |  |  |  |  |
 | › 1870 | 2 945 | 2941 | 2 941 | 2 964 | 2 886 |
 | › 1987 | 2 020 | 1 620 | 1 543 | 1 607 | 1 528 |
-<!-- /tableau -->
 
-Source : Maddison (1991). Frontières de 1989 (Allemagne de l'Ouest notamment).
+- **Source** : Maddison (1991). Frontières de 1989 (Allemagne de l'Ouest notamment).
+<!-- /tableau -->
 
 Après la seconde guerre mondiale, les institutions internationales placées sous l’égide des États-Unis, telles que la Banque Mondiale (Banque internationale pour la reconstruction et le développement), le Fonds Monétaire International (FMI), l’Organisation pour la Coopération et le Développement Économique (OCDE) et l’Organisation Mondiale du Commerce (OMC), ont privilégié le libre-échange des biens, des capitaux et de la main-d’œuvre et la croissance de la production plutôt que le droit international du travail pour améliorer les conditions de vie des populations actives.
 
@@ -520,7 +520,7 @@ Les salariés des pays industrialisés ont néanmoins profité du plein-emploi d
 ÉVOLUTION DU TEMPS DE TRAVAIL ET DES CONGÉS PAYÉS ENTRE 1956 ET 2004
 
 <!-- tableau id=p025-t096 pages=25 -->
-DANS QUELQUES PAYS INDUSTRIALISÉS
+- **Titre** : DANS QUELQUES PAYS INDUSTRIALISÉS
 
 |  | Heures de travail effectives dans l’industrie textile › 1956 | Heures de travail effectives dans l’industrie textile › 2000-2004 | Congés payés annuels › 1956 | Congés payés annuels › 2004 |
 | --- | --- | --- | --- | --- |
@@ -530,9 +530,9 @@ DANS QUELQUES PAYS INDUSTRIALISÉS
 | Pays-Bas | 45,2-48 | 38,4 | 12 jours (a) | 20 jours ouvrables (4 semaines) |
 | Royaume-Uni | 48,3 | 41,2 | 6 jours ou 2 semaines (a) | 20 jours ouvrables (4 semaines) |
 | États-Unis d’Amérique | 39,6 | 40,8 (b) | 1 semaine (a) | 8,9-19,2 jours ouvrables (c) |
-<!-- /tableau -->
 
-Sources : OIT, base de données sur les statistiques de travail et sur l’emploi et les conditions de travail, repris dans Lee Sangheon, Mc Cann Deirdre, Messenger Jon C., Working time around the world, trends in working hours, laws and policies in a global comparative perspective, Editions OIT et Routledge, Genève et Londres, 2007, p. 25. Notes : a) par accords collectifs ; b) dans le secteur industriel ; c) selon l’ancienneté dans l’entreprise
+- **Source** : OIT, base de données sur les statistiques de travail et sur l’emploi et les conditions de travail, repris dans Lee Sangheon, Mc Cann Deirdre, Messenger Jon C., Working time around the world, trends in working hours, laws and policies in a global comparative perspective, Editions OIT et Routledge, Genève et Londres, 2007, p. 25. Notes : a) par accords collectifs ; b) dans le secteur industriel ; c) selon l’ancienneté dans l’entreprise
+<!-- /tableau -->
 
 Entre-temps, de nouveaux entrants sur le marché international des biens industriels ont dû, pour y gagner des parts, tirer profit de l’avantage de prix que leur procurait une main-d’œuvre à bas coût, plus sollicitée que dans les pays déjà développés. Ils ont été réticents à renoncer à cet avantage pour accorder à leur population des conditions de travail comparables à celles des pays qui avaient déjà accumulé suffisamment de capital pour soulager leur main-d’œuvre.
 
@@ -811,8 +811,9 @@ de la durée du travail propres à chaque pays. Ces données ne permettent donc 
 
 Les enquêtes européennes d’Eurostat sur les forces de travail (Labour Force Survey, LFS) sont quant à elles conduites trimestriellement dans l’ensemble des 28 États membres de l’Union européenne ainsi qu’en Islande, en Norvège et en Suisse. Leurs résultats diffèrent sensiblement des données conformes à la comptabilité nationale publiées par l’OCDE, ainsi que le montre le tableau ci-après.
 
-<!-- tableau id=p038-t224 pages=38 unite="(en heures)" -->
-COMPARAISONS DES DONNÉES ANNUELLES EFFECTIVES DES SALARIÉS À PARTIR DES DONNÉES DE L’OCDE ET DES DONNÉES LFS POUR L’ANNÉE 2010
+<!-- tableau id=p038-t224 pages=38 -->
+- **Titre** : COMPARAISONS DES DONNÉES ANNUELLES EFFECTIVES DES SALARIÉS À PARTIR DES DONNÉES DE L’OCDE ET DES DONNÉES LFS POUR L’ANNÉE 2010
+- **Unité** : (en heures)
 
 |  | Durée annuelle effective de tous les salariés (temps complet et temps partiel) › Données OCDE conformes à la comptabilité nationale | Durée annuelle effective de tous les salariés (temps complet et temps partiel) › Méthode directe à partir des données LFS (Eurostat) |
 | --- | --- | --- |
@@ -824,9 +825,9 @@ COMPARAISONS DES DONNÉES ANNUELLES EFFECTIVES DES SALARIÉS À PARTIR DES DONN�
 | Hongrie | 1 818 | 1 975 |
 | Pays-Bas | 1 335 | 1 366 |
 | République tchèque | 1 736 | 1 885 |
-<!-- /tableau -->
 
-Source : DARES, à partir de données Eurostat, Labour Force Survey 2010 et OCDE, Perspectives de l’emploi 2010
+- **Source** : DARES, à partir de données Eurostat, Labour Force Survey 2010 et OCDE, Perspectives de l’emploi 2010
+<!-- /tableau -->
 
 Les modalités d’élaboration des enquêtes LFS sont fixées par le règlement CE/577/98 du 9 mars 1998 (1), qui détermine un mode d’interrogation commun et des questions s’appuyant sur des définitions internationales de la durée du travail. En dépit de ce système de codification commun, les enquêtes LFS, gérées à l’échelle nationale, présentent inexorablement des fragilités, dues au mode de collecte de données, à l’interprétation du concept d’heures travaillées ou encore au mode de formulation des questions (cf. encadré ci-après).
 
@@ -1433,17 +1434,18 @@ Entre 1997 et 2001, le chômage a diminué en France, dans des proportions inéd
 
 Cet objectif a été atteint, dans des proportions sans doute moindres que celles imaginées par les promoteurs de ces lois, mais néanmoins significatives tant elles sont manifestes dans les relevés statistiques de l’INSEE comme de l’ANPE.
 
-<!-- tableau id=p071-t308 pages=71 unite="(en milliers)" -->
-NOMBRE DE CHÔMEURS AU SENS DU BIT
+<!-- tableau id=p071-t308 pages=71 -->
+- **Titre** : NOMBRE DE CHÔMEURS AU SENS DU BIT
+- **Unité** : (en milliers)
 
 | 1993 | 1994 | 1995 | 1996 | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2 525 | 2 690 | 2 549 | 2 710 | 2 745 | 2 652 | 2 594 | 2 239 | 2 046 | 2 107 |
 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 |
 | 2 294 | 2 411 | 2 432 | 2 432 | 2 223 | 2 064 | 2 573 | 2 635 | 2 604 | 2 811 |
-<!-- /tableau -->
 
-Source : Site Internet  de l’INSEE
+- **Source** : Site Internet de l’INSEE
+<!-- /tableau -->
 
 Le taux de chômage calculé par l’INSEE selon les règles du Bureau International du Travail qui permettent des comparaisons internationales, passe de 11,8 % de la population active en mars 1998 à 8,8 % en mars 2001. Les relevés statistiques des demandeurs d’emploi de catégorie A de l’ANPE enregistrent une baisse de 600 000 du nombre d’inscrits entre 1999 et 2001.
 
@@ -1453,7 +1455,7 @@ Cette baisse ne correspond pas un à transfert des demandeurs d’emplois de cat
 <!-- entete-page: — 72 — -->
 
 <!-- tableau id=p072-t088 pages=72 -->
-NOMBRE DE DEMANDEURS D’EMPLOI DES CATÉGORIES A, B ET C (1)
+- **Titre** : NOMBRE DE DEMANDEURS D’EMPLOI DES CATÉGORIES A, B ET C (1)
 
 | Demandeurs d'emploi inscrits à Pôle emploi (milliers) | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1467,9 +1469,9 @@ NOMBRE DE DEMANDEURS D’EMPLOI DES CATÉGORIES A, B ET C (1)
 | › dont Catégorie A | 39 | -67 | -117 | -352 | -234 | 129 | 126 | 8 | -25 | -273 | -288 |
 | › dont Catégorie B | 41 | 22 | 26 | -12 | 9 | 24 | 29 | 32 | 35 | -5 | -33 |
 | › dont Catégorie C | 98 | 92 | 52 | 0 | -14 | -29 | 6 | 70 | 36 | -32 | -20 |
-<!-- /tableau -->
 
-Source : INSEE, STMT, Pôle-Emploi, DARES Champ : France y compris DOM, hors Mayotte
+- **Source** : INSEE, STMT, Pôle-Emploi, DARES Champ : France y compris DOM, hors Mayotte
+<!-- /tableau -->
 
 \2.  La pertinence d’une politique de RTT face au temps partiel
 
@@ -1502,23 +1504,24 @@ PART DES SALARIÉS À TEMPS PARTIEL EN 2000 PASSÉS À TEMPS COMPLET EN 2001 SEL
 | › 21 – 29 h | 29 | 16 |
 | › > 29 h | 25 | 27 |
 | › Pas de durée habituelle | 23 | 26 |
-<!-- /tableau -->
 
-Champ : salariés concernés par la loi Aubry du 19 janvier 2000. Source : enquête Emploi de l’INSEE de mars 2000 et 2001, calculs DARES.
+- **Champ** : salariés concernés par la loi Aubry du 19 janvier 2000. Source : enquête Emploi de l’INSEE de mars 2000 et 2001, calculs DARES.
+<!-- /tableau -->
 
 \3.  La croissance était élevée pendant la période de mise en œuvre de la législation sur le temps de travail.
 
 La croissance en volume du produit intérieur brut a fortement accéléré entre 1998 et 2000, avant de baisser à partir de 2001, comme dans l’ensemble de l’Europe occidentale. Selon l’INSEE, elle a même dépassé 3 % entre 1998 et 2000. Elle n’avait pas atteint un tel niveau depuis les records de 4,7 % et de 4,2 % de 1998 et 1989, respectivement.
 
-<!-- tableau id=p073-t497 pages=73 unite="(en %)" -->
-ÉVOLUTION ANNUELLE DU PIB EN VOLUMES CHAÎNÉS
+<!-- tableau id=p073-t497 pages=73 -->
+- **Titre** : ÉVOLUTION ANNUELLE DU PIB EN VOLUMES CHAÎNÉS
+- **Unité** : (en %)
 
 | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2,3 | 3,6 | 3,4 | 3,9 | 2 | 1,1 | 0,8 | 2,8 | 1,6 | 2,4 | 2,4 |
-<!-- /tableau -->
 
-Source : réponse de l’INSEE à une question de la rapporteure
+- **Source** : réponse de l’INSEE à une question de la rapporteure
+<!-- /tableau -->
 
 Cette croissance a été tirée par la demande mondiale. L’ensemble de l’Europe occidentale en a bénéficié à l’époque. Selon M. Éric Heyer, directeur adjoint au département analyse et prévision de l’OFCE, la période de 1997 à 2002 « est celle pendant laquelle, au cours des trente dernières années, la croissance économique française a été la plus forte. On invoque souvent un environnement extérieur favorable ; mais ce n’est que partiellement vrai, puisque la croissance de la demande mondiale adressée à la France s’établissait alors à 6,2 %, contre 7,6 % entre 2003 et 2007, période pourtant de moindres performances économiques. »
 
@@ -1526,30 +1529,31 @@ Cette croissance a été tirée par la demande mondiale. L’ensemble de l’Eur
 <!-- entete-page: — 74 — -->
 
 <!-- tableau id=p074-t137 pages=74 -->
-VARIATION DE LA DEMANDE MONDIALE ADRESSÉE À LA FRANCE
+- **Titre** : VARIATION DE LA DEMANDE MONDIALE ADRESSÉE À LA FRANCE
 
 |  | 1980-1997 | 1997-2002 | 2003-2007 | 1980-2007 | 1998-2007 |
 | --- | --- | --- | --- | --- | --- |
 | En % et en moyenne annuelle | 5,0 | 6,2 | 7,6 | 5,7 | 6,9 |
-<!-- /tableau -->
 
-Source : INSEE, reprise par M. HEYER au cours de son audition.
+- **Source** : INSEE, reprise par M. HEYER au cours de son audition.
+<!-- /tableau -->
 
 Ces moindres performances peuvent s’expliquer, après 2002, par des pertes rapides et importantes de parts de marchés à l’exportation, alors que le solde commercial français des échanges de biens, qui était négatif entre 1982 et 1992, était redevenu positif à partir de 1993.
 
 Selon les comptes nationaux de l’INSEE, le solde des échanges de biens, sans tenir compte des services, est excédentaire de plus de 20 milliards d’euros, en base 2005, entre 1997 et 1999. Il n’atteint plus que 6,5 milliards d’euros en 2000, 10,3 milliards en 2001 et remonte à 17 milliards en 2002.
 
-<!-- tableau id=p074-t324 pages=74 unite="(en milliards d’euros)" -->
-SOLDE COMMERCIAL DES ÉCHANGES DE BIENS
+<!-- tableau id=p074-t324 pages=74 -->
+- **Titre** : SOLDE COMMERCIAL DES ÉCHANGES DE BIENS
+- **Unité** : (en milliards d’euros)
 
 | 1993 | 1994 | 1995 | 1996 | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 10,5 | 8,4 | 9,7 | 12,3 | 28,8 | 26,1 | 21,9 | 6,5 | 10,3 | 17 |
 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 |
 | 7,7 | -2,2 | -22,6 | -31,7 | -42,7 | -55,2 | -47 | -58,6 | -75,7 | -61,6 |
-<!-- /tableau -->
 
-Source : INSEE, comptes nationaux, base 2005 : Les exportations de biens sont évaluées FAB (franco à bord), Les importations de biens sont évaluées CAF (coûts, assurance, fret)
+- **Source** : INSEE, comptes nationaux, base 2005 : Les exportations de biens sont évaluées FAB (franco à bord), Les importations de biens sont évaluées CAF (coûts, assurance, fret)
+<!-- /tableau -->
 
 Ce contexte économique a incontestablement contribué à la création d’emplois, à la hausse des marges des entreprises et au rétablissement de l’équilibre des finances publiques.
 
@@ -1562,16 +1566,17 @@ Entre 1997 et 2001, les créations d’emplois en France atteignent un niveau sa
 <!-- p. 75 -->
 <!-- entete-page: — 75 — -->
 
-<!-- tableau id=p075-t096 pages=75 unite="(en milliers)" -->
-EFFECTIFS D’EMPLOIS SALARIÉS DU SECTEUR MARCHAND
+<!-- tableau id=p075-t096 pages=75 -->
+- **Titre** : EFFECTIFS D’EMPLOIS SALARIÉS DU SECTEUR MARCHAND
+- **Unité** : (en milliers)
 
 | Emploi salarié du secteur marchand | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 1997-2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Niveau | 14 623 | 14 996 | 15 460 | 16 048 | 16 305 | 16 346 | 16 284 | 16 319 | 16 416 | 16 622 | 16 895 | - |
 | Variation | 270 | 373 | 464 | 588 | 257 | 41 | - 62 | 35 | 98 | 205 | 273 | 2 272 |
-<!-- /tableau -->
 
-Source : INSEE, estimations annuelles d’emploi - Champ : France y compris Dom, hors Mayotte Ensemble des secteurs d’activité, hors administration publique, enseignement, santé humaine et action sociale.
+- **Source** : INSEE, estimations annuelles d’emploi - Champ : France y compris Dom, hors Mayotte Ensemble des secteurs d’activité, hors administration publique, enseignement, santé humaine et action sociale.
+<!-- /tableau -->
 
 Par comparaison, la croissance économique encore soutenue entre 2004 et 2007, de 9,5 % sur les quatre ans, ne crée que 600 000 emplois marchands, donc moitié moins d’emplois par point de PIB, soit 63 000. Il y a, bien sûr, des effets de seuils dans la création d’emplois selon l’intensité de la croissance économique.
 
@@ -1594,8 +1599,9 @@ La croissance des années 1997-2002 a eu peu d’effet sur le taux d’emploi de
 
 TAUX D’EMPLOI EN FRANCE PAR TRANCHE D’ÂGE
 
-<!-- tableau id=p076-t143 pages=76 unite="(en %)" -->
-(au sens du BIT, en moyenne annuelle)
+<!-- tableau id=p076-t143 pages=76 -->
+- **Titre** : (au sens du BIT, en moyenne annuelle)
+- **Unité** : (en %)
 
 | Année | 15-24 ans | 25-49 ans | 50-64 ans | Hommes de 50 à 64 ans | Femmes de 50 à 64 ans |
 | --- | --- | --- | --- | --- | --- |
@@ -1605,9 +1611,9 @@ TAUX D’EMPLOI EN FRANCE PAR TRANCHE D’ÂGE
 | 2001 | 31,1 | 81,6 | 50,5 | 57,1 | 44,2 |
 | 2002 | 31,2 | 81,7 | 51,8 | 58,2 | 45,6 |
 | 2003 | 31 | 81,1 | 53,3 | 58,7 | 48,1 |
-<!-- /tableau -->
 
-Source : INSEE
+- **Source** : INSEE
+<!-- /tableau -->
 
 90
 
@@ -1640,7 +1646,7 @@ Source : INSEE
 10
 
 <!-- tableau id=p076-t406 pages=76 -->
-0
+- **Titre** : 0
 
 |  |
 | --- |
@@ -1695,32 +1701,34 @@ Or, en France, on ne peut pas imputer la baisse du chômage à celle de la popul
 
 Entre 1997 et 2002, la population française de 20 à 59 ans a augmenté de 1,5 million d’individus. Dans cette classe d’âge, tous, en particulier les plus jeunes, ne sont pas sur le marché du travail mais la part active de cette population, qui ne compte que ceux qui ont un emploi ou en cherchent un activement, même calculée par l’INSEE sur la classe plus large des 15-64 ans selon la définition du BIT, a augmenté elle aussi de plus de 1,1 million d’individus entre 1997 et 2002, passant de 25,5 à 26,6 millions.
 
-<!-- tableau id=p078-t225 pages=78 unite="(en moyenne annuelle, en milliers)" -->
-POPULATION ACTIVE, ENTRE 15 ET 64 ANS
+<!-- tableau id=p078-t225 pages=78 -->
+- **Titre** : POPULATION ACTIVE, ENTRE 15 ET 64 ANS
+- **Unité** : (en moyenne annuelle, en milliers)
 
 | 1993 | 1994 | 1995 | 1996 | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 25 002 | 25 105 | 25 246 | 25 523 | 25 497 | 25 650 | 25 865 | 26 145 | 26 317 | 26 618 |
 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 |
 | 26 861 | 27 077 | 27 267 | 27 442 | 27 641 | 27 813 | 28 074 | 28 157 | 28 147 | 28 328 |
-<!-- /tableau -->
 
-Source : Site Internet de l’INSEE
+- **Source** : Site Internet de l’INSEE
+<!-- /tableau -->
 
 Quand la population active augmente dans de telles proportions, pour maintenir le taux d’emploi que M. Didier prend comme base de comparaison internationale, il faut déjà créer suffisamment d’emplois pour les nouveaux venus. C’est ce que mesure la population active occupée qui ne compte que les actifs qui ont un emploi.
 
 Si les créations d’emplois nettes d’une année sur l’autre ne suffisent pas pour accueillir ce surcroît démographique d’actifs, le taux d’emploi baisse et le chômage augmente sans pour autant que des postes de travail aient été supprimés. Dans la situation démographique et économique de la France de la fin des années 1990, on pouvait s’attendre à ce qu’une croissance soutenue parvienne à stabiliser le taux de chômage mais soit insuffisante pour le faire baisser puisque, entre 1997 et 2002, la population active occupée a crû encore plus vite que la classe d’âge et que la population active.
 
-<!-- tableau id=p078-t519 pages=78 unite="(en milliers)" -->
-POPULATION ACTIVE OCCUPÉE (AU SENS DE LA COMPTABILITÉ NATIONALE)
+<!-- tableau id=p078-t519 pages=78 -->
+- **Titre** : POPULATION ACTIVE OCCUPÉE (AU SENS DE LA COMPTABILITÉ NATIONALE)
+- **Unité** : (en milliers)
 
 | Emploi total Moyennes annuelles | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 1997-2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Niveau | 24 012 | 24 437 | 25 033 | 25 671 | 26 037 | 26 161 | 26 162 | 26 196 | 26 378 | 26 667 | 27 042 | - |
 | Variation | 189 | 425 | 596 | 638 | 367 | 124 | 1 | 34 | 182 | 289 | 375 | 3 220 |
-<!-- /tableau -->
 
-Source : INSEE, comptes nationaux Champ : France y compris Dom et Mayotte
+- **Source** : INSEE, comptes nationaux Champ : France y compris Dom et Mayotte
+<!-- /tableau -->
 
 <!-- p. 79 -->
 <!-- entete-page: — 79 — -->
@@ -2063,8 +2071,9 @@ Pour mesurer précisément la compétitivité, il faut en effet comparer le coû
 
 INDICATEURS DE COÛTS UNITAIRES RELATIFS MONTRANT UNE AUGMENTATION DE LA
 
-<!-- tableau id=p095-t177 pages=95 unite="(En %, en glissement annuel, 1997 = 100)" -->
-COMPÉTITIVITÉ FRANÇAISE
+<!-- tableau id=p095-t177 pages=95 -->
+- **Titre** : COMPÉTITIVITÉ FRANÇAISE
+- **Unité** : (En %, en glissement annuel, 1997 = 100)
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2108,14 +2117,14 @@ De même et contrairement à une idée souvent répandue, le taux de marge (Exc�
 ÉVOLUTION DU TAUX DE MARGE DES SOCIÉTÉS NON FINANCIÈRES
 
 <!-- tableau id=p096-t230 pages=96 -->
-(Excédent brut d'exploitation (EBE) / valeur ajoutée brute (VA))
+- **Titre** : (Excédent brut d'exploitation (EBE) / valeur ajoutée brute (VA))
 
 | 1996 | 1997 | 1998 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 31,8 | 32,5 | 33,6 | 32,7 | 32,7 | 32,8 | 32,2 | 32,4 | 32,5 | 32,4 | 32,7 | 33,5 |
-<!-- /tableau -->
 
-Source : Site Internet de l’INSEE – http://www.insee.fr/fr/themes/tableau.asp?reg_id=0&id=180 Comptes nationaux base 2010
+- **Source** : Site Internet de l’INSEE – http://www.insee.fr/fr/themes/tableau.asp?reg_id=0&id=180 Comptes nationaux base 2010
+<!-- /tableau -->
 
 COMPARAISON DES TAUX DE MARGE DE TROIS PAYS
 
@@ -2407,7 +2416,7 @@ généraux (et dont le rendement avait été estimé à environ 2 milliards d’
 « En retenant le scenario de coût « conventionnel » pour les allègements Fillon (constaté 2003-2006, puis indexation sur la masse salariale, comme pour le scenario de référence), on peut effectuer l’estimation suivante :
 
 <!-- tableau id=p109-t215 pages=109 -->
-COÛT BUDGÉTAIRE DES ALLÈGEMENTS DE COTISATION DES LOIS AUBRY
+- **Titre** : COÛT BUDGÉTAIRE DES ALLÈGEMENTS DE COTISATION DES LOIS AUBRY
 
 | en Md€ | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2419,21 +2428,21 @@ COÛT BUDGÉTAIRE DES ALLÈGEMENTS DE COTISATION DES LOIS AUBRY
 | Allègements Fillon (constaté 2003-2006 puis MS) | 7,0 | 15,3 | 17,1 | 19,4 | 20,4 | 21,1 | 20,9 | 21,3 | 22,0 | 22,5 | 22,8 |
 | Scénario avec 35 heures | 13,2 | 16,3 | 17,3 | 19,5 | 20,4 | 21,1 | 20,9 | 21,3 | 22,0 | 22,5 | 22,8 |
 | Estimation du coût sur les AG des 35 h | 5,1 | 8,0 | 9,1 | 11,0 | 11,5 | 11,9 | 11,8 | 12,0 | 12,4 | 12,7 | 12,8 |
+
+- **Source** : Réponse de la direction du Budget à une question de la rapporteure
 <!-- /tableau -->
 
-Source : Réponse de la direction du Budget à une question de la rapporteure
-
 <!-- tableau id=p109-t395 pages=109 -->
-« Si l’on compare le scenario de référence au coût effectif, tel que retracé chaque année en PLFSS, des allègements généraux (AG), les résultats seraient les suivants :
+- **Titre** : « Si l’on compare le scenario de référence au coût effectif, tel que retracé chaque année en PLFSS, des allègements généraux (AG), les résultats seraient les suivants :
 
 | en Md€ | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Scénario de référence sans 35 heures (1) | 8,2 | 8,3 | 8,2 | 8,5 | 8,9 | 9,2 | 9,1 | 9,3 | 9,6 | 9,8 | 9,9 |
 | Coût total des allègements généraux (annexes PLFSS) (2) | 15,9 | 16,7 | 17,4 | 19,5 | 21,5 | 22,6 | 22,3 | 22,0 | 20,8 | 20,6 | 20,7 |
 | Estimation du coût sur les AG des 35 h (2)-(1) | 7,7 | 8,4 | 9,2 | 11,0 | 12,6 | 13,4 | 13,2 | 12,7 | 11,2 | 10,8 | 10,8 |
-<!-- /tableau -->
 
-Source : Réponse de la direction du Budget à une question de la rapporteure
+- **Source** : Réponse de la direction du Budget à une question de la rapporteure
+<!-- /tableau -->
 
 « Le coût conventionnel qui pourrait ainsi être retenu s’établirait en fourchette entre 11,5 et 13 milliards d’euros par an à partir de 2007 si l’on « neutralise » l’effet des réformes sur les AG postérieures à 2006 et de 10,8 à 13,4 milliards d’euros si l’on compare simplement le scenario de référence au coût constaté des AG sur la période.
 
@@ -2552,7 +2561,7 @@ Le montant cumulé estimatif s’élève à 2,5 milliards d’euros, dont près 
 RÉCAPITULATIF DE L’IMPACT BUDGÉTAIRE ENTRE 2002 ET 2005 SUR LES DÉPENSES DE
 
 <!-- tableau id=p115-t157 pages=115 -->
-PERSONNELS DANS LES FONCTIONS PUBLIQUES D’ÉTAT ET HOSPITALIÈRE :
+- **Titre** : PERSONNELS DANS LES FONCTIONS PUBLIQUES D’ÉTAT ET HOSPITALIÈRE :
 
 |  | 2002 | 2003 | 2004 | 2005 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -2570,9 +2579,9 @@ PERSONNELS DANS LES FONCTIONS PUBLIQUES D’ÉTAT ET HOSPITALIÈRE :
 | › Annuel | 931 | 1 086 | 481 | 50 | 2 548 |
 | › Cumulé | 931 | 2 017 | 2 498 | 2 548 | 2 548 |
 | › CET –comptes épargne-temps (Fonction publique hospitalière et personnels médicaux) (2) (3) | 400 | 321 | 321 | 322 | 1 364 |
-<!-- /tableau -->
 
-Source : question posée par la rapporteure à la direction du Budget
+- **Source** : question posée par la rapporteure à la direction du Budget
+<!-- /tableau -->
 
 (1) Documents budgétaires (LFI et PLF). (2) DHOS : PLF et PLFSS 2004 (questionnaires parlementaires), « Enquête sur les coûts et carrières des personnels des établissements publics de santé » ministère de la santé, de la famille et des personnes handicapées – avril 2003.
 
@@ -2586,7 +2595,7 @@ L’évolution du coût des comptes épargne-temps a attiré l’attention de me
 NOMBRE DE CET, DE JOURS EN DÉPÔT ET DE JOURS INDEMNISÉS POUR LES TROIS
 
 <!-- tableau id=p116-t169 pages=116 -->
-FONCTIONS PUBLIQUES
+- **Titre** : FONCTIONS PUBLIQUES
 
 |  | Fonction publique de l’État › Tous agents éligibles au CET dans les ministères au 31/12/2009 | Fonction publique de l’État › Tous agents éligibles au CET dans les ministères au 31/12/2007 | Fonction publique territoriale › Tous agents au 31/12/2011 | Fonction publique territoriale › Tous agents au 31/12/2009 | Fonction publique hospitalière › Ensemble des personnels de la FPH au 31/12/2007 |
 | --- | --- | --- | --- | --- | --- |
@@ -2746,7 +2755,7 @@ la seconde devait ensuite tirer les conséquences de ces discussions engagées d
 Ces chiffres apparaissent supérieurs à ceux exposés dans le rapport d’information précité de notre collègue M. Hervé Novelli, qui se situent autour de 65 000 accords d’entreprises, dont le tableau ci-dessous retrace le détail. Ce dernier rapport partage, cependant, le constat qualitatif de « l’ampleur inédite » du nombre d’accords signés et de la nécessité d’opérer une distinction entre les lois Aubry I et II. Il indique ainsi que « en 2002, le passage aux 35 heures s’effectuant fréquemment par accord de branche en accès direct, l’ampleur est moins significative, mais le nombre total d’accords reste, comme c’est le cas pour 2003, supérieur au niveau d’avant 1998 ».
 
 <!-- tableau id=p123-t273 pages=123 -->
-NOMBRE D’ACCORDS D’ENTREPRISE SIGNÉS SUR LE THÈME DE LA RÉDUCTION DU TEMPS DE TRAVAIL (1)
+- **Titre** : NOMBRE D’ACCORDS D’ENTREPRISE SIGNÉS SUR LE THÈME DE LA RÉDUCTION DU TEMPS DE TRAVAIL (1)
 
 | 1996-1998 (loi de Robien) | 1998 (loi Aubry I) | 1999 (loi Aubry I) | 2000 (lois Aubry I et II) | 2001 (lois Aubry I et II) (2) | 2002 (loi Aubry II) | 2003 (loi Aubry II) (3) | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2884,8 +2893,9 @@ Mme Dominique Méda rappelle que « en ce qui concerne le degré de satisfaction
 
 Comme l’a indiqué Mme Dominique Méda, les enseignements qui peuvent être tirés de cette enquête sont donc très précieux : ils mettent notamment en évidence le caractère déterminant, pour l’appréciation des salariés, de la question des effectifs, des salaires et des modalités concrètes de réduction du temps de travail. La modulation apparaît corrélée à une moindre satisfaction, cependant que la possibilité d’obtenir des blocs de temps (demi-journées ou journées, jours de congé) mobilisables pour d’autres usages – notamment la famille – est liée à une forte satisfaction.
 
-<!-- tableau id=p130-t227 pages=130 unite="(en pourcentage)" -->
-BILAN DE LA RTT ET CONDITIONS DE MISE EN OEUVRE
+<!-- tableau id=p130-t227 pages=130 -->
+- **Titre** : BILAN DE LA RTT ET CONDITIONS DE MISE EN OEUVRE
+- **Unité** : (en pourcentage)
 
 |  | Amélioration | Dégradation | Sans changement |
 | --- | --- | --- | --- |
@@ -2901,9 +2911,9 @@ BILAN DE LA RTT ET CONDITIONS DE MISE EN OEUVRE
 | RTT avec modulation | 53,6 | 17,0 | 29,4 |
 | Journées accordées de façon régulière | 70,7 | 9,5 | 19,7 |
 | Ensemble | 59,2 | 12,8 | 28,0 |
-<!-- /tableau -->
 
-Lecture : 62,1% des salariés qui ont été consultés au moment de la négociation de l’accord ont connu une amélioration de
+- **Lecture** : 62,1% des salariés qui ont été consultés au moment de la négociation de l’accord ont connu une amélioration de
+<!-- /tableau -->
 
 leur vie quotidienne (au travail et en dehors). Source : enquête « RTT et Modes de vie », DARES, 2001.
 
@@ -2918,8 +2928,9 @@ Cette analyse est partagée tant au sein du secteur privé qu’au sein du secte
 
 Cette appréciation positive des conséquences de la RTT sur l’amélioration des conditions de vie en dehors du travail est d’autant plus remarquable qu’il s’agit du seul critère emportant une large approbation au sein de la société française, comme l’indique le sondage ci-dessous réalisé en 2003. Deux tiers des personnes sondées considèrent que les 35 heures ont amélioré la qualité de vie hors de l’entreprise, alors que plus de la moitié d’entre elles jugent que les effets économiques de la RTT ont été globalement néfastes : elles auraient « pénalisé les entreprises françaises », « créé de nouvelles inégalités » ou encore « poussé des entreprises à s’installer à l’étranger ».
 
-<!-- tableau id=p131-t331 pages=131 unite="(en pourcentage)" -->
-APPRÉCIATION DES 35 HEURES
+<!-- tableau id=p131-t331 pages=131 -->
+- **Titre** : APPRÉCIATION DES 35 HEURES
+- **Unité** : (en pourcentage)
 
 | D’une manière générale, les 35 heures… | Plutôt d’accord | Plutôt pas d’accord | Ne se prononcent pas |
 | --- | --- | --- | --- |
@@ -2928,9 +2939,9 @@ APPRÉCIATION DES 35 HEURES
 | … pénalisent les entreprises françaises | 61 | 34 | 5 |
 | … poussent des entreprises à s’installer à l’étranger | 57 | 38 | 5 |
 | … permettent de lutter contre le chômage | 32 | 67 | 1 |
-<!-- /tableau -->
 
-Source : sondage CSA- L’Expansion réalisé par téléphone les 13 et 15 septembre 2003 (échantillon national représentatif de 1000 personnes âgées de 18 ans et plus).
+- **Source** : sondage CSA- L’Expansion réalisé par téléphone les 13 et 15 septembre 2003 (échantillon national représentatif de 1000 personnes âgées de 18 ans et plus).
+<!-- /tableau -->
 
 \2.  La RTT est perçue comme un acquis social
 
@@ -3008,8 +3019,9 @@ Le temps restant est défini par l’INSEE comme du « temps libre », c’est-�
 
 Le tableau reproduit ci-dessous (1) montre qu’en moyenne, le temps de loisirs a augmenté de deux heures entre 1998 et 2010, passant de 34 heures hebdomadaires à 36 heures hebdomadaires. Ce temps de loisirs est plus élevé chez les hommes (39 heures en 2010) que chez les femmes (34 heures) mais il a augmenté dans des proportions similaires entre les hommes et les femmes entre 1998 et 2010, à hauteur de deux heures supplémentaires.
 
-<!-- tableau id=p135-t307 pages=135 unite="(en heures)" -->
-RÉPARTITION DU TEMPS HEBDOMADAIRE
+<!-- tableau id=p135-t307 pages=135 -->
+- **Titre** : RÉPARTITION DU TEMPS HEBDOMADAIRE
+- **Unité** : (en heures)
 
 |  |  | 1974 | 1986 | 1998 | 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -3025,9 +3037,9 @@ RÉPARTITION DU TEMPS HEBDOMADAIRE
 | › Loisirs | Hommes | 30 | 35 | 37 | 39 |
 | › | Femmes | 25 | 29 | 32 | 34 |
 | › | Total | 27 | 32 | 34 | 36 |
-<!-- /tableau -->
 
-Champ : France métropolitaine, population urbaine de 18 ans et plus. Source : enquêtes Emploi du temps de l’INSEE (1974, 1986, 1998, 2010).
+- **Champ** : France métropolitaine, population urbaine de 18 ans et plus. Source : enquêtes Emploi du temps de l’INSEE (1974, 1986, 1998, 2010).
+<!-- /tableau -->
 
 Chez les personnes exerçant un emploi, c’est-à-dire celles qui sont directement concernées par la réduction du temps de travail, le temps moyen consacré par semaine aux loisirs s’élevait à 29 heures en 2010, contre 27 en 1998. Dans le même temps, pour ces personnes exerçant un emploi, le temps consacré au travail professionnel a diminué de trois heures entre 1998 et 2010, de 41 heures à 38 heures hebdomadaires. Selon ces données, il semble donc que le temps
 
@@ -3040,17 +3052,18 @@ Brousse, à paraître en 2015.
 
 dégagé par la réduction du temps de travail se soit reporté aux deux tiers sur le temps de loisirs.
 
-<!-- tableau id=p136-t135 pages=136 unite="(en heures)" -->
-RÉPARTITION DU TEMPS HEBDOMADAIRE CHEZ LES PERSONNES EN EMPLOI
+<!-- tableau id=p136-t135 pages=136 -->
+- **Titre** : RÉPARTITION DU TEMPS HEBDOMADAIRE CHEZ LES PERSONNES EN EMPLOI
+- **Unité** : (en heures)
 
 |  | 1974 | 1986 | 1998 | 2010 |
 | --- | --- | --- | --- | --- |
 | Travail professionnel et études | 43 | 40 | 41 | 38 |
 | Travail domestique | 20 | 21 | 20 | 20 |
 | Loisirs | 24 | 26 | 27 | 29 |
-<!-- /tableau -->
 
-Champ : France métropolitaine, population urbaine de 18 ans et plus en emploi. Source : enquêtes Emploi du temps de l’INSEE (1974, 1986, 1998, 2010).
+- **Champ** : France métropolitaine, population urbaine de 18 ans et plus en emploi. Source : enquêtes Emploi du temps de l’INSEE (1974, 1986, 1998, 2010).
+<!-- /tableau -->
 
 \2.  La structure de l’utilisation du temps libre a peu évolué avec la RTT
 
@@ -3174,8 +3187,9 @@ sur la réduction du temps de travail, Travail et emploi, avril 2002
 <!-- p. 142 -->
 <!-- entete-page: — 142 — -->
 
-<!-- tableau id=p142-t132 pages=142 unite="(en pourcentage)" -->
-MANQUE DE TEMPS AVANT LA RTT ET SENTIMENT D’AMÉLIORATION DU QUOTIDIEN APRÈS LA RTT
+<!-- tableau id=p142-t132 pages=142 -->
+- **Titre** : MANQUE DE TEMPS AVANT LA RTT ET SENTIMENT D’AMÉLIORATION DU QUOTIDIEN APRÈS LA RTT
+- **Unité** : (en pourcentage)
 
 |  |  | Manque de temps (toujours ou souvent) | Amélioration de la vie quotidienne |
 | --- | --- | --- | --- |
@@ -3190,9 +3204,9 @@ MANQUE DE TEMPS AVANT LA RTT ET SENTIMENT D’AMÉLIORATION DU QUOTIDIEN APRÈS 
 | › | Hommes qualifiés | 29 | 56 |
 | › | Non qualifiés | 29 | 57 |
 | › | Hommes avec enfants de moins de douze ans | 40 | 60 |
-<!-- /tableau -->
 
-Source : enquête RTT et Modes de vie, DARES, 2001.
+- **Source** : enquête RTT et Modes de vie, DARES, 2001.
+<!-- /tableau -->
 
 Plus de disponibilité, déclinée en demi-journées ou en journées de RTT, plus de souplesse dans la gestion de la vie quotidienne, permettant d’accompagner les enfants à l’école le matin, d’aller les chercher à la sortie de l’école ou de s’occuper d’un enfant malade : tels sont les effets mis en avant par les parents dans une enquête de la DARES réalisée en janvier 2003 (1). Leur niveau de satisfaction à l’égard de la RTT est d’ailleurs d’autant plus élevé que l’organisation du temps de travail est régulière et que leurs horaires de travail sont prévisibles, car cela simplifie l’organisation de la vie personnelle et de la vie professionnelle.
 
@@ -3266,8 +3280,9 @@ Les progrès permis par la RTT en termes d’articulation entre vie familiale et
 
 RÉPARTITION DES TÂCHES DOMESTIQUES APRÈS LA RTT POUR LES PARENTS
 
-<!-- tableau id=p146-t283 pages=146 unite="(en %)" -->
-D’ENFANTS DE MOINS DE DOUZE ANS
+<!-- tableau id=p146-t283 pages=146 -->
+- **Titre** : D’ENFANTS DE MOINS DE DOUZE ANS
+- **Unité** : (en %)
 
 | Quelle part des activités suivantes effectuez-vous actuellement (après RTT) (*)? | Hommes avec enfant(s) de moins de 12 ans | Femmes avec enfant(s) de moins de 12 ans |
 | --- | --- | --- |
@@ -3344,8 +3359,9 @@ L’attribution régulière d’une journée ou de demi-journées de repos ou la
 
 AMÉLIORATION OU DÉGRADATION DE LA VIE QUOTIDIENNE ET MODALITÉS DE
 
-<!-- tableau id=p149-t385 pages=149 unite="(en %)" -->
-RÉDUCTION DU TEMPS DE TRAVAIL
+<!-- tableau id=p149-t385 pages=149 -->
+- **Titre** : RÉDUCTION DU TEMPS DE TRAVAIL
+- **Unité** : (en %)
 
 | Modalités de RTT | Plutôt dans le sens d’une amélioration | Plutôt dans le sens d’une dégradation |
 | --- | --- | --- |
@@ -3356,9 +3372,9 @@ RÉDUCTION DU TEMPS DE TRAVAIL
 | Modulation/annualisation | 54 | 17 |
 | Autre | 40 | 20 |
 | Total | 59 | 13 |
-<!-- /tableau -->
 
-Source : enquête « RTT et modes de vie », DARES, 2001.
+- **Source** : enquête « RTT et modes de vie », DARES, 2001.
+<!-- /tableau -->
 
 \2.  Les jeunes générations se montrent plus sensibles à l’incidence des 35 heures sur leurs conditions de vie
 
@@ -3369,8 +3385,9 @@ Le facteur de l’âge apparaît également déterminant dans l’appréciation 
 
 Cet engouement des jeunes générations à l’égard de la réduction du temps de travail ne s’est pas démenti avec le temps, puisqu’en 2011, 57 % des 25–34 ans se prononçaient contre l’abrogation des lois relatives aux 35 heures. De l’autre côté de la pyramide des âges, plus de la moitié des personnes âgées de 65 ans et plus s’expriment pour la fin des 35 heures, alors même qu’elles sont sorties du monde du travail et qu’elles ne sont donc plus concernées par les difficultés de conciliation entre vie professionnelle et vie familiale.
 
-<!-- tableau id=p150-t227 pages=150 unite="(en %)" -->
-L’APPROBATION DE L’ABROGATION DES 35 HEURES(*)
+<!-- tableau id=p150-t227 pages=150 -->
+- **Titre** : L’APPROBATION DE L’ABROGATION DES 35 HEURES(*)
+- **Unité** : (en %)
 
 |  | Total favorable | Tout à fait favorable | Plutôt favorable | Total opposé | Plutôt opposé | Tout à fait opposé | Ne se prononcent pas |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3410,8 +3427,9 @@ La mise en place des 35 heures n’a pas non plus été accueillie de manière h
 
 AMÉLIORATION DE LA VIE QUOTIDIENNE SELON LE SEXE ET LA CATÉGORIE
 
-<!-- tableau id=p152-t132 pages=152 unite="(en pourcentage)" -->
-SOCIOPROFESSIONNELLE
+<!-- tableau id=p152-t132 pages=152 -->
+- **Titre** : SOCIOPROFESSIONNELLE
+- **Unité** : (en pourcentage)
 
 | Sexe | Catégorie socioprofessionnelle | Vie quotidienne › Amélioration | Vie quotidienne › Dégradation | Vie quotidienne › Sans changement |
 | --- | --- | --- | --- | --- |
@@ -3426,9 +3444,9 @@ SOCIOPROFESSIONNELLE
 | › | Non qualifié | 40,2 | 20,4 | 39,5 |
 | › | Ensemble | 61,0 | 13,0 | 26,0 |
 | Ensemble |  | 59,2 | 12,8 | 28,0 |
-<!-- /tableau -->
 
-Lecture : 64,9% des cadres de sexe masculin ont constaté une amélioration de leur vie quotidienne depuis la mise en œuvre
+- **Lecture** : 64,9% des cadres de sexe masculin ont constaté une amélioration de leur vie quotidienne depuis la mise en œuvre
+<!-- /tableau -->
 
 de la RTT. Source : RTT et Modes de vie, DARES.
 
@@ -3459,7 +3477,7 @@ En conséquence, les cadres et les professions intermédiaires ont pris en moyen
 <!-- entete-page: — 154 — -->
 
 <!-- tableau id=p154-t087 pages=154 -->
-LES CONGÉS DES SALARIÉS EN 2010 SELON LES CATÉGORIES SOCIOPROFESSIONNELLES
+- **Titre** : LES CONGÉS DES SALARIÉS EN 2010 SELON LES CATÉGORIES SOCIOPROFESSIONNELLES
 
 |  | Nombre de jours | Nombre de semaines (1) |
 | --- | --- | --- |
@@ -3467,9 +3485,9 @@ LES CONGÉS DES SALARIÉS EN 2010 SELON LES CATÉGORIES SOCIOPROFESSIONNELLES
 | Professions intermédiaires | 41 | 6,8 |
 | Employés | 35 | 5,8 |
 | Ouvriers | 32 | 5,3 |
-<!-- /tableau -->
 
-Champ : salariés ayant au moins un an d’ancienneté dans leur emploi principal. Hors personnels enseignants du secteur de
+- **Champ** : salariés ayant au moins un an d’ancienneté dans leur emploi principal. Hors personnels enseignants du secteur de
+<!-- /tableau -->
 
 l’éducation et militaires. Source : INSEE, Enquête Emploi 2010.
 
@@ -3552,8 +3570,9 @@ Cette intensification était un phénomène attendu car des gains de productivit
 <!-- p. 159 -->
 <!-- entete-page: — 159 — -->
 
-<!-- tableau id=p159-t120 pages=159 unite="(en pourcentage)" -->
-TRANSFORMATION DES CONDITIONS DE TRAVAIL
+<!-- tableau id=p159-t120 pages=159 -->
+- **Titre** : TRANSFORMATION DES CONDITIONS DE TRAVAIL
+- **Unité** : (en pourcentage)
 
 |  | Pourcentage de salariés concernés | Évolution des conditions de travail › Amélioration | Évolution des conditions de travail › Sans changement | Évolution des conditions de travail › Dégradation |
 | --- | --- | --- | --- | --- |
@@ -3569,9 +3588,9 @@ TRANSFORMATION DES CONDITIONS DE TRAVAIL
 | A plus d’autonomie dans son travail | 15,8 | 39,8 | 33,2 | 27,0 |
 | Le bilan est plus positif lorsque la RTT est associée à un accroissement des effectifs |  |  |  |  |
 | Effectifs en hausse dans l’unité de travail | 50,4 | 33,0 | 43,4 | 23,6 |
-<!-- /tableau -->
 
-Source : RTT et Modes de vie, DARES
+- **Source** : RTT et Modes de vie, DARES
+<!-- /tableau -->
 
 Mme Dominique Méda a souligné qu’il était donc essentiel de bien comprendre dans quels cas il y avait eu intensification et dans quels cas celle-ci avait conduit ou non à un sentiment de dégradation des conditions de travail. (1)
 
@@ -3615,8 +3634,9 @@ L’accroissement de la polyvalence est d’ailleurs le principal changement rel
 <!-- p. 161 -->
 <!-- entete-page: — 161 — -->
 
-<!-- tableau id=p161-t098 pages=161 unite="(en %)" -->
-LES CHANGEMENTS ORGANISATIONNELS LIÉS À LA RTT DÉCLARÉS PAR LES SALARIÉS
+<!-- tableau id=p161-t098 pages=161 -->
+- **Titre** : LES CHANGEMENTS ORGANISATIONNELS LIÉS À LA RTT DÉCLARÉS PAR LES SALARIÉS
+- **Unité** : (en %)
 
 |  |  |
 | --- | --- |
@@ -3630,9 +3650,9 @@ LES CHANGEMENTS ORGANISATIONNELS LIÉS À LA RTT DÉCLARÉS PAR LES SALARIÉS
 | Abandon de certaines tâches ou fonctions | 20 |
 | Externalisation de certaines tâches ou fonctions | 19 |
 | Réunions plus courtes | 13 |
-<!-- /tableau -->
 
-Source : Enquête « RTT et Modes de vie », DARES, 2001.
+- **Source** : Enquête « RTT et Modes de vie », DARES, 2001.
+<!-- /tableau -->
 
 # b. La « chasse aux heures improductives »
 
@@ -4802,7 +4822,7 @@ Dans la période 1997-2002, la croissance française a été supérieure d’un 
 Si le cycle économique en France est très largement corrélé à celui de l’ensemble de la zone Euro, la croissance moyenne au cours d’un cycle est – comme dans tous les grands pays – largement liée à la dynamique de sa demande interne. De ce point de vue, les créations d’emploi jouent un rôle majeur car ce sont ces créations, plus que l’évolution des revenus individuels, qui déterminent la croissance du revenu national global. Si la croissance contribue à la création d’emplois, la réciproque est tout aussi vraie : la création d’emplois génère la croissance par le revenu et par la confiance qu’elle engendre. De ce point de vue les 35 heures ont  contribué.
 
 <!-- tableau id=p239-t250 pages=239 -->
-Emploi et croissance sous différents gouvernements (Augmentation  annuelle moyenne en  % pour la croissance en milliers pour l’emploi)
+- **Titre** : Emploi et croissance sous différents gouvernements (Augmentation  annuelle moyenne en  % pour la croissance en milliers pour l’emploi)
 
 | Emploi (milliers) | Balladur- Juppé 3T 1993-2T 1997 + 80 | Jospin 3T 19997-2T 2002 + 400 | Chirac 3T 2002-2T 2007 |
 | --- | --- | --- | --- |
@@ -4810,9 +4830,9 @@ Emploi et croissance sous différents gouvernements (Augmentation  annuelle moye
 | › Croissance France | 1,8 % | 2,8 % | 1,8 % |
 | › Croissance Zone Euro | 2,2 % | 2,5 % | 2,2 % |
 | › Croissance Monde | 3,7 % | 3,4 % | 4,5 % |
-<!-- /tableau -->
 
-Sources : France : INSEE ; Zone Euro : Eurostat ; Monde : FMI
+- **Source** : France : INSEE ; Zone Euro : Eurostat ; Monde : FMI
+<!-- /tableau -->
 
 Le tableau montre aussi que la croissance française est devenue durablement plus créatrice d’emploi puisqu’avec le même rythme de croissance (1,8 %), les créations d’emplois dans le  second quinquennat de Jacques Chirac ont été bien supérieures à ce qu’elles ont été dans les années Balladur-Juppé.  On peut y voir, comme le suggère le rapport, l’effet de la flexibilité qui a été négociée en contrepartie des lois Aubry.
 

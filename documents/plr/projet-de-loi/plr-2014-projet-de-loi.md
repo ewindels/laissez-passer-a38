@@ -226,10 +226,8 @@ PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉ
 
 EXPOSÉ GÉNÉRAL DES MOTIFS
 
-##### Les facteurs expliquant la diminution du déficit structurel et du déficit nominal en 2014 (en % du PIB)
-
 <!-- tableau id=p011-t126 pages=11 -->
-Les facteurs expliquant la diminution du déficit structurel et du déficit nominal en 2014 (en % du PIB)
+- **Titre** : Les facteurs expliquant la diminution du déficit structurel et du déficit nominal en 2014 (en % du PIB)
 
 |  | Solde structurel1 | Solde nominal2 |
 | --- | --- | --- |
@@ -279,7 +277,7 @@ EXPOSÉ GÉNÉRAL DES MOTIFS Les dépenses dans le champ de la norme « zéro va
 | \+ Dépenses exceptionnelles | 10,1 | 0,0 | 10,1 | 14,3 |
 | Dépenses nettes du budget général hors fonds de concours | 296,9 | 0,1 | 297,0 | 299,2 |
 
-* hors dépenses exceptionnelles (en 2014 : dotation au Mécanisme européen de stabilité pour 3,3 milliards €  et crédits du 2e programme d'investissement d'avenir pour 11 milliards € sur le budget général et 1 milliard € sur le CCF "Prêts et avances à des particuliers")
+- **Note** : * hors dépenses exceptionnelles (en 2014 : dotation au Mécanisme européen de stabilité pour 3,3 milliards € et crédits du 2e programme d'investissement d'avenir pour 11 milliards € sur le budget général et 1 milliard € sur le CCF "Prêts et avances à des particuliers")
 <!-- /tableau -->
 
 La charge de la dette est en diminution de 1,7 milliard € par rapport à l’exécution 2013, témoignant notamment de la baisse du coût d’emprunt de la France.
@@ -473,8 +471,9 @@ PRINCIPAUX ENGAGEMENTS HORS BILAN 2014
 
 #### 4. ÉLEMENTS DE SYNTHÈSE SUR LES FINANCES PUBLIQUES
 
-<!-- tableau id=p019-t148 pages=19 unite="(En milliards €)" -->
-LA COUVERTURE DES DÉPENSES PAR LES RECETTES (1)
+<!-- tableau id=p019-t148 pages=19 -->
+- **Titre** : LA COUVERTURE DES DÉPENSES PAR LES RECETTES (1)
+- **Unité** : (En milliards €)
 
 |  | 2010 | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -487,16 +486,18 @@ LA COUVERTURE DES DÉPENSES PAR LES RECETTES (1)
 
 (2) Hors remboursements et dégrèvements d’impôts et y compris fonds de concours
 
-<!-- tableau id=p019-t301 pages=19 unite="(En milliards €)" -->
-L’ÉVOLUTION DU SOLDE DES LOIS DE RÈGLEMENT (HORS FMI)
+<!-- tableau id=p019-t301 pages=19 -->
+- **Titre** : L’ÉVOLUTION DU SOLDE DES LOIS DE RÈGLEMENT (HORS FMI)
+- **Unité** : (En milliards €)
 
 | Solde d'exécution des lois de finances | 2010 | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- |
 |  | - 148,8 | - 90,7 | - 87,2 | - 74,9 | - 85,6 |
 <!-- /tableau -->
 
-<!-- tableau id=p019-t395 pages=19 unite="(En milliards €)" -->
-L’ÉVOLUTION DU RÉSULTAT PATRIMONIAL (1)
+<!-- tableau id=p019-t395 pages=19 -->
+- **Titre** : L’ÉVOLUTION DU RÉSULTAT PATRIMONIAL (1)
+- **Unité** : (En milliards €)
 
 | Résultat patrimonial | 2010 | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -516,9 +517,9 @@ L’ÉVOLUTION DU DÉFICIT DES AMINISTRATIONS PUBLIQUES
 | --- | --- | --- | --- | --- | --- |
 | Déficit des administrations publiques | 135,7 | 105,0 | 100,4 | 86,4 | 84,8 |
 | Déficit public en pourcentage du PIB total | 7,0 | 5,1 | 4,8 | 4,1 | 4,0 |
-<!-- /tableau -->
 
-Source : Insee, notification du 31 mars 2015 mise à jour des changements de périmètre intégrés le 13 mai 2015 ; selon les principes du système européen des comptes 2010.
+- **Source** : Insee, notification du 31 mars 2015 mise à jour des changements de périmètre intégrés le 13 mai 2015 ; selon les principes du système européen des comptes 2010.
+<!-- /tableau -->
 
 L’ÉVOLUTION DE LA DETTE (1) DES AMINISTRATIONS PUBLIQUES
 
@@ -568,8 +569,9 @@ Par rapport à la première loi de finances rectificative, cette nouvelle évalu
 <!-- p. 21 -->
 <!-- entete-page: PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 EXPOSÉ GÉNÉRAL DES MOTIFS 21 -->
 
-<!-- tableau id=p021-t130 pages=21 unite="(En millions €)" -->
-Au total, les prévisions de recettes rectifiées au 31 décembre 2014 ont évolué comme suit :
+<!-- tableau id=p021-t130 pages=21 -->
+- **Titre** : Au total, les prévisions de recettes rectifiées au 31 décembre 2014 ont évolué comme suit :
+- **Unité** : (En millions €)
 
 | Désignation des recettes | Loi de finances initiale n° 2013-1278 du 29 décembre 2013 | Loi de finances rectificative n° 2014-891 du 8 août 2014 | Loi de finances rectificative n° 2014-1655 du 29 décembre 2014 | Total des prévisions au 31 décembre 2014 |
 | --- | --- | --- | --- | --- |
@@ -606,10 +608,9 @@ Au total, les prévisions de recettes rectifiées au 31 décembre 2014 ont évol
 <!-- p. 22 -->
 <!-- entete-page: 22 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
-##### 2- ÉVOLUTION DES CREDITS
-
-<!-- tableau id=p022-t104 pages=22 unite="(En millions €)" -->
-2- ÉVOLUTION DES CREDITS
+<!-- tableau id=p022-t104 pages=22 -->
+- **Titre** : 2- ÉVOLUTION DES CREDITS
+- **Unité** : (En millions €)
 
 |  | Loi de finances initiale n° 2013-1278 du 29 décembre 2013 | Loi de finances rectificative n° 2014-891 du 8 août 2014 › Ouvertures | Loi de finances rectificative n° 2014-891 du 8 août 2014 › Annulations | Loi de finances rectificative n° 2014-891 du 8 août 2014 › Total net | Loi de finances rectificative n° 2014-1655 du 29 décembre 2014 › Ouvertures | Loi de finances rectificative n° 2014-1655 du 29 décembre 2014 › Annulations | Loi de finances rectificative n° 2014-1655 du 29 décembre 2014 › Total net | Total des prévisions pour 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -679,10 +680,9 @@ Les annulations de crédits de même montant ont gagé ces ouvertures, concernan
 <!-- p. 24 -->
 <!-- entete-page: 24 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
-##### 3- ÉVOLUTION DES SOLDES
-
-<!-- tableau id=p024-t134 pages=24 unite="(En millions €)" -->
-3- ÉVOLUTION DES SOLDES
+<!-- tableau id=p024-t134 pages=24 -->
+- **Titre** : 3- ÉVOLUTION DES SOLDES
+- **Unité** : (En millions €)
 
 |  | Loi de finances initiale n° 2013-1278 du 29 décembre 2013 | Loi de finances rectificative n° 2014-891 du 8 août 2014 | Loi de finances rectificative n° 2014-1655 du 29 décembre 2014 | Total des prévisions au 31 décembre 2014 |
 | --- | --- | --- | --- | --- |
@@ -730,10 +730,8 @@ Le projet de loi de règlement comporte diverses mesures d’ouvertures et d’a
 <!-- p. 26 -->
 <!-- entete-page: 26 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
-##### MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE ET
-
 <!-- tableau id=p026-t134 pages=26 -->
-MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE ET
+- **Titre** : MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE ET
 
 |  | Prévisions des lois de finances initiale et rectificatives | Reports de la gestion précédente | Virements › Ouvertures | Virements › Annulations | Transferts › Ouvertures | Transferts › Annulations |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -770,8 +768,9 @@ MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE ET
 <!-- p. 27 -->
 <!-- entete-page: PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 EXPOSÉ GÉNÉRAL DES MOTIFS 27 -->
 
-<!-- tableau id=p027-t138 pages=27 unite="(En millions €)" -->
-RECTIFICATIVES PAR LES MESURES RÉGLEMENTAIRES ET LA LOI DE RÈGLEMENT
+<!-- tableau id=p027-t138 pages=27 -->
+- **Titre** : RECTIFICATIVES PAR LES MESURES RÉGLEMENTAIRES ET LA LOI DE RÈGLEMENT
+- **Unité** : (En millions €)
 
 | Répartitions › Ouvertures | Répartitions › Annulations | Fonds de concours | Modifications de crédits liées à des plus-values de recettes | Autres modifications réglementaires | Crédits ouverts | Reports à la gestion suivante | Situation avant l'intervention du projet de loi de règlement | Projet de loi de règlement › Consommation | Projet de loi de règlement › Ajustements de crédits |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -800,10 +799,8 @@ RECTIFICATIVES PAR LES MESURES RÉGLEMENTAIRES ET LA LOI DE RÈGLEMENT
 
 L’exercice 2014 s’achève sur un déficit budgétaire de - 85,6 milliards € contre - 74,9 milliards € à fin décembre 2013, hors opérations avec le FMI (en incluant les opérations avec le FMI, le solde budgétaire s'élève à - 86,445 milliards €). Hors dépenses du nouveau programme d’investissements d’avenir (PIA), le solde s’établit à - 73,6 milliards €, en amélioration de 1,3 milliard € par rapport à 2013. Ce déficit s’est également amélioré de 3,4 milliards € par rapport à la prévision de la deuxième loi de finances rectificative pour 2014 (- 89,0 milliards €). Cette amélioration a été notamment permise par une diminution de 10 milliards € des dépenses de l’État hors PIA. Le solde budgétaire de - 85,6 milliards € correspond à un solde de - 74,7 milliards € au sens de la comptabilité nationale du fait du traitement différent de certaines opérations dans les deux comptabilités :
 
-###### Passage du solde budgétaire au solde de l’État en comptabilité nationale, en milliards € :
-
 <!-- tableau id=p028-t324 pages=28 -->
-Passage du solde budgétaire au solde de l’État en comptabilité nationale, en milliards € :
+- **Titre** : Passage du solde budgétaire au solde de l’État en comptabilité nationale, en milliards € :
 
 |  |  |
 | --- | --- |
@@ -831,10 +828,8 @@ Pour leur part, les fonds de concours (3,7 milliards €) augmentent de 4,8 % pa
 <!-- p. 29 -->
 <!-- entete-page: PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 EXPOSÉ GÉNÉRAL DES MOTIFS 29 -->
 
-##### 1.2 Les recettes fiscales, nettes des R&D, s'établissent à 274,3 milliards € contre 284,0 milliards € en 2013 (- 3,4 %).
-
 <!-- tableau id=p029-t146 pages=29 -->
-1.2 Les recettes fiscales, nettes des R&D, s'établissent à 274,3 milliards € contre 284,0 milliards € en 2013 (- 3,4 %).
+- **Titre** : 1.2 Les recettes fiscales, nettes des R&D, s'établissent à 274,3 milliards € contre 284,0 milliards € en 2013 (- 3,4 %).
 
 |  | Total des prévisions au | Exécution au 31 décembre | Exécution au 31 décembre | Variations en % | Variations en % |
 | --- | --- | --- | --- | --- | --- |
@@ -1076,10 +1071,8 @@ En 2014, le budget de l’État compte deux budgets annexes : « Contrôle et ex
 <!-- p. 35 -->
 <!-- entete-page: PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 EXPOSÉ GÉNÉRAL DES MOTIFS 35 -->
 
-##### E - LES EFFECTIFS
-
 <!-- tableau id=p035-t123 pages=35 -->
-E - LES EFFECTIFS
+- **Titre** : E - LES EFFECTIFS
 
 | Ministères | Transferts en gestion 2013 (ETPT) (viii) | Consommation des emplois 2013 (ETPT) (i) | Plafond d'autorisation d'emplois 2014 (LFI + LFR) (ETPT) (ii) | Transferts en gestion 2014 (ETPT) (iii) | Consommation des emplois 2014 (ETPT) (iv) | Ecarts au plafond d'emplois 2014 (v) = (iv)- (iii) - (ii) | Variation des emplois 2014/2013 (vi) = (iv) - (i) | Effet des mesures de périmètre, des transferts et des corrections techniques (ETPT) (vii) | Mesures de transfert | Mesures de périmètre | Corrections techniques | Impact des schémas d'emploi en 2014 en ETPT (ix) = [(iv)- (iii)] - [(i) - (viii)] - (vii) | EAP du schéma d’emplois 2013 sur 2014 en ETPT | Impact du schéma d’emplois 2014 sur 2014 en ETPT | Schémas d'emplois réalisés en 2013 (ETP) | Schémas d'emplois prévus en LFI 2014 (ETP) | Schémas d'emplois réalisés en 2014 (ETP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1401,8 +1394,9 @@ Le présent projet de loi de règlement du budget et d’approbation des comptes
 
 Le solde structurel et le solde effectif de l’ensemble des administrations publiques résultant de l’exécution de l’année 2014 s’établissent comme suit :
 
-<!-- tableau id=p045-t222 pages=45 unite="(En points de produit intérieur brut - PIB)" -->
-1
+<!-- tableau id=p045-t222 pages=45 -->
+- **Titre** : 1
+- **Unité** : (En points de produit intérieur brut - PIB)
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1412,7 +1406,7 @@ Le solde structurel et le solde effectif de l’ensemble des administrations pub
 | ›› Mesures ponctuelles et temporaires (3) | 0,0 | 0,0 | 0,0 | 0,0* | - 0,1 | \+ 0,1 |
 | › Solde effectif (1) + (2) + (3) | - 4,0 | - 4,4 | 0,4 | - 3,9* | - 3,6 | - 0,3 |
 
-* Estimations Exposé des motifs :
+- **Note** : * Estimations Exposé des motifs :
 <!-- /tableau -->
 
 L’article 8 de la loi organique n° 2012-1403 du 17 décembre 2012 relative à la programmation et à la gouvernance des finances publiques dispose que « la loi de règlement comprend un article liminaire présentant un tableau de synthèse retraçant le solde structurel et le solde effectif de l'ensemble des administrations publiques résultant de l'exécution de l'année à laquelle elle se rapporte. Le cas échéant, l'écart aux soldes prévus par la loi de finances de l'année et par la loi de programmation des finances publiques est indiqué. Il est également indiqué, dans l'exposé des motifs du projet de loi de règlement, si les hypothèses ayant permis le calcul du solde structurel sont les mêmes que celles ayant permis de le calculer pour cette même année dans le cadre de la loi de finances de l'année et dans le cadre de la loi de programmation des finances publiques. »
@@ -1465,8 +1459,9 @@ I – Le résultat budgétaire de l’État en 2014, hors opérations avec le Fo
 
 2
 
-<!-- tableau id=p047-t228 pages=47 unite="(en euros)" -->
-mentionnées dans le tableau ci-après :
+<!-- tableau id=p047-t228 pages=47 -->
+- **Titre** : mentionnées dans le tableau ci-après :
+- **Unité** : (en euros)
 
 |  | Dépenses | Recettes | Soldes |
 | --- | --- | --- | --- |
@@ -1523,7 +1518,7 @@ Les résultats définitifs de l’exécution de la loi de finances de l’année
 Le montant définitif des ressources et des charges de trésorerie ayant concouru à la réalisation de l’équilibre financier de l’année 2014 est arrêté aux sommes présentées dans le tableau de financement ci-après :
 
 <!-- tableau id=p049-t199 pages=49 -->
-1
+- **Titre** : 1
 
 |  | Exécution 2014 (en milliards €) |
 | --- | --- |
@@ -1629,7 +1624,7 @@ Charges nettes
 <!-- entete-page: 52 PROJET DE LOI DE REGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNEE 2014 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p052-t105 pages=52 -->
-Produits régaliens nets
+- **Titre** : Produits régaliens nets
 
 | En millions € | 2014 |
 | --- | --- |
@@ -1649,7 +1644,7 @@ Produits régaliens nets
 <!-- /tableau -->
 
 <!-- tableau id=p052-t363 pages=52 -->
-Solde des opérations de l’exercice
+- **Titre** : Solde des opérations de l’exercice
 
 | En millions € | 2014 |
 | --- | --- |
@@ -1774,7 +1769,7 @@ Le compte général de l’État, défini au 7° de l’arti cle 54 de la loi or
 I. Le montant des autorisations d’engagement consommées sur le budget général au titre de l’année 2014 est arrêté par mission et programme aux sommes mentionnées dans le tableau ci-après. Les autorisations d’engagement ouvertes sont modifiées comme indiqué dans ce tableau.
 
 <!-- tableau id=p055-t191 pages=55 -->
-1
+- **Titre** : 1
 
 | Désignation des missions et des programmes | Autorisations d'engagement consommées (en euros) | Ajustements de la loi de règlement (en euros) › Ouvertures d'autorisations d'engagement complémentaires | Ajustements de la loi de règlement (en euros) › Annulations d'autorisations d'engagement non consommées et non reportées |
 | --- | --- | --- | --- |
@@ -2172,7 +2167,7 @@ La présente loi contient des données relatives aux autorisations d'engagement 
 Le montant des autorisations d’engagement consommées sur les budgets annexes au titre de l’année 2014 est arrêté par mission et programme aux sommes mentionnées dans le tableau ci-après. Les autorisations d’engagement ouvertes sont modifiées comme indiqué dans ce tableau.
 
 <!-- tableau id=p063-t208 pages=63 -->
-1
+- **Titre** : 1
 
 | Désignation des budgets annexes | Autorisations d'engagement consommées (en euros) | Ajustements de la loi de règlement (en euros) › Ouvertures d'autorisations d'engagement complémentaires | Ajustements de la loi de règlement (en euros) › Annulations d'autorisations d'engagement non engagées et non reportées |
 | --- | --- | --- | --- |
@@ -2242,7 +2237,7 @@ Les ouvertures et annulations de crédits complémentaires liées à la fongibil
 I. Le montant des autorisations d’engagement consommées sur les comptes spéciaux dont les opérations se poursuivent en 2015 est arrêté, au 31 décembre 2014, par mission et programme aux sommes mentionnées dans le tableau ci-après. Les autorisations d’engagement ouvertes sont modifiées comme indiqué dans ce tableau.
 
 <!-- tableau id=p065-t224 pages=65 -->
-1
+- **Titre** : 1
 
 | Désignation des comptes spéciaux | Autorisations d'engagement consommées (en euros) | Ajustements de la loi de règlement (en euros) › Ouvertures d'autorisations d'engagement complémentaires | Ajustements de la loi de règlement (en euros) › Annulations d'autorisations d'engagement non consommées et non reportées |
 | --- | --- | --- | --- |
@@ -2336,7 +2331,7 @@ I. Le montant des autorisations d’engagement consommées sur les comptes spéc
 II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 2015 sont arrêtés, au 31 décembre 2014, par mission et programme aux sommes mentionnées dans les tableaux ci-après. Les crédits de paiement ouverts et les découverts autorisés sont modifiés comme indiqué dans ces tableaux.
 
 <!-- tableau id=p067-t113 pages=67 -->
-3
+- **Titre** : 3
 
 | Désignation des comptes spéciaux | Opérations de l'année (en euros) › Dépenses | Opérations de l'année (en euros) › Recettes | Ajustements de la loi de règlement (en euros) › Ouvertures de crédits complémentaires | Ajustements de la loi de règlement (en euros) › Annulations de crédits non consommés et non reportés |
 | --- | --- | --- | --- | --- |
@@ -2453,7 +2448,7 @@ II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 
 III. Les soldes des comptes spéciaux dont les opérations se poursuivent en 2015 sont arrêtés, à la date du 31 décembre 2014, aux sommes ci-après :
 
 <!-- tableau id=p069-t344 pages=69 -->
-5
+- **Titre** : 5
 
 | Désignation des comptes spéciaux › Comptes d'affectation spéciale Aide à l'acquisition de véhicules propres Contrôle de la circulation et du stationnement routiers Développement agricole et rural Financement des aides aux collectivités pour l'électrification rurale Financement national du développement et de la modernisation de l'apprentissage Gestion du patrimoine immobilier de l'État Gestion et valorisation des ressources tirées de l'utilisation du spectre hertzien, des systèmes et des infrastructures de télécommunications de l'Etat Participation de la France au désendettement de la Grèce Participations financières de l'État Pensions Services nationaux de transport conventionnés de voyageurs Comptes de concours financiers Accords monétaires internationaux Avances à divers services de l'État ou organismes gérant des services publics Avances à l'audiovisuel public Avances aux collectivités territoriales Prêts à des États étrangers Prêts et avances à des particuliers ou à des organismes privés Comptes de commerce Approvisionnement des armées en produits pétroliers, autres fluides et produits complémentaires Cantine et travail des détenus dans le cadre pénitentiaire Couverture des risques financiers de l'État Exploitations industrielles des ateliers aéronautiques de l'État Gestion de la dette et de la trésorerie de l'État Lancement de certains matériels aéronautiques et de certains matériels d'armement complexes Liquidation d'établissements publics de l'État et liquidations diverses Opérations commerciales des domaines Régie industrielle des établissements pénitentiaires Renouvellement des concessions hydroélectriques Comptes d'opérations monétaires Émission des monnaies métalliques Opérations avec le Fonds monétaire international Pertes et bénéfices de change | Soldes au 31 décembre 2014 (en euros) › Débiteurs › 28 827 084 315,01 2 256 386 334,10 1 756 735 797,93 22 403 034 425,05 2 410 927 757,93 16 665 442,91 13 690 571,90 0,02 2 974 870,99 9 360 159 085,66 9 360 159 085,66 | Soldes au 31 décembre 2014 (en euros) › Créditeurs › 6 274 071 813,09 142 893 422,33 755 525 014,46 50 457 137,03 278 236 071,68 8 546 665,93 695 118 987,17 4 308,89 304 800 000,00 2 368 926 170,41 1 620 709 814,50 48 854 220,69 3 687 470,90 3 687 470,90 3 990 333 435,65 3 085 791,81 47 928 233,20 3 608 462 210,82 108 074 130,75 17 460 873,94 184 217 323,26 21 104 871,87 2 805 655 384,03 2 801 365 150,24 4 290 233,79 |
 | --- | --- | --- |

@@ -254,9 +254,9 @@ D’autres créations sont à noter : 40 000 m² pour le CSTB, 90 000 m² pour l
 | Bâtiments mesurés par une SUB | 92 000 | 49 millions m² | 92 000 | 46,5 millions m² | 93 800 | 45,9 millions m² | 91 900 | 46,2 millions m² | 90 198 | 46,2 millions m² |
 | Terrains mesurés en hectares | 8 000 | 47 000 ha | 8 000 | 49 000 ha | 8 000 | 50 000 ha | 8 000 | 50 615 ha | 8 080 | 49 311 |
 | Total | 100 000 |  | 100 000 |  | 101 000 |  | 99 900 |  | 98 278 |  |
-<!-- /tableau -->
 
-Source : inventaire immobilier de l’État Chorus REFX au 31 décembre de chaque année.
+- **Source** : inventaire immobilier de l’État Chorus REFX au 31 décembre de chaque année.
+<!-- /tableau -->
 
 Pour les terrains : La surface totale de terrains non bâtis (contenance cadastrale des biens propriétés et/ou occupés par l’État, ses opérateurs/établissements publics) s’élève à près de 4,1 millions d’hectares au 31 décembre 2023. L’essentiel est occupé par les établissements publics nationaux, soit 3,8 millions d’hectares (95 %), dont 3,5 millions d’hectares sont des propriétés de l’État. Le parc national de Guyane (1,9 millions ha), l’office national des forêts (1,7 millions ha) et le conservatoire de l’espace littoral et des rivages lacustres (211 000 ha) couvrent la majeure partie de cette superficie. Pour les bâtiments :
 
@@ -268,7 +268,7 @@ Pour les terrains : La surface totale de terrains non bâtis (contenance cadastr
 <!-- /tableau -->
 
 <!-- tableau id=p011-t568 pages=11 -->
-[* Variation 2019-2020 : exclusion des biens atypiques tels que les infrastructures, monuments et mémoriaux…non mesurés en m² SUB (2,4 M m² SUB concernés).]
+- **Titre** : [* Variation 2019-2020 : exclusion des biens atypiques tels que les infrastructures, monuments et mémoriaux…non mesurés en m² SUB (2,4 M m² SUB concernés).]
 
 | superficie des bâtiments inventoriés, occupés par l’état | 31-déc21 | 31-déc-22 | 31-déc 23 |
 | --- | --- | --- | --- |
@@ -339,9 +339,9 @@ Ces chiffres doivent être analysés avec le périmètre global intéressant l�
 | Multi-occupation | 2 591 954 | 104 162 | 2 696 116 | 2 836 075 | 124 185 | 2 960 260 |
 | Biens remis au Domaine | 196 494 |  | 196 494 | 206 179 |  | 206 179 |
 | Total en m² bâtis SUB | 18 027 239 | 4 330 059 | 22 357 298 | 18 080 996 | 4 323 011 | 22 404 007 |
-<!-- /tableau -->
 
-Source : inventaire immobilier de l’État Chorus REFX au 31 décembre de chaque année (hors biens domaniaux occupés par des tiers hors État et opérateurs).
+- **Source** : inventaire immobilier de l’État Chorus REFX au 31 décembre de chaque année (hors biens domaniaux occupés par des tiers hors État et opérateurs).
+<!-- /tableau -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Annexe au projet de loi de finances : Document de politique transversale -->
@@ -367,9 +367,9 @@ La valeur comptable du patrimoine immobilier contrôlé par l’État est de 73,
 | Valeur comptabl e du patrimoin e contrôlé | 31-déc12 | 31-déc13 | 31-déc14 | 31-déc15 | 31-déc16 | 31-déc17 | 31-déc18 | 31-déc19 | 31-déc20 | 31-déc21 | 31-déc-22 | 31-déc-23 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | En M€ | 59 064 | 58 568 | 58 425 | 60 910 | 59 988 | 63 124 | 65 213 | 65 716 | 68 214 | 70 330 | 73 327 | 74 985 |
-<!-- /tableau -->
 
-Source : inventaire immobilier de l’État Chorus REFX au 31 décembre de chaque année. Depuis 2016, l’évolution à la hausse de la valeur du parc contrôlé par l’État se concentre essentiellement sur les ministères de la justice, de la transition écologique et de l’intérieur. Au cours de l’année 2018, ont été mis en service : la direction régionale de la police judiciaire de la préfecture de police de Paris (pour 162,5 M€), les établissements pénitentiaires de la santé à Paris (211 M€), d’Aix-Luynes 2 à Aix-en-Provence (120 M€) et des Baumettes 2 à Marseille (117 M€).
+- **Source** : inventaire immobilier de l’État Chorus REFX au 31 décembre de chaque année. Depuis 2016, l’évolution à la hausse de la valeur du parc contrôlé par l’État se concentre essentiellement sur les ministères de la justice, de la transition écologique et de l’intérieur. Au cours de l’année 2018, ont été mis en service : la direction régionale de la police judiciaire de la préfecture de police de Paris (pour 162,5 M€), les établissements pénitentiaires de la santé à Paris (211 M€), d’Aix-Luynes 2 à Aix-en-Provence (120 M€) et des Baumettes 2 à Marseille (117 M€).
+<!-- /tableau -->
 
 En 2020, l’évolution à la hausse de la valeur du parc contrôlé par l’État s’explique par plusieurs facteurs. En premier lieu, la valeur du bilan a augmenté d’environ 1 milliard d’euros en 2020 par la réévaluation des bureaux et logements en valeur vénale. Ensuite, l’année 2020 a été l’aboutissement de travaux de fiabilisation engagés par la DIE pour rattacher à l’inventaire immobilier de l’État des travaux immobilisés figurant dans le compte général de l’État, mais sans figurer dans l’inventaire (1,7 Md€). Le complément est lié à des entrées de biens (acquisitions, remises de biens au Domaine par les établissements publics…) et des sorties (cessions, mises à disposition de biens au profit d’établissements publics nationaux…). Notons à ce titre l’acquisition de deux fonciers en Seine-Saint-Denis de 113 M€ (site Amaury/Bacardi à Saint-Ouen) et de 25 M€ (campus Grand Paris Nord à Saint-Ouen) qui ont augmenté d’autant la valeur du bilan. Il convient de noter que la réévaluation des bureaux et des logements en valeur vénale concerne essentiellement l’Île-de-France comme le site de la « Grande Arche » à Paris (+80 M€), les bureaux du ministère de l’Europe et des affaires étrangères à Paris-Convention (+52 M€), la caserne de gendarmerie Schomberg à Paris (+35 M€), le site du Grand Balard à Paris (ministère des armées : +27 M€). La fiabilisation de la valeur des biens à l’étranger a conduit à une réévaluation de neuf sites conduisant à une hausse de 142 M€ (site de l’ambassade à Tokyo +94 M€, campus diplomatique à Pékin +26 M€, institut français à Londres +17 M€). En 2021, l’évolution de la valeur des biens contrôlés par l’État se décompose principalement en :
 
@@ -407,7 +407,7 @@ Le plan ambition logement du ministère des armées en 2023 repose sur la conces
 Les méthodes comptables d’évaluation demeurent hétérogènes conformément au recueil des normes comptables de l’État. Jusqu’au 31 décembre 2017, les biens contrôlés par l’État étaient valorisés au bilan à la valeur vénale pour la majorité d’entre eux. Désormais, seuls les bâtiments de bureaux et de logements restent évalués en valeur vénale, les autres biens étant désormais valorisés majoritairement au coût (amorti pour le bâti). Aussi, la réévaluation en valeur vénale dont il est fait état supra concerne-t-elle le segment limité du parc immobilier que représentent les bureaux et les logements. Le conseil de normalisation des comptes publics (CNoCP) a depuis poursuivi ses travaux d’homogénéisation des normes comptables d’évaluation des biens immobiliers de l’État, avec l’établissement d’une nouvelle norme conduisant à évaluer au coût les bâtiments de bureaux et de logements.
 
 <!-- tableau id=p016-t373 pages=16 -->
-Cette valeur nette comptable (VNC) du parc immobilier contrôlé par l’État se ventile ainsi par ministère :
+- **Titre** : Cette valeur nette comptable (VNC) du parc immobilier contrôlé par l’État se ventile ainsi par ministère :
 
 |  | Valeur nette comptable (en M€) | Valeur nette comptable (en M€) | Valeur nette comptable (en M€) | Valeur nette comptable (en M€) | Valeur nette comptable (en M€) | Valeur nette comptable (en M€) | Valeur nette comptable (en M€) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -428,9 +428,9 @@ Cette valeur nette comptable (VNC) du parc immobilier contrôlé par l’État s
 | Multi-occupation |  |  |  |  |  |  | 4 554 |
 | Tiers |  |  |  |  |  |  | 486 |
 | Total | 63 124 | 65 213 | 65 716 | 68 214 | 70 330 | 73 327 | 73 727 |
-<!-- /tableau -->
 
-Source : inventaire immobilier de l’État REFX au 31 décembre de chaque année.
+- **Source** : inventaire immobilier de l’État REFX au 31 décembre de chaque année.
+<!-- /tableau -->
 
 À compter de 2023, la présentation du tableau fait apparaître de nouvelles occupations : biens remis au Domaine, multi-occupation, tiers. La principale évolution consiste à répartir la valeur à la maille des gestionnaires présents sur les bâtiments et terrains dans l’inventaire immobilier, selon les mêmes principes que la répartition de la surface utile brute (SUB). Cette nouvelle méthode permet notamment d’adopter une présentation similaire de la répartition par ministère.
 
@@ -464,7 +464,7 @@ Source : inventaire immobilier de l’État REFX au 31 décembre de chaque anné
 Superficie des terrains occupés par les principaux opérateurs et/ou établissements publics nationaux en hectare
 
 <!-- tableau id=p017-t477 pages=17 -->
-(contenance cadastrale terrain)
+- **Titre** : (contenance cadastrale terrain)
 
 | Opérateurs › Parc national de Guyane › Office national des forêts | 2019 › 1,9 millions › 1,7 millions | 2020 › 1,9 millions › 1,7 millions | 2021 › 1,9 millions › 1,7 millions | 2022 › 1,9 millions › 1,7 millions | 2023 › 1,9 millions › 1,7 millions |
 | --- | --- | --- | --- | --- | --- |
@@ -494,7 +494,7 @@ Au 31 décembre 2023, 438 organismes sont opérateurs de l’État, conformémen
 Le montant total de valorisation comptable des biens au bilan des opérateurs et/ou établissements publics nationaux est supérieur à celui de l’État. À la différence de l’État pour lequel les biens et logements sont évalués en valeur vénale, l’évaluation des biens de ces organismes repose sur le principe du coût. Parmi les actifs immobiliers les plus importants, on peut relever la Société des grands projets (16,7 Md€), l’office national des forêts (10 Md€), les voies navigables de France (8,1 Md€), l’université Sorbonne (2,2 Md€), l’université Paris Cité (1,5 Md€), la bibliothèque nationale de France (1,5 Md€), le centre national de la recherche scientifique (1,4 Md€), le conservatoire de l’espace littoral et des rivages lacustres (1,3 Md€), l’agence pour l’enseignement français à l’étranger (1,2 Md€), l’université Paris Saclay (1,2 Md€) ainsi que l’université d’Aix-Marseille (1,1 Md€).
 
 <!-- tableau id=p018-t347 pages=18 -->
-Universités En 2023, les universités occupent 12 361 737 m² SUB dont 449 233 m² SUB en multi-occupation. La propriété de ce patrimoine se répartit comme suit (en SUB) :
+- **Titre** : Universités En 2023, les universités occupent 12 361 737 m² SUB dont 449 233 m² SUB en multi-occupation. La propriété de ce patrimoine se répartit comme suit (en SUB) :
 
 | Propriété du parc immobilier occupé par les universités (m² SUB) | État | Collectivités territoriales | Universités | Tiers |
 | --- | --- | --- | --- | --- |
@@ -527,10 +527,8 @@ La connaissance du parc progresse à chaque campagne, même si elle reste nature
 
 - 31 sur 40 pour les données de cohérence (ratio SUB/poste de travail, ratios énergétiques, d’occupation). La progression de la valeur de cet indice est un objectif régulièrement rappelé aux gestionnaires. La complétude des données du RT (et de l’OSFi) fait également partie des critères de conditionnalité définis par l’instruction du ministre des comptes publics du 15 juin 2023, pour l’octroi des financements interministériels immobiliers. La DIE met à leur disposition des possibilités de mise à jour par lots, notamment pour les opérateurs disposant d’un système d’information immobilier susceptible de produire des fichiers de mise à jour intégrables directement dans le système d’information de l’immobilier de l’État. Par ailleurs, le déploiement du système d’information destiné à recenser les diagnostics relatifs à l’amiantage (DTA-Thèque) permettra d’améliorer significativement l’exhaustivité et la qualité des données sur cette thématique.
 
-#### Dépenses immobilières de l’État
-
 <!-- tableau id=p019-t592 pages=19 -->
-Dépenses immobilières de l’État
+- **Titre** : Dépenses immobilières de l’État
 
 | Décaissements (en M€) | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -554,7 +552,7 @@ Dépenses immobilières de l’État
 #### Effort d’investissement immobilier de l’État
 
 <!-- tableau id=p020-t140 pages=20 -->
-Entre 2014 et 2023, les dépenses immobilières d’investissement des programmes de l’État évoluent ainsi :
+- **Titre** : Entre 2014 et 2023, les dépenses immobilières d’investissement des programmes de l’État évoluent ainsi :
 
 | Décaissements (en M€) | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -578,10 +576,8 @@ L’effort d’investissement supporté par le compte d’affectation spéciale 
 
 Le CAS immobilier finance une partie réduite des dépenses relevant des objectifs de la politique immobilière de l’État (hors dépenses immobilières de fonctionnement courant et d’entretien courant). La plupart des ministères financent en effet sur leurs programmes supports des dépenses d’investissement immobilier relevant du propriétaire sur le parc domanial qu’ils occupent. Pour autant, le CAS immobilier, à vocation interministérielle, demeure un vecteur non négligeable à disposition de la direction de l’immobilier de l’État et des préfets de région pour orienter et impulser l’action des acteurs conformément à la politique immobilière de l’État. La proportion du financement de l’investissement porté par le CAS immobilier diminue à mesure de la croissance des dépenses globales d’investissement immobilier de l’État, notamment avec les programmes 348 et 362.
 
-#### Acquisitions immobilières de l’État
-
 <!-- tableau id=p020-t634 pages=20 -->
-Acquisitions immobilières de l’État
+- **Titre** : Acquisitions immobilières de l’État
 
 | Acquisitions immobilières de l’État | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -594,7 +590,7 @@ Acquisitions immobilières de l’État
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 21 -->
 
 <!-- tableau id=p021-t127 pages=21-22 -->
-Acquisitions de l’État de plus de 0,5 million d’euros en 2023
+- **Titre** : Acquisitions de l’État de plus de 0,5 million d’euros en 2023
 
 | Département | Ville | Date signature | Ministère | Prix acquisition (M€) |
 | --- | --- | --- | --- | --- |
@@ -679,10 +675,8 @@ En 2023, la répartition des acquisitions par ministère en valeur est la suivan
 
 Le ministère de l’Europe et des affaires étrangères est le ministère pour lequel les montants engagés sont les plus importants suite à l’acquisition du bâtiment Osmose, à Strasbourg.
 
-#### Loyers payés par l’État Montant des loyers payés
-
 <!-- tableau id=p023-t716 pages=23 -->
-Loyers payés par l’État Montant des loyers payés
+- **Titre** : Loyers payés par l’État Montant des loyers payés
 
 | Investissement en M€ (décaissement s) | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -695,20 +689,18 @@ Loyers payés par l’État Montant des loyers payés
 
 Les chiffres ci-dessus intègrent également les annuités de crédit-baux contractés antérieurement à 2018, année au cours de laquelle il a été mis fin à cette modalité de financement des acquisitions immobilières de l’État.
 
-#### Prises à bail
-
 <!-- tableau id=p024-t168 pages=24 -->
-Prises à bail
+- **Titre** : Prises à bail
 
 | Prises à bail (flux) | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- |
 | Nombre | 2 253 | 2 852 | 2 976 | 3 122 | 3917 |
+
+- **Source** : PAB Web. Le nombre de prises à bail est déterminé en prenant en compte les prises à bail initiales, les renouvellements et les avenants.
 <!-- /tableau -->
 
-Source : PAB Web. Le nombre de prises à bail est déterminé en prenant en compte les prises à bail initiales, les renouvellements et les avenants.
-
 <!-- tableau id=p024-t253 pages=24-25 -->
-Prises à bail dont le loyer est supérieur à 1 M € dans la région Île-de-France et à 0,5 M € hors taxe dans les autres régions :
+- **Titre** : Prises à bail dont le loyer est supérieur à 1 M € dans la région Île-de-France et à 0,5 M € hors taxe dans les autres régions :
 
 | Ministère | Date de prise d’effet du bail | Surface louée PAB | Occupant | Loyer annuel actuel HT | Département | Prix au m² |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -752,10 +744,8 @@ Prises à bail dont le loyer est supérieur à 1 M € dans la région Île-de-F
 <!-- p. 25 -->
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 25 -->
 
-#### Source de données : PAB Web – extraction du 4 juin 2024 Emphytéoses et baux à construction dont l’État est titulaire
-
 <!-- tableau id=p025-t225 pages=25 -->
-Source de données : PAB Web – extraction du 4 juin 2024 Emphytéoses et baux à construction dont l’État est titulaire
+- **Titre** : Source de données : PAB Web – extraction du 4 juin 2024 Emphytéoses et baux à construction dont l’État est titulaire
 
 | Emphytéoses et bauxà construction | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -775,7 +765,7 @@ Le bilan du dispositif réalisé en 2019 a confirmé l’intérêt des acteurs c
 #### Axe n° 2 : Céder au meilleur prix les biens devenus inutiles au service public via une dynamisation de la politique de cession et rechercher des modes de valorisation alternatifs à la cession
 
 <!-- tableau id=p025-t687 pages=25 -->
-Nombre et type de biens cédés En 2023, 645 biens ont été cédés pour un prix de vente moyen de 432 922 € (307 110 € en 2022).
+- **Titre** : Nombre et type de biens cédés En 2023, 645 biens ont été cédés pour un prix de vente moyen de 432 922 € (307 110 € en 2022).
 
 | Cessions (flux) | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -827,7 +817,7 @@ Le tableau ci-après présente l’évolution du produit des cessions constatée
 #### Source : outil de suivi des cessions
 
 <!-- tableau id=p028-t168 pages=28 -->
-La répartition des cessions par type de biens (en valeur de cessions) est la suivante :
+- **Titre** : La répartition des cessions par type de biens (en valeur de cessions) est la suivante :
 
 | Nature du bien | 2021 › Nombre de biens cédé | 2021 › Somme des prix de vente (M€) | 2022 › Nombre de biens cédé | 2022 › Somme des prix de vente (M€) | 2023 › Nombre de biens cédé | 2023 › Somme des prix de vente (M€) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -843,7 +833,7 @@ La répartition des cessions par type de biens (en valeur de cessions) est la su
 #### Source : outil de suivi des cessions (OSC)
 
 <!-- tableau id=p028-t361 pages=28 -->
-Les cessions 2023 dont les montants sont supérieurs à 2 M€, hors cession à l’étranger, sont indiquées ci-dessous :
+- **Titre** : Les cessions 2023 dont les montants sont supérieurs à 2 M€, hors cession à l’étranger, sont indiquées ci-dessous :
 
 | Région | Département | Commune | Ministère occupant | Prix de cession (€) |
 | --- | --- | --- | --- | --- |
@@ -874,7 +864,7 @@ La première ligne du tableau ci-dessus concerne la conclusion d’un bail emphy
 #### Source : outil de suivi des cessions
 
 <!-- tableau id=p029-t336 pages=29 -->
-Du 1er janvier 2017 au 31 décembre 2023, la répartition du parc immobilier cédé par l’État par administration occupante (en euros) est la suivante :
+- **Titre** : Du 1er janvier 2017 au 31 décembre 2023, la répartition du parc immobilier cédé par l’État par administration occupante (en euros) est la suivante :
 
 | Administration occupante (€) | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -916,7 +906,7 @@ En 2023, le montant des cessions en Île-de-France représente près de 44 % du 
 <!-- /tableau -->
 
 <!-- tableau id=p030-t590 pages=30 -->
-Source de données : outil de suivi des cessions (OSC) Le tableau ci-dessous présente les quatre cessions de biens à l’étranger :
+- **Titre** : Source de données : outil de suivi des cessions (OSC) Le tableau ci-dessous présente les quatre cessions de biens à l’étranger :
 
 | Pays / ville | Prix de cession 2023 (€) |
 | --- | --- |
@@ -927,10 +917,8 @@ Source de données : outil de suivi des cessions (OSC) Le tableau ci-dessous pr�
 | Total | 22 794 190 |
 <!-- /tableau -->
 
-#### Produits de cessions encaissés
-
 <!-- tableau id=p030-t707 pages=30 -->
-Produits de cessions encaissés
+- **Titre** : Produits de cessions encaissés
 
 | Encaissements des cessions des droits réels immobiliers de l’État | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -979,7 +967,7 @@ Les taux moyens de décote des biens oscillent entre 2014 à 2023 de la manière
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 33 -->
 
 <!-- tableau id=p033-t309 pages=33 -->
-Les montants en millions d’euros de décote des biens sont les suivants entre 2013 et 2024 :
+- **Titre** : Les montants en millions d’euros de décote des biens sont les suivants entre 2013 et 2024 :
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1099,7 +1087,7 @@ En 2023, les redevances encaissées sur le CAS à hauteur de 118,6 M€ sont sup
 Au 31 août 2024, le CAS comptabilise en recettes 78,54 M€ de produits de redevances domaniales. Ce montant est stable par rapport à la même date en 2023 (78,78 M€) pouvant laisser espérer que la tendance 2023 se confirme.
 
 <!-- tableau id=p037-t206 pages=37 -->
-Redevances supérieures à 500 000 € Les redevances domaniales supérieures à 500 000 € comptabilisées sur le CAS immobilier en 2023 sont les suivantes :
+- **Titre** : Redevances supérieures à 500 000 € Les redevances domaniales supérieures à 500 000 € comptabilisées sur le CAS immobilier en 2023 sont les suivantes :
 
 | Montant annuel de la redevance (€) | Département | Adresse du bien | Nature du bien occupé | Nature juridique du titre d’occupation | Occupant | Périodicité |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1118,7 +1106,7 @@ Redevances supérieures à 500 000 € Les redevances domaniales supérieures à
 #### Source : application informatique de suivi des redevances « Figaro »
 
 <!-- tableau id=p037-t641 pages=37 -->
-Répartition des redevances S’agissant des redevances encaissées sur le budget général, leur répartition est la suivante :
+- **Titre** : Répartition des redevances S’agissant des redevances encaissées sur le budget général, leur répartition est la suivante :
 
 | Principales redevances domaniales encaissées (flux) sur le budget général en M€ | 2023 |
 | --- | --- |
@@ -1230,7 +1218,7 @@ Au global, la DIE pilote :
 #### Structures de gouvernance
 
 <!-- tableau id=p041-t206 pages=41 -->
-Le tableau ci-après récapitule la gouvernance au niveau central :
+- **Titre** : Le tableau ci-après récapitule la gouvernance au niveau central :
 
 | Nom | Rôle | Présidence et composition | Texte |
 | --- | --- | --- | --- |
@@ -1267,10 +1255,8 @@ L’accompagnement des services de l’État et de ses établissements et opéra
 
 La principale caractéristique de ces schémas est de partir d’un diagnostic du parc pour construire la stratégie. Il s’agit, d’une part, d’arrêter la stratégie patrimoniale, en définissant le devenir des actifs et en identifiant le « parc cible » par confrontation entre le diagnostic et l’expression des besoins des administrations, et d’autre part, d’établir une stratégie pluriannuelle d’intervention sur le bâti afin de garantir la préservation du parc, sa mise aux normes et son optimisation. Les cadres méthodologiques d’élaboration des SPSI des opérateurs et des SDIR ont été actualisés par la DIE respectivement en 2021 et en 2022, afin de renforcer certaines thématiques d’actualité : performance environnementale du parc et aménagement des espaces de bureau notamment. Ces deux cadres ont également été mis à jour en 2023 pour tenir compte des évolutions issues de la circulaire de la Première ministre du 8 février 2023 relative à la nouvelle doctrine d’occupation des immeubles tertiaires de l’État. Enfin, au cours de cette même année 2023, le cadre méthodologique d’élaboration des SPSI ministériels (anciennement dénommés SPSI « d’administration centrale ») a aussi fait l’objet d’une actualisation, pour intégrer l’ensemble des nouveaux enjeux de l’immobilier de l’État.
 
-#### Schémas pluriannuels de stratégie immobilière ministériels Le tableau ci-dessous présente, pour chaque ministère, l’état d’avancement de son SPSI ministériel au 14/05/2024 :
-
 <!-- tableau id=p043-t500 pages=43 -->
-Schémas pluriannuels de stratégie immobilière ministériels Le tableau ci-dessous présente, pour chaque ministère, l’état d’avancement de son SPSI ministériel au 14/05/2024 :
+- **Titre** : Schémas pluriannuels de stratégie immobilière ministériels Le tableau ci-dessous présente, pour chaque ministère, l’état d’avancement de son SPSI ministériel au 14/05/2024 :
 
 | Ministère | Statut du SPSI ministériel | Observations |
 | --- | --- | --- |
@@ -1393,10 +1379,8 @@ Chaque projet immobilier est l’occasion de rationaliser l’occupation des sur
 <!-- p. 49 -->
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 49 -->
 
-#### Évolution des surfaces de bureaux occupés par les services de l’État
-
 <!-- tableau id=p049-t469 pages=49 -->
-Évolution des surfaces de bureaux occupés par les services de l’État
+- **Titre** : Évolution des surfaces de bureaux occupés par les services de l’État
 
 | Surface utile brute (m²) | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1414,19 +1398,17 @@ Chaque projet immobilier est l’occasion de rationaliser l’occupation des sur
 | Densification des espaces de bureaux (SUB par poste de travail) | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- |
 | m² SUB/poste | 24,57 | 23,37 | 24,54 | 24,76 | 24,91 |
-<!-- /tableau -->
 
-Sources : les informations sont extraites du référentiel technique (RT). Cet outil s’appuie sur les données socles de l’inventaire du parc immobilier de l’État et de ses opérateurs, suivies dans l’inventaire immobilier de l’État. La direction de l’immobilier de l’État exploite ainsi les données de l’inventaire ainsi que celles du RT conjointement pour calculer la moyenne du rendement d’occupation des surfaces (nombre de m² de SUB par poste de travail). La SUB correspond à la surface horizontale disponible et dégagée de toute emprise située à l’intérieur des locaux, de laquelle sont déduits les éléments structuraux (poteaux, murs extérieurs, gaines techniques, circulations verticales), les locaux techniques hors combles et sous-sols (chauffage, ventilation, poste électrique, commutateur téléphonique).
+- **Source** : les informations sont extraites du référentiel technique (RT). Cet outil s’appuie sur les données socles de l’inventaire du parc immobilier de l’État et de ses opérateurs, suivies dans l’inventaire immobilier de l’État. La direction de l’immobilier de l’État exploite ainsi les données de l’inventaire ainsi que celles du RT conjointement pour calculer la moyenne du rendement d’occupation des surfaces (nombre de m² de SUB par poste de travail). La SUB correspond à la surface horizontale disponible et dégagée de toute emprise située à l’intérieur des locaux, de laquelle sont déduits les éléments structuraux (poteaux, murs extérieurs, gaines techniques, circulations verticales), les locaux techniques hors combles et sous-sols (chauffage, ventilation, poste électrique, commutateur téléphonique).
+<!-- /tableau -->
 
 <!-- p. 50 -->
 <!-- entete-page: 50 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le périmètre retenu prend en compte l’occupation des surfaces par les services de l’État (hors établissements publics et opérateurs) en propriété ou en location.
 
-#### Bilan de l’occupation des surfaces occupées par l’État par ministère (en m² SUB par poste de travail)
-
 <!-- tableau id=p050-t207 pages=50 -->
-Bilan de l’occupation des surfaces occupées par l’État par ministère (en m² SUB par poste de travail)
+- **Titre** : Bilan de l’occupation des surfaces occupées par l’État par ministère (en m² SUB par poste de travail)
 
 | Bilan de l’occupation des surfaces occupées par l’État par ministère (en m² de SUB par poste de travail) | 2022 SUB/Postes de travail | 2023 SUB/Postes de travail |
 | --- | --- | --- |
@@ -1442,9 +1424,9 @@ Bilan de l’occupation des surfaces occupées par l’État par ministère (en 
 | Multi-occupants | 26,25 | 26,66 |
 | Services du premier ministre | 27,29 | 26,39 |
 | Affaires sociales - Travail | 23,89 | 22,74 |
-<!-- /tableau -->
 
-Source : OAD fin 2023. Périmètre : bureaux, hors étranger, État + MO, SUB > 0, postes de travail > 0. Indicateur calculé sur 9 684 composants pour 12 241 519,80 m² SUB et 491 382 postes de travail = 24,91 m² SUB/Pdt.
+- **Source** : OAD fin 2023. Périmètre : bureaux, hors étranger, État + MO, SUB > 0, postes de travail > 0. Indicateur calculé sur 9 684 composants pour 12 241 519,80 m² SUB et 491 382 postes de travail = 24,91 m² SUB/Pdt.
+<!-- /tableau -->
 
 #### Conventions d’utilisation
 
@@ -1455,7 +1437,7 @@ L’objectif est de couvrir l’ensemble des biens immobiliers domaniaux utilis�
 #### Déploiement des conventions d’utilisation par ministère
 
 <!-- tableau id=p050-t712 pages=50-51 -->
-Déploiement des conventions d’utilisation par ministère au 31 décembre 2023
+- **Titre** : Déploiement des conventions d’utilisation par ministère au 31 décembre 2023
 
 | Ministère | Surfaces non couvertes par une CDU (antérieurement affectées ou remises aux administrations) | Surfaces couvertes par une CDU (signée et enregistrée dans l’inventaire immobilier) | Total des surfaces | % |
 | --- | --- | --- | --- | --- |
@@ -1522,7 +1504,7 @@ Les biens immeubles et terrains domaniaux inoccupés détenus par l’État et s
 - les biens vacants et sans maître devenus propriété de l’État qui n’ont jamais été mis à disposition d’un occupant.
 
 <!-- tableau id=p053-t440 pages=53 -->
-Au 31 décembre 2023, 3 294 sites comportaient des biens remis au Domaine et/ou des biens vacants et sans maître.
+- **Titre** : Au 31 décembre 2023, 3 294 sites comportaient des biens remis au Domaine et/ou des biens vacants et sans maître.
 
 | Biens remis au Domaine | 31/08/2019 | 31/12/2020 | 31/12/2021 | 31/12/2022 | 31/12/2023 |
 | --- | --- | --- | --- | --- | --- |
@@ -1549,7 +1531,7 @@ Le rapport entre le total de la valeur nette comptable des bureaux remis au Doma
 <!-- entete-page: 54 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p054-t307 pages=54 -->
-Le rapport entre le total des surfaces de bureaux remis au Domaine depuis 36 mois et plus et le total des surfaces de bureaux remis au Domaine à la fin de chaque exercice est le suivant :
+- **Titre** : Le rapport entre le total des surfaces de bureaux remis au Domaine depuis 36 mois et plus et le total des surfaces de bureaux remis au Domaine à la fin de chaque exercice est le suivant :
 
 | Réduction du stock de bureaux remis au Domaine - Surfaces de bureaux remis au Domaine, non réutilisés depuis 36 mois ou plus | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1647,7 +1629,7 @@ Avec 16 TWh consommés par an, les 95,9 millions de m² de surface utile brute d
 | Résilience I | 723 | 122 | 50 |
 | Résilience II | 348 | 200 | 150 |
 
-Source : dossiers de labellisation, indicateurs de performance
+- **Source** : dossiers de labellisation, indicateurs de performance
 <!-- /tableau -->
 
 #### Performance énergétique
@@ -1661,10 +1643,8 @@ Les 27 actions prévues par ce document se sont poursuivies de 2020 à 2023 afin
 
 L’aspect énergétique et la réduction des gaz à effets de serre font partie des indicateurs observés lors des procédures de labellisation tant au niveau national que régional. La démarche de labellisation des projets immobiliers a intégré, dès 2019, des critères environnementaux plus exigeants. Compte tenu des obligations réglementaires en matières de qualité environnementale des prises à bail nouvelles et de constructions neuves sous maîtrise d’ouvrage publique, les critères de performance énergétique et de réduction des émissions de gaz à effet de serre sur l’ensemble du cycle de vie des bâtiments sont évalués chaque fois que possible à travers le prisme du référentiel « énergie positive, réduction carbone » (E+C-). Pour les opérations restructurant des bâtiments existants, il est veillé à l’application du dispositif éco-énergie tertiaire. Les récents cadres méthodologiques des SPSI et des SDIR intègrent un volet renforcé sur la transition énergétique du parc et notamment le dispositif éco-énergie tertiaire, tant au niveau du diagnostic que de la stratégie. De plus, les programmes et mesures portés par la DIE (programme 348, mesure TIGRE, mesure Bâtiments de l’État du plan de relance, mesures Résilience I et II), détaillés ci-dessous, accompagnent financièrement ces ambitions. Au-delà de ces actions d’ores et déjà engagées, la transition énergétique s’inscrit également dans le temps long au travers de la décarbonation du parc immobilier par le retrait des chaudières au fioul, la recherche de solutions alternatives aux combustibles fossiles (raccordement aux réseaux de chaleur, développement d’énergies renouvelables, mise en place de pompes à chaleur...), de l’installation progressive de bornes de recharge pour véhicules électriques, d’ampoules électriques basses consommation… ainsi qu’à tous types de dispositifs innovants. Outre la mobilisation de la fonction immobilière sur les enjeux de la transition énergétique, la sensibilisation des occupants constitue un enjeu majeur et permanent. La performance énergétique d’un bâtiment est évaluée par son niveau de consommation d’énergie (en kWh d’énergie finale qui correspond à la consommation affichée sur la facture). Cette consommation concerne tous les usages (chauffage, refroidissement, éclairage, eau chaude sanitaire, bureautique…). Dans un souci de pilotage de la décarbonation, un suivi en consommation d’énergie finale fossile est également effectué. Enfin, la DIE positionne résolument la densification des surfaces comme un levier majeur d’atteinte des objectifs de sobriété environnementale attendus à l’échelle du parc immobilier de l’État.
 
-#### Évolution de la consommation énergétique (État et opérateurs)
-
 <!-- tableau id=p058-t457 pages=58 -->
-Évolution de la consommation énergétique (État et opérateurs)
+- **Titre** : Évolution de la consommation énergétique (État et opérateurs)
 
 | Évolution de la consommation énergétique (État et opérateurs) | Juillet 2016 | Juillet 2017 | Juillet 2018 | Juillet 2020 | Juillet 2021 | Juillet 2022 | Juillet 2023 | Juillet 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1689,9 +1669,9 @@ On observe la poursuite d’une tendance de la consommation d’énergie à la b
 | Chauffage Climatisation | 45,5 | 44,2 | 48,4 | 72,6 | 75,8 |
 | Autres énergies | 13,5 | 11,8 | 10,2 | 23,1 | 26,9 |
 | TOTAL | 687,0 | 675 | 690,6 | 850,2 | 1 283,4 |
-<!-- /tableau -->
 
-Source : comptabilité générale de l’État. Données exprimées en euros, donc sujettes aux variations des prix de l’énergie. A contrario, la très forte variation des prix de l’énergie sur la période rend complexe l’interprétation de la dépense sur ces postes, du point de vue des variations de la consommation.
+- **Source** : comptabilité générale de l’État. Données exprimées en euros, donc sujettes aux variations des prix de l’énergie. A contrario, la très forte variation des prix de l’énergie sur la période rend complexe l’interprétation de la dépense sur ces postes, du point de vue des variations de la consommation.
+<!-- /tableau -->
 
 L’année 2022 a été marquée par la mise en place du plan sobriété, visant simultanément à la réduction de la consommation énergétique et à l’indépendance énergétique de la France, conduisant à l’octroi de 40 ETP (cf. infra) dédié au management de l’énergie qui ont renforcé, au cours de l’année 2023, le réseau de management de l’énergie au sein de la DIE, des ministères, des préfectures de région. L’année 2024 a été une période de mise en place de l’organisation suite à l’ensemble des recrutements, notamment grâce à l’appui de la DIE. Ce plan a conduit également à initier d’autres dispositifs complémentaires aux appels à projets ciblant les opérations de travaux, qui sont mis en œuvre au cours de l’année 2023-2024 :
 
@@ -1911,7 +1891,7 @@ Le renforcement de la professionnalisation des équipes en charge de l’immobil
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 67 -->
 
 <!-- tableau id=p067-t114 pages=67 -->
-Évaluation par catégorie des emplois et des dépenses de personnel de l’état consacrés à l’immobilier de l’État
+- **Titre** : Évaluation par catégorie des emplois et des dépenses de personnel de l’état consacrés à l’immobilier de l’État
 
 |  | 2015 › ETPT | 2015 › M€ | 2016 › ETPT | 2016 › M€ | 2017 › ETPT | 2017 › M€ | 2018 › ETPT | 2018 › M€ | 2019 › ETPT | 2019 › M€ | 2020 › ETPT | 2020 › M€ | 2021 › ETPT | 2021 › M€ | 2022 › ETPT | 2022 › M€ | 2023 › ETPT | 2023 › M€ | LFI 2024 › ETPT | LFI 2024 › M€ | PLF 2025 › ETPT | PLF 2025 › M€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1919,9 +1899,9 @@ Le renforcement de la professionnalisation des équipes en charge de l’immobil
 | B | 3272 | 191 | 3300 | 191 | 3470 | 169 | 3 594 | 218 | 3 831 | 214 | 3890 | 231 | 4278 | 250 | 4313 | 259 | 4313 | 261 | 4439 | 271 | 4405 | 273 |
 | C | 5758 | 253 | 5787 | 255 | 5554 | 232 | 5 354 | 266 | 5 182 | 245 | 4960 | 252 | 5111 | 254 | 5224 | 261 | 4817 | 248 | 4704 | 246 | 4555 | 240 |
 | Total | 11987 | 680 | 12110 | 686 | 11613 | 595 | 11 904 | 738 | 12 174 | 701 | 11938 | 751 | 13021 | 813 | 13193 | 833 | 13072 | 849 | 13324 | 886 | 13247 | 896 |
-<!-- /tableau -->
 
-Source : enquête réalisée au second semestre 2024 auprès des responsables de programme. Les données ne comprennent pas les réponses qui n’ont pas été communiquées pour le PLF 2025 du ministère de l’intérieur pour le programmes 161.
+- **Source** : enquête réalisée au second semestre 2024 auprès des responsables de programme. Les données ne comprennent pas les réponses qui n’ont pas été communiquées pour le PLF 2025 du ministère de l’intérieur pour le programmes 161.
+<!-- /tableau -->
 
 #### Missions régionales de la politique immobilière de l’État
 
@@ -2011,7 +1991,7 @@ Données en date du 31/12/2023 extraites de l’inventaire immobilier de l’Ét
 Surfaces occupées (services du Premier ministre et ses EPN/opérateurs) : 187 610 m² SUB. En complément, le ministère occupe 28 589 m² SUB à la maille de l’occupation au sein de bâtiments multi-occupés, les EPN/opérateurs 4 330 m² SUB occupation [2]. Absence de données de contenance cadastrale des terrains (surface de terrains non bâtis)
 
 <!-- tableau id=p070-t450 pages=70 -->
-Répartition par typologie de biens en m² SUB :
+- **Titre** : Répartition par typologie de biens en m² SUB :
 
 | Type de biens | m2 SUB |
 | --- | --- |
@@ -2028,7 +2008,7 @@ Répartition par typologie de biens en m² SUB :
 #### Contrôlé (l’État est propriétaire ou assume les droits du propriétaire)
 
 <!-- tableau id=p070-t651 pages=70 -->
-\1. Surfaces occupées par les services (biens propriété de l’État et mises à disposition) : 98 085 m² SUB.
+- **Titre** : 1. Surfaces occupées par les services (biens propriété de l’État et mises à disposition) : 98 085 m² SUB.
 
 | Gestionnaires | Bureau | Local d’activité | Logement | Total (m2 SUB) |
 | --- | --- | --- | --- | --- |
@@ -2043,7 +2023,7 @@ Répartition par typologie de biens en m² SUB :
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 71 -->
 
 <!-- tableau id=p071-t153 pages=71 -->
-\2. Valeur nette comptable (VNC) du parc immobilier contrôlé par l’État (biens propriété de l’État et biens mis à disposition de l’État) : 702 956 650 €.
+- **Titre** : 2. Valeur nette comptable (VNC) du parc immobilier contrôlé par l’État (biens propriété de l’État et biens mis à disposition de l’État) : 702 956 650 €.
 
 | Gestionnaires | Valorisation ou travaux non rattachés à un bien | Bureau | Local d’activité | Logement | Total en euros |
 | --- | --- | --- | --- | --- | --- |
@@ -2054,10 +2034,8 @@ Répartition par typologie de biens en m² SUB :
 | Total en euros | 4 436 308 | 692 672 071 | 5 767 918 | 80 353 | 702 956 650 |
 <!-- /tableau -->
 
-#### Non contrôlé (l’État n’est ni propriétaire, ni n’assume les droits du propriétaire) Surfaces occupées par les services : 61 106 m² SUB
-
 <!-- tableau id=p071-t401 pages=71 -->
-Non contrôlé (l’État n’est ni propriétaire, ni n’assume les droits du propriétaire) Surfaces occupées par les services : 61 106 m² SUB
+- **Titre** : Non contrôlé (l’État n’est ni propriétaire, ni n’assume les droits du propriétaire) Surfaces occupées par les services : 61 106 m² SUB
 
 | Gestionnaires | Bureau | Local d’activité | Logement | Total (m² SUB) |
 | --- | --- | --- | --- | --- |
@@ -2122,10 +2100,8 @@ Le programme 308 est marqué par le déménagement de deux autorités :
 
 Les dépenses présentées ci-dessous concernent l’État stricto sensu, hors EPN/opérateurs.
 
-#### Dépenses immobilières globales de l’État
-
 <!-- tableau id=p073-t572 pages=73 -->
-Dépenses immobilières globales de l’État
+- **Titre** : Dépenses immobilières globales de l’État
 
 | Dépenses (CP en €) | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -2144,10 +2120,8 @@ Dépenses immobilières globales de l’État
 <!-- p. 74 -->
 <!-- entete-page: 74 Annexe au projet de loi de finances : Document de politique transversale -->
 
-#### Dépenses de l’État par programme
-
 <!-- tableau id=p074-t140 pages=74 -->
-Dépenses de l’État par programme
+- **Titre** : Dépenses de l’État par programme
 
 | Dépenses (CP en €) | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -2191,10 +2165,8 @@ Dépenses de l’État par programme
 <!-- p. 75 -->
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 75 -->
 
-#### Investissement immobilier de l’État
-
 <!-- tableau id=p075-t140 pages=75 -->
-Investissement immobilier de l’État
+- **Titre** : Investissement immobilier de l’État
 
 |  | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -2231,7 +2203,7 @@ Parmi eux, certains sites judiciaires majeurs sont gérés entièrement par le m
 <!-- entete-page: 76 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p076-t140 pages=76 -->
-Répartition par typologie de biens en m² SUB au 31/12/2023 :
+- **Titre** : Répartition par typologie de biens en m² SUB au 31/12/2023 :
 
 | Type de biens | m² SUB |
 | --- | --- |
@@ -2256,7 +2228,7 @@ Il s’agit de l’ensemble des biens occupés par les services du ministère de
 \1. Surfaces occupées par les services ministériels (biens propriété de l’État et mises à disposition) au 31/12/2023 : 4 082 987 m2 SUB, selon la modélisation prévue dans l’inventaire immobilier sous Chorus RE-FX.
 
 <!-- tableau id=p076-t538 pages=76-77 -->
-Des sommes par direction gestionnaire principale ont été faites pour mieux identifier le parc en gestion de chaque direction.
+- **Titre** : Des sommes par direction gestionnaire principale ont été faites pour mieux identifier le parc en gestion de chaque direction.
 
 | Gestionnaires | Bâtiment culturel | Bâtiment d’enseignemen t | Bureau | Culte et monument | Infrastructure | Local d’activité | Logement | Total (m² SUB) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2281,10 +2253,8 @@ Des sommes par direction gestionnaire principale ont été faites pour mieux ide
 <!-- p. 77 -->
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 77 -->
 
-#### Terrains non bâtis
-
 <!-- tableau id=p077-t622 pages=77 -->
-Terrains non bâtis
+- **Titre** : Terrains non bâtis
 
 | Gestionnaires | Terrain (m2) |
 | --- | --- |
@@ -2348,10 +2318,8 @@ Terrains non bâtis
 
 #### Non contrôlé (l’État n’est ni propriétaire, ni n’assume les droits du propriétaire)
 
-#### Surfaces occupées par les services ministériels : 441 591 m² SUB
-
 <!-- tableau id=p079-t460 pages=79-80 -->
-Surfaces occupées par les services ministériels : 441 591 m² SUB
+- **Titre** : Surfaces occupées par les services ministériels : 441 591 m² SUB
 
 | Gestionnaires | Bâtimen t culturel | Bâtiment d’enseignemen t | Bureau | Culte et monument | Infrastructur e | Local d’activité | Logement | Total (m² SUB) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2375,10 +2343,8 @@ Surfaces occupées par les services ministériels : 441 591 m² SUB
 <!-- p. 80 -->
 <!-- entete-page: 80 Annexe au projet de loi de finances : Document de politique transversale -->
 
-#### Terrains non bâtis
-
 <!-- tableau id=p080-t353 pages=80 -->
-Terrains non bâtis
+- **Titre** : Terrains non bâtis
 
 | Gestionnaires | Terrain (m²) |
 | --- | --- |
@@ -2438,10 +2404,8 @@ Plan de création de centres éducatifs fermés La DPJJ a lancé la construction
 
 Les dépenses présentées ci-dessous concernent l’État stricto sensu, hors EPN/opérateurs.
 
-#### Dépenses immobilières globales de l’État
-
 <!-- tableau id=p082-t556 pages=82 -->
-Dépenses immobilières globales de l’État
+- **Titre** : Dépenses immobilières globales de l’État
 
 | Dépenses (CP en M€) | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -2533,10 +2497,8 @@ Dépenses immobilières globales de l’État
 <!-- p. 84 -->
 <!-- entete-page: 84 Annexe au projet de loi de finances : Document de politique transversale -->
 
-#### Investissement immobilier de l’État
-
 <!-- tableau id=p084-t467 pages=84 -->
-Investissement immobilier de l’État
+- **Titre** : Investissement immobilier de l’État
 
 |  | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -2575,7 +2537,7 @@ Données en date du 31/12/2023 extraites de l’inventaire immobilier de l’Ét
 Surfaces occupées (services du ministère et ses opérateurs) : 2 904 652 m² SUB. En complément, le ministère occupe 948 514 m² SUB à la maille de l’occupation au sein de bâtiments multi-occupés, les opérateurs du ministère 24 104 m² SUB à la maille de l’occupation[3]. Contenance cadastrale des terrains (surface de terrains non bâtis) : 76 862 510 m².
 
 <!-- tableau id=p085-t531 pages=85 -->
-Répartition par typologie de biens en m² SUB :
+- **Titre** : Répartition par typologie de biens en m² SUB :
 
 | Type de biens | m² SUB |
 | --- | --- |
@@ -2592,7 +2554,7 @@ Répartition par typologie de biens en m² SUB :
 #### 2. Parc occupé par les services d’administration centrale du ministère (contrôlé et non contrôlé) Contrôlé (l’État est propriétaire ou assume les droits du propriétaire)
 
 <!-- tableau id=p085-t747 pages=85-86 -->
-\1. Surfaces occupées par les services ministériels (biens propriété de l’État et mises à disposition) : 202 500 m2  SUB.
+- **Titre** : 1. Surfaces occupées par les services ministériels (biens propriété de l’État et mises à disposition) : 202 500 m2  SUB.
 
 | Gestionnaires | Bâtiment d’enseignement | Bureau | Infrastructure | Local d’activité | Logement | Total (m² SUB) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2605,10 +2567,8 @@ Répartition par typologie de biens en m² SUB :
 <!-- p. 86 -->
 <!-- entete-page: 86 Annexe au projet de loi de finances : Document de politique transversale -->
 
-#### Terrains non bâtis
-
 <!-- tableau id=p086-t264 pages=86 -->
-Terrains non bâtis
+- **Titre** : Terrains non bâtis
 
 | Gestionnaires | Terrain (m²) |
 | --- | --- |
@@ -2618,7 +2578,7 @@ Terrains non bâtis
 <!-- /tableau -->
 
 <!-- tableau id=p086-t378 pages=86 -->
-\2. Valeur nette comptable (VNC) du parc immobilier d’administration centrale contrôlé par l’État (biens propriété de l’État et biens mis à disposition de l’État) : 1 110 654 242 €[4].
+- **Titre** : 2. Valeur nette comptable (VNC) du parc immobilier d’administration centrale contrôlé par l’État (biens propriété de l’État et biens mis à disposition de l’État) : 1 110 654 242 €[4].
 
 | Gestionnaires | Valorisation ou travaux non rattachés à un bien | Bâtiment d’enseignemen t | Bureau | Infrastructure | Local d’activité | Logement | Terrain | Total en euros |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2632,7 +2592,7 @@ Terrains non bâtis
 #### Non contrôlé (l’État n’est ni propriétaire, ni n’assume les droits du propriétaire)
 
 <!-- tableau id=p086-t644 pages=86 -->
-Surface occupée par les services ministériels : 60 254 m² SUB.
+- **Titre** : Surface occupée par les services ministériels : 60 254 m² SUB.
 
 | Gestionnaires | Bâtiment d’enseignement | Bureau | Infrastructure | Local d’activité | Logement | Total (m2 SUB) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2662,7 +2622,7 @@ Le périmètre inclut les services du ministère de l’intérieur, mais égalem
 #### Contrôlé (l’État est propriétaire ou assume les droits du propriétaire)
 
 <!-- tableau id=p087-t321 pages=87-89 -->
-\1. Surfaces occupées par les services déconcentrés : 2 217 413 m² SUB.
+- **Titre** : 1. Surfaces occupées par les services déconcentrés : 2 217 413 m² SUB.
 
 | Gestionnaires | Bâtiment culturel | Bâtiment d’enseignemen t | Bureau | Culte et monument | Infrastructure | Local d’activité | Logement | Total (m² SUB) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2725,10 +2685,8 @@ Le périmètre inclut les services du ministère de l’intérieur, mais égalem
 <!-- p. 89 -->
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 89 -->
 
-#### Terrains non bâtis
-
 <!-- tableau id=p089-t626 pages=89-90 -->
-Terrains non bâtis
+- **Titre** : Terrains non bâtis
 
 | Gestionnaires | Terrain (m²) |
 | --- | --- |
@@ -2770,7 +2728,7 @@ Terrains non bâtis
 <!-- entete-page: 90 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p090-t463 pages=90-91 -->
-\2. Valeur comptable du parc déconcentré : 3 222 927 013 €.
+- **Titre** : 2. Valeur comptable du parc déconcentré : 3 222 927 013 €.
 
 | Gestionnaires | Valorisation ou travaux non rattachés à un bien | Bâtiment culturel | Bâtiment d’enseignemen t | Bureau | Culte et monument |
 | --- | --- | --- | --- | --- | --- |
@@ -2899,7 +2857,7 @@ Terrains non bâtis
 #### Non contrôlé (l’État n’est ni propriétaire, ni n’assume les droits du propriétaire)
 
 <!-- tableau id=p093-t326 pages=93-94 -->
-Surfaces occupées par les services déconcentrés : 390 507 m² SUB.
+- **Titre** : Surfaces occupées par les services déconcentrés : 390 507 m² SUB.
 
 | Gestionnaires | Bâtiment culturel | Bâtiment d’enseignement | Bureau | Infrastructure | Local d’activité | Logement | Total (m² SUB) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2941,10 +2899,8 @@ Surfaces occupées par les services déconcentrés : 390 507 m² SUB.
 <!-- p. 94 -->
 <!-- entete-page: 94 Annexe au projet de loi de finances : Document de politique transversale -->
 
-#### Terrains non bâtis
-
 <!-- tableau id=p094-t465 pages=94 -->
-Terrains non bâtis
+- **Titre** : Terrains non bâtis
 
 | Gestionnaires | Terrain (m²) |
 | --- | --- |
@@ -3030,7 +2986,7 @@ Données en date du 31/12/2023 extraites de l’inventaire immobilier de l’Ét
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 97 -->
 
 <!-- tableau id=p097-t140 pages=97 -->
-Répartition par typologie de biens en m² SUB :
+- **Titre** : Répartition par typologie de biens en m² SUB :
 
 | Type de biens | m² SUB |
 | --- | --- |
@@ -3047,7 +3003,7 @@ Répartition par typologie de biens en m² SUB :
 #### Contrôlé (l’État est propriétaire ou assume les droits du propriétaire)
 
 <!-- tableau id=p097-t354 pages=97 -->
-\1. Surfaces occupées par les services de la gendarmerie (biens propriété de l’État et mises à disposition) : 5 193 110 m² SUB.
+- **Titre** : 1. Surfaces occupées par les services de la gendarmerie (biens propriété de l’État et mises à disposition) : 5 193 110 m² SUB.
 
 | Gestionnaires | Bâtiment culturel | Bâtiment d’enseignemen t | Bureau | Culte et monument | Infrastructure | Local d’activité | Logement | Total (m2 SUB) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3065,7 +3021,7 @@ Gestionnaires Terrain (m²)
 Gendarmerie Nationale 1 519 335
 
 <!-- tableau id=p097-t682 pages=97 -->
-\2. Valeur nette comptable (VNC) du parc immobilier contrôlé par l’État (biens propriété de l’État et biens mis à disposition de l’État) : 7 369 555 961 €.
+- **Titre** : 2. Valeur nette comptable (VNC) du parc immobilier contrôlé par l’État (biens propriété de l’État et biens mis à disposition de l’État) : 7 369 555 961 €.
 
 | Gestionnaires | Valorisation ou travaux non rattachés à un bien | Bâtiment culturel | Bâtiment d’enseignemen t | Bureau | Culte et monument |
 | --- | --- | --- | --- | --- | --- |
@@ -3090,7 +3046,7 @@ Gendarmerie Nationale 1 519 335
 <!-- /tableau -->
 
 <!-- tableau id=p098-t311 pages=98 -->
-Non contrôlé (l’État n’est ni propriétaire, ni n’assume les droits du propriétaire) Surface occupée par les services de la gendarmerie nationale : 5 572 157 m² SUB.
+- **Titre** : Non contrôlé (l’État n’est ni propriétaire, ni n’assume les droits du propriétaire) Surface occupée par les services de la gendarmerie nationale : 5 572 157 m² SUB.
 
 | Gestionnaires | Bâtiment culturel | Bâtiment d’enseignemen t | Bureau | Culte et monument | Infrastructure | Local d’activité | Logement | Total (m² SUB) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3124,7 +3080,7 @@ Données en date du 31/12/2023 extraites de l’inventaire immobilier de l’Ét
 #### Contenance cadastrale des terrains (surface de terrains non bâtis) : 8 931 486 m²
 
 <!-- tableau id=p099-t167 pages=99 -->
-Répartition par typologie de biens en m² SUB :
+- **Titre** : Répartition par typologie de biens en m² SUB :
 
 | Type de biens | m² SUB |
 | --- | --- |
@@ -3139,7 +3095,7 @@ Répartition par typologie de biens en m² SUB :
 <!-- /tableau -->
 
 <!-- tableau id=p099-t369 pages=99 -->
-Contrôlé (l’État est propriétaire ou assume les droits du propriétaire) 1. Surfaces occupées par les services de la police (biens propriété de l’État et mises à disposition) : 2 155 522 m² SUB.
+- **Titre** : Contrôlé (l’État est propriétaire ou assume les droits du propriétaire) 1. Surfaces occupées par les services de la police (biens propriété de l’État et mises à disposition) : 2 155 522 m² SUB.
 
 | Gestionnaire s | Bâtimen t culturel | Bâtiment d’enseignemen t | Bureau | Culte et monumen t | Infrastructur e | Local d’activité | Logemen t | Total (m² SUB) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3153,10 +3109,8 @@ Contrôlé (l’État est propriétaire ou assume les droits du propriétaire) 1
 | Total (m² SUB) | 225 | 88 104 | 1 436 642 | 206 | 333 | 409 867 | 220 146 | 2 155 522 |
 <!-- /tableau -->
 
-#### Terrains non bâtis
-
 <!-- tableau id=p099-t757 pages=99 -->
-Terrains non bâtis
+- **Titre** : Terrains non bâtis
 
 | Gestionnaires | Terrain (m²) |
 | --- | --- |
@@ -3167,7 +3121,7 @@ Terrains non bâtis
 <!-- entete-page: 100 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p100-t153 pages=100 -->
-\2. Valeur nette comptable (VNC) du parc immobilier contrôlé par l’État (biens propriété de l’État et biens mis à disposition de l’État) : 3 721 675 010 €.
+- **Titre** : 2. Valeur nette comptable (VNC) du parc immobilier contrôlé par l’État (biens propriété de l’État et biens mis à disposition de l’État) : 3 721 675 010 €.
 
 | Gestionnaires | Valorisation ou travaux non rattachés à un bien | Bâtimen t culturel | Bâtiment d’enseignemen t | Bureau | Culte et monumen t |
 | --- | --- | --- | --- | --- | --- |
@@ -3243,10 +3197,8 @@ Cette opération vise à la construction d’un hôtel des polices (nationale et
 
 Les dépenses présentées ci-dessous concernent l’État stricto sensu, hors EPN/opérateurs.
 
-#### Dépenses immobilières globales de l’État
-
 <!-- tableau id=p101-t390 pages=101 -->
-Dépenses immobilières globales de l’État
+- **Titre** : Dépenses immobilières globales de l’État
 
 | Dépenses (CP en M€) | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -3263,10 +3215,8 @@ Dépenses immobilières globales de l’État
 | › 9_Autres | 48,3 | 56,6 | 101,3 |
 <!-- /tableau -->
 
-#### Dépenses de l’État par programme
-
 <!-- tableau id=p101-t608 pages=101-104 -->
-Dépenses de l’État par programme
+- **Titre** : Dépenses de l’État par programme
 
 |  | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -3392,10 +3342,8 @@ Dépenses de l’État par programme
 <!-- p. 104 -->
 <!-- entete-page: 104 Annexe au projet de loi de finances : Document de politique transversale -->
 
-#### Investissement immobilier de l’État
-
 <!-- tableau id=p104-t354 pages=104 -->
-Investissement immobilier de l’État
+- **Titre** : Investissement immobilier de l’État
 
 |  | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -3426,7 +3374,7 @@ Données en date du 31/12/2023 extraites de l’inventaire immobilier de l’Ét
 Surfaces occupées (services du ministère et ses EPN/opérateurs) : 1 234 846 m² SUB En complément, le ministère occupe 220 667 m² SUB à la maille de l’occupation au sein de bâtiments multi-occupés, les EPN/opérateurs du ministère 49 804 m² SUB à la maille de l’occupation[2].
 
 <!-- tableau id=p105-t220 pages=105 -->
-Contenance cadastrale des terrains (surface de terrains non bâtis) : 553 202 m² Répartition par typologie de biens en m² SUB :
+- **Titre** : Contenance cadastrale des terrains (surface de terrains non bâtis) : 553 202 m² Répartition par typologie de biens en m² SUB :
 
 | Type de biens | m2 SUB |
 | --- | --- |
@@ -3443,7 +3391,7 @@ Contenance cadastrale des terrains (surface de terrains non bâtis) : 553 202 m�
 #### 2. Parc occupé par les services d’administration centrale du ministère (contrôlé et non contrôlé) Contrôlé (l’État est propriétaire ou assume les droits du propriétaire)
 
 <!-- tableau id=p105-t450 pages=105 -->
-\1. Surface occupée par les services ministériels (biens propriété de l’État et mises à disposition) : 290 092 m² SUB.
+- **Titre** : 1. Surface occupée par les services ministériels (biens propriété de l’État et mises à disposition) : 290 092 m² SUB.
 
 | Gestionnaires | Bâtiment culturel | Bâtiment d’enseignement | Bureau | Infrastructure | Local d’activité | Logement | Total (m² SUB) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3455,10 +3403,8 @@ Contenance cadastrale des terrains (surface de terrains non bâtis) : 553 202 m�
 | Total (m² SUB) | 1 038 | 134 968 | 85 490 | 165 | 41 096 | 27 335 | 290 092 |
 <!-- /tableau -->
 
-#### Terrains non bâtis
-
 <!-- tableau id=p105-t738 pages=105 -->
-Terrains non bâtis
+- **Titre** : Terrains non bâtis
 
 | Gestionnaires | Terrain (m²) |
 | --- | --- |
@@ -3475,7 +3421,7 @@ Total 137 895
 \2. Valeur nette comptable (VNC) du parc immobilier contrôlé par l’État (biens propriété de l’État et biens mis à disposition de l’État) : 2 069 954 844 € (= parc d’administration centrale et parc déconcentré).
 
 <!-- tableau id=p106-t209 pages=106 -->
-Valeur comptable du parc d’administration centrale : 1 278 199 327 €.
+- **Titre** : Valeur comptable du parc d’administration centrale : 1 278 199 327 €.
 
 | Gestionnaires | Valorisation ou travaux non rattachés à un bien | Bâtiment › culturel | Bâtiment › d’enseignemen t | Bureau | Infrastructur e | Local d’activité | Logement | Terrain | Total en euros |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3492,10 +3438,8 @@ Valeur comptable du parc d’administration centrale : 1 278 199 327 €.
 
 #### Non contrôlé (l’État n’est ni propriétaire, ni n’assume les droits du propriétaire)
 
-#### Surface occupée par les services ministériels : 137 582 m² SUB
-
 <!-- tableau id=p106-t672 pages=106 -->
-Surface occupée par les services ministériels : 137 582 m² SUB
+- **Titre** : Surface occupée par les services ministériels : 137 582 m² SUB
 
 | Gestionnaires | Bâtiment › culturel | Bâtiment › d’enseignement | Bureau | Infrastructure | Local d’activité | Logement | Total (m² SUB) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3533,10 +3477,8 @@ Enseignement du second degré 86 870
 
 Ce parc est principalement occupé par les rectorats et les directions départementales des services de l’éducation nationale.
 
-#### Contrôlé (l’État est propriétaire ou assume les droits du propriétaire) Surface occupée par les services ministériels : 456 947 m² SUB
-
 <!-- tableau id=p107-t485 pages=107 -->
-Contrôlé (l’État est propriétaire ou assume les droits du propriétaire) Surface occupée par les services ministériels : 456 947 m² SUB
+- **Titre** : Contrôlé (l’État est propriétaire ou assume les droits du propriétaire) Surface occupée par les services ministériels : 456 947 m² SUB
 
 | Gestionnaires | Bâtiment d’enseignement | Bureau | Infrastructure | Local d’activité | Logement | Total (m² SUB) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3547,10 +3489,8 @@ Contrôlé (l’État est propriétaire ou assume les droits du propriétaire) S
 | Total (m² SUB) | 36 775 | 373 023 | 0 | 25 962 | 21 187 | 456 947 |
 <!-- /tableau -->
 
-#### Terrains non bâtis
-
 <!-- tableau id=p107-t735 pages=107 -->
-Terrains non bâtis
+- **Titre** : Terrains non bâtis
 
 | Gestionnaires | Terrain (m²) |
 | --- | --- |
@@ -3562,10 +3502,8 @@ Terrains non bâtis
 <!-- p. 108 -->
 <!-- entete-page: 108 Annexe au projet de loi de finances : Document de politique transversale -->
 
-#### Valeur comptable du parc déconcentré : 791 755 517 €
-
 <!-- tableau id=p108-t140 pages=108 -->
-Valeur comptable du parc déconcentré : 791 755 517 €
+- **Titre** : Valeur comptable du parc déconcentré : 791 755 517 €
 
 | Gestionnaires | Valorisation ou travaux non rattachés à un bien | Bâtiment d’enseignemen t | Bureau | Infrastructure | Local d’activité | Logement | Terrain | Total en euros |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3579,7 +3517,7 @@ Valeur comptable du parc déconcentré : 791 755 517 €
 #### Non contrôlé (l’État n’est ni propriétaire, ni n’assume les droits du propriétaire)
 
 <!-- tableau id=p108-t500 pages=108 -->
-Surface occupée par les services ministériels : 235 824 m² SUB.
+- **Titre** : Surface occupée par les services ministériels : 235 824 m² SUB.
 
 | Gestionnaires | Bâtiment d’enseignement | Bureau | Infrastructure | Local d’activité | Logement | Total (m² SUB) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3588,10 +3526,8 @@ Surface occupée par les services ministériels : 235 824 m² SUB.
 | Total (m² SUB) | 6 547 | 220 999 | 0 | 2 552 | 5 726 | 235 824 |
 <!-- /tableau -->
 
-#### Terrains non bâtis
-
 <!-- tableau id=p108-t648 pages=108 -->
-Terrains non bâtis
+- **Titre** : Terrains non bâtis
 
 | Gestionnaires | Terrain (m²) |
 | --- | --- |
@@ -3650,10 +3586,8 @@ Le projet Campus Lesseps vise à rassembler sur le site actuel du rectorat Lesse
 
 Les dépenses présentées ci-dessous concernent l’État stricto sensu, hors EPN/opérateurs.
 
-#### Dépenses immobilières globales de l’État
-
 <!-- tableau id=p110-t194 pages=110 -->
-Dépenses immobilières globales de l’État
+- **Titre** : Dépenses immobilières globales de l’État
 
 | Dépenses (CP en M€) | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -3669,10 +3603,8 @@ Dépenses immobilières globales de l’État
 | 9_Autres | 4,9 | 5,7 | 13,8 |
 <!-- /tableau -->
 
-#### Dépenses de l’État par programme
-
 <!-- tableau id=p110-t416 pages=110-111 -->
-Dépenses de l’État par programme
+- **Titre** : Dépenses de l’État par programme
 
 | Dépenses (CP en M€) | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -3711,10 +3643,8 @@ Dépenses de l’État par programme
 <!-- p. 111 -->
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 111 -->
 
-#### Investissement immobilier de l’État
-
 <!-- tableau id=p111-t257 pages=111 -->
-Investissement immobilier de l’État
+- **Titre** : Investissement immobilier de l’État
 
 |  | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -3753,7 +3683,7 @@ Données en date du 31/12/2023 extraites de l’inventaire immobilier de l’Ét
 #### En complément, le ministère occupe 25 033 m² SUB à la maille de l’occupation au sein de bâtiments multi-occupés[2], les EPN/opérateurs du ministère 5 733 m² SUB à la maille de l’occupation. Contenance cadastrale des terrains (surface de terrains non bâtis) : 538 995 m²
 
 <!-- tableau id=p112-t207 pages=112 -->
-Répartition par typologie de biens en m² SUB :
+- **Titre** : Répartition par typologie de biens en m² SUB :
 
 | Type de biens | m2 SUB |
 | --- | --- |
@@ -3772,7 +3702,7 @@ Répartition par typologie de biens en m² SUB :
 #### Contrôlé (l’État est propriétaire ou assume les droits du propriétaire)
 
 <!-- tableau id=p112-t438 pages=112 -->
-\1. Surfaces occupées par les services ministériels (biens propriété de l’État et mises à disposition) : 1 310 388 m2  SUB.
+- **Titre** : 1. Surfaces occupées par les services ministériels (biens propriété de l’État et mises à disposition) : 1 310 388 m2  SUB.
 
 | Gestionnaires | Bâtiment culturel | Bâtiment d’enseignement | Bureau | Culte et monument | Infrastructure | Local d’activité | Logement | Total (m² SUB) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3791,10 +3721,8 @@ Répartition par typologie de biens en m² SUB :
 <!-- p. 113 -->
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 113 -->
 
-#### Terrains non bâtis
-
 <!-- tableau id=p113-t140 pages=113 -->
-Terrains non bâtis
+- **Titre** : Terrains non bâtis
 
 | Gestionnaires | Terrain (m²) |
 | --- | --- |
@@ -3807,7 +3735,7 @@ Terrains non bâtis
 <!-- /tableau -->
 
 <!-- tableau id=p113-t307 pages=113 -->
-\2. Valeur nette comptable (VNC) du parc immobilier contrôlé par l’État (biens propriété de l’État et biens mis à disposition de l’État) : 5 162 518 706 €.
+- **Titre** : 2. Valeur nette comptable (VNC) du parc immobilier contrôlé par l’État (biens propriété de l’État et biens mis à disposition de l’État) : 5 162 518 706 €.
 
 | Gestionnaires | Valorisation ou travaux non rattachés à un bien | Bâtiment culturel | Bâtiment d’enseignemen t | Bureau | Culte et monument |
 | --- | --- | --- | --- | --- | --- |
@@ -3841,10 +3769,8 @@ Terrains non bâtis
 <!-- p. 114 -->
 <!-- entete-page: 114 Annexe au projet de loi de finances : Document de politique transversale -->
 
-#### Non contrôlé (l’État n’est ni propriétaire, ni n’assume les droits du propriétaire) Surface occupée par les services ministériels : 262 141 m² SUB
-
 <!-- tableau id=p114-t167 pages=114 -->
-Non contrôlé (l’État n’est ni propriétaire, ni n’assume les droits du propriétaire) Surface occupée par les services ministériels : 262 141 m² SUB
+- **Titre** : Non contrôlé (l’État n’est ni propriétaire, ni n’assume les droits du propriétaire) Surface occupée par les services ministériels : 262 141 m² SUB
 
 | Gestionnaires | Bâtiment culturel | Bâtiment d’enseignemen t | Bureau | Culte et monument | Infrastructure | Local d’activité | Logement | Total (m² SUB) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3859,10 +3785,8 @@ Non contrôlé (l’État n’est ni propriétaire, ni n’assume les droits du 
 | Total (m² SUB) | 54 581 | 36 933 | 103 018 | 0 | 36 | 9 883 | 57 689 | 262 141 |
 <!-- /tableau -->
 
-#### Terrains non bâtis
-
 <!-- tableau id=p114-t573 pages=114 -->
-Terrains non bâtis
+- **Titre** : Terrains non bâtis
 
 | Gestionnaires | Terrain (m²) |
 | --- | --- |
@@ -3925,10 +3849,8 @@ Sur le territoire national, le projet d’extension et réhabilitation de l’ai
 | 9_Autres | 27,8 | 28,3 | 31,3 |
 <!-- /tableau -->
 
-#### Dépenses de l’État par programme
-
 <!-- tableau id=p116-t332 pages=116 -->
-Dépenses de l’État par programme
+- **Titre** : Dépenses de l’État par programme
 
 | Dépenses (CP en M€) | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -3956,10 +3878,8 @@ Dépenses de l’État par programme
 | Total général | 168,4 | 190,4 | 221,4 |
 <!-- /tableau -->
 
-#### Investissement immobilier de l’État
-
 <!-- tableau id=p116-t748 pages=116-117 -->
-Investissement immobilier de l’État
+- **Titre** : Investissement immobilier de l’État
 
 |  | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -4039,10 +3959,8 @@ L’immobilier « Culture » se caractérise par une forte majorité de biens sp
 <!-- p. 119 -->
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 119 -->
 
-#### Terrains non bâtis
-
 <!-- tableau id=p119-t140 pages=119 -->
-Terrains non bâtis
+- **Titre** : Terrains non bâtis
 
 | Gestionnaires | Terrain (m²) |
 | --- | --- |
@@ -4075,10 +3993,8 @@ Terrains non bâtis
 
 #### Non contrôlé (l’État n’est ni propriétaire, ni assume les droits du propriétaire)
 
-#### Surface occupée par les services ministériels : 30 057 m² SUB
-
 <!-- tableau id=p119-t717 pages=119-120 -->
-Surface occupée par les services ministériels : 30 057 m² SUB
+- **Titre** : Surface occupée par les services ministériels : 30 057 m² SUB
 
 | Gestionnaires | Bâtiment culturel | Bureau | Culte et monument | Infrastructure | Local d’activité | Logement | Total (m2 SUB) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4138,10 +4054,8 @@ Amiens : centre de réserves de la Bibliothèque nationale de France Pour le nou
 
 #### III. Dépenses immobilières de l’État
 
-#### Les dépenses présentées ci-dessous concernent l’État stricto sensu, hors EPN/opérateurs. Dépenses immobilières globales de l’État
-
 <!-- tableau id=p121-t614 pages=121 -->
-Les dépenses présentées ci-dessous concernent l’État stricto sensu, hors EPN/opérateurs. Dépenses immobilières globales de l’État
+- **Titre** : Les dépenses présentées ci-dessous concernent l’État stricto sensu, hors EPN/opérateurs. Dépenses immobilières globales de l’État
 
 | Dépenses (CP en M€) | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -4161,10 +4075,8 @@ Les dépenses présentées ci-dessous concernent l’État stricto sensu, hors E
 <!-- p. 122 -->
 <!-- entete-page: 122 Annexe au projet de loi de finances : Document de politique transversale -->
 
-#### Dépenses de l’État par programme
-
 <!-- tableau id=p122-t140 pages=122-123 -->
-Dépenses de l’État par programme
+- **Titre** : Dépenses de l’État par programme
 
 | Dépenses (CP en M€) | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -4229,10 +4141,8 @@ Dépenses de l’État par programme
 <!-- p. 123 -->
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 123 -->
 
-#### Investissement immobilier de l’État
-
 <!-- tableau id=p123-t423 pages=123 -->
-Investissement immobilier de l’État
+- **Titre** : Investissement immobilier de l’État
 
 |  | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -4269,7 +4179,7 @@ Indication des données de surface (m² SUB) à la maille du bâtiment Le « con
 Surfaces occupées : 24 966 482 m² SUB En complément, le ministère occupe 102 668 m² SUB à la maille de l’occupation au sein de bâtiments multi-occupés[2], les opérateurs du ministère 101 363 m² SUB à la maille de l’occupation.
 
 <!-- tableau id=p124-t439 pages=124 -->
-Contenance cadastrale des terrains (surface de terrains non bâtis) : 278 757 070 m². Répartition par typologie de biens en m² SUB :
+- **Titre** : Contenance cadastrale des terrains (surface de terrains non bâtis) : 278 757 070 m². Répartition par typologie de biens en m² SUB :
 
 | Type de biens | m² SUB |
 | --- | --- |
@@ -4290,7 +4200,7 @@ Les éléments recensés comprennent l’ensemble des sites occupés par le mini
 #### Contrôlé (l’État est propriétaire ou assume les droits du propriétaire)
 
 <!-- tableau id=p124-t694 pages=124-125 -->
-\1. Surface occupée par les services ministériels (biens propriété de l’État et mises à disposition) : 22 856 577 m2 SUB.
+- **Titre** : 1. Surface occupée par les services ministériels (biens propriété de l’État et mises à disposition) : 22 856 577 m2 SUB.
 
 | Gestionnaires | Bâtiment culturel | Bâtiment d’enseignemen t | Bureau | Culte et monument | Infrastructure | Local d’activité | Logement | Total (m2 SUB) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4315,10 +4225,8 @@ Les éléments recensés comprennent l’ensemble des sites occupés par le mini
 <!-- p. 125 -->
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 125 -->
 
-#### Terrains non bâtis
-
 <!-- tableau id=p125-t628 pages=125 -->
-Terrains non bâtis
+- **Titre** : Terrains non bâtis
 
 | Gestionnaires | Terrain (m²) |
 | --- | --- |
@@ -4337,7 +4245,7 @@ Terrains non bâtis
 <!-- entete-page: 126 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p126-t153 pages=126 -->
-\2. Valeur nette comptable (VNC) du parc immobilier contrôlé par l’État (biens propriété de l’État et biens mis à disposition de l’État) : 16 535 314 293 €.
+- **Titre** : 2. Valeur nette comptable (VNC) du parc immobilier contrôlé par l’État (biens propriété de l’État et biens mis à disposition de l’État) : 16 535 314 293 €.
 
 | Gestionnaires | Valorisation ou travaux non rattachés à un bien | Bâtiment culturel | Bâtiment d’enseignement | Bureau | Culte et monument |
 | --- | --- | --- | --- | --- | --- |
@@ -4386,7 +4294,7 @@ Terrains non bâtis
 #### Non contrôlé (l’État n’est ni propriétaire, ni n’assume les droits du propriétaire)
 
 <!-- tableau id=p127-t453 pages=127 -->
-Surface occupée par les services ministériels (biens propriété de l’État et mises à disposition) : 1 464 928 m²SUB.
+- **Titre** : Surface occupée par les services ministériels (biens propriété de l’État et mises à disposition) : 1 464 928 m²SUB.
 
 | Gestionnaires | Bâtimen t culturel | Bâtiment d’enseignemen t | Bureau | Culte et monument | Infrastructur e | Local d’activité | Logement | Total général (m2 SUB) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4401,10 +4309,8 @@ Surface occupée par les services ministériels (biens propriété de l’État 
 | Total (m2 SUB) | 13 566 | 23 603 | 85 156 | 3 632 | 11 152 | 496 741 | 831 078 | 1 464 928 |
 <!-- /tableau -->
 
-#### Terrains non bâtis
-
 <!-- tableau id=p127-t689 pages=127 -->
-Terrains non bâtis
+- **Titre** : Terrains non bâtis
 
 | Gestionnaires | Terrain (m²) |
 | --- | --- |
@@ -4457,10 +4363,8 @@ Le ministère poursuit ses efforts en faveur de la politique du logement comme e
 
 Les dépenses présentées ci-dessous concernent l’État stricto sensu, hors EPN/opérateurs.
 
-#### Dépenses immobilières globales de l’État
-
 <!-- tableau id=p129-t352 pages=129 -->
-Dépenses immobilières globales de l’État
+- **Titre** : Dépenses immobilières globales de l’État
 
 | Dépenses (CP en M€) | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -4477,10 +4381,8 @@ Dépenses immobilières globales de l’État
 | 9_Autres | 23,2 | 27,5 | 58,3 |
 <!-- /tableau -->
 
-#### Dépenses de l’État par programme
-
 <!-- tableau id=p129-t571 pages=129-131 -->
-Dépenses de l’État par programme
+- **Titre** : Dépenses de l’État par programme
 
 | Dépenses (CP en M€) | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -4558,10 +4460,8 @@ Dépenses de l’État par programme
 <!-- p. 131 -->
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 131 -->
 
-#### Investissement immobilier de l’État
-
 <!-- tableau id=p131-t341 pages=131 -->
-Investissement immobilier de l’État
+- **Titre** : Investissement immobilier de l’État
 
 |  | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -4604,7 +4504,7 @@ Indication des données de surface (m2 SUB) à la maille du bâtiment Le « cont
 En complément, le ministère occupe 23 981 m² SUB à la maille de l’occupation au sein de bâtiments multi-occupés[2], les EPN/opérateurs du ministère 90 607 m² SUB à la maille de l’occupation.
 
 <!-- tableau id=p132-t479 pages=132 -->
-Contenance cadastrale des terrains (surface de terrains non bâtis) : 21 181 031 941 m² Répartition par typologie de biens en m² SUB :
+- **Titre** : Contenance cadastrale des terrains (surface de terrains non bâtis) : 21 181 031 941 m² Répartition par typologie de biens en m² SUB :
 
 | Type de biens | m² SUB |
 | --- | --- |
@@ -4623,7 +4523,7 @@ Contenance cadastrale des terrains (surface de terrains non bâtis) : 21 181 031
 #### Les services régionaux (directions régionales de l’environnement, de l’aménagement et du logement) et départementaux (directions départementales des territoires) ne sont pas recensés ici. Contrôlé (l’État est propriétaire ou assume les droits du propriétaire)
 
 <!-- tableau id=p132-t747 pages=132-133 -->
-\1. Surface occupée par les services ministériels (biens propriété de l’État et mises à disposition) : 132 140 m² SUB.
+- **Titre** : 1. Surface occupée par les services ministériels (biens propriété de l’État et mises à disposition) : 132 140 m² SUB.
 
 | Gestionnaires | Bâtiment d’enseignement | Bureau | Local d’activité | Logement | Total (m² SUB) |
 | --- | --- | --- | --- | --- | --- |
@@ -4637,10 +4537,8 @@ Contenance cadastrale des terrains (surface de terrains non bâtis) : 21 181 031
 <!-- p. 133 -->
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 133 -->
 
-#### Terrains non bâtis
-
 <!-- tableau id=p133-t199 pages=133 -->
-Terrains non bâtis
+- **Titre** : Terrains non bâtis
 
 | Gestionnaires | Terrain (m²) |
 | --- | --- |
@@ -4650,7 +4548,7 @@ Terrains non bâtis
 <!-- /tableau -->
 
 <!-- tableau id=p133-t313 pages=133 -->
-\2. Valeur nette comptable (VNC) du parc immobilier contrôlé par l’État (biens propriété de l’État et biens mis à disposition de l’État) : 759 856 627 €.
+- **Titre** : 2. Valeur nette comptable (VNC) du parc immobilier contrôlé par l’État (biens propriété de l’État et biens mis à disposition de l’État) : 759 856 627 €.
 
 | Gestionnaires | Valorisation ou travaux non rattachés à un bien | Bâtiment d’enseignement | Bureau | Culte et monument | Infrastructure | Local d’activité | Logement | Terrain | Total en euros |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4667,10 +4565,8 @@ Terrains non bâtis
 
 #### Non contrôlé (l’État n’est ni propriétaire, ni n’assume les droits du propriétaire)
 
-#### Surface occupée par les services ministériels : 25 910 m² SUB
-
 <!-- tableau id=p133-t727 pages=133-134 -->
-Surface occupée par les services ministériels : 25 910 m² SUB
+- **Titre** : Surface occupée par les services ministériels : 25 910 m² SUB
 
 | Gestionnaires | Bâtiment d’enseignement | Bureau | Local d’activité | Logement | Total (m² SUB) |
 | --- | --- | --- | --- | --- | --- |
@@ -4727,10 +4623,8 @@ Le ministère a donc entrepris depuis plusieurs années une vaste campagne de mo
 
 #### III. Dépenses immobilières de l’État Les dépenses présentées ci-dessous concernent l’État stricto sensu, hors EPN/opérateurs.
 
-#### Dépenses immobilières globales de l’État
-
 <!-- tableau id=p135-t520 pages=135 -->
-Dépenses immobilières globales de l’État
+- **Titre** : Dépenses immobilières globales de l’État
 
 | Dépenses (CP en M€) | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -4747,10 +4641,8 @@ Dépenses immobilières globales de l’État
 | 9_Autres | 33,3 | 42,4 | 67,8 |
 <!-- /tableau -->
 
-#### Dépenses de l’État par programme
-
 <!-- tableau id=p135-t757 pages=135-137 -->
-Dépenses de l’État par programme
+- **Titre** : Dépenses de l’État par programme
 
 | Dépenses (CP en M€) | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -4828,10 +4720,8 @@ Dépenses de l’État par programme
 <!-- p. 137 -->
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 137 -->
 
-#### Investissement immobilier
-
 <!-- tableau id=p137-t564 pages=137 -->
-Investissement immobilier
+- **Titre** : Investissement immobilier
 
 |  | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -4858,7 +4748,7 @@ Investissement immobilier
 Surfaces occupées par la direction générale de l’aviation civile (DGAC) et l’école nationale de l’aviation civile (ENAC) : 555 636 m² SUB.
 
 <!-- tableau id=p138-t260 pages=138 -->
-Contenance cadastrale des terrains (surface de terrains non bâtis)3 : 4 868 375 m² Répartition par typologie de biens en m² SUB :
+- **Titre** : Contenance cadastrale des terrains (surface de terrains non bâtis)3 : 4 868 375 m² Répartition par typologie de biens en m² SUB :
 
 | Type de biens | m² SUB |
 | --- | --- |
@@ -4876,7 +4766,7 @@ Contenance cadastrale des terrains (surface de terrains non bâtis)3 : 4 868 375
 #### Contrôlé (l’État est propriétaire ou assume les droits du propriétaire)
 
 <!-- tableau id=p138-t474 pages=138 -->
-\1. Surfaces occupées par les services de la direction : 426 050 m² SUB.
+- **Titre** : 1. Surfaces occupées par les services de la direction : 426 050 m² SUB.
 
 | Gestionnaire s | Bâtiment culturel | Bâtiment d’enseignement | Bureau | Culte et monument | Infrastructure | Local d’activité | Logement | Total (m2 SUB) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4892,7 +4782,7 @@ Gestionnaires terrain (m²)
 Aviation civile 4 109 755
 
 <!-- tableau id=p138-t680 pages=138 -->
-\2. Valeur nette comptable (VNC) du parc immobilier contrôlé par l’État (biens propriété de l’État et biens mis à disposition de l’État) : 835 696 324 €.
+- **Titre** : 2. Valeur nette comptable (VNC) du parc immobilier contrôlé par l’État (biens propriété de l’État et biens mis à disposition de l’État) : 835 696 324 €.
 
 | Gestionnaire s | Valorisation ou travaux non rattachés à un bien | Bâtiment culturel | Bâtiment d’enseignemen t | Bureau | Culte et monumen t | Infrastructur e | Local d’activité | Logement | Terrain | Total en euros |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4906,10 +4796,8 @@ Aviation civile 4 109 755
 
 #### Non contrôlé (l’État n’est ni propriétaire, ni n’assume les droits du propriétaire)
 
-#### Surfaces occupées par les services ministériels (biens propriété de l’État et mises à disposition) : 43 238 m² SUB
-
 <!-- tableau id=p139-t173 pages=139 -->
-Surfaces occupées par les services ministériels (biens propriété de l’État et mises à disposition) : 43 238 m² SUB
+- **Titre** : Surfaces occupées par les services ministériels (biens propriété de l’État et mises à disposition) : 43 238 m² SUB
 
 | Gestionnaires | Bâtiment culturel | Bâtiment d’enseignemen t | Bureau | Culte et monument | Infrastructur e | Local d’activité | Logement | Total (m² SUB) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5013,7 +4901,7 @@ Surfaces occupées (services du ministère et ses EPN/opérateurs) : 3 803 362 m
 En complément, le ministère occupe 431 219 m² SUB à la maille de l’occupation au sein de bâtiments multi-occupés[2], les EPN/opérateurs du ministère 9 975 m² SUB à la maille de l’occupation. Contenance cadastrale des terrains (surface de terrains non bâtis) : 933 276 m².
 
 <!-- tableau id=p142-t707 pages=142-143 -->
-Répartition par typologie de biens en m² SUB :
+- **Titre** : Répartition par typologie de biens en m² SUB :
 
 | Type de biens | m2 SUB |
 | --- | --- |
@@ -5035,7 +4923,7 @@ Répartition par typologie de biens en m² SUB :
 #### Contrôlé (l’État est propriétaire ou assume les droits du propriétaire)
 
 <!-- tableau id=p143-t254 pages=143 -->
-\1. Surfaces occupées par les services ministériels (biens propriété de l’État et mises à disposition) : 407 042 m2  SUB.
+- **Titre** : 1. Surfaces occupées par les services ministériels (biens propriété de l’État et mises à disposition) : 407 042 m2  SUB.
 
 | Gestionnaires | Bâtiment d’enseignement | Bureau | Infrastructure | Local d’activité | Logement | Total (m2 SUB) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5046,10 +4934,8 @@ Répartition par typologie de biens en m² SUB :
 | Total (m2 SUB) | 0 | 292 508 | 19 | 55 912 | 58 603 | 407 042 |
 <!-- /tableau -->
 
-#### Terrains non bâtis
-
 <!-- tableau id=p143-t431 pages=143 -->
-Terrains non bâtis
+- **Titre** : Terrains non bâtis
 
 | Gestionnaires | Terrain (m²) |
 | --- | --- |
@@ -5058,7 +4944,7 @@ Terrains non bâtis
 <!-- /tableau -->
 
 <!-- tableau id=p143-t524 pages=143 -->
-\2. Valeur nette comptable (VNC) du parc immobilier d’administration centrale contrôlé par l’État (biens propriété de l’État et biens mis à disposition de l’État) : 2 134 813 493 €[3].
+- **Titre** : 2. Valeur nette comptable (VNC) du parc immobilier d’administration centrale contrôlé par l’État (biens propriété de l’État et biens mis à disposition de l’État) : 2 134 813 493 €[3].
 
 | Gestionnaires | Val. ou trvx non rattachés à un bien | Bureau | Infrastr. | Local d’activité | Logement | Terrain | Total en euros |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5070,10 +4956,8 @@ Terrains non bâtis
 | Total en euros | 458 503 | 1 841 571 113 | 463 166 | 55 596 439 | 236 522 470 | 201 802 | 2 134 813 493 |
 <!-- /tableau -->
 
-#### Non contrôlé (l’État n’est ni propriétaire, ni n’assume les droits du propriétaire) Surfaces occupées par les services ministériels : 49 795 m² SUB
-
 <!-- tableau id=p143-t733 pages=143-144 -->
-Non contrôlé (l’État n’est ni propriétaire, ni n’assume les droits du propriétaire) Surfaces occupées par les services ministériels : 49 795 m² SUB
+- **Titre** : Non contrôlé (l’État n’est ni propriétaire, ni n’assume les droits du propriétaire) Surfaces occupées par les services ministériels : 49 795 m² SUB
 
 | Gestionnaires | Bâtiment d’enseignement | Bureau | Infrastructure | Local d’activité | Logement | Total (m² SUB) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5087,10 +4971,8 @@ Non contrôlé (l’État n’est ni propriétaire, ni n’assume les droits du 
 <!-- p. 144 -->
 <!-- entete-page: 144 Annexe au projet de loi de finances : Document de politique transversale -->
 
-#### Terrains non bâtis
-
 <!-- tableau id=p144-t208 pages=144 -->
-Terrains non bâtis
+- **Titre** : Terrains non bâtis
 
 | Gestionnaires | Terrain (m²) |
 | --- | --- |
@@ -5102,10 +4984,8 @@ Terrains non bâtis
 
 #### Contrôlé (l’État est propriétaire ou assume les droits du propriétaire)
 
-#### 1. Surfaces occupées par les services ministériels : 2 033 225 m² SUB
-
 <!-- tableau id=p144-t348 pages=144 -->
-\1. Surfaces occupées par les services ministériels : 2 033 225 m² SUB
+- **Titre** : 1. Surfaces occupées par les services ministériels : 2 033 225 m² SUB
 
 | Gestionnaires | Bâtiment culturel | Bâtiment d’enseignemen t | Bureau | Culte et monument | Infrastructur e | Local d’activité | Logement | Total (m2 SUB) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5121,10 +5001,8 @@ Terrains non bâtis
 | Total (m²SUB) | 1 040 | 37 708 | 1 857 378 | 0 | 72 | 108 511 | 28 517 | 2 033 225 |
 <!-- /tableau -->
 
-#### Terrains non bâtis
-
 <!-- tableau id=p144-t600 pages=144 -->
-Terrains non bâtis
+- **Titre** : Terrains non bâtis
 
 | Gestionnaires | Terrain (m²) |
 | --- | --- |
@@ -5133,10 +5011,8 @@ Terrains non bâtis
 | Total | 462 560 |
 <!-- /tableau -->
 
-#### 2. Valeur comptable du parc d’administration centrale et du parc déconcentré : 3 596 920 649 €
-
 <!-- tableau id=p144-t701 pages=144-145 -->
-\2. Valeur comptable du parc d’administration centrale et du parc déconcentré : 3 596 920 649 €
+- **Titre** : 2. Valeur comptable du parc d’administration centrale et du parc déconcentré : 3 596 920 649 €
 
 | Gestionnaire s | Valorisation ou travaux non rattachés à un bien | Bâtiment culturel | Bâtiment d’enseignemen t | Bureau | Culte et monumen t | Infrastructur e | Local d’activité | Logement | Terrain | Total en euros |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5158,7 +5034,7 @@ Terrains non bâtis
 #### Non contrôlé (l’État n’est ni propriétaire, ni n’assume les droits du propriétaire)
 
 <!-- tableau id=p145-t409 pages=145 -->
-Surfaces occupées par les services ministériels : 581 658 m² SUB.
+- **Titre** : Surfaces occupées par les services ministériels : 581 658 m² SUB.
 
 | Gestionnaires | Bâtiment culturel | Bâtiment d’enseignemen t | Bureau | Culte et monument | Infrastructure | Local d’activité | Logement | Total (m2 SUB) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5172,10 +5048,8 @@ Surfaces occupées par les services ministériels : 581 658 m² SUB.
 | Total (m2 SUB) | 0 | 0 | 545 080 | 0 | 1 211 | 18 703 | 16 664 | 581 658 |
 <!-- /tableau -->
 
-#### Terrains non bâtis
-
 <!-- tableau id=p145-t641 pages=145 -->
-Terrains non bâtis
+- **Titre** : Terrains non bâtis
 
 | Gestionnaires | Terrain (m²) |
 | --- | --- |
@@ -5288,10 +5162,8 @@ L’opération actuelle consiste au remplacement des menuiseries extérieures, p
 <!-- p. 149 -->
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 149 -->
 
-#### Dépenses immobilières globales de l’État
-
 <!-- tableau id=p149-t140 pages=149 -->
-Dépenses immobilières globales de l’État
+- **Titre** : Dépenses immobilières globales de l’État
 
 | Dépenses (CP en M€) | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -5308,10 +5180,8 @@ Dépenses immobilières globales de l’État
 | 9_Autres | 25,0 | 26,2 | 35,6 |
 <!-- /tableau -->
 
-#### Dépenses par programme
-
 <!-- tableau id=p149-t377 pages=149-151 -->
-Dépenses par programme
+- **Titre** : Dépenses par programme
 
 | Dépenses (CP en M€) | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -5395,10 +5265,8 @@ Dépenses par programme
 <!-- p. 151 -->
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 151 -->
 
-#### Investissement immobilier de l’État
-
 <!-- tableau id=p151-t200 pages=151 -->
-Investissement immobilier de l’État
+- **Titre** : Investissement immobilier de l’État
 
 |  | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -5439,7 +5307,7 @@ Surfaces occupées (services du ministère et ses opérateurs) : 3 519 524 m² S
 En complément, le ministère occupe 22 114 m² SUB à la maille de l’occupation au sein de bâtiments multi-occupés[2], les opérateurs du ministère 77 390 m² SUB à la maille de l’occupation. Contenance cadastrale des terrains (surface de terrains non bâtis) : 490 447 m².
 
 <!-- tableau id=p152-t207 pages=152 -->
-Répartition par typologie de biens en m² SUB :
+- **Titre** : Répartition par typologie de biens en m² SUB :
 
 | Type de biens | m² SUB |
 | --- | --- |
@@ -5455,10 +5323,8 @@ Répartition par typologie de biens en m² SUB :
 
 Les services régionaux (directions régionales de l’économie, de l’emploi, du travail et des solidarités) et départementaux (directions départementales de l’économie, de l’emploi, du travail et des solidarités) ne sont pas recensés ici.
 
-#### Contrôlé (l’État est propriétaire ou assume les droits du propriétaire) 1. Surfaces occupées par les services ministériels (biens propriété de l’État et mises à disposition) : 101 792 m² SUB
-
 <!-- tableau id=p152-t458 pages=152 -->
-Contrôlé (l’État est propriétaire ou assume les droits du propriétaire) 1. Surfaces occupées par les services ministériels (biens propriété de l’État et mises à disposition) : 101 792 m² SUB
+- **Titre** : Contrôlé (l’État est propriétaire ou assume les droits du propriétaire) 1. Surfaces occupées par les services ministériels (biens propriété de l’État et mises à disposition) : 101 792 m² SUB
 
 | Gestionnaires | Bâtiment d’enseignement | Bureau | Local d’activité | Logement | Total (m2 SUB) |
 | --- | --- | --- | --- | --- | --- |
@@ -5470,10 +5336,8 @@ Contrôlé (l’État est propriétaire ou assume les droits du propriétaire) 1
 
 Absence de données cadastrales sur le parc contrôlé (absence de terrains non bâtis).
 
-#### 2. Valeur nette comptable (VNC) du parc immobilier contrôlé par l’État (biens propriété de l’État et biens mis à disposition de l’État) : 870 970 186 €
-
 <!-- tableau id=p152-t653 pages=152 -->
-\2. Valeur nette comptable (VNC) du parc immobilier contrôlé par l’État (biens propriété de l’État et biens mis à disposition de l’État) : 870 970 186 €
+- **Titre** : 2. Valeur nette comptable (VNC) du parc immobilier contrôlé par l’État (biens propriété de l’État et biens mis à disposition de l’État) : 870 970 186 €
 
 | Gestionnaires | Bâtiment d’enseignement | Bureau | Local d’activité | Total en euros |
 | --- | --- | --- | --- | --- |
@@ -5490,10 +5354,8 @@ Absence de données cadastrales sur le parc contrôlé (absence de terrains non 
 
 #### Non contrôlé (l’État n’est ni propriétaire, ni n’assume les droits du propriétaire)
 
-#### Surface occupée par les services ministériels : 31 628 m² SUB
-
 <!-- tableau id=p153-t167 pages=153 -->
-Surface occupée par les services ministériels : 31 628 m² SUB
+- **Titre** : Surface occupée par les services ministériels : 31 628 m² SUB
 
 | Gestionnaires | Bureau | Local d’activité | Logement | Total (m² SUB) |
 | --- | --- | --- | --- | --- |
@@ -5528,10 +5390,8 @@ Le permis de démolir accordé par le Préfet des Hauts-de-Seine le 23 décembre
 
 Les dépenses présentées ci-dessous concernent l’État stricto sensu, hors EPN/opérateurs.
 
-#### Dépenses immobilières globales de l’État
-
 <!-- tableau id=p154-t259 pages=154 -->
-Dépenses immobilières globales de l’État
+- **Titre** : Dépenses immobilières globales de l’État
 
 | Dépenses (CP en M€) | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -5550,10 +5410,8 @@ Dépenses immobilières globales de l’État
 
 En 2023, les ministères sociaux ont quitté un site locatif de 24 806 m² et ont négocié un protocole d’accord de sortie de 9,2 M€ non pris en compte dans les dépenses ci-dessus.
 
-#### Dépenses de l’État par programme
-
 <!-- tableau id=p154-t526 pages=154-155 -->
-Dépenses de l’État par programme
+- **Titre** : Dépenses de l’État par programme
 
 | Dépenses (CP en M€) | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -5580,10 +5438,8 @@ Dépenses de l’État par programme
 <!-- p. 155 -->
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 155 -->
 
-#### Investissement immobilier de l’État
-
 <!-- tableau id=p155-t200 pages=155 -->
-Investissement immobilier de l’État
+- **Titre** : Investissement immobilier de l’État
 
 |  | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -5622,7 +5478,7 @@ Contenance cadastrale des terrains (surface de terrains non bâtis) : 17 611 042
 <!-- entete-page: 156 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p156-t140 pages=156 -->
-Répartition par typologie de biens en m² SUB :
+- **Titre** : Répartition par typologie de biens en m² SUB :
 
 | Type de biens | m² SUB |
 | --- | --- |
@@ -5641,10 +5497,8 @@ Les services régionaux (directions régionales de l’alimentation, de l’agri
 
 Contrôlé (l’État est propriétaire ou assume les droits du propriétaire).
 
-#### 1. Surfaces occupées par les services ministériels (biens propriété de l’État et mises à disposition) : 45 550 m² SUB
-
 <!-- tableau id=p156-t394 pages=156 -->
-\1. Surfaces occupées par les services ministériels (biens propriété de l’État et mises à disposition) : 45 550 m² SUB
+- **Titre** : 1. Surfaces occupées par les services ministériels (biens propriété de l’État et mises à disposition) : 45 550 m² SUB
 
 | Gestionnaires | Bâtiment d’enseignement | Bureau | Local d’activité | Logement | Total (m2 SUB) |
 | --- | --- | --- | --- | --- | --- |
@@ -5656,10 +5510,8 @@ Contrôlé (l’État est propriétaire ou assume les droits du propriétaire).
 
 Absence de données cadastrales sur le parc d’administration centrale contrôlé (absence de terrains non bâtis).
 
-#### 2. Valeur nette comptable (VNC) du parc immobilier contrôlé par l’État (biens propriété de l’État et biens mis à disposition de l’État) : 463 435 038 €
-
 <!-- tableau id=p156-t576 pages=156 -->
-\2. Valeur nette comptable (VNC) du parc immobilier contrôlé par l’État (biens propriété de l’État et biens mis à disposition de l’État) : 463 435 038 €
+- **Titre** : 2. Valeur nette comptable (VNC) du parc immobilier contrôlé par l’État (biens propriété de l’État et biens mis à disposition de l’État) : 463 435 038 €
 
 | Gestionnaires | Bâtiment d’enseignent | Bureau | Local d’activité | Logement | Terrain | Total en euros |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5717,10 +5569,8 @@ Le bâtiment rénové permettra de libérer intégralement, moyennant une densif
 
 #### III. Dépenses immobilières de l’État Les dépenses présentées ci-dessous concernent l’État stricto sensu, hors EPN/opérateurs.
 
-#### Dépenses immobilières globales de l’État
-
 <!-- tableau id=p158-t334 pages=158 -->
-Dépenses immobilières globales de l’État
+- **Titre** : Dépenses immobilières globales de l’État
 
 | Dépenses (CP en M€) | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -5737,10 +5587,8 @@ Dépenses immobilières globales de l’État
 | 9_Autres | 1,4 | 1,7 | 2,5 |
 <!-- /tableau -->
 
-#### Dépenses de l’État par programme
-
 <!-- tableau id=p158-t553 pages=158-159 -->
-Dépenses de l’État par programme
+- **Titre** : Dépenses de l’État par programme
 
 | Dépenses (CP en M€) | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -5781,10 +5629,8 @@ Dépenses de l’État par programme
 <!-- p. 159 -->
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 159 -->
 
-#### Investissement immobilier de l’État
-
 <!-- tableau id=p159-t429 pages=159 -->
-Investissement immobilier de l’État
+- **Titre** : Investissement immobilier de l’État
 
 |  | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -5821,7 +5667,7 @@ Indication des données de surface (m² SUB) à la maille du bâtiment. Le « co
 Surfaces occupées (EPN/opérateurs) : 21 867 606 m² SUB. En complément, les EPN/opérateurs du ministère occupent 261 984 m² SUB à la maille de l’occupation au sein de bâtiments multi-occupés[2] Contenance cadastrale des terrains (surface de terrains non bâtis) : 66 596 696 m².
 
 <!-- tableau id=p160-t341 pages=160 -->
-Répartition par typologie de biens en m² SUB :
+- **Titre** : Répartition par typologie de biens en m² SUB :
 
 | Type de biens | m2 SUB |
 | --- | --- |
@@ -5895,10 +5741,8 @@ Aubervilliers : campus Condorcet La phase 1 du campus Condorcet s’est achevée
 
 Les dépenses présentées ci-dessous concernent des projets immobiliers portés par l’État sur des biens dont il est propriétaire avant remise aux EPN/opérateurs sous la forme d’une convention d’utilisation à l’issue de la réception des travaux (entraînant la sortie du bien concerné du bilan de l’État et son entrée dans le bilan de l’EPN/opérateur).
 
-#### Dépenses de l’État par programme
-
 <!-- tableau id=p162-t507 pages=162 -->
-Dépenses de l’État par programme
+- **Titre** : Dépenses de l’État par programme
 
 | Dépenses (CP en M€) | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -5946,7 +5790,7 @@ Données en date du 31/12/2023 extraites de l’inventaire immobilier de l’Ét
 Surfaces occupées : 138 294 m² SUB. Contenance cadastrale des terrains (surface de terrains non bâtis) : 1 580 m².
 
 <!-- tableau id=p163-t625 pages=163 -->
-Répartition par typologie de biens en m² SUB :
+- **Titre** : Répartition par typologie de biens en m² SUB :
 
 | Type de biens | m² SUB |
 | --- | --- |
@@ -5970,10 +5814,8 @@ Parc contrôlé (l’État est propriétaire ou assume les droits du propriétai
 | Total (m² SUB) | 105 993 | 50 | 490 | 237 | 106 770 |
 <!-- /tableau -->
 
-#### Terrains non bâtis
-
 <!-- tableau id=p164-t230 pages=164 -->
-Terrains non bâtis
+- **Titre** : Terrains non bâtis
 
 | Gestionnaires | Terrain (m²) |
 | --- | --- |
@@ -5981,7 +5823,7 @@ Terrains non bâtis
 <!-- /tableau -->
 
 <!-- tableau id=p164-t308 pages=164 -->
-\2. Valeur nette comptable (VNC) du parc immobilier contrôlé par l’État (biens propriété de l’État et biens mis à disposition de l’État) : 404 279 001 €.
+- **Titre** : 2. Valeur nette comptable (VNC) du parc immobilier contrôlé par l’État (biens propriété de l’État et biens mis à disposition de l’État) : 404 279 001 €.
 
 | Gestionnaires | Valorisation ou travaux non rattachés à un bien | Bureau | Infrastructure | Local d’activité | Logement | Terrain | Total en euros |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5991,7 +5833,7 @@ Terrains non bâtis
 <!-- /tableau -->
 
 <!-- tableau id=p164-t482 pages=164 -->
-Non contrôlé (l’État n’est ni propriétaire, ni n’assume les droits du propriétaire) Surface occupée par les juridictions administratives : 31 524 m² SUB.
+- **Titre** : Non contrôlé (l’État n’est ni propriétaire, ni n’assume les droits du propriétaire) Surface occupée par les juridictions administratives : 31 524 m² SUB.
 
 | Gestionnaires | Bureau | Infrastructure | Local d’activité | Logement | Total (m² SUB) |
 | --- | --- | --- | --- | --- | --- |
@@ -6068,10 +5910,8 @@ Ce projet immobilier fait partie d’un projet plus global de nouveau rectorat d
 
 Année de réalisation : 2023 Année de mise en service : 2027 État d’avancement : élaboration des offres intermédiaires par les trois groupements admis à remettre une offre.
 
-#### III. Dépenses immobilières de l’État Dépenses immobilières globales de l’État
-
 <!-- tableau id=p166-t592 pages=166 -->
-III. Dépenses immobilières de l’État Dépenses immobilières globales de l’État
+- **Titre** : III. Dépenses immobilières de l’État Dépenses immobilières globales de l’État
 
 | Dépenses (CP en €) | 2022 | 2021 | 2023 |
 | --- | --- | --- | --- |
@@ -6112,10 +5952,8 @@ III. Dépenses immobilières de l’État Dépenses immobilières globales de l�
 | › 9_Autres | 0,0 | 0,0 | 0,0 |
 <!-- /tableau -->
 
-#### Investissement immobilier de l’État
-
 <!-- tableau id=p167-t418 pages=167 -->
-Investissement immobilier de l’État
+- **Titre** : Investissement immobilier de l’État
 
 |  | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -6144,7 +5982,7 @@ Données en date du 31/12/2023 extraites de l’inventaire immobilier de l’Ét
 Surfaces occupées : 60 595 m² SUB.
 
 <!-- tableau id=p168-t181 pages=168 -->
-Contenance cadastrale des terrains (surface de terrains non bâtis) : 140 m². Répartition par typologie de biens en m² SUB :
+- **Titre** : Contenance cadastrale des terrains (surface de terrains non bâtis) : 140 m². Répartition par typologie de biens en m² SUB :
 
 | Type de biens | m² SUB |
 | --- | --- |
@@ -6172,10 +6010,8 @@ Gestionnaires Bureau Infrastructure Local d’activité Terrain Total en euros
 
 Cour des Comptes 314 284 980 168 000 1 369 180 24 315 822 184
 
-#### Non contrôlé (l’État n’est ni propriétaire, ni n’assume les droits du propriétaire) Surface occupée par les juridictions financières : 16 327 m² SUB
-
 <!-- tableau id=p168-t580 pages=168 -->
-Non contrôlé (l’État n’est ni propriétaire, ni n’assume les droits du propriétaire) Surface occupée par les juridictions financières : 16 327 m² SUB
+- **Titre** : Non contrôlé (l’État n’est ni propriétaire, ni n’assume les droits du propriétaire) Surface occupée par les juridictions financières : 16 327 m² SUB
 
 | Gestionnaires | Bureau | Infrastructure | Local d’activité | Logement | Total (m² SUB) |
 | --- | --- | --- | --- | --- | --- |
@@ -6211,10 +6047,8 @@ Les leviers de performance énergétique sont les suivants :
 
 - l’installation de systèmes de pilotage pour permettre une gestion différenciée et optimisée des locaux. III. Dépenses immobilières de l’État
 
-#### Dépenses immobilières globales de l’État
-
 <!-- tableau id=p169-t430 pages=169 -->
-Dépenses immobilières globales de l’État
+- **Titre** : Dépenses immobilières globales de l’État
 
 | Dépenses (CP en €) | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -6230,10 +6064,8 @@ Dépenses immobilières globales de l’État
 | 9_Autres | 0,9 | 0,8 | 1,3 |
 <!-- /tableau -->
 
-#### Dépenses de l’État par programme
-
 <!-- tableau id=p169-t634 pages=169-170 -->
-Dépenses de l’État par programme
+- **Titre** : Dépenses de l’État par programme
 
 | Dépenses (CP en €) | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -6261,10 +6093,8 @@ Dépenses de l’État par programme
 <!-- p. 170 -->
 <!-- entete-page: 170 Annexe au projet de loi de finances : Document de politique transversale -->
 
-#### Investissement immobilier de l’État
-
 <!-- tableau id=p170-t296 pages=170 -->
-Investissement immobilier de l’État
+- **Titre** : Investissement immobilier de l’État
 
 |  | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -6407,7 +6237,7 @@ Le « contrôle » s’entend lorsque l’État est propriétaire ou exerce les 
 ### PROGRAMME P105 – Action de la France en Europe et dans le monde
 
 <!-- tableau id=p176-t203 pages=176 -->
-Mission : Action extérieure de l'État Responsable du programme : Frédéric MONDOLONI, Directeur général des affaires politiques et de sécurité
+- **Titre** : Mission : Action extérieure de l'État Responsable du programme : Frédéric MONDOLONI, Directeur général des affaires politiques et de sécurité
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6435,7 +6265,7 @@ Le programme 105 rassemble l’ensemble des moyens dévolus au ministère de l�
 ### PROGRAMME P185 – Diplomatie culturelle et d'influence
 
 <!-- tableau id=p177-t190 pages=177 -->
-Mission : Action extérieure de l'État Responsable du programme : Olivier RICHARD, Directeur général adjoint de la mondialisation (en l'absence de directeur général)
+- **Titre** : Mission : Action extérieure de l'État Responsable du programme : Olivier RICHARD, Directeur général adjoint de la mondialisation (en l'absence de directeur général)
 
 |  | Exécution 2023 | Exécution 2023 | LFI + LFRs 2024 | LFI + LFRs 2024 | PLF 2025 | PLF 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6469,7 +6299,7 @@ Le programme s’appuie sur une grande variété d’instruments et de partenair
 ### PROGRAMME P104 – Intégration et accès à la nationalité française
 
 <!-- tableau id=p178-t190 pages=178 -->
-Mission : Immigration, asile et intégration Responsable du programme : Éric JALON, Directeur général des étrangers en France
+- **Titre** : Mission : Immigration, asile et intégration Responsable du programme : Éric JALON, Directeur général des étrangers en France
 
 |  | Exécution 2023 | Exécution 2023 | LFI + LFRs 2024 | LFI + LFRs 2024 | PLF 2025 | PLF 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6490,7 +6320,7 @@ Le programme 104 contribue à la politique transversale à travers son opérateu
 ### PROGRAMME P303 – Immigration et asile
 
 <!-- tableau id=p178-t490 pages=178 -->
-Mission : Immigration, asile et intégration Responsable du programme : Éric JALON, Directeur général des étrangers en France
+- **Titre** : Mission : Immigration, asile et intégration Responsable du programme : Éric JALON, Directeur général des étrangers en France
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6515,7 +6345,7 @@ Office français de protection des réfugiés et apatrides (OFPRA).
 ### PROGRAMME P152 – Gendarmerie nationale
 
 <!-- tableau id=p179-t253 pages=179 -->
-Mission : Sécurités Responsable du programme : Général de corps d'armée André PETILLOT, Major général de la gendarmerie nationale
+- **Titre** : Mission : Sécurités Responsable du programme : Général de corps d'armée André PETILLOT, Major général de la gendarmerie nationale
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6534,7 +6364,7 @@ La gendarmerie nationale assure la paix et la sécurité publiques sur près de 
 ### PROGRAMME P161 – Sécurité civile
 
 <!-- tableau id=p179-t617 pages=179 -->
-Mission : Sécurités Responsable du programme : Julien MARION, Directeur général de la sécurité civile et de la gestion des crises
+- **Titre** : Mission : Sécurités Responsable du programme : Julien MARION, Directeur général de la sécurité civile et de la gestion des crises
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6567,7 +6397,7 @@ Agence du Numérique de Sécurité Civile (ANSC).
 ### PROGRAMME P176 – Police nationale
 
 <!-- tableau id=p180-t470 pages=180 -->
-Mission : Sécurités Responsable du programme : Frédéric VEAUX, Directeur général de la police nationale
+- **Titre** : Mission : Sécurités Responsable du programme : Frédéric VEAUX, Directeur général de la police nationale
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6608,7 +6438,7 @@ Placé sous la responsabilité du directeur général de la Police nationale (DG
 ### PROGRAMME P207 – Sécurité et éducation routières
 
 <!-- tableau id=p181-t334 pages=181 -->
-Mission : Sécurités Responsable du programme : Florence GUILLAUME, Déléguée à la sécurité routière
+- **Titre** : Mission : Sécurités Responsable du programme : Florence GUILLAUME, Déléguée à la sécurité routière
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6632,7 +6462,7 @@ Le programme 207 comporte trois actions. Les dépenses liées à l’immobilier 
 ### PROGRAMME P232 – Vie politique
 
 <!-- tableau id=p182-t190 pages=182 -->
-Mission : Administration générale et territoriale de l'État Responsable du programme : Didier MARTIN, Secrétaire général du ministère de l'Intérieur
+- **Titre** : Mission : Administration générale et territoriale de l'État Responsable du programme : Didier MARTIN, Secrétaire général du ministère de l'Intérieur
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6654,7 +6484,7 @@ Le programme 232, dont le secrétaire général est responsable, a notamment pou
 ### PROGRAMME P216 – Conduite et pilotage des politiques de l'intérieur
 
 <!-- tableau id=p183-t190 pages=183 -->
-Mission : Administration générale et territoriale de l'État Responsable du programme : Didier MARTIN, Secrétaire général du ministère de l'Intérieur et des Outre-mer
+- **Titre** : Mission : Administration générale et territoriale de l'État Responsable du programme : Didier MARTIN, Secrétaire général du ministère de l'Intérieur et des Outre-mer
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6681,7 +6511,7 @@ Le programme 216 porte les fonctions de pilotage du ministère de l’intérieur
 ### PROGRAMME P354 – Administration territoriale de l'État
 
 <!-- tableau id=p184-t190 pages=184 -->
-Mission : Administration générale et territoriale de l'État Responsable du programme : Didier MARTIN, Secrétaire général du ministère de l'Intérieur
+- **Titre** : Mission : Administration générale et territoriale de l'État Responsable du programme : Didier MARTIN, Secrétaire général du ministère de l'Intérieur
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6704,7 +6534,7 @@ Le programme 354 porte les ressources des services placés sous l’autorité de
 ### PROGRAMME P138 – Emploi outre-mer
 
 <!-- tableau id=p185-t190 pages=185 -->
-Mission : Outre-mer Responsable du programme : Olivier JACOB, Directeur général des outre-mer
+- **Titre** : Mission : Outre-mer Responsable du programme : Olivier JACOB, Directeur général des outre-mer
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6729,7 +6559,7 @@ L’objectif du programme 138 est de faciliter la création d’emploi et l’ac
 ### PROGRAMME P149 – Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt
 
 <!-- tableau id=p186-t190 pages=186 -->
-Mission : Agriculture, alimentation, forêt et affaires rurales Responsable du programme : Philippe Duclaud, Directeur général de la performance économique et environnementale des entreprises
+- **Titre** : Mission : Agriculture, alimentation, forêt et affaires rurales Responsable du programme : Philippe Duclaud, Directeur général de la performance économique et environnementale des entreprises
 
 |  | Exécution 2023 | Exécution 2023 | LFI + LFRs 2024 | LFI + LFRs 2024 | PLF 2025 | PLF 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6779,7 +6609,7 @@ Le programme s’articule autour de 8 actions (adaptation des filières à l’�
 ### PROGRAMME P206 – Sécurité et qualité sanitaires de l'alimentation
 
 <!-- tableau id=p187-t298 pages=187 -->
-Mission : Agriculture, alimentation, forêt et affaires rurales Responsable du programme : Maud FAIPOUX, Directrice générale de l'alimentation
+- **Titre** : Mission : Agriculture, alimentation, forêt et affaires rurales Responsable du programme : Maud FAIPOUX, Directrice générale de l'alimentation
 
 |  | Exécution 2023 | Exécution 2023 | LFI + LFRs 2024 | LFI + LFRs 2024 | PLF 2025 | PLF 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6837,7 +6667,7 @@ L’agence nationale chargée de la sécurité sanitaire, de l’alimentation, d
 ### PROGRAMME P215 – Conduite et pilotage des politiques de l'agriculture
 
 <!-- tableau id=p188-t462 pages=188 -->
-Mission : Agriculture, alimentation, forêt et affaires rurales Responsable du programme : Cécile BIGOT-DEKEYZER, Secrétaire générale
+- **Titre** : Mission : Agriculture, alimentation, forêt et affaires rurales Responsable du programme : Cécile BIGOT-DEKEYZER, Secrétaire générale
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6862,7 +6692,7 @@ L’institut national de formation professionnelle du ministère de l’agricult
 ### PROGRAMME P142 – Enseignement supérieur et recherche agricoles
 
 <!-- tableau id=p189-t217 pages=189 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Benoît BONAIMÉ, Directeur général de l'enseignement et de la recherche
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Benoît BONAIMÉ, Directeur général de l'enseignement et de la recherche
 
 |  | Exécution 2023 | Exécution 2023 | LFI + LFRs 2024 | LFI + LFRs 2024 | PLF 2025 | PLF 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6902,7 +6732,7 @@ Par ailleurs, un opérateur est rattaché à titre secondaire au programme :
 ### PROGRAMME P169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation
 
 <!-- tableau id=p190-t204 pages=190 -->
-Mission : Anciens combattants, mémoire et liens avec la Nation Responsable du programme : Christophe MAURIET, Secrétaire général pour l'administration
+- **Titre** : Mission : Anciens combattants, mémoire et liens avec la Nation Responsable du programme : Christophe MAURIET, Secrétaire général pour l'administration
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6932,7 +6762,7 @@ Au sein de la mission « anciens combattants, mémoire et liens avec la nation �
 ### PROGRAMME P144 – Environnement et prospective de la politique de défense
 
 <!-- tableau id=p191-t190 pages=191 -->
-Mission : Défense Responsable du programme : Alice RUFO, Directrice générale des relations internationales et de la stratégie
+- **Titre** : Mission : Défense Responsable du programme : Alice RUFO, Directrice générale des relations internationales et de la stratégie
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6976,7 +6806,7 @@ Les opérateurs rattachés au programme 144 sont les suivants :
 ### PROGRAMME P178 – Préparation et emploi des forces
 
 <!-- tableau id=p192-t190 pages=192 -->
-Mission : Défense Responsable du programme : Général d'armée Thierry Burkhard, Chef d'état-major des armées
+- **Titre** : Mission : Défense Responsable du programme : Général d'armée Thierry Burkhard, Chef d'état-major des armées
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7081,7 +6911,7 @@ Au sein de la mission « défense », le programme 212 est placé sous la respon
 ### PROGRAMME P146 – Équipement des forces
 
 <!-- tableau id=p195-t556 pages=195 -->
-Mission : Défense Responsable du programme : Général d'armée Thierry BURKHARD / Emmanuel CHIVA, Chef d'état-major des armées / Délégué général pour l'armement
+- **Titre** : Mission : Défense Responsable du programme : Général d'armée Thierry BURKHARD / Emmanuel CHIVA, Chef d'état-major des armées / Délégué général pour l'armement
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7106,7 +6936,7 @@ Le programme 146 a pour principale mission de mettre à la disposition des armé
 ### PROGRAMME P175 – Patrimoines
 
 <!-- tableau id=p196-t290 pages=196 -->
-Mission : Culture Responsable du programme : Jean-François Hebert, Directeur général des patrimoines et de l'architecture
+- **Titre** : Mission : Culture Responsable du programme : Jean-François Hebert, Directeur général des patrimoines et de l'architecture
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7137,7 +6967,7 @@ La politique de l’État en matière de patrimoine culturel et d’architecture
 ### PROGRAMME P131 – Création
 
 <!-- tableau id=p197-t190 pages=197 -->
-Mission : Culture Responsable du programme : Christopher MILES, Directeur général de la création artistique
+- **Titre** : Mission : Culture Responsable du programme : Christopher MILES, Directeur général de la création artistique
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7160,7 +6990,7 @@ La mise en œuvre du programme s’appuie également sur les 15 opérateurs de l
 ### PROGRAMME P224 – Soutien aux politiques du ministère de la culture
 
 <!-- tableau id=p197-t635 pages=197 -->
-Mission : Culture Responsable du programme : Aude ACCARY-BONNERY, Secrétaire générale adjointe
+- **Titre** : Mission : Culture Responsable du programme : Aude ACCARY-BONNERY, Secrétaire générale adjointe
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7183,7 +7013,7 @@ Le programme 224, depuis 2021, est intitulé « soutien aux politiques du minist
 ### PROGRAMME P361 – Transmission des savoirs et démocratisation de la culture
 
 <!-- tableau id=p198-t328 pages=198 -->
-Mission : Culture Responsable du programme : Noël CORBIN, Délégué général à la transmission, aux territoires et à la démocratie culturelle
+- **Titre** : Mission : Culture Responsable du programme : Noël CORBIN, Délégué général à la transmission, aux territoires et à la démocratie culturelle
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7208,7 +7038,7 @@ La mise en œuvre du programme s’appuie également sur les 39 opérateurs de l
 ### PROGRAMME P334 – Livre et industries culturelles
 
 <!-- tableau id=p199-t190 pages=199 -->
-Mission : Médias, livre et industries culturelles Responsable du programme : Florence PHILBERT, Directrice générale des médias et des industries culturelles
+- **Titre** : Mission : Médias, livre et industries culturelles Responsable du programme : Florence PHILBERT, Directrice générale des médias et des industries culturelles
 
 |  | Exécution 2023 | Exécution 2023 | LFI + LFRs 2024 | LFI + LFRs 2024 | PLF 2025 | PLF 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7225,7 +7055,7 @@ Le programme 334 ne supporte que marginalement des dépenses immobilières. Les 
 ### PROGRAMME P126 – Conseil économique, social et environnemental
 
 <!-- tableau id=p199-t456 pages=199 -->
-Mission : Conseil et contrôle de l'État Responsable du programme : Thierry BEAUDET, Président du Conseil économique, social et environnemental
+- **Titre** : Mission : Conseil et contrôle de l'État Responsable du programme : Thierry BEAUDET, Président du Conseil économique, social et environnemental
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7244,7 +7074,7 @@ Le Conseil économique, social et environnemental (CESE) est la troisième assem
 ### PROGRAMME P164 – Cour des comptes et autres juridictions financières
 
 <!-- tableau id=p200-t190 pages=200 -->
-Mission : Conseil et contrôle de l'État Responsable du programme : Pierre MOSCOVICI, Premier président de la Cour des comptes
+- **Titre** : Mission : Conseil et contrôle de l'État Responsable du programme : Pierre MOSCOVICI, Premier président de la Cour des comptes
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7273,7 +7103,7 @@ Les chambres régionales et territoriales des comptes remplissent, à l’égard
 ### PROGRAMME P165 – Conseil d'État et autres juridictions administratives
 
 <!-- tableau id=p201-t190 pages=201 -->
-Mission : Conseil et contrôle de l'État Responsable du programme : Didier-Roland TABUTEAU, Vice-président du Conseil d'État
+- **Titre** : Mission : Conseil et contrôle de l'État Responsable du programme : Didier-Roland TABUTEAU, Vice-président du Conseil d'État
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7298,7 +7128,7 @@ Le programme 165 regroupe les moyens affectés au Conseil d’État (CE), aux co
 ### PROGRAMME P129 – Coordination du travail gouvernemental
 
 <!-- tableau id=p202-t190 pages=202 -->
-Mission : Direction de l'action du Gouvernement Responsable du programme : Claire LANDAIS, Secrétaire générale du Gouvernement
+- **Titre** : Mission : Direction de l'action du Gouvernement Responsable du programme : Claire LANDAIS, Secrétaire générale du Gouvernement
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7334,7 +7164,7 @@ Sont rattachés au périmètre :
 ### PROGRAMME P308 – Protection des droits et libertés
 
 <!-- tableau id=p203-t190 pages=203 -->
-Mission : Direction de l'action du Gouvernement Responsable du programme : Claire LANDAIS, Secrétaire générale du Gouvernement
+- **Titre** : Mission : Direction de l'action du Gouvernement Responsable du programme : Claire LANDAIS, Secrétaire générale du Gouvernement
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7359,7 +7189,7 @@ Placé sous la responsabilité du secrétaire générale du Gouvernement, le pro
 ### PROGRAMME P203 – Infrastructures et services de transports
 
 <!-- tableau id=p204-t190 pages=204 -->
-Mission : Écologie, développement et mobilité durables Responsable du programme : Rodolphe GINTZ, Directeur général des infrastructures, des transports et des mobilités
+- **Titre** : Mission : Écologie, développement et mobilité durables Responsable du programme : Rodolphe GINTZ, Directeur général des infrastructures, des transports et des mobilités
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7388,7 +7218,7 @@ Le programme 203 porte à la fois sur les infrastructures et sur les services de
 ### PROGRAMME P205 – Affaires maritimes, pêche et aquaculture
 
 <!-- tableau id=p205-t190 pages=205 -->
-Mission : Écologie, développement et mobilité durables Responsable du programme : Eric BANEL, Directeur général des affaires maritimes, de la pêche et de l'aquaculture
+- **Titre** : Mission : Écologie, développement et mobilité durables Responsable du programme : Eric BANEL, Directeur général des affaires maritimes, de la pêche et de l'aquaculture
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7416,7 +7246,7 @@ Unique opérateur du programme 205, l’École nationale supérieure maritime (E
 ### PROGRAMME P159 – Expertise, information géographique et météorologie
 
 <!-- tableau id=p206-t190 pages=206 -->
-Mission : Écologie, développement et mobilité durables Responsable du programme : Brice HUET, Commissaire général au développement durable
+- **Titre** : Mission : Écologie, développement et mobilité durables Responsable du programme : Brice HUET, Commissaire général au développement durable
 
 |  | Exécution 2023 | Exécution 2023 | LFI + LFRs 2024 | LFI + LFRs 2024 | PLF 2025 | PLF 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7437,7 +7267,7 @@ Le programme 159 ne participe pas directement à la politique immobilière de l�
 ### PROGRAMME P181 – Prévention des risques
 
 <!-- tableau id=p206-t508 pages=206 -->
-Mission : Écologie, développement et mobilité durables Responsable du programme : Cédric BOURILLET, Directeur général de la prévention des risques
+- **Titre** : Mission : Écologie, développement et mobilité durables Responsable du programme : Cédric BOURILLET, Directeur général de la prévention des risques
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7476,7 +7306,7 @@ Au 1er janvier 2025, l’ASN est fusionnée avec l’Institut de radioprotection
 ### PROGRAMME P235 – Sûreté nucléaire et radioprotection
 
 <!-- tableau id=p207-t486 pages=207 -->
-Mission : Écologie, développement et mobilité durables Responsable du programme : Cédric Bourillet, Directeur général de la prévention des risques
+- **Titre** : Mission : Écologie, développement et mobilité durables Responsable du programme : Cédric Bourillet, Directeur général de la prévention des risques
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7542,7 +7372,7 @@ L’école nationale des ponts et chaussées (ENPC) et l’école nationale des 
 ### PROGRAMME P190 – Recherche dans les domaines de l'énergie, du développement et de la mobilité durables
 
 <!-- tableau id=p209-t340 pages=209 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Brice HUET, Commissaire général au développement durable
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Brice HUET, Commissaire général au développement durable
 
 |  | Exécution 2023 | Exécution 2023 | LFI + LFRs 2024 | LFI + LFRs 2024 | PLF 2025 | PLF 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7572,7 +7402,7 @@ Le programme 190 ne dispose pas de politique immobilière en propre. Les axes st
 ### PROGRAMME P197 – Régimes de retraite et de sécurité sociale des marins
 
 <!-- tableau id=p210-t190 pages=210 -->
-Mission : Régimes sociaux et de retraite Responsable du programme : Eric BANEL, Directeur général des affaires maritimes, de la pêche et de l'aquaculture
+- **Titre** : Mission : Régimes sociaux et de retraite Responsable du programme : Eric BANEL, Directeur général des affaires maritimes, de la pêche et de l'aquaculture
 
 |  | Exécution 2023 | Exécution 2023 | LFI + LFRs 2024 | LFI + LFRs 2024 | PLF 2025 | PLF 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7587,7 +7417,7 @@ Le programme 197 contribue à la politique transversale à travers son opérateu
 ### PROGRAMME P613 – Soutien aux prestations de l'aviation civile
 
 <!-- tableau id=p210-t437 pages=210 -->
-Mission : Contrôle et exploitation aériens Responsable du programme : Aline PILLAN, Secrétaire générale de la direction générale de l'aviation civile
+- **Titre** : Mission : Contrôle et exploitation aériens Responsable du programme : Aline PILLAN, Secrétaire générale de la direction générale de l'aviation civile
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7612,7 +7442,7 @@ Le programme 613 exerce au bénéfice des programmes opérationnels de la missio
 ### PROGRAMME P134 – Développement des entreprises et régulations
 
 <!-- tableau id=p211-t190 pages=211 -->
-Mission : Économie Responsable du programme : Anne BLONDY - TOURET, Secrétaire générale
+- **Titre** : Mission : Économie Responsable du programme : Anne BLONDY - TOURET, Secrétaire générale
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7647,7 +7477,7 @@ Les politiques menées par le programme 134 ont pour finalité d’assurer la mi
 ### PROGRAMME P220 – Statistiques et études économiques
 
 <!-- tableau id=p212-t190 pages=212 -->
-Mission : Économie Responsable du programme : Jean-Luc TAVERNIER, Directeur général de l'Insee
+- **Titre** : Mission : Économie Responsable du programme : Jean-Luc TAVERNIER, Directeur général de l'Insee
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7665,7 +7495,7 @@ Le programme 220 couvre l’activité de fourniture d’informations statistique
 ### PROGRAMME P156 – Gestion fiscale et financière de l'État et du secteur public local
 
 <!-- tableau id=p212-t527 pages=212 -->
-Mission : Gestion des finances publiques Responsable du programme : Amélie VERDIER, Directrice générale des Finances publiques
+- **Titre** : Mission : Gestion des finances publiques Responsable du programme : Amélie VERDIER, Directrice générale des Finances publiques
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7691,7 +7521,7 @@ Le programme 156 regroupe les moyens consacrés aux opérations de recettes (ass
 ### PROGRAMME P218 – Conduite et pilotage des politiques économiques et financières
 
 <!-- tableau id=p213-t290 pages=213 -->
-Mission : Gestion des finances publiques Responsable du programme : Anne BLONDY-TOURET, Secrétaire générale
+- **Titre** : Mission : Gestion des finances publiques Responsable du programme : Anne BLONDY-TOURET, Secrétaire générale
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7713,7 +7543,7 @@ Le programme 218 assure l’impulsion des politiques publiques menées par le mi
 ### PROGRAMME P302 – Facilitation et sécurisation des échanges
 
 <!-- tableau id=p214-t190 pages=214 -->
-Mission : Gestion des finances publiques Responsable du programme : Florian COLAS, Directeur général des douanes et droits indirects
+- **Titre** : Mission : Gestion des finances publiques Responsable du programme : Florian COLAS, Directeur général des douanes et droits indirects
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7743,7 +7573,7 @@ Le programme 302 regroupe l’ensemble des actions de la direction générale de
 ### PROGRAMME P192 – Recherche et enseignement supérieur en matière économique et industrielle
 
 <!-- tableau id=p215-t190 pages=215 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Thomas COURBE, Directeur général des entreprises
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Thomas COURBE, Directeur général des entreprises
 
 |  | Exécution 2023 | Exécution 2023 | LFI + LFRs 2024 | LFI + LFRs 2024 | PLF 2025 | PLF 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7768,7 +7598,7 @@ Les opérateurs contribuant à ce programme sont le groupe mines télécom, le g
 ### PROGRAMME P723 – Opérations immobilières et entretien des bâtiments de l'État
 
 <!-- tableau id=p215-t609 pages=215 -->
-Mission : Gestion du patrimoine immobilier de l'État Responsable du programme : Alain RESPLANDY-BERNARD, Directeur de l'immobilier de l’État
+- **Titre** : Mission : Gestion du patrimoine immobilier de l'État Responsable du programme : Alain RESPLANDY-BERNARD, Directeur de l'immobilier de l’État
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7789,7 +7619,7 @@ Le programme 723 finance, grâce aux recettes issues des produits de cessions d�
 ### PROGRAMME P721 – Contribution des cessions immobilières au désendettement de l'État
 
 <!-- tableau id=p216-t303 pages=216 -->
-Mission : Gestion du patrimoine immobilier de l'État Responsable du programme : Alain RESPLANDY-BERNARD, Directeur de l'immobilier de l’État
+- **Titre** : Mission : Gestion du patrimoine immobilier de l'État Responsable du programme : Alain RESPLANDY-BERNARD, Directeur de l'immobilier de l’État
 
 |  | Exécution 2023 | Exécution 2023 | LFI + LFRs 2024 | LFI + LFRs 2024 | PLF 2025 | PLF 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7806,7 +7636,7 @@ Le programme 721 concerne la contribution au désendettement de l’État perçu
 ### PROGRAMME P348 – Performance et résilience des bâtiments de l'État et de ses opérateurs
 
 <!-- tableau id=p216-t614 pages=216 -->
-Mission : Transformation et fonction publiques Responsable du programme : Alain Resplandy-Bernard, Directeur de l'immobilier de l'Etat
+- **Titre** : Mission : Transformation et fonction publiques Responsable du programme : Alain Resplandy-Bernard, Directeur de l'immobilier de l'Etat
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7823,7 +7653,7 @@ Mission : Transformation et fonction publiques Responsable du programme : Alain 
 ### PROGRAMME P362 – Écologie
 
 <!-- tableau id=p217-t190 pages=217 -->
-Mission : Plan de relance Responsable du programme : Thomas Espeillac, Sous-directeur à la direction du budget
+- **Titre** : Mission : Plan de relance Responsable du programme : Thomas Espeillac, Sous-directeur à la direction du budget
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7842,7 +7672,7 @@ Mission : Plan de relance Responsable du programme : Thomas Espeillac, Sous-dire
 ### PROGRAMME P166 – Justice judiciaire
 
 <!-- tableau id=p217-t529 pages=217 -->
-Mission : Justice Responsable du programme : Roland de Lesquen, Directeur adjoint des services judiciaires
+- **Titre** : Mission : Justice Responsable du programme : Roland de Lesquen, Directeur adjoint des services judiciaires
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7870,7 +7700,7 @@ Les services judiciaires ont pour mission de rendre la justice en matière civil
 ### PROGRAMME P107 – Administration pénitentiaire
 
 <!-- tableau id=p218-t353 pages=218 -->
-Mission : Justice Responsable du programme : Sébastien CAUWEL, Directeur de l'administration pénitentiaire
+- **Titre** : Mission : Justice Responsable du programme : Sébastien CAUWEL, Directeur de l'administration pénitentiaire
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7892,7 +7722,7 @@ Sous l’autorité du garde des Sceaux, ministre de la justice, et avec le conco
 ### PROGRAMME P182 – Protection judiciaire de la jeunesse
 
 <!-- tableau id=p219-t190 pages=219 -->
-Mission : Justice Responsable du programme : Caroline NISAND, Directrice de la protection judiciaire de la jeunesse
+- **Titre** : Mission : Justice Responsable du programme : Caroline NISAND, Directrice de la protection judiciaire de la jeunesse
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7914,7 +7744,7 @@ Le programme 182 finance les opérations d’investissement et l’ensemble des 
 ### PROGRAMME P310 – Conduite et pilotage de la politique de la justice
 
 <!-- tableau id=p220-t190 pages=220 -->
-Mission : Justice Responsable du programme : Carine CHEVRIER, Secrétaire générale du ministère de la justice
+- **Titre** : Mission : Justice Responsable du programme : Carine CHEVRIER, Secrétaire générale du ministère de la justice
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7938,7 +7768,7 @@ Placé sous la responsabilité de la secrétaire générale du ministère de la 
 ### PROGRAMME P214 – Soutien de la politique de l'éducation nationale
 
 <!-- tableau id=p221-t190 pages=221 -->
-Mission : Enseignement scolaire Responsable du programme : Thierry LE GOFF, Secrétaire général
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Thierry LE GOFF, Secrétaire général
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7980,7 +7810,7 @@ Les opérateurs rattachés au programme 214 sont les suivants :
 ### PROGRAMME P150 – Formations supérieures et recherche universitaire
 
 <!-- tableau id=p222-t190 pages=222 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Olivier GINEZ, Directeur général de l’enseignement supérieur et de l’insertion professionnelle
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Olivier GINEZ, Directeur général de l’enseignement supérieur et de l’insertion professionnelle
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8018,7 +7848,7 @@ La politique publique financée sur ce programme a pour premiers objectifs de r�
 ### PROGRAMME P231 – Vie étudiante
 
 <!-- tableau id=p223-t190 pages=223 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Olivier GINEZ, Directeur général de l'enseignement supérieur et de l'insertion professionnelle
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Olivier GINEZ, Directeur général de l'enseignement supérieur et de l'insertion professionnelle
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8049,7 +7879,7 @@ Le réseau des œuvres universitaires (CNOUS et CROUS) intervient tant sur le ch
 ### PROGRAMME P172 – Recherches scientifiques et technologiques pluridisciplinaires
 
 <!-- tableau id=p224-t190 pages=224 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Claire GIRY, Directrice générale de la recherche et de l'innovation
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Claire GIRY, Directrice générale de la recherche et de l'innovation
 
 |  | Exécution 2023 | Exécution 2023 | LFI + LFRs 2024 | LFI + LFRs 2024 | PLF 2025 | PLF 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8117,7 +7947,7 @@ Ce sont les établissements publics sous la tutelle de la DGRI qui exécutent de
 ### PROGRAMME P193 – Recherche spatiale
 
 <!-- tableau id=p225-t496 pages=225 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Thomas COURBE, Directeur général des entreprises
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Thomas COURBE, Directeur général des entreprises
 
 |  | Exécution 2023 | Exécution 2023 | LFI + LFRs 2024 | LFI + LFRs 2024 | PLF 2025 | PLF 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8153,7 +7983,7 @@ Le programme 193 vise à promouvoir l’innovation, le développement des filiè
 ### PROGRAMME P102 – Accès et retour à l'emploi
 
 <!-- tableau id=p226-t340 pages=226 -->
-Mission : Travail, emploi et administration des ministères sociaux Responsable du programme : , Délégation générale à l'emploi et à la formation professionnelle
+- **Titre** : Mission : Travail, emploi et administration des ministères sociaux Responsable du programme : , Délégation générale à l'emploi et à la formation professionnelle
 
 |  | Exécution 2023 | Exécution 2023 | LFI + LFRs 2024 | LFI + LFRs 2024 | PLF 2025 | PLF 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8183,7 +8013,7 @@ Le programme a pour objectif de faciliter l’accès ou le retour à l’emploi 
 ### PROGRAMME P103 – Accompagnement des mutations économiques et développement de l'emploi
 
 <!-- tableau id=p227-t190 pages=227 -->
-Mission : Travail, emploi et administration des ministères sociaux Responsable du programme : , Délégation générale à l'emploi et à la formation professionnelle
+- **Titre** : Mission : Travail, emploi et administration des ministères sociaux Responsable du programme : , Délégation générale à l'emploi et à la formation professionnelle
 
 |  | Exécution 2023 | Exécution 2023 | LFI + LFRs 2024 | LFI + LFRs 2024 | PLF 2025 | PLF 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8217,7 +8047,7 @@ Le programme a pour objectif de favoriser l’anticipation des mutations économ
 ### PROGRAMME P155 – Soutien des ministères sociaux
 
 <!-- tableau id=p228-t190 pages=228 -->
-Mission : Travail, emploi et administration des ministères sociaux Responsable du programme : Francis Le GALLOU, Directeur des finances, des achats et des services
+- **Titre** : Mission : Travail, emploi et administration des ministères sociaux Responsable du programme : Francis Le GALLOU, Directeur des finances, des achats et des services
 
 | Numéro et intitulé de l'action | Exécution 2023 › Autorisations d'engagement | Exécution 2023 › Crédits de paiement | LFI + LFRs 2024 › Autorisations d'engagement | LFI + LFRs 2024 › Crédits de paiement | PLF 2025 › Autorisations d'engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8521,7 +8351,7 @@ L’évolution à la baisse des surfaces du parc domanial en 2018 s’explique p
 |  | 2022 | 43 554 569 | 257 121 | 5 265 543 | 7 302 530 | 56 379 763 |
 |  | 2023 | 43 917 486 | 268 122 | 5 228 511 | 7 698 607 | 57 112 726 |
 
-* Fusion à compter de l’année 2019 : « Affaires sociales Travail » = « Travail » + « Santé Sport » + « Logement Ville ». ** Fusion à compter de l’année 2019 : « Économie – Finances » = « Économie et Finances » + « Action et comptes publics » + « Pouvoirs publics ». *** Multi-occupation par l’État : bien dont au moins l’un des occupants est un service de l’État. VENTILATION PAR RÉGION ET PAR PROPRIÉTAIRE
+- **Note** : * Fusion à compter de l’année 2019 : « Affaires sociales Travail » = « Travail » + « Santé Sport » + « Logement Ville ». ** Fusion à compter de l’année 2019 : « Économie – Finances » = « Économie et Finances » + « Action et comptes publics » + « Pouvoirs publics ». *** Multi-occupation par l’État : bien dont au moins l’un des occupants est un service de l’État. VENTILATION PAR RÉGION ET PAR PROPRIÉTAIRE
 <!-- /tableau -->
 
 <!-- p. 237 -->
@@ -8908,7 +8738,7 @@ Les opérateurs de l’État occupent majoritairement des surfaces qui sont la p
 |  | 2022 | 19 317 101 | 7 819 774 | 2 107 768 | 3 456 822 | 32 701 465 |
 |  | 2023 | 19 223 076 | 8 298 824 | 2 031 665 | 3 512 666 | 33 066 231 |
 
-* Fusion à compter de l’année 2019 : « Affaires sociales Travail » = « Travail » + « Santé Sport » + « Logement Ville » ** Fusion à compter de l’année 2019 : « Économie – Finances » = « Économie et Finances » + « Action et comptes publics » + « Pouvoirs publics » *** Multi-occupation par les opérateurs de l’État : bien dont aucun occupant n’est un service de l’État et dont au moins l’un des occupants est un opérateur.
+- **Note** : * Fusion à compter de l’année 2019 : « Affaires sociales Travail » = « Travail » + « Santé Sport » + « Logement Ville » ** Fusion à compter de l’année 2019 : « Économie – Finances » = « Économie et Finances » + « Action et comptes publics » + « Pouvoirs publics » *** Multi-occupation par les opérateurs de l’État : bien dont aucun occupant n’est un service de l’État et dont au moins l’un des occupants est un opérateur.
 <!-- /tableau -->
 
 <!-- p. 245 -->
@@ -9308,7 +9138,7 @@ En 2023, le parc immobilier de type « bureau » est principalement occupé par 
 VENTILATION PAR RÉGION ET PAR PROPRIÉTAIRE
 
 <!-- tableau id=p254-t290 pages=254-256 -->
-Plus du quart du parc immobilier de type « bureau » occupé par l’État est situé en Île-de-France (28 %).
+- **Titre** : Plus du quart du parc immobilier de type « bureau » occupé par l’État est situé en Île-de-France (28 %).
 
 | Région | Année | Propriétaire État | Propriétaire opérateur | Propriétaire collectivité territoriale | Propriétaire autre | Total (en m² SUB arrondi à l’unité la plus proche) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9586,7 +9416,7 @@ Le parc immobilier de type « bureau » est majoritairement occupé par les opé
 |  | 2022 | 1 020 054 | 1 514 737 | 240 417 | 1 554 852 | 4 330 059 |
 |  | 2023 | 985 667 | 1 541 296 | 237 697 | 1 558 351 | 4 323 011 |
 
-* Fusion à compter de l’année 2019 : « Affaires sociales Travail » = « Travail » + « Santé Sport » + « Logement Ville ». ** Fusion à compter de l’année 2019 : « Économie – Finances » = « Économie et Finances » + « Action et comptes publics » + « Pouvoirs publics ». *** Multi-occupation par les opérateurs de l’État : bien dont aucun occupant n’est un service de l’État et dont au moins l’un des occupants est un opérateur.
+- **Note** : * Fusion à compter de l’année 2019 : « Affaires sociales Travail » = « Travail » + « Santé Sport » + « Logement Ville ». ** Fusion à compter de l’année 2019 : « Économie – Finances » = « Économie et Finances » + « Action et comptes publics » + « Pouvoirs publics ». *** Multi-occupation par les opérateurs de l’État : bien dont aucun occupant n’est un service de l’État et dont au moins l’un des occupants est un opérateur.
 <!-- /tableau -->
 
 <!-- p. 259 -->
@@ -9758,7 +9588,7 @@ La ventilation par ministère résulte du rattachement des immobilisations aux d
 |  | 2022 | 61 924 125 665 | 11 402 765 835 | 73 326 891 500 |
 |  | 2023 | 62 456 523 350 | 11 270 307 173 | 73 726 830 523 |
 
-* Fusion à compter de l’année 2019 : « Affaires sociales Travail » = « Travail » + « Santé Sport » + « Logement Ville » ** Fusion à compter de l’année 2019 : « Économie – Finances » = « Économie et Finances » + « Action et comptes publics » + « Pouvoirs publics ».
+- **Note** : * Fusion à compter de l’année 2019 : « Affaires sociales Travail » = « Travail » + « Santé Sport » + « Logement Ville » ** Fusion à compter de l’année 2019 : « Économie – Finances » = « Économie et Finances » + « Action et comptes publics » + « Pouvoirs publics ».
 <!-- /tableau -->
 
 <!-- p. 264 -->
@@ -10173,7 +10003,7 @@ La valeur du parc domanial de type « bureau » contrôlé par l’État dépend
 |  | 2022 | 23 626 634 133 | 7 340 639 347 | 30 967 273 480 |
 |  | 2023 | 24 539 128 623 | 7 070 232 597 | 31 609 361 220 |
 
-* Fusion à compter de l’année 2019 : « Affaires sociales Travail » = « Travail » + « Santé Sport » + « Logement Ville » ** Fusion à compter de l’année 2019 : « Économie – Finances » = « Économie et Finances » + « Action et comptes publics » + « Pouvoirs publics ». VENTILATION PAR RÉGION
+- **Note** : * Fusion à compter de l’année 2019 : « Affaires sociales Travail » = « Travail » + « Santé Sport » + « Logement Ville » ** Fusion à compter de l’année 2019 : « Économie – Finances » = « Économie et Finances » + « Action et comptes publics » + « Pouvoirs publics ». VENTILATION PAR RÉGION
 <!-- /tableau -->
 
 <!-- p. 272 -->

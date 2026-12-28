@@ -147,10 +147,9 @@ La formation professionnelle est un enjeu majeur de l’objectif de sécurisatio
 <!-- p. 9 -->
 <!-- entete-page: PLF 2015 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Travail et emploi 9 -->
 
-### ÉVOLUTION DES CRÉDITS POUR 2015-2017
-
-<!-- tableau id=p009-t153 pages=9 unite="(en millions d’euros)" -->
-ÉVOLUTION DES CRÉDITS POUR 2015-2017
+<!-- tableau id=p009-t153 pages=9 -->
+- **Titre** : ÉVOLUTION DES CRÉDITS POUR 2015-2017
+- **Unité** : (en millions d’euros)
 
 |  | LFI 2014 au format 2015 (1) CP | PLF 2015 CP | 2016 CP | 2017 CP |
 | --- | --- | --- | --- | --- |
@@ -194,7 +193,7 @@ OBJECTIF MTB.2 : Dynamiser la négociation collective et améliorer les conditio
 ### Indicateur MTB.1.1 : Part des jeunes chômeurs dans la population des 15-24 ans
 
 <!-- tableau id=p011-t305 pages=11 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -212,7 +211,7 @@ Source des données : INSEE Les résultats sont issus de l’enquête emploi ré
 ### Indicateur P111.4.1 : Part des entreprises et des salariés concernés par une négociation collective
 
 <!-- tableau id=p011-t537 pages=11 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -400,7 +399,7 @@ Cet objectif vise d’une part à améliorer les perspectives de retour à l’e
 ### INDICATEUR 1.1 : Taux de retour à l’emploi de tous les publics
 
 <!-- tableau id=p019-t538 pages=19 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -443,7 +442,7 @@ Les prévisions et cibles ont été fixées en tenant compte des résultats obse
 ### INDICATEUR 1.2 : Part des demandeurs d’emploi encore inscrits sur les listes de Pôle emploi douze mois après leur inscription
 
 <!-- tableau id=p020-t404 pages=20 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -480,7 +479,7 @@ Cet objectif vise à favoriser le rapprochement entre les offres et les demandes
 ### INDICATEUR 2.1 : Part des offres d’emploi avec présélection satisfaites par mise en relation positive avec identifiant
 
 <!-- tableau id=p021-t252 pages=21 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -498,7 +497,7 @@ La prochaine convention tripartite 2015-2017 est actuellement en cours de négoc
 ### INDICATEUR 2.2 : Taux des premiers paiements dans les délais
 
 <!-- tableau id=p021-t694 pages=21 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -523,7 +522,7 @@ La prochaine convention tripartite 2015-2017 est actuellement en cours de négoc
 ### INDICATEUR 2.3 : Taux de sortie dans l’emploi durable six mois après une formation prescrite par Pôle emploi
 
 <!-- tableau id=p022-t345 pages=22 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -543,7 +542,7 @@ La prochaine convention tripartite 2015-2017 est actuellement en cours de négoc
 ### INDICATEUR 2.4 : Part des effectifs consacrés au suivi et à l’accompagnement des demandeurs d’emplois
 
 <!-- tableau id=p022-t654 pages=22 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -583,7 +582,7 @@ Dans le but d’améliorer l’accès et le retour à l’emploi durable, une di
 ### INDICATEUR 3.1 : Taux d’insertion dans l’emploi 6 mois après la sortie d’un contrat aidé
 
 <!-- tableau id=p024-t148 pages=24 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -672,7 +671,7 @@ aidé marchand
 ### INDICATEUR 3.2 : Taux d’insertion dans l’emploi à la sortie des structures d’insertion par l’activité économique
 
 <!-- tableau id=p025-t413 pages=25 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -707,7 +706,7 @@ Le graphique ci-dessous permet de mettre en perspective les objectifs fixés jus
 ### INDICATEUR 3.3 : Taux de retour à l’emploi durable des travailleurs handicapés suivis par le service public de l’emploi
 
 <!-- tableau id=p026-t709 pages=26 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -757,10 +756,8 @@ Limites et biais de l’indicateur :
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p028-t254 pages=28 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -773,10 +770,8 @@ Limites et biais de l’indicateur :
 | Total |  | 1 609 902 112 | 5 883 010 864 | 7 492 912 976 |  |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p028-t499 pages=28 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -794,10 +789,8 @@ Limites et biais de l’indicateur :
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p029-t255 pages=29 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -810,10 +803,8 @@ Limites et biais de l’indicateur :
 | Total |  | 1 630 224 885 | 5 936 466 692 | 7 566 691 577 | 33 000 000 |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p029-t499 pages=29 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -829,10 +820,8 @@ Limites et biais de l’indicateur :
 <!-- p. 30 -->
 <!-- entete-page: 30 Accès et retour à l’emploi Programme n° 102 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p030-t237 pages=30 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -858,10 +847,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2015 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2015. L'impact des dispositions fiscales de ce dernier sur les recettes 2015 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (4)
-
-<!-- tableau id=p031-t342 pages=31 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (4)
+<!-- tableau id=p031-t342 pages=31 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (4)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -897,10 +885,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (4)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p032-t221 pages=32 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -913,10 +899,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (4)
 | Total |  |  | 7 492 912 976 | 7 492 912 976 |  | 7 497 010 118 | 7 497 010 118 |
 <!-- /tableau -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p032-t484 pages=32 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p032-t484 pages=32 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur(s) financé(s) | AE PLF 2015 | CP PLF 2015 |
 | --- | --- | --- |
@@ -938,10 +923,8 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2014
-
 <!-- tableau id=p033-t196 pages=33 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2014
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2014
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | Évaluation des engagements non couverts par des paiements au 31/12/2014 |
 | --- | --- | --- | --- | --- |
@@ -994,10 +977,8 @@ au-delà de 2017 sur AE nouvelles en 2015
 
 Totaux 7 497 010 118 1 542 215 884 422 717 650 25 023 459
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
-
 <!-- tableau id=p033-t531 pages=33 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
 | CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
@@ -1014,7 +995,7 @@ La somme des crédits de paiement rattachés aux autorisations d’engagement 20
 ### ACTION n° 01 Amélioration de l’efficacité du service public de l’emploi
 
 <!-- tableau id=p034-t213 pages=34 -->
-45,7 %
+- **Titre** : 45,7 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -1154,7 +1135,7 @@ La subvention d’équilibre prévue en PLF 2015 pour le fonds de solidarité s�
 ### (A) Allocation de solidarité spécifique (ASS)
 
 <!-- tableau id=p039-t168 pages=39 -->
-ASS
+- **Titre** : ASS
 
 | Effectifs (1) | Taux journalier moyen (2) | Montant des allocations (3) = (1) x (2) x 365 |
 | --- | --- | --- |
@@ -1166,7 +1147,7 @@ Le taux journalier moyen (2) est fourni par Pôle emploi. Les effectifs (nombre 
 - (B) Allocation équivalent retraite (AER)
 
 <!-- tableau id=p039-t434 pages=39 -->
-AER
+- **Titre** : AER
 
 | Effectifs (1) | Taux journalier moyen (2) | Montant des allocations (3) = (1) x (2) x 365 |
 | --- | --- | --- |
@@ -1178,7 +1159,7 @@ Le taux journalier moyen (2) est fourni par Pôle emploi. Les effectifs (nombre 
 - (C) Allocation de fin de formation (AFF)
 
 <!-- tableau id=p039-t694 pages=39 -->
-AFF
+- **Titre** : AFF
 
 | Effectifs (1) | Taux journalier moyen (2) | Montant des allocations (3) = (1) x (2) x 365 |
 | --- | --- | --- |
@@ -1195,7 +1176,7 @@ L’allocation de fin de formation, créée en 2001, permet aux demandeurs d’e
 - (D) L’allocation spécifique de solidarité (ASS) – L’aide au chômeur créant ou reprenant une entreprise (ACCRE)
 
 <!-- tableau id=p040-t327 pages=40 -->
-ASS-ACCRE
+- **Titre** : ASS-ACCRE
 
 | Effectifs (1) | Taux journalier moyen (2) | Montant des allocations (3) = (1) x (2) x 365 |
 | --- | --- | --- |
@@ -1207,7 +1188,7 @@ Le taux journalier moyen (2) est fourni par Pôle emploi. Les effectifs (nombre 
 - (E) Intéressement ASS
 
 <!-- tableau id=p040-t580 pages=40 -->
-Intéressement ASS
+- **Titre** : Intéressement ASS
 
 | Effectifs (1) | Montant forfaitaire mensuel (2) | Montant des allocations (3) = (1) x (2) x 12 |
 | --- | --- | --- |
@@ -1277,7 +1258,7 @@ Cette dépense constitue un transfert aux ménages.
 L’AER a été rétablie (les restes à payer des cohortes antérieures à cette réactivation sont financés par le Fonds de solidarité - cf. supra) à titre exceptionnel en 2009, puis en 2010, afin de tenir compte des difficultés économiques subies par de nombreux demandeurs d’emploi ayant validé tous leurs trimestres au titre de l'assurance vieillesse mais ne pouvant percevoir leur pension de retraite, faute d'avoir 60 ans. Il est prévu un montant de dépenses pour 2015 de 54 M€ en autorisations d’engagement et en crédits de paiement. Le coût exposé se répartit par cohorte de la manière suivante :
 
 <!-- tableau id=p042-t716 pages=42 -->
-AER (stock 2009)
+- **Titre** : AER (stock 2009)
 
 | Effectifs (1) | Taux journalier moyen (2) | Montant des allocations (3) = (1) x (2) x 365 |
 | --- | --- | --- |
@@ -1288,7 +1269,7 @@ AER (stock 2009)
 <!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 43 -->
 
 <!-- tableau id=p043-t128 pages=43 -->
-AER (stock 2010)
+- **Titre** : AER (stock 2010)
 
 | Effectifs (1) | Taux journalier moyen (2) | Montant des allocations (3) = (1) x (2) x 365 |
 | --- | --- | --- |
@@ -1308,7 +1289,7 @@ Le dispositif d’AER n’enregistre plus d’entrées depuis le 1er janvier 201
 - ne pas avoir atteint le nouvel âge légal de départ à la retraite. Le montant de l’allocation et les conditions de ressources pour y ouvrir droit sont en revanche inchangés par rapport à l’ATS 2011. Il est prévu un montant de dépenses pour 2015 pour la seule ATS 2013 de 3 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- tableau id=p043-t728 pages=43 -->
-ATS 2013
+- **Titre** : ATS 2013
 
 | Effectifs (1) | Taux journalier moyen (2) | Montant des allocations (3) = (1) x (2) x 365 |
 | --- | --- | --- |
@@ -1327,7 +1308,7 @@ Cette dépense constitue un transfert aux ménages.
 L’allocation temporaire d’attente (ATA) permet de procurer un revenu de subsistance aux demandeurs d’asile, aux bénéficiaires de la protection temporaire, aux bénéficiaires de la protection subsidiaire, aux étrangers victimes de la traite des êtres humains et portant plainte ou acceptant de témoigner, aux apatrides, aux anciens détenus ainsi qu’aux salariés expatriés. Les crédits prévus sur le programme 102 correspondent uniquement aux versements de l’allocation au profit des anciens détenus et anciens salariés expatriés. (« ATA 2 »). Le financement de l’allocation au profit des autres catégories de publics (« ATA 1 ») sera assurée, à compter du PLF 2015, par l’Office français de l'immigration et de l'intégration (OFII), prenant la suite du programme 104 « Intégration et accès à la nationalité française » de la mission « immigration, asile et intégration ». Un montant de 40,94 M€ en autorisations d’engagement et en crédits de paiement est prévu pour le financement 2015 de la mesure, soit une légère hausse par rapport à la LFI 2014, en cohérence avec le niveau de consommation constaté sur l’exercice précédent. Il faut y ajouter des frais de gestion estimés à 1,56 M€ en autorisations d’engagement et en crédits de paiement retracés dans la partie « dépenses de fonctionnement ».
 
 <!-- tableau id=p044-t464 pages=44 -->
-ATA 2
+- **Titre** : ATA 2
 
 | Effectifs (1) | Taux journalier moyen (2) | Montant des allocations (3) = (1) x (2) x 365 | Frais de gestion (4) | Coût total ATA 2 (5) = (3) + (4) |
 | --- | --- | --- | --- | --- |
@@ -1481,10 +1462,8 @@ Les crédits d’intervention de cette sous-action couvrent le financement des m
 
 - les contrats aidés en faveur des départements et collectivités d’outre-mer (18,46 M€ en autorisations d’engagement et en crédits de paiement). L’association de gestion du fonds pour l'insertion professionnelle des personnes handicapées (AGEFIPH) participera au financement de ces dispositifs à hauteur de 29 M€.
 
-### 1 - LES CONTRATS UNIQUES D’INSERTION
-
 <!-- tableau id=p050-t624 pages=50 -->
-1 - LES CONTRATS UNIQUES D’INSERTION
+- **Titre** : 1 - LES CONTRATS UNIQUES D’INSERTION
 
 | Aides à l'embauche (en €) | Titre 6 – catégorie 1 | Titre 6 – catégorie 2 | Titre 6 – catégorie 3 | Titre 6 – catégorie 4 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1514,7 +1493,7 @@ Les crédits prévus en PLF 2015 s’élèvent à 1 557,85 M€ en autorisations
 Le calcul du coût en 2015 des entrées de 2013 repose sur une durée moyenne constatée des CUI-CAE de 8,36 mois, d’une durée hebdomadaire égale à 22,1 heures et de la conclusion en 2013 de près de 405 000 contrats dont environ 21% ont été financés avec les conseils généraux en faveur des bénéficiaires du RSA.
 
 <!-- tableau id=p051-t438 pages=51 -->
-CUI - CAE : coût en 2015 des entrées du 1er semestre 2013 – CP uniquement
+- **Titre** : CUI - CAE : coût en 2015 des entrées du 1er semestre 2013 – CP uniquement
 
 | Entrées du premier semestre 2013 (1) | Effectif moyen mensuel (1') | Coût unitaire moyen mensuel total (2) | Dont part Conseil général (3) | Dont part État (4) = (3) - (2) | Taux de rupture (5) | Crédits prévus en PLF 2015 (6) = (1') x (4) x (100% - (5)) x 12 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1522,7 +1501,7 @@ CUI - CAE : coût en 2015 des entrées du 1er semestre 2013 – CP uniquement
 <!-- /tableau -->
 
 <!-- tableau id=p051-t519 pages=51 -->
-CUI - CAE : coût en 2015 des entrées du 2nd semestre 2013 – CP uniquement
+- **Titre** : CUI - CAE : coût en 2015 des entrées du 2nd semestre 2013 – CP uniquement
 
 | Entrées du second semestre 2013 (1) | Effectif moyen mensuel (1') | Coût unitaire moyen mensuel total (2) | Dont part Conseil général (3) | Dont part État (4) = (3) - (2) | Taux de rupture (5) | Crédits prévus en PLF 2015 (6) = (1') x (4) x (100% - (5)) x 12 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1549,7 +1528,7 @@ CUI - CAE : coût en 2015 des entrées du 1er semestre 2014 – CP uniquement
 <!-- /tableau -->
 
 <!-- tableau id=p052-t195 pages=52 -->
-CUI - CAE : coût en 2015 des entrées du 2nd semestre 2014 – CP uniquement
+- **Titre** : CUI - CAE : coût en 2015 des entrées du 2nd semestre 2014 – CP uniquement
 
 | Entrées prévisionnelles du second semestre 2014 (1) | Effectif moyen mensuel (1') | Coût unitaire moyen mensuel total (2) | Dont part Conseil général (3) | Dont part État (4) = (3) - (2) | Taux de rupture (5) | Crédits prévus en PLF 2015 (6) = (1') x (4) x (100% - (5)) x 12 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1559,7 +1538,7 @@ CUI - CAE : coût en 2015 des entrées du 2nd semestre 2014 – CP uniquement
 Le calcul du coût des nouveaux flux d’entrées en 2015 repose sur des hypothèses de durée moyenne des CUI-CAE de 9,5 mois, d’une durée hebdomadaire de 21,9 heures, et sur la conclusion en 2015 de 270 000 contrats dont près de 26% cofinancés avec les conseils généraux en faveur des bénéficiaires du RSA. La durée de 9,5 mois exposée correspond à une moyenne annuelle résultant du maintien de la politique de contrats longs (durée de 12 mois pour les conventions initiales et de 6 mois pour les contrats en ACI, la présentation de la JPE se faisant à périmètre constant). La diminution de volume constatée entre 2014 et 2015 (340 000 à 270 000) s’explique par la réduction progressive des volumes de contrats aidés dans le secteur non-marchand concomitamment aux prévisions d’amélioration de la conjoncture économique pour 2015. Le taux de prise en charge moyen des CUI-CAE est fixé à 78,8% du SMIC horaire brut. Le montant de l’aide totale versée en 2015 pour ces contrats, calculé sur la base de ces paramètres, s’élève à 724,08 €. Le coût unitaire moyen à la charge des conseils généraux dans le cadre du cofinancement des contrats signés en faveur des bénéficiaires du RSA (26,2 % des contrats signés) s’élève à 116,73 € d’où un coût unitaire mensuel moyen pour l’État de 607,35 €.
 
 <!-- tableau id=p052-t543 pages=52 -->
-CUI - CAE : coût en 2015 des entrées 2015 - AE ≠CP
+- **Titre** : CUI - CAE : coût en 2015 des entrées 2015 - AE ≠CP
 
 | Entrées prévisionnelles 2015 (1) | Effectif moyen mensuel (1') | Coût unitaire moyen mensuel total (2) | Dont part Conseil général (3) | Dont part État (4) = (3) - (2) | Durée moyenne (5) | Taux de rupture (6) | Autorisations d’engagement prévues en PLF 2015 (7) = (1) x (4) x (5) | Crédits de paiement prévus en PLF 2015 (8) = (1') x (4) x (100% - (6)) x 12 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1584,7 +1563,7 @@ Le calcul du coût en 2015 des entrées de 2014 suppose la conclusion de 50 000 
 - un taux d’aide de 31,9% du SMIC brut pour les contrats du 1er semestre et de 30,7% pour ceux du 2nd semestre. Le montant estimé de l’aide versée en 2015 pour ces contrats, calculé sur la base de ces paramètres, s’élève à 419,35 € pour les contrats du 1er semestre et 425,08 € pour ceux du 2nd semestre. Le coût unitaire moyen à la charge des conseils généraux dans le cadre du cofinancement des contrats signés en faveur des bénéficiaires du RSA, rapporté au total prévisionnel des contrats signés en 2014 s’élève à 35,64 € pour le premier semestre et à 13,37 € pour le second semestre d’où un coût unitaire mensuel moyen pour l’État de 383,71 € pour les contrats signés au 1er semestre 2014 et 411,71 € pour ceux signés au 2nd semestre 2014.
 
 <!-- tableau id=p053-t304 pages=53 -->
-CUI - CIE : coût en 2015 des entrées du 1er semestre 2014 – CP uniquement
+- **Titre** : CUI - CIE : coût en 2015 des entrées du 1er semestre 2014 – CP uniquement
 
 | Entrées du premier semestre 2014 (1) | Effectif moyen mensuel (1') | Coût unitaire moyen mensuel total (2) | Dont part Conseil général (3) | Dont part État (4) = (3) - (2) | Taux de rupture (5) | Crédits prévus en PLF 2015 (6) = (1') x (4) x (100% - (5)) x 12 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1592,7 +1571,7 @@ CUI - CIE : coût en 2015 des entrées du 1er semestre 2014 – CP uniquement
 <!-- /tableau -->
 
 <!-- tableau id=p053-t385 pages=53 -->
-CUI - CIE : coût en 2015 des entrées du 2nd semestre 2014 – CP uniquement
+- **Titre** : CUI - CIE : coût en 2015 des entrées du 2nd semestre 2014 – CP uniquement
 
 | Entrées prévisionnelles du second semestre 2014 (1) | Effectif moyen mensuel (1') | Coût unitaire moyen mensuel total (2) | Dont part Conseil général (3) | Dont part État (4) = (3) - (2) | Taux de rupture (5) | Crédits prévus en PLF 2015 (6) = (1') x (4) x (100% - (5)) x 12 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1602,7 +1581,7 @@ CUI - CIE : coût en 2015 des entrées du 2nd semestre 2014 – CP uniquement
 Le coût des entrées 2015 repose sur une hypothèse de durée moyenne prévisionnelle des CUI-CIE de 10,06 mois, d’une durée hebdomadaire de 33 heures et sur la conclusion en 2015 de 80 000 contrats, conformément aux annonces du Président de la République dans le cadre de la Conférence sociale qui s’est tenue à l’été 2014. Le taux de prise en charge moyen est de 30,7 % du SMIC horaire brut, soit un coût unitaire moyen mensuel de 425,08 €. La part des contrats financés partiellement par les conseils généraux pour les bénéficiaires du RSA s’établit à 3 % des CUI-CIE signés en 2015. Il en résulte un coût unitaire moyen pour les conseils généraux de 13,37 €, d’où un coût unitaire moyen pour l’État de 411,71 €.
 
 <!-- tableau id=p053-t624 pages=53 -->
-CUI - CIE : coût en 2015 des entrées 2015 - AE ≠CP
+- **Titre** : CUI - CIE : coût en 2015 des entrées 2015 - AE ≠CP
 
 | Entrées prévisionnelles 2015 (1) | Effectif moyen mensuel (1') | Coût unitaire moyen mensuel total (2) | Dont part Conseil général (3) | Dont part État (4) = (3) - (2) | Durée moyenne (5) | Taux de rupture (6) | Autorisations d’engagement prévues en PLF 2015 (7) = (1) x (4) x (5) | Crédits de paiement prévus en PLF 2015 (8) = (1') x (4) x (100% - (6)) x 12 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1620,7 +1599,7 @@ Les crédits prévus en PLF 2015 s’élèvent à 1 077,64 M€ en autorisations
 Le coût en 2015 des entrées 2013 repose sur une durée moyenne des emplois d’avenir de 22,83 mois, d’une durée hebdomadaire de 31,72 heures et sur la conclusion en 2013 de près de 95 000 contrats. Le taux de prise en charge moyen est de 68,5% du SMIC horaire brut, soit un coût unitaire moyen mensuel de 972,62 € au premier semestre et de 885,27 € au second semestre.
 
 <!-- tableau id=p054-t428 pages=54 -->
-EAv : coût en 2015 des entrées du 1er semestre 2013 – CP uniquement
+- **Titre** : EAv : coût en 2015 des entrées du 1er semestre 2013 – CP uniquement
 
 | Entrées du premier semestre 2013 (1) | Effectif moyen mensuel (1') | Coût unitaire moyen mensuel total (2) | Taux de rupture (3) | Crédits prévus en PLF 2015 (4) = (1') x (2) x (100% - (3)) x 12 |
 | --- | --- | --- | --- | --- |
@@ -1628,7 +1607,7 @@ EAv : coût en 2015 des entrées du 1er semestre 2013 – CP uniquement
 <!-- /tableau -->
 
 <!-- tableau id=p054-t499 pages=54 -->
-EAv : coût en 2015 des entrées du 2nd semestre 2013 – CP uniquement
+- **Titre** : EAv : coût en 2015 des entrées du 2nd semestre 2013 – CP uniquement
 
 | Entrées du second semestre 2013 (1) | Effectif moyen mensuel (1') | Coût unitaire moyen mensuel total (2) | Taux de rupture (3) | Crédits prévus en PLF 2015 (4) = (1') x (2) x (100% - (3)) x 12 |
 | --- | --- | --- | --- | --- |
@@ -1644,7 +1623,7 @@ Le coût en 2015 des entrées 2014 repose :
 - sur un taux de prise en charge moyen de 63,9 % du SMIC horaire brut pour le 1er semestre et de 65,4% pour le 2nd semestre, Le coût unitaire moyen mensuel s’élève à 897,12 € pour le 1er semestre et à 797,08€ pour le 2nd semestre.
 
 <!-- tableau id=p054-t731 pages=54 -->
-EAv : coût en 2015 des entrées du 1er semestre 2014 – CP uniquement
+- **Titre** : EAv : coût en 2015 des entrées du 1er semestre 2014 – CP uniquement
 
 | Entrées du premier semestre 2014 (1) | Effectif moyen mensuel (1') | Coût unitaire moyen mensuel total (2) | Taux de rupture (3) | Crédits prévus en PLF 2015 (4) = (1') x (2) x (100% - (3)) x 12 |
 | --- | --- | --- | --- | --- |
@@ -1655,7 +1634,7 @@ EAv : coût en 2015 des entrées du 1er semestre 2014 – CP uniquement
 <!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 55 -->
 
 <!-- tableau id=p055-t142 pages=55 -->
-EAv : coût en 2015 des entrées du 2nd semestre 2014 – CP uniquement
+- **Titre** : EAv : coût en 2015 des entrées du 2nd semestre 2014 – CP uniquement
 
 | Entrées du second semestre 2014 (1) | Effectif moyen mensuel (1') | Coût unitaire moyen mensuel total (2) | Taux de rupture (3) | Crédits prévus en PLF 2015 (4) = (1') x (2) x (100% - (3)) x 12 |
 | --- | --- | --- | --- | --- |
@@ -1665,7 +1644,7 @@ EAv : coût en 2015 des entrées du 2nd semestre 2014 – CP uniquement
 Le coût des entrées 2015 repose sur une hypothèse de durée moyenne prévisionnelle des emplois d’avenir de 24 mois, d’une durée hebdomadaire de 33,5 heures et sur la conclusion en 2015 de 50 000 nouveaux contrats. Le taux de prise en charge moyen est de 63% du SMIC horaire brut, soit un coût unitaire moyen mensuel pour l’État de 885,53 €. Ce taux de prise en charge moyen repose sur une proportion de 70% de contrats signés dans le secteur non-marchand (75 % du SMIC) et de 30% de contrats signés dans le secteur marchand (35 % du SMIC).
 
 <!-- tableau id=p055-t311 pages=55 -->
-EAv : coût en 2015 des entrées 2015 – AE ≠CP
+- **Titre** : EAv : coût en 2015 des entrées 2015 – AE ≠CP
 
 | Entrées prévisionnelles 2015 (1) | Effectif moyen mensuel (1') | Coût unitaire moyen mensuel total (2) | Durée moyenne (3) | Taux de rupture (4) | Autorisations d’engagement prévues en PLF 2015 (5) = (1) x (2) x (3) | Crédits de paiement prévus en PLF 2015 (6) = (1') x (2) x (100% - (4)) x 12 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1683,7 +1662,7 @@ Dans le cadre du PLF 2015, les crédits prévus au titre des contrats aidés d�
 Le CAE DOM est une mesure permettant aux employeurs des départements d’Outre-mer de bénéficier en contrepartie du recrutement de salariés provenant des publics prioritaires de la politique de l’emploi d’une exonération des cotisations patronales de sécurité sociale et d’une prime mensuelle, dont le montant varie selon l’éloignement de l’emploi du bénéficiaire du contrat. Depuis le 1er janvier 2011, le contrat unique d’insertion dans sa version marchande prend la forme d’un CAE-DOM dans les départements et collectivités d’outre-mer. Les crédits prévus en PLF 2015 s’élèvent, à 12,73 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- tableau id=p055-t703 pages=55 -->
-CAE-DOM
+- **Titre** : CAE-DOM
 
 | Effectifs (1) | Coût unitaire moyen mensuel (2) | Crédits prévus en PLF 2015 (1) x (2) x 12 |
 | --- | --- | --- |
@@ -1700,7 +1679,7 @@ En nomenclature, ces dépenses constituent un transfert aux entreprises.
 Le CIA est prévu à l’article L. 522-8 du code de l’action sociale et des familles et consiste à remettre en activité des personnes en difficulté d’accès à l’emploi, par l’exécution de tâches d’utilité sociale. Il est réservé aux bénéficiaires du RSA avec une aide de l’État. Les CIA peuvent être prescrits par les services du conseil général ou, par délégation, par Pôle emploi ou tout autre organisme désigné par le département. Les crédits prévus en PLF 2015 s’élèvent à 3,70 M€ en autorisations d’engagement et en crédits de paiement. Cette mesure est en extinction progressive.
 
 <!-- tableau id=p056-t248 pages=56 -->
-Contrat d’insertion par l’activité (CIA)
+- **Titre** : Contrat d’insertion par l’activité (CIA)
 
 | Effectifs 2015 (1) | Aide mensuelle État (2) | Crédits prévus en PLF 2015 (1) x (2) x 12 |
 | --- | --- | --- |
@@ -1714,7 +1693,7 @@ En nomenclature, ces dépenses constituent un transfert aux autres collectivité
 Les CDL dont l’objet est précisé par une circulaire du ministère du travail en date du 15 juillet 1991, concernent Mayotte. Les crédits prévus en PLF 2015 s’élèvent, comme en 2014, à 2,04 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- tableau id=p056-t449 pages=56 -->
-CDL
+- **Titre** : CDL
 
 | Effectifs 2015 (1) | Coût unitaire moyen mensuel (2) | Crédits prévus en PLF 2015 (1) x (2) x 12 |
 | --- | --- | --- |
@@ -1733,10 +1712,8 @@ Les crédits d’intervention de cette sous-action couvrent le financement par l
 
 - mesures en faveur de l’insertion par l’activité économique (252,53 M€ en autorisations d’engagement et en crédits de paiement).
 
-### 1 - ACCOMPAGNEMENT RENFORCÉ DES JEUNES VERS L'EMPLOI
-
 <!-- tableau id=p056-t729 pages=56 -->
-1 - ACCOMPAGNEMENT RENFORCÉ DES JEUNES VERS L'EMPLOI
+- **Titre** : 1 - ACCOMPAGNEMENT RENFORCÉ DES JEUNES VERS L'EMPLOI
 
 | Accompagnement renforcé des jeunes | Titre 6 – catégorie 1 | Titre 6 – catégorie 4 | Total |
 | --- | --- | --- | --- |
@@ -1821,10 +1798,8 @@ Le dispositif a été expérimenté dans 10 territoires en 2013 et 2014 avec un 
 
 Les missions locales bénéficient d’un soutien financier de l’État permettant d’accompagner les jeunes. Le coût unitaire de l’accompagnement est en 2015 de 1 600€ par bénéficiaire pour toute nouvelle entrée. Ce soutien n’est prévu que pour la première année d’accompagnement du jeune. Une avance de 70 % est versée à la signature de la convention entre les services de l’Etat et la mission locale, cette convention fixant notamment les objectifs quantitatifs d’entrées en garantie jeune, le solde de 30 % étant conditionné à la présentation d’un bilan qualitatif et quantitatif par les missions locales (en année n+1). Le coût total du dispositif pour 2015 est de 183,43 M€ en autorisations d’engagement et de 164,18 M€ en crédits de paiement. Un cofinancement communautaire (FSE et initiative pour l’emploi des jeunes- IEJ) est prévu à hauteur de 35,62 M€ en AE et 31,43M€.  Il concerne les seules régions éligibles à l’IEJ, à savoir celles dont le taux de chômage des jeunes était supérieur à 25% au 31 décembre 2012. Le PLF 2015 prévoit ainsi 147,81 M€ en autorisations d’engagement et 132,75 M€ en crédits de paiement, se décomposant ainsi : 62,28 M€ en autorisations d’engagement et 47,21 M€ en crédits de paiement au titre de l’accompagnement ; 85,54 M€ en autorisations d’engagement et en crédits de paiement au titre de l’allocation. Cette dépense constitue un transfert aux autres collectivités.
 
-### 2 - MESURES EN FAVEUR DE L'EMPLOI DES PERSONNES HANDICAPÉES
-
 <!-- tableau id=p059-t376 pages=59 -->
-2 - MESURES EN FAVEUR DE L'EMPLOI DES PERSONNES HANDICAPÉES
+- **Titre** : 2 - MESURES EN FAVEUR DE L'EMPLOI DES PERSONNES HANDICAPÉES
 
 | Mesures en faveur | de | l'emploi | des | personnes | Titre 6 – catégorie | Titre 6 – catégorie |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1881,7 +1856,7 @@ Les PRITH définissent les plans d’actions du service public de l’emploi et 
 Un montant de 7 M€ en autorisations d’engagement et en crédits de paiement est prévu afin de conforter ces plans et d’en renforcer le pilotage et l’animation territoriale par l’État. La justification est la suivante :
 
 <!-- tableau id=p060-t435 pages=60 -->
-PRITH
+- **Titre** : PRITH
 
 | Nombre de PRITH (1) | Coût moyen de fonctionnement (2) | Montant des allocations (3) = (1) x (2) |
 | --- | --- | --- |
@@ -1890,10 +1865,8 @@ PRITH
 
 En nomenclature, cette dépense constitue un transfert aux ménages et un transfert aux autres collectivités.
 
-### 3- SOUTIEN DE L’ÉTAT AU SECTEUR DE L’INSERTION PAR L’ACTIVITÉ ÉCONOMIQUE
-
 <!-- tableau id=p060-t575 pages=60 -->
-3- SOUTIEN DE L’ÉTAT AU SECTEUR DE L’INSERTION PAR L’ACTIVITÉ ÉCONOMIQUE
+- **Titre** : 3- SOUTIEN DE L’ÉTAT AU SECTEUR DE L’INSERTION PAR L’ACTIVITÉ ÉCONOMIQUE
 
 | Soutien de l'État au secteur de l'Insertion par l'activité économique | Titre 6 – catégorie 2 | Titre 6 – catégorie 4 | Total |
 | --- | --- | --- | --- |
@@ -1921,7 +1894,7 @@ Le financement par l’État du secteur de l’insertion par l’activité écon
 Les entreprises d’insertion bénéficient d’une aide au poste (article R. 5132-7 à 10 du code du travail) et les entreprises de travail temporaire d’insertion d’une aide au poste d’accompagnement.
 
 <!-- tableau id=p061-t186 pages=61 -->
-EI
+- **Titre** : EI
 
 |  |  |  |
 | --- | --- | --- |
@@ -1940,7 +1913,7 @@ Jusqu’à maintenant, une aide à l’accompagnement, d’un montant variable �
 Ce mode de financement a été réformé au second semestre 2014 en prévoyant le financement des AI par les aides au poste. Les AI bénéficient également d’une exonération de cotisations patronales d’assurances sociales et d’allocations familiales dans la limite de 750 heures par salarié et par an, sans plafond de rémunération.
 
 <!-- tableau id=p061-t670 pages=61 -->
-AI
+- **Titre** : AI
 
 | Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x 1 + (3) |
 | --- | --- | --- | --- |
@@ -1993,10 +1966,9 @@ Cette dépense constitue un transfert aux entreprises.
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p063-t234 pages=63 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p063-t234 pages=63 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | PLF 2015 › Autorisations d’engagement |
 | --- | --- | --- | --- |
@@ -2014,10 +1986,8 @@ Crédits de paiement
 
 6 975 632 CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p063-t428 pages=63 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT rémunérés par ce programme | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2014 › ETPT rémunérés par ce programme | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2015 › ETPT rémunérés par ce programme | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › sous l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › hors l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2034,10 +2004,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 
 (1)  La réalisation 2013 reprend la présentation du RAP 2013. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
-### EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
-
 <!-- tableau id=p063-t651 pages=63-64 -->
-EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
+- **Titre** : EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
 | opérateur / programme chef de file | Réalisation 2013 (1) › ETPT rémunérés par ce programme | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs (3) › sous lafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs (3) › hors lafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs (3) › dont contrats | LFI 2014 › ETPT rémunérés par ce programme | LFI 2014 › ETP / ETPT rémunérés par les opérateurs (3) › sous lafond | LFI 2014 › ETP / ETPT rémunérés par les opérateurs (3) › hors lafond | LFI 2014 › ETP / ETPT rémunérés par les opérateurs (3) › dont contrats | PLF 2015 › ETPT rémunérés par ce programme | PLF 2015 › ETP / ETPT rémunérés par les opérateurs (3) › sous lafond | PLF 2015 › ETP / ETPT rémunérés par les opérateurs (3) › hors lafond | PLF 2015 › ETP / ETPT rémunérés par les opérateurs (3) › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2054,10 +2022,8 @@ EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
 (1)  La réalisation 2013 reprend la présentation du RAP 2013. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3)  Selon les informations fournies dans le PAP du programme chef de file.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p064-t280 pages=64 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -2100,10 +2066,8 @@ Ce contrat s’inscrira en cohérence avec un ensemble de documents qui encadren
 
 - le projet d’établissement relatif à la période 2012-2014, - le schéma directeur des systèmes d’information qui concerne les années 2011 à 2014, - le schéma pluriannuel de stratégie immobilière qui porte sur les exercices 2010 à 2014, - les orientations triennales de formation pour la période 2014-2016. Par ailleurs, il tiendra compte des objectifs fixés au Président-directeur général dans les lettres de mission annuelles et de ceux inscrits dans la lettre de mission adressée en septembre 2013 à l’Agent comptable de l’établissement pour les trois années qui viennent.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p066-t303 pages=66 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2013 (1) › ETP | Réalisation 2013 (1) › ETPT | LFI 2014 (2) › ETP | LFI 2014 (2) › ETPT | PLF 2015 › ETPT |
 | --- | --- | --- | --- | --- | --- |
@@ -2130,10 +2094,9 @@ La tutelle de l’établissement a été exercée jusqu’à présent par le min
 
 Fin 2013, le ministère de la défense a annoncé son retrait de la gouvernance de l’établissement. Cette évolution sera l’occasion d’entamer une réflexion plus large sur l’établissement, sous l’angle pédagogique afin de le rapprocher davantage de son projet original. Depuis 2012, l’EPIDE a entrepris une restructuration de ses implantations ayant conduit à la fermeture de trois centres et à l’ouverture d’un nouveau centre à Lyon-Meyzieu.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p067-t270 pages=67 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p067-t270 pages=67 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2147,7 +2110,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET PRÉVISIONNEL 2014 DE L’OPÉRATEUR
 
 <!-- tableau id=p067-t450 pages=67 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2013 (1) | Budget prévisionnel 2014 | Produits | Compte financier 2013 (1) | Budget prévisionnel 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -2164,7 +2127,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p067-t640 pages=67 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2013 (1) | Budget prévisionnel 2014 | Ressources | Compte financier 2013 (1) | Budget prévisionnel 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -2183,18 +2146,17 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2014 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p068-t182 pages=68 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p068-t182 pages=68 -->
+- **Titre** : Avertissement : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 |  | 40 700 | 40 030 | 0 | 2 600 | 83 330 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p068-t268 pages=68 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2013 (1) › ETP | Réalisation 2013 (1) › ETPT | LFI 2014 (2) › ETP | LFI 2014 (2) › ETPT | PLF 2015 › ETPT |
 | --- | --- | --- | --- | --- | --- |
@@ -2244,10 +2206,9 @@ La tutelle de l’établissement est exercée par le ministère du travail, de l
 <!-- p. 70 -->
 <!-- entete-page: 70 Accès et retour à l’emploi Programme n° 102 OPÉRATEURS PLF 2015 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p070-t298 pages=70 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p070-t298 pages=70 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2259,7 +2220,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET PRÉVISIONNEL 2014 DE L’OPÉRATEUR
 
 <!-- tableau id=p070-t451 pages=70 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2013 (1) | Budget prévisionnel 2014 | Produits | Compte financier 2013 (1) | Budget prévisionnel 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -2276,7 +2237,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p070-t641 pages=70 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2013 (1) | Budget prévisionnel 2014 | Ressources | Compte financier 2013 (1) | Budget prévisionnel 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -2295,18 +2256,17 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2014 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p071-t182 pages=71 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p071-t182 pages=71 -->
+- **Titre** : Avertissement : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 |  | 1 178 | 20 639 | 2 577 000 | 181 | 2 598 998 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p071-t268 pages=71 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2013 (1) › ETP | Réalisation 2013 (1) › ETPT | LFI 2014 (2) › ETP | LFI 2014 (2) › ETPT | PLF 2015 › ETPT |
 | --- | --- | --- | --- | --- | --- |
@@ -2358,10 +2318,9 @@ Les montants exposés pour la subvention pour charges de service public en 2015 
 <!-- p. 73 -->
 <!-- entete-page: PLF 2015 OPÉRATEURS Programme n° 102 Accès et retour à l’emploi 73 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p073-t157 pages=73 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p073-t157 pages=73 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2376,7 +2335,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET PRÉVISIONNEL 2014 DE L’OPÉRATEUR
 
 <!-- tableau id=p073-t358 pages=73 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2013 (1) | Budget prévisionnel 2014 | Produits | Compte financier 2013 (1) | Budget prévisionnel 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -2393,7 +2352,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p073-t548 pages=73 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2013 (1) | Budget prévisionnel 2014 | Ressources | Compte financier 2013 (1) | Budget prévisionnel 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -2412,18 +2371,17 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2014 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p074-t182 pages=74 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p074-t182 pages=74 -->
+- **Titre** : Avertissement : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 |  | 3 145 389 | 1 075 045 | 831 380 | 139 200 | 5 191 014 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p074-t268 pages=74 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2013 (1) › ETP | Réalisation 2013 (1) › ETPT | LFI 2014 (2) › ETP | LFI 2014 (2) › ETPT | PLF 2015 › ETPT |
 | --- | --- | --- | --- | --- | --- |
@@ -2488,10 +2446,9 @@ Le schéma ci-dessus présente les déversements du programme 102 « Accès et r
 <!-- p. 76 -->
 <!-- entete-page: 76 Accès et retour à l’emploi Programme n° 102 ANALYSE DES COÛTS PLF 2015 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
-<!-- tableau id=p076-t157 pages=76 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+<!-- tableau id=p076-t157 pages=76 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2499,10 +2456,12 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 | 02 - Amélioration des dispositifs en faveur de l’emploi des personnes les plus éloignées du marché du travail | 4 074 639 |  | \+117 616 | 4 192 255 | \+2,9 % |
 | Total | 7 497 010 |  | \+161 118 | 7 658 128 | \+2,1 % |
 
-* Les données de ventilation sont alimentées par CHORUS.
+- **Note** : * Les données de ventilation sont alimentées par CHORUS.
 <!-- /tableau -->
 
-<!-- tableau id=p076-t303 pages=76 unite="(en milliers d’euros)" -->
+<!-- tableau id=p076-t303 pages=76 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) ou en provenance des programmes partenaires contributeurs (−) | -161 118 |
@@ -2518,10 +2477,8 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 
 ### OBSERVATIONS
 
-### INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
-
 <!-- tableau id=p076-t546 pages=76 -->
-INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
+- **Titre** : INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 
 |  |  |
 | --- | --- |
@@ -2530,10 +2487,8 @@ INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 | Programmes partenaires d’autres ministères | OUI |
 <!-- /tableau -->
 
-### OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
-
 <!-- tableau id=p076-t630 pages=76 -->
-OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
+- **Titre** : OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
 
 | Objet | Nombre | Observation |
 | --- | --- | --- |
@@ -2684,7 +2639,7 @@ L’État exerce un contrôle administratif et financier sur les dépenses de fo
 ### INDICATEUR 1.1 : Nombre de contrôles engagés sur nombre d’entités contrôlables
 
 <!-- tableau id=p086-t148 pages=86 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2727,7 +2682,7 @@ Dans une logique de sécurisation de l’emploi, l’État s’est doté d’out
 ### INDICATEUR 2.1 : Taux de satisfaction des entreprises bénéficiaires d’actions mises en oeuvre dans le cadre d’un accord ADEC
 
 <!-- tableau id=p087-t655 pages=87 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2758,7 +2713,7 @@ Il s’agit d’un nouvel indicateur dont les résultats attendus sont estimés 
 ### INDICATEUR 2.2 : Part des embauches en CDI par rapport aux jeunes embauchés
 
 <!-- tableau id=p088-t252 pages=88 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2776,7 +2731,7 @@ Le rythme annuel d’embauches de jeunes s’élève à environ 600 000, dont 20
 ### INDICATEUR 2.3 : Part des entreprises de moins de 50 salariés parmi celles ayant eu recours à l’activité partielle
 
 <!-- tableau id=p088-t490 pages=88 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2803,7 +2758,7 @@ L’État mobilise des instruments permettant soit à une entreprise de surmonte
 ### INDICATEUR 3.1 : Nombre d’emplois créés par rapport au nombre d’emplois supprimés, à l’échéance des conventions de revitalisation
 
 <!-- tableau id=p089-t556 pages=89 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2834,7 +2789,7 @@ Dans le cadre du dispositif de revitalisation des territoires, le nombre d’emp
 ### INDICATEUR 3.2 : Taux de reclassement à l’issue des dispositifs d’accompagnement des licenciés économiques
 
 <!-- tableau id=p090-t352 pages=90 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2861,7 +2816,7 @@ Cet objectif vise à faciliter l’insertion dans l’emploi par le développeme
 ### INDICATEUR 4.1 : Taux d’insertion dans l’emploi à l’issue du contrat d’apprentissage
 
 <!-- tableau id=p091-t351 pages=91 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2891,7 +2846,7 @@ Après une baisse de la part des premiers niveaux de qualification dans les effe
 ### INDICATEUR 4.2 : Taux d’insertion dans l’emploi à l’issue du contrat de professionnalisation (par tranche d’âge de : -26 ans, 26-45 ans, +45 ans)
 
 <!-- tableau id=p092-t160 pages=92 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2922,7 +2877,7 @@ Cet objectif vise à promouvoir, par l’accompagnement, la création et la repr
 ### INDICATEUR 5.1 : Taux de création et taux de pérennité à 3 ans des entreprises accompagnées dans le parcours nacre
 
 <!-- tableau id=p093-t165 pages=93 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2951,10 +2906,8 @@ En 2014, la baisse observée sur les 2 dernières années du taux de pérennité
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p094-t254 pages=94 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -2973,10 +2926,8 @@ En 2014, la baisse observée sur les 2 dernières années du taux de pérennité
 <!-- p. 95 -->
 <!-- entete-page: PLF 2015 Accompagnement des mutations économiques et développement de l’emploi PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 95 -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p095-t254 pages=95 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -2997,10 +2948,8 @@ En 2014, la baisse observée sur les 2 dernières années du taux de pérennité
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p096-t255 pages=96 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -3019,10 +2968,8 @@ En 2014, la baisse observée sur les 2 dernières années du taux de pérennité
 <!-- p. 97 -->
 <!-- entete-page: PLF 2015 Accompagnement des mutations économiques et développement de l’emploi PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 97 -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p097-t254 pages=97 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -3041,10 +2988,8 @@ En 2014, la baisse observée sur les 2 dernières années du taux de pérennité
 <!-- p. 98 -->
 <!-- entete-page: 98 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p098-t237 pages=98 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -3070,10 +3015,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2015 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2015. L'impact des dispositions fiscales de ce dernier sur les recettes 2015 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (15)
-
-<!-- tableau id=p099-t342 pages=99-101 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (15)
+<!-- tableau id=p099-t342 pages=99-101 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (15)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -3180,10 +3124,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (15)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p102-t221 pages=102 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3199,10 +3141,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (15)
 | Total |  |  | 3 140 779 965 | 3 140 779 965 |  | 2 905 584 552 | 2 905 584 552 |
 <!-- /tableau -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p102-t602 pages=102 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p102-t602 pages=102 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur(s) financé(s) | AE PLF 2015 | CP PLF 2015 |
 | --- | --- | --- |
@@ -3220,10 +3161,8 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2014
-
 <!-- tableau id=p103-t196 pages=103 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2014
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2014
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | Évaluation des engagements non couverts par des paiements au 31/12/2014 |
 | --- | --- | --- | --- | --- |
@@ -3276,10 +3215,8 @@ au-delà de 2017 sur AE nouvelles en 2015
 
 Totaux 2 905 584 552 224 182 295 111 019 029 30 298 248
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
-
 <!-- tableau id=p103-t531 pages=103 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
 | CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
@@ -3296,7 +3233,7 @@ La somme des crédits de paiement rattachés aux autorisations d’engagement 20
 ### ACTION n° 01 Anticipation et accompagnement des conséquences des mutations économiques sur l’emploi
 
 <!-- tableau id=p104-t213 pages=104 -->
-28 %
+- **Titre** : 28 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -3325,10 +3262,8 @@ La politique d’anticipation des conséquences des mutations économiques sur l
 <!-- p. 105 -->
 <!-- entete-page: PLF 2015 Accompagnement des mutations économiques et développement de l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 103 105 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p105-t149 pages=105 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3422,7 +3357,7 @@ Instauré par la loi 2013-185 en date du 1er mars 2013 et mis en œuvre depuis l
 <!-- entete-page: 108 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p108-t130 pages=108 -->
-Coût en 2015 des entrées 2013
+- **Titre** : Coût en 2015 des entrées 2013
 
 |  |
 | --- |
@@ -3457,10 +3392,8 @@ Les crédits d’intervention de cette sous-action, prévus à hauteur de 335,7 
 
 - des actions en faveur du reclassement des salariés pour un montant de 307,58 M€ en autorisations d’engagement et en crédits de paiement ;
 
-### 1- LES DISPOSITIFS DE MESURES D’ÂGE
-
 <!-- tableau id=p109-t178 pages=109 -->
-1- LES DISPOSITIFS DE MESURES D’ÂGE
+- **Titre** : 1- LES DISPOSITIFS DE MESURES D’ÂGE
 
 | Dispositifs de mesures d’âge | Titre 6 – catégorie 1 | Total |
 | --- | --- | --- |
@@ -3489,7 +3422,7 @@ Le salarié contribue au financement du dispositif en renonçant à la différen
 Coût de la mesure :
 
 <!-- tableau id=p109-t693 pages=109 -->
-ASFNE
+- **Titre** : ASFNE
 
 | Effectifs (1) | Taux journalier moyen (2) | Coût brut des allocations (3) = (1) x (2) x 365 | Frais de gestion de Pôle emploi (1 %) (4) | Coût brut des ASFNE (5) = (3) + (4) |
 | --- | --- | --- | --- | --- |
@@ -3500,7 +3433,7 @@ ASFNE
 <!-- entete-page: 110 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p110-t140 pages=110 -->
-Financement de la mesure :
+- **Titre** : Financement de la mesure :
 
 | Contribution totale des tiers (6) | Participation de l’Etat en 2015 (7) = (5) - (6) | dont frais de gestion versé par l’Etat à Pôle emploi (8) = (7) x 1 % (8) = (7) x 1 % |
 | --- | --- | --- |
@@ -3514,7 +3447,7 @@ En nomenclature, cette dépense constitue un transfert aux ménages.
 Les CATS ont été mises en place par décret du 9 février 2000. Leurs bénéficiaires perçoivent une allocation de cessation d'activité égale au minimum à 65 % de leur salaire brut antérieur et bénéficient de surcroît d’une protection sociale jusqu'à leur retraite. Le dispositif est ouvert si un accord professionnel national sur la cessation d’activité (accord de branche) a été signé. Depuis 2005, dans le cadre de la politique tendant à restreindre les dispositifs de préretraites, aucun nouvel accord national professionnel ne peut être conclu. Toutefois, les entreprises peuvent continuer à conclure des accords dans le cadre des accords nationaux existants. L'État peut, dans certains cas, participer au financement des allocations et prendre en charge les cotisations obligatoires de retraite complémentaire pour les salariés âgés de plus de 57 ans ayant travaillé pendant plus de 15 ans dans des conditions particulières de pénibilité ou ayant été reconnus travailleurs handicapés. L’accord de branche ou d’entreprise doit prévoir des engagements sur la fixation de la durée du travail à 35 heures et sur des dispositions relatives à la gestion prévisionnelle des emplois et compétences. L’assiette de prise en charge de l’État ne peut excéder 65 % du salaire brut antérieur. Le taux de prise en charge par l’État est variable selon l’âge du bénéficiaire. Le taux moyen de prise en charge est de 46,8 %. La justification des crédits 2015 prévus au titre de ce dispositif, soit 6,24 M€ en autorisations d’engagement et en crédits de paiement, est la suivante :
 
 <!-- tableau id=p110-t553 pages=110 -->
-CATS
+- **Titre** : CATS
 
 | Effectifs (1) | Taux moyen journalier (2) | Coût brut des allocations (3) = (1) x (2) x 365 | Prise en charge des cotisations de retraite complémentaire (4) = 3,05 % x (2) | Crédits prévus en PLF 2015 (5) = (3) + (4) | Frais de gestion versé par l’Etat à Pôle emploi (6) = (5) x 1 % |
 | --- | --- | --- | --- | --- | --- |
@@ -3534,10 +3467,8 @@ Pour rappel, le décret n° 2011-620 du 31 mai 2011 sur le taux plein prend acte
 
 La préretraite progressive poursuivait plusieurs objectifs en termes d’emploi : offrir une alternative au retrait complet d’activité des salariés âgés, aider les entreprises à résoudre leur problème de pyramide des âges, favoriser l’insertion des publics en difficulté en contrepartie de l’aide apportée par l’État. Dans le cadre de l’objectif de relèvement des taux d’activité des salariés âgés de plus de 55 ans, la loi du 21 août 2003 portant réforme des retraites a prévu la fin de la possibilité de conclure des conventions de PRP à compter du 1er janvier 2005. Dispositif en extinction, le PLF 2015 prévoit 0,10 M€ en autorisations d’engagement et en crédits de paiement, afin de solder les derniers paiements susceptibles d’intervenir en 2015.
 
-### 2- ACTIONS EN FAVEUR DU RECLASSEMENT DES SALARIÉS
-
 <!-- tableau id=p111-t278 pages=111 -->
-2- ACTIONS EN FAVEUR DU RECLASSEMENT DES SALARIÉS
+- **Titre** : 2- ACTIONS EN FAVEUR DU RECLASSEMENT DES SALARIÉS
 
 | Actions en faveur du reclassement des salariés | Titre 6 - catégorie 1 | Titre 6 - catégorie 2 | Total |
 | --- | --- | --- | --- |
@@ -3581,7 +3512,7 @@ La prévision de dépenses pour 2015 pour l’État, est établie à hauteur de 
 La dotation globale de restructuration permet de prévenir les conséquences sociales des restructurations d’entreprises en favorisant le reclassement des salariés dont le licenciement n’a pu être évité. Cette dotation globale est déconcentrée au niveau départemental à hauteur de 23,50 M€ pour permettre une gestion au plus près du terrain et concerne les conventions de formation et d’adaptation du FNE. Par ailleurs, une dotation de 8 M€ assure le financement des cellules d’appui à la sécurisation professionnelle (CASP). Complétant l’offre de service du contrat de sécurisation professionnel (CSP), cette prestation, intervenant en amont des licenciements économiques, est exclusivement destinée aux entreprises de plus de 50 salariés en redressement ou liquidation judiciaire qui envisagent le licenciement d’au moins 20 salariés dans le cadre d’un PSE. Ces salariés, dont le licenciement pour motif économique est envisagé, bénéficient le plus en amont possible d’un appui administratif voire psychologique et se voient aider à initier leur projet professionnel dès l’annonce du plan de sauvegarde de l’entreprise (PSE), sans attendre leur licenciement effectif. L’État rembourse à Pôle emploi le montant de la rémunération forfaitaire fixée par le prestataire, pour chaque bénéficiaire de cette prestation.
 
 <!-- tableau id=p112-t470 pages=112 -->
-Cellule d’appui à la sécurisation professionnelle
+- **Titre** : Cellule d’appui à la sécurisation professionnelle
 
 | Nombre moyen de bénéficiaires (1) (1) | Montant forfaitaire de la rémunération (2) (2) | Crédits prévus en PLF 2015 (1) x (2) |
 | --- | --- | --- |
@@ -3594,7 +3525,7 @@ Par ailleurs, l’arrêté du 22 janvier 2014 pris pour l’application de l’a
 <!-- entete-page: PLF 2015 Accompagnement des mutations économiques et développement de l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 103 113 -->
 
 <!-- tableau id=p113-t131 pages=113 -->
-Allocation temporaire dégressive
+- **Titre** : Allocation temporaire dégressive
 
 | Nombre moyen de bénéficiaires (1) | Coût moyen annuel par adhérent (2) | Coût brut des allocations (3) = (1) x (2) | Participation des entreprises (fonds de concours) (4) | Crédits prévus en PLF 2015 (5) = (3) – (4) |
 | --- | --- | --- | --- | --- |
@@ -3614,7 +3545,7 @@ Le contrat de sécurisation professionnelle, qui a pris le relais de la conventi
 - l’État, prend également en charge la moitié du surcoût de l’ASP par rapport à l’ARE pour les adhérents qui avaient entre 1 et 2 ans d’ancienneté dans leur entreprise au moment de leur licenciement et participe au financement des mesures d’accompagnement pour un montant équivalent à celui de l’Unédic. Le coût pour l’État se décompose de la manière suivante :
 
 <!-- tableau id=p113-t691 pages=113 -->
-CSP : volet allocation
+- **Titre** : CSP : volet allocation
 
 | Effectif moyen mensuel (1) | Coût unitaire moyen mensuel Etat (2) | Coût total de l’allocation (3) = (1) x (2) x 12 |
 | --- | --- | --- |
@@ -3803,7 +3734,7 @@ A partir des entrées réalisées sur 2013 et 2014, et celles à venir sur 2015,
 <!-- entete-page: 120 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p120-t135 pages=120 -->
-Il en ressort le coût suivant :
+- **Titre** : Il en ressort le coût suivant :
 
 | Nombre de contrats | Coût mensuel moyen pour l’Etat** | Besoin de financement prévisionnel 2015** |
 | --- | --- | --- |
@@ -3829,7 +3760,7 @@ Par ailleurs, à compter du 1er janvier 2015, la baisse de 1,8 point de cotisati
 A ce titre, le PLF 2015 prévoit une enveloppe de 17,79 M€ en autorisations d’engagement et en crédits de paiement. Ces crédits permettront de couvrir les volumes d’entrées réalisées et à venir sachant que le public éligible à cette exonération (-26ans et +45ans) représente environ 83 % des contrats de professionnalisation (source DARES Analyses n°075 – décembre 2013). Il s’agit très majoritairement d’alternants de moins de 26 ans.
 
 <!-- tableau id=p120-t654 pages=120 -->
-EFFECTIFS OUVRANT DROIT A L’EXONERATION SPECIFIQUE
+- **Titre** : EFFECTIFS OUVRANT DROIT A L’EXONERATION SPECIFIQUE
 
 | Année d'entrée | Entrées totales |
 | --- | --- |
@@ -3838,7 +3769,7 @@ EFFECTIFS OUVRANT DROIT A L’EXONERATION SPECIFIQUE
 | 2014 * | 167 968 |
 | 2015 * | 175 600 |
 
-* données provisoires
+- **Note** : * données provisoires
 <!-- /tableau -->
 
 Cette dépense constitue, en nomenclature, un transfert aux entreprises.
@@ -3931,7 +3862,7 @@ Il est alloué par l’Etat à l’AFPA une subvention au titre du programme d�
 Ces dotations compensaient aux régions par la voie budgétaire le coût financier des compétences qui leur ont été transférées en matière de formation professionnelle et d’apprentissage. En 2014, une réforme de l’indemnité compensatrice forfaitaire (ICF) et le financement du reste de la DGD sous forme d’affectation de recettes fiscales aux régions ont entrainé en parallèle la suppression des crédits budgétaires au titre de la DGD. En 2015, une dotation de 23,5 M€ en autorisations d’engagement et en crédits de paiement est prévue pour le financement de la compensation aux Régions de la prime en faveur des contrats d’apprentissage conclus dans les entreprises de moins de onze salariés. Elle est complétée par une affectation d’une part de la taxe intérieure de consommation sur les produits énergétiques (TICPE) prévue par ailleurs dans le PLF 2015. ACTION n° 03 Développement de l’emploi
 
 <!-- tableau id=p123-t342 pages=123 -->
-25,3 %
+- **Titre** : 25,3 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -4014,7 +3945,7 @@ Cette dépense constitue en nomenclature un transfert aux entreprises.
 Cette exonération créée par la loi du 27 janvier 1993 couvre la moitié des cotisations d’assurance maladie et vieillesse. Il est prévu pour le PLF 2015 0,04 M€ en autorisations d’engagement et en crédit de paiement.
 
 <!-- tableau id=p125-t619 pages=125 -->
-Cette dépense constitue un transfert aux entreprises. SOUS ACTION 2 : PROMOTION DE L’ACTIVITE
+- **Titre** : Cette dépense constitue un transfert aux entreprises. SOUS ACTION 2 : PROMOTION DE L’ACTIVITE
 
 | Promotion de l’activité | Titre 6 catégorie 2 | Titre 6 catégorie 4 | Total |
 | --- | --- | --- | --- |
@@ -4143,10 +4074,9 @@ Créée par la loi du 21 juillet 2003 de programme pour l’outre-mer, la prime 
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p130-t234 pages=130 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p130-t234 pages=130 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4158,10 +4088,8 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p130-t428 pages=130 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT rémunérés par ce programme | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2014 › ETPT rémunérés par ce programme | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2015 › ETPT rémunérés par ce programme | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › sous l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › hors l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4175,10 +4103,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 
 (1)  La réalisation 2013 reprend la présentation du RAP 2013. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p130-t615 pages=130 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -4212,10 +4138,9 @@ Les missions de service public de l’association ont été complétées par le 
 
 Les conditions de leur réalisation et de leur suivi fait l’objet d’une contractualisation pluriannuelle et s’est matérialisée en 2012 par la signature d’un quatrième contrat d’objectifs et de moyens couvrant la période 2012-2015. En outre, par avenant au contrat précité, le Centre INFFO développe des activités liées à l’innovation et à la formation ouverte et à distance.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p131-t549 pages=131 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p131-t549 pages=131 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4230,7 +4155,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET PRÉVISIONNEL 2014 DE L’OPÉRATEUR
 
 <!-- tableau id=p132-t155 pages=132 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2013 (1) | Budget prévisionnel 2014 | Produits | Compte financier 2013 (1) | Budget prévisionnel 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -4247,7 +4172,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p132-t345 pages=132 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2013 (1) | Budget prévisionnel 2014 | Ressources | Compte financier 2013 (1) | Budget prévisionnel 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -4263,18 +4188,17 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2014 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p132-t561 pages=132 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p132-t561 pages=132 -->
+- **Titre** : Avertissement : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 |  | 6 121 | 4 542 | 0 | 0 | 10 663 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p132-t647 pages=132 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2013 (1) › ETP | Réalisation 2013 (1) › ETPT | LFI 2014 (2) › ETP | LFI 2014 (2) › ETPT | PLF 2015 › ETPT |
 | --- | --- | --- | --- | --- | --- |
@@ -4344,10 +4268,9 @@ Le schéma ci-dessus présente les déversements du programme 103 « Accompagnem
 <!-- p. 134 -->
 <!-- entete-page: 134 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 ANALYSE DES COÛTS PLF 2015 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
-<!-- tableau id=p134-t157 pages=134 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+<!-- tableau id=p134-t157 pages=134 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -4356,10 +4279,12 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 | 03 - Développement de l’emploi | 792 147 |  | \+78 912 | 871 059 | \+10 % |
 | Total | 2 905 585 |  | \+161 044 | 3 066 628 | \+5,5 % |
 
-* Les données de ventilation sont alimentées par CHORUS.
+- **Note** : * Les données de ventilation sont alimentées par CHORUS.
 <!-- /tableau -->
 
-<!-- tableau id=p134-t324 pages=134 unite="(en milliers d’euros)" -->
+<!-- tableau id=p134-t324 pages=134 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) ou en provenance des programmes partenaires contributeurs (−) | -161 044 |
@@ -4375,10 +4300,8 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 
 ### OBSERVATIONS
 
-### INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
-
 <!-- tableau id=p134-t566 pages=134 -->
-INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
+- **Titre** : INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 
 |  |  |
 | --- | --- |
@@ -4387,10 +4310,8 @@ INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 | Programmes partenaires d’autres ministères | OUI |
 <!-- /tableau -->
 
-### OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
-
 <!-- tableau id=p134-t651 pages=134 -->
-OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
+- **Titre** : OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
 
 | Objet | Nombre | Observation |
 | --- | --- | --- |
@@ -4531,7 +4452,7 @@ Cet objectif est transversal à l’ensemble du programme. Pour contribuer à l�
 ### INDICATEUR 1.1 : Part des contrôles des services de l’inspection du travail portant sur les priorités de la politique du travail
 
 <!-- tableau id=p143-t514 pages=143 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4558,7 +4479,7 @@ La prévention des risques professionnels et l’amélioration des conditions de
 ### INDICATEUR 2.1 : Part du temps opérationnel de l’ANACT consacré aux trois thématiques prioritaires du contrat d’objectifs et de performance
 
 <!-- tableau id=p144-t412 pages=144 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4589,7 +4510,7 @@ Cet indicateur traduit les efforts de recentrage de l’activité de l’Agence 
 ### INDICATEUR 2.2 : Part des contrôles de chantier "amiante" sur les contrôles de chantier
 
 <!-- tableau id=p145-t148 pages=145 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4613,7 +4534,7 @@ Le ministère du travail garantit la sécurité juridique et la qualité de la r
 ### INDICATEUR 3.1 : Part des entreprises s’étant mises en conformité suite à un premier constat d’infraction établi par l’inspection du travail à l’occasion de contrôles portant sur les priorités nationales
 
 <!-- tableau id=p145-t523 pages=145 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4678,7 +4599,7 @@ Depuis plusieurs années, on assiste à un renvoi de plus en plus fréquent de l
 ### INDICATEUR 4.2 : Délai d’extension par l’administration du travail des accords de branche
 
 <!-- tableau id=p147-t342 pages=147 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4711,7 +4632,7 @@ L’indicateur 5-2, qui portait auparavant sur les seuls procès-verbaux des ins
 ### INDICATEUR 5.1 : Taux de participation de l’inspection du travail à des opérations de contrôles conjoints ayant donné lieu à procès verbal
 
 <!-- tableau id=p148-t251 pages=148 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4731,7 +4652,7 @@ Les prévisions 2014 et 2015, telles que présentées dans le précédent projet
 ### INDICATEUR 5.2 : Nombre de procès-verbaux et de sanctions administratives de l’inspection du travail dans lesquels le recours à la prestation de service internationale a été constaté
 
 <!-- tableau id=p148-t496 pages=148 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4755,10 +4676,8 @@ Malgré l’adjonction des sanctions administratives, les prévisions 2014 et 20
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p149-t254 pages=149 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -4770,10 +4689,8 @@ Malgré l’adjonction des sanctions administratives, les prévisions 2014 et 20
 | Total |  | 33 638 318 | 99 901 000 | 133 539 318 |  |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p149-t438 pages=149 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -4790,10 +4707,8 @@ Malgré l’adjonction des sanctions administratives, les prévisions 2014 et 20
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p150-t255 pages=150 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -4805,10 +4720,8 @@ Malgré l’adjonction des sanctions administratives, les prévisions 2014 et 20
 | Total |  | 32 463 602 | 89 706 500 | 122 170 102 |  |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p150-t438 pages=150 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2014 | Prévisions FDC et ADP 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -4823,10 +4736,8 @@ Malgré l’adjonction des sanctions administratives, les prévisions 2014 et 20
 <!-- p. 151 -->
 <!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 111 Amélioration de la qualité de l’emploi et des relations du travail 151 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p151-t237 pages=151 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -4849,10 +4760,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2015 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2015. L'impact des dispositions fiscales de ce dernier sur les recettes 2015 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (7)
-
-<!-- tableau id=p152-t342 pages=152-153 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (7)
+<!-- tableau id=p152-t342 pages=152-153 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (7)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2013 | Chiffrage › pour 2014 | Chiffrage › pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -4914,10 +4824,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (7)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p154-t221 pages=154 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4935,7 +4843,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (7)
 
 Le libellé de trois sous-actions du programme a été modifié par rapport au précédent projet annuel de performances pour prendre en compte les évolutions suivantes : - la réforme du mode de renouvellement des conseillers prud’hommes (la sous-action « Election des conseillers prud’hommes » devient « Renouvellement des conseillers prud’hommes ») ; - la loi du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale (les sous-actions « Formation économique, sociale et syndicale » et « Audience syndicale » deviennent respectivement « Paritarisme et formation syndicale » et « Représentativités syndicale et patronale »). SUBVENTIONS AUX OPÉRATEURS
 
-<!-- tableau id=p154-t603 pages=154 unite="(en milliers d’euros)" -->
+<!-- tableau id=p154-t603 pages=154 -->
+- **Unité** : (en milliers d’euros)
+
 | Opérateur(s) financé(s) | AE PLF 2015 | CP PLF 2015 |
 | --- | --- | --- |
 | ANACT - Agence nationale pour l’amélioration des conditions de travail (P111) | 13 089 | 13 089 |
@@ -4953,10 +4863,8 @@ Le libellé de trois sous-actions du programme a été modifié par rapport au p
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2014
-
 <!-- tableau id=p155-t196 pages=155 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2014
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2014
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | Évaluation des engagements non couverts par des paiements au 31/12/2014 |
 | --- | --- | --- | --- | --- |
@@ -5007,10 +4915,8 @@ au-delà de 2017 sur AE nouvelles en 2015
 
 Totaux 81 617 591 33 100 270 24 000 000
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
-
 <!-- tableau id=p155-t535 pages=155 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
 | CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
@@ -5025,7 +4931,7 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 ### ACTION n° 01 Santé et sécurité au travail
 
 <!-- tableau id=p156-t213 pages=156 -->
-19,6 %
+- **Titre** : 19,6 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -5074,7 +4980,7 @@ Depuis 2008, la gestion du FACT est assurée par l’ANACT.
 En nomenclature, cette dépense constitue un transfert aux entreprises. ACTION n° 02 Qualité et effectivité du droit
 
 <!-- tableau id=p157-t369 pages=157 -->
-7,4 %
+- **Titre** : 7,4 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -5121,7 +5027,7 @@ Pour l'année 2015, le montant de l'ensemble des dépenses relatives à la forma
 ### ACTION n° 03 Dialogue social et démocratie sociale
 
 <!-- tableau id=p159-t159 pages=159 -->
-73 %
+- **Titre** : 73 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -5185,10 +5091,9 @@ L’année 2015 correspond à la clôture définitive des comptes du fonds dont 
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p161-t234 pages=161 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p161-t234 pages=161 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5200,10 +5105,8 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 Les transferts sont destinés à l’ANACT au titre du Fonds d’amélioration des conditions de travail (2,28 M€ en AE=CP) et à l’Institut de veille sanitaire (0,97M€ en AE=CP). CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p161-t453 pages=161 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT rémunérés par ce programme | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2014 › ETPT rémunérés par ce programme | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2015 › ETPT rémunérés par ce programme | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5217,10 +5120,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 
 (1)  La réalisation 2013 reprend la présentation du RAP 2013. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
-### EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
-
 <!-- tableau id=p161-t637 pages=161 -->
-EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
+- **Titre** : EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
 | opérateur / programme chef de file | Réalisation 2013 (1) › ETPT rémunérés par ce programme | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs (3) › sous lafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs (3) › hors lafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs (3) › dont contrats | LFI 2014 › ETPT rémunérés par ce programme | LFI 2014 › ETP / ETPT rémunérés par les opérateurs (3) › sous lafond | LFI 2014 › ETP / ETPT rémunérés par les opérateurs (3) › hors lafond | LFI 2014 › ETP / ETPT rémunérés par les opérateurs (3) › dont contrats | PLF 2015 › ETPT rémunérés par ce programme | PLF 2015 › ETP / ETPT rémunérés par les opérateurs (3) › sous lafond | PLF 2015 › ETP / ETPT rémunérés par les opérateurs (3) › hors lafond | PLF 2015 › ETP / ETPT rémunérés par les opérateurs (3) › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5238,10 +5139,8 @@ EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 <!-- p. 162 -->
 <!-- entete-page: 162 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 OPÉRATEURS PLF 2015 -->
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p162-t165 pages=162 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -5284,10 +5183,9 @@ Il s’agit de favoriser le développement d’une approche proactive au sein de
 
 \3. La troisième priorité s’attache à prévenir la pénibilité pour favoriser un maintien durable en emploi L’activité de l’ANACT en 2015 portera notamment sur l’accompagnement et la promotion de démarches de prévention de l’exposition à des facteurs de pénibilité en entreprise, afin de contribuer à la promotion d’un travail de qualité et durable et à la qualité des parcours professionnels. Cette activité de l’ANACT et du réseau des ARACT permettra d’accompagner la mise en place du compte personnel de prévention de la pénibilité, à compter du 1er janvier 2015, notamment dans les PME/TPE. Cette activité consistera en particulier en la réalisation d’une expérimentation à grande échelle de diagnostics en entreprise (le contrat d’objectifs et de performance prévoit la réalisation de 60 démarches de diagnostic d’ici 2015) et en la production d’un « kit pénibilité » à destination des PME/TPE. Les résultats de démarches expérimentales, qui font dans certains cas l’objet de cofinancements, seront diffusés et transposés sous forme de méthodes et de bonnes pratiques afin de développer un modèle commun d’intervention en entreprise et une offre de services portant sur la prévention de l’usure professionnelle, de la pénibilité ainsi que sur le maintien durable dans l’emploi.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p164-t474 pages=164 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p164-t474 pages=164 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5300,7 +5198,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET PRÉVISIONNEL 2014 DE L’OPÉRATEUR
 
 <!-- tableau id=p164-t648 pages=164 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2013 (1) | Budget prévisionnel 2014 | Produits | Compte financier 2013 (1) | Budget prévisionnel 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -5320,7 +5218,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLF 2015 Amélioration de la qualité de l’emploi et des relations du travail OPÉRATEURS Programme n° 111 165 -->
 
 <!-- tableau id=p165-t157 pages=165 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2013 (1) | Budget prévisionnel 2014 | Ressources | Compte financier 2013 (1) | Budget prévisionnel 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -5336,18 +5234,17 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2014 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p165-t373 pages=165 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p165-t373 pages=165 -->
+- **Titre** : Avertissement : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 | Dépenses de l’ANACT | 5 768 | 7 001 | 1 800 | 619 | 15 188 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p165-t459 pages=165 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2013 (1) › ETP | Réalisation 2013 (1) › ETPT | LFI 2014 (2) › ETP | LFI 2014 (2) › ETPT | PLF 2015 › ETPT |
 | --- | --- | --- | --- | --- | --- |
@@ -5364,10 +5261,8 @@ Créée le 1er juillet 2010, l’Agence nationale de sécurité sanitaire de l�
 <!-- p. 166 -->
 <!-- entete-page: 166 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 OPÉRATEURS PLF 2015 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p166-t647 pages=166 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2013 (1) › ETP | Réalisation 2013 (1) › ETPT | LFI 2014 (2) › ETP | LFI 2014 (2) › ETPT | PLF 2015 › ETPT |
 | --- | --- | --- | --- | --- | --- |
@@ -5406,7 +5301,7 @@ P124 Conduite et soutien des politiques sanitaires, sociales,
 du travail
 
 <!-- tableau id=p167-t381 pages=167 -->
-du sport, de la jeunesse et de la vie associative
+- **Titre** : du sport, de la jeunesse et de la vie associative
 
 |  |
 | --- |
@@ -5441,10 +5336,9 @@ Le schéma ci-dessus présente les déversements du programme 111 « Améliorati
 <!-- p. 168 -->
 <!-- entete-page: 168 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 ANALYSE DES COÛTS PLF 2015 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
-<!-- tableau id=p168-t157 pages=168 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+<!-- tableau id=p168-t157 pages=168 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -5455,10 +5349,12 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 | 05 - Fonds national de soutien relatif à la pénibilité |  |  |  |  | non dotée en crédits directs |
 | Total | 81 618 |  | \+481 550 | 563 167 | \+590 % |
 
-* Les données de ventilation sont alimentées par CHORUS.
+- **Note** : * Les données de ventilation sont alimentées par CHORUS.
 <!-- /tableau -->
 
-<!-- tableau id=p168-t330 pages=168 unite="(en milliers d’euros)" -->
+<!-- tableau id=p168-t330 pages=168 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) ou en provenance des programmes partenaires contributeurs (−) | -481 550 |
@@ -5474,10 +5370,8 @@ PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POL
 
 ### OBSERVATIONS
 
-### INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
-
 <!-- tableau id=p168-t573 pages=168 -->
-INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
+- **Titre** : INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 
 |  |  |
 | --- | --- |
@@ -5486,10 +5380,8 @@ INTERDÉPENDANCES DU PROGRAMME DE POLITIQUE PUBLIQUE
 | Programmes partenaires d’autres ministères | OUI |
 <!-- /tableau -->
 
-### OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
-
 <!-- tableau id=p168-t658 pages=168 -->
-OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
+- **Titre** : OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
 
 | Objet | Nombre | Observation |
 | --- | --- | --- |
@@ -5766,7 +5658,7 @@ Ratio entretien courant / SUB : il prend en compte le nouveau périmètre consti
 ### INDICATEUR 2.3 : Efficience de la fonction achat
 
 <!-- tableau id=p181-t675 pages=181 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5793,7 +5685,7 @@ L’objectif vise l’amélioration de la qualité du service offert par le mini
 ### INDICATEUR 3.1 : Part des publications programmées diffusées au plus tard le mois suivant la date indiquée
 
 <!-- tableau id=p182-t504 pages=182 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5816,7 +5708,7 @@ La programmation annuelle des publications récurrentes de la DARES est publiée
 ### INDICATEUR 3.2 : Notoriété des travaux d’études, statistiques, recherche et évaluation
 
 <!-- tableau id=p183-t184 pages=183 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée | 2015 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5838,10 +5730,8 @@ Les prévisions à la hausse s’appuient sur le développement et la valorisati
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p184-t254 pages=184 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5867,10 +5757,8 @@ Les prévisions à la hausse s’appuient sur le développement et la valorisati
 <!-- p. 185 -->
 <!-- entete-page: PLF 2015 Conception, gestion et évaluation des politiques de l’emploi et du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 155 185 -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p185-t254 pages=185 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5898,10 +5786,8 @@ Les prévisions à la hausse s’appuient sur le développement et la valorisati
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p186-t255 pages=186 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2014 | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5915,10 +5801,8 @@ Les prévisions à la hausse s’appuient sur le développement et la valorisati
 | Total |  | 639 545 704 | 133 082 370 | 3 142 413 | 302 000 | 776 072 487 | 12 000 000 |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p186-t515 pages=186 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2014 | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5935,10 +5819,8 @@ Les prévisions à la hausse s’appuient sur le développement et la valorisati
 <!-- p. 187 -->
 <!-- entete-page: PLF 2015 Conception, gestion et évaluation des politiques de l’emploi et du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 155 187 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p187-t237 pages=187 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Demandées pour 2015 | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Demandés pour 2015 |
 | --- | --- | --- | --- | --- |
@@ -5964,10 +5846,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p188-t221 pages=188 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6002,7 +5882,7 @@ Action 8 : Fonctionnement des services ; Action 9 : Systèmes d’information ; 
 Action 14 : Personnels mettant en œuvre les politiques d’accès et retour à l’emploi, qui correspond à l’ancienne action 02 ; Action 15 : Personnels mettant en œuvre les politiques d’accompagnement des mutations économiques et développement de l’emploi, qui correspond à l’ancienne action 03 ; Action 16 : Personnels mettant en œuvre les politiques d’amélioration de la qualité de l’emploi et des relations du travail, qui correspond à l’ancienne action 04 ; Action 17 : Personnels de statistiques, études et recherche, qui correspond au volet T2 de l’ancienne action
 
 <!-- tableau id=p189-t513 pages=189 -->
-06 ; Action 18 : Personnels transversaux et de soutien, qui correspond au volet T2 de l’ancienne action 05. DÉPENSES DE PERSONNEL
+- **Titre** : 06 ; Action 18 : Personnels transversaux et de soutien, qui correspond au volet T2 de l’ancienne action 05. DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2015 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2015 | Emplois (ETPT) › Effet des › corrections techniques pour 2015 | Emplois (ETPT) › Impact des schémas d’emploi pour 2015 | Emplois (ETPT) › Plafond demandé pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6016,10 +5896,8 @@ Action 14 : Personnels mettant en œuvre les politiques d’accès et retour à 
 | Total | 9 900 |  | -3 |  | -147 | 9 750 | 628 490 760 |
 <!-- /tableau -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p189-t718 pages=189 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | AE = CP |
 | --- | --- |
@@ -6032,10 +5910,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 <!-- p. 190 -->
 <!-- entete-page: 190 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p190-t150 pages=190 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p190-t150 pages=190 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6097,10 +5974,8 @@ Les entrées prévues en 2015 (hors promotions vers la catégorie d’emplois su
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p191-t313 pages=191 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2014 ETPT | PLF 2015 ETPT |
 | --- | --- | --- |
@@ -6115,10 +5990,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Précisions méthodologiques : La catégorie « Autres » correspond uniquement aux élèves inspecteurs du travail en formation à l’INTEFP. Les agents en poste dans les services déconcentrés représentent 88% des effectifs de la mission.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p191-t529 pages=191 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -6149,10 +6022,8 @@ Ces agents contribuent à la conception et à la mise en œuvre des politiques d
 
 - améliorer les conditions de l’emploi et de travail des salariés. Ils exercent ces missions soit directement pour les programmes de politiques publiques de la mission, soit en occupant des fonctions qui relèvent des activités mutualisées d’encadrement, de mise en œuvre et de soutien à ces mêmes programmes. Ils exercent également des activités de production et de mise en œuvre d’informations statistiques concrnant l’emploi, le travail et la formation professionnelle, de conduite et de diffusion de travaux d’évaluation des politiques publiques de la mission et de développement de travaux de recherche et d’études.
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p192-t325 pages=192 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 |  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
@@ -6181,10 +6052,8 @@ Les -0,6 M€ inscrits sur la ligne « impact des mesures de transferts et de p�
 <!-- p. 193 -->
 <!-- entete-page: PLF 2015 Conception, gestion et évaluation des politiques de l’emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 193 -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p193-t135 pages=193 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (*) | Coût de sortie (*) |
 | --- | --- | --- |
@@ -6202,10 +6071,8 @@ COÛTS ENTRÉE-SORTIE
 
 Une enveloppe prévisionnelle de 1,2 M€ est réservée au titre des mesures générales en faveur du pouvoir d’achat (indemnité dite de garantie individuelle du pouvoir d’achat, mesures bas salaires).
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p193-t373 pages=193 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2015 | Coût 2015 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6242,10 +6109,8 @@ Le GVT solde retenu pour l’estimation de la masse salariale 2015 est de 1,02 M
 
 - d’un GVT positif pour un montant de 6,2 M€, - d’un GVT négatif pour un montant de -5,18 M€.
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p194-t289 pages=194 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2014 | PLF 2015 |
 | --- | --- | --- |
@@ -6263,10 +6128,8 @@ COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 - FNAL : Le montant de la cotisation employeur au fonds national d’aide au logement (FNAL) est estimé à 1,4 M€ en 2015.
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p194-t596 pages=194 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2015 |
 | --- | --- | --- |
@@ -6288,10 +6151,8 @@ Les dépenses de titre 2 consacrées aux prestations sociales en 2015 sont estim
 
 - d’autres prestations, notamment les allocations familiales versées aux agents en activité en outre-mer, l’allocation de soutien familial, l’allocation de rentrée scolaire, les allocations d’invalidité temporaire et les autres risques maladie (indemnités journalières de sécurité sociale notamment).
 
-### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p195-t250 pages=195 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -6306,7 +6167,9 @@ ACTION SOCIALE – HORS TITRE 2
 
 Les crédits d’action sociale hors titre 2 se composent de cinq postes de dépenses : 1. Le poste « restauration » qui représente plus de 53 % du budget dédié à l’action sociale est en augmentation constante notamment en raison du passage de 7 à 10 % de la TVA en 2014 ; 2. Le poste « famille et vacances » qui regroupe les dépenses liées à l’organisation des arbres de Noël et à la mise en place du Chèque Emploi Service Universel préfinancé ; 3.Le poste « mutuelle et associations » qui concerne l’aide du ministère à la protection sociale complémentaire des agents ainsi que l’ensemble des subventions versées aux associations du personnel pour les activités culturelles et sportives proposées aux agents affectés aussi bien en administration centrale qu’en services déconcentrés ; 4. Le poste « prévention et secours » qui couvre les dépenses qui ne sont pas des dépenses d’action sociale au sens strict, mais qui accompagnent des objectifs conduits par la DRH. Ainsi sont financées des actions liées aux conditions de travail avec la mise en place d’un réseau de psychologues du travail pour les risques psycho-sociaux, la mise en place d’une cellule d’écoute et d’alerte afin de lutter contre la discrimination ainsi que les dépenses liées à l’obligation de l’employeur et qui concernent la médecine de prévention. 5. Le poste « autres » qui correspond en majorité aux dépenses liées à l’aménagement de poste et au transport des travailleurs handicapés SUBVENTIONS AUX OPÉRATEURS
 
-<!-- tableau id=p195-t615 pages=195 unite="(en milliers d’euros)" -->
+<!-- tableau id=p195-t615 pages=195 -->
+- **Unité** : (en milliers d’euros)
+
 | Opérateur(s) financé(s) | AE PLF 2015 | CP PLF 2015 |
 | --- | --- | --- |
 | CEE - Centre d’études de l’emploi (P155) | 3 800 | 3 800 |
@@ -6321,20 +6184,16 @@ Les crédits d’action sociale hors titre 2 se composent de cinq postes de dép
 <!-- p. 196 -->
 <!-- entete-page: 196 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p196-t170 pages=196 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 (RAP 2013) | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Engagements sur années antérieures non couverts par des paiements au 31/12/2013 y.c. travaux de fin de gestion postérieurs au RAP 2013 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › AE LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › CP LFI 2014 + reports 2013 vers 2014 + prévision de FDC et ADP +LFR-I 2014 | ESTIMATION DES RESTES À PAYER AU 31/12/2014 › Évaluation des engagements non couverts par des paiements au 31/12/2014 |
 | --- | --- | --- | --- | --- |
 | 125 086 080 |  | 160 436 512 | 183 341 975 | 102 180 617 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p196-t313 pages=196 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2014 | CP 2015 › CP demandés sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP au-delà de 2017 sur AE antérieures à 2015 |
 | --- | --- | --- | --- | --- |
@@ -6347,10 +6206,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Totaux | 152 107 302 | 43 348 110 | 26 874 111 | 26 016 529 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
-
 <!-- tableau id=p196-t535 pages=196 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
 | CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
@@ -6364,10 +6221,8 @@ Les engagements restant à couvrir concernent les sommes dues au titre principal
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 07 Fonds social européen - Assistance technique
-
 <!-- tableau id=p197-t213 pages=197 -->
-ACTION n° 07 Fonds social européen - Assistance technique
+- **Titre** : ACTION n° 07 Fonds social européen - Assistance technique
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -6380,7 +6235,7 @@ L’action 7 regroupe les crédits du Fonds social européen (FSE) au titre de l
 L’action 7 est uniquement dotée en crédits par le rattachement de fonds de concours en provenance du FSE au titre de l’assistance technique pour un montant estimé à 9 M€ en autorisations d’engagement et en crédits de paiement, sur la base du solde à programmer et à réaliser au titre de la programmation 2007-2013 et de la première annuité de la nouvelle programmation 2014-2020. ACTION n° 08 Fonctionnement des services
 
 <!-- tableau id=p197-t489 pages=197 -->
-5 %
+- **Titre** : 5 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -6388,10 +6243,8 @@ L’action 7 est uniquement dotée en crédits par le rattachement de fonds de c
 | Crédits de paiement |  | 35 495 819 | 35 495 819 |  |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p197-t608 pages=197 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6458,7 +6311,7 @@ Les actions de coopération bilatérale mises en œuvre par le GIP-International
 <!-- entete-page: PLF 2015 Conception, gestion et évaluation des politiques de l’emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 199 -->
 
 <!-- tableau id=p199-t233 pages=199 -->
-3,9 %
+- **Titre** : 3,9 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -6468,10 +6321,8 @@ Les actions de coopération bilatérale mises en œuvre par le GIP-International
 
 Cette action regroupe les dépenses liées aux systèmes d’information du ministère du travail et de l’emploi. Elle correspond aux charges d’infrastructures, (hébergement d’applications, messagerie, mesures de sécurité, coûts d’exploitation  des applications et dépenses de réseaux et de téléphonie), de développement, de maintenance d’applications de gestion ou « métier », et d’achats bureautiques. Elles incluent les crédits bureautiques des DIRECCTE et les crédits applicatifs de la DARES.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p199-t429 pages=199 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6481,7 +6332,7 @@ Cette action regroupe les dépenses liées aux systèmes d’information du mini
 <!-- /tableau -->
 
 <!-- tableau id=p199-t529 pages=199 -->
-Les dépenses informatiques se décomposent comme suit :
+- **Titre** : Les dépenses informatiques se décomposent comme suit :
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -6515,7 +6366,7 @@ Les projets d’évolution du système d’information pour l’année 2015 sont
 ### ACTION n° 10 Affaires immobilières
 
 <!-- tableau id=p200-t285 pages=200 -->
-2,5 %
+- **Titre** : 2,5 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -6539,7 +6390,7 @@ La réorganisation des services supports centraux des secteurs sanitaires, de la
 <!-- entete-page: PLF 2015 Conception, gestion et évaluation des politiques de l’emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 201 -->
 
 <!-- tableau id=p201-t149 pages=201 -->
-Les dépenses immobilières se décomposent comme suit :
+- **Titre** : Les dépenses immobilières se décomposent comme suit :
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -6578,7 +6429,7 @@ Sont inscrites à l’action 10 l’ensemble des dépenses d’exploitation et d
 ### ACTION n° 11 Communication
 
 <!-- tableau id=p201-t692 pages=201 -->
-0,6 %
+- **Titre** : 0,6 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -6591,10 +6442,8 @@ Cette action couvre les dépenses de communication relevant du champ du ministè
 <!-- p. 202 -->
 <!-- entete-page: 202 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p202-t149 pages=202 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6614,7 +6463,7 @@ Elles se répartissent en trois grands groupes :
 3 – Les dépenses liées à l’organisation de colloques et salons dans les champs du travail et de l’emploi concernent une grande conférence sociale, une journée des initiatives territoriales pilotée par la DGEFP ainsi qu’un salon sur le travail et la mobilité professionnelle et un salon sur la microentreprise. Les dépenses liées à l’organisation de colloques et salons représentent 20% de la dépense totale. ACTION n° 12 Etudes, statistiques évaluation et recherche
 
 <!-- tableau id=p202-t609 pages=202 -->
-1,6 %
+- **Titre** : 1,6 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -6627,10 +6476,8 @@ Cette action regroupe les dépenses de production de statistiques, études et re
 <!-- p. 203 -->
 <!-- entete-page: PLF 2015 Conception, gestion et évaluation des politiques de l’emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 203 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p203-t149 pages=203 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6663,10 +6510,8 @@ Au sein des DIRECCTE, les services chargés des études, statistiques et évalua
 <!-- p. 204 -->
 <!-- entete-page: 204 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
-### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
-
 <!-- tableau id=p204-t135 pages=204 -->
-SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
+- **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 | Subventions pour charges de service public | AE en € | CP en € |
 | --- | --- | --- |
@@ -6680,7 +6525,7 @@ Il est prévu d’accorder une subvention pour charges de service public d’un 
 Il est également prévu d’accorder une subvention pour charges de service public d’un montant de 1,1 M€ au Centre d’études et de recherches sur les qualifications (CEREQ). Des éléments de justification complémentaires figurent dans la partie « opérateurs » du projet annuel de performances du programme 214 « soutien de la politique de l’éducation nationale » de la mission « Enseignement scolaire ».
 
 <!-- tableau id=p204-t322 pages=204 -->
-ACTION n° 13 4,3 % Politique des ressources humaines
+- **Titre** : ACTION n° 13 4,3 % Politique des ressources humaines
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -6706,7 +6551,7 @@ Cette action regroupe l’ensemble des dépenses de personnel hors masse salaria
 <!-- /tableau -->
 
 <!-- tableau id=p204-t655 pages=204 -->
-Les crédits de dépenses de personnel - hors masse salariale - se répartissent ainsi :
+- **Titre** : Les crédits de dépenses de personnel - hors masse salariale - se répartissent ainsi :
 
 |  | AE en € | CP en € |
 | --- | --- | --- |
@@ -6725,10 +6570,8 @@ S’agissant de l’offre de formation statutaire, elle se déroule essentiellem
 
 Le contexte de la mise en place opérationnelle de la démarche "Ministère fort" implique pour 2015 l’élaboration  d’une offre de  formation destinée à accompagner les services et les agents au plus près de leurs besoins (soit 1,7 M€). Le remboursement des personnels mis à disposition et la gratification des stagiaires: les crédits permettent principalement le remboursement des personnels mis à disposition du ministère par les organismes tels que la MSA, la SNCF, Pôle Emploi, l’ASP. Les gratifications des étudiants de l’enseignement supérieur accueillis en stage (environ 50 K€) sont également financées sur ce poste.
 
-### SUBVENTIONS POUR CHARGE DE SERVICE PUBLIC
-
 <!-- tableau id=p205-t378 pages=205 -->
-SUBVENTIONS POUR CHARGE DE SERVICE PUBLIC
+- **Titre** : SUBVENTIONS POUR CHARGE DE SERVICE PUBLIC
 
 |  |  |
 | --- | --- |
@@ -6739,7 +6582,7 @@ SUBVENTIONS POUR CHARGE DE SERVICE PUBLIC
 L’INTEFP, établissement public administratif, est un opérateur de l’État chargé de la formation initiale et continue des agents de la mission Travail et emploi. Il bénéficie en 2015 d’une subvention pour charges de service public de 15 480 000 € en autorisations d’engagement et en crédits de paiement, en hausse de 1,7 M€ par rapport à celle de 2014 afin d’accompagner le ministère dans son projet « Ministère fort ». En effet, l’activité de formation initiale statutaire assurée par l’INTEFP s’accroit sensiblement pour mettre en œuvre le plan de transformation d’emplois des contrôleurs du travail en inspecteur du travail, pour la durée de ce plan. Par ailleurs, la formation continue se développe également dans le cadre de la réorganisation des cellules d’inspection pour notamment former les responsables d’unité de contrôle à leurs nouvelles fonctions ACTION n° 14 Personnels mettant en oeuvre les politiques d’accès et retour à l’emploi
 
 <!-- tableau id=p205-t615 pages=205 -->
-12,7 %
+- **Titre** : 12,7 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -6777,7 +6620,7 @@ Constitués d’une partie des effectifs de la DGEFP et d’une partie des effec
 Les effectifs de l’action 16 sont les plus nombreux. Ils participent à l’action de l’Etat en matière de santé et de sécurité au travail, d’amélioration de la qualité et de l’effectivité du droit, du développement du dialogue social et de démocratie sociale, ainsi que de lutte contre le travail illégal. Ils regroupent les effectifs de la direction générale du travail (DGT) et des agents des services déconcentrés notamment les effectifs de l’inspection du travail affectés dans les sections d’inspection. Leur nombre est estimé à 46% du plafond d’emplois autorisé pour 2015, soit 4 465 ETPT annuels. ACTION n° 17 Personnels de statistiques, études et recherche
 
 <!-- tableau id=p206-t533 pages=206 -->
-2,8 %
+- **Titre** : 2,8 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -6788,7 +6631,7 @@ Les effectifs de l’action 16 sont les plus nombreux. Ils participent à l’ac
 Les effectifs de l’action 17 participent, en administration centrale (direction de l’animation de la recherche, des études et des statistiques – DARES) et dans les services en charge des études, des évaluations et des statistiques des services déconcentrés, aux activités de production et de mise à disposition d’informations statistiques sur l’emploi, le travail et la formation professionnelle, à la conduite et à la diffusion de travaux d’évaluation des politiques publiques de la mission et au développement de travaux de recherche et d’études. Leur nombre est estimé à 3% du plafond d’emplois autorisé pour 2015, soit 309 ETPT annuels. ACTION n° 18 Personnels transversaux et de soutien
 
 <!-- tableau id=p206-t738 pages=206 -->
-16,7 %
+- **Titre** : 16,7 %
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- |
@@ -6806,10 +6649,9 @@ Constitués des agents chargés des fonctions d’état-major et de soutien des 
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p208-t234 pages=208 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p208-t234 pages=208 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -6821,10 +6663,8 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p208-t428 pages=208 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT rémunérés par ce programme | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2014 › ETPT rémunérés par ce programme | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2015 › ETPT rémunérés par ce programme | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › sous l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › hors l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6840,10 +6680,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 
 (1)  La réalisation 2013 reprend la présentation du RAP 2013. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
-### EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
-
 <!-- tableau id=p208-t634 pages=208 -->
-EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
+- **Titre** : EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
 | opérateur / programme chef de file | Réalisation 2013 (1) › ETPT rémunérés par ce programme | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs (3) › sous lafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs (3) › hors lafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs (3) › dont contrats | LFI 2014 › ETPT rémunérés par ce programme | LFI 2014 › ETP / ETPT rémunérés par les opérateurs (3) › sous lafond | LFI 2014 › ETP / ETPT rémunérés par les opérateurs (3) › hors lafond | LFI 2014 › ETP / ETPT rémunérés par les opérateurs (3) › dont contrats | PLF 2015 › ETPT rémunérés par ce programme | PLF 2015 › ETP / ETPT rémunérés par les opérateurs (3) › sous lafond | PLF 2015 › ETP / ETPT rémunérés par les opérateurs (3) › hors lafond | PLF 2015 › ETP / ETPT rémunérés par les opérateurs (3) › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6860,10 +6698,8 @@ EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 <!-- p. 209 -->
 <!-- entete-page: PLF 2015 Conception, gestion et évaluation des politiques de l’emploi et du travail OPÉRATEURS Programme n° 155 209 -->
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p209-t154 pages=209 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -6906,10 +6742,9 @@ Le CEE est placé sous la tutelle conjointe du ministère du travail et de l'emp
 <!-- p. 211 -->
 <!-- entete-page: PLF 2015 Conception, gestion et évaluation des politiques de l’emploi et du travail OPÉRATEURS Programme n° 155 211 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p211-t144 pages=211 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p211-t144 pages=211 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6921,7 +6756,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET PRÉVISIONNEL 2014 DE L’OPÉRATEUR
 
 <!-- tableau id=p211-t305 pages=211 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2013 (1) | Budget prévisionnel 2014 | Produits | Compte financier 2013 (1) | Budget prévisionnel 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -6938,7 +6773,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p211-t496 pages=211 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2013 (1) | Budget prévisionnel 2014 | Ressources | Compte financier 2013 (1) | Budget prévisionnel 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -6954,8 +6789,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2014 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p211-t712 pages=211 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p211-t712 pages=211 -->
+- **Titre** : Avertissement : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -6965,10 +6801,8 @@ Avertissement : Les dépenses 2014 présentées par destination n’incluent pas
 <!-- p. 212 -->
 <!-- entete-page: 212 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 OPÉRATEURS PLF 2015 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p212-t137 pages=212 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2013 (1) › ETP | Réalisation 2013 (1) › ETPT | LFI 2014 (2) › ETP | LFI 2014 (2) › ETPT | PLF 2015 › ETPT |
 | --- | --- | --- | --- | --- | --- |
@@ -6983,10 +6817,8 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 La présentation détaillée du CEREQ est portée par le programme « Soutien de la politique de l’Education nationale » de la mission « Enseignement scolaire ».
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p212-t374 pages=212 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2013 (1) › ETP | Réalisation 2013 (1) › ETPT | LFI 2014 (2) › ETP | LFI 2014 (2) › ETPT | PLF 2015 › ETPT |
 | --- | --- | --- | --- | --- | --- |
@@ -7017,10 +6849,9 @@ Par décret n°2005-1555 du 13 décembre 2005, l’INTEFP est devenu établissem
 
 - renforcer la performance de gestion de l’établissement. Pour la période 2015-2017, un nouveau contrat d’objectifs et de performance est en cours d’élaboration. Il prendra notamment en compte l’impact pour l’établissement de la mise en œuvre du projet « Ministère Fort » dans ses différentes composantes dont celle relative au plan de transformation des emplois de contrôleur du travail en inspecteur du travail qui aura un impact conséquent sur l’activité globale de l’Institut. Cet impact est pris en compte en 2015 puisque la subvention pour charges de service public versée à l’INTEFP est fixée à 15,48 M€ en augmentation de 1,757 M€. Cela permettra à l’établissement d’équilibrer son compte de résultat.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p213-t281 pages=213 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p213-t281 pages=213 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7032,7 +6863,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET PRÉVISIONNEL 2014 DE L’OPÉRATEUR
 
 <!-- tableau id=p213-t442 pages=213 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Compte financier 2013 (1) | Budget prévisionnel 2014 | Produits | Compte financier 2013 (1) | Budget prévisionnel 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -7049,7 +6880,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p213-t632 pages=213 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Compte financier 2013 (1) | Budget prévisionnel 2014 | Ressources | Compte financier 2013 (1) | Budget prévisionnel 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -7068,18 +6899,17 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2014 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p214-t182 pages=214 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p214-t182 pages=214 -->
+- **Titre** : Avertissement : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 | Dépenses de l’opérateur | 7 246 | 8 471 |  | 1 150 | 16 867 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p214-t268 pages=214 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2013 (1) › ETP | Réalisation 2013 (1) › ETPT | LFI 2014 (2) › ETP | LFI 2014 (2) › ETPT | PLF 2015 › ETPT |
 | --- | --- | --- | --- | --- | --- |
@@ -7117,7 +6947,7 @@ P155 Conception, gestion et évaluation des politiques de
 P303 Immigration et asile
 
 <!-- tableau id=p215-t381 pages=215 -->
-l’emploi et du travail
+- **Titre** : l’emploi et du travail
 
 |  |
 | --- |
@@ -7152,7 +6982,9 @@ travail
 
 Le schéma ci-dessus présente les déversements du programme 155 « Conception, gestion et évaluation des politiques de l'emploi et du travail ». La flèche noire épaisse représente les déversements sortants du programme 155 vers ses quatre programmes de politiques publiques partenaires. Ces programmes relèvent des périmètres ministériels « Travail, emploi, formation professionnelle et dialogue social » et « Intérieur ». L’action n°07 « Fonds social européen - Assistance technique » est en noir car ses crédits ne sont pas déversés, contrairement aux autres actions de soutien du programme 155 qui sont en rouge. PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-<!-- tableau id=p216-t328 pages=216 unite="(en milliers d’euros)" -->
+<!-- tableau id=p216-t328 pages=216 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 07 - Fonds social européen - Assistance technique | 9 000 |  |  | 9 000 | 0 % |
@@ -7169,10 +7001,12 @@ Le schéma ci-dessus présente les déversements du programme 155 « Conception,
 | 18 - Personnels transversaux et de soutien (nouveau) | 127 907 |  | -127 907 | 0 | -100 % |
 | Total | 780 598 |  | -771 598 | 9 000 | -98,8 % |
 
-* Les données de ventilation sont alimentées par CHORUS.
+- **Note** : * Les données de ventilation sont alimentées par CHORUS.
 <!-- /tableau -->
 
-<!-- tableau id=p216-t680 pages=216 unite="(en milliers d’euros)" -->
+<!-- tableau id=p216-t680 pages=216 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les programmes partenaires bénéficiaires (+) ou en provenance des programmes partenaires contributeurs (−) | \+771 598 |
@@ -7189,10 +7023,8 @@ Le schéma ci-dessus présente les déversements du programme 155 « Conception,
 
 ### OBSERVATIONS
 
-### INTERDÉPENDANCES DU PROGRAMME DE SOUTIEN
-
 <!-- tableau id=p217-t209 pages=217 -->
-INTERDÉPENDANCES DU PROGRAMME DE SOUTIEN
+- **Titre** : INTERDÉPENDANCES DU PROGRAMME DE SOUTIEN
 
 |  |  |
 | --- | --- |
@@ -7201,10 +7033,8 @@ INTERDÉPENDANCES DU PROGRAMME DE SOUTIEN
 | Programmes partenaires d’autres ministères | OUI |
 <!-- /tableau -->
 
-### OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
-
 <!-- tableau id=p217-t293 pages=217 -->
-OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
+- **Titre** : OBJETS ET RÈGLES STRUCTURANT LA VENTILATION
 
 | Objet | Nombre | Observation |
 | --- | --- | --- |
@@ -7268,7 +7098,9 @@ Le programme 155 déverse 98,8 % de ses crédits vers les programmes 102, 103, 1
 <!-- p. 220 -->
 <!-- entete-page: 220 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 ANALYSE DES COÛTS PLF 2015 -->
 
-<!-- tableau id=p220-t128 pages=220 unite="(en milliers d'euros)" -->
+<!-- tableau id=p220-t128 pages=220 -->
+- **Unité** : (en milliers d'euros)
+
 |  | Dépenses indirectes (déversées par le programme 155) | Part dans le total des crédits déversés par le programme 155 | Part dans le total des crédits du programme 155 |
 | --- | --- | --- | --- |
 | Mission "Travail et emploi" | \+ 759 469 | 98,4% | 97,3% |
@@ -7279,6 +7111,6 @@ Le programme 155 déverse 98,8 % de ses crédits vers les programmes 102, 103, 1
 | 303 / Immigration et asile | \+ 12 129 | 1,6% | 1,6% |
 | Total des crédits déversés par le programme 155 vers les programmes partenaires bénéficiaires (+) | 771 598 | 100,0% | 98,8% |
 | Total des crédits du programme 155 (PLF 2015) | 780 598 | - | 100,0% |
-<!-- /tableau -->
 
-Source : CHORUS
+- **Source** : CHORUS
+<!-- /tableau -->

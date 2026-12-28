@@ -50,7 +50,7 @@ Après l’article 1613 quater du code général des impôts, il est inséré un
 « III. – Le tarif de la contribution mentionnée au I est le suivant :
 
 <!-- tableau id=p001-t597 pages=1 -->
-«
+- **Titre** : «
 
 | QUANTITÉ DE SUCRE (en kg de sucre ajoutés par hl de produits transformés) | TARIF APPLICABLE (en euros par hl de produits transformés) |
 | --- | --- |

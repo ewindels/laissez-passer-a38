@@ -182,10 +182,8 @@ La mission interministérielle Enseignement scolaire (MIES) est composée de six
 
 Le tableau ci-dessous offre une vue synthétique des moyens alloués à la mission interministérielle Enseignement scolaire.
 
-###### Tableau n° 1 : plafonds de crédits en M€ et plafond d’emplois en ETPT adoptés en LFI
-
 <!-- tableau id=p011-t498 pages=11 -->
-Tableau n° 1 : plafonds de crédits en M€ et plafond d’emplois en ETPT adoptés en LFI
+- **Titre** : Tableau n° 1 : plafonds de crédits en M€ et plafond d’emplois en ETPT adoptés en LFI
 
 |  | Crédits › AE | Crédits › CP | Crédits › dont titre 2 | Crédits › T2/Total des crédits | Plafond d’emplois › Effectifs en ETPT | Plafond d’emplois › % du total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -197,9 +195,9 @@ Tableau n° 1 : plafonds de crédits en M€ et plafond d’emplois en ETPT adop
 | s/ total MENJ | 76 229,80 | 76 264,18 | 70 587,56 | 92,6% | 1 023 060 | 98,5% |
 | P 143 | 1 527,06 | 1 527,14 | 996,19 | 65,2% | 15 205 | 1,5% |
 | Total mission | 77 756,86 | 77 791,32 | 71 583,76 | 92,0% | 1 038 265 | 100% |
-<!-- /tableau -->
 
-Source : LFI 2022
+- **Source** : LFI 2022
+<!-- /tableau -->
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
@@ -240,10 +238,8 @@ Source : Chorus
 
 Le budget de la mission Enseignement scolaire ouvert en LFI 2022 est en hausse de 1,9 Md€ en CP par rapport au budget ouvert en LFI 2021, soit une augmentation de 2,5 %. Les crédits du titre 2 progressent de 2,1 % et ceux du HT2 de 7,5 % en CP. Une mesure de périmètre interne à la mission affecte le titre 2 puisque le passage en CDI de 910 AESH conduit à accroître les crédits de personnel du programme 230 de 24,3 M€ en 2022. Aucune autre mesure de périmètre n’est intervenue en cours de gestion 2022.
 
-###### Tableau n° 2 : évolution des crédits votés en LFI, en M€
-
 <!-- tableau id=p013-t450 pages=13 -->
-Tableau n° 2 : évolution des crédits votés en LFI, en M€
+- **Titre** : Tableau n° 2 : évolution des crédits votés en LFI, en M€
 
 | Programmes | LFI 2021 › AE | LFI 2021 › CP | LFI 2022 › AE | LFI 2022 › CP | Évolution 21/22 › AE | Évolution 21/22 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -268,9 +264,9 @@ Tableau n° 2 : évolution des crédits votés en LFI, en M€
 | Total MIES | 76 036,71 | 75 904,93 | 77 756,86 | 77 791,32 | 2,3% | 2,5% |
 | Titre 2 | 70 130,63 | 70 130,63 | 71 583,76 | 71 583,76 | 2,1% | 2,1% |
 | Hors titre 2 | 5 906,08 | 5 774,30 | 6 173,11 | 6 207,56 | 4,5% | 7,5% |
-<!-- /tableau -->
 
-Source : lois de finances initiales
+- **Source** : lois de finances initiales
+<!-- /tableau -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
@@ -330,10 +326,8 @@ La CBCM a émis un avis défavorable sur le caractère soutenable de la programm
 
 ### II - La gestion des crédits et sa régularité
 
-###### Tableau n° 3 : des crédits initiaux aux crédits consommés, en M€
-
 <!-- tableau id=p017-t169 pages=17 -->
-Tableau n° 3 : des crédits initiaux aux crédits consommés, en M€
+- **Titre** : Tableau n° 3 : des crédits initiaux aux crédits consommés, en M€
 
 |  | T2 › AE | T2 › CP | HT2 › AE | HT2 › CP | TOTAL › AE | TOTAL › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -371,10 +365,8 @@ Au cours de la gestion 2022, les AE ont été abondées de 1 189,3 M€ (soit 1,
 
 Le montant total des reports de crédits s’est élevé à 367,26 M€ en AE (dont 77,28 M€ de reports sur fonds de concours) et 143,48 M€ en CP (dont 111,90 M€ de reports sur fonds de concours. Le montant des crédits reportés est nettement plus élevé qu’en 2021 : + 44,5 % pour les AE, tandis que les reports de CP ont plus que doublé (+ 174 %)9. Les reports concernent majoritairement des crédits de HT2.
 
-###### Tableau n° 4 : les reports de crédits effectués en 2022, en M€
-
 <!-- tableau id=p018-t255 pages=18 -->
-Tableau n° 4 :  les reports de crédits effectués en 2022, en M€
+- **Titre** : Tableau n° 4 :  les reports de crédits effectués en 2022, en M€
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -383,9 +375,9 @@ Tableau n° 4 :  les reports de crédits effectués en 2022, en M€
 | Dont T2 | 5,63 | 5,63 |
 | Crédits généraux | 31,78 | 31,58 |
 | Total reports | 367,26 | 143,48 |
-<!-- /tableau -->
 
-Source : MENJ et MASA
+- **Source** : MENJ et MASA
+<!-- /tableau -->
 
 ###### 1 - Les reports d’AE
 
@@ -439,10 +431,8 @@ Deux décrets de virement ont permis de redéployer des crédits entre les progr
 
 Le détail des décrets de transfert et de virement figure en annexe 5.
 
-###### Tableau n° 5 : montant des transferts et virements intervenus en gestion, en M€
-
 <!-- tableau id=p020-t294 pages=20 -->
-Tableau n° 5 :  montant des transferts et virements intervenus en gestion, en M€
+- **Titre** : Tableau n° 5 :  montant des transferts et virements intervenus en gestion, en M€
 
 |  | T2 | HT2 | TOTAL |
 | --- | --- | --- | --- |
@@ -453,9 +443,9 @@ Tableau n° 5 :  montant des transferts et virements intervenus en gestion, en M
 | 214 | 1,22 | 2,39 | 3,61 |
 | 143 | 6,05 | 4,71 | 10,76 |
 | Total | 23,42 | 72,42 | 95,84 |
-<!-- /tableau -->
 
-Source : MENJ et MASA
+- **Source** : MENJ et MASA
+<!-- /tableau -->
 
 ###### 4 - Les fonds de concours et attributions de produits
 
@@ -507,10 +497,8 @@ Enfin, il convient de noter un mouvement de fongibilité symétrique des crédit
 
 Le détail des mesures de fongibilité asymétrique figure en annexe n° 4.
 
-###### Tableau n° 6 : mouvements de fongibilité asymétrique, en M€
-
 <!-- tableau id=p022-t486 pages=22 -->
-Tableau n° 6 :  mouvements de fongibilité asymétrique, en M€
+- **Titre** : Tableau n° 6 :  mouvements de fongibilité asymétrique, en M€
 
 | Programmes | Montant |
 | --- | --- |
@@ -521,9 +509,9 @@ Tableau n° 6 :  mouvements de fongibilité asymétrique, en M€
 | 230 - Vie de l'élève | 25,153 |
 | 143 - Enseignement technique agricole | 21,261 |
 | Total | 74,120 |
-<!-- /tableau -->
 
-Source : MENJ et MASA
+- **Source** : MENJ et MASA
+<!-- /tableau -->
 
 [^18]: 18 L’arrêté du 7 juin 2022 portant ouverture de crédits de fonds de concours a rattaché 20 M€ en AE=CP sur le fonds n°1-2-00220 « Participation de Santé publique France au financement de la campagne de lutte contre la covid-19 menée par le ministère de l’éducation nationale, de la jeunesse et des sports - dépenses HT2 » et 8,5 M€ en AE=CP sur le fonds n°1-2-00253 « Participation de Santé publique France au financement de la campagne de lutte contre la covid-19 menée par le ministère de l’éducation nationale, de la jeunesse et des sports - dépenses T2 ». L’arrêté du 5 décembre 2022 a modifié cette répartition comme suit : 15,4 M€ en AE=CP sur le fonds n°1-2-00220 et 13,1 M€ en AE=CP sur le fonds n°1-2-00253.
 
@@ -536,10 +524,8 @@ La CBCM s’est opposée à trois demandes de fongibilité asymétrique du fait 
 
 #### D - La réserve de précaution
 
-###### Tableau n° 7 : mise en réserve de crédits pour 2022, en M€
-
 <!-- tableau id=p023-t268 pages=23 -->
-Tableau n° 7 :  mise en réserve de crédits pour 2022, en M€
+- **Titre** : Tableau n° 7 :  mise en réserve de crédits pour 2022, en M€
 
 |  | Titre 2 › AE = CP | Hors titre 2 › AE | Hors titre 2 › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -549,9 +535,9 @@ Tableau n° 7 :  mise en réserve de crédits pour 2022, en M€
 | Dégels | 357,92 | 224,07 | 223,38 | 581,99 | 581,30 |
 | Annulations de crédits gelés | 0,00 | 37,71 | 39,78 | 37,71 | 39,78 |
 | Réserve en fin de gestion | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données ministères
+- **Source** : Cour des comptes d’après données ministères
+<!-- /tableau -->
 
 La présentation détaillée des crédits mis en réserve figure en annexe n° 3.
 
@@ -641,7 +627,7 @@ Source : Cour des comptes d’après données ministères
 <!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p028-t141 pages=28 -->
-Tableau n° 8 : évolution de la dépense en AE, en M€
+- **Titre** : Tableau n° 8 : évolution de la dépense en AE, en M€
 
 | Programmes 140 - Enseignement scolaire public 1er degré Titre 2 - Dépenses de personnel Hors titre 2 141 - Enseignement scolaire public 2nd degré Titre 2 - Dépenses de personnel Hors titre 2 › 230 - Vie de l'élève Titre 2 Hors titre 2 | 2021 Crédits Exécution Taux disponibles (b) d'exécution (a) 23 657,21 23 587,83 99,7% 23 618,47 23 549,91 99,7% 38,75 37,92 97,9% 34 107,21 33 976,76 99,6% 34 012,25 33 890,37 99,6% 94,96 86,39 91,0% › 6 411,26 2 839,07 3 572,19 | 2021 Crédits Exécution Taux disponibles (b) d'exécution (a) 23 657,21 23 587,83 99,7% 23 618,47 23 549,91 99,7% 38,75 37,92 97,9% 34 107,21 33 976,76 99,6% 34 012,25 33 890,37 99,6% 94,96 86,39 91,0% › 6 384,40 2 825,78 3 558,62 | 2021 Crédits Exécution Taux disponibles (b) d'exécution (a) 23 657,21 23 587,83 99,7% 23 618,47 23 549,91 99,7% 38,75 37,92 97,9% 34 107,21 33 976,76 99,6% 34 012,25 33 890,37 99,6% 94,96 86,39 91,0% › 99,6% 99,5% 99,6% | 2022 › Crédits disponibles (a) › 24 426,83 24 352,18 74,65 34 972,55 34 825,15 147,40 › 6 919,16 2 958,26 3 960,90 | 2022 › Exécution (b) › 24 393,28 24 346,40 46,88 34 928,16 34 817,08 111,08 › 6 901,30 2 950,02 3 951,28 | 2022 › Taux d'exécution › 99,9% 100,0% 62,8% 99,9% 100,0% 75,4% › 99,7% 99,7% 99,8% | Évol. crédits consommés 2021/2022 › 3,4% 3,4% 23,6% › 2,8% 2,7% 28,6% › 8,1% 4,4% 11,0% |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -659,7 +645,7 @@ Tableau n° 8 : évolution de la dépense en AE, en M€
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 <!-- tableau id=p029-t132 pages=29 -->
-Tableau n° 9 : évolution de la dépense en CP, en M€
+- **Titre** : Tableau n° 9 : évolution de la dépense en CP, en M€
 
 | Programmes 140 - Enseignement scolaire public 1er degré Titre 2 - Dépenses de personnel Hors titre 2 141 - Enseignement scolaire public 2nd degré Titre 2 - Dépenses de personnel Hors titre 2 230 - Vie de l'élève Titre 2 Hors titre 2 139 - Enseignement privé 1er et 2nd degrés | 2021 Crédits Exécution Taux disponibles (b) d'exécution (a) 23 657,80 23 587,64 99,7% 23 618,47 23 549,91 99,7% 39,33 37,73 95,9% 34 107,49 33 976,28 99,6% 34 012,25 33 890,37 99,6% 95,24 85,91 90,2% 6 412,70 6 384,09 99,6% 2 839,07 2 825,78 99,5% 3 573,63 3 558,30 99,6% 7 779,51 7 767,18 99,8% | 2021 Crédits Exécution Taux disponibles (b) d'exécution (a) 23 657,80 23 587,64 99,7% 23 618,47 23 549,91 99,7% 39,33 37,73 95,9% 34 107,49 33 976,28 99,6% 34 012,25 33 890,37 99,6% 95,24 85,91 90,2% 6 412,70 6 384,09 99,6% 2 839,07 2 825,78 99,5% 3 573,63 3 558,30 99,6% 7 779,51 7 767,18 99,8% | 2021 Crédits Exécution Taux disponibles (b) d'exécution (a) 23 657,80 23 587,64 99,7% 23 618,47 23 549,91 99,7% 39,33 37,73 95,9% 34 107,49 33 976,28 99,6% 34 012,25 33 890,37 99,6% 95,24 85,91 90,2% 6 412,70 6 384,09 99,6% 2 839,07 2 825,78 99,5% 3 573,63 3 558,30 99,6% 7 779,51 7 767,18 99,8% | 2022 › Crédits disponibles (a) › 24 427,37 24 352,18 75,20 34 973,41 34 825,15 148,26 6 917,63 2 958,26 3 959,37 | 2022 › Exécution (b) › 24 392,38 24 346,40 45,98 34 926,72 34 817,08 109,64 6 874,59 2 950,02 3 924,56 | 2022 › Taux d'exécution › 99,9% 100,0% 61,1% 99,9% 100,0% 74,0% 99,4% 99,7% 99,1% | Évol. crédits consommés 2021/2022 › 3,4% 3,4% 21,9% › 2,8% 2,7% 27,6% › 7,7% 4,4% 10,3% |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -711,7 +697,7 @@ Le plafond d’emplois de la mission Enseignement scolaire pour 2022 adopté en 
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 <!-- tableau id=p033-t132 pages=33 -->
-Tableau n° 10 : plafond d’emplois 2022 par programme, en ETPT
+- **Titre** : Tableau n° 10 : plafond d’emplois 2022 par programme, en ETPT
 
 |  | 140 - 1er degré public | 141 - 2nd degré public | 230 - Vie de l'élève | 139 - Ens privé 1er & 2nd degrés | 214 - Soutien | S/total MEN | 143 - Ens.tech. agricole | Total mission |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -727,9 +713,9 @@ Tableau n° 10 : plafond d’emplois 2022 par programme, en ETPT
 | Evol. plafond LFI 2021 / LFI 2022 | 0,4 % | - 0,3 % | 1,7 % | - 0,1 % | - 1,2 % | - 0,1 % | - 0,4 % | 0 % |
 | Écart hors corrections techniques | 1 359 | - 1 322 | 1 027 | - 159 | 44 | 949 | - 37 | 912 |
 | Evol. plafond LFI 2021 /LFI 2022 hors corrections techniques | 0,4 % | - 0,4 % | 1,6 % | - 0,1 % | 0,2 % | 0,1 % | - 0,2 % | 0,1 % |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
@@ -754,7 +740,7 @@ L’exécution est de nouveau marquée par une sous-réalisation du plafond d’
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 -->
 
 <!-- tableau id=p035-t132 pages=35 -->
-Tableau n° 11 : consommation du plafond d’emplois, en ETPT
+- **Titre** : Tableau n° 11 : consommation du plafond d’emplois, en ETPT
 
 | Programmes | 2021 › LFI + mouvements en gestion | 2021 › Réalisation | 2022 › LFI | 2022 › Mouve-ments en gestion | 2022 › LFI + mouvements en gestion | 2022 › Réalisation | 2022 › Écart à la LFI | 2022 › Taux de consom-mation | Évolution 2021-2022 › Prévisions | Évolution 2021-2022 › Réalisa-tion |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -766,9 +752,9 @@ Tableau n° 11 : consommation du plafond d’emplois, en ETPT
 | S/total MENJ | 1 022 496 | 1 011 100 | 1 023 060 | 47 | 1 023 106 | 1 008 954 | - 14 106 | 98,6% | 0,1% | -0,2% |
 | P 143 | 15 266 | 15 262 | 15 205 | 0 | 15 205 | 15 154 | - 51 | 99,7% | -0,4% | -0,7% |
 | Total MIES | 1 037 762 | 1 026 362 | 1 038 265 | 47 | 1 038 311 | 1 024 108 | - 14 157 | 98,6% | 0,1% | -0,2% |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 Concernant le programme 143, la situation est particulière. Les effectifs de ce programme sont gérés par des agents rattachés au programme 215 – Conduite et pilotage des politiques de l’agriculture. Les indicateurs de gestion des ressources humaines sont donc retracés au niveau ministériel sur ce programme. La sous-réalisation du plafond d’emplois représente 51 ETP.
 
@@ -788,7 +774,7 @@ Si, pour l’année 2022, le schéma d’emplois prévisionnel envisageait une b
 L’exécution se caractérise par un net infléchissement avec un solde négatif des entrées et des sorties qui entraîne une diminution des équivalents temps plein au MENJ.
 
 <!-- tableau id=p036-t172 pages=36 -->
-Tableau n° 12 : évolution du schéma d’emplois de la MIES, en ETP
+- **Titre** : Tableau n° 12 : évolution du schéma d’emplois de la MIES, en ETP
 
 |  | Exécution 2019 | Exécution 2020 | Exécution 2021 | LFI 2022 | Exécution 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -796,16 +782,16 @@ Tableau n° 12 : évolution du schéma d’emplois de la MIES, en ETP
 | dont sorties pour retraite | 18 364 | 19 762 | 21 009 | 21 613 | 22 565 |
 | Entrées | 52 036 | 53 684 | 52 883 | 52 667 | 57 411 |
 | Variation des ETP | -3 869 | 2 963 | -4 059 | 34 | -4 424 |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 Le schéma d’emplois réalisé s’établit à - 4 424 ETP, il est entièrement porté par les programmes du ministère de l’éducation nationale, le schéma du programme 143 étant nul.
 
 Tableau n° 13 : exécution du schéma d’emplois de la MIES en 2022, en ETP
 
 <!-- tableau id=p036-t380 pages=36 -->
-TOTAL ENSEIGNANTS ENSEIGNANTS STAGIAIRES NON ENSEIGNANTS
+- **Titre** : TOTAL ENSEIGNANTS ENSEIGNANTS STAGIAIRES NON ENSEIGNANTS
 
 | LFI | Entrées prévues | Sorties prévues | dont départs en retraite | Schéma d'emplois prévu |
 | --- | --- | --- | --- | --- |
@@ -835,7 +821,7 @@ prévu
 prévu
 
 <!-- tableau id=p036-t499 pages=36 -->
-9 900 9 900 0 377 317 60 10 255 10 255 0 2 793 2 733 60 0 1 508 1 158 350 2 150 2 150 0 0 0 0 0 812 762 50 22 305 22 305 0 5 490 4 970 520 nd nd nd 297 297 0 22 305 22 305 0 5 490 4 970 520
+- **Titre** : 9 900 9 900 0 377 317 60 10 255 10 255 0 2 793 2 733 60 0 1 508 1 158 350 2 150 2 150 0 0 0 0 0 812 762 50 22 305 22 305 0 5 490 4 970 520 nd nd nd 297 297 0 22 305 22 305 0 5 490 4 970 520
 
 | Exécution | Entrées | Sorties | Dont départs en retraite | Schéma d'emplois exécuté | Entrées | Sorties | dont départs en retraite | Schéma d'emplois réalisé | Entrées | Sorties | Schéma d'emplois réalisé | Entrées | Sorties | Schéma d'emplois réalisé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -856,9 +842,9 @@ prévu
 | S/total MENJS | -4 439 | -8 913 | -1 005 | 4 474 | -7 589 | -8 117 | -856 | 528 | 3 975 | 1 318 | 2 657 | -825 | -2 114 | 1 289 |
 | P 143 | -305 | -289 | 53 | -16 | -225 | -228 | 34 | 3 | nd | nd | nd | -80 | -61 | -19 |
 | Total MIES | -4 744 | -9 202 | -952 | 4 458 | -7 589 | -8 117 | -856 | 528 | 3 975 | 1 318 | 2 657 | -825 | -2 114 | 1 289 |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 <!-- p. 37 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 37 -->
@@ -889,7 +875,7 @@ En conséquence, confronté à de nombreux défis (réduction des effectifs d’
 En 2022, le montant des crédits de titre 2 consommés sur le périmètre de la mission « enseignement scolaire » a été de 72,204 Md€, davantage que le montant des crédits de ce titre (71,584 Md€) prévus en loi de finances initiale.
 
 <!-- tableau id=p038-t215 pages=38 -->
-Tableau n° 14 : prévision et consommation des crédits T2, en M€
+- **Titre** : Tableau n° 14 : prévision et consommation des crédits T2, en M€
 
 |  | P 140 | P 141 | P 230 | P 139 | P 214 | S / total MENJ | P 143 | Total mission |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -906,7 +892,7 @@ Tableau n° 14 : prévision et consommation des crédits T2, en M€
 | Taux d'exécution CAS | 100,0% | 100,1% | 99,4% | 100,0% | 98,4% | 100,0% | 97,2% | 100,0% |
 | Taux d'exécution T2 hors CAS | 100,0% | 99,9% | 99,8% | 99,9% | 99,4% | 99,9% | 99,9% | 99,9% |
 
-* dont 3,4 M€ de reports de FDC sur 2023 Source : ministères
+- **Note** : * dont 3,4 M€ de reports de FDC sur 2023 Source : ministères
 <!-- /tableau -->
 
 Le niveau d’exécution des crédits de T2 au regard des crédits disponibles s’établit à 99,9 %. Ce taux est légèrement supérieur à celui constaté en 2021 (99,6 %). Par rapport aux crédits disponibles, le montant des crédits non consommés de la mission est de 49,1 M€ dont 41,6 M€ sur le seul périmètre du MENJ.
@@ -914,26 +900,22 @@ Le niveau d’exécution des crédits de T2 au regard des crédits disponibles s
 <!-- p. 39 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 39 -->
 
-###### Tableau n° 15 : évolution des crédits T2 de la mission, en Md€
-
 <!-- tableau id=p039-t138 pages=39 -->
-Tableau n° 15 : évolution des crédits T2 de la mission, en Md€
+- **Titre** : Tableau n° 15 : évolution des crédits T2 de la mission, en Md€
 
 |  | Exécution 2020 | Exécution 2021 | Evol. 20/21 en Md€ | Evol. en % | Exécution 2022 | Evol. 21/22 en Md€ | Evol. en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | T2 | 68,55 | 69,93 | 1,38 | 2,0% | 72,20 | 2,27 | 3,2% |
 | T2 hors CAS pensions | 47,86 | 49,04 | 1,18 | 2,5% | 50,94 | 1,90 | 3,9% |
 | CAS pensions | 20,69 | 20,89 | 0,20 | 1,0% | 21,27 | 0,38 | 1,8% |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 En 2022, la masse salariale exécutée (CAS compris) a augmenté de 2,27 Md€ par rapport à l’exercice précédent, soit + 3,2 % contre 1,38 Md€ en 2021 (+ 2 %)30.
 
-###### Tableau n° 16 : évolution des emplois et de la masse salariale en exécution
-
 <!-- tableau id=p039-t335 pages=39 -->
-Tableau n° 16 : évolution des emplois et de la masse salariale en exécution
+- **Titre** : Tableau n° 16 : évolution des emplois et de la masse salariale en exécution
 
 |  | Emplois en ETPT › 2021 | Emplois en ETPT › 2022 | Emplois en ETPT › Evol. | Emplois en ETPT › % | Masse salariale en M€ (T2 hors CAS pensions) › 2021 | Masse salariale en M€ (T2 hors CAS pensions) › 2022 | Masse salariale en M€ (T2 hors CAS pensions) › Evol. | Masse salariale en M€ (T2 hors CAS pensions) › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -945,9 +927,9 @@ Tableau n° 16 : évolution des emplois et de la masse salariale en exécution
 | S/total MENJ | 1 011 099 | 1 008 954 | -2 146 | -0,2% | 48 318,37 | 50 183,12 | 1 864,75 | 3,9% |
 | P 143 | 15 262 | 15 154 | -108 | -0,7% | 724,89 | 752,75 | 27,86 | 3,8% |
 | Total MIES | 1 026 362 | 1 024 108 | -2 254 | -0,2% | 49 043,26 | 50 935,87 | 1 892,61 | 3,9% |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 L’évolution de la masse salariale est supérieure à celle des emplois consommés, qui sont demeurés stables. Ce différentiel illustre une augmentation du niveau de rémunération de l’emploi moyen.
 
@@ -958,10 +940,8 @@ L’augmentation de la masse salariale peut être décomposée en deux facteurs 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
 
-###### Tableau n° 17 : les différentes composantes de l’évolution de la masse salariale au MENJ, en M€
-
 <!-- tableau id=p040-t148 pages=40 -->
-Tableau n° 17 : les différentes composantes de l’évolution de la masse salariale au MENJ, en M€
+- **Titre** : Tableau n° 17 : les différentes composantes de l’évolution de la masse salariale au MENJ, en M€
 
 |  |  |
 | --- | --- |
@@ -1014,10 +994,8 @@ Sur le périmètre du MENJ hors enseignement privé, le coût total des heures s
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
-###### Tableau n° 18 : les heures supplémentaires dans l’enseignement public du second degré
-
 <!-- tableau id=p042-t137 pages=42 -->
-Tableau n° 18 : les heures supplémentaires dans l’enseignement public du second degré
+- **Titre** : Tableau n° 18 : les heures supplémentaires dans l’enseignement public du second degré
 
 | Heures | 2018 › Dépenses en M€* | 2018 › Évaluation des contingents | 2019 › Dépenses en M€* | 2019 › Évaluation des contingents | 2020 › Dépenses en M€* | 2020 › Évaluation des contingents | 2021 › Dépenses en M€* | 2021 › Évaluation des contingents | 2022 › Dépenses en M€* | 2022 › Évaluation des contingents | Évol. des dépenses 2018/2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1027,7 +1005,7 @@ Tableau n° 18 : les heures supplémentaires dans l’enseignement public du sec
 | Autres | 8,63 | 327 915 | 8,5 | 320 689 | 6,57 | 248 746 | 8,2 | 308 056 | 8,05 | 296 749 | -6,78% |
 | Total | 1 104,91 | NS | 1 141,15 | NS | 1 108,52 | NS | 1 173,99 | NS | 1 248,65 | NS | 13,01% |
 
-* hors charges Périmètre : programmes 140, 141 et 230 Source : MENJ
+- **Note** : * hors charges Périmètre : programmes 140, 141 et 230 Source : MENJ
 <!-- /tableau -->
 
 Par rapport à 2018, seules les HSA et les HSE présentent une hausse de leur consommation (respectivement +14,2 % et +14,5 %), tandis que les heures d’interrogation (HI) et les autres heures supplémentaires restent en baisse (respectivement -1,4 % et -6,8 %).
@@ -1099,10 +1077,8 @@ Cette moindre consommation des crédits T2 s’additionne à la sous-consommatio
 <!-- p. 45 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 45 -->
 
-###### Tableau n° 19 : évolution des dépenses de personnel à destination de la formation depuis 2016, en M€
-
 <!-- tableau id=p045-t152 pages=45 -->
-Tableau n° 19 : évolution des dépenses de personnel à destination de la formation depuis 2016, en M€
+- **Titre** : Tableau n° 19 : évolution des dépenses de personnel à destination de la formation depuis 2016, en M€
 
 |  |  | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1115,9 +1091,9 @@ Tableau n° 19 : évolution des dépenses de personnel à destination de la form
 | Formation des personnels enseignants et d'orientation | Moindre consommation | 44,79 | 82,19 | 116,43 | 161,57 | 211,57 | 219,84 | NC |
 |  | Taux de consommation | 93% | 87% | 82% | 75% | 68% | 67% | NC |
 | TOTA T2 non consommé |  | 113,92 | 77,76 | 178,98 | 328,24 | 382,12 | 434,19 | NC |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après RAP
+- **Source** : Cour des comptes d’après RAP
+<!-- /tableau -->
 
 À ce jour, les documents budgétaires ne permettent pas de distinguer les crédits destinés à la formation initiale des enseignants de ceux destinés à la formation continue, réduisant ainsi les capacités de suivi des moyens réellement engagés au regard des actions programmées lors de l’élaboration de la loi de finances.
 
@@ -1132,10 +1108,8 @@ Les crédits de titre 3 ouverts en LFI 2022 se sont élevés à 752,11 M€ en A
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
 
-###### Tableau n° 20 : les dépenses de fonctionnement, CP en M€
-
 <!-- tableau id=p046-t138 pages=46 -->
-Tableau n° 20 : les dépenses de fonctionnement, CP en M€
+- **Titre** : Tableau n° 20 : les dépenses de fonctionnement, CP en M€
 
 |  | LFI 2021 | Exécution 2021 | LFI 2022 | Exécution 2022 | Évolution 21/22 |
 | --- | --- | --- | --- | --- | --- |
@@ -1147,9 +1121,9 @@ Tableau n° 20 : les dépenses de fonctionnement, CP en M€
 | S/total MENJ | 736,76 | 884,83 | 750,25 | 779,36 | -11,9% |
 | P143 | 7,28 | 8,63 | 15,89 | 11,33 | 31,2% |
 | Total mission | 744,04 | 893,46 | 766,14 | 790,69 | -11,5% |
-<!-- /tableau -->
 
-Source : RAP 2021 et Chorus pour 2022
+- **Source** : RAP 2021 et Chorus pour 2022
+<!-- /tableau -->
 
 Les dépenses de fonctionnement reculent de 11,5 % par rapport à 2021 et s’élèvent à 790,7 M€ en CP (758,6 M€ en AE). Ce recul s’explique par la baisse des dépenses du programme 214 – Soutien de la politique de l’éducation nationale qui représente 81 % du titre 3 de la mission. Les dépenses de fonctionnement du programme 214 avaient fortement augmenté en 2021 en raison de la crise sanitaire. En 2022, les dépenses liées à la crise sanitaire ont été de 21,8 M€38. Pour autant, le niveau des dépenses de fonctionnement est supérieur à celui constaté avant la crise de la Covid (690,45 M€ en 2019 pour la MIES). La généralisation du télétravail a nécessité le renouvellement des matériels informatiques. Par ailleurs, le rattachement des services de la jeunesse et des sports s’est traduit par des dépenses de fonctionnement supplémentaires, notamment de charges immobilières, qui expliquent en partie la hausse du titre 3 sur cette période.
 
@@ -1179,19 +1153,17 @@ Elles se répartissent entre dépenses dites « de guichet » et dépenses discr
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
 
-###### Tableau n° 21 : les dépenses d’intervention par catégories, en M€
-
 <!-- tableau id=p048-t137 pages=48 -->
-Tableau n° 21 : les dépenses d’intervention par catégories, en M€
+- **Titre** : Tableau n° 21 : les dépenses d’intervention par catégories, en M€
 
 |  | MENJ | P143 | Total |
 | --- | --- | --- | --- |
 | Dépenses de guichet | 1 600,69 | 509,50 | 2 110,19 |
 | Dépenses discrétionnaires | 3 209,00 | 23,57 | 3 232,57 |
 | Total | 4 809,69 | 533,07 | 5 342,76 |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 a) Les dépenses de guichet
 
@@ -1262,10 +1234,8 @@ Le principal poste de dépense demeure la rémunération des assistants d’édu
 
 Les crédits versés aux EPLE permettent de rémunérer les AED et les AESH employés en CDD par les établissements, ainsi que les contrats aidés en outre-mer et les volontaires en service civique.
 
-###### Tableau n° 22 : répartition des personnels du MENJ rémunérés hors titre 2
-
 <!-- tableau id=p051-t199 pages=51 -->
-Tableau n° 22 :  répartition des personnels du MENJ rémunérés hors titre 2
+- **Titre** : Tableau n° 22 :  répartition des personnels du MENJ rémunérés hors titre 2
 
 |  | 2021 › Effectifs | 2021 › Crédits, en M€ | 2022 › Effectifs | 2022 › Crédits, en M€ | Évolution › Effectifs | Évolution › Crédits, en M€ |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1274,9 +1244,9 @@ Tableau n° 22 :  répartition des personnels du MENJ rémunérés hors titre 2
 | Total | 90 968 | 2 529,6 | 93 406 | 2 820,50 | 2 438 | 290,90 |
 | Contrats aidés48 | 793 | 12,0 | 773 | 12,40 | -20 | 0,40 |
 | Volontaires en service civique | 16 920 | 13,4 | 10 555 | 13,30 | -6 365 | -0,10 |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 Le nombre d’AED a baissé de 179 ETPT en 2022. Néanmoins, la dépense de rémunération progresse de 114,6 M€ (+ 7,8 %) en raison de la revalorisation du SMIC. Les AED continuent d’être rémunérés sur le HT2. Cependant, une partie d’entre eux sera progressivement basculée sur le titre 2 en cas de passage en CDI. En effet, le décret n° 2022-1140 du 9 août 202249 permet désormais aux AED ayant atteint six ans d’ancienneté en contrat à durée déterminée (CDD) de prétendre à un contrat à durée indéterminée (CDI). Leur employeur dans ce cas est le recteur d’académie et la prise en charge des CDI s’effectue sur le titre 2. Le dispositif est appelé à monter en puissance en 2023 avec un transfert de 5 500 ETPT vers le titre 2.
 
@@ -1314,18 +1284,16 @@ L’informatique constitue le second poste de dépenses d’investissement qui s
 
 On constate, comme lors des exercices précédents, une consommation d’AE et de CP supérieure aux crédits prévus en LFI. Cet écart résulte de la budgétisation en titre 3 (fonctionnement) des dépenses informatiques, incluant les grands projets informatiques53, et de leur exécution en partie sur le titre 5 (investissement). Cette pratique récurrente rend difficile le suivi de l’exécution des crédits ouverts en LFI. Il serait nécessaire de procéder à une répartition budgétaire plus cohérente.
 
-###### Tableau n° 23 : les dépenses d’investissement du programme 214, en M€
-
 <!-- tableau id=p053-t288 pages=53 -->
-Tableau n° 23 : les dépenses d’investissement du programme 214, en M€
+- **Titre** : Tableau n° 23 : les dépenses d’investissement du programme 214, en M€
 
 |  | LFI 2021 | Exéc. 2021 | LFI 2022 | Exéc. 2022 |
 | --- | --- | --- | --- | --- |
 | AE | 158,66 | 153,00 | 140,74 | 268,98 |
 | CP | 102,83 | 131,70 | 156,59 | 156,00 |
-<!-- /tableau -->
 
-Source : MENJ
+- **Source** : MENJ
+<!-- /tableau -->
 
 ### IV - Les moyens consacrés en faveur de la scolarisation des élèves en situation de handicap
 
@@ -1374,10 +1342,8 @@ Au total, le MENJ compte 76 163 ETPT relevant de cette fonction (AESH T2 et AESH
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
 
-###### Tableau n° 24 : répartition des AESH du MENJ selon leur contrat, en ETPT
-
 <!-- tableau id=p056-t138 pages=56 -->
-Tableau n° 24 : répartition des AESH du MENJ selon leur contrat, en ETPT
+- **Titre** : Tableau n° 24 : répartition des AESH du MENJ selon leur contrat, en ETPT
 
 |  | 2021 | 2022 | Évolution |
 | --- | --- | --- | --- |
@@ -1386,9 +1352,9 @@ Tableau n° 24 : répartition des AESH du MENJ selon leur contrat, en ETPT
 | dont CDI | 13 222 | 14 718 | \+ 11,2 % |
 | AESH HT2 (CDD) | 38 439 | 41 056 | \+ 6,8 % |
 | Total | 73 705 | 76 163 | \+ 3,3 % |
-<!-- /tableau -->
 
-Source : MENJ
+- **Source** : MENJ
+<!-- /tableau -->
 
 Concernant l’enseignement technique agricole, le nombre d’AESH rémunérés en HT2 sur le programme 143 est de 981 ETP (CDD, contrats aidés et contrats de droit privé) en 2022. Le nombre d’AESH en CDI rémunérés sur le titre 2 est faible (24,5 ETP au 31 décembre 2022), la bascule s’effectuant très progressivement depuis 2019 au rythme du passage des AESH en CDI.
 
@@ -1517,10 +1483,8 @@ La Cour des comptes a tenté d’appréhender le besoin en enseignants par deux 
 
 Si l’on considère les schémas d’emplois sur la période 2017-2021, les effectifs enseignants ont augmenté de 12 724 équivalents temps plein (ETP) supplémentaires. En analysant l’écart entre réalisations et prévisions, le manque d’enseignant est compris entre 4 050 (2021) et 1 144 (2019), avec des années en revanche excédentaires en 2018 et 2020.
 
-###### Tableau n° 25 : schémas d’emplois des enseignants titulaires et non-titulaires, en ETP, prévisions et exécution, de 2017 à 2021
-
 <!-- tableau id=p062-t325 pages=62 -->
-Tableau n° 25 : schémas d’emplois des enseignants titulaires et non-titulaires, en ETP, prévisions et exécution, de 2017 à 2021
+- **Titre** : Tableau n° 25 : schémas d’emplois des enseignants titulaires et non-titulaires, en ETP, prévisions et exécution, de 2017 à 2021
 
 |  |  | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1532,9 +1496,9 @@ Tableau n° 25 : schémas d’emplois des enseignants titulaires et non-titulair
 |  | Sorties | 25 936 | 22 627 | 26 695 | 23 287 | 28 658 |
 | › Exécution | Dont départ retraite | 17 846 | 16 341 | 14 933 | 15 936 | 17 087 |
 |  | Schéma d'emplois exécuté | 7 258 | 7 213 | - 1 094 | 2 397 | - 3 050 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après PAP et RAP 2017-2021
+- **Source** : Cour des comptes, d’après PAP et RAP 2017-2021
+<!-- /tableau -->
 
 Enfin et de manière minimale, le besoin d’enseignants peut s’appréhender par le nombre de postes non pourvus aux concours de l’année antépénultième70. Il aurait ainsi « manqué » 7 418 futurs enseignants sur la période 2017-2021, soit, en moyenne, 1 484 postes non pourvus par année. En considérant que ce sont principalement les candidats du concours externes qui constituent le flux de nouveaux professeurs, ces données sont de 5 548 postes sur la période, soit 1 110 postes par an en moyenne71.
 
@@ -1546,10 +1510,8 @@ LES CONSÉQUENCES DE LA RÉFORME DE LA FORMATION DES ENSEIGNANTS SUR LA RENTRÉE
 
 63
 
-###### Tableau n° 26 : nombre de postes non pourvus de 2017 à 2021
-
 <!-- tableau id=p063-t138 pages=63 -->
-Tableau n° 26 : nombre de postes non pourvus de 2017 à 2021
+- **Titre** : Tableau n° 26 : nombre de postes non pourvus de 2017 à 2021
 
 |  | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -1658,10 +1620,8 @@ MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE L’ENSEIGNEMENT SCOLAIRE
 
 69
 
-###### Tableau n° 27 : dépenses fiscales depuis 2020, en M€
-
 <!-- tableau id=p069-t138 pages=69 -->
-Tableau n° 27 : dépenses fiscales depuis 2020, en M€
+- **Titre** : Tableau n° 27 : dépenses fiscales depuis 2020, en M€
 
 |  | de manière principale › 2020 | Dépenses fiscales contribuant au programme › de manière principale | Dépenses fiscales contribuant au programme › de manière principale › 2021 | Dépenses fiscales contribuant au programme › de manière principale › 2022 | Dépenses fiscales contribuant au programme › de manière subsidiaire › 2020 | Dépenses fiscales contribuant au programme › de manière subsidiaire › 2021 | Dépenses fiscales contribuant au programme › de manière subsidiaire › 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1672,9 +1632,9 @@ Tableau n° 27 : dépenses fiscales depuis 2020, en M€
 | 110215 - Réduction d’impôt pour frais de scolarité dans l’enseignement secondaire * |  | 204 | 213 | 220 |  |  |  |
 | 730207 - Taux de 10 % pour les recettes provenant de la fourniture des repas par les cantines d'entreprises ou d'administrations, et taux de 5,5 % pour la fourniture de repas par des prestataires dans les établissements publics ou privés d'enseignement du 1er et 2nd degré ainsi que pour les repas livrés par des fournisseurs extérieurs aux cantines scolaires et universitaires |  |  |  |  | 385 | 330 | 364 |
 | Total |  | 204 | 213 | 220 | 1 265 | 893 | 1 03 |
-<!-- /tableau -->
 
-Source : réponses du MENJ. Les données d’exécution 2022 ne peuvent être fournies à ce stade. * La réduction d'impôt pour frais de scolarité dans l'enseignement secondaire est également rattachée au programme 143 à titre subsidiaire, Le montant rattaché à chaque programme n'est pas connu.
+- **Source** : réponses du MENJ. Les données d’exécution 2022 ne peuvent être fournies à ce stade. * La réduction d'impôt pour frais de scolarité dans l'enseignement secondaire est également rattachée au programme 143 à titre subsidiaire, Le montant rattaché à chaque programme n'est pas connu.
+<!-- /tableau -->
 
 Ces dépenses restent cependant peu ciblées envers les familles en difficulté financière et sont insuffisamment évaluées. Par exemple, l’exonération des salaires des apprentis ou la réduction d’impôts pour frais de scolarité dans le secondaire ne concernent que ceux dont le foyer fiscal est imposable. S’agissant de l’exonération concernant les salaires des étudiants, si le comité d’évaluation des dépenses fiscales et des niches sociales l’a jugé pertinente au regard de l’objectif poursuivi, il a jugé que l’absence de données sur les bénéficiaires ne permet pas d’en apprécier l’impact. De même, l’évaluation de l’impact du taux réduit de TVA sur la restauration collective est délicate.
 
@@ -1699,10 +1659,8 @@ Les contrats d’objectifs et de performance (COP) de Fei, du CEREQ et du CNED p
 
 Les ressources des opérateurs atteindraient 150,06 M€ en 2021. Ces crédits sont stables par rapport à la prévision 2021 (150,46 M€).
 
-###### Tableau n° 28 : mission enseignement scolaire - subventions pour charges de service public et dotations en fonds propres
-
 <!-- tableau id=p070-t455 pages=70 -->
-Tableau n° 28 : mission enseignement scolaire - subventions pour charges de service public et dotations en fonds propres
+- **Titre** : Tableau n° 28 : mission enseignement scolaire - subventions pour charges de service public et dotations en fonds propres
 
 |  | LFI 2021 | Exécution 2021 | LFI 2021 format 2022 | LFI 2022 | Prévision d'exécution 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -1712,9 +1670,9 @@ Tableau n° 28 : mission enseignement scolaire - subventions pour charges de ser
 | ONISEP | 24,55 | 24,66 | 24,55 | 23,15 | 22,87 |
 | Réseau Canopé | 85,88 | 85,78 | 85,88 | 83,89 | 82,71 |
 | Total crédits budgétaires | 150,46 | 156,09 | 150,13 | 150,95 | 150,06 |
-<!-- /tableau -->
 
-Source : MENJ
+- **Source** : MENJ
+<!-- /tableau -->
 
 C’est principalement l’abondement de 3,15 M€ de la subvention pour charges de service public (SCSP) (du CNED qui explique cette hausse (au titre notamment des dispositifs de continuité pédagogique « Ma classe à la maison » et devoirs faits). À l’inverse, les SCSP des opérateurs Réseau Canopé et ONISEP ont diminué respectivement de 2 M€ et 1,4 M€.
 
@@ -1734,10 +1692,8 @@ Au final, le montant des SCSP versées aux opérateurs a été inférieur de 2,0
 
 Le nombre d’emplois sous plafond des opérateurs atteindrait 2 735 ETPT en 202288, en diminution par rapport à l’exécution 2021 de 30 ETPT.
 
-###### Tableau n° 29 : emplois sous plafond législatif, opérateurs de l’enseignement scolaire, en ETPT
-
 <!-- tableau id=p071-t279 pages=71 -->
-Tableau n° 29 : emplois sous plafond législatif, opérateurs de l’enseignement scolaire, en ETPT
+- **Titre** : Tableau n° 29 : emplois sous plafond législatif, opérateurs de l’enseignement scolaire, en ETPT
 
 |  | LFI 2021 | Exécution 2021 | LFI 2021 format 2022 | LFI 2022 | Prévision Exécution 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -1747,27 +1703,25 @@ Tableau n° 29 : emplois sous plafond législatif, opérateurs de l’enseigneme
 | ONISEP | 379 | 337 | 379 | 354 | 319 |
 | Réseau Canopé | 1 333 | 1 205 | 1 333 | 1 328 | 1 209 |
 | Total emplois sous plafond | 3 048 | 2 765 | 3 048 | 3 023 | 2 735 |
-<!-- /tableau -->
 
-Source : MENJ
+- **Source** : MENJ
+<!-- /tableau -->
 
 L’effort a principalement été porté par le CNED (22 ETPT) et l’ONISEP (18 ETPT)89. À l’inverse, le CEREQ prend en charge aujourd’hui directement les 5 emplois INSEE, auparavant gérés dans le cadre d’une délégation de gestion.
 
 L’exécution prévisionnelle constatée en 2022 est quant à elle inférieure de 288 ETPT au plafond prévu en LFI 2022. Cette sous exécution résulte, d’une part, des vacances de postes sur lesquels les établissements ne sont pas parvenus à recruter dans les délais prévus et, d’autre part, des gels d’emplois effectués pour maîtriser la masse salariale.
 
-###### Tableau n° 30 : évolution des emplois des opérateurs, en ETPT
-
 <!-- tableau id=p071-t575 pages=71 -->
-Tableau n° 30 : évolution des emplois des opérateurs, en ETPT
+- **Titre** : Tableau n° 30 : évolution des emplois des opérateurs, en ETPT
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 | Variation 2022-2018 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Emplois sous plafond | 3 092 | 3 031 | 2 888 | 2 740 | 2 735 | -357 |
 | Emplois hors plafond | 45 | 42 | 43 | 50 | 107 | 62 |
 | Emplois rémunérés par l'État | 1 253 | 1 186 | - | - | - | - |
-<!-- /tableau -->
 
-Source : MENJ
+- **Source** : MENJ
+<!-- /tableau -->
 
 [^87]: 87 Principalement pour le CNED (1,2 M€), soit 0,8 M€ de réfection de toitures, 0,2 M€ au titre de l’offre en langues régionales dans les lycées et 0,2 M€ pour les enseignements de spécialité. 88 Selon les données issues de l’enquête réalisée par le MENJ auprès de ces derniers en fin d’année. 89 Résultant du transfert de certaines missions de l’opérateur vers les régions.
 
@@ -1904,10 +1858,8 @@ MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE L’ENSEIGNEMENT SCOLAIRE
 
 Les chiffres d’exécution 2022 (17,4 M€ en AE et 22,4 M€ en CP) figurent dans le tableau ci-après.
 
-###### Tableau n° 31 : crédits versés en 2022 au titre des actions INEE, en euros (consommation au 26 décembre 2022), en euros
-
 <!-- tableau id=p077-t199 pages=77 -->
-Tableau n° 31 : crédits versés en 2022 au titre des actions INEE, en euros (consommation au 26 décembre 2022), en euros
+- **Titre** : Tableau n° 31 : crédits versés en 2022 au titre des actions INEE, en euros (consommation au 26 décembre 2022), en euros
 
 | Programme | Référentiel de programmation | AE 2022 | CP 2022 |
 | --- | --- | --- | --- |
@@ -1919,9 +1871,9 @@ Tableau n° 31 : crédits versés en 2022 au titre des actions INEE, en euros (c
 |  | Bring Your Own Device (BYOD) | 38 950 | 190 095 |
 |  | Studios médias | 69 928 | 91 285 |
 | TOTAL |  | 17 442 132 | 22 404792 |
-<!-- /tableau -->
 
-Source : MENJ
+- **Source** : MENJ
+<!-- /tableau -->
 
 La mise en œuvre des projets financés par le PIA 2 est présentée en annexe n° 11.
 
@@ -2196,10 +2148,8 @@ La Cour formule les recommandations suivantes :
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
 
-##### liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
-
 <!-- tableau id=p092-t175 pages=92 -->
-liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
+- **Titre** : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
 | Titre de la publication | Date de la publication |
 | --- | --- |
@@ -2223,10 +2173,8 @@ ANNEXES
 
 93
 
-##### suivi des recommandations formulées au titre de l’exécution budgétaire 2021
-
 <!-- tableau id=p093-t156 pages=93-94 -->
-suivi des recommandations formulées au titre de l’exécution budgétaire 2021
+- **Titre** : suivi des recommandations formulées au titre de l’exécution budgétaire 2021
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2021 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -2238,7 +2186,7 @@ suivi des recommandations formulées au titre de l’exécution budgétaire 2021
 | 6 | Modifier l’indicateur 2.1 du programme 230 pour rendre compte de la réalisation des bilans de santé obligatoires pour tous les élèves. | Le MENJ fait valoir que l’indicateur 2.1 a évolué dans le PAP 2023, et mesure désormais la « proportion d’élèves ayant bénéficié de visites médicales et de dépistage obligatoires » en remplacement de l’indicateur « proportion d’élèves des écoles en éducation prioritaire ayant bénéficié d’une visite médicale dans leur 6e année ». | Cette recommandation peut être regardée comme ayant été mise en œuvre. | Mise en œuvre |
 | 7 | Renseigner annuellement les indicateurs LOLF et inclure des indicateurs de coût par élève par programme ; décliner les indicateurs des PAP à tous les niveaux opérationnels pour les dialogues de gestion. | Le MENJ indique que, depuis le PAP 2022, les résultats des évaluations nationales à l’entrée en 6e sont intégrés aux objectifs de la mission (objectif 1, indicateurs 1 et 2). Le libellé de ces deux indicateurs a d’ailleurs évolué en 2023 : ils ne présentent plus la proportion d’élèves ayant une maîtrise satisfaisante ou très bonne des connaissances et des compétences en français ou en mathématiques à l’entrée en sixième, mais la « Proportion d’élèves performants et score moyen de l’ensemble des élèves en français à l’entrée en 6e » (indicateur 1) et la « Proportion d’élèves performants et score moyen de l’ensemble des élèves en mathématiques à l’entrée en 6e » (indicateur 2). Selon le MENJ, la restitution de ces indicateurs sous cette forme permet de concilier, d’une part, leur appropriation aisée par les professeurs et, d’autre part, un rapprochement de la répartition des standards internationaux et de ceux utilisés dans le cycle national d’évaluations sur échantillon CEDRE. S’agissant de la déclinaison de ces indicateurs à tous les niveaux opérationnels, le MENJ indique que « dans le cadre des dialogues stratégiques et de performance, les évaluations exhaustives, annuelles, de tous les élèves de CP, de CE1, de 6e et de 2nde sont largement exploitées, dans la mesure où elles constituent une aide au pilotage pédagogique des écoles et des collèges et sont employées, également, comme outils de pilotage académique et infra-académique ». | La partie de la recommandation relative à la mise au point d’indicateurs de coût par élève n’est pas traitée. Par ailleurs, même s’agissant du périmètre abordé par le MENJ dans sa réponse, des marges de progression demeurent manifestement s’agissant de la déclinaison, qui doit être systématisée, des indicateurs présents dans le PAP à tous les niveaux opérationnels, afin que les résultats aux évaluations servent réellement d’outils de pilotage sur le terrain. | Non mise en œuvre |
 
-* Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
+- **Note** : * Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
 <!-- /tableau -->
 
 <!-- p. 94 -->
@@ -2250,10 +2198,8 @@ ANNEXES
 
 95
 
-##### gestion des crédits de la mission mis en réserve
-
 <!-- tableau id=p095-t141 pages=95 -->
-gestion des crédits de la mission mis en réserve
+- **Titre** : gestion des crédits de la mission mis en réserve
 
 | AE › Prog. | Titre 2 › Crédits LFI | Titre 2 › Réserve initiale | Titre 2 › Dégels | Titre 2 › Annulations de crédits gelés | Titre 2 › Réserve en fin de gestion | Autres titres › Crédits LFI | Autres titres › Réserve initiale | Autres titres › Surgels | Autres titres › Dégels | Autres titres › Annulations de crédits gelés | Autres titres › Réserve en fin de gestion |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2278,17 +2224,15 @@ gestion des crédits de la mission mis en réserve
 | s/total MENJ | 70 587,56 | 352,94 | 352,94 | 0,00 | 0,00 | 5 676,61 | 103,36 | 135,00 | 210,87 | 27,49 | 0,00 |
 | P 143 | 996,19 | 4,98 | 4,98 |  | 0,00 | 530,95 | 12,29 | 12,51 | 12,51 | 12,29 | 0,00 |
 | Total MIES | 71 583,76 | 357,92 | 357,92 | 0,00 | 0,00 | 6 207,56 | 115,65 | 147,51 | 223,38 | 39,78 | 0,00 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données ministères
+- **Source** : Cour des comptes d’après données ministères
+<!-- /tableau -->
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
 
-###### Tableau n° 32 : la gestion de la réserve de précaution sur les crédits HT2 du programme 143
-
 <!-- tableau id=p096-t154 pages=96 -->
-Tableau n° 32 : la gestion de la réserve de précaution sur les crédits HT2 du programme 143
+- **Titre** : Tableau n° 32 : la gestion de la réserve de précaution sur les crédits HT2 du programme 143
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -2304,9 +2248,9 @@ Tableau n° 32 : la gestion de la réserve de précaution sur les crédits HT2 d
 | Crédits bloqués sur le privé du temps plein | 10 000 000 | 10 000 000 |
 | Réserve de précaution | 12 287 926 | 12 287 926 |
 | Total réserve de précaution + crédits bloqués | 24 797 913 | 24 801 254 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données ministères
+- **Source** : Cour des comptes d’après données ministères
+<!-- /tableau -->
 
 <!-- p. 97 -->
 
@@ -2314,10 +2258,8 @@ ANNEXES
 
 97
 
-##### les mouvements de fongibilité asymétrique
-
 <!-- tableau id=p097-t141 pages=97 -->
-les mouvements de fongibilité asymétrique
+- **Titre** : les mouvements de fongibilité asymétrique
 
 | Programmes | Montant en k€ | Motif |
 | --- | --- | --- |
@@ -2342,17 +2284,15 @@ les mouvements de fongibilité asymétrique
 | 143 - Enseignement technique agricole s/total MASA | 21 261,33 | Aide financière forfaitaire versée aux associations ou organismes fonctionnant selon le temps plein (« subvention article 44 »). |
 | + | 21 261,33 |  |
 | Total mission | 74 119,61 |  |
-<!-- /tableau -->
 
-Source : MENJ et MASA
+- **Source** : MENJ et MASA
+<!-- /tableau -->
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
 
-##### les décrets de transfert et de virement, en milliers d’euros
-
 <!-- tableau id=p098-t141 pages=98 -->
-les décrets de transfert et de virement, en milliers d’euros
+- **Titre** : les décrets de transfert et de virement, en milliers d’euros
 
 |  | Transferts entrants |  | Prog. |  | T2 |  | HT2 |  | ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2442,9 +2382,9 @@ ANNEXES
 | Virement à destination du programme 219 (hors titre 2) – Sport destiné au financement de la poursuite du transfert du sport de haut niveau aux CREPS | 214 | -31,86 |  |  |
 | Virement en provenance du programme 149 – Compétitivité et durabilité de l’agriculture, de l’agroalimentaire, de la forêt, de la pêche et de l’aquaculture destiné au financement de la formation des agriculteurs et travailleurs appelés à exercer des responsabilités dans des organisations syndicales ou professionnelles | 143 |  | 4 708,00 |  |
 | Total virements |  | -231,19 | 4 648,05 | 0 |
-<!-- /tableau -->
 
-Sources : décret n° 2022-934 du 27/06/22 et décret n° 2022-1517 du 5/12/22
+- **Source** : décret n° 2022-934 du 27/06/22 et décret n° 2022-1517 du 5/12/22
+<!-- /tableau -->
 
 <!-- p. 101 -->
 
@@ -2452,10 +2392,8 @@ ANNEXES
 
 101
 
-##### les reports de crédits
-
 <!-- tableau id=p101-t140 pages=101 -->
-les reports de crédits
+- **Titre** : les reports de crédits
 
 |  |  | Total reports AE | CP | dont T2 AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -2487,10 +2425,8 @@ les reports de crédits
 
 ##### données relatives aux recrutements des enseignants
 
-###### Tableau n° 33 : évolution des détachements dans les corps enseignants du second degré
-
 <!-- tableau id=p102-t173 pages=102 -->
-Tableau n° 33 : évolution des détachements dans les corps enseignants du second degré
+- **Titre** : Tableau n° 33 : évolution des détachements dans les corps enseignants du second degré
 
 | Année | Corps d'accueil | Nombre de personnels accueillis en détachement à la rentrée N |
 | --- | --- | --- |
@@ -2519,14 +2455,12 @@ Tableau n° 33 : évolution des détachements dans les corps enseignants du seco
 |  | Professeurs de lycée professionnel | 40 |
 |  | Professeurs d'éducation physique et sportive | 23 |
 |  | Total | 342 |
+
+- **Source** : MENJ
 <!-- /tableau -->
 
-Source : MENJ
-
-###### Tableau n° 34 : évolution des détachements dans le corps de professeurs des écoles
-
 <!-- tableau id=p102-t608 pages=102 -->
-Tableau n° 34 : évolution des détachements dans le corps de professeurs des écoles
+- **Titre** : Tableau n° 34 : évolution des détachements dans le corps de professeurs des écoles
 
 | Année | Nombre de personnels accueillis en détachement à la rentrée N | Dont enseignants du 2nd degré, PsyEN et CPE |
 | --- | --- | --- |
@@ -2535,9 +2469,9 @@ Tableau n° 34 : évolution des détachements dans le corps de professeurs des �
 | 2019 | 55 | 37 |
 | 2020 | 70 | 39 |
 | 2021 | 89 | 50 |
-<!-- /tableau -->
 
-Source : MENJ
+- **Source** : MENJ
+<!-- /tableau -->
 
 <!-- p. 103 -->
 
@@ -2545,10 +2479,8 @@ ANNEXES
 
 103
 
-###### Tableau n° 35 : évolution des démissions et ruptures conventionnelles de 2017 à 2021 des enseignants du premier degré public
-
 <!-- tableau id=p103-t151 pages=103 -->
-Tableau n° 35 : évolution des démissions et ruptures conventionnelles de 2017 à 2021 des enseignants du premier degré public
+- **Titre** : Tableau n° 35 : évolution des démissions et ruptures conventionnelles de 2017 à 2021 des enseignants du premier degré public
 
 | 1D | En PP › 2017 | En PP › 2018 | En PP › 2019 | En PP › 2020 | En PP › 2021 | 2021 EN ETP › 2017 | 2021 EN ETP › 2018 | 2021 EN ETP › 2019 | 2021 EN ETP › 2020 | 2021 EN ETP › 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2556,14 +2488,12 @@ Tableau n° 35 : évolution des démissions et ruptures conventionnelles de 2017
 | dont titulaires de moins de 5 ans | 171 | 256 | 319 | 340 | 357 | 121 | 201 | 250 | 267 | 269 |
 | Démissions stagiaires | 526 | 522 | 488 | 471 | 578 | 259 | 255 | 235 | 223 | 279 |
 | Ruptures conventionnelles | - | - | - | 39 | 727 | - | - | - | 24 | 516 |
+
+- **Source** : MENJ, Annuaire fin de fonction AGAPE au 1er octobre 2021 Champ : France + DOM, toutes positions d'activité
 <!-- /tableau -->
 
-Source : MENJ, Annuaire fin de fonction AGAPE au 1er octobre 2021 Champ : France + DOM, toutes positions d'activité
-
-###### Tableau n° 36 : évolution des démissions et ruptures conventionnelles de 2017 à 2021 des personnels du second degré public (y compris CPE et psychologues)
-
 <!-- tableau id=p103-t323 pages=103 -->
-Tableau n° 36 : évolution des démissions et ruptures conventionnelles de 2017 à 2021 des personnels du second degré public (y compris CPE et psychologues)
+- **Titre** : Tableau n° 36 : évolution des démissions et ruptures conventionnelles de 2017 à 2021 des personnels du second degré public (y compris CPE et psychologues)
 
 | 2D | En PP › 2017 | En PP › 2018 | En PP › 2019 | En PP › 2020 | En PP › 2021 | En ETP › 2017 | En ETP › 2018 | En ETP › 2019 | En ETP › 2020 | En ETP › 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2571,17 +2501,15 @@ Tableau n° 36 : évolution des démissions et ruptures conventionnelles de 2017
 | dont titulaires de moins de 5 ans | 165 | 181 | 254 | 264 | 229 | 102 | 105 | 142 | 154 | 144 |
 | Démissions stagiaires | 315 | 378 | 389 | 355 | 308 | 159 | 187 | 187 | 175 | 158 |
 | Ruptures conventionnelles | - | - | - | 33 | 477 | - | - | - | 24 | 337 |
-<!-- /tableau -->
 
-Source : MENJ, Annuaire fin de fonction EPP au 1er octobre 2021 Champ : France + DOM + COM, toutes positions d'activité
+- **Source** : MENJ, Annuaire fin de fonction EPP au 1er octobre 2021 Champ : France + DOM + COM, toutes positions d'activité
+<!-- /tableau -->
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
 
-###### Tableau n° 37 : effectif des personnels du premier degré public en position de disponibilité (situation en avril 2022)
-
 <!-- tableau id=p104-t151 pages=104 -->
-Tableau n° 37 : effectif des personnels du premier degré public en position de disponibilité (situation en avril 2022)
+- **Titre** : Tableau n° 37 : effectif des personnels du premier degré public en position de disponibilité (situation en avril 2022)
 
 |  | Total | Instituteur d'état recrute à Mayotte | Instituteur | Professeur des écoles classe normale | Professeur des écoles hors classe | Professeur des écoles cl exceptionnelle |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2603,14 +2531,12 @@ Tableau n° 37 : effectif des personnels du premier degré public en position de
 | Dispo soins enfant à charge/handicape | 58 |  | 8 | 49 | 1 |  |
 | Autres disponibilités | 37 |  | 6 | 33 | 2 |  |
 | Total | 9 602 | 37 | 388 | 8880 | 266 | 35 |
+
+- **Source** : MENJ (DGRH)
 <!-- /tableau -->
 
-Source : MENJ (DGRH)
-
-###### Tableau n° 38 : effectif des personnels du second degré public en position de disponibilité (situation en avril 2022)
-
 <!-- tableau id=p104-t491 pages=104 -->
-Tableau n° 38 : effectif des personnels du second degré public en position de disponibilité (situation en avril 2022)
+- **Titre** : Tableau n° 38 : effectif des personnels du second degré public en position de disponibilité (situation en avril 2022)
 
 | Positions de disponibilité / Corps | Total général | Adj. d'enseignement Adj. | Agrégé | CPE | Certifié | Ch. Ens. EPS EPS | Chaire sup | PLP | PEGC | Prof. EPS |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2628,9 +2554,9 @@ Tableau n° 38 : effectif des personnels du second degré public en position de 
 | Dispo pour soins conjoint maladie grave | 20 |  | 5 |  | 12 |  |  | 3 |  |  |
 | Autres disponibilités | 39 |  | 7 |  | 25 |  |  | 7 |  |  |
 | Total général | 12 028 | 12 | 2 904 | 227 | 7 038 | 18 | 11 | 1 179 | 18 | 621 |
-<!-- /tableau -->
 
-Source : MENJ (DGRH)
+- **Source** : MENJ (DGRH)
+<!-- /tableau -->
 
 <!-- p. 105 -->
 
@@ -2638,10 +2564,8 @@ ANNEXES
 
 105
 
-###### Tableau n° 39 : les concours de l’enseignement public : évolution des postes proposés, des candidats et des lauréats
-
 <!-- tableau id=p105-t147 pages=105 -->
-Tableau n° 39 : les concours de l’enseignement public : évolution des postes proposés, des candidats et des lauréats
+- **Titre** : Tableau n° 39 : les concours de l’enseignement public : évolution des postes proposés, des candidats et des lauréats
 
 |  |  | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | Var. 2022/2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2687,19 +2611,17 @@ Tableau n° 39 : les concours de l’enseignement public : évolution des postes
 |  | Postes | 15 320 | 12 818 | 12 860 | 12 850 | 12 840 | 12 790 | - 0,4 % |
 | › Tous concours 2nd degré public | Présents | 62 945 | 61 305 | 59 762 | 56 154 | 55 405 | 44 224 | - 20,2 % |
 |  | Admis | 13 394 | 12 083 | 11 776 | 12 058 | 12 048 | 10 530 | - 12,6 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d'après données du MENJ (RERS et DGRH) et site internet « devenirenseignant.gouv.fr » Champ : France métropolitaine + DROM + COM + Nouvelle-Calédonie. pour les admis de la session 2022 * Pour la session 2022 du CRPE interne, le nombre d'admis n'intègrent pas le 1er concours interne (résultats non disponibles) (1) Y compris les troisièmes concours.
+- **Source** : Cour des comptes d'après données du MENJ (RERS et DGRH) et site internet « devenirenseignant.gouv.fr » Champ : France métropolitaine + DROM + COM + Nouvelle-Calédonie. pour les admis de la session 2022 * Pour la session 2022 du CRPE interne, le nombre d'admis n'intègrent pas le 1er concours interne (résultats non disponibles) (1) Y compris les troisièmes concours.
+<!-- /tableau -->
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
 
 ##### données relatives aux dépenses fiscales
 
-###### Tableau n° 40 : évolution des dépenses fiscales, de 2012 à 2022, en M€
-
 <!-- tableau id=p106-t173 pages=106 -->
-Tableau n° 40 : évolution des dépenses fiscales, de 2012 à 2022, en M€
+- **Titre** : Tableau n° 40 : évolution des dépenses fiscales, de 2012 à 2022, en M€
 
 | Nom du dispositif | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2723,10 +2645,8 @@ ANNEXES
 
 ##### données relatives aux opérateurs
 
-###### Tableau n° 41 : emplois des opérateurs, en ETPT
-
 <!-- tableau id=p107-t173 pages=107 -->
-Tableau n° 41 : emplois des opérateurs, en ETPT
+- **Titre** : Tableau n° 41 : emplois des opérateurs, en ETPT
 
 |  |  | RAP 2020 | RAP 2021 | 2022 | Variation 2022-2020 | Variation % |
 | --- | --- | --- | --- | --- | --- | --- |

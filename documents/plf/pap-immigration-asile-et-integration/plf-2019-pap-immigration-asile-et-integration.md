@@ -96,10 +96,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Immigration, asile et intégration
 
-### MISSION
-
 <!-- tableau id=p007-t289 pages=7 -->
-MISSION
+- **Titre** : MISSION
 
 | IMMIGRATION, ASILE ET INTÉGRATION |  |
 | --- | --- |
@@ -166,7 +164,7 @@ Il sera aussi nécessaire de continuer d’agir aux plans européen et internati
 ### ÉVOLUTION DES CRÉDITS POUR 2019
 
 <!-- tableau id=p009-t627 pages=9 -->
-Plafonds de la mission * (en millions d’euros)
+- **Titre** : Plafonds de la mission * (en millions d’euros)
 
 |  | LFI 2018 constant | LPFP 2019 constant | PLF 2019 constant | Mesures de périmètre et de transfert | PLF 2019 courant |
 | --- | --- | --- | --- | --- | --- |
@@ -218,7 +216,7 @@ Pour une meilleure prise en considération de ces différents outils, deux indic
 ### OBJECTIF MIA.2 (P303.2) : Réduire les délais de traitement de la demande d'asile
 
 <!-- tableau id=p011-t378 pages=11 -->
-Indicateur P303.2.1 : Délai de l'examen d'une demande d'asile par l'OFPRA (du point de vue de l'usager)
+- **Titre** : Indicateur P303.2.1 : Délai de l'examen d'une demande d'asile par l'OFPRA (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -231,7 +229,7 @@ Indicateur P303.2.1 : Délai de l'examen d'une demande d'asile par l'OFPRA (du p
 ### Indicateur P104.1.1 : Efficience de la formation linguistique dans le cadre du CAI/CIR (contrat d'accueil et
 
 <!-- tableau id=p011-t555 pages=11 -->
-d'intégration/contrat d'intégration républicaine) (du point de vue du contribuable)
+- **Titre** : d'intégration/contrat d'intégration républicaine) (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -242,7 +240,7 @@ d'intégration/contrat d'intégration républicaine) (du point de vue du contrib
 ### OBJECTIF MIA.1 (P303.3) : Améliorer l'efficacité de la lutte contre l'immigration irrégulière
 
 <!-- tableau id=p011-t702 pages=11 -->
-Indicateur P303.3.1 : Nombre de retours forcés exécutés (du point de vue du citoyen)
+- **Titre** : Indicateur P303.3.1 : Nombre de retours forcés exécutés (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -450,7 +448,7 @@ Dans le cadre de la loi du 29 juillet 2015 qui réforme le droit d’asile et du
 ### INDICATEUR 1.1 Part des demandeurs d'asile hébergés
 
 <!-- tableau id=p020-t171 pages=20 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -503,7 +501,7 @@ Elle traduit aussi une progression par rapport à 2019 grâce à l’hypothèse 
 ### INDICATEUR 1.2 Part des places occupées par des demandeurs d'asile et autres personnes autorisées
 
 <!-- tableau id=p021-t540 pages=21 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -555,7 +553,7 @@ Dans le cadre du plan d’action pour garantir le droit d’asile et mieux maît
 ### INDICATEUR 2.1 mission Délai de l'examen d'une demande d'asile par l'OFPRA
 
 <!-- tableau id=p023-t171 pages=23 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -601,7 +599,7 @@ La directive 2008/115/CE dite directive « Retour » fixe comme principe, pour l
 ### INDICATEUR 3.1 mission Nombre de retours forcés exécutés
 
 <!-- tableau id=p024-t488 pages=24 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -631,7 +629,7 @@ Le nombre de retour forcés exécutés a sensiblement progressé en 2017 (+14,6 
 ### INDICATEUR 3.2 Nombre de retours aidés exécutés
 
 <!-- tableau id=p025-t276 pages=25 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -659,10 +657,8 @@ Les aides aux retours connaissent un fort dynamisme depuis 2016. Ces outils sont
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2019 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p026-t255 pages=26 -->
-2019 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -673,10 +669,8 @@ Les aides aux retours connaissent un fort dynamisme depuis 2016. Ces outils sont
 | Total | 162 427 236 | 65 675 789 | 1 215 140 511 | 1 443 243 536 | 51 047 637 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p026-t423 pages=26 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -692,10 +686,8 @@ Les aides aux retours connaissent un fort dynamisme depuis 2016. Ces outils sont
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p027-t255 pages=27 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -706,10 +698,8 @@ Les aides aux retours connaissent un fort dynamisme depuis 2016. Ces outils sont
 | Total | 145 234 090 | 19 200 000 | 903 898 345 | 1 068 332 435 | 41 000 000 |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p027-t422 pages=27 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -723,10 +713,8 @@ Les aides aux retours connaissent un fort dynamisme depuis 2016. Ces outils sont
 <!-- p. 28 -->
 <!-- entete-page: 28 Immigration et asile Programme n° 303 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p028-t237 pages=28 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Demandées pour 2019 | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Demandés pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -749,10 +737,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p029-t224 pages=29 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -765,10 +751,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### MESURES DE TRANSFERTS
-
 <!-- tableau id=p029-t440 pages=29 -->
-MESURES DE TRANSFERTS
+- **Titre** : MESURES DE TRANSFERTS
 
 |  | Crédits › T2 hors CAS Pensions | Crédits › T2 CAS Pensions | Crédits › Total T2 | Crédits › Hors T2 AE | Crédits › Hors T2 CP | Crédits › Total AE | Crédits › Total CP | Emplois › ETPT ministériels | Emplois › ETPT Hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -804,7 +788,7 @@ Le projet France-Visas a pour objet la refonte des applications informatiques de
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p030-t424 pages=30 -->
-Coût détaillé par nature (en millions d’euros)
+- **Titre** : Coût détaillé par nature (en millions d’euros)
 
 |  | 2016 et années précédentes en cumul › AE | 2016 et années précédentes en cumul › CP | 2017 exécution › AE | 2017 exécution › CP | 2018 prévision › AE | 2018 prévision › CP | 2019 prévision › AE | 2019 prévision › CP | 2020 et années suivantes en cumul › AE | 2020 et années suivantes en cumul › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -814,7 +798,7 @@ Coût détaillé par nature (en millions d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p030-t528 pages=30 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -842,7 +826,7 @@ Coût détaillé par nature (en millions d’euros)
 ### GAINS DU PROJET
 
 <!-- tableau id=p031-t148 pages=31 -->
-Évaluation des gains quantitatifs en cible
+- **Titre** : Évaluation des gains quantitatifs en cible
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -891,7 +875,7 @@ Il vise principalement à :
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p031-t672 pages=31 -->
-Coût détaillé par nature (en millions d’euros)
+- **Titre** : Coût détaillé par nature (en millions d’euros)
 
 |  | 2016 et années précédentes en cumul › AE | 2016 et années précédentes en cumul › CP | 2017 exécution › AE | 2017 exécution › CP | 2018 prévision › AE | 2018 prévision › CP | 2019 prévision › AE | 2019 prévision › CP | 2020 et années suivantes en cumul › AE | 2020 et années suivantes en cumul › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -904,7 +888,7 @@ Coût détaillé par nature (en millions d’euros)
 <!-- entete-page: 32 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p032-t126 pages=32 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -917,7 +901,7 @@ Le coût total du projet est estimé à 53,6 M€ incluant deux années de coût
 ### GAINS DU PROJET
 
 <!-- tableau id=p032-t262 pages=32 -->
-Évaluation des gains quantitatifs en cible
+- **Titre** : Évaluation des gains quantitatifs en cible
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -932,10 +916,9 @@ Le nouveau système d’information de l’administration pour les étrangers en
 
 Le SI AEF permettra également une dématérialisation des archives ainsi qu’une réduction du nombre de passages physique des usagers en préfecture ainsi qu’une forte diminution des files d’attente.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p032-t526 pages=32 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p032-t526 pages=32 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2019 | CP PLF 2019 |
 | --- | --- | --- |
@@ -955,20 +938,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2018
-
 <!-- tableau id=p033-t191 pages=33 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2018
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 (RAP 2017) | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 y.c. travaux de fin de gestion postérieurs au RAP 2017 | AE LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | CP LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2018 |
 | --- | --- | --- | --- | --- |
 | 186 351 264 |  | 1 118 106 166 | 1 159 335 867 | 145 121 563 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p033-t308 pages=33 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2018 | CP 2019 › CP demandés sur AE antérieures à 2019 CP PLF / CP FDC et ADP | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2019 | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2019 | CP au-delà de 2021 › Estimation des CP au-delà de 2021 sur AE antérieures à 2019 |
 | --- | --- | --- | --- | --- |
@@ -980,10 +959,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2018
 | Totaux | 1 331 735 425 | 219 645 189 | 82 350 122 | 5 682 000 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
-
 <!-- tableau id=p033-t527 pages=33 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 | CP 2019 demandés sur AE nouvelles en 2019 / AE 2019 | CP 2020 sur AE nouvelles en 2019 / AE 2019 | CP 2021 sur AE nouvelles en 2019 / AE 2019 | CP au-delà de 2021 sur AE nouvelles en 2019 / AE 2019 |
 | --- | --- | --- | --- |
@@ -1001,10 +978,8 @@ Les AE pluriannuelles ouvertes en 2019 permettront l’expérimentation en régi
 
 ACTION N° 01 0,0 %
 
-### Circulation des étrangers et politique des visas
-
 <!-- tableau id=p034-t222 pages=34 -->
-Circulation des étrangers et politique des visas
+- **Titre** : Circulation des étrangers et politique des visas
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1022,10 +997,8 @@ L’enjeu majeur de cette action consiste en la mise en place de dispositifs vis
 
 Les dépenses de fonctionnement de la sous-direction des visas sont en partie transférées, depuis le 1 er janvier 2016, sur le programme 216 « conduite et pilotage des politiques de l’intérieur ».
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p034-t545 pages=34 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1037,10 +1010,8 @@ Les moyens mis en œuvre dans le cadre de la politique des visas couvrent les d�
 
 ACTION N° 02 87,2 %
 
-### Garantie de l'exercice du droit d'asile
-
 <!-- tableau id=p034-t740 pages=34 -->
-Garantie de l'exercice du droit d'asile
+- **Titre** : Garantie de l'exercice du droit d'asile
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1063,10 +1034,8 @@ En 2019, dans la continuité de 2018, l’enjeu portera sur l’amélioration du
 
 Pour répondre à la saturation des dispositifs d’hébergement des demandeurs d’asile, leur mise à niveau sera poursuivie en 2019. Ces dispositifs, qui auront été renforcés de 4 000 places d’hébergement en 2018, seront complétés par 3 500 places supplémentaires en 2019. 7 800 places de centres d’hébergement pour migrants (CHUM) en région Île-de-France, qui relevaient du programme 177 « Hébergement, parcours vers le logement et insertion des personnes vulnérables », seront également intégrées au dispositif d’hébergement d’urgence des demandeurs d’asile. L’orientation d’une plus grande proportion de demandeurs d’asile vers des structures adaptées à leur situation sera poursuivie.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p035-t673 pages=35 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1195,10 +1164,8 @@ Ces orientations serviront à construire le prochain schéma national d’accuei
 
 ACTION N° 03 10,7 %
 
-### Lutte contre l'immigration irrégulière
-
 <!-- tableau id=p040-t177 pages=40 -->
-Lutte contre l'immigration irrégulière
+- **Titre** : Lutte contre l'immigration irrégulière
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1212,10 +1179,8 @@ Elle inclut notamment les opérations de réacheminement et d’éloignement du 
 
 Elle intègre une dimension sociale et humanitaire au travers des actions conduites notamment par l'OFII, le CIMADE (Comité inter-mouvements auprès des évacués), l’Ordre de Malte, Forum Réfugiés, France Terre d’Asile et l'ASSFAM (Association service social familial migrants) en centre de rétention administrative (CRA), et par la Croix Rouge Française en zone d’attente de Roissy.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p040-t472 pages=40 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1335,10 +1300,8 @@ Le versement de ces fonds permettra notamment, pour 2019, de financer les projet
 
 ACTION N° 04 2,1 %
 
-### Soutien
-
 <!-- tableau id=p043-t550 pages=43 -->
-Soutien
+- **Titre** : Soutien
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1359,10 +1322,8 @@ Depuis le 1er janvier 2016, une partie des dépenses de fonctionnement a été t
 <!-- p. 44 -->
 <!-- entete-page: 44 Immigration et asile Programme n° 303 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p044-t169 pages=44 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1451,17 +1412,17 @@ Ces fonds européens contribuent à la prise en charge des dépenses de personne
 <!-- p. 47 -->
 <!-- entete-page: PLF 2019 OPÉRATEURS Immigration et asile Programme n° 303 47 -->
 
-## OPÉRATEURS
-
 <!-- tableau id=p047-t127 pages=47 -->
-OPÉRATEURS
+- **Titre** : OPÉRATEURS
 
 |  |
 | --- |
 | Le volet « Opérateurs » des projets annuels de performance évolue au PLF 2019. Ainsi, les états financiers des opérateurs (budget initial 2018 par destination pour tous les opérateurs, budget initial 2018 en comptabilité budgétaire pour les opérateurs soumis à la comptabilité budgétaire et budget initial 2018 en comptabilité générale pour les opérateurs non soumis à la comptabilité budgétaire) ne seront plus publiés dans le PAP mais le seront, sans commentaires, dans le « jaune opérateurs » et les fichiers plats correspondants en open data sur le site « data.gouv.fr ». RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT |
 <!-- /tableau -->
 
-<!-- tableau id=p047-t267 pages=47 unite="(en milliers d’euros)" -->
+<!-- tableau id=p047-t267 pages=47 -->
+- **Unité** : (en milliers d’euros)
+
 | Nature de la dépense | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Subvention pour charges de service public | 69 976 | 69 976 | 74 666 | 74 666 |
@@ -1480,10 +1441,8 @@ Les transferts sont versés à l’OFII et correspondent à l’ADA.
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
-
 <!-- tableau id=p047-t578 pages=47 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 
 | Intitulé de l’opérateur | Réalisation 2017 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2018 › ETPT rémunérés par ce programme (2) | LFI 2018 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2018 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2018 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2019 › ETPT rémunérés par ce programme (2) | PLF 2019 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2019 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2019 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1498,10 +1457,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 <!-- p. 48 -->
 <!-- entete-page: 48 Immigration et asile Programme n° 303 OPÉRATEURS PLF 2019 -->
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES
-
 <!-- tableau id=p048-t151 pages=48 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES
 
 | Intitulé de l’opérateur | Réalisation 2017 (1) | LFI 2018 (3) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -1511,10 +1468,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES
 
 (1)  La réalisation 2017 reprend la présentation du RAP 2017. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3)  La LFI 2018 fait référence aux plafonds votés en Loi de finances initiale 2018 ou, le cas échéant, en Loi de finances rectificative 2018.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p048-t299 pages=48 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -1585,10 +1540,9 @@ Le plan « garantir le droit d’asile, mieux maîtriser les flux migratoires »
 
 Une réorganisation interne de l’établissement, en cours de mise en œuvre, doit concourir à la réduction sensible des délais logistiques liés au traitement de la demande d’asile. Afin de permettre une convocation anticipée des demandeurs d’asile, il est prévu que la ressource d’interprétariat nécessaire, pour un mois donné, soit commandée en amont de l’introduction des demandes pour ce même mois, sur la base d’une prévision du flux. Cette réorganisation implique une refonte complète du processus d’affectation des dossiers aux officiers de protection instructeurs (OP), ainsi que l’adaptation de nombreux outils informatiques. Depuis février 2018, le dispositif est en phase de test, ciblé sur les nationalités à plus gros flux, soit un peu plus de 20 % de la demande d’asile. En juin 2018, un automate d’affectation a été déployé permettant de positionner les dossiers dès leur introduction sur un planning de convocation comportant un interprète et un OP compétents, et de réduire ainsi les délais liés à leur répartition entre divisions et à leur affectation aux OP. Tous ces efforts d’optimisation de la chaîne de traitement de la demande d’asile se poursuivront en 2019. En 2019, l’OFPRA mettra également en œuvre les dispositions de la loi du 10 septembre 2018 pour une immigration maîtrisée, un droit d’asile effectif et une intégration réussie.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p050-t649 pages=50 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p050-t649 pages=50 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1603,10 +1557,9 @@ FINANCEMENT DE L’ÉTAT
 
 Pour 2019, la dotation s’élève à 70,6 M€. En légère augmentation par rapport à la LFI 2018 (+1 %), elle prend en compte les économies réalisées en 2018 par l’OFPRA lors du renouvellement de ses baux immobiliers. Dans un contexte prévisionnel de stabilisation de la demande d’asile en 2019, l’OFPRA disposera des moyens nécessaires, pour atteindre les objectifs en matière de délais d’instruction fixés par le plan « garantir le droit d’asile, mieux maîtriser les flux migratoires ».
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p051-t236 pages=51 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p051-t236 pages=51 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |
@@ -1699,10 +1652,8 @@ Lors de ce comité interministériel à l’intégration, la stratégie national
 
 En matière d’évolution des modes opératoires de l’administration, l’OFII avait signé avec l’État un contrat d’objectifs et de performance pour la période 2014-2016. Un nouveau contrat d’objectifs et de performance 2017-2020 est en cours de signature afin de prendre en compte l’évolution de ses missions, notamment au regard de ses ressources dans le cadre de sa nécessaire participation à la maîtrise des dépenses publiques.
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p055-t690 pages=55 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -1734,7 +1685,7 @@ La maîtrise de la langue française est une condition majeure de réussite de l
 ### Efficience de la formation linguistique dans le cadre du CAI/CIR (contrat d'accueil et d'intégration/contrat d'intégration républicaine)
 
 <!-- tableau id=p056-t566 pages=56 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1778,7 +1729,7 @@ Les décisions négatives et positives empruntant des circuits différents, il e
 ### INDICATEUR 2.1 Efficacité de la procédure d'instruction d'un dossier de naturalisation
 
 <!-- tableau id=p057-t642 pages=57 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1812,10 +1763,8 @@ Le déploiement des plateformes interdépartementales a contribué dans un premi
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2019 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p059-t255 pages=59 -->
-2019 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1827,10 +1776,8 @@ Le déploiement des plateformes interdépartementales a contribué dans un premi
 | Total | 242 672 423 | 170 929 566 | 413 601 989 | 33 892 061 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p059-t442 pages=59 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1847,10 +1794,8 @@ Le déploiement des plateformes interdépartementales a contribué dans un premi
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p060-t255 pages=60 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- |
@@ -1862,10 +1807,8 @@ Le déploiement des plateformes interdépartementales a contribué dans un premi
 | Total | 181 095 839 | 100 629 100 | 281 724 939 | 41 100 000 |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p060-t441 pages=60 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- |
@@ -1880,10 +1823,8 @@ Le déploiement des plateformes interdépartementales a contribué dans un premi
 <!-- p. 61 -->
 <!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Intégration et accès à la nationalité française Programme n° 104 61 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p061-t237 pages=61 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Demandées pour 2019 | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Demandés pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -1905,10 +1846,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p062-t224 pages=62 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1922,10 +1861,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### MESURES DE TRANSFERTS
-
 <!-- tableau id=p062-t461 pages=62 -->
-MESURES DE TRANSFERTS
+- **Titre** : MESURES DE TRANSFERTS
 
 |  | Crédits › T2 hors CAS Pensions | Crédits › T2 CAS Pensions | Crédits › Total T2 | Crédits › Hors T2 AE | Crédits › Hors T2 CP | Crédits › Total AE | Crédits › Total CP | Emplois › ETPT ministériels | Emplois › ETPT Hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1943,10 +1880,9 @@ Deux transferts sont prévus au PLF 2019 :
 <!-- p. 63 -->
 <!-- entete-page: PLF 2019 Intégration et accès à la nationalité française JUSTIFICATION AU PREMIER EURO Programme n° 104 63 -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p063-t155 pages=63 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p063-t155 pages=63 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2019 | CP PLF 2019 |
 | --- | --- | --- |
@@ -1964,20 +1900,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2018
-
 <!-- tableau id=p064-t191 pages=64 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2018
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 (RAP 2017) | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 y.c. travaux de fin de gestion postérieurs au RAP 2017 | AE LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | CP LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2018 |
 | --- | --- | --- | --- | --- |
 | 735 937 |  | 325 325 742 | 325 668 103 | 393 576 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p064-t308 pages=64 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2018 | CP 2019 › CP demandés sur AE antérieures à 2019 CP PLF / CP FDC et ADP | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2019 | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2019 | CP au-delà de 2021 › Estimation des CP au-delà de 2021 sur AE antérieures à 2019 |
 | --- | --- | --- | --- | --- |
@@ -1989,10 +1921,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2018
 | Totaux | 447 547 928 | 339 698 |  |  |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
-
 <!-- tableau id=p064-t527 pages=64 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 | CP 2019 demandés sur AE nouvelles en 2019 / AE 2019 | CP 2020 sur AE nouvelles en 2019 / AE 2019 | CP 2021 sur AE nouvelles en 2019 / AE 2019 | CP au-delà de 2021 sur AE nouvelles en 2019 / AE 2019 |
 | --- | --- | --- | --- |
@@ -2008,10 +1938,8 @@ Exception faite des reports de charges n’ayant pu faire l’objet d’un paiem
 
 ACTION N° 11 61,7 %
 
-### Accueil des étrangers primo arrivants
-
 <!-- tableau id=p065-t222 pages=65 -->
-Accueil des étrangers primo arrivants
+- **Titre** : Accueil des étrangers primo arrivants
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2032,10 +1960,8 @@ Le plafond d’emplois est porté à 1 179 ETPT au PLF 2019.
 <!-- p. 66 -->
 <!-- entete-page: 66 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p066-t156 pages=66 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2071,10 +1997,8 @@ En janvier 2014 a débuté une nouvelle programmation de fonds européens pour l
 
 ACTION N° 12 12,0 %
 
-### Actions d'accompagnement des étrangers en situation régulière
-
 <!-- tableau id=p067-t164 pages=67 -->
-Actions d'accompagnement des étrangers en situation régulière
+- **Titre** : Actions d'accompagnement des étrangers en situation régulière
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2092,10 +2016,8 @@ Par ailleurs, l’insertion professionnelle est un élément essentiel de l’au
 
 Le comité interministériel à l’intégration du 5 juin 2018 a renforcé cette dimension territoriale de l’insertion professionnelle des étrangers en décidant de l’augmentation des crédits délégués aux préfets, lesquels crédits seront consacrés à la mise en place de formations en français langue professionnelle, d’actions d’accompagnement global et à la conduite de projets conjoints avec les collectivités territoriales.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p067-t599 pages=67 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2129,10 +2051,8 @@ Dans son volet intégration, le FAMI a pour objectif de renforcer le parcours d�
 
 ACTION N° 14 0,2 %
 
-### Accès à la nationalité française
-
 <!-- tableau id=p068-t676 pages=68 -->
-Accès à la nationalité française
+- **Titre** : Accès à la nationalité française
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2153,10 +2073,8 @@ Plusieurs catégories d’usagers sont concernées par cette action dont notamme
 
 Au côté de la sous-direction de l’accès à la nationalité française et des plateformes, la mise en œuvre de l’action mobilise les services préfectoraux, les consulats ainsi que le service d’état civil du ministère des affaires étrangères.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p069-t344 pages=69 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2173,10 +2091,8 @@ La conclusion de marchés pluriannuels explique la différence des montants pré
 
 ACTION N° 15 24,0 %
 
-### Accompagnement des réfugiés
-
 <!-- tableau id=p069-t697 pages=69 -->
-Accompagnement des réfugiés
+- **Titre** : Accompagnement des réfugiés
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2189,10 +2105,8 @@ L’action 15 soutient les actions en faveur des réfugiés et des bénéficiair
 <!-- p. 70 -->
 <!-- entete-page: 70 Intégration et accès à la nationalité française Programme n° 104 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p070-t194 pages=70 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2266,10 +2180,8 @@ La prévision 2019 de rattachement de crédits FAMI s’élève à 10,1 M€.
 
 ACTION N° 16 2,1 %
 
-### Accompagnement du plan de traitement des foyers de travailleurs migrants
-
 <!-- tableau id=p072-t164 pages=72 -->
-Accompagnement du plan de traitement des foyers de travailleurs migrants
+- **Titre** : Accompagnement du plan de traitement des foyers de travailleurs migrants
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2287,10 +2199,8 @@ En 1997, l’État a lancé un plan de traitement pour transformer les foyers de
 
 Ce plan a, depuis son lancement, permis de traiter 437 foyers sur les 687 recensés. 87 ont été vendus ou ont changé de fonction. 163 foyers restent aujourd’hui à transformer. Ces opérations sont une priorité eu égard à l’état du parc et au besoin d’accompagnement social des travailleurs immigrés vieillissants.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p072-t500 pages=72 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2321,17 +2231,17 @@ Pour faciliter la transformation des foyers en résidences sociales et favoriser
 <!-- p. 73 -->
 <!-- entete-page: PLF 2019 Intégration et accès à la nationalité française OPÉRATEURS Programme n° 104 73 -->
 
-## OPÉRATEURS
-
 <!-- tableau id=p073-t127 pages=73 -->
-OPÉRATEURS
+- **Titre** : OPÉRATEURS
 
 |  |
 | --- |
 | Le volet « Opérateurs » des projets annuels de performance évolue au PLF 2019. Ainsi, les états financiers des opérateurs (budget initial 2018 par destination pour tous les opérateurs, budget initial 2018 en comptabilité budgétaire pour les opérateurs soumis à la comptabilité budgétaire et budget initial 2018 en comptabilité générale pour les opérateurs non soumis à la comptabilité budgétaire) ne seront plus publiés dans le PAP mais le seront, sans commentaires, dans le « jaune opérateurs » et les fichiers plats correspondants en open data sur le site « data.gouv.fr ». RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT |
 <!-- /tableau -->
 
-<!-- tableau id=p073-t267 pages=73 unite="(en milliers d’euros)" -->
+<!-- tableau id=p073-t267 pages=73 -->
+- **Unité** : (en milliers d’euros)
+
 | Nature de la dépense | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Subvention pour charges de service public | 180 027 | 180 027 | 241 686 | 241 686 |
@@ -2342,10 +2252,8 @@ OPÉRATEURS
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
-
 <!-- tableau id=p073-t470 pages=73 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 
 | Intitulé de l’opérateur | Réalisation 2017 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2017 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2018 › ETPT rémunérés par ce programme (2) | LFI 2018 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2018 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2018 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2019 › ETPT rémunérés par ce programme (2) | PLF 2019 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2019 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2019 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2355,10 +2263,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 
 (1)  La réalisation 2017 reprend la présentation du RAP 2017. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p073-t647 pages=73 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -2434,10 +2340,9 @@ De plus, l’établissement coordonne ses activités avec celles de la DGEF en t
 
 Enfin, en réponse aux exigences de rationalisation de la politique immobilière, l’OFII s’est doté d’un nouveau schéma pluriannuel de stratégie immobilière en cours de finalisation.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p076-t273 pages=76 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p076-t273 pages=76 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2017 › Autorisations d’engagement | Réalisation 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2477,10 +2382,9 @@ Cette hausse de crédits comprend :
 <!-- p. 77 -->
 <!-- entete-page: PLF 2019 Intégration et accès à la nationalité française OPÉRATEURS Programme n° 104 77 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p077-t149 pages=77 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p077-t149 pages=77 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2017 (1) | LFI 2018 (2) | PLF 2019 |
 | --- | --- | --- | --- |

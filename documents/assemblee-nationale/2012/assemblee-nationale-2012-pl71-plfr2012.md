@@ -208,10 +208,8 @@ Le Gouvernement souhaite dire la vérité aux Français en rétablissant de mani
 <!-- p. 11 -->
 <!-- entete-page: PLFR 2012 RAPPORT SUR L’EVOLUTION DE LA SITUATION ECONOMIQUE ET EXPOSE GENERAL DES MOTIFS Projet de loi de finances rectificative 11 -->
 
-##### En Md€
-
 <!-- tableau id=p011-t125 pages=11 -->
-En Md€
+- **Titre** : En Md€
 
 | En comptabilité nationale : | Rectification des recettes avant mesures nouvelles | Dont effet révision de la croissance | Dont informations nouvelles | Dont erreurs de prévision |
 | --- | --- | --- | --- | --- |
@@ -457,7 +455,7 @@ F. - Au premier alinéa de l’article L. 131-7, la date : « 1er octobre 2012 �
 32
 
 <!-- tableau id=p020-t406 pages=20 -->
-33
+- **Titre** : 33
 
 | GROUPE DE PRODUITS | TAUX NORMAL |
 | --- | --- |
@@ -608,7 +606,7 @@ I. – Les personnes physiques mentionnées à l’article 885 A du code génér
 2
 
 <!-- tableau id=p024-t331 pages=24 -->
-3
+- **Titre** : 3
 
 | Valeur nette imposable du patrimoine | Tarif applicable % |
 | --- | --- |
@@ -1198,7 +1196,9 @@ Exposé des motifs : Le présent article traduit l’incidence sur l’équilibr
 <!-- p. 47 -->
 <!-- entete-page: PLFR 2012 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE Projet de loi de finances rectificative 47 -->
 
-<!-- tableau id=p047-t131 pages=47 unite="(En millions d’euros)" -->
+<!-- tableau id=p047-t131 pages=47 -->
+- **Unité** : (En millions d’euros)
+
 | Loi de Loi de finances finances initiale rectificative Modifications proposées dans le Situation du 14 mars présent projet de loi nouvelle 2012 Ouvert. Annul. Recettes / crédits crédits Crédits nets (6) = (1) (2) (3) (4) (5) (1) + (2) + (5) | Loi de Loi de finances finances initiale rectificative Modifications proposées dans le Situation du 14 mars présent projet de loi nouvelle 2012 Ouvert. Annul. Recettes / crédits crédits Crédits nets (6) = (1) (2) (3) (4) (5) (1) + (2) + (5) | Loi de Loi de finances finances initiale rectificative Modifications proposées dans le Situation du 14 mars présent projet de loi nouvelle 2012 Ouvert. Annul. Recettes / crédits crédits Crédits nets (6) = (1) (2) (3) (4) (5) (1) + (2) + (5) |  |  | Loi de Loi de finances finances initiale rectificative Modifications proposées dans le Situation du 14 mars présent projet de loi nouvelle 2012 Ouvert. Annul. Recettes / crédits crédits Crédits nets (6) = (1) (2) (3) (4) (5) (1) + (2) + (5) | Loi de Loi de finances finances initiale rectificative Modifications proposées dans le Situation du 14 mars présent projet de loi nouvelle 2012 Ouvert. Annul. Recettes / crédits crédits Crédits nets (6) = (1) (2) (3) (4) (5) (1) + (2) + (5) |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Budget général : charges |  |  |  |  |  |  |  |
@@ -1432,7 +1432,7 @@ I. - L’article L. 137-16 du code de la sécurité sociale est ainsi modifié :
 5
 
 <!-- tableau id=p055-t342 pages=55 -->
-6
+- **Titre** : 6
 
 |  | Pour les rémunérations ou gains soumis à la contribution au taux de 20 % | Pour les rémunérations ou gains soumis à la contribution au taux de 8 % |
 | --- | --- | --- |
@@ -1534,10 +1534,9 @@ Exposé des motifs : Conformément aux engagements du Président de la Républiq
 
 ## État A
 
-### I. BUDGET GÉNÉRAL
-
-<!-- tableau id=p064-t207 pages=64 unite="(En milliers d’euros)" -->
-I. BUDGET GÉNÉRAL
+<!-- tableau id=p064-t207 pages=64 -->
+- **Titre** : I. BUDGET GÉNÉRAL
+- **Unité** : (En milliers d’euros)
 
 | Numéro de ligne | Intitulé de la recette › 1. Recettes fiscales | Révision des évaluations pour 2012 |
 | --- | --- | --- |
@@ -1567,10 +1566,9 @@ I. BUDGET GÉNÉRAL
 <!-- p. 65 -->
 <!-- entete-page: PLFR 2012 ÉTATS LEGISLATIFS ANNEXES Projet de loi de finances rectificative 65 -->
 
-### Récapitulation des recettes du budget général
-
-<!-- tableau id=p065-t152 pages=65 unite="(En milliers d’euros)" -->
-Récapitulation des recettes du budget général
+<!-- tableau id=p065-t152 pages=65 -->
+- **Titre** : Récapitulation des recettes du budget général
+- **Unité** : (En milliers d’euros)
 
 | Numéro de ligne | Intitulé de la recette | Révision des évaluations pour 2012 |
 | --- | --- | --- |
@@ -1589,10 +1587,9 @@ Récapitulation des recettes du budget général
 <!-- p. 66 -->
 <!-- entete-page: 66 Projet de loi de finances rectificative ÉTATS LEGISLATIFS ANNEXES PLFR 2012 -->
 
-### III. COMPTES D’AFFECTATION SPÉCIALE
-
-<!-- tableau id=p066-t142 pages=66 unite="(En euros)" -->
-III. COMPTES D’AFFECTATION SPÉCIALE
+<!-- tableau id=p066-t142 pages=66 -->
+- **Titre** : III. COMPTES D’AFFECTATION SPÉCIALE
+- **Unité** : (En euros)
 
 | Numéro de ligne | Désignation des recettes | Révision des évaluations pour 2012 |
 | --- | --- | --- |
@@ -1611,10 +1608,9 @@ III. COMPTES D’AFFECTATION SPÉCIALE
 <!-- p. 67 -->
 <!-- entete-page: PLFR 2012 ÉTATS LEGISLATIFS ANNEXES Projet de loi de finances rectificative 67 -->
 
-### IV. COMPTES DE CONCOURS FINANCIERS
-
-<!-- tableau id=p067-t142 pages=67 unite="(En euros)" -->
-IV. COMPTES DE CONCOURS FINANCIERS
+<!-- tableau id=p067-t142 pages=67 -->
+- **Titre** : IV. COMPTES DE CONCOURS FINANCIERS
+- **Unité** : (En euros)
 
 | Numéro de ligne | Désignation des recettes | Révision des évaluations pour 2012 |
 | --- | --- | --- |
@@ -1637,10 +1633,9 @@ IV. COMPTES DE CONCOURS FINANCIERS
 <!-- p. 70 -->
 <!-- entete-page: 70 Projet de loi de finances rectificative ÉTATS LEGISLATIFS ANNEXES PLFR 2012 -->
 
-### BUDGET GÉNÉRAL
-
-<!-- tableau id=p070-t193 pages=70 unite="(En €)" -->
-BUDGET GÉNÉRAL
+<!-- tableau id=p070-t193 pages=70 -->
+- **Titre** : BUDGET GÉNÉRAL
+- **Unité** : (En €)
 
 | Mission / Programme |  | Autorisations d’engagement supplémentaires | Crédits de paiement supplémentaires | Autorisations d’engagement annulées | Crédits de paiement annulés |
 | --- | --- | --- | --- | --- | --- |
@@ -1709,7 +1704,9 @@ BUDGET GÉNÉRAL
 <!-- p. 71 -->
 <!-- entete-page: PLFR 2012 ÉTATS LEGISLATIFS ANNEXES Projet de loi de finances rectificative 71 -->
 
-<!-- tableau id=p071-t126 pages=71 unite="(En €)" -->
+<!-- tableau id=p071-t126 pages=71 -->
+- **Unité** : (En €)
+
 | Mission / Programme | Autorisations d’engagement supplémentaires ouvertes | Crédits de paiement supplémentaires | Autorisations d’engagement annulées | Crédits de paiement annulés |
 | --- | --- | --- | --- | --- |
 |  |  | ouverts |  |  |
@@ -1777,10 +1774,9 @@ BUDGET GÉNÉRAL
 <!-- p. 74 -->
 <!-- entete-page: 74 Projet de loi de finances rectificative ÉTATS LEGISLATIFS ANNEXES PLFR 2012 -->
 
-### BUDGETS ANNEXES
-
-<!-- tableau id=p074-t193 pages=74 unite="(En €)" -->
-BUDGETS ANNEXES
+<!-- tableau id=p074-t193 pages=74 -->
+- **Titre** : BUDGETS ANNEXES
+- **Unité** : (En €)
 
 | Mission / Programme | Autorisations d’engagement supplémentaires | Crédits de paiement supplémentaires | Autorisations d’engagement annulées | Crédits de paiement annulés |
 | --- | --- | --- | --- | --- |
@@ -1806,10 +1802,9 @@ BUDGETS ANNEXES
 <!-- p. 76 -->
 <!-- entete-page: 76 Projet de loi de finances rectificative ÉTATS LEGISLATIFS ANNEXES PLFR 2012 -->
 
-### COMPTES D’AFFECTATION SPÉCIALE
-
-<!-- tableau id=p076-t193 pages=76 unite="(En €)" -->
-COMPTES D’AFFECTATION SPÉCIALE
+<!-- tableau id=p076-t193 pages=76 -->
+- **Titre** : COMPTES D’AFFECTATION SPÉCIALE
+- **Unité** : (En €)
 
 | Mission / Programme | + | Autorisations d’engagement supplémentaires | Crédits de paiement supplémentaires | Autorisations d’engagement annulées | Crédits de paiement annulés |
 | --- | --- | --- | --- | --- | --- |
@@ -1829,10 +1824,9 @@ COMPTES D’AFFECTATION SPÉCIALE
 <!-- p. 77 -->
 <!-- entete-page: PLFR 2012 ÉTATS LEGISLATIFS ANNEXES Projet de loi de finances rectificative 77 -->
 
-### COMPTES DE CONCOURS FINANCIERS
-
-<!-- tableau id=p077-t193 pages=77 unite="(En €)" -->
-COMPTES DE CONCOURS FINANCIERS
+<!-- tableau id=p077-t193 pages=77 -->
+- **Titre** : COMPTES DE CONCOURS FINANCIERS
+- **Unité** : (En €)
 
 | Mission / Programme | Autorisations d’engagement supplémentaires ouvertes | Crédits de paiement supplémentaires | Autorisations d’engagement annulées | Crédits de paiement annulés |
 | --- | --- | --- | --- | --- |
@@ -1865,20 +1859,16 @@ COMPTES DE CONCOURS FINANCIERS
 <!-- p. 83 -->
 <!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 83 -->
 
-#### Administration générale et territoriale de l’État
-
 <!-- tableau id=p083-t157 pages=83 -->
-Administration générale et territoriale de l’État
+- **Titre** : Administration générale et territoriale de l’État
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
 | Total des ouvertures nettes proposées | 3 200 | 3 200 |
 <!-- /tableau -->
 
-##### Vie politique, cultuelle et associative
-
 <!-- tableau id=p083-t279 pages=83 -->
-Vie politique, cultuelle et associative
+- **Titre** : Vie politique, cultuelle et associative
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -1893,20 +1883,16 @@ Motifs des ouvertures : Réimputation de crédits.
 <!-- p. 84 -->
 <!-- entete-page: 84 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
-#### Agriculture, pêche, alimentation, forêt et affaires rurales
-
 <!-- tableau id=p084-t157 pages=84 -->
-Agriculture, pêche, alimentation, forêt et affaires rurales
+- **Titre** : Agriculture, pêche, alimentation, forêt et affaires rurales
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
 | Total des ouvertures nettes proposées | 7 200 | 7 200 |
 <!-- /tableau -->
 
-##### Économie et développement durable de l’agriculture, de la pêche et des territoires
-
 <!-- tableau id=p084-t279 pages=84 -->
-Économie et développement durable de l’agriculture, de la pêche et des territoires
+- **Titre** : Économie et développement durable de l’agriculture, de la pêche et des territoires
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -1921,20 +1907,16 @@ Motifs des ouvertures : Réimputation de crédits.
 <!-- p. 85 -->
 <!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 85 -->
 
-#### Culture
-
 <!-- tableau id=p085-t157 pages=85 -->
-Culture
+- **Titre** : Culture
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
 | Total des ouvertures nettes proposées | 95 000 | 95 000 |
 <!-- /tableau -->
 
-##### Patrimoines
-
 <!-- tableau id=p085-t279 pages=85 -->
-Patrimoines
+- **Titre** : Patrimoines
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -1946,10 +1928,8 @@ Patrimoines
 
 Motifs des ouvertures : Réimputation de crédits.
 
-##### Création
-
 <!-- tableau id=p085-t505 pages=85 -->
-Création
+- **Titre** : Création
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -1964,10 +1944,8 @@ Motifs des ouvertures : Réimputation de crédits.
 <!-- p. 86 -->
 <!-- entete-page: 86 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
-##### Transmission des savoirs et démocratisation de la culture
-
 <!-- tableau id=p086-t136 pages=86 -->
-Transmission des savoirs et démocratisation de la culture
+- **Titre** : Transmission des savoirs et démocratisation de la culture
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -1982,20 +1960,16 @@ Motifs des ouvertures : Réimputation de crédits.
 <!-- p. 87 -->
 <!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 87 -->
 
-#### Enseignement scolaire
-
 <!-- tableau id=p087-t157 pages=87 -->
-Enseignement scolaire
+- **Titre** : Enseignement scolaire
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
 | Total des ouvertures nettes proposées | 89 459 488 | 48 216 548 | 89 459 488 | 48 216 548 |
 <!-- /tableau -->
 
-##### Enseignement scolaire public du premier degré
-
 <!-- tableau id=p087-t279 pages=87 -->
-Enseignement scolaire public du premier degré
+- **Titre** : Enseignement scolaire public du premier degré
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2007,10 +1981,8 @@ Enseignement scolaire public du premier degré
 
 Motifs des ouvertures : Dans le cadre des mesures du changement pour la rentrée 2012, destinées à améliorer immédiatement les conditions de la rentrée scolaire 2012 préparée par l’ancien Gouvernement, les présentes ouvertures de crédits correspondent à la création, à la rentrée 2012, de 1 000 postes de professeurs des écoles pour la rentrée scolaire 2012. Les postes seront pourvus par le biais du recours à la liste complémentaire du concours. S’agissant des crédits hors masse salariale, elles visent à couvrir la prise en charge des frais de déplacements afférents à la formation des enseignants nouvellement recrutés.
 
-##### Enseignement scolaire public du second degré
-
 <!-- tableau id=p087-t553 pages=87 -->
-Enseignement scolaire public du second degré
+- **Titre** : Enseignement scolaire public du second degré
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2025,10 +1997,8 @@ Motifs des ouvertures : Dans le cadre des mesures du changement pour la rentrée
 <!-- p. 88 -->
 <!-- entete-page: 88 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
-##### Vie de l’élève
-
 <!-- tableau id=p088-t136 pages=88 -->
-Vie de l’élève
+- **Titre** : Vie de l’élève
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2040,10 +2010,8 @@ Vie de l’élève
 
 Motifs des ouvertures : Dans le cadre des mesures du changement pour la rentrée 2012, destinées à améliorer immédiatement les conditions de la rentrée scolaire 2012 préparée par l’ancien Gouvernement, les présentes ouvertures de crédits couvrent les besoins en crédits afférents au recrutement, pour la rentrée 2012, de 1 500 auxiliaires de vie scolaire individualisés suite à la hausse du nombre d’enfants handicapés dans les établissements scolaires, au recrutement de 100 conseillers principaux d’éducation, par recours à la liste complémentaire aux concours 2012, ainsi qu’au recrutement de 12 000 contrats uniques d’insertion – contrats d’accompagnement dans l’emploi, principalement affectés à l’accompagnement des élèves. Enfin, ils couvrent le besoin en crédits afférent au recrutement de 2 500 assistants d’éducation dont 500 chargés de la prévention et de la sécurité.
 
-##### Enseignement privé du premier et du second degrés
-
 <!-- tableau id=p088-t429 pages=88 -->
-Enseignement privé du premier et du second degrés
+- **Titre** : Enseignement privé du premier et du second degrés
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2058,10 +2026,8 @@ Motifs des ouvertures : Dans le cadre des mesures du changement pour la rentrée
 <!-- p. 89 -->
 <!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 89 -->
 
-##### Enseignement technique agricole
-
 <!-- tableau id=p089-t136 pages=89 -->
-Enseignement technique agricole
+- **Titre** : Enseignement technique agricole
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2076,20 +2042,16 @@ Motifs des ouvertures : Dans le cadre des mesures du changement pour la rentrée
 <!-- p. 90 -->
 <!-- entete-page: 90 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
-#### Outre-mer
-
 <!-- tableau id=p090-t157 pages=90 -->
-Outre-mer
+- **Titre** : Outre-mer
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
 | Total des ouvertures nettes proposées | 30 000 | 30 000 |
 <!-- /tableau -->
 
-##### Conditions de vie outre-mer
-
 <!-- tableau id=p090-t279 pages=90 -->
-Conditions de vie outre-mer
+- **Titre** : Conditions de vie outre-mer
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2104,20 +2066,16 @@ Motifs des ouvertures : Réimputation de crédits.
 <!-- p. 91 -->
 <!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 91 -->
 
-#### Remboursements et dégrèvements
-
 <!-- tableau id=p091-t157 pages=91 -->
-Remboursements et dégrèvements
+- **Titre** : Remboursements et dégrèvements
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
 | Total des ouvertures nettes proposées | 482 603 000 | 482 603 000 |
 <!-- /tableau -->
 
-##### Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs)
-
 <!-- tableau id=p091-t279 pages=91 -->
-Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs)
+- **Titre** : Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs)
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
@@ -2142,20 +2100,16 @@ Motifs des ouvertures : La présente ouverture de 482,6 M€ en autorisations d�
 <!-- p. 92 -->
 <!-- entete-page: 92 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
-#### Solidarité, insertion et égalité des chances
-
 <!-- tableau id=p092-t157 pages=92 -->
-Solidarité, insertion et égalité des chances
+- **Titre** : Solidarité, insertion et égalité des chances
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
 | Total des ouvertures nettes proposées | 11 200 | 11 200 |
 <!-- /tableau -->
 
-##### Actions en faveur des familles vulnérables
-
 <!-- tableau id=p092-t279 pages=92 -->
-Actions en faveur des familles vulnérables
+- **Titre** : Actions en faveur des familles vulnérables
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2167,10 +2121,8 @@ Actions en faveur des familles vulnérables
 
 Motifs des ouvertures : Réimputation de crédits.
 
-##### Handicap et dépendance
-
 <!-- tableau id=p092-t505 pages=92 -->
-Handicap et dépendance
+- **Titre** : Handicap et dépendance
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2185,20 +2137,16 @@ Motifs des ouvertures : Réimputation de crédits.
 <!-- p. 93 -->
 <!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 93 -->
 
-#### Sport, jeunesse et vie associative
-
 <!-- tableau id=p093-t157 pages=93 -->
-Sport, jeunesse et vie associative
+- **Titre** : Sport, jeunesse et vie associative
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
 | Total des ouvertures nettes proposées | 34 000 | 34 000 |
 <!-- /tableau -->
 
-##### Sport
-
 <!-- tableau id=p093-t279 pages=93 -->
-Sport
+- **Titre** : Sport
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2213,20 +2161,16 @@ Motifs des ouvertures : Réimputation de crédits.
 <!-- p. 94 -->
 <!-- entete-page: 94 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
-#### Ville et logement
-
 <!-- tableau id=p094-t157 pages=94 -->
-Ville et logement
+- **Titre** : Ville et logement
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
 | Total des ouvertures nettes proposées | 7 500 | 7 500 |
 <!-- /tableau -->
 
-##### Prévention de l’exclusion et insertion des personnes vulnérables
-
 <!-- tableau id=p094-t279 pages=94 -->
-Prévention de l’exclusion et insertion des personnes vulnérables
+- **Titre** : Prévention de l’exclusion et insertion des personnes vulnérables
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2248,20 +2192,16 @@ Motifs des ouvertures : Réimpuatation de crédits.
 <!-- p. 97 -->
 <!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 97 -->
 
-#### Agriculture, pêche, alimentation, forêt et affaires rurales
-
 <!-- tableau id=p097-t157 pages=97 -->
-Agriculture, pêche, alimentation, forêt et affaires rurales
+- **Titre** : Agriculture, pêche, alimentation, forêt et affaires rurales
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
 | Total des annulations nettes proposées | 800 000 | 800 000 |
 <!-- /tableau -->
 
-##### Forêt
-
 <!-- tableau id=p097-t290 pages=97 -->
-Forêt
+- **Titre** : Forêt
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2273,10 +2213,8 @@ Forêt
 
 Motifs des annulations : Annulation, hors mise en réserve, au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » proposées dans le présent projet de loi de finances rectificative, dans le cadre des mesures du changement pour la rentrée scolaire 2012.
 
-##### Sécurité et qualité sanitaires de l’alimentation
-
 <!-- tableau id=p097-t532 pages=97 -->
-Sécurité et qualité sanitaires de l’alimentation
+- **Titre** : Sécurité et qualité sanitaires de l’alimentation
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2291,10 +2229,8 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 <!-- p. 98 -->
 <!-- entete-page: 98 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
-##### Conduite et pilotage des politiques de l’agriculture
-
 <!-- tableau id=p098-t136 pages=98 -->
-Conduite et pilotage des politiques de l’agriculture
+- **Titre** : Conduite et pilotage des politiques de l’agriculture
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2309,20 +2245,16 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 <!-- p. 99 -->
 <!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 99 -->
 
-#### Aide publique au développement
-
 <!-- tableau id=p099-t157 pages=99 -->
-Aide publique au développement
+- **Titre** : Aide publique au développement
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
 | Total des annulations nettes proposées | 3 200 000 | 3 200 000 |
 <!-- /tableau -->
 
-##### Solidarité à l’égard des pays en développement
-
 <!-- tableau id=p099-t290 pages=99 -->
-Solidarité à l’égard des pays en développement
+- **Titre** : Solidarité à l’égard des pays en développement
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2334,10 +2266,8 @@ Solidarité à l’égard des pays en développement
 
 Motifs des annulations : Annulation, hors mise en réserve, au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » proposées dans le présent projet de loi de finances rectificative, dans le cadre des mesures du changement pour la rentrée scolaire 2012.
 
-##### Développement solidaire et migrations
-
 <!-- tableau id=p099-t532 pages=99 -->
-Développement solidaire et migrations
+- **Titre** : Développement solidaire et migrations
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2352,20 +2282,16 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 <!-- p. 100 -->
 <!-- entete-page: 100 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
-#### Anciens combattants, mémoire et liens avec la nation
-
 <!-- tableau id=p100-t157 pages=100 -->
-Anciens combattants, mémoire et liens avec la nation
+- **Titre** : Anciens combattants, mémoire et liens avec la nation
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
 | Total des annulations nettes proposées | 1 200 000 | 1 200 000 |
 <!-- /tableau -->
 
-##### Reconnaissance et réparation en faveur du monde combattant
-
 <!-- tableau id=p100-t290 pages=100 -->
-Reconnaissance et réparation en faveur du monde combattant
+- **Titre** : Reconnaissance et réparation en faveur du monde combattant
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2380,20 +2306,16 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 <!-- p. 101 -->
 <!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 101 -->
 
-#### Défense
-
 <!-- tableau id=p101-t157 pages=101 -->
-Défense
+- **Titre** : Défense
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
 | Total des annulations nettes proposées | 29 200 000 | 29 200 000 |
 <!-- /tableau -->
 
-##### Environnement et prospective de la politique de défense
-
 <!-- tableau id=p101-t290 pages=101 -->
-Environnement et prospective de la politique de défense
+- **Titre** : Environnement et prospective de la politique de défense
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2405,10 +2327,8 @@ Environnement et prospective de la politique de défense
 
 Motifs des annulations : Annulation, hors mise en réserve, au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » proposées dans le présent projet de loi de finances rectificative, dans le cadre des mesures du changement pour la rentrée scolaire 2012.
 
-##### Soutien de la politique de la défense
-
 <!-- tableau id=p101-t532 pages=101 -->
-Soutien de la politique de la défense
+- **Titre** : Soutien de la politique de la défense
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2423,10 +2343,8 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 <!-- p. 102 -->
 <!-- entete-page: 102 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
-##### Équipement des forces
-
 <!-- tableau id=p102-t136 pages=102 -->
-Équipement des forces
+- **Titre** : Équipement des forces
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2441,20 +2359,16 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 <!-- p. 103 -->
 <!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 103 -->
 
-#### Direction de l’action du Gouvernement
-
 <!-- tableau id=p103-t157 pages=103 -->
-Direction de l’action du Gouvernement
+- **Titre** : Direction de l’action du Gouvernement
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
 | Total des annulations nettes proposées | 2 047 926 | 47 926 | 2 047 926 | 47 926 |
 <!-- /tableau -->
 
-##### Coordination du travail gouvernemental
-
 <!-- tableau id=p103-t290 pages=103 -->
-Coordination du travail gouvernemental
+- **Titre** : Coordination du travail gouvernemental
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2466,10 +2380,8 @@ Coordination du travail gouvernemental
 
 Motifs des annulations : 1. Annulation de 1 200 000 € au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » proposées dans le présent projet de loi de finances rectificative, dans le cadre des mesures du changement pour la rentrée scolaire 2012. 2. Annulation de 47 926 € en autorisations d’engagement et en crédits de paiement en titre 2 au titre de la baisse de 30 % de la rémunération dévolue au Premier ministre proposée dans le présent projet de loi.
 
-##### Moyens mutualisés des administrations déconcentrées
-
 <!-- tableau id=p103-t564 pages=103 -->
-Moyens mutualisés des administrations déconcentrées
+- **Titre** : Moyens mutualisés des administrations déconcentrées
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2484,20 +2396,16 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 <!-- p. 104 -->
 <!-- entete-page: 104 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
-#### Écologie, développement et aménagement durables
-
 <!-- tableau id=p104-t157 pages=104 -->
-Écologie, développement et aménagement durables
+- **Titre** : Écologie, développement et aménagement durables
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
 | Total des annulations nettes proposées | 10 050 000 | 10 050 000 |
 <!-- /tableau -->
 
-##### Infrastructures et services de transports
-
 <!-- tableau id=p104-t290 pages=104 -->
-Infrastructures et services de transports
+- **Titre** : Infrastructures et services de transports
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2509,10 +2417,8 @@ Infrastructures et services de transports
 
 Motifs des annulations : 1. Annulation de 8 200 000 €, au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » proposées dans le présent projet de loi de finances rectificative, dans le cadre des mesures du changement pour la rentrée scolaire 2012. 2. Réimputation de crédits (annulation de 150 000 €).
 
-##### Sécurité et circulation routières
-
 <!-- tableau id=p104-t554 pages=104 -->
-Sécurité et circulation routières
+- **Titre** : Sécurité et circulation routières
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2527,10 +2433,8 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 <!-- p. 105 -->
 <!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 105 -->
 
-##### Sécurité et affaires maritimes
-
 <!-- tableau id=p105-t136 pages=105 -->
-Sécurité et affaires maritimes
+- **Titre** : Sécurité et affaires maritimes
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2542,10 +2446,8 @@ Sécurité et affaires maritimes
 
 Motifs des annulations : Annulation, hors mise en réserve, au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » proposées dans le présent projet de loi de finances rectificative, dans le cadre des mesures du changement pour la rentrée scolaire 2012.
 
-##### Urbanisme, paysages, eau et biodiversité
-
 <!-- tableau id=p105-t377 pages=105 -->
-Urbanisme, paysages, eau et biodiversité
+- **Titre** : Urbanisme, paysages, eau et biodiversité
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2557,10 +2459,8 @@ Urbanisme, paysages, eau et biodiversité
 
 Motifs des annulations : Annulation, hors mise en réserve, au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » proposées dans le présent projet de loi de finances rectificative, dans le cadre des mesures du changement pour la rentrée scolaire 2012.
 
-##### Prévention des risques
-
 <!-- tableau id=p105-t619 pages=105 -->
-Prévention des risques
+- **Titre** : Prévention des risques
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2575,10 +2475,8 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 <!-- p. 106 -->
 <!-- entete-page: 106 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
-##### Énergie, climat et après-mines
-
 <!-- tableau id=p106-t174 pages=106 -->
-Énergie, climat et après-mines
+- **Titre** : Énergie, climat et après-mines
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2593,20 +2491,16 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 <!-- p. 107 -->
 <!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 107 -->
 
-#### Économie
-
 <!-- tableau id=p107-t157 pages=107 -->
-Économie
+- **Titre** : Économie
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
 | Total des annulations nettes proposées | 900 000 | 900 000 |
 <!-- /tableau -->
 
-##### Développement des entreprises et de l’emploi
-
 <!-- tableau id=p107-t290 pages=107 -->
-Développement des entreprises et de l’emploi
+- **Titre** : Développement des entreprises et de l’emploi
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2621,20 +2515,16 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 <!-- p. 108 -->
 <!-- entete-page: 108 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
-#### Engagements financiers de l’État
-
 <!-- tableau id=p108-t157 pages=108 -->
-Engagements financiers de l’État
+- **Titre** : Engagements financiers de l’État
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
 | Total des annulations nettes proposées | 700 000 000 | 700 000 000 |
 <!-- /tableau -->
 
-##### Charge de la dette et trésorerie de l’État (crédits évaluatifs)
-
 <!-- tableau id=p108-t290 pages=108 -->
-Charge de la dette et trésorerie de l’État (crédits évaluatifs)
+- **Titre** : Charge de la dette et trésorerie de l’État (crédits évaluatifs)
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
@@ -2655,20 +2545,16 @@ La provision pour charge d’indexation des titres indexés sur l’inflation mi
 <!-- p. 109 -->
 <!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 109 -->
 
-#### Gestion des finances publiques et des ressources humaines
-
 <!-- tableau id=p109-t157 pages=109 -->
-Gestion des finances publiques et des ressources humaines
+- **Titre** : Gestion des finances publiques et des ressources humaines
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
 | Total des annulations nettes proposées | 4 800 000 | 4 800 000 |
 <!-- /tableau -->
 
-##### Gestion fiscale et financière de l’État et du secteur public local
-
 <!-- tableau id=p109-t290 pages=109 -->
-Gestion fiscale et financière de l’État et du secteur public local
+- **Titre** : Gestion fiscale et financière de l’État et du secteur public local
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2680,10 +2566,8 @@ Gestion fiscale et financière de l’État et du secteur public local
 
 Motifs des annulations : Annulation, hors mise en réserve, au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » proposées dans le présent projet de loi de finances rectificative, dans le cadre des mesures du changement pour la rentrée scolaire 2012.
 
-##### Stratégie des finances publiques et modernisation de l’État
-
 <!-- tableau id=p109-t532 pages=109 -->
-Stratégie des finances publiques et modernisation de l’État
+- **Titre** : Stratégie des finances publiques et modernisation de l’État
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2698,10 +2582,8 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 <!-- p. 110 -->
 <!-- entete-page: 110 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
-##### Facilitation et sécurisation des échanges
-
 <!-- tableau id=p110-t136 pages=110 -->
-Facilitation et sécurisation des échanges
+- **Titre** : Facilitation et sécurisation des échanges
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2716,20 +2598,16 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 <!-- p. 111 -->
 <!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 111 -->
 
-#### Justice
-
 <!-- tableau id=p111-t157 pages=111 -->
-Justice
+- **Titre** : Justice
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
 | Total des annulations nettes proposées | 5 300 000 | 5 300 000 |
 <!-- /tableau -->
 
-##### Accès au droit et à la justice
-
 <!-- tableau id=p111-t290 pages=111 -->
-Accès au droit et à la justice
+- **Titre** : Accès au droit et à la justice
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2744,20 +2622,16 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 <!-- p. 112 -->
 <!-- entete-page: 112 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
-#### Outre-mer
-
 <!-- tableau id=p112-t157 pages=112 -->
-Outre-mer
+- **Titre** : Outre-mer
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
 | Total des annulations nettes proposées | 1 100 000 | 1 100 000 |
 <!-- /tableau -->
 
-##### Emploi outre-mer
-
 <!-- tableau id=p112-t290 pages=112 -->
-Emploi outre-mer
+- **Titre** : Emploi outre-mer
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2772,20 +2646,16 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 <!-- p. 113 -->
 <!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 113 -->
 
-#### Politique des territoires
-
 <!-- tableau id=p113-t157 pages=113 -->
-Politique des territoires
+- **Titre** : Politique des territoires
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
 | Total des annulations nettes proposées | 900 000 | 900 000 |
 <!-- /tableau -->
 
-##### Impulsion et coordination de la politique d’aménagement du territoire
-
 <!-- tableau id=p113-t290 pages=113 -->
-Impulsion et coordination de la politique d’aménagement du territoire
+- **Titre** : Impulsion et coordination de la politique d’aménagement du territoire
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2797,10 +2667,8 @@ Impulsion et coordination de la politique d’aménagement du territoire
 
 Motifs des annulations : Annulation, hors mise en réserve, au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » proposées dans le présent projet de loi de finances rectificative, dans le cadre des mesures du changement pour la rentrée scolaire 2012.
 
-##### Interventions territoriales de l’État
-
 <!-- tableau id=p113-t532 pages=113 -->
-Interventions territoriales de l’État
+- **Titre** : Interventions territoriales de l’État
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2815,20 +2683,16 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 <!-- p. 114 -->
 <!-- entete-page: 114 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
-#### Pouvoirs publics
-
 <!-- tableau id=p114-t157 pages=114 -->
-Pouvoirs publics
+- **Titre** : Pouvoirs publics
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
 | Total des annulations nettes proposées | 47 926 | 47 926 |
 <!-- /tableau -->
 
-##### Présidence de la République
-
 <!-- tableau id=p114-t290 pages=114 -->
-Présidence de la République
+- **Titre** : Présidence de la République
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
@@ -2843,20 +2707,16 @@ Motifs des annulations : Annulation de 47 926 € de crédits au titre de la bai
 <!-- p. 115 -->
 <!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 115 -->
 
-#### Recherche et enseignement supérieur
-
 <!-- tableau id=p115-t157 pages=115 -->
-Recherche et enseignement supérieur
+- **Titre** : Recherche et enseignement supérieur
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
 | Total des annulations nettes proposées | 24 900 000 | 24 900 000 |
 <!-- /tableau -->
 
-##### Recherches scientifiques et technologiques pluridisciplinaires
-
 <!-- tableau id=p115-t290 pages=115 -->
-Recherches scientifiques et technologiques pluridisciplinaires
+- **Titre** : Recherches scientifiques et technologiques pluridisciplinaires
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2868,10 +2728,8 @@ Recherches scientifiques et technologiques pluridisciplinaires
 
 Motifs des annulations : Annulation, hors mise en réserve, au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » proposées dans le présent projet de loi de finances rectificative, dans le cadre des mesures du changement pour la rentrée scolaire 2012.
 
-##### Recherche spatiale
-
 <!-- tableau id=p115-t531 pages=115 -->
-Recherche spatiale
+- **Titre** : Recherche spatiale
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
@@ -2886,10 +2744,8 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 <!-- p. 116 -->
 <!-- entete-page: 116 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
-##### Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables
-
 <!-- tableau id=p116-t136 pages=116 -->
-Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables
+- **Titre** : Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2901,10 +2757,8 @@ Recherche dans les domaines de l’énergie, du développement et de l’aménag
 
 Motifs des annulations : Annulation, hors mise en réserve, au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » proposées dans le présent projet de loi de finances rectificative, dans le cadre des mesures du changement pour la rentrée scolaire 2012.
 
-##### Recherche et enseignement supérieur en matière économique et industrielle
-
 <!-- tableau id=p116-t377 pages=116 -->
-Recherche et enseignement supérieur en matière économique et industrielle
+- **Titre** : Recherche et enseignement supérieur en matière économique et industrielle
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2916,10 +2770,8 @@ Recherche et enseignement supérieur en matière économique et industrielle
 
 Motifs des annulations : Annulation, hors mise en réserve, au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » proposées dans le présent projet de loi de finances rectificative, dans le cadre des mesures du changement pour la rentrée scolaire 2012.
 
-##### Recherche duale (civile et militaire)
-
 <!-- tableau id=p116-t619 pages=116 -->
-Recherche duale (civile et militaire)
+- **Titre** : Recherche duale (civile et militaire)
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
@@ -2934,10 +2786,8 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 <!-- p. 117 -->
 <!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 117 -->
 
-##### Enseignement supérieur et recherche agricoles
-
 <!-- tableau id=p117-t174 pages=117 -->
-Enseignement supérieur et recherche agricoles
+- **Titre** : Enseignement supérieur et recherche agricoles
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2952,20 +2802,16 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 <!-- p. 118 -->
 <!-- entete-page: 118 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
-#### Relations avec les collectivités territoriales
-
 <!-- tableau id=p118-t157 pages=118 -->
-Relations avec les collectivités territoriales
+- **Titre** : Relations avec les collectivités territoriales
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
 | Total des annulations nettes proposées | 1 284 100 | 1 284 100 |
 <!-- /tableau -->
 
-##### Concours spécifiques et administration
-
 <!-- tableau id=p118-t290 pages=118 -->
-Concours spécifiques et administration
+- **Titre** : Concours spécifiques et administration
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -2980,20 +2826,16 @@ Motifs des annulations : 1. Annulation de 1 200 000 €, hors mise en réserve, 
 <!-- p. 119 -->
 <!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 119 -->
 
-#### Santé
-
 <!-- tableau id=p119-t157 pages=119 -->
-Santé
+- **Titre** : Santé
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
 | Total des annulations nettes proposées | 1 588 000 | 1 588 000 |
 <!-- /tableau -->
 
-##### Prévention, sécurité sanitaire et offre de soins
-
 <!-- tableau id=p119-t290 pages=119 -->
-Prévention, sécurité sanitaire et offre de soins
+- **Titre** : Prévention, sécurité sanitaire et offre de soins
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -3008,20 +2850,16 @@ Motifs des annulations : 1. Annulation de 1 600 000 € de crédits au titre de 
 <!-- p. 120 -->
 <!-- entete-page: 120 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
-#### Solidarité, insertion et égalité des chances
-
 <!-- tableau id=p120-t157 pages=120 -->
-Solidarité, insertion et égalité des chances
+- **Titre** : Solidarité, insertion et égalité des chances
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
 | Total des annulations nettes proposées | 60 488 | 60 488 |
 <!-- /tableau -->
 
-##### Égalité entre les hommes et les femmes
-
 <!-- tableau id=p120-t290 pages=120 -->
-Égalité entre les hommes et les femmes
+- **Titre** : Égalité entre les hommes et les femmes
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -3036,20 +2874,16 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 <!-- p. 121 -->
 <!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 121 -->
 
-#### Sport, jeunesse et vie associative
-
 <!-- tableau id=p121-t157 pages=121 -->
-Sport, jeunesse et vie associative
+- **Titre** : Sport, jeunesse et vie associative
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
 | Total des annulations nettes proposées | 965 000 | 965 000 |
 <!-- /tableau -->
 
-##### Jeunesse et vie associative
-
 <!-- tableau id=p121-t290 pages=121 -->
-Jeunesse et vie associative
+- **Titre** : Jeunesse et vie associative
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -3064,20 +2898,16 @@ Motifs des annulations : 1. Annulation de 1 000 000 € au titre de la participa
 <!-- p. 122 -->
 <!-- entete-page: 122 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
-#### Travail et emploi
-
 <!-- tableau id=p122-t157 pages=122 -->
-Travail et emploi
+- **Titre** : Travail et emploi
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
 | Total des annulations nettes proposées | 200 000 | 200 000 |
 <!-- /tableau -->
 
-##### Amélioration de la qualité de l’emploi et des relations du travail
-
 <!-- tableau id=p122-t290 pages=122 -->
-Amélioration de la qualité de l’emploi et des relations du travail
+- **Titre** : Amélioration de la qualité de l’emploi et des relations du travail
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -3092,20 +2922,16 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 <!-- p. 123 -->
 <!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 123 -->
 
-#### Ville et logement
-
 <!-- tableau id=p123-t157 pages=123 -->
-Ville et logement
+- **Titre** : Ville et logement
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
 | Total des annulations nettes proposées | 1 200 000 | 1 200 000 |
 <!-- /tableau -->
 
-##### Développement et amélioration de l’offre de logement
-
 <!-- tableau id=p123-t290 pages=123 -->
-Développement et amélioration de l’offre de logement
+- **Titre** : Développement et amélioration de l’offre de logement
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -3117,10 +2943,8 @@ Développement et amélioration de l’offre de logement
 
 Motifs des annulations : Annulation, hors mise en réserve, au titre de la participation de ce programme au financement des ouvertures de crédits sur la mission « Enseignement scolaire » proposées dans le présent projet de loi de finances rectificative, dans le cadre des mesures du changement pour la rentrée scolaire 2012.
 
-##### Politique de la ville et Grand Paris
-
 <!-- tableau id=p123-t532 pages=123 -->
-Politique de la ville et Grand Paris
+- **Titre** : Politique de la ville et Grand Paris
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -3142,20 +2966,16 @@ Motifs des annulations : Annulation, hors mise en réserve, au titre de la parti
 <!-- p. 127 -->
 <!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 127 -->
 
-#### Contrôle et exploitation aériens
-
 <!-- tableau id=p127-t157 pages=127 -->
-Contrôle et exploitation aériens
+- **Titre** : Contrôle et exploitation aériens
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
 | Total des ouvertures proposées dont amortissement | 4 000 000 | 5 800 000 |
 <!-- /tableau -->
 
-##### Transports aériens, surveillance et certification
-
 <!-- tableau id=p127-t301 pages=127 -->
-Transports aériens, surveillance et certification
+- **Titre** : Transports aériens, surveillance et certification
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -3167,10 +2987,8 @@ Transports aériens, surveillance et certification
 
 Motifs des ouvertures : Ouverture destinée à financer les besoins indispensables au fonctionnement de la direction de la sécurité de l’aviation civile, afin que celle-ci puisse conduire les inspections programmées ou inopinées nécessaires au maintien de la surveillance des transporteurs aériens et à la sûreté dans les aéroports. Cette ouverture est intégralement gagée par une annulation à due concurrence sur les programmes 612 « Navigation aérienne » et 613 « Soutien aux prestations de l’aviation civile » du budget annexe « Contrôle et exploitation aériens ».
 
-##### Soutien aux prestations de l’aviation civile
-
 <!-- tableau id=p127-t579 pages=127 -->
-Soutien aux prestations de l’aviation civile
+- **Titre** : Soutien aux prestations de l’aviation civile
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -3192,20 +3010,16 @@ Motifs des ouvertures : Ouverture destinée à financer des mesures de sécurisa
 <!-- p. 131 -->
 <!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 131 -->
 
-#### Contrôle et exploitation aériens
-
 <!-- tableau id=p131-t157 pages=131 -->
-Contrôle et exploitation aériens
+- **Titre** : Contrôle et exploitation aériens
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
 | Total des annulations proposées dont amortissement | 4 000 000 | 5 800 000 |
 <!-- /tableau -->
 
-##### Soutien aux prestations de l’aviation civile
-
 <!-- tableau id=p131-t301 pages=131 -->
-Soutien aux prestations de l’aviation civile
+- **Titre** : Soutien aux prestations de l’aviation civile
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -3217,10 +3031,8 @@ Soutien aux prestations de l’aviation civile
 
 Motifs des annulations : L’annulation de 4 M€ de crédits en AE permet de gager l’ouverture de crédits proposée sur le programme 614 «  Transports aériens, surveillance et certification » du budget annexe « Contrôle et exploitation aériens » afin de financer les besoins supplémentaires identifiés pour le fonctionnement de la direction de la sécurité de l’aviation civile.
 
-##### Navigation aérienne
-
 <!-- tableau id=p131-t551 pages=131 -->
-Navigation aérienne
+- **Titre** : Navigation aérienne
 
 |  | Autorisations d’engagement | dont AE titre 2 | Crédits de paiement | dont CP titre 2 |
 | --- | --- | --- | --- | --- |
@@ -3242,10 +3054,8 @@ Motifs des annulations : L’annulation de 5,8 M€ en CP permet de gager les ou
 <!-- p. 135 -->
 <!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 135 -->
 
-#### Participation de la France au désendettement de la Grèce
-
 <!-- tableau id=p135-t157 pages=135 -->
-Participation de la France au désendettement de la Grèce
+- **Titre** : Participation de la France au désendettement de la Grèce
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
@@ -3286,7 +3096,7 @@ Ces versements équivalent à la contribution volontaire spécifique de la Banqu
 ###### 3° Répartition par action des crédits proposés
 
 <!-- tableau id=p136-t200 pages=136 -->
-Le programme comprend une seule action :
+- **Titre** : Le programme comprend une seule action :
 
 | Numéro de l’action | Intitulé de l’action | Montant des autorisations d’engagement (en euros) | Montant des crédits de paiement (en euros) |
 | --- | --- | --- | --- |
@@ -3302,7 +3112,7 @@ Aucun opérateur n’intervient sur ce programme.
 En vertu de la convention du 3 mai 2012, la Banque de France versera à l’État l’intégralité du montant décidé par l’Eurogroupe, soit 754,3 M€ dont une première tranche de 198,7 M€ en 2012 et l’intégralité du solde en 2013.
 
 <!-- tableau id=p136-t397 pages=136 -->
-En dépenses, les décaissements du programme au profit de la Grèce s’étaleront jusqu’en 2020, conformément au calendrier ci-dessous arrêté dans le cadre de l’Eurogroupe :
+- **Titre** : En dépenses, les décaissements du programme au profit de la Grèce s’étaleront jusqu’en 2020, conformément au calendrier ci-dessous arrêté dans le cadre de l’Eurogroupe :
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3310,7 +3120,7 @@ En dépenses, les décaissements du programme au profit de la Grèce s’étaler
 <!-- /tableau -->
 
 <!-- tableau id=p136-t585 pages=136 -->
-Rétrocessions de trop-perçus à la Banque de France (nouveau) Responsable de programme : NOM : Ramon FERNANDEZ Fonction : Directeur général du Trésor
+- **Titre** : Rétrocessions de trop-perçus à la Banque de France (nouveau) Responsable de programme : NOM : Ramon FERNANDEZ Fonction : Directeur général du Trésor
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
@@ -3331,7 +3141,7 @@ Ce programme vise, le cas échéant, à permettre le reversement à la Banque de
 ###### 3° Répartition par action des crédits proposés
 
 <!-- tableau id=p137-t216 pages=137 -->
-Ce programme comporte une seule action
+- **Titre** : Ce programme comporte une seule action
 
 | Numéro de l’action | Intitulé de l’action | Montant des autorisations d’engagement (en euros) | Montant des crédits de paiement (en euros) |
 | --- | --- | --- | --- |
@@ -3356,20 +3166,16 @@ Le compte d’affectation spéciale est ouvert du 1er septembre 2012 et jusqu’
 <!-- p. 141 -->
 <!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 141 -->
 
-#### Participations financières de l’État
-
 <!-- tableau id=p141-t157 pages=141 -->
-Participations financières de l’État
+- **Titre** : Participations financières de l’État
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
 | Total des annulations nettes proposées | 4 000 000 000 | 4 000 000 000 |
 <!-- /tableau -->
 
-##### Désendettement de l’État et d’établissements publics de l’État
-
 <!-- tableau id=p141-t290 pages=141 -->
-Désendettement de l’État et d’établissements publics de l’État
+- **Titre** : Désendettement de l’État et d’établissements publics de l’État
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
@@ -3384,20 +3190,16 @@ Motifs des annulations : Aucune cession de participation destinée au désendett
 <!-- p. 142 -->
 <!-- entete-page: 142 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
-#### Prêts à des États étrangers
-
 <!-- tableau id=p142-t157 pages=142 -->
-Prêts à des États étrangers
+- **Titre** : Prêts à des États étrangers
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
 | Total des annulations nettes proposées | 461 000 000 | 4 338 000 000 |
 <!-- /tableau -->
 
-##### Prêts aux États membres de l’Union européenne dont la monnaie est l’euro
-
 <!-- tableau id=p142-t290 pages=142 -->
-Prêts aux États membres de l’Union européenne dont la monnaie est l’euro
+- **Titre** : Prêts aux États membres de l’Union européenne dont la monnaie est l’euro
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
@@ -3412,20 +3214,16 @@ Motifs des annulations : La reprise par le Fonds européen de stabilité financi
 <!-- p. 143 -->
 <!-- entete-page: PLFR 2012 MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES Projet de loi de finances rectificative 143 -->
 
-#### Avances aux organismes de sécurité sociale
-
 <!-- tableau id=p143-t157 pages=143 -->
-Avances aux organismes de sécurité sociale
+- **Titre** : Avances aux organismes de sécurité sociale
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
 | Total des annulations nettes proposées | 3 378 150 000 | 3 378 150 000 |
 <!-- /tableau -->
 
-##### Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA prévue au 9° de l’article L. 241-6 du code de la sécurité sociale
-
 <!-- tableau id=p143-t301 pages=143 -->
-Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA prévue au 9° de l’article L. 241-6 du code de la sécurité sociale
+- **Titre** : Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA prévue au 9° de l’article L. 241-6 du code de la sécurité sociale
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
@@ -3437,10 +3235,8 @@ Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la
 
 Motifs des annulations : L’abrogation de la TVA dite sociale rend inutile sur l’année 2012 ce programme du compte de concours financiers « Avances aux organismes de sécurité sociale » dont les recettes et dépenses, équilibrées, sont annulées.
 
-##### Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA prévue au 3° de l’article L. 241-2 du code de la sécurité sociale
-
 <!-- tableau id=p143-t551 pages=143 -->
-Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA prévue au 3° de l’article L. 241-2 du code de la sécurité sociale
+- **Titre** : Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA prévue au 3° de l’article L. 241-2 du code de la sécurité sociale
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
@@ -3455,10 +3251,8 @@ Motifs des annulations : L’abrogation de la TVA dite sociale rend inutile sur 
 <!-- p. 144 -->
 <!-- entete-page: 144 Projet de loi de finances rectificative MODIFICATIONS EN GESTION ET MOTIF DES MODIFICATIONS PROPOSEES PLFR 2012 -->
 
-##### Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale par l’article 53 de la loi de finances pour 2008
-
 <!-- tableau id=p144-t147 pages=144 -->
-Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale par l’article 53 de la loi de finances pour 2008
+- **Titre** : Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA affectée aux organismes de sécurité sociale par l’article 53 de la loi de finances pour 2008
 
 |  | Autorisations dont d’engagement AE titre 2 | Crédits de dont paiement CP titre 2 |
 | --- | --- | --- |
@@ -3719,7 +3513,7 @@ Le gain lié au maintien de la hausse des prélèvements sociaux sur le capital 
 ###### Disposition fiscale :
 
 <!-- tableau id=p153-t335 pages=153 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2012 | 2013 | 2014 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -3928,7 +3722,7 @@ La suppression des avantages sociaux de la rémunération versée au titre des h
 L’exonération de cotisations salariales et patronales était compensée à la sécurité sociale par le biais d’impôts et de taxes (dit « panier TEPA ») affectés à la sécurité sociale par l’article 53 de la LFI pour 2008. Les modalités de compensation à partir de 2013 du dispositif restant sur les cotisations patronales, en remplacement de celles prévues par l’article précité qu’il est proposé d’abroger, seront déterminées par la LFI pour 2013.
 
 <!-- tableau id=p160-t531 pages=160 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -3986,7 +3780,7 @@ En année pleine (à partir de 2013), le gain engendré (3 Md€) correspond au 
 ###### Impact en recettes :
 
 <!-- tableau id=p161-t523 pages=161 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2012 | 2013 | 2014 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -4150,7 +3944,7 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 <!-- /tableau -->
 
 <!-- tableau id=p165-t290 pages=165 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -4197,7 +3991,7 @@ La réforme proposée n’a pas d’incidence environnementale.
 Disposition fiscale :
 
 <!-- tableau id=p166-t172 pages=166 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2011 | 2012 | 2013 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -4411,7 +4205,7 @@ La mesure s’appliquera :
 - pour la suppression de l’indexation annuelle des tarifs, abattements et limites, à compter du 1er janvier 2013.
 
 <!-- tableau id=p171-t220 pages=171 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -4423,7 +4217,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p171-t304 pages=171 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -4488,7 +4282,7 @@ La mesure n’a pas d’incidences environnementales.
 Disposition fiscale :
 
 <!-- tableau id=p172-t417 pages=172 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2012 | 2013 | 2014 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -4633,10 +4427,8 @@ Cet article vise notamment à mettre la législation française en conformité a
 | › Mayotte | 20 NON |
 <!-- /tableau -->
 
-###### Application éventuelle dans les collectivités d’outre-mer :
-
 <!-- tableau id=p177-t455 pages=177 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -4685,7 +4477,7 @@ La réforme proposée n’a pas d’incidence environnementale.
 ###### Disposition fiscale :
 
 <!-- tableau id=p178-t563 pages=178 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2012 | 2013 | 2014 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -4818,7 +4610,7 @@ Le présent article de modification de la TTF s’inscrit dans la dynamique euro
 <!-- /tableau -->
 
 <!-- tableau id=p182-t248 pages=182 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -4867,7 +4659,7 @@ Néant.
 ###### Disposition fiscale :
 
 <!-- tableau id=p183-t158 pages=183 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2012 | 2013 | 2014 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -4878,7 +4670,7 @@ Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée e
 ##### 4.3 Description synthétique de la méthode d’évaluation utilisée
 
 <!-- tableau id=p183-t316 pages=183 -->
-L’assiette taxable est estimée à 1 300 Md€, en dépit de difficultés à chiffrer le volume exact des transactions exonérées. Elle se répartit comme suit :
+- **Titre** : L’assiette taxable est estimée à 1 300 Md€, en dépit de difficultés à chiffrer le volume exact des transactions exonérées. Elle se répartit comme suit :
 
 | (Md€) | Source | Marchés réglementés | Plates-formes alternatives | Gré à gré | Exonérations | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4990,7 +4782,7 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 <!-- /tableau -->
 
 <!-- tableau id=p186-t578 pages=186 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -5037,7 +4829,7 @@ La mesure proposée n’a pas d’incidence environnementale.
 Disposition fiscale :
 
 <!-- tableau id=p187-t348 pages=187 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2012 | 2013 | 2014 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -5142,7 +4934,7 @@ La mesure est conforme aux dispositions de la directive 2008/118/CE du Conseil d
 Seuls les produits pétroliers stockés dans des installations situées en France métropolitaine seront soumis à cette contribution exceptionnelle. En effet, l’ultra-périphéricité des territoires d’outre-mer génère un surcoût lié au raffinage et au stockage des produits pétroliers, estimé entre 15 et 17 c€ par litre de supercarburant et entre 7 et 9 c€ par litre de gazole (rapport de la mission Bolliet du 20 mars 2009). Par ailleurs les départements d’Outre-mer connaissent un régime différent concernant la fixation des prix des produits pétroliers qui place ces zones géographiques dans une situation spécifique qui justifie que la contribution ne s’applique pas dans ces départements.
 
 <!-- tableau id=p189-t686 pages=189 -->
-Application à l’outre-mer
+- **Titre** : Application à l’outre-mer
 
 | Adaptation dans les départements et régions d’outre-mer : › Guadeloupe › Guyane › Martinique › Réunion | Adaptation dans les départements et régions d’outre-mer : › NON |  |
 | --- | --- | --- |
@@ -5195,7 +4987,7 @@ A partir des volumes connus le dernier jour de chacun des trois derniers mois de
 ##### 4.2.1 Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
 <!-- tableau id=p190-t552 pages=190 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2012 | 2013 | 2014 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -5310,7 +5102,7 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 <!-- /tableau -->
 
 <!-- tableau id=p194-t495 pages=194 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -5355,7 +5147,7 @@ Néant.
 Disposition fiscale :
 
 <!-- tableau id=p195-t234 pages=195 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2012 | 2013 | 2014 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -5500,7 +5292,7 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 <!-- /tableau -->
 
 <!-- tableau id=p199-t254 pages=199 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -5552,7 +5344,7 @@ La mesure ayant pour objectif de mettre un terme à une provision purement fisca
 Disposition fiscale :
 
 <!-- tableau id=p200-t142 pages=200 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2012 | 2013 | 2014 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -5661,7 +5453,7 @@ La modification proposée vise les entités situées hors Union Européenne et n
 <!-- /tableau -->
 
 <!-- tableau id=p202-t543 pages=202 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -5706,7 +5498,7 @@ Néant.
 ###### Disposition fiscale :
 
 <!-- tableau id=p203-t234 pages=203 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- |
@@ -5869,7 +5661,7 @@ Code général des impôts, articles 209, 221 et 223 I. 3.3  Articulation avec l
 <!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 209 -->
 
 <!-- tableau id=p209-t139 pages=209 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -6036,7 +5828,7 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 <!-- /tableau -->
 
 <!-- tableau id=p212-t536 pages=212 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -6081,7 +5873,7 @@ La mesure proposée engendre un gain, dont l’impact n’est pas chiffrable ave
 ###### Disposition fiscale :
 
 <!-- tableau id=p213-t278 pages=213 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2012 | 2013 | 2014 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -6217,7 +6009,7 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 <!-- /tableau -->
 
 <!-- tableau id=p216-t452 pages=216 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -6360,10 +6152,8 @@ Néant.
 <!-- p. 220 -->
 <!-- entete-page: 220 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
-##### 3.3 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
-
 <!-- tableau id=p220-t149 pages=220 -->
-3.3  Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
+- **Titre** : 3.3  Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 | Application à l’outre-mer | Application à l’outre-mer |
 | --- | --- |
@@ -6559,7 +6349,7 @@ Cette disposition n’a aucune incidence environnementale.
 ###### Disposition en recettes :
 
 <!-- tableau id=p225-t272 pages=225 -->
-Augmentation nette (+) ou diminution nette (-) des recettes  exprimée en millions d’euros
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes  exprimée en millions d’euros
 
 |  | 2012 | 2013 | 2014 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -6731,7 +6521,7 @@ La Banque de France versera à l’État l’intégralité du montant décidé p
 L’impact de ce nouveau CAS sur le déficit budgétaire annuel de l’État sera neutre en 2012, positif en 2013 pour environ 400 M€, puis négatif sur la période 2014-2020 pour ce même montant cumulé.
 
 <!-- tableau id=p230-t183 pages=230 -->
-La chronique des décaissements prévisionnels  est la suivante :
+- **Titre** : La chronique des décaissements prévisionnels  est la suivante :
 
 | En M€ | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6845,7 +6635,7 @@ La mesure envisagée nécessite des adaptations de l’entrée en vigueur, d’u
 b) Modalité d’application sur le territoire :
 
 <!-- tableau id=p232-t663 pages=232 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -6862,7 +6652,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- entete-page: PLFR 2012 ÉVALUATIONS PRÉALABLES Projet de loi de finances rectificative 233 -->
 
 <!-- tableau id=p233-t153 pages=233 -->
-En vertu des dispositions de l’article 297 I.1.2° le taux réduit de la TVA est de 2,10 % dans les départements de Corse. Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : En vertu des dispositions de l’article 297 I.1.2° le taux réduit de la TVA est de 2,10 % dans les départements de Corse. Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -6902,7 +6692,7 @@ La disposition proposée n’a pas d’incidence directe sur l’environnement.
 Disposition fiscale :
 
 <!-- tableau id=p233-t496 pages=233 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2012 | 2013 | 2014 | diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -7048,7 +6838,7 @@ Dès lors que l’imposition des revenus concernés est  attribuée à la France
 Les dispositions ne nécessitent pas de dispositions transitoires spécifiques.
 
 <!-- tableau id=p238-t261 pages=238 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -7060,7 +6850,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p238-t352 pages=238 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -7107,7 +6897,7 @@ Pour 2012, la mesure n’aura d’effet que sur la composante assise sur les plu
 Disposition fiscale :
 
 <!-- tableau id=p239-t254 pages=239 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2012 | 2013 | 2014 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -7292,7 +7082,7 @@ L’augmentation de la contribution salariale s’appliquera aux stocks options 
 ###### Disposition fiscale :
 
 <!-- tableau id=p243-t517 pages=243 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2012 | 2013 | 2014 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -7438,10 +7228,8 @@ Il est souhaitable d’assurer autant que possible la neutralité des prélèvem
 
 Entre 1999 et 2007, les sommes versées au titre de l’épargne salariale ont été multipliées par plus de deux alors que la masse salariale augmentait de moins de 40 %. Ce différentiel s’est maintenu au cours des dernières années.
 
-###### Assiette du forfait social (en Md€)
-
 <!-- tableau id=p247-t294 pages=247 -->
-Assiette du forfait social (en Md€)
+- **Titre** : Assiette du forfait social (en Md€)
 
 |  | 2009 | 2010 | 2011 | 2012 (prévision) | 2013 (prévision) | 2009-2013 En % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7457,7 +7245,7 @@ Assiette du forfait social (en Md€)
 <!-- /tableau -->
 
 <!-- tableau id=p247-t459 pages=247 -->
-Il en résulte une progression régulière du rendement du forfait social illustrée par le tableau ci-dessous.
+- **Titre** : Il en résulte une progression régulière du rendement du forfait social illustrée par le tableau ci-dessous.
 
 | Assiette du forfait social | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- |
@@ -7493,7 +7281,7 @@ De ce fait, les petites et moyennes entreprises sont peu soumises au forfait soc
 L’assiette des éléments soumis au forfait social augmente avec la taille de l’entreprise : ils représentent 0,7 % de l’assiette des cotisations sociales dans les entreprises de moins de 10 salariés et 5,5 % dans les entreprises de plus de 2 000 salariés. On observe à cet égard un effet de seuil à partir de 50 salariés, l’assiette du forfait étant élargie à partir de ce seuil aux sommes issues de la participation obligatoire.
 
 <!-- tableau id=p248-t240 pages=248 -->
-Importance du forfait social (assiette forfait / assiette des cotisations sociales) selon la taille de l'entreprise
+- **Titre** : Importance du forfait social (assiette forfait / assiette des cotisations sociales) selon la taille de l'entreprise
 
 |  | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- |
@@ -7506,9 +7294,9 @@ Importance du forfait social (assiette forfait / assiette des cotisations social
 | › 250 à 499 | 4,5% | 4,3 % | 4,6 % |
 | › 500 à 1 999 | 5,1 % | 4,9 % | 5,6 % |
 | › 2 000 et plus | 5,5 % | 5,5 % | 6,1 % |
-<!-- /tableau -->
 
-Source : Acoss 2012.
+- **Source** : Acoss 2012.
+<!-- /tableau -->
 
 De ce fait, les dispositifs d’épargne salariale et de protection sociale complémentaire sont particulièrement développés dans les secteurs où les grandes entreprises sont nombreuses : secteur de l’énergie, de la fabrication d’équipements électriques, électroniques et informatiques, de l’eau, de la gestion des déchets et de la dépollution, pour ne citer que ces exemples. L’assiette du forfait social représentait ainsi 9,7 % de l’assiette salariale dans l’industrie chimique et pharmaceutique et 8,7 % dans le secteur financier, contre seulement 1,9 % dans le secteur des transports, 0,9 % dans la restauration et l’hébergement, et 0,5 % dans l’intérim.
 
@@ -7609,7 +7397,7 @@ En supposant que l'assiette du forfait social augmente annuellement au même ryt
 ###### Disposition fiscale :
 
 <!-- tableau id=p250-t420 pages=250 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2012 | 2013 | 2014 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -7730,7 +7518,7 @@ Il n’est pas nécessaire de faire évoluer dans la loi le plafond applicable a
 Le passage de 50 % à 5 % est expliqué dans le tableau suivant :
 
 <!-- tableau id=p253-t602 pages=253 -->
-En €
+- **Titre** : En €
 
 | Rémunération avant réforme › PR / PM | Rémunération avant réforme › PR / PM | Rémunération avec diminution de 30% › PR / PM | Rémunération avec diminution de 30% › PR / PM |
 | --- | --- | --- | --- |
@@ -7812,7 +7600,7 @@ Cette disposition n’a pas d’incidences environnementales.
 ###### Incidence budgétaire ou financière de la disposition prévue :
 
 <!-- tableau id=p255-t299 pages=255 -->
-Coûts nets ou économies nettes (-) exprimés en millions d’euros
+- **Titre** : Coûts nets ou économies nettes (-) exprimés en millions d’euros
 
 |  | 2012 | 2013 | 2014 | Coût pérenne ou économie pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -7989,7 +7777,7 @@ La mesure relève de la seule compétence des États membres et est compatible a
 <!-- entete-page: 260 Projet de loi de finances rectificative ÉVALUATIONS PRÉALABLES PLFR 2012 -->
 
 <!-- tableau id=p260-t127 pages=260 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -8029,7 +7817,7 @@ La mesure n’a pas d’incidence environnementale.
 ###### Incidence budgétaire ou financière de la disposition prévue :
 
 <!-- tableau id=p260-t550 pages=260 -->
-Coûts nets ou économies nettes (-) exprimés en millions d’euros
+- **Titre** : Coûts nets ou économies nettes (-) exprimés en millions d’euros
 
 |  | 2012 | 2013 | 2014 | Coût pérenne ou économie pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -8213,7 +8001,7 @@ La mesure n’a pas d’incidence environnementale.
 ##### 4.2.1 Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
 <!-- tableau id=p265-t396 pages=265 -->
-Coûts nets ou économies nettes (-) exprimés en millions d’euros
+- **Titre** : Coûts nets ou économies nettes (-) exprimés en millions d’euros
 
 |  | 2012 | 2013 | 2014 | Coût pérenne ou économie pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -8287,10 +8075,8 @@ Tel est l’objet du présent document qui récapitule les textes règlementaire
 <!-- p. 269 -->
 <!-- entete-page: PLFR 2012 INFORMATIONS ANNEXES Projet de loi de finances rectificative 269 -->
 
-#### Décrets pris en application de l’article 12 de la loi n°2001-692 du 1er août 2001 Transferts de crédits
-
 <!-- tableau id=p269-t158 pages=269 -->
-Décrets pris en application de l’article 12 de la loi n°2001-692 du 1er août 2001 Transferts de crédits
+- **Titre** : Décrets pris en application de l’article 12 de la loi n°2001-692 du 1er août 2001 Transferts de crédits
 
 |  |  |  | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8322,10 +8108,8 @@ Décrets pris en application de l’article 12 de la loi n°2001-692 du 1er aoû
 <!-- p. 270 -->
 <!-- entete-page: 270 Projet de loi de finances rectificative INFORMATIONS ANNEXES PLFR 2012 -->
 
-#### Décrets pris en application de l’article 12 de la loi n°2001-692 du 1er août 2001 Virements de crédits
-
 <!-- tableau id=p270-t160 pages=270 -->
-Décrets pris en application de l’article 12 de la loi n°2001-692 du 1er août 2001 Virements de crédits
+- **Titre** : Décrets pris en application de l’article 12 de la loi n°2001-692 du 1er août 2001 Virements de crédits
 
 | Date de publication du | Mission / Programme | Annulation / › Ouverture | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Hors titre 2 | Crédits de paiement › Titre 2 | Crédits de paiement › Hors titre 2 |
 | --- | --- | --- | --- | --- | --- | --- |

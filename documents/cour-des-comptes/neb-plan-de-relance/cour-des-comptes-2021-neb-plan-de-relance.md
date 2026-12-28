@@ -536,10 +536,8 @@ Le programme finance « la transition de l’économie », notion particulièrem
 
 L’insuffisante spécialisation des crédits est illustrée par les neuf actions, détaillées dans les 45 briques du programme budgétaire. De fait, les mesures imputées sur le programme 362 pourraient relever d’une quinzaine de programmes budgétaires différents.
 
-###### Tableau n° 1 : Autres programmes possibles de rattachement aux mesures du programme 362
-
 <!-- tableau id=p036-t347 pages=36 -->
-Tableau n° 1 : Autres programmes possibles de rattachement aux mesures du programme 362
+- **Titre** : Tableau n° 1 : Autres programmes possibles de rattachement aux mesures du programme 362
 
 | Actions du programme 362 | Principaux programmes possibles de rattachement |
 | --- | --- |
@@ -550,9 +548,9 @@ Tableau n° 1 : Autres programmes possibles de rattachement aux mesures du progr
 | › Infrastructures de transport et mobilités vertes | Programme 203 - Infrastructures et services de transports Programme 793 - Électrification rurale |
 | › Énergies et technologies vertes | Programme 134 - Développement des entreprises et régulations Programme 174 - Énergie, climat et après-mines Programme 190 - Recherche dans les domaines de l'énergie, du développement et de la mobilité |
 | › Dotations régionales d'investissement | Programme 119 - Concours finaciers aux collectivités territoriales et leurs groupements |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 37 -->
 <!-- entete-page: MISSION PLAN DE RELANCE 37 -->
@@ -574,10 +572,8 @@ La forte consommation des engagements s’explique (i) par des mouvements budgé
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
-###### Tableau n° 2 : Crédits disponibles et consommés en 2021
-
 <!-- tableau id=p038-t188 pages=38 -->
-Tableau n° 2 : Crédits disponibles et consommés en 2021
+- **Titre** : Tableau n° 2 : Crédits disponibles et consommés en 2021
 
 | En € LFI LFR du 19 juillet 2021 LFR du 1er décembre 2021 | Programme 362 AE CP 18 316 000 000 6 563 975 000 -474 000 000 260 000 000 524 000 000 0 | Programme 362 AE CP 18 316 000 000 6 563 975 000 -474 000 000 260 000 000 524 000 000 0 |
 | --- | --- | --- |
@@ -589,9 +585,9 @@ Tableau n° 2 : Crédits disponibles et consommés en 2021
 | Crédits disponibles | 17 280 248 930 | 6 670 108 973 |
 | Crédits consommés | 13 776 083 197 | 3 809 630 964 |
 | Taux de consommation /LFI | 75% | 58% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Le programme a été abondé par un report en 2021 de 157 M€ d’autorisation d’engagement et de 166 M€ de crédits de paiement au titre :
 
@@ -724,10 +720,8 @@ L’articulation concrète entre les crédits communs et ceux du plan de relance
 <!-- p. 45 -->
 <!-- entete-page: MISSION PLAN DE RELANCE 45 -->
 
-###### Tableau n° 3 : Consommation des crédits « Ma Prime Rénov’ » sur le programme 36224
-
 <!-- tableau id=p045-t198 pages=45 -->
-Tableau n° 3 : Consommation des crédits « Ma Prime Rénov’ » sur le programme 36224
+- **Titre** : Tableau n° 3 : Consommation des crédits « Ma Prime Rénov’ » sur le programme 36224
 
 |  | Crédits disponibles AE | CP | Crédits exécutés AE | CP |
 | --- | --- | --- | --- | --- |
@@ -735,9 +729,9 @@ Tableau n° 3 : Consommation des crédits « Ma Prime Rénov’ » sur le progra
 |  | Crédits disponibles |  | Crédits exécutés |  |
 |  | AE | CP | AE | CP |
 | Programme 362 | 2 000 | 1 115 | 1 536 | 589 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après l’ANAH
+- **Source** : Cour des comptes, d’après l’ANAH
+<!-- /tableau -->
 
 Sur le programme 362, alors que les engagements étaient ouverts pour deux ans, le dispositif a été fortement mobilisée puisque 98 % des crédits ont été engagés. Les décaissements ont été moins dynamiques, avec une sous-consommation de 24 % alors même que la loi de finances du 19 juillet 2021 a abondé la mesure de 200 M€ supplémentaires. Cette sous-consommation s’expliquerait par le délai de traitement des dossiers (735 471 dossiers validés mais seulement 365 734 primes versées) et par des objectifs trop ambitieux. Ainsi, l’objectif initial de 80 000 logements sortis du statut de « passoire thermique » en 2021 a été ramené à 2 500 logements en fin d’année.
 
@@ -756,10 +750,8 @@ En 2021, seuls 712 M€ en AE et en CP ont été consommés sur le programme 362
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
 
-###### Tableau n° 4 : Consommation des crédits de soutien à la demande en « véhicules propres »
-
 <!-- tableau id=p046-t204 pages=46 -->
-Tableau n° 4 : Consommation des crédits de soutien à la demande en « véhicules propres »
+- **Titre** : Tableau n° 4 : Consommation des crédits de soutien à la demande en « véhicules propres »
 
 |  | Crédits disponibles | Crédits exécutés | Crédits exécutés |
 | --- | --- | --- | --- |
@@ -791,10 +783,8 @@ Alors que les crédits du programme doivent être présentés selon la spéciali
 
 La diversité des mesures imputées dans le programme 362 ainsi que les évolutions des modalités de gestion ont complexifié le suivi des crédits par nature de dépense.
 
-###### Tableau n° 5 : Consommation des crédits par titre (en M€)
-
 <!-- tableau id=p047-t463 pages=47 -->
-Tableau n° 5 : Consommation des crédits par titre (en M€)
+- **Titre** : Tableau n° 5 : Consommation des crédits par titre (en M€)
 
 |  | LFI › AE | LFI › CP | Crédits exécutés › AE | Crédits exécutés › CP |
 | --- | --- | --- | --- | --- |
@@ -802,9 +792,9 @@ Tableau n° 5 : Consommation des crédits par titre (en M€)
 | Dépenses d'investissement | 3 965 | 1 728 | 1 087 | 159 |
 | Dépenses d'intervention | 14 325 | 4 825 | 11 062 | 3 202 |
 | Dépenses d'opérations financières | - |  | 1 402 | 359 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après MEFR
+- **Source** : Cour des comptes, d’après MEFR
+<!-- /tableau -->
 
 Les dépenses de fonctionnement étaient initialement limitées aux actions de communication pour la transition agricole et la rénovation énergétique, à hauteur de 26 M€ en AE et 11 M€ en CP. Du fait d’évolutions dans les modalités de gestion, les engagements se sont élevés à 225 M€ et à 89 M€ en CP26.
 
@@ -989,19 +979,17 @@ De même, les dispositifs modernisation de presse et aide aux pigistes de de la 
 
 Mais le financement des frais de gestion sur le programme 363 reste rare. Par exemple, il n’y a pas de coûts de gestion financés sur le programme 363 – Compétitivité pour la mise en œuvre du dispositif de mise à niveau numérique du secteur sportif par l’agence nationale du sport. Les coûts de gestion engendrés par ce dispositif sont pris en charge dans les frais de structures de l’opérateur, dans le cadre de sa subvention pour charge de service public. De même, pour le ministère de la culture, les opérateurs (Centre national du cinéma et de l’image animée, Centre national du livre, Centre national de la musique - CNM) en charge de déployer le soutien aux industries culturelles n'ont pas bénéficié de crédits de fonctionnement depuis le programme 363. Seul le CNM bénéficiait d'une enveloppe du plan de relance non exclusivement consacrée à des interventions à hauteur de 5 M€ en 2021 mais ces crédits ont toutefois été redéployés pour des interventions en faveur des artistes auteurs. Pour les opérateurs tels que l’Anssi, l’Inserm, l’agence nationale de la recherche, le CEA et le CNES, les éventuels coûts de gestion engendrés par les dispositifs ont été pris en charge sur leur budget de fonctionnement propre.
 
-###### Tableau n° 6 : Frais de gestion des opérateurs du MEFR pour déployer les dispositifs du programme 363
-
 <!-- tableau id=p060-t456 pages=60 -->
-Tableau n° 6 :  Frais de gestion des opérateurs du MEFR pour déployer les dispositifs du programme 363
+- **Titre** : Tableau n° 6 :  Frais de gestion des opérateurs du MEFR pour déployer les dispositifs du programme 363
 
 | Opérateurs | Mesures concernées | AE 2021 | CP 2021 |
 | --- | --- | --- | --- |
 | ASP | Industrie du futur, numérisation, digitalisation des commerces | 10 285 439€ | 6 992 223€ |
 | › BPI Participations | FranceNum à destination des TPE-PME | 723 170€ | 183 110€ |
 | ›› BPI Financement | Soutien aux projets industriels (territoires et secteurs critiques) | 18 252 220€ | 16 939 911€ |
-<!-- /tableau -->
 
-Source : Cour de comptes, d’après les données de la direction du budget
+- **Source** : Cour de comptes, d’après les données de la direction du budget
+<!-- /tableau -->
 
 Les frais de gestion peuvent être couverts par des commissions sur les intérêts des produits, sans financement budgétaire direct du programme. C’est le cas pour les prêts et garanties accordés par l’Institut pour le financement du cinéma et des industries culturelles (Ifcic).
 
@@ -1077,10 +1065,8 @@ ponts à vérifier, décide de mettre en œuvre un programme national permettant
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
 
-###### Tableau n° 7 : Répartition des crédits ouverts en LFI 2021, par action (en M€)
-
 <!-- tableau id=p066-t200 pages=66 -->
-Tableau n° 7 :  Répartition des crédits ouverts en LFI 2021, par action (en M€)
+- **Titre** : Tableau n° 7 :  Répartition des crédits ouverts en LFI 2021, par action (en M€)
 
 |  | LFI | % des crédits LFI |
 | --- | --- | --- |
@@ -1093,9 +1079,9 @@ Tableau n° 7 :  Répartition des crédits ouverts en LFI 2021, par action (en M
 | Action 07-Cohésion territoriale | 369 | 3,2 |
 | Action 08-Soutien aux personnes précaires | 86,5 | 0,8 |
 | Programme 364 | 11 366,3 | 100 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les documents budgétaires
+- **Source** : Cour des comptes, d’après les documents budgétaires
+<!-- /tableau -->
 
 ##### 3 - Une part importante de dépenses de guichet
 
@@ -1125,10 +1111,8 @@ Selon la direction du budget, le choix entre délégation de gestion directe et 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
 
-###### Tableau n° 8 : Schéma de gestion du programme en 2021
-
 <!-- tableau id=p068-t188 pages=68 -->
-Tableau n° 8 : Schéma de gestion du programme en 2021
+- **Titre** : Tableau n° 8 : Schéma de gestion du programme en 2021
 
 | Action | Crédits délégués |  | Programmes bénéficiaires des crédits transférés à partir du programme |
 | --- | --- | --- | --- |
@@ -1145,9 +1129,9 @@ Tableau n° 8 : Schéma de gestion du programme en 2021
 | › | BOP 0364-Tourisme |  |  |
 | › 08- Soutien aux personnes précaires | BOP 0364-DGCS | 135 |  |
 |  | BOP Logement |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les documents budgétaires. Lecture : les crédits de l’action 01 Sauvegarde de l’emploi ont, s’agissant des dispositifs d’activité partielle, été gérés par délégation sur un des neuf BOP du programme tandis que ceux relatifs au FNE formation ont été transférés, en cours de gestion, vers le programme 103 de la mission Travail et emploi.
+- **Source** : Cour des comptes d’après les documents budgétaires. Lecture : les crédits de l’action 01 Sauvegarde de l’emploi ont, s’agissant des dispositifs d’activité partielle, été gérés par délégation sur un des neuf BOP du programme tandis que ceux relatifs au FNE formation ont été transférés, en cours de gestion, vers le programme 103 de la mission Travail et emploi.
+<!-- /tableau -->
 
 Des conventions de délégation de gestion ont été signées dès le début de l’exercice avec les différents responsables de BOP, selon le principe d’une responsabilité fonctionnelle des ministères et des directions ou services qui en relèvent dans le pilotage et la mise en œuvre des mesures du plan.
 
@@ -1290,28 +1274,24 @@ Le niveau de consommation des crédits du programme (88,4 % en AE et 85,8 % en C
 
 Le taux d’exécution global du programme atteint 88,4 % en AE et 85,8 % en CP.
 
-###### Tableau n° 9 : Taux d’exécution du programme 364
-
 <!-- tableau id=p075-t623 pages=75 -->
-Tableau n° 9 : Taux d’exécution du programme 364
+- **Titre** : Tableau n° 9 : Taux d’exécution du programme 364
 
 |  | Crédits ouverts | Crédits exécutés | Taux d'exécution |
 | --- | --- | --- | --- |
 | AE | 18 047,48 | 15 946 | 88,4 |
 | CP | 14 089,70 | 12 096 | 85,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Chorus, sans neutralisation des REJB.
+- **Source** : Cour des comptes, d’après Chorus, sans neutralisation des REJB.
+<!-- /tableau -->
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
 
 C’est sur les actions relatives à l’emploi et à la formation que l’écart entre les crédits consommés et les crédits ouverts en LFI est le plus important.
 
-###### Tableau n° 10 : Taux d’exécution par action (en M€, en CP)
-
 <!-- tableau id=p076-t245 pages=76 -->
-Tableau n° 10 :  Taux d’exécution par action (en M€, en CP)
+- **Titre** : Tableau n° 10 :  Taux d’exécution par action (en M€, en CP)
 
 |  | LFI | % des crédits LFI | Crédits ouverts en LFR | Crédits exécutés |
 | --- | --- | --- | --- | --- |
@@ -1324,9 +1304,9 @@ Tableau n° 10 :  Taux d’exécution par action (en M€, en CP)
 | Action 07-Cohésion territoriale | 369 | 3,2 |  | 197, 18 |
 | Action 08-Soutien aux personnes précaires | 86,5 | 0,8 |  | 67 372 |
 | Total | 11 366,30 |  | 4140 | 12 096 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données Chorus. Les restitutions Chorus indiquent un niveau d’exécution nul s’agissant de l’action 06, dont les crédits ont fait l’objet d’un transfert le 28 janvier 2021.
+- **Source** : Cour des comptes, d’après les données Chorus. Les restitutions Chorus indiquent un niveau d’exécution nul s’agissant de l’action 06, dont les crédits ont fait l’objet d’un transfert le 28 janvier 2021.
+<!-- /tableau -->
 
 Durant l’instruction, la direction du budget, en tant que responsable de programme, n’a pas pu restituer les crédits effectivement ouverts par action.
 
@@ -1347,19 +1327,17 @@ financés par le programme 364
 
 Le principal effet de périmètre intervenu en cours de gestion est la prise en charge de dépenses d’activité partielle de crise réalisée par le programme 364 en lieu et place du programme 356, afin de compenser l’insuffisance des ressources de ce dernier40. Sur les 4,45 Md€ de crédits exécutés sur l’action 01, 3,74 Md€ correspondent à la prise en charge d’une dépense qui aurait dû, en cours de gestion, être intégralement imputée au programme 356.
 
-###### Tableau n° 11 : Schéma effectif de financement des différents dispositifs d’activité partielle en 2021
-
 <!-- tableau id=p077-t497 pages=77 -->
-Tableau n° 11 : Schéma effectif de financement des différents dispositifs d’activité partielle en 2021
+- **Titre** : Tableau n° 11 : Schéma effectif de financement des différents dispositifs d’activité partielle en 2021
 
 |  | P. 356 | P.364 | Total crédits État | Unedic | Coût total |
 | --- | --- | --- | --- | --- | --- |
 | Activité partielle de crise | 1,06 | 3,74 | 4,8 | 2,4 | 7,2 |
 | APLD | 0 | 0,71 | 0,71 | 0,3 | 1,1 |
 | Indemnisation des congés payés | 0,24 | 0 | 0,24 | 0 | 0,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de la DGEFP
+- **Source** : Cour des comptes d’après les données de la DGEFP
+<!-- /tableau -->
 
 Ces modalités de financement, non corrigées par le biais d’un transfert en gestion entre les deux programmes, constitue une entorse au principe de spécialité, qui altère la lisibilité des dépenses relevant réellement du plan de relance. Pour le contrôleur budgétaire auprès des ministères sociaux, les crédits nouveaux ouverts sur le programme 364 en
 
@@ -1433,10 +1411,8 @@ Ces sous-consommations sont compensées par le profil de consommation particuli�
 <!-- p. 81 -->
 <!-- entete-page: MISSION PLAN DE RELANCE 81 -->
 
-###### Tableau n° 12 : Dépenses relatives aux aides exceptionnelles à l’emploi du programme 364 (BP MTEI)
-
 <!-- tableau id=p081-t198 pages=81 -->
-Tableau n° 12 :  Dépenses relatives aux aides exceptionnelles à l’emploi du programme 364 (BP MTEI)
+- **Titre** : Tableau n° 12 :  Dépenses relatives aux aides exceptionnelles à l’emploi du programme 364 (BP MTEI)
 
 |  | Crédits LFI (M€) › AE | Crédits LFI (M€) › CP | Crédits exécutés (M€) › AE | Crédits exécutés (M€) › CP | (en %) › AE | Taux d’exécution des crédits ouverts › (en %) | Taux d’exécution des crédits ouverts › (en %) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1446,9 +1422,9 @@ Tableau n° 12 :  Dépenses relatives aux aides exceptionnelles à l’emploi du
 | Aide à l'embauche des Jeunes (AEJ) | 100,00 | 900,00 | 961,64 | 838,55 |  | 101,7 | 101,6 |
 | Aide exceptionnelle contrats pros | 8,10 | 3,77 | 694,99 | 345,63 |  | 105,5 | 78,1 |
 | Total | 173,36 | 1 708,86 | 7 642 | 5 222,66 |  | 102,8 | 116,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données DGEFP
+- **Source** : Cour des comptes d’après les données DGEFP
+<!-- /tableau -->
 
 À l’échelle plus large du plan « 1 jeune 1 solution », l’exécution des crédits du programme apparaît contrastée.
 
@@ -1480,10 +1456,8 @@ Un premier défaut de visibilité est relatif au devenir des crédits transfér�
 
 La réalisation du transfert ne présume par ailleurs pas du taux de consommation effectif sur le programme bénéficiaire. Des écarts importants peuvent exister, comme l’illustrent certaines actions du BOP MTEI.
 
-###### Tableau n° 13 : Exemples d’écarts de consommation entre l’imputation au programme 364 et le programme de destination
-
 <!-- tableau id=p083-t370 pages=83 -->
-Tableau n° 13 : Exemples d’écarts de consommation entre l’imputation au programme 364 et le programme de destination
+- **Titre** : Tableau n° 13 : Exemples d’écarts de consommation entre l’imputation au programme 364 et le programme de destination
 
 | En M€ | Programme 364 › AE | Programme 364 › CP | Programme de destination › AE | Programme de destination › CP |
 | --- | --- | --- | --- | --- |
@@ -1495,9 +1469,9 @@ Tableau n° 13 : Exemples d’écarts de consommation entre l’imputation au pr
 |  |  |  |  | 308,04 |
 | Revalorisation de la rémunération des stagiaires adultes de la formation professionnelle | 0 | -61,08 | -8,34 | -60,53 |
 | PIC entrée en formation de 100 000 jeunes | 0 | 151,17 | -67,51 | 131,72 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après le référentiel d’activité DGEFP
+- **Source** : Cour des comptes d’après le référentiel d’activité DGEFP
+<!-- /tableau -->
 
 Un double suivi de la consommation effective des crédits au regard de ceux ouverts en gestion est donc nécessaire. Il est complémentaire du suivi déjà opéré par la direction du budget, qui se limite aux crédits Plan de relance consommés sur les programmes de destination. Réalisé par la DGEFP, il permet d’opérer une distinction entre crédits socles et crédits transférés du P. 364, les transferts ayant été limités au niveau de la dépense anticipée sur ces programmes.  Il mériterait d’être généralisé à l’échelle du programme.
 
@@ -1510,10 +1484,8 @@ L’analyse de la trésorerie des opérateurs est une autre donnée à prendre e
 
 La trésorerie de l’ASP sur les dispositifs gérés sur le programme 364 dans le champ de l’emploi et de la formation s’établissait, fin décembre 2021, à 1 307,83 M€ en CP.
 
-###### Tableau n° 14 : Trésorerie de l’ASP au 31 décembre 2021 sur les dispositifs inscrits au programme 364 (en M€, en CP)
-
 <!-- tableau id=p084-t324 pages=84 -->
-Tableau n° 14 : Trésorerie de l’ASP au 31 décembre 2021 sur les dispositifs inscrits au programme 364 (en M€, en CP)
+- **Titre** : Tableau n° 14 : Trésorerie de l’ASP au 31 décembre 2021 sur les dispositifs inscrits au programme 364 (en M€, en CP)
 
 |  |  |  |
 | --- | --- | --- |
@@ -1522,9 +1494,9 @@ Tableau n° 14 : Trésorerie de l’ASP au 31 décembre 2021 sur les dispositifs
 | Aide exceptionnelle aux contrats de professionnalisation |  | 242,8 |
 | Aide à l'embauche des jeunes |  | 181,3 |
 | Aide à l'embauche des travailleurs handicapés |  | 4 |
-<!-- /tableau -->
 
-Source : DGEFP
+- **Source** : DGEFP
+<!-- /tableau -->
 
 L’ASP conserve également en trésorerie des crédits correspondant aux dépenses engagées, au titre de certaines actions, en 2020 sur les programmes 102 et 103 de la mission Travail emploi.
 
@@ -1736,10 +1708,8 @@ La mesure 6 commandes militaires se traduit par des commandes aéronautiques des
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
 
-### Annexe n° 3 : : Engagements financés par le programme 363 – Compétitivité à atteindre en 2022 pour soutenir la demande de remboursement 2022 du PNRR
-
 <!-- tableau id=p098-t246 pages=98 -->
-Annexe n° 3 :  : Engagements financés par le programme 363 – Compétitivité à atteindre en 2022 pour soutenir la demande de remboursement 2022 du PNRR
+- **Titre** : Annexe n° 3 :  : Engagements financés par le programme 363 – Compétitivité à atteindre en 2022 pour soutenir la demande de remboursement 2022 du PNRR
 
 | Dispositif financé par le P363 (montant des dépenses) | Engagement PNRR associé | Description de l'engagement PNRR à atteindre en 2022 |
 | --- | --- | --- |
@@ -1761,9 +1731,9 @@ Annexe n° 3 :  : Engagements financés par le programme 363 – Compétitivité
 | --- | --- | --- |
 | Culture (1 600 M€) | Investissement dans la filière presse | Achèvement de 3 actions |
 | › Culture (1 600 M€) | Investissement dans le plan filière cinéma | Achèvement de 8 actions à investir |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après la circulaire n° 6300/SG du 30 août 2021 relative à la mise en œuvre et au suivi des mesures du plan national de relance et de résilience
+- **Source** : Cour des comptes, d’après la circulaire n° 6300/SG du 30 août 2021 relative à la mise en œuvre et au suivi des mesures du plan national de relance et de résilience
+<!-- /tableau -->
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
@@ -1818,10 +1788,8 @@ L’action 08- Soutien aux personnes précaires porte les crédits de soutien ex
 
 ###### 2 - Répartition des crédits par budget opérationnel de programmes
 
-###### Tableau n° 15 : Répartition par BOP des crédits ouverts en LFI (CP, en M€)
-
 <!-- tableau id=p102-t347 pages=102 -->
-Tableau n° 15 : Répartition par BOP des crédits ouverts en LFI (CP, en M€)
+- **Titre** : Tableau n° 15 : Répartition par BOP des crédits ouverts en LFI (CP, en M€)
 
 | CP | DRICE | En % des CP en gestion déléguée |
 | --- | --- | --- |
@@ -1836,19 +1804,17 @@ Tableau n° 15 : Répartition par BOP des crédits ouverts en LFI (CP, en M€)
 | BOP MSS (DGCS) | 54,5 | 0,57 |
 | › BOP DGCL | 136 | 1,43 |
 | › Crédits délégués du programme 364 | 9 525,30 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les DRICE
+- **Source** : Cour des comptes d’après les DRICE
+<!-- /tableau -->
 
 <!-- p. 103 -->
 <!-- entete-page: MISSION PLAN DE RELANCE 103 -->
 
 ### Annexe n° 5 : : Décisions de prolongation des aides exceptionnelles à l’emploi financées par le programme 364 Cohésion
 
-###### Tableau n° 16 : Évolution des conditions d’éligibilité aux aides exceptionnelles à l’emploi
-
 <!-- tableau id=p103-t267 pages=103 -->
-Tableau n° 16 : Évolution des conditions d’éligibilité aux aides exceptionnelles à l’emploi
+- **Titre** : Tableau n° 16 : Évolution des conditions d’éligibilité aux aides exceptionnelles à l’emploi
 
 | Aide exceptionnelle aux contrats d'apprentissage et aux contrats de professionnalisation | + | Aide à l'embauche des jeunes de moins de 26 ans | Aide à l'embauche des jeunes de moins de 26 ans | Aide à l'embauche des travailleurs handicapés | Aide à l'embauche des travailleurs handicapés |
 | --- | --- | --- | --- | --- | --- |
@@ -1857,9 +1823,9 @@ Tableau n° 16 : Évolution des conditions d’éligibilité aux aides exception
 | ›› Décret n° 2021-363 du 31 mars 2021 | 31 mai 2021 | Décret n° 2021-363 du 31 mars 2021 | 31 mai 2021 | Décret n°2021-864 du 30 juin 2021 | 31décembre 2021 |
 | ›› Décret n°2021-510 du 28 avril 2021 | 31 décembre 2021 |  |  |  |  |
 | ›› Décret n°2021-1468 du 10 novembre 2021 | 30 juin 22 |  |  |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->

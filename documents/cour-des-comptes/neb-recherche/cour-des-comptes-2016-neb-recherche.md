@@ -266,10 +266,8 @@ MISSION INTERMINISTÉRIELLE « RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR »
 
 13
 
-###### Tableau n° 1 : exécution des crédits en 2016 (en €)
-
 <!-- tableau id=p013-t199 pages=13 -->
-Tableau n° 1 : exécution des crédits en 2016 (en €)
+- **Titre** : Tableau n° 1 : exécution des crédits en 2016 (en €)
 
 | Autorisations d'engagements (en €) | programme 150 | programme 231 | programme 172 | programme 193 | programme 190 | programme 192 | programme 191 | programme 186 | programme 142 | Mission |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -288,7 +286,7 @@ Tableau n° 1 : exécution des crédits en 2016 (en €)
 <!-- /tableau -->
 
 <!-- tableau id=p013-t381 pages=13 -->
-Programmation et exécution des crédits en 2015 - Crédits de paiement en millions d'euros
+- **Titre** : Programmation et exécution des crédits en 2015 - Crédits de paiement en millions d'euros
 
 | Crédits de paiement (en €) | programme 150 | programme 231 | programme 172 | programme 193 | programme 190 | programme 192 | programme 191 | programme 186 | programme 142 | Mission |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -543,10 +541,8 @@ Source : Cour des comptes, d’après le décret d’avance du 2 décembre 2016 
 
 ###### L’utilisation de la réserve en fin de gestion
 
-###### Tableau n° 3 : gestion de la réserve de précaution (en M€)
-
 <!-- tableau id=p026-t469 pages=26 -->
-Tableau n° 3 : gestion de la réserve de précaution (en M€)
+- **Titre** : Tableau n° 3 : gestion de la réserve de précaution (en M€)
 
 |  | Réserve initiale + surgels hors crédits PPP › T2 AE=CP | Réserve initiale + surgels hors crédits PPP › HT2 - AE | Réserve initiale + surgels hors crédits PPP › HT2 - CP | Dégels fin de gestion › T2 AE=CP | Dégels fin de gestion › % | Dégels fin de gestion › HT2 - AE | Dégels fin de gestion › % | Dégels fin de gestion › HT2 - CP | Dégels fin de gestion › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -624,18 +620,16 @@ L’exécution 2016 est marquée par une augmentation exceptionnelle de 0,5 Md�
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-###### Tableau n° 4 : évolution des crédits consommés entre 2015 et 2016
-
 <!-- tableau id=p030-t194 pages=30 -->
-Tableau n° 4 : évolution des crédits consommés entre 2015 et 2016
+- **Titre** : Tableau n° 4 : évolution des crédits consommés entre 2015 et 2016
 
 | En M€ › Evolutions | MIRES › AE | MIRES › CP | MIRES hors 190 › AE | MIRES hors 190 › CP |
 | --- | --- | --- | --- | --- |
 | à périmètre courant (y compris FDC et ADP) | 508,89 | 71,96 | 378,45 | -4,30 |
 | à périmètre constant (hors FDC et ADP) | 510,17 | 352,90 | 379,72 | 6,62 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 En ce qui concerne le programme 190, l’augmentation sensible observée entre 2015 et 2016 (de l’ordre de 8,4 % en AE et 4,8 % en CP à périmètre courant) tient pour l’essentiel à une mesure de transfert. À périmètre constant17, les dépenses progressent plus fortement (+ 26,8 % en AE et + 27 % en CP). Il convient donc, pour apprécier plus justement l’évolution des crédits, de neutraliser également la mesure de périmètre de 321 M€ sur 2016, visant les crédits relatifs aux charges nucléaires de long terme des installations du CEA. Avec ce retraitement supplémentaire, l’exécution 2016 ne progresse plus que de 2 % en AE et CP. En neutralisant, en plus, la progression de 50 M€ des crédits du CEA précités, les dépenses 2016 sont en baisse de 1,6 % en AE et de 1,9 % en CP.
 
@@ -654,10 +648,8 @@ La LPFP 2014-2019 a décliné la norme de dépense, hors charge de la dette et p
 
 Le tableau suivant permet de comparer l’exécution 2016 de la MIRES avec le budget triennal (hors programme 142).
 
-###### Tableau n° 5 : écart entre l’exécution et la LPFP (MIRES hors programme 142)
-
 <!-- tableau id=p031-t252 pages=31 -->
-Tableau n° 5 :  écart entre l’exécution et la LPFP (MIRES hors programme 142)
+- **Titre** : Tableau n° 5 :  écart entre l’exécution et la LPFP (MIRES hors programme 142)
 
 |  | En CP (€) | Total |
 | --- | --- | --- |
@@ -669,9 +661,9 @@ Tableau n° 5 :  écart entre l’exécution et la LPFP (MIRES hors programme 14
 | Contribution de la mission au CAS pensions (e) |  | 182 962 220 |
 | Exécution 2016 hors fonds de concours et pensions (II = c-d-e) |  | 25 266 626 967 |
 | Ecart Exécution-LPFP (III=I-II) |  | 284 807 142 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après des données des ministères, hors programme 142.
+- **Source** : Cour des comptes d’après des données des ministères, hors programme 142.
+<!-- /tableau -->
 
 Hors effet de périmètre et hors programme 142, par rapport à la norme en CP au format LFI 2016, l’exécution est inférieure de 284 M€ à la LPFP. Cet écart tient pour l’essentiel à trois programmes : 150 (107 M€), 190 (116 M€) et 192 (78 M€). Ce dernier programme a été significativement sollicité, notamment par l’intégration en base de mesures de régulation intervenues en 2015, pour assurer le respect de la norme de dépense. À l’inverse, l’exécution du programme 231 a dépassé la norme LPFP d’environ 45 M€.
 
@@ -686,10 +678,8 @@ Huit programmes engendrent des restes à payer sur la mission. Après une pause 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-###### Tableau n° 6 : évolution des restes à payer (en M€)
-
 <!-- tableau id=p032-t194 pages=32 -->
-Tableau n° 6 : évolution des restes à payer (en M€)
+- **Titre** : Tableau n° 6 : évolution des restes à payer (en M€)
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -709,9 +699,9 @@ Tableau n° 6 : évolution des restes à payer (en M€)
 | 201 | 1173,8 | 24,9 | 372,3 | 0,0 | 527,4 | 1057,4 | 0,0 | 8,9 |  |  |
 | + |  |  |  |  |  |  |  |  | 8,60 | 3 173,55 |
 | 2 | 9 | 4 | 3 | 0 | 6 | 1 | 0 | 2 |  |  |
-<!-- /tableau -->
 
-Source : RAP jusqu’en 2015, données ministères et CHORUS pour 2016.
+- **Source** : RAP jusqu’en 2015, données ministères et CHORUS pour 2016.
+<!-- /tableau -->
 
 On relève les progressions importantes suivantes, entre 2015 et 2016 : + 96,9 M€ sur le programme 172, en lien avec les reports croissants de CP (CP « pilotés » du CNRS, conduisant à verser à cet organisme une partie de sa subvention annuelle en N+1) ; + 82,1 M€ sur le programme 150, concernant des opérations de construction (partenariats public-privé et CPER) ; + 24 M€ sur le programme 231 (concernant des crédits d’investissement dus au CNOUS). On observe également l’apparition de 5,61 M€ de restes à payer sur le programme 191 et une progression de 23 M€ sur le programme 190, tandis que les autres programmes contiennent ou diminuent le stock.
 
@@ -734,28 +724,24 @@ Un risque de dérapage subsiste concernant les aides au mérite attribuées aux 
 
 L’objectif de construction de 40 000 logements étudiants fixé par le plan quinquennal 2013-2017 était atteint à 48 % fin 2015.
 
-###### Tableau n° 7 : mise en œuvre du plan « 40 000 logements »
-
 <!-- tableau id=p033-t336 pages=33 -->
-Tableau n° 7 : mise en œuvre du plan « 40 000 logements »
+- **Titre** : Tableau n° 7 : mise en œuvre du plan « 40 000 logements »
 
 | Nombre de logements | 2013 | 2014 | 2015 | 2016 | 2017 | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
 | Prévision |  |  |  | 6 274 | 15 767 | 22 041 |
 | Réalisation au 31/03/2016 | 6 388 | 5 267 | 8 911 |  |  | 20 566 |
 | dont gestion CROUS | 4 212 | 1 858 | 3 811 |  |  | 9 881 |
-<!-- /tableau -->
 
-Source : MENESR, réponse au questionnaire du rapporteur spécial, M. le député François André, PLF 2017.
+- **Source** : MENESR, réponse au questionnaire du rapporteur spécial, M. le député François André, PLF 2017.
+<!-- /tableau -->
 
 Les observations faites dans les NEB précédentes et la recommandation qui en découlait doivent être réitérées : pour mémoire, la Cour a relevé à plusieurs reprises que le plan de construction de 40 000 logements étudiants se traduisait par un niveau significatif d’engagements hors bilan des CROUS (engagements constitués pour une large partie des dettes contractées auprès des offices HLM pour la création de résidences universitaires, incluant une garantie sur les loyers futurs20). Or, entre le 31 décembre 2014 et le 31 décembre 2015, selon les chiffres figurant dans le jaune « opérateurs », ces engagements hors bilan augmentent de 1,1 Md€ pour atteindre un niveau, inégalé depuis 2010, de 2,3 Md€.
 
 Les explications apportées par le MENESR ne permettent pas de préciser les raisons de cette très forte augmentation.
 
-###### Tableau n° 8 : engagements hors bilan des CROUS
-
 <!-- tableau id=p033-t576 pages=33 -->
-Tableau n° 8 :  engagements hors bilan des CROUS
+- **Titre** : Tableau n° 8 :  engagements hors bilan des CROUS
 
 | En Md€ | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -790,19 +776,17 @@ Comme l’a déjà relevé la Cour21, le plafond d’emplois est une donnée non
 
 Sous cette réserve, on observe depuis 2012 une augmentation du plafond d’autorisation d’emplois de la MIRES de 3,2 % (à la faveur d’une baisse de 43,7 % du plafond « hors opérateurs » et d’une hausse de 7,4 % du plafond des opérateurs). Entre 2013 et 2016, le plafond d’emploi de la MIRES augmente de + 10 870 (+ 6 478 pour les opérateurs du programme 150), en lien avec le plan de création d’emplois dans l’enseignement supérieur.
 
-###### Tableau n° 9 : plafonds d’autorisations d’emplois votés en LFI
-
 <!-- tableau id=p035-t518 pages=35 -->
-Tableau n° 9 : plafonds d’autorisations d’emplois votés en LFI
+- **Titre** : Tableau n° 9 : plafonds d’autorisations d’emplois votés en LFI
 
 | En ETPT | 2012 | 2013 | 2014 | 2015 | 2016 | Évolution 2012-2016 | Évolution 2015-2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Opérateurs | 240 656 | 250 408 | 250 550 | 256 343 | 258 435 | 7,4% | 0,8% |
 | Hors opérateurs | 21 288 | 14 320 | 13 316 | 13 215 | 11 985 | -43,7% | -9,3% |
 | Total | 261 944 | 264 728 | 263 866 | 269 558 | 270 420 | 3,2% | 0,3% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les LFI 2012 à 2016.
+- **Source** : Cour des comptes d’après les LFI 2012 à 2016.
+<!-- /tableau -->
 
 [^21]: 21 L’autonomie financière des universités : une réforme à poursuivre, communication à la commission des finances du Sénat, juin 2015, 152 p., disponible sur www.ccomptes.fr.
 
@@ -858,10 +842,8 @@ On peut toutefois signaler, pour le programme 192, que le schéma d’emplois et
 
 ###### 2.1.2.1 Un coût cumulé de 469 M€ depuis 2013
 
-###### Tableau n° 11 : coût cumulé de la mise en œuvre du plan de création de 5 000 emplois dans l’ESR, d’après les montants inscrits en LFI
-
 <!-- tableau id=p037-t424 pages=37 -->
-Tableau n° 11 :  coût cumulé de la mise en œuvre du plan de création de 5 000 emplois dans l’ESR, d’après les montants inscrits en LFI
+- **Titre** : Tableau n° 11 :  coût cumulé de la mise en œuvre du plan de création de 5 000 emplois dans l’ESR, d’après les montants inscrits en LFI
 
 | En M€ | Créations 2013 | Créations 2014 | Créations 2015 | Créations 2016 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -870,9 +852,9 @@ Tableau n° 11 :  coût cumulé de la mise en œuvre du plan de création de 5 0
 | 2015 | 27,93 | 60,52 | 57,93 |  | 146,38 |
 | 2016 | 27,93 | 60,52 | 57,93 | 59,73 | 206,11 |
 | Total | 111,72 | 181,56 | 115,87 | 59,73 | 468,87 |
-<!-- /tableau -->
 
-Source : Cour des comptes, LFI
+- **Source** : Cour des comptes, LFI
+<!-- /tableau -->
 
 ###### 2.1.2.2 Les 1 000 emplois supplémentaires financés en 2016
 
@@ -927,10 +909,8 @@ Quatre programmes présentent une part de dépenses d’intervention significati
 
 ##### 2.3.1 La budgétisation des bourses et des aides au mérite
 
-###### Tableau n° 12 : écarts entre prévision et exécution (en M €)
-
 <!-- tableau id=p040-t222 pages=40 -->
-Tableau n° 12 : écarts entre prévision et exécution (en M €)
+- **Titre** : Tableau n° 12 : écarts entre prévision et exécution (en M €)
 
 | En M€ | Crédits inscrits au PAP 2016 | Dépenses constatées | Écart |
 | --- | --- | --- | --- |
@@ -990,10 +970,8 @@ Pour le précédent CPER (2007-2013, prolongé en 2014), le taux d’exécution 
 
 Le volet universitaire du CPER 2015-2020 représente un engagement financier de l’État de 998 M€. Comme indiqué dans la NEB 2015, l’échéancier d’ouverture des AE retenu s’établit à 10 % en 2015 et 12 % en 2016, ce qui est plus progressif que pour le précédent contrat. Les crédits exécutés à la fin de l’exercice 2016 s’élèvent à 59 M€ en CP et 280 M€ en AE.
 
-###### Tableau n° 13 : le CPER 2015-2020
-
 <!-- tableau id=p043-t530 pages=43 -->
-Tableau n° 13 :  le CPER 2015-2020
+- **Titre** : Tableau n° 13 :  le CPER 2015-2020
 
 |  | AE ouvertes | AE ouvertes | Crédits de paiement › 2015 | Crédits de paiement › 2016 | Crédits de paiement › 2017 | Crédits de paiement › 2018 | Crédits de paiement › 2019 | Crédits de paiement › 2020 | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1004,28 +982,26 @@ Tableau n° 13 :  le CPER 2015-2020
 | › Programme 231 | 2015 | 18,9 | 4,7 | 9,5 | 4,7 | 0 | 0 | 0 | 18,9 |
 | + | 2016 | 19,9 | 0 | 4,9 | 11,2 | 3,8 | 0 | 0 | 19,9 |
 | + | TOTAL | 38,8 | 4,7 | 14,4 | 15,9 | 3,8 | 0 | 0 | 38,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données MENESR
+- **Source** : Cour des comptes, d’après données MENESR
+<!-- /tableau -->
 
 Les crédits afférents aux deux CPER et à l’opération « campus » (incluant les fonds de concours provenant notamment des collectivités territoriales) s’élèvent à 208 M€ en AE et 182 M€ en CP.
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
 
-###### Tableau n° 14 : prévision et exécution 2016 sur le P231 et le P150
-
 <!-- tableau id=p044-t194 pages=44 -->
-Tableau n° 14 :  prévision et exécution 2016 sur le P231 et le P150
+- **Titre** : Tableau n° 14 :  prévision et exécution 2016 sur le P231 et le P150
 
 |  | AUTORISATIONS D'ENGAGEMENT › Prévision › Hors fonds de concours | AUTORISATIONS D'ENGAGEMENT › Exécution › Hors FdC | AUTORISATIONS D'ENGAGEMENT › Exécution › Fonds de concours | AUTORISATIONS D'ENGAGEMENT › Exécution › Total | CRÉDITS DE PAIEMENT › Prévision › Hors fonds de concours | CRÉDITS DE PAIEMENT › Exécution › Hors FdC | CRÉDITS DE PAIEMENT › Exécution › Fonds de concours | CRÉDITS DE PAIEMENT › Exécution › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 231 (CPER uniquement) | 17,54 | 20,02 | 6,67 | 26,69 | 14,14 | 14,41 | 2,70 | 17,12 |
 | Programme 150 (CPER et plan Campus) | 138,56 | 179,10 | 1,86 | 180,97 | 145,84 | 146,39 | 18,00 | 164,38 |
 | Total | 156,10 | 199,12 | 8,53 | 207,65 | 159,98 | 160,80 | 20,70 | 181,50 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données MENESR.
+- **Source** : Cour des comptes, d’après données MENESR.
+<!-- /tableau -->
 
 En LFI 2016, l’enveloppe prévue pour l’opération Campus sur le programme 150 est de 194,8 M€ en AE et 64,5 M€ en CP. Les crédits exécutés en 2016 correspondent pour 169,7 M€ en AE et 31,7 M€ en CP aux crédits ouverts en LFI et à 24,6 M€ en AE et 1,36 M€ en CP à des reports 2015. Un détail des opérations financées figure en annexe.
 
@@ -1095,18 +1071,16 @@ Recommandation n° 5 (2013*) : assurer la traçabilité de l’utilisation des c
 
 Ce contrôle est partagé entre la DAF et la DGESIP. Celle-ci a développé « une grille d’alerte » permettant d’identifier les établissements en situation financière préoccupante, basée sur des données historiques (le tableau de bord financier), actuelles (évolution de la masse salariale avec OREMS26) et prévisionnelles (tableau de synthèse ministère). Deux niveaux de risques sont définis : niveau 1 : situation très dégradée, difficultés financières avérées, risque d’insoutenabilité à court ou moyen terme ; niveau 2 : situation dégradée ou tendance à la dégradation, risque d’insoutenabilité à moyen terme.
 
-###### Tableau n° 15 : opérateurs classées aux niveaux 1 et 2 de la grille d’alerte de MENESR (DGESIP)
-
 <!-- tableau id=p048-t499 pages=48 -->
-Tableau n° 15 :  opérateurs classées aux niveaux 1 et 2 de la grille d’alerte de MENESR (DGESIP)
+- **Titre** : Tableau n° 15 :  opérateurs classées aux niveaux 1 et 2 de la grille d’alerte de MENESR (DGESIP)
 
 |  |  |
 | --- | --- |
 | Niveau 1 : « situation très dégradée » | 6 universités : Limoges, Orléans, Pau, Reims-Champagne-Ardennes, Toulouse 3, Bretagne sud |
 | › Niveau 2 : « situation dégradée » | 9 universités : Antilles, Clermont-Ferrand 2, Corse, Grenoble Alpes, Guyane, Grenoble INP, Lille 1, Marne la Vallée, Paris 1 1 école d’ingénieurs : SIGMA Clermont |
-<!-- /tableau -->
 
-Source : MENESR, réponse à la Cour.
+- **Source** : MENESR, réponse à la Cour.
+<!-- /tableau -->
 
 Le nombre d’opérateurs gérés sous le régime des RCE présentant un compte de résultat déficitaire a augmenté en 2015 (25 opérateurs) après une diminution de 2011 à 2014. Cette évolution s’explique par le prélèvement opéré sur le fonds de roulements (FDR) de 47 établissements (pour 96,7 M€) au cours de l’exercice 2015 : si le mécanisme de prélèvement devait s’avérer neutre sur le compte de résultat (le FDR compensant les moindres recettes perçues) divers établissements ont pu, pour des raisons relevant d’une logique d’affichage, voter des budgets déséquilibrés, alors même que leur situation financière n’était pas jugée préoccupante selon les critères de la grille d’alerte susmentionnée. Parmi les 20 opérateurs ayant voté un budget en déficit « simple », 18 ont été concerné par un prélèvement sur FDR.
 
@@ -1115,10 +1089,8 @@ Le nombre d’opérateurs gérés sous le régime des RCE présentant un compte 
 <!-- p. 49 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE « RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR » 49 -->
 
-###### Tableau n° 16 : opérateurs RCE en déficit, 2011-2015
-
 <!-- tableau id=p049-t291 pages=49 -->
-Tableau n° 16 : opérateurs RCE en déficit, 2011-2015
+- **Titre** : Tableau n° 16 : opérateurs RCE en déficit, 2011-2015
 
 |  | Déficit |  | Simple |  | Double |  | Triple |  | Quadruple |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1127,9 +1099,9 @@ Tableau n° 16 : opérateurs RCE en déficit, 2011-2015
 | › 2013 10 opérateurs |  | 5 opérateurs : Clermont-Ferrand 2, Ecole centrale Paris, Grenoble 1, INP Grenoble, Montpellier 3 |  | 2 opérateurs : Marne la vallée, Versailles St. Quentin |  | 1 opérateur : Bordeaux |  | 2 opérateurs : Paris 1, Paris 13 |  |
 | ›› 2014 9 opérateurs |  | 5 opérateurs : ENSAM, Lille 1, Pau – Pays de l’Adour, Reims Champagne Ardenne, Toulouse 3. |  | 3 opérateurs : Clermont-Ferrand 2, Grenoble 1, INP Grenoble |  | 1 opérateur : Marne la Vallée |  |  |  |
 | › 2015 25 opérateurs |  | 20 opérateurs : Artois*, Grenoble Alpes*, Paris 2* - Panthéon Assas*, Lyon 3*, Lille 2 - Droit et santé*, Polynésie*, Bretagne-Sud*, ENSMA de Poitiers*, École centrale Lille*, École centrale de Lyon*, École centrale Nantes*, SIGMA Clermont-Ferrand*, UT Troyes*, Nîmes*, ENS Chimie Montpellier*, Dijon – Bourgogne*, ENSI Caen*, INP Toulouse*, Limoges, Orléans. |  | 3 opérateurs : Pau-Pays de l’Adour, Reims-Champagne-Ardennes, Toulouse 3 |  | 1 opérateur : Grenoble 1 |  | 1 opérateur : Marne-la-vallée |  |
-<!-- /tableau -->
 
-Source : MENESR. Note : pour 2015, le signe « * » indique les établissements prélevés sur leur FDR.
+- **Source** : MENESR. Note : pour 2015, le signe « * » indique les établissements prélevés sur leur FDR.
+<!-- /tableau -->
 
 La connaissance de la situation financière des universités revêt un caractère stratégique dans le contexte actuel de recomposition du paysage de l’enseignement supérieur.
 
@@ -1273,17 +1245,15 @@ Celle-ci (qui devra être confirmée en PLF 2018) résulte de différents facteu
 
 Après avoir relevé, au titre des exercices 2011 à 2012, les incertitudes et la sous-estimation récurrente de la prévision de dépense fiscale liée au CIR, la Cour a constaté une prévision plus réaliste, notamment à partir du PLF 2013, dont le chiffrage initial pour la dépense 2013 s’est confirmé. Les PLF 2015 à 2017 ont confirmé les nouveaux ordres de grandeur cible estimés (5,5 Md€ pour une créance de 6 Md€), avec toutefois des corrections régulières à la baisse des prévisions initiales. De tels ajustements des prévisions s’expliquent par l’actualisation des données relatives aux créances fiscales ainsi qu’aux clés de répartition temporelle de leur consommation (cf. en annexe « Les améliorations apportées au chiffrage depuis 2011 »). La fiabilisation du chiffrage a pu également bénéficier, ces deux dernières années, de la dématérialisation de la déclaration de CIR (mise en place en 2015 pour les déclarations concernant les dépenses 2014) ainsi que de la mise à disposition du MENESR d’une nouvelle base de données de la DGFiP sur les crédits d’impôts, permettant de fiabiliser le chiffrage des créances.
 
-###### Tableau n° 17 : créance fiscale et dépense fiscale du CIR (en M€)
-
 <!-- tableau id=p057-t550 pages=57 -->
-Tableau n° 17 : créance fiscale et dépense fiscale du CIR (en M€)
+- **Titre** : Tableau n° 17 : créance fiscale et dépense fiscale du CIR (en M€)
 
 |  |  |  |  |
 | --- | --- | --- | --- |
 | 8000 6000 4000 2000 0 | 2008 2009 2010 2011 2012 2013 2014 2015 2016 | 30000 20000 10000 0 | Nombre de déclarants Créance fiscale Dépense fiscale |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de données DGRI, DLF et des lois de finances. Le nombre de déclarants se lit sur l’échelle de droite. Les dernières données fiabilisées sur le nombre de déclarants sont à fin 2013. En effet, les données du CIR de l’année n sont définitives en décembre n+3, les entreprises disposant de trois ans pour déposer des déclarations rétroactives.
+- **Source** : Cour des comptes à partir de données DGRI, DLF et des lois de finances. Le nombre de déclarants se lit sur l’échelle de droite. Les dernières données fiabilisées sur le nombre de déclarants sont à fin 2013. En effet, les données du CIR de l’année n sont définitives en décembre n+3, les entreprises disposant de trois ans pour déposer des déclarations rétroactives.
+<!-- /tableau -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
@@ -1376,10 +1346,8 @@ Au demeurant, l’intérêt des indicateurs et des résultats restitués en anne
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
 
-# 4 LES RECOMMANDATIONS DE LA COUR : ÉVOLUTION DE 2015 À 2016
-
 <!-- tableau id=p064-t244 pages=64 -->
-4 LES RECOMMANDATIONS DE LA COUR : ÉVOLUTION DE 2015 À 2016
+- **Titre** : 4 LES RECOMMANDATIONS DE LA COUR : ÉVOLUTION DE 2015 À 2016
 
 | Numéro dans la NEB 2015 | Formulation dans la NEB 2015 | Mise en œuvre | Proposition pour la NEB 2016 | Numéro dans la NEB 2016 | Formulation dans la NEB 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -1463,10 +1431,8 @@ Programme 142
 
 ##### Annexe n° 2 : L’évolution des emplois rémunérés par les principaux opérateurs de la mission (hors programmes 150 et 231) (ETPT en moyenne annuelle)
 
-###### I. Programmes 172 et 193
-
 <!-- tableau id=p068-t250 pages=68 -->
-I. Programmes 172 et 193
+- **Titre** : I. Programmes 172 et 193
 
 |  |  | 2012 › Sous plafond | 2012 › Hors plafond | 2012 › Total | 2015 › Sous plafond | 2015 › Hors plafond | 2015 › Total | 2016 › Sous plafond | 2016 › Hors plafond | 2016 › Total | évolution annuelle moyenne 2012-2015 (%) › Sous plafond | évolution annuelle moyenne 2012-2015 (%) › Hors plafond | évolution annuelle moyenne 2012-2015 (%) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1485,7 +1451,7 @@ I. Programmes 172 et 193
 MISSION INTERMINISTÉRIELLE « RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR »
 
 <!-- tableau id=p069-t176 pages=69 -->
-69
+- **Titre** : 69
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1502,9 +1468,9 @@ MISSION INTERMINISTÉRIELLE « RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR »
 | 193 | Recherche spatiale |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | CNES | 2 392 | 215 | 2 607 | 2 398 | 265 | 2 663 | 2 370 | 238 | 2 608 | -0,2% | 2,6% | 0,0% |
 | Total mission |  | 64 600 | 14 901 | 79 501 | 66 653 | 15 116 | 81 769 | 66 183 | 14 741 | 80 924 | 1,0% | 0,6% | -0,3% |
-<!-- /tableau -->
 
-Source : RAP des programmes de la MIRES ; les données 2012 sont en ETP sauf pour l'INED, l'INRIA, le BRGM, l'IRD et l'IRSTEA.
+- **Source** : RAP des programmes de la MIRES ; les données 2012 sont en ETP sauf pour l'INED, l'INRIA, le BRGM, l'IRD et l'IRSTEA.
+<!-- /tableau -->
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
@@ -1513,10 +1479,8 @@ Source : RAP des programmes de la MIRES ; les données 2012 sont en ETP sauf pou
 
 Le tableau ci-dessous indique l’évolution des personnels sous plafond et du respect des plafonds d’emplois pour les trois organismes sous la responsabilité du MEEM :
 
-###### Tableau n° 18 : Emplois des opérateurs sous plafond
-
 <!-- tableau id=p070-t269 pages=70 -->
-Tableau n° 18 : Emplois des opérateurs sous plafond
+- **Titre** : Tableau n° 18 : Emplois des opérateurs sous plafond
 
 | P190 | Exécution 2015 | LFI 2016 | Exécution 2016 | LFI 2017 |
 | --- | --- | --- | --- | --- |
@@ -1524,9 +1488,9 @@ Tableau n° 18 : Emplois des opérateurs sous plafond
 | dont IFPEN | 1849 | 1 816 | 1 809 | 1 778 |
 | dont IFSTTAR | 959 | 1 033 | 929 | 1 012 |
 | dont IRSN | 1 638 | 1 637 | 1 645 | 1 653 |
-<!-- /tableau -->
 
-Sources : MEEM/CGDD/DRI, PAP et RAP du programme 190.
+- **Source** : MEEM/CGDD/DRI, PAP et RAP du programme 190.
+<!-- /tableau -->
 
 A contrario, les emplois hors plafonds sont passé entre 2015 et 2016 de 174 à 23043 ETPT en exécution. Pour 2017, 280 ETPT sont prévus.
 
@@ -1601,19 +1565,17 @@ La hausse du point d’indice de la fonction publique a été mise en œuvre à 
 
 ###### III. Programme 192
 
-###### Tableau n° 19 : Plafond d’emplois
-
 <!-- tableau id=p073-t286 pages=73 -->
-Tableau n° 19 : Plafond d’emplois
+- **Titre** : Tableau n° 19 : Plafond d’emplois
 
 |  | Prévision ETPT LFI 2016 | Transferts ETPT en gestion 2016 | Total ETPT 2016 | Réalisation ETPT 2016 | Ecart réalisation ETPT à la prévision LFI 2016 | Rappel réalisation ETPT 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Prog. 192 | 1238 | 0 | 1238 | 1181 | -57,14 | 1194 |
 | dont GENES | 280 | 0 | 280 | 237 | -43,14 | 241 |
 | dont Groupe Mines Télécom | 958 | 0 | 958 | 944 | -14 | 953 |
-<!-- /tableau -->
 
-Source : Responsable du programme.
+- **Source** : Responsable du programme.
+<!-- /tableau -->
 
 S’agissant des écoles des mines, la réalisation du plafond d’emploi 2016 est inférieure aux prévisions de la LFI. L’effectif des agents de l’État dans les écoles des mines, constitué pour une large part d’enseignants - chercheurs, est resté stable, quoiqu’inférieur entre 2015 et 2016, en cohérence avec les orientations gouvernementales s‘agissant de l’enseignement supérieur et de la recherche. Des réorganisations structurelles importantes (fusions d’écoles, intégration de 5 écoles de mines dans l’institut Mines-Télécom) ont ralenti le rythme naturel de recrutement en 2016. Il devrait reprendre en 2017.
 
@@ -1626,10 +1588,8 @@ L’effectif des agents de l’État, dans les Écoles portées par le Programme
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
 
-##### Annexe n° 3 : L’évolution des dépenses de fonctionnement courant hors PIA (en €)
-
 <!-- tableau id=p074-t229 pages=74 -->
-Annexe n° 3 :  L’évolution des dépenses de fonctionnement courant hors PIA (en €)
+- **Titre** : Annexe n° 3 :  L’évolution des dépenses de fonctionnement courant hors PIA (en €)
 
 | Autorisations d'engagement | Exéc. 2013 | Exéc. 2014 | Exéc. 2015 | LFI 2016 | Exéc. 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -1654,9 +1614,9 @@ Annexe n° 3 :  L’évolution des dépenses de fonctionnement courant hors PIA 
 | P186 | 2 611 638 | Nd | 3 761 925 | 2 399 661 | 2 908 591 |
 | P142 | 8 000 | 11 439 | 291 024 |  | 5 112 |
 | TOTAL | 54 546 150 | 49 609 294 | 47 007 365 | 44 591 575 | 47 556 360 |
-<!-- /tableau -->
 
-Source : Cour des comptes d'après Chorus et réponses des ministères - dépenses à périmètre courant.
+- **Source** : Cour des comptes d'après Chorus et réponses des ministères - dépenses à périmètre courant.
+<!-- /tableau -->
 
 <!-- p. 75 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE « RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR » 75 -->
@@ -1676,10 +1636,8 @@ Le soutien à l’A350, à travers les investissements d’avenir géré par l�
 
 La programmation arrêtée en 2013 était la suivante, le P190 devant à partir de 2014 financer à nouveau l’A350 :
 
-###### Tableau n° 20 : Répartition des crédits pour l’A350 en 2013
-
 <!-- tableau id=p076-t388 pages=76 -->
-Tableau n° 20 :  Répartition des crédits pour l’A350 en 2013
+- **Titre** : Tableau n° 20 :  Répartition des crédits pour l’A350 en 2013
 
 | En M€ | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1708,10 +1666,8 @@ Les NEB précédentes avaient mentionné la complexité de ce dispositif résult
 
 ###### Le tableau ci-dessous, mis à jour par rapport à celui annexé à la NEB 2015, montre la nouvelle programmation 2015-2016-2017 en AE et en CP :
 
-###### Tableau n° 21 : Programmation mise à jour des aides à l’A350
-
 <!-- tableau id=p077-t383 pages=77 -->
-Tableau n° 21 : Programmation mise à jour des aides à l’A350
+- **Titre** : Tableau n° 21 : Programmation mise à jour des aides à l’A350
 
 | En M€ | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1721,9 +1677,9 @@ Tableau n° 21 : Programmation mise à jour des aides à l’A350
 | CP FDC |  |  | 100 | 150 | 200 | 250 | 270 | 0 | 270 | 1240 |
 | cumul AE** | 70 | 140 | 240 | 490 | 740 | 990 | 1240 | 1270 | 1270 |  |
 | cumul CP | 0 | 30 | 130 | 280 | 480 | 730 | 1000 | 1000 | 1270 |  |
-<!-- /tableau -->
 
-Source : données MEEM/CGDD/DRI
+- **Source** : données MEEM/CGDD/DRI
+<!-- /tableau -->
 
 Le dernier versement de 270 M€ a été effectué début 2017.
 
@@ -1756,10 +1712,8 @@ Le rapport de la MEC conclut ainsi ce dossier : « L’affaire paraît ainsi rel
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
 
-##### Annexe n° 6 : Immobilier universitaire : crédits exécutés en 2016 au titre de l’opération « Campus »
-
 <!-- tableau id=p080-t216 pages=80 -->
-Annexe n° 6 : Immobilier universitaire : crédits exécutés en 2016 au titre de l’opération « Campus »
+- **Titre** : Annexe n° 6 : Immobilier universitaire : crédits exécutés en 2016 au titre de l’opération « Campus »
 
 | En M€ › Projets | + | Ligne de dépense | Programmation initiale 2016 (LFI) › AE | Programmation initiale 2016 (LFI) › CP | Exécution 2016 (inclus report 2015) › AE | Exécution 2016 (inclus report 2015) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1787,18 +1741,15 @@ Annexe n° 6 : Immobilier universitaire : crédits exécutés en 2016 au titre d
 | › Nice Pasteur 1 Animalerie |  | Etudes et travaux |  | 3,00 | 4,12 | 1,04 |
 | › Nice Saint-Jean d’Angély |  | Etudes et travaux |  | 1,02 | 1,92 | 0,00 |
 | › Valenciennes |  | Etudes et travaux |  | 11,00 | 16,90 | 1,00 |
-<!-- /tableau -->
 
-Note : les données ci-dessus sont hors contrats de PPP « historiques » (Paris IV, Paris VII et université de Versailles Saint-Quentin).
+- **Note** : les données ci-dessus sont hors contrats de PPP « historiques » (Paris IV, Paris VII et université de Versailles Saint-Quentin).
+<!-- /tableau -->
 
 <!-- p. 81 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE « RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR » 81 -->
-<!-- pied-page: Université et assimilé Université et assimilé École d'ingénieur POLYNESIE FRANCAISE EC LYON NOUVELLE-CALEDONIE RCE RCE RCE 22 723 348 € 21 810 507 € 21 859 658 € 2 329 548 € 3 070 440 € 2 447 300 € -146 067 € -109 493 € -153 227 € 24 906 829 € 24 771 454 € 24 153 731 € 24 906 829 € 24 771 454 € 24 153 731 € -->
-
-##### Annexe n° 7 : Subventions versées aux établissements d’enseignement supérieur en provenance des programmes 150 et 231 (par ordre décroissant de montant)
 
 <!-- tableau id=p081-t234 pages=81-83 -->
-Annexe n° 7 : Subventions versées aux établissements d’enseignement supérieur en provenance des programmes 150 et 231 (par ordre décroissant de montant)
+- **Titre** : Annexe n° 7 : Subventions versées aux établissements d’enseignement supérieur en provenance des programmes 150 et 231 (par ordre décroissant de montant)
 
 | Catégorie d'établissement | Nom de l'établissment | RCE/non RCE | AE 2016 › Crédits de masse salariale | AE 2016 › Crédits de fonctionnement | AE 2016 › Crédits d'investissement | AE 2016 › Réserves de précautions notifiées | AE 2016 › Total AE 2016 P150 et P231 | CP 2016 › Total CP 2016 P150 et P231 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2059,10 +2010,8 @@ c) L’évolution des SCSP budgétisées et exécutées depuis 2014
 
 86 COUR DES COMPTES
 
-###### Tableau n° 22 : SCSP des opérateurs et mise en réserve de crédits en 2015 et 2016 (en M€)
-
 <!-- tableau id=p086-t195 pages=86 -->
-Tableau n° 22 : SCSP des opérateurs et mise en réserve de crédits en 2015 et 2016 (en M€)
+- **Titre** : Tableau n° 22 : SCSP des opérateurs et mise en réserve de crédits en 2015 et 2016 (en M€)
 
 | Programme | Opérateur | SCSP exécutée (2014) | LFI 2015 | SCSP exécutée (2015) | LFI 2016 | Réserve de précaution | Réserve de précaution | SCSP nette de réserve | SCSP exécutée (2016) | Evolution de la réserve de précaution 2015/2016 | Evolution de la réserve de précaution 2015/2016 | Evolution LFI 2015/2016 | Evolution LFI 2015/2016 | Évolution de l'exécution 2015/2016 | Évolution de l'exécution 2015/2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2111,7 +2060,7 @@ MISSION INTERMINISTÉRIELLE « RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR »
 <!-- p. 88 -->
 
 <!-- tableau id=p088-t177 pages=88 -->
-88 COUR DES COMPTES
+- **Titre** : 88 COUR DES COMPTES
 
 | Programme |  | Opérateur › OST › INRA › IRD | SCSP exécutée (2014) › 1,56 1,50 1,38 0,00 0,00 - 0,00 NA NA NA -1,38 -100,0% NA NA › 671,68 676,20 668,62 675,23 -6,61 -1,0% 668,62 668,58 -0,44 -6,3% -0,04 -6,3% -0,04 0,0% › 202,65 204,68 201,86 204,49 -2,56 -1,3% 201,93 201,89 -0,08 -2,9% 0,03 -2,9% 0,03 0,0% | SCSP exécutée (2014) › 1,56 1,50 1,38 0,00 0,00 - 0,00 NA NA NA -1,38 -100,0% NA NA › 671,68 676,20 668,62 675,23 -6,61 -1,0% 668,62 668,58 -0,44 -6,3% -0,04 -6,3% -0,04 0,0% › 202,65 204,68 201,86 204,49 -2,56 -1,3% 201,93 201,89 -0,08 -2,9% 0,03 -2,9% 0,03 0,0% | LFI 2015 › 1,56 1,50 1,38 0,00 0,00 - 0,00 NA NA NA -1,38 -100,0% NA NA › 671,68 676,20 668,62 675,23 -6,61 -1,0% 668,62 668,58 -0,44 -6,3% -0,04 -6,3% -0,04 0,0% › 202,65 204,68 201,86 204,49 -2,56 -1,3% 201,93 201,89 -0,08 -2,9% 0,03 -2,9% 0,03 0,0% | SCSP exécutée (2015) › 1,56 1,50 1,38 0,00 0,00 - 0,00 NA NA NA -1,38 -100,0% NA NA › 671,68 676,20 668,62 675,23 -6,61 -1,0% 668,62 668,58 -0,44 -6,3% -0,04 -6,3% -0,04 0,0% › 202,65 204,68 201,86 204,49 -2,56 -1,3% 201,93 201,89 -0,08 -2,9% 0,03 -2,9% 0,03 0,0% | LFI 2016 › 1,56 1,50 1,38 0,00 0,00 - 0,00 NA NA NA -1,38 -100,0% NA NA › 671,68 676,20 668,62 675,23 -6,61 -1,0% 668,62 668,58 -0,44 -6,3% -0,04 -6,3% -0,04 0,0% › 202,65 204,68 201,86 204,49 -2,56 -1,3% 201,93 201,89 -0,08 -2,9% 0,03 -2,9% 0,03 0,0% | Réserve de précaution › 1,56 1,50 1,38 0,00 0,00 - 0,00 NA NA NA -1,38 -100,0% NA NA › 671,68 676,20 668,62 675,23 -6,61 -1,0% 668,62 668,58 -0,44 -6,3% -0,04 -6,3% -0,04 0,0% › 202,65 204,68 201,86 204,49 -2,56 -1,3% 201,93 201,89 -0,08 -2,9% 0,03 -2,9% 0,03 0,0% | Réserve de précaution › montant › 1,56 1,50 1,38 0,00 0,00 - 0,00 NA NA NA -1,38 -100,0% NA NA › 671,68 676,20 668,62 675,23 -6,61 -1,0% 668,62 668,58 -0,44 -6,3% -0,04 -6,3% -0,04 0,0% › 202,65 204,68 201,86 204,49 -2,56 -1,3% 201,93 201,89 -0,08 -2,9% 0,03 -2,9% 0,03 0,0% | Réserve de précaution › % LFI › 1,56 1,50 1,38 0,00 0,00 - 0,00 NA NA NA -1,38 -100,0% NA NA › 671,68 676,20 668,62 675,23 -6,61 -1,0% 668,62 668,58 -0,44 -6,3% -0,04 -6,3% -0,04 0,0% › 202,65 204,68 201,86 204,49 -2,56 -1,3% 201,93 201,89 -0,08 -2,9% 0,03 -2,9% 0,03 0,0% | SCSP nette de réserve › 1,56 1,50 1,38 0,00 0,00 - 0,00 NA NA NA -1,38 -100,0% NA NA › 671,68 676,20 668,62 675,23 -6,61 -1,0% 668,62 668,58 -0,44 -6,3% -0,04 -6,3% -0,04 0,0% › 202,65 204,68 201,86 204,49 -2,56 -1,3% 201,93 201,89 -0,08 -2,9% 0,03 -2,9% 0,03 0,0% | SCSP exécutée (2016) › 1,56 1,50 1,38 0,00 0,00 - 0,00 NA NA NA -1,38 -100,0% NA NA › 671,68 676,20 668,62 675,23 -6,61 -1,0% 668,62 668,58 -0,44 -6,3% -0,04 -6,3% -0,04 0,0% › 202,65 204,68 201,86 204,49 -2,56 -1,3% 201,93 201,89 -0,08 -2,9% 0,03 -2,9% 0,03 0,0% | Evolution de la réserve de précaution 2015/2016 › 1,56 1,50 1,38 0,00 0,00 - 0,00 NA NA NA -1,38 -100,0% NA NA › 671,68 676,20 668,62 675,23 -6,61 -1,0% 668,62 668,58 -0,44 -6,3% -0,04 -6,3% -0,04 0,0% › 202,65 204,68 201,86 204,49 -2,56 -1,3% 201,93 201,89 -0,08 -2,9% 0,03 -2,9% 0,03 0,0% | Evolution de la réserve de précaution 2015/2016 › montant* › 1,56 1,50 1,38 0,00 0,00 - 0,00 NA NA NA -1,38 -100,0% NA NA › 671,68 676,20 668,62 675,23 -6,61 -1,0% 668,62 668,58 -0,44 -6,3% -0,04 -6,3% -0,04 0,0% › 202,65 204,68 201,86 204,49 -2,56 -1,3% 201,93 201,89 -0,08 -2,9% 0,03 -2,9% 0,03 0,0% | Evolution de la réserve de précaution 2015/2016 › variation › 1,56 1,50 1,38 0,00 0,00 - 0,00 NA NA NA -1,38 -100,0% NA NA › 671,68 676,20 668,62 675,23 -6,61 -1,0% 668,62 668,58 -0,44 -6,3% -0,04 -6,3% -0,04 0,0% › 202,65 204,68 201,86 204,49 -2,56 -1,3% 201,93 201,89 -0,08 -2,9% 0,03 -2,9% 0,03 0,0% | Evolution LFI 2015/2016 › 1,56 1,50 1,38 0,00 0,00 - 0,00 NA NA NA -1,38 -100,0% NA NA › 671,68 676,20 668,62 675,23 -6,61 -1,0% 668,62 668,58 -0,44 -6,3% -0,04 -6,3% -0,04 0,0% › 202,65 204,68 201,86 204,49 -2,56 -1,3% 201,93 201,89 -0,08 -2,9% 0,03 -2,9% 0,03 0,0% | Evolution LFI 2015/2016 › montant* › 1,56 1,50 1,38 0,00 0,00 - 0,00 NA NA NA -1,38 -100,0% NA NA › 671,68 676,20 668,62 675,23 -6,61 -1,0% 668,62 668,58 -0,44 -6,3% -0,04 -6,3% -0,04 0,0% › 202,65 204,68 201,86 204,49 -2,56 -1,3% 201,93 201,89 -0,08 -2,9% 0,03 -2,9% 0,03 0,0% | Evolution LFI 2015/2016 › variation › 1,56 1,50 1,38 0,00 0,00 - 0,00 NA NA NA -1,38 -100,0% NA NA › 671,68 676,20 668,62 675,23 -6,61 -1,0% 668,62 668,58 -0,44 -6,3% -0,04 -6,3% -0,04 0,0% › 202,65 204,68 201,86 204,49 -2,56 -1,3% 201,93 201,89 -0,08 -2,9% 0,03 -2,9% 0,03 0,0% | Évolution de l'exécution 2015/2016 › 1,56 1,50 1,38 0,00 0,00 - 0,00 NA NA NA -1,38 -100,0% NA NA › 671,68 676,20 668,62 675,23 -6,61 -1,0% 668,62 668,58 -0,44 -6,3% -0,04 -6,3% -0,04 0,0% › 202,65 204,68 201,86 204,49 -2,56 -1,3% 201,93 201,89 -0,08 -2,9% 0,03 -2,9% 0,03 0,0% | Évolution de l'exécution 2015/2016 › montant* › 1,56 1,50 1,38 0,00 0,00 - 0,00 NA NA NA -1,38 -100,0% NA NA › 671,68 676,20 668,62 675,23 -6,61 -1,0% 668,62 668,58 -0,44 -6,3% -0,04 -6,3% -0,04 0,0% › 202,65 204,68 201,86 204,49 -2,56 -1,3% 201,93 201,89 -0,08 -2,9% 0,03 -2,9% 0,03 0,0% | Évolution de l'exécution 2015/2016 › variation › 1,56 1,50 1,38 0,00 0,00 - 0,00 NA NA NA -1,38 -100,0% NA NA › 671,68 676,20 668,62 675,23 -6,61 -1,0% 668,62 668,58 -0,44 -6,3% -0,04 -6,3% -0,04 0,0% › 202,65 204,68 201,86 204,49 -2,56 -1,3% 201,93 201,89 -0,08 -2,9% 0,03 -2,9% 0,03 0,0% |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2130,9 +2079,9 @@ MISSION INTERMINISTÉRIELLE « RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR »
 | + |  |  |  |  |  | 0 | 0 |  |  |  |  |  |  |  |  |  |
 | P | 193 | CNES | 543,96 | 575,10 | 551,73 | 575,01 | -22,50 | -3,9% | 552,51 | nd | -0,78 | -3,3% | -551,73 | -3,3% | nd | nd |
 | + | Programme | 193, total CP | 543,96 | 575,10 | 551,73 | 575,01 | -22,50 | -3,9% | 552,51 | nd | -0,78 | -3,3% | -551,73 | -3,3% | nd | nd |
-<!-- /tableau -->
 
-Sources : Loi de finances initiale pour 2016, et Cour des comptes d’après des données du MENESR.
+- **Source** : Loi de finances initiale pour 2016, et Cour des comptes d’après des données du MENESR.
+<!-- /tableau -->
 
 <!-- p. 89 -->
 
@@ -2142,10 +2091,8 @@ MISSION INTERMINISTÉRIELLE « RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR »
 
 ###### II. Les opérateurs du programme 190
 
-###### Tableau n° 23 : exécution des opérateurs en AE
-
 <!-- tableau id=p089-t247 pages=89 -->
-Tableau n° 23 : exécution des opérateurs en AE
+- **Titre** : Tableau n° 23 : exécution des opérateurs en AE
 
 | AE | LFI 2016 | Réserve arbitrée (base LFI) et notifiée › Montant | Réserve arbitrée (base LFI) et notifiée › % LFI | Réserve nette* | Dotation versées au 31/12/2016 | Dotation versées au 31/12/2015 | Évolution | Hors mesure de périmètre** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2156,9 +2103,9 @@ Tableau n° 23 : exécution des opérateurs en AE
 | IFSTTAR | 86 184 495 | 1 730 799 | 2,01% | 1 730 799 | 83 496 321 | 83 886 413 | -390 092 | -390 092 |
 | ANSES | 1 551 198 | 43 782 | 2,82% | 43 782 | 1 483 198 | 1 503 371 | -20 173 | -20 173 |
 | Total T3 opérateurs du P190 | 1 629 757 857 | 34 641 987 | 2,13% | 28 141 987 | 1 582 453 987 | 1 225 991 549 | 356 462 438 | 35 462 438 |
-<!-- /tableau -->
 
-Sources : Loi de finances initiale pour 2016, rapport annuel de performance du programme 190 pour 2015, MEEM/CGDD/DRI et Cour d’après Chorus
+- **Source** : Loi de finances initiale pour 2016, rapport annuel de performance du programme 190 pour 2015, MEEM/CGDD/DRI et Cour d’après Chorus
+<!-- /tableau -->
 
 * Crédits mis en réserve - crédits dégelés.
 
@@ -2168,10 +2115,8 @@ Sources : Loi de finances initiale pour 2016, rapport annuel de performance du p
 
 ** Les versements au CEA prennent en compte la mesure de périmètre, qui s'est traduite par une hausse de 321 M€.
 
-###### Tableau n° 24 : exécution des opérateurs en CP
-
 <!-- tableau id=p090-t229 pages=90 -->
-Tableau n° 24 :  exécution des opérateurs en CP
+- **Titre** : Tableau n° 24 :  exécution des opérateurs en CP
 
 | CP | LFI 2016 | Réserve arbitrée (base LFI) et notifiée › Montant | Réserve arbitrée (base LFI) et notifiée › % LFI | Réserve nette* | Dotation versées au 31/12/2016 | Dotation versées au 31/12/2015 | Évolution | Hors mesure de périmètre** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2182,9 +2127,9 @@ Tableau n° 24 :  exécution des opérateurs en CP
 | IFSTTAR | 86 184 495 | 1 730 799 | 2,01% | 1 730 799 | 83 496 321 | 83 886 413 | -390 092 | -390 092 |
 | ANSES | 1 551 198 | 43 782 | 2,82% | 43 782 | 1 483 198 | 1 503 371 | -20 173 | -20 173 |
 | Total T3 opérateurs du P190 | 1 629 757 857 | 34 641 987 | 2,13% | 28 141 987 | 1 582 453 987 | 1 225 991 549 | 356 462 438 | 35 462 438 |
-<!-- /tableau -->
 
-Source : Loi de finances initiale pour 2016, rapport annuel de performance du programme 190 pour 2015, MEEM/CGDD/DRI et Cour d’après Chorus * Crédits mis en réserve - crédits dégelés. ** Les versements au CEA prennent en compte la mesure de périmètre, qui s'est traduite par une hausse de 321 M€.
+- **Source** : Loi de finances initiale pour 2016, rapport annuel de performance du programme 190 pour 2015, MEEM/CGDD/DRI et Cour d’après Chorus * Crédits mis en réserve - crédits dégelés. ** Les versements au CEA prennent en compte la mesure de périmètre, qui s'est traduite par une hausse de 321 M€.
+<!-- /tableau -->
 
 <!-- p. 91 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE « RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR » 91 -->
@@ -2194,7 +2139,7 @@ Source : Loi de finances initiale pour 2016, rapport annuel de performance du pr
 a) L’évolution des SCSP et autres subventions depuis 2014 :
 
 <!-- tableau id=p091-t280 pages=91 -->
-Tableau 18 : Evolution des subventions aux opérateurs (CP) – Périmètre courant (en €):
+- **Titre** : Tableau 18 : Evolution des subventions aux opérateurs (CP) – Périmètre courant (en €):
 
 |  | Exec. 2014 | LFI 2015 | Exec. 2015 | LFI 2016 | Exec 2016 | LFI 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2248,18 +2193,16 @@ Le CNES et le CEA sont des opérateurs multi-imputés, recevant la majeure parti
 <!-- p. 93 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE « RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR » 93 -->
 
-###### Tableau n° 25 : évolution des subventions aux opérateurs (CP) – Périmètre courant
-
 <!-- tableau id=p093-t215 pages=93 -->
-Tableau n° 25 : évolution des subventions aux opérateurs (CP) – Périmètre courant
+- **Titre** : Tableau n° 25 : évolution des subventions aux opérateurs (CP) – Périmètre courant
 
 | En M€ | Exec. 2014 | LFI 2015 | Exec 2015 | LFI 2016 | Exec 2016 | LFI 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
 | SCSP (CP) | 11,81 | 33,32 | 32,88 | 27,32 | 64,78 | 73,14 |
 | Autres subventions (CP) (*) | 49,26 | 158,76 | 150,85 | 152,76 | 101,89 | 106,93 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après des données du ministère. (*) : dotation en fonds propres au CNES.
+- **Source** : Cour des comptes d’après des données du ministère. (*) : dotation en fonds propres au CNES.
+<!-- /tableau -->
 
 La diminution des subventions en exécution 2014 s’explique par la loi de finances rectificative du 8 août 2014 annulant 132 M€ de crédits sur le programme 191. Les projets lancés et financés par le programme ont été poursuivis grâce au financement du programme d’investissements d’avenir Recherche duale pour le même montant.
 
@@ -2276,10 +2219,8 @@ Les dotations de la LFI à Universcience progressent d’environ 4,5 %, malgré 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
 
-###### Tableau n° 26 : dotations d’Universcience (en k€)
-
 <!-- tableau id=p094-t194 pages=94 -->
-Tableau n° 26 : dotations d’Universcience (en k€)
+- **Titre** : Tableau n° 26 : dotations d’Universcience (en k€)
 
 |  |  | LFI 2015 | Exécution 2015 | LFI 2016 | Exécution 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -2289,41 +2230,37 @@ Tableau n° 26 : dotations d’Universcience (en k€)
 |  | CP | 10 553 | 8 935 | 15 558 | 13 208 |
 |  | AE | 108 518 | 102 712 | 113 303 | 107 493 |
 | Total | CP | 108 353 | 102 762 | 113 358 | 107 392 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après lois de finances, Chorus et données du MCC.
+- **Source** : Cour des comptes d’après lois de finances, Chorus et données du MCC.
+<!-- /tableau -->
 
 Cette évolution se confirme en exécution et on constate une augmentation des consommations de dotations en fonds propres depuis 2013. Elle correspond au financement des enjeux immobiliers de l’établissement, à court et moyen terme. Au-delà des conséquences en gestion 2016 d’un incendie ayant endommagé, fin août 2015, des espaces en chantier de la Cité des sciences et de l’industrie, les projets de rénovation spécifiques aux deux sites de l’établissement se poursuivent. En particulier, des études de programmation sont conduites par l’OPPIC en vue de la réhabilitation envisagée pour la Cité des sciences et de l’industrie. Cette augmentation devrait ralentir en 2017, la budgétisation revenant à des niveaux voisins de 2015.
 
-###### Graphique n° 5 : évolution des consommations d’AE et de CP au titre des dotations en fonds propres d’Universcience (en M€)
-
 <!-- tableau id=p094-t507 pages=94 -->
-Graphique n° 5 :  évolution des consommations d’AE et de CP au titre des dotations en fonds propres d’Universcience (en M€)
+- **Titre** : Graphique n° 5 :  évolution des consommations d’AE et de CP au titre des dotations en fonds propres d’Universcience (en M€)
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
 | 15 10 5 0 | 2013 | 2014 | 2015 | 2016 | AE CP |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après LFI et Chorus. Pour 2016, les données prévisionnelles sont tirées du PLF
+- **Source** : Cour des comptes d’après LFI et Chorus. Pour 2016, les données prévisionnelles sont tirées du PLF
+<!-- /tableau -->
 
 Sur ce programme, on relève également une progression en exécution des dépenses consacrées à la recherche culturelle, malgré une budgétisation stabilisée.
 
 <!-- p. 95 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE « RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR » 95 -->
 
-###### Tableau n° 27 : évolution des dépenses de recherche culturelle d’Universcience (en k€)
-
 <!-- tableau id=p095-t215 pages=95 -->
-Tableau n° 27 :  évolution des dépenses de recherche culturelle d’Universcience (en k€)
+- **Titre** : Tableau n° 27 :  évolution des dépenses de recherche culturelle d’Universcience (en k€)
 
 |  | LFI 2015 | Exécution 2015 | LFI 2016 | Exécution 2016 | LFI 2015-2016 | Exécution 2015-2016 |
 | --- | --- | --- | --- | --- | --- | --- |
 | AE | 8 860 | 9 305 | 8 825 | 9 426 | -0,4% | 1,3% |
 | CP | 8 940 | 9 305 | 8 786 | 9 643 | -1,7% | 3,6% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après lois de finances et Chorus.
+- **Source** : Cour des comptes d’après lois de finances et Chorus.
+<!-- /tableau -->
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
@@ -2332,10 +2269,8 @@ Source : Cour des comptes d’après lois de finances et Chorus.
 
 ###### 1. Panorama des dépenses fiscales de la MIRES
 
-###### Tableau n° 28 : nombre et montants (en M€) des dépenses fiscales de la MIRES
-
 <!-- tableau id=p096-t267 pages=96 -->
-Tableau n° 28 : nombre et montants (en M€) des dépenses fiscales de la MIRES
+- **Titre** : Tableau n° 28 : nombre et montants (en M€) des dépenses fiscales de la MIRES
 
 |  | Dépenses rattachées à titre principal › Nombre de dispositifs | Dépenses rattachées à titre principal › Montant total (*) | Dépenses rattachées à titre subsidiaire › Nombre de dispositifs | Dépenses rattachées à titre subsidiaire › Montant total | Total › Nombre de dispositifs | Total › Montant total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2346,9 +2281,9 @@ Tableau n° 28 : nombre et montants (en M€) des dépenses fiscales de la MIRES
 | 2015 | 16 | 5950 | 8 | 3574 | 24 | 9524 |
 | 2016 | 16 | 6334 | 8 | 3661 | 24 | 9995 |
 | 2017 | 15 | 6134 | 8 | 3762 | 23 | 9896 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les lois de finances (Voies et moyens tome 2). (*) Le dernier chiffrage connu est retenu.
+- **Source** : Cour des comptes d’après les lois de finances (Voies et moyens tome 2). (*) Le dernier chiffrage connu est retenu.
+<!-- /tableau -->
 
 Le nombre des dépenses fiscales rattachées à la MIRES reste stable en 2016, tandis que leur montant continue de progresser. Les derniers chiffrages du PLF 2017, qui intègrent la suppression d’un dispositif sur le programme 192,  montrent un recul de l’ordre de 100 M€.
 
@@ -2384,10 +2319,8 @@ Comme le montre le tableau ci-après, les projets de loi de finances PLF N ont s
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
 
-###### Tableau n° 29 : évolution de la dépense fiscale liée au CIR dans les LFI successives
-
 <!-- tableau id=p098-t206 pages=98 -->
-Tableau n° 29 : évolution de la dépense fiscale liée au CIR dans les LFI successives
+- **Titre** : Tableau n° 29 : évolution de la dépense fiscale liée au CIR dans les LFI successives
 
 | LFI \\ millésime | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2398,9 +2331,9 @@ Tableau n° 29 : évolution de la dépense fiscale liée au CIR dans les LFI suc
 | chiffrage PLF 2015 | - | - | - | 3269 | 5550 | 5340 | - | - |
 | Chiffrage PLF 2016 | - | - | - | - | 5108 | 5270 | 5510 | - |
 | Chiffrage PLF 2017 | - | - | - | - | - | 5094 | 5420 | 5505 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les fascicules Voies et Moyens, tome 2.
+- **Source** : Cour des comptes d’après les fascicules Voies et Moyens, tome 2.
+<!-- /tableau -->
 
 Le chiffrage de la prévision de dépense fiscale du CIR est rendu délicat par une série d’incertitudes. La première réside dans le décalage temporel entre le fait générateur de la créance et son chiffrage définitif. La seconde réside dans l’estimation du passage de la créance à la dépense fiscale, et notamment dans le chiffrage du dispositif de remboursement immédiat du CIR, pérennisé au profit des PME à compter du 1er janvier 2011.
 
@@ -2413,18 +2346,16 @@ De tels ajustements des prévisions s’expliquent par l’actualisation des don
 <!-- p. 99 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE « RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR » 99 -->
 
-###### Tableau n° 30 : évolution des créances et dépenses fiscale du CIR (en M€)
-
 <!-- tableau id=p099-t216 pages=99 -->
-Tableau n° 30 : évolution des créances et dépenses fiscale du CIR (en M€)
+- **Titre** : Tableau n° 30 : évolution des créances et dépenses fiscale du CIR (en M€)
 
 | Année | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Créance fiscale | 4500 | 4700 | 5660 | 5270 | 5570 | 5800 | 5700 | 5900 | 6000 |
 | Dépense fiscale | 1500 | 6200 | 4900 | 3070 | 3370 | 3269 | 5108 | 5270 | 5510 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des lois de finances et de données de la DGRI et de la DLF.
+- **Source** : Cour des comptes à partir des lois de finances et de données de la DGRI et de la DLF.
+<!-- /tableau -->
 
 c) Modalités de chiffrage retenues en PLF 2017
 
@@ -2509,10 +2440,8 @@ Comme pour le PIA 1, le suivi des crédits du PIA2 est effectué conjointement p
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
 
-###### Tableau n° 33 : évolution des enveloppes de crédits issus des PIA (périmètre MIRES, en M€)
-
 <!-- tableau id=p104-t206 pages=104 -->
-Tableau n° 33 :  évolution des enveloppes de crédits issus des PIA (périmètre MIRES, en M€)
+- **Titre** : Tableau n° 33 :  évolution des enveloppes de crédits issus des PIA (périmètre MIRES, en M€)
 
 | Programme support de l'ouverture des crédits | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2529,9 +2458,9 @@ Tableau n° 33 :  évolution des enveloppes de crédits issus des PIA (périmèt
 | Programme 410 - Recherche dans le domaine de l'aéronautique | - |  |  |  | 1220 | 1009 | 1 009 |
 | sous-total PIA 2 | - |  |  |  | 5335 | 4996 | 5 185 |
 | Total PIA | 21900 | 21900 | 21900 | 21863 | 27383 | 27044 | 26884 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après le rapport annexé au PLF 2017 (« jaune ») relatif à la mise en œuvre des investissements d’avenir. Note : les programmes mentionnés dans ce tableau n’existent plus. Le PIA est en effet géré par des opérateurs, en dehors du budget général. Les programmes indiqués sont ceux qui ont permis de réaliser les versements initiaux aux opérateurs lors du lancement des PIA 1 et 2, respectivement en 2010 et en 2014.
+- **Source** : Cour des comptes, d’après le rapport annexé au PLF 2017 (« jaune ») relatif à la mise en œuvre des investissements d’avenir. Note : les programmes mentionnés dans ce tableau n’existent plus. Le PIA est en effet géré par des opérateurs, en dehors du budget général. Les programmes indiqués sont ceux qui ont permis de réaliser les versements initiaux aux opérateurs lors du lancement des PIA 1 et 2, respectivement en 2010 et en 2014.
+<!-- /tableau -->
 
 ###### 3. Les redéploiements (et rétablissements) de crédits opérés en 2016
 
@@ -2568,10 +2497,8 @@ a) Détail des redéploiements :
 
 Avec 148,5 M€ pour les actions relevant du MENESR, les montants de redéploiement diminuent en 2016. Ils étaient en effet de 246 M€ en 2015 (dont 81 M€ de dotations consomptibles (DC) et 165 M€ de dotations non consomptibles (DNC)). Le tableau ci-dessous retrace l'ensemble des mouvements effectués au cours de l'année 2016.
 
-###### Tableau n° 34 : redéploiements de crédits entre les différentes actions ou programmes des PIA 1 et 2 (périmètre MIRES).
-
 <!-- tableau id=p105-t563 pages=105 -->
-Tableau n° 34 :  redéploiements de crédits entre les différentes actions ou programmes des PIA 1 et 2 (périmètre MIRES).
+- **Titre** : Tableau n° 34 :  redéploiements de crédits entre les différentes actions ou programmes des PIA 1 et 2 (périmètre MIRES).
 
 | Actions contributrices | Opérateur "donneur" | Montant redéployé (M€) | Actions bénéficiaires | Opérateur "receveur" | Nature de crédits | Montant redéployé (M€) | N° de programme du versement | LFR / hors LFR |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2584,9 +2511,9 @@ Tableau n° 34 :  redéploiements de crédits entre les différentes actions ou 
 | IDEX PIA 2 | ANR | 31 | Instituts Convergences (PIA 2) | ANR | subvention | 31 | NA | hors LFR |
 | IDEX PIA 2 | ANR | 8 | IDEX Campus numériques (DUNE) (PIA 2) | ANR | subvention | 8 | NA | hors LFR |
 |  |  | 148,5 |  |  |  | 148,5 |  |  |
-<!-- /tableau -->
 
-Source : MENESR
+- **Source** : MENESR
+<!-- /tableau -->
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
@@ -2601,10 +2528,8 @@ b) Le recours au rétablissement de crédits
 
 Depuis 2013, près de 150 M€ de crédits extrabudgétaires ont donné lieu à une procédure de rétablissements de crédits sur les programmes MIRES relevant du MENESR.
 
-###### Tableau n° 35 : mouvements de rétablissements de crédits (programmes MIRES sous responsabilité MENESR, 2013-2016)
-
 <!-- tableau id=p106-t518 pages=106 -->
-Tableau n° 35 : mouvements de rétablissements de crédits (programmes MIRES sous responsabilité MENESR, 2013-2016)
+- **Titre** : Tableau n° 35 : mouvements de rétablissements de crédits (programmes MIRES sous responsabilité MENESR, 2013-2016)
 
 | Année | Action source | Action cible | Programme sur lequel ont été rétablis les crédits | Montant du redéploiement (en M€) | Cumul (M€) |
 | --- | --- | --- | --- | --- | --- |
@@ -2633,19 +2558,17 @@ Pour 2016, des annulations ont été enregistrées en LFR du 29 décembre 2016 s
 
 Par ailleurs, hors MENESR, le programme 192 a été prélevé, via un rétablissement de crédits de 5M€, au bénéfice de l’action « Projets structurants des pôles de compétitivité », rattachée au programme 134 - Développement des entreprises et du tourisme de la mission Économie.
 
-###### Tableau n° 36 : redéploiements correspondant aux rétablissements de crédits du PIA sur les programmes de la MIRES en 2016
-
 <!-- tableau id=p107-t393 pages=107 -->
-Tableau n° 36 : redéploiements correspondant aux rétablissements de crédits du PIA sur les programmes de la MIRES en 2016
+- **Titre** : Tableau n° 36 : redéploiements correspondant aux rétablissements de crédits du PIA sur les programmes de la MIRES en 2016
 
 | Action source › KETs et | Programme sur lequel ont été rétablis les crédits › 172 - Recherches scientifiques et | Action cible › Innovation numérique | Programme de destination › 214 - Soutien de la | Rétablissement de crédits nécessaire en LFR | Montant redéployé (M€) |
 | --- | --- | --- | --- | --- | --- |
 | IDEX | pluridisciplinaires technologiques | pour l'excellence éducative | politique de l'éducation nationale | 6,5 M€ | 56,5 |
 |  | 192 - Recherche et enseignement supérieur | Projets structurants des | 134 - Développement |  |  |
 | FISO (PRI) | en matière économique et industrielle | pôles de compétitivité (PSPC) | des entreprises et du tourisme | 5 M€ | 5 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ###### 4. Les données d’exécution financière des actions des PIA 1 et 2
 
@@ -2657,10 +2580,8 @@ La DNC est présentée pour information. Hormis quelques actions du PIA, la ress
 
 108 COUR DES COMPTES
 
-###### Tableau n° 37 : suivi financier du PIA (périmètre MIRES)
-
 <!-- tableau id=p108-t204 pages=108 -->
-Tableau n° 37 : suivi financier du PIA (périmètre MIRES)
+- **Titre** : Tableau n° 37 : suivi financier du PIA (périmètre MIRES)
 
 |  |  |  |  | Ressource DC + iDNC | Décisions PM DNC | Décisions PM DC + iDNC | % Décisi ons PM / Resso urce | Conventionné DC + iDNC | % Conventio nné / Ressourc e | Total Décaissem ents hors DNC | % Décaiss ements / Ressou rce |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2681,7 +2602,7 @@ Tableau n° 37 : suivi financier du PIA (périmètre MIRES)
 MISSION INTERMINISTÉRIELLE « RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR »
 
 <!-- tableau id=p109-t176 pages=109 -->
-109
+- **Titre** : 109
 
 |  |  |  | Ressource DC + iDNC | Décisions PM DNC | Décisions PM DC + iDNC | % Décisi ons PM / Resso urce | Conventionné DC + iDNC | % Conventio nné / Ressourc e | Total Décaissem ents hors DNC | Total Décaissem ents hors DNC | % Décaiss ements / Ressou rce |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2768,7 +2689,7 @@ Instituts convergences 70 845 501 € S/Total Ecosystèmes
 1 902 815 573 € 0 € 179 900 000 € 9% 40 340 000 € 7% 146 911 185 € 8%
 
 <!-- tableau id=p110-t378 pages=110 -->
-d'excellence
+- **Titre** : d'excellence
 
 |  |
 | --- |
@@ -2785,7 +2706,7 @@ d'excellence
 MISSION INTERMINISTÉRIELLE « RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR »
 
 <!-- tableau id=p111-t176 pages=111 -->
-111
+- **Titre** : 111
 
 |  |  |  |  |  | Ressource DC + iDNC | Décisions PM DNC | Décisions PM DC + iDNC | % Décisi ons PM / Resso urce | Conventionné DC + iDNC | % Conventio nné / Ressourc e | Total Décaissem ents hors DNC | % Décaiss ements / Ressou rce |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2864,7 +2785,7 @@ S/Total Recherche dans
 le domaine de l'aéronautique
 
 <!-- tableau id=p112-t320 pages=112 -->
-1 008 500 000 €
+- **Titre** : 1 008 500 000 €
 
 |  |
 | --- |
@@ -2901,10 +2822,8 @@ En outre, comme en 2015, une procédure de passer-outre a dû être mise en œuv
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
 
-###### Tableau n° 38 : refus de visa d’engagements par le CBCM du MENESR au titre des OSI (programme 172)
-
 <!-- tableau id=p114-t206 pages=114 -->
-Tableau n° 38 : refus de visa d’engagements par le CBCM du MENESR au titre des OSI (programme 172)
+- **Titre** : Tableau n° 38 : refus de visa d’engagements par le CBCM du MENESR au titre des OSI (programme 172)
 
 | Bénéficiaire | Objet de l'acte juridique | Date | Observations | Montant (€ ou devise) |
 | --- | --- | --- | --- | --- |
@@ -2921,9 +2840,9 @@ Tableau n° 38 : refus de visa d’engagements par le CBCM du MENESR au titre de
 | CNRS | TGIR ESS Arrêté attributif subvention | 25-janv.-16 |  | 10 231 000 |
 |  | DPG de l'enseignement |  | Insoutenabilité |  |
 | - | supérieur et de la recherche | 2 & 3-mars-16 | de la programmation | - |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données du CBCM
+- **Source** : Cour des comptes d’après données du CBCM
+<!-- /tableau -->
 
 De même, concernant le programme 193, la programmation 2016 examinée lors du DPG, excédait de 77,9 M€ les crédits disponibles, compte non tenu d’engagements antérieurs à 2010 au titre de la « dette » de contribution de la France auprès de l’agence spatiale européenne (ESA), pour 48,4 M€. L’impasse peut donc être évaluée à 126,3 M€.
 
@@ -3023,10 +2942,8 @@ Une ventilation synthétique des postes de dépenses et financements français a
 <!-- p. 118 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
 
-###### Tableau n° 39 : Programmes souscrits par la France (actualisation CA de décembre 2016)
-
 <!-- tableau id=p118-t206 pages=118 -->
-Tableau n° 39 : Programmes souscrits par la France (actualisation CA de décembre 2016)
+- **Titre** : Tableau n° 39 : Programmes souscrits par la France (actualisation CA de décembre 2016)
 
 | P M T ESA : 2013 (définitif) M€ % thèmes et secteurs ( M € ; HT ) | 2014 (définitif) 2015 (définitif) 2016 2017 2018 2019 M€ % M€ % M€ % M € % M€ % M € % |
 | --- | --- |
@@ -3056,9 +2973,9 @@ Tableau n° 39 : Programmes souscrits par la France (actualisation CA de décemb
 | Pduits cessions titres Arianespaces - LEE |
 | Augmentation de la dette ESA |
 | évolution de la "dette" ESA -74,08 -164,01 -186,88 -288,00 -57,67 0,00 696,56 532,55 345,67 57,67 0,00 0,00 > D ette ESA en fin d'année ( M € ) |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après PMT ESA – déc. 2016
+- **Source** : Cour des comptes d’après PMT ESA – déc. 2016
+<!-- /tableau -->
 
 <!-- p. 119 -->
 <!-- entete-page: MISSION INTERMINISTÉRIELLE « RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR » 119 -->
@@ -3406,10 +3323,8 @@ Les réalisations enregistrées sur les sous-indicateurs de l’indicateur 1.1, 
 
 L’appréciation de cette évolution au sein de l’Union européenne confirme le recul relatif de la production scientifique française, dans un contexte de rattrapage scientifique important de certains des États membres, qui ont bénéficié de la construction de l’Espace européen de la recherche et de la collaboration budgétaire dans le cadre des PCRDT. Ce moindre dynamisme apparent de la production française doit être relativisé, d’après le ministère, par la progression du nombre absolu de publications et la non prise en compte, dans ces analyses bibliométriques, des sciences humaines et sociales.
 
-###### Tableau n° 40 : Production scientifique mondiale (2010-2014)
-
 <!-- tableau id=p135-t341 pages=135 -->
-Tableau n° 40 :  Production scientifique mondiale (2010-2014)
+- **Titre** : Tableau n° 40 :  Production scientifique mondiale (2010-2014)
 
 | Part mondiale (%) de publications France | + | 2010 4,1 | 2012 3,7 | évolution 2013 2012/2010 (%) -8 3,6 | évolution 2013 2012/2010 (%) -8 3,6 | évolution 2014 2013/2010 (%) -12 3,5 | évolution 2014 2013/2010 (%) -12 3,5 | évolution 2014/2010 (%) -15 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3427,9 +3342,9 @@ Tableau n° 40 :  Production scientifique mondiale (2010-2014)
 | États-Unis |  | 22,5 | 21,1 | -6 | 20,2 | -10 | 19,7 | -12 |
 | Union | européenne à 28 | 31,6 | 29,9 | -6 | 29,2 | -8 | 28,7 | -10 |
 | Monde |  | 100,0 | 100,0 | 0 | 100,0 | 0 | 100,0 | 0 |
-<!-- /tableau -->
 
-Source : MENESR
+- **Source** : MENESR
+<!-- /tableau -->
 
 Relativement aux deux grandes nations scientifiques comparables à la France en Europe (Royaume-Uni et Allemagne) on constate une baisse plus marquée de la part des productions européennes. La production française reste donc en retrait de celle de ces deux pays, pesant nettement moins d’un tiers de l’ensemble.
 

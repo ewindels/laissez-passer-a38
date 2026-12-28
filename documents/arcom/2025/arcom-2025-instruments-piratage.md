@@ -28,7 +28,6 @@ Les enjeux et les différents instruments de lutte contre le piratage dans les s
 # Mo
 
 <!-- p. 2 -->
-<!-- pied-page: 2 -->
 
 © Arcom
 
@@ -57,7 +56,6 @@ Les enjeux et les différents instruments de lutte contre le piratage dans les s
 
 <!-- p. 4 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 4 -->
 
 <!-- sommaire -->
 - Conclusion — p. 63
@@ -73,7 +71,6 @@ Les enjeux et les différents instruments de lutte contre le piratage dans les s
 
 <!-- p. 5 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 5 -->
 
 # Synthèse
 
@@ -81,7 +78,6 @@ L'étude réalisée par l'Arcom à la demande de la présidente de la commission
 
 <!-- p. 6 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 6 -->
 
 400 millions d’euros correspondant à des cotisations sociales et des recettes fiscales, notamment de TVA, non perçues. S’il résulte de ces constats qu’un certain nombre d’évolutions est indispensable pour permettre aux pouvoirs publics de mieux répondre aux atteintes aux droits des créateurs de contenus culturels et sportifs en ligne, de telles améliorations ne pourront se faire sans adaptations du cadre juridique en vigueur. Les propositions formulées dans ce rapport s'articulent ainsi autour de trois axes principaux.
 
@@ -91,7 +87,6 @@ Les procédures de blocage des services illicites doivent être simplifiées. Pl
 
 <!-- p. 7 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 7 -->
 
 #### Troisième axe : mobiliser davantage le droit pénal et le droit européen
 
@@ -101,13 +96,11 @@ L'action pénale demeure indispensable pour cibler directement les services illi
 
 <!-- p. 8 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 8 -->
 
 La recherche d’une plus grande efficacité dans la lutte contre le piratage en ligne ne peut se faire à l’aune de réformes seulement paramétriques. Il convient en effet de privilégier une intervention publique à la fois plus réactive et flexible, ce qui implique de revoir intrinséquement les prérogatives du régulateur. Dans cette optique, un nouveau modèle peut être envisagé, au travers notamment de procédures administratives simplifiées, de l’implication forte d’acteurs volontaires (ayants droit, fournisseurs d’accès, hébergeurs, etc.) et du renforcement des pouvoirs de l’Arcom. Un tel cadre constituerait une avancée systémique possible, même si une attention particulière devrait aussi être portée sur les modalités d’exécution de ce dispositif pour que celui-ci s’inscrive en pleine conformité avec les normes constitutionnelles et européennes.
 
 <!-- p. 9 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 9 -->
 
 # Introduction
 
@@ -117,13 +110,11 @@ Par lettre du 2 juin 2025, la présidente de la commission des affaires culturel
 
 <!-- p. 10 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 10 -->
 
 [^7]: 7 Internet Protocol Television. 8 Arcom (2024), « étude d’impact socioéconomique sur l’industrie audiovisuelle et les finances publiques de la consommation illicite en ligne », Essentiel 18, novembre 2024, https://www.arcom.fr/se-documenter/etudes-et-donnees/etudes-bilans-et-rapports-de-larcom/bilan-2024-de-larcom-sur-la-lutte-contre-le-piratage 9 L’estimation du manque à gagner pour les finances publiques comprend les taxes qui auraient été collectées, ainsi que les cotisations sociales et impôts qui auraient été perçus au titre des emplois supplémentaires créés en cas de report de la consommation vers l’offre légale.
 
 <!-- p. 11 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 11 -->
 
 Aux effets financiers sur les industries culturelle et l’écosystème sportif et sur les finances publiques s’ajoute le coût de la lutte contre le piratage, tant pour les titulaires de droits que pour les institutions publiques. En particulier, la pérennité de la procédure de réponse graduée, dont le coût reste élevé pour l’Arcom, même au regard de son efficacité notoire sur les usages illicites en pair à pair (diminution de 80 % entre 2009 et 2025), peut susciter des questions légitimes dans un contexte budgétaire contraint. Si cette procédure, qui repose sur des avertissements envoyés au titulaire de la connexion internet utilisée à des fins illicites, est aujourd’hui le seul vecteur de communication au public et qu’elle atteint son objectif pédagogique avec efficacité, les coûts de fonctionnement induits sont importants, surtout concernant l’indemnisation des FAI pour les demandes d’identification des abonnés10 et le fonctionnement du système d’information de l’Autorité. Par ailleurs, à droit constant, le cadre législatif et règlementaire pourrait peser à terme sur l’efficacité des futures actions anti-piratage. À cet égard, l’appréciation qu’aura le Conseil d’Etat quant à la conformité de la procédure de réponse graduée aux exigences résultant de la jurisprudence de la Cour de justice de l’Union européenne (CJUE)11 pourrait nécessiter des adaptations substantielles. Pour les compétitions sportives, depuis la loi n° 2021-1382 du 25 octobre 2021, les articles L. 333-10 et suivants du code du sport instaurent un mécanisme original de lutte contre les retransmissions illicites de manifestations et de compétitions sportives, celui de « l’injonction dynamique » (cf. annexes). Ce dispositif est efficace mais un dispositif d’automatisation des mesures « en temps réel » pourrait être envisagé pour l’améliorer. Une telle nouvelle mesure, portée par la proposition de loi sénatoriale relative à l'organisation, à la gestion et au financement du sport professionnel12 qui sera examinée plus en détail dans la suite de ce rapport, ne s’inscrit toutefois pas dans un cadre juridique vierge mais s’insère dans un ensemble normatif visant à assurer un juste équilibre entre un objectif et une liberté constitutionnellement garantis : d’une part, l’objectif de  sauvegarde de l’ordre public, d’autre part la liberté de communication en ligne, à laquelle il est portée atteinte lorsqu’est bloqué l’accès à des services de communication en ligne. Des adaptations sont également en cours dans la protection des contenus culturels, pour faciliter le recours au dispositif de lutte contre les sites miroirs et son optimisation. D’autres évolutions apparaissent souhaitables comme une meilleure coordination de l’action pénale à l’encontre des services illicites ou l’extension à d’autres intermédiaires des mesures d’injonction dynamique (par le recours aux accords volontaires) ou enfin le renforcement de la sensibilisation du grand public. Devant la diversification des usages illicites et les enjeux socioéconomiques et juridiques qu’ils soulèvent, il convient de privilégier une intervention publique à la fois réactive et flexible afin de garantir la protection effective des droits sur les contenus culturels et sportifs, tout en veillant au respect des droits et libertés fondamentaux. Jusqu’à présent, la complémentarité entre les actions judiciaires et la régulation administrative a permis d’obtenir de bons résultats dans la lutte contre le piratage en ramenant en 2024 l’audience des services illicites de streaming, de téléchargement direct et de pair à pair, principalement utilisé dans le piratage audiovisuel, à des niveaux les plus bas jamais mesurés, après des baisses significatives enregistrées en 2022 et 2023. Cependant, le maintien d’un taux déclaratif de consommation illicite à un niveau encore élevé en 2025, du fait du développement de protocoles illicites et de modes de contournement des mesures de lutte contre le piratage, appelle à faire évoluer davantage les mesures prises par les pouvoirs publics pour renforcer leur agilité et leur efficacité face à la résilience de cet écosystème illicite. Dans cette optique, la première partie du rapport rappelle le fonctionnement des outils classiques dédiés à la protection des contenus culturels et sportifs en ligne. La deuxième partie prend appui sur des exemples européens et décrit les enjeux liés à l’adaptation des actions combinées du régulateur et de l’autorité judiciaire dans un environnement numérique en constante évolution. Enfin, la dernière partie vise à identifier les contours d’un modèle élargi de régulation en vue, de simplifier et de moderniser le modèle actuel mis en œuvre par l’Arcom, d’encourager l’autorégulation et l’implication volontaires des services intermédiaires, et, enfin, de mobiliser davantage le droit européen et le droit pénal.
 
@@ -131,7 +122,6 @@ Aux effets financiers sur les industries culturelle et l’écosystème sportif 
 
 <!-- p. 13 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 13 -->
 
 I. L’évolution de la lutte contre le piratage : de la sensibilisation des internautes aux blocages dynamiques des sites illicites
 
@@ -147,7 +137,6 @@ Les titulaires de droits ont la possibilité d’initier des actions pénales af
 
 <!-- p. 14 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 14 -->
 
 Ces procédures ne visent pas directement à engager la responsabilité de l’administrateur du service illicite concerné ni de la partie chargée de mettre en œuvre ces mesures de blocage ou de déréférencement. C’est pourquoi, elles ont été plébiscitées par les titulaires de droits et se sont révélées efficaces contre des services portant atteinte aux droits d’auteur, notamment lorsqu’ils sont hébergés à l’étranger, permettant ainsi d’obtenir des résultats notables dans la réduction des pratiques illicites à partir du territoire national. Un exemple marquant parmi les nombreuses actions en cessation est celle relative au site « The Pirate Bay »14 : à la demande de la Société civile des producteurs phonographiques (SCPP), le tribunal de grande instance de Paris a enjoint aux FAI - Orange, Bouygues Télécom, Free et SFR - de prendre toutes les mesures nécessaires pour bloquer l’accès non seulement au site principal, mais aussi à ses sites dits miroirs de redirection et aux serveurs « proxy », et ce, pour une durée de douze mois. Ces procédures sont aujourd’hui encore largement utilisées par les titulaires de droits des secteurs du cinéma et de l’audiovisuel mais aussi ceux du jeu vidéo et de l’édition, dont plus particulièrement celui du manga15. Afin de renforcer l’effet de ces mesures contre le piratage, les procédures judiciaires ont concomitamment été couplées avec une approche plus pédagogique visant à responsabiliser les internautes. La procédure de réponse graduée, instituée par les lois n° 2009-669 du 12 juin 2009 favorisant la diffusion et la protection de la création sur internet (dite loi Hadopi 1) et n° 2009-1311 du 28 octobre 2009 relative à la protection pénale de la propriété littéraire et artistique sur internet (dite loi Hadopi 2), a dès lors constitué un exemple original de collaboration entre l’autorité administrative et l’autorité judiciaire. Ce mécanisme de prévention doit être initié par les ayants droit, en vertu de l’article L. 331-19 du CPI, après que ces derniers ont constaté des faits de mise à disposition par un internaute d’œuvres protégées sur les réseaux pair à pair16 (P2P). Sur la base des constats qui lui sont ainsi fournies et les données qu’ils comportent, tout particulièrement l’adresse IP de l’abonné à internet concerné, l’Arcom (et précédemment l’Hadopi) peut solliciter des FAI l’identification de cet abonné. Après deux avertissements suivis de réitérations, une lettre de notification est envoyée, informant le titulaire de l’abonnement que des mises en partage d’œuvres protégées ont à nouveau été opérées depuis sa connexion et qu’il est passible de sanctions pénales17. Le membre de l'Arcom chargé de la mission de protection des œuvres peut ensuite décider de transmettre le dossier de l’abonné aux pratiques de piratage persistantes au procureur de la République compétent sur le fondement de la contravention de négligence caractérisée qui sanctionne le titulaire d’abonnement à internet n’ayant pas empêché l’utilisation de sa connexion à des fins de contrefaçon malgré les avertissements envoyés par l’Arcom18. Il encourt alors une peine maximale de 1 500 euros (ou 7 500 euros s’agissant d’une personne morale). Le fondement de la transmission des dossiers à l’autorité judiciaire peut aussi être celui du délit de contrefaçon. L’auteur des mises à disposition contrefaisantes  (et non plus l’abonné à internet dont la connexion a permis ces mises à disposition) alors identifié lors de l’enquête encourt une peine maximale de trois ans d’emprisonnement et de 300 000 euros d’amende (ou 1 500 000 euros s’agissant d’une personne morale). L’ensemble de ces mesures judiciaires et administratives ont permis des résultats significatifs. En particulier, la procédure de réponse graduée a fait ses preuves : à chaque étape de la procédure, 75 % des abonnés avertis ne réitèrent plus, si bien que le recours au pair à pair a sensiblement baissé parmi les modes de consommation illicite (8,3 millions d’internautes en 2009, réduits à 1,3 million en 2025, soit une baisse de plus de 80 % en plus de seize ans). En outre, l’effet dissuasif de cette procédure se constate au regard du nombre de saisines reçues des titulaires de droits qui a fortement diminué ces dernières années (2,3 millions en 2024 contre plus de 14 millions en 2018), même si cette baisse peut également s’expliquer par l’essor du streaming et du téléchargement direct, en lien avec la progression des débits internet – débit relativement faible dans les années 2000 et 2010, quand le pair à pair se développait fortement. En 2025, on note que 17 %19 des Français ont reçu personnellement ou connaissent quelqu’un ayant reçu un avertissement de la part de l’Arcom (ou anciennement de la part de l’Hadopi). De même, les résultats du baromètre 2025 sur l’impact de la réponse graduée montrent que la réception des recommandations par les titulaires d’un abonnement à internet produit des effets non négligeables. Ces derniers prennent en effet des mesures concrètes pour mettre un terme aux actes de contrefaçon à la suite de la réception d’un avertissement de l’Arcom :  60 % en ont parlé autour d’eux, 65 % ont diminué leur consommation illicite de biens culturels dématérialisés, 57 % se sont tournés vers une offre légale, 50 % ont désinstallé les logiciels de pair à pair utilisés aux fins de piratage, 39 % ont paramétré et sécurisé leur wifi, 33 % ont mis en place un contrôle parental. Enfin, les suites judiciaires portées à la connaissance de l’Arcom sont également en progression : on dénombre 999 suites reçues en 2024 (contre 838 en 2023). Parmi les suites connues en 2024, près de la moitié a donné lieu à des sanctions pécuniaires, l’autre moitié regroupant les alternatives aux poursuites et les classements sans suite, cette tendance s’amplifiant sur le 1er semestre 2025 (les seules sanctions pécuniaires représentant même un peu plus de la moitié des suites connues). Cette tendance positive s’est accompagnée au fil des années d’une réorganisation des pratiques illicites : le recours au streaming et au téléchargement direct a progressé – 23 % des internautes ayant des pratiques illégales y avaient recours en 2009 contre 80 % en 2025 - tandis que le pair à pair diminuait dans le même temps : s’il était le mode d’accès illicite majoritaire en 2009 (utilisé par 73 % des internautes illicites), il ne concerne plus que 18 % de ces mêmes internautes (Figure 1, données non encore publiées).
 
@@ -155,13 +144,11 @@ Ces procédures ne visent pas directement à engager la responsabilité de l’a
 
 <!-- p. 15 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 15 -->
 
 [^19]: 19 Arcom (2025), « Baromètre de la notoriété de l’Arcom et de l’impact de la réponse graduée 2025 » (non encore publiée).
 
 <!-- p. 16 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 16 -->
 
 ##### Figure 1 : Répartition des audiences moyennes mensuelles des sites et applications
 
@@ -189,7 +176,6 @@ Les répercussions des actions en cessation devant le tribunal judiciaire se son
 
 <!-- p. 17 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 17 -->
 
 ## 1.2 Face à un impératif d’adaptation, la France s’inscrit depuis la loi du 25 octobre 2021 dans un modèle de lutte anti-piratage renouvelé qui renforce les procédures judiciaires et administratives pour mieux cibler les services illicites
 
@@ -203,7 +189,6 @@ Son périmètre est élargi afin de pallier les limites constatées : désormais
 
 <!-- p. 18 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 18 -->
 
 l’autorité administrative de nouveaux moyens d’action s’estt imposée. Avec la loi du 25 octobre 2021, l’Arcom intervient désormais dans le prolongement de l’action judiciaire par le traitement de demandes d’actualisation non coercitives. Pour ce faire, deux procédures distinctes ont été mises en place.
 
@@ -217,7 +202,6 @@ Source : Arcom L’exécution dynamique des décisions judiciaires par l’Arcom
 
 <!-- p. 19 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 19 -->
 
 ##### Figure 3 : schéma récapitulatif de mise en œuvre du dispositif de lutte contre les retransmissions sportives illicites (articles L. 333-10 et L. 333-11 du Code du sport)
 
@@ -227,7 +211,6 @@ Source : Arcom Les dispositions législatives précisent également que les frai
 
 <!-- p. 20 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 20 -->
 
 \3. Enfin, depuis la loi du 25 octobre 2021, l’Arcom est chargée d’établir et de publier, en application de l’article L. 331-25 du CPI, une liste des services portant « atteinte, de manière grave et répétée, aux droits d’auteur ou aux droits voisins ».
 
@@ -237,7 +220,6 @@ Source : Arcom Les dispositions législatives précisent également que les frai
 
 <!-- p. 21 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 21 -->
 
 Cette dernière procédure implique l’intervention d’un rapporteur indépendant de l’Arcom pour le déclenchement et le suivi de celle-ci. La caractérisation de l’illicéité des services mis en cause repose sur un faisceau de critères et d’indices qui relèvent de la stratégie qu’il détermine. S’ilestime que les éléments transmis sont de nature à justifier l’inscription sur cette liste, l’Autorité convoque le service dans le cadre d’une procédure contradictoire et, le cas échéant, une délibération d’inscription sur la liste est prise à l’issue de la procédure pour une durée qui ne peut pas excéder 12 mois (Figure 4). Le service figurant sur la liste est en droit de solliciter à tout moment son retrait auprès de l’Arcom, sous réserve de prouver le respect des droits d’auteur et des droits voisins, conformément à l’article R. 331-19 du CPI. Cette procédure relativement longue et complexe à mettre en œuvre n’a permis d’inscrire que peu de services sur la liste établie par l’Arcom : quatre services ont été inscrits le 26 avril 2023, pour une durée de 12 mois, neuf services l’ont été le 2 mai 202429, pour une même durée de douze mois, puis trois services le 13 novembre 202430, pour une durée de 12 mois également. Une demande de retrait a également été formulée par un service mais il a été décidé de ne pas y donner une suite favorable. Les échanges avec le secteur et les institutions nationales et internationales attestent que la mission de caractérisation des services contrefaisants présente un intérêt certain à l’appui des procédures judiciaires. En témoignent les réquisitions faites à l’Arcom dans le cadre d’enquêtes pénales diligentées à l’encontre de certains services, par ailleurs inscrits sur la liste31. L’inscription d’un service sur la liste est également un élément probatoire avancé par les titulaires de droits à l’appui de leurs actions judiciaires. Le faible nombre de services inscrits, en raison de la lourdeur de la procédure, n’a pas permis de donner sa pleine mesure au volet relatif à la signature d’accords volontaires au titre du V de l’article L. 331-25 du CPI. Il en est de même quant à l’objectif de sensiblisation du public. .
 
@@ -251,7 +233,6 @@ Source : Arcom
 
 <!-- p. 22 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 22 -->
 
 \4. La loi du 25 octobre 2021 a aussi été l’occasion de transposer l’article 17 de la directive droit d’auteur, élargissant le périmètre d’intervention de l’Arcom au contrôle de mesures techniques des plateformes de partage de contenus, permettant, in fine, de renforcer la diffusion légale de contenus protégés par le droit d’auteur.
 
@@ -263,7 +244,6 @@ L’article L. 331-12 du CPI précise que l’Arcom « mène des actions de sens
 
 <!-- p. 23 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 23 -->
 
 1.3 À la suite de la réforme de 2021, la consommation de sites illicites a diminué même si celle-ci continue à se maintenir à des niveaux significatifs Le recours aux principaux modes de consommation illicite a fortement diminué depuis l’intervention de la loi du 25 octobre 2021 : entre 2021 et 2025, l’audience globale des sites et applications de pair à pair, de streaming, de live streaming et de téléchargement direct a baissé de 35 %, passant de 11,7 millions d’internautes à 7,6 millions, soit un taux de pénétration global de 13,5 % des internautes.
 
@@ -275,7 +255,6 @@ L’élargissement des outils de lutte contre les usages illicites, qui a été 
 
 <!-- p. 24 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 24 -->
 
 ##### Figure 5 : Evolution de l’audience annuelle des sites et applications illicites par
 
@@ -337,10 +316,8 @@ Source : Arcom, retraitement données Médiamétrie / NetRatings La comparaison 
 
 − le recours au streaming et au téléchargement direct, que seuls les titulaires de droits en matière culturelle pouvaient combattre, a poursuivi sa baisse sensible, du fait de la possibilité pour l’Autorité de lutter contre les sites miroirs (baisse de 36 % depuis 2021 contre 28 % durant les quatre années précédentes) ; − la très forte diminution des usages illicites du live streaming est patente, ce protocole, massivement utilisé afin de visionner illégalement des contenus sportifs en direct, ayant subi les milliers de blocage sportifs notifiés aux FAI par l’Autorité (diminution de 70 % contre 4 % avant la loi de 2021) ; − et même la diminution de l’usage illicite du pair à pair se poursuit.
 
-##### Tableau 1 : évolution de l’audience illicite, par protocole, en millions d’individus
-
 <!-- tableau id=p024-t594 pages=24 -->
-Tableau 1 : évolution de l’audience illicite, par protocole, en millions d’individus
+- **Titre** : Tableau 1 : évolution de l’audience illicite, par protocole, en millions d’individus
 
 |  | Audience illicite, en d’individus › 2018 | Audience illicite, en d’individus › 2021 | millions › 2025 | Evolution, en › 2018-2021 | Evolution, en › 2021-2025 | % › 2018-2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -348,13 +325,12 @@ Tableau 1 : évolution de l’audience illicite, par protocole, en millions d’
 | › Streaming + téléchargement direct | 13,1 | 9,4 | 6,0 | -28% | -36% | -54% |
 | › Pair à pair | 3,8 | 2,3 | 1,3 | -39% | -43% | -66% |
 | Live streaming | 2,4 | 2,3 | 0,7 | -4% | -70% | -71% |
-<!-- /tableau -->
 
-Source : données Médiamétrie NetRatings, retraitement Arcom La mesure de l’audience des sites et applications illicites, si elle permet de suivre finement les usages des principaux protocoles utilisés pour accéder aux biens culturels dématérialisés et retransmissions sportives, n’offre cependant pas une vision exhaustive des usages illicites. Certains usages ne sont pas, ou de manière incomplète, pris en compte par les mesures d’audience internet : c’est le cas des pratiques physiques (telle que l’échange entre individus de clés USB ou de disques durs externes) mais surtout du recours à l’IPTV illicite (cf. annexe), dont la mesure d’audience (environ 900 000 utilisateurs comptabilisés sur les sept premiers mois de l’année 2025) n’intègre pas les usages de consommation illicite sur les téléviseurs au moyen de boitiers spécifiques ou directement sur un téléviseur connecté. Le recours aux études déclaratives permet d’appréhender plus finement l’usage de l’IPTV illicite : d’après l’étude33 de l’Arcom réalisée sur ce sujet en 2024, 11 % des internautes déclarent y avoir déjà recouru. Ce phénomène est plutôt récent, puisque les deux tiers (66 %) des utilisateurs d’IPTV illicite ont débuté cette pratique il y a moins de trois ans et concerne plus particulièrement des internautes ayant un profil plutôt masculin, issu des catégories socioprofessionnelles supérieures et un peu plus jeunes que la moyenne (35 ans en moyenne contre 38 ans pour les autres utilisateurs ayant des pratiques de consommation illicite de contenus audiovisuels). Si l’Arcom peut lutter avec une réelle efficacité contre le pair à pair ou le live streaming, les usages IPTV illicites s’avèrent plus complexes à neutraliser (malgré une augmentation significative du nombre de blocages de noms de domaine permettant d’accéder à des services IPTV sur les 12 derniers mois). Ainsi, en considérant l’ensemble des méthodes d’évaluation du piratage en France – mesures dite passives avec le suivi de l’audience illicite, mesures déclaratives avec des enquêtes quantitatives par sondage – ce sont environ 24 à 25 % des internautes français qui ont eu des pratiques illicites34 durant les 12 derniers mois, les pratiques illicites « historiques » (13,5 % d’internautes y ayant recours) diminuant sur le long terme au profit de l’IPTV (11 % des internautes).
+- **Source** : données Médiamétrie NetRatings, retraitement Arcom La mesure de l’audience des sites et applications illicites, si elle permet de suivre finement les usages des principaux protocoles utilisés pour accéder aux biens culturels dématérialisés et retransmissions sportives, n’offre cependant pas une vision exhaustive des usages illicites. Certains usages ne sont pas, ou de manière incomplète, pris en compte par les mesures d’audience internet : c’est le cas des pratiques physiques (telle que l’échange entre individus de clés USB ou de disques durs externes) mais surtout du recours à l’IPTV illicite (cf. annexe), dont la mesure d’audience (environ 900 000 utilisateurs comptabilisés sur les sept premiers mois de l’année 2025) n’intègre pas les usages de consommation illicite sur les téléviseurs au moyen de boitiers spécifiques ou directement sur un téléviseur connecté. Le recours aux études déclaratives permet d’appréhender plus finement l’usage de l’IPTV illicite : d’après l’étude33 de l’Arcom réalisée sur ce sujet en 2024, 11 % des internautes déclarent y avoir déjà recouru. Ce phénomène est plutôt récent, puisque les deux tiers (66 %) des utilisateurs d’IPTV illicite ont débuté cette pratique il y a moins de trois ans et concerne plus particulièrement des internautes ayant un profil plutôt masculin, issu des catégories socioprofessionnelles supérieures et un peu plus jeunes que la moyenne (35 ans en moyenne contre 38 ans pour les autres utilisateurs ayant des pratiques de consommation illicite de contenus audiovisuels). Si l’Arcom peut lutter avec une réelle efficacité contre le pair à pair ou le live streaming, les usages IPTV illicites s’avèrent plus complexes à neutraliser (malgré une augmentation significative du nombre de blocages de noms de domaine permettant d’accéder à des services IPTV sur les 12 derniers mois). Ainsi, en considérant l’ensemble des méthodes d’évaluation du piratage en France – mesures dite passives avec le suivi de l’audience illicite, mesures déclaratives avec des enquêtes quantitatives par sondage – ce sont environ 24 à 25 % des internautes français qui ont eu des pratiques illicites34 durant les 12 derniers mois, les pratiques illicites « historiques » (13,5 % d’internautes y ayant recours) diminuant sur le long terme au profit de l’IPTV (11 % des internautes).
+<!-- /tableau -->
 
 <!-- p. 25 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 25 -->
 
 #### 2. Le manque à gagner lié à la consommation illicite de contenus culturels et sportifs représente toutefois 12 % du marché audiovisuel légal actuel.
 
@@ -364,7 +340,6 @@ L’étude socioéconomique35 menée pour l’Arcom par le cabinet de conseil PM
 
 <!-- p. 26 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 26 -->
 
 ##### Figure 6 : Répartition des revenus liés à la diffusion de contenus audiovisuels et
 
@@ -380,7 +355,6 @@ Les mesures de blocage mises en œuvre par les FAI ne sont effectives que pour l
 
 <!-- p. 27 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 27 -->
 
 Le VPN, quant à lui, permet généralement de chiffrer les communications électroniques des internautes (ce qui est particulièrement utile pour les usages professionnels et pour la protection de la vie privée). Son usage a néanmoins aussi pour conséquence de rendre possible l’accès à des sites bloqués. En effet, le VPN permet aux internautes de simuler une connexion depuis un pays différent (le « point de sortie ») de celui dans lequel ils se trouvent réellement, et d'accéder ainsi à des contenus bloqués localement. La plupart des VPN personnels offrent aux utilisateurs la possibilité d’installer directement sur leur ordinateur ou sur leur téléphone une application permettant d’activer ou de désactiver rapidement le VPN, ou encore de changer instantanément de point de sortie. Ces outils ergonomiques et grand public sont proposés majoritairement à des tarifs très attractifs : certains ont un coût de service qui ne dépasse pas 2,50 € par mois, par le biais de promotions ou de tarifs dégressifs. L’étude réalisée par l’Arcom37 montre que le recours à un VPN ou à un DNS alternatif concerne aujourd’hui 35 % des internautes français à titre personnel. Parmi ces deux outils, le VPN est le plus répandu : 29 % des internautes déclarent l’utiliser dans le cadre privé (15 % l’utilisent régulièrement, et 14 % occasionnellement) contre 20 % s’agissant des DNS alternatifs, tandis que 14 % recourent aux deux. Pour la grande majorité des utilisateurs, cette pratique est assez récente : 71 % des internautes utilisent un VPN depuis moins de trois ans (25 % depuis moins d’un an). S’agissant des DNS alternatifs, 73 % ont modifié leur DNS pour la première fois il y a moins de trois ans (32 % il y a moins d’un an). En raison des possibilités de contournement des mesures légales de protection des contenus en ligne qu’ils permettent, le VPN et les DNS public alternatifs voient donc leur utilisation plus répandue chez les internautes ayant des pratiques illicites : plus d’un sur deux (57 %) utilisent un VPN et 46 % ont déjà modifié les paramètres DNS sur leurs équipements. Ainsi 66 % des consommateurs illicites utilisent le VPN ou les DNS alternatifs et 37 % ont recours aux deux, des usages encore plus marqués chez les 25-34 ans, qui sont 74 % à y recourir (67 % chez les 15-24 ans). Au demeurant, les usages illicites font figure de catalyseur de recours aux VPN et DNS alternatifs : pour 21 % des utilisateurs de VPN (31 % de ceux ayant des usages contrefaisants) et 29 % des utilisateurs de DNS alternatifs (32 % auprès des consommateurs illicites), la réception d’une recommandation de l’Arcom ou la confrontation à un blocage de site internet ont constitué un élément déclencheur pour l’utilisation de l’outil. À la lumière de ces éléments, le contexte d’adoption rapide des innovations technologiques par les contrefacteurs souligne la nécessité de doter les autorités publiques de nouveaux outils, tout en adaptant encore le cadre normatif.
 
@@ -388,7 +362,6 @@ Le VPN, quant à lui, permet généralement de chiffrer les communications élec
 
 <!-- p. 28 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 28 -->
 
 # II. Si l’action du régulateur aux côtés de l’autorité judiciaire s’est révélée efficace, elle nécessite encore des adaptations face aux évolutions rapides des pratiques illicites en ligne
 
@@ -404,7 +377,6 @@ Le modèle belge est celui qui s’apparente le plus à celui mis en œuvre en F
 
 <!-- p. 29 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 29 -->
 
 \2. À côté des modèles mixtes, plusieurs Etat européens ont choisi de privilégier un système quasi exclusivement administratif. En pratique, ce système repose sur l’action d’autorités administratives ou publiques indépendantes qui agissent sans passer systématiquement par le juge. Si un tel modèle permet une action rapide et vise à endiguer le piratage à grande échelle sans surcharger les tribunaux, il peut néanmoins présenter des lacunes en matière de protection de la liberté de communication en ligne.
 
@@ -414,13 +386,11 @@ Le cas italien est particulièrement révélateur. En Italie, la lutte contre le
 
 <!-- p. 30 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 30 -->
 
 42 Voir https://www.euroispa.org/2025/04/piracy-shield-a-flawed-approach-in-the-fight-against-online-piracy/ 43 https://merlin.obs.coe.int/article/10268 44 La Commission Européenne a ainsi écrit au ministre des Affaires étrangères italien le 13 juin 2025 pour rappeler l’importance de la conformité du Piracy Shield avec le RSN - https://www.techradar.com/vpn/vpn-privacy-security/italys-privacy-shield-may-be-breaching-eu-law-according-to-lawmakers?utm_source=chatgpt.com /  courrier mis en ligne par Torrent Freak : https://torrentfreak.com/images/EC-comments-to-Italy-Addressing-Concerns-250613-.pdf
 
 <!-- p. 31 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 31 -->
 
 \3. Enfin, certains dispositifs nationaux de lutte contre le piratage reposent avant tout sur l’action du juge judiciaire qui peut ordonner le blocage ou le déréférencement d’un service diffusant illégalement un contenu protégé. De cette manière, les systèmes judiciaires assurent un haut niveau de protection de la liberté de communication en ligne mais sont souvent plus lents et peu adaptés au piratage en direct des évènements sportifs.
 
@@ -430,12 +400,9 @@ En Allemagne, la lutte contre le piratage repose sur des procédures d’injonct
 
 <!-- p. 32 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 32 -->
-
-##### Tableau 2 : Récapitulatif des dispositifs nationaux analysés
 
 <!-- tableau id=p032-t243 pages=32 -->
-Tableau 2 : Récapitulatif des dispositifs nationaux analysés
+- **Titre** : Tableau 2 : Récapitulatif des dispositifs nationaux analysés
 
 |  | Type de système | Procédure volontaire | Injonctions dynamiques | Injonctions en direct |
 | --- | --- | --- | --- | --- |
@@ -455,7 +422,6 @@ L’analyse de ces différents modèles offre aux autorités françaises un écl
 
 <!-- p. 33 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 33 -->
 
 ## 2.2 Dans un environnement numérique en constante évolution, les titulaires de droit sont appelés à s’adapter aux stratégies adoptées par les services illicites pour les contrer
 
@@ -467,12 +433,11 @@ Afin de renforcer l’efficacité des mesures de blocage des noms de domaine, le
 
 <!-- p. 34 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 34 -->
 
 ##### Tableau 3 : Parties impliquées dans les décisions de justice relative à la protection des
 
 <!-- tableau id=p034-t290 pages=34 -->
-contenus sportifs, saison 2024-2025
+- **Titre** : contenus sportifs, saison 2024-2025
 
 | Compétitions (2024-2025) | FAI | Moteurs de recherche | DNS publics | VPN |
 | --- | --- | --- | --- | --- |
@@ -486,15 +451,14 @@ contenus sportifs, saison 2024-2025
 | ››› F1 | X | X | X | X |
 | ››› MOTO GP | X | X | X | X |
 | › WTA | X |  | X | X |
-<!-- /tableau -->
 
-Source : Arcom Le blocage et le déréférencement des noms de domaine illicites progressent au fil des actions en justice des titulaires de droits : les mois d’août et de septembre 2025 ont connu le plus grand nombre d’intermédiaires s’étant vus notifier des demandes de blocage et de déréférencement. (Figure 9).
+- **Source** : Arcom Le blocage et le déréférencement des noms de domaine illicites progressent au fil des actions en justice des titulaires de droits : les mois d’août et de septembre 2025 ont connu le plus grand nombre d’intermédiaires s’étant vus notifier des demandes de blocage et de déréférencement. (Figure 9).
+<!-- /tableau -->
 
 [^50]: 50 https://support.opendns.com/hc/en-us/articles/27951404269204-OpenDNS-Service-Not-Available-To-Users-In-France-and-Portugal .
 
 <!-- p. 35 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 35 -->
 
 ##### Figure 9 : Évolution du nombre mensuel de demandes de blocage et de
 
@@ -578,10 +542,8 @@ Services bloqués (FAI) Services déréférencés Services bloqués (DNS publics
 
 Source : Arcom Finalement, au-delà des ajustements mensuels, 80 % des blocages DNS demandés aux FAI depuis janvier 2025 l’ont aussi été auprès des DNS alternatifs. Quant aux mesures de déréférencement, elles concernent 35 % des noms de domaine faisant l’objet d’une demande de blocage auprès des FAI (Tableau 4).
 
-##### Tableau 4 : Comparaison du nombre demandes de blocage et de déréférencement entre 2024 et 2025 (en nombre et en % du nombre total de demande de blocages DNS)
-
 <!-- tableau id=p035-t496 pages=35 -->
-Tableau 4 : Comparaison du nombre demandes de blocage et de déréférencement entre 2024 et 2025 (en nombre et en % du nombre total de demande de blocages DNS)
+- **Titre** : Tableau 4 : Comparaison du nombre demandes de blocage et de déréférencement entre 2024 et 2025 (en nombre et en % du nombre total de demande de blocages DNS)
 
 | Actions | Janvier-sept. 2024 | Janvier-sept. 2025 |
 | --- | --- | --- |
@@ -589,13 +551,12 @@ Tableau 4 : Comparaison du nombre demandes de blocage et de déréférencement e
 | dont demandes de déréférencement auprès des moteurs de recherche | 625 (27 %) | 1 663 (35 %) |
 | dont demandes de blocage auprès des DNS alternatifs | - | 3 792 (80 %) |
 | dont demandes de blocage auprès des VPN | - | 494 (10 %) |
-<!-- /tableau -->
 
-Source : Arcom Les FAI et les exploitants de moteurs de recherche exécutent l’ensemble des mesures notifiées par l’Arcom, dans des délais très courts pour les FAI signataires de l’accord (quelques minutes seulement) et dans un délai d’environ trois jours ouvrés en moyenne pour les exploitants de moteurs de recherche. En revanche, s’agissant des DNS alternatifs - même s’ils sont désormais parfaitement intégrés au dispositif – l’exécution des mesures de blocage est partielle, tout comme pour les VPN.
+- **Source** : Arcom Les FAI et les exploitants de moteurs de recherche exécutent l’ensemble des mesures notifiées par l’Arcom, dans des délais très courts pour les FAI signataires de l’accord (quelques minutes seulement) et dans un délai d’environ trois jours ouvrés en moyenne pour les exploitants de moteurs de recherche. En revanche, s’agissant des DNS alternatifs - même s’ils sont désormais parfaitement intégrés au dispositif – l’exécution des mesures de blocage est partielle, tout comme pour les VPN.
+<!-- /tableau -->
 
 <!-- p. 36 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 36 -->
 
 #### 2. Les DNS alternatifs et les VPN restent encore des acteurs difficiles à impliquer dans les actions anti-piratage.
 
@@ -605,7 +566,6 @@ Une implication systématique des DNS et des VPN aux côtés des FAI et des expl
 
 <!-- p. 37 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 37 -->
 
 ## 2.3 Au-delà des limites structurelles des dispositifs actuels, le cadre législatif et règlementaire pourrait, à droit constant, peser sur l’efficacité des actions anti-piratage
 
@@ -617,13 +577,11 @@ Depuis la loi n° 2021-1382 du 25 octobre 2021, les articles L. 333-10 et suivan
 
 <!-- p. 38 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 38 -->
 
 [^54]: 54 Voir étude d’impact accompagnant le projet de loi de 2021 introduisant l’article L. 333-10.
 
 <!-- p. 39 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 39 -->
 
 Il résulte de l’article L. 331-27 du CPI que l’actualisation de la liste des services bloqués au titre de l’article L. 336-2 du même code se fait sur le fondement d’une décision judiciaire « passée en force de chose jugée ». Ces dispositions posent toutefois actuellement deux difficultés. En opportunité, l’interprétation littérale de ces dispositions présente un inconvénient pratique pour les titulaires de droits qui paraît même contraire à l’esprit du législateur55 : les sites miroirs apparaissant dès que les décisions judiciaires sont édictées, voire même avant, tout délai supplémentaire dans l’actualisation de la mesure de blocage rend le dispositif peu pertinent et en affecte la portée. En droit, cette condition expose l’autorité à des risques. Dans une décision récente, le Conseil d’État a estimé que les décisions prises selon la procédure accélérée au fond, qui bénéficient de plein droit à l’exécution provisoire, doivent être considérées comme passées en force de chose jugée au regard des articles L. 331-27 et R. 331-20 du CPI. Par conséquent, l’Arcom ne peut refuser de satisfaire aux demandes de mise à jour des sites à bloquer en exigeant un certificat de non-appel ou une preuve d’acceptation du jugement. Dès lors, il faudrait plus directement retenir que constituent des décisions en force de chose jugée, pour l’application de l’article L. 331-27 du CPI, des décisions rendues exécutoires.
 
@@ -635,7 +593,6 @@ Dès lors que la procédure de réponse graduée nécessite le recueil et la con
 
 <!-- p. 40 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 40 -->
 
 ## 2.4 Sur le plan financier, par ailleurs, le coût de la lutte contre le piratage appelle à un nécessaire rééquilibrage afin de garantir la soutenabilité des dispositifs
 
@@ -651,12 +608,11 @@ Ce montant de dépenses publiques doit néanmoins être analysé à l’aune du 
 
 <!-- p. 41 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 41 -->
 
 ##### Tableau 5 : Estimation du coût annuel des missions de lutte contre le piratage de
 
 <!-- tableau id=p041-t144 pages=41 -->
-l’Arcom, pour l’année 2024
+- **Titre** : l’Arcom, pour l’année 2024
 
 | Mission | ETP Arcom | Masse salariale | Coûts externes | Coût total |
 | --- | --- | --- | --- | --- |
@@ -669,16 +625,15 @@ l’Arcom, pour l’année 2024
 | Total Arcom 2024* | 363,0 | 32 400 k€ |  | 56 650 k€ |
 | % des missions de lutte contre le piratage | 5,7 % | 4,6 % |  | 4 % |
 
+- **Source** : rapport annuel Arcom 2024 / estimations internes Dans le détail, deux missions représentent la quasi-totalité des coûts. La procédure de réponse graduée, avec un budget de fonctionnement de 1,3 million d’euros, absorbe 59 % du budget total de l’Arcom consacré à la lutte contre le piratage. Ce coût est d’autant plus élevé que plus de la moitié (730 k€) est due à des dépenses externes. La procédure implique l’envoi chaque année de plusieurs dizaines de milliers d’avertissements aux internautes, d’abord par courriel, puis par courrier papier, ce qui nécessite des coûts d’infrastructure et d’hébergement, d’acheminement, d’impression et d’envois postaux. Mais surtout, la loi impose à l’Arcom d’indemniser les FAI pour compenser les surcoûts engendrés par le traitement automatisé des demandes d’identification des titulaires d’abonnement à internet à partir des adresses IP57. Ce montant, fixé par un arrêté conjoint des ministres chargés du Budget et de la Culture, s’élève à 96 k€ TTC par FAI, auquel s’ajoute un coût unitaire de 192 € TTC par fichier de demandes d’identification traité (qui peut comprendre jusqu’à 40 000 IP par jour). De tels montants compensent les surcoûts liés à la conception, au déploiement, à l’adaptation, au fonctionnement et à la maintenance des systèmes d’information des FAI, outre les surcoûts de personnel liés au traitement des demandes d’identification des abonnés. Au total, l’indemnisation des FAI représente un budget de plus de 400 k€ TTC par an pour l’Autorité (413 k€ TTC pour 2024, estimation de 428 k€ TTC pour l’année 2025). La mission de lutte contre le piratage sportif est le deuxième poste, pour 670 k€ - dû majoritairement à des frais de personnel, le dispositif découlant du cadre légal prévu par l’article L. 333-10 du code du sport nécessitant de nombreuses étapes réalisées manuellement, de manière plus ou moins automatisée (rédaction des constats, validation de ceux-ci, etc.). Les dépenses externes, d’un montant de 50 k€ TTC, représentent les évolutions informatiques d’une application métier dédiée. Ce poste devra nécessairement progresser à court et moyen terme : l’automatisation des procédés est nécessaire pour pouvoir traiter, à nombre d’agents équivalents, un nombre toujours plus important de demandes de blocages émanant des titulaires de droits sportifs, avec un quasi doublement des demandes chaque année (de 772 blocages réalisés à la demande de l’Arcom en 2022 à 3 794 en 2024) et une augmentation du nombre d’intermédiaires techniques visés.
+
 *budget exécuté en 2024, incluant l’opération exceptionnelle d’aménagement de la nouvelle implantation du siège parisien de l’Arcom dans le 12e arrondissement de Paris.
 <!-- /tableau -->
-
-Source : rapport annuel Arcom 2024 / estimations internes Dans le détail, deux missions représentent la quasi-totalité des coûts. La procédure de réponse graduée, avec un budget de fonctionnement de 1,3 million d’euros, absorbe 59 % du budget total de l’Arcom consacré à la lutte contre le piratage. Ce coût est d’autant plus élevé que plus de la moitié (730 k€) est due à des dépenses externes. La procédure implique l’envoi chaque année de plusieurs dizaines de milliers d’avertissements aux internautes, d’abord par courriel, puis par courrier papier, ce qui nécessite des coûts d’infrastructure et d’hébergement, d’acheminement, d’impression et d’envois postaux. Mais surtout, la loi impose à l’Arcom d’indemniser les FAI pour compenser les surcoûts engendrés par le traitement automatisé des demandes d’identification des titulaires d’abonnement à internet à partir des adresses IP57. Ce montant, fixé par un arrêté conjoint des ministres chargés du Budget et de la Culture, s’élève à 96 k€ TTC par FAI, auquel s’ajoute un coût unitaire de 192 € TTC par fichier de demandes d’identification traité (qui peut comprendre jusqu’à 40 000 IP par jour). De tels montants compensent les surcoûts liés à la conception, au déploiement, à l’adaptation, au fonctionnement et à la maintenance des systèmes d’information des FAI, outre les surcoûts de personnel liés au traitement des demandes d’identification des abonnés. Au total, l’indemnisation des FAI représente un budget de plus de 400 k€ TTC par an pour l’Autorité (413 k€ TTC pour 2024, estimation de 428 k€ TTC pour l’année 2025). La mission de lutte contre le piratage sportif est le deuxième poste, pour 670 k€ - dû majoritairement à des frais de personnel, le dispositif découlant du cadre légal prévu par l’article L. 333-10 du code du sport nécessitant de nombreuses étapes réalisées manuellement, de manière plus ou moins automatisée (rédaction des constats, validation de ceux-ci, etc.). Les dépenses externes, d’un montant de 50 k€ TTC, représentent les évolutions informatiques d’une application métier dédiée. Ce poste devra nécessairement progresser à court et moyen terme : l’automatisation des procédés est nécessaire pour pouvoir traiter, à nombre d’agents équivalents, un nombre toujours plus important de demandes de blocages émanant des titulaires de droits sportifs, avec un quasi doublement des demandes chaque année (de 772 blocages réalisés à la demande de l’Arcom en 2022 à 3 794 en 2024) et une augmentation du nombre d’intermédiaires techniques visés.
 
 [^57]: 57 En application des dispositions de l’article L. 34-1 du CPCE, les modalités de compensation des surcoûts identifiables et spécifiques des prestations assurées par les FAI à la demande de l’Arcom sont déterminées par le décret n°2017-313 du 9 mars 2017 (codifié dans le code de la propriété intellectuelle à l’article R. 331-9). Les tarifs applicables à ces prestations sont fixés par arrêté du 23 mars 2017. Quatre FAI sont concernés : Orange, Bouygues Telecom, Free et SFR/SFR Fibre).
 
 <!-- p. 42 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 42 -->
 
 \2. Aux côtés de l’Arcom, la lutte contre le piratage implique d’autres acteurs, publics et privés : ministère de la Justice – tribunaux sollicités par les titulaires de droits, intervention des parquets dans le cadre de la réponse graduée -, organismes de gestion collective, associations spécifiques (ALPA, APPS), titulaires de droits sportifs.
 
@@ -686,13 +641,11 @@ D’une part, s’agissant des actions des titulaires de droits, les ayants droi
 
 <!-- p. 43 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 43 -->
 
 [^58]: 58 Code de procédure civile, article 493 et suivants.
 
 <!-- p. 44 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 44 -->
 
 # III. L’action du régulateur aux côtés des ayants droit :
 
@@ -706,7 +659,6 @@ Ainsi qu’il a été dit, la loi du 25 octobre 2021 a renforcé le dispositif d
 
 <!-- p. 45 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 45 -->
 
 \2. En outre, à l’image de ce qui est proposé pour les sites miroirs, l’Arcom pourrait tenir à jour une liste des adresses donnant accès à des services illicites de retransmission sportive qui serait mise à disposition des signataires d’accords volontaires.
 
@@ -718,7 +670,6 @@ En effet, l’alinéa IV de l’article L. 333-10 du code du sport dispose que l
 
 <!-- p. 46 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 46 -->
 
 \3. En plus de ces simplifications paramétriques, la mise en place d’un dispositif de blocage dynamique en temps réel des services illicites sportifs pourrait impliquer de faire évoluer le cadre de responsabilité de l’Arcom.
 
@@ -726,7 +677,6 @@ Le système mis en place dans le cadre juridique actuel implique la vérificatio
 
 <!-- p. 48 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 48 -->
 
 \4. Plus généralement, la simplification des procédures de blocage d’accès aux services illicites constitue un enjeu stratégique, tant du point de vue de la célérité que de l’effectivité des décisions prises en matière de lutte contre les services illicites.
 
@@ -736,7 +686,6 @@ Au fil des années, de nombreux dispositifs législatifs se sont mis en place en
 
 <!-- p. 49 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 49 -->
 
 et plus récemment en Italie (concernant Cloudflare en février 202463 et Google Docs en octobre 202464) sont des exemples éloquents des risques liés au blocage de noms de domaines ou d’adresses IP. Ces incidents sont de nature à remettre en cause la confiance dans les mécanismes de blocage. Par ailleurs, une telle complexité (une vingtaine de dispositifs coexistent, tous distincts et avec des variations qui ne sont pas forcément justifiées ou explicables) engendre des délais incompatibles avec l’urgence souvent requise face à la prolifération de sites ou de services illicites. Pour remédier à ces difficultés, l’harmonisation des procédures de blocage pourrait à terme s’avérer nécessaire : la mise en place d’un modus operandi unifié pour l’ensemble des demandes de blocage, à l’image du modèle centralisé allemand géré par la Clearingstelle Urheberrecht im Internet (CUII), permettrait de réduire significativement les risques d’erreurs ou de confusion entre les acteurs impliqués, les vulnérabilités techniques induites par la diversité des protocoles, ainsi que, potentiellement, les coûts des mesures pour les intermédiaires techniques comme pour l’Etat. Proposition : envisager la conduite d’une mission transversale sur les dispositifs de blocage actuellement en place et étudier les pistes en faveur de leur harmonisation.
 
@@ -748,7 +697,6 @@ L’absence de mécanismes contraignants ou de sanctions en cas de non-exécutio
 
 <!-- p. 50 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 50 -->
 
 Proposition : la loi prévoyant que des astreintes peuvent être prononcées par le juge, l’Arcom pourrait être autorisée à appliquer ces mesures d’exécution à ses propres demandes. Un dispositif de sanction en cas d’inexécution des demandes de l’Autorité pourrait être également prévu.
 
@@ -758,7 +706,6 @@ Pour l’heure, trois services sont inscrits sur la « liste noire » des servic
 
 <!-- p. 51 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 51 -->
 
 ## 3.2 Un modèle de régulation plus fédérateur permettrait de concilier la protection de la création et des évènements sportifs avec l’ innovation.
 
@@ -770,7 +717,6 @@ Le mécanisme d'encouragement à la signature d'accords volontaires se présente
 
 <!-- p. 52 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 52 -->
 
 #### 2. Par ailleurs, la possibilité d’accéder à des services pirates bloqués en France ne devrait plus pouvoir être utilisée comme argument de vente par des intermédiaires techniques
 
@@ -780,7 +726,6 @@ Les actions judiciaires et administratives, tout comme les démarches de sensibi
 
 <!-- p. 53 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 53 -->
 
 \3. En outre, à l’égard des fournisseurs de services de partage de contenus, le régulateur pourrait disposer d’un pouvoir renforcé en matière d’évaluation des mesures techniques d’identification (MTI) qu’ils mettent en œuvre. Ces technologies pourraient d’ailleurs à court terme jouer un rôle essentiel pour assurer un développement des systèmes d’IA compatible avec le respect du droit d’auteur.
 
@@ -788,7 +733,6 @@ La directive 2019/790 du 17 avril 2019 sur le droit d’auteur et les droits voi
 
 <!-- p. 54 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 54 -->
 
 La généralisation des mesures techniques d’identification et le renforcement du contrôle de leur efficacité par l’Autorité permettrait ainsi d’assurer un haut niveau de protection du droit d’auteur sans freiner le développement des outils d’intelligence articifielle. Les fournisseurs de système d’IA et plus généralement de services numériques pourraient ainsi être mieux associés à la lutte contre le piratage. Proposition : permettre à l’Arcom d’accéder aux outils de reconnaissance de contenus mis en place par les services numériques pour contrôler leur efficacité.
 
@@ -800,7 +744,6 @@ Aujourd’hui, une majorité d’internautes français (53 %) accède à des con
 
 <!-- p. 55 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 55 -->
 
 \5. Enfin, la sensibilisation du public au respect des droits d’auteur, des droits voisins et des droits des organisateurs de manifestations sportives reste indispensable et devrait être renforcée notamment dans l’éventualité où le législateur envisagerait une mise en œuvre a minima de la procédure de réponse graduée, voire sa suppression.
 
@@ -810,7 +753,6 @@ Comme indiqué précédemment, de fortes incertitudes juridiques pèsent sur l�
 
 <!-- p. 56 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 56 -->
 
 ## 3.3 De façon complémentaire à la régulation nationale, le droit pénal et le droit européen pourraient être davantage mobilisés.
 
@@ -822,7 +764,6 @@ En matière de lutte contre le piratage des contenus sportifs, les procédures p
 
 <!-- p. 57 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 57 -->
 
 \2. Pour mettre en œuvre une lutte efficace contre les services illicites, les outils de la justice pénale73 se révèlent indispensables dès lors qu’ils ont l’avantage de cibler directement l’éditeur ou l’administrateur du service illicite et de permettre, ce faisant, une fermeture plus durable du site concerné.
 
@@ -832,7 +773,6 @@ Il importe de préciser que les réflexions ici présentées sont sans préjudic
 
 <!-- p. 58 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 58 -->
 
 \3. Pour aller plus loin, le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité77, communément dénommé « Loi Cyberrésilience », présente un intérêt notable en matière de facilitation de l’accès aux données d’enregistrement des noms de domaine auprès des offices et bureaux d’enregistrement de noms de domaine, conformément aux dispositions de son article 22.
 
@@ -842,7 +782,6 @@ Ainsi, l’intégration d’un amendement au sein de ce texte, destiné à simpl
 
 <!-- p. 59 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 59 -->
 
 \4. Si le RSN s’applique sans préjudice des lois spéciales, comme celles relatives à la protection du droit d’auteur, il a vocation à renforcer la lutte contre la diffusion des contenus illicites et préjudiciables sur internet et peut à ce titre être mobilisé en renfort au service de la lutte contre le piratage.
 
@@ -850,7 +789,6 @@ Le Règlement sur les services numériques (RSN) a pour objectif de garantir le 
 
 <!-- p. 60 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 60 -->
 
 L’Arcom a décidé de surseoir à statuer en attendant des lignes directrices et des règles harmonisées de la Commission européenne pour ce type d’acteurs. Elle envisage parallèlement un mécanisme offrant la possibilité aux ayants droit de se fédérer et de préparer des signalements de contenus qui seront ensuite envoyés de manière automatisée aux plateformes concernées par une association professionnelle ou une fédération ayant obtenu le statut de signaleur de confiance. Des lignes directrices de la Commission sont attendues pour clarifier cette question. En complément de ce dispositif, il faut souligner que les ayants droit disposent de la possibilité de solliciter l’Autorité en tant que régulateur des services numériques pour transmettre des plaintes à l’encontre de services non diligents. S’agissant des très grandes plateformes en ligne et des très grands moteurs de recherche, les éléments relevés par les ayants droit (délai de retrait des contenus signalés, réapparition systématique des contenus contrevenants, etc.) pourraient également permettre à l’Arcom de documenter les travaux de la Commission sur l’analyse des risques systémiques. Les acteurs numériques concernés devraient alors prendre des mesures pour les atténuer. Proposition : accompagner les ayants droit culturels et sportifs dans la prise en main des outils nouvellement à leur disposition dans le cadre du Règlement sur les services numériques.
 
@@ -862,7 +800,6 @@ Les injonctions de blocage prévues à l’article 9 du RSN présentent une comp
 
 <!-- p. 61 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 61 -->
 
 Dans ce contexte, le dispositif européen constitue un complément utile aux mesures françaises de lutte contre le piratage, en particulier lorsque certains intermédiaires numériques tardent ou refusent de se conformer à une injonction de blocage. Sur le plan opérationnel, le droit européen leur impose en effet l’obligation d’informer le régulateur national des actions entreprises à la suite de la réception d’une telle injonction, ce qui constitue une incitation supplémentaire pour appliquer les mesures de blocages émises par le juge ou par l’Arcom. Il ne leur impose pas, en revanche, de les exécuter et n’encadre pas les délais d’exécution. Or d’après les retours des ayants droit, la fixation d’un délai maximum sous lequel les intermédiaires (compris comme tout acteur susceptible de remédier à une atteinte aux droits des titulaires de droits) doivent donner une réponse aux notifications dont ils sont destinataires est indispensable pour assurer leur protection effective, en particulier lorsqu’il s’agit d’une transmission en direct de contenus illicites. A cet égard, si le RSN prévoit aujourd’hui que les hébergeurs doivent agir « promptement », son considérant 52 indiquant que « les fournisseurs de services d’hébergement devraient réagir rapidement aux notifications, notamment en tenant compte du type de contenu illicite notifié et de l’urgence d’agir », aucun délai correspondant n’a cependant été précisé. Or, il apparait que les notifications ne sont pas traitées de façon diligente par les hébergeurs. En effet, une étude réalisée au niveau européen par Grant Thornton78 montre que :
 
@@ -876,7 +813,6 @@ D’un point de vue juridique :
 
 <!-- p. 62 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 62 -->
 
 − les CDN et les services de proxy inverse ne sont généralement pas directement visés dans les procédures judiciaires liées au retrait ou au blocage de contenus illicites 79 ; − il est difficile de démontrer leur responsabilité directe, car ils ne créent ni ne stockent durablement les contenus ; − néanmoins, leur rôle dans la diffusion des contenus litigieux peut être stratégique, et il est important de ne pas les exclure de l’analyse globale dans la lutte contre le piratage.
 
@@ -886,7 +822,6 @@ Propositions : étudier les conditions d’une application de l’article 9 du R
 
 <!-- p. 63 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 63 -->
 
 # Conclusion
 
@@ -894,13 +829,11 @@ Eu égard à l’extrême diversité des atteintes aux droits d’auteur et aux 
 
 <!-- p. 64 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 64 -->
 
 La mise en œuvre de ces évolutions doit impérativement s'inscrire dans le respect de plusieurs exigences fondamentales. L'équilibre entre protection des droits et respect des libertés fondamentales constitue la première de ces exigences. Toute mesure de blocage porte atteinte à la liberté de communication en ligne, qui englobe la liberté d'accéder à des services en ligne. Le Conseil constitutionnel et le Conseil d'État veillent à ce que cet équilibre soit préservé, dans le respect du droit européen. L'introduction d'un système automatisé de blocage en temps réel, si elle répond à un impératif d'efficacité, ne doit pas conduire à une automatisation intégrale qui pourrait être censurée. Le maintien d'un contrôle humain par les agents assermentés de l'Arcom, la limitation temporelle stricte des mesures à la durée de l'événement sportif et la possibilité de recours constituent autant de garanties indispensables. La proportionnalité des mesures constitue la deuxième exigence. Les incidents de surblocage qui ont pu survenir dans certains pays rappellent les risques inhérents aux dispositifs de blocage, particulièrement lorsqu'ils reposent sur le blocage d'adresses IP pouvant être utilisées par de multiples services. La responsabilité de l'Arcom en cas de surblocage impose une vigilance particulière dans la définition des critères techniques d'identification des services illicites et dans le contrôle de leur mise en œuvre par les titulaires de droits, en complément du cadre défini dans l’ordonnance judiciaire initiale. L'agilité et la réactivité représentent la troisième condition de succès. Dans un environnement numérique en constante évolution, où les services illicites s'adaptent en permanence aux mesures prises, la capacité de réaction rapide des pouvoirs publics est déterminante. L'automatisation partielle des procédures, la simplification des conditions de saisine de l'Arcom, l'harmonisation des dispositifs de blocage répondent à cet impératif. Cette agilité ne doit toutefois pas se faire au détriment de la sécurité juridique : des garde-fous clairs doivent encadrer l'action administrative pour prévenir toute atteinte disproportionnée aux droits et libertés en présence.
 
 <!-- p. 65 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 65 -->
 
 # Annexes
 
@@ -908,7 +841,6 @@ La mise en œuvre de ces évolutions doit impérativement s'inscrire dans le res
 
 <!-- p. 67 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 67 -->
 
 ## 2. Textes juridiques en vigueur
 
@@ -922,7 +854,6 @@ En présence d'une atteinte à un droit d'auteur ou à un droit voisin occasionn
 
 <!-- p. 68 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 68 -->
 
 #### Article L. 331-27 du code de la propriété intellectuelle
 
@@ -934,7 +865,6 @@ I.- La saisine adressée à l'Autorité de régulation de la communication audio
 
 <!-- p. 69 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 69 -->
 
 3° Une déclaration sur l'honneur selon laquelle l'auteur de la saisine est titulaire de droits ou a qualité pour agir au nom du titulaire de droits sur une œuvre ou un objet protégé concernés par la reprise mentionnée au 2° et, le cas échéant, tout document justifiant des droits. II.- Dès réception du dossier complet, l'autorité en accuse réception par voie électronique. Elle peut préalablement demander au titulaire de droits d'apporter, dans un délai qu'elle fixe, les éléments nécessaires. L'autorité ne donne pas suite à une saisine non complétée conformément aux dispositions du I.
 
@@ -944,7 +874,6 @@ I.- Lorsqu'ont été constatées des atteintes graves et répétées au droit d'
 
 <!-- p. 70 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 70 -->
 
 #### Article L. 333-11 du code du sport
 
@@ -952,7 +881,6 @@ Les agents habilités et assermentés de l'Autorité de régulation de la commun
 
 <!-- p. 71 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 71 -->
 
 3° Extraire, acquérir ou conserver par ce moyen des éléments de preuve sur ces services aux fins de la caractérisation des faits susceptibles de constituer des atteintes aux droits ; 4° Acquérir et étudier les matériels et logiciels propres à faciliter la commission des atteintes aux droits mentionnés audit article L. 333-10. A peine de nullité, ces actes ne peuvent avoir pour effet d'inciter autrui à commettre une infraction. Les agents consignent les informations ainsi recueillies dans un procès-verbal, qui rend compte des conditions dans lesquelles les facultés reconnues aux 1° à 4° du présent article ont été employées.
 
@@ -962,13 +890,11 @@ contrefaisants Article L. 331-25 du code de la propriété intellectuelle I.- Au
 
 <!-- p. 72 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 72 -->
 
 III.- L'autorité convoque le responsable du service de communication au public en ligne en cause à une séance publique pour le mettre en mesure de faire valoir ses observations et de produire tout élément justificatif. Cette convocation est effectuée par voie électronique sur la base des informations mentionnées au 2° de l'article 19 de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique ; lorsque ces informations ne sont pas disponibles, l'autorité informe le service concerné par l'intermédiaire de son site internet. Dans tous les cas, la convocation est adressée au moins quinze jours avant la date de la séance publique. A la date fixée pour cette séance publique, le responsable du service en cause comparaît en personne ou par l'intermédiaire d'un représentant. Le défaut de comparution personnelle ou de représentation ne fait pas obstacle à la poursuite de la procédure. IV.- A l'issue de la séance publique mentionnée au III, l'autorité délibère sur l'inscription du service de communication au public en ligne sur la liste mentionnée au I. L'autorité délibère hors la présence du rapporteur. La délibération, prise après procédure contradictoire, par laquelle l'autorité estime qu'un service de communication au public en ligne a porté atteinte, de manière grave et répétée, aux droits d'auteur ou aux droits voisins et par laquelle elle décide, en conséquence, de l'inscrire sur la liste mentionnée au même I est motivée. L'autorité fixe la durée de l'inscription sur la liste mentionnée audit I, qui ne peut excéder douze mois. La délibération est publiée sur le site internet de l'autorité et notifiée au service en cause par voie électronique, dans les conditions prévues au premier alinéa du III. À tout moment, le service de communication au public en ligne peut demander à l'autorité d'être retiré de la liste mentionnée au I dès lors qu'il justifie du respect des droits d'auteur et des droits voisins. L'autorité statue sur cette demande par une décision motivée rendue après une séance publique organisée selon les modalités définies au III. V.- La liste mentionnée au I peut être utilisée par les signataires des accords volontaires prévus à l'article L. 331-12. Pendant toute la durée de l'inscription sur cette liste, les annonceurs, leurs mandataires, les services mentionnés au 2° du II de l'article 299 du code général des impôts et toute autre personne en relation commerciale avec les services mentionnés au I du présent article, notamment pour pratiquer des insertions publicitaires ou procurer des moyens de paiement, rendent publique, au moins une fois par an, dans des conditions précisées par l'autorité, l'existence de ces relations et les mentionnent, le cas échéant, dans le rapport de gestion prévu au II de l'article L. 232-1 du code de commerce. VI.- L'inscription, par l'autorité, sur la liste prévue au I du présent article ne constitue pas une étape préalable nécessaire à toute sanction ou voie de droit que les titulaires de droits peuvent directement solliciter auprès du juge.
 
 <!-- p. 73 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 73 -->
 
 ### e) Procédure de réponse graduée
 
@@ -1024,7 +950,6 @@ L'autorité peut également agir sur la base d'informations qui lui sont transmi
 
 <!-- p. 74 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 74 -->
 
 Lorsqu'elle est saisie de faits susceptibles de constituer un manquement à l'obligation définie à l'article L. 336-3, l'Autorité de régulation de la communication audiovisuelle et numérique peut envoyer à l'abonné, sous son timbre et pour son compte, par la voie électronique et par l'intermédiaire de la personne dont l'activité est d'offrir un accès à des services de communication au public en ligne ayant conclu un contrat avec l'abonné ou par lettre simple, une recommandation lui rappelant les dispositions de l'article L. 336-3, lui enjoignant de respecter l'obligation qu'elles définissent et l'avertissant des sanctions encourues en application des articles L. 335-7 et L. 335-7-1. Cette recommandation contient également une information de l'abonné sur l'offre légale de contenus culturels en ligne, sur l'existence de moyens de sécurisation permettant de prévenir les manquements à l'obligation définie à l'article L. 336-3 ainsi que sur les dangers pour le renouvellement de la création artistique et pour l'économie du secteur culturel des pratiques ne respectant pas le droit d'auteur et les droits voisins. En cas de renouvellement, dans un délai de six mois à compter de l'envoi de la recommandation visée au premier alinéa, de faits susceptibles de constituer un manquement à l'obligation définie à l'article L. 336-3, l'autorité peut adresser une nouvelle recommandation comportant les mêmes informations que la précédente par la voie électronique dans les conditions prévues au premier alinéa. Elle doit assortir cette recommandation d'une lettre remise contre signature ou de tout autre moyen propre à établir la preuve de la date de présentation de cette recommandation. Les recommandations adressées sur le fondement du présent article mentionnent la date et l'heure auxquelles les faits susceptibles de constituer un manquement à l'obligation définie à l'article L. 336-3 ont été constatés. Elles précisent le contenu des œuvres ou objets protégés concernés par ce manquement. Elles indiquent les coordonnées postales et électroniques où leur destinataire peut adresser, s'il le souhaite, des observations à l'autorité.
 
@@ -1038,7 +963,6 @@ L'Autorité de régulation de la communication audiovisuelle et numérique peut 
 
 <!-- p. 75 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 75 -->
 
 #### Article L. 331-23 du code de la propriété intellectuelle
 
@@ -1058,7 +982,6 @@ Pour les contraventions de la cinquième classe prévues par le présent code, l
 
 <!-- p. 76 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 76 -->
 
 #### Article R. 335-5 du code de la propriété intellectuelle
 
@@ -1070,7 +993,6 @@ Au titre de sa mission d'encouragement au développement de l'offre légale, qu'
 
 <!-- p. 77 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 77 -->
 
 ### g) Évaluation des mesures techniques d’identification (MTI) –
 
@@ -1078,7 +1000,6 @@ mise en œuvre de l’article 17 de la directive 2019/790 du 17 avril 2019 sur l
 
 <!-- p. 78 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 78 -->
 
 ## 3. Propositions de loi et amendements
 
@@ -1092,31 +1013,26 @@ financement du sport professionnel (adoptée par le Sénat et déposée au burea
 
 <!-- p. 79 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 79 -->
 
 b) Après le III, sont insérés des III bis et III ter ainsi rédigés : « III bis. – Lorsque l’ordonnance prise sur le fondement du II le prévoit, les titulaires de droits communiquent à l’Autorité de régulation de la communication audiovisuelle et numérique, selon les modalités définies par une délibération de l’Autorité, les données d’identification permettant d’assurer la mise en œuvre sans délai des mesures propres à empêcher, pendant la diffusion en direct de la manifestation ou de la compétition sportive, l’accès aux services de communication au public en ligne non encore identifiés à la date de ladite ordonnance. « La délibération mentionnée au premier alinéa du présent III bis prévoit également les conditions de validité des saisines des titulaires de droits, les modalités selon lesquelles les procédés de collecte des données d’identification choisis par les titulaires de droits sont soumis à l’accord de l’Autorité de régulation de la communication audiovisuelle et numérique avant leur mise en œuvre et la durée de conservation des éléments de preuve. L’Autorité ou un tiers mandaté par elle peut contrôler à tout moment les conditions dans lesquelles les données d’identification sont collectées par les titulaires de droits. À cette fin, elle peut recueillir auprès d’eux toutes les informations nécessaires à l’exercice de sa mission. « Les données d’identification sont transmises aux personnes mentionnées par l’ordonnance prise sur le fondement du II par l’intermédiaire du système automatisé contrôlé par l’Autorité de régulation de la communication audiovisuelle et numérique afin qu’elles exécutent sans délai les mesures ordonnées à l’égard de ces services pendant toute la durée de la diffusion en direct de la manifestation ou de la compétition sportive. Les titulaires de droit attestent par tout moyen que les services dont il est demandé le blocage sans délai diffusent illicitement la compétition ou la manifestation sportive ou ont pour objectif principal ou parmi leurs objectifs principaux une telle diffusion. Ils en conservent la preuve et la tiennent à la disposition de l’Autorité selon des modalités qu’elle détermine. « Pendant la diffusion en direct de la manifestation ou de la compétition sportive, le titulaire de droits concerné met à jour régulièrement les données d’identification transmises et sollicite sans délai, par l’intermédiaire du système automatisé, la levée de la mesure de blocage si ces données ne sont plus actives ou si leur objet a changé. « Le titulaire de droits concerné informe par tout moyen les personnes dont le service de communication au public en ligne fait l’objet desdites mesures, le cas échéant par l’intermédiaire de son hébergeur. « Les agents habilités et assermentés de l’Autorité peuvent, à tout moment et par tout moyen, s’assurer de la conformité des mesures prises sur la base des données d’identification transmises par l’intermédiaire du système automatisé au regard des conditions de validité définies conformément au deuxième alinéa du présent III bis. Lorsqu’ils constatent qu’une telle conformité n’est pas assurée, ils suspendent sans délai toute mesure avant la fin de la diffusion en direct de la manifestation ou de la compétition sportive. « L’Autorité de régulation de la communication audiovisuelle et numérique peut solliciter des titulaires de droits tous les éléments nécessaires à la vérification de la conformité des saisines transmises par l’intermédiaire du système automatisé à la délibération susmentionnée.
 
 <!-- p. 80 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 80 -->
 
 « L’Autorité de régulation de la communication audiovisuelle et numérique peut adresser à tout moment, aux titulaires de droits, toute préconisation qu’elle juge nécessaire aux fins d’assurer ladite conformité. Elle est informée sans délai injustifié des suites données à ces préconisations. « Lorsque le titulaire de droits ne donne pas suite à ces préconisations, de façon non justifiée, l’Autorité peut lui enjoindre, après mise en demeure, d’interrompre la transmission de données d’identification par le biais du système automatisé. Cette interruption est maintenue jusqu’à ce que le titulaire de droits est en mesure de se conformer à ces préconisations. « Toute personne dont le service de communication au public en ligne a fait l’objet d’une mesure mentionnée au premier alinéa du présent III bis peut introduire devant le président de l’Autorité de régulation de la communication audiovisuelle et numérique ou tout membre du collège désigné par lui un recours contre ladite mesure, sous réserve de justifier de son identité et de l’irrégularité de la mesure, y compris pendant la diffusion en direct de la manifestation ou de la compétition sportive. Le président de l’Autorité ou tout membre du collège désigné par lui rend sa décision sur le recours après avoir sollicité, par tous moyens, les observations du titulaire de droits et de la personne qui a fait l’objet de la mesure de blocage. « III ter. – Les litiges entre les titulaires de droits et les personnes mentionnées par l’ordonnance prévue au II relèvent de la compétence du président du tribunal judiciaire. » ; c) Le IV est ainsi rédigé : « IV. – L’Autorité de régulation de la communication audiovisuelle et numérique adopte des modèles d’accord que sont invités à conclure les titulaires de droits mentionnés au I, la ligue professionnelle ou la société commerciale créée en application des articles L. 333-1 ou L. 333-2-1 du présent code, l’entreprise de communication audiovisuelle ayant acquis un droit à titre exclusif et toute personne susceptible de contribuer à remédier aux atteintes mentionnées au I du présent article. « L’accord conclu entre les parties précise les mesures qu’elles s’engagent à prendre pour prévenir et faire cesser d’éventuelles violations de l’exclusivité du droit d’exploitation audiovisuelle de la manifestation ou compétition sportive et la répartition du coût des mesures volontaires ou ordonnées sur le fondement du II. « L’Autorité de régulation de la communication audiovisuelle et numérique tient à jour une liste des données d’identification permettant l’accès aux services de communication au public en ligne qui font l’objet des mesures mentionnées aux III et III bis. Ces services sont inscrits sur cette liste pendant toute la durée des mesures prévues conformément aux mêmes III et III bis. « L’Autorité de régulation de la communication audiovisuelle et numérique met cette liste à disposition des signataires des accords volontaires. » ; 2° Sont ajoutés des articles L. 333-12 à L. 333-15 ainsi rédigés : « Art. L. 333-12. – Les titulaires de droits rendent régulièrement compte à l’Autorité de régulation de la communication audiovisuelle et numérique des modalités de collecte des données d’identification et de transmission de celles-ci par l’intermédiaire du système automatisé.
 
 <!-- p. 81 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 81 -->
 
 « L’Autorité peut solliciter, auprès des personnes mentionnées par l’ordonnance prévue au II de l’article L. 333-10 et des signataires des accords volontaires, toute information utile relative à la mise en œuvre des mesures prises sur le fondement du III bis du même article L. 333-10. « L’Autorité de régulation de la communication audiovisuelle et numérique rend compte de l’exercice de la mission prévue au présent article dans son rapport annuel d’activité. « Art. L. 333-13. – I. – Est puni de trois ans d’emprisonnement et de 300 000 euros d’amende le fait de concevoir, d’éditer ou de mettre à la disposition du public, à titre onéreux ou à titre gratuit, un service de communication au public en ligne diffusant une compétition ou une manifestation sportive, sans l’autorisation : « 1° Du titulaire du droit d’exploitation audiovisuelle au titre de l’article L. 333-1 ; « 2° De l’entreprise de communication audiovisuelle, dans le cas où elle a acquis un droit à titre exclusif, par contrat ou accord d’exploitation audiovisuelle, sur une compétition ou manifestation sportive, que cette compétition ou manifestation sportive soit organisée sur le territoire français ou à l’étranger ; « 3° De la ligue professionnelle, dans le cas où elle commercialise les droits d’exploitation audiovisuelle de manifestations ou de compétitions sportives professionnelles ; « 4° Ou de la société commerciale créée par cette ligue professionnelle en application des articles L. 333-1 ou L. 333-2-1. « II. – Est puni de trois ans d’emprisonnement et de 300 000 euros d’amende le fait de communiquer ou de mettre à la disposition du public, de façon habituelle, par l’intermédiaire d’une plateforme en ligne, à titre onéreux ou à titre gratuit, des retransmissions d’une compétition ou d’une manifestation sportive sans l’autorisation de l’une des personnes mentionnées aux 1° à 4° du I. « III. – Est puni de trois ans d’emprisonnement et de 300 000 euros d’amende le fait, à des fins d’exploitation de droits exclusifs de compétitions ou de manifestations sportives sans titre ni propriété de ces droits, de fabriquer, importer, offrir à la vente, détenir en vue de la vente, vendre, louer, mettre à la disposition du public ou installer un dispositif ou un logiciel ayant manifestement pour objet de permettre l’accès illégal aux services mentionnés au I. « IV. – Lorsque les délits prévus aux I à III ont été commis en bande organisée, les peines sont portées à sept ans d’emprisonnement et à 750 000 euros d’amende. « V. – Est puni d’un an d’emprisonnement et de 15 000 euros d’amende le fait d’inciter par tout moyen, y compris par une annonce publicitaire, à l’usage d’un service de communication au public en ligne, d’un dispositif ou d’un logiciel permettant l’accès à une compétition ou une manifestation sportive sans l’autorisation de l’une des personnes mentionnées aux 1° à 4° du I. « Art. L. 333-14 (nouveau). – Les personnes physiques coupables de l’une des infractions prévues à l’article L. 333-13 peuvent en outre être condamnées, à leurs frais, à retirer des circuits commerciaux tout dispositif ou logiciel mentionné au même article L. 333-13 ainsi que toute autre chose qui a servi ou était destinée à commettre l’infraction.
 
 <!-- p. 82 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 82 -->
 
 « La juridiction peut prononcer la confiscation de tout ou partie des recettes procurées par l’infraction ainsi que celle du matériel spécialement installé en vue de la réalisation du délit. « Elle peut ordonner la destruction, aux frais du condamné, des dispositifs mentionnés audit article L. 333-13, ou de toute autre chose retirée des circuits commerciaux ou confisqués, sans préjudice de tous dommages et intérêts. Elle peut également ordonner, aux frais du condamné, l’affichage ou la diffusion du jugement prononçant la condamnation, dans les conditions prévues à l’article 131-35 du code pénal. « Art. L. 333-15 (nouveau). – Les personnes morales déclarées responsables pénalement, dans les conditions prévues à l’article 121-2 du code pénal, des infractions définies à l’article L. 333-13 du présent code encourent, outre l’amende suivant les modalités prévues à l’article 131-38 du code pénal, les peines prévues à l’article 131-39 du même code. »
 
 <!-- p. 83 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 83 -->
 
 \4. Usages du RSN dans le cadre de la lutte contre le piratage Le règlement sur les services numériques (RSN)80 contient des outils horizontaux de lutte contre les contenus illicites, y compris ceux portant atteinte au droit d’auteur ou aux droits voisins prévus par des textes spécifiques tels que la directive 2001/29/CE et la directive 2019/790/CE. Les retransmissions illicites de manifestations sportives, même si elles ne sont pas couvertes en tant que telles par le droit d’auteur et les droits voisins au sens du droit de l’UE, sont considérées comme des contenus illicites au regard du droit français, et donc, au titre du RSN. Le règlement sur les services numériques fournit une palette d’outils mobilisables dans la lutte contre le piratage sur les fournisseurs de services en ligne. Depuis son entrée complète en application le 17 février 2024, tous les services d’hébergement sont désormais soumis aux obligations81 du texte.
 
@@ -1128,7 +1044,6 @@ contenus culturels et de la retransmissions illicites d’évènements sportifs 
 
 <!-- p. 84 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 84 -->
 
 ### b) Transparence sur les mesures adoptées par les plateformes à la suite de signalements ou d’injonctions
 
@@ -1140,7 +1055,6 @@ De manière complémentaire, le RSN impose aux fournisseurs de services d’héb
 
 <!-- p. 85 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 85 -->
 
 − le très faible nombre de signalements, sauf sur certaines places de marché (ALiExpress, où il s’agit d’un des premiers motifs de signalements en nombre, ainsi qu’Amazon et Temu), quelques réseaux sociaux (Facebook et Instagram) et des plateformes de partages de vidéos (YouTube) ; si environ la moitié des signalements donne lieu à une action de modération de la part des places de marché, ceux sur les réseaux sociaux semblent moins suivis ;
 
@@ -1158,7 +1072,6 @@ Les risques liés aux atteintes à la propriété intellectuelle sont bien ident
 
 <!-- p. 86 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 86 -->
 
 - le risque lié aux atteintes à la propriété intellectuelle est souvent classé comme un des risques les moins importants (tout particulièrement Instagram et TikTok par exemple, où il s’agit du risque identifié comme le moins élevé) ;
 
@@ -1174,7 +1087,6 @@ Les risques liés aux atteintes à la propriété intellectuelle sont bien ident
 
 <!-- p. 87 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 87 -->
 
 ## 5. Comparaison des principaux indicateurs relatifs aux usages illicites
 
@@ -1186,12 +1098,9 @@ La mesure d’audience des sites et applications, mise en œuvre en France par M
 
 <!-- p. 88 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 88 -->
-
-##### Tableau 6 : Principaux indicateurs des usages illicites, selon les études de l'Arcom
 
 <!-- tableau id=p088-t134 pages=88 -->
-Tableau 6 : Principaux indicateurs des usages illicites, selon les études de l'Arcom
+- **Titre** : Tableau 6 : Principaux indicateurs des usages illicites, selon les études de l'Arcom
 
 | En % d’internautes | Baromètre de la consommation (2025) | Omnibus DNS / VPN / IPTV (2025) | IPTV illicite (2024) | Mesure de contournement (2023) | Mesure audience juillet 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -1223,7 +1132,6 @@ Notes de lecture : 25 % des déclarent avoir des usages illicites pour accéder 
 
 <!-- p. 89 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 89 -->
 
 ## 6. Indicateurs détaillés et données complémentaires - lutte contre le piratage
 
@@ -1231,10 +1139,8 @@ Notes de lecture : 25 % des déclarent avoir des usages illicites pour accéder 
 
 #### 1. Données liées aux mesures prononcées
 
-##### Tableau 7 : Statistiques blocage (culture)
-
 <!-- tableau id=p089-t230 pages=89 -->
-Tableau 7 : Statistiques blocage (culture)
+- **Titre** : Tableau 7 : Statistiques blocage (culture)
 
 | 2022 (oct. – déc.) | 2022 (oct. – déc.) | 2023 | 2024 | 2025 (MAJ : 30 sept.) | TOTAL |
 | --- | --- | --- | --- | --- | --- |
@@ -1244,9 +1150,9 @@ Tableau 7 : Statistiques blocage (culture)
 | Dont Live streaming | 45 | 515 | 602 | 561 | 1 713 |
 | Nombre de blocages mensuels moyen mis en œuvre par l’Arcom | 15 | 46 | 70 | 97 | X |
 | TOTAL blocage | 453 | 1 069 | 1 349 | 1 607 | 4 478 |
-<!-- /tableau -->
 
-Source : Arcom
+- **Source** : Arcom
+<!-- /tableau -->
 
 ##### Figure 11 : Evolution mensuelle du nombre de demandes de blocage reçues des
 
@@ -1260,12 +1166,11 @@ La durée des mesures pour l’ensemble des décisions ci-dessous est de 18 mois
 
 <!-- p. 90 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 90 -->
 
 ##### Tableau 8 : Récapitulatif des décisions judiciaires obtenues par Gaumont, Disney Entreprises et Paramount en vue de leur actualisation par l’Arcom (sept 2024-sept
 
 <!-- tableau id=p090-t158 pages=90 -->
-2025)
+- **Titre** : 2025)
 
 | Titulaire de Date de la décision (TJ de Paris) N° de décision droits | Titulaire de Date de la décision (TJ de Paris) N° de décision droits | Titulaire de Date de la décision (TJ de Paris) N° de décision droits |
 | --- | --- | --- |
@@ -1285,22 +1190,19 @@ La durée des mesures pour l’ensemble des décisions ci-dessous est de 18 mois
 | › Gaumont Disney Entreprises | 19/06/2025 | RG 25/07281 |
 | › Gaumont Disney Entreprises | 09/07/2025 | RG 25/07285 |
 | › Gaumont Paramount | 09/07/2025 | RG 25/07286 |
-<!-- /tableau -->
 
-Source : Arcom
+- **Source** : Arcom
+<!-- /tableau -->
 
 <!-- p. 91 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 91 -->
 
 ### b) Lutte contre les retransmissions sportives illicites
 
 ### -Données liées aux mesures prononcées
 
-##### Tableau 9 : Statistiques blocages (sport)
-
 <!-- tableau id=p091-t202 pages=91 -->
-Tableau 9 : Statistiques blocages (sport)
+- **Titre** : Tableau 9 : Statistiques blocages (sport)
 
 | 2022 | 2022 | 2023 | 2024 | 2025 (30 septembre 2025) | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1313,13 +1215,12 @@ Tableau 9 : Statistiques blocages (sport)
 | Déréférencements | - | - | 1 085 | 1 663 | 2 748 |
 | Nombre de blocages mensuels moyen mis en œuvre par l’Arcom | 70 | 129 | 316 | 529 | - |
 | TOTAL blocage (juge + Arcom) | 1 284 | 2 086 | 4 216 | 5 262 | 12 848 |
-<!-- /tableau -->
 
-Source : Arcom
+- **Source** : Arcom
+<!-- /tableau -->
 
 <!-- p. 92 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 92 -->
 
 ##### Figure 12 : Evolution mensuelle du nombre de demandes de blocage et déréférencement reçues des titulaires de droits et notifiées par l'Arcom (juillet 2024 –
 
@@ -1332,7 +1233,7 @@ Source : Arcom
 ##### Tableau 10 : Récapitulatif des décisions judiciaires visant à la protection des
 
 <!-- tableau id=p092-t490 pages=92 -->
-compétitions sportives (2024-2025) au 30 septembre 2025
+- **Titre** : compétitions sportives (2024-2025) au 30 septembre 2025
 
 | Compétition | Titulaire de droits | Date de la décision | Date de fin de la compétition | N° de décision | Intermédiair es impliqués | Intermédiair es impliqués |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1351,7 +1252,6 @@ compétitions sportives (2024-2025) au 30 septembre 2025
 
 <!-- p. 93 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 93 -->
 
 <!-- tableau id=p093-t109 pages=93 -->
 | Compétition | Titulaire de droits | Date de la décision | Date de la décision | Date de fin de la compétition | N° de décision | N° de décision | Intermédiair es impliqués | Intermédiair es impliqués |
@@ -1399,7 +1299,6 @@ compétitions sportives (2024-2025) au 30 septembre 2025
 
 <!-- p. 94 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 94 -->
 
 <!-- tableau id=p094-t109 pages=94 -->
 | Compétition | Titulaire de droits | Date de la décision | Date de fin de la compétition | N° de décision | N° de décision | Intermédiair es impliqués | Intermédiair es impliqués |
@@ -1448,7 +1347,6 @@ compétitions sportives (2024-2025) au 30 septembre 2025
 
 <!-- p. 95 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 95 -->
 
 <!-- tableau id=p095-t109 pages=95 -->
 | Compétition | Titulaire de droits | Date de la décision | Date de la décision | Date de fin de la compétition | N° de décision | N° de décision | Intermédiair es impliqués | Intermédiair es impliqués |
@@ -1475,7 +1373,6 @@ compétitions sportives (2024-2025) au 30 septembre 2025
 
 <!-- p. 96 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 96 -->
 
 ## 7. Compléments techniques
 
@@ -1487,7 +1384,6 @@ Un réseau privé virtuel (VPN) peut être décrit comme un service de sécurit�
 
 <!-- p. 97 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 97 -->
 
 L'un des usages possibles des VPN personnels est la consultation de contenus soumis à des restrictions d'accès géographiques : les internautes peuvent donner l'impression d’être connectés à internet depuis un autre pays, pour accéder aux contenus bloqués localement. Le schéma ci-après illustre le fonctionnement d’un VPN personnel (appelé SudVPN dans cet exemple). Le fait de passer par le tunnel chiffré (entre le lieu de connexion de l’internaute et les installations du VPN) peut permettre de contourner à la fois les mesures de blocage DNS89 et de blocage IP90 éventuellement mises en œuvre par le FAI national de l’utilisateur, car ce FAI perd toute visibilité sur ce qui circule dans le tunnel créé par le VPN :
 
@@ -1503,7 +1399,6 @@ Source : Arcom
 
 <!-- p. 98 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 98 -->
 
 Les VPN professionnels servent généralement à se connecter à distance au réseau local d’une organisation, afin d’accéder aux ressources internes de cette organisation. Le but premier de ces outils est de sécuriser l’accès aux données et aux services, par exemple pour les employés en télétravail ou en déplacement, ou pour les partenaires d’une entreprise. Les VPN communautaires Les individus soucieux de protéger au maximum la confidentialité de leurs échanges en ligne ont aujourd’hui tendance à utiliser des VPN dédiés ou auto-gérés, c’est-à-dire des VPN qu’ils installent et administrent eux-mêmes. Ces systèmes sont plus discrets et moins facilement détectables que les VPN grand public. Les VPN personnels payants Les principaux services, tels que NordVPN, ExpressVPN, Surfshark, CyberGhost ou ProtonVPN, offrent comme « point de sortie » sur internet une grande variété de serveurs, situés dans de nombreux pays, et acheminent le trafic internet des utilisateurs vers ces points de sortie sous forme chiffrée. Ces services permettent de contourner les restrictions géographiques et les blocages imposés par les FAI nationaux. Ces fournisseurs proposent presque tous des périodes d’essai gratuites ainsi que des promotions et des tarifs dégressifs. Les principales caractéristiques des VPN personnels sont généralement les suivantes :
 
@@ -1511,7 +1406,6 @@ Les VPN professionnels servent généralement à se connecter à distance au ré
 
 <!-- p. 99 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 99 -->
 
 ### -Les effets sur les outils de régulation nationaux
 
@@ -1533,7 +1427,6 @@ Les VPN personnels « brouillent » une partie significative du trafic web aux y
 
 <!-- p. 100 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 100 -->
 
 Source : Arcom
 
@@ -1547,7 +1440,6 @@ Le DNS (Domain Name System, ou système de nom de domaine) est un système clé 
 
 <!-- p. 101 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 101 -->
 
 ##### Figure 14 : Fonctionnement schématique et simplifié du DNS
 
@@ -1559,7 +1451,6 @@ Au lieu d’utiliser par défaut le DNS de leur FAI, les internautes peuvent aus
 
 <!-- p. 102 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 102 -->
 
 La plupart des navigateurs web proposent aujourd’hui une présélection de services alternatifs de DNS sécurisés et publics. Aucune inscription n’est requise pour utiliser ces services et il n'est pas non plus nécessaire de valider des conditions générales d’utilisation ou des dispositions relatives aux données personnelles. Il suffit de choisir un fournisseur de services DNS dans la liste prédéfinie ou d’entrer les coordonnées d’un autre fournisseur que l’internaute souhaite utiliser. L’activation du service est quasi immédiate. L’opération revient donc pour un internaute à consulter un autre « annuaire » que celui proposé par défaut par son FAI. L’usage des DNS alternatifs est le plus souvent gratuit pour les utilisateurs, bien que certains services optionnels ou personnalisés puissent être payants. Pour l’utilisateur, le recours à un DNS alternatif sécurisé peut être perçu comme un moyen de renforcer la protection de sa vie privée et la confidentialité de ses activités en ligne. Certains DNS alternatifs affirment également être plus performants et rapides que ceux des FAI. Plusieurs grands acteurs dominent le marché des DNS publics alternatifs, parmi lesquels Google Public DNS (8.8.8.8), Cloudflare (1.1.1.1), Quad9 (9.9.9.9). Cisco proposait jusqu’en 2024 en France son service OpenDNS, avant d’annoncer son retrait du marché français, en réaction à des demandes de blocage de sites illicites. En 2025, le fournisseur de service de VPN personnel Surfshark a annoncé le lancement de son propre service de DNS public gratuit. D’autres acteurs proposent aussi des DNS publics alternatifs, tel que l’association French Data Network (FDN) qui sont « non censurés » mais dont les performances restent limitées. Enfin, en juin 2025, le service DNS4EU a été lancé. Ce projet co-financé par l’UE et supervisé par l’ENISA (agence européenne de cybersécurité) propose un service DNS européen souverain, qui ne collecte pas de données sur ses utilisateurs.
 
@@ -1569,7 +1460,6 @@ Jusqu’en 2024, les DNS publics alternatifs n’étaient pas concernés par les
 
 <!-- p. 103 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 103 -->
 
 ##### Figure 15 : Schéma simplifié du recours à un DNS public alternatif pour naviguer sur
 
@@ -1582,7 +1472,7 @@ En revanche, le recours à un DNS public alternatif ne permet pas de contourner 
 ##### Tableau 12 : Effets du recours à un DNS public alternatif sur les mesures de blocage
 
 <!-- tableau id=p103-t446 pages=103 -->
-et de lutte contre les activités illicites en ligne
+- **Titre** : et de lutte contre les activités illicites en ligne
 
 | Effet en cas de recours à un DNS Type de mesure non coopératif | Effet en cas de recours à un DNS Type de mesure non coopératif |
 | --- | --- |
@@ -1592,13 +1482,12 @@ et de lutte contre les activités illicites en ligne
 | › Blocage des médias sous sanctions européennes | Contournement du blocage mis en œuvre par les FAI nationaux |
 | › Blocages « Ofac » (propagande terroriste, pédopornographie, actes de barbarie, narcotrafic) | Contournement du blocage mis en œuvre par les FAI nationaux |
 | › Vérification de l’âge des visiteurs | Le système de contrôle reste actif car la géolocalisation de l’internaute ne change pas |
-<!-- /tableau -->
 
-Source : Arcom
+- **Source** : Arcom
+<!-- /tableau -->
 
 <!-- p. 104 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 104 -->
 
 ### c) IPTV illicite
 
@@ -1612,7 +1501,6 @@ L'IPTV (Internet Protocol Television) est une technologie qui permet la diffusio
 
 <!-- p. 105 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 105 -->
 
 ##### Figure 16 : représentation simplifiée des trois composantes de l'IPTV illicite
 
@@ -1624,7 +1512,6 @@ Pour l’utilisateur, l’offre IPTV est relativement simple à utiliser. Cette 
 
 <!-- p. 107 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 107 -->
 
 -site internet dédié : les vendeurs d’abonnements IPTV disposent ici de leur propre site vitrine sur le web. Les offres sont commercialisées sans intermédiaire. Les abonnés choisissent l’offre de leur choix (et éventuellement un appareil électronique complémentaire) et paient en ligne. Ils reçoivent aussitôt leurs identifiants de connexion (et leur équipement par voie postale) ; - plateformes de commerce électronique : bien que la vente d’offres IPTV illicites soit interdite sur la plupart des plateformes de e-commerce, il n’est pas rare d’en trouver. Les vendeurs utilisent différents subterfuges pour camoufler la nature illicite de leur offre. Ils proposent par exemple des boitiers électroniques et précisent discrètement que l’appareil est fourni avec un « service » valable pour un an. D’autres proposent de fausses options associées à la box (par exemple 1, 3, 6 ou 12 Go de « RAM » complémentaire, mais on comprend en lisant entre les lignes que l’option correspond en fait au nombre de mois d’abonnements IPTV inclus) ; - une fois leur base de clients constituée, les vendeurs d’abonnement passent souvent par les réseaux sociaux et les messageries instantanées pour assurer le service après-vente et pour proposer à leurs clients le renouvellement de leurs abonnements (évitant ainsi d’avoir à s’appuyer sur une plateforme intermédiaire qui se rémunère en prélevant un pourcentage du montant des ventes). Ce mode de communication est d’ailleurs plus discret que les sites web vitrines ou que les annonces postées sur les plateformes de e-commerce. Les services chargés de lutter contre le piratage ont donc plus de mal à découvrir et à limiter ce genre de transactions ; - on observe enfin dans certaines villes des « revendeurs de quartier » qui s’appuient sur le bouche-à-oreille pour commercialiser les offres IPTV dans leur entourage en proposant un service d’installation à domicile. L’abonné a ainsi la garantie que le service sera fonctionnel, même s’il n’est pas familier avec l’installation d’apps IPTV, avec la configuration de clés HDMI ou encore avec la manipulation de playlists M3U.
 
@@ -1634,7 +1521,6 @@ Certaines offres IPTV illicites proposent des contenus inappropriés pour le jeu
 
 <!-- p. 108 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 108 -->
 
 -La compromission de données personnelles et bancaires : les utilisateurs achetant directement un abonnement IPTV, auprès d’un revendeur ou sur un site vitrine, doivent fournir leur coordonnées personnelles et leurs données bancaires. Des vendeurs malintentionnés pourraient être tentés de réutiliser ces informations. Ces données, souvent peu protégées, peuvent également fuiter ou être piratées par des tiers. De même, les utilisateurs de box IPTV ou d’applications non officielles risquent de voir les identifiants personnels de leurs comptes Netflix, Amazon, Apple+, etc. interceptés et piratés ; - Les failles de sécurité sur les équipements et applications : les équipements bon marché prétendent souvent disposer d’un système d’exploitation à jour. En réalité, ils fonctionnent fréquemment avec un système d’exploitation non officiel, dépassé, non sécurisé et ne bénéficiant pas de mises à jour régulières. Ces appareils peuvent par conséquent être victimes d’attaques informatiques et leur utilisation sur un réseau domestique comporte des risques importants en matière de cybersécurité ;
 
@@ -1642,6 +1528,5 @@ Les non-conformités aux normes (notamment électriques) : l’origine des appar
 
 <!-- p. 109 -->
 <!-- entete-page: Les enjeux et les différents instruments de lutte contre le piratage dans les secteurs culturels et sportifs -->
-<!-- pied-page: 109 -->
 
 @Arcom

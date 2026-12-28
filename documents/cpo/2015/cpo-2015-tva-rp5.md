@@ -21,7 +21,6 @@ errata: []
 
 <!-- p. 1 -->
 <!-- entete-page: 1 -->
-<!-- pied-page: 1 -->
 
 # CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES
 
@@ -43,7 +42,6 @@ Il n’engage pas le Conseil des prélèvements obligatoires).
 
 <!-- p. 2 -->
 <!-- entete-page: 2 -->
-<!-- pied-page: 2 -->
 
 <!-- sommaire -->
 - SYNTHÈSE — p. 4
@@ -72,7 +70,6 @@ Il n’engage pas le Conseil des prélèvements obligatoires).
 
 <!-- p. 3 -->
 <!-- entete-page: 3 -->
-<!-- pied-page: 3 -->
 
 ### LA TVA PRÉSENTENT DES MARGES DE PROGRÈS AU REGARD DES ENJEUX CE
 
@@ -102,7 +99,6 @@ Il n’engage pas le Conseil des prélèvements obligatoires).
 
 <!-- p. 4 -->
 <!-- entete-page: 4 -->
-<!-- pied-page: 4 -->
 
 # Synthèse
 
@@ -128,7 +124,6 @@ En effet, pour l’évaluer, la DGFiP et la DGDDI utilisent une méthode de rép
 
 <!-- p. 5 -->
 <!-- entete-page: 5 -->
-<!-- pied-page: 5 -->
 
 Il n’existe donc pas d’évaluation fiable du coût de gestion global de la TVA, ce dernier demeurant en outre influencé négativement par un ensemble de facteurs exogènes4 qui nuisent tant à la neutralité de la taxe qu’à sa simplicité pour les entreprises. Dans le futur, le transfert progressif du recouvrement de la TVA vers un réseau comptable unique5 est un chantier de modernisation qui pourrait simplifier les démarches pour les entreprises et réduire la charge administrative de gestion.
 
@@ -164,7 +159,6 @@ En particulier, la délégation nationale de lutte contre la fraude (DNLF) et la
 
 <!-- p. 6 -->
 <!-- entete-page: 6 -->
-<!-- pied-page: 6 -->
 
 Par ailleurs, aucune analyse de l’écart TVA n’est réalisée aux fins d’isoler la part correspondante à des comportements frauduleux8.
 
@@ -192,7 +186,6 @@ De fait, la qualité de la programmation s’avère déterminante pour accroîtr
 
 <!-- p. 7 -->
 <!-- entete-page: 7 -->
-<!-- pied-page: 7 -->
 
 En outre, face à des fraudes de plus en plus internationalisées et faisant intervenir des réseaux criminels, le décloisonnement de l’information, tant au niveau des services nationaux que des autorités étrangères, constitue un élément décisif dans la réussite d’opérations anti-fraude. L’objectif de décloisonnement de l’information rejoint ici celui d’une plus grande efficience du processus de programmation. Cette interpénétration entre la délinquance économique et financière et le banditisme de droit commun implique également un renforcement des liens entre l’administration fiscale et l’autorité judiciaire.
 
@@ -202,7 +195,6 @@ Enfin, en l’état actuel des capacités de contrôle des administrations fisca
 
 <!-- p. 8 -->
 <!-- entete-page: 8 -->
-<!-- pied-page: 8 -->
 
 # Introduction
 
@@ -228,7 +220,6 @@ Plusieurs pistes sont donc proposées pour mieux endiguer les phénomènes de fr
 
 <!-- p. 9 -->
 <!-- entete-page: 9 -->
-<!-- pied-page: 9 -->
 
 # 1. La TVA présente un taux d’intervention inférieur à celui des autres grands impôts mais l’évaluation de son coût de gestion global est perfectible
 
@@ -256,7 +247,6 @@ Il résulte de ce choix que les deux administrations exercent des compétences s
 
 <!-- p. 10 -->
 <!-- entete-page: 10 -->
-<!-- pied-page: 10 -->
 
 Encadré 1 : La gestion de la TVA, acteurs et processus
 
@@ -284,7 +274,6 @@ Source : Rapporteur, sur la base du rapport de la Cour des comptes relatif à «
 
 <!-- p. 11 -->
 <!-- entete-page: 11 -->
-<!-- pied-page: 11 -->
 
 ## 1.1. Le taux d’intervention de la TVA est inférieur à celui des autres grands impôts en raison notamment de l’externalisation partielle de son coût de gestion
 
@@ -309,16 +298,16 @@ Or la TVA présente deux caractéristiques qui impactent directement ses coûts 
 Une large partie des coûts de gestion est donc externalisée ce qui explique qu’ils présentent une typologie par catégorie différente de celle des autres grands impôts15. Ainsi, en 2012, les opérations d’assiette et de contentieux représentent 36 % des coûts totaux exposés pour la TVA, alors que ce pourcentage est de 48 % pour l’impôt sur le revenu et de 38 % pour l’impôt sur les sociétés (cf. tableau 1).
 
 <!-- tableau id=p011-t482 pages=11 -->
-Tableau 1 : Comparaison de la typologie des coûts de gestion 2012 de l’IR, de l’IS, et de la TVA
+- **Titre** : Tableau 1 : Comparaison de la typologie des coûts de gestion 2012 de l’IR, de l’IS, et de la TVA
 
 |  | IR | IS | TVA |
 | --- | --- | --- | --- |
 | Assiette/contentieux | 48 % | 38 % | 36 % |
 | › Contrôle | 31 % | 44 % | 38 % |
 | › Recouvrement | 21 % | 18 % | 26 % |
-<!-- /tableau -->
 
-Source : DGFiP, sous-direction SPIB 1.
+- **Source** : DGFiP, sous-direction SPIB 1.
+<!-- /tableau -->
 
 ### 1.1.2. Un contentieux fiscal en baisse
 
@@ -334,7 +323,6 @@ L’activité contentieuse comprend, au niveau fiscal, deux phases :
 
 <!-- p. 12 -->
 <!-- entete-page: 12 -->
-<!-- pied-page: 12 -->
 
 De plus, une analyse plus spécifique de l’activité juridictionnelle en matière de TVA sur la période 2010-2014 montre une diminution de près de 30 % du nombre total de dossiers actuellement soumis aux différentes juridictions administratives (cf. tableau 3).
 
@@ -343,7 +331,7 @@ En revanche, l’administration fiscale n’exerce pas de suivi spécifique des 
 Tableau 2 : Analyse de la répartition de l’activité juridictionnelle en 2014 (en nombre de
 
 <!-- tableau id=p012-t280 pages=12 -->
-dossiers)
+- **Titre** : dossiers)
 
 |  | IR | IS et autres | TVA et taxes assimilées | Total tous | Part de l’IR | Part de l’IS et autres | Part de la TVA et des taxes assimilées |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -356,9 +344,9 @@ dossiers)
 | › Tribunaux administratifs (TA) | 7 316 | 2 397 | 2 141 | 17 991 | 41 % | 13 % | 12 % |
 | › Cours administratives d’appel (CAA) | 1 565 | 702 | 841 | 3 554 | 44 % | 20 % | 24 % |
 | › Conseil d’État18 (CE) |  | 306 | 76 | 613 |  | 50 % | 12 % |
-<!-- /tableau -->
 
-Source : DGFiP, services juridiques.
+- **Source** : DGFiP, services juridiques.
+<!-- /tableau -->
 
 [^17]: 17 L’activité pré-juridictionnelle en matière d’impôt sur le revenu est traditionnellement élevée en raison du nombre de foyers fiscaux qui dépasse les 36 millions contre un nombre d’entreprises soumise à la TVA qui se situe autour de 5 millions.
 
@@ -366,21 +354,20 @@ Source : DGFiP, services juridiques.
 
 <!-- p. 13 -->
 <!-- entete-page: 13 -->
-<!-- pied-page: 13 -->
 
 Tableau 3 : Suivi de l’activité contentieuse en matière de TVA sur la période 2010-2014 (en
 
 <!-- tableau id=p013-t101 pages=13 -->
-nombre de dossiers)
+- **Titre** : nombre de dossiers)
 
 |  | 2010 | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- |
 | Nombre de contentieux TVA actuellement soumis aux TA | 6 234 | 5 720 | 4 919 | 4 244 | 4 151 |
 | Nombre de contentieux TVA actuellement soumis aux CAA | 1 956 | 1 658 | 1 485 | 1 382 | 1 401 |
 | Nombre de contentieux TVA actuellement soumis au CE | N.C | 166 | 107 | 100 | 105 |
-<!-- /tableau -->
 
-Source : DGFiP, services juridiques.
+- **Source** : DGFiP, services juridiques.
+<!-- /tableau -->
 
 ### 1.1.3. La TVA présente un taux d’intervention inférieur à celui des autres principaux impôts
 
@@ -393,7 +380,7 @@ La baisse de 28 % du taux d’intervention constatée entre 2011 et 2012 est not
 Néanmoins, on peut observer qu’entre 2011 et 2012, année de la modification de la répartition des coûts par mission, le taux d’intervention de la TVA diminue plus vite que celui de l’IR, respectivement de – 28 % contre 25 %, mais moins rapidement que celui de l’IS qui diminue d’un tiers.
 
 <!-- tableau id=p013-t634 pages=13 -->
-Tableau 4 : Évolution des taux d’intervention sur la période 2010-2013
+- **Titre** : Tableau 4 : Évolution des taux d’intervention sur la période 2010-2013
 
 | Taux d’intervention sur recettes fiscales brutes | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- |
@@ -401,13 +388,12 @@ Tableau 4 : Évolution des taux d’intervention sur la période 2010-2013
 | › Taux d’intervention IS | 0,91 % | 0,86 % | 0,57 % | 0,59 % |
 | › Taux d’intervention IR | 2,43 % | 2,32 % | 1,74 % | 1,58 % |
 | › Taux d’intervention tous impôts | 1,04 % | 1,02 % | 0,94 % | 0,88 % |
-<!-- /tableau -->
 
-Source : DGFiP, sous-direction SPIB 1.
+- **Source** : DGFiP, sous-direction SPIB 1.
+<!-- /tableau -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 -->
-<!-- pied-page: 14 -->
 
 Graphique 1 : Représentation graphique de l’évolution des taux d’intervention de la TVA, de l’IS
 
@@ -437,14 +423,13 @@ Ces données d’ensemble, tous impôts confondus, situent la France derrière l
 
 <!-- p. 15 -->
 <!-- entete-page: 15 -->
-<!-- pied-page: 15 -->
 
 Si on retient l’hypothèse que les chiffres présentés en 2013 par l’OCDE s’appuient sur des méthodes constantes pour les États présentés au tableau 5, on peut néanmoins relever qu’avec une diminution de ses coûts de gestion de 8,40 %, la France est le pays qui, en dehors de l’Espagne, présente les gains d’efficience les moins élevés par rapport à ses voisins sur la période 2009-2011.
 
 Tableau 5 : Comparaison des coûts de gestion tous impôts confondus en Allemagne, en Espagne,
 
 <!-- tableau id=p015-t177 pages=15 -->
-en France, en Italie et au Royaume-Uni sur la période 2009-2011
+- **Titre** : en France, en Italie et au Royaume-Uni sur la période 2009-2011
 
 | En % du montant des impôts collectés | 2009 | 2010 | 2011 | Évolution 2009-2013 |
 | --- | --- | --- | --- | --- |
@@ -453,9 +438,9 @@ en France, en Italie et au Royaume-Uni sur la période 2009-2011
 | Royaume-Uni | 0,91 | 0,98 | 0,83 | - 16,67 % |
 | Espagne | 0,97 | 0,88 | 0,86 | - 4,11 % |
 | Italie | 1,20 | 1,08 | 1,00 | - 11,34 % |
-<!-- /tableau -->
 
-Source : OCDE, Tax administration 2013 : comparative information on OECD and Other advanced and Emerging Economies, OECD Publishing.
+- **Source** : OCDE, Tax administration 2013 : comparative information on OECD and Other advanced and Emerging Economies, OECD Publishing.
+<!-- /tableau -->
 
 ### 1.1.4. La généralisation des téléprocédures et la mise en place de mesures de simplification offrent un environnement propice à une réduction future du coût de gestion de la TVA
 
@@ -483,7 +468,6 @@ En effet, les nouveaux moyens de paiement présentent généralement deux atouts
 
 <!-- p. 16 -->
 <!-- entete-page: 16 -->
-<!-- pied-page: 16 -->
 
 À ce titre, la gestion d’une caisse au sein d’un réseau, par exemple au sein des services des impôts des entreprises à la DGFiP, génère des coûts de gestions significatifs :
 
@@ -508,7 +492,7 @@ En France, la généralisation de l’obligation pour les entreprises de téléd
 Les principales oppositions évoquées jusqu’alors étaient que ces procédures obligeraient à utiliser du matériel informatique et qu’elles contreviendraient à la liberté de choisir son mode de déclaration.
 
 <!-- tableau id=p016-t449 pages=16 -->
-Tableau 6 : Les étapes relatives à la généralisation des téléprocédures en matière de TVA
+- **Titre** : Tableau 6 : Les étapes relatives à la généralisation des téléprocédures en matière de TVA
 
 | Date | Entreprises concernées |
 | --- | --- |
@@ -517,9 +501,9 @@ Tableau 6 : Les étapes relatives à la généralisation des téléprocédures e
 | › 1er octobre 2012 | Toutes les entreprises soumises à l'impôt sur les sociétés (quel que soit leur chiffre d'affaires) |
 | › 1er octobre 2013 | Toutes les entreprises soumises à l'impôt sur les sociétés (quel que soit leur chiffre d'affaires) et les entreprises non soumises à l'impôt sur les sociétés dont le chiffre d'affaires est supérieur à 80 000 € |
 | › 1er octobre 2014 | Toutes les entreprises |
-<!-- /tableau -->
 
-Source : DGFiP, sous-direction GF 3.
+- **Source** : DGFiP, sous-direction GF 3.
+<!-- /tableau -->
 
 ### 1.1.4.2. La mise en place de mesures de simplification fiscales et douanières accordées aux contribuables
 
@@ -531,7 +515,6 @@ L’administration a accompli depuis plusieurs années des efforts importants po
 
 <!-- p. 17 -->
 <!-- entete-page: 17 -->
-<!-- pied-page: 17 -->
 
 ### 1.1.4.2.1. Des facilités douanières en matière de dédouanement
 
@@ -567,7 +550,6 @@ En pratique, ce dispositif transfère à la DGFiP le recouvrement de la taxe pou
 
 <!-- p. 18 -->
 <!-- entete-page: 18 -->
-<!-- pied-page: 18 -->
 
 ### 1.1.4.2.3. La consolidation du paiement par la société tête de groupe
 
@@ -593,7 +575,6 @@ Au 15 février 2015, 322 opérateurs français se sont identifiés sur le mini-g
 
 <!-- p. 19 -->
 <!-- entete-page: 19 -->
-<!-- pied-page: 19 -->
 
 Graphique 2 : Typologie des opérateurs identifiés sur le mini-guichet unique
 
@@ -615,7 +596,6 @@ Or, le récent transfert du recouvrement de la TVA à l’importation pour les e
 
 <!-- p. 20 -->
 <!-- entete-page: 20 -->
-<!-- pied-page: 20 -->
 
 Selon la DGFiP et la DGDDI, il s’est effectué sans difficulté majeure et nécessite simplement la communication, par la DGDDI, d’un fichier retraçant les opérations déclarées lors des importations afin de permettre à la DGFiP de contrôler les déclarations déposées.
 
@@ -641,7 +621,6 @@ L’alinéa 8 de l’article 51 de la loi organique du 1er août 2001 relative a
 
 <!-- p. 21 -->
 <!-- entete-page: 21 -->
-<!-- pied-page: 21 -->
 
 Les dépenses fiscales sont par ailleurs incluses dans le périmètre des projets et rapports annuels de performance annexés à la loi de finance initiale ou au projet de loi de règlement30. La question du coût de gestion de ces dépenses n’est cependant pas évoquée dans ces documents, qui abordent simplement l’incidence budgétaire, les objectifs et le nombre de bénéficiaires des mesures.
 
@@ -677,7 +656,6 @@ Une évaluation sur le niveau réel des dépenses engagées apparaît plus perti
 
 <!-- p. 22 -->
 <!-- entete-page: 22 -->
-<!-- pied-page: 22 -->
 
 ### 1.2.2. Un coût de gestion qui n’est pas évalué en coût réel
 
@@ -703,7 +681,6 @@ Dans un troisième temps, le coût de gestion global des missions fiscales est v
 
 <!-- p. 23 -->
 <!-- entete-page: 23 -->
-<!-- pied-page: 23 -->
 
 La ventilation entre les quatorze catégories s’effectue selon des clés issues d’une enquêtes dite « impôts », dédiée à la connaissance de la répartition par processus (assiette, recouvrement, contrôle, contentieux, poursuites) et par impôt des effectifs des structures exerçant des missions fiscales. Cette enquête est fondée sur un échantillon annuel représentatif d’environ 500 structures (services impôts des particuliers, centres des impôts fonciers, services impôts des entreprises) interrogées sur la répartition de leurs effectifs entre les différentes fonctions et les différents impôts. Les résultats obtenus et extrapolés à l’ensemble des services et structures de la DGFiP permettent de ventiler le coût de gestion par type de prélèvement et entre les quatre fonctions. De cette manière on obtient notamment un coût de gestion spécifique à la TVA, l’IR, et l’IS.
 
@@ -729,7 +706,6 @@ Selon ce mode de calcul, le coût de gestion global de la TVA a sensiblement dim
 
 <!-- p. 24 -->
 <!-- entete-page: 24 -->
-<!-- pied-page: 24 -->
 
 Cette diminution ne traduit toutefois pas nécessairement une amélioration de l’efficience de la gestion de l’impôt. Elle est essentiellement liée à la mise à jour, issue de l’exploitation des données de la nouvelle enquête DGFiP, de la répartition des effectifs par missions : fiscales/non fiscales (cf. paragraphe 1.2.2.1.1)36.
 
@@ -742,7 +718,7 @@ En l’état, il est donc impossible de mesurer avec précision l’effet des r�
 Tableau 7 : Évolution des coûts de gestion de la TVA à la DGFiP sur la période 2010-2013
 
 <!-- tableau id=p024-t304 pages=24 -->
-(méthode dite Lépine)
+- **Titre** : (méthode dite Lépine)
 
 | En M€ | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -750,9 +726,9 @@ Tableau 7 : Évolution des coûts de gestion de la TVA à la DGFiP sur la pério
 | Contrôle | 289,0 | 293,7 | 302,2 | 249,8 | 263,3 |
 | Recouvrement | 252,5 | 250,7 | 254,3 | 174,4 | 162,2 |
 | Total du coût de gestion de la TVA | 877,5 | 880,1 | 898,2 | 664,0 | 679,0 |
-<!-- /tableau -->
 
-Source : DGFiP, sous-direction SPIB 1.
+- **Source** : DGFiP, sous-direction SPIB 1.
+<!-- /tableau -->
 
 ### 1.2.2.2. Le coût de gestion de la TVA calculé par la DGDDI n’est pas un coût réel
 
@@ -770,18 +746,17 @@ Outre sa mise en œuvre récente, la méthode employée ne repose pas sur une an
 
 <!-- p. 25 -->
 <!-- entete-page: 25 -->
-<!-- pied-page: 25 -->
 
 <!-- tableau id=p025-t089 pages=25 -->
-Tableau 8 : Évolution des coûts de gestion de la DGDDI sur la période 2011-2013
+- **Titre** : Tableau 8 : Évolution des coûts de gestion de la DGDDI sur la période 2011-2013
 
 | En M € | 2011 | 2013 |
 | --- | --- | --- |
 | TVA | 181,9 | 176,0 |
 | Tous impôts | 326,8 | 310,0 |
-<!-- /tableau -->
 
-Source : DGDDI.
+- **Source** : DGDDI.
+<!-- /tableau -->
 
 ### 1.2.3. L’impact des nouvelles mesures sur le coût de gestion de la TVA devra être évalué avec précision
 
@@ -796,15 +771,15 @@ Néanmoins, l’impact attendu de ces réformes sur le coût de gestion de la TV
 Dès lors, l’impact sur le coût de gestion de la TVA de nouvelles mesures, comme la généralisation des téléprocédures (cf. paragraphe 1.1.4.1), nécessitera d’être évalué pour attester de son effectivité.
 
 <!-- tableau id=p025-t501 pages=25 -->
-Tableau 9 : Évolution du nombre de télédéclarants en TVA sur la période 2010-2013
+- **Titre** : Tableau 9 : Évolution du nombre de télédéclarants en TVA sur la période 2010-2013
 
 |  | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- |
 | Nombre de télédéclarants TVA | 867 505 | 1 208 340 | 1 766 918 | 2 058 228 |
 | Total des déclarants TVA | 3 410 144 | 3 451 243 | 3 478 211 | 3 466 259 |
-<!-- /tableau -->
 
-Source : DGFiP, sous-direction GF 3.
+- **Source** : DGFiP, sous-direction GF 3.
+<!-- /tableau -->
 
 ### 1.2.4. Le coût de gestion de la TVA demeure impacté négativement par des facteurs exogènes
 
@@ -814,7 +789,6 @@ De multiples facteurs influent négativement sur les coûts liés au contrôle o
 
 <!-- p. 26 -->
 <!-- entete-page: 26 -->
-<!-- pied-page: 26 -->
 
 ### 1.2.4.1. La multiplicité des taux complique la gestion et le contrôle de la TVA
 
@@ -842,7 +816,6 @@ De même, la coexistence de plusieurs taux réduits, dont un taux intermédiaire
 
 <!-- p. 27 -->
 <!-- entete-page: 27 -->
-<!-- pied-page: 27 -->
 
 De façon plus générale, la mise en place de taux réduits s’accompagne souvent d’obligations multiples pour les redevables qui doivent procéder à une ventilation comptable des produits soumis à des taux distincts et conserver, à l’appui de leur comptabilité, des pièces justificatives de nature parfois très diverses. Le bénéfice du régime des travaux de rénovation sur des locaux à usage d’habitation44 est notamment subordonné à la remise par le client à son prestataire d’un document attestant que les travaux à réaliser portent bien sur un immeuble d’habitation, achevé depuis plus de deux ans. Cet exemple illustre le risque que les nombreuses obligations induites par le développement des taux réduits ne soient pas respectées, ce qui est susceptible de compliquer là aussi l’activité du contrôle fiscal.
 
@@ -850,10 +823,9 @@ De façon plus générale, la mise en place de taux réduits s’accompagne souv
 
 <!-- p. 28 -->
 <!-- entete-page: 28 -->
-<!-- pied-page: 28 -->
 
 <!-- tableau id=p028-t103 pages=28 -->
-Tableau 10 : Évolution du nombre de remboursements de crédits de TVA sur la période 2010-2014
+- **Titre** : Tableau 10 : Évolution du nombre de remboursements de crédits de TVA sur la période 2010-2014
 
 |  | 2010 | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -861,24 +833,23 @@ Tableau 10 : Évolution du nombre de remboursements de crédits de TVA sur la p�
 | Montants remboursés (en €) | 42 929 109 392 | 46 562 248 674 | 49 984 912 070 | 48 112 562 922 | 48 479 628 075 |
 | Taux de rejet des demandes de remboursement de crédit de TVA en % des montants remboursés | 3,6 % | 3,0 % | 2,6 % | 3,3 % | 2,5 % |
 | Taux de rejet des demandes de remboursement de crédit de TVA en % du nombre de demandes | 3,7 % | 3,7 % | 3,8 % | 4,1 % | 4,1 % |
+
+- **Source** : DGFiP, fichiers des demandes de remboursement de crédits de TVA.
 <!-- /tableau -->
 
-Source : DGFiP, fichiers des demandes de remboursement de crédits de TVA.
-
 <!-- tableau id=p028-t368 pages=28 -->
-Tableau 11 : Évolution des délais moyens de traitement des demandes de remboursements de crédits de TVA sur la période 2010-2014
+- **Titre** : Tableau 11 : Évolution des délais moyens de traitement des demandes de remboursements de crédits de TVA sur la période 2010-2014
 
 | En jours | 2010 | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- |
 | Délai moyen des demandes de remboursement de crédit de TVA en circuit courts | 11,9 | 12,1 | 11,4 | 11,6 | 11,5 |
 | Délai moyen des demandes de remboursement de crédit de TVA en circuit longs | 28,0 | 28,0 | 25,8 | 25,2 | 26,2 |
-<!-- /tableau -->
 
-Source : DGFiP, fichiers des demandes de remboursement de crédits de TVA.
+- **Source** : DGFiP, fichiers des demandes de remboursement de crédits de TVA.
+<!-- /tableau -->
 
 <!-- p. 29 -->
 <!-- entete-page: 29 -->
-<!-- pied-page: 29 -->
 
 ### 1.2.4.2. Une coexistence de plusieurs régimes d’imposition particuliers qui complique les tâches de gestion, de contrôle et de veille juridique
 
@@ -916,7 +887,6 @@ Sur ce point, une comparaison avec l’Allemagne permet d’observer qu’un cho
 
 <!-- p. 30 -->
 <!-- entete-page: 30 -->
-<!-- pied-page: 30 -->
 
 Encadré 4 : Les différents régimes de TVA
 
@@ -946,10 +916,9 @@ Source : Rapporteur, sur la base des éléments transmis par la DLF.
 
 <!-- p. 31 -->
 <!-- entete-page: 31 -->
-<!-- pied-page: 31 -->
 
 <!-- tableau id=p031-t089 pages=31 -->
-Tableau 12 : Le suivi des déclarants par régime d’imposition sur la période 2010-2013
+- **Titre** : Tableau 12 : Le suivi des déclarants par régime d’imposition sur la période 2010-2013
 
 |  | 2010 | 2011 | 2012 | 2013 | Évolution 2010-2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -957,9 +926,9 @@ Tableau 12 : Le suivi des déclarants par régime d’imposition sur la période
 | Nombre de déclarants au RSI | 1 646 030 | 1 667 610 | 1 676 332 | 1 665 972 | \+ 1,21 % |
 | Nombre de déclarants en franchise de TVA | 1 190 008 | 1 341 591 | 1 496 170 | 1 634 300 | \+ 37,33 % |
 | Nombre de déclarants au RSA | 445 681 | 441 753 | 438 104 | 433 454 | - 2,74 % |
-<!-- /tableau -->
 
-Source : DGFiP, sous-direction GF 3.
+- **Source** : DGFiP, sous-direction GF 3.
+<!-- /tableau -->
 
 ### 1.2.4.3. Des règles de déduction complexes
 
@@ -981,7 +950,6 @@ En outre, ces éléments de complexité peuvent être aggravés par l’évoluti
 
 <!-- p. 32 -->
 <!-- entete-page: 32 -->
-<!-- pied-page: 32 -->
 
 Malgré la modernisation des règles de déduction de la TVA47, ces dernières demeurent complexes à maîtriser pour les contribuables et difficiles à contrôler par l’administration, ce qui impacte négativement le coût de gestion de la taxe.
 
@@ -1017,7 +985,6 @@ En l’espèce, le droit à déduction des sociétés holdings s’avère comple
 
 <!-- p. 33 -->
 <!-- entete-page: 33 -->
-<!-- pied-page: 33 -->
 
 Encadré 7 : Le droit à déduction dans les holdings
 
@@ -1053,7 +1020,6 @@ Source : Extrait de la revue française de finances publiques, 1er novembre 2014
 
 <!-- p. 34 -->
 <!-- entete-page: 34 -->
-<!-- pied-page: 34 -->
 
 # 2. La fraude à la TVA est un phénomène multiple et de plus en plus complexe dont l’évaluation demeure largement incomplète
 
@@ -1093,7 +1059,6 @@ Les méthodes d’évaluation macroéconomiques et microéconomiques décrites s
 
 <!-- p. 35 -->
 <!-- entete-page: 35 -->
-<!-- pied-page: 35 -->
 
 Les méthodes macroéconomiques constituent plutôt à une évaluation du « manque à gagner » pour l’État en matière de TVA. Ce « manque à gagner » étant la résultante de multiples facteurs58, la fraude n’étant qu’une des composantes.
 
@@ -1123,7 +1088,6 @@ Source : CPO, la fraude aux prélèvements obligatoires et son contrôle 2007.
 
 <!-- p. 36 -->
 <!-- entete-page: 36 -->
-<!-- pied-page: 36 -->
 
 ### 2.1.2. L’analyse des leviers qui sous-tendent les comportements frauduleux atteste d’un contexte favorable à une augmentation de ces derniers et démontre l’importance de la perception de l’action de l’administration
 
@@ -1153,7 +1117,6 @@ En effet, lorsque le taux d’imposition du revenu déclaré augmente, l’incit
 
 <!-- p. 37 -->
 <!-- entete-page: 37 -->
-<!-- pied-page: 37 -->
 
 Or, la France a connu, sur la période 2010-2013, un accroissement de plus de deux points du niveau des prélèvements obligatoires64, ce qui a créé un environnement potentiellement propice au développement de l’activité dissimulée dont l’une des conséquences est l’accroissement de la fraude à la TVA.
 
@@ -1169,7 +1132,6 @@ En l’espèce, les principaux durcissements de la législation visant à accro�
 
 <!-- p. 38 -->
 <!-- entete-page: 38 -->
-<!-- pied-page: 38 -->
 
 Encadré 9 : L’effet Laffer
 
@@ -1191,7 +1153,6 @@ Dès lors, les facteurs d’ordre économique doivent être complétés par d’
 
 <!-- p. 39 -->
 <!-- entete-page: 39 -->
-<!-- pied-page: 39 -->
 
 ### 2.1.2.3. La perception des actions de lutte contre la fraude fiscale
 
@@ -1225,7 +1186,6 @@ La tendance spontanée au civisme fiscal peut trouver son explication dans l’e
 
 <!-- p. 40 -->
 <!-- entete-page: 40 -->
-<!-- pied-page: 40 -->
 
 Dès lors, les considérations psychologiques et morales des contribuables dans leur environnement social constituent un facteur comportemental essentiel.
 
@@ -1259,7 +1219,6 @@ Ce dernier objectif induit, en principe, un regain de l’activité déclarée e
 
 <!-- p. 41 -->
 <!-- entete-page: 41 -->
-<!-- pied-page: 41 -->
 
 L’évaluation de ce dispositif, au regard des objectifs assignés fait ressortir les éléments suivants70 :
 
@@ -1286,14 +1245,14 @@ Il est donc très difficile d’établir une corrélation entre la baisse du tau
 Tableau 13 : Nombre d’infractions relevées dans les procès-verbaux d’infraction de l’Inspection
 
 <!-- tableau id=p041-t595 pages=41 -->
-du travail dans le secteur du BTP sur la période 2003-2008
+- **Titre** : du travail dans le secteur du BTP sur la période 2003-2008
 
 |  | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Travail dissimulé | 6 758 | 2 190 | 2 433 | 4 207 | 6 357 | 5 554 |
-<!-- /tableau -->
 
-Source : Fiche n° 309 de l’annexe J du rapport du Comité d’évaluation des dépenses fiscales relative à la dépense fiscale n° 730213 sur le taux réduit sur les travaux réalisés dans les logements achevés depuis plus de deux ans.
+- **Source** : Fiche n° 309 de l’annexe J du rapport du Comité d’évaluation des dépenses fiscales relative à la dépense fiscale n° 730213 sur le taux réduit sur les travaux réalisés dans les logements achevés depuis plus de deux ans.
+<!-- /tableau -->
 
 [^70]: 70 Cf. fiche n° 309 de l’annexe J du rapport du Comité d’évaluation des dépenses fiscales relative à la dépense fiscale n° 730213 sur le taux réduit sur les travaux réalisés dans les logements achevés depuis plus de deux ans.
 
@@ -1301,7 +1260,6 @@ Source : Fiche n° 309 de l’annexe J du rapport du Comité d’évaluation des
 
 <!-- p. 42 -->
 <!-- entete-page: 42 -->
-<!-- pied-page: 42 -->
 
 Encadré 10 : Les évaluations du nombre de créations nettes d’emplois consécutives à une réduction du taux de TVA dans le secteur de l’entretien et de l’amélioration des logements
 
@@ -1326,14 +1284,14 @@ Source : Éléments contenus dans la fiche n° 309 de l’annexe J du rapport du
 Tableau 14 : Évolution du nombre de contrôles fiscaux externes pour les activités de travaux
 
 <!-- tableau id=p042-t510 pages=42 -->
-sur la période 2010-2013
+- **Titre** : sur la période 2010-2013
 
 |  | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- |
 | Nombre de contrôles fiscaux externes portant sur le code NACE n° 4399 C (travaux courants de maçonnerie) | 1 905 | 1 809 | 1 696 | 1 642 |
-<!-- /tableau -->
 
-Source : DGFiP, Service du contrôle fiscal.
+- **Source** : DGFiP, Service du contrôle fiscal.
+<!-- /tableau -->
 
 [^72]: 72 On appelle ex-post une estimation réalisée a posteriori d’une réforme, c’est-à-dire après que la réforme ait été mise en œuvre. A contrario, les estimations faites avant, ou a priori, sont appelées ex ante. Parce qu’une réforme n’a pas que des effets directement mesurables le plus souvent, mais qu’elles génèrent aussi des externalités ou des effets collatéraux, les évaluations ex post sont souvent assez malaisées à réaliser.
 
@@ -1343,7 +1301,6 @@ Source : DGFiP, Service du contrôle fiscal.
 
 <!-- p. 43 -->
 <!-- entete-page: 43 -->
-<!-- pied-page: 43 -->
 
 Graphique 3 : Évolution de la répartition socio-professionnelle des plaintes déposées
 
@@ -1351,7 +1308,6 @@ Source : Rapport annuel de la Commission des infractions fiscales 2013, à l’a
 
 <!-- p. 44 -->
 <!-- entete-page: 44 -->
-<!-- pied-page: 44 -->
 
 ### 2.1.3. Les fraudes à la TVA sont multiples et de plus en plus complexes
 
@@ -1395,7 +1351,6 @@ Cette fraude, complexe à démanteler, s’avère assez basique dans ses modalit
 
 <!-- p. 45 -->
 <!-- entete-page: 45 -->
-<!-- pied-page: 45 -->
 
 - peut n’impliquer qu’un nombre réduit d’acteurs (au moins trois opérateurs économiques) basés dans seulement deux États membres.
 
@@ -1433,7 +1388,6 @@ L’importance de la perte fiscale pour l’État a trouvé une illustration for
 
 <!-- p. 46 -->
 <!-- entete-page: 46 -->
-<!-- pied-page: 46 -->
 
 Encadré 11 : Présentation de la fraude aux quotas de CO₂ et des enseignements à en retirer
 
@@ -1465,19 +1419,18 @@ Source : Extraits du rapport de la Cour des comptes relatif à la gestion et la 
 
 <!-- p. 47 -->
 <!-- entete-page: 47 -->
-<!-- pied-page: 47 -->
 
 Tableau 15 : Montant des droits rappelés en TVA par la DNEF en matière de lutte contre les
 
 <!-- tableau id=p047-t101 pages=47 -->
-carrousels de TVA
+- **Titre** : carrousels de TVA
 
 | En M€ | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
 | Rappels réalisés par la DNEF | 72,3 | 230,9 | 502,1 | 985,8 | 73,6 |
-<!-- /tableau -->
 
-Source : DGFiP, sur la base d’extraction de l’application ALPAGE.
+- **Source** : DGFiP, sur la base d’extraction de l’application ALPAGE.
+<!-- /tableau -->
 
 Encadré 12 : La création d’une déclaration électronique des achats, une solution pour lutter
 
@@ -1509,7 +1462,6 @@ Source : Rapporteur sur la base de la revue française des finances publiques n�
 
 <!-- p. 48 -->
 <!-- entete-page: 48 -->
-<!-- pied-page: 48 -->
 
 Graphique 4 : Présentation générale d’un schéma carrousel type
 
@@ -1523,7 +1475,6 @@ Source : Rapporteur, sur la base de schémas fournis par la DGFiP.
 
 <!-- p. 49 -->
 <!-- entete-page: 49 -->
-<!-- pied-page: 49 -->
 
 ### 2.1.3.1.2. La France est plus exposée que d’autre États de l’Union européennes à la fraude au régime 42
 
@@ -1561,7 +1512,6 @@ Les propositions et travaux en cours devraient permettre de :
 
 <!-- p. 50 -->
 <!-- entete-page: 50 -->
-<!-- pied-page: 50 -->
 
 ### 2.1.3.2. Les fraudes sur le non-reversement de la taxe acquittée par les consommateurs finaux se développent dans de multiples secteurs
 
@@ -1587,22 +1537,21 @@ Les résultats enregistrés par l’administration fiscale en matière de lutte 
 
 <!-- p. 51 -->
 <!-- entete-page: 51 -->
-<!-- pied-page: 51 -->
 
 La commission des infractions fiscales83 souligne d’ailleurs que : « les activités du secteur de l’automobile demeurent un autre domaine très significatif de la fraude faisant l’objet d’une répression pénale en progression régulière ces dernières années. Cette évolution reste liée au développement d’un processus frauduleux en matière de TVA consistant, lors de la revente en France de véhicules haut de gamme, acquis auprès d'assujettis revendeurs ou utilisateurs (sociétés de location) établis principalement en Allemagne, dans la facturation de la taxe sur la base de la seule marge réalisée au lieu du prix de vente total. Le procédé est mis en œuvre de manière de plus en plus sophistiquée par l’interposition artificielle de sociétés écrans (notamment espagnoles, roumaines et slovènes). Ces sociétés établissent des factures faisant indûment référence au régime de taxation sur la marge afin de masquer le régime d'imposition effectivement applicable, les véhicules étant dans les faits, livrés directement d’Allemagne en France. La fraude élaborée ainsi réalisée, qui porte généralement sur des montants considérables, continue à générer de graves distorsions de concurrence en réduisant dans des proportions très importantes le prix des véhicules ainsi proposés à la vente par les entreprises françaises concernées ».
 
 Tableau 16 : Résultats du contrôle fiscal en matière de lutte contre la fraude sur les véhicules
 
 <!-- tableau id=p051-t306 pages=51 -->
-d’occasion
+- **Titre** : d’occasion
 
 |  | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- |
 | Nombre de contrôles fiscaux externes effectués | 200 | 348 | 403 | 396 |
 | Montant des droits rappelés (en M€) | 12,4 | 32,0 | 37,9 | 43,6 |
-<!-- /tableau -->
 
-Source : DGFiP.
+- **Source** : DGFiP.
+<!-- /tableau -->
 
 Graphique 6 : Illustration chiffrée de l’avantage concurrentiel procuré par une utilisation
 
@@ -1614,7 +1563,6 @@ Source : Rapporteur.
 
 <!-- p. 52 -->
 <!-- entete-page: 52 -->
-<!-- pied-page: 52 -->
 
 ### 2.1.3.2.2. L’opération « caducée », un exemple de facilitation de la fraude au moyen d’outils modernes comme les logiciels permissifs
 
@@ -1644,7 +1592,6 @@ Dès 2007, le Conseil des prélèvements obligatoires indiquait que87 : « Bien 
 
 <!-- p. 53 -->
 <!-- entete-page: 53 -->
-<!-- pied-page: 53 -->
 
 Six ans plus tard, une mission d’expertise sur la fiscalité de l’économie numérique88 évaluait la part du « cœur de l’économie numérique » dans l’économie à 5,2 % du produit intérieur brut et 3,7 % des emplois en France. La mission précisant que près de 80 % de l’économie française était concernée par l’économie numérique (cf. graphique 7).
 
@@ -1676,7 +1623,6 @@ Au final, alors que le e-commerce connaît une croissance rapide, les services d
 
 <!-- p. 54 -->
 <!-- entete-page: 54 -->
-<!-- pied-page: 54 -->
 
 Consciente du problème, la Commission des finances du Sénat a d’ailleurs décidé de constituer en 2015 un groupe de travail sur : « les assiettes fiscales et les modalités de recouvrement de l’impôt à l’heure de l’économie numérique ».
 
@@ -1704,7 +1650,6 @@ Source : Extrait du rapport de la mission d’expertise réalisée par M. Pierre
 
 <!-- p. 55 -->
 <!-- entete-page: 55 -->
-<!-- pied-page: 55 -->
 
 Encadré 15 : Les difficultés rencontrées par la DGFiP et la DGDDI pour lutter contre les activités
 
@@ -1746,7 +1691,6 @@ Ce constat d’une interpénétration entre la délinquance économique et finan
 
 <!-- p. 56 -->
 <!-- entete-page: 56 -->
-<!-- pied-page: 56 -->
 
 L’administration fiscale est désormais susceptible d’être confrontée à des réseaux criminels ce qui complexifie d’autant le démantèlement des fraudes. À titre d’exemple, lorsque ces derniers mettent en place des schémas de fraude de type carrousel :
 
@@ -1782,7 +1726,6 @@ Cette absence de communication publique nationale sur la fraude est d’autant p
 
 <!-- p. 57 -->
 <!-- entete-page: 57 -->
-<!-- pied-page: 57 -->
 
 La DGFiP et la délégation nationale de lutte contre la fraude ont conduit pourtant conjointement une révision des travaux d’estimations.
 
@@ -1822,7 +1765,6 @@ Sans trancher le débat d’experts sur la pertinence relative de chacune de ces
 
 <!-- p. 58 -->
 <!-- entete-page: 58 -->
-<!-- pied-page: 58 -->
 
 ### 2.2.2. Les travaux d’estimation de la fraude à la TVA sont imparfaits
 
@@ -1850,7 +1792,6 @@ Enfin, la nature même de la technique utilisée conduit à mesurer le manque à
 
 <!-- p. 59 -->
 <!-- entete-page: 59 -->
-<!-- pied-page: 59 -->
 
 Au niveau national, le conseil des prélèvements obligatoires, dans son rapport de 2007 relatif à la fraude aux prélèvements obligatoires, avait estimé, au moyen d’une méthode par post-stratification, que la fraude à la TVA française était comprise entre 7,3 et 12,4 Md€. La DGFiP a elle-même évalué entre 7,7 Md€ et 9,7 Md€ sur l’exercice 2008 l’ensemble de la TVA qui aurait dû être recouvrée en l’absence de fraude, d’erreurs ou d’impayés101. Depuis, les services fiscaux n’ont pas renouvelé cet exercice et n’ont plus communiqué publiquement sur une évaluation de la fraude.
 
@@ -1870,7 +1811,6 @@ Les sources statistiques utilisées par les comptes nationaux sont diverses mais
 
 <!-- p. 60 -->
 <!-- entete-page: 60 -->
-<!-- pied-page: 60 -->
 
 - l’estimation de l’activité des entreprises n’ayant pas d’existence juridique est principalement déterminée à dire d’experts, et affectée de manière sélective à des activités supposées être des niches de travail clandestin103. De la même manière que pour l’activité dissimulée, cette estimation varie uniquement en fonction de la structure de l’économie, les taux de fraude par activité et taille d’entreprise restant identiques d’une année à l’autre ;
 
@@ -1901,7 +1841,6 @@ Néanmoins, l’analyse détaillée de la méthode employée appelle certaines r
 
 <!-- p. 61 -->
 <!-- entete-page: 61 -->
-<!-- pied-page: 61 -->
 
 - les fragilités inhérentes aux estimations de la fraude se retrouvent indirectement dans l’écart TVA. En particulier, l’estimation de l’activité non déclarée à dire d’experts présente des fragilités et n’est pas prise en compte pour calculer l’écart TVA ce qui minore ce dernier ;
 
@@ -1931,7 +1870,6 @@ Ces critiques rejoignent celles formulées par la direction générale du Tréso
 
 <!-- p. 62 -->
 <!-- entete-page: 62 -->
-<!-- pied-page: 62 -->
 
 De plus, selon la DNLF, si la méthodologie utilisée par les deux cabinets est similaire, les estimations reposent sur l’utilisation de données différentes et sur des modes de calcul distincts (encadré 17).
 
@@ -1955,7 +1893,6 @@ L’estimation des prestataires de la Commission, souffre donc des mêmes limite
 
 <!-- p. 63 -->
 <!-- entete-page: 63 -->
-<!-- pied-page: 63 -->
 
 Encadré 16 : Critiques de la direction générale du Trésor sur le chiffrage du cabinet Case
 
@@ -1993,7 +1930,6 @@ Comme rappelé au paragraphe 2.2.2.1, les travaux conduits en 2008 par la DGFiP 
 
 <!-- p. 64 -->
 <!-- entete-page: 64 -->
-<!-- pied-page: 64 -->
 
 Pour apporter des corrections plus précises à ces deux biais, la DGFiP et la DNLF ont mené conjointement des travaux qui s’appuient sur une combinaison des travaux d’évaluation statistique de la fraude et des travaux de datamining. Cette approche originale, fondée sur des travaux de recherche111, a déjà été utilisée par des chercheurs pour fournir une estimation du manque à gagner en termes de cotisations sociales ainsi qu’une estimation des biais de sélection et de détection.
 
@@ -2025,7 +1961,6 @@ L’INSEE conduit des travaux sur l’écart TVA dont plusieurs hypothèses doiv
 
 <!-- p. 65 -->
 <!-- entete-page: 65 -->
-<!-- pied-page: 65 -->
 
 La DGFiP a estimé en 2008 que la fraude était comprise entre 7,7 Md€ et 9,7 Md€, aucune actualisation de ce chiffrage n’a été réalisée, et les travaux conduits sur la base d’une nouvelle méthodologie, demeurent cantonnées à un usage interne.
 
@@ -2049,12 +1984,11 @@ Compte tenu de l’environnement économique rappelé supra, et en l’absence d
 
 <!-- p. 66 -->
 <!-- entete-page: 66 -->
-<!-- pied-page: 66 -->
 
 Tableau 17 : Comparaison des estimations de la fraude à la TVA et de l’écart TVA réalisés par
 
 <!-- tableau id=p066-t101 pages=66 -->
-la DGFiP, l’INSEE, le CPO et la Commission européenne
+- **Titre** : la DGFiP, l’INSEE, le CPO et la Commission européenne
 
 |  | Antérieure à 2010 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -2062,22 +1996,22 @@ la DGFiP, l’INSEE, le CPO et la Commission européenne
 | › CPO | Entre 7,3 et 12,4 Md€ (2007) | - | - | - | - |
 | ›› INSEE (écart TVA) | 13,9 Md€ (2009) | 11,1 Md€ | 10,0 Md€ | 12,6 Md€ | 10,7 Md€ |
 | ››› Commission européenne (écart TVA) | 29,6 Md€ (2005) | 24,0 Md€ | 22,9 Md€ | 25,6 Md€ | - |
-<!-- /tableau -->
 
-Source : DGFiP, INSEE, DNLF et communication de la Commission européenne : 2012 Update report to the study to quantify and analyse the VAT Gap in the EU-27 Member States (septembre 2014).
+- **Source** : DGFiP, INSEE, DNLF et communication de la Commission européenne : 2012 Update report to the study to quantify and analyse the VAT Gap in the EU-27 Member States (septembre 2014).
+<!-- /tableau -->
 
 Tableau 18 : Application des taux de fraude estimés par le CPO en 2007 aux recettes nettes de
 
 <!-- tableau id=p066-t323 pages=66 -->
-TVA sur la période 2010-2013
+- **Titre** : TVA sur la période 2010-2013
 
 |  | Estimation de la fraude TVA par le CPO en 2007 | Estimation des taux de fraude par rapport aux recettes nettes en 2007 | Recettes nettes de TVA | Estimation de la fraude obtenue par application des taux de fraude de 2007 |
 | --- | --- | --- | --- | --- |
 | 2007 | Entre 7,3 Md€ et 12,7 Md€ | Entre 5,53 % et 9,62 % | 132,0 | - |
 | 2013 | - | - | 136,3 | Entre 7,5 Md€ et 13,1 Md€ |
-<!-- /tableau -->
 
-Source : Rapporteur, sur la base des travaux réalisés par le CPO en 2007.
+- **Source** : Rapporteur, sur la base des travaux réalisés par le CPO en 2007.
+<!-- /tableau -->
 
 Graphique 8 : Comparaison de l’estimation de l’écart TVA calculée par l’INSEE avec celle
 
@@ -2087,7 +2021,6 @@ Source : Rapporteur, sur la base des éléments transmis par l’INSEE et commun
 
 <!-- p. 67 -->
 <!-- entete-page: 67 -->
-<!-- pied-page: 67 -->
 
 \3. Les résultats du contrôle en matière de lutte contre la fraude à la TVA présentent des marges de progrès au regard des enjeux ce qui implique pour les administrations de contrôle de progresser dans leur connaissance du phénomène
 
@@ -2113,21 +2046,20 @@ Ces résultats apparaissent limités au regard des évaluations de la fraude dé
 
 <!-- p. 68 -->
 <!-- entete-page: 68 -->
-<!-- pied-page: 68 -->
 
 Tableau 19 : Analyse des résultats financiers du contrôle fiscal en matière de TVA sur la
 
 <!-- tableau id=p068-t101 pages=68 -->
-période 2009-2013
+- **Titre** : période 2009-2013
 
 | En € | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
 | Montant des rappels de TVA en contrôle fiscal externe | 2 783 460 486 | 2 292 005 818 | 2 574 592 210 | 2 990 809 960 | 2 445 397 664 |
 | Montant des rappels en contrôle sur pièces | 554 649 695 | 502 263 295 | 443 933 776 | 462 083 033 | 481 986 859 |
 | Total des droits rappelés en matière de TVA | 3 338 110 181 | 2 794 269 113 | 3 018 525 986 | 3 452 892 993 | 2 927 384 523 |
-<!-- /tableau -->
 
-Source : DGFiP, sur la base des extractions des applications ALPAGE et États CSP 3.
+- **Source** : DGFiP, sur la base des extractions des applications ALPAGE et États CSP 3.
+<!-- /tableau -->
 
 Graphique 9 : Évolution du total des droits rappelés en TVA sur la période 2009-2013
 
@@ -2135,10 +2067,9 @@ Source : Rapporteur, sur la base des éléments transmis par le service du contr
 
 <!-- p. 69 -->
 <!-- entete-page: 69 -->
-<!-- pied-page: 69 -->
 
 <!-- tableau id=p069-t114 pages=69 -->
-Tableau 20 : Évolution du nombre de rappels de TVA sur la période 2009-2013
+- **Titre** : Tableau 20 : Évolution du nombre de rappels de TVA sur la période 2009-2013
 
 |  | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -2146,9 +2077,9 @@ Tableau 20 : Évolution du nombre de rappels de TVA sur la période 2009-2013
 | Nombre de dossiers comportant au moins un rappel de TVA en contrôle fiscal externe | 31 090 | 30 639 | 30 171 | 29 639 | 29 593 |
 | Nombre de rappels de TVA en contrôle sur pièces | 100 950 | 91 424 | 83 735 | 81 038 | 81 941 |
 | Nombre de dossiers comportant au moins un rappel de TVA en contrôle sur pièces | 77 046 | 69 832 | 63 570 | 61 143 | 60 078 |
-<!-- /tableau -->
 
-Source : DGFiP, sur la base des extractions des applications ALPAGE et États CSP 3.
+- **Source** : DGFiP, sur la base des extractions des applications ALPAGE et États CSP 3.
+<!-- /tableau -->
 
 Graphique 10 : Évolution du nombre de rappels de TVA et du nombre de dossiers présentant au
 
@@ -2158,17 +2089,16 @@ Source : Rapporteur, sur la base des éléments transmis par le service du contr
 
 <!-- p. 70 -->
 <!-- entete-page: 70 -->
-<!-- pied-page: 70 -->
 
 <!-- tableau id=p070-t089 pages=70 -->
-Tableau 21 : Évolution des résultats du contrôle fiscal sur la période 2004-2013
+- **Titre** : Tableau 21 : Évolution des résultats du contrôle fiscal sur la période 2004-2013
 
 | En Md€ | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Droits rappelés en TVA | 2,9 | 2,8 | 2,8 | 3,3 | 3,1 | 3,3 | 2,8 | 3,0 | 3,4 | 2,9 |
-<!-- /tableau -->
 
-Source : Rapporteur sur la base des rapports publics de la Cour des comptes relatifs au budget de l’État sur la période 2009-2013 et des données sur les résultats du contrôle fiscal transmises par la DGFiP.
+- **Source** : Rapporteur sur la base des rapports publics de la Cour des comptes relatifs au budget de l’État sur la période 2009-2013 et des données sur les résultats du contrôle fiscal transmises par la DGFiP.
+<!-- /tableau -->
 
 ### 3.1.2. La TVA demeure sous-représentée dans les résultats du contrôle fiscal
 
@@ -2185,58 +2115,56 @@ Si le paiement fractionné rend a priori la TVA moins vulnérable à la fraude q
 Tableau 22 : Comparaison entre les recettes nettes de TVA et les droits rappelés par la DGFiP
 
 <!-- tableau id=p070-t509 pages=70 -->
-sur la période 2004-2013
+- **Titre** : sur la période 2004-2013
 
 | En Md€ | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montants TVA nette | 121,0 | 127,0 | 127,0 | 132,0 | 129,0 | 118,2 | 127,0 | 132,0 | 132,2 | 136,3 |
 | Droits rappelés en TVA | 2,9 | 2,8 | 2,8 | 3,3 | 3,1 | 3,3 | 2,8 | 3,0 | 3,4 | 2,9 |
 | Ratio entre les droits rappelés et le montant de la TVA nette | 2,4 % | 2,2 % | 2,2 % | 2,5 % | 2,4 % | 2,8 % | 2,2 % | 2,3 % | 2,6 % | 2,1 % |
-<!-- /tableau -->
 
-Source : Rapporteur sur la base des rapports publics de la Cour des comptes relatifs au budget de l’État sur la période 2009-2013 et des données sur les résultats du contrôle fiscal transmises par la DGFiP.
+- **Source** : Rapporteur sur la base des rapports publics de la Cour des comptes relatifs au budget de l’État sur la période 2009-2013 et des données sur les résultats du contrôle fiscal transmises par la DGFiP.
+<!-- /tableau -->
 
 [^115]: 115 Rapport de la Cour des comptes de février 2012 sur la gestion et le contrôle de la TVA. La Cour s’appuyait en 2012 sur les estimations réalisées par le Conseil des prélèvements obligatoires des montants de fraude estimés en 2007.
 
 <!-- p. 71 -->
 <!-- entete-page: 71 -->
-<!-- pied-page: 71 -->
 
 Tableau 23 : Comparaison entre les recettes nettes d’impôt sur les sociétés et les
 
 <!-- tableau id=p071-t101 pages=71 -->
-rehaussements effectués sur la période 2011-2013
+- **Titre** : rehaussements effectués sur la période 2011-2013
 
 | En Md€ | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- |
 | Montants d’IS | 39,1 | 41,3 | 47,2 |
 | Rehaussements effectués en IS | 3,2 | 3,6 | 2,9 |
 | Ratio entre les droits rappelés et le montant net de l’IS | 8,2 % | 8,7 % | 6,1 % |
-<!-- /tableau -->
 
-Source : Rapporteur sur la base des rapports publics de la Cour des comptes relatifs au budget de l’État sur la période 2011-2013 et des données sur les résultats du contrôle fiscal transmises par la DGFiP.
+- **Source** : Rapporteur sur la base des rapports publics de la Cour des comptes relatifs au budget de l’État sur la période 2011-2013 et des données sur les résultats du contrôle fiscal transmises par la DGFiP.
+<!-- /tableau -->
 
 Tableau 24 : Comparaison des résultats du contrôle fiscal en matière de TVA et d’impôt sur les
 
 <!-- tableau id=p071-t252 pages=71 -->
-sociétés sur la période 2009-2013
+- **Titre** : sociétés sur la période 2009-2013
 
 | En Md€ | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- |
 | Droits rappelés en TVA | 3,3 | 2,8 | 3,0 | 3,4 | 2,9 |
 | › Montant des rehaussements en IS | 2,4 | 3,4 | 3,2 | 3,6 | 2,9 |
-<!-- /tableau -->
 
-Source : DGFiP, données sur les résultats du contrôle fiscal sur la période 2009-2013.
+- **Source** : DGFiP, données sur les résultats du contrôle fiscal sur la période 2009-2013.
+<!-- /tableau -->
 
 <!-- p. 72 -->
 <!-- entete-page: 72 -->
-<!-- pied-page: 72 -->
 
 Tableau 25 : Historique des décisions contentieuses TVA par juridiction sur la période
 
 <!-- tableau id=p072-t101 pages=72 -->
-2012-2013
+- **Titre** : 2012-2013
 
 |  | Jugements favorables à l’administration | Jugements partiellement favorables à l’administration | Jugements défavorables à l’administration |
 | --- | --- | --- | --- |
@@ -2252,9 +2180,9 @@ Tableau 25 : Historique des décisions contentieuses TVA par juridiction sur la 
 | › TA | 1 442 | 144 | 137 |
 | › CAA | 630 | 70 | 48 |
 | › CE | 20 | 2 | 2 |
-<!-- /tableau -->
 
-Source : DGFiP, services juridiques.
+- **Source** : DGFiP, services juridiques.
+<!-- /tableau -->
 
 Graphique 11 : Comparaison des ratios entre les rectifications opérées en IS et TVA par
 
@@ -2272,23 +2200,22 @@ Les résultats du contrôle fiscal en TVA comprennent structurellement des rappe
 
 <!-- p. 73 -->
 <!-- entete-page: 73 -->
-<!-- pied-page: 73 -->
 
 Sur la période 2010-2013, ces rappels de décalage connaissent une évolution erratique mais demeurent systématiquement au-dessus d’un seuil de 12 %, soit un niveau élevé du montant des rappels totaux.
 
 Par ailleurs, sur la période 2011-2013, l’analyse des cinq rectifications les plus fréquentes effectuées par la DGFiP en matière de TVA révèle que ce sont les rappels relatifs à la déduction anticipée de la taxe qui représentent, en nombre, le premier motif de rectification confirmant ainsi le poids des rappels de décalage.
 
 <!-- tableau id=p073-t197 pages=73 -->
-Tableau 26 : Évolution des rappels de décalage TVA sur la période 2010-2014
+- **Titre** : Tableau 26 : Évolution des rappels de décalage TVA sur la période 2010-2014
 
 | En € | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- |
 | Montant total des rappels TVA en contrôle fiscal externe | 2 292 005 818 | 2 574 592 210 | 2 990 809 960 | 2 445 397 664 |
 | Montant des rappels de décalage TVA | 404 258 052 | 400 445 834 | 363 672 545 | 358 765 181 |
 | Pourcentage de rappels de décalage par rapport au montant des rappels totaux | 18 % | 16 % | 12 % | 15 % |
-<!-- /tableau -->
 
-Source : DGFiP, sur la base d’extractions des applications ALPAGE et CFE.
+- **Source** : DGFiP, sur la base d’extractions des applications ALPAGE et CFE.
+<!-- /tableau -->
 
 Graphique 12 : Évolution des cinq rectifications les plus fréquentes de la DGFiP en TVA sur la
 
@@ -2302,7 +2229,6 @@ L’efficacité du contrôle fiscal en matière de récupération de la TVA élu
 
 <!-- p. 74 -->
 <!-- entete-page: 74 -->
-<!-- pied-page: 74 -->
 
 Or, sur la période 2010-2013, les taux de recouvrement des créances de TVA issues du contrôle fiscal se dégradent tant pour les créances du contrôle fiscal externe que pour celles du contrôle sur pièces. En 2013, les taux bruts de recouvrement des créances issues du contrôle fiscal externe et du contrôle fiscal sur pièce se situent ainsi à des niveaux proches de 30 % soit moins du tiers des créances totales118.
 
@@ -2338,12 +2264,11 @@ Enfin, alors que depuis 2010, la direction des créances spéciales du Trésor (
 
 <!-- p. 75 -->
 <!-- entete-page: 75 -->
-<!-- pied-page: 75 -->
 
 Tableau 27 : Comparaison des taux bruts de recouvrement des créances issues du contrôle fiscal
 
 <!-- tableau id=p075-t101 pages=75 -->
-(tous impôts et TVA)
+- **Titre** : (tous impôts et TVA)
 
 |  | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- |
@@ -2351,9 +2276,9 @@ Tableau 27 : Comparaison des taux bruts de recouvrement des créances issues du 
 | › Taux brut de recouvrement des créances TVA issues du contrôle fiscal externe (sur les créances N-2) | 41,30 % | 39,80 % | 28,70 % | 28,20 % |
 | ›› Taux brut de recouvrement des cre ances issues du contro le sur pie ces (sur les cre ances N-2) | ND | ND | 70,30 % | 70,60 % |
 | ››› Taux brut de recouvrement des créances TVA issues du contrôle sur pièces (sur les créances N-2) | 37,50 % | 31,60 % | 31,30 % | 30,30 % |
-<!-- /tableau -->
 
-Source : DGFiP sur la base d’extraction des bases de données MEDOC (fichier TRCF) et RAR.
+- **Source** : DGFiP sur la base d’extraction des bases de données MEDOC (fichier TRCF) et RAR.
+<!-- /tableau -->
 
 Graphique 13 : Comparaison du taux de recouvrement de la TVA avec le taux de recouvrement
 
@@ -2363,12 +2288,11 @@ Source : Rapporteur, sur la base des données transmises par la DGFiP.
 
 <!-- p. 76 -->
 <!-- entete-page: 76 -->
-<!-- pied-page: 76 -->
 
 Tableau 28 : Suivi du recouvrement des créances de TVA à l’étranger réalisées par la DCST sur
 
 <!-- tableau id=p076-t101 pages=76 -->
-la période 2010-2014
+- **Titre** : la période 2010-2014
 
 |  | 2010 | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -2376,9 +2300,9 @@ la période 2010-2014
 | Nombre d’assistances administratives reçues par la France et relatives au recouvrement de la TVA | 191 | 311 | 217 | 304 | 334 |
 | Montants pris en charge par la DCST en matière de TVA (en M€) | 40,4 | 502,0121 | 49,9 | 96,7 | 44,9 |
 | Montants réellement recouvrés par la DCST en matière de TVA (en M€) | 0,4 | 0,4 | 0,3 | 0,2 | 0,4 |
-<!-- /tableau -->
 
-Source : DGFiP, Direction des créances spéciales du Trésor.
+- **Source** : DGFiP, Direction des créances spéciales du Trésor.
+<!-- /tableau -->
 
 Graphique 14 : Comparaison de l’évolution du nombre d’assistances administratives reçues et
 
@@ -2390,7 +2314,6 @@ Source : DGFiP, Direction des créances spéciales du Trésor.
 
 <!-- p. 77 -->
 <!-- entete-page: 77 -->
-<!-- pied-page: 77 -->
 
 ### 3.1.5. Les plaintes pour fraude à la TVA connaissent une diminution sur la période 2010-2013
 
@@ -2413,7 +2336,7 @@ En outre, à l’avenir, ces données statistiques devront être interprétées 
 Dès lors, une mesure du nombre de réseaux de fraude à la TVA démantelés pourrait s’avérer plus pertinente que le nombre de plaintes déposées.
 
 <!-- tableau id=p077-t664 pages=77 -->
-Tableau 29 : Les plaintes pour fraude fiscale et escroquerie
+- **Titre** : Tableau 29 : Les plaintes pour fraude fiscale et escroquerie
 
 |  | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- |
@@ -2421,43 +2344,41 @@ Tableau 29 : Les plaintes pour fraude fiscale et escroquerie
 | Dont plaintes pour fraude à la TVA | 840 | 751 | 721 | 696 |
 | Nombre de plaintes pour escroquerie | 73 | 94 | 100 | 114 |
 | Dont plaintes pour escroquerie à la TVA | 69 | 91 | 92 | 107 |
-<!-- /tableau -->
 
-Source : DGFiP.
+- **Source** : DGFiP.
+<!-- /tableau -->
 
 <!-- p. 78 -->
 <!-- entete-page: 78 -->
-<!-- pied-page: 78 -->
 
 Tableau 30 : Évolution de la moyenne des droits fraudés en TVA par dossier présenté à la CIF
 
 <!-- tableau id=p078-t101 pages=78 -->
-sur la période 2011-2013
+- **Titre** : sur la période 2011-2013
 
 | En € | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- |
 | Montant moyen des dossiers présentés à la CIF en TVA | 350 747 | 234 154 | 225 781 |
-<!-- /tableau -->
 
-Source : Rapport annuel de la Commission des infractions fiscales 2013 à l’attention du Gouvernement et du Parlement.
+- **Source** : Rapport annuel de la Commission des infractions fiscales 2013 à l’attention du Gouvernement et du Parlement.
+<!-- /tableau -->
 
 Graphique 15 : Évolution du nombre de dossiers saisines de la CIF
 
 Source : Rapport annuel de la Commission des infractions fiscales 2013 à l’attention du Gouvernement et du Parlement.
 
 <!-- tableau id=p078-t478 pages=78 -->
-Tableau 31 : Évolution du taux de rejet de la CIF sur la période 2011-2013
+- **Titre** : Tableau 31 : Évolution du taux de rejet de la CIF sur la période 2011-2013
 
 |  | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- |
 | Taux de rejet des dossiers présentés devant la CIF | 9,64 % | 8,70 % | 8,50 % |
-<!-- /tableau -->
 
-Source : Rapport annuel de la Commission des infractions fiscales 2013 à l’attention du Gouvernement et du Parlement.
+- **Source** : Rapport annuel de la Commission des infractions fiscales 2013 à l’attention du Gouvernement et du Parlement.
+<!-- /tableau -->
 
 <!-- p. 79 -->
 <!-- entete-page: 79 -->
-<!-- pied-page: 79 -->
 
 Graphique 16 : Évolution comparée du nombre de dossiers présentés à la CIF et examinés par
 
@@ -2467,7 +2388,6 @@ Source : Rapport annuel de la Commission des infractions fiscales 2013 à l’at
 
 <!-- p. 80 -->
 <!-- entete-page: 80 -->
-<!-- pied-page: 80 -->
 
 Encadré 18 : Présentation des attributions de la Commission des infractions fiscales
 
@@ -2495,7 +2415,6 @@ Les résultats de la DGDDI en matière de rappels de TVA, bien qu’en progressi
 
 <!-- p. 81 -->
 <!-- entete-page: 81 -->
-<!-- pied-page: 81 -->
 
 Ces rappels portent sur des rectifications opérés sur la TVA à l’importation. Les redressements issus de la lutte contre la fraude et les trafics représentent en général un peu plus de la moitié du total.
 
@@ -2506,16 +2425,16 @@ La Douane confirme ainsi le caractère essentiel des échanges avec la DGFiP en 
 Tableau 32 : Évolution des rappels de TVA effectués par la DGDDI et comparaison avec le
 
 <!-- tableau id=p081-t241 pages=81 -->
-niveau total de la taxe collectée par elle
+- **Titre** : niveau total de la taxe collectée par elle
 
 | En M€ | 2010 | 2011 | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- | --- | --- |
 | Montant des rappels de taxe | 158,0 | 161,5 | 161,2 | 163,9 | 186,0 |
 | Nombre de rappels de TVA | 12 472 | 12 190 | 10 383 | 12 197 | 12 717 |
 | Montant de la | 18 366 | 20 701 | 22 000 | 22 232 | 22 491 |
-<!-- /tableau -->
 
-Source : DGDDI.
+- **Source** : DGDDI.
+<!-- /tableau -->
 
 ## 3.2. Les administrations de contrôle doivent progresser dans leur connaissance de la fraude à la TVA pour mieux la détecter et améliorer leurs résultats
 
@@ -2535,7 +2454,6 @@ Pour remédier à cette situation, les administrations de contrôle doivent pour
 
 <!-- p. 82 -->
 <!-- entete-page: 82 -->
-<!-- pied-page: 82 -->
 
 ### 3.2.1. La DGFiP rencontre des difficultés pour programmer des contrôles exclusivement centrés sur la TVA
 
@@ -2548,7 +2466,7 @@ Sur la période 2011-2013, le pourcentage de VP TVA par rapport au nombre total 
 Cette moindre efficience des VP TVA illustre les difficultés, pour l’administration, à définir des axes de contrôles exclusivement centrés sur la TVA.
 
 <!-- tableau id=p082-t373 pages=82 -->
-Tableau 33 : Comparaison du nombre de vérifications ponctuelles en TVA (VP TVA) par rapport au nombre total de vérifications ponctuelles (VP) et de la médiane des opérations
+- **Titre** : Tableau 33 : Comparaison du nombre de vérifications ponctuelles en TVA (VP TVA) par rapport au nombre total de vérifications ponctuelles (VP) et de la médiane des opérations
 
 | En € | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- |
@@ -2556,15 +2474,14 @@ Tableau 33 : Comparaison du nombre de vérifications ponctuelles en TVA (VP TVA)
 | Dont nombre de VP TVA | 1 934 | 2 284 | 2 310 | 2 009 |
 | Médiane des VP | 27 204 | 25 404 | 25 222 | 24 778 |
 | Médiane des VP TVA | 22 995 | 22 004 | 22 101 | 22 194 |
-<!-- /tableau -->
 
-Source : DGFiP, sur la base d’extractions des applications ALPAGE et CFE.
+- **Source** : DGFiP, sur la base d’extractions des applications ALPAGE et CFE.
+<!-- /tableau -->
 
 [^124]: 124 C’est-à-dire la médiane des droits rappelés pour l’ensemble des opérations de contrôle fiscal externe exclusivement centrées sur la TVA.
 
 <!-- p. 83 -->
 <!-- entete-page: 83 -->
-<!-- pied-page: 83 -->
 
 Graphique 17 : Comparaison du niveau médian des VP TVA par rapport à celui de l’ensemble
 
@@ -2584,12 +2501,11 @@ Si, sur la période 2010-2013, le taux de rejet à l’issue de contrôle sur pi
 
 <!-- p. 84 -->
 <!-- entete-page: 84 -->
-<!-- pied-page: 84 -->
 
 Tableau 34 : Nombre de vérifications préalables à un remboursement de crédit de TVA et
 
 <!-- tableau id=p084-t126 pages=84 -->
-résultats associés
+- **Titre** : résultats associés
 
 |  | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- |
@@ -2599,9 +2515,9 @@ résultats associés
 | Nombre de vérifications préalables à un remboursement de crédit de TVA | 1 746 | 1 920 | 1 666 | 1 342 |
 | Total des droits rappelés | 100 061 077 | 103 631 473 | 95 873 109 | 80 969 261 |
 | Médiane des droits rappelés | 25 500 | 25 278 | 23 014 | 22 780 |
-<!-- /tableau -->
 
-Source : DGFiP, sur la base d’extractions des applications ALPAGE et CFE.
+- **Source** : DGFiP, sur la base d’extractions des applications ALPAGE et CFE.
+<!-- /tableau -->
 
 Encadré 19 : Examen en contrôle sur pièces des demande de remboursement de crédit de TVA
 
@@ -2611,7 +2527,6 @@ Le PCE peut classer en circuit long des demandes pré-ciblées en circuit court,
 
 <!-- p. 85 -->
 <!-- entete-page: 85 -->
-<!-- pied-page: 85 -->
 
 Graphique 18 : Évolution des résultats et du niveau médian des opérations des contrôles
 
@@ -2637,14 +2552,13 @@ Au-delà de la nécessité de respecter un principe d’égalité devant l’imp
 
 <!-- p. 86 -->
 <!-- entete-page: 86 -->
-<!-- pied-page: 86 -->
 
 Dès lors, l’administration fiscale doit progresser dans ses moyens de détection et de programmation des contrôles notamment en mobilisant tous les moyens dont elle dispose et toutes les sources d’information possible (cf. infra).
 
 Tableau 35 : Ventilation des contrôles fiscaux externes par type de régime d’imposition en
 
 <!-- tableau id=p086-t151 pages=86 -->
-matière de TVA
+- **Titre** : matière de TVA
 
 | Nombre de contrôles fiscaux externes | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- |
@@ -2653,41 +2567,40 @@ matière de TVA
 | Régime simplifié agricole | 623 | 700 | 656 | 626 |
 | Franchise de TVA | 591 | 588 | 895 | 915 |
 | Autres (dont entreprises en sommeil et activités occultes) | 1 291 | 1 382 | 1 279 | 1 308 |
-<!-- /tableau -->
 
-Source : DGFiP, service du contrôle fiscal, sur la base d’extraction de l’application ALPAGE.
+- **Source** : DGFiP, service du contrôle fiscal, sur la base d’extraction de l’application ALPAGE.
+<!-- /tableau -->
 
 Tableau 36 : Pourcentage de sociétés soumises au régime réel normal contrôlées par rapport
 
 <!-- tableau id=p086-t363 pages=86 -->
-au nombre total de sociétés relevant de ce régime
+- **Titre** : au nombre total de sociétés relevant de ce régime
 
 |  | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- |
 | Nombre total de sociétés soumises au régime réel normal | 1 258 833 | 1 279 028 | 1 292 892 | 1 299 404 |
 | Nombre de sociétés soumises au régime réel normal contrôlées | 31 003 | 30 304 | 30 667 | 30 904 |
 | Pourcentage d’entreprises contrôlées | 2,46 % | 2,37 % | 2,37 % | 2,38 % |
-<!-- /tableau -->
 
-Source : Rapporteur, sur la base des données transmises par la DGFiP.
+- **Source** : Rapporteur, sur la base des données transmises par la DGFiP.
+<!-- /tableau -->
 
 Tableau 37 : Pourcentage de sociétés soumises au régime simplifié d’imposition contrôlées par
 
 <!-- tableau id=p086-t563 pages=86 -->
-rapport au nombre total de sociétés relevant de ce régime
+- **Titre** : rapport au nombre total de sociétés relevant de ce régime
 
 |  | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- |
 | Nombre total de sociétés soumises au régime simplifié d’imposition | 1 646 030 | 1 667 610 | 1 676 332 | 1 665 972 |
 | Nombre de sociétés soumises au régime simplifié d’imposition contrôlées | 14 181 | 14 434 | 14 136 | 13 795 |
 | Pourcentage d’entreprises contrôlées | 0,86 % | 0,87 % | 0,84 % | 0,83 % |
-<!-- /tableau -->
 
-Source : Rapporteur, sur la base des données transmises par la DGFiP.
+- **Source** : Rapporteur, sur la base des données transmises par la DGFiP.
+<!-- /tableau -->
 
 <!-- p. 87 -->
 <!-- entete-page: 87 -->
-<!-- pied-page: 87 -->
 
 ### 3.2.3. Certains outils de détection demeurent encore sous-employés
 
@@ -2712,15 +2625,15 @@ Consciente des difficultés récurrentes rencontrées pour la mise en œuvre de 
 De façon plus globale, la vérification précoce des dossiers qui présentent un risque de fraude appelle une adaptation des méthodes de contrôle de l’administration fiscale (cf. paragraphe 3.3.2).
 
 <!-- tableau id=p087-t574 pages=87 -->
-Tableau 38 : Évolution du nombre de procédures L. 16 D et L. 16-0 BA sur la période 2010-2013
+- **Titre** : Tableau 38 : Évolution du nombre de procédures L. 16 D et L. 16-0 BA sur la période 2010-2013
 
 |  | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- |
 | Nombre de procédures L. 16 D | 158 | 194 | 185 | 186 |
 | Nombre de procédures L. 16-0 BA | 7 | 5 | 3 | 4 |
-<!-- /tableau -->
 
-Source : DGFiP, sur la base d’extractions de la base ALPAGE.
+- **Source** : DGFiP, sur la base d’extractions de la base ALPAGE.
+<!-- /tableau -->
 
 [^127]: 127 Dispositif créé par la loi de finance rectificative du 30 décembre 2005.
 
@@ -2732,7 +2645,6 @@ Source : DGFiP, sur la base d’extractions de la base ALPAGE.
 
 <!-- p. 88 -->
 <!-- entete-page: 88 -->
-<!-- pied-page: 88 -->
 
 ### 3.2.4. La DGFiP et la DGDDI doivent accroître l’efficacité du processus de sélection des dossiers contrôlés
 
@@ -2774,7 +2686,6 @@ Ces créations s’inscrivent dans la continuité des orientations fixées par l
 
 <!-- p. 89 -->
 <!-- entete-page: 89 -->
-<!-- pied-page: 89 -->
 
 Les deux dispositifs mis en place sont actuellement en phase d’expérimentation et aucun bilan de leur action n’a encore été dressé. Néanmoins, selon l’ensemble des interlocuteurs rencontrés, tant à la DGFiP qu’à la DGDDI, les premiers retours semblent « prometteurs ».
 
@@ -2804,7 +2715,6 @@ Source : Extraits du rapport de rapport de la Cour des comptes : « L’action d
 
 <!-- p. 90 -->
 <!-- entete-page: 90 -->
-<!-- pied-page: 90 -->
 
 ### 3.2.4.2. Un pilotage renforcé des services de recherche de la DGFiP pour une mobilisation accrue sur les fraudes nouvelles ou complexes
 
@@ -2836,7 +2746,6 @@ En effet, il est indispensable de mieux positionner sur les fraudes nouvelles et
 
 <!-- p. 91 -->
 <!-- entete-page: 91 -->
-<!-- pied-page: 91 -->
 
 Quelle que soit l’organisation retenue in fine, cette dernière devra permettre une diffusion efficace des nouveaux schémas de fraude et un positionnement rapide du réseau de recherche sur ces enjeux.
 
@@ -2878,7 +2787,6 @@ Ce constat général trouve une déclinaison en matière de TVA. En effet, si le
 
 <!-- p. 92 -->
 <!-- entete-page: 92 -->
-<!-- pied-page: 92 -->
 
 Si les services de contrôle de la DGDDI sont naturellement orientés vers le contrôle de la TVA, une programmation plus explicite de la lutte contre la fraude TVA comme axe particulier de contrôle apparaît souhaitable.
 
@@ -2912,7 +2820,6 @@ S’agissant de la TVA, la Cour souligne également qu’ : « un des domaines o
 
 <!-- p. 93 -->
 <!-- entete-page: 93 -->
-<!-- pied-page: 93 -->
 
 La montée en puissance des échanges entre la DGFiP et la DGDDI s’est notamment traduite par une augmentation du nombre de bordereaux de transmission d’une information (BTI) depuis 2011, année au cours de laquelle le dernier protocole national entre les deux administrations a été conclu et ce, même si le volume des échanges reste déséquilibré au détriment de la DGDDI (cf. tableau 39).
 
@@ -2923,15 +2830,15 @@ Le rapporteur ne peut que souscrire aux conclusions de la Cour et relève l’ac
 Tableau 39 : Évolution du nombre de bordereaux de transmission d’une information (BTI)
 
 <!-- tableau id=p093-t396 pages=93 -->
-entre la DGFiP et la DGDDI
+- **Titre** : entre la DGFiP et la DGDDI
 
 |  | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- |
 | Nombre de BTI adressés par la DGDDI à la DGFiP | 1 354 | 1 557 | 2 131 |
 | Nombre de BTI adressés par la DGFiP à la DGDDI | 253 | 239 | 161 |
-<!-- /tableau -->
 
-Source : DGFiP, sur la base des bilans nationaux du protocole conclu le 3 mars 2011.
+- **Source** : DGFiP, sur la base des bilans nationaux du protocole conclu le 3 mars 2011.
+<!-- /tableau -->
 
 Encadré 22 : Le cadre juridique de la coopération entre DGDDI et DGFiP
 
@@ -2947,7 +2854,6 @@ Source : Rapport de la Cour des comptes relatif à « La gestion et la fraude à
 
 <!-- p. 94 -->
 <!-- entete-page: 94 -->
-<!-- pied-page: 94 -->
 
 Encadré 23 : Présentation de la direction nationale du renseignement et des enquêtes
 
@@ -2979,7 +2885,6 @@ Source : Extraits du rapport de la Cour des comptes sur « L’action de la Doua
 
 <!-- p. 95 -->
 <!-- entete-page: 95 -->
-<!-- pied-page: 95 -->
 
 ### 3.2.5.1.2. La création récente de la Task force TVA offre désormais un cadre plus large d’échange d’informations au niveau national
 
@@ -3007,7 +2912,6 @@ Les fraudes à la TVA, notamment les fraudes carrousel, font intervenir de nombr
 
 <!-- p. 96 -->
 <!-- entete-page: 96 -->
-<!-- pied-page: 96 -->
 
 Encadré 25 : Présentation d’Eurofisc
 
@@ -3057,7 +2961,6 @@ Pour autant, la DGDDI souligne qu’en 2014, la France a reçu 700 signalements 
 
 <!-- p. 97 -->
 <!-- entete-page: 97 -->
-<!-- pied-page: 97 -->
 
 Par ailleurs, la France participe, toujours dans le cadre d’Eurofisc, aux « Early Warnings »» qui est un dispositif d'alerte lancé par les États membres lorsqu’ils constatent des schémas de fraude émergents ou des secteurs particulièrement touchés en matière de fraude à la TVA au sein de leur pays. Ces schémas peuvent rapidement s’étendre à d’autres pays ou se décliner dans d’autres secteurs d’activité142. En ce sens, la rapidité de transmission de ces alertes est primordiale.
 
@@ -3093,7 +2996,6 @@ Or, en matière de lutte contre la fraude à la TVA, la rapidité de l’obtenti
 
 <!-- p. 98 -->
 <!-- entete-page: 98 -->
-<!-- pied-page: 98 -->
 
 Encadré 26 : Cadre juridique encadrant les facultés des administrations nationales à exercer un
 
@@ -3112,31 +3014,30 @@ Source : Rapport de la Commission d’enquête sur l’évasion des capitaux et 
 Tableau 40 : Évolution du nombre de demandes d’assistance internationale en matière de TVA
 
 <!-- tableau id=p098-t366 pages=98 -->
-(hors assistance en matière de recouvrement) sur la période 2005-2013
+- **Titre** : (hors assistance en matière de recouvrement) sur la période 2005-2013
 
 |  | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Demandes émises par la France | 1 121 | 1 349 | 1 442 | 1 469 | 1 608 | 2 534 | 2 600 | 2 387 | 2 693 |
 | Demandes reçues par la France | 1 896 | 1 677 | 1 648 | 1 821 | 2 033 | 1 853 | 1 925 | 1 779 | 1 850 |
-<!-- /tableau -->
 
-Source : DGFiP.
+- **Source** : DGFiP.
+<!-- /tableau -->
 
 Tableau 41 : Évolution du taux de réponse de la France aux demandes d’assistance
 
 <!-- tableau id=p098-t518 pages=98 -->
-administrative internationale dans un délai de trois mois
+- **Titre** : administrative internationale dans un délai de trois mois
 
 | 2011 | 2012 | 2013 |
 | --- | --- | --- |
 | 43,34 % | 51,81 % | 61,20 % |
-<!-- /tableau -->
 
-Source : DGFiP.
+- **Source** : DGFiP.
+<!-- /tableau -->
 
 <!-- p. 99 -->
 <!-- entete-page: 99 -->
-<!-- pied-page: 99 -->
 
 ## 3.3. Le nombre important de mesures récentes pour renforcer les moyens de lutte contre la fraude doit permettre de mieux endiguer le phénomène
 
@@ -3176,7 +3077,6 @@ Dans ce contexte, la France a adopté sur la période 2010-2014 plusieurs dispos
 
 <!-- p. 100 -->
 <!-- entete-page: 100 -->
-<!-- pied-page: 100 -->
 
 - secteur du bâtiment : article 25 de la loi n° 2013-1278 de finances pour 2013 du 29 décembre 2013 ;
 
@@ -3218,7 +3118,6 @@ De plus, l’article 21 de la loi n° 2014-1655 de finances rectificative pour 2
 
 <!-- p. 101 -->
 <!-- entete-page: 101 -->
-<!-- pied-page: 101 -->
 
 En conséquence, l'assujetti revendeur ou le mandataire, agissant au nom et pour le compte de l’acquéreur du véhicule, devra, à compter du 1er juillet 2015, demander lui-même à l’administration fiscale le certificat fiscal nécessaire à l’immatriculation du véhicule d’occasion lorsqu’il était précédemment immatriculé dans l’Union européenne et doit justifier, pour l’obtention de ce certificat dit « quitus fiscal », du régime de TVA appliqué en amont par le titulaire du certificat d’immatriculation.
 
@@ -3252,7 +3151,6 @@ En cascade, ce nouveau droit de communication permet à l’administration fisca
 
 <!-- p. 102 -->
 <!-- entete-page: 102 -->
-<!-- pied-page: 102 -->
 
 Cette disposition est complétée par une nouvelle mesure présentée en projet de loi de finances pour 2016147 qui instaure l’utilisation obligatoire d’un logiciel ou d’un système sécurisé, satisfaisant à des conditions d’inaltérabilité, de sécurisation, de conservation et d’archivage. La détention d’un logiciel par une entreprise qui ne serait pas en mesure de justifier qu’elle utilise un logiciel ou un système sécurisé serait passible d’une amende fiscale d’un montant de 5 000 €.
 
@@ -3278,7 +3176,6 @@ Le caractère récent du renforcement législatif ne permet pas de le rattacher 
 
 <!-- p. 103 -->
 <!-- entete-page: 103 -->
-<!-- pied-page: 103 -->
 
 Malgré tout, la France demeure en retrait dans le domaine du contrôle des nouvelles entreprises notamment par rapport à l’Allemagne qui utilise activement le droit d’enquête pour vérifier sur place la réalité de l’activité en cas de doute. Cette utilisation du droit d’enquête est parfois appelée « Begrüßung-Nachschau » que l’on peut traduire par « vérification de bienvenue ». Le nombre de droits d’enquête réalisés en Allemagne entre 2008 et 2012 est en croissance constante et s’établit en 2012 à plus de 80 000. Ce nombre de contrôles importants permet d’assurer une présence de l’administration sur le terrain et, couplé aux conditions plus restrictives de l’accès au régime simplifié d’imposition, permet une meilleure maîtrise des risques liés aux entreprises éphémères potentiellement vecteurs de fraude.
 
@@ -3287,27 +3184,27 @@ La mise en place d’un dispositif similaire en France mériterait d’être ét
 Tableau 42 : Résultats obtenus en matière de suspension de numéros de TVA
 
 <!-- tableau id=p103-t274 pages=103 -->
-intracommunautaire sur la période 2012-2014
+- **Titre** : intracommunautaire sur la période 2012-2014
 
 |  | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- |
 | Nombre de procédures de suspension de numéros de TVA intracommunautaire engagées | 161 | 189 | 200 |
 | Nombre de suspensions réalisées | 95 | 150 | 183 |
-<!-- /tableau -->
 
-Source : DGFiP, service du contrôle fiscal.
+- **Source** : DGFiP, service du contrôle fiscal.
+<!-- /tableau -->
 
 Tableau 43 : Évolution du nombre de droits d’enquête réalisés par les administrations fiscales
 
 <!-- tableau id=p103-t414 pages=103 -->
-allemandes sur la période 2008-2012
+- **Titre** : allemandes sur la période 2008-2012
 
 |  | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- |
 | Nombre de droits d’enquête réalisés | 74 455 | 75 692 | 76 657 | 77 974 | 81 064 |
-<!-- /tableau -->
 
-Source : DGFiP, attachée fiscale en Allemagne.
+- **Source** : DGFiP, attachée fiscale en Allemagne.
+<!-- /tableau -->
 
 ### 3.3.2.3. Une évolution nécessaire des modalités de contrôle fiscal externe
 
@@ -3323,7 +3220,6 @@ Bien qu’aucun bilan de ce dispositif n’ait encore été réalisé, la mise �
 
 <!-- p. 104 -->
 <!-- entete-page: 104 -->
-<!-- pied-page: 104 -->
 
 Conjuguée à une plus grande performance du processus de programmation (cf. paragraphe 3.2.4), à l’amplification de la coopération entre les services (cf. paragraphe 3.2.5) et au renforcement des liens avec l‘autorité judiciaire (cf. paragraphe 3.3.3), cette mesure doit permettre d’accroître significativement l’efficience du contrôle fiscal externe en ciblant davantage les axes d’investigations et en développant des stratégies de contrôle mieux adaptées aux fraudes rencontrées.
 
@@ -3353,7 +3249,6 @@ En outre, Le juge dispose d’autres instruments juridiques qu’il peut utilise
 
 <!-- p. 105 -->
 <!-- entete-page: 105 -->
-<!-- pied-page: 105 -->
 
 Il s’agit ensuite du délit général de blanchiment créé par la loi n° 96-392 du 13 mai 1996 (article 324-1 du code pénal). Le blanchiment peut être constitué dès lors qu’est caractérisé un crime ou délit «profitable » quel qu’il soit. Il peut donc y avoir blanchiment de fraude fiscale, infraction prévue à l’article 1741 du code général des impôts, qui incrimine la soustraction frauduleuse à l’établissement ou au paiement de l’impôt. L’autonomie du délit de blanchiment de fraude fiscale résulte des règles relatives au délit général de blanchiment, la jurisprudence ayant consacré la possibilité d’une parfaite déconnexion entre l’infraction primaire de fraude fiscale et la condamnation pour blanchiment.
 
@@ -3381,7 +3276,6 @@ C’est pourquoi, l’article 23 de la loi n° 2009-1674 du 30 décembre 2009 de
 
 <!-- p. 106 -->
 <!-- entete-page: 106 -->
-<!-- pied-page: 106 -->
 
 - soit d’une domiciliation fiscale fictive ou artificielle à l’étranger ;
 
@@ -3402,14 +3296,14 @@ Ces assouplissements dans les modalités de fonctionnement de la CIF et la trans
 Tableau 44 : Évolution du nombre de saisine de la CIF pour des dossiers pour lesquels des
 
 <!-- tableau id=p106-t423 pages=106 -->
-présomptions de fraude existent
+- **Titre** : présomptions de fraude existent
 
 |  | 2010 | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- | --- |
 | Nombre de saisines | 44 | 38 | 58 | 80 |
-<!-- /tableau -->
 
-Source : Rapport annuel de la Commission des infractions fiscales 2013 à l’attention du Gouvernement et du Parlement.
+- **Source** : Rapport annuel de la Commission des infractions fiscales 2013 à l’attention du Gouvernement et du Parlement.
+<!-- /tableau -->
 
 Encadré 27 : Historique des évolutions des modalités de fonctionnement de la CIF depuis 2011
 
@@ -3425,7 +3319,6 @@ Source : Rapporteur, sur la base du rapport annuel de la Commission des infracti
 
 <!-- p. 107 -->
 <!-- entete-page: 107 -->
-<!-- pied-page: 107 -->
 
 ### 3.3.3.2. La spécialisation du ministère public doit permettre de favoriser les échanges avec le DGFiP afin de lutter plus efficacement contre les fraudes à la TVA
 
@@ -3457,7 +3350,6 @@ De plus, elle permet par la suite de faciliter les opérations de contrôle fisc
 
 <!-- p. 108 -->
 <!-- entete-page: 108 -->
-<!-- pied-page: 108 -->
 
 ### 3.3.3.3. La France a considérablement alourdi les sanctions pénales encourues en matière de fraude et a désormais l’une des législations les plus sévères dans ce domaine au niveau international
 
@@ -3471,12 +3363,11 @@ Ces mesures devraient avoir un impact psychologique fort pour dissuader les comp
 
 <!-- p. 109 -->
 <!-- entete-page: 109 -->
-<!-- pied-page: 109 -->
 
 Tableau 45 : Comparaison des sanctions pénales encourues en matière de fraude fiscale en
 
 <!-- tableau id=p109-t101 pages=109 -->
-Allemagne, en Belgique, en Italie et en France
+- **Titre** : Allemagne, en Belgique, en Italie et en France
 
 | Pays | Sanctions pénales pour fraude fiscale |
 | --- | --- |
@@ -3485,9 +3376,9 @@ Allemagne, en Belgique, en Italie et en France
 | › France | En cas de fraude : montant maximum de 500 000 € et jusqu’à cinq ans d’emprisonnement En cas de fraude aggravée : montant maximum de 2 M€ et jusqu’à sept ans d’emprisonnement |
 | › Italie | Les sanctions financières relèvent exclusivement de la sphère administrative et peuvent atteindre 240 % de l’impôt éludé Peine de prison : de six mois à six ans en fonction de la nature et de la gravité des faits constatés |
 | › Pays-Bas | En cas de fraude : peine de prison allant jusqu’à six ans et/ou amende pouvant aller jusqu’à 78 000 € pour les personnes physiques et 780 000 € pour les personnes morales |
-<!-- /tableau -->
 
-Source : Extrait du rapport de la commission d’enquête du Sénat sur l’évasion des capitaux et des actifs hors de France et ses incidences fiscales, p. 601, complété par les nouvelles dispositions applicables en France.
+- **Source** : Extrait du rapport de la commission d’enquête du Sénat sur l’évasion des capitaux et des actifs hors de France et ses incidences fiscales, p. 601, complété par les nouvelles dispositions applicables en France.
+<!-- /tableau -->
 
 ### 3.3.3.4. La facilitation des saisies et confiscations en matière de blanchiment de fraude fiscale
 
@@ -3505,7 +3396,6 @@ La loi de 2010 précitée est ainsi venue renforcée les moyens de saisine des s
 
 <!-- p. 110 -->
 <!-- entete-page: 110 -->
-<!-- pied-page: 110 -->
 
 ### 3.3.4. Les réflexions en cours pour mieux taxer les opérations de ventes en ligne doivent rapidement aboutir
 
@@ -3537,7 +3427,6 @@ En outre, dans le domaine du contrôle fiscal des entreprises de ventes à dista
 
 <!-- p. 111 -->
 <!-- entete-page: 111 -->
-<!-- pied-page: 111 -->
 
 L’évolution des échanges sur internet appelle une extension de ces compétences à d’autres structures de contrôle afin d’étoffer les capacités de l’administration fiscale en la matière161.
 

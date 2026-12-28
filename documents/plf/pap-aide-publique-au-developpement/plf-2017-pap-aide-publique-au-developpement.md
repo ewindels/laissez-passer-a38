@@ -156,7 +156,7 @@ La cohérence d’ensemble de la mission « Aide publique au développement », 
 #### ÉVOLUTION DES CRÉDITS
 
 <!-- tableau id=p010-t156 pages=10 -->
-Plafonds de la mission (en millions d’euros)
+- **Titre** : Plafonds de la mission (en millions d’euros)
 
 |  | LFI 2015 hors contribution de l’État au CAS pensions | LFI 2016 hors contribution de l’État au CAS pensions | PLF 2017 hors contribution de l’État au CAS pensions | PLF 2017 |
 | --- | --- | --- | --- | --- |
@@ -175,7 +175,7 @@ Il convient également de noter que pour les indicateurs de programme, sauf exce
 #### OBJECTIF MAD.1 (P209.3) : Renforcer les partenariats, mettre en œuvre les partenariats différenciés et promouvoir nos priorités géographiques
 
 <!-- tableau id=p010-t552 pages=10 -->
-Indicateur P209.3.2 : Concentration des subventions (du point de vue du citoyen)
+- **Titre** : Indicateur P209.3.2 : Concentration des subventions (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -269,7 +269,9 @@ Au total, les crédits complets du programme 209 s’élèvent à 1,7 Md€, don
 
 #### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-<!-- tableau id=p015-t345 pages=15 unite="(en milliers d’euros)" -->
+<!-- tableau id=p015-t345 pages=15 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé du programme et de l’action | PLF 2017 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2017 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P110 – Aide économique et financière au développement | 987 957 |  | \+4 484 | 992 441 | \+0,5 % |
@@ -285,7 +287,9 @@ Au total, les crédits complets du programme 209 s’élèvent à 1,7 Md€, don
 | Total de la Mission | 2 639 303 | 0 | \+93 768 | 2 733 072 | \+3,6 % |
 <!-- /tableau -->
 
-<!-- tableau id=p015-t578 pages=15 unite="(en milliers d’euros)" -->
+<!-- tableau id=p015-t578 pages=15 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les missions partenaires bénéficiaires (+) ou en provenance des missions partenaires contributrices (−) | -93 768 |
@@ -391,7 +395,7 @@ S’assurer que les crédits affectés aux banques et aux fonds multilatéraux s
 #### INDICATEUR 1.1 Part des ressources subventionnées des banques multilatérales de développement et des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
 
 <!-- tableau id=p020-t383 pages=20 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -435,9 +439,9 @@ En 2014 et 2015, la répartition géographique des interventions de chaque insti
 |  | 2015 | 6,3 | 5,1 |
 | Fonds multilatéral du protocole de Montréal |  |  |  |
 |  | 2014 | 3,9 | 2,5 |
-<!-- /tableau -->
 
-Note : ratios calculés sur la base des engagements en dons et élément-don des prêts (unité : %).
+- **Note** : ratios calculés sur la base des engagements en dons et élément-don des prêts (unité : %).
+<!-- /tableau -->
 
 #### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -465,7 +469,7 @@ Deux indicateurs ont été retenus pour cet objectif :
 #### INDICATEUR 2.1 Montant d’aide au développement apportée par l’AFD sous forme de prêt par euro de subvention de l’Etat
 
 <!-- tableau id=p022-t231 pages=22 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -485,7 +489,7 @@ Compte-tenu des conditions de financement actuelles et prévues pour 2016 qui so
 #### INDICATEUR 2.2 Capacité de l’AFD et de la Banque mondiale à mener avec succès des projets compatibles avec la réalisation de leurs objectifs de développement
 
 <!-- tableau id=p022-t619 pages=22 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -521,10 +525,8 @@ Les objectifs de 80 % pour le sous-indicateur relatif à la Banque mondiale sont
 
 #### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p024-t255 pages=24 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -534,10 +536,8 @@ Les objectifs de 80 % pour le sous-indicateur relatif à la Banque mondiale sont
 | Total | 7 180 000 | 386 080 139 | 1 771 250 218 | 2 164 510 357 |  |
 <!-- /tableau -->
 
-#### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p024-t417 pages=24 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -552,10 +552,8 @@ Les objectifs de 80 % pour le sous-indicateur relatif à la Banque mondiale sont
 
 #### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p025-t255 pages=25 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -565,10 +563,8 @@ Les objectifs de 80 % pour le sous-indicateur relatif à la Banque mondiale sont
 | Total | 4 150 000 | 339 025 000 | 46 000 000 | 389 175 000 |  |
 <!-- /tableau -->
 
-#### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p025-t417 pages=25 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -581,10 +577,8 @@ Les objectifs de 80 % pour le sous-indicateur relatif à la Banque mondiale sont
 <!-- p. 26 -->
 <!-- entete-page: 26 Aide économique et financière au développement Programme n° 110 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p026-t237 pages=26 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Demandées pour 2017 | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Demandés pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -606,10 +600,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2017 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2017. L’impact des dispositions fiscales de ce dernier sur les recettes 2017 est, pour sa part, présenté dans les tomes I et II de l’annexe « Évaluation des Voies et Moyens ».
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p027-t352 pages=27 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (1)
+<!-- tableau id=p027-t352 pages=27 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (1)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage pour 2015 | Chiffrage pour 2016 | Chiffrage pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -626,10 +619,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p028-t224 pages=28 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -644,20 +635,16 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (1)
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-#### ESTIMATION DES RESTES À PAYER AU 31/12/2016
-
 <!-- tableau id=p029-t187 pages=29 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2016
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2016
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 (RAP 2015) | 5 706 139 259 | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 y.c. travaux de fin de gestion postérieurs au RAP 2015 | AE LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | 450 945 000 | CP LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | 1 017 516 898 | Évaluation des engagements non couverts par des paiements au 31/12/2016 | 5 139 567 361 |
 <!-- /tableau -->
 
-#### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p029-t322 pages=29 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2016 | CP 2017 › CP demandés sur AE antérieures à 2017 › CP PLF / CP FDC et ADP | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2017 | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2017 | CP au-delà de 2019 › Estimation des CP au-delà de 2019 sur AE antérieures à 2017 |
 | --- | --- | --- | --- | --- |
@@ -668,10 +655,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2016
 | Totaux | 987 957 002 | 909 197 191 | 856 961 193 | 4 549 962 332 |
 <!-- /tableau -->
 
-#### CLÉS D’OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
-
 <!-- tableau id=p029-t542 pages=29 -->
-CLÉS D’OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
+- **Titre** : CLÉS D’OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
 
 | CP 2017 demandés sur AE nouvelles en 2017 / AE 2017 | CP 2018 sur AE nouvelles en 2017 / AE 2017 | CP 2019 sur AE nouvelles en 2017 / AE 2017 | CP au-delà de 2019 sur AE nouvelles en 2017 / AE 2017 |
 | --- | --- | --- | --- |
@@ -683,10 +668,8 @@ Compte-tenu de nombreux engagements pluriannuels (fonds multilatéraux pour lesq
 <!-- p. 30 -->
 <!-- entete-page: 30 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-#### Prévision de couverture sur les prochains exercices des engagements restant à couvrir au 31 décembre 2017
-
 <!-- tableau id=p030-t153 pages=30-31 -->
-Prévision de couverture sur les prochains exercices des engagements restant à couvrir au 31 décembre 2017
+- **Titre** : Prévision de couverture sur les prochains exercices des engagements restant à couvrir au 31 décembre 2017
 
 | en M€ | Durée résiduelle des engagements au 31/12/2017 | AE restant à couvrir au 31/12/2017 | CP 2018 | CP 2019 | CP 2020 | CP 2021/2023 | CP au-delà de 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -745,10 +728,8 @@ Prévision de couverture sur les prochains exercices des engagements restant à 
 
 ACTION N° 01 67,1 %
 
-#### Aide économique et financière multilatérale
-
 <!-- tableau id=p032-t222 pages=32 -->
-Aide économique et financière multilatérale
+- **Titre** : Aide économique et financière multilatérale
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -771,10 +752,8 @@ Ces différentes participations et contributions permettent d’aider efficaceme
 
 Enfin, la France accorde des prêts aux institutions internationales de développement à des taux concessionnels, par exemple au FMI (pour le fonds fiduciaire pour la réduction de la pauvreté et pour la croissance (FRCP), à la Banque mondiale pour la lutte contre le changement climatique 1 (Clean Technologies Fund) ou encore au Fonds vert pour le climat (prêt qui sera décaissé en 2017).
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p033-t218 pages=33 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -950,10 +929,8 @@ Le Fonds international de développement agricole (FIDA) est une institution fin
 
 ACTION N° 02 17,6 %
 
-#### Aide économique et financière bilatérale
-
 <!-- tableau id=p040-t562 pages=40 -->
-Aide économique et financière bilatérale
+- **Titre** : Aide économique et financière bilatérale
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -989,10 +966,8 @@ Enfin, l’Agence française d’expertise technique internationale (AFETI), qui
 <!-- p. 42 -->
 <!-- entete-page: 42 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p042-t156 pages=42 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1087,10 +1062,8 @@ La France s’est engagée à soutenir le renforcement des capacités commercial
 
 ACTION N° 03 15,3 %
 
-#### Traitement de la dette des pays pauvres
-
 <!-- tableau id=p046-t377 pages=46 -->
-Traitement de la dette des pays pauvres
+- **Titre** : Traitement de la dette des pays pauvres
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1115,10 +1088,8 @@ Les accords de consolidation donnant lieu à l’annulation des créances porté
 
 Cette action comprend également les crédits destinés à compenser le coût, pour les institutions multilatérales, des annulations de dette décidées au cours des dernières années et en particulier à la réunion des ministres des finances du G8 de Londres (juin 2005), de manière à ce que leurs moyens d’action en faveur du développement soient pleinement maintenus.
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p047-t218 pages=47 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1348,7 +1319,7 @@ Les Objectifs du Millénaire pour le Développement ont permis de contribuer à 
 #### INDICATEUR 1.1 Lutter contre la pauvreté et réduire les inégalités
 
 <!-- tableau id=p057-t404 pages=57 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1409,7 +1380,7 @@ Au terme de l’année 2015, la communauté internationale s’est dotée d’un
 #### INDICATEUR 2.1 Promouvoir l’Agenda du développement durable
 
 <!-- tableau id=p059-t468 pages=59 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1458,7 +1429,7 @@ La loi n° 2014-773 du 7 juillet 2014, en reconnaissant le rôle et la compléme
 #### INDICATEUR 3.1 Renforcer les partenariats
 
 <!-- tableau id=p061-t270 pages=61 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1482,7 +1453,7 @@ Le MAEDI et l’AFD pour son compte propre accordent la priorité aux projets de
 #### INDICATEUR 3.2 mission Concentration des subventions
 
 <!-- tableau id=p061-t692 pages=61 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1515,10 +1486,8 @@ En 2015, les premiers pays bénéficiaires de ces subventions ont été le Mali 
 
 #### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p063-t255 pages=63 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1530,10 +1499,8 @@ En 2015, les premiers pays bénéficiaires de ces subventions ont été le Mali 
 | Total | 184 499 624 | 36 367 133 | 1 454 941 734 | 1 675 808 491 |  |
 <!-- /tableau -->
 
-#### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p063-t443 pages=63 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1550,10 +1517,8 @@ En 2015, les premiers pays bénéficiaires de ces subventions ont été le Mali 
 
 #### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p064-t255 pages=64 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -1565,10 +1530,8 @@ En 2015, les premiers pays bénéficiaires de ces subventions ont été le Mali 
 | Total | 195 521 699 | 27 317 133 | 1 374 219 509 | 1 597 058 341 |  |
 <!-- /tableau -->
 
-#### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p064-t443 pages=64 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -1583,10 +1546,8 @@ En 2015, les premiers pays bénéficiaires de ces subventions ont été le Mali 
 <!-- p. 65 -->
 <!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Solidarité à l’égard des pays en développement Programme n° 209 65 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p065-t237 pages=65 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Demandées pour 2017 | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Demandés pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -1609,10 +1570,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p066-t224 pages=66 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1648,7 +1607,7 @@ Dons projets mis en œuvre par l’AFD dans les pays étrangers Les ressources b
 <!-- entete-page: PLF 2017 Solidarité à l’égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 67 -->
 
 <!-- tableau id=p067-t249 pages=67 -->
-L’évolution depuis 2010 des crédits alloués au don-projet se présente comme suit :
+- **Titre** : L’évolution depuis 2010 des crédits alloués au don-projet se présente comme suit :
 
 |  | LFI 2010 | LFI 2011 | LFI 2012 | LFI 2013 | LFI 2014 | LFI 2015 | LFI 2016 | PLF 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1678,7 +1637,7 @@ Le FSP est l’instrument de l’aide projet du MAEDI issu de la réforme du dis
 Dans le cadre de la réforme « MAEDI 21 », une refonte de cet instrument est en cours afin de s’adapter aux recommandations du CICID et de simplifier les procédures. Le nouveau dispositif, libellé le Fonds de solidarité pour les projets innovants, les sociétés civiles, la francophonie et le développement humain (FSPI), se mettra progressivement en place à mesure que les projets FSP en cours s’éteindront (jusqu’en 2018). Le FSPI se traduira par : — une suppression de la pluri-annualité des crédits, avec l’instauration d’un dispositif annuel ; — l’abandon du caractère interministériel de la procédure et la mise en place de procédures simplifiées d’approbation des projets ; — une concentration des moyens sur les 16 pays pauvres prioritaires7 (PPP, au moins 50 % des autorisations d’engagement), l’Afrique subsaharienne et les pays voisins de la Méditerranée (ASM) 8.
 
 <!-- tableau id=p068-t275 pages=68 -->
-La répartition par région et secteurs d’intervention des projets FSP engagés dans l’année depuis 2012 en AE (données d’exécution) est la suivante :
+- **Titre** : La répartition par région et secteurs d’intervention des projets FSP engagés dans l’année depuis 2012 en AE (données d’exécution) est la suivante :
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016** |
 | --- | --- | --- | --- | --- | --- |
@@ -1690,7 +1649,7 @@ La répartition par région et secteurs d’intervention des projets FSP engagé
 | ›› Mobilisateur/ ensemble de la ZSP* | 66 % | 61 % | 72 % | 60 % | 100 % |
 | TOTAL | 100 % | 100 % | 100 % | 100 % |  |
 
-* dont 25 M€ pour les projets mobilisateurs Muskoka, 20M€ en 2015, 10M€ en 2016 **Concerne uniquement les projets Muskoka, pas de nouveaux projets sur le FSP dit « classique » en 2016
+- **Note** : * dont 25 M€ pour les projets mobilisateurs Muskoka, 20M€ en 2015, 10M€ en 2016 **Concerne uniquement les projets Muskoka, pas de nouveaux projets sur le FSP dit « classique » en 2016
 <!-- /tableau -->
 
 <!-- tableau id=p068-t412 pages=68 -->
@@ -1704,7 +1663,7 @@ La répartition par région et secteurs d’intervention des projets FSP engagé
 | ›› Recherche, Développement | 1 % | 1 % | 3 % | 3 % |  |
 | TOTAL | 100 % | 100 % | 100 % | 100 % |  |
 
-** Concerne uniquement les projets Muskoka, pas de nouveaux projets sur le FSP dit « classique » en 2016
+- **Note** : ** Concerne uniquement les projets Muskoka, pas de nouveaux projets sur le FSP dit « classique » en 2016
 <!-- /tableau -->
 
 #### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
@@ -1722,10 +1681,8 @@ Pour accompagner la réforme de la direction générale de la mondialisation, de
 
 Enfin, le financement de la contribution française au Fonds mondial de lutte contre le Sida, la tuberculose et le paludisme sera intégralement assuré par les crédits extra-budgétaires du Fonds de solidarité pour le développement (FSD). Une présentation de ces crédits est effectuée dans le document de politique transversale (DPT) relatif à l’aide publique au développement.
 
-#### MESURES DE TRANSFERTS
-
 <!-- tableau id=p069-t200 pages=69 -->
-MESURES DE TRANSFERTS
+- **Titre** : MESURES DE TRANSFERTS
 
 |  | Crédits › T2 hors CAS Pensions | Crédits › T2 CAS Pensions | Crédits › Total T2 | Crédits › Hors T2 AE | Crédits › Hors T2 CP | Crédits › Total AE | Crédits › Total CP | Emplois › ETPT ministériels | Emplois › ETPT Hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1740,10 +1697,8 @@ Un transfert entrant (hors titre 2) à hauteur de 1,62 M€ concerne le programm
 
 Les transferts et mesures de périmètre inscrits en PLF 2017 pour les crédits de titre 2 du programme 209 (-17 528 141 €, CAS compris) sont les suivants : — experts techniques internationaux (ETI) transférés à Expertise France et à l’Agence France développement (AFD) : cette mesure de périmètre concerne 93 ETPT à partir du programme 209, pour un montant de -11 104 434 € en transfert, en provenance des programmes 185 et 209, à hauteur respectivement de -819 916 € et -10 284 518 € ; — cellule d’audit de l’inspection générale des affaires étrangères : ce transfert concerne 1 ETPT en provenance du programme 209 et à destination du programme 105, relevant de la cellule audit de la DGM, désormais placée auprès de l’Inspection générale des affaires étrangères. Le montant T2 s’élève à -91 485 € ; — ETI du domaine sécurité / défense : le transfert de 46 ETI des programmes 185 et 209 vers le programme 105 concerne les ETI, hors gouvernance, du domaine sécurité / défense, déjà gérés par la DCSD mais imputés sur les programmes 185 et 209 du fait de leur statut non-militaire (personnels du ministère de l’Intérieur tels que les gendarmes). Ce transfert correspond à une rationalisation de la gestion des ETI de coopérants du domaine sécurité / défense. Le programme 105 voit ainsi ses crédits de titre 2 abondés à hauteur de 7 152 138 € pour 43 ETPT en provenance du programme 209.
 
-#### EMPLOIS ET DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p069-t659 pages=69 -->
-EMPLOIS ET DÉPENSES DE PERSONNEL
+- **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Plafond autorisé pour 2016 (1) | Effet des mesures de périmètre pour 2017 (2) | Effet des mesures de transfert pour 2017 (3) | Effet des corrections techniques pour 2017 (4) | Impact des schémas d’emplois pour 2017 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d’emplois 2016 sur 2017 | dont impact des schémas d’emplois 2017 sur 2017 | Plafond demandé pour 2017 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1758,10 +1713,9 @@ EMPLOIS ET DÉPENSES DE PERSONNEL
 <!-- p. 70 -->
 <!-- entete-page: 70 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-#### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p070-t148 pages=70 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p070-t148 pages=70 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1846,10 +1800,8 @@ EVOLUTION DES EMPLOIS
 | TOTAL | 2 | 0 | 45 | 20 | 0 | 67 |
 <!-- /tableau -->
 
-### 2c - dont SE LPFP 2015-2017 (-115 ETP)
-
 <!-- tableau id=p071-t525 pages=71 -->
-2c - dont SE LPFP 2015-2017 (-115 ETP)
+- **Titre** : 2c - dont SE LPFP 2015-2017 (-115 ETP)
 
 |  | G1 | G2 | G3 | G4 | G5 | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1859,10 +1811,8 @@ EVOLUTION DES EMPLOIS
 <!-- p. 72 -->
 <!-- entete-page: 72 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### 3 - correction technique du plafond (-100 ETPT)
-
 <!-- tableau id=p072-t127 pages=72 -->
-3 - correction technique du plafond (-100 ETPT)
+- **Titre** : 3 - correction technique du plafond (-100 ETPT)
 
 |  | G1 | G2 | G3 | G4 | G5 | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1870,7 +1820,7 @@ EVOLUTION DES EMPLOIS
 <!-- /tableau -->
 
 <!-- tableau id=p072-t209 pages=72 -->
-4 - mesures de transferts (+7 ETPT)
+- **Titre** : 4 - mesures de transferts (+7 ETPT)
 
 |  | G1 | G2 | G3 | G4 | G5 | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1912,10 +1862,8 @@ Au niveau ministériel, le remplacement des partants est assuré dans la limite 
 
 #### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-#### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p073-t176 pages=73 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2016 ETPT | PLF 2017 ETPT |
 | --- | --- | --- |
@@ -1930,10 +1878,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Les personnels relevant des catégories d’emplois « CDD et volontaires internationaux » et « Militaires » pouvant être affectés soit en administration centrale, soit à l’étranger, il n’est pas possible de les ventiler, en prévision, selon cet axe. Ils sont donc inscrits par défaut dans la rubrique « Autres ».
 
-#### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p073-t372 pages=73 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | ETPT |
 | --- | --- |
@@ -1966,10 +1912,8 @@ Ces établissements se différencient des précédents par leur secteur d’inte
 
 - de l’expertise technique mise à la disposition des institutions des pays partenaires.
 
-#### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p074-t428 pages=74 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1988,10 +1932,8 @@ De plus, les effectifs du Centre services ressources humaines (CSRH) ont été m
 <!-- p. 75 -->
 <!-- entete-page: PLF 2017 Solidarité à l’égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 75 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p075-t138 pages=75 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2016 | PLF 2017 |
 | --- | --- | --- |
@@ -2012,10 +1954,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 Le montant de la contribution employeur au CAS pensions s’élève à 169,69 M€ pour l’ensemble des programmes du périmètre ministériel, dont 142,17 M€ au titre des personnels civils et de l’allocation temporaire d’invalidité (ATI) et 27,51 M€ au titre des personnels militaires. Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales (CNAF) pour les personnes titulaires et non titulaires du ministère s’élève à 5,78 M€. Le montant au niveau ministériel de la cotisation employeur au fonds national d’aide au logement (FNAL) est de 1,43 M€.
 
-#### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p075-t463 pages=75 unite="(en millions d’euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p075-t463 pages=75 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d’euros)
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
@@ -2057,10 +1998,8 @@ La ligne « Rebasage de dépenses au profil atypique – hors GIPA » correspond
 
 La ligne « Autres variations des dépenses de personnel » (-0,3 M€) regroupe l’évolution des prestations sociales ainsi que l’absorption de la revalorisation du point d’indice.
 
-#### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p076-t298 pages=76 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût moyen chargé HCAS › Coût d’entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d’entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2091,10 +2030,8 @@ Les données relatives aux mesures catégorielles figurent dans la justification
 
 Le GVT positif (ou effet de carrière) du programme 209 est évalué à +1,07 M€ (+0,66 %), compte tenu de l’évolution indiciaire des agents tandis que l’impact du GVT négatif (ou effet de noria) est valorisé à hauteur de -0,22 M€ (-0,13 %), soit un solde de +0,85 M€. Au niveau ministériel, les montants estimés sont les suivants : +8,13 M€ (GVT positif, +0,85 %), -1,65 M€ (GVT négatif, -0,17 %), soit un solde de +6,48 M€.
 
-#### PRESTATIONS SOCIALES
-
 <!-- tableau id=p077-t260 pages=77 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | PLF 2017 |
 | --- | --- | --- |
@@ -2109,10 +2046,8 @@ PRESTATIONS SOCIALES
 
 Les montants figurant dans la rubrique « Autres » correspondent à des prestations versées aux agents de droit local, pour lesquels ces dernières sont déterminées localement par les postes. Le nombre de bénéficiaires ne peut donc pas être estimé avec précision.
 
-#### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p077-t460 pages=77 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -2142,10 +2077,9 @@ Par ailleurs, une dotation de 425 000 € concerne la réservation, dans le cadr
 
 Les «   autres types de dépenses » concernent les fêtes de Noël de Paris et Nantes pour les enfants d’agents de 2 à 12 ans révolus, ainsi que le paiement des consultants (psychologue, notaire, avocat) mis à disposition des agents par le service social à Paris et à Nantes.
 
-#### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p078-t428 pages=78 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p078-t428 pages=78 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2017 | CP PLF 2017 |
 | --- | --- | --- |
@@ -2162,20 +2096,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-#### ESTIMATION DES RESTES À PAYER AU 31/12/2016
-
 <!-- tableau id=p079-t187 pages=79 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2016
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2016
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 (RAP 2015) | 981 267 199 | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 y.c. travaux de fin de gestion postérieurs au RAP 2015 | AE LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | 1 455 637 013 | CP LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | 1 396 442 491 | Évaluation des engagements non couverts par des paiements au 31/12/2016 | 1 040 461 721 |
 <!-- /tableau -->
 
-#### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p079-t322 pages=79 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2016 | CP 2017 › CP demandés sur AE antérieures à 2017 › CP PLF / CP FDC et ADP | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2017 | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2017 | CP au-delà de 2019 › Estimation des CP au-delà de 2019 sur AE antérieures à 2017 |
 | --- | --- | --- | --- | --- |
@@ -2186,10 +2116,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2016
 | Totaux | 1 466 846 788 | 295 308 198 | 179 739 866 | 589 875 736 |
 <!-- /tableau -->
 
-#### CLÉS D’OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
-
 <!-- tableau id=p079-t542 pages=79 -->
-CLÉS D’OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
+- **Titre** : CLÉS D’OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
 
 | CP 2017 demandés sur AE nouvelles en 2017 / AE 2017 | CP 2018 sur AE nouvelles en 2017 / AE 2017 | CP 2019 sur AE nouvelles en 2017 / AE 2017 | CP au-delà de 2019 sur AE nouvelles en 2017 / AE 2017 |
 | --- | --- | --- | --- |
@@ -2205,10 +2133,8 @@ Le solde des engagements ouverts non couverts par des paiements au 31 décembre 
 
 ACTION N° 02 35,7 %
 
-#### Coopération bilatérale
-
 <!-- tableau id=p080-t222 pages=80 -->
-Coopération bilatérale
+- **Titre** : Coopération bilatérale
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2230,10 +2156,8 @@ Dans un contexte de profond renouvellement des objectifs et des modalités d’a
 
 Les instruments bilatéraux de réponse aux urgences humanitaires (Fonds d’urgence humanitaire et aide alimentaire), ainsi que les aides budgétaires et de sortie de crises accordées aux États fragiles, relèvent également de cette action. Les interventions peuvent être mises en œuvre par le ministère directement ou par des établissements publics (AFD, CFI et Expertise France), sous la forme de dons-projets ou d’autres instruments tels que le volontariat international ou la coopération décentralisée.
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p080-t624 pages=80 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2392,7 +2316,7 @@ Enfin, le MAEDI organise, en partenariat avec des associations ou des réseaux d
 Ces subventions permettent à la fois d’orienter les thématiques et les priorités sectorielles des projets soutenus par les collectivités françaises et de créer un effet levier en termes d’APD.
 
 <!-- tableau id=p084-t675 pages=84 -->
-2) Opération budgétaire « Moyens attribués aux établissements partenaires »   : 22 204 088 € en AE=CP
+- **Titre** : 2) Opération budgétaire « Moyens attribués aux établissements partenaires »   : 22 204 088 € en AE=CP
 
 | Moyens attribués aux établissements partenaires - DÉPENSES D’INTERVENTION | AE | CP |
 | --- | --- | --- |
@@ -2480,7 +2404,7 @@ En complément de ces montants, des ressources prévisionnelles à hauteur de 1 
 intervenir dans le secteur de l’eau, le Ministère des affaires étrangères du Royaume des Pays-Bas et la Coopération néerlandaise ont proposé à I'AFD de participer au projet à hauteur de 7,5 M€, pour la mise en œuvre des composantes infrastructures d’eau et d’assainissement y compris la prestation de maîtrise d’œuvre du Programme d’investissement. Le versement 2017 constitue la dernière tranche au titre de la convention.
 
 <!-- tableau id=p087-t222 pages=87 -->
-4) Opération budgétaire « Contrats de désendettement et de développement »   :   53 240 000 € en AE=CP
+- **Titre** : 4) Opération budgétaire « Contrats de désendettement et de développement »   :   53 240 000 € en AE=CP
 
 | Contrats de désendettement et de développement - DÉPENSES D’INTERVENTION | AE | CP |
 | --- | --- | --- |
@@ -2495,10 +2419,8 @@ L’imputation budgétaire sur le programme 209 des C2D correspond aux seuls rem
 
 Pour 2017, les prévisions de décaissement des C2D ont été calculées sur le fondement des contrats signés et en cours d’exécution à la date d’établissement du projet de loi de finances (Congo, Cameroun, Tanzanie, Congo, Côte d’Ivoire, Guinée, République Démocratique du Congo, Mozambique, Mauritanie, Bolivie et Mauritanie) et des besoins estimés par anticipation des nouveaux contrats qui seront signés d’ici la fin de l’année 2016 (République démocratique du Congo).
 
-##### Prévisions du volume des C2D par pays en 2017 (en M€)
-
 <!-- tableau id=p087-t520 pages=87 -->
-Prévisions du volume des C2D par pays en 2017 (en M€)
+- **Titre** : Prévisions du volume des C2D par pays en 2017 (en M€)
 
 | Pays | 2016 › Part AFD | 2016 › Part État |
 | --- | --- | --- |
@@ -2519,7 +2441,7 @@ Prévisions du volume des C2D par pays en 2017 (en M€)
 <!-- entete-page: 88 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p088-t146 pages=88 -->
-5) Opération budgétaire « Gestion et sortie de crise »   : 72 272 950 € en AE=CP
+- **Titre** : 5) Opération budgétaire « Gestion et sortie de crise »   : 72 272 950 € en AE=CP
 
 | Gestion et sortie de crise – DÉPENSES D’INTERVENTION | AE | CP |
 | --- | --- | --- |
@@ -2585,10 +2507,8 @@ Pour l’année 2017, comme les années précédentes, les actions s’orientero
 
 ACTION N° 05 9,0 %
 
-#### Coopération multilatérale
-
 <!-- tableau id=p089-t652 pages=89 -->
-Coopération multilatérale
+- **Titre** : Coopération multilatérale
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2603,10 +2523,8 @@ Les contributions aux organisations internationales et aux fonds multilatéraux 
 
 La France est présente dans les grandes enceintes en charge de la régulation mondiale, ce qui se traduit notamment par le versement de contributions volontaires à des institutions relevant du système des Nations Unies. La France mène également une politique active pour développer la francophonie multilatérale, qui est l’une des composantes de sa diplomatie d’influence. Elle est à l’initiative des principales orientations adoptées par l’Organisation internationale de la Francophonie (OIF) et les opérateurs de la francophonie. Le MAEDI demeure le premier contributeur de l’OIF (54 États et gouvernements membres, 3 États associés ainsi que 23 États observateurs). Il soutient les opérateurs francophones : l’agence universitaire de la Francophonie, l’association internationale des maires francophones et l’université Senghor d’Alexandrie qui interviennent dans les domaines de l’enseignement supérieur et de la coopération décentralisée, ainsi que l’Assemblée parlementaire de la Francophonie. Enfin, il convient de noter qu’à partir de l’exercice 2016, la contribution au Fonds mondial de lutte contre le Sida, la tuberculose et le paludisme est entièrement financée sur les ressources issues des financements innovants (taxe de solidarité sur les billets d’avion et taxe sur les transactions financières) via le Fonds de solidarité pour le développement (FSD) et n’est donc plus présentée dans la partie JPE du programme 209. Une présentation des dépenses financées par le FSD est effectuée dans le DPT APD.
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p090-t353 pages=90 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2617,10 +2535,8 @@ La France est présente dans les grandes enceintes en charge de la régulation m
 | Total | 150 386 041 | 156 099 302 |
 <!-- /tableau -->
 
-##### 1) Opération budgétaire « Francophonie » : 47 754 160 € en AE et 53 467 421 € en CP
-
 <!-- tableau id=p090-t487 pages=90 -->
-1) Opération budgétaire « Francophonie »   : 47 754 160 € en AE et 53 467 421 € en CP
+- **Titre** : 1) Opération budgétaire « Francophonie »   : 47 754 160 € en AE et 53 467 421 € en CP
 
 | Francophonie - DÉPENSES DE FONCTIONNEMENT | AE | CP |
 | --- | --- | --- |
@@ -2648,10 +2564,8 @@ La Francophonie fait preuve de vigilance en matière de respect de la démocrati
 
 La contribution de la France à l’OIF en 2017 comporte une part obligatoire et une part volontaire. En 2016, le ministère des Affaires étrangères et du Développement international continuera à apporter son soutien à l’agence universitaire de la francophonie (AUF) qui fédère plus de 800 établissements dans une centaine de pays et développe un réseau de campus numériques qui offre à des étudiants et à des chercheurs des possibilités nouvelles d’échanges et d’accès aux savoirs et aux compétences. Le ministère poursuivra également son appui à l’Association internationale des maires francophones (AIMF). Elle versera une contribution à l’université Senghor d’Alexandrie, plus particulièrement orientée vers l’Afrique, ainsi qu’à l’Assemblée parlementaire de la Francophonie.
 
-##### 2) Opération budgétaire « Contributions multilatérales » : 102 631 881 € en AE=CP
-
 <!-- tableau id=p091-t521 pages=91 -->
-2) Opération budgétaire « Contributions multilatérales »   : 102 631 881 € en AE=CP
+- **Titre** : 2) Opération budgétaire « Contributions multilatérales »   : 102 631 881 € en AE=CP
 
 | Contributions multilatérales - DÉPENSES D’INTERVENTION | AE | CP |
 | --- | --- | --- |
@@ -2676,10 +2590,8 @@ Ces crédits concourent également au financement de fonds fiduciaires de dével
 
 ACTION N° 07 44,3 %
 
-#### Coopération communautaire
-
 <!-- tableau id=p092-t607 pages=92 -->
-Coopération communautaire
+- **Titre** : Coopération communautaire
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2705,10 +2617,8 @@ Cinq PIR[3] ont également été adoptés en 2014 pour un total de 3,344 milliar
 
 PIR sont déclinés en Programmes d’action annuels (PAA) afin d’établir une liste précise de projets (appelés actions) identifiés et de définir les modalités concrètes de mise en œuvre.
 
-#### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p094-t351 pages=94 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2718,7 +2628,7 @@ PIR sont déclinés en Programmes d’action annuels (PAA) afin d’établir une
 <!-- /tableau -->
 
 <!-- tableau id=p094-t441 pages=94 -->
-1) Opération budgétaire « Fonds européen de développement » : 742 446 124 € en AE=CP
+- **Titre** : 1) Opération budgétaire « Fonds européen de développement » : 742 446 124 € en AE=CP
 
 | FED - DÉPENSES D’INTERVENTION | AE | CP |
 | --- | --- | --- |
@@ -2748,10 +2658,8 @@ Pour 2017, la dotation du FED s’élève à 742,6 M€, sur la base de la derni
 
 ACTION N° 08 11,0 %
 
-#### Dépenses de personnels concourant au programme « Solidarité à l’égard des pays en développement »
-
 <!-- tableau id=p095-t532 pages=95 -->
-Dépenses de personnels concourant au programme « Solidarité à l’égard des pays en développement »
+- **Titre** : Dépenses de personnels concourant au programme « Solidarité à l’égard des pays en développement »
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |

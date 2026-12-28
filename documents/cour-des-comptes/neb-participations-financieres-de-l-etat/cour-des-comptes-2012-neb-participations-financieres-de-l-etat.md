@@ -208,10 +208,8 @@ Cette inscription apparaît comme théorique compte tenu de la mise en sommeil d
 <!-- p. 12 -->
 <!-- entete-page: DE L’ETAT COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES 12 -->
 
-###### Prévisions de recettes et de crédits en 2012 (en €)
-
 <!-- tableau id=p012-t191 pages=12 -->
-Prévisions de recettes et de crédits en 2012 (en €)
+- **Titre** : Prévisions de recettes et de crédits en 2012 (en €)
 
 | Programme/ Action | Crédits reportés en 2012 | Prévision de Recettes LFI 2012 | Crédits LFI 2012 AE = CP |
 | --- | --- | --- | --- |
@@ -241,10 +239,8 @@ iii. La dernière LFR en date du 29 décembre 2012 a augmenté le plafond des re
 
 Un montant de 2 061 M€ avait été reporté sur le compte en 2012, composé essentiellement de 1 780 M€ pour le FSI, 60 M€ pour la SOVAFIM et de 221 M€ non affectés. Au terme de l’exercice 2012, le solde du CAS PFE au 31/12/2012 s’établit à 1 567 M€.
 
-###### Prévisions de recettes et de crédits en 2012 (en M€)
-
 <!-- tableau id=p013-t300 pages=13 -->
-Prévisions de recettes et de crédits en 2012 (en M€)
+- **Titre** : Prévisions de recettes et de crédits en 2012 (en M€)
 
 | Programme/ Action | Crédits reportés en 2012 | Prévision de Recettes LFI 2012 | Recettes LFRs 2012 | Crédits disponi bles | Dépenses LFI 2012 | Dépenses LFRs 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -277,10 +273,8 @@ Par ailleurs, que le montant de l’engagement de l’Etat vis-à-vis du FSI soi
 
 ## II - Une exécution marquée par des recettes de cession faibles et des dépenses importantes financées par des dotations budgétaires
 
-###### Exécution et solde du compte de 2007 à 2012
-
 <!-- tableau id=p015-t270 pages=15 -->
-Exécution et solde du compte de 2007 à 2012
+- **Titre** : Exécution et solde du compte de 2007 à 2012
 
 | En M€ | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -297,10 +291,8 @@ En 2012, le compte a enregistré un montant de recettes de 9 729 M€ pour 10 22
 
 Ces montants sont élevés au regard de la moyenne des cinq années précédentes où les volumes tant de recettes que de dépenses enregistrés sur ce compte ne dépassaient pas 7 Md€.
 
-###### Dépenses et recettes du compte en 2012 (en €)
-
 <!-- tableau id=p015-t553 pages=15 -->
-Dépenses et recettes du compte en 2012 (en €)
+- **Titre** : Dépenses et recettes du compte en 2012 (en €)
 
 | Programme/ Action | Exécution 2012 Recettes (AE=CP) | Exécution 2012 Dépenses (AE=CP) |
 | --- | --- | --- |
@@ -421,10 +413,8 @@ La Cour recommande de mettre le CAS PFE en situation d’abonder l’EPFR d’ic
 
 En l’absence de cessions de participations financières, les indicateurs de performance associés au CAS PFE sont de portée limitée. Les cinq indicateurs associés à l’objectif 1 du programme 731, portent en effet sur la santé financière et les résultats des entreprises incluses dans le champ des comptes combinés de l’Etat et se veulent davantage comme un outil d’évaluation de la performance des entreprises entrant dans le périmètre de l’APE. Ils ne sont liés que marginalement aux mouvements effectués sur le CAS PFE.
 
-###### Indicateurs de performance de l’objectif 1 du programme 731
-
 <!-- tableau id=p021-t413 pages=21 -->
-Indicateurs de performance de l’objectif 1 du programme 731
+- **Titre** : Indicateurs de performance de l’objectif 1 du programme 731
 
 | Veiller à l’augmentation de la valeur des participations financières de l’Etat | Réalisé 2011 | Prévision PAP 2012 | Prévision actualisée 2012 |
 | --- | --- | --- | --- |
@@ -451,10 +441,8 @@ L’alternative dans la programmation budgétaire pourrait être de reporter cer
 <!-- p. 23 -->
 <!-- entete-page: DE L’ETAT COMPTE D’AFFECTATION SPECIALE PARTICIPATIONS FINANCIERES 23 -->
 
-###### Dépenses du CAS PFE à l’horizon 201418
-
 <!-- tableau id=p023-t191 pages=23 -->
-Dépenses du CAS PFE à l’horizon 201418
+- **Titre** : Dépenses du CAS PFE à l’horizon 201418
 
 | (M€) | (M€) |
 | --- | --- |

@@ -32,7 +32,6 @@ errata: []
 ##### Mai 2017
 
 <!-- p. 3 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Sommaire
 
@@ -54,7 +53,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La certification des comptes de l’État par la Cour des comptes
 
@@ -76,7 +74,6 @@ La collégialité intervient pour conclure les principales étapes des procédur
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les vérifications sont confiées à des équipes d’experts et de rapporteurs.
 
@@ -93,7 +90,6 @@ Ne prennent pas part aux délibérations des formations collégiales, quelles qu
 L’acte de certification des comptes de l’État est, comme les autres rapports sur les finances publiques, accessible en ligne sur le site internet de la Cour des comptes et des chambres régionales et territoriales des comptes : www.ccomptes.fr. Ils sont diffusés par La Documentation Française.
 
 <!-- p. 7 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Délibéré
 
@@ -109,7 +105,6 @@ Ont été entendus :
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 -en son rapport, M. Paul, rapporteur général, rapporteur du projet devant la chambre du conseil, assisté de M. Belluteau, conseiller maître, et M. Zérah, rapporteur extérieur, rapporteurs devant la formation interchambres chargée de le préparer, et de M. Laboureix, conseiller maître, contre-rapporteur devant cette même formation ;
 
@@ -120,7 +115,6 @@ M. Filippini, secrétaire général, assurait le secrétariat de la chambre du c
 Fait à la Cour, le 23 mai 2017.
 
 <!-- p. 9 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DÉLIBÉRÉ
 
@@ -151,7 +145,6 @@ Le contre-rapporteur était M. Laboureix, conseiller maître.
 Le projet d’acte de certification a été examiné et approuvé le 9 mai 2017 par le comité du rapport public et des programmes de la Cour des comptes, composé de M. Migaud, Premier président, MM. Durrleman, Briet, Vachia, Paul, rapporteur général du comité, Duchadeuil, Mmes Moati, Pappalardo, présidents de chambre, et M. Johanet, Procureur général, entendu en ses avis.
 
 <!-- p. 11 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Introduction
 
@@ -173,7 +166,6 @@ La certification est une opinion écrite et motivée que la Cour formule sous sa
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Pour exprimer cette opinion, la Cour se fonde sur son jugement professionnel et se conforme aux modalités de présentation généralement applicables en matière d’audit d’états financiers, qui prévoient qu’une certification assortie d’une ou plusieurs réserves, voire une impossibilité ou un refus de certifier, est formulée si des difficultés significatives – désaccords avec le producteur des comptes ou limitations dans l’étendue des vérifications – sont identifiées et non résolues à l’issue de l’audit.
 
@@ -190,7 +182,6 @@ Enfin, la Cour rend compte de la nature et de l’étendue des vérifications qu
 Conformément à l’article 27 de la loi organique, l’État tient depuis l’exercice 2006 une comptabilité générale fondée, en application de l’article 30 de la LOLF, sur le principe de la constatation des droits et obligations et sur des règles qui ne se distinguent de celles applicables aux entreprises qu’en raison des spécificités de son action.
 
 <!-- p. 13 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 INTRODUCTION
 
@@ -210,7 +201,6 @@ Le compte général de l’État est accompagné d’un rapport de présentation
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le bilan1 dressé par la Cour en février 2016 de la tenue par l’État d’une comptabilité générale, dix ans après son entrée en vigueur, a permis d’en mesurer les apports, notamment dans la connaissance de sa situation patrimoniale et la modernisation de ses services, en particulier financiers. Il a aussi montré que d’importants progrès ont été réalisés grâce au dialogue soutenu entre la Cour et les administrations (cf. annexe no 2), mais que l’utilisation des comptes – par le Gouvernement lui-même, par le Parlement comme par les autres parties prenantes – reste limitée.
 
@@ -231,7 +221,6 @@ Il importe de concentrer désormais les efforts sur les trois priorités suivant
 [^1]: 1 Cf. Cour des comptes, Rapport public thématique – La comptabilité générale de l’État, dix ans après : une nouvelle étape à engager. La Documentation Française, février 2016, 142 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 15 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # I - La position sur les comptes
 
@@ -258,7 +247,6 @@ Il importe de concentrer désormais les efforts sur les trois priorités suivant
 \6. Par ailleurs, la Cour constate que le rapport de présentation, celui sur le contrôle interne et la plaquette de communication financière ne comportent pas d’anomalie ni de discordance significative avec le compte général de l’État, que ces documents accompagnent.
 
 <!-- p. 17 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # II - Les motivations détaillées
 
@@ -280,7 +268,6 @@ Il importe de concentrer désormais les efforts sur les trois priorités suivant
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Au titre de la réserve no 2 sur les comptes de 2015 relative au contrôle interne et à l’audit interne ministériels
 
@@ -298,7 +285,6 @@ Il importe de concentrer désormais les efforts sur les trois priorités suivant
 
 <!-- p. 19 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 19 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \18. Le défaut de comptabilisation de l’engagement pris par l’État envers le fonds de soutien relatif aux prêts et contrats financiers structurés à risque (§ 123) : une provision pour charges d’un montant de 2,0 Md€ a été comptabilisée à la clôture de l’exercice 2016.
 
@@ -316,7 +302,6 @@ Il importe de concentrer désormais les efforts sur les trois priorités suivant
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Au titre de la réserve no 4 sur les comptes de 2015 relative aux immobilisations et aux stocks du ministère de la défense
 
@@ -335,7 +320,6 @@ Il importe de concentrer désormais les efforts sur les trois priorités suivant
 \29. Le défaut de comptabilisation en immobilisations financières du Fonds de compensation des risques de l’assurance de la construction (§ 225) : fin 2016, l’administration refuse toujours d’inscrire cette entité dénuée de la personnalité juridique à l’actif du bilan de l’État ; toutefois, la valeur de cette dernière est non significative.
 
 <!-- p. 21 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## B - Les réserves sur les comptes de l’exercice 2016
 
@@ -363,7 +347,6 @@ Il importe de concentrer désormais les efforts sur les trois priorités suivant
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### 1 - Les limites générales dans l’étendue des vérifications
 
@@ -383,7 +366,6 @@ Il importe de concentrer désormais les efforts sur les trois priorités suivant
 
 <!-- p. 23 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 23 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \40. À défaut, le risque d’erreurs est d’autant plus élevé que, d’une part, il n’est pas possible d’identifier toutes les écritures d’origine manuelle postérieurement à leur saisie et, d’autre part, le nombre d’utilisateurs ayant accès à Chorus est important. Or, les contrôles d’habilitations réalisés par certains ministères souffrent de l’absence d’une supervision centralisée qui permettrait de s’assurer de leur efficacité.
 
@@ -399,7 +381,6 @@ Il importe de concentrer désormais les efforts sur les trois priorités suivant
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \46. Ces modalités d’échange n’ont pas évolué par la suite, ce qui oblige aujourd’hui encore le producteur des comptes à administrer simultanément deux référentiels comptables – celui utilisé par les applications remettantes et celui dans Chorus – et à gérer des traitements de recodification des écritures de l’un à l’autre, d’autant plus difficiles à suivre qu’ils sont, chacun de son côté, régulièrement mis à jour.
 
@@ -413,7 +394,6 @@ Il importe de concentrer désormais les efforts sur les trois priorités suivant
 
 <!-- p. 25 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 25 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \51. La Cour n’est pas en mesure de se prononcer sur la fiabilité des informations présentées dans le tableau des flux de trésorerie.
 
@@ -437,7 +417,6 @@ Il importe de concentrer désormais les efforts sur les trois priorités suivant
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \58. Son efficience suppose une approche qui réponde aussi, notamment, à des impératifs de simplicité, de pragmatisme, de valorisation de l’existant et d’adaptation aux besoins et spécificités ministérielles.
 
@@ -461,7 +440,6 @@ ainsi, la carte des risques « comptables », le cas échéant enrichie d’aspe
 
 <!-- p. 27 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 27 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \62. Si les modalités de suivi du contrôle interne s’améliorent dans tous les ministères, elles ne portent cependant pas encore sur l’ensemble des processus significatifs et se limitent souvent à mesurer la diffusion des outils de contrôle plutôt qu’à faire le compte-rendu des résultats obtenus et à identifier les axes d’amélioration pour les prochains exercices.
 
@@ -479,7 +457,6 @@ ainsi, la carte des risques « comptables », le cas échéant enrichie d’aspe
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### 2 - Les anomalies relatives aux stocks militaires et aux immobilisations corporelles
 
@@ -499,7 +476,6 @@ ainsi, la carte des risques « comptables », le cas échéant enrichie d’aspe
 
 <!-- p. 29 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 29 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Les stocks et les matériels militaires
 
@@ -521,7 +497,6 @@ ainsi, la carte des risques « comptables », le cas échéant enrichie d’aspe
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 5,0 Md€ fin 2016, doit encore être fiabilisée au cours des prochains exercices.
 
@@ -545,7 +520,6 @@ ainsi, la carte des risques « comptables », le cas échéant enrichie d’aspe
 
 <!-- p. 31 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 31 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - les munitions stockées par le service interarmées des munitions (SIMu) en quantités excédentaires par rapport aux besoins prévisibles jusqu’au retrait des matériels correspondants ne donnent lieu à aucune dépréciation comptable ; il en va de même des stocks excédentaires gérés par la SIMMAD et la SIMMT.
 
@@ -563,7 +537,6 @@ ainsi, la carte des risques « comptables », le cas échéant enrichie d’aspe
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Les infrastructures civiles et militaires
 
@@ -585,7 +558,6 @@ ainsi, la carte des risques « comptables », le cas échéant enrichie d’aspe
 
 <!-- p. 33 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 33 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \105. La Cour n’est pas en mesure de se prononcer avec une assurance raisonnable sur la fiabilité de la valeur vénale d’une part importante du parc immobilier de l’État.
 
@@ -609,7 +581,6 @@ ainsi, la carte des risques « comptables », le cas échéant enrichie d’aspe
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 doivent être réconciliées au moins une fois par an avec celles saisies dans Chorus, à défaut d’interfaçage avec ce dernier ; dans le cas du ministère de l’intérieur, principale administration civile concernée, ces travaux n’ont pas pu être achevés à temps pour l’arrêté des comptes de l’exercice 2016.
 
@@ -633,7 +604,6 @@ doivent être réconciliées au moins une fois par an avec celles saisies dans C
 
 <!-- p. 35 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 35 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \112. Cette situation est d’autant plus problématique que les normes comptables de l’État prévoient que, à la clôture de l’exercice 2018 au plus tard, les sites militaires devront désormais être évalués au coût historique amorti, en retenant comme valeur brute initiale la valeur vénale inscrite à la clôture de l’exercice précédent. Or, celle-ci, pour toutes les raisons évoquées précédemment, ne pourra pas être fiabilisée à cette date.
 
@@ -654,7 +624,6 @@ doivent être réconciliées au moins une fois par an avec celles saisies dans C
 \117. Enfin, l’administration n’ayant pas communiqué le recensement des bâtiments contrôlés par l’État qui sont concernés par le risque d’amiante, la Cour n’est pas en mesure de se prononcer sur le caractère exhaustif des coûts de désamiantage provisionnés fin 2016, à hauteur de 15 M€ seulement.
 
 <!-- p. 36 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 36
 
@@ -672,7 +641,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 36
 
 <!-- p. 37 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 37 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Les participations financières de l’État dans les entités qu’il contrôle
 
@@ -690,7 +658,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 36
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \129. Au 22 mai 2017, cependant :
 
@@ -720,7 +687,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 36
 
 <!-- p. 39 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 39 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - dans le cas de 64 entités évaluées à 10,1 Md€, l’inscription des provisions pour risques et charges ainsi que des engagements hors bilan est lacunaire ;
 
@@ -744,7 +710,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 36
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \136. Sur le fondement de la convention conclue à cet effet par les deux entités, et qu’il a cosignée, l’État est engagé à se substituer à elles en cas de défaut pour assurer le remboursement à leurs souscripteurs des titres obligataires émis par Bpifrance Financement. Cet engagement est systématiquement mentionné dans les prospectus d’émission visés par l’Autorité des marchés financiers.
 
@@ -760,7 +725,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 36
 
 <!-- p. 41 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 41 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \141. Pour leur part, les outils actuels de gestion des prêts par le ministère de l’économie et des finances ne sont pas communs à l’ensemble des acteurs concernés – comptables, ordonnateurs et mandataires – et ils sont, en outre, obsolètes. Pour tous les autres prêts, il n’existe pas de suivi centralisé.
 
@@ -778,14 +742,12 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 36
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \148. Le Fonds d’épargne, géré par la Caisse des dépôts et consignations, est présenté indistinctement de celle-ci parmi les participations financières de l’État. Or, d’une part, il est exclu du périmètre de consolidation de la Caisse et, d’autre part, il ne dispose pas de la personnalité juridique, condition pourtant posée par la norme no 7 du RNCE pour qu’une entité puisse être qualifiée de participation. Le Fonds d’épargne devrait donc être reclassé parmi les fonds de même nature à l’actif du bilan de l’État et être évalué à hauteur de sa dernière situation nette comptable connue, soit 9,6 Md€ fin 2015, plutôt qu’à la date de son entrée dans le patrimoine de l’État, soit 7,7 Md€.
 
 \149. Enfin, les prêts accordés par l’État à des organismes publics ou à des entreprises installées sur le territoire français ne sont pas évalués de manière à tenir compte du coût de leur bonification, c’est-à-dire du fait que certains d’entre eux ont été consentis à des conditions préférentielles. Une incertitude affecte ainsi l’évaluation de six dispositifs de ce type, représentant un encours de prêts d’environ 1,5 Md€ au 31 décembre 2016.
 
 <!-- p. 43 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 43
 
@@ -803,7 +765,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 43
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Les charges de personnel et d’intervention
 
@@ -821,7 +782,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 43
 
 <!-- p. 45 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 45 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \158. Les insuffisances de l’analyse juridique et comptable que l’administration fait des dispositifs d’intervention de l’État ne permettent pas le correct enregistrement dans ses comptes des engagements qu’il supporte au titre de ces dispositifs.
 
@@ -843,7 +803,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 43
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - une dette de 3,3 Md€ aurait dû être comptabilisée fin 2016 au titre de la « dotation de compensation de la réforme de la taxe professionnelle », le caractère annuel du versement et son montant étant fixés par la loi ;
 
@@ -863,7 +822,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 43
 
 <!-- p. 47 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 47 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - les contrôles effectués par les caisses d’assurance maladie lors de l’ouverture des droits à l’aide médicale d’État (AME) sont trop limités, alors même que les informations obtenues à cette occasion sont le plus souvent déclaratives ; il en résulte une incertitude sur le montant facturé à l’État pour 2016, soit 0,8 Md€ ;
 
@@ -881,7 +839,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 43
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \169. Tel est le cas, par exemple, de l’application Médoc, utilisée pour recouvrer une large part de la TVA et de l’IS, qui produit des écritures de montants très significatifs au moyen de processus à la fois insuffisamment décrits et complexes à auditer. De même, l’application Alpage, qui enregistre le montant du redressement et des pénalités encourues à la suite d’un contrôle fiscal, n’est pas interfacée avec l’application Médoc, dans laquelle sont ressaisies manuellement ces mêmes informations.
 
@@ -897,7 +854,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 43
 
 <!-- p. 49 -->
 <!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 49 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \175. Enfin, les modalités pratiques d’accès à distance aux pièces justificatives, dispersées jusqu’au niveau le plus déconcentré des services fiscaux, empêchent l’administration centrale de justifier efficacement les comptes et la Cour de réaliser des vérifications probantes.
 
@@ -917,7 +873,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 43
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \183. Par ailleurs, la CRIS, qui constitue, comme l’a confirmé le Conseil constitutionnel5, une imposition de toute nature entrant dans le champ de l’article 34 de la Constitution et sur laquelle la Caisse peut imputer les réductions et crédits d’impôt sur les sociétés dont elle bénéficie par ailleurs, est présentée comme un produit financier alors qu’il s’agit, en réalité, d’un produit régalien (0,3 Md€ en 2016).
 
@@ -930,7 +885,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 43
 [^5]: 5 Décision no 89-268 DC du 29 décembre 1989.
 
 <!-- p. 51 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # III - Le compte-rendu des vérifications
 
@@ -952,7 +906,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 43
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - ISA 510 « Missions d’audit initiales – Soldes d’ouverture », cette norme ayant seulement concerné jusqu’à présent les vérifications spécifiques réalisées en 2006 lors du premier établissement des comptes de l’État et celles réalisées en 2012 lors du passage à Chorus ;
 
@@ -971,7 +924,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 43
 \194. Les vérifications ont ainsi porté sur la démarche de maîtrise des risques des ministères, notamment les leviers de pilotage du contrôle interne et les moyens mis en œuvre pour en évaluer l’efficacité, parmi lesquels en particulier la fonction d’audit interne.
 
 <!-- p. 53 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE COMPTE-RENDU DES VÉRIFICATIONS
 
@@ -999,7 +951,6 @@ LE COMPTE-RENDU DES VÉRIFICATIONS
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - les produits régaliens ;
 
@@ -1042,7 +993,6 @@ LE COMPTE-RENDU DES VÉRIFICATIONS
 - les contentieux fiscaux de série et les passifs non financiers résultant d’accords bien définis ;
 
 <!-- p. 55 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE COMPTE-RENDU DES VÉRIFICATIONS
 
@@ -1066,7 +1016,6 @@ LE COMPTE-RENDU DES VÉRIFICATIONS
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \206. La mise en œuvre de ces vérifications a nécessité de recourir à la réception et au traitement de données comptables et de pièces justificatives produites dans l’ensemble des services de l’État. Il a également été nécessaire d’exploiter, lorsqu’ils étaient disponibles, les dossiers justificatifs établis par la DGFiP et se rapportant à certains postes des états financiers.
 
@@ -1085,7 +1034,6 @@ LE COMPTE-RENDU DES VÉRIFICATIONS
 \210. La Cour a porté une attention particulière aux évolutions du référentiel comptable de l’État et, pour celles d’entre elles applicables aux comptes de l’exercice clos le 31 décembre 2016, à leur correcte mise en oeuvre. Ont ainsi été concernées les normes n° 1 « Les états financiers », n° 14 « Changements de méthodes comptables, changements d’estimations comptables et corrections d’erreurs » et n° 16 « Information sectorielle »,
 
 <!-- p. 57 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE COMPTE-RENDU DES VÉRIFICATIONS
 
@@ -1097,10 +1045,8 @@ qui prévoient désormais la présentation des états financiers et des informat
 
 \212. L’incidence des 9 observations qui ont conduit à une modification satisfaisante des comptes est la suivante :
 
-##### Tableau n° 1 : incidence des corrections comptabilisées
-
 <!-- tableau id=p057-t326 pages=57 -->
-Tableau n° 1 :  incidence des corrections comptabilisées
+- **Titre** : Tableau n° 1 :  incidence des corrections comptabilisées
 
 | En Md€ | Ajustement à la hausse | Ajustement à la baisse | Net |
 | --- | --- | --- | --- |
@@ -1109,9 +1055,9 @@ Tableau n° 1 :  incidence des corrections comptabilisées
 | Engagements hors bilan | 0,2 | -2,1 | -1,9 |
 | Reclassements au compte de résultat | N/A | N/A | 0,0 |
 | Reclassements au bilan | N/A | N/A | 0,4 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 \213. Les anomalies détectées dans les comptes dont l’enjeu individuel ne dépassait pas 100 M€ et qui n’avaient pas d’incidence significative de manière cumulée n’ont pas fait l’objet d’observations d’audit, mais ont néanmoins été signalées à la DGFiP.
 
@@ -1121,7 +1067,6 @@ Source : Cour des comptes
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 \216. La Cour a également pris connaissance des informations données dans le rapport de présentation, dans le rapport sur le contrôle interne et dans la plaquette de communication financière, afin d’en vérifier la concordance avec celles qui figurent dans le compte général de l’État.
 
@@ -1134,21 +1079,17 @@ Source : Cour des comptes
 \220. Enfin, la Cour a examiné l’incidence sur les comptes de l’État de l’exercice 2016 des événements significatifs intervenus entre le 31 décembre 2016 et le 23 mai 2017, date d’approbation de l’acte de certification par la chambre du conseil.
 
 <!-- p. 59 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Annexes
 
 Annexe n° 1 : comptes de l’exercice 2016 (hors annexe) ..............................61 Annexe n° 2 : position de la Cour sur les comptes des exercices 2006 à 2016 .............................................................................................................66 Annexe n° 3 : table de correspondance avec le précédent acte de certification ...............................................................................................68
 
 <!-- p. 61 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### Annexe n° 1 : comptes de l’exercice 2016 (hors annexe)
 
-##### Le bilan au 31 décembre 2016 (en M€)
-
 <!-- tableau id=p061-t266 pages=61 -->
-Le bilan au 31 décembre 2016 (en M€)
+- **Titre** : Le bilan au 31 décembre 2016 (en M€)
 
 |  | 31/12/2016 › Brut | 31/12/2016 › Amortissements Dépréciations | 31/12/2016 › Net | 31/12/2015 Retraité Net | Variation |
 | --- | --- | --- | --- | --- | --- |
@@ -1203,12 +1144,9 @@ Le bilan au 31 décembre 2016 (en M€)
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-##### Le compte de résultat de 2016 (en M€)
 
 <!-- tableau id=p062-t194 pages=62 -->
-Le compte de résultat de 2016 (en M€)
+- **Titre** : Le compte de résultat de 2016 (en M€)
 
 |  | 2016 | 2015 retraité | Variation |
 | --- | --- | --- | --- |
@@ -1255,12 +1193,11 @@ Le compte de résultat de 2016 (en M€)
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
 <!-- tableau id=p063-t176 pages=63 -->
-63
+- **Titre** : 63
 
 |  | 2016 | 2015 retraité | Variation |
 | --- | --- | --- | --- |
@@ -1295,12 +1232,9 @@ ANNEXES
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-##### Le tableau des flux de trésorerie de 2016 (en M€)
 
 <!-- tableau id=p064-t194 pages=64 -->
-Le tableau des flux de trésorerie de 2016 (en M€)
+- **Titre** : Le tableau des flux de trésorerie de 2016 (en M€)
 
 |  | 2016 | 2015 retraité | Variation |
 | --- | --- | --- | --- |
@@ -1349,16 +1283,13 @@ Le tableau des flux de trésorerie de 2016 (en M€)
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
 65
 
-##### Les principaux engagements hors bilan au 31 décembre 2016 (en Md€)
-
 <!-- tableau id=p065-t207 pages=65 -->
-Les principaux engagements hors bilan au 31 décembre 2016 (en Md€)
+- **Titre** : Les principaux engagements hors bilan au 31 décembre 2016 (en Md€)
 
 | Engagements donnés | 2016 | 2015 retraité Variation | 2015 retraité Variation |
 | --- | --- | --- | --- |
@@ -1437,7 +1368,6 @@ Autres 1 1 -1
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### Annexe n° 2 : position de la Cour sur les comptes des exercices 2006 à 2016
 
@@ -1460,7 +1390,6 @@ Autres 1 1 -1
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -1486,12 +1415,9 @@ ANNEXES
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’Etat exercice 2016 – mai 2017 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
-
-### Annexe n° 3 : table de correspondance avec le précédent acte de certification
 
 <!-- tableau id=p068-t219 pages=68 -->
-Annexe n° 3 : table de correspondance avec le précédent acte de certification
+- **Titre** : Annexe n° 3 : table de correspondance avec le précédent acte de certification
 
 | Acte de certification des comptes de l'État de l'exercice 2016 | Acte de certification précédent › Réserve(s) | Acte de certification précédent › Paragraphe(s) |
 | --- | --- | --- |

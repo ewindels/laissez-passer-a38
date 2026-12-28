@@ -192,10 +192,8 @@ Le tableau ci-dessous présente le nombre et le taux de passoires énergétiques
 
 Ces évolutions sont à interpréter avec prudence : au-delà d’une amélioration réelle de la performance énergétique du parc (augmentation des logements neufs peu énergivores avec le renouvellement du parc, travaux de rénovation énergétique dans les logements anciens), d’éventuels effets de comportement tant des diagnostiqueurs que des propriétaires peuvent affecter l’estimation et ajouter à l’incertitude inhérente à tout travail de modélisation statistique.
 
-## Comparaison des taux de passoires énergétiques estimés au 1er janvier 2022 (données révisées) et au 1er janvier 2023 selon les caractéristiques du logement
-
 <!-- tableau id=p004-t386 pages=4 -->
-Comparaison des taux de passoires énergétiques estimés au 1er janvier 2022 (données révisées) et au 1er janvier 2023 selon les caractéristiques du logement
+- **Titre** : Comparaison des taux de passoires énergétiques estimés au 1er janvier 2022 (données révisées) et au 1er janvier 2023 selon les caractéristiques du logement
 
 |  | Parc au 1er janvier 2022 › Nombre de passoires (en milliers) | Parc au 1er janvier 2022 › Taux de passoires (en %) | Parc au 1er janvier 2023 › Nombre de passoires (en milliers) | Parc au 1er janvier 2023 › Taux de passoires (en %) |
 | --- | --- | --- | --- | --- |
@@ -213,9 +211,9 @@ Comparaison des taux de passoires énergétiques estimés au 1er janvier 2022 (d
 | dont maison | 2 492 | 18,7 | 2 358 | 17,4 |
 | Résidences secondaires | 1 174 | 32,0 | 1 087 | 29,5 |
 | Logements vacants | 798 | 26,5 | 731 | 24,1 |
-<!-- /tableau -->
 
-Note : statut d’occupation au 1er janvier 2021. Sources : Fidéli 2021 ; base des DPE octobre 2022-mars 2023 de l’Ademe. Calculs SDES
+- **Note** : statut d’occupation au 1er janvier 2021. Sources : Fidéli 2021 ; base des DPE octobre 2022-mars 2023 de l’Ademe. Calculs SDES
+<!-- /tableau -->
 
 Auteurs : Wissem BABA-MOUSSA et Ronan LE SAOUT (SDES)
 

@@ -244,7 +244,7 @@ Programme 152 : Gendarmerie nationale Programme 176 : Police nationale
 ### INDICATEUR 1.1 Évolution du nombre de crimes et délits en matière d'atteintes aux biens (AAB) constatés en zone police  [Programme 176]
 
 <!-- tableau id=p013-t448 pages=13 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -276,7 +276,7 @@ Afin d’orienter à la baisse les atteintes aux biens et les cambriolages, outr
 ### INDICATEUR 1.2 Evolution du nombre de crimes et délits en matière d'atteintes aux biens (AAB) constatés en zone gendarmerie [Programme 152]
 
 <!-- tableau id=p014-t183 pages=14 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -336,7 +336,7 @@ Afin d’orienter à la baisse les AAB et particulièrement les cambriolages, la
 ### INDICATEUR 1.3 Évolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) constatés en zone police [Programme 176]
 
 <!-- tableau id=p015-t270 pages=15 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -378,7 +378,7 @@ Le suivi du nombre de victimes de violences physiques non crapuleuses et sexuell
 ### INDICATEUR 1.4 Evolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) constatés en zone gendarmerie [Programme 152]
 
 <!-- tableau id=p016-t170 pages=16 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -426,7 +426,7 @@ La mesure de l’évolution du nombre de victimes de violences physiques non cra
 ### INDICATEUR 1.5 Taux d'engagement des effectifs sur le terrain [Programme 176]
 
 <!-- tableau id=p017-t245 pages=17 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -448,7 +448,7 @@ Afin de faire progresser le taux de présence en dehors des locaux, gage de qual
 ### INDICATEUR 1.6 Taux d'engagement des effectifs sur le terrain [Programme 152]
 
 <!-- tableau id=p017-t611 pages=17 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -506,7 +506,7 @@ Programme 107 : Administration pénitentiaire
 ### INDICATEUR 3.1 Pourcentage de détenus bénéficiant d'une formation générale ou professionnelle  [Programme 107]
 
 <!-- tableau id=p019-t647 pages=19 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -550,7 +550,7 @@ La convention nationale entre l’administration pénitentiaire et la direction 
 ### INDICATEUR 3.2 Pourcentage de personnes détenues travaillant à l'intérieur des établissements pénitentiaires [Programme 107]
 
 <!-- tableau id=p021-t183 pages=21 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -589,7 +589,7 @@ Programme 182 : Protection judiciaire de la jeunesse
 ### INDICATEUR 4.1 Part des jeunes âgés de moins de 17 ans à la clôture d’une mesure pénale qui n’ont ni récidivé, ni réitéré dans l’année qui a suivi  [Programme 182]
 
 <!-- tableau id=p022-t273 pages=22 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -642,7 +642,7 @@ Programme 101 : Accès au droit et à la justice
 ### INDICATEUR 5.1 Taux de fréquentation des bureaux d'aide aux victimes (BAV) par les victimes d'infractions pénales [Programme 101]
 
 <!-- tableau id=p023-t700 pages=23 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -691,7 +691,7 @@ Programme 141 : Enseignement scolaire public du second degré
 ### INDICATEUR 6.1 Proportion d'élèves maîtrisant, en fin de troisième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun  [Programme 141]
 
 <!-- tableau id=p025-t512 pages=25 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2019 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -734,7 +734,7 @@ Les résultats des évaluations de fin de 3e seront renseignés au RAP 2019, la 
 ### INDICATEUR 7.1 Écarts de taux d’encadrement à l'école primaire entre éducation prioritaire (EP) et hors EP et proportion d'enseignants avec 5 ans et plus d'ancienneté en EP  [Programme 140]
 
 <!-- tableau id=p027-t260 pages=27 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -780,7 +780,7 @@ Programme 141 : Enseignement scolaire public du second degré
 ### INDICATEUR 8.1 Écart de taux d’encadrement au collège entre éducation prioritaire (EP) et hors EP et proportion des enseignants de 5 ans d’ancienneté et plus en EP  [Programme 141]
 
 <!-- tableau id=p028-t660 pages=28 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -822,7 +822,7 @@ Programme 147 : Politique de la ville
 ### INDICATEUR 9.1 Évolution des chances de réussite scolaire des élèves scolarisés en collège REP+ dans un quartier prioritaire de la politique de la ville (QPV)  [Programme 147]
 
 <!-- tableau id=p030-t260 pages=30 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -869,7 +869,7 @@ Programme 230 : Vie de l'élève
 ### INDICATEUR 10.1 Taux d’absentéisme des élèves  [Programme 230]
 
 <!-- tableau id=p031-t345 pages=31 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -908,7 +908,7 @@ Lorsque le défaut d’assiduité de l’élève est persistant, différentes ac
 ### INDICATEUR 10.2 Proportion d’actes de violence grave signalés [Programme 230]
 
 <!-- tableau id=p032-t344 pages=32 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -962,7 +962,7 @@ Programme 230 : Vie de l'élève
 ### INDICATEUR 11.1 Proportion d’élèves des écoles en éducation prioritaire ayant bénéficié d’une visite médicale dans leur 6ème année  [Programme 230]
 
 <!-- tableau id=p034-t500 pages=34 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1006,7 +1006,7 @@ Programme 129 : Coordination du travail gouvernemental
 ### INDICATEUR 12.1 Niveau de mobilisation des partenaires locaux dans la lutte contre les drogues  [Programme 129]
 
 <!-- tableau id=p035-t570 pages=35 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1045,7 +1045,7 @@ Dans ce contexte, la MILDECA estime la progression de cet indicateur à 3 points
 ### INDICATEUR 12.2 Niveau de connaissance des citoyens sur le danger des drogues [Programme 129]
 
 <!-- tableau id=p036-t514 pages=36 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1092,7 +1092,7 @@ Programme 304 : Inclusion sociale et protection des personnes
 ### INDICATEUR 13.1 Taux d’appels traités par le Service national téléphonique de l'enfance en danger (SNATED) [Programme 304]
 
 <!-- tableau id=p037-t678 pages=37 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1181,10 +1181,8 @@ Le sous-indicateur (taux d’appels traités par un écoutant du SNATED pour 100
 
 ### PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
-### CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR (216)
-
 <!-- tableau id=p041-t278 pages=41 -->
-CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR (216)
+- **Titre** : CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR (216)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1246,10 +1244,8 @@ En PLF 2019, le programme 216 ne dispose plus d’opérateur intervenant dans le
 <!-- p. 43 -->
 <!-- entete-page: PLF 2019 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES DPT 43 -->
 
-### VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE (232)
-
 <!-- tableau id=p043-t204 pages=43 -->
-VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE (232)
+- **Titre** : VIE POLITIQUE, CULTUELLE ET ASSOCIATIVE (232)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1312,10 +1308,8 @@ Le bureau central des cultes de la direction des libertés publiques et des affa
 <!-- p. 45 -->
 <!-- entete-page: PLF 2019 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES DPT 45 -->
 
-### ADMINISTRATION TERRITORIALE (307)
-
 <!-- tableau id=p045-t151 pages=45 -->
-ADMINISTRATION TERRITORIALE (307)
+- **Titre** : ADMINISTRATION TERRITORIALE (307)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1328,10 +1322,8 @@ Le programme 307 permet au ministère de l’intérieur d’assurer ses missions
 
 Il exerce ses missions à travers le réseau des préfectures (département, région, zone), des sous-préfectures, des hauts commissariats et des représentations de l’État outre-mer, auquel il revient de mettre en œuvre les politiques publiques de l’État et d’assurer la coordination de ses services déconcentrés sur l’ensemble du territoire sous l’autorité du préfet.
 
-### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
-
 <!-- tableau id=p045-t405 pages=45 -->
-CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
+- **Titre** : CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
 | Numéro et intitulé du programme ou de l’action | Exécution Autorisations d’engagement | 2017 Crédits de paiement | LFI Autorisations d’engagement | 2018 Crédits de paiement | PLF Autorisations d’engagement | 2019 Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1367,10 +1359,8 @@ La contribution financière du programme 307 repose sur la prise en compte d'une
 
 L'ensemble des dépenses de hors titre 2 afférentes à ces agents sont intégrées dans l'évaluation financière (sur la base d'un coût moyen de fonctionnement et de structure par agent et de l'intégration des frais de représentation propres à chaque profil des fonctions du corps préfectoral, au prorata du temps respectif qu'ils consacrent à la politique de prévention de la délinquance).
 
-### POLITIQUE DE LA VILLE (147)
-
 <!-- tableau id=p046-t603 pages=46 -->
-POLITIQUE DE LA VILLE (147)
+- **Titre** : POLITIQUE DE LA VILLE (147)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1413,10 +1403,8 @@ Ils reposent également sur trois axes transversaux :
 
 - et la jeunesse.
 
-### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
-
 <!-- tableau id=p047-t553 pages=47 -->
-CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
+- **Titre** : CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
 | Numéro et intitulé du programme ou de l’action | Exécution 2017 Autorisations Crédits d’engagement de paiement | Exécution 2017 Autorisations Crédits d’engagement de paiement | LFI 2018 Autorisations Crédits d’engagement de paiement | LFI 2018 Autorisations Crédits d’engagement de paiement | PLF 2019 Autorisations Crédits d’engagement de paiement | PLF 2019 Autorisations Crédits d’engagement de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1580,10 +1568,8 @@ Afin de renforcer localement les capacités de prise en charge des personnes en 
 
 - Convention avec la Fédération nationale des écoles des parents et des éducateurs, 23 novembre 2016.
 
-### COORDINATION DU TRAVAIL GOUVERNEMENTAL (129)
-
 <!-- tableau id=p053-t368 pages=53 -->
-COORDINATION DU TRAVAIL GOUVERNEMENTAL (129)
+- **Titre** : COORDINATION DU TRAVAIL GOUVERNEMENTAL (129)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1652,10 +1638,8 @@ NON CONCERNE
 
 Chaque année, ce sont plus de 1 500 actions qui sont financées par le réseau territorial de la MILDECA. Parmi les principaux partenaires nationaux intéressant la politique conduite par le SG-CIPDR, on retiendra bien évidemment le Ministère de l’Intérieur, le Ministère de la Justice (DAP et PJJ), le Ministère de la Jeunesse, de la Cohésion des Territoires (CGET), et celui de l’Education Nationale. Au niveau territorial, les chefs de projets MILDECA travaillent de concert avec l’ensemble des services déconcentrés des départements ministériels précités, et s’appuient pour conduire la politique de la MILDECA sur des associations spécialisées (éducateurs, médiateurs, insertion professionnelle) ainsi que sur les structures médico-sociales mobilisés sur ces questions (CSAPA et CAARUD) et intervenant en mission locale, milieu pénitentiaire, protection de la jeunesse, milieu festif etc…
 
-### ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ (141)
-
 <!-- tableau id=p055-t514 pages=55 -->
-ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ (141)
+- **Titre** : ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ (141)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1678,10 +1662,8 @@ La politique de prévention de la radicalisation en milieu scolaire s’intègre
 
 Le rôle de l’École dans la prévention de la radicalisation est réaffirmé. Il s’appuie sur la volonté de promouvoir l’éduca - tion à la citoyenneté et les valeurs communes de liberté, de tolérance et de non-discrimination.
 
-### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
-
 <!-- tableau id=p056-t311 pages=56 -->
-CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
+- **Titre** : CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
 | Numéro et intitulé du programme ou de l’action | Exécution 2017 Autorisations d’engagement | Crédits de paiement | LFI 2018 Autorisations d’engagement | Crédits de paiement | PLF 2019 Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1830,10 +1812,8 @@ Le bilan prévention de la radicalisation 2017-2018 réalisé auprès des réfé
 
 Par ailleurs, en appui aux établissements, un référent laïcité a été nommé dans chaque académie pour former et aider les équipes pédagogiques et éducatives confrontées, sur le terrain, à des contestations ou des questionnements autour de la laïcité. En matière de laïcité, le ministre a souhaité renforcer le dispositif avec la création, cette année, d’un conseil des sages composé d'experts issus de tous les horizons pour préciser la position de l'institution scolaire en matière de laïcité et de fait religieux. Ce conseil des sages est chargé de répondre aux sollicitations de l'équipe nationale « laïcité et fait religieux », elle-même déclinée en cellules académiques laïcité pour prévenir et réagir en cas d'incident (modalités de signalement, dispositif de lutte contre les atteintes à la laïcité, vade-mecum de la laïcité à l’école…).
 
-### VIE DE L'ÉLÈVE (230)
-
 <!-- tableau id=p061-t440 pages=61 -->
-VIE DE L'ÉLÈVE (230)
+- **Titre** : VIE DE L'ÉLÈVE (230)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1846,10 +1826,8 @@ VIE DE L'ÉLÈVE (230)
 
 Le rôle de l’école ne se limite pas aux actions mises en œuvre au titre des enseignements. Tout en s’appuyant sur ces derniers, sa mission s’élargit à l’éducation aux comportements et au savoir être. En effet, au-delà de l’acquisition de connaissance, d’attitudes et de compétences, l’école s’efforce de proposer des modes de fonctionnement assurant la réussite de chacun et favorisant son intégration au sein de la société.
 
-### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
-
 <!-- tableau id=p061-t676 pages=61 -->
-CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
+- **Titre** : CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
 | Numéro et intitulé du programme ou de l’action | Exécution 2017 Autorisations d’engagement | Crédits de paiement | LFI 2018 Autorisations d’engagement | Crédits de paiement | PLF 2019 Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1924,10 +1902,8 @@ République est primordial. Il est ainsi essentiel de favoriser la participation
 
 (Conseils de la vie lycéenne (CVL) et collégienne (CVC)) au sein des établissements. Il revient aux chefs d'établissement de promouvoir les pratiques participatives et d'encourager les initiatives des élèves (création de média, transformation du foyer socio-éducatif…), condition nécessaire à l'exercice de la responsabilité et à l'acquisition de l'autonomie.
 
-### ACCÈS AU DROIT ET À LA JUSTICE (101)
-
 <!-- tableau id=p064-t311 pages=64 -->
-ACCÈS AU DROIT ET À LA JUSTICE (101)
+- **Titre** : ACCÈS AU DROIT ET À LA JUSTICE (101)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1938,10 +1914,8 @@ ACCÈS AU DROIT ET À LA JUSTICE (101)
 
 La politique publique en matière d’accès au droit et à la justice doit permettre à toute personne qui le souhaite d’avoir connaissance de ses droits et de les faire valoir quels que soient sa situation sociale et son domicile. Elle concerne tous les domaines de la vie quotidienne (travail, logement, consommation, famille, etc.) que la demande porte sur une information ou un diagnostic juridique, une aide aux démarches ou encore une action en justice ou un contentieux. Cette politique publique associe l’État, les professionnels du droit, le milieu associatif, les collectivités territoriales. Elle est orientée prioritairement vers les personnes pour lesquelles l’accès au droit et à la justice est le moins aisé (personnes habitant dans des quartiers sensibles ou en milieu rural loin d’un tribunal, couples confrontés à une séparation conflictuelle, victimes, personnes âgées, détenus, etc.).
 
-### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
-
 <!-- tableau id=p064-t576 pages=64 -->
-CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
+- **Titre** : CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
 | Numéro et intitulé du programme ou de l’action | Exécution 2017 Autorisations d’engagement | Crédits de paiement | LFI 2018 Autorisations d’engagement | Crédits de paiement | PLF 2019 Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1988,10 +1962,8 @@ La part du programme 101 contribuant à la prévention de la délinquance est es
 
 - action 03 « aide aux victimes » : 15 % des subventions versées aux associations locales d'aide aux victimes ainsi que la totalité des dépenses d’équipement en téléphones et de fonctionnement de plateforme d’appel du dispositif TGD.
 
-### ADMINISTRATION PÉNITENTIAIRE (107)
-
 <!-- tableau id=p066-t414 pages=66 -->
-ADMINISTRATION PÉNITENTIAIRE (107)
+- **Titre** : ADMINISTRATION PÉNITENTIAIRE (107)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2011,10 +1983,8 @@ La DAP est l'une des cinq directions du ministère de la justice. Son budget ann
 <!-- p. 67 -->
 <!-- entete-page: PLF 2019 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES DPT 67 -->
 
-### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
-
 <!-- tableau id=p067-t149 pages=67 -->
-CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
+- **Titre** : CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
 | Numéro et intitulé du programme ou de l’action | Exécution 2017 Autorisations d’engagement | Crédits de paiement | LFI 2018 Autorisations d’engagement | Crédits de paiement | PLF 2019 Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2129,7 +2099,7 @@ Les juridictions font partie intégrante de la conduite des politiques de préve
 <!-- entete-page: 70 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p070-t140 pages=70 -->
-CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
+- **Titre** : CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
 | Numéro et intitulé du programme ou de l’action | Exécution 2017 Autorisations d’engagement | Crédits de paiement | LFI 2018 Autorisations d’engagement | Crédits de paiement | PLF 2019 Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2193,10 +2163,8 @@ Deux de ses axes sont plus particulièrement concernés : l’amplification et l
 
 Les crédits de ce programme n’apparaissent pas dans l’annexe financière dans la mesure où il n’est pas possible d’établir précisément la proportion de ceux qui concourent spécifiquement à la mise en œuvre de la politique de prévention de la délinquance.
 
-### PROTECTION JUDICIAIRE DE LA JEUNESSE (182)
-
 <!-- tableau id=p072-t418 pages=72 -->
-PROTECTION JUDICIAIRE DE LA JEUNESSE (182)
+- **Titre** : PROTECTION JUDICIAIRE DE LA JEUNESSE (182)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2229,10 +2197,8 @@ La DPJJ pilote la politique publique transversale « justice des mineurs » et d
 
 La DPJJ se donne pour ambition de garantir la continuité du parcours éducatif de chaque jeune pris en charge 9 d’une part en renforçant l’individualisation de son projet au regard de l’identification de ses besoins et d’autre part en veillant à l’adaptabilité des organisations mises en places par les structures éducatives. Elle positionne le service intervenant dans l’environnement du mineur (service de milieu ouvert (MO)) comme garant de la cohérence de l’intervention éducative ainsi que de l’efficacité du travail de coordination des différents intervenants qui œuvrent au bénéfice des jeunes confiés. Elle affirme, en outre, l’importance d’une gouvernance rénovée. A ce titre, elle confirme la place et le rôle des directions interrégionales (DIR) et des directions territoriales (DT) dans le pilotage et la mise en œuvre des politiques transversales dans les champs judiciaire, social ou éducatif 10.
 
-### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
-
 <!-- tableau id=p073-t336 pages=73 -->
-CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
+- **Titre** : CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
 | Numéro et intitulé du programme ou de l’action | Exécution 2017 Autorisations d’engagement | Crédits de paiement | LFI 2018 Autorisations d’engagement | Crédits de paiement | PLF 2019 Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2377,10 +2343,8 @@ Concernant la formation professionnelle des jeunes pris en charge, les interlocu
 
 Par ailleurs, la DPJJ a été impliquée dans le déploiement de l’expérimentation garantie jeunes, mise en œuvre par les missions locales et coordonnée par la direction générale de l’emploi et de la formation professionnelle. Dans le droit fil de l’inscription de la garantie jeunes dans le code du travail par la loi du 8 août 2016 et sa généralisation, il y a un enjeu important à ce que les services de la DPJJ continuent à s’investir massivement dans ce dispositif.
 
-### FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE (150)
-
 <!-- tableau id=p078-t240 pages=78 -->
-FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE (150)
+- **Titre** : FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE (150)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2390,10 +2354,8 @@ FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE (150)
 
 Le programme 150 rassemble l’intégralité des moyens (crédits et emplois) consacrés par l’État aux missions de formation et de recherche dévolues aux établissements d’enseignement supérieur.
 
-### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
-
 <!-- tableau id=p078-t400 pages=78 -->
-CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
+- **Titre** : CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
 | Numéro et intitulé du programme ou de l’action | Exécution 2017 Autorisations Crédits d’engagement de paiement | Exécution 2017 Autorisations Crédits d’engagement de paiement | LFI 2018 Autorisations Crédits d’engagement de paiement | LFI 2018 Autorisations Crédits d’engagement de paiement | PLF 2019 Autorisations Crédits d’engagement de paiement | PLF 2019 Autorisations Crédits d’engagement de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2428,10 +2390,8 @@ Il s’articule autour d’aides allouées directement aux étudiants : bourses 
 
 Il permet également de financer  des aides indirectes : logement et restauration, compétences assurées par le réseau des œuvres universitaires (Centre national des œuvres universitaires et scolaires (CNOUS) et Centres régionaux des œuvres universitaires et scolaires (CROUS)).
 
-### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
-
 <!-- tableau id=p080-t311 pages=80 -->
-CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
+- **Titre** : CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
 | Numéro et intitulé du programme ou de l’action | Exécution 2017 Autorisations Crédits d’engagement de paiement | Exécution 2017 Autorisations Crédits d’engagement de paiement | LFI 2018 Autorisations Crédits d’engagement de paiement | LFI 2018 Autorisations Crédits d’engagement de paiement | PLF 2019 Autorisations Crédits d’engagement de paiement | PLF 2019 Autorisations Crédits d’engagement de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2460,10 +2420,8 @@ Le réseau des œuvres universitaires (CNOUS et CROUS) intervient tant sur le ch
 <!-- p. 81 -->
 <!-- entete-page: PLF 2019 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES DPT 81 -->
 
-### GENDARMERIE NATIONALE (152)
-
 <!-- tableau id=p081-t204 pages=81 -->
-GENDARMERIE NATIONALE (152)
+- **Titre** : GENDARMERIE NATIONALE (152)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2473,10 +2431,8 @@ GENDARMERIE NATIONALE (152)
 
 L’action principale de la gendarmerie nationale a pour objet d’assurer la paix et la sécurité publiques sur près de 95 % du territoire national. La prévention de la délinquance est une mission naturelle et essentielle des unités territoriales. Dès lors, afin d'empêcher la commission d’infractions, la gendarmerie élabore et met en œuvre diverses mesures actives et dissuasives, dont l’objectif est de limiter le passage à l’acte et de réduire les vulnérabilités présentées par des victimes potentielles. Son action contribue donc naturellement à l’objectif de réduction de l’insécurité et trois de ses indicateurs de performance (indicateurs 1.1, 1.2 et 2.5 du PAP de la mission sécurités) sont sollicités dans le cadre de la politique transversale.
 
-### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
-
 <!-- tableau id=p081-t424 pages=81 -->
-CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
+- **Titre** : CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
 | Numéro et intitulé du programme ou de l’action | Exécution 2017 Autorisations d’engagement | Crédits de paiement | LFI 2018 Autorisations d’engagement | Crédits de paiement | PLF 2019 Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2538,10 +2494,8 @@ Les Forces de Sécurité de l’État (FSE) seront également concernées dans l
 
 Elles pourront également participer aux contrôles administratifs effectués dans le milieu sportif (mesure 25). S'agissant de la sensibilisation des entreprise, des fédérations de professionnels et des réseaux consulaires, la gendarmerie participe, en lien avec le CIPD-R et les services de l’État, à la création d'une mallette pédagogique spécifique en vue d'uniformiser l'offre de formation sur le repérage des situation à risques, les modalités de signalements aux pouvoirs publics et les conditions de leur prise en charge dans le fonctionnement de l'entreprise (mesure 27).
 
-### POLICE NATIONALE (176)
-
 <!-- tableau id=p083-t563 pages=83 -->
-POLICE NATIONALE (176)
+- **Titre** : POLICE NATIONALE (176)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2561,10 +2515,8 @@ La contribution à la prévention de la délinquance et de la radicalisation a m
 
 Parmi ces emplois, 1 500 ETPT environ sont consacrés à la prévention des menaces liées à la radicalisation au sein des services de la direction générale de la police nationale et de la préfecture de police de Paris.
 
-### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
-
 <!-- tableau id=p084-t175 pages=84 -->
-CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
+- **Titre** : CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
 | Numéro et intitulé du programme ou de l’action | Exécution 2017 Autorisations d’engagement | Crédits de paiement | LFI 2018 Autorisations d’engagement | Crédits de paiement | PLF 2019 Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2724,10 +2676,8 @@ La vidéoprotection constitue un outil majeur de prévention, de dissuasion et d
 
 Ce dispositif constitue une aide opérationnelle non négligeable lors des troubles à l’ordre public, des violences urbaines ou pour le dimensionnement des équipages de terrain. Au 30 avril 2018, 819 communes s’étaient dotées de dispositifs de vidéoprotection en zone sécurité publique.
 
-### CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE (124)
-
 <!-- tableau id=p089-t416 pages=89 -->
-CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE (124)
+- **Titre** : CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE (124)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2739,10 +2689,8 @@ CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESS
 
 Le programme 124 porte l’ensemble des moyens de fonctionnement et de soutien aux politiques publiques des administrations du secteur des affaires sociales, de la santé, du sport, de la jeunesse et de la vie associative. A ce titre, le programme finance en 2017 l’ensemble des 10 225 emplois de l’administration centrale et des services déconcentrés des ministères sociaux, des directions régionales de la jeunesse, des sports et de la cohésion sociale (DRJSCS), ainsi que la masse salariale correspondante (y compris l’action sociale). Il porte également la subvention pour charge de service public (SCSP) versée aux Agences régionales de santé (ARS), dont les effectifs sont en 2017 d’environ 8 600 agents.
 
-### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
-
 <!-- tableau id=p089-t679 pages=89 -->
-CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
+- **Titre** : CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
 | Numéro et intitulé du programme ou de l’action | Exécution 2017 Autorisations d’engagement | Crédits de paiement | LFI 2018 Autorisations d’engagement | Crédits de paiement | PLF 2019 Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2756,10 +2704,8 @@ La contribution budgétaire, portée par l’action n°22 « Personnels transver
 <!-- p. 90 -->
 <!-- entete-page: 90 Prévention de la délinquance et de la radicalisation DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
-### ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES (137)
-
 <!-- tableau id=p090-t164 pages=90 -->
-ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES (137)
+- **Titre** : ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES (137)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2772,10 +2718,8 @@ La contribution budgétaire, portée par l’action n°22 « Personnels transver
 
 Le programme 137 « Égalité entre les femmes et les hommes » vise à impulser et coordonner les actions relatives à l’égalité entre les femmes et les hommes dans la vie professionnelle, économique, politique et sociale, à la promotion des droits et à la prévention et la lutte contre les violences sexistes et sexuelles. La politique de l’égalité entre les femmes et les hommes s’inscrit ainsi dans une démarche interministérielle et partenariale qui permet, sur l’ensemble des champs d’intervention du programme, de mobiliser des financements de l’ensemble des acteurs concernés (nationaux, territoriaux et communautaires).
 
-### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE DE PREVENTION DE LA DÉLINQUANCE
-
 <!-- tableau id=p090-t439 pages=90 -->
-CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE DE PREVENTION DE LA DÉLINQUANCE
+- **Titre** : CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE DE PREVENTION DE LA DÉLINQUANCE
 
 | Numéro et intitulé du programme ou de l’action | + | Exécution 2016 › Autorisations d’engagement | Exécution 2016 › Crédits de paiement | LFI 2017 › Autorisations d’engagement | LFI 2017 › Crédits de paiement | PLF 2018 › Autorisations d’engagement | PLF 2018 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2842,10 +2786,8 @@ Les déclinaisons locales du programme sont réalisées par les directrices rég
 
 Ce pilotage permet de renforcer les partenariats engagés avec tous les acteurs nationaux, territoriaux et communautaires et de favoriser la convergence des actions, et ce, en lien avec les associations œuvrant dans ce champ.
 
-### INCLUSION SOCIALE ET PROTECTION DES PERSONNES (304)
-
 <!-- tableau id=p092-t570 pages=92 -->
-INCLUSION SOCIALE ET PROTECTION DES PERSONNES (304)
+- **Titre** : INCLUSION SOCIALE ET PROTECTION DES PERSONNES (304)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2862,10 +2804,8 @@ Dans un contexte de fragilisation des liens familiaux et d’accroissement de la
 
 Pour ces jeunes, fragilisés, les dispositifs « classiques » pour la formation, l’apprentissage à la vie en société et dans la sphère professionnelle, la santé, l’accès au logement… ne peuvent pas être intégrés selon le droit commun même renforcé sans un étayage particulier et des relais forts avec leur famille, leurs accompagnants et les services qui les prennent en charge.
 
-### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
-
 <!-- tableau id=p093-t212 pages=93 -->
-CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
+- **Titre** : CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2913,10 +2853,8 @@ Le programme « Jeunesse et vie associative » regroupe une partie des crédits 
 <!-- p. 95 -->
 <!-- entete-page: PLF 2019 Prévention de la délinquance et de la radicalisation PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES DPT 95 -->
 
-### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
-
 <!-- tableau id=p095-t136 pages=95 -->
-CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
+- **Titre** : CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
 | Numéro et intitulé du programme ou de l’action | Exécution 2017 Autorisations d’engagement | Crédits de paiement | LFI 2018 Autorisations d’engagement | Crédits de paiement | PLF 2019 Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2991,10 +2929,8 @@ SERVICES ET OPÉRATEURS PARTICIPANT A LA MISE EN ŒUVRE DE LA POLITIQUE PUBLIQUE
 
 - Services déconcentrés : DR(D) DJSCS, DJSCS, DDCS(PP)
 
-### SPORT (219)
-
 <!-- tableau id=p096-t683 pages=96 -->
-SPORT (219)
+- **Titre** : SPORT (219)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |

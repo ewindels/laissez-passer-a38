@@ -114,10 +114,8 @@ En loi de finances initiale, pour l’ensemble de la mission, les autorisations 
 
 En 2015, le rattachement à la mission du Centre national du cinéma et de l’image animée (CNC) et de la Cinémathèque française n’ont pas eu d’incidence budgétaire sur la mission, le financement du CNC étant assuré par une taxe affectée et celui de la Cinémathèque française par le CNC.
 
-###### Tableau n° 1 : Évolution entre la LFI 2017 et la LFI 2018 (M€)
-
 <!-- tableau id=p009-t403 pages=9 -->
-Tableau n° 1 :  Évolution entre la LFI 2017 et la LFI 2018 (M€)
+- **Titre** : Tableau n° 1 :  Évolution entre la LFI 2017 et la LFI 2018 (M€)
 
 | CP en € | LFI 2017 | Mesures de périmètre et de transfert | Tendanciel | Mesures nouvelles | LFI 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -127,9 +125,9 @@ Tableau n° 1 :  Évolution entre la LFI 2017 et la LFI 2018 (M€)
 | dt prog. 180 | 292,6 | 0,0 | -1,8 | -6,8 | 284,0 |
 | dt prog. 334 | 276,7 | -11,8 | 0,0 | 5,7 | 270,7 |
 | Total mission hors CAS | 569,3 | -11,8 | -1,8 | -1,1 | 554,6 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 Pour le programme 180, la diminution de crédits (8,6 M€) est notamment la conséquence de la baisse prévue des aides au guichet, de la forte diminution des aides au portage et d’une baisse initiale des crédits de l’AFP de 1 M€. Pour le programme 334, au contraire, la diminution de crédits résulte des transferts opérés vers la mission culture.
 
@@ -238,10 +236,8 @@ Enfin, certaines dépenses d’intervention sont contraintes par des facteurs ex
 
 En 2018, 98,4 % des crédits de paiement disponibles ont été consommés (98 % en 2017) et 98,7 % des crédits inscrits en LFI (96,3 % en 2017). 8,8 M€ n’ont pas été consommés en 2018 contre 10,8 M€ en 2017 et 19,8 M€ en 2016.
 
-###### Tableau n° 1 : Programmation et exécution des crédits en 2018
-
 <!-- tableau id=p015-t316 pages=15 -->
-Tableau n° 1 :  Programmation et exécution des crédits en 2018
+- **Titre** : Tableau n° 1 :  Programmation et exécution des crédits en 2018
 
 | En € |  | Programme 180 › AE | Programme 180 | Programme 180 › CP |  | Programme 334 › AE | Programme 334 | Programme 334 › CP |  | Total mission MLIC › AE | Total mission MLIC | Total mission MLIC › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -312,10 +308,8 @@ Outre les annulations de crédits, un certain nombre de mouvements de gestion on
 
 ###### En comparaison de la loi de programmation des finances publiques (550 M€ pour la mission Médias), l’exécution 2018 fait apparaître que la norme de dépense a été globalement tenue.
 
-###### Tableau n° 2 : Respect de la norme de dépense
-
 <!-- tableau id=p017-t437 pages=17 -->
-Tableau n° 2 :  Respect de la norme de dépense
+- **Titre** : Tableau n° 2 :  Respect de la norme de dépense
 
 | En CP (M€) | P180 | P334 | MLIC |
 | --- | --- | --- | --- |
@@ -327,9 +321,9 @@ Tableau n° 2 :  Respect de la norme de dépense
 | Contribution de la mission au CAS pensions (e) | 0,00 | 0,00 | 0,00 |
 | Exécution 2018 hors fonds de concours et pensions (II = c‐d‐e) | 279,60 | 267,50 | 547,10 |
 | Ecart Exécution‐LPFP (III=I‐ II) | 4,35 | 3,16 | 7,52 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
@@ -412,10 +406,8 @@ L’avenant n°11, approuvé par le CA de l’OPPIC en novembre 2018, n’a pas 
 
 ###### S’agissant plus spécialement du programme 334, l’échéancier actualisé de l’opération est donc le suivant :
 
-###### Tableau n° 3 : Échéancier de l’opération Richelieu
-
 <!-- tableau id=p022-t445 pages=22 -->
-Tableau n° 3 : Échéancier de l’opération Richelieu
+- **Titre** : Tableau n° 3 : Échéancier de l’opération Richelieu
 
 | En M€ | AE | CP |
 | --- | --- | --- |
@@ -423,9 +415,9 @@ Tableau n° 3 : Échéancier de l’opération Richelieu
 | 2019 | 7,7 | 21 |
 | Après 2019 | 0 | 23,2 |
 | Total | 164,1 | 164,1 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 Par ailleurs, plusieurs éléments importants et non budgétés restent aujourd’hui en dehors du mandat : la restauration des façades de la phase 2 (4,8 M€), celle de la cour d’honneur (2,05 M€) et son repavage (0,82 M€). Enfin, un audit sur le clos-couvert réalisé fin 2018 a précisé le besoin de réaliser des travaux de restauration sur les toitures et couvertures de la phase 1 et 2 à hauteur de 8M€.
 
@@ -444,10 +436,8 @@ Les opérateurs relevant de la mission sont de deux types, ceux qui sont financ�
 
 ###### L’ensemble de ces opérateurs est rattaché au programme 334.
 
-###### Tableau n° 4 : Évolution des crédits budgétaires dévolus à la BNF et à la BPI (en M€)
-
 <!-- tableau id=p023-t470 pages=23 -->
-Tableau n° 4 : Évolution des crédits budgétaires dévolus à la BNF et à la BPI (en M€)
+- **Titre** : Tableau n° 4 : Évolution des crédits budgétaires dévolus à la BNF et à la BPI (en M€)
 
 |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2017/2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -628,10 +618,8 @@ Comme les années précédentes, la Cour appelle à plus de vigilance sur la hau
 <!-- p. 33 -->
 <!-- entete-page: MISSION MEDIAS, LIVRE ET INDUSTRIES CULTURELLES 33 -->
 
-###### Tableau n° 6 : Recettes fiscales du CNC (M€)
-
 <!-- tableau id=p033-t210 pages=33 -->
-Tableau n° 6 : Recettes fiscales du CNC (M€)
+- **Titre** : Tableau n° 6 : Recettes fiscales du CNC (M€)
 
 |  | 2015 | 2016 | 2017 | 2018* |
 | --- | --- | --- | --- | --- |
@@ -642,9 +630,9 @@ Tableau n° 6 : Recettes fiscales du CNC (M€)
 | Taxes sur les ventes | 19,4 | 17,66 | 16,21 | 25,7 |
 | Recettes diverses | 0,68 | 0 | 0,02 | 3 |
 | Total produit des taxes | 664,66 | 678,71 | 675,02 | 674,8 |
-<!-- /tableau -->
 
-Source : CNC ; *les données 2018 sont antérieures à la clôture des comptes, qui sera soumise à l’approbation du conseil d’administration du CNC.
+- **Source** : CNC ; *les données 2018 sont antérieures à la clôture des comptes, qui sera soumise à l’approbation du conseil d’administration du CNC.
+<!-- /tableau -->
 
 ###### Pour la dernière année, le Centre national du livre est attributaire de deux taxes affectées (supprimées à compter de 2019) d’un montant total en 2018 de 27,9 M€ alors que la prévision s’élevait à 29,2 M€.
 
@@ -695,10 +683,8 @@ Recommandation 4 : Supprimer les dépenses fiscales prévues par les articles 19
 
 ###### COUR DES COMPTES
 
-#### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
-
 <!-- tableau id=p038-t202 pages=38 -->
-Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
+- **Titre** : Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
 
 | N° 2017 | Recommandation formulée au sein de la note d’exécution budgétaire 2017 | Réponse de l’administration |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -711,7 +697,7 @@ Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution 
 ###### MISSION MEDIAS, LIVRE ET INDUSTRIES CULTURELLES
 
 <!-- tableau id=p039-t176 pages=39 -->
-39
+- **Titre** : 39
 
 |  |  | document budgétaire, en raison des natures diverses qui les caractérisent, s’agissant notamment des acteurs de leur gestion (État ou collectivités territoriales). D’autre part, les formats des documents budgétaires sont décidés par la direction du budget (ministère de l’économie et des finances). La direction générale des médias et des industries culturelles (DGMIC), responsable du programme 180 au ministère de la culture, ne peut s’inscrire que dans un format qui lui est donné. Des discussions ont cependant été engagées avec la direction du budget pour prévoir une information supplémentaire dans les rapports annuels de performance, éventuellement sous forme d’annexe. A défaut, un document ad hoc pourrait être établi. Sa forme et les modalités de sa publication feront l’objet de discussions avec la direction du budget. Ainsi, la DGMIC souhaiterait connaître l’avis de la Cour sur le document budgétaire le plus approprié pour récapituler dans la mesure du possible les transferts réalisés au bénéfice du secteur de la presse. |  |
 | --- | --- | --- | --- |

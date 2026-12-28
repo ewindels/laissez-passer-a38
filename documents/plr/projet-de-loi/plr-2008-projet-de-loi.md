@@ -135,10 +135,9 @@ réglementaires ; . l’analyse détaillée des opérations exécutées.
 
 ### 1. Caractéristiques générales du budget de 2008
 
-#### A Prévisions et résultats
-
-<!-- tableau id=p009-t320 pages=9 unite="(En millions €)" -->
-A   Prévisions et résultats
+<!-- tableau id=p009-t320 pages=9 -->
+- **Titre** : A   Prévisions et résultats
+- **Unité** : (En millions €)
 
 |  | Loi de finances initiale (I) | Loi de finances rectificative n° 2008- 1061 du 16-10-2008 (II) | Loi de finances rectificative n° 2008- 1443 du 30-12-2008 (III) | Total des prévisions IV = (I+II+III) | Exécution Projet de loi de règlement (V) | Ecart exécution - prévisions (V -IV) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -212,10 +211,9 @@ Les opérations des comptes de commerce sont principalement constituées par cel
 <!-- p. 11 -->
 <!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2008 EXPOSE GENERAL DES MOTIFS 11 -->
 
-### RECETTES DU BUDGET GÉNÉRAL DE LA PREVISION A L’EXECUTION
-
-<!-- tableau id=p011-t193 pages=11 unite="(En millions €)" -->
-RECETTES DU BUDGET GÉNÉRAL DE LA PREVISION A L’EXECUTION
+<!-- tableau id=p011-t193 pages=11 -->
+- **Titre** : RECETTES DU BUDGET GÉNÉRAL DE LA PREVISION A L’EXECUTION
+- **Unité** : (En millions €)
 
 | Désignation des recettes | Désignation des recettes › A. Recettes fiscales | Loi de finances initiale | Loi de finances initiale › (I) | Loi de finances rectificative n° 2008-1061 du 16-10-2008 | Loi de finances rectificative n° 2008-1061 du 16-10-2008 › (II) | Total | Total › (I +II) (III ) | Loi de finances rectificative n° 2008-1443 du 30-12-2008 | Loi de finances rectificative n° 2008-1443 du 30-12-2008 › (IV) | Total des prévisions au 31-12-2008 | Total des prévisions au 31-12-2008 › (III +IV) (V ) | Projet de loi de règlement | Projet de loi de règlement › (VI) | Écart PLR-loi de finances initiale rectifiée | Écart PLR-loi de finances initiale rectifiée › (VI -V) (VII) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -247,10 +245,9 @@ RECETTES DU BUDGET GÉNÉRAL DE LA PREVISION A L’EXECUTION
 <!-- p. 12 -->
 <!-- entete-page: 12 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2008 EXPOSE GENERAL DES MOTIFS -->
 
-### COMPTES SPÉCIAUX DE LA PREVISION A L’EXECUTION
-
-<!-- tableau id=p012-t194 pages=12 unite="(En millions €)" -->
-COMPTES SPÉCIAUX DE LA PREVISION A L’EXECUTION
+<!-- tableau id=p012-t194 pages=12 -->
+- **Titre** : COMPTES SPÉCIAUX DE LA PREVISION A L’EXECUTION
+- **Unité** : (En millions €)
 
 | Catégorie de comptes spéciaux › Comptes d'affectation spéciale (1) Comptes de concours financiers (2) Comptes de commerce Comptes d'opérations monétaires -hors FMI | Loi de finances initiale (I) › D › 54 458 93 965 | Loi de finances initiale (I) › R › 54 450 93 248 | Loi de finances initiale (I) › S › -8 -717 199 59 | Lois de finances rectificatives (II) › D › -15 -1 607 | Lois de finances rectificatives (II) › R › -15 -111 | Lois de finances rectificatives (II) › S › 0 1 496 -112 | Total des prévisions (III) › D › 54 443 92 358 | Total des prévisions (III) › R › 54 435 93 137 | Total des prévisions (III) › S › -8 779 87 59 | Projet de loi de règlement (IV) › D › 50 880 90 793 | Projet de loi de règlement (IV) › R › 51 553 90 670 | Projet de loi de règlement (IV) › S › 673 -123 182 -14 | Écart Projet de loi de règlement - Loi de finances rectifiée (III - IV) › D › -3 563 -1 565 | Écart Projet de loi de règlement - Loi de finances rectifiée (III - IV) › R › -2 882 -2 467 | Écart Projet de loi de règlement - Loi de finances rectifiée (III - IV) › S › 681 -902 95 -73 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -289,10 +286,9 @@ L’exécution des lois de finances pour 2008 peut être appréciée par compara
 
 (2) Hors remboursements et dégrèvements d’impôts et y compris fonds de concours
 
-### LA COUVERTURE DES DÉPENSES PAR LES RECETTES (1)
-
-<!-- tableau id=p013-t381 pages=13 unite="(En milliards €)" -->
-LA COUVERTURE DES DÉPENSES PAR LES RECETTES (1)
+<!-- tableau id=p013-t381 pages=13 -->
+- **Titre** : LA COUVERTURE DES DÉPENSES PAR LES RECETTES (1)
+- **Unité** : (En milliards €)
 
 |  | 2004 | 2005 | 2006 | 2007 | 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -305,10 +301,9 @@ LA COUVERTURE DES DÉPENSES PAR LES RECETTES (1)
 
 (2) Hors remboursements et dégrèvements d’impôts et y compris fonds de concours
 
-## L’ÉVOLUTION DU SOLDE DES LOIS DE RÈGLEMENT (HORS FMI)
-
-<!-- tableau id=p013-t521 pages=13 unite="(En milliards €)" -->
-L’ÉVOLUTION DU SOLDE DES LOIS DE RÈGLEMENT (HORS FMI)
+<!-- tableau id=p013-t521 pages=13 -->
+- **Titre** : L’ÉVOLUTION DU SOLDE DES LOIS DE RÈGLEMENT (HORS FMI)
+- **Unité** : (En milliards €)
 
 |  | 2004 | 2005 | 2006 | 2007 | 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -317,18 +312,16 @@ L’ÉVOLUTION DU SOLDE DES LOIS DE RÈGLEMENT (HORS FMI)
 
 (1) Hors produits de cession de titres EDF.
 
-### L’ÉVOLUTION DU DÉFICIT DES ADMINISTRATIONS PUBLIQUES
-
 <!-- tableau id=p013-t620 pages=13 -->
-L’ÉVOLUTION DU DÉFICIT DES ADMINISTRATIONS PUBLIQUES
+- **Titre** : L’ÉVOLUTION DU DÉFICIT DES ADMINISTRATIONS PUBLIQUES
 
 | Déficit des administrations publiques Déficit public en pourcentage du PIB total |  | 2005 | 2006 | 2007 | 2008 |
 | --- | --- | --- | --- | --- | --- |
 |  | 2004 |  |  |  |  |
 |  | 59,6 3,6 | 50,4 2,9 | 41,1 2,3 | 51,3 2,7 | 65,9 3,4 |
-<!-- /tableau -->
 
-Source : Insee, Comptes Nationaux, Chiffres notifiés à l'Union européenne
+- **Source** : Insee, Comptes Nationaux, Chiffres notifiés à l'Union européenne
+<!-- /tableau -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2008 EXPOSE GENERAL DES MOTIFS -->
@@ -345,8 +338,9 @@ Les prévisions initiales de 2008 ont été modifiées par deux lois de finances
 
 Cette loi de finances rectificative comprend deux volets, l’un destiné à apporter des garanties au secteur financier, l’autre visant à actualiser l’équilibre prévisionnel du budget 2008.
 
-<!-- tableau id=p014-t382 pages=14 unite="(En millions €)" -->
-Par rapport à la loi de finances initiale, les recettes nettes sont inférieures de 5 038 millions €  et se décomposent ainsi :
+<!-- tableau id=p014-t382 pages=14 -->
+- **Titre** : Par rapport à la loi de finances initiale, les recettes nettes sont inférieures de 5 038 millions €  et se décomposent ainsi :
+- **Unité** : (En millions €)
 
 |  |  |
 | --- | --- |
@@ -373,8 +367,9 @@ Par ailleurs, les recettes du compte de concours financiers « Avances au fonds 
 
 Cette loi de finances rectificative reprend à la fois les ajustements de recettes résultant de la révision des évaluations pour 2008 associées au projet de loi de finances pour 2009 et des mesures prises postérieurement au dépôt du projet de loi de finances rectificative pour le financement de l’économie.
 
-<!-- tableau id=p015-t237 pages=15 unite="(En millions €)" -->
-Les évaluations de recettes sont révisées à la baisse :
+<!-- tableau id=p015-t237 pages=15 -->
+- **Titre** : Les évaluations de recettes sont révisées à la baisse :
+- **Unité** : (En millions €)
 
 |  |  |
 | --- | --- |
@@ -391,7 +386,7 @@ Les évaluations de recettes sont révisées à la baisse :
 <!-- /tableau -->
 
 <!-- tableau id=p015-t455 pages=15 -->
-S’agissant des comptes spéciaux, les évaluations de recettes sont révisées comme suit :
+- **Titre** : S’agissant des comptes spéciaux, les évaluations de recettes sont révisées comme suit :
 
 | Comptes d’affectation spéciale | (En millions €) |
 | --- | --- |
@@ -408,7 +403,7 @@ S’agissant des comptes spéciaux, les évaluations de recettes sont révisées
 #### 2.1 La loi de finances rectificative pour le financement de l’économie n° 2008-1061 du 16 octobre 2008 2.1.1 Les ouvertures de crédits
 
 <!-- tableau id=p016-t230 pages=16 -->
-Les ouvertures de crédits supplémentaires portent sur un total de 12 595 millions € en autorisations d’engagement et en crédits de paiement. Elles se répartissent comme suit :
+- **Titre** : Les ouvertures de crédits supplémentaires portent sur un total de 12 595 millions € en autorisations d’engagement et en crédits de paiement. Elles se répartissent comme suit :
 
 | Budget Général | (En millions €) |
 | --- | --- |
@@ -433,7 +428,7 @@ Ces ouvertures sont entièrement compensées par des annulations de crédits imp
 #### 2.2 La loi de finances rectificative n° 2008-1443 d u 30 décembre 2008 2.2.1 Les ouvertures de crédits
 
 <!-- tableau id=p016-t573 pages=16 -->
-Les ouvertures de crédits supplémentaires portent sur un total de 2 920,6 millions € en autorisations d’engagement et 2 885,1 millions € en crédits de paiement. Elles se répartissent comme suit :
+- **Titre** : Les ouvertures de crédits supplémentaires portent sur un total de 2 920,6 millions € en autorisations d’engagement et 2 885,1 millions € en crédits de paiement. Elles se répartissent comme suit :
 
 | Budget Général | (En millions €) |
 | --- | --- |
@@ -480,7 +475,9 @@ Ces ouvertures sont entièrement compensées par des annulations de crédits imp
 
 Outre les annulations de crédits liées aux décrets d’avance, les annulations de crédits associées à la loi de finances rectificative du 30 décembre 2008 portent sur un montant total de 4 606,5 millions € en AE et de 2 197,2 millions € sur le périmètre du budget général et des comptes spéciaux et se répartissent comme suit :
 
-<!-- tableau id=p017-t502 pages=17 unite="(En millions €)" -->
+<!-- tableau id=p017-t502 pages=17 -->
+- **Unité** : (En millions €)
+
 | Budget Général |  |
 | --- | --- |
 | Budget Général (3 422,5 millions € en AE) | 1 013,2 |
@@ -503,7 +500,9 @@ Le tableau ci-après retrace la situation de la prévision budgétaire après le
 <!-- p. 18 -->
 <!-- entete-page: 18 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2008 EXPOSE GENERAL DES MOTIFS -->
 
-<!-- tableau id=p018-t129 pages=18 unite="(En millions €)" -->
+<!-- tableau id=p018-t129 pages=18 -->
+- **Unité** : (En millions €)
+
 |  | Loi de finances initiale | Loi de finances rectificative n° 2008-1061 du 16 octobre 2008 › Décrets d'avances et d'annulations | Loi de finances rectificative n° 2008-1061 du 16 octobre 2008 › Annulations | Loi de finances rectificative n° 2008-1061 du 16 octobre 2008 › Ouvertures | Loi de finances rectificative n° 2008-1061 du 16 octobre 2008 › Total net |
 | --- | --- | --- | --- | --- | --- |
 | BUDGET GÉNÉRAL |  |  |  |  |  |
@@ -550,7 +549,9 @@ Le tableau ci-après retrace la situation de la prévision budgétaire après le
 <!-- p. 19 -->
 <!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2008 EXPOSE GENERAL DES MOTIFS 19 -->
 
-<!-- tableau id=p019-t129 pages=19 unite="(En millions €)" -->
+<!-- tableau id=p019-t129 pages=19 -->
+- **Unité** : (En millions €)
+
 | Loi de finances rectificative n° 2008-1443 du 30 décembre 2008 › Décrets d'avances et d'annulations | Loi de finances rectificative n° 2008-1443 du 30 décembre 2008 › Annulations › -1 013 -1 013 0 | Loi de finances rectificative n° 2008-1443 du 30 décembre 2008 › Ouvertures › 1 834 750 1 084 0 | Loi de finances rectificative n° 2008-1443 du 30 décembre 2008 › Total net › 821 750 71 0 | Total des prévisions pour 2008 › 366 428 91 073 275 355 3 438 |
 | --- | --- | --- | --- | --- |
 |  | -1 013 | 1 084 | 71 | 278 793 |
@@ -593,10 +594,8 @@ Viennent, en revanche, diminuer le volume des crédits au titre de l’exercice 
 <!-- p. 22 -->
 <!-- entete-page: 22 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2008 EXPOSE GENERAL DES MOTIFS -->
 
-## FONDS DE CONCOURS, PAR
-
 <!-- tableau id=p022-t151 pages=22 -->
-FONDS DE CONCOURS, PAR
+- **Titre** : FONDS DE CONCOURS, PAR
 
 | Désignation | Prévisions Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -640,10 +639,8 @@ FONDS DE CONCOURS, PAR
 <!-- p. 23 -->
 <!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2008 EXPOSE GENERAL DES MOTIFS 23 -->
 
-## MISSION, POUR L’ANNEE 2008 (en euros)
-
 <!-- tableau id=p023-t151 pages=23 -->
-MISSION, POUR L’ANNEE 2008 (en euros)
+- **Titre** : MISSION, POUR L’ANNEE 2008 (en euros)
 
 | Exécution › Autorisations d'engagement | Exécution › Crédits de paiement | Différences › Autorisations d'engagement | Différences › Crédits de paiement | Variations en % › Autorisations d'engagement | Variations en % › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
@@ -683,10 +680,8 @@ MISSION, POUR L’ANNEE 2008 (en euros)
 <!-- p. 24 -->
 <!-- entete-page: 24 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2008 EXPOSE GENERAL DES MOTIFS -->
 
-## FONDS DE CONCOURS, PAR
-
 <!-- tableau id=p024-t162 pages=24 -->
-FONDS DE CONCOURS, PAR
+- **Titre** : FONDS DE CONCOURS, PAR
 
 | Désignation | Prévisions Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -702,10 +697,8 @@ FONDS DE CONCOURS, PAR
 <!-- p. 25 -->
 <!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2008 EXPOSE GENERAL DES MOTIFS 25 -->
 
-## MISSION, POUR L’ANNEE 2008 (en euros)
-
 <!-- tableau id=p025-t162 pages=25 -->
-MISSION, POUR L’ANNEE 2008 (en euros)
+- **Titre** : MISSION, POUR L’ANNEE 2008 (en euros)
 
 | Exécution › Autorisations d'engagement | Exécution › Crédits de paiement | Différences › Autorisations d'engagement | Différences › Crédits de paiement | Variations en % › Autorisations d'engagement | Variations en % › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
@@ -721,10 +714,8 @@ MISSION, POUR L’ANNEE 2008 (en euros)
 <!-- p. 26 -->
 <!-- entete-page: 26 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2008 EXPOSE GENERAL DES MOTIFS -->
 
-## REPORTS DE CRÉDITS, PAR MISSION,
-
 <!-- tableau id=p026-t174 pages=26 -->
-REPORTS DE CRÉDITS, PAR MISSION,
+- **Titre** : REPORTS DE CRÉDITS, PAR MISSION,
 
 | Désignation | Désignation › A. Budget général | Autorisations d'engagement | Reports 2007 à 2008 (Ouvertures sur 2008) › Autorisations d'engagement | Reports 2007 à 2008 (Ouvertures sur 2008) › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -768,10 +759,8 @@ REPORTS DE CRÉDITS, PAR MISSION,
 <!-- p. 27 -->
 <!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2008 EXPOSE GENERAL DES MOTIFS 27 -->
 
-## DE 2007 A 2008 ET DE 2008 A 2009 (en euros)
-
 <!-- tableau id=p027-t174 pages=27 -->
-DE 2007 A 2008 ET DE 2008 A 2009 (en euros)
+- **Titre** : DE 2007 A 2008 ET DE 2008 A 2009 (en euros)
 
 | Reports 2008 à 2009 (Annulations sur 2008) › Autorisations d'engagement | Reports 2008 à 2009 (Annulations sur 2008) › Crédits de paiement | Différences › Autorisations d'engagement | Différences › Crédits de paiement | Variations en % › Autorisations d'engagement | Variations en % › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
@@ -815,10 +804,8 @@ DE 2007 A 2008 ET DE 2008 A 2009 (en euros)
 <!-- p. 28 -->
 <!-- entete-page: 28 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2008 EXPOSE GENERAL DES MOTIFS -->
 
-## REPORTS DE CRÉDITS, PAR MISSION,
-
 <!-- tableau id=p028-t174 pages=28 -->
-REPORTS DE CRÉDITS, PAR MISSION,
+- **Titre** : REPORTS DE CRÉDITS, PAR MISSION,
 
 | Désignation | Désignation › B. Budgets annexes | Reports 2007 à 2008 › Autorisations d'engagement | Reports 2007 à 2008 › (Ouvertures sur 2008) › Autorisations d'engagement | Reports 2007 à 2008 › (Ouvertures sur 2008) › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -844,10 +831,8 @@ REPORTS DE CRÉDITS, PAR MISSION,
 <!-- p. 29 -->
 <!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2008 EXPOSE GENERAL DES MOTIFS 29 -->
 
-## DE 2007 A 2008 ET DE 2008 A 2009 (en euros)
-
 <!-- tableau id=p029-t173 pages=29 -->
-DE 2007 A 2008 ET DE 2008 A 2009 (en euros)
+- **Titre** : DE 2007 A 2008 ET DE 2008 A 2009 (en euros)
 
 | Reports 2008 à 2009 (Annulations sur 2008) › Autorisations d'engagement | Reports 2008 à 2009 (Annulations sur 2008) › Crédits de paiement | Différences › Autorisations d'engagement | Différences › Crédits de paiement | Variations en % › Autorisations d'engagement | Variations en % › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
@@ -869,10 +854,8 @@ DE 2007 A 2008 ET DE 2008 A 2009 (en euros)
 <!-- p. 30 -->
 <!-- entete-page: 30 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2008 EXPOSE GENERAL DES MOTIFS -->
 
-## MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE
-
 <!-- tableau id=p030-t182 pages=30 -->
-MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE
+- **Titre** : MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE
 
 | Désignation | Prévisions des lois de finances initiale et rectificative (a) | Reports de la gestion précédente | Virements › Ouvertures | Virements › Annulations | Transferts › Ouvertures | Transferts › Annulations |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -927,8 +910,9 @@ MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE
 
 #### C Modifications de crédits demandées dans le projet de loi de règlement
 
-<!-- tableau id=p032-t187 pages=32 unite="(En euros)" -->
-Le projet de loi de règlement comporte diverses mesures d’ouvertures et d’annulations de crédits se répartissant comme suit :
+<!-- tableau id=p032-t187 pages=32 -->
+- **Titre** : Le projet de loi de règlement comporte diverses mesures d’ouvertures et d’annulations de crédits se répartissant comme suit :
+- **Unité** : (En euros)
 
 | Désignation des missions | Ouvertures de crédits complémentaires › Autorisations d'engagement | Ouvertures de crédits complémentaires › Crédits de paiement | Annulations de crédits non consommés › Autorisations d'engagement | Annulations de crédits non consommés › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1276,10 +1260,8 @@ En 2008, le budget de l’État compte deux budgets annexes : « Contrôle et ex
 <!-- p. 44 -->
 <!-- entete-page: 44 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2008 EXPOSE GENERAL DES MOTIFS -->
 
-### 5 LES EFFECTIFS
-
 <!-- tableau id=p044-t138 pages=44 -->
-5 LES EFFECTIFS
+- **Titre** : 5 LES EFFECTIFS
 
 | Ministères | Consommation des emplois en 2007 | Plafond d'autorisation d'emplois LFI 2008 | Transferts en gestion 2008 | Consommation des emplois en 2008 | Écarts aux plafonds d'emplois |
 | --- | --- | --- | --- | --- | --- |
@@ -1344,7 +1326,9 @@ Le Compte Général de l’Etat et le Rapport de présentation annexés au proje
 
 ## IV. SYNTHESE GENERALE
 
-<!-- tableau id=p046-t196 pages=46-47 unite="(En millions €)" -->
+<!-- tableau id=p046-t196 pages=46-47 -->
+- **Unité** : (En millions €)
+
 | Grandes rubriques budgétaires | Prévisions budgétaires › Loi de finances initiale (1) | Prévisions budgétaires › Lois de finances initiale et rectificatives (2) | Modifications réglementaires (3) | Situation avant l'intervention du projet de loi de règlement | Projet de loi de règlement › Recettes et dépenses | Projet de loi de règlement › Ajustements de crédits |
 | --- | --- | --- | --- | --- | --- | --- |
 | Ressources |  |  |  |  |  |  |
@@ -1439,7 +1423,7 @@ I – Le résultat budgétaire de l’État en 2008 est arrêté à la somme de 
 2
 
 <!-- tableau id=p053-t240 pages=53 -->
-mentionnées dans le tableau ci-après :
+- **Titre** : mentionnées dans le tableau ci-après :
 
 |  | Budget général › Recettes | Dépenses | Recettes | Soldes |
 | --- | --- | --- | --- | --- |
@@ -1513,7 +1497,7 @@ Le montant définitif des ressources et des charges de trésorerie ayant concour
 |  | Autres ressources de trésorerie |  | 2,4 |
 | TOTAL DES RESSOURCES DE FINANCEMENT |  | 164,0* |  |
 
-* Le total des ressources de financement (164 milliards €)  n’est  pas égal à la somme des lignes du tableau, présentées  à la centaine de million près,  du fait d’effets d’arrondis.
+- **Note** : * Le total des ressources de financement (164 milliards €) n’est pas égal à la somme des lignes du tableau, présentées à la centaine de million près, du fait d’effets d’arrondis.
 <!-- /tableau -->
 
 Exposé des motifs : Conformément au II de l’article 37 de la loi organique n° 2001-692 du 1 er août 2001 relative aux lois de finances, la loi de règlement arrête le montant définitif des ressources et des charges de trésorerie ayant concouru à la réalisation de l’équilibre financier de l’année correspondante présenté dans un tableau de financement. Tel est l’objet du présent article. Le tableau de financement évalue le besoin de financement de l’État et les ressources mobilisées pour y répondre. Il retrace donc les flux de trésorerie ayant concouru à l'équilibre financier de l'État et non son équilibre comptable tel qu'il ressort de la comptabilité générale et budgétaire de l'État. Le besoin de financement s’établit in fine à 164 milliards € en 2008, avec un impact en trésorerie du solde de la gestion 2008 évalué dans le tableau de financement à 56,4 milliards €. (Pour mémoire, les différences de périmètres entre les référentiels comptables et les données mobilisées pour construire le tableau de financement empêche la comparaison directe entre l’impact en trésorerie du solde de la gestion issu du tableau de flux de trésorerie et issu du tableau de financement. Un exercice de rapprochement, mobilisant des données extra-comptables, permet de réconcilier les deux approches.)
@@ -1541,7 +1525,7 @@ I. – Le compte de résultat de l’exercice 2008 est approuvé tel que présen
 1
 
 <!-- tableau id=p057-t259 pages=57 -->
-Charges nettes
+- **Titre** : Charges nettes
 
 | En millions € | + | 2008 |
 | --- | --- | --- |
@@ -1581,7 +1565,7 @@ Charges nettes
 <!-- entete-page: 58 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2008 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p058-t157 pages=58 -->
-Produits régaliens nets
+- **Titre** : Produits régaliens nets
 
 | En millions € | 2008 |
 | --- | --- |
@@ -1602,7 +1586,7 @@ Produits régaliens nets
 <!-- /tableau -->
 
 <!-- tableau id=p058-t466 pages=58 -->
-Solde des opérations de l’exercice
+- **Titre** : Solde des opérations de l’exercice
 
 | En millions € | 2008 |
 | --- | --- |
@@ -1711,7 +1695,7 @@ I. Le montant des autorisations d’engagement engagées sur le budget général
 1
 
 <!-- tableau id=p061-t271 pages=61-65 -->
-2
+- **Titre** : 2
 
 | Désignation des missions et des programmes | + | Autorisations d'engagement engagées (en euros) | Autorisations d'engagement engagées (en euros) |  | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires › (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées › (en euros) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1896,7 +1880,7 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 3
 
 <!-- tableau id=p066-t180 pages=66-67 -->
-4
+- **Titre** : 4
 
 | Désignation des missions et des programmes | + | Dépenses (en euros) | Dépenses (en euros) | Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés › (en euros) |
 | --- | --- | --- | --- | --- | --- | --- |

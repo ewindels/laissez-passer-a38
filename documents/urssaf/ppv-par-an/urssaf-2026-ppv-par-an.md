@@ -21,10 +21,8 @@ reutilisation:
 errata: []
 ---
 
-# Sheet1
-
 <!-- tableau id=p001-t001 feuille=Sheet1 plage=A1:J4 -->
-Sheet1
+- **Titre** : Sheet1
 
 | champ | annee | nombre_etablissement_prime_ppv | total_etablissements_actifs | part_etablissements_avec_primes | nombre_individus_prime_ppv | montant_prime_ppv | montant_ppv_moyen_par_indiv | montant_di_total_ppv | taux_de_couverture_des_di |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

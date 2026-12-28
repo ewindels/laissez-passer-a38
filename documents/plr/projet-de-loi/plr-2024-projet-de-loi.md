@@ -101,13 +101,11 @@ Ministre chargée des comptes publics
 
 <!-- p. 6 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 5 -->
 
 ## EXPOSÉ GÉNÉRAL DES MOTIFS
 
 <!-- p. 7 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 6 -->
 
 Un résultat s’inscrivant dans une trajectoire de redressement des comptes publics et s’appuyant sur un pilotage renforcé de la dépense
 
@@ -131,7 +129,6 @@ Un dispositif innovant de datavisualisation des comptes de l’État est déploy
 
 <!-- p. 8 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 7 -->
 
 ### Une exécution des dépenses de l’État maîtrisée en 2024 grâce à des mesures de pilotage volontaristes engagées dès le début de la gestion 2024
 
@@ -143,7 +140,6 @@ Une action de maîtrise de la dépense de l’État a ainsi été engagée dès 
 
 <!-- p. 9 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 8 -->
 
 #### Chiffres clés (en Md€)
 
@@ -159,7 +155,6 @@ Solde en comptabilité nationale
 
 <!-- p. 10 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 9 -->
 
 # 1. En 2024, le déficit public s’établit à 5,8 % et le ratio de dette à 113,0 % du PIB
 
@@ -185,7 +180,6 @@ L’incertitude liée au contexte national a également pesé sur la confiance d
 
 <!-- p. 11 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 10 -->
 
 ### 1.2. La croissance est néanmoins restée solide
 
@@ -209,7 +203,6 @@ L’inflation a nettement reflué pour atteindre + 2,0 % en moyenne annuelle en 
 
 <!-- p. 12 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 11 -->
 
 de la LPFP). En effet, bien que la croissance du PIB en volume ait bien résisté en 2024 (+ 1,1 %), elle évolue à un rythme inférieur à celui de la croissance potentielle de la LPFP (+ 1,35 %).
 
@@ -237,7 +230,6 @@ Ces moindres ajustements par rapport à la LPFP seraient partiellement compensé
 
 <!-- p. 13 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 12 -->
 
 <!-- tableau id=p013-t074 pages=13 -->
 | 2023 2024 Solde des administrations publiques (Md€) | 2023 2024 Solde des administrations publiques (Md€) | 2023 2024 Solde des administrations publiques (Md€) |
@@ -255,9 +247,9 @@ Ces moindres ajustements par rapport à la LPFP seraient partiellement compensé
 | dont Organismes divers d'administration centrale | -0,1 | -0,1 |
 | › Administrations publiques locales | -0,3 | -0,6 |
 | › Administrations de sécurité sociale | 0,4 | 0,0 |
-<!-- /tableau -->
 
-Source : INSEE. 27 mars 2025. Données au sens de la comptabilité nationale
+- **Source** : INSEE. 27 mars 2025. Données au sens de la comptabilité nationale
+<!-- /tableau -->
 
 La dette des administrations publiques au sens du Traité de Maastricht s’est établie à 113,0 % du PIB fin 2024, en augmentation par rapport à 2023 où elle s’établissait à 109,8 % du PIB.
 
@@ -281,14 +273,13 @@ Les mesures de redressement significatives engagées dès 2025 sont la première
 
 <!-- p. 14 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 13 -->
 
 Ces objectifs pluriannuels fixés par le Gouvernement permettent de respecter les nouvelles règles budgétaires européennes issues de la réforme d’avril 2024. En effet, elles permettent de redresser les comptes publics et ainsi d’assurer notre crédibilité auprès de nos partenaires européens et des investisseurs, en ménageant une marge de manœuvre pour investir dans les défis structurels comme la transition écologique, la révolution numérique ou la défense. Ces règles européennes se matérialisent par une trajectoire de dépense primaire nette, indicateur autour duquel la gouvernance est centrée, entre 2025 et 2029. La trajectoire de dépense primaire nette applicable à la France a été arrêtée par le Conseil européen le 21 janvier 2025 (cf. tableau ci-dessous). Une marge de flexibilité est autorisée permettant un dépassement de 0,3 point de PIB sur un an et de 0,6 point de PIB en cumul sur la période. L’année 2024 est prise en compte dans le calcul du cumul 2024-2029. Ainsi que l’illustre le tableau ci-dessous, la France est en-deçà de l’objectif de dépense primaire nette pour 2024 et quasi en ligne pour 2025. La trajectoire présentée dans le rapport d’avancement annuel permet de respecter le critère de dépense primaire nette jusqu’en 2029.
 
 ###### Tableau : Comparaison entre la dépense primaire nette fixée par le Conseil
 
 <!-- tableau id=p014-t302 pages=14 -->
-et celle exécutée ou prévue pour 2024 et 2025
+- **Titre** : et celle exécutée ou prévue pour 2024 et 2025
 
 | 2024 2025 | 2024 2025 | 2024 2025 |
 | --- | --- | --- |
@@ -301,14 +292,12 @@ et celle exécutée ou prévue pour 2024 et 2025
 | › Ecart cumulé en point de DPN |  | -0,4 |
 | › Ecart cumulé en point de PIB* |  | -0,2 |
 
-* métrique du compte de contrôle (l’écart en point de PIB correspond environ à la moitié de l’écart en point de DPN)
+- **Note** : * métrique du compte de contrôle (l’écart en point de PIB correspond environ à la moitié de l’écart en point de DPN)
+- **Note** : l’année 2024 n’est prise en compte que dans le cumul jusqu’à 2029 et donc ne fait pas l’objet formellement d’une recommandation annuelle.
 <!-- /tableau -->
-
-Note : l’année 2024 n’est prise en compte que dans le cumul jusqu’à 2029 et donc ne fait pas l’objet formellement d’une recommandation annuelle.
 
 <!-- p. 15 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 14 -->
 
 # 2. Une exécution du déficit conforme aux dernières prévisions
 
@@ -322,7 +311,6 @@ Par rapport à la prévision de la loi de finances de fin de gestion, le solde b
 
 <!-- p. 16 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 15 -->
 
 ### 2.2. Une amélioration du résultat patrimonial essentiellement portée par la hausse des produits régaliens nets et la baisse des charges d’intervention nettes
 
@@ -330,10 +318,8 @@ Par rapport à la prévision de la loi de finances de fin de gestion, le solde b
 
 Le résultat patrimonial de l'exercice 2024 s’améliore de 1,8 Md€ par rapport à l’exercice 2023 pour s’établir à - 123,7 Md€. Cette évolution s’explique essentiellement par une augmentation des produits régaliens nets (+ 7,7 Md€), qui atteignent 323,4 Md€, et par une diminution significative des charges d’intervention nettes (- 23,3 Md€). Ces deux améliorations sont partiellement compensées par une augmentation des charges de fonctionnement nettes (+ 19,1 Md€) et des charges financières nettes (+ 10,2 Md€).
 
-#### Compte de résultat 2024
-
 <!-- tableau id=p016-t358 pages=16 -->
-Compte de résultat 2024
+- **Titre** : Compte de résultat 2024
 
 | CHARGES (en M€) | CHARGES (en M€) › 2024 | CHARGES (en M€) › 2023 retraité | CHARGES (en M€) › Variations 2024/2023 | PRODUITS (en M€) | PRODUITS (en M€) › 2024 | PRODUITS (en M€) › 2023 retraité | PRODUITS (en M€) › Variations 2024/2023 | Charges nettes (en M€) › 2024 | Charges nettes (en M€) › 2023 retraité | Charges nettes (en M€) › Variations 2024/2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -354,7 +340,6 @@ Les charges financières nettes s’établissent à 39,2 Md€. L’augmentation
 
 <!-- p. 17 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 16 -->
 
 Les produits régaliens nets s’élèvent à 323,4 Md€ et augmentent de 7,7 Md€. Cette évolution s’explique notamment par :
 
@@ -370,10 +355,8 @@ Cette augmentation des produits régaliens nets est légèrement atténuée par 
 
 ##### 2.2.2. Un bilan marqué par une forte hausse des dettes financières au passif, marginalement atténuée par une augmentation de l’actif
 
-#### BILAN 2024
-
 <!-- tableau id=p017-t424 pages=17 -->
-BILAN 2024
+- **Titre** : BILAN 2024
 
 | ACTIF (en M€) | 2024 | 2023 retraité | Variations 2024/2023 |
 | --- | --- | --- | --- |
@@ -400,7 +383,6 @@ Les charges constatées d’avance progressent de 13,1 Md€ principalement sous
 
 <!-- p. 18 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 17 -->
 
 La trésorerie active s’établit à 38 Md€ et augmente de 3,1 Md€ en 2024 en raison d’une forte hausse des créances résultant des opérations à court terme de l’État (+ 16,4 Md€). Cette augmentation est partiellement compensée par une baisse des fonds bancaires et fonds en caisse (- 12,6 Md€) qui traduisent la position du compte courant du Trésor à la Banque de France.
 
@@ -420,7 +402,6 @@ La comptabilité budgétaire se fonde sur le principe d’annualité et vise à 
 
 <!-- p. 19 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 18 -->
 
 Les éléments particulièrement significatifs sont les suivants :
 
@@ -436,7 +417,6 @@ Le graphique ci-dessous illustre le poids de la dette dans le passif de l’Éta
 
 <!-- p. 20 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 19 -->
 
 4 000
 
@@ -489,7 +469,6 @@ Au 31 décembre 2024, les principaux engagements hors bilan sont :
 
 <!-- p. 21 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 20 -->
 
 Ces engagements figurent également dans le compte général de l’État. Le détail des engagements hors bilan de l’État et leur évolution figurent dans les notes 22 à 26 du compte général de l’État, annexé à la présente loi.
 
@@ -517,7 +496,6 @@ Solde d'exécution des lois de finances Résultat patrimonial de l’État Défi
 
 <!-- p. 22 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 21 -->
 
 2.3. Un déficit de comptabilité nationale légèrement moins prononcé que le déficit budgétaire En 2024, le solde d’exécution budgétaire s’établit à - 156,3 Md€ (hors FMI et hors budgets annexes). Le déficit de l’État en comptabilité nationale est légèrement moins prononcé, à - 152,3 Md€, soit une différence de 4,0 Md€, après 21,4 Md€ en 2023. Le tableau ci-dessous retrace l’évolution des écarts entre comptabilité budgétaire et comptabilité nationale de 2021 à 2024 :
 
@@ -532,7 +510,7 @@ Solde d'exécution des lois de finances Résultat patrimonial de l’État Défi
 | Solde des budgets annexes | -0,8 | 0,0 | 0,4 | 0,1 |
 | Déficit de l’État en comptabilité nationale | -144,1 | -148,1 | -151,9 | -152,3 |
 
-* Hors budgets annexes Les opérations budgétaires enregistrées en opérations financières
+- **Note** : * Hors budgets annexes Les opérations budgétaires enregistrées en opérations financières
 <!-- /tableau -->
 
 L’écart entre les deux soldes recouvre tout d’abord les opérations budgétaires enregistrées en opérations financières : il s’agit de dépenses ou de recettes budgétaires qui constituent des opérations financières en comptabilité nationale et sont par conséquent sans effet sur le niveau de dépenses ou de recettes non financières, et donc sur le déficit en comptabilité nationale.
@@ -549,7 +527,6 @@ Les dépenses et recettes de comptabilité nationale s’écartent des flux budg
 
 <!-- p. 23 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 22 -->
 
 - Par ailleurs, des corrections significatives sont induites par les mesures liées à l’énergie :
 
@@ -571,14 +548,11 @@ Les comptabilités budgétaire et nationale diffèrent également dans l’enreg
 
 <!-- p. 24 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 23 -->
 
 # 3. Un rendement des recettes en ligne avec la dernière prévision
 
-### 3.1. Les recettes fiscales nettes s’établissent à 325,7 Md€
-
 <!-- tableau id=p024-t177 pages=24 -->
-3.1. Les recettes fiscales nettes s’établissent à 325,7 Md€
+- **Titre** : 3.1. Les recettes fiscales nettes s’établissent à 325,7 Md€
 
 | (en Md€) | 2023 › Exécution définitive | LFI | 2024 › LFG | Exécution définitive | Écarts à l'exécution 2024 › Exécution › 2023 | Écarts à l'exécution 2024 › LFI 2024 | Écarts à l'exécution 2024 › LFG 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -605,7 +579,6 @@ Par rapport à la prévision de la loi de finances de fin de gestion, elles prog
 
 <!-- p. 25 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 24 -->
 
 <!-- tableau id=p025-t071 pages=25 -->
 | Exécution (en Md€) | Montant 2023 | Évolution spontanée | Mesures nouvelles | Mesures de périmètre et de transfert | Montant 2024 |
@@ -618,10 +591,8 @@ Par rapport à la prévision de la loi de finances de fin de gestion, elles prog
 | › 5. Autres recettes fiscales nettes | 65,5 | -0,1% | 4,6 | -2,4 | 67,5 |
 <!-- /tableau -->
 
-### 3.2. Le niveau des recettes non fiscales s’établit à 23,2 Md€
-
 <!-- tableau id=p025-t553 pages=25 -->
-3.2. Le niveau des recettes non fiscales s’établit à 23,2 Md€
+- **Titre** : 3.2. Le niveau des recettes non fiscales s’établit à 23,2 Md€
 
 | (en Md€) | 2023 › Exécution définitive | LFI | 2024 › LFG | Exécution définitive | Écarts à Exécution 2023 | l'exécution 2024 › LFI 2024 | l'exécution 2024 › LFG 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -636,7 +607,6 @@ Par rapport à la prévision de la loi de finances de fin de gestion, elles prog
 
 <!-- p. 26 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 25 -->
 
 Les recettes non fiscales s’établissent à 23,2 Md€.
 
@@ -646,12 +616,9 @@ Par rapport à la prévision de la loi de finances de fin de gestion, les recett
 
 <!-- p. 27 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 26 -->
-
-### 3.3. Le solde des comptes spéciaux s’établit à - 2,3 Md€
 
 <!-- tableau id=p027-t109 pages=27 -->
-3.3. Le solde des comptes spéciaux s’établit à - 2,3 Md€
+- **Titre** : 3.3. Le solde des comptes spéciaux s’établit à - 2,3 Md€
 
 | (en Md€) | 2023 › Exécution définitive | LFI | 2024 › LFG | Exécution définitive | Écarts à l'exécution 2024 › Exécution 2023 | Écarts à l'exécution 2024 › LFI 2024 | Écarts à l'exécution 2024 › LFG 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -670,7 +637,6 @@ Par rapport à la prévision de la loi de finances de fin de gestion, le solde d
 
 <!-- p. 28 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 27 -->
 
 # 4. Des dépenses significativement inférieures à la loi de finances initiale pour 2024
 
@@ -700,7 +666,6 @@ Le tableau ci-dessous détaille le passage des dépenses du budget général au 
 
 <!-- p. 29 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 28 -->
 
 ### 4.1. Un pilotage resserré depuis les annulations de crédits du mois de février jusqu’à la fin de la gestion
 
@@ -724,7 +689,6 @@ Enfin, la loi de finances de fin de gestion a procédé à des annulations nette
 
 <!-- p. 30 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 29 -->
 
 ### 4.2. Un effort global de maîtrise de la dépense de l’État
 
@@ -764,7 +728,6 @@ o la mission « Défense » (+ 0,5 Md€), notamment du fait de la consommation 
 
 <!-- p. 31 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 30 -->
 
 o la mission « Sécurités » (+ 0,4 Md€), notamment avec les dépenses liées à la sécurisation des Jeux Olympiques et Paralympiques et les missions de renfort en Nouvelle-Calédonie, qui ont fait l’objet d’ouvertures en loi de finances de fin de gestion 2024.
 
@@ -790,7 +753,6 @@ Concernant spécifiquement les reports généraux (hors fonds de concours) sur l
 
 <!-- p. 32 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 31 -->
 
 - le programme 103 « Accompagnement des mutations économiques et développement de l'emploi » (0,8 Md€), majoritairement au titre de France Compétences ;
 
@@ -810,7 +772,6 @@ Sur ce même périmètre et sur les crédits des ministères, les annulations br
 
 <!-- p. 33 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 32 -->
 
 - « Défense » (- 0,6 M€ en AE et CP) au titre de l’annulation de la réserve de précaution ;
 
@@ -842,7 +803,6 @@ Le prélèvement sur recettes au profit de l’Union européenne (UE) a par aill
 
 <!-- p. 34 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 33 -->
 
 <!-- tableau id=p034-t071 pages=34 -->
 | (en Millions €) | Loi de finances initiale n° 2023-1322 du 29 décembre 2023 | Loi de fin de gestion n°2024-1167 du 6 décembre 2024 › Ouvertures | Loi de fin de gestion n°2024-1167 du 6 décembre 2024 › Annulations | Loi de fin de gestion n°2024-1167 du 6 décembre 2024 › Total net | Total des lois de finances |
@@ -895,7 +855,6 @@ Six opérations de répartition de crédits ont été effectuées à partir de l
 
 <!-- p. 35 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 34 -->
 
 - décret du 16 décembre 2024 vers la mission « Sécurités » (0,7 M€) à la suite du cyclone tropical « Chido » à Mayotte ;
 
@@ -931,7 +890,6 @@ Les reports de crédits « sortants » vers 2025 se sont établis à 16,8 Md€ 
 
 <!-- p. 36 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 35 -->
 
 ### 4.5. L’évolution des restes à payer, des charges à payer et des dettes fournisseurs
 
@@ -953,7 +911,6 @@ Les restes à payer des autres programmes connaissent une baisse de -5,2 Md€.
 
 <!-- p. 37 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 36 -->
 
 ###### Ainsi, les principales hausses se concentrent sur les missions suivantes :
 
@@ -991,7 +948,6 @@ L’augmentation des restes à payer sur le programme 150 « Formations supérie
 
 <!-- p. 38 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 37 -->
 
 Concernant le programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » (+ 331 M€), l’augmentation des restes à payer relève essentiellement :
 
@@ -1025,7 +981,6 @@ Les restes-à-payer de la mission ont baissé de 3,5 Md€ entre 2023 et 2024, s
 
 <!-- p. 39 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 38 -->
 
 ###### « Travail et emploi » (- 0,7 Md€)
 
@@ -1049,7 +1004,6 @@ L’évolution de ces deux composantes des dettes non financières inscrites au 
 
 <!-- p. 40 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 39 -->
 
 L’évolution des charges à payer et dettes fournisseur en 2024 est en hausse de 21,2 % : les charges à payer sont en hausse de 19,9 % entre 2023 et 2024 (+ 2,7 Md€) et les dettes fournisseurs sont en hausse de 25,6 % (+ 1,1 Md€).
 
@@ -1081,7 +1035,6 @@ L’augmentation des charges à payer sur la mission est due principalement à c
 
 <!-- p. 41 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 40 -->
 
 ###### « Cohésion des territoires » (+ 0,2 Md€)
 
@@ -1115,7 +1068,6 @@ Concernant le programme 141 « Enseignement scolaire public du second degré » 
 
 <!-- p. 42 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 41 -->
 
 ###### « Plan de relance » (- 0,1 Md€)
 
@@ -1133,7 +1085,6 @@ Par ailleurs, les charges à payer relatives aux corrections financières demand
 
 <!-- p. 43 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 42 -->
 
 <!-- tableau id=p043-t238 pages=43 -->
 | (en M€) | C)"a?C?8%CD:ACD@8?CD:AD =?%<%>ACD?%?+?<@ADA+D:AD =?%D:ADbAC+?8%D | !">)A+CD:;<%%*@<+?8%D %fD/./P16/PD:*D/6D ="a)?A)D/./P | cA#8)+CD:AD@<D bAC+?8%D#)">":A%+A | d?)AVA%+C | d?)AVA%+C | e)<%C=A)+C | e)<%C=A)+C |
@@ -1163,7 +1114,6 @@ Par ailleurs, les charges à payer relatives aux corrections financières demand
 
 <!-- p. 44 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 43 -->
 
 <!-- tableau id=p044-t238 pages=44 -->
 | :;<+%C,C,-F' | :;<+%C,C,-F' | b-F?'.?A. @-F@-"%'.AC. +CC%,c"C,-F'.?A. <%-?",C' | d -?,e,@+C,-F'. ?A.@%;?,C'.*,;A'. f.?A'.<*"'1 #+*"A'.?A. %A@ACCA' | :A@g@*+CA.?KEi | a%;?,C'.-"#A%C'. | :A<-%C'.f.*+. CA'C,-F. '",#+FCA | Situation avant l'intervention du <%-=AC.?A.*-, relatif aux résultats de la gestion et portant approbation des comptes de l'année | A%-=AC.?A.*-,.?A.relatif aux résultats de la gestion et portant approbation des comptes de l'année | A%-=AC.?A.*-,.?A.relatif aux résultats de la gestion et portant approbation des comptes de l'année | A%-=AC.?A.*-,.?A.relatif aux résultats de la gestion et portant approbation des comptes de l'année |
@@ -1186,7 +1136,6 @@ Par ailleurs, les charges à payer relatives aux corrections financières demand
 
 <!-- p. 45 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 44 -->
 
 ### 4.6. L’évolution de la masse salariale et des emplois
 
@@ -1216,7 +1165,6 @@ Les dépassements de crédits sont principalement portés par le ministère de l
 
 <!-- p. 46 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 45 -->
 
 Evolution des emplois :
 
@@ -1226,7 +1174,6 @@ La consommation d’emplois constatée au cours de l’année 2024 s’établit 
 
 <!-- p. 47 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 46 -->
 
 La consommation d’emplois en 2024 par rapport à 2023 à périmètre courant, y compris les budgets annexes, s’explique par :
 
@@ -1246,7 +1193,6 @@ Le schéma d’emplois réalisé (6 728 ETP) est légèrement supérieur (+33 ET
 
 <!-- p. 48 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 47 -->
 
 En 2024, la vacance sous plafond - c’est-à-dire l’écart entre les plafonds d’emplois votés par le Parlement pour chaque ministère et la consommation effective des emplois - s’établit à 1,0 % pour l’ensemble des ministères (budget général).
 
@@ -1262,7 +1208,7 @@ Le solde des transferts entre l’État et la sécurité sociale s’est invers�
 | Situation nette au 31 décembre 2024 - au titre des autres dispositifs | -143 |
 | Solde* État-sécurité sociale au 31 décembre 2024 | 744 |
 
-* Situation nette au 31 décembre, hors-provisions, frais de gestion et droits de décembre.
+- **Note** : * Situation nette au 31 décembre, hors-provisions, frais de gestion et droits de décembre.
 <!-- /tableau -->
 
 Un solde positif correspond à une dette de l'État envers la Sécurité sociale
@@ -1273,7 +1219,6 @@ Une des principales missions contributrices à cette inversion est la mission «
 
 <!-- p. 49 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 48 -->
 
 Les missions « Cohésion des territoires » et « Solidarité, inclusion et égalité des chances » ont chacune vu leur solde créditeur se réduire sensiblement (respectivement de 238 M€ à 17 M€ et de 105 M€ à 8 M€), traduisant l’apurement au cours de l’exercice 2024 de l’excédent versé en 2023 au titre des prestations de logement et des prestations sociales.
 
@@ -1289,7 +1234,6 @@ Enfin, la mission « Agriculture, alimentation, forêt et affaires rurales » co
 
 <!-- p. 50 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 49 -->
 
 - Mission « Relations avec les collectivités territoriales »
 
@@ -1325,7 +1269,6 @@ En 2024, les prélèvements sur recettes au profit des collectivités territoria
 
 <!-- p. 51 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 50 -->
 
 - L’extinction des filets de sécurité (- 174 M€ par rapport à 2023).
 
@@ -1343,12 +1286,9 @@ L’exécution 2024 de 5 172 M€ reflète le dynamisme de la taxe sur la valeur
 
 <!-- p. 52 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 51 -->
-
-###### Concours financiers de l’État aux collectivités locales en 2024 (AE, en M€)
 
 <!-- tableau id=p052-t095 pages=52 -->
-Concours financiers de l’État aux collectivités locales en 2024 (AE, en M€)
+- **Titre** : Concours financiers de l’État aux collectivités locales en 2024 (AE, en M€)
 
 | Exécution en M€ | Exécution 2023 (AE) | Exécution 2024 (AE) | Ecart exécution 2023-2024 |
 | --- | --- | --- | --- |
@@ -1387,7 +1327,6 @@ Concours financiers de l’État aux collectivités locales en 2024 (AE, en M€
 
 <!-- p. 53 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 52 -->
 
 <!-- tableau id=p053-t071 pages=53 -->
 | Prélèvements sur les recettes de l'Etat au profit des collectivités territoriales - Exécution (en M€) | Exécution 2023 | Ecart Exécution exécution 2024 2023-2024 | Ecart Exécution exécution 2024 2023-2024 |
@@ -1397,7 +1336,6 @@ Concours financiers de l’État aux collectivités locales en 2024 (AE, en M€
 
 <!-- p. 54 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 53 -->
 
 ### 4.9. L’évolution de la contribution au budget européen
 
@@ -1413,7 +1351,6 @@ La loi organique relative aux lois de finances (LOLF) prévoit un dispositif de 
 
 <!-- p. 55 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 54 -->
 
 En 2024, les indicateurs dont la cible est atteinte représentent 38 % et ceux dont la réalisation s’améliore 15 %. La proportion d’indicateurs n’ayant pas connu d’amélioration est de 27 %. Le nombre d’indicateurs dont les données ne sont pas disponibles s’établit à 20%, en diminution d’un point par rapport aux RAP 2023 et de 4 points par rapport aux RAP 2022, ce qui témoigne des efforts quant à la suppression des indicateurs systématiquement non renseignés, tout en maintenant des ambitions dont l’atteinte n’est cependant pas toujours assurée.
 
@@ -1427,7 +1364,6 @@ Cette partie présente, de manière agrégée, l’exécution des dépenses budg
 
 <!-- p. 56 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 55 -->
 
 Sur le périmètre total des dépenses de l’État (PDE), soit 484,7 Md€ en exécution, 40,7 Md€ de dépenses ayant un impact sur l’environnement (favorable, défavorable et mixte) ont été exécutées (crédits budgétaires et taxes affectées). Les dépenses neutres (sans impact significatif sur l’environnement) représentent 359,3 Md€, et les dépenses non cotées (faute d’informations suffisantes) sont de 90,1 Md€.
 
@@ -1449,7 +1385,6 @@ Elles se décomposent comme suit :
 
 <!-- p. 57 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 EXPOSÉ GÉNÉRAL DES MOTIFS -->
-<!-- pied-page: 56 -->
 
 - Autres : les autres dépenses favorables à l’environnement atteignent 9,7 Md€ et regroupent notamment des dépenses de recherche en lien avec l’environnement ou les énergies décarbonées (2,9 Md€), les dépenses de personnel du ministère de l’environnement (1,3 Md€), le soutien aux dépenses de transition des collectivités (1,1 Md€) notamment via le Fonds vert ou encore des dépenses liées au plan de Relance (1,8 Md€).
 
@@ -1463,7 +1398,6 @@ Graphique : répartition des dépenses favorables, mixtes et défavorables à l�
 
 <!-- p. 58 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 57 -->
 
 #### DISPOSITIONS DE LA LOI ORGANIQUE RELATIVE AUX LOIS DE FINANCES DU 1ER AOÛT 2001
 
@@ -1501,7 +1435,6 @@ Conformément à l’article 37 modifié de la loi organique relative aux lois d
 
 <!-- p. 59 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 58 -->
 
 2° Ouvre, pour chaque programme ou dotation concerné, les crédits nécessaires pour régulariser les dépassements constatés résultant de circonstances de force majeure dûment justifiées et procède à l’annulation des crédits n’ayant été ni consommés ni reportés : articles 4 (budget général), 5 (budgets annexes), 6 (comptes spéciaux - comptes à crédits) ;
 
@@ -1539,7 +1472,6 @@ e) Le montant des dépenses fiscales ;
 
 <!-- p. 60 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 59 -->
 
 -6 – Des annexes explicatives présentant les résultats de la comptabilité selon les dispositions prévues au deuxième alinéa de l’article 27 : rapports annuels de performances ;
 
@@ -1561,13 +1493,11 @@ Selon les dispositions de l’article 58 de la LOLF modifiée, la mission d’as
 
 <!-- p. 61 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 60 -->
 
 ## ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE
 
 <!-- p. 63 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 62 -->
 
 #### PROJET DE LOI
 
@@ -1581,7 +1511,6 @@ Le Premier ministre, Sur le rapport du ministre de l’économie, des finances e
 
 <!-- p. 64 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 63 -->
 
 ###### Article liminaire
 
@@ -1616,7 +1545,6 @@ La décomposition structurelle du solde public 2024 présentée dans l’article
 
 <!-- p. 65 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 64 -->
 
 Par rapport à l’année 2023, la hausse de déficit en 2024 (+ 0,4 point de PIB) s’explique à hauteur de + 0,2 point de PIB par la dégradation du solde conjoncturel, mesuré dans le cadre potentiel de la LPFP. En effet, bien que la croissance du PIB en volume ait bien résisté en 2024 (+ 1,1 %), elle évolue à un rythme inférieur à celui de la croissance potentielle de la LPFP (+ 1,35 %).
 
@@ -1654,7 +1582,6 @@ L’écart de solde structurel s’expliquerait ensuite par un moindre ajustemen
 
 <!-- p. 66 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 65 -->
 
 - - 0,1 point associé à des dépenses d’assurance chômage plus allantes que prévu, en raison d’une conjoncture moins favorable sur l’emploi ;
 
@@ -1672,7 +1599,6 @@ Au total, le tableau présenté dans l’article liminaire fait mention d’un �
 
 <!-- p. 67 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 66 -->
 
 ###### Article 1er Résultats du budget de l’année 2024
 
@@ -1681,7 +1607,7 @@ I – Le résultat budgétaire de l’État en 2024, hors opérations avec le Fo
 1
 
 <!-- tableau id=p067-t199 pages=67 -->
-2
+- **Titre** : 2
 
 | e=4?P1$?dMd62a$ D$($FF$C D$($FF$C1?hC(<,$C1b=@F$C ########-##./.0123#4###C3ab702:3a3@9:#39#./c2d=3a3@9:#.e1a6f9:#.>g9R9 CPTP11PR$<;RT2aPR$MP11PR$>2@ CPTP11PR$M/M$<;RT2aPR$$>b@ ;+%F<%F1%$F1-$C1=$($FF$C1>+=C1?+%-C1-$1(+%(+@=C1A(B1C1A<B1a1AbB ####-#./.0123#4# !"#$%&'(')*+,+-","'.'**'+ #R0#627U19# .3:#;7<<3;91=19/:#932219721R<3:#39#.3#<>?@17@#30276/3@@3#A.B c+F<,1%$F1-$C1=$($FF$C1>+=C11#=",de$f$%FC1C@=1=$($FF$C1A$B1C1A(B1J1A-B h/M4R$4P$T/MT/=6R$><@$ | !"#$%C$C | D$($FF$C | *+,-$C |
 | --- | --- | --- | --- |
@@ -1699,7 +1625,6 @@ I – Le résultat budgétaire de l’État en 2024, hors opérations avec le Fo
 
 <!-- p. 68 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 67 -->
 
 Exposé des motifs : Le solde budgétaire de l’exercice 2024 s’établit à - 155,9 Md€, soit une amélioration de 6,5 Md€ par rapport à la prévision de la loi de fin de gestion pour 2024 (- 162,4 Md€) mais une dégradation de 9,0 Md€ par rapport au déficit prévu par la loi de finances initiale (- 146,9 Md€). Cette dégradation s’explique principalement par une baisse des recettes fiscales nettes sous le coup d’un moindre recouvrement d’impôt sur les sociétés, d’impôt sur le revenu et d’une moindre part État de la TVA. Cette dégradation est en partie atténuée par une diminution des dépenses du budget général, en lien notamment avec les mesures de pilotage mises en œuvre tout au long de l’exercice.
 
@@ -1714,7 +1639,6 @@ Les recettes nettes du budget général s’établissent à 289,5 Md€ (281,2 M
 
 <!-- p. 69 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 68 -->
 
 ###### Article 2 Tableau de financement de l’année 2024
 
@@ -1743,7 +1667,6 @@ Les autres besoins de trésorerie ont été de - 8,1 Md€, contre - 7,7 Md€ a
 
 <!-- p. 70 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 69 -->
 
 Les ressources de financement comprennent en premier lieu 285,0 Md€ d’émissions de titres à moyen et long terme, nettes des rachats, conformément au programme d’émission prévu en LFI. L’endettement de court terme a augmenté de 31,9 Md€, contre une hausse de 5,2 Md€ envisagée en LFI.
 
@@ -1759,7 +1682,6 @@ La variation nette de la dette négociable de l’État d’une durée supérieu
 
 <!-- p. 71 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 70 -->
 
 ###### Article 3 Résultat de l’exercice 2024 Affectation au bilan et approbation du bilan et de l’annexe
 
@@ -1790,10 +1712,9 @@ I. – Le compte de résultat de l’exercice 2024 est approuvé tel que présen
 
 <!-- p. 72 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 71 -->
 
 <!-- tableau id=p072-t103 pages=72 -->
-Tableau des produits régaliens nets :
+- **Titre** : Tableau des produits régaliens nets :
 
 | !"#$%&&%'"E#) | !"!# |
 | --- | --- |
@@ -1808,7 +1729,7 @@ Tableau des produits régaliens nets :
 2
 
 <!-- tableau id=p072-t364 pages=72 -->
-Tableau de détermination du solde des opérations de l’exercice :
+- **Titre** : Tableau de détermination du solde des opérations de l’exercice :
 
 | !"#$%&&%'"E#) | !"!# |
 | --- | --- |
@@ -1825,12 +1746,11 @@ II. – Le résultat comptable de l’exercice 2024 est affecté au bilan à la 
 
 <!-- p. 73 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 72 -->
 
 III - Le bilan, après affectation du résultat comptable, s’établit comme suit :
 
 <!-- tableau id=p073-t085 pages=73 -->
-4
+- **Titre** : 4
 
 | =4,>3''3?4E,@ › !LMNOPNQQRSNTNUV !""#A%C%D(F%#*D+%*I#-.#-/CC/D !""#A%C%D(F%#*D+I#-.#-/CC/D !""#A%C%D(F%#*D+:%*(*I%;-/D M#B.:P.-BC;PC""#<C:CDH !LMNOPLNdLeT!fMPgh#ADPBAHD#AEACEi <F#I=D >-?(*I/D !"#"A%C'"E 2'3"4RE 89R:"E,;:<%4;"E >@(-A/D+I#*DF(F?/D+BC(a(*I/ M#B.:P.-BC;P-CA-M:.FBPgh#ADPBAHD#AEACEi MdVURdNdNN b#*BD+A(*I(%-/D+/F+:#*BD+/*+I(%DD/ c(C/d-D+/DI#".F?/De+/*+I#d-D+BC/*I(%DD/"/*F+/F+B/+B?I(%DD/"/*F gdF-/D+I#".#D(*F/D+B/+F-?D#-/-%/ c(C/d-D+"#A%C%;-/D+B/+.C(I/"/*F M#B.:PBAHD#AEACE LRQlMNUPGNPdVmeT!dNU!MNRf › MRM!TP!LMNOPgNi › GNMMNUPONf!fLNndNU h%F-/D+*?A#I%(AC/D h%F-/D+*#*++*?A#I%(AC/D i/FF/D+:%*(*I%;-/D+/F+(dF-/D+/".-d*FD M#B.:PoEBBEDP;CF.F-CpAED GNMMNUPfRfPONf!fLNndNUPgh#ADPBAED#AEACEi i/FF/D+B/+:#*IF%#**/"/*F i/FF/D+BC%*F/-a/*F%#* M-#Bd%FD+I#*DF(F?D+BC(a(*I/ gdF-/D+B/FF/D+*#*+:%*(*I%;-/D M#B.:PoEBBEDPF#FP;CF.F-CpAED ldRqNUNRfUPlRedPdNUreNUPNMPLs!dmNU M-#a%D%#*D+.#d-+-%Dkd/D M-#a%D%#*D+.#d-+I@(-A/D M#B.:PIA#tCDC#FDPI#MAPACDuMEDPEBP-h.AvED !eMdNUPl!UUNOUPgh#ADPBAED#AEACEi MdVURdNdNN >#--/D.#*B(*FD+Bd+h-?D#-+/F+./-D#**/D+@(A%C%F?/D gdF-/D M#B.:PBAHD#AEACE LRQlMNUPGNPdVmeT!dNU!MNRf | A=\\=>\\>@>B › SAMB › 01+2P2 T2S+8V2 P01+440 =P>>?P@AA S8+080 RV8+R0P )*+,-./ +,6+0 +),1++ V8+RRP >?CP@Cc 4+8R8 fS+P12 S2+SRT RP2 AbPabB B@> › =P?>=PBac › GNMMNUPONf!fLNndNU h%F-/D+*?A#I%(AC/D h%F-/D+*#*++*?A#I%(AC/D i/FF/D+:%*(*I%;-/D+/F+(dF-/D+/".-d*FD M#B.:PoEBBEDP;CF.F-CpAED GNMMNUPfRfPONf!fLNndNUPgh#ADPBAED#AEACEi i/FF/D+B/+:#*IF%#**/"/*F i/FF/D+BC%*F/-a/*F%#* M-#Bd%FD+I#*DF(F?D+BC(a(*I/ gdF-/D+B/FF/D+*#*+:%*(*I%;-/D M#B.:PoEBBEDPF#FP;CF.F-CpAED ldRqNUNRfUPlRedPdNUreNUPNMPLs!dmNU M-#a%D%#*D+.#d-+-%Dkd/D M-#a%D%#*D+.#d-+I@(-A/D M#B.:PIA#tCDC#FDPI#MAPACDuMEDPEBP-h.AvED !eMdNUPl!UUNOUPgh#ADPBAED#AEACEi MdVURdNdNN >#--/D.#*B(*FD+Bd+h-?D#-+/F+./-D#**/D+@(A%C%F?/D gdF-/D M#B.:PBAHD#AEACE LRQlMNUPGNPdVmeT!dNU!MNRf | A=\\=>\\>@>B › !"#ABCDDE"EFBD GHIAH-C.BC#FD › 42+RRR 22+PR4 S4+P04 =BCPaa? RR+180 PS+VR2 0*,+11 /1* **-1 ?BPc=? 1 1 1 1 @ › >@APc=@ › GNMMNUPONf!fLNndNU h%F-/D+*?A#I%(AC/D h%F-/D+*#*++*?A#I%(AC/D i/FF/D+:%*(*I%;-/D+/F+(dF-/D+/".-d*FD M#B.:PoEBBEDP;CF.F-CpAED GNMMNUPfRfPONf!fLNndNUPgh#ADPBAED#AEACEi i/FF/D+B/+:#*IF%#**/"/*F i/FF/D+BC%*F/-a/*F%#* M-#Bd%FD+I#*DF(F?D+BC(a(*I/ gdF-/D+B/FF/D+*#*+:%*(*I%;-/D M#B.:PoEBBEDPF#FP;CF.F-CpAED ldRqNUNRfUPlRedPdNUreNUPNMPLs!dmNU M-#a%D%#*D+.#d-+-%Dkd/D M-#a%D%#*D+.#d-+I@(-A/D M#B.:PIA#tCDC#FDPI#MAPACDuMEDPEBP-h.AvED !eMdNUPl!UUNOUPgh#ADPBAED#AEACEi MdVURdNdNN >#--/D.#*B(*FD+Bd+h-?D#-+/F+./-D#**/D+@(A%C%F?/D gdF-/D M#B.:PBAHD#AEACE LRQlMNUPGNPdVmeT!dNU!MNRf | A=\\=>\\>@>B › fEB › P4+0S0 V8V+VPT PS0+0VT =P@bcP@AC 42+011 RRV+TVT /),+./ *,70* +),-.7 V8+RRP >@APBb= 4+8R8 fS+P12 S2+SRT RP2 AbPabB B@> › =PA=bPCCc › 4+TR8+01T 1 42+T81 >PcBCPAac RR+S8R RR+R44 R14+1ST RV1+TP2 >b?P=ab ST+SR2 R4V+RS2 =c=PB?c AaP>Ca RV2+T41 1 =?CPc>@ >>P==a |
 | --- | --- | --- | --- |
@@ -1846,7 +1766,6 @@ IV – L’annexe du compte général de l’État de l’exercice 2024 est appr
 
 <!-- p. 74 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 73 -->
 
 Exposé des motifs :
 
@@ -1874,7 +1793,7 @@ et aux crédits de paiement
 I. Le montant des autorisations d’engagement consommées sur le budget général au titre de l’année 2024 est arrêté par mission et programme aux sommes mentionnées dans le tableau ci-après. Les autorisations d’engagement ouvertes sont modifiées comme indiqué dans ce tableau.
 
 <!-- tableau id=p075-t186 pages=75 -->
-1
+- **Titre** : 1
 
 | Désignation des missions et des programmes | Autorisations d'engagement consommées (en euros) | Ajustements de la loi relative portant approbation des (en Ouvertures d'autorisations d'engagement complémentaires | aux résultats de la gestion et comptes de l'année euros) Annulations d'autorisations d'engagement non consommées et non reportées |
 | --- | --- | --- | --- |
@@ -2090,7 +2009,7 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 II. Le montant des dépenses relatives au budget général au titre de l’année 2024 est arrêté par mission et programme aux sommes mentionnées dans le tableau ci-après. Les crédits de paiement ouverts sont modifiés comme indiqué dans ce tableau.
 
 <!-- tableau id=p080-t123 pages=80 -->
-3
+- **Titre** : 3
 
 | Désignation des missions et des programmes | Dépenses (en euros) | Ajustements de la loi relative portant approbation des (en Ouvertures de crédits complémentaires | aux résultats de la gestion et comptes de l'année euros) Annulations de crédits non consommés et non reportés |
 | --- | --- | --- | --- |
@@ -2344,7 +2263,6 @@ Exposé des motifs : Les dépenses brutes du budget général ont atteint en ex�
 
 <!-- p. 86 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 85 -->
 
 ###### Article 5 Budgets annexes – Dispositions relatives aux autorisations d’engagement et aux crédits de paiement
 
@@ -2382,7 +2300,6 @@ II. Les résultats relatifs aux budgets annexes au titre de l’année 2024 sont
 
 <!-- p. 87 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 86 -->
 
 Exposé des motifs :
 
@@ -2392,7 +2309,6 @@ Au total, les budgets annexes améliorent le solde budgétaire de l’État à h
 
 <!-- p. 88 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 87 -->
 
 ###### Article 6 Comptes spéciaux – Dispositions relatives aux autorisations d’engagement, aux crédits de paiement et aux découverts autorisés.
 
@@ -2401,7 +2317,7 @@ Au total, les budgets annexes améliorent le solde budgétaire de l’État à h
 I. Le montant des autorisations d’engagement consommées sur les comptes spéciaux est arrêté, au 31 décembre 2024, par mission et programme aux sommes mentionnées dans le tableau ci-après. Les autorisations d’engagement ouvertes sont modifiées comme indiqué dans ce tableau.
 
 <!-- tableau id=p088-t201 pages=88 -->
-1
+- **Titre** : 1
 
 | g4D-/.+C-,.(FAD(1,0OCAD(DO41-+"l | R"C,B-D+C-,.D(FGA./+/A0A.C( 1,.D,004AD uA.(A"B,Dv | RZ"DCA0A.CD(FA(P+(P,-(BAP+C-#A(+"l(B4D"PC+CD(FA(P+(/ADC-,.(AC( O,BC+.C(+OOB,e+C-,.(FAD(1,0OCAD(FA(PG+..4A (uA.(A"B,Dv | RZ"DCA0A.CD(FA(P+(P,-(BAP+C-#A(+"l(B4D"PC+CD(FA(P+(/ADC-,.(AC( O,BC+.C(+OOB,e+C-,.(FAD(1,0OCAD(FA(PG+..4A (uA.(A"B,Dv |
 | --- | --- | --- | --- |
@@ -2427,7 +2343,6 @@ I. Le montant des autorisations d’engagement consommées sur les comptes spéc
 
 <!-- p. 89 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 88 -->
 
 <!-- tableau id=p089-t071 pages=89 -->
 | y4D-/.+C-I.EFADENIMOCADEDO4N-+"k | R"CI%-D+C-I.DEFGA./+/AMA.CE NI.DIMM4AD ]A.EA"%ID^ | R_"DCAMA.CDEFAEP+EPI-E%AP+C-#AE+"kE%4D"PC+CDEFAEP+E/ADC-I.EACE OI%C+.CE+OO%Il+C-I.EFADENIMOCADEFAEPG+..4A E]A.EA"%ID^ | R_"DCAMA.CDEFAEP+EPI-E%AP+C-#AE+"kE%4D"PC+CDEFAEP+E/ADC-I.EACE OI%C+.CE+OO%Il+C-I.EFADENIMOCADEFAEPG+..4A E]A.EA"%ID^ |
@@ -2461,12 +2376,11 @@ O/67MCBC'(P(CN".(F"BM.(F"'8PP5CB5NBM/(F".("+B"O8+MNM95(" B-/M'8+("'8PP5C(
 
 <!-- p. 90 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 89 -->
 
 II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2024, par mission et programme aux sommes mentionnées dans les tableaux ci-après. Les crédits de paiement ouverts et les découverts autorisés sont modifiés comme indiqué dans ces tableaux.
 
 <!-- tableau id=p090-t138 pages=90 -->
-3
+- **Titre** : 3
 
 | !"C0iB4F01BG/ACG(1O#FACGC#"(04,l | \+#".4F01BCG/AGPe4BB"A GuABGA,.1Cv | \+#".4F01BCG/AGPe4BB"A GuABGA,.1Cv | RZ,CFAOABFCG/AGP4GP10G.AP4F0-AG4,lG."C,PF4FCG /AGP4GiACF01BGAFG#1.F4BFG4##.1c4F01BG/ACG (1O#FACG/AGPe4BB"A GuABGA,.1Cv | RZ,CFAOABFCG/AGP4GP10G.AP4F0-AG4,lG."C,PF4FCG /AGP4GiACF01BGAFG#1.F4BFG4##.1c4F01BG/ACG (1O#FACG/AGPe4BB"A GuABGA,.1Cv |
 | --- | --- | --- | --- | --- |
@@ -2492,7 +2406,6 @@ II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2024, p
 
 <!-- p. 91 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 90 -->
 
 <!-- tableau id=p091-t071 pages=91 -->
 | !"CMkB4FMNBG/ACGENO#FACGC#"EM4Il | \+#".4FMNBCG/AGPT4BB"A G]ABGAI.NC^ | \+#".4FMNBCG/AGPT4BB"A G]ABGAI.NC^ | RbICFAOABFCG/AGP4GPNMG.AP4FM-AG4IlG."CIPF4FCG /AGP4GkACFMNBGAFG#N.F4BFG4##.Nm4FMNBG/ACG ENO#FACG/AGPT4BB"A G]ABGAI.NC^ | RbICFAOABFCG/AGP4GPNMG.AP4FM-AG4IlG."CIPF4FCG /AGP4GkACFMNBGAFG#N.F4BFG4##.Nm4FMNBG/ACG ENO#FACG/AGPT4BB"A G]ABGAI.NC^ |
@@ -2516,7 +2429,6 @@ II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2024, p
 
 <!-- p. 92 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 91 -->
 
 <!-- tableau id=p092-t100 pages=92 -->
 | :OA.PE,%.-EFGCAFS-D4%CAFA4OS.,#1 | m4OL,%.-EAFGCF+7,EEOC F8CEFC#L-A9 | m4OL,%.-EAFGCF+7,EEOC F8CEFC#L-A9 | !"#A%CDCE%AFGCF+,F+-.F LC+,%.MCF,#1FLOA#+%,%AFGCF+,F PCA%.-EFC%F4-L%,E%F ,44L-R,%.-EFGCAFS-D4%CAF GCF+7,EEOC F8CEFC#L-A9 |
@@ -2530,12 +2442,11 @@ II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2024, p
 
 <!-- p. 93 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 92 -->
 
 III. Les soldes des comptes spéciaux dont les opérations se poursuivent en 2025 sont arrêtés, à la date du 31 décembre 2024, aux sommes ci-après :
 
 <!-- tableau id=p093-t140 pages=93 -->
-5
+- **Titre** : 5
 
 | !"#A%CDEAFCG+,#G-F.LE,#G#L"-AD01 | oFS+,#GD0G;7G+"-,.OP,G=A=@ Gq,CG,0PF#r | oFS+,#GD0G;7G+"-,.OP,G=A=@ Gq,CG,0PF#r |
 | --- | --- | --- |
@@ -2563,7 +2474,6 @@ b) d’un solde débiteur de 24 000 000,00 € concernant le compte « Prêts et
 
 <!-- p. 94 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 93 -->
 
 c) d’un solde créditeur de 211 913 642,84 € concernant le compte de commerce « Opérations commerciales des domaines » ;
 
@@ -2572,7 +2482,7 @@ d) d’un solde créditeur de 395 297 288,65 € concernant le compte d’opéra
 e) d’un solde débiteur de 141 111 720,71 € concernant le compte d’opérations monétaires « Pertes et bénéfices de change ».
 
 <!-- tableau id=p094-t242 pages=94 -->
-Exposé des motifs : Le solde des comptes spéciaux (hors FMI) s’est amélioré de 1,6 Md€ par rapport à la prévision établie en loi de fin de gestion pour 2024 pour s’établir à - 2,3 Md€.
+- **Titre** : Exposé des motifs : Le solde des comptes spéciaux (hors FMI) s’est amélioré de 1,6 Md€ par rapport à la prévision établie en loi de fin de gestion pour 2024 pour s’établir à - 2,3 Md€.
 
 | !"#$%&'E | FG+I-.LM#$ 1213 | 45S$1217 | 458$1217 | FG+I-.LM#$ 1217 | FI9:.$45S$;$ "G+I-.LM#$1217 | FI9:.$458$;$ "G+I-.LM#$1217 | FI9:.$"G+I-.LM#$ 1213$;$1217 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2597,7 +2507,6 @@ Au total, le découvert complémentaire demandé dans la présente loi relative 
 
 <!-- p. 95 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 94 -->
 
 La loi relative aux résultats de la gestion et portant approbation des comptes de l’année procède au report du solde des comptes spéciaux, à l’exception des comptes mentionnés ci-dessous :
 
@@ -2615,7 +2524,6 @@ Par ailleurs, s’agissant des comptes spéciaux et conformément au 5° de l’
 
 <!-- p. 96 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 95 -->
 
 ###### Article 7 Affectation du résultat patrimonial de l’exercice 2021 au report des exercices antérieurs du bilan de l’État
 
@@ -2640,7 +2548,6 @@ Dans l’hypothèse où l’article 3 du présent projet de loi serait adopté, 
 
 <!-- p. 97 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 96 -->
 
 ###### Article 8 Affectation du résultat patrimonial de l’exercice 2022 au report des exercices antérieurs du bilan de l’État
 
@@ -2657,7 +2564,6 @@ Le résultat patrimonial de l’exercice 2022, qui s’élève à - 160,0 Md€,
 
 <!-- p. 98 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 97 -->
 
 ###### Article 9 Affectation du résultat patrimonial de l’exercice 2023 au report des exercices antérieurs du bilan de l’État
 
@@ -2674,7 +2580,6 @@ Le résultat patrimonial de l’exercice 2023, qui s’élève à - 124,9 Md€,
 
 <!-- p. 99 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 98 -->
 
 ###### Article 10 Règlement du compte spécial « Participation de la France au désendettement de la Grèce »
 
@@ -2692,7 +2597,6 @@ Le solde créditeur du compte d’affectation spéciale « Participation de la F
 
 <!-- p. 100 -->
 <!-- entete-page: PROJET DE LOI RELATIF AUX RÉSULTATS DE LA GESTION ET PORTANT APPROBATION DES COMPTES DE L’ANNÉE 2024 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
-<!-- pied-page: 99 -->
 
 Fait à Paris, le M. François BAYROU Par le Premier ministre : Le Ministre de l’économie, des finances et de la souveraineté industrielle et numérique
 

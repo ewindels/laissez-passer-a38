@@ -34,7 +34,7 @@ errata: []
 <!-- p. 2 -->
 
 <!-- tableau id=p002-t173 pages=2 -->
-SOMMAIRE I
+- **Titre** : SOMMAIRE I
 
 |  | Pages | Réponses |
 | --- | --- | --- |
@@ -67,7 +67,7 @@ SOMMAIRE I
 <!-- p. 3 -->
 
 <!-- tableau id=p003-t173 pages=3 -->
-COUR DES COMPTES II
+- **Titre** : COUR DES COMPTES II
 
 | services déconcentrés | Pages | Réponses |
 | --- | --- | --- |
@@ -97,7 +97,7 @@ COUR DES COMPTES II
 <!-- p. 4 -->
 
 <!-- tableau id=p004-t173 pages=4 -->
-SOMMAIRE III
+- **Titre** : SOMMAIRE III
 
 |  | Pages | Réponses |
 | --- | --- | --- |
@@ -126,7 +126,7 @@ SOMMAIRE III
 <!-- p. 5 -->
 
 <!-- tableau id=p005-t173 pages=5 -->
-COUR DES COMPTES IV
+- **Titre** : COUR DES COMPTES IV
 
 |  | Pages | Réponses |
 | --- | --- | --- |
@@ -156,7 +156,7 @@ COUR DES COMPTES IV
 <!-- p. 6 -->
 
 <!-- tableau id=p006-t173 pages=6 -->
-SOMMAIRE V
+- **Titre** : SOMMAIRE V
 
 |  | Pages | Réponses |
 | --- | --- | --- |
@@ -187,7 +187,7 @@ SOMMAIRE V
 <!-- p. 7 -->
 
 <!-- tableau id=p007-t173 pages=7 -->
-COUR DES COMPTES VI
+- **Titre** : COUR DES COMPTES VI
 
 |  | Pages | Réponses |
 | --- | --- | --- |
@@ -320,7 +320,7 @@ Objet de l’avis de la Cour, les tableaux d’équilibre présentés ci-dessous
 Régime général
 
 <!-- tableau id=p014-t499 pages=14 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
@@ -329,9 +329,9 @@ En Md€
 | Famille | 57,2 | 57,5 | -0,3 |
 | Accidents du travail et maladies professionnelles | 10,7 | 10,5 | 0,2 |
 | Total (après neutralisation des transferts entre branches) | 293,7 | 303,9 | -10,2 |
-<!-- /tableau -->
 
-Source :  Direction de la sécurité sociale
+- **Source** : Direction de la sécurité sociale
+<!-- /tableau -->
 
 \5. Article L. 114-8 du code de la sécurité sociale (CSS).
 
@@ -342,7 +342,7 @@ LES RESULTATS ET LE FINANCEMENT DES DEFICITS 9
 Ensemble des régimes obligatoires de base de sécurité sociale
 
 <!-- tableau id=p015-t196 pages=15 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
@@ -351,22 +351,22 @@ En Md€
 | Famille | 57,7 | 58,0 | -0,3 |
 | Accidents du travail et maladies professionnelles | 12,3 | 12,1 | 0,2 |
 | Total (après neutralisation des transferts entre branches) | 404,2 | 413,9 | -9,7 |
-<!-- /tableau -->
 
-Source :  Direction de la sécurité sociale
+- **Source** : Direction de la sécurité sociale
+<!-- /tableau -->
 
 Organismes concourant au financement des régimes de base
 
 <!-- tableau id=p015-t316 pages=15 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
 | Fonds de solidarité vieillesse | 15,4 | 14,5 | 0,8 |
 | FFIPSA | 22,1 | 16,8 | 5,3 (*) |
-<!-- /tableau -->
 
-Source :  Direction de la sécurité sociale (*) : y compris produit exceptionnel lié à la liquidation du FFIPSA (cf. infra. p. 30)
+- **Source** : Direction de la sécurité sociale (*) : y compris produit exceptionnel lié à la liquidation du FFIPSA (cf. infra. p. 30)
+<!-- /tableau -->
 
 #### C – La construction des tableaux d’équilibre de 2008
 
@@ -419,7 +419,7 @@ Comme évoqué précédemment, les principaux régimes obligatoires de base de s
 En 2008, deux branches du régime général (branches retraite et famille) et quatre autres régimes sur 3811 ont fait l’objet d’un refus de certification : le régime gérant les salariés et exploitants agricoles, le régime social des indépendants (RSI), la caisse nationale d’assurance vieillesse des professions libérales (CNAVPL), et la caisse autonome nationale de sécurité sociale dans les mines (CANSSM). Ils représentent 44,6 % du total des charges et produits de l’ensemble des régimes de base. Par ailleurs, les comptes du FSV et du FFIPSA ont été certifiés sans réserve. Le tableau ci-dessous synthétise les conclusions des missions de certification, le nombre de régimes concernés et leur poids respectif.
 
 <!-- tableau id=p018-t366 pages=18 -->
-La certification des comptes 2008 des régimes et organismes
+- **Titre** : La certification des comptes 2008 des régimes et organismes
 
 |  | Régime général | Autres régimes | % des produits et charges totaux |
 | --- | --- | --- | --- |
@@ -427,9 +427,9 @@ La certification des comptes 2008 des régimes et organismes
 | Certification avec réserves | 2 | 6 | 40,5% |
 | Certification sans réserves | 0 | 12 | 5,7% |
 | Régimes non significatifs ou autres cas12 | - | 12 | 9,2% |
-<!-- /tableau -->
 
-Source :   Cour des comptes (à partir des TCDC)
+- **Source** : Cour des comptes (à partir des TCDC)
+<!-- /tableau -->
 
 Les refus de certifier, ainsi que les réserves apportées à la certification, sont principalement dus aux limites ou à l’ineffectivité du contrôle interne et, dans une moindre mesure, aux imperfections des systèmes d’information. Les observations et remarques comptables sans incidence sur la certification, adjointes aux rapports des commissaires aux comptes, portent très souvent sur la comptabilisation des prestations en nature payées directement aux professionnels de santé.
 
@@ -473,7 +473,7 @@ En conséquence, la Cour ne peut apporter qu’une assurance limitée sur la coh
 L’architecture des régimes et des comptes sociaux est complexe, notamment parce que le régime général prend en charge le financement d’autres régimes (que l’on dit alors intégrés au régime général). Par exemple, les déficits d’assurance maladie et vieillesse des salariés agricoles sont financés par le régime général et non par la mutualité sociale agricole. Le schéma suivant présente l’architecture de la sécurité sociale pour les régimes les plus significatifs, ainsi que l’étendue des risques pris en charge par ces différents régimes et organismes.
 
 <!-- tableau id=p020-t350 pages=20 -->
-Organisation des principaux régimes de base en 2008
+- **Titre** : Organisation des principaux régimes de base en 2008
 
 | Régimes › Régime général › Agents de l'Etat › CNMSS | Population couverte (effectifs) › Travailleurs salariés › Fonctionnaires civils, militaires, y compris La Poste et France Télécom › Fonctionnaires militaires | Branche14 › Maladie › X | Branche14 › AT-MP › X | Branche14 › Vieillesse › X |
 | --- | --- | --- | --- | --- |
@@ -513,7 +513,7 @@ Le périmètre retenu dans l’annexe au PLFSS pour 2009 listant les régimes ob
 Le déficit d’ensemble des régimes obligatoires de base de sécurité sociale et des fonds est resté constamment supérieur à 10 Md€ depuis 2003, en dépit des mesures prises pour limiter les dépenses et de la hausse des ressources.
 
 <!-- tableau id=p021-t445 pages=21 -->
-Evolution des résultats des régimes sociaux
+- **Titre** : Evolution des résultats des régimes sociaux
 
 |  | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -521,9 +521,9 @@ Evolution des résultats des régimes sociaux
 | Autres régimes | -0,2 | 0,4 | 0,0 | 0,9 | 0,4 | 0,5 |
 | Fonds de financement (FSV/ FFIPSA) | -0,9 | -1,4 | -3,4 | -2,6 | -2,1 | -1,8** |
 | Total* | -12,6 | -14,1 | -14,4 | -10,2 | -11,0 | -11,9 |
-<!-- /tableau -->
 
-Source :   Cour des comptes. *Le total tient compte de la déduction des résultats du régime des exploitants agricoles, traduits à la fois dans les résultats du régime et dans ceux du FFIPSA. ** Le résultat du FFIPSA présenté ici exclut le produit exceptionnel constaté au titre de la reprise de ses dettes par l’Etat. En intégrant ce montant (de 8,0 Md€), son résultat comptable s’établit à +5,3 Md€ (voir infra, p.30).
+- **Source** : Cour des comptes. *Le total tient compte de la déduction des résultats du régime des exploitants agricoles, traduits à la fois dans les résultats du régime et dans ceux du FFIPSA. ** Le résultat du FFIPSA présenté ici exclut le produit exceptionnel constaté au titre de la reprise de ses dettes par l’Etat. En intégrant ce montant (de 8,0 Md€), son résultat comptable s’établit à +5,3 Md€ (voir infra, p.30).
+<!-- /tableau -->
 
 ##### 2 – Les résultats du régime général en 2008
 
@@ -555,7 +555,7 @@ LES RESULTATS ET LE FINANCEMENT DES DEFICITS 17
 Résultats du régime général
 
 <!-- tableau id=p023-t201 pages=23 -->
-En M€
+- **Titre** : En M€
 
 |  | Tableaux d’équilibre › Résultats 2007 | Tableaux d’équilibre › Prévisions initiales (en LFSS 2008) | Tableaux d’équilibre › Prévisions rectifiées (en LFSS 2009) | Tableaux d’équilibre › Résultats 2008 |
 | --- | --- | --- | --- | --- |
@@ -564,9 +564,9 @@ En M€
 | Famille | 156 | 263 | 321 | -342 |
 | Retraite | -4 572 | -5 172 | -5 768 | -5 636 |
 | Régime général | -9 500 | -8 839 | -9 299 | -10 186 |
-<!-- /tableau -->
 
-Source :  Comptes combinés des branches (exécution), LFSS (prévisions)
+- **Source** : Comptes combinés des branches (exécution), LFSS (prévisions)
+<!-- /tableau -->
 
 On constate ainsi que le déficit du régime général est plus dégradé que dans les prévisions initiales de la loi de financement pour 2008 (-8,8 Md€), lesquelles avaient ensuite fait l’objet d’une révision dans la LFSS pour 2009 (-9,3 Md€) destinée à traduire l’effet de la dégradation de la conjoncture sur les recettes.
 
@@ -588,7 +588,7 @@ Le tableau ci-dessous présente les principaux éléments exceptionnels qui ont 
 Impact des opérations non récurrentes sur le résultat 2008
 
 <!-- tableau id=p024-t201 pages=24 -->
-En Md€
+- **Titre** : En Md€
 
 |  |  |
 | --- | --- |
@@ -603,9 +603,9 @@ En Md€
 | Opérations non récurrentes ayant un effet négatif (B) | -0,4 |
 | › Impact net des ajustements comptables | -0,4 |
 | Effet net sur le déficit des opérations non récurrentes | \+3,1 |
-<!-- /tableau -->
 
-Source :  Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Parmi les éléments ponctuels ayant conduit à limiter le montant du déficit du régime général en 2008, trois d’entre eux, qui constituent des recettes exceptionnelles, doivent être particulièrement soulignés18.
 
@@ -655,7 +655,7 @@ LES RESULTATS ET LE FINANCEMENT DES DEFICITS 21
 Données issues des tableaux d’équilibre
 
 <!-- tableau id=p027-t203 pages=27 -->
-En M€
+- **Titre** : En M€
 
 |  | Tableaux d'équilibre réalisés | Tableaux d'équilibre réalisés › 2007 | Tableaux d'équilibre réalisés › 2008 | Variation 2007/2008 | Variation 2007/2008 › en valeur | Variation 2007/2008 | Variation 2007/2008 › en % | Tableau d'équilibre prévisionnel 2008 (LFSS 2009) | Ecart réalisation / prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -676,9 +676,9 @@ En M€
 | › Produits financiers |  | 10 | 7 |  | -3 |  | -26,4% | 0 | 7 |
 | › Autres produits |  | 2 553 | 2 661 |  | 107 |  | 4,2% | 2 251 | 410 |
 | SOLDE |  | -4 629 | -4 449 |  | 181 |  | -3,9% | -4 202 | -247 |
-<!-- /tableau -->
 
-Source :   Cour des comptes, à partir des données de la DSS
+- **Source** : Cour des comptes, à partir des données de la DSS
+<!-- /tableau -->
 
 Le déficit de la branche s’est légèrement réduit en 2008 (-0,2 Md€) à 4,4 Md€, compte tenu d’une progression des produits légèrement plus forte que celle des charges. Il est cependant plus dégradé que les prévisions, en raison d’une érosion plus marquée que prévue des recettes en fin d’année, même révisées. En outre, il tient compte des effets positifs non reconductibles évoqués précédemment, en particulier le surcroît de CSG résultant de l’extension du prélèvement à la source aux contributions sociales sur les dividendes.
 
@@ -692,16 +692,16 @@ L’évolution des dépenses des régimes maladie est commentée dans le chapitr
 Données issues des tableaux d’équilibre
 
 <!-- tableau id=p028-t226 pages=28 -->
-En M€
+- **Titre** : En M€
 
 |  | 2007 | Tableaux d'équilibre réalisés › 2007 | Tableaux d'équilibre réalisés › 2008 | Variation 2007/2008 › en valeur | Variation 2007/2008 › en % | Tableau d'équilibre prévisionnel 2008 (LFSS 2009) | Ecart réalisation / prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Charges nettes |  | 10 630 | 10 530 | -100 | -0,9% | 10 593 | -63 |
 | Produits nets |  | 10 175 | 10 770 | 596 | 5,9% | 10 942 | -172 |
 | SOLDE |  | -455 | 241 | 696 | ns | 349 | -108 |
-<!-- /tableau -->
 
-Source :  LFSS et DSS
+- **Source** : LFSS et DSS
+<!-- /tableau -->
 
 Le résultat de la branche s’améliore de 0,7 Md€ en 2008 et devient excédentaire pour la première fois depuis 2001. Cette situation résulte, pour environ 0,2 Md€, de la non reconduction de certaines opérations de 2007, en particulier du provisionnement des créances sur le FCAATA. En outre, la suppression de la quasi-totalité des exonérations de cotisations AT-MP au 1er janvier 2008 a eu un impact net positif estimé à 0,1 Md€, qui correspond aux exonérations qui n’étaient pas compensées par l’Etat.
 
@@ -720,7 +720,7 @@ LES RESULTATS ET LE FINANCEMENT DES DEFICITS 23
 Données issues des tableaux d’équilibre
 
 <!-- tableau id=p029-t226 pages=29 -->
-En M€
+- **Titre** : En M€
 
 |  | Tableaux d'équilibre réalisés › 2007 | Tableaux d'équilibre réalisés › 2008 | Variation 2007/2008 | Variation 2007/2008 › en valeur | Variation 2007/2008 › en % | Tableau d'équilibre prévisionnel (LFSS 2009) | Ecart réalisation / prévision24 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -739,9 +739,9 @@ En M€
 | › Produits financiers | 3 | 4 |  | 1 | 42,5% | 0 | 4 |
 | › Autres produits | 174 | 308 |  | 134 | 77,2% | 376 | -68 |
 | SOLDE | -4 572 | -5 636 |  | -1 064 | 23,3% | -5 768 | 132 |
-<!-- /tableau -->
 
-Source :  Cour des comptes, à partir des données de la DSS
+- **Source** : Cour des comptes, à partir des données de la DSS
+<!-- /tableau -->
 
 Le déficit de la branche s’élève à -5,6 Md€ en 2008, contre -4,6 Md€ en 2007 (-1,9 Md€ en 2006). Il est légèrement moins élevé que dans les prévisions de la LFSS pour 2009, les éléments imprévus se compensant globalement25.
 
@@ -769,7 +769,7 @@ LES RESULTATS ET LE FINANCEMENT DES DEFICITS 25
 Données issues des tableaux d’équilibre
 
 <!-- tableau id=p031-t202 pages=31 -->
-En M€
+- **Titre** : En M€
 
 |  | Tableaux d’équilibre réalisés › 2007 | Tableaux d’équilibre réalisés › 2008 | Variation 2007/2008 | Variation 2007/2008 › en valeur | Variation 2007/2008 | Variation 2007/2008 › en % | Tableau d'équilibre prévisionnel (LFSS 2009) | Ecart réalisation / prévision26 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -792,9 +792,9 @@ En M€
 | › Produits financiers | 64 | 123 |  | 59 |  | 92,8% | 121 | 2 |
 | › Autres produits | 296 | 666 |  | 371 |  | 125,5% | 262 | 404 |
 | SOLDE | 156 | -342 |  | -498 | ns |  | 321 | -664 |
-<!-- /tableau -->
 
-Source :  Cour des comptes, à partir des données de la DSS
+- **Source** : Cour des comptes, à partir des données de la DSS
+<!-- /tableau -->
 
 L’évolution d’ensemble des prestations légales (+3,5 %) recouvre des tendances contrastées en fonction des prestations. Elle doit s’apprécier au regard de l’évolution du nombre de bénéficiaires de prestations (+1 %, après +0,5 % en 2007 27 ) et de la revalorisation moyenne des prestations (effet prix) estimée à +1,5 %, la base mensuelle de calcul des allocations familiales ayant évolué de +1 % .
 
@@ -806,7 +806,7 @@ L’évolution d’ensemble des prestations légales (+3,5 %) recouvre des tenda
 Evolution des prestations légales
 
 <!-- tableau id=p032-t199 pages=32 -->
-En M€
+- **Titre** : En M€
 
 |  | Tableau d'équilibre 2007 | Tableau d'équilibre 2008 | en valeur | Variation 2007/2008 › en valeur | Variation 2007/2008 › en % |  | Tableau d'équilibre prévisionnel (LFSS 2009) | Ecart réalisation /prévision | Ecart réalisation /prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -817,9 +817,9 @@ En M€
 | Allocations de logement familial | 3 672 | 3 951 |  | 279 | 7,6% |  | 3 890 |  | 61 |
 | Allocations en faveur des handicapés | 6 113 | 6 428 | 315 |  | 5,2% | 6 177 |  | 251 |  |
 | Autres | 301 | 305 |  | 4 | 1,3% |  | 310 |  | -5 |
-<!-- /tableau -->
 
-Source :   Tableaux de centralisation des données comptables (CNAF)
+- **Source** : Tableaux de centralisation des données comptables (CNAF)
+<!-- /tableau -->
 
 Les allocations en faveur de la famille28 diminuent légèrement (0,1 %) en raison de la réduction tendancielle de la taille des familles, qui fait plus que compenser l’effet inverse de la hausse de la natalité. L’allocation de parent isolé (API), prise en charge par l’Etat, reste stable quant à elle à 1,1 Md€, le nombre de bénéficiaires continuant à diminuer (-2,8 % après -5,5 % en 2007).
 
@@ -865,7 +865,7 @@ Pour la deuxième année consécutive, le résultat du FSV est excédentaire en 
 Comptes annuels du fonds de solidarité vieillesse
 
 <!-- tableau id=p034-t522 pages=34 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2004 | 2005 | 2006 | 2007 | 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -880,9 +880,9 @@ En Md€
 | › | 0,2 | 0,1 | 0,1 |  |  |
 | › Autres |  |  |  | 0,1 | 0,1 |
 | Résultat | -0,6 | -2,0 | -1,3 | 0,2 | 0,8 |
-<!-- /tableau -->
 
-Source :  FSV
+- **Source** : FSV
+<!-- /tableau -->
 
 \33. Prise en charge de 60% des majorations de pensions pour enfants.
 
@@ -910,7 +910,7 @@ Le fonds de financement des prestations sociales des non salariés agricoles a �
 Résultats du FFIPSA
 
 <!-- tableau id=p036-t198 pages=36 -->
-En M€
+- **Titre** : En M€
 
 | Branches | + | 2008 | 2007 | Variation |
 | --- | --- | --- | --- | --- |
@@ -927,9 +927,9 @@ En M€
 | dont | maladie | 4 193,5 | - | - |
 |  | vieillesse | 3 775,0 | - | - |
 | Résultat net de l’exercice |  | 5 299,6 | -2 230,3 | \+7 529,9 |
-<!-- /tableau -->
 
-Source :   FFIPSA
+- **Source** : FFIPSA
+<!-- /tableau -->
 
 Comme le préconisait la Cour dans ses précédents rapports, le FFIPSA a été supprimé par la LFSS pour 2009, ses droits et obligations étant transférés à la CCMSA. L’Etat a en outre repris la dette financière du fonds au 31 décembre 2008 (voir infra). Un produit exceptionnel de 8 Md€ a été comptabilisé à ce titre dans les comptes de 2008. Hors cette opération, le déficit du FFIPSA pour 2008 s’élève à -2,7 Md€ dont - 0,3 Md€ de charges financières.
 
@@ -963,7 +963,7 @@ Conséquence logique de cet équilibre supposé des recettes et des dépenses, l
 Plafonds d’avances fixés en LFSS
 
 <!-- tableau id=p038-t281 pages=38 -->
-En Md€
+- **Titre** : En Md€
 
 |  | LFSS 2006 | LFSS 2007 | LFSS 2008 | LFSS 2009 |
 | --- | --- | --- | --- | --- |
@@ -975,9 +975,9 @@ En Md€
 | Caisse nationale des industries électriques et gazières (CNIEG) | 0,475 | 0,5 | 0,55 | 0,6 |
 | Caisse de retraite de la RATP (CRRATP) | 0,05 | 0,05 | 0,05 | 0,05 |
 | Caisse de prévoyance et de retraite de la SNCF (CPR-SNCF) |  |  | 1,7 | 2,1 |
-<!-- /tableau -->
 
-Source :   LFSS
+- **Source** : LFSS
+<!-- /tableau -->
 
 ##### 2 – Des déficits récurrents
 
@@ -1000,7 +1000,7 @@ Dans le tableau présenté ci-dessous, le plafond d’avances de l’année peut
 Prévisions de résultats et plafonds d’avances du régime général
 
 <!-- tableau id=p039-t431 pages=39 -->
-En Md€
+- **Titre** : En Md€
 
 |  | PLFSS 2006 | PLFSS 2007 | PLFSS 2008 | PLFSS 2009 |
 | --- | --- | --- | --- | --- |
@@ -1008,9 +1008,9 @@ En Md€
 | Plafond de ressources non permanentes pour N | -18,5 | -28 | -36 | -18,9 |
 | Dette transférée |  | 0 | 0 | \+ 27 |
 | Plafond N - 1 + prévision de résultat N - transfert de dette |  | -26,5 | -36,8 | -19,5 |
-<!-- /tableau -->
 
-Source :   LFSS et Cour
+- **Source** : LFSS et Cour
+<!-- /tableau -->
 
 ##### 4 – Le cantonnement de la dette sociale
 
@@ -1024,7 +1024,7 @@ Pour appréhender la dette issue des régimes obligatoires de base de sécurité
 Dette issue des régimes de base
 
 <!-- tableau id=p040-t295 pages=40 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 31 décembre 2006 | 31 décembre 2007 | 31 décembre 2008 |
 | --- | --- | --- | --- |
@@ -1035,9 +1035,9 @@ En Md€
 | Etat (reprise de la dette BAPSA et déficit cumulé du FFIPSA) | 3,2 | 3,2 | 10,8 |
 | Total général | 95,9 | 102,4 | 109,1 |
 | Progression N/N-1 |  | 7% | 7% |
-<!-- /tableau -->
 
-Source :  Cour
+- **Source** : Cour
+<!-- /tableau -->
 
 La dette issue des régimes obligatoires de base atteignait 109,1 Md€ à la fin 2008, en progression de 14 % depuis la fin 2006.
 
@@ -1062,7 +1062,7 @@ a)  Relations avec la caisse des dépôts et consignations
 Les rapports entre l’ACOSS et la caisse des dépôts, partenaire financier historique du régime général, sont actuellement régis par la convention pluriannuelle 2006-2010, signée le 21 septembre 2006. En contrepartie d’une plus grande prévisibilité des tirages, celle-ci offre à l’ACOSS une palette de financements plus complète que ne le faisait la convention précédente, aux conditions tarifaires suivantes :
 
 <!-- tableau id=p041-t406 pages=41 -->
-Convention CDC-ACOSS de septembre 2006
+- **Titre** : Convention CDC-ACOSS de septembre 2006
 
 |  |  |
 | --- | --- |
@@ -1071,9 +1071,9 @@ Convention CDC-ACOSS de septembre 2006
 | › Avances prédéterminées de 7 à 13 j. | EONIA + 11,5 points de base |
 | › Avances à 24 h | EONIA + 15 points de base |
 | › Avances exceptionnelles en J pour J | EONIA + 40 points de base |
-<!-- /tableau -->
 
-Source :   ACOSS
+- **Source** : ACOSS
+<!-- /tableau -->
 
 En 2004, la caisse des dépôts avait déjà manifesté ses réticences à couvrir la totalité des besoins de financement correspondant au plafond d’avances voté par le Parlement. La reprise de la croissance des encours, après le transfert de dette décidé en 2004, ainsi que les perturbations provoquées sur les marchés par la crise des crédits hypothécaires américains, ont ravivé ces tensions à la fin 2007, pour déboucher fin 2008 sur une menace de dénonciation par la caisse de la convention de financement l’unissant à l’ACOSS.
 
@@ -1107,7 +1107,7 @@ l’ACOSS s’est tournée au second semestre 2008 vers l’Etat, qui a acheté 
 Après dix-huit mois de hausse des taux, de janvier 2006 à l’été 2007, l’année 2008 a connu une baisse des taux courts d’une ampleur et d’une rapidité inédites, à la suite des mesures prises par la Banque centrale européenne pour contrer les effets de la crise financière. Les coûts de financement de l’ACOSS ont de ce fait évolué de la manière suivante au cours des cinq dernières années :
 
 <!-- tableau id=p043-t363 pages=43 -->
-Coût de financement de la trésorerie de l’ACOSS
+- **Titre** : Coût de financement de la trésorerie de l’ACOSS
 
 |  | 2004 | 2005 | 2006 | 2007 | 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -1115,9 +1115,9 @@ Coût de financement de la trésorerie de l’ACOSS
 | › Coût moyen du financement ACOSS | EONIA + 8,1 pb | EONIA + 13 pb | EONIA + 7,8 pb | EONIA + 6,5pb | EONIA + 6,2 pb |
 | ›› Volume moyen des avances | 12,9 Md€ | 0,132 Md€ | 8,75 Md€ | 15,8 Md€ | 21,2 Md€ |
 | ››› Coût annuel | 280 M€ | 7,9 M€ | 271 M€ | 648 M€ | 834 M€ |
-<!-- /tableau -->
 
-Source :  ACOSS (taux EONIA pondéré par les montants empruntés)
+- **Source** : ACOSS (taux EONIA pondéré par les montants empruntés)
+<!-- /tableau -->
 
 En raison de la baisse spectaculaire des taux d’intérêt à court terme47, les charges d’intérêt pesant sur l’ACOSS devraient diminuer en 2009 (cf. infra).
 
@@ -1139,7 +1139,7 @@ Au total, le coût de ces financements bancaires a été transféré à l’Etat
 Coût du portage financier du déficit du régime agricole
 
 <!-- tableau id=p044-t408 pages=44 -->
-En M€
+- **Titre** : En M€
 
 |  | Encours moyen | Taux d'intérêt moyen | Charges financières | Surcoût par rapport à un financement à taux EONIA |
 | --- | --- | --- | --- | --- |
@@ -1147,9 +1147,9 @@ En M€
 | 2006 | 2 904 | 2,96% | 86,0 | 0,6 |
 | 2007 | 4 625 | 4,03% | 186,3 | 7,8 |
 | 2008 | 6 159 | 4,75% | 282,6 | 44,9 |
-<!-- /tableau -->
 
-Source :  Cour
+- **Source** : Cour
+<!-- /tableau -->
 
 Pour l’année 2009, la CCMSA, désignée par la LFSS comme successeur du FFIPSA dans sa fonction de gestion de la trésorerie et de financement du régime des exploitants agricoles, a négocié avec le syndicat bancaire une ouverture de crédit à court terme de 2,5 Md€, dont les conditions apparaissent encore moins favorables que l’emprunt 2008. Négociées à l’automne 2008, dans un marché fortement perturbé, elles sont le reflet des difficultés rencontrées par les établissements bancaires dans leur recherche de liquidité.
 
@@ -1185,7 +1185,7 @@ L’alourdissement des frais de financement plaiderait plutôt pour une distinct
 Plus généralement, le tableau suivant fait ressortir les conditions financières des conventions signées par le régime général, le régime agricole, les régimes spéciaux et la CADES pour le financement de leurs avances de trésorerie ou d’emprunt à court terme.
 
 <!-- tableau id=p046-t376 pages=46 -->
-Conditions octroyées dans les conventions de financement court terme*
+- **Titre** : Conditions octroyées dans les conventions de financement court terme*
 
 | Organisme | Financeur | Conditions financières |
 | --- | --- | --- |
@@ -1194,9 +1194,9 @@ Conditions octroyées dans les conventions de financement court terme*
 | ›› CANSSM | Caisse des dépôts | EONIA + 50 pb jusqu’à 75 M€. Au delà de 75 M€, EONIA + 100 pb |
 | ›› CNIEG | Dexia CLF Banque | EONIA + 3,5 pb (découvert en compte courant) EURIBOR 1, 2, 3 ou 6 mois + 1,5 pb (crédit trésorerie) |
 | ›› CPRSNCF | Sncf (jusqu’en février 2009) Syndicat bancaire (après février 2009) | EONIA « sec » jusqu’en février 2009 600 M€ à EURIBOR + 5 pb et 900 M€ à EURIBOR + 20 pb |
-<!-- /tableau -->
 
-Source :   Cour Note :(*) hors conditions obtenues pour les émissions de billets de trésorerie.
+- **Source** : Cour Note :(*) hors conditions obtenues pour les émissions de billets de trésorerie.
+<!-- /tableau -->
 
 La juxtaposition de régimes déficitaires et de régimes bénéficiaires est par ailleurs synonyme de coûts d’opportunité pour l’ensemble du système, comme le montre l’exemple de la CNRACL : les disponibilités de la caisse de retraite des collectivités locales, qui atteignaient près de 1,3 Md€ à la fin 2008, ont un rendement légèrement inférieur à EONIA, alors que le régime général est contraint de payer une marge par rapport au taux au jour le jour pour couvrir son besoin de financement.
 
@@ -1236,16 +1236,16 @@ Sur les trois derniers exercices, les ressources affectées à la CADES se sont 
 Résultats 2006-2008 de la CADES
 
 <!-- tableau id=p048-t377 pages=48 -->
-En M€
+- **Titre** : En M€
 
 |  | 2006 | 2007 | 2008 |
 | --- | --- | --- | --- |
 | Produit de la CRDS | 5 479 | 5 681 | 5 980 |
 | Charges financières | -2 661 | -3 101 | -3 093 |
 | Résultat (amortissement) | 2 815 | 2 578 | 2 885 |
-<!-- /tableau -->
 
-Source :   CADES
+- **Source** : CADES
+<!-- /tableau -->
 
 L’objectif d’amortissement de la dette inscrit dans la LFSS pour 2009 est de 4 Md€. D’après les simulations effectuées par la CADES début 2009, la dette (incluant la reprise de 26,9 Md€) avait un horizon médian de remboursement de 12 ans. Les simulations effectuées par la CADES reposaient encore en mars 2009 sur une prévision de croissance pour l’année de +0,5 %, loin des -3 % annoncés trois mois plus tard par le gouvernement.
 
@@ -1281,7 +1281,7 @@ En 2008, la somme des charges nettes d’intérêts et de l’amortis-sement de 
 Evolution des amortissements et des charges d’intérêt sur la période
 
 <!-- tableau id=p050-t213 pages=50 -->
-2006-2008 En M€
+- **Titre** : 2006-2008 En M€
 
 |  | 2006 | 2007 | 2008 |
 | --- | --- | --- | --- |
@@ -1292,9 +1292,9 @@ Evolution des amortissements et des charges d’intérêt sur la période
 | Total | 3 018 | 3 935 | 4 210 |
 | Amortissement de la dette CADES | 2 815 | 2 578 | 2 885 |
 | Amortissements + intérêts | 5 833 | 6 513 | 7 095 |
-<!-- /tableau -->
 
-Source :   Cour des comptes d’après les données des organismes
+- **Source** : Cour des comptes d’après les données des organismes
+<!-- /tableau -->
 
 ##### 2 – L’exposition au risque de taux
 
@@ -1373,7 +1373,7 @@ Evolution des dettes de l’Etat à l’égard des régimes de base de sécurit�
 sociale
 
 <!-- tableau id=p054-t212 pages=54 -->
-En M€
+- **Titre** : En M€
 
 |  | 31/12/2006 | 31/12/2007 | 31/12/2008 | Variation 2007/2008 |
 | --- | --- | --- | --- | --- |
@@ -1386,9 +1386,9 @@ En M€
 | Ensemble des régimes de base (A) + (B) |  |  |  |  |
 | › Dettes nettes en comptabilité après prise en compte des versements en période complémentaire | 8 565 | 5 269 | 5 918 | \+648 |
 | › dont dettes exigibles en fin d’exercice | 6 996 | 3 036 | 3 634 | \+597 |
-<!-- /tableau -->
 
-Source :   Comptabilité générale de l’Etat et état semestriel des sommes restant dues par l’Etat au 31 décembre 2008
+- **Source** : Comptabilité générale de l’Etat et état semestriel des sommes restant dues par l’Etat au 31 décembre 2008
+<!-- /tableau -->
 
 Si la progression des dettes d’ensemble (+0,6 Md€) a été limitée en 2008 par l’effet de l’apurement partiel de dettes anciennes à l’égard de certains régimes spéciaux et de non salariés, à hauteur de 0,8 Md€, celles qui concernent le régime général ont augmenté de 1,3 Md€.
 
@@ -1407,7 +1407,7 @@ rurale (0,6 Md€), contrats d’apprentissage (0,5 Md€) et de professionnali-
 Evolution des dettes exigibles à l’égard du régime général
 
 <!-- tableau id=p055-t243 pages=55 -->
-En M€
+- **Titre** : En M€
 
 |  | 2007 | 2008 | Variation |
 | --- | --- | --- | --- |
@@ -1525,7 +1525,7 @@ Le taux d’évolution correspondant à l’ONDAM voté a ainsi été supérieur
 ONDAM : base, taux d’évolution et montants votés
 
 <!-- tableau id=p060-t464 pages=60 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Base | Taux d’évolution | Montants votés |
 | --- | --- | --- | --- |
@@ -1536,9 +1536,9 @@ En Md€
 | Contribution de l’assurance maladie aux dépenses en établissements et services pour personnes handicapées | 7,0 | \+ 5,3 % | 7,4 |
 | Dépenses relatives aux autres modes de prise en charge | 0,9 | \+ 2,0 % | 0,9 |
 | ONDAM | 147,9 | \+ 2,8 % | 152,0 |
-<!-- /tableau -->
 
-Source :  Direction de la sécurité sociale 62. Le rapport économique, social et financier annexé au projet de loi de finances pour 2008 prévoyait une augmentation de 1,6 % de l’indice des prix à la consommation. Selon les données de l’INSEE, le taux constaté finalement a atteint 2,8%.
+- **Source** : Direction de la sécurité sociale 62. Le rapport économique, social et financier annexé au projet de loi de finances pour 2008 prévoyait une augmentation de 1,6 % de l’indice des prix à la consommation. Selon les données de l’INSEE, le taux constaté finalement a atteint 2,8%.
+<!-- /tableau -->
 
 <!-- p. 61 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
@@ -1558,7 +1558,7 @@ Selon les données issues des comptes des régimes, les réalisations au titre d
 ONDAM 2008– Réalisations
 
 <!-- tableau id=p061-t460 pages=61 -->
-En Md€
+- **Titre** : En Md€
 
 | Sous-objectifs | Réalisations |  | Taux d’évolution › 64 constatés |  | Ecart par rapport à l’objectif |
 | --- | --- | --- | --- | --- | --- |
@@ -1569,9 +1569,9 @@ En Md€
 | Contribution de l’assurance maladie aux dépenses en établissements et services pour personnes handicapées | 7,4 |  | 5,3 % |  | 0,0 |
 | Dépenses relatives aux autres modes de prise en charge | 0,9 |  | 3,4 % |  | 0,0 |
 | ONDAM | 152,9 |  | 3,4 % |  | 0,9 |
-<!-- /tableau -->
 
-Source :   Commission des comptes de la sécurité sociale, juin 2009
+- **Source** : Commission des comptes de la sécurité sociale, juin 2009
+<!-- /tableau -->
 
 [^63]: 63 . Franchise de 50 centimes par boite de médicaments et par acte d’auxiliaire médical et de 2 € par acte de transport. 64. Les taux d’évolution sont ici rapportés aux réalisations de 2007.
 
@@ -1586,7 +1586,7 @@ Taux d’évolution annuel constaté des dépenses du champ de l’ONDAM
 et dépassement annuel de l’ONDAM
 
 <!-- tableau id=p062-t243 pages=62 -->
-En Md€ courants
+- **Titre** : En Md€ courants
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1594,9 +1594,9 @@ En Md€ courants
 | ONDAM voté | 112,8 | 123,5 | 129,7 | 134,9 | 140,7 | 144,8 | 152,0 |
 | Evolution des dépenses constatées | \+7,1 % | \+6,4 % | \+4,9 % | \+4,0 % | \+3,2 % | \+4,0 % | \+3,4 % |
 | Dépassement annuel de l’ONDAM | 3,9 | 0,6 | 0,5 | 0,2 | 1,4 | 2,8 | 0,9 |
-<!-- /tableau -->
 
-Source :   Direction de la sécurité sociale
+- **Source** : Direction de la sécurité sociale
+<!-- /tableau -->
 
 #### D – Perspectives pour l’ONDAM de 2009
 
@@ -1618,7 +1618,7 @@ Selon les estimations du ministère de la santé, les économies liées aux fran
 En revanche, le degré de réalisation des économies n’est que partiel sur d’autres postes, notamment sur la maîtrise médicalisée.
 
 <!-- tableau id=p063-t232 pages=63 -->
-ONDAM 2008– Economies réalisées sur les soins de ville
+- **Titre** : ONDAM 2008– Economies réalisées sur les soins de ville
 
 | Mesures | Montants attendus | Réalisations 2008 |
 | --- | --- | --- |
@@ -1639,9 +1639,9 @@ ONDAM 2008– Economies réalisées sur les soins de ville
 | - dont mesures structurelles | 100 | 0 |
 | - dont baisse de prix génériques | 90 | 55 |
 | Total | 2920 | 2 135 |
-<!-- /tableau -->
 
-Source :   Direction de la sécurité sociale.* nd : non disponible à la date de l’enquête
+- **Source** : Direction de la sécurité sociale.* nd : non disponible à la date de l’enquête
+<!-- /tableau -->
 
 Les estimations de la CNAMTS portent, quant à elles, sur des montants supérieurs s’agissant de la maîtrise médicalisée (483 M€), en particulier en ce qui concerne les produits de santé (328 M€).
 
@@ -1683,16 +1683,16 @@ L’ONDAM hospitalier comporte des dépenses non régulées, dont les montants o
 ONDAM hospitalier – dépenses non régulées prévues
 
 <!-- tableau id=p065-t247 pages=65 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2005 | 2006 | 2007 | 2008 |
 | --- | --- | --- | --- | --- |
 | Hôpitaux | 507 | 517 | 525 | 525 |
 | Cliniques | 270 | 237 | 240 | 234 |
 | Total | 777 | 754 | 765 | 759 |
-<!-- /tableau -->
 
-Source :   Direction de la sécurité sociale
+- **Source** : Direction de la sécurité sociale
+<!-- /tableau -->
 
 Ces dépenses non régulées portent principalement sur la rémunération des hôpitaux et cliniques privées au titre des séjours effectués par les patients relevant de régimes de protection sociale étrangers, dans le cadre de conventions internationales passées entre la France et les états concernés (508 M€ constatés en 2008 pour le régime général).
 
@@ -1725,7 +1725,7 @@ Le tableau ci-dessous détaille par catégories les dépenses régulées, en fai
 ONDAM hospitalier 2008 – dépenses régulées
 
 <!-- tableau id=p066-t365 pages=66 -->
-En M€
+- **Titre** : En M€
 
 |  | Base de référence | Objectif arrêté | Taux d’évolution |
 | --- | --- | --- | --- |
@@ -1737,9 +1737,9 @@ En M€
 | - dont OQN | 1 917 | 2 002 | 4,5 % |
 | FMESPP | 376 | 300 | - 20 % |
 | ONDAM hospitalier champ régulé | 64 756 | 66 816 | 3,2 % |
-<!-- /tableau -->
 
-Source :   Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Le taux d’évolution retenu prend en compte principalement les prévisions des dépenses des hôpitaux et cliniques privées et des économies prévisionnelles (404 M€).
 
@@ -1749,7 +1749,7 @@ Le taux d’évolution retenu prend en compte principalement les prévisions des
 Economies attendues - ONDAM hospitalier 2008
 
 <!-- tableau id=p067-t202 pages=67 -->
-En M€
+- **Titre** : En M€
 
 |  | Objectifs | Montants attendus |
 | --- | --- | --- |
@@ -1761,9 +1761,9 @@ En M€
 | ODAM |  | 67 |
 | OQN |  | 9 |
 | Total |  | 404 |
-<!-- /tableau -->
 
-Source :   DSS et DHOS
+- **Source** : DSS et DHOS
+<!-- /tableau -->
 
 Les économies ainsi retenues sur l’ODMCO consistent en une régulation sur le prix des médicaments onéreux financés en sus de la T2A (109 M€)72, le reste correspondant principalement à des économies de gestion attendues des établissements (dont 150 M€ au titre de la réorientation de l’activité de l’hospitalisation complète vers la chirurgie ambulatoire).
 
@@ -1796,7 +1796,7 @@ Pour autant, l’ONDAM hospitalier pour 2008 a fait l’objet d’un dépassemen
 ONDAM hospitalier 2008 – Réalisations
 
 <!-- tableau id=p068-t414 pages=68 -->
-En M€
+- **Titre** : En M€
 
 |  | Montants des objectifs | Réalisations | Ecart par rapport à l’objectif |
 | --- | --- | --- | --- |
@@ -1807,9 +1807,9 @@ En M€
 | - dont ODAM | 15 678 | 15 673 | - 5 |
 | - dont OQN | 2 002 | 2 070 | 67 |
 | ONDAM hospitalier champ régulé | 66 516 | 66 742 | 226 |
-<!-- /tableau -->
 
-Source :   Cour des comptes, d’après données ATIH
+- **Source** : Cour des comptes, d’après données ATIH
+<!-- /tableau -->
 
 La part du dépassement attribuable aux cliniques (111 M€, pour un montant total de prestations de 11,5 Md€) est, elle, quasiment égale à celle des hôpitaux (122 M€, pour un montant total de prestations de 55,2 Md€).
 
@@ -1849,16 +1849,16 @@ C’est au regard de cet OGD que se manifestent des écarts par rapport aux mont
 Objectif global de dépenses – prévisions et réalisations 2008
 
 <!-- tableau id=p070-t379 pages=70 -->
-En Md€
+- **Titre** : En Md€
 
 |  | Personnes handicapées › Prévu | Personnes handicapées › Réalisé | Personnes handicapées › Ecart | Personnes âgées › Prévu | Personnes âgées › Réalisé | Personnes âgées › Ecart | Total › Prévu | Total › Réalisé | Total › Ecart |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OGD | 7,654 | 7,684 | 0,03 | 6,612 | 6,073 | -0,539 | 14,266 | 13,757 | -0,509 |
 | ONDAM médico-social | 7,376 | 7,376 |  | 5,523 | 5,523 | 0 | 12,899 | 12,899 | 0 |
 | Apport financier CNSA | 0,278 | 0,308 | 0,03 | 1,089 | 0,550 | -0,539 | 1,367 | 0,858 | -0,509 |
-<!-- /tableau -->
 
-Source :   CNSA
+- **Source** : CNSA
+<!-- /tableau -->
 
 Il apparaît ainsi une sous-consommation globale de l’ordre de 509 M€, attribuable au secteur des personnes âgées, induisant un apport financier de la caisse nationale de solidarité pour l’autonomie (CNSA) moindre que prévu. Cette sous-consommation se concentre sur le secteur des personnes âgées (539 M€, soit plus de 8 % de l’objectif retenu).
 
@@ -1984,7 +1984,7 @@ Ces anomalies peuvent être classées en cinq catégories (voir tableau ci-desso
 Typologie des anomalies et montant des cotisations et contributions dues et non payées relevées lors des contrôles de la Cour des comptes (2007)
 
 <!-- tableau id=p077-t459 pages=77 -->
-En K€
+- **Titre** : En K€
 
 |  | Erreur sur régime applicable | Vacataires | Exonérations pour frais professionnels | Avantages en nature | Action sociale | Total | Pourcentage |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1997,9 +1997,9 @@ En K€
 | Equipement | 0 | 0 | 157 | Non chiffré | 0 | 157 | 3,2% |
 | Total | 919 | 47 | 4 034 | 135 | 3 | 5 138 | 100,00% |
 | Pourcentage | 18% | 1% | 78,5% | 2,6% | 0,1% |  |  |
-<!-- /tableau -->
 
-Source :   Cour des comptes NB : La mention non chiffré signifie que des anomalies ont été relevées mais que leur montant n’a pu être évalué ; ND signifie non disponible.
+- **Source** : Cour des comptes NB : La mention non chiffré signifie que des anomalies ont été relevées mais que leur montant n’a pu être évalué ; ND signifie non disponible.
+<!-- /tableau -->
 
 <!-- p. 78 -->
 
@@ -2159,7 +2159,7 @@ Il y avait fin 2008 733 organismes de sécurité sociale contre 1 077 en 1998. L
 <!-- entete-page: 86 COUR DES COMPTES -->
 
 <!-- tableau id=p088-t202 pages=88 -->
-Les organismes de sécurité sociale en 2009
+- **Titre** : Les organismes de sécurité sociale en 2009
 
 |  |  |  | Organismes de sécurité sociale › Fin 2007 | Organismes de sécurité sociale › Fin 2008 | Organismes de regroupement › Fin 2007 |  | Organismes de regroupement › Fin 2008 | Organismes conventionnés › Fin 2007 | Organismes conventionnés › Fin 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2184,9 +2184,9 @@ Les organismes de sécurité sociale en 2009
 | › | CNIEG |  | 1 | 1 |  |  |  |  |  |
 | › | Autres régimes spéciaux |  | 18 | 18 |  |  |  |  |  |
 | Total général |  | Fin 2007 : 808 |  |  |  | Fin 2008 : 733 |  |  |  |
-<!-- /tableau -->
 
-Source :  DSS, CNAMTS, CNAF, CNAVTS, ACOSS, retraitement Cour.
+- **Source** : DSS, CNAMTS, CNAF, CNAVTS, ACOSS, retraitement Cour.
+<!-- /tableau -->
 
 Hormis le réseau MSA, qui évolue désormais rapidement et, dans une moindre mesure, celui des URSSAF, le tableau semble montrer un certain immobilisme. En réalité, d’importantes évolutions sont, selon les cas, en œuvre, en cours de mise en œuvre ou en préparation dans les autres branches du régime général.
 
@@ -2230,7 +2230,7 @@ La CCMSA a imaginé un processus de fusion lente, consistant à créer en premie
 Sur les six caisses départementales, quatre sont appelées à fusionner avant le 1er avril 2010. Il ne restera alors que 35 organismes contre 88 en 2001. Au 1er janvier 2009, la situation était la suivante :
 
 <!-- tableau id=p090-t446 pages=90 -->
-L’organisation du réseau agricole au 1er janvier 2009
+- **Titre** : L’organisation du réseau agricole au 1er janvier 2009
 
 |  | Nombre d'organismes | Nombre de départements |
 | --- | --- | --- |
@@ -2241,9 +2241,9 @@ L’organisation du réseau agricole au 1er janvier 2009
 | Caisses départementales | 6 | 6 |
 | Caisses régionales anciennes* | 2 | 10 |
 | Total organismes | 39 | 96 |
-<!-- /tableau -->
 
-Source :  CCMSA et DSS, retraitement Cour *Il s'agit en fait de caisses qui n'ont jamais été départementales, à savoir la Corse et l'Ile de France
+- **Source** : CCMSA et DSS, retraitement Cour *Il s'agit en fait de caisses qui n'ont jamais été départementales, à savoir la Corse et l'Ile de France
+<!-- /tableau -->
 
 Dans les quatre réseaux, les regroupements d’organismes infra-départementaux (ou d’organismes départementaux dans le cas du réseau MSA) sont la démarche préalable indispensable à une amélioration de la productivité et de la qualité des travaux. Mais en eux-mêmes, ils ne sauraient suffire. En effet, du point de vue de la production, l’important réside dans la spécialisation des sites, éventuellement leur diminution, de façon à atteindre le niveau de qualité approprié au moindre coût.
 
@@ -2279,7 +2279,7 @@ Le titre de la plupart des indicateurs se suffit à lui-même. Toutefois, il fau
 <!-- entete-page: 90 COUR DES COMPTES -->
 
 <!-- tableau id=p092-t201 pages=92 -->
-Les principaux indicateurs d’alerte
+- **Titre** : Les principaux indicateurs d’alerte
 
 | CPAM | Taux réussite global CPG | Taux de rejet des dossiers à rembourser | Productivité du pôle production | Coût du bénéficiaire actif pondéré | Absentéisme maladie | Part des génériques remboursés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2304,9 +2304,9 @@ Les principaux indicateurs d’alerte
 | ›››››› 2005 | 74,% | 82,7% | 4,40% | 127,49 € | 4,02% | - |
 | ››››››› 2006 | 76,7% | 82,5% | 3,36% | 129,63 € | 3,65% | 6,1% |
 | ›››››› 2007 | - | 91,8% | 3,41% | 128,71 € | 3,54% | 7,5% |
-<!-- /tableau -->
 
-Source :   Caisses nationales, retraitements Cour.
+- **Source** : Caisses nationales, retraitements Cour.
+<!-- /tableau -->
 
 <!-- p. 93 -->
 
@@ -2570,7 +2570,7 @@ Le tableau qui suit détaille les résultats de ces deux branches pour 2007 et 2
 Taux de réussite global maladie et retraite (2007-2008)
 
 <!-- tableau id=p106-t201 pages=106 -->
-En %
+- **Titre** : En %
 
 | Branches › CGSS | Retraite › 2007 | Retraite › 2008 | Maladie › 2007 | Maladie › 2008 |
 | --- | --- | --- | --- | --- |
@@ -2579,16 +2579,16 @@ En %
 | Martinique | 85,0 | 80,2 | 76,3 | 78,0 |
 | Guyane | 77,8 | 66,3 | 55,9 | 76,0 |
 | Moyenne métropole | 93,9 | 90,1 | 73,6 | 71,6 |
-<!-- /tableau -->
 
-Source :   Caisses nationales et DSS
+- **Source** : Caisses nationales et DSS
+<!-- /tableau -->
 
 Les performances de la branche recouvrement étaient également décevantes, tout particulièrement pour ce qui concerne le recouvrement amiable (dont l’efficacité est reflétée par l’importance du « taux de récupération à 100 jours ») ou celui auprès des indépendants, comme le montre le tableau ci-après.
 
 Indicateurs du recouvrement (2007)
 
 <!-- tableau id=p106-t417 pages=106 -->
-En %
+- **Titre** : En %
 
 |  | Taux de reste à recouvrer 2006 | Taux de reste à recouvrer 2007 | Taux 2007 récupération à 100 jours | Reste à recouvrer ETI107 2007 |
 | --- | --- | --- | --- | --- |
@@ -2597,9 +2597,9 @@ En %
 | Guyane | 7,7 | 5,0 | 43,4 | 39,0 |
 | Réunion | 4,2 | 3,3 | 43,6 | 35,0 |
 | Moyenne métropole | 0,7 | 0,6 | 65,6 | 3,4 |
-<!-- /tableau -->
 
-Source :   ACOSS
+- **Source** : ACOSS
+<!-- /tableau -->
 
 Les performances dans la branche agricole ne font l’objet que d’un suivi partiel, encore non contrôlé. Les résultats devraient être encore plus décevants par rapport à ceux du réseau, le seul audit effectué sur cette gestion, relatif à la CGSS de la Guadeloupe, réalisé en 2007, ayant qualifié les résultats « d’alarmants ».
 
@@ -2635,7 +2635,7 @@ Les données relatives à la productivité de la branche maladie (soit près de 
 Productivité des différentes branches (base 100, moyenne métropole,
 
 <!-- tableau id=p108-t209 pages=108 -->
-données 2007109)
+- **Titre** : données 2007109)
 
 | CGSS | Retraite | Maladie | Recouvrement | Exploitants agricoles |
 | --- | --- | --- | --- | --- |
@@ -2643,9 +2643,9 @@ données 2007109)
 | Martinique | 66,0 | 105,9 | 35,7 | 21,3 |
 | Guyane | 29,4 | 76,2 | 33,1 | 31,2 |
 | Réunion | 43,5 | 164,9 | 88,9 | 66,6 |
-<!-- /tableau -->
 
-Source : CNAMTS, CNAVTS, ACOSS, CCMSA
+- **Source** : CNAMTS, CNAVTS, ACOSS, CCMSA
+<!-- /tableau -->
 
 ##### 3 – La volatilité des résultats
 
@@ -2654,7 +2654,7 @@ Ces performances paraissent dans l’ensemble insuffisantes, même s’il convie
 Evolution du taux de réussite CPG pour la branche retraite
 
 <!-- tableau id=p108-t465 pages=108 -->
-En %
+- **Titre** : En %
 
 |  | 2006 | 2007 | 2008 |
 | --- | --- | --- | --- |
@@ -2663,9 +2663,9 @@ En %
 | Martinique | 76,0 | 85,0 | 80,2 |
 | Guadeloupe | 53,9 | 55,1 | 50,2 |
 | Moyenne métropole | 94,0 | 93,9 | 90,1 |
-<!-- /tableau -->
 
-Source :   CNAVTS
+- **Source** : CNAVTS
+<!-- /tableau -->
 
 #### B – L’appui apporté par les caisses nationales
 
@@ -2795,28 +2795,28 @@ Autour des valeurs moyennes indiquées par le premier tableau ci-après, les éc
 <!-- entete-page: 118 COUR DES COMPTES -->
 
 <!-- tableau id=p117-t193 pages=117 -->
-Valeurs moyennes pour les principaux indicateurs
+- **Titre** : Valeurs moyennes pour les principaux indicateurs
 
 |  | PM/ 10 lits | PNM/ 10 lits | PMCT | Taux d’occupation |
 | --- | --- | --- | --- | --- |
 | Pn | 1,76 | 12,7 | 2 350 € | 85 % |
 | ChO | 1,39 | 12 | 2 994 € | 75 % |
 | Maternité | 2,45 | 18,7 | 1 809 € | 71 % |
+
+- **Source** : Cour et CRC
 <!-- /tableau -->
 
-Source :  Cour et CRC
-
 <!-- tableau id=p117-t299 pages=117 -->
-Ampleur des écarts entre les hôpitaux
+- **Titre** : Ampleur des écarts entre les hôpitaux
 
 |  | nombre de GHS codés | PM/lit | PNM/lit | séjours/lit | PMCT | DMS | Recette/lit | Taux occup. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pn. | 1 à 2 | 1 à 10 | 1 à 3 | 1 à 4 | 1 à 3,3 | 1 à 4 | 1 à 2 | 1 à 3 |
 | › Ch.O | 1 à 3 | 1 à 8 | 1 à 3 | 1 à 3 | 1 à 2,5 | 1 à 3 | 1 à 3 | 1 à 2 |
 | ›› Mate. | 1 à 16 | 1 à 5 | 1 à 4 | 1 à 4 | 1 à 4 | 1 à 2 | 1 à 3,4 | 1 à 3,3 |
-<!-- /tableau -->
 
-Source :  Cour et CRC  (rapport entre les valeurs maximales et minimales)
+- **Source** : Cour et CRC (rapport entre les valeurs maximales et minimales)
+<!-- /tableau -->
 
 Ni la taille des établissements ni la qualité de CHU n’expliquent de tels écarts. Dans les maternités, ceux-ci ne s’expliquent que partiellement par le niveau de technicité et les normes qui s’y attachent.
 
@@ -2831,7 +2831,7 @@ Il est intéressant de comparer ces disparités avec les situations financières
 L’ORGANISATION DE L’HOPITAL 119
 
 <!-- tableau id=p118-t195 pages=118 -->
-Résultats « économiques » comparés du MCO et des services (2006)120
+- **Titre** : Résultats « économiques » comparés du MCO et des services (2006)120
 
 |  | MCO | Pn. | Ch.O. | Mate. |
 | --- | --- | --- | --- | --- |
@@ -2850,9 +2850,9 @@ Résultats « économiques » comparés du MCO et des services (2006)120
 | ›› Aulnay | 14,1% | 42,8% | -24,8% | 30,7% |
 | › Drôme Nord | 15,3% |  | -6,7% | 26,5% |
 | › Mâcon | 18% | 23,6% | -13,9% | 27,9% |
-<!-- /tableau -->
 
-Source :  CRC et Cour Note de lecture : à Bayonne, l’activité globale de l’établissement en MCO donne lieu à un résultat excédentaire (+9,7 %) ; mais sur les trois composantes examinées deux sont déficitaires, seule la pneumologie étant excédentaire.
+- **Source** : CRC et Cour Note de lecture : à Bayonne, l’activité globale de l’établissement en MCO donne lieu à un résultat excédentaire (+9,7 %) ; mais sur les trois composantes examinées deux sont déficitaires, seule la pneumologie étant excédentaire.
+<!-- /tableau -->
 
 Dans le cas particulier des CHU (ci-dessous), la signification des chiffres est réduite du fait de la difficulté de répartir entre les services les recettes perçues au titre des missions d’enseignement et de recherche (MERRI). Or ces recettes n’ont été ventilées que pour les deux établissements les plus importants de l’échantillon (Hospices civils de Lyon et CHU de Lille, marqués d’un astérisque dans le tableau).
 
@@ -2864,7 +2864,7 @@ Dans le cas particulier des CHU (ci-dessous), la signification des chiffres est 
 Résultats économiques MCO et services dans les CHU (2006)121
 
 <!-- tableau id=p119-t195 pages=119 -->
-En %
+- **Titre** : En %
 
 |  | MCO | Pn. | Ch.O. | Mate. |
 | --- | --- | --- | --- | --- |
@@ -2873,9 +2873,9 @@ En %
 | › CHU Lille* | -4,1 % | -8,5 % | -14,05 % | \+ 0,3 % |
 | ›› CHU Angers | \+3 % | -0,6 % | \+19,5 % | -9,4 % |
 | › CHU Poitiers | \+12,4 % | -8,4 % | -0,3 % | -25,2 % |
-<!-- /tableau -->
 
-Source :  CHU, CRC et Cour
+- **Source** : CHU, CRC et Cour
+<!-- /tableau -->
 
 En moyenne, les trois services étudiés représentent de l’ordre du quart des recettes d’activité de l’établissement, ce qui explique que les résultats desdits services puissent être de signe contraire à celui du résultat de l’activité MCO dans son ensemble, comme c’est le cas à Bar-le-Duc. On voit qu’il n’est pas rare que les trois services soient simultanément déficitaires dans un même établissement. Les déficits peuvent être considérables : ils représentent de 20 à 75 % des recettes dans le tiers des services de chirurgie orthopédique de l’échantillon, ils sont forts dans les 2/3 des maternités (ils dépassent 100 % dans certains CH des zones peu peuplées).
 
@@ -2886,15 +2886,15 @@ b)  Corrélations entre résultats, dépenses et recettes
 Comme le montre le tableau qui précède, l’ampleur des déficits n’est pas fonction de la taille de l’établissement ou du service, ni vraiment du volume d’activité : s’il est vrai qu’une très faible activité peut ne pas compenser les coûts fixes, une forte activité n’est pas gage de santé financière. Les recettes sont multifactorielles, dépendant notamment -pour se limiter aux facteurs organisationnels- des durées de séjour et des
 
 <!-- tableau id=p119-t650 pages=119 -->
-\121. L’incidence des MERRI apparaît ainsi : un calcul qui n’aurait pas intégré les MERRI donnerait par exemple, pour Lyon et Lille, les résultats suivants :
+- **Titre** : 121. L’incidence des MERRI apparaît ainsi : un calcul qui n’aurait pas intégré les MERRI donnerait par exemple, pour Lyon et Lille, les résultats suivants :
 
 |  | MCO | Pn. | Ch.O. | Mate. |
 | --- | --- | --- | --- | --- |
 | HC Lyon | - 18,6% | - 39,6% | - 61% | - 22,7% |
 | › CHU Lille | - 25,4% | - 22,7 % | - 26,7% | - 18,3% |
-<!-- /tableau -->
 
-Source :   Données CHU et Cour.
+- **Source** : Données CHU et Cour.
+<!-- /tableau -->
 
 <!-- p. 120 -->
 
@@ -2974,16 +2974,16 @@ dépenses de personnel. Mais comme ces efforts se heurteront à des difficultés
 Dans l’échantillon de l’enquête122, on voit que pour générer la même recette T2A, le même nombre de journées ou de lits dans la même spécialité, il faut à certains hôpitaux quatre fois plus de médecins qu’à d’autres, jusqu’à 15 fois dans les maternités. Le tableau ci-dessous donne l’exemple des urgences pour les personnels non médicaux, dont les infirmières et aides soignants :
 
 <!-- tableau id=p122-t315 pages=122 -->
-Urgences : productivité du personnel non médical
+- **Titre** : Urgences : productivité du personnel non médical
 
 |  | PNM/5000passages | IDE+AS/5000 passages | Coût d’une ligne de garde (€) |
 | --- | --- | --- | --- |
 | Moyenne | 8,9 | 6,4 | 85 629 |
 | Minimum | 4,9 | 3,3 | 16 443 |
 | Maximum | 27,3 | 16,1 | 199 174 |
-<!-- /tableau -->
 
-Source :  Cour/CRC
+- **Source** : Cour/CRC
+<!-- /tableau -->
 
 De la même façon, si l’on considère le ratio effectifs (soignants et non soignants)/recettes, de grandes disparités sont constatées entre établissements de même catégorie et entre services d’un même établissement. On le vérifie dans le tableau ci-dessous, qui détaille la productivité des personnels médicaux et non médicaux par service, à partir de données recueillies dans le cadre de l’enquête. Pour compléter et parfois nuancer ce constat, ces données ont été rapprochées des valeurs moyennes de l’établissement telles que calculées par l’ATIH pour le « diagnostic flash »123, ainsi que des valeurs observées pour la médiane de la catégorie d’établissements. La comparaison de ces deux séries de données montre de fortes convergences entre ces deux classements.
 
@@ -2995,7 +2995,7 @@ Comme on le voit, des écarts significatifs par rapport à la moyenne existent d
 <!-- entete-page: 124 COUR DES COMPTES -->
 
 <!-- tableau id=p123-t192 pages=123 -->
-Productivité des médecins (PM)* et soignants non médecins (PNM) 2006
+- **Titre** : Productivité des médecins (PM)* et soignants non médecins (PNM) 2006
 
 |  | PM/5 M€ T2A › Par service Enquête Cour › Pn. | PM/5 M€ T2A › Par service Enquête Cour › Ch.O. | PM/5 M€ T2A › Par service Enquête Cour › Mate. | PM/5 M€ T2A › Diagnostic Flash › Moyenne de l'hôpital | PM/5 M€ T2A › Diagnostic Flash › Médiane catégorie d’étab. | PNM/5 M€ T2A › Par service Enquête Cour › Pn. | PNM/5 M€ T2A › Par service Enquête Cour › Ch.O. | PNM/5 M€ T2A › Par service Enquête Cour › Mate. | PNM/5 M€ T2A › Diagnostic Flash › Moyenne de l'hôpital | PNM/5 M€ T2A › Diagnostic Flash › médiane catégorie d’étab. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3006,9 +3006,9 @@ Productivité des médecins (PM)* et soignants non médecins (PNM) 2006
 | CHU Lille | 4.20 | 7.77 | 11.60 | NR | 6,33 | 51.89 | 47.83 | 66.67 | 44,4 | 42,3 |
 | Nemours124 | - | 7.20 | - | 9,6 | 6,64 | - | 44.49 | - | 42,6 | 43,7 |
 | Lannemezan | - | 4.55 | 23.95 | 7,76 | 6,64 | - | 53.12 | 116.40 | 51,8 | 43,7 |
-<!-- /tableau -->
 
-Source :  ATIH, CRC et Cour * y compris les internes
+- **Source** : ATIH, CRC et Cour * y compris les internes
+<!-- /tableau -->
 
 Les deux tiers des établissements de l’échantillon ont au moins un service où la productivité médicale ou non médicale est fortement inférieure à la moyenne. En revanche, les cumuls d’indicateurs défavorables sur plusieurs services dans un même CH sont peu fréquents. Seuls deux hôpitaux de l’échantillon affichent une productivité des médecins notablement inférieure à la moyenne dans les trois services à la fois, qu’elle soit mesurée en termes d’effectifs par lits ou rapportée aux recettes T2A. Pour les soignants non médecins, aucun établissement n’est dans ce cas.
 
@@ -3087,16 +3087,16 @@ complément de rémunération. Elles ajoutent leurs coûts à la lourdeur d’un
 Coût de la permanence des soins par séjour (39 CH)127
 
 <!-- tableau id=p127-t249 pages=127 -->
-En €
+- **Titre** : En €
 
 |  | Pneumologie | Chir. Ortho. | Maternité |
 | --- | --- | --- | --- |
 | Moyenne | 21,39 | 47,90 | 43,33 |
 | Minimum | 0,25 | 0,47 | 13,54 |
 | Maximum | 68,26 | 109,53 | 143,33 |
-<!-- /tableau -->
 
-Source :   CRC
+- **Source** : CRC
+<!-- /tableau -->
 
 * *   * Au total, le plus souvent, le problème des hôpitaux est moins la quantité de leurs moyens que leur utilisation au bon endroit et au bon moment. Cela relève naturellement d’une bonne répartition entre les ressources et les activités mais, à activités données, c’est aussi pour chaque établissement un problème d’organisation interne.
 
@@ -3121,16 +3121,16 @@ L’enquête a relevé, soit l’existence d’inadéquations temporelles, soit 
 Les blocs opératoires, notamment, sont un lieu de concentration de ces inadéquations, alors même qu’ils doivent être par excellence le lieu de l’efficience et qu’ils ont été particulièrement étudiés par la MEAH. Ils représentent au demeurant une part déterminante du coût des séjours (40 % pour la chirurgie orthopédique dans l’échantillon) et ils mobilisent, en la personne des infirmières anesthésistes (IADE) et des infirmières de bloc opératoire (IBODE), une ressource limitée.
 
 <!-- tableau id=p128-t554 pages=128 -->
-Blocs : effectifs IADE et IBODE pour 5 000 actes
+- **Titre** : Blocs : effectifs IADE et IBODE pour 5 000 actes
 
 |  | IADE/5 000 actes | IBODE/5 000 actes | IADE + IBODE |
 | --- | --- | --- | --- |
 | Moyenne | 11,17 | 13,72 | 24,89 |
 | Minimum | 4,64 | 4,73 | 11,47 |
 | Maximum | 30,13 | 22,69 | 49,67 |
-<!-- /tableau -->
 
-Source :  CRC
+- **Source** : CRC
+<!-- /tableau -->
 
 A Tarbes, Decazeville, Belfort-Montbéliard, Romorantin-Lanthenay entre beaucoup d’autres, les horaires d’ouverture des blocs et leur taux d’occupation sont éloignés des valeurs cibles retenues par le ministère (2 000 heures par an et par salle pour les premiers, 75-80 % pour le second). Le faible nombre d’actes effectués par salle plaide alors pour une première mesure d’organisation : la fermeture de quelques salles dans de nombreux hôpitaux, quitte, au besoin, à élargir les horaires d’ouverture pour celles qui resteront et à reconnaître que certaines décisions d’investissement parfois récentes n’étaient pas des mieux fondées (par exemple à Tarbes, avec la construction de dix nouvelles salles d’opérations, pour un coût de 16 M€, alors même que l’activité de chirurgie diminue continûment depuis 2004). Il est vrai que le coût de fonctionnement des salles est généralement méconnu dans les établissements.
 
@@ -3179,7 +3179,7 @@ Aux urgences, une part des problèmes est certes due aux insuffisances de la mé
 Dépense par passage130
 
 <!-- tableau id=p131-t366 pages=131 -->
-En €
+- **Titre** : En €
 
 |  | Dépense totale par passage | Dépense hors biologie et imagerie |
 | --- | --- | --- |
@@ -3187,14 +3187,14 @@ En €
 | Minimum | 94,95 | 55,34 |
 | Maximum | 315,15 | 222,68 |
 | Moyenne hors CHU | 185,20 | 129,93 |
-<!-- /tableau -->
 
-Source :  CRC
+- **Source** : CRC
+<!-- /tableau -->
 
 La situation pourrait être améliorée si l’accueil des patients veillait plus systématiquement à opérer des tris et à fractionner les flux. Cela aurait pour effet de diminuer les attentes aux urgences, qui sont un des fléaux de l’hôpital, mais probablement aussi de réduire les taux d’hospitalisation : quand ceux-ci sont élevés, ils peuvent résulter d’une défaillance de la fonction d’orientation.
 
 <!-- tableau id=p131-t561 pages=131 -->
-Taux d’hospitalisation après passage aux urgences
+- **Titre** : Taux d’hospitalisation après passage aux urgences
 
 |  |  |
 | --- | --- |
@@ -3203,9 +3203,9 @@ Taux d’hospitalisation après passage aux urgences
 | ›› Maximum | 42 % |
 | › Moyenne en CHU | 30,3 % |
 | › Moyenne hors CHU | 25 % |
-<!-- /tableau -->
 
-Source :  CRC 129. Le ticket modérateur, inférieur à l’hôpital pour les soins externes à celui appliqué aux soins de ville (voir infra chapitre VII, p. 194), reste parfois impayé. 130. Pour déterminer le coût moyen d’un passage aux urgences, les dépenses totales du service (directes, indirectes et de structure) ont été rapportées au nombre total de passages. Les dépenses relatives aux actes complémentaires de biologie et d’imagerie ont pu être isolées.
+- **Source** : CRC 129. Le ticket modérateur, inférieur à l’hôpital pour les soins externes à celui appliqué aux soins de ville (voir infra chapitre VII, p. 194), reste parfois impayé. 130. Pour déterminer le coût moyen d’un passage aux urgences, les dépenses totales du service (directes, indirectes et de structure) ont été rapportées au nombre total de passages. Les dépenses relatives aux actes complémentaires de biologie et d’imagerie ont pu être isolées.
+<!-- /tableau -->
 
 <!-- p. 132 -->
 
@@ -3222,7 +3222,7 @@ La solution passe, d’une part, par une meilleure organisation du service d’i
 Prescriptions d’analyses (B) et d’imagerie (Z) : coût par séjour et poids
 
 <!-- tableau id=p132-t494 pages=132 -->
-dans le PMCT
+- **Titre** : dans le PMCT
 
 |  | B + Z / séjours (€) › Pn. | B + Z / séjours (€) › Ch. | B + Z / séjours (€) › Maternité | B + Z / PMCT › Pn. | B + Z / PMCT › ChO | B + Z / PMCT › Maternité |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3231,9 +3231,9 @@ dans le PMCT
 | Maximum | 327,7 | 232,3 | 150,9 | 18,3% | 6,7 % | 10,3% |
 | Moyenne CHU | 201 | 169,7 | 100,1 | 11,8% | 5,1 % | 6,1 % |
 | Moyenne hors CHU | 122,7 | 80,3 | 51,1 | 5,5 % | 3,3% | 3 % |
-<!-- /tableau -->
 
-Source :  CRC
+- **Source** : CRC
+<!-- /tableau -->
 
 Là encore la forte dispersion des dépenses de prescription d’un hôpital à l’autre incite à penser qu’il y a matière à rationalisation. Il faut lutter notamment contre le phénomène de prescriptions quasi-automatiques, en partie dû à l’inexpérience des médecins juniors qui ont le premier contact avec le malade (le CH de Mâcon, par exemple, a prévu leur encadrement). Cette seconde précaution aurait également des conséquences économiques bénéfiques car les examens constituent une des causes de dérive des dépenses. La constitution d’un dossier médical unique partagé apparaît aussi comme un moyen de réduction des examens complémentaires redondants.
 
@@ -3660,7 +3660,7 @@ Comme l’indique le tableau ci-après, les EPS ont donc reçu moins de subventi
 Les investissements par types d’établissements et mode de financement
 
 <!-- tableau id=p156-t201 pages=156 -->
-En M€ (arrondi au chiffre supérieur)
+- **Titre** : En M€ (arrondi au chiffre supérieur)
 
 | Type d’établissement | ORPI cible | FMESPP cible | FMESPP versé | ONDAM cible | ONDAM versé |
 | --- | --- | --- | --- | --- | --- |
@@ -3668,9 +3668,9 @@ En M€ (arrondi au chiffre supérieur)
 | PSPH144 | 1 003 | 137 | 86 | 41,5 | 41 |
 | EPS | 7 256 | 862 | 533 | 395 | 376 |
 | Total | 9 812 | 1 410 | 1 018 | 439 | 418 |
-<!-- /tableau -->
 
-Source :  MAINH janvier 2009
+- **Source** : MAINH janvier 2009
+<!-- /tableau -->
 
 ##### 4 – Une gestion du plan peu rigoureuse
 
@@ -3755,7 +3755,7 @@ Le montant des dépenses du plan n’est pas connu précisément. La MAINH l’�
 Les montants d’investissement du plan Hôpital 2007
 
 <!-- tableau id=p160-t201 pages=160 -->
-En M€ (arrondis à l’euro supérieur)
+- **Titre** : En M€ (arrondis à l’euro supérieur)
 
 | Type Etablissement | ORPI plan cible | ORPI constaté (1) | Aide FMESPP versée | Aide ONDAM versée | Aides attribuées (FMESPP + ONDAM) | Montant final de l’investissement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3764,9 +3764,9 @@ En M€ (arrondis à l’euro supérieur)
 | EPS | 7 256 | 5 764 | 533 | 376 | 5 054 | 12 732 |
 | dont AP-HP | 494 | 8,3 | Non renseigné | Non renseigné | Non renseigné | 872 |
 | Total | 9 812 | 8 314 | 1 018 | 418 | 6 057 | 16 013 |
-<!-- /tableau -->
 
-Source :  MAINH janvier 2009147 (1) L’ORPI constaté correspond aux dépenses engagées par l’établissement
+- **Source** : MAINH janvier 2009147 (1) L’ORPI constaté correspond aux dépenses engagées par l’établissement
+<!-- /tableau -->
 
 Comme l’indique ce tableau, les établissements publics de santé (EPS) présentent l’écart le plus important entre les montants initialement prévus et les réalisations. Selon la MAINH, ils ont investi plus de 12,7 Md€ pour un montant d’aide notifié de 533 M€ en capital et 376 M€ en ONDAM soit l’équivalent de 5 Md€148. Ils ont donc financé 7,7 Md€ sur leurs fonds propres.
 
@@ -3787,14 +3787,14 @@ PLAN HOPITAL 2007 : LA RELANCE DES INVESTISSEMENTS IMMOBILIERS 163
 Le coût des 123 reconstructions
 
 <!-- tableau id=p161-t201 pages=161 -->
-En M€
+- **Titre** : En M€
 
 | Nombre opérations | ORPI - plan cible | ORPI - constaté | Montant final |
 | --- | --- | --- | --- |
 | 123 | 3 135 | 2 677 | 5 607 |
-<!-- /tableau -->
 
-Source :  MAINH 2009
+- **Source** : MAINH 2009
+<!-- /tableau -->
 
 Dans les régions examinées, on dénombre plusieurs reconstructions, terminées ou encore en cours :
 
@@ -3892,7 +3892,7 @@ Dans un contexte où la capacité d’autofinancement des EPS ne s’améliorait
 L’évolution du financement des investissements
 
 <!-- tableau id=p166-t201 pages=166 -->
-En M€
+- **Titre** : En M€
 
 | Libellé | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | Total 2003-2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3902,9 +3902,9 @@ En M€
 | Financements d'investissements (1)+(2)+(3) | 2 926 | 3 132 | 4 075 | 3 570 | 3 372 | 3 254 | 17 405 |
 | Dépenses d'investissement (hors placements budgétaires) | 3 129 | 3 646 | 4 418 | 4 794 | 5 345 | 5 617 | 23 822 |
 | Encours de la dette (situation au bilan) | 9 235 | 9 798 | 10 909 | 11 962 | 13 504 | 15 874 | 6 639 |
-<!-- /tableau -->
 
-Source :   DGFIP : données au 31 août 2008.
+- **Source** : DGFIP : données au 31 août 2008.
+<!-- /tableau -->
 
 Hors que les opérations du plan hôpital 2007 ne sont pas toutes terminées, même si les aides ont été versées en totalité, au fur et à mesure des travaux, les EPS continuent, voire commencent à rembourser des annuités d’emprunt. En outre, à partir de 2010, les premiers effets du plan hôpital 2012 se feront sentir. Au total, si les CAF ne s’améliorent pas significativement dans les années à venir, la situation financière des EPS risque de se dégrader encore plus.
 
@@ -4095,7 +4095,7 @@ Les travaux d’audit en organisation, menés notamment par la MEAH, révèlent 
 Economies intégrées dans la construction des campagnes hospitalières
 
 <!-- tableau id=p175-t505 pages=175 -->
-En M€
+- **Titre** : En M€
 
 |  | Economies totales | Dont transfert sur l’assuré | Taux de croissance de l’ONDAM hospitalier Toutes disciplines (objectif / base) | Taux « brut » ou taux de progression théorique des recettes des établissements (si les économies totales sont réalisées) |
 | --- | --- | --- | --- | --- |
@@ -4105,9 +4105,9 @@ En M€
 | 2008 | 405 | 0 | \+ 3,18 % | \+ 3,80 % |
 | 2009 | 303 | 0 | \+3,18 % | \+ 3,64 % |
 | Total | 2 778 | 460 |  |  |
-<!-- /tableau -->
 
-Source :   Cour
+- **Source** : Cour
+<!-- /tableau -->
 
 b)  Les arbitrages entre prix et volume
 
@@ -4126,7 +4126,7 @@ Ce cadrage financier avait d’abord pour objectif de limiter la croissance des 
 Taux de croissance de 2005 à 2008 (en dépenses d’assurance maladie)
 
 <!-- tableau id=p176-t392 pages=176 -->
-En %
+- **Titre** : En %
 
 |  | Taux de croissance valeur ODMCO › Secteurs public et privé | Taux de croissance volume DMI-MO › Secteurs public et privé | Taux de croissance volume base tarifs › Secteurs public et privé | Hausses tarifaires › public | Hausses tarifaires › privé |
 | --- | --- | --- | --- | --- | --- |
@@ -4134,9 +4134,9 @@ En %
 | 2006 | 2,04 | 11,8* | 2,6 | -1,00 | - 1,00 |
 | 2007 | 2,83 | 12,1 | 1,7 | 1,26 | 1,26 |
 | 2008 | 2,78 | 10,0 | 1,7 | 0,43 | 0,43 |
-<!-- /tableau -->
 
-Source :   Cour *Le taux de croissance réel est supérieur (+12,4 %) car des produits ont été sortis de la liste et transférés en tarifs pour 153 M€ en 2006.
+- **Source** : Cour *Le taux de croissance réel est supérieur (+12,4 %) car des produits ont été sortis de la liste et transférés en tarifs pour 153 M€ en 2006.
+<!-- /tableau -->
 
 Si l’activité dans certains établissements croît moins vite que le taux retenu nationalement (lors de la répartition des mesures nouvelles ONDAM), ils peuvent se trouver en difficulté financière, une grande partie des charges étant fixes (et inversement dans le cas contraire).
 
@@ -4166,15 +4166,15 @@ En réalité, la DAC a perdu sa fonction initiale et a été utilisée au niveau
 LA MISE EN ŒUVRE DE LA T2A : BILAN A MI PARCOURS 181
 
 <!-- tableau id=p178-t193 pages=178 -->
-Evolution de la DAC en 2006 et 2007
+- **Titre** : Evolution de la DAC en 2006 et 2007
 
 |  | Part DAC théorique | Part DAC en objectif | Taux d’évolution DAC | Taux d évolution Part tarifs (publics) |
 | --- | --- | --- | --- | --- |
 | 2006 | 65 % | 59,5 % | - 0,72 % | \+3,24 % |
 | 2007 | 50 % | 47,7 % | \+ 0,23 % | \+3,85 % |
-<!-- /tableau -->
 
-Source :   Cour
+- **Source** : Cour
+<!-- /tableau -->
 
 c)  La sortie du dispositif
 
@@ -4202,7 +4202,7 @@ Il n’en demeure pas moins que ce mécanisme par coefficient a fait bénéficie
 La mutation devant se faire à somme nulle pour l’assurance maladie, les tarifs nationaux du secteur public ont été recalculés à la baisse avant que soit calculé le nouveau coefficient de transition des établissements publics, selon la méthode utilisée en 2005 dans le secteur privé (recettes historiques/recettes théoriques, cf. encadré ci-dessus). En effet, faire disparaître la DAC, en appliquant les tarifs nationaux de 2007 (avant hausse tarifaire de la campagne 2008) à l’ensemble de l’activité produite, aurait généré un surcoût pour l’assurance maladie équivalent à ce qui n’avait pas été versé au cours des deux exercices précédents. Le passage à 100 % s’est donc traduit (avant hausse tarifaire de 2008 de +0,4 %) par une baisse de -3,7 % de l’enveloppe tarifaire (équivalant à -1 Md€171).
 
 <!-- tableau id=p179-t350 pages=179 -->
-Masse financière venant en diminution des tarifs en vigueur fin 2007
+- **Titre** : Masse financière venant en diminution des tarifs en vigueur fin 2007
 
 |  | Surplus mesures nouvelles sur les tarifs ex DG | Surplus mesures nouvelles sur les tarifs ex OQN | Calculs réalisés par la DHOS | Montant à récupérer pour équilibrer l’ONDAM lors du passage à 100% |
 | --- | --- | --- | --- | --- |
@@ -4212,9 +4212,9 @@ Masse financière venant en diminution des tarifs en vigueur fin 2007
 | Provisions en 2007 | 200 |  | 200 / 0,50 | - 400 |
 | Total à récupérer |  |  |  | 975 |
 | Total à récupérer avec évolution activité 2008 |  |  | 975 * 1,025 | 1 000 |
-<!-- /tableau -->
 
-Source :   ATIH
+- **Source** : ATIH
+<!-- /tableau -->
 
 d)  Une opacité source d’incompréhensions
 
@@ -4235,7 +4235,7 @@ En réalité, les établissements publics ont de facto autofinancé la croissanc
 Quel secteur a financé quoi ?
 
 <!-- tableau id=p180-t358 pages=180 -->
-En M€
+- **Titre** : En M€
 
 |  | ODMCO public | MIGAC publiques | T2A privée | T2A totale |
 | --- | --- | --- | --- | --- |
@@ -4244,9 +4244,9 @@ En M€
 | Objectif 2008 | 32 932 | 6 508 | 9 395 | 48 835 |
 | Différence | - 1 597 | \+ 1 557 | \+ 297 | \+ 257 |
 | Total public |  | - 40 | \+ 297 | \+ 257 |
-<!-- /tableau -->
 
-Source :   Cour (objectifs 2008/bases initiales 2005)
+- **Source** : Cour (objectifs 2008/bases initiales 2005)
+<!-- /tableau -->
 
 Méthode suivie
 
@@ -4354,16 +4354,16 @@ Des taux de couverture approximatifs et multiples
 Ces multiples incertitudes conduisent l’ATIH à calculer plusieurs taux de couverture, différents selon le périmètre de tarifs et de charges pris en compte, ainsi que l’expose le tableau ci-dessous.
 
 <!-- tableau id=p185-t259 pages=185 -->
-Taux de couverture des charges par les tarifs en 2006
+- **Titre** : Taux de couverture des charges par les tarifs en 2006
 
 |  | Etablissements ENCC | Etablissements ENCC › Secteur privé | Etablissements ENCC › Secteur public | Ensemble des 179 établissements › Secteur public |
 | --- | --- | --- | --- | --- |
 | Ratio 1 : Tarifs / Coûts (hors charges de structures) |  | 1,13 | 1,05 | 1,025 |
 | Ratio 2 : Tarifs / Coûts+charges de structures |  | 1,02 | 1,016 | 0,99 |
 | Ratio 3 : (Tarifs + recettes non déductibles des coûts)/ (Coûts +charges de structures) |  | 1,08 | 1,025 | 0,99 |
-<!-- /tableau -->
 
-Source :   ATIH (Activité 2006 * tarifs 2008 déflatés des hausses tarifaires 2007 et 2008)
+- **Source** : ATIH (Activité 2006 * tarifs 2008 déflatés des hausses tarifaires 2007 et 2008)
+<!-- /tableau -->
 
 Le constat principal est que le taux de couverture des charges par les tarifs apparaît donc difficile à cerner exactement, en raison de la construction imprécise de cet indicateur, pourtant essentiel.
 
@@ -4392,7 +4392,7 @@ De 2005 à 2007, cette masse a augmenté de 16,5 % (de 550 M€ à 640 M€) là
 Coefficients géographiques en 2007
 
 <!-- tableau id=p186-t463 pages=186 -->
-En M€ ou en %
+- **Titre** : En M€ ou en %
 
 | Régions | Coefficient géographique régional | Incidence (tous secteurs) | Poids relatif (tous secteurs) |
 | --- | --- | --- | --- |
@@ -4403,9 +4403,9 @@ En M€ ou en %
 | Martinique | 1,25 | 46 | 7% |
 | Réunion | 1,30 | 107 | 17% |
 | Total |  | 641 | 100% |
-<!-- /tableau -->
 
-Source :   DHOS
+- **Source** : DHOS
+<!-- /tableau -->
 
 En raison d’incertitudes méthodologiques, doublées de distorsions liées à l’application de coefficients géographiques, la Cour n’a ainsi pas été en mesure de déterminer dans quelle mesure les charges de GHM étaient bien couvertes par la composante tarifaire de la T2A (GHS). Or, une dégradation dans le temps de la couverture des GHM par les GHS pourrait -pour partie au moins- expliquer la dégradation de la situation financière de nombre d’établissements.
 
@@ -4431,7 +4431,7 @@ LA MISE EN ŒUVRE DE LA T2A : BILAN A MI PARCOURS 191
 ou à la baisse, ce qui a entraîné des redéploiements de ressources entre catégories d’établissements, comme l’illustre le tableau ci-dessous.
 
 <!-- tableau id=p188-t229 pages=188 -->
-Effets de la disparition du taux de conversion
+- **Titre** : Effets de la disparition du taux de conversion
 
 | Catégorie d'établissements | Nombre d'établissements en 2007 | Taux de conversion appliqué en 2006 | Différence entre TC 2006 et taux moyen constaté 2007 | Différence en M€ |
 | --- | --- | --- | --- | --- |
@@ -4440,9 +4440,9 @@ Effets de la disparition du taux de conversion
 | CHR-U | 30 | 93,41% | -0,32% | -28,08 |
 | CLCC | 20 | 96,46% | 0,13% | 1,11 |
 | EBNL183 | 134 | 93,76% | -0,30% | -7,30 |
-<!-- /tableau -->
 
-Source :   ATIH
+- **Source** : ATIH
+<!-- /tableau -->
 
 L’ensemble de ces évolutions, parfois complexes dans leurs modalités de mise en œuvre, ont permis, depuis 2007, une meilleure connaissance des recettes provenant de l’assurance maladie. Celle-ci pourrait toutefois encore être améliorée par des progrès en termes de facturation.
 
@@ -4478,7 +4478,7 @@ Par ailleurs, les TJP, fixés par les établissements, sont devenus pour eux une
 Evolution des recettes de type II
 
 <!-- tableau id=p189-t547 pages=189 -->
-En K€
+- **Titre** : En K€
 
 | EPS | 2005 | 2006 | 2007 | 2006/2005 | 2007/2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -4486,9 +4486,9 @@ En K€
 | dont recettes type II MCO | 2 254 962 | 2 734 521 | 2 886 728 | 21,27% | 5,57% |
 | dont FJH MCO | 578 347 | 617 493 | 655 531 | 6,77% | 6,16% |
 | dont autres | 1 676 615 | 2 117 028 | 2 231 197 | 26,27% | 5,39% |
-<!-- /tableau -->
 
-Source :   Cour d’après comptes DGFIP
+- **Source** : Cour d’après comptes DGFIP
+<!-- /tableau -->
 
 \184. En janvier 2009, l’ATIH ne pouvait estimer l’évolution 2006/2005 des recettes de type II afférentes au MCO que pour 590 établissements publics seulement. 185. L’évolution d’environ +20 % constatée en 2006 inclut l’augmentation du FJH, la montée en puissance de la participation forfaitaire de 18 € et la croissance du TJP.
 
@@ -4522,16 +4522,16 @@ Les informations disponibles sont cependant limitées, car le supplément de cha
 Evolution des suppléments pour chambre individuelle
 
 <!-- tableau id=p191-t455 pages=191 -->
-En M€
+- **Titre** : En M€
 
 |  | 2006 | 2007 | 2007/2006 |
 | --- | --- | --- | --- |
 | Total établissements ex DG | 128,5 | 146,9 | 14,3 % |
 | EPS hors HL et CHS | 52,8 | 62,4 | 18,2 % |
 | EBNL | 70,4 | 78,3 | 11,4 % |
-<!-- /tableau -->
 
-Source :   ATIH (retraitements comptables)188
+- **Source** : ATIH (retraitements comptables)188
+<!-- /tableau -->
 
 * *   * La mise en place de la T2A semble ainsi avoir conduit les établissements publics à augmenter leurs recettes hors assurance maladie, dites de type II et de type III. Cette dynamique est positive puisqu’elle les incite à améliorer leur procédure de facturation et de recouvrement, mais elle comporte un risque de déport de la charge sur les assurés ou leurs assurances complémentaires.
 
@@ -4544,15 +4544,15 @@ LA MISE EN ŒUVRE DE LA T2A : BILAN A MI PARCOURS 195
 A cet égard, les comptes nationaux de la santé montrent que le taux de couverture par les financeurs publics189 (assurance maladie obligatoire + CMU) a régressé d’un point entre 2004 et 2007 et soulignent surtout la différence importante entre les deux secteurs.
 
 <!-- tableau id=p192-t254 pages=192 -->
-Taux de couverture des dépenses hospitalières par les financeurs publics
+- **Titre** : Taux de couverture des dépenses hospitalières par les financeurs publics
 
 |  | 2004 | 2007 |
 | --- | --- | --- |
 | Etablissements publics | 95,4 % | 94,6 % |
 | › Etablissements privés190 | 85,5 % | 84,6 % |
-<!-- /tableau -->
 
-Source :   DREES comptes nationaux de la santé 2007
+- **Source** : DREES comptes nationaux de la santé 2007
+<!-- /tableau -->
 
 ### III - Interrogations sur les modalités d’évolution de la T2A
 
@@ -4680,15 +4680,15 @@ Répartition des financements en objectif 2009
 0,00%
 
 <!-- tableau id=p197-t446 pages=197 -->
-activité médicaments et DMI forfaits annuels MIGAC
+- **Titre** : activité médicaments et DMI forfaits annuels MIGAC
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | Public | 72,63% | 6,75% | 2,23% | 18,38% |
 | › Privé | 80,15% | 16,15% | 2,38% | 1,31% |
-<!-- /tableau -->
 
-Source :   Cour d’après le tableau DSS de construction de l’ONDAM 2009.
+- **Source** : Cour d’après le tableau DSS de construction de l’ONDAM 2009.
+<!-- /tableau -->
 
 ##### 2 – Une croissance rapide et régulière
 
@@ -4703,7 +4703,7 @@ Evolution des composantes de l'ONDAM hospitalier
 Base 2005 - objectif 2009
 
 <!-- tableau id=p198-t206 pages=198 -->
-En montants En taux de croissance annuelle moyenne
+- **Titre** : En montants En taux de croissance annuelle moyenne
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -4729,31 +4729,31 @@ en M€
 -
 
 <!-- tableau id=p198-t354 pages=198 -->
-ODMCO MIGAC TOTAL T2A OQN-ODAM (hors T2A)
+- **Titre** : ODMCO MIGAC TOTAL T2A OQN-ODAM (hors T2A)
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | base 2005 | 38 069 | 4 320 | 42 389 | 15 558 |
 | ojectifs 2009 | 43 134 | 7 694 | 50 828 | 17 691 |
-<!-- /tableau -->
 
-Source :   Cour
+- **Source** : Cour
+<!-- /tableau -->
 
 La communication du ministère masque généralement ce différentiel de croissance entre les MIGAC et l’ODMCO. Les taux de progression sont à cet effet présentés en ignorant les transferts préalables entre bases. Ainsi, pour 2009, les taux de croissance des MIGAC et de l’ODMCO sont présentés à +4,7 % et +3,2 %, alors que, selon les calculs de la Cour, les taux effectifs sont respectivement de +16,4 % et de +3,0 %197. En réalité, le montant transféré de la base de l’ODMCO vers la base MIGAC (733 M€) représente plus du double du montant des mesures nouvelles (348 M€) qui lui ont été affectées.
 
 A l’intérieur de l’ODMCO, la croissance respective des diverses composantes montre l’envol des suppléments et des produits facturables en sus (DMI-MO).
 
 <!-- tableau id=p198-t592 pages=198 -->
-Evolution de certaines composantes de l’ODMCO dans le secteur public198
+- **Titre** : Evolution de certaines composantes de l’ODMCO dans le secteur public198
 
 |  | Evolution 2007/2005 |
 | --- | --- |
 | GHS | \+ 4,39 % |
 | › Suppléments journaliers | \+ 21,48 % |
 | › MO-DMI | \+ 37,50 % |
-<!-- /tableau -->
 
-Source :   Cour d’après informations de l’ATIH
+- **Source** : Cour d’après informations de l’ATIH
+<!-- /tableau -->
 
 \197. L’élargissement du périmètre de l’ODMCO dû au passage en T2A des services de santé aux armées n’entre pas dans ce taux calculé à périmètre constant. 198. Cette évolution ne peut être observée qu’à partir d’informations limitées au secteur public, délicates à manipuler et qui s’arrêtent à 2007 : il s’agit des dépenses théoriques, qui neutralisent l’effet de la DAC en multipliant les tarifs nationaux par les quantités déclarées. Dans le secteur privé, les montants de 2005 sont réputés non disponibles.
 
@@ -4771,7 +4771,7 @@ a)  Une liste des missions non réduite
 Evolution des composantes des MIGAC sur trois ans 2005-2007
 
 <!-- tableau id=p199-t469 pages=199 -->
-(croissance annuelle moyenne en %)
+- **Titre** : (croissance annuelle moyenne en %)
 
 |  |  |  |
 | --- | --- | --- |
@@ -4796,15 +4796,15 @@ en M€
 0
 
 <!-- tableau id=p199-t617 pages=199 -->
-merri fixe merri liste mig liste ac
+- **Titre** : merri fixe merri liste mig liste ac
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | base 2005 | 1639 | 637 | 1 282 | 762 |
 | accordé 2007 | 1608 | 690 | 1822 | 2127 |
-<!-- /tableau -->
 
-Source :   Cour (d’après chiffres DHOS) 199. Remis en octobre, ces rapports sont rendus obligatoires par l’article L. 162-22-13 du code de la sécurité sociale qui définit la dotation nationale de financement des MIGAC.
+- **Source** : Cour (d’après chiffres DHOS) 199. Remis en octobre, ces rapports sont rendus obligatoires par l’article L. 162-22-13 du code de la sécurité sociale qui définit la dotation nationale de financement des MIGAC.
+<!-- /tableau -->
 
 <!-- p. 200 -->
 
@@ -4817,7 +4817,7 @@ b)  De fortes variations régionales
 Sans reprendre la distinction parfois faite, entre missions en lien direct ou non avec la population, les disparités globales sont résumées ci-dessous. Dans ce tableau, l’Ile de France et l’APHP sont isolées car atypiques. Le caractère parfois peu rationnel de la gestion de la dotation peut être mis en évidence avec l’exemple de la Corse : avec pourtant 0 en MERRI, la Corse obtient en effet un montant total de 88,92 € par habitant, soit un peu plus que la moyenne nationale.
 
 <!-- tableau id=p200-t499 pages=200 -->
-Variations régionales de la dotation MIGAC en € par habitant
+- **Titre** : Variations régionales de la dotation MIGAC en € par habitant
 
 |  | MIG | MERRI | AC | Total |
 | --- | --- | --- | --- | --- |
@@ -4825,9 +4825,9 @@ Variations régionales de la dotation MIGAC en € par habitant
 | Bornes | 32,79 / 18,35 | 40,95 / 17,62 | 43,54 / 19,83 | 104,40 / 64,04 |
 | IdF sans APHP | 10,35 | 11,90 | 24,87 | 47,12 |
 | IdF avec APHP | 29,12 | 67,05 | 45,43 | 141,61 |
-<!-- /tableau -->
 
-Source :   Cour d’après informations de la DHOS
+- **Source** : Cour d’après informations de la DHOS
+<!-- /tableau -->
 
 c)  Une valorisation trop lente des missions énumérées dans la liste
 
@@ -4922,7 +4922,7 @@ d’activité
 existante
 
 <!-- tableau id=p203-t350 pages=203 -->
-dans le SROS
+- **Titre** : dans le SROS
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5131,16 +5131,16 @@ Répartition de l’activité du service médical de la CNAMTS au premier
 semestre 2008
 
 <!-- tableau id=p214-t506 pages=214 -->
-En %
+- **Titre** : En %
 
 |  | CPR2A | RPS | OSS215 | CCX | PPS | Fonctions supports | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Personnel médical et administratif | 51,7 | 6,3 | 4,5 | 11,1 | 0,7 | 25,8 | 100 |
 | Praticiens conseil | 42 ,5 | 11,7 | 9,9 | 19,7 | 1,3 | 15,0 | 100 |
 | Personnel administratif | 55,3 | 4,2 | 2,4 | 7,8 | 0,5 | 29,9 | 100 |
-<!-- /tableau -->
 
-Source :   CNAMTS 212. Ce pôle comprend les activités réalisées par des praticiens conseils pour le compte des ARH et MRS notamment. 213 . En 1997, le pôle « expertise médico-économique » correspondait au pôle « CPR2A » actuel. Une tentative avait été faite en 1998 de réorienter profondément l’activité du contrôle médical en direction des actions de santé publique, au détriment des avis individuels (sur une base 2/3 et 1/3), mais cette orientation n’a pas survécu au directeur général qui l’avait initiée. 214. Le dispositif de recension est fondé sur l’observation des activités des personnels durant deux jours par mois. 215. La Cour n’a pas examiné l’activité des pôles OSS et PPS.
+- **Source** : CNAMTS 212. Ce pôle comprend les activités réalisées par des praticiens conseils pour le compte des ARH et MRS notamment. 213 . En 1997, le pôle « expertise médico-économique » correspondait au pôle « CPR2A » actuel. Une tentative avait été faite en 1998 de réorienter profondément l’activité du contrôle médical en direction des actions de santé publique, au détriment des avis individuels (sur une base 2/3 et 1/3), mais cette orientation n’a pas survécu au directeur général qui l’avait initiée. 214. Le dispositif de recension est fondé sur l’observation des activités des personnels durant deux jours par mois. 215. La Cour n’a pas examiné l’activité des pôles OSS et PPS.
+<!-- /tableau -->
 
 <!-- p. 215 -->
 <!-- entete-page: 220 COUR DES COMPTES -->
@@ -5166,7 +5166,7 @@ LE CONTROLE MEDICAL
 221
 
 <!-- tableau id=p216-t198 pages=216 -->
-Evolution des effectifs depuis 2000217
+- **Titre** : Evolution des effectifs depuis 2000217
 
 |  | Praticiens conseils en ETP | Personnel administratif en ETP | Total en ETP | Total en effectifs physiques |
 | --- | --- | --- | --- | --- |
@@ -5174,9 +5174,9 @@ Evolution des effectifs depuis 2000217
 | 2002 | 2 430 | 7 412 | 9 842 | 10 135 |
 | 2006 | 2 396 | 6 800 | 9 196 | 9 485 |
 | 2007 | 2 341 | 6 561 | 8 902 | 9 181 |
-<!-- /tableau -->
 
-Source :   CNAMTS. Les chiffres en ETP de 2008 ne sont pas disponibles.
+- **Source** : CNAMTS. Les chiffres en ETP de 2008 ne sont pas disponibles.
+<!-- /tableau -->
 
 Entre 2002 et 2007, la diminution a été particulièrement sensible pour les personnels administratifs (-11,5 %) et elle devrait se poursuivre compte tenu de l’objectif fixé par la COG pour 2006-2009 (remplacement de 60 % des départs en retraite).
 
@@ -5245,7 +5245,7 @@ Le nombre de demandes reçues par le service médical du régime général est t
 <!-- entete-page: 224 COUR DES COMPTES -->
 
 <!-- tableau id=p219-t203 pages=219 -->
-Ventilation des avis définitifs émis en 2007 par le régime général221
+- **Titre** : Ventilation des avis définitifs émis en 2007 par le régime général221
 
 |  | Prestations | Nombre d’avis | Pourcentage |
 | --- | --- | --- | --- |
@@ -5254,9 +5254,9 @@ Ventilation des avis définitifs émis en 2007 par le régime général221
 | AT/MP222 |  | 631 032 | 14,8% |
 | Arrêts de travail |  | 1 591 825 | 37,2% |
 | Total |  | 4 274 678 | 100% |
-<!-- /tableau -->
 
-Source : CNAMTS. Ce tableau recense tous les derniers avis émis par le contrôle médical pour les principales activités décrites dans ce rapport. Il ne tient pas compte des avis rendus en matière d’inaptitude (environ 82 000), ni surtout de tous les avis intermédiaires rendus : sur cette base le nombre total d’avis émis a été de 5 430 653 en 2007.
+- **Source** : CNAMTS. Ce tableau recense tous les derniers avis émis par le contrôle médical pour les principales activités décrites dans ce rapport. Il ne tient pas compte des avis rendus en matière d’inaptitude (environ 82 000), ni surtout de tous les avis intermédiaires rendus : sur cette base le nombre total d’avis émis a été de 5 430 653 en 2007.
+<!-- /tableau -->
 
 ##### 2 – Près de 17 millions d’ententes préalables (EP)
 
@@ -5361,7 +5361,7 @@ Le dispositif de contrôle du régime général repose sur un contrôle ciblé d
 Répartition des arrêts et des IJ maladie au premier semestre 2008
 
 <!-- tableau id=p224-t473 pages=224 -->
-En %
+- **Titre** : En %
 
 |  | Nombre d’arrêts | Montant des IJ229 |
 | --- | --- | --- |
@@ -5371,9 +5371,9 @@ En %
 | › 31-90 jours | 15% | 25% |
 | › Plus de 90 jours | 11% | 56% |
 | Total | 100% | 100% |
-<!-- /tableau -->
 
-Source :   CNAMTS
+- **Source** : CNAMTS
+<!-- /tableau -->
 
 D’après les évaluations de la CNAMTS, le coût du contrôle reste faible : le coût des ressources humaines du service médical (personnel administratif exclu) sur le contrôle des assurés est estimé à 31,5 M€ pour une économie directe estimée pour l’année 2008 à 240 M€. Les économies indirectes générées par le contrôle des arrêts de travail seraient bien supérieures.
 
@@ -5385,7 +5385,7 @@ D’après les évaluations de la CNAMTS, le coût du contrôle reste faible : l
 La part d’avis défavorables est relativement élevée en matière d’assurance maladie (11 % en moyenne), en particulier pour les arrêts en rapport avec une ALD et pour ceux de courte durée.
 
 <!-- tableau id=p225-t243 pages=225 -->
-Suivi des arrêts de travail en 2007 -assurance maladie- régime général
+- **Titre** : Suivi des arrêts de travail en 2007 -assurance maladie- régime général
 
 |  | Avis favorables | Avis défavorables | Part des avis défavorable | Avis technique impossible | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -5395,9 +5395,9 @@ Suivi des arrêts de travail en 2007 -assurance maladie- régime général
 | Total assurance maladie | 950 443 | 137 172 | 11 % | 164 635 | 1 252 220 |
 | Total AT/MP | 281 486 | 17 904 | 5,3% | 40 125 | 339 605 |
 | TOTAL | 1 231 929 | 155 046 | 9,7% | 204 850 | 1 591 825 |
-<!-- /tableau -->
 
-Source :   Cour des comptes selon données de la CNAMTS
+- **Source** : Cour des comptes selon données de la CNAMTS
+<!-- /tableau -->
 
 b)  Une forte variabilité régionale des taux d’avis défavorables
 
@@ -5426,7 +5426,7 @@ Or par rapport à un taux global d’avis négatifs de 18 %, les variabilités r
 Taux régionaux d’avis négatifs- Invalidité- régime général
 
 <!-- tableau id=p226-t422 pages=226 -->
-En %
+- **Titre** : En %
 
 | DRSM |  | DRSM |  |
 | --- | --- | --- | --- |
@@ -5441,9 +5441,9 @@ En %
 | › Pays de la Loire | 18.9 | Auvergne | 7.3 |
 | › Centre | 17.2 | Guyane | 6.7 |
 | › Moyenne | 18.0 |  |  |
-<!-- /tableau -->
 
-Source :   Tableaux régionaux du nombre d’avis DRSM-CNAMTS.
+- **Source** : Tableaux régionaux du nombre d’avis DRSM-CNAMTS.
+<!-- /tableau -->
 
 Plusieurs facteurs peuvent expliquer ces écarts, parmi lesquels les comportements régionaux des professionnels de santé et des assurés mais
 
@@ -5481,7 +5481,7 @@ Les ELSM reçoivent un flux très important de demandes d’EP. Cependant aucun 
 Le tableau ci-dessous indique les actes soumis à EP ainsi que les volumes correspondants. Deux postes représentent plus des trois-quarts des EP dont 65 % pour les seuls soins de kinésithérapie234. Il montre la faiblesse insigne des avis défavorables (moins de 0,1 % pour la plupart des postes).
 
 <!-- tableau id=p228-t348 pages=228 -->
-Flux hebdomadaire d’EP constaté durant la semaine 45 en 2007
+- **Titre** : Flux hebdomadaire d’EP constaté durant la semaine 45 en 2007
 
 |  | Nombre d’EP | Pourcentage | Avis défavorables |
 | --- | --- | --- | --- |
@@ -5496,9 +5496,9 @@ Flux hebdomadaire d’EP constaté durant la semaine 45 en 2007
 | Chirurgie esthétique | 658 | 0,2% | 10,95% |
 | Soins à l’étranger | 71 | 0,02% | 9,86% |
 | Total | 323 363 | 100% | 0,17% |
-<!-- /tableau -->
 
-Source :  CNAMTS
+- **Source** : CNAMTS
+<!-- /tableau -->
 
 Ce dispositif d’entente préalable présente ainsi deux limites importantes :
 
@@ -5578,7 +5578,7 @@ La CNAMTS a réalisé des évaluations micro-économiques de l’impact de ces d
 Evaluation micro-économique de l’impact des visites des DAM et des
 
 <!-- tableau id=p233-t213 pages=233 -->
-échanges confraternels (EC) par la CNAMTS
+- **Titre** : échanges confraternels (EC) par la CNAMTS
 
 | Thème de maîtrise médicalisée | Mode d’action | Nombre de visites évaluées | Economie /visite | Economie générée pour un euro dépensé |
 | --- | --- | --- | --- | --- |
@@ -5587,9 +5587,9 @@ Evaluation micro-économique de l’impact des visites des DAM et des
 | Statines | EC | 2 342 | 49€ | 0,30€ |
 | IPP | DAM | 31 077 | 139€ | 1,41€ |
 | Hypertension artérielle | EC | 4 998 | 308€ | 1,54€ |
-<!-- /tableau -->
 
-Source :   CNAMTS
+- **Source** : CNAMTS
+<!-- /tableau -->
 
 #### B – Un contrôle contentieux à développer
 
@@ -5616,7 +5616,7 @@ Estimation statistique du montant des anomalies potentielles (fraudes,
 fautes et abus) du volet national au 31 décembre 2007
 
 <!-- tableau id=p234-t206 pages=234 -->
-En M€
+- **Titre** : En M€
 
 |  |  |
 | --- | --- |
@@ -5630,9 +5630,9 @@ En M€
 | Sous total | 96 |
 | Autres thèmes dont trafic de médicaments à l’exportation | 15,3 |
 | Total | 111,3 |
-<!-- /tableau -->
 
-Source :   CNAMTS
+- **Source** : CNAMTS
+<!-- /tableau -->
 
 ##### 2 – L’exemple du contrôle externe de la tarification à l’activité (T2A)
 
@@ -5758,16 +5758,16 @@ LES CENTRES D’EXAMENS DE SANTE 247
 même de plusieurs sites ou antennes et que le vocabulaire utilisé reste toujours l’appellation « centre d’examens de santé » quelle que soit sa configuration. Il en résulte que leur nombre varie selon les sources. Ceci étant, le nombre de structures (centres et antennes, en gestion directe ou conventionnée) a augmenté continûment et régulièrement jusqu’à récemment, en l’absence d’encadrement de leur création par la CNAMTS. Au 1er janvier 2009, le réseau des centres d’examens de santé compte 112 structures.
 
 <!-- tableau id=p241-t298 pages=241 -->
-Evolution du nombre de centres d’examens de santé
+- **Titre** : Evolution du nombre de centres d’examens de santé
 
 |  | 1970 | 1980 | 1990 | 2000 | 2005 | 1/1/2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Centres d’examens de santé | 21 | 43 | 67 | 82 | 88 | 89 |
 | Antennes | 7 | 9 | 9 | 20 | 25 | 23 |
 | Total entités | 28 | 52 | 76 | 102 | 113 | 112 |
-<!-- /tableau -->
 
-Source : CETAF252
+- **Source** : CETAF252
+<!-- /tableau -->
 
 Il aura fallu attendre la COG 2006-2009 pour qu’il n’y ait plus d’ouverture de nouveaux centres ou d’antennes sans avis préalable de la CNAMTS. Désormais, la caisse nationale s’oppose à la création de tout nouveau centre d’examens de santé en l’absence d’optimisation des centres existants. De même, les demandes de création d’antennes ne peuvent se faire qu’après accord de la CNAMTS et ce à budget constant par redéploiement des moyens disponibles. Le conseil de la CNAMTS fait l’objet de pressions des conseils locaux en vue d’autoriser de telles créations.
 
@@ -5832,7 +5832,7 @@ Les centres d’examens de santé ont en général des petits effectifs. En rais
 Quant à la structure des effectifs par catégorie de personnel, le tableau récapitulatif des effectifs des centres d’examens de santé pour l’année 2004, ci-après, montre que le personnel administratif occupe une place qui semble surdimensionnée (40 % des effectifs, 43 % si l’on y ajoute le personnel d’entretien) et que les effectifs des auxiliaires médicaux et des médecins sont équivalents (environ 500 personnes). La plupart de ces personnels sont sous convention collective UCANSS.
 
 <!-- tableau id=p244-t404 pages=244 -->
-Effectifs en nombre de personnes employées par type de personnels
+- **Titre** : Effectifs en nombre de personnes employées par type de personnels
 
 | 2004 | CES en gestion directe › Effectifs | CES en gestion directe › % | CES conventionnés › Effectifs | CES conventionnés › % | Total hors vacataires › Effectifs | Total hors vacataires › % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5843,9 +5843,9 @@ Effectifs en nombre de personnes employées par type de personnels
 | Personnel administratif | 477 | 42 % | 409 | 38 % | 886 | 40 % |
 | Personnel d’entretien | 25 | 2 % | 39 | 4 % | 64 | 3 % |
 | Total | 1 134 | 100 % | 1 079 | 100 % | 2 213 | 100 % |
-<!-- /tableau -->
 
-Source : CETAF
+- **Source** : CETAF
+<!-- /tableau -->
 
 ##### 2 – Les moyens financiers
 
@@ -5963,7 +5963,7 @@ Ce coût présente une grande dispersion entre un minimum et un maximum aux alen
 LES CENTRES D’EXAMENS DE SANTE 257
 
 <!-- tableau id=p251-t201 pages=251 -->
-Coût moyen unitaire d’un examen périodique de santé
+- **Titre** : Coût moyen unitaire d’un examen périodique de santé
 
 |  | 2004 | 2005 | 2006 | 2007* |
 | --- | --- | --- | --- | --- |
@@ -5971,9 +5971,9 @@ Coût moyen unitaire d’un examen périodique de santé
 | Coût moyen tous centres | 204,55 € | 215,43 € | 215,95 € | 222,59 € |
 | Minimum | 138,25 € (Montauban) | 155,30 € (Dijon) | 155 € (Auch) | 158,86 € (Dijon) |
 | Maximum | 467,78 € (DEPSE) 351,36 € (Marseille) | 433,19 € (DEPSE) 294,74 € (Bordeaux) | 423,47 € (DEPSE) 389,44 € (Gap) | 378,33 €* (Metz) 361 € (CMP**) |
-<!-- /tableau -->
 
-Source : CETAF, CNAMTS *Données provisoires (manquent notamment les statistiques du DEPSE – département d’examens de santé de l’enfant de la CPAM de Paris-). **CMP : Centre de médecine préventive de Vandœuvre-lès-Nancy.
+- **Source** : CETAF, CNAMTS *Données provisoires (manquent notamment les statistiques du DEPSE – département d’examens de santé de l’enfant de la CPAM de Paris-). **CMP : Centre de médecine préventive de Vandœuvre-lès-Nancy.
+<!-- /tableau -->
 
 A cette dispersion du coût, s’ajoute l’absence manifeste de corrélation entre le coût moyen d’un examen dans un centre donné et les caractéristiques de ce centre.
 
@@ -6384,16 +6384,16 @@ Le tableau ci-dessous récapitule de quelle façon se répartit le temps disponi
 Le poids des différentes activités dans le temps disponible
 
 <!-- tableau id=p272-t503 pages=272 -->
-En %
+- **Titre** : En %
 
 | UR | Agen | Avignon | Besançon | Dijon | Lyon | Montpellier | Paris | Reims |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Temps de direction | 15 | 25 | 25 | 18 | 12 | 24 | 14 | 18 |
 | Temps CCA | 67 | 62 | 54 | 71 | 79 | 63 | 69 | 68 |
 | Temps autres contrôles | 18 | 13 | 21 | 11 | 9 | 13 | 17 | 14 |
-<!-- /tableau -->
 
-Source :   Cour des comptes d’après des données URSSAF
+- **Source** : Cour des comptes d’après des données URSSAF
+<!-- /tableau -->
 
 En moyenne, chaque ETP a dédié 113 jours au CCA en 2008, soit à peine plus d’une journée de travail sur deux. Quatre caisses présentent un score inférieur à la moyenne. Parmi elles, les caisses de Besançon et de Montpellier présentent un résultat particulièrement faible : 95 jours de CCA par inspecteur à Besançon et 91 dans l’Hérault, contre 132 jours dans le Rhône.
 
@@ -6407,7 +6407,7 @@ Pour établir les plans de contrôle et suivre l’activité des inspecteurs, ch
 De la même façon, le temps prévisionnel affecté à chaque tranche est paramétrable localement, ce qui fait apparaître des écarts plus difficilement explicables, comme le montre le tableau ci-dessous, qui met en parallèle les temps prévisionnels fixés pour 2009 par les différents organismes et rappelle en complément le temps constaté dans l’ensemble du réseau par l’ACOSS pour la dernière année disponible, soit 2007.
 
 <!-- tableau id=p273-t395 pages=273 -->
-Les temps prévisionnels de contrôle 2009
+- **Titre** : Les temps prévisionnels de contrôle 2009
 
 | Pour un employeur de… | Paris TGE | Rhône TGE | Côte d’Or GE | Besançon GE | Hérault GE | Réseau en 2007 (constaté) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6416,9 +6416,9 @@ Les temps prévisionnels de contrôle 2009
 | ›› 200 salariés | 4,4 j | 4 j | 6 j | 4 j | 5 j | 6,61 j |
 | ››› 1000 salariés | 24 j | 20 j | 15 j | 10 j | 10 j | 17,51 j |
 | ›››› 2000 salariés | 42 j | 20 j | 15 j | 10 j | 15j | 17,51 j |
-<!-- /tableau -->
 
-Source :  Cour des comptes d’après des données URSSAF
+- **Source** : Cour des comptes d’après des données URSSAF
+<!-- /tableau -->
 
 Les écarts sont importants dans toutes les tranches. A Dijon et à Montpellier, le temps de contrôle d’une entreprise de quatre salariés apparaît particulièrement élevé. A Besançon à l’inverse, les temps sont tous inférieurs à ceux qui ont été constatés dans l’ensemble du réseau en 2007.
 
@@ -6439,16 +6439,16 @@ Ces données prévisionnelles ne sont pas simplement indicatives. Rapportées au
 Il est difficile d’apprécier la productivité d’un inspecteur ou d’un service compte tenu des différences qui affectent les portefeuilles. Néanmoins, on peut l’approcher en rapportant le nombre de CCA de l’effectif ETP273 pour calculer un nombre moyen de CCA par ETP.
 
 <!-- tableau id=p274-t354 pages=274 -->
-Le nombre de CCA par ETP
+- **Titre** : Le nombre de CCA par ETP
 
 | UR | Avignon | Agen | Paris TGE | Montpellier GE | Reims GE | Lyon TGE | Besançon GE | Dijon GE | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de CCA | 1 254 | 783 | 24 222 | 1 387 | 842 | 3 171 | 466 | 828 | 32 953 |
 | ETP CCA | 5,75 | 3,64 | 132,73 | 7,90 | 4,99 | 20,39 | 3,37 | 6,72 | 185,49 |
 | Productivité d’un ETP CCA | 218 | 215 | 182 | 176 | 169 | 156 | 138 | 123 | 178 |
-<!-- /tableau -->
 
-Source :  Cour des comptes d’après des données URSSAF
+- **Source** : Cour des comptes d’après des données URSSAF
+<!-- /tableau -->
 
 Selon ces données, chaque équivalent-temps plein consacré à des CCA a réalisé, en 2008, 218 contrôles à Avignon et 123 à Dijon, soit près de deux fois moins.
 
@@ -6486,15 +6486,15 @@ LES CONTROLES D’ASSIETTE DES URSSAF
 283
 
 <!-- tableau id=p276-t201 pages=276 -->
-Le nombre de chefs de redressement (2007)
+- **Titre** : Le nombre de chefs de redressement (2007)
 
 | Paris TGE | Avignon | Lyon TGE | Montpellier GE | Dijon GE | Reims GE | Agen | Besançon GE |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 134 | 97 | 96 | 94 | 90 | 84 | 81 | 78 |
 | 99% | 72% | 71% | 70% | 67% | 62% | 60% | 58% |
-<!-- /tableau -->
 
-Source :   Cour des comptes d’après des données ACOSS (redressements 2006-2007)
+- **Source** : Cour des comptes d’après des données ACOSS (redressements 2006-2007)
+<!-- /tableau -->
 
 Besançon, le Lot-et-Garonne et la Marne sont les caisses qui utilisent le moins de motifs : autour de 60 % pour chacune d’elles. Dijon, Avignon, Montpellier et le Rhône constituent un deuxième groupe assez homogène autour de 70 %. L’URSSAF de Paris a utilisé 99 % des motifs existants.
 
@@ -6544,7 +6544,7 @@ Le tableau ci-dessous résume les données constatées. Le renfort des contrôle
 Taux de couverture du fichier 2006-2008
 
 <!-- tableau id=p278-t494 pages=278 -->
-En %
+- **Titre** : En %
 
 | UR | Agen | Avignon | Besançon | Dijon | Lyon | Montpellier | Paris | Reims | National |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6552,9 +6552,9 @@ En %
 | 2007 | 9,40 | 9,87 | 8,57 | 14,54 | 6,98 | 8,47 | 6,57 | 6,44 | 8,83 |
 | 2008 | 6,25 | 10,11 | 7,72 | 9,26 | 6,34 | 5,73 | 7,14 | 10,23 |  |
 | Cibles locales 2008 | 10,50 | 11,30 | 9,60 | 10,5 | 9,30 | 12,6 | 9,50 | 9,10 |  |
-<!-- /tableau -->
 
-Source :   Cour des comptes d’après des données ACOSS (2006 et 2007) et URSSAF
+- **Source** : Cour des comptes d’après des données ACOSS (2006 et 2007) et URSSAF
+<!-- /tableau -->
 
 (2008)
 
@@ -6572,31 +6572,31 @@ Il renseigne pourtant sur l’impact réel du contrôle, en déconnectant les r�
 Taux de redressement des cotisations liquidées
 
 <!-- tableau id=p279-t256 pages=279 -->
-En %
+- **Titre** : En %
 
 | UR | Agen | Avignon | Besançon | Dijon | Lyon | Montpellier | Paris | Reims | National |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2006 | 0,29 | 0,35 | 0,10 | 0,27 | 1,07 | 0,29 | 0,36 | 0,47 | 0,41 |
 | 2007 | 0,33 | 0,59 | 0,14 | 0,30 | 0,33 | 0,29 | 0,28 | 0,69 | 0,36 |
-<!-- /tableau -->
 
-Source :   Cour des comptes d’après des données ACOSS
+- **Source** : Cour des comptes d’après des données ACOSS
+<!-- /tableau -->
 
 Deuxièmement le « taux de redressements des cotisations liquidées par les entreprises contrôlées » n’a pas fait l’objet, dans la dernière COG, d’une cible à atteindre ni localement ni au plan national. Pour l’ACOSS, il s’agit d’un simple élément d’observation du contexte, suivi et analysé par segment de cotisants.
 
 Taux de redressement des cotisations contrôlées
 
 <!-- tableau id=p279-t424 pages=279 -->
-En %
+- **Titre** : En %
 
 | UR | Agen | Avignon | Besançon | Dijon | Lyon | Montpellier | Paris | Reims | National |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2006 | 1,93 | 1,51 | 1,53 | 1,32 | 4,97 | 1,80 | 2,00 | 1,62 | 2,17 |
 | 2007 | 2,39 | 3,38 | 1,95 | 1,57 | 1,31 | 1,46 | 2,41 | 4,06 | 2,30 |
 | 2008 | 5,27 | 2,19 | 2,44 | 1,94 | 2,76 | 3,39 | 2,84 | 1,88 | n.c. |
-<!-- /tableau -->
 
-Source :  Cour des comptes d’après des données URSSAF et ACOSS
+- **Source** : Cour des comptes d’après des données URSSAF et ACOSS
+<!-- /tableau -->
 
 Ces résultats montrent des évolutions très contrastées : alors que les caisses du Vaucluse et de la Marne subissent une forte chute, les autres progressent de manière significative, voire spectaculaire (Agen, Montpellier et Lyon). L’objectif 2008 était de 2,51 % (médiane 2007), la moitié des caisses ne l’a pas atteint.
 
@@ -6613,14 +6613,14 @@ LES CONTROLES D’ASSIETTE DES URSSAF
 Le taux de contrôles blancs en 2008
 
 <!-- tableau id=p280-t201 pages=280 -->
-En %
+- **Titre** : En %
 
 | UR | Agen | Lyon | Besançon | Reims | Paris | Avignon | Montpellier | Dijon |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de « blancs » | 45 | 41 | 40 | 34 | 32 | 25 | 23 | 16 |
-<!-- /tableau -->
 
-Source :   Cour des comptes (données URSSAF)
+- **Source** : Cour des comptes (données URSSAF)
+<!-- /tableau -->
 
 En 2008, Montpellier et le Vaucluse ont eu des taux de ciblage significativement supérieurs à la moyenne du groupe (77 % et 75 %) mais c’est Dijon qui présente le taux de redressement le plus élevé (84 %) et en corollaire le taux de contrôle blancs le plus bas, 16 % seulement.
 
@@ -6757,15 +6757,15 @@ Mais la différence la plus importante tient dans l’application d’assiettes 
 <!-- entete-page: 296 COUR DES COMPTES -->
 
 <!-- tableau id=p288-t195 pages=288 -->
-Assiette annuelle de cotisations minimale des non-salariés
+- **Titre** : Assiette annuelle de cotisations minimale des non-salariés
 
 | Qualité de l’assuré › Cotisation | Chef d’exploitation agricole › AVI | Chef d’exploitation agricole › AVA | Conjoints et aides familiaux (exploitants agricoles) › AVI | Conjoints et aides familiaux (exploitants agricoles) › AVA | Artisans et commerçants |
 | --- | --- | --- | --- | --- | --- |
 | concernée | forfaitaire) (retraite | (retraite proportionnelle) | (retraite forfaitaire) | (retraite proportionnelle) | - |
 | › Assiette minimale | 800 SMIC | 600 SMIC | 800 SMIC | 400 SMIC | 200 SMIC |
-<!-- /tableau -->
 
-Source :  Cour des comptes, à partir de la réglementation en vigueur
+- **Source** : Cour des comptes, à partir de la réglementation en vigueur
+<!-- /tableau -->
 
 ##### 2 – Les aspects non contributifs de la durée d’assurance
 
@@ -6889,7 +6889,7 @@ Parce qu’ils ont été utilisés ou mis au point pour permettre aux assurés d
 La dispersion du coût d’un trimestre selon la modalité d’acquisition
 
 <!-- tableau id=p294-t377 pages=294 -->
-En €
+- **Titre** : En €
 
 | Dispositif › Période reconnue équivalente | 0 (1) | Coût d’un trimestre pour l’assuré › 0 (1) |
 | --- | --- | --- |
@@ -6902,9 +6902,9 @@ En €
 | Rachat « aide familial agricole » pour une durée d’affiliation au régime égale ou supérieure à 38 ans |  | 3 963 |
 | VPLR option taux et durée pour une moyenne de revenus les trois années précédant la demande inférieure ou égale à 75 % PSS (*) |  | 4 219 |
 | VPLR option taux et durée pour une moyenne de revenus les trois années précédant la demande supérieure ou égale au PSS (*) |  | 5 626 |
-<!-- /tableau -->
 
-Source : COR - Note de lecture : (*) : Coût d’un trimestre pour un assuré de 56 ans, en 2008. (1) : mais effet sur la seule durée d’assurance tous régimes pour l’obtention d’une liquidation à taux plein.
+- **Source** : COR - Note de lecture : (*) : Coût d’un trimestre pour un assuré de 56 ans, en 2008. (1) : mais effet sur la seule durée d’assurance tous régimes pour l’obtention d’une liquidation à taux plein.
+<!-- /tableau -->
 
 Pour autant, aucun barème n’est par principe meilleur qu’un autre, l’hétérogénéité des tarifs résultant en fait des finalités variables qui leur ont été assignées, oscillant entre objectifs de prise en charge sociale de certaines catégories d’assurés et préoccupations de neutralité financière pour les régimes.
 
@@ -6926,7 +6926,7 @@ Les plus récents ajustements manquent d’ailleurs de cohérence. Ainsi, si l�
 <!-- entete-page: 304 COUR DES COMPTES -->
 
 <!-- tableau id=p296-t201 pages=296 -->
-L’utilité relative des périodes validées pour la durée d’assurance
+- **Titre** : L’utilité relative des périodes validées pour la durée d’assurance
 
 | Type de période validée | Durée pour le taux de liquidation | Durée pour le coefficient de proratisation | Durée cotisée (départ anticipé) | Durée cotisée (majoration du MICO) | Durée cotisée (application de la surcote) |
 | --- | --- | --- | --- | --- | --- |
@@ -6943,9 +6943,9 @@ L’utilité relative des périodes validées pour la durée d’assurance
 | ›› demandés entre le 01/01/2006 et le 12/10/2008 | oui | oui | oui (2) | oui | non |
 | ›› demandés entre le 13/10/08 et le 24/12/2008 | oui | oui | non | oui | non |
 | ›› demandés après le 25/12/08. | oui | oui | non | oui | oui (3) |
-<!-- /tableau -->
 
-Source :  Cour des comptes, à partir de la réglementation en vigueur. (1) : Dans la limite de 4 trimestres service national et 4 trimestres maladie, maternité et accident du travail. (2)  : Pour les versements correspondant aux seules périodes antérieures à la fin de l’année dans laquelle intervient le 17ème anniversaire. (3)  : Pour les personnes procédant au VPLR après leur 60ème anniversaire.
+- **Source** : Cour des comptes, à partir de la réglementation en vigueur. (1) : Dans la limite de 4 trimestres service national et 4 trimestres maladie, maternité et accident du travail. (2) : Pour les versements correspondant aux seules périodes antérieures à la fin de l’année dans laquelle intervient le 17ème anniversaire. (3) : Pour les personnes procédant au VPLR après leur 60ème anniversaire.
+<!-- /tableau -->
 
 Alors que la réforme de 2003 avait notamment pour ambition de permettre à l’assuré de choisir les conditions de son départ en retraite, ce choix se trouve singulièrement compliqué par les nouvelles modalités d’acquisition de la durée d’assurance. D’une rare complexité, le tableau d’ensemble rend délicat pour les assurés tout arbitrage en termes de durée d’assurance, malgré les avancées permises par la mise en œuvre du droit à l’information retraite.
 
@@ -7232,7 +7232,7 @@ Coût et financement des avantages non-contributifs pour la durée
 d’assurance servis par les régimes de base
 
 <!-- tableau id=p309-t323 pages=309 -->
-En M€
+- **Titre** : En M€
 
 | Dispositif |  | Financement externe au régime | Contribution versée | Estimation du coût |
 | --- | --- | --- | --- | --- |
@@ -7248,9 +7248,9 @@ En M€
 | Volontariat civil | Etat |  | 37 |  |
 | Volontariat associatif | Etat |  | 1 900 |  |
 | Stagiaires non-rémunérés de la formation professionnelle | Etat |  |  | n.c. |
-<!-- /tableau -->
 
-Source : FSV, FCAATA, CNAF, annexe V à la LFSS pour 2008 et contribution du CA de la CNAVTS au « rendez-vous retraites » de l’année 2008. Note de lecture : n.c. signifie qu’aucune estimation du coût du dispositif n’est disponible.
+- **Source** : FSV, FCAATA, CNAF, annexe V à la LFSS pour 2008 et contribution du CA de la CNAVTS au « rendez-vous retraites » de l’année 2008. Note de lecture : n.c. signifie qu’aucune estimation du coût du dispositif n’est disponible.
+<!-- /tableau -->
 
 ##### 2 – Des modalités de compensation hétérogènes et peu en rapport avec le coût des avantages non-contributifs servis
 
@@ -7264,7 +7264,7 @@ Lorsque des compensations versées par des organismes extérieurs ont été pré
 parfois réel ou, dans certains cas, limité à une fraction de cet effectif. Le tableau ci-dessous retrace l’hétérogénéité des modalités de calcul de ces compensations.
 
 <!-- tableau id=p310-t237 pages=310 -->
-La disparité des modalités de calcul des compensations
+- **Titre** : La disparité des modalités de calcul des compensations
 
 |  | Dispositif |  | Effectif retenu | Assiette forfaitaire |
 | --- | --- | --- | --- | --- |
@@ -7274,9 +7274,9 @@ La disparité des modalités de calcul des compensations
 | › Service national |  | 35 % des effectifs |  | 90 % du SMIC |
 | ›› Volontariat civil |  | Réel |  | 90 % du SMIC |
 | › Volontariat associatif |  | Réel |  | 50 % PSS |
-<!-- /tableau -->
 
-Source :  Cour des comptes, à partir de la réglementation en vigueur.
+- **Source** : Cour des comptes, à partir de la réglementation en vigueur.
+<!-- /tableau -->
 
 En pratique, l’existence d’une prise en charge financière par un organisme externe à la branche vieillesse et la détermination du niveau de cette compensation semblent en fait bien plus dépendre de la situation financière des organismes susceptibles d’être mobilisés, à un moment donné, que résulter de l’application de principes bien établis.
 
@@ -7591,7 +7591,7 @@ Par ailleurs, la MDA contribue à resserrer l’éventail des pensions versées.
 représenter jusqu’à 50 % de la pension de base pour les petites pensions, contre à peine 5 % pour les pensions du dernier décile.
 
 <!-- tableau id=p328-t242 pages=328 -->
-Apport de la MDA à la pension de droit propre servie en 2004 aux femmes des générations 1934 et 1938, selon le nombre d’enfants
+- **Titre** : Apport de la MDA à la pension de droit propre servie en 2004 aux femmes des générations 1934 et 1938, selon le nombre d’enfants
 
 |  | Pension moyenne mensuelle tous régimes sans MDA [a] | Pension moyenne mensuelle tous régimes avec MDA [b] | Apport de la MDA à la pension moyenne348 [a]/[b] | Moyenne des apports individuels |
 | --- | --- | --- | --- | --- |
@@ -7601,9 +7601,9 @@ Apport de la MDA à la pension de droit propre servie en 2004 aux femmes des gé
 | ›› 3 enfants | 584 € | 703 € | 16,9 % (119 €) | 25,3 % |
 | ›› 4 enfants ou plus | 428 € | 627 € | 31,7 % (199 €) | 39,5 % |
 | › Ensemble | 729 € | 825 € | 11,6 % (96 €) | 20,0 % |
-<!-- /tableau -->
 
-Source : Rapport du COR, DREES (à partir de l’analyse des EIR 2004 et EIC 2001 avec comme champ les retraitées de droit propre nées en 1934 et 1938). Lecture : la MDA représente en moyenne un apport de 7 % pour les mères d’un enfant et de près de 40 % pour celles ayant quatre enfants ou plus.
+- **Source** : Rapport du COR, DREES (à partir de l’analyse des EIR 2004 et EIC 2001 avec comme champ les retraitées de droit propre nées en 1934 et 1938). Lecture : la MDA représente en moyenne un apport de 7 % pour les mères d’un enfant et de près de 40 % pour celles ayant quatre enfants ou plus.
+<!-- /tableau -->
 
 b)  L’AVPF
 
@@ -7749,7 +7749,7 @@ Aujourd’hui, les ouvertures de droit sont majoritairement liées à la charge 
 Bénéficiaires de l’AVPF en fonction de l’origine de l’affiliation
 
 <!-- tableau id=p334-t346 pages=334 -->
-En %
+- **Titre** : En %
 
 |  | Structure effectifs AVPF |
 | --- | --- |
@@ -7760,9 +7760,9 @@ En %
 | Allocation d’éducation de l’enfant handicapé | 0,8 |
 | Autres | 0,1 |
 | Total | 100,0 |
-<!-- /tableau -->
 
-Source : CNAF - (données FILEAS 2008) NB : Les bénéficiaires du CLCA sont pour la plupart dénombrés dans les bénéficiaires de l’allocation de base de la PAJE.
+- **Source** : CNAF - (données FILEAS 2008) NB : Les bénéficiaires du CLCA sont pour la plupart dénombrés dans les bénéficiaires de l’allocation de base de la PAJE.
+<!-- /tableau -->
 
 Par ailleurs, en 2007, selon la CNAF, les personnes isolées représentaient 27,5 % des personnes affiliées à l’AVPF360.
 
@@ -7800,7 +7800,7 @@ Bien que ces données ne soient qu’estimatives, il apparaît ainsi que le raff
 Les conditions de ressources et de revenu professionnel pour bénéficier
 
 <!-- tableau id=p336-t213 pages=336 -->
-de l’AVPF en 2009
+- **Titre** : de l’AVPF en 2009
 
 | Condition 1 : prestations ou situations ouvrant droit à l’affiliation |  | Condition 2 : | Condition 2 : | Condition 3 : plafond de revenu professionnel (avant abattements fiscaux) pour la personne à affilier | Condition 3 : plafond de revenu professionnel (avant abattements fiscaux) pour la personne à affilier | Condition 3 : plafond de revenu professionnel (avant abattements fiscaux) pour la personne à affilier |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7814,9 +7814,9 @@ de l’AVPF en 2009
 | ›› AJPP(g) |  |  |  |  |  |  |
 | ›› Congé de soutien familial(h) | Plafond du CF (disponible sur www.caf.fr ) |  |  | Ne pas exercer d’activité professionnelle |  |  |
 | ›› Charge d’un handicapé |  |  |  | Ne pas être affilié à un autre titre |  |  |
-<!-- /tableau -->
 
-Source :   Cour des comptes (a) Le complément familial est versé sous conditions de ressources (qui excluent une famille sur quatre) aux familles d’au moins trois enfants dont aucun de moins de 3 ans. (b) L’allocation de rentrée scolaire est versée sous conditions de ressources. (c) La base mensuelle des allocations familiales est fixée à 374,10 € en 2007. (d) L’allocation de base de la prestation d’accueil du jeune enfant est versée sous conditions de ressources (qui excluent une famille sur dix) pour un enfant de moins de 3 ans. (e) Le complément de libre choix d’activité à taux plein (ainsi que le complément optionnel de libre choix d’activité pour les familles nombreuses) est attribué au parent d’un enfant de moins de trois ans qui cesse son activité professionnelle pour l’élever. (f) Le CLCA à taux partiel est attribué à un parent de jeune enfant qui travaille à temps partiel. (g) L’allocation journalière de présence parentale est versée au parent qui cesse temporairement son activité pour s’occuper d’un enfant gravement malade. (h) Le congé de soutien familial donne le droit de cesser son activité professionnelle pendant quelques mois pour s’occuper d’un parent dépendant.
+- **Source** : Cour des comptes (a) Le complément familial est versé sous conditions de ressources (qui excluent une famille sur quatre) aux familles d’au moins trois enfants dont aucun de moins de 3 ans. (b) L’allocation de rentrée scolaire est versée sous conditions de ressources. (c) La base mensuelle des allocations familiales est fixée à 374,10 € en 2007. (d) L’allocation de base de la prestation d’accueil du jeune enfant est versée sous conditions de ressources (qui excluent une famille sur dix) pour un enfant de moins de 3 ans. (e) Le complément de libre choix d’activité à taux plein (ainsi que le complément optionnel de libre choix d’activité pour les familles nombreuses) est attribué au parent d’un enfant de moins de trois ans qui cesse son activité professionnelle pour l’élever. (f) Le CLCA à taux partiel est attribué à un parent de jeune enfant qui travaille à temps partiel. (g) L’allocation journalière de présence parentale est versée au parent qui cesse temporairement son activité pour s’occuper d’un enfant gravement malade. (h) Le congé de soutien familial donne le droit de cesser son activité professionnelle pendant quelques mois pour s’occuper d’un parent dépendant.
+<!-- /tableau -->
 
 b)  Une information lacunaire
 
@@ -7923,7 +7923,7 @@ Selon les projections de la CNAVTS370, parmi les monopension-nées du régime g�
 Pension moyenne du régime général en fonction du nombre d’années
 
 <!-- tableau id=p341-t432 pages=341 -->
-d’AVPF (champ : flux de monopensionnées 2020)
+- **Titre** : d’AVPF (champ : flux de monopensionnées 2020)
 
 |  | Monopensionnées › Nombre d'années d'AVPF | Effectifs | Part dans les effectifs | Pension moyenne mensuelle | Durée d’assurance flux 2020 (chiffres du flux 2005) | Durée AVPF (trimestres) | Durée MDA (trimestres) | Age de départ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7933,9 +7933,9 @@ d’AVPF (champ : flux de monopensionnées 2020)
 |  | 6-12 ans | 22 931 | 11 % | 542 € | 140 (130) | 35 | 19 | 61,9 |
 |  | Plus de 12 ans | 35 696 | 16 % | 613 € | 158 (151) | 74 | 21 | 61,6 |
 | Total |  | 216 814 | 100 % | 570 € | 134 | 20 | 16 | 62,1* |
-<!-- /tableau -->
 
-Source : Modèle PRISME ; note du COR du 22 octobre 2008 Montants exprimés en euros 2004. * L’âge de liquidation de la pension (61,5 ans pour la génération 1938) doit bien être distingué de l’âge de sortie du marché du travail qui est actuellement de 59,1 ans pour les femmes. Les femmes, qui ne sont que 44 % en 2004 à avoir validé une carrière complète, sont 40 % à attendre 65 ans pour faire valoir leurs droits.
+- **Source** : Modèle PRISME ; note du COR du 22 octobre 2008 Montants exprimés en euros 2004. * L’âge de liquidation de la pension (61,5 ans pour la génération 1938) doit bien être distingué de l’âge de sortie du marché du travail qui est actuellement de 59,1 ans pour les femmes. Les femmes, qui ne sont que 44 % en 2004 à avoir validé une carrière complète, sont 40 % à attendre 65 ans pour faire valoir leurs droits.
+<!-- /tableau -->
 
 \369. Ce qui n’est pas le cas pour le congé parental. Le père ou la mère peut alors bénéficier d’une MDA égale à la durée du congé (d’au maximum trois ans par enfant). Cette majoration se substitue à la MDA de droit commun lorsqu’elle est plus favo-rable, mais elle est cumulable avec l’AVPF (sauf pour la fonction publique, cf. infra). 370. Les limites du modèle PRISME ont été rappelées supra, à la note de bas de page n° 351, p. 340, notamment le fait que ce modèle n’intègre pas les effets de la présence d’enfants sur la carrière des femmes.
 
@@ -8364,15 +8364,15 @@ Le montant de la prestation de service varie selon que l’intervention relève 
 La prestation de service d’aide à domicile (2008)
 
 <!-- tableau id=p365-t316 pages=365 -->
-En €
+- **Titre** : En €
 
 |  | Prix plafond annuel | Taux | Montant de la PS annuelle |
 | --- | --- | --- | --- |
 | Fonction 1 | 25 441 | 30 % | 7 632 |
 | Fonction 2 | 42 238 | 30 % | 12 671 |
-<!-- /tableau -->
 
-Source :   Cour des comptes d’après données CNAF
+- **Source** : Cour des comptes d’après données CNAF
+<!-- /tableau -->
 
 Dans les faits, les modalités de calcul du prix de revient par les CAF sont peu transparentes et mal connues de la CNAF. Dans les CAF rencontrées, le coût de revient local négocié est supérieur au prix plafond de la CNAF. La différence est financée par les CAF à partir de leur dotation d’action sociale. Cette pratique est doublement critiquable en ce qu’elle limite la portée de la réforme de 2007 et n’incite pas les associations à réduire leurs coûts de gestion.
 
@@ -8704,7 +8704,7 @@ Dans un premier temps, les caisses locales ont été incitées à faire preuve d
 Comparaison des départs et des réductions d’effectifs prévus et réalisés
 
 <!-- tableau id=p384-t213 pages=384 -->
-pour les années 2006-2007
+- **Titre** : pour les années 2006-2007
 
 |  | CNAMTS | CNAF | CNAVTS | ACOSS |
 | --- | --- | --- | --- | --- |
@@ -8712,9 +8712,9 @@ pour les années 2006-2007
 | Départs constatés | 6 157 | 2 318 | 1 681 | 798 |
 | Réduction d’effectifs prévue dans les COG | 1 885 | 600 | 53 | 235 |
 | Réduction d’effectifs réelle | 4 249 | 827 | 657 | 313 |
-<!-- /tableau -->
 
-Source :   DSS
+- **Source** : DSS
+<!-- /tableau -->
 
 Dès lors, le taux d’exécution des dépenses de personnel a été faible (95,9 % en 2007), malgré des annulations de crédit (branche maladie) ou des virements sur le fonctionnement (autres branches), attestant de l’absence de caractère contraignant des enveloppes définies dans les COG.
 
@@ -8876,7 +8876,7 @@ Proportion des employés et cadres au plafond de l’ancienneté à fin
 décembre 2007
 
 <!-- tableau id=p391-t345 pages=391 -->
-En % des agents par catégorie
+- **Titre** : En % des agents par catégorie
 
 |  | Employés | Cadres |
 | --- | --- | --- |
@@ -8884,9 +8884,9 @@ En % des agents par catégorie
 | Maladie | 53,4 | 50,1 |
 | Recouvrement | 34,0 | 48,7 |
 | Retraite | 44,1 | 50,7 |
-<!-- /tableau -->
 
-Source :  UCANSS
+- **Source** : UCANSS
+<!-- /tableau -->
 
 En matière d’embauche, les salaires en bas de grille sont à nouveau passés sous le SMIC mensuel dès le 1er juillet 2006, sans que l’attribution de points au titre de l’expérience antérieure soit mobilisée pour les agents concernés. Ainsi, seuls 3 % des agents recrutés aux niveaux 3 et 4 ont bénéficié de points d’indices supplémentaires à l’embauche, contre 24 % des cadres embauchés (niveaux 5 à 7) et 38 % des cadres supérieurs. La mesure ciblée sur les bas salaires devrait répondre de manière transitoire à cette difficulté.
 
@@ -9233,16 +9233,16 @@ Le régime minier reposait jusqu’en 2007 sur une organisation pyramidale : à 
 Les raisons de la création de ces CARMI étaient « la recherche de la taille critique tout en prenant en compte la nécessité du maillage territorial » selon les termes de la COG 2004-2006. Or, calquées sur les anciennes UR, les CARMI sont de taille très hétérogène, que ce soit en termes de nombre d’assurés, d’œuvres ou d’effectifs. Cinq d’entre elles apparaissent d’une dimension trop modeste.
 
 <!-- tableau id=p409-t361 pages=409 -->
-Effectifs, nombre d’assurés et nombre d’œuvres par CARMI
+- **Titre** : Effectifs, nombre d’assurés et nombre d’œuvres par CARMI
 
 | Données au 31/12/06 | CARMI Nord - Pas-de-Calais | CARMI Est | CARMI Centre-Est | CARMI Centre | CARMI Sud-Est | CARMI Sud-Ouest | CARMI Ouest | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effectifs | 2 264 | 1 410 | 241 | 116 | 404 | 312 | 47 | 4 794 |
 | Nombre d'assurés | 79 199 | 75 944 | 10 368 | 9 292 | 21 097 | 15 461 | 5 122 | 216 483 |
 | Nombre d'œuvres | 133 | 88 | 27 | 18 | 20 | 16 | 4 | 306 |
-<!-- /tableau -->
 
-Source :  CANSSM.
+- **Source** : CANSSM.
+<!-- /tableau -->
 
 Une telle organisation administrative paraît dépassée et des fusions de CARMI, notamment des cinq plus petites, devraient être envisagées.
 
@@ -9317,7 +9317,7 @@ LE REGIME DE SECURITE SOCIALE DANS LES MINES
 Compte de résultat combiné (2007)
 
 <!-- tableau id=p413-t195 pages=413 -->
-En M€
+- **Titre** : En M€
 
 |  | Charges | Produits |
 | --- | --- | --- |
@@ -9328,9 +9328,9 @@ En M€
 | Sous total des œuvres, des établissements, services sanitaires et médico-sociaux | 435 | 419 |
 | Résultat net des «œuvres» (déficitaire) |  | 16 |
 | Total général | 4 504 | 4 504 |
-<!-- /tableau -->
 
-Source :   Cour à partir de données CANSSM
+- **Source** : Cour à partir de données CANSSM
+<!-- /tableau -->
 
 Cependant, les informations comptables disponibles pour la caisse nationale demeurent pauvres. On peut notamment s’étonner qu’en application du décret du 26 décembre 2007, les comptes annuels de la CANSSM n’intègrent plus les quelque 1,9 Md€ de produits et charges de gestion technique de la branche vieillesse, limitant cette dernière à la gestion du patrimoine immobilier. Au final, les comptes annuels 2007 assimilent une simple délégation de gestion à un transfert de compétence. L’image fidèle des comptes s’en trouve profondément altérée.
 
@@ -9557,7 +9557,7 @@ Pour autant, le travail interne à l’administration d’examen des précédent
 synthétique du degré de prise en comptes des recommandations contenues dans le RALFSS.
 
 <!-- tableau id=p425-t231 pages=425 -->
-Suites données aux recommandations des trois précédents rapports
+- **Titre** : Suites données aux recommandations des trois précédents rapports
 
 |  | RALFSS 2008 | RALFSS 2007 | RALFSS 2006 | Total |
 | --- | --- | --- | --- | --- |
@@ -9566,9 +9566,9 @@ Suites données aux recommandations des trois précédents rapports
 | c) Nombre de recommandations suivies | 13 | 18 | 9 | 40 |
 | d) Nombre de recommandations partiellement suivies ou en cours | 19 | 11 | 12 | 42 |
 | e) Indicateur synthétique | 55% | 57% | 41% | 51 |
-<!-- /tableau -->
 
-Source :   Cour des comptes Note de lecture : b) toutes les recommandations ne donnent pas lieu à examen : les orientations ou les recommandations réitérées en sont ainsi exclues. e) L’indicateur synthétique valorise pour « 1 » une recommandation suivie de manière complète (c) et pour « 0,5 » une recommandation suivie de manière partielle et/ou en cours de mise en œuvre (d)). On rapporte le score au nombre de recommandations examinées (b)).
+- **Source** : Cour des comptes Note de lecture : b) toutes les recommandations ne donnent pas lieu à examen : les orientations ou les recommandations réitérées en sont ainsi exclues. e) L’indicateur synthétique valorise pour « 1 » une recommandation suivie de manière complète (c) et pour « 0,5 » une recommandation suivie de manière partielle et/ou en cours de mise en œuvre (d)). On rapporte le score au nombre de recommandations examinées (b)).
+<!-- /tableau -->
 
 Si l’on considère les deux lignes c) et d), on retrouve l’ordre de grandeur déjà signalé l’an passé, de deux tiers des recommandations partiellement ou complètement mises en œuvre. L’indicateur synthétique (en e), qui prend mieux en compte le caractère souvent partiel des suites données, reste quant à lui supérieur à 50%. Ces résultats témoignent de la qualité en général satisfaisante du dialogue entre les administrations et la Cour, en amont du rapport, pour sa préparation, et en aval, pour son utilisation436.
 
@@ -9604,7 +9604,7 @@ Au terme de l’examen du suivi de ces quatre recommandations, la Cour a établi
 Contrairement à la recommandation faite en 2005, l’agence technique d’information sur l’hospitalisation (ATIH) n’a pas assuré un suivi régulier des dépenses afférentes à la biologie et à la radiologie dans les établissements de santé publics et dans les établissements privés participant au service public hospitalier (SPH). Additionnées aux dépenses des cliniques à but lucratif et des cabinets de radiologie ou des laboratoires d’analyse privés, qui se trouvent comptabilisées dans les soins de ville, elles permettraient pourtant de reconstituer annuellement les dépenses totales correspondantes. En 2009, à la demande de la Cour, l’ATIH a procédé à une actualisation de son estimation439, dont ont pu être déduits les tableaux récapitulatifs suivants.
 
 <!-- tableau id=p427-t419 pages=427 -->
-Dépenses totales de biologie
+- **Titre** : Dépenses totales de biologie
 
 |  | Charges en 2006 (Md€) | % |
 | --- | --- | --- |
@@ -9613,9 +9613,9 @@ Dépenses totales de biologie
 | Total | 1,9 | 31% |
 | Dépenses comptabilisées dans les soins de ville (tous régimes) | 4,2 | 69% |
 | Total | 6,1 |  |
-<!-- /tableau -->
 
-Source :   Cour des comptes d’après des données ATIH et SNIR
+- **Source** : Cour des comptes d’après des données ATIH et SNIR
+<!-- /tableau -->
 
 \439. Ces tableaux ne sont pas directement comparables avec ceux du rapport de 2005 dans la mesure où les dépenses des établissements (EPS et PSPH) ici indiquées ne comprennent pas une quote-part des frais d’administration générale et de structure de ces établissements, contrairement à ce qui était le cas en 2005.
 
@@ -9626,7 +9626,7 @@ LE SUIVI DES RECOMMANDATIONS FORMULEES PAR LA COUR
 443
 
 <!-- tableau id=p428-t201 pages=428 -->
-Dépenses totales de radiodiagnostic et d’imagerie médicale
+- **Titre** : Dépenses totales de radiodiagnostic et d’imagerie médicale
 
 |  | Charges en 2006 (Md€) | % |
 | --- | --- | --- |
@@ -9635,9 +9635,9 @@ Dépenses totales de radiodiagnostic et d’imagerie médicale
 | Total | 1,6 | 29% |
 | Dépenses comptabilisées dans les soins de ville (tous régimes)440 | 4,0 | 71% |
 | Total | 5,6 |  |
-<!-- /tableau -->
 
-Source :   Cour des comptes d’après des données ATIH et SNIR
+- **Source** : Cour des comptes d’après des données ATIH et SNIR
+<!-- /tableau -->
 
 Cette nouvelle étude a aussi mis en évidence la forte dispersion du coût net de l’unité d’œuvre441 dans les domaines tant de l’imagerie médicale que de la biologie. Il conviendrait d’en rechercher les causes, qui peuvent fournir de précieuses indications pour de futures économies.
 
@@ -10480,7 +10480,7 @@ Dès 2005, la courbe de la variation des effectifs s’est inversée.
 | 2006-2007 ** | \+0,51% |
 | 2007-2008 ** | -0,7% |
 
-* Effectifs IFSI et Psychiatrie compris dans le budget Hôpital H ** Effectifs IFSI et Psychiatrie hors budget Hôpital H Par ailleurs, il convient d’observer, comme c’est le cas dans les grands hôpitaux de court séjour, que l’activité de MCO représente une part très importante de l’activité globale du Centre Hospitalier et concentre la majorité des moyens médicaux et paramédicaux.
+- **Note** : * Effectifs IFSI et Psychiatrie compris dans le budget Hôpital H ** Effectifs IFSI et Psychiatrie hors budget Hôpital H Par ailleurs, il convient d’observer, comme c’est le cas dans les grands hôpitaux de court séjour, que l’activité de MCO représente une part très importante de l’activité globale du Centre Hospitalier et concentre la majorité des moyens médicaux et paramédicaux.
 <!-- /tableau -->
 
 Or, si l’on se réfère à la Banque des Données Hospitalières de France (BDHF), lesquelles ont été calculées sur la base de la SAE (statistiques annuelle des établissements) au titre de l’année 2007 et diffusées par la Fédération Hospitalière de France, on observe :
@@ -10506,7 +10506,7 @@ Le centre hospitalier fait remarquer que la valeur cible en matière de taux d�
 REPONSES DES ORGANISMES 489
 
 <!-- tableau id=p470-t214 pages=470 -->
-Le projet de construction du nouvel hôpital permettra de finaliser cette démarche en passant de quatre plateaux techniques publics et privés à un seul dans le futur hôpital partagé.
+- **Titre** : Le projet de construction du nouvel hôpital permettra de finaliser cette démarche en passant de quatre plateaux techniques publics et privés à un seul dans le futur hôpital partagé.
 
 | Année 2008 | avr | mai | juin | juil | août | sept | oct | nov | Déc |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11088,7 +11088,6 @@ Par ailleurs, le GVT supplémentaire a également été utilisé sous la forme d
 Dans la branche famille, la majorité des organismes utilisent ces six critères, tant dans la partie « accroissement des compétences attendu » de leurs référentiels d’emplois locaux, que dans leurs supports d’évaluation annuelle et d’accompagnement (EAEA).
 
 <!-- p. 498 -->
-<!-- pied-page: 5 -->
 
 REPONSES DES ORGANISMES 517
 
@@ -11244,10 +11243,8 @@ Comme le recommande la Cour, ce mouvement de rééquilibrage des revenus des sp�
 
 <!-- p. 507 -->
 
-###### GLOSSAIRE
-
 <!-- tableau id=p507-t191 pages=507-508 -->
-GLOSSAIRE
+- **Titre** : GLOSSAIRE
 
 |  |  |
 | --- | --- |
@@ -11330,7 +11327,7 @@ GLOSSAIRE
 <!-- p. 509 -->
 
 <!-- tableau id=p509-t173 pages=509-510 -->
-GLOSSAIRE 529
+- **Titre** : GLOSSAIRE 529
 
 |  |  |
 | --- | --- |
@@ -11414,7 +11411,7 @@ GLOSSAIRE 529
 <!-- p. 511 -->
 
 <!-- tableau id=p511-t173 pages=511-512 -->
-GLOSSAIRE 531
+- **Titre** : GLOSSAIRE 531
 
 |  |  |
 | --- | --- |
@@ -11501,7 +11498,7 @@ GLOSSAIRE 531
 <!-- p. 513 -->
 
 <!-- tableau id=p513-t173 pages=513 -->
-GLOSSAIRE 533
+- **Titre** : GLOSSAIRE 533
 
 |  |  |
 | --- | --- |

@@ -930,10 +930,9 @@ Le RSA est une allocation différentielle, familialisée, qui complète les ress
 <!-- p. 38 -->
 <!-- entete-page: — 38 — -->
 
-#### MONTANTS FORFAITAIRES AU 1ER AVRIL 2023
-
-<!-- tableau id=p038-t096 pages=38 unite="(en euros)" -->
-MONTANTS FORFAITAIRES AU 1ER AVRIL 2023
+<!-- tableau id=p038-t096 pages=38 -->
+- **Titre** : MONTANTS FORFAITAIRES AU 1ER AVRIL 2023
+- **Unité** : (en euros)
 
 | Nombre d’enfants ou de personnes à charge | Personne seule | Couple |
 | --- | --- | --- |
@@ -941,9 +940,9 @@ MONTANTS FORFAITAIRES AU 1ER AVRIL 2023
 | 1 | 911,63 | 1 093,96 |
 | 2 | 1 093,96 | 1 276,29 |
 | Par enfant ou personne supplémentaire |  | 243,10 |
-<!-- /tableau -->
 
-Source : CNAF
+- **Source** : CNAF
+<!-- /tableau -->
 
 ## Qui bénéficie du RSA ?
 
@@ -1042,10 +1041,8 @@ Source : Drees, Enquête OARSA, 2021.
 
 Le régime de sanctions relève de la compétence du président du conseil départemental qui peut, après avis d’une équipe pluridisciplinaire prévue à l’article L. 262-39 du code de l’action sociale et des familles, décider de suspendre tout ou partie du versement du RSA dans le respect du barème fixé par voie réglementaire (2). La sanction se traduit d’abord par une suspension qui peut devenir radiation.
 
-#### MONTANT ET DURÉE DES SANCTIONS SELON LA SITUATION
-
 <!-- tableau id=p041-t372 pages=41 -->
-MONTANT ET DURÉE DES SANCTIONS SELON LA SITUATION
+- **Titre** : MONTANT ET DURÉE DES SANCTIONS SELON LA SITUATION
 
 | Situation | Composition du foyer | Montant maximal de la réduction | Durée de la suspension |
 | --- | --- | --- | --- |
@@ -1053,9 +1050,9 @@ MONTANT ET DURÉE DES SANCTIONS SELON LA SITUATION
 | › | 2 personnes ou plus | 50 % du montant dû |  |
 | ›› Après une première suspension | Personne seule | 100 % du montant dû | 1 à 4 mois |
 | ›› | 2 personnes ou plus | 50 % du montant dû |  |
-<!-- /tableau -->
 
-Source : commission des affaires sociales.
+- **Source** : commission des affaires sociales.
+<!-- /tableau -->
 
 (1) Voir le commentaire de l’article 2. (2) Article R. 262-28 du code de l’action sociale et des familles.
 
@@ -1645,10 +1642,8 @@ Reprenant les missions assignées au service public de l’emploi par l’articl
 
 # ii. La composition du réseau
 
-#### COMPOSITION DU RÉSEAU FRANCE TRAVAIL DANS LE PROJET DE LOI INITIAL (ARTICLE L. 5311-7 DU CODE DU TRAVAIL)
-
 <!-- tableau id=p067-t166 pages=67 -->
-COMPOSITION DU RÉSEAU FRANCE TRAVAIL DANS LE PROJET DE LOI INITIAL (ARTICLE L. 5311-7 DU CODE DU TRAVAIL)
+- **Titre** : COMPOSITION DU RÉSEAU FRANCE TRAVAIL DANS LE PROJET DE LOI INITIAL (ARTICLE L. 5311-7 DU CODE DU TRAVAIL)
 
 | Les membres du réseau France Travail (II) | Les personnes morales, autorités et organismes pouvant participer au réseau de France Travail (III) |
 | --- | --- |
@@ -1980,10 +1975,8 @@ Outre des amendements identiques du rapporteur, de Mme Michèle Peyron et plusie
 
 # groupe Rassemblement National ainsi que de Mme Marie-Charlotte Garin, des associations représentatives des usagers, notamment des personnes handicapées.
 
-#### COMPOSITION DU RÉSEAU DES ACTEURS DE L’INSERTION ET DE L’EMPLOI À L’ISSUE DES TRAVAUX DE LA COMMISSION (ARTICLE L. 5311-7 DU CODE DU TRAVAIL)
-
 <!-- tableau id=p080-t134 pages=80 -->
-COMPOSITION DU RÉSEAU DES ACTEURS DE L’INSERTION ET DE L’EMPLOI À L’ISSUE DES TRAVAUX DE LA COMMISSION (ARTICLE L. 5311-7 DU CODE DU TRAVAIL)
+- **Titre** : COMPOSITION DU RÉSEAU DES ACTEURS DE L’INSERTION ET DE L’EMPLOI À L’ISSUE DES TRAVAUX DE LA COMMISSION (ARTICLE L. 5311-7 DU CODE DU TRAVAIL)
 
 | Les membres du réseau (II) | Les personnes morales, autorités et organismes pouvant participer au réseau (III) |
 | --- | --- |
@@ -2100,10 +2093,9 @@ de son nom de famille, de son lieu de résidence ou de sa domiciliation bancaire
 <!-- p. 86 -->
 <!-- entete-page: — 86 — -->
 
-#### RESSOURCES DE PÔLE EMPLOI ENTRE 2019 ET 2023
-
-<!-- tableau id=p086-t096 pages=86 unite="(en millions d’euros)" -->
-RESSOURCES DE PÔLE EMPLOI ENTRE 2019 ET 2023
+<!-- tableau id=p086-t096 pages=86 -->
+- **Titre** : RESSOURCES DE PÔLE EMPLOI ENTRE 2019 ET 2023
+- **Unité** : (en millions d’euros)
 
 |  | 2019 Exécution budgétaire | 2020 Exécution budgétaire | 2021 Exécution budgétaire | 2022 Exécution budgétaire | 2023 Budget |
 | --- | --- | --- | --- | --- | --- |
@@ -2113,9 +2105,9 @@ RESSOURCES DE PÔLE EMPLOI ENTRE 2019 ET 2023
 | PIC et Plan métiers en tension | 634,6 | 731,4 | 921,4 | 1 206,5 | 521,7 |
 | Programmation Fonds social européen | 89,3 | 68,6 | 163,2 | 278,7 | 267,6 |
 | Total | 5 606,9 | 6 090,2 | 6 718,7 | 6 502,6 | 6 345,5 |
-<!-- /tableau -->
 
-Source : Pôle emploi.
+- **Source** : Pôle emploi.
+<!-- /tableau -->
 
 Le budget de fonctionnement de Pôle emploi est principalement financé par une subvention pour charge de service publique, inscrite dans la loi de finances initiale pour un montant de 1,22 milliard d’euros en 2023, et d’une contribution de l’Unedic fixée par la convention tripartite entre l’État, l’Unedic et Pôle emploi pour les années 2019 à 2022 à 11 % de ses ressources, soit 4,33 milliards, représentant plus de 68 % des recettes de l’opérateur.
 
@@ -2124,10 +2116,9 @@ Le budget de fonctionnement de Pôle emploi est principalement financé par une 
 <!-- p. 87 -->
 <!-- entete-page: — 87 — -->
 
-#### ÉVOLUTION DES EFFECTIFS DE PÔLE EMPLOI ENTRE 2019 ET 2023
-
-<!-- tableau id=p087-t098 pages=87 unite="(en ETPT)" -->
-ÉVOLUTION DES EFFECTIFS DE PÔLE EMPLOI ENTRE 2019 ET 2023
+<!-- tableau id=p087-t098 pages=87 -->
+- **Titre** : ÉVOLUTION DES EFFECTIFS DE PÔLE EMPLOI ENTRE 2019 ET 2023
+- **Unité** : (en ETPT)
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- |
@@ -2141,9 +2132,9 @@ Le budget de fonctionnement de Pôle emploi est principalement financé par une 
 | dont parcours emploi compétence (PEC) | 176 | 217 | 565 | 635 | 635 |
 | dont contrats d’apprentissage | 149 | 163 | 205 | 269 | 269 |
 | Total | 48 253 | 50 128 | 52 469 | 52 928 | 52 837 |
-<!-- /tableau -->
 
-Source : Pôle emploi.
+- **Source** : Pôle emploi.
+<!-- /tableau -->
 
 # Dans la perspective de la mise en place de France Travail, le rapport de préfiguration de la mission (1) indique que le besoin de financement est d’environ 2,3 à 2,7 milliards d’euros sur la période 2024-2026.
 
@@ -2631,10 +2622,8 @@ Entre 2020 et 2021, la part des entreprises qui remplissaient leur obligation pa
 <!-- p. 107 -->
 <!-- entete-page: — 107 — -->
 
-#### LES ENTREPRISES ASSUJETTIES ET L’OBLIGATION D’EMPLOI DES TRAVAILLEURS HANDICAPÉS (OETH)
-
 <!-- tableau id=p107-t096 pages=107 -->
-LES ENTREPRISES ASSUJETTIES ET L’OBLIGATION D’EMPLOI DES TRAVAILLEURS HANDICAPÉS (OETH)
+- **Titre** : LES ENTREPRISES ASSUJETTIES ET L’OBLIGATION D’EMPLOI DES TRAVAILLEURS HANDICAPÉS (OETH)
 
 |  | 2020p | 2021p |
 | --- | --- | --- |
@@ -2646,10 +2635,8 @@ LES ENTREPRISES ASSUJETTIES ET L’OBLIGATION D’EMPLOI DES TRAVAILLEURS HANDIC
 
 p : données provisoires. Lecture : en 2021, les 107 900 entreprises assujetties comptent 12 084 100 salariés. Pour répondre à leur obligation, elles doivent employer 672 100 bénéficiaires au sens légal de leur décompte. Champ : entreprises du secteur privé et entreprises publiques à caractère industriel et commercial, de 20 salariés ou plus, France (hors Mayotte). Source : Dares, L’obligation d’emploi des travailleurs handicapés en 2020 et 2021, Résultats, n° 54, novembre 2022, p. 2.
 
-#### DÉCOMPTE DU NOMBRE DE TRAVAILLEURS HANDICAPÉS DANS LES EFFECTIFS DES ENTREPRISES ASSUJETTIES À L’OBLIGATION D’EMPLOI DES TRAVAILLEURS HANDICAPÉS
-
 <!-- tableau id=p107-t310 pages=107 -->
-DÉCOMPTE DU NOMBRE DE TRAVAILLEURS HANDICAPÉS DANS LES EFFECTIFS DES ENTREPRISES ASSUJETTIES À L’OBLIGATION D’EMPLOI DES TRAVAILLEURS HANDICAPÉS
+- **Titre** : DÉCOMPTE DU NOMBRE DE TRAVAILLEURS HANDICAPÉS DANS LES EFFECTIFS DES ENTREPRISES ASSUJETTIES À L’OBLIGATION D’EMPLOI DES TRAVAILLEURS HANDICAPÉS
 
 |  | 2020p | 2021p |
 | --- | --- | --- |
@@ -2822,10 +2809,8 @@ Si la durée hebdomadaire de travail ne peut en principe être inférieure à vi
 <!-- p. 115 -->
 <!-- entete-page: — 115 — -->
 
-#### NOMBRE D’ENTREPRISES ADAPTÉES HABILITÉES À CONCLURE DES « CDD TREMPLIN »
-
 <!-- tableau id=p115-t096 pages=115 -->
-NOMBRE D’ENTREPRISES ADAPTÉES HABILITÉES À CONCLURE DES « CDD TREMPLIN »
+- **Titre** : NOMBRE D’ENTREPRISES ADAPTÉES HABILITÉES À CONCLURE DES « CDD TREMPLIN »
 
 |  | Nombre d’entreprises adaptées habilitées | Évolution (en %) |
 | --- | --- | --- |
@@ -2834,9 +2819,9 @@ NOMBRE D’ENTREPRISES ADAPTÉES HABILITÉES À CONCLURE DES « CDD TREMPLIN »
 | › 2020 | 235 | 23 % |
 | › 2021 | 282 | 20 % |
 | 2022 | 332 | 18 % |
-<!-- /tableau -->
 
-Source : délégation générale à l’emploi et à la formation professionnelle.
+- **Source** : délégation générale à l’emploi et à la formation professionnelle.
+<!-- /tableau -->
 
 - L’article 79 autorise une entreprise adaptée, pourvu qu’elle respecte un certain nombre de critères fixés par un cahier des charges national, à créer une entreprise de travail temporaire (EATT) pour favoriser les transitions professionnelles des travailleurs reconnus handicapés vers les autres entreprises.
 
@@ -2855,10 +2840,8 @@ Source : délégation générale à l’emploi et à la formation professionnell
 
 #### NOMBRE D’ENTREPRISES ADAPTÉES
 
-#### DE TRAVAIL TEMPORAIRE (EATT)
-
 <!-- tableau id=p116-t096 pages=116 -->
-DE TRAVAIL TEMPORAIRE (EATT)
+- **Titre** : DE TRAVAIL TEMPORAIRE (EATT)
 
 |  | Nombre d’entreprises adaptées de travail temporaire (EATT) | Évolution (en %) |
 | --- | --- | --- |
@@ -2867,9 +2850,9 @@ DE TRAVAIL TEMPORAIRE (EATT)
 | › 2020 | 10 | 100 % |
 | › 2021 | 15 | 50 % |
 | 2022 | 22 | 47 % |
-<!-- /tableau -->
 
-Source : délégation générale à l’emploi et à la formation professionnelle.
+- **Source** : délégation générale à l’emploi et à la formation professionnelle.
+<!-- /tableau -->
 
 # ii. L’option retenue par le projet de loi
 
@@ -3386,10 +3369,8 @@ Cette même année, le taux de couverture reculait d’un point, en raison de l�
 
 # réalité de 17 000 places au cours de la période, sous l’effet du recul de l’offre en accueil individuel (assistants maternels) et en école préélémentaire (1).
 
-#### ÉVOLUTION DE LA CAPACITÉ THÉORIQUE D’ACCUEIL FORMEL DEPUIS 2016
-
 <!-- tableau id=p137-t125 pages=137 -->
-ÉVOLUTION DE LA CAPACITÉ THÉORIQUE D’ACCUEIL FORMEL DEPUIS 2016
+- **Titre** : ÉVOLUTION DE LA CAPACITÉ THÉORIQUE D’ACCUEIL FORMEL DEPUIS 2016
 
 |  | 2016 › Capacité théorique | 2016 › Capacité pour 100 enfants | 2017 › Capacité théorique | 2017 › Capacité pour 100 enfants | 2018 › Capacité théorique | 2018 › Capacité pour 100 enfants | 2019 › Capacité théorique | 2019 › Capacité pour 100 enfants |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3398,9 +3379,9 @@ Cette même année, le taux de couverture reculait d’un point, en raison de l�
 | École préélémentaire | 96 300 | 4,0 % | 92 600 | 4,0 % | 88 800 | 3,9 % | 82 700 | 3,7 % |
 | Salarié à domicile | 46 700 | 1,9 % | 46 100 | 2,0 % | 47 000 | 2,1 % | 47 700 | 2,1 % |
 | Ensemble | 1 362 700 | 57,7 % | 1 358 300 | 58,9 % | 1 354 900 | 59,3 % | 1 345 700 | 59,8 % |
-<!-- /tableau -->
 
-Note : la capacité théorique d’accueil correspond au nombre de places offertes pour l’accueil des enfants de moins de 3 ans par les modes de garde formels. Cette capacité théorique est ensuite rapportée au nombre d’enfants âgés de moins de 3 ans pour obtenir la capacité pour 100 enfants. Champ : France entière, hors Mayotte. Source : Direction générale du trésor, Les inégalités d’accès aux crèches et leurs enjeux économiques, n° 322, janvier 2023, p. 3.
+- **Note** : la capacité théorique d’accueil correspond au nombre de places offertes pour l’accueil des enfants de moins de 3 ans par les modes de garde formels. Cette capacité théorique est ensuite rapportée au nombre d’enfants âgés de moins de 3 ans pour obtenir la capacité pour 100 enfants. Champ : France entière, hors Mayotte. Source : Direction générale du trésor, Les inégalités d’accès aux crèches et leurs enjeux économiques, n° 322, janvier 2023, p. 3.
+<!-- /tableau -->
 
 - À l’heure actuelle, l’offre de modes de garde formels connaît un certain nombre de faiblesses, qui l’empêchent de répondre aux besoins de la population de manière satisfaisante.
 
@@ -3470,10 +3451,8 @@ familiales, pp. 13-14.
 
 - La branche Famille de la sécurité sociale est le principal financeur des modes d’accueil du jeune enfant (10 milliards d’euros en 2020 (2)), pour lesquels les administrations publiques ont dépensé un peu plus de 14 milliards d’euros en 2020 (3). Elle verse aux EAJE la prestation de service unique (PSU), qui finance leurs dépenses de fonctionnement, et prend en charge la prestation d’accueil du jeune enfant (PAJE), qui soutient les modes d’accueil individuel. Entre 2023 et 2027, les CAF mobiliseront 1,5 milliard d’euros supplémentaires par an pour permettre à chaque enfant de moins de trois ans de bénéficier d’une solution d’accueil individuel ou collectif de qualité.
 
-#### DÉPENSES PUBLIQUES LIÉES À LA GARDE D’ENFANTS DE MOINS DE 3 ANS EN 2020
-
 <!-- tableau id=p141-t282 pages=141 -->
-DÉPENSES PUBLIQUES LIÉES À LA GARDE D’ENFANTS DE MOINS DE 3 ANS EN 2020
+- **Titre** : DÉPENSES PUBLIQUES LIÉES À LA GARDE D’ENFANTS DE MOINS DE 3 ANS EN 2020
 
 | Mesures | Dépense en 2020 (en millions d’euros) |
 | --- | --- |
@@ -12708,10 +12687,8 @@ M. Didier Le Gac (RE). Nous devons nous féliciter du renforcement des contrôle
 <!-- p. 537 -->
 <!-- entete-page: — 537 — -->
 
-## ANNEXE N° 2 : TEXTES SUSCEPTIBLES D’ÊTRE ABROGÉS OU MODIFIÉS À L’OCCASION DE L’EXAMEN DU PROJET DE LOI
-
 <!-- tableau id=p537-t133 pages=537-540 -->
-ANNEXE N° 2 : TEXTES SUSCEPTIBLES D’ÊTRE ABROGÉS OU MODIFIÉS À L’OCCASION DE L’EXAMEN DU PROJET DE LOI
+- **Titre** : ANNEXE N° 2 : TEXTES SUSCEPTIBLES D’ÊTRE ABROGÉS OU MODIFIÉS À L’OCCASION DE L’EXAMEN DU PROJET DE LOI
 
 | Projet de loi › Article › 1er A › 1er | Dispositions en vigueur modifiées › Codes et lois › Code du travail | Dispositions en vigueur modifiées › Numéro d’article › L. 5411-1-1 et L. 5411-1-2 [nouveaux] › L. 5411-1, L. 5411-2, L. 5411-5-1 et L. 5411-5-2 [nouveaux] |
 | --- | --- | --- |

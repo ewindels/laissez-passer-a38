@@ -26,7 +26,6 @@ errata: []
 # Décembre 2011
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 L’article 32 de la loi n° 2008-1249 du 1er décembre 2008 généralisant le revenu de solidarité active prévoyait que soit institué un comité d'évaluation comprenant des représentants des départements, de l'Etat, de la Caisse nationale d'allocations familiales, de la Caisse centrale de la mutualité sociale agricole, de Pôle emploi, des personnalités qualifiées dont la compétence est reconnue en matière d'évaluation des politiques publiques ainsi que des représentants des bénéficiaires du revenu de solidarité active, en vue de préparer les travaux d’une conférence nationale réunie par le Gouvernement dans un délai de trois ans à compter de la publication de la loi.
 
@@ -41,7 +40,6 @@ Le présent rapport constitue le rapport final du Comité d’évaluation destin
 Sous la direction de François Bourguignon, la rédaction de ce rapport a été coordonnée par Marie Leclair et Cyril Nouveau de la Dares. La rédaction des chapitres thématiques du rapport a été assurée par Stéphane Donné et Florence Thibault de la Cnaf (chapitre 1), Pauline Domingo et Muriel Pucci de la Cnaf (chapitre 2), Brigitte Debras de la Cnaf (chapitre 3), Marie Leclair et Cyril Nouveau de la Dares (chapitre 4), Michèle Lelièvre de la Drees (chapitre 5) et Julie Labarthe de la Drees (chapitre 6), avec le concours de l’ensemble des chercheurs et des institutions qui ont participé aux travaux du Comité d’évaluation depuis septembre 2009. Les travaux et études qui ont alimenté ce rapport sont présentés de façon plus détaillée sous forme d’annexes.
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 # Sommaire
 
@@ -72,7 +70,6 @@ Sous la direction de François Bourguignon, la rédaction de ce rapport a été 
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 <!-- sommaire -->
 - Chapitre 3 : Les effets du rSa activité sur la pauvreté — p. 65
@@ -102,7 +99,6 @@ Sous la direction de François Bourguignon, la rédaction de ce rapport a été 
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 <!-- sommaire -->
   - 4°) Les effets non souhaités du rSa, notamment le développement du temps partiel et des emplois à bas salaire, n’ont pas été observés entre la mi-2009 et la mi-2011 — p. 93
@@ -141,7 +137,6 @@ Sous la direction de François Bourguignon, la rédaction de ce rapport a été 
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 <!-- sommaire -->
 - Chapitre 6 : Le parcours d’insertion des bénéficiaires du rSa — p. 131
@@ -166,7 +161,6 @@ Sous la direction de François Bourguignon, la rédaction de ce rapport a été 
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 # Liste des encadrés
 
@@ -211,7 +205,6 @@ Encadré 6.1 : Les sources utilisées pour évaluer le parcours d’insertion de
 Encadré 6.2 : Plus du tiers des bénéficiaires du rSa socle sont inscrits à Pôle emploi fin 2010 .…………………………………………………………………….Page135
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 ### Evaluation du rSa à deux ans : synthèse des résultats et conclusions du Comité national d'évaluation
 
@@ -232,7 +225,6 @@ Les différentes enquêtes et analyses entreprises par le Comité national d'év
 Le rSa est une allocation versée à tout foyer dont le revenu est inférieur à un certain seuil qui dépend de sa composition et du niveau de ses revenus d’activité. On peut aussi dire qu'il s'agit d'une extension du RMI et de l’API dans laquelle le bénéficiaire peut cumuler avec ses revenus d’activité une part du RMI ou de l’API, part de plus en plus faible au fur et à mesure que ses revenus d’activité augmentent, et sans limite étroite dans le temps comme c'était le cas avec la clause d’« intéressement » du RMI ou de l’API. A priori, la possibilité de cumuler sans limite dans le temps une partie de l’allocation et les revenus d’activité renforce l'incitation monétaire à la reprise d'activité pour les personnes sans emploi.
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
 
 Concrètement :
 
@@ -259,7 +251,6 @@ Enfin, parmi les bénéficiaires du rSa, environ 235 000 foyers perçoivent une 
 Si la répartition des allocataires du rSa socle par sexe, âge, et composition familiale, est assez proche de celle qu’on observait pour le RMI et l’API, les allocataires du rSa activité seul constituent une population nouvelle, avec notamment une part plus importante de couples.
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 La montée en puissance du rSa n’a pas été homogène sur l’ensemble de ses composantes.
 
@@ -278,7 +269,6 @@ Deux stratégies ont été poursuivies par le Comité national d'évaluation pou
 L'enquête spécifique (dite "enquête quantitative") a été lancée à l'automne 2010, soit plus d'un an après la mise en œuvre du rSa, auprès d'un échantillon de 15 000 foyers représentatifs de la population dont le revenu d'activité se situe en dessous du point de sortie du rSa et légèrement au-dessus. Ces foyers ont été interrogés notamment sur leurs revenus (afin de déterminer leur éligibilité) et sur le fait de percevoir ou non le rSa.
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 Selon cette enquête, le taux de non-recours estimé (c’est-à-dire la proportion des non-bénéficiaires parmi les éligibles au rSa) est de 35% pour le rSa socle, une proportion comparable à celle qui avait été estimée pour le RMI lorsque ce programme avait déjà atteint son régime de croisière. Ce même taux de non-recours est de 68% pour le rSa activité seul.
 
@@ -295,7 +285,6 @@ Ces études ont aussi permis de chiffrer le « manque à distribuer » du non-re
 Au vu de ces résultats, il apparaît qu’améliorer la connaissance du rSa et favoriser une meilleure évaluation de l’éligibilité devraient permettre d’améliorer sa couverture. Une expérimentation conduite en Gironde a montré que le taux de non- recours pouvait être diminué par une campagne de communication ciblée sur les foyers potentiellement éligibles présents dans les fichiers de la Caf (car allocataires d’autres prestations). Cependant, cette étude a également révélé la difficulté de cibler les éligibles au rSa à partir des fichiers administratifs, compte tenu de la complexité de la prestation et du caractère instable des trajectoires d’éligibilité. Par ailleurs, une meilleure information sur le rSa ne suffira pas à résoudre complètement le problème du non-recours si celui-ci est en partie la conséquence d’un faible intérêt manifesté pour l’allocation ou d’un refus de principe.
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 Si l'on considère le taux de non-recours au rSa socle (35%), comparable à celui du RMI avant 2009, comme une sorte de norme du non-recours, alors les estimations obtenues par le Comité national d'évaluation suggèrent qu'il devrait être possible de réduire de moitié le taux de non-recours du rSa activité (de 68% à 35%) et ainsi de doubler le nombre de bénéficiaires du rSa activité.
 
@@ -312,7 +301,6 @@ L'estimation de l'impact du rSa activité sur la pauvreté par le Comité nation
 A partir des données de la Cnaf et la CCMSA, on trouve ainsi que le rSa activité accroît d’environ 18% le revenu mensuel médian par unité de consommation des bénéficiaires (allocataires au rSa socle et activité ou activité seul). Ce chiffre, qui porte sur les revenus avant impôts, ne prend cependant en compte ni la diminution de PPE entraînée par le rSa, ni la disparition des dispositifs d’intéressement associés au RMI et à l’API, et tend donc à surestimer l’effet du rSa. Ces données permettent par ailleurs de déterminer un « seuil de bas revenus », qui s’apparente au seuil de pauvreté utilisé par l’Insee (60% du revenu médian par unité de consommation), mais s’en distingue principalement par le fait que ne sont pris en compte ni les revenus financiers, ni l’effet de la fiscalité (et en particulier de la PPE). En calculant ce que serait la distribution des revenus en l’absence de rSa activité, on montre que cette composante du rSa permet en décembre 2010 de diminuer le taux de bas revenus (c’est-à-dire la proportion de la population métropolitaine de moins de 65 ans qui est en deçà du seuil de bas revenus) de 0,2 point (soit de 16,3% en l’absence de rSa activité à 16,1%, la valeur observée).
 
 <!-- p. 16 -->
-<!-- pied-page: 16 -->
 
 Au vu de ces résultats, il apparaît que le rSa activité diminue substantiellement l'intensité de la pauvreté chez les bénéficiaires, c'est-à-dire la distance à laquelle ils se trouvent du seuil de bas revenu. En revanche, un nombre limité de personnes franchissent ce seuil grâce à l’allocation : d’une part, le nombre de bénéficiaires reste inférieur au nombre d’éligibles du fait du non-recours ; d’autre part, étant donnés les barèmes du rSa, un nombre important de bénéficiaires voient leur revenu augmenter, parfois de façon importante, sans pour autant franchir le seuil de bas revenus.
 
@@ -331,7 +319,6 @@ Le retour à l'emploi des bénéficiaires du rSa socle
 Un objectif du rSa est de favoriser le retour à l'emploi, d'une part grâce à l'incitation donnée par la possibilité de cumuler de façon pérenne transferts et revenus d'activité et d'autre part grâce au renforcement des dispositifs d'accompagnement et d'insertion des bénéficiaires. De cette façon, le rSa peut doublement contribuer à la réduction de la pauvreté, directement par le surcroît de revenu disponible, et indirectement par le retour à l'emploi de personnes inactives et sans ressources.
 
 <!-- p. 17 -->
-<!-- pied-page: 17 -->
 
 La phase d'expérimentation en 2007-2008 avait permis de tester l'effet du rSa (socle et socle+activité) sur le retour à l'emploi en comparant des territoires où le rSa était expérimenté et des territoires témoins comparables aux zones d'expérimentation du point de vue de la structure socio-économique de la population et, surtout, du marché du travail. Le résultat avait été mitigé : le taux de retour à l'emploi était effectivement supérieur dans les zones d'expérimentation de 9% en moyenne (soit de 0,28 point de pourcentage sur un taux mensuel de retour à l'emploi de 3%) au niveau observé dans les zones témoins, mais ce chiffre était entaché d'une grande imprécision statistique, du fait du nombre limité de territoires expérimentaux et de territoires témoins et aussi du fait d'une trop courte période d'expérimentation. A cause de cette imprécision, les résultats des expérimentations étaient compatibles avec un effet positif important du rSa sur le retour à l’emploi des bénéficiaires, mais aussi avec un effet nul voire négatif.
 
@@ -346,7 +333,6 @@ En amont de l’évaluation, une première approche, essentiellement descriptive
 Afin d’isoler les effets spécifique du rSa, deux méthodes ont été mises en œuvre.
 
 <!-- p. 18 -->
-<!-- pied-page: 18 -->
 
 Une première méthode a reposé sur le fait que le rSa a modifié, de façon différente selon la composition familiale des foyers, le gain financier à la reprise d'emploi. Un test des effets de l'incitation financière sur la reprise d'emploi consiste donc à vérifier si les taux de retour à l'emploi ont significativement plus augmenté pour les groupes de bénéficiaires dont le gain financier avait le plus augmenté. L'effet s'est avéré statistiquement positif, mais faible, pour certaines configurations familiales, et à l’inverse, certaines évolutions différenciées des taux de reprise d’emploi entre bénéficiaires ne sont pas cohérentes avec les différences d’évolution de gains à la reprise d’emploi.
 
@@ -361,7 +347,6 @@ Lors des débats qui ont précédé la mise en place du rSa, plusieurs autres ef
 L’attrait pour les bénéficiaires de l’emploi à temps partiel concerne la partie « activité » du dispositif. En effectuant un transfert de revenu aux ménages en-dessous d'un certain seuil de revenu, le rSa compense une partie de la perte de revenu d'un ménage initialement au-dessus de ce seuil et dont un membre diminuerait, ou arrêterait, son activité, en passant soit de temps plein à temps partiel, soit de temps plein ou partiel à l'inactivité. L'incitation à agir de cette façon dépend essentiellement du taux de « remplacement » du revenu d'activité perdu par le rSa activité. Sont concernés tous les ménages dont le revenu se situe en-dessous du point de sortie du rSa et ceux qui se situent légèrement au-dessus (et qui deviendraient bénéficiaires s'ils réduisaient leur activité).
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
 
 L'enquête quantitative a permis d'examiner ces variations d'activité grâce aux questions rétrospectives sur l'activité en mai 2009 des membres des ménages interrogés. La question était alors de savoir si l'on observait des réductions d'activité plus fréquentes chez les ménages pour lesquels le taux de remplacement permis par le rSa activité était le plus élevé. La réponse s'est révélée largement négative. Au stade actuel d’appropriation du dispositif par la population éligible, on n'observe pas d'effet désincitatif de cette mesure sur l'activité des bénéficiaires.
 
@@ -370,7 +355,6 @@ Du côté des employeurs et de leur possible propension à cibler les bénéfici
 Au total, que faut-il conclure de ces multiples études sur l'effet du rSa sur le marché du travail? En premier lieu, on ne peut rejeter l'hypothèse que l'incitation financière qu'il offre a un effet positif sur la reprise d'activité des sans-emplois. Cela étant, la différence que représente le rSa par rapport au RMI antérieur en termes d'incitation financière et d'accompagnement ne semble pas suffisante pour provoquer une modification majeure des comportements de reprise d'emploi. S'agissant de l'accompagnement, cette conclusion ne peut être que provisoire. Le dispositif est encore récent et il n'est pas sûr que les réformes envisagées aient été toutes effectuées et qu'elles aient commencé à porter leurs fruits (cf. infra). En second lieu, les effets potentiellement négatifs du rSa sur l'activité paraissent négligeables, à ce stade. D’une part, depuis l'entrée en vigueur du rSa activité, on n'observe pas de réductions plus fréquentes d'activité de temps plein à temps partiel, ou de temps partiel à inactivité, dans les ménages pour lesquels le taux de remplacement des revenus d'activité par le rSa est le plus élevé, même si l'emploi à temps partiel a eu tendance à augmenter sur la même période du fait de la conjoncture économique. D’autre part, on n'observe pas non plus, pour l'instant, un comportement de temps partiel imposé vis-à-vis des bénéficiaires potentiels du rSa chez les employeurs.
 
 <!-- p. 20 -->
-<!-- pied-page: 20 -->
 
 ### 5) La gouvernance du rSa et le coût financier du rSa
 
@@ -389,7 +373,6 @@ Les bénéficiaires sont représentés au sein des équipes pluridisciplinaires 
 Enfin, parallèlement à la mise en place du rSa, les conditions d’attribution d’un certain nombre d’aides et « droits connexes » ont été revues, afin de privilégier l’attribution des aides sous condition de ressources (plutôt que sous condition de statut) et d’atténuer les effets de seuil qui peuvent être pénalisants pour les salariés à revenus modestes reprenant un emploi. Cette évolution n’a cependant été que partielle.
 
 <!-- p. 21 -->
-<!-- pied-page: 21 -->
 
 Au total, la mise en œuvre du rSa a donc été à l’origine d’évolutions assez profondes dans les politiques d’insertion locales et les partenariats entre acteurs. Du fait des délais de mise en œuvre, toutes ces réformes n’ont sans doute pas pu à ce jour déployer tous leurs effets : les enquêtes menées auprès des bénéficiaires sur l’accompagnement dont ils disposent dressent par exemple un portrait contrasté (cf infra). Néanmoins, un peu plus de deux ans après la création du rSa, la gouvernance est en place sur l’ensemble du territoire, et les premiers retours d’expérience sont possibles.
 
@@ -408,7 +391,6 @@ Le rSa a réorganisé l’ensemble du processus visant à orienter et accompagne
 Il ressort des enquêtes auprès des acteurs institutionnels qu’une large majorité de départements avaient mis en place à la fin 2010 l’ensemble de ces innovations du cadre légal. Tous les bénéficiaires du rSa entrant dans le champ des droits et devoirs n’en bénéficient cependant pas : une part encore significative d’entre eux n’a pas été orientée ; la référence unique n’est pas généralisée, et seuls 40% de ces bénéficiaires déclarent avoir contractualisé dans le cadre du rSa.
 
 <!-- p. 22 -->
-<!-- pied-page: 22 -->
 
 Par ailleurs, les changements institutionnels ne sont pas toujours perceptibles par les bénéficiaires. Cela est par exemple le cas de l’orientation. La procédure peut prendre des formes assez diverses, les conseils généraux ayant fait des choix différents face à l’arbitrage entre un démarrage rapide du parcours d’insertion et la pertinence de l’accompagnement proposé. Lorsque la procédure d’orientation est automatisée, par exemple, via l’examen de données socioprofessionnelles et sans entretien d’orientation, ce qui est pratiqué par peu de départements, l’orientation n’est pas toujours perçue par les bénéficiaires qui, en conséquence, ne comprennent pas le sens de la procédure. C'est l’entretien qui semble faire prendre conscience aux bénéficiaires de l’orientation et de ses enjeux.
 
@@ -421,7 +403,6 @@ Une enquête qualitative menée dans cinq départements auprès de 200 bénéfic
 Toujours selon cette enquête qualitative, l’accompagnement social, pour les bénéficiaires orientés vers celui-ci, semble rarement s’inscrire dans une logique de parcours, mais consiste essentiellement à établir une relation avec le référent et à assurer le versement de l’allocation rSa et des aides annexes. On y trouve des publics variés. Certains bénéficiaires n’expriment pas d’attente particulière vis-à-vis de l’accompagnement (pensé comme un parcours), soit qu’ils font face à des problématiques sociales trop complexes pour s’engager dans un parcours, soit qu’ils sont en attente d’une autre allocation (retraite, allocation liée au handicap…), soit qu’ils sont en situation de refus d’accompagnement en raison de difficultés de conciliation entre vie familiale et vie professionnelle (cas de certaines mères célibataires). Cependant, un certain nombre de bénéficiaires sans problématiques sociales fortes semblent avoir été orientés par défaut et pourraient être accompagnés hypothétiquement par le versant professionnel ou socioprofessionnel.
 
 <!-- p. 23 -->
-<!-- pied-page: 23 -->
 
 Exprimant des souhaits d’accompagnement professionnel, près de la moitié d’entre eux se sont inscrits à Pole emploi.
 
@@ -440,12 +421,10 @@ En troisième lieu, les innovations introduites par la loi ont conduit à une re
 Finalement, il faut souhaiter que le travail d'évaluation du rSa ne s'interrompe pas à un stade où la mesure est encore dans une phase de montée en charge. Un suivi attentif est nécessaire. Le Comité national d'évaluation, en collaboration avec les services administratifs, a pu mettre en place des outils dont seuls les premiers résultats sont disponibles aujourd’hui (notamment des panels de bénéficiaires). Il est important que l’exploitation de ces outils se poursuive et qu’un certain nombre d'indicateurs continuent d'être produits et suivis au moins jusqu'à ce que l'on estime avoir atteint un stade où les effets du dispositif sont stabilisés. Il sera alors utile de reconduire une évaluation globale du dispositif et de réexaminer à la lumière des nouveaux résultats disponibles les enseignements tirés de cette première évaluation.
 
 <!-- p. 24 -->
-<!-- pied-page: 24 -->
 
 Il serait également utile d'évaluer de façon plus détaillée les effets des modifications intervenues dans l'orientation et l'accompagnement des bénéficiaires vers et dans l'emploi. On ne peut exclure que, du point de vue de l'emploi, cette composante joue un rôle supérieur aux incitations monétaires. Eventuellement alliée à une démarche expérimentale, l'hétérogénéité des expériences départementales, maintenant qu'elles sont en place, pourrait fournir matière à une évaluation comparative rigoureuse des diverses formules utilisées.
 
 <!-- p. 25 -->
-<!-- pied-page: 25 -->
 
 Encadré 1 : Composition du Comité national d’évaluation du rSa
 
@@ -468,7 +447,6 @@ Le décret n°2009-1112 relatif à la composition du Comité d’évaluation de 
 [^1]: 1 Madame Anne d’Ornano a été également membre du Comité jusqu’au printemps 2011 en tant que présidente du conseil général du Calvados. 2 Madame Saara Bouhouche a démissionné pour raisons personnelles en 2010.
 
 <!-- p. 26 -->
-<!-- pied-page: 26 -->
 
 Encadré 2 : Le revenu de solidarité active
 
@@ -491,14 +469,12 @@ Si les revenus du foyer dépassent le revenu garanti, celui-ci n’a donc pas de
 [^3]: 3 Par exemple, en 2011, ce montant forfaitaire (dont le forfait logement a été déduit) était de 411 euros pour une personne seule sans enfant et de 842 euros pour un couple avec deux enfants à charge.
 
 <!-- p. 27 -->
-<!-- pied-page: 27 -->
 
 Figure 1 : Schéma général du rSa (pour une configuration familiale donnée)
 
 Lecture : Le revenu disponible des foyers bénéficiaires du rSa se situe sur la droite orange. Il se décompose entre revenu d’activité, autres ressources et rSa. Le montant du rSa perçu est égal à la distance entre cette courbe orange et la courbe en trait plein noir (qui correspond à la somme des revenus d’activité et des autres ressources). Les foyers bénéficiaires du rSa socle seul (qui représentent 50% des foyers bénéficiaires) ont un revenu d’activité nul et sont donc situés sur l’axe des ordonnées (revenu disponible = montant forfaitaire).
 
 <!-- p. 28 -->
-<!-- pied-page: 28 -->
 
 Encadré 3 : Les termes du revenu de solidarité active
 
@@ -551,7 +527,6 @@ Le bénéfice de la majoration isolement est accordé dans 4 situations :
 Le rSa majoré peut se décliner dans les sous catégories présentées plus haut : rSa majoré socle seul, rSa majoré socle et activité, rSa majoré activité seul.
 
 <!-- p. 29 -->
-<!-- pied-page: 29 -->
 
 ### Chapitre 1 : La montée en charge du rSa
 
@@ -568,7 +543,6 @@ L’évolution du nombre de foyers allocataires du rSa a connu deux périodes. A
 [^4]: 4 Le droit au rSa est attribué à des foyers, qui peuvent être des couples avec ou sans enfant, des familles monoparentales, ou des personnes seules. L’« allocataire » désigne, au sein du foyer, la personne titulaire du dossier. Les « allocataires du rSa » considérés dans cette partie sont les allocataires des foyers ayant un droit payable au rSa, c’est-à-dire remplissant toutes les conditions pour percevoir effectivement la prestation au titre du mois considéré. 5 La majoration pour isolement est accordée dans les quatre situations suivantes : isolement et grossesse en cours, isolement et charge d’un enfant de moins de 3 ans, isolement puis charge d’enfant, présence d’enfant à charge puis isolement. Les allocataires du rSa socle majoré correspondent globalement aux anciens allocataires de l’allocation parent isolé (API). Pour une présentation générale du rSa et une définition des termes employés, cf. encadré 2 et 3.
 
 <!-- p. 30 -->
-<!-- pied-page: 30 -->
 
 ### Graphique 1.1 : Nombre de foyers allocataires du rSa
 
@@ -608,7 +582,6 @@ Le nombre de foyers bénéficiaires du rSa activité seul, nouveau volet de la p
 [^6]: 6 Les causes de cette très forte progression ne sont pas encore bien connues. Il est toutefois certain qu’il ne s’agit pas d’une bascule de bénéficiaires du RMI ou de l’API dans le rSa socle et activité qui aurait eu lieu après juin 2009. En effet, sur le champ des bénéficiaires de la Caf (hors MSA), l’examen des trajectoires des bénéficiaires indique que le basculement dans le rSa a eu lieu pratiquement en totalité en juin 2009 lors de son entrée en vigueur (Isel, Donné et Mathieu [2011]).
 
 <!-- p. 31 -->
-<!-- pied-page: 31 -->
 
 En définitive, deux ans après la mise en place du rSa, on peut tirer les enseignements suivants de l’évolution du nombre d’allocataires :
 
@@ -621,7 +594,6 @@ En définitive, deux ans après la mise en place du rSa, on peut tirer les ensei
 [^7]: 7 Source : Donné, Mathieu et Périgord (2010). 8 Selon les estimations réalisées en 2009 par les modèles de microsimulation de la Drees et de l’Insee (modèle Ines) ou de la DGTrésor (modèle Saphir), le nombre de foyers éligibles au rSa activité seul un trimestre donné était estimé de 1,4 à 1,5 million.
 
 <!-- p. 32 -->
-<!-- pied-page: 32 -->
 
 ### Graphique 1.2 : Nombre de foyers allocataires du RMI et du rSa socle non majoré
 
@@ -660,7 +632,6 @@ Outre ces trois facteurs permanents, une mesure temporaire de gestion, appliqué
 [^9]: 9 Cet encadré reprend Donné, Mathieu et Périgord (2010). 10 Sauf pour certains allocataires qui bénéficiaient des mesures d’intéressement.
 
 <!-- p. 33 -->
-<!-- pied-page: 33 -->
 
 Le facteur (iii) a pour conséquence de faire basculer certains allocataires du rSa non majoré vers le rSa majoré. Les facteurs (i), (ii) et la mesure temporaire de gestion, quant à eux, font basculer dans l’éligibilité au rSa majoré des foyers qui n’auraient sans cela pas été éligibles au rSa.
 
@@ -677,7 +648,6 @@ Le profil des allocataires du rSa socle est très proche de celui des anciens al
 [^11]: 11 À partir de janvier 2010, le contrat unique d’insertion (CUI) est entré en vigueur en métropole. Il n’est dès lors plus possible de signer ou renouveler un CI-RMA ou un contrat d’avenir, les modalités de renouvellement éventuel de ces contrats n’étant ouvertes que sous la forme d’un CUI. Les contrats en cours de validité peuvent se poursuivre jusqu’à leur terme. 12 Le champ Caf couvre 98 % des allocataires. Des informations sur les non salariés agricoles allocataires du rSa sont présentées dans l’encadré 1.4. 13 Source : Insee pour les statistiques sur la population de France métropolitaine. Au-delà de 65 ans, les allocataires du rSa sont très peu nombreux, compte-tenu de l’existence du minimum vieillesse. 14 Source : Insee, calculs : Comité d’évaluation pour les statistiques sur l’ensemble des ménages ordinaires de métropole.
 
 <!-- p. 34 -->
-<!-- pied-page: 34 -->
 
 ### Graphique 1.3 : Répartition des allocataires du RMI, de l’API et du rSa par âge
 
@@ -748,7 +718,6 @@ RMI + API décembre 2008 rSa socle juin 2011 rSa activité seul juin 2011
 Source : Cnaf
 
 <!-- p. 35 -->
-<!-- pied-page: 35 -->
 
 Le droit au rSa étant dégressif avec les revenus d’activité, son montant moyen est plus élevé pour les allocataires du rSa socle seul (435 euros mensuels) que pour les allocataires du rSa socle et activité (405 euros) et les allocataires du rSa activité seul (171 euros).
 
@@ -767,7 +736,6 @@ Depuis la mise en place du rSa, le nombre d’allocataires ayant le statut d’e
 [^15]: 15 Cette stabilité ne conforte pas l’idée d’une montée en charge au cours de laquelle les premières personnes à bénéficier du rSa activité seraient celles susceptibles de percevoir des montants relativement élevés, qui seraient ensuite suivies par des allocataires recevant des montants de rSa plus faibles. Sous cette hypothèse, on observerait en effet alors une diminution des montants moyens de rSa au fil de la montée en charge. 16 Cet encadré correspond à une version actualisée à juin 2011 de l’encadré publié dans Cazain et Siguret (2011). 17 Le rSa n’est pas entré en vigueur à Mayotte, devenu département français d’outre-mer en mars 2011. 18 Cette prestation consiste en une aide maximale de 100 € versée à tous les individus dont les revenus d’activité sont inférieurs à 1,4 fois le SMIC. Elle n’est pas limitée dans le temps et peut être cumulée avec la prime pour l’emploi (PPE).
 
 <!-- p. 36 -->
-<!-- pied-page: 36 -->
 
 ### Graphique 1.5 : Nombre d’allocataires du RMI, de l’API ou du rSa, ayant un statut d’entrepreneur / travailleur indépendant (Eti)
 
@@ -828,7 +796,6 @@ La répartition géographique des bénéficiaires du rSa est inégale. Le nombre
 [^19]: 19 De faibles taux sont également observés dans certains départements ruraux tels le Cantal, la Lozère, l’Aveyron, la Corrèze ou la Haute-Loire. Toutefois, étant donné que le champ de ces cartes ne couvre pas les bénéficiaires du Régime agricole, ces faibles taux ne seront pas nécessairement confirmés sur une carte couvrant l’ensemble des régimes.
 
 <!-- p. 37 -->
-<!-- pied-page: 37 -->
 
 ### Carte 1.1 : Part de la population couverte par le rSa socle*
 
@@ -869,7 +836,6 @@ Métropole : 1,7 %
 * ratio du nombre de personnes couvertes (par le rSa socle ou le rSa activité seul) dans l’ensemble de la population, champ Caf
 
 <!-- p. 38 -->
-<!-- pied-page: 38 -->
 
 Encadré 1.3 : Le rSa jeunes
 
@@ -894,7 +860,6 @@ Une fois les règles d’éligibilité précisées, la montée en charge du disp
 [^20]: 20 Dans les DOM, le rSa jeunes a été mis en place en janvier 2011, comme le reste du dispositif. 21 Les données de septembre 2011 ne sont pas disponibles à la date de rédaction du rapport. Ce résultat a donc été estimé à partir du nombre de bénéficiaires au cours de la période de septembre 2010 à juin 2011 que l’on a « extrapolé » pour obtenir un effectif au cours de la première année. 22 Le rSa majoré est exclu de la comparaison. En effet, dès lors qu’une personne de moins de 25 ans a des enfants à charge, elle est éligible au rSa de droit commun (éventuellement majoré). Donc les personnes de moins de 25 ans sans enfant à charge ne peuvent bénéficier du rSa qu’au titre du rSa jeunes et ne peuvent donc prétendre à la majoration isolement. Une analyse plus détaillée est disponible dans Cazain et Siguret (2011) 23 Cela s’explique par la condition d’activité préalable exigée pour l’octroi du droit au rSa jeunes.
 
 <!-- p. 39 -->
-<!-- pied-page: 39 -->
 
 En juin 2011, les familles bénéficiaires du rSa résident toujours majoritairement, d’une part dans les départements viticoles et arboricoles du sud-ouest méditerranéen, du couloir rhodanien et aquitain, et d’autre part dans les départements du massif central orientés vers les productions animales (viande ou lait).
 
@@ -915,7 +880,6 @@ Le taux de rotation trimestriel des allocataires du rSa socle a pour sa part tr�
 [^24]: 24 Cette partie est extraite de l’étude de Isel, Donné et Mathieu (2011). 25 Le taux de rotation du trimestre T des allocataires d’une prestation est la moyenne du taux d’entrées dans cette prestation au trimestre T (=Nombre d’entrées au cours du trimestre T/Nombre d’allocataires de cette prestation à la fin du trimestre T) et de son taux de sorties (=Nombre de sorties au cours du trimestre T/Nombre d’allocataires à la fin du trimestre T-1). Chaque composante du rSa est donc considérée comme une prestation particulière, et les transitions entre composantes participent aux rotations estimées ici.
 
 <!-- p. 40 -->
-<!-- pied-page: 40 -->
 
 En se restreignant aux allocataires du rSa socle non majoré, le taux de rotation trimestriel est à peine plus élevé (16 % en moyenne entre septembre 2009 et juin 2011). Le rSa socle non majoré s’inscrit dans la continuité du RMI, dont le taux de rotation trimestriel était en moyenne de 14 % entre juin 2008 et mars 2009.
 
@@ -956,7 +920,6 @@ L’échantillon national interrégimes d’allocataires de minima sociaux (ENIA
 [^26]: 26 Il s’agit d’un panel constitué par rapprochement de données individuelles de la Cnaf, de la MSA et de Pôle emploi. À pas annuel, il permet de comparer les situations des personnes au 31 décembre de chaque année. En revanche, il n’appréhende pas les entrées-sorties des minima sociaux qui se seraient produites dans l’année, sous-estimant ainsi le poids des trajectoires avec un temps de présence très court dans les dispositifs. 27 Données tous régimes.
 
 <!-- p. 41 -->
-<!-- pied-page: 41 -->
 
 ### Graphique 1.7 : Taux de rotation annuels, taux d’entrées et de sorties des bénéficiaires du RMI (de 2003 à 2008) puis du rSa socle non majoré (de 2009 à
 
@@ -997,7 +960,6 @@ Pour compléter les données d’ensemble sur les entrées et les sorties de la 
 [^28]: 28 L’effectif moyen a été calculé sur la période septembre 2010 – juin 2011 pour tenir compte de la mise en place du rSa jeunes.
 
 <!-- p. 42 -->
-<!-- pied-page: 42 -->
 
 Afin de caractériser de façon simplifiée ces trajectoires, quatre états possibles sont distingués pour chaque individu à une date donnée : bénéficiaire d’un droit payable au rSa socle seul, bénéficiaire d’un droit payable au rSa socle et activité, bénéficiaire d’un droit payable au rSa activité seul et foyer sans aucun droit payable au rSa. On regarde ensuite l’évolution de ces états au cours du temps, ce qui permet de construire plusieurs indicateurs : sur la durée dans un état donné, sur le devenir à différents horizons des individus présents à une date donnée dans le dispositif ou sur la situation passée d’un stock de bénéficiaires à une date donnée. Selon l’indicateur retenu pour caractériser les trajectoires, la période d’observation peut varier entre juin 2009 et décembre 2010. Elle n’excède jamais cette date car la dernière vague disponible de la source mobilisée pour obtenir ces résultats, le Panel d’adultes membres d’un foyer Caf (PANAME), porte sur les droits de l’année 201029.
 
@@ -1008,12 +970,9 @@ Si l’on regarde le nombre de mois de droit au rSa globalement et non plus pour
 [^29]: 29 Il faut noter en conséquence que les travaux réalisés dans cette partie s’intéressent non pas au devenir des foyers allocataires mais à celui d’individus adultes membres d’un foyer allocataire. De la sorte, si un individu quitte un foyer à une date donnée, suite à une séparation par exemple, pour en rejoindre un autre, le panel ne s’intéressera pas à l’évolution du droit de son foyer d’origine mais à l’évolution des droits dont l’individu a bénéficié à chaque date. 30 Pour éviter un biais dû à la périodicité du renouvellement des déclarations trimestrielles, ces calculs portent seulement sur les individus membres d’un foyer dont le mois d’appel de ressources est le dernier mois du trimestre civil. 31 La répartition met également en évidence des pics de fréquence tous les trois mois qui doivent être mis en lien avec le renouvellement trimestriel des ressources.
 
 <!-- p. 43 -->
-<!-- pied-page: 43 -->
-
-### Tableau 1.1 : Répartition des individus adultes bénéficiaires de la prestation en décembre 2009 selon le nombre de mois de droit au rSa au cours de l’année 2010 et la composante de rSa perçue
 
 <!-- tableau id=p043-t117 pages=43 -->
-Tableau 1.1 : Répartition des individus adultes bénéficiaires de la prestation en décembre 2009 selon le nombre de mois de droit au rSa au cours de l’année 2010 et la composante de rSa perçue
+- **Titre** : Tableau 1.1 : Répartition des individus adultes bénéficiaires de la prestation en décembre 2009 selon le nombre de mois de droit au rSa au cours de l’année 2010 et la composante de rSa perçue
 
 | Nombre de mois de droit consécutifs ou non | rSa socle seul (*) | rSa socle et activité (*) | Total rSa socle) | rSa activité seul (*) | Total rSa |
 | --- | --- | --- | --- | --- | --- |
@@ -1034,12 +993,9 @@ L’évolution à l’horizon de six et douze mois de la situation des individus
 [^32]: 32 Ces sorties du dispositif peuvent tout autant découler d’un changement de configuration familiale que d’une augmentation des revenus d’activité suite à une meilleure insertion sur le marché du travail. En effet, les séparations ou mises en couple, la fin ou le début de la prise en charge d’un enfant, peuvent, même à ressources constantes, induire un changement de droit à la prestation
 
 <!-- p. 44 -->
-<!-- pied-page: 44 -->
-
-### Tableau 1.2 : Devenir en juin 2010 et en décembre 2010 du stock des individus adultes bénéficiaires du rSa en décembre 2009, selon la composante
 
 <!-- tableau id=p044-t104 pages=44 -->
-Tableau 1.2 : Devenir en juin 2010 et en décembre 2010 du stock des individus adultes bénéficiaires du rSa en décembre 2009, selon la composante
+- **Titre** : Tableau 1.2 : Devenir en juin 2010 et en décembre 2010 du stock des individus adultes bénéficiaires du rSa en décembre 2009, selon la composante
 
 | Situation du foyer du bénéficiaire en décembre 2009 | rSa socle seul › Juin 2010 | rSa socle seul › Décemb re 2010 | rSa socle et activité › Juin 2010 | rSa socle et activité › Décemb re 2010 | rSa activité seul › Juin 2010 | rSa activité seul › Décemb re 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1049,9 +1005,9 @@ Tableau 1.2 : Devenir en juin 2010 et en décembre 2010 du stock des individus a
 | ›› rSa activité seul | 5 % | 7 % | 17 % | 16 % | 58 % | 44 % |
 | ›› Aucun droit au rSa | 12 % | 19 % | 18 % | 24 % | 31 % | 44 % |
 | Total | 100 % | 100 % | 100 % | 100 % | 100% | 100 % |
-<!-- /tableau -->
 
-Source : Cnaf-DSER (PANAME) Période : de décembre 2009 à décembre 2010 Champ : stock des individus adultes (allocataires et conjoints éventuels) bénéficiaires du rSa en décembre 2009 au régime général Note de lecture : Parmi les individus adultes (allocataires et conjoints éventuels) ayant perçu du rSa socle seulement en décembre 2009, 78 % en bénéficient encore 6 mois plus tard et 68 % en bénéficient 12 mois plus tard. Ils sont 60 % à en avoir bénéficié tout au long de l’année 2010.
+- **Source** : Cnaf-DSER (PANAME) Période : de décembre 2009 à décembre 2010 Champ : stock des individus adultes (allocataires et conjoints éventuels) bénéficiaires du rSa en décembre 2009 au régime général Note de lecture : Parmi les individus adultes (allocataires et conjoints éventuels) ayant perçu du rSa socle seulement en décembre 2009, 78 % en bénéficient encore 6 mois plus tard et 68 % en bénéficient 12 mois plus tard. Ils sont 60 % à en avoir bénéficié tout au long de l’année 2010.
+<!-- /tableau -->
 
 Pour les allocataires du rSa activité seul en décembre 2009, deux trajectoires dominent six mois plus tard : le maintien dans la même composante pour 58 % d’entre eux (la très grande majorité l’ayant été continûment) et l’absence de droit au rSa pour 31 % de cette population. Les sorties du rSa s’accroissent à l’horizon d’un an : en décembre 2010, 44 % n’ont plus aucun droit payable à la prestation et 44 % sont encore au rSa activité (les deux tiers d’entre eux étant restés continûment dans cette composante de l’allocation). Les transitions vers le rSa socle (seul ou socle et activité) sont en revanche très peu fréquentes sur toute la période (entre 5 % et 7 % pour chaque composante).
 
@@ -1062,12 +1018,9 @@ Quelle que soit la composante du rSa, la persistance de l’état observé croî
 [^33]: 33 Par ailleurs, 62 % des individus de 25-29 ans au rSa socle seul en décembre 2009 sont dans le même état douze mois plus tard contre 76 % des 50-54 ans. En outre, 23 % des 25-29 ans au rSa socle seul en décembre 2009 sont totalement sortis du dispositif et 9 % perçoivent le rSa activité seul contre – respectivement – 15 % et 4 % des 50-54 ans.
 
 <!-- p. 45 -->
-<!-- pied-page: 45 -->
-
-### Tableau 1.3 : Devenir en décembre 2010 du stock des individus adultes bénéficiaires du rSa activité seul en décembre 2009, selon leur âge
 
 <!-- tableau id=p045-t104 pages=45 -->
-Tableau 1.3 : Devenir en décembre 2010 du stock des individus adultes bénéficiaires du rSa activité seul en décembre 2009, selon leur âge
+- **Titre** : Tableau 1.3 : Devenir en décembre 2010 du stock des individus adultes bénéficiaires du rSa activité seul en décembre 2009, selon leur âge
 
 | Âge de l’individu adulte bénéficiaire du rSa activité seul en décembre 2009 | + | Situation du foyer du bénéficiaire en décembre 2010 | Situation du foyer du bénéficiaire en décembre 2010 › rSa socle seul | Situation du foyer du bénéficiaire en décembre 2010 | Situation du foyer du bénéficiaire en décembre 2010 › rSa socle et activité | Situation du foyer du bénéficiaire en décembre 2010 | Situation du foyer du bénéficiaire en décembre 2010 › rSa activité seul | Situation du foyer du bénéficiaire en décembre 2010 › Pas de rSa | Situation du foyer du bénéficiaire en décembre 2010 › Pas de rSa | Total | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1080,23 +1033,20 @@ Tableau 1.3 : Devenir en décembre 2010 du stock des individus adultes bénéfic
 | ›› | 50 à 54 ans | 6 % |  | 6 % |  | 52% |  | 36 % |  | 100 % |  |
 | ›› | 55 ans et + | 6 % |  | 7 % |  | 55 % |  | 32 % |  | 100 % |  |
 | Total |  | 8 % |  | 5 % |  | 44 % |  | 43 % |  | 100 % |  |
-<!-- /tableau -->
 
-Source : Cnaf-DSER (PANAME) Période : de décembre 2009 à décembre 2010 Champ : stock des individus adultes (allocataires et conjoints éventuels) bénéficiaires du rSa activité seul en décembre 2009 au régime général Note de lecture : Parmi les individus adultes (allocataires et conjoints éventuels) ayant perçu du rSa activité seulement en décembre 2009 et âgés de 25 à 29 ans, 10 % bénéficient du rSa socle seul 12 mois plus tard, 35 % perçoivent encore du rSa activité seul et 51 % n’ont plus de droit ouvert au rSa.
+- **Source** : Cnaf-DSER (PANAME) Période : de décembre 2009 à décembre 2010 Champ : stock des individus adultes (allocataires et conjoints éventuels) bénéficiaires du rSa activité seul en décembre 2009 au régime général Note de lecture : Parmi les individus adultes (allocataires et conjoints éventuels) ayant perçu du rSa activité seulement en décembre 2009 et âgés de 25 à 29 ans, 10 % bénéficient du rSa socle seul 12 mois plus tard, 35 % perçoivent encore du rSa activité seul et 51 % n’ont plus de droit ouvert au rSa.
+<!-- /tableau -->
 
 Les trajectoires apparaissent également différenciées selon le type de ménage. Les individus en couple (avec ou sans enfant à charge) sortent davantage de la composante socle seul que les personnes seules et que les familles monoparentales (sauf lorsque c’est le père qui a la charge des enfants). Après 12 mois, le taux de sortie du rSa socle seul le plus faible est celui des mères isolées (28 %). Pour la composante rSa activité seul, les hommes isolés sans personne à charge sont les plus nombreux à être au rSa socle seul à la fin de la période (13 %), tandis que 49 % d’entre eux ne sont plus au rSa et que 32 % continuent de percevoir le rSa activité seul. Les individus en couple sans personne à charge au rSa activité seul se distinguent par un taux de sortie du dispositif rSa élevé : ils sont 53 % dans ce cas en décembre 2010. Les allocataires les plus stables dans la composante rSa activité seul sont les femmes seules avec ou sans enfant (47 %) et les individus en couples avec personnes à charge (47 %).
 
 On dispose d’ores et déjà de quelques informations sur le devenir des sortants du rSa (tableau 1.4). Environ 2 % des individus bénéficiaires (allocataires + éventuels conjoints) qui étaient au rSa en décembre 2009 n’y sont plus fin 2010 et relèvent en décembre 2010 d’un autre revenu garanti d’âge actif : l’Allocation de solidarité spécifique (ASS), l’Allocation aux adultes handicapés (AAH) ou l’Allocation équivalent retraite (AER). La part des bénéficiaires du rSa fin décembre 2009 qui sont inscrits à Pôle emploi et ne bénéficient d’aucun minimum social en décembre 2010 dépend de la composante perçue en décembre 2009 : elle s’établit à 5 % parmi les individus qui bénéficiaient du rSa socle seul, à 9 % pour les individus qui percevaient le rSa socle et activité et à 15 % pour ceux qui percevaient le rSa activité seul. Enfin, 17 % des bénéficiaires ne perçoivent aucun minimum social d’âge actif et ne sont pas inscrits à Pôle emploi. Ces personnes peuvent avoir retrouvé un emploi, avoir connu une augmentation des ressources de leur foyer, un changement de situation familiale ou être couvertes par un autre dispositif (retraite notamment). La proportion de personnes dans cette situation est très variable selon la composante perçue fin
 
 <!-- p. 46 -->
-<!-- pied-page: 46 -->
 
 \2009. Elle s’établit à 12 % pour les bénéficiaires du rSa socle et à 28 % pour les personnes qui percevaient le rSa activité seul fin 2009.
 
-### Tableau 1.4 : Devenir à un an des bénéficiaires du rSa au 31 décembre 2009 suivant la composante perçue
-
 <!-- tableau id=p046-t156 pages=46 -->
-Tableau 1.4 : Devenir à un an des bénéficiaires du rSa au 31 décembre 2009 suivant la composante perçue
+- **Titre** : Tableau 1.4 : Devenir à un an des bénéficiaires du rSa au 31 décembre 2009 suivant la composante perçue
 
 | Situation du foyer du bénéficiaire en décembre 2010 | Situation du foyer du bénéficiaire en décembre 2009 › rSa socle seul | Situation du foyer du bénéficiaire en décembre 2009 › rSa socle et activité | Situation du foyer du bénéficiaire en décembre 2009 › Total rSa socle | Situation du foyer du bénéficiaire en décembre 2009 › rSa activité seul | Situation du foyer du bénéficiaire en décembre 2009 › Total rSa |
 | --- | --- | --- | --- | --- | --- |
@@ -1106,16 +1056,15 @@ Tableau 1.4 : Devenir à un an des bénéficiaires du rSa au 31 décembre 2009 s
 | › Inscrit à Pôle emploi et n’ayant aucun autre minimum social d’âge actif | 5 | 9 | 6 | 15 | 8 |
 | › Décédé | 1 | 0 | 1 | 0 | 0 |
 | › Autre | 12 | 16 | 12 | 28 | 17 |
-<!-- /tableau -->
 
-Source : Drees (ENIAMS) Période : Décembre 2009 et décembre 2010 Champ : stock des individus adultes (allocataires et conjoints éventuels) bénéficiaires du rSa en décembre 2009 et sortis du dispositif en décembre 2010, données tous régimes. Note de lecture : 2 % des individus adultes (allocataires et conjoints éventuels) ayant perçu du rSa socle seulement en décembre 2009 sont sortis du dispositif depuis cette date et bénéficient d’un autre minimum social d’âge actif (ASS, AAH ou AER) fin 2010. (*) : Ces proportions sont légèrement différentes de celles présentées dans le tableau 1.2. Ceci s’explique par une différence de champ et l’imprécision due à l’échantillonnage. Les estimations portent ici sur des données tous régimes et les deux sources utilisées reposent sur un échantillon au 1/26ème.
+- **Source** : Drees (ENIAMS) Période : Décembre 2009 et décembre 2010 Champ : stock des individus adultes (allocataires et conjoints éventuels) bénéficiaires du rSa en décembre 2009 et sortis du dispositif en décembre 2010, données tous régimes. Note de lecture : 2 % des individus adultes (allocataires et conjoints éventuels) ayant perçu du rSa socle seulement en décembre 2009 sont sortis du dispositif depuis cette date et bénéficient d’un autre minimum social d’âge actif (ASS, AAH ou AER) fin 2010. (*) : Ces proportions sont légèrement différentes de celles présentées dans le tableau 1.2. Ceci s’explique par une différence de champ et l’imprécision due à l’échantillonnage. Les estimations portent ici sur des données tous régimes et les deux sources utilisées reposent sur un échantillon au 1/26ème.
+<!-- /tableau -->
 
 L’interprétation de ces trajectoires demeure délicate car les transitions entre composantes de même que les sorties du dispositif peuvent refléter des changements de configuration familiale34 ou des changements de situation sur le marché du travail (perte ou reprise d’emploi, allongement ou réduction du temps de travail, progression salariale…). Il n’en reste pas moins que la forte volatilité des situations de perception du rSa socle et activité et les transitions fréquentes du rSa activité seul vers la sortie du dispositif laissent à penser qu’une partie des personnes qui en bénéficient connaissent des évolutions assez fréquentes de leur situation sur le marché du travail qui les conduisent à mobiliser au fil du temps le dispositif dans ses différentes composantes ou à n’y passer que transitoirement. De fait, la caractérisation des emplois occupés par les bénéficiaires du rSa activité montre que ceux-ci occupent plus fréquemment des contrats à durée déterminée ou à temps partiel que les autres salariés (chapitre 4). Pour autant, si les taux de rotation apparaissent relativement élevés, notamment pour la composante activité du rSa, il ne faut pas sous-estimer la part non négligeable de bénéficiaires du rSa qui demeurent durablement dans l'allocation.
 
 [^34]: 34 Par exemple, certaines personnes seules ont pu sortir du rSa du fait d’une mise en couple.
 
 <!-- p. 47 -->
-<!-- pied-page: 47 -->
 
 ### Chapitre 2 : Le non-recours au revenu de solidarité active
 
@@ -1130,7 +1079,6 @@ Le chapitre s’appuie principalement sur l’enquête quantitative sur le rSa r
 [^35]: 35 Le traitement statistique de l’enquête sur la thématique du non-recours a été réalisé par la Cnaf (annexe 1).
 
 <!-- p. 48 -->
-<!-- pied-page: 48 -->
 
 ### 1°) Un taux de non-recours variable selon les composantes de rSa et les caractéristiques des familles
 
@@ -1143,7 +1091,6 @@ L’enquête quantitative de la Dares (encadré 2.1) permet de compléter le dia
 [^36]: 36 Avant la réalisation de l’enquête, une enquête test préliminaire avait été menée auprès de foyers bénéficiaires des Caf (au rSa ou non) pour connaître la qualité de cette information qui est apparue bonne. 37 En raison de l’incertitude concernant les revenus d’activité et les autres ressources des foyers des bénéficiaires non éligibles au rSa, il est délicat d’évaluer la part des bénéficiaires non éligibles composante par composante. 38 De façon à tenir compte des baisses brutales de ressources d'un ou plusieurs membres des foyers allocataires, sans attendre la connaissance de leurs revenus en année N+2, deux mesures correctives peuvent être prises en compte pour le calcul des droits. La première - dite abattement - consiste à minorer les revenus d'activité perçus par l'intéressé de 30%. Elle s'applique notamment aux chômeurs n'exerçant aucune activité et indemnisés depuis au moins deux mois. La seconde - dite neutralisation -
 
 <!-- p. 49 -->
-<!-- pied-page: 49 -->
 
 - les foyers qui n’apparaissent pas éligibles au rSa au vu des déclarations à l’enquête et qui n’en bénéficient pas (NE.NB) ;
 
@@ -1176,7 +1123,6 @@ L’utilisation des fichiers de la taxe d’habitation de 2008, nécessaire pour
 consiste à exclure totalement les ressources professionnelles de l'intéressé pour déterminer le droit aux prestations. Peuvent notamment en bénéficier les personnes en situation de chômage total non indemnisé, et celles qui appartiennent à un foyer bénéficiaire du rSa socle. 39  Un logement ordinaire est un local indépendant à usage d’habitation. Ne font pas partie des logements ordinaires les habitations mobiles (roulottes, bateaux, etc.) et les communautés (établissements hospitaliers, scolaires et hôteliers et communautés religieuses).
 
 <!-- p. 50 -->
-<!-- pied-page: 50 -->
 
 pu changer de situation par rapport au rSa (ne plus être éligibles ou ne plus être non-recourants) : ce point est particulièrement crucial pour les non-recourants. Plus de huit non-recourants de la phase face-à-face étaient non-recourants trois mois plus tôt et moins d’un sur dix était bénéficiaire (chapitre 2). Les non-recourants en deuxième vague de l’enquête sont donc représentatifs essentiellement des non-recourants avec une ancienneté au non-recours de plus de trois mois. Enfin, le module sur l’accompagnement qui devait être posé à l’ensemble des bénéficiaires soumis aux « droits et devoirs » n’a été posé qu’à une partie de ceux-ci, le filtre permettant de définir, au moment où l’enquête était passée, le champ des droits et devoirs ayant été construit sur la base des réponses non redressées des enquêtés40.
 
@@ -1184,10 +1130,8 @@ Les répondants à l’enquête déclarent percevoir ou non le rSa. Cette décla
 
 En outre, dans l’enquête quantitative, certains individus sont éligibles et ont déposé une demande, mais ne perçoivent pas encore le rSa. Représentant 3 % des éligibles41, ils ont été comptabilisés comme recourants au rSa, même si l’on peut considérer qu’il s’agit de non-recours « frictionnel », lié au temps de traitement des dossiers.
 
-### Tableau 2.1 : Eligibilité et bénéfice du rSa
-
 <!-- tableau id=p050-t484 pages=50 -->
-Tableau 2.1 : Eligibilité et bénéfice du rSa
+- **Titre** : Tableau 2.1 : Eligibilité et bénéfice du rSa
 
 |  | Population éligible (E) | Population non éligible (NE) |
 | --- | --- | --- |
@@ -1202,7 +1146,6 @@ Taux de non-recours = E.NB / (E.NB + E.B)
 [^40]: 40 A posteriori, certaines réponses des enquêtés non cohérentes ont été corrigées : ces corrections ont amené à les considérer comme relevant du champ des « droits et devoirs » alors qu’ils n’avaient pas répondu au module sur l’accompagnement. 41 La part des foyers ayant déposé une demande au sein des foyers éligibles varie de 2% pour le rSa socle seul à 3% pour le rSa socle et activité et 4% pour le rSa activité seul.
 
 <!-- p. 51 -->
-<!-- pied-page: 51 -->
 
 La population considérée dans cette formule est donc exclusivement constituée d’ayant droit, bénéficiaires (y compris non bénéficiaires ayant déposé une demande) ou non bénéficiaires.
 
@@ -1221,12 +1164,9 @@ Par ailleurs, le taux de non-recours au rSa activité seul issu de l’enquête 
 [^42]: 42 La méthodologie adoptée par l’auteur se rapproche de celle de l’enquête quantitative utilisée ici. Il exploite les calendriers de revenu du panel afin d’évaluer un montant de droit au RMI et à l’API sur la base de revenus trimestriels. Il confronte ensuite ces montants de droits calculés aux montants déclarés dans la base du Panel Européen. 43 Les effectifs observés de bénéficiaires du rSa activité (avec ou sans socle) selon la situation familiale et le montant du rSa sont utilisés pour imputer du non-recours au rSa activité dans le modèle de microsimulation et évaluer ensuite l’impact du non-recours sur la pauvreté et les niveaux de vie du rSa activité (annexe 3). 44 Dans les modèles de microsimulation, le non-recours au rSa socle est moins bien reproduit notamment parce que les données sur lesquelles il s’appuie (enquête ERFS) ne couvrent pas l’intégralité du champ des allocataires minima sociaux.
 
 <!-- p. 52 -->
-<!-- pied-page: 52 -->
-
-### Tableau 2.2 : Taux de non-recours (en %) dans l’enquête, nombre de bénéficiaires observé et nombre de non-recourants estimé (en milliers)
 
 <!-- tableau id=p052-t104 pages=52 -->
-Tableau 2.2 : Taux de non-recours (en %) dans l’enquête, nombre de bénéficiaires observé et nombre de non-recourants estimé (en milliers)
+- **Titre** : Tableau 2.2 : Taux de non-recours (en %) dans l’enquête, nombre de bénéficiaires observé et nombre de non-recourants estimé (en milliers)
 
 |  | rSa socle seul | rSa socle et activité | rSa activité seul | Ensemble |
 | --- | --- | --- | --- | --- |
@@ -1234,9 +1174,9 @@ Tableau 2.2 : Taux de non-recours (en %) dans l’enquête, nombre de bénéfici
 | Nombre de bénéficiaires (Cnaf+CCMSA) | 1 168 | 206 | 460 | 1 834 |
 | Nombre de non-recourants estimé | 657 | 102 | 977 | 1 736 |
 | Nombre d’éligibles estimé | 1 825 | 307 | 1 437 | 3 569 |
-<!-- /tableau -->
 
-Champ : Eligibles au rSa Sources : Enquête quantitative de la Dares, phase téléphonique, fin 2010 ; données administratives de décembre 2010 (Cnaf et CCMSA). Note : Les effectifs estimés d’éligibles et de non-recourants sont obtenus par application des taux de non-recours issus de l’enquête aux effectifs de bénéficiaires observés (Cnaf et CCMSA). (*) Le taux moyen de non-recours au rSa est de 50% dans l’enquête et de 49% en le recalculant avec les effectifs d’éligibles estimés. Cela est dû au fait que l’échantillon de enquête n’est pas exactement calé sur la répartition par composante du rSa observée dans les fichiers de la Cnaf et de la CCMSA.
+- **Champ** : Eligibles au rSa Sources : Enquête quantitative de la Dares, phase téléphonique, fin 2010 ; données administratives de décembre 2010 (Cnaf et CCMSA). Note : Les effectifs estimés d’éligibles et de non-recourants sont obtenus par application des taux de non-recours issus de l’enquête aux effectifs de bénéficiaires observés (Cnaf et CCMSA). (*) Le taux moyen de non-recours au rSa est de 50% dans l’enquête et de 49% en le recalculant avec les effectifs d’éligibles estimés. Cela est dû au fait que l’échantillon de enquête n’est pas exactement calé sur la répartition par composante du rSa observée dans les fichiers de la Cnaf et de la CCMSA.
+<!-- /tableau -->
 
 ### 1.1.2°) Plus de 400 millions d’euros de rSa non versé en décembre 2010 en raison du non-recours
 
@@ -1247,41 +1187,35 @@ La perte pour les ménages induite par le non-recours est cependant surestimée,
 [^45]: 45 Cette part dépend des nombres de non-recourants et de bénéficiaires estimés à partir de l’enquête quantitative, mais également des montants de rSa auxquels ils sont éligibles (et donc de leurs revenus). 46 Les dépenses effectives de rSa peuvent différer des dépenses « théoriques » du fait de la présence de rappels et d’indus. 47 Ce montant est calculé sur la seule base des prestations non versées. Il ne prend pas en compte les répercussions du non-recours sur les montants de prime pour l’emploi ou d’éventuels droits connexes, ni sur les dépenses d’accompagnement des bénéficiaires ou d’administration de la prestation. 48 Rappelons en effet que la PPE est réduite du montant de rSa activité perçu.
 
 <!-- p. 53 -->
-<!-- pied-page: 53 -->
-
-### Tableau 2.3 : Part du non-recours dans la masse mensuelle de rSa évaluée dans l’enquête (en %), dépenses « théoriques » de rSa observées et estimation de l’économie induite par le non-recours en décembre 2010 (en millions d’euros)
 
 <!-- tableau id=p053-t118 pages=53 -->
-Tableau 2.3 : Part du non-recours dans la masse mensuelle de rSa évaluée dans l’enquête (en %), dépenses « théoriques » de rSa observées et estimation de l’économie induite par le non-recours en décembre 2010 (en millions d’euros)
+- **Titre** : Tableau 2.3 : Part du non-recours dans la masse mensuelle de rSa évaluée dans l’enquête (en %), dépenses « théoriques » de rSa observées et estimation de l’économie induite par le non-recours en décembre 2010 (en millions d’euros)
 
 |  | rSa socle seul | rSa socle et activité | rSa activité seul | Ensemble |
 | --- | --- | --- | --- | --- |
 | Part du rSa non versé en raison du non-recours (enquête) | 34% | 32% | 64% | (*) |
 | Dépense « théorique » de rSa en décembre 2010 (données Cnaf et CCMSA) (1) | 501 | 82 | 76 | 659 |
 | Estimation de la masse de rSa non versée en décembre 2010 en raison du non-recours (2) | 258 | 39 | 136 | 432 |
-<!-- /tableau -->
 
-Champ : Eligibles au rSa Source : Enquête quantitative de la Dares, phase téléphonique, fin 2010 ; données administratives de décembre 2010 (Cnaf et CCMSA). (1) Pour chaque composante, la dépense « théorique » de rSa en décembre 2010 est évaluée à partir des effectifs de bénéficiaires et des montants moyens de droits rSa (hors rappels et indus) observés dans les fichiers de la Cnaf et de la CCMSA (tableau 2.4). Elle peut différer des dépenses effectives au cours du mois du fait des rappels et indus. (2) La masse de rSa non versée est estimée par application des parts de non-recours issues de l’enquête aux dépenses théoriques. (*) La part moyenne des dépenses de rSa économisées en raison du non-recours s’élève à 41 % dans l’enquête et à 40 % en la recalculant à partir des ratios d’économie issus de l’enquête et des dépenses issues des données Cnaf composante par composante. Cela est dû au fait que l’enquête n’est pas représentative de la répartition par composante des dépenses de rSa observée dans les fichiers administratifs.
+- **Champ** : Eligibles au rSa Source : Enquête quantitative de la Dares, phase téléphonique, fin 2010 ; données administratives de décembre 2010 (Cnaf et CCMSA). (1) Pour chaque composante, la dépense « théorique » de rSa en décembre 2010 est évaluée à partir des effectifs de bénéficiaires et des montants moyens de droits rSa (hors rappels et indus) observés dans les fichiers de la Cnaf et de la CCMSA (tableau 2.4). Elle peut différer des dépenses effectives au cours du mois du fait des rappels et indus. (2) La masse de rSa non versée est estimée par application des parts de non-recours issues de l’enquête aux dépenses théoriques. (*) La part moyenne des dépenses de rSa économisées en raison du non-recours s’élève à 41 % dans l’enquête et à 40 % en la recalculant à partir des ratios d’économie issus de l’enquête et des dépenses issues des données Cnaf composante par composante. Cela est dû au fait que l’enquête n’est pas représentative de la répartition par composante des dépenses de rSa observée dans les fichiers administratifs.
+<!-- /tableau -->
 
 La part financière du non-recours est légèrement inférieure au taux de non-recours quelle que soit la composante considérée, ce qui indique que le non-recours est plutôt concentré sur les petits montants de rSa. De fait, dans l’enquête, la perte mensuelle en euros pour les non-recourants est toujours inférieure au montant moyen versé aux bénéficiaires, et ce quelle que soit la composante de rSa considérée49 (tableau 2.4). Toutes composantes confondues, la perte moyenne s’élève à 249 euros par famille non-recourante alors que le montant moyen versé aux bénéficiaires s’élève à 361 euros50. Cet écart important résulte en large partie d’un effet de structure, le non-recours étant beaucoup plus fréquent pour le rSa activité qui procure un niveau d’allocation inférieur.
 
 [^49]: 49 La perte moyenne est, selon les composantes, inférieure de 8% à 16% au montant moyen versé. 50 Notons que les montants moyens des droits théoriques au rSa issus de l’enquête sont cohérents avec ceux des fichiers de la Cnaf pour chacune des composantes du rSa.
 
 <!-- p. 54 -->
-<!-- pied-page: 54 -->
-
-### Tableau 2.4 : Montants mensuels moyens du rSa versés aux bénéficiaires et des pertes induites par le non-recours
 
 <!-- tableau id=p054-t104 pages=54 -->
-Tableau 2.4 : Montants mensuels moyens du rSa versés aux bénéficiaires et des pertes induites par le non-recours
+- **Titre** : Tableau 2.4 : Montants mensuels moyens du rSa versés aux bénéficiaires et des pertes induites par le non-recours
 
 |  | rSa socle seul | rSa socle et activité | rSa activité seul | Ensemble |
 | --- | --- | --- | --- | --- |
 | Montant mensuel moyen de droit rSa en décembre 2010 (Données Cnaf et CCMSA) | 429 | 399 | 166 | 361 |
 | Estimation de la perte financière moyenne mensuelle pour les non-recourants (1) | 393 | 381 | 139 | 249 |
-<!-- /tableau -->
 
-Champ : Eligibles au rSa. Source : Enquête quantitative de la Dares, phase téléphonique, fin 2010 ; données administratives de décembre 2010 (Cnaf). (1) Le montant moyen de pertes est estimé en faisant le ratio de l’estimation de la masse de rSa non versée en décembre 2010 en raison du non-recours (tableau 2.3) et du nombre de non-recourants estimé (tableau 2.2).
+- **Champ** : Eligibles au rSa. Source : Enquête quantitative de la Dares, phase téléphonique, fin 2010 ; données administratives de décembre 2010 (Cnaf). (1) Le montant moyen de pertes est estimé en faisant le ratio de l’estimation de la masse de rSa non versée en décembre 2010 en raison du non-recours (tableau 2.3) et du nombre de non-recourants estimé (tableau 2.2).
+<!-- /tableau -->
 
 En tenant compte de la PPE, le modèle de microsimulation Saphir avec modélisation du non-recours au rSa activité évalue la perte mensuelle moyenne induite par le non-recours au rSa activité avec ou sans socle à 105 euros (annexe 3) alors qu’elle peut être estimée, à partir des tableaux 2.2 et 2.3, à 162 euros en moyenne pour ce les non-recourants au rSa activité avec ou sans socle sans prise en compte de la PPE.
 
@@ -1294,14 +1228,11 @@ Parmi les personnes seules (avec ou sans enfant), les femmes recourent davantage
 De fait, avoir des enfants fait diminuer le taux de non-recours pour chaque composante du rSa. Ainsi, le taux de non-recours au rSa passe de 52 % pour les ménages sans enfant à 47 % pour ceux ayant un enfant. Ce constat, observé également par Terracol (2002) à propos du RMI, tient vraisemblablement pour une part à la place que joue la responsabilité vis-à-vis d’un tiers dans le recours aux prestations. Il s’explique sans doute également par des raisons plus pragmatiques : les familles avec enfant(s), notamment celles éligibles à la composante socle du rSa, sont pour la majorité connues des caisses d’allocations familiales et donc vraisemblablement mieux informées sur leurs droits. Néanmoins, si l’augmentation du nombre d’enfants fait baisser le taux de non-recours au rSa socle seul (29 % pour les ménages avec un enfant et 22 % pour ceux avec deux enfants ou plus), il n’en est pas de même pour la composante activité seule (63 % pour les ménages avec un enfant et 71 % pour ceux avec deux enfants ou plus.
 
 <!-- p. 55 -->
-<!-- pied-page: 55 -->
 
 Le non-recours au rSa a tendance à augmenter avec l’âge. Il concerne 28 % des moins de 30 ans éligibles au rSa socle seul et 45 % des 50 ans et plus. Un écart important (63 % contre 74 %) s’observe également entre ces deux catégories d’âge pour les éligibles au rSa activité seul.
 
-### Tableau 2.5 : Les taux de non-recours selon les caractéristiques socio- démographiques des familles éligibles (enquête quantitative)
-
 <!-- tableau id=p055-t243 pages=55 -->
-Tableau 2.5 : Les taux de non-recours selon les caractéristiques socio- démographiques des familles éligibles (enquête quantitative)
+- **Titre** : Tableau 2.5 : Les taux de non-recours selon les caractéristiques socio- démographiques des familles éligibles (enquête quantitative)
 
 |  |  | rSa socle seul | rSa socle et activité | rSa activité seul | Ensemble |
 | --- | --- | --- | --- | --- | --- |
@@ -1320,16 +1251,15 @@ Tableau 2.5 : Les taux de non-recours selon les caractéristiques socio- démogr
 | Diplôme (le plus |  |  |  |  |  |
 | › élevé dans un couple) | Diplôme inférieur au Bac | 35% | 36% | 69% | 52% |
 | › | Bac et plus | 42% | 35% | 68% | 54% |
-<!-- /tableau -->
 
-Champ : Eligibles au rSa Source : Enquête quantitative de la Dares, phase téléphonique,  fin 2010. Note : les catégories ont été choisies de sorte à assurer un effectif suffisant dans chaque modalité. En particulier, une variable de composition familiale détaillée croisant le statut conjugal et le nombre d’enfant n’a pas pu être exploitée.
+- **Champ** : Eligibles au rSa Source : Enquête quantitative de la Dares, phase téléphonique, fin 2010. Note : les catégories ont été choisies de sorte à assurer un effectif suffisant dans chaque modalité. En particulier, une variable de composition familiale détaillée croisant le statut conjugal et le nombre d’enfant n’a pas pu être exploitée.
+<!-- /tableau -->
 
 Quelle que soit la composante considérée, le taux de non-recours est plus faible pour les éligibles sans diplôme que pour ceux qui en ont un. Ce résultat, observé également dans d’autres études, pourrait refléter le fait que les plus diplômés estiment que la faiblesse de leur revenu a un caractère plus transitoire que celle des moins diplômés ou témoigner d’une crainte plus forte de stigmatisation pour cette population (Warin, 2011)51.
 
 [^51]: 51 A statut conjugal, âge et nombre d’enfants donnés, seul le fait d’avoir un diplôme de niveau bac ou plus a un impact statistiquement significatif sur la probabilité de ne pas recourir au rSa toutes composantes confondues. L’effet du diplôme n’a en revanche pas d’effet significatif sur la probabilité de recours au rSa socle seul (annexe 1).
 
 <!-- p. 56 -->
-<!-- pied-page: 56 -->
 
 Les constats issus de l’analyse des disparités de taux de non-recours par caractéristiques socio-démographiques à partir de l’enquête quantitative sont proches de ceux d’Antoine Terracol (2002) pour le RMI et de ceux déduits de la confrontation des éligibles simulés par les modèles de microsimulation aux données observées dans les fichiers Caf (annexe 1). Terracol (2002) observait également un taux de non-recours au RMI moindre pour les personnes seules et les familles avec enfant(s). Les taux de non-recours obtenus à partir des modèles de microsimulation montrent, pour leur part, que les couples et les ménages sans enfants recourraient moins souvent au rSa activité que les femmes seules (avec ou sans enfant) et les ménages avec enfants. En outre, le taux de non-recours au rSa activité augmenterait légèrement avec l’âge.
 
@@ -1350,14 +1280,11 @@ Si le fait d’être en emploi au moment de déposer la demande de rSa socle seu
 [^52]: 52 Dans l’enquête, 48% des non-recourants fin 2010 interrogés un trimestre plus tard ne sont plus éligibles à cette date, contre 26% des éligibles bénéficiaires fin 2010. Ces taux sont cependant surestimés car il s’agit ici d’une transition des catégories « éligibles bénéficiaires » ou « éligibles non-recourants » vers celle des « non éligibles », qu’ils soient bénéficiaires ou non. D’après l’enquête, parmi les bénéficiaires éligibles fin 2010, seuls 6% sont non éligibles non bénéficiaires début 2011. Plus largement, parmi les bénéficiaires fin 2010, 9% sont non bénéficiaires un trimestre plus tard.
 
 <!-- p. 57 -->
-<!-- pied-page: 57 -->
 
 Le taux de non-recours au rSa activité seul est, pour sa part, supérieur lorsque les bénéficiaires sont en contrat à durée indéterminée et/ou à temps plein au moment de déposer la demande. De même, les éligibles au rSa activité seul demandent moins fréquemment la prestation lorsque leurs trajectoires professionnelles se caractérisent par une stabilité dans l’emploi entre janvier 2009 et début 2011 plutôt que par l’alternance de périodes d’emploi et de chômage (annexe 1).
 
-### Tableau 2.6 : Taux de non-recours au rSa fin 2010 selon les situations d’emploi et l’éligibilité en mai 2009
-
 <!-- tableau id=p057-t270 pages=57 -->
-Tableau 2.6 : Taux de non-recours au rSa fin 2010 selon les situations d’emploi et l’éligibilité en mai 2009
+- **Titre** : Tableau 2.6 : Taux de non-recours au rSa fin 2010 selon les situations d’emploi et l’éligibilité en mai 2009
 
 |  |  | Socle seul | Socle et activité | Activité seule | Ensemble |
 | --- | --- | --- | --- | --- | --- |
@@ -1371,9 +1298,9 @@ Tableau 2.6 : Taux de non-recours au rSa fin 2010 selon les situations d’emplo
 | › mois précédents |  |  |  |  |  |
 | › | Couple sans emploi | 30% | 25% | 63% | 33% |
 | › Ensemble |  | 36% | 33% | 68% | 50% |
-<!-- /tableau -->
 
-Champ : Eligibles au rSa Source : Enquête quantitative de la Dares,  phase téléphonique (fin 2010)et face-à-face (début 2011).
+- **Champ** : Eligibles au rSa Source : Enquête quantitative de la Dares, phase téléphonique (fin 2010)et face-à-face (début 2011).
+<!-- /tableau -->
 
 ### 1.3.3°) Un non-recours plus fréquent lorsque les conditions de vie sont relativement moins dégradées
 
@@ -1382,16 +1309,13 @@ Le non-recours au rSa s’avère plus important chez les ménages éligibles les
 [^53]: 53 Le seuil de bas revenus (mesuré par unité de consommation) est calculé par l’Insee sur la base de la dernière enquête ERFS disponible (soit en N-2, auquel on applique l’évolution de l’indice des prix pour obtenir un seuil basé en N-1). Comme le seuil de pauvreté, il correspond à 60% du revenu médian, la différence portant sur la définition de revenu utilisée (avant impôt et hors revenus financiers pour le taux de bas revenu) et de l'échelle d’équivalence (OCDE modifié avec application d'un coefficient de 0,2 pour les familles monoparentales). Pour l’année 2010, le seuil de bas revenu est de 956 euros mensuels (pour plus d'information, chapitre 3).
 
 <!-- p. 58 -->
-<!-- pied-page: 58 -->
 
 Le modèle de microsimulation Saphir avec modélisation du non recours montre également que le taux de non recours au rSa activité (avec ou sans socle) est plus faible dans le 1er décile, passant de 62 % dans ce décile à environ 75 % dans les déciles supérieurs (annexe 3).
 
 La phase en face à face de l’enquête quantitative fournit des informations sur les conditions de vie et la pauvreté ressentie des ménages. De manière cohérente avec les constats précédents, les non-recourants déclarent davantage que les bénéficiaires qu’ils s’en sortent financièrement, et moins souvent qu’ils s’imposent des restrictions (tableau 2.7). En outre, ils ont plus souvent puisé dans leurs économies pour s’en sortir, ce qui sous entend qu’ils en avaient encore. Enfin, les non-recourants ont moins fréquemment le sentiment d’être pauvre (42 % contre 63 % des bénéficiaires).
 
-### Tableau 2.7 : Pauvreté ressentie et conditions de vie des bénéficiaires et des non- recourants
-
 <!-- tableau id=p058-t278 pages=58 -->
-Tableau 2.7 : Pauvreté ressentie et conditions de vie des bénéficiaires et des non- recourants
+- **Titre** : Tableau 2.7 : Pauvreté ressentie et conditions de vie des bénéficiaires et des non- recourants
 
 |  | Bénéficiaires | Non-recourants | Ensemble |
 | --- | --- | --- | --- |
@@ -1401,9 +1325,9 @@ Tableau 2.7 : Pauvreté ressentie et conditions de vie des bénéficiaires et de
 | › Restriction sur certaines dépenses | 87 % | 77 % | 84 % |
 | › Logement social | 41 % | 21 % | 34 % |
 | › Autre logement ordinaire | 57 % | 77 % | 64 % |
-<!-- /tableau -->
 
-Champ : Eligibles au rSa Source : Enquête quantitative de la Dares, phase face à face, début  2011.
+- **Champ** : Eligibles au rSa Source : Enquête quantitative de la Dares, phase face à face, début 2011.
+<!-- /tableau -->
 
 ### 1.3.4°) Un non-recours plus fréquent pour les faibles montants de rSa
 
@@ -1416,7 +1340,6 @@ Si le non-recours est plus fréquent parmi les ménages connaissant les situatio
 [^54]: 54 Ces résultats restent vrais « toutes choses égales par ailleurs » : à âge, situation conjugale, nombre d’enfants et niveau de diplôme donnés, le fait de ne pas avoir été éligible à la prestation en juin 2009, de vivre au-dessus du seuil de bas revenu, d’être dans une situation d’emploi durable et d’avoir droit à de faibles montants de rSa tend à augmenter le risque de non-recours (cf. annexe 1, Non-recours Cnaf).
 
 <!-- p. 59 -->
-<!-- pied-page: 59 -->
 
 ### 2°) Les raisons invoquées par les non-recourants au rSa : souvent liées à une connaissance insuffisante du dispositif
 
@@ -1433,12 +1356,9 @@ L’enquête quantitative de la Dares interroge les non-recourants sur leur perc
 [^55]: 55 Le degré de connaissance du rSa déclaré peut toutefois recouvrir des réalités différentes d’un enquêté à l’autre. Même ceux qui déclarent très bien connaître la prestation peuvent ne pas connaître précisément les conditions d’éligibilité. 56 Il est toutefois difficile de savoir si les plus diplômés ont effectivement une meilleure connaissance de la prestation ou s’ils ont simplement une propension plus grande à déclarer bien la connaître.
 
 <!-- p. 60 -->
-<!-- pied-page: 60 -->
-
-### Tableau 2.8 : Non-recours au rSa et connaissance de la prestation
 
 <!-- tableau id=p060-t090 pages=60 -->
-Tableau 2.8 : Non-recours au rSa et connaissance de la prestation
+- **Titre** : Tableau 2.8 : Non-recours au rSa et connaissance de la prestation
 
 |  |  |
 | --- | --- |
@@ -1446,18 +1366,16 @@ Tableau 2.8 : Non-recours au rSa et connaissance de la prestation
 | › N’a pas bénéficié du rSa et ne connaît pas la prestation | 11% |
 | › Estime connaître un peu le rSa, sans en avoir déjà bénéficié | 44% |
 | › Estime connaître bien ou très bien le rSa, sans en avoir déjà bénéficié | 10% |
-<!-- /tableau -->
 
-Champ : Non-recourant au rSa. Source : Enquête quantitative de la Dares, phase téléphonique, fin 2010.
+- **Champ** : Non-recourant au rSa. Source : Enquête quantitative de la Dares, phase téléphonique, fin 2010.
+<!-- /tableau -->
 
 ### 2.2°) Près de 90 % des non-recourants déclarant connaître le rSa sans l’avoir jamais perçu évaluent mal leur éligibilité
 
 Les 54 % de non-recourants qui déclarent connaître le rSa alors qu’ils ne l’ont jamais perçu ont été interrogés sur leur appréhension de leur éligibilité57. Alors que tous étaient a priori éligibles, seuls 13 % (7/54) se disent « sûrs de pouvoir en bénéficier » (tableau 2.9). La moitié (28/54) « ne pensent pas pouvoir bénéficier du rSa, mais n’ont pas creusé la question » et un tiers (19/54) se disent « sûrs de ne pas pouvoir en bénéficier ».
 
-### Tableau 2.9 : Non-recourants au rSa, niveau de connaissance de la prestation et perception de l’éligibilité
-
 <!-- tableau id=p060-t367 pages=60 -->
-Tableau 2.9 : Non-recourants au rSa, niveau de connaissance de la prestation et perception de l’éligibilité
+- **Titre** : Tableau 2.9 : Non-recourants au rSa, niveau de connaissance de la prestation et perception de l’éligibilité
 
 |  | Ensemble des non-recourants au rSa connaissant le rSa et n’en ayant jamais bénéficié | Parmi les non-recourants qui connaissent… › un peu le rSa | Parmi les non-recourants qui connaissent… › Bien ou très bien le rSa |
 | --- | --- | --- | --- |
@@ -1465,25 +1383,22 @@ Tableau 2.9 : Non-recourants au rSa, niveau de connaissance de la prestation et 
 | › Non-recourants sûrs de pouvoir bénéficier du rSa | 7% | 5% | 2% |
 | ›› Non-recourants ne pensant pas pouvoir en bénéficier, mais qui n’ont pas creusé la question | 28% | 24% | 3% |
 | › Ensemble des non-recourants au rSa connaissant le rSa et n’en ayant jamais bénéficié | 54% | 44% | 10% |
-<!-- /tableau -->
 
-Champ : Non-recourant au rSa. Source : Enquête quantitative de la Dares, phase téléphonique, Dares, fin 2010. Lecture : Il y a 54 % de non-recourants connaissant le rSa et n’en ayant jamais bénéficié, dont 19% qui sont sûrs de ne pas pouvoir en bénéficier.
+- **Champ** : Non-recourant au rSa. Source : Enquête quantitative de la Dares, phase téléphonique, Dares, fin 2010. Lecture : Il y a 54 % de non-recourants connaissant le rSa et n’en ayant jamais bénéficié, dont 19% qui sont sûrs de ne pas pouvoir en bénéficier.
+<!-- /tableau -->
 
 Seuls 15 % des non-recourants déclarant connaître la prestation sans en avoir bénéficié ont réalisé le test d’éligibilité que la Cnaf propose sur son site internet et dans tous les lieux d’accueil des caisses d’allocations familiales58 (annexe 11, Enquête rSa dans les Caf). Ce test peut aider à identifier son éligibilité : de fait, un quart des personnes ayant réalisé le test d’éligibilité pensent être sûr de pouvoir percevoir le rSa, alors qu’elles ne sont qu’un dixième à le penser si elles n’ont pas fait le test. Pour autant plus de quatre non-recourants sur dix ayant réalisé le test se déclarent « sûrs de ne pas pouvoir bénéficier du rSa ». Il est possible que le test ait été réalisé à un moment où le foyer n’était pas éligible et qu’il le soit devenu depuis. Au total, ces résultats laissent à penser que si le test permet aux foyers de prendre connaissance de leur éligibilité au moment où ils le réalisent, il présente le risque, lorsqu’il est négatif, d’éloigner du dispositif certaines personnes qui deviennent éligibles ultérieurement mais ne pensent pas à le repasser.
 
 [^57]: 57 Les non-recourants ayant déjà perçu le rSa n’ont pas été interrogés sur cette dimension. 58 Ce test est également proposé au téléphone dans 60 Caf [Domingo, Donné (2011)].
 
 <!-- p. 61 -->
-<!-- pied-page: 61 -->
 
 ### 2.3°) Les raisons de non dépôt d’une demande de rSa : souvent liées au manque de connaissance du rSa
 
 Seuls ont été interrogés sur les raisons pour lesquelles ils n’ont pas déposé de demande de rSa les non-recourants qui n’avaient jamais bénéficié du rSa, qui connaissaient son existence et qui n’excluaient pas de pouvoir en bénéficier, soit 35 % de l’ensemble des non-recourants59. Parmi eux, 68 % mentionnent des raisons renvoyant à un manque de connaissance du dispositif (tableau 2.10). En particulier, 30 % pensent notamment que le rSa est destiné aux personnes sans emploi et la même proportion déclare qu’il ne sait pas comment faire les démarches. Il est possible que certains non-recourants croient leur situation temporaire ou le montant de rSa attendu faible et en conséquence soient peu incités à se renseigner précisément sur la mesure.
 
-### Tableau 2.10 : Raisons de non dépôt de demande de rSa (en %)
-
 <!-- tableau id=p061-t398 pages=61 -->
-Tableau 2.10 : Raisons de non dépôt de demande de rSa (en %)
+- **Titre** : Tableau 2.10 : Raisons de non dépôt de demande de rSa (en %)
 
 | Non-recourants n’ayant jamais Raisons de non dépôt d’un dossier (Plusieurs réponses bénéficié du rSa, et possibles) n’excluant pas d’y être éligible | Non-recourants n’ayant jamais Raisons de non dépôt d’un dossier (Plusieurs réponses bénéficié du rSa, et possibles) n’excluant pas d’y être éligible |
 | --- | --- |
@@ -1499,14 +1414,13 @@ Tableau 2.10 : Raisons de non dépôt de demande de rSa (en %)
 | Va changer de situation | 10 |
 | Peur de perdre des droits connexes | 3 |
 | Ce n’est pas intéressant financièrement | 3 |
-<!-- /tableau -->
 
-Champ : Non-recourants au rSa sûrs de pouvoir bénéficier du rSa ou pensant ne pas pouvoir en bénéficier sans pour autant avoir creusé la question de leur éligibilité. Lecture : 72 % des non-recourants interrogés évoquent au moins une raison de non-recours reflétant leur manque de connaissance du dispositif. En particulier, 33 % pensent que « le rSa, c’est pour les sans emploi ». Source : Enquête quantitative de la Dares, phase face à face,  début 2011.
+- **Champ** : Non-recourants au rSa sûrs de pouvoir bénéficier du rSa ou pensant ne pas pouvoir en bénéficier sans pour autant avoir creusé la question de leur éligibilité. Lecture : 72 % des non-recourants interrogés évoquent au moins une raison de non-recours reflétant leur manque de connaissance du dispositif. En particulier, 33 % pensent que « le rSa, c’est pour les sans emploi ». Source : Enquête quantitative de la Dares, phase face à face, début 2011.
+<!-- /tableau -->
 
 [^59]: 59 Il s’agit des 7% disant être sûrs de pouvoir bénéficier du rSa et des 28% pensant ne pas pouvoir en bénéficier sans pour autant avoir approfondi la question (tableau 2.9).
 
 <!-- p. 62 -->
-<!-- pied-page: 62 -->
 
 Un peu plus de quatre non-recourants sur dix qui n’excluent pas d’être éligible au rSa déclarent qu’ils n’ont pas déposé de demande parce qu’ils « se débrouillent autrement financièrement ». Ceux-ci ont généralement moins souvent le sentiment d’être pauvre.
 
@@ -1523,7 +1437,6 @@ Les bénéficiaires du rSa au premier trimestre 2011 n’ayant perçu ni le RMI 
 [^60]: 60 Ce motif est toutefois vraisemblablement sous-estimé : la question n’est posée qu’en deuxième phase de l’enquête, aux non-recourants fin 2010 qui l’étaient toujours le trimestre suivant, soit la moitié seulement des non-recourants. Or il est très vraisemblable que ceux-ci ont connu moins de changements de situation et en anticipent moins à l’avenir que l’ensemble des non-recourants de fin 2010.
 
 <!-- p. 63 -->
-<!-- pied-page: 63 -->
 
 Encadré 2.3 : L’expérimentation menée par la Caf de Gironde pour mieux détecter le non-
 
@@ -1554,14 +1467,12 @@ On peut tirer trois conclusions principales des résultats observés près de ne
 [^61]: 61 La Caf ne dispose d’information trimestrielle sur les revenus que pour les bénéficiaires du rSa.
 
 <!-- p. 64 -->
-<!-- pied-page: 64 -->
 
 Au total, si les raisons du non-recours ne sont pas connues pour ceux qui ont déjà bénéficié du rSa (soit le tiers des non-recourants), les autres mentionnent très souvent des motifs qui dénotent un manque de connaissance précise du dispositif. Le sentiment de « se débrouiller autrement financièrement » est également assez fréquemment mentionné comme cause de non-recours, et, dans une moindre mesure, le souhait de ne pas dépendre d’une aide sociale ou la crainte de démarches compliquées. Le faible intérêt financier de la prestation ou la peur de perdre des droits connexes apparaissent en revanche comme des motifs marginaux.
 
 Améliorer la connaissance du rSa et favoriser une meilleure évaluation de l’éligibilité devraient être un gage d’amélioration de son efficacité. De ce point de vue, l’expérimentation de la Caf de la Gironde visant à mieux informer les bénéficiaires potentiels du rSa activité est encourageante. Elle montre qu’il est possible d’infléchir le non-recours en prenant contact avec les ménages repérés comme potentiellement éligibles. Pour autant, cette expérimentation souligne la difficulté à cibler les éligibles au rSa à partir des fichiers administratifs compte tenu de la complexité de la prestation et du caractère instable des trajectoires d’éligibilité. Par ailleurs, une meilleure information sur le rSa, pour souhaitable qu’elle soit, ne suffira pas à résoudre le problème du non-recours si la méconnaissance du dispositif par les non-recourants est surtout la conséquence d’un faible intérêt manifesté pour l’allocation ou d’un refus de principe.
 
 <!-- p. 65 -->
-<!-- pied-page: 65 -->
 
 ### Chapitre 3 : Les effets du rSa activité sur la pauvreté
 
@@ -1586,7 +1497,6 @@ La mesure officielle de la pauvreté en France est le taux de pauvreté monétai
 [^62]: 62 Il existe un impact très marginal pour l’API dû aux changements de périmètre avec la mise en place du rSa socle majoré (cf. chapitre 1). 63 Dans l'approche en termes relatifs, le seuil de pauvreté est déterminé par rapport à la distribution des niveaux de vie de l'ensemble de la population. Eurostat et les pays européens utilisent en général un seuil à 60 % de la médiane des niveaux de vie. La France privilégie également ce seuil, mais publie des taux de pauvreté selon d'autres seuils (40 %, 50 % ou 70 %), conformément aux recommandations du rapport du Cnis sur la mesure des inégalités.
 
 <!-- p. 66 -->
-<!-- pied-page: 66 -->
 
 ainsi le taux de pauvreté pour l’année 2009 a été mis à disposition courant de l’été 2011(encadré 3.1). Il faudra donc attendre mi-2012 pour disposer des données 2010 - première année complète de mise en œuvre du rSa- sur la pauvreté monétaire et pouvoir mesurer l’effet du rSa activité sur la pauvreté en comparant la distribution des revenus sur 2010 à la distribution contrefactuelle en l’absence de rSa activité.
 
@@ -1607,7 +1517,6 @@ Les données utilisées pour établir le taux de bas revenus diffèrent égaleme
 [^64]: 64 Est considéré comme un ménage l'ensemble des personnes (apparentées ou non) qui partagent de manière habituelle un même logement (que celui-ci soit ou non leur résidence principale) et qui ont un budget en commun. Les enquêtes couvrent les seuls ménages ordinaires, c’est-à-dire des personnes vivant dans un logement indépendant, mais pas celles vivant en collectivités (internats, foyers de travailleurs, maisons de retraite, prisons, etc). 65 La reconstitution du revenu des allocataires de 65 ans ou plus à partir des données disponibles dans les fichiers Caf est impossible ou entachée d'une incertitude importante.
 
 <!-- p. 67 -->
-<!-- pied-page: 67 -->
 
 Enfin, les échelles d’équivalence66 utilisées pour les calculs du seuil de pauvreté et du seuil de bas revenus, et donc des taux correspondants, sont différentes. Pour les estimations de bas revenus, on ajoute en effet à l’échelle d’équivalence OCDE modifiée, utilisée pour le calcul des données de pauvreté monétaire, un coefficient de 0,2 pour les familles monoparentales. Cet ajout a été décidé suite aux travaux du groupe de travail « Mesurer les Bas revenus »67 et s’appuie sur les analyses de Jean-Michel Hourriez et Lucile Olier indiquant que « Les échelles d’équivalence sont calculées en général […] pour un ménage moyen. Ainsi, elles n’appréhendent pas de façon satisfaisante les besoins spécifiques des familles monoparentales […] ».
 
@@ -1630,7 +1539,6 @@ Les travaux sur les allocataires à bas revenus au 31 décembre 2009, publiés d
 [^66]: 66 Les échelles d’équivalence sont utilisées pour pouvoir comparer les revenus de ménages de structure différente ; chaque personne du ménage est affectée d’un coefficient (1 pour le premier adulte, 0,5 pour les autres adultes du ménage et enfants âgés de 14 ans ou plus et 0,3 pour les enfants de moins de 14 ans), appelé unité de consommation, et le revenu du ménage est rapporté à la somme des unités de consommation. 67 Groupe de travail national, Insee, Caf, Ministère de l’équipement et Ministère des affaires sociales, 1998, « Mesurer les bas revenus » rapport final, Insee. Dans ce rapport est indiqué que « l’enfant supplémentaire, et en particulier le premier, « coûte » davantage dans une famille monoparentale que pour un couple ».
 
 <!-- p. 68 -->
-<!-- pied-page: 68 -->
 
 Pour l’année 2010, le seuil de bas revenus s’établit à 956 € par unité de consommation68. Les allocataires Caf et MSA dont le Revenu par Unité de consommation (RUC) (estimé à partir des données disponibles dans les fichiers au 31 décembre 2010) est inférieur à ce seuil sont qualifiés d’« allocataires à bas revenus ».
 
@@ -1647,7 +1555,6 @@ De plus, l’impact du rSa activité sur la pauvreté ne se réduit pas au franc
 [^68]: 68 Il est calculé par l’Insee, à partir d’un seuil de 60 % du revenu disponible médian avant impôt de l’enquête revenus fiscaux et sociaux (ERFS), sans prise en compte de revenus financiers. Compte tenu d’une mise à disposition avec retard de l’enquête ERFS, le seuil de bas revenus à 60 % de l’année n, est estimé à partir de la dernière enquête disponible en appliquant l’évolution des prix. 69 Source : Estimations Localisées de Population -données provisoires. 70 L’estimation n’est pas possible pour ces catégories d’allocataires rSa, pour lesquels on ne dispose pas de revenus trimestriels.
 
 <!-- p. 69 -->
-<!-- pied-page: 69 -->
 
 ### 2°) L’effet du rSa activité sur les revenus des bénéficiaires
 
@@ -1676,7 +1583,6 @@ Selon une étude de la Cnaf réalisée pour la rapport 2010, 53 % des foyers él
 [^71]: 71 Pour une analyse plus approfondie, cf. Marc et Pucci (2011).
 
 <!-- p. 70 -->
-<!-- pied-page: 70 -->
 
 L’éligibilité au rSa activité de foyers non pauvres peut également, dans des cas plus rares, s’expliquer par le fait que la pauvreté se mesure à l’échelle du ménage, qui peut comprendre plusieurs foyers rSa, ou par le fait que certaines ressources prises en compte dans la mesure de la pauvreté ne sont pas prises en compte pour le rSa (notamment fiscalité, aides au logement au-delà du forfait logement).
 
@@ -1699,7 +1605,6 @@ L’effet du rSa activité sur le Revenu par Unité de Consommation (RUC) des b�
 [^72]: 72 Cette étude ne prend pas en compte le rSa jeunes, mis en place à partir de septembre 2010.
 
 <!-- p. 71 -->
-<!-- pied-page: 71 -->
 
 Le modèle de micro-simulation SAPHIR de la DGTrésor73 (ERFS 2008, législation 2010) permet de fournir une estimation des effets du rSa activité sur le revenu disponible par unité de consommation des ménages bénéficiaires du rSa activité au moins une fois dans l’année (revenu annuel après prise en compte de l’ensemble des transferts socio-fiscaux, incluant la PPE). Pour rendre compte au plus près des vrais effets du rSa, le non-recours est introduit dans le modèle. Selon ce modèle, pour les ménages ayant perçu le rSa activité au moins une fois durant l’année, la croissance du Revenu par Unité de Consommation médian directement liée à la perception du rSa activité serait sur l’année de l’ordre de 11 % si on n’inclut pas la fiscalité. Le fait de considérer un revenu annuel, alors que certains des allocataires ne perçoivent le rSa activité qu’un seul trimestre dans l’année, explique que la hausse soit plus faible que sur une base trimestrielle à partir des données de la Cnaf et la CCMSA. Après prise en compte de la PPE, le revenu disponible médian par unité de consommation74 de ces mêmes ménages ne progresserait que de 7%.
 
@@ -1714,7 +1619,6 @@ Afin d’estimer de façon plus réaliste les effets du rSa activité sur le tau
 [^73]: 73 Le modèle de microsimulation Saphir permet d'appréhender la diversité et la complexité des situations réelles, à partir d'un échantillon représentatif de ménages pour lesquels on connaît, de façon précise, les caractéristiques de leurs membres et leurs ressources. Sur cette base, le modèle simule, sur barèmes, les différentes prestations et impôts afin de déterminer in fine le revenu disponible des ménages. Il permet entre autres d'évaluer le coût et les effets redistributifs de différentes mesures affectant le système socio-fiscal. Les données utilisées sont celles de l'enquête revenus fiscaux et sociaux. 74 Cette dernière estimation, qui correspond au niveau de vie de ménage, est calculée avec les unités de consommation « classiques » (cf. supra). 75 Cette hypothèse semble raisonnable. En effet, le nombre de ménages non-recourants ainsi estimé est concordant avec les estimations sur le non-recours issues de l’enquête quantitative réalisée par la Dares (chapitre 2), même s’il est probable qu’une partie de l’écart entre la simulation sans prise en compte du non-recours et les données observées provient aussi des imperfections inhérentes à tout modèle de micro-simulation.
 
 <!-- p. 72 -->
-<!-- pied-page: 72 -->
 
 Selon les simulations, le non-recours diviserait par trois les effets du rSa activité sur le taux de pauvreté mesuré sur l’ensemble de la population. Le rSa activité (seul ou associé au rSa socle) réduirait le taux de pauvreté de 0,7 point (de 13,6% à 12,9%) en l’absence de non-recours, contre 0,2 point estimé en présence de non-recours. 250 000 personnes appartenant à des ménages pauvres resteraient ainsi en situation de pauvreté du fait du non-recours au rSa activité, alors qu’elles ne seraient plus en situation de pauvreté si elles avaient recours à la prestation à laquelle elles sont éligibles. Le constat est analogue si l’on s’intéresse au taux de pauvreté des seuls travailleurs, qui serait réduit de 0,8 point, en l’absence de non-recours, alors que la baisse n’est que de 0,3 point avec le non-recours. Ainsi 140 000 travailleurs supplémentaires ne seraient plus en situation de pauvreté s’ils recouraient à la prestation à laquelle ils sont éligibles.
 
@@ -1733,7 +1637,6 @@ Le non-recours au rSa n’entraîne pas nécessairement un manque à gagner pour
 [^76]: 76 L'intensité de la pauvreté (ou « poverty gap ») est un indicateur qui permet d'apprécier à quel point le niveau de vie de la population pauvre est éloigné du seuil de pauvreté. L'Insee mesure cet indicateur comme l'écart relatif entre le niveau de vie médian de la population pauvre et le seuil de pauvreté. Formellement, il est calculé de la manière suivante : (seuil de pauvreté - niveau de vie médian de la population pauvre) / seuil de pauvreté. Plus cet indicateur est élevé et plus la pauvreté est dite intense, au sens où le niveau de vie des plus pauvres est très inférieur au seuil de pauvreté.
 
 <!-- p. 73 -->
-<!-- pied-page: 73 -->
 
 ### 4°) L’opinion des bénéficiaires concernant l’effet du rSa sur leurs conditions de vie
 
@@ -1750,7 +1653,6 @@ L’enquête du Crédoc met en avant également la difficulté pour de nombreux 
 [^77]: 77 Au sens de l’Insee, les familles sont constituées d’une personne seule ou d’un couple et de leurs éventuels enfants (ou beaux-enfants). Les ménages complexes sont ceux constitués par plusieurs familles, comme par exemple les ménages où cohabitent trois générations ou les cohabitations sans lien de parenté ni de concubinage.
 
 <!-- p. 74 -->
-<!-- pied-page: 74 -->
 
 ### 5°) La prise en compte d’aides complémentaires aux prestations légales
 
@@ -1811,7 +1713,6 @@ Accès gratuit / tarif réduit aux transports
 Base : 2 017 885. Individus ayant perçu le rSa à un moment ou à un autre après mai 2009 et éligibles au rSa fin 2010 Lecture : 23% des personnes interrogées déclarent avoir eu recours à un « tarif social » pour l’électricité, l’eau, le gaz ou le téléphone. Source : enquête quantitative de la Dares ; phase en face à face, début 2011
 
 <!-- p. 75 -->
-<!-- pied-page: 75 -->
 
 Au total, un peu plus de la moitié des personnes ayant perçu le rSa à un moment ou à un autre après mai 2009 (54%) ont déclaré avoir recours à au moins une de ces aides, et 30% avoir recours à au moins deux d’entre elles.
 
@@ -1836,7 +1737,6 @@ Ces résultats ne fournissent qu’une première analyse du recours des bénéfi
 [^78]: 78 Les autres aides sont citées par trop peu de personnes pour permettre des exploitations statistiques. 79 Personnes bénéficiaires du rSa à un moment ou à un autre après mai 2009 et qui avaient perçu l’API ou le RMI auparavant.
 
 <!-- p. 76 -->
-<!-- pied-page: 76 -->
 
 Encadré 3.3 : L’évolution des droits connexes
 
@@ -1863,7 +1763,6 @@ A l’inverse, pour la réduction à un mois du préavis pour le locataire, la c
 Dans les autres cas, le champ des anciens bénéficiaires du RMI est maintenu par un mélange de condition de statut et condition de ressources. Ceci revient à accorder l’accès au droit aux bénéficiaires du rSa socle, mais pas aux bénéficiaires du rSa activité seul, et donc à maintenir le champ des bénéficiaires qui existait avec le RMI, tout en y intégrant les ex-APIstes qui ne bénéficiaient pas de ces droits jusqu’alors : c’est le cas pour (i) l’aide juridictionnelle, (ii) la réduction sociale téléphonique, (iii) la présomption de droit à la CMU-C80, ou encore (iv)l’aide exceptionnelle de fin d’année (« prime de Noël »)81.
 
 <!-- p. 77 -->
-<!-- pied-page: 77 -->
 
 Au total, ces réformes apparaissent donc comme partielles : lorsqu’elles remplacent la condition de statut par une condition de ressources, elles ont permis de satisfaire le premier des deux objectifs mentionnés plus haut (éviter toute discrimination à l’égard de ménages ayant des ressources identiques). Cette évolution est limitée par le maintien, dans un certain nombre de cas, de la condition de perception du rSa. Par ailleurs, l’atténuation des effets de seuil est limitée par le fait que, pour de nombreuses aides, la condition de ressources « mime » la condition antérieure de statut : c’est le cas pour la réduction sociale téléphonique au l’aide juridictionnelle, qui sont donc perdues par le bénéficiaire en même temps, lorsqu’il franchit le seuil qui le fait passer du rSa socle et activité au rSa activité seul.
 
@@ -1880,14 +1779,12 @@ Par définition, les droits connexes locaux peuvent varier fortement d’une col
 [^80]: 80 Pour les autres bénéficiaires du rSa, leur accès à la CMU-C dépend principalement de l‘évolution de leurs revenus d’activité. S’ils ne sont pas éligibles à la CMU-C, ils peuvent, en fonction de leurs ressources, bénéficier de l’aide à l’acquisition d’une couverture complémentaire de santé. 81 L’aide exceptionnelle de fin d’année, dite « prime de Noël », ne constitue pas juridiquement un droit connexe dans la mesure où son attribution annuelle n’est pas légalement garantie. Elle est cependant de facto reconduite chaque année. 82 Caisse nationale de l’assurance maladie des travailleurs salariés.
 
 <!-- p. 78 -->
-<!-- pied-page: 78 -->
 
 La réflexion nationale menée autour des droits connexes appelait à une coordination des différents acteurs afin notamment de lisser les possibles effets de seuils en différenciant les barèmes. Dans les deux tiers des communes, l’action sociale est coordonnée avec d’autres acteurs. Cette coordination prend cependant des formes diverses : a minima, il s’agit le plus souvent d’un simple échange d’informations pour éviter les doublons ou d’un co-financement de certaines aides. Des commissions mixtes existent dans un peu moins de la moitié des communes dans lesquelles l’action sociale est coordonnée. L’harmonisation des barèmes est également pratiquée dans 46% des communes dans lesquelles l’action sociale est coordonnée. Encore ne sait-on pas dans ce dernier cas si l’harmonisation vise à lisser les effets de seuil (en différenciant les barèmes) ou si elle a au contraire pour conséquence de les renforcer (en choisissant des barèmes identiques).
 
 De façon générale, on observe une assez grande stabilité des aides sur la période 2006-2010 : seules 37 communes ou EPCI sur 180 ayant répondu mentionnaient une évolution entre 2006 et 2010, parfois liée, dans la moitié des cas, à la coordination avec d’autres acteurs de l’action sociale, et dans plus d’un tiers des cas, à la mise en place du rSa. Ces motifs déclarés peuvent recouvrir des évolutions diverses (y compris le simple remplacement dans les textes d’une condition de statut - « bénéficiaire du RMI » - par une autre – « bénéficiaire du rSa »), mais sont peut-être le signe d’une mise en œuvre partielle des préconisations de la déclaration commune des huit institutions mentionnées plus haut.
 
 <!-- p. 79 -->
-<!-- pied-page: 79 -->
 
 ### Chapitre 4 : L’impact du rSa sur le marché du travail
 
@@ -1906,7 +1803,6 @@ Si, par rapport au RMI et à l’API, le rSa accroît systématiquement, à moye
 [^83]: 83 Par ailleurs, même dans les situations où les gains financiers à moyen terme (après la fin de la phase d’intéressement) sont accrus, il se peut que les gains à court terme (pendant la phase d’intéressement) soient réduits (tableau 4.1).
 
 <!-- p. 80 -->
-<!-- pied-page: 80 -->
 
 Ces deux mécanismes peuvent affecter les trajectoires professionnelles et l’insertion des bénéficiaires du rSa sur le marché du travail, la stabilité des emplois qu’ils occupent, mais également, à la fois pour les bénéficiaires et les non bénéficiaires du rSa, la fréquence des contrats courts, la durée du travail (ampleur du temps partiel), le montant des rémunérations, les conditions de travail.
 
@@ -1923,7 +1819,6 @@ Les emplois occupés par les bénéficiaires du rSa sont majoritairement à temp
 [^84]: 84 Par « bénéficiaire du rSa », on entend ici l’allocataire et son conjoint éventuel. 85 Du fait du décalage d’un trimestre entre la période de référence prise en compte pour l’éligibilité et la période de perception du rSa, un bénéficiaire du rSa socle seul peut être en emploi au moment où il perçoit le rSa. De même, certains bénéficiaires du rSa activité seul peuvent avoir perdu leur emploi au moment où ils perçoivent la prestation.
 
 <!-- p. 81 -->
-<!-- pied-page: 81 -->
 
 Les personnes en emploi qui perçoivent le rSa activité seul sont un peu moins souvent en contrats temporaires ou à temps partiel que celles qui perçoivent le rSa socle (pour l’essentiel socle et activité) : 39% des emplois salariés contre 54% pour les contrats temporaires ; 51% contre 56% pour le temps partiel. Elles sont surtout moins souvent à temps partiel très court : 4% des bénéficiaires du rSa activité seul en emploi travaillent moins de 25% d’un temps complet contre 23% des bénéficiaires du rSa socle (y compris socle et activité) en emploi.
 
@@ -2044,7 +1939,6 @@ Source : Cnaf Champ : Caf – France métropolitaine, hors rSa jeunes. Note de l
 [^86]: 86 Le « taux de reprise d’emploi » est mesuré à partir des données administratives de la Cnaf comme le pourcentage de foyers bénéficiaires au titre du mois M-1 d’un droit payable au rSa socle sans revenu d’activité déclaré qui ont au titre du mois M des revenus d’activité strictement positifs (annexe 5).
 
 <!-- p. 82 -->
-<!-- pied-page: 82 -->
 
 Ce taux mensuel de reprise d’emploi est légèrement plus élevé en moyenne que celui observé précédemment, lorsque le RMI et l’API étaient en vigueur : entre décembre 2007 et mai 2009, le taux de reprise d’emploi des bénéficiaires d’un droit payable au RMI-API était en moyenne de 2,6%, contre 3% en moyenne pour les bénéficiaires d’un droit payable au rSa socle entre décembre 2009 et mai 2011.
 
@@ -2059,7 +1953,6 @@ L’analyse des trajectoires des bénéficiaires du rSa sur le marché du travai
 [^87]: 87 La reprise d’emploi est mesurée ici par les revenus d’activité déclarés dans la déclaration trimestrielle de ressources (DTR). Or, on ne peut exclure que la mise en place du rSa activité incite les bénéficiaires à davantage déclarer leur revenus d’activité. 88 Le fait que la majorité des bénéficiaires à une date donnée ait connu une grande stabilité de sa situation professionnelle n’est pas incompatible avec l’observation de taux de rotation dans la prestation (et donc dans les situations d’emploi) relativement élevés. Par construction, les foyers entrant et sortant de la prestation ont moins de chance d’être observés un mois donné.
 
 <!-- p. 83 -->
-<!-- pied-page: 83 -->
 
 Elisabeth Danzin, Véronique Simonnet et Danielle Trancart ont étudié plus spécifiquement les trajectoires des bénéficiaires du RMI sans emploi au 1er juin 2009, à partir des données administratives de la Cnaf. Ces travaux confirment qu’une majorité des bénéficiaires sans emploi restent durablement dans cet état89 (annexe 7).
 
@@ -2076,7 +1969,6 @@ Dans le cas du rSa généralisé, cet exercice s’avère complexe :
 [^89]: 89 En regardant la situation au cours des dix-huit mois précédents et des dix-huit mois suivant juin 2009, il est en effet possible d’identifier quatre trajectoires types. Plus de la moitié des bénéficiaires sans emploi en juin 2009 sont en dehors de l’emploi et dans le dispositif pendant la quasi-totalité de la période (entre novembre 2007 et décembre 2010) : c’est le cas de 62% des femmes isolées (hors API), 52% des hommes isolés, 67% des femmes en couple et 72% des hommes en couple. Les autres trajectoires concernent : les « nouveaux entrants » (entrés dans le dispositif au cours des mois qui ont précédé juin 2009), qui représentent 13% des femmes isolées (hors API), 20% des hommes isolés, 21% des femmes en couple et 17% des hommes en couple ; les « sortants » (qui ont quitté le dispositif dans les mois qui ont suivi juin 2009), qui représentent de 12% à 15% des allocataires selon la configuration familiale. La dernière trajectoire, celle des allocataires qui sont restés dans le dispositif pendant la plus grande partie de la période considérée, mais ont connu des transitions entre emploi et chômage, n’est présente que pour les personnes isolées : c’est le cas de 13% des hommes et des femmes isolés au RMI.
 
 <!-- p. 84 -->
-<!-- pied-page: 84 -->
 
 - en l’absence de population « témoin » facilement identifiable, les évaluateurs utilisent parfois les discontinuités qui existent dans les modalités d’éligibilité à une mesure : en accordant des droits différents à des personnes « proches » par leurs caractéristiques, de telles discontinuités permettent en effet de considérer que les différences de situations observées de part et d’autre de la discontinuité sont largement attribuables à l’effet du dispositif. Or, le rSa n’offre pas de discontinuités satisfaisantes du point de vue de l’évaluation : la formule de calcul du rSa a été établie de manière à éviter les discontinuités et minimiser les possibles trappes à inactivité. L’allocation baisse ainsi progressivement en fonction du revenu d’activité jusqu’à s’annuler. L’absence de discontinuité (ou « saut ») dans son montant qui répond à des objectifs de justice et d’efficacité, laisse peu de variation aisément utilisable pour l’évaluation.
 
@@ -2085,7 +1977,6 @@ Les travaux menés par le Comité d’évaluation pour évaluer l’impact du rS
 [^90]: 90 De part et d’autre du point de sortie du rSa, on compare des personnes ne touchant pas le rSa à des personnes touchant un très faible montant du rSa. En considérant les foyers selon le nombre d’enfants, on compare des foyers qui ont tous connu des modifications d’incitation financière mais dans des proportions différentes. Seule l’exclusion des moins de 25 ans du dispositif jusqu’au 1er septembre 2010 offre une réelle discontinuité mais elle ne permet d’étudier que la population particulière des jeunes qui n’est pas celle sur laquelle on anticipe les effets les plus importants du rSa.
 
 <!-- p. 85 -->
-<!-- pied-page: 85 -->
 
 Encadré 4.1 : Les résultats des expérimentations qui ont précédé la généralisation du rSa : un
 
@@ -2110,7 +2001,6 @@ Olivier Bargain et Augustin Vicard (annexe 6) utilisent l’une des rares discon
 [^91]: 91 Cette expérimentation souffre ainsi du fait que les zones tests n’ont pas été choisies au hasard, ce qui peut potentiellement générer un certain nombre de biais. 92 L’imprécision de cette estimation était due à un nombre trop limité d’observations mensuelles au vu de la forte variabilité temporelle des taux de retour à l‘emploi dans la trentaine de départements d’expérimentation. 93 La mise en place du rSa jeunes à compter du 1er septembre 2010 a levé cette condition, tout en maintenant une forte discontinuité du dispositif autour de l’âge de 25 ans, les conditions d’éligibilité au rSa étant beaucoup plus strictes pour les personnes de moins de 25 ans sans enfant que pour les
 
 <!-- p. 86 -->
-<!-- pied-page: 86 -->
 
 RMI. Les auteurs comparent donc la situation sur le marché du travail des jeunes ayant un peu moins de 25 ans à celle des jeunes ayant un peu plus de 25 ans : si l’on suppose que l’éligibilité au RMI jusqu’en juin 2009, et au rSa ensuite, est la seule caractéristique différenciant ces deux groupes autour du seuil de 25 ans94, on peut attribuer aux effets de ces dispositifs toute différence observée dans leurs taux d’emploi respectifs. Les auteurs étudient ainsi les effets du RMI, puis du rSa, sur plusieurs sous-groupes de jeunes sans enfants (célibataires, couples …), en privilégiant les jeunes peu diplômés qui sont les plus susceptibles d’être affectés par ces dispositifs95.
 
@@ -2123,7 +2013,6 @@ Le graphique 4.2 montre les taux d’emploi observés, respectivement sur la pé
 - entre début 2004 et début 200996, les auteurs observent un léger effet désincitatif à l’emploi du RMI pour les célibataires sans enfant pas ou peu diplômés (ayant au plus le BEPC) : le taux d’emploi, qui augmente continûment avec l’âge jusqu’à 24 ans, diminue légèrement entre 24 et 25 personnes de 25 ans et plus. L’étude présentée ici ne porte que sur la période antérieure à la mise en place du rSa jeunes. Par ailleurs, avec le RMI comme avec le rSa, une personne âgée de moins de 25 ans sans enfant peut néanmoins être dans un foyer allocataire du rSa, dès lors que l’allocataire (son conjoint ou un parent) a 25 ans ou plus. 94 Il s’agit d’une hypothèse forte mais justifiée par le fait qu’aucun autre changement institutionnel ou comportemental à 25 ans ne semble susceptible de conduire à une possible discontinuité dans les taux d’emploi. En particulier, les comportements d’entrées en contrats aidés, de parentalité, ou d’éducation ne semblent pas se modifier sensiblement autour du seuil de 25 ans. 95 Pour estimer avec suffisamment de précision les taux d’emploi sur des sous-populations particulières (jeunes non diplômés en deçà et au-delà de 25 ans, en différenciant selon la composition familiale), il est nécessaire de disposer d’échantillons importants. Les auteurs utilisent les enquêtes annuelles de recensement de l’Insee. 96 Chaque année, les données sont collectées en janvier ou février. L’observation pour l’année 2009 se fait donc avant la mise en place du rSa.
 
 <!-- p. 87 -->
-<!-- pied-page: 87 -->
 
 ans pour cette population. Cet effet est faible par son ampleur (de l’ordre de 500 jeunes de 25 ans célibataires sans enfant en moins sur le marché du travail97) et de plus très localisé : si l’on étend l’observation aux jeunes ayant un BEP/ CAP, ou aux jeunes en couple98, on n’observe plus d’effet. Enfin, la discontinuité à 25 ans du taux d’emploi des célibataires sans enfant pas ou peu diplômés n’apparaît nettement que sur les années 2004-2005. Elle tend à s’estomper ensuite progressivement pour disparaître sur la période allant du début 2008 au début 2009, période antérieure à la mise en œuvre du rSa et marquée par une forte dégradation de la situation sur le marché du travail ;
 
@@ -2134,7 +2023,6 @@ ans pour cette population. Cet effet est faible par son ampleur (de l’ordre de
 [^97]: 97 Selon les spécifications, l’estimation varie de 425 à 725 jeunes, soit une baisse du taux d’emploi des jeunes célibataires sans enfants et non qualifiés de 1,7 à 2,9 points de pourcentage. 98 Ce dernier résultat semble aller à l’encontre des résultats de plusieurs études notamment étrangères, qui concluent à une plus forte réactivité de l’offre de travail des femmes mariées. Il faut noter cependant que les jeunes de moins de 25 ans en couple et sans enfant peuvent être éligibles au rSa si leur conjoint a plus de 25 ans : la discontinuité dans l’éligibilité au dispositif est donc moins forte que pour les célibataires. 99 Comme mentionné précédemment, les résultats issus de cette étude ne peuvent être extrapolés à d’autres groupes démographiques, et notamment les mères célibataires ou les personnes d’autres tranches d’âge.
 
 <!-- p. 88 -->
-<!-- pied-page: 88 -->
 
 ### 3.2°) Les différences entre l’évolution des taux d’emploi de foyers ayant un nombre différent d’enfants sont en partie cohérentes avec l’évolution différenciée des gains à la reprise d’emploi
 
@@ -2147,14 +2035,11 @@ La variation de gain financier entre le rSa et le RMI ou l’API dépend par ail
 [^100]: 100 Cela est dû à des effets de seuil pour les familles sans enfants, qui peuvent perdre la prime de Noël. Pour les familles avec trois enfants, cela est dû au montant des prestations dont elles bénéficiaient déjà avec le RMI ou l’API.
 
 <!-- p. 89 -->
-<!-- pied-page: 89 -->
 
 ### Tableau 4.1 : Gains financiers associés à la reprise d’un emploi rémunéré au SMIC sous dispositif rSa par rapport au dispositif RMI-API (en euros/mois)
 
-### a- Court terme (1)
-
 <!-- tableau id=p089-t124 pages=89 -->
-a- Court terme (1)
+- **Titre** : a- Court terme (1)
 
 | SITUATION FAMILIALE DU MENAGE | + | REPRISE D’UN EMPLOI A … › Mi-temps › rSa majoré / API | REPRISE D’UN EMPLOI A … › Mi-temps › rSa / RMI | REPRISE D’UN EMPLOI A … › Temps plein › rSa majoré / API | REPRISE D’UN EMPLOI A … › Temps plein › rSa / RMI |
 | --- | --- | --- | --- | --- | --- |
@@ -2178,10 +2063,8 @@ a- Court terme (1)
 
 (1) Variation du revenu disponible entre 2009 et 2010 entre la situation où le rSa devient à partir de 2010 le dispositif en cours - hypothèse (b) – et celle où le RMI-API reste le dispositif en vigueur - hypothèse (a). Calculs en euros constants. Lecture : Un célibataire avec un enfant perd 115 euros sous hypothèse (b) par rapport à l’hypothèse (a).
 
-### b- Moyen terme (1)
-
 <!-- tableau id=p089-t454 pages=89 -->
-b- Moyen terme (1)
+- **Titre** : b- Moyen terme (1)
 
 | SITUATION FAMILIALE DU MENAGE | + | REPRISE D’UN EMPLOI A … › Mi-temps › rSa majoré / API | REPRISE D’UN EMPLOI A … › Mi-temps › rSa / RMI | REPRISE D’UN EMPLOI A … › Temps plein › rSa majoré / API | REPRISE D’UN EMPLOI A … › Temps plein › rSa / RMI |
 | --- | --- | --- | --- | --- | --- |
@@ -2206,7 +2089,6 @@ b- Moyen terme (1)
 (1) Variation du revenu disponible entre 2009 et 2011 entre la situation où le rSa devient à partir de 2010 le dispositif en cours - hypothèse (b) – et celle où le RMI-API reste le dispositif en vigueur - hypothèse (a). Calculs en euros constants. Lecture : Un célibataire avec un enfant gagne 248 euros sous hypothèse (b) par rapport à l’hypothèse (a).
 
 <!-- p. 90 -->
-<!-- pied-page: 90 -->
 
 ### Graphique 4.3 (i) : Taux de retour à l’emploi des hommes isolés au RMI, à l’API ou au rSa socle, entrés depuis moins d’un an dans le dispositif
 
@@ -2379,7 +2261,6 @@ janv-11
 sans enfant un enfant deux enfants trois enfants et plus
 
 <!-- p. 91 -->
-<!-- pied-page: 91 -->
 
 ### Graphique 4.3 (iii) : Taux de retour à l’emploi des femmes isolées à l’API ou au rSa socle majoré, entrées depuis moins d’un an dans le dispositif
 
@@ -2456,7 +2337,6 @@ Les graphiques 4.3 montrent l’évolution des taux trimestriels de retour à l�
 [^101]: 101 Le taux de retour à l’emploi est calculé à partir des données issues des déclarations trimestrielles de ressources des allocataires des Caf. Il s’agit du pourcentage des personnes en emploi au mois M+3 parmi les personnes sans emploi au mois M. 102 Les auteurs contrôlent pour les effets de l’âge, la situation familiale (célibataire, séparé, divorcé, veuf ou autre pour les isolés ; marié, pacsé, vie maritale ou autre pour les personnes en couple), la présence d’enfants de moins de trois ans, la naissance d’enfant(s) dans le trimestre, le changement de situation familiale dans le trimestre, le taux de chômage départemental, la région, et la conjoncture économique via une indicatrice du trimestre considéré. Par ailleurs, dans leurs régressions, les auteurs excluent les premiers mois de mise en œuvre du rSa, qui peuvent être particuliers du fait de la montée en charge du dispositif. 103 Pour les hommes présents dans le dispositif depuis plus d’un an, on observe une évolution plus défavorable du taux d’emploi pour les parents d’un enfant que pour les hommes isolés sans enfant.
 
 <!-- p. 92 -->
-<!-- pied-page: 92 -->
 
 - pour les femmes isolées bénéficiant de l’API avant juin 2009, ou du rSa majoré après juin 2009106, le taux de retour à l’emploi a évolué de façon moins favorable pour les mères de deux ou trois enfants que pour les mères d’un enfant107. Cela est partiellement cohérent avec l’évolution des gains au retour à l’emploi, moins favorable (à moyen terme) ou plus défavorable (à court terme) pour les parents de trois enfants que pour ceux de un ou deux enfants. La différence d’évolution du taux de retour à l’emploi entre les mères de deux enfants et celles d’un enfant ne reflète pas en revanche les évolutions du gain à la reprise d’emploi ;
 
@@ -2467,7 +2347,6 @@ Au total, cette étude met en évidence des écarts dans l’évolution des taux
 [^104]: 104 Les taux de retour en emploi des hommes avec enfants se sont accrus de 1,8 point de pourcentage par rapport à celui des hommes sans enfant, contre environ 0,8 point de pourcentage pour les femmes. 105 A court terme (i,e. en prenant en compte l’intéressement), l’évolution des gains est au contraire plus défavorable pour les parents isolés ayant plus de deux enfants et particulièrement pour ceux ayant trois enfants. 106 Les auteurs n’ont pas effectué de régression portant spécifiquement sur les hommes bénéficiaires de l’API ou du rSa majoré, en raison du nombre insuffisant d’observations. 107 La différence d’évolution entre les mères d’un enfant et les mères de deux ou trois enfants est de l’ordre de 0,6 point de pourcentage. Pour les femmes présentes dans le dispositif depuis un an ou plus, la différence d’évolution entre les mères d’un enfant et les mères de trois enfants n’est pas statistiquement significative. 108 La différence d’évolution entre les hommes en couple sans enfant et les hommes en couple avec enfant est de l’ordre de 1,3 point de pourcentage. 109 Les évolutions sont du même ordre à court terme ; la diminution des gains à la reprise d’emploi des couples inactifs sans enfant est globalement équivalente à celle des couples avec enfant pour la reprise d’un emploi à temps partiel et supérieure à celle des couples ayant un ou deux enfants pour la reprise d’un emploi à temps plein.
 
 <!-- p. 93 -->
-<!-- pied-page: 93 -->
 
 #### 4°) Les effets non souhaités du rSa, notamment le développement du temps partiel et des emplois à bas salaire, n’ont pas été observés entre la mi-2009 et la mi-2011.
 
@@ -2482,7 +2361,6 @@ Le temps partiel a augmenté continûment depuis début 2009, passant de 16,8% d
 [^110]: 110 Outre ces résultats sur les différences d’évolution entre bénéficiaires selon la configuration familiale de leur foyer, l’étude du CEE confirme que les taux de retour à l’emploi, tels que mesurés dans les données de la Cnaf, ont été en moyenne plus importants après la mise en place du rSa.
 
 <!-- p. 94 -->
-<!-- pied-page: 94 -->
 
 ### Graphique 4.4 : Part de temps partiel dans l’emploi total, en %
 
@@ -2497,7 +2375,6 @@ La crainte d’un possible effet désincitatif du rSa sur la durée du travail e
 Pour juger de l’existence possible d’un tel effet dans les mois qui ont suivi la mise en place du rSa, le Comité d’évaluation s’est fondé sur deux types de travaux : d’une part l’analyse des déclarations de bénéficiaires du rSa activité seul relatives à leur comportement sur le marché du travail, recueillies au cours d’entretiens ; d’autre part des estimations économétriques fondées sur les réponses à l’enquête quantitative menée par la Dares des bénéficiaires du rSa activité seul et de personnes peu éloignées du seuil de sortie du rSa. Ces deux types de travaux, très différents dans leur méthodologie, concluent tous deux à l’absence d’effet désincitatif perceptible du rSa sur la durée du travail sur la période 2009-2011.
 
 <!-- p. 95 -->
-<!-- pied-page: 95 -->
 
 Les 160 entretiens individuels que le Crédoc a menés avec des bénéficiaires du rSa activité seul (annexe 16) n’ont pas permis de mettre en évidence des stratégies de diminution du temps de travail (ou de refus d’augmenter le temps de travail) justifiées par les bénéficiaires par la possibilité offerte par le rSa activité de compenser partiellement la baisse du revenu d’activité. De façon marginale sont apparues des situations de refus d’heures supplémentaires ponctuelles (par crainte que cela ne « bouleverse » le droit au rSa), ou de refus de cumuls d’emplois peu rémunérateurs.
 
@@ -2516,7 +2393,6 @@ L’impact théorique du rSa est également mesuré par deux indicateurs : le pr
 [^111]: 111 L’éligibilité ex ante au rSa peut être reconstituée à partir de l’enquête en fonction des différents revenus et de la composition familiale des foyers en mai 2009. 112 L'enquête quantitative (encadré 2.1) permet de déterminer les variations d'activité grâce aux questions rétrospectives sur l'activité en mai 2009 des membres des ménages interrogés.
 
 <!-- p. 96 -->
-<!-- pied-page: 96 -->
 
 L’idée générale qui sous-tend l’évaluation est que les foyers en dessous du point de sortie du rSa comme ceux légèrement au dessus sont ceux pour lesquels le gain procuré par le rSa suite à une réduction de l’offre de travail est le plus fort. Ils sont donc les plus susceptibles de voir leur offre de travail affectée (passage de l’emploi au non emploi ou réduction du nombre d’heures travaillées). Ces foyers sont donc comparés à ceux qui se trouvent plus éloignés du point de sortie, sans en être toutefois trop distants (i.e. de revenus un peu supérieurs114) dont on estime le comportement peu affecté par la mise en place du rSa activité. Les différences observées ne peuvent toutefois être principalement attribuées au rSa que si l’on suppose que la conjoncture n’a pas affecté différemment l’offre de travail de ces deux types de foyers.
 
@@ -2525,7 +2401,6 @@ Les statistiques descriptives retracées dans les graphiques 4.5, assez heurtée
 [^113]: 113 Ce montant est nul pour les foyers non éligibles ex ante (i.e. ceux dont les revenus d’activité sont supérieurs au point de sortie du rSa) et s’accroît à mesure que les revenus d’activité du foyer diminuent. 114 Les caractéristiques de ces personnes peuvent donc être considérées comme proches de celles qui bénéficient du rSa activité seul. 115 Pour les célibataires, ces statistiques descriptives mettent cependant en avant une probabilité de rester en emploi plus importante pour les personnes non éligibles au rSa (distance au point de sortie positive). D’une part, cette différence disparaît lorsqu’on prend en compte les caractéristiques individuelles de ces personnes (âge, nombre d’enfants, nature de l’emploi occupé…). D’autre part, si l’on peut envisager a priori un effet du rSa sur la durée du travail des célibataires, le rSa ne devrait pas modifier les incitations à rester ou non en emploi : un célibataire bénéficiaire du rSa activité perdant son emploi ne peut plus prétendre qu’au rSa socle seul ; le rSa n’a donc pas modifié ses arbitrages par rapport au RMI.
 
 <!-- p. 97 -->
-<!-- pied-page: 97 -->
 
 Graphique 4.5 : Evolution de la situation d’emploi entre mai 2009 et fin 2010 pour les personnes en emploi en mai 2009 et évolution de la durée du travail entre ces deux dates
 
@@ -2698,7 +2573,6 @@ Distance au point de sortie du RSA
 Champ : foyers avec au moins une personne en emploi en mai 2009, hors bénéficiaires du rSa socle. Source : enquête quantitative sur le rSa, 2010-2011 ; Briard et Sautory, annexe 8. Note de lecture : Parmi les célibataires en emploi en 2009 dont les revenus d’activité du foyer mensuels en mai 2009 sont inférieurs de plus de 750 euros au point de sortie du rSa, 85% sont encore en emploi fin 2010
 
 <!-- p. 98 -->
-<!-- pied-page: 98 -->
 
 La prise en compte, par les auteurs, d’un certain nombre de caractéristiques particulières de ces foyers ne modifie pas sensiblement ces résultats descriptifs. Les résultats des estimations, réalisées pour trois configurations familiales (célibataires en emploi initialement, couples mono-actifs initialement, couples biactifs initialement), ne font pas apparaître d’effet désincitatif du rSa activité116.
 
@@ -2715,7 +2589,6 @@ Le rSa peut cependant également avoir des effets sur la demande de travail des 
 [^116]: 116 Pour certaines spécifications relatives aux couples bi-actifs, les auteurs trouvent même que la durée de travail aurait plus augmenté pour certaines personnes éligibles au rSa activité seul que pour le groupe de contrôle. 117 Pour corriger toutefois du fait que les personnes qui connaissent le rSa ont pu acquérir cette connaissance suite à la perte involontaire de leur emploi (les rendant éligibles ou leur donnant accès à l’information), les auteurs utilisent une méthode à variable instrumentale. 118 L’hypothèse la plus forte est celle qui permet d’identifier l’effet du rSa en considérant que des personnes aux revenus proches mais différents auraient connu la même variation de leur offre de travail en l’absence du rSa. D’autres hypothèses, comme celle, pour les couples biactifs, de considérer que le rSa n’a pu avoir un impact que pour le membre du couple au salaire le plus faible, pourraient également affecter les résultats.
 
 <!-- p. 99 -->
-<!-- pied-page: 99 -->
 
 Des monographies ont ainsi été menées par Mathieu Béraud, Nicolas Castel, Anne Eydoux, Emilie Fériel et Jean-Pascal Higelé, avec la collaboration de Mathieu Grégoire (annexe 9). Elles portent sur une quinzaine d’entreprises relevant de secteurs à bas salaires (hôtellerie-restauration, commerce et distribution, bâtiment et travaux publics, nettoyage) dans deux régions (Ile-de-France et Lorraine), et analysent les effets du rSa sur les pratiques de recrutement, de gestion de la main d’œuvre et les partenariats avec des intermédiaires locaux des politiques sociales et des politiques de l’emploi. Des représentants des partenaires sociaux au niveau des branches professionnelles et des régions ont également été interrogés.
 
@@ -2732,7 +2605,6 @@ Au total, les auteurs n’ont pas détecté de comportement stratégique des emp
 [^119]: 119 De fait, la représentante du Medef interrogée précise que l’organisation sensibilise ses membres sur les clauses sociales, mais « sans aller plus loin », dans la mesure où « on pourrait accuser les employeurs ». 120 L’allocation étant familialisée, les entreprises ne peuvent savoir à l’aide simplement des salaires versés à leurs salariés si ceux-ci sont éligibles ou non au rSa. A contrario cependant, dans l’enquête quantitative menée par la Dares, 47% des bénéficiaires du rSa en emploi régulier déclarent que leur employeur sait qu’ils bénéficient de la prestation.
 
 <!-- p. 100 -->
-<!-- pied-page: 100 -->
 
 Ces monographies ne mettent pas en avant de changements significatifs de comportements des employeurs vis-à-vis de leurs salariés bénéficiaires suite au rSa. Il n’est pas exclu cependant que le rSa puisse avoir un impact sur la demande de travail par des effets d’équilibre général, plus difficiles par définition à quantifier : par exemple, si le rSa a pour effet que les travailleurs sont plus nombreux à accepter des emplois à temps partiel court, les employeurs pourraient en proposer plus, sans qu’ils sachent nécessairement a priori si les candidats qu’ils rencontrent bénéficient ou non du rSa.
 
@@ -2749,7 +2621,6 @@ Plusieurs hypothèses peuvent être avancées pour expliquer les effets apparemm
 [^121]: 121 Voir Mikol et Remy (2010) pour une revue de littérature de ces travaux.
 
 <!-- p. 101 -->
-<!-- pied-page: 101 -->
 
 - une deuxième piste d’explication est que le rSa a été mis en place dans une conjoncture économique très dégradée. La France sortait tout juste mi 2009 de sa récession la plus importante de l’après-guerre : mi 2011, l’économie n’avait pas encore récupéré l’ensemble des emplois détruits depuis le pic du premier trimestre 2008, et le taux de chômage restait en France métropolitaine au deuxième trimestre 2011 supérieur de 1,9 point à son niveau du 1er trimestre 2008. Le rSa cherche à améliorer le taux d’emploi principalement en agissant sur l’offre de travail des bénéficiaires (accompagnement à la recherche d’emploi et incitation financière). L’efficacité d’une telle politique peut être limitée sur un marché du travail caractérisé par une diminution conjoncturelle de la demande de travail par les employeurs ;
 
@@ -2764,14 +2635,12 @@ Il est ainsi possible que les effets du rSa sur les trajectoires professionnelle
 [^122]: 122 Ceci est à rapprocher de la relative méconnaissance des dispositifs d’intéressement pour le RMI [Deroyon et alii (2009), Favre et Vicard (2009a)] ou de la Prime pour l’emploi [Bonnefoy et alii, 2008]).
 
 <!-- p. 102 -->
-<!-- pied-page: 102 -->
 
 - enfin, les allocataires du rSa, et notamment du rSa socle seul, comme les bénéficiaires du RMI (Fabre et Vicard, 2009b) ou de la PPE (Bonnefoy et alii, 2008a) peuvent rencontrer des obstacles à la reprise d’emploi importants, qui ne peuvent être simplement levés par l’accroissement du gain financier à la reprise d’emploi. Dans l’enquête quantitative, près de la moitié des personnes bénéficiaires du rSa sans emploi indiquent qu’elles sont limités par des freins à la recherche d’emploi, principalement des problèmes de santé (34%), l’absence de moyen de transport (29%) ou plus simplement le coût des transports (14%), des problèmes de garde d’enfant (15%)... L’accompagnement ou certaines aides financières comme l’Aide personnalisée au retour à l’emploi (Apre) doivent en théorie lever les freins les plus ponctuels (chapitre 6).
 
 [^123]: 123 Certains allocataires du rSa activité seul, rencontrés par le Crédoc, énonçaient ainsi des « règles » simplifiées), selon lesquelles par exemple le rSa était un complément de revenu versé pour des revenus d’activité inférieurs à 1 500€, indépendamment de la composition du foyer allocataire (annexe 17).
 
 <!-- p. 103 -->
-<!-- pied-page: 103 -->
 
 ### Chapitre 5 : La gouvernance et le bilan financier du rSa
 
@@ -2786,7 +2655,6 @@ La loi du 1er décembre 2008 a réorganisé l’ensemble du processus visant à 
 Afin d’apprécier les changements à l’œuvre et, dans la mesure du possible, l’efficacité des nouveaux modes d’organisation au regard des objectifs d’amélioration de l’accompagnement des bénéficiaires, de mobilisation et de coopération des acteurs impliqués dans l’insertion, le Comité d’évaluation s’est appuyé sur diverses enquêtes réalisées auprès des conseils généraux, des Caf, des caisses de MSA, des directions territoriales de Pôle emploi (encadré 5.1). Ces enquêtes permettent notamment de décrire la diversité des choix territoriaux en tentant de distinguer ce qui relève de la stricte application du cadre législatif et des arbitrages au plan local. Les travaux conduits se sont également attachés à mesurer l’implication effective des bénéficiaires dans la gouvernance du rSa.
 
 <!-- p. 104 -->
-<!-- pied-page: 104 -->
 
 Encadré 5.1 : Les sources utilisées pour évaluer la gouvernance du rSa
 
@@ -2811,7 +2679,6 @@ De façon plus ponctuelle, les enquêtes qualitative et quantitative menées aup
 Selon l’enquête menée par la Drees entre septembre 2010 et février 2011 avec le concours de l’Association des départements de France (ADF), près d’un an et demi après l’entrée en vigueur de la loi généralisant le rSa, la plupart des conseils généraux avaient engagé la réforme de leur politique d’insertion (annexe 10), les départements expérimentateurs du rSa ayant pu profiter de leur expérience (encadré 5.2).
 
 <!-- p. 105 -->
-<!-- pied-page: 105 -->
 
 En particulier, malgré un contexte difficile marqué par une forte croissance des effectifs du rSa socle, les principales innovations du nouveau cadre légal étaient en place dans une large majorité de départements. Ainsi, les départements avaient mis en œuvre la phase d’orientation ainsi que la différenciation et l’individualisation de l’accompagnement, via la définition de « parcours » et d’un référent unique. La référence unique est la norme dans 80 % des départements et une proportion équivalente de départements avait désigné des correspondants rSa. La quasi-totalité des départements (98 %) avaient constitué des équipes pluridisciplinaires124 et, dans 85 % des départements, des bénéficiaires participent aux instances décisionnaires. Dans 60 % des départements, toutes ces dispositions avaient été mises en place.
 
@@ -2830,7 +2697,6 @@ Ce constat est particulièrement vrai pour la procédure d’orientation, étape
 [^124]: 124 Les conseils généraux sont tenus de constituer des équipes pluridisciplinaires composées de professionnels de l’insertion et consultées avant toute décision de réorientation, et de réduction ou suspension de l’allocation du rSa (Article 262-39 du CASF). 125 Les bénéficiaires du rSa socle dont les revenus d’activité sont inférieurs à 500 euros par mois en moyenne sur les derniers mois entrent dans le champ des « droits et devoirs ».
 
 <!-- p. 106 -->
-<!-- pied-page: 106 -->
 
 Si l’approche de l’orientation définie par le législateur est assez normative (ciblage du public, priorité à l’insertion professionnelle), elle autorise des marges d’appréciation départementales dans les modalités de sa mise en œuvre. Celles-ci ont été amplement utilisées, que ce soit pour installer des plateformes d’accueil, aux formats variables, ou pour définir les modalités de mise en œuvre de l’orientation du bénéficiaire. Au-delà de la pluralité des organisations rencontrées dans ce domaine, le schéma privilégié par le plus grand nombre de départements est une séparation de l’instruction administrative et de l’orientation (préparation, étude, parfois décision). Dans une minorité de départements, l’intégration de ces deux phases est en œuvre : le service instructeur y fait également une proposition d’orientation ou, plus rarement, il assure à la fois la proposition et la décision de l’orientation, avec délégation de compétence du président du conseil général.
 
@@ -2841,7 +2707,6 @@ Si tous les départements ont mis en place une procédure d’orientation fin 20
 [^126]: 126 Parfois, les équipes pluridisciplinaires sont consultées pour les décisions d’orientation. 127 Ces données, qui sont recueillies selon les départements à des étapes différentes du parcours, comprennent généralement l’âge, le sexe, la situation familiale du bénéficiaire, ses difficultés de garde, sa situation de logement, sa situation vis-à-vis de l’assurance maladie, ses éventuelles difficultés sociales, son niveau de diplôme, sa situation professionnelle, son inscription à Pôle emploi… 128 Afin de permettre aux caisses d’exercer davantage la fonction d’instruction administrative, le logiciel @-rSa a été conçu par la Cnaf mais est aussi utilisé par d’autres acteurs. Ce logiciel comporte différents modules correspondants aux différentes étapes de l’accueil du bénéficiaire : gestion du premier contact, instruction administrative du dossier, recueil des données socioprofessionnelles et proposition d’orientation. 129 Alors que dans 40 % des départements répondant, la part de non orientés est inférieure à 30 %, elle est comprise entre 30 et 50 % pour 40 % d'entre eux et entre 50 % et 80 % pour les 20 % restant.
 
 <!-- p. 107 -->
-<!-- pied-page: 107 -->
 
 Par ailleurs, de nombreux départements (83 %) avaient déjà procédé à des réorientations au moment de l’enquête130. En effet, les bénéficiaires peuvent être réorientés lorsque la première orientation s’est avérée inadéquate ou l’est devenue, par exemple si la situation de la personne a évolué. Si un bénéficiaire a été orienté dans un parcours social, sa situation doit être réexaminée au bout de 6 mois. Cependant, moins de 10 % des bénéficiaires ont connu des réorientations selon l’enquête quantitative de la Dares et les remontées des conseils généraux. Les principaux motifs évoqués dans l’enquête ADF-Drees auprès des conseils généraux sont le souhait du référent unique, l’évolution de la situation du bénéficiaire et l’inadaptation de l’orientation initiale. Si les réorientations peuvent suggérer une certaine vitalité du fonctionnement des nouveaux processus, elles doivent néanmoins faire l’objet de vigilance pour en comprendre les ressorts.
 
@@ -2856,7 +2721,6 @@ Selon les représentants de Pôle emploi, les organisations locales en place ne 
 [^130]: 130 86 départements ont répondu à l’enquête ADF-Drees dans les 5 mois suivant l’envoi du questionnaire en septembre 2010. Les trois quarts ont répondu dans les 3 mois à compter de l’envoi.
 
 <!-- p. 108 -->
-<!-- pied-page: 108 -->
 
 Dans ce contexte, Pôle emploi et les conseils généraux ont expérimenté des modalités d’accompagnement global dans le cadre du « plan de simplification du rSa » (mesure n°9). Les premiers résultats de ces expérimentations permettent de préciser les modalités et conditions de réussite de ce type d’accompagnement (encadré 5.3 et annexe 4). Deux types de modèles d’accompagnement global présentant des degrés d’intégration variables peuvent être distingués : un accompagnement « articulé » avec un référent unique qui peut avoir recours à un correspondant de l’autre sphère ou un accompagnement « intégré » assuré par un binôme de référents professionnel et social ou bien par un accompagnateur professionnel ayant à sa disposition un pool d’expertise. L’expérimentation montre la nécessité de bien cibler la population concernée par chaque type d’accompagnement. Quelles que soient les modalités retenues, la qualité du partenariat établi entre les divers acteurs concernés reposant notamment sur une meilleure connaissance réciproque apparaît comme un préalable pour que ce type d’approche fonctionne.
 
@@ -2867,7 +2731,6 @@ Dans ce contexte, le suivi effectif par un référent unique n’est vraisemblab
 Enfin, la systématisation de la contractualisation entre le bénéficiaire et la collectivité ne semble pas encore effective au vu des premiers résultats disponibles (chapitre 6).
 
 <!-- p. 109 -->
-<!-- pied-page: 109 -->
 
 Encadré 5.3 : Le plan de simplification du rSa de juillet 2010
 
@@ -2896,7 +2759,6 @@ Dans la perspective de fluidifier le dialogue entre les différents acteurs, ont
 - Un Comité de pilotage des échanges d’information (CPEI) dont l’objectif est d’améliorer la compréhension des données, corriger les dysfonctionnements éventuels et envisager des développements informatiques nouveaux (Mesure 7). Ce Comité se compose de représentants de dix départements, la DGCS, Pôle emploi, la Cnaf et la CCMSA, l’ADF et l’UNCCAS, et s’appuie sur six groupes de travail pour élaborer des actions. À titre d’exemples, a vu le jour grâce à ces travaux, un site Extranet Cnaf et CCMSA, dédié aux échanges de données. Ce site est actuellement en cours de généralisation à l’ensemble des départements.
 
 <!-- p. 110 -->
-<!-- pied-page: 110 -->
 
 - Par ailleurs, suivi dans le cadre de ce CPEI, un projet de décret, dont la publication est prévue pour la fin de l’année 2011 après examen par le Conseil d’Etat, et avec un avis favorable de la CNIL, vise à autoriser la création d’échanges de données, notamment entre Pôle emploi et les départements relatifs à l’orientation et l’accompagnement des bénéficiaires du rSa.
 
@@ -2913,7 +2775,6 @@ Le législateur a prévu un double système d’attribution de l’Apre. D’un 
 Dans les sept départements enquêtés par Geste pour le compte de la DGCS, l’aide personnalisée de retour à l’emploi (Apre) déconcentrée apparaît comme une aide relativement souple, réactive, et simple à activer (annexe 14). L’Apre constitue une enveloppe non négligeable, qui apporte des moyens supplémentaires pour couvrir en partie les besoins engendrés par toute reprise d’activité (mobilité, garde d’enfants, présentation de soi…). Á ce titre, et plus encore sur les départements qui ont fait un travail de mise en cohérence de l’Apre départementale par rapport à l’Apre nationale, elle a permis de démultiplier les moyens et « d’étendre » les aides de droit commun (essentiellement de Pôle emploi et de la Caf) en apportant des compléments de financement ou en augmentant les plafonds d’attribution. L’Apre (déconcentrée comme nationale) a enfin donné de la lisibilité et de la visibilité aux aides à la reprise d’activité pour les bénéficiaires, ces aides étant auparavant « fondues » dans les aides de droit commun de Pôle emploi ou des conseils généraux. Ce faisant, elle a notamment permis à certains conseils généraux de redéployer leurs aides antérieures au sein de l’enveloppe Apre – mobilisée en priorité pour les besoins relatifs à une reprise d’activité, alors que les fonds départementaux « classiques » étaient recentrés sur les problématiques purement sociales ou pour des bénéficiaires « hors cadres ».
 
 <!-- p. 111 -->
-<!-- pied-page: 111 -->
 
 Sur l’ensemble des départements ayant fait l’objet de l’étude de Geste, il ressort que la mobilité, en premier lieu, mais aussi la formation de courte durée131, ou encore l’achat d’équipements professionnels et l’aide au lancement d’activité pour les auto-entrepreneurs, sont les principaux motifs de mobilisation de l’Apre.
 
@@ -2930,7 +2791,6 @@ Par ailleurs, l’Apre devait selon le législateur être définie en cohérence
 [^131]: 131 Il s’agit de financement de formation « certifiantes » et courtes, permettant de confirmer un accès à l’emploi rapide. Cette pratique a été observée avant que ne soit publiée la circulaire sur l’Apre qui en interdit l’utilisation pour financer la formation mais précise qu’« il peut être envisagé que l’Apre permette de financer le montant des frais de formation restant à charge du bénéficiaire, si le financement principal de la formation a été pris en charge » (Circulaire interministérielle - n° DGCS/ SD1C/DGEFP/2010/404 du 16 décembre 2010 relative aux conditions et modalités de prescription de l'aide personnalisée de retour à l'emploi (Apre)).
 
 <!-- p. 112 -->
-<!-- pied-page: 112 -->
 
 Autre constat, le diagnostic initial aurait dû porter non seulement sur les aides mais également sur les services existants pour mieux adapter l’Apre aux réalités territoriales. Si l’Apre déconcentrée peut en effet proposer une prise en charge des frais de garde, elle ne peut agir sur l’existence d’une offre de garde adaptée, par exemple en termes d’horaires atypiques, aux besoins des bénéficiaires du rSa.
 
@@ -2949,7 +2809,6 @@ Les MSA, qui interviennent pour l’instruction administrative sur le champ agri
 [^132]: 132 La loi de décentralisation du RMI de 2003 a étendu les délégations de compétence de la Caf en lui confiant notamment la prise en charge de services supplémentaires (comme l’instruction administrative), la gestion du RMA et du contrat d’avenir, l’adaptation des modalités de contrôles, la redéfinition du cadre des échanges d’informations statistiques, etc. [C. Avenel, S. Donnée, O. Sautory (2008)]. 133 Fin 2006, 85 % des conseils généraux ont signé au moins un accord avec l’ANPE, contre 40 % début 2005 [C. Avenel, S. Donnée, O. Sautory (2008)] .
 
 <!-- p. 113 -->
-<!-- pied-page: 113 -->
 
 Conformément aux objectifs fixés par la loi, Pôle emploi occupe une place essentielle dans le dispositif rénové. Il est un partenaire important des conseils généraux à toutes les étapes : préparation et étude de l’orientation des bénéficiaires, accompagnement professionnel, participation aux équipes pluridisciplinaires, gouvernance des Pactes territoriaux d’insertion (PTI) …
 
@@ -2968,7 +2827,6 @@ Dans leur grande majorité, les départements ont souhaité exercer un rôle de 
 Par ailleurs, les conseils généraux consolident leur capacité d’analyse et d’expertise en développant les pratiques évaluatives, les démarches innovantes ou les expérimentations. Un enjeu important pour eux est de disposer d’un diagnostic d’ensemble sur les actions menées, afin d’en assurer la cohérence et d’améliorer le contenu de l’offre d’insertion proposée. L’évaluation des politiques d’insertion dans les départements se développe ainsi fortement, même si cette mission avait été introduite dès la circulaire du 9 mars 1989 dans les missions du conseil départemental d’insertion. Plus de sept départements sur dix déclarent avoir mis en place des évaluations sur le rSa, le plus souvent quantitatives et qualitatives, en associant leurs partenaires locaux.
 
 <!-- p. 114 -->
-<!-- pied-page: 114 -->
 
 ### 1.2.3°) Des restructurations visibles sans être de grande ampleur
 
@@ -2987,7 +2845,6 @@ Dès 2009, Pôle emploi a commencé à faire évoluer son système d’informati
 [^134]: 134 L’enquête de l’ADF et de la Drees sur la mise en œuvre du rSa auprès des conseils généraux s’est plus précisément déroulée entre les mois de septembre 2010 et février 2011. 135 Au-delà de l’accroissement du nombre de partenaires concernés par les échanges de données, le contenu des informations échangées s’est également enrichi.
 
 <!-- p. 115 -->
-<!-- pied-page: 115 -->
 
 Pôle emploi (LrSa DE). Les applicatifs étaient en cours de consolidation en 2011 dans la perspective de pouvoir échanger avec les autres opérateurs (Caf et MSA).
 
@@ -3006,7 +2863,6 @@ Ces priorités étaient déjà visibles la veille de la création du rSa : en pa
 [^136]: 136 Le conseil régional, acteur important en matière de formation, apparaît signataire du PTI dans 79 % des départements qui ont signé un pacte ou qui sont sur le point de le faire prochainement.
 
 <!-- p. 116 -->
-<!-- pied-page: 116 -->
 
 Il est encore trop tôt pour évaluer l’impact effectif des PTI. Plus de la moitié (55 %) des pactes signés en 2009 et 2010 avaient une durée de 3 à 4 ans et s’inscrivent donc dans un horizon de moyen terme. L’un des enjeux de cette évaluation sera d’apprécier dans quelle mesure les PTI ont effectivement permis de réduire les cloisonnements et notamment d’améliorer l’articulation des compétences entre régions et départements pour la formation professionnelle des bénéficiaires du rSa.
 
@@ -3025,7 +2881,6 @@ Au final, fin 2010, seuls 13 % des départements déclaraient n’avoir prévu a
 [^137]: 137 Dans le cadre du RMI, les CLI avaient le rôle d’animation territoriale du dispositif d’insertion (évaluer les besoins des bénéficiaires et l’offre d’insertion, proposer un programme local d’insertion, donner un avis sur les suspensions, etc.). 138 Dans quelques départements, les bénéficiaires sont représentés par des associations, comme le permet la loi.
 
 <!-- p. 117 -->
-<!-- pied-page: 117 -->
 
 ### 1.4.2°) Les bénéficiaires portent un jugement contrasté sur le principe de leur participation
 
@@ -3044,7 +2899,6 @@ Plus généralement, il ressort de ces travaux que la participation aux équipes
 [^139]: 139 La DGCS a mandaté cinq organismes (Agence nouvelle des solidarités actives (Ansa) , ATD-Quart Monde, fédération nationale des associations d’accueil et de réinsertion sociale (FNARS), Mission régionale d’information sur l’exclusions en Rhône-Alpes (MRIE), UNIOPSS)) pour conduire l’analyse dans huit départements. Onze EPD ont été rencontrées entre juin et septembre 2011.
 
 <!-- p. 118 -->
-<!-- pied-page: 118 -->
 
 ### 2°) Le bilan financier du rSa
 
@@ -3069,7 +2923,6 @@ Faute de données disponibles et adéquates, ce montant de dépenses courantes g
 - les dépenses d’orientation des bénéficiaires du rSa par Pôle emploi non financées par les conseils généraux,
 
 <!-- p. 119 -->
-<!-- pied-page: 119 -->
 
 - les dépenses d’accompagnement de droit commun engagées par Pôle emploi pour les bénéficiaires du rSa orientés vers Pôle emploi.
 
@@ -3080,7 +2933,6 @@ Sources : Cnaf, MSA, Pôle emploi, DGCS, Enquête Drees sur les dépenses d'aide
 (1)  Caf (droits constatés) ; MSA (encaissements -décaissements). (2)  Les primes versées par les Caf uniquement. Les primes au titre du RMI et du rSa ne peuvent être distinguées. La prime de solidarité active est comprise dans ce montant. (3)  En 2008, les dépenses d’expérimentation du rSa adossées à l’API pour le régime agricole sont comprises dans la ligne API. En 2010, elles figurent bien dans les dépenses d’expérimentation du rSa. (4)  La partie socle des allocations perçues par les allocataires du rSa socle+activité est comptabilisée dans le rSa socle, la partie activité dans le rSa activité.
 
 <!-- p. 120 -->
-<!-- pied-page: 120 -->
 
 (5)  Les dépenses d’insertion globales comprennent la contribution de Pôle emploi aux équipes pluridisciplinaires. (6)  Il s’agit à la fois des contrats donnant lieu à un cofinancement État/Conseil général et des contrats intégralement pris en charge par l’État. (7) Pour information, le coût de l’accompagnement de droit commun pour tous les bénéficiaires du rSa demandeurs d’emploi a été estimé par Pôle emploi à 562 millions d’euros (section 2.1.6°)). (8) Les frais relatifs au paiement et à l’ouverture du droit des Caf intègrent également le coût associé au rSa jeunes qui ne peut être dissocié. (9)  Il est question ici de la gestion du 1er contact et de l’instruction administrative des dossiers de rSa socle. (10) Il s’agit essentiellement du recueil des données socioprofessionnelles dans le cadre de l’appui à l'orientation.
 
@@ -3105,7 +2957,6 @@ Les frais de gestion et d’instruction administrative des Caf, premiers service
 [^140]: 140 Transfert et non plus extension, suite à la requalification par le Conseil constitutionnel dans sa dans sa décision du 30 juin 2011.
 
 <!-- p. 121 -->
-<!-- pied-page: 121 -->
 
 - au paiement et à l’ouverture du droit (liquidation, nouveaux allocataires142 (51 millions d’euros),
 
@@ -3132,39 +2983,34 @@ Pôle emploi a consommé en crédits « Apre nationale » 17 millions d’euros 
 [^141]: 141 Les éléments méthodologiques sont détaillés dans le dossier de la Cnaf portant sur le bilan des frais de gestion pour l’année 2010. 142 Il n’est pas possible de dissocier le coût relatif au paiement et à l’ouverture du droit des bénéficiaires du rSa jeunes. 143 Il s’agit pour ce dernier poste de dépenses du coût de l’instruction administrative du rSa socle, la Cnaf ne disposant pas d’informations permettant d’affecter un volume à l’activité de gestion du 1er contact et de l’instruction administrative des bénéficiaires du rSa activité. L’instruction des dossiers de rSa activité étant facultative, les bénéficiaires concernés doivent seulement enregistrer leur demande auprès des organismes habilités. Toutefois, une instruction peut être réalisée à la demande de l’allocataire. 144 A l’ouverture du droit du rSa d’un allocataire, il se peut que l’agent Caf traite également à sa suite l’ouverture d’un autre dossier de prestations familiales (hors rSa) pour faire valoir ses droits à ces prestations.
 
 <!-- p. 122 -->
-<!-- pied-page: 122 -->
 
 En 2010, 55,5 % de l’enveloppe budgétaire dédiée à l’Apre déconcentrée a été consommé, soit 55,5 millions d’euros (tableau 5.3), au profit d’environ 94 000 bénéficiaires du rSa pour un montant moyen de 544 euros.
 
 Si la montée en charge de l’Apre s’est accélérée en 2010, après un lent démarrage en 2009, le budget prévu pour ce dispositif reste encore sous consommé du fait de modalités complexes de mise en œuvre et du contexte conjoncturel très dégradé sachant que le cadre législatif en restreint l’accès aux bénéficiaires du rSa socle soumis aux « droits et devoirs » et en reprise d’activité restrictif (cf. supra).
 
-### Tableau 5.2 : Les dépenses de l’Apre nationale en 2010
-
 <!-- tableau id=p122-t217 pages=122 -->
-Tableau 5.2 : Les dépenses de l’Apre nationale en 2010
+- **Titre** : Tableau 5.2 : Les dépenses de l’Apre nationale en 2010
 
 |  | Consommation en millions | Nombre d'aides versées en milliers | Nombre de bénéficiaires en milliers |
 | --- | --- | --- | --- |
 | Aides et mesures de droit commun | 5 | 22 | 8 |
 | Actions innovantes | 12 | 24 | 19 |
 | Total | 17 | 46 | 27 |
+
+- **Source** : DGCS et Pôle emploi. Lecture : 45 500 aides ont été versées aux bénéficiaires du rSa (brSa) en 2010 on été versées à 27 000. 27 000 bénéficiaires du rSa pour un montant global de 17 millions d’euros.
 <!-- /tableau -->
 
-Sources : DGCS et Pôle emploi. Lecture : 45 500 aides ont été versées aux bénéficiaires du rSa (brSa) en 2010 on été versées à 27 000. 27 000 bénéficiaires du rSa pour un montant global de 17 millions d’euros.
-
-### Tableau 5.3 : Les dépenses de l’Apre déconcentrée
-
 <!-- tableau id=p122-t406 pages=122 -->
-Tableau 5.3 : Les dépenses de l’Apre déconcentrée
+- **Titre** : Tableau 5.3 : Les dépenses de l’Apre déconcentrée
 
 | Années | Budget appelé en millions | Consommation › Montant, en millions | Consommation › % |
 | --- | --- | --- | --- |
 | 2009 | 53,9 | 8,4 | 15,5 |
 | 2010 | 100,2 | 55,5 | 55,4 |
 | Total | 154,1 | 63,9 | 41,5 |
-<!-- /tableau -->
 
-Source : DGCS.
+- **Source** : DGCS.
+<!-- /tableau -->
 
 ### 2.1.4°) Les dépenses d’insertion
 
@@ -3175,7 +3021,6 @@ Les dépenses d’insertion des conseils généraux (hors contrats aidés) sont 
 [^145]: 145 La part des crédits d’insertion pourrait apparaitre un peu en retrait par rapport à l’ancienne l’obligation pour les départements de consacrer 17 % au moins de leurs dépenses d’allocations à l’insertion, obligation supprimée par la loi du 18 décembre 2003 portant décentralisation du RMI et créant le RMA.
 
 <!-- p. 123 -->
-<!-- pied-page: 123 -->
 
 En revanche, faute de données disponibles, les dépenses d’insertion qui restent financièrement à la charge des acteurs autres que les conseils généraux ne figurent pas dans le total recensé ici. Il est peu aisé d’estimer ces coûts dans la mesure où les références de calculs et les modes de rétributions des MSA et CCAS varient significativement d’un département à l’autre. Des enquêtes de structure fournissent cependant de l’information contextuelle qui permet d’apprécier la fraction des acteurs qui reçoit une contribution du conseil général (section 2.1.6).
 
@@ -3194,7 +3039,6 @@ Ce questionnaire recense les dépenses de fonctionnement d’Action sociale (fon
 Les dépenses liées au rSa sont celles qui figurent dans la sous-fonction 5-6 des comptes administratifs et comprennent l’ensemble des dépenses (allocations et insertion) afférentes à ce poste.
 
 <!-- p. 124 -->
-<!-- pied-page: 124 -->
 
 On considère que tout ce qui ne relève pas des dépenses d’allocations sont des dépenses d’insertion dans lesquelles sont inclues :
 
@@ -3229,7 +3073,6 @@ Ce montant de dépenses courantes global est toutefois sous estimé des coûts d
 [^146]: 146 Les MSA sont services instructeurs dans 98% des départements de France métropolitaine, selon l’enquête ADF-Drees. Moins de 5% des dossiers sont instruits dans 80% des départements, entre 5 et 20% dans 20% des départements.
 
 <!-- p. 125 -->
-<!-- pied-page: 125 -->
 
 - une partie des dépenses d’orientation de Pôle emploi : 60 % des participations de Pôle emploi à l’orientation des bénéficiaires du rSa se font à titre gracieux (sachant que dans la moitié des départements, Pôle emploi participe à l’orientation des nouveaux bénéficiaires du rSa),
 
@@ -3248,7 +3091,6 @@ L’intégration dans le coût du rSa de l’ensemble de ces dépenses d’accom
 [^147]: 147 Au sein de l’offre de service de droit commun, dont peut bénéficier tout demandeur d’emploi, le suivi mensuel personnalisé représente un tiers de ce montant, l’accueil et l’inscription 24 %, les prestations internes ou sous traitées (ateliers, accompagnement, évaluation, etc.) 19 % et les aides aux demandeurs d’emploi (dont aides à la formation gérées par Pôle emploi) 24 %. 148 Elles sont comprises dans les dépenses d’insertion des conseils généraux puisqu’elles font l’objet d’un conventionnement.
 
 <!-- p. 126 -->
-<!-- pied-page: 126 -->
 
 Cependant, l’exercice présenté ici portant sur les dépenses courantes et non sur le différentiel de coût, il serait souhaitable d’intégrer les dépenses effectuées pour tous les bénéficiaires orientés et suivis par Pôle emploi. En effet, du point de vue de la loi, les bénéficiaires orientés vers Pôle emploi sont suivis dans le cadre du rSa. Les dépenses engagées par Pôle emploi pour les suivre doivent donc être intégrées dans le coût du rSa et ce d’autant plus que cette orientation vers Pôle emploi décharge le conseil général de leur accompagnement. Selon l’enquête quantitative de la Dares, la part des bénéficiaires du champ des « droits et devoirs » ayant, début 2011, leur référent unique à Pôle emploi est comprise entre 10 et 22 %149. Toutefois, ne sachant pas si ces bénéficiaires ont les mêmes caractéristiques que les autres bénéficiaires du rSa inscrits à Pôle emploi, et donc s’ils bénéficient d’un accompagnement différent, il n’est pas possible de déduire du nombre de bénéficiaires du rSa déclarant avoir Pôle emploi comme référent unique et du chiffrage global de Pôle emploi les dépenses d’accompagnement de droit commun engagées pour eux. L’amélioration en cours des systèmes d’information devrait à terme permettre d’estimer ce poste important dans les dépenses d’insertion au titre du rSa.
 
@@ -3263,12 +3105,9 @@ Pour Pôle emploi, ces dépenses pour un montant de 1,7 millions d’euros en 20
 [^149]: 149 Sur les 52 % des bénéficiaires du le champ des « droits et devoirs » déclarant avoir un référent unique, 20 % disent être suivis par Pôle emploi. Par ailleurs, 12 % des bénéficiaires déclarent être suivis régulièrement par Pôle emploi sans pour autant identifier leur conseiller Pôle emploi comme leur référent unique.
 
 <!-- p. 127 -->
-<!-- pied-page: 127 -->
-
-### Tableau 5.4 : Les coûts d’installation du rSa
 
 <!-- tableau id=p127-t090 pages=127 -->
-Tableau 5.4 : Les coûts d’installation du rSa
+- **Titre** : Tableau 5.4 : Les coûts d’installation du rSa
 
 | En milliers d'euros | 2009 | 2010 | Cumulé |
 | --- | --- | --- | --- |
@@ -3281,9 +3120,9 @@ Tableau 5.4 : Les coûts d’installation du rSa
 | › - flux de données avec les Caf et les MSA | 32 |  |  |
 | › - courriers pour les bénéficiaires du RSA | 365 |  |  |
 | Total coûts d'installation du RSA (Caf, Pôle emploi) | 40 240 | 9 000 | 49 240 |
-<!-- /tableau -->
 
-Sources : Pôle emploi, Cnaf (2011).
+- **Source** : Pôle emploi, Cnaf (2011).
+<!-- /tableau -->
 
 ### 2.3°) Existe-t-il un différentiel de coût entre le rSa et les anciens dispositifs ?
 
@@ -3298,7 +3137,6 @@ Trois principales dépenses correspondent à des dépenses nouvelles sont de fai
 [^150]: 150 En prenant un taux de recours du rSa activité seul de 32 % tel qu’estimé dans le chapitre 2, le montant de rSa activité à imputer sur la PPE serait de l’ordre de 192 millions d’euros.
 
 <!-- p. 128 -->
-<!-- pied-page: 128 -->
 
 \2. le coût de l’Apre (73 millions d’euros).
 
@@ -3325,7 +3163,6 @@ Du fait de l’indisponibilité des données relatives aux effectifs en charge d
 Si l’on s’en tient aux dépenses d’insertion financées par les conseils généraux, leur évolution sur longue période livre quelques enseignements instructifs. Les dépenses d’insertion (y compris les contrats aidés) des conseils généraux ont baissé de 19 % entre 2008 et 2010 (graphique 5.1).
 
 <!-- p. 129 -->
-<!-- pied-page: 129 -->
 
 ### Graphique 5.1 : L’évolution des dépenses d’insertion des conseils généraux en France métropolitaine de 1996 à 2010
 
@@ -3340,12 +3177,10 @@ Cette baisse, qui n’a pas d’équivalent par le passé, pourrait pour partie 
 [^151]: 151 Voire 38 % si l’on tient compte des contrats expérimentaux.
 
 <!-- p. 130 -->
-<!-- pied-page: 130 -->
 
 Il se peut que le redéploiement de certaines aides antérieures au sein de l’enveloppe Apre financée par l’État, comme signalé au point 1.1.3 du présent chapitre, ait pu contribuer également à la réduction des dépenses d’insertion (hors contrats aidés) des conseils généraux. En fonction de la fréquence de cette pratique, qu’il n’est pas possible d’évaluer à ce stade, leurs dépenses d’insertion ont pu ainsi être plus ou moins réduites des montants déployés dans l’Apre.
 
 <!-- p. 131 -->
-<!-- pied-page: 131 -->
 
 ### Chapitre 6 : Le parcours d’insertion des bénéficiaires du rSa
 
@@ -3364,7 +3199,6 @@ Le passage du droit au RMI ou à l’API vers le rSa s’est très bien opéré.
 La quasi-totalité des bénéficiaires « basculés » du RMI-API vers le rSa n’ont rencontré aucune difficulté durant la phase d’instruction de leur demande, selon l’enquête qualitative menée par le Crédoc pour le compte de la Drees entre mai et octobre 2010 (encadré 6.1). En effet, le basculement s’est effectué de façon automatique et la continuité des droits a été assurée. La plupart des bénéficiaires déclarent avoir reçu un courrier émanant le plus souvent du département ou de la Caf les informant du passage du RMI ou de l’API au rSa et précisant que le bénéficiaire n’avait aucune démarche particulière à entreprendre. Lorsque le basculement a occasionné des démarches particulières (attestation de situation et production de pièces justificatives), celles-ci ont été généralement prises en charge ou accompagnées par le référent social (ex-référent RMI ou travailleur social de secteur).
 
 <!-- p. 132 -->
-<!-- pied-page: 132 -->
 
 Les nouveaux entrants dans le dispositif rSa interrogés par le Crédoc déclarent également fréquemment ne pas avoir rencontré de difficultés importantes lors de l’instruction de la demande. Globalement, la porte d’entrée du dispositif est bien identifiée par cette population. De nombreux bénéficiaires déclarent avoir cherché de l’information sur internet (essentiellement sur le site de la Cnaf) avant de contacter la Caf. L’information disponible en ligne est toutefois jugée complexe à comprendre et la plupart des personnes interrogées préfèrent dialoguer avec un professionnel. Elles ont donc pris contact directement auprès des services de la Caf après avoir identifié les documents nécessaires pour la constitution du dossier. Les moins autonomes se sont orientés spontanément vers « l’institution sociale » (conseil général, CCAS, Caf…) avec ou sans référent préalablement identifié. Les personnes en fin de droits d’une allocation chômage ont généralement été orientées par Pôle emploi vers le rSa152.
 
@@ -3385,7 +3219,6 @@ En complément des enquêtes mobilisées pour évaluer la gouvernance (encadré 
 [^152]: 152 Les éléments présentés ici ne portent que sur les personnes effectivement bénéficiaires de la prestation. Ils ne peuvent donc éclairer les difficultés rencontrées par les non-recourants (chapitre 2).
 
 <!-- p. 133 -->
-<!-- pied-page: 133 -->
 
 - Sur le champ des droits et devoirs, 200 bénéficiaires ont été interrogés lors d’entretiens individuels en face-à-face entre mai et octobre 2010 sur leur représentation du rSa, les phases d’inscription, d’instruction et d’orientation. Ces entretiens ont été suivis d’entretiens collectifs portant notamment sur les indus et la phase d’orientation. Les deux tiers des personnes ont peu être réinterrogées un an après, entre juin et septembre 2011. L’échantillon a été complété pour atteindre 200 interviews en face-à-face. Le questionnement était centré sur l’orientation et l’accompagnement. Des entretiens collectifs ont été conduits en octobre 2011 pour mettre en discussion les conclusions de l’analyse des entretiens individuels.
 
@@ -3404,7 +3237,6 @@ Dans les cinq départements enquêtés, l’orientation se fait automatiquement 
 Ainsi automatisée, l’orientation est une phase du parcours transparente pour l’ensemble des bénéficiaires relevant du périmètre des droits et devoirs. Très peu sont en capacité de restituer le sens de cette étape. Seuls quelques allocataires ont déclaré avoir rencontré une ou deux personnes ressources, dans les départements ayant prévu une rencontre pour les orientations difficiles. Ces entretiens se sont généralement bien déroulés. Ils ont permis de faire un réel diagnostic partagé de la situation du bénéficiaire et de lui faire prendre conscience des enjeux de l’orientation. Les personnes ayant pu bénéficier d’un entretien en apprécient le caractère mobilisateur. Cette prise de conscience est quasi absente pour le reste des bénéficiaires interrogés dans l’enquête qualitative.
 
 <!-- p. 134 -->
-<!-- pied-page: 134 -->
 
 Les bénéficiaires interrogés perçoivent mieux la phase d’orientation lorsque celle-ci a eu une incidence sur le parcours et l’accompagnement afférent. Les anciens bénéficiaires du RMI orientés vers l’accompagnement professionnel identifient d’autant mieux l’orientation que l’accompagnement a débuté. Ces personnes ont estimé l’accompagnement dans le dispositif RMI décevant, et formulent des attentes fortes concernant l’accompagnement vers l’emploi.
 
@@ -3421,7 +3253,6 @@ En 2006, la Drees a mené une enquête auprès des bénéficiaires du RMI fin 20
 On ne peut pour autant pas en conclure que les bénéficiaires du rSa sont moins fréquemment suivis par un référent unique que ceux qui bénéficiaient du RMI. Les trois quarts des bénéficiaires appartenant au champ des droits et devoirs déclarent être suivis régulièrement, qu’ils identifient ou non leur interlocuteur comme intervenant dans le cadre du rSa. En particulier, 12 % des bénéficiaires déclarent être suivis régulièrement par Pôle emploi, sans pour autant déclarer avoir un référent unique. Il se peut que certains bénéficiaires orientés vers Pôle emploi ne considèrent pas le suivi assuré par leur conseiller comme intervenant « dans le cadre du rSa », surtout s’ils se sont inscrits à Pôle emploi pour d’autres raisons et/ou avant la perception du rSa (encadré 6.2). Cette non-identification du conseiller Pôle emploi à un référent unique rSa peut être renforcée par la pratique des conseillers Pôle emploi qui se définissent avant tout comme des « conseillers personnels » et voient les bénéficiaires du rSa comme des « demandeurs d’emploi comme les autres » (annexe 13). La désignation de Pôle emploi comme référent dans le suivi étant vraisemblablement plus fréquente, la sous-identification du référent est peut-être plus marquée début 2011 qu’en 2006.
 
 <!-- p. 135 -->
-<!-- pied-page: 135 -->
 
 Encadré 6.2 : Plus du tiers des bénéficiaires du rSa socle sont inscrits à Pôle emploi fin 2010153
 
@@ -3438,22 +3269,21 @@ Parmi les 410 000 bénéficiaires du rSa socle seul inscrits à Pôle emploi fin
 [^153]: 153 Cet encadré reprend les résultats de A. Isel, S. Donné, F. Mathieu (2011). 154 Certains demandeurs d'emploi en décembre 2010 peuvent avoir exercé une activité au cours de ce mois et néanmoins bénéficier du rSa socle seul s'ils étaient sans emploi au cours des trois mois pris en compte dans leur dernière déclaration trimestrielle de ressource (DTR). De même, certains bénéficiaires du rSa activité seul peuvent être sans emploi, d'une part parce qu'ils peuvent avoir perdu un emploi qui leur procurait un revenu d'activité au cours de leur dernière DTR, d'autre part parce qu'ils peuvent être sans emploi et bénéficier du rSa activité seul du fait des revenus d'activité de leur conjoint.
 
 <!-- p. 136 -->
-<!-- pied-page: 136 -->
 
 Enfin, un bénéficiaire du rSa inscrit à Pôle emploi sur six perçoit une indemnisation au titre du chômage (tableau 6.1). Cette proportion de bénéficiaires indemnisés varie fortement selon la composante de rSa considérée. Ainsi, 28 % des bénéficiaires du rSa activité seul fin 2010 inscrits à Pôle emploi sont indemnisés au titre du chômage. Ils sont moitié moins nombreux parmi les bénéficiaires du rSa socle.
 
 Tableau 6.1 : Proportion de bénéficiaires du rSa au 31 décembre 2010 inscrits à Pôle emploi
 
 <!-- tableau id=p136-t250 pages=136 -->
-et part de ceux indemnisés au titre du chômage (en %)
+- **Titre** : et part de ceux indemnisés au titre du chômage (en %)
 
 |  | rSa socle non majoré | rSa socle majoré | Total rSa socle | rSa activité seul | rSa total |
 | --- | --- | --- | --- | --- | --- |
 | Inscrits à Pôle emploi | 35 | 23 | 34 | 26 | 32 |
 | dont indemnisés | 13 | 18 | 13 | 28 | 16 |
-<!-- /tableau -->
 
-Lecture : 34 % des bénéficiaires du rSa socle au 31 décembre 2010 sont inscrits à Pôle emploi, parmi lesquels 13 % sont indemnisés au titre du chômage. Champ : France métropolitaine. Source : Drees (ENIAMS).
+- **Lecture** : 34 % des bénéficiaires du rSa socle au 31 décembre 2010 sont inscrits à Pôle emploi, parmi lesquels 13 % sont indemnisés au titre du chômage. Champ : France métropolitaine. Source : Drees (ENIAMS).
+<!-- /tableau -->
 
 Si la part des bénéficiaires ayant un référent unique début 2011 est donc vraisemblablement comprise entre la moitié et les trois quarts, plusieurs éléments peuvent être avancés pour expliquer l’absence de progression du nombre de bénéficiaires dans cette situation. En particulier, les remontées des conseils généraux fin 2010 montrent que de nombreux bénéficiaires du rSa n’étaient pas encore orientés à cette date (40 % environ), du fait notamment des délais de mise en œuvre des nouvelles procédures (chapitre 5). Certains bénéficiaires ont par ailleurs pu être orientés mais n’avoir pas encore de référent unique désigné, suite notamment à des difficultés d’échanges d’informations entre les conseils généraux et Pôle emploi (chapitre5).
 
@@ -3464,7 +3294,6 @@ Le maintien d’une pluralité de contacts et de ressources ne favorise pas l’
 La personne identifiée, référent unique ou pas, est souvent perçue comme l’interlocuteur en charge des formalités administratives permettant le versement de l’allocation. Le renouvellement du contrat d’engagement réciproque ou l’actualisation du projet personnalisé d’accès à l’emploi (PPAE) sont en effet surtout perçus comme des actes administratifs nécessaires à la continuité du droit et ce, quel que soit le type de bénéficiaires (« entrants » ou « basculés ») ou le profil (en couple, avec ou sans enfant(s), familles monoparentales, personnes isolées).
 
 <!-- p. 137 -->
-<!-- pied-page: 137 -->
 
 ### 1.4°) Le taux de contractualisation n’a pas encore augmenté significativement et la nature d’engagement réciproque du contrat est encore peu perçue
 
@@ -3483,7 +3312,6 @@ D’après les réponses recueillies par l’enquête quantitative de la Dares d
 Pour les bénéficiaires interrogés par le Crédoc entre juin et septembre 2011, la signature du contrat n’était souvent associée à aucun engagement de leur part et apparaissait essentiellement nécessaire pour le versement de l’allocation. La partie devoir des « droits et devoirs » du bénéficiaire semblait ainsi se limiter le plus souvent à la formalisation administrative. Les notions de contrepartie, de contractualisation sur un engagement réciproque, de mobilisation vers l’autonomie n’étaient pas des concepts que les bénéficiaires s’étaient appropriés. La dimension d’engagement de l’outil d’accompagnement n’était ainsi que très peu perçue.
 
 <!-- p. 138 -->
-<!-- pied-page: 138 -->
 
 Très peu de bénéficiaires interrogés par le Crédoc énoncent précisément le contenu de leur contrat. Ils évoquent le plus souvent des thématiques larges et générales comme le logement ou l’accès à l’emploi. Pour les anciens bénéficiaires du RMI ou de l’API en particulier, il s’agit d’un contrat routinier composé de thèmes récurrents d’une année sur l’autre.
 
@@ -3498,7 +3326,6 @@ L’orientation, la désignation d’un référent unique et la contractualisati
 Pour évaluer l’ensemble du parcours d’insertion, il est utile d’analyser plus précisément le contenu de l’accompagnement et son éventuel effet sur la remobilisation des bénéficiaires. Il apparaît en particulier important d’évaluer, deux ans après la généralisation du rSa, si l’accompagnement s’est effectivement renforcé et si l’on peut considérer qu’il est davantage tourné vers l’emploi qu’auparavant.
 
 <!-- p. 139 -->
-<!-- pied-page: 139 -->
 
 ### 2.1°) Les bénéficiaires soumis aux droits et devoirs sont satisfaits de leur relation avec leur référent unique
 
@@ -3521,7 +3348,6 @@ Près d’un quart des bénéficiaires ont reçu une aide à l’insertion profe
 [^155]: 155 Soit 52 % des bénéficiaires du champ des « droits et devoirs ».
 
 <!-- p. 140 -->
-<!-- pied-page: 140 -->
 
 Les formations sont également une des actions proposées dans le cadre de l’accompagnement. Plus de la moitié des bénéficiaires sont sortis du système scolaire avec un niveau de formation inférieur ou égal au BEPC, les trois quarts d’entre eux n’ayant aucun diplôme. Depuis leur entrée dans le rSa, un quart des bénéficiaires dans le champ des « droits et devoirs » déclarent avoir bénéficié d’une formation, le plus souvent pour apprendre un nouveau métier (40 %) ou pour une remise à niveau (25 %).
 
@@ -3536,7 +3362,6 @@ Les bénéficiaires se déclarant suivis, que ce soit par un référent unique o
 La perception que les bénéficiaires ont de l’accompagnement peut différer assez sensiblement selon le type de parcours vers lequel ils ont été orientés (social ou professionnel) et selon le profil des bénéficiaires, notamment leur ancienneté dans les minima sociaux.
 
 <!-- p. 141 -->
-<!-- pied-page: 141 -->
 
 ### 2.3.1°) L’accompagnement professionnel : perçu comme mobilisateur pour les bénéficiaires suivis depuis peu par Pôle emploi, engendrant plus de scepticisme pour les plus anciens
 
@@ -3557,7 +3382,6 @@ Si les bénéficiaires nouvellement suivis par Pôle emploi mettent en avant le 
 [^156]: 156 Certaines des actions proposées par Pôle emploi sont déléguées à des prestataires pour leur mise en œuvre.
 
 <!-- p. 142 -->
-<!-- pied-page: 142 -->
 
 Les critiques les plus vives recueillies par le Crédoc sont formulées par les anciens bénéficiaires du RMI ou de l’API de plus de 35 ans. Leurs attentes se sont réduites au fil des années. Alternant les périodes d’activité, de perception d’allocations chômage et de minima sociaux depuis plusieurs années, ils déclarent subir une offre de services stéréotypée. Les bénéficiaires ont le sentiment, à chaque période de chômage, de revivre la même prescription de prestations, de réintégrer un circuit fermé sans perspective de sortie. Perçues comme déconnectées de leurs besoins, les prestations de Pôle emploi sont d’autant plus mal vécues qu’elles sont obligatoires. L’accompagnement vers l’emploi n’est plus vécu comme une aide mais comme un contrôle.
 
@@ -3576,7 +3400,6 @@ Très peu de bénéficiaires sont de fait dans une projection professionnelle ou
 L’examen des situations sociales et des parcours professionnels permet au Crédoc de distinguer quatre positionnements « types » des bénéficiaires orientés vers un parcours social vis-à-vis de l’accompagnement :
 
 <!-- p. 143 -->
-<!-- pied-page: 143 -->
 
 (i) Des bénéficiaires sans perspective professionnelle, sans attente vis-à-vis de l’accompagnement, avec une problématique sociale complexe (problèmes de santé, handicap, addiction, grande ancienneté dans le dispositif, problèmes de mobilité) : ces bénéficiaires sont peu sensibles à une idée de parcours et d’accompagnement, car sans espoir véritable de voir évoluer leur situation personnelle, et donc sans attente à l’égard du dispositif.
 
@@ -3593,7 +3416,6 @@ La loi généralisant le rSa pose implicitement le principe de l’existence de 
 Certains bénéficiaires interrogés par le Crédoc s’avèrent relativement proches de l’emploi même s’ils accusent une somme de fragilités difficilement prises en charge par un accompagnement exclusivement professionnel mais ne relevant pas d’un accompagnement social strict. Ces bénéficiaires formulent des attentes en termes de suivi ciblées sur un accompagnement mixte. D’autres déclarent, pour leur part, déjà disposer d’un accompagnement socioprofessionnel, ou plutôt d’un double accompagnement.
 
 <!-- p. 144 -->
-<!-- pied-page: 144 -->
 
 Tel est le cas, notamment, des bénéficiaires suivis par les PLIE. Ceux-ci mettent souvent l’accent sur le caractère « intensif », plutôt dense de l’accompagnement qui mêle activation professionnelle (travail sur le projet, sur les capacités…) et écoute perçue comme attentive et personnalisée. La réactivité, via la fréquence des rendez-vous (toutes les deux semaines) semble appréciée. L’idée d’un même lieu pour travailler la problématique professionnelle et traiter les difficultés sociales ou administratives séduit particulièrement ces bénéficiaires qui évoquent une action efficace, un accès à l’information plus immédiat, plus aisé.
 
@@ -3606,7 +3428,6 @@ Quelques allocataires orientés vers un accompagnement social et interrogés par
 Un nombre non négligeable de bénéficiaires expriment ainsi un besoin d’accompagnement socioprofessionnel qu’il soit formellement organisé par le département ou plus « implicite », notamment ceux orientés vers un accompagnement professionnel.
 
 <!-- p. 145 -->
-<!-- pied-page: 145 -->
 
 2.4°) Certains freins à la reprise d’emploi sont difficilement levés par l’accompagnement ou l’Apre
 
@@ -3625,7 +3446,6 @@ La loi prévoit que tout bénéficiaire du rSa, même en dehors du champ des dro
 [^157]: 157 Certaines problématiques de santé ou de logement demandent toutefois un suivi long et ne sont pas facilement levées par l’accompagnement individuel (section 2.2).
 
 <!-- p. 146 -->
-<!-- pied-page: 146 -->
 
 ### 3.1°) Des bénéficiaires rarement accompagnés…
 
@@ -3640,7 +3460,6 @@ Enfin, seule une part extrêmement faible des bénéficiaires du rSa activité s
 Les deux tiers des bénéficiaires hors du champ des droits de devoirs ne souhaitent pas être accompagnés dans leur parcours professionnel. Une personne sur six est déjà accompagnée dans le domaine professionnel et le sixième restant aimerait être accompagné, notamment dans la recherche d’emploi pour trouver un emploi mieux rémunéré, ou à temps complet, pour suivre une formation ou pour des aides dans les formalités administratives.
 
 <!-- p. 147 -->
-<!-- pied-page: 147 -->
 
 ### Bibliographie
 
@@ -3679,7 +3498,6 @@ Deroyon T., Hennion M., Maigne G., Ricroch L. (2009), « L’influence des incit
 Domingo P., Donné S. (2011), « La mise en place du Rsa dans les caisses d’allocations familiales », L’e-ssentiel, n°114, octobre, 2011.
 
 <!-- p. 148 -->
-<!-- pied-page: 148 -->
 
 Donné S., Isel A., Mathieu F. (2011), « Les allocataires du rSa fin juin 2011 et leurs trajectoires », Etudes et résultats, Drees, n° 782.
 
@@ -3720,7 +3538,6 @@ Terracol A. (2002), « Coûts de perception et taux de non-recours aux prestatio
 van Oorscht W. (1996), « Les causes du non recours », Recherches et Prévisions, n°43.
 
 <!-- p. 149 -->
-<!-- pied-page: 149 -->
 
 Vial B. (2010), « Mesurer le non recours : problème politique et question scientifique », Mémoire de Master, Institut d’études politiques de Grenoble.
 
@@ -3729,7 +3546,6 @@ Warin P. (2010), « Le non recours s’accroît avec le cumul des précarités �
 Warin P. (2011), « Le non-recours par désaccord. Welfare stigma et catégorie du non-recours », in Jaegger M. (dir). Construire des catégories, sortie des catégorisations. Paris, Dunod.
 
 <!-- p. 150 -->
-<!-- pied-page: 150 -->
 
 ### Annexes
 

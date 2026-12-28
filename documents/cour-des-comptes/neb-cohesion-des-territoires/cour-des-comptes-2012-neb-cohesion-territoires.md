@@ -157,10 +157,8 @@ Il apparaît donc que la politique du logement n’est que partiellement mise en
 
 ### A - L’exécution des crédits de la mission en 2012
 
-#### 1 - Les crédits consommés au regard des crédits initiaux
-
 <!-- tableau id=p008-t269 pages=8 -->
-1 -  Les crédits consommés au regard des crédits initiaux
+- **Titre** : 1 -  Les crédits consommés au regard des crédits initiaux
 
 | Autorisations d'engagements | Programme | Programme | Programme | Programme |  |
 | --- | --- | --- | --- | --- | --- |
@@ -320,10 +318,8 @@ Certaines dépenses de fonctionnement (cas du numéro unique de demandeur de log
 
 ### B - Les dépenses d’intervention (titre 6)
 
-#### 1 - Caractérisation
-
 <!-- tableau id=p016-t225 pages=16 -->
-1 -  Caractérisation
+- **Titre** : 1 -  Caractérisation
 
 | en M€ | Montant 2012 |
 | --- | --- |
@@ -339,16 +335,14 @@ Certaines dépenses de fonctionnement (cas du numéro unique de demandeur de log
 | autres dépenses | 83,5 |
 | Total dépenses discrétionnaires | 1 934,6 |
 | Total des dépenses d’intervention | 7 859,8 |
-<!-- /tableau -->
 
-Source : calculs Cour
+- **Source** : calculs Cour
+<!-- /tableau -->
 
 Les dépenses d’intervention de la mission peuvent, aux trois-quarts, être qualifiées de dépenses de guichet, le reste étant des dépenses discrétionnaires.
 
-#### 2 - Evolution des dépenses d’intervention depuis 2010
-
 <!-- tableau id=p016-t499 pages=16 -->
-2 -  Evolution des dépenses d’intervention depuis 2010
+- **Titre** : 2 -  Evolution des dépenses d’intervention depuis 2010
 
 | en M€ | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- |
@@ -364,9 +358,9 @@ Les dépenses d’intervention de la mission peuvent, aux trois-quarts, être qu
 | autres dépenses | 98,5 | 74,1 | 83,5 |
 | Total dépenses discrétionnaires | 2 237,2 | 2 103,8 | 1 934,6 |
 | Total des dépenses d’intervention | 8 056,0 | 7 860,8 | 7 859,8 |
-<!-- /tableau -->
 
-Source : calculs Cour
+- **Source** : calculs Cour
+<!-- /tableau -->
 
 Pour le programme 109, entre 2010 et 2012, la subvention d’équilibre versée est passée de 5 553 M€ à 5 734 M€, soit une augmentation de 181 M€. Cela s’explique par deux phénomènes concomitants : une augmentation très significative des prestations APL (+
 
@@ -414,9 +408,9 @@ Le fascicule voies et moyens annexé au projet de loi de finances 2012 recensait
 | dispositif Robien | 455 | 415 | 455 | 0 |
 | dispositif Scelllier | 240 | 430 | 450 | 210 |
 | dispositif Scellier intermédaiire | 120 | 220 | 225 | 105 |
-<!-- /tableau -->
 
-Source : documents annexés aux projets de loi de finances pour 2012 et 2013
+- **Source** : documents annexés aux projets de loi de finances pour 2012 et 2013
+<!-- /tableau -->
 
 Quelques dépenses fiscales voient leur coût prévisionnel pour 2012 significativement réévalué dans le fascicule annexé au PLF 2013, notamment le crédit d’impôt pour intérêts d’emprunt, à hauteur de 275 M€ : ce dispositif a été supprimé en LFI 2011, dans le cadre de la réforme des aides à l’accession à la propriété, au profit du PTZ +, mais il était possible d’en bénéficier jusqu’en septembre 2011 ; le nombre de bénéficiaires a été réévalué de 1 450 000 à 1 994 300 fin 2011, majorant les prévisions de dépense pour 2012 (2100 M€ en PLF 2013 contre 1825 M€ en PLF 2012) ; le coût du dispositif ne commencera à décroître qu’en 2013.
 

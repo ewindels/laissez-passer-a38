@@ -31,7 +31,6 @@ errata: []
 # 2027
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 # Table des matières
 
@@ -63,7 +62,6 @@ errata: []
 
 <!-- p. 5 -->
 <!-- entete-page: L’investissement public -->
-<!-- pied-page: 5 -->
 
 L’investissement public est traditionnellement mesuré par la formation brute de capital fixe (FBCF). Cet agrégat de comptabilité nationale comprend les actifs corporels, tels que les machines et les bâtiments, ainsi que des actifs incorporels, tels que les retombées de la recherche & développement (R&D). C’est dans cette acception de l’investissement public que s’inscrit ce document.
 
@@ -85,7 +83,6 @@ La loi oblige dans un premier temps les projets d’investissement civil financ�
 
 <!-- p. 6 -->
 <!-- entete-page: Les grands projets d’investissement, dont le seuil caractéristique a été fixé à 100 M € de financement de l’État, font l’objet d’une procédure d’évaluation plus poussée, sous la forme d’une contre-expertise indépendante de l’évaluation socio-économique préalable. Cette procédure est coordonnée par le SGPI qui sélectionne des experts sur des critères de qualification ainsi que d’impartialité vis-à-vis dudit projet. Ces derniers vérifient et -->
-<!-- pied-page: 6 -->
 
 précisent les méthodes ainsi que les résultats de l’évaluation socio-économique préalable et donc du projet dans son ensemble. Cette procédure doit également intervenir avant le début de réalisation du projet.
 
@@ -109,13 +106,11 @@ Cette annexe comprend trois parties :
 
 <!-- p. 7 -->
 <!-- entete-page: PREMIÈRE PARTIE : Les investissements financés par l’État, ses établissements publics, ses -->
-<!-- pied-page: 7 -->
 
 ### établissements de santé, et les structures de coopération sanitaire.
 
 <!-- p. 8 -->
 <!-- entete-page: 1. Volumétrie de l’investissement public en France -->
-<!-- pied-page: 8 -->
 
 Les comptes nationaux permettent de connaître la « formation brute de capital fixe » (FBCF) des administrations publiques, qui est constituée des acquisitions, nettes des cessions, d’actifs corporels et, depuis l’adoption du système européen de comptes nationaux de 2010, d’actifs incorporels, notamment les retombées de la R&D. La comptabilité nationale a pour périmètre les dépenses des administrations publiques, ce qui exclut les entreprises publiques du secteur marchand, définies comme toutes celles ayant un montant de ventes qui s’élève à plus de la moitié des coûts de l’entreprise. Ainsi, des entreprises telles qu’EDF n’en sont pas incluses, bien que SNCF Réseau ait été classé dans les APU suite à un changement de base par l’INSEE en mars 2024.
 
@@ -147,7 +142,6 @@ par un volontarisme économique important de la part des acteurs publics.
 
 <!-- p. 9 -->
 <!-- entete-page: Par ailleurs, la France se caractérise par un niveau important d’investissement public par rapport à ses voisins : en valeur absolue, elle est le pays avec les dépenses les plus élevées de l’UE ; en proportion du PIB, elle se positionne au-dessus de la moyenne de l’UE qui est à 3,6%, avec 4,3% du PIB alloué aux investissements publics. -->
-<!-- pied-page: 9 -->
 
 La part de l’investissement public dans le PIB national en France a varié par période au cours des quarante dernières années. Il est compris entre 3,8% et 4,8% depuis 2009, après avoir oscillé entre 4% et 5,3% depuis 1978. La crise financière de 2008-2009 a engendré une augmentation ponctuelle de l’investissement, suite à un double effet de mesures de relance importantes et une contraction du PIB en valeur. L’investissement a alors baissé tendanciellement jusqu’en 2017, en conjonction de l’augmentation d’autres postes de dépenses publiques, notamment des prestations sociales. Cette diminution de l’investissement public a concerné l’ensemble de la zone euro : la baisse de la France a été moins forte que la moyenne, et elle n’a pas subi de baisse drastique telles qu’elles se sont produites en Espagne ou en Italie (Figure 5). En 2019, l’investissement public a connu une forte augmentation en Europe et en France, tendance qui a été accélérée par les mesures de relance en réponse à la crise du covid-19. Ainsi, dans la zone euro en 2024, la moyenne de l’investissement public a largement dépassé ses niveaux qui ont précédé la crise de 2008-2009 en termes de pourcentage de PIB.
 
@@ -181,7 +175,6 @@ La part de l’investissement public dans le PIB national en France a varié par
 Pays-Bas Espagne Italie France Allemagne
 
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
 
 #### Figure 5 - Part de l'investissement public dans le PIB entre 2012 et 2025 Eurostat - % du PIB national
 
@@ -219,7 +212,6 @@ De par l’importance des montants qu’ils engagent, les grands projets d’inv
 
 <!-- p. 11 -->
 <!-- entete-page: bénéficient d’une coordination interministérielle. Les CPER représentent par ailleurs des contreparties importantes des programmes opérationnels européens. Ils sont entrés dans la septième génération avec la signature en 2021 des contrats d’engagement pluriannuels portant sur la période 2021-2027. C’est ainsi plus -->
-<!-- pied-page: 11 -->
 
 ## 3. Pilotage par le SGPI de la procédure d’évaluation des grands projets d’investissement de l’État
 
@@ -249,7 +241,6 @@ La mission de l’IGF a relevé que la procédure de contre-expertise des dossie
 
 <!-- p. 12 -->
 <!-- entete-page: amélioration de la complétude des évaluations socio-économiques ayant fait l’objet d’une contre-expertise indépendante, et que cette procédure a contribué à diffuser la culture de l’évaluation socio-économique au sein de l’État. Des progrès dans la systématisation de la procédure au sein de l’État pour les projets d’investissement concernés restent à entreprendre. Un des axes d’amélioration de la procédure qui a été -->
-<!-- pied-page: 12 -->
 
 ##### identifié est le prolongement des travaux méthodologiques socio-économiques animés par le SGPI et France
 
@@ -281,7 +272,6 @@ Les administrations publiques locales, qui réalisent plus de la moitié des inv
 
 <!-- p. 13 -->
 <!-- entete-page: sont confrontées les collectivités territoriales en matière de diffusion et de développement de l’évaluation des politiques publiques sont multiples. Il y a de manière structurelle une absence de cadre législatif qui créerait une obligation de systématiser les pratiques d’évaluation à ce niveau administratif. En outre, la culture évaluative au sein des administrations publiques locales est peu développée : les évaluations qui sont -->
-<!-- pied-page: 13 -->
 
 [^5]: 5 Les Rencontres de l’évaluation 2024. (s. d.). France Stratégie. https://www.strategie.gouv.fr/actualites/rencontres-de-levaluation-2024
 
@@ -289,7 +279,6 @@ Les administrations publiques locales, qui réalisent plus de la moitié des inv
 
 <!-- p. 15 -->
 <!-- entete-page: 1. Les grands projets d’investissement à l’étude recensés dans l’inventaire 2024 -->
-<!-- pied-page: 15 -->
 
 ### 1.1 Description générale
 
@@ -349,7 +338,6 @@ construction ou de réhabilitation de bureaux, de logements et d’écoles, qui 
 
 <!-- p. 16 -->
 <!-- entete-page: -projets immobiliers comprennent également des structures spécialisées : 219 hôpitaux et établissements médicaux-sociaux, 16 opérations sur des campus universitaires, 11 institutions culturelles, et 53 établissements pénitentiaires ou palais de justice. Des infrastructures physiques : cette catégorie comprend en grande majorité des projets de -->
-<!-- pied-page: 16 -->
 
 -La recherche7 : la diversité de cette catégorie reflète la grande variété de projets de soutien à la
 
@@ -406,7 +394,6 @@ telle qu’elle est comptabilisée par l’INSEE.
 [^8]: 8 Idem.
 
 <!-- p. 17 -->
-<!-- pied-page: 17 -->
 
 ##### 1.2.1 Les investissements du Ségur dans la santé
 
@@ -433,7 +420,6 @@ SNCF Réseau compte ainsi à lui seul 59 projets, ayant pour objets principaux l
 Le développement du réseau routier national présente des besoins de financement significatifs pour offrir aux usagers des infrastructures diversifiées et relier les différentes parties du territoire, tout en garantissant un niveau satisfaisant de confort et de sécurité. Les infrastructures routières concernent ainsi 36 projets dans l’inventaire, avec d’entre eux 9 engageant l’État pour plus de 100 M€. Ces grands projets d’investissement public routiers sont des projets de tracés neufs de routes nationales ou d’autoroutes.
 
 <!-- p. 18 -->
-<!-- pied-page: 18 -->
 
 ##### 1.2.3 France 2030
 
@@ -463,7 +449,6 @@ Les grandes problématiques auxquelles est confronté l’immobilier de l’Éta
 
 <!-- p. 19 -->
 <!-- entete-page: Ces besoins importants d’investissements pour répondre aux enjeux auxquels sont confrontés l’immobilier de l’État sont reflétés dans l’inventaire, notamment avec des projets phares, tels que le chantier du centre administratif des Hauts-de-Seine, ou encore le projet de rénovation de Bercy. Ces projets, dont le financement engage l’État pour plus de 100 M€, sont représentatifs des priorités nationales de l’immobilier -->
-<!-- pied-page: 19 -->
 
 de l’État et des investissements qui y concourent en ce qu’il a pour double objectif la densification du site et une amélioration de sa sobriété énergétique.
 
@@ -471,10 +456,8 @@ de l’État et des investissements qui y concourent en ce qu’il a pour double
 
 #### d’investissement supérieurs à 20 €
 
-##### Inventaire 2025 du SGPI
-
 <!-- tableau id=p019-t210 pages=19 -->
-Inventaire 2025 du SGPI
+- **Titre** : Inventaire 2025 du SGPI
 
 |  |  |
 | --- | --- |
@@ -510,14 +493,11 @@ La répartition par ministères du pilotage des grands investissements publics t
 
 <!-- p. 20 -->
 <!-- entete-page: porte la responsabilité du projet. Ainsi, la ventilation des projets d’investissement par ministère pilote ne décrit qu’imparfaitement leurs périmètres réels en termes de ressources ou de thématiques. -->
-<!-- pied-page: 20 -->
 
 #### Tableau 2 – Nombre de projets d’investissement à l’étude par ministère pilote entre 2013 et 2024
 
-##### Inventaire 2025 du SGPI
-
 <!-- tableau id=p020-t134 pages=20 -->
-Inventaire 2025 du SGPI
+- **Titre** : Inventaire 2025 du SGPI
 
 | Ministère pilote | 2025 |
 | --- | --- |
@@ -544,7 +524,6 @@ La mission de l’IGF susmentionnée a émis la recommandation de faire de l’i
 
 <!-- p. 21 -->
 <!-- entete-page: suivre ces projets lorsqu’ils deviennent des investissements effectifs, i.e. de les suivre après un début de réalisation jusqu’à leur mise en service. L’exercice de cette année s’est inscrit dans cette démarche de transition d’un nouvel esprit de l’inventaire. -->
-<!-- pied-page: 21 -->
 
 ### 2.1 Description générale
 
@@ -552,10 +531,8 @@ En suivant cette doctrine, nous trouvons 188 projets d’investissement public �
 
 #### Tableau 3. – Secteur d’usage des projets d’investissement supérieurs à 100M €
 
-##### Inventaire 2025 du SGPI
-
 <!-- tableau id=p021-t284 pages=21 -->
-Inventaire 2025 du SGPI
+- **Titre** : Inventaire 2025 du SGPI
 
 | Secteurs d'usage | Nombre de projets |
 | --- | --- |
@@ -580,7 +557,6 @@ Le secteur du transport et le programme France 2030 sont les premiers pourvoyeur
 
 <!-- p. 22 -->
 <!-- entete-page: L’inventaire permet de recenser les évaluations socio-économiques préalables disponibles à date des projets, dans lesquels se trouvent l’ensemble des résultats des analyses socio-économiques qui ont été menés. Les principaux éléments d’analyse socio-économique relevés dans ces évaluations sont : les impacts spécifiques au secteur d’usage du projet (scientifique, gain de temps, emplois créés, etc.), la quantité de GES émis ou -->
-<!-- pied-page: 22 -->
 
 évités, la VAN-SE par option de projet, la VAN-SE de l’option de projet retenue, entre autres.
 
@@ -610,13 +586,11 @@ On peut déjà remarquer que les structures de financement tendent à se diversi
 
 <!-- p. 24 -->
 <!-- entete-page: TROISIÈME PARTIE : Les contre-expertises des évaluations socio-économiques des grands projets -->
-<!-- pied-page: 24 -->
 
 ### d’investissements
 
 <!-- p. 25 -->
 <!-- entete-page: 1. Volumétrie des grands projets d’investissement ayant fait l’objet d’une contre- -->
-<!-- pied-page: 25 -->
 
 ## expertise
 
@@ -665,14 +639,11 @@ Financement État Coût total Nombre de contre-expertises réalisées (échelle 
 concernés par la procédure avait toujours été relativement stable à date, avec environ 10 projets faisant l’objet d’une contre-expertise par an. Ce pic dans le nombre de projets faisant l’objet de la procédure de contre-expertise est la marque d’une accélération du nombre d’investissements structurants.
 
 <!-- p. 26 -->
-<!-- pied-page: 26 -->
 
 #### Tableau 4 – Domaines des contre-expertises entre 2013 et 2025
 
-##### Registre du SGPI des contre-expertises
-
 <!-- tableau id=p026-t092 pages=26 -->
-Registre du SGPI des contre-expertises
+- **Titre** : Registre du SGPI des contre-expertises
 
 | Domaines des contre-expertises Hôpitaux Transports Enseignement Supérieur Justice Recherche Immobilier de l'État Aménagement Numérique Culture France 2030 Énergie | 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 6 2 6 2 3 3 2 1 3 1 5 9 1 4 5 1 3 1 3 5 4 1 1 3 8 2 1 1 2 2 1 1 4 1 1 1 1 1 1 2 1 1 1 1 1 1 1 5 2 2 2 2 2 1 3 1 1 1 1 2 3 3 1 1 1 7 18 14 4 10 6 10 10 11 9 8 20 19 | Total par domaine 43 32 12 |
 | --- | --- | --- |
@@ -696,7 +667,6 @@ Le SGPI s’est ainsi engagé dans un exercice de rattrapage de ces évaluations
 
 <!-- p. 27 -->
 <!-- entete-page: 2. Amélioration de la prise en compte de certains enjeux socio-économiques -->
-<!-- pied-page: 27 -->
 
 Dans le cadre des travaux méthodologiques engagés avec France Stratégie, un plan de travail a été mis en place pour développer une meilleure prise en compte de certains enjeux socio-économiques afin d’améliorer leur prise en compte dans les évaluations socio-économiques. Ce travail s’est poursuivi en 2025.
 
@@ -719,18 +689,14 @@ L’évaluation des projets bâtimentaires présente des difficultés méthodolo
 L’intervention de l’État à travers des aides octroyées à des agents économiques ouvre de considérables perspectives théoriques et méthodologiques d’un point de vue d’évaluation socio-économique. En effet, il apparaît évident que le soutien à l’innovation n’est pas uniquement une affaire publique ni privée, mais engage la collectivité dans son ensemble. Ce champ constitue un de ceux qui fait l’objet du plus d’attentes tout en étant un des moins développés, en faisant ainsi un des chantiers socio-économiques les plus attendus. Une des difficultés spécifiques à ce domaine est la prise en compte des effets transversaux et des synergies d’un projet d’investissement (au niveau de la filière, de l’industrie, dans les territoires, la temporalité des interactions, etc.)
 
 <!-- p. 28 -->
-<!-- pied-page: 28 -->
 
 Le SGPI a élaboré un guide d’évaluation socio-économique à l’intention de ses opérateurs dans le cadre de l’exécution du Plan France 2030 dans un effort de rationaliser et de cadrer les principaux éléments constitutifs d’une évaluation socio-économique d’un projet d’investissement public de soutien à l’innovation. Ont ainsi été identifiés comme axes à ces évaluations l’analyse financière du projet, l’analyse d’indicateurs socio-économiques et de politiques publiques classiques, ainsi qu’une série d’indicateurs afférents à des axes spécifiques aux fins poursuivies. On peut citer le développement de la maturité technologique, le développement économique, le rayonnement scientifique, la transition écologique, l’autonomie stratégique du pays, entre autres.
 
 <!-- p. 29 -->
 <!-- entete-page: Tableau 5 – Les contre-expertises réalisées en 2025 -->
-<!-- pied-page: 29 -->
-
-##### Registre du SGPI des contre-expertises
 
 <!-- tableau id=p029-t073 pages=29 -->
-Registre du SGPI des contre-expertises
+- **Titre** : Registre du SGPI des contre-expertises
 
 | Nom du projet | Porteur de projet | Domaine É | Région | Coût total (en M€) | Financement de l'État (en M€) |
 | --- | --- | --- | --- | --- | --- |
@@ -756,13 +722,11 @@ Registre du SGPI des contre-expertises
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- pied-page: 30 -->
 
 ### CONCLUSION
 
 <!-- p. 31 -->
 <!-- entete-page: Les procédures instituées par le décret n°2013-1211 qui encadrent l’évaluation socio-économique et le suivi des grands projets d’investissement de l’État ont aujourd’hui une portée pleinement utile et reconnue au sein de l’administration. En permettant de contrôler l’efficience de la dépense publique et d’en assurer la transparence, ces procédures apportent un concours déterminant à l’amélioration de la qualité de -->
-<!-- pied-page: 31 -->
 
 l’investissement public et donc de l’action publique. La culture de l’évaluation continue ainsi de se diffuser et se systématiser en s’inscrivant pleinement dans les processus d’instruction des projets d’investissement publics. Ces procédures prévoient par ailleurs un processus d’amélioration continue, dont les missions IGF font partie, qui garantit que ces outils soient exploités pleinement et de manière optimale. Cet ensemble ambitieux, déployé depuis 2012, amène le modèle français à se positionner parmi les leaders dans l’Union européenne en matière de gouvernance des investissements publics10.
 

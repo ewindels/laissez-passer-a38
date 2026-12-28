@@ -265,7 +265,7 @@ Dans le cadre du plan de relance, 5 M€ seront versés à Radio France en 2022 
 ### Indicateur 1.1 : Audiences de France Télévisions (P841)
 
 <!-- tableau id=p010-t220 pages=10 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -300,7 +300,7 @@ Mode de calcul : nombre de vidéos vues, toutes plateformes et tous supports. Me
 ### Indicateur 2.1 : Audience des antennes de Radio France (P843)
 
 <!-- tableau id=p011-t183 pages=11 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -546,7 +546,7 @@ Cet indicateur vise à mesurer la perception de la qualité de deux types de pro
 ### INDICATEUR 1.1 – Part des dépenses de programmes dans les dépenses totales
 
 <!-- tableau id=p021-t647 pages=21 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -587,7 +587,7 @@ Les prévisions sur cet indicateur seront précisées lors de la construction du
 ### INDICATEUR 1.2 – Qualité des programmes de fiction et d'information
 
 <!-- tableau id=p022-t696 pages=22 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -658,7 +658,7 @@ Mode de calcul : Nombre d’heures de fiction diffusées sur France 2 France 3 e
 Données de contexte : France 2, France 3 et France 5 diffusent davantage de fiction en 2020 qu’en 2019, le genre demeurant au centre de la stratégie du groupe.
 
 <!-- tableau id=p024-t197 pages=24 -->
-Indicateur de suivi 1-2-2 : Dépenses en faveur de la production d'œuvres audiovisuelles européennes et d'expression originale française
+- **Titre** : Indicateur de suivi 1-2-2 : Dépenses en faveur de la production d'œuvres audiovisuelles européennes et d'expression originale française
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Réalisation | 2021 Prévision | 2021 Prévision actualisée | 2022 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -672,7 +672,7 @@ Source des données : France Télévisions et CSA (bilans annuels de la sociét�
 Mode de calcul : Dépenses réglementaires consacrées à la production d’œuvres audiovisuelles patrimoniales françaises et européennes (fiction, documentaire, animation, spectacles vivants), intégrant les investissements dans les documentaires régionaux et ultramarins.
 
 <!-- tableau id=p024-t384 pages=24 -->
-Indicateur de suivi 1-2-3 : Mesure de la qualité de l’information par type de programme
+- **Titre** : Indicateur de suivi 1-2-3 : Mesure de la qualité de l’information par type de programme
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Réalisation | 2021 Prévision | 2021 Prévision actualisé | 2022 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -699,7 +699,7 @@ Mode de calcul :
 Ce volume intègre les heures de fiction jeunesse, mais n’intègre pas les nouvelles fictions exclusivement produites et diffusées sur les offres numériques France.tv ou Slash. La baisse du volume horaire (-57 heures) s’explique par une moindre rediffusion de fictions.
 
 <!-- tableau id=p024-t683 pages=24 -->
-Indicateur de suivi 1-2-2 : Dépenses en faveur de la production d'œuvres audiovisuelles européennes et d'expression originale française
+- **Titre** : Indicateur de suivi 1-2-2 : Dépenses en faveur de la production d'œuvres audiovisuelles européennes et d'expression originale française
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision | 2020 Prévision actualisé | 2020 Cible | 2021 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -718,7 +718,7 @@ Source des données : France Télévisions et CSA (bilans annuels de la sociét�
 Mode de calcul  : Dépenses réglementaires consacrées à la production d’œuvres audiovisuelles patrimoniales françaises et européennes (fiction, documentaire, animation, spectacles vivants), intégrant les investissements dans les documentaires régionaux et ultramarins.
 
 <!-- tableau id=p025-t183 pages=25 -->
-Indicateur de suivi 1-2-3 : Mesure de la qualité de l’information par type de programme
+- **Titre** : Indicateur de suivi 1-2-3 : Mesure de la qualité de l’information par type de programme
 
 |  | Unité | 2018 Réalisatio n | 2019 Réalisation | 2020 Prévision | 2020 Prévision actualisé | 2020 Cible | 2021 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -790,7 +790,7 @@ Elle est mesurée à travers trois indicateurs de performance :
 ### INDICATEUR mission 2.1 – Audiences de France Télévisions
 
 <!-- tableau id=p026-t731 pages=26-27 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -872,7 +872,7 @@ Source des données : France Télévisions, AT Internet.
 Mode de calcul : moyenne mensuelle en millions de visiteurs uniques, tous écrans hors interfaces FAI des box internet, offres France.tv, Lumni, Okoo et sites propriétaires.
 
 <!-- tableau id=p028-t227 pages=28 -->
-Indicateur de suivi 2-1-1 : Audience 4 écrans
+- **Titre** : Indicateur de suivi 2-1-1 : Audience 4 écrans
 
 |  | Unité | 201 8 Réalisation | 2019 Réalisation | 2020 Réalisation | 2021 Prévision | 2021 Prévision actualisée | 2022 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -886,7 +886,7 @@ Source des données : Médiamétrie – Ad hoc Groupe France Télévisions Paren
 Mode de calcul : Taux de couverture mensuelle 4 écrans. Cet indicateur lancé par Médiamétrie en juin 2016 prend en compte l’ensemble des écrans (télévision, ordinateur, mobile et tablette). Il n’est fourni par Médiamétrie à un rythme hebdomadaire que depuis juillet 2019.
 
 <!-- tableau id=p028-t390 pages=28 -->
-Indicateur de suivi 2-1-2 : Structure de l'audience de France Télévisions par tranche d'âge
+- **Titre** : Indicateur de suivi 2-1-2 : Structure de l'audience de France Télévisions par tranche d'âge
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Réalisation | 2021 Prévision | 2021 Prévision actualisée | 2022 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -911,7 +911,7 @@ Source des données  : Médiamétrie et France Télévisions.
 Mode de calcul : Taux de couverture mensuelle 4 écrans. Ce nouvel indicateur lancé par Médiamétrie en juin 2016 prend en compte l’ensemble des écrans (télévision, ordinateur, mobile et tablette). Il n’est fourni par Médiamétrie à un rythme hebdomadaire que depuis juillet 2019.
 
 <!-- tableau id=p028-t689 pages=28 -->
-Indicateur de suivi 2-1-2 : Structure de l'audience de France Télévisions par tranche d'âge
+- **Titre** : Indicateur de suivi 2-1-2 : Structure de l'audience de France Télévisions par tranche d'âge
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision | 2020 Prévision actualisé | 2020 Cible | 2021 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -976,7 +976,7 @@ Vecteur de représentation et d’identification puissant, France Télévisions 
 ### INDICATEUR 3.1 – Maîtrise des charges
 
 <!-- tableau id=p030-t347 pages=30 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -992,7 +992,7 @@ Mode de calcul : Masse salariale de FTV S.A. correspondant au compte 64, y compr
 La prévision actualisée 2021 correspond à la reprévision présentée au Conseil d’administration du 8 juillet 2021.
 
 <!-- tableau id=p030-t526 pages=30 -->
-Indicateur de suivi 3.1.1 - Nombre d’ETP
+- **Titre** : Indicateur de suivi 3.1.1 - Nombre d’ETP
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1041,7 +1041,7 @@ Les prévisions 2022 seront précisées lors de l’élaboration du budget 2022.
 ### INDICATEUR 3.2 – Ressources propres
 
 <!-- tableau id=p031-t573 pages=31 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1057,7 +1057,7 @@ Mode de calcul : Somme des lignes publicité et parrainage (y compris recettes a
 La prévision actualisée 2021 correspond à la reprévision présentée au Conseil d’administration du 8 juillet 2021.
 
 <!-- tableau id=p031-t753 pages=31 -->
-Indicateur de suivi 3-2-1 : Développement des recettes commerciales
+- **Titre** : Indicateur de suivi 3-2-1 : Développement des recettes commerciales
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision | 2021 Prévision actualisée | 2022 Prévision |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1088,7 +1088,7 @@ Les prévisions 2022, dans un contexte de reprise économique et de marché publ
 ### INDICATEUR 3.3 – Résultat d'exploitation
 
 <!-- tableau id=p032-t471 pages=32 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1119,7 +1119,7 @@ Concernant l’exercice 2022, la prévision d’atterrissage à l’équilibre d
 ### INDICATEUR 3.4 – Index égalité femmes-hommes
 
 <!-- tableau id=p033-t365 pages=33 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1147,10 +1147,8 @@ Preuve de son engagement en la matière, France Télévisions a signé le 7 juil
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p034-t262 pages=34 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus en 2022 |
 | --- | --- | --- |
@@ -1158,10 +1156,8 @@ Preuve de son engagement en la matière, France Télévisions a signé le 7 juil
 | Total | 2 406 803 300 | 0 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p034-t379 pages=34 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus en 2022 |
 | --- | --- | --- |
@@ -1174,10 +1170,8 @@ Preuve de son engagement en la matière, France Télévisions a signé le 7 juil
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p035-t263 pages=35 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 Dépenses d’opérations financières | FdC et AdP prévus en 2021 |
 | --- | --- | --- |
@@ -1185,10 +1179,8 @@ Preuve de son engagement en la matière, France Télévisions a signé le 7 juil
 | Total | 2 421 053 594 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p035-t380 pages=35 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 Dépenses d’opérations financières | FdC et AdP prévus en 2021 |
 | --- | --- | --- |
@@ -1199,10 +1191,8 @@ Preuve de son engagement en la matière, France Télévisions a signé le 7 juil
 <!-- p. 36 -->
 <!-- entete-page: 36 France Télévisions Programme n° 841 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p036-t226 pages=36 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1228,10 +1218,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable («nc») en 2022, le montant pris en compte dans le total 2022 correspond au dernier chiffrage connu (montant 2021 ou 2020); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
-
-<!-- tableau id=p037-t425 pages=37 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
+<!-- tableau id=p037-t425 pages=37 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2020 | Chiffrage 2021 | Chiffrage 2022 |
 | --- | --- | --- | --- | --- |
@@ -1247,10 +1236,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p038-t286 pages=38 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1265,20 +1252,16 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p039-t318 pages=39 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) | 0 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | 0 | AE (LFI +LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | 2 421 053 594 | CP (LFI +LFRs) 2021 +reports 2020 vers 2021 + prévision de FdC et AdP | 2 421 053 594 | Évaluation des engagements non couverts par des paiements au 31/12/2021 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p039-t434 pages=39 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2022 |  | CP 2023 |  | CP 2024 |  | CP au-delà de 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1290,10 +1273,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 Totaux 2 406 803 300 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
-
 <!-- tableau id=p039-t669 pages=39 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1307,10 +1288,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 ### ACTION 100,0 %
 
-### 01 – France Télévisions
-
 <!-- tableau id=p040-t242 pages=40 -->
-01 – France Télévisions
+- **Titre** : 01 – France Télévisions
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1341,10 +1320,8 @@ Les prévisions 2022 sont susceptibles d’évoluer compte-tenu des impacts de l
 <!-- p. 41 -->
 <!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO France Télévisions Programme n° 841 41 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p041-t727 pages=41 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1422,7 +1399,7 @@ ARTE est un acteur important de la création audiovisuelle et multimédia europ�
 ### INDICATEUR 1.1 – Part des investissements dans les programmes dans les dépenses totales
 
 <!-- tableau id=p045-t431 pages=45 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1436,7 +1413,7 @@ Précisions méthodologiques
 Les investissements dans les programmes sont comparés au total des dépenses hors coûts de diffusion et hors contribution à ARTE GEIE. Par ailleurs, le budget d’ARTE GEIE (financé à parité par ARTE France et ARTE Deutschland) intègre aussi le financement de programmes.
 
 <!-- tableau id=p045-t628 pages=45 -->
-Indicateur de suivi : engagement de production d'œuvres audiovisuelles, cinématographiques et multimédias européennes
+- **Titre** : Indicateur de suivi : engagement de production d'œuvres audiovisuelles, cinématographiques et multimédias européennes
 
 |  | 2018 Réalisation | 2019 Réalisation | 2020 Réalisation | 2021 Prévision | 2021 Prévision actualisée | 2022 Prévision |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1459,7 +1436,7 @@ ARTE demeure ainsi la vitrine des œuvres audiovisuelles et des films produits e
 ### INDICATEUR 1.2 – Volume horaire de programmes inédits engagés par ARTE France
 
 <!-- tableau id=p046-t300 pages=46 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1485,7 +1462,7 @@ La programmation singulière et inédite d’ARTE enregistre des succès remarqu
 ### INDICATEUR 2.1 – Audiences linéaire et non linéaire
 
 <!-- tableau id=p046-t693 pages=46 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1522,7 +1499,7 @@ Les équipes d’ARTE France contribuent à la mise en œuvre de la stratégie d
 ### INDICATEUR 3.1 – Maîtrise des charges
 
 <!-- tableau id=p047-t536 pages=47 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1541,7 +1518,7 @@ Frais généraux : ils correspondent aux dépenses des services communs et des d
 Sources des données : ARTE France.
 
 <!-- tableau id=p047-t752 pages=47 -->
-Indicateur de suivi : Effectif d’Arte France (en équivalents temps plein)
+- **Titre** : Indicateur de suivi : Effectif d’Arte France (en équivalents temps plein)
 
 |  | 2018 Réalisation | 2019 Réalisation | 2020 Réalisation | 2021 Prévision | 2021 Prévision actualisée | 2022 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1566,7 +1543,7 @@ En 2021 et 2022, les frais généraux de l’entreprise sont attendus en hausse 
 ### INDICATEUR 3.2 – Index égalité femmes-hommes
 
 <!-- tableau id=p048-t391 pages=48 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1590,10 +1567,8 @@ Conformément aux objectifs fixés par son COM 2020-2022, ARTE France entend obt
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p049-t262 pages=49 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus en 2022 |
 | --- | --- | --- |
@@ -1601,10 +1576,8 @@ Conformément aux objectifs fixés par son COM 2020-2022, ARTE France entend obt
 | Total | 278 645 663 | 0 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p049-t379 pages=49 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus en 2022 |
 | --- | --- | --- |
@@ -1617,10 +1590,8 @@ Conformément aux objectifs fixés par son COM 2020-2022, ARTE France entend obt
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p050-t263 pages=50 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 Dépenses d’opérations financières | FdC et AdP prévus en 2021 |
 | --- | --- | --- |
@@ -1628,10 +1599,8 @@ Conformément aux objectifs fixés par son COM 2020-2022, ARTE France entend obt
 | Total | 279 047 063 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p050-t380 pages=50 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 Dépenses d’opérations financières | FdC et AdP prévus en 2021 |
 | --- | --- | --- |
@@ -1642,10 +1611,8 @@ Conformément aux objectifs fixés par son COM 2020-2022, ARTE France entend obt
 <!-- p. 51 -->
 <!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 842 ARTE France 51 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p051-t226 pages=51 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1661,10 +1628,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p052-t286 pages=52 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1679,20 +1644,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p053-t318 pages=53 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) | 0 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | 0 | AE (LFI +LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | 279 047 063 | CP (LFI +LFRs) 2021 +reports 2020 vers 2021 + prévision de FdC et AdP | 279 047 063 | Évaluation des engagements non couverts par des paiements au 31/12/2021 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p053-t434 pages=53 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2022 |  | CP 2023 |  | CP 2024 |  | CP au-delà de 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1704,10 +1665,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 Totaux 278 645 663 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
-
 <!-- tableau id=p053-t669 pages=53 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 | CP 2022 demandés sur AE nouvelles en 2022 / AE 2022 | CP 2023 sur AE nouvelles en 2022 / AE 2022 | CP 2024 sur AE nouvelles en 2022 / AE 2022 | CP au-delà de 2024 sur AE nouvelles en 2022 / AE 2022 |
 | --- | --- | --- | --- |
@@ -1721,10 +1680,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 ### ACTION 100,0 %
 
-### 01 – ARTE France
-
 <!-- tableau id=p054-t242 pages=54 -->
-01 – ARTE France
+- **Titre** : 01 – ARTE France
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1763,10 +1720,8 @@ L’exercice 2022 devra également tenir compte des conséquences budgétaires d
 <!-- p. 55 -->
 <!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 55 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p055-t548 pages=55 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1886,7 +1841,7 @@ Radio France souhaite s’affirmer comme un lieu unique de création et d’acc�
 ### INDICATEUR 1.1 – Proposer une offre radiophonique et culturelle de service public
 
 <!-- tableau id=p061-t177 pages=61 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1908,7 +1863,7 @@ S’agissant de France Inter et France Bleu, les prévisions 2022 reprennent les
 ### INDICATEUR 1.2 – Nombre de concerts donnés par les formations musicales
 
 <!-- tableau id=p061-t493 pages=61 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1959,7 +1914,7 @@ L’indicateur de fréquentation des concerts produits à la Maison de la Radio,
 ### INDICATEUR mission 2.1 – Audience des antennes de Radio France
 
 <!-- tableau id=p062-t633 pages=62-63 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1990,7 +1945,7 @@ La poursuite du travail sur la stratégie éditoriale doit permettre leur stabil
 ### INDICATEUR 2.2 – Audience des offres numériques
 
 <!-- tableau id=p063-t405 pages=63 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2018,7 +1973,7 @@ Les prévisions 2022 fixent un objectif de progression illustrant la stratégie 
 ### INDICATEUR 2.3 – Fréquentation des évènements produits à la Maison de la radio
 
 <!-- tableau id=p064-t158 pages=64 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2065,7 +2020,7 @@ En tant qu’entreprise de service public qui touche chaque jour plus de 15 mill
 ### INDICATEUR 3.1 – Charges de personnel
 
 <!-- tableau id=p065-t295 pages=65 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2079,7 +2034,7 @@ Sources des données : Radio France, comptes 2019 2020, budget 2021 et COM 2020-
 Les charges de personnel totales comprennent les dépenses relatives aux personnels permanents, occasionnels et intermittents, retraitées des indemnités de départ, litiges et suppléments de cachets.
 
 <!-- tableau id=p065-t458 pages=65 -->
-Indicateur de suivi 3.1.1 - Nombre d'ETP
+- **Titre** : Indicateur de suivi 3.1.1 - Nombre d'ETP
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2116,7 +2071,7 @@ La cible 2022 est tirée du plan d’affaires annexé au COM de Radio France cou
 ### INDICATEUR 3.2 – Ressources propres
 
 <!-- tableau id=p066-t158 pages=66 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2138,7 +2093,7 @@ La cible 2022 est tirée du plan d’affaires annexé au COM de Radio France cou
 ### INDICATEUR 3.3 – Résultat d'exploitation
 
 <!-- tableau id=p066-t452 pages=66 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2158,7 +2113,7 @@ La cible 2022 est tirée du plan d’affaires annexé au COM de Radio France cou
 ### INDICATEUR 3.4 – Index égalité femmes-hommes
 
 <!-- tableau id=p066-t711 pages=66 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2189,10 +2144,8 @@ Depuis 2019, l’index d’égalité professionnelle femmes / hommes de Radio Fr
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p068-t262 pages=68 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus en 2022 |
 | --- | --- | --- |
@@ -2200,10 +2153,8 @@ Depuis 2019, l’index d’égalité professionnelle femmes / hommes de Radio Fr
 | Total | 588 791 670 | 0 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p068-t379 pages=68 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus en 2022 |
 | --- | --- | --- |
@@ -2216,10 +2167,8 @@ Depuis 2019, l’index d’égalité professionnelle femmes / hommes de Radio Fr
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p069-t263 pages=69 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 Dépenses d’opérations financières | FdC et AdP prévus en 2021 |
 | --- | --- | --- |
@@ -2227,10 +2176,8 @@ Depuis 2019, l’index d’égalité professionnelle femmes / hommes de Radio Fr
 | Total | 591 434 670 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p069-t380 pages=69 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 Dépenses d’opérations financières | FdC et AdP prévus en 2021 |
 | --- | --- | --- |
@@ -2241,10 +2188,8 @@ Depuis 2019, l’index d’égalité professionnelle femmes / hommes de Radio Fr
 <!-- p. 70 -->
 <!-- entete-page: 70 Radio France Programme n° 843 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p070-t226 pages=70 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2260,10 +2205,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p071-t286 pages=71 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2278,10 +2221,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p072-t321 pages=72 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) |  | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | AE (LFI +LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | CP (LFI +LFRs) 2021 +reports 2020 vers 2021 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -2307,10 +2248,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 ### ACTION 100,0 %
 
-### 01 – Radio France
-
 <!-- tableau id=p073-t242 pages=73 -->
-01 – Radio France
+- **Titre** : 01 – Radio France
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2342,10 +2281,8 @@ Méthodologie : le compte de résultat n’intègre pas les charges d’exploit
 <!-- p. 75 -->
 <!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 75 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p075-t150 pages=75 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2450,7 +2387,7 @@ Les ressources publiques affectées à France Médias Monde (FMM) doivent être 
 ### INDICATEUR 1.1 – Part des dépenses de programmes dans les charges d'exploitation
 
 <!-- tableau id=p080-t416 pages=80 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2468,7 +2405,7 @@ En 2022, la société estime la part de ses dépenses de programmes au sein de s
 ### INDICATEUR 1.2 – Opinions favorables évaluant les valeurs d'expertise, d'objectivité et de référence
 
 <!-- tableau id=p080-t675 pages=80 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2565,7 +2502,7 @@ En complément de l’indicateur de performance numérique ci-dessus, un indicat
 ### INDICATEUR 2.1 – Volume de contacts pour France Médias Monde (audience linéaire et numérique)
 
 <!-- tableau id=p082-t747 pages=82 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2596,7 +2533,7 @@ Source des données pour l’empreinte numérique  :
 L’empreinte numérique prend en compte : les visiteurs uniques sur les environnements propres (fixes ou mobiles) de FMM, la couverture YouTube (nombre de personnes atteintes chaque semaine par au moins un contenu de FMM), la couverture Facebook (nombre de personnes atteintes chaque semaine par au moins un des contenus FMM), la couverture estimée pour les contenus de FMM sur Twitter, les visiteurs uniques des contenus de FMM diffusés par les partenaires de syndication (MSN…).
 
 <!-- tableau id=p083-t406 pages=83 -->
-Indicateur de suivi 2-1-1 : Évolution de la notoriété de France 24 et RFI
+- **Titre** : Indicateur de suivi 2-1-1 : Évolution de la notoriété de France 24 et RFI
 
 | Notoriété totale – Populations leaders d’opinion | Unité | Réalisation 2017 | Réalisation 2018 | Réalisation 2019 | Réalisation 2020 | 2021 Prévision | 2022 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2647,7 +2584,7 @@ En 2020, les résultats de notoriété de France 24 et de RFI, mesurés sur les 
 ### INDICATEUR 2.2 – Audience linéaire
 
 <!-- tableau id=p084-t472 pages=84 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2674,7 +2611,7 @@ Tout comme pour le volume de contacts hebdomadaires (cf indicateur 2,1), les aud
 <!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Médias Monde Programme n° 844 85 -->
 
 <!-- tableau id=p085-t141 pages=85 -->
-Indicateur de suivi 2-2-1 : suivi des audiences linéaires par zone stratégique et par média
+- **Titre** : Indicateur de suivi 2-2-1 : suivi des audiences linéaires par zone stratégique et par média
 
 |  | Unité |  | 2017 Réalisation | 2018 Réalisation | 2019 Réalisation | 2020 Réalisation | 2021 Prévision | 2022 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2749,7 +2686,7 @@ FMM anticipe une stabilité des résultats d’audience de la chaîne en 2021 et
 ### INDICATEUR 2.3 – Audience des offres numériques
 
 <!-- tableau id=p087-t333 pages=87 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2767,7 +2704,7 @@ Le fort résultat de 2020 tient compte de l’impact de la crise sanitaire qui a
 Source des données  : AT Internet sur nos environnements propres puis YouTube Analytics, Facebook Analytics et Twitter Analytics pour le suivi de nos performances sur ces plateformes sociales.
 
 <!-- tableau id=p087-t545 pages=87 -->
-Indicateur de suivi 2-3-1 : Evolution des audiences numériques sur les environnements propres de FMM
+- **Titre** : Indicateur de suivi 2-3-1 : Evolution des audiences numériques sur les environnements propres de FMM
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Réalisation | 2020 Réalisation | 2021 Prévision | 2022 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2824,7 +2761,7 @@ Ce nouvel indicateur s’inscrit dans le cadre de la Loi n°2018-771 du 5 septem
 ### INDICATEUR 3.1 – Maîtrise des charges
 
 <!-- tableau id=p089-t177 pages=89 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2885,7 +2822,7 @@ S’agissant des effectifs, l’entreprise anticipe un niveau prévisionnel de 1
 ### INDICATEUR 3.2 – Ressources propres
 
 <!-- tableau id=p090-t251 pages=90 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2911,7 +2848,7 @@ En 2022, l’entreprise anticipe un niveau de ressources propres de 13,7 M€, c
 ### INDICATEUR 3.3 – Résultat opérationnel récurrent
 
 <!-- tableau id=p090-t642 pages=90 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2934,7 +2871,7 @@ En 2022, FMM anticipe un résultat opérationnel de -0,7 M€ prenant en compte 
 ### INDICATEUR 3.4 – Index égalité femmes-hommes
 
 <!-- tableau id=p091-t302 pages=91 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2958,10 +2895,8 @@ En 2020, l’entreprise a enregistré une note maximale de 100 à l’index éga
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p092-t262 pages=92 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus en 2022 |
 | --- | --- | --- |
@@ -2969,10 +2904,8 @@ En 2020, l’entreprise a enregistré une note maximale de 100 à l’index éga
 | Total | 259 562 750 | 0 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p092-t379 pages=92 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus en 2022 |
 | --- | --- | --- |
@@ -2985,10 +2918,8 @@ En 2020, l’entreprise a enregistré une note maximale de 100 à l’index éga
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p093-t263 pages=93 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 Dépenses d’opérations financières | FdC et AdP prévus en 2021 |
 | --- | --- | --- |
@@ -2996,10 +2927,8 @@ En 2020, l’entreprise a enregistré une note maximale de 100 à l’index éga
 | Total | 259 997 750 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p093-t380 pages=93 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 Dépenses d’opérations financières | FdC et AdP prévus en 2021 |
 | --- | --- | --- |
@@ -3010,10 +2939,8 @@ En 2020, l’entreprise a enregistré une note maximale de 100 à l’index éga
 <!-- p. 94 -->
 <!-- entete-page: 94 France Médias Monde Programme n° 844 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p094-t226 pages=94 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3029,10 +2956,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p095-t286 pages=95 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3047,10 +2972,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p096-t321 pages=96 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) |  | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | AE (LFI +LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | CP (LFI +LFRs) 2021 +reports 2020 vers 2021 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -3066,10 +2989,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 | Totaux |  | 259 562 750 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
-
 <!-- tableau id=p096-t669 pages=96 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 | CP 2022 demandés sur AE nouvelles en 2022 / AE 2022 | CP 2023 sur AE nouvelles en 2022 / AE 2022 | CP 2024 sur AE nouvelles en 2022 / AE 2022 | CP au-delà de 2024 sur AE nouvelles en 2022 / AE 2022 |
 | --- | --- | --- | --- |
@@ -3083,10 +3004,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2022
 
 ### ACTION 100,0 %
 
-### 01 – France Médias Monde
-
 <!-- tableau id=p097-t242 pages=97 -->
-01 – France Médias Monde
+- **Titre** : 01 – France Médias Monde
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3134,10 +3053,8 @@ Le compte de résultat analytique prévisionnel 2018 – 2022 ci-dessous détail
 <!-- p. 99 -->
 <!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO France Médias Monde Programme n° 844 99 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p099-t722 pages=99 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3269,7 +3186,7 @@ L’indicateur retenu pour apprécier la performance de la valorisation des arch
 ### INDICATEUR 1.1 – Part des fonds menacés de dégradation sauvegardée en numérique
 
 <!-- tableau id=p105-t379 pages=105 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3298,7 +3215,7 @@ De nouvelles difficultés ont été mises en évidence, notamment pour la numér
 ### INDICATEUR 1.2 – Nombre de vidéos vues en ligne par le grand public
 
 <!-- tableau id=p106-t158 pages=106 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3347,7 +3264,7 @@ L’indicateur de performance retenu pour suivre la mise en œuvre de cet object
 ### INDICATEUR 2.1 – Taux d'insertion professionnelle des diplômés
 
 <!-- tableau id=p107-t434 pages=107 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3412,7 +3329,7 @@ Comme l’ensemble des entreprises de l’audiovisuel public, l’INA est pleine
 ### INDICATEUR 3.1 – Maîtrise des charges
 
 <!-- tableau id=p108-t748 pages=108 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3444,7 +3361,7 @@ Les frais généraux correspondent à l’ensemble dépenses d’énergie, charg
 Source des données : INA.
 
 <!-- tableau id=p109-t352 pages=109 -->
-Indicateur de suivi 3.1.1 : Nombre d’ETP permanents et non-permanents
+- **Titre** : Indicateur de suivi 3.1.1 : Nombre d’ETP permanents et non-permanents
 
 |  | Unité | Réalisation 2016 | Réalisation 2017 | Réalisation 2018 | Réalisation 2019 | Réalisation 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3478,7 +3395,7 @@ Elle sera poursuivie en 2022 conformément aux engagements pris dans le COM5.
 ### INDICATEUR 3.2 – Ressources propres
 
 <!-- tableau id=p110-t158 pages=110 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3498,7 +3415,7 @@ Mode de calcul  : somme des recettes commerciales de l’INA
 Source des données : INA, rapports de gestion des exercices clôturés pour les réalisations, plan d’affaires pluriannuel pour les cibles.
 
 <!-- tableau id=p110-t399 pages=110 -->
-Indicateur de suivi 3-2-1 : Chiffres d’affaires des activités de formation et de cessions des droits [1]
+- **Titre** : Indicateur de suivi 3-2-1 : Chiffres d’affaires des activités de formation et de cessions des droits [1]
 
 |  | Unité | Réalisation 2016 | Réalisation 2017 | Réalisation 2018 | Réalisation 2019 | Réalisation 2020 | Prévision selon BI 2021 | Prévision 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3522,7 +3439,7 @@ S’agissant de l’exercice 2022, le plan d’affaires 2020-2022 annexé au COM
 ### INDICATEUR 3.3 – Index égalité femmes-hommes
 
 <!-- tableau id=p111-t158 pages=111 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3548,10 +3465,8 @@ Depuis son instauration en 2018, l’index d’égalité professionnelle femmes 
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p112-t262 pages=112 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus en 2022 |
 | --- | --- | --- |
@@ -3559,10 +3474,8 @@ Depuis son instauration en 2018, l’index d’égalité professionnelle femmes 
 | Total | 89 738 042 | 0 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p112-t379 pages=112 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus en 2022 |
 | --- | --- | --- |
@@ -3575,10 +3488,8 @@ Depuis son instauration en 2018, l’index d’égalité professionnelle femmes 
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p113-t263 pages=113 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 Dépenses d’opérations financières | FdC et AdP prévus en 2021 |
 | --- | --- | --- |
@@ -3586,10 +3497,8 @@ Depuis son instauration en 2018, l’index d’égalité professionnelle femmes 
 | Total | 89 738 042 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p113-t380 pages=113 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 Dépenses d’opérations financières | FdC et AdP prévus en 2021 |
 | --- | --- | --- |
@@ -3600,10 +3509,8 @@ Depuis son instauration en 2018, l’index d’égalité professionnelle femmes 
 <!-- p. 114 -->
 <!-- entete-page: 114 Institut national de l'audiovisuel Programme n° 845 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p114-t226 pages=114 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3619,10 +3526,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p115-t286 pages=115 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3637,10 +3542,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p116-t321 pages=116 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) |  | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | AE (LFI +LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | CP (LFI +LFRs) 2021 +reports 2020 vers 2021 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -3670,10 +3573,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 ### ACTION 100,0 %
 
-### 01 – Institut national de l'audiovisuel
-
 <!-- tableau id=p117-t230 pages=117 -->
-01 – Institut national de l'audiovisuel
+- **Titre** : 01 – Institut national de l'audiovisuel
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3712,10 +3613,8 @@ A date, le calendrier est respecté et le marché devrait être notifié au mois
 
 Les prévisions budgétaires retenues par l'Institut pour 2021 et 2022 sont susceptibles d’évoluer : en l’État actuel, il est délicat d’anticiper l’ensemble des impacts financiers de la crise covid-19 sur les comptes de l’INA, fortement liés à une reprise de l’économie du secteur audiovisuel dans les mois à venir en fonction de l’évolution de la situation sanitaire. Une première estimation de ces impacts sur l’exercice 2020 avait conduit l’INA à revoir ses prévisions budgétaires au cours de l’été 2020 à travers la réalisation d’un budget rectificatif construit à partir des éléments immédiatement disponibles. Pour 2021, l’INA a lancé une nouvelle évaluation des impacts de la crise sanitaire et de la reprise économique du secteur audiovisuel afin d’en estimer les conséquences sur son budget prévisionnel.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p118-t623 pages=118 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3789,7 +3688,7 @@ Les ressources publiques affectées à TV5 Monde doivent être prioritairement d
 ### INDICATEUR 1.1 – Part des dépenses de programmes dans les charges d'exploitation totales
 
 <!-- tableau id=p121-t395 pages=121 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3842,7 +3741,7 @@ Cet indicateur mesure le nombre de vidéos de TV5 Monde vues sur les sites de TV
 ### INDICATEUR 2.1 – Audience réelle
 
 <!-- tableau id=p122-t735 pages=122-123 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3872,7 +3771,7 @@ Afrique – Kantar Africascope ; études adhoc
 Afrique du Nord et Moyen Orient – Kantar Africascope Maghreb ; Ipsos Lebanon
 
 <!-- tableau id=p123-t448 pages=123 -->
-Asie – Gallup ; BARC
+- **Titre** : Asie – Gallup ; BARC
 
 | Notoriété totale › Afrique francophone (Kantar Africascope / cible 15 ans et +) | Unité › % | Réalisation 2018 | Réalisation 2019 | Réalisation 2020 | Prévision 2021 | Prévision 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3909,7 +3808,7 @@ En 2021 et 2022, TV5 Monde anticipe des résultats stables de son indicateur de 
 ### INDICATEUR 2.2 – Audience des offres numériques
 
 <!-- tableau id=p124-t402 pages=124 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3967,7 +3866,7 @@ L’objectif est de maîtriser l’évolution des frais généraux, afin de perm
 ### INDICATEUR 3.1 – Evolution des ressources propres
 
 <!-- tableau id=p125-t637 pages=125 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3986,7 +3885,7 @@ Source des données  : TV5 Monde.
 <!-- entete-page: 126 TV5 Monde Programme n° 847 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 <!-- tableau id=p126-t141 pages=126 -->
-Indicateur de suivi 3-1-1 : Part des “ ressources propres élargies ”
+- **Titre** : Indicateur de suivi 3-1-1 : Part des “ ressources propres élargies ”
 
 | En % | 2018 Réalisation | 2019 Réalisation | 2020 Réalisation | 2021 Prévision | 2021 Prévision actualisée | 2022 Prévision |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4006,7 +3905,7 @@ En 2022, la société anticipe une progression de ses recettes publicitaires et 
 ### INDICATEUR 3.2 – Maîtrise des charges
 
 <!-- tableau id=p126-t438 pages=126 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4025,7 +3924,7 @@ A partir de 2018, les frais généraux incluent les conséquences du départ de 
 Source des données : TV5 Monde
 
 <!-- tableau id=p126-t677 pages=126 -->
-Indicateur de suivi 3-2-1 : Nombre d'ETP permanents et non permanents
+- **Titre** : Indicateur de suivi 3-2-1 : Nombre d'ETP permanents et non permanents
 
 |  | 2018 Réalisation | 2019 Réalisation | 2020 Réalisation | 2021 Prévision | 2021 Prévision actualisée | 2022 Prévision |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4050,7 +3949,7 @@ En 2021 et 2022, TV5 Monde poursuivra la modernisation de ses outils de gestion 
 ### INDICATEUR 3.3 – Index égalité femmes-hommes
 
 <!-- tableau id=p127-t340 pages=127 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4074,10 +3973,8 @@ TV5 Monde entend se maintenir à un niveau supérieur à 95 points sur 100 de ma
 
 ### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p128-t262 pages=128 -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus en 2022 |
 | --- | --- | --- |
@@ -4085,10 +3982,8 @@ TV5 Monde entend se maintenir à un niveau supérieur à 95 points sur 100 de ma
 | Total | 77 774 350 | 0 |
 <!-- /tableau -->
 
-### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p128-t379 pages=128 -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus en 2022 |
 | --- | --- | --- |
@@ -4101,10 +3996,8 @@ TV5 Monde entend se maintenir à un niveau supérieur à 95 points sur 100 de ma
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p129-t263 pages=129 -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 Dépenses d’opérations financières | FdC et AdP prévus en 2021 |
 | --- | --- | --- |
@@ -4112,10 +4005,8 @@ TV5 Monde entend se maintenir à un niveau supérieur à 95 points sur 100 de ma
 | Total | 77 749 150 | 0 |
 <!-- /tableau -->
 
-### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p129-t380 pages=129 -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 7 Dépenses d’opérations financières | FdC et AdP prévus en 2021 |
 | --- | --- | --- |
@@ -4126,10 +4017,8 @@ TV5 Monde entend se maintenir à un niveau supérieur à 95 points sur 100 de ma
 <!-- p. 130 -->
 <!-- entete-page: 130 TV5 Monde Programme n° 847 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p130-t226 pages=130 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2021 | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Ouverts en LFI pour 2021 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4145,10 +4034,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p131-t286 pages=131 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4163,10 +4050,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2021
-
 <!-- tableau id=p132-t321 pages=132 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2021
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 (RAP 2020) |  | Engagements sur années antérieures non couverts par des paiements au 31/12/2020 y.c. travaux de fin de gestion postérieurs au RAP 2020 | AE (LFI +LFRs) 2021 + reports 2020 vers 2021 + prévision de FdC et AdP | CP (LFI +LFRs) 2021 +reports 2020 vers 2021 + prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -4196,10 +4081,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2021
 
 ### ACTION 100,0 %
 
-### 01 – TV5 Monde
-
 <!-- tableau id=p133-t242 pages=133 -->
-01 – TV5 Monde
+- **Titre** : 01 – TV5 Monde
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -4226,10 +4109,8 @@ Une synthèse des reprévisions à date pour 2021 et de l’avant-projet de budg
 <!-- p. 134 -->
 <!-- entete-page: 134 TV5 Monde Programme n° 847 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p134-t396 pages=134 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |

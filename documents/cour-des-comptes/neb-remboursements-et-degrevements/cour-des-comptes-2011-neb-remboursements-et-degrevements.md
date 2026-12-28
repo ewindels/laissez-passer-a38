@@ -229,10 +229,8 @@ Même si les écarts entre la prévision et les dépenses exécutées ont un imp
 
 Les crédits consommés en 2011 sont inférieurs de 1,5 Md€ aux crédits ouverts dans la dernière loi de finances rectificative, mais supérieurs de 2,25 Md€ aux crédits ouverts en loi de finances initiale.
 
-##### Programmation et exécution en 2011
-
 <!-- tableau id=p015-t325 pages=15 -->
-Programmation et exécution en 2011
+- **Titre** : Programmation et exécution en 2011
 
 | en Md€ | Exéc. 2010 | LFI | LFR1 | LFR2 | LFR3 | LFR4 | Exéc. 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -260,10 +258,8 @@ Entre la loi de finances initiale et la dernière loi de finances rectificative 
 
 ##### Montants exécutés en 2010 et prévus dans les lois de finances
 
-##### pour 2011
-
 <!-- tableau id=p016-t348 pages=16 -->
-pour 2011
+- **Titre** : pour 2011
 
 | En Md€ | Exécution 2010 | LFI 2011 | LFR 2011 |
 | --- | --- | --- | --- |
@@ -327,10 +323,8 @@ Par ailleurs, la fin du contentieux sur les achats de viande 9 a conduit, en cou
 
 Le programme 201 a vu ses crédits augmenter de 580 M€ entre la loi de finances initiale et la dernière loi de finances rectificative, dont près de 500 M€ d’ajustements en fonction des dépenses observées.
 
-##### Programme 201 - crédits ouverts en 2011
-
 <!-- tableau id=p019-t258 pages=19 -->
-Programme 201 - crédits ouverts en 2011
+- **Titre** : Programme 201 - crédits ouverts en 2011
 
 |  | Exécution 2010 | LFI 2011 | LFRIV 2011 |
 | --- | --- | --- | --- |
@@ -366,10 +360,8 @@ Les dégrèvements de taxe d’habitation et les admissions en non-valeur ont é
 
 Pour l’ensemble des dépenses, les révisions apportées aux prévisions jusqu’à la LFR IV ont permis de réduire sensiblement les écarts entre les crédits disponibles et les dépenses exécutées. Ces écarts dépendent essentiellement d’opérations exceptionnelles.
 
-#### 1 - Programme 200
-
 <!-- tableau id=p020-t285 pages=20 -->
-1 -  Programme 200
+- **Titre** : 1 -  Programme 200
 
 |  | LFI 2011 | LFRIV 2011 | Exécution 2011 |
 | --- | --- | --- | --- |
@@ -427,10 +419,8 @@ Quant à la ligne « Autres », les dépenses sont inférieures de 250 M€ à l
 <!-- p. 23 -->
 <!-- entete-page: MISSION REMBOURSEMENT ET DEGREVEMENTS 23 -->
 
-#### 2 - Le programme 201
-
 <!-- tableau id=p023-t198 pages=23 -->
-2 -  Le programme 201
+- **Titre** : 2 -  Le programme 201
 
 |  | LFI 2011 | LFRIV 2011 | Exécution 2011 |
 | --- | --- | --- | --- |
@@ -456,10 +446,8 @@ Enfin, les dépenses d’admission en non valeur sont conformes à la prévision
 
 Sur la période 2007-2011, les mesures du plan de relance ont contribué à une très forte augmentation des remboursements et dégrèvements en 2009, en particulier sur le programme 200. A partir de 2010, les montants se sont stabilisés sur le programme 200, et une baisse sensible est intervenue sur le programme 201, résultant de la réforme de la taxe professionnelle.
 
-##### Dépenses exécutées sur la période 2007-2011
-
 <!-- tableau id=p024-t399 pages=24 -->
-Dépenses exécutées sur la période 2007-2011
+- **Titre** : Dépenses exécutées sur la période 2007-2011
 
 | En Md€ | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -560,19 +548,17 @@ En consolidant le budget général et le comptes d’avances aux collectivités 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-##### Enregistrements de la CVAE (hors dégrèvements)
-
 <!-- tableau id=p030-t191 pages=30 -->
-Enregistrements de la CVAE (hors dégrèvements)
+- **Titre** : Enregistrements de la CVAE (hors dégrèvements)
 
 | Recettes | Dépenses |  |
 | --- | --- | --- |
 | compte d'avances acomptes n solde n-1 | acomptes n-1 solde n-2 - restitutions n-2 | Dans le compte d'avances, les restitutions ne sont pas déduites des recettes, alors qu'elles sont déduites des dépenses |
 | › programme 201 | restitutions n-1 | Le programme 201 enregistre les restitutions alors qu'elles ne sont pas à la charge de l'Etat |
 |  |  | L'ensemble des enregistrements s'équilibre, au décalage d'exercice près. |
-<!-- /tableau -->
 
-Note : les enregistrements recouvrent les acomptes et les régularisations (solde à la charge de l'entreprise ou restitution au bénéfice de l'entreprise). Les sommes enregistrées au cours d'un exercice n sont relatives à cet exercice ou aux deux exercices antérieurs (n-1 et n-2)
+- **Note** : les enregistrements recouvrent les acomptes et les régularisations (solde à la charge de l'entreprise ou restitution au bénéfice de l'entreprise). Les sommes enregistrées au cours d'un exercice n sont relatives à cet exercice ou aux deux exercices antérieurs (n-1 et n-2)
+<!-- /tableau -->
 
 L’enregistrement des restitutions de CVAE en dépenses du programme 201 du budget général de l’Etat doit être réexaminé.
 
@@ -593,10 +579,8 @@ L’indicateur 1.2 « Ancienneté des demandes de remboursement de crédit de TV
 
 Les deux derniers indicateurs, relatifs au taux de réclamations contentieuses traitées dans le délai d’un mois, pour l’impôt sur le revenu et la contribution à l’audiovisuel public d’une part, pour la taxe d’habitation d’autre part, sont en progression en 2011 et supérieurs à leurs cibles. L’administration traite donc de plus en plus rapidement les demandes contentieuses. Il faut néanmoins veiller, comme pour la TVA, à ne pas dégrader la qualité du traitement au seul bénéfice de la rapidité.
 
-##### Indicateurs des programmes 200 et 201
-
 <!-- tableau id=p031-t312 pages=31 -->
-Indicateurs des programmes 200 et 201
+- **Titre** : Indicateurs des programmes 200 et 201
 
 | Programme 200 | 2009 | 2010 | 2011 | cible 2011 |
 | --- | --- | --- | --- | --- |

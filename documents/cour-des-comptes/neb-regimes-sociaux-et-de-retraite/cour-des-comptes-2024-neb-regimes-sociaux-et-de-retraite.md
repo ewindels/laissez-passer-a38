@@ -163,10 +163,8 @@ De plus, la loi de financement de la sécurité sociale (LFSS) pour 2024 prévoi
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
 
-###### Tableau n° 1 : crédits ouverts en LFI pour 2024 par programme à périmètre courant
-
 <!-- tableau id=p012-t134 pages=12 -->
-Tableau n° 1 : crédits ouverts en LFI pour 2024 par programme à périmètre courant
+- **Titre** : Tableau n° 1 : crédits ouverts en LFI pour 2024 par programme à périmètre courant
 
 | En M€ | AE | Évolution LFI 2024/LFI 2023 | CP | Évolution LFI 2024/LFI 2023 |
 | --- | --- | --- | --- | --- |
@@ -174,9 +172,9 @@ Tableau n° 1 : crédits ouverts en LFI pour 2024 par programme à périmètre c
 | Programme 197 | 787,3 | - 1,8 % | 787,3 | - 1,8 % |
 | Programme 198 | 4 365,7 | 2,0 % | 4 365,7 | 2,0 % |
 | Mission | 6 228,7 | 1,5 % | 6 228,7 | 1,5 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données des responsables de programme
+- **Source** : Cour des comptes d’après les données des responsables de programme
+<!-- /tableau -->
 
 <!-- p. 13 -->
 
@@ -301,19 +299,17 @@ Ces réserves d’un montant total de 76,8 M€ sur le programme 195 et de 312,1
 
 Conformément à la LFI 2024, 787,3 M€ ont été ouverts pour le programme 197 – Régime de retraite et de sécurité sociale des marins. La réserve initiale de 42,8 M€ a été complétée par un « surgel » de 12,8 M€. Cette réserve totale de 55,6 M€ a été dégelée à hauteur de 42,8 M€ (soit 77 %), les 12,8 M€ de crédits restants étant dégelés en vue de leur annulation prévue par la loi de finances de fin de gestion (LFFG).
 
-###### Tableau n° 2 : évolution de la réserve de précaution par programme au cours de l’exercice 2024
-
 <!-- tableau id=p017-t547 pages=17 -->
-Tableau n° 2 : évolution de la réserve de précaution par programme au cours de l’exercice 2024
+- **Titre** : Tableau n° 2 : évolution de la réserve de précaution par programme au cours de l’exercice 2024
 
 |  | Taux de mise en réserve | Montant mis en réserve (a) | LFFG du 6 décembre 2024 | Dégel de la réserve en novembre 2024 (b) | Dégel en gestion (b)/(a) |
 | --- | --- | --- | --- | --- | --- |
 | P 195 | 5,5 % + 1,6 % | 76,8 M€ | - | 76,8 M€ | 100 % |
 | › P 197 | 5,5 % + 1,6 % | 55,6 M€ | - 12,8 M€ | 42,8 M€ | 77 % |
 | › P 198 | 5,5 % + 1,6 % | 312,1 M€ | - 150,1 M€ | 162 M€ | 51 % |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données des responsables de programme
+- **Source** : Cour des comptes à partir des données des responsables de programme
+<!-- /tableau -->
 
 Conformément à l’article 516 de la loi organique relative aux lois de finances (LOLF), cette pratique a pour but de sécuriser l’exécution du budget de l’État en disposant d’un outil de régulation budgétaire représentant des masses financières significatives, mais les possibilités de régulation sur la mission sont quasi-nulles. En outre, l’annulation de crédits en loi de finances de fin de gestion ou en loi relative aux résultats de la gestion et portant approbation des comptes de l'année ne nécessite pas leur gel préalable. Dès lors la mise en réserve de crédits n’est d’aucun effet.
 
@@ -338,10 +334,8 @@ ANALYSE DE L’EXECUTION BUDGETAIRE
 
 19
 
-###### Tableau n° 3 : synthèse des crédits programmés en LFI et consommés (en M€)
-
 <!-- tableau id=p019-t134 pages=19 -->
-Tableau n° 3 : synthèse des crédits programmés en LFI et consommés (en M€)
+- **Titre** : Tableau n° 3 : synthèse des crédits programmés en LFI et consommés (en M€)
 
 |  | Programme 195 › AE | Programme 195 › CP | Programme 197 › AE | Programme 197 › CP | Programme 198 › AE | Programme 198 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -355,17 +349,15 @@ Tableau n° 3 : synthèse des crédits programmés en LFI et consommés (en M€
 | Décret de virement du 22/11/2024 | 7,3 | 7,3 |  |  | - 7,3 | - 7,3 |  |  |
 | LFFG |  |  | - 12,9 | - 12,9 | - 150,1 | - 150,1 |  |  |
 | Exécution 2024 | 1 083 | 1 083 | 774,5 | 774,5 | 4 206,1 | 4 206,1 | 6 063,6 | 6 063,6 |
-<!-- /tableau -->
 
-Note : En raison des arrondis, le résultat de certaines opérations peut présenter des écarts. La LFI 2024 intègre à la mission des régimes spéciaux de la Comédie-Française (4,9 M€) et de l’Opéra national de Paris (20,9 M€). Source : responsables de programme
+- **Note** : En raison des arrondis, le résultat de certaines opérations peut présenter des écarts. La LFI 2024 intègre à la mission des régimes spéciaux de la Comédie-Française (4,9 M€) et de l’Opéra national de Paris (20,9 M€). Source : responsables de programme
+<!-- /tableau -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
 
-###### Tableau n° 4 : crédits autorisés et exécutés en 2024 par action (CP, en M€)
-
 <!-- tableau id=p020-t147 pages=20 -->
-Tableau n° 4 :  crédits autorisés et exécutés en 2024 par action (CP, en M€)
+- **Titre** : Tableau n° 4 :  crédits autorisés et exécutés en 2024 par action (CP, en M€)
 
 |  | LFI 2024 | Exécution 2024 | Exécution - LFI |
 | --- | --- | --- | --- |
@@ -387,9 +379,9 @@ Tableau n° 4 :  crédits autorisés et exécutés en 2024 par action (CP, en M�
 | Total | 6 228,7 | 6 063,6 | - 165,1 |
 | titre 3 - dépenses de fonctionnement | 10,5 | 10,0 | - 0,5 |
 | titre 6 - dépenses d'intervention | 6 239,2 | 6 073,6 | - 165,1 |
-<!-- /tableau -->
 
-Note : En raison des arrondis, le résultat de certaines opérations peut présenter des écarts. Source : responsables de programme
+- **Note** : En raison des arrondis, le résultat de certaines opérations peut présenter des écarts. Source : responsables de programme
+<!-- /tableau -->
 
 <!-- p. 21 -->
 
@@ -480,23 +472,19 @@ ANALYSE DE L’EXECUTION BUDGETAIRE
 
 La singularité du régime des marins demeure : 74 % de ses dépenses de pensions sont financées par l’État, alors qu’il ne s’agit pas d’un régime fermé, et 11 % seulement le sont par les cotisations. Les spécificités de ce régime ont été récemment examinées par la Cour8.
 
-###### Tableau n° 5 : rapport entre la subvention versée et la masse des pensions servies par la CPRP SNCF et la CRP RATP, 2017-2024
-
 <!-- tableau id=p023-t201 pages=23 -->
-Tableau n° 5 :  rapport entre la subvention versée et la masse des pensions servies par la CPRP SNCF et la CRP RATP, 2017-2024
+- **Titre** : Tableau n° 5 :  rapport entre la subvention versée et la masse des pensions servies par la CPRP SNCF et la CRP RATP, 2017-2024
 
 |  | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CPRP SNCF | 61,6 % | 62,1 % | 61,2 % | 63,4 % | 62,7 % | 62,2 % | 60,3 % | 59,4 % |
 | › CRP RATP | 60,5 % | 61,8 % | 58,2 % | 61,8 % | 61,4 % | 63,8 % | 62,3 % | 63 % |
+
+- **Source** : Cour des comptes à partir des données fournies par la direction du budget
 <!-- /tableau -->
 
-Source : Cour des comptes à partir des données fournies par la direction du budget
-
-###### Tableau n° 6 : subvention de l’État et cotisations en proportion des dépenses des principaux régimes de la mission en 2024 (en M€)
-
 <!-- tableau id=p023-t334 pages=23 -->
-Tableau n° 6 :  subvention de l’État et cotisations en proportion des dépenses des principaux régimes de la mission en 2024 (en M€)
+- **Titre** : Tableau n° 6 :  subvention de l’État et cotisations en proportion des dépenses des principaux régimes de la mission en 2024 (en M€)
 
 |  | Dépenses de la branche vieillesse | Subvention de l'État | Montant des cotisations (prévision) | Cotisations / dépenses | Subvention / dépenses |
 | --- | --- | --- | --- | --- | --- |
@@ -505,9 +493,9 @@ Tableau n° 6 :  subvention de l’État et cotisations en proportion des dépen
 | Retraite des marins | 1 064,0 | 774,5 | 116,0 | 10,9 % | 72,8 % |
 | Retraite des mines | 1 145,2 | 920,7 | 5,3 | 0,5 % | 80,4 % |
 | Total | 9 217,6 | 5 886,6 | 2 699,83 | 29,3 % | 63,9 % |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données fournies par la direction du budget
+- **Source** : Cour des comptes à partir des données fournies par la direction du budget
+<!-- /tableau -->
 
 À l’exception de celles versées aux régimes de retraite des mines et des marins, pour lesquels l’État n’est pas juridiquement tenu d’équilibrer le solde annuel, ces subventions constituent des subventions d’équilibre9.
 
@@ -593,10 +581,8 @@ Les dépenses du programme 195 sont essentiellement déterminées par la démogr
 
 La programmation initiale de 2024 était alignée sur la dotation ouverte en LFI soit 1 075,7 M€ (contre 1 058,4 M€ exécutés en 2023, soit une légère diminution des crédits à périmètre constant puisque les régimes de la Comédie-Française et de l’Opéra national de Paris entrés dans le programme en 2024 reçoivent une subvention de l’État à hauteur de 24 M€). 85 % des crédits exécutés du programme (920,7 M€) sont affectés à la caisse des mines, soit un montant proche de la prévision (916,9 M€).
 
-###### Tableau n° 7 : compte de résultat du régime de retraite des mines en 2024 (en M€)
-
 <!-- tableau id=p027-t472 pages=27 -->
-Tableau n° 7 : compte de résultat du régime de retraite des mines en 2024 (en M€)
+- **Titre** : Tableau n° 7 : compte de résultat du régime de retraite des mines en 2024 (en M€)
 
 | Charges | Charges › LFI 2024 | Charges › Exécution | Charges › Écart | Produits | Produits › LFI 2024 | Produits › Exécution | Produits › Écart |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -606,9 +592,9 @@ Tableau n° 7 : compte de résultat du régime de retraite des mines en 2024 (en
 | Compensation démo (-) | 0 | 0 | 0 | Compensation démo (+) | 193,4 | 192,2 | - 1,2 |
 | Total | 1 136,2 | 1 145,2 | 9,0 | Total | 1 136,2 | 1 144,2 | 8,0 |
 | Résultat |  | - 1,0 |  |  |  |  |  |
-<!-- /tableau -->
 
-Note : Les chiffres concernant l’exécution sont provisoires en l’attente de l’approbation des comptes définitifs. Source : direction du budget
+- **Note** : Les chiffres concernant l’exécution sont provisoires en l’attente de l’approbation des comptes définitifs. Source : direction du budget
+<!-- /tableau -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
@@ -658,10 +644,8 @@ Au total, la prévision de solde du régime de retraite des marins fait apparaî
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-###### Tableau n° 8 : compte de résultat simplifié du régime de retraite des marins en 2024 (en M€)
-
 <!-- tableau id=p030-t147 pages=30 -->
-Tableau n° 8 :  compte de résultat simplifié du régime de retraite des marins en 2024 (en M€)
+- **Titre** : Tableau n° 8 :  compte de résultat simplifié du régime de retraite des marins en 2024 (en M€)
 
 |  | Charges | Charges › LFI › 2024 | Charges › Exécution | Charges › Écart |  | Produits | Produits › LFI › 2024 | Produits › Exécution | Produits › Écart |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -671,9 +655,9 @@ Tableau n° 8 :  compte de résultat simplifié du régime de retraite des marin
 | Compensation démo (-) |  |  |  | 0,00 | Compensation démo (+) |  | 80,20 | 85,60 | 5,40 |
 | Total |  | 1 051,20 | 1 082,57 | 31,37 | Total |  | 1 031,19 | 1 061,79 | 30,60 |
 | Résultat |  |  | 20,79* |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Note : Les chiffres concernant l’exécution sont provisoires en l’attente de l’approbation des comptes définitifs. Source : Énim
+- **Note** : Les chiffres concernant l’exécution sont provisoires en l’attente de l’approbation des comptes définitifs. Source : Énim
+<!-- /tableau -->
 
 ### III - Programme 198 - Régimes sociaux et de retraite des transports terrestres
 
@@ -703,19 +687,17 @@ Les régimes ont signé début 2021 une convention17 qui prévoit que le montant
 
 À partir de cette formule et du modèle de projection construit en 2021 à cet effet par la CPRP SNCF, la dernière actualisation réalisée par les services de la caisse, en lien avec la Cnav et l’Agirc-Arrco, prévoyait une montée en charge progressive des flux de compensation. Ces projections ont été revues à la hausse à partir de 2022 pour prendre en compte l’augmentation récente des embauches à la SNCF19.
 
-###### Tableau n° 9 : montants de compensations versées par la Cnav et l’Agirc-Arrco à la CPRP SNCF à la suite de la fermeture du statut SNCF (en M€ constants)
-
 <!-- tableau id=p031-t377 pages=31 -->
-Tableau n° 9 :  montants de compensations versées par la Cnav et l’Agirc-Arrco à la CPRP SNCF à la suite de la fermeture du statut SNCF (en M€ constants)
+- **Titre** : Tableau n° 9 :  montants de compensations versées par la Cnav et l’Agirc-Arrco à la CPRP SNCF à la suite de la fermeture du statut SNCF (en M€ constants)
 
 |  | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- |
 | Cnav | 5 | 11 | 26 | 53 | 82 |
 | Agirc-Arrco | 5 | 12 | 22 | 42 | 60 |
 | Total | 10 | 23 | 48 | 95 | 142 |
-<!-- /tableau -->
 
-Source : estimations de la CPRP SNCF, de la Cnav et de l’Agirc-Arrco
+- **Source** : estimations de la CPRP SNCF, de la Cnav et de l’Agirc-Arrco
+<!-- /tableau -->
 
 Pour 2024, le montant total versé par le régime général et l’Agirc-Arrco en application de ces mécanismes a atteint 142 M€ (soit + 94 M€ par rapport aux projections revues à la hausse en 2022). Cette compensation spécifique est arrivée à son terme en 2024. L’article 15 de la LFSS pour 2024 prévoit en effet qu’elle sera remplacée en 2025 par un mécanisme général (voir supra) dans lequel la Cnav sera bénéficiaire des flux de compensation antérieurement versés aux régimes spéciaux dont elle assure l’équilibrage.
 
@@ -756,10 +738,8 @@ Le taux T2 évolue chaque année, sur la base d’un taux à 13,85 % fixé pour 
 
 Le taux des cotisations salariales en 2024 est de 10,41 % en hausse de 0,27 point de pourcentage, ce qui conduit à un surcroît prévisionnel de cotisations de 11 M€ pour cet exercice.
 
-###### Tableau n° 10 : évolution des taux de cotisations retraite à la CPRP SNCF (2022-2024)
-
 <!-- tableau id=p033-t282 pages=33 -->
-Tableau n° 10 : évolution des taux de cotisations retraite à la CPRP SNCF (2022-2024)
+- **Titre** : Tableau n° 10 : évolution des taux de cotisations retraite à la CPRP SNCF (2022-2024)
 
 |  | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- |
@@ -767,7 +747,7 @@ Tableau n° 10 : évolution des taux de cotisations retraite à la CPRP SNCF (20
 | › Taux patronal T2 | 13,99 % | 13,99 % | 14,05 % |
 | › Taux salarial | 9,87 % | 10,14 % | 10,41 % |
 
-* taux T1 définitif fixé par l'arrêté du 12 décembre 2024 ;** taux T1 provisionnel fixé par l'arrêté du 12 décembre 2024. Source : gestionnaire de programme
+- **Note** : * taux T1 définitif fixé par l'arrêté du 12 décembre 2024 ;** taux T1 provisionnel fixé par l'arrêté du 12 décembre 2024. Source : gestionnaire de programme
 <!-- /tableau -->
 
 ###### 4 - Évolution du solde du régime
@@ -779,10 +759,8 @@ En conséquence, par rapport à un montant de 3 464,40 M€ inscrit en LFI pour 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-###### Tableau n° 11 : compte de résultat simplifié de la CPRP SNCF en 2024 (en M€)
-
 <!-- tableau id=p034-t133 pages=34 -->
-Tableau n° 11 : compte de résultat simplifié de la CPRP SNCF en 2024 (en M€)
+- **Titre** : Tableau n° 11 : compte de résultat simplifié de la CPRP SNCF en 2024 (en M€)
 
 | Charges | Charges › LFI 2024 | Charges › Exécution | Charges › Écart | Produits | Produits › LFI 2024 | Produits › Exécution | Produits › Écart |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -793,9 +771,9 @@ Tableau n° 11 : compte de résultat simplifié de la CPRP SNCF en 2024 (en M€
 |  |  |  |  | Compensation Cnav-AA | 122,20 | 142,02 | 19,83 |
 | Total | 5 629,80 | 5 609,23 | - 20,57 | Total | 5 629,80 | 5 604,67 | - 25,13 |
 | Résultat |  | - 4,55 |  |  |  |  |  |
-<!-- /tableau -->
 
-Note : Les chiffres concernant l’exécution sont provisoires en l’attente de l’approbation des comptes définitifs. Source : direction du budget
+- **Note** : Les chiffres concernant l’exécution sont provisoires en l’attente de l’approbation des comptes définitifs. Source : direction du budget
+<!-- /tableau -->
 
 Le résultat provisoire de la CPRP SNCF, solde des charges et des produits, serait négatif de 4,55 M€ pour l’exercice 2024.
 
@@ -815,10 +793,8 @@ LES POLITIQUES PUBLIQUES
 
 35
 
-###### Tableau n° 12 : compte de résultat simplifié de la CRP RATP en 2024 (en M€)
-
 <!-- tableau id=p035-t134 pages=35 -->
-Tableau n° 12 : compte de résultat simplifié de la CRP RATP en 2024 (en M€)
+- **Titre** : Tableau n° 12 : compte de résultat simplifié de la CRP RATP en 2024 (en M€)
 
 |  | Charges | Charges › LFI › 2024 | Charges › Exécution | Charges › Écart |  | Produits | Produits › LFI › 2024 | Produits › Exécution | Produits › Écart |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -828,9 +804,9 @@ Tableau n° 12 : compte de résultat simplifié de la CRP RATP en 2024 (en M€)
 | Compensation démographique (-) |  | 17,0 | 21,3 | 4,3 | Compensation démographique (+) |  | 2,0 | 0,0 | - 2,0 |
 | Total |  | 1 400,0 | 1 399,2 | - 0,7 | Total |  | 1 415,6 | 1 393,8 | - 21,9 |
 | Résultat |  |  | - 5,5 |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Note : Les chiffres concernant l’exécution sont provisoires en l’attente de l’approbation des comptes définitifs. Source : direction du budget
+- **Note** : Les chiffres concernant l’exécution sont provisoires en l’attente de l’approbation des comptes définitifs. Source : direction du budget
+<!-- /tableau -->
 
 Au total, le solde technique provisoire 2024 serait négatif de 5,5 M€, ce qui réduirait d’autant le niveau de trésorerie de la CRP RATP.
 
@@ -947,10 +923,8 @@ En 2024, les objectifs de la COG pour les différentes dépenses de fonctionneme
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
-###### Tableau n° 13 : dépenses de fonctionnement de l’Énim 2019-2024 (en M€)
-
 <!-- tableau id=p042-t106 pages=42 -->
-Tableau n° 13 :  dépenses de fonctionnement de l’Énim 2019-2024 (en M€)
+- **Titre** : Tableau n° 13 :  dépenses de fonctionnement de l’Énim 2019-2024 (en M€)
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -966,27 +940,25 @@ Tableau n° 13 :  dépenses de fonctionnement de l’Énim 2019-2024 (en M€)
 | Total dépenses de fonctionnement |  |  |  |  |  |  |
 | Objectif de la COG | 27,00 | 26,48 | 27,69 | 26,83 | 26,59 | 26,17 |
 | Exécution | 27,46 | 26,25 | 25,54 | 26,63 | 27,45 | 25,93 |
-<!-- /tableau -->
 
-Note : Toutes branches. * Exécution budgétaire 2024 arrêté au 10/01/2025. Sources : DGAMPA, Énim
+- **Note** : Toutes branches. * Exécution budgétaire 2024 arrêté au 10/01/2025. Sources : DGAMPA, Énim
+<!-- /tableau -->
 
 Les pistes d’économies mises en œuvre dans le cadre de la trajectoire fixée par la convention d’objectifs et de gestion ne peuvent avoir qu’un impact marginal pour le budget de l’État au regard du montant limité de la subvention pour charges de service public.
 
 Comme pour les années précédentes, le plafond d’emplois de 287 ETPT fixé dans la LFI pour 2024 est sous-exécuté avec 280 ETPT. Selon la DGAMPA, cette sous-exécution est imputable à des difficultés de recrutement conjuguées à des départs supérieurs à la prévision initiale, se traduisant par de longues périodes de vacances de poste faute de profils adaptés ou à la suite de désistements de candidats. S’agissant des emplois non permanents, les moyens d’ajustement (CDD de courte durée) représentent, en 2024 5,91 ETPT, contre 5,83 ETPT en 2023.
 
-###### Tableau n° 14 : plafond d’emplois de l’Énim prévu et exécuté sur 2019-2024 (en ETPT)
-
 <!-- tableau id=p042-t643 pages=42 -->
-Tableau n° 14 : plafond d’emplois de l’Énim prévu et exécuté sur 2019-2024 (en ETPT)
+- **Titre** : Tableau n° 14 : plafond d’emplois de l’Énim prévu et exécuté sur 2019-2024 (en ETPT)
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Plafond d'emplois (LFI) | 307 | 294 | 293 | 293 | 290 | 287 |
 | Exécution du plafond d'emplois | 301 | 288 | 278 | 280,6 | 282,6 | 280 |
 | Écart | - 6 | - 6 | - 15 | - 12,4 | - 7,4 | - 7 |
-<!-- /tableau -->
 
-Sources : DGAMPA, Énim
+- **Source** : DGAMPA, Énim
+<!-- /tableau -->
 
 <!-- p. 43 -->
 
@@ -1006,18 +978,16 @@ L’annulation de crédits effectuée par la LFFG 2024, à hauteur de 12,8 M€,
 
 L’évolution de la trésorerie de la branche vieillesse de l’Énim depuis 2019 serait la suivante.
 
-###### Tableau n° 15 : résultat et trésorerie de l’Énim branche vieillesse, 2019-2025 (en M€ courants)
-
 <!-- tableau id=p043-t613 pages=43 -->
-Tableau n° 15 :  résultat et trésorerie de l’Énim branche vieillesse, 2019-2025 (en M€ courants)
+- **Titre** : Tableau n° 15 :  résultat et trésorerie de l’Énim branche vieillesse, 2019-2025 (en M€ courants)
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Résultat | 17,6 | 12 | 25,4 | 15,26 | 32,54 | - 20,79 | - 46,44 |
 | Trésorerie | 25,39 | 34,37 | 56,62 | 63,11 | 72,33 | 34,55 | - 11,88 |
-<!-- /tableau -->
 
-Note : par convention, la trésorerie en 2025 a été affectée d’un signe négatif pour signaler l’impasse de financement attendue, qui nécessitera des mesures correctrices en cours d’année. Sources : DGAMPA, Énim
+- **Note** : par convention, la trésorerie en 2025 a été affectée d’un signe négatif pour signaler l’impasse de financement attendue, qui nécessitera des mesures correctrices en cours d’année. Sources : DGAMPA, Énim
+<!-- /tableau -->
 
 Le niveau final du fonds de roulement de l’Énim au 31 décembre 2023 s’établissait à 194,76 M€ et serait plus faible de 32 M€ au 31 décembre 2024. Cette diminution s’explique notamment par les prélèvements opérés en 2024 (prélèvement exceptionnel de 27,7 M€ prévu dans le PAP 2025 et surgel de 12,85 M€ au titre du programme 197).
 
@@ -1030,10 +1000,8 @@ En l’absence de justification liée à l’augmentation des montants exonéré
 
 Bien que relevant du titre 6, les subventions accordées par cette mission couvrent également, de manière indirecte, les coûts de gestion des différentes caisses subventionnées, à l’exception de la CRP RATP, dont les coûts de gestion sont gérés sur un compte séparé et sont couverts en intégralité par l’entreprise24.
 
-###### Tableau n° 16 : coûts et ratio de gestion 2019-2024
-
 <!-- tableau id=p044-t394 pages=44 -->
-Tableau n° 16 : coûts et ratio de gestion 2019-2024
+- **Titre** : Tableau n° 16 : coûts et ratio de gestion 2019-2024
 
 |  |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1045,9 +1013,9 @@ Tableau n° 16 : coûts et ratio de gestion 2019-2024
 | (financé par la RATP) | Ratio de gestion (€) | 0,42 | 0,41 | 0,42 | 0,42 | 0,37 | 0,41 |
 | Régime de retraite des marins | Coûts de gestion (M€ courants) | 9,6 | 9,5 | 9,7 | 10,1 | 10 | 9,9 |
 |  | Ratio de gestion (€) | 0,94 | 0,95 | 0,98 | 1,01 | 0,99 | 0,96 |
-<!-- /tableau -->
 
-Note : la définition des indicateurs est celle des PAP, le ratio correspondant aux frais de gestion pour 100 € de pension. Source : PAP 2025
+- **Note** : la définition des indicateurs est celle des PAP, le ratio correspondant aux frais de gestion pour 100 € de pension. Source : PAP 2025
+<!-- /tableau -->
 
 [^24]: 24 La CRP RATP conclut périodiquement une convention d’objectifs et de gestion avec l’État qui détermine notamment ses ressources de gestion. Celles-ci, intégralement prises en charge par la RATP, ne relèvent pas du budget de l’État.
 
@@ -1133,10 +1101,8 @@ ANNEXES
 
 51
 
-##### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2023
-
 <!-- tableau id=p051-t161 pages=51-52 -->
-Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2023
+- **Titre** : Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2023
 
 | N° | Libellé de la recommandation | Observation de l’administration | Observation de la Cour | Appréciation du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |

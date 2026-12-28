@@ -35,7 +35,6 @@ errata: []
 # TRAVAIL ET EMPLOI
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -115,10 +114,8 @@ Récapitulation des crédits 13
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
-### Christine Lagarde, Ministre de l’Économie, de l’industrie et de l’emploi
-
 <!-- tableau id=p008-t196 pages=8 -->
-Christine Lagarde, Ministre de l’Économie, de l’industrie et de l’emploi
+- **Titre** : Christine Lagarde, Ministre de l’Économie, de l’industrie et de l’emploi
 
 |  |
 | --- |
@@ -185,10 +182,8 @@ Les priorités en matière de qualité de l’emploi et des relations du travail
 
 - le développement de l’emploi des jeunes, des séniors et des publics fragiles avec la mobilisation d’outils spécifiques.
 
-### ÉVOLUTION DES CRÉDITS POUR 2011-2013
-
 <!-- tableau id=p009-t482 pages=9 -->
-ÉVOLUTION DES CRÉDITS POUR 2011-2013
+- **Titre** : ÉVOLUTION DES CRÉDITS POUR 2011-2013
 
 | Numéro et intitulé du programme | + | PLF 2011 › AE | PLF 2011 › CP | 2012 › AE | 2012 › CP | 2013 › AE | 2013 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -261,10 +256,8 @@ Plus généralement, s’agissant des services de l’État chargés de la polit
 
 ### OBJECTIF : Accompagner vers l’emploi les personnes les plus éloignées du marché du travail
 
-### Indicateur 102-3.1 : Taux d’insertion dans l’emploi 6 mois après la sortie d’un contrat unique d’insertion
-
 <!-- tableau id=p011-t601 pages=11 -->
-Indicateur 102-3.1 : Taux d’insertion dans l’emploi 6 mois après la sortie d’un contrat unique d’insertion
+- **Titre** : Indicateur 102-3.1 : Taux d’insertion dans l’emploi 6 mois après la sortie d’un contrat unique d’insertion
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 3 du programme n° 102) | Unité | Prévision 2011 |
 | --- | --- | --- |
@@ -279,20 +272,16 @@ Indicateur 102-3.1 : Taux d’insertion dans l’emploi 6 mois après la sortie 
 
 ### OBJECTIF : Contribuer à la revitalisation des territoires et au reclassement des salariés licenciés pour motif économique
 
-### Indicateur 103-3.2 : Taux de reclassement des salariés bénéficiaires d’une cellule de reclassement
-
 <!-- tableau id=p012-t188 pages=12 -->
-Indicateur 103-3.2 : Taux de reclassement des salariés bénéficiaires d’une cellule de reclassement
+- **Titre** : Indicateur 103-3.2 : Taux de reclassement des salariés bénéficiaires d’une cellule de reclassement
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 3 du programme n° 103) | Unité | Prévision 2011 |
 | --- | --- | --- |
 | Taux de reclassement des salariés bénéficiaires d’une cellule de reclassement | % | 55 |
 <!-- /tableau -->
 
-### Indicateur 103-3.3 : Taux de reclassement à l’issue de la convention de reclassement personnalisé (CRP) et du contrat de transition professionnelle (CTP)
-
 <!-- tableau id=p012-t277 pages=12 -->
-Indicateur 103-3.3 : Taux de reclassement à l’issue de la convention de reclassement personnalisé (CRP) et du contrat de transition professionnelle (CTP)
+- **Titre** : Indicateur 103-3.3 : Taux de reclassement à l’issue de la convention de reclassement personnalisé (CRP) et du contrat de transition professionnelle (CTP)
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 3 du programme n° 103) | Unité | Prévision 2011 |
 | --- | --- | --- |
@@ -302,10 +291,8 @@ Indicateur 103-3.3 : Taux de reclassement à l’issue de la convention de recla
 
 ### OBJECTIF : Dynamiser la négociation collective et améliorer les conditions du dialogue social
 
-### Indicateur 111-4.1 : Part des entreprises et des salariés concernés par une négociation collective
-
 <!-- tableau id=p012-t406 pages=12 -->
-Indicateur 111-4.1 : Part des entreprises et des salariés concernés par une négociation collective
+- **Titre** : Indicateur 111-4.1 : Part des entreprises et des salariés concernés par une négociation collective
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 4 du programme n° 111) | Unité | Prévision 2011 |
 | --- | --- | --- |
@@ -460,10 +447,8 @@ INDICATEUR 3.5 Part des jeunes non qualifiés (niveaux VI et V bis et V sans dip
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p020-t254 pages=20 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -476,10 +461,8 @@ INDICATEUR 3.5 Part des jeunes non qualifiés (niveaux VI et V bis et V sans dip
 | Total |  | 1 548 079 291 | 5 310 032 090 | 6 858 111 381 | 25 000 000 |
 <!-- /tableau -->
 
-### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p020-t499 pages=20 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -497,10 +480,8 @@ INDICATEUR 3.5 Part des jeunes non qualifiés (niveaux VI et V bis et V sans dip
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p021-t255 pages=21 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -513,10 +494,8 @@ INDICATEUR 3.5 Part des jeunes non qualifiés (niveaux VI et V bis et V sans dip
 | Total |  | 1 679 726 191 | 4 153 959 309 | 5 833 685 500 | 25 000 000 |
 <!-- /tableau -->
 
-### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p021-t499 pages=21 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -532,10 +511,8 @@ INDICATEUR 3.5 Part des jeunes non qualifiés (niveaux VI et V bis et V sans dip
 <!-- p. 22 -->
 <!-- entete-page: 22 Accès et retour à l’emploi Programme n° 102 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p022-t237 pages=22 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Demandées pour 2011 | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Demandés pour 2011 |
 | --- | --- | --- | --- | --- |
@@ -561,10 +538,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2011 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2011. L'impact des dispositions fiscales de ce dernier sur les recettes 2011 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (6)
-
-<!-- tableau id=p023-t381 pages=23-24 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
+<!-- tableau id=p023-t381 pages=23-24 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2009 | Chiffrage › pour 2010 | Chiffrage › pour 2011 |
 | --- | --- | --- | --- | --- |
@@ -623,10 +599,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p025-t236 pages=25 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -655,10 +629,8 @@ La crise économique se traduit depuis plusieurs mois par l’augmentation du ch
 
 ### INDICATEURS DE CONTEXTE
 
-### Taux d’emploi
-
 <!-- tableau id=p027-t366 pages=27 -->
-Taux d’emploi
+- **Titre** : Taux d’emploi
 
 |  | Unité | 2006* Réalisation | 2007* Réalisation | 2008 Réalisation | 2009 Réalisation |
 | --- | --- | --- | --- | --- | --- |
@@ -667,13 +639,11 @@ Taux d’emploi
 | Seniors | % | 38 | 38,1 | 38,2 | 40,7 |
 | Femmes | % | 58,6 | 59,7 | 60,4 | 59,9 |
 
-* les chiffres 2006 et 2007 ont été légèrement revus du fait de nouvelles pondérations de l’enquête emploi Précisions méthodologiques : Pourcentage de l’ensemble des actifs (15-64 ans), des jeunes de 15 à 24 ans, des seniors de 55 à 64 ans, des femmes de 15 à 64 ans en emploi. Concepts d’emploi du BIT, âge atteint à la date de l’enquête. Données de l’enquête emploi en moyenne annuelle. Source des données : INSEE, calculs DARES
+- **Note** : * les chiffres 2006 et 2007 ont été légèrement revus du fait de nouvelles pondérations de l’enquête emploi Précisions méthodologiques : Pourcentage de l’ensemble des actifs (15-64 ans), des jeunes de 15 à 24 ans, des seniors de 55 à 64 ans, des femmes de 15 à 64 ans en emploi. Concepts d’emploi du BIT, âge atteint à la date de l’enquête. Données de l’enquête emploi en moyenne annuelle. Source des données : INSEE, calculs DARES
 <!-- /tableau -->
 
-### Taux de chômage
-
 <!-- tableau id=p027-t546 pages=27 -->
-Taux de chômage
+- **Titre** : Taux de chômage
 
 |  | Unité | 2006* Réalisation | 2007* Réalisation | 2008 Réalisation | 2009 Réalisation |
 | --- | --- | --- | --- | --- | --- |
@@ -682,13 +652,11 @@ Taux de chômage
 | Seniors | % | 6 | 5,4 | 5 | 6,1 |
 | Femmes | % | 8 | 7,3 | 6,6 | 9,4 |
 
-* les chiffres 2006 et 2007 ont été légèrement revus du fait de nouvelles pondérations de l’enquête emploi Précisions méthodologiques : Nombre de chômeurs au sens du BIT (respectivement ensemble (15-64 ans), jeunes de 15 à 24 ans, seniors de 55 à 64 ans, femmes de 15 à 64 ans) rapporté au nombre d’actifs au sens du BIT (respectivement ensemble, jeunes de 15 à 24 ans, seniors de 55 à 64 ans, femmes de 15 à 64 ans). Age atteint à la date de l’enquête. Données de l’enquête emploi en moyenne annuelle. Source des données : INSEE, calculs DARES
+- **Note** : * les chiffres 2006 et 2007 ont été légèrement revus du fait de nouvelles pondérations de l’enquête emploi Précisions méthodologiques : Nombre de chômeurs au sens du BIT (respectivement ensemble (15-64 ans), jeunes de 15 à 24 ans, seniors de 55 à 64 ans, femmes de 15 à 64 ans) rapporté au nombre d’actifs au sens du BIT (respectivement ensemble, jeunes de 15 à 24 ans, seniors de 55 à 64 ans, femmes de 15 à 64 ans). Age atteint à la date de l’enquête. Données de l’enquête emploi en moyenne annuelle. Source des données : INSEE, calculs DARES
 <!-- /tableau -->
 
-### Personnes handicapées
-
 <!-- tableau id=p027-t747 pages=27 -->
-Personnes handicapées
+- **Titre** : Personnes handicapées
 
 |  | Unité | 2007 Réalisation |
 | --- | --- | --- |
@@ -701,10 +669,8 @@ Personnes handicapées
 
 Précisions méthodologiques : Les personnes handicapées sont ici les personnes bénéficiaires de l’obligation d’emploi des travailleurs handicapés au sens de la loi du 11 février 2005 (obligation faite à tout employeur de 20 salariés et plus dans un même établissement d’employer des travailleurs handicapés à hauteur de 6 % de son effectif, ou à défaut de contribuer, selon d’autres modalités, à leur insertion professionnelle). Les taux d’emploi et de chômage des bénéficiaires de l’obligation d’emploi des travailleurs handicapés sont établis à partir d’une enquête complémentaire à l’enquête emploi réalisée en 2007, sur une population âgée de 15 à 64 ans. Cette enquête n’est réalisée que tous les cinq ans (dernières en date : 2002 et 2007). Source des données : INSEE, calculs DARES
 
-### Nombre de demandeurs d’emploi inscrits en fin de mois et résidant en ZUS par rapport au nombre total de demandeurs d’emploi inscrits en fin de mois
-
 <!-- tableau id=p028-t237 pages=28 -->
-Nombre de demandeurs d’emploi inscrits en fin de mois et résidant en ZUS par rapport au nombre total de demandeurs d’emploi inscrits en fin de mois
+- **Titre** : Nombre de demandeurs d’emploi inscrits en fin de mois et résidant en ZUS par rapport au nombre total de demandeurs d’emploi inscrits en fin de mois
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Réalisation |
 | --- | --- | --- | --- | --- |
@@ -713,10 +679,8 @@ Nombre de demandeurs d’emploi inscrits en fin de mois et résidant en ZUS par 
 
 Précisions méthodologiques : Indicateur mesuré à la fin de l’année selon le ratio suivant : Nombre de demandeurs d’emploi inscrits en fin de mois et résidant en ZUS par rapport au nombre total de demandeurs d’emploi inscrits en fin de mois. L’estimation est partielle. En effet, l’information sur la résidence ou non en ZUS n’est pas disponible pour environ 8 % de l’ensemble des demandeurs d’emploi inscrits à Pôle emploi en décembre 2008 (déménagement du demandeur, identification de la ZUS non réalisée, information non traitée). Ces demandeurs d’emploi ne sont pas pris en compte pour le calcul. Champ : Demandeurs d’emploi de catégorie ABC Source des données : Pôle emploi / DARES
 
-### Ancienneté au chômage
-
 <!-- tableau id=p028-t421 pages=28 -->
-Ancienneté au chômage
+- **Titre** : Ancienneté au chômage
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Réalisation | 2009 Réalisation |
 | --- | --- | --- | --- | --- | --- |
@@ -798,7 +762,7 @@ L’objectif poursuivi est double : d’une part, lutter contre les trappes à c
 ### INDICATEUR 1.1 : Taux de retour à l’emploi des publics prioritaires et des personnes résidant en ZUS
 
 <!-- tableau id=p033-t330 pages=33 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -828,7 +792,7 @@ Source des données : Pôle emploi / DARES
 ### INDICATEUR 1.2 : Effectivité du contrôle de la recherche d’emploi
 
 <!-- tableau id=p033-t702 pages=33 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -854,7 +818,7 @@ Source des données : Pôle emploi.
 ### INDICATEUR 1.3 : Part des bénéficiaires de la prime pour l’emploi (PPE) précédemment au chômage ou inactifs
 
 <!-- tableau id=p034-t566 pages=34 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -883,7 +847,7 @@ Cet objectif vise à favoriser le rapprochement entre les offres et les demandes
 ### INDICATEUR 2.1 : Nombre de mises en relation positives rapporté au nombre de mises en relation
 
 <!-- tableau id=p035-t253 pages=35 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -903,7 +867,7 @@ Source des données : Pôle emploi.
 ### INDICATEUR 2.2 : Délai moyen d’un recrutement par l’intermédiaire de Pôle emploi
 
 <!-- tableau id=p035-t451 pages=35 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -926,7 +890,7 @@ Sources des données : Pôle emploi.
 ### INDICATEUR 2.3 : Coût de la mise en relation positive
 
 <!-- tableau id=p035-t687 pages=35 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -961,7 +925,7 @@ Source des données : Pôle emploi.
 ### INDICATEUR 2.4 : Pourcentage de demandeurs d’emploi satisfaits des services rendus par Pôle emploi
 
 <!-- tableau id=p036-t330 pages=36 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -977,7 +941,7 @@ Source des données : Pôle emploi.
 ### INDICATEUR 2.5 : Pourcentage des employeurs satisfaits des services rendus par Pôle emploi
 
 <!-- tableau id=p036-t531 pages=36 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -997,7 +961,7 @@ Source des données : Pôle emploi.
 ### INDICATEUR 2.6 : Part des salariés en contrat unique d’insertion ayant bénéficié d’un suivi par Pôle emploi
 
 <!-- tableau id=p036-t727 pages=36 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1054,7 +1018,7 @@ Sources des données : ASP / DARES (enquête sortants de contrats aidés).
 ### INDICATEUR 3.2 : Taux d’insertion dans l’emploi des jeunes bénéficiaires d’un dispositif spécifique (CIVIS, EPIDe, contrat d’autonomie)
 
 <!-- tableau id=p037-t720 pages=37 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1096,7 +1060,7 @@ Source des données : DARES (Parcours III) pour le CIVIS, EPIDe / DGEFP pour l�
 ### INDICATEUR 3.3 : Taux d’insertion dans l’emploi à la sortie des structures d’insertion par l’activité économique (EI, ETTI, AI)
 
 <!-- tableau id=p038-t504 pages=38 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1122,7 +1086,7 @@ Source des données : ASP/DARES (remontée automatisée des états de présence 
 ### INDICATEUR 3.4 : Nombre de travailleurs handicapés placés dans l’emploi
 
 <!-- tableau id=p039-t159 pages=39 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1152,7 +1116,7 @@ Source des données : Agefiph (pour les Cap emploi) et Pôle emploi.
 ### INDICATEUR 3.5 : Part des jeunes non qualifiés (niveaux VI et V bis et V sans diplôme) et des jeunes résidant en ZUS dans le total des jeunes bénéficiaires d’un dispositif spécifique (CIVIS, EPIDe, contrat d’autonomie)
 
 <!-- tableau id=p039-t484 pages=39 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1178,10 +1142,8 @@ Source des données : DARES (logiciel Parcours 3) pour le CIVIS, EPIDe / DGEFP p
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p040-t221 pages=40 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1197,7 +1159,7 @@ Source des données : DARES (logiciel Parcours 3) pour le CIVIS, EPIDe / DGEFP p
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p040-t487 pages=40 -->
-Génération CPER 2007-2013
+- **Titre** : Génération CPER 2007-2013
 
 | Action | CPER 2007-2013 (rappel du montant initial) | AE engagées au 31/12/2010 | CP réalisés au 31/12/2010 | AE demandées pour 2011 | CP demandés pour 2011 | CP sur engage-ments à couvrir après 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1206,7 +1168,7 @@ Génération CPER 2007-2013
 <!-- /tableau -->
 
 <!-- tableau id=p040-t578 pages=40 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | CP demandés pour 2011 | CP sur engagements à couvrir après 2011 |  |
 | --- | --- | --- |
@@ -1216,10 +1178,8 @@ Total des crédits de paiement pour ce programme
 <!-- p. 41 -->
 <!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 41 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p041-t173 pages=41 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -1244,9 +1204,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2013 sur engagements non couverts au 31/12/2011 | (10) |  |
 | Estimation du montant maximal de CP nécessaires après 2013 pour couvrir les engagements non couverts au 31/12/2011 *** | (11) = (8) - (9) - (10) | 0 |
 | + |  | 0 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les engagements sur années antérieures non couverts par des paiements au 31/12/2008 (3) concernent principalement les dispositifs suivants : contrats aidés outre-mer, conventions des maisons de l’emploi, marché relatif au contrat d’autonomie.
 
@@ -1255,10 +1215,8 @@ N.B. : les montants en italiques correspondent aux montants hors T2.
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Amélioration de l’efficacité du service public de l’emploi
-
 <!-- tableau id=p042-t207 pages=42 -->
-ACTION n° 01 : Amélioration de l’efficacité du service public de l’emploi
+- **Titre** : ACTION n° 01 : Amélioration de l’efficacité du service public de l’emploi
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1268,10 +1226,8 @@ ACTION n° 01 : Amélioration de l’efficacité du service public de l’emploi
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p042-t346 pages=42 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1308,10 +1264,8 @@ La loi n°2008-126 du 13 février 2008 relative à la réforme de l’organisati
 
 Le budget de Pôle emploi prévoit une subvention de l’État et un financement du régime de l’assurance chômage à hauteur de 10 % minimum des contributions des employeurs et des salariés (article L.5422-24 du code du travail), ainsi que, le cas échéant, des subventions des autres collectivités et organismes publics. La subvention de l’État s’élève à 1 360 M€ en AE et CP. Des éléments de justification complémentaires figurent dans la partie « opérateurs » et dans le volet « dépenses d’intervention » de la justification au premier euro.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p043-t376 pages=43 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1477,7 +1431,7 @@ Depuis le 1er avril 2007, en application des dispositions de l’article L. 5424
 ### (H) AER Relance
 
 <!-- tableau id=p046-t656 pages=46 -->
-● (H) AER Relance
+- **Titre** : ● (H) AER Relance
 
 | AER (STOCK 2010 UNIQUEMENT) |  |
 | --- | --- |
@@ -1494,7 +1448,7 @@ Compte tenu des difficultés économiques subies par de nombreux demandeurs d’
 - (I) Allocation en faveur des demandeurs d’emploi en formation (AFDEF)
 
 <!-- tableau id=p047-t156 pages=47 -->
-● (I) Allocation en faveur des demandeurs d’emploi en formation (AFDEF)
+- **Titre** : ● (I) Allocation en faveur des demandeurs d’emploi en formation (AFDEF)
 
 | AFDEF (STOCK 2009 UNIQUEMENT) |  |
 | --- | --- |
@@ -1506,7 +1460,7 @@ Compte tenu des difficultés économiques subies par de nombreux demandeurs d’
 - (J) Allocation en faveur des demandeurs d’emploi en formation (AFDEF)
 
 <!-- tableau id=p047-t267 pages=47 -->
-AFDEF (STOCK 2010 UNIQUEMENT)
+- **Titre** : AFDEF (STOCK 2010 UNIQUEMENT)
 
 |  |  |
 | --- | --- |
@@ -1567,7 +1521,7 @@ L’allocation complémentaire est versée à des demandeurs d’emploi âgés d
 L’allocation de retour à l’activité (ARA) est un dispositif propre aux départements d’outre-mer. La gestion de cette allocation a été transférée à la Délégation générale à l’emploi et à la formation professionnelle (DGEFP) au 1er janvier 2008. L’article L. 5524-1 du code du travail prévoit les conditions d’attribution de l’allocation de retour à l’activité, aide d’une durée de deux ans destinée à encourager le retour à l’activité des bénéficiaires de minima sociaux, en particulier les bénéficiaires du RSA. L’article 6 de l’ordonnance  n°2010-686 du 24 juin 2010 a abrogé à compter du 1er janvier 2011 l’article précité du code du travail. Il n’y aura donc plus d’entrées dans le dispositif à compter de cette date. L’allocation est versée pour une durée de 24 mois, à hauteur de 60% du montant du « RSA socle », soit un coût unitaire mensuel de 280,19 €. Les crédits prévus en PLF 2011 s’élèvent à 3,63 M€ en AE et en CP. Ce montant est en diminution par rapport aux crédits inscrits en LFI 2010 pour tenir compte de la dépense réelle constatée en 2009 sur ce dispositif, soit 3,1 M€.
 
 <!-- tableau id=p048-t751 pages=48 -->
-ARA
+- **Titre** : ARA
 
 | Effectif (1) | Coût unitaire moyen mensuel (2) | Crédits prévus en PLF 2011 (1) x (2) x 12 |
 | --- | --- | --- |
@@ -1607,10 +1561,8 @@ Le dispositif des maisons de l’emploi (MDE) vise à mieux ancrer les politique
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p050-t197 pages=50 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1639,7 +1591,7 @@ Dans le cadre du Plan « Espoir Banlieues » annoncé le 8 février 2008, le min
 - une troisième tranche correspondant à 25% du coût de prise en charge d’un jeune en contrat si le jeune reste plus de six mois en emploi ou en formation ou si l’entreprise créée survit plus de six mois. Le PLF pour 2011 prévoit un montant de 45,0 M€ en AE et 54,17 M€ en CP pour financer le dispositif contrat d’autonomie, selon le détail suivant :
 
 <!-- tableau id=p050-t708 pages=50 -->
-● Coût en 2011 des entrées 2010 : le nombre de bénéficiaires estimé est de 13 977 jeunes ; le coût en 2011 de ces entrées s’établit à 25,60 M€. ● Coût des entrées 2011 :
+- **Titre** : ● Coût en 2011 des entrées 2010 : le nombre de bénéficiaires estimé est de 13 977 jeunes ; le coût en 2011 de ces entrées s’établit à 25,60 M€. ● Coût des entrées 2011 :
 
 |  | Entrées prévues (1) | Coût unitaire prévisionnel moyen par entrée en € (2) | Crédits prévus en PLF 2011 en M€ (1) x (2) |
 | --- | --- | --- | --- |
@@ -1675,7 +1627,7 @@ Dans le cadre de la révision générale des politiques publiques, le gouverneme
 <!-- entete-page: 52 Accès et retour à l’emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p052-t156 pages=52 -->
-Le tableau ci-dessous détaille les mesures et dispositifs qui seront gérés par l’ASP pour le compte de la mission travail et emploi en 2011 :
+- **Titre** : Le tableau ci-dessous détaille les mesures et dispositifs qui seront gérés par l’ASP pour le compte de la mission travail et emploi en 2011 :
 
 | Programme / Action / Dispositif | AE (M€) | CP (M€) |
 | --- | --- | --- |
@@ -1728,10 +1680,8 @@ Le tableau ci-dessous détaille les mesures et dispositifs qui seront gérés pa
 
 Mis en place par l’ordonnance n°2005-883 du 2 août 2005, ratifiée par la loi n°2008-493 du 26 mai 2008, l’établissement public d’insertion de la défense (EPIDe) est un établissement public administratif chargé de l’organisation et de la gestion du dispositif d’accompagnement à l’insertion sociale et professionnelle des jeunes sans diplôme ou sans titre professionnel, ou en voie de marginalisation. La contribution du ministère de l’emploi prévue en PLF 2011 pour le financement des frais de fonctionnement de l'EPIDe s’élève à 48,33 M€ en autorisations d’engagement et en crédits de paiement. Cette contribution couvre l’encadrement des jeunes concernés dans des établissements civils dits « Centres Défense, 2e chance » proposant exclusivement sous le régime de l’internat une formation civique et comportementale, une remise à niveau des connaissances scolaires fondamentales, une orientation débouchant sur un projet professionnel et une préformation/insertion professionnelle en liaison avec les entreprises partenaires du dispositif. On dénombre au total 20 centres permettant l’accueil de 2 430 jeunes.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p053-t337 pages=53 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1791,10 +1741,8 @@ Les crédits d’intervention de cette sous-action couvrent le financement des m
 
 59,79 M€ en CP (5).
 
-### 1- COUVERTURE DES DÉPENSES AU TITRE DES DISPOSITIFS EN EXTINCTION
-
 <!-- tableau id=p054-t408 pages=54 -->
-1- COUVERTURE DES DÉPENSES AU TITRE DES DISPOSITIFS EN EXTINCTION
+- **Titre** : 1- COUVERTURE DES DÉPENSES AU TITRE DES DISPOSITIFS EN EXTINCTION
 
 | Aides à l'embauche - Mesures en extinction | Titre 6 – catégorie 2 | Titre 6 – catégorie 4 | Total |
 | --- | --- | --- | --- |
@@ -1806,10 +1754,8 @@ Les crédits d’intervention de cette sous-action couvrent le financement des m
 
 Certains contrats de travail conclus avant le 1er janvier 2002 sous le régime du contrat initiative emploi (CIE) alors en vigueur bénéficient, pour une durée maximale de 15 ans, d’une exonération de cotisations patronales de Sécurité sociale. L’exonération est supprimée à compter du 1er janvier 2011. Les crédits prévus en PLF 2011, soit 2,88 M€ en AE et CP, visent à compenser les pertes de recette pour la Sécurité sociale en 2011 liées aux droits ouverts fin 2010. En nomenclature, cette dépense constitue un transfert aux entreprises.
 
-### 2 - CONTRATS AIDÉS DU PLAN DE COHÉSION SOCIALE : CIE, CAE ET CAV
-
 <!-- tableau id=p054-t607 pages=54 -->
-2 - CONTRATS AIDÉS DU PLAN DE COHÉSION SOCIALE : CIE, CAE ET CAV
+- **Titre** : 2 - CONTRATS AIDÉS DU PLAN DE COHÉSION SOCIALE : CIE, CAE ET CAV
 
 | Aides à l'embauche - Mesures en extinction | Titre 6 – catégorie 1 | Titre 6 – catégorie 2 | Titre 6 – catégorie | Titre 6 – catégorie 4 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1827,7 +1773,7 @@ Le contrat initiative emploi est destiné aux personnes sans emploi rencontrant 
 <!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 55 -->
 
 <!-- tableau id=p055-t141 pages=55 -->
-En nomenclature, cette dépense constitue un transfert aux entreprises.
+- **Titre** : En nomenclature, cette dépense constitue un transfert aux entreprises.
 
 | Primes à l'embauche - CIE | Titre 6 – catégorie 2 |
 | --- | --- |
@@ -1838,7 +1784,7 @@ En nomenclature, cette dépense constitue un transfert aux entreprises.
 Le calcul du coût en 2011 des entrées 2009 repose sur les paramètres constatés au 31 décembre 2009, soit la conclusion de 58 544 contrats d’une durée moyenne de 10,96 mois. Le taux de prise en charge est de 39,60% du SMIC horaire sur la base d’une durée moyenne de travail de 32,70 heures hebdomadaires. Le montant moyen de l’aide versée en 2011 pour ces contrats est donc de 505,02 €.
 
 <!-- tableau id=p055-t273 pages=55 -->
-CIE : coût en 2011 des entrées 2009 – AE = CP
+- **Titre** : CIE : coût en 2011 des entrées 2009 – AE = CP
 
 | Entrées constatées | Effectif moyen mensuel (1) | Coût unitaire moyen mensuel (2) | Taux de rupture (3) | Crédits prévus en PLF 2011 (1) x (2) x (100% - (3)) x 12 |
 | --- | --- | --- | --- | --- |
@@ -1859,7 +1805,7 @@ Le contrat d’accompagnement dans l’emploi est destiné aux personnes sans em
 Le calcul du coût en 2011 des entrées 2009 repose sur les paramètres constatés au 31 décembre 2009, soit la conclusion de 260 071 contrats d’une durée moyenne de 8,87 mois. Dans le cadre du plan de relance de l’économie, le taux de prise en charge de ces contrats avait exceptionnellement été porté à 90% du SMIC horaire pour les contrats signés entre le 1er avril et le 31 décembre 2009. Le taux de prise en charge moyen observé sur l’année est de 87,22 % du SMIC horaire sur la base de 24,35 heures hebdomadaires de travail. Le montant moyen de l’aide versée en 2010 pour ces contrats est donc de 828,28 €.
 
 <!-- tableau id=p055-t596 pages=55 -->
-CAE : coût en 2011 des entrées 2009 – AE = CP
+- **Titre** : CAE : coût en 2011 des entrées 2009 – AE = CP
 
 | Entrées constatées | Effectif moyen mensuel (1) | Coût unitaire moyen mensuel (2) | Taux de rupture (3) | Crédits prévus en PLF 2011 (1) x (2) x (100% - (3)) x 12 |
 | --- | --- | --- | --- | --- |
@@ -1891,7 +1837,7 @@ Les aides publiques associées à la conclusion du contrat d'avenir sont les sui
 | Embauches de droit commun | 50 390 | 1 964 | 323,65 | 7,63 M€ |
 | Embauches en ACI | 48 856 | 1 904 | 584,60 | 13,36 M€ |
 
-* tenant compte d’un taux de rupture de 8% par période de 6 mois pour les embauches de droit commun et de 11% pour les ACI.
+- **Note** : * tenant compte d’un taux de rupture de 8% par période de 6 mois pour les embauches de droit commun et de 11% pour les ACI.
 <!-- /tableau -->
 
 - Le coût en 2011 au titre de la prime de 1500 € versée à l’employeur en cas de transformation du contrat d’avenir en contrat à durée indéterminée, s’élève à 0,59 M€. D’après les données fournies par l’ASP, le taux de sortie en CDI chez le même employeur à la suite d’un contrat d’avenir est de 1,81%. La prime étant versée après six mois de présence effective du salarié en CDI, le calcul repose sur une hypothèse de 21 872 ruptures de contrats d’avenir entre juillet 2010 et juin 2011.
@@ -1911,10 +1857,8 @@ En nomenclature, cette dépense constitue un transfert aux autres collectivités
 
 Le décret n°2007-208 du 19 février 2007 relatif à la prime de cohésion sociale afférente au contrat d’avenir et à la prise en charge par l’État d’une partie de l’aide activée dans le cadre du contrat d’avenir et du contrat insertion-revenu minimum d’activité prévoit la prise en charge par l’État d’une partie du coût de l’activation des contrats CAV et CI-RMA. Le montant des aides versées par les collectivités débitrices des allocations du RMI est ainsi minoré de 12%. Les crédits prévus en PLF 2011 s’élèvent à 4,56 M€ en AE et en CP. Ils permettent la couverture des engagements antérieurs au 1er janvier 2010, date d’entrée en vigueur du contrat unique d’insertion. Le calcul du coût prévisionnel repose sur la base d’un stock moyen mensuel en 2011 de 9 234 bénéficiaires du RMI embauchés en contrat d’avenir, et de 988 en CI-RMA, le coût pour l’État s’élève respectivement à 4,12 M€ pour les CAV et à 0,44 M€ pour les CI-RMA. En nomenclature, cette dépense constitue un transfert aux ménages et aux collectivités territoriales.
 
-### 3 – CONTRATS ISSUS DU PLAN DE RELANCE DE L’ÉCONOMIE
-
 <!-- tableau id=p057-t343 pages=57 -->
-3 – CONTRATS ISSUS DU PLAN DE RELANCE DE L’ÉCONOMIE
+- **Titre** : 3 – CONTRATS ISSUS DU PLAN DE RELANCE DE L’ÉCONOMIE
 
 | Aides à l'embauche - Mesures en extinction | Titre 6 – catégorie 2 | Titre 6 – catégorie 4 | Total |
 | --- | --- | --- | --- |
@@ -1950,7 +1894,7 @@ Le contrat d’accompagnement dans l’emploi « passerelle » est un contrat ai
 Le coût en 2011 de cette mesure repose sur les paramètres constatés au 31 décembre 2009, soit la conclusion en 2009 de 15 637 contrats d’une durée moyenne de 13,5 mois. Le taux moyen de prise en charge constaté est de 90% du SMIC horaire brut sur la base d’une durée hebdomadaire de travail constatée de 24,35 heures. Le montant moyen de l’aide versée qui en résulte s’établit à 854,69 €.
 
 <!-- tableau id=p058-t245 pages=58 -->
-CAE « Passerelle » : coût en 2011 des entrées 2009 – AE = CP
+- **Titre** : CAE « Passerelle » : coût en 2011 des entrées 2009 – AE = CP
 
 | Entrées constatées | Effectif moyen mensuel (1) | Coût unitaire moyen mensuel (2) | Taux de rupture (3) | Coût total en 2011 (1) x (2) x (100% - (3)) x 12 |
 | --- | --- | --- | --- | --- |
@@ -1959,10 +1903,8 @@ CAE « Passerelle » : coût en 2011 des entrées 2009 – AE = CP
 
 Cette dépense constitue un transfert aux autres collectivités.
 
-### 4 - LES CONTRATS UNIQUES D’INSERTION
-
 <!-- tableau id=p058-t369 pages=58 -->
-4 - LES CONTRATS UNIQUES D’INSERTION
+- **Titre** : 4 - LES CONTRATS UNIQUES D’INSERTION
 
 | Aides à l'embauche | Titre 6 – catégorie 2 | Titre 6 – catégorie 4 | Total |
 | --- | --- | --- | --- |
@@ -1996,7 +1938,7 @@ Les crédits prévus en PLF 2011 s’élèvent à 2 326,43 M€ en autorisations
 53 292 cofinancés avec les conseils généraux en faveur des bénéficiaires du RSA. Sur la base du cadencement constaté en 2009, les entrées 2010 engendrent un effectif moyen mensuel de 97 249 bénéficiaires. Dans le cadre du plan de relance de l’économie, le taux de prise en charge des CUI-CAE est exceptionnellement porté en 2010 à 90% du SMIC horaire brut pour les contrats signés au 1er semestre, et à 80% pour les contrats signés au 2nd semestre. Pour les embauches réalisées dans les ateliers et chantiers d’insertion (50 000 entrées), le taux de prise en charge est porté à 105% du SMIC horaire brut afin d’assurer un niveau d’aide équivalent à celui dont bénéficiaient ces employeurs dans le cadre du contrat d’avenir. Le taux de prise en charge prévisionnel des contrats en cours en 2011 est estimé à 87,69 % en moyenne pour tous les types de publics. Le montant de l’aide versée en 2011 pour ces contrats, calculé sur la base de ces paramètres, s’élève donc à 773,87 €. Le cofinancement assuré par les conseils généraux pour les bénéficiaires du RSA correspond à 88 % du montant du RSA pour une personne isolée sans activité, soit une aide mensuelle de 409,74 € par contrat en 2011. La part des contrats cofinancés est estimée à 14,15% des contrats en cours en 2011. Le coût moyen mensuel pour les conseils généraux, rapporté à l’ensemble des contrats signés en 2010 s’élève donc en 2011 à 58,0 €.
 
 <!-- tableau id=p059-t338 pages=59 -->
-CUI – CAE : coût en 2011 des entrées 2010 – AE = CP
+- **Titre** : CUI – CAE : coût en 2011 des entrées 2010 – AE = CP
 
 | Entrées prévues | Effectifs moyen mensuel (1) | Coût unitaire moyen mensuel total (2) | Dont part Conseil général (3) | Dont part Etat (4) = (2) – (3) | Taux de rupture (5) | Crédits prévus en PLF 2011 (1) x (4) x (100% - (5)) x 12 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2008,7 +1950,7 @@ CUI – CAE : coût en 2011 des entrées 2010 – AE = CP
 CUI-CAE de 8,58 mois, de durée hebdomadaire égale à 21,9 heures et de la conclusion en 2011 de 340 000 contrats dont 51 000 cofinancés avec les conseils généraux en faveur des bénéficiaires du RSA. Sur la base du cadencement constaté en 2009, les entrées 2011 engendrent un effectif moyen mensuel de 147 478 bénéficiaires. Le taux de prise en charge des CUI-CAE est fixé à 70 % du SMIC horaire brut. Toutefois, pour les embauches réalisées dans les ateliers et chantiers d’insertion (50 000 entrées), le taux de prise en charge exceptionnel de 105% du SMIC horaire brut est reconduit en 2011 afin d’assurer un niveau d’aide équivalent à celui dont bénéficiaient ces employeurs dans le cadre du contrat d’avenir. Le taux de prise en charge prévisionnel des contrats en cours en 2011 est ainsi estimé à 78,75 % en moyenne pour tous les contrats. Le montant de l’aide versée en 2011 pour ces contrats, calculé sur la base de ces paramètres, s’élève à 672,62 €. Le coût unitaire moyen à la charge des conseils généraux dans le cadre du cofinancement des contrats signés en faveur des bénéficiaires du RSA (15% des contrats signés) s’élève à 61,46 € d’où un coût unitaire mensuel moyen pour l’État de 611,16 €. A compter du 2nd semestre 2011, l’engagement juridique devrait être calculé sur la base du coût pluriannuel total des contrats signés. Il en résulte des modalités de budgétisation distinctes entre le premier et le second semestre 2011.
 
 <!-- tableau id=p059-t647 pages=59 -->
-CUI - CAE : coût en 2011 des entrées du 1er semestre 2011 – AE = CP
+- **Titre** : CUI - CAE : coût en 2011 des entrées du 1er semestre 2011 – AE = CP
 
 | Entrées prévisionnelles | Effectifs moyen mensuel (1) | Coût unitaire moyen mensuel total (2) | Dont part Conseil général (3) | Dont part Etat (4) = (2) – (3) | Taux de rupture (5) | Crédits prévus en PLF 2011 (1) x (4) x (100% - (5)) x 12 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2016,7 +1958,7 @@ CUI - CAE : coût en 2011 des entrées du 1er semestre 2011 – AE = CP
 <!-- /tableau -->
 
 <!-- tableau id=p059-t720 pages=59 -->
-CUI - CAE : coût en 2011 des entrées du 2nd semestre 2011 – AE ≠CP
+- **Titre** : CUI - CAE : coût en 2011 des entrées du 2nd semestre 2011 – AE ≠CP
 
 | Entrées prévisionnelles (1) | Effectifs moyen mensuel (1’) | Coût unitaire moyen mensuel total (2) | Dont part Conseil général (3) | Dont part Etat (4) = (2) – (3) | Durée moyenne en mois (5) | Taux de rupture (6) | Autorisations d’engagement prévues en PLF 2011 (1) * (4) * (5) | Crédits de paiement prévus en PLF 2011 (1’) x (4) x (100% - (6)) x 12 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2035,7 +1977,7 @@ Les crédits prévus en PLF 2011 s’élèvent à 303,19 M€ en autorisations d
 - Le coût des entrées 2010 repose sur une hypothèse de durée moyenne des CUI-CIE de 11,28 mois, d’une durée hebdomadaire de 32,28 heures de travail et sur la conclusion en 2010 de 120 000 contrats. Les contrats financés intégralement par les conseils généraux en faveur des bénéficiaires du RSA ne sont pas comptabilisés dans ce total. Le taux de prise en charge moyen est de 37,37 % du SMIC horaire brut, soit un coût unitaire moyen mensuel de 470,49 €. La part des contrats cofinancés par les conseils généraux pour les bénéficiaires du RSA s’établit à 3% des CUI-CIE signés en 2010. Il en résulte un coût unitaire moyen rapporté au total des contrats signés en 2010, pour les conseils généraux, de 12,29 €, d’où un coût unitaire moyen pour l’État de 458,20 €.
 
 <!-- tableau id=p060-t330 pages=60 -->
-CUI – CIE : coût en 2011 des entrées 2010 – AE = CP
+- **Titre** : CUI – CIE : coût en 2011 des entrées 2010 – AE = CP
 
 | Entrées prévues | Effectifs moyen mensuel (1) | Coût unitaire moyen mensuel total (2) | Dont part Conseil général (3) | Dont part Etat (4) = (2) – (3) | Taux de rupture (5) | Crédits prévus en PLF 2011 (1) x (4) x (100% - (5)) x 12 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2045,7 +1987,7 @@ CUI – CIE : coût en 2011 des entrées 2010 – AE = CP
 - Le coût des entrées 2011 repose sur une hypothèse de durée moyenne prévisionnelle des CUI-CIE de 10,08 mois, d’une durée hebdomadaire de 33 heures et sur la conclusion en 2011 de 50 000 contrats. Les contrats qui pourront être financés intégralement par les conseils généraux en faveur des bénéficiaires du RSA ne sont pas comptabilisés dans ce total. Le taux de prise en charge moyen est de 30,7 % du SMIC horaire brut, soit un coût unitaire moyen mensuel de 395,12 €. La part des contrats financés partiellement par les conseils généraux pour les bénéficiaires du RSA s’établit à 3% des CUI-CIE signés en 2010. Il en résulte un coût unitaire moyen pour les conseils généraux de 12,29 €, d’où un coût unitaire moyen pour l’Etat de 382,83 €. A compter du 2nd semestre 2011, l’engagement juridique sera calculé sur la base du coût pluriannuel total des contrats signés.
 
 <!-- tableau id=p060-t510 pages=60 -->
-CUI - CIE : coût en 2011 des entrées du 1er semestre 2011 – AE = CP Coût unitaire Dont part Crédits prévus en Effectifs moyen Dont part Etat Taux de moyen Conseil PLF 2011 Entrées prévues mensuel (4) = (2) – (3) rupture mensuel total général (1) x (4) x (100% (1) (5) (2) (3) - (5)) x 12
+- **Titre** : CUI - CIE : coût en 2011 des entrées du 1er semestre 2011 – AE = CP Coût unitaire Dont part Crédits prévus en Effectifs moyen Dont part Etat Taux de moyen Conseil PLF 2011 Entrées prévues mensuel (4) = (2) – (3) rupture mensuel total général (1) x (4) x (100% (1) (5) (2) (3) - (5)) x 12
 
 | 25 000 Entrées prévisionnelles (1) | 17 034 Effectifs moyen mensuel (1’) | 395,12 € 12,29 € 382,83 € 18,5 % CUI - CIE : coût en 2011 des entrées du 2nd semestre 2011 – AE ≠CP Coût unitaire Dont part Dont part Etat Durée moyenne Taux de moyen mensuel Conseil (4) = (2) – (3) en mois rupture total général (5) (6) (2) (3) | 395,12 € 12,29 € 382,83 € 18,5 % CUI - CIE : coût en 2011 des entrées du 2nd semestre 2011 – AE ≠CP Coût unitaire Dont part Dont part Etat Durée moyenne Taux de moyen mensuel Conseil (4) = (2) – (3) en mois rupture total général (5) (6) (2) (3) | 395,12 € 12,29 € 382,83 € 18,5 % CUI - CIE : coût en 2011 des entrées du 2nd semestre 2011 – AE ≠CP Coût unitaire Dont part Dont part Etat Durée moyenne Taux de moyen mensuel Conseil (4) = (2) – (3) en mois rupture total général (5) (6) (2) (3) | 395,12 € 12,29 € 382,83 € 18,5 % CUI - CIE : coût en 2011 des entrées du 2nd semestre 2011 – AE ≠CP Coût unitaire Dont part Dont part Etat Durée moyenne Taux de moyen mensuel Conseil (4) = (2) – (3) en mois rupture total général (5) (6) (2) (3) | 395,12 € 12,29 € 382,83 € 18,5 % CUI - CIE : coût en 2011 des entrées du 2nd semestre 2011 – AE ≠CP Coût unitaire Dont part Dont part Etat Durée moyenne Taux de moyen mensuel Conseil (4) = (2) – (3) en mois rupture total général (5) (6) (2) (3) | 63,78 M€ Autorisations d’engagement prévues en PLF 2011 (1) * (4) * (5) | Crédits de paiement prévus en PLF 2011 (1’) x (4) x (100% - (6)) x 12 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2066,7 +2008,7 @@ Le CAE DOM est une mesure permettant aux employeurs des départements d’outre-
 <!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 102 Accès et retour à l’emploi 61 -->
 
 <!-- tableau id=p061-t222 pages=61 -->
-CAE-DOM : coût des entrées antérieures à 2011
+- **Titre** : CAE-DOM : coût des entrées antérieures à 2011
 
 | Effectif (1) | Coût unitaire moyen mensuel (2) | Crédits prévus en PLF 2011 (1) x (2) x 12 |
 | --- | --- | --- |
@@ -2083,7 +2025,7 @@ En nomenclature, ces dépenses constituent un transfert aux autres collectivité
 Le CES a été remplacé au 1er janvier 2006 par le contrat d’accompagnement dans l’emploi (CAE non marchand) sauf à Mayotte où il subsiste en vertu de l’article L.322-1 du code du travail applicable dans cette collectivité. Les crédits prévus en PLF 2011 s’élèvent à 10,28 M€ en AE et à 13,82 M€ en CP. Le calcul repose sur l’hypothèse de 3 500 nouvelles entrées en 2011.
 
 <!-- tableau id=p061-t483 pages=61 -->
-CES : coût en CP des entrées antérieures à 2011
+- **Titre** : CES : coût en CP des entrées antérieures à 2011
 
 | Effectif (1) › 3000 CES : coût Effectif (1) | Coût unitaire moyen mensuel (2) › 98,33 € en AE et en CP des entrées Coût unitaire moyen mensuel (2) | Crédits prévus en PLF 2011 (1) x (2) x 12 › 3,54 M€ de 2011 Crédits prévus en PLF 2011 (1) x (2) x 12 |
 | --- | --- | --- |
@@ -2119,7 +2061,7 @@ En nomenclature, ces dépenses constituent un transfert aux autres collectivité
 Le CIA est prévu à l’article L. 522-8 du code de l’action sociale et des familles et consiste à remettre en activité des personnes en difficulté d’accès à l’emploi, par l’exécution de tâches d’utilité sociale. Il est réservé aux allocataires du RSA et géré par l’agence départementale d’insertion (ADI). Les crédits prévus en PLF 2011 s’élèvent à 6,34 M€ en AE et 11,98 M€ en CP. Le calcul repose sur l’hypothèse de 3 440 nouvelles entrées en 2011.
 
 <!-- tableau id=p062-t407 pages=62 -->
-CIA : coût en CP des entrées antérieures à 2011
+- **Titre** : CIA : coût en CP des entrées antérieures à 2011
 
 | Effectif (1) | Coût unitaire moyen mensuel (2) | Crédits prévus en PLF 2011 (1) x (2) x 12 |
 | --- | --- | --- |
@@ -2158,7 +2100,7 @@ Le SFIP remplace, uniquement à Saint-Pierre-et-Miquelon, le stage d’insertion
 Les CDL ont été créés par une circulaire du ministère du travail en date du 15 juillet 1991. Ils concernent Mayotte. Les crédits prévus en PLF 2011 s’élèvent à 2,63 M€ en AE et à 2,63 M€ en CP. Le calcul repose sur une hypothèse de conclusion de 2 500 nouvelles entrées au coût unitaire moyen mensuel de 86,54 €. Le coût en 2011 des engagements antérieurs est de 0,03 M€.
 
 <!-- tableau id=p063-t367 pages=63 -->
-CDL : coût en CP des entrées de 2011
+- **Titre** : CDL : coût en CP des entrées de 2011
 
 | Effectif (1) | Coût unitaire moyen mensuel (2) | Crédits prévus en PLF 2011 (1) x (2) x 12 |
 | --- | --- | --- |
@@ -2177,10 +2119,8 @@ Les crédits d’intervention de cette sous action couvrent le financement par l
 
 - au financement de mesures en faveur de l’insertion par l’activité économique (207,08 M€ en AE et CP).
 
-### 1 - ACCOMPAGNEMENT RENFORCÉ DES JEUNES VERS L'EMPLOI
-
 <!-- tableau id=p063-t616 pages=63 -->
-1 - ACCOMPAGNEMENT RENFORCÉ DES JEUNES VERS L'EMPLOI
+- **Titre** : 1 - ACCOMPAGNEMENT RENFORCÉ DES JEUNES VERS L'EMPLOI
 
 | Accompagnement renforcé des jeunes | Titre 6 – catégorie 1 | Titre 6 – catégorie 2 | Titre 6 – catégorie 4 | Total |
 | --- | --- | --- | --- | --- |
@@ -2257,7 +2197,7 @@ Le parrainage vise à faciliter l'accès ou le maintien dans l'emploi de demande
 | --- | --- | --- | --- | --- |
 | 305 € | 26 230 parcours parrainés | 8 M€ | environ 50% du coût | 4,0 M€ |
 
-* Collectivités locales notamment En nomenclature, cette dépense constitue un transfert aux autres collectivités. ● Les Écoles de la deuxième chance
+- **Note** : * Collectivités locales notamment En nomenclature, cette dépense constitue un transfert aux autres collectivités. ● Les Écoles de la deuxième chance
 <!-- /tableau -->
 
 Cette dépense issue du Plan d’urgence pour l’emploi des jeunes et constituant aussi une déclinaison du Plan Espoir banlieues était inscrite en LFI pour 2010 sur le programme 316 de la Mission Plan de relance de l’économie.
@@ -2274,10 +2214,8 @@ L’État participe au financement des Écoles de la deuxième chance (E2C) à h
 
 Cette dépense constitue un transfert aux autres collectivités.
 
-### 2 - FINANCEMENT DES MESURES EN FAVEUR DE L'EMPLOI DES PERSONNES HANDICAPÉES
-
 <!-- tableau id=p065-t481 pages=65 -->
-2 - FINANCEMENT DES MESURES EN FAVEUR DE L'EMPLOI DES PERSONNES HANDICAPÉES
+- **Titre** : 2 - FINANCEMENT DES MESURES EN FAVEUR DE L'EMPLOI DES PERSONNES HANDICAPÉES
 
 | Mesures en faveur de l'emploi des personnes handicapées | Titre 6 – catégorie 1 | Titre 6 – catégorie 2 | Titre 6 – catégorie 4 | Total |
 | --- | --- | --- | --- | --- |
@@ -2338,10 +2276,8 @@ La dotation permet par ailleurs de financer les aides individuelles prévues par
 
 En nomenclature, cette dépense constitue un transfert aux ménages et un transfert aux autres collectivités.
 
-### 3- SOUTIEN DE L’ÉTAT AU SECTEUR DE L’INSERTION PAR L’ACTIVITÉ ÉCONOMIQUE
-
 <!-- tableau id=p066-t573 pages=66 -->
-3- SOUTIEN DE L’ÉTAT AU SECTEUR DE L’INSERTION PAR L’ACTIVITÉ ÉCONOMIQUE
+- **Titre** : 3- SOUTIEN DE L’ÉTAT AU SECTEUR DE L’INSERTION PAR L’ACTIVITÉ ÉCONOMIQUE
 
 | Soutien de l'État au secteur de l'Insertion par l'activité économique | Titre 6 – catégorie 2 | Titre 6 – catégorie 4 | Total |
 | --- | --- | --- | --- |
@@ -2420,10 +2356,8 @@ Cette dépense constitue un transfert aux entreprises.
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p069-t221 pages=69 -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2010 › Autorisations d’engagement | LFI 2010 › Crédits de paiement | PLF 2011 › Autorisations d’engagement | PLF 2011 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2435,10 +2369,8 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p069-t423 pages=69 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT rémunérés par ce programme | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › contrats | Prévision 2011 › ETPT rémunérés par ce programme | Prévision 2011 › ETP rémunérés par les opérateurs › sous | Prévision 2011 › ETP rémunérés par les opérateurs › hors | Prévision 2011 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2454,10 +2386,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 
 (3)  La prévision actualisée 2010 correspond soit à la LFI 2010, soit au dernier état du tableau des emplois voté par le conseil d’administration.
 
-### EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
-
 <!-- tableau id=p069-t619 pages=69 -->
-EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
+- **Titre** : EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
 | Intitulé de l’opérateur programme chef de file | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs (3) › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs (3) › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs (3) › contrats | Prévision actualisée 2010 (4) › ETPT rémunérés par ce programme | Prévision actualisée 2010 (4) › ETP rémunérés par les opérateurs (3) › sous | Prévision actualisée 2010 (4) › ETP rémunérés par les opérateurs (3) › hors | Prévision actualisée 2010 (4) › ETP rémunérés par les opérateurs (3) › contrats | Prévision 2011 › ETPT rémunérés par ce programme | Prévision 2011 › ETP rémunérés par les opérateurs (3) › sous | Prévision 2011 › ETP rémunérés par les opérateurs (3) › hors | Prévision 2011 › ETP rémunérés par les opérateurs (3) › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2507,10 +2437,9 @@ L’ASP est un établissement public interministériel à caractère administrat
 <!-- p. 71 -->
 <!-- entete-page: PLF 2011 OPÉRATEURS Programme n° 102 Accès et retour à l’emploi 71 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p071-t144 pages=71 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p071-t144 pages=71 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2009 › Autorisations d’engagement | Exécution 2009 › Crédits de paiement | LFI 2010 › Autorisations d’engagement | LFI 2010 › Crédits de paiement | PLF 2011 › Autorisations d’engagement | PLF 2011 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2525,10 +2454,8 @@ FINANCEMENT DE L’ÉTAT
 
 Les financements indiqués sont ceux portés par la mission « Travail et emploi ». L’ensemble des financements de l’ASP est précisé dans le projet annuel de performance du programme 154 « Économie et développement durable de l’agriculture, de la pêche et des territoires » de la mission « Agriculture, pêche, alimentation, forêt et affaires rurales » auquel l’opérateur est rattaché à titre principal.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p071-t420 pages=71 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2009 (1) | Prévision actualisée 2010 (2) | Prévision 2011 |
 | --- | --- | --- | --- |
@@ -2553,10 +2480,9 @@ L’activité de l’EPIDE se rattache à l’action 2 « Amélioration des disp
 
 La tutelle de l’établissement est exercée par le ministère de la défense, par le secrétariat d’État chargé de l’emploi et par le secrétariat d’État chargé de la politique de la Ville
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p072-t281 pages=72 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p072-t281 pages=72 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2009 › Autorisations d’engagement | Exécution 2009 › Crédits de paiement | LFI 2010 › Autorisations d’engagement | LFI 2010 › Crédits de paiement | PLF 2011 › Autorisations d’engagement | PLF 2011 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2568,7 +2494,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET PRÉVISIONNEL 2010 DE L’OPÉRATEUR
 
 <!-- tableau id=p072-t450 pages=72 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2009 | Budget prévisionnel 2010 | Recettes | Exécution 2009 | Budget prévisionnel 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -2583,7 +2509,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p072-t628 pages=72 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2009 | Budget prévisionnel 2010 | Ressources | Exécution 2009 | Budget prévisionnel 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -2600,18 +2526,17 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p073-t182 pages=73 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p073-t182 pages=73 -->
+- **Titre** : Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 |  | 40 256 | 45 153 |  | 4 043 | 89 452 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p073-t268 pages=73 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2009 (1) | Prévision actualisée 2010 (2) | Prévision 2011 |
 | --- | --- | --- | --- |
@@ -2642,10 +2567,9 @@ L’activité du fonds de solidarité se rattache à l’action 1 « Indemnisati
 
 La tutelle de l’établissement est exercée par le ministère de l’économie, de l’industrie et de l’emploi, le ministère du travail, des relations sociales, de la famille et de la solidarité et le ministère du budget, des comptes publics et de la fonction publique.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p074-t429 pages=74 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p074-t429 pages=74 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2009 › Autorisations d’engagement | Exécution 2009 › Crédits de paiement | LFI 2010 › Autorisations d’engagement | LFI 2010 › Crédits de paiement | PLF 2011 › Autorisations d’engagement | PLF 2011 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2658,7 +2582,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET PRÉVISIONNEL 2010 DE L’OPÉRATEUR
 
 <!-- tableau id=p074-t603 pages=74 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2009 | Budget prévisionnel 2010 | Recettes | Exécution 2009 | Budget prévisionnel 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -2676,7 +2600,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLF 2011 OPÉRATEURS Programme n° 102 Accès et retour à l’emploi 75 -->
 
 <!-- tableau id=p075-t131 pages=75 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2009 | Budget prévisionnel 2010 | Ressources | Exécution 2009 | Budget prévisionnel 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -2688,10 +2612,8 @@ Tableau de financement abrégé (en milliers d’euros)
 | Apport au fonds de roulement |  | 60 | Prélèvement sur le fonds de roulement | 27 853 |  |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p075-t289 pages=75 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2009 (1) | Prévision actualisée 2010 (2) | Prévision 2011 |
 | --- | --- | --- | --- |
@@ -2736,10 +2658,9 @@ Tout au long de l’année 2009, l’opérateur a déployé un premier niveau d�
 
 - de poursuivre la rénovation de son offre de service et, en particulier, ses dispositifs d’intervention et le suivi personnalisé des demandeurs d’emploi.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p076-t543 pages=76 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p076-t543 pages=76 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2009 › Autorisations d’engagement | Exécution 2009 › Crédits de paiement | LFI 2010 › Autorisations d’engagement | LFI 2010 › Crédits de paiement | PLF 2011 › Autorisations d’engagement | PLF 2011 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2755,7 +2676,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET PRÉVISIONNEL 2010 DE L’OPÉRATEUR
 
 <!-- tableau id=p077-t155 pages=77 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2009 | Budget prévisionnel 2010 | Recettes | Exécution 2009 | Budget prévisionnel 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -2770,7 +2691,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p077-t332 pages=77 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2009 | Budget prévisionnel 2010 | Ressources | Exécution 2009 | Budget prévisionnel 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -2784,10 +2705,8 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Les comptes 2009 de l’établissement incluent 13 jours au titre de l’année 2008, compte tenu de la date de création de Pôle emploi au 19 décembre 2008.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p077-t528 pages=77 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2009 (1) | Prévision actualisée 2010 (2) | Prévision 2011 |
 | --- | --- | --- | --- |
@@ -2883,10 +2802,8 @@ ECONOMIQUE ET FINANCIERE
 
 ECONOMIQUE ET FINANCIERE
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p078-t671 pages=78 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -3015,10 +2932,8 @@ L’ensemble des actions du programme poursuit un double objectif de sécurisati
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p086-t254 pages=86 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -3037,10 +2952,8 @@ L’ensemble des actions du programme poursuit un double objectif de sécurisati
 <!-- p. 87 -->
 <!-- entete-page: PLF 2011 Accompagnement des mutations économiques et développement de l’emploi PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 87 -->
 
-### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p087-t254 pages=87 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -3061,10 +2974,8 @@ L’ensemble des actions du programme poursuit un double objectif de sécurisati
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p088-t255 pages=88 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -3083,10 +2994,8 @@ L’ensemble des actions du programme poursuit un double objectif de sécurisati
 <!-- p. 89 -->
 <!-- entete-page: PLF 2011 Accompagnement des mutations économiques et développement de l’emploi PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 89 -->
 
-### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p089-t254 pages=89 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -3105,10 +3014,8 @@ L’ensemble des actions du programme poursuit un double objectif de sécurisati
 <!-- p. 90 -->
 <!-- entete-page: 90 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p090-t237 pages=90 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Demandées pour 2011 | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Demandés pour 2011 |
 | --- | --- | --- | --- | --- |
@@ -3134,10 +3041,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2011 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2011. L'impact des dispositions fiscales de ce dernier sur les recettes 2011 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (19)
-
-<!-- tableau id=p091-t342 pages=91-93 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (19)
+<!-- tableau id=p091-t342 pages=91-93 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (19)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2009 | Chiffrage › pour 2010 | Chiffrage › pour 2011 |
 | --- | --- | --- | --- | --- |
@@ -3260,10 +3166,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (19)
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p094-t236 pages=94 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -3449,7 +3353,7 @@ La masse financière contrôlable s’élève à environ 28 milliards d'euros an
 ### INDICATEUR 1.1 : Part de la masse financière contrôlée sur la masse contrôlable
 
 <!-- tableau id=p103-t306 pages=103 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3463,7 +3367,7 @@ Source des données : SI PACTOLE / DIRECCTE /-DGEFP / Mission de l’organisatio
 ### INDICATEUR 1.2 : Nombre d’entités contrôlées sur le nombre d’entités contrôlables
 
 <!-- tableau id=p103-t526 pages=103 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3484,7 +3388,7 @@ L’État mobilise dans le cadre de cet objectif, des moyens d’étude et de co
 ### INDICATEUR 2.1 : Nombre de salariés couverts par une démarche d’appui conseil en GPEC
 
 <!-- tableau id=p104-t352 pages=104 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3498,7 +3402,7 @@ Il s’agit de comptabiliser les effectifs des entreprises engagées dans une d�
 ### INDICATEUR 2.2 : Part des salariés les plus fragilisés dans les publics bénéficiaires des actions de développement de l’emploi et des compétences (ADEC)
 
 <!-- tableau id=p104-t563 pages=104 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3526,7 +3430,7 @@ Les cellules de reclassement constituent la structure d’accompagnement de réf
 ### INDICATEUR 3.1 : Nombre d’emplois créés par rapport au nombre d’emplois supprimés, à l’échéance des conventions de revitalisation
 
 <!-- tableau id=p105-t475 pages=105 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3589,7 +3493,7 @@ S’agissant du développement de la VAE d’un point de vue interministériel, 
 ### INDICATEUR 4.1 : Taux d’insertion dans l’emploi à l’issue du contrat d’apprentissage
 
 <!-- tableau id=p107-t258 pages=107 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3603,7 +3507,7 @@ Le taux d’insertion dans l’emploi est mesuré 7 mois après la fin du contra
 ### INDICATEUR 4.2 : Taux d’insertion dans l’emploi à l’issue du contrat de professionnalisation (par tranche d’âge de : -26 ans, 26-45 ans, +45 ans)
 
 <!-- tableau id=p107-t476 pages=107 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3622,7 +3526,7 @@ Numérateur : nombre de sortants de contrats de professionnalisation embauchés 
 ### INDICATEUR 4.3 : Taux d’accès à l’emploi ou à une formation qualifiante à l’issue d’une formation aux compétences-clefs
 
 <!-- tableau id=p108-t160 pages=108 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3636,7 +3540,7 @@ Numérateur : Nombre d’apprenants qui, six mois après avoir suivi une formati
 ### INDICATEUR 4.4 : Accès à la VAE
 
 <!-- tableau id=p108-t357 pages=108 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3660,7 +3564,7 @@ Ces opérateurs mettent en œuvre au profit des créateurs les différents types
 ### INDICATEUR 5.1 : Taux de croissance annuel du nombre d’heures travaillées dans le secteur des services à la personne
 
 <!-- tableau id=p109-t198 pages=109 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3676,7 +3580,7 @@ L’indicateur a pour finalité d’identifier la croissance de l’emploi dans 
 ### INDICATEUR 5.2 : Taux d’emploi créé (y compris celui du créateur) à la création, à un an et trois ans dans les entreprises créées et accompagnées
 
 <!-- tableau id=p109-t554 pages=109 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3697,7 +3601,7 @@ Nombre d’entreprises créées et accompagnées à T
 ### INDICATEUR 5.3 : Part des auto-entrepreneurs ayant basculé dans le régime normal
 
 <!-- tableau id=p110-t148 pages=110 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3713,10 +3617,8 @@ Les données nécessaires au renseignement de ce nouvel indicateur n’ont pu ê
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p111-t197 pages=111 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3735,7 +3637,7 @@ Les données nécessaires au renseignement de ce nouvel indicateur n’ont pu ê
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p111-t581 pages=111 -->
-Génération CPER 2007-2013
+- **Titre** : Génération CPER 2007-2013
 
 | Action | CPER 2007-2013 (rappel du montant initial) | AE engagées au 31/12/2010 | CP réalisés au 31/12/2010 | AE demandées pour 2011 | CP demandés pour 2011 | CP sur engage-ments à couvrir après 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3745,7 +3647,7 @@ Génération CPER 2007-2013
 <!-- /tableau -->
 
 <!-- tableau id=p111-t733 pages=111 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | CP demandés pour 2011 | CP sur engagements à couvrir après 2011 |  |
 | --- | --- | --- |
@@ -3755,10 +3657,8 @@ Total des crédits de paiement pour ce programme
 <!-- p. 112 -->
 <!-- entete-page: 112 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p112-t173 pages=112 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -3783,9 +3683,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2013 sur engagements non couverts au 31/12/2011 | (10) |  |
 | Estimation du montant maximal de CP nécessaires après 2013 pour couvrir les engagements non couverts au 31/12/2011 *** | (11) = (8) - (9) - (10) | 0 |
 | + |  | 0 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les engagements sur années antérieures non couverts par des paiements au 31/12/2008 (3) concernent principalement les dispositifs suivants : crédits déconcentrés de restructuration, aide au conseil GPEC – EDEC, subventions d’investissement des opérateurs.
 
@@ -3794,10 +3694,8 @@ N.B. : les montants en italiques correspondent aux montants hors T2.
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Anticipation et accompagnement des conséquences des mutations économiques sur l’emploi
-
 <!-- tableau id=p113-t219 pages=113 -->
-ACTION n° 01 : Anticipation et accompagnement des conséquences des mutations économiques sur l’emploi
+- **Titre** : ACTION n° 01 : Anticipation et accompagnement des conséquences des mutations économiques sur l’emploi
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3807,10 +3705,8 @@ ACTION n° 01 : Anticipation et accompagnement des conséquences des mutations �
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p113-t358 pages=113 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3823,10 +3719,8 @@ Les dépenses de fonctionnement courant prévues pour l’action couvrent les fr
 
 - préretraites progressives : 0,09 M€. Au total, 1,10 M€ sont prévus au titre des frais de gestion de l’Unedic pour les dispositifs de cette action.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p113-t575 pages=113 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3846,10 +3740,8 @@ Les crédits d’intervention de cette action, prévus à hauteur de 468,98 M€
 <!-- p. 114 -->
 <!-- entete-page: 114 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
-### SOUS ACTION 1 : ANTICIPATION DES MUTATIONS ET GESTION ACTIVE DES RESSOURCES HUMAINES
-
 <!-- tableau id=p114-t143 pages=114 -->
-SOUS ACTION 1 : ANTICIPATION DES MUTATIONS ET GESTION ACTIVE DES RESSOURCES HUMAINES
+- **Titre** : SOUS ACTION 1 : ANTICIPATION DES MUTATIONS ET GESTION ACTIVE DES RESSOURCES HUMAINES
 
 | Anticipation des mutations économiques et gestion active des ressources humaines | Titre 6 – catégorie 2 | Titre 6 – catégorie 4 |
 | --- | --- | --- |
@@ -3916,10 +3808,8 @@ L’article 16 de la loi n° 2006-1640 du 21 décembre 2006 de financement de la
 | Crédits de paiement | 277 291 590 | 58 684 547 |
 <!-- /tableau -->
 
-### 1- LES DISPOSITIFS DE MESURES D’ÂGES
-
 <!-- tableau id=p115-t759 pages=115 -->
-1- LES DISPOSITIFS DE MESURES D’ÂGES
+- **Titre** : 1- LES DISPOSITIFS DE MESURES D’ÂGES
 
 | Dispositifs de mesures d’âges | Titre 6 – catégorie 1 |
 | --- | --- |
@@ -3971,7 +3861,7 @@ La justification des crédits prévus au titre de ce dispositif est la suivante 
 - Coût de la mesure :
 
 <!-- tableau id=p116-t710 pages=116 -->
-ASFNE
+- **Titre** : ASFNE
 
 | Nombre moyen mensuel de bénéficiaires (1) | Allocation moyenne mensuelle (2) | Coût brut des allocations (3) = (1) × (2) x 12 | Frais de gestion de Pôle emploi (1%) (4) = (3) × 1% | Coût brut des ASFNE (5) = (3) + (4) |
 | --- | --- | --- | --- | --- |
@@ -3982,7 +3872,7 @@ ASFNE
 <!-- entete-page: PLF 2011 Accompagnement des mutations économiques et développement de l’emploi JUSTIFICATION AU PREMIER EURO Programme n° 103 117 -->
 
 <!-- tableau id=p117-t154 pages=117 -->
-Financement de la mesure :
+- **Titre** : Financement de la mesure :
 
 | Participation des entreprises (6) | Participation de l’Unedic (7) | Contribution totale des tiers (9) = (6 + (7) + (8) | Participation de l’Etat en 2011 (5) - (9) |
 | --- | --- | --- | --- |
@@ -4000,7 +3890,7 @@ La possibilité d’adhérer à une convention était ouverte pour 2 ans. Les sa
 - Coût de la mesure :
 
 <!-- tableau id=p117-t571 pages=117 -->
-PRP
+- **Titre** : PRP
 
 | Nombre moyen mensuel de bénéficiaires (1) | Allocation mensuelle moyenne (2) | Coût brut des allocations (3’) = (1) × (2) x 12 | Frais de gestion de Pôle emploi (1%) (4’) = (3’) × 1% | Coût brut des PRP (5) = (3) + (4) |
 | --- | --- | --- | --- | --- |
@@ -4026,10 +3916,8 @@ L'État peut, dans certains cas, participer au financement des allocations et pr
 
 En nomenclature, cette dépense constitue un transfert aux ménages.
 
-### 2- ACTIONS EN FAVEUR DU RECLASSEMENT DES SALARIÉS
-
 <!-- tableau id=p118-t411 pages=118 -->
-2- ACTIONS EN FAVEUR DU RECLASSEMENT DES SALARIÉS
+- **Titre** : 2- ACTIONS EN FAVEUR DU RECLASSEMENT DES SALARIÉS
 
 | Actions en faveur du reclassement des salariés | Titre 6 catégorie 1 | Titre 6 catégorie 2 | Total |
 | --- | --- | --- | --- |
@@ -4096,7 +3984,7 @@ Sur les sept bassins d’emplois gérés par Transitio : Le versement d’une su
 - d’une partie de l’indemnisation des bénéficiaires soit 9,92 M€ en AE=CP
 
 <!-- tableau id=p120-t247 pages=120 -->
-COÛT ALLOCATION (CTP TRANSITIO)
+- **Titre** : COÛT ALLOCATION (CTP TRANSITIO)
 
 | Stock moyen mensuel (1) | Coût moyen de l’indemnisation (2) | Coût brut (3) = (1) × (2) × 12 | Aide au retour à l’emploi (ARE) (4) | Total ARE perçue (5) = (4) × (1) × 12 | Coût État (6) = (3) – (5) |
 | --- | --- | --- | --- | --- | --- |
@@ -4106,7 +3994,7 @@ COÛT ALLOCATION (CTP TRANSITIO)
 - d’une partie de l’accompagnement des bénéficiaires soit 2,4 M€ en AE=CP
 
 <!-- tableau id=p120-t363 pages=120 -->
-COÛT ACCOMPAGNEMENT (CTP TRANSITIO)
+- **Titre** : COÛT ACCOMPAGNEMENT (CTP TRANSITIO)
 
 | Stock moyen mensuel (1) | Coût moyen mensuel accompagnement (durée 9 mois) (7) | Participation mensuelle Unedic (8) | Participation mensuelle Etat (9) = (7) – (8) | Coût Etat (10) = (1) × (9) × 12 |
 | --- | --- | --- | --- | --- |
@@ -4118,7 +4006,7 @@ COÛT ACCOMPAGNEMENT (CTP TRANSITIO)
 La convention tripartite État / Pôle Emploi / Unedic (2009) fixe la participation de chacun des acteurs intervenant dans le dispositif. A ce titre, l’État finance une partie de l’indemnisation des bénéficiaires soit 44,41 M€ en AE=CP.
 
 <!-- tableau id=p120-t501 pages=120 -->
-COÛT ALLOCATION (CTP Pôle Emploi)
+- **Titre** : COÛT ALLOCATION (CTP Pôle Emploi)
 
 | Stock moyen mensuel (1) | Coût moyen de l’indemnisation (2) | Coût brut (3) = (1) × (2) × 12 | Aide au retour à l’emploi (ARE) (4) | Total ARE perçue (5) = (4) × (1) × 12 | Coût Etat (6) = (3) – (5) |
 | --- | --- | --- | --- | --- | --- |
@@ -4164,10 +4052,8 @@ L’exonération porte sur une franchise de cotisations patronales pendant 5 ans
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p122-t197 pages=122 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4178,10 +4064,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Lieu de ressources, d’analyse et d’information sur la formation professionnelle et l’apprentissage, le Centre INFFO est une association sous tutelle du ministère de l’Économie, de l’Industrie et de l’Emploi. Son conseil d’administration est composé de représentants de l’État, des partenaires sociaux, des Régions et de personnalités qualifiées. Dans le cadre des politiques publiques nationales, européennes et territoriales en la matière, le Centre INFFO a pour mission d’élaborer, de capitaliser et de diffuser l’information et la documentation d’intérêt national à destination, plus particulièrement, des pouvoirs publics et des partenaires sociaux. Il réalise cette mission en liaison avec les dispositifs régionaux d’information, en particulier avec les Centres d’animation, de ressources et d’information sur les formations (CARIF). En outre, le Centre INFFO est chargé de développer et de diffuser des supports d’information, de formation et de documentation à destination de l’ensemble des acteurs de la formation professionnelle, lesquels ont vocation à accueillir, informer, conseiller, orienter ou assister le public final. La subvention 2011 destinée au centre INFFO est de 5,21 M€ en autorisations d’engagement et en crédits de paiement.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p122-t506 pages=122 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4253,10 +4137,8 @@ La validation des acquis de l’expérience, instituée par la loi n°2002-73 du
 | Crédits de paiement | 1 307 591 033 | 507 299 | 1 308 098 332 |
 <!-- /tableau -->
 
-### Tableau récapitulatif des entrées dans les différents dispositifs de formation en alternance
-
 <!-- tableau id=p124-t227 pages=124 -->
-Tableau récapitulatif des entrées dans les différents dispositifs de formation en alternance
+- **Titre** : Tableau récapitulatif des entrées dans les différents dispositifs de formation en alternance
 
 | Dispositifs d’exonérations | 2009 (réalisées) | 2010 (prévisions) | 2011 (PLF) |
 | --- | --- | --- | --- |
@@ -4266,13 +4148,13 @@ Tableau récapitulatif des entrées dans les différents dispositifs de formatio
 | PACTE | 334 | 258 | 179 |
 | TOTAL | 420 969 | 464 078 | 450 990 |
 
-* Les contrats de professionnalisation signés par des jeunes de moins de 26 ans ne donnent pas tous lieu à une exonération spécifique de cotisation sociale compensée à la sécurité sociale à partir des crédits du programme 103. ● Les contrats d’apprentissage
+- **Note** : * Les contrats de professionnalisation signés par des jeunes de moins de 26 ans ne donnent pas tous lieu à une exonération spécifique de cotisation sociale compensée à la sécurité sociale à partir des crédits du programme 103. ● Les contrats d’apprentissage
 <!-- /tableau -->
 
 Les contrats d’apprentissage ont pour but de permettre à leur bénéficiaire d’acquérir une qualification professionnelle sanctionnée par un diplôme ou un titre à finalité professionnelle, dans les conditions prévues à l’article L. 335-6 du code de l’éducation. Les contrats d’apprentissage associent des enseignements généraux, théoriques et pratiques dispensés dans des centres de formation d’apprentis ou des sections d’apprentissage avec l’acquisition d’une compétence professionnelle par l’exercice en entreprise d’une ou plusieurs activités professionnelles en relation directe avec les qualifications préparées. Ils s’adressent à des jeunes âgés de seize ans à vingt-cinq ans. Il existe toutefois des dérogations, par exemple, pour les créateurs d’entreprises, pour lesquels la limite d’âge ne s’applique pas. Les contrats d’apprentissage sont exonérés de cotisations sociales dans les conditions prévues aux articles L. 6243-2 et suivants du code du travail. Il est prévu  1 289,79 M€ en autorisations d’engagement et en crédits de paiement au titre de la compensation de l’exonération.
 
 <!-- tableau id=p124-t554 pages=124 -->
-EFFECTIFS OUVRANT DROIT A L’EXONERATION SPECIFIQUE
+- **Titre** : EFFECTIFS OUVRANT DROIT A L’EXONERATION SPECIFIQUE
 
 | Année d’entrée | Nombre d’entrées (1) | Nombre d’entrées intégrant un taux de rupture de 10% (2) = (1) × 90 % | Mois pris en charge en 2011 (sur une durée moyenne de 21 mois) (3) | Nombre moyen mensuel de bénéficiaires par année d’entrée (4) = (2) × (3) / 12 |
 | --- | --- | --- | --- | --- |
@@ -4285,13 +4167,13 @@ EFFECTIFS OUVRANT DROIT A L’EXONERATION SPECIFIQUE
 Clé de lecture du tableau : les crédits demandés en PLF 2011 permettront de financer un effectif moyen mensuel de 491 708 bénéficiaires pour une durée moyenne de 21,2 mois par bénéficiaire.
 
 <!-- tableau id=p124-t695 pages=124 -->
-COÛT
+- **Titre** : COÛT
 
 | Nombre de contrats (5) | SMIC au 1er janvier 2011 (6) | Temps de travail mensuel forfaitaire (7) | Assiette forfaitaire de calcul des cotisations, en % du SMIC* (8) | Taux moyen d’exonération (9) | Coût mensuel moyen (10) = (6) × (7) × (8) × (9) | Besoin de financement prévisionnel 2010 (5) × (10) × 12 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 491 708 | 9,04 € | 151,67 heures | 32 % | 49,82 % | 218,59 € | 1289,79 M€ |
 
-* compte tenu de la rémunération moyenne des apprentis (43% du SMIC) et d’un abattement forfaitaire de 11 points des cotisations dont bénéficient les employeurs en application de l’article D.6243-55 du code du travail.
+- **Note** : * compte tenu de la rémunération moyenne des apprentis (43% du SMIC) et d’un abattement forfaitaire de 11 points des cotisations dont bénéficient les employeurs en application de l’article D.6243-55 du code du travail.
 <!-- /tableau -->
 
 Cette dépense constitue, en nomenclature, un transfert aux entreprises.
@@ -4306,7 +4188,7 @@ Les contrats de professionnalisation ont été créés par la loi n°2004-391 du
 - Les contrats de professionnalisation bénéficiant aux jeunes de moins de 26 ans ou aux demandeurs d’emploi de plus de 45 ans embauchés par des groupements d’employeurs (GEIQ) organisant des parcours d’insertion et de qualification après le 31 décembre 2007 sont exonérés de cotisations patronales AT/MP :
 
 <!-- tableau id=p125-t345 pages=125 -->
-EFFECTIFS OUVRANT DROIT A L’EXONERATION SPECIFIQUE
+- **Titre** : EFFECTIFS OUVRANT DROIT A L’EXONERATION SPECIFIQUE
 
 | Année d’entrée | Nombre d’entrées (1) | Nombre d’entrées intégrant un taux de rupture de 10% (2) = (1) ×90% | Mois pris en charge en 2011 (sur une durée moyenne de 15 mois) (3) | Nombre moyen mensuel de bénéficiaires par année d’entrée (4) = (2) × (3) / 12 |
 | --- | --- | --- | --- | --- |
@@ -4317,7 +4199,7 @@ EFFECTIFS OUVRANT DROIT A L’EXONERATION SPECIFIQUE
 <!-- /tableau -->
 
 <!-- tableau id=p125-t463 pages=125 -->
-COÛT
+- **Titre** : COÛT
 
 | SMIC horaire prévisionnel pour 2011 (5) | Temps de travail mensuel forfaitaire (6) | Rémunération moyenne (en % du SMIC) (7) | Taux moyen d'exonération (8) | Coût mensuel moyen par bénéficiaire (9) = (5) × (6) × (7) × (8) | Crédits prévus en PLF 2011 (10) = (4) × (9) × 12 |
 | --- | --- | --- | --- | --- | --- |
@@ -4327,7 +4209,7 @@ COÛT
 - Les contrats de professionnalisation qui bénéficient aux demandeurs d’emploi de plus de 45 ans continuent à être exonérés de cotisations patronales d’assurances sociales (hors AT/MP) et d’allocations familiales :
 
 <!-- tableau id=p125-t577 pages=125 -->
-EFFECTIFS OUVRANT DROIT A L’EXONERATION SPECIFIQUE
+- **Titre** : EFFECTIFS OUVRANT DROIT A L’EXONERATION SPECIFIQUE
 
 | Année d’entrée | Nombre d’entrées (1) | Nombre d’entrées intégrant un taux de rupture de 10% (2) = (1) ×90% | Mois pris en charge en 2011 (sur une durée moyenne de 15 mois) (3) | Nombre moyen mensuel de bénéficiaires par année d’entrée (4) = (2) × (3) / 12 |
 | --- | --- | --- | --- | --- |
@@ -4341,7 +4223,7 @@ EFFECTIFS OUVRANT DROIT A L’EXONERATION SPECIFIQUE
 <!-- entete-page: 126 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p126-t126 pages=126 -->
-COÛT
+- **Titre** : COÛT
 
 | SMIC horaire prévisionnel pour 2011 (5) | Temps de travail mensuel forfaitaire (6) | Rémunération moyenne (en % du SMIC) (7) | Taux moyen d'exonération (8) | Coût mensuel moyen par bénéficiaire (9) = (5) × (6) × (7) × (8) | Crédits prévus en PLF 2011 (10) = (4) × (9) × 12 |
 | --- | --- | --- | --- | --- | --- |
@@ -4420,7 +4302,7 @@ Le développement des compétences clés (compréhension et expression écrites,
 <!-- entete-page: 128 Accompagnement des mutations économiques et développement de l’emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p128-t139 pages=128 -->
-La justification des crédits demandés au titre de ce dispositif est la suivante :
+- **Titre** : La justification des crédits demandés au titre de ce dispositif est la suivante :
 
 | Coût moyen d’une heure formateur (1) | Nombre d’heures formateurs (2) | Participation moyenne de l’Etat à la formation (hors FSE) (3) | Participation de l’Etat en 2011 (4) = (1) x (2) x (3) |
 | --- | --- | --- | --- |
@@ -4434,7 +4316,7 @@ Les crédits demandés permettront la formation d’environ 40 000 apprenants. E
 Ces actions ont pour objectif la pré-qualification ou la qualification des détenus en vue de favoriser leur réinsertion.
 
 <!-- tableau id=p128-t389 pages=128 -->
-La justification des crédits demandés au titre de ce dispositif est la suivante :
+- **Titre** : La justification des crédits demandés au titre de ce dispositif est la suivante :
 
 | Coût moyen d’une heure-stagiaire (1) | Nombre d’heures-stagiaires (2) | Participation moyenne du P103 aux actions (3) | Participation du P103 (4) = (1) x (2) x (3) |
 | --- | --- | --- | --- |
@@ -4516,10 +4398,8 @@ Cette mesure fait partie du « Plan d’urgence pour l’emploi des jeunes ». T
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p131-t573 pages=131 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4539,10 +4419,8 @@ Cette action est composée de deux sous actions :
 
 ### SOUS ACTION 1 : BAISSE DU COUT DU TRAVAIL POUR FACILITER LE DEVELOPPEMENT DE TERRITOIRES ET DE SECTEURS A FORTS POTENTIELS D’EMPLOIS
 
-### 1- LES EXONÉRATIONS SPÉCIFIQUES EN FONCTION DES TERRITOIRES OU DES SECTEURS D’ACTIVITÉ
-
 <!-- tableau id=p132-t205 pages=132 -->
-1- LES EXONÉRATIONS SPÉCIFIQUES EN FONCTION DES TERRITOIRES OU DES SECTEURS D’ACTIVITÉ
+- **Titre** : 1- LES EXONÉRATIONS SPÉCIFIQUES EN FONCTION DES TERRITOIRES OU DES SECTEURS D’ACTIVITÉ
 
 | Exonérations zonées / ciblées | Titre 6 - catégorie 1 | Titre 6 - catégorie 2 |
 | --- | --- | --- |
@@ -4602,10 +4480,8 @@ Calculée selon les mêmes modalités que les allégements de charges patronales
 
 L’aide a été prolongée une première fois en 2010 pour toutes les nouvelles embauches du 1er semestre 2010 puis une seconde fois jusqu’au 30 juin 2011 et sera calibrée de sorte que toutes les embauches réalisées dans le cadre de l’ATPE bénéficient de l’aide pendant 12 mois au maximum. La durée moyenne dans le dispositif est cependant inférieure à 12 mois, en raison de la proportion importante des embauches en CDD (environ 60%). Le chiffrage de la mesure en 2011 s’appuie sur les données recueillies en cours de gestion 2010. Un montant de 58,82 M€ en autorisations d’engagement et en crédits de paiement est prévu en 2011. L’aide était rattachée en 2010 à la mission « Plan de relance de l’économie ». Ces dépenses constituent un transfert aux entreprises. SOUS ACTION 2 : PROMOTION DE L’ACTIVITE
 
-### 1 – AIDES A LA CRÉATION ET À LA REPRISE D’ENTREPRISES
-
 <!-- tableau id=p134-t344 pages=134 -->
-1 – AIDES A LA CRÉATION ET À LA REPRISE D’ENTREPRISES
+- **Titre** : 1 – AIDES A LA CRÉATION ET À LA REPRISE D’ENTREPRISES
 
 | Aides à la création et à la reprise d’entreprise | Titre 6 - catégorie 2 |
 | --- | --- |
@@ -4667,7 +4543,7 @@ Il s’agit d'un « bouclier social » pour les micro-entreprises. La mesure con
 ### 2 - DÉVELOPPEMENT DES NOUVELLES FORMES D’EMPLOI
 
 <!-- tableau id=p135-t720 pages=135 -->
-Les crédits prévus pour le développement des nouvelles formes d’emploi s’élèvent à 16,68 M€ en AE et en CP.
+- **Titre** : Les crédits prévus pour le développement des nouvelles formes d’emploi s’élèvent à 16,68 M€ en AE et en CP.
 
 | Développement des nouvelles formes d’emplois | Titre 6 - catégorie 2 | Titre 6 - catégorie 4 | Total |
 | --- | --- | --- | --- |
@@ -4702,10 +4578,8 @@ Cette dotation permet de financer des études et des actions d'ingénierie, d’
 
 Les subventions de promotion de l’emploi ont pour objet de permettre le financement d’actions spécifiques et ponctuelles (mobilisation des partenaires, expérimentation d’actions innovantes) auprès d’organismes afin de les soutenir dans leurs initiatives en faveur de l’emploi, de la lutte contre la précarité et la promotion de l’emploi. Crédits prévus en PLF 2010 : 0,75 M€ en AE et CP. Ces dépenses constituent un transfert aux autres collectivités.
 
-### 3- LES DISPOSITIFS PROPRES À L’OUTRE-MER
-
 <!-- tableau id=p136-t763 pages=136 -->
-3-  LES DISPOSITIFS PROPRES À L’OUTRE-MER
+- **Titre** : 3-  LES DISPOSITIFS PROPRES À L’OUTRE-MER
 
 | Aides à la création d’entreprises dans les DOM | Titre 6 - catégorie 2 | Titre 6 – catégorie 4 |
 | --- | --- | --- |
@@ -4729,7 +4603,7 @@ Les dispositifs relatifs à la création d’entreprise outre-mer sont les suiva
 Le dispositif du PIJ création consiste en une aide financière en capital, exonérée de charge sociale ou fiscale. Le montant maximum de l’aide est de 7 317 €. Le montant de l’aide est déterminé en fonction des caractéristiques financières du projet, et du nombre de personnes physiques bénéficiaires de l’aide (plusieurs associés peuvent, s’ils remplissent les conditions, bénéficier chacun de l’aide). L’aide est versée en au moins deux versements espacés d’au moins 6 mois, après la création effective de l’entreprise. Le premier versement ne peut pas dépasser 80 % de l’aide accordée. Une partie de l’aide, dans la limite maximale de 15 % de cette dernière, peut être consacrée au financement d’heures de conseil ou d’accompagnement et de formation à la gestion. Dans le cadre du PLF 2011, il est prévu d’allouer 1,0 M€ en AE et en CP au PIJ Création afin de couvrir le coût du stock des entrées antérieures à 2011. En effet, le dispositif est supprimé à compter du 1er janvier 2011 ; il est prévu, dans le cadre de la rationalisation avec le dispositif Nacre, qui reste applicable outre-mer, un redéploiement afin que l’offre relative à l’aide à la création d’entreprise soit maintenue à son même niveau sur ces territoires.
 
 <!-- tableau id=p137-t453 pages=137 -->
-PIJ création coût en CP des entrées antérieures à 2011
+- **Titre** : PIJ création coût en CP des entrées antérieures à 2011
 
 | Effectif (1) | Coût unitaire moyen mensuel (2) | Crédits prévus en PLF 2011 (1) x (2) x 12 |
 | --- | --- | --- |
@@ -4747,7 +4621,7 @@ Ces primes sont versées aux employeurs dans les départements d’outre-mer, à
 Les crédits prévus en PLF 2011 s’élèvent à 0,14 M€ en AE et en CP. Le coût des effectifs (stock 2010) est évalué à 0,05 M€.
 
 <!-- tableau id=p137-t714 pages=137 -->
-PIJ création coût en CP des entrées 2011
+- **Titre** : PIJ création coût en CP des entrées 2011
 
 | Effectif (1) | Coût unitaire moyen mensuel (2) | Crédits prévus en PLF 2011 (1) x (2) x 12 |
 | --- | --- | --- |
@@ -4761,10 +4635,8 @@ Ces dépenses constituent  un transfert aux entreprises et aux autres collectivi
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p138-t221 pages=138 -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2010 › Autorisations d’engagement | LFI 2010 › Crédits de paiement | PLF 2011 › Autorisations d’engagement | PLF 2011 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4776,10 +4648,8 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p138-t423 pages=138 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT rémunérés par ce programme | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › contrats | Prévision 2011 › ETPT rémunérés par ce programme | Prévision 2011 › ETP rémunérés par les opérateurs › sous | Prévision 2011 › ETP rémunérés par les opérateurs › hors | Prévision 2011 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4806,10 +4676,9 @@ Aux termes du décret n°2003-479 du 4 juin 2003 modifiant le décret n°76-203 
 
 D’autre part, le Centre INFFO est chargé de développer et de diffuser des supports d’information, de formation et de documentation à destination de l’ensemble des acteurs de la formation professionnelle, lesquels ont vocation à accueillir, informer, conseiller, orienter ou assister le public. La collaboration entre l’État et le Centre-Inffo fait l’objet d’une contractualisation pluriannuelle et s’est matérialisée par la signature d’un troisième contrat d’objectifs couvrant la période 2007-2010. En outre, par avenant au contrat précité, le Centre INFFO développe des activités liées à l’innovation et à la formation ouverte et à distance.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p139-t543 pages=139 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p139-t543 pages=139 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2009 › Autorisations d’engagement | Exécution 2009 › Crédits de paiement | LFI 2010 › Autorisations d’engagement | LFI 2010 › Crédits de paiement | PLF 2011 › Autorisations d’engagement | PLF 2011 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4824,7 +4693,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET PRÉVISIONNEL 2010 DE L’OPÉRATEUR
 
 <!-- tableau id=p140-t155 pages=140 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2009 | Budget prévisionnel 2010 | Recettes | Exécution 2009 | Budget prévisionnel 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -4839,7 +4708,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p140-t332 pages=140 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois › Insuffisance d'autofinancement | Exécution 2009 | Budget prévisionnel 2010 | Ressources › Capacité d'autofinancement | Exécution 2009 | Budget prévisionnel 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -4852,8 +4721,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p140-t536 pages=140 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p140-t536 pages=140 -->
+- **Titre** : Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -4953,10 +4823,8 @@ ECONOMIQUE ET FINANCIERE
 
 ECONOMIQUE ET FINANCIERE
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p141-t659 pages=141 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -5102,10 +4970,8 @@ Dans un contexte marqué par un regain d’attention sociétal sur la santé au 
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p148-t254 pages=148 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -5116,10 +4982,8 @@ Dans un contexte marqué par un regain d’attention sociétal sur la santé au 
 | Total |  | 35 500 000 | 93 910 000 | 129 410 000 |  |
 <!-- /tableau -->
 
-### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p148-t417 pages=148 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -5135,10 +4999,8 @@ Dans un contexte marqué par un regain d’attention sociétal sur la santé au 
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p149-t255 pages=149 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5149,10 +5011,8 @@ Dans un contexte marqué par un regain d’attention sociétal sur la santé au 
 | Total |  | 50 000 | 36 785 990 | 23 734 419 | 60 570 409 |  |
 <!-- /tableau -->
 
-### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p149-t418 pages=149 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5166,10 +5026,8 @@ Dans un contexte marqué par un regain d’attention sociétal sur la santé au 
 <!-- p. 150 -->
 <!-- entete-page: 150 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p150-t237 pages=150 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Demandées pour 2011 | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Demandés pour 2011 |
 | --- | --- | --- | --- | --- |
@@ -5196,10 +5054,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2011 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2011. L'impact des dispositions fiscales de ce dernier sur les recettes 2011 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (8)
-
-<!-- tableau id=p151-t342 pages=151-152 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
+<!-- tableau id=p151-t342 pages=151-152 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2009 | Chiffrage › pour 2010 | Chiffrage › pour 2011 |
 | --- | --- | --- | --- | --- |
@@ -5264,10 +5121,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p153-t236 pages=153 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -5529,7 +5384,7 @@ Cet objectif est transversal à l’ensemble du programme. Pour contribuer à l�
 ### INDICATEUR 1.1 : Part des contrôles portant sur 5 priorités de la politique du travail
 
 <!-- tableau id=p162-t444 pages=162 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5548,7 +5403,7 @@ L’objectif est d’identifier les risques actuels, émergents ou potentiels (p
 ### INDICATEUR 2.1 : Part des interventions du réseau ANACT consacrées aux priorités poursuivies dans le cadre du programme
 
 <!-- tableau id=p163-t160 pages=163 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5563,7 +5418,7 @@ Il s’agit de la proportion de temps opérationnel de l’ANACT et de l’ensem
 ### INDICATEUR 2.2 : Nombre de substances chimiques évaluées par l’ANSES hors procédures Reach et biocides
 
 <!-- tableau id=p163-t382 pages=163 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5581,7 +5436,7 @@ Le ministère du travail garantit la sécurité juridique et la qualité de la r
 ### INDICATEUR 3.1 : Part des entreprises s’étant mises en conformité suite à un premier constat d’infraction par l’inspection du travail sur le droit des contrats de courte durée (CDD, intérim)
 
 <!-- tableau id=p163-t696 pages=163 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5638,7 +5493,7 @@ L’indicateur mesure l’importance prise par la négociation collective dans l
 ### INDICATEUR 4.2 : Délai moyen d’extension par l’administration du travail des accords de branche
 
 <!-- tableau id=p165-t148 pages=165 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5652,7 +5507,7 @@ L’indicateur mesure la qualité du processus d’extension des textes conventi
 ### INDICATEUR 4.3 : Part des établissements (de 11 à 49 salariés) couverts par des délégués du personnel dans 3 secteurs prioritaires
 
 <!-- tableau id=p165-t367 pages=165 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5666,7 +5521,7 @@ Il s’agit du taux des établissements couverts par des délégués du personne
 ### INDICATEUR 4.4 : Pourcentage de branches dont le coefficient de bas de grille atteint au moins le niveau du SMIC
 
 <!-- tableau id=p165-t567 pages=165 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5691,7 +5546,7 @@ D’autre part, dans un objectif de dissuasion, il s’agit d’accroître la pr
 ### INDICATEUR 5.1 : Part des contrôles portant sur le travail illégal
 
 <!-- tableau id=p166-t301 pages=166 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5705,7 +5560,7 @@ Il s’agit de la proportion de contrôles effectués par les services d’inspe
 ### INDICATEUR 5.2 : Part des contrôles pour travail illégal donnant lieu à un PV pour travail illégal
 
 <!-- tableau id=p166-t491 pages=166 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5721,10 +5576,8 @@ Nombre de PV pour travail illégal rapporté au nombre de contrôles pour travai
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p167-t221 pages=167 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5738,10 +5591,8 @@ Nombre de PV pour travail illégal rapporté au nombre de contrôles pour travai
 <!-- p. 168 -->
 <!-- entete-page: 168 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p168-t173 pages=168 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -5767,9 +5618,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 25 290 000 |
 | Estimation du montant maximal de CP nécessaires après 2013 pour couvrir les engagements non couverts au 31/12/2011 *** | (11) = (8) - (9) - (10) | 250 000 |
 | + |  | 250 000 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Près de 95 % du montant prévisionnel du solde des engagements non couverts par des CP au 31/12/2011 (8) reposent sur la prévision du solde de deux dispositifs :
 
@@ -5784,10 +5635,8 @@ N.B. : les montants en italiques correspondent aux montants hors T2.
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Santé et sécurité au travail
-
 <!-- tableau id=p169-t207 pages=169 -->
-ACTION n° 01 : Santé et sécurité au travail
+- **Titre** : ACTION n° 01 : Santé et sécurité au travail
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -5797,10 +5646,8 @@ ACTION n° 01 : Santé et sécurité au travail
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p169-t346 pages=169 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5813,10 +5660,8 @@ Il est prévu d’accorder une subvention pour charges de service public à l’
 
 Il est prévu d’accorder une subvention pour charges de service public à l’ANACT d’un montant de 11,81 M€ en autorisations d’engagement et crédits de paiement. Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p169-t571 pages=169 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5846,10 +5691,8 @@ Les crédits d’intervention, 7,70 M€ en AE et 7,40 M€ en CP, de cette acti
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p170-t624 pages=170 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5871,10 +5714,8 @@ A hauteur de 0,10 M€ d’autorisations d’engagement et de crédits de paieme
 
 Dans la mesure où, d’une part, le mode de désignation des conseillers prudhommes fait actuellement l’objet d’une réflexion et où, d’autre part, le mandat des actuels conseillers prudhommes devrait prochainement être prorogé de 24 mois jusqu’au 31 décembre 2015, il n’est pas prévu de crédits destinés à la tenue d’une nouvelle élection générale dans le PLF 2011.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p171-t214 pages=171 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5898,10 +5739,8 @@ Pour l'année 2011, le montant de l'ensemble des dépenses relatives à la forma
 <!-- p. 172 -->
 <!-- entete-page: 172 Amélioration de la qualité de l’emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
-### ACTION n° 03 : Dialogue social et démocratie sociale
-
 <!-- tableau id=p172-t151 pages=172 -->
-ACTION n° 03 : Dialogue social et démocratie sociale
+- **Titre** : ACTION n° 03 : Dialogue social et démocratie sociale
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -5911,10 +5750,8 @@ ACTION n° 03 : Dialogue social et démocratie sociale
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p172-t290 pages=172 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5942,10 +5779,8 @@ La loi du 20 août 2008 portant rénovation de la démocratie sociale et réform
 
 - Pilotage de l’opération, confié à un prestataire d’assistance à maîtrise d’ouvrage ; Dans un souci de favoriser le taux de participation, une campagne de communication sera initiée, qui reposera sur une stratégie de communication élaborée par une agence spécialisée.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p173-t610 pages=173 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5985,10 +5820,8 @@ Cette action ne comporte pas de crédits relevant du programme 111. Elle corresp
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p175-t221 pages=175 -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2010 › Autorisations d’engagement | LFI 2010 › Crédits de paiement | PLF 2011 › Autorisations d’engagement | PLF 2011 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -6000,10 +5833,8 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p175-t423 pages=175 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT rémunérés par ce programme | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › contrats | Prévision 2011 › ETPT rémunérés par ce programme | Prévision 2011 › ETP rémunérés par les opérateurs › sous | Prévision 2011 › ETP rémunérés par les opérateurs › hors | Prévision 2011 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6017,10 +5848,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 
 (3)  La prévision actualisée 2010 correspond soit à la LFI 2010, soit au dernier état du tableau des emplois voté par le conseil d’administration.
 
-### EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
-
 <!-- tableau id=p175-t602 pages=175 -->
-EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
+- **Titre** : EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
 | Intitulé de l’opérateur programme chef de file | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs (3) › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs (3) › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs (3) › contrats | Prévision actualisée 2010 (4) › ETPT rémunérés par ce programme | Prévision actualisée 2010 (4) › ETP rémunérés par les opérateurs (3) › sous | Prévision actualisée 2010 (4) › ETP rémunérés par les opérateurs (3) › hors | Prévision actualisée 2010 (4) › ETP rémunérés par les opérateurs (3) › contrats | Prévision 2011 › ETPT rémunérés par ce programme | Prévision 2011 › ETP rémunérés par les opérateurs (3) › sous | Prévision 2011 › ETP rémunérés par les opérateurs (3) › hors | Prévision 2011 › ETP rémunérés par les opérateurs (3) › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6065,10 +5894,9 @@ Les priorités de l’ANACT et de son réseau d’associations régionales pour 
 
 - les actions de lutte contre les troubles musculo-squelettiques (TMS). Pour 2009, l’activité opérationnelle du réseau a représenté environ 31 800 jours/an réalisés par près de 170 intervenants dont 80 % dans les ARACT. L’activité de transfert du réseau s’est développée en 2009, associant les entreprises et d’autres partenaires dans le cadre annuel de la Semaine pour la Qualité de la Vie au Travail, la diffusion de plus en plus large de la revue « Travail et Changement » ainsi que les lettres électroniques de l’ANACT et des ARACT.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p176-t670 pages=176 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p176-t670 pages=176 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2009 › Autorisations d’engagement | Exécution 2009 › Crédits de paiement | LFI 2010 › Autorisations d’engagement | LFI 2010 › Crédits de paiement | PLF 2011 › Autorisations d’engagement | PLF 2011 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6083,7 +5911,7 @@ FINANCEMENT DE L’ÉTAT
 ### BUDGET PRÉVISIONNEL 2010 DE L’OPÉRATEUR
 
 <!-- tableau id=p177-t155 pages=177 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2009 | Budget prévisionnel 2010 | Recettes | Exécution 2009 | Budget prévisionnel 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -6098,7 +5926,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p177-t332 pages=177 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2009 | Budget prévisionnel 2010 | Ressources | Exécution 2009 | Budget prévisionnel 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -6110,10 +5938,8 @@ Tableau de financement abrégé (en milliers d’euros)
 | Apport au fonds de roulement |  |  | Prélèvement sur le fonds de roulement | 1 406 | 593 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p177-t490 pages=177 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2009 (1) | Prévision actualisée 2010 (2) | Prévision 2011 |
 | --- | --- | --- | --- |
@@ -6174,10 +6000,9 @@ Pour mener à bien ses missions, l’ANSéS s’appuie largement sur la communau
 <!-- p. 179 -->
 <!-- entete-page: PLF 2011 Amélioration de la qualité de l’emploi et des relations du travail OPÉRATEURS Programme n° 111 179 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p179-t144 pages=179 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p179-t144 pages=179 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2009 › Autorisations d’engagement | Exécution 2009 › Crédits de paiement | LFI 2010 › Autorisations d’engagement | LFI 2010 › Crédits de paiement | PLF 2011 › Autorisations d’engagement | PLF 2011 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6195,10 +6020,8 @@ FINANCEMENT DE L’ÉTAT
 | Total | 78 451 | 78 451 | 85 906 | 85 906 | 99 492 | 98 648 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p179-t427 pages=179 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2009 (1) | Prévision actualisée 2010 (2) | Prévision 2011 |
 | --- | --- | --- | --- |
@@ -6274,10 +6097,8 @@ JEUNESSE ET DE LA VIE ASSOCIATIVE
 
 JEUNESSE ET DE LA VIE ASSOCIATIVE
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p180-t593 pages=180 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -6391,10 +6212,8 @@ Le programme 155, programme support des politiques publiques de la mission inter
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p186-t254 pages=186 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6408,10 +6227,8 @@ Le programme 155, programme support des politiques publiques de la mission inter
 | Total |  | 592 510 540 | 245 507 387 | 15 140 879 | 400 000 | 853 558 806 | 11 000 000 |
 <!-- /tableau -->
 
-### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p186-t531 pages=186 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6430,10 +6247,8 @@ Le programme 155, programme support des politiques publiques de la mission inter
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p187-t255 pages=187 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2010 | Prévisions › FDC et ADP › 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6447,10 +6262,8 @@ Le programme 155, programme support des politiques publiques de la mission inter
 | Total |  | 595 491 971 | 202 695 706 | 13 135 889 | 10 004 500 | 821 328 066 | 17 000 000 |
 <!-- /tableau -->
 
-### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p187-t499 pages=187 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2010 | Prévisions › FDC et ADP › 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6467,10 +6280,8 @@ Le programme 155, programme support des politiques publiques de la mission inter
 <!-- p. 188 -->
 <!-- entete-page: 188 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p188-t237 pages=188 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Demandées pour 2011 | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Demandés pour 2011 |
 | --- | --- | --- | --- | --- |
@@ -6496,10 +6307,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p189-t236 pages=189 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -6649,7 +6458,7 @@ Afin d’assurer une meilleure performance dans le pilotage des politiques publi
 ### INDICATEUR 1.1 : Taux de satisfaction des usagers suite à un contact de moins d’un an avec les DIRECCTE
 
 <!-- tableau id=p194-t367 pages=194 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6667,7 +6476,7 @@ Le programme a engagé une démarche pluriannuelle d’optimisation des moyens a
 ### INDICATEUR 2.1 : Ratio d’efficience bureautique
 
 <!-- tableau id=p194-t705 pages=194 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6689,7 +6498,7 @@ Le nombre de postes de travail est établi sur la base des effectifs physiques r
 ### INDICATEUR 2.2 : Ratio d’efficience de la gestion des ressources humaines
 
 <!-- tableau id=p195-t276 pages=195 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6704,7 +6513,7 @@ Les effectifs intégralement gérés inclus dans le plafond d’emplois sont con
 ### INDICATEUR 2.3 : Efficience de la gestion immobilière
 
 <!-- tableau id=p195-t476 pages=195 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6746,7 +6555,7 @@ La gestion des ressources humaines de la mission interministérielle poursuit de
 ### INDICATEUR 3.1 : Part des agents de la mission affectés aux métiers définis comme prioritaires par le plan de gestion prévisionnel des effectifs, des emplois et des compétences
 
 <!-- tableau id=p196-t491 pages=196 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6760,7 +6569,7 @@ L’indicateur ne concerne que les services déconcentrés de la mission intermi
 ### INDICATEUR 3.2 : Nombre de régions dont le taux de vacance est supérieur au double de la moyenne nationale
 
 <!-- tableau id=p196-t716 pages=196 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6777,7 +6586,7 @@ Cet indicateur met en évidence les déséquilibres territoriaux dans la répart
 ### INDICATEUR 3.3 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
 <!-- tableau id=p197-t241 pages=197 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6793,7 +6602,7 @@ L’objectif vise l’amélioration de la qualité du service offert par le mini
 ### INDICATEUR 4.1 : Taux de satisfaction des utilisateurs des travaux d’études, statistiques et de recherche
 
 <!-- tableau id=p197-t596 pages=197 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6813,7 +6622,7 @@ Source des données : DARES
 ### INDICATEUR 4.2 : Notoriété des travaux d’études, statistiques et de recherche
 
 <!-- tableau id=p198-t168 pages=198 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6829,10 +6638,8 @@ L’indicateur mesure la notoriété des travaux d'études, statistiques et de r
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p199-t221 pages=199 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6845,10 +6652,8 @@ L’indicateur mesure la notoriété des travaux d'études, statistiques et de r
 | Total |  | 592 510 540 | 261 048 266 | 853 558 806 | 592 510 540 | 152 148 266 | 744 658 806 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p199-t526 pages=199 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2010 | Emplois (ETPT) › Demandés pour 2011 | Emplois (ETPT) › Variation 2011/ 2010 | Crédits › Demandés pour 2011 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
@@ -6873,10 +6678,9 @@ DÉPENSES DE PERSONNEL
 <!-- p. 200 -->
 <!-- entete-page: 200 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p200-t147 pages=200 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p200-t147 pages=200 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emploi | Entrées prévues | dont primo-recrutements | Sorties prévues | dont départs en retraite | dont autres départs définitifs | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6944,10 +6748,8 @@ Le GVT solde retenu pour l’estimation de la masse salariale 2011 est de 3,24 M
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p201-t623 pages=201 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 |  | Service | ETPT |
 | --- | --- | --- |
@@ -6964,10 +6766,8 @@ Les agents en poste dans les services déconcentrés représentent 89,8% des eff
 <!-- p. 202 -->
 <!-- entete-page: 202 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p202-t135 pages=202 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -7015,10 +6815,8 @@ Pour 2011, les autorisations d’emplois de la mission Travail et Emploi s’él
 
 Les 0,4 M€ inscrits dans l’item « autres » correspondent notamment à une provision pour les rachats de jours CET.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p203-t342 pages=203 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (1) | Coût de sortie (1) |
 | --- | --- | --- |
@@ -7036,10 +6834,8 @@ COÛTS ENTRÉE-SORTIE
 
 Le PLF 2011 a été construit avec l’hypothèse d’une valeur du point fonction publique égale à 55,5635 € en 2011 soit un montant de 0,92 M€ correspondant à l’extension en année pleine sur 2011 de l’augmentation de +0,5 % au 1er juillet 2010. Une enveloppe prévisionnelle de 0,9 M€ est réservée au titre des mesures en faveur du pouvoir d’achat (indemnité dite de garantie individuelle du pouvoir d’achat pour 0,5 M€ et rachat des jours ARTT pour 0,4 M€).
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p203-t630 pages=203 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Mois | Coût 2011 | Coût en année pleine |
 | --- | --- | --- | --- | --- |
@@ -7074,10 +6870,8 @@ S’agissant des mesures indemnitaires, une revalorisation de 1,99 M€ est pré
 
 Une enveloppe de 600 000 € est provisionnée au titre de l’indemnité de départ volontaire (IDV).
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p204-t472 pages=204 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2010 | PLF 2011 |
 | --- | --- | --- |
@@ -7098,10 +6892,8 @@ Le montant de la cotisation employeurs au Fond national d’aide au logement (FN
 <!-- p. 205 -->
 <!-- entete-page: PLF 2011 Conception, gestion et évaluation des politiques de l’emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 205 -->
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p205-t150 pages=205 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision |
 | --- | --- | --- |
@@ -7134,10 +6926,8 @@ envoyés en maison de repos accompagnés d’un enfant. Elles sont versées sous
 <!-- p. 206 -->
 <!-- entete-page: 206 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
-### ACTION SOCIALE
-
 <!-- tableau id=p206-t150 pages=206 -->
-ACTION SOCIALE
+- **Titre** : ACTION SOCIALE
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -7218,10 +7008,8 @@ Les principaux bénéfices du projet SINTRA sont un gain de qualité pour la col
 <!-- p. 208 -->
 <!-- entete-page: 208 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p208-t173 pages=208 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -7247,9 +7035,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 27 871 604 |
 | Estimation du montant maximal de CP nécessaires après 2013 pour couvrir les engagements non couverts au 31/12/2011 *** | (11) = (8) - (9) - (10) | 83 766 255 |
 | + |  | 83 766 255 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Le montant prévisionnel du solde des engagements non couverts en CP au 31/12/2011 est évalué à 149 942 384 €, compte tenu d’une consommation des AE estimée aux environs de 85% des AE disponibles. Les dépenses annuelles correspondent :
 
@@ -7267,10 +7055,8 @@ N.B. : les montants en italiques correspondent aux montants hors T2.
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 02 : Gestion des effectifs des services déconcentrés du programme « accès et retour à l’emploi »
-
 <!-- tableau id=p210-t216 pages=210 -->
-ACTION n° 02 : Gestion des effectifs des services déconcentrés du programme « accès et retour à l’emploi »
+- **Titre** : ACTION n° 02 : Gestion des effectifs des services déconcentrés du programme « accès et retour à l’emploi »
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -7318,10 +7104,8 @@ Les effectifs de l’action 4 sont les plus nombreux. Ils participent à l’act
 
 Constitués des agents chargés des fonctions d’état-major et de soutien des cabinets ministériels, de ceux de la direction de l’administration générale et de la modernisation des services (DAGEMO) ainsi que des agents polyvalents de l’administration centrale et des services déconcentrés, les effectifs de l’action 5 sont estimés à 20 % du plafond d’emplois autorisés pour 2011, soit 2 046 ETPT annuels. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p211-t444 pages=211 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7356,10 +7140,8 @@ de la mission « Direction de l’action du gouvernement » dont :
 
 - 22 693 € à titre de contribution à la création de nouvelles structures placées sous l’autorité du Premier ministre.
 
-### DÉPENSES DE FONCTIONNEMENT COURANT
-
 <!-- tableau id=p212-t321 pages=212 -->
-DÉPENSES DE FONCTIONNEMENT COURANT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT COURANT
 
 |  |  |
 | --- | --- |
@@ -7370,10 +7152,8 @@ DÉPENSES DE FONCTIONNEMENT COURANT
 
 Ces dépenses correspondent à l’achat de matériel et fournitures de bureau, à l’achat de mobilier, aux frais de correspondance et frais de déplacements, de représentation et de réception, de télécommunications, d’abonnements et documentation, de communication interne, de formation ainsi que des services et autres dépenses (notamment assistance informatique aux utilisateurs, travaux d’impressions hors communication, redevance audiovisuelle, blanchissage, collecte et traitement des déchets) des services centraux et déconcentrés. Les crédits affectés à ces dépenses sont rapportés au nombre d’agents rémunérés par la mission (plafond d’emplois 2011 : 10 068 ETPT) afin d’établir un ratio de coût de fonctionnement par agent. La prévision 2011 est de 3 525 € en diminution par rapport à l’estimation de 3 573 € pour 2010, dans un contexte de montée en charge des services de la mission organisés autour des directions régionales des entreprises, de la consommation, de la concurrence, du travail et de l’emploi (DIRECCTE et DIECCTE) créées en 2010.
 
-### DÉPENSES D’IMMOBILIER
-
 <!-- tableau id=p212-t555 pages=212 -->
-DÉPENSES D’IMMOBILIER
+- **Titre** : DÉPENSES D’IMMOBILIER
 
 |  |  |
 | --- | --- |
@@ -7394,10 +7174,8 @@ Concernant l’administration centrale et les services des départements et rég
 
 Les dépenses de loyers de l’administration centrale s’élèvent à 113 M€ en autorisations d’engagement et 15,2 M€ en crédits de paiement en PLF 2011, dont 2,7 M€ au titre des loyers budgétaires. Les baux des locaux de l’administration centrale (Tour Mirabeau) sont arrivés à échéance au cours de l’année 2010 et sont actuellement en cours de renégociation avec le propriétaire pour une durée ferme de 9 ans. Cette opération s’accompagne d’un projet de densification des surfaces en vue de rapprocher le ministère des normes préconisées par France Domaine (12 m² par agent). La signature de ce nouveau bail permettra de réduire à court terme les dépenses locatives de l’administration centrale. Au total, les crédits affectés aux dépenses immobilières de l’administration centrale (sur le locatif et le domanial) s’élèvent à 17,2 M€ en CP pour 27 359 m² occupés en surface utile brute. Le ratio en €/m² pour l’administration centrale est de 629 €/m² en prévision 2011.
 
-### DÉPENSES D’INFORMATIQUE
-
 <!-- tableau id=p213-t329 pages=213 -->
-DÉPENSES D’INFORMATIQUE
+- **Titre** : DÉPENSES D’INFORMATIQUE
 
 |  |  |
 | --- | --- |
@@ -7439,10 +7217,8 @@ Ces dépenses comprennent les prestations de services informatiques, notamment d
 
 La part des dépenses d’investissement pour les dépenses informatiques s’élève à 9 M€ en AE et 6,4 M€ en CP dont 5,5 M€ en AE et 3,8 M€ en CP sont gérées en immobilisations incorporelles (cf. justifications des crédits d’investissement).
 
-### AUTRES DÉPENSES
-
 <!-- tableau id=p214-t205 pages=214 -->
-AUTRES DÉPENSES
+- **Titre** : AUTRES DÉPENSES
 
 |  |  |
 | --- | --- |
@@ -7468,10 +7244,8 @@ D’autres crédits d’action sociale relèvent du titre 2 et correspondent aux
 
 - de la mise en jeu de sa responsabilité en application des réglementations relatives à la santé et la sécurité au travail ainsi que celles relatives au licenciement de salariés protégés.
 
-### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
-
 <!-- tableau id=p214-t693 pages=214 -->
-SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
+- **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 |  |  |
 | --- | --- |
@@ -7486,10 +7260,8 @@ L’Institut national du travail, de l’emploi et de la formation professionnel
 
 Les mesures d’économie sur les crédits de fonctionnement décidées dans le cadre du budget pluriannuel 2011-2013 se traduisent par une diminution de la subvention pour charges de service public (SCSP) de l’opérateur. La partie « opérateurs » du présent projet annuel de performances présente de façon plus détaillée cet établissement.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p215-t202 pages=215 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7497,10 +7269,8 @@ DÉPENSES D’INVESTISSEMENT
 | Dépenses pour immobilisations incorporelles de l’État | 5 500 000 | 3 800 000 |
 <!-- /tableau -->
 
-### DÉPENSES D’IMMOBILIER
-
 <!-- tableau id=p215-t303 pages=215 -->
-DÉPENSES D’IMMOBILIER
+- **Titre** : DÉPENSES D’IMMOBILIER
 
 |  |  |
 | --- | --- |
@@ -7510,10 +7280,8 @@ DÉPENSES D’IMMOBILIER
 
 Compte tenu de la contribution versée par le P155 au programme 309 « Entretien des immeubles de l’État » (20 % des loyers budgétaires en 2011) d’une part, et du transfert de responsabilité vers les Préfets de la politique immobilière de l’État dans le cadre de l’élaboration des schémas pluriannuels de stratégie immobilière (SPSI) d’autre part, le programme 155 ne porte plus désormais de dépenses d’investissement immobilier.
 
-### DÉPENSES D’ÉQUIPEMENT
-
 <!-- tableau id=p215-t452 pages=215 -->
-DÉPENSES D’ÉQUIPEMENT
+- **Titre** : DÉPENSES D’ÉQUIPEMENT
 
 |  |  |
 | --- | --- |
@@ -7523,10 +7291,8 @@ DÉPENSES D’ÉQUIPEMENT
 
 Les crédits d’équipement de cette action couvrent les acquisitions de véhicules en faveur des cabinets, de l’administration centrale et des services déconcentrés ainsi que les achats de mobiliers et matériels de bureau. Les dépenses d’investissement en matière d’équipement permettront notamment en 2011 d’accompagner le projet de relogement de l’administration centrale. Selon les modalités d’achat, les dépenses peuvent s’imputer sur le titre 3 (dépenses de fonctionnement) ou le titre 5 (dépenses d’investissement).
 
-### DÉPENSES D’INFORMATIQUE
-
 <!-- tableau id=p215-t622 pages=215 -->
-DÉPENSES D’INFORMATIQUE
+- **Titre** : DÉPENSES D’INFORMATIQUE
 
 |  |  |
 | --- | --- |
@@ -7539,10 +7305,8 @@ DÉPENSES D’INFORMATIQUE
 <!-- p. 216 -->
 <!-- entete-page: 216 Conception, gestion et évaluation des politiques de l’emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p216-t154 pages=216 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7577,10 +7341,8 @@ Les effectifs de l’action 6 participent, en administration centrale (Direction
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p217-t197 pages=217 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie |  | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -7645,10 +7407,8 @@ Au sein des DIRECCTE, les services chargés des études, statistiques et évalua
 <!-- p. 219 -->
 <!-- entete-page: PLF 2011 Conception, gestion et évaluation des politiques de l’emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 219 -->
 
-### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
-
 <!-- tableau id=p219-t135 pages=219 -->
-SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
+- **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
 | Subventions pour charges de service public | AE | CP |
 | --- | --- | --- |
@@ -7677,10 +7437,8 @@ L’action 7 est dotée en crédits par rattachement de fonds de concours en pro
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p220-t221 pages=220 -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | LFI 2010 › Autorisations d’engagement | LFI 2010 › Crédits de paiement | PLF 2011 › Autorisations d’engagement | PLF 2011 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -7692,10 +7450,8 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 Ce programme finance le Centre d’études de l’emploi (CEE), l’Institut national du travail, de l’emploi et de la formation professionnelle (INTEFP) et le Centre d’études et de recherches sur l’emploi et les qualifications (CEREQ). CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p220-t448 pages=220 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT rémunérés par ce programme | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › contrats | Prévision 2011 › ETPT rémunérés par ce programme | Prévision 2011 › ETP rémunérés par les opérateurs › sous | Prévision 2011 › ETP rémunérés par les opérateurs › hors | Prévision 2011 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7710,10 +7466,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 
 (3)  La prévision actualisée 2010 correspond soit à la LFI 2010, soit au dernier état du tableau des emplois voté par le conseil d’administration.
 
-### EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
-
 <!-- tableau id=p220-t640 pages=220 -->
-EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
+- **Titre** : EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
 | Intitulé de l’opérateur programme chef de file | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs (3) › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs (3) › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs (3) › contrats | Prévision actualisée 2010 (4) › ETPT rémunérés par ce programme | Prévision actualisée 2010 (4) › ETP rémunérés par les opérateurs (3) › sous | Prévision actualisée 2010 (4) › ETP rémunérés par les opérateurs (3) › hors | Prévision actualisée 2010 (4) › ETP rémunérés par les opérateurs (3) › contrats | Prévision 2011 › ETPT rémunérés par ce programme | Prévision 2011 › ETP rémunérés par les opérateurs (3) › sous | Prévision 2011 › ETP rémunérés par les opérateurs (3) › hors | Prévision 2011 › ETP rémunérés par les opérateurs (3) › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7754,10 +7508,9 @@ Le Centre d’études de l’emploi est placé sous la tutelle conjointe des min
 
 - Objectif 3 : Renforcer l’attractivité du CEE dans le monde de la recherche. Par ailleurs, le CEE concourt plus particulièrement à la réalisation de l’objectif du programme « Satisfaire les utilisateurs des statistiques, études et évaluations ». A ce titre, le CEE développe très nettement ses travaux d’évaluation sur le moyen terme. Les effets de cette orientation sont évalués par la mesure de la notoriété de ses travaux et du degré de satisfaction de leurs utilisateurs, du nombre de réponses positives aux appels à projets scientifiques et des ressources consacrées à l’évaluation des politiques publiques.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p221-t708 pages=221 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p221-t708 pages=221 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2009 › Autorisations d’engagement | Exécution 2009 › Crédits de paiement | LFI 2010 › Autorisations d’engagement | LFI 2010 › Crédits de paiement | PLF 2011 › Autorisations d’engagement | PLF 2011 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7778,7 +7531,7 @@ Les mesures d’économie sur les crédits de fonctionnement décidées dans le 
 ### BUDGET PRÉVISIONNEL 2010 DE L’OPÉRATEUR
 
 <!-- tableau id=p222-t256 pages=222 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2009 | Budget prévisionnel 2010 | Recettes | Exécution 2009 | Budget prévisionnel 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -7793,7 +7546,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p222-t433 pages=222 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2009 | Budget prévisionnel 2010 | Ressources | Exécution 2009 | Budget prévisionnel 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -7807,8 +7560,9 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p222-t636 pages=222 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p222-t636 pages=222 -->
+- **Titre** : Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -7818,10 +7572,8 @@ Avertissement : Les dépenses 2010 présentées par destination n’incluent pas
 <!-- p. 223 -->
 <!-- entete-page: PLF 2011 Conception, gestion et évaluation des politiques de l’emploi et du travail OPÉRATEURS Programme n° 155 223 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p223-t137 pages=223 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2009 (1) | Prévision actualisée 2010 (2) | Prévision 2011 |
 | --- | --- | --- | --- |
@@ -7837,10 +7589,9 @@ CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 La présentation détaillée du CEREQ est portée par le programme « Soutien de la politique de l’Education nationale » de la mission « Enseignement scolaire ».
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p223-t408 pages=223 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p223-t408 pages=223 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2009 › Autorisations d’engagement | Exécution 2009 › Crédits de paiement | LFI 2010 › Autorisations d’engagement | LFI 2010 › Crédits de paiement | PLF 2011 › Autorisations d’engagement | PLF 2011 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7854,10 +7605,8 @@ FINANCEMENT DE L’ÉTAT
 
 Les subventions versées participent au financement des emplois de l’opérateur.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p223-t619 pages=223 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2009 (1) | Prévision actualisée 2010 (2) | Prévision 2011 |
 | --- | --- | --- | --- |
@@ -7887,10 +7636,9 @@ Un contrat d’objectif et de performance, signé pour la période 2008-2010, d�
 
 Ce contrat est actuellement en cours de renégociation pour la période 2011-2013.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p224-t375 pages=224 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p224-t375 pages=224 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2009 › Autorisations d’engagement | Exécution 2009 › Crédits de paiement | LFI 2010 › Autorisations d’engagement | LFI 2010 › Crédits de paiement | PLF 2011 › Autorisations d’engagement | PLF 2011 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7906,7 +7654,7 @@ L’achèvement du plan de modernisation et de développement de l’inspection 
 ### BUDGET PRÉVISIONNEL 2010 DE L’OPÉRATEUR
 
 <!-- tableau id=p224-t601 pages=224 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2009 | Budget prévisionnel 2010 | Recettes | Exécution 2009 | Budget prévisionnel 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -7924,7 +7672,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLF 2011 Conception, gestion et évaluation des politiques de l’emploi et du travail OPÉRATEURS Programme n° 155 225 -->
 
 <!-- tableau id=p225-t131 pages=225 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2009 | Budget prévisionnel 2010 | Ressources | Exécution 2009 | Budget prévisionnel 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -7938,18 +7686,17 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p225-t334 pages=225 unite="(En milliers d’euros)" -->
-Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p225-t334 pages=225 -->
+- **Titre** : Avertissement : Les dépenses 2010 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (En milliers d’euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
 | Dépenses de l’opérateur | 5 800 | 9 897 |  | 1 432 | 17 129 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p225-t420 pages=225 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2009 (1) | Prévision actualisée 2010 (2) | Prévision 2011 |
 | --- | --- | --- | --- |
@@ -8079,10 +7826,8 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 <!-- p. 227 -->
 <!-- entete-page: PLF 2011 Conception, gestion et évaluation des politiques de l’emploi et du travail ANALYSE DES COÛTS Programme n° 155 227 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p227-t147 pages=227 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |

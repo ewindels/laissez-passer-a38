@@ -120,10 +120,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Enseignement scolaire
 
-### MISSION
-
 <!-- tableau id=p007-t349 pages=7 -->
-MISSION
+- **Titre** : MISSION
 
 | ENSEIGNEMENT SCOLAIRE |  |
 | --- | --- |
@@ -244,8 +242,9 @@ L’appropriation par les élèves de ces principes et valeurs, énoncés dans l
 
 ### ÉVOLUTION DES CRÉDITS
 
-<!-- tableau id=p012-t607 pages=12 unite="(en millions d'euros)" -->
-Plafonds de la mission sur le périmètre de la norme de dépenses pilotables au format du PLF pour 2020
+<!-- tableau id=p012-t607 pages=12 -->
+- **Titre** : Plafonds de la mission sur le périmètre de la norme de dépenses pilotables au format du PLF pour 2020
+- **Unité** : (en millions d'euros)
 
 |  | LFI 2019 | PLF 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- |
@@ -268,7 +267,7 @@ pour le cycle 4), améliore la lisibilité des résultats de la performance des 
 ### Indicateur : Proportion d'élèves maîtrisant, à chaque fin de cycle d'enseignement, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun (champ enseignement public)
 
 <!-- tableau id=p013-t293 pages=13 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2022 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -325,7 +324,7 @@ Sur toute la durée de leur cycle 4, les élèves évalués en fin de 3 ème en 
 ### Indicateur : Proportion d'élèves maîtrisant, à chaque fin de cycle d'enseignement, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun (champ enseignement privé)
 
 <!-- tableau id=p015-t164 pages=15 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2022 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -381,7 +380,7 @@ Le deuxième objectif de la mission, « Conduire le maximum de jeunes aux nivea
 ### Indicateur : Taux d'accès au diplôme national du brevet (DNB)
 
 <!-- tableau id=p016-t515 pages=16 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2022 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -433,7 +432,7 @@ Ainsi, les élèves qui passeront leur DNB à la session 2020, entrés au CP en 
 ### Indicateur : Taux d'accès au baccalauréat (champs public et privé)
 
 <!-- tableau id=p018-t144 pages=18 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2022 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -518,7 +517,7 @@ La prévision 2019 a donc été actualisée au regard des données rétropolées
 ### Indicateur : Proportion de jeunes âgés de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus élevé et qui ne poursuivent ni études, ni formation (champs public et privé)
 
 <!-- tableau id=p020-t337 pages=20 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2022 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -575,7 +574,7 @@ Ce troisième objectif permet une vision globale et transversale plus complète 
 ### Indicateur : Poursuite d'études des nouveaux bacheliers issus de l'enseignement public et privé
 
 <!-- tableau id=p022-t144 pages=22 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2022 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1230,10 +1229,8 @@ Enfin, l’École de la confiance repose sur la mise en œuvre d’une méthode 
 
 ### Éléments de contexte
 
-### Le premier degré public en 2018-2019 (Public, France métropolitaine + DOM y compris Mayotte)
-
 <!-- tableau id=p041-t168 pages=41 -->
-Le premier degré public en 2018-2019 (Public, France métropolitaine + DOM y compris Mayotte)
+- **Titre** : Le premier degré public en 2018-2019 (Public, France métropolitaine + DOM y compris Mayotte)
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -1251,10 +1248,8 @@ Le premier degré public en 2018-2019 (Public, France métropolitaine + DOM y co
 
 Source : MENJ-DEPP, Base Statistique des Agents – BSA, novembre 2018.
 
-### Évolution des effectifs en pré-élémentaire, élémentaire et en ASH (1) (en milliers, public, France métropolitaine + DOM y compris Mayotte)
-
 <!-- tableau id=p041-t377 pages=41 -->
-Évolution des effectifs en pré-élémentaire, élémentaire et en ASH (1) (en milliers, public, France métropolitaine + DOM y compris Mayotte)
+- **Titre** : Évolution des effectifs en pré-élémentaire, élémentaire et en ASH (1) (en milliers, public, France métropolitaine + DOM y compris Mayotte)
 
 | Année | Constats › 2013 | Constats › 2014 | Constats › 2015 | Constats › 2016 | Constats › 2017 | Constats › 2018 | Prévisions (2) › 2019 | Prévisions (2) › 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1292,10 +1287,8 @@ Aux termes de l’article L.111-1 du code de l’éducation, la répartition des
 
 Le modèle d’allocation des moyens d’enseignement du premier degré public mis en œuvre à la rentrée 2015 permet d’introduire un traitement continu de ces variables, afin de mieux prendre en compte la difficulté scolaire.
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p042-t350 pages=42 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 | OBJECTIF | Conduire tous les élèves à la maîtrise des connaissances et compétences du socle |
 | --- | --- |
@@ -1371,7 +1364,7 @@ L’indicateur 1.3 (« scolarisation des élèves du premier degré en situatio
 ### INDICATEUR Proportion d'élèves maîtrisant, en fin de CE2, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun
 
 <!-- tableau id=p045-t222 pages=45 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1429,7 +1422,7 @@ Ces résultats, insatisfaisants, justifient pleinement les efforts consacrés au
 ### INDICATEUR Proportion d'élèves entrant en sixième avec au moins un an de retard
 
 <!-- tableau id=p046-t492 pages=46 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1471,7 +1464,7 @@ Les réalisations pour l’année 2018 font état d’une diminution générale 
 ### INDICATEUR Scolarisation des élèves du 1er degré en situation de handicap
 
 <!-- tableau id=p047-t379 pages=47 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1546,7 +1539,7 @@ Ce cadre général est complété pour des territoires spécifiques : ainsi, le
 ### INDICATEUR Nombre d'académies bénéficiant d'une dotation globale équilibrée parmi les 30 académies
 
 <!-- tableau id=p049-t600 pages=49 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1591,7 +1584,7 @@ En 2018, le « nombre d’académies bénéficiant d’une dotation globale éq
 ### INDICATEUR Écarts de taux d'encadrement à l'école primaire entre éducation prioritaire (EP) et hors EP et proportion d'enseignants avec 5 ans et plus d'ancienneté en EP
 
 <!-- tableau id=p050-t547 pages=50 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1659,10 +1652,8 @@ La stabilisation des équipes pédagogiques, gage de réussite à long terme des
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p053-t262 pages=53 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -1676,10 +1667,8 @@ La stabilisation des équipes pédagogiques, gage de réussite à long terme des
 | Total | 23 032 573 364 | 29 876 493 | 7 433 434 | 23 069 883 291 | 170 000 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p053-t457 pages=53 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -1698,10 +1687,8 @@ La stabilisation des équipes pédagogiques, gage de réussite à long terme des
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p054-t263 pages=54 -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -1715,10 +1702,8 @@ La stabilisation des équipes pédagogiques, gage de réussite à long terme des
 | Total | 22 501 332 725 | 33 876 767 | 7 433 160 | 22 542 642 652 | 170 000 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p054-t457 pages=54 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -1735,10 +1720,8 @@ La stabilisation des équipes pédagogiques, gage de réussite à long terme des
 <!-- p. 55 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement scolaire public du premier degré Programme n° 140 55 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p055-t226 pages=55 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2019 | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Ouverts en LFI pour 2019 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1788,7 +1771,7 @@ Les crédits prévus permettent de financer les actions pédagogiques menées da
 Un montant de 2 M€ est prévu pour la poursuite du plan « bibliothèques d’école » amorcé à la rentrée 2018 dans le cadre de la politique interministérielle de mobilisation en faveur du livre et de la lecture. L’objectif de ce plan est de renforcer la place des livres dans les écoles rurales, prioritairement pour celles ne bénéficiant pas d’un service public du livre de proximité, ni de dotations récentes. Pour cela, selon la taille de l’école et les locaux disponibles, en lien avec les communes concernées, appelées à cofinancer le dispositif, il est prévu la création ou la revitalisation d’une bibliothèque d’école et/ou des bibliothèques de classe par la dotation d’un fonds de 100 ou 200 livres.
 
 <!-- tableau id=p056-t692 pages=56 -->
-Ces crédits sont répartis comme suit :
+- **Titre** : Ces crédits sont répartis comme suit :
 
 |  |  |
 | --- | --- |
@@ -1816,7 +1799,7 @@ Ces dépenses de fonctionnement correspondent au remboursement des frais de dép
 - des personnels d’inspection et des conseillers pédagogiques.
 
 <!-- tableau id=p057-t304 pages=57 -->
-Compte tenu du nombre prévisionnel d’agents indemnisés et de l’estimation du coût moyen par agent, la dépense prévue pour 2020 s’élève à 13 874 931 €.
+- **Titre** : Compte tenu du nombre prévisionnel d’agents indemnisés et de l’estimation du coût moyen par agent, la dépense prévue pour 2020 s’élève à 13 874 931 €.
 
 | Personnels indemnisés | Prévision du nombre d’agents indemnisés | Estimation du coût annuel des déplacements par agent | Total |
 | --- | --- | --- | --- |
@@ -1830,10 +1813,9 @@ Compte tenu du nombre prévisionnel d’agents indemnisés et de l’estimation 
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p057-t528 pages=57 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p057-t528 pages=57 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2019 (1) | Effet des mesures de périmètre pour 2020 (2) | Effet des mesures de transfert pour 2020 (3) | Effet des corrections techniques pour 2020 (4) | Impact des schémas d’emplois pour 2020 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2019 sur 2020 | dont impact des schémas d'emplois 2020 sur 2020 | Plafond demandé pour 2020 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1853,10 +1835,9 @@ Les données figurant dans la colonne "Effets des corrections techniques pour 20
 <!-- p. 58 -->
 <!-- entete-page: 58 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p058-t150 pages=58 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p058-t150 pages=58 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1918,10 +1899,9 @@ A compter de la rentrée scolaire 2020, débute le plafonnement à 24 élèves p
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p059-t384 pages=59 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p059-t384 pages=59 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2019 | PLF 2020 |
 | --- | --- | --- |
@@ -1938,10 +1918,8 @@ La rubrique « Services régionaux » regroupe les effectifs des services déc
 
 Par convention, les enseignants du premier degré affectés dans des écoles et établissements scolaires - qui ne font pas partie des opérateurs de l'État -, sont comptabilisés parmi les effectifs affectés en service déconcentré. Dans la rubrique « Autres » figurent les enseignants en réadaptation au Centre national d'enseignement à distance (CNED) rémunérés par les rectorats.
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p059-t659 pages=59 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l'action ou de la sous-action | ETPT |
 | --- | --- |
@@ -1964,10 +1942,8 @@ Nombre d'apprentis pour l'année scolaire 2019-2020 :  1 276
 
 Les nombre d’apprentis prévus pour l’année scolaire 2019-2020 est de 1 276 dont 690 assistants d’éducation recrutés par les EPLE au titre de la mise en œuvre du dispositif de préprofessionnalisation.
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p060-t226 pages=60 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2019 | PLF 2020 |
 | --- | --- | --- |
@@ -2098,10 +2074,8 @@ Le GVT positif  est estimé à +248,6 M€ (hors CAS Pensions) et représente 
 
 le GVT négatif ; qui est estimé à -114,8 M€ (hors CAS Pensions), soit 0,8 % de la masse salariale du programme (hors CAS Pensions).
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p063-t176 pages=63 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emploi | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d'activité › Coût d'entrée | dont rémunérations d'activité › Coût global | dont rémunérations d'activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2123,10 +2097,8 @@ Les taux de cotisations en vigueur sont appliqués.
 
 Les coûts globaux sont calculés à partir des plafond d’emplois de chaque catégorie sur l’ensemble des crédits prévus pour 2020 hors prestations sociales.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p063-t519 pages=63 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concerné s | Catégories | Corps | Date d'entrée en vigueur de la mesure | Nombre de mois d'incidenc e sur 2020 | Coût 2020 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2160,20 +2132,16 @@ Par ailleurs, sur trois années scolaires (2018-2019, 2019-2020 et 2020-2021), l
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2019
-
 <!-- tableau id=p065-t256 pages=65 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2019
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 (RAP 2018) | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 y.c. travaux de fin de gestion postérieurs au RAP 2018 | AE LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | CP LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2019 |
 | --- | --- | --- | --- | --- |
 | 1 127 704 | 0 | 42 311 103 | 42 815 408 | 623 399 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p065-t364 pages=65 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2019 | CP 2020 › CP demandés sur AE antérieures à 2020 CP PLF / CP FDC et ADP | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2020 | CP 2022 › Estimation des CP 2022 sur AE antérieures à 2020 | CP au-delà 2022 › Estimation des CP au-delà de 2022 sur AE antérieures à 2020 |
 | --- | --- | --- | --- | --- |
@@ -2185,10 +2153,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2019
 | Totaux | 37 479 927 | 623 399 | 0 | 0 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
-
 <!-- tableau id=p065-t576 pages=65 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 | CP 2020 demandés sur AE nouvelles en 2020 / AE 2020 | CP 2021 sur AE nouvelles en 2020 / AE 2020 | CP 2022 sur AE nouvelles en 2020 / AE 2020 | CP au-delà de 2022 sur AE nouvelles en 2020 / AE 2020 |
 | --- | --- | --- | --- |
@@ -2204,10 +2170,8 @@ L’essentiel des consommations sur ce programme s’effectue en AE = CP. Néanm
 
 ### ACTION n° 01 23,9%
 
-### Enseignement pré-élémentaire
-
 <!-- tableau id=p066-t218 pages=66 -->
-Enseignement pré-élémentaire
+- **Titre** : Enseignement pré-élémentaire
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2230,10 +2194,8 @@ L’enseignement préélémentaire concerne également des enfants de moins de t
 
 Dans ces classes et ces écoles, les enfants de moins de trois ans sont comptabilisés dans les prévisions d’effectifs d’élèves pour la rentrée.
 
-### L’enseignement préélémentaire : 2018-2019
-
 <!-- tableau id=p067-t473 pages=67 -->
-L’enseignement préélémentaire : 2018-2019
+- **Titre** : L’enseignement préélémentaire : 2018-2019
 
 |  |  | France métropolitaine | France métropolitaine + DROM (y compris Mayotte) |
 | --- | --- | --- | --- |
@@ -2244,11 +2206,10 @@ L’enseignement préélémentaire : 2018-2019
 | › | 5 ans et plus | 685 105 | 718 128 |
 |  | Total | 2 070 648 | 2 168 114 |
 | Nombre d’écoles maternelles * |  | 13 431 | 13 881 |
+
+- **Source** : MENJ-DEPP
+- **Champ** : Public, France métropolitaine + DROM y compris Mayotte
 <!-- /tableau -->
-
-Source : MENJ-DEPP
-
-Champ : Public, France métropolitaine + DROM y compris Mayotte
 
 * Les écoles maternelles n’accueillent que des élèves de niveau préélémentaire, les écoles élémentaires que des élèves de niveau élémentaire, et les écoles primaires à la fois des élèves de niveau préélémentaire et des élèves de niveau élémentaire.
 
@@ -2257,10 +2218,8 @@ Le rapport entre les effectifs d’élèves et le nombre d’écoles maternelles
 <!-- p. 68 -->
 <!-- entete-page: 68 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p068-t152 pages=68 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2287,10 +2246,8 @@ Cf. coûts synthétiques transversaux.
 
 ### ACTION n° 02 49,5%
 
-### Enseignement élémentaire
-
 <!-- tableau id=p068-t519 pages=68 -->
-Enseignement élémentaire
+- **Titre** : Enseignement élémentaire
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2345,10 +2302,8 @@ La seconde catégorie de dispositifs est davantage centrée sur la prise en char
 <!-- p. 71 -->
 <!-- entete-page: PLF 2020 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 71 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p071-t152 pages=71 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2410,10 +2365,8 @@ Enfin, des subventions sont également versées à des associations qui prennent
 
 ### ACTION n° 03 8,4%
 
-### Besoins éducatifs particuliers
-
 <!-- tableau id=p072-t457 pages=72 -->
-Besoins éducatifs particuliers
+- **Titre** : Besoins éducatifs particuliers
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2445,18 +2398,17 @@ Dans chaque académie, un référent EHP, interlocuteur privilégié pour les fa
 ### Organisation de la scolarité des élèves allophones nouvellement arrivés et scolarisation des enfants issus de familles itinérantes et de voyageurs
 
 <!-- tableau id=p073-t393 pages=73 -->
-Scolarisation des allophones dans le premier degré au cours des 6 dernières années :
+- **Titre** : Scolarisation des allophones dans le premier degré au cours des 6 dernières années :
 
 |  | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 | 2017-2018 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’élèves allophones nouvellement arrivés (EANA) | 21 600 | n.d. | 25 500 | n.d. | 29 700 | 29 446 |
 | Effectifs d’élèves d’EANZ en UPE2A et en UPE-NSA | 16 022 | n.d. | 16 900 | n.d. | 18 072 | 17 398 |
 | Effectifs d’élèves en modules de suivi FLS |  |  |  | n.d. | 7 624 | 6 772 |
+
+- **Source** : MENJ-DEPP
+- **Champ** : France métropolitaine + DOM hors Mayotte – uniquement enseignement élémentaire
 <!-- /tableau -->
-
-Source : MENJ-DEPP
-
-Champ : France métropolitaine + DOM hors Mayotte – uniquement enseignement élémentaire
 
 NSA : non scolarisés antérieurement
 
@@ -2522,10 +2474,8 @@ Pour les élèves éloignés de l’école, la continuité du cursus scolaire es
 
 Sur les 83 000 jeunes malades ou en situation de handicap accueillis et scolarisés en 2018 dans des structures médico-sociales ou hospitalières, 80 100 l’ont été de manière durable (23 % à temps plein, 65 % à temps partiel et 12 % bénéficiant aussi d’une scolarité partielle dans une structure de l’éducation nationale).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p075-t596 pages=75 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2553,10 +2503,8 @@ Cf. coûts synthétiques transversaux.
 
 ### ACTION n° 04 3,6%
 
-### Formation des personnels enseignants
-
 <!-- tableau id=p076-t225 pages=76 -->
-Formation des personnels enseignants
+- **Titre** : Formation des personnels enseignants
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2618,10 +2566,8 @@ Les actions de formation selon des modalités hybrides (sessions en présence et
 
 Pour la formation initiale comme pour la formation continue, la formation ouverte à distance (FOAD) est mise en œuvre grâce à la plate-forme m@gistère tout en s’appuyant sur les ressources offertes par le réseau de création et d’accompagnement des nouvelles offres pédagogiques (CANOPE).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p078-t478 pages=78 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2665,10 +2611,8 @@ Les crédits prévus à cette action intègrent la priorité en matière de form
 
 ### ACTION n° 05 8,4%
 
-### Remplacement
-
 <!-- tableau id=p079-t545 pages=79 -->
-Remplacement
+- **Titre** : Remplacement
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2697,10 +2641,8 @@ Les personnels affectés au remplacement sont principalement des enseignants tit
 
 Les modalités d’organisation du remplacement varient d’une académie à l’autre et d’un département à l’autre afin de répondre au mieux aux besoins et spécificités du terrain.
 
-### Proportion des emplois affectés au remplacement :
-
 <!-- tableau id=p080-t402 pages=80 -->
-Proportion des emplois affectés au remplacement :
+- **Titre** : Proportion des emplois affectés au remplacement :
 
 | 2011-2012 | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 | 2017-2018 | 2018-2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2717,10 +2659,8 @@ Source : MENJ – DGESCO
 
 Champ : Enseignement public. France métropolitaine + DROM
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p080-t564 pages=80 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2736,10 +2676,8 @@ Champ : Enseignement public. France métropolitaine + DROM
 
 ### ACTION n° 06 5,8%
 
-### Pilotage et encadrement pédagogique
-
 <!-- tableau id=p081-t162 pages=81 -->
-Pilotage et encadrement pédagogique
+- **Titre** : Pilotage et encadrement pédagogique
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2761,10 +2699,8 @@ Pour ce faire, une majoration du régime indemnitaire des directeurs d’école 
 
 Le ministère poursuit sa réflexion dans le cadre de son agenda social pour accompagner ces personnels et simplifier l'exercice de leurs missions.
 
-### Décharges des directeurs d’école :
-
 <!-- tableau id=p081-t607 pages=81 -->
-Décharges des directeurs d’école :
+- **Titre** : Décharges des directeurs d’école :
 
 |  |  | 2011-2012 | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 | 2017-2018 | 2018-2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2775,11 +2711,10 @@ Décharges des directeurs d’école :
 | ›› | Demi-décharges | 14 % | 14 % | 15 % | 15 % | 15 % | 16 % | 16 % | 16 % |
 | ›› décharge |  |  |  |  |  |  |  |  |  |
 | › | Décharges complètes | 5 % | 5 % | 5 % | 5 % | 6 % | 6 % | 7 % | 8 % |
+
+- **Source** : MENJ -DGESCO
+- **Champ** : Enseignement public. France métropolitaine + DROM
 <!-- /tableau -->
-
-Source : MENJ -DGESCO
-
-Champ : Enseignement public. France métropolitaine + DROM
 
 Ainsi, un allègement ou une décharge renforcée sur le service des activités pédagogiques complémentaires (APC), la mise en place, à la rentrée 2014, d’une décharge « de rentrée scolaire » de 4 jours pour tous les directeurs d’école de 1 à 3 classes (contre 2 jours précédemment), ainsi que les augmentations des décharges, notamment pour les directions d’écoles de 8 et 9 classes, permettent de dégager du temps pour l’exercice des missions de direction.
 
@@ -2802,10 +2737,8 @@ Les enjeux pédagogiques découlant de la priorité accordée au 1er degré ont 
 
 Ils exercent leurs fonctions dans le cadre du programme de travail académique.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p082-t480 pages=82 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2827,10 +2760,8 @@ Cf. coûts synthétiques transversaux.
 
 ### ACTION n° 07 0,4%
 
-### Personnels en situations diverses
-
 <!-- tableau id=p083-t162 pages=83 -->
-Personnels en situations diverses
+- **Titre** : Personnels en situations diverses
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2865,10 +2796,8 @@ Dans les deux cas, l’affectation sur poste adapté est conditionnée à l’é
 <!-- p. 84 -->
 <!-- entete-page: 84 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p084-t152 pages=84 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2988,10 +2917,8 @@ Tous les établissements, quelles que soient les caractéristiques des territoir
 
 L'optimisation et l'équité dans l'utilisation des moyens nécessitent que tous les élèves bénéficient de l'intégralité des heures d'enseignement auxquelles ils ont droit. Pour limiter les heures d'enseignement non assurées, l'efficience de la gestion du remplacement fait l’objet d’une attention particulière, et la formation des enseignants est organisée dans un souci constant d'assurer les enseignements.
 
-### Taux de bacheliers dans une génération
-
 <!-- tableau id=p090-t265 pages=90 -->
-Taux de bacheliers dans une génération
+- **Titre** : Taux de bacheliers dans une génération
 
 | Années › Années 50 | Taux (en %) › ≈ 10 |
 | --- | --- |
@@ -3361,10 +3288,8 @@ Base recensement de 1999 pour les années antérieures à 2000, enquêtes annuel
 
 ### Environnement (partenaires / cofinanceurs)
 
-### Nombre d’EPLE :
-
 <!-- tableau id=p096-t438 pages=96 -->
-Nombre d’EPLE :
+- **Titre** : Nombre d’EPLE :
 
 | Années | 2009-2010 | 2010-2011 | 2011-2012 | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 | 2017-2018 | 2018-2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3381,10 +3306,8 @@ Champ : Public. France métropolitaine + DROM y compris Mayotte depuis 2011.
 
 ### Éléments de contexte
 
-### Évolution des effectifs du second degré dans les EPLE (en milliers) :
-
 <!-- tableau id=p096-t658 pages=96-97 -->
-Évolution des effectifs du second degré dans les EPLE (en milliers) :
+- **Titre** : Évolution des effectifs du second degré dans les EPLE (en milliers) :
 
 |  | Constats › 1995 | Constats › 2005 | Constats › 2010 | Constats › 2011 | Constats › 2012 | Constats › 2013 | Constats › 2014 | Constats › 2015 | Constats › 2016 | Constats › 2017 | Constats › 2018 | Prévisions › Estimation rentrée 2019 | Prévisions › Estimation rentrée 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3403,10 +3326,8 @@ Champ : Public. France métropolitaine + DROM y compris Mayotte depuis 2011.
 
 Champ : Public. France métropolitaine + DROM y compris Mayotte depuis 2011.
 
-### Les enseignants* dans le programme du second degré public en novembre 2018
-
 <!-- tableau id=p097-t288 pages=97 -->
-Les enseignants* dans le programme du second degré public en novembre 2018
+- **Titre** : Les enseignants* dans le programme du second degré public en novembre 2018
 
 | France métropolitaine et DOM | Collèges (hors SEGPA) | LEGT & post-bac | LP & apprentissage | Besoins éducatifs particuliers | Remplacement | Divers 2nd degré | Total 2nd degré |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3422,13 +3343,11 @@ Les enseignants* dans le programme du second degré public en novembre 2018
 | Autres non titulaires | 25 | 30 | 17 | 5 | 24 |  | 101 |
 | Total non-titulaires | 7 049 | 4 812 | 4 734 | 1 287 | 18 317 | 786 | 36 985 |
 | Total | 166 172 | 124 918 | 57 019 | 14 984 | 41 623 | 2 429 | 407 145 |
+
+- **Source** : MENJ-DEPP, Base Statistique des Agents - BSA (*effectifs physiques) - novembre 2018.
+- **Champ** : personnels enseignent du secteur public rémunérés au titre de l'Éducation nationale, en activité au 30 novembre, France métropolitaine + DOM.
+- **Note** : les catégories d’établissement et le remplacement sont faits à partir de la sous-action budgétaire. Compte tenu du faible nombre d’instituteurs (20 en 2018), ils ont été regroupés avec les professeurs des écoles titulaires.
 <!-- /tableau -->
-
-Source : MENJ-DEPP, Base Statistique des Agents - BSA (*effectifs physiques) - novembre 2018.
-
-Champ : personnels enseignent du secteur public rémunérés au titre de l'Éducation nationale, en activité au 30 novembre, France métropolitaine + DOM.
-
-Note : les catégories d’établissement et le remplacement sont faits à partir de la sous-action budgétaire. Compte tenu du faible nombre d’instituteurs (20 en 2018), ils ont été regroupés avec les professeurs des écoles titulaires.
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3507,7 +3426,7 @@ La loi n° 2005-102 du 11 février 2005 pour l’égalité des droits et des cha
 ### INDICATEUR Proportion d'élèves maîtrisant, en fin de sixième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun
 
 <!-- tableau id=p100-t371 pages=100 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3580,7 +3499,7 @@ La deuxième réalisation de l'évaluation de fin de 6ème aura lieu en 2021. La
 ### INDICATEUR Proportion d'élèves maîtrisant, en fin de troisième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun
 
 <!-- tableau id=p102-t315 pages=102 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2019 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3651,7 +3570,7 @@ Les résultats des évaluations de fin de 3ème seront renseignés au RAP 2019.
 ### INDICATEUR Écart de taux de réussite au diplôme national du brevet (DNB) entre éducation prioritaire (EP) et hors EP
 
 <!-- tableau id=p104-t175 pages=104 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3701,7 +3620,7 @@ Ces résultats justifient de réviser les prévisions pour 2019 et d’ajuster l
 ### INDICATEUR Mixité des filles et des garçons dans les formations technologiques et professionnelles
 
 <!-- tableau id=p105-t250 pages=105 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3751,7 +3670,7 @@ Les sous-indicateurs « Proportion de filles en terminale S » et « Proporti
 ### INDICATEUR Taux d'accès au diplôme correspondant des élèves ou apprentis inscrits en première année d'un cycle de formation
 
 <!-- tableau id=p106-t637 pages=106-107 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3829,7 +3748,7 @@ Après une hausse en 2017 (+0,9 point), le « taux d'accès au BTS des élèves
 ### INDICATEUR Proportion d'élèves entrant en 3ème avec au moins un an de retard
 
 <!-- tableau id=p109-t158 pages=109 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3873,7 +3792,7 @@ Compte tenu de ces différents éléments, les cibles 2020 devraient être attei
 ### INDICATEUR Scolarisation des élèves du second degré en situation de handicap
 
 <!-- tableau id=p110-t158 pages=110 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3962,7 +3881,7 @@ C’est dans cet objectif que les relations entre l’école, l’entreprise et 
 ### INDICATEUR Poursuite d'études des nouveaux bacheliers
 
 <!-- tableau id=p112-t570 pages=112 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4097,7 +4016,7 @@ La stabilité des taux de poursuite des bacheliers technologiques en DUT jusqu'e
 ### INDICATEUR Écarts de pourcentages entre les jeunes en situation d'emploi 7 mois après leur sortie du lycée (hors ceux qui poursuivent des études), selon le diplôme, et les 25-49 ans en situation d'emploi
 
 <!-- tableau id=p115-t255 pages=115 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4183,7 +4102,7 @@ Les périodes d’examens (épreuves écrites et orales des DNB, Baccalauréats 
 ### INDICATEUR Nombre d'académies bénéficiant d'une dotation équilibrée parmi les 30 académies
 
 <!-- tableau id=p117-t559 pages=117 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4234,7 +4153,7 @@ Au regard des réalisations, la prévision 2019 actualisée est portée à 27 ac
 ### INDICATEUR Écart de taux d'encadrement au collège entre éducation prioritaire (EP) et hors EP et proportion des enseignants de 5 ans d'ancienneté et plus en EP
 
 <!-- tableau id=p118-t457 pages=118 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4286,7 +4205,7 @@ Ces mesures soutiennent l’augmentation de la « proportion d’enseignants av
 ### INDICATEUR Pourcentage d'heures d'enseignement non assurées (pour indisponibilité des locaux, absence d'enseignants non remplacés)
 
 <!-- tableau id=p119-t518 pages=119 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4342,7 +4261,7 @@ Les efforts sur le remplacement d’enseignants absents commencent à porter leu
 ### INDICATEUR Pourcentage d'heures d'enseignement délivrées devant des groupes de dix élèves ou moins
 
 <!-- tableau id=p120-t577 pages=120 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4399,10 +4318,8 @@ La prévision actualisée 2019, ramenée à 7 %, et la prévision 2020 identiqu
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p122-t262 pages=122 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -4422,10 +4339,8 @@ La prévision actualisée 2019, ramenée à 7 %, et la prévision 2020 identiqu
 | Total | 33 530 894 316 | 46 997 810 | 63 125 409 | 33 641 017 535 | 1 060 000 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p122-t546 pages=122 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -4450,10 +4365,8 @@ La prévision actualisée 2019, ramenée à 7 %, et la prévision 2020 identiqu
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p123-t263 pages=123 -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -4473,10 +4386,8 @@ La prévision actualisée 2019, ramenée à 7 %, et la prévision 2020 identiqu
 | Total | 33 060 031 272 | 54 714 230 | 78 427 706 | 33 193 173 208 | 3 470 000 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p123-t546 pages=123 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -4499,10 +4410,8 @@ La prévision actualisée 2019, ramenée à 7 %, et la prévision 2020 identiqu
 <!-- p. 124 -->
 <!-- entete-page: 124 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p124-t226 pages=124 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2019 | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Ouverts en LFI pour 2019 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4535,10 +4444,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2019 ou 2018) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
-
-<!-- tableau id=p125-t425 pages=125 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
+<!-- tableau id=p125-t425 pages=125 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
@@ -4605,7 +4513,7 @@ A partir de la rentrée 2019, une meilleure articulation entre les deux disposit
 Associée à la mobilisation de reliquats de subventions versées par le MENJ au titre des années antérieures et apparaissant non consommées dans la trésorerie des EPLE, la dotation de 41 894 256 € destinée aux EPLE permet de maintenir un montant par élève stable.
 
 <!-- tableau id=p127-t439 pages=127 -->
-Les subventions versées aux EPLE se répartissent ainsi par action :
+- **Titre** : Les subventions versées aux EPLE se répartissent ainsi par action :
 
 | Actions | Montant programmé en 2020 dont les dispositifs « égalité des chances » |
 | --- | --- |
@@ -4630,7 +4538,7 @@ Par ailleurs, les deux accords couvrant la période 2009-2011 signés le 4 déce
 <!-- entete-page: 128 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p128-t159 pages=128 -->
-Le montant de ces contributions au titre du programme 141 pour 2020 est de 631 452 € et se répartit de la façon suivante par action :
+- **Titre** : Le montant de ces contributions au titre du programme 141 pour 2020 est de 631 452 € et se répartit de la façon suivante par action :
 
 | Actions | Montant programmé en 2020 |
 | --- | --- |
@@ -4648,7 +4556,7 @@ Le montant de ces contributions au titre du programme 141 pour 2020 est de 631 4
 La dotation globale de fonctionnement (DGF) versée au territoire de Polynésie française contribue aux dépenses d’éducation et de fonctionnement des établissements d’enseignement publics du second degré (lycées, collèges et centres d’éducation aux technologies appropriées au développement du territoire - CETAD). La convention n°99-16 du 22 octobre 2016 relative à l’éducation entre la Polynésie française et l’État, applicable au 1er janvier 2017 pour une durée de 10 ans, prévoit que les crédits alloués pour l’année budgétaire en cours sont notifiés par le ministre chargé de l’éducation nationale à la Polynésie française.
 
 <!-- tableau id=p128-t431 pages=128 -->
-Il est prévu pour 2020 une subvention de 5 544 166 € qui se répartit ainsi par action :
+- **Titre** : Il est prévu pour 2020 une subvention de 5 544 166 € qui se répartit ainsi par action :
 
 | Actions | Montant programmé en 2020 |
 | --- | --- |
@@ -4682,10 +4590,8 @@ La dépense prévue à ce titre pour 2020 s’élève à 23 014 368 € en aug
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p129-t205 pages=129 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4695,10 +4601,8 @@ TRANSFERTS EN CRÉDITS
 | Emploi provenant du MEN au profit du SG-CIPDR (RIM 22/09/2016 et 24/07/2018) | ► 216 | -44 675 | -24 341 | -69 016 | -2 217 | -2 217 | -71 233 | -71 233 |
 <!-- /tableau -->
 
-### TRANSFERTS EN ETPT
-
 <!-- tableau id=p129-t360 pages=129 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -4723,10 +4627,9 @@ Un transfert sortant de -2 217 € est effectué du programme 141 « Enseigneme
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p130-t197 pages=130 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p130-t197 pages=130 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2019 (1) | Effet des mesures de périmètre pour 2020 (2) | Effet des mesures de transfert pour 2020 (3) | Effet des corrections techniques pour 2020 (4) | Impact des schémas d’emplois pour 2020 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2019 sur 2020 | dont impact des schémas d'emplois 2020 sur 2020 | Plafond demandé pour 2020 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4741,10 +4644,9 @@ EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 
 Les données figurant dans la colonne "Effets des corrections techniques pour 2020" correspondent à des ajustements techniques des plafonds d'emplois des programmes demandés par les académies dans le cadre du programme prévisionnel académique de gestion des ressources humaines (PPAGRH), ainsi qu'à la correction, à la marge, de la répartition entre catégorie d'emploi du plafond autorisé pour 2019.
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p130-t504 pages=130 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p130-t504 pages=130 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4805,10 +4707,9 @@ Le schéma d’emplois à la rentrée 2020 prévoit une réduction de 440 emploi
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p132-t187 pages=132 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p132-t187 pages=132 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2019 | PLF 2020 |
 | --- | --- | --- |
@@ -4825,10 +4726,8 @@ La rubrique « Services régionaux » regroupe les effectifs des services dé
 
 Par convention, les enseignants du second degré affectés dans des établissements scolaires - qui ne font pas partie des opérateurs de l'État -, sont comptabilisés parmi les effectifs affectés en services déconcentrés. Dans la rubrique « Autres » figurent les enseignants rémunérés par les rectorats et affectés auprès de divers opérateurs tels que le Centre national d'enseignement à distance (CNED).
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p132-t448 pages=132 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l'action ou de la sous-action | ETPT |
 | --- | --- |
@@ -4857,10 +4756,8 @@ Le nombre d’apprentis prévus pour l’année scolaire 2019-2020 est de 1 175 
 <!-- p. 133 -->
 <!-- entete-page: PLF 2020 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 133 -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p133-t136 pages=133 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2019 | PLF 2020 |
 | --- | --- | --- |
@@ -5001,10 +4898,8 @@ Le GVT positif  est estimé à 329,3 M€ (hors CAS Pensions) et représente 1
 <!-- p. 136 -->
 <!-- entete-page: 136 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p136-t136 pages=136 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emploi | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d'activité › Coût d'entrée | dont rémunérations d'activité › Coût global | dont rémunérations d'activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5016,10 +4911,8 @@ COÛTS ENTRÉE-SORTIE
 | Personnels administratif, technique et de service | 31 891 | 34 486 | 37 934 | 27 680 | 29 723 | 32 963 |
 <!-- /tableau -->
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p136-t322 pages=136 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concerné s | Catégories | Corps | Date d'entrée en vigueur de la mesure | Nombre de mois d'incidenc e sur 2020 | Coût 2020 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5050,20 +4943,16 @@ Par ailleurs, sur trois années scolaires (2018-2019, 2019-2020 et 2020-2021), l
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2019
-
 <!-- tableau id=p137-t256 pages=137 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2019
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 (RAP 2018) | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 y.c. travaux de fin de gestion postérieurs au RAP 2018 | AE LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | CP LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2019 |
 | --- | --- | --- | --- | --- |
 | 2 045 435 | 0 | 145 418 709 | 146 649 294 | 814 850 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p137-t364 pages=137 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2019 | CP 2020 › CP demandés sur AE antérieures à 2020 CP PLF / CP FDC et ADP | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2020 | CP 2022 › Estimation des CP 2022 sur AE antérieures à 2020 | CP au-delà 2022 › Estimation des CP au-delà de 2022 sur AE antérieures à 2020 |
 | --- | --- | --- | --- | --- |
@@ -5075,10 +4964,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2019
 | Totaux | 111 123 219 | 814 850 | 0 | 0 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
-
 <!-- tableau id=p137-t576 pages=137 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 | CP 2020 demandés sur AE nouvelles en 2020 / AE 2020 | CP 2021 sur AE nouvelles en 2020 / AE 2020 | CP 2022 sur AE nouvelles en 2020 / AE 2020 | CP au-delà de 2022 sur AE nouvelles en 2020 / AE 2020 |
 | --- | --- | --- | --- |
@@ -5094,10 +4981,8 @@ L'essentiel des consommations sur ce programme s'effectue en AE=CP. Néanmoins, 
 
 ### ACTION n° 01 35,3%
 
-### Enseignement en collège
-
 <!-- tableau id=p138-t218 pages=138 -->
-Enseignement en collège
+- **Titre** : Enseignement en collège
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -5179,10 +5064,8 @@ Le dispositif « devoirs faits » est entré en vigueur à l’automne 2017 au
 
 Les sections d’enseignement général et professionnel adapté (SEGPA) dispensent à des élèves en difficulté scolaire durable des enseignements leur permettant de mieux accéder à une formation qualifiante et diplômante de niveau V.
 
-### Le collège en 2018-2019
-
 <!-- tableau id=p140-t510 pages=140 -->
-Le collège en 2018-2019
+- **Titre** : Le collège en 2018-2019
 
 |  |  |  |
 | --- | --- | --- |
@@ -5201,19 +5084,16 @@ Le collège en 2018-2019
 | › | entre 200 et 600 élèves | 66,1 % |
 | › | >= 600 élèves | 28,1 % |
 | ›› Nombre d'enseignants devant élèves (titulaires et non titulaires en premier cycle, hors EREA) en ETP |  | 176 572 |
+
+- **Source** : MENJ – DEPP
+- **Champ** : Enseignement public, France métropolitaine + DROM hors Mayotte
 <!-- /tableau -->
-
-Source : MENJ – DEPP
-
-Champ : Enseignement public, France métropolitaine + DROM hors Mayotte
 
 <!-- p. 141 -->
 <!-- entete-page: PLF 2020 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 141 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p141-t152 pages=141 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5256,10 +5136,8 @@ Cf. coûts synthétiques transversaux
 
 ### ACTION n° 02 22,2%
 
-### Enseignement général et technologique en lycée
-
 <!-- tableau id=p141-t733 pages=141 -->
-Enseignement général et technologique en lycée
+- **Titre** : Enseignement général et technologique en lycée
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -5309,26 +5187,21 @@ Depuis la rentrée 2018, après avoir passé des tests nationaux de positionneme
 
 Une enveloppe horaire globale est laissée à la libre disposition des établissements pour leur permettre d’assurer les enseignements en groupes à effectif réduit selon les besoins des disciplines et les particularités du public scolaire accueilli.
 
-### Évolution des effectifs du 2nd cycle général et technologique
-
 <!-- tableau id=p143-t445 pages=143 -->
-Évolution des effectifs du 2nd cycle général et technologique
+- **Titre** : Évolution des effectifs du 2nd cycle général et technologique
 
 | Année scolaire | 2007-2008 | 2008-2009 | 2009-2010 | 2010-2011 | 2011-2012 | 2012-2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’élèves | 1 160 203 | 1 137 112 | 1 121 789 | 1 115 827 | 1 118 856 | 1 127 838 |
 | Année scolaire | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 | 2017-2018 | 2018-2019 |
 | › Nombre d’élèves | 1 144 873 | 1 171 175 | 1 125 405 | 1 255 304 | 1 280 676 | 1 270 931 |
+
+- **Source** : MENJ - DEPP
+- **Champ** : Enseignement public, France métropolitaine + DROM hors Mayotte, hors EREA
 <!-- /tableau -->
 
-Source : MENJ - DEPP
-
-Champ : Enseignement public, France métropolitaine + DROM hors Mayotte, hors EREA
-
-### Le second cycle général et technologique en 2018-2019
-
 <!-- tableau id=p143-t581 pages=143 -->
-Le second cycle général et technologique en 2018-2019
+- **Titre** : Le second cycle général et technologique en 2018-2019
 
 |  |  |  |
 | --- | --- | --- |
@@ -5345,19 +5218,16 @@ Le second cycle général et technologique en 2018-2019
 | › | entre 200 et 600 élèves | 15,8 % |
 | › | > 600 élèves | 83,1 % |
 | ›› Nombre d'enseignants devant élèves (titulaires et non titulaires en second cycle général et technologique) en ETP |  | 95 776 |
+
+- **Source** : MENJ - DEPP
+- **Champ** : Enseignement public, France métropolitaine + DROM hors Mayotte, hors EREA.
 <!-- /tableau -->
-
-Source : MENJ - DEPP
-
-Champ : Enseignement public, France métropolitaine + DROM hors Mayotte, hors EREA.
 
 <!-- p. 144 -->
 <!-- entete-page: 144 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p144-t166 pages=144 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5412,10 +5282,8 @@ Cf. coûts synthétiques transversaux
 
 ### ACTION n° 03 13,4%
 
-### Enseignement professionnel sous statut scolaire
-
 <!-- tableau id=p145-t291 pages=145 -->
-Enseignement professionnel sous statut scolaire
+- **Titre** : Enseignement professionnel sous statut scolaire
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -5493,10 +5361,8 @@ Lorsque les élèves ont effectué une partie de leur période de formation dans
 
 L’unité facultative de mobilité du baccalauréat professionnel est pérennisée. Sa cible géographique est étendue à tout l’international, dans l’UE et hors UE. Une telle unité est aussi créée au brevet professionnel, au CAP et au BMA  : la première session d’examen de cette épreuve aura lieu en 2020. L’attestation liée est dormais intitulée « Mobilitépro ».
 
-### Le second cycle professionnel en 2018-2019
-
 <!-- tableau id=p147-t420 pages=147 -->
-Le second cycle professionnel en 2018-2019
+- **Titre** : Le second cycle professionnel en 2018-2019
 
 |  |  |  |
 | --- | --- | --- |
@@ -5517,19 +5383,16 @@ Le second cycle professionnel en 2018-2019
 | › | entre 300 et 700 élèves | 62,8 % |
 | › | > 700 élèves | 7,4 % |
 | ›› Nombre d'enseignants devant élèves (titulaires et non titulaires en second cycle professionnel) en ETP |  | 60 706 |
+
+- **Source** : MENJ - DEPP
+- **Champ** : Enseignement public, France métropolitaine + DROM hors Mayotte, hors EREA
 <!-- /tableau -->
-
-Sources : MENJ - DEPP
-
-Champ : Enseignement public, France métropolitaine + DROM hors Mayotte, hors EREA
 
 <!-- p. 148 -->
 <!-- entete-page: 148 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p148-t152 pages=148 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5575,10 +5438,8 @@ Cf. coûts synthétiques transversaux
 
 ### ACTION n° 04 0,0%
 
-### Apprentissage
-
 <!-- tableau id=p148-t722 pages=148 -->
-Apprentissage
+- **Titre** : Apprentissage
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -5630,10 +5491,8 @@ Enfin, la réorganisation de l’offre de formation dans les académies autour d
 
 Nombre de jeunes suivant une formation dans un centre de formation d’apprentis (CFA, multi-formations), dans une section d’apprentissage (SA, limitée à une seule formation) ou dans une unité de formation par apprentissage (UFA), au 31 décembre 2017 :
 
-### Répartition des apprentis en apprentissage public sous tutelle de l’éducation nationale par type de formations suivies (en % – hors UFA)
-
 <!-- tableau id=p150-t244 pages=150 -->
-Répartition des apprentis en apprentissage public sous tutelle de l’éducation nationale par type de formations suivies (en % – hors UFA)
+- **Titre** : Répartition des apprentis en apprentissage public sous tutelle de l’éducation nationale par type de formations suivies (en % – hors UFA)
 
 |  | 2006-2007 | 2007-2008 | 2008-2009 | 2009-2010 | 2010-2011 | 2011-2012 | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 | 2017-2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5647,16 +5506,13 @@ Répartition des apprentis en apprentissage public sous tutelle de l’éducatio
 | BTS | 13,95 | 15,72 | 17,22 | 18,86 | 20,89 | 23,34 | 27,16 | 26,14 | 26,79 | 28,38 | 28,70 | 30,53 |
 | DUT et autres diplômes de niveau III | 0,21 | 0,51 | 0,91 | 0,76 | 0,91 | 1,46 | 1,57 | 1,46 | 1,49 | 1,77 | 2,15 | 1,29 |
 | Total niveau III | 14,16 | 16,23 | 18,13 | 19,63 | 21,81 | 24,80 | 28,73 | 27,60 | 28,28 | 30,15 | 30,84 | 31,82 |
+
+- **Source** : SIFA, MENJ-DEPP A1.
+- **Champ** : Enseignement public, France métropolitaine + DROM
 <!-- /tableau -->
 
-Source : SIFA, MENJ-DEPP A1.
-
-Champ : Enseignement public, France métropolitaine + DROM
-
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p150-t581 pages=150 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5685,10 +5541,8 @@ L’apprentissage étant décentralisé, l’État n’intervient plus, depuis l
 
 ### ACTION n° 05 6,4%
 
-### Enseignement post-baccalauréat en lycée
-
 <!-- tableau id=p151-t381 pages=151 -->
-Enseignement post-baccalauréat en lycée
+- **Titre** : Enseignement post-baccalauréat en lycée
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -5715,10 +5569,8 @@ La lutte contre les inégalités économiques et sociales suppose de démocratis
 
 L’article L. 612-3-1 du code de l’éducation a introduit une nouvelle mesure relative à l’entrée dans l’enseignement supérieur. Sur la base de leurs résultats au baccalauréat, les 10 % de meilleurs élèves de chaque filière de chaque lycée peuvent se voir proposer des places en filières sélectives publiques. Cette mesure donne une deuxième chance à des jeunes qui n’ont pas été retenus précédemment dans une filière sélective.
 
-### Effectifs d’étudiants en cursus post-baccalauréat dans les lycées publics sous tutelle du ministère chargé de l’éducation nationale et de la jeunesse
-
 <!-- tableau id=p152-t312 pages=152 -->
-Effectifs d’étudiants en cursus post-baccalauréat dans les lycées publics sous tutelle du ministère chargé de l’éducation nationale et de la jeunesse
+- **Titre** : Effectifs d’étudiants en cursus post-baccalauréat dans les lycées publics sous tutelle du ministère chargé de l’éducation nationale et de la jeunesse
 
 | Années scolaire s | 2006-2007 | 2007-2008 | 2008-2009 | 2009-2010 | 2010-2011 | 2011-2012 | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 | 2017-2018 | 2018-2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5736,10 +5588,8 @@ Source : MESRI-SIES / Système d'information Scolarité du ministère de l'édu
 
 Champ : Enseignement public, France métropolitaine + DROM, y compris Mayotte depuis la rentrée 2011
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p152-t575 pages=152 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5776,10 +5626,8 @@ Cf. coûts synthétiques transversaux
 
 ### ACTION n° 06 3,9%
 
-### Besoins éducatifs particuliers
-
 <!-- tableau id=p153-t319 pages=153 -->
-Besoins éducatifs particuliers
+- **Titre** : Besoins éducatifs particuliers
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -5830,10 +5678,8 @@ Ces dispositifs permettent un accueil temporaire adapté et ont pour objectif de
 
 Les élèves allophones nouvellement arrivés (EANA) sont inscrits dans les classes du cursus ordinaire et sont parallèlement rattachés à une « unité pédagogique pour élèves allophones arrivants » (UPE2A). L’objectif est d’amener chaque enfant à un usage de la langue française compatible avec les exigences des apprentissages en milieu scolaire et de réaliser son insertion dans le cursus normal.
 
-### Scolarisation des élèves allophones nouvellement arrivés (EANA) dans le second degré au cours des 6 dernières années
-
 <!-- tableau id=p154-t718 pages=154 -->
-Scolarisation des élèves allophones nouvellement arrivés (EANA) dans le second degré au cours des 6 dernières années
+- **Titre** : Scolarisation des élèves allophones nouvellement arrivés (EANA) dans le second degré au cours des 6 dernières années
 
 |  | 2012-2013 | 2013-2014* | 2014-2015 | 2015-2016* | 2016-2017 | 2017-2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5882,21 +5728,18 @@ Les outils numériques proposent des réponses personnalisées et efficaces aux 
 
 La mission des enseignants référents est de s’assurer de l’effectivité de la mise en œuvre du PPS et d’en évaluer les effets. Le nombre de postes (en ETP) d’enseignants référents s’élève à la rentrée 2018 à 1 922, soit une progression de 77,6 % depuis 2006 (1 082 à la rentrée 2006).
 
-### Effectifs d’élèves handicapés scolarisés dans le second degré (public)
-
 <!-- tableau id=p156-t377 pages=156 -->
-Effectifs d’élèves handicapés scolarisés dans le second degré (public)
+- **Titre** : Effectifs d’élèves handicapés scolarisés dans le second degré (public)
 
 | Mode de scolarisa tion | 2006-2007 | 2008-2009 | 2009-2010 | 2010-2011 | 2011-2012 | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 | 2017-2018 | 2018-2019 | évolution des effectifs entre 2006-2007 et 2018-2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Classe ordinaire | 17 546 | 32 028 | 36 488 | 41 854 | 46 765 | 51 791 | 55 769 | 61 385 | 66 714 | 72 246 | 79 288 | 86 448 | 68 902 |
 | ULIS | 7 798 | 13 116 | 15 440 | 18 093 | 20 742 | 23 195 | 26 101 | 29 223 | 32 222 | 34 543 | 37 677 | 40 399 | 32 601 |
 | Total 2d degré | 25 344 | 45 144 | 51 928 | 59 947 | 67 507 | 74 986 | 81 870 | 90 608 | 98 936 | 106 789 | 116 965 | 126 847 | 101 503 |
+
+- **Source** : MENJ-DEPP
+- **Champ** : Enseignement public, France métropolitaine + DROM
 <!-- /tableau -->
-
-Source : MENJ-DEPP
-
-Champ : Enseignement public, France métropolitaine + DROM
 
 Les élèves en situation de handicap peuvent bénéficier d’une aide humaine, la présence d’un accompagnement pouvant constituer, dans de nombreux cas, un facteur de réussite du parcours scolaire. Le financement de ce dispositif relève du programme 230 « Vie de l'élève ».
 
@@ -5929,10 +5772,8 @@ Sur 83 000 jeunes malades ou en situation de handicap accueillis et scolarisés
 
 Pour éviter des ruptures de scolarité, l’élève qui suit un enseignement à domicile peut bénéficier de l’intervention d’un enseignant dans le cadre du service d’assistance pédagogique à domicile (SAPAD). Lorsqu'un élève est temporairement empêché de suivre une scolarité en établissement solaire pour des raisons de santé, il peut bénéficier d'un service de soutien pédagogique gratuit, même après ses 16 ans.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p157-t574 pages=157 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -5959,10 +5800,8 @@ En effet, les crédits concernant l’achat de matériels pédagogiques destiné
 
 ### ACTION n° 07 0,2%
 
-### Aide à l'insertion professionnelle
-
 <!-- tableau id=p158-t271 pages=158 -->
-Aide à l'insertion professionnelle
+- **Titre** : Aide à l'insertion professionnelle
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6022,10 +5861,8 @@ Dans le cadre de la stratégie « Europe 2020 » qui vise une « croissance inte
 <!-- p. 160 -->
 <!-- entete-page: 160 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p160-t152 pages=160 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6055,10 +5892,8 @@ Ce dispositif consiste à détacher de leur entreprise une cinquantaine d’ing�
 
 ### ACTION n° 08 1,0%
 
-### Information et orientation
-
 <!-- tableau id=p160-t663 pages=160 -->
-Information et orientation
+- **Titre** : Information et orientation
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6116,10 +5951,8 @@ Pour l’année scolaire 2018-2019, on estime à près de 35 000 le nombre d’
 
 A compter de la rentrée 2019, un rapprochement de ce dispositif et de celui des cordées de la réussite doit permettre de créer un parcours d’accompagnement à partir de la classe de 4e vers le post-bac afin de lutter contre les phénomènes d’autocensure et soutenir l’ambition des élèves dans leur projet d’orientation.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p162-t330 pages=162 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6140,10 +5973,8 @@ Cf. coûts synthétiques transversaux
 
 ### ACTION n° 09 0,4%
 
-### Formation continue des adultes et validation des acquis de l'expérience
-
 <!-- tableau id=p162-t615 pages=162 -->
-Formation continue des adultes et validation des acquis de l'expérience
+- **Titre** : Formation continue des adultes et validation des acquis de l'expérience
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6170,10 +6001,8 @@ Le réseau des Greta est engagé dans le dispositif « CléA » qui vise l'acq
 
 Le décret n° 2017-239 du 24 février 2017 a créé le label qualité « Eduform ». Celui-ci garantit la conformité de l’ensemble des prestations de formation continue et d'évaluation certificative des adultes à un référentiel de bonnes pratiques élaboré avec le concours de l’AFNOR. Il est appelé à évoluer pour être en conformité avec les exigences qualité de la loi du 5 septembre 2018 et ses décrets et arrêtés d’application.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p163-t554 pages=163 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6204,10 +6033,8 @@ En outre, le ministère chargé de l’éducation nationale finance par conventi
 
 ### ACTION n° 10 2,0%
 
-### Formation des personnels enseignants et d'orientation
-
 <!-- tableau id=p164-t339 pages=164 -->
-Formation des personnels enseignants et d'orientation
+- **Titre** : Formation des personnels enseignants et d'orientation
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6275,10 +6102,8 @@ Pour la formation initiale comme pour la formation continue, la formation ouvert
 
 Les actions de formation selon des modalités hybrides (sessions en présentiel et formations à distance) s'appuient sur le dispositif M@gistère de formation continue en ligne, qui propose 188 parcours de formation pour le 2 nd degré.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p166-t348 pages=166 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6320,10 +6145,8 @@ Par ailleurs, ces crédits financent les actions de formation récurrentes (dont
 
 ### ACTION n° 11 4,4%
 
-### Remplacement
-
 <!-- tableau id=p167-t281 pages=167 -->
-Remplacement
+- **Titre** : Remplacement
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6354,10 +6177,8 @@ Aux termes de la circulaire n° 2017-050 du 15 mars 2017 sur l'amélioration du
 <!-- p. 168 -->
 <!-- entete-page: 168 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p168-t152 pages=168 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6370,10 +6191,8 @@ Aux termes de la circulaire n° 2017-050 du 15 mars 2017 sur l'amélioration du
 
 ### ACTION n° 12 10,5%
 
-### Pilotage, administration et encadrement pédagogique
-
 <!-- tableau id=p168-t353 pages=168 -->
-Pilotage, administration et encadrement pédagogique
+- **Titre** : Pilotage, administration et encadrement pédagogique
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6396,7 +6215,7 @@ Dans le cadre du protocole « Parcours Professionnels, Carrières et Rémunéra
 ### Personnels de direction et d’administration des établissements (*)
 
 <!-- tableau id=p168-t692 pages=168 -->
-2006-2007 2007-2008 2008-2009(1) 2008-2009(2) 2009-2010 2010-2011 2011-2012 2012-2013 2013-2014 2014-2015 2015-2016 2016-2017 2017-2018 2018-2019
+- **Titre** : 2006-2007 2007-2008 2008-2009(1) 2008-2009(2) 2009-2010 2010-2011 2011-2012 2012-2013 2013-2014 2014-2015 2015-2016 2016-2017 2017-2018 2018-2019
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6452,10 +6271,8 @@ Les IEN de l’enseignement technique et de l’enseignement général (IEN ET-E
 
 Les inspecteurs académiques, inspecteurs pédagogiques régionaux (IA-IPR) travaillent en relation fonctionnelle avec l'inspection générale de l'éducation nationale, ainsi qu'avec l'inspection générale de l'administration de l'éducation nationale et de la recherche.
 
-### Potentiel de pilotage
-
 <!-- tableau id=p169-t618 pages=169 -->
-Potentiel de pilotage
+- **Titre** : Potentiel de pilotage
 
 |  | 2006-2007 | 2007-2008 | 2008-2009 | 2009-2010 | 2010-2011 | 2011-2012 | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 | 2017-2018 | 2018-2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6463,23 +6280,19 @@ Potentiel de pilotage
 | Nb d’IEN (ET et EG) | 548 | 552 | 546 | 550 | 548 | 537 | 545 | 541 | 527 | 538 | 540 | 540 | 539 |
 | Nb d’IEN IO | 113 | 111 | 110 | 101 | 105 | 109 | 112 | 108 | 112 | 116 | 107 | 109 | 118 |
 | TOTAL | 1 643 | 1 667 | 1 686 | 1 700 | 1 734 | 1 739 | 1 736 | 1 739 | 1 764 | 1 719 | 1 726 | 1 779 | 1 788 |
+
+- **Source** : MENJ – DEPP, Base Statistique des Agents – BSA, novembre 2018, hors administration centrale et SIEC.
+- **Champ** : personnels rémunérés au titre de l'Education nationale, en activité au 30 novembre, France métropolitaine + DOM.
+- **Note** : Les effectifs ont été réactualisés à partir l’année 2006. Seuls sont recensés les personnels en activité au 30 novembre de l’année considérée. Les effectifs des IA-IPR et des IEN qui, à partir de 2016, ont été intégrés dans un emploi fonctionnel de conseiller de recteur ou de vice-recteur ne sont pas pris en compte.
 <!-- /tableau -->
-
-Source : MENJ – DEPP, Base Statistique des Agents – BSA, novembre 2018, hors administration centrale et SIEC.
-
-Champ : personnels rémunérés au titre de l'Education nationale, en activité au 30 novembre, France métropolitaine + DOM.
-
-Note : Les effectifs ont été réactualisés à partir l’année 2006. Seuls sont recensés les personnels en activité au 30 novembre de l’année considérée. Les effectifs des IA-IPR et des IEN qui, à partir de 2016, ont été intégrés dans un emploi fonctionnel de conseiller de recteur ou de vice-recteur ne sont pas pris en compte.
 
 Parmi les IEN ET-GT, figurent quelques IEN 1er degré rémunérés sur le programme 141 (8 en 2018) ; 12 IA-IPR relèvent du programme 214 en 2018-2019.
 
 <!-- p. 170 -->
 <!-- entete-page: 170 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p170-t152 pages=170 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6500,10 +6313,8 @@ Cf. coûts synthétiques transversaux
 
 ### ACTION n° 13 0,3%
 
-### Personnels en situations diverses
-
 <!-- tableau id=p170-t438 pages=170 -->
-Personnels en situations diverses
+- **Titre** : Personnels en situations diverses
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6544,10 +6355,8 @@ Les décharges d’activité et les autorisations spéciales d’absence pour l�
 
 Ces partenariats reposent sur des personnels sollicités pour exercer des fonctions diverses au sein du système éducatif et en relation directe avec l’enseignement ou des fonctions liées à l’enseignement auprès d’organismes avec lesquels l’institution entretient des relations. Les personnels exercent ces fonctions en administration centrale, en service déconcentré, en établissement public ou sont mis à disposition d’organismes divers (associations périscolaires, musées, mutuelle générale de l’éducation nationale, etc.).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p171-t362 pages=171 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6791,7 +6600,7 @@ Au sein de chaque académie, les établissements publics locaux d’enseignement
 ### Contexte
 
 <!-- tableau id=p179-t733 pages=179-180 -->
-Les personnels d'éducation (personnes physiques) :
+- **Titre** : Les personnels d'éducation (personnes physiques) :
 
 |  | 2008-2009 | 2009-2010 | 2010-2011 | 2011-2012 | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 | 2017-2018 | 2018-2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6816,17 +6625,16 @@ Les personnels d’éducation non titulaires (hors MI-SE) sont principalement de
 Les assistants d’éducation (AED) indiqués n’incluent pas ceux qui sont en charge d’accompagnement d’élèves en situation de handicap (AVS-AESH).
 
 <!-- tableau id=p180-t326 pages=180 -->
-Les personnels de santé (personnes physiques) :
+- **Titre** : Les personnels de santé (personnes physiques) :
 
 |  | 2007-2008 | 2008-2009 | 2009-2010 | 2010-2011 | 2011-2012 | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 | 2017-2018 | 2018-2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Médecins | 1 338 | 1 338 | 1 317 | 1 271 | 1 301 | 1 302 | 1 268 | 1 225 | 1 198 | 1 143 | 1 110 | 1 338 |
 | Personnels infirmiers | 7 472 | 7 822 | 8 091 | 8 133 | 8 255 | 8 339 | 8 384 | 8 408 | 8 461 | 8 535 | 8 555 | 7 472 |
+
+- **Source** : MENJ-DEPP, base statistiques des agents (BSA), personnels rémunérés en activité au 30 novembre.
+- **Champ** : enseignement public. France métropolitaine et DROM.
 <!-- /tableau -->
-
-Source : MENJ-DEPP, base statistiques des agents (BSA), personnels rémunérés en activité au 30 novembre.
-
-Champ : enseignement public. France métropolitaine et DROM.
 
 L’ensemble des effectifs ont été réactualisés à partir de la base statistique des agents pour la période 2007-2008 à 2018-2019.
 
@@ -6885,7 +6693,7 @@ Les instances de représentation et d’expression, tels les délégués de clas
 ### INDICATEUR Taux d'absentéisme des élèves
 
 <!-- tableau id=p182-t177 pages=182 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6930,7 +6738,7 @@ Les référents « décrochage scolaire », nommés dans les établissements d
 ### INDICATEUR Proportion d'actes de violence grave signalés
 
 <!-- tableau id=p183-t177 pages=183 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6975,7 +6783,7 @@ Les équipes mobiles de sécurité (EMS) interviennent dans la prévention et la
 ### INDICATEUR Taux de participation des lycéens aux élections des "Conseils des délégués pour la vie lycéenne" (CVL)
 
 <!-- tableau id=p184-t279 pages=184 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7047,7 +6855,7 @@ Le troisième indicateur permet d’apprécier les conditions de prise en charge
 ### INDICATEUR Proportion d'élèves des écoles en éducation prioritaire ayant bénéficié d'une visite médicale dans leur 6ème année
 
 <!-- tableau id=p186-t363 pages=186 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7085,7 +6893,7 @@ La gouvernance de la politique éducative sociale et de santé, à tous les éch
 ### INDICATEUR Qualité de vie perçue des élèves de troisième
 
 <!-- tableau id=p187-t210 pages=187 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7141,7 +6949,7 @@ La priorité ministérielle de la lutte contre le harcèlement et le renforcemen
 ### INDICATEUR Taux de couverture des prescriptions des commissions des droits et de l'autonomie des personnes handicapées pour la scolarisation des élèves en situation de handicap
 
 <!-- tableau id=p188-t553 pages=188 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7202,10 +7010,8 @@ La mise à disposition de matériels pédagogiques adaptés, après avis de la C
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p191-t262 pages=191 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -7218,10 +7024,8 @@ La mise à disposition de matériels pédagogiques adaptés, après avis de la C
 | Total | 2 771 647 441 | 46 713 099 | 3 152 697 779 | 5 971 058 319 | 1 500 000 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p191-t443 pages=191 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -7239,10 +7043,8 @@ La mise à disposition de matériels pédagogiques adaptés, après avis de la C
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p192-t263 pages=192 -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -7255,10 +7057,8 @@ La mise à disposition de matériels pédagogiques adaptés, après avis de la C
 | Total | 2 694 239 983 | 51 972 507 | 2 934 454 285 | 5 680 666 775 | 1 680 000 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p192-t444 pages=192 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -7274,10 +7074,8 @@ La mise à disposition de matériels pédagogiques adaptés, après avis de la C
 <!-- p. 193 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 230 Vie de l'élève 193 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p193-t226 pages=193 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2019 | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Ouverts en LFI pour 2019 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7311,10 +7109,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2019 ou 2018) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p194-t425 pages=194 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p194-t425 pages=194 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
@@ -7322,10 +7119,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 | Total |  | 173 | 173 | 175 |
 <!-- /tableau -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p194-t601 pages=194 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p194-t601 pages=194 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
@@ -7377,10 +7173,9 @@ Les crédits transférés à l’Agence de services et de paiement (ASP), soit 9
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p196-t210 pages=196 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p196-t210 pages=196 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2019 (1) | Effet des mesures de périmètre pour 2020 (2) | Effet des mesures de transfert pour 2020 (3) | Effet des corrections techniques pour 2020 (4) | Impact des schémas d’emplois pour 2020 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2019 sur 2020 | dont impact des schémas d'emplois 2020 sur 2020 | Plafond demandé pour 2020 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7392,10 +7187,9 @@ EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 
 Les données figurant dans la colonne "Effets des corrections techniques pour 2020" correspondent à des ajustements techniques des plafonds d'emplois des programmes demandés par les académies dans le cadre du programme prévisionnel académique de gestion des ressources humaines (PPAGRH), ainsi qu'à la correction, à la marge, de la répartition entre catégorie d'emploi du plafond autorisé pour 2019.
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p196-t477 pages=196 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p196-t477 pages=196 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7448,10 +7242,9 @@ Les effectifs sont stables à la rentrée scolaire 2020 (schéma d’emplois de 
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p197-t646 pages=197 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p197-t646 pages=197 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2019 | PLF 2020 |
 | --- | --- | --- |
@@ -7469,10 +7262,8 @@ Par convention, les personnels de ce programme affectés dans les établissement
 <!-- p. 198 -->
 <!-- entete-page: 198 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p198-t174 pages=198 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l'action ou de la sous-action | ETPT |
 | --- | --- |
@@ -7487,10 +7278,8 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 Nombre d'apprentis pour l'année scolaire 2019-2020 :  0
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p198-t392 pages=198 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2019 | PLF 2020 |
 | --- | --- | --- |
@@ -7609,10 +7398,8 @@ L’hypothèse retenue dans le cadre de l’élaboration du PLF 2020 est celle d
 <!-- p. 201 -->
 <!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 201 -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p201-t136 pages=201 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emploi | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d'activité › Coût d'entrée | dont rémunérations d'activité › Coût global | dont rémunérations d'activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7625,10 +7412,8 @@ Les coûts globaux sont calculés à partir des plafond d’emplois de chaque ca
 
 Les coûts de sortie présentés pour la catégorie personnels d’accompagnement et de suivi des élèves et étudiants incluent désormais les AESH, ce qui n’était pas le cas précédemment.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p201-t348 pages=201 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concerné s | Catégories | Corps | Date d'entrée en vigueur de la mesure | Nombre de mois d'incidenc e sur 2020 | Coût 2020 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7657,20 +7442,16 @@ Par ailleurs, sur trois années scolaires (2018-2019, 2019-2020 et 2020-2021), l
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2019
-
 <!-- tableau id=p202-t256 pages=202 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2019
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 (RAP 2018) | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 y.c. travaux de fin de gestion postérieurs au RAP 2018 | AE LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | CP LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2019 |
 | --- | --- | --- | --- | --- |
 | 3 022 359 | 0 | 2 992 108 052 | 2 994 122 286 | 1 008 125 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p202-t364 pages=202 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2019 | CP 2020 › CP demandés sur AE antérieures à 2020 CP PLF / CP FDC et ADP | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2020 | CP 2022 › Estimation des CP 2022 sur AE antérieures à 2020 | CP au-delà 2022 › Estimation des CP au-delà de 2022 sur AE antérieures à 2020 |
 | --- | --- | --- | --- | --- |
@@ -7682,10 +7463,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2019
 | Totaux | 3 200 910 878 | 1 008 125 | 0 | 0 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
-
 <!-- tableau id=p202-t576 pages=202 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 | CP 2020 demandés sur AE nouvelles en 2020 / AE 2020 | CP 2021 sur AE nouvelles en 2020 / AE 2020 | CP 2022 sur AE nouvelles en 2020 / AE 2020 | CP au-delà de 2022 sur AE nouvelles en 2020 / AE 2020 |
 | --- | --- | --- | --- |
@@ -7701,10 +7480,8 @@ L’essentiel des consommations sur ce programme s’effectue en AE = CP. Néanm
 
 ### ACTION n° 01 42,7%
 
-### Vie scolaire et éducation à la responsabilité
-
 <!-- tableau id=p203-t218 pages=203 -->
-Vie scolaire et éducation à la responsabilité
+- **Titre** : Vie scolaire et éducation à la responsabilité
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -7740,10 +7517,8 @@ Un partenariat renforcé entre l’autorité judiciaire et les services de l’�
 <!-- p. 205 -->
 <!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 205 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p205-t152 pages=205 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7852,10 +7627,8 @@ S’agissant du hors titre 2, la prévision correspond aux crédits attendus de 
 
 ### ACTION n° 02 8,6%
 
-### Santé scolaire
-
 <!-- tableau id=p208-t162 pages=208 -->
-Santé scolaire
+- **Titre** : Santé scolaire
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -7903,10 +7676,8 @@ Afin de donner des repères indispensables aux élèves comme aux adultes, le mi
 <!-- p. 210 -->
 <!-- entete-page: 210 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p210-t152 pages=210 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -7939,10 +7710,8 @@ Ainsi, en 2020, il est prévu de verser aux collectivités qui continuent de pre
 
 ### ACTION n° 03 29,7%
 
-### Inclusion scolaire des élèves en situation de handicap
-
 <!-- tableau id=p210-t701 pages=210 -->
-Inclusion scolaire des élèves en situation de handicap
+- **Titre** : Inclusion scolaire des élèves en situation de handicap
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -7997,10 +7766,8 @@ Pour ce qui concerne l’attribution d’équipement, du matériel pédagogique 
 <!-- p. 213 -->
 <!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 213 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p213-t152 pages=213 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8064,10 +7831,8 @@ Par ailleurs, la dotation tient compte du transfert sur le titre 2 des effectifs
 
 ### ACTION n° 04 15,3%
 
-### Action sociale
-
 <!-- tableau id=p214-t566 pages=214 -->
-Action sociale
+- **Titre** : Action sociale
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -8117,10 +7882,8 @@ L’éducation nationale contribue activement à l’engagement « Garantir au 
 <!-- p. 216 -->
 <!-- entete-page: 216 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p216-t152 pages=216 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8188,10 +7951,8 @@ Associée à la mobilisation de reliquats de subventions versées par le MENJ au
 
 ### ACTION n° 05 1,3%
 
-### Politique de l'internat et établissements à la charge de l'Etat
-
 <!-- tableau id=p217-t637 pages=217 -->
-Politique de l'internat et établissements à la charge de l'Etat
+- **Titre** : Politique de l'internat et établissements à la charge de l'Etat
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -8218,10 +7979,8 @@ Pour les territoires ruraux en particulier, ils ont vocation à s’adosser à d
 
 Le plan ministériel pour l’internat du XXIème siècle, présenté le 1er juillet 2019, engage une politique de transformation et de revitalisation de l’internat visant la mise en place de 240 projets d’internats et l’accueil de 13  000 élèves supplémentaires. Le projet éducatif de ces internats s’inscrira au cœur d’une dynamique territoriale, dans une logique d’innovation éducative et pédagogique, de participation à un réseau et de travail partenarial  ; la qualité des projets sera reconnue par une labellisation. Cette politique fait l’objet d’un pilotage national et académique spécifique. Elle bénéficie d’un instrument financier de la Caisse des dépôts et consignations, via la Banque des territoires, nommé «  l’Édu Prêt » et doté d’un milliard d’euros afin d’accompagner les investissements des collectivités territoriales dans la construction et la transformation du bâti scolaire.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p218-t474 pages=218 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8263,10 +8022,8 @@ Cette dotation intègre par ailleurs les crédits versés à une association d'i
 
 ### ACTION n° 06 2,3%
 
-### Actions éducatives complémentaires aux enseignements
-
 <!-- tableau id=p219-t383 pages=219 -->
-Actions éducatives complémentaires aux enseignements
+- **Titre** : Actions éducatives complémentaires aux enseignements
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -8289,10 +8046,8 @@ Par ailleurs, le partenariat entre le ministère chargé de l’éducation natio
 
 Enfin, l’ambition éducative du « Plan mercredi », pour tous les enfants, continue de viser la proposition d’une offre périscolaire riche et diversifiée, qui contribue à leur épanouissement et articule mieux les temps scolaires, périscolaires et familiaux. Avec le fonds de soutien pour le développement des activités périscolaires (FSDAP), l’Etat accompagne les collectivités pour bâtir des projets éducatifs territoriaux de qualité, qui mobilisent associations et établissements culturels (bibliothèques, musées, conservatoires), associations sportives, fédérations d’éducation populaire, sites naturels (parcs, jardins, fermes pédagogiques). Ces acteurs peuvent notamment contribuer à des sorties éducatives et aux réalisations finales visées (œuvre, spectacle, exposition, tournoi).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p220-t368 pages=220 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8377,10 +8132,9 @@ Cette dotation permet entre autres d’assurer un appui financier plus ponctuel 
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
-<!-- tableau id=p223-t218 pages=223 unite="(en milliers d'euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+<!-- tableau id=p223-t218 pages=223 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Opérateur ou Subvention | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -8502,10 +8256,8 @@ L’aide de l’État représente 7,6 milliards d’euros en 2019, dont 89,5 % 
 
 Le financement par l’État obéit au principe de parité avec l’enseignement public, en application du dispositif législatif et réglementaire fixé par le code de l’éducation.
 
-### Evolution des effectifs d’élèves dans les classes et divisions sous contrat des établissements privés par type d’établissement
-
 <!-- tableau id=p229-t462 pages=229 -->
-Evolution des effectifs d’élèves dans les classes et divisions sous contrat des établissements privés par type d’établissement
+- **Titre** : Evolution des effectifs d’élèves dans les classes et divisions sous contrat des établissements privés par type d’établissement
 
 | Années | 2009-2010 | 2010-2011 | 2011-2012 | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 | 2017-2018 | 2018-2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8808,7 +8560,7 @@ L’indicateur 1.3, qui mesure la proportion d’élèves en retard à l’entr�
 ### INDICATEUR Proportion d'élèves maîtrisant, en fin de CE2, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun
 
 <!-- tableau id=p235-t672 pages=235 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8846,7 +8598,7 @@ La prochaine évaluation de CE2 aura lieu en 2020, ce qui rend sans objet la pr�
 ### INDICATEUR Proportion d'élèves maîtrisant, en fin de sixième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun
 
 <!-- tableau id=p236-t547 pages=236 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8882,7 +8634,7 @@ La deuxième réalisation de l’évaluation de fin de sixième aura lieu en 202
 ### INDICATEUR Proportion d'élèves venant du privé et entrant en sixième avec au moins un an de retard
 
 <!-- tableau id=p237-t475 pages=237 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8933,7 +8685,7 @@ Destinés à faciliter la prise en compte des besoins et capacités de chaque é
 ### INDICATEUR Proportion d'élèves maîtrisant, en fin de troisième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun
 
 <!-- tableau id=p238-t680 pages=238 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2019 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8971,7 +8723,7 @@ Dès l’automne 2017, la mesure « devoirs faits », visant à ce que tous le
 ### INDICATEUR Mixité des filles et des garçons dans les formations technologiques et professionnelles
 
 <!-- tableau id=p239-t609 pages=239 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9015,7 +8767,7 @@ La « proportion de garçons en terminale professionnelle des spécialités plu
 ### INDICATEUR Taux d'accès au diplôme correspondant des élèves ou apprentis inscrits en première année d'un cycle de formation
 
 <!-- tableau id=p240-t643 pages=240-241 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9080,7 +8832,7 @@ Après une hausse en 2017 (+0,9 point), le « taux d'accès au BTS des élèves
 ### INDICATEUR Proportion d'élèves entrant en 3ème avec au moins un an de retard
 
 <!-- tableau id=p242-t446 pages=242 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9131,7 +8883,7 @@ Le système scolaire doit non seulement permettre à chacun de réussir dans le 
 ### INDICATEUR Poursuite d'études des nouveaux bacheliers
 
 <!-- tableau id=p243-t506 pages=243 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9249,7 +9001,7 @@ Cet indicateur est identique à l’indicateur 2.1 du programme 141 « Enseigne
 ### INDICATEUR Ecarts de pourcentages entre les jeunes en situation d'emploi 7 mois après leur sortie du lycée (hors ceux qui poursuivent des études) - selon le diplôme - et les 25-49 ans en situation d'emploi
 
 <!-- tableau id=p245-t511 pages=245 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9325,7 +9077,7 @@ Toujours pour atteindre l’objectif général d’équité, l’institution vei
 ### INDICATEUR Scolarisation des élèves en situation de handicap dans l'enseignement primaire et secondaire
 
 <!-- tableau id=p247-t210 pages=247 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9371,7 +9123,7 @@ Le décret n° 2017-169 du 10 février 2017 relatif au certificat d'aptitude pro
 ### INDICATEUR Taux de remplacement (des congés maladie ou maternité)
 
 <!-- tableau id=p248-t446 pages=248 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9395,7 +9147,7 @@ La capacité des établissements de l’enseignement privé à remplacer les ma�
 ### INDICATEUR Nombre d'académies bénéficiant d'une dotation en personnels équilibrée
 
 <!-- tableau id=p248-t742 pages=248 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9444,10 +9196,8 @@ Au regard des réalisations 2017 et 2018 restées stables, la prévision 2019 es
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p250-t262 pages=250 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -9466,10 +9216,8 @@ Au regard des réalisations 2017 et 2018 restées stables, la prévision 2019 es
 | Total | 6 834 608 875 | 2 993 091 | 800 323 215 | 7 637 925 181 | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p250-t524 pages=250 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -9493,10 +9241,8 @@ Au regard des réalisations 2017 et 2018 restées stables, la prévision 2019 es
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p251-t263 pages=251 -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -9515,10 +9261,8 @@ Au regard des réalisations 2017 et 2018 restées stables, la prévision 2019 es
 | Total | 6 806 107 381 | 3 993 091 | 790 441 595 | 7 600 542 067 | 0 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p251-t525 pages=251 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -9540,10 +9284,8 @@ Au regard des réalisations 2017 et 2018 restées stables, la prévision 2019 es
 <!-- p. 252 -->
 <!-- entete-page: 252 Enseignement privé du premier et du second degrés Programme n° 139 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p252-t226 pages=252 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2019 | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Ouverts en LFI pour 2019 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9587,10 +9329,9 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p253-t610 pages=253 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p253-t610 pages=253 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2019 (1) | Effet des mesures de périmètre pour 2020 (2) | Effet des mesures de transfert pour 2020 (3) | Effet des corrections techniques pour 2020 (4) | Impact des schémas d’emplois pour 2020 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2019 sur 2020 | dont impact des schémas d'emplois 2020 sur 2020 | Plafond demandé pour 2020 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9605,10 +9346,9 @@ Les données figurant dans la colonne "Effets des corrections techniques pour 20
 <!-- p. 254 -->
 <!-- entete-page: 254 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p254-t176 pages=254 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p254-t176 pages=254 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9647,10 +9387,9 @@ La répartition du schéma d'emplois 2020 entre les 1er et 2nd  degré est indi
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p255-t187 pages=255 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p255-t187 pages=255 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2019 | PLF 2020 |
 | --- | --- | --- |
@@ -9665,10 +9404,8 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
 La rubrique "Services régionaux" regroupe les effectifs pris en charge financièrement par les services déconcentrés du ministère chargé de l'éducation nationale, soit la population des personnels enseignants intervenant dans les établissements privés sous contrat.
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p255-t422 pages=255 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l'action ou de la sous-action | ETPT |
 | --- | --- |
@@ -9692,10 +9429,8 @@ Nombre d'apprentis pour l'année scolaire 2019-2020 :  0
 <!-- p. 256 -->
 <!-- entete-page: 256 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p256-t136 pages=256 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2019 | PLF 2020 |
 | --- | --- | --- |
@@ -9826,10 +9561,8 @@ Le GVT positif  est estimé à +110,7 M€ (hors CAS Pensions) et représente 1
 <!-- p. 259 -->
 <!-- entete-page: PLF 2020 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 259 -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p259-t136 pages=259 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emploi | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d'activité › Coût d'entrée | dont rémunérations d'activité › Coût global | dont rémunérations d'activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9846,10 +9579,8 @@ Les taux de cotisation en vigueur sont appliqués.
 
 Les coûts globaux sont calculés, à partir des plafonds d’emplois de chaque catégorie, sur l’ensemble des crédits prévus pour 2020 hors prestations sociales et hors régime temporaire de retraite pour les enseignants du privé (RETREP).
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p259-t402 pages=259 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concerné s | Catégories | Corps | Date d'entrée en vigueur de la mesure | Nombre de mois d'incidenc e sur 2020 | Coût 2020 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9875,20 +9606,16 @@ Elle permettra de financer l’extension en année pleine du relèvement progres
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2019
-
 <!-- tableau id=p260-t256 pages=260 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2019
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 (RAP 2018) | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 y.c. travaux de fin de gestion postérieurs au RAP 2018 | AE LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | CP LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2019 |
 | --- | --- | --- | --- | --- |
 | 24 116 | 0 | 795 143 926 | 795 158 636 | 9 406 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p260-t364 pages=260 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2019 | CP 2020 › CP demandés sur AE antérieures à 2020 CP PLF / CP FDC et ADP | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2020 | CP 2022 › Estimation des CP 2022 sur AE antérieures à 2020 | CP au-delà 2022 › Estimation des CP au-delà de 2022 sur AE antérieures à 2020 |
 | --- | --- | --- | --- | --- |
@@ -9900,10 +9627,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2019
 | Totaux | 803 316 306 | 9 406 | 0 | 0 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
-
 <!-- tableau id=p260-t576 pages=260 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 | CP 2020 demandés sur AE nouvelles en 2020 / AE 2020 | CP 2021 sur AE nouvelles en 2020 / AE 2020 | CP 2022 sur AE nouvelles en 2020 / AE 2020 | CP au-delà de 2022 sur AE nouvelles en 2020 / AE 2020 |
 | --- | --- | --- | --- |
@@ -9917,10 +9642,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 ### ACTION n° 01 6,4%
 
-### Enseignement pré-élémentaire
-
 <!-- tableau id=p261-t218 pages=261 -->
-Enseignement pré-élémentaire
+- **Titre** : Enseignement pré-élémentaire
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -9947,10 +9670,8 @@ Les classes maternelles sont confiées, dans les classes sous contrat simple, à
 <!-- p. 262 -->
 <!-- entete-page: 262 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p262-t152 pages=262 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -9963,10 +9684,8 @@ Les classes maternelles sont confiées, dans les classes sous contrat simple, à
 
 ### ACTION n° 02 16,9%
 
-### Enseignement élémentaire
-
 <!-- tableau id=p262-t332 pages=262 -->
-Enseignement élémentaire
+- **Titre** : Enseignement élémentaire
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10003,10 +9722,8 @@ L’ensemble des dispositifs d’accompagnement qui viennent en complément des 
 
 Les classes sont confiées à des maîtres agréés ou des contractuels selon la nature du contrat de la classe. Ce sont 29 215 personnes physiques qui enseignent majoritairement à des élèves d’élémentaire. Ces enseignants peuvent exercer la fonction de directeur d’école, fonction relevant d’un statut de droit privé. Ils bénéficient à ce titre du même régime de décharge de service que les directeurs des écoles publiques (un quart de décharge, soit une journée par semaine, un tiers de décharge, soit une journée et demi par semaine, une demi-décharge ou une décharge complète). Depuis le 1er septembre 2017, les décharges varient selon le nombre de classes placées sous leur responsabilité.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p263-t510 pages=263 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10019,10 +9736,8 @@ Les classes sont confiées à des maîtres agréés ou des contractuels selon la
 
 ### ACTION n° 03 26,0%
 
-### Enseignement en collège
-
 <!-- tableau id=p263-t686 pages=263 -->
-Enseignement en collège
+- **Titre** : Enseignement en collège
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10095,24 +9810,19 @@ Dans le cadre de leur « parcours Avenir », sont proposés à tous les élèv
 
 Pour l’enseignement en collège,  45 272 enseignants sont mobilisés.
 
-### Évolution des effectifs (en milliers)
-
 <!-- tableau id=p266-t256 pages=266 -->
-Évolution des effectifs (en milliers)
+- **Titre** : Évolution des effectifs (en milliers)
 
 | Constat › 2010 | Constat › 2011 | Constat › 2012 | Constat › 2013 | Constat › 2014 | Constat › 2015 | Constat › 2016 | Constat › 2017 | Prévisions à la rentrée scolaire › 2018 | Prévisions à la rentrée scolaire › 2019 | Prévisions à la rentrée scolaire |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 667,7 | 679,7 | 685,8 | 689,2 | 692,1 | 693,2 | 698,6 | 708,1 | 714,2 | 720,9 |  |
+
+- **Source** : MEN-MESRI– DEPP
+- **Champ** : Effectifs d’élèves des collèges d’enseignement privés sous contrat (avec enseignement spécialisé), France métropolitaine+DOM hors Mayotte, en milliers
 <!-- /tableau -->
 
-Source : MEN-MESRI– DEPP
-
-Champ : Effectifs d’élèves des collèges d’enseignement privés sous contrat (avec enseignement spécialisé), France métropolitaine+DOM hors Mayotte, en milliers
-
-### Le premier cycle privé sous contrat en 2018-2019
-
 <!-- tableau id=p266-t421 pages=266 -->
-Le premier cycle privé sous contrat en  2018-2019
+- **Titre** : Le premier cycle privé sous contrat en  2018-2019
 
 |  |  |  |
 | --- | --- | --- |
@@ -10128,19 +9838,16 @@ Le premier cycle privé sous contrat en  2018-2019
 | › dont nombre de collèges ayant des effectifs | < 200 élèves | 375 |
 | › | entre 200 et 600 élèves | 909 |
 | › | > 600 élèves | 378 |
+
+- **Source** : MEN-MESRI-DEPP
+- **Champ** : Effectifs d’élèves des divisions sous contrat des établissements privés, France métropolitaine + DOM hors Mayotte
 <!-- /tableau -->
-
-Source : MEN-MESRI-DEPP
-
-Champ : Effectifs d’élèves des divisions sous contrat des établissements privés, France métropolitaine + DOM hors Mayotte
 
 <!-- p. 267 -->
 <!-- entete-page: PLF 2020 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 267 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p267-t152 pages=267 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10153,10 +9860,8 @@ Champ : Effectifs d’élèves des divisions sous contrat des établissements p
 
 ### ACTION n° 04 17,3%
 
-### Enseignement général et technologique en lycée
-
 <!-- tableau id=p267-t353 pages=267 -->
-Enseignement général et technologique en lycée
+- **Titre** : Enseignement général et technologique en lycée
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10197,27 +9902,22 @@ Dans le cadre de la loi n° 2018-166 du 8 mars 2018 relative à l’orientation
 
 Pour cette action, 31 601 enseignants sont mobilisés.
 
-### Évolution des effectifs (en milliers)
-
 <!-- tableau id=p268-t628 pages=268 -->
-Évolution des effectifs (en milliers)
+- **Titre** : Évolution des effectifs (en milliers)
 
 | Constat › 2010 | Constat › 2011 | Constat › 2012 | Constat › 2013 | Constat › 2014 | Constat › 2015 | Constat › 2016 | Constat › 2017 | 2018 | Prévisions rentrée scolaire › 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 301,3 | 305,6 | 308,3 | 310,3 | 312 | 319,3 | 326,7 | 332,0 | 332,1 | 332,7 |
+
+- **Source** : MEN-MESRI– DEPP
+- **Champ** : Effectifs d’élèves des lycées d’enseignement général et technologique privés sous contrat (France métropolitaine+DOM hors Mayotte), en milliers
 <!-- /tableau -->
-
-Source : MEN-MESRI– DEPP
-
-Champ : Effectifs d’élèves des lycées d’enseignement général et technologique privés sous contrat (France métropolitaine+DOM hors Mayotte), en milliers
 
 <!-- p. 269 -->
 <!-- entete-page: PLF 2020 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 269 -->
 
-### Le second cycle général et technologique en 2018-2019
-
 <!-- tableau id=p269-t154 pages=269 -->
-Le second cycle général et technologique en  2018-2019
+- **Titre** : Le second cycle général et technologique en  2018-2019
 
 |  |  |  |
 | --- | --- | --- |
@@ -10244,10 +9944,8 @@ Source : MEN-MESRI -DEPP
 
 Champ : Effectifs des divisions sous contrat des établissements privés (France métropolitaine+DOM hors Mayotte)
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p269-t540 pages=269 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10260,10 +9958,8 @@ Champ : Effectifs des divisions sous contrat des établissements privés (Fran
 
 ### ACTION n° 05 10,4%
 
-### Enseignement professionnel sous statut scolaire
-
 <!-- tableau id=p269-t720 pages=269 -->
-Enseignement professionnel sous statut scolaire
+- **Titre** : Enseignement professionnel sous statut scolaire
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10319,10 +10015,8 @@ Des mentions complémentaires attestent une spécialisation obtenue après un pr
 
 Pour cette action,  13 715 enseignants sont mobilisés.
 
-### Le second cycle professionnel en 2018-2019
-
 <!-- tableau id=p271-t496 pages=271-272 -->
-Le second cycle professionnel en 2018-2019
+- **Titre** : Le second cycle professionnel en 2018-2019
 
 |  |  |  |
 | --- | --- | --- |
@@ -10356,10 +10050,8 @@ Source : MEN- MESRI – DEPP
 
 Champ : Effectifs des divisions sous contrat des établissements privés, France métropolitaine+DOM hors Mayotte.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p272-t276 pages=272 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10372,10 +10064,8 @@ Champ : Effectifs des divisions sous contrat des établissements privés, Franc
 
 ### ACTION n° 06 3,5%
 
-### Enseignement post-baccalauréat en lycée
-
 <!-- tableau id=p272-t456 pages=272 -->
-Enseignement post-baccalauréat en lycée
+- **Titre** : Enseignement post-baccalauréat en lycée
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10404,10 +10094,8 @@ Pour cette action, 2 478 enseignants sont mobilisés.
 
 ### Effectifs d’élèves en cursus post-baccalauréat dans les divisions sous contrat
 
-### Effectifs d’élèves en cursus post-baccalauréat dans les divisions sous contrat
-
 <!-- tableau id=p273-t262 pages=273 -->
-Effectifs d’élèves en cursus post-baccalauréat dans les divisions sous contrat
+- **Titre** : Effectifs d’élèves en cursus post-baccalauréat dans les divisions sous contrat
 
 | Années scolaires | + | 2008-2009 | 2009-2010 | 2010-2011 | 2011-2012 | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 | 2017-2018 | 2018-2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10427,10 +10115,8 @@ Source : MESRI-DGESIP DGRI-SIES A2-1
 
 Champ : France métropolitaine+DOM, y compris Mayotte depuis la rentrée 2011.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p273-t561 pages=273 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10443,10 +10129,8 @@ Champ : France métropolitaine+DOM, y compris Mayotte depuis la rentrée 2011.
 
 ### ACTION n° 07 2,2%
 
-### Dispositifs spécifiques de scolarisation
-
 <!-- tableau id=p273-t737 pages=273 -->
-Dispositifs spécifiques de scolarisation
+- **Titre** : Dispositifs spécifiques de scolarisation
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10538,10 +10222,8 @@ La stratégie nationale 2018-2022 pour l’autisme (4éme plan) vise à garantir
 <!-- p. 277 -->
 <!-- entete-page: PLF 2020 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 277 -->
 
-### Élèves handicapés scolarisés dans les établissements privés sous contrat
-
 <!-- tableau id=p277-t142 pages=277 -->
-Élèves handicapés scolarisés dans les établissements privés sous contrat
+- **Titre** : Élèves handicapés scolarisés dans les établissements privés sous contrat
 
 |  | Modalité de scolarité | Modalité de scolarité | 2008-2009 | 2009-2010 | 2010-2011 | 2011-2012 | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 (1) | 2017-2018 | 2018-2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10559,10 +10241,8 @@ Certains départements n’ayant pas complété l’enquête, les données natio
 
 Sources : MEN-MESRI DEPP enquêtes n°3 et n°12 relatives aux élèves porteurs de maladies invalidantes ou de handicaps scolarisés dans le premier degré et dans le second degré
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p277-t453 pages=277 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10575,10 +10255,8 @@ Sources : MEN-MESRI DEPP enquêtes n°3 et n°12 relatives aux élèves porteurs
 
 ### ACTION n° 08 1,0%
 
-### Actions sociales en faveur des élèves
-
 <!-- tableau id=p277-t629 pages=277 -->
-Actions sociales en faveur des élèves
+- **Titre** : Actions sociales en faveur des élèves
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10603,10 +10281,8 @@ L’aide au mérite, complément de la bourse de lycée, est attribuée de droit
 
 Les fonds sociaux attribués aux collèges et lycées sont destinés à faire face à des situations difficiles que peuvent connaître certains élèves ou leur famille pour assurer les dépenses de scolarité, de vie scolaire ou de restauration (par exemple aide à l’achat de matériels pédagogiques, de manuels scolaires dans les lycées, aide au paiement des frais de cantine). Ils permettent également de mieux prendre en charge, en complément des bourses, les difficultés financières des familles dont la situation change en cours d’année scolaire. Il s’agit d’aides exceptionnelles, financières ou en nature.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p278-t510 pages=278 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -10648,10 +10324,8 @@ Parallèlement aux aides sociales à la scolarité attribuées sur critères dé
 
 ### ACTION n° 09 9,0%
 
-### Fonctionnement des établissements
-
 <!-- tableau id=p279-t485 pages=279 -->
-Fonctionnement des établissements
+- **Titre** : Fonctionnement des établissements
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10663,10 +10337,8 @@ Cette action concerne les moyens financiers consacrés par l’État à l’orga
 
 Elle regroupe les crédits destinés au fonctionnement des établissements privés sous contrat (forfait d’externat, crédits pédagogiques et d’actions culturelles, fonctionnement des écoles de Wallis et Futuna et des établissements de la Polynésie française) et à la mise en œuvre de dispositifs conventionnés restant à la charge de l’employeur (prise en charges des redevances au titre des droits de reprographie et des droits d’auteurs, soutien pour la réalisation et la promotion d’activités physiques et sportives).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p279-t705 pages=279 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10773,10 +10445,8 @@ En 2020, la redevance à la charge du programme 139 s’élève à 175 100 €
 
 ### ACTION n° 10 1,9%
 
-### Formation des personnels enseignants
-
 <!-- tableau id=p282-t481 pages=282 -->
-Formation des personnels enseignants
+- **Titre** : Formation des personnels enseignants
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10818,10 +10488,8 @@ Les moyens de la formation continue sont également utilisés pour la spécialis
 <!-- p. 284 -->
 <!-- entete-page: 284 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p284-t152 pages=284 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10859,10 +10527,8 @@ L’offre de formation proposée aux maîtres comprend principalement des action
 
 ### ACTION n° 11 2,5%
 
-### Remplacement
-
 <!-- tableau id=p285-t162 pages=285 -->
-Remplacement
+- **Titre** : Remplacement
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10886,10 +10552,8 @@ Par cette action, l’État tente de concilier deux impératifs :
 
 Contrairement à l’enseignement public, l’enseignement privé est dépourvu de maître titulaire sur zone de remplacement. Le remplacement est donc assuré soit par des maîtres délégués, soit par des maîtres contractuels ou agréés complétant leur obligation réglementaire de service ou effectuant des heures supplémentaires.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p285-t456 pages=285 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10902,10 +10566,8 @@ Contrairement à l’enseignement public, l’enseignement privé est dépourvu 
 
 ### ACTION n° 12 2,9%
 
-### Soutien
-
 <!-- tableau id=p285-t656 pages=285 -->
-Soutien
+- **Titre** : Soutien
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10946,10 +10608,8 @@ Cette rubrique recouvre les crédits correspondant à l’indemnisation du chôm
 
 Par ailleurs, l’État cotise à l’assurance chômage pour les maîtres agréés et délégués exerçant dans les établissements sous contrat simple.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p286-t630 pages=286 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11164,7 +10824,7 @@ S’agissant de l’organisation des examens des élèves, les prévisions 2020 
 ### INDICATEUR Nombre de postes d'enseignants non pourvus à la rentrée scolaire et durée moyenne des vacances de postes (enseignement public)
 
 <!-- tableau id=p294-t621 pages=294 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11203,7 +10863,7 @@ La durée moyenne de vacance des postes est maintenue à moins de 12 jours pour 
 ### INDICATEUR Coût des examens des élèves et des concours de personnels enseignants par candidat présent
 
 <!-- tableau id=p295-t477 pages=295 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11327,7 +10987,7 @@ Le remplacement : l’objectif est de remplacer les enseignants momentanément 
 ### INDICATEUR Part des bénéficiaires de l'obligation d'emploi en faveur des personnes handicapées prévue par la loi n°87-517 du 10 juillet 1987
 
 <!-- tableau id=p298-t760 pages=298 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11368,7 +11028,7 @@ L’administration centrale pilote le dispositif ministériel, en mobilisant les
 ### INDICATEUR Efficience de la gestion des ressources humaines
 
 <!-- tableau id=p299-t712 pages=299 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11405,7 +11065,7 @@ Il convient de noter que ce ratio ne tient pas compte de la charge de gestion de
 ### INDICATEUR Part des surnombres disciplinaires
 
 <!-- tableau id=p300-t463 pages=300 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11436,7 +11096,7 @@ Cependant, du fait de la complexité de la répartition disciplinaire des enseig
 ### INDICATEUR Efficacité et efficience du remplacement des personnels enseignants des premier et second degrés public
 
 <!-- tableau id=p301-t215 pages=301 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11521,7 +11181,7 @@ Le ministère de l’éducation nationale et de la jeunesse poursuit ses efforts
 ### INDICATEUR Dépense de fonctionnement par agent
 
 <!-- tableau id=p303-t300 pages=303 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11567,7 +11227,7 @@ Les données prévisionnelles 2019 et 2020 sur le ratio « fonctionnement immob
 ### INDICATEUR Ratio d'efficience bureautique
 
 <!-- tableau id=p304-t501 pages=304 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11621,7 +11281,7 @@ Ces prévisions tiennent notamment compte :
 ### INDICATEUR Efficience de la gestion immobilière
 
 <!-- tableau id=p305-t541 pages=305 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11715,7 +11375,7 @@ Pour les services déconcentrés, le ratio prévisionnel actualisé 2019 relatif
 ### INDICATEUR Respect des coûts et délais des grands projets
 
 <!-- tableau id=p307-t499 pages=307 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11757,7 +11417,7 @@ Le projet OP@LE (Outil de pilotage, financier et d’analyse des EPLE) concerne 
 Le projet OPER@ (Outil de pilotage et de rémunération en EPLE)(ex- SI Paie en EPLE) remplace «  GOSPEL » et les autres applications de paie en EPLE pour assurer la paie des contrats aidés, des assistants d’éducation, des contractuels et des intervenants rémunérés à la vacation.
 
 <!-- tableau id=p308-t340 pages=308 -->
-Projets immobiliers :
+- **Titre** : Projets immobiliers :
 
 | Désignation des projets immobiliers (*) | Année d’initialisation du projet | Durée initiale du projet › Nombre d’années | Durée révisée du projet › Nombre d’années | Coût initial du projet (M€) a | Coût révisé du projet (M€) b | Écart entre coût révisé et coût initial c=b-a |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11814,7 +11474,7 @@ S’agissant du projet du rectorat de Créteil, l’opération labellisée en CN
 ### INDICATEUR Efficience de la fonction achat
 
 <!-- tableau id=p310-t239 pages=310 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11944,10 +11604,8 @@ Pour la programmation quadriennale 2018-2021, la DAE prévoit un gain total d’
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p313-t262 pages=313 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11964,10 +11622,8 @@ Pour la programmation quadriennale 2018-2021, la DAE prévoit un gain total d’
 | Total | 1 604 959 793 | 581 520 209 | 181 737 282 | 8 026 388 | 2 376 243 672 | 8 500 000 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p313-t521 pages=313 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11989,10 +11645,8 @@ Pour la programmation quadriennale 2018-2021, la DAE prévoit un gain total d’
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p314-t263 pages=314 -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12009,10 +11663,8 @@ Pour la programmation quadriennale 2018-2021, la DAE prévoit un gain total d’
 | Total | 1 615 491 741 | 566 496 902 | 109 036 915 | 15 526 388 | 2 306 551 946 | 46 067 650 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p314-t522 pages=314 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12032,10 +11684,8 @@ Pour la programmation quadriennale 2018-2021, la DAE prévoit un gain total d’
 <!-- p. 315 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien de la politique de l'éducation nationale Programme n° 214 315 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p315-t226 pages=315 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2019 | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Ouverts en LFI pour 2019 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12097,10 +11747,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 - Un transfert sortant de -110 850 € est effectué du programme 214 « Soutien de la politique de l’éducation nationale » vers le programme 156 « Gestion fiscale et financière de l’Etat et du secteur public local » de la mission « Gestion des finances publiques et des ressources humaines ». Ce transfert complète, en dépense de fonctionnement, le transfert de 50 emplois vers le Service des retraites de l’Etat (cf. ci-dessus).
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p317-t214 pages=317 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12117,10 +11765,8 @@ TRANSFERTS EN CRÉDITS
 | Création d'une chaire au CNAM | ► 150 | - 130 000 |  | - 130 000 | -50 000 | -50 000 | - 180 000 | - 180 000 |
 <!-- /tableau -->
 
-### TRANSFERTS EN ETPT
-
 <!-- tableau id=p317-t511 pages=317 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -12153,10 +11799,9 @@ Concernant le titre 2 , plusieurs mesures de transfert sont intervenues, pour un
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p318-t527 pages=318 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p318-t527 pages=318 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2019 (1) | Effet des mesures de périmètre pour 2020 (2) | Effet des mesures de transfert pour 2020 (3) | Effet des corrections techniques pour 2020 (4) | Impact des schémas d’emplois pour 2020 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2019 sur 2020 | dont impact des schémas d'emplois 2020 sur 2020 | Plafond demandé pour 2020 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12174,10 +11819,9 @@ Les données figurant dans la colonne "Effets des corrections techniques pour 20
 <!-- p. 319 -->
 <!-- entete-page: PLF 2020 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 319 -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p319-t150 pages=319 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p319-t150 pages=319 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12219,10 +11863,9 @@ La masse salariale intègre les rémunérations principales et accessoires qui l
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p320-t187 pages=320 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p320-t187 pages=320 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2019 | PLF 2020 |
 | --- | --- | --- |
@@ -12239,10 +11882,8 @@ Par convention, la rubrique « Services régionaux» regroupe les effectifs des
 
 Dans la rubrique « Autres » figurent les emplois de l'Institut des hautes études de l'éducation et de la formation (IH2EF), service à compétence nationale dont les agents sont payés par l’administration centrale.
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p320-t452 pages=320 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l'action ou de la sous-action | ETPT |
 | --- | --- |
@@ -12266,10 +11907,8 @@ Nombre d'apprentis pour l'année scolaire 2019-2020 :  1 372
 <!-- p. 321 -->
 <!-- entete-page: PLF 2020 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 321 -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p321-t136 pages=321 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2019 | PLF 2020 |
 | --- | --- | --- |
@@ -12377,10 +12016,8 @@ Les montants inscrits sur cette ligne concernent les retenues pour fait de grèv
 
 Le GVT solde s’élève à  6,9 M€ hors CAS en 2020, soit 0,6 % de la masse salariale du programme. Le GVT positif (12,1 M€ hors CAS, soit 1 % de la masse salariale) est compensé  pour partie par le différentiel de rémunération entre les sortants et les entrants (GVT négatif pour un montant de -5,2 M€ hors CAS, soit 0,4 % de la masse salariale).
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p323-t296 pages=323 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emploi | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d'activité › Coût d'entrée | dont rémunérations d'activité › Coût global | dont rémunérations d'activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12396,10 +12033,8 @@ Les indices retenus sont, pour les coûts d’entrée, les indices de recrutemen
 
 Les coûts globaux sont calculés au prorata des plafonds d'emplois de chaque catégorie, sur l'ensemble des crédits prévus pour 2020, hors prestations sociales, hors indemnités et vacations de jury et concours versées à des personnels émargeant sur les autres programmes de la mission.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p323-t602 pages=323 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concerné s | Catégories | Corps | Date d'entrée en vigueur de la mesure | Nombre de mois d'incidenc e sur 2020 | Coût 2020 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12454,7 +12089,7 @@ Le palier 7 – Session 2019 a intégré dans CYCLADES :
 - un service de correction dématérialisée des copies, appelé « santorin » permettant la correction des copies ou l’annotation de tout type de documents. ce module a été expérimenté en 2018 par l’académie de rennes pour un concours infirmier et un examen (épreuves anticipées du baccalauréat de pondichéry). en juin 2019, 15 académies ont dématérialisé leurs copies et corrections des épreuves anticipées de sciences et, pour une académie, de l’épreuve anticipée de français, soit environ 110.000 copies.
 
 <!-- tableau id=p325-t705 pages=325 -->
-La population gérée en 2019 dans CYCLADES est de plus de 2 millions de personnes.
+- **Titre** : La population gérée en 2019 dans CYCLADES est de plus de 2 millions de personnes.
 
 | Année de lancement du projet | 2010 |
 | --- | --- |
@@ -12468,7 +12103,7 @@ La population gérée en 2019 dans CYCLADES est de plus de 2 millions de personn
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p326-t146 pages=326 -->
-Coût détaillé par nature (En million d'euros)
+- **Titre** : Coût détaillé par nature (En million d'euros)
 
 |  | 2017 et années précédentes en cumul › AE | 2017 et années précédentes en cumul › CP | 2018 exécution › AE | 2018 exécution › CP | 2019 prévisions › AE | 2019 prévisions › CP | 2020 prévision › AE | 2020 prévision › CP | 2021 et années suivantes en cumul › AE | 2021 et années suivantes en cumul › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12478,7 +12113,7 @@ Coût détaillé par nature (En million d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p326-t265 pages=326 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -12536,7 +12171,7 @@ Zone fonctionnelle principale Finances
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p327-t351 pages=327 -->
-Coût détaillé par nature (En million d'euros)
+- **Titre** : Coût détaillé par nature (En million d'euros)
 
 |  | 2017 et années précédentes en cumul › AE | 2017 et années précédentes en cumul › CP | 2018 exécution › AE | 2018 exécution › CP | 2019 prévisions › AE | 2019 prévisions › CP | 2020 prévision › AE | 2020 prévision › CP | 2021 et années suivantes en cumul › AE | 2021 et années suivantes en cumul › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12546,7 +12181,7 @@ Coût détaillé par nature (En million d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p327-t470 pages=327 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -12609,7 +12244,7 @@ Les enjeux du nouveau projet OPER@ sont les suivants :
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p328-t498 pages=328 -->
-Coût détaillé par nature (En million d'euros)
+- **Titre** : Coût détaillé par nature (En million d'euros)
 
 |  | 2017 et années précédentes en cumul › AE | 2017 et années précédentes en cumul › CP | 2018 exécution › AE | 2018 exécution › CP | 2019 prévisions › AE | 2019 prévisions › CP | 2020 prévision › AE | 2020 prévision › CP | 2021 et années suivantes en cumul › AE | 2021 et années suivantes en cumul › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12619,7 +12254,7 @@ Coût détaillé par nature (En million d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p328-t617 pages=328 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -12657,10 +12292,8 @@ Le projet OPER@ offrira des gains métiers résultant de l’adaptation aux évo
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2019
-
 <!-- tableau id=p330-t214 pages=330 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2019
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 (RAP 2018) | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 y.c. travaux de fin de gestion postérieurs au RAP 2018 | AE LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | CP LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2019 |
 | --- | --- | --- | --- | --- |
@@ -12676,10 +12309,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2019
 | Totaux | 642 165 105 | 270 110 927 | 131 185 314 | 240 943 847 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
-
 <!-- tableau id=p330-t534 pages=330 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 | CP 2020 demandés sur AE nouvelles en 2020 / AE 2020 | CP 2021 sur AE nouvelles en 2020 / AE 2020 | CP 2022 sur AE nouvelles en 2020 / AE 2020 | CP au-delà de 2022 sur AE nouvelles en 2020 / AE 2020 |
 | --- | --- | --- | --- |
@@ -12701,10 +12332,8 @@ Leur trajectoire d’apurement de ces engagements demeurera contrainte par la r�
 
 ### ACTION n° 01 18,4%
 
-### Pilotage et mise en oeuvre des politiques éducatives
-
 <!-- tableau id=p331-t218 pages=331 -->
-Pilotage et mise en oeuvre des politiques éducatives
+- **Titre** : Pilotage et mise en oeuvre des politiques éducatives
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -12745,10 +12374,8 @@ Un rapport annuel est remis par le CSP aux ministres chargés de l’éducation 
 <!-- p. 332 -->
 <!-- entete-page: 332 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p332-t152 pages=332 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -12763,10 +12390,8 @@ Un rapport annuel est remis par le CSP aux ministres chargés de l’éducation 
 
 ### ACTION n° 02 3,5%
 
-### Évaluation et contrôle
-
 <!-- tableau id=p332-t358 pages=332 -->
-Évaluation et contrôle
+- **Titre** : Évaluation et contrôle
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -12787,10 +12412,8 @@ La DEPP contribue, quant à elle, à l’évaluation du système éducatif dans 
 <!-- p. 333 -->
 <!-- entete-page: PLF 2020 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 333 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p333-t240 pages=333 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -12860,10 +12483,8 @@ Le nombre prévisionnel des missions des 277 membres des inspections générales
 
 ### ACTION n° 03 0,6%
 
-### Communication
-
 <!-- tableau id=p334-t665 pages=334 -->
-Communication
+- **Titre** : Communication
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -12880,10 +12501,8 @@ Cette action rassemble :
 
 - les crédits de fonctionnement de la délégation à la communication qui pilote ces activités et coordonne les réseaux des chargés de communication.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p335-t192 pages=335 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -12914,10 +12533,8 @@ Ils sont destinés à financer :
 
 ### ACTION n° 04 0,7%
 
-### Expertise juridique
-
 <!-- tableau id=p335-t550 pages=335 -->
-Expertise juridique
+- **Titre** : Expertise juridique
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -12948,10 +12565,8 @@ Elle recouvre :
 
 - le conseil et l’assistance en cas de contentieux.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p336-t194 pages=336 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -12982,10 +12597,8 @@ Les crédits dédiés aux dépenses juridiques s’élèvent à 5 979 908 € 
 
 ### ACTION n° 05 0,3%
 
-### Action internationale
-
 <!-- tableau id=p336-t657 pages=336 -->
-Action internationale
+- **Titre** : Action internationale
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -13018,10 +12631,8 @@ Les objectifs stratégiques de cette action sont les suivants :
 
 - contribuer à de nouvelles coopérations scolaires fondées sur le numérique.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p337-t388 pages=337 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13082,10 +12693,8 @@ Un montant de 2 203 543 € en AE et en CP est prévu pour financer les subven
 
 ### ACTION n° 06 30,2%
 
-### Politique des ressources humaines
-
 <!-- tableau id=p338-t665 pages=338 -->
-Politique des ressources humaines
+- **Titre** : Politique des ressources humaines
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -13120,10 +12729,8 @@ Elle assure le financement de la mise en œuvre de la politique des ressources h
 
 La direction générale des ressources humaines et les services du secrétariat général en administration centrale, ainsi que les services académiques, assurent le pilotage de cette action. L’institut des hautes études de l’éducation et de la formation (IHEEF) a pour mission principale la conception, le pilotage et la mise en œuvre de la formation des personnels d’encadrement du ministère de l’éducation nationale et de la jeunesse et du ministère de l’enseignement supérieur, de la recherche et de l’innovation. Le service inter-académique des examens et concours (SIEC) participe également à la mise en œuvre de la politique RH de l’éducation nationale par l’organisation des concours de recrutement des personnels des trois académies d’Île-de-France.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p339-t448 pages=339 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13155,10 +12762,8 @@ Les congés administratifs sont ouverts :
 
 - aux résidents, c’est-à-dire aux agents dont la collectivité d’affectation se confond avec la collectivité d’origine ou de résidence habituelle. Ceux-ci peuvent bénéficier d’un congé de trois mois tous les trois ans. Ce congé peut être pris soit en métropole soit outre-mer. Les frais de voyage de l’agent et de sa famille sont pris en charge.
 
-### Prévision de dépenses pour 2019
-
 <!-- tableau id=p340-t230 pages=340 -->
-Prévision de dépenses pour 2019
+- **Titre** : Prévision de dépenses pour 2019
 
 |  | Nombre de dossiers prévisionnels | Coût moyen d'un dossier constaté en 2018 (€) | Coût total (€) |
 | --- | --- | --- | --- |
@@ -13201,7 +12806,7 @@ La dotation hors titre 2, qui tient compte de l’exécution 2018, permet de cou
 ### Synthèse du coût des concours et coût par candidat inscrit
 
 <!-- tableau id=p341-t166 pages=341 -->
-(hors dépenses de rémunération des personnels chargés de l'organisation des concours)
+- **Titre** : (hors dépenses de rémunération des personnels chargés de l'organisation des concours)
 
 | session 2018 | Coût des concours (y c. T2 indemnités de jury) | Nombre de candidats inscrits | Coût par candidat inscrit |
 | --- | --- | --- | --- |
@@ -13209,9 +12814,9 @@ La dotation hors titre 2, qui tient compte de l’exécution 2018, permet de cou
 | Concours 1er degré (**) | 9 433 528 € | 113 947 | 82,8 € |
 | Concours 2nd degré (**) | 23 946 832 € | 166 091 | 144,2 € |
 | Total tous concours | 35 632 700 € | 379 200 | 94,0 € |
-<!-- /tableau -->
 
-Source : SICEC 2018 – données provisoires
+- **Source** : SICEC 2018 – données provisoires
+<!-- /tableau -->
 
 * dont recrutement des personnels d’encadrement (corps d’inspection, personnels de direction…) et de bibliothèques
 
@@ -13252,10 +12857,8 @@ Pour 2020, la dotation prévisionnelle de l’IHEEF s’élève à 2 565 000 �
 <!-- p. 342 -->
 <!-- entete-page: 342 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### Indicateurs d’activité pour l’IHEEF :
-
 <!-- tableau id=p342-t126 pages=342 -->
-Indicateurs d’activité pour l’IHEEF :
+- **Titre** : Indicateurs d’activité pour l’IHEEF :
 
 | Exécution 2018 | Stagiaires | Journées stagiaires | Coût moyen de la journée stagiaire en € |
 | --- | --- | --- | --- |
@@ -13306,10 +12909,8 @@ Les subventions versées aux associations ou mutuelles couvrent les actions suiv
 
 En outre, des crédits sont consacrés à l’amélioration de la santé et de la sécurité au travail avec notamment la poursuite du « plan amiante », comprenant l’analyse des questionnaires d’auto-évaluation dans le cadre du recensement des agents ayant été exposés ou étant exposés aux poussières d’amiante, ainsi que la mise en œuvre du protocole d’accord du 22 octobre 2013 relatif à la prévention des risques psychosociaux dans la fonction publique.
 
-### Synthèse prévisionnelle des aides sociales pour 2020 :
-
 <!-- tableau id=p343-t322 pages=343 -->
-Synthèse prévisionnelle des aides sociales pour 2020 :
+- **Titre** : Synthèse prévisionnelle des aides sociales pour 2020 :
 
 |  | Indicateurs | Dépense en € | Coût moyen en € |
 | --- | --- | --- | --- |
@@ -13361,10 +12962,8 @@ Le ministère souhaite maintenir le même niveau d'accompagnement des personnels
 
 ### ACTION n° 07 6,5%
 
-### Établissements d'appui de la politique éducative
-
 <!-- tableau id=p344-t645 pages=344 -->
-Établissements d'appui de la politique éducative
+- **Titre** : Établissements d'appui de la politique éducative
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -13393,10 +12992,8 @@ Ces établissements jouent un rôle majeur dans la mise en œuvre du service pub
 
 Une description détaillée des missions et des budgets de ces établissements est présentée dans la partie « Opérateurs » de ce programme.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p345-t520 pages=345 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13424,10 +13021,8 @@ Ce montant comprend la participation des opérateurs à l’effort d’économie
 
 ### ACTION n° 08 31,1%
 
-### Logistique, système d'information, immobilier
-
 <!-- tableau id=p346-t186 pages=346 -->
-Logistique, système d'information, immobilier
+- **Titre** : Logistique, système d'information, immobilier
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -13453,10 +13048,8 @@ Elle regroupe les moyens des services centraux et déconcentrés suivants :
 
 Le pilotage de cette action est assuré par la direction du numérique pour l’éducation (DNE), pour la part consacrée aux systèmes d’information et à l’informatique, et par le service de l’action administrative et des moyens (SAAM) pour la part consacrée au fonctionnement général et à l’immobilier. Les services centraux et déconcentrés exécutent des dépenses de déplacement, de fonctionnement courant, d’immobilier, d’informatique et de bureautique.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p346-t538 pages=346 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13491,10 +13084,8 @@ La prévision du nombre de missions est liée à la mise en œuvre de plusieurs 
 
 Les efforts de rationalisation sont poursuivis, notamment grâce au développement des visioconférences et des conférences téléphoniques, ainsi qu’à l’harmonisation des pratiques de gestion liée au déploiement de l’application métier Chorus-DT depuis le 1er janvier 2015.
 
-### Coûts prévisionnels 2020 des frais de déplacement
-
 <!-- tableau id=p347-t404 pages=347 -->
-Coûts prévisionnels 2020 des frais de déplacement
+- **Titre** : Coûts prévisionnels 2020 des frais de déplacement
 
 | Prévisions 2020 | Nombre de missions prévues | Coût moyen prévisionnel / mission (en €) | Coût total (en €) |
 | --- | --- | --- | --- |
@@ -13502,9 +13093,9 @@ Coûts prévisionnels 2020 des frais de déplacement
 | Convocations des personnels des services académiques à l’initiative de l’administration centrale | 12 717 | 370,19 | 4 707 753 |
 | Déplacements des personnels de l’administration centrale (hors Inspections générales) | 2 633 | 379,00 | 997 898 |
 | Total | 65 800 | 166,61 | 10 963 201 |
-<!-- /tableau -->
 
-NB : les moyens destinés à couvrir les frais de déplacement des membres des nouvelles inspections générales de l’éducation, des sports et de la recherche (IGÉSR) s’élèvent à 1,42 M€ et sont inscrits sur l’action 2.
+- **Note** : les moyens destinés à couvrir les frais de déplacement des membres des nouvelles inspections générales de l’éducation, des sports et de la recherche (IGÉSR) s’élèvent à 1,42 M€ et sont inscrits sur l’action 2.
+<!-- /tableau -->
 
 ### 2/ Fonctionnement courant : 40 443 707 € en AE et 35 558 891 € en CP
 
@@ -13545,10 +13136,8 @@ Les principaux postes de dépenses de fonctionnement courant sont les suivants :
 
 ### 3/ Dépenses d’immobilier : 69 840 443 € en AE et 70 190 994 € en CP
 
-### - Loyers : 22 234 018€ en AE et 38 182 093 € en CP
-
 <!-- tableau id=p348-t409 pages=348 -->
-\- Loyers : 22 234 018€ en AE et 38 182 093 € en CP
+- **Titre** : - Loyers : 22 234 018€ en AE et 38 182 093 € en CP
 
 | Prévision 2020 | Surfaces en m² | Dépenses en € (AE) | Dépenses en € (CP) | Coût en € (CP) / m² |
 | --- | --- | --- | --- | --- |
@@ -13569,19 +13158,17 @@ Concernant l’administration centrale, la dotation prévoit :
 
 Concernant les services déconcentrés, les prévisions 2020 intègrent des économies réalisées par l’abandon de surfaces locatives pour des relogements soit en domanial  soit en densifiant l’occupation de locations existantes.
 
-### - Fonctionnement immobilier : 47 606 425 € en AE et 32 008 901 € en CP
-
 <!-- tableau id=p348-t687 pages=348 -->
-\- Fonctionnement immobilier : 47 606 425 € en AE et 32 008 901 € en CP
+- **Titre** : - Fonctionnement immobilier : 47 606 425 € en AE et 32 008 901 € en CP
 
 | Prévision 2019 | Dépenses en € | Surfaces en m² (surface utile brute) | Coût en €/ m² |
 | --- | --- | --- | --- |
 | Administration centrale (y/c IHEEF) | 7 892 111 | 70 081 | 112,61 |
 | Services déconcentrés et COM (*) | 24 116 790 | 727 951 | 33,13 |
 | Total | 32 008 901 | 798 032 | 40,11 |
-<!-- /tableau -->
 
-Source : extraction OAD 2018 + prévisions d’évolution 2019 retravaillée - données PAP 2020 - prévision actualisée 2019 (PERF).
+- **Source** : extraction OAD 2018 + prévisions d’évolution 2019 retravaillée - données PAP 2020 - prévision actualisée 2019 (PERF).
+<!-- /tableau -->
 
 <!-- p. 349 -->
 <!-- entete-page: PLF 2020 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 349 -->
@@ -13618,10 +13205,8 @@ Cette dotation complémentaire en AE se ventile entre les opérations budgétair
 
 - Services bureautiques : 431 364 €.
 
-### - Les grands projets informatiques : 18 043 734 € en AE et 23 719 134 € en CP
-
 <!-- tableau id=p349-t507 pages=349 -->
-\- Les grands projets informatiques : 18 043 734 € en AE et 23 719 134 € en CP
+- **Titre** : - Les grands projets informatiques : 18 043 734 € en AE et 23 719 134 € en CP
 
 | Prévisions (en €) | 2020 › AE | 2020 › CP |
 | --- | --- | --- |
@@ -13671,7 +13256,7 @@ Ce nouveau dispositif est financé en 2020 à hauteur de 29,4 M€ en AE et 30 M
 - Les systèmes d’information – services applicatifs : 27 946 727 € en AE et 27 890 000 € en CP
 
 <!-- tableau id=p350-t702 pages=350 -->
-– Les systèmes d’information –  services applicatifs : 27 946 727 € en AE et 27 890 000 € en CP
+- **Titre** : – Les systèmes d’information –  services applicatifs : 27 946 727 € en AE et 27 890 000 € en CP
 
 | Prévisions (en €) | 2020 › AE | 2020 › CP |
 | --- | --- | --- |
@@ -13728,10 +13313,8 @@ SI Domaine référentiels transverses
 
 Le ministère s’est engagé dans le développement des démarches en ligne en articulation avec la stratégie interministérielle « État plateforme » et la démarche Action Publique 2022. À ce titre, il s’agit notamment de faire évoluer progressivement les télé-services existants à travers le projet « Portail parents » (cf. supra) en mettant en place une authentification unique articulée avec FranceConnect (projet « EduConnect ») pour accéder aux différents outils du ministère : demande de bourses, inscriptions, accès aux espaces numériques de travail… Les démarches en ligne existantes (demandes de bourses, livret scolaire, fiche de renseignement, téléinscription,…) seront mises en cohérence selon le parcours usager et de nouvelles démarches seront ajoutées progressivement. Il s’agit également de créer un cadre de confiance protecteur des données des élèves mineurs pour l’utilisation des services numériques éducatifs.
 
-### Les systèmes d’information – services d’infrastructures : 43 778 261 € en AE et 35 130 000 € en CP
-
 <!-- tableau id=p352-t278 pages=352 -->
-Les systèmes d’information – services d’infrastructures : 43 778 261 € en AE et 35 130 000 € en CP
+- **Titre** : Les systèmes d’information – services d’infrastructures : 43 778 261 € en AE et 35 130 000 € en CP
 
 | Prévisions (en €) | 2020 › AE | 2020 › CP |
 | --- | --- | --- |
@@ -13776,10 +13359,8 @@ Enfin, s’agissant des communs numériques (outils du quotidien de communicatio
 
 Dans un contexte d’augmentation de la menace informatique (cyberattaques), qui nécessite une mise à jour régulière des outils, des composants techniques et une adaptation des applications, le ministère a notamment pour objectif de garantir la mise en sûreté des applications jugées à risques et, à terme, l’homologation RGS (référentiel général de sécurité) de l’ensemble du patrimoine applicatif ainsi que la mise en œuvre des préconisations récentes de l’agence nationale de la sécurité des systèmes d’information (ANSSI) à des fins de sécurisation des outils, des infrastructures et des pratiques. Le ministère vient d’activer un COSSIM (Centre Opérationnel de Sécurité des Systèmes d’Information Ministériel) sur le périmètre Education nationale, Enseignement Supérieur et Recherche. Le COSSIM qui est chargé d’évaluer le degré d’exposition de la cyber menace, de recenser les événements de sécurité, participe pour les crises les plus importantes à la remédiation et assure une diffusion de retour d’expérience à la communauté. Il assurera pour l’année 2020, la mise en place de mesures organisationnelles et d’outil en matière de détection d’incidents.
 
-### Les systèmes d’information – services bureautiques : 24 429 468 € en AE et 15 998 104 € en CP
-
 <!-- tableau id=p353-t654 pages=353 -->
-Les systèmes d’information – services bureautiques : 24 429 468 € en AE et 15 998 104 € en CP
+- **Titre** : Les systèmes d’information – services bureautiques : 24 429 468 € en AE et 15 998 104 € en CP
 
 | Prévisions (en €) | 2020 › AE | 2020 › CP |
 | --- | --- | --- |
@@ -13797,10 +13378,8 @@ De même, la rationalisation des solutions d’impression se poursuit dans le ca
 
 Les opérations immobilières peuvent également engendrer des dépenses supplémentaires d’installation (câblages et matériels réseaux) dans le cadre de la rationalisation du nombre de sites.
 
-### Les systèmes d’information – services mutualisés : 3 390 000 € en AE et en CP
-
 <!-- tableau id=p354-t218 pages=354 -->
-Les systèmes d’information – services mutualisés : 3 390 000 € en AE et en CP
+- **Titre** : Les systèmes d’information – services mutualisés : 3 390 000 € en AE et en CP
 
 | Prévisions (en €) | 2020 › AE | 2020 › CP |
 | --- | --- | --- |
@@ -13821,10 +13400,8 @@ Dans le cadre de la réforme territoriale, le ministère doit s’assurer de la 
 
 Le ministère poursuit également une stratégie de mutualisation nationale des services numériques, notamment de collaboration et de communication, ou de services jugés innovants. Cette stratégie vise à animer le réseau des académies afin de constituer un catalogue national de services partagés. Les services seront rendus par et pour les académies. Cette démarche vise à faire monter en gamme les services rendus à l’usager et/ou aux agents, tout en rationalisant la conception et la fourniture du service en s’appuyant sur des équipes académiques et nationales. Cette initiative reprend les principes de l’incubation, de projets menés en mode « startup » et recevra l’accompagnement de deux designers d’intérêt général (DIG) financés de  janvier à août 2020 afin de travailler sur l’expérience utilisateur et sur les interfaces utilisateurs.
 
-### Le numérique pour l’éducation : 10 000 000 € en AE et CP
-
 <!-- tableau id=p354-t677 pages=354 -->
-Le numérique pour l’éducation : 10 000 000 € en AE et CP
+- **Titre** : Le numérique pour l’éducation : 10 000 000 € en AE et CP
 
 | Prévisions (en €) | 2020 › AE | 2020 › CP |
 | --- | --- | --- |
@@ -13997,10 +13574,8 @@ Un montant annuel de 2,5 M€ en AE et CP a été prévu au quinquennal 2018-202
 
 ### ACTION n° 09 8,7%
 
-### Certification
-
 <!-- tableau id=p358-t585 pages=358 -->
-Certification
+- **Titre** : Certification
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -14015,10 +13590,8 @@ Les principaux acteurs sont la direction générale de l’enseignement scolaire
 <!-- p. 359 -->
 <!-- entete-page: PLF 2020 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 359 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p359-t152 pages=359 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -14041,10 +13614,8 @@ La hausse de la dotation intègre les effets financiers d’une mesure nouvelle 
 
 (hors dépenses de rémunération des personnels chargés de l’organisation des examens)CTION n° 10
 
-### %
-
 <!-- tableau id=p359-t476 pages=359 -->
-%
+- **Titre** : %
 
 | Examens * | Frais de jury (titre 2) (1) | Frais d’organisation et de déplacement (hors titre 2) (2) | Coût global d’un examen (3) = (1) + (2) | Nombre de candidats inscrits (4) | Coût par candidat inscrit (5)= (3) / (4) |
 | --- | --- | --- | --- | --- | --- |
@@ -14057,7 +13628,7 @@ La hausse de la dotation intègre les effets financiers d’une mesure nouvelle 
 | Post-bac (dont BTS) | 9 000 874 € | 8 936 212 € | 17 937 086 € | 205 126 | 87 € |
 | TOTAL | 55 182 806 € | 27 425 728 € | 82 608 534 € | 2 429 581 | 34 € |
 
-* hors CCF
+- **Note** : * hors CCF
 <!-- /tableau -->
 
 Nota bene : la session coïncide avec l'année scolaire, les dépenses afférentes s'exécutent sur deux exercices budgétaires (ex : la session 2016 s'exécute sur les exercices budgétaires 2016 et 2017)
@@ -14067,10 +13638,8 @@ Nota bene : la session coïncide avec l'année scolaire, les dépenses afférent
 
 ### ACTION n° 10 0,1%
 
-### Transports scolaires
-
 <!-- tableau id=p360-t194 pages=360 -->
-Transports scolaires
+- **Titre** : Transports scolaires
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -14080,10 +13649,8 @@ Transports scolaires
 
 Les crédits imputés sur cette action représentent la participation de l’État au financement des dépenses de transport scolaire (terrestre, aérien ou maritime) en Polynésie française, à Saint-Pierre-et-Miquelon et à Wallis-et-Futuna.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p360-t338 pages=360 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -14092,10 +13659,8 @@ Les crédits imputés sur cette action représentent la participation de l’Ét
 | Total | 3 322 845 | 3 322 845 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p360-t460 pages=360 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -14125,10 +13690,9 @@ S’agissant de Wallis-et-Futuna, le vice-rectorat prend en charge le transport 
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
-<!-- tableau id=p361-t218 pages=361 unite="(en milliers d'euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+<!-- tableau id=p361-t218 pages=361 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Opérateur ou Subvention | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -14154,10 +13718,8 @@ Outre les subventions pour charges de service public versées aux cinq opérateu
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p361-t693 pages=361-362 -->
-EMPLOIS DES OPÉRATEURS
+- **Titre** : EMPLOIS DES OPÉRATEURS
 
 | Intitulé de l'opérateur | LFI 2019 › ETPT rémunérés par d’autres programmes (1) | LFI 2019 › ETPT rémunérés par ce programme (1) | LFI 2019 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2019 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2019 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2019 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2020 › ETPT rémunérés par d’autres programmes (1) | PLF 2020 › ETPT rémunérés par ce programme (1) | PLF 2020 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2020 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2020 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2020 › ETPT rémunérés par les opérateurs › dont appre ntis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14176,10 +13738,8 @@ EMPLOIS DES OPÉRATEURS
 
 Les emplois rémunérés par d’autres programmes correspondent pour l’essentiel aux enseignants affectés en postes adaptés ou en réemploi au CNED.
 
-### PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
-
 <!-- tableau id=p362-t401 pages=362 -->
-PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
+- **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
 
 |  | ETPT |
 | --- | --- |
@@ -14235,10 +13795,9 @@ Actions prévues pour contribuer à la maîtrise des dépenses publiques en 2020
 <!-- p. 364 -->
 <!-- entete-page: 364 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLF 2020 -->
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p364-t228 pages=364 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p364-t228 pages=364 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -14268,7 +13827,9 @@ En raison de sa double tutelle, le CEREQ reçoit une subvention pour charges de 
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p365-t167 pages=365 unite="(en ETPT)" -->
+<!-- tableau id=p365-t167 pages=365 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 116,00 | 116,00 |
@@ -14307,10 +13868,9 @@ Actions prévues pour contribuer à la maîtrise des dépenses publiques en 2020
 
 - La poursuite de la dématérialisation des procédures a pour objectif in fine de réduire les coûts de production, notamment pour les certifications (développement d'un nouveau logiciel pour la gestion des diplômes).
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p366-t558 pages=366 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p366-t558 pages=366 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -14336,7 +13896,9 @@ En 2020, la trésorerie de l’établissement, qui s’est élevée à 13,8 M€
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p367-t310 pages=367 unite="(en ETPT)" -->
+<!-- tableau id=p367-t310 pages=367 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 252,00 | 263,00 |
@@ -14380,10 +13942,9 @@ Actions prévues pour contribuer à la maîtrise des dépenses publiques en 2020
 
 - la poursuite du développement de la gestion prévisionnelle de l’emploi et des compétences dans un objectif de qualité et d’efficience du service rendu.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p368-t514 pages=368 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p368-t514 pages=368 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -14409,7 +13970,9 @@ Le niveau de la subvention pour charges de service public allouée au CNED en LF
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p369-t200 pages=369 unite="(en ETPT)" -->
+<!-- tableau id=p369-t200 pages=369 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 1 037,00 | 1 032,00 |
@@ -14439,10 +14002,9 @@ Mise en œuvre de la politique immobilière en 2020 : Le SPSI 2016-2020 poursuit
 
 Actions prévues pour contribuer à la maîtrise des dépenses publiques en 2020 : Les actions prévues pour contribuer à la maîtrise des dépenses publiques reposent en 2020 sur la mutualisation des marchés (inter-établissements ou intra-établissement) permettant de rationaliser les pratiques, de dégager des gains économiques et de diminuer les coûts de fonctionnement. La mutualisation sera poursuivie via l’adhésion à des groupements de commandes interministériels portés par la direction des achats de l'Etat (DAE) en matière de dématérialisation (signature électronique) ou de gestion immobilière (maintenance des ascenseurs) et le recours étendu à la centrale d’achat UGAP pour la téléphonie (fixe et mobile). Une démarche d'optimisation des achats est également mise en œuvre sur l'ensemble du portefeuille de marchés à lancer (une trentaine) afin d'utiliser les leviers offerts par le droit de la commande publique (négociation, variantes, limitation des éléments de candidature, choix des critères d'attribution). La démarche sera co-construite par l’implication des personnes en charge de l’acte d’achat et des prescripteurs des services centraux et délégations régionales afin de garantir, dans l'élaboration du besoin, la juste satisfaction de celui-ci et éviter les sur-spécifications. Le plan d’actions achats est soumis pour information   au Conseil d’administration et il est transmis à la DAE.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p370-t448 pages=370 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p370-t448 pages=370 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -14468,7 +14030,9 @@ La subvention pour charges de service public allouée à l’opérateur par le p
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p371-t167 pages=371 unite="(en ETPT)" -->
+<!-- tableau id=p371-t167 pages=371 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 504,00 | 504,00 |
@@ -14509,10 +14073,9 @@ Actions prévues pour contribuer à la maîtrise des dépenses publiques en 2020
 
 - la fin progressive de l'édition imprimée dans le cadre de la poursuite de la transformation numérique de l'établissement.
 
-### FINANCEMENT DE L'ÉTAT
-
-<!-- tableau id=p372-t352 pages=372 unite="(en milliers d'euros)" -->
-FINANCEMENT DE L'ÉTAT
+<!-- tableau id=p372-t352 pages=372 -->
+- **Titre** : FINANCEMENT DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé ou nature de la dépense | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -14538,7 +14101,9 @@ La subvention pour charges de service public allouée à l’opérateur par le p
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
-<!-- tableau id=p373-t167 pages=373 unite="(en ETPT)" -->
+<!-- tableau id=p373-t167 pages=373 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2019 (1) | PLF 2020 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 1 443,00 | 1 387,00 |
@@ -14623,10 +14188,8 @@ Ces buts sont poursuivis à travers l’objectif 2 et se concrétisent, d’une 
 
 Par ailleurs, le ministère de l’agriculture et de l’alimentation, à côté des ministères chargés de la culture, de la cohésion des territoires et des affaires sociales, expérimente  le budget intégrant l'égalité dans le cadre du PLF 2020. Cette expérimentation d’un budget intégrant l’égalité – BIE (ou budget sensible au genre -BSG), pilotée par la direction du budget et le service des droits des femmes et de l’égalité, fait suite aux décisions du Comité interministériel aux droits des femmes et à l'égalité entre les femmes et les hommes (CIEFH) du 8 mars 2018. Il s'agit de faire des financements publics un levier de promotion de l'égalité femmes-hommes. Le ministère a choisi le programme 143, avec une attention particulière sur les actions "mise en œuvre de l'enseignement dans les établissements publics" et "Evolution et dynamique des territoires".
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p378-t344 pages=378 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 | OBJECTIF | Assurer un enseignement général, technologique et professionnel conduisant à la |
 | --- | --- |
@@ -14665,7 +14228,7 @@ Cet indicateur permet de suivre :
 ### INDICATEUR Taux de réussite aux examens
 
 <!-- tableau id=p379-t534 pages=379 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14704,7 +14267,7 @@ Pour la première fois en 2020, un indicateur genré est mis en place, la chance
 ### INDICATEUR Taux d'insertion professionnelle
 
 <!-- tableau id=p380-t492 pages=380 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14767,7 +14330,7 @@ Le niveau d’atteinte de cet objectif est mesuré par un indicateur de coût. �
 ### INDICATEUR Coût unitaire de formation par élève pour l'État (enseignement agricole public)
 
 <!-- tableau id=p381-t731 pages=381 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14802,10 +14365,8 @@ La cible 2020 est maintenue, les données de la rentrée 2019 étant provisoires
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p383-t262 pages=383 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14817,10 +14378,8 @@ La cible 2020 est maintenue, les données de la rentrée 2019 étant provisoires
 | Total | 974 338 394 | 13 605 172 | 487 279 072 | 170 000 | 1 475 392 638 | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p383-t473 pages=383 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2020 | FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14837,10 +14396,8 @@ La cible 2020 est maintenue, les données de la rentrée 2019 étant provisoires
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p384-t263 pages=384 -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14852,10 +14409,8 @@ La cible 2020 est maintenue, les données de la rentrée 2019 étant provisoires
 | Total | 972 133 579 | 10 386 625 | 484 146 621 | 170 000 | 1 466 836 825 | 0 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p384-t474 pages=384 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total pour 2019 | FDC et ADP prévus en 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14870,10 +14425,8 @@ La cible 2020 est maintenue, les données de la rentrée 2019 étant provisoires
 <!-- p. 385 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement technique agricole Programme n° 143 385 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p385-t226 pages=385 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2019 | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Ouverts en LFI pour 2019 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14910,10 +14463,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2019 ou 2018) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p386-t425 pages=386 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p386-t425 pages=386 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2018 | Chiffrage 2019 | Chiffrage 2020 |
 | --- | --- | --- | --- | --- |
@@ -14949,10 +14501,8 @@ Les transferts impactant le programme 143 :
 
 - 17 ETPT, proviennent du programme 215 pour le financement de l'apprentissage dans la fonction publique.
 
-### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p387-t613 pages=387 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14964,10 +14514,8 @@ TRANSFERTS EN CRÉDITS
 <!-- p. 388 -->
 <!-- entete-page: 388 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### TRANSFERTS EN ETPT
-
 <!-- tableau id=p388-t136 pages=388 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -14978,10 +14526,9 @@ TRANSFERTS EN ETPT
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p388-t343 pages=388 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p388-t343 pages=388 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2019 (1) | Effet des mesures de périmètre pour 2020 (2) | Effet des mesures de transfert pour 2020 (3) | Effet des corrections techniques pour 2020 (4) | Impact des schémas d’emplois pour 2020 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2019 sur 2020 | dont impact des schémas d'emplois 2020 sur 2020 | Plafond demandé pour 2020 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14993,10 +14540,9 @@ EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 | Total | 15 361 | 0 | \+17 | \+10 | -54 | -14 | -40 | 15 334 |
 <!-- /tableau -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p388-t571 pages=388 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p388-t571 pages=388 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15023,10 +14569,9 @@ Le nombre de primo recrutements ne peut être déterminé a priori. Il sera ajus
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p389-t306 pages=389 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p389-t306 pages=389 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2019 | PLF 2020 |
 | --- | --- | --- |
@@ -15041,10 +14586,8 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
 Le plafond d'emplois du programme 143 est imputé uniquement sur la catégorie "Autres" qui correspond aux personnels et enseignants des établissements locaux d'enseignement technique agricole publics et privés.
 
-### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p389-t529 pages=389 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l'action ou de la sous-action | ETPT |
 | --- | --- |
@@ -15067,10 +14610,8 @@ Les effectifs du programme sont gérés par des agents rattachés au programme 2
 <!-- p. 390 -->
 <!-- entete-page: 390 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p390-t171 pages=390 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2019 | PLF 2020 |
 | --- | --- | --- |
@@ -15113,10 +14654,8 @@ Le glissement vieillesse technicité (GVT) positif est estimé à 12,8 M€ (soi
 
 La ligne "Autres" de la rubrique "Autres variations des dépenses de personnel"  comprend notamment l'augmentation de la fongibilité aymétrique dite "de l'article 44" et le recrutement supplémentaire de 10 apprentis à la rentrée scolaire 2020.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p391-t296 pages=391 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emploi | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d'activité › Coût d'entrée | dont rémunérations d'activité › Coût global | dont rémunérations d'activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -15127,10 +14666,8 @@ COÛTS ENTRÉE-SORTIE
 | Enseignants | 35 381 | 48 192 | 42 523 | 27 593 | 39 041 | 33 466 |
 <!-- /tableau -->
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p391-t454 pages=391 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concerné s | Catégories | Corps | Date d'entrée en vigueur de la mesure | Nombre de mois d'incidenc e sur 2020 | Coût 2020 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15171,20 +14708,16 @@ Concernant les autres mesures catégorielles, elles correspondent d'une part à 
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2019
-
 <!-- tableau id=p393-t252 pages=393 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2019
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 (RAP 2018) | 593 546 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 y.c. travaux de fin de gestion postérieurs au RAP 2018 | 0 | AE LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | 495 417 743 | CP LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | 495 523 032 | Évaluation des engagements non couverts par des paiements au 31/12/2019 | 499 363 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p393-t360 pages=393 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2020 |  | CP 2021 |  | CP 2022 |  | CP au-delà 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15196,10 +14729,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 Totaux 501 054 244 159 929 83 532 255 902
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
-
 <!-- tableau id=p393-t576 pages=393 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 | CP 2020 demandés sur AE nouvelles en 2020 / AE 2020 | CP 2021 sur AE nouvelles en 2020 / AE 2020 | CP 2022 sur AE nouvelles en 2020 / AE 2020 | CP au-delà de 2022 sur AE nouvelles en 2020 / AE 2020 |
 | --- | --- | --- | --- |
@@ -15215,10 +14746,8 @@ Au 31 décembre 2019, le montant des engagements non couverts par des paiements 
 
 ### ACTION n° 01 53,1%
 
-### Mise en oeuvre de l'enseignement dans les établissements publics
-
 <!-- tableau id=p394-t218 pages=394 -->
-Mise en oeuvre de l'enseignement dans les établissements publics
+- **Titre** : Mise en oeuvre de l'enseignement dans les établissements publics
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -15253,10 +14782,8 @@ Il s'agit du financement des déplacements d'enseignants travaillant sur deux si
 <!-- p. 395 -->
 <!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 395 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p395-t152 pages=395 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -15392,10 +14919,8 @@ Installé dans le Domaine national de Rambouillet, l’EPN utilise un patrimoine
 
 ### ACTION n° 02 40,3%
 
-### Mise en oeuvre des enseignements dans les établissements privés
-
 <!-- tableau id=p398-t331 pages=398 -->
-Mise en oeuvre des enseignements dans les établissements privés
+- **Titre** : Mise en oeuvre des enseignements dans les établissements privés
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -15428,10 +14953,8 @@ Il s'agit des subventions de fonctionnement des fédérations des établissement
 <!-- p. 399 -->
 <!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 399 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p399-t152 pages=399 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -15485,10 +15008,8 @@ Les articles L. 813-10-2 et R. 813-56 à 59 du code rural et de la pêche mariti
 
 ### ACTION n° 03 5,8%
 
-### Aide sociale aux élèves (enseignement public et privé)
-
 <!-- tableau id=p400-t535 pages=400 -->
-Aide sociale aux élèves (enseignement public et privé)
+- **Titre** : Aide sociale aux élèves (enseignement public et privé)
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -15505,10 +15026,8 @@ L’action n°3 permet également la prise en charge des dépenses liées à la 
 <!-- p. 401 -->
 <!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 401 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p401-t166 pages=401 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -15604,10 +15123,8 @@ Au-delà des moyens ouverts sur cette action, 0,68 M€ sont prévus sur le titr
 
 ### ACTION n° 04 0,3%
 
-### Évolution des compétences et dynamique territoriale
-
 <!-- tableau id=p403-t271 pages=403 -->
-Évolution des compétences et dynamique territoriale
+- **Titre** : Évolution des compétences et dynamique territoriale
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -15631,10 +15148,8 @@ Cette action regroupe les moyens humains et financiers affectés à la mise en �
 
 - le développement des partenariats pour la mise en œuvre de la mission de coopération internationale, le développement de la mobilité à l’international des jeunes de l’enseignement technique agricole grâce à des bourses.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p403-t683 pages=403 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -15748,10 +15263,8 @@ Ces crédits financent :
 
 ### ACTION n° 05 0,4%
 
-### Moyens communs à l'enseignement technique agricole, public et privé
-
 <!-- tableau id=p406-t162 pages=406 -->
-Moyens communs à l'enseignement technique agricole, public et privé
+- **Titre** : Moyens communs à l'enseignement technique agricole, public et privé
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -15783,10 +15296,8 @@ Les missions de l’inspection de l’enseignement agricole, fixées par l’arr
 
 Un Observatoire de l’enseignement technique agricole a été créé par arrêté du 15 juillet 2015. Il est chargé d’évaluer l’organisation et les résultats de l’enseignement technique agricole public et privé, notamment au regard des besoins de qualification et d’emploi, et de l’insertion scolaire et professionnelle des élèves, étudiants, apprentis et stagiaires.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p406-t598 pages=406 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -15835,10 +15346,9 @@ Les crédits sont affectés à la réalisation des enquêtes d’insertion. Les 
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
-
-<!-- tableau id=p408-t218 pages=408 unite="(en milliers d'euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+<!-- tableau id=p408-t218 pages=408 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Opérateur ou Subvention | LFI 2019 › Autorisations d’engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d’engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- |

@@ -712,10 +712,8 @@ Université de Franche-Comté : Mme Laurence RICQ, vice-présidente en charge de
 <!-- p. 41 -->
 <!-- entete-page: - 41 - -->
 
-# TABLEAU DE MISE EN ŒUVRE ET DE SUIVI DES RECOMMANDATIONS
-
 <!-- tableau id=p041-t151 pages=41 -->
-TABLEAU DE MISE EN ŒUVRE ET DE SUIVI DES RECOMMANDATIONS
+- **Titre** : TABLEAU DE MISE EN ŒUVRE ET DE SUIVI DES RECOMMANDATIONS
 
 | N° | Recommandations | Acteurs concernés | Calendrier prévisionnel (le cas échéant) | Support |
 | --- | --- | --- | --- | --- |

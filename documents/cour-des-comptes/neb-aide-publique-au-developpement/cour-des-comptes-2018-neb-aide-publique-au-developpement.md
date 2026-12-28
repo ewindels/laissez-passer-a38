@@ -169,7 +169,7 @@ Le périmètre du programme 209 n’a pas évolué, à l’exception des transfe
 Tableau n° 1 : Les masses budgétaires de la mission
 
 <!-- tableau id=p010-t222 pages=10 -->
-à périmètre constant (M€)
+- **Titre** : à périmètre constant (M€)
 
 | Programmes | LFI AE | LFI CP |
 | --- | --- | --- |
@@ -240,10 +240,8 @@ Toutefois, cette coordination n’a pas de traduction budgétaire majeure puisqu
 
 ### 1.1 La programmation initiale
 
-###### Tableau n° 1 : Exécution 2018 en AE et CP
-
 <!-- tableau id=p014-t280 pages=14 -->
-Tableau n° 1 : Exécution 2018 en AE et CP
+- **Titre** : Tableau n° 1 : Exécution 2018 en AE et CP
 
 | Autorisations d’engagement | Programme | Programme | Mission |
 | --- | --- | --- | --- |
@@ -261,7 +259,7 @@ Tableau n° 1 : Exécution 2018 en AE et CP
 | Crédits disponibles* | 1 017,4 | 1 712,7 | 2 730,2 |
 | Crédits consommés | 929,2 | 1 703,6 | 2 632,8 |
 
-* LFI + solde des mouvements de toutes natures + fonds de concours et attributions de produits Source : Chorus, présentation Cour.
+- **Note** : * LFI + solde des mouvements de toutes natures + fonds de concours et attributions de produits Source : Chorus, présentation Cour.
 <!-- /tableau -->
 
 #### Une évolution à la hausse de la dotation initiale
@@ -585,10 +583,8 @@ Les dépenses portées par les deux programmes sont parfois très proches voire 
 
 #### Un respect du plafond fixé par la LPFP
 
-###### Tableau n° 2 : Évolution des dépenses exécutées depuis 2014
-
 <!-- tableau id=p031-t567 pages=31 -->
-Tableau n° 2 : Évolution des dépenses exécutées depuis 2014
+- **Titre** : Tableau n° 2 : Évolution des dépenses exécutées depuis 2014
 
 | M€ | Programme 110 › AE | Programme 110 › CP | Programme 209 › AE | Programme 209 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -597,9 +593,9 @@ Tableau n° 2 : Évolution des dépenses exécutées depuis 2014
 | 2016 | 413,5 | 891,0 | 1 581,3 | 1 555,0 | 1 994,8 | 2 445,9 |
 | 2017 | 2 154,0 | 932,0 | 1 529,1 | 1 560,2 | 3 683,1 | 2 492,2 |
 | 2018 | 1 100,0 | 929,2 | 1 801,3 | 1 703,6 | 2 901,3 | 2 632,8 |
-<!-- /tableau -->
 
-Sources : Chorus, DG Trésor.
+- **Source** : Chorus, DG Trésor.
+<!-- /tableau -->
 
 [^27]: 27 Fonds africain de développement.
 
@@ -644,10 +640,8 @@ Seul le programme 209 comporte une dépense en titre 2. Avec une masse salariale
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-###### Tableau n° 3 : L’exécution des dépenses de titre 2 entre 2014 et 2018
-
 <!-- tableau id=p034-t193 pages=34 -->
-Tableau n° 3 :  L’exécution des dépenses de titre 2 entre 2014 et 2018
+- **Titre** : Tableau n° 3 :  L’exécution des dépenses de titre 2 entre 2014 et 2018
 
 | Titre 2 › M€ | Programme 209 › LFI | Programme 209 › Exécution | Programme 209 › Écart |
 | --- | --- | --- | --- |
@@ -656,9 +650,9 @@ Tableau n° 3 :  L’exécution des dépenses de titre 2 entre 2014 et 2018
 | 2016 | 195,52 | 196,46 | \+0,93 |
 | 2017 | 184,5 | 177,3 | -3,9 |
 | 2018 | 165,2 | 163,8 | -0,85 |
-<!-- /tableau -->
 
-Source : MEAE, Chorus présentation Cour. La dotation en titre 2 prévue par la LFI continue de diminuer, même si, comme en 2017, un écart subsiste entre prévision et exécution. Pour mémoire, depuis l’introduction de la LOLF, le MEAE connaissait un déséquilibre récurrent des dotations du titre 2 par programme, la sur-dotation du programme 209 permettant d’effectuer des virements de crédits vers les autres programmes en fin de gestion, tout en gonflant artificiellement les dépenses de l’APD. L’analyse de la masse salariale, depuis 2012, montre une réduction de 25,7 % en LFI (222,4 M€ en 2012 contre 165,2 M€ en 2018) qui s’explique, en partie, par cette sur-dotation.
+- **Source** : MEAE, Chorus présentation Cour. La dotation en titre 2 prévue par la LFI continue de diminuer, même si, comme en 2017, un écart subsiste entre prévision et exécution. Pour mémoire, depuis l’introduction de la LOLF, le MEAE connaissait un déséquilibre récurrent des dotations du titre 2 par programme, la sur-dotation du programme 209 permettant d’effectuer des virements de crédits vers les autres programmes en fin de gestion, tout en gonflant artificiellement les dépenses de l’APD. L’analyse de la masse salariale, depuis 2012, montre une réduction de 25,7 % en LFI (222,4 M€ en 2012 contre 165,2 M€ en 2018) qui s’explique, en partie, par cette sur-dotation.
+<!-- /tableau -->
 
 Le pilotage de la masse salariale est effectué de manière globale au niveau du ministère et de fait déconnecté de la nomenclature par programme. Les conditions de programmation des emplois et de pilotage de la masse salariale sont analysées dans la note d’analyse de l’exécution budgétaire de la mission Action extérieure de l’État, qui regroupe plus de 80 % des crédits de titre 2 gérés par le ministère.
 
@@ -669,23 +663,21 @@ Le plafond d’emploi LFI/LFR s’établit à 1595 ETPT. L’exécution, avec 1 
 <!-- p. 35 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 35 -->
 
-###### Tableau n° 4 : L’exécution du plafond d’emplois depuis 2013
-
 <!-- tableau id=p035-t204 pages=35 -->
-Tableau n° 4 : L’exécution du plafond d’emplois depuis 2013
+- **Titre** : Tableau n° 4 : L’exécution du plafond d’emplois depuis 2013
 
 | ETPT | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Plafond d’emploi | 2 267 | 2 162 | 2 063 | 1 979 | 1 794 | 1 625 |
 | Exécution | 2 104 | 2 002 | 1 924 | 1 889 | 1 708 | 1 586 |
-<!-- /tableau -->
 
-Source : MEAE.
+- **Source** : MEAE.
+<!-- /tableau -->
 
 ###### 1.3.3.2 Les dépenses de fonctionnement
 
 <!-- tableau id=p035-t335 pages=35 -->
-Tableau n° 5 : Les dépenses de fonctionnement en 2018 (CP)
+- **Titre** : Tableau n° 5 : Les dépenses de fonctionnement en 2018 (CP)
 
 | Titre 3 › M€ | Programme 110 › LFI | Programme 110 › Exécution | Programme 209 › LFI | Programme 209 › Exécution | Total mission › LFI | Total mission › Exécution |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -694,9 +686,9 @@ Tableau n° 5 : Les dépenses de fonctionnement en 2018 (CP)
 | 2016 | 7,2 | 5,7 | 32,8 | 10,5 | 37,0 | 16,1 |
 | 2017 | 7,2 | 5,3 | 42,1 | 32,8 | 33,5 | 38,1 |
 | 2018 | 4,2 | 4,6 | 7,5 | 7,1 | 11,7 | 19,1 |
-<!-- /tableau -->
 
-Source : MEAE, DG Trésor, Chorus présentation Cour.
+- **Source** : MEAE, DG Trésor, Chorus présentation Cour.
+<!-- /tableau -->
 
 Pour le programme 110, on constate un écart entre les crédits ouverts en LFI et les dépenses exécutées (- 35 %). Cette sous-consommation est principalement due, comme lors de l’exercice précédent, à une consommation plus faible des crédits au titre des évaluations29, ainsi qu’à une moindre rémunération de l’AFD liée en 2018 à une moindre consommation des Aides budgétaires globales (ABG) dont la mise en œuvre lui est confiée par l’État. Aucune ABG n’a en effet été payée via le programme 110 (sur 10 M€ inscrits en LFI 2018). L’intégralité des 60 M€ d’ABG 2018 ont été portés par la part de TTF affectée à l’AFD. A noter que cette sous-consommation n’a pas vocation à se reproduire à l’avenir, la LFI 2019 ayant supprimé cette affectation de taxe à l’AFD et l’ensemble des ABG étant à nouveau financées par le programme 110.
 
@@ -713,33 +705,29 @@ Le MEAE indique qu’aucune économie n’a été possible sur les dépenses de 
 
 ###### 1.3.3.3 Les dépenses d’intervention
 
-###### Tableau n° 6 : Les dépenses d’intervention en LFI et en exécution
-
 <!-- tableau id=p036-t402 pages=36 -->
-Tableau n° 6 :  Les dépenses d’intervention en LFI et en exécution
+- **Titre** : Tableau n° 6 :  Les dépenses d’intervention en LFI et en exécution
 
 | M€ | LFI (P.110) › AE | LFI (P.110) › CP | Exécution (P.110) › AE | Exécution (P.110) › CP | LFI (P.209) › AE | LFI (P.209) › CP | Exécution (P.209) › AE | Exécution (P.209) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Titre 6 | 783,4 | 387,0 | 1 059,8 | 357,3 | 1 643,0 | 1533,0 | 1 630 | 1 525,3 |
-<!-- /tableau -->
 
-Source : MEAE, DG Trésor, Chorus présentation Cour.
+- **Source** : MEAE, DG Trésor, Chorus présentation Cour.
+<!-- /tableau -->
 
 Les dépenses d’intervention représentent près de 71,5 % de la mission. Les principaux postes de dépenses sont décrits en annexe n° 3.
 
-###### Tableau n° 7 : Répartition des dépenses d’intervention sur le programme 209 entre 2014 et 2017 (en CP)
-
 <!-- tableau id=p036-t522 pages=36 -->
-Tableau n° 7 : Répartition des dépenses d’intervention sur le programme 209 entre 2014 et 2017 (en CP)
+- **Titre** : Tableau n° 7 : Répartition des dépenses d’intervention sur le programme 209 entre 2014 et 2017 (en CP)
 
 | Programme 209 (M€) – hors réserve | Exéc. 2014 | Exéc. 2015 | Exéc. 2016 | Exéc. 2017 | LFI 2018 | Exéc. 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses de guichet | 640,4 | 598,1 | 703,8 | 742,4 | 849 ,9 | 796,4 |
 | Dépenses discrétionnaires | 842,4 | 828,4 | 644,2 | 607,7 | 717,6 | 728,9 |
 | Total des dépenses d'intervention | 1 482,8 | 1 426,4 | 1 348,0 | 1 350,1 | 1 533,0 | 1 525,3 |
-<!-- /tableau -->
 
-Source : MEAE.
+- **Source** : MEAE.
+<!-- /tableau -->
 
 Sur le programme 209, les dépenses en AE sont en augmentation (1 630 M€ en 2018 contre 1 323,9 M€ en 2017 soit + 23%) principalement en raison de la hausse de la contribution française versée au FED
 
@@ -750,19 +738,17 @@ Sur le programme 209, les dépenses en AE sont en augmentation (1 630 M€ en 20
 
 Dans son avis sur la programmation 2018 du programme 209, le CBCM constatait toutefois que, malgré l’importance des dépenses discrétionnaires (à l’exception du FED et du loyer de la Maison de la Francophonie), « comme chaque année, le responsable de programme n’envisage aucune mesure d’économie sur ses crédits » pour assurer le financement du programme.
 
-###### Tableau n° 8 : Répartition des dépenses d’intervention sur le programme 110 entre 2015 et 2018 (en CP)
-
 <!-- tableau id=p037-t386 pages=37 -->
-Tableau n° 8 : Répartition des dépenses d’intervention sur le programme 110 entre 2015 et 2018 (en CP)
+- **Titre** : Tableau n° 8 : Répartition des dépenses d’intervention sur le programme 110 entre 2015 et 2018 (en CP)
 
 | Programme 110 (M€) | Exéc. 2015 | Exéc. 2016 | Exéc. 2017 | LFI 2018 | Exéc. 2018 |
 | --- | --- | --- | --- | --- | --- |
 | Dépenses discrétionnaires | 55,3 | 28,1 | 17,5 | 30,95 | 13,13 |
 | Dotations réglementées | 356,6 | 286,9 | 347,1 | 356,06 | 344,18 |
 | Total des dépenses d'intervention | 411,8 | 315,0 | 364,6 | 387,01 | 357,31 |
-<!-- /tableau -->
 
-Source : DG Trésor.
+- **Source** : DG Trésor.
+<!-- /tableau -->
 
 Concernant le programme 110, sur la période 2016-2018, la trajectoire des dépenses exécutées évolue en très forte hausse en AE (+ 152,3 %) et, dans une moindre mesure, en CP (+13,4 %).
 
@@ -800,17 +786,15 @@ Les dépenses d’opérations financières classiquement portées par la mission
 
 Ces dépenses évoluent en fonction des reconstitutions et calendriers de paiement des fonds multilatéraux, 2018 constituant notamment l’année de reconstitution du Fonds mondial de lutte contre le VIH-Sida (FMSTP) qui aura lieu à Lyon en octobre 2019 et du Fonds vert climat fin 2019.
 
-###### Tableau n° 9 : Les dépenses d’opérations financières en LFI et en exécution – programme 110
-
 <!-- tableau id=p039-t342 pages=39 -->
-Tableau n° 9 : Les dépenses d’opérations financières en LFI et en exécution – programme 110
+- **Titre** : Tableau n° 9 : Les dépenses d’opérations financières en LFI et en exécution – programme 110
 
 | M€ | Exécution 2016 › AE | Exécution 2016 › CP | Exécution 2017 › AE | Exécution 2017 › CP | LFI 2018 › AE | LFI 2018 › CP | Exécution 2018 › AE | Exécution 2018 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Titre 7 | 46,0 | 570,4 | 1 813,2 | 562,1 | 50 | 567,3 | 35,96 | 567,3 |
-<!-- /tableau -->
 
-Source : DG Trésor.
+- **Source** : DG Trésor.
+<!-- /tableau -->
 
 L’évolution à la baisse du programme 110 entre 2017 et 2018 est liée pour l’essentiel aux reconstitutions réalisées en 2017 des deux principaux fonds multilatéraux pour les autorisations d’engagement (AE) et aux engagements complémentaires de la France au titre de l’Initiative d’allègement de la dette multilatérale (IADM).
 
@@ -835,17 +819,15 @@ Le gouvernement envisage une augmentation graduelle de l’APD totale française
 
 Cette nouvelle trajectoire de la mission APD est reflétée dans le tableau ci-dessous, qui est transmis seulement à titre indicatif car, selon la direction du budget, la traduction budgétaire globale des annonces du CICID reste à établir dans le cadre de la loi de programmation APD, en cohérence avec la trajectoire LPFP : elle devra être considérée à l'échelle globale de la mission, avec des choix d'allocation dépendant des grandes orientations prioritaires (croissances comparées du bilatéral et du multilatéral d'une part, des prêts et des dons d'autre part) et des vecteurs de la croissance de l'effort d'APD, et en tenant compte de la dynamique des dépenses dites « non pilotables » comptabilisées en APD (réfugiés, écolage, PSR-UE, etc.).
 
-###### Tableau n° 1 : Evolution des plafonds de crédits de paiements 2017- 2020 selon la LPFP
-
 <!-- tableau id=p040-t607 pages=40 -->
-Tableau n° 1 : Evolution des plafonds de crédits de paiements 2017- 2020 selon la LPFP
+- **Titre** : Tableau n° 1 : Evolution des plafonds de crédits de paiements 2017- 2020 selon la LPFP
 
 | En CP | LFI 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- |
 | Mission APD | 2,58 | 2,68 | 2,81 | 3,10 |
-<!-- /tableau -->
 
-Source : LPFP 2018-2022
+- **Source** : LPFP 2018-2022
+<!-- /tableau -->
 
 [^33]: 33 L’objectif de 0,7%, fixé en octobre 1970, a été atteint par la Suède en 1975, par le Royaume-Uni en 2013 et par l’Allemagne en 2016.
 
@@ -1238,10 +1220,8 @@ Rapport Public Annuel (RPA), chapitre sur le groupe AFD.
 
 #### Annexe n° 2 : Exécution 2018 de la mission
 
-###### 1. Exécution générale de la mission
-
 <!-- tableau id=p061-t233 pages=61 -->
-\1. Exécution générale de la mission
+- **Titre** : 1. Exécution générale de la mission
 
 | En M€ | + | Programme 110 › AE | Programme 110 › CP | Programme 209 › AE | Programme 209 › CP | Total Mission › AE | Total Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1263,17 +1243,15 @@ Rapport Public Annuel (RPA), chapitre sur le groupe AFD.
 | Dégel de crédits |  | 85,9 | 4 | 14,4 | 14,7 | 100,3 | 18,7 |
 | Total des crédits disponibles en fin de gestion* |  | 1 164,4 | 1 017,5 | 1 847,3 | 1 746,1 | 3 011,7 | 2 763,6 |
 | Crédits consommés |  | 1 100 | 929,2 | 1 801,3 | 1 703,6 | 2 901,3 | 2 632,8 |
-<!-- /tableau -->
 
-Source : MEAE, DG Trésor, Chorus présentation Cour. * Après retrait de 160 M€ en AE relatifs à des retraits d’engagements juridiques budgétaires sur le programme 110 et de 1 M€ sur le programme 209.
+- **Source** : MEAE, DG Trésor, Chorus présentation Cour. * Après retrait de 160 M€ en AE relatifs à des retraits d’engagements juridiques budgétaires sur le programme 110 et de 1 M€ sur le programme 209.
+<!-- /tableau -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
 
-###### 2. Exécution par titre
-
 <!-- tableau id=p062-t194 pages=62 -->
-\2. Exécution par titre
+- **Titre** : 2. Exécution par titre
 
 | M€ | Programme 110 › AE | Programme 110 › CP | Programme 209 › AE | Programme 209 › CP | Total Mission › AE | Total Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1282,9 +1260,9 @@ Source : MEAE, DG Trésor, Chorus présentation Cour. * Après retrait de 160 M�
 | Titre 6 | 1 059,8 | 357,3 | 1 630 | 1 525,3 | 2 689,8 | 1 882,6 |
 | Titre 7 | 36 | 567,3 | - | - | 36 | 567,3 |
 | Total | 1 100 | 929,2 | 1 801,3 | 1 703,6 | 2 901,3 | 2 632,8 |
-<!-- /tableau -->
 
-Source : MEAE, DG Trésor, Chorus présentation Cour (rémunération AFD sur T3 : 23,6 M€ en AE et CP rebasculée à compter de 2018 sur du T6).
+- **Source** : MEAE, DG Trésor, Chorus présentation Cour (rémunération AFD sur T3 : 23,6 M€ en AE et CP rebasculée à compter de 2018 sur du T6).
+<!-- /tableau -->
 
 ###### 3. Exécution par action et sous-action51
 
@@ -1306,10 +1284,8 @@ Source : MEAE. Concernant l’action 9 Co-développement, le montant indiqué en
 
 #### Annexe n° 3 : Dépenses d’intervention
 
-###### 1. Les dépenses d’intervention du programme 110
-
 <!-- tableau id=p064-t223 pages=64 -->
-\1. Les dépenses d’intervention du programme 110
+- **Titre** : 1. Les dépenses d’intervention du programme 110
 
 | En M€ (CP) | LFI 2017 | Exéc. 2017 | LFI 2018 | Exéc. 2018 |
 | --- | --- | --- | --- | --- |
@@ -1317,14 +1293,12 @@ Source : MEAE. Concernant l’action 9 Co-développement, le montant indiqué en
 | Dépenses discrétionnaires | 36,72 | 17,54 | 31 | 13,1 |
 | Dépenses réglementées/obligatoires | 360,07 | 347,08 | 356,1 | 344,2 |
 | Total des dépenses d'intervention | 396,79 | 364,62 | 387,1 | 357,3 |
+
+- **Source** : DGT
 <!-- /tableau -->
 
-Source : DGT
-
-###### 2. Les dépenses d’intervention du programme 209
-
 <!-- tableau id=p064-t331 pages=64 -->
-\2. Les dépenses d’intervention du programme 209
+- **Titre** : 2. Les dépenses d’intervention du programme 209
 
 | En M€ (CP) | LFI 2017* | Exéc. 2017* | LFI 2018 | Exéc. 2018 |
 | --- | --- | --- | --- | --- |
@@ -1334,7 +1308,7 @@ Source : DGT
 <!-- /tableau -->
 
 <!-- tableau id=p064-t419 pages=64 -->
-Source : MEAE (*hors rémunération AFD imputée sur T3)
+- **Titre** : Source : MEAE (*hors rémunération AFD imputée sur T3)
 
 | Catégorie | Liste | Montant CP 2017** | Montant CP 2018** |
 | --- | --- | --- | --- |
@@ -1351,10 +1325,9 @@ Source : MEAE (*hors rémunération AFD imputée sur T3)
 | Total |  | 607,7 |  |
 | Total des dépenses d’intervention |  | 1 350,2 |  |
 
-** Ce montant correspond aux données Chorus brutes, les erreurs éventuelles d’imputation seront corrigées au moment du RAP. Le MEAE n’a pas fourni les chiffres 2018.
+- **Note** : ** Ce montant correspond aux données Chorus brutes, les erreurs éventuelles d’imputation seront corrigées au moment du RAP. Le MEAE n’a pas fourni les chiffres 2018.
+- **Source** : MEAE.
 <!-- /tableau -->
-
-Source : MEAE.
 
 <!-- p. 65 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE AIDE PUBLIQUE AU DEVELOPPEMENT 65 -->

@@ -229,10 +229,8 @@ En crédits hors titre 2, ces mesures sont principalement constituées des dépe
 
 COUR DES COMPTES 14
 
-##### Tableau n° 1 : Incidence des mesures nouvelles en loi de finances initiale pour 2018
-
 <!-- tableau id=p014-t233 pages=14 -->
-Tableau n° 1 : Incidence des mesures nouvelles en loi de finances initiale pour 2018
+- **Titre** : Tableau n° 1 : Incidence des mesures nouvelles en loi de finances initiale pour 2018
 
 | En M€ et en CP | LFI 2017 | Mesures de périmètre16 | Évolution tendancielle | Mesures nouvelles | LFI 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -250,9 +248,9 @@ Tableau n° 1 : Incidence des mesures nouvelles en loi de finances initiale pour
 | dont P152 | 1 337,8 | -55,3 | 0,0 | 64,3 | 1 346,7 |
 | dont P176 | 1 171,6 | 13,0 | -8,4 | 10,0 | 1 186,2 |
 | Total mission | 19 514,9 | -54,5 | -90,9 | 383,4 | 19 752,8 |
-<!-- /tableau -->
 
-Sources : responsables de programme
+- **Source** : responsables de programme
+<!-- /tableau -->
 
 Au sein des mesures nouvelles, faible est l’évaluation des économies structurelles (59,9 M€ en CP) ou non reconductibles (13,8 M€ en CP) prises en compte pour l’établissement de la maquette budgétaire pour 2018. En effet, un certain nombre de mesures de rationalisation mises en œuvre en 2018 au sein de la mission, comme la poursuite de la réorganisation du maillage territorial dans la gendarmerie, le remplacement de gardes statiques par des gardes dynamiques ou le recours à l’externalisation dans la police17, ne donnent pas lieu à une évaluation des économies susceptibles d’être réalisées et qui seraient présentées en atténuation du coût des mesures nouvelles.
 
@@ -261,10 +259,8 @@ Au sein des mesures nouvelles, faible est l’évaluation des économies structu
 <!-- p. 15 -->
 <!-- entete-page: 15 MISSION SECURITES -->
 
-##### Tableau n° 2 : Passage de la LFI pour 2017 à la LFI pour 2018
-
 <!-- tableau id=p015-t233 pages=15 -->
-Tableau n° 2 : Passage de la LFI pour 2017 à la LFI pour 2018
+- **Titre** : Tableau n° 2 : Passage de la LFI pour 2017 à la LFI pour 2018
 
 | En M€ en CP | P152 › HT2 | P152 › T2* | P176 › HT2 | P176 › T2* | P161 › HT2 | P161 › T2* | P207 › HT2 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -277,9 +273,9 @@ Tableau n° 2 : Passage de la LFI pour 2017 à la LFI pour 2018
 | -Économies non reconductibles | -9,3 | 0 | -4,5 | 0 | 0 | 0 | 0 |
 | -Économies structurelles | 0 | 0 | 0 | -19,9 | -40,0 | 0 | 0 |
 | = crédits LFI pour 2018 (en CP) | 1 346,7 | 7 278,3 | 1 186,2 | 9 369,5 | 346,2 | 186,0 | 39,9 |
-<!-- /tableau -->
 
-Sources : responsables de programme * Contributions au CAS- Pensions comprises
+- **Source** : responsables de programme * Contributions au CAS- Pensions comprises
+<!-- /tableau -->
 
 Si l’augmentation des crédits hors dépenses de rémunération est plus particulièrement marquée en autorisations d’engagement (+ 19,2 %), leur progression en crédits de paiement (+ 1,4 %) se rapproche de celle des crédits de titre 2 (+ 1,2 %). La plus forte progression concerne les autorisations d’engagement ouvertes au profit du programme 161- Sécurité civile, qui augmentent de 127 % pour les crédits hors titre 2, en raison de l’acquisition d’avions multi-rôles destinés à renouveler la flotte aérienne (cf. infra).
 
@@ -287,10 +283,8 @@ Si l’augmentation des crédits hors dépenses de rémunération est plus parti
 
 COUR DES COMPTES 16
 
-##### Tableau n° 3 : Crédits ouverts par programme en loi de finances initiale
-
 <!-- tableau id=p016-t206 pages=16 -->
-Tableau n° 3 : Crédits ouverts par programme en loi de finances initiale
+- **Titre** : Tableau n° 3 : Crédits ouverts par programme en loi de finances initiale
 
 | En Md€ | 2017 › AE | 2017 › CP | 2018 › AE | 2018 › CP | Évolution 2018/2017 › AE | Évolution 2018/2017 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -308,9 +302,9 @@ Tableau n° 3 : Crédits ouverts par programme en loi de finances initiale
 | Mission | 19,81 | 19,51 | 20,62 | 19,75 | 4,1 % | 1,2 % |
 | Titre 2 | 16,64 | 16,64 | 16,84 | 16,84 | 1,2 % | 1,2 % |
 | Hors titre 2 | 3,17 | 2,87 | 3,78 | 2,91 | 19,2 % | 1,4 % |
-<!-- /tableau -->
 
-Sources : LFI pour 2018
+- **Source** : LFI pour 2018
+<!-- /tableau -->
 
 #### 1.1.3 Une programmation partiellement déséquilibrée
 
@@ -397,10 +391,8 @@ Outre l’abaissement du taux de mise en réserve, l’exercice 2018 n’a pas c
 
 Les montants rendus libres pour emploi se sont établis, dans la gendarmerie nationale, à 55 % des crédits de paiement mis en réserve et à 57 % de ceux-ci dans la police nationale, contre respectivement 40 % et 38 % en 2017. La hausse de la part des crédits restitués s’explique à la fois par la baisse des montants annulés en gestion et par les dégels imposés par le dépassement des dépenses de personnel de ces deux programmes.
 
-##### Tableau n° 4 : Évolution 2018 de la réserve de précaution de la mission Sécurités (T2 et HT2)
-
 <!-- tableau id=p021-t489 pages=21 -->
-Tableau n° 4 : Évolution 2018 de la réserve de précaution de la mission Sécurités (T2 et HT2)
+- **Titre** : Tableau n° 4 : Évolution 2018 de la réserve de précaution de la mission Sécurités (T2 et HT2)
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -414,9 +406,9 @@ Tableau n° 4 : Évolution 2018 de la réserve de précaution de la mission Séc
 | Solde | 20,0 | 20,0 | 0,4 | 0,4 | 4,6 | 4,6 | 0 | 0 | 25,0 | 25,0 |
 | % d’annulation | 54,7% | 20,4% | 48,3% | 42,9% | 69,3% | 70,8% | 100% | 100% | 56,2% | 39,3% |
 | % de restitution | 22,6% | 54,7% | 51,2% | 56,6% | 23,2% | 16,5% | 0% | 0% | 33,4% | 48,2% |
-<!-- /tableau -->
 
-Sources : Cour des comptes d’après responsables de programme et CBCM ministère de l’intérieur
+- **Source** : Cour des comptes d’après responsables de programme et CBCM ministère de l’intérieur
+<!-- /tableau -->
 
 <!-- p. 22 -->
 
@@ -479,10 +471,8 @@ Déjà peu importants en 2017 (11,9 M€ en AE et 9,8 M€ en CP), les décrets 
 
 25 MISSION SECURITES
 
-##### Tableau n° 5 : Mouvements 2018 des crédits de la mission
-
 <!-- tableau id=p025-t204 pages=25 -->
-Tableau n° 5 : Mouvements 2018 des crédits de la mission
+- **Titre** : Tableau n° 5 : Mouvements 2018 des crédits de la mission
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -502,9 +492,9 @@ Tableau n° 5 : Mouvements 2018 des crédits de la mission
 | Rappel des crédits disponibles 2017 à périmètre constant |  |  |  |  |  |  |  |  | 19 878,04 | 19 547,17 |
 | Crédits consommés | 10 808,82 | 10 595,75 | 8 916,24 | 8 734,98 | 768,51 | 515,10 | 38,28 | 38,64 | 20 531,85 | 19 884,46 |
 | Solde | 120,45 | 2,16 | 69,93 | 20,71 | 63,65 | 4,89 | 1,20 | 0 | 255,24 | 27,76 |
-<!-- /tableau -->
 
-Source : CHORUS
+- **Source** : CHORUS
+<!-- /tableau -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
@@ -521,10 +511,8 @@ S’agissant du programme 176- Police nationale, l’intégralité de la réserv
 
 À l’exception du programme 161- Sécurité civile dont les crédits en titre 2 et hors titre 2 ont été « surgelés », les annulations portent uniquement sur des crédits mis en réserve initialement à hauteur de 3 %. Ces annulations ont notamment permis d’abonder la mission « Asile, immigration, intégration », répondant à une logique d’auto-assurance ministérielle.
 
-##### Tableau n° 6 : Ouvertures et annulations de crédits de la mission Sécurités
-
 <!-- tableau id=p026-t530 pages=26 -->
-Tableau n° 6 : Ouvertures et annulations de crédits de la mission Sécurités
+- **Titre** : Tableau n° 6 : Ouvertures et annulations de crédits de la mission Sécurités
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -568,10 +556,8 @@ Le taux d’exécution des crédits disponibles est de 98,7 % des autorisations 
 
 Le solde plus important d’autorisations d’engagement, 255,2 M€ contre 117,7 M€ en 2017, peut s’expliquer par le recours à une loi de finances rectificative unique en fin de gestion, plutôt qu’à des mesures de régulation budgétaire en cours d’année.
 
-##### Tableau n° 7 : Consommation des crédits de la mission Sécurités
-
 <!-- tableau id=p028-t380 pages=28 -->
-Tableau n° 7 : Consommation des crédits de la mission Sécurités
+- **Titre** : Tableau n° 7 : Consommation des crédits de la mission Sécurités
 
 |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -583,9 +569,9 @@ Tableau n° 7 : Consommation des crédits de la mission Sécurités
 | Crédits consommés | 10 808,8 | 10 595,7 | 8 916,2 | 8 735,0 | 768,5 | 515,1 |  | 38,2 | 38,6 | 20 531,9 | 19 884,5 |
 | Solde | 120,4 | 2,2 | 69,9 | 20,7 | 63,7 | 4,9 |  | 1,2 | 0 | 255,2 | 27,8 |
 | Taux de consommation | 98,8% | 99,9% | 99,2% | 99,7% | 92,3% | 99,0% |  | 96,9% | 100% | 98,7% | 99,8% |
-<!-- /tableau -->
 
-Source : CHORUS
+- **Source** : CHORUS
+<!-- /tableau -->
 
 ### 1.3 L’évolution de la dépense et de ses composantes
 
@@ -600,19 +586,17 @@ Le poids prépondérant des dépenses de personnel au sein de la mission Sécuri
 
 Les dépenses de rémunération représentent 85,1 % des crédits de la mission Sécurités exécutés en 2018, en croissance de 1,5 % en montant par rapport à 2017.
 
-##### Tableau n° 8 : Exécution des crédits de rémunération* de la mission Sécurités
-
 <!-- tableau id=p029-t484 pages=29 -->
-Tableau n° 8 : Exécution des crédits de rémunération* de la mission Sécurités
+- **Titre** : Tableau n° 8 : Exécution des crédits de rémunération* de la mission Sécurités
 
 | En CP et en M€ | P 161 | P 152 | P176 | Mission |
 | --- | --- | --- | --- | --- |
 | 2017 | 172,0 | 7 331,6 | 9 174,3 | 16 677,9 |
 | › 2018 | 175,2 | 7 348,7 | 9 400,8 | 16 924,7 |
 | › Variation | 1,9 % | 0,2 % | 2,5 % | 1,5 % |
-<!-- /tableau -->
 
-Source : CHORUS (*) Contribution au CAS- Pensions comprise
+- **Source** : CHORUS (*) Contribution au CAS- Pensions comprise
+<!-- /tableau -->
 
 Le recrutement supplémentaire de 1 500 policiers et 500 gendarmes était prévu en 2018 au titre du plan présidentiel, qui doit conduire à augmenter de 10 000 emplois les forces de sécurité intérieure pour la période 2018-2022.
 
@@ -621,10 +605,8 @@ Le schéma d’emplois de la mission s’établissait à 1 870 ETP. Les crédits
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-##### Tableau n° 9 : Structure de la variation des dépenses de personnel (hors CAS- Pensions) en 2018
-
 <!-- tableau id=p030-t257 pages=30 -->
-Tableau n° 9 : Structure de la variation des dépenses de personnel (hors CAS- Pensions) en 2018
+- **Titre** : Tableau n° 9 : Structure de la variation des dépenses de personnel (hors CAS- Pensions) en 2018
 
 | En M€ | P152 | P176 | P161 | Mission |
 | --- | --- | --- | --- | --- |
@@ -640,9 +622,9 @@ Tableau n° 9 : Structure de la variation des dépenses de personnel (hors CAS- 
 | Rebasage de dépenses atypiques | 0,2 | 45,9 | 5,8 | 52,4 |
 | \+/- Mesures diverses | 57,3 | 75,1 | -0,6 | 131,6 |
 | Total : Montant exécuté 2018 | 4 024,1 | 6 316,6 | 125,1 | 10 465,8 |
-<!-- /tableau -->
 
-Source : responsables de programme
+- **Source** : responsables de programme
+<!-- /tableau -->
 
 ###### 1.3.1.1 La difficile réalisation du schéma d’emplois
 
@@ -651,17 +633,15 @@ Le schéma d’emplois réalisé en 2018 par la mission Sécurités (1 902 ETP) 
 <!-- p. 31 -->
 <!-- entete-page: 31 MISSION SECURITES -->
 
-##### Tableau n° 10 : Évolution 2014-2018 de l’exécution des schémas d’emplois de la mission Sécurités27
-
 <!-- tableau id=p031-t206 pages=31 -->
-Tableau n° 10 : Évolution 2014-2018 de l’exécution des schémas d’emplois de la mission Sécurités27
+- **Titre** : Tableau n° 10 : Évolution 2014-2018 de l’exécution des schémas d’emplois de la mission Sécurités27
 
 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- |
 | 971 ETP | 773 ETP | 4 730 ETP | 2 299 ETP | 1 902 ETP |
-<!-- /tableau -->
 
-Source : RAP 2014 à 2017 et responsables de programme
+- **Source** : RAP 2014 à 2017 et responsables de programme
+<!-- /tableau -->
 
 La réalisation du schéma d’emplois de 2018 est principalement imputable au programme 176- Police nationale (1 404 ETP), le programme 152- Gendarmerie nationale ayant réalisé un schéma d’emplois de moindre importance (463 ETP).
 
@@ -669,10 +649,8 @@ Dans la police nationale, la cible poursuivie par le programme était par ailleu
 
 Dans la gendarmerie, le schéma d’emplois initial est légèrement sur-exécuté de 4 ETP.
 
-##### Tableau n° 11 : Réalisation du schéma d’emplois de la mission Sécurités
-
 <!-- tableau id=p031-t554 pages=31-32 -->
-Tableau n° 11 : Réalisation du schéma d’emplois de la mission Sécurités
+- **Titre** : Tableau n° 11 : Réalisation du schéma d’emplois de la mission Sécurités
 
 |  | P 161 › LFI | P 161 › Exécution | P 152 › LFI | P 152 › Exécution | P 176 › LFI | P 176 › Exécution | Mission › Exécution |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -715,10 +693,8 @@ Le plafond d’emplois de la mission Sécurités exécuté, représentant 249 25
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-##### Tableau n° 12 : Évolution du plafond d’emplois
-
 <!-- tableau id=p034-t206 pages=34 -->
-Tableau n° 12 : Évolution du plafond d’emplois
+- **Titre** : Tableau n° 12 : Évolution du plafond d’emplois
 
 | En ETPT | + | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- |
@@ -731,9 +707,9 @@ Tableau n° 12 : Évolution du plafond d’emplois
 |  | P 161 | 2 379 | 2 411 | 2 444 |
 |  | Mission | 243 985 | 249 451 | 249 258 |
 | Écart entre le plafond et l’exécution |  | -5 283 | -2 270 | -4 701 |
-<!-- /tableau -->
 
-Source : PAP et RAP 2018
+- **Source** : PAP et RAP 2018
+<!-- /tableau -->
 
 L’écart par rapport au plafond d’emplois voté est plus sensible dans la police (-3 145 ETPT) que dans la gendarmerie (-1 517 ETPT). Dans la police, l’utilisation de données Chorus, et non plus celles issues du SIRH ministériel, explique en partie la sous-exécution du plafond d’emplois en 201832. .
 
@@ -792,18 +768,16 @@ Toutefois, au-delà des défaillances techniques et des sous-estimations de dép
 
 En 2017, 4 819 fonctionnaires et militaires étaient mis à la disposition d’organismes tiers, dont 140 à titre gratuit. Malgré la recommandation de la Cour demandant qu’il soit mis un terme à ces situations lorsqu’elles ne sont pas conformes à la réglementation, cette situation n’évolue que lentement en 2018.
 
-##### Tableau n° 13 : Effectifs de la mission mis à disposition
-
 <!-- tableau id=p038-t299 pages=38 -->
-Tableau n° 13 :  Effectifs de la mission mis à disposition
+- **Titre** : Tableau n° 13 :  Effectifs de la mission mis à disposition
 
 |  | P161 › Payantes | P161 › Gratuites | P152 › Payantes | P152 › Gratuites | P176 › Payantes | P176 › Gratuites | Mission › Payantes | Mission › Gratuites |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2017 | 0 | 3 | 4 551 | 46 | 128 | 91 | 4 679 | 140 |
 | 2018 | 0 | 3 | 4 47144 | 39 | 196 | 92 | 4 667 | 134 |
-<!-- /tableau -->
 
-Source : responsables de programme
+- **Source** : responsables de programme
+<!-- /tableau -->
 
 Le nombre des personnels de la mission mis à disposition diminue de 18 ETP par rapport à 2017, dont six pour les mises à disposition gracieuses.
 
@@ -830,10 +804,8 @@ Après une progression de 4 % entre 2016 et 2017, les crédits de paiements de t
 
 En exécution, les crédits de paiement consommés s’élèvent à 2 345,0 M€, soit 240,2 M€ de plus que le montant des crédits initiaux fléchés sur ce titre de dépenses.
 
-##### Tableau n° 14 : Exécution des crédits de fonctionnement de la mission Sécurités
-
 <!-- tableau id=p039-t600 pages=39-40 -->
-Tableau n° 14 : Exécution des crédits de fonctionnement de la mission Sécurités
+- **Titre** : Tableau n° 14 : Exécution des crédits de fonctionnement de la mission Sécurités
 
 | En CP et en M€ | P 207 | P 161 | P 152 | P176 | Mission |
 | --- | --- | --- | --- | --- | --- |
@@ -875,10 +847,8 @@ Pour le programme 161- Sécurité civile, si les crédits exécutés diminuent d
 
 Concernant le programme 207- Sécurité et éducation routières, les crédits exécutés augmentent de 9,3 %, à 30,5 M€ de crédits de paiement, essentiellement au titre des dépenses de communication.
 
-##### Tableau n° 15 : Évolution de certaines dépenses de fonctionnement
-
 <!-- tableau id=p041-t533 pages=41 -->
-Tableau n° 15 :  Évolution de certaines dépenses de fonctionnement
+- **Titre** : Tableau n° 15 :  Évolution de certaines dépenses de fonctionnement
 
 | En CP et en M€ | Nature | Montant 2017 | Montant 2018 | Variation |  |
 | --- | --- | --- | --- | --- | --- |
@@ -907,9 +877,9 @@ Tableau n° 15 :  Évolution de certaines dépenses de fonctionnement
 | › | Retardant | 6,6 | 2,0 | -69,7 % | ↘ |
 | › | MCO Hélicoptères | 20,0 | 25,1 | 25,5% | ↗ |
 | › | Carburant aéronefs | 7,5 | 8,4 | 12,0% | ↗ |
-<!-- /tableau -->
 
-Source : CHORUS
+- **Source** : CHORUS
+<!-- /tableau -->
 
 Outre les hausses des postes de dépenses liés à l’intensité de l’activité opérationnelle, comme les frais de fonctionnement de la gendarmerie mobile, certaines dépenses augmentent aussi en raison de facteurs exogènes, tels que la hausse du prix du carburant. L’évolution de certaines dépenses du programme 176- Police nationale, comme les réservations d’hôtels ou l’alimentation des CRS, apparaît relativement décorrélée de l’intensité de l’activité opérationnelle, pourtant invoquée par le responsable de programme pour justifier le dépassement des frais de fonctionnement.
 
@@ -922,10 +892,8 @@ En exécution, ces dépenses représentent un peu moins de 6 % des crédits hors
 <!-- p. 43 -->
 <!-- entete-page: 43 MISSION SECURITES -->
 
-##### Tableau n° 16 : Exécution des crédits d’intervention de la mission
-
 <!-- tableau id=p043-t194 pages=43 -->
-Tableau n° 16 : Exécution des crédits d’intervention de la mission
+- **Titre** : Tableau n° 16 : Exécution des crédits d’intervention de la mission
 
 | En CP en M€ | Exécution 2017 | LFI pour 2018 | Exécution 2018 |
 | --- | --- | --- | --- |
@@ -934,9 +902,9 @@ Tableau n° 16 : Exécution des crédits d’intervention de la mission
 | P 161 | 113,1 | 119,6 | 120,1 |
 | P 207 | 6,6 | 9,4 | 6,8 |
 | Mission | 161,9 | 174,8 | 171,5 |
-<!-- /tableau -->
 
-Source : CHORUS et projet annuel de performance pour la LFI pour 2018.
+- **Source** : CHORUS et projet annuel de performance pour la LFI pour 2018.
+<!-- /tableau -->
 
 Les dépenses d’intervention du programme 152- Gendarmerie nationale sont composées de subventions aux collectivités territoriales qui financent des opérations de construction de casernement, à hauteur de 6,4 M€ de crédits de paiement, contre 7,1 M€ par rapport à 2017. Les données Chorus font cependant état d’une exécution du titre 6 bien supérieure aux données transmises par le responsable de programme, à hauteur de 10,2 M€, dont 3,2 M€ de crédits de paiement au titre de frais de santé49. Il s’agit d’une erreur d’imputation de ces frais, dans les documents budgétaires et en exécution, qui relèvent du titre 3.
 
@@ -962,10 +930,8 @@ Les taux d’exécution s’élèvent, pour la mission, à 80 % pour les autoris
 <!-- p. 45 -->
 <!-- entete-page: 45 MISSION SECURITES -->
 
-##### Tableau n° 17 : Exécution des crédits d’investissement
-
 <!-- tableau id=p045-t193 pages=45 -->
-Tableau n° 17 : Exécution des crédits d’investissement
+- **Titre** : Tableau n° 17 : Exécution des crédits d’investissement
 
 | En M€ | Exécution 2017 › AE | Exécution 2017 › CP | LFI pour 2018 › AE | LFI pour 2018 › CP | Exécution 2018 › AE | Exécution 2018 › CP | Taux d’exécution des CP ouverts en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -974,18 +940,16 @@ Tableau n° 17 : Exécution des crédits d’investissement
 | P 161 | 34,2 | 36,1 | 440,8 | 97,8 | 351,0 | 63,2 | 64,6% |
 | P 207 | 1,2 | 0,9 | 2,6 | 2,6 | 1,5 | 1,4 | 53,8% |
 | Mission | 405,7 | 397,9 | 943,7 | 637,2 | 759,6 | 440,2 | 69,1% |
-<!-- /tableau -->
 
-Source : CHORUS et documents annexés à la LFI pour 2018.
+- **Source** : CHORUS et documents annexés à la LFI pour 2018.
+<!-- /tableau -->
 
 Un seul projet d’investissement, financé sur les crédits du programme 176- Police nationale a été transmis en 2018 au secrétariat général pour l’investissement (SPGPI). Il s’agit du projet de construction d’un nouvel hôtel de police à Amiens, dont le montant est évalué entre 25 et 30 M€, hors coût d’acquisition du terrain. Le lancement des études de maîtrise d’œuvre est prévu pour le deuxième trimestre 2019. Le SGPI n’a formulé aucun avis sur ce projet.
 
 Le taux d’engagement des crédits d’investissement de la police nationale progresse en 201854, alors que le taux d’exécution des crédits de paiement reste stable, autour de 60 %. En montant, les engagements progressent de 21,0 % par rapport à 2017 et les crédits exécutés de 4,3 %.
 
-##### Tableau n° 18 : Principaux investissements de la police nationale (en CP et en M€)
-
 <!-- tableau id=p045-t530 pages=45 -->
-Tableau n° 18 : Principaux investissements de la police nationale (en CP et en M€)
+- **Titre** : Tableau n° 18 : Principaux investissements de la police nationale (en CP et en M€)
 
 | Nature | Exécution 2017 | Exécution 2018 | En % des crédits d’investissement exécutés |
 | --- | --- | --- | --- |
@@ -994,9 +958,9 @@ Tableau n° 18 : Principaux investissements de la police nationale (en CP et en 
 | Véhicules | 39,6 | 66,7 | 32,4 % |
 | Vidéoprotection | 17,9 | 12,0 | 5,8 % |
 | Projet ACROPOL | 3,9 | 4,5 | 2,2 % |
-<!-- /tableau -->
 
-Source : CHORUS
+- **Source** : CHORUS
+<!-- /tableau -->
 
 [^54]: 54 Il est en 2018 de 71,3 % des crédits ouverts en LFI, pour un taux de 60,5 % en 2017.
 
@@ -1014,10 +978,9 @@ Pour le programme 152- Gendarmerie nationale, les crédits engagés, comme ceux 
 <!-- p. 47 -->
 <!-- entete-page: 47 MISSION SECURITES -->
 
-##### Tableau n° 19 : Principaux investissements de la gendarmerie nationale
-
-<!-- tableau id=p047-t204 pages=47 unite="(en CP et en M€)" -->
-Tableau n° 19 : Principaux investissements de la gendarmerie nationale
+<!-- tableau id=p047-t204 pages=47 -->
+- **Titre** : Tableau n° 19 : Principaux investissements de la gendarmerie nationale
+- **Unité** : (en CP et en M€)
 
 | Nature | Exécution 2017 | Exécution 2018 | En % des crédits d’investissement exécutés |
 | --- | --- | --- | --- |
@@ -1026,9 +989,9 @@ Tableau n° 19 : Principaux investissements de la gendarmerie nationale
 | Télécommunications et informatique | 7,2 | 4,9 | 2,9% |
 | Moyens blindés et aéromobilité | 5,4 | 8,4 | 4,9% |
 | Équipements | 3,4 | 3,6 | 2,1% |
-<!-- /tableau -->
 
-Source : CHORUS
+- **Source** : CHORUS
+<!-- /tableau -->
 
 Les taux d’exécution des crédits d’investissement du programme 161– Sécurité civile, augmentent par rapport à 2017 et s’établissent à près de 80 % des autorisations d’engagement ouvertes en loi de finances initiale et à 64,6 % pour les crédits de paiement57. En montant, les crédits exécutés augmentent de 27,1 M€ par rapport à 2017, en raison essentiellement de l’acquisition de six avions multi-rôles Dash, pour 34,4 M€ de crédits de paiements exécutés en 2018 et dont l’échéancier de paiement s’échelonnera jusqu’en 202458. Ces appareils remplaceront les avions Tracker, dont le retrait progressif de la flotte devrait conduire à une perte temporaire de capacité opérationnelle pour la saison 2019, au cours de laquelle un tiers de ces appareils seront hors d’usage. La livraison du premier avion multi-rôles est quant à elle attendue pour la saison feux de 2019.
 
@@ -1041,10 +1004,8 @@ Les autres investissements importants ont porté sur la modernisation du systèm
 
 Par ailleurs, plusieurs projets immobiliers, d’un faible montant, ont été abandonnés60, redimensionnés61 ou reportés en 201962. L’échéancier de paiement du programme de rénovation des hélicoptères EC145 a également été actualisé, afin de tenir compte de nouveaux retards dans sa réalisation63 et la remise à niveau d’un simulateur de vol, prévu dès 2017 et qui avait déjà été reportée sur l’exercice 2018 en raison de la complexité du programme64, s’échelonnera jusqu’en 2019. Enfin, l’engagement des crédits du projet SAIP a aussi été ralenti, seuls 2,6 M€ ont été engagés en 2018 contre 5,3 M€ prévus initialement, par crainte d’un alourdissement non soutenable de la dette du programme marqué par le poids important des restes à payer.
 
-##### Tableau n° 20 : Principaux investissements de la sécurité civile (en CP et en M€)
-
 <!-- tableau id=p048-t354 pages=48 -->
-Tableau n° 20 : Principaux investissements de la sécurité civile (en CP et en M€)
+- **Titre** : Tableau n° 20 : Principaux investissements de la sécurité civile (en CP et en M€)
 
 | Nature | Exécution 2017 | Exécution 2018 | En % des crédits d’investissement exécutés |
 | --- | --- | --- | --- |
@@ -1055,9 +1016,9 @@ Tableau n° 20 : Principaux investissements de la sécurité civile (en CP et en
 | Modernisation des hélicoptères | 0,9 | 2,5 | 4,0% |
 | Véhicules et équipements spécialisés des UIISC | 2,9 | 2,1 | 3,3% |
 | › Équipement et véhicules du déminage | 1,5 | 1,7 | 2,7% |
-<!-- /tableau -->
 
-Source : CHORUS
+- **Source** : CHORUS
+<!-- /tableau -->
 
 Les crédits d’investissement du programme 207- Sécurité et éducation routières, ont été engagés et exécutés à hauteur, respectivement, de 1,5 M€, soit 57,7 % des autorisations d’engagement ouvertes en loi de finances initiale, et de 1,4 M€ pour les crédits de paiement, soit 53,8 % de ceux votés, en nette progression par rapport à 201765. Ces crédits ont été essentiellement consacrés à la rénovation, à la mise aux normes et à la construction de centres d’examen du permis de conduire, à hauteur de 1,1 M€ en autorisations d’engagement et 0,9 M€ en crédits de paiement, contre 0,6 M€ en AE et 0,5 M€ en CP en 2017.
 
@@ -1082,7 +1043,7 @@ Ainsi, la relative décélération de la dépense, résultant de la fin de la mi
 <!-- entete-page: 50 COUR DES COMPTES -->
 
 <!-- tableau id=p050-t225 pages=50 -->
-Tableau n° 21 : Comparaison de l’exécution 2018 avec l’objectif de dépenses pour la mission Sécurités fixé par la LPFP pour 2018-2022 En CP
+- **Titre** : Tableau n° 21 : Comparaison de l’exécution 2018 avec l’objectif de dépenses pour la mission Sécurités fixé par la LPFP pour 2018-2022 En CP
 
 |  |  |
 | --- | --- |
@@ -1092,16 +1053,14 @@ Tableau n° 21 : Comparaison de l’exécution 2018 avec l’objectif de dépens
 | ›› Contribution au CAS- Pensions (c) | 6 459 M€ |
 | ›› Exécution 2018 hors fonds de concours et contributions au CAS- Pensions (II = a-b-c) | 13 220 M€ |
 | ›› Écart entre l’exécution et le plafond de dépenses fixé par la LPFP (III= II-I) | -100 M€ |
-<!-- /tableau -->
 
-Sources : LPFP pour 2018-2022, CHORUS et responsables de programmes
+- **Source** : LPFP pour 2018-2022, CHORUS et responsables de programmes
+<!-- /tableau -->
 
 La mission Sécurités contribue toutefois à l’accélération des dépenses du budget général de l’État, dans la mesure où les crédits exécutés en 2018, hors contributions au CAS- Pensions, affichent une progression de 2,6 % par rapport à 2017, supérieure à l’objectif d’évolution en valeur de la dépense de l’État, qui ne devait pas excéder, en 2018, 2 %67.
 
-##### Tableau n° 22 : Évolution 2017 – 2018 des dépenses de la mission Sécurités
-
 <!-- tableau id=p050-t500 pages=50 -->
-Tableau n° 22 : Évolution 2017 – 2018 des dépenses de la mission Sécurités
+- **Titre** : Tableau n° 22 : Évolution 2017 – 2018 des dépenses de la mission Sécurités
 
 | En CP en M€ | Exécution CAS compris › 2017 | Exécution CAS compris › 2018 | Exécution CAS compris › Évolution | Exécution hors CAS › 2017 | Exécution hors CAS › 2018 | Exécution hors CAS › Évolution |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1110,9 +1069,9 @@ Tableau n° 22 : Évolution 2017 – 2018 des dépenses de la mission Sécurité
 | P 152 | 8 653,63 | 8 734,98 | 0,9 % | 5 308,37 | 5 410,41 | 1,9 % |
 | P 176 | 10 311,20 | 10 595,75 | 2,8 % | 7 281,80 | 7 511,54 | 3,2 % |
 | Mission | 19 507,84 | 19 884,46 | 1,9 % | 13 083,58 | 13 425,60 | 2,6 % |
-<!-- /tableau -->
 
-Source : CHORUS
+- **Source** : CHORUS
+<!-- /tableau -->
 
 [^67]: 67 La norme de dépense en valeur correspond à l’ensemble des dépenses « pilotables » de l’État, hors la charge de la dette et hors les contributions au CAS- Pensions. Cet agrégat, exprimé en euros courants, devait progresser de 252,8 Md€ en 2017 à 257,9 Md€ en 2018 (cf. article 9 de la LPFP pour les années 2018-2022 et exposé général des motifs du projet de loi de finances pour 2018).
 
@@ -1127,54 +1086,48 @@ Selon les données fournies par le contrôleur budgétaire ministériel, les cha
 
 Le programme 152- Gendarmerie nationale contribue aux charges à payer essentiellement au titre des charges de loyers (70 M€) et des dépenses d’équipement (31 M€).
 
-##### Tableau n° 23 : Charges à payer à la clôture de l’exercice
-
 <!-- tableau id=p051-t440 pages=51 -->
-Tableau n° 23 : Charges à payer à la clôture de l’exercice
+- **Titre** : Tableau n° 23 : Charges à payer à la clôture de l’exercice
 
 | En M€ | P 152 | P 176 | P161 | P 207 | Mission |
 | --- | --- | --- | --- | --- | --- |
 | 2017 | 88,4 | 60,9 | 20,5 | 0,8 | 170,6 |
 | › 2018 | 140,4 | 182,5 | 61,6 | 2,9 | 387,4 |
 | › Progression 2017 – 2018 |  |  |  |  | 127,1 % |
-<!-- /tableau -->
 
-Sources : CBCM ministère de l’intérieur
+- **Source** : CBCM ministère de l’intérieur
+<!-- /tableau -->
 
 Les engagements à moyen terme de la mission progressent de plus de 160 % s’agissant des AENE dont le report est demandé sur l’exercice suivant (179 M€). Dans la police comme dans la gendarmerie, elles concernent principalement des opérations immobilières domaniales.
 
-##### Tableau n° 24 : Montant des AENE en fin d’exercice
-
 <!-- tableau id=p051-t604 pages=51 -->
-Tableau n° 24 : Montant des AENE en fin d’exercice
+- **Titre** : Tableau n° 24 : Montant des AENE en fin d’exercice
 
 | En M€ | P 152 | P 176 | P161 | P 207 | Mission |
 | --- | --- | --- | --- | --- | --- |
 | 2017 | 6,5 | 51,0 | 9,9 | 0,8 | 68,2 |
 | › 2018 | 8,6 | 111,4 | 57,6 | 1,0 | 178,6 |
 | › Progression 2017 - 2018 |  |  |  |  | 161,9 % |
-<!-- /tableau -->
 
-Sources : CBCM ministère de l’intérieur
+- **Source** : CBCM ministère de l’intérieur
+<!-- /tableau -->
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
 
 Les restes à payer augmentent, quant à eux, de 19 % à la clôture de l’exercice (2,7 Md€). Cette dernière hausse est en contradiction avec le principe général établi pour le budget général de l’État par la loi de programmation des finances publiques pour les années 2018 à 202268. Elle s’explique néanmoins, selon les responsables de programme, par l’augmentation de leurs engagements pluriannuels.
 
-##### Tableau n° 25 : Montant des restes à payer en fin d’exercice
-
 <!-- tableau id=p052-t293 pages=52 -->
-Tableau n° 25 : Montant des restes à payer en fin d’exercice
+- **Titre** : Tableau n° 25 : Montant des restes à payer en fin d’exercice
 
 | En M€ | P 152 | P 176 | P161 | P 207 | Mission |
 | --- | --- | --- | --- | --- | --- |
 | 2017 | 1 106,0 | 276,6 | 894,7 | 8,0 | 2 285,3 |
 | › 2018 | 1 157,6 | 523,3 | 1 027,3 | 7,5 | 2 715,7 |
 | › Progression 2017 - 2018 |  |  |  |  | 18,8 % |
-<!-- /tableau -->
 
-Sources : CBCM ministère de l’intérieur
+- **Source** : CBCM ministère de l’intérieur
+<!-- /tableau -->
 
 Pour la sécurité civile, l’augmentation des restes à payer reflète le poids du marché d’acquisition des avions multirôles. Dans le cas de la gendarmerie, la hausse des restes à payer est notamment imputable à l’engagement d’AE pluriannuelles au titre de ses loyers de droit commun, la durée totale d’un bail devant être couverte dès signature par le montant correspondant. Malgré l’anticipation d’un besoin croissant d’AE de cette nature pour le programme 152- Gendarmerie nationale, la maîtrise de l’évolution des restes à payer à l’échelle de la mission doit constituer un point de vigilance majeur.
 
@@ -1191,10 +1144,8 @@ Le principal risque pesant sur la soutenabilité des dépenses de la mission Sé
 
 Selon les protocoles conclus en 2016, les policiers et les gendarmes bénéficient de mesures indiciaires, indemnitaires et de carrière, complémentaires à celles nécessaires à la transposition aux différents corps de la police et de la gendarmerie du protocole de modernisation des parcours professionnels, des carrières et des rémunérations de 2015 (PPCR). L’ensemble de ces mesures catégorielles ont un coût annuel cumulé estimé par le ministère de l’Intérieur à près de 470 M€ en 2022, hors contribution au CAS- Pensions70.
 
-##### Tableau n° 26 : Coûts annuels supplémentaires liés aux protocoles de 2016 (hors contributions au CAS- Pensions)
-
 <!-- tableau id=p053-t318 pages=53 -->
-Tableau n° 26 :  Coûts annuels supplémentaires liés aux protocoles de 2016 (hors contributions au CAS- Pensions)
+- **Titre** : Tableau n° 26 :  Coûts annuels supplémentaires liés aux protocoles de 2016 (hors contributions au CAS- Pensions)
 
 | En M€ | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | Coût cumulé en 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1205,9 +1156,9 @@ Tableau n° 26 :  Coûts annuels supplémentaires liés aux protocoles de 2016 (
 | Dont coûts hors PPCR | 3,1 | 12,6 | 27,9 | 23,9 | 41,5 | 2,5 | 0,5 | 112,0 |
 | Dont coûts PPCR | 1,3 | 58,3 | / | 36,3 | 55,6 | 5 | / | 156,5 |
 | Total | 7,9 | 135,0 | 55,1 | 109,8 | 149,0 | 11,4 | 1,9 | 470,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après responsables de programme
+- **Source** : Cour des comptes d’après responsables de programme
+<!-- /tableau -->
 
 La Cour relève la prépondérance des mesures indemnitaires au sein du coût des protocoles de 2016. De plus, ceux-ci prévoient des avancements massifs par repyramidage des corps, augmentant mécaniquement la part des gradés les plus élevés.
 
@@ -1222,10 +1173,8 @@ Des mesures complémentaires de revalorisation, prévues par le protocole, sont 
 
 ##### Tableau n° 27 : Coût annuel supplémentaire du protocole de 2018 (*)
 
-##### (hors contributions au CAS- Pensions)
-
 <!-- tableau id=p054-t431 pages=54 -->
-(hors contributions au CAS- Pensions)
+- **Titre** : (hors contributions au CAS- Pensions)
 
 | En M€ | 2019 | 2020 | 2021 | Coût cumulé en 2021 |
 | --- | --- | --- | --- | --- |
@@ -1237,9 +1186,9 @@ Des mesures complémentaires de revalorisation, prévues par le protocole, sont 
 | › Revalorisation ISSP | 9,0 | 0,1 | 0,1 | 9,2 |
 | Total | 137,8 | 98,0 | 4,3 | 240,1 |
 | Dont mesures conditionnelles | 31,2 | 96,6 | 3,4 | 131,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après la DEPAFI et la direction du budget (*) mesures conditionnelles comprises
+- **Source** : Cour des comptes d’après la DEPAFI et la direction du budget (*) mesures conditionnelles comprises
+<!-- /tableau -->
 
 Parallèlement à la mise en œuvre des protocoles de 2016 et 2018, la création de 10 000 emplois supplémentaires au cours de la période 2018-2022 est prévue, soit 7 500 emplois dans la police et 2 500 dans la gendarmerie74. Pour financer ces emplois et leurs coûts associés, les crédits de titre 2 (exécutés) de la mission ont progressé en 2018 de 246,8 M€ par rapport à 2017 (de 16 677,9 M€ à 16 924,7 M€). Ainsi, à coûts identiques, l’augmentation des emplois de la mission Sécurités pour 2019 nécessite un financement supplémentaire de près de 324 M€ (CAS- Pensions compris) par rapport à 201875.
 
@@ -1300,28 +1249,24 @@ Si les plans de renforcement des capacités ont bien été exécutés sur la pé
 <!-- p. 59 -->
 <!-- entete-page: 59 MISSION SECURITES -->
 
-##### Tableau n° 28 : Évolution des dépenses d’équipement de la police et de la gendarmerie nationales
-
 <!-- tableau id=p059-t206 pages=59 -->
-Tableau n° 28 :  Évolution des dépenses d’équipement de la police et de la gendarmerie nationales
+- **Titre** : Tableau n° 28 :  Évolution des dépenses d’équipement de la police et de la gendarmerie nationales
 
 | En CP et en M€ |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | Variation 2012/2018 | Variation 2017/2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total des | P152 | 63,9* | 85,1 | 92,7 | 128,0 | 184,7 | 178,2 | 148,1 | 131,8% | -16,9% |
 | dépenses | P176 | 68,5* | 85,2 | 104,3 | 130,1 | 186,8 | 193,9 | 186,0 | 171,5% | - 4,1% |
 | d’équipement | Total | 132,4 | 170,3 | 197,0 | 258,1 | 371,5 | 372,1 | 334,1 | 152,3% | -10,2% |
-<!-- /tableau -->
 
-Sources : Responsables de programme * Données du rapport sur l’équipement des forces de l’ordre en l’absence de données transmises par les responsables de programme.
+- **Source** : Responsables de programme * Données du rapport sur l’équipement des forces de l’ordre en l’absence de données transmises par les responsables de programme.
+<!-- /tableau -->
 
 #### 2.1.2 Un infléchissement de l’effort d’équipement, plus marqué pour la gendarmerie que pour la police
 
 En 2018, les dépenses d’équipement ont représenté 2,6 % des dépenses totales (hors CAS Pensions) des programmes 152- Gendarmerie nationale et 176- Police nationale, contre 3 % en 2017.  Ce ratio recule pour la deuxième année consécutive, alors que la part des crédits d’équipement dans l’ensemble des dépenses des deux programmes n’avait cessé d’augmenter depuis le début 2012, où elle s’établissait à 1,2 %.
 
-##### Tableau n° 29 : Part respective des dépenses d’équipement dans les crédits de la police et de la gendarmerie (hors CAS Pensions)
-
 <!-- tableau id=p059-t467 pages=59 -->
-Tableau n° 29 :  Part respective des dépenses d’équipement dans les crédits de la police et de la gendarmerie (hors CAS Pensions)
+- **Titre** : Tableau n° 29 :  Part respective des dépenses d’équipement dans les crédits de la police et de la gendarmerie (hors CAS Pensions)
 
 | En CP et en M€ |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1330,9 +1275,9 @@ Tableau n° 29 :  Part respective des dépenses d’équipement dans les crédit
 | P 176 | Crédits du P176 (hors CAS Pensions) | 6 626,9 | 6 632,8 | 6 644,5 | 6 838,6 | 7 045,8 | 7 281,8 | 7 511,5 |
 |  | Ratio dépenses d’équipement/crédits police | 1,0% | 1,3% | 1,6% | 1,9% | 2,7% | 2,7% | 2,5% |
 |  | Moyenne | 1,2% | 1,5% | 1,7% | 2,2% | 3,1% | 3,0% | 2,6% |
-<!-- /tableau -->
 
-Sources : Cour des comptes d’après RAP 2012 à 2017 et responsables de programmes.
+- **Source** : Cour des comptes d’après RAP 2012 à 2017 et responsables de programmes.
+<!-- /tableau -->
 
 Jusqu’en 2017, l’effort d’équipement de la gendarmerie nationale, soit 3,4 % des dépenses du programme, apparaît plus prononcé que celui de la police (2,7 %). L’exercice 2018 marque un infléchissement de cette tendance, les dépenses d’équipement de la gendarmerie passant de 3,4 % à
 
@@ -1345,10 +1290,8 @@ Jusqu’en 2017, les dépenses d’équipement rapportées aux effectifs86 sont 
 
 La hausse des dépenses d’équipement entre 2012 et 2017 concerne toutes les catégories de matériel. Le ralentissement de l’effort d’équipement en 2018 se traduit par une diminution de ces différentes dépenses, à l’exception des postes « habillement » s’agissant de la gendarmerie nationale et « véhicules » pour la police nationale.
 
-##### Tableau n° 30 : Structure des dépenses d’équipement de la police et de la gendarmerie nationales87
-
 <!-- tableau id=p060-t376 pages=60 -->
-Tableau n° 30 :  Structure des dépenses d’équipement de la police et de la gendarmerie nationales87
+- **Titre** : Tableau n° 30 :  Structure des dépenses d’équipement de la police et de la gendarmerie nationales87
 
 | En CP et en M€ |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | Variation 2012/2018 | Variation 2017/2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1364,9 +1307,9 @@ Tableau n° 30 :  Structure des dépenses d’équipement de la police et de la 
 |  | P152 | 30,3 | 46,6 | 51,9 | 72,9 | 103,1 | 92,9 | 82,4 | 172% | - 11,3 % |
 | › Véhicules | P176 | 35,0* | 36,1* | 72,2 | 86,0 | 80,3 | 77,8 | 111,4 | 218% | 43,2% |
 |  | Total | 65,3 | 82,7 | 124,1 | 158,9 | 183,4 | 170,7 | 193,8 | 197% | 13,5% |
-<!-- /tableau -->
 
-Sources : Responsables de programme * Données du rapport sur l’équipement des forces de l’ordre en l’absence de données transmises par les responsables de programme.
+- **Source** : Responsables de programme * Données du rapport sur l’équipement des forces de l’ordre en l’absence de données transmises par les responsables de programme.
+<!-- /tableau -->
 
 [^86]: 86 Ont été intégrés dans le périmètre, pour la gendarmerie nationale, les corps des officiers et sous-officiers ainsi que les gendarmes adjoints volontaires ; pour la police nationale, les corps de commandement, de conception et de direction et d’encadrement et d’application, ainsi que les adjoints de sécurité. 87 La différence qui peut exister entre les données de la présente note d’exécution budgétaire et celles de la communication au Sénat de mai 2018 sur « l’équipement des forces de l’ordre » s’explique par la prise en compte de périmètres différents. Elle ne remet pas en cause le sens de l’analyse qui est faite de ces données.
 
@@ -1418,18 +1361,16 @@ Le budget spécial donne lieu à un remboursement, pris en charge par le program
 
 Sur le périmètre de la mission Sécurités, la masse salariale de la préfecture de police (calculée pour les services placés sous l’autorité fonctionnelle du préfet de police) s’élevait en 2018 à 1 276,7 M€, soit près de 20 % des crédits de titre 2 du programme 176- Police nationale (hors CAS).
 
-##### Tableau n° 31 : Exécution des crédits de personnel de la préfecture de police (hors contribution au CAS- Pensions)
-
 <!-- tableau id=p064-t384 pages=64 -->
-Tableau n° 31 :  Exécution des crédits de personnel de la préfecture de police (hors contribution au CAS- Pensions)
+- **Titre** : Tableau n° 31 :  Exécution des crédits de personnel de la préfecture de police (hors contribution au CAS- Pensions)
 
 | En CP en M€ | 2017 | 2018 | Évolution |
 | --- | --- | --- | --- |
 | Préfecture de police | 1 176,3 | 1 276,7 | 8,5 % |
 | Programme 176 | 6 144,9 | 6 316,6 | 2,8 % |
-<!-- /tableau -->
 
-Sources : DRCPN et CHORUS
+- **Source** : DRCPN et CHORUS
+<!-- /tableau -->
 
 La préfecture de police compte plus de 30 000 ETPT, soit environ 20 % des emplois consommés par le programme 176- Police nationale en 2018.
 
@@ -1438,18 +1379,16 @@ La préfecture de police compte plus de 30 000 ETPT, soit environ 20 % des emplo
 <!-- p. 65 -->
 <!-- entete-page: 65 MISSION SECURITES -->
 
-##### Tableau n° 32 : Effectifs de la préfecture de police de Paris au 31/12
-
 <!-- tableau id=p065-t194 pages=65 -->
-Tableau n° 32 :  Effectifs de la préfecture de police de Paris au 31/12
+- **Titre** : Tableau n° 32 :  Effectifs de la préfecture de police de Paris au 31/12
 
 | En ETPT | 2017 | 2018 | Évolution |
 | --- | --- | --- | --- |
 | Préfecture de police | 30 496 | 30 276 | -0,7 % |
 | Programme 176 | 148 116 | 147 563 | -04 % |
-<!-- /tableau -->
 
-Source : DRCPN
+- **Source** : DRCPN
+<!-- /tableau -->
 
 Malgré des effectifs stables, l’évolution 2017-2018 des dépenses de rémunération de la préfecture de police apparaît dynamique. Elle est plus soutenue que la croissance de l’ensemble des dépenses du programme 176-Police nationale, dont les effectifs diminuent pourtant plus légèrement. La préfecture de police contribue ainsi à la dégradation de la soutenabilité de la mission, obérée par l’évolution des dépenses de rémunération (cf. supra).
 
@@ -1494,10 +1433,8 @@ Le projet annuel de performance pour 2018 recense six dépenses fiscales pour un
 
 L’exonération d’impôt sur les revenus de l’indemnité journalière d’absence temporaire (IJAT) versée aux personnels des compagnies républicaines de sécurité et aux gendarmes mobiles figure désormais dans le projet annuel de performance, comme le recommandait la Cour au titre de la note d’exécution budgétaire pour 2017103.
 
-##### Tableau n° 33 : Évolution des dépenses fiscales de la mission Sécurités
-
 <!-- tableau id=p068-t281 pages=68-69 -->
-Tableau n° 33 : Évolution des dépenses fiscales de la mission Sécurités
+- **Titre** : Tableau n° 33 : Évolution des dépenses fiscales de la mission Sécurités
 
 |  | Nature | N° de dépense | Fondement | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1530,9 +1467,9 @@ Tableau n° 33 : Évolution des dépenses fiscales de la mission Sécurités
 | --- | --- | --- | --- | --- | --- |
 | Part de la dépense totale de la mission (CP) | 0,52 | 0,53 | 0,59 | 0,65 | 0,66 |
 | Total (en M€) | 94 | 97 | 110 | 127 | 131 |
-<!-- /tableau -->
 
-Sources : rapports annuels de performance 2014 à 2017 et projet annuel de performance 2018 de la mission Sécurités * Dépense fiscale qualifiée de subsidiaire pour le programme.
+- **Source** : rapports annuels de performance 2014 à 2017 et projet annuel de performance 2018 de la mission Sécurités * Dépense fiscale qualifiée de subsidiaire pour le programme.
+<!-- /tableau -->
 
 Il n’a pas été remédié à l’erreur de base juridique, déjà relevée lors de l’examen de l’exécution budgétaire de 2016 et 2017, affectant le calcul de la dépense fiscale n°120-127 « Exonération des indemnités versées aux réservistes en période d'instruction, aux personnes accomplissant un service civique ou une autre forme de volontariat », dont l’assiette ne comprend précisément pas les indemnités versées aux réservistes de la gendarmerie nationale107.
 
@@ -1564,25 +1501,21 @@ Créée en octobre 2018112, l’ANSC est chargée d’assurer la conception, le 
 
 Parmi ces organismes, l’ENSP et l’ENSOSP sont soumis à un plafond d’emplois113, qui est respecté. Exempté au titre de l’exercice 2018, le plafond d’emploi de l’ANSC est fixé à 12 ETPT pour 2019. Les effectifs de l’INPS, en croissance par rapport à 2017114, ainsi que la masse salariale correspondante sont supportés par le programme 176- Police nationale.
 
-##### Tableau n° 34 : Exécution des plafonds d’emplois
-
 <!-- tableau id=p072-t347 pages=72 -->
-Tableau n° 34 : Exécution des plafonds d’emplois
+- **Titre** : Tableau n° 34 : Exécution des plafonds d’emplois
 
 | En ETPT | Exécution 2017 | Plafond 2018 | Exécution 2018 |
 | --- | --- | --- | --- |
 | ENSP | 246 | 267 | 258 |
 | ENSOSP | 184 | 204 | 198 |
-<!-- /tableau -->
 
-Sources : responsables de programmes
+- **Source** : responsables de programmes
+<!-- /tableau -->
 
 Au total, le budget alloué à ces organismes progresse de 11,3 % par rapport à 2017, de 36,0 M€ à 40,1 M€.
 
-##### Tableau n° 35 : Subventions attribuées
-
 <!-- tableau id=p072-t478 pages=72 -->
-Tableau n° 35 : Subventions attribuées
+- **Titre** : Tableau n° 35 : Subventions attribuées
 
 | En M€ | Exécution 2017 | Prévision 2018115 | Exécution 2018 |
 | --- | --- | --- | --- |
@@ -1590,9 +1523,9 @@ Tableau n° 35 : Subventions attribuées
 | INPS | 8,8 | 8,1 | 8,6 |
 | ENSOSP | 6,2 | 6,6 | 6,4 |
 | ANSC | n.a | n.a | 1,75 |
-<!-- /tableau -->
 
-Sources : responsables de programme
+- **Source** : responsables de programme
+<!-- /tableau -->
 
 [^112]: 112 Décret n° 2018-856 du 8 octobre 2018 portant création de l'Agence du numérique de la sécurité civile. 113 Pour l’ENSP, qui relève de la catégorie des opérateurs, le plafond d’emplois est fixé en loi de finances. Pour l’ENSOSP, l’autorisation d’emplois résulte d’une délibération du conseil d’administration. 114 Le nombre d’effectifs autorisés notifié à l’INPS s’établissait, comme en 2017, à 870 ETPT pour 2018. Au 31 décembre 2018, l’INPS comptait 853 effectifs réels pour une consommation mensuelle moyenne de 806 ETPT, contre 785 ETPT en 2017. 115 Réserve comprise.
 
@@ -1648,10 +1581,8 @@ L’intensification des activités de formation, dans un contexte de menace terr
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
 
-##### Tableau n° 36 : Évolution de quatre indicateurs de performance de la mission Sécurités
-
 <!-- tableau id=p076-t218 pages=76 -->
-Tableau n° 36 :  Évolution de quatre indicateurs de performance de la mission Sécurités
+- **Titre** : Tableau n° 36 :  Évolution de quatre indicateurs de performance de la mission Sécurités
 
 | N° | Prog. | Nature | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | Cible 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1659,9 +1590,9 @@ Tableau n° 36 :  Évolution de quatre indicateurs de performance de la mission 
 | 2.5 | P176 | Taux d’engagement des effectifs sur le terrain | 39,3 % | 39,6 % | 38,6 % | 38,3 % | 37,9 % | 37,2 % | 36,9 % | 36,8 %* | 41 % |
 | 2.1 | P161 | Taux de disponibilité des hélicoptères EC145 de la sécurité civile en base | na122 | na | 92,2 % | 92,9 % | 93,5 % | 93,0 % | 93,9 % | 94,5 % | 95,0 % |
 | 1.1 | P207 | Nombre de tués (France métropolitaine) | 3963 | 3653 | 3268 | 3384 | 3461 | 3477 | 3448 | 3 259 | En baisse |
-<!-- /tableau -->
 
-Sources : RAP 2013 à 2017, PAP 2018 et responsables de programme. * Donnée provisoire
+- **Source** : RAP 2013 à 2017, PAP 2018 et responsables de programme. * Donnée provisoire
+<!-- /tableau -->
 
 Indicateur emblématique du programme 207- Sécurité et éducation routières, le nombre de tués sur les routes en France métropolitaine atteint en 2018 un niveau inférieur à 2013, s’approchant de l’objectif affiché de moins de 3 000 tués. Cette diminution coïncide avec l’abaissement, au 1er juillet 2018, de la vitesse maximale autorisée de 90 à 80 km/h sur le réseau routier hors agglomération, sans séparateur central.
 
@@ -1688,10 +1619,8 @@ Les deux indicateurs de performance du programme 207- Sécurité et éducation r
 
 78 COUR DES COMPTES
 
-#### Annexe n° 1 : Évolution 2016-2018 de l’exécution de la mission Sécurités par programme et par titre
-
 <!-- tableau id=p078-t158 pages=78 -->
-Annexe n° 1 :  Évolution 2016-2018 de l’exécution de la mission Sécurités par programme et par titre
+- **Titre** : Annexe n° 1 :  Évolution 2016-2018 de l’exécution de la mission Sécurités par programme et par titre
 
 |  |  | Exécution 2016 › AE | Exécution 2016 › CP | Exécution 2017 › AE | Exécution 2017 › CP | Exécution 2018 › AE | Exécution 2018 › CP | Montants ouverts en LFI › AE | Montants ouverts en LFI › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1713,9 +1642,9 @@ Annexe n° 1 :  Évolution 2016-2018 de l’exécution de la mission Sécurités
 | › | Titre 7 | - | - | - | - | 1 632 | - | - | - |
 |  | Σ HT2 | 31 594 174 | 31 912 545 | 35 118 656 | 35 332 838 | 38 280 016 | 38 636 897 | 39 829 233 | 39 829 233 |
 | Total P207 |  | 31 594 174 | 31 912 545 | 35 118 656 | 35 332 838 | 38 280 016 | 38 636 897 | 39 829 233 | 39 829 233 |
-<!-- /tableau -->
 
-Source : CHORUS
+- **Source** : CHORUS
+<!-- /tableau -->
 
 <!-- p. 79 -->
 
@@ -1743,18 +1672,16 @@ Source : CHORUS
 | › | Σ HT2 | 1 089 300 992 | 1 119 865 501 | 1 223 681 267 | 1 136 950 018 | 1 408 012 146 | 1 194 937 337 | 1 472 401 387 | 1 186 279 295 |
 | Total P176 |  | 9 927 212 585 | 9 957 776 497 | 10 397 932 495 | 10 311 200 497 | 10 808 820 224 | 10 595 745 415 | 10 841 918 995 | 10 555 796 903 |
 | Total mission Sécurités |  | 18 868 004 482 | 18 752 153 799 | 19 760 303 905 | 19 507 840 760 | 20 531 852 072 | 19 884 464 274 | 20 616 173 356 | 19 752 902 674 |
-<!-- /tableau -->
 
-Source : CHORUS
+- **Source** : CHORUS
+<!-- /tableau -->
 
 <!-- p. 80 -->
 
 80 COUR DES COMPTES
 
-#### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
-
 <!-- tableau id=p080-t232 pages=80 -->
-Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
+- **Titre** : Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
 
 | N° 2017 | Recommandation formulée au sein de la note d’exécution budgétaire 2017 | Réponse de l’administration | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- |
@@ -1767,7 +1694,7 @@ Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution 
 81
 
 <!-- tableau id=p081-t176 pages=81 -->
-81 MISSION SECURITES
+- **Titre** : 81 MISSION SECURITES
 
 |  |  | spécifiques. Le maintien de la gratuité se justifie notamment dans le cadre de la politique française de coopération policière européenne et internationale, ainsi que dans le cadre du déploiement de la coordination nationale du renseignement et de la lutte contre le terrorisme. |  |
 | --- | --- | --- | --- |

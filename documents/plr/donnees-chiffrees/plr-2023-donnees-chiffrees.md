@@ -21,10 +21,8 @@ reutilisation:
 errata: []
 ---
 
-# Annexe1-Etat_AE-2023
-
 <!-- tableau id=p001-t001 feuille=Annexe1-Etat_AE-2023 plage=A1:M183 -->
-Annexe1-Etat_AE-2023
+- **Titre** : Annexe1-Etat_AE-2023
 
 | Mission | Programme | Titre | LFI | LFR | Report_N-1 | Mvts_reglementaires | FDC_et_ADP | Fongibilite_asymetrique | Total_AE_Ouvertes | AE_Consommees | Modif_Ouvertures | Modif_Annulations |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -212,10 +210,8 @@ Annexe1-Etat_AE-2023
 | Travail et emploi | Conception, gestion et évaluation des politiques de l'emploi et du travail - 155 | Autres titres - Autres dépenses | 103652625 | -8820000 | 7304675,18 | 8357076 | 9714522,8 | 0 | 120208899 | 106100768,3 | 0 | 8317631,73 |
 <!-- /tableau -->
 
-# Annexe1-Etat_AE_CP-2023
-
 <!-- tableau id=p002-t001 feuille=Annexe1-Etat_AE_CP-2023 plage=A1:E34 -->
-Annexe1-Etat_AE_CP-2023
+- **Titre** : Annexe1-Etat_AE_CP-2023
 
 | Mission | AE_Ouvertes | AE_Consommees | CP_Ouverts | CP_Consommes |
 | --- | --- | --- | --- | --- |
@@ -254,10 +250,8 @@ Annexe1-Etat_AE_CP-2023
 | › Travail et emploi | 21971458151 | 19846634632 | 22040304503 | 20940116708 |
 <!-- /tableau -->
 
-# Annexe1-Etat_CP-2023
-
 <!-- tableau id=p003-t001 feuille=Annexe1-Etat_CP-2023 plage=A1:N186 -->
-Annexe1-Etat_CP-2023
+- **Titre** : Annexe1-Etat_CP-2023
 
 | Mission | Programme | Titre | LFI | LFR | Report_N-1 | Mvts_reglementaires | FDC_et_ADP | Fongibilite_asymetrique | Total_CP_Ouverts | Depenses_constatees | Modif_Ouvertures | Modif_Annulations | Report_N+1 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -448,10 +442,8 @@ Annexe1-Etat_CP-2023
 | Travail et emploi | Conception, gestion et évaluation des politiques de l'emploi et du travail - 155 | Autres titres - Autres dépenses | 98116413 | -9480000 | 13786833 | 8361740 | 9714522,8 | 0 | 120499508,8 | 106528834,6 | 0 | 2792834,18 | 11177840 |
 <!-- /tableau -->
 
-# Annexe1-Etat_FDC_ADP-2023
-
 <!-- tableau id=p004-t001 feuille=Annexe1-Etat_FDC_ADP-2023 plage=A1:G98 -->
-Annexe1-Etat_FDC_ADP-2023
+- **Titre** : Annexe1-Etat_FDC_ADP-2023
 
 | Mission | Programme | Titre | AE_Previson | AE_Credits_rattaches | CP_Previson | CP_Credits_rattaches |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -554,10 +546,8 @@ Annexe1-Etat_FDC_ADP-2023
 | Travail et emploi | Conception, gestion et évaluation des politiques de l'emploi et du travail - 155 | Autres titres | 8000000 | 9714522,8 | 8000000 | 9714522,8 |
 <!-- /tableau -->
 
-# Annexe1-Etat_Recettes-2023
-
 <!-- tableau id=p005-t001 feuille=Annexe1-Etat_Recettes-2023 plage=A1:H607 -->
-Annexe1-Etat_Recettes-2023
+- **Titre** : Annexe1-Etat_Recettes-2023
 
 | Categorie | Section | Ligne_prevision | Ligne_d'execution | LFI | LFR | Total_prevision | Total_recouvrement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1169,10 +1159,8 @@ Annexe1-Etat_Recettes-2023
 | Prélèvements sur les recettes de l'État | 32 - Prélèvements sur les recettes de l'État au profit de l'Union européenne | 3201 - Prélèvement sur les recettes de l'État au profit du budget de l'Union européenne | 320104 - Prélèvement sur les recettes de l’État au titre de la contribution déchets plastiques non recyclés | 0 | 0 | 0 | -1564210080 |
 <!-- /tableau -->
 
-# Annexe1-Etat_Titre_Cat-2023
-
 <!-- tableau id=p006-t001 feuille=Annexe1-Etat_Titre_Cat-2023 plage=A1:E866 -->
-Annexe1-Etat_Titre_Cat-2023
+- **Titre** : Annexe1-Etat_Titre_Cat-2023
 
 | Mission | Programme | Titre | Categorie | Depenses |
 | --- | --- | --- | --- | --- |
@@ -2043,10 +2031,8 @@ Annexe1-Etat_Titre_Cat-2023
 | Travail et emploi | Conception, gestion et évaluation des politiques de l'emploi et du travail - 155 | Titre 6 | 64 | 959706,14 |
 <!-- /tableau -->
 
-# Annexe2-Dec_Auto-2023
-
 <!-- tableau id=p007-t001 feuille=Annexe2-Dec_Auto-2023 plage=A1:H13 -->
-Annexe2-Dec_Auto-2023
+- **Titre** : Annexe2-Dec_Auto-2023
 
 | Categorie | Compte | Auto._Initiales | Auto._Complementaires | Total_autorisations | Depenses_constatees | Ouvertures_en_LR | Annulations_en_LR |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2064,10 +2050,8 @@ Annexe2-Dec_Auto-2023
 | Comptes d’opérations monétaires | Pertes et bénéfices de change | 175000000 | 0 | 175000000 | 46924845,4 | 0 | 0 |
 <!-- /tableau -->
 
-# Annexe2-Etat_AE-2023
-
 <!-- tableau id=p008-t001 feuille=Annexe2-Etat_AE-2023 plage=A1:N38 -->
-Annexe2-Etat_AE-2023
+- **Titre** : Annexe2-Etat_AE-2023
 
 | Mission | Programme | Titre | LFI | LFR | Report_N-1 | Mvts_reglementaires | FDC_et_ADP | Fongibilite_asymetrique | Total_AE_Ouvertes | AE_Consommees | Modif_Ouvertures | Modif_Annulations | Report_N+1 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2110,10 +2094,8 @@ Annexe2-Etat_AE-2023
 | Prêts et avances à divers services de l'État ou organismes gérant des services publics | Prêts et avances à des services de l'État - 824 | Autres titres - Autres dépenses | 256619989 | 0 | 0 | 0 | 0 | 0 | 256619989 | 50000000 | 0 | 206619989 | 0 |
 <!-- /tableau -->
 
-# Annexe2-Etat_Comptable-2023
-
 <!-- tableau id=p009-t001 feuille=Annexe2-Etat_Comptable-2023 plage=A1:J27 -->
-Annexe2-Etat_Comptable-2023
+- **Titre** : Annexe2-Etat_Comptable-2023
 
 | Categorie | Mission | BE_Debit | BE_Credit | OP_Depenses | OP_Recettes | APU_Pertes | APU_Profits | BS_Debit | BS_Credit |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2145,10 +2127,8 @@ Annexe2-Etat_Comptable-2023
 | Compte d'opérations monétaires | Pertes et bénéfices de change | 102453040,7 | 0 | 46924845,4 | 16294075,74 | 0 | 0 | 133083810,4 | 0 |
 <!-- /tableau -->
 
-# Annexe2-Etat_CP-2023
-
 <!-- tableau id=p010-t001 feuille=Annexe2-Etat_CP-2023 plage=A1:N41 -->
-Annexe2-Etat_CP-2023
+- **Titre** : Annexe2-Etat_CP-2023
 
 | Mission | Programme | Titre | LFI | LFR | Report_N-1 | Mvts_reglementaires | FDC_et_ADP | Fongibilite_asymetrique | Total_CP_Ouverts | Depenses_constatees | Modif_Ouvertures | Modif_Annulations | Report_N+1 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2194,10 +2174,8 @@ Annexe2-Etat_CP-2023
 | Prêts et avances à divers services de l'État ou organismes gérant des services publics | Prêts et avances à des services de l'État - 824 | Autres titres - Autres dépenses | 256619989 | 0 | 0 | 0 | 0 | 0 | 256619989 | 50000000 | 0 | 206619989 | 0 |
 <!-- /tableau -->
 
-# Annexe2-Etat_Recouvt-2023
-
 <!-- tableau id=p011-t001 feuille=Annexe2-Etat_Recouvt-2023 plage=A1:G470 -->
-Annexe2-Etat_Recouvt-2023
+- **Titre** : Annexe2-Etat_Recouvt-2023
 
 | Categorie | Compte | Section | Ligne_de_prevision | Ligne_d'execution | Total_des_evaluations | Recouvrements_effectues |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2672,10 +2650,8 @@ Annexe2-Etat_Recouvt-2023
 | Compte d'opérations monétaires | Pertes et bénéfices de change | Pertes et bénéfices de change - 953 | Recettes - 95310 | Gains de change sur opérations de fonctionnement et d'investissement - 953102 | 0 | 4691638,4 |
 <!-- /tableau -->
 
-# AnnexeSec-Fonc-2023
-
 <!-- tableau id=p012-t001 feuille=AnnexeSec-Fonc-2023 plage=A1:D19 -->
-AnnexeSec-Fonc-2023
+- **Titre** : AnnexeSec-Fonc-2023
 
 | Rubrique | Categorie_de_depense_ou_de_recette | Libelle_depense_ou_recette | Montant |
 | --- | --- | --- | --- |
@@ -2699,10 +2675,8 @@ AnnexeSec-Fonc-2023
 | › Recettes 2023 | Déficit de la section de fonctionnement | Déficit de la section de fonctionnement | 142498723914,76 |
 <!-- /tableau -->
 
-# AnnexeSec-Invest-2023
-
 <!-- tableau id=p013-t001 feuille=AnnexeSec-Invest-2023 plage=A1:D10 -->
-AnnexeSec-Invest-2023
+- **Titre** : AnnexeSec-Invest-2023
 
 | Rubrique | Categorie_de_depense_ou_de_recette | Libelle_depense_ou_recette | Montant_de_l'exercice |
 | --- | --- | --- | --- |
@@ -2717,10 +2691,8 @@ AnnexeSec-Invest-2023
 | Recettes 2023 | 2. Ressources d'emprunts | Autres ressources de financement | 44625262146,02 |
 <!-- /tableau -->
 
-# BACEA-Bilan-2023
-
 <!-- tableau id=p014-t001 feuille=BACEA-Bilan-2023 plage=A1:I28 -->
-BACEA-Bilan-2023
+- **Titre** : BACEA-Bilan-2023
 
 | Categorie_du_bilan | Poste_comptable | Agregat_comptable | Sous-agregat_comptable | Montant_brut_N | Amortissement_et_depreciations_N | Montant_net_N | Montant_net_N-1 | Montant_net_N-2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2786,7 +2758,7 @@ Modifications_d'autorisations_d'engagement_a_demander_dans_le_projet_de_loi_rela
 Modifications_d'autorisations_d'engagement_a_demander_dans_le_projet_de_loi_relative_aux_resultats_de_la_gestion_et_portant_approbation_des_comptes_de_l'annee_(annulations)
 
 <!-- tableau id=p015-t002 feuille=BACEA-Dev_AEN-2023 plage=A2:P14 -->
-Autorisations_reportees_a_N+1_
+- **Titre** : Autorisations_reportees_a_N+1_
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2836,7 +2808,7 @@ Modifications_de_credits_de_paiement_a_demander_dans_le_projet_de_loi_relative_a
 Modifications_de_credits_de_paiement_a_demander_dans_le_projet_de_loi_relative_aux_resultats_de_la_gestion_et_portant_approbation_des_comptes_de_l'annee_(annulations)
 
 <!-- tableau id=p016-t002 feuille=BACEA-Dev_CPN-2023 plage=A2:O17 -->
-Credits_reportes_a_N+1_
+- **Titre** : Credits_reportes_a_N+1_
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2858,10 +2830,8 @@ Credits_reportes_a_N+1_
 | Sans objet | (IX) A déduire : Fonds de concours et ADP (**) | 0,00 | 0,00 | 0,00 | 45 330 494,77 | 0,00 | 0,00 | 45 330 494,77 | 23 063 396,46 | 0,00 | 23 063 396,46 | 0,00 | 51 066,31 | 22 216 032,00 |
 <!-- /tableau -->
 
-# BACEA-Pres_Bud-2023
-
 <!-- tableau id=p017-t001 feuille=BACEA-Pres_Bud-2023 plage=A1:D22 -->
-BACEA-Pres_Bud-2023
+- **Titre** : BACEA-Pres_Bud-2023
 
 | Rubrique | Section | Libelle | Montant_de_l'exercice |
 | --- | --- | --- | --- |
@@ -2888,10 +2858,8 @@ BACEA-Pres_Bud-2023
 | › Dette | Trésorerie et dette | Encours de dette au 31/12/2022 (E) | 2 709 830 523,27 |
 <!-- /tableau -->
 
-# BACEA-Recettes-2023
-
 <!-- tableau id=p018-t001 feuille=BACEA-Recettes-2023 plage=A1:I26 -->
-BACEA-Recettes-2023
+- **Titre** : BACEA-Recettes-2023
 
 | Type | Numeros_des_lignes | Libelle_operation | Eval._Initiale_des_recettes_en_LFI_(=A) | Modification_de_l'eval._des_recettes_en_LFR/LFG_(=B) | Total_de_l'eval._Des_recettes_(AB=A+B) | Produits_nets_constates_(=C) | Excedent_des_produits_constates_sur_les_eval._(=C-AB) | Excedant_des_eval._Sur_les_produits_constates_(=AB-C) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2922,10 +2890,8 @@ BACEA-Recettes-2023
 | Fonds de concours et ADP | Sans objet | (II) Fonds de concours et ADP | 0,00 | 0,00 | 0,00 | 30 693 661,77 | 0,00 | 0,00 |
 <!-- /tableau -->
 
-# BACEA-Resultat-2023
-
 <!-- tableau id=p019-t001 feuille=BACEA-Resultat-2023 plage=A1:F61 -->
-BACEA-Resultat-2023
+- **Titre** : BACEA-Resultat-2023
 
 | Poste_comptable | Agregat_comptable | Sous-agregat_comptable | Montant_N | Montant_N-1 | Montant_N-2 |
 | --- | --- | --- | --- | --- | --- |
@@ -2991,10 +2957,8 @@ BACEA-Resultat-2023
 | Produits | 778 - AUTRES PRODUITS EXCEPTIONNELS | (V) Total de 778 - AUTRES PRODUITS EXCEPTIONNELS | 1937675,65 | 1655862,58 | 1213969,2 |
 <!-- /tableau -->
 
-# BAPOIA-Bilan-2023
-
 <!-- tableau id=p020-t001 feuille=BAPOIA-Bilan-2023 plage=A1:H27 -->
-BAPOIA-Bilan-2023
+- **Titre** : BAPOIA-Bilan-2023
 
 | Categorie_du_bilan | Poste_comptable | Agregat_comptable | Montant_brut_N | Amortissement_et_depreciations_N | Montant_net_N | Montant_net_N-1 | Montant_net_N-2 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3026,10 +2990,8 @@ BAPOIA-Bilan-2023
 | Situation nette | SITUATION NETTE | Soldes des opérations de l'exercice | Sans objet | Sans objet | 53251142,25 | 59900607,47 | 79407094,02 |
 <!-- /tableau -->
 
-# BAPOIA-CDR-2023
-
 <!-- tableau id=p021-t001 feuille=BAPOIA-CDR-2023 plage=A1:F33 -->
-BAPOIA-CDR-2023
+- **Titre** : BAPOIA-CDR-2023
 
 | Poste_comptable | Agregat_comptable | Sous-agregat_comptable | Montant_N | Montant_N-1 | Montant_N-2 |
 | --- | --- | --- | --- | --- | --- |
@@ -3067,10 +3029,8 @@ BAPOIA-CDR-2023
 | Produits | PRODUITS REGALIENS NETS | Amendes et autres pénalités | 0,00 | 0,00 | 0,00 |
 <!-- /tableau -->
 
-# BAPOIA-Pres_Bud-2023
-
 <!-- tableau id=p022-t001 feuille=BAPOIA-Pres_Bud-2023 plage=A1:D20 -->
-BAPOIA-Pres_Bud-2023
+- **Titre** : BAPOIA-Pres_Bud-2023
 
 | Rubrique | Section_de_depense_ou_de_recette | Libelle | Montant_de_l'exercice |
 | --- | --- | --- | --- |
@@ -3095,10 +3055,8 @@ BAPOIA-Pres_Bud-2023
 | Dette | Trésorerie et dette | Encours de dette au 31/12/2022 (E) | 0,00 |
 <!-- /tableau -->
 
-# BAPOIA-Recettes-2023
-
 <!-- tableau id=p023-t001 feuille=BAPOIA-Recettes-2023 plage=A1:I10 -->
-BAPOIA-Recettes-2023
+- **Titre** : BAPOIA-Recettes-2023
 
 | Type | Numeros_des_lignes | Libelle_operation | Eval._Initiale_des_recettes_en_LFI_(=A) | Modification_de_l'eval._des_recettes_en_LFR/LFG_(=B) | Total_de_l'eval._Des_recettes_(AB=A+B) | Produits_nets_constates_(=C) | Excedent_des_produits_constates_sur_les_eval._(=C-AB) | Excedant_des_eval._Sur_les_produits_constates_(=AB-C) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3136,7 +3094,7 @@ Modifications_d'autorisations_d'engagement_a_demander_dans_le_projet_de_loi_rela
 Modifications_d'autorisations_d'engagement_a_demander_dans_le_projet_de_loi_relative_aux_resultats_de_la_gestion_et_portant_approbation_des_comptes_de_l'annee_(annulations)
 
 <!-- tableau id=p024-t002 feuille=BAPOIA-Synt_AE-2023 plage=A2:K13 -->
-Autorisations_reportees_a_N+1
+- **Titre** : Autorisations_reportees_a_N+1
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3181,7 +3139,7 @@ Modifications_de_credits_de_paiement_a_demander_dans_le_projet_de_loi_relative_a
 Modifications_de_credits_de_paiement_a_demander_dans_le_projet_de_loi_relative_aux_resultats_de_la_gestion_et_portant_approbation_des_comptes_de_l'annee_(annulations)
 
 <!-- tableau id=p025-t002 feuille=BAPOIA-Synt_CP-2023 plage=A2:M14 -->
-Credits_reportes_a_N+1
+- **Titre** : Credits_reportes_a_N+1
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3200,10 +3158,8 @@ Credits_reportes_a_N+1
 | 624 - Pilotage et ressources humaines | (V) Fonds de concours | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 <!-- /tableau -->
 
-# ListDepFisc-PLRN-2023
-
 <!-- tableau id=p026-t001 feuille=ListDepFisc-PLRN-2023 plage=A1:O468 -->
-ListDepFisc-PLRN-2023
+- **Titre** : ListDepFisc-PLRN-2023
 
 | Numero_de_depense_fiscale | Libelle_de_la_depense_fiscale | Impot | Mission_principale | Numero_de_programme_principal | Libelle_de_programme_principal | Mission_subsidiaire_n°1 | Numero_de_programme_subsidiaire_n°1 | Libelle_de_programme_subsidiaire_n°1 | Mission_subsidiaire_n°2 | Numero_de_programme_subsidiaire_n°2 | Libelle_de_programme_subsidiaire_n°2 | Montant_N-1_definitif_(millions) | Montant_N_initial_(millions) | Montant_N_actualise_(millions) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

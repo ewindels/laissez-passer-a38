@@ -244,10 +244,8 @@ Le programme « Prêts et avances pour le logement des agents de l’État » pe
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p015-t255 pages=15 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2016 |
 | --- | --- | --- |
@@ -255,10 +253,8 @@ Le programme « Prêts et avances pour le logement des agents de l’État » pe
 | Total | 485 000 |  |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p015-t398 pages=15 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2016 |
 | --- | --- | --- |
@@ -271,10 +267,8 @@ Le programme « Prêts et avances pour le logement des agents de l’État » pe
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p016-t255 pages=16 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2015 |
 | --- | --- | --- |
@@ -282,10 +276,8 @@ Le programme « Prêts et avances pour le logement des agents de l’État » pe
 | Total | 500 000 |  |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p016-t398 pages=16 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2015 |
 | --- | --- | --- |
@@ -296,10 +288,8 @@ Le programme « Prêts et avances pour le logement des agents de l’État » pe
 <!-- p. 17 -->
 <!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts et avances pour le logement des agents de l'État Programme n° 861 17 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p017-t237 pages=17 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Demandées pour 2016 | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Demandés pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -313,10 +303,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p018-t224 pages=18 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -411,10 +399,8 @@ au-delà de 2018 sur AE nouvelles en 2016
 
 Totaux 485 000
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
-
 <!-- tableau id=p019-t560 pages=19 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -428,10 +414,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
 
 ACTION N° 04 100,0 %
 
-### Avances aux agents de l'État à l'étranger pour la prise en location d'un logement
-
 <!-- tableau id=p020-t222 pages=20 -->
-Avances aux agents de l'État à l'étranger pour la prise en location d'un logement
+- **Titre** : Avances aux agents de l'État à l'étranger pour la prise en location d'un logement
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -439,10 +423,8 @@ Avances aux agents de l'État à l'étranger pour la prise en location d'un loge
 | Crédits de paiement |  | 485 000 | 485 000 |  |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p020-t338 pages=20 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -522,7 +504,7 @@ Les prêts pour le développement économique et social octroyés par le Comité
 ### INDICATEUR 1.1 Effet de levier sur les capitaux privés d'un prêt pour le développement économique et social
 
 <!-- tableau id=p023-t426 pages=23 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -547,7 +529,7 @@ La baisse progressive des dotations en 2015 et 2016 devrait limiter les prêts d
 ### INDICATEUR 1.2 Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
 <!-- tableau id=p024-t183 pages=24 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée | 2016 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -573,10 +555,8 @@ Le taux de pérennité de 100 % enregistré en 2013 et 2014 intervient dans un c
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p025-t255 pages=25 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2016 |
 | --- | --- | --- |
@@ -584,10 +564,8 @@ Le taux de pérennité de 100 % enregistré en 2013 et 2014 intervient dans un c
 | Total | 150 000 000 |  |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p025-t390 pages=25 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2016 |
 | --- | --- | --- |
@@ -600,10 +578,8 @@ Le taux de pérennité de 100 % enregistré en 2013 et 2014 intervient dans un c
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p026-t255 pages=26 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2015 |
 | --- | --- | --- |
@@ -611,10 +587,8 @@ Le taux de pérennité de 100 % enregistré en 2013 et 2014 intervient dans un c
 | Total | 200 000 000 |  |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p026-t390 pages=26 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2015 |
 | --- | --- | --- |
@@ -625,10 +599,8 @@ Le taux de pérennité de 100 % enregistré en 2013 et 2014 intervient dans un c
 <!-- p. 27 -->
 <!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts pour le développement économique et social Programme n° 862 27 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p027-t237 pages=27 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Demandées pour 2016 | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Demandés pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -642,10 +614,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p028-t224 pages=28 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -658,10 +628,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2015
-
 <!-- tableau id=p029-t187 pages=29 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2015
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -706,10 +674,8 @@ au-delà de 2018 sur AE nouvelles en 2016
 
 Totaux 150 000 000
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
-
 <!-- tableau id=p029-t564 pages=29 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
 
 | CP 2016 demandés sur AE nouvelles en 2016 / AE 2016 | CP 2017 sur AE nouvelles en 2016 / AE 2016 | CP 2018 sur AE nouvelles en 2016 / AE 2016 | CP au-delà de 2018 sur AE nouvelles en 2016 / AE 2016 |
 | --- | --- | --- | --- |
@@ -729,10 +695,8 @@ Par ailleurs, au 31 décembre 2014, le montant des engagements sur années anté
 
 ACTION N° 01 100,0 %
 
-### Prêts pour le développement économique et social
-
 <!-- tableau id=p030-t222 pages=30 -->
-Prêts pour le développement économique et social
+- **Titre** : Prêts pour le développement économique et social
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus en 2016 |
 | --- | --- | --- | --- | --- |
@@ -742,10 +706,8 @@ Prêts pour le développement économique et social
 
 Ce programme a pour finalité d’autoriser une participation publique ponctuelle au plan de financement d’une entreprise, par le moyen d’un prêt pour le développement économique et social, dans le cadre de l’accompagnement de sa restructuration financière et commerciale. Les prêts sont rémunérés. Ils s’intègrent dans un plan de financement comprenant, pour l’essentiel, des capitaux privés. Les prêts sont accordés par le Comité interministériel de restructuration industrielle (CIRI) et les comités départementaux d’examen des problèmes de financement des entreprises (CODEFI). Le pilotage de ce programme est effectué par la direction générale du Trésor, qui assure le secrétariat général du CIRI. Lorsqu’un CODEFI accorde un prêt à une entreprise, il adresse au secrétariat général du CIRI un dossier de mise en place du prêt et ce dernier indique en réponse si l’enveloppe disponible permet le financement du prêt. Le montant des autorisations d’engagement (AE) et des crédits de paiement (CP) ouverts a fortement augmenté à partir de 2013, pour atteindre près de 380 M€ de crédits disponibles en AE et en CP en 2014. En LFI 2015, le montant des AE et des CP ouverts était de 200 M€, sans report de crédits 2014. Pour l’année 2016, le retour progressif à des capacités d’intervention du FDES plus conformes au niveau antérieur à 2013 se poursuivrait, avec un montant de 150 M€ en AE et en CP, sans reports de crédits antérieurs.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p030-t522 pages=30 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -806,10 +768,8 @@ En 2013, il a été décidé de mettre en place un « Fonds de soutien à la fil
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p035-t255 pages=35 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2016 |
 | --- | --- | --- |
@@ -818,10 +778,8 @@ En 2013, il a été décidé de mettre en place un « Fonds de soutien à la fil
 | Total | 5 000 000 |  |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p035-t411 pages=35 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 7 Dépenses d’opérations financières | FDC et ADP attendus en 2016 |
 | --- | --- | --- |
@@ -835,10 +793,8 @@ En 2013, il a été décidé de mettre en place un « Fonds de soutien à la fil
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p036-t255 pages=36 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2015 |
 | --- | --- | --- |
@@ -847,10 +803,8 @@ En 2013, il a été décidé de mettre en place un « Fonds de soutien à la fil
 | Total | 0 |  |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p036-t410 pages=36 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action | Titre 7 Dépenses d’opérations financières | Prévisions FDC et ADP 2015 |
 | --- | --- | --- |
@@ -862,10 +816,8 @@ En 2013, il a été décidé de mettre en place un « Fonds de soutien à la fil
 <!-- p. 37 -->
 <!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts à la filière automobile Programme n° 863 37 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p037-t237 pages=37 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Demandées pour 2016 | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Demandés pour 2016 |
 | --- | --- | --- | --- | --- |
@@ -879,10 +831,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p038-t224 pages=38 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -896,10 +846,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2015
-
 <!-- tableau id=p039-t187 pages=39 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2015
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2015
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -944,10 +892,8 @@ au-delà de 2018 sur AE nouvelles en 2016
 
 Totaux 5 000 000
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
-
 <!-- tableau id=p039-t564 pages=39 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2016
 
 | CP 2016 demandés sur AE nouvelles en 2016 / AE 2016 | CP 2017 sur AE nouvelles en 2016 / AE 2016 | CP 2018 sur AE nouvelles en 2016 / AE 2016 | CP au-delà de 2018 sur AE nouvelles en 2016 / AE 2016 |
 | --- | --- | --- | --- |
@@ -963,10 +909,8 @@ Le montant des engagements sur années antérieures au 31 décembre 2013 ont ét
 
 ### ACTION N° 02
 
-### Prêts pour le soutien à l'innovation de la filière automobile
-
 <!-- tableau id=p040-t198 pages=40 -->
-Prêts pour le soutien à l'innovation de la filière automobile
+- **Titre** : Prêts pour le soutien à l'innovation de la filière automobile
 
 |  |
 | --- |
@@ -982,10 +926,8 @@ Prêts pour le soutien à l'innovation de la filière automobile
 
 Les prêts du fonds de soutien à la filière automobile visent à accompagner, sous forme de prêts non bonifiés, des investissements productifs destinés à moderniser l’outil industriel d’entreprises de la filière automobile. Les petites et moyennes entreprises (PME) et les entreprises de taille intermédiaire (ETI) constituent la cible prioritaire du dispositif. Un objectif de 2 à 3 projets par an entre 500 K€ et 3 M€ a été retenu. Cet objectif correspond à une enveloppe annuelle maximale de 5 M€ de prêt.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p040-t516 pages=40 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |

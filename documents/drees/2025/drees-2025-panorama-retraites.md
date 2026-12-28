@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: La DREES fait partie du Service statistique public piloté par l’Insee. -->
 
 ###### PANORAMAS DE LA DREES SOCIAL
 
@@ -141,7 +140,6 @@ D’autres sources ont également été mobilisées, telles que l’échantillon
 
 <!-- p. 9 -->
 <!-- entete-page: Vue d’ensemble -->
-<!-- pied-page: 8 Les retraités et les retraites > Édition 2025 > DREES -->
 
 Fin 2023, 17,2 millions de personnes vivant en France ou à l’étranger perçoivent une pension de retraite de droit direct d’au moins un régime français, soit 200 000 personnes de plus que fin 2022. Parmi elles, un quart sont polypensionnées. L’âge moyen conjoncturel de départ à la retraite continue d’augmenter et atteint 62 ans et 9 mois fin 2023. Premier poste de dépenses de la protection sociale, les pensions de vieillesse et de survie représentent 370 milliards d’euros, soit 13,1 % du produit intérieur brut. Tous régimes confondus, le montant mensuel moyen de la pension de droit direct des retraités résidant en France s’établit à 1 666 euros bruts et à 1 541 euros après prélèvements sociaux (1 692 euros en ajoutant l’éventuelle pension de réversion des retraitées et retraités veuves ou veufs). Le montant de la pension brute moyenne de droit direct augmente de 2,4 % en euros courants entre fin 2022 et fin 2023, mais diminue de 1,2 % en euros constants.
 
@@ -153,7 +151,6 @@ De nombreux retraités perçoivent des pen­ sions de retraite issues de plusieu
 
 <!-- p. 10 -->
 <!-- entete-page: Vue d’ensemble -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 9 -->
 
 ###### des retraités d’une pension de droit direct per­ çoivent une pension de cette caisse. Le régime
 
@@ -164,7 +161,7 @@ des salariés agricoles (Mutualité sociale agricole [MSA] salariés) verse des 
 ###### Tableau 1 Effectifs de retraités dans les principaux régimes au 31 décembre 2023
 
 <!-- tableau id=p010-t238 pages=10 -->
-En milliers
+- **Titre** : En milliers
 
 |  | Ensemble des retraités d’une pension de droit direct ou de droit dérivé | Retraités d’une pension de droit direct › Tous retraités percevant une pension de droit direct | Retraités d’une pension de droit direct › dont nouveaux retraités en 2023 | Retraités d’une pension de droit dérivé (réversion) › Tous retraités percevant une pension de droit dérivé | Retraités d’une pension de droit dérivé (réversion) › dont retraités percevant une pension de droit dérivé servie seule6 |
 | --- | --- | --- | --- | --- | --- |
@@ -188,7 +185,6 @@ En milliers
 
 <!-- p. 11 -->
 <!-- entete-page: Vue d’ensemble -->
-<!-- pied-page: 10 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### Le nombre de retraités d’une pension de droit direct continue d’augmenter
 
@@ -284,7 +280,6 @@ Champ > Personnes résidant en France, hors personnes qui ne liquideront aucun d
 
 <!-- p. 12 -->
 <!-- entete-page: Vue d’ensemble -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 11 -->
 
 En 2023, les femmes liquident leurs droits à la retraite en moyenne 8 mois après les hommes (à 63 ans et 1 mois, contre 62 ans et 5 mois). Glo­ balement, l’écart se réduit progressivement au fil des générations. Les femmes et les hommes nés dans la première moitié des années 1930 sont partis à la retraite avec 1 an et 9 mois d’écart, celles et ceux nés dans les années 1940 avec 1 an et 3 mois de décalage, et celles et ceux nés en
 
@@ -302,7 +297,6 @@ En 2023, la pension brute moyenne de droit direct des femmes retraitées résida
 
 <!-- p. 13 -->
 <!-- entete-page: Vue d’ensemble -->
-<!-- pied-page: 12 Les retraités et les retraites > Édition 2025 > DREES -->
 
 Même en tenant compte des pensions de réver­ sion, la retraite mensuelle moyenne des femmes (1 580 euros) demeure nettement inférieure (de 25 %) à celle des hommes (2 118 euros).
 
@@ -390,7 +384,6 @@ Note > Ces données excluent les personnes ayant perçu un versement forfaitaire
 
 <!-- p. 14 -->
 <!-- entete-page: Vue d’ensemble -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 13 -->
 
 Cette inflexion pourrait traduire, pour par­ tie au moins, les effets des réformes récentes des régimes de retraite (baisse du rendement des points dans les régimes complémentaires, hausse de la durée de référence pour une car­ rière complète dans les régimes de base, etc.) ou des politiques salariales (gel du point d’indice dans la fonction publique, etc.). Elle est en effet le plus marquée dans le régime de l’Agirc-Arrco et parmi les retraités ayant comme régime prin­ cipal un régime de la fonction publique. La baisse du montant moyen de la pension de droit direct tient aussi aux évolutions de car­ rière au fil des générations. En particulier, la part des hommes retraités et résidant en France ayant effectué une carrière complète diminue entre ceux nés en 1944 (80 %) et ceux nés en 1953 (72 %). Cette part continue en revanche d’augmenter entre les femmes appartenant à ces deux mêmes générations (de 52 % à 58 %).
 
@@ -442,16 +435,13 @@ Note > Les données relatives aux générations nées en 1954, 1955 et 1956 sont
 
 <!-- p. 15 -->
 <!-- entete-page: Vue d’ensemble -->
-<!-- pied-page: 14 Les retraités et les retraites > Édition 2025 > DREES -->
 
 dispositifs facultatifs, souscrits dans un cadre individuel (plan d’épargne retraite populaire [PERP], Préfon, etc.) ou dans un cadre profes­ sionnel (plan d’épargne pour la retraite collectif [Perco], contrat relevant de l’article 83 du CGI, contrat Madelin et contrat des exploitants agricoles pour les indépendants) [voir fiche 28]. À ces dispositifs s’ajoutent les nouveaux plans d’épargne retraite (PER) créés par la loi Pacte, commercialisés à partir du 1er octobre 2019 et qui, depuis, se sont fortement développés : PER individuel, PER d’entreprise collectif et PER d’entreprise obligatoire. À l’inverse des régimes publics légalement obli­ gatoires, dans lesquels les droits sont acquis par répartition3, les dispositifs de retraite sup­ plémentaire fonctionnent uniquement par capitalisation. Bien que les montants souscrits ou les prestations versées soient importants en montants absolus (tableau 2), ils représentent une part globalement faible par rapport à l’ensemble des masses financières relatives aux pensions de retraite. Les cotisations de retraite supplémentaire repré­ sentent ainsi 5 % de l’ensemble des cotisations (régimes publics légalement obligatoires et dis­ positifs facultatifs confondus). Elles ont augmenté d’environ 1,2  milliard d’euros en 2023, après une diminution en 2022. Hormis cette baisse ponctuelle en 2022, la hausse des cotisations est
 
 continue depuis 2019, en grande partie en raison de l’essor du PER individuel (voir tableau 1 de la fiche 29). Comme ces dispositifs montent encore en charge, les prestations qui y sont relatives sont encore plus faibles que les cotisations et repré­ sentent un peu plus de 2 % de l’ensemble des droits. La retraite supplémentaire est, enfin, iné­ galement répartie entre assurés. Les salariés des grandes entreprises ainsi que les non-salariés, dans une moindre mesure, en bénéficient en moyenne davantage que les autres assurés.
 
-###### Tableau 2 Cotisations et prestations relatives à la retraite supplémentaire en 2023
-
 <!-- tableau id=p015-t353 pages=15 -->
-Tableau 2  Cotisations et prestations relatives à la retraite supplémentaire en 2023
+- **Titre** : Tableau 2  Cotisations et prestations relatives à la retraite supplémentaire en 2023
 
 |  | Cotisations › Montant (en milliards d’euros) | Cotisations › Part dans l’ensemble (en %) | Prestations › Montant (en milliards d’euros) | Prestations › Part dans l’ensemble (en %) |
 | --- | --- | --- | --- | --- |
@@ -483,7 +473,6 @@ Tableau 2  Cotisations et prestations relatives à la retraite supplémentaire 
 
 <!-- p. 21 -->
 <!-- entete-page: Les effectifs de retraités -->
-<!-- pied-page: 20 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ### 01 de droit direct
 
@@ -499,12 +488,9 @@ Il est cependant moins soutenu qu’entre 2005 et 2010 (+2,6 % en moyenne annue
 
 <!-- p. 22 -->
 <!-- entete-page: Les effectifs de retraités de droit direct 01 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 21 -->
-
-###### Tableau 1 Effectifs de retraités de droit direct tous régimes
 
 <!-- tableau id=p022-t079 pages=22 -->
-Tableau 1  Effectifs de retraités de droit direct tous régimes
+- **Titre** : Tableau 1  Effectifs de retraités de droit direct tous régimes
 
 |  | Effectifs de retraités tous régimes (en milliers) Femmes Hommes Ensemble |  |  | Effectifs dans au moins un régime de base (en milliers) | Effectifs de retraités résidant en France (en milliers) Tous régimes Régimes de droit de base direct |  | Nombre moyen de pensions › par retraité Ensemble (régimes de base et complémentaires) | Nombre moyen de pensions › Régimes de base | Nombre moyen de pensions › Nombre de pensions servies (en milliers) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -550,7 +536,6 @@ En %
 
 <!-- p. 23 -->
 <!-- entete-page: 01 Les effectifs de retraités de droit direct -->
-<!-- pied-page: 22 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### De plus en plus de femmes retraitées de droit direct
 
@@ -644,7 +629,6 @@ Nouveaux retraités (échelle de gauche) Variation du nombre de retraités (éch
 
 <!-- p. 24 -->
 <!-- entete-page: Les effectifs de retraités de droit direct 01 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 23 -->
 
 ###### 85 % des retraités perçoivent une pension du régime général
 
@@ -688,16 +672,13 @@ Note > En France, les retraités de plus de 55 ans représentent 27 % des pers
 
 <!-- p. 25 -->
 <!-- entete-page: 01 Les effectifs de retraités de droit direct -->
-<!-- pied-page: 24 Les retraités et les retraites > Édition 2025 > DREES -->
 
 de base et sont donc dits « polypensionnés » (tableau 3). Le nombre moyen de pensions de droit direct provenant d’un régime de base est de 1,3 par retraité, et le nombre moyen de pen­ sions de droit direct provenant d’un régime de base ou d’un régime complémentaire est de 2,3. La part des polypensionnés par génération diminue entre les générations nées de 1926 à 1943 et passe de 40 % à 34 % (graphique 3). Elle augmente ensuite jusqu’à la génération née en 1952, puis diminue nettement parmi les géné­ rations nées de 1953 à 1956, qui ont 67 ans en 2020 ou après. Cette dernière diminution s’ex­ plique, d’une part, par l’intégration de la SSI au régime général à partir du 1er janvier 2020 et, d’autre part, par la mise en place de la liquida­ tion unique des régimes alignés (Lura) [encadré 1] pour les assurés nés à partir de 1953 et liquidant leurs droits après le 1er juillet 2017. Fin 2023, les hommes sont en proportion plus nombreux que les femmes à être polypension­ nés (27 % contre 23 %), parce qu’ils ont une carrière en général plus longue et aussi une plus forte probabilité de changer de régime. La part des polypensionnés est par ailleurs très variable selon le régime d’affiliation (tableau 2). Elle est
 
 très élevée à la MSA salariés (84 %) et non-salariés (77 %), parmi les régimes des professions libé­ rales (93 %) et à la CNRACL (75 %). À l’inverse, elle est plus faible au régime général (28 %) – surtout depuis l’intégration des indépendants de l’ex-SSI – et dans le régime de la FPE civils (48 %). Si l’on définit le régime principal de base comme celui dans lequel le retraité a validé le plus grand
 
-###### Tableau 2 Effectifs de retraités de droit direct, par régime de retraite, fin 2023
-
 <!-- tableau id=p025-t304 pages=25 -->
-Tableau 2  Effectifs de retraités de droit direct, par régime de retraite, fin 2023
+- **Titre** : Tableau 2  Effectifs de retraités de droit direct, par régime de retraite, fin 2023
 
 |  | Effectifs (en milliers) | Part des femmes (en %) | Part des hommes (en %) | Part des polypensionnés (en %) | Évolution (en %) › 2022-2023 | Évolution (en %) › 2020-2023 | Évolution (en %) › 2013-2023 | Effectifs de l’ensemble tous régimes (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -718,7 +699,6 @@ nd : non défini. 1. Un retraité peut percevoir une pension de droit direct d�
 
 <!-- p. 26 -->
 <!-- entete-page: Les effectifs de retraités de droit direct 01 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 25 -->
 
 nombre de trimestres, alors 12,1 millions de retraités ont pour régime principal le régime général (y compris indépendants) [tableau 3]. Les retraités qui dépendent principalement d’un régime de la fonction publique (civils et militaires de la fonction publique de l’État, fonctionnaires territoriaux ou hospitaliers) sont quant à eux au nombre de 3,0 millions.
 
@@ -728,10 +708,8 @@ nombre de trimestres, alors 12,1 millions de retraités ont pour régime princi
 
 et de 70 ans et 8 mois pour les hommes. Fin 2023, la classe d’âge comportant le plus grand nombre de bénéficiaires d’une pension de droit direct est celle des 70-74 ans, notamment car elle la première entièrement constituée de générations du baby-boom. Ces derniers repré­ sentent ainsi 22 % de l’ensemble des retraités de droit direct (graphique 4). A contrario, 13 % des titulaires d’un droit direct ont moins de 65 ans (environ 6 % de femmes et 7 % d’hommes). Enfin, après 75 ans, la part des bénéficiaires dimi­ nue avec l’âge compte tenu de la mortalité, et les femmes deviennent majoritaires – pour cette même raison.
 
-###### Tableau 3 Effectifs de retraités de droit direct d’un régime de base, selon le régime principal, fin 2023
-
 <!-- tableau id=p026-t272 pages=26 -->
-Tableau 3  Effectifs de retraités de droit direct d’un régime de base, selon le régime principal, fin 2023
+- **Titre** : Tableau 3  Effectifs de retraités de droit direct d’un régime de base, selon le régime principal, fin 2023
 
 | Femmes Effectifs Part (en milliers) ( en %) | Femmes Effectifs Part (en milliers) ( en %) | Femmes Effectifs Part (en milliers) ( en %) | Hommes Effectifs Part (en milliers) (en %) | Hommes Effectifs Part (en milliers) (en %) | Ensemble Effectifs Part (en milliers) (en %) | Ensemble Effectifs Part (en milliers) (en %) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -757,7 +735,6 @@ Tableau 3  Effectifs de retraités de droit direct d’un régime de base, selo
 
 <!-- p. 27 -->
 <!-- entete-page: 01 Les effectifs de retraités de droit direct -->
-<!-- pied-page: 26 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### Graphique 3 Part des polypensionnés, par génération et par sexe
 
@@ -805,7 +782,6 @@ D’un point de vue méthodologique, cette liquidation unique a également un im
 
 <!-- p. 28 -->
 <!-- entete-page: Les effectifs de retraités de droit direct 01 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 27 -->
 
 \1. Lequien, L. (dir.), Andrieux, V. (coord.) et al. (2013). Les primo-liquidants d’un droit à la retraite en 2008. Dans Les retraités et les retraites (p. 21-33). Paris, France : DREES, coll. Études et statistiques.
 
@@ -892,7 +868,6 @@ Lecture > Fin 2023, 4 % des retraités percevant une pension de droit direct so
 ###### > Mutualité sociale agricole (MSA) (2024). Les chiffres utiles de la MSA. Paris, France : MSA.
 
 <!-- p. 29 -->
-<!-- pied-page: 28 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ### 02 Les nouveaux retraités de droit direct
 
@@ -910,7 +885,6 @@ Au régime général, le nombre de nouvelles pen­ sions versées est stable en 
 
 <!-- p. 30 -->
 <!-- entete-page: Les nouveaux retraités de droit direct 02 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 29 -->
 
 Les assurés polyaffiliés terminant plus souvent leur carrière au régime général, ce dernier est en effet devenu le régime le plus fréquemment verseur de l’ensemble des pensions dans le cadre de ce dispositif3. Depuis 2021, l’effet de la Lura sur le taux de croissance des effectifs de nou­ veaux retraités au régime général s’est stabilisé. La hausse de ces effectifs entre 2021 et 2022 dans ce régime s’explique alors davantage par le fait que plus d’assurés atteignent l’AAD en 2022. Cette hausse s’interrompt en 2023 en raison du relèvement progressif de l’AOD, qui implique un report du départ de 2023 à 2024 pour une partie des assurés. Au total, en 2023, 731 000 personnes ont liquidé au moins un premier droit direct à la retraite dans l’un des régimes concernés par la
 
@@ -919,7 +893,7 @@ Lura, ce qui représente 94 % de l’ensemble des primo-liquidants. Le nombre d
 ###### Tableau 1 Effectifs de nouveaux retraités de droit direct, tous régimes
 
 <!-- tableau id=p030-t295 pages=30 -->
-En milliers
+- **Titre** : En milliers
 
 | Primo-liquidants d’un droit direct Liquidants d’un droit direct dans l’année, tous régimes dans l’année, tous régimes Femmes Hommes Ensemble Femmes Hommes Ensemble |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -943,15 +917,16 @@ En milliers
 | 2021 | 386 | 357 | 742 | 443 | 426 | 869 |
 | 2022 | 406 | 383 | 789 | 467 | 467 | 934 |
 | 2023 | 401 | 380 | 781 | 462 | 455 | 917 |
-<!-- /tableau -->
 
-Note > Voir annexe 4, note sur le champ de la retraite. Champ > Retraités ayant acquis un droit direct au cours de l’année n, résidant en France ou à l’étranger, vivants au 31 décembre de l’année. Sources > DREES, EIR, modèle ANCETRE.
+- **Note** : Voir annexe 4, note sur le champ de la retraite.
+- **Champ** : Retraités ayant acquis un droit direct au cours de l’année n, résidant en France ou à l’étranger, vivants au 31 décembre de l’année.
+- **Source** : DREES, EIR, modèle ANCETRE.
+<!-- /tableau -->
 
 \3. Cela est d’autant plus vrai depuis l’intégration de la SSI au régime général.
 
 <!-- p. 31 -->
 <!-- entete-page: 02 Les nouveaux retraités de droit direct -->
-<!-- pied-page: 30 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### Une baisse de la part des hommes parmi les nouveaux retraités
 
@@ -967,10 +942,8 @@ La part des hommes parmi l’ensemble des liqui­ dants (50 %) est sensiblement
 
 La réforme des retraites de 2023 relève l’âge minimum légal d’ouverture des droits à la retraite (AOD) de 62 à 64 ans entre les générations 1961 et 1968, au rythme d’un trimestre par généra­ tion. Cela conduit à diminuer les effectifs de nouveaux retraités en 2023. Tous les assurés nés en 1961 n’atteignent en effet plus l’AOD cette année-là, celui-ci ayant été repoussé l’année suivante pour une partie d’entre eux. Après 2023, le relèvement progressif de l’AOD affectera chaque année, selon la même logique, le nombre de personnes atteignant cette borne d’âge et donc le flux de liquidants. Ce n’est qu’à partir de 2033, horizon de fin de la montée en charge de la réforme, que se stabiliseront d’une année à l’autre le nombre de mois pendant lesquels les personnes atteindront l’AOD, et donc le nombre de nouvelles personnes concernées.
 
-###### Nombre de mois pendant lesquels des personnes atteignent l’AOD
-
 <!-- tableau id=p031-t334 pages=31 -->
-Nombre de mois pendant lesquels des personnes atteignent l’AOD
+- **Titre** : Nombre de mois pendant lesquels des personnes atteignent l’AOD
 
 | Calendrier Année d’augmentation Génération (à partir de 62 ans) 2022 2023 2024 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 de l’AOD 1959 62 ans 1 | Calendrier Année d’augmentation Génération (à partir de 62 ans) 2022 2023 2024 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 de l’AOD 1959 62 ans 1 | Calendrier Année d’augmentation Génération (à partir de 62 ans) 2022 2023 2024 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 de l’AOD 1959 62 ans 1 | Calendrier Année d’augmentation Génération (à partir de 62 ans) 2022 2023 2024 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 de l’AOD 1959 62 ans 1 | Calendrier Année d’augmentation Génération (à partir de 62 ans) 2022 2023 2024 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 de l’AOD 1959 62 ans 1 | Calendrier Année d’augmentation Génération (à partir de 62 ans) 2022 2023 2024 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 de l’AOD 1959 62 ans 1 | Calendrier Année d’augmentation Génération (à partir de 62 ans) 2022 2023 2024 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 de l’AOD 1959 62 ans 1 | Calendrier Année d’augmentation Génération (à partir de 62 ans) 2022 2023 2024 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 de l’AOD 1959 62 ans 1 | Calendrier Année d’augmentation Génération (à partir de 62 ans) 2022 2023 2024 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 de l’AOD 1959 62 ans 1 | Calendrier Année d’augmentation Génération (à partir de 62 ans) 2022 2023 2024 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 de l’AOD 1959 62 ans 1 | Calendrier Année d’augmentation Génération (à partir de 62 ans) 2022 2023 2024 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 de l’AOD 1959 62 ans 1 | Calendrier Année d’augmentation Génération (à partir de 62 ans) 2022 2023 2024 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 de l’AOD 1959 62 ans 1 | Calendrier Année d’augmentation Génération (à partir de 62 ans) 2022 2023 2024 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 de l’AOD 1959 62 ans 1 | Calendrier Année d’augmentation Génération (à partir de 62 ans) 2022 2023 2024 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 de l’AOD 1959 62 ans 1 | Calendrier Année d’augmentation Génération (à partir de 62 ans) 2022 2023 2024 2025 2026 2027 2028 2029 2030 2031 2032 2033 2034 de l’AOD 1959 62 ans 1 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -996,7 +969,6 @@ AOD : âge minimum légal d’ouverture des droits à la retraite. Note > Une pe
 
 <!-- p. 32 -->
 <!-- entete-page: Les nouveaux retraités de droit direct 02 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 31 -->
 
 et de 77 % à la MSA salariés (graphique 1). Ces proportions restent stables en 2023 par rapport à 2022. La SSI (avant son intégration au régime général en 2020) et la MSA salariés comptent environ 90 % de retraités polyaffiliés, ayant le plus souvent cotisé dans ces régimes pour des durées courtes et non nécessairement en fin de carrière. Avec la mise en place de la Lura, davan­ tage de nouvelles pensions sont dorénavant ver­
 
@@ -1058,12 +1030,9 @@ Champ > France hors Mayotte pour les générations nées de 1930 à 1952, y comp
 
 <!-- p. 33 -->
 <!-- entete-page: 02 Les nouveaux retraités de droit direct -->
-<!-- pied-page: 32 Les retraités et les retraites > Édition 2025 > DREES -->
-
-###### Tableau 2 Nouveaux retraités de droit direct, par régime de retraite
 
 <!-- tableau id=p033-t081 pages=33 -->
-Tableau 2  Nouveaux retraités de droit direct, par régime de retraite
+- **Titre** : Tableau 2  Nouveaux retraités de droit direct, par régime de retraite
 
 | Proportion Évolution Effectifs (en milliers) d’hommes (en %) (en %) 2022-2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2023 2023 | Proportion Évolution Effectifs (en milliers) d’hommes (en %) (en %) 2022-2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2023 2023 | Proportion Évolution Effectifs (en milliers) d’hommes (en %) (en %) 2022-2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2023 2023 | Proportion Évolution Effectifs (en milliers) d’hommes (en %) (en %) 2022-2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2023 2023 | Proportion Évolution Effectifs (en milliers) d’hommes (en %) (en %) 2022-2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2023 2023 | Proportion Évolution Effectifs (en milliers) d’hommes (en %) (en %) 2022-2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2023 2023 | Proportion Évolution Effectifs (en milliers) d’hommes (en %) (en %) 2022-2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2023 2023 | Proportion Évolution Effectifs (en milliers) d’hommes (en %) (en %) 2022-2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2023 2023 | Proportion Évolution Effectifs (en milliers) d’hommes (en %) (en %) 2022-2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2023 2023 | Proportion Évolution Effectifs (en milliers) d’hommes (en %) (en %) 2022-2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2023 2023 | Proportion Évolution Effectifs (en milliers) d’hommes (en %) (en %) 2022-2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2023 2023 | Proportion Évolution Effectifs (en milliers) d’hommes (en %) (en %) 2022-2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2023 2023 | Proportion Évolution Effectifs (en milliers) d’hommes (en %) (en %) 2022-2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2023 2023 | Proportion Évolution Effectifs (en milliers) d’hommes (en %) (en %) 2022-2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2023 2023 | Proportion Évolution Effectifs (en milliers) d’hommes (en %) (en %) 2022-2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2023 2023 | Proportion Évolution Effectifs (en milliers) d’hommes (en %) (en %) 2022-2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2023 2023 | Proportion Évolution Effectifs (en milliers) d’hommes (en %) (en %) 2022-2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2023 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1085,7 +1054,6 @@ nd : non disponible. 1. Voir annexe 4, notes sur le champ de la retraite et de l
 
 <!-- p. 34 -->
 <!-- entete-page: Les nouveaux retraités de droit direct 02 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 33 -->
 
 ###### Graphique 1 Part des nouvelles pensions versées en 2023 au titre de la Lura
 
@@ -1141,7 +1109,6 @@ Lecture > Parmi les nouvelles pensions liquidées par des hommes en 2023 au rég
 
 <!-- p. 35 -->
 <!-- entete-page: Les effectifs de retraités -->
-<!-- pied-page: 34 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ### 03 de droit dérivé
 
@@ -1157,14 +1124,11 @@ Les femmes représentent 87 % des bénéficiaires d’une pension de droit dér
 
 <!-- p. 36 -->
 <!-- entete-page: Les effectifs de retraités de droit dérivé 03 03 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 35 -->
 
 (graphique  2). Cette diminution plus rapide résulte, en partie, du développement de l’acti­ vité professionnelle des femmes, et donc du fait qu’elles disposent plus souvent de droits propres à la retraite. Ainsi, en 2023, 83,3 % des femmes âgées de 60 ans ou plus possèdent un droit propre à la retraite, contre 82,7 % en 2004. Cette évolution a lieu alors même que la réforme des retraites de 2010 a décalé l’âge d’ouverture des droits (AOD) de 60 à 62 ans, ce qui aurait mécaniquement dû réduire cette part. Quant aux femmes âgées de 67 ans ou plus – qui ont dépassé l’âge d’annulation de la décote (AAD) et dont on peut considérer qu’elles ont toutes liquidé leur éventuel droit propre à la retraite – 87,1 % d’entre elles bénéficient d’une pension de droit direct en 2004, contre 95,0 % en 2023.
 
-###### Tableau 1 Effectifs de retraités bénéficiaires d’une pension de droit dérivé, cumulée ou non avec une pension de droit direct
-
 <!-- tableau id=p036-t314 pages=36 -->
-Tableau 1  Effectifs de retraités bénéficiaires d’une pension de droit dérivé, cumulée ou non avec une pension de droit direct
+- **Titre** : Tableau 1  Effectifs de retraités bénéficiaires d’une pension de droit dérivé, cumulée ou non avec une pension de droit direct
 
 |  | Effectifs tous régimes (en milliers) › Femmes | Effectifs tous régimes (en milliers) › Hommes | Effectifs tous régimes (en milliers) › Ensemble | Effectifs tous régimes (en milliers) › dont bénéficiaires d’une pension de droit dérivé seul | Effectifs tous régimes des bénéficiaires résidant en France (en milliers) › Femmes | Effectifs tous régimes des bénéficiaires résidant en France (en milliers) › Hommes | Effectifs tous régimes des bénéficiaires résidant en France (en milliers) › Ensemble | Effectifs tous régimes des bénéficiaires résidant en France (en milliers) › dont bénéficiaires d’une pension de droit dérivé seul |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1194,12 +1158,9 @@ Tableau 1  Effectifs de retraités bénéficiaires d’une pension de droit dé
 
 <!-- p. 37 -->
 <!-- entete-page: 03 Les effectifs de retraités de droit dérivé -->
-<!-- pied-page: 36 Les retraités et les retraites > Édition 2025 > DREES -->
-
-###### Tableau 2 Effectifs de retraités bénéficiaires d’une pension de droit dérivé, cumulée ou non avec une pension de droit direct dans le régime, par régime de retraite, fin 2023
 
 <!-- tableau id=p037-t090 pages=37 -->
-Tableau 2  Effectifs de retraités bénéficiaires d’une pension de droit dérivé, cumulée ou non avec une pension de droit direct dans le régime, par régime de retraite, fin 2023
+- **Titre** : Tableau 2  Effectifs de retraités bénéficiaires d’une pension de droit dérivé, cumulée ou non avec une pension de droit direct dans le régime, par régime de retraite, fin 2023
 
 |  | Effectifs (en milliers) › Femmes | Effectifs (en milliers) › Hommes | Effectifs (en milliers) › Ensemble | Effectifs (en milliers) › dont bénéficiaires d’une pension de droit dérivé seule dans le régime | Évolution (ensemble, en %) › 2022-2023 | Évolution (ensemble, en %) › 2018-2023 | Évolution (ensemble, en %) › 2013-2023 | Part parmi l’ensemble des bénéficiaires (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1289,7 +1250,6 @@ Nouveaux retraités d’une pension de droit dérivé (échelle de gauche) Varia
 
 <!-- p. 38 -->
 <!-- entete-page: Les effectifs de retraités de droit dérivé 03 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 37 -->
 
 ###### Un nombre de bénéficiaires croissant avec l’âge
 
@@ -1301,10 +1261,8 @@ une pension de réversion entre 60 et 64 ans, ce qui est le cas de 9,2 % de ce
 
 En 2023, 2,8 millions de personnes perçoivent une pension de droit dérivé du régime général, y compris les indépendants depuis leur intégra­ tion à ce régime en 2020 (tableau 2). Par ailleurs, 2,9  millions de personnes perçoivent une
 
-###### Tableau 3 Effectifs de retraités d’une pension de droit dérivé tous régimes, fin 2023
-
 <!-- tableau id=p038-t414 pages=38 -->
-Tableau 3  Effectifs de retraités d’une pension de droit dérivé tous régimes, fin 2023
+- **Titre** : Tableau 3  Effectifs de retraités d’une pension de droit dérivé tous régimes, fin 2023
 
 |  | Bénéficiaires d’une pension de droit dérivé cumulée à une pension de droit direct | Bénéficiaires d’une pension de droit dérivé seule | Ensemble des bénéficiaires d’une pension de droit dérivé | Ensemble des bénéficiaires d’une pension de droit direct |
 | --- | --- | --- | --- | --- |
@@ -1319,13 +1277,15 @@ Tableau 3  Effectifs de retraités d’une pension de droit dérivé tous régi
 | › 65 à 74 ans | 27 | 18 | 25 | 43 |
 | › 75 à 84 ans | 36 | 24 | 33 | 29 |
 | › 85 ans ou plus | 34 | 25 | 33 | 14 |
-<!-- /tableau -->
 
-Note > Ces données excluent les personnes ayant perçu un versement forfaitaire unique. Lecture > 96 % des bénéficiaires d’une pension de droit dérivé ne percevant par ailleurs pas de pension de droit direct sont des femmes, contre 85 % des bénéficiaires d’une pension de droit dérivé cumulée à une pension de droit direct. Champ > Retraités ayant perçu une pension de droit dérivé cumulée ou non à une pension de droit direct en 2023, résidant en France ou à l’étranger, vivants au 31 décembre. Source > DREES, modèle ANCETRE.
+- **Note** : Ces données excluent les personnes ayant perçu un versement forfaitaire unique.
+- **Lecture** : 96 % des bénéficiaires d’une pension de droit dérivé ne percevant par ailleurs pas de pension de droit direct sont des femmes, contre 85 % des bénéficiaires d’une pension de droit dérivé cumulée à une pension de droit direct.
+- **Champ** : Retraités ayant perçu une pension de droit dérivé cumulée ou non à une pension de droit direct en 2023, résidant en France ou à l’étranger, vivants au 31 décembre.
+- **Source** : DREES, modèle ANCETRE.
+<!-- /tableau -->
 
 <!-- p. 39 -->
 <!-- entete-page: 03 Les effectifs de retraités de droit dérivé -->
-<!-- pied-page: 38 Les retraités et les retraites > Édition 2025 > DREES -->
 
 réversion du régime complémentaire unifié fusionnant l’Association générale des institu­ tions de retraite des cadres et l’Association pour les régimes de retraite complémentaire des salariés (Agirc-Arrco). Les régimes de base du secteur privé versent un peu moins de pensions de réversion que les régimes complémentaires,
 
@@ -1435,7 +1395,6 @@ Lecture > Fin 2023, 14,2 % des bénéficiaires d’une pension de droit dériv�
 
 <!-- p. 40 -->
 <!-- entete-page: Les effectifs de retraités de droit dérivé 03 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 39 -->
 
 l’État pour les fonctionnaires civils [FPE civils], fonction publique de l’État pour les militaires [FPE militaires] et CNRACL) en versent 0,6 million. La part des bénéficiaires d’une pension de droit dérivée percevant uniquement cette pension (sans cumul avec une pension de droit direct) dans un même régime est supérieure à 75 %, dans la plupart des régimes1. Les personnes cumulant une pension de droit dérivé et une autre de droit
 
@@ -1491,7 +1450,6 @@ Note > Les résultats par génération présentés ici ne tiennent pas compte de
 
 <!-- p. 43 -->
 <!-- entete-page: La revalorisation des pensions -->
-<!-- pied-page: 42 Les retraités et les retraites > Édition 2025 > DREES -->
 
 04
 
@@ -1511,7 +1469,6 @@ Dans le régime complémentaire issu de la fusion entre l’Association généra
 
 <!-- p. 44 -->
 <!-- entete-page: La revalorisation des pensions individuelles 04 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 43 -->
 
 des ressortissants du régime, toujours sans pou­ voir baisser. La revalorisation des pensions complémen­ taires des indépendants suit celle des régimes de base5. En raison de cette règle, les pensions de la complémentaire de la Sécurité sociale des indépendants (SSI) ont été revalorisées de 0,8 %
 
@@ -1539,7 +1496,6 @@ La date de revalorisation des pensions de retraite a elle aussi changé plusieur
 
 <!-- p. 45 -->
 <!-- entete-page: 04 La revalorisation des pensions individuelles -->
-<!-- pied-page: 44 Les retraités et les retraites > Édition 2025 > DREES -->
 
 retraite additionnelle de la fonction publique (RAFP) l’ont, quant à elles, été de 5,7 % au 1er jan­ vier 2023 et de 6,8 % au 1er janvier 2024. Ces reva­ lorisations importantes correspondent à une forme de rattrapage après une revalorisation plus faible en 2022 à la RAFP.
 
@@ -1550,7 +1506,7 @@ Si la pension brute de base des personnes déjà retraitées est revalorisée de
 ###### Tableau 1 Revalorisation annuelle des pensions brutes depuis 2013
 
 <!-- tableau id=p045-t284 pages=45 -->
-Glisssements annuels, en %
+- **Titre** : Glisssements annuels, en %
 
 | Revalorisation (en euros courants) Évolution (en euros constants) Moyenne Moyenne 2022-2023-Moyenne Moyenne 2022-2023-2013-2023 2018-2023 2023 2024 2013-2023 2018-2023 2023 2024 | Revalorisation (en euros courants) Évolution (en euros constants) Moyenne Moyenne 2022-2023-Moyenne Moyenne 2022-2023-2013-2023 2018-2023 2023 2024 2013-2023 2018-2023 2023 2024 | Revalorisation (en euros courants) Évolution (en euros constants) Moyenne Moyenne 2022-2023-Moyenne Moyenne 2022-2023-2013-2023 2018-2023 2023 2024 2013-2023 2018-2023 2023 2024 | Revalorisation (en euros courants) Évolution (en euros constants) Moyenne Moyenne 2022-2023-Moyenne Moyenne 2022-2023-2013-2023 2018-2023 2023 2024 2013-2023 2018-2023 2023 2024 | Revalorisation (en euros courants) Évolution (en euros constants) Moyenne Moyenne 2022-2023-Moyenne Moyenne 2022-2023-2013-2023 2018-2023 2023 2024 2013-2023 2018-2023 2023 2024 | Revalorisation (en euros courants) Évolution (en euros constants) Moyenne Moyenne 2022-2023-Moyenne Moyenne 2022-2023-2013-2023 2018-2023 2023 2024 2013-2023 2018-2023 2023 2024 | Revalorisation (en euros courants) Évolution (en euros constants) Moyenne Moyenne 2022-2023-Moyenne Moyenne 2022-2023-2013-2023 2018-2023 2023 2024 2013-2023 2018-2023 2023 2024 | Revalorisation (en euros courants) Évolution (en euros constants) Moyenne Moyenne 2022-2023-Moyenne Moyenne 2022-2023-2013-2023 2018-2023 2023 2024 2013-2023 2018-2023 2023 2024 | Revalorisation (en euros courants) Évolution (en euros constants) Moyenne Moyenne 2022-2023-Moyenne Moyenne 2022-2023-2013-2023 2018-2023 2023 2024 2013-2023 2018-2023 2023 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1576,7 +1532,6 @@ Glisssements annuels, en %
 
 <!-- p. 46 -->
 <!-- entete-page: La revalorisation des pensions individuelles 04 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 45 -->
 
 baisse en euros constants. Les pensions com­ plémentaires étant quant à elles revalorisées de 4,9 %, la revalorisation moyenne de la pension tous régimes confondus (de base et complé­ mentaires7) est de 1,8 % en euros courants. Les pensions complémentaires représentent une part plus importante de la pension totale des anciens salariés cadres que de celle des anciens salariés non cadres. Comme elles ont davantage été revalorisées que les pensions de base en 2023, la pension tous régimes des pre­ miers progresse en moyenne de manière plus importante en euros courants cette année-là que celle des seconds (+2,8 % contre +1,8 %), sans toutefois compenser l’évolution des prix de 3,7 % en glissement annuel. En revanche, en 2024, les pensions de base ont davantage été revalorisées que l’inflation (+5,3 % contre +1,3 %), si bien qu’elles progressent de 3,9 % en euros constants. Par ailleurs, en 2024 et là aussi contrairement à 2023, les pensions com­ plémentaires ont été moins revalorisées que les pensions de base (+1,6 % contre +5,3 %). De ce fait, les pensions des anciens salariés cadres augmentent moins (+3,5  %) que celles des anciens non-cadres (+4,4 %) en euros courants. Dans les deux cas, les gains en pouvoir d’achat demeurent substantiels en 2024 (+2,1 % pour les premiers et +3,0 % pour les seconds).
 
@@ -1588,7 +1543,6 @@ Le pouvoir d’achat des retraités ayant liquidé leurs droits avant 2018 dans 
 
 <!-- p. 47 -->
 <!-- entete-page: 04 La revalorisation des pensions individuelles -->
-<!-- pied-page: 46 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### Graphique 1 Évolution des pensions de retraite déjà liquidées au 31 décembre 2013, des pensions de retraite moyennes depuis 2013 et du revenu d’activité moyen depuis 2013
 
@@ -1742,7 +1696,6 @@ Casa : contribution additionnelle de solidarité pour l’autonomie ; CSG : cont
 
 <!-- p. 48 -->
 <!-- entete-page: La revalorisation des pensions individuelles 04 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 47 -->
 
 Les années suivantes, en revanche, le passage à une revalorisation selon l’inflation constatée dans les régimes de base (au lieu d’une revalorisa­ tion selon l’inflation prévisionnelle), le décalage de la date de revalorisation (à partir de 2018) et
 
@@ -1768,7 +1721,6 @@ En 2020, selon l’échantillon interrégimes de retraités, 36 % des retraité
 
 <!-- p. 49 -->
 <!-- entete-page: 04 La revalorisation des pensions individuelles -->
-<!-- pied-page: 48 Les retraités et les retraites > Édition 2025 > DREES -->
 
 effets conduisent à une baisse plus importante, toujours en euros constants, des pensions déjà liquidées fin 2013. En outre, la pension nette des prélèvements sociaux des principaux régimes diminue encore plus fortement que la pension brute en 2018, en raison de l’augmentation du taux plein de la CSG de 6,6 % à 8,3 % (annulée partiellement l’année suivante par la création d’un taux
 
@@ -1818,7 +1770,6 @@ Note > Ces graphiques correspondent aux cas types 1 (ancien salarié cadre) et 2
 
 <!-- p. 50 -->
 <!-- entete-page: La revalorisation des pensions individuelles 04 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 49 -->
 
 sur les pensions de retraite certaines années (graphique  2 et encadré  2). La pension tous régimes du cas type d’ancien salarié cadre dimi­ nue davantage au cours de la même période. Sa pension brute baisse de 6,8 % en euros constants et sa pension nette de 9,2 % en vingt-cinq ans. La pension du cas type de l’ancien assuré cadre diminue plus fortement que celle de l’ancien salarié non-cadre, pour plusieurs raisons. D’une part, les pensions de l’Agirc ont été moins reva­ lorisées que celles de l’Arrco16. D’autre part, le poids des régimes complémentaires est plus élevé dans la pension des anciens salariés cadres que dans celle des anciens assurés non-cadres. Or les pensions complémentaires ont été moins revalorisées que celles du régime général (hormis en 2023). Enfin, l’écart entre la pension brute et nette du cas type de l’ancien salarié cadre se creuse plus fortement, car on suppose que ce dernier n’est pas soumis au taux médian de CSG introduit en 2019, contrairement au cas type de l’ancien salarié non-cadre (encadré 2).
 
@@ -1832,7 +1783,6 @@ certains régimes (Agirc-Arrco, notamment). L’érosion de la pension de retrai
 
 <!-- p. 51 -->
 <!-- entete-page: 04 La revalorisation des pensions individuelles -->
-<!-- pied-page: 50 Les retraités et les retraites > Édition 2025 > DREES -->
 
 Cette analyse porte uniquement sur l’érosion de la pension par rapport à l’année de liquida­ tion des droits à la retraite. Elle ne dit rien du taux de remplacement entre la pension au moment de la liquidation et le dernier salaire ou revenu d’activité. En conséquence, les dif­ férentes baisses de pouvoir d’achat des pen­ sions décrites par génération ne suffisent pas à diagnostiquer un manque d’équité entre elles.
 
@@ -1892,7 +1842,6 @@ SMPT : salaire moyen par tête. Note > Ces graphiques correspondent aux cas type
 
 <!-- p. 52 -->
 <!-- entete-page: La revalorisation des pensions individuelles 04 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 51 -->
 
 ###### Pour en savoir plus
 
@@ -1907,7 +1856,6 @@ SMPT : salaire moyen par tête. Note > Ces graphiques correspondent aux cas type
 ###### > Conseil d’orientation des retraites (COR) (2015, février). Séance du conseil du 11 février 2015. La revalorisation des pensions et des droits à la retraite : problématique et résultats de projection.
 
 <!-- p. 53 -->
-<!-- pied-page: 52 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ### Le niveau des pensions 05
 
@@ -1925,16 +1873,13 @@ Fin 2023, le montant brut mensuel moyen de la pension de droit direct (y compris
 
 <!-- p. 54 -->
 <!-- entete-page: Le niveau des pensions 05 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 53 -->
 
 moyenne des pensions, tous régimes confon­ dus, de 1,8 %4 (voir fiche 4). La progression d’une année à l’autre du montant de la pension moyenne de retraite résulte non
 
 seulement des revalorisations mais aussi de l’effet dit « de noria ». En effet, disposant de carrières plus favorables – du fait des gains de productivité qui accompagnent tendanciellement l’activité
 
-###### Tableau 1 Montant mensuel moyen de la pension des retraités résidant en France
-
 <!-- tableau id=p054-t148 pages=54 -->
-Tableau 1  Montant mensuel moyen de la pension des retraités résidant en France
+- **Titre** : Tableau 1  Montant mensuel moyen de la pension des retraités résidant en France
 
 |  | Montant mensuel moyen par retraité, tous régimes (en euros courants) › Pension de droit direct, hors majoration pour 3 enfants ou plus › Brute › Ensemble | Montant mensuel moyen par retraité, tous régimes (en euros courants) › Pension de droit direct, y compris majoration pour 3 enfants ou plus › Brute › Femmes | Montant mensuel moyen par retraité, tous régimes (en euros courants) › Pension de droit direct, y compris majoration pour 3 enfants ou plus › Brute › Hommes | Montant mensuel moyen par retraité, tous régimes (en euros courants) › Pension de droit direct, y compris majoration pour 3 enfants ou plus › Brute › Ensemble | Montant mensuel moyen par retraité, tous régimes (en euros courants) › Pension de droit direct, y compris majoration pour 3 enfants ou plus › Nette › Ensemble | Montant mensuel moyen par retraité, tous régimes (en euros courants) › Pension totale (droit direct, droit dérivé et majoration pour 3 enfants ou plus) › Brute › Femmes | Montant mensuel moyen par retraité, tous régimes (en euros courants) › Pension totale (droit direct, droit dérivé et majoration pour 3 enfants ou plus) › Brute › Hommes | Montant mensuel moyen par retraité, tous régimes (en euros courants) › Pension totale (droit direct, droit dérivé et majoration pour 3 enfants ou plus) › Brute › Ensemble | Montant mensuel moyen par retraité, tous régimes (en euros courants) › Pension totale (droit direct, droit dérivé et majoration pour 3 enfants ou plus) › Nette › Ensemble | Évolution de la pension de droit direct, y compris majoration pour 3 enfants ou plus (en %) › Brute | Évolution de la pension de droit direct, y compris majoration pour 3 enfants ou plus (en %) › Brute › Corrigée de l’inflation annuelle1 | Évolution de la pension de droit direct, y compris majoration pour 3 enfants ou plus (en %) › Brute › Corrigée de la revalorisation annuelle légale2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1966,16 +1911,13 @@ Tableau 1  Montant mensuel moyen de la pension des retraités résidant en Fran
 
 <!-- p. 55 -->
 <!-- entete-page: 05 Le niveau des pensions -->
-<!-- pied-page: 54 Les retraités et les retraites > Édition 2025 > DREES -->
 
 économique –, les nouveaux retraités, une fois qu’ils ont liquidé toutes leurs pensions5, per­ çoivent généralement des montants supérieurs en moyenne à ceux des retraités des générations plus anciennes. Parallèlement, la pension des retraités qui décèdent en cours d’année est infé­ rieure à celle des retraités plus jeunes. Jusqu’en 2017, le montant moyen de la pension de retraite progressait ainsi d’année en année en euros constants par le simple jeu du renouvellement de la population des retraités, et ce, bien que les pensions individuelles soient, en règle générale, indexées sur les prix. Cependant, depuis 2017, en partie sous l’effet des réformes des retraites de 2003 et 2014, le montant de pension moyen des nouveaux retraités est légèrement inférieur à celui de l’ensemble des retraités (voir fiche 7), si bien que l’effet de noria est plus faible et ne peut totalement compenser, le cas échéant, l’impact négatif de revalorisations inférieures à l’inflation sur la pension moyenne en euros constant. Par ailleurs, la réforme des retraites de 2023 a relevé les petites pensions, en mettant en place une majoration exceptionnelle (voir encadré 2 de la fiche 8). Cette disposition, qui concerne les assurés ayant déjà liquidé leur pension après avoir cotisé au moins 120 trimestres, contribue très
 
 légèrement à l’augmentation des pensions entre 2022 et 2023 (de l’ordre de 0,1 point). Entre fin 2022 et fin 2023, le montant net men­ suel moyen de la pension de droit direct (y com­ pris éventuelle majoration pour trois enfants ou plus mais sans réversion) augmente de 2,3 % en euros courants et baisse de 1,3 % en euros constants6. Cette évolution est identique à celle du montant de la pension brute. Par ailleurs,
 
-###### Graphique 1 Montant net mensuel moyen de la pension de droit direct (y compris éventuelle majoration pour trois enfants ou plus) de l’ensemble des retraités résidant en France, rapporté au revenu d’activité net moyen
-
 <!-- tableau id=p055-t337 pages=55 -->
-Graphique 1  Montant net mensuel moyen de la pension de droit direct (y compris éventuelle majoration pour trois enfants ou plus) de l’ensemble des retraités résidant en France, rapporté au revenu d’activité net moyen
+- **Titre** : Graphique 1  Montant net mensuel moyen de la pension de droit direct (y compris éventuelle majoration pour trois enfants ou plus) de l’ensemble des retraités résidant en France, rapporté au revenu d’activité net moyen
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1992,7 +1934,6 @@ Graphique 1  Montant net mensuel moyen de la pension de droit direct (y compris
 
 <!-- p. 56 -->
 <!-- entete-page: Le niveau des pensions 05 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 55 -->
 
 ###### rapportée au revenu d’activité net moyen, il baisse de 1,0 point en 2023, après une hausse de 0,9 point en 2022 (graphique 1).
 
@@ -2040,7 +1981,6 @@ Ensemble Femmes Hommes
 
 <!-- p. 57 -->
 <!-- entete-page: 05 Le niveau des pensions -->
-<!-- pied-page: 56 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### En 2023, le montant moyen des pensions baisse en euros constants dans la plupart des régimes de base
 
@@ -2048,10 +1988,8 @@ Le montant brut mensuel moyen de la pen­ sion de droit direct (hors majoration 
 
 fusion avec l’Arrco), le montant de pension des nouveaux liquidants est très inférieur à celui des personnes déjà retraitées en raison, d’une part, de la baisse du rendement des cotisations pour la retraite complémentaire8 et, d’autre part,
 
-###### Tableau 2 Montant brut mensuel moyen de la pension de droit direct (hors majoration pour trois enfants ou plus) des retraités résidant en France ou à l’étranger, par régime de retraite, en 2023
-
 <!-- tableau id=p057-t288 pages=57 -->
-Tableau 2  Montant brut mensuel moyen de la pension de droit direct (hors majoration pour trois enfants ou plus) des retraités résidant en France ou à l’étranger, par régime de retraite, en 2023
+- **Titre** : Tableau 2  Montant brut mensuel moyen de la pension de droit direct (hors majoration pour trois enfants ou plus) des retraités résidant en France ou à l’étranger, par régime de retraite, en 2023
 
 |  | Pension brute de droit direct, hors majoration pour 3 enfants ou plus (en euros) | Évolution en euros constants6 (en %) › 2022-2023 | Évolution en euros constants6 (en %) › 2017-2023 | Évolution en euros constants6 (en %) › 2013-2023 | Écart entre la pension des femmes et celle des hommes (en %) |
 | --- | --- | --- | --- | --- | --- |
@@ -2074,7 +2012,6 @@ Tableau 2  Montant brut mensuel moyen de la pension de droit direct (hors major
 
 <!-- p. 58 -->
 <!-- entete-page: Le niveau des pensions 05 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 57 -->
 
 d’un effet de noria dû à l’évolution du profil des retraités cadres. En effet, de plus en plus d’assurés ont été cadres au cours de leur car­ rière, mais pour des périodes en moyenne plus courtes, de sorte qu’ils ont cumulé moins de points. Dans la fonction publique, l’effet de noria est plus faible ces dernières années, du fait notamment du gel du point d’indice entre 2010 et 2015 ainsi qu’entre 2018 et mars 2022.
 
@@ -2088,10 +2025,8 @@ En revanche, le montant brut mensuel moyen de la pension de droit direct augmen
 
 est parfois augmentée d’avantages de droit dérivé (ou de réversion) pour les retraités veufs ou veuves9. Fin 2020, la pension de droit dérivé représente en moyenne 9 % de la pension totale des retrai­ tés d’une pension de droit direct percevant ou non en plus une pension de réversion (tableau 3).
 
-###### Tableau 3 Montants bruts mensuels moyens des éléments composant la pension de retraite totale, fin 2020
-
 <!-- tableau id=p058-t301 pages=58 -->
-Tableau 3  Montants bruts mensuels moyens des éléments composant la pension de retraite totale, fin 2020
+- **Titre** : Tableau 3  Montants bruts mensuels moyens des éléments composant la pension de retraite totale, fin 2020
 
 |  | Tous retraités › Montant moyen (en euros) | Tous retraités › Composition (en %) | Tous retraités d’une pension de droit direct › Montant moyen (en euros) | Tous retraités d’une pension de droit direct › Composition (en %) | Tous retraités d’une pension de droit direct résidant en France › Montant moyen (en euros) | Tous retraités d’une pension de droit direct résidant en France › Composition (en %) | Tous retraités d’une pension de droit dérivé résidant en France › Montant moyen (en euros) | Tous retraités d’une pension de droit dérivé résidant en France › Composition (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2113,15 +2048,16 @@ Tableau 3  Montants bruts mensuels moyens des éléments composant la pension d
 | Écart entre femmes et hommes (en %) |  |  |  |  |  |  |  |  |
 | › Droit direct | -43 | - | -37 | - | -40 | - | -51 | - |
 | › Droits direct + dérivé | -28 | - | -24 | - | -27 | - | -23 | - |
-<!-- /tableau -->
 
-Note > Les droits incluent systématiquement les éventuelles majorations pour trois enfants ou plus associées. Dans le champ « Tous retraités », l’entrée « Droit dérivé » comprend les retraités percevant une pension de droit dérivé seule ou en plus d’une pension de droit direct. Dans le champ « Tous retraités de droit direct », l’entrée « Droit dérivé » comprend les retraités percevant une pension de droit dérivé en plus d’une pension de droit direct. Des données complémentaires sont disponibles dans le fichier Excel associé à cette fiche sur le site de la DREES : https://drees.solidarites-sante.gouv.fr. Champ > Bénéficiaires d’un avantage principal de droit direct (y compris éventuelle majoration pour trois enfants ou plus) ou de droit dérivé, résidant en France ou à l’étranger, vivants au 31 décembre 2020. Source > DREES, EIR.
+- **Note** : Les droits incluent systématiquement les éventuelles majorations pour trois enfants ou plus associées. Dans le champ « Tous retraités », l’entrée « Droit dérivé » comprend les retraités percevant une pension de droit dérivé seule ou en plus d’une pension de droit direct. Dans le champ « Tous retraités de droit direct », l’entrée « Droit dérivé » comprend les retraités percevant une pension de droit dérivé en plus d’une pension de droit direct. Des données complémentaires sont disponibles dans le fichier Excel associé à cette fiche sur le site de la DREES : https://drees.solidarites-sante.gouv.fr.
+- **Champ** : Bénéficiaires d’un avantage principal de droit direct (y compris éventuelle majoration pour trois enfants ou plus) ou de droit dérivé, résidant en France ou à l’étranger, vivants au 31 décembre 2020.
+- **Source** : DREES, EIR.
+<!-- /tableau -->
 
 \9. Les régimes de retraite versent aussi à certains retraités des avantages accessoires autres que la majoration pour trois enfants ou plus (majoration pour tierce personne, etc.) et des prestations de minimum vieillesse. Ces éléments ne sont pas comptabilisés dans cette fiche. La pension totale correspond donc, ici, à la somme des pensions de droit direct, de droit dérivé, et de l’éventuelle majoration pour trois enfants ou plus.
 
 <!-- p. 59 -->
 <!-- entete-page: 05 Le niveau des pensions -->
-<!-- pied-page: 58 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### Les écarts de montants de pension reflètent en partie les inégalités de parcours professionnels
 
@@ -2132,7 +2068,7 @@ sions d’un montant plus faible. Les écarts de montants de pension sont égale
 ###### Tableau 4 Montant brut mensuel moyen de la pension de droit direct (y compris éventuelle majoration pour trois enfants ou plus), selon le régime principal d’affiliation au cours de la carrière, fin 2023
 
 <!-- tableau id=p059-t288 pages=59 -->
-En euros
+- **Titre** : En euros
 
 |  | Tous retraités de droit direct › Femmes | Tous retraités de droit direct › Hommes | Tous retraités de droit direct › Ensemble | Retraités de droit direct à carrières complètes5 › Femmes | Retraités de droit direct à carrières complètes5 › Hommes | Retraités de droit direct à carrières complètes5 › Ensemble |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2157,7 +2093,6 @@ En euros
 
 <!-- p. 60 -->
 <!-- entete-page: Le niveau des pensions 05 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 59 -->
 
 des professions libérales ou de la FPE touchent des pensions d’un montant plus élevé. À l’in­ verse, les montants de pension les plus faibles sont versés aux retraités ayant pour régime principal d’affiliation les régimes de la MSA. Ces écarts reflètent notamment des différences de revenus d’activité et de taux de cotisations sociales. En effet, la proportion de cadres et de personnes qualifiées est globalement plus
 
@@ -2231,7 +2166,6 @@ Note > Ces données excluent les personnes ayant perçu un versement forfaitaire
 
 <!-- p. 61 -->
 <!-- entete-page: 05 Le niveau des pensions -->
-<!-- pied-page: 60 Les retraités et les retraites > Édition 2025 > DREES -->
 
 majoration de durée d’assurance (MDA) pour l’ac­ couchement et pour l’éducation des enfants. Les écarts de montants de pension entre les fem-mes et les hommes sont atténués par d’autres composantes. Ainsi, après la prise en compte des avantages de réversion, le montant de pension des femmes est en moyenne inférieure de 25 % à celui des hommes en 2023. Ces dernières sont en effet surreprésentées parmi les personnes en situation de veuvage bénéficiant d’une pension de réversion (voir fiche 3) et elles perçoivent un montant mensuel moyen de droit dérivé supérieur à celui des hommes. Les écarts de montants de pension entre les femmes et les hommes sont également un peu moins élevés lorsque les retraités résidant à l’étranger sont intégrés dans le champ du calcul (35 % pour les pensions de droit direct et 23 % après l’ajout de la réversion). En effet, les retraités résidant à l’étranger sont en majorité des hommes ayant un faible niveau de pension.
 
@@ -2269,7 +2203,6 @@ Note > Fin 2020, la pension de droit direct (y compris éventuelle majoration po
 
 <!-- p. 62 -->
 <!-- entete-page: Le niveau des pensions 05 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 61 -->
 
 (y compris éventuelle majoration pour trois enfants ou plus) inférieur ou égal à 1 000 euros bruts par mois. À l’inverse, 8 % des retraités (3 % des femmes et 14 % des hommes) reçoivent plus de 3 000 euros bruts par mois. Enfin, 1 % des retraités perçoivent une pension brute dont le montant est supé­ rieur à 5 150 euros par mois, celui-ci s’élevant à 6 470 euros en moyenne. Parmi ces personnes,
 
@@ -2415,7 +2348,6 @@ Lecture > Chaque point correspond à la borne supérieure de l’intervalle. Ain
 
 <!-- p. 63 -->
 <!-- entete-page: 05 Le niveau des pensions -->
-<!-- pied-page: 62 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### Pour en savoir plus
 
@@ -2433,7 +2365,6 @@ Lecture > Chaque point correspond à la borne supérieure de l’intervalle. Ain
 
 <!-- p. 64 -->
 <!-- entete-page: Les écarts de pensions de droit direct -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 63 -->
 
 ### 06 entre générations
 
@@ -2447,7 +2378,6 @@ Parmi les retraités résidant en France, tous régimes confondus, les pensions 
 
 <!-- p. 65 -->
 <!-- entete-page: 06 Les écarts de pensions de droit direct entre générations -->
-<!-- pied-page: 64 Les retraités et les retraites > Édition 2025 > DREES -->
 
 complète4 résidant en France, l’augmentation n’est plus que de 11 %. Cette croissance est inférieure à celle des pensions versées sans correction de la durée de carrière (+24 %, voir supra), car celle-ci tient en plus compte de la progression de la proportion de carrières com­ plètes – en particulier parmi les femmes – au fil des générations.
 
@@ -2503,16 +2433,13 @@ EQCC : équivalent carrière complète. Note > Les données relatives aux géné
 
 <!-- p. 66 -->
 <!-- entete-page: Les écarts de pensions de droit direct entre générations 06 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 65 -->
 
 par mois, contre 1 570 euros pour ceux nés en 1953. Cette inflexion pourrait traduire, pour par­ tie au moins, les effets des réformes des retraites successivement mises en œuvre (indexation des salaires portés au compte sur les prix depuis 1987, écrêtement du minimum contributif depuis 2012, hausse de la durée de référence pour une carrière complète dans les régimes de base pré­ vue par les lois de 2003 et de 2014, etc.), les effets des accords interprofessionnels de l’Agirc-Arcco (baisse du rendement des points dans ce régime) ou ceux des politiques salariales (gel du point d’indice dans la fonction publique, etc.). Elle est en effet le plus marquée dans le régime de l’Agirc-Arrco et pour les retraités ayant comme régime principal l’un de ceux de la fonction publique (voir infra). La baisse tient aussi aux évolutions des carrières parmi ces générations. En particulier, à partir de celle née en 1942, la part des hommes retraités ayant effectué une carrière complète diminue (81 % des hommes nés en 1942, contre 72 % de ceux nés en 1953). Cette part continue en revanche d’augmenter parmi les femmes (voir fiche 11). Elle passe de 50 % à 58 % entre les deux mêmes générations (tableau 1). Une nouvelle inflexion semble avoir lieu à partir de la génération née en 1952, la pension moyenne
 
 repartant à la hausse parmi les générations plus récentes. Cette inflexion pourrait s’expliquer par la réforme des retraites de 2010, qui, en repous­ sant l’âge minimal d’ouverture des droits, a conduit une partie des retraités à prolonger leur carrière et, par conséquent, à acquérir davantage de droits à la retraite. Cependant, l’estimation doit ici être regardée avec prudence, du fait du recul temporel encore court.
 
-###### Tableau 1 Caractéristiques de la carrière et montants de pension en 2020 pour les générations nées en 1936, 1942, 1946, 1950 et 1953
-
 <!-- tableau id=p066-t326 pages=66 -->
-Tableau 1  Caractéristiques de la carrière et montants de pension en 2020 pour les générations nées en 1936, 1942, 1946, 1950 et 1953
+- **Titre** : Tableau 1  Caractéristiques de la carrière et montants de pension en 2020 pour les générations nées en 1936, 1942, 1946, 1950 et 1953
 
 |  | 1936 | 1942 | 1946 | 1950 | 1953 |
 | --- | --- | --- | --- | --- | --- |
@@ -2540,7 +2467,6 @@ Tableau 1  Caractéristiques de la carrière et montants de pension en 2020 pou
 
 <!-- p. 67 -->
 <!-- entete-page: 06 Les écarts de pensions de droit direct entre générations -->
-<!-- pied-page: 66 Les retraités et les retraites > Édition 2025 > DREES -->
 
 La diminution de la pension parmi les générations nées à partir de 1947 est observable dans plu­ sieurs régimes (Mutualité sociale agricole [MSA] salariés et fonction publique de l’État [FPE] civils) [graphique 2]. À la Sécurité sociale des indépen­ dants (SSI), la pension diminue dès la génération née en 1945 parmi les femmes comme parmi les hommes. Au régime général et dans les régimes alignés (SSI et MSA), la mise en place de la liquidation unique des régimes alignés (Lura) à partir du 1er juillet 2017 pour les générations nées en 1953 ou après pro­ voque une rupture de série avec les générations précédentes qui rend les comparaisons inter­ temporelles peu pertinentes. Cette rupture est particulièrement forte à la MSA salariés à partir de la génération née en 1955, qui a 62 ans en 2017. En effet, la MSA salariés est un régime de pas­ sage pour une grande partie de ses affiliés, qui y valident de courtes durées pour la retraite. Ces assurés liquidaient par le passé une pension faible à la MSA salariés. Avec la Lura, une grande partie
 
@@ -2620,7 +2546,6 @@ Génération Génération Femmes Hommes
 
 <!-- p. 68 -->
 <!-- entete-page: Les écarts de pensions de droit direct entre générations 06 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 67 -->
 
 L’évolution des pensions par régime est cepen­ dant difficile à interpréter, car elle dépend des durées de carrière passées dans chacun d’entre eux et, par conséquent, des évolutions de la structure des emplois au fil du temps. Ainsi, à la SSI, les durées d’assurance des générations les plus jeunes sont inférieures à celles des plus anciennes, du fait de la diminution progres­ sive de l’emploi non salarié. Le calcul en EQCC donne la possibilité de neutraliser l’effet de l’évolution des durées de carrière sur les pen­ sions (voir supra et encadré 1). Au régime général (y compris indépendants), la pension moyenne versée progresse ainsi de 15 % entre les généra­ tions nées en 1940 et en 1956, mais de 5 % en EQCC (tableau 2). Selon l’échantillon interrégimes de retraités (EIR) 2020, la pension brute moyenne de droit direct (tous régimes) des retraités ayant effectué la majeure partie de leur carrière au régime géné­ ral augmente de 1 410 euros à 1 450 euros entre les générations nées en 1950 et en 1953. Cette
 
@@ -2638,7 +2563,6 @@ Au moins un salaire doit être renseigné dans le panel de l’Insee à partir d
 
 <!-- p. 69 -->
 <!-- entete-page: 06 Les écarts de pensions de droit direct entre générations -->
-<!-- pied-page: 68 Les retraités et les retraites > Édition 2025 > DREES -->
 
 versé par les régimes complémentaires reste quant à lui stable à 560 euros entre ces mêmes générations. Au contraire, le montant mensuel brut moyen de la pension de droit direct (tous régimes) des retraités dont le régime principal est un régime de la fonction publique diminue entre les générations nées en 1950 et en 1953. Dans la FPE civils, il passe ainsi de 2 280 euros à 2 230 euros (tableau 1). À la Caisse nationale
 
@@ -2653,7 +2577,7 @@ tés nés en 1930, de 40 % parmi celles et ceux nés en 1946, et de 29 % pour 
 ###### Tableau 2 Écarts entre le montant brut moyen de la pension de droit direct de la génération née en 1940 et les montants des générations nées en 1946, 1950 et 1956, dans les régimes de base
 
 <!-- tableau id=p069-t401 pages=69 -->
-En %
+- **Titre** : En %
 
 |  | Montant mensuel (écart par rapport à la génération 1940) › Génération 1946 | Montant mensuel (écart par rapport à la génération 1940) › Génération 1950 | Montant mensuel (écart par rapport à la génération 1940) › Génération 1956 | Montant mensuel en EQCC (écart par rapport à la génération 1940) › Génération 1946 | Montant mensuel en EQCC (écart par rapport à la génération 1940) › Génération 1950 | Montant mensuel en EQCC (écart par rapport à la génération 1940) › Génération 1956 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2670,7 +2594,6 @@ EQCC : équivalent carrière complète. 1. Le régime général intègre les ind
 
 <!-- p. 70 -->
 <!-- entete-page: Les écarts de pensions de droit direct entre générations 06 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 69 -->
 
 dans une moindre mesure. La pension en EQCC des femmes résidant en France est ainsi inférieure de 41 % à celle des hommes parmi la généra­ tion née en 1930, et de 25 % parmi celle née en 1953. Cependant, même calculés en EQCC, les écarts de pensions restent élevés entre les deux sexes. Ils reflètent en effet les écarts de salaires, notamment liés à des différences de quotité de travail et de secteur d’activité qui subsistent entre eux.
 
@@ -2742,7 +2665,6 @@ EQCC : équivalent carrière complète. Note > Les données des générations n�
 
 <!-- p. 71 -->
 <!-- entete-page: 06 Les écarts de pensions de droit direct entre générations -->
-<!-- pied-page: 70 Les retraités et les retraites > Édition 2025 > DREES -->
 
 Le taux de remplacement médian des personnes nées en 1950 et ayant terminé leur carrière dans le secteur public continue de décroître. Cela pourrait traduire, pour partie au moins, les effets des différentes réformes des retraites mises en œuvre depuis 2003 (instauration de
 
@@ -2879,7 +2801,6 @@ Note > Le secteur d’activité (privé ou public) correspond au régime de fin 
 ###### > Senghor, H. (2015, juillet). Le taux de remplacement du salaire par la retraite diminue au fil des générations. DREES, Études et Résultats, 926.
 
 <!-- p. 72 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 71 -->
 
 ### 07 La pension des nouveaux retraités
 
@@ -2893,7 +2814,6 @@ Fin 2023, la pension brute moyenne de droit direct (y compris éventuelle majora
 
 <!-- p. 73 -->
 <!-- entete-page: 07 La pension des nouveaux retraités -->
-<!-- pied-page: 72 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### Encadré 1 Les nouveaux retraités
 
@@ -2901,10 +2821,8 @@ Les nouveaux retraités (liquidants) d’un régime sont les personnes ayant dem
 
 Dans le champ « tous régimes », les assurés sont considérés comme liquidants l’année où ils liquident un premier droit direct de retraite. Ils sont à ce titre également qualifiés de primo-liquidants. La pension d’un primo-liquidant est parfois inférieure à celle dont il bénéficiera à terme. La date à laquelle le retraité obtient son droit est celle d’entrée en jouissance du droit (date d’effet). Elle est susceptible de différer de la date de son premier versement.
 
-###### Tableau 1 Montant brut mensuel moyen de la pension de droit direct des nouveaux retraités, par régime de retraite, fin 2023
-
 <!-- tableau id=p073-t252 pages=73 -->
-Tableau 1  Montant brut mensuel moyen de la pension de droit direct des nouveaux retraités, par régime de retraite, fin 2023
+- **Titre** : Tableau 1  Montant brut mensuel moyen de la pension de droit direct des nouveaux retraités, par régime de retraite, fin 2023
 
 |  | Montant mensuel (en euros) | Évolution du montant mensuel 2022-20234 (en %) | Écart entre la pension des femmes et celle des hommes (en %) | Écart entre la pension des liquidants et celle de l’ensemble des retraités (en %) |
 | --- | --- | --- | --- | --- |
@@ -2923,7 +2841,6 @@ Tableau 1  Montant brut mensuel moyen de la pension de droit direct des nouveau
 
 <!-- p. 74 -->
 <!-- entete-page: La pension des nouveaux retraités 07 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 73 -->
 
 L’évolution de la pension moyenne des nou­ veaux retraités de l’année, qui fluctue sensi­ blement d’une année à l’autre, doit donc être appréhendée avec prudence. Une approche par génération est préférable (voir fiche 6).
 
@@ -2945,7 +2862,6 @@ En 2023, la pension moyenne des femmes fai­ sant valoir un premier droit à la 
 
 <!-- p. 75 -->
 <!-- entete-page: 07 La pension des nouveaux retraités -->
-<!-- pied-page: 74 Les retraités et les retraites > Édition 2025 > DREES -->
 
 souvent compris entre 10 % et 40 %. La pension des femmes est inférieure de 9 % à l’Établisse­ ment de retraite additionnelle de la fonction publique (ERAFP), de 6 % à la CNRACL, et de 12 % à la Caisse nationale de retraite et de pré­ voyance des clercs et employés de notaires (CRPCEN). À la MSA salariés, la pension moyenne des nouveaux retraités est identique entre les hommes et les femmes.
 
@@ -3027,7 +2943,6 @@ Primo-liquidants Ensemble des retraités
 
 <!-- p. 76 -->
 <!-- entete-page: Les bénéficiaires d’un minimum -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 75 -->
 
 ### 08 de pension
 
@@ -3049,7 +2964,6 @@ Avant le changement entré en vigueur en 2012, la part des nouveaux retraités 
 
 <!-- p. 77 -->
 <!-- entete-page: 08 Les bénéficiaires d’un minimum de pension -->
-<!-- pied-page: 76 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### Encadré 1 Les minima de pension
 
@@ -3095,7 +3009,6 @@ La réforme des retraites de 2023 prévoit une revalorisation du minimum contrib
 
 <!-- p. 78 -->
 <!-- entete-page: Les bénéficiaires d’un minimum de pension 08 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 77 -->
 
 publique, les régimes sont dits « intégrés » (il n’y a pas de complémentaire assimilable à l’Agirc-Arrco). Comme pour le minimum contributif, le montant du minimum garanti est proratisé selon la durée validée dans le régime. Le calcul du taux de proratisation diffère cependant selon la durée validée. Il n’est donc pas rigoureusement proportionnel à la durée de service effective.
 
@@ -3117,7 +3030,6 @@ Enfin, la réforme des retraites de 2023 simplifie l’accès aux mesures de rev
 
 <!-- p. 79 -->
 <!-- entete-page: 08 Les bénéficiaires d’un minimum de pension -->
-<!-- pied-page: 78 Les retraités et les retraites > Édition 2025 > DREES -->
 
 Entre 2009 et 2011, la part des nouveaux retraités de la MSA salariés touchant le minimum contribu­ tif avoisinait quant à elle les 73 %. Dans ce régime, outre l’effet de la modification des règles d’attri­ bution de ce dispositif à partir de 2012, la mise en place de la liquidation unique des régimes alignés (Lura) en 2017 a eu pour effet d’augmenter les pensions des nouveaux retraités, et donc de dimi­ nuer la proportion de bénéficiaires.
 
@@ -3141,14 +3053,11 @@ La première vague a bénéficié à près de 474 000 retraités pour un gain m
 
 <!-- p. 80 -->
 <!-- entete-page: Les bénéficiaires d’un minimum de pension 08 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 79 -->
 
 ###### durant la carrière. De plus, le montant moyen de la majoration exceptionnelle est plus important pour elles (57 euros bruts mensuels) que pour eux (36 euros). Ce résultat peut provenir d’un effet moins grand des seuils d’écrêtement du fait d’un niveau de pension tous régimes plus faible.
 
-###### Effectifs de bénéficiaires et montant brut mensuel moyen de la majoration exceptionnelle à la CNAV en 2023
-
 <!-- tableau id=p080-t135 pages=80 -->
-Effectifs de bénéficiaires et montant brut mensuel moyen de la majoration exceptionnelle à la CNAV en 2023
+- **Titre** : Effectifs de bénéficiaires et montant brut mensuel moyen de la majoration exceptionnelle à la CNAV en 2023
 
 | Année de liquidation | Retraités bénéficiant du minimum contributif Montant brut mensuel moyen Effectifs de Montant brut de la pension pensionnés mensuel moyen au régime concernés par de la majoration général des la majoration exceptionnelle bénéficiaires exceptionnelle (en euros) avec majoration (en euros) |  |  | Retraités ne bénéficiant pas du minimum contributif Montant brut Effectifs de mensuel moyen Montant brut pensionnés de la pension mensuel moyen concernés par au régime de la majoration la majoration général des exceptionnelle exceptionnelle bénéficiaires avec majoration |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3166,9 +3075,11 @@ Effectifs de bénéficiaires et montant brut mensuel moyen de la majoration exce
 | 2020 | 24 364 | 58 | 679 | 3 200 | 27 | 340 |
 | 2021 | 25 313 | 58 | 663 | 3 363 | 28 | 342 |
 | 2022 | 24 405 | 57 | 650 | 5 263 | 30 | 335 |
-<!-- /tableau -->
 
-Lecture > La première vague de la majoration exceptionnelle a bénéficié à 24 364 retraités de la CNAV ayant liquidé leurs droits en 2020 et qui bénéficiaient déjà du minimum contributif, pour un montant brut mensuel moyen de 58 euros. En tenant compte de cette majoration, le montant brut mensuel moyen de la pension de ces retraités est de 679 euros au régime général. Champ > Retraités de droit direct du régime général. Source > CNAV.
+- **Lecture** : La première vague de la majoration exceptionnelle a bénéficié à 24 364 retraités de la CNAV ayant liquidé leurs droits en 2020 et qui bénéficiaient déjà du minimum contributif, pour un montant brut mensuel moyen de 58 euros. En tenant compte de cette majoration, le montant brut mensuel moyen de la pension de ces retraités est de 679 euros au régime général.
+- **Champ** : Retraités de droit direct du régime général.
+- **Source** : CNAV.
+<!-- /tableau -->
 
 ###### Les femmes sont plus nombreuses que les hommes à percevoir un minimum de pension
 
@@ -3184,7 +3095,6 @@ davantage concernées que les hommes (34 % contre 15 %), ce constat étant tou
 
 <!-- p. 81 -->
 <!-- entete-page: 08 Les bénéficiaires d’un minimum de pension -->
-<!-- pied-page: 80 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### montant de l’avantage principal de droit direct moyen des femmes est en effet nettement infé­ rieur à celui des hommes (voir fiche 5).
 
@@ -3234,12 +3144,11 @@ MSA salariés RSI commerçants Régime général RSI artisans
 
 <!-- p. 82 -->
 <!-- entete-page: Les bénéficiaires d’un minimum de pension 08 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 81 -->
 
 ###### Tableau 1 Part des retraités nés en 1953, résidant en France et percevant un minimum de pension
 
 <!-- tableau id=p082-t093 pages=82 -->
-En %
+- **Titre** : En %
 
 |  | Retraités percevant un minimum dans au moins un régime | dont retraités percevant un minimum dans leur régime principal | dont retraités percevant un minimum uniquement dans un régime non principal | Retraités ne percevant aucun minimum | Ensemble |
 | --- | --- | --- | --- | --- | --- |
@@ -3255,14 +3164,17 @@ En %
 | › Femmes | 24 | 24 | - | 76 | 100 |
 | › Hommes | 4 | 4 | - | 96 | 100 |
 | › Ensemble | 14 | 14 | - | 86 | 100 |
-<!-- /tableau -->
 
-Note > Le régime principal est défini comme celui dans lequel l’assuré effectue la plus grande partie de sa carrière. Des données complémentaires sont disponibles dans le fichier Excel associé à cette fiche sur le site de la DREES : https://drees.solidarites-sante.gouv.fr. Lecture > 11 % des hommes nés en 1953 perçoivent un minimum de pension dans leur régime principal. Champ > Retraités d’une pension de droit direct d’un régime de base, nés en 1953, résidant en France, vivants au 31 décembre 2020. Source > DREES, EIR 2020.
+- **Note** : Le régime principal est défini comme celui dans lequel l’assuré effectue la plus grande partie de sa carrière. Des données complémentaires sont disponibles dans le fichier Excel associé à cette fiche sur le site de la DREES : https://drees.solidarites-sante.gouv.fr.
+- **Lecture** : 11 % des hommes nés en 1953 perçoivent un minimum de pension dans leur régime principal.
+- **Champ** : Retraités d’une pension de droit direct d’un régime de base, nés en 1953, résidant en France, vivants au 31 décembre 2020.
+- **Source** : DREES, EIR 2020.
+<!-- /tableau -->
 
 ###### Tableau 2 Part des retraités nés en 1953, résidant en France et percevant un minimum de pension, selon le régime principal d’affiliation
 
 <!-- tableau id=p082-t388 pages=82 -->
-En %
+- **Titre** : En %
 
 |  | Retraités percevant un minimum dans leur régime principal › Femmes | Retraités percevant un minimum dans leur régime principal › Hommes | Retraités percevant un minimum dans leur régime principal › Ensemble | Retraités percevant un minimum uniquement dans un régime non principal › Femmes | Retraités percevant un minimum uniquement dans un régime non principal › Hommes | Retraités percevant un minimum uniquement dans un régime non principal › Ensemble |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3282,16 +3194,13 @@ nd : non disponible. 1. Régimes spéciaux : SNCF, RATP, CNIEG, Enim, etc. Note 
 
 <!-- p. 83 -->
 <!-- entete-page: 08 Les bénéficiaires d’un minimum de pension -->
-<!-- pied-page: 82 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ne percevant aucun minimum de pension. Par ailleurs, la durée moyenne cotisée au titre de l’emploi est beaucoup plus faible parmi les retrai­ tés percevant un minimum de pension dans leur régime principal (99 trimestres, soit 24,75 ans) que parmi ceux qui n’en bénéficient pas (151 tri­ mestres, soit 37,75 ans). Les bénéficiaires nés en 1953 et résidant en France comptent ainsi 29 % de trimestres non cotisés au titre de l’emploi5 parmi leurs trimestres validés. En outre, 42 % ont une carrière complète, contre 71 % des retraités ne percevant aucun minimum de pension. Les femmes sont surreprésentées parmi les bénéfi­ ciaires des minima de pension. Elles représentent ainsi 71 % des bénéficiaires nés en 1953 et résidant en France, contre 52 % de l’ensemble des retraités de droit direct de cette génération.
 
 Parmi les bénéficiaires d’un minimum de pen­ sion nés en 1953 et résidant en France, 36 % ont liquidé leurs droits pour inaptitude ou pour invali­ dité (contre 8 % de ceux ne touchant aucun mini­ mum de retraite). Au sein de cette génération, les retraités qui perçoivent un minimum de pension de leur régime principal liquident par ailleurs plus tardivement leurs droits (à 62,6 ans en moyenne) que les retraités ne percevant aucun minimum de pension (qui partent à 61,6 ans). Ces bénéfi­ ciaires sont par ailleurs plus nombreux à partir à la retraite à l’âge d’annulation de la décote (AAD) ou après (25 % contre 8 %). En effet, les assurés qui ne peuvent atteindre le taux plein par la durée sont incités à attendre l’AAD pour en bénéficier, et ainsi devenir éligibles au minimum de pension, proratisé le cas échéant (encadré 1).
 
-###### Tableau 3 Carrière des retraités nés en 1953, résidant en France et percevant un minimum de pension
-
 <!-- tableau id=p083-t312 pages=83 -->
-Tableau 3  Carrière des retraités nés en 1953, résidant en France et percevant un minimum de pension
+- **Titre** : Tableau 3  Carrière des retraités nés en 1953, résidant en France et percevant un minimum de pension
 
 |  | Retraités percevant un minimum dans leur régime principal › Femmes | Retraités percevant un minimum dans leur régime principal › Hommes | Retraités percevant un minimum dans leur régime principal › Ensemble | Retraités percevant un minimum uniquement dans un régime non principal › Femmes | Retraités percevant un minimum uniquement dans un régime non principal › Hommes | Retraités percevant un minimum uniquement dans un régime non principal › Ensemble | Retraités ne percevant aucun minimum › Femmes | Retraités ne percevant aucun minimum › Hommes | Retraités ne percevant aucun minimum › Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3315,16 +3224,13 @@ AAD : âge d’annulation de la décote (66 ans et 2 mois pour la génération 
 
 <!-- p. 84 -->
 <!-- entete-page: Les bénéficiaires d’un minimum de pension 08 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 83 -->
 
 La pension de droit direct moyenne des retrai­ tés nés en 1953, résidant en France et perce­ vant un minimum de pension dans leur régime principal est de 750  euros bruts mensuels, les majorations liées au minimum de pension s’élevant à 140 euros en moyenne (tableau 4).
 
 Pour ces retraités, le minimum de pension représente en moyenne 25 % de la pension de droit direct ; pour un quart d’entre eux, il en représente moins de 10 %. À l’opposé, pour un quart d’entre eux également, cette part est supérieure à 35 %.
 
-###### Tableau 4 Montants bruts de pension des retraités nés en 1953, résidant en France et percevant un minimum
-
 <!-- tableau id=p084-t177 pages=84 -->
-Tableau 4  Montants bruts de pension des retraités nés en 1953, résidant en France et percevant un minimum
+- **Titre** : Tableau 4  Montants bruts de pension des retraités nés en 1953, résidant en France et percevant un minimum
 
 |  | Retraités percevant un minimum dans leur régime principal › Femmes | Retraités percevant un minimum dans leur régime principal › Hommes | Retraités percevant un minimum dans leur régime principal › Ensemble | Retraités percevant un minimum uniquement dans un régime non principal › Femmes | Retraités percevant un minimum uniquement dans un régime non principal › Hommes | Retraités percevant un minimum uniquement dans un régime non principal › Ensemble | Retraités ne percevant aucun minimum › Femmes | Retraités ne percevant aucun minimum › Hommes | Retraités ne percevant aucun minimum › Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3338,9 +3244,12 @@ Tableau 4  Montants bruts de pension des retraités nés en 1953, résidant en 
 | › Premier quartile | 11 | 8 | 10 | 2 | 1 | 2 | - | - | - |
 | › Médiane | 22 | 18 | 21 | 7 | 3 | 5 | - | - | - |
 | › Dernier quartile | 35 | 34 | 35 | 16 | 7 | 12 | - | - | - |
-<!-- /tableau -->
 
-Note > La pension de droit direct comprend la majoration pour trois enfants ou plus. La pension totale inclut le droit direct, le droit dérivé et la majoration pour trois enfants ou plus. Lecture > Le minimum de pension représente 25 % en moyenne du droit direct des retraités nés en 1950 et percevant un minimum dans leur régime principal. Champ > Retraités de droit direct d’un régime de base, nés en 1953, résidant en France, vivants au 31 décembre 2020. Source > DREES, EIR 2020.
+- **Note** : La pension de droit direct comprend la majoration pour trois enfants ou plus. La pension totale inclut le droit direct, le droit dérivé et la majoration pour trois enfants ou plus.
+- **Lecture** : Le minimum de pension représente 25 % en moyenne du droit direct des retraités nés en 1950 et percevant un minimum dans leur régime principal.
+- **Champ** : Retraités de droit direct d’un régime de base, nés en 1953, résidant en France, vivants au 31 décembre 2020.
+- **Source** : DREES, EIR 2020.
+<!-- /tableau -->
 
 ###### Pour en savoir plus
 
@@ -3357,7 +3266,6 @@ Note > La pension de droit direct comprend la majoration pour trois enfants ou p
 ###### > Conseil d’orientation des retraites (COR) (2023, février). Réunion du Conseil du 16 février 2023 (documents 4 et 4 bis).
 
 <!-- p. 85 -->
-<!-- pied-page: 84 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ### Le niveau de vie des retraités 09
 
@@ -3371,7 +3279,6 @@ L’examen des seules pensions de retraite ne rend pas précisément compte du n
 
 <!-- p. 86 -->
 <!-- entete-page: Le niveau de vie des retraités 09 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 85 -->
 
 Par ailleurs, les retraités sont davantage pro­ priétaires de leur logement que l’ensemble de la population3. En 20194, en valorisant l’avan­ tage que procure le fait d’être propriétaire sur le niveau de vie5, le niveau de vie médian des retraités était supérieur de 9,5 % à celui de l’en­ semble de la population (contre +3,3 % sans en tenir compte). Comme les pensions de retraite constituent la majeure partie des ressources des retraités (voir infra), l’évolution du niveau de vie moyen de ces derniers (sans tenir compte de l’avantage d’être propriétaire de son logement) est influencée par celle de la pension moyenne (graphique 2). Ces évolutions sont cependant loin d’être iden­ tiques. En particulier, de 2012 à 2017, le niveau de vie des retraités a moins dynamiquement évolué en moyenne que le montant net des
 
@@ -3389,7 +3296,6 @@ Les ménages dont au moins l’un des membres est retraité sont définis comme 
 
 <!-- p. 87 -->
 <!-- entete-page: 09 Le niveau de vie des retraités -->
-<!-- pied-page: 86 Les retraités et les retraites > Édition 2025 > DREES -->
 
 pour une partie des retraités. Entre 2018 et 2020, le niveau de vie médian des retraités augmente de nouveau, même si sa progression est un peu moins vive que celle en population générale. Les revalorisations des montants de pension sont alors inférieures à l’inflation. L’introduction des coefficients de minoration appliqués aux pensions servies par l’Agirc-Arrco lors des trois
 
@@ -3419,16 +3325,13 @@ Les pensions de retraite, les allocations chômage et les indemnités journaliè
 
 <!-- p. 88 -->
 <!-- entete-page: Le niveau de vie des retraités 09 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 87 -->
 
 Par ailleurs, les mesures sociales et fiscales appli­ quées en 2023 engendrent une baisse du niveau de vie des ménages retraités, de 40 euros en moyenne cette année-là6, contre 50 euros pour l’ensemble des ménages (encadré 3). Cet effet,
 
 qui touche plus particulièrement les retraités les moins aisés, est le contrecoup de la non-recon­ duction des mesures exceptionnelles de soutien prises en 2022. Parmi elles, notamment, les reva­ lorisations anticipées de certaines prestations
 
-###### Tableau 1 Répartition et niveaux de vie moyens et médians mensuels des retraités en 2022, selon leur position dans la distribution du niveau de vie
-
 <!-- tableau id=p088-t171 pages=88 -->
-Tableau 1  Répartition et niveaux de vie moyens et médians mensuels des retraités en 2022, selon leur position dans la distribution du niveau de vie
+- **Titre** : Tableau 1  Répartition et niveaux de vie moyens et médians mensuels des retraités en 2022, selon leur position dans la distribution du niveau de vie
 
 |  | Ensemble de la population | Retraités | Retraités dont le niveau de vie est... › <D2 | Retraités dont le niveau de vie est... › [D2 ; D4[ | Retraités dont le niveau de vie est... › [D4 ; D6[ | Retraités dont le niveau de vie est... › [D6 ; D8[ | Retraités dont le niveau de vie est... › ≥D8 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3469,7 +3372,6 @@ Retraités Ensemble En euros constants de 2022
 
 <!-- p. 89 -->
 <!-- entete-page: 09 Le niveau de vie des retraités -->
-<!-- pied-page: 88 Les retraités et les retraites > Édition 2025 > DREES -->
 
 et minima sociaux, ainsi que le versement de l’indemnité inflation, de la prime exceptionnelle de rentrée et du chèque énergie. Les ménages retraités situés au-dessus du 7e décile de niveau de vie bénéficient quant à eux de la dernière
 
@@ -3478,7 +3380,7 @@ phase d’exonération de la taxe d’habitation et, dans une moindre mesure, de
 ###### Tableau 2 Décomposition du revenu disponible moyen des ménages en 2022, selon leur position dans la distribution du niveau de vie
 
 <!-- tableau id=p089-t174 pages=89 -->
-En %
+- **Titre** : En %
 
 | Composantes du revenu disponible | Ensemble des ménages | Ménages dont au moins l’un des membres est retraité7… | <D2 | dont le niveau de vie est… [D2 ; D4[ [D4 ; D6[ [D6 ; D8[ | dont le niveau de vie est… [D2 ; D4[ [D4 ; D6[ [D6 ; D8[ | dont le niveau de vie est… [D2 ; D4[ [D4 ; D6[ [D6 ; D8[ | ≥D8 | Ménages dont l’ensemble des membres sont retraités7 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3503,7 +3405,6 @@ En %
 
 <!-- p. 90 -->
 <!-- entete-page: Le niveau de vie des retraités 09 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 89 -->
 
 nationale de solidarité pour l’autonomie (CNSA), donne par ailleurs la possibilité d’estimer le niveau de vie des seniors en institution. Le niveau de vie médian de ces derniers est de 1 400 euros en 2016, soit un niveau inférieur de près de 25 % à celui des seniors en logement ordinaire à la même date (1 830 euros) [encadré 4].
 
@@ -3539,7 +3440,6 @@ Pension totale moyenne Niveau de vie moyen des retraités
 
 <!-- p. 91 -->
 <!-- entete-page: 09 Le niveau de vie des retraités -->
-<!-- pied-page: 90 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### Encadré 3 Les effets redistributifs des mesures sociofiscales de 2023
 
@@ -3587,7 +3487,6 @@ Prélèvements directs Prestations exceptionnelles Prestations pérennes Effet t
 
 <!-- p. 92 -->
 <!-- entete-page: Le niveau de vie des retraités 09 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 91 -->
 
 De même, les mesures exceptionnelles liées au dispositif du chèque énergie2 n’ont pas été recon­ duites en 2023. Elles recouvraient le doublement du montant du bonus de 2022 par rapport à 2021 (200 euros par foyer) et le chèque exceptionnel de 100 euros accordé aux foyers aux revenus modestes non bénéficiaires du chèque énergie. L’effet moyen sur le revenu disponible des ménages retraités serait de -150 euros par an en 2023, pour plus de 3 millions de ménages concernés.
 
@@ -3613,7 +3512,6 @@ retraité, quel que soit le cinquième de la distribu­ tion du niveau de vie o�
 
 <!-- p. 93 -->
 <!-- entete-page: 09 Le niveau de vie des retraités -->
-<!-- pied-page: 92 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### Encadré 4 Le niveau de vie des seniors en institution en 2016
 
@@ -3627,10 +3525,8 @@ Parmi les seniors vivant en institution, 97 % touchent une pension de retraite. 
 
 ###### Pour finir, 77 % des seniors en institution perçoivent des revenus issus d’un patrimoine. Il existe cependant de fortes disparités selon les situations matrimoniales. Ainsi, 87 % des couples et 85 % des hommes veufs en déclarent, contre 65 % des personnes seules non veuves.
 
-###### Niveau de vie des seniors et taux de détention des principales composantes du niveau de vie, selon le type de ménage
-
 <!-- tableau id=p093-t423 pages=93 -->
-Niveau de vie des seniors et taux de détention des principales composantes du niveau de vie, selon le type de ménage
+- **Titre** : Niveau de vie des seniors et taux de détention des principales composantes du niveau de vie, selon le type de ménage
 
 | Type de ménage | Part en institution pour personnes âgées (en %) | Niveau de vie médian (en euros par mois) | Pensions | Taux de détention (en %) Revenus du Allocations AAH patrimoine logement | Taux de détention (en %) Revenus du Allocations AAH patrimoine logement | Taux de détention (en %) Revenus du Allocations AAH patrimoine logement | Aspa |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3646,7 +3542,6 @@ AAH : allocation aux adultes handicapés ; Aspa : allocation de solidarité aux 
 
 <!-- p. 94 -->
 <!-- entete-page: Le niveau de vie des retraités 09 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 93 -->
 
 faibles, ils bénéficient en effet davantage des transferts sociaux et fiscaux, notamment des aides au logement et des minima sociaux8. En revanche, les revenus d’activité et les revenus du patrimoine représentent une part plus éle­ vée dans le revenu disponible des ménages les plus aisés que dans celui des ménages appartenant aux autres cinquièmes. En effet, la part des revenus d’activité augmente avec le niveau de vie. Elle est ainsi de 4,0 % pour les ménages comprenant au moins un retraité situé en dessous du deuxième décile, et de 28,4 % pour ceux situés au-dessus du huitième. Il en est de même de la part des reve­ nus du patrimoine, qui s’échelonne de 4,1 % à 29,6 % du premier au dernier cinquième.
 
@@ -3660,16 +3555,13 @@ une personne seule est de 953,45 euros au 1er avril (voir fiche 25), donne à l
 
 <!-- p. 95 -->
 <!-- entete-page: 09 Le niveau de vie des retraités -->
-<!-- pied-page: 94 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### La redistribution du système sociofiscal diminue de plus de 3 points le taux de pauvreté des retraités
 
 Le système de retraite par répartition et le mode de calcul des pensions relèvent d’une logique contributive12, selon laquelle le revenu primaire du travail est en partie redistribué via des revenus de remplacement. Cependant, le système sociofiscal français comprend de surcroît des dispositifs de redistribution sous forme de prestations sociales non contribu­ tives (notamment aides au logement et minima sociaux), d’un impôt progressif (impôt sur le revenu) et d’impôts proportionnels (CSG et contribution au remboursement de la dette sociale [CRDS]). Le revenu initial, dont font partie les pensions de retraite, correspond au revenu avant redistribution.
 
-###### Tableau 3 Effet de la redistribution sur le taux de pauvreté et l’intensité de la pauvreté à 60 % du niveau de vie médian en 2022, selon diverses caractéristiques
-
 <!-- tableau id=p095-t221 pages=95 -->
-Tableau 3  Effet de la redistribution sur le taux de pauvreté et l’intensité de la pauvreté à 60 % du niveau de vie médian en 2022, selon diverses caractéristiques
+- **Titre** : Tableau 3  Effet de la redistribution sur le taux de pauvreté et l’intensité de la pauvreté à 60 % du niveau de vie médian en 2022, selon diverses caractéristiques
 
 |  | Taux de pauvreté › Avant redistribution (en %) | Taux de pauvreté › Après redistribution (en %) | Taux de pauvreté › Effet de la redistribution (en points) | Taux de pauvreté › Effet de la redistribution en termes relatifs (en %) | Intensité de la pauvreté › Avant redistribution (en %) | Intensité de la pauvreté › Après redistribution (en %) | Intensité de la pauvreté › Effet de la redistribution (en points) | Intensité de la pauvreté › Effet de la redistribution en termes relatifs (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3695,7 +3587,6 @@ Tableau 3  Effet de la redistribution sur le taux de pauvreté et l’intensit�
 
 <!-- p. 96 -->
 <!-- entete-page: Le niveau de vie des retraités 09 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 95 -->
 
 À partir de ce seul revenu, le taux de pauvreté de l’ensemble de la population s’établirait à 21,2 %, et l’intensité de la pauvreté à 38,1 % (tableau 3). Le taux de pauvreté des retraités avant redistri­ bution s’établirait quant à lui à 13,3 %. La redistri­ bution opérée par le système sociofiscal réduit le taux de pauvreté. Il baisse celui de l’ensemble de la population de 6,8 points et celui des retrai­ tés de 3,3 points. L’un et l’autre passent ainsi res­
 
@@ -3727,7 +3618,6 @@ par mois, soit le seuil en dessous duquel se situent les 20 % des personnes rés
 
 <!-- p. 97 -->
 <!-- entete-page: Les masses financières relatives -->
-<!-- pied-page: 96 Les retraités et les retraites > Édition 2025 > DREES -->
 
 10
 
@@ -3743,7 +3633,6 @@ D’après les comptes de la protection sociale1 (CPS) [encadré 1], les pension
 
 <!-- p. 98 -->
 <!-- entete-page: Les masses financières relatives aux pensions de retraite 10 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 97 -->
 
 ###### Encadré 1 Champ des comptes de la protection sociale et comparaisons européennes
 
@@ -3751,10 +3640,8 @@ Les comptes de la protection sociale (CPS), réalisés annuellement par la DREES
 
 Le champ des pensions de retraite des régimes légalement obligatoires français (PRRO), qui est étudié dans cette fiche, correspond à 92 % des prestations du risque vieillesse-survie en 2023. Le champ complet du risque vieillesse-survie des CPS comprend en sus les prestations versées par des organismes privés d’assurance au titre de leurs contrats collectifs (pensions de retraite et indemnités de départ à la retraite), le minimum vieillesse, les prestations liées à la dépendance des personnes âgées (allocation personnalisée d’autonomie, notamment) et d’autres prestations vieillesse (principalement les prestations d’employeurs et l’action sociale des caisses) [tableau ci-dessous]. La même convention est suivie pour les pensions d’invalidité à la fois dans le champ des PRRO et dans le champ complet du risque vieillesse-survie des CPS : à partir de l’âge d’ouverture des droits à la retraite (AOD), les pensions d’invalidité versées par les régimes spéciaux sont consi­ dérées comme étant des pensions de retraite.
 
-###### Prestations du risque vieillesse-survie en 2023
-
 <!-- tableau id=p098-t269 pages=98 -->
-Prestations du risque vieillesse-survie en 2023
+- **Titre** : Prestations du risque vieillesse-survie en 2023
 
 |  | En milliards d’euros dont champ CPS PRRO | En milliards d’euros dont champ CPS PRRO |
 | --- | --- | --- |
@@ -3781,7 +3668,6 @@ CPS : comptes de la protection sociale ; PRRO : pensions de retraite des régime
 
 <!-- p. 99 -->
 <!-- entete-page: 10 Les masses financières relatives aux pensions de retraite -->
-<!-- pied-page: 98 Les retraités et les retraites > Édition 2025 > DREES -->
 
 Les CPS s’inscrivent également dans le cadre des comptes nationaux et constituent la réponse de la France au Système européen de statistiques intégrées de protection sociale (Sespros). Le champ des CPS est ainsi identique à celui du Sespros. La mise à disposition de ces données par Eurostat permet de comparer les prestations du risque vieillesse-survie en Europe. Les masses financières relatives aux prestations du risque vieillesse-survie en France font partie des plus élevées d’Europe, avec l’Italie, l’Autriche et la Finlande (graphique ci-dessous). Sur le champ total, elles s’élèvent à 14,2 % du PIB en France en 2023 ; à titre comparatif, ces prestations représentent 16,6 % du PIB en Italie et 11,8 % du PIB en Allemagne.
 
@@ -3861,10 +3747,8 @@ France
 
 Note > Les données pour 2023 des pays de l’Union européenne absentes de ce graphique ne sont pas encore disponibles. Le champ de ces comparaisons internationales est un peu plus large que celui des graphiques 1 et 2. Champ > Tous les régimes (privés et publics, obligatoires et facultatifs) nationaux. Champ plus large que le reste de la fiche. Source > Eurostat, Sespros.
 
-###### Tableau 1 Masses financières relatives aux pensions de retraite
-
 <!-- tableau id=p099-t459 pages=99 -->
-Tableau 1  Masses financières relatives aux pensions de retraite
+- **Titre** : Tableau 1  Masses financières relatives aux pensions de retraite
 
 |  |  | 1990 | 2020 | 2021 | 2022 | 2023(p) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3880,7 +3764,6 @@ Tableau 1  Masses financières relatives aux pensions de retraite
 
 <!-- p. 100 -->
 <!-- entete-page: Les masses financières relatives aux pensions de retraite 10 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 99 -->
 
 ###### Soutenues par les mesures de revalorisation, les masses financières relatives aux pensions de retraite continuent de croître fortement en 2023
 
@@ -3940,7 +3823,6 @@ En 2023, les dépenses totales relatives aux pen­ sions de retraite augmentent 
 
 <!-- p. 101 -->
 <!-- entete-page: 10 Les masses financières relatives aux pensions de retraite -->
-<!-- pied-page: 100 Les retraités et les retraites > Édition 2025 > DREES -->
 
 Les masses financières relatives aux pensions de droit direct concentrent l’essentiel des dépenses effectuées pour l’ensemble des retraites (89 % en 2023). Elles augmentent de 5,1 % en 2023, après une hausse de 4,7 % en 2022. Cette forte progression s’explique, en premier lieu, par les mesures de revalorisation des pensions intervenues en 2022 et 2023 (voir supra) et, en second lieu – dans une moindre mesure cepen­ dant –, par la hausse du nombre de pensionnés (+1,3 % en 2023). En effet, l’arrivée de nouveaux retraités issus des générations nombreuses du baby-boom continue de soutenir la hausse du nombre de bénéficiaires de pensions de droit direct (voir fiche 1). Les masses financières relatives aux pensions de droit dérivé représentent quant à elles 11 % de l’ensemble des pensions en 2023. Elles augmen­ tent également en 2023 (+3,9 % en euros cou­ rants, après +2,5 % en 2022). En tenant compte de l’inflation4, la croissance des dépenses pour les pensions de retraite en euros constants est quasi-nulle en 2023 (+0,1 %, après -0,7 % en 2022), en raison de la poursuite de la forte hausse des prix (+4,9 % en moyenne annuelle, après +5,2  % en 2022). En euros constants, les dépenses relatives aux pensions de droit direct augmentent légèrement (+0,2 % en 2023, après -0,5 % en 2022), tandis que celles relatives aux pensions de droit dérivé dimi­ nuent à nouveau ( 0,9 % en 2023, après -2,6 % en 2022) et poursuivent ainsi la baisse observée depuis 2017.
 
@@ -3948,10 +3830,8 @@ Les masses financières relatives aux pensions de droit direct concentrent l’e
 
 En 2023, le régime général verse 40 % des mon­ tants de pensions de retraite (graphique 2). Les autres régimes de salariés, qui incluent les régimes directs d’employeurs comme ceux de la fonction publique, des salariés agricoles et d’autres régimes spécifiques, se situent en deu­ xième position des principaux organismes ver­ seurs (28 % du total). Ils sont suivis de près par les régimes complémentaires de salariés (Agirc-Arrco, Ircantec, etc.), qui assurent notamment le versement des pensions de retraite complémen­ taire légalement obligatoires (26 %). Les régimes de non-salariés5 (régimes de base et complé­ mentaires) contribuent à hauteur de 6 % au versement des pensions totales. Enfin, le régime
 
-###### Tableau 2 Évolution des masses financières relatives aux pensions de retraite
-
 <!-- tableau id=p101-t416 pages=101 -->
-Tableau 2  Évolution des masses financières relatives aux pensions de retraite
+- **Titre** : Tableau 2  Évolution des masses financières relatives aux pensions de retraite
 
 |  | Évolution en moyenne annuelle (en %, euros courants) › 1990 - 2023(p) | Évolution en moyenne annuelle (en %, euros courants) › 2021 - 2022 | Évolution en moyenne annuelle (en %, euros courants) › 2022 - 2023(p) | Évolution en moyenne annuelle (en %, euros constants) › 1990 - 2023(p) | Évolution en moyenne annuelle (en %, euros constants) › 2021 - 2022 | Évolution en moyenne annuelle (en %, euros constants) › 2022 - 2023(p) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3966,7 +3846,6 @@ Tableau 2  Évolution des masses financières relatives aux pensions de retrait
 
 <!-- p. 102 -->
 <!-- entete-page: Les masses financières relatives aux pensions de retraite 10 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 101 -->
 
 d’intervention sociale de l’État verse moins de 1 % du total des dépenses, principalement pour les retraites du combattant. Cette répartition est quasi-stable depuis l’intégration de la Sécu­ rité sociale des indépendants (SSI) au régime général en 2018. Entre 1990 et 2023, les pensions versées par le régime général et par les régimes complémen­ taires de salariés ont progressé respectivement de 4,6 % et de 4,3 % par an en moyenne en euros courants. Cette hausse s’explique notamment par la forte augmentation du nombre d’an­ ciens salariés parmi les retraités. Dans les autres régimes de salariés, les masses financières rela­ tives aux pensions versées ont progressé de 3,3 % par an en moyenne en euros courants pendant cette même période. Elles ont augmenté plus faiblement dans les régimes de non-salariés (+2,0 % par an en moyenne en euros courants) en raison de l’intégration de la SSI au régime général en 20186, de la démographie spécifique de ces régimes – notamment de la baisse du nombre des exploitants agricoles et, dans une moindre mesure, des artisans-commerçants. Enfin, les versements de pensions par le régime d’interven­
 
@@ -4020,7 +3899,6 @@ tion sociale de l’État7 ont diminué depuis 1990 de 2,4 % par an en moyenne 
 
 <!-- p. 103 -->
 <!-- entete-page: 10 Les masses financières relatives aux pensions de retraite -->
-<!-- pied-page: 102 Les retraités et les retraites > Édition 2025 > DREES -->
 
 les masses financières relatives aux pensions de droit direct versées par le régime général aug­ mentent en moyenne de 5,0 % par an en euros courants, contre 2,3 % pour les pensions de droit dérivé. La croissance des masses financières rela­ tives aux pensions de droit direct versées par les
 
@@ -4036,7 +3914,6 @@ régimes complémentaires est de 4,5 %, tandis que celle des masses financière
 
 <!-- p. 105 -->
 <!-- entete-page: Les durées de carrière des retraités -->
-<!-- pied-page: 104 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ### et la part des carrières complètes ou incomplètes 11
 
@@ -4064,7 +3941,6 @@ La durée de carrière représente une part de plus en plus élevée de la duré
 
 <!-- p. 106 -->
 <!-- entete-page: Les durées de carrière des retraités et la part des carrières complètes ou incomplètes 11 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 105 -->
 
 ###### Graphique 1 Durée de carrière en proportion de la durée de vie totale, selon la génération
 
@@ -4182,7 +4058,6 @@ Note > La carrière est considérée comme complète si la somme des coefficient
 
 <!-- p. 107 -->
 <!-- entete-page: 11 Les durées de carrière des retraités et la part des carrières complètes ou incomplètes -->
-<!-- pied-page: 106 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### En revanche, la part des hommes retraités ayant validé une carrière complète est quasiment stable jusqu’à la génération 1946 et décroît ensuite légère­ ment à partir de cette génération. Cette inflexion pourrait traduire, pour partie au moins, les effets des réformes des retraites depuis 2003 (hausse de la durée requise pour le taux plein et de la durée de référence pour une carrière complète dans les régimes de base, baisse du barème de la décote au régime général et dans les régimes alignés, etc.).
 
@@ -4198,10 +4073,8 @@ Note > La carrière est considérée comme complète si la somme des coefficient
 
 ###### les hommes, 96 %). Le coefficient de proratisation moyen est faible dans les régimes tels que la Mutua­ lité sociale agricole (MSA) salariés ou la Sécurité sociale des indépendants (SSI), où les durées vali­ dées sont généralement courtes (tableau 1).
 
-###### Tableau 1 Coefficient de proratisation moyen par régime, pour la génération née en 1953 résidant en France
-
 <!-- tableau id=p107-t303 pages=107 -->
-Tableau 1  Coefficient de proratisation moyen par régime, pour la génération née en 1953 résidant en France
+- **Titre** : Tableau 1  Coefficient de proratisation moyen par régime, pour la génération née en 1953 résidant en France
 
 |  | Femmes | Hommes | Ensemble |
 | --- | --- | --- | --- |
@@ -4227,7 +4100,6 @@ Tableau 1  Coefficient de proratisation moyen par régime, pour la génération
 
 <!-- p. 108 -->
 <!-- entete-page: Les durées de carrière des retraités et la part des carrières complètes ou incomplètes 11 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 107 -->
 
 ###### Les écarts de durées de carrière moyennes entre les femmes et les hommes se réduisent au fil des générations
 
@@ -4329,7 +4201,6 @@ Note > La durée cotisée correspond au nombre de trimestres validés au seul t
 
 <!-- p. 109 -->
 <!-- entete-page: 11 Les durées de carrière des retraités et la part des carrières complètes ou incomplètes -->
-<!-- pied-page: 108 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### En effet, l’allocation vieillesse des parents au foyer (AVPF) – introduite en 1972 – et l’extension du champ de ses bénéficiaires au début des années 1980 ont compensé en partie, pour les femmes, les interruptions de carrière liées aux enfants8. De plus, depuis 1972, des majorations de durée d’assurance (MDA)9 pour l’accouche­ ment et l’éducation des enfants sont attribuées aux parents et, de fait, en très grande majo­ rité aux mères10. L’augmentation générale des durées de carrière à partir de la génération née en 1934 tient non seulement à la hausse des durées de carrière des femmes mais aussi, pour partie, à l’élévation de la durée requise pour
 
@@ -4415,7 +4286,6 @@ Note > La durée cotisée correspond au nombre de trimestres validés au seul ti
 
 <!-- p. 110 -->
 <!-- entete-page: Les durées de carrière des retraités et la part des carrières complètes ou incomplètes 11 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 109 -->
 
 ###### retraités résidant en France à avoir effectué une partie de leur carrière hors du territoire national.
 
@@ -4437,10 +4307,8 @@ Note > La durée cotisée correspond au nombre de trimestres validés au seul ti
 
 ###### 14,4 millions de personnes (tableau 2). Les retrai­ tés actuels ont ainsi validé en moyenne 92 % de la durée d’assurance requise de leur génération pour partir à la retraite au taux plein. Cet écart est
 
-###### Tableau 2 Nombre de retraités de droit direct d’un régime de base résidant en France fin 2020, en personnes physiques et en EQCC
-
 <!-- tableau id=p110-t303 pages=110 -->
-Tableau 2  Nombre de retraités de droit direct d’un régime de base résidant en France fin 2020, en personnes physiques et en EQCC
+- **Titre** : Tableau 2  Nombre de retraités de droit direct d’un régime de base résidant en France fin 2020, en personnes physiques et en EQCC
 
 |  | Effectifs de droit direct Effectifs de droit direct en EQCC en personnes physiques › Femmes Niveau3 (en milliers) | Effectifs de droit direct Effectifs de droit direct en EQCC en personnes physiques › Hommes Niveau3 (en milliers) | Effectifs de droit direct Effectifs de droit direct en EQCC en personnes physiques › Ensemble Niveau3 (en milliers) | Effectifs de droit direct Effectifs de droit direct en EQCC en personnes physiques › Femmes Niveau Part (en milliers) (en % ) | Effectifs de droit direct Effectifs de droit direct en EQCC en personnes physiques › Femmes Niveau Part (en milliers) (en % ) | Effectifs de droit direct Effectifs de droit direct en EQCC en personnes physiques › Hommes Niveau Part (en milliers) (en % ) | Effectifs de droit direct Effectifs de droit direct en EQCC en personnes physiques › Hommes Niveau Part (en milliers) (en % ) | Effectifs de droit direct Effectifs de droit direct en EQCC en personnes physiques › Ensemble Niveau Part (en milliers) (en % ) | Effectifs de droit direct Effectifs de droit direct en EQCC en personnes physiques › Ensemble Niveau Part (en milliers) (en % ) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4464,7 +4332,6 @@ EQCC : équivalent carrière complète. 1. Voir le champ de la retraite (annexe
 
 <!-- p. 111 -->
 <!-- entete-page: 11 Les durées de carrière des retraités et la part des carrières complètes ou incomplètes -->
-<!-- pied-page: 110 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### nettement plus élevé parmi les femmes que parmi les hommes (respectivement -14 % et -1 %).
 
@@ -4483,7 +4350,7 @@ EQCC : équivalent carrière complète. 1. Voir le champ de la retraite (annexe
 ###### Tableau 3 Comparaison des effectifs par tête et en EQCC, selon la génération
 
 <!-- tableau id=p111-t314 pages=111 -->
-En milliers
+- **Titre** : En milliers
 
 |  | 1930 | 1932 | 1934 | 1936 | 1938 | 1940 | 1942 | 1944 | 1946 | 1947 | 1948 | 1949 | 1950 | 1951 | 1952 | 1953 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4504,7 +4371,6 @@ EQCC : équivalent carrière complète. Lecture > L’écart entre les effectif
 
 <!-- p. 112 -->
 <!-- entete-page: Les durées d’assurance validées -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 111 -->
 
 ### par les actifs pour leur retraite 12
 
@@ -4524,7 +4390,6 @@ cette durée était passée de 38,3 trimestres (soit 9,6 années) à 43,1 trimes
 
 <!-- p. 113 -->
 <!-- entete-page: 12 Les durées d’assurance validées par les actifs pour leur retraite -->
-<!-- pied-page: 112 Les retraités et les retraites > Édition 2025 > DREES -->
 
 jusqu’aux générations nées dans la deuxième moitié des années 1970. En outre, elle traduit une plus grande difficulté à s’insérer sur le marché du travail pour les personnes nées entre la fin des années 1950 et le début des années 1960, moins concernées par la prolongation des études que les générations suivantes. Ces générations ont en effet été pénalisées par la montée du chômage à partir de la fin des années 1970, quand leurs aînés ont bénéficié, au contraire, de conditions d’entrée sur le marché du travail plus favorables. Par rapport aux premières générations d’après-guerre, les générations suivantes débutent leur carrière plus tardivement. En particulier, elles comptent moins d’individus ayant com­ mencé à travailler avant 17 ans. Cette entrée tardive sur le marché du travail se traduit par une augmentation de l’âge moyen de début de carrière. Au sein de la génération 1950, deux assurés sur cinq ont ainsi validé plus de 50 tri­ mestres avant 30 ans (ce qui indique un début de carrière à 17 ans ou avant), l’âge moyen de première validation d’une année complète s’éle­ vant à 19,3 ans pour les femmes, et à 18,8 ans pour les hommes. Au sein de la génération 1976, cette proportion n’est plus que de 5 %, et l’âge moyen de première validation d’une année
 
@@ -4632,7 +4497,6 @@ Note > Il s’agit de l’âge en différence de millésime, c’est-à-dire de 
 
 <!-- p. 114 -->
 <!-- entete-page: Les durées d’assurance validées par les actifs pour leur retraite 12 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 113 -->
 
 période plus favorable du tout début des années 2000, ont validé légèrement plus de trimestres à 30 ans que ceux nés quelques années avant ou quelques années après (32,5 trimestres pour ceux nés en 1980 ou en 1982, contre 31,8 pour ceux nés en 1976, et 31,4 pour ceux nés en 1986). Quelle que soit la génération considérée, la durée moyenne validée à 30 ans par les femmes est inférieure à celle validée par les hommes.
 
@@ -4648,7 +4512,6 @@ allant de 30 à 49 ans, les hommes valident en moyenne plus de 4 années sur les
 
 <!-- p. 115 -->
 <!-- entete-page: 12 Les durées d’assurance validées par les actifs pour leur retraite -->
-<!-- pied-page: 114 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### Graphique 2 Rythmes moyens de validation des trimestres par tranche de cinq ans, au fil des générations
 
@@ -4744,7 +4607,6 @@ Note > Pour les plus jeunes générations, les rythmes de validation entre 20 et
 
 <!-- p. 116 -->
 <!-- entete-page: Les durées d’assurance validées par les actifs pour leur retraite 12 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 115 -->
 
 étant progressivement étendu à un champ plus large de bénéficiaires, notamment en 19854. Si les femmes réduisent ou interrompent plus sou­ vent leur activité que les hommes pour élever leurs enfants, elles bénéficient ainsi d’une com­ pensation partielle par la validation de trimestres obtenus grâce à l’AVPF. Finalement, à 49 ans, l’écart entre les deux sexes des durées d’assu­ rance moyennes validées depuis le début de la carrière se réduit fortement au fil du temps. Les hommes de la génération 1946 valident 104 tri­ mestres contre 89 trimestres pour les femmes, alors que ceux de la génération 1968 en valident 94 contre 92 pour les femmes. L’écart de durée entre sexes à 49 ans s’est donc réduit de plus de 3 années en 22 ans.
 
@@ -4762,7 +4624,6 @@ Outre les trimestres cotisés au titre de l’emploi, la durée validée auprès
 
 <!-- p. 117 -->
 <!-- entete-page: 12 Les durées d’assurance validées par les actifs pour leur retraite -->
-<!-- pied-page: 116 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### Le nombre de trimestres validés au titre du chômage est très sensible à la conjoncture économique du début de carrière
 
@@ -4841,7 +4702,6 @@ AVPF : assurance vieillesse des parents au foyer. Note > Seuls les trimestres no
 
 <!-- p. 118 -->
 <!-- entete-page: Les durées d’assurance validées par les actifs pour leur retraite 12 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 117 -->
 
 La différence du nombre de trimestres utiles validés au titre du chômage, de la préretraite, de la reconversion et de la formation entre générations est notamment liée au contexte économique qui touche chacune d’entre elles à des moments différents de leur carrière. La montée du chômage à partir de la fin des années 1970, puis sa stabilisation à un niveau élevé à la fin des années 1980, a ainsi concerné les générations les plus jeunes dès leur entrée sur le marché du travail, alors qu’elles n’ont touché les générations plus anciennes qu’à un stade plus avancé de leur carrière. En 2016 et 2017, le nombre annuel moyen de trimestres validés au titre du chômage est similaire à tout âge (graphique 5). Parmi les plus jeunes, cepen­ dant, certains ne sont pas encore entrés sur le marché du travail fin 2017 et n’ont donc pas encore intégré l’échantillon interrégimes de cotisants (EIC). Une partie d’entre eux peuvent en outre avoir connu des difficultés d’accès à un premier emploi, ou des situations de chô­ mage non indemnisé (dont les droits n’ont pas encore été pris en compte par les caisses de retraite participant à l’EIC). Le nombre de trimestres utiles validés dans le cadre des autres situations donnant droit à des
 
@@ -4899,7 +4759,6 @@ Note > Le graphique ne relie pas les points correspondant aux générations 194
 
 <!-- p. 119 -->
 <!-- entete-page: 12 Les durées d’assurance validées par les actifs pour leur retraite -->
-<!-- pied-page: 118 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### Graphique 5 Nombre moyen et nature des trimestres validés, selon l’âge, en 2016 et 2017
 
@@ -4960,7 +4819,6 @@ AVPF : assurance vieillesse des parents au foyer. Note > On utilise la générat
 
 <!-- p. 120 -->
 <!-- entete-page: Les régimes d’affiliation des assurés -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 119 -->
 
 13
 
@@ -4976,7 +4834,6 @@ contre 37 % de celles nées en 1958. C’est aussi le cas de 33 % des personne
 
 <!-- p. 121 -->
 <!-- entete-page: 13 Les régimes d’affiliation des assurés -->
-<!-- pied-page: 120 Les retraités et les retraites > Édition 2025 > DREES -->
 
 Entre les générations 1926 et 1942, la part des personnes polyaffiliées au terme de la carrière (appréciée ici à 66 ans3) décroît légèrement. Quelle que soit la génération avant celle de 1940, la part des polypensionnés, c’est-à-dire des personnes percevant une pension de droit direct dans au moins deux régimes de base, suit la même évolution tout en étant plus faible d’en­ viron 10 points. Cet écart est imputable au fait que les droits acquis dans certains régimes sont parfois insuffisants pour disposer d’une pension sous forme de rente, ou que certains de ces droits n’ont pas été liquidés. En considérant les régimes de base et complémentaires comme des régimes distincts, un tiers des personnes de 68  ans sont affiliées à deux régimes (en
 
@@ -5002,7 +4859,6 @@ Afin de satisfaire aux obligations en matière de droit à l’information, les 
 
 <!-- p. 122 -->
 <!-- entete-page: Les régimes d’affiliation des assurés 13 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 121 -->
 
 régimes le sont également à un régime de sala­ riés du secteur privé. Trois affiliés sur dix le sont auprès de plusieurs régimes alignés et sont donc concernés par la Lura. Parmi eux, 72 % (23 % de l’ensemble des affiliés) ne sont affiliés à aucun autre type de régime. Les autres le sont la plupart du temps en plus à des régimes de la fonction publique ou à la MSA non-salariés.
 
@@ -5011,7 +4867,7 @@ Les personnes polyaffiliées non concernées par la Lura (21 % des affiliés) l
 ###### Tableau 1 Répartition des affiliés de la génération née en 1956, selon le ou les régimes d’affiliation
 
 <!-- tableau id=p122-t222 pages=122 -->
-En %
+- **Titre** : En %
 
 |  | Femmes | Hommes | Ensemble |
 | --- | --- | --- | --- |
@@ -5036,15 +4892,17 @@ En %
 | › polyaffiliés à un ou aucun régime aligné (non concernés par la Lura) | 22,8 | 20,1 | 21,5 |
 | › Affiliés au régime général au cours de leur carrière | 98,5 | 96,2 | 97,4 |
 | Total | 100 | 100 | 100 |
-<!-- /tableau -->
 
-Note > Chaque appellation regroupe les régimes suivants : salariés du secteur privé (régime général, MSA salariés) ; fonctionnaires (FPE, CNRACL, FSPOEIE) ; indépendants (SSI, MSA non-salariés) ; professions libérales (CRN, Cavom, CARMF, CARCD, Carsaf, Carpimko, CARPV, Cavamac, CAVEC, Cipav, CNBF) ; régimes spéciaux (CRPCEN, Enim, CNIEG, RATP, SNCF, Banque de France, Cropera, Cavimac). Les régimes concernés par la Lura sont ceux de la SSI, de la MSA salariés et le régime général. La SSI est ici considérée avant son intégration au régime général. Les deux régimes sont donc traités indépendamment. Lecture > Début 2025, 51,5 % des femmes et 41,5 % des hommes nés en 1956 sont ou ont été affiliés à un seul régime de base au cours de leur carrière. Champ > Affiliés à un régime obligatoire de retraite français, nés en 1956 et vivants au 1er janvier 2025. Source > GIP Union Retraite, annuaire au 1er janvier 2025.
+- **Note** : Chaque appellation regroupe les régimes suivants : salariés du secteur privé (régime général, MSA salariés) ; fonctionnaires (FPE, CNRACL, FSPOEIE) ; indépendants (SSI, MSA non-salariés) ; professions libérales (CRN, Cavom, CARMF, CARCD, Carsaf, Carpimko, CARPV, Cavamac, CAVEC, Cipav, CNBF) ; régimes spéciaux (CRPCEN, Enim, CNIEG, RATP, SNCF, Banque de France, Cropera, Cavimac). Les régimes concernés par la Lura sont ceux de la SSI, de la MSA salariés et le régime général. La SSI est ici considérée avant son intégration au régime général. Les deux régimes sont donc traités indépendamment.
+- **Lecture** : Début 2025, 51,5 % des femmes et 41,5 % des hommes nés en 1956 sont ou ont été affiliés à un seul régime de base au cours de leur carrière.
+- **Champ** : Affiliés à un régime obligatoire de retraite français, nés en 1956 et vivants au 1er janvier 2025.
+- **Source** : GIP Union Retraite, annuaire au 1er janvier 2025.
+<!-- /tableau -->
 
 \4. Certaines personnes sont également affiliées au régime général au titre de l’assurance vieillesse des parents au foyer (AVPF), sans avoir exercé d’activité relevant de la CNAV.
 
 <!-- p. 123 -->
 <!-- entete-page: 13 Les régimes d’affiliation des assurés -->
-<!-- pied-page: 122 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### Plus de la moitié des personnes nées en 1956 ont liquidé tous leurs droits début 2024
 
@@ -5102,7 +4960,6 @@ Note > La SSI est ici considérée avant son intégration au régime général. 
 
 <!-- p. 124 -->
 <!-- entete-page: Les régimes d’affiliation des assurés 13 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 123 -->
 
 62 ans et jusqu’à 57 % à 68 ans6. Elle est stable aux différents âges, sauf à 62 ans (baisse de 7 points de pourcentage), du fait de la réforme des retraites de 2023 qui décale l’âge d’ouver­ ture des droits (voir fiche 14). La part des per­ sonnes n’ayant liquidé des droits que dans une partie de leurs régimes d’affiliation croît aussi, mais à un rythme globalement plus régulier dès 50 ans. Elle est relativement similaire parmi
 
@@ -5154,7 +5011,6 @@ Note > Le graphique ne relie pas les points correspondant aux générations née
 
 <!-- p. 125 -->
 <!-- entete-page: 13 Les régimes d’affiliation des assurés -->
-<!-- pied-page: 124 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### Graphique 3 Répartition des affiliés selon le nombre de régimes de retraite
 
@@ -5216,7 +5072,6 @@ Lecture > 40 % des personnes âgées de 68 ans au 1er janvier 2025 sont affili
 
 <!-- p. 126 -->
 <!-- entete-page: Les régimes d’affiliation des assurés 13 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 125 -->
 
 ###### Graphique 4 Statut des assurés par âge au 1er janvier 2025
 
@@ -5268,7 +5123,6 @@ Note > La catégorie « Personnes ayant liquidé tous leurs droits » regroupe
 
 <!-- p. 129 -->
 <!-- entete-page: Les règles de liquidation : -->
-<!-- pied-page: 128 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ### âges et durées d’assurance 14
 
@@ -5288,7 +5142,6 @@ l’AOD3 ou, s’il a accompli au moins dix-sept ans de service dans des emplois
 
 <!-- p. 130 -->
 <!-- entete-page: Les règles de liquidation : âges et durées d’assurance 14 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 129 -->
 
 Les limites d’âge et âges maximaux de maintien en première section des militaires5, ainsi que les limites de durée de services des militaires sous contrat sont définis par l’article L. 4139-16 du Code de la défense. Pour une grande partie d’entre eux, le départ intervient nécessaire­ ment avant l’âge de 60 ans. Pour avoir droit à une pension de retraite, un non-officier doit avoir effectué dix-sept ans de service effectif,
 
@@ -5300,10 +5153,8 @@ Les limites d’âge et âges maximaux de maintien en première section des mili
 
 À partir de l’âge légal d’ouverture des droits, un assuré peut liquider ses droits à la retraite. Pour bénéficier d’une retraite à taux plein, il doit satisfaire une durée d’assurance tous régimes, variable selon sa date de naissance (tableau 2). La durée validée tous régimes com­ prend les trimestres acquis au titre d’un emploi,
 
-###### les trimestres cotisés au titre de l’assurance
-
 <!-- tableau id=p130-t221 pages=130 -->
-les trimestres cotisés au titre de l’assurance
+- **Titre** : les trimestres cotisés au titre de l’assurance
 
 | Date de naissance | Salariés du secteur privé, indépendants et catégories sédentaires de la fonction publique | Catégories actives de la fonction publique |
 | --- | --- | --- |
@@ -5332,15 +5183,14 @@ les trimestres cotisés au titre de l’assurance
 | ›› 1971 | 64 ans | 58 ans et 6 mois |
 | ›› 1972 | 64 ans | 58 ans et 9 mois |
 | › 1973 et suivantes | 64 ans | 59 ans |
-<!-- /tableau -->
 
-Source > Législation.
+- **Source** : Législation.
+<!-- /tableau -->
 
 \5. La première section comprend les militaires en activité, en position de détachement, en non-activité et hors cadre, c’est-à-dire placés dans l’une des quatre positions statutaires.
 
 <!-- p. 131 -->
 <!-- entete-page: 14 Les règles de liquidation : âges et durées d’assurance -->
-<!-- pied-page: 130 Les retraités et les retraites > Édition 2025 > DREES -->
 
 vieillesse des parents au foyer (AVPF), les tri­ mestres dits « assimilés » (notamment au titre du chômage, de la maladie, de la maternité, de l’invalidité, du service militaire ou de la préretraite), les trimestres de majoration de durée d’assurance (MDA), notamment pour la naissance et l’éducation des enfants ainsi que, le cas échéant, les trimestres de majoration de durée d’assurance ou de bonification propres à certains types d’emploi. La loi du 20 janvier 2014 améliore les conditions d’acquisition des trimestres au titre de la maternité. Les assurés ne justifiant pas de la durée requise lorsqu’ils prennent leur retraite partent avec une décote, c’est-à-dire une réduction du taux de liquidation de leur pension, dépendant soit du nombre de trimestres manquants, soit de l’écart en trimestres entre l’âge de liquida­ tion et l’âge d’annulation de la décote6 (AAD) [encadré 1 et annexe 1]. Cette décote ne s’ap­ plique pas si l’assuré liquide ses droits à l’AAD, ou s’il est dans une situation permettant de liquider sa pension au taux plein (voir infra). Si un assuré continue à accumuler des droits (au titre d’un emploi) après l’âge légal d’ouver­
 
@@ -5349,7 +5199,7 @@ ture des droits et au-delà de la durée requise, il bénéficie alors d’une s
 ###### Tableau 2 Durée d’assurance tous régimes requise pour le taux plein, par génération
 
 <!-- tableau id=p131-t300 pages=131 -->
-En trimestres
+- **Titre** : En trimestres
 
 | Génération | Salariés du secteur privé et indépendants | Catégories sédentaires de la fonction publique |
 | --- | --- | --- |
@@ -5376,15 +5226,15 @@ En trimestres
 | 1963 | 170 | 170 |
 | 1964 | 171 | 171 |
 | › 1965 et suivantes | 172 | 172 |
-<!-- /tableau -->
 
-Note > Pour certaines générations des catégories actives de la fonction publique, la durée dépend également du mois de naissance. Par souci de simplification, la durée présentée est celle correspondant au plus grand nombre de mois concernés dans l’année. Source > Législation.
+- **Note** : Pour certaines générations des catégories actives de la fonction publique, la durée dépend également du mois de naissance. Par souci de simplification, la durée présentée est celle correspondant au plus grand nombre de mois concernés dans l’année.
+- **Source** : Législation.
+<!-- /tableau -->
 
 \6. C’est la formule la plus favorable pour l’assuré qui est retenue.
 
 <!-- p. 132 -->
 <!-- entete-page: Les règles de liquidation : âges et durées d’assurance 14 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 131 -->
 
 la pension est calculée au prorata de la durée validée dans chaque régime par rapport à une durée de référence. Au régime général, cette durée est, pour les assurés nés après le 1er janvier 1948, égale à la durée requise pour bénéficier du taux plein. Dans le régime complémentaire Agirc-Arrco, à la suite de l’accord national interprofessionnel du 30 octobre 2015, un coefficient de solidarité (de 0,9) et un coefficient majorant (de 1,1, 1,2 ou 1,3)7 sont introduits pour les personnes des géné­ rations 1957 et suivantes, à partir des liquidations postérieures au 1er janvier 2019. Les coefficients de solidarité s’appliquent, pendant trois ans et jusqu’à 67 ans maximum, à la pension versée par l’Agirc-Arrco des personnes liquidant leurs droits avant 67 ans, si elles n’ont pas pris leur retraite au
 
@@ -5404,7 +5254,6 @@ Dans la fonction publique, la réforme de 2003 a introduit la décote, applicabl
 
 <!-- p. 133 -->
 <!-- entete-page: 14 Les règles de liquidation : âges et durées d’assurance -->
-<!-- pied-page: 132 Les retraités et les retraites > Édition 2025 > DREES -->
 
 effet à compter du 1er décembre 2023, il ne s’ap­ plique pas. Pour ceux ayant liquidé leurs droits avant cette date, il est supprimé à compte du 1er avril 2024. Le coefficient majorant disparaît également. Cependant, les personnes dont la retraite complémentaire est déjà majorée ou celles qui remplissaient les conditions d’attribution d’une retraite de base à taux plein avant le 1er décembre
 
@@ -5428,7 +5277,6 @@ La réforme des retraites de 2023 introduit une surcote pour les personnes bén�
 
 <!-- p. 134 -->
 <!-- entete-page: Les règles de liquidation : âges et durées d’assurance 14 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 133 -->
 
 inclus ayant eu ou élevé au moins trois enfants (sous réserve d’avoir interrompu ou réduit leur activité professionnelle pour se consacrer à l’éducation de cet ou de ces enfants) peuvent liquider une pension sans décote à 65 ans. Enfin, les individus reconnus travailleurs de l’amiante ont la possibilité de bénéficier d’une pension sans décote dès 65 ans et d’un départ anticipé à la retraite (voir infra).
 
@@ -5470,15 +5318,14 @@ Certaines personnes handicapées, invalides ou reconnues inaptes peuvent bénéf
 | ›› 1961 | 67 ans | 67 ans | 61 ans et 6 mois |
 | ›› 1962 | 67 ans | 67 ans | 61 ans et 9 mois |
 | › 1963 et suivantes | 67 ans | 67 ans | 62 ans |
-<!-- /tableau -->
 
-Source > Législation.
+- **Source** : Législation.
+<!-- /tableau -->
 
 \9. Voir à ce titre notamment les articles L. 351-7 et L. 351-8.1 du Code de la Sécurité sociale.
 
 <!-- p. 135 -->
 <!-- entete-page: 14 Les règles de liquidation : âges et durées d’assurance -->
-<!-- pied-page: 134 Les retraités et les retraites > Édition 2025 > DREES -->
 
 décalage progressif de l’AOD instauré par la réforme des retraites de 2023. Par ailleurs, lorsque le titulaire d’une pension d’in­ validité atteint 62 ans, sa pension d’invalidité est automatiquement remplacée par une pension de retraite calculée au taux plein10. Les assurés qui conservent une activité professionnelle continuent toutefois de percevoir leur pension d’invalidité jusqu’à leur demande de liquidation
 
@@ -5498,7 +5345,6 @@ La réforme des retraites de 200311 a intro­ duit une possibilité de départ a
 
 <!-- p. 136 -->
 <!-- entete-page: Les règles de liquidation : âges et durées d’assurance 14 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 135 -->
 
 Certains trimestres validés à un autre titre que l’emploi sont dits « réputés cotisés » et sont comptabilisés sous certaines conditions dans le calcul de la durée cotisée afin de déterminer l’éligibilité d’un assuré au dispositif de retraite anticipée pour carrière longue. Avant 2012, ces trimestres réputés cotisés étaient constitués de 4 trimestres maximum au titre de la maladie, de la maternité ou d’un accident du travail, et de
 
@@ -5516,10 +5362,8 @@ cotisée déterminant l’éligibilité au dispositif de retraite anticipée pou
 
 - les trimestres acquis au titre du chômage indemnisé dans la limite de 4 ;
 
-###### Tableau 4 Conditions de départ anticipé pour carrière longue
-
 <!-- tableau id=p136-t328 pages=136 -->
-Tableau 4  Conditions de départ anticipé pour carrière longue
+- **Titre** : Tableau 4  Conditions de départ anticipé pour carrière longue
 
 | Génération | Retraite anticipée pour carrière longue débutée avant 16 ans | Retraite anticipée pour carrière longue débutée avant 18 ans | Retraite anticipée pour carrière longue débutée avant 20 ans | Retraite anticipée pour carrière longue débutée avant 21 ans |
 | --- | --- | --- | --- | --- |
@@ -5537,15 +5381,15 @@ Tableau 4  Conditions de départ anticipé pour carrière longue
 | ›››› 1968 | 58 ans | 60 ans | 61 ans et 6 mois | 63 ans |
 | ››› 1969 | 58 ans | 60 ans | 61 ans et 9 mois | 63 ans |
 | ››› 1970 et suivantes | 58 ans | 60 ans | 62 ans | 63 ans |
-<!-- /tableau -->
 
-Note > Selon le cas, l’assuré doit avoir validé 4 à 5 trimestres avant la fin de ses 16 ans, de ses 18 ans, de ses 20 ans ou de ses 21 ans. Source > Législation.
+- **Note** : Selon le cas, l’assuré doit avoir validé 4 à 5 trimestres avant la fin de ses 16 ans, de ses 18 ans, de ses 20 ans ou de ses 21 ans.
+- **Source** : Législation.
+<!-- /tableau -->
 
 \19. Décret n° 2012-847 du 2 juillet 2012 relatif à l’âge d’ouverture du droit à pension de vieillesse. 20. Loi n° 2014-40 du 20 janvier 2014 garantissant l’avenir et la justice du système de retraites.
 
 <!-- p. 137 -->
 <!-- entete-page: 14 Les règles de liquidation : âges et durées d’assurance -->
-<!-- pied-page: 136 Les retraités et les retraites > Édition 2025 > DREES -->
 
 - les trimestres acquis au titre de l’invalidité dans la limite de 2 ;
 
@@ -5569,7 +5413,6 @@ Départ anticipé pour incapacité permanente La loi de 2010 portant réforme de
 
 <!-- p. 138 -->
 <!-- entete-page: Les règles de liquidation : âges et durées d’assurance 14 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 137 -->
 
 La loi de financement rectificative de la Sécu­ rité sociale pour 2023 assouplit de nouveau les conditions d’accès au dispositif. Pour les per­ sonnes dont le taux d’incapacité permanente consécutive à un accident du travail est compris entre 10 % et 19 %, la condition d’analogie des lésions avec celles indemnisées au titre d’une maladie professionnelle est supprimée. En outre, la durée d’exposition aux facteurs de pénibilité requise est abaissée à 5 ans. Ce dispositif permet un départ à taux plein à 62 ans pour les assurés dont le taux d’incapacité permanente est com­ pris entre 10 % et 19 %, et à 60 ans pour ceux dont le taux dépasse 20 %.
 
@@ -5587,7 +5430,6 @@ Les départs anticipés dans la fonction publique Dans la fonction publique, out
 
 <!-- p. 139 -->
 <!-- entete-page: 14 Les règles de liquidation : âges et durées d’assurance -->
-<!-- pied-page: 138 Les retraités et les retraites > Édition 2025 > DREES -->
 
 trimestres requis pour obtenir le taux plein. Des dispositifs similaires existent dans les régimes spéciaux (CPRPF, CNIEG, etc.). Avant la réforme de 2010, les fonctionnaires ayant accompli quinze années de service effec­ tif et parents d’au moins trois enfants pouvaient partir à la retraite de manière anticipée sous
 
@@ -5599,7 +5441,6 @@ réserve d’avoir interrompu ou réduit leur acti­ vité pour chaque enfant. I
 
 <!-- p. 140 -->
 <!-- entete-page: L’âge moyen de départ à la retraite -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 139 -->
 
 ### et son évolution 15
 
@@ -5617,7 +5458,6 @@ retraite avait diminué entre 2004 et 2010, de 1 mois. Cette baisse était alor
 
 <!-- p. 141 -->
 <!-- entete-page: 15 L’âge moyen de départ à la retraite et son évolution -->
-<!-- pied-page: 140 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### Les cas transitoires de baisses s’expliquent par des comportements liés à la volonté d’éviter de nou­ velles réformes1.
 
@@ -5639,7 +5479,6 @@ Cet indicateur nécessite de disposer d’informations à la fois sur les assur�
 
 <!-- p. 142 -->
 <!-- entete-page: L’âge moyen de départ à la retraite et son évolution 15 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 141 -->
 
 toute vraisemblance, par le relèvement de l’AAD prévu par la réforme des retraites de 2010. Enfin, si les taux de retraités entre 56 et 59 ans augmentent globalement de 2004 à 2008 – en raison de l’instauration des départs anticipés pour carrière longue –, ils diminuent ensuite avec le durcissement des conditions d’éligibilité en 2009. Le relèvement de l’AOD pour les caté­ gories actives de la fonction publique (de 55 à
 
@@ -5793,7 +5632,6 @@ CNIEG SNCF RATP Banque de France
 
 <!-- p. 143 -->
 <!-- entete-page: 15 L’âge moyen de départ à la retraite et son évolution -->
-<!-- pied-page: 142 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### L’âge moyen de départ à la retraite augmente de 1 an et 3 mois entre les générations 1949 et 1956
 
@@ -5913,7 +5751,6 @@ Note > Des données complémentaires sont disponibles dans le fichier Excel asso
 
 <!-- p. 144 -->
 <!-- entete-page: L’âge moyen de départ à la retraite et son évolution 15 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 143 -->
 
 À partir de la génération 1951, la hausse de l’âge moyen de départ à la retraite est rapide, sous l’effet notamment de la réforme des retraites de 2010. Cet âge atteint 61 ans et 8 mois pour la géné­ ration 1956, soit 1 an et 3 mois de plus que pour la génération 1949. Ces tendances concernent aussi bien les femmes que les hommes, mais l’écart entre les deux se réduit progressivement. Parmi les générations nées dans la première moi­ tié des années 1930, les femmes sont ainsi parties à la retraite en moyenne deux ans plus tard que les hommes, contre un an plus tard en moyenne pour celles nées à compter de la première moi­ tié des années 1940. L’écart se stabilise depuis, notamment dans le cadre de la mise en place des retraites anticipées pour carrière longue, dont les bénéficiaires sont en majorité des hommes4. L’analyse par régime de retraite montre également une baisse de l’âge moyen de départ au fil des générations avant la réforme de 2010, au régime général et dans les régimes alignés (graphique 6). En effet, pour les personnes nées en 1950, l’âge moyen à la liquidation d’une pension au régime général est de 61 ans, contre 61 ans et 8 mois pour celles nées en 1940. L’âge moyen de départ à la retraite est également en baisse à la Mutualité sociale agricole (MSA) salariés. À l’inverse, entre les générations 1940 et 1950, il augmente de 5 mois à
 
@@ -5973,7 +5810,6 @@ Note > Âge atteint à la liquidation de la retraite dans le régime pour lequel
 
 <!-- p. 145 -->
 <!-- entete-page: 15 L’âge moyen de départ à la retraite et son évolution -->
-<!-- pied-page: 144 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### La durée moyenne passée à la retraite diminuerait légèrement entre les générations 1950 et 1956
 
@@ -6015,7 +5851,6 @@ FPE civils2,3 CNRACL2 Tous régimes confondus4
 
 <!-- p. 146 -->
 <!-- entete-page: L’âge moyen de départ à la retraite et son évolution 15 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 145 -->
 
 (hausse de 1 mois). Bien que les femmes partent à la retraite à un âge en moyenne supérieur à celui des hommes, elles vivent plus longtemps, de sorte que leur durée espérée de retraite est supérieure.
 
@@ -6087,7 +5922,6 @@ Note > La durée de retraite par génération est calculée comme suit : 60 + e
 
 <!-- p. 147 -->
 <!-- entete-page: La diversité des âges de départ -->
-<!-- pied-page: 146 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ### à la retraite 16
 
@@ -6109,7 +5943,6 @@ La distribution des âges de départ à la retraite est polarisée autour des de
 
 <!-- p. 148 -->
 <!-- entete-page: La diversité des âges de départ à la retraite 16 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 147 -->
 
 Parmi l’ensemble de la population, la proportion de femmes ayant déjà liquidé un droit direct de retraite dans cette tranche d’âge passe ainsi de 4 % à 94 %, et celle des hommes de 5 % à 97 %. Le taux de retraités est plus faible parmi les femmes que parmi les hommes à tous les âges entre 50 et 67 ans. En effet, les hommes partent en général plus tôt à la retraite que les femmes, parmi les générations liquidant actuellement leurs droits.
 
@@ -6185,7 +6018,6 @@ Lecture > Parmi les personnes âgées de 60 ans au 31 décembre 2023, 20 % des 
 
 <!-- p. 149 -->
 <!-- entete-page: 16 La diversité des âges de départ à la retraite -->
-<!-- pied-page: 148 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### Graphique 2 Évolution du taux de nouveaux retraités primo-liquidants, par âge, en 2004, 2010, 2017 et 2023
 
@@ -6381,7 +6213,6 @@ En %
 
 <!-- p. 150 -->
 <!-- entete-page: La diversité des âges de départ à la retraite 16 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 149 -->
 
 Par rapport  à  2022, les nouveaux retraités partent à des âges très légèrement plus élevés. En 2023, la part des premières liquidations au cours de l’année des 62 ans baisse de 3 points par rapport à 2022. Déjà constatée en 2022, cette baisse s’explique également en 2023 par l’application de la réforme qui relève l’AOD de 62 ans à 62 ans et 3 mois pour les assurés nés entre septembre et décembre 1961. Pour ces derniers, un départ à l’AOD ne peut intervenir qu’en 2024, et donc l’année de leurs 63 ans. Dans le même temps, la proportion des départs à 60 ans diminue de 1 point et celle relative aux départs à 66 ans reste stable3. En revanche, la part des départs à 67 ans ou après augmente de 2 points par rapport à 2022. En 2023, 35 % des nouveaux pensionnés du régime général – y compris les travailleurs indé­ pendants – sont partis à la retraite l’année de leurs 62 ans. Cette proportion est en baisse par rapport à 2022. À la Mutualité sociale agricole (MSA) salariés, cette part diminue également de 2 points de pourcentage, s’établissant à 33 %.
 
@@ -6403,7 +6234,6 @@ La première approche a l’avantage de neutraliser les effets de structure dém
 
 <!-- p. 151 -->
 <!-- entete-page: 16 La diversité des âges de départ à la retraite -->
-<!-- pied-page: 150 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### La majorité des départs anticipés à 60 ans ont lieu dans les régimes du secteur privé
 
@@ -6458,7 +6288,6 @@ Note > Les régimes des fonctionnaires civils sont la FPE civils pour la fonctio
 
 <!-- p. 152 -->
 <!-- entete-page: La diversité des âges de départ à la retraite 16 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 151 -->
 
 ###### Parmi la génération née en 1953, un départ à la retraite sur sept a eu lieu avant 60 ans
 
@@ -6469,7 +6298,7 @@ Selon l’EIR 2020, 12 % des femmes et 21 % des hommes résidant en France et n�
 ###### Tableau 1 Répartition des retraités nés en 1953, selon l’âge à la première liquidation
 
 <!-- tableau id=p152-t298 pages=152 -->
-En %
+- **Titre** : En %
 
 |  | Femmes › résidant en France | Femmes › résidant à l’étranger | Femmes › Ensemble | Hommes › résidant en France | Hommes › résidant à l’étranger | Hommes › Ensemble | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6484,15 +6313,16 @@ En %
 | 67 ans ou plus | 1 | 1 | 1 | 1 | 2 | 1 | 1 |
 | Ensemble | 100 | 100 | 100 | 100 | 100 | 100 | 100 |
 | Âge moyen à la première liquidation | 61,6 | 63,6 | 61,7 | 60,8 | 62,9 | 60,9 | 61,3 |
-<!-- /tableau -->
 
-Note > Âge atteint à la première liquidation d’une pension de base. Le tableau 1 et le graphique 3 ne sont pas directement comparables, du fait de la différence de concept d’âge : âge au moment de la liquidation dans le tableau 1 (concept d’âge « exact ») et âge au 31 décembre de l’année de liquidation dans le graphique 1 (concept d’âge « en différence de millésime »). Les âges moyens de départ et les proportions de départs à 67 ans ou plus sont légèrement sous-estimés du fait de la non-prise en compte des départs après 67 ans, non observés dans l’EIR de 2020 (encadré 2). Champ > Retraités nés en 1953, résidant en France ou à l’étranger, ayant au moins un droit direct dans un régime de base, vivants au 31 décembre 2020. Source > DREES, EIR 2020.
+- **Note** : Âge atteint à la première liquidation d’une pension de base. Le tableau 1 et le graphique 3 ne sont pas directement comparables, du fait de la différence de concept d’âge : âge au moment de la liquidation dans le tableau 1 (concept d’âge « exact ») et âge au 31 décembre de l’année de liquidation dans le graphique 1 (concept d’âge « en différence de millésime »). Les âges moyens de départ et les proportions de départs à 67 ans ou plus sont légèrement sous-estimés du fait de la non-prise en compte des départs après 67 ans, non observés dans l’EIR de 2020 (encadré 2).
+- **Champ** : Retraités nés en 1953, résidant en France ou à l’étranger, ayant au moins un droit direct dans un régime de base, vivants au 31 décembre 2020.
+- **Source** : DREES, EIR 2020.
+<!-- /tableau -->
 
 \6. Plusieurs modifications réglementaires récentes incitant les assurés à liquider toutes leurs pensions en même temps sont susceptibles d’affecter la non-concomitance des liquidations. Par exemple, depuis le 1er janvier 2015, les règles du cumul emploi-retraite ont été modifiées (voir fiche 21). Notamment, la personne doit avoir liquidé l’ensemble de ses droits à la retraite dans les régimes obligatoires pour bénéficier d’un cumul emploi-retraite libéralisé (à quelques exceptions près). Au 1er juin 2017, avec la liquidation unique des régimes alignés (Lura), les polyaffiliés des régimes alignés liquident leurs pensions dans un seul régime (le dernier, sauf cas particuliers). Il n’est par exemple donc plus possible à un polyaffilié qui termine sa carrière en tant qu’indépendant de liquider sa retraite de salarié un peu plus tôt que sa retraite d’indépendant (voir fiche 2). Enfin, la condition de subsidiarité pour bénéficier du minimum contributif joue également dans ce sens (voir fiche 8). 7. Plus précisément, entre 60 ans et 60 ans et 11 mois.
 
 <!-- p. 153 -->
 <!-- entete-page: 16 La diversité des âges de départ à la retraite -->
-<!-- pied-page: 152 Les retraités et les retraites > Édition 2025 > DREES -->
 
 La plupart des départs ont lieu à 61 ans parmi cette génération, dont l’AOD est fixé à 61 ans et 2 mois. C’est le cas de 44% des femmes et de 31 % des hommes. Comparativement à la génération née en 1950, non concernée par le relèvement de l’AOD issu de la loi de 2010, la proportion de départs à 60 ans est plus faible de 33 points (42 points pour les femmes et 23 points pour les hommes).
 
@@ -6784,7 +6614,6 @@ Note > Âge atteint à la première liquidation d’une pension de base. Les pro
 
 <!-- p. 154 -->
 <!-- entete-page: La diversité des âges de départ à la retraite 16 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 153 -->
 
 ###### Encadré 2 Les départs à la retraite après 67 ans
 
@@ -6798,12 +6627,9 @@ carrière. Parmi les retraités – monopensionnés ou polypensionnés – nés 
 
 <!-- p. 155 -->
 <!-- entete-page: 16 La diversité des âges de départ à la retraite -->
-<!-- pied-page: 154 Les retraités et les retraites > Édition 2025 > DREES -->
-
-###### Tableau 2 Âge de départ à la retraite et répartition des retraités nés en 1953, selon le régime principal
 
 <!-- tableau id=p155-t090 pages=155 -->
-Tableau 2  Âge de départ à la retraite et répartition des retraités nés en 1953, selon le régime principal
+- **Titre** : Tableau 2  Âge de départ à la retraite et répartition des retraités nés en 1953, selon le régime principal
 
 |  | Âge moyen à la liquidation Répartition par âge à la liquidation dans le régime principal (en %) Part dans le régime principal parmi Après les Moins neutralisation 55 56-59 60 61 62 63-65 66 67 ans retraités Ensemble de des départs ans ans ans ans ans ans ans ou plus (en %) 55 ans avant l’AOD | Âge moyen à la liquidation Répartition par âge à la liquidation dans le régime principal (en %) Part dans le régime principal parmi Après les Moins neutralisation 55 56-59 60 61 62 63-65 66 67 ans retraités Ensemble de des départs ans ans ans ans ans ans ans ou plus (en %) 55 ans avant l’AOD | Âge moyen à la liquidation Répartition par âge à la liquidation dans le régime principal (en %) Part dans le régime principal parmi Après les Moins neutralisation 55 56-59 60 61 62 63-65 66 67 ans retraités Ensemble de des départs ans ans ans ans ans ans ans ou plus (en %) 55 ans avant l’AOD | Âge moyen à la liquidation Répartition par âge à la liquidation dans le régime principal (en %) Part dans le régime principal parmi Après les Moins neutralisation 55 56-59 60 61 62 63-65 66 67 ans retraités Ensemble de des départs ans ans ans ans ans ans ans ou plus (en %) 55 ans avant l’AOD | Âge moyen à la liquidation Répartition par âge à la liquidation dans le régime principal (en %) Part dans le régime principal parmi Après les Moins neutralisation 55 56-59 60 61 62 63-65 66 67 ans retraités Ensemble de des départs ans ans ans ans ans ans ans ou plus (en %) 55 ans avant l’AOD | Âge moyen à la liquidation Répartition par âge à la liquidation dans le régime principal (en %) Part dans le régime principal parmi Après les Moins neutralisation 55 56-59 60 61 62 63-65 66 67 ans retraités Ensemble de des départs ans ans ans ans ans ans ans ou plus (en %) 55 ans avant l’AOD | Âge moyen à la liquidation Répartition par âge à la liquidation dans le régime principal (en %) Part dans le régime principal parmi Après les Moins neutralisation 55 56-59 60 61 62 63-65 66 67 ans retraités Ensemble de des départs ans ans ans ans ans ans ans ou plus (en %) 55 ans avant l’AOD | Âge moyen à la liquidation Répartition par âge à la liquidation dans le régime principal (en %) Part dans le régime principal parmi Après les Moins neutralisation 55 56-59 60 61 62 63-65 66 67 ans retraités Ensemble de des départs ans ans ans ans ans ans ans ou plus (en %) 55 ans avant l’AOD | Âge moyen à la liquidation Répartition par âge à la liquidation dans le régime principal (en %) Part dans le régime principal parmi Après les Moins neutralisation 55 56-59 60 61 62 63-65 66 67 ans retraités Ensemble de des départs ans ans ans ans ans ans ans ou plus (en %) 55 ans avant l’AOD | Âge moyen à la liquidation Répartition par âge à la liquidation dans le régime principal (en %) Part dans le régime principal parmi Après les Moins neutralisation 55 56-59 60 61 62 63-65 66 67 ans retraités Ensemble de des départs ans ans ans ans ans ans ans ou plus (en %) 55 ans avant l’AOD | Âge moyen à la liquidation Répartition par âge à la liquidation dans le régime principal (en %) Part dans le régime principal parmi Après les Moins neutralisation 55 56-59 60 61 62 63-65 66 67 ans retraités Ensemble de des départs ans ans ans ans ans ans ans ou plus (en %) 55 ans avant l’AOD | Âge moyen à la liquidation Répartition par âge à la liquidation dans le régime principal (en %) Part dans le régime principal parmi Après les Moins neutralisation 55 56-59 60 61 62 63-65 66 67 ans retraités Ensemble de des départs ans ans ans ans ans ans ans ou plus (en %) 55 ans avant l’AOD |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6836,7 +6662,6 @@ AOD : âge minimal légal d’ouverture des droits à la retraite (61 ans et 2 
 
 <!-- p. 156 -->
 <!-- entete-page: Les conditions de liquidation -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 155 -->
 
 ### de la retraite 17
 
@@ -6852,7 +6677,6 @@ Il est également possible d’acquérir le taux plein avant l’AAD et en l’a
 
 <!-- p. 157 -->
 <!-- entete-page: 17 Les conditions de liquidation de la retraite -->
-<!-- pied-page: 156 Les retraités et les retraites > Édition 2025 > DREES -->
 
 d’ouverture des droits (AOD) et valident un nombre de trimestres, tous régimes confondus, supérieur au nombre requis pour obtenir le taux plein4 (voir fiche 14). La réforme des retraites de 2003 institue ce système dans la plupart des régimes de retraite de base5. À l’inverse, si un assuré ne valide pas suffisam­ ment de trimestres et s’il ne réunit par ailleurs pas d’autre condition d’accès au taux plein (âge ou statut d’inaptitude), une décote (une minora­ tion du montant de la pension) est appliquée à sa pension (voir fiche 14). Parmi les assurés nés en 1953, 11 % sont concernés. La décote est nette­ ment plus fréquente parmi les retraités résidant
 
@@ -6928,7 +6752,6 @@ Ensemble 11 3 10 8 7 1 21 25 15
 
 <!-- p. 158 -->
 <!-- entete-page: Les conditions de liquidation de la retraite 17 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 157 -->
 
 d’une surcote fin 2023. À la MSA non-salariés, cette proportion est également élevée (26 %). En revanche, au régime général (y compris indé­ pendants), la surcote ne concerne que 14 % des retraités de cette génération. La décote fait l’objet de disparités plus faibles. Parmi les assurés nés en 1956, 16 % des retraités du régime de la FPE civils sont partis avec une décote, contre moins de 15 % dans les autres
 
@@ -6990,7 +6813,6 @@ MSA salariés
 
 <!-- p. 159 -->
 <!-- entete-page: 17 Les conditions de liquidation de la retraite -->
-<!-- pied-page: 158 Les retraités et les retraites > Édition 2025 > DREES -->
 
 La hausse des départs avec décote au fil des générations s’explique non seulement par l’instauration de la décote dans la fonction publique, mais aussi en partie par le recul de l’âge d’entrée sur le marché du travail. Jusqu’aux années 1970, cet âge a en effet pro­ gressé, du fait d’une scolarisation croissante dans le secondaire. Ce recul a induit une aug­ mentation de l’âge moyen de première vali­
 
@@ -7069,7 +6891,6 @@ En %
 
 <!-- p. 160 -->
 <!-- entete-page: Les conditions de liquidation de la retraite 17 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 159 -->
 
 civils9 et dans les régimes spéciaux (SNCF, RATP) qu’au régime général ou à la MSA. En revanche, les assurés de la FPE civils et des régimes spé­ ciaux sont plus nombreux que ceux du régime général ou de la MSA à partir avec un nombre de trimestres de décote relativement faible, soit inférieur à 10 (65 % à 79 %, contre 44 % à 51 %). Ainsi, au régime général et dans les régimes ali­ gnés, le nombre de trimestres de décote est plus élevé que dans les régimes de la fonction publique. Plus de 50 % des liquidants avec décote sont déficitaires d’au moins 10 trimestres, et plus de 15 % le sont de 20 trimestres , nombre maxi­ mal de trimestres de décote. Dans ce dernier cas, cela correspond à une minoration de pension de 25 %.
 
@@ -7133,7 +6954,6 @@ CNRACL Tous régimes En %
 
 <!-- p. 161 -->
 <!-- entete-page: 17 Les conditions de liquidation de la retraite -->
-<!-- pied-page: 160 Les retraités et les retraites > Édition 2025 > DREES -->
 
 Cette part s’élève à 11 % à la CNRACL10. Dans ce régime, elle est en baisse continue depuis la génération 1951. Au régime général – y com­ pris les travailleurs indépendants – la part des départs avec surcote s’élève à 12 %. En 2023, la part des nouveaux assurés partis à la retraite avec une surcote est plus élevée dans le régime de la FPE civils (39 %) et à la MSA non-salariés (32 %) qu’au régime général (19 %), à la CNRACL (23 %) et à la MSA salariés (18 %). La durée moyenne de surcote varie peu entre les régimes : elle est comprise entre un an et demi et deux ans et demi. Parmi les nouveaux retraités qui en bénéficient, 9 % à 21 % (suivant les régimes) comptabilisent un seul trimestre de surcote, 50 % à 68 % en dénombrent entre deux et neuf, et 19 % à 36 % en comptent au moins dix.
 
@@ -7179,7 +6999,6 @@ La minoration temporaire est appliquée aux per­ sonnes qui liquident leurs dro
 
 <!-- p. 162 -->
 <!-- entete-page: Les conditions de liquidation de la retraite 17 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 161 -->
 
 En 2023, un coefficient temporaire de solida­ rité a été appliqué aux pensions de retraite de 53 % de l’ensemble des nouveaux retraités de l’Agirc-Arrco nés à partir de 1957. Parmi eux, sept sur dix sont partis avec un coefficient minorant de 10 %, cette proportion étant légè­ rement inférieure chez les femmes que chez les hommes (tableau 1). À l’inverse, environ 9 % des nouveaux retraités ont bénéficié de majo­ rations temporaires de leur pension. Par ailleurs, 25 % des nouveaux retraités sont exemptés des coefficients temporaires pour invalidité, pour inaptitude, ou parce qu’ils sont exonérés de contribution sociale généralisée (CSG), et 21 % ne sont pas concernés12. Conformément à l’accord national interprofes­ sionnel du 5 octobre 2023, la minoration est sup­ primée à compter du 1er décembre 2023 pour les nouveaux retraités. Le coefficient majorant est quant à lui supprimé pour les assurés nés à compter du 1er septembre 1961, dont la retraite de base prend effet à compter du 1er décembre 2023.
 
@@ -7192,7 +7011,7 @@ longue (RACL), le départ anticipé pour carrière longue (c’est-à-dire avant
 ###### Tableau 1 Répartition des nouveaux retraités de l’Agirc-Arrco en 2023, en fonction des coefficients temporaires
 
 <!-- tableau id=p162-t330 pages=162 -->
-En %
+- **Titre** : En %
 
 |  | Femmes | Hommes | Ensemble |
 | --- | --- | --- | --- |
@@ -7210,7 +7029,6 @@ En %
 
 <!-- p. 163 -->
 <!-- entete-page: 17 Les conditions de liquidation de la retraite -->
-<!-- pied-page: 162 Les retraités et les retraites > Édition 2025 > DREES -->
 
 l’application de la liquidation unique des régimes alignés (Lura) à partir du 1er juillet 2017. En effet, les personnes nées en 1956 sont les premières à par­ tir au titre de la RACL (avant 62 ans) dans le cadre de la Lura. La part des départs anticipés pour car­ rière longue est en revanche sensiblement plus faible dans le régime de la FPE civils (13 %).
 
@@ -7256,7 +7074,6 @@ Régime général1 MSA salariés MSA non-salariés2 SSI base1 FPE civils CNRACL
 
 <!-- p. 164 -->
 <!-- entete-page: Les conditions de liquidation de la retraite 17 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 163 -->
 
 dangereux ou pénibles, comme ceux de policier, de surveillant pénitentiaire ou de pompier14. Dans le régime de la FPE civils, 26 % des retraités nés en 1956 déjà retraités fin 2023 ont bénéfi­ cié d’un départ anticipé au titre de la catégorie active (tableau 2), avec des différences très fortes entre les femmes (17 %) et les hommes (37 %). En 2023, quasiment les trois quarts des retraités de la FPE civils nés en 1956 sont partis à la retraite pour ancienneté, c’est-à-dire en ayant atteint ou dépassé l’AOD prévu par leur catégorie. Les autres retraités de ce régime ont bénéficié d’un départ anticipé pour un motif spécifique. Ainsi, 6 % des retraités de la FPE civils nés en 1956 sont partis au titre de l’invalidité et 9 % pour motif familial. Cette génération, qui a atteint 57 ans en 2013, a en effet eu la possibilité de bénéficier du dispositif de départ anticipé pour parents de trois enfants ou plus, sous réserve de remplir les conditions nécessaires au 1er janvier 201215. À la CNRACL, 52 % des retraités de la génération née en 1956 sont partis à la retraite pour ancienneté et 21 % d’entre eux ont bénéficié d’un départ
 
@@ -7265,15 +7082,17 @@ anticipé au titre de la catégorie active, avec peu de différence entre les fe
 ###### Tableau 2 Répartition des retraités de la génération née en 1955 relevant de la FPE civils et de la CNRACL, selon le type de départ
 
 <!-- tableau id=p164-t282 pages=164 -->
-En %
+- **Titre** : En %
 
 |  | FPE civils | CNRACL |
 | --- | --- | --- |
 | Retraités ayant liquidé leur pension pour invalidité | 6 | 8 |
 | Retraités ayant liquidé leur pension pour vieillesse Retraités ayant liquidé leur pension pour ancienneté, dont : actifs sédentaires Retraités ayant bénéficié du dispositif de départ anticipé pour carrière longue Retraités ayant liquidé leur pension pour motif familial Retraités ayant liquidé leur pension pour handicap | 94 72 26 46 13 9 <1 | 92 52 21 31 26 14 <1 |
-<!-- /tableau -->
 
-Note > Dans la fonction publique, les actifs correspondent aux personnes occupant un emploi reconnu dangereux ou pénible. Les superactifs de la fonction publique civile de l’État (surveillants pénitentiaires, policiers nationaux) ou leurs équivalents dans la fonction publique territoriale ou hospitalière (agents de service insalubre) sont classés dans cette fiche dans la catégorie « actifs ». Des données complémentaires sont disponibles dans le fichier Excel associé à cette fiche sur le site de la DREES : https://drees.solidarites-sante.gouv.fr. Champ > Retraités résidant en France ou à l’étranger, nés en 1956, ayant au moins un droit direct dans un régime de base, vivants au 31 décembre 2023. Source > DREES, EACR 2023.
+- **Note** : Dans la fonction publique, les actifs correspondent aux personnes occupant un emploi reconnu dangereux ou pénible. Les superactifs de la fonction publique civile de l’État (surveillants pénitentiaires, policiers nationaux) ou leurs équivalents dans la fonction publique territoriale ou hospitalière (agents de service insalubre) sont classés dans cette fiche dans la catégorie « actifs ». Des données complémentaires sont disponibles dans le fichier Excel associé à cette fiche sur le site de la DREES : https://drees.solidarites-sante.gouv.fr.
+- **Champ** : Retraités résidant en France ou à l’étranger, nés en 1956, ayant au moins un droit direct dans un régime de base, vivants au 31 décembre 2023.
+- **Source** : DREES, EACR 2023.
+<!-- /tableau -->
 
 ###### Pour en savoir plus
 
@@ -7295,7 +7114,6 @@ Note > Dans la fonction publique, les actifs correspondent aux personnes occupan
 
 <!-- p. 167 -->
 <!-- entete-page: Les opinions et les souhaits -->
-<!-- pied-page: 166 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ### en matière de retraite 18
 
@@ -7313,7 +7131,6 @@ Selon le Baromètre de la DREES (encadré 1), une part importante de personnes n
 
 <!-- p. 168 -->
 <!-- entete-page: Les opinions et les souhaits en matière de retraite 18 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 167 -->
 
 le faire (graphique 3). Les non-retraités pensent qu’ils pourront prendre leur retraite à 65 ans et 2 mois en moyenne, soit 3 ans et 11 mois après l’âge moyen souhaité (graphique 2). À titre de comparaison, l’âge à partir duquel les non-retraités estiment qu’il n’est plus accep­ table de faire travailler les gens s’élève à 63 ans
 
@@ -7453,7 +7270,6 @@ Note > Réponse aux questions « Dans l’idéal, à quel âge souhaiteriez-vous
 
 <!-- p. 169 -->
 <!-- entete-page: 18 Les opinions et les souhaits en matière de retraite -->
-<!-- pied-page: 168 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### Graphique 2 Âge moyen souhaité et estimé de départ à la retraite et âge moyen auquel il n’est plus acceptable de faire travailler les gens
 
@@ -7777,7 +7593,6 @@ Note > Réponse à la question « Et à quel âge, d’après vous, pourrez-vou
 
 <!-- p. 170 -->
 <!-- entete-page: Les opinions et les souhaits en matière de retraite 18 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 169 -->
 
 Cette part a ensuite diminué entre 2014 et 2016, pour finalement se stabiliser autour de 30 % jusqu’en 2023. Entre 2023 et 2024, ce chiffre aug­ mente de nouveau et s’élève à 37 %.
 
@@ -8035,7 +7850,6 @@ Note > Réponse à la question « Et vous-même, lorsque vous serez à la retra
 
 <!-- p. 171 -->
 <!-- entete-page: 18 Les opinions et les souhaits en matière de retraite -->
-<!-- pied-page: 170 Les retraités et les retraites > Édition 2025 > DREES -->
 
 à la retraite (graphique 5). Au contraire, 20 % pensent que leur vie sera meilleure (« plutôt meil­ leure » ou « bien meilleure »). Les personnes qui estiment que leur situation actuelle est bonne se projettent plus positive­ ment pendant la retraite. Ainsi, 33 % des non-retraités jugeant leur situation actuelle très bonne pensent qu’elle sera meilleure, contre seulement 6 % parmi les non-retraités jugeant leur situation actuelle très mauvaise et 20 % parmi l’ensemble des non-retraités, quelle que soit leur situation actuelle. À l’inverse, 75 % des non-retraités jugeant leur situation actuelle assez mauvaise ou très mauvaise anticipent encore une dégradation de celle-ci. Enfin, plus le niveau de vie des enquêtés non retraités est faible, plus leur période de retraite est appréhendée avec pessimisme. Ainsi, parmi les personnes appartenant au premier cinquième de niveau de vie (les 20 % les plus modestes), 53 % anticipent une moindre qualité de vie au moment de leur retraite (contre 46 % pour l’ensemble des non-retraités). Au contraire, seulement 34 % des non-retraités relevant du dernier cinquième de niveau vie (les 20 % les plus aisés) anticipent que la qualité de leur vie sera moins bonne une fois qu’ils seront à la retraite. Les retraités actuels estiment leur qualité de vie plus positivement que les non-retraités anti­ cipent la leur. Si la proportion de personnes déclarant ou anticipant une qualité de vie moins bonne à la retraite est, dans les deux cas, supé­
 
@@ -8083,7 +7897,6 @@ Note > Pour les non-retraités il s’agit de la réponse à la question « Vous
 
 <!-- p. 172 -->
 <!-- entete-page: Les opinions et les souhaits en matière de retraite 18 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 171 -->
 
 ###### La proportion d’enquêtés considérant les réformes effectuées suffisantes n’a jamais été aussi élevée
 
@@ -8114,7 +7927,7 @@ Augmenter les cotisations pesant sur les employeurs3
 100 En %
 
 <!-- tableau id=p172-t302 pages=172 -->
-Rupture méthodologique
+- **Titre** : Rupture méthodologique
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8154,7 +7967,6 @@ Rupture méthodologique
 
 <!-- p. 173 -->
 <!-- entete-page: 18 Les opinions et les souhaits en matière de retraite -->
-<!-- pied-page: 172 Les retraités et les retraites > Édition 2025 > DREES -->
 
 Par ailleurs, 11 % des personnes enquêtées ne souhaitent pas se prononcer sur le besoin de réformes supplémentaires. Parmi les individus jugeant nécessaires des réformes supplémen­ taires, 28 % rejettent ou ne se prononcent pas sur les pistes de réforme proposées dans le questionnaire de l’enquête. Finalement, seules 38 % des personnes interrogées se prononcent quant aux différentes solutions proposées pour préserver le système par répartition. Depuis 2023, ces solutions ont évolué (encadré 1). Tout d’abord, une cinquième proposition de réforme a été ajoutée : « augmenter les cotisations pesant sur les employeurs ». Celle-ci rencontre, depuis, le plus d’adhésion parmi les individus ayant choisi une proposition de réforme pour pré­ server le système de retraite actuel. En 2024, 44 % parmi eux y sont en effet favorables, soit quasi­ ment autant qu’en 2023. Depuis l’ajout de cette dernière proposition, la part des individus voulant augmenter les cotisations pesant sur les salariés a quant à elle fortement baissé. En effet, elle est
 
@@ -8170,7 +7982,6 @@ comprise entre 27 % et 37 % entre 2016 et 2023, contre environ 10 % en 2024. Par
 
 <!-- p. 174 -->
 <!-- entete-page: Les motivations de départ -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 173 -->
 
 ### à la retraite 19
 
@@ -8188,7 +7999,6 @@ Profiter de la retraite le plus longtemps possible est le motif de départ à la
 
 <!-- p. 175 -->
 <!-- entete-page: 19 Les motivations de départ à la retraite -->
-<!-- pied-page: 174 Les retraités et les retraites > Édition 2025 > DREES -->
 
 des retraités interrogés répondent qu’avoir atteint l’âge minimum légal de départ à la retraite a influé sur leur décision de partir, et 69 % qu’avoir atteint l’âge du taux plein a joué en ce sens. Enfin, plus de six retraités sur dix déclarent que leur départ était, entre autres, motivé par le fait d’avoir atteint un niveau de pension suffisant. Interrogés également sur les motifs de départ à la retraite liés à leur travail, la moitié des retraités déclarent qu’ils ne souhaitaient plus travailler. Un peu plus d’un tiers des personnes interro­ gées avancent des problèmes de santé qui ren­ daient le travail difficile, et un tiers également invoquent des conditions de travail non satis­ faisantes. Quant aux facteurs familiaux (départ du conjoint à la retraite, obligations familiales), ils concernent environ un quart des personnes interrogées et sont en léger recul par rapport à 2017. Ces facteurs sont en outre plus souvent cités par les femmes que par les hommes.
 
@@ -8210,12 +8020,9 @@ Les résultats de cette cinquième vague sont observés sur le champ des quatre 
 
 <!-- p. 176 -->
 <!-- entete-page: Les motivations de départ à la retraite 19 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 175 -->
-
-###### Tableau 1 Âge de départ à la retraite : souhaits et situation réelle des nouveaux retraités
 
 <!-- tableau id=p176-t082 pages=176 -->
-Tableau 1   Âge de départ à la retraite : souhaits et situation réelle des nouveaux retraités
+- **Titre** : Tableau 1   Âge de départ à la retraite : souhaits et situation réelle des nouveaux retraités
 
 | Âge moyen réel de liquidation › Âge moyen « idéal » de départ | Personnes ayant liquidé un droit dans l’ensemble des régimes au régime général de l’enquête › entre juillet 2008 et juin 2009 › 61 ans et 3 mois › 60 ans et 2 mois | Personnes ayant liquidé un droit dans l’ensemble des régimes au régime général de l’enquête › entre juillet 2012 et juin 2013 › 62 ans › 60 ans et 7 mois | Personnes ayant liquidé un droit dans l’ensemble des régimes au régime général de l’enquête › entre juillet 2019 et juin 2020 › 62 ans et 7 mois › 61 ans et 2 mois | Personnes ayant liquidé un droit dans l’ensemble des régimes au régime général de l’enquête › entre juillet 2015 et juin 2016 › 62 ans et 2 mois › 60 ans et 7 mois | Personnes ayant liquidé un droit dans l’ensemble des régimes au régime général de l’enquête › entre juillet 2019 et juin 2020 › 62 ans et 5 mois › 61 ans |
 | --- | --- | --- | --- | --- | --- |
@@ -8240,7 +8047,6 @@ rence peut en partie s’expliquer par les règles de calcul du montant de la pe
 
 <!-- p. 177 -->
 <!-- entete-page: 19 Les motivations de départ à la retraite -->
-<!-- pied-page: 176 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### Des dispositifs de retraite encore largement méconnus
 
@@ -8322,7 +8128,6 @@ Lecture > En 2021, 54 % des nouveaux retraités ont répondu que le fait d’av
 
 <!-- p. 178 -->
 <!-- entete-page: Les motivations de départ à la retraite 19 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 177 -->
 
 de l’enquête précédente. Les nouveaux retraités sont également interrogés à chaque enquête sur leur connaissance de certains dispositifs de départ à la retraite (graphique 3). Le taux plein arrive en tête des dispositifs les mieux connus : 74 % des retraités déclarent savoir à quoi il corres­ pond, comme en 2017. La décote et la surcote sont en revanche beaucoup moins connues : 45 % des personnes interrogées déclarent savoir
 
@@ -8408,7 +8213,6 @@ Lecture > En 2021, 36 % des nouveaux retraités déclarant être partis plus ta
 
 <!-- p. 179 -->
 <!-- entete-page: 19 Les motivations de départ à la retraite -->
-<!-- pied-page: 178 Les retraités et les retraites > Édition 2025 > DREES -->
 
 année depuis 2013, à un nouveau retraité sur cinq environ, d’accroître le montant de sa pension (voir fiche 8). Les dispositifs de retraite pour inap­ titude au travail ou pour incapacité permanente sont également méconnus. Seuls 29 % des nou­ veaux retraités déclarent savoir à quoi correspond la retraite pour inaptitude au travail, et 47 % n’en
 
@@ -8512,7 +8316,6 @@ Note > La retraite progressive n’est mentionnée qu’aux nouveaux retraités 
 
 <!-- p. 180 -->
 <!-- entete-page: Les motivations de départ à la retraite 19 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 179 -->
 
 ###### Pour en savoir plus
 
@@ -8538,7 +8341,6 @@ Note > La retraite progressive n’est mentionnée qu’aux nouveaux retraités 
 
 <!-- p. 183 -->
 <!-- entete-page: La situation des assurés -->
-<!-- pied-page: 182 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ### 20 en fin de carrière
 
@@ -8552,7 +8354,6 @@ Au fil des générations, les situations principales sur le marché du travail �
 
 <!-- p. 184 -->
 <!-- entete-page: La situation des assurés en fin de carrière 20 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 183 -->
 
 ###### Encadré 1 L’analyse des trajectoires de fin de carrière : champ et définition
 
@@ -8586,7 +8387,6 @@ L’année de départ à la retraite retenue correspond à l’année de liquida
 
 <!-- p. 185 -->
 <!-- entete-page: 20 La situation des assurés en fin de carrière -->
-<!-- pied-page: 184 Les retraités et les retraites > Édition 2025 > DREES -->
 
 Huit situations principales annuelles sont ainsi retenues en fin de carrière : « en emploi », « AVPF », « chômage », « maladie ou invalidité », « préretraite », « retraite », « cumul emploi-retraite, retraite progressive », « absent ». La situation « absent » correspond à une définition différente de celle d’inactivité au sens du Bureau international du travail (BIT) : il s’agit d’années où la personne ne cotise ni ne valide aucun trimestre dans aucune des caisses de retraite participant à l’EIC, tout en n’ayant pas encore atteint l’année de la retraite. Concrètement, l’assuré peut avoir cotisé à l’étran­ ger ou dans l’un des régimes de base non couverts par l’EIC l’année considérée. De même, les situa­ tions « en emploi » et « chômage » ne sont pas définies selon les normes conventionnelles du BIT.
 
@@ -8668,7 +8468,6 @@ AVPF : assurance vieillesse des parents au foyer. Note > L’âge est calculé e
 
 <!-- p. 186 -->
 <!-- entete-page: La situation des assurés en fin de carrière 20 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 185 -->
 
 À cet égard, il convient de ne pas seulement com­ parer les générations à l’âge donné de 59 ans. Il est également pertinent de mettre en regard la situation des assurés l’année précédant l’AOD, soit 59 ans pour les générations nées en 1950 ou avant, et 61 ans pour les plus récentes. Par exemple, au sein de la génération 1956, la part des retraités à 61 ans s’élève à 22 % parmi les femmes et à 37 % parmi les hommes, soit une augmentation respective de 17 et 29 points par rapport à l’observation à 59 ans de la même génération, et de 10 et 15 points par rapport à la situation à 59 ans de la génération 1950. L’aug­ mentation, entre les générations 1950 et 1956, de la part des personnes retraitées l’année pré­ cédant l’AOD est notamment liée à un nouvel assouplissement, en 2012, des conditions de départ anticipé pour carrière longue.
 
@@ -8686,12 +8485,11 @@ L’analyse de la seule situation à 59 ans ou juste avant la retraite masque u
 
 <!-- p. 187 -->
 <!-- entete-page: 20 La situation des assurés en fin de carrière -->
-<!-- pied-page: 186 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### Tableau 1 Situation principale d’activité au cours de l’année précédant la liquidation des droits à la retraite, pour les générations nées en 1942, 1946 et 1950
 
 <!-- tableau id=p187-t096 pages=187 -->
-En %
+- **Titre** : En %
 
 |  |  | En emploi | Préretraite | Maladie ou invalidité | Chômage | Absence1 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8721,7 +8519,7 @@ En %
 ###### Tableau 2 Les trajectoires les plus fréquentes entre 50 et 67 ans, pour la génération née en 1950
 
 <!-- tableau id=p187-t434 pages=187 -->
-En %
+- **Titre** : En %
 
 | Trajectoires sans années de non-emploi1 Passage direct de l’emploi à la retraite Emploi, puis préretraite, puis retraite Personnes continûment en emploi, pas encore retraitées à 67 ans2 | Femmes › 55 54 <1 1 | Hommes › 65 63 <1 1 | Ensemble › 60 59 <1 1 |
 | --- | --- | --- | --- |
@@ -8737,7 +8535,6 @@ En %
 
 <!-- p. 188 -->
 <!-- entete-page: La situation des assurés en fin de carrière 20 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 187 -->
 
 ###### Graphique 2 Situations principales successives, de 50 à 67 ans, pour les femmes et les hommes de la génération née en 1950
 
@@ -8807,7 +8604,6 @@ AVPF : assurance vieillesse des parents au foyer. Note > L’âge est calculé e
 
 <!-- p. 189 -->
 <!-- entete-page: 20 La situation des assurés en fin de carrière -->
-<!-- pied-page: 188 Les retraités et les retraites > Édition 2025 > DREES -->
 
 Par ailleurs, quel que soit l’âge compris entre 50 et 59 ans, 8 % à 13 % des femmes et 5 % à 7 % des hommes nés en 19507 sont à la fois absents du marché du travail et de tous les dispositifs publics8. Ces personnes ne sont ni en retraite ni en préretraite publique, elles ne valident pas non plus de trimestres au titre du chômage, de la maladie ou de l’invalidité, et ne sont pas en situa­ tion de chômage non indemnisé (c’est-à-dire ins­ crites à France Travail). La part de ces « absents » n’est plus que de 7 % parmi les femmes et de 4 % parmi les hommes à 60 ans (AOD). Elle chute à 1 % des femmes et à 2 % des hommes à 65 ans (âge d’annulation de la décote de la génération 1950) [graphique 2].
 
@@ -8825,12 +8621,11 @@ rement un emploi, puis ont traversé des périodes de chômage (30 % d’entre 
 
 <!-- p. 190 -->
 <!-- entete-page: La situation des assurés en fin de carrière 20 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 189 -->
 
 ###### Tableau 3 Nombre de transitions entre situations principales de 50 à 67 ans, pour la génération née en 1950
 
 <!-- tableau id=p190-t093 pages=190 -->
-En %
+- **Titre** : En %
 
 | Y compris transitions entre retraite Hors transitions entre retraite Nombre de transitions et cumul emploi-retraite et cumul emploi-retraite entre 50 et 67 ans Femmes Hommes Ensemble Femmes Hommes Ensemble | Y compris transitions entre retraite Hors transitions entre retraite Nombre de transitions et cumul emploi-retraite et cumul emploi-retraite entre 50 et 67 ans Femmes Hommes Ensemble Femmes Hommes Ensemble | Y compris transitions entre retraite Hors transitions entre retraite Nombre de transitions et cumul emploi-retraite et cumul emploi-retraite entre 50 et 67 ans Femmes Hommes Ensemble Femmes Hommes Ensemble | Y compris transitions entre retraite Hors transitions entre retraite Nombre de transitions et cumul emploi-retraite et cumul emploi-retraite entre 50 et 67 ans Femmes Hommes Ensemble Femmes Hommes Ensemble | Y compris transitions entre retraite Hors transitions entre retraite Nombre de transitions et cumul emploi-retraite et cumul emploi-retraite entre 50 et 67 ans Femmes Hommes Ensemble Femmes Hommes Ensemble | Y compris transitions entre retraite Hors transitions entre retraite Nombre de transitions et cumul emploi-retraite et cumul emploi-retraite entre 50 et 67 ans Femmes Hommes Ensemble Femmes Hommes Ensemble | Y compris transitions entre retraite Hors transitions entre retraite Nombre de transitions et cumul emploi-retraite et cumul emploi-retraite entre 50 et 67 ans Femmes Hommes Ensemble Femmes Hommes Ensemble |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8842,9 +8637,10 @@ En %
 | 6 ou plus | 3 | 3 | 3 | 2 | 2 | 2 |
 | Ensemble | 100 | 100 | 100 | 100 | 100 | 100 |
 | Nombre moyen de transitions | 2,0 | 1,9 | 2,0 | 1,8 | 1,6 | 1,7 |
-<!-- /tableau -->
 
-Champ > Personnes nées en 1950, retraitées à 67 ans, ayant été affiliées au moins une fois au cours de leur carrière à une caisse de retraite participant à l’EIC, hors absents et retraités dès 50 ans Source > DREES, EIC 2017.
+- **Champ** : Personnes nées en 1950, retraitées à 67 ans, ayant été affiliées au moins une fois au cours de leur carrière à une caisse de retraite participant à l’EIC, hors absents et retraités dès 50 ans
+- **Source** : DREES, EIC 2017.
+<!-- /tableau -->
 
 ###### Encadré 2 Les personnes n’étant ni en emploi, ni à la retraite, ni en préretraite (NERP) après 50 ans
 
@@ -8860,7 +8656,6 @@ Dans le détail, 26  % des personnes NERP ont perçu un revenu d’activité da
 
 <!-- p. 191 -->
 <!-- entete-page: 20 La situation des assurés en fin de carrière -->
-<!-- pied-page: 190 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### Évolution de la part des personnes ni en emploi, ni à la retraite, ni en préretraite (NERP) parmi les 53-69 ans, et de l’espérance de durée hors emploi, retraite et préretraite entre 53 et 69 ans
 
@@ -8877,7 +8672,7 @@ Note > Les notions de retraite et de préretraite ont changé dans le questionna
 ###### Décomposition du revenu des ménages des personnes ni en emploi, ni à la retraite, ni en préretraite (NERP) entre 53 et 69 ans
 
 <!-- tableau id=p191-t397 pages=191 -->
-En %
+- **Titre** : En %
 
 | Catégorie de revenu | Composantes du revenu disponible | Part des personnes concernées |
 | --- | --- | --- |
@@ -8893,13 +8688,15 @@ En %
 | › Autres prestations sociales non contributives | 5 | 86 |
 | Impôts directs du ménage | -15 | 89 |
 | Revenu disponible du ménage | 100 | 100 |
-<!-- /tableau -->
 
-Note > Les autres revenus initiaux du ménage comprennent les revenus individuels des membres du ménage autre que la personne NERP et son conjoint, ainsi que les revenus du patrimoine, les rentes viagères, les pensions alimentaires reçues et versées et les autres revenus non individualisables. Les autres prestations sociales comprennent les allocations logement, les prestations familiales, le minimum vieillesse et les autres prestations sociales non contributives. Les impôts directs comprennent l’impôt sur le revenu, la taxe d’habitation, la constribution sociale généralisée (CSG) et la contribution au remboursement de la dette sociale (CRDS). Lecture > Les revenus individuels (revenus d’activité, allocations chômage ou de préretraite, pensions de retraite ou d’invalidité) des personnes NERP entre 53 et 69 ans représentent en moyenne 29 % de leur revenu disponible. 60 % de ces personnes en perçoivent. Champ > France métropolitaine, personnes NERP  entre 53 et 69 ans au quatrième trimestre 2022, vivant en logement ordinaire. Source > Insee-DGFiP-CNAV-CNAF-MSA, ERFS 2022.
+- **Note** : Les autres revenus initiaux du ménage comprennent les revenus individuels des membres du ménage autre que la personne NERP et son conjoint, ainsi que les revenus du patrimoine, les rentes viagères, les pensions alimentaires reçues et versées et les autres revenus non individualisables. Les autres prestations sociales comprennent les allocations logement, les prestations familiales, le minimum vieillesse et les autres prestations sociales non contributives. Les impôts directs comprennent l’impôt sur le revenu, la taxe d’habitation, la constribution sociale généralisée (CSG) et la contribution au remboursement de la dette sociale (CRDS).
+- **Lecture** : Les revenus individuels (revenus d’activité, allocations chômage ou de préretraite, pensions de retraite ou d’invalidité) des personnes NERP entre 53 et 69 ans représentent en moyenne 29 % de leur revenu disponible. 60 % de ces personnes en perçoivent.
+- **Champ** : France métropolitaine, personnes NERP entre 53 et 69 ans au quatrième trimestre 2022, vivant en logement ordinaire.
+- **Source** : Insee-DGFiP-CNAV-CNAF-MSA, ERFS 2022.
+<!-- /tableau -->
 
 <!-- p. 192 -->
 <!-- entete-page: La situation des assurés en fin de carrière 20 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 191 -->
 
 ###### Pour en savoir plus
 
@@ -8931,7 +8728,6 @@ Note > Les autres revenus initiaux du ménage comprennent les revenus individuel
 
 <!-- p. 193 -->
 <!-- entete-page: Les dispositifs de cumul -->
-<!-- pied-page: 192 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ### d’une activité avec la retraite 21
 
@@ -8953,7 +8749,6 @@ ce qui concerne ses conditions d’accès (âge et nombre de trimestres) [encadr
 
 <!-- p. 194 -->
 <!-- entete-page: Les dispositifs de cumul d’une activité avec la retraite 21 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 193 -->
 
 ###### Fin 2023, au régime général, sept bénéficiaires de la retraite progressive sur dix sont des femmes
 
@@ -8961,10 +8756,8 @@ la pension de retraite est calculé selon la régle­ mentation en vigueur, sous
 
 ###### Fin 2023, un peu moins de 28 000 personnes ont recours à la retraite progressive (tableau 2).
 
-###### Tableau 1 Effectifs de retraités en situation de cumul d’une activité avec la retraite, de 2014 à 2023
-
 <!-- tableau id=p194-t167 pages=194 -->
-Tableau 1  Effectifs de retraités en situation de cumul d’une activité avec la retraite, de 2014 à 2023
+- **Titre** : Tableau 1  Effectifs de retraités en situation de cumul d’une activité avec la retraite, de 2014 à 2023
 
 | Année | Effectifs de cumulants (en milliers)1, 2 | Part parmi les retraités (en %)1, 2 | Proportion de femmes (en %)1, 2 |
 | --- | --- | --- | --- |
@@ -8998,7 +8791,6 @@ Les périodes cotisées pendant la retraite progressive procurent de nouveaux dr
 
 <!-- p. 195 -->
 <!-- entete-page: 21 Les dispositifs de cumul d’une activité avec la retraite -->
-<!-- pied-page: 194 Les retraités et les retraites > Édition 2025 > DREES -->
 
 Le nombre de bénéficiaires augmente forte­ ment depuis 2015. Notamment, il a été multi­ plié par 5,1 au régime général (graphique 1). Ce dispositif demeure cependant très marginal en comparaison du cumul emploi-retraite. Au régime général, 26 820 personnes (parmi lesquelles 68 % de femmes) bénéficient d’une retraite progressive au 31 décembre 2023, soit une augmentation de plus de 10,7 % par rapport à 2022. Dans ce régime, les bénéficiaires sont en moyenne âgés de 61,9 ans (61,8 ans pour les femmes et 62,2 ans pour les hommes). À la Mutua­ lité sociale agricole (MSA) salariés, 820 personnes (parmi lesquelles 58 % de femmes) ont recours à ce dispositif. Dans ce régime, l’âge moyen des bénéficiaires est de 63,9 ans (tableau 2).
 
@@ -9008,25 +8800,23 @@ Le cumul emploi-retraite existe depuis la créa­ tion du système de retraite e
 
 leurs, avant la réforme de 2014, seul un cumul dit « intégral » était possible. Ce dispositif, tou­ jours accessible, l’est à condition soit d’avoir atteint l’AOD et obtenu la durée d’assurance tous régimes requise pour le taux plein, soit d’avoir atteint l’âge d’annulation de la décote7. En outre, l’assuré doit avoir liquidé l’ensemble de ses pensions légalement obligatoires. La réforme de 2014 introduit également la possi­ bilité d’un cumul plafonné, lorsque les condi­ tions pour bénéficier du cumul intégral ne sont pas remplies. La somme du revenu d’activité et du revenu de remplacement ne doit alors pas dépasser un certain seuil8. Dans le cas contraire, la pension de retraite est, depuis le 1er avril 2017, réduite jusqu’à due concurrence. Avant cette date, la retraite était suspendue9.
 
-###### Tableau 2 Effectifs de bénéficiaires de la retraite progressive, en 2023
-
 <!-- tableau id=p195-t410 pages=195 -->
-Tableau 2  Effectifs de bénéficiaires de la retraite progressive, en 2023
+- **Titre** : Tableau 2  Effectifs de bénéficiaires de la retraite progressive, en 2023
 
 |  | Effectifs › 2015 | Effectifs › Ensemble 2022 | Effectifs › 2023 | Effectifs › Femmes | Hommes 2023 | Part des femmes (en %) | Part parmi les retraités de l’année ayant entre 60 et 69 ans (en %) › Ensemble Femmes 2023 | Part parmi les retraités de l’année ayant entre 60 et 69 ans (en %) › Ensemble Femmes 2023 | Hommes Ensemble Femmes 2023 | Âge moyen (en années) › Hommes Ensemble Femmes 2023 | Âge moyen (en années) › Hommes Ensemble Femmes 2023 | Âge moyen (en années) › Hommes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Régime général | 5 210 | 24 240 | 26 820 | 18 260 | 8 570 | 68 | 4,0 | 5,2 | 2,7 | 61,9 | 61,8 | 62,2 |
 | MSA salariés | 540 | 780 | 820 | 480 | 350 | 58 | 1,9 | 2,8 | 1,4 | 63,9 | 63,4 | 64,6 |
 | Ensemble | 5 750 | 25 020 | 27 650 | 18 730 | 8 920 | 68 | 3,9 | 5,1 | 2,6 | 62,0 | 61,8 | 62,3 |
-<!-- /tableau -->
 
-Champ > Retraités bénéficiant d’une retraite progressive au 31 décembre 2023, résidant en France ou à l’étranger, vivants au 31 décembre de l’année et percevant un droit direct, hors versement forfaitaire unique. Source > DREES, EACR.
+- **Champ** : Retraités bénéficiant d’une retraite progressive au 31 décembre 2023, résidant en France ou à l’étranger, vivants au 31 décembre de l’année et percevant un droit direct, hors versement forfaitaire unique.
+- **Source** : DREES, EACR.
+<!-- /tableau -->
 
 \5. Le cumul emploi-retraite est prévu à l’article L. 161-22 du Code de la Sécurité sociale. 6. Les élus et certaines activités comme les activités artistiques ne relèvent pas non plus de cette obligation. 7. De ce fait, les pensions liquidées avec une décote ou au taux plein dans le cadre d’un dispositif spécifique sans avoir la durée requise pour le taux plein (handicap, incapacité permanente, pénibilité, inaptitude au travail, etc.) sont exclues du cumul intégral, à l’exception des départs anticipés au titre du Compte professionnel de prévention. 8. Ce seuil correspond soit à la moyenne mensuelle des salaires soumis à CSG du mois de la cessation de l’activité salariée et des deux mois civils précédents, soit à 1,6 fois le smic si cette limite est plus avantageuse. 9. Le décret n° 2017-416 du 27 mars 2017 met en place l’écrêtement de la pension de retraite des assurés en situation de cumul emploi-retraite en cas de dépassement du plafond de revenus.
 
 <!-- p. 196 -->
 <!-- entete-page: Les dispositifs de cumul d’une activité avec la retraite 21 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 195 -->
 
 ###### Depuis 2014, une harmonisation des règles du cumul emploi-retraite entre régimes
 
@@ -9086,7 +8876,6 @@ La loi de financement de la Sécurité sociale pour 20091 assouplit les modalit�
 
 <!-- p. 197 -->
 <!-- entete-page: 21 Les dispositifs de cumul d’une activité avec la retraite -->
-<!-- pied-page: 196 Les retraités et les retraites > Édition 2025 > DREES -->
 
 à la retraite (cumul interrégimes), il pouvait conti­ nuer à valider de nouveaux droits. En revanche, s’il reprenait une activité dans le même régime (cumul intrarégime), il ne le pouvait pas. La loi du 20 janvier 2014 harmonise les traitements entre les cumuls interrégimes et intrarégime. À partir de cette date et jusqu’au 1er septembre 2023, la reprise d’activité ne générait plus aucun droit à retraite, même si cette activité relevait d’un régime auquel le retraité n’avait jamais été affilié. La pension de retraite n’était ainsi pas liqui­ dée de nouveau après la fin du cumul emploi-retraite. Ce dispositif ne permettait donc pas
 
@@ -9110,7 +8899,6 @@ veau le dispositif de cumul emploi-retraite, en donnant la possibilité à l’a
 
 <!-- p. 198 -->
 <!-- entete-page: Le profil des assurés -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 197 -->
 
 ### 22 cumulant emploi et retraite
 
@@ -9126,7 +8914,6 @@ Entre 2014 et 2023, parmi les retraités qui cumu-lent un emploi et une retraite
 
 <!-- p. 199 -->
 <!-- entete-page: 22 Le profil des assurés cumulant emploi et retraite -->
-<!-- pied-page: 198 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### Encadré 1 La mesure du cumul emploi-retraite
 
@@ -9148,7 +8935,6 @@ Dans l’Enquête annuelle auprès des caisses de retraite (EACR), le cumul est 
 
 <!-- p. 200 -->
 <!-- entete-page: Le profil des assurés cumulant emploi et retraite 22 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 199 -->
 
 ###### avaient liquidé un droit à pension au plus tard l’année n-1 et qui avaient dépassé le seuil nécessaire pour valider au moins un trimestre au titre d’une activité exercée l’année n dans le régime.
 
@@ -9178,7 +8964,6 @@ de salarié cadre représentent quant à eux 24,8 % de l’ensemble des assuré
 
 <!-- p. 201 -->
 <!-- entete-page: 22 Le profil des assurés cumulant emploi et retraite -->
-<!-- pied-page: 200 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### temps partiel. Cette quotité de travail concerne les quatre cinquièmes des femmes et les deux tiers des hommes cumulants (tableau 3). Pour
 
@@ -9186,10 +8971,8 @@ la moitié des femmes et un tiers des hommes exerçant un emploi en même temps 
 
 ###### ont un contrat de travail à durée indéterminée ou sont fonctionnaires (69,2 % des femmes et 69,7 % des hommes), contre plus de neuf sur
 
-###### Tableau 1 Effectifs de personnes cumulant emploi et retraite, par tranche d’âge, et proportion dans l’ensemble de la population âgée de 55 ans ou plus percevant une retraite, en 2014 et en 2023
-
 <!-- tableau id=p201-t267 pages=201 -->
-Tableau 1  Effectifs de personnes cumulant emploi et retraite, par tranche d’âge, et proportion dans l’ensemble de la population âgée de 55 ans ou plus percevant une retraite, en 2014 et en 2023
+- **Titre** : Tableau 1  Effectifs de personnes cumulant emploi et retraite, par tranche d’âge, et proportion dans l’ensemble de la population âgée de 55 ans ou plus percevant une retraite, en 2014 et en 2023
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9220,12 +9003,11 @@ Tableau 1  Effectifs de personnes cumulant emploi et retraite, par tranche d’
 
 <!-- p. 202 -->
 <!-- entete-page: Le profil des assurés cumulant emploi et retraite 22 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 201 -->
 
 ###### Tableau 2 Répartition par catégorie socioprofessionnelle des personnes ayant cumulé un emploi et une retraite, en 2023
 
 <!-- tableau id=p202-t093 pages=202 -->
-En %
+- **Titre** : En %
 
 | Femmes Part parmi Part parmi l’ensemble Catégorie l’ensemble des personnes socioprofessionnelle des cumulants en emploi et non retraitées | Femmes Part parmi Part parmi l’ensemble Catégorie l’ensemble des personnes socioprofessionnelle des cumulants en emploi et non retraitées | Femmes Part parmi Part parmi l’ensemble Catégorie l’ensemble des personnes socioprofessionnelle des cumulants en emploi et non retraitées | Hommes Part parmi Part parmi l’ensemble l’ensemble des personnes des cumulants en emploi et non retraitées | Hommes Part parmi Part parmi l’ensemble l’ensemble des personnes des cumulants en emploi et non retraitées | Ensemble Part parmi Part parmi l’ensemble l’ensemble des personnes des cumulants en emploi et non retraitées | Ensemble Part parmi Part parmi l’ensemble l’ensemble des personnes des cumulants en emploi et non retraitées |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9236,14 +9018,17 @@ En %
 | Employés | 42,3 | 43,9 | 9,2 | 9,6 | 23,4 | 27,2 |
 | Ouvriers | 7,4 | 9,1 | 22,2 | 27,1 | 15,8 | 17,9 |
 | Total | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
-<!-- /tableau -->
 
-Note > Pour les personnes cumulant un emploi et une retraite, la catégorie socioprofessionnelle retenue est celle correspondant à l’activité effectuée dans le cadre du cumul, qui peut être distincte de celle de l’activité exercée avant le départ à la retraite. Lecture > 3,0 % des personnes cumulant un emploi et une retraite sont agriculteurs exploitants, comme 3,0 % des personnes âgées de 55 ans ou plus en emploi et non retraitées. Champ > Personnes âgées de 55 ans ou plus exerçant un emploi, résidant en France (hors Mayotte), vivantes au 31 décembre 2023. Source > Insee, EEC 2023 ; calculs DREES.
+- **Note** : Pour les personnes cumulant un emploi et une retraite, la catégorie socioprofessionnelle retenue est celle correspondant à l’activité effectuée dans le cadre du cumul, qui peut être distincte de celle de l’activité exercée avant le départ à la retraite.
+- **Lecture** : 3,0 % des personnes cumulant un emploi et une retraite sont agriculteurs exploitants, comme 3,0 % des personnes âgées de 55 ans ou plus en emploi et non retraitées.
+- **Champ** : Personnes âgées de 55 ans ou plus exerçant un emploi, résidant en France (hors Mayotte), vivantes au 31 décembre 2023.
+- **Source** : Insee, EEC 2023 ; calculs DREES.
+<!-- /tableau -->
 
 ###### Tableau 3 Répartition des personnes ayant cumulé un emploi et une retraite, selon la durée du temps de travail, en 2023
 
 <!-- tableau id=p202-t390 pages=202 -->
-En %
+- **Titre** : En %
 
 | Temps de travail | Femmes Part parmi l’ensemble Part parmi des personnes l’ensemble de 55 ans ou plus des cumulants en emploi et non retraitées | Femmes Part parmi l’ensemble Part parmi des personnes l’ensemble de 55 ans ou plus des cumulants en emploi et non retraitées | Hommes Part parmi l’ensemble Part parmi des personnes l’ensemble de 55 ans ou plus des cumulants en emploi et non retraitées | Hommes Part parmi l’ensemble Part parmi des personnes l’ensemble de 55 ans ou plus des cumulants en emploi et non retraitées | Ensemble Part parmi l’ensemble Part parmi des personnes l’ensemble de 55 ans et plus des cumulants en emploi et non retraitées | Ensemble Part parmi l’ensemble Part parmi des personnes l’ensemble de 55 ans et plus des cumulants en emploi et non retraitées |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9255,13 +9040,14 @@ En %
 | 50 % | 13,1 | 5,4 | 14,2 | 1,9 | 13,7 | 3,7 |
 | moins d’un mi-temps | 50,5 | 7,4 | 32,8 | 1,8 | 40,4 | 4,6 |
 | Total | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 | 100,0 |
-<!-- /tableau -->
 
-Lecture > 71,4 % des personnes cumulant un emploi et une retraite travaillent à temps partiel, dont 40,4 % d’entre elles moins d’un mi-temps. Champ > Personnes âgées de 55 ans ou plus exerçant un emploi, résidant en France (hors Mayotte), vivantes au 31 décembre 2023 et percevant ou non une pension de retraite. Source > Insee, EEC 2023 ; calculs DREES.
+- **Lecture** : 71,4 % des personnes cumulant un emploi et une retraite travaillent à temps partiel, dont 40,4 % d’entre elles moins d’un mi-temps.
+- **Champ** : Personnes âgées de 55 ans ou plus exerçant un emploi, résidant en France (hors Mayotte), vivantes au 31 décembre 2023 et percevant ou non une pension de retraite.
+- **Source** : Insee, EEC 2023 ; calculs DREES.
+<!-- /tableau -->
 
 <!-- p. 203 -->
 <!-- entete-page: 22 Le profil des assurés cumulant emploi et retraite -->
-<!-- pied-page: 202 Les retraités et les retraites > Édition 2025 > DREES -->
 
 dix parmi l’ensemble des personnes âgées de plus de 55 ans en emploi (93,0 % des femmes et 93,9 % des hommes). Par ailleurs, 66,6 % tra­ vaillent dans une entreprise privée ou au sein d’une association (61,5 % des femmes et 70,0 % des hommes), de manière comparable à l’en­ semble des personnes âgées de 55 ans ou plus en emploi (63,0 % pour l’ensemble, 55,2 % pour les femmes et 72,3 % pour les hommes). L’emploi auprès des particuliers est nettement plus fré­ quent parmi les femmes cumulant emploi et retraite que parmi les hommes (18,1 % contre 2,9 %). Parmi l’ensemble des personnes en activité et âgées de 55 ans ou plus, la part des femmes travaillant auprès des particuliers est de 6,9 %, tandis que celle des hommes est de 0,9 %.
 
@@ -9271,10 +9057,8 @@ L’enquête Emploi en continu de l’Insee ne donne pas la possibilité de conn
 
 dans ce cas parmi celles âgées de 67 ans ou plus (au-delà de l’âge d’annulation de la décote) com­ pense en effet la baisse continue parmi celles ayant moins de 66 ans. Quel que soit le régime, davantage d’hommes que de femmes sont en cumul emploi-retraite dans le même régime. En effet, si 49 % des assurés ayant recours à ce dispositif au régime général sont des femmes, cette part se réduit à 32 % à la Caisse nationale d’assurance vieillesse des pro­ fessions libérales (CNAVPL). Ces proportions sont légèrement inférieures à la part des femmes dans l’ensemble des retraités ou parmi les nouveaux retraités de chaque régime. Enfin, la proportion de retraités de droit direct cumulant leur retraite avec un emploi au sein d’un même régime diminue avec l’âge (graphique 1). Située à 8 % autour de 65 ans, elle passe en des­ sous de 2 % au-delà de 75 ans au régime général.
 
-###### Tableau 4 Retraités de droit direct cumulant un emploi et une retraite dans un même régime
-
 <!-- tableau id=p203-t448 pages=203 -->
-Tableau 4  Retraités de droit direct cumulant un emploi et une retraite dans un même régime
+- **Titre** : Tableau 4  Retraités de droit direct cumulant un emploi et une retraite dans un même régime
 
 |  | Nombre de personnes cumulant une pension de retraite et un revenu d’activité › Effectifs (en milliers) 2013 2022 2023 |  |  | Nombre de personnes cumulant une pension de retraite et un revenu d’activité › Évolution (en %) 2022-2023 2013-2023 | Évolution (en %) 2022-2023 2013-2023 | Part des Part des cumulants au sein femmes des retraités du régime, parmi les hors nouveaux retraités cumulants de l’année2 (en %) (en %) › 2023 | Part des Part des cumulants au sein femmes des retraités du régime, parmi les hors nouveaux retraités cumulants de l’année2 (en %) (en %) › Femmes | Part des Part des cumulants au sein femmes des retraités du régime, parmi les hors nouveaux retraités cumulants de l’année2 (en %) (en %) › Hommes 2023 | Part des Part des cumulants au sein femmes des retraités du régime, parmi les hors nouveaux retraités cumulants de l’année2 (en %) (en %) › Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9286,7 +9070,6 @@ nd : non disponible. 1. Le régime général intègre les indépendants de l’e
 
 <!-- p. 204 -->
 <!-- entete-page: Le profil des assurés cumulant emploi et retraite 22 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 203 -->
 
 ###### 14,0 % des retraités de la génération 1953 ont cumulé un emploi et une retraite avant 67 ans
 
@@ -9329,7 +9112,7 @@ En %
 ###### Tableau 5 Retraités nés en 1953 ayant cumulé un emploi et une retraite depuis leur départ à la retraite, selon le régime principal de retraite et d’emploi
 
 <!-- tableau id=p204-t455 pages=204 -->
-En %
+- **Titre** : En %
 
 | Régime d’emploi principal | Régime général | Régime de retraite principal Fonction Professions MSA, salariés publique1 liberales et non-salariés | Régime de retraite principal Fonction Professions MSA, salariés publique1 liberales et non-salariés | Régime de retraite principal Fonction Professions MSA, salariés publique1 liberales et non-salariés | Ensemble des retraités |
 | --- | --- | --- | --- | --- | --- |
@@ -9343,7 +9126,6 @@ En %
 
 <!-- p. 205 -->
 <!-- entete-page: 22 Le profil des assurés cumulant emploi et retraite -->
-<!-- pied-page: 204 Les retraités et les retraites > Édition 2025 > DREES -->
 
 profession libérale cumulant leur retraite avec une activité rémunérée le font en occupant un emploi libéral. Au sein de la MSA, les retraités qui cumulent leur retraite avec un emploi relèvent principalement du régime général (96 %).
 
@@ -9356,7 +9138,7 @@ fonctionnaires cumulent leur retraite avec un emploi dans le secteur privé. D�
 ###### Tableau 6 Part des retraités des régimes de la FPE et de la CNRACL nés en 1953 ayant cumulé un emploi et une retraite
 
 <!-- tableau id=p205-t290 pages=205 -->
-En %
+- **Titre** : En %
 
 |  | Femmes | Hommes | Ensemble |
 | --- | --- | --- | --- |
@@ -9388,7 +9170,6 @@ ns : non significatif. 1. Les effectifs de femmes sont trop restreints à la FPE
 ###### > Pla, A. (2018, décembre). Un médecin libéral sur dix en activité cumule emploi et retraite. DREES, Études et Résultats, 1097.
 
 <!-- p. 206 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 205 -->
 
 ### Les pensions d’invalidité 23
 
@@ -9408,7 +9189,6 @@ Si la réforme adoptée en 2023 relève progres­ sivement l’AOD de 62 à 64 
 
 <!-- p. 207 -->
 <!-- entete-page: 23 Les pensions d’invalidité -->
-<!-- pied-page: 206 Les retraités et les retraites > Édition 2025 > DREES -->
 
 Dans les principaux régimes, les invalides sont classés parmi trois catégories selon la proposi­ tion de ce dernier :
 
@@ -9426,23 +9206,20 @@ Au régime général, ces derniers peuvent donner lieu à une rente viagère d�
 
 ###### Pour les fonctionnaires, une inaptitude d’origine professionnelle peut donner lieu à une rente d’in­ capacité, qui se cumule avec la pension d’invalidité.
 
-###### Tableau 1 Montants minimum et maximum des pensions d’invalidité du régime général, au 1er janvier 2025
-
 <!-- tableau id=p207-t538 pages=207 -->
-Tableau 1  Montants minimum et maximum des pensions d’invalidité du régime général, au 1er janvier 2025
+- **Titre** : Tableau 1  Montants minimum et maximum des pensions d’invalidité du régime général, au 1er janvier 2025
 
 | Catégorie d’invalidité | Part du salaire annuel moyen des dix meilleures années (en %) | Montant mensuel minimum (en euros) | Montant mensuel maximum (en euros) |
 | --- | --- | --- | --- |
 | 1re catégorie | 30 | 335,29 | 1 177,50 |
 | 2e catégorie | 50 | 335,29 | 1 962,50 |
 | 3e catégorie | 50 + majoration pour tierce personne | 335,29 +1 266,60 | 1 962,50 +1 266,60 |
-<!-- /tableau -->
 
-Source > Législation.
+- **Source** : Législation.
+<!-- /tableau -->
 
 <!-- p. 208 -->
 <!-- entete-page: Les pensions d’invalidité 23 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 207 -->
 
 la date de revalorisation. Le 1er avril 2022, les pen­ sions d’invalidité ont été revalorisées de 1,8 %, puis en juillet 2022, de manière exceptionnelle et anticipée, de 4 % comme les pensions de retraite de base et comme d’autres prestations sociales4. Le 1er avril 2023, elles ont été revalorisées de 1,6 % puis de 4,6 % au 1er avril 2024. Comme les pensions de retraite, la plupart des pensions d’invalidité sont soumises aux prélèvements sociaux (CSG, CRDS et Casa) [voir encadré 2 de la fiche 4]. Elles sont également imposées au barème de l’impôt sur le revenu5. Il existe, dans certains régimes, des pensions d’invalidité de veufs ou de veuves (PIVV), dont le conjoint survivant peut bénéficier sous condi­ tion. C’est le cas au régime général, si le conjoint de la personne décédée qui était titulaire d’une pension d’invalidité est lui-même invalide et âgé de moins de 55 ans.
 
@@ -9460,7 +9237,6 @@ Dans la fonction publique civile (FPE civils et CNRACL), il existe plusieurs typ
 
 <!-- p. 209 -->
 <!-- entete-page: 23 Les pensions d’invalidité -->
-<!-- pied-page: 208 Les retraités et les retraites > Édition 2025 > DREES -->
 
 Comme dans la fonction publique, cette pen­ sion n’est soumise à aucune conditions d’âge ou de durée d’affiliation. Un tel système de pen­ sion de réforme existe également à la RATP. Les personnes exerçant une profession libérale ne disposent pas d’un régime d’invalidité uni­ forme. Pour elles, les règles d’attribution des pensions d’invalidité diffèrent selon les sections professionnelles.
 
@@ -9480,7 +9256,6 @@ Afin de définir un champ de pension d’invalidité (et donc de retraite) compa
 
 <!-- p. 210 -->
 <!-- entete-page: Les pensions d’invalidité 23 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 209 -->
 
 \> Dans l’enquête annuelle auprès des caisses de retraite (EACR), le caractère agrégé des données ne permet pas de tenir compte des situations propres à chaque catégorie d’assurés. Par simplification, toutes les pensions d’invalidité sont donc supposées devenir des pensions de retraite à l’AOD des catégories sédentaires.
 
@@ -9496,7 +9271,6 @@ Afin de définir un champ de pension d’invalidité (et donc de retraite) compa
 
 <!-- p. 211 -->
 <!-- entete-page: Le profil des bénéficiaires -->
-<!-- pied-page: 210 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ### d’une pension d’invalidité 24
 
@@ -9512,7 +9286,6 @@ Covid-19 et aux confinements, pendant les­ quels certains accidents à l’orig
 
 <!-- p. 212 -->
 <!-- entete-page: Le profil des bénéficiaires d’une pension d’invalidité 24 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 211 -->
 
 qu’ils peuvent exercer une activité rémunérée (tableau 2). Ceci est notamment dû au fait que le classement dans une catégorie peut être révisé si l’état de santé de la personne se dégrade et qu’une personne initialement en catégorie 1 peut intégrer la catégorie 2 plus tard dans sa vie.
 
@@ -9520,10 +9293,8 @@ qu’ils peuvent exercer une activité rémunérée (tableau 2). Ceci est notamm
 
 ###### Le nombre de personnes percevant une pension d’invalidité de droit direct augmente avec l’âge. Fin 2023, 9 000 d’entre elles ont 40 ans, 27 200
 
-###### Tableau 1 Bénéficiaires d’une pension d’invalidité, fin 2023
-
 <!-- tableau id=p212-t168 pages=212 -->
-Tableau 1  Bénéficiaires d’une pension d’invalidité, fin 2023
+- **Titre** : Tableau 1  Bénéficiaires d’une pension d’invalidité, fin 2023
 
 |  | Bénéficiaires d’une pension d’invalidité Répartition (en %) Nombre de droit direct de pensions, y compris Autre pensions Effectifs Part des pension Pension Âge Catégorie Catégorie Catégorie de réversion (en femmes d’invalidité de moyen 1 2 3 (en milliers) milliers) (en %) de droit réversion direct |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9582,16 +9353,13 @@ Note > Le champ des pensions d’invalidité retenu correspond à la convention 
 
 <!-- p. 213 -->
 <!-- entete-page: 24 Le profil des bénéficiaires d’une pension d’invalidité -->
-<!-- pied-page: 212 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ont 50 ans et 72 400 ont 60 ans (graphique 2). La part des bénéficiaires dans la population aug­ mente elle aussi avec l’âge, pour atteindre quasi-ment 9 % parmi les personnes de 61 ans, soit juste avant l’âge minimal d’ouverture des droits à la retraite (AOD). Cette part est faible parmi les personnes âgées de 62 ans, dans la mesure où les pensions d’invalidité sont transformées en pensions de retraite à l’AOD pour les personnes n’exerçant plus d’emploi6. La répartition des bénéficiaires d’une pension d’invalidité par catégorie évolue un peu avec l’âge. Ainsi, jusqu’à l’AOD, le nombre de pen­ sionnés relevant de la catégorie 1 diminue au profit de la catégorie 2. En effet, plus les nou­ veaux bénéficiaires sont âgés, plus ils entrent dans le dispositif en catégorie 2. En outre, certains invalides changent de catégorie en vieillissant, en raison de la dégradation de leur état de santé. En revanche, à partir de l’AOD, le nombre d’invalides classés en catégorie 2 dimi­ nue plus rapidement que celui des invalides de la catégorie 1. Ces derniers peuvent exercer un emploi et cumuler la pension d’invalidité avec des revenus professionnels jusqu’à maximum l’âge d’annulation de la décote. Excepté dans les régimes de la FPE militaires et de la Caisse nationale des industries électriques et gazières (CNIEG), l’âge moyen des nouveaux bénéficiaires d’une pension d’invalidité en 2023 est soit proche de 52 ans, soit supérieur. S’il
 
 est de 52 ans au régime général, il est plus élevé à la MSA non-salariés (54,2 ans) et dans la fonc­ tion publique (55 ans à la CNRACL et 55,4 ans au régime de la FPE civils). Les bénéficiaires militaires sont nettement plus jeunes que dans les autres régimes : les titulaires ont en moyenne 36,2 ans et les nouveaux bénéficiaires 31,6 ans. Par ailleurs, les personnes invalides sont, à tranche d’âge égale, beaucoup moins nom­ breuses à être titulaires d’un diplôme de l’en­ seignement supérieur que l’ensemble de la population. À titre d’exemple, fin 2016, 27 % des personnes invalides âgées de 34 à 65 ans
 
-###### Tableau 2 Nouveaux bénéficiaires d’une pension d’invalidité en 2023
-
 <!-- tableau id=p213-t362 pages=213 -->
-Tableau 2  Nouveaux bénéficiaires d’une pension d’invalidité en 2023
+- **Titre** : Tableau 2  Nouveaux bénéficiaires d’une pension d’invalidité en 2023
 
 |  | Bénéficiaires d’une pension d’invalidité Répartition (en %) de droit direct Nombre de pensions, Autre y compris pensions pension Pension Effectifs Part des Catégorie Catégorie Catégorie Âge de réversion (en femmes d’invalidité de moyen (en milliers) 1 2 3 milliers) (en %) de droit réversion direct |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9611,7 +9379,6 @@ Tableau 2  Nouveaux bénéficiaires d’une pension d’invalidité en 2023
 
 <!-- p. 214 -->
 <!-- entete-page: Le profil des bénéficiaires d’une pension d’invalidité 24 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 213 -->
 
 ###### étaient au moins titulaires du baccalauréat, contre 44 % au sein de la population générale de la même classe d’âge.
 
@@ -9683,7 +9450,6 @@ Note > Le champ des pensions d’invalidité retenu correspond à la convention 
 
 <!-- p. 215 -->
 <!-- entete-page: 24 Le profil des bénéficiaires d’une pension d’invalidité -->
-<!-- pied-page: 214 Les retraités et les retraites > Édition 2025 > DREES -->
 
 La réforme de 2022 relative au cumul d’une pen­ sion d’invalidité avec un revenu d’activité (voir supra) peut également avoir contribué à l’aug­ mentation du montant moyen perçu. Au régime général, le montant de la pension d’invalidité dépend, entre autres, de la caté­ gorie dont relève l’assuré en fonction de sa capacité à exercer ou non une activité profes­ sionnelle. Le montant mensuel moyen d’une personne relevant de la première catégorie de pension d’invalidité s’établit à 610 euros en moyenne, contre 940 euros et 2 140 euros en moyenne pour les individus relevant respecti­ vement des deuxième et troisième catégories. Les différentes modalités de calcul des pen­ sions d’invalidité expliquent ces disparités (voir fiche 23). Fin 2023, le montant moyen de la pension d’invalidité s’élève à 1 340 euros dans le régime de la FPE civils, et à 540 euros à la MSA non-salariés. La pension d’invalidité moyenne des femmes est inférieure à celle des hommes dans l’ensemble des régimes, sauf parmi les militaires. Le mon­ tant de la pension dépend en effet, à catégorie d’invalidité donnée, des salaires perçus aupara­ vant. Toutefois, les écarts de pensions d’invali­ dité entre les femmes et les hommes sont moins marqués que pour les pensions de retraite (voir fiches 5 et 6). La pension d’invalidité moyenne des femmes est en effet inférieure de 19 % à celle des hommes. En comparaison, l’écart de pension de retraite moyenne des nouveaux retraités est d’environ 28 %.
 
@@ -9694,7 +9460,7 @@ Les pensions d’invalidité versées par les caisses de retraite et la CNAM rep
 ###### Tableau 3 Montant mensuel des pensions d’invalidité, fin 2023
 
 <!-- tableau id=p215-t393 pages=215 -->
-En euros
+- **Titre** : En euros
 
 |  | Pension d’invalidité | Écart entre la pension des femmes | Catégorie | Catégorie | Catégorie | Autre pension |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9715,7 +9481,6 @@ En euros
 
 <!-- p. 216 -->
 <!-- entete-page: Le profil des bénéficiaires d’une pension d’invalidité 24 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 215 -->
 
 (-2,1 %) et par celle de la pension moyenne (-0,7 % en euros constants). Les pensions d’inva­ lidité versées aux assurés classés en catégorie 2 (invalides incapables d’exercer une activité professionnelle, mais n’ayant pas besoin d’as­ sistance dans la vie quotidienne) représentent 70 % des droits (6 milliards d’euros), soit une proportion stable par rapport à 2022.
 
@@ -9724,7 +9489,7 @@ En complément des pensions d’invalidité ver­ sées par les régimes légale
 ###### Tableau 4 Dépenses de pensions d’invalidité, fin 2023 (en équivalent annualisé)
 
 <!-- tableau id=p216-t204 pages=216 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  | Catégorie 1 | Catégorie 2 | Catégorie 3 | Autre pension d’invalidité de droit direct | Total des pensions de droit direct | Pension de réversion | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9762,7 +9527,6 @@ En millions d’euros
 
 <!-- p. 219 -->
 <!-- entete-page: Le minimum vieillesse et l’allocation -->
-<!-- pied-page: 218 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ### supplémentaire d’invalidité 25
 
@@ -9780,7 +9544,6 @@ L’ASV et l’Aspa sont soumises à des condi­ tions d’âge, de ressources e
 
 <!-- p. 220 -->
 <!-- entete-page: Le minimum vieillesse et l’allocation supplémentaire d’invalidité 25 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 219 -->
 
 La notion de couple, qui s’appliquait unique­ ment aux personnes mariées dans le cadre de l’ASV, est élargie aux couples pacsés ou en concubinage dans le cadre de l’Aspa. Ce chan­ gement a un effet sur le calcul des ressources de ces derniers. Si un seul des deux conjoints est bénéficiaire de l’Aspa (quand le second n’y est pas éligible ou n’en fait pas la demande), le montant maximum de l’allocation – fixé en
 
@@ -9822,10 +9585,8 @@ Dispositif réformé
 
 (depuis 2007)
 
-###### A
-
 <!-- tableau id=p220-t483 pages=220 -->
-A
+- **Titre** : A
 
 |  |  |
 | --- | --- |
@@ -9843,7 +9604,6 @@ ASV : allocation supplémentaire vieillesse ; AVTS : allocation aux vieux trav
 
 <!-- p. 221 -->
 <!-- entete-page: 25 Le minimum vieillesse et l’allocation supplémentaire d’invalidité -->
-<!-- pied-page: 220 Les retraités et les retraites > Édition 2025 > DREES -->
 
 pour une personne seule, et 901 euros par mois pour un couple7 au 1er janvier 2025. Les allocations du minimum vieillesse, comme les pensions de retraite de base, sont en général revalorisées au 1er janvier de chaque année, d’un facteur tenant compte de l’inflation moyenne annuelle sur les douze derniers mois. Entre 2018 et 2020, par exemple, des revalorisations exception­ nelles ont ainsi permis de soutenir le pouvoir d’achat des bénéficiaires (graphique 1). Au 1er janvier 2025, cette revalorisation des alloca­ tions du minimum vieillesse et celle des pensions de retraite de base (voir fiche 4), s’élèvent à 2,2 %. Le montant mensuel maximal du minimum vieil­ lesse atteint 1 034 euros pour une personne seule et 1 606 euros pour un couple. Fin 2023, le minimum vieillesse à lui seul ne permet pas de dépasser le seuil de pauvreté. En effet, cette année-là, son montant maximal pour un couple s’établit à 1 492 euros mensuels, soit 78 % de ce seuil8. Il donne cependant la possibilité de dépas­ ser ce dernier en cas de cumul avec des aides au logement. Par exemple, le revenu additionné de l’Aspa et des allocations logement pour une per­ sonne seule locataire en zone 29 représenterait environ 102 % du seuil de pauvreté en 2023. D’après l’enquête de la DREES auprès des
 
@@ -9919,7 +9679,6 @@ Aspa : allocation de solidarité aux personnes âgées. Lecture > Une personne s
 
 <!-- p. 222 -->
 <!-- entete-page: Le minimum vieillesse et l’allocation supplémentaire d’invalidité 25 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 221 -->
 
 ###### L’allocation supplémentaire d’invalidité
 
@@ -9947,7 +9706,6 @@ Note > En 2008, une prime exceptionnelle de 200 euros pour une personne seule e
 
 <!-- p. 223 -->
 <!-- entete-page: 25 Le minimum vieillesse et l’allocation supplémentaire d’invalidité -->
-<!-- pied-page: 222 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### L’allocation spéciale pour les personnes âgées à Mayotte
 
@@ -10025,7 +9783,6 @@ Lecture > Fin 2024, pour un couple, le montant du minimum vieillesse est de 1 57
 
 <!-- p. 224 -->
 <!-- entete-page: Le minimum vieillesse et l’allocation supplémentaire d’invalidité 25 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 223 -->
 
 personnelle au logement, ni avec aucun des minima sociaux français. Le demandeur doit être âgé de 65 ans ou plus, ou d’au moins l’AOD en cas d’inaptitude au travail. Depuis le 1er janvier 202118,
 
@@ -10045,7 +9802,6 @@ les démarches pour y accéder sont simplifiées, dans le but d’inciter les pe
 
 <!-- p. 225 -->
 <!-- entete-page: Les allocataires du minimum vieillesse -->
-<!-- pied-page: 224 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ### et les allocations versées 26
 
@@ -10065,7 +9821,6 @@ En baisse depuis 2013, les effectifs des allocataires relevant des régimes spé
 
 <!-- p. 226 -->
 <!-- entete-page: Les allocataires du minimum vieillesse et les allocations versées 26 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 225 -->
 
 les premières générations du baby-boom, plus nombreuses que les précédentes, ont atteint 60 ans à partir de 2006 (et 65 ans à partir de 2011). Ensuite, le minimum vieillesse a fait l’ob­ jet de deux revalorisations exceptionnelles entre 2008 et 2012. Ces deux paramètres ont entraîné l’augmentation des effectifs de personnes éligibles au dispositif. Ils ont cepen­ dant partiellement été atténués par le relè­
 
@@ -10091,12 +9846,9 @@ Depuis 2009, les allocataires relevant des caisses des départements et régions
 
 <!-- p. 227 -->
 <!-- entete-page: 26 Les allocataires du minimum vieillesse et les allocations versées -->
-<!-- pied-page: 226 Les retraités et les retraites > Édition 2025 > DREES -->
-
-###### Tableau 1 Nombre d’allocataires du minimum vieillesse et de l’allocation supplémentaire d’invalidité fin 2023, selon le régime de versement
 
 <!-- tableau id=p227-t090 pages=227 -->
-Tableau 1  Nombre d’allocataires du minimum vieillesse et de l’allocation supplémentaire d’invalidité fin 2023, selon le régime de versement
+- **Titre** : Tableau 1  Nombre d’allocataires du minimum vieillesse et de l’allocation supplémentaire d’invalidité fin 2023, selon le régime de versement
 
 |  | Toutes allocations dites de premier étage1 permettant d’atteindre l’AVTS | Allocations permettant d’atteindre le seuil du minimum vieillesse › ASV (ancien art. L. 815-2) | Allocations permettant d’atteindre le seuil du minimum vieillesse › Aspa (L. 815-1) | Allocations permettant d’atteindre le seuil du minimum vieillesse › ASV et Aspa | Allocations permettant d’atteindre le seuil du minimum vieillesse › Évolution de l’ASV et de l’Aspa depuis 2022 (en %) | Allocations permettant d’atteindre le seuil du minimum vieillesse › Part des bénéficiaires de l’ASV ou de l’Aspa par caisse (en %) | Allocation supplémentaire d’invalidité (art. L. 815-24) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10128,7 +9880,6 @@ Aspa : allocation de solidarité aux personnes âgées ; ASV : allocation sp�
 
 <!-- p. 228 -->
 <!-- entete-page: Les allocataires du minimum vieillesse et les allocations versées 26 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 227 -->
 
 ###### Le nombre de nouveaux allocataires continue sa progression
 
@@ -10238,7 +9989,6 @@ Aspa : allocation de solidarité aux personnes âgées ; ASV : allocation sup
 
 <!-- p. 229 -->
 <!-- entete-page: 26 Les allocataires du minimum vieillesse et les allocations versées -->
-<!-- pied-page: 228 Les retraités et les retraites > Édition 2025 > DREES -->
 
 moyens augmentent, en raison notamment des deux revalorisations de 4,0 % en juillet 2022 et de 0,8 % en janvier 2023 (voir fiche 25). En incluant les allocations de premier étage (encadré 2), les dépenses relatives au mini­ mum vieillesse s’élèvent à 4,3 milliards d’eu­ ros en 2023 et ont peu fluctué depuis 2022.
 
@@ -10272,7 +10022,6 @@ Depuis 2007, les allocations dites « de premier étage » ne sont plus attrib
 
 <!-- p. 230 -->
 <!-- entete-page: Le profil des allocataires -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 229 -->
 
 ### 27 du minimum vieillesse
 
@@ -10294,16 +10043,13 @@ Plus des trois quarts (77 %) des bénéficiaires du minimum vieillesse sont des
 
 <!-- p. 231 -->
 <!-- entete-page: 27 Le profil des allocataires du minimum vieillesse -->
-<!-- pied-page: 230 Les retraités et les retraites > Édition 2025 > DREES -->
 
 de 47 % parmi les personnes âgées de moins de 65 ans à 73 % parmi celles âgées de 90 ans ou plus. Cette surreprésentation des femmes parmi les allocataires isolés les plus âgés s’explique en partie par leur plus grande longévité. Elle est également
 
 due au fait que, au sein des générations les plus anciennes, les femmes ont peu ou pas participé au marché du travail et par conséquent acquis moins de droits propres en matière de retraite que les hommes.
 
-###### Tableau 1 Part des titulaires de l’ASV ou de l’Aspa dans la population totale âgée de 62 ans ou plus, par âge fin, en 2023
-
 <!-- tableau id=p231-t173 pages=231 -->
-Tableau 1  Part des titulaires de l’ASV ou de l’Aspa dans la population totale âgée de 62 ans ou plus, par âge fin, en 2023
+- **Titre** : Tableau 1  Part des titulaires de l’ASV ou de l’Aspa dans la population totale âgée de 62 ans ou plus, par âge fin, en 2023
 
 |  | Part dans la population (en %) › Femmes | Part dans la population (en %) › Hommes | Part dans la population (en %) › Ensemble › 2022 | Part dans la population (en %) › Ensemble › 2023 | Effectifs d’allocataires |
 | --- | --- | --- | --- | --- | --- |
@@ -10323,7 +10069,7 @@ ASV : allocation supplémentaire vieillesse ; Aspa : allocation de solidarit�
 ###### Tableau 2 Répartition par sexe et situation conjugale des titulaires de l’ASV ou de l’Aspa, selon l’âge, fin 2023
 
 <!-- tableau id=p231-t414 pages=231 -->
-En %
+- **Titre** : En %
 
 |  | Personnes seules › Femmes | Personnes seules › Hommes | Personnes seules › Ensemble | Personnes en couple1 › Femmes | Personnes en couple1 › Hommes | Personnes en couple1 › Ensemble | Ensemble › Femmes | Ensemble › Hommes | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10343,7 +10089,6 @@ ASV : allocation supplémentaire vieillesse ; Aspa : allocation de solidarit�
 
 <!-- p. 232 -->
 <!-- entete-page: Le profil des allocataires du minimum vieillesse 27 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 231 -->
 
 Les hommes, quant à eux, sont surreprésen­ tés parmi les allocataires en couple : 76 % des personnes dans ce cas sont des hommes alors qu’ils ne représentent que 44 % de l’ensemble des bénéficiaires. L’allocation n’est en effet ver­ sée qu’à un seul des conjoints si l’autre n’est pas éligible au dispositif (ne résidant pas en France ou âgé de moins de 65 ans) ou s’il n’en fait pas la
 
@@ -10365,7 +10110,6 @@ Le non-recours au minimum vieillesse des personnes seules est mesurable à parti
 
 <!-- p. 233 -->
 <!-- entete-page: 27 Le profil des allocataires du minimum vieillesse -->
-<!-- pied-page: 232 Les retraités et les retraites > Édition 2025 > DREES -->
 
 En 2016, près de la moitié des personnes seules éligibles au minimum vieillesse n’y recourent pas1. Ces personnes, si elles en faisaient la demande, percevraient 205 euros en moyenne par mois, tandis que les allocataires bénéficient en moyenne de 337 euros. La moitié des personnes qui ne recourent pas au minimum vieillesse percevraient moins de 140 euros en moyenne par mois. Le taux de non-recours est d’autant plus faible que le montant attendu de l’allocation est élevé : il s’élève à 77 % pour des montants attendus mensuels inférieurs à 100 euros et diminue progres­ sivement jusqu’à 22 % pour des montants attendus compris entre 500 et 600 euros par mois. Il remonte ensuite légèrement pour les deux dernières tranches de montants attendus. Le non-recours croît par ailleurs avec l’âge des bénéficiaires potentiels, de 47 % parmi les personnes âgées de 65 à 69 ans à 56 % parmi celles âgées d’au moins 85 ans.
 
@@ -10383,12 +10127,11 @@ ainsi les caractéristiques propres aux retraités possédant une faible pension
 
 <!-- p. 234 -->
 <!-- entete-page: Le profil des allocataires du minimum vieillesse 27 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 233 -->
 
 ###### Tableau 3 Répartition des allocataires du minimum vieillesse, selon le type de pension, fin 2020
 
 <!-- tableau id=p234-t093 pages=234 -->
-En %
+- **Titre** : En %
 
 |  | Femmes | Hommes | Ensemble |
 | --- | --- | --- | --- |
@@ -10400,14 +10143,13 @@ En %
 | › Pension de droit direct et de droit dérivé | 20 | 2 | 13 |
 | Ensemble des allocataires, dont : | 100 | 100 | 100 |
 | allocataires ayant un droit propre, un droit dérivé ou les deux | 88 | 92 | 90 |
+
+- **Champ** : Allocataires de l’ASV ou de l’Aspa résidant en France.
+- **Source** : DREES, EIR 2020.
 <!-- /tableau -->
 
-Champ > Allocataires de l’ASV ou de l’Aspa résidant en France. Source > DREES, EIR 2020.
-
-###### Tableau 4 Carrière des retraités de droit direct allocataires du minimum vieillesse et des retraités de droit direct non allocataires, fin 2020
-
 <!-- tableau id=p234-t278 pages=234 -->
-Tableau 4  Carrière des retraités de droit direct allocataires du minimum vieillesse et des retraités de droit direct non allocataires, fin 2020
+- **Titre** : Tableau 4  Carrière des retraités de droit direct allocataires du minimum vieillesse et des retraités de droit direct non allocataires, fin 2020
 
 |  | Retraités allocataires du minimum vieillesse › Femmes | Retraités allocataires du minimum vieillesse › Hommes | Retraités allocataires du minimum vieillesse › Ensemble | Retraités non allocataires du minimum vieillesse › Femmes | Retraités non allocataires du minimum vieillesse › Hommes | Retraités non allocataires du minimum vieillesse › Ensemble |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10432,7 +10174,6 @@ Tableau 4  Carrière des retraités de droit direct allocataires du minimum vie
 
 <!-- p. 235 -->
 <!-- entete-page: 27 Le profil des allocataires du minimum vieillesse -->
-<!-- pied-page: 234 Les retraités et les retraites > Édition 2025 > DREES -->
 
 Seuls 10 % des allocataires de l’ASV ou de l’Aspa ont une carrière complète (contre 66 % des autres retraités). Ils ont par ailleurs plus souvent liquidé leurs droits au titre de l’invalidité ou de l’inaptitude (59 % contre 14 %). En outre, 78 % ont une pension portée au minimum contribu­ tif (voir encadré 1 de la fiche 8). Les allocataires sont moins nombreux à relever d’un régime de la fonction publique ou d’un régime spécial que les
 
@@ -10474,7 +10215,6 @@ Champ > France (hors Mayotte). Sources > DREES, enquête sur les allocations du 
 
 <!-- p. 236 -->
 <!-- entete-page: Le profil des allocataires du minimum vieillesse 27 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 235 -->
 
 Ces personnes ne sont donc pas considérées comme bénéficiaires du minimum vieillesse. La part importante de personnes ne résidant pas en France parmi les bénéficiaires des alloca­ tions de premier étage du minimum vieillesse provoque un contraste entre le profil de ces derniers et celui de l’ensemble des allocataires. En effet, plus de la moitié d’entre eux sont des hommes (61 %). Par ailleurs, depuis la réforme de 2007, l’absence d’entrée de nouveaux allo­ cataires dans le dispositif de premier étage entraîne un accroissement de l’âge moyen de ses bénéficiaires, qui passe de 74,5 ans en 2007 à 86,9 ans en 2023.
 
@@ -10487,7 +10227,7 @@ ment un peu plus souvent isolés que ces derniers (79 % contre 76 %). La part 
 ###### Tableau 5 Répartition par tranche d’âge des nouveaux allocataires de l’Aspa, selon le sexe et la situation conjugale, fin 2023
 
 <!-- tableau id=p236-t378 pages=236 -->
-En %
+- **Titre** : En %
 
 |  | Personnes seules › Femmes | Personnes seules › Hommes | Personnes seules › Ensemble2 | Personnes en couple1 › Femmes | Personnes en couple1 › Hommes | Personnes en couple1 › Ensemble2 | Ensemble2 › Femmes | Ensemble2 › Hommes | Ensemble2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10511,7 +10251,6 @@ Aspa : allocation de solidarité aux personnes âgées. 1. Pour les allocataire
 
 <!-- p. 237 -->
 <!-- entete-page: 27 Le profil des allocataires du minimum vieillesse -->
-<!-- pied-page: 236 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### Allocation spéciale pour les personnes âgées à Mayotte : plus d’un titulaire sur deux est une femme seule
 
@@ -10551,7 +10290,6 @@ En 2023, 108 personnes bénéficient de l’aide à la vie familiale et sociale
 
 <!-- p. 239 -->
 <!-- entete-page: Les dispositifs d’épargne retraite -->
-<!-- pied-page: 238 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ### 28 supplémentaire
 
@@ -10569,7 +10307,6 @@ Il existe deux catégories de dispositifs de retraite supplémentaire, différen
 
 <!-- p. 240 -->
 <!-- entete-page: Les dispositifs d’épargne retraite supplémentaire 28 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 239 -->
 
 Des exceptions existent dans le cadre de cer­ tains dispositifs qui donnent la possibilité de racheter un contrat ou de le débloquer de manière anticipée avant le départ à la retraite (en cas de fin de droits aux allocations chômage, d’invalidité, de cessation d’activité, de situation de surendettement, de décès du conjoint, d’ac­ quisition de la résidence principale).
 
@@ -10597,12 +10334,9 @@ remplacer certains produits (voir infra). Ce plan désigne une enveloppe juridiq
 
 <!-- p. 241 -->
 <!-- entete-page: 28 Les dispositifs d’épargne retraite supplémentaire -->
-<!-- pied-page: 240 Les retraités et les retraites > Édition 2025 > DREES -->
-
-###### Tableau 1 Les caractéristiques des produits de la retraite supplémentaire (législation en vigueur fin 2023)
 
 <!-- tableau id=p241-t090 pages=241 -->
-Tableau 1   Les caractéristiques des produits de la retraite supplémentaire (législation en vigueur fin 2023)
+- **Titre** : Tableau 1   Les caractéristiques des produits de la retraite supplémentaire (législation en vigueur fin 2023)
 
 | Type de produit | Mode d’adhésion | Type de contrat | Mode d’alimentation |
 | --- | --- | --- | --- |
@@ -10620,7 +10354,6 @@ RVTG : régime d’imposition des rentes viagères à titre gratuit ; RVTO : r
 
 <!-- p. 242 -->
 <!-- entete-page: Les dispositifs d’épargne retraite supplémentaire 28 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 241 -->
 
 <!-- tableau id=p242-t090 pages=242 -->
 | Mode de sortie | Régime sociofiscal1 | Régime sociofiscal1 |
@@ -10643,7 +10376,6 @@ RVTG : régime d’imposition des rentes viagères à titre gratuit ; RVTO : r
 
 <!-- p. 243 -->
 <!-- entete-page: 28 Les dispositifs d’épargne retraite supplémentaire -->
-<!-- pied-page: 242 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### Encadré 1 L’enquête de la DREES sur la retraite supplémentaire
 
@@ -10665,7 +10397,6 @@ La loi n° 2019-486 du 22 mai 2019 relative à la croissance et la transformatio
 
 <!-- p. 244 -->
 <!-- entete-page: Les dispositifs d’épargne retraite supplémentaire 28 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 243 -->
 
 Les PER individuel, d’entreprise collectif ou d’entreprise obligatoire instaurés par cette loi entrent pleinement dans le champ de l’enquête de la DREES. Ces produits sont plus englobants que les produits antérieurs (en matière de sorties ou de transferts, notamment). Toutefois, ils reprennent des dispositions préexistantes et donc déjà prévues par l’enquête. La principale caractéristique du PER est le principe de répartition des fonds au sein de trois compartiments étanches. Pour les trois types de produits qu’il recouvre, l’enquête DREES demande donc aux organismes de répartir les cotisations et les provisions mathématiques entre ces compartiments. Cette distinction est importante du point de vue statistique, afin de distinguer l’origine des versements : individuels, issus de l’épargne salariale ou des cotisations obligatoires.
 
@@ -10681,7 +10412,6 @@ contrat d’assurance, le PER est commercialisable par l’ensemble des acteurs 
 
 <!-- p. 245 -->
 <!-- entete-page: 28 Les dispositifs d’épargne retraite supplémentaire -->
-<!-- pied-page: 244 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### Encadré 2 Les prélèvements obligatoires sur les cotisations et les rentes au titre de la retraite supplémentaire
 
@@ -10715,7 +10445,6 @@ les principaux), auxquels il se substitue. Il est ali­ menté par les versement
 
 <!-- p. 246 -->
 <!-- entete-page: Les dispositifs d’épargne retraite supplémentaire 28 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 245 -->
 
 ###### caractéristiques du PER individuel tout en étant doté d’une portabilité entre États de l’UE9.
 
@@ -10747,7 +10476,6 @@ Fonds de pension des élus locaux (Fonpel) et Caisse autonome de retraite des é
 
 <!-- p. 247 -->
 <!-- entete-page: 28 Les dispositifs d’épargne retraite supplémentaire -->
-<!-- pied-page: 246 Les retraités et les retraites > Édition 2025 > DREES -->
 
 facultative, désigné ainsi d’après l’article du CGI spécifiant son régime fiscal. L’employeur s’en­ gage et permet aux salariés d’obtenir le verse­ ment d’une rente ou d’un capital. Les cotisations sont imposables au titre de l’impôt sur le revenu, car elles sont considérées comme un sursalaire.
 
@@ -10771,7 +10499,6 @@ Les contrats à prestations définies sont souscrits par l’employeur pour cert
 
 <!-- p. 248 -->
 <!-- entete-page: Les dispositifs d’épargne retraite supplémentaire 28 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 247 -->
 
 l’article 39 du CGI représentent la presque tota­ lité des dispositifs de retraite supplémentaire à prestations définies. Ils sont souscrits par les entreprises et ne peuvent être individualisés. Les cotisations versées sur ces contrats sont exonérées de la contribution sociale généralisée (CSG) et de la contribution pour le rembourse­ ment de la dette sociale (CRDS). La rente viagère du salarié est soumise à l’impôt sur le revenu (tableau 1 et encadré 2). Ces contrats englobent, en particulier, les dis­ positifs communément appelés «  retraites chapeau », c’est-à-dire les régimes différentiels à droits aléatoires12. Pour ces derniers, les entre­ prises doivent acquitter une taxe sous forme de contribution. Celle-ci est calculée comme un pourcentage des cotisations (24 % en cas de ges­ tion externe et 48 % en cas de gestion interne) ou comme un pourcentage des rentes versées aux bénéficiaires (32 % pour les liquidations depuis 2013). Depuis la réforme des retraites de 201013, les entreprises qui disposent d’un contrat relevant de l’article 39 du CGI sont dans l’obligation de mettre en place un PER d’entreprise obligatoire ou collectif pour l’ensemble de leurs salariés.
 
@@ -10791,7 +10518,6 @@ L’externalisation de la gestion financière des contrats relevant de l’artic
 
 <!-- p. 249 -->
 <!-- entete-page: Les masses financières relatives -->
-<!-- pied-page: 248 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ### 29 à la retraite supplémentaire
 
@@ -10809,7 +10535,6 @@ La baisse des cotisations en euros constants sur les principaux produits remplac
 
 <!-- p. 250 -->
 <!-- entete-page: Les masses financières relatives à la retraite supplémentaire 29 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 249 -->
 
 ###### Encadré 1 Trois compartiments pour trois plans d’épargne retraite
 
@@ -10829,12 +10554,9 @@ Dans la version juridique de ces dispositifs, le PER individuel pèse pour 62 %
 
 <!-- p. 251 -->
 <!-- entete-page: 29 Les masses financières relatives à la retraite supplémentaire -->
-<!-- pied-page: 250 Les retraités et les retraites > Édition 2025 > DREES -->
-
-###### Montants des versements sur les plans d’épargne retraite effectués au titre de la retraite supplémentaire (en millions d’euros courants)
 
 <!-- tableau id=p251-t108 pages=251 -->
-Montants des versements sur les plans d’épargne retraite effectués au titre de la retraite supplémentaire (en millions d’euros courants)
+- **Titre** : Montants des versements sur les plans d’épargne retraite effectués au titre de la retraite supplémentaire (en millions d’euros courants)
 
 |  | PER individuel | PER d’entreprise collectif | PER d’entreprise obligatoire | Part des compartiments dans le total (en %) |
 | --- | --- | --- | --- | --- |
@@ -10843,9 +10565,12 @@ Montants des versements sur les plans d’épargne retraite effectués au titre 
 | Compartiment 3 (versements obligatoires) |  |  |  | 4,9 |
 | Compartiment indéterminé |  |  |  | 8,8 |
 | Part des produits dans le total (en %) | 61,7 | 22,3 | 16,0 | 100,0 |
-<!-- /tableau -->
 
-Note > Seuls les versements au 31 décembre sont mesurés dans l’enquête Retraite supplémentaire. Les sommes transférées issues de rachats de contrats ne sont normalement pas considérées comme des cotisations, mais il n’est pas exclu que certains organismes les aient inclus dans les montants de cotisations dans l’enquête. De ce fait, les sommes déclarées dans les compartiments indéterminés des PER et dans le compartiment 3 des PER d’entreprise collectifs, qui ne peuvent pas provenir de cotisations, pourraient provenir de transferts sans qu’il soit possible de savoir quel poids ces sommes représentent dans l’ensemble des transferts annuels vers ces compartiments. Lecture > En 2023, les versements réalisés sur des PER individuels représentent 62 % de l’ensemble des versements sur des PER. Les versements sur les compartiments 1 des PER, qu’ils soient individuels, collectifs ou obligatoires, représentent 59 % de l’ensemble des versements sur des PER. Champ > Ensemble des contrats d’épargne retraite en cours de constitution. Source > DREES, enquête Retraite supplémentaire 2023.
+- **Note** : Seuls les versements au 31 décembre sont mesurés dans l’enquête Retraite supplémentaire. Les sommes transférées issues de rachats de contrats ne sont normalement pas considérées comme des cotisations, mais il n’est pas exclu que certains organismes les aient inclus dans les montants de cotisations dans l’enquête. De ce fait, les sommes déclarées dans les compartiments indéterminés des PER et dans le compartiment 3 des PER d’entreprise collectifs, qui ne peuvent pas provenir de cotisations, pourraient provenir de transferts sans qu’il soit possible de savoir quel poids ces sommes représentent dans l’ensemble des transferts annuels vers ces compartiments.
+- **Lecture** : En 2023, les versements réalisés sur des PER individuels représentent 62 % de l’ensemble des versements sur des PER. Les versements sur les compartiments 1 des PER, qu’ils soient individuels, collectifs ou obligatoires, représentent 59 % de l’ensemble des versements sur des PER.
+- **Champ** : Ensemble des contrats d’épargne retraite en cours de constitution.
+- **Source** : DREES, enquête Retraite supplémentaire 2023.
+<!-- /tableau -->
 
 Elle est de 18 % (contre -38,3 %) pour les pro­ duits à adhésion individuelle (plan d’épargne retraite populaire [PERP], produits à destination des non-salariés et autres produits à adhésion individuelle), de 19,6 % (contre -42,2 %) pour les produits d’épargne salariale (Perco) et de 13,4 % pour les autres contrats à cotisations définies et à adhésion et à versements obligatoires souscrits par un employeur pour ses salariés (dispositifs relevant de l’article 83 du Code général des impôts [CGI] et assimilés). Enfin, les cotisations associées aux contrats à prestations définies, relevant dans leur quasi-totalité de l’article 39 du CGI, baissent moins for­ tement en euros constants en 2023 qu’en 2022 (- 8 % contre - 63,2 %) et atteignent un nouveau point bas historique en euros courants, à 0,7 mil­ liard d’euros. Moins de 3,5 % des versements effectués sur des dispositifs de retraite supplé­ mentaire en 2023 le sont sur ces contrats.
 
@@ -10855,7 +10580,6 @@ La part des fonds de retraite professionnelle supplémentaire4 (FRPS) dans la ge
 
 <!-- p. 252 -->
 <!-- entete-page: Les masses financières relatives à la retraite supplémentaire 29 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 251 -->
 
 ###### Les prestations baissent en 2023 en euros constants
 
@@ -10863,10 +10587,8 @@ En 2023, le montant des prestations (rentes, versements forfaitaires uniques [VF
 
 ou à prestations définies, sont en baisse de 4 % en 2023 en euros constants. Parmi les dispositifs à cotisations définies souscrits par un employeur, les seuls au titre desquels les prestations versées augmentent en euros constants sont les PER
 
-###### Tableau 1 Cotisations, prestations et provisions relatives à la retraite supplémentaire en 2023
-
 <!-- tableau id=p252-t273 pages=252 -->
-Tableau 1  Cotisations, prestations et provisions relatives à la retraite supplémentaire en 2023
+- **Titre** : Tableau 1  Cotisations, prestations et provisions relatives à la retraite supplémentaire en 2023
 
 |  | Cotisations › Montant (en milliards d’euros) | Cotisations › Part dans l’ensemble (en %) | Prestations › Montant (en milliards d’euros) | Prestations › Part dans l’ensemble (en %) | Provisions3 › Montant (en milliards d’euros) | Provisions3 › Part dans l’ensemble (en %) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10895,7 +10617,6 @@ Tableau 1  Cotisations, prestations et provisions relatives à la retraite supp
 
 <!-- p. 253 -->
 <!-- entete-page: 29 Les masses financières relatives à la retraite supplémentaire -->
-<!-- pied-page: 252 Les retraités et les retraites > Édition 2025 > DREES -->
 
 d’entreprise collectifs et obligatoires, dont le poids dans l’ensemble des prestations versées est respectivement de 8 % et 3 % (contre 7 % et 2 % fin 2022). Les versements au titre des seuls dispo­ sitifs à prestations définies sont en baisse de 6,5 % en 2023 en euros constants. Parmi l’ensemble des produits de retraite sup­ plémentaire, la part la plus importante des pres­ tations est versée au titre des contrats souscrits par un employeur relevant de l’article 83 du CGI et assimilés, à hauteur de 27,5 %, malgré une baisse de 10,5 % en euros constants par rapport à 2022.
 
@@ -10907,10 +10628,8 @@ forme de rentes viagères (67 % des masses de prestation). Le poids de ces dern
 
 Le poids des VFU dans les prestations versées baisse également, passant de 15,8 % en 2022 à 15,2 % en 2023. Au contraire, le poids des sor­ ties en capital augmente. Celles-ci constituent 18,0 % du total des prestations versées (contre 16,9 % en 2022). Cette hausse a lieu malgré la baisse de 12 points de pourcentage de la part des sorties en capital depuis les PER d’entre­ prise obligatoire.
 
-###### Tableau 2 Montants des cotisations relatives à la retraite supplémentaire
-
 <!-- tableau id=p253-t316 pages=253 -->
-Tableau 2  Montants des cotisations relatives à la retraite supplémentaire
+- **Titre** : Tableau 2  Montants des cotisations relatives à la retraite supplémentaire
 
 |  | Montant total des cotisations (en milliards d’euros courants) › 2019 | Montant total des cotisations (en milliards d’euros courants) › 2022 | Montant total des cotisations (en milliards d’euros courants) › 2023 | Évolution annuelle moyenne des montants des cotisations en euros constants (en %) › 2019-2022 | Évolution annuelle moyenne des montants des cotisations en euros constants (en %) › 2022-2023 |
 | --- | --- | --- | --- | --- | --- |
@@ -10935,7 +10654,6 @@ Tableau 2  Montants des cotisations relatives à la retraite supplémentaire
 
 <!-- p. 254 -->
 <!-- entete-page: Les masses financières relatives à la retraite supplémentaire 29 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 253 -->
 
 Le type de prestation versée par les organismes de retraite supplémentaire est par ailleurs très lié au type de contrat souscrit. La part des prestations versées sous forme de VFU est ainsi de 84 % au titre d’un plan d’épargne retraite d’entreprise (PERE), de 64 % au titre d’un PER d’entreprise obligatoire ou d’un PERP et de 21 % pour les contrats Madelin. Au contraire, la part des prestations versées sous
 
@@ -10955,12 +10673,9 @@ En 2023, les transferts vers les PER sont en baisse de 69 % en euros constants 
 
 <!-- p. 255 -->
 <!-- entete-page: 29 Les masses financières relatives à la retraite supplémentaire -->
-<!-- pied-page: 254 Les retraités et les retraites > Édition 2025 > DREES -->
-
-###### Montants des transferts de provisions sur les plans d’épargne retraite (en millions d’euros courants)
 
 <!-- tableau id=p255-t102 pages=255 -->
-Montants des transferts de provisions sur les plans d’épargne retraite (en millions d’euros courants)
+- **Titre** : Montants des transferts de provisions sur les plans d’épargne retraite (en millions d’euros courants)
 
 |  | PER individuel | PER d’entreprise collectif | Part des PER compartiments d’entreprise dans le total obligatoire (en %) | Part des PER compartiments d’entreprise dans le total obligatoire (en %) |
 | --- | --- | --- | --- | --- |
@@ -10989,9 +10704,12 @@ Montants des transferts de provisions sur les plans d’épargne retraite (en mi
 | Compartiment 3 (versements obligatoires) | 72,0 | 11,0 | 396,5 | 8,4 |
 | Compartiment indéterminé | 1 160,7 | 15,0 | 334,8 | 26,3 |
 | Part des produits dans le total (en %) | 58,3 | 19,3 | 22,4 | 100 |
-<!-- /tableau -->
 
-Note > Les transferts de provisions provenant de dispositifs hors retraite supplémentaire représentent de 0 % à 0,15 % de l’ensemble des transferts sur des PER selon les années. Lecture > En 2023, 58 % des transferts de provisions réalisés vers un PER le sont vers un PER individuel, tandis que 38,8 % le sont vers un compartiment 1. Champ > Ensemble des contrats d’épargne retraite en cours de constitution. Source > DREES, enquête Retraite supplémentaire 2023.
+- **Note** : Les transferts de provisions provenant de dispositifs hors retraite supplémentaire représentent de 0 % à 0,15 % de l’ensemble des transferts sur des PER selon les années.
+- **Lecture** : En 2023, 58 % des transferts de provisions réalisés vers un PER le sont vers un PER individuel, tandis que 38,8 % le sont vers un compartiment 1.
+- **Champ** : Ensemble des contrats d’épargne retraite en cours de constitution.
+- **Source** : DREES, enquête Retraite supplémentaire 2023.
+<!-- /tableau -->
 
 ou du compartiment 2 d’un PER (alimenté par de l’épargne salariale) sont totalement exonérées de l’impôt sur le revenu6. En 2023, les masses financières relatives aux prestations versées par les FRPS (57 % du total) et les OGES (11 % du total) sont en hausse par rapport à 2022. Elles ne compensent pas la baisse des prestations versées par les autres types d’organisme de retraite supplémentaire. Il s’agit notamment des prestations versées par les entreprises d’assurance, au titre des PERP (-24 % en euros constants), des dispositifs souscrits par
 
@@ -11001,7 +10719,6 @@ l’employeur à cotisations définies relevant de l’article 83 du CGI et assi
 
 <!-- p. 256 -->
 <!-- entete-page: Les masses financières relatives à la retraite supplémentaire 29 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 255 -->
 
 ###### Les provisions augmentent en 2023
 
@@ -11038,7 +10755,6 @@ FRPS : fonds de retraite professionnelle supplémentaire. 1. Le Perco n’est p
 
 <!-- p. 257 -->
 <!-- entete-page: 29 Les masses financières relatives à la retraite supplémentaire -->
-<!-- pied-page: 256 Les retraités et les retraites > Édition 2025 > DREES -->
 
 En 2023, la hausse de la part des provisions et des encours hébergés par les FRPS (+4 points de pourcentage en 2023, soit 56 % du total) [graphique 1] est le miroir de la baisse de la part des provisions hébergées par les entreprises d’assurance (30 % du total en 2023). En raison du ralentissement des transferts de porte­ feuilles vers les FRPS, la baisse de la part des
 
@@ -11048,10 +10764,8 @@ En 2023, la hausse de la part des provisions et des encours hébergés par les F
 
 ###### Fin 2023, la retraite supplémentaire repré­ sente 5,0 % de l’ensemble des cotisations ou
 
-###### Tableau 3 Montants des prestations relatives à la retraite supplémentaire
-
 <!-- tableau id=p257-t197 pages=257 -->
-Tableau 3  Montants des prestations relatives à la retraite supplémentaire
+- **Titre** : Tableau 3  Montants des prestations relatives à la retraite supplémentaire
 
 |  | Montant total des prestations (en milliards d’euros courants) › 2019 | Montant total des prestations (en milliards d’euros courants) › 2022 | Montant total des prestations (en milliards d’euros courants) › 2023 | Évolution annuelle moyenne des montants des prestations en euros constants (en %) › 2019-2022 | Évolution annuelle moyenne des montants des prestations en euros constants (en %) › 2022-2023 | Part des montants de prestations versées en 2023, selon le type de versement (en %) › Rente viagère | Part des montants de prestations versées en 2023, selon le type de versement (en %) › Versement forfaitaire unique | Part des montants de prestations versées en 2023, selon le type de versement (en %) › Sortie en capital |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11076,16 +10790,13 @@ nd : non défini. 1. Produits assimilés, notamment produits destinés aux fonct
 
 <!-- p. 258 -->
 <!-- entete-page: Les masses financières relatives à la retraite supplémentaire 29 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 257 -->
 
 contributions acquittées au titre de la retraite (légalement obligatoires ou non), soit une hausse de 0,1 point par rapport à 2022 (graphique 2). La part des prestations servies au titre de la retraite supplémentaire est en légère baisse de 0,1 point par rapport à 2022 et s’élève à 2,2 %.
 
 Les produits de retraite supplémentaire fonc­ tionnant par capitalisation, la montée en droit des assurés est très progressive. De ce fait, le versement des prestations qui en dépendent est également progressif, et décalé dans le temps.
 
-###### Tableau 4 Montants des provisions relatives à la retraite supplémentaire
-
 <!-- tableau id=p258-t173 pages=258 -->
-Tableau 4  Montants des provisions relatives à la retraite supplémentaire
+- **Titre** : Tableau 4  Montants des provisions relatives à la retraite supplémentaire
 
 |  | Montant total des provisions4 (en milliards d’euros courants) › 2019 | Montant total des provisions4 (en milliards d’euros courants) › 2022 | Montant total des provisions4 (en milliards d’euros courants) › 2023 | Évolution annuelle moyenne des montants des provisions en euros constants (en %) › 2019-2022 | Évolution annuelle moyenne des montants des provisions en euros constants (en %) › 2022-2023 | Part des provisions en 2023 selon la phase considérée (en %) › Constitution | Part des provisions en 2023 selon la phase considérée (en %) › Liquidation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11110,7 +10821,6 @@ Tableau 4  Montants des provisions relatives à la retraite supplémentaire
 
 <!-- p. 259 -->
 <!-- entete-page: 29 Les masses financières relatives à la retraite supplémentaire -->
-<!-- pied-page: 258 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### Graphique 2 Part de la retraite supplémentaire dans l’ensemble des régimes de retraite (obligatoires et facultatifs)
 
@@ -11196,7 +10906,6 @@ Cotisations1 au titre de la retraite Prestations2 de retraite versées En %
 
 <!-- p. 260 -->
 <!-- entete-page: Les adhérents et le montant -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 259 -->
 
 ### des cotisations de retraite supplémentaire 30
 
@@ -11222,7 +10931,6 @@ augmente de 26 % (3,0 millions d’adhérents). Parmi l’ensemble des adhére
 
 <!-- p. 261 -->
 <!-- entete-page: 30 Les adhérents et le montant des cotisations de retraite supplémentaire -->
-<!-- pied-page: 260 Les retraités et les retraites > Édition 2025 > DREES -->
 
 et 18 % ont au moins 60 ans. En comparaison, respectivement 57 % et 9 % des actifs appar­ tiennent à ces tranches d’âges (graphique 2). De plus, la part des personnes âgées de 40 ans ou plus parmi les nouveaux adhérents tous disposi­ tifs confondus a augmenté avec l’introduction des PER, passant de 51 % en moyenne de 2009 à 2018, à 60 % en moyenne entre 2019 et 2023. Les adhérents aux produits souscrits individuel­ lement (PER individuel, plan d’épargne retraite populaire [PERP] et contrat Madelin) sont plus âgés en moyenne que l’ensemble des adhérents. En effet, 86 % ont 40 ans ou plus et 22 % ont 60 ans ou plus. A contrario, les adhérents à un contrat collectif sont moins âgés que l’ensemble des adhérents. De fait, en 2023, 67 % des sous­ cripteurs à un PER d’entreprise collectif3 ou à un Perco et 68 % des adhérents à un PER obligatoire ou à un contrat relevant des articles 82 et 83 du CGI et assimilés ont 40 ans ou plus. Ces adhé­ rents restent malgré tout plus âgés en moyenne que la population active dans son ensemble. La part des personnes âgées de moins de
 
@@ -11276,7 +10984,6 @@ Ensemble des dispositifs (cotisants)
 
 <!-- p. 262 -->
 <!-- entete-page: Les adhérents et le montant des cotisations de retraite supplémentaire 30 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 261 -->
 
 période, elle était en effet proche des 25 %4 (graphique 2 et graphique 3). La répartition des adhérents à un dispositif de retraite supplémentaire selon le sexe est com­ parable d’une année à l’autre, pour tous les produits. Dans l’ensemble, cette répartition est stable entre 2022 et 2023. Les assurés sont en majorité des hommes. En 2023, ceux-ci repré­ sentent 56 % des adhérents à l’ensemble des
 
@@ -11422,7 +11129,6 @@ En %
 
 <!-- p. 263 -->
 <!-- entete-page: 30 Les adhérents et le montant des cotisations de retraite supplémentaire -->
-<!-- pied-page: 262 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### Graphique 3 Évolution de la répartition des nouveaux adhérents à un produit de retraite supplémentaire, par classe d’âge
 
@@ -11499,7 +11205,6 @@ Femmes Hommes
 
 <!-- p. 264 -->
 <!-- entete-page: Les adhérents et le montant des cotisations de retraite supplémentaire 30 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 263 -->
 
 ayant effectué un versement au cours de l’an­ née prise en compte dans l’enquête, à leur ini­ tiative ou à celle de leur employeur. Fin 2023, l’augmentation du nombre d’adhérents à un produit de retraite supplémentaire (+1 260 000), que l’on peut attribuer à la mise en œuvre des nouveaux PER, est plus importante que la hausse du nombre de cotisants (+600 000). Les cotisants à un contrat de retraite supplémentaire sont
 
@@ -11553,7 +11258,6 @@ Ensemble des dispositifs
 
 <!-- p. 265 -->
 <!-- entete-page: 30 Les adhérents et le montant des cotisations de retraite supplémentaire -->
-<!-- pied-page: 264 Les retraités et les retraites > Édition 2025 > DREES -->
 
 contrat relevant des articles 82 ou 83 du CGI ou assimilé. Au total, près de 73 % des cotisants à un contrat de retraite supplémentaire le sont à un nouveau dispositif instauré par la loi Pacte (contre 65 % en 2022 et 44 % en 2021). Depuis la loi Pacte, les effectifs de cotisants se substituent les uns aux autres entre anciens et nouveaux produits de retraite supplémentaire. Le nombre de cotisants à un PER individuel aug­ mente ainsi de 440 000 pour la seconde année consécutive, cette hausse faisant plus que com­ penser la baisse du nombre de cotisants à un PERP (- 64 000) et à un contrat Madelin (-50 000). De même, la hausse du nombre de cotisants à un PER d’entreprise collectif (+170 000) fait plus que compenser la baisse des cotisants à un Perco (-100 000) et la hausse des cotisants à un PER obli­ gatoire (+350 000) compense largement la baisse du nombre de cotisants à un contrat relevant de l’article 83 du CGI (-130 000). Au total, l’effet net est positif sur les effectifs de cotisants à un contrat à cotisations définies souscrit collective­ ment, qui augmentent de 7 % en un an. Pour l’ensemble des contrats, la part des cotisants parmi les adhérents est stable et oscille entre 43 % et 46 % depuis 2018. Entre 2022 et 2023, elle est en hausse de plus de 1 point de pourcentage pour les contrats individuels (56 %), et stable pour les contrats collectifs à cotisations définies sous­ crits par un employeur (38 %). Ce ratio a diminué d’environ 3 points parmi la plupart des contrats remplacés par des PER (produits destinés aux non-salariés, PERP, PERE, dispositifs relevant de l’article 83 du CGI), de près de 5 points pour les Perco et de près de 1 point pour les PER d’entre­ prise collectifs. Il augmente cependant pour ce qui concerne l’ensemble des contrats à adhé­ sion individuelle dans un cadre privé et reste stable pour les contrats relevant de l’article 82 du CGI.
 
@@ -11565,7 +11269,6 @@ En 2023, la cotisation annuelle moyenne6 sur l’ensemble des contrats à adhés
 
 <!-- p. 266 -->
 <!-- entete-page: Les adhérents et le montant des cotisations de retraite supplémentaire 30 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 265 -->
 
 ###### 1 270 euros annuels en moyenne) et restent plus faibles que ceux effectués sur les contrats rele­ vant des articles 82 et 83 du CGI.
 
@@ -11625,7 +11328,6 @@ PER d’entreprise obligatoire et contrats relevant des articles 82 et 83 du CGI
 
 <!-- p. 267 -->
 <!-- entete-page: 30 Les adhérents et le montant des cotisations de retraite supplémentaire -->
-<!-- pied-page: 266 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### Graphique 7 Répartition des versements à un contrat de retraite supplémentaire, par tranche et par type de produit, en 2023
 
@@ -11689,7 +11391,6 @@ En %
 
 <!-- p. 268 -->
 <!-- entete-page: Les bénéficiaires et le montant -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 267 -->
 
 ### 31 des prestations versées au titre de la retraite supplémentaire
 
@@ -11705,7 +11406,6 @@ Fin 2023, 2,7 millions de prestations issues d’un contrat de retraite supplém
 
 <!-- p. 269 -->
 <!-- entete-page: 31 Les bénéficiaires et le montant des prestations versées au titre de la retraite supplémentaire -->
-<!-- pied-page: 268 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### Graphique 1 Évolution du nombre de rentes viagères versées, par dispositif, entre 2009 et 2023
 
@@ -11781,7 +11481,6 @@ Ensemble des dispositifs
 
 <!-- p. 270 -->
 <!-- entete-page: Les bénéficiaires et le montant des prestations versées au titre de la retraite supplémentaire 31 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 269 -->
 
 à 3 080 euros pour les produits destinés aux fonctionnaires et aux élus et à 2 420 euros pour les produits à adhésion individuelle destinés aux non-salariés. Par ailleurs, près de 910 000 assurés de contrats collectifs à cotisations définies et à ver­ sements obligatoires souscrits par un employeur (PER d’entreprise obligatoire et contrats relevant des articles 82 et 83 du CGI) bénéficient d’une rente annuelle de 2 300 euros en moyenne.
 
@@ -11821,7 +11520,6 @@ Ensemble des dispositifs
 
 <!-- p. 271 -->
 <!-- entete-page: 31 Les bénéficiaires et le montant des prestations versées au titre de la retraite supplémentaire -->
-<!-- pied-page: 270 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### Encadré 1 Ventilation des montants des rentes viagères supérieures à 5 000 euros
 
@@ -11845,7 +11543,6 @@ En 2023, le nombre de rentes provenant d’un contrat de retraite supplémentair
 
 <!-- p. 272 -->
 <!-- entete-page: Les bénéficiaires et le montant des prestations versées au titre de la retraite supplémentaire 31 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 271 -->
 
 ###### Graphique 4 Nature de la rente viagère, selon le type de contrat, en 2023
 
@@ -11912,7 +11609,6 @@ En %
 
 <!-- p. 273 -->
 <!-- entete-page: 31 Les bénéficiaires et le montant des prestations versées au titre de la retraite supplémentaire -->
-<!-- pied-page: 272 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### Les bénéficiaires de contrats à cotisations définies sont plus jeunes, ceux des contrats à prestations définies plus âgés
 
@@ -11952,7 +11648,6 @@ Ensemble des retraités des régimes obligatoires 12 3 21 39 26
 
 <!-- p. 274 -->
 <!-- entete-page: Les bénéficiaires et le montant des prestations versées au titre de la retraite supplémentaire 31 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 273 -->
 
 ###### Graphique 7 Répartition des rentes viagères versées en 2023, par sexe du bénéficiaire, selon le dispositif
 
@@ -11991,7 +11686,6 @@ Femmes Hommes
 
 <!-- p. 275 -->
 <!-- entete-page: Le PER d’entreprise collectif -->
-<!-- pied-page: 274 Les retraités et les retraites > Édition 2025 > DREES -->
 
 32
 
@@ -12015,7 +11709,6 @@ En 2022, dans les entreprises de 10 salariés ou plus, le montant moyen annuel 
 
 <!-- p. 276 -->
 <!-- entete-page: Le PER d’entreprise collectif 32 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 275 -->
 
 1 990 euros dans celles de 500 salariés ou plus (soit une hausse de près de 11 % en euros constants par rapport à 2021) [graphique 3]. Au sein des entreprises de 10 salariés ou plus uniquement, le montant moyen épargné est de 1 900 euros dans le secteur des services (+4,4 % en euros constants) [tableau 1]. Plus précisément, il atteint 2 710 euros dans le secteur des activités financières et de l’assurance (+6,7 % en euros
 
@@ -12039,7 +11732,6 @@ Les données de l’enquête Acemo-Pipa peuvent être complétées par celles de
 
 <!-- p. 277 -->
 <!-- entete-page: 32 Le PER d’entreprise collectif -->
-<!-- pied-page: 276 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### Graphique 1 Part des salariés couverts par un PER d’entreprise collectif ou par un Perco et part de ceux épargnant sur ces produits, entre 2006 et 2022
 
@@ -12134,7 +11826,6 @@ Note > Les personnes couvertes par un PER d’entreprise collectif ou par un Per
 
 <!-- p. 278 -->
 <!-- entete-page: Le PER d’entreprise collectif 32 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 277 -->
 
 les versements volontaires des salariés, l’inté­ ressement, la participation, l’abondement de l’employeur, la conversion du capital détenu sur un compte épargne-temps (CET), ou encore les transferts depuis un PER d’entreprise obligatoire ou depuis un plan d’épargne salariale (graphique 4).
 
@@ -12164,10 +11855,8 @@ En euros 2 500
 
 Note > Les personnes couvertes par un PER d’entreprise collectif ou par un Perco désignent les salariés employés dans une entreprise leur donnant accès à l’un de ces dispositifs. Les épargnants sur un PER d’entreprise collectif ou sur un Perco sont ceux dont le dispositif a été alimenté au moins une fois dans l’année considérée, quelle que soit la source d’alimentation (abondement, participation, versement du salarié, etc.). Champ > Entreprises privées de 10 salariés ou plus hors agriculture, particuliers employeurs et activités extraterritoriales ; France (hors Mayotte). Source > Dares, enquête Acemo-Pipa 2023.
 
-###### Tableau 1 Montant annuel moyen épargné sur un PER d’entreprise collectif ou sur un Perco, selon le secteur d’activité, en 2022
-
 <!-- tableau id=p278-t394 pages=278 -->
-Tableau 1  Montant annuel moyen épargné sur un PER d’entreprise collectif ou sur un Perco, selon le secteur d’activité, en 2022
+- **Titre** : Tableau 1  Montant annuel moyen épargné sur un PER d’entreprise collectif ou sur un Perco, selon le secteur d’activité, en 2022
 
 |  | Part de salariés couverts par un PER collectif ou par un Perco en 2022 (en %) | Part de salariés épargnant sur un PER collectif ou sur un Perco en 2022 (en %) | Montant moyen par salarié épargnant en 2022 (en euros) |
 | --- | --- | --- | --- |
@@ -12179,15 +11868,16 @@ Tableau 1  Montant annuel moyen épargné sur un PER d’entreprise collectif o
 | activités financières et d’assurance | 69 | 23 | 2 710 |
 | activités spécialisées, scientifiques et techniques et activités de services administratifs et de soutien | 24 | 8 | 2 220 |
 | Ensemble des entreprises (10 salariés ou plus) | 31 | 9 | 1 930 |
-<!-- /tableau -->
 
-Note > Les personnes couvertes par un PER d’entreprise collectif ou par un Perco désignent les salariés employés dans une entreprise leur donnant accès à l’un de ces dispositifs. Les épargnants sur un PER d’entreprise collectif ou sur un Perco sont ceux dont le dispositif a été alimenté au moins une fois dans l’année considérée, quelle que soit la source d’alimentation (abondement, participation, versement du salarié, etc.). Champ > Entreprises privées de 10 salariés ou plus hors agriculture, particuliers employeurs et activités extraterritoriales ; France (hors Mayotte). Source > Dares, enquête Acemo-Pipa 2023.
+- **Note** : Les personnes couvertes par un PER d’entreprise collectif ou par un Perco désignent les salariés employés dans une entreprise leur donnant accès à l’un de ces dispositifs. Les épargnants sur un PER d’entreprise collectif ou sur un Perco sont ceux dont le dispositif a été alimenté au moins une fois dans l’année considérée, quelle que soit la source d’alimentation (abondement, participation, versement du salarié, etc.).
+- **Champ** : Entreprises privées de 10 salariés ou plus hors agriculture, particuliers employeurs et activités extraterritoriales ; France (hors Mayotte).
+- **Source** : Dares, enquête Acemo-Pipa 2023.
+<!-- /tableau -->
 
 \3. Article L. 3324-12 du Code du travail.
 
 <!-- p. 279 -->
 <!-- entete-page: 32 Le PER d’entreprise collectif -->
-<!-- pied-page: 278 Les retraités et les retraites > Édition 2025 > DREES -->
 
 entreprise [PEE] ou perception immédiate). En 2022, dans les structures de 10 salariés ou plus, la participation est la première source d’alimenta­ tion de ces produits. Elle contribue à hauteur de 27 % des fonds versés. Elle est suivie par l’intéres­ sement et par l’abondement de l’employeur, qui représentent chacun 23 % des fonds versés. Les versements volontaires contribuent quant à eux à hauteur de 17 % aux sommes épargnées sur un dispositif d’épargne salariale pour la retraite. La répartition moyenne des différentes sources d’approvisionnement d’un PER d’entreprise col­ lectif ou d’un Perco est semblable dans l’ensemble des entreprises et dans les grandes entreprises (de 500 salariés ou plus), le poids de ces dernières dans l’ensemble des cotisations étant important. Dans les structures de taille moyenne (de 50 à 499 sala­ riés), cette répartition est similaire, hormis pour la participation, 33 % des fonds versés sur un PER d’entreprise collectif et sur un Perco en étant issus. Dans les petites entreprises (de 10 à 49 salariés), l’abondement de l’employeur est beaucoup plus élevé que dans les autres types d’organisations. Il représente en effet 38 % de la totalité des verse­ ments. Enfin, quelle que soit la taille de l’entreprise, les versements provenant des CET ne constituent en moyenne que 3 % à 8 % des fonds alloués aux PER d’entreprise collectifs et aux Perco, et les
 
@@ -12239,7 +11929,6 @@ Note > Les transferts de plans incluent les transferts de PER d’entreprise obl
 
 <!-- p. 280 -->
 <!-- entete-page: Le PER d’entreprise collectif 32 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 279 -->
 
 ###### Pour en savoir plus
 
@@ -12251,7 +11940,6 @@ Note > Les transferts de plans incluent les transferts de PER d’entreprise obl
 
 <!-- p. 281 -->
 <!-- entete-page: La retraite supplémentaire -->
-<!-- pied-page: 280 Les retraités et les retraites > Édition 2025 > DREES -->
 
 33
 
@@ -12273,7 +11961,6 @@ des entreprises ont mis en place ce type de dis­ positif. La gestion de ces con
 
 <!-- p. 282 -->
 <!-- entete-page: La retraite supplémentaire d’entreprise 33 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 281 -->
 
 ###### Encadré 1 Le module sur la retraite supplémentaire de l’enquête Acemo-Pipa de la Dares et les écarts avec l’enquête Retraite supplémentaire de la DREES
 
@@ -12289,14 +11976,11 @@ L’enquête de la Dares, au contraire de celle de la DREES, offre des informati
 
 <!-- p. 283 -->
 <!-- entete-page: 33 La retraite supplémentaire d’entreprise -->
-<!-- pied-page: 282 Les retraités et les retraites > Édition 2025 > DREES -->
 
 de cotisations versées sur les contrats de retraite supplémentaire sont nettement plus élevés dans l’enquête de la DREES que dans celle de la Dares. Pour les contrats relevant de l’article 83 du CGI, de l’article 82 du CGI, du PER d’entreprise obligatoire ou du PERE, l’écart est de 1,3 milliard d’euros entre les deux enquêtes, les cotisations estimées via l’enquête Acemo étant de l’ordre de 60 % de celles estimées dans l’enquête de la DREES (tableau ci-dessous). La cotisation moyenne est tou­ tefois similaire dans les deux enquêtes. Elle s’élève en effet à 1 470 euros annuels selon la DREES et à 1 530 euros selon la Dares. Pour les contrats relevant de l’article 39 du CGI, les montants varient du simple au quadruple entre les deux enquêtes, les écarts importants sur les différents contrats laissant supposer une large sous-déclaration dans l’enquête de la Dares.
 
-###### Les écarts entre l’enquête Retraite supplémentaire de la DREES et l’enquête Acemo-Pipa de la Dares en 2019
-
 <!-- tableau id=p283-t201 pages=283 -->
-Les écarts entre l’enquête Retraite supplémentaire de la DREES et l’enquête Acemo-Pipa de la Dares en 2019
+- **Titre** : Les écarts entre l’enquête Retraite supplémentaire de la DREES et l’enquête Acemo-Pipa de la Dares en 2019
 
 | Contrats à prestations définies Contrats à cotisations définies DREES - Enquête DREES - Enquête Dares - Dares - Retraite Retraite Enquête Pipa Enquête Pipa supplémentaire supplémentaire | Contrats à prestations définies Contrats à cotisations définies DREES - Enquête DREES - Enquête Dares - Dares - Retraite Retraite Enquête Pipa Enquête Pipa supplémentaire supplémentaire | Contrats à prestations définies Contrats à cotisations définies DREES - Enquête DREES - Enquête Dares - Dares - Retraite Retraite Enquête Pipa Enquête Pipa supplémentaire supplémentaire | Contrats à prestations définies Contrats à cotisations définies DREES - Enquête DREES - Enquête Dares - Dares - Retraite Retraite Enquête Pipa Enquête Pipa supplémentaire supplémentaire |
 | --- | --- | --- | --- |
@@ -12331,7 +12015,6 @@ supplémentaire à cotisations définies augmente avec la taille de l’entrepri
 
 <!-- p. 284 -->
 <!-- entete-page: La retraite supplémentaire d’entreprise 33 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 283 -->
 
 de retraite chapeau), contre 5,7 % des entre­ prises de 1 000 salariés ou plus ayant souscrit un contrat à prestations définies (dont 2,5 % à un contrat de retraite chapeau) [graphique 2]. Ceci est en partie dû au fait que les entreprises qui mettent en place des contrats de retraite sup­ plémentaire (en particulier des contrats à pres­ tations définies) le font la plupart du temps pour une partie seulement de leurs salariés.
 
@@ -12392,12 +12075,9 @@ La gestion des contrats à prestations définies à droits aléatoires créés �
 
 <!-- p. 285 -->
 <!-- entete-page: 33 La retraite supplémentaire d’entreprise -->
-<!-- pied-page: 284 Les retraités et les retraites > Édition 2025 > DREES -->
-
-###### Tableau 1 Nombre et proportion d’entreprises ayant souscrit un contrat de retraite supplémentaire, selon le type de dispositif et le secteur de l’entreprise, en 2019
 
 <!-- tableau id=p285-t090 pages=285 -->
-Tableau 1  Nombre et proportion d’entreprises ayant souscrit un contrat de retraite supplémentaire, selon le type de dispositif et le secteur de l’entreprise, en 2019
+- **Titre** : Tableau 1  Nombre et proportion d’entreprises ayant souscrit un contrat de retraite supplémentaire, selon le type de dispositif et le secteur de l’entreprise, en 2019
 
 |  | Secteur de l’entreprise Services Ensemble des › Industrie | Secteur de l’entreprise Services Ensemble des › Construction | Secteur de l’entreprise Services Ensemble des › Activités financières et d’assurance | Secteur de l’entreprise Services Ensemble des › Activités non financières | Secteur de l’entreprise Services Ensemble des › entreprises |
 | --- | --- | --- | --- | --- | --- |
@@ -12437,7 +12117,6 @@ En %
 
 <!-- p. 286 -->
 <!-- entete-page: La retraite supplémentaire d’entreprise 33 -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 285 -->
 
 Parmi les salariés des entreprises ayant sous­ crit un contrat à cotisations définies, 50 % ont effectivement reçu un versement au cours de l’année 2019. Cette proportion diffère cepen­ dant beaucoup d’une entreprise à l’autre. Les contrats à cotisations définies couvrent en général une large population de salariés, quelle que soit la taille de l’entreprise. Par ailleurs, la part moyenne de salariés qui y cotisent est
 
@@ -12449,10 +12128,8 @@ La majeure partie des versements effectués sur les contrats à cotisations déf
 
 à l’autre. Ponctuellement, pour certaines entre­ prises, ces montants peuvent atteindre plusieurs millions d’euros, puis être nuls l’année suivante. L’analyse du montant moyen a donc peu de sens. Par ailleurs, il est très dépendant de l’ab­ sence de réponse de certaines entreprises à l’en­ quête. C’est pourquoi il n’est pas mis en avant ici. Parmi l’ensemble des entreprises ayant mis en place un contrat à cotisations définies, le montant annuel moyen versé par salarié (part de l’employeur, du salarié et versements libres confondus) est inférieur à 400 euros dans les 10 % des entreprises versant les montants les plus faibles, et supérieur à 6 100 euros dans les 10 % des entreprises versant les montants les plus élevés (tableau 3). Le montant versé en
 
-###### Tableau 2 Part moyenne des salariés cotisants au sein des effectifs de l’entreprise, selon le type de contrat et la taille de l’entreprise, en 2019
-
 <!-- tableau id=p286-t411 pages=286 -->
-Tableau 2  Part moyenne des salariés cotisants au sein des effectifs de l’entreprise, selon le type de contrat et la taille de l’entreprise, en 2019
+- **Titre** : Tableau 2  Part moyenne des salariés cotisants au sein des effectifs de l’entreprise, selon le type de contrat et la taille de l’entreprise, en 2019
 
 |  | 10 à 49 salariés | 50 à 99 salariés | 100 à 249 salariés | 250 à 499 salariés | 500 à 999 salariés | Plus de 1 000 salariés | Ensemble des entreprises |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12470,7 +12147,6 @@ Tableau 2  Part moyenne des salariés cotisants au sein des effectifs de l’en
 
 <!-- p. 287 -->
 <!-- entete-page: 33 La retraite supplémentaire d’entreprise -->
-<!-- pied-page: 286 Les retraités et les retraites > Édition 2025 > DREES -->
 
 moyenne est inférieur à 1 000 euros pour un quart des entreprises, et supérieur à 3 500 euros pour un autre quart. Le montant annuel moyen versé par entreprise à chaque salarié concerné par un dispositif de retraite supplémentaire est
 
@@ -12503,10 +12179,8 @@ plus dispersé parmi les contrats à prestations définies relevant de l’artic
 
 Note > Valeur médiane des montants annuels moyens versés au sein de chaque entreprise. Lorsque le dispositif permet les versements de salariés, ceux-ci sont agrégés aux versements de l’employeur. Champ > Entreprises privées de 10 salariés ou plus hors agriculture, particuliers employeurs et activités extraterritoriales ; France (hors Mayotte). Contrats sur lesquels un versement (soit de l’employeur, soit du salarié) a effectivement été effectué en 2019. Source > Dares, enquête Acemo-Pipa 2020 ; calculs DREES.
 
-###### Tableau 3 Distribution du montant annuel moyen versé par l’entreprise pour un salarié, selon le type de dispositif, en 2019
-
 <!-- tableau id=p287-t367 pages=287 -->
-Tableau 3  Distribution du montant annuel moyen versé par l’entreprise pour un salarié, selon le type de dispositif, en 2019
+- **Titre** : Tableau 3  Distribution du montant annuel moyen versé par l’entreprise pour un salarié, selon le type de dispositif, en 2019
 
 |  | Contrat à prestations définies | Contrat à cotisations définies |
 | --- | --- | --- |
@@ -12536,7 +12210,6 @@ Tableau 3  Distribution du montant annuel moyen versé par l’entreprise pour 
 
 <!-- p. 291 -->
 <!-- entete-page: Annexe 1 Annexe 1 > Les modes d’acquisition des droits à la retraite Annexe 1 > Les modes d’acquisition des droits à la retraite -->
-<!-- pied-page: 290 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### Les modes d’acquisition des droits à la retraite
 
@@ -12562,7 +12235,6 @@ Dans cette formule, ce sont le taux de liquida-tion et le coefficient de prorati
 
 <!-- p. 292 -->
 <!-- entete-page: Annexe 1 > Les modes d’acquisition des droits à la retraite -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 291 -->
 
 de retraite et de son âge lors de la liquidation. La  référence est le taux plein, qui s’établit à 50 % pour le régime général et à 75 % pour les fonctionnaires. Si un assuré n’a pas validé suffi­ samment de trimestres (c’est-à-dire si sa durée validée tous régimes est inférieure à la durée requise pour le taux plein de sa génération) et s’il part avant l’âge d’acquisition automatique du taux plein (voir fiche 14), alors son taux fait l’objet d’une minoration, qualifiée de « décote » (5 % par année manquante). Dans certaines conditions (handicap, invalidité, inaptitude, par exemple), la décote ne s’applique pas : le taux plein est acquis quels que soient la durée validée et l’âge de départ. Si, à l’inverse, l’assuré a tra­ vaillé au-delà de la durée d’assurance nécessaire pour le taux plein, son taux de liquidation est majoré par une surcote. Le coefficient de proratisation est le rapport entre la durée validée par l’assuré dans un régime et une durée de référence. Cette durée de référence varie en fonction de la généra­ tion à laquelle appartient l’assuré. Par ailleurs, le  coefficient de proratisation est plafonné à 1 par régime. Par exemple, si un assuré a tra­ vaillé 32 ans comme salarié du secteur privé et 10 ans comme fonctionnaire, et que la durée de référence de sa génération est de 41,5 ans, alors son coefficient de proratisation s’élève à 32/41,5 dans le régime général et à 10/41,5 dans celui des fonctionnaires. S’il a, en revanche, travaillé
 
@@ -12588,7 +12260,6 @@ Les régimes de retraite complémentaires des salariés du secteur privé (Agirc
 
 <!-- p. 293 -->
 <!-- entete-page: Annexe 1 > Les modes d’acquisition des droits à la retraite -->
-<!-- pied-page: 292 Les retraités et les retraites > Édition 2025 > DREES -->
 
 employeurs) sont converties en points, accumu­ lés tout au long de la vie professionnelle à l’aide d’une valeur d’achat du point appelée « salaire de référence » à l’Agirc-Arrco. Comme les régimes en annuités, les régimes à points intègrent des dispositifs de solidarité. Par exemple, pour les salariés, des points sont cré­ dités au titre des périodes de chômage involon­ taire ou de maladie. Les parents de trois enfants ou plus ont également la possibilité de bénéficier d’une majoration de leur pension. Quand l’assuré prend sa retraite, son stock de points (acquis par ses cotisations et au titre de la solidarité entre assurés) est converti en rente mensuelle, grâce à la valeur de service du point. Le calcul prend éga­ lement en compte un coefficient jouant un rôle analogue à celui du taux de liquidation dans les régimes en annuités.
 
@@ -12604,7 +12275,6 @@ la fois de l’âge et de la durée validée. Si l’assuré n’a pas atteint l
 
 <!-- p. 294 -->
 <!-- entete-page: Annexe 2 Annexe 2 > Chronologie 2023 et 2024 des mesures sur les retraites et l’invalidité Annexe 2 > Chronologie 2023 et 2024 des mesures sur les retraites et l’invalidité -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 293 -->
 
 ###### Chronologie 2023 et 2024 des mesures sur les retraites et l’invalidité
 
@@ -12622,7 +12292,6 @@ la fois de l’âge et de la durée validée. Si l’assuré n’a pas atteint l
 
 <!-- p. 295 -->
 <!-- entete-page: Annexe 2 > Chronologie 2023 et 2024 des mesures sur les retraites et l’invalidité -->
-<!-- pied-page: 294 Les retraités et les retraites > Édition 2025 > DREES -->
 
 Les orphelins des assurés du régime général ouvrent droit à une fraction de la pension de retraite de leurs parents, au décès ou à la dispari­ tion de ces derniers. Dans la fonction publique, l’âge d’ouverture des droits est progressivement relevé de deux ans comme dans le privé. En outre, la retraite progressive est étendue à la fonction publique. Les fonctionnaires appartenant aux catégories actives et les militaires conservent le droit de partir plus tôt, compte tenu de leur sujétion par­ ticulière de service public et de leur exposition aux risques. Pour les régimes spéciaux, la réforme acte l’ex­ tinction des principaux régimes de retraite. Les nouveaux embauchés à la Régie autonome des transports parisiens (RATP), dans la branche indus­ tries électriques et gazières, à la Banque de France, les clercs de notaire et les membres du Conseil économique, social et environnemental (Cese) sont affiliés au régime général pour la retraite. Pour les futurs retraités, le minimum contributif est revalorisé à compter du 1er septembre 2023, d’un montant de 100 euros par mois. Pour les assurés ayant déjà liquidé leur pension, une reva­ lorisation d’un montant identique est intégra­ lement portée par la création d’une majoration exceptionnelle, qui sera servie à compter du 1er septembre 2023. Pour les futurs liquidants, elle est portée à un quart par le montant de base du minimum et à trois quarts par sa majoration. Les périodes de congé parental sont désormais prises en compte dans le cadre d’un départ pour carrière longue ainsi que dans le calcul du mini­ mum de pension de ceux qui ont travaillé plus de 30 ans. Les aidants familiaux contraints de réduire leur acti­ vité pour s’occuper d’un proche parent ou d’un enfant bénéficieront de validations de trimestres. Des trimestres de retraite sont attribués aux personnes ayant effectué des stages de travaux d’utilité collective (TUC).
 
@@ -12642,7 +12311,6 @@ Cet avenant clarifie les dispositions relatives aux salariés frontaliers pour c
 
 <!-- p. 296 -->
 <!-- entete-page: Annexe 2 > Chronologie 2023 et 2024 des mesures sur les retraites et l’invalidité -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 295 -->
 
 - Décret n° 2023-436 du 3 juin 2023 portant appli­ cation des articles 10 et 11 de la loi n° 2023-270 du 14 avril 2023 de financement rectificative de la Sécurité sociale pour 2023. Ce décret tire les conséquences réglementaires du relèvement de l’âge d’ouverture des droits à une pension de retraite. Il précise par ailleurs les nouvelles bornes d’âge et modalités de départ anticipé pour carrière longue, ainsi que les nou­ velles modalités de retraite anticipée des travail­ leurs handicapés et de retraite anticipée pour inaptitude ou incapacité permanente.
 
@@ -12666,7 +12334,6 @@ Cet avenant clarifie les dispositions relatives aux salariés frontaliers pour c
 
 <!-- p. 297 -->
 <!-- entete-page: Annexe 2 > Chronologie 2023 et 2024 des mesures sur les retraites et l’invalidité -->
-<!-- pied-page: 296 Les retraités et les retraites > Édition 2025 > DREES -->
 
 1er septembre 2023. Il transpose par ailleurs, pour les assurés à ce régime spécial, plusieurs dispositions de la loi du 14 avril 2023 de finan­ cement rectificative de la Sécurité sociale pour 2023, relatives notamment au relèvement de l’âge d’ouverture des droits à une pension de retraite, à l’accélération de la montée en charge des durées d’assurance requises et aux condi­ tions de départ anticipé.
 
@@ -12686,7 +12353,6 @@ Cet avenant clarifie les dispositions relatives aux salariés frontaliers pour c
 
 <!-- p. 298 -->
 <!-- entete-page: Annexe 2 > Chronologie 2023 et 2024 des mesures sur les retraites et l’invalidité -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 297 -->
 
 - Décret n° 2023-753 du 10 août 2023 portant application de l’article 26 de la loi n° 2023-270 du 14 avril 2023 de financement rectificative de la Sécurité sociale pour 2023 relatif au cumul emploi-retraite et à la retraite progressive. Ce décret précise le plafond annuel du montant de la seconde liquidation de pension à la suite de la constitution de nouveaux droits à pension dans le cadre du cumul d’une pension de retraite et de revenus d’activité. Il détermine également les modalités d’élargissement et d’assouplisse­ ment de l’accès à la retraite progressive et étend ce dernier dispositif aux fonctionnaires civils de la fonction publique de l’État ainsi qu’aux profes­ sionnels libéraux et aux avocats.
 
@@ -12700,7 +12366,6 @@ Cet avenant clarifie les dispositions relatives aux salariés frontaliers pour c
 
 <!-- p. 299 -->
 <!-- entete-page: Annexe 2 > Chronologie 2023 et 2024 des mesures sur les retraites et l’invalidité -->
-<!-- pied-page: 298 Les retraités et les retraites > Édition 2025 > DREES -->
 
 - Décret n° 2023-800 du 21 août 2023 portant application de l’article 10 de la loi n° 2023-270 du 14 avril 2023 de financement rectificative de la Sécurité sociale pour 2023. Ce décret définit les règles relatives à la condi­ tion d’âge pour le rachat à titre préférentiel des études et des stages.
 
@@ -12724,7 +12389,6 @@ Ce décret transpose et adapte, aux assurés des régimes de l’Opéra national
 
 <!-- p. 300 -->
 <!-- entete-page: Annexe 2 > Chronologie 2023 et 2024 des mesures sur les retraites et l’invalidité -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 299 -->
 
 ###### Novembre 2023
 
@@ -12752,7 +12416,6 @@ Cet arrêté étend au régime de retraite com­ plémentaire des avocats la maj
 
 <!-- p. 301 -->
 <!-- entete-page: Annexe 2 > Chronologie 2023 et 2024 des mesures sur les retraites et l’invalidité -->
-<!-- pied-page: 300 Les retraités et les retraites > Édition 2025 > DREES -->
 
 Il supprime le transfert de recouvrement des cotisations de retraite complémentaire de l’Agrirc-Arrco vers les Urssaf. Il étend la pension d’orphelin au régime des non-salariés agricoles, au régime des travailleurs indépendants ainsi qu’au régime des cultes. Le taux d’incapacité permanente à partir duquel la pension d’orphelin est due sans condition d’âge est abaissé.
 
@@ -12774,7 +12437,6 @@ Enfin, il précise les conditions que doivent rem­ plir les fonctionnaires et l
 
 <!-- p. 302 -->
 <!-- entete-page: Annexe 2 > Chronologie 2023 et 2024 des mesures sur les retraites et l’invalidité -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 301 -->
 
 ###### Mars 2024
 
@@ -12818,7 +12480,6 @@ Enfin, il précise les conditions que doivent rem­ plir les fonctionnaires et l
 
 <!-- p. 303 -->
 <!-- entete-page: Annexe 2 > Chronologie 2023 et 2024 des mesures sur les retraites et l’invalidité -->
-<!-- pied-page: 302 Les retraités et les retraites > Édition 2025 > DREES -->
 
 modalités de fonctionnement du régime de retraites complémentaire des assurances sociales institué par le décret du 23 décembre 1970.
 
@@ -12842,7 +12503,6 @@ modalités de fonctionnement du régime de retraites complémentaire des assuran
 
 <!-- p. 304 -->
 <!-- entete-page: Annexe 2 > Chronologie 2023 et 2024 des mesures sur les retraites et l’invalidité -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 303 -->
 
 - Arrêté du 4 novembre 2024 relatif à l’extension et l’élargissement de l’avenant n° 21 du 20 juin 2024 à l’accord national interprofessionnel instituant le régime de retraite complémen­ taire Agirc-Arrco.
 
@@ -12870,13 +12530,11 @@ Agirc-Arrco.
 
 <!-- p. 305 -->
 <!-- entete-page: Annexe 2 > Chronologie 2023 et 2024 des mesures sur les retraites et l’invalidité -->
-<!-- pied-page: 304 Les retraités et les retraites > Édition 2025 > DREES -->
 
 professionnels. Il précise l’assiette de la contribu­ tion due au titre du financement des allocations temporaires d’invalidité. Enfin, le décret procède à la codification et au toilettage des dispositions relatives au rachat d’années d’études, prévu par l’article L. 9 bis du Code des pensions civiles et militaires.
 
 <!-- p. 306 -->
 <!-- entete-page: Annexe 3 Annexe 3 > Sources et méthodes -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 305 -->
 
 ###### Sources et méthodes
 
@@ -12898,7 +12556,6 @@ semble des bénéficiaires de pensions d’invalidité. L’EIR est un panel : 
 
 <!-- p. 307 -->
 <!-- entete-page: Annexe 3 > Sources et méthodes -->
-<!-- pied-page: 306 Les retraités et les retraites > Édition 2025 > DREES -->
 
 aux personnes nées dans les DROM (depuis la vague de 2001), puis aux personnes nées à l’étran­ ger (depuis la vague de 2004), pour une meilleure prise en compte de la population des retraités. Les personnes âgées de 34 à 54 ans ont également été ajoutées dans le champ de l’EIR 2008, pour la même raison. La taille de l’EIR 2020 a fortement augmenté comparativement aux vagues précé­ dentes et compte environ 1 450 000 assurés. Il est apparié au panel Tous actifs de l’Insee, afin d’obtenir des informations complémentaires sur les salaires des dernières années de carrière. Il est également apparié à des données historicisées de France Travail, aux données fiscales anonymisées et à l’échantillon démographique permanent de l’Institut national de la statistique et des études démographiques (Insee). La prochaine vague de l’EIR portera sur la situation au 31 décembre 2024. Chaque retraité de l’EIR est pondéré, pour tenir compte du fait qu’un retraité retenu dans l’échan­ tillon « représente » plusieurs autres retraités non échantillonnés. Ces pondérations sont calées, par la méthode statistique du calage sur marges, sur un très grand nombre de variables auxiliaires démographiques et relatives aux bénéficiaires des caisses (effectifs de retraités et montants moyens).
 
@@ -12916,12 +12573,9 @@ En 2010, la DREES a conçu le modèle de micro-simulation statique ANCETRE pour 
 
 <!-- p. 308 -->
 <!-- entete-page: Annexe 3 > Sources et méthodes -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 307 -->
-
-###### Tableau 1 La diversité des régimes de retraite
 
 <!-- tableau id=p308-t085 pages=308 -->
-Tableau 1  La diversité des régimes de retraite
+- **Titre** : Tableau 1  La diversité des régimes de retraite
 
 |  | Régimes de base | Régimes complémentaires |
 | --- | --- | --- |
@@ -12949,7 +12603,6 @@ Afin d’étudier les retraites futures des personnes d’âge actif et les parc
 
 <!-- p. 309 -->
 <!-- entete-page: Annexe 3 > Sources et méthodes -->
-<!-- pied-page: 308 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### Encadré 1 Le modèle ANCETRE
 
@@ -12977,7 +12630,6 @@ ont des particularités (encadré 2). Des données sont également recueillies a
 
 <!-- p. 310 -->
 <!-- entete-page: Annexe 3 > Sources et méthodes -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 309 -->
 
 en janvier, avril, juillet ou octobre, une génération paire sur deux entre la génération née en 1946 et celle née en 1954, puis toutes les générations paires jusqu’à celle née en 1994. Le taux de sondage est compris entre 2,2 % et 4,4 %, selon la génération étudiée. Le champ de l’EIC comprend toutes les personnes de l’échantillon qui sont ou ont été affiliées (y compris les personnes déjà parties à la retraite) pour des droits directs à pension, au moins une fois au cours de leur carrière, à l’un des régimes de retraite partenaires de l’opération. Il inclut donc des personnes ayant travaillé durant de courtes périodes en France et pouvant par ailleurs avoir effectué une partie de leur carrière dans leur pays d’origine, ou des personnes ayant travaillé et validé des droits à la retraite à l’étranger. Parmi les personnes inscrites au RNIPP, 6 % à 8 % de celles nées entre 1946 et 1988, 9 % de celles nées en 1990, et 11 % et 14 % de celles nées en
 
@@ -13005,7 +12657,6 @@ Pour déterminer la nature des trimestres validés, les trimestres cotisés au t
 
 <!-- p. 311 -->
 <!-- entete-page: Annexe 4 Annexe 4 > Notes et précisions méthodologiques communes aux différents tableaux et graphiques Annexe 4 > Notes et précisions méthodologiques communes aux différents tableaux et graphiques -->
-<!-- pied-page: 310 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### Notes et précisions méthodologiques communes aux différents tableaux et graphiques
 
@@ -13033,7 +12684,6 @@ Majoration de pension pour trois enfants ou plus De nombreux régimes appliquent
 
 <!-- p. 312 -->
 <!-- entete-page: Annexe 4 > Notes et précisions méthodologiques communes aux différents tableaux et graphiques -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 311 -->
 
 ###### Fusions de régimes
 
@@ -13063,7 +12713,6 @@ Le taux de liquidation est égal au taux plein lorsque l’assuré justifie de l
 
 <!-- p. 313 -->
 <!-- entete-page: Annexe 4 > Notes et précisions méthodologiques communes aux différents tableaux et graphiques -->
-<!-- pied-page: 312 Les retraités et les retraites > Édition 2025 > DREES -->
 
 complète (coefficient borné à 100 % pour les carrières de durée égale ou supérieure à cette durée de référence). Dans un premier cas, une carrière complète peut être définie en comparant la durée d’assu­ rance tous régimes validée par un retraité avec la durée requise pour le taux plein de la géné­ ration à laquelle il appartient. Pour certaines générations, la durée d’assurance requise pour le taux plein est différente d’un régime à l’autre. La notion de carrière complète est alors d’abord définie dans une étape de calcul intermédiaire, au sein de chaque régime de base. À l’échelle tous régimes, un retraité est considéré comme bénéficiant d’une carrière complète si sa durée d’assurance tous régimes est supérieure ou égale au nombre de trimestres requis dans au moins un des régimes de base. Dans un second cas, en référence à la durée de service, la carrière est considérée comme com­ plète si la somme des coefficients de proratisa­ tion dans les régimes de base est supérieure ou égale à 100 %. Cette définition est celle retenue dans l’ouvrage. La proportion de carrières com­ plètes selon cette définition est proche de celle du premier cas, sauf concernant les générations pour lesquelles les durées requises pour le taux plein et les durées requises pour une proratisa­ tion à 100 % diffèrent (générations 1934 à 1948). Dans certains cas, un minimum de pension est servi en retenant une proratisation différente de celle correspondant strictement à la durée vali­ dée : minimum garanti dans la fonction publique (qui dépend de la durée validée de manière non linéaire et peut être servi plein même avec une carrière incomplète), allocation aux vieux tra­ vailleurs salariés (AVTS) avant 1983 (servi plein à partir de quinze années de carrière), dispositif de taux de liquidation minimal quelle que soit la durée validée pour certains invalides de la fonc­ tion publique. Ces différents cas ont été corrigés dans l’analyse. Outre ces différences de durée définies par la législation, d’autres critères peuvent expliquer les divergences entre les deux concepts de car­ rière complète. En effet, certaines durées sont comptabilisées uniquement pour la durée tous régimes (qui sert à définir la carrière complète selon la durée requise pour le taux plein) mais pas dans la durée au sein du régime (qui sert à définir la carrière complète selon le coefficient de proratisation). C’est le cas de certaines périodes dites « reconnues équivalentes » ainsi que des périodes validées à l’étranger (hormis celles validées à la Caisse des Français de l’étran­
 
@@ -13075,7 +12724,6 @@ Les effectifs de retraités calculés en équivalent carrière complète (EQCC) 
 
 <!-- p. 314 -->
 <!-- entete-page: Annexe 5 Annexe 5 > Glossaire -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 313 -->
 
 ###### Glossaire
 
@@ -13111,7 +12759,6 @@ ment considéré comme un accident du travail l’accident de trajet, c’est-à
 
 <!-- p. 315 -->
 <!-- entete-page: Annexe 5 > Glossaire -->
-<!-- pied-page: 314 Les retraités et les retraites > Édition 2025 > DREES -->
 
 Avantage accessoire de retraite : élément pou­ vant s’ajouter à l’avantage principal de droit direct ou à l’avantage de droit dérivé. Le plus connu est la majoration de pension pour trois enfants ou plus. Les majorations pour enfant à charge, pour conjoint à charge ou pour tierce personne ainsi que la rente des retraites ouvrières et paysannes figurent également parmi les avan­ tages accessoires.
 
@@ -13145,7 +12792,6 @@ Carel (Caisse autonome de retraite des élus locaux) : caisse gèrant, avec le 
 
 <!-- p. 316 -->
 <!-- entete-page: Annexe 5 > Glossaire -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 315 -->
 
 ###### Cavimac (Caisse d’assurance vieillesse, invali­ dité et maladie des cultes) : caisse de sécurité sociale dont relèvent les ministres des cultes et les membres des congrégations et des collecti­ vités religieuses.
 
@@ -13177,7 +12823,6 @@ Contrat Madelin : la loi n° 94-126 du 11 février 1994, dite « loi Madelin
 
 <!-- p. 317 -->
 <!-- entete-page: Annexe 5 > Glossaire -->
-<!-- pied-page: 316 Les retraités et les retraites > Édition 2025 > DREES -->
 
 Contrat relevant de l’article 39 du Code géné­ ral des impôts (CGI) : contrat à prestations défi­ nies bénéficiant d’une exonération de la CSG et de la CRDS. Ce type de contrat est souscrit par les entreprises et n’est pas individualisable. La rente viagère du salarié est soumise à l’impôt sur le revenu. En particulier, ce contrat englobe ce que l’on appelle communément les « retraites chapeau », régimes différentiels à droits aléa­
 
@@ -13219,7 +12864,6 @@ CSG (contribution sociale généralisée) : prélè­ vement obligatoire instit
 
 <!-- p. 318 -->
 <!-- entete-page: Annexe 5 > Glossaire -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 317 -->
 
 ###### 31 janvier de chaque année. Cette déclaration est remplacée progressivement par la DSN (déclara­ tion sociale nominative).
 
@@ -13255,7 +12899,6 @@ EIRR (échanges interrégimes de retraite) : système d’information stockant l
 
 <!-- p. 319 -->
 <!-- entete-page: Annexe 5 > Glossaire -->
-<!-- pied-page: 318 Les retraités et les retraites > Édition 2025 > DREES -->
 
 - la pension en EQCC, c’est-à-dire la pension dont aurait bénéficié une personne si elle avait eu une carrière complète (c’est-à-dire un coefficient de proratisation égal à 1 [voir aussi annexe 4]).
 
@@ -13295,7 +12938,6 @@ GIP Union Retraite : groupement d’intérêt public créé par la réforme des
 
 <!-- p. 320 -->
 <!-- entete-page: Annexe 5 > Glossaire -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 319 -->
 
 - solliciter un agrément en qualité d’institution de prévoyance ou fusionner avec une institu­ tion de prévoyance existante, cela impliquant le respect des exigences prudentielles applicables aux organismes d’assurance (marge de solvabi­ lité, couverture des engagements, dispersion et diversification des placements) ;
 
@@ -13327,7 +12969,6 @@ Minimum contributif (Mico) : montant mini­ mum fixé par décret et versé au 
 
 <!-- p. 321 -->
 <!-- entete-page: Annexe 5 > Glossaire -->
-<!-- pied-page: 320 Les retraités et les retraites > Édition 2025 > DREES -->
 
 celui du minimum contributif au régime géné­ ral et dans les régimes alignés. Son montant est proratisé (linéaire par période) en fonction de la durée de service effectif. Avant la réforme de 2010, il n’était pas soumis à des conditions d’attri­ bution (hormis les critères d’éligibilité à une pen­ sion d’un régime de la fonction publique).
 
@@ -13361,7 +13002,6 @@ Pension de retraite : rente viagère versée par une ou plusieurs caisses de re
 
 <!-- p. 322 -->
 <!-- entete-page: Annexe 5 > Glossaire -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 321 -->
 
 commercialisé depuis 1990, remplacé par le PEP (plan d’épargne populaire), produit non spécifi­ quement consacré à la retraite. Ce dernier n’est lui-même plus commercialisé depuis le 25 sep­ tembre 2003. Les détenteurs de ces deux pro­ duits, même s’ils ne sont plus commercialisés, ont pu les conserver et ont la possibilité de conti­ nuer à les alimenter, dans la limite d’un plafond de dépôt donné. Le PEP a été remplacé par le
 
@@ -13393,7 +13033,6 @@ PERP (plan d’épargne retraite populaire) : contrat d’assurance, souscrit d
 
 <!-- p. 323 -->
 <!-- entete-page: Annexe 5 > Glossaire -->
-<!-- pied-page: 322 Les retraités et les retraites > Édition 2025 > DREES -->
 
 Provisions mathématiques (ou encours) : montant des engagements des organismes ges­ tionnaires de dispositifs de retraite supplémen­ taire à l’égard de l’ensemble des assurés. Il s’agit des réserves constituées par l’assureur afin de garantir le paiement des prestations. Les provisions mathéma­ tiques théoriques sont calculées individuellement à l’aide de formules mathématiques qui prennent en compte les tables de mortalité et un taux d’intérêt technique. Les provisions techniques spéciales sont le miroir de la valeur des actifs couvrant effective­ ment les engagements des organismes. L’évolution de ces dernières dépend notamment des flux comptables de cotisations et de prestations et de la revalorisation des actifs correspondants.
 
@@ -13429,7 +13068,6 @@ Retraites chapeau : régimes de retraite supplé­ mentaire facultative différ
 
 <!-- p. 324 -->
 <!-- entete-page: Annexe 5 > Glossaire -->
-<!-- pied-page: Les retraités et les retraites > Édition 2025 > DREES 323 -->
 
 continuant une activité professionnelle réduite. La pension versée est alors calculée au prorata de la pension que l’assuré aurait reçue dans le cas d’une liquidation totale de ses droits.
 
@@ -13467,7 +13105,6 @@ Saspa (Service de l’allocation de solidarité aux personnes âgées) : organi
 
 <!-- p. 325 -->
 <!-- entete-page: Annexe 5 > Glossaire -->
-<!-- pied-page: 324 Les retraités et les retraites > Édition 2025 > DREES -->
 
 ###### SRE (Service des retraites de l’État) : créé en août 2009, ce service devient l’opérateur unique pour les retraites des fonctionnaires civils de l’État et militaires.
 

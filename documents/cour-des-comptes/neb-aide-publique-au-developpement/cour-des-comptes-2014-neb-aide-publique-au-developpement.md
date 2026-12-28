@@ -37,10 +37,8 @@ errata: []
 
 ### Programme 110 – Aide économique et financière au développement
 
-### Programme 209 – Solidarité à l’égard des pays en développement
-
 <!-- tableau id=p002-t410 pages=2 -->
-Programme 209 – Solidarité à l’égard des pays en développement
+- **Titre** : Programme 209 – Solidarité à l’égard des pays en développement
 
 | LFI | + | Crédits ouverts | Exécution |
 | --- | --- | --- | --- |
@@ -161,10 +159,8 @@ Réuni en juillet 2013, le CICID a redéfini les priorités géographiques de la
 
 ###### 2. Masses budgétaires de la mission
 
-###### Tableau et graphiques n° 1 : Les masses budgétaires de la mission (M€)
-
 <!-- tableau id=p008-t222 pages=8 -->
-Tableau et graphiques n° 1 : Les masses budgétaires de la mission (M€)
+- **Titre** : Tableau et graphiques n° 1 : Les masses budgétaires de la mission (M€)
 
 | Programmes | LFI AE | LFI CP |
 | --- | --- | --- |
@@ -225,10 +221,8 @@ Outre les postes habituels de dépenses, la mission a également financé des d�
 
 a) Exécution de la mission et des programmes
 
-###### Tableau n° 2 : Exécution 2014 en AE et CP
-
 <!-- tableau id=p010-t318 pages=10 -->
-Tableau n° 2 : Exécution 2014 en AE et CP
+- **Titre** : Tableau n° 2 : Exécution 2014 en AE et CP
 
 | Autorisations | Programme | Programme | Mission |
 | --- | --- | --- | --- |
@@ -239,7 +233,7 @@ Tableau n° 2 : Exécution 2014 en AE et CP
 <!-- /tableau -->
 
 <!-- tableau id=p010-t419 pages=10 -->
-et attributions de produits
+- **Titre** : et attributions de produits
 
 | Crédits de | Programme | Programme | Mission |
 | --- | --- | --- | --- |
@@ -386,19 +380,17 @@ Sans qu’il y ait un impact budgétaire en 2015, la diminution de l’enveloppe
 
 Seul le programme 209 porte une dépense en titre 2 au sein de la mission. Avec une masse salariale de 197,9 M€, celui-ci représente 11 % des dépenses du programme 209. En 2014, les crédits ont été consommés à hauteur de 96 %. Cette sous-exécution a conduit à une annulation de 2 M€ sur ces crédits. Elle serait due au taux de change favorable.
 
-###### Tableau n°3 : Masse salariale de la mission
-
 <!-- tableau id=p015-t579 pages=15 -->
-Tableau n°3 : Masse salariale de la mission
+- **Titre** : Tableau n°3 : Masse salariale de la mission
 
 | 2014 | P.209 |
 | --- | --- |
 | LFI | 206 163 873 |
 | Exécution | 197 885 562 |
 | Ecart | - 8 278 311 |
-<!-- /tableau -->
 
-Source : Chorus retraité Cour
+- **Source** : Chorus retraité Cour
+<!-- /tableau -->
 
 Depuis l’introduction de la LOLF, le MAEDI connaissait un déséquilibre récurrent des dotations du titre 2 par programme : la surdotation du programme 209 permettait ainsi d’effectuer, de façon systématique, des virements de crédits vers les autres programmes en fin de gestion, tout en gonflant artificiellement les dépenses de l’APD. L’analyse de la masse salariale depuis 2012, montre une réduction de 7,5 %, qui s’explique, en partie, par la surdotation, qui jusqu’à l’exécution 20138, faisait l’objet d’une annulation de crédits en décret d’avance » et/ou « d’un virement de crédits entre programmes par décret.
 
@@ -413,32 +405,28 @@ Le plafond d’emplois de la mission s’établit à 2 162 ETPT en 2014 contre 2
 
 L’exécution montre une diminution de 102 ETPT, qui, bien qu’inférieure au nombre d’ETPT supprimés dans le plafond d’emploi, laisse une exécution largement inférieure au seuil fixé en 2014. Cette année encore, il n’est cependant pas possible de chiffrer le montant de masse salariale économisée correspondant à ces suppressions.
 
-###### Tableau n° 4 : L’exécution du plafond d’emplois depuis 2012
-
 <!-- tableau id=p016-t439 pages=16 -->
-Tableau n° 4 : L’exécution du plafond d’emplois depuis 2012
+- **Titre** : Tableau n° 4 : L’exécution du plafond d’emplois depuis 2012
 
 | ETPT | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- |
 | Plafond d’emploi | 2380 | 2267 | 2162 |
 | Exécution | 2232 | 2104 | 2002 |
-<!-- /tableau -->
 
-Source : MAEDI
+- **Source** : MAEDI
+<!-- /tableau -->
 
 #### B - Les autres dépenses de fonctionnement
 
-###### Tableau n° 5 : L’exécution en CP des dépenses de fonctionnement
-
 <!-- tableau id=p016-t563 pages=16 -->
-Tableau n° 5 : L’exécution en CP des dépenses de fonctionnement
+- **Titre** : Tableau n° 5 : L’exécution en CP des dépenses de fonctionnement
 
 | M€/CP | Programme 110 › LFI | Programme 110 › Exe | Programme 209 › LFI | Programme 209 › Exe |
 | --- | --- | --- | --- | --- |
 | Titre 3 | 7,3 | 5, 9 | 38,4 | 38,6 |
-<!-- /tableau -->
 
-Source : Chorus retraité Cour
+- **Source** : Chorus retraité Cour
+<!-- /tableau -->
 
 Pour le programme 110, l’écart entre les crédits ouverts en LFI et les dépenses exécutées tient principalement à une moindre rémunération de l’Agence française de développement (AFD) liée à une diminution des ABG dont la mise en œuvre lui est confiée par l’Etat9.
 
@@ -453,18 +441,16 @@ L’exécution du programme 209 est légèrement supérieure aux crédits ouvert
 
 ##### 1 - Une moindre exécution liée à des facteurs conjoncturels
 
-###### Tableau n°6 : Dotations et dépenses d’intervention
-
 <!-- tableau id=p017-t333 pages=17 -->
-Tableau n°6 : Dotations et dépenses d’intervention
+- **Titre** : Tableau n°6 : Dotations et dépenses d’intervention
 
 |  | LFI (110) › AE | LFI (110) › CP | Programme 110 › AE | Programme 110 › CP | LFI (209) › AE | LFI (209) › CP | Programme 209 › AE | Programme 209 › CP | TOTAL T6 › AE | TOTAL T6 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | T 6 | 463 | 505,2 | 316,0 | 440,0 | 1566,2 | 1546,4 | 1 488,2 | 1 482,8 | 3918,5 | 2510,4 |
 | T 7 | 1889,3 | 597,3 | 1 687, 2 | 587, 6 |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Chorus, PAP 2015
+- **Source** : Chorus, PAP 2015
+<!-- /tableau -->
 
 Les dépenses d’intervention représentent 86 % de l’ensemble des dépenses de la mission.
 
@@ -617,10 +603,8 @@ Aucune recommandation n’est formulée.
 
 ###### Annexes
 
-###### 1. Exécution générale
-
 <!-- tableau id=p024-t228 pages=24 -->
-\1. Exécution générale
+- **Titre** : 1. Exécution générale
 
 | M€ |  | Programme 110 › AE | Programme 110 › CP | Programme 209 › AE | Programme 209 › CP | Mission AEE › AE | Mission AEE › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -639,10 +623,8 @@ Aucune recommandation n’est formulée.
 <!-- p. 25 -->
 <!-- entete-page: MISSION DEVELOPPEMENT INTERMINISTERIELLEAIDE PUBLIQUE AU 25 -->
 
-###### 2. Dépenses par titre
-
 <!-- tableau id=p025-t191 pages=25 -->
-\2. Dépenses par titre
+- **Titre** : 2. Dépenses par titre
 
 | M€ | Programme 110 › AE | Programme 110 › CP | Programme 209 › AE | Programme 209 › CP |
 | --- | --- | --- | --- | --- |
@@ -656,10 +638,8 @@ Source MAEDI, DGT, Chorus retraité Cour
 
 ###### 3. Exécution par action et sous-action
 
-###### Programme 209
-
 <!-- tableau id=p025-t369 pages=25 -->
-Programme 209
+- **Titre** : Programme 209
 
 | Programme 209 |  | AE en € | CP en € |
 | --- | --- | --- | --- |
@@ -671,10 +651,8 @@ Programme 209
 | Total |  | 1 520, 8 | 1 521, 4 |
 <!-- /tableau -->
 
-###### Programme 110
-
 <!-- tableau id=p025-t566 pages=25-26 -->
-Programme 110
+- **Titre** : Programme 110
 
 | Actions | AE | CP |
 | --- | --- | --- |
@@ -700,10 +678,8 @@ Total du programme
 
 110 2 008 925 428 1 033 530 795
 
-###### 4. Les dépenses en titre 2 CAS et HCAS
-
 <!-- tableau id=p026-t353 pages=26 -->
-\4. Les dépenses en titre 2 CAS et HCAS
+- **Titre** : 4. Les dépenses en titre 2 CAS et HCAS
 
 |  | P209 |
 | --- | --- |
@@ -721,7 +697,7 @@ Total du programme
 ###### 5. Dépenses d’intervention :
 
 <!-- tableau id=p026-t572 pages=26 -->
-3.1 Catégories de dépenses selon leur classification :
+- **Titre** : 3.1 Catégories de dépenses selon leur classification :
 
 | Catégorie | 2012 | 2012 | 2012 | 2013 | 2013 | 2013 | 2014 | 2014 | 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -729,33 +705,31 @@ Total du programme
 | Dépenses discrétionnaires | 1027,12 | 148,5 | 1175,62 | 985,9 | 96,9 | 96,9 | 842,41 | 76,2 | 918,61 |
 | Dotations réglementées | 576,46 | 400,2 | 976,66 | 637,47 | 371,4 | 371,4 | 640,39 | 363,8 | 1004,19 |
 | Total des dépenses d’intervention | 1 603,58 | 548,7 | 2152,28 | 1623,37 | 468,3 | 468,3 | 1 482.81 | 440 | 1922,8 |
-<!-- /tableau -->
 
-Source : MAEDI, Chorus retraité Cour, DGT
+- **Source** : MAEDI, Chorus retraité Cour, DGT
+<!-- /tableau -->
 
 <!-- p. 27 -->
 <!-- entete-page: MISSION DEVELOPPEMENT INTERMINISTERIELLEAIDE PUBLIQUE AU 27 -->
 
 <!-- tableau id=p027-t209 pages=27 -->
-3.2 Principales dépenses d’intervention du programme 209 :
+- **Titre** : 3.2 Principales dépenses d’intervention du programme 209 :
 
 | Catégorie | Liste | AE | CP |
 | --- | --- | --- | --- |
 | Dépenses de guichet ou réglementées dépense 1 dépense 2 autres dépenses Total | FED | 640 395 333,00 | 640 395 333,00 |
 | Dépenses discrétionnair es dépense 1 … Autres dépenses Total des dépenses d’intervention | AFD AFD C2D FMSTP FSP MUSKOKA Contributions francophonies Contributions volontaires Nations Unies Aide budgétaire sortie de crises Aide alimentaire | 253 805 515,00 86 133 346,00 214 000 000,00 15 25 000 000,00 49 872 000,00 48 609 451,00 33 530 042,00 32 655 140,00 104 197 836,00 1 488 198 663 | 239 093 786,00 86 133 346,00 214 000 000,00 25 000 000,00 49 872 000,00 48 609 451,00 33 342 059,00 32 655 140,00 113 708 944,00 1 482 810 059 |
-<!-- /tableau -->
 
-Source : MAEDI
+- **Source** : MAEDI
+<!-- /tableau -->
 
 [^15]: 15 En AE comme en CP, le rapport de la Cour sur le FMSTP a montré que la contribution budgétaire au fonds en 2014 s’élevait à 194 M€ et non à 214 M€ comme l’avait indiqué le ministère.
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-###### 3.3 Principales dépenses d’intervention du programme 110
-
 <!-- tableau id=p028-t191 pages=28 -->
-3.3 Principales dépenses d’intervention du programme 110
+- **Titre** : 3.3 Principales dépenses d’intervention du programme 110
 
 | Catégorie | Liste | Montant 2014 |
 | --- | --- | --- |

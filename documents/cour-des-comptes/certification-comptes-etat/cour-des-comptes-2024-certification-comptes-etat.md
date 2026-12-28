@@ -30,7 +30,6 @@ errata: []
 ##### Avril 2025
 
 <!-- p. 3 -->
-<!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Sommaire
 
@@ -51,7 +50,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Procédures et méthodes
 
@@ -76,7 +74,6 @@ L’acte de certification des comptes de l’État est accessible en ligne sur l
 Il est également diffusé par La Documentation française.
 
 <!-- p. 7 -->
-<!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Délibéré
 
@@ -94,7 +91,6 @@ Ont été entendus :
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - en ses observations orales, sans avoir pris part au délibéré,
 
@@ -105,7 +101,6 @@ Mme Wirgin, secrétaire générale, assurait le secrétariat de la chambre du co
 Fait à la Cour, le 9 avril 2025
 
 <!-- p. 9 -->
-<!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Opinion avec réserve sur le compte général de l’État pour 2024
 
@@ -116,7 +111,6 @@ La Cour certifie que, sous réserve des incidences des problèmes décrits dans 
 En outre, la Cour constate que le rapport sur le contrôle interne ne comporte pas d’anomalies ni de discordances significatives avec le compte général de l’État, que ce document accompagne. En revanche, elle n’a pas été en mesure de faire le même constat pour le rapport de présentation et la plaquette de communication financière, ces documents ne lui ayant pas été communiqués avant l’adoption du présent acte de certification.
 
 <!-- p. 11 -->
-<!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Fondements de l’opinion avec réserve
 
@@ -134,7 +128,6 @@ Ces anomalies et insuffisances d’éléments probants sont détaillées ci-apr�
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## A - Anomalies significatives
 
@@ -159,7 +152,6 @@ b) L’insuffisante dépréciation de la valeur de certains matériels militaire
 Selon les normes comptables applicables à l’État, la dépréciation d’un actif est la constatation que sa valeur actuelle est devenue notablement inférieure à sa valeur nette comptable, qui ne correspond plus au potentiel de service résiduel attendu par l’État dans le cas où l’actif continue d’être utilisé.
 
 <!-- p. 13 -->
-<!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 FONDEMENTS DE L’OPINION AVEC RÉSERVE
 
@@ -191,7 +183,6 @@ Cependant, l’État exerce des pouvoirs de contrôle importants :
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - le groupe doit remplir des missions d’intérêt général « en appui des politiques publiques conduites par l’État et les collectivités territoriales » ;
 
@@ -218,7 +209,6 @@ Pour ses émissions sur les marchés financiers, la société anonyme Bpifrance 
 Sur le fondement de la convention conclue à cet effet par les deux entités, qu’il a cosignée, l’État est explicitement engagé à assurer que, à tout moment, le remboursement des titres obligataires émis par la société anonyme Bpifrance Financement soit toujours garanti par un établissement public, actuellement l’EPIC Bpifrance, ou par l’État lui-même à défaut. Cet engagement est mentionné dans les prospectus d’émission visés par l’Autorité des marchés financiers.
 
 <!-- p. 15 -->
-<!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 FONDEMENTS DE L’OPINION AVEC RÉSERVE
 
@@ -244,7 +234,6 @@ Pour répondre aux besoins de liquidités de l’Ukraine, l’Union européenne 
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les comptes de l’État pour 2024 ne mentionnent pas l’engagement hors bilan de 8,8 Md€ pris par l’État envers l’Union européenne au titre de ces différents instruments européens de soutien financier à l’Ukraine.
 
@@ -265,7 +254,6 @@ D’une part, les données d’inventaire (techniques et fonctionnelles), rensei
 [^5]: 5 Pièces comptables, documents justificatifs, informations provenant d’autres sources internes ou externes à l’entité auditée, notamment. 6 Bâtiments techniques, sanitaires et sociaux, d’enseignement ou à usage sportif. 7 Il est rappelé que les biens historiques et culturels identifiés jusqu’à l’entrée en vigueur, le 1er janvier 2013, de la norme comptable qui leur est applicable ont été comptabilisés, soit, dans un nombre limité de cas, pour une valeur non révisable et non amortissable, soit, dans tous les autres cas, à l’euro symbolique (car réputés incessibles).
 
 <!-- p. 17 -->
-<!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 FONDEMENTS DE L’OPINION AVEC RÉSERVE
 
@@ -289,7 +277,6 @@ Les normes comptables applicables à l’État prévoient que ces infrastructure
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 a) L’absence de fiabilité des inventaires comptables et physiques
 
@@ -314,7 +301,6 @@ Dans le cas des infrastructures routières non concédées, une dépréciation a
 [^12]: 12 Cour des comptes, L’entretien des routes nationales et départementales, rapport public thématique, mars 2022.
 
 <!-- p. 19 -->
-<!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 FONDEMENTS DE L’OPINION AVEC RÉSERVE
 
@@ -342,7 +328,6 @@ En l’absence de retraitement des comptes des principales entités concernées 
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 b) Le manque de fiabilité des comptes de certaines entités contrôlées
 
@@ -369,7 +354,6 @@ S’agissant en particulier des stocks aéronautiques, qui représentent près d
 [^13]: 13 Parmi lesquelles le Commissariat à l’énergie atomique et aux énergies alternatives (13,9 Md€) et l’Office national des forêts (9,5 Md€).
 
 <!-- p. 21 -->
-<!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 FONDEMENTS DE L’OPINION AVEC RÉSERVE
 
@@ -397,7 +381,6 @@ Un correct provisionnement des charges susceptibles d’être engagées pour sat
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 De même, les bâtiments de l’État exposés au risque d’amiante, parmi les 90 000 environ qu’il contrôle, ne sont pas correctement recensés, faute de disposer d’un outil adapté à cette fin. De ce fait, le montant des provisions constituées au titre des coûts de désamiantage, soit 23 M€ au 31 décembre 2024, est manifestement sous-évalué, sans qu’il soit possible d’estimer le montant de la correction à y apporter.
 
@@ -418,7 +401,6 @@ La gestion des impôts et taxes s’appuie sur des applications informatiques an
 [^14]: 14 Compte tenu de la taille de l’échantillon, le taux d’incidence financière des anomalies est compris entre 9 % et 12 % du montant des prestations versées, soit respectivement 3,4 Md€ et 4,5 Md€, avec une probabilité de 95 %.
 
 <!-- p. 23 -->
-<!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 FONDEMENTS DE L’OPINION AVEC RÉSERVE
 
@@ -448,7 +430,6 @@ Enfin, des traitements comptables incorrects conduisent à surévaluer les produ
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### 10 - L’absence de mention des engagements pris dans le domaine de la formation professionnelle
 
@@ -467,7 +448,6 @@ Les projections réalisées ne tiennent cependant pas compte du fait que, depuis
 Il en résulte que l’engagement hors bilan de l’État, soit 181 Md€ fin 2024, est surévalué d’un montant qui ne peut être chiffré précisément, mais qui est probablement supérieur à 20 Md€.
 
 <!-- p. 25 -->
-<!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Compte rendu des vérifications
 
@@ -487,7 +467,6 @@ En tant qu’institution membre de l’Organisation internationale des instituti
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Dans le domaine de la certification des comptes, les normes ISSAI sont, au 31 décembre 2024, une transposition directe des normes internationales d’audit (ISA) et de la norme internationale de contrôle qualité en matière d’audit financier (ISQC 1), édictées par la Fédération internationale des experts-comptables (IFAC).
 
@@ -510,7 +489,6 @@ Ainsi, dans le cas de la certification des comptes de l’État de l’exercice 
 - ISA 800 « Aspects particuliers : audits d’états financiers établis conformément à des référentiels à caractère spécifique », ISA 805 « Aspects particuliers : audits d’états financiers pris isolément et d’éléments, de comptes ou de rubriques spécifiques d’un état financier »
 
 <!-- p. 27 -->
-<!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COMPTE RENDU DES VÉRIFICATIONS
 
@@ -542,7 +520,6 @@ En raison des limites inhérentes à cette démarche, le risque que certaines an
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Le référé du 1er octobre 2024 sur la mise en œuvre de la certification des comptes de l’État
 
@@ -571,7 +548,6 @@ Les comptes de l’État sont présentés dans un document intitulé « Compte g
 [^19]: 19 Référé n° S2024-1283 du 1er octobre 2024 relatif à la mise en œuvre de l’article 58 de la loi organique relative aux lois de finances s’agissant de la certification de la régularité, de la sincérité et de la fidélité des comptes de l’État.
 
 <!-- p. 29 -->
-<!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COMPTE RENDU DES VÉRIFICATIONS
 
@@ -597,7 +573,6 @@ L’absence d’approbation des comptes de ces trois années ne remet pas en cau
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Dans les comptes de l’exercice 2024, les soldes des opérations des exercices 2021 à 2023 sont présentés au bilan, dans la situation nette, sur une ligne distincte du report à nouveau des exercices antérieurs. Ces soldes sont également présentés sur une ligne distincte dans le tableau qui introduit la note n° 17 « Situation nette » de l’annexe.
 
@@ -624,7 +599,6 @@ est chargé de la fonction financière et comptable de l’État ainsi que de l�
 Afin d’évaluer les risques associés au système d’information financière de l’État, la Cour examine selon une approche pluriannuelle les applications qui le composent, en tenant compte des enjeux qui s’attachent à celles-ci et des évolutions intervenues depuis leur précédent examen.
 
 <!-- p. 31 -->
-<!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COMPTE RENDU DES VÉRIFICATIONS
 
@@ -650,7 +624,6 @@ La partie comptable et budgétaire de Chorus reposait en effet, depuis sa mise e
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La migration vers S/4HANA s’est déroulée de juillet 2022 à mai 2024 à organisation, modèle de données et fonctionnalités inchangés. La mise en service proprement dite de S/4HANA a nécessité d’interrompre l’accès à Chorus du 27 avril au 12 mai 2024. Il s’agissait d’une opération complexe comportant des risques multiples.
 
@@ -669,7 +642,6 @@ Les lacunes qui persistent, en revanche, dans d’autres domaines rendent indisp
 [^21]: 21 Décret du 22 avril 2022 relatif au contrôle et à l’audit internes de l’État ; arrêté du 18 décembre 2018 relatif au cadre de référence interministériel du contrôle interne financier applicable aux contrôles internes budgétaire et comptable de l’État. 22 La norme ISA 315 définit le contrôle interne comme « le système dont la conception, la mise en place et le maintien sont assurés par les responsables de la gouvernance, la direction et d’autres membres du personnel et dont l’objet est de fournir une assurance raisonnable quant à la réalisation des objectifs de l’entité en ce qui concerne la fiabilité de son information financière, l’efficacité et l’efficience de ses activités et la conformité aux textes légaux et réglementaires applicables ».
 
 <!-- p. 33 -->
-<!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COMPTE RENDU DES VÉRIFICATIONS
 
@@ -695,7 +667,6 @@ La Cour a examiné la correcte intégration des comptes des Pouvoirs publics à 
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Afin d’apprécier l’organisation du système comptable et financier et la fiabilité des comptes des entités contrôlées par l’État, la Cour s’est appuyée sur les rapports des commissaires aux comptes de ces entités lorsqu’ils étaient disponibles, ainsi que sur les rapports des audits réalisés par la mission « risques et audits » de la DGFiP et par le contrôle général économique et financier (CGefi).
 
@@ -714,7 +685,6 @@ Conformément à la norme ISA 580 – « Déclarations écrites », la Cour a é
 Enfin, la Cour a examiné les événements significatifs intervenus entre le 31 décembre 2024 et le 9 avril 2025, date d’approbation du présent acte de certification par la chambre du conseil, afin de vérifier que, le cas échéant, leurs incidences ont été correctement traitées dans les comptes de l’État de l’exercice 2024.
 
 <!-- p. 35 -->
-<!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COMPTE RENDU DES VÉRIFICATIONS
 
@@ -746,14 +716,12 @@ Au terme des vérifications sur les comptes de l’exercice 2024, auront été c
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les anomalies détectées dans les comptes dont le montant individuel était inférieur à 300 M€ et qui n’avaient pas d’incidence significative de manière cumulée n’ont pas fait l’objet d’observations d’audit, mais ont néanmoins été signalées à la DGFiP en vue d’en obtenir la correction.
 
 Il en a été de même des désaccords déjà relevés les années précédentes pour lesquels la Cour n’a pas eu connaissance d’éléments nouveaux.
 
 <!-- p. 37 -->
-<!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Liste des abréviations
 
@@ -762,7 +730,6 @@ Agirc-Arrco... Association générale des institutions de retraite des cadres-
 Association pour le régime de retraite complémentaire des salariés CDC ............. Caisse des dépôts et consignations CGE .............. Compte général de l’État CJF ............... Code des juridictions financières DGFiP .......... Direction générale des finances publiques EDF .............. Électricité de France ISA ............... International Standards on Auditing LOLF ............ Loi organique relative aux lois de finances
 
 <!-- p. 39 -->
-<!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Annexes
 
@@ -770,14 +737,11 @@ Annexe n° 1 : résumé du CGE pour 2024 .......................................
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### Annexe n° 1 : résumé du CGE pour 2024
 
-###### Tableau n° 1 : bilan
-
 <!-- tableau id=p040-t234 pages=40 -->
-Tableau n° 1 : bilan
+- **Titre** : Tableau n° 1 : bilan
 
 | En M€ | 31/12/2024 › Brut | 31/12/2024 › Amortissement Dépréciations | 31/12/2024 › s Net | 31/12/2023 Retraité Net | Variation |
 | --- | --- | --- | --- | --- | --- |
@@ -832,7 +796,6 @@ Tableau n° 1 : bilan
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -843,7 +806,7 @@ ANNEXES
 En M€
 
 <!-- tableau id=p041-t207 pages=41 -->
-2024 2023 retraité Variation
+- **Titre** : 2024 2023 retraité Variation
 
 | Charges de personnel Achats, variations de stocks et prestations externes CHARGES DE FONCTIONNEMENT NETTES Dotations aux amortissements, aux provisions et aux dépréciations Autres charges de fonctionnement direct Total des charges de fonctionnement direct (I) Subventions pour charges de service public Autres charges de fonctionnement indirect Total des charges de fonctionnement indirect (II) Total des charges de fonctionnement (III = I + II) Ventes de produits et prestations de service Production stockée et immobilisée Reprises sur provisions et sur dépréciations Autres produits de fonctionnement Total des produits de fonctionnement (IV) | 174 964 32 592 67 599 9 867 285 022 36 595 662 37 257 322 280 3 569 144 55 695 26 060 85 468 | 164 157 10 808 32 050 542 63 534 4 065 9 305 562 269 046 15 977 36 121 474 582 80 36 702 555 305 748 16 532 3 532 37 139 5 58 530 -2 835 25 864 196 88 065 -2 597 |
 | --- | --- | --- |
@@ -869,10 +832,9 @@ En M€
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- tableau id=p042-t185 pages=42 -->
-En M€ 2024 2023 retraité Variation
+- **Titre** : En M€ 2024 2023 retraité Variation
 
 | Charges de fonctionnement nettes (V) Charges d'intervention nettes (VIII) Charges financières nettes (XI) | 236 812 171 099 39 163 | 217 683 19 129 194 413 -23 314 28 994 10 169 |
 | --- | --- | --- |
@@ -882,10 +844,8 @@ En M€ 2024 2023 retraité Variation
 | SOLDE DES OPÉRATIONS DE L'EXERCICE (XVI - XII) | -123 704 | -125 467 1 763 |
 <!-- /tableau -->
 
-###### Tableau n° 3 : principaux engagements hors bilan
-
 <!-- tableau id=p042-t309 pages=42 -->
-Tableau n° 3 : principaux engagements hors bilan
+- **Titre** : Tableau n° 3 : principaux engagements hors bilan
 
 | ENGAGEMENTS DONNÉS 31/12/2024 31/12/2023 Variation exprimés en M€ retraité | ENGAGEMENTS DONNÉS 31/12/2024 31/12/2023 Variation exprimés en M€ retraité | ENGAGEMENTS DONNÉS 31/12/2024 31/12/2023 Variation exprimés en M€ retraité | ENGAGEMENTS DONNÉS 31/12/2024 31/12/2023 Variation exprimés en M€ retraité |
 | --- | --- | --- | --- |
@@ -909,12 +869,11 @@ Tableau n° 3 : principaux engagements hors bilan
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- pied-page: Certification des comptes de l'État - exercice 2024 - avril 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
 <!-- tableau id=p043-t176 pages=43 -->
-43
+- **Titre** : 43
 
 | ENGAGEMENTS RECUS 31/12/2024 31/12/2023 Variation exprimés en M€ retraité | ENGAGEMENTS RECUS 31/12/2024 31/12/2023 Variation exprimés en M€ retraité | ENGAGEMENTS RECUS 31/12/2024 31/12/2023 Variation exprimés en M€ retraité | ENGAGEMENTS RECUS 31/12/2024 31/12/2023 Variation exprimés en M€ retraité |
 | --- | --- | --- | --- |
@@ -934,6 +893,6 @@ ANNEXES
 | Plus-values en report et sursis d'imposition | 24 800 | 19 000 | 5 800 |
 | Exit tax | 8 001 | 7 437 | 564 |
 | Garanties de l'Etat destinées à sécuriser les créances fiscales | 6 678 | 6 385 | 293 |
-<!-- /tableau -->
 
-Source : compte général de l’État pour 2024
+- **Source** : compte général de l’État pour 2024
+<!-- /tableau -->

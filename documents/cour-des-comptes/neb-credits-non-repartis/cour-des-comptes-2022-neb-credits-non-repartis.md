@@ -163,10 +163,8 @@ Différentes par leur finalité, les deux dotations de la mission font l’objet
 
 Avec 847,7 M€ en AE et 547,7 M€ en CP en LFI, le montant des crédits de la mission pour l’année 2022 a crû de manière importante par rapport à la LFI 2021 (+ 36 % en AE et + 70 % en CP) du fait de la forte hausse de la dotation du programme 551 (+ 225,2 M€ en AE et en CP, soit +113%).
 
-###### Tableau n° 1 : mission Crédits non répartis – programmation 2021 et 2022
-
 <!-- tableau id=p013-t402 pages=13 -->
-Tableau n° 1 :  mission Crédits non répartis – programmation 2021 et 2022
+- **Titre** : Tableau n° 1 :  mission Crédits non répartis – programmation 2021 et 2022
 
 | En M€ | + | PLF 2021 | LFI 2021 | PLF 2022 | LFI 2022 | Variation LFI 2021 – 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -176,9 +174,9 @@ Tableau n° 1 :  mission Crédits non répartis – programmation 2021 et 2022
 | › Prog. 552 | CP | 124 | 124 | 124 | 124 | 0 |
 | Total mission | AE | 622,5 | 622,5 | 747,7 | 847,7 | \+36 % |
 |  | CP | 322,5 | 322,5 | 447,7 | 547,7 | \+70 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 En conséquence, les montants ouverts en LFI pour 2022 ont atteint des niveaux inédits comme le montre le graphique ci-après.
 
@@ -509,14 +507,12 @@ La Cour réitère la recommandation de préciser, en annexe du projet de loi de 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-##### Annexe n° 1. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
-
 <!-- tableau id=p028-t128 pages=28 -->
-Annexe n° 1.  suivi des recommandations formulées au titre de l’exécution budgétaire 2021
+- **Titre** : Annexe n° 1.  suivi des recommandations formulées au titre de l’exécution budgétaire 2021
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2021 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
 | 1 | Préciser, en annexe du projet de loi de finances, les objectifs et les enjeux budgétaires des mesures de rémunération susceptibles d’être financées par le programme 551 (recommandation nouvelle). | Ces éléments font l'objet d'une présentation dans le cadre de la JPE du P551. | Malgré une amélioration dans le descriptif des mesures dans l’annexe au PLF pour 2023, les éléments contenus dans le projet annuel de performance du programme 551 restent succincts, en deçà des attentes formulées par la Cour dans sa recommandation. | Mise en œuvre incomplète |
 
-* Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
+- **Note** : * Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
 <!-- /tableau -->

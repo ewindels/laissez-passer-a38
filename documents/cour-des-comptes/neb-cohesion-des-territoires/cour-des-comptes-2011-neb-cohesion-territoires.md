@@ -179,10 +179,8 @@ A l’exception de l’action 4 «Rénovation urbaine et amélioration du cadre 
 
 ### pour 2011
 
-##### La mission Ville et logement en LFI pour 2011(en €)
-
 <!-- tableau id=p012-t601 pages=12-13 -->
-La mission Ville et logement en LFI pour 2011(en €)
+- **Titre** : La mission Ville et logement en LFI pour 2011(en €)
 
 | Programmes | AE | CP |
 | --- | --- | --- |
@@ -216,10 +214,8 @@ La mission conserve un volume et une répartition habituels. Le programme 147 - 
 
 L’exécution des crédits de la mission en 2011 s’est effectuée comme suit :
 
-##### Aperçu général de l’exécution en 2011 (en M€)
-
 <!-- tableau id=p013-t488 pages=13 -->
-Aperçu général de l’exécution en 2011 (en M€)
+- **Titre** : Aperçu général de l’exécution en 2011 (en M€)
 
 | Programmes | LFI AE CP | LFI AE CP | Crédits ouverts AE CP | Crédits ouverts AE CP | Dépenses AE CP | Dépenses AE CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -228,9 +224,9 @@ Aperçu général de l’exécution en 2011 (en M€)
 | 135 | 541,97 | 501,97 | 520,30 | 593,15 | 440,31 | 567,91 |
 | 147 | 624,26 | 624,31 | 581,83 | 588,29 | 559,15 | 570,52 |
 | Mission | 7671,79 | 7631,84 | 7944,90 | 8025,80 | 7802,79 | 7943,19 |
-<!-- /tableau -->
 
-Source : Cour des comptes / direction du Budget (exécution brute)
+- **Source** : Cour des comptes / direction du Budget (exécution brute)
+<!-- /tableau -->
 
 Les crédits ouverts du programme 177 excédent de 95,2 M€ (7,9 %) les crédits de la LFI en AE et de 96,23 M€ en CP (7,99 %). Ces crédits ont été pour partie reportés à hauteur de 30 M€ sur 39,5 M€ non consommés, leur ouverture étant tardive. Les crédits ouverts du programme 109 sont supérieurs de 4,6 % aux crédits de la LFI et ils ont été presque intégralement consommés à 3 000 € près.
 
@@ -245,10 +241,8 @@ Les crédits non consommés atteignent 142,10 M€ en AE et 82,62 M€ en CP et 
 
 Les évolutions entre 2010 et 2011 en exécution se caractérisent par une diminution des dépenses de la mission.
 
-##### Evolution 2010-2011 de l’exécution de la mission (M€)
-
 <!-- tableau id=p014-t372 pages=14 -->
-Evolution 2010-2011 de l’exécution de la mission (M€)
+- **Titre** : Evolution 2010-2011 de l’exécution de la mission (M€)
 
 |  | 2010 › AE | 2010 › CP | 2011 › AE | 2011 › CP |
 | --- | --- | --- | --- | --- |
@@ -257,9 +251,9 @@ Evolution 2010-2011 de l’exécution de la mission (M€)
 | P.135 | 719,28 | 656,10 | 440,31 | 567,91 |
 | P.147 | 641,09 | 632,13 | 559,15 | 570,52 |
 | Mission | 8 206,73 | 8 134,37 | 7 802,80 | 7 943,19 |
-<!-- /tableau -->
 
-Source : Cour des comptes (exécution 2011 brute)
+- **Source** : Cour des comptes (exécution 2011 brute)
+<!-- /tableau -->
 
 ### B - LA PROGRAMMATION DES CREDITS
 
@@ -272,10 +266,8 @@ Peu de changements de périmètres sont intervenus entre 2010 et 2011, comme on 
 <!-- p. 15 -->
 <!-- entete-page: 15 -->
 
-##### Evolution des masses budgétaires en LFI
-
 <!-- tableau id=p015-t221 pages=15 -->
-Evolution des masses budgétaires en LFI
+- **Titre** : Evolution des masses budgétaires en LFI
 
 | Années/ Programm es | LFI 2010 › AE | LFI 2010 › CP | LFI 2011 › AE | LFI 2011 › CP | LFI 2012 › AE | LFI 2012 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -284,9 +276,9 @@ Evolution des masses budgétaires en LFI
 | P. 135 | 510,82 | 629,63 | 541,97 | 501,97 | 496,13, | 359,85 |
 | P. 147 | 716,64 | 704,84 | 624,26 | 624,31 | 527,44 | 539,98 |
 | Total mission | 7 698,9 | 7 806,01 | 7 671,78 | 7 631,83 | 7 720,03 | 7 596,29 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après NEB 2010, LFI 2012
+- **Source** : Cour des comptes d’après NEB 2010, LFI 2012
+<!-- /tableau -->
 
 Les crédits initiaux de la mission augmentent en AE entre 2010 et 2012 et en CP entre 2011 et 2012. Le programme 177 est stabilisé, les programmes 135 et 147 continuent à diminuer en volume, tandis que le programme 109 en légère baisse en 2011 est rebasé en 2012.
 
@@ -324,10 +316,8 @@ Pour le programme 177, l’examen de soutenabilité a été renvoyé à l’avis
 
 Ces dépenses s’élèvent à 7,802  Md€ en AE et à 7,943 Md€ en CP pour la mission.
 
-##### Résultats d’exécution de la mission Ville et logement
-
 <!-- tableau id=p017-t357 pages=17 -->
-Résultats d’exécution de la mission Ville et logement
+- **Titre** : Résultats d’exécution de la mission Ville et logement
 
 | M€ AE | LFI | Report | LFR | Mouv adm. | FDC | Crédits ouverts | Exécution | Non-Conso mmés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -363,10 +353,8 @@ Pour les programmes logement (109 et 135), l’exercice 2011 n’a pas été mar
 
 Les dépenses de la mission sont en diminution globalement et pour tous les programmes, de manière plus sensible en CP qu’en AE.
 
-##### Evolution des dépenses 2010-2011 M€
-
 <!-- tableau id=p018-t434 pages=18 -->
-Evolution des dépenses 2010-2011 M€
+- **Titre** : Evolution des dépenses 2010-2011 M€
 
 | Mission AE | Exécution 2010 | Exécution 2011 | Comparaison |
 | --- | --- | --- | --- |
@@ -484,18 +472,16 @@ Les crédits attribués aux programmes de la mission ne résultent pas directeme
 
 La programmation budgétaire pluriannuelle de la mission était la suivante pour les années 2009 à 2011 :
 
-##### Programmation budgétaire de la mission 2009-2011
-
 <!-- tableau id=p023-t567 pages=23 -->
-Programmation budgétaire de la mission 2009-2011
+- **Titre** : Programmation budgétaire de la mission 2009-2011
 
 | Md€ | LFI 2009-LPFP plafonds alloués pour 2009 | LPFP - plafonds alloués pour 2010 | LPFP - plafonds alloués pour 2011 |
 | --- | --- | --- | --- |
 | Plafond des AE | 7,63 | 7,30 | 7,28 |
 | Plafond des CP | 7,66 | 7,53 | 7,37 |
-<!-- /tableau -->
 
-Source : LFI-LPFP
+- **Source** : LFI-LPFP
+<!-- /tableau -->
 
 [^14]: 14 S’agissant de la fiabilité des données transmises, il convient de souligner que le ministère ne disposant pas d’une application métier, la collecte des informations s’effectue sur une base purement déclarative.
 
@@ -508,10 +494,8 @@ La programmation pour les années 2011 à 2013 comprend un plafond global de dé
 
 La mission est caractérisée par des dépassements du triennal.
 
-##### Evolution des dépenses 2009-2011 M€
-
 <!-- tableau id=p024-t345 pages=24 -->
-Evolution des dépenses 2009-2011 M€
+- **Titre** : Evolution des dépenses 2009-2011 M€
 
 | Mission AE | Exécution 2009 | Exécution 2010 | Exécution 2011 |
 | --- | --- | --- | --- |
@@ -526,9 +510,9 @@ Evolution des dépenses 2009-2011 M€
 | › P. 135 | 648,69 | 656,11 | 567,91 |
 | › P. 147 | 788,39 | 632,13 | 570,52 |
 | Total | 8 236,37 | 8 134,37 | 7 943,19 |
-<!-- /tableau -->
 
-Source : Cour des comptes – direction du Budget.
+- **Source** : Cour des comptes – direction du Budget.
+<!-- /tableau -->
 
 Au-delà de la trajectoire générale suivie par la mission, les évolutions par programme sont diverses, le plus massif, le programme 109, ayant suscité les dépassements les plus significatifs.
 
@@ -545,10 +529,8 @@ Dans le programme 177, un ajustement intervient entre 2011 et 201017. Pour le pr
 
 En synthèse, les évolutions entre la programmation pluriannuelle et les réalisations constatées sont présentées dans le tableau ci-après :
 
-##### Programmation et mise en œuvre 2009-2011
-
 <!-- tableau id=p025-t469 pages=25 -->
-Programmation et mise en œuvre 2009-2011
+- **Titre** : Programmation et mise en œuvre 2009-2011
 
 | Md€ AE | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- |
@@ -556,9 +538,9 @@ Programmation et mise en œuvre 2009-2011
 | Crédits ouverts | 8,42 | 8,24 | 7,74 |
 | › Exécution | 8,29 | 8,20 | 7,80 |
 | › Ecart exécution/plafond | 0,66 | 0,9 | 0,52 |
-<!-- /tableau -->
 
-Source : Cour des comptes hors Grand emprunt (impact de 0,5 Md€ en AE=CP 2010)
+- **Source** : Cour des comptes hors Grand emprunt (impact de 0,5 Md€ en AE=CP 2010)
+<!-- /tableau -->
 
 [^16]: 16 Les estimations convergentes des ministères chargé du budget et chargé du logement prévoyaient que le coût de cette indexation devait être en partie compensé par une augmentation des recettes provenant des employeurs. 17 La loi de finances initiale pour 2010 a été complétée par des reports de crédits (2,9M€) et des ouvertures de crédits en décret d’avance (110 M€) et dans la dernière loi de finances rectificative (83,5 M€).
 
@@ -567,10 +549,8 @@ Source : Cour des comptes hors Grand emprunt (impact de 0,5 Md€ en AE=CP 2010)
 
 En incluant en 2010 le programme 331 (grand emprunt), les crédits ouverts et l’exécution sont augmentés de 0,5 Md€ (8,74 Md€ et 8,70 Md€), l’écart est de 1,4 Md€.
 
-##### Programmation et mise en œuvre 2009-2011
-
 <!-- tableau id=p026-t234 pages=26 -->
-Programmation et mise en œuvre 2009-2011
+- **Titre** : Programmation et mise en œuvre 2009-2011
 
 | Md€ CP | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- |
@@ -578,18 +558,16 @@ Programmation et mise en œuvre 2009-2011
 | Crédits ouverts | 8,36 | 8,30 | 8,02 |
 | › Exécuté | 8,23 | 8,13 | 7,94 |
 | › Ecart | 0,57 | 0,6 | 0,57 |
-<!-- /tableau -->
 
-Source : Cour des comptes, sans grand emprunt de 2010
+- **Source** : Cour des comptes, sans grand emprunt de 2010
+<!-- /tableau -->
 
 #### 2 - Situation de l’exercice 2011
 
 Dans le triennal 2011-2013, l’année 2011 est ainsi programmée
 
-##### Evolution des crédits programmés 2011-2013
-
 <!-- tableau id=p026-t405 pages=26 -->
-Evolution des crédits programmés 2011-2013
+- **Titre** : Evolution des crédits programmés 2011-2013
 
 | Md€ | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- |
@@ -599,10 +577,8 @@ Evolution des crédits programmés 2011-2013
 
 L’exécution budgétaire a été la suivante sur 2011 :
 
-##### Programmation et mise en œuvre en 2011
-
 <!-- tableau id=p026-t493 pages=26-27 -->
-Programmation et mise en œuvre en 2011
+- **Titre** : Programmation et mise en œuvre en 2011
 
 | Md€ en AE | LFI pour 2011 | LPFP 2012 | LPFP 2013 |
 | --- | --- | --- | --- |
@@ -646,7 +622,7 @@ Dans le programme 147, l’écart entre les crédits LFI 2011 et les dépenses 2
 <!-- p. 29 -->
 
 <!-- tableau id=p029-t164 pages=29 -->
-MISSION VILLE ET LOGEMENT 29 Exécution des crédits de 2007 à 2011 (y compris fonds de concours sauf 2011) - AE en €
+- **Titre** : MISSION VILLE ET LOGEMENT 29 Exécution des crédits de 2007 à 2011 (y compris fonds de concours sauf 2011) - AE en €
 
 | AE en € | + | Exécution 2007 | Exécution 2008 | Exécution 2009 | Exécution 2010 | Exécution 2011 | Evolution 2007-2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -659,7 +635,7 @@ MISSION VILLE ET LOGEMENT 29 Exécution des crédits de 2007 à 2011 (y compris 
 <!-- p. 30 -->
 
 <!-- tableau id=p030-t145 pages=30 -->
-30 COUR DES COMPTES
+- **Titre** : 30 COUR DES COMPTES
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -677,7 +653,7 @@ MISSION VILLE ET LOGEMENT 29 Exécution des crédits de 2007 à 2011 (y compris 
 <!-- p. 31 -->
 
 <!-- tableau id=p031-t164 pages=31 -->
-MISSION VILLE ET LOGEMENT 31 Exécution des crédits de 2007 à 2011 (dont fonds de concours) - Crédits de paiement en €
+- **Titre** : MISSION VILLE ET LOGEMENT 31 Exécution des crédits de 2007 à 2011 (dont fonds de concours) - Crédits de paiement en €
 
 | CP en € › Programme 177 | CP en € › Titre 2 | Exécution 2007 | Exécution 2008 | Exécution 2009 | Exécution 2010 | Exécution 2011 | Evolution 2007-2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -694,7 +670,7 @@ MISSION VILLE ET LOGEMENT 31 Exécution des crédits de 2007 à 2011 (dont fonds
 <!-- p. 32 -->
 
 <!-- tableau id=p032-t145 pages=32 -->
-32 COUR DES COMPTES
+- **Titre** : 32 COUR DES COMPTES
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -828,10 +804,8 @@ Dans le programme 147, le taux de mise en réserve appliqué aux subventions des
 
 Deux contrats d’objectifs et de performance (et non de moyens) ont été signés entre l’ANRU et l’Etat le 14 février 2011 et entre l’ACSé et l’Etat le 14 octobre 2010, à échéance 2013.
 
-##### Evolution des subventions aux opérateurs 2007-2011 (CP)
-
 <!-- tableau id=p040-t276 pages=40 -->
-Evolution des subventions aux opérateurs 2007-2011 (CP)
+- **Titre** : Evolution des subventions aux opérateurs 2007-2011 (CP)
 
 | Opérateurs M€ | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -843,9 +817,9 @@ Evolution des subventions aux opérateurs 2007-2011 (CP)
 | SGP |  |  |  |  | 0 |
 | ANAH (SCSP) | 5,82 | 5,76 | 5,96 | 4,22 | 4,00 |
 | IFCASS (SCSP) | 1,67 | 1,67 | 1,67 | 1,67 | 0,84 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ## IV - LES RECOMMANDATIONS DE LA
 

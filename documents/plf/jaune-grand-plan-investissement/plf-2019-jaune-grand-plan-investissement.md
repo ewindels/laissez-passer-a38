@@ -179,7 +179,7 @@ Conformément aux orientations de la circulaire du 3 janvier 2018 relative à la
 | ›› − Initiative 24 : Accélérer la transition numérique du système de cohésion sociale | MSS | MSS | MSS, MACP, PM |
 | ›› − Initiative 25 : Développer les maisons de santé | MSS | MSS |  |
 
-* MCT : ministère de la cohésion des territoires ; MAA : ministère de l’agriculture et de l’alimentation ; MACP : ministère de l’action et des comptes publics ; MEN : ministère de l’éducation nationale ; MESRI : ministère de l’enseignement supérieur, de la recherche et de l’innovation ; MTES : ministère de la transition écologique et solidaire ; PM : Premier ministre ; MT : ministère du travail ; MEF : ministère de l’économie et des finances ; SENUM : sercrétaire d’État auprès du Premier ministre, chargé du numérique ; MSS : ministère des solidarités et de la santé ; MI : ministère de l’intérieur ; MOM : ministère de l’outre-me ; MA : ministère des armées.
+- **Note** : * MCT : ministère de la cohésion des territoires ; MAA : ministère de l’agriculture et de l’alimentation ; MACP : ministère de l’action et des comptes publics ; MEN : ministère de l’éducation nationale ; MESRI : ministère de l’enseignement supérieur, de la recherche et de l’innovation ; MTES : ministère de la transition écologique et solidaire ; PM : Premier ministre ; MT : ministère du travail ; MEF : ministère de l’économie et des finances ; SENUM : sercrétaire d’État auprès du Premier ministre, chargé du numérique ; MSS : ministère des solidarités et de la santé ; MI : ministère de l’intérieur ; MOM : ministère de l’outre-me ; MA : ministère des armées.
 <!-- /tableau -->
 
 <!-- p. 10 -->
@@ -259,10 +259,8 @@ Le placement sur un compte au Trésor permet d’assurer un rendement certain sa
 
 ## 1. Mission « Action et transformations publiques »
 
-#### (en millions d’euros)
-
 <!-- tableau id=p015-t161 pages=15 lignes=AE|CP -->
-(en millions d’euros)
+- **Titre** : (en millions d’euros)
 
 | Initiative / Action GPI |  | 2018 Exécution au 30 juin 2018 | 2019 |
 | --- | --- | --- | --- |
@@ -295,7 +293,7 @@ Enfin, en cohérence avec le principe général de ré-allocation des crédits d
 ### 1.1. Programme « Rénovation des cités administratives et autres sites domaniaux multi-occupants » (348)
 
 <!-- tableau id=p016-t174 pages=16 -->
-L’action 348-11, « Études », du programme 348 porte les crédits suivants au titre du Grand plan d’investissement.
+- **Titre** : L’action 348-11, « Études », du programme 348 porte les crédits suivants au titre du Grand plan d’investissement.
 
 | Contribution au Grand Plan d’Investissement | 2018 (au 30 juin 2018, €) › Titre 2 | 2018 (au 30 juin 2018, €) › Hors Titre 2 | 2018 (au 30 juin 2018, €) › Total | 2019 (€) › Titre 2 | 2019 (€) › Hors Titre 2 | 2019 (€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -329,7 +327,7 @@ L'ensemble des crédits de l'action 13 contribue au grand plan d'investissement.
 ### 1.2. Programme « Fonds pour la transformation de l'action publique » (349)
 
 <!-- tableau id=p017-t188 pages=17 -->
-L’action 349-01, « Fonds pour la transformation de l’action publique », du programme 349 porte les crédits suivants au titre du Grand plan d’investissement.
+- **Titre** : L’action 349-01, « Fonds pour la transformation de l’action publique », du programme 349 porte les crédits suivants au titre du Grand plan d’investissement.
 
 | Contribution au Grand Plan d’Investissement | 2018 (au 30 juin 2018, €) › Titre 2 | 2018 (au 30 juin 2018, €) › Hors Titre 2 | 2018 (au 30 juin 2018, €) › Total | 2019 (€) › Titre 2 | 2019 (€) › Hors Titre 2 | 2019 (€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -342,7 +340,7 @@ L’ensemble des crédits du programme « Fonds pour la transformation publique 
 ### 1.3. Programme « Fonds d'accompagnement interministériel Ressources humaines » (351)
 
 <!-- tableau id=p017-t464 pages=17 -->
-L’action 351-01, « Accompagnement interministériel Ressources humaines », du programme 351 porte les crédits suivants au titre du Grand plan d’investissement.
+- **Titre** : L’action 351-01, « Accompagnement interministériel Ressources humaines », du programme 351 porte les crédits suivants au titre du Grand plan d’investissement.
 
 | Contribution au Grand Plan d’Investissement | 2018 (au 30 juin 2018, €) › Titre 2 | 2018 (au 30 juin 2018, €) › Hors Titre 2 | 2018 (au 30 juin 2018, €) › Total | 2019 (€) › Titre 2 | 2019 (€) › Hors Titre 2 | 2019 (€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -357,10 +355,8 @@ L’ensemble des crédits de l’action Accompagnement interministériel « Ress
 
 ## 2. Mission « Agriculture, alimentation, forêt et affaires rurales »
 
-#### (en millions d’euros)
-
 <!-- tableau id=p018-t161 pages=18 lignes=AE|CP -->
-(en millions d’euros)
+- **Titre** : (en millions d’euros)
 
 | Initiative / Action GPI |  | 2018 Exécution au 30 juin 2018 | 2019 |
 | --- | --- | --- | --- |
@@ -401,7 +397,7 @@ Conformément aux arbitrages du Gouvernement, une partie du reliquat de la provi
 ### 2.1. Programme « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture » (149)
 
 <!-- tableau id=p019-t518 pages=19 -->
-L’action 149-21, « Adaptation des filières à l'évolution des marchés », du programme 149 porte les crédits suivants au titre du Grand plan d’investissement.
+- **Titre** : L’action 149-21, « Adaptation des filières à l'évolution des marchés », du programme 149 porte les crédits suivants au titre du Grand plan d’investissement.
 
 | Contribution au Grand Plan d’Investissement | 2018 (au 30 juin 2018, €) › Titre 2 | 2018 (au 30 juin 2018, €) › Hors Titre 2 | 2018 (au 30 juin 2018, €) › Total | 2019 (€) › Titre 2 | 2019 (€) › Hors Titre 2 | 2019 (€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -415,7 +411,7 @@ Marque du soutien aux investissements structurants dans les filières que prévo
 <!-- entete-page: 20 Grand plan d’investissement INVENTAIRE DES CRÉDITS 2019 PLF 2019 -->
 
 <!-- tableau id=p020-t152 pages=20 -->
-L’action 149-23, « Appui au renouvellement et à la modernisation des exploitations agricoles », du programme 149 porte les crédits suivants au titre du Grand plan d’investissement.
+- **Titre** : L’action 149-23, « Appui au renouvellement et à la modernisation des exploitations agricoles », du programme 149 porte les crédits suivants au titre du Grand plan d’investissement.
 
 | Contribution au Grand Plan d’Investissement | 2018 (au 30 juin 2018, €) › Titre 2 | 2018 (au 30 juin 2018, €) › Hors Titre 2 | 2018 (au 30 juin 2018, €) › Total | 2019 (€) › Titre 2 | 2019 (€) › Hors Titre 2 | 2019 (€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -441,7 +437,7 @@ Le volet agricole du Grand plan d'investissement apporte un soutien au changemen
 <!-- entete-page: PLF 2019 INVENTAIRE DES CRÉDITS 2019 Grand plan d’investissement 21 -->
 
 <!-- tableau id=p021-t152 pages=21 -->
-L’action 149-26, « Gestion durable de la forêt et développement de la filière bois », du programme 149 porte les crédits suivants au titre du Grand plan d’investissement.
+- **Titre** : L’action 149-26, « Gestion durable de la forêt et développement de la filière bois », du programme 149 porte les crédits suivants au titre du Grand plan d’investissement.
 
 | Contribution au Grand Plan d’Investissement | 2018 (au 30 juin 2018, €) › Titre 2 | 2018 (au 30 juin 2018, €) › Hors Titre 2 | 2018 (au 30 juin 2018, €) › Total | 2019 (€) › Titre 2 | 2019 (€) › Hors Titre 2 | 2019 (€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -456,10 +452,8 @@ Dans son axe de transformation de l'amont forestier, le volet agricole du Grand 
 
 ## 3. Mission « Cohésion des territoires »
 
-#### (en millions d’euros)
-
 <!-- tableau id=p022-t161 pages=22 -->
-(en millions d’euros)
+- **Titre** : (en millions d’euros)
 
 | Initiative / Action GPI | 2018 › Exécution | 2019 |
 | --- | --- | --- |
@@ -483,7 +477,7 @@ Au total, ces financements permettront à l’ANAH, via son programme « Habiter
 ### 3.1. Programme « Urbanisme, territoires et amélioration de l'habitat » (135)
 
 <!-- tableau id=p022-t600 pages=22 -->
-L’action 135-04, « Réglementation, politique technique et qualité de la construction», du programme 135 porte les crédits suivants au titre du Grand plan d’investissement.
+- **Titre** : L’action 135-04, « Réglementation, politique technique et qualité de la construction», du programme 135 porte les crédits suivants au titre du Grand plan d’investissement.
 
 | Contribution au Grand Plan d’Investissement | 2018 (au 30 juin 2018, €) › Titre 2 | 2018 (au 30 juin 2018, €) › Hors Titre 2 | 2018 (au 30 juin 2018, €) › Total | 2019 (€) › Titre 2 | 2019 (€) › Hors Titre 2 | 2019 (€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -496,10 +490,8 @@ L’action 135-04, « Réglementation, politique technique et qualité de la con
 
 ## 4. Mission « Écologie, développement et mobilité durables »
 
-#### (en millions d’euros)
-
 <!-- tableau id=p023-t161 pages=23 lignes=AE|CP -->
-(en millions d’euros)
+- **Titre** : (en millions d’euros)
 
 | Initiative / Action GPI |  | 2018 Exécution au 30 juin 2018 | 2019 |
 | --- | --- | --- | --- |
@@ -527,7 +519,7 @@ L’action 135-04, « Réglementation, politique technique et qualité de la con
 ### 4.1. Programme « Infrastructures et services de transports » (203)
 
 <!-- tableau id=p024-t175 pages=24 -->
-L’action 203-04, « Routes - Entretien », du programme 203 porte les crédits suivants au titre du Grand plan d’investissement.
+- **Titre** : L’action 203-04, « Routes - Entretien », du programme 203 porte les crédits suivants au titre du Grand plan d’investissement.
 
 | Contribution au Grand Plan d’Investissement | 2018 (au 30 juin 2018, €) › Titre 2 | 2018 (au 30 juin 2018, €) › Hors Titre 2 | 2018 (au 30 juin 2018, €) › Total | 2019 (€) › Titre 2 | 2019 (€) › Hors Titre 2 | 2019 (€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -551,7 +543,7 @@ Ces investissements sont financés par l’ensemble des ressources du gestionnai
 ### 4.2. Programme « Prévention des risques » (181)
 
 <!-- tableau id=p024-t656 pages=24 -->
-L’action 181-12, « Agence de l'environnement et de la maîtrise de l'énergie (ADEME) », du programme 181 porte les crédits suivants au titre du Grand plan d’investissement.
+- **Titre** : L’action 181-12, « Agence de l'environnement et de la maîtrise de l'énergie (ADEME) », du programme 181 porte les crédits suivants au titre du Grand plan d’investissement.
 
 | Contribution au Grand Plan d’Investissement | 2018 (au 30 juin 2018, €) › Titre 2 | 2018 (au 30 juin 2018, €) › Hors Titre 2 | 2018 (au 30 juin 2018, €) › Total | 2019 (€) › Titre 2 | 2019 (€) › Hors Titre 2 | 2019 (€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -571,10 +563,8 @@ Le grand plan d'investissement viendra en soutien des fonds de l'ADEME, en parti
 
 ## 5. Mission « Économie »
 
-#### (en millions d’euros)
-
 <!-- tableau id=p026-t161 pages=26 -->
-(en millions d’euros)
+- **Titre** : (en millions d’euros)
 
 | Initiative / Action GPI | 2018 › Exécution | 2019 |
 | --- | --- | --- |
@@ -594,7 +584,7 @@ Le Grand plan d’investissement (Initiative 19) poursuit le soutien au déploie
 ### 5.1. Programme « Plan "France Très haut débit" » (343)
 
 <!-- tableau id=p026-t543 pages=26 -->
-L’action 343-01, « Réseaux d'initiative publique», du programme 343 porte les crédits suivants au titre du Grand plan d’investissement.
+- **Titre** : L’action 343-01, « Réseaux d'initiative publique», du programme 343 porte les crédits suivants au titre du Grand plan d’investissement.
 
 | Contribution au Grand Plan d’Investissement | 2018 (au 30 juin 2018, €) › Titre 2 | 2018 (au 30 juin 2018, €) › Hors Titre 2 | 2018 (au 30 juin 2018, €) › Total | 2019 (€) › Titre 2 | 2019 (€) › Hors Titre 2 | 2019 (€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -623,10 +613,8 @@ Le Grand plan d’investissement intègre le PIA 3, doté de 10 milliards d’eu
 
 ## 7. Mission « Justice »
 
-#### (en millions d’euros)
-
 <!-- tableau id=p028-t161 pages=28 -->
-(en millions d’euros)
+- **Titre** : (en millions d’euros)
 
 | Initiative / Action GPI | 2018 › Exécution | 2019 |
 | --- | --- | --- |
@@ -645,7 +633,7 @@ Le plan de transformation numérique du ministère de la justice a été initié
 ### 7.1. Programme « Conduite et pilotage de la politique de la justice » (310)
 
 <!-- tableau id=p028-t482 pages=28 -->
-L’action 310-09, « Action informatique ministérielle », du programme 310 porte les crédits suivants au titre du Grand plan d’investissement.
+- **Titre** : L’action 310-09, « Action informatique ministérielle », du programme 310 porte les crédits suivants au titre du Grand plan d’investissement.
 
 | Contribution au Grand Plan d’Investissement | 2018 (au 30 juin 2018, €) › Titre 2 | 2018 (au 30 juin 2018, €) › Hors Titre 2 | 2018 (au 30 juin 2018, €) › Total | 2019 (€) › Titre 2 | 2019 (€) › Hors Titre 2 | 2019 (€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -660,10 +648,8 @@ L’action 310-09, « Action informatique ministérielle », du programme 310 po
 
 ## 8. Mission « Recherche et enseignement supérieur »
 
-#### (en millions d’euros)
-
 <!-- tableau id=p029-t161 pages=29 -->
-(en millions d’euros)
+- **Titre** : (en millions d’euros)
 
 | Initiative / Action GPI | 2018 › Exécution | 2019 |
 | --- | --- | --- |
@@ -682,7 +668,7 @@ L’action 14 du Programme 190 « Recherche dans le domaine de l’aéronautique
 ### 8.1. Programme « Recherche dans les domaines de l'énergie, du développement et de la mobilité durables » (190)
 
 <!-- tableau id=p029-t582 pages=29 -->
-L’action 190-14, « Recherche et développement dans le domaine de l'aéronautique civile», du programme 190 porte les crédits suivants au titre du Grand plan d’investissement.
+- **Titre** : L’action 190-14, « Recherche et développement dans le domaine de l'aéronautique civile», du programme 190 porte les crédits suivants au titre du Grand plan d’investissement.
 
 | Contribution au Grand Plan d’Investissement | 2018 (au 30 juin 2018, €) › Titre 2 | 2018 (au 30 juin 2018, €) › Hors Titre 2 | 2018 (au 30 juin 2018, €) › Total | 2019 (€) › Titre 2 | 2019 (€) › Hors Titre 2 | 2019 (€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -697,10 +683,8 @@ L’action 190-14, « Recherche et développement dans le domaine de l'aéronaut
 
 ## 9. Mission « Relations avec les collectivités territoriales »
 
-#### (en millions d’euros)
-
 <!-- tableau id=p030-t161 pages=30 -->
-(en millions d’euros)
+- **Titre** : (en millions d’euros)
 
 | Initiative / Action GPI | 2018 › Exécution | 2019 |
 | --- | --- | --- |
@@ -723,7 +707,7 @@ Comme en 2018, 200 M€ de la dotation de soutien à l'investissement local (DSI
 ### 9.1. Programme « Concours financiers aux collectivités territoriales et à leurs groupements » (119)
 
 <!-- tableau id=p030-t704 pages=30 -->
-L’action 119-01, « Soutien aux projets des communes et groupements de communes », du programme 119 porte les crédits suivants au titre du Grand plan d’investissement.
+- **Titre** : L’action 119-01, « Soutien aux projets des communes et groupements de communes », du programme 119 porte les crédits suivants au titre du Grand plan d’investissement.
 
 | Contribution au Grand Plan d’Investissement | 2018 (au 30 juin 2018, €) › Titre 2 | 2018 (au 30 juin 2018, €) › Hors Titre 2 | 2018 (au 30 juin 2018, €) › Total | 2019 (€) › Titre 2 | 2019 (€) › Hors Titre 2 | 2019 (€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -736,10 +720,8 @@ L’action 119-01, « Soutien aux projets des communes et groupements de commune
 
 ## 10. Mission « Travail et emploi »
 
-#### (en millions d’euros)
-
 <!-- tableau id=p031-t161 pages=31 -->
-(en millions d’euros)
+- **Titre** : (en millions d’euros)
 
 | Initiative / Action GPI | 2018 › Exécution | 2019 |
 | --- | --- | --- |
@@ -777,7 +759,7 @@ Aussi, l’année 2019 doit constituer l’année de la pleine montée en charge
 ### 10.1. Programme « Accès et retour à l'emploi » (102)
 
 <!-- tableau id=p032-t661 pages=32 -->
-L’action 102-03, « Plan d'investissement des compétences », du programme 102 porte les crédits suivants au titre du Grand plan d’investissement.
+- **Titre** : L’action 102-03, « Plan d'investissement des compétences », du programme 102 porte les crédits suivants au titre du Grand plan d’investissement.
 
 | Contribution au Grand Plan d’Investissement | 2018 (au 30 juin 2018, €) › Titre 2 | 2018 (au 30 juin 2018, €) › Hors Titre 2 | 2018 (au 30 juin 2018, €) › Total | 2019 (€) › Titre 2 | 2019 (€) › Hors Titre 2 | 2019 (€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -793,7 +775,7 @@ Le Plan d’investissement dans les compétences (PIC), application du Grand pla
 ### 10.2. Programme « Accompagnement des mutations économiques et développement de l'emploi » (103)
 
 <!-- tableau id=p033-t324 pages=33 -->
-L’action 103-04, « Plan d'investissement des compétences », du programme 103 porte les crédits suivants au titre du Grand plan d’investissement.
+- **Titre** : L’action 103-04, « Plan d'investissement des compétences », du programme 103 porte les crédits suivants au titre du Grand plan d’investissement.
 
 | Contribution au Grand Plan d’Investissement | 2018 (au 30 juin 2018, €) › Titre 2 | 2018 (au 30 juin 2018, €) › Hors Titre 2 | 2018 (au 30 juin 2018, €) › Total | 2019 (€) › Titre 2 | 2019 (€) › Hors Titre 2 | 2019 (€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -806,7 +788,7 @@ Le programme 103 contribue au Grand plan d’investissement par le biais du Plan
 ### 10.3.Programme « Conception, gestion et évaluation des politiques de l'emploi et du travail » (155)
 
 <!-- tableau id=p033-t701 pages=33 -->
-L’action 155-08, « Fonctionnement des services », du programme 155 porte les crédits suivants au titre du Grand plan d’investissement.
+- **Titre** : L’action 155-08, « Fonctionnement des services », du programme 155 porte les crédits suivants au titre du Grand plan d’investissement.
 
 | Contribution au Grand Plan d’Investissement | 2018 (au 30 juin 2018, €) › Titre 2 | 2018 (au 30 juin 2018, €) › Hors Titre 2 | 2018 (au 30 juin 2018, €) › Total | 2019 (€) › Titre 2 | 2019 (€) › Hors Titre 2 | 2019 (€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -849,7 +831,7 @@ L’action 12 contribue à hauteur de 6,39 M€ et autorisations d’engagement 
 <!-- entete-page: PLF 2019 INVENTAIRE DES CRÉDITS 2019 Grand plan d’investissement 35 -->
 
 <!-- tableau id=p035-t152 pages=35 -->
-L’action 155-15, « Études, statistiques évaluation et recherche », du programme 155 porte les crédits suivants au titre du Grand plan d’investissement.
+- **Titre** : L’action 155-15, « Études, statistiques évaluation et recherche », du programme 155 porte les crédits suivants au titre du Grand plan d’investissement.
 
 | Contribution au Grand Plan d’Investissement | 2018 (au 30 juin 2018, €) › Titre 2 | 2018 (au 30 juin 2018, €) › Hors Titre 2 | 2018 (au 30 juin 2018, €) › Total | 2019 (€) › Titre 2 | 2019 (€) › Hors Titre 2 | 2019 (€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -864,10 +846,8 @@ Le programme 155 accompagne le déploiement du Plan d’investissement des comp�
 
 ## 11. Mission « Aides à l'acquisition de véhicules propres »
 
-#### (en millions d’euros)
-
 <!-- tableau id=p036-t161 pages=36 -->
-(en millions d’euros)
+- **Titre** : (en millions d’euros)
 
 | Initiative / Action GPI | 2018 › Exécution | 2019 |
 | --- | --- | --- |
@@ -889,7 +869,7 @@ Le secteur des transports est responsable du tiers des émissions de gaz à effe
 ### 11.1. Programme « Contribution au financement de l'attribution d'aides au retrait de véhicules polluants » (792)
 
 <!-- tableau id=p037-t186 pages=37 -->
-L’action 792-01, « Contribution au financement de l'attribution d'aides au retrait de véhicules polluants », du programme 792 porte les crédits suivants au titre du Grand plan d’investissement.
+- **Titre** : L’action 792-01, « Contribution au financement de l'attribution d'aides au retrait de véhicules polluants », du programme 792 porte les crédits suivants au titre du Grand plan d’investissement.
 
 | Contribution au Grand Plan d’Investissement | 2018 (au 30 juin 2018, €) › Titre 2 | 2018 (au 30 juin 2018, €) › Hors Titre 2 | 2018 (au 30 juin 2018, €) › Total | 2019 (€) › Titre 2 | 2019 (€) › Hors Titre 2 | 2019 (€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -904,10 +884,8 @@ Le grand plan d’investissement soutient le dispositif de la prime à la conver
 
 ## 12. Mission « Développement agricole et rural »
 
-#### (en millions d’euros)
-
 <!-- tableau id=p038-t161 pages=38 -->
-(en millions d’euros)
+- **Titre** : (en millions d’euros)
 
 | Initiative / Action GPI | 2018 › Exécution | 2019 |
 | --- | --- | --- |
@@ -925,7 +903,7 @@ Le grand plan d’investissement soutient le dispositif de la prime à la conver
 ### 12.1. Programme « Recherche appliquée et innovation en agriculture » (776)
 
 <!-- tableau id=p038-t420 pages=38 -->
-L’action 776-01, « Recherche appliquée et innovation », du programme 776 porte les crédits suivants au titre du Grand plan d’investissement.
+- **Titre** : L’action 776-01, « Recherche appliquée et innovation », du programme 776 porte les crédits suivants au titre du Grand plan d’investissement.
 
 | Contribution au Grand Plan d’Investissement | 2018 (au 30 juin 2018, €) › Titre 2 | 2018 (au 30 juin 2018, €) › Hors Titre 2 | 2018 (au 30 juin 2018, €) › Total | 2019 (€) › Titre 2 | 2019 (€) › Hors Titre 2 | 2019 (€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -942,10 +920,8 @@ Les appels à projets financés par le programme 776 s’inscrivent dans le cadr
 
 ## 13. Mission « Gestion du patrimoine immobilier de l'État »
 
-#### (en millions d’euros)
-
 <!-- tableau id=p039-t161 pages=39 -->
-(en millions d’euros)
+- **Titre** : (en millions d’euros)
 
 | Initiative / Action GPI | 2018 › Exécution | 2019 |
 | --- | --- | --- |
@@ -964,7 +940,7 @@ Depuis 2018, le compte contribue à la réalisation du grand plan d'investisseme
 ### 13.1. Programme « Opérations immobilières et entretien des bâtiments de l'État » (723)
 
 <!-- tableau id=p039-t568 pages=39 -->
-L’action 723-11, « Opérations structurantes et cessions », du programme 723 porte les crédits suivants au titre du Grand plan d’investissement.
+- **Titre** : L’action 723-11, « Opérations structurantes et cessions », du programme 723 porte les crédits suivants au titre du Grand plan d’investissement.
 
 | Contribution au Grand Plan d’Investissement | 2018 (au 30 juin 2018, €) › Titre 2 | 2018 (au 30 juin 2018, €) › Hors Titre 2 | 2018 (au 30 juin 2018, €) › Total | 2019 (€) › Titre 2 | 2019 (€) › Hors Titre 2 | 2019 (€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -978,7 +954,7 @@ Cette action participera à hauteur de 45 % de son montant dans la mise en œuvr
 <!-- entete-page: 40 Grand plan d’investissement INVENTAIRE DES CRÉDITS 2019 PLF 2019 -->
 
 <!-- tableau id=p040-t152 pages=40 -->
-L’action 723-12, « Contrôles règlementaires, audits, expertises et diagnostics », du programme 723 porte les crédits suivants au titre du Grand plan d’investissement.
+- **Titre** : L’action 723-12, « Contrôles règlementaires, audits, expertises et diagnostics », du programme 723 porte les crédits suivants au titre du Grand plan d’investissement.
 
 | Contribution au Grand Plan d’Investissement | 2018 (au 30 juin 2018, €) › Titre 2 | 2018 (au 30 juin 2018, €) › Hors Titre 2 | 2018 (au 30 juin 2018, €) › Total | 2019 (€) › Titre 2 | 2019 (€) › Hors Titre 2 | 2019 (€) › Total |
 | --- | --- | --- | --- | --- | --- | --- |

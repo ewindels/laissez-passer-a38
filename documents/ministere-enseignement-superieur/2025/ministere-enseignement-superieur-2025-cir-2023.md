@@ -132,17 +132,15 @@ Les dépenses de recherche sont éligibles depuis la création du CIR en 1983. L
 
 <!-- p. 2 -->
 
-### Nombre d’entreprises déclarantes et bénéficiaires du CIR, dépenses et créance afférente selon le type de dépenses déclarées en 2022-2023
-
 <!-- tableau id=p002-t099 pages=2 -->
-Nombre d’entreprises déclarantes et bénéficiaires du CIR, dépenses et créance afférente selon le type de dépenses déclarées en 2022-2023
+- **Titre** : Nombre d’entreprises déclarantes et bénéficiaires du CIR, dépenses et créance afférente selon le type de dépenses déclarées en 2022-2023
 
 |  |  |  | 2023 |  |  |  |  | 2022 |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Type de dépenses déclarées Recherche Innovation Collection Ensemble | Nombre de déclarants 19 098 11 030 750 29 720(a) | Dépenses déclarées (en M€) 25 153 1 659 163 26 975 | % des Nombre de dépenses bénéficiaires 93,2% 16 089 6,2% 10 688 0,6% 726 100% 23 526(a) | Créance (en M€) 7 318 500 31 7 850 | % de créance 93,2% 6,4% 0,4% 100% | Nombre de déclarants 19 540 10 862 780 29 907 (a) | Dépenses déclarées (en M€) 24 097 1 995 169 26 260 | % des Nombre de dépenses bénéficiaires 91,8% 16 441 7,6% 10 519 0,6% 758 100% 23 522 (a) | Créance (en M€) 7 018 401 34 7 453 | % de créance 94,2% 5,4% 0,5% 100% |
-<!-- /tableau -->
 
-Source : MESRE-DGRI-Sittar, (données 2022 semi-définitives, données 2023 provisoires).
+- **Source** : MESRE-DGRI-Sittar, (données 2022 semi-définitives, données 2023 provisoires).
+<!-- /tableau -->
 
 (a) hors doubles comptes, certaines entreprises pouvant déclarer différents types de dépenses et/ou bénéficier de différents
 

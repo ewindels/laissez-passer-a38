@@ -100,10 +100,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ### MISSION
 
-### RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
-
 <!-- tableau id=p007-t331 pages=7 -->
-RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
+- **Titre** : RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES
 
 |  |  |
 | --- | --- |
@@ -133,7 +131,7 @@ En 2019, le Gouvernement décide de poursuivre le soutien apporté à l’invest
 ### ÉVOLUTION DES CRÉDITS POUR 2019
 
 <!-- tableau id=p008-t635 pages=8 -->
-Plafonds de la mission * (en millions d’euros)
+- **Titre** : Plafonds de la mission * (en millions d’euros)
 
 |  | LFI 2018 constant | LPFP 2019 constant | PLF 2019 constant | Mesures de périmètre et de transfert | PLF 2019 courant |
 | --- | --- | --- | --- | --- | --- |
@@ -145,10 +143,9 @@ Plafonds de la mission * (en millions d’euros)
 <!-- p. 9 -->
 <!-- entete-page: PLF 2019 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Relations avec les collectivités territoriales Mission 9 -->
 
-### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
-
-<!-- tableau id=p009-t152 pages=9 unite="(en millions d’euros)" lignes=AE|CP -->
-CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
+<!-- tableau id=p009-t152 pages=9 lignes=AE|CP -->
+- **Titre** : CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
+- **Unité** : (en millions d’euros)
 
 | Initiative / Action GPI |  | 2018 Exécution au 30 juin 2018 | 2019 |
 | --- | --- | --- | --- |
@@ -177,7 +174,7 @@ Concernant l'enveloppe 2018 de la DSIL consacrée au GPI, l'engagement des AE es
 ### OBJECTIF MRC.1 (P119.1) : Promouvoir les projets de développement local, en assurant un équilibre entre maximisation de l'effet de levier et concentration des fonds sur des projets structurants pour les collectivités
 
 <!-- tableau id=p009-t678 pages=9 -->
-Indicateur P119.1.1 : Pourcentage de projets bénéficiant d'un effet de levier optimisé (du point de vue du contribuable)
+- **Titre** : Indicateur P119.1.1 : Pourcentage de projets bénéficiant d'un effet de levier optimisé (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -190,7 +187,7 @@ Indicateur P119.1.1 : Pourcentage de projets bénéficiant d'un effet de levier 
 ### OBJECTIF MRC.2 : Assurer la péréquation des ressources entre collectivités
 
 <!-- tableau id=p010-t165 pages=10 -->
-Indicateur MRC.2.1 : Volumes financiers relatifs consacrés à la péréquation verticale (du point de vue du citoyen)
+- **Titre** : Indicateur MRC.2.1 : Volumes financiers relatifs consacrés à la péréquation verticale (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -200,7 +197,7 @@ Indicateur MRC.2.1 : Volumes financiers relatifs consacrés à la péréquation 
 <!-- /tableau -->
 
 <!-- tableau id=p010-t309 pages=10 -->
-Indicateur MRC.2.2 : Volumes financiers relatifs consacrés à la péréquation horizontale (du point de vue du citoyen)
+- **Titre** : Indicateur MRC.2.2 : Volumes financiers relatifs consacrés à la péréquation horizontale (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -324,7 +321,7 @@ Pour illustrer cet objectif, trois indicateurs ont été retenus :
 ### INDICATEUR 1.1 mission Pourcentage de projets bénéficiant d'un effet de levier optimisé
 
 <!-- tableau id=p015-t702 pages=15 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -351,7 +348,7 @@ La fixation de la cible à 55 % laisse néanmoins l'opportunité aux préfets d'
 ### INDICATEUR 1.2 Pourcentage de projets financés par la DETR et la DSIL concourant à la transition écologique
 
 <!-- tableau id=p016-t449 pages=16 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -376,7 +373,7 @@ Dans le cadre de l'axe « accélération de la transition écologique », sont p
 ### INDICATEUR 1.3 Délai séparant la décision de subvention de la fin de réalisation du projet
 
 <!-- tableau id=p017-t171 pages=17 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -400,10 +397,8 @@ Les prévisions 2018 et 2019, ainsi que la cible de cet indicateur pour 2020 (d�
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2019 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p018-t260 pages=18 -->
-2019 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 6 Dépenses d’intervention | FDC et ADP attendus |
 | --- | --- | --- |
@@ -417,10 +412,8 @@ Les prévisions 2018 et 2019, ainsi que la cible de cet indicateur pour 2020 (d�
 | Total | 3 651 683 864 |  |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p018-t511 pages=18 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 6 Dépenses d’intervention | FDC et ADP attendus |
 | --- | --- | --- |
@@ -439,10 +432,8 @@ Les prévisions 2018 et 2019, ainsi que la cible de cet indicateur pour 2020 (d�
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p019-t259 pages=19 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 6 Dépenses d’intervention | FDC et ADP prévus |
 | --- | --- | --- |
@@ -456,10 +447,8 @@ Les prévisions 2018 et 2019, ainsi que la cible de cet indicateur pour 2020 (d�
 | Total | 3 607 912 667 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p019-t511 pages=19 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 6 Dépenses d’intervention | FDC et ADP prévus |
 | --- | --- | --- |
@@ -476,10 +465,8 @@ Les prévisions 2018 et 2019, ainsi que la cible de cet indicateur pour 2020 (d�
 <!-- p. 20 -->
 <!-- entete-page: 20 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p020-t237 pages=20 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Demandées pour 2019 | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Demandés pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -497,10 +484,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2019 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2019. L'impact des dispositions fiscales de ce dernier sur les recettes 2019 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p021-t352 pages=21 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p021-t352 pages=21 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2017 | Chiffrage pour 2018 | Chiffrage pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -517,10 +503,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p022-t224 pages=22 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -536,10 +520,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### MESURES DE TRANSFERTS
-
 <!-- tableau id=p022-t539 pages=22 -->
-MESURES DE TRANSFERTS
+- **Titre** : MESURES DE TRANSFERTS
 
 |  | Crédits › T2 hors CAS Pensions | Crédits › T2 CAS Pensions | Crédits › Total T2 | Crédits › Hors T2 AE | Crédits › Hors T2 CP | Crédits › Total AE | Crédits › Total CP | Emplois › ETPT ministériels | Emplois › ETPT Hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -557,20 +539,16 @@ Il s'agit du montant annuel pérenne fixé par l’arrêté du 11 juillet 2017 c
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2018
-
 <!-- tableau id=p023-t191 pages=23 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2018
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 (RAP 2017) | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 y.c. travaux de fin de gestion postérieurs au RAP 2017 | AE LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | CP LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2018 |
 | --- | --- | --- | --- | --- |
 | 3 521 373 907 |  | 3 610 109 807 | 3 413 863 353 | 3 717 620 361 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p023-t308 pages=23 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2018 | CP 2019 › CP demandés sur AE antérieures à 2019 CP PLF / CP FDC et ADP | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2019 | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2019 | CP au-delà de 2021 › Estimation des CP au-delà de 2021 sur AE antérieures à 2019 |
 | --- | --- | --- | --- | --- |
@@ -582,10 +560,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2018
 | Totaux | 3 160 524 426 | 1 375 793 820 | 920 850 254 | 1 912 135 725 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
-
 <!-- tableau id=p023-t527 pages=23 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 | CP 2019 demandés sur AE nouvelles en 2019 / AE 2019 | CP 2020 sur AE nouvelles en 2019 / AE 2019 | CP 2021 sur AE nouvelles en 2019 / AE 2019 | CP au-delà de 2021 sur AE nouvelles en 2019 / AE 2019 |
 | --- | --- | --- | --- |
@@ -608,7 +584,7 @@ Quatre dotations d'investissement du programme 119, figurant dans les actions n�
 <!-- entete-page: 24 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p024-t151 pages=24 -->
-La couverture des engagements antérieurs et nouveaux en 2019 sera réalisée selon le rythme indiqué ci-dessous selon les échéanciers bâtis par la DGCL en fonction des historiques de consommation :
+- **Titre** : La couverture des engagements antérieurs et nouveaux en 2019 sera réalisée selon le rythme indiqué ci-dessous selon les échéanciers bâtis par la DGCL en fonction des historiques de consommation :
 
 | en € | + | Montants des engagements | CP 2019 | Couverture des engagements › CP 2020 | CP 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -632,10 +608,8 @@ La couverture des engagements antérieurs et nouveaux en 2019 sera réalisée se
 
 ACTION N° 01 49,6 %
 
-### Soutien aux projets des communes et groupements de communes
-
 <!-- tableau id=p025-t222 pages=25 -->
-Soutien aux projets des communes et groupements de communes
+- **Titre** : Soutien aux projets des communes et groupements de communes
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -643,10 +617,8 @@ Soutien aux projets des communes et groupements de communes
 | Crédits de paiement |  | 1 465 798 687 | 1 465 798 687 |  |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p025-t347 pages=25 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -703,10 +675,8 @@ Le montant proposé à l'ouverture est stable.
 
 Dotation communale d'insularité (4 M€ en AE = CP) : La dotation communale d’insularité créée par la loi de finances pour 2017 est stable pour 2019. Elle vise à prendre en compte, pour les « îles-communes » métropolitaines, les charges induites par l’insularité.
 
-### CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
-
 <!-- tableau id=p027-t505 pages=27 -->
-CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
+- **Titre** : CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
 
 |  | 2018 (au 30 juin 2018 ) › Titre 2 | 2018 (au 30 juin 2018 ) › Hors Titre 2 | 2018 (au 30 juin 2018 ) › Total | 2019 › Titre 2 | 2019 › Hors Titre 2 | 2019 › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -727,10 +697,8 @@ Concernant l'enveloppe 2018 de la DSIL consacrée au GPI, l'engagement des AE es
 
 ACTION N° 02 3,6 %
 
-### Dotation générale de décentralisation des communes
-
 <!-- tableau id=p028-t164 pages=28 -->
-Dotation générale de décentralisation des communes
+- **Titre** : Dotation générale de décentralisation des communes
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -738,10 +706,8 @@ Dotation générale de décentralisation des communes
 | Crédits de paiement |  | 130 308 258 | 130 308 258 |  |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p028-t289 pages=28 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -781,10 +747,8 @@ Ainsi, pour les communes, les transferts de compétences ont été compensés da
 
 ACTION N° 03 8,1 %
 
-### Soutien aux projets des départements et des régions
-
 <!-- tableau id=p029-t164 pages=29 -->
-Soutien aux projets des départements et des régions
+- **Titre** : Soutien aux projets des départements et des régions
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -792,10 +756,8 @@ Soutien aux projets des départements et des régions
 | Crédits de paiement |  | 149 177 834 | 149 177 834 |  |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p029-t289 pages=29 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -821,10 +783,8 @@ En 2019, des crédits à hauteur de 296 M€ sont prévus au titre de la DGE. Su
 
 ACTION N° 04 7,3 %
 
-### Dotation générale de décentralisation des départements
-
 <!-- tableau id=p030-t177 pages=30 -->
-Dotation générale de décentralisation des départements
+- **Titre** : Dotation générale de décentralisation des départements
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -832,10 +792,8 @@ Dotation générale de décentralisation des départements
 | Crédits de paiement |  | 265 431 439 | 265 431 439 |  |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p030-t302 pages=30 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -852,10 +810,8 @@ La DGD des départements prend également en compte les mouvements financiers r�
 
 ACTION N° 05 25,0 %
 
-### Dotation générale de décentralisation des régions
-
 <!-- tableau id=p030-t616 pages=30 -->
-Dotation générale de décentralisation des régions
+- **Titre** : Dotation générale de décentralisation des régions
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -863,10 +819,8 @@ Dotation générale de décentralisation des régions
 | Crédits de paiement |  | 913 730 621 | 913 730 621 |  |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p030-t741 pages=30 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -894,10 +848,8 @@ Elle comprend notamment :
 
 ACTION N° 06 6,5 %
 
-### Dotation générale de décentralisation concours particuliers
-
 <!-- tableau id=p031-t635 pages=31 -->
-Dotation générale de décentralisation concours particuliers
+- **Titre** : Dotation générale de décentralisation concours particuliers
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -908,10 +860,8 @@ Dotation générale de décentralisation concours particuliers
 <!-- p. 32 -->
 <!-- entete-page: 32 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p032-t156 pages=32 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1006,7 +956,7 @@ Au 1er janvier 2016, le fonds de solidarité en faveur des collectivités territ
 ### INDICATEUR 1.1 Délai moyen de versement de l'aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d'indemnisation pour les dommages causés par les intempéries
 
 <!-- tableau id=p037-t425 pages=37 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1032,10 +982,8 @@ En 2016, le délai moyen (7,03 mois) s'est nettement amélioré par rapport à 2
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2019 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p038-t255 pages=38 -->
-2019 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1045,10 +993,8 @@ En 2016, le délai moyen (7,03 mois) s'est nettement amélioré par rapport à 2
 | Total | 551 826 | 2 312 000 | 235 215 809 | 238 079 635 | 69 874 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p038-t418 pages=38 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1063,10 +1009,8 @@ En 2016, le délai moyen (7,03 mois) s'est nettement amélioré par rapport à 2
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p039-t255 pages=39 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -1076,10 +1020,8 @@ En 2016, le délai moyen (7,03 mois) s'est nettement amélioré par rapport à 2
 | Total | 551 826 | 1 912 000 | 182 208 046 | 184 671 872 | 90 000 |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p039-t418 pages=39 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -1092,10 +1034,8 @@ En 2016, le délai moyen (7,03 mois) s'est nettement amélioré par rapport à 2
 <!-- p. 40 -->
 <!-- entete-page: 40 Concours spécifiques et administration Programme n° 122 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p040-t237 pages=40 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2018 | Autorisations d’engagement › Demandées pour 2019 | Crédits de paiement › Ouverts en LFI pour 2018 | Crédits de paiement › Demandés pour 2019 |
 | --- | --- | --- | --- | --- |
@@ -1115,10 +1055,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p041-t224 pages=41 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1133,20 +1071,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2018
-
 <!-- tableau id=p042-t191 pages=42 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2018
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2018
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 (RAP 2017) | Engagements sur années antérieures non couverts par des paiements au 31/12/2017 y.c. travaux de fin de gestion postérieurs au RAP 2017 | AE LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | CP LFI 2018 + reports 2017 vers 2018 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2018 |
 | --- | --- | --- | --- | --- |
 | 271 442 943 |  | 250 398 037 | 299 980 527 | 221 860 453 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p042-t308 pages=42 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2018 | CP 2019 › CP demandés sur AE antérieures à 2019 CP PLF / CP FDC et ADP | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2019 | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2019 | CP au-delà de 2021 › Estimation des CP au-delà de 2021 sur AE antérieures à 2019 |
 | --- | --- | --- | --- | --- |
@@ -1158,10 +1092,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2018
 | Totaux | 272 904 493 | 42 988 952 | 24 051 733 | 120 064 784 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
-
 <!-- tableau id=p042-t522 pages=42 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2019
 
 | CP 2019 demandés sur AE nouvelles en 2019 / AE 2019 | CP 2020 sur AE nouvelles en 2019 / AE 2019 | CP 2021 sur AE nouvelles en 2019 / AE 2019 | CP au-delà de 2021 sur AE nouvelles en 2019 / AE 2019 |
 | --- | --- | --- | --- |
@@ -1179,10 +1111,8 @@ La suppression des réserves parlementaires depuis 2018 diminue le montant des A
 
 ACTION N° 01 39,5 %
 
-### Aides exceptionnelles aux collectivités territoriales
-
 <!-- tableau id=p043-t222 pages=43 -->
-Aides exceptionnelles aux collectivités territoriales
+- **Titre** : Aides exceptionnelles aux collectivités territoriales
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1190,10 +1120,8 @@ Aides exceptionnelles aux collectivités territoriales
 | Crédits de paiement |  | 128 701 659 | 128 701 659 |  |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p043-t347 pages=43 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1233,10 +1161,8 @@ Depuis 2009, la mission « relations avec les collectivités territoriales » co
 
 ACTION N° 02 1,2 %
 
-### Administration des relations avec les collectivités territoriales
-
 <!-- tableau id=p044-t432 pages=44 -->
-Administration des relations avec les collectivités territoriales
+- **Titre** : Administration des relations avec les collectivités territoriales
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1244,10 +1170,8 @@ Administration des relations avec les collectivités territoriales
 | Crédits de paiement |  | 2 917 151 | 2 917 151 | 69 874 |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p044-t557 pages=44 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1281,10 +1205,8 @@ Il est à noter que le budget prévisionnel reflète la montée en gamme de l’
 
 ACTION N° 04 59,3 %
 
-### Dotations Outre-Mer
-
 <!-- tableau id=p045-t500 pages=45 -->
-Dotations Outre-Mer
+- **Titre** : Dotations Outre-Mer
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1292,10 +1214,8 @@ Dotations Outre-Mer
 | Crédits de paiement |  | 141 215 809 | 141 215 809 |  |
 <!-- /tableau -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p045-t638 pages=45 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1361,7 +1281,7 @@ Le travail de répartition des dotations est l’une des missions fondamentales 
 ### INDICATEUR 1.1 Nombre, montant moyen et volume des rectifications du montant des dotations opérées en cours d’année
 
 <!-- tableau id=p049-t414 pages=49 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1383,7 +1303,7 @@ La prévision pour 2019 reste stable et correspond à la cible fixée pour 2020 
 ### INDICATEUR 1.2 Dates de communication des dotations
 
 <!-- tableau id=p049-t705 pages=49 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 PAP | 2018 Prévision actualisée | 2019 Prévision | 2020 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1486,7 +1406,7 @@ L’émiettement communal français pose la question de la mise en commun des mo
 Il s’agit de veiller à ce que les groupements à fiscalité propre soient effectivement des acteurs centraux du développement local. Pour illustrer cet objectif, un indicateur a été retenu: le niveau du coefficient d’intégration fiscale (CIF), qui permet de mesurer la part des compétences effectivement exercées par le groupement.
 
 <!-- tableau id=p052-t373 pages=52 -->
-INDICATEUR 3.1 Niveau du CIF (du point de vue du citoyen)
+- **Titre** : INDICATEUR 3.1 Niveau du CIF (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1545,7 +1465,7 @@ Le présent tableau retrace les concours de l’État aux collectivités territo
 | PSR Guyane | 18 | 27 | 50 % |  | 27 |
 | TOTAL Prélèvements sur recettes | 40 347 | 40 485 | 1 % | -14 | 40 470 |
 
-* Le PSR « Compensation d’exonérations relatives à la fiscalité locale » est issu de la fusion de la part réduction pour création d’établissement (RCE) de l’ancien PSR « Dotation de compensation de la taxe professionnelle » et du PSR « Compensation d’exonérations relatives à la fiscalité locale ».
+- **Note** : * Le PSR « Compensation d’exonérations relatives à la fiscalité locale » est issu de la fusion de la part réduction pour création d’établissement (RCE) de l’ancien PSR « Dotation de compensation de la taxe professionnelle » et du PSR « Compensation d’exonérations relatives à la fiscalité locale ».
 <!-- /tableau -->
 
 ** Le PSR “DUCSTP” est issu de la fusion de la part hors RCE de l’ancien PSR « Dotation de compensation de la taxe professionnelle » et du PSR « Compensation d’exonération au titre de la réduction de la fraction de recettes prises en compte dans les bases de la taxe professionnelle des titulaires de bénéfices non commerciaux ».

@@ -58,7 +58,6 @@ L'article L0111-4 du code de la sécurité sociale modifié par LOI organique n�
 - des indicateurs objectifs/résultats qui détaillent les évolutions observées au regard de chacun des objectifs. Le présent rapport d’évaluation des politiques de sécurité sociale, consacré aux accidents du travail et aux maladies professionnelles, est élaboré par la Direction de la sécurité sociale, en collaboration avec l’ensemble des institutions et régimes partenaires qui produisent les données statistiques et financières (CNAM, DREES, INSEE).
 
 <!-- p. 7 -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 5 -->
 
 ## SOMMAIRE
 
@@ -106,7 +105,6 @@ L'article L0111-4 du code de la sécurité sociale modifié par LOI organique n�
 
 <!-- p. 8 -->
 <!-- entete-page: Sommaire -->
-<!-- pied-page: 6 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 <!-- sommaire -->
   - 2.5. Faciliter l’accès à l’information et améliorer la relation de service — p. 93
@@ -123,7 +121,6 @@ L'article L0111-4 du code de la sécurité sociale modifié par LOI organique n�
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 7 -->
 
 #### Rapport d’Evaluation des Politiques de Sécurité Sociale
 
@@ -143,13 +140,11 @@ La réforme de la tarification des accidents du travail, montée en charge entre
 
 <!-- p. 10 -->
 <!-- entete-page: SYNTHESE -->
-<!-- pied-page: 8 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 En outre, le budget alloué aux aides financières directes aux entreprises pour prévenir les risques professionnels augmentera progressivement au cours de la période de la COG, atteignant 120 millions d’euros en 2028, venant s’ajouter aux aides du Fonds d’investissement dans la prévention de l’usure professionnelle. La loi n° 2019-1446 de financement de la sécurité sociale pour 2020 a par ailleurs simplifié les modalités de reconnaissance des pathologies liées à une exposition professionnelle aux pesticides, via la création du Fonds d’indemnisation des victimes de pesticides. Ce dernier permet à la fois d’élargir le périmètre des personnes couvertes, notamment aux enfants exposés durant la période prénatale du fait de l’activité professionnelle de leurs parents, de centraliser et d’homogénéiser l’instruction des demandes et, pour les non-salariés agricoles, d’améliorer le niveau de réparation. Ce dispositif, désormais pleinement opérationnel, fait l’objet d’un taux de recours important : le nombre de demandes de reconnaissance de maladies professionnelles liées aux pesticides, estimé autour de 70 par an avant la création du fonds, a atteint 671 en 2023, auquel il convient de rajouter 10 demandes d’indemnisation d’enfants exposés en période prénatale par l’activité professionnelle de leurs parents. Afin de faciliter la reconnaissance de la Covid-19 comme maladie professionnelle, le décret du 14 septembre 2020 a créé un tableau (permettant aux personnes en remplissant les conditions de bénéficier d’une présomption d’imputabilité de leur pathologie au travail) dédié aux affections respiratoires graves liées à la Covid-19. Il aménage également la voie complémentaire de reconnaissance pour les personnes ne remplissant pas les conditions du tableau, afin d’homogénéiser et de rendre plus rapide le traitement de leurs demandes auprès d’un comité de reconnaissance des maladies professionnelles unique, spécifique à la Covid-19. Par la suite, trois autres tableaux de maladies professionnelles ont été créés au régime général : le décret du 20 mai 2021 a créé le tableau n°101 « affections cancéreuses provoquées par le trichloréthylène », le décret du 19 avril 2022 a créé le tableau n°102 « cancer de la prostate provoqué par les pesticides » puis le décret du 14 octobre 2023 a créé le tableau n°30 ter « cancers du larynx et de l’ovaire provoqués par l’inhalation de poussières d’amiante ». Le décret du 16 mars 2022 relatif à la composition et au fonctionnement des comités régionaux de reconnaissance des maladies professionnelles permet de fluidifier le fonctionnement des Comités régionaux de reconnaissance des maladies professionnelles (CRRMP), en élargissant la composition de ces instances aux médecins du travail et en limitant les situations dans lesquelles ce comité ne peut se réunir, du fait de l’indisponibilité du médecin inspecteur du travail. La loi de financement de la sécurité sociale pour 2023 a revu le montant des transferts en faveur de la branche maladie à la hausse après l’augmentation prévue par la LFSS 2022. Ainsi, le montant du transfert est passé de 1,0 Md€ en 2021 à 1,1 Md€ en 2022, puis s’établit à 1,2 Md€ en 2023. Cette hausse suit la dernière estimation de la commission chargée d’évaluer le coût réel de la sous-déclaration qui désigne le fait que la branche maladie assume le coût de sinistres dont l’origine est en réalité professionnelle :  les travaux de cette commission menés en 2021 ont retenu un intervalle compris entre 1,2 Md€ et 2,1 Md€. Cette fourchette a été significativement réhaussée en 2024 par la commission entre 2 et 3,8 milliards d’euros.
 
 <!-- p. 11 -->
 <!-- entete-page: SYNTHESE -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 9 -->
 
 La loi de financement rectificative de la sécurité sociale pour 2023 (LFRSS 2023) a mis en place plusieurs mesures visant à mieux prévenir et réparer l’usure professionnelle. Plusieurs d’entre elles ont porté sur le compte professionnel de prévention (C2P) financé par la branche AT‑MP, améliorant les droits acquis au titre du dispositif. Ainsi, la poly-exposition est mieux prise en compte, les salariés poly-exposés pouvant désormais acquérir plus de points sur leur C2P, le nombre de points acquis augmentant proportionnellement au nombre de facteurs auxquels le salarié est simultanément exposé (auparavant 8 points maximum par année d’exposition lorsque le salarié était exposé simultanément à au moins 2 facteurs de risques). Le total de points cumulables sur toute une carrière a également été déplafonné (100 points auparavant) pour pouvoir renforcer l’utilisation du dispositif tout au long de la carrière. Néanmoins, le nombre de points qu’il est possible d’utiliser pour une réduction du temps de travail sans perte de rémunération est dorénavant plafonné pour les salariés ayant moins de 60 ans (80 points) afin d’encourager cette utilisation en fin de carrière et ainsi de faciliter les transitions entre emploi et retraite. Les seuils associés aux facteurs de risques « travail de nuit » et « équipes successives alternantes » ouvrant droit au C2P ont été abaissés de 120 nuits à 100 nuits et de 50 à 30 nuits respectivement. En outre, l’utilisation du C2P pour la formation et le temps partiel est favorisée par une augmentation de la valeur du point pour ces deux utilisations : un point donne droit à un financement de 500€ de formation au lieu de 375€ et 10 points permettent d’accéder à l’équivalent d’un mi-temps pendant 4 mois (au lieu de 3 mois avant). De plus, les trimestres de majoration de durée d’assurance acquis au titre du C2P sont désormais pris en compte dans le calcul du coefficient de proratisation de la retraite. Enfin, un nouvel usage, le projet de reconversion professionnelle, a été créé et permet aux titulaires d’un C2P de bénéficier d’un congé de reconversion professionnelle. Par ailleurs, le dispositif de retraite anticipée pour incapacité permanente a également évolué dans le cadre de cette réforme. Les bénéficiaires d'une rente AT‑MP pour un taux d'incapacité permanente au moins égal à 20 % peuvent partir à la retraite à partir de 60 ans à taux plein. Pour les victimes d'un AT‑MP justifiant d’un taux d'incapacité permanente compris entre 10 et 19 %, le départ peut être anticipé, sous certaines conditions, de deux années avant l’âge d’ouverture des droits et l'accès au dispositif est assoupli pour les IP consécutives à un accident du travail, la condition de l’identité des lésions avec celles indemnisées au titre de la maladie professionnelle ayant été supprimée pour les taux d’IP compris entre 10 % et 19 %. L’information autour de ces dispositifs a également été renforcée. Les assurés indemnisés au titre d’une incapacité permanente d’un taux au moins égal à 10% reçoivent, à leur cinquante-neuvième anniversaire, une information de la part de la Cnav sur le dispositif de départ anticipé pour incapacité permanente. Enfin, la réforme a créé, auprès de la commission des accidents du travail et des maladies professionnelles, un fonds d’investissement dans la prévention de l’usure professionnelle (FIPU) financé par la branche AT‑MP. Le FIPU, qui sera doté d’un milliard d’euros d’ici 2027, vise à participer au financement des actions de prévention, de sensibilisation, de formation, de reconversion au bénéfice des salariés particulièrement exposés aux facteurs de pénibilité ergonomiques (ports de charges lourdes, postures pénibles, vibrations mécaniques).
 
@@ -159,7 +154,6 @@ L’année 2022 est marquée par un décrochage des accidents reconnus avec au m
 
 <!-- p. 12 -->
 <!-- entete-page: SYNTHESE -->
-<!-- pied-page: 10 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 Source : Cnam - statistiques nationales AT‑MP, SNTRP Le secteur de l’hébergement médico-social et social, et de l’action sociale sans hébergement, est le plus accidentogène avec 55,5 sinistres pour 1 000 salariés en 2023. Il est suivi par les secteurs du transport et de l’entreposage (47,5 sinistres pour 1 000 salariés en 2023) et de la construction (42,9 pour 1 000) pour lesquels le nombre de sinistres tend toutefois à diminuer : respectivement -24 % et -32 % depuis 2013 (indicateur n°2-2-2). Les résultats sont moins contrastés en matière de gravité des accidents. Le taux moyen d’incapacité partielle permanente des accidents du travail est relativement stable autour de 11 % depuis 2019 (indicateur n°2-3-1), mais à un niveau supérieur à celui du milieu des années 2000 où il s’était stabilisé autour de 10,3%. Les taux moyens d’incapacité permanente des maladies professionnelles et des accidents de trajet présentaient un pic en 2020 avec un taux de 14,9 % pour les maladies professionnelles et de 14,3 % pour les accidents de trajet avant de baisser en 2021 à 13,9 % et 14,1 % respectivement. Le taux d’incapacité des accidents de trajet augmente sensiblement depuis 2021, atteignant 15,2 % en 2023, son plus haut niveau sur la période du suivi.
 
@@ -169,7 +163,6 @@ Source : Cnam - statistiques nationales AT‑MP, SNTRP Ces résultats en termes 
 
 <!-- p. 13 -->
 <!-- entete-page: SYNTHESE -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 11 -->
 
 2023 pour un montant octroyé de 41,0 M€ contre 58,4 M€ en 2022 (indicateur n°2-1-2). La tarification constitue un levier fort d’incitation à la prévention. Aussi, la part variable de la cotisation AT‑MP a augmenté régulièrement depuis 2010 passant de 55 % à 78 % en 2024 (indicateur n°2-1-4). Outre les dépenses relatives aux accidents du travail et aux maladies professionnelles qui peuvent être rattachées à une entreprise, la branche AT‑MP supporte un ensemble de dépenses qui sont mutualisées entre les entreprises, notamment quand elles ne sont pas liées à la sinistralité des entreprises ou des branches d’activité : les accidents de trajet, les frais de gestion, les compensations inter-régimes, la contribution au titre de la sous-déclaration des accidents et des maladies professionnelles et les dépenses inscrites au compte spécial ainsi que les dotations aux fonds finançant les coûts liés à l’exposition à l’amiante. Objectif n°2 : Améliorer la reconnaissance des AT‑MP et l’équité de la réparation
 
@@ -187,7 +180,6 @@ Source : CCSS 2025 pour comptes clôturés et LFSS 2025 pour prévisions P : pr�
 
 <!-- p. 14 -->
 <!-- entete-page: SYNTHESE -->
-<!-- pied-page: 12 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 En 2025, le résultat se réduirait davantage et deviendrait déficitaire à compter de 2026. La branche devra financer la réévaluation à la hausse du coût de la sous-déclaration des AT‑MP en application du rapport de la commission chargée de son évaluation, remis au Parlement à l’été 2024, ce qui porte le transfert de 1,2 Md€ en 2024 à 2,0 Md€ d’ici à 2027. De plus, la branche prendrait en charge de nouvelles dépenses liées à la meilleure prise en compte, à l’issue de la réforme des retraites, de la pénibilité et de l’usure professionnelle ainsi que le coût lié à l’amélioration de l’indemnisation de l’incapacité permanente issue de la LFSS 2025 dont l’entrée en vigueur est prévue courant 2026. Au total, ces mesures porteraient son déficit à 0,5 Md€ à horizon 2028. Conclusion
 
@@ -201,7 +193,6 @@ Concernant l’objectif d’améliorer la reconnaissance des AT‑MP et l’équ
 
 <!-- p. 18 -->
 <!-- entete-page: 1 • Données de cadrage Popul ati ons prises en charge -->
-<!-- pied-page: 16 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 ### 1.1. Populations couvertes, montant des cotisations et prestations
 
@@ -215,10 +206,8 @@ Le risque Accidents du travail – Maladies professionnels (AT-MP) recouvre les 
 
 Quel que soit le régime, les cotisations sont exclusivement à la charge de l’employeur, exception faite pour l’affiliation via une assurance facultative pour les indépendants. Au régime général et à la mutualité sociale agricole, les cotisations sont versées dans la limite du plafond annuel de la sécurité sociale. Le calcul du taux de cotisation dépend de la taille de l’entreprise, et de sa sinistralité ou de celle de son secteur d’activité (cf. indicateur 2-1-4). En 2025, le taux moyen national de cotisation est de 2,12 %, sur l’ensemble de la rémunération brute, y compris au-delà du plafond de la sécurité sociale. Il s’applique au sein de la branche AT-MP du régime général. Les taux de cotisation des salariés agricoles sont déterminés selon les règles établies dans le code rural et de la pêche maritime. Le taux moyen national budgété est de 1,95 % en 2025. Les régimes spéciaux et la fonction publique sont leur propre assureur, c’est-à-dire qu’ils versent eux-mêmes les prestations. Ce taux ne leur est donc pas applicable.
 
-###### Tableau 1 ● Cotisations perçues et prestations versées au titre des AT-MP en millions d’euros en 2024
-
 <!-- tableau id=p018-t577 pages=18 -->
-Tableau 1 ● Cotisations perçues et prestations versées au titre des AT-MP en millions d’euros en 2024
+- **Titre** : Tableau 1 ● Cotisations perçues et prestations versées au titre des AT-MP en millions d’euros en 2024
 
 | Régime | Prestations légales servies | Cotisations perçues | Ensemble des charges nettes de la branche | dont prestations servies |
 | --- | --- | --- | --- | --- |
@@ -235,19 +224,17 @@ Tableau 1 ● Cotisations perçues et prestations versées au titre des AT-MP en
 | Banque de France | < 5 M€ | < 5 M€ | < 5 M€ | 92% |
 | Rentes accidents du travail de la mairie de Paris - M-PARIS | < 5 M€ | 0,00 | < 5 M€ | 100% |
 | Rentes accidents de travail de l'assistance publique de Paris - A-PARIS | < 5 M€ | 0,00 | < 5 M€ | 100% |
-<!-- /tableau -->
 
-Source : Commission des comptes de la Sécurité sociale – mai 2025
+- **Source** : Commission des comptes de la Sécurité sociale – mai 2025
+<!-- /tableau -->
 
 <!-- p. 19 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 17 -->
 
 - Précisions méthodologiques Construction de l’indicateur : Les montants présentés sont des charges de prestations nettes telles que retranscrites dans les rapports de la Commission des comptes de la Sécurité sociale. Ils sont donc exprimés en droits constatés (y compris dotations aux provisions et reprises sur provisions) et en millions d’euros courants. Ces montants reflètent les dépenses de l’ensemble des prestations légales versées au titre des accidents du travail ou des maladies professionnelles, c’est-à-dire les dépenses d’indemnités journalières (IJ), les dépenses de soins (en ville ou en établissement) et les rentes ou capitaux versés pour l’indemnisation des accidents du travail et maladies professionnelles. Les prestations extra-légales, autres prestations de prévention ou servies aux allocataires du FCAATA (qui concernent uniquement le régime général), ne sont pas comptabilisées ici. Les charges liées au FIVA (Fonds d’indemnisation des victimes de l’amiante) et au FCAATA (Fonds de cessation anticipée d’activité des travailleurs de l’amiante) sont traitées dans le cadre de l’indicateur n°1-10-3. Précisions sur certains sigles : MSA : Mutualité sociale agricole ; CANSSM : Caisse autonome nationale de Sécurité sociale dans les mines ; IEG : Caisse des industries électriques et gazières ; ENIM : Établissement national des invalides de la marine ; RATOCEM : Régime des ouvriers civils des établissements militaires. Organisme responsable de la production de l’indicateur : DSS
 
 <!-- p. 20 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 18 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 ### 1.2. Niveau de prise en charge des AT-MP
 
@@ -267,7 +254,6 @@ Il existe schématiquement deux types de prestations :
 
 <!-- p. 21 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 19 -->
 
 ###### Graphique 1 ● Répartition des prestations en nature AT-MP pour les salariés du régime général, en 2020
 
@@ -322,7 +308,6 @@ Avec 4,6 Md€ en 2024 sur le champ du régime général, les prestations liées
 
 <!-- p. 22 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 20 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 Sous condition de taux minimum d’incapacité permanente et de durée d’exposition aux risques professionnels, les assurés souffrant d’une incapacité permanente au titre d’une maladie professionnelle ou d’un accident du travail peuvent demander la retraite pour incapacité permanente deux ans avant l’âge légal, au taux plein, quelle que soit leur durée d'assurance. Sont concernés les assurés qui ont cotisé auprès du régime général des salariés, du régime des salariés agricoles et/ou du régime des non-salariés agricoles. Ce dispositif concerne près de 4 000 assurés par an.
 
@@ -338,7 +323,6 @@ Les fonctionnaires bénéficient, du fait de leur statut, d’un régime spécia
 
 <!-- p. 23 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 21 -->
 
 #### 1.2.2. Prise en charge AT-MP comparativement à une prise en charge en maladie ordinaire
 
@@ -358,7 +342,6 @@ une indemnisation rapide aux victimes d’une catastrophe majeure et s’ajoute 
 
 <!-- p. 24 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 22 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 ###### Graphique 1 ● Répartition des indemnités journalières par types
 
@@ -407,7 +390,6 @@ En cas de décès de la victime, l’assurance maladie ne prévoit pas le versem
 
 <!-- p. 25 -->
 <!-- entete-page: Dépenses et fi nancem ent 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 23 -->
 
 ### 1.3. Prestations d’accidents du travail et de maladies professionnelles
 
@@ -425,7 +407,6 @@ En termes de structure, la ventilation par postes des dépenses versées en 2023
 
 <!-- p. 26 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 24 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 ###### Graphique 1 ● Répartition des prestations légales d'AT-MP par régime en 2023
 
@@ -441,13 +422,11 @@ Note : La répartition des rentes entre ayants droit et victimes a été effectu
 
 <!-- p. 27 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 25 -->
 
 - Précisions méthodologiques Source des données : Les montants présentés sont repris des rapports de la Commission des comptes de la Sécurité sociale. Ils sont donc exprimés en droits constatés et en millions d’euros courants. Construction de l’indicateur : Pour les années 2003 à 2023, il s’agit des charges de prestations nettes telles que retranscrites dans les rapports de la Commission des comptes de la Sécurité sociale. Elles sont donc exprimées en droits constatés (y compris dotations aux provisions et reprises sur provisions) et en millions d’euros courants. Ces montants reflètent les dépenses de l’ensemble des prestations légales versées au titre des accidents du travail ou des maladies professionnelles, c’est-à-dire les dépenses d’indemnités journalières (IJ), les dépenses de soins (en ville ou en établissement) et les rentes ou capitaux versés pour l’indemnisation des accidents du travail et maladies professionnelles. Les prestations extra-légales, autres prestations de prévention ou servies aux allocataires du FCAATA (qui concernent uniquement le régime général), ne sont pas comptabilisées ici. Les charges liées au FIVA (Fonds d’indemnisation des victimes de l’amiante) et au FCAATA (Fonds de cessation anticipée d’activité des travailleurs de l’amiante) sont traitées dans le cadre de l’indicateur n°1-10-3. Ces comptes ne permettent pas d’isoler les dépenses inhérentes à chacun des risques « accident du travail », « accident de trajet » et « maladie professionnelle » qui sont donc présentés de manière agrégée. Précisions sur certains sigles : FCAT : Fonds commun des accidents du travail ; MSA : Mutualité sociale agricole ; FCATA : Fonds commun des accidents du travail agricole ; ATIACL : Allocation temporaire d’invalidité des agents des collectivités locales ; CANSSM : Caisse autonome nationale de Sécurité sociale dans les mines ; IEG : Caisse des industries électriques et gazières ; ENIM : Établissement national des invalides de la marine ; FIVA : Fonds d'Indemnisation des Victimes de l'Amiante ; FCAATA : Fonds de cessation anticipée d’activité des travailleurs de l’amiante. Enfin, les « Autres régimes spéciaux » comprennent, pour le risque accident du travail considéré ici, le régime des ouvriers des établissements militaires (RATOCEM) et ceux des collectivités locales de Paris. Organisme responsable de la production de l’indicateur : DSS
 
 <!-- p. 28 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 26 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 ### 1.4. Mode de tarification des entreprises et taux moyen notifié
 
@@ -465,7 +444,6 @@ Source : CNAM – statistiques nationales AT-MP / données 2023 Note de lecture 
 
 <!-- p. 29 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 27 -->
 
 ###### Graphique 2 ● Taux net moyen notifié selon la branche d’activité (CTN) et le mode de tarification en 2023
 
@@ -485,7 +463,6 @@ Source : CNAM – statistiques nationales AT-MP / données 2023
 
 <!-- p. 30 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 28 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 Pour les entreprises du BTP, la définition de l’établissement est différente du cas général. Au sein d'une même entreprise, peuvent être considérés comme des établissements distincts et, à ce titre, se voir attribuer une tarification spécifique :
 
@@ -497,7 +474,6 @@ Pour les entreprises du BTP, la définition de l’établissement est différent
 
 <!-- p. 31 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 29 -->
 
 ### 1.5. Conditions de travail et exposition aux risques professionnels
 
@@ -515,7 +491,6 @@ Les expositions des salariés aux risques chimiques et biologiques sont très co
 
 <!-- p. 32 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 30 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 ###### Graphique 1 ● Exposition aux risques physiques, chimiques et biologiques par catégorie socioprofessionnelle
 
@@ -529,7 +504,6 @@ Professions intermédiaires et ouvriers, surtout qualifiés, déclarent plus sou
 
 <!-- p. 33 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 31 -->
 
 #### La fonction publique hospitalière est la plus exposée à la plupart des risques professionnels
 
@@ -543,7 +517,6 @@ Les agents de la fonction publique hospitalière (FPH) sont les plus exposés au
 
 <!-- p. 34 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 32 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 ###### Graphique 4 ● Exposition aux contraintes organisationnelle et risques psychosociaux par versant de la fonction publique
 
@@ -553,7 +526,6 @@ Les agents de la fonction publique hospitalière (FPH) sont les plus exposés au
 
 <!-- p. 35 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 33 -->
 
 ### 1.6. Sous-déclaration des maladies professionnelles et accidents du travail
 
@@ -581,7 +553,6 @@ Pour la première fois, la Commission a proposé dans son rapport de 2024 une es
 
 <!-- p. 36 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 34 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 ###### Graphique 1 ● Cas déclarés et cas sous-déclarés estimés en 2022, exemple des TMS
 
@@ -649,7 +620,6 @@ Source : DSS - comptes de la sécurité sociale Lecture : en 2024, le montant ve
 
 <!-- p. 37 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 35 -->
 
 #### Principales recommandations de la commission
 
@@ -683,7 +653,6 @@ La commission formule en outre des préconisations visant à améliorer la recon
 
 <!-- p. 38 -->
 <!-- entete-page: 1 • Données de cadrage Reconnaissance et i ndem nisation -->
-<!-- pied-page: 36 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 ### 1.7. Evolution et répartition du nombre d’AT-MP
 
@@ -721,7 +690,6 @@ Du fait de l’arrêt de l’activité, les sinistres avec arrêt ou IP avaient 
 
 <!-- p. 39 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 37 -->
 
 En 2023, le nombre AT poursuit la baisse de 1,5 % alors que dans le même temps l’emploi salarié connaît une légère augmentation de 0,3% par rapport à 2022. L’année 2023 confirme alors une rupture depuis la crise sanitaire des séries antérieures, avec une baisse du nombre de sinistres - notamment sur les AT - qui n’est pas revenu au niveau de 2019 avant crise. Les indices de sinistralité habituels ont été fournis1. Sur une plus longue période, le nombre d’AT-MP avec arrêt ou IP a tendanciellement diminué entre 2012 et 2023 (-1 % en moyenne annuelle sur la période). Cette réduction globale du nombre d’AT-MP masque toutefois des évolutions différentes pour les trois catégories de sinistres :
 
@@ -747,7 +715,6 @@ L’IF global des accidents de trajet est de 4,5 pour 1 000 salariés en 2023. L
 
 <!-- p. 40 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 38 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 #### Des TMS prépondérants parmi les MP reconnues malgré la poursuite de l’augmentation du nombre de pathologies psychiques
 
@@ -759,7 +726,6 @@ Depuis 1947, la branche AT-MP publie des statistiques différenciant la sinistra
 
 <!-- p. 41 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 39 -->
 
 ###### Tableau 1 ● Accidents du travail, de trajet et maladies professionnelles dont sinistres reconnus ayant entraîné un arrêt de travail ou une incapacité permanente sur la période 2012-2023
 
@@ -777,10 +743,8 @@ Champ : Régime général Source : CNAM
 
 Champ : Régime général Source : CNAM
 
-###### Tableau 4 ● Nombre des décès liés au travail par catégorie de sinistres - 2012 à 2023
-
 <!-- tableau id=p041-t724 pages=41 -->
-Tableau 4 ● Nombre des décès liés au travail par catégorie de sinistres - 2012 à 2023
+- **Titre** : Tableau 4 ● Nombre des décès liés au travail par catégorie de sinistres - 2012 à 2023
 
 | Décès | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -792,7 +756,6 @@ Tableau 4 ● Nombre des décès liés au travail par catégorie de sinistres - 
 
 <!-- p. 42 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 40 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 Champ : Régime général Source : CNAM
 
@@ -810,7 +773,6 @@ Champ : Régime général Source : CNAM - statistiques nationales AT-MP, SNTRP, 
 
 <!-- p. 43 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 41 -->
 
 ###### Tableau 6 ● Nombre (et évolutions annuelles) de maladies professionnelles reconnues avec arrêt de travail ou IP par la branche AT-MP classées par grandes familles de pathologies sur la période 2015 à 2023
 
@@ -822,7 +784,6 @@ Champ : Régime général Source : CNAM
 
 <!-- p. 44 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 42 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 - Précisions méthodologiques Sources des données : Source : CNAM - statistiques nationales ATMP, Système National de Tarification des Risques Professionnels (SNTRP) pour certaines données et applications de la réparation (ORPHEE, ATEMPO, EURYDICE) pour d’autres données. Précisions sur le dispositif :
 
@@ -868,7 +829,6 @@ Ainsi, dans les publications, les salariés des sections à taux FSNA sont maint
 
 <!-- p. 45 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 43 -->
 
 ### 1.8. Nombre d’accidents du travail en comparaisons européennes
 
@@ -888,7 +848,6 @@ Source : Eurogip, à partir des données d’assurance des risques professionnel
 
 <!-- p. 46 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 44 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 #### Les accidents de trajet moins nombreux en France que chez ses voisins
 
@@ -906,7 +865,6 @@ Eurogip a réalisé une étude empirique sur ce phénomène qui confirme des niv
 
 <!-- p. 47 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 45 -->
 
 ###### Carte 1 ● Niveaux de déclaration estimés des accidents du travail en Europe en 2019-2020
 
@@ -918,7 +876,6 @@ Source des données : France : Cnam (statistiques nationales technologiques AT-M
 
 <!-- p. 48 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 46 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 ### 1.9. Maladies professionnelles par pathologie
 
@@ -938,7 +895,6 @@ Source : CNAM – statistiques nationales AT-MP / données 2023
 
 <!-- p. 49 -->
 <!-- entete-page: Disposi tifs spécifiques 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 47 -->
 
 ### 1.10. Indemnisations des victimes de l’amiante
 
@@ -958,7 +914,6 @@ Compte tenu des délais de traitement que nécessite la formulation d’une offr
 
 <!-- p. 50 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 48 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 ###### Graphique 1 ● Flux annuel des demandes d’indemnisations et du nombre d’offres aux victimes du Fiva
 
@@ -1004,7 +959,6 @@ Source : Fiva (2023) Note : chiffres arrondis à la centaine
 
 <!-- p. 51 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 49 -->
 
 #### 1.10.2. Effectif et montant d’indemnisation des travailleurs de l’amiante par le Fonds de cessation anticipée d’activité des travailleurs de l’amiante (Fcaata)
 
@@ -1032,7 +986,6 @@ Au 31 décembre 2024, en données cumulées depuis la création du Fonds, 68 % d
 
 <!-- p. 52 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 50 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 ###### Graphique 1 ● Flux annuels de nouveaux allocataires du Fcaata par mode d’entrée
 
@@ -1104,7 +1057,6 @@ Source : Cnam jusqu’en 2022 et projections CCSS de septembre pour 2024.
 
 <!-- p. 53 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 51 -->
 
 ###### Précisions méthodologiques
 
@@ -1112,7 +1064,6 @@ Construction de l’indicateur : Le nombre de personnes présentes en préretrai
 
 <!-- p. 54 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 52 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 #### 1.10.3. Contributions de la branche AT-MP à l’indemnisation des victimes de l’amiante
 
@@ -1134,7 +1085,6 @@ Depuis 2009, le nombre de maladies nouvellement reconnues au titre des tableaux 
 
 <!-- p. 55 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 53 -->
 
 ###### Graphique 1 ● Part des contributions de la branche AT-MP consacrée à l’indemnisation des victimes de l’amiante dans l’ensemble des dépenses de la branche
 
@@ -1154,7 +1104,6 @@ Sources des données : Les données présentées, qui concernent uniquement le r
 
 <!-- p. 56 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 54 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 ### 1.11. Bénéficiaires d’un compte professionnel de prévention
 
@@ -1166,7 +1115,6 @@ Le compte personnel de prévention de la pénibilité (C3P) a été instauré pa
 
 <!-- p. 57 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 55 -->
 
 10 points de C2P permettent de bénéficier d'un passage à mi-temps avec maintien de salaire sur 4 mois (au lieu de 3 mois auparavant).
 
@@ -1183,15 +1131,14 @@ Parmi les salariés exposés en 2023, 526 000 (soit 63 % d’entre eux) l’éta
 | › 6 facteurs d'exposition : travail de nuit, répétitif, en équipes successives alternantes, en milieu hyperbare, températures extrêmes et bruit | 20 premiers points : formation professionnelle |  |  |  |
 | ›› 1 point par facteur d'exposition par trimestre | 10 points | 10 points | 1 point | 20 à 60 points |
 | ››› | Réduction de 50% du temps de travail pendant 4 mois sans perte de salaire | Anticipation du départ à la retraite d'un trimestre | 500 euros de formation | Financement d'un projet de reconversion vers un métier non-exposé à hauteur de 500 euros par point |
-<!-- /tableau -->
 
-Source : CNAV, SIPP mai 2022 et LFRSS 2023. Note : cumul 2015-2021.
+- **Source** : CNAV, SIPP mai 2022 et LFRSS 2023. Note : cumul 2015-2021.
+<!-- /tableau -->
 
 [^1]: 1 La somme de ces pourcentages peut dépasser 100 %, car un salarié peut être déclaré exposé au titre de plusieurs facteurs.
 
 <!-- p. 58 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: 56 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 ###### Graphique 1 ● Personnes avec au moins une exposition validée depuis 2015
 
@@ -1298,7 +1245,6 @@ Source : CNAV, SIPP décembre 2024
 
 <!-- p. 59 -->
 <!-- entete-page: 1 • Données de cadrage -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 57 -->
 
 <!-- tableau id=p059-t054 pages=59 -->
 | Précisions méthodologiques | Précisions méthodologiques | Précisions méthodologiques | Précisions méthodologiques | Précisions méthodologiques |
@@ -1338,7 +1284,6 @@ Organisme responsable de la production de l’indicateur : DSS
 
 <!-- p. 63 -->
 <!-- entete-page: Obj ectif n°1 : Réduire la fréquence et la gravité des ATM P grâce à l a préventi on Objectif n°1 : Réduire la fréquence et la gravité des ATMP grâce à la prévention 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 61 -->
 
 ### 2.1. Promouvoir la santé au travail et la prévention
 
@@ -1356,7 +1301,6 @@ Source : DGT
 
 <!-- p. 64 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 62 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 Les réformes successives ont mis l’accent sur l’action en milieu de travail (AMT) des SPST en tant qu’outil de prévention des risques. Celle-ci renvoie à des interventions relevant de la prévention primaire ou secondaire telles que notamment l’aide à l’évaluation des risques, la réalisation d’actions de prévention et de sensibilisation, le conseil et l’accompagnement des entreprises, la réalisation des fiches d’entreprises. Le nombre d’actions en milieu de travail réalisées par les SPST s’élève à 817 360 en 2022.Les SPSTI, qui suivent 93% des salariés du secteur privé, ont réalisé à eux seuls 701 713 AMT réparties de la manière suivante :
 
@@ -1370,16 +1314,13 @@ Source : Presanse, Chiffres clés 2023 Parmi les AMT, la réalisation de la fich
 
 <!-- p. 65 -->
 <!-- entete-page: Objectif n°1 : Réduire la fréquence et la gravité des ATMP grâce à la prévention 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 63 -->
 
 ###### Graphique 4 ● Nombre de salariés ayant bénéficié d’un accompagnement PDP
 
 La loi du 2 août 2021 pour renforcer la prévention en santé au travail a introduit l’obligation pour les SPSTI de se doter d’une cellule de prévention de la désinsertion professionnelle, chargée de fournir un accompagnement individuel et collectif aux salariés et entreprises confrontés à l’enjeu de l’usure professionnelle et du maintien dans l’emploi. En 2022, 75 % des SPSTI ont mis en place une cellule PDP. 3 % d’entre eux déclarent mutualiser leur cellule PDP avec un autre service. Les SPSTI ont déclaré avoir suivi un total de 95 208 salariés. 65 % ont indiqué avoir mis en place un accompagnement collectif spécifique à la PDP, dont 3 395 entreprises différentes ont bénéficié. En terme de ressources humaines, le nombre de personnels des SPSTI exerçant au sein d’une cellule PDP est estimé à 1 387 personnes physiques. Plus de 22 000 personnes exercent dans un SPST en 2022, dont environ 80 % dans des SPSTI. Ces professionnels sont répartis comme décrit dans le tableau suivant.
 
-###### Tableau 1 ● Professionnels au service de la prévention en 2022
-
 <!-- tableau id=p065-t432 pages=65 -->
-Tableau 1 ● Professionnels au service de la prévention en 2022
+- **Titre** : Tableau 1 ● Professionnels au service de la prévention en 2022
 
 |  | SPSTI › Personnes physiques | SPSTI › ETP | SPSTI › % pers. physiques | SPSTA › Personnes physiques | SPSTA › ETP | SPSTA › % pers. physiques |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1392,13 +1333,12 @@ Tableau 1 ● Professionnels au service de la prévention en 2022
 | IPRP | 2 143 | 2 086 | 12% | 673 | 531 | 16% |
 | Direction et fonctions support | 2 899 | 2 702 | 16% | 583 | 484 | 14% |
 | Total | 18 354 | 16 894 | 100% | 4 240 | 3 458 | 100% |
-<!-- /tableau -->
 
-Source : Enquête SPST, DGT A total, 5 124 médecins du travail (4 205 en ETP) et 4 580 infirmiers de santé au travail (4 199 en ETP) exercent dans un SPST. De manière générale, le nombre de professionnels de santé au travail progresse depuis 2010 : il est passé de 59 à 69 professionnels pour 100 000 salariés en 2019.
+- **Source** : Enquête SPST, DGT A total, 5 124 médecins du travail (4 205 en ETP) et 4 580 infirmiers de santé au travail (4 199 en ETP) exercent dans un SPST. De manière générale, le nombre de professionnels de santé au travail progresse depuis 2010 : il est passé de 59 à 69 professionnels pour 100 000 salariés en 2019.
+<!-- /tableau -->
 
 <!-- p. 66 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 64 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 ###### Graphique 5 ● Professionnels médicaux et non-médicaux pour 100 000 salariés
 
@@ -1414,7 +1354,6 @@ Rapport sur l’activité des SPST en 2022 – DGT 2022 Les conditions de travai
 
 <!-- p. 67 -->
 <!-- entete-page: Objectif n°1 : Réduire la fréquence et la gravité des ATMP grâce à la prévention 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 65 -->
 
 #### 2.1.2. Améliorer le ciblage des aides financières relatives à la prévention
 
@@ -1430,7 +1369,6 @@ Pour rappel, en 2020, l’Assurance Maladie - Risques professionnels a proposé 
 
 <!-- p. 68 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 66 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 ###### Graphique 1 ● Montants des aides financières (*) ciblées
 
@@ -1448,7 +1386,6 @@ Pour rappel, en 2020, l’Assurance Maladie - Risques professionnels a proposé 
 
 <!-- p. 69 -->
 <!-- entete-page: Objectif n°1 : Réduire la fréquence et la gravité des ATMP grâce à la prévention 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 67 -->
 
 ###### Des signatures de contrats de prévention en légère baisse en 2023
 
@@ -1460,7 +1397,6 @@ Parallèlement à ce dispositif ciblé sur les petites et très petites entrepri
 
 <!-- p. 70 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 68 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 #### 2.1.3. Mettre en œuvre les priorités des programmes nationaux de la branche AT-MP
 
@@ -1478,7 +1414,6 @@ Finalité La convention d’objectifs et de gestion (COG) AT-MP conclue entre l�
 
 <!-- p. 71 -->
 <!-- entete-page: Objectif n°1 : Réduire la fréquence et la gravité des ATMP grâce à la prévention 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 69 -->
 
 #### Améliorer la maîtrise des risques de survenue des TMS en entreprise et des risques liés aux manutentions manuelles : « TMS Pros »
 
@@ -1522,7 +1457,6 @@ Précision pour la COG 2023-2028 : le programme Risques Chimiques Pros est pours
 
 <!-- p. 72 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 70 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 #### Réduire le risque de chute de plain-pied et de hauteur dans l’ensemble des entreprises et dans celles du BTP en particulier : « Risques Chutes Pros BTP »
 
@@ -1546,7 +1480,6 @@ Précision pour la COG 2023-2028 : le programme Chutes est englobé dans une nou
 
 <!-- p. 73 -->
 <!-- entete-page: Objectif n°1 : Réduire la fréquence et la gravité des ATMP grâce à la prévention 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 71 -->
 
 Résultats Les programmes nationaux ont été grandement impactés par la crise sanitaire notamment le 1er confinement qui a conduit à la suspension des visites en entreprises. De plus, l’amorce de la reprise s’est faite à des rythmes différents selon les secteurs d’activité. De ce fait, en 2020, les cibles ont parfois été réajustées et les indicateurs révisés en conséquence. En 2021, les visites et l’accompagnement en entreprise ont repris mais à un rythme moins soutenu que celui envisagé en début de COG AT-MP. Cela explique les retards pris vis-à-vis des indicateurs initiaux.
 
@@ -1560,7 +1493,6 @@ Source : CNAM – Direction des Risques Professionnels
 
 <!-- p. 74 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 72 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 Note : l’objectif initial de 30 % a été réduit à 20 % en 2020 En 2020, l’objectif du programme « Risques Chimiques Pros » a été revu et abaissé à 20 % (contre 30 % initialement prévu) en 2020. Comme pour le programme « TMS Pros », cela concerne l’atteinte et la validation de l’étape du plan d’actions.
 
@@ -1576,7 +1508,6 @@ Organisme responsable de la production de l’indicateur : CNAM
 
 <!-- p. 75 -->
 <!-- entete-page: Objectif n°1 : Réduire la fréquence et la gravité des ATMP grâce à la prévention 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 73 -->
 
 #### 2.1.4. Accroitre la part variable de la cotisation AT-MP directement liée à la sinistralité des entreprises
 
@@ -1588,12 +1519,9 @@ Lecture : 78,4 % du taux de cotisation 2024 est affecté par la variation de la 
 
 <!-- p. 76 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 74 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
-
-###### Tableau 1 ● Coûts moyens par CTN en 2024 aux entreprises en tarification mixte et individuelle
 
 <!-- tableau id=p076-t069 pages=76 -->
-Tableau 1 ● Coûts moyens par CTN en 2024 aux entreprises en tarification mixte et individuelle
+- **Titre** : Tableau 1 ● Coûts moyens par CTN en 2024 aux entreprises en tarification mixte et individuelle
 
 | Comité technique national (CTN) | Sans arrêt de travail ou arrêts de travail de moins de 4 jours | Catégories d’incapacité temporaire (IT) › Arrêts de travail de 4 à 15 jours | Arrêts de travail de 16 à 45 jours | Arrêts de travail de 46 à 90 jours | Arrêts de travail de 91 à 150 jours | Arrêts de travail de plus de 150 jours |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1607,7 +1535,7 @@ Tableau 1 ● Coûts moyens par CTN en 2024 aux entreprises en tarification mixt
 | Activités de services I CTN H | 169 | 411 | 1 318 | 3 805 | 7 281 | 37 082 |
 | Activités de services II CTN I | 161 | 376 | 1 249 | 3 427 | 6 408 | 29 196 |
 
-Source : CNAM - Statistiques nationales AT-MP
+- **Source** : CNAM - Statistiques nationales AT-MP
 <!-- /tableau -->
 
 <!-- tableau id=p076-t288 pages=76 -->
@@ -1627,7 +1555,6 @@ Source : CNAM - Statistiques nationales AT-MP
 
 <!-- p. 77 -->
 <!-- entete-page: Objectif n°1 : Réduire la fréquence et la gravité des ATMP grâce à la prévention 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 75 -->
 
 ###### Précisions méthodologiques
 
@@ -1647,7 +1574,6 @@ Source des données : CNAM - statistiques nationales ATMP. L’indicateur est ca
 
 <!-- p. 78 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 76 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 ### 2.2. Diminuer la fréquence des accidents du travail, maladies professionnelles et accidents de trajet
 
@@ -1663,7 +1589,6 @@ En 2023, le nombre d’accidents de travail (AT) poursuit la baisse de 1,5 % alo
 
 <!-- p. 79 -->
 <!-- entete-page: Objectif n°1 : Réduire la fréquence et la gravité des ATMP grâce à la prévention 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 77 -->
 
 ###### Graphique 1 ● Fréquence des sinistres ATMP avec arrêt
 
@@ -1679,7 +1604,6 @@ Source : CNAM - statistiques nationales AT-MP, SNTRP En 2023, le nombre d’acci
 
 <!-- p. 80 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 78 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 ###### Graphique 3 ● Accidents de travail et de trajet et maladies professionnelles avec arrêt
 
@@ -1695,7 +1619,6 @@ Source : CNAM - statistiques nationales AT-MP, SNTRP
 
 <!-- p. 81 -->
 <!-- entete-page: Objectif n°1 : Réduire la fréquence et la gravité des ATMP grâce à la prévention 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 79 -->
 
 ###### Précisions méthodologiques
 
@@ -1717,7 +1640,6 @@ Source des données : CNAM - statistiques nationales AT-MP, Système National de
 
 <!-- p. 82 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 80 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 #### 2.2.2. Fréquence des accidents du travail dans les secteurs à plus fort risque
 
@@ -1729,12 +1651,9 @@ Source : CNAM – Direction des Risques Professionnels Le tableau 1 fait ressort
 
 <!-- p. 83 -->
 <!-- entete-page: Objectif n°1 : Réduire la fréquence et la gravité des ATMP grâce à la prévention 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 81 -->
-
-###### Tableau 1 ● Indices de fréquence sur 10 ans des accidents du travail pour les secteurs « NAF38 » dont l’indice de fréquence est supérieur à la moyenne nationale, tous secteurs confondus
 
 <!-- tableau id=p083-t085 pages=83 -->
-Tableau 1 ● Indices de fréquence sur 10 ans des accidents du travail pour les secteurs « NAF38 » dont l’indice de fréquence est supérieur à la moyenne nationale, tous secteurs confondus
+- **Titre** : Tableau 1 ● Indices de fréquence sur 10 ans des accidents du travail pour les secteurs « NAF38 » dont l’indice de fréquence est supérieur à la moyenne nationale, tous secteurs confondus
 
 | Secteurs d’activité › QB- Hébergement médico-social et social et action sociale sans hébergement HZ- Transports et entreposage FZ- Construction RZ- Arts, spectacles et activités récréatives CC- Travail du bois, industries du papier et imprimerie EZ- Production et distribution d'eau ; assainissement, gestion des déchets et dépollution NZ- Activités de services administratifs et de soutien CH- Métallurgie et fabrication de produits métalliques à l'exception des machines et des équipements CA- Fabrication de denrées alimentaires, de boissons et de produits à base de tabac CG- Fabrication de produits en caoutchouc et en plastique ainsi que d'autres produits minéraux non métalliques AZ- Agriculture, sylviculture et pêche IZ- Hébergement et restauration BZ- Industries extractives GZ- Commerce ; réparation d'automobiles et de motocycles CM- Autres industries manufacturières ; réparation et installation de machines et d'équipements | 2013 › 57,2 62,1 62,8 34,2 46,0 50,5 38,4 45,6 44,5 38,1 40,9 41,8 37,2 34,2 35,7 | 2014 › 60,7 60,7 61,7 32,7 43,8 50,7 39,0 44,4 43,1 37,2 34,7 42,2 30,4 34,4 34,5 | 2015 › 62,0 61,0 60,1 34,1 43,6 50,1 38,4 43,8 42,0 36,3 36,3 42,2 30,2 34,4 34,3 | 2016 › 63,6 60,7 58,2 35,3 44,4 50,3 39,7 42,7 41,5 36,2 41,8 41,6 27,6 34,1 33,7 | 2017 › 64,9 59,4 55,6 39,0 43,5 47,6 41,3 42,5 39,4 35,3 41,6 38,3 27,5 33,4 32,7 | 2018 › 68,3 60,6 55,3 46,0 44,2 49,1 47,2 42,7 40,8 36,1 34,6 37,5 29,1 34,2 33,4 | 2019 › 69,1 59,5 53,4 46,5 45,2 46,7 46,0 42,2 39,6 36,5 38,4 36,3 27,8 33,7 32,9 | 2021 › 63,5 54,0 50,5 38,5 41,9 43,5 41,8 38,8 35,5 34,9 38,7 25,5 29,5 30,4 30,8 | 2023 › 55,5 47,5 42,9 41,1 38,6 36,7 36,4 34,3 32,0 30,9 30,7 27,4 26,8 26,6 26,5 | Objectif › Diminution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1743,10 +1662,8 @@ Tableau 1 ● Indices de fréquence sur 10 ans des accidents du travail pour les
 
 Indice de fréquence pour 1 000 salariés Note : pour 2020 et 2022, l’indice de fréquence n’a pas été calculé. Pour 2021, l’IF apparent incluant les effectifs au chômage partiel est à interpréter avec précaution Source : CNAM – Direction des Risques Professionnels Le graphique 2 montre dans cet ensemble des évolutions contraires entre 2013 et 2019 avec une majorité de secteurs qui ressortent à la baisse au premier rang desquels « Construction » (FZ) et « Métallurgie et fabrication et produits métalliques à l’exception des machines et des équipements’ (CH), tandis que certains en particulier « Activités de services administratifs et de soutien » (NZ), « Hébergement médico-social et social et action sociale sans hébergement » (QB) et « Arts, spectacles et activités récréatives » (RZ) se démarquent à la hausse. Entre 2021 et 2023, la baisse des IF est constatée pour l’ensemble de ces secteurs, à l’exception du secteur RZ- Arts, spectacles et activités récréatives qui enregistre une légère hausse de son IF. Toutefois, du fait du nombre de salariés qu’ils emploient, ces secteurs ne contribuent pas au nombre d’accidents selon la hiérarchie de leurs fréquences. C’est ce que montre le graphique 3 qui met en relation indice de fréquence de 2023 et nombre d’accidents de la même année pour les 12 secteurs. Par exemple, parmi ceux-ci, le secteur NZ « Activités de services administratifs et de soutien » connaît le plus grand nombre d’accidents en 2023 (nombre d’accidents près de=73 2000) alors que sa fréquence est de 10 points supérieure à la moyenne. En revanche, l’IF du secteur QB « Hébergement médico-social et social » est près de 20 points plus élevé que le niveau national avec un nombre d’accidents de travail de 69 000. Cependant, l’indice de fréquence global aux alentours de 27-34 masque de grandes disparités sectorielles. En 2023, la dizaine de secteurs (cf. tableau 2) employant près de 640 000 salariés ont connu un IF supérieur à 80, parmi lesquels les secteurs de l’aide et du soin à la personne font déjà l’objet de politiques appuyées de prévention.
 
-###### Tableau 2 ● Les 10 premiers secteurs « NAF5 » présentant un indice de fréquence des accidents du travail le plus élevé en 2023 (employant plus de 1000 salariés)
-
 <!-- tableau id=p083-t565 pages=83 -->
-Tableau 2 ● Les 10 premiers secteurs « NAF5 » présentant un indice de fréquence des accidents du travail le plus élevé en 2023 (employant plus de 1000 salariés)
+- **Titre** : Tableau 2 ● Les 10 premiers secteurs « NAF5 » présentant un indice de fréquence des accidents du travail le plus élevé en 2023 (employant plus de 1000 salariés)
 
 | Code NAF | Libellé du code NAF | Salariés | Accidents du travail avec arrêt | Indice de fréquence |
 | --- | --- | --- | --- | --- |
@@ -1760,13 +1677,12 @@ Tableau 2 ● Les 10 premiers secteurs « NAF5 » présentant un indice de fréq
 | 8710A | Hébergement médicalisé pour personnes âgées | 212 746 | 17 414 | 81,9 |
 | 4941C | Location de camions avec chauffeur | 19 975 | 1 616 | 80,9 |
 | 9312Z | Activités de clubs de sports | 82 178 | 6 602 | 80,3 |
-<!-- /tableau -->
 
-Source : CNAM – Direction des Risques Professionnels C’est la raison pour laquelle cet indicateur s’attache à présenter l’évolution de la fréquence des grands secteurs — au niveau NAF38 — dont l’indice de fréquence est supérieur à la moyenne nationale. Le suivi de ces secteurs répond aussi au cadre stratégique 2014-2020 de l’Union européenne en matière de santé et de sécurité au travail, initié par les recommandations du Conseil européen qui, par sa résolution du 25 juin 2007, invitait les États membres « à définir et à mettre en œuvre des stratégies nationales de santé et de sécurité qui soient cohérentes et adaptées aux réalités nationales, en coopération avec les partenaires sociaux et, s'il y a lieu, en fixant dans ce contexte des objectifs mesurables en vue de réduire encore le nombre d'accidents du travail et l'incidence des maladies professionnelles, particulièrement dans les secteurs d'activité où les taux sont supérieurs à la moyenne ».
+- **Source** : CNAM – Direction des Risques Professionnels C’est la raison pour laquelle cet indicateur s’attache à présenter l’évolution de la fréquence des grands secteurs — au niveau NAF38 — dont l’indice de fréquence est supérieur à la moyenne nationale. Le suivi de ces secteurs répond aussi au cadre stratégique 2014-2020 de l’Union européenne en matière de santé et de sécurité au travail, initié par les recommandations du Conseil européen qui, par sa résolution du 25 juin 2007, invitait les États membres « à définir et à mettre en œuvre des stratégies nationales de santé et de sécurité qui soient cohérentes et adaptées aux réalités nationales, en coopération avec les partenaires sociaux et, s'il y a lieu, en fixant dans ce contexte des objectifs mesurables en vue de réduire encore le nombre d'accidents du travail et l'incidence des maladies professionnelles, particulièrement dans les secteurs d'activité où les taux sont supérieurs à la moyenne ».
+<!-- /tableau -->
 
 <!-- p. 84 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 82 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 ###### Graphique 2 ● Indices de fréquence sur 10 ans des accidents du travail pour les secteurs « NAF38 » dont l’indice de fréquence est supérieur à la moyenne nationale tous secteurs confondus
 
@@ -1778,7 +1694,6 @@ Source : CNAM – Direction des Risques Professionnels
 
 <!-- p. 85 -->
 <!-- entete-page: Objectif n°1 : Réduire la fréquence et la gravité des ATMP grâce à la prévention 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 83 -->
 
 ###### Précisions méthodologiques
 
@@ -1802,7 +1717,6 @@ Précisions particulières : Les indicateurs portent sur les 9 comités techniqu
 
 <!-- p. 86 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 84 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 ### 2.3. Diminuer la gravité des AT-MP
 
@@ -1816,7 +1730,6 @@ Source : CNAM - statistiques nationales AT-MP, SNTRP
 
 <!-- p. 87 -->
 <!-- entete-page: Objectif n°1 : Réduire la fréquence et la gravité des ATMP grâce à la prévention 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 85 -->
 
 ###### Graphique 2 ● Distribution des taux d’IP des nouvelles victimes d’incapacité permanente ayant perçu une indemnité en capital ou une rente en 2023 selon le taux d’IP et la nature de risque - Tous taux d’IP (hors décès)
 
@@ -1832,7 +1745,6 @@ Source des données : CNAM - statistiques nationales AT-MP, Système National de
 
 <!-- p. 88 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 86 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 #### 2.3.2. Journées de travail perdues en raison d’un accident de travail
 
@@ -1868,7 +1780,6 @@ En 2023, le nombre d’accidents de travail (AT) poursuit la baisse de 1,5 % alo
 
 <!-- p. 89 -->
 <!-- entete-page: Objectif n°1 : Réduire la fréquence et la gravité des ATMP grâce à la prévention 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 87 -->
 
 Gravité temporaire et gravité permanente peuvent être dépendantes :
 
@@ -1886,7 +1797,6 @@ Gravité temporaire et gravité permanente peuvent être dépendantes :
 
 <!-- p. 90 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 88 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 ###### Graphique 1 ● Gravité des accidents du travail
 
@@ -1902,7 +1812,6 @@ Source : CNAM Direction des Risques Professionnels - système national de tarifi
 
 <!-- p. 91 -->
 <!-- entete-page: Objectif n°1 : Réduire la fréquence et la gravité des ATMP grâce à la prévention 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 89 -->
 
 ###### Précisions méthodologiques
 
@@ -1932,7 +1841,6 @@ Source des données : CNAM - statistiques nationales ATMP, Système National de 
 
 <!-- p. 92 -->
 <!-- entete-page: 2 • Objectifs / Résultats Obj ectif n°2 : Faciliter l a déclar ation, am élior er la reconnaissance des ATMP et l’équité de l a réparati on -->
-<!-- pied-page: 90 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 ### 2.4. Simplifier la déclaration des ATMP
 
@@ -1948,7 +1856,6 @@ L’article 100 de la LFSS pour 2021 a, en second lieu, simplifié les modalité
 
 <!-- p. 93 -->
 <!-- entete-page: Objectif n°2 : Faciliter la déclaration, améliorer la reconnaissance des ATMP et l’équité de la réparation 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 91 -->
 
 Résultats En 2023, 83,6 % des déclarations d’AT et de trajet ont été transmises via le portail Net-entreprises. Jusqu’en 2019, la courbe revêtait l’allure classique des montées en charge constatées sur les dispositifs nouveaux, qui connaissaient un démarrage linéaire, puis un ralentissement de leur progression au fil du temps. En 2023, on constate une progression plus forte de 4 % par rapport à 2022.
 
@@ -1962,7 +1869,6 @@ Source : Datamart ATMP (données Orphée) Champ : Données nationales
 
 <!-- p. 94 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 92 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 ###### Précisions méthodologiques
 
@@ -1970,7 +1876,6 @@ Source des données : CNAM - statistiques nationales ATMP : ELAT, ATeMPo et data
 
 <!-- p. 95 -->
 <!-- entete-page: Objectif n°2 : Faciliter la déclaration, améliorer la reconnaissance des ATMP et l’équité de la réparation 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 93 -->
 
 ### 2.5. Faciliter l’accès à l’information et améliorer la relation de service
 
@@ -1996,7 +1901,6 @@ Concernant le volet informationnel, la branche AT/MP a déployé sa stratégie d
 
 <!-- p. 96 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 94 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 -Une chaîne de podcasts vient désormais compléter l’offre digitale de la branche AT/MP : « les pros du risque », sortis en octobre 2023, visent à développer la connaissance des risques professionnels par le grand public et à promouvoir les solutions de prévention existantes. Quatre épisodes ont été diffusés en 2023, et de nouveaux sont attendus pour 2025. - En ce qui concerne le déploiement vers l’international, Eurogip propose de l’information sur les risques professionnels via son site Internet, une newsletter mensuelle Eurogip infos, les réseaux sociaux Linkedin et Twitter ainsi que sur sa chaîne YouTube où sont disponibles les replays de la conférence qu’il organise : ‘Les Débats d’Eurogip’ devenue, début 2024, « Les Discussions d’Eurogip ». La mise en place de nouveaux téléservices se poursuit pour répondre aux attentes des publics de la branche AT/MP. - L’objectif de 100 % de dématérialisation de la notification du taux AT/MP au 1er janvier 2022 a rendu de facto obligatoire l’inscription au compte AT/MP pour remplir l’obligation réglementaire. En juillet 2024, le compte AT/MP a intégré le compte entreprise. Fin 2024, près de 73 % des entreprises étaient inscrites à un service du compte entreprise - Vos démarches maladie et risques professionnels. - Afin de répondre aux attentes des entreprises et d’être plus attractif, le compte entreprise s’enrichit régulièrement de nouveaux téléservices : démarches en lien avec les arrêts de travail, déclaration des différentes périodes du congé paternité/accueil de l’enfant, déclaration d’un accident du travail, consultation des taux de cotisation AT/MP notifiés et détail de leur calcul, des sinistres récemment reconnus, et demande de subventions. - Accessible également depuis le site ‘net-entreprises.fr’, le service de déclaration d’accident du travail en ligne a connu également une progression : 84 % des déclarations d’accident du travail se font de façon dématérialisée contre 77 % en 2020. - L’OiRA (Online interactive Risk Assessment), développé par l’agence européenne pour la sécurité et la santé au travail (EU-OSHA), pour le compte de la branche AT/MP, par l’intermédiaire de l’INRS, permet aux TPE de réaliser gratuitement, en ligne, leur Document Unique d’Evaluation des Risques (DUER), de le mettre à jour et de générer un plan d’actions. Plus de 84 000 sessions ont été enregistrées sur la plateforme en 2024, soit une progression de + 28 % par rapport à 2023.
 
@@ -2016,7 +1920,6 @@ La branche AT/MP a poursuivi ses campagnes de sensibilisation sur les risques pr
 
 <!-- p. 97 -->
 <!-- entete-page: Objectif n°2 : Faciliter la déclaration, améliorer la reconnaissance des ATMP et l’équité de la réparation 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 95 -->
 
 ### 2.6. Faciliter la reconnaissance des maladies professionnelles dans le cadre des procédures en CRRMP
 
@@ -2030,7 +1933,6 @@ Source : CNAM - bilan des Comités Régionaux de Reconnaissance des Maladies Pro
 
 <!-- p. 98 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 96 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 ###### Précisions méthodologiques
 
@@ -2050,7 +1952,6 @@ Source des données : Bilan des Comités Régionaux de Reconnaissance des Maladi
 
 <!-- p. 99 -->
 <!-- entete-page: Objectif n°2 : Faciliter la déclaration, améliorer la reconnaissance des ATMP et l’équité de la réparation 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 97 -->
 
 #### 2.6.2. Reconnaissances de maladies professionnelles suite aux avis donnés par les CRRMP pour les pathologies hors tableaux (alinéa 7)
 
@@ -2070,7 +1971,6 @@ Source : CNAM - bilan des Comités Régionaux de Reconnaissance des Maladies Pro
 
 <!-- p. 100 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 98 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 ###### Précisions méthodologiques
 
@@ -2086,7 +1986,6 @@ Source des données : Bilan des Comités Régionaux de Reconnaissance des Maladi
 
 <!-- p. 101 -->
 <!-- entete-page: Objectif n°2 : Faciliter la déclaration, améliorer la reconnaissance des ATMP et l’équité de la réparation 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 99 -->
 
 ### 2.7. Veiller à l’uniformité des critères de reconnaissance des AT-MP sur le territoire
 
@@ -2182,7 +2081,6 @@ Source : CNAM - Direction des Risques Professionnels Champ : caisses primaires d
 
 <!-- p. 102 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 100 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 Cet indicateur correspond à la part de dossiers dont le taux de reconnaissance s’éloigne d’une dispersion statistique attendue, ce qui ne signifie pas nécessairement que ces dossiers ont fait l’objet d’une mauvaise décision. Ainsi, une caisse est dans une situation de possible sous-reconnaissance (sur-reconnaissance) si son taux de reconnaissance rapporté au nombre de décisions prises est plus faible (important) que la borne inférieure (supérieure) de l’intervalle de confiance. Les sous- ou sur-reconnaissances éventuelles ne portent que sur l’écart constaté entre la caisse et ladite borne. Les indicateurs de sous-reconnaissance et de sur-reconnaissance indiquent in fine les proportions que ces caisses dites « atypiques » représentent dans l’ensemble des caisses, en nombre de dossiers concernés rapporté au nombre total de dossiers traités par l’ensemble des caisses.
 
@@ -2204,7 +2102,6 @@ Cet indicateur de nature statistique rend compte d’une variabilité qui peut s
 
 <!-- p. 103 -->
 <!-- entete-page: Objectif n°2 : Faciliter la déclaration, améliorer la reconnaissance des ATMP et l’équité de la réparation 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 101 -->
 
 #### 2.7.2. Hétérogénéité de traitement des dossiers de reconnaissance des maladies professionnelles
 
@@ -2266,7 +2163,6 @@ Source : CNAM - Direction des Risques Professionnels Champ : caisses primaires d
 
 <!-- p. 104 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 102 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 ###### Précisions méthodologiques
 
@@ -2288,16 +2184,13 @@ Cet indicateur de nature statistique rend compte d’une variabilité qui peut s
 
 <!-- p. 105 -->
 <!-- entete-page: Obj ectif n°3 : Gar antir la viabilité financièr e de la br anche AT-MP Objectif n°3 : Garantir la viabilité financière de la branche AT-MP 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 103 -->
 
 ### 2.8. Viser l’équilibre financier de la branche AT-MP
 
 Finalité L’indicateur de taux d’adéquation des dépenses et des recettes retenu est similaire à celui présenté pour chacune des branches de la sécurité sociale. Il vise à apprécier l’équilibre financier de la branche accidents du travail - maladies professionnelles. Résultats Le taux d’adéquation des recettes aux dépenses de la branche AT-MP est de 104 % en 2024 : son solde est de +0,7 Md€ (cf. tableau 1). La trajectoire votée en LFSS pour 2025 fait état d’une baisse de l’excédent en 2025, où la branche verrait le niveau de ses dépenses croître fortement en raison de transferts en forte hausse. La branche deviendrait déficitaire à partir de 2026, ses cotisations baissant au bénéfice de la branche vieillesse. Au total, son déficit atteindrait 0,5 milliard d’euros en 2028 (cf. tableau 2).
 
-###### Tableau 1 ● Equilibre réalisé pour la branche AT-MP
-
 <!-- tableau id=p105-t242 pages=105 -->
-Tableau 1 ● Equilibre réalisé pour la branche AT-MP
+- **Titre** : Tableau 1 ● Equilibre réalisé pour la branche AT-MP
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2309,7 +2202,7 @@ Tableau 1 ● Equilibre réalisé pour la branche AT-MP
 <!-- /tableau -->
 
 <!-- tableau id=p105-t335 pages=105 -->
-Source : CCSS mai 2025.
+- **Titre** : Source : CCSS mai 2025.
 
 | Tableau 2 ● Equilibre projeté pour la branche AT-MP |  |  | 2024 (p) 2025 (p) 2026 (p) 2027 (p) 2028 (p) |  |  | Objectif |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2324,7 +2217,6 @@ Source : CCSS mai 2025.
 
 <!-- p. 106 -->
 <!-- entete-page: 2 • Objectifs / Résultats -->
-<!-- pied-page: 104 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 Construction de l’indicateur L’indicateur est fondé sur les comptes de la branche accidents du travail - maladies professionnelles tous régimes pour les exercices clos jusqu’en 2024 et la trajectoire prévisionnelle annexée à la LFSS pour 2025 de 2024 à 2028. Il rapproche, année après année, le total des charges supportées par la branche AT-MP du total de ses produits et apprécie l’écart éventuel entre ces deux grandeurs. L’équilibre de base de la branche est apprécié à l’aide du scénario macroéconomique sous-jacent à la loi de finances et la loi de financement initiale de la sécurité sociale pour 2025. Par construction, ce scénario inclut les mesures nouvelles. Précisions méthodologiques Le champ de cet indicateur est celui de la branche AT-MP tous régimes. Les dépenses sont exprimées en milliards d’euros courants. Les charges et produits présentés ici sont cohérents avec la définition retenue pour la LFSS : il s’agit de grandeurs nettes. Ainsi, les charges nettes et produits nets sont diminués des reprises de provisions sur prestations et n’intègrent pas les dotations sur provisions et admissions en non-valeur (ANV) sur actifs circulants (annulations de créances n’ayant plus de chances raisonnables d’être recouvrées).
 
@@ -2332,7 +2224,6 @@ Construction de l’indicateur L’indicateur est fondé sur les comptes de la b
 
 <!-- p. 107 -->
 <!-- entete-page: Objectif n°3 : Garantir la viabilité financière de la branche AT-MP 2 • Objectifs / Résultats -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 105 -->
 
 ### 2.9. Augmenter les montants récupérés dans le cadre des procédures de recours contre tiers
 
@@ -2351,19 +2242,16 @@ Finalité L’indicateur permet de suivre les sommes enregistrées au titre du r
 | ENIM 6,9% 6,4% 0,0% 1,1% 1,6% 0,8% 2,0% 1,2% 1,6% 1,2% | 0,7 | 0,2% |  |
 | Banque de France 12,1% 6,0% 4,5% 9,6% 8,2% 8,1% 12,5% 5,8% 4,5% 3,1% | 0,1 | 0,0% |  |
 | Tous régimes de base 3,5% 2,7% 2,7% 3,9% 4,0% 3,2% 3,9% 4,1% 3,4% 3,6% | 436,3 | 100,0% |  |
-<!-- /tableau -->
 
-Source : Commission des comptes de la Sécurité sociale - mai 2025. * Il s'agit du montant de produits nets (produits diminués des dotations aux provisions pour créances douteuses et ANV et yc reprises) de recours contre tiers enregistrés par chaque organisme en 2024. En 2024, les sommes enregistrées par la Cnam au titre des recours contre tiers nets ont représenté 3,9% des prestations légales servies par la caisse, après 3,5% en 2023, un pourcentage dans la moyenne constatée tous régimes. Pour le régime général, la part des produits de recours contre tiers dans le total des prestations légales servies par la branche a augmenté depuis 2013, même si cet indicateur a connu d’importantes fluctuations liées à la nature particulière de ces produits. Les produits nets de recours contre tiers peuvent en effet être très volatiles d’une année sur l’autre, en raison de l’importance des sommes en attente de recouvrement et des mouvements induits sur les provisions enregistrées dans les comptes. L’appel d’un remboursement par un tiers fait en effet dans de nombreux cas l’objet d’une contestation par ce dernier. Il s’ensuit l’enregistrement d’une créance qui est pour partie provisionnée pour couvrir le risque de non recouvrement à terme. Ainsi des variations dans les flux de provisionnement d’un exercice à l’autre peuvent influer largement sur le résultat global de l’indicateur. En 2017, cette méthode d’enregistrement des créances a été modifiée pour laisser place à une méthode plus rationnelle d’enregistrement de la créance lorsque celle-ci a été acceptée par le tiers et non plus lors de son émission, provoquant ainsi une baisse sensible des abandons de créances. Ceci s’est traduit par une baisse des produits de recours contre tiers, mais également par une forte baisse des annulations de créances (-28 %), accompagnée par une baisse tout aussi importante des provisions et reprises. En 2018, la progression des recours nets est due exclusivement à la poursuite de la baisse des admissions en non-valeur (-26 %), tandis qu’en 2019, la provision pour créances repart à la hausse (+23 %), neutralisée à son tour par une hausse des produits de 5 % (+25 M€). En 2020, les produits de recours contre tiers bruts subissent une baisse (-17,4 %), renversant la tendance constatée depuis 2010. Cette baisse serait surtout liée au recul des accidents survenus en 2020, conséquence des différents confinements provoqués par la crise sanitaire de la Covid-19. En 2021, les recours contre tiers bruts repartent à la hausse (+31,2 %) avec la reprise de l’activité et l’augmentation en parallèle des accidents du travail. Les abandons de créance sont également en nette augmentation (+57,1 %) après trois années de stagnation. En 2022, les produits bruts de recours contre tiers ont augmenté de 6 % alors que les abandons de créances ont baissé de 9 %. Au global, les recours contre tiers nets ont progressé de 11 %, reflétant l’effort de la branche à la compensation des coûts engendrés par des accidents causés par des tiers. Enfin, en 2023, les produits baissent de 13,5 % en raison de deux décisions rendues le 23 janvier 2023 par l'Assemblée plénière de la Cour de cassation qui concluent que les rentes versées ne réparent pas le déficit fonctionnel permanent des victimes. Cela a pour conséquence d’empêcher la CNAM de récupérer ces sommes à ce titre auprès des employeurs dans le cadre de la faute inexcusable de l’employeur, alors qu’auparavant ces sommes étaient récupérables auprès de ceux mis en cause puisque réputées intégrées dans le calcul des rentes. Les recours nets enregistrés en 2024 retrouvent quasiment leur niveau de 2022, malgré le fait que les deux décisions de justice de 2023 continuent de produire les mêmes effets en 2024, marquant les efforts déployés par les régimes en matière de recours contre tiers. Construction de l’indicateur Les données figurant dans les comptes de chaque régime de sécurité sociale, au titre de la branche AT-MP, sont reprises des comptes arrêtés de ces régimes. Précisions méthodologiques Les montants sont ceux des comptes de la sécurité sociale, tous régimes. Ils sont exprimés en millions d’euros courants, nets des variations de provisions et des admissions en non-valeur.
+- **Source** : Commission des comptes de la Sécurité sociale - mai 2025. * Il s'agit du montant de produits nets (produits diminués des dotations aux provisions pour créances douteuses et ANV et yc reprises) de recours contre tiers enregistrés par chaque organisme en 2024. En 2024, les sommes enregistrées par la Cnam au titre des recours contre tiers nets ont représenté 3,9% des prestations légales servies par la caisse, après 3,5% en 2023, un pourcentage dans la moyenne constatée tous régimes. Pour le régime général, la part des produits de recours contre tiers dans le total des prestations légales servies par la branche a augmenté depuis 2013, même si cet indicateur a connu d’importantes fluctuations liées à la nature particulière de ces produits. Les produits nets de recours contre tiers peuvent en effet être très volatiles d’une année sur l’autre, en raison de l’importance des sommes en attente de recouvrement et des mouvements induits sur les provisions enregistrées dans les comptes. L’appel d’un remboursement par un tiers fait en effet dans de nombreux cas l’objet d’une contestation par ce dernier. Il s’ensuit l’enregistrement d’une créance qui est pour partie provisionnée pour couvrir le risque de non recouvrement à terme. Ainsi des variations dans les flux de provisionnement d’un exercice à l’autre peuvent influer largement sur le résultat global de l’indicateur. En 2017, cette méthode d’enregistrement des créances a été modifiée pour laisser place à une méthode plus rationnelle d’enregistrement de la créance lorsque celle-ci a été acceptée par le tiers et non plus lors de son émission, provoquant ainsi une baisse sensible des abandons de créances. Ceci s’est traduit par une baisse des produits de recours contre tiers, mais également par une forte baisse des annulations de créances (-28 %), accompagnée par une baisse tout aussi importante des provisions et reprises. En 2018, la progression des recours nets est due exclusivement à la poursuite de la baisse des admissions en non-valeur (-26 %), tandis qu’en 2019, la provision pour créances repart à la hausse (+23 %), neutralisée à son tour par une hausse des produits de 5 % (+25 M€). En 2020, les produits de recours contre tiers bruts subissent une baisse (-17,4 %), renversant la tendance constatée depuis 2010. Cette baisse serait surtout liée au recul des accidents survenus en 2020, conséquence des différents confinements provoqués par la crise sanitaire de la Covid-19. En 2021, les recours contre tiers bruts repartent à la hausse (+31,2 %) avec la reprise de l’activité et l’augmentation en parallèle des accidents du travail. Les abandons de créance sont également en nette augmentation (+57,1 %) après trois années de stagnation. En 2022, les produits bruts de recours contre tiers ont augmenté de 6 % alors que les abandons de créances ont baissé de 9 %. Au global, les recours contre tiers nets ont progressé de 11 %, reflétant l’effort de la branche à la compensation des coûts engendrés par des accidents causés par des tiers. Enfin, en 2023, les produits baissent de 13,5 % en raison de deux décisions rendues le 23 janvier 2023 par l'Assemblée plénière de la Cour de cassation qui concluent que les rentes versées ne réparent pas le déficit fonctionnel permanent des victimes. Cela a pour conséquence d’empêcher la CNAM de récupérer ces sommes à ce titre auprès des employeurs dans le cadre de la faute inexcusable de l’employeur, alors qu’auparavant ces sommes étaient récupérables auprès de ceux mis en cause puisque réputées intégrées dans le calcul des rentes. Les recours nets enregistrés en 2024 retrouvent quasiment leur niveau de 2022, malgré le fait que les deux décisions de justice de 2023 continuent de produire les mêmes effets en 2024, marquant les efforts déployés par les régimes en matière de recours contre tiers. Construction de l’indicateur Les données figurant dans les comptes de chaque régime de sécurité sociale, au titre de la branche AT-MP, sont reprises des comptes arrêtés de ces régimes. Précisions méthodologiques Les montants sont ceux des comptes de la sécurité sociale, tous régimes. Ils sont exprimés en millions d’euros courants, nets des variations de provisions et des admissions en non-valeur.
+<!-- /tableau -->
 
 Organisme responsable de la production de l’indicateur : DSS
 
 <!-- p. 109 -->
-<!-- pied-page: Rapport d'évaluation des politiques de sécurité sociale - AT-MP • 107 -->
-
-## LISTE DES SIGLES UTILISES
 
 <!-- tableau id=p109-t117 pages=109 -->
-LISTE DES SIGLES UTILISES
+- **Titre** : LISTE DES SIGLES UTILISES
 
 | A |  |  |  |
 | --- | --- | --- | --- |
@@ -2408,7 +2296,6 @@ LISTE DES SIGLES UTILISES
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- pied-page: 108 • Rapport d'évaluation des politiques de sécurité sociale - AT-MP -->
 
 <!-- tableau id=p110-t074 pages=110 -->
 | L |  | V |  |
@@ -2416,10 +2303,8 @@ LISTE DES SIGLES UTILISES
 | LFSS | Loi de financement de la Sécurité sociale | VUL | Véhicule utilitaire léger |
 <!-- /tableau -->
 
-#### M
-
 <!-- tableau id=p110-t186 pages=110 -->
-M
+- **Titre** : M
 
 | MDAC2P | Majoration de durée d’assurance |  |
 | --- | --- | --- |

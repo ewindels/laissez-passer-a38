@@ -36,7 +36,6 @@ errata: []
 #### MAI 2022
 
 <!-- p. 3 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 3 -->
 
 ## Le mot du Premier président
 
@@ -51,12 +50,10 @@ Les juridictions financières assurent chaque année le suivi de la mise en œuv
 Les recommandations analysées dans le présent rapport ont été formulées par la Cour des comptes en 2017 et 2018 et, du fait de dispositions légales différentes, par les chambres régionales et territoriales des comptes entre octobre 2018 et décembre 2020. Les résultats confirment ceux des années précédentes : trois-quarts des recommandations émises par les juridictions financières sont mises en œuvre par les entités contrôlées, dont un tiers totalement et près de la moitié partiellement. L’impact de nos travaux sur l’amélioration de l’action publique est donc réel. J’insiste en effet beaucoup pour que nos recommandations, qui résultent d’instructions très poussées, aient un caractère opérationnel qui en renforce l’utilité immédiate pour les décideurs publics. Il existe bien entendu parfois des divergences entre les positions des juridictions financières et celles des administrations, collectivités et organismes contrôlés, et certaines recommandations ne sont pas suivies d’effet. D’autres ne sont mises en œuvre que partiellement. Elles sont proportionnellement plus nombreuses cette année, la nécessité d’apporter des réponses aux conséquences multiples de la crise sanitaire ayant fortement mobilisé les administrations et les collectivités, ce qui a pu retarder le lancement ou le déroulement de certaines réformes. Nos concitoyens peuvent cependant être certains que les propositions des juridictions financières sont très largement prises en compte. Elles enrichissent la réflexion des décideurs publics et contribuent à orienter leurs décisions ; elles les incitent à engager les réformes nécessaires pour une meilleure efficacité de l’action publique.
 
 <!-- p. 4 -->
-<!-- pied-page: 4 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 Pour la première fois cette année, conformément au projet stratégique JF 2025 de réforme des juridictions financières à l’horizon 2025 que j’ai souhaité impulser, un rapport spécifique est consacré au suivi des recommandations dont il était jusqu’alors rendu compte dans le rapport public annuel. Nous avons voulu rendre cette présentation plus concrète et plus vivante. Dans cette perspective, ce rapport, qui présente des données synthétiques, est illustré par de nombreux exemples permettant de mesurer l’impact de nos recommandations. Il comporte également, pour la première fois, des témoignages de dirigeants des services et organismes destinataires des recommandations des juridictions financières. Il continuera chaque année à s’enrichir pour contribuer encore mieux à l’information de nos concitoyens.
 
 <!-- p. 5 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 5 -->
 
 Fronton, Grand’ chambre de la Cour des Comptes, 2022
 
@@ -65,7 +62,6 @@ Fronton, Grand’ chambre de la Cour des Comptes, 2022
 Déclaration des droits de l’Homme et du citoyen du 26 août 1789
 
 <!-- p. 7 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 7 -->
 
 ## Qu’a-t-elle suivi en 2020 et 2021 ?
 
@@ -136,7 +132,6 @@ sociale et solidarité, générosité publique
 secteur médico-social
 
 <!-- p. 8 -->
-<!-- pied-page: 8 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 ## Combien de CRTC ? Qu’ont-elles suivi en 2020 et 2021 ?
 
@@ -233,7 +228,6 @@ SAINT-PIERRE-ET-MIQUELON
 0,5 45 0,4 58
 
 <!-- p. 9 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 9 -->
 
 ## Sommaire
 
@@ -292,7 +286,6 @@ SAINT-PIERRE-ET-MIQUELON
 5 - Le terminal multimodal du Havre  35
 
 <!-- p. 10 -->
-<!-- pied-page: 10 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 ##### D - Quelques exemples de l’impact des recommandations sur l’amélioration
 
@@ -347,7 +340,6 @@ SAINT-PIERRE-ET-MIQUELON
 # des recommandations
 
 <!-- p. 13 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 13 -->
 
 ## Le cadre général de formulation et de suivi des recommandations
 
@@ -406,7 +398,6 @@ Source : Cour des comptes
 [^2]: 2 La Cour des comptes comporte sept chambres, une chambre spécialisée dans le contentieux et six chambres « thématiques », ayant chacune un domaine de compétences. Elles peuvent travailler soit séparément, soit ensemble si le sujet examiné est transversal. Lorsque l’enquête comporte à la fois un volet « État » et un volet « collectivités territoriales », la Cour et les chambres régionales et territoriales des comptes travaillent ensemble pour la réaliser et délibérer sur le rapport.
 
 <!-- p. 14 -->
-<!-- pied-page: 14 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 Les constats et recommandations sont contredits : ils sont adressés aux responsables des administrations ou organismes concernés qui peuvent ainsi faire part de toutes leurs observations. Ils ne sont définitifs qu’après prise en compte de ces observations et, s’il y a lieu, audition de ces mêmes responsables.
 
@@ -443,7 +434,6 @@ De plus, lorsqu’un contrôle ou une enquête portant sur un organisme ou une p
 [^3]: 3 Certains rapports ne sont pas publiés, notamment lorsqu’ils comportent des observations constituant des secrets protégés par la loi (secret des affaires, secret de la défense, secret médical…).
 
 <!-- p. 15 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 15 -->
 
 ### B - Quels sont les organismes soumis à l’obligation de suivi des recommandations ?
 
@@ -508,7 +498,6 @@ Chambres de commerce et d’industrie et chambres des métiers et de l’artisan
 Établissements publics fonciers de l’État
 
 <!-- p. 16 -->
-<!-- pied-page: 16 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 Un périmètre de suivi élargi, pour les CRTC,
 
@@ -525,14 +514,14 @@ Pour la Cour, ce suivi porte sur les recommandations formulées dans les rapport
 Ce recul de trois années leur permet de disposer d’un délai raisonnable pour engager les réformes nécessaires. La concrétisation de certaines recommandations peut en effet prendre plusieurs années, par exemple lorsqu’il s’agit de réorienter une politique publique pour qu’elle produise de meilleurs résultats. Il est parfois nécessaire de réaliser des études complémentaires, de consulter les parties prenantes, voire même de réviser la loi.
 
 <!-- tableau id=p016-t413 pages=16 -->
-Élaboration de la synthèse du suivi des recommandations de la Cour des comptes
+- **Titre** : Élaboration de la synthèse du suivi des recommandations de la Cour des comptes
 
 | Année N - 3 | Printemps Année N | Automne Année N |
 | --- | --- | --- |
 | Formulation et publication des recommandations suivies en année N | Envoi des formulaires de suivi des recommandations à leurs destinataires et analyse de leurs réponses | Synthèse par chaque chambre de la Cour destinée à la synthèse nationale |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ###### 2 - Le suivi réalisé par les CRTC
 
@@ -547,17 +536,16 @@ Dans certains cas, des recommandations des CRTC peuvent être mises en œuvre au
 [^4]: 4 Dans chaque région est instituée une CTAP (art. L. 1111-9-1 du CGCT), qui peut débattre et rendre des avis sur tous les sujets relatifs à l’exercice de compétences et à la conduite de politiques publiques nécessitant une coordination ou une délégation de compétences entre les collectivités territoriales et leurs groupements.
 
 <!-- p. 17 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 17 -->
 
 <!-- tableau id=p017-t107 pages=17 -->
-Élaboration de la synthèse du suivi des recommandations des CRTC
+- **Titre** : Élaboration de la synthèse du suivi des recommandations des CRTC
 
 | Année N - 2 | Année N - 1 | 1er trimestre année N |
 | --- | --- | --- |
 | Communication du rapport d’observations définitives de la chambre | Présentation par l’exécutif du rapport de suivi à l’assemblée délibérante | Élaboration par la chambre d'une synthèse présentée en CTAP et transmise à la Cour des comptes pour la synthèse nationale |
-<!-- /tableau -->
 
-Source : Cour des comptes a) L’impact de la crise sanitaire sur le suivi des recommandations
+- **Source** : Cour des comptes a) L’impact de la crise sanitaire sur le suivi des recommandations
+<!-- /tableau -->
 
 En 2020, compte tenu de l’état d’urgence sanitaire instauré par la loi n° 2020-290 du 23 mars 2020 pour faire face à l’épidémie de covid 19, prorogé par la loi n° 2020-546 du 11 mai 2020, les organismes publics ont assumé leurs compétences dans des conditions difficiles.
 
@@ -586,7 +574,6 @@ remplir totalement.
 Source : Cour des comptes recommandation.
 
 <!-- p. 18 -->
-<!-- pied-page: 18 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 Le taux global de mise en œuvre des recommandations par les organismes contrôlés (Cour et CRTC) est resté stable depuis 2018, avec  près de 80 % de recommandations complètement ou partiellement mises en œuvre.
 
@@ -595,7 +582,7 @@ La baisse de la proportion de « recommandations complètement suivies d’effe
 Évolution globale du degré de mise en œuvre des recommandations de la Cour et des CRTC au cours
 
 <!-- tableau id=p018-t216 pages=18 -->
-des quatre dernières campagnes de suivi
+- **Titre** : des quatre dernières campagnes de suivi
 
 | Année de suivi | Année de suivi |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -604,11 +591,10 @@ des quatre dernières campagnes de suivi
 | 2019 |  | 41 % |  | 34 % |  | 22 % | 3 % | Non mise en œuvre |
 | 2018 | 40 | % |  | 39 % |  | 19 % | 2 % | Sans objet |
 | 0 % 20 % |  |  | 40 % 60 % |  | 80 % 100 % |  |  |  |
+
+- **Source** : Cour des comptes
+- **Lecture** : le taux est constitué par le rapport entre :
 <!-- /tableau -->
-
-Source : Cour des comptes
-
-Note de lecture : le taux est constitué par le rapport entre :
 
 - au numérateur : la somme des recommandations des juridictions financières ayant été mises en œuvre (totale, partielle ou en cours) parmi à la fois les recommandations formulées dans les publications de la Cour de l’année n-3 et les recommandations des chambres régionales et territoriales des comptes (CRTC) suivies dans le cadre de l’article L. 243-9 du code des juridictions financières ;
 
@@ -625,7 +611,6 @@ Note de lecture : le taux est constitué par le rapport entre :
 # de la Cour des comptes
 
 <!-- p. 21 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 21 -->
 
 ## Le suivi de la mise en œuvre des recommandations de la Cour des comptes
 
@@ -637,17 +622,15 @@ Des échanges sont organisés entre la Cour et les organismes qui ont fait l’o
 
 La diminution du nombre de recommandations suivies en 2020 et en 2021 s’explique par la réduction du nombre de publications réalisées en 2017 et 2018. Le cycle des travaux de la Cour l’a en effet conduite à moins publier ces deux années-là, le nombre de rapports publics thématiques, de rapports au Parlement ou de référés étant variable d’une année à l’autre.
 
-###### Nombre de recommandations de la Cour suivies au cours des quatre dernières années
-
 <!-- tableau id=p021-t395 pages=21 -->
-Nombre de recommandations de la Cour suivies au cours des quatre dernières années
+- **Titre** : Nombre de recommandations de la Cour suivies au cours des quatre dernières années
 
 | Millésime des rapports et recommandations › Campagne de suivi | 2015 › 2018 | 2016 › 2019 | 2017 › 2020 | 2018 › 2021 |
 | --- | --- | --- | --- | --- |
 | Nombre de recommandations suivies | 553 | 626 | 411 | 399 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 La proportion de recommandations complètement ou partiellement mises en œuvre se situe autour de 75 %.
 
@@ -714,7 +697,6 @@ Source : Cour des comptes Note de lecture : le taux est constitué par le rappor
 [^0]: 0 % 20 % 40 % 60 % 80 % 100 %
 
 <!-- p. 22 -->
-<!-- pied-page: 22 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 En 2021, on constate également un recul sensible du taux de recommandations totalement mises en œuvre. Cela s’explique par les effets de la crise sanitaire, qui a mobilisé fortement tous les acteurs publics. Ce taux recouvre d’ailleurs des réalités sensiblement différentes selon les missions ministérielles : les secteurs de la santé et de la solidarité présentent un taux de mise en œuvre particulièrement faible en 2021 du fait de leur exposition plus forte à la crise sanitaire.
 
@@ -797,7 +779,6 @@ Dans un rapport établi en 2011 à la demande du comité d’évaluation et de c
 Afin de vérifier la mise en œuvre de recommandations formulées en 2011, la Cour a réalisé une nouvelle enquête en 2016 et publié ses constats dans un chapitre du rapport public annuel de 2017. Elle relevait alors que cette politique avait enregistré des progrès notables en matière de capacité d’accueil et de conditions de prise en charge des bénéficiaires.
 
 <!-- p. 23 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 23 -->
 
 Toutefois, elle constatait que l’impact de la crise économique et du contexte international n’avait pas permis une adaptation suffisante à des besoins sans cesse croissants, le nombre de personnes sans domicile ayant augmenté de façon massive (+ 44 %) en dix ans.
 
@@ -822,7 +803,6 @@ Par ailleurs, le problème de la sous-budgétisation chronique des dépenses li�
 La Cour a poursuivi son effort d’analyse et de suivi de cette politique publique en consacrant au plan «  logement d'abord » 2018-2022 un référé, publié le 7 janvier 2021, dans lequel elle formule quatre nouvelles recommandations pour en accroître l'efficacité.
 
 <!-- p. 24 -->
-<!-- pied-page: 24 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 ##### 2 - La politique publique menée en direction des personnes présentant des troubles du spectre de l’autisme
 
@@ -871,7 +851,6 @@ Des efforts en matière de recherche
 D’autres mesures paraissaient en 2019 répondre, dans leur principe, à des recommandations de la Cour, mais leur portée concrète demeurait incertaine. Deux ans plus tard, ces mesures ont produit leurs effets. Ainsi, dans le champ de la recherche, le groupement d’intérêt scientifique (GIS) « Autisme et troubles du neurodéveloppement » regroupe plus de 100 équipes de recherche, parmi lesquelles 26 réalisent des travaux sur plusieurs troubles du neurodéveloppement et 11 portent des projets en sciences humaines et sociales (qui incluent les sciences de l’éducation).
 
 <!-- p. 25 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 25 -->
 
 Des mesures d’organisation
 
@@ -894,7 +873,6 @@ Une amélioration de la mise en œuvre du droit au compte
 Le droit au compte permet à toute personne physique ou morale, domiciliée en France ou de nationalité française, de solliciter la Banque de France pour obtenir l’ouverture d’un compte bancaire gratuit et offrant des services de base. Plus de 45 000 personnes physiques en ont bénéficié en 2020 malgré une procédure complexe, un défaut d’implication de certains établissements de crédit et l’exclusion du dispositif de publics pourtant en difficulté.
 
 <!-- p. 26 -->
-<!-- pied-page: 26 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 Conformément aux recommandations de la Cour, la procédure a été réformée par le décret n° 2022-347 du 11 mars 2022. Les demandeurs peuvent désormais saisir la Banque de France même s’ils ne disposent pas d’une attestation de refus d’ouverture de compte, qui pouvait être difficile à obtenir. De plus, le délai dans lequel les établissements bancaires désignés par la Banque de France doivent indiquer les pièces justificatives nécessaires à l’ouverture du compte est désormais encadré et limité à trois jours ouvrés. Enfin, les établissements bancaires ont désormais l’obligation d’informer la Banque de France, qui n’avait jusqu’à présent qu’une visibilité très partielle sur la mise en œuvre effective du droit au compte, des motifs de refus d’ouverture de compte ou de résiliation d’un compte relevant de cette procédure. Ces données permettront d’améliorer le pilotage du dispositif.
 
@@ -921,7 +899,6 @@ Malgré une forte augmentation des dépenses, qui atteignaient au total 9,6 Md�
 [^7]: 7 Ce montant global correspondait aux dépenses totales de soins de ville liés à l’ophtalmologie, à l’orthoptie et à l’optique médicale et à celles des établissements de santé et de médicaments onéreux utilisés dans la prise en charge de la dégénérescence maculaire liée à l’âge (DMLA).
 
 <!-- p. 27 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 27 -->
 
 Typologie des soins visuels
 
@@ -964,7 +941,6 @@ On peut surtout souligner l’effet des travaux de la Cour sur le processus déc
 [^8]: 8 Décret n° 2020-475 du 24 avril 2020.
 
 <!-- p. 28 -->
-<!-- pied-page: 28 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 Une autre enquête tend à mettre en évidence une réduction des délais pour obtenir des rendez-vous de contrôle périodique de la vue (en moyenne une semaine de moins par rapport à 2019, soit deux mois) mais des délais plus longs pour de nouveaux symptômes pouvant relever d’une urgence (en moyenne 32 jours contre 27 en 2019).
 
@@ -991,7 +967,6 @@ Ces recommandations n’ont été mises en œuvre que de manière incomplète.
 [^10]: 10 Le regroupement des professionnels autour de plateaux techniques pour mieux mailler le territoire n’a pas été engagé.
 
 <!-- p. 29 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 29 -->
 
 Une coordination des acteurs en cours de rationalisation
 
@@ -1018,7 +993,6 @@ Le rapport sur la formation des demandeurs d'emploi remis en mai 2018 à la comm
 Dans sa conception, il présente d’incontestables améliorations par rapport aux plans précédents en ce qui concerne l’élaboration partagée de stratégies nationale et régionales, la contractualisation avec les régions dans le cadre de pactes régionaux d’in-vestissement dans les compétences la définition, d’indicateurs de suivi plus complets et d’une véritable démarche d’évaluation intégrée (dotée de moyens spécifiques et d’un conseil scientifique).
 
 <!-- p. 30 -->
-<!-- pied-page: 30 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 Le PIC ne répond toutefois qu’imparfaitement aux recommandations de la Cour, qui visaient à donner un cadre plus pérenne à cette politique publique, au-delà des plans conjoncturels, qu’il s’agisse du cadre d’intervention des acteurs, de la mise en réseau des centres d’animation et des ressources d'information sur la formation et des observatoires régionaux pour l’emploi et la formation.
 
@@ -1041,7 +1015,6 @@ La Cour recommandait de construire la future LPM sur des bases sincères et réa
 Les ressources de la LPM 2019-2025 ne reposent ainsi plus que sur des crédits budgétaires. Le recours aux ressources exceptionnelles attendues de cessions immobilières et de ventes de fréquences hertzienne, incertaines dans leur montant et dans leur calendrier, est désormais exclu, de même que les économies hypothétiques attendues des réformes du ministère.
 
 <!-- p. 31 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 31 -->
 
 S’agissant du financement des surcoûts occasionnés par les opérations extérieures et les missions intérieures, la LPM 2019-2025 a programmé une forte augmentation de la provision annuelle, qui est passée de 450 M€ en 2017 à 1 100 M€ en 2021. Les surcoûts nets constatés en cours de gestion et non couverts par la provision ont été fortement réduits. Ils n’ont toutefois pas totalement disparu. Alors que la LPM prévoyait un financement interministériel de ces surcoûts, ils restent en fait financés intégralement par le ministère des armées sous enveloppe de crédits, le financement interministériel prévu par la LPM n’étant pas mis en œuvre.
 
@@ -1062,7 +1035,6 @@ En revanche, la recommandation préconisant de « déclarer les dépenses de dé
 Créée par l’État en 2010, la SGP est chargée de la réalisation de l’infrastructure nouvelle de métro en rocade autour de Paris. Après s’être concentrée sur la conception du projet, la SGP devait mettre en œuvre la phase de réalisation dans un calendrier particulièrement contraint en raison notamment de l’organisation des jeux olympiques et paralympiques en 2024.
 
 <!-- p. 32 -->
-<!-- pied-page: 32 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 Source : Société du Grand Paris (SGP)
 
@@ -1075,7 +1047,6 @@ Une rationalisation de son organisation
 La Cour a notamment souligné la faiblesse des effectifs de la SGP comparés à ceux mobilisés pour des grands projets analogues à l’étranger. Cette situation obligeait cette dernière à recourir massivement à de l’assistance à maîtrise d’ouvrage, avec un risque de dépendance vis à-vis de son principal prestataire en la matière, et des difficultés à piloter l’ensemble de ses fournisseurs. La Cour a recommandé à la SGP d’être capable de s’organiser en mode projet et de disposer d’une équipe compétente mieux dimensionnée. Elle préconisait de définir une trajectoire pluriannuelle des plafonds d'emplois qui lui étaient alloués. Cette recommandation a été totalement mise en œuvre, la SGP ayant bénéficié depuis d’une croissance significative de ses effectifs, passés de 2018 à 2020 de 236 à 714 salariés, et d’une trajectoire pluriannuelle portant ceux-ci à 1 050 ETP en 2022.
 
 <!-- p. 33 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 33 -->
 
 ###### L’avis de Frédéric Brédillot
 
@@ -1102,7 +1073,6 @@ Le parc immobilier du ministère de la justice, valorisé à 10 Md€ pour 5,5 m
 En 2017, au moment où d’ambitieux programmes immobiliers étaient envisagés à travers, notamment, des contrats de partenariats public-privé (PPP), la Cour des comptes a conduit une enquête approfondie sur la programmation des opérations et sur le pilotage et la réalisation des plus emblématiques d’entre elles, notamment la construction du nouveau tribunal judiciaire de Paris. L’enquête a comporté l’examen de la situation particulière de certains territoires, correspondant aux ressorts des cours d’appel de Paris, Caen, Aix-en-Provence, Lyon, Riom, Colmar et Metz et des directions interrégionales des services pénitentiaires de Lyon, Lille et Strasbourg. La procédure a associé les entreprises concernées par la gestion des contrats de PPP, seize d’entre eux ayant été analysés.
 
 <!-- p. 34 -->
-<!-- pied-page: 34 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 Le rapport public thématique issu de cette enquête soulignait la difficulté de l’équation budgétaire à laquelle se trouvait confronté le ministère de la justice, avec des besoins qualifiés de considérables et des priorités particulièrement changeantes. La Cour avait critiqué l’utilisation des PPP, qu’elle qualifiait de réponse inadaptée à laquelle elle invitait à ne plus avoir recours. Elle soulignait également la nécessité de définir une politique immobilière à la fois globale et réaliste. Les recommandations formulées sur ces deux points ont été largement mises en œuvre.
 
@@ -1127,7 +1097,6 @@ Inauguré en 1998, le stade de France est une réussite architecturale, urbaine 
 Source : Adobe Stock
 
 <!-- p. 35 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 35 -->
 
 Dans un référé relatif au contrat de concession et au devenir du stade de France, adressé le 21 novembre 2018 au Premier ministre, la Cour formulait trois recommandations. Trois ans après, elle constate les efforts réalisés pour leur mise en œuvre puisqu’une recommandation a été suivie d’effet et que les deux autres sont en cours de déploiement et devraient aboutir prochainement.
 
@@ -1154,7 +1123,6 @@ La Cour a achevé d’examiner en 2018 la conduite du projet de terminal multimo
 La Cour a examiné le détail de l’opération et les facteurs d’échec imputables au Port du Havre, liés à l’organisation de ses installations ou à sa gouvernance. Elle a aussi identifié des facteurs externes comme la desserte ferroviaire du port et les difficultés de l’État à définir et mettre en œuvre une politique d’aménagement du territoire et une politique intermodale de transports cohérentes. Cinq recommandations avaient été formulées, relevant soit du Port, soit du soutien et de l’encadrement de l’activité des ports par leur administration de tutelle.
 
 <!-- p. 36 -->
-<!-- pied-page: 36 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 Un meilleur pilotage et une trajectoire redressée
 
@@ -1189,7 +1157,6 @@ Une utilisation effective des échanges automatiques d’informations fiscales e
 La Cour a également recommandé que cette fermeture soit accompagnée d’une exploitation la plus efficace possible des informations issues des échanges entre États, en signalant à cette occasion l’existence de difficultés à anticiper.
 
 <!-- p. 37 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 37 -->
 
 La Cour a pu constater depuis que cette recommandation a été mise en œuvre. La DGFiP s’est organisée pour participer aux programmes d’échanges automatisés d’informations d’intérêt fiscal. Sur les revenus, un échange réciproque annuel a été mis en place dans le cadre de l’Union européenne. Il porte sur les informations détenues par les administrations fiscales au titre des obligations déclaratives des personnes non résidentes fiscales imposées dans un autre pays de l’Union. Sur les comptes financiers, un échange réciproque annuel a été mis en place dans un cadre multilatéral et partiellement réciproque avec les États-Unis. Les informations proviennent des déclarations obligatoires des institutions financières.
 
@@ -1228,7 +1195,6 @@ D’autres leviers peuvent encore être activés pour améliorer la situation du
 # et territoriales des comptes
 
 <!-- p. 41 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 41 -->
 
 ## Le suivi de la mise en œuvre des recommandations des chambres régionales et territoriales des comptes
 
@@ -1259,7 +1225,7 @@ Entre octobre 2018 et décembre 2020, les CRTC ont adressé 717 rapports d’obs
 Cette difficulté a cessé l’année suivante, puisque le taux de retour des organismes est revenu en 2021 aux proportions habituelles, à près de 94 %. Cette améliora­tion résulte aussi du travail de relance effectué par les chambres auprès des organismes concernés.
 
 <!-- tableau id=p041-t659 pages=41 -->
-Rapports de suivi transmis dans le cadre de la loi NOTRé
+- **Titre** : Rapports de suivi transmis dans le cadre de la loi NOTRé
 
 | Millésime des observations définitives › Campagne de suivi | 2017 – 2018 › 2019 | 2018 – 2019 › 2020 | 2020 › 2021 |
 | --- | --- | --- | --- |
@@ -1268,12 +1234,11 @@ Rapports de suivi transmis dans le cadre de la loi NOTRé
 | % de transmission | 95 % | 72 % | 94 % |
 | Recommandations efef ctivement suivies (b) | 2 182 | 2 366 | 1 627 |
 | Ratio : recommandations moyennes par rapport (b/a) | 6,6 | 7,3 | 6,6 |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
 <!-- p. 42 -->
-<!-- pied-page: 42 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 ###### 2 - La qualité des rapports de suivi
 
@@ -1302,7 +1267,7 @@ La loi n’impose pas de débat et de vote de l’assemblée délibérante lors 
 Évolution du degré de mise en œuvre des recommandations des CRTC
 
 <!-- tableau id=p042-t637 pages=42 -->
-au cours des quatre dernières campagnes de suivi NOTRé
+- **Titre** : au cours des quatre dernières campagnes de suivi NOTRé
 
 | Année de suivi | Année de suivi |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1311,12 +1276,11 @@ au cours des quatre dernières campagnes de suivi NOTRé
 | › 2019 |  | 44 % |  | 31 | % |  | 22 % | Non mise en œuvre |
 | › 2018 | 41 % |  |  | 38 % |  |  | 19 % | Sans objet |
 | › 0 % 20 % |  |  | 40 % | 60 % |  | 80 | % 100 % |  |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
 <!-- p. 43 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 43 -->
 
 Deux bonnes pratiques, qui s’étaient diffusées avant la crise, doivent à nouveau se renforcer.
 
@@ -1369,7 +1333,6 @@ Source : Cour des comptes
 [^1]: 1 121
 
 <!-- p. 44 -->
-<!-- pied-page: 44 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 Les recommandations relatives à la performance de la gestion sont plus diverses, même si deux types ressortent : d’une part, celles relatives à la gouvernance et l’organisation (renforcement du contrôle interne, mise en place d’un règlement de service, conventionnement etc.) ; d’autre part, celles visant à accroître la qualité de la prévision et de l’exécution budgétaire (en fonctionnement comme en investissement).
 
@@ -1450,7 +1413,6 @@ Source : Cour des comptes
 [^19]: 19 %
 
 <!-- p. 45 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 45 -->
 
 Ces entités se sont vues adresser 2  702 recommandations au cours de la période, à 47 % au titre de rappels du droit et à 53 % au titre de la performance de leur gestion. Cette répartition générale masque de fortes différences selon la catégorie juridique des organismes concernés. Les domaines les plus fréquents diffèrent quelque peu de ce qui est observé pour les collectivités et EPCI. Alors que pour ces derniers les sujets de gouvernance, de comptabilité et de GRH sont de poids relativement équivalent, autour de 20 %, tel n’est pas le cas pour les entités non soumises au suivi NOTRé, pour qui les enjeux de gouvernance dominent très nettement, avec près de 40 % des recommandations émises chaque année.
 
@@ -1499,7 +1461,6 @@ Un pilotage du patrimoine peu efficace sans outil dédié : l’exemple de Sai
 Les services de la commune de Saint-Malo ne disposaient pas d’outil dédié au recensement de l’ensemble des biens, permettant une identification, un historique et une programmation pluriannuelle des travaux d’entretien à réaliser sur les bâtiments. Compte tenu de l’importance du patrimoine communal, notamment historique, et de la progression des sommes consacrées à son entretien, la chambre a recommandé à la commune d’effectuer un suivi sur tableur des travaux réalisés et d’élaborer un programme pluriannuel des travaux d’entretien de son patrimoine, a minima sur cinq années. Cependant, la crise et le report des élections municipales n’ont pas permis de finaliser ce chantier et, un an après le contrôle de la chambre, le programme pluriannuel n’avait pas été présenté devant le conseil municipal.
 
 <!-- p. 46 -->
-<!-- pied-page: 46 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 Dans près de 140 cas, cette fiabilisation des comptes supposait, en vertu du principe de prudence, de provisionner les risques. Conformément aux dispositions du code général des collectivités territoriales (CGCT) (notamment les articles L. 2312-1, L. 3312-1 L. 4312-1, D. 2312-3), il s’agit, pour les collectivités, de constituer une provision dès qu’apparaît un risque susceptible de les conduire à verser une somme d’argent significative. Dans certains cas, l’instruction comptable oblige sans alternative à constituer de telles provisions.
 
@@ -1528,7 +1489,6 @@ Au-delà de la seule question de la durée légale, les sujets de régularisatio
 D’ailleurs, près de 200 recommandations sur la période ont porté sur les enjeux de primes et d’indemnité. Les primes versées aux agents doivent à la fois être prévues par un décret institutif, être autorisées de manière précise par l’assemblée délibérante et respecter les plafonds ou règles d’attribution réglementaires. En particulier, le régime indemnitaire institué ne peut être plus favorable que celui prévu pour les fonctionnaires de l’État exerçant des fonctions comparables, selon le principe général posé à l’article 88 de la loi du 26 janvier 1984 portant dispositions statutaires relatives à la fonction publique territoriale. Le régime en vigueur dans les collectivités territoriales est donc, le plus souvent, la transposition de textes applicables à la fonction publique d’État, comme par exemple celui régissant les heures supplémentaires ou le nouveau régime indemnitaire tenant compte des fonctions, des sujétions, de l’expertise et de l’engagement professionnel (RIFSEEP). De nombreuses recommandations concernent le versement des indemnités horaires pour travaux supplémentaires ou la mise en place d’un système automatisé de contrôle du temps de travail (pointeuse) permettant de les dé­compter ou de faire mieux encadrer par l’assemblée délibérante les catégories de personnels autorisés à effectuer ces heures.  À la marge du domaine du régime indemnitaire, quelques recommandations visent des versements au titre de la nouvelle boni­fication indiciaire dépourvus de base légale.
 
 <!-- p. 47 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 47 -->
 
 ###### 2 - La modernisation de l’action publique
 
@@ -1571,7 +1531,6 @@ Sans objet comptables. Ces annexes constituent des éléments d’information d�
 [^0]: 0 % 20 % 40 % 60 % 80 % 100 %
 
 <!-- p. 48 -->
-<!-- pied-page: 48 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 Dans près de 80 cas, les CRTC ont invité la collectivité à enrichir le rapport d’orientation budgétaire d’une programmation pluri­ annuelle des investissements (PPI). Sans être une prescription expresse du CGCT, la PPI est un élément de prospective des opérations d’équipement en cours ou envisagées indispensable à une prise de décision budgétaire éclairée. Il permet aux élus de disposer de toute l’information nécessaire sur les engagements pluriannuels envisagés. Cette PPI doit être actualisée chaque année en fonction des réalisations intervenues précédemment. Idéalement, elle doit être adossée à un exercice de prospective financière susceptible de s’assurer de la soutenabilité du programme d’équipement.
 
@@ -1598,7 +1557,6 @@ Sur la période, plus de 200 recommandations ont porté sur les diverses facette
 [^11]: 11 Art. 10 de la loi n° 2000-321 du 12 avril 2000 relative aux droits des citoyens dans leurs relations avec les administrations.
 
 <!-- p. 49 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 49 -->
 
 Ces sujets sont loin de faire l’objet d’une appréciation partagée avec les acteurs locaux : à l’occasion des deux campagnes de suivi 2020 et 2021,  moins de 10 % des recommandations avaient été complètement mises en œuvre, alors que plus de la moitié n’avait pas fait l’objet d’actions ou se heurtaient à un refus des collec­tivités concernées. Ainsi en est-il de la commune d’agglomération d’Agde qui, refusant de mettre en œuvre la recommandation tendant à favoriser le transfert de la compétence urbanisme à la communauté, a expliqué que, conformément à la loi du 14 novembre 2020 prolongeant l’état d’urgence et à la loi Alur, les communes membres se sont largement prononcées contre un transfert de la compétence à l’EPCI. De même, la commu­ nauté d’agglomération Nîmes Métropole a refusé de mettre en œuvre la recommandation tendant à faire délibérer le conseil communautaire sur le passage en communauté urbaine, expliquant que les conditions juridiques relatives à l’exercice de certaines compétences n’étaient pas réunies.
 
@@ -1617,7 +1575,6 @@ Une clarification des compétences retardée par la crise : l’exemple d’An
 [^12]: 12 Ces constats de la CRC avaient été effectués avant le déclenchement de la crise, laquelle a allongé les délais de procédure et retardé la communicabilité du rapport final - mis en ligne en septembre 2020.
 
 <!-- p. 50 -->
-<!-- pied-page: 50 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 c) Les transports express régionaux à l’heure de l’ouverture à la concurrence : la nécessité d’un pilotage plus resserré
 
@@ -1670,7 +1627,6 @@ Sans objet de la simple comparaison de devis à l’appel d’offres européen, 
 [^0]: 0 % 20 % 40 % 60 % 80 % 100 %
 
 <!-- p. 51 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 51 -->
 
 économique de ces services délégués, l’étendue du patrimoine concerné et les engagements financiers des collectivités territoriales ne sont ni précisément connus, ni recensés de façon fiable.
 
@@ -1695,7 +1651,6 @@ Or, les juridictions financières relèvent fréquemment l’asymétrie d’info
 [^14]: 14 Voir les enquêtes publiées au rapport public annuel : le stationnement urbain en 2017, les centres aquatiques en 2018, les établissements thermaux en 2019, la restauration collective en 2020 et les casinos en 2021.
 
 <!-- p. 52 -->
-<!-- pied-page: 52 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 Si les constats des recommandations permettent parfois de régulariser les relations avec les délégataires de services publics (affermage du domaine thermal de la commune de Capvern par exemple), tel n’est pas toujours le cas. Certaines collectivités se sont opposées à la mise en œuvre d’une recommandation sur ce sujet. La commune du Touquet-Paris-Plage a ainsi refusé de mettre en œuvre la recommandation tendant à régulariser ses relations avec l’agence d’attractivité en Opale-Canche-Authie, indiquant en réponse que son analyse diffère de celle de la chambre et qu’elle considère que « l’Agence d’attractivité n’est pas un opérateur agissant sur un marché concurrentiel ».
 
@@ -1716,7 +1671,6 @@ Seules quatre collectivités étaient concernées pour la campagne de suivi 2021
 [^16]: 16 Source : Fédération nationale des collectivités concédantes et régies (FNCCR).
 
 <!-- p. 53 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 53 -->
 
 ### C - Deux exemples de l’impact des travaux des CRTC sur le service rendu aux usagers
 
@@ -1747,7 +1701,6 @@ Le parcours de l’enfant devait donc être repensé pour assurer une orientatio
 Il est dès lors apparu indispensable de clarifier et simplifier le pilotage national de cette politique, l’État, garant de l’égalité de traitement des enfants protégés sur le territoire, n’assurant pas suffisamment ce rôle.
 
 <!-- p. 54 -->
-<!-- pied-page: 54 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 Le parcours des mineurs relevant de la protection de l’enfance
 
@@ -1842,7 +1795,6 @@ accompagnement des jeunes majeurs
 Source : Cour des comptes
 
 <!-- p. 55 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 55 -->
 
 ###### Une enquête ayant débouché sur près de 150 recommandations nationales et locales
 
@@ -1945,7 +1897,6 @@ Nièvre
 [^0]: 0 %
 
 <!-- p. 56 -->
-<!-- pied-page: 56 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 C.  Ce troisième domaine porte sur les contrôles des établissements et services de protection de l’enfance et la qualité des dossiers des mineurs protégés.
 
@@ -2006,7 +1957,6 @@ Sans objet
 Source : Cour des comptes
 
 <!-- p. 57 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 57 -->
 
 ###### Détecter les situations à risque et contrôler les opérateurs de terrain
 
@@ -2055,7 +2005,6 @@ Mesures immédiates Signalement externe
 Source : Cour des comptes
 
 <!-- p. 58 -->
-<!-- pied-page: 58 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 En Nouvelle-Aquitaine, cette question a donné lieu à une recommandation similaire aux départements de Haute-Vienne et des Deux-Sèvres, visant à conclure une convention avec le tribunal judiciaire et à promouvoir des rencontres régulières et des échanges d’information. Pour la Haute-Vienne, ceci faisait porter sur le département une obligation non prévue par le cadre juridique actuel et « exorbitante » puisque, selon lui, le tribunal judiciaire n’y était pas favorable. Pour les Deux-Sèvres en revanche, des rencontres régulières et l’adoption prochaine du schéma enfance permettaient de construire une telle convention à l’horizon 2021.
 
@@ -2108,7 +2057,6 @@ de prise en charge, contrat de séjour)
 Remis à tous les acteurs
 
 <!-- p. 59 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 59 -->
 
 Les CRC ont, dans plusieurs cas, relevé le caractère déficient de ces projets dans les départements contrôlés, les appelant à se conformer à cette obligation juridique. Un an après ces recommandations, en 2021, certains n’avaient pas encore pu avancer sur ce dossier, en raison notamment de la crise sanitaire, comme dans le cas des Pyrénées-Atlantiques. Un seul département, l’Indre, qui n’avait recours que de ma­nière très ponctuelle au PPE qui constitue pourtant une obligation légale, a indiqué qu’il n’envisageait de le mettre en œuvre qu’« autant que possible », arguant du fait qu’il ne s’agit, selon lui, que «  d’une formalisation, et non d’une condition nécessaire ou suffisante de l’amélioration de la prise en charge ».
 
@@ -2289,7 +2237,6 @@ Cayenne
 Les Abymes
 
 <!-- p. 60 -->
-<!-- pied-page: 60 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 L’organisation du service de restauration collective
 
@@ -2356,7 +2303,6 @@ des normes
 Source : Cour des comptes
 
 <!-- p. 61 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 61 -->
 
 L’enquête a montré la grande hétérogénéité des organisations locales, souvent complexes et peu efficientes.
 
@@ -2399,7 +2345,6 @@ Avantages en nature 0 20 40 60 80 100 120
 Source : Cour des comptes
 
 <!-- p. 62 -->
-<!-- pied-page: 62 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 Degré de mise en œuvre des recommandations des CRTC en lien avec l’enquête sur la restauration
 
@@ -2454,7 +2399,6 @@ Source : Cour des comptes
 [^36]: 36 % 32 %
 
 <!-- p. 63 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 63 -->
 
 À la suite de ce contrôle, la commune a donc décidé de procéder à un audit qui ne concerne cependant que le seul service de transport scolaire.
 
@@ -2475,7 +2419,6 @@ La restauration collective s’intègre dans le cadre de la loi EGalim qui vise 
 Sur les 12 recommandations relatives à la lutte contre le gaspillage, un peu plus de la moitié avaient été suivies de plans d’action un an après la publication du rapport de la CRTC. Certains progrès notables ont pu être observés au cours de l’enquête, à l’image de la commune de Maubeuge, qui a réussi à faire baisser le nombre de repas perdus de 4,7 % en 2014 à 0,7 % en 2017, du fait de la répartition des coûts fixes sur un plus grand nombre d'usagers. Pour les collectivités de plus grande taille, la progression des résultats dans la mise en œuvre des plans de lutte contre le gaspillage et de collecte et de tri des déchets passe par une implication constante et durable. La commune de Saint-Etienne a procédé, comme la CRC le lui avait recommandé, à l’analyse des causes de la faible fréquentation des cantines scolaires pour en tirer les conséquences sur l’évolution du service. De même, la région Île-de-France a établi un guide de lutte contre le gaspillage alimentaire dans les lycées publics, comme la CRC le lui avait suggéré.
 
 <!-- p. 64 -->
-<!-- pied-page: 64 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 Le gaspillage alimentaire dans la restauration collective
 
@@ -2518,7 +2461,6 @@ Source : Cour des comptes
 # aux travaux cités
 
 <!-- p. 67 -->
-<!-- pied-page: Rapport annuel sur le suivi des recommandations des juridictions financières Cour des comptes 67 -->
 
 ## Références aux travaux cités
 
@@ -2551,7 +2493,6 @@ Source : Cour des comptes
 →Le Muséum national d'histoire naturelle : une mutation inachevée, une institution fragilisée par le zoo de Vincennes, Rapport public annuel, février 2017
 
 <!-- p. 68 -->
-<!-- pied-page: 68 Cour des comptes Rapport annuel sur le suivi des recommandations des juridictions financières -->
 
 ### Le suivi de la mise en œuvre des recommandations des chambres régionales et territoriales des comptes
 

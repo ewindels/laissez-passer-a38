@@ -395,7 +395,7 @@ EPA : établissement public administratif ; EPIC : établissement public industr
 Le champ des opérateurs se caractérise par une grande hétérogénéité quant à leur taille, allant de 5 ETPT sous plafond pour l’Institut des études et de la recherche pour le droit et la justice (IERDJ) à 48 632 ETPT sous plafond pour France Travail, opérateur qui dispose des effectifs les plus importants. 49 % des opérateurs ou catégories d’opérateurs comptent moins de 250 emplois.
 
 <!-- tableau id=p016-t537 pages=16 -->
-ETPT sous plafond en fonction dans l’opérateur ou la catégorie d’opérateur
+- **Titre** : ETPT sous plafond en fonction dans l’opérateur ou la catégorie d’opérateur
 
 | Nb et % d’opérateurs | de 0 à 49 | de 49 à 249 | de 250 à 499 | de 500 à 1 999 | de 2 000 à 5 000 | plus de 5 000 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -427,16 +427,14 @@ ETPT sous plafond en fonction dans l’opérateur ou la catégorie d’opérateu
 | Académie des technologies | 9 | 0 % |
 | Autres opérateurs ou catégories d’opérateurs | 401 268 | 100 % |
 | Total emplois sous plafond | 401 310 | 100 % |
-<!-- /tableau -->
 
-Sources : PAP 2026
+- **Source** : PAP 2026
+<!-- /tableau -->
 
 #### UNE DIVERSITE QUANT AU POIDS DES SUBVENTIONS DE L’ÉTAT
 
-#### Les 5 opérateurs ou catégories d’opérateurs bénéficiant des montants de SCSP les plus importants représentent 19 889 M€ en crédits de paiements dans le PLF 2026, soit 59 % des crédits de SCSP.
-
 <!-- tableau id=p017-t286 pages=17 -->
-Les 5 opérateurs ou catégories d’opérateurs bénéficiant des montants de SCSP les plus importants représentent 19 889 M€ en crédits de paiements dans le PLF 2026, soit 59 % des crédits de SCSP.
+- **Titre** : Les 5 opérateurs ou catégories d’opérateurs bénéficiant des montants de SCSP les plus importants représentent 19 889 M€ en crédits de paiements dans le PLF 2026, soit 59 % des crédits de SCSP.
 
 | SCSP en CP | LFI 2025 SCSP | PLF 2026 SCSP | Nbre d’opérateurs | Pourcentage du total de SCSP 2026 |
 | --- | --- | --- | --- | --- |
@@ -448,9 +446,9 @@ Les 5 opérateurs ou catégories d’opérateurs bénéficiant des montants de S
 | Sous total des 5 opérateurs | 19 498 395 698 | 19 888 533 447 | 75 | 59 % |
 | Autres opérateurs | 13 993 117 399 | 14 005 289 876 | 356 | 41 % |
 | Total | 33 491 513 097 | 33 893 823 323 | 431 | 100 % |
-<!-- /tableau -->
 
-Sources : PAP 2026
+- **Source** : PAP 2026
+<!-- /tableau -->
 
 #### UNE DIVERSITE DE POLITIQUES PUBLIQUES MISES EN ŒUVRE
 
@@ -467,10 +465,8 @@ Sources : PAP 2026
 
 Source : PAP 2026 (somme des CP issus du tableau « Récapitulation des crédits alloués par le programme aux opérateurs » / total des crédits du programme y compris le titre 2)
 
-##### Pourcentage des financements aux opérateurs dans les crédits des programmes
-
 <!-- tableau id=p018-t598 pages=18-20 -->
-Pourcentage des financements aux opérateurs dans les crédits des programmes
+- **Titre** : Pourcentage des financements aux opérateurs dans les crédits des programmes
 
 | Programme | LFI 2025 | PLF 2026 | Opérateur |
 | --- | --- | --- | --- |
@@ -539,9 +535,9 @@ Nombre de programmes financeurs
 | › ANR - Agence nationale de la recherche |  |  |  |  |  |  |  |  | 5 |
 | › ANSéS - Agence nationale de sécurité sanitaire, de l’alimentation, de l’environnement et du travail |  |  |  |  |  |  |  |  | 5 |
 | › INRAE - Institut national pour la recherche en agriculture, alimentation et environnement |  |  |  |  |  |  |  |  | 5 |
-<!-- /tableau -->
 
-Source : PAP 2026
+- **Source** : PAP 2026
+<!-- /tableau -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 Annexe au projet de loi de finances : Opérateurs de l'État -->
@@ -580,10 +576,8 @@ Trouvent une traduction au PLF 2026 la dissolution de la Solidéo, la déqualifi
 
 #### FINANCEMENT DE L’ÉTAT AUX OPERATEURS DE L’ÉTAT A PERIMETRE COURANT
 
-#### En PLF 2026, les 431 opérateurs de l’État bénéficieront d’un total de 73 288 M€ de financements publics, sous forme de subventions pour charges de service public, de subventions pour charges d’investissement, de dotations en fonds propres, de transferts et de taxes affectées.
-
 <!-- tableau id=p024-t300 pages=24 -->
-En PLF 2026, les 431 opérateurs de l’État bénéficieront d’un total de 73 288 M€ de financements publics, sous forme de subventions pour charges de service public, de subventions pour charges d’investissement, de dotations en fonds propres, de transferts et de taxes affectées.
+- **Titre** : En PLF 2026, les 431 opérateurs de l’État bénéficieront d’un total de 73 288 M€ de financements publics, sous forme de subventions pour charges de service public, de subventions pour charges d’investissement, de dotations en fonds propres, de transferts et de taxes affectées.
 
 |  | LFI 2025 | LFI 2025 | PLF 2026 | PLF 2026 |
 | --- | --- | --- | --- | --- |
@@ -597,9 +591,9 @@ En PLF 2026, les 431 opérateurs de l’État bénéficieront d’un total de 73
 | Total budget général | 53 596 362 471 | 54 272 837 169 | 50 994 652 689 | 51 613 224 906 |
 | Taxes affectées |  | 20 551 454 414 |  | 21 675 050 802 |
 | Total financement public |  | 74 824 291 583 |  | 73 288 275 708 |
-<!-- /tableau -->
 
-Sources : PLF 2026 PAP et Voies et moyens
+- **Source** : PLF 2026 PAP et Voies et moyens
+<!-- /tableau -->
 
 #### Les subventions pour charges de service public (SCSP)
 
@@ -625,10 +619,10 @@ Depuis le jaune opérateurs de l’État annexé au PLF pour 2022, les modalité
 | ››› Prévision 2026 | Plafond 2026 | Prévision de reversement au BG 2026 | Prévision de versements effectifs aux opérateurs en 2026 |
 | ››› 24 968 452 295 | 19 463 580 327 | 3 293 401 493 | 21 675 050 802 |
 
+- **Source** : PLF 2026 Voies et moyens
+
 *Toutes les taxes n’étant pas plafonnées, le montant de versements effectifs aux opérateurs est systématiquement supérieur au plafond.
 <!-- /tableau -->
-
-Sources : PLF 2026 Voies et moyens
 
 Par rapport à la prévision pour 2025, les prévisions de versement des taxes affectées aux opérateurs augmentent de 1,1 Md€ (+5,5 %) et représentent, en PLF 2026, 30 % de l’effort financier de l’État en faveur des opérateurs, soit 21 675 M€. Le tableau relatif aux taxes affectées présenté en annexe ne présente qu’une vision partielle des ressources fiscales affectées. Le périmètre pris en compte ne porte que sur le champ strict des opérateurs. Ainsi les ressources fiscales versées aux chambres de commerce et d’industrie et autres entités ne sont pas présentées dans la mesure où ces organismes ne sont pas qualifiés d’opérateurs de l’État. La présentation globale des taxes affectées figure à l’annexe du PLF 2026 « Évaluations des voies et moyens » – Tome I – Les évaluations de recettes.
 
@@ -638,10 +632,8 @@ La création, à compter du PLF 2023, d’une nouvelle catégorie de dépenses -
 
 #### FINANCEMENT DE L’ÉTAT AUX OPERATEURS DE L’ÉTAT A PERIMETRE CONSTANT
 
-#### CHANGEMENTS DE PERIMETRE AFFECTANT LES OPERATEURS EN PLF 2025
-
 <!-- tableau id=p025-t581 pages=25-26 -->
-CHANGEMENTS DE PERIMETRE AFFECTANT LES OPERATEURS EN PLF 2025
+- **Titre** : CHANGEMENTS DE PERIMETRE AFFECTANT LES OPERATEURS EN PLF 2025
 
 |  |  | Dotations en fonds propre | SCI | SCSP | Transferts | Taxes affectées plafonnées | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -673,10 +665,8 @@ CHANGEMENTS DE PERIMETRE AFFECTANT LES OPERATEURS EN PLF 2025
 
 En Euros. Sources : PAP 2026 et Annexe du PLF 2026 « Évaluations Des Voies Et Moyens » - Tome 1 – Les évaluations de recettes
 
-#### EVOLUTION DES FINANCEMENTS DE L’ÉTAT A SES OPERATEURS EN PLF 2025 A CHAMP CONSTANT
-
 <!-- tableau id=p026-t503 pages=26 -->
-EVOLUTION DES FINANCEMENTS DE L’ÉTAT A SES OPERATEURS EN PLF 2025 A CHAMP CONSTANT
+- **Titre** : EVOLUTION DES FINANCEMENTS DE L’ÉTAT A SES OPERATEURS EN PLF 2025 A CHAMP CONSTANT
 
 |  | LFI 2025 | Mesures de périmètre et de transfert PLF 2026 | LFI 2025 au format PLF 2026 | PLF 2026 | Écarts PLF 2026/LFI 2025 au format PLF 2026 |
 | --- | --- | --- | --- | --- | --- |
@@ -697,10 +687,8 @@ En Euros. Sources : PAP 2026 et annexe du PLF 2026 « Évaluations des voies et 
 
 #### EMPLOIS DES OPERATEURS DE L’ÉTAT
 
-#### En PLF 2026, le plafond d’emplois des opérateurs s’établit à 401 310 équivalents temps plein travaillé (ETPT). Le tableau ci-après présente l’évolution des emplois des opérateurs sous plafond législatif entre la loi de finances 2025 et le projet de loi de finances 2026 à champ courant :
-
 <!-- tableau id=p027-t188 pages=27 -->
-En PLF 2026, le plafond d’emplois des opérateurs s’établit à 401 310 équivalents temps plein travaillé (ETPT). Le tableau ci-après présente l’évolution des emplois des opérateurs sous plafond législatif entre la loi de finances 2025 et le projet de loi de finances 2026 à champ courant :
+- **Titre** : En PLF 2026, le plafond d’emplois des opérateurs s’établit à 401 310 équivalents temps plein travaillé (ETPT). Le tableau ci-après présente l’évolution des emplois des opérateurs sous plafond législatif entre la loi de finances 2025 et le projet de loi de finances 2026 à champ courant :
 
 |  |  |
 | --- | --- |
@@ -713,9 +701,9 @@ En PLF 2026, le plafond d’emplois des opérateurs s’établit à 401 310 équ
 | Abattements techniques | -13 |
 | Emplois sous plafond en PLF 2026 | 401 310 |
 | Schéma d’emplois 2026 en ETP | -1 735 |
-<!-- /tableau -->
 
-Source : PAP 2026
+- **Source** : PAP 2026
+<!-- /tableau -->
 
 #### Le plafond des autorisations d’emplois des opérateurs entre la loi de finances initiale pour 2025 et le projet de loi de finances pour 2026 diminue de -1 179 emplois, en équivalents temps plein travaillé (ETPT). Cette évolution intègre :
 
@@ -728,7 +716,7 @@ Source : PAP 2026
 - l’effet en année pleine du schéma d’emplois de l’année 2025 (-375 ETPT).
 
 <!-- tableau id=p027-t544 pages=27 -->
-Structure des emplois des opérateurs de l’État
+- **Titre** : Structure des emplois des opérateurs de l’État
 
 | En ETPT | LFI 2025 | PLF 2026 |
 | --- | --- | --- |
@@ -741,9 +729,9 @@ Structure des emplois des opérateurs de l’État
 | Emplois rémunérés par l’État par d’autres programmes | 3 535 | 3 322 |
 | Emplois rémunérés par d’autres collectivités | 228 | 175 |
 | Total des emplois en fonction dans les opérateurs de l’État | 491 884 | 494 002 |
-<!-- /tableau -->
 
-Source : PAP 2026
+- **Source** : PAP 2026
+<!-- /tableau -->
 
 <!-- p. 29 -->
 
@@ -756,10 +744,8 @@ Source : PAP 2026
 
 Pour faciliter la lecture de cette liste, les 431 opérateurs figurant au PLF 2026 sont présentés dans plusieurs tableaux. Le premier récapitule les entités par ordre alphabétique. Leur statut est précisé dans la seconde colonne. La quatrième colonne mentionne le programme chef de file et la mission auxquels l’opérateur est rattaché. La dernière colonne a pour simple but de rappeler, pour les opérateurs regroupés dans une catégorie, le nombre d’entités qui appartiennent à cette catégorie. Le second tableau, répertorie pour chaque catégorie d’opérateurs figurant au PLF 2026, le nom des entités qui la composent et leur statut. La liste ci-dessous est téléchargeable en format Excel sur : https ://www.budget.gouv.fr
 
-#### LISTE DES OPERATEURS DE L’ÉTAT
-
 <!-- tableau id=p030-t354 pages=30-38 -->
-LISTE DES OPERATEURS DE L’ÉTAT
+- **Titre** : LISTE DES OPERATEURS DE L’ÉTAT
 
 | Opérateur ou catégorie d'opérateurs au 01/10/2025 | Statut | Comptabilité budgétaire | Mission et Programme chefs de file | Nombre d'opérateurs de la catégorie |
 | --- | --- | --- | --- | --- |
@@ -959,10 +945,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Agences de l'eau
 
-###### (rattachée au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »)
-
 <!-- tableau id=p038-t612 pages=38 -->
-(rattachée au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »)
+- **Titre** : (rattachée au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -979,10 +963,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : ARS - Agences régionales de santé
 
-###### (rattachée au programme 155 « Soutien des ministères sociaux » de la mission « Travail, emploi et administration des ministères sociaux »)
-
 <!-- tableau id=p039-t163 pages=39 -->
-(rattachée au programme 155 « Soutien des ministères sociaux » de la mission « Travail, emploi et administration des ministères sociaux »)
+- **Titre** : (rattachée au programme 155 « Soutien des ministères sociaux » de la mission « Travail, emploi et administration des ministères sociaux »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1008,10 +990,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Associations de coordination technique agricole et des industries agroalimentaires
 
-###### (rattachée au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »)
-
 <!-- tableau id=p039-t537 pages=39 -->
-(rattachée au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1021,10 +1001,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Autres opérateurs d'enseignement supérieur et de recherche
 
-###### (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
-
 <!-- tableau id=p039-t677 pages=39-40 -->
-(rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1072,10 +1050,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Communautés d'universités et d'établissements
 
-###### (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
-
 <!-- tableau id=p040-t687 pages=40 -->
-(rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1091,10 +1067,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Ecoles d'architecture - Ecoles nationales supérieures d'architecture
 
-###### (rattachée au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »)
-
 <!-- tableau id=p041-t190 pages=41 -->
-(rattachée au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »)
+- **Titre** : (rattachée au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1122,10 +1096,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Ecoles d'art en Région
 
-###### (rattachée au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »)
-
 <!-- tableau id=p041-t594 pages=41 -->
-(rattachée au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »)
+- **Titre** : (rattachée au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1143,10 +1115,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Ecoles d'enseignement supérieur agricole et vétérinaire
 
-###### (rattachée au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »)
-
 <!-- tableau id=p042-t163 pages=42 -->
-(rattachée au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1164,10 +1134,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Ecoles et formations d'ingénieurs
 
-###### (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
-
 <!-- tableau id=p042-t447 pages=42-43 -->
-(rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1211,10 +1179,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Ecoles nationales des sports
 
-###### (rattachée au programme 219 « Sport » de la mission « Sport, jeunesse et vie associative »)
-
 <!-- tableau id=p043-t385 pages=43 -->
-(rattachée au programme 219 « Sport » de la mission « Sport, jeunesse et vie associative »)
+- **Titre** : (rattachée au programme 219 « Sport » de la mission « Sport, jeunesse et vie associative »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1224,10 +1190,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Groupe Mines Télécom
 
-###### (rattachée au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »)
-
 <!-- tableau id=p043-t535 pages=43 -->
-(rattachée au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1237,10 +1201,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : IRA - Instituts régionaux d'administration
 
-###### (rattachée au programme 148 « Fonction publique » de la mission « Transformation et fonction publiques »)
-
 <!-- tableau id=p043-t675 pages=43 -->
-(rattachée au programme 148 « Fonction publique » de la mission « Transformation et fonction publiques »)
+- **Titre** : (rattachée au programme 148 « Fonction publique » de la mission « Transformation et fonction publiques »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1256,10 +1218,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Opérateurs de soutien à l'enseignement supérieur et à la recherche
 
-###### (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
-
 <!-- tableau id=p044-t163 pages=44 -->
-(rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1279,10 +1239,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Parcs nationaux
 
-###### (rattachée au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »)
-
 <!-- tableau id=p044-t458 pages=44 -->
-(rattachée au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »)
+- **Titre** : (rattachée au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1301,10 +1259,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Réseau des œuvres universitaires et scolaires
 
-###### (rattachée au programme 231 « Vie étudiante » de la mission « Recherche et enseignement supérieur »)
-
 <!-- tableau id=p044-t730 pages=44-45 -->
-(rattachée au programme 231 « Vie étudiante » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 231 « Vie étudiante » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -1342,10 +1298,8 @@ LISTE DES OPERATEURS DE L’ÉTAT
 
 #### CATÉGORIE : Universités et assimilés
 
-###### (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
-
 <!-- tableau id=p045-t576 pages=45-47 -->
-(rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
+- **Titre** : (rattachée au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »)
 
 | Opérateur de la catégorie | Statut |
 | --- | --- |
@@ -2437,7 +2391,7 @@ Les données présentées dans les tableaux suivants sont issues des programmes 
 ###### Opérateur rattaché au programme 181 « Prévention des risques » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p074-t451 pages=74 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2024 |
 | --- | --- | --- |
@@ -2456,7 +2410,7 @@ Engagements hors bilan (en milliers d'euros)
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 75 -->
 
 <!-- tableau id=p075-t134 pages=75 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2024 |
 | --- | --- | --- |
@@ -2470,7 +2424,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 103 « Accompagnement des mutations économiques et développement de l'emploi » de la mission « Travail, emploi et administration des ministères sociaux »
 
 <!-- tableau id=p075-t363 pages=75 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2488,7 +2442,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p075-t687 pages=75 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2501,7 +2455,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: 76 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p076-t147 pages=76 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2024 |
 | --- | --- | --- |
@@ -2520,7 +2474,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioration de l'habitat » de la mission « Cohésion des territoires »
 
 <!-- tableau id=p076-t449 pages=76 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2539,7 +2493,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 112 « Impulsion et coordination de la politique d'aménagement du territoire » de la mission « Cohésion des territoires »
 
 <!-- tableau id=p077-t193 pages=77 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2551,7 +2505,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p077-t361 pages=77 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2024 |
 | --- | --- | --- |
@@ -2565,7 +2519,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 174 « Énergie, climat et après-mines » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p077-t590 pages=77 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2024 |
 | --- | --- | --- |
@@ -2587,7 +2541,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 174 « Énergie, climat et après-mines » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p078-t237 pages=78 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2024 |
 | --- | --- | --- |
@@ -2601,7 +2555,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p078-t476 pages=78 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2621,7 +2575,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 79 -->
 
 <!-- tableau id=p079-t134 pages=79 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2024 |
 | --- | --- | --- |
@@ -2635,7 +2589,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeunesse et vie associative »
 
 <!-- tableau id=p079-t371 pages=79 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2024 |
 | --- | --- | --- |
@@ -2652,7 +2606,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 161 « Sécurité civile » de la mission « Sécurités »
 
 <!-- tableau id=p079-t635 pages=79 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2669,7 +2623,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 206 « Sécurité et qualité sanitaires de l'alimentation » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
 <!-- tableau id=p080-t193 pages=80 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2679,7 +2633,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p080-t341 pages=80 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2024 |
 | --- | --- | --- |
@@ -2701,7 +2655,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 163 « Jeunesse et vie associative » de la mission « Sport, jeunesse et vie associative »
 
 <!-- tableau id=p081-t183 pages=81 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2715,7 +2669,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p081-t443 pages=81 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2024 |
 | --- | --- | --- |
@@ -2732,7 +2686,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
 <!-- tableau id=p082-t193 pages=82 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2746,7 +2700,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p082-t390 pages=82 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2024 |
 | --- | --- | --- |
@@ -2761,7 +2715,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p082-t635 pages=82 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2774,7 +2728,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 83 -->
 
 <!-- tableau id=p083-t134 pages=83 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2024 |
 | --- | --- | --- |
@@ -2788,7 +2742,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p083-t345 pages=83 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2798,7 +2752,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p083-t502 pages=83 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2024 |
 | --- | --- | --- |
@@ -2821,7 +2775,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioration de l'habitat » de la mission « Cohésion des territoires »
 
 <!-- tableau id=p084-t183 pages=84 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2833,7 +2787,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p084-t351 pages=84 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2024 |
 | --- | --- | --- |
@@ -2847,7 +2801,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p084-t563 pages=84 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2860,7 +2814,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 85 -->
 
 <!-- tableau id=p085-t134 pages=85 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2024 |
 | --- | --- | --- |
@@ -2874,7 +2828,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 193 « Recherche spatiale » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p085-t335 pages=85 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2888,7 +2842,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p085-t551 pages=85 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2024 |
 | --- | --- | --- |
@@ -2908,7 +2862,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p086-t193 pages=86 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2918,7 +2872,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p086-t350 pages=86 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2024 |
 | --- | --- | --- |
@@ -2933,7 +2887,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 178 « Préparation et emploi des forces » de la mission « Défense »
 
 <!-- tableau id=p086-t566 pages=86 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2954,7 +2908,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p087-t183 pages=87 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2969,7 +2923,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 197 « Régimes de retraite et de sécurité sociale des marins » de la mission « Régimes sociaux et de retraite »
 
 <!-- tableau id=p087-t462 pages=87 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -2981,7 +2935,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p087-t640 pages=87 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2024 |
 | --- | --- | --- |
@@ -2998,7 +2952,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 166 « Justice judiciaire » de la mission « Justice »
 
 <!-- tableau id=p088-t183 pages=88 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3016,7 +2970,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 217 « Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p088-t516 pages=88 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3033,7 +2987,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 89 -->
 
 <!-- tableau id=p089-t134 pages=89 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2024 |
 | --- | --- | --- |
@@ -3053,7 +3007,7 @@ Engagements hors bilan (en milliers d'euros)
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 91 -->
 
 <!-- tableau id=p091-t134 pages=91-92 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3089,7 +3043,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 102 « Accès et retour à l'emploi » de la mission « Travail, emploi et administration des ministères sociaux »
 
 <!-- tableau id=p092-t610 pages=92 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2024 |
 | --- | --- | --- |
@@ -3106,7 +3060,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
 <!-- tableau id=p093-t193 pages=93 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3122,7 +3076,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p093-t465 pages=93 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2024 |
 | --- | --- | --- |
@@ -3140,7 +3094,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p094-t193 pages=94 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3154,7 +3108,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p094-t432 pages=94 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3168,7 +3122,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
 <!-- tableau id=p094-t707 pages=94 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2024 |
 | --- | --- | --- |
@@ -3185,7 +3139,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p095-t233 pages=95 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3202,7 +3156,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p095-t556 pages=95 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2024 |
 | --- | --- | --- |
@@ -3219,7 +3173,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
 <!-- tableau id=p096-t193 pages=96 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3238,7 +3192,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 190 « Recherche dans les domaines de l'énergie, du développement et de la mobilité durables » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p096-t595 pages=96 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3253,7 +3207,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 97 -->
 
 <!-- tableau id=p097-t134 pages=97 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2024 |
 | --- | --- | --- |
@@ -3270,7 +3224,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p097-t398 pages=97 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3291,7 +3245,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p098-t193 pages=98 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3301,7 +3255,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p098-t341 pages=98 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2024 |
 | --- | --- | --- |
@@ -3315,7 +3269,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 215 « Conduite et pilotage des politiques de l'agriculture » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
 <!-- tableau id=p098-t580 pages=98 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2024 |
 | --- | --- | --- |
@@ -3332,7 +3286,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p099-t193 pages=99 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3355,7 +3309,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: 100 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p100-t134 pages=100 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2024 |
 | --- | --- | --- |
@@ -3372,7 +3326,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p100-t389 pages=100 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3388,7 +3342,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p100-t679 pages=100 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2024 |
 | --- | --- | --- |
@@ -3406,7 +3360,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
 <!-- tableau id=p101-t210 pages=101 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3420,7 +3374,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p101-t458 pages=101 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3437,7 +3391,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
 <!-- tableau id=p102-t193 pages=102 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3451,7 +3405,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p102-t426 pages=102 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2024 |
 | --- | --- | --- |
@@ -3468,7 +3422,7 @@ Engagements hors bilan (en milliers d'euros)
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 103 -->
 
 <!-- tableau id=p103-t134 pages=103 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2024 |
 | --- | --- | --- |
@@ -3488,7 +3442,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
 <!-- tableau id=p103-t459 pages=103 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3508,7 +3462,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- entete-page: 104 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
 <!-- tableau id=p104-t134 pages=104 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2024 |
 | --- | --- | --- |
@@ -3523,7 +3477,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
 <!-- tableau id=p104-t360 pages=104 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3534,7 +3488,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p104-t541 pages=104 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2024 |
 | --- | --- | --- |
@@ -3555,7 +3509,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p105-t210 pages=105 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2024 |
 | --- | --- | --- |
@@ -3569,7 +3523,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 214 « Soutien de la politique de l'éducation nationale » de la mission « Enseignement scolaire »
 
 <!-- tableau id=p105-t412 pages=105 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3579,7 +3533,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p105-t583 pages=105 -->
-Engagements hors bilan (en milliers d'euros)
+- **Titre** : Engagements hors bilan (en milliers d'euros)
 
 | Nature de l'engagement | Fondement juridique | Montant inscrit hors bilan au 31/12/2024 |
 | --- | --- | --- |
@@ -3598,7 +3552,7 @@ Engagements hors bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 231 « Vie étudiante » de la mission « Recherche et enseignement supérieur »
 
 <!-- tableau id=p106-t183 pages=106 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3615,7 +3569,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p106-t501 pages=106 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3632,7 +3586,7 @@ Dettes inscrites au bilan (en milliers d'euros)
 ###### Opérateur rattaché au programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilité durables »
 
 <!-- tableau id=p107-t183 pages=107 -->
-Dettes inscrites au bilan (en milliers d'euros)
+- **Titre** : Dettes inscrites au bilan (en milliers d'euros)
 
 | Nature de la dette | Fondement juridique | Montant inscrit au bilan au 31/12/2024 | Compte comptable concerné | Taux (en %) | Echéance |
 | --- | --- | --- | --- | --- | --- |
@@ -3865,7 +3819,7 @@ P147 - Politique de la ville | P157 - Handicap et dépendance | P175 - Patrimoin
 <!-- /tableau -->
 
 <!-- tableau id=p113-t674 pages=113 -->
-P224 - Soutien aux politiques du ministère de la culture | P334 - Livre et industries culturelles | P361 - Transmission des savoirs et démocratisation de la culture
+- **Titre** : P224 - Soutien aux politiques du ministère de la culture | P334 - Livre et industries culturelles | P361 - Transmission des savoirs et démocratisation de la culture
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3979,7 +3933,7 @@ P112 - Impulsion et coordination de la politique d'aménagement du territoire | 
 <!-- /tableau -->
 
 <!-- tableau id=p115-t688 pages=115 -->
-P103 - Accompagnement des mutations économiques et développement de l'emploi | P155 - Soutien des ministères sociaux | P214 - Soutien de la politique de l'éducation nationale
+- **Titre** : P103 - Accompagnement des mutations économiques et développement de l'emploi | P155 - Soutien des ministères sociaux | P214 - Soutien de la politique de l'éducation nationale
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4135,7 +4089,7 @@ P144 - Environnement et prospective de la politique de défense | P175 - Patrimo
 <!-- /tableau -->
 
 <!-- tableau id=p118-t565 pages=118 -->
-P131 - Création | P185 - Diplomatie culturelle et d'influence | P334 - Livre et industries culturelles | P361 - Transmission des savoirs et démocratisation de la culture
+- **Titre** : P131 - Création | P185 - Diplomatie culturelle et d'influence | P334 - Livre et industries culturelles | P361 - Transmission des savoirs et démocratisation de la culture
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4533,7 +4487,7 @@ P112 - Impulsion et coordination de la politique d'aménagement du territoire | 
 <!-- /tableau -->
 
 <!-- tableau id=p126-t651 pages=126 -->
-P175 - Patrimoines
+- **Titre** : P175 - Patrimoines
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4652,7 +4606,7 @@ P112 - Impulsion et coordination de la politique d'aménagement du territoire | 
 <!-- /tableau -->
 
 <!-- tableau id=p129-t674 pages=129 -->
-P150 - Formations supérieures et recherche universitaire | P185 - Diplomatie culturelle et d'influence | P310 - Conduite et pilotage de la politique de la justice
+- **Titre** : P150 - Formations supérieures et recherche universitaire | P185 - Diplomatie culturelle et d'influence | P310 - Conduite et pilotage de la politique de la justice
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4716,7 +4670,7 @@ P112 - Impulsion et coordination de la politique d'aménagement du territoire | 
 <!-- /tableau -->
 
 <!-- tableau id=p130-t688 pages=130 -->
-P105 - Action de la France en Europe et dans le monde | P129 - Coordination du travail gouvernemental | P138 - Emploi outre-mer | P146 - Équipement des forces
+- **Titre** : P105 - Action de la France en Europe et dans le monde | P129 - Coordination du travail gouvernemental | P138 - Emploi outre-mer | P146 - Équipement des forces
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5216,7 +5170,7 @@ P112 - Impulsion et coordination de la politique d'aménagement du territoire | 
 <!-- /tableau -->
 
 <!-- tableau id=p139-t670 pages=139 -->
-P103 - Accompagnement des mutations économiques et développement de l'emploi | P150 - Formations supérieures et recherche universitaire | P214 - Soutien de la politique de l'éducation nationale
+- **Titre** : P103 - Accompagnement des mutations économiques et développement de l'emploi | P150 - Formations supérieures et recherche universitaire | P214 - Soutien de la politique de l'éducation nationale
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5476,7 +5430,9 @@ Subvention pour charges d'investissement
 
 ## Financement 2022/2024 des opérateurs par les taxes affectées
 
-<!-- tableau id=p144-t230 pages=144 unite="(en milliers d'euros)" -->
+<!-- tableau id=p144-t230 pages=144 -->
+- **Unité** : (en milliers d'euros)
+
 | Opérateur | Exécution 2022 | Exécution 2023 | Exécution 2024 |
 | --- | --- | --- | --- |
 | AFITF - Agence de financement des infrastructures de transport de France | 2 013 | 2 863 | 3 232 |
@@ -5512,7 +5468,9 @@ Subvention pour charges d'investissement
 
 Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en comptabilité générale (compte de résultat et évolution de la situation patrimoniale) saisis par les responsables des programmes budgétaires rattachés à un ou plusieurs opérateurs à l’occasion de la rédaction des rapports annuels de performance (RAP). Le montant de ressources propres retenu correspond à la somme : des "Autres produits" auxquels sont soustraits les produits calculés (produits de cession d’éléments d’actif, reprises sur amortissements et provision, quote-part des subventions d’investissement virée au résultat de l’exercice) et des "Autres ressources".
 
-<!-- tableau id=p145-t306 pages=145-149 unite="(en milliers d'euros)" -->
+<!-- tableau id=p145-t306 pages=145-149 -->
+- **Unité** : (en milliers d'euros)
+
 | Opérateur | Exécution 2022 | Exécution 2023 | Exécution 2024 |
 | --- | --- | --- | --- |
 | Académie des technologies | 283 | 12 | 11 |
@@ -5698,10 +5656,9 @@ Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en com
 
 ## Emplois 2022/2024 des opérateurs de l'État
 
-#### Les données emplois qui figurent ci-dessous ont été saisies par les responsables des programmes de rattachement des opérateurs à l'occasion de la rédaction des rapports annuels de performance (RAP).
-
-<!-- tableau id=p150-t256 pages=150-154 unite="(en ETPT)" -->
-Les données emplois qui figurent ci-dessous ont été saisies par les responsables des programmes de rattachement des opérateurs à l'occasion de la rédaction des rapports annuels de performance (RAP).
+<!-- tableau id=p150-t256 pages=150-154 -->
+- **Titre** : Les données emplois qui figurent ci-dessous ont été saisies par les responsables des programmes de rattachement des opérateurs à l'occasion de la rédaction des rapports annuels de performance (RAP).
+- **Unité** : (en ETPT)
 
 | Opérateur | Exécution 2022 › Sous plafond | Exécution 2022 › Hors plafond | Exécution 2023 › Sous plafond | Exécution 2023 › Hors plafond | Exécution 2024 › Sous plafond | Exécution 2024 › Hors plafond |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5892,7 +5849,9 @@ Les données emplois qui figurent ci-dessous ont été saisies par les responsab
 
 Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en comptabilité générale (compte de résultat) saisis par les responsables des programmes budgétaires rattachés à un ou plusieurs opérateurs à l’occasion de la rédaction des rapports annuels de performance (RAP). Le montant de la masse salariale retenu correspond aux "Charges de personnel".
 
-<!-- tableau id=p155-t281 pages=155-159 unite="(en milliers d'euros)" -->
+<!-- tableau id=p155-t281 pages=155-159 -->
+- **Unité** : (en milliers d'euros)
+
 | Opérateur | Exécution 2022 | Exécution 2023 | Exécution 2024 |
 | --- | --- | --- | --- |
 | Académie des technologies | 558 | 579 | 614 |
@@ -6077,10 +6036,9 @@ Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en com
 
 ## Trésorerie 2022/2024 des opérateurs de l'État
 
-#### Les données qui figurent ci-dessous sont présentées telle qu’elles ont été saisies par les responsables des programmes chef de file à l’occasion de la rédaction des rapports annuels de performance (RAP).
-
-<!-- tableau id=p160-t256 pages=160-164 unite="(en milliers d'euros)" -->
-Les données qui figurent ci-dessous sont présentées telle qu’elles ont été saisies par les responsables des programmes chef de file à l’occasion de la rédaction des rapports annuels de performance (RAP).
+<!-- tableau id=p160-t256 pages=160-164 -->
+- **Titre** : Les données qui figurent ci-dessous sont présentées telle qu’elles ont été saisies par les responsables des programmes chef de file à l’occasion de la rédaction des rapports annuels de performance (RAP).
+- **Unité** : (en milliers d'euros)
 
 | Opérateur | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- |
@@ -6274,25 +6232,21 @@ Les données qui figurent ci-dessous sont présentées telle qu’elles ont ét�
 
 ## Données immobilières relatives aux opérateurs de l'État
 
-#### ÉVOLUTION DE LA SURFACE UTILE BRUTE DES OPERATEURS DE L’ÉTAT
-
 <!-- tableau id=p165-t234 pages=165 -->
-ÉVOLUTION DE LA SURFACE UTILE BRUTE DES OPERATEURS DE L’ÉTAT
+- **Titre** : ÉVOLUTION DE LA SURFACE UTILE BRUTE DES OPERATEURS DE L’ÉTAT
 
 |  | Au 31/12/2022 | Au 31/12/2023 | Au 31/12/2024 |
 | --- | --- | --- | --- |
 | m² SUB (en millions) | 32,7 | 33,06 | 33,4 |
 | Variation n-1 / n | 0,9 % | 1,1 % | 1,0 % |
-<!-- /tableau -->
 
-Source : inventaire immobilier de l’État Chorus RE-Fx au 31 décembre 2023 et 2024
+- **Source** : inventaire immobilier de l’État Chorus RE-Fx au 31 décembre 2023 et 2024
+<!-- /tableau -->
 
 #### En 2024, 58 % des surfaces occupées par les opérateurs de l’État sont la propriété de l’État, 25 % sont des biens propres et 17 % appartiennent à d’autres propriétaires (collectivités territoriales, multipropriété, autres).
 
-#### ÉVOLUTION DES SURFACES UTILES DES OPERATEURS DE L’ÉTAT
-
 <!-- tableau id=p165-t377 pages=165-166 -->
-ÉVOLUTION DES SURFACES UTILES DES OPERATEURS DE L’ÉTAT
+- **Titre** : ÉVOLUTION DES SURFACES UTILES DES OPERATEURS DE L’ÉTAT
 
 | Ministère | Année | Propriétaire État | Propriétaire opérateur | Propriétaire collectivité territoriale | Propriétaire autre | Total (en m² SUB arrondi à l’unité la plus proche) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6336,11 +6290,9 @@ Source : inventaire immobilier de l’État Chorus RE-Fx au 31 décembre 2023 et
 | + | 2023 | 19 223 076 | 8 298 824 | 2 031 665 | 3 512 666 | 33 066 231 |
 | + | 2024 | 19 349 435 | 8 487 365 | 2 034 556 | 3 535 080 | 33 406 436 |
 
-* Fusion à compter de l’année 2019 : « Affaires sociales Travail » = « Travail » + « Santé Sport » + « Logement Ville »
-
-** Fusion à compter de l’année 2019 : « Économie – Finances » = « Économie et Finances » + « Action et comptes publics » + « Pouvoirs publics »
-
-*** Multi-occupation par les opérateurs de l’État : biens dont aucun occupant n’est un service de l’État et dont au moins l’un des occupants est un opérateur
+- **Note** : * Fusion à compter de l’année 2019 : « Affaires sociales Travail » = « Travail » + « Santé Sport » + « Logement Ville »
+- **Note** : ** Fusion à compter de l’année 2019 : « Économie – Finances » = « Économie et Finances » + « Action et comptes publics » + « Pouvoirs publics »
+- **Note** : *** Multi-occupation par les opérateurs de l’État : biens dont aucun occupant n’est un service de l’État et dont au moins l’un des occupants est un opérateur
 <!-- /tableau -->
 
 <!-- p. 166 -->
@@ -6351,10 +6303,8 @@ Source : inventaire immobilier de l’État Chorus RE-Fx au 31 décembre 2023 et
 
 ## Somme des dix plus importantes rémunérations brutes totales
 
-#### Le Parlement a rappelé à l'article 179 - 25 (e) de la loi n°2019-1479 du 28 décembre 2019 de finances pour 2020 l'exigence d’information sur la somme des dix plus importantes rémunérations brutes totales (y compris indemnités et parts variables) de chaque opérateur.
-
 <!-- tableau id=p167-t248 pages=167-206 -->
-Le Parlement a rappelé à l'article 179 - 25 (e) de la loi n°2019-1479 du 28 décembre 2019 de finances pour 2020 l'exigence d’information sur la somme des dix plus importantes rémunérations brutes totales (y compris indemnités et parts variables) de chaque opérateur.
+- **Titre** : Le Parlement a rappelé à l'article 179 - 25 (e) de la loi n°2019-1479 du 28 décembre 2019 de finances pour 2020 l'exigence d’information sur la somme des dix plus importantes rémunérations brutes totales (y compris indemnités et parts variables) de chaque opérateur.
 
 | Opérateur – Statut › Année | Opérateur – Statut › Montant en k€ | Commentaire |
 | --- | --- | --- |
@@ -8424,10 +8374,9 @@ Les tableaux qui figurent ci-dessous correspondent au compte de résultat prévi
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p219-t416 pages=219 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p219-t416 pages=219 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -8447,10 +8396,9 @@ COMPTE DE RESULTAT
 <!-- p. 220 -->
 <!-- entete-page: 220 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p220-t170 pages=220 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p220-t170 pages=220 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -8462,10 +8410,9 @@ COMPTE DE RESULTAT
 | Total Augmentation du fonds de roulement | 394 | Total des ressources Diminution du fonds de roulement | 394 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p220-t402 pages=220 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p220-t402 pages=220 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -8484,10 +8431,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 221 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 221 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p221-t170 pages=221 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p221-t170 pages=221 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -8503,8 +8449,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p221-t473 pages=221 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p221-t473 pages=221 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8521,10 +8468,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 216 « Conduite et pilotage des politiques de l'intérieur » de la mission « Administration générale et territoriale de l'État »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p222-t244 pages=222 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p222-t244 pages=222 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -8539,10 +8485,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 58 588 | Total : équilibre du CR | 58 588 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p222-t558 pages=222 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p222-t558 pages=222 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -8558,10 +8503,9 @@ COMPTE DE RESULTAT
 <!-- p. 223 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 223 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p223-t170 pages=223 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p223-t170 pages=223 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -8577,10 +8521,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 18 151 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p223-t452 pages=223 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p223-t452 pages=223 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -8616,10 +8559,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 181 « Prévention des risques » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p224-t454 pages=224 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p224-t454 pages=224 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -8640,10 +8582,9 @@ COMPTE DE RESULTAT
 <!-- p. 225 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 225 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p225-t170 pages=225 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p225-t170 pages=225 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -8656,10 +8597,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 65 919 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p225-t402 pages=225 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p225-t402 pages=225 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -8678,10 +8618,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 226 -->
 <!-- entete-page: 226 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p226-t170 pages=226 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p226-t170 pages=226 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -8697,8 +8636,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p226-t473 pages=226-227 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p226-t473 pages=226-227 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8737,10 +8677,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 185 « Diplomatie culturelle et d'influence » de la mission « Action extérieure de l'État »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p227-t576 pages=227 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p227-t576 pages=227 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -8761,10 +8700,9 @@ COMPTE DE RESULTAT
 <!-- p. 228 -->
 <!-- entete-page: 228 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p228-t183 pages=228 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p228-t183 pages=228 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -8777,10 +8715,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 37 090 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p228-t416 pages=228 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p228-t416 pages=228 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -8799,10 +8736,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 229 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 229 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p229-t170 pages=229 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p229-t170 pages=229 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -8818,8 +8754,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p229-t473 pages=229 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p229-t473 pages=229 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8836,10 +8773,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p230-t234 pages=230 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p230-t234 pages=230 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -8852,10 +8788,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 3 719 371 | Total : équilibre du CR | 3 719 371 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p230-t548 pages=230 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p230-t548 pages=230 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -8870,10 +8805,9 @@ COMPTE DE RESULTAT
 <!-- p. 231 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 231 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p231-t170 pages=231 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p231-t170 pages=231 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -8889,10 +8823,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 7 371 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p231-t452 pages=231 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p231-t452 pages=231 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -8924,10 +8857,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 103 « Accompagnement des mutations économiques et développement de l'emploi » de la mission « Travail, emploi et administration des ministères sociaux »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p232-t406 pages=232 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p232-t406 pages=232 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -8948,10 +8880,9 @@ COMPTE DE RESULTAT
 <!-- p. 233 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 233 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p233-t170 pages=233 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p233-t170 pages=233 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -8966,8 +8897,9 @@ COMPTE DE RESULTAT
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p233-t423 pages=233 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p233-t423 pages=233 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -8982,10 +8914,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p234-t234 pages=234 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p234-t234 pages=234 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -9003,10 +8934,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 10 302 | Total : équilibre du CR | 10 302 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p234-t548 pages=234 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p234-t548 pages=234 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -9022,10 +8952,9 @@ COMPTE DE RESULTAT
 <!-- p. 235 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 235 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p235-t170 pages=235 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p235-t170 pages=235 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9041,10 +8970,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 966 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p235-t452 pages=235 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p235-t452 pages=235 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -9080,10 +9008,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p236-t448 pages=236 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p236-t448 pages=236 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges › Personnel dont contributions employeur au CAS pensions | Budget Initial 2025 › 132 126 5 584 | Produits › Subventions de l'Etat - subventions pour charges de service public - crédits d'intervention (transfert) | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -9101,10 +9028,9 @@ COMPTE DE RESULTAT
 <!-- p. 237 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 237 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p237-t170 pages=237 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p237-t170 pages=237 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -9117,10 +9043,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 177 670 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p237-t402 pages=237 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p237-t402 pages=237 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9139,10 +9064,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 238 -->
 <!-- entete-page: 238 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p238-t170 pages=238 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p238-t170 pages=238 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -9159,8 +9083,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p238-t473 pages=238-239 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p238-t473 pages=238-239 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9186,10 +9111,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 310 « Conduite et pilotage de la politique de la justice » de la mission « Justice »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p239-t381 pages=239 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p239-t381 pages=239 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -9209,10 +9133,9 @@ COMPTE DE RESULTAT
 <!-- p. 240 -->
 <!-- entete-page: 240 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p240-t170 pages=240 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p240-t170 pages=240 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -9225,10 +9148,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 3 041 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p240-t402 pages=240 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p240-t402 pages=240 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9247,10 +9169,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 241 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 241 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p241-t170 pages=241 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p241-t170 pages=241 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -9266,8 +9187,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p241-t473 pages=241 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p241-t473 pages=241 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9285,10 +9207,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 111 « Amélioration de la qualité de l'emploi et des relations du travail » de la mission « Travail, emploi et administration des ministères sociaux »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p242-t244 pages=242 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p242-t244 pages=242 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -9303,10 +9224,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 38 514 | Total : équilibre du CR | 38 514 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p242-t558 pages=242 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p242-t558 pages=242 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -9321,10 +9241,9 @@ COMPTE DE RESULTAT
 <!-- p. 243 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 243 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p243-t170 pages=243 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p243-t170 pages=243 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9340,10 +9259,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 6 376 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p243-t452 pages=243 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p243-t452 pages=243 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -9379,10 +9297,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioration de l'habitat » de la mission « Cohésion des territoires »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p244-t454 pages=244 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p244-t454 pages=244 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -9403,10 +9320,9 @@ COMPTE DE RESULTAT
 <!-- p. 245 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 245 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p245-t170 pages=245 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p245-t170 pages=245 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -9419,10 +9335,9 @@ COMPTE DE RESULTAT
 | Augmentation du fonds de roulement | 19 133 |  |  |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p245-t402 pages=245 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p245-t402 pages=245 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9441,10 +9356,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 246 -->
 <!-- entete-page: 246 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p246-t170 pages=246 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p246-t170 pages=246 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -9460,8 +9374,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p246-t473 pages=246 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p246-t473 pages=246 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9478,10 +9393,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioration de l'habitat » de la mission « Cohésion des territoires »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p247-t234 pages=247 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p247-t234 pages=247 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges › Personnel dont contributions employeur au CAS pensions | Budget Initial 2025 › 14 647 1 724 | Produits › Subventions de l'Etat - subventions pour charges de service public - crédits d'intervention (transfert) | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -9496,10 +9410,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 20 382 | Total : équilibre du CR | 20 382 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p247-t548 pages=247 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p247-t548 pages=247 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -9515,10 +9428,9 @@ COMPTE DE RESULTAT
 <!-- p. 248 -->
 <!-- entete-page: 248 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p248-t170 pages=248 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p248-t170 pages=248 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9532,10 +9444,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 489 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p248-t452 pages=248 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p248-t452 pages=248 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -9569,10 +9480,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 112 « Impulsion et coordination de la politique d'aménagement du territoire » de la mission « Cohésion des territoires »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p249-t435 pages=249 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p249-t435 pages=249 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -9593,10 +9503,9 @@ COMPTE DE RESULTAT
 <!-- p. 250 -->
 <!-- entete-page: 250 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p250-t170 pages=250 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p250-t170 pages=250 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -9609,10 +9518,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 16 803 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p250-t402 pages=250 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p250-t402 pages=250 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9631,10 +9539,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 251 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 251 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p251-t170 pages=251 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p251-t170 pages=251 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -9650,8 +9557,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p251-t473 pages=251 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p251-t473 pages=251 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9672,10 +9580,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 174 « Énergie, climat et après-mines » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p252-t234 pages=252 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p252-t234 pages=252 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -9693,10 +9600,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 349 017 | Total : équilibre du CR | 349 017 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p252-t548 pages=252 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p252-t548 pages=252 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -9731,10 +9637,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 134 « Développement des entreprises et régulations » de la mission « Économie »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p253-t457 pages=253 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p253-t457 pages=253 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -9755,10 +9660,9 @@ COMPTE DE RESULTAT
 <!-- p. 254 -->
 <!-- entete-page: 254 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p254-t170 pages=254 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p254-t170 pages=254 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -9771,10 +9675,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 8 298 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p254-t402 pages=254 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p254-t402 pages=254 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9793,10 +9696,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 255 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 255 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p255-t170 pages=255 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p255-t170 pages=255 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -9813,8 +9715,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p255-t473 pages=255 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p255-t473 pages=255 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9834,10 +9737,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 174 « Énergie, climat et après-mines » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p256-t234 pages=256 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p256-t234 pages=256 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -9855,10 +9757,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 232 074 | Total : équilibre du CR | 232 074 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p256-t548 pages=256 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p256-t548 pages=256 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -9874,10 +9775,9 @@ COMPTE DE RESULTAT
 <!-- p. 257 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 257 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p257-t170 pages=257 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p257-t170 pages=257 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9893,10 +9793,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 96 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p257-t452 pages=257 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p257-t452 pages=257 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -9935,10 +9834,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p258-t508 pages=258 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p258-t508 pages=258 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -9959,10 +9857,9 @@ COMPTE DE RESULTAT
 <!-- p. 259 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 259 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p259-t170 pages=259 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p259-t170 pages=259 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -9974,10 +9871,9 @@ COMPTE DE RESULTAT
 | Total Augmentation du fonds de roulement | 50 284 | Total des ressources Diminution du fonds de roulement | 50 284 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p259-t402 pages=259 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p259-t402 pages=259 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -9996,10 +9892,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 260 -->
 <!-- entete-page: 260 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p260-t170 pages=260 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p260-t170 pages=260 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -10015,8 +9910,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p260-t473 pages=260 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p260-t473 pages=260 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10035,10 +9931,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeunesse et vie associative »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p261-t234 pages=261 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p261-t234 pages=261 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -10055,10 +9950,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 482 088 | Total : équilibre du CR | 482 088 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p261-t548 pages=261 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p261-t548 pages=261 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -10073,10 +9967,9 @@ COMPTE DE RESULTAT
 <!-- p. 262 -->
 <!-- entete-page: 262 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p262-t170 pages=262 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p262-t170 pages=262 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10092,10 +9985,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 26 835 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p262-t452 pages=262 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p262-t452 pages=262 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -10129,10 +10021,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 161 « Sécurité civile » de la mission « Sécurités »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p263-t425 pages=263 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p263-t425 pages=263 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -10150,10 +10041,9 @@ COMPTE DE RESULTAT
 <!-- p. 264 -->
 <!-- entete-page: 264 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p264-t170 pages=264 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p264-t170 pages=264 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -10166,10 +10056,9 @@ COMPTE DE RESULTAT
 | Augmentation du fonds de roulement | 18 |  |  |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p264-t402 pages=264 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p264-t402 pages=264 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10188,10 +10077,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 265 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 265 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p265-t170 pages=265 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p265-t170 pages=265 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -10207,8 +10095,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p265-t473 pages=265 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p265-t473 pages=265 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10226,10 +10115,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 206 « Sécurité et qualité sanitaires de l'alimentation » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p266-t244 pages=266 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p266-t244 pages=266 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -10247,10 +10135,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 174 673 | Total : équilibre du CR | 174 673 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p266-t558 pages=266 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p266-t558 pages=266 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -10266,10 +10153,9 @@ COMPTE DE RESULTAT
 <!-- p. 267 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 267 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p267-t170 pages=267 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p267-t170 pages=267 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10285,10 +10171,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 7 784 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p267-t452 pages=267 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p267-t452 pages=267 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -10322,10 +10207,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 753 « Contrôle et modernisation de la politique de la circulation et du stationnement routiers » de la mission « Contrôle de la circulation et du stationnement routiers »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p268-t444 pages=268 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p268-t444 pages=268 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -10346,10 +10230,9 @@ COMPTE DE RESULTAT
 <!-- p. 269 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 269 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p269-t170 pages=269 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p269-t170 pages=269 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -10362,10 +10245,9 @@ COMPTE DE RESULTAT
 | Augmentation du fonds de roulement | 74 |  |  |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p269-t402 pages=269 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p269-t402 pages=269 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10384,10 +10266,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 270 -->
 <!-- entete-page: 270 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p270-t170 pages=270 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p270-t170 pages=270 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -10403,8 +10284,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p270-t473 pages=270 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p270-t473 pages=270 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10424,10 +10306,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 354 « Administration territoriale de l'État » de la mission « Administration générale et territoriale de l'État »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p271-t234 pages=271 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p271-t234 pages=271 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -10444,10 +10325,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 340 344 | Total : équilibre du CR | 340 344 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p271-t548 pages=271 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p271-t548 pages=271 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -10463,10 +10343,9 @@ COMPTE DE RESULTAT
 <!-- p. 272 -->
 <!-- entete-page: 272 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p272-t170 pages=272 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p272-t170 pages=272 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10482,10 +10361,9 @@ AUTORISATIONS BUDGETAIRES
 | Solde budgétaire (excédent) |  | 1 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p272-t452 pages=272 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p272-t452 pages=272 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -10529,10 +10407,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 310 « Conduite et pilotage de la politique de la justice » de la mission « Justice »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p273-t571 pages=273 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p273-t571 pages=273 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -10550,10 +10427,9 @@ COMPTE DE RESULTAT
 <!-- p. 274 -->
 <!-- entete-page: 274 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p274-t183 pages=274 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p274-t183 pages=274 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -10566,10 +10442,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 1 485 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p274-t416 pages=274 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p274-t416 pages=274 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10588,10 +10463,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 275 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 275 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p275-t170 pages=275 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p275-t170 pages=275 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -10607,8 +10481,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p275-t473 pages=275 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p275-t473 pages=275 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10627,10 +10502,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 155 « Soutien des ministères sociaux » de la mission « Travail, emploi et administration des ministères sociaux »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p276-t234 pages=276 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p276-t234 pages=276 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -10648,10 +10522,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 828 089 | Total : équilibre du CR | 828 089 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p276-t548 pages=276 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p276-t548 pages=276 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -10666,10 +10539,9 @@ COMPTE DE RESULTAT
 <!-- p. 277 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 277 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p277-t170 pages=277 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p277-t170 pages=277 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10685,10 +10557,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 6 688 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p277-t452 pages=277 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p277-t452 pages=277 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -10728,10 +10599,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 163 « Jeunesse et vie associative » de la mission « Sport, jeunesse et vie associative »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p278-t507 pages=278 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p278-t507 pages=278 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -10752,10 +10622,9 @@ COMPTE DE RESULTAT
 <!-- p. 279 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 279 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p279-t170 pages=279 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p279-t170 pages=279 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -10767,10 +10636,9 @@ COMPTE DE RESULTAT
 | Total Augmentation du fonds de roulement | 15 944 | Total des ressources Diminution du fonds de roulement | 15 944 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p279-t402 pages=279 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p279-t402 pages=279 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10789,10 +10657,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 280 -->
 <!-- entete-page: 280 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p280-t170 pages=280 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p280-t170 pages=280 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -10808,8 +10675,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p280-t473 pages=280 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p280-t473 pages=280 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10833,10 +10701,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p281-t244 pages=281 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p281-t244 pages=281 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -10854,10 +10721,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 409 329 | Total : équilibre du CR | 409 329 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p281-t558 pages=281 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p281-t558 pages=281 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -10873,10 +10739,9 @@ COMPTE DE RESULTAT
 <!-- p. 282 -->
 <!-- entete-page: 282 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p282-t170 pages=282 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p282-t170 pages=282 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -10892,10 +10757,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 15 026 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p282-t452 pages=282 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p282-t452 pages=282 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -10939,10 +10803,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p284-t234 pages=284 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p284-t234 pages=284 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -10959,10 +10822,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 7 543 | Total : équilibre du CR | 7 543 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p284-t548 pages=284 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p284-t548 pages=284 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -10992,10 +10854,9 @@ Personnel Fonctionnement Intervention Investissement Total
 
 ###### Opérateur rattaché au programme 134 « Développement des entreprises et régulations » de la mission « Économie »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p285-t384 pages=285 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p285-t384 pages=285 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -11015,10 +10876,9 @@ COMPTE DE RESULTAT
 <!-- p. 286 -->
 <!-- entete-page: 286 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p286-t170 pages=286 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p286-t170 pages=286 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -11032,8 +10892,9 @@ COMPTE DE RESULTAT
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p286-t423 pages=286 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p286-t423 pages=286 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -11054,10 +10915,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p287-t234 pages=287 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p287-t234 pages=287 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -11075,10 +10935,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 1 609 747 | Total : équilibre du CR | 1 609 747 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p287-t548 pages=287 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p287-t548 pages=287 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -11094,10 +10953,9 @@ COMPTE DE RESULTAT
 <!-- p. 288 -->
 <!-- entete-page: 288 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p288-t170 pages=288 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p288-t170 pages=288 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11116,10 +10974,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 118 694 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p288-t452 pages=288 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p288-t452 pages=288 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -11170,10 +11027,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 334 « Livre et industries culturelles » de la mission « Médias, livre et industries culturelles »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p290-t234 pages=290 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p290-t234 pages=290 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -11191,10 +11047,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 283 344 | Total : équilibre du CR | 283 344 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p290-t548 pages=290 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p290-t548 pages=290 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -11209,10 +11064,9 @@ COMPTE DE RESULTAT
 <!-- p. 291 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 291 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p291-t170 pages=291 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p291-t170 pages=291 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11231,10 +11085,9 @@ AUTORISATIONS BUDGETAIRES
 | Total des dépenses Solde budgétaire (excédent) | 291 232 | 277 022 | Total des recettes Solde budgétaire (déficit) | 277 022 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p291-t452 pages=291 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p291-t452 pages=291 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins › Solde budgétaire (déficit) › Remboursements d'emprunts (capital), nouveaux prêts (capital), dépôts et cautionnements | Budget Initial 2025 | Financement › Solde budgétaire (excédent) › Nouveaux emprunts (capital), remboursements de prêts (capital), dépôts et cautionnements | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -11268,10 +11121,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 334 « Livre et industries culturelles » de la mission « Médias, livre et industries culturelles »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p292-t440 pages=292 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p292-t440 pages=292 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -11292,10 +11144,9 @@ COMPTE DE RESULTAT
 <!-- p. 293 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 293 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p293-t170 pages=293 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p293-t170 pages=293 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -11308,10 +11159,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 4 515 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p293-t402 pages=293 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p293-t402 pages=293 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11330,10 +11180,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 294 -->
 <!-- entete-page: 294 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p294-t170 pages=294 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p294-t170 pages=294 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -11349,8 +11198,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p294-t473 pages=294 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p294-t473 pages=294 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11369,10 +11219,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p295-t244 pages=295 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p295-t244 pages=295 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -11390,10 +11239,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 191 371 | Total : équilibre du CR | 191 371 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p295-t558 pages=295 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p295-t558 pages=295 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -11428,10 +11276,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 134 « Développement des entreprises et régulations » de la mission « Économie »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p296-t457 pages=296 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p296-t457 pages=296 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -11452,10 +11299,9 @@ COMPTE DE RESULTAT
 <!-- p. 297 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 297 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p297-t170 pages=297 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p297-t170 pages=297 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -11470,8 +11316,9 @@ COMPTE DE RESULTAT
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p297-t423 pages=297 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p297-t423 pages=297 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -11489,10 +11336,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 185 « Diplomatie culturelle et d'influence » de la mission « Action extérieure de l'État »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p298-t234 pages=298 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p298-t234 pages=298 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -11509,10 +11355,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 30 727 | Total : équilibre du CR | 30 727 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p298-t548 pages=298 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p298-t548 pages=298 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -11527,10 +11372,9 @@ COMPTE DE RESULTAT
 <!-- p. 299 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 299 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p299-t170 pages=299 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p299-t170 pages=299 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11546,10 +11390,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 7 666 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p299-t452 pages=299 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p299-t452 pages=299 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -11586,10 +11429,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p300-t481 pages=300 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p300-t481 pages=300 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -11610,10 +11452,9 @@ COMPTE DE RESULTAT
 <!-- p. 301 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 301 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p301-t170 pages=301 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p301-t170 pages=301 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -11626,10 +11467,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 632 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p301-t402 pages=301 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p301-t402 pages=301 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11648,10 +11488,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 302 -->
 <!-- entete-page: 302 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p302-t170 pages=302 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p302-t170 pages=302 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -11667,8 +11506,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p302-t473 pages=302 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p302-t473 pages=302 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11687,10 +11527,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p303-t244 pages=303 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p303-t244 pages=303 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -11705,10 +11544,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 6 491 448 | Total : équilibre du CR | 6 491 448 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p303-t558 pages=303 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p303-t558 pages=303 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -11751,10 +11589,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p304-t574 pages=304 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p304-t574 pages=304 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -11775,10 +11612,9 @@ COMPTE DE RESULTAT
 <!-- p. 305 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 305 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p305-t183 pages=305 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p305-t183 pages=305 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -11791,10 +11627,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 3 181 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p305-t416 pages=305 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p305-t416 pages=305 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11815,10 +11650,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 306 -->
 <!-- entete-page: 306 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p306-t170 pages=306 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p306-t170 pages=306 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -11835,8 +11669,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p306-t473 pages=306 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p306-t473 pages=306 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11854,10 +11689,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 103 « Accompagnement des mutations économiques et développement de l'emploi » de la mission « Travail, emploi et administration des ministères sociaux »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p307-t244 pages=307 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p307-t244 pages=307 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -11868,10 +11702,9 @@ COMPTE DE RESULTAT
 | Total des charges Résultat : bénéfice Total : équilibre du CR |  | Total des produits Résultat : perte Total : équilibre du CR |  |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p307-t558 pages=307 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p307-t558 pages=307 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget | Ressources | Budget |
 | --- | --- | --- | --- |
@@ -11903,10 +11736,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 159 « Expertise, information géographique et météorologie » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p308-t422 pages=308 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p308-t422 pages=308 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -11927,10 +11759,9 @@ COMPTE DE RESULTAT
 <!-- p. 309 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 309 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p309-t170 pages=309 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p309-t170 pages=309 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -11942,10 +11773,9 @@ COMPTE DE RESULTAT
 | Total Augmentation du fonds de roulement | 32 583 | Total des ressources Diminution du fonds de roulement | 32 583 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p309-t402 pages=309 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p309-t402 pages=309 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11964,10 +11794,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 310 -->
 <!-- entete-page: 310 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p310-t170 pages=310 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p310-t170 pages=310 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -11984,8 +11813,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p310-t473 pages=310 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p310-t473 pages=310 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12005,10 +11835,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 214 « Soutien de la politique de l'éducation nationale » de la mission « Enseignement scolaire »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p311-t234 pages=311 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p311-t234 pages=311 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -12025,10 +11854,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 11 029 | Total : équilibre du CR | 11 029 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p311-t548 pages=311 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p311-t548 pages=311 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -12044,10 +11872,9 @@ COMPTE DE RESULTAT
 <!-- p. 312 -->
 <!-- entete-page: 312 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p312-t170 pages=312 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p312-t170 pages=312 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12063,10 +11890,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 969 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p312-t452 pages=312 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p312-t452 pages=312 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -12100,10 +11926,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioration de l'habitat » de la mission « Cohésion des territoires »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p313-t425 pages=313 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p313-t425 pages=313 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -12122,10 +11947,9 @@ COMPTE DE RESULTAT
 <!-- p. 314 -->
 <!-- entete-page: 314 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p314-t170 pages=314 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p314-t170 pages=314 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -12138,10 +11962,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 7 167 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p314-t402 pages=314 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p314-t402 pages=314 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12158,10 +11981,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 315 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 315 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p315-t170 pages=315 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p315-t170 pages=315 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -12177,8 +11999,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p315-t473 pages=315 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p315-t473 pages=315 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12198,10 +12021,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p316-t234 pages=316 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p316-t234 pages=316 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -12219,10 +12041,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 19 959 | Total : équilibre du CR | 19 959 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p316-t548 pages=316 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p316-t548 pages=316 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -12238,10 +12059,9 @@ COMPTE DE RESULTAT
 <!-- p. 317 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 317 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p317-t170 pages=317 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p317-t170 pages=317 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12257,10 +12077,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 9 722 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p317-t452 pages=317 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p317-t452 pages=317 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -12296,10 +12115,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 334 « Livre et industries culturelles » de la mission « Médias, livre et industries culturelles »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p318-t458 pages=318 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p318-t458 pages=318 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -12315,10 +12133,9 @@ COMPTE DE RESULTAT
 <!-- p. 319 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 319 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p319-t170 pages=319 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p319-t170 pages=319 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -12332,8 +12149,9 @@ COMPTE DE RESULTAT
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p319-t423 pages=319 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p319-t423 pages=319 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -12347,10 +12165,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p320-t244 pages=320 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p320-t244 pages=320 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -12368,10 +12185,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 253 260 | Total : équilibre du CR | 253 260 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p320-t558 pages=320 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p320-t558 pages=320 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -12406,10 +12222,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p321-t493 pages=321 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p321-t493 pages=321 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -12430,10 +12245,9 @@ COMPTE DE RESULTAT
 <!-- p. 322 -->
 <!-- entete-page: 322 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p322-t170 pages=322 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p322-t170 pages=322 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -12446,10 +12260,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 40 249 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p322-t402 pages=322 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p322-t402 pages=322 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12472,10 +12285,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 323 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 323 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p323-t170 pages=323 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p323-t170 pages=323 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -12492,8 +12304,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p323-t473 pages=323 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p323-t473 pages=323 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12511,10 +12324,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p324-t234 pages=324 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p324-t234 pages=324 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -12532,10 +12344,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 4 469 | Total : équilibre du CR | 4 469 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p324-t548 pages=324 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p324-t548 pages=324 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -12565,10 +12376,9 @@ Personnel Fonctionnement Intervention Investissement Total
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p325-t384 pages=325 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p325-t384 pages=325 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -12589,10 +12399,9 @@ COMPTE DE RESULTAT
 <!-- p. 326 -->
 <!-- entete-page: 326 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p326-t170 pages=326 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p326-t170 pages=326 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -12605,10 +12414,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 10 771 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p326-t402 pages=326 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p326-t402 pages=326 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12627,10 +12435,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 327 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 327 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p327-t170 pages=327 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p327-t170 pages=327 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -12646,8 +12453,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p327-t473 pages=327 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p327-t473 pages=327 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12666,10 +12474,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p328-t234 pages=328 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p328-t234 pages=328 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -12687,10 +12494,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 12 651 | Total : équilibre du CR | 12 651 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p328-t548 pages=328 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p328-t548 pages=328 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -12706,10 +12512,9 @@ COMPTE DE RESULTAT
 <!-- p. 329 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 329 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p329-t170 pages=329 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p329-t170 pages=329 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12725,10 +12530,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 3 497 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p329-t452 pages=329 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p329-t452 pages=329 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -12765,10 +12569,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 216 « Conduite et pilotage des politiques de l'intérieur » de la mission « Administration générale et territoriale de l'État »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p330-t482 pages=330 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p330-t482 pages=330 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -12788,10 +12591,9 @@ COMPTE DE RESULTAT
 <!-- p. 331 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 331 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p331-t170 pages=331 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p331-t170 pages=331 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -12804,10 +12606,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 3 667 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p331-t402 pages=331 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p331-t402 pages=331 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12826,10 +12627,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 332 -->
 <!-- entete-page: 332 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p332-t170 pages=332 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p332-t170 pages=332 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -12845,8 +12645,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p332-t473 pages=332 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p332-t473 pages=332 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12864,10 +12665,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 334 « Livre et industries culturelles » de la mission « Médias, livre et industries culturelles »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p333-t234 pages=333 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p333-t234 pages=333 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges › Personnel dont contributions employeur au CAS pensions | Budget Initial 2025 › 35 911 1 506 | Produits › Subventions de l'Etat - subventions pour charges de service public - crédits d'intervention (transfert) | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -12882,10 +12682,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 818 701 | Total : équilibre du CR | 818 701 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p333-t548 pages=333 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p333-t548 pages=333 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -12901,10 +12700,9 @@ COMPTE DE RESULTAT
 <!-- p. 334 -->
 <!-- entete-page: 334 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p334-t170 pages=334 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p334-t170 pages=334 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12920,10 +12718,9 @@ AUTORISATIONS BUDGETAIRES
 | Solde budgétaire (excédent) |  | 62 582 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p334-t452 pages=334 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p334-t452 pages=334 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -12962,10 +12759,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p335-t510 pages=335 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p335-t510 pages=335 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -12986,10 +12782,9 @@ COMPTE DE RESULTAT
 <!-- p. 336 -->
 <!-- entete-page: 336 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p336-t170 pages=336 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p336-t170 pages=336 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -13002,10 +12797,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 1 476 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p336-t402 pages=336 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p336-t402 pages=336 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13024,10 +12818,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 337 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 337 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p337-t170 pages=337 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p337-t170 pages=337 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -13044,8 +12837,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p337-t473 pages=337 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p337-t473 pages=337 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13065,10 +12859,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 214 « Soutien de la politique de l'éducation nationale » de la mission « Enseignement scolaire »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p338-t234 pages=338 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p338-t234 pages=338 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -13086,10 +12879,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 102 140 | Total : équilibre du CR | 102 140 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p338-t548 pages=338 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p338-t548 pages=338 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -13105,10 +12897,9 @@ COMPTE DE RESULTAT
 <!-- p. 339 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 339 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p339-t170 pages=339 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p339-t170 pages=339 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13124,10 +12915,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 7 508 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p339-t452 pages=339 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p339-t452 pages=339 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -13164,10 +12954,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 193 « Recherche spatiale » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p340-t478 pages=340 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p340-t478 pages=340 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -13188,10 +12977,9 @@ COMPTE DE RESULTAT
 <!-- p. 341 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 341 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p341-t170 pages=341 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p341-t170 pages=341 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -13204,10 +12992,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 30 530 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p341-t402 pages=341 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p341-t402 pages=341 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13226,10 +13013,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 342 -->
 <!-- entete-page: 342 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p342-t170 pages=342 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p342-t170 pages=342 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -13246,8 +13032,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p342-t473 pages=342 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p342-t473 pages=342 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13266,10 +13053,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 334 « Livre et industries culturelles » de la mission « Médias, livre et industries culturelles »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p343-t234 pages=343 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p343-t234 pages=343 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -13287,10 +13073,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 30 965 | Total : équilibre du CR | 30 965 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p343-t548 pages=343 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p343-t548 pages=343 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -13306,10 +13091,9 @@ COMPTE DE RESULTAT
 <!-- p. 344 -->
 <!-- entete-page: 344 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p344-t170 pages=344 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p344-t170 pages=344 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13325,10 +13109,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 966 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p344-t452 pages=344 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p344-t452 pages=344 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -13363,10 +13146,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 334 « Livre et industries culturelles » de la mission « Médias, livre et industries culturelles »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p345-t440 pages=345 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p345-t440 pages=345 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -13386,10 +13168,9 @@ COMPTE DE RESULTAT
 <!-- p. 346 -->
 <!-- entete-page: 346 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p346-t170 pages=346 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p346-t170 pages=346 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -13401,10 +13182,9 @@ COMPTE DE RESULTAT
 | Total Augmentation du fonds de roulement | 20 564 | Total des ressources Diminution du fonds de roulement | 20 564 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p346-t402 pages=346 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p346-t402 pages=346 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13423,10 +13203,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 347 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 347 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p347-t170 pages=347 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p347-t170 pages=347 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -13443,8 +13222,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p347-t473 pages=347 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p347-t473 pages=347 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13465,10 +13245,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p348-t244 pages=348 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p348-t244 pages=348 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -13486,10 +13265,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 41 530 | Total : équilibre du CR | 41 530 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p348-t558 pages=348 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p348-t558 pages=348 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -13505,10 +13283,9 @@ COMPTE DE RESULTAT
 <!-- p. 349 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 349 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p349-t170 pages=349 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p349-t170 pages=349 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13524,10 +13301,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 914 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p349-t452 pages=349 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p349-t452 pages=349 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -13562,10 +13338,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p350-t450 pages=350 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p350-t450 pages=350 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -13586,10 +13361,9 @@ COMPTE DE RESULTAT
 <!-- p. 351 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 351 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p351-t170 pages=351 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p351-t170 pages=351 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -13602,10 +13376,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 83 928 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p351-t402 pages=351 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p351-t402 pages=351 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -13623,10 +13396,9 @@ COMPTE DE RESULTAT
 <!-- p. 352 -->
 <!-- entete-page: 352 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### DEPENSES DE L'EPST
-
-<!-- tableau id=p352-t170 pages=352 unite="(en milliers d'euros)" -->
-DEPENSES DE L'EPST
+<!-- tableau id=p352-t170 pages=352 -->
+- **Titre** : DEPENSES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13646,10 +13418,9 @@ DEPENSES DE L'EPST
 | Total des dépenses | 4 192 960 | 4 159 131 |
 <!-- /tableau -->
 
-#### RECETTES DE L'EPST
-
-<!-- tableau id=p352-t484 pages=352 unite="(en milliers d'euros)" -->
-RECETTES DE L'EPST
+<!-- tableau id=p352-t484 pages=352 -->
+- **Titre** : RECETTES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Recettes | Budget Initial 2025 |
 | --- | --- |
@@ -13667,10 +13438,9 @@ RECETTES DE L'EPST
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p353-t234 pages=353 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p353-t234 pages=353 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -13688,10 +13458,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 5 723 | Total : équilibre du CR | 5 723 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p353-t548 pages=353 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p353-t548 pages=353 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -13707,10 +13476,9 @@ COMPTE DE RESULTAT
 <!-- p. 354 -->
 <!-- entete-page: 354 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p354-t170 pages=354 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p354-t170 pages=354 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13726,10 +13494,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 3 574 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p354-t452 pages=354 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p354-t452 pages=354 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -13765,10 +13532,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p355-t440 pages=355 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p355-t440 pages=355 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -13789,10 +13555,9 @@ COMPTE DE RESULTAT
 <!-- p. 356 -->
 <!-- entete-page: 356 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p356-t170 pages=356 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p356-t170 pages=356 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -13805,10 +13570,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 2 744 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p356-t402 pages=356 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p356-t402 pages=356 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13827,10 +13591,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 357 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 357 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p357-t170 pages=357 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p357-t170 pages=357 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -13847,8 +13610,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p357-t473 pages=357 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p357-t473 pages=357 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13866,10 +13630,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p358-t234 pages=358 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p358-t234 pages=358 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -13887,10 +13650,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 37 038 | Total : équilibre du CR | 37 038 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p358-t548 pages=358 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p358-t548 pages=358 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -13906,10 +13668,9 @@ COMPTE DE RESULTAT
 <!-- p. 359 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 359 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p359-t170 pages=359 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p359-t170 pages=359 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -13925,10 +13686,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 8 943 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p359-t452 pages=359 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p359-t452 pages=359 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -13964,10 +13724,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p360-t448 pages=360 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p360-t448 pages=360 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -13988,10 +13747,9 @@ COMPTE DE RESULTAT
 <!-- p. 361 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 361 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p361-t170 pages=361 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p361-t170 pages=361 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -14004,10 +13762,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 10 535 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p361-t402 pages=361 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p361-t402 pages=361 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14028,10 +13785,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 362 -->
 <!-- entete-page: 362 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p362-t170 pages=362 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p362-t170 pages=362 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -14048,8 +13804,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p362-t473 pages=362 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p362-t473 pages=362 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14067,10 +13824,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p363-t234 pages=363 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p363-t234 pages=363 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -14088,10 +13844,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 132 115 | Total : équilibre du CR | 132 115 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p363-t548 pages=363 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p363-t548 pages=363 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -14107,10 +13862,9 @@ COMPTE DE RESULTAT
 <!-- p. 364 -->
 <!-- entete-page: 364 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p364-t170 pages=364 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p364-t170 pages=364 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14129,10 +13883,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 41 811 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p364-t452 pages=364 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p364-t452 pages=364 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -14182,10 +13935,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 178 « Préparation et emploi des forces » de la mission « Défense »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p366-t234 pages=366 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p366-t234 pages=366 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -14202,10 +13954,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 35 662 | Total : équilibre du CR | 35 662 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p366-t548 pages=366 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p366-t548 pages=366 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -14221,10 +13972,9 @@ COMPTE DE RESULTAT
 <!-- p. 367 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 367 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p367-t170 pages=367 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p367-t170 pages=367 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14240,10 +13990,9 @@ AUTORISATIONS BUDGETAIRES
 | Solde budgétaire (excédent) |  | 5 793 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p367-t452 pages=367 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p367-t452 pages=367 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -14279,10 +14028,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p368-t463 pages=368 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p368-t463 pages=368 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -14303,10 +14051,9 @@ COMPTE DE RESULTAT
 <!-- p. 369 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 369 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p369-t170 pages=369 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p369-t170 pages=369 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -14319,10 +14066,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 633 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p369-t402 pages=369 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p369-t402 pages=369 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14345,10 +14091,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 370 -->
 <!-- entete-page: 370 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p370-t170 pages=370 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p370-t170 pages=370 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -14364,8 +14109,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p370-t473 pages=370 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p370-t473 pages=370 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14383,10 +14129,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 178 « Préparation et emploi des forces » de la mission « Défense »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p371-t234 pages=371 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p371-t234 pages=371 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -14404,10 +14149,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 40 155 | Total : équilibre du CR | 40 155 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p371-t548 pages=371 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p371-t548 pages=371 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -14423,10 +14167,9 @@ COMPTE DE RESULTAT
 <!-- p. 372 -->
 <!-- entete-page: 372 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p372-t170 pages=372 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p372-t170 pages=372 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14442,10 +14185,9 @@ AUTORISATIONS BUDGETAIRES
 | Solde budgétaire (excédent) |  | 1 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p372-t452 pages=372 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p372-t452 pages=372 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -14480,10 +14222,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p373-t484 pages=373 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p373-t484 pages=373 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -14504,10 +14245,9 @@ COMPTE DE RESULTAT
 <!-- p. 374 -->
 <!-- entete-page: 374 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p374-t170 pages=374 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p374-t170 pages=374 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -14520,10 +14260,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 21 105 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p374-t402 pages=374 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p374-t402 pages=374 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14546,10 +14285,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 375 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 375 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p375-t170 pages=375 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p375-t170 pages=375 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -14565,8 +14303,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p375-t473 pages=375 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p375-t473 pages=375 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14581,10 +14320,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p376-t234 pages=376 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p376-t234 pages=376 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -14602,10 +14340,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 18 673 | Total : équilibre du CR | 18 673 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p376-t548 pages=376 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p376-t548 pages=376 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -14621,10 +14358,9 @@ COMPTE DE RESULTAT
 <!-- p. 377 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 377 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p377-t170 pages=377 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p377-t170 pages=377 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14640,10 +14376,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 346 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p377-t452 pages=377 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p377-t452 pages=377 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -14676,10 +14411,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 142 « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p378-t396 pages=378 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p378-t396 pages=378 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -14700,10 +14434,9 @@ COMPTE DE RESULTAT
 <!-- p. 379 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 379 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p379-t170 pages=379 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p379-t170 pages=379 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -14716,10 +14449,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 13 120 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p379-t402 pages=379 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p379-t402 pages=379 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14738,10 +14470,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 380 -->
 <!-- entete-page: 380 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p380-t170 pages=380 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p380-t170 pages=380 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -14758,8 +14489,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p380-t473 pages=380 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p380-t473 pages=380 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14780,10 +14512,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p381-t234 pages=381 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p381-t234 pages=381 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -14801,10 +14532,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 1 619 383 | Total : équilibre du CR | 1 619 383 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p381-t548 pages=381 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p381-t548 pages=381 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -14820,10 +14550,9 @@ COMPTE DE RESULTAT
 <!-- p. 382 -->
 <!-- entete-page: 382 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p382-t170 pages=382 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p382-t170 pages=382 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14843,10 +14572,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 127 281 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p382-t452 pages=382 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p382-t452 pages=382 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -14898,10 +14626,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeunesse et vie associative »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p384-t234 pages=384 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p384-t234 pages=384 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -14916,10 +14643,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 28 070 | Total : équilibre du CR | 28 070 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p384-t548 pages=384 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p384-t548 pages=384 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -14935,10 +14661,9 @@ COMPTE DE RESULTAT
 <!-- p. 385 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 385 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p385-t170 pages=385 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p385-t170 pages=385 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -14954,10 +14679,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 3 943 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p385-t452 pages=385 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p385-t452 pages=385 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -14989,10 +14713,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 212 « Soutien de la politique de la défense » de la mission « Défense »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p386-t396 pages=386 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p386-t396 pages=386 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -15013,10 +14736,9 @@ COMPTE DE RESULTAT
 <!-- p. 387 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 387 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p387-t170 pages=387 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p387-t170 pages=387 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -15029,10 +14751,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 4 038 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p387-t402 pages=387 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p387-t402 pages=387 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -15051,10 +14772,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 388 -->
 <!-- entete-page: 388 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p388-t170 pages=388 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p388-t170 pages=388 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -15071,8 +14791,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p388-t473 pages=388 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p388-t473 pages=388 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15093,10 +14814,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 613 « Soutien aux prestations de l'aviation civile » de la mission « Contrôle et exploitation aériens »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p389-t234 pages=389 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p389-t234 pages=389 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -15114,10 +14834,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 148 059 | Total : équilibre du CR | 148 059 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p389-t548 pages=389 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p389-t548 pages=389 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -15133,10 +14852,9 @@ COMPTE DE RESULTAT
 <!-- p. 390 -->
 <!-- entete-page: 390 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p390-t170 pages=390 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p390-t170 pages=390 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -15156,10 +14874,9 @@ AUTORISATIONS BUDGETAIRES
 | Solde budgétaire (excédent) |  | 360 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p390-t452 pages=390 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p390-t452 pages=390 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -15193,10 +14910,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 107 « Administration pénitentiaire » de la mission « Justice »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p391-t425 pages=391 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p391-t425 pages=391 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -15217,10 +14933,9 @@ COMPTE DE RESULTAT
 <!-- p. 392 -->
 <!-- entete-page: 392 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p392-t170 pages=392 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p392-t170 pages=392 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -15233,10 +14948,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 1 964 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p392-t402 pages=392 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p392-t402 pages=392 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -15255,10 +14969,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 393 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 393 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p393-t170 pages=393 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p393-t170 pages=393 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -15274,8 +14987,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p393-t473 pages=393 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p393-t473 pages=393 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15293,10 +15007,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 197 « Régimes de retraite et de sécurité sociale des marins » de la mission « Régimes sociaux et de retraite »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p394-t234 pages=394 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p394-t234 pages=394 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -15314,10 +15027,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 1 545 475 | Total : équilibre du CR | 1 545 475 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p394-t548 pages=394 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p394-t548 pages=394 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -15333,10 +15045,9 @@ COMPTE DE RESULTAT
 <!-- p. 395 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 395 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p395-t170 pages=395 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p395-t170 pages=395 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -15352,10 +15063,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 84 223 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p395-t452 pages=395 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p395-t452 pages=395 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -15392,10 +15102,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 166 « Justice judiciaire » de la mission « Justice »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p396-t469 pages=396 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p396-t469 pages=396 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -15416,10 +15125,9 @@ COMPTE DE RESULTAT
 <!-- p. 397 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 397 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p397-t170 pages=397 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p397-t170 pages=397 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -15432,10 +15140,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 694 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p397-t402 pages=397 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p397-t402 pages=397 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -15454,10 +15161,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 398 -->
 <!-- entete-page: 398 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p398-t170 pages=398 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p398-t170 pages=398 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -15473,8 +15179,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p398-t473 pages=398 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p398-t473 pages=398 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15494,10 +15201,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 217 « Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p399-t244 pages=399 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p399-t244 pages=399 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -15515,10 +15221,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 58 406 | Total : équilibre du CR | 58 406 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p399-t558 pages=399 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p399-t558 pages=399 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -15534,10 +15239,9 @@ COMPTE DE RESULTAT
 <!-- p. 400 -->
 <!-- entete-page: 400 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p400-t170 pages=400 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p400-t170 pages=400 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -15557,10 +15261,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 3 236 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p400-t452 pages=400 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p400-t452 pages=400 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -15595,10 +15298,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p401-t440 pages=401 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p401-t440 pages=401 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -15619,10 +15321,9 @@ COMPTE DE RESULTAT
 <!-- p. 402 -->
 <!-- entete-page: 402 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p402-t170 pages=402 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p402-t170 pages=402 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -15635,10 +15336,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 5 685 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p402-t402 pages=402 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p402-t402 pages=402 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -15657,10 +15357,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 403 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 403 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p403-t170 pages=403 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p403-t170 pages=403 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -15677,8 +15376,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p403-t473 pages=403 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p403-t473 pages=403 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15696,10 +15396,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p404-t234 pages=404 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p404-t234 pages=404 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -15717,10 +15416,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 14 864 | Total : équilibre du CR | 14 864 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p404-t548 pages=404 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p404-t548 pages=404 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -15736,10 +15434,9 @@ COMPTE DE RESULTAT
 <!-- p. 405 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 405 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p405-t170 pages=405 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p405-t170 pages=405 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -15755,10 +15452,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 76 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p405-t452 pages=405 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p405-t452 pages=405 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -15793,10 +15489,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p406-t440 pages=406 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p406-t440 pages=406 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -15817,10 +15512,9 @@ COMPTE DE RESULTAT
 <!-- p. 407 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 407 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p407-t170 pages=407 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p407-t170 pages=407 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -15833,10 +15527,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 576 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p407-t402 pages=407 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p407-t402 pages=407 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -15855,10 +15548,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 408 -->
 <!-- entete-page: 408 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p408-t170 pages=408 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p408-t170 pages=408 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -15874,8 +15566,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p408-t473 pages=408 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p408-t473 pages=408 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -15893,10 +15586,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p409-t234 pages=409 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p409-t234 pages=409 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -15907,10 +15599,9 @@ COMPTE DE RESULTAT
 | Total des charges Résultat : bénéfice Total : équilibre du CR |  | Total des produits Résultat : perte Total : équilibre du CR |  |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p409-t548 pages=409 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p409-t548 pages=409 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget | Ressources | Budget |
 | --- | --- | --- | --- |
@@ -15941,10 +15632,9 @@ Personnel Fonctionnement Intervention Investissement Total
 
 ###### Opérateur rattaché au programme 205 « Affaires maritimes, pêche et aquaculture » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p410-t384 pages=410 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p410-t384 pages=410 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -15965,10 +15655,9 @@ COMPTE DE RESULTAT
 <!-- p. 411 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 411 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p411-t170 pages=411 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p411-t170 pages=411 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -15980,10 +15669,9 @@ COMPTE DE RESULTAT
 | Total Augmentation du fonds de roulement | 3 823 | Total des ressources Diminution du fonds de roulement | 3 823 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p411-t402 pages=411 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p411-t402 pages=411 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16002,10 +15690,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 412 -->
 <!-- entete-page: 412 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p412-t170 pages=412 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p412-t170 pages=412 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -16021,8 +15708,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p412-t473 pages=412 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p412-t473 pages=412 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16038,10 +15726,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p413-t234 pages=413 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p413-t234 pages=413 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges › Personnel dont contributions employeur au CAS pensions | Budget Initial 2025 › 8 805 70 | Produits › Subventions de l'Etat - subventions pour charges de service public - crédits d'intervention (transfert) | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -16056,10 +15743,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 15 418 | Total : équilibre du CR | 15 418 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p413-t548 pages=413 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p413-t548 pages=413 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -16075,10 +15761,9 @@ COMPTE DE RESULTAT
 <!-- p. 414 -->
 <!-- entete-page: 414 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p414-t170 pages=414 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p414-t170 pages=414 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16094,10 +15779,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 433 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p414-t452 pages=414 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p414-t452 pages=414 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -16132,10 +15816,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 176 « Police nationale » de la mission « Sécurités »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p415-t458 pages=415 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p415-t458 pages=415 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -16156,10 +15839,9 @@ COMPTE DE RESULTAT
 <!-- p. 416 -->
 <!-- entete-page: 416 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p416-t170 pages=416 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p416-t170 pages=416 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -16172,10 +15854,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 1 205 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p416-t402 pages=416 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p416-t402 pages=416 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16194,10 +15875,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 417 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 417 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p417-t170 pages=417 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p417-t170 pages=417 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -16214,8 +15894,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p417-t473 pages=417 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p417-t473 pages=417 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16234,10 +15915,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p418-t234 pages=418 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p418-t234 pages=418 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -16255,10 +15935,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 65 413 | Total : équilibre du CR | 65 413 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p418-t548 pages=418 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p418-t548 pages=418 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -16274,10 +15953,9 @@ COMPTE DE RESULTAT
 <!-- p. 419 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 419 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p419-t170 pages=419 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p419-t170 pages=419 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16297,10 +15975,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 148 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p419-t452 pages=419 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p419-t452 pages=419 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -16335,10 +16012,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 217 « Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p420-t450 pages=420 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p420-t450 pages=420 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -16359,10 +16035,9 @@ COMPTE DE RESULTAT
 <!-- p. 421 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 421 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p421-t170 pages=421 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p421-t170 pages=421 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -16375,10 +16050,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 1 842 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p421-t402 pages=421 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p421-t402 pages=421 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16400,10 +16074,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 422 -->
 <!-- entete-page: 422 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p422-t170 pages=422 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p422-t170 pages=422 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -16420,8 +16093,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p422-t473 pages=422 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p422-t473 pages=422 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16439,10 +16113,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p423-t234 pages=423 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p423-t234 pages=423 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -16460,10 +16133,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 119 296 | Total : équilibre du CR | 119 296 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p423-t548 pages=423 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p423-t548 pages=423 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -16479,10 +16151,9 @@ COMPTE DE RESULTAT
 <!-- p. 424 -->
 <!-- entete-page: 424 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p424-t170 pages=424 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p424-t170 pages=424 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16498,10 +16169,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 5 207 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p424-t452 pages=424 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p424-t452 pages=424 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -16539,10 +16209,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 102 « Accès et retour à l'emploi » de la mission « Travail, emploi et administration des ministères sociaux »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p425-t496 pages=425 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p425-t496 pages=425 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -16563,10 +16232,9 @@ COMPTE DE RESULTAT
 <!-- p. 426 -->
 <!-- entete-page: 426 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p426-t170 pages=426 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p426-t170 pages=426 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -16579,10 +16247,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 11 949 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p426-t402 pages=426 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p426-t402 pages=426 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16601,10 +16268,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 427 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 427 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p427-t170 pages=427 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p427-t170 pages=427 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -16620,8 +16286,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p427-t473 pages=427 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p427-t473 pages=427 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16640,10 +16307,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p428-t234 pages=428 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p428-t234 pages=428 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -16661,10 +16327,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 67 876 | Total : équilibre du CR | 67 876 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p428-t548 pages=428 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p428-t548 pages=428 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -16680,10 +16345,9 @@ COMPTE DE RESULTAT
 <!-- p. 429 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 429 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p429-t170 pages=429 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p429-t170 pages=429 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16699,10 +16363,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 902 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p429-t452 pages=429 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p429-t452 pages=429 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -16740,10 +16403,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p430-t492 pages=430 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p430-t492 pages=430 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -16764,10 +16426,9 @@ COMPTE DE RESULTAT
 <!-- p. 431 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 431 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p431-t170 pages=431 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p431-t170 pages=431 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -16780,10 +16441,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 4 832 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p431-t402 pages=431 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p431-t402 pages=431 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16802,10 +16462,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 432 -->
 <!-- entete-page: 432 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p432-t170 pages=432 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p432-t170 pages=432 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -16822,8 +16481,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p432-t473 pages=432 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p432-t473 pages=432 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -16841,10 +16501,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p433-t234 pages=433 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p433-t234 pages=433 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -16862,10 +16521,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 16 422 | Total : équilibre du CR | 16 422 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p433-t548 pages=433 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p433-t548 pages=433 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -16881,10 +16539,9 @@ COMPTE DE RESULTAT
 <!-- p. 434 -->
 <!-- entete-page: 434 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p434-t170 pages=434 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p434-t170 pages=434 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -16900,10 +16557,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 561 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p434-t452 pages=434 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p434-t452 pages=434 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -16941,10 +16597,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p435-t478 pages=435 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p435-t478 pages=435 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -16965,10 +16620,9 @@ COMPTE DE RESULTAT
 <!-- p. 436 -->
 <!-- entete-page: 436 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p436-t170 pages=436 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p436-t170 pages=436 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -16981,10 +16635,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 2 337 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p436-t402 pages=436 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p436-t402 pages=436 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -17003,10 +16656,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 437 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 437 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p437-t170 pages=437 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p437-t170 pages=437 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -17022,8 +16674,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p437-t473 pages=437 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p437-t473 pages=437 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17042,10 +16695,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p438-t248 pages=438 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p438-t248 pages=438 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -17063,10 +16715,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 19 592 | Total : équilibre du CR | 19 592 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p438-t561 pages=438 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p438-t561 pages=438 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -17082,10 +16733,9 @@ COMPTE DE RESULTAT
 <!-- p. 439 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 439 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p439-t170 pages=439 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p439-t170 pages=439 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -17101,10 +16751,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 21 750 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p439-t452 pages=439 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p439-t452 pages=439 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -17138,10 +16787,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p440-t443 pages=440 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p440-t443 pages=440 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -17161,10 +16809,9 @@ COMPTE DE RESULTAT
 <!-- p. 441 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 441 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p441-t170 pages=441 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p441-t170 pages=441 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -17176,10 +16823,9 @@ COMPTE DE RESULTAT
 | Total Augmentation du fonds de roulement | 2 370 | Total des ressources Diminution du fonds de roulement | 2 370 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p441-t402 pages=441 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p441-t402 pages=441 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -17198,10 +16844,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 442 -->
 <!-- entete-page: 442 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p442-t170 pages=442 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p442-t170 pages=442 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -17217,8 +16862,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p442-t473 pages=442 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p442-t473 pages=442 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17237,10 +16883,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p443-t234 pages=443 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p443-t234 pages=443 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -17258,10 +16903,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 153 150 | Total : équilibre du CR | 153 150 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p443-t548 pages=443 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p443-t548 pages=443 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -17277,10 +16921,9 @@ COMPTE DE RESULTAT
 <!-- p. 444 -->
 <!-- entete-page: 444 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p444-t170 pages=444 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p444-t170 pages=444 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -17298,10 +16941,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 27 397 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p444-t452 pages=444 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p444-t452 pages=444 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -17337,10 +16979,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p445-t448 pages=445 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p445-t448 pages=445 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -17361,10 +17002,9 @@ COMPTE DE RESULTAT
 <!-- p. 446 -->
 <!-- entete-page: 446 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p446-t170 pages=446 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p446-t170 pages=446 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -17377,10 +17017,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 3 399 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p446-t402 pages=446 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p446-t402 pages=446 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -17403,10 +17042,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 447 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 447 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p447-t170 pages=447 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p447-t170 pages=447 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -17422,8 +17060,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p447-t473 pages=447 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p447-t473 pages=447 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17442,10 +17081,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p448-t234 pages=448 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p448-t234 pages=448 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -17462,10 +17100,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 2 142 | Total : équilibre du CR | 2 142 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p448-t548 pages=448 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p448-t548 pages=448 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -17480,10 +17117,9 @@ COMPTE DE RESULTAT
 <!-- p. 449 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 449 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p449-t170 pages=449 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p449-t170 pages=449 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -17499,10 +17135,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 331 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p449-t452 pages=449 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p449-t452 pages=449 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -17536,10 +17171,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 214 « Soutien de la politique de l'éducation nationale » de la mission « Enseignement scolaire »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p450-t425 pages=450 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p450-t425 pages=450 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -17560,10 +17194,9 @@ COMPTE DE RESULTAT
 <!-- p. 451 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 451 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p451-t170 pages=451 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p451-t170 pages=451 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -17576,10 +17209,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 4 819 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p451-t402 pages=451 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p451-t402 pages=451 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -17598,10 +17230,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 452 -->
 <!-- entete-page: 452 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p452-t170 pages=452 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p452-t170 pages=452 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -17617,8 +17248,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p452-t473 pages=452 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p452-t473 pages=452 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17637,10 +17269,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioration de l'habitat » de la mission « Cohésion des territoires »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p453-t234 pages=453 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p453-t234 pages=453 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges › Personnel dont contributions employeur au CAS pensions | Budget Initial 2025 | Produits › Subventions de l'Etat - subventions pour charges de service public - crédits d'intervention (transfert) | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -17652,10 +17283,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 311 360 | Total : équilibre du CR | 311 360 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p453-t548 pages=453 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p453-t548 pages=453 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -17670,10 +17300,9 @@ COMPTE DE RESULTAT
 <!-- p. 454 -->
 <!-- entete-page: 454 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p454-t170 pages=454 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p454-t170 pages=454 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses › Personnel dont contribution employeur au CAS Pensions | Autorisations d’engagement | Crédits de paiement | Recettes › Recettes globalisées : – subvention pour charges de service public – subvention pour charges d'investissement – autres financements de l’État – fiscalité affectée – autres financements publics – recettes propres | 125 500 75 000 50 500 |
 | --- | --- | --- | --- | --- |
@@ -17685,10 +17314,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 185 860 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p454-t452 pages=454 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p454-t452 pages=454 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -17728,10 +17356,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 103 « Accompagnement des mutations économiques et développement de l'emploi » de la mission « Travail, emploi et administration des ministères sociaux »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p455-t568 pages=455 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p455-t568 pages=455 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -17751,10 +17378,9 @@ COMPTE DE RESULTAT
 <!-- p. 456 -->
 <!-- entete-page: 456 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p456-t183 pages=456 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p456-t183 pages=456 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -17768,8 +17394,9 @@ COMPTE DE RESULTAT
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p456-t436 pages=456 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p456-t436 pages=456 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -17784,10 +17411,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 102 « Accès et retour à l'emploi » de la mission « Travail, emploi et administration des ministères sociaux »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p457-t234 pages=457 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p457-t234 pages=457 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -17802,10 +17428,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 6 961 300 | Total : équilibre du CR | 6 961 300 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p457-t548 pages=457 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p457-t548 pages=457 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -17835,10 +17460,9 @@ Personnel Fonctionnement Intervention Investissement Total
 
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p458-t394 pages=458 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p458-t394 pages=458 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -17858,10 +17482,9 @@ COMPTE DE RESULTAT
 <!-- p. 459 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 459 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p459-t170 pages=459 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p459-t170 pages=459 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -17874,10 +17497,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 192 696 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p459-t402 pages=459 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p459-t402 pages=459 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -17896,10 +17518,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 460 -->
 <!-- entete-page: 460 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p460-t170 pages=460 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p460-t170 pages=460 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -17915,8 +17536,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p460-t473 pages=460-461 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p460-t473 pages=460-461 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17952,10 +17574,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p461-t482 pages=461 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p461-t482 pages=461 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -17976,10 +17597,9 @@ COMPTE DE RESULTAT
 <!-- p. 462 -->
 <!-- entete-page: 462 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p462-t170 pages=462 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p462-t170 pages=462 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -17992,10 +17612,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 1 421 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p462-t402 pages=462 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p462-t402 pages=462 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -18018,10 +17637,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 463 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 463 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p463-t170 pages=463 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p463-t170 pages=463 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -18037,8 +17655,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p463-t473 pages=463 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p463-t473 pages=463 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18057,10 +17676,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p464-t244 pages=464 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p464-t244 pages=464 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -18078,10 +17696,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 16 053 | Total : équilibre du CR | 16 053 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p464-t558 pages=464 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p464-t558 pages=464 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -18122,10 +17739,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 181 « Prévention des risques » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p465-t545 pages=465 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p465-t545 pages=465 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges › Personnel dont contributions employeur au CAS pensions | Budget Initial 2025 | Produits › Subventions de l'Etat - subventions pour charges de service public - crédits d'intervention (transfert) | Budget Initial 2025 › 7 069 7 069 |
 | --- | --- | --- | --- |
@@ -18140,10 +17756,9 @@ COMPTE DE RESULTAT
 <!-- p. 466 -->
 <!-- entete-page: 466 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p466-t170 pages=466 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p466-t170 pages=466 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -18157,8 +17772,9 @@ COMPTE DE RESULTAT
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p466-t423 pages=466 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p466-t423 pages=466 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -18174,10 +17790,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p467-t244 pages=467 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p467-t244 pages=467 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -18194,10 +17809,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 29 813 | Total : équilibre du CR | 29 813 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p467-t558 pages=467 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p467-t558 pages=467 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -18213,10 +17827,9 @@ COMPTE DE RESULTAT
 <!-- p. 468 -->
 <!-- entete-page: 468 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p468-t170 pages=468 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p468-t170 pages=468 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -18232,10 +17845,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 321 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p468-t452 pages=468 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p468-t452 pages=468 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -18274,10 +17886,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 103 « Accompagnement des mutations économiques et développement de l'emploi » de la mission « Travail, emploi et administration des ministères sociaux »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p469-t508 pages=469 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p469-t508 pages=469 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -18297,10 +17908,9 @@ COMPTE DE RESULTAT
 <!-- p. 470 -->
 <!-- entete-page: 470 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p470-t170 pages=470 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p470-t170 pages=470 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -18314,8 +17924,9 @@ COMPTE DE RESULTAT
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p470-t423 pages=470 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p470-t423 pages=470 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -18334,10 +17945,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 102 « Accès et retour à l'emploi » de la mission « Travail, emploi et administration des ministères sociaux »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p471-t234 pages=471 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p471-t234 pages=471 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -18352,10 +17962,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 10 749 | Total : équilibre du CR | 10 749 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p471-t548 pages=471 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p471-t548 pages=471 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -18387,10 +17996,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l'action du Gouvernement »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p472-t440 pages=472 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p472-t440 pages=472 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -18411,10 +18019,9 @@ COMPTE DE RESULTAT
 <!-- p. 473 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 473 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p473-t170 pages=473 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p473-t170 pages=473 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -18429,8 +18036,9 @@ COMPTE DE RESULTAT
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p473-t423 pages=473 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p473-t423 pages=473 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -18448,10 +18056,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p474-t244 pages=474 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p474-t244 pages=474 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -18469,10 +18076,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 552 500 | Total : équilibre du CR | 552 500 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p474-t558 pages=474 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p474-t558 pages=474 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -18488,10 +18094,9 @@ COMPTE DE RESULTAT
 <!-- p. 475 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 475 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p475-t170 pages=475 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p475-t170 pages=475 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -18507,10 +18112,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 32 161 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p475-t452 pages=475 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p475-t452 pages=475 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -18546,10 +18150,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 310 « Conduite et pilotage de la politique de la justice » de la mission « Justice »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p476-t440 pages=476 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p476-t440 pages=476 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -18569,10 +18172,9 @@ COMPTE DE RESULTAT
 <!-- p. 477 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 477 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p477-t170 pages=477 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p477-t170 pages=477 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois › Insuffisance d'autofinancement | Budget › Initial › 2025 | Ressources › Capacité d'autofinancement | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -18585,8 +18187,9 @@ COMPTE DE RESULTAT
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p477-t423 pages=477 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p477-t423 pages=477 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -18607,10 +18210,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p478-t244 pages=478 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p478-t244 pages=478 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -18628,10 +18230,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 65 207 | Total : équilibre du CR | 65 207 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p478-t558 pages=478 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p478-t558 pages=478 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -18647,10 +18248,9 @@ COMPTE DE RESULTAT
 <!-- p. 479 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 479 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p479-t170 pages=479 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p479-t170 pages=479 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -18666,10 +18266,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 12 256 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p479-t452 pages=479 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p479-t452 pages=479 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -18722,10 +18321,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 190 « Recherche dans les domaines de l'énergie, du développement et de la mobilité durables » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p481-t244 pages=481 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p481-t244 pages=481 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -18742,10 +18340,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 304 310 | Total : équilibre du CR | 304 310 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p481-t558 pages=481 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p481-t558 pages=481 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -18783,10 +18380,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p482-t511 pages=482 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p482-t511 pages=482 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -18807,10 +18403,9 @@ COMPTE DE RESULTAT
 <!-- p. 483 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 483 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p483-t170 pages=483 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p483-t170 pages=483 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -18823,10 +18418,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 45 612 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p483-t402 pages=483 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p483-t402 pages=483 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -18845,10 +18439,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 484 -->
 <!-- entete-page: 484 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p484-t170 pages=484 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p484-t170 pages=484 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -18865,8 +18458,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p484-t473 pages=484 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p484-t473 pages=484 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -18883,10 +18477,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 159 « Expertise, information géographique et météorologie » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p485-t244 pages=485 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p485-t244 pages=485 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -18904,10 +18497,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 197 305 | Total : équilibre du CR | 197 305 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p485-t558 pages=485 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p485-t558 pages=485 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -18923,10 +18515,9 @@ COMPTE DE RESULTAT
 <!-- p. 486 -->
 <!-- entete-page: 486 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p486-t170 pages=486 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p486-t170 pages=486 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -18942,10 +18533,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 16 932 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p486-t452 pages=486 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p486-t452 pages=486 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -18983,10 +18573,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l'action du Gouvernement »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p487-t505 pages=487 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p487-t505 pages=487 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -19007,10 +18596,9 @@ COMPTE DE RESULTAT
 <!-- p. 488 -->
 <!-- entete-page: 488 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p488-t170 pages=488 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p488-t170 pages=488 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -19023,10 +18611,9 @@ COMPTE DE RESULTAT
 | Augmentation du fonds de roulement | 290 |  |  |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p488-t402 pages=488 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p488-t402 pages=488 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -19043,10 +18630,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 489 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 489 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p489-t170 pages=489 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p489-t170 pages=489 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -19062,8 +18648,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p489-t473 pages=489 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p489-t473 pages=489 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19081,10 +18668,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p490-t244 pages=490 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p490-t244 pages=490 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -19101,10 +18687,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 26 894 | Total : équilibre du CR | 26 894 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p490-t558 pages=490 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p490-t558 pages=490 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -19119,10 +18704,9 @@ COMPTE DE RESULTAT
 <!-- p. 491 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 491 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p491-t170 pages=491 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p491-t170 pages=491 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -19138,10 +18722,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 332 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p491-t452 pages=491 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p491-t452 pages=491 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -19185,10 +18768,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 204 « Prévention, sécurité sanitaire et offre de soins » de la mission « Santé »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p492-t571 pages=492 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p492-t571 pages=492 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -19208,10 +18790,9 @@ COMPTE DE RESULTAT
 <!-- p. 493 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 493 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p493-t183 pages=493 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p493-t183 pages=493 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -19223,10 +18804,9 @@ COMPTE DE RESULTAT
 | Total Augmentation du fonds de roulement | 9 550 | Total des ressources Diminution du fonds de roulement | 9 550 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p493-t416 pages=493 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p493-t416 pages=493 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -19245,10 +18825,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 494 -->
 <!-- entete-page: 494 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p494-t170 pages=494 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p494-t170 pages=494 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -19264,8 +18843,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p494-t473 pages=494 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p494-t473 pages=494 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19290,10 +18870,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p495-t244 pages=495 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p495-t244 pages=495 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -19311,10 +18890,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 29 402 | Total : équilibre du CR | 29 402 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p495-t558 pages=495 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p495-t558 pages=495 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -19330,10 +18908,9 @@ COMPTE DE RESULTAT
 <!-- p. 496 -->
 <!-- entete-page: 496 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p496-t170 pages=496 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p496-t170 pages=496 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -19348,10 +18925,9 @@ COMPTE DE RESULTAT
 |  |  | Total des financements | 5 234 |
 <!-- /tableau -->
 
-#### DEPENSES DE L'EPST
-
-<!-- tableau id=p496-t452 pages=496 unite="(en milliers d'euros)" -->
-DEPENSES DE L'EPST
+<!-- tableau id=p496-t452 pages=496 -->
+- **Titre** : DEPENSES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -19373,10 +18949,9 @@ DEPENSES DE L'EPST
 <!-- p. 497 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 497 -->
 
-#### RECETTES DE L'EPST
-
-<!-- tableau id=p497-t170 pages=497 unite="(en milliers d'euros)" -->
-RECETTES DE L'EPST
+<!-- tableau id=p497-t170 pages=497 -->
+- **Titre** : RECETTES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Recettes | Budget Initial 2025 |
 | --- | --- |
@@ -19391,10 +18966,9 @@ RECETTES DE L'EPST
 
 ###### Opérateur rattaché au programme 181 « Prévention des risques » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p497-t492 pages=497 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p497-t492 pages=497 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -19412,10 +18986,9 @@ COMPTE DE RESULTAT
 <!-- p. 498 -->
 <!-- entete-page: 498 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p498-t170 pages=498 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p498-t170 pages=498 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -19428,10 +19001,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 11 061 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p498-t402 pages=498 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p498-t402 pages=498 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -19450,10 +19022,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 499 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 499 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p499-t170 pages=499 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p499-t170 pages=499 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -19469,8 +19040,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p499-t473 pages=499 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p499-t473 pages=499 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19490,10 +19062,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 215 « Conduite et pilotage des politiques de l'agriculture » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p500-t244 pages=500 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p500-t244 pages=500 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -19511,10 +19082,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 2 771 | Total : équilibre du CR | 2 771 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p500-t558 pages=500 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p500-t558 pages=500 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -19530,10 +19100,9 @@ COMPTE DE RESULTAT
 <!-- p. 501 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 501 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p501-t170 pages=501 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p501-t170 pages=501 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -19549,10 +19118,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 636 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p501-t452 pages=501 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p501-t452 pages=501 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -19588,10 +19156,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 169 « Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation » de la mission « Monde combattant, mémoire et liens avec la Nation »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p502-t473 pages=502 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p502-t473 pages=502 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -19612,10 +19179,9 @@ COMPTE DE RESULTAT
 <!-- p. 503 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 503 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p503-t170 pages=503 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p503-t170 pages=503 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -19628,10 +19194,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 14 819 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p503-t402 pages=503 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p503-t402 pages=503 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -19650,10 +19215,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 504 -->
 <!-- entete-page: 504 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p504-t170 pages=504 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p504-t170 pages=504 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -19670,8 +19234,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p504-t473 pages=504 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p504-t473 pages=504 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19689,10 +19254,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p505-t234 pages=505 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p505-t234 pages=505 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -19710,10 +19274,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 11 031 | Total : équilibre du CR | 11 031 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p505-t548 pages=505 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p505-t548 pages=505 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -19729,10 +19292,9 @@ COMPTE DE RESULTAT
 <!-- p. 506 -->
 <!-- entete-page: 506 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p506-t170 pages=506 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p506-t170 pages=506 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -19748,10 +19310,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 735 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p506-t452 pages=506 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p506-t452 pages=506 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -19786,10 +19347,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 134 « Développement des entreprises et régulations » de la mission « Économie »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p507-t448 pages=507 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p507-t448 pages=507 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges › Personnel dont contributions employeur au CAS pensions | Budget Initial 2025 › 57 700 1 181 | Produits › Subventions de l'Etat - subventions pour charges de service public - crédits d'intervention (transfert) | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -19807,10 +19367,9 @@ COMPTE DE RESULTAT
 <!-- p. 508 -->
 <!-- entete-page: 508 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p508-t170 pages=508 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p508-t170 pages=508 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -19822,10 +19381,9 @@ COMPTE DE RESULTAT
 | Total Augmentation du fonds de roulement | 41 786 | Total des ressources Diminution du fonds de roulement | 41 786 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p508-t402 pages=508 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p508-t402 pages=508 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -19842,10 +19400,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 509 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 509 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p509-t170 pages=509 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p509-t170 pages=509 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -19861,8 +19418,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p509-t473 pages=509 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p509-t473 pages=509 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19880,10 +19438,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p510-t244 pages=510 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p510-t244 pages=510 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -19901,10 +19458,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 1 159 070 | Total : équilibre du CR | 1 159 070 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p510-t558 pages=510 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p510-t558 pages=510 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -19920,10 +19476,9 @@ COMPTE DE RESULTAT
 <!-- p. 511 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 511 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p511-t170 pages=511 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p511-t170 pages=511 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -19938,10 +19493,9 @@ COMPTE DE RESULTAT
 | Total des besoins | 100 257 |  |  |
 <!-- /tableau -->
 
-#### DEPENSES DE L'EPST
-
-<!-- tableau id=p511-t452 pages=511 unite="(en milliers d'euros)" -->
-DEPENSES DE L'EPST
+<!-- tableau id=p511-t452 pages=511 -->
+- **Titre** : DEPENSES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -19964,10 +19518,9 @@ DEPENSES DE L'EPST
 <!-- p. 512 -->
 <!-- entete-page: 512 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### RECETTES DE L'EPST
-
-<!-- tableau id=p512-t170 pages=512 unite="(en milliers d'euros)" -->
-RECETTES DE L'EPST
+<!-- tableau id=p512-t170 pages=512 -->
+- **Titre** : RECETTES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Recettes | Budget Initial 2025 |
 | --- | --- |
@@ -19982,10 +19535,9 @@ RECETTES DE L'EPST
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p512-t492 pages=512 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p512-t492 pages=512 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -20006,10 +19558,9 @@ COMPTE DE RESULTAT
 <!-- p. 513 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 513 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p513-t170 pages=513 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p513-t170 pages=513 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -20022,10 +19573,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 11 311 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p513-t402 pages=513 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p513-t402 pages=513 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -20044,10 +19594,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 514 -->
 <!-- entete-page: 514 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p514-t170 pages=514 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p514-t170 pages=514 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -20063,8 +19612,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p514-t473 pages=514 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p514-t473 pages=514 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20083,10 +19633,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p515-t244 pages=515 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p515-t244 pages=515 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -20104,10 +19653,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 386 309 | Total : équilibre du CR | 386 309 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p515-t558 pages=515 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p515-t558 pages=515 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -20123,10 +19671,9 @@ COMPTE DE RESULTAT
 <!-- p. 516 -->
 <!-- entete-page: 516 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p516-t170 pages=516 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p516-t170 pages=516 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -20141,10 +19688,9 @@ COMPTE DE RESULTAT
 |  |  | Total des financements | 61 813 |
 <!-- /tableau -->
 
-#### DEPENSES DE L'EPST
-
-<!-- tableau id=p516-t452 pages=516 unite="(en milliers d'euros)" -->
-DEPENSES DE L'EPST
+<!-- tableau id=p516-t452 pages=516 -->
+- **Titre** : DEPENSES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -20169,10 +19715,9 @@ DEPENSES DE L'EPST
 <!-- p. 517 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 517 -->
 
-#### RECETTES DE L'EPST
-
-<!-- tableau id=p517-t170 pages=517 unite="(en milliers d'euros)" -->
-RECETTES DE L'EPST
+<!-- tableau id=p517-t170 pages=517 -->
+- **Titre** : RECETTES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Recettes | Budget Initial 2025 |
 | --- | --- |
@@ -20187,10 +19732,9 @@ RECETTES DE L'EPST
 
 ###### Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeunesse et vie associative »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p517-t492 pages=517 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p517-t492 pages=517 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -20211,10 +19755,9 @@ COMPTE DE RESULTAT
 <!-- p. 518 -->
 <!-- entete-page: 518 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p518-t170 pages=518 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p518-t170 pages=518 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -20227,10 +19770,9 @@ COMPTE DE RESULTAT
 | Augmentation du fonds de roulement | 245 |  |  |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p518-t402 pages=518 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p518-t402 pages=518 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -20253,10 +19795,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 519 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 519 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p519-t170 pages=519 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p519-t170 pages=519 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -20272,8 +19813,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p519-t473 pages=519 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p519-t473 pages=519 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20298,10 +19840,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p520-t271 pages=520 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p520-t271 pages=520 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -20319,10 +19860,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 1 338 461 | Total : équilibre du CR | 1 338 461 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p520-t585 pages=520 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p520-t585 pages=520 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -20338,10 +19878,9 @@ COMPTE DE RESULTAT
 <!-- p. 521 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 521 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p521-t170 pages=521 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p521-t170 pages=521 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -20356,10 +19895,9 @@ COMPTE DE RESULTAT
 |  |  | Total des financements | 276 622 |
 <!-- /tableau -->
 
-#### DEPENSES DE L'EPST
-
-<!-- tableau id=p521-t452 pages=521 unite="(en milliers d'euros)" -->
-DEPENSES DE L'EPST
+<!-- tableau id=p521-t452 pages=521 -->
+- **Titre** : DEPENSES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -20382,10 +19920,9 @@ DEPENSES DE L'EPST
 <!-- p. 522 -->
 <!-- entete-page: 522 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### RECETTES DE L'EPST
-
-<!-- tableau id=p522-t170 pages=522 unite="(en milliers d'euros)" -->
-RECETTES DE L'EPST
+<!-- tableau id=p522-t170 pages=522 -->
+- **Titre** : RECETTES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Recettes | Budget Initial 2025 |
 | --- | --- |
@@ -20400,10 +19937,9 @@ RECETTES DE L'EPST
 
 ###### Opérateur rattaché au programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l'action du Gouvernement »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p522-t492 pages=522 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p522-t492 pages=522 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -20424,10 +19960,9 @@ COMPTE DE RESULTAT
 <!-- p. 523 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 523 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p523-t170 pages=523 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p523-t170 pages=523 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -20439,10 +19974,9 @@ COMPTE DE RESULTAT
 | Total Augmentation du fonds de roulement | 3 340 | Total des ressources Diminution du fonds de roulement | 3 340 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p523-t402 pages=523 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p523-t402 pages=523 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -20461,10 +19995,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 524 -->
 <!-- entete-page: 524 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p524-t170 pages=524 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p524-t170 pages=524 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -20480,8 +20013,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p524-t473 pages=524 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p524-t473 pages=524 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20502,10 +20036,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 185 « Diplomatie culturelle et d'influence » de la mission « Action extérieure de l'État »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p525-t234 pages=525 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p525-t234 pages=525 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -20523,10 +20056,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 36 523 | Total : équilibre du CR | 36 523 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p525-t548 pages=525 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p525-t548 pages=525 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -20542,10 +20074,9 @@ COMPTE DE RESULTAT
 <!-- p. 526 -->
 <!-- entete-page: 526 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p526-t170 pages=526 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p526-t170 pages=526 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -20559,10 +20090,9 @@ AUTORISATIONS BUDGETAIRES
 | Solde budgétaire (excédent) |  | 299 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p526-t452 pages=526 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p526-t452 pages=526 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -20596,10 +20126,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 155 « Soutien des ministères sociaux » de la mission « Travail, emploi et administration des ministères sociaux »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p527-t425 pages=527 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p527-t425 pages=527 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -20617,10 +20146,9 @@ COMPTE DE RESULTAT
 <!-- p. 528 -->
 <!-- entete-page: 528 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p528-t170 pages=528 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p528-t170 pages=528 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -20632,10 +20160,9 @@ COMPTE DE RESULTAT
 | Total Augmentation du fonds de roulement | 2 148 | Total des ressources Diminution du fonds de roulement | 2 148 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p528-t402 pages=528 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p528-t402 pages=528 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -20652,10 +20179,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 529 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 529 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p529-t170 pages=529 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p529-t170 pages=529 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -20672,8 +20198,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p529-t473 pages=529 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p529-t473 pages=529 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20688,10 +20215,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p530-t244 pages=530 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p530-t244 pages=530 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -20709,10 +20235,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 23 775 | Total : équilibre du CR | 23 775 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p530-t558 pages=530 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p530-t558 pages=530 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -20727,10 +20252,9 @@ COMPTE DE RESULTAT
 <!-- p. 531 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 531 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p531-t170 pages=531 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p531-t170 pages=531 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -20746,10 +20270,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 4 128 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p531-t452 pages=531 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p531-t452 pages=531 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -20785,10 +20308,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p532-t448 pages=532 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p532-t448 pages=532 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -20809,10 +20331,9 @@ COMPTE DE RESULTAT
 <!-- p. 533 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 533 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p533-t170 pages=533 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p533-t170 pages=533 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -20825,10 +20346,9 @@ COMPTE DE RESULTAT
 | Augmentation du fonds de roulement | 1 020 |  |  |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p533-t402 pages=533 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p533-t402 pages=533 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -20847,10 +20367,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 534 -->
 <!-- entete-page: 534 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p534-t170 pages=534 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p534-t170 pages=534 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -20866,8 +20385,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p534-t473 pages=534 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p534-t473 pages=534 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -20882,10 +20402,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 148 « Fonction publique » de la mission « Transformation et fonction publiques »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p535-t234 pages=535 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p535-t234 pages=535 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -20903,10 +20422,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 56 486 | Total : équilibre du CR | 56 486 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p535-t548 pages=535 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p535-t548 pages=535 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -20922,10 +20440,9 @@ COMPTE DE RESULTAT
 <!-- p. 536 -->
 <!-- entete-page: 536 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p536-t170 pages=536 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p536-t170 pages=536 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -20941,10 +20458,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 659 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p536-t452 pages=536 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p536-t452 pages=536 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -20978,10 +20494,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p537-t435 pages=537 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p537-t435 pages=537 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -21001,10 +20516,9 @@ COMPTE DE RESULTAT
 <!-- p. 538 -->
 <!-- entete-page: 538 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p538-t170 pages=538 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p538-t170 pages=538 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -21017,10 +20531,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 10 239 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p538-t402 pages=538 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p538-t402 pages=538 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -21038,10 +20551,9 @@ COMPTE DE RESULTAT
 <!-- p. 539 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 539 -->
 
-#### DEPENSES DE L'EPST
-
-<!-- tableau id=p539-t170 pages=539 unite="(en milliers d'euros)" -->
-DEPENSES DE L'EPST
+<!-- tableau id=p539-t170 pages=539 -->
+- **Titre** : DEPENSES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -21063,10 +20575,9 @@ DEPENSES DE L'EPST
 | Total des dépenses | 319 852 | 317 674 |
 <!-- /tableau -->
 
-#### RECETTES DE L'EPST
-
-<!-- tableau id=p539-t484 pages=539 unite="(en milliers d'euros)" -->
-RECETTES DE L'EPST
+<!-- tableau id=p539-t484 pages=539 -->
+- **Titre** : RECETTES DE L'EPST
+- **Unité** : (en milliers d'euros)
 
 | Recettes | Budget Initial 2025 |
 | --- | --- |
@@ -21084,10 +20595,9 @@ RECETTES DE L'EPST
 
 ###### Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p540-t234 pages=540 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p540-t234 pages=540 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -21105,10 +20615,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 78 225 | Total : équilibre du CR | 78 225 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p540-t548 pages=540 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p540-t548 pages=540 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -21124,10 +20633,9 @@ COMPTE DE RESULTAT
 <!-- p. 541 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 541 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p541-t170 pages=541 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p541-t170 pages=541 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -21147,10 +20655,9 @@ AUTORISATIONS BUDGETAIRES
 | Solde budgétaire (excédent) |  | 2 281 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p541-t452 pages=541 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p541-t452 pages=541 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -21185,10 +20692,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 138 « Emploi outre-mer » de la mission « Outre-mer »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p542-t440 pages=542 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p542-t440 pages=542 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -21206,10 +20712,9 @@ COMPTE DE RESULTAT
 <!-- p. 543 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 543 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p543-t170 pages=543 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p543-t170 pages=543 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -21222,10 +20727,9 @@ COMPTE DE RESULTAT
 | Augmentation du fonds de roulement | 2 902 |  |  |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p543-t402 pages=543 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p543-t402 pages=543 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -21244,10 +20748,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 544 -->
 <!-- entete-page: 544 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p544-t170 pages=544 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p544-t170 pages=544 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -21263,8 +20766,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p544-t473 pages=544 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p544-t473 pages=544 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21283,10 +20787,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p545-t244 pages=545 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p545-t244 pages=545 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -21304,10 +20807,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 82 455 | Total : équilibre du CR | 82 455 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p545-t558 pages=545 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p545-t558 pages=545 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -21340,10 +20842,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p546-t428 pages=546 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p546-t428 pages=546 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -21364,10 +20865,9 @@ COMPTE DE RESULTAT
 <!-- p. 547 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 547 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p547-t170 pages=547 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p547-t170 pages=547 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -21380,10 +20880,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 369 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p547-t402 pages=547 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p547-t402 pages=547 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -21402,10 +20901,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 548 -->
 <!-- entete-page: 548 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p548-t170 pages=548 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p548-t170 pages=548 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -21421,8 +20919,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p548-t473 pages=548 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p548-t473 pages=548 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21442,10 +20941,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 159 « Expertise, information géographique et météorologie » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p549-t244 pages=549 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p549-t244 pages=549 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -21463,10 +20961,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 412 871 | Total : équilibre du CR | 412 871 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p549-t558 pages=549 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p549-t558 pages=549 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -21482,10 +20979,9 @@ COMPTE DE RESULTAT
 <!-- p. 550 -->
 <!-- entete-page: 550 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p550-t170 pages=550 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p550-t170 pages=550 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -21501,10 +20997,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 648 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p550-t452 pages=550 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p550-t452 pages=550 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -21544,10 +21039,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeunesse et vie associative »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p551-t513 pages=551 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p551-t513 pages=551 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -21568,10 +21062,9 @@ COMPTE DE RESULTAT
 <!-- p. 552 -->
 <!-- entete-page: 552 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p552-t170 pages=552 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p552-t170 pages=552 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -21584,10 +21077,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 180 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p552-t402 pages=552 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p552-t402 pages=552 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -21604,10 +21096,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 553 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 553 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p553-t170 pages=553 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p553-t170 pages=553 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -21624,8 +21115,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p553-t473 pages=553 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p553-t473 pages=553 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21643,10 +21135,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p554-t234 pages=554 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p554-t234 pages=554 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -21664,10 +21155,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 34 502 | Total : équilibre du CR | 34 502 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p554-t548 pages=554 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p554-t548 pages=554 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -21683,10 +21173,9 @@ COMPTE DE RESULTAT
 <!-- p. 555 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 555 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p555-t170 pages=555 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p555-t170 pages=555 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -21702,10 +21191,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 677 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p555-t452 pages=555 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p555-t452 pages=555 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -21741,10 +21229,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p556-t463 pages=556 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p556-t463 pages=556 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -21765,10 +21252,9 @@ COMPTE DE RESULTAT
 <!-- p. 557 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 557 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p557-t170 pages=557 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p557-t170 pages=557 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -21781,10 +21267,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 15 467 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p557-t402 pages=557 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p557-t402 pages=557 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -21803,10 +21288,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 558 -->
 <!-- entete-page: 558 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p558-t170 pages=558 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p558-t170 pages=558 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -21823,8 +21307,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p558-t473 pages=558 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p558-t473 pages=558 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -21843,10 +21328,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 212 « Soutien de la politique de la défense » de la mission « Défense »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p559-t234 pages=559 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p559-t234 pages=559 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -21864,10 +21348,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 16 873 | Total : équilibre du CR | 16 873 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p559-t548 pages=559 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p559-t548 pages=559 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -21883,10 +21366,9 @@ COMPTE DE RESULTAT
 <!-- p. 560 -->
 <!-- entete-page: 560 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p560-t170 pages=560 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p560-t170 pages=560 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -21902,10 +21384,9 @@ AUTORISATIONS BUDGETAIRES
 | Solde budgétaire (excédent) |  | 1 527 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p560-t452 pages=560 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p560-t452 pages=560 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -21940,10 +21421,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 212 « Soutien de la politique de la défense » de la mission « Défense »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p561-t448 pages=561 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p561-t448 pages=561 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -21964,10 +21444,9 @@ COMPTE DE RESULTAT
 <!-- p. 562 -->
 <!-- entete-page: 562 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p562-t170 pages=562 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p562-t170 pages=562 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -21980,10 +21459,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 1 106 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p562-t402 pages=562 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p562-t402 pages=562 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22002,10 +21480,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 563 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 563 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p563-t170 pages=563 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p563-t170 pages=563 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -22022,8 +21499,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p563-t473 pages=563-564 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p563-t473 pages=563-564 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22059,10 +21537,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p564-t440 pages=564 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p564-t440 pages=564 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -22083,10 +21560,9 @@ COMPTE DE RESULTAT
 <!-- p. 565 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 565 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p565-t170 pages=565 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p565-t170 pages=565 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -22101,8 +21577,9 @@ COMPTE DE RESULTAT
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p565-t423 pages=565 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p565-t423 pages=565 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -22117,10 +21594,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p566-t234 pages=566 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p566-t234 pages=566 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -22138,10 +21614,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 321 737 | Total : équilibre du CR | 321 737 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p566-t548 pages=566 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p566-t548 pages=566 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -22157,10 +21632,9 @@ COMPTE DE RESULTAT
 <!-- p. 567 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 567 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p567-t170 pages=567 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p567-t170 pages=567 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22180,10 +21654,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 28 639 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p567-t452 pages=567 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p567-t452 pages=567 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -22219,10 +21692,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p568-t463 pages=568 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p568-t463 pages=568 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -22242,10 +21714,9 @@ COMPTE DE RESULTAT
 <!-- p. 569 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 569 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p569-t170 pages=569 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p569-t170 pages=569 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -22258,10 +21729,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 2 715 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p569-t402 pages=569 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p569-t402 pages=569 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22280,10 +21750,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 570 -->
 <!-- entete-page: 570 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p570-t170 pages=570 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p570-t170 pages=570 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -22299,8 +21768,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p570-t473 pages=570 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p570-t473 pages=570 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22319,10 +21789,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p571-t234 pages=571 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p571-t234 pages=571 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -22340,10 +21809,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 1 655 | Total : équilibre du CR | 1 655 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p571-t548 pages=571 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p571-t548 pages=571 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -22359,10 +21827,9 @@ COMPTE DE RESULTAT
 <!-- p. 572 -->
 <!-- entete-page: 572 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p572-t170 pages=572 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p572-t170 pages=572 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22378,10 +21845,9 @@ AUTORISATIONS BUDGETAIRES
 | Solde budgétaire (excédent) |  | 122 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p572-t452 pages=572 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p572-t452 pages=572 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -22417,10 +21883,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 212 « Soutien de la politique de la défense » de la mission « Défense »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p573-t454 pages=573 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p573-t454 pages=573 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -22441,10 +21906,9 @@ COMPTE DE RESULTAT
 <!-- p. 574 -->
 <!-- entete-page: 574 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p574-t170 pages=574 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p574-t170 pages=574 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -22457,10 +21921,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 3 604 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p574-t402 pages=574 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p574-t402 pages=574 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22479,10 +21942,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 575 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 575 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p575-t170 pages=575 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p575-t170 pages=575 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -22498,8 +21960,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p575-t473 pages=575 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p575-t473 pages=575 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22518,10 +21981,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p576-t234 pages=576 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p576-t234 pages=576 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -22539,10 +22001,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 17 052 | Total : équilibre du CR | 17 052 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p576-t548 pages=576 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p576-t548 pages=576 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -22558,10 +22019,9 @@ COMPTE DE RESULTAT
 <!-- p. 577 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 577 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p577-t170 pages=577 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p577-t170 pages=577 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22577,10 +22037,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 992 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p577-t452 pages=577 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p577-t452 pages=577 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -22616,10 +22075,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p578-t473 pages=578 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p578-t473 pages=578 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -22637,10 +22095,9 @@ COMPTE DE RESULTAT
 <!-- p. 579 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 579 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p579-t170 pages=579 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p579-t170 pages=579 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -22653,10 +22110,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 1 289 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p579-t402 pages=579 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p579-t402 pages=579 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22673,10 +22129,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 580 -->
 <!-- entete-page: 580 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p580-t170 pages=580 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p580-t170 pages=580 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -22693,8 +22148,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p580-t473 pages=580 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p580-t473 pages=580 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22713,10 +22169,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p581-t234 pages=581 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p581-t234 pages=581 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -22734,10 +22189,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 581 428 | Total : équilibre du CR | 581 428 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p581-t548 pages=581 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p581-t548 pages=581 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -22753,10 +22207,9 @@ COMPTE DE RESULTAT
 <!-- p. 582 -->
 <!-- entete-page: 582 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p582-t170 pages=582 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p582-t170 pages=582 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22772,10 +22225,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 9 471 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p582-t452 pages=582 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p582-t452 pages=582 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -22813,10 +22265,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l'action du Gouvernement »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p583-t505 pages=583 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p583-t505 pages=583 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -22836,10 +22287,9 @@ COMPTE DE RESULTAT
 <!-- p. 584 -->
 <!-- entete-page: 584 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p584-t170 pages=584 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p584-t170 pages=584 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -22851,10 +22301,9 @@ COMPTE DE RESULTAT
 | Total Augmentation du fonds de roulement | 404 | Total des ressources Diminution du fonds de roulement | 404 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p584-t402 pages=584 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p584-t402 pages=584 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22871,10 +22320,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 585 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 585 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p585-t170 pages=585 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p585-t170 pages=585 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -22890,8 +22338,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p585-t473 pages=585 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p585-t473 pages=585 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -22908,10 +22357,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 104 « Intégration et accès à la nationalité française » de la mission « Immigration, asile et intégration »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p586-t234 pages=586 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p586-t234 pages=586 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -22929,10 +22377,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 314 605 | Total : équilibre du CR | 314 605 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p586-t548 pages=586 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p586-t548 pages=586 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -22948,10 +22395,9 @@ COMPTE DE RESULTAT
 <!-- p. 587 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 587 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p587-t170 pages=587 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p587-t170 pages=587 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -22967,10 +22413,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 11 346 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p587-t452 pages=587 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p587-t452 pages=587 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -23007,10 +22452,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 303 « Immigration et asile » de la mission « Immigration, asile et intégration »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p588-t463 pages=588 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p588-t463 pages=588 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -23031,10 +22475,9 @@ COMPTE DE RESULTAT
 <!-- p. 589 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 589 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p589-t170 pages=589 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p589-t170 pages=589 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -23047,10 +22490,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 5 754 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p589-t402 pages=589 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p589-t402 pages=589 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23069,10 +22511,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 590 -->
 <!-- entete-page: 590 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p590-t170 pages=590 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p590-t170 pages=590 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -23088,8 +22529,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p590-t473 pages=590 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p590-t473 pages=590 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23106,10 +22548,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 169 « Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation » de la mission « Monde combattant, mémoire et liens avec la Nation »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p591-t244 pages=591 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p591-t244 pages=591 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -23127,10 +22568,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 231 001 | Total : équilibre du CR | 231 001 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p591-t558 pages=591 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p591-t558 pages=591 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -23146,10 +22586,9 @@ COMPTE DE RESULTAT
 <!-- p. 592 -->
 <!-- entete-page: 592 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p592-t170 pages=592 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p592-t170 pages=592 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23165,10 +22604,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 5 757 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p592-t452 pages=592 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p592-t452 pages=592 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -23208,10 +22646,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p593-t516 pages=593 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p593-t516 pages=593 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -23232,10 +22669,9 @@ COMPTE DE RESULTAT
 <!-- p. 594 -->
 <!-- entete-page: 594 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p594-t170 pages=594 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p594-t170 pages=594 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -23248,10 +22684,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 26 739 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p594-t402 pages=594 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p594-t402 pages=594 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23270,10 +22705,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 595 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 595 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p595-t170 pages=595 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p595-t170 pages=595 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -23289,8 +22723,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p595-t473 pages=595 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p595-t473 pages=595 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23307,10 +22742,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt » de la mission « Agriculture, alimentation, forêt et affaires rurales »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p596-t244 pages=596 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p596-t244 pages=596 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -23328,10 +22762,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 978 080 | Total : équilibre du CR | 978 080 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p596-t558 pages=596 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p596-t558 pages=596 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -23369,10 +22802,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 214 « Soutien de la politique de l'éducation nationale » de la mission « Enseignement scolaire »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p597-t501 pages=597 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p597-t501 pages=597 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -23393,10 +22825,9 @@ COMPTE DE RESULTAT
 <!-- p. 598 -->
 <!-- entete-page: 598 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p598-t170 pages=598 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p598-t170 pages=598 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -23409,10 +22840,9 @@ COMPTE DE RESULTAT
 | Augmentation du fonds de roulement | 1 396 |  |  |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p598-t402 pages=598 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p598-t402 pages=598 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23431,10 +22861,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 599 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 599 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p599-t170 pages=599 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p599-t170 pages=599 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -23451,8 +22880,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p599-t473 pages=599 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p599-t473 pages=599 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23471,10 +22901,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p600-t234 pages=600 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p600-t234 pages=600 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -23492,10 +22921,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 24 278 | Total : équilibre du CR | 24 278 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p600-t548 pages=600 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p600-t548 pages=600 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -23511,10 +22939,9 @@ COMPTE DE RESULTAT
 <!-- p. 601 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 601 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p601-t170 pages=601 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p601-t170 pages=601 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23530,10 +22957,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 368 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p601-t452 pages=601 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p601-t452 pages=601 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -23569,10 +22995,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p602-t454 pages=602 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p602-t454 pages=602 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -23593,10 +23018,9 @@ COMPTE DE RESULTAT
 <!-- p. 603 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 603 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p603-t170 pages=603 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p603-t170 pages=603 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -23609,10 +23033,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 23 307 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p603-t402 pages=603 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p603-t402 pages=603 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23631,10 +23054,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 604 -->
 <!-- entete-page: 604 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p604-t170 pages=604 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p604-t170 pages=604 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -23651,8 +23073,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p604-t473 pages=604 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p604-t473 pages=604 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23671,10 +23094,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p605-t234 pages=605 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p605-t234 pages=605 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -23692,10 +23114,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 752 605 | Total : équilibre du CR | 752 605 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p605-t548 pages=605 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p605-t548 pages=605 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -23711,10 +23132,9 @@ COMPTE DE RESULTAT
 <!-- p. 606 -->
 <!-- entete-page: 606 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p606-t170 pages=606 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p606-t170 pages=606 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23730,10 +23150,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 177 157 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p606-t452 pages=606 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p606-t452 pages=606 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -23770,10 +23189,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 224 « Soutien aux politiques du ministère de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p607-t454 pages=607 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p607-t454 pages=607 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -23793,10 +23211,9 @@ COMPTE DE RESULTAT
 <!-- p. 608 -->
 <!-- entete-page: 608 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p608-t170 pages=608 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p608-t170 pages=608 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -23808,10 +23225,9 @@ COMPTE DE RESULTAT
 | Total Augmentation du fonds de roulement | 6 018 | Total des ressources Diminution du fonds de roulement | 6 018 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p608-t402 pages=608 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p608-t402 pages=608 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23830,10 +23246,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 609 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 609 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p609-t170 pages=609 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p609-t170 pages=609 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -23850,8 +23265,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p609-t473 pages=609 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p609-t473 pages=609 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -23870,10 +23286,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 169 « Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation » de la mission « Monde combattant, mémoire et liens avec la Nation »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p610-t244 pages=610 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p610-t244 pages=610 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -23891,10 +23306,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 2 925 | Total : équilibre du CR | 2 925 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p610-t558 pages=610 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p610-t558 pages=610 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -23910,10 +23324,9 @@ COMPTE DE RESULTAT
 <!-- p. 611 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 611 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p611-t170 pages=611 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p611-t170 pages=611 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -23927,10 +23340,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 565 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p611-t452 pages=611 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p611-t452 pages=611 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -23963,10 +23375,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p612-t410 pages=612 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p612-t410 pages=612 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -23987,10 +23398,9 @@ COMPTE DE RESULTAT
 <!-- p. 613 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 613 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p613-t170 pages=613 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p613-t170 pages=613 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -24003,10 +23413,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 7 542 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p613-t402 pages=613 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p613-t402 pages=613 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -24029,10 +23438,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 614 -->
 <!-- entete-page: 614 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p614-t170 pages=614 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p614-t170 pages=614 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -24049,8 +23457,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p614-t473 pages=614 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p614-t473 pages=614 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -24070,10 +23479,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p615-t234 pages=615 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p615-t234 pages=615 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -24084,10 +23492,9 @@ COMPTE DE RESULTAT
 | Total des charges Résultat : bénéfice Total : équilibre du CR |  | Total des produits Résultat : perte Total : équilibre du CR |  |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p615-t548 pages=615 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p615-t548 pages=615 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget | Ressources | Budget |
 | --- | --- | --- | --- |
@@ -24118,10 +23525,9 @@ Personnel Fonctionnement Intervention Investissement Total
 
 ###### Opérateur rattaché au programme 214 « Soutien de la politique de l'éducation nationale » de la mission « Enseignement scolaire »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p616-t384 pages=616 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p616-t384 pages=616 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -24142,10 +23548,9 @@ COMPTE DE RESULTAT
 <!-- p. 617 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 617 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p617-t170 pages=617 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p617-t170 pages=617 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -24158,10 +23563,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 5 624 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p617-t402 pages=617 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p617-t402 pages=617 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -24180,10 +23584,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 618 -->
 <!-- entete-page: 618 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p618-t170 pages=618 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p618-t170 pages=618 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -24200,8 +23603,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p618-t473 pages=618 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p618-t473 pages=618 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -24219,10 +23623,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 231 « Vie étudiante » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p619-t234 pages=619 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p619-t234 pages=619 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -24240,10 +23643,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 1 593 536 | Total : équilibre du CR | 1 593 536 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p619-t548 pages=619 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p619-t548 pages=619 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -24259,10 +23661,9 @@ COMPTE DE RESULTAT
 <!-- p. 620 -->
 <!-- entete-page: 620 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p620-t170 pages=620 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p620-t170 pages=620 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -24282,10 +23683,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 181 124 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p620-t452 pages=620 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p620-t452 pages=620 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -24321,10 +23721,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 175 « Patrimoines » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p621-t448 pages=621 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p621-t448 pages=621 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -24345,10 +23744,9 @@ COMPTE DE RESULTAT
 <!-- p. 622 -->
 <!-- entete-page: 622 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p622-t170 pages=622 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p622-t170 pages=622 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -24363,8 +23761,9 @@ COMPTE DE RESULTAT
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p622-t413 pages=622 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p622-t413 pages=622 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -24379,10 +23778,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p623-t234 pages=623 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p623-t234 pages=623 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges › Personnel dont contributions employeur au CAS pensions | Budget Initial 2025 › 150 066 1 892 | Produits › Subventions de l'Etat - subventions pour charges de service public - crédits d'intervention (transfert) | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -24396,10 +23794,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 1 451 261 | Total : équilibre du CR | 1 451 261 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p623-t548 pages=623 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p623-t548 pages=623 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -24415,10 +23812,9 @@ COMPTE DE RESULTAT
 <!-- p. 624 -->
 <!-- entete-page: 624 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p624-t170 pages=624 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p624-t170 pages=624 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -24432,10 +23828,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 3 488 739 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p624-t452 pages=624 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p624-t452 pages=624 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -24479,10 +23874,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 212 « Soutien de la politique de la défense » de la mission « Défense »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p626-t234 pages=626 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p626-t234 pages=626 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -24500,10 +23894,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 73 996 | Total : équilibre du CR | 73 996 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p626-t548 pages=626 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p626-t548 pages=626 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -24519,10 +23912,9 @@ COMPTE DE RESULTAT
 <!-- p. 627 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 627 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p627-t170 pages=627 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p627-t170 pages=627 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -24538,10 +23930,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 2 890 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p627-t452 pages=627 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p627-t452 pages=627 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -24579,10 +23970,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 385 « Jeux olympiques et paralympiques d'hiver 2030 » de la mission « Sport, jeunesse et vie associative »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p628-t537 pages=628 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p628-t537 pages=628 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -24596,10 +23986,9 @@ COMPTE DE RESULTAT
 <!-- p. 629 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 629 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p629-t170 pages=629 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p629-t170 pages=629 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget | Ressources | Budget |
 | --- | --- | --- | --- |
@@ -24615,8 +24004,9 @@ COMPTE DE RESULTAT
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p629-t423 pages=629 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p629-t423 pages=629 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -24630,10 +24020,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p630-t234 pages=630 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p630-t234 pages=630 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -24651,10 +24040,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 13 600 | Total : équilibre du CR | 13 600 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p630-t548 pages=630 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p630-t548 pages=630 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -24670,10 +24058,9 @@ COMPTE DE RESULTAT
 <!-- p. 631 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 631 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p631-t170 pages=631 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p631-t170 pages=631 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -24689,10 +24076,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 3 962 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p631-t452 pages=631 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p631-t452 pages=631 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -24727,10 +24113,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p632-t434 pages=632 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p632-t434 pages=632 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -24751,10 +24136,9 @@ COMPTE DE RESULTAT
 <!-- p. 633 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 633 -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p633-t170 pages=633 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p633-t170 pages=633 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -24767,10 +24151,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 1 710 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p633-t402 pages=633 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p633-t402 pages=633 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -24789,10 +24172,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 634 -->
 <!-- entete-page: 634 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p634-t170 pages=634 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p634-t170 pages=634 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -24808,8 +24190,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p634-t473 pages=634 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p634-t473 pages=634 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -24827,10 +24210,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 131 « Création » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p635-t234 pages=635 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p635-t234 pages=635 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -24848,10 +24230,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 15 108 | Total : équilibre du CR | 15 108 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p635-t548 pages=635 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p635-t548 pages=635 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -24867,10 +24248,9 @@ COMPTE DE RESULTAT
 <!-- p. 636 -->
 <!-- entete-page: 636 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p636-t170 pages=636 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p636-t170 pages=636 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -24886,10 +24266,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 823 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p636-t452 pages=636 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p636-t452 pages=636 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -24926,10 +24305,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 361 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p637-t472 pages=637 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p637-t472 pages=637 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -24950,10 +24328,9 @@ COMPTE DE RESULTAT
 <!-- p. 638 -->
 <!-- entete-page: 638 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p638-t170 pages=638 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p638-t170 pages=638 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -24966,10 +24343,9 @@ COMPTE DE RESULTAT
 |  |  | Diminution du fonds de roulement | 13 276 |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p638-t402 pages=638 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p638-t402 pages=638 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -24988,10 +24364,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 639 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 639 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p639-t170 pages=639 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p639-t170 pages=639 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -25007,8 +24382,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p639-t473 pages=639 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p639-t473 pages=639 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -25027,10 +24403,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 150 « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p640-t234 pages=640 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p640-t234 pages=640 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -25048,10 +24423,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 17 982 116 | Total : équilibre du CR | 17 982 116 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p640-t548 pages=640 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p640-t548 pages=640 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -25067,10 +24441,9 @@ COMPTE DE RESULTAT
 <!-- p. 641 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 641 -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p641-t170 pages=641 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p641-t170 pages=641 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -25090,10 +24463,9 @@ AUTORISATIONS BUDGETAIRES
 |  |  |  | Solde budgétaire (déficit) | 1 161 634 |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p641-t452 pages=641 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p641-t452 pages=641 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -25145,10 +24517,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 203 « Infrastructures et services de transports » de la mission « Écologie, développement et mobilité durables »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p643-t234 pages=643 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p643-t234 pages=643 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -25166,10 +24537,9 @@ COMPTE DE RESULTAT
 | Total : équilibre du CR | 670 792 | Total : équilibre du CR | 670 792 |
 <!-- /tableau -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p643-t548 pages=643 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p643-t548 pages=643 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -25185,10 +24555,9 @@ COMPTE DE RESULTAT
 <!-- p. 644 -->
 <!-- entete-page: 644 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p644-t170 pages=644 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p644-t170 pages=644 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -25204,10 +24573,9 @@ AUTORISATIONS BUDGETAIRES
 | Solde budgétaire (excédent) |  | 14 944 |  |  |
 <!-- /tableau -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p644-t452 pages=644 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p644-t452 pages=644 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -25241,10 +24609,9 @@ Avertissement : les dépenses 2025 présentées par destination n'incluent pas l
 
 ###### Opérateur rattaché au programme 144 « Environnement et prospective de la politique de défense » de la mission « Défense »
 
-#### COMPTE DE RESULTAT
-
-<!-- tableau id=p645-t425 pages=645 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p645-t425 pages=645 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget Initial 2025 | Produits | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -25265,10 +24632,9 @@ COMPTE DE RESULTAT
 <!-- p. 646 -->
 <!-- entete-page: 646 Annexe au projet de loi de finances : Opérateurs de l'État -->
 
-#### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p646-t170 pages=646 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p646-t170 pages=646 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget › Initial › 2025 | Ressources | Budget › Initial › 2025 |
 | --- | --- | --- | --- |
@@ -25281,10 +24647,9 @@ COMPTE DE RESULTAT
 | Augmentation du fonds de roulement | 8 398 |  |  |
 <!-- /tableau -->
 
-#### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p646-t402 pages=646 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p646-t402 pages=646 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -25307,10 +24672,9 @@ AUTORISATIONS BUDGETAIRES
 <!-- p. 647 -->
 <!-- entete-page: Annexe au projet de loi de finances : Opérateurs de l'État 647 -->
 
-#### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p647-t170 pages=647 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p647-t170 pages=647 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget Initial 2025 | Financement | Budget Initial 2025 |
 | --- | --- | --- | --- |
@@ -25326,8 +24690,9 @@ AUTORISATIONS BUDGETAIRES
 
 #### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p647-t473 pages=647 unite="(en milliers d'euros)" -->
-Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+<!-- tableau id=p647-t473 pages=647 -->
+- **Titre** : Avertissement : les dépenses 2025 présentées par destination n'incluent pas les charges non décaissables comme les amortissements et provisions pour risques et charges.
+- **Unité** : (en milliers d'euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -287,10 +287,8 @@ Dans le détail, l’évolution des crédits ouverts d’une année sur l’autr
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
-###### Tableau n° 1 : La programmation initiale des crédits (CP en M€)
-
 <!-- tableau id=p018-t189 pages=18 -->
-Tableau n° 1 : La programmation initiale des crédits (CP en M€)
+- **Titre** : Tableau n° 1 : La programmation initiale des crédits (CP en M€)
 
 | en M€ | LFI 2018 | Mesures de périmètre et de transfert | Détail | Tendanciel | Détail | Mesures nouvelles | Détail | Economies | Détail | LFI 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -328,9 +326,9 @@ Tableau n° 1 : La programmation initiale des crédits (CP en M€)
 | › programme 155 (hors T2) | 60,88 | 10,13 |  | 3,18 |  | 0,00 |  | 0,00 |  | 74,19 |
 | Total mission | 15 361,54 | -801,54 |  | -2 271,75 |  | 249,41 |  | -85,47 |  | 12 450,94 |
 | Total mission hors CAS | 15 172,93 | -801,82 |  | -2 265,80 |  | 249,13 |  | -85,47 |  | 12 268,00 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les documents budgétaires
+- **Source** : Cour des comptes d’après les documents budgétaires
+<!-- /tableau -->
 
 ###### 1.1.1.1 Les mesures de périmètre
 
@@ -455,10 +453,8 @@ Source : Cour des comptes d’après les documents budgétaires
 <!-- p. 25 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 25 -->
 
-###### Tableau n° 2 : Des crédits initiaux aux crédits consommés (en M€)
-
 <!-- tableau id=p025-t209 pages=25 -->
-Tableau n° 2 : Des crédits initiaux aux crédits consommés (en M€)
+- **Titre** : Tableau n° 2 : Des crédits initiaux aux crédits consommés (en M€)
 
 | En M€ | Programme 102 › AE | CP | Programme 103 › AE | CP | Programme 111 › AE | CP | Programme 155 › AE | CP | Total Mission › AE | CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -480,9 +476,9 @@ Tableau n° 2 : Des crédits initiaux aux crédits consommés (en M€)
 | Annulations ( d ) | 0,00 | 0,00 | -33,41 | 0,00 | 0,00 | 0,00 | -3,96 | -3,87 | -37,37 | -3,87 |
 | Crédits disponibles | 6 297,31 | 6 429,37 | 8 280,56 | 7 387,34 | 48,87 | 81,04 | 704,30 | 708,95 | 15 331,04 | 14 606,70 |
 | Crédits consommés | 5 788,85 | 6 408,89 | 8 142,97 | 7 031,94 | 46,01 | 74,13 | 686,54 | 677,81 | 14 664,36 | 14 192,77 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les documents budgétaires et les réponses aux questionnaires adressés aux administrations
+- **Source** : Cour des comptes d’après les documents budgétaires et les réponses aux questionnaires adressés aux administrations
+<!-- /tableau -->
 
 ###### Les montants finalement exécutés s’établissent à 14 664 M€ en AE et 14 193 M€ en CP, soit respectivement 96 % et 97 % des crédits disponibles. Le taux d’exécution était de 96 % en 2018 et de 98 % en 2017.
 
@@ -577,19 +573,17 @@ Finalement, alors que les crédits du PIC dérogeaient aux règles de gestion en
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-###### Tableau n°1 : Modalités de constitution de la réserve de précaution 2019
-
 <!-- tableau id=p030-t210 pages=30 -->
-Tableau n°1 : Modalités de constitution de la réserve de précaution 2019
+- **Titre** : Tableau n°1 : Modalités de constitution de la réserve de précaution 2019
 
 | en M€ | Rappel réserve DRACE › AE | Rappel réserve DRACE › CP | Réserve DRACE › AE | Réserve DRACE › CP | dont crédits discrétionnaires › AE | dont crédits discrétionnaires › CP | Part dans la réserve › AE | Part dans la réserve › CP | Dont PIC › AE | Dont PIC › CP | Part dans la réserve › AE | Part dans la réserve › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | P102 | 146 | 152 | 107 | 112 | 90 | 95 | 84% | 85% | 17 | 17 | 16% | 15% |
 | P103 | 165 | 144 | 204 | 183 | 18 | 18 | 9% | 10% | 186 | 166 | 91% | 91% |
 | Total | 311 | 296 | 311 | 295 | 108 | 113 | 35% | 38% | 203 | 183 | 65% | 62% |
-<!-- /tableau -->
 
-Source : avis sur la programmation, CBCM
+- **Source** : avis sur la programmation, CBCM
+<!-- /tableau -->
 
 ###### Ce jeu d’écriture a été rendu possible par la sous-exécution anticipée sur ses lignes de crédits.
 
@@ -654,10 +648,8 @@ Si la réserve constituée sur les dotations du PIC a bien été dégelée, une 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-###### Tableau n° 3 : Utilisation détaillée des crédits disponibles au titre du PIC sur le programme 103
-
 <!-- tableau id=p032-t206 pages=32 -->
-Tableau n° 3 : Utilisation détaillée des crédits disponibles au titre du PIC sur le programme 103
+- **Titre** : Tableau n° 3 : Utilisation détaillée des crédits disponibles au titre du PIC sur le programme 103
 
 | en M€ | AE | CP |
 | --- | --- | --- |
@@ -671,9 +663,9 @@ Tableau n° 3 : Utilisation détaillée des crédits disponibles au titre du PIC
 | Crédits consommés (dont abondement AE) | 2 379 | 1 635 |
 | Crédits disponibles en fin de gestion | 0 | 424 |
 | Reports sur 2020 | 0 | 424 |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 ###### 1.2.2.2 Les virements
 
@@ -862,10 +854,8 @@ contrats aidés (- 304 M€), de l’allocation de solidarité spécifique (- 30
 
 L’analyse du respect de la norme de dépenses nécessite préalablement de tenir compte des mesures de périmètre et de transferts qui ont concerné la mission Travail et emploi en 2019, soit - 802 M€. La norme de dépense, ainsi retraitée, s’élève à 12 Md€.
 
-###### Tableau n° 4 : Écart entre la norme de dépense issue de la LPFP pour 2018 à 2022 et l’exécution 2019
-
 <!-- tableau id=p041-t265 pages=41 -->
-Tableau n° 4 : Écart entre la norme de dépense issue de la LPFP pour 2018 à 2022 et l’exécution 2019
+- **Titre** : Tableau n° 4 : Écart entre la norme de dépense issue de la LPFP pour 2018 à 2022 et l’exécution 2019
 
 | En CP (Md€) | 2019 |
 | --- | --- |
@@ -877,9 +867,9 @@ Tableau n° 4 : Écart entre la norme de dépense issue de la LPFP pour 2018 à 
 | Contribution de la mission au CAS pensions (e) | 0,18 |
 | Exécution 2019 hors fonds de concours et pensions (II = c-d-e) | 12,40 |
 | Ecart Exécution-LPFP (III=I-II) | -0,24 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les CP exécutés, hors fonds de concours, attributions de produits et contribution au CAS pensions, sont supérieurs de 0,24 Md€ à la norme de dépenses. Ce dépassement a été justifié par l’effort particulier porté sur l’insertion par l’activité économique et les entreprises adaptées dans le cadre de la stratégie nationale de prévention et de lutte contre la pauvreté.
 
@@ -1008,10 +998,8 @@ Source : Cour des comptes d’après données budgétaires
 
 ###### Les dépenses discrétionnaires s’établissent à 4 379 M€, en hausse de 11 % par rapport à 2018, sous l’effet de la montée en charge du plan d’investissement dans les compétences.
 
-###### Tableau n° 5 : Principaux dispositifs d’intervention
-
 <!-- tableau id=p046-t315 pages=46 -->
-Tableau n° 5 : Principaux dispositifs d’intervention
+- **Titre** : Tableau n° 5 : Principaux dispositifs d’intervention
 
 | En CP en M€ | LFI 2018 | Exéc. 2018 | LFI 2019 | Exéc. 2019 | Evolution 2019 / 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -1054,9 +1042,9 @@ Tableau n° 5 : Principaux dispositifs d’intervention
 | Programme 111 (études, FACT et soutien négo collective) | 7,8 | 7,4 | 8,0 | 5,7 | -23,0% |
 | Dépenses réglementées (programme 111 - paritarisme) | 34 | 34 | 34 | 33 | -3,8% |
 | Total des dépenses d'intervention | 12 965 | 12 382 | 10 137 | 11 714 | -5,4% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les réponses au questionnaire adressé à l’administration
+- **Source** : Cour des comptes, d’après les réponses au questionnaire adressé à l’administration
+<!-- /tableau -->
 
 <!-- p. 47 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 47 -->
@@ -1124,10 +1112,8 @@ On note également une sur-exécution des CUI-CIE dans les DOM (+ 5,6 M€ en CP
 
 ###### Finalement, les crédits exécutés s’établissent à 329 M€ en AE et 525 M€ en CP, soit une sous-exécution de 101 M€ (- 23,5 %) en AE et 75 M€ (- 12,5 %) en CP.
 
-###### Tableau n° 6 : Évolution 2012-2019 des contrats aidés
-
 <!-- tableau id=p050-t327 pages=50 -->
-Tableau n° 6 : Évolution 2012-2019 des contrats aidés
+- **Titre** : Tableau n° 6 : Évolution 2012-2019 des contrats aidés
 
 |  | 2012 réalisé | 2013 réalisé | 2014 réalisé | 2015 réalisé | 2016 réalisé | 2017 réalisé | 2018 réalisé | 2019 › LFI | 2019 › réalisé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1147,9 +1133,9 @@ Tableau n° 6 : Évolution 2012-2019 des contrats aidés
 | taux moyen de prise en charge du SMIC | 60,1% | 56,1% | 54,4% | 53,3% | 66,6% | 68,9% | 72,2% |  | 73,0% |
 | durée hebdomadaire en heures | 34,7 | 34,0 | 33,9 | 33,8 | 33,6 | 33,6 | 33,1 |  | 34,1 |
 | Total | 397 934 | 442 093 | 404 746 | 461 612 | 456 316 | 291 377 | 131 272 | 100 000 | 82 992 |
-<!-- /tableau -->
 
-Source : DGEFP
+- **Source** : DGEFP
+<!-- /tableau -->
 
 ###### Enfin, depuis 2019, le fonds d’inclusion dans l’emploi porte également le financement des entreprises adaptées et des groupements d’employeurs pour l’insertion et la qualification (GEIQ).
 
@@ -1280,10 +1266,8 @@ Le nombre d’entrées en Garantie jeunes atteint 97 838 au 31 décembre 2019, s
 
 ###### subvention exceptionnelle pour les missions locales et à une nouvelle ligne de dépense : PIC-programme nationaux-accompagnement.
 
-###### Tableau n° 7 : Évolution 2014-2019 des financements de l’État alloués aux missions locales
-
 <!-- tableau id=p057-t245 pages=57 -->
-Tableau n° 7 : Évolution 2014-2019 des financements de l’État alloués aux missions locales
+- **Titre** : Tableau n° 7 : Évolution 2014-2019 des financements de l’État alloués aux missions locales
 
 | En CP (M€) | 2014 réalisé | 2015 réalisé | 2016 réalisé | 2017 réalisé | 2018 réalisé | 2019 › LFI | 2019 › réalisé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1302,10 +1286,9 @@ Tableau n° 7 : Évolution 2014-2019 des financements de l’État alloués aux 
 | Actions de parrainage | 3,0 | 4,4 | 4,0 | 4,8 | 4,6 | 5,0 | 5,2 |
 | TOTAL | 1 322,5 | 1 689,6 | 1 733,3 | 1 513,2 | 1 134,8 | 910,6 | 990,0 |
 
-* En 2014, 16,6 M€ d'allocations au titre de la garantie-jeune ont été financés sur la trésorerie de l'ASP.
+- **Note** : * En 2014, 16,6 M€ d'allocations au titre de la garantie-jeune ont été financés sur la trésorerie de l'ASP.
+- **Source** : DGEFP
 <!-- /tableau -->
-
-Source : DGEFP
 
 ###### La prolongation de l’instruction obligatoire jusqu’à 18 ans fait l’objet d’un financement dédié dans le PLF 2020, d’un montant de 20 M€.
 
@@ -1379,10 +1362,8 @@ Les dispositifs d’exonération de cotisations sociales visant à favoriser la 
 <!-- p. 61 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 61 -->
 
-###### Tableau n° 8 : Écarts LFI-Exécution sur les compensations d’exonération de cotisations sociales – hors alternance (CP, en M€)
-
 <!-- tableau id=p061-t206 pages=61 -->
-Tableau n° 8 : Écarts LFI-Exécution sur les compensations d’exonération de cotisations sociales – hors alternance (CP, en M€)
+- **Titre** : Tableau n° 8 : Écarts LFI-Exécution sur les compensations d’exonération de cotisations sociales – hors alternance (CP, en M€)
 
 | Dispositif | 2018 › LFI | 2018 › Exé | 2018 › Ecart | 2018 › en % | 2019 › LFI | 2019 › Exé | 2019 › Ecart | 2019 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1392,9 +1373,9 @@ Tableau n° 8 : Écarts LFI-Exécution sur les compensations d’exonération de
 | Déduction forfaitaire service à la personne | 403 | 405 | 2 | 0% | 388 | 410 | 22 | 6% |
 | Exonérations territoriales (ZRR, ZRR-OIG, BER, ZRD) | 108 | 136 | 28 | 26% | 117 | 143 | 26 | 22% |
 | Total | 3 020 | 3 209 | 189 | 6% | 3 416 | 3 752 | 336 | 10% |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 La Cour a déjà eu l’occasion d’alerter sur les difficultés de pilotage des compensations d’exonérations de cotisations sociales. L’estimation de leur montant est communiquée trimestriellement par l’agence centrale des organismes de sécurité sociale (Acoss) à la DGEFP et à la DB.
 
@@ -1463,19 +1444,17 @@ La dépense exécutée au titre de cette aide financière de 4 000 € maximum e
 
 Le besoin de financement complémentaire auquel a été confrontée la DGEFP en cours d’exercice confirme la difficulté de pilotage d’un dispositif complexe, en raison de la durée de l’aide (un an), de ses modalités de versement (500 € par trimestre échu) et des délais laissés aux employeurs pour transmettre les justificatifs nécessaires pour déclencher le paiement de l’aide par l’ASP.
 
-###### Tableau n° 9 : Coût consolidé de la prime à l’embauche dans les TPE-PME (en M€)
-
 <!-- tableau id=p064-t502 pages=64 -->
-Tableau n° 9 : Coût consolidé de la prime à l’embauche dans les TPE-PME (en M€)
+- **Titre** : Tableau n° 9 : Coût consolidé de la prime à l’embauche dans les TPE-PME (en M€)
 
 |  | AE › 2016 | AE › 2017 | AE › Total | CP › 2016 | CP › 2017 | CP › 2018 | CP › 2019 | CP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI | 80 | 3 627 | 3 707 | 85 | 1 932 | 1 106 | 90 | 3 213 |
 | Exécution | 3 006 | 2 089 | 5 095 | 540 | 1 581 | 762 | 150 | 3 033 |
 | Taux d'exécution | 3739% | 58% | 137% | 635% | 82% | 69% | 167% | 94% |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 L’exercice 2019 marque une nouvelle rupture de tendance dans le rythme d’exécution des crédits ouverts en LFI. Il demeure des restes à payer sur ce dispositif en 2020, correspondant à des demandes d’aides déposées avant le 1er janvier 2018 et pour lesquelles le montant maximal de 4 000 € n’a pas été atteint. 20 M€ de CP ont été inscrits en LFI 2020.
 
@@ -1578,10 +1557,8 @@ La mission Travail et emploi a respecté le plafond d’emploi défini dans la L
 <!-- p. 69 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 69 -->
 
-###### Tableau n° 10 : Plafond et schéma d’emplois 2017-2019
-
 <!-- tableau id=p069-t194 pages=69 -->
-Tableau n° 10 : Plafond et schéma d’emplois 2017-2019
+- **Titre** : Tableau n° 10 : Plafond et schéma d’emplois 2017-2019
 
 | en ETPT | 2017 | 2018 | 2019 | Évolution 2019/2018 |
 | --- | --- | --- | --- | --- |
@@ -1599,9 +1576,9 @@ Tableau n° 10 : Plafond et schéma d’emplois 2017-2019
 | dont sorties pour retraite | 399 | 441 | 350 | 469 |
 | Entrées | 559 | 595 | 417 | 655 |
 | Variation des ETP (entrées moins sorties totales) | -263 | -224 | -233 | -185 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 Le schéma d’emploi prévu en loi de finances initiale n’a pas été respecté (- 185 ETP contre - 233 ETP prévus) ce qui a amené le CBCM à demander à la DFAS et à la DRH de présenter dans les plus brefs délais des mesures correctrices permettant de freiner les recrutements sur les derniers mois de l’année, en instaurant ou prolongeant les vacances de postes. Les mesures correctrices présentées ont consisté à suspendre les recrutements non prioritaires, à hauteur de 4 ETPT. Au-delà du non-respect du schéma d’emploi 2019, les recrutements supplémentaires réalisés entre septembre et décembre font peser un risque budgétaire évalué à 4,3 M€ sur l’exercice 2020
 
@@ -1850,10 +1827,8 @@ Après la suppression de l’exonération de la prime forfaitaire pour reprise d
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
 
-###### code du travail dont la gestion est désintéressée, pour un montant estimé à 90 M€ en 2019.
-
 <!-- tableau id=p082-t225 pages=82 -->
-code du travail dont la gestion est désintéressée, pour un montant estimé à 90 M€ en 2019.
+- **Titre** : code du travail dont la gestion est désintéressée, pour un montant estimé à 90 M€ en 2019.
 
 |  |
 | --- |
@@ -1883,10 +1858,8 @@ La nouvelle convention tripartite définit une trajectoire financière à la bai
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
 
-###### Tableau n° 11 : Concours de la mission à Pôle emploi
-
 <!-- tableau id=p084-t194 pages=84 -->
-Tableau n° 11 : Concours de la mission à Pôle emploi
+- **Titre** : Tableau n° 11 : Concours de la mission à Pôle emploi
 
 | En M€ | LFI 2017 | Exéc. 2017 | LFI 2018 | Exéc. 2018 | LFI 2019 | Exéc. 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1898,9 +1871,9 @@ Tableau n° 11 : Concours de la mission à Pôle emploi
 | programme 103 | 197,9 | 171,9 | 142,5 | 117,6 | 135,0 | 109,1 |
 | dont Plan "500 000" | 104,9 | 368,5 | 224,7 | 255,1 | 0,0 | 0,0 |
 | Total | 1 959,4 | 2 205,6 | 1 968,9 | 1 936,2 | 1 713,2 | 1 634,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les réponses au questionnaire adressé à l’administration
+- **Source** : Cour des comptes, d’après les réponses au questionnaire adressé à l’administration
+<!-- /tableau -->
 
 Les dépenses de transfert enregistrent une baisse de 173 M€ en LFI 2019 par rapport à la LFI 2018, principalement du fait de la fin du plan « 500 000 formations ». Les dépenses exécutées en 2019 sont inférieures de 68 M€ au montant prévu en LFI, en raison d’une sous-exécution d’une part sur le dispositif des emplois francs (27 M€) porté par le  programme 103, et d’autre part sur la R2F porté par le programme 102.
 
@@ -2013,10 +1986,8 @@ L’Ansès est rattachée à titre principal au programme 206 - Sécurité et qu
 
 La mission Travail et emploi est concernée par deux actions suivies dans le cadre des programmes d’investissement d’avenir. Les projets, d’un coût total de 556 M€, s’exécutent de manière linéaire, conformément aux calendriers prévisionnels.
 
-###### Tableau n° 12 : État d’avancement des actions financées dans le cadre des programmes d’investissement d’avenir.
-
 <!-- tableau id=p089-t294 pages=89 -->
-Tableau n° 12 : État d’avancement des actions financées dans le cadre des programmes d’investissement d’avenir.
+- **Titre** : Tableau n° 12 : État d’avancement des actions financées dans le cadre des programmes d’investissement d’avenir.
 
 | CP, en M€ | Enveloppes | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2029,9 +2000,9 @@ Tableau n° 12 : État d’avancement des actions financées dans le cadre des p
 | Total | 556 | 12 | 47 | 103 | 139 | 223 | 299 | 318 | 330 |
 | Cumul | - | 6 | 26 | 65 | 102 | 163 | 235 | 287 | 322 |
 | Taux d'exécution cumulé | - | 1% | 5% | 12% | 18% | 29% | 42% | 52% | 58% |
-<!-- /tableau -->
 
-Source : Rapports relatifs à la mise en œuvre et au suivi des investissements d’avenir
+- **Source** : Rapports relatifs à la mise en œuvre et au suivi des investissements d’avenir
+<!-- /tableau -->
 
 ##### 3.4.1 Le PIA 1 (LFR 2010)
 
@@ -2154,10 +2125,8 @@ Par comparaison avec les précédents plans exceptionnels en faveur de la format
 
 Au total, les objectifs ont été dépassés puisque 193 687 formations supplémentaires ont été financées, soit 30 % de plus que l’objectif conventionné. Contrairement au plan « 500 000 formations » de 2016, les régions ont davantage dépassé leurs objectifs (+ 34 %) que Pôle emploi (+ 14 %). Le coût du dispositif s’est élevé à 554 M€.
 
-###### Tableau n° 13 : Coût consolidé des conventions d’amorçage
-
 <!-- tableau id=p094-t272 pages=94 -->
-Tableau n° 13 : Coût consolidé des conventions d’amorçage
+- **Titre** : Tableau n° 13 : Coût consolidé des conventions d’amorçage
 
 | Régions | Nombre de formations supplémentaires conventionnées | Nombre de formations supplémentaires réalisées | Consommation AE (en €) | Consommation CP (en €) › 2018 | Consommation CP (en €) › 2019 | Consommation CP (en €) › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2180,9 +2149,9 @@ Tableau n° 13 : Coût consolidé des conventions d’amorçage
 | Total Conseils régionaux | 113 811 | 152 911 | 412 921 250 | 149 898 624 | 246 935 374 | 396 833 998 |
 | Pôle emploi - Convention nationale | 35 931 | 40 776 | 156 889 913 | 144 338 720 | 12 551 193 | 156 889 913 |
 | Total**** | 149 742 | 193 687 | 569 811 163 | 294 237 344 | 259 486 567 | 553 723 911 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les réponses au questionnaire envoyé à l’administration
+- **Source** : Cour des comptes d’après les réponses au questionnaire envoyé à l’administration
+<!-- /tableau -->
 
 ###### Aucune évaluation n’a été réalisée à ce jour.
 
@@ -2208,10 +2177,8 @@ L’engagement des régions est sensiblement supérieur aux plans exceptionnels 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
 
-###### Tableau n° 14 : Pactes régionaux d’investissement dans les compétences (PRIC 2019-2022)
-
 <!-- tableau id=p096-t214 pages=96 -->
-Tableau n° 14 : Pactes régionaux d’investissement dans les compétences (PRIC 2019-2022)
+- **Titre** : Tableau n° 14 : Pactes régionaux d’investissement dans les compétences (PRIC 2019-2022)
 
 | Régions | Date de signature du PRIC | Consommation AE (en €) | Consommation CP (en €) › 2019 | Consommation CP (en €) › Restes à mandater |
 | --- | --- | --- | --- | --- |
@@ -2238,9 +2205,9 @@ Tableau n° 14 : Pactes régionaux d’investissement dans les compétences (PRI
 | Pôle emploi - Provence-Alpes-Côte d'Azur | 26/06/2019 | 72 876 166 | 36 936 698 | 35 939 468 |
 | Total Pôle emploi |  | 221 926 166 | 111 461 698 | 110 464 468 |
 | Total |  | 1 253 280 824 | 596 806 777 | 656 474 047 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les réponses au questionnaire envoyé à l’administration
+- **Source** : Cour des comptes d’après les réponses au questionnaire envoyé à l’administration
+<!-- /tableau -->
 
 ###### 3.5.3.3 Programmes d’actions nationales
 
@@ -2307,7 +2274,7 @@ Sous-total 482 188 273 674 222 957 1 156 411 230 464 078 666 681 033 221 1 145 1
 POEI 42 000 000 42 000 000 16 800 000 16 800 000 25 200 000 Valoriser son image professionnelle 13 720 000 54 880 000 68 600 000 5 488 000 21 952 000 27 440 000 41 160 000 Ecoles de la deuxième chance (E2C) 2018 165 000 165 000 165 000 165 000 0 Grande Ecole du Numérique 250 000 200 000 450 000 200 000 210 000 410 000 40 000 Accélérateurs Entrepreuneuriat BPI 15 000 000 15 000 000 7 500 000 7 500 000 7 500 000 FNPSL et Agence Nouvelle 130 000 130 000 20 000 20 000 110 000 GEIQ*** 2 329 643 2 991 694 5 321 337 1 932 927 2 628 946 4 561 873 759 463 Worldskills 1 600 317 1 600 317 960 190 960 190 640 127 Formation dans les entreprises adaptés 50 000 000 50 000 000 10 000 000 10 000 000 40 000 000 SI-CPF 1 359 000 21 630 359 22 989 359 1 359 000 21 630 359 22 989 359 0 EMILE 8 300 000 8 300 000 2 900 000 2 900 000 5 400 000 Prépa'Compétences 40 000 000 18 890 000 58 890 000 12 000 000 35 698 000 47 698 000 11 192 000 Appels à projets 179 046 087 772 463 177 951 509 264 66 793 696 595 360 276 662 153 972 289 355 292 dont soutien aux démarches prospectives compétences à destination des branches professionnelles 5 467 536 2 863 177 8 330 713 1 943 814 1 437 289 3 381 103 4 949 610 dont AAP Réfugiés / ministère de l'intérieur 628 551 628 551 628 551 628 551 0 dont HOPE 4 200 000 14 100 000 18 300 000 1 680 000 6 468 744 8 148 744 10 151 256 dont POEC 92 000 000 370 500 000 462 500 000 43 841 331 184 739 358 228 580 689 233 919 311 dont 10 Kvert : 10 000 formations aux emplois verts et verdissants et 10 KNUM : 10 000 formations au numérique 76 750 000 0 76 750 000 18 700 000 17 714 885 36 414 885 40 335 115 dont 100 % inclusion 150 000 000 150 000 000 150 000 000 150 000 000 0 dont intégration professionnelle des réfugiés 35 000 000 35 000 000 35 000 000 35 000 000 0 dont Prépa-apprentissage pour mieux préparer l'entrée des jeunes en apprentissage 200 000 000 200 000 000 200 000 000 200 000 000 0
 
 <!-- tableau id=p098-t587 pages=98 -->
-Sous-total 824 992 160 2 378 864 525 3 203 856 684 393 175 501 1 635 125 600 2 028 301 101 1 175 555 584
+- **Titre** : Sous-total 824 992 160 2 378 864 525 3 203 856 684 393 175 501 1 635 125 600 2 028 301 101 1 175 555 584
 
 |  |
 | --- |
@@ -2422,10 +2389,8 @@ Source : Cour des comptes d’après données budgétaires
 
 ###### MISSION TRAVAIL ET EMPLOI 103
 
-##### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
-
 <!-- tableau id=p103-t203 pages=103 -->
-Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
+- **Titre** : Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
 
 | N° 2017 | Recommandation formulée au sein de la note d’exécution budgétaire 2018 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -2435,10 +2400,8 @@ Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution b
 
 <!-- p. 104 -->
 
-###### 104 COUR DES COMPTES
-
 <!-- tableau id=p104-t177 pages=104 -->
-104 COUR DES COMPTES
+- **Titre** : 104 COUR DES COMPTES
 
 |  | devant être respectées en engagement et en paiement, tout en mettant en place un blocage empêchant la signature de nouveaux contrats ou l’octroi de nouvelles aides lorsque cette enveloppe est atteinte. | 2020 le même dispositif dans le système d’information des missions locales. |  |  |
 | --- | --- | --- | --- | --- |
@@ -2448,10 +2411,8 @@ Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution b
 
 <!-- p. 105 -->
 
-###### MISSION TRAVAIL ET EMPLOI 105
-
 <!-- tableau id=p105-t177 pages=105 -->
-MISSION TRAVAIL ET EMPLOI 105
+- **Titre** : MISSION TRAVAIL ET EMPLOI 105
 
 |  | versée à Pôle emploi des mesures de régulation budgétaire comme pour tout autre opérateur |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -2461,10 +2422,8 @@ MISSION TRAVAIL ET EMPLOI 105
 
 <!-- p. 106 -->
 
-###### 106 COUR DES COMPTES
-
 <!-- tableau id=p106-t177 pages=106 -->
-106 COUR DES COMPTES
+- **Titre** : 106 COUR DES COMPTES
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -2474,10 +2433,8 @@ MISSION TRAVAIL ET EMPLOI 105
 
 <!-- p. 107 -->
 
-###### MISSION TRAVAIL ET EMPLOI 107
-
 <!-- tableau id=p107-t177 pages=107 -->
-MISSION TRAVAIL ET EMPLOI 107
+- **Titre** : MISSION TRAVAIL ET EMPLOI 107
 
 |  | entre les programmes sur la durée d’exécution du plan (2018-2022). |  |  |
 | --- | --- | --- | --- |
@@ -2513,10 +2470,8 @@ MISSION TRAVAIL ET EMPLOI 107
 <!-- p. 111 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 111 -->
 
-##### Annexe n° 6 : Évolution 2014-2019 de l’insertion par l’activité économique
-
 <!-- tableau id=p111-t216 pages=111 -->
-Annexe n° 6 : Évolution 2014-2019 de l’insertion par l’activité économique
+- **Titre** : Annexe n° 6 : Évolution 2014-2019 de l’insertion par l’activité économique
 
 |  | 2014 réalisé | 2015 réalisé | 2016 réalisé | 2017 réalisé | 2018 réalisé | 2019 › LFI | 2019 › réalisé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2550,18 +2505,15 @@ Annexe n° 6 : Évolution 2014-2019 de l’insertion par l’activité économiq
 | › Coût budgétaire pour l'Etat (CP en M€) | 365,9 | 815,7 | 765,7 | 1 018,8 | 1 113,5 | 920,8 | 918,9 |
 | › Nombre d'ETP conventionnés | n.c | 67 106 | 68 626 | 69 672 | 70 626 | 76 000 | 74 986 |
 
-* Le coût budgétaire diffère compte-tenu de la modulation des aides aux postes (de +0% à +10% du socle) et des modalités de versement à l'ASP.
+- **Note** : * Le coût budgétaire diffère compte-tenu de la modulation des aides aux postes (de +0% à +10% du socle) et des modalités de versement à l'ASP.
+- **Source** : DGEFP
 <!-- /tableau -->
-
-Source : DGEFP
 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
 
-##### Annexe n° 7 : Évolution 2009-2019 du montant des dépenses fiscales
-
 <!-- tableau id=p112-t216 pages=112-113 -->
-Annexe n° 7 : Évolution 2009-2019 du montant des dépenses fiscales
+- **Titre** : Annexe n° 7 : Évolution 2009-2019 du montant des dépenses fiscales
 
 |  |  | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

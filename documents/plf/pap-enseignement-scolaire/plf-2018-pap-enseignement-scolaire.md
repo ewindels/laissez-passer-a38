@@ -196,7 +196,7 @@ De son côté, l’enseignement technique agricole approfondit sa démarche de l
 ### ÉVOLUTION DES CRÉDITS POUR 2018-2020
 
 <!-- tableau id=p010-t580 pages=10 -->
-Plafonds de la mission (hors contribution de l’État au CAS pensions) (en millions d’euros)
+- **Titre** : Plafonds de la mission (hors contribution de l’État au CAS pensions) (en millions d’euros)
 
 |  | LFI 2017 au format 2018 (1) | PLF 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- |
@@ -217,7 +217,7 @@ Il s’agit d’un objectif majeur du système éducatif, reflétant la priorit�
 ### Indicateur P139.1.2 : Proportion d'élèves maîtrisant, en fin de sixième, les principales composantes du domaine
 
 <!-- tableau id=p011-t326 pages=11 -->
-1 "les langages pour penser et communiquer" du socle commun (du point de vue du citoyen)
+- **Titre** : 1 "les langages pour penser et communiquer" du socle commun (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -228,7 +228,7 @@ Il s’agit d’un objectif majeur du système éducatif, reflétant la priorit�
 ### Indicateur P141.1.1 : Proportion d'élèves maîtrisant, en fin de sixième, les principales composantes du domaine
 
 <!-- tableau id=p011-t470 pages=11 -->
-1 "les langages pour penser et communiquer" du socle commun (du point de vue du citoyen)
+- **Titre** : 1 "les langages pour penser et communiquer" du socle commun (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -250,7 +250,7 @@ Il s’agit d’un objectif majeur du système éducatif, reflétant la priorit�
 Le deuxième des objectifs les plus représentatifs de la mission participe de la même logique. Ses trois indicateurs sont déclinés exclusivement au niveau de la mission depuis le PAP 2015. Les deux premiers indicateurs retenus (MEC 2.1 et MEC 2.2) reflètent la capacité du système éducatif à conduire les élèves à la diplomation, avec pour le deuxième indicateur, « Taux d'accès au baccalauréat » (public + privé), un sous indicateur (« Taux d'accès au baccalauréat des enfants de familles appartenant aux PCS défavorisées ») permettant de cibler spécifiquement la réduction des inégalités dans les trois voies du baccalauréat. Le troisième indicateur rend compte de la capacité du système éducatif à diminuer la proportion de jeunes quittant le système éducatif sans qualification.
 
 <!-- tableau id=p012-t274 pages=12 -->
-Indicateur MEC.2.1 : Taux d'accès au diplôme national du brevet (DNB) (du point de vue du citoyen)
+- **Titre** : Indicateur MEC.2.1 : Taux d'accès au diplôme national du brevet (DNB) (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -273,7 +273,7 @@ Le DNB, qui inclut le contrôle continu en classe de 3 e, est le premier examen 
 <!-- entete-page: PLF 2018 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Enseignement scolaire Mission 13 -->
 
 <!-- tableau id=p013-t212 pages=13 -->
-Indicateur MEC.2.2 : Taux d'accès au baccalauréat (champs public et privé) (du point de vue du citoyen)
+- **Titre** : Indicateur MEC.2.2 : Taux d'accès au baccalauréat (champs public et privé) (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -328,7 +328,7 @@ Ainsi, l'écart des taux d'accès au baccalauréat des élèves de familles de P
 ### Indicateur MEC.2.3 : Proportion de jeunes âgés de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus
 
 <!-- tableau id=p015-t310 pages=15 -->
-élevé et qui ne poursuivent ni études, ni formation (champs public et privé) (du point de vue du citoyen)
+- **Titre** : élevé et qui ne poursuivent ni études, ni formation (champs public et privé) (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -364,7 +364,7 @@ L’abandon scolaire est un facteur important d’exclusion sociale et professio
 Ce troisième objectif permet une vision globale et transversale plus complète de la performance du système éducatif. Intégré à la mission, il souligne l'importance du continuum Bac – 3/ Bac +3 et est illustré par les indicateurs 3.1 du programme 139 et 2.1 du programme 141. En effet, cet indicateur transversal rend compte non seulement du résultat de l'ensemble du parcours de formation de l'élève proposé par le système éducatif mais aussi de sa capacité à permettre une poursuite d'études supérieures équitable, au travers de la mesure des taux de poursuite d'études des nouveaux bacheliers de familles de PCS défavorisées.
 
 <!-- tableau id=p016-t476 pages=16 -->
-Indicateur MEC.3.1 : Poursuite d’études des nouveaux bacheliers issus de l’enseignement public et privé (du point de vue du citoyen)
+- **Titre** : Indicateur MEC.3.1 : Poursuite d’études des nouveaux bacheliers issus de l’enseignement public et privé (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -549,7 +549,9 @@ Les actions de politique publique qui bénéficient des déversements les plus i
 
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-<!-- tableau id=p023-t360 pages=23-24 unite="(en milliers d’euros)" -->
+<!-- tableau id=p023-t360 pages=23-24 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé du programme et de l’action | PLF 2018 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2018 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P139 – Enseignement privé du premier et du second degrés | 7 553 186 | 0 | -63 939 | 7 489 247 | -0,8 % |
@@ -617,7 +619,9 @@ Les actions de politique publique qui bénéficient des déversements les plus i
 <!-- p. 24 -->
 <!-- entete-page: 24 Enseignement scolaire Mission ANALYSE DES COÛTS PLF 2018 -->
 
-<!-- tableau id=p024-t643 pages=24 unite="(en milliers d’euros)" -->
+<!-- tableau id=p024-t643 pages=24 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | Ventilation des crédits indirects vers les missions partenaires bénéficiaires (+) ou en provenance des missions partenaires contributrices (−) | \+2 829 993 |
@@ -898,10 +902,8 @@ Par l’autonomie qu’elles confèrent aux établissements, ces différentes di
 
 - Circulaire n° 2006-058 du 30 mars 2006 relative aux principes et aux modalités de la politique de l’éducation prioritaire.
 
-### Éléments de contexte Le premier degré public en 2016-2017 (Public, France métropolitaine + DOM y compris Mayotte) :
-
 <!-- tableau id=p033-t444 pages=33 -->
-Éléments de contexte Le premier degré public en 2016-2017 (Public, France métropolitaine + DOM y compris Mayotte) :
+- **Titre** : Éléments de contexte Le premier degré public en 2016-2017 (Public, France métropolitaine + DOM y compris Mayotte) :
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -914,7 +916,7 @@ Par l’autonomie qu’elles confèrent aux établissements, ces différentes di
 | › | % | de 6 à 10 classes | 29,6 |
 | › | % | de 11 classes et plus | 9,8 |
 
-* Personnels enseignants du programme 1er degré : (effectifs physiques, source Bulletins de salaire) Source : MEN-DEPP
+- **Note** : * Personnels enseignants du programme 1er degré : (effectifs physiques, source Bulletins de salaire) Source : MEN-DEPP
 <!-- /tableau -->
 
 Le système d'information utilisé pour présenter les effectifs des personnels a changé en 2015-2016. La base 'Bulletins de salaire' a remplacé le fichier de paye précédemment utilisé. Selon cette nouvelle source, l'augmentation des effectifs enseignants du premier degré public entre 2014-2015 (331 921) et 2015-2016 (337 179) est de 5 258 personnes. En 2016-2017, l’augmentation est de 4 479 par rapport à 2015-2016, soit une hausse de 1,3 %.
@@ -922,10 +924,8 @@ Le système d'information utilisé pour présenter les effectifs des personnels 
 <!-- p. 34 -->
 <!-- entete-page: 34 Enseignement scolaire public du premier degré Programme n° 140 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
-### Évolution des effectifs en pré-élémentaire, élémentaire et en ASH (1) (en milliers, public, France métropolitaine + DOM y compris Mayotte).
-
 <!-- tableau id=p034-t150 pages=34 -->
-Évolution des effectifs en pré-élémentaire, élémentaire et en ASH (1) (en milliers, public, France métropolitaine + DOM y compris Mayotte).
+- **Titre** : Évolution des effectifs en pré-élémentaire, élémentaire et en ASH (1) (en milliers, public, France métropolitaine + DOM y compris Mayotte).
 
 | Année | Constats › 2011 | Constats › 2012 | Constats › 2013 | Constats › 2014 | Constats › 2015 | Constats › 2016 | Prévisions (2) › 2017 | Prévisions (2) › 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1016,7 +1016,7 @@ L’indicateur 1.4 « scolarisation des élèves du premier degré en situation 
 ### INDICATEUR 1.1 Proportion d'élèves maîtrisant, en fin de CE2, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun
 
 <!-- tableau id=p037-t536 pages=37 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1065,7 +1065,7 @@ Les effets attendus des différents dispositifs déployés pendant les cinq dern
 ### INDICATEUR 1.2 Taux de redoublement
 
 <!-- tableau id=p039-t443 pages=39 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1094,7 +1094,7 @@ Les nouvelles évaluations diagnostiques passées par tous les élèves de Franc
 ### INDICATEUR 1.3 Proportion d'élèves entrant en sixième avec au moins un an de retard
 
 <!-- tableau id=p040-t257 pages=40 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1123,7 +1123,7 @@ La redéfinition des cycles, notamment le cycle 3 « CM1-CM2-6e », et le renfor
 ### INDICATEUR 1.4 Scolarisation des élèves du 1er degré en situation de handicap
 
 <!-- tableau id=p040-t674 pages=40 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1182,7 +1182,7 @@ Ce cadre général est complété pour des territoires spécifiques : ainsi, les
 ### INDICATEUR 2.1 Nombre d’académies bénéficiant d'une dotation globale équilibrée parmi les 30 académies
 
 <!-- tableau id=p042-t736 pages=42 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1215,7 +1215,7 @@ Cette hausse justifie une prévision 2018 et une cible 2020 volontaristes, en po
 ### INDICATEUR 2.2 Écarts de taux d’encadrement à l'école primaire entre éducation prioritaire (EP) et hors EP et proportion d'enseignants avec 5 ans et plus d'ancienneté en EP
 
 <!-- tableau id=p043-t618 pages=43 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1257,10 +1257,8 @@ La mise en application de ces mesures n’a pas encore produit tous ses effets. 
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p045-t255 pages=45 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1274,10 +1272,8 @@ La mise en application de ces mesures n’a pas encore produit tous ses effets. 
 | Total | 21 974 843 496 | 33 276 512 | 7 399 631 | 22 015 519 639 | 60 000 |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p045-t452 pages=45 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1296,10 +1292,8 @@ La mise en application de ces mesures n’a pas encore produit tous ses effets. 
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p046-t255 pages=46 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -1313,10 +1307,8 @@ La mise en application de ces mesures n’a pas encore produit tous ses effets. 
 | Total | 21 482 552 485 | 35 501 117 | 7 673 748 | 21 525 727 350 | 70 000 |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p046-t452 pages=46 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -1333,10 +1325,8 @@ La mise en application de ces mesures n’a pas encore produit tous ses effets. 
 <!-- p. 47 -->
 <!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement scolaire public du premier degré Programme n° 140 47 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p047-t237 pages=47 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Demandées pour 2018 | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Demandés pour 2018 |
 | --- | --- | --- | --- | --- |
@@ -1358,10 +1348,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p048-t224 pages=48 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1418,10 +1406,8 @@ Les crédits prévus permettent de financer les actions pédagogiques menées da
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### MESURES DE TRANSFERTS
-
 <!-- tableau id=p049-t401 pages=49 -->
-MESURES DE TRANSFERTS
+- **Titre** : MESURES DE TRANSFERTS
 
 |  | Crédits › T2 hors CAS Pensions | Crédits › T2 CAS Pensions | Crédits › Total T2 | Crédits › Hors T2 AE | Crédits › Hors T2 CP | Crédits › Total AE | Crédits › Total CP | Emplois › ETPT ministériels | Emplois › ETPT Hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1453,10 +1439,8 @@ Concernant le hors titre 2, une mesure de transfert est intervenue à hauteur de
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
 <!-- tableau id=p050-t289 pages=50 -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 
 | Catégorie d’emplois | Plafond autorisé pour 2017 (1) | Effet des mesures de périmètre pour 2018 (2) | Effet des mesures de transfert pour 2018 (3) | Effet des corrections techniques pour 2018 (4) | Impact des schémas d’emplois pour 2018 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2017 sur 2018 (7) | dont impact des schémas d'emplois 2018 sur 2018 (8) | Plafond demandé pour 2018 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1469,10 +1453,9 @@ EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 
 Les données figurant dans la colonne « Effet des corrections techniques pour 2018 » sur les enseignants du 1er degré correspondent aux 1 000 départs en retraite supplémentaires à la rentrée scolaire 2017 attendus, compensés par un recrutement sur liste complémentaire de + 1 000 stagiaires.
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p050-t533 pages=50 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p050-t533 pages=50 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1536,10 +1519,8 @@ Les moyens d'enseignement supplémentaires permettent également de poursuivre l
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p052-t176 pages=52 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2017 ETPT | PLF 2018 ETPT |
 | --- | --- | --- |
@@ -1554,10 +1535,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 La rubrique « Services régionaux » regroupe les effectifs des services déconcentrés. Par convention, les enseignants du premier degré affectés dans des écoles et établissements scolaires - qui ne font pas partie des opérateurs de l'État -, sont comptabilisés parmi les effectifs affectés en service déconcentré. Dans la rubrique « Autres » figurent les enseignants en réadaptation au Centre national d'enseignement à distance (CNED) rémunérés par les rectorats .
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p052-t410 pages=52 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | ETPT |
 | --- | --- |
@@ -1571,10 +1550,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Total | 339 904 |
 <!-- /tableau -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p052-t587 pages=52 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2017 | PLF 2018 |
 | --- | --- | --- |
@@ -1679,10 +1656,9 @@ Rémunérations principales (traitement indiciaire, indemnité de résidence, bo
 
 - le montant des autres cotisations (contribution solidarité autonomie, cotisations aux assurances privées, cotisations aux autres organismes sociaux…) s’élève à 42,0 M€.
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p054-t368 pages=54 unite="(en millions d’euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p054-t368 pages=54 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d’euros)
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
@@ -1728,10 +1704,8 @@ GLISSEMENT VIEILLESSE-TECHNICITE
 
 L’hypothèse retenue dans le cadre de l’élaboration du PLF 2018 est celle d’un GVT solde s’élevant à 111,5 M€ hors CAS pensions correspondant à 0,8 % de la masse salariale. Le GVT positif (240,6 M€ hors CAS Pensions) est compensé pour partie par le différentiel de rémunération entre les personnels sortants et les entrants (GVT négatif pour un montant de -129,1 M€ hors CAS).
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p055-t372 pages=55 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût moyen chargé HCAS › Coût d’entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d’entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1743,10 +1717,8 @@ COÛTS ENTRÉE-SORTIE
 
 Les indices retenus pour les coûts d’entrée et les coûts de sortie sont, respectivement, les indices de recrutement et les indices que détiennent, en moyenne, les personnels sortant à titre définitif (retraite, décès, démission…). Pour les indemnités, la méthode de calcul tient compte des indemnités perçues en moyenne par l’ensemble des personnels. Les taux de cotisations en vigueur sont appliqués. Les coûts globaux sont calculés à partir des plafond d’emplois de chaque catégorie sur l’ensemble des crédits prévus pour 2018 hors prestations sociales .
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p055-t602 pages=55 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2018 | Coût 2018 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1776,20 +1748,16 @@ Les mesures présentées seront susceptibles d'évoluer au regard des décisions
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2017
-
 <!-- tableau id=p057-t191 pages=57 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2017
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2017
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 (RAP 2016) | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 y.c. travaux de fin de gestion postérieurs au RAP 2016 | AE LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | CP LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2017 |
 | --- | --- | --- | --- | --- |
 | 1 312 633 |  | 36 556 726 | 36 944 864 | 924 495 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p057-t311 pages=57 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2018 |  | CP 2019 |  | CP 2020 |  | CP au-delà de 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1801,10 +1769,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2017
 
 Totaux 40 736 143 924 495 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
-
 <!-- tableau id=p057-t535 pages=57 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
 
 | CP 2018 demandés sur AE nouvelles en 2018 / AE 2018 | CP 2019 sur AE nouvelles en 2018 / AE 2018 | CP 2020 sur AE nouvelles en 2018 / AE 2018 | CP au-delà de 2020 sur AE nouvelles en 2018 / AE 2018 |
 | --- | --- | --- | --- |
@@ -1820,10 +1786,8 @@ L’essentiel des consommations sur ce programme s’effectue en AE = CP. Néanm
 
 ACTION N° 01 24,0 %
 
-### Enseignement pré-élémentaire
-
 <!-- tableau id=p058-t222 pages=58 -->
-Enseignement pré-élémentaire
+- **Titre** : Enseignement pré-élémentaire
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1837,7 +1801,7 @@ L’enseignement pré-élémentaire (code de l’éducation, article L. 113-1) c
 <!-- entete-page: PLF 2018 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 59 -->
 
 <!-- tableau id=p059-t123 pages=59 -->
-L’enseignement pré-élémentaire : 2016-2017
+- **Titre** : L’enseignement pré-élémentaire : 2016-2017
 
 |  |  | France métropolitaine | France métropolitaine + DOM (y compris Mayotte) |
 | --- | --- | --- | --- |
@@ -1847,14 +1811,12 @@ L’enseignement pré-élémentaire : 2016-2017
 | › | 5 ans et plus | 697 922 | 731 797 |
 | › | Total | 2 117 028 | 2 216 808 |
 | Nombre d’écoles maternelles |  | 14 007 | 14 462 |
+
+- **Source** : MEN-DEPP Champ : Public, France métropolitaine + DOM y compris Mayotte Le rapport entre les effectifs d’élèves et le nombre d’écoles maternelles doit être apprécié avec prudence car près de 30 % des élèves de pré-élémentaire sont scolarisés dans des écoles primaires (dont les effectifs sont comptabilisés avec les écoles élémentaires).
 <!-- /tableau -->
 
-Source : MEN-DEPP Champ : Public, France métropolitaine + DOM y compris Mayotte Le rapport entre les effectifs d’élèves et le nombre d’écoles maternelles doit être apprécié avec prudence car près de 30 % des élèves de pré-élémentaire sont scolarisés dans des écoles primaires (dont les effectifs sont comptabilisés avec les écoles élémentaires).
-
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p059-t349 pages=59 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1872,10 +1834,8 @@ Frais de déplacement : 140 000 € Cf. coûts synthétiques transversaux.
 
 ACTION N° 02 48,9 %
 
-### Enseignement élémentaire
-
 <!-- tableau id=p059-t610 pages=59 -->
-Enseignement élémentaire
+- **Titre** : Enseignement élémentaire
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1925,10 +1885,8 @@ L’ensemble des dispositifs d’accompagnement destinés à personnaliser les a
 
 - l’accompagnement éducatif dans les écoles de l’éducation prioritaire et dans l’ensemble des écoles des DOM permet de proposer aux élèves qui le souhaitent une aide aux devoirs et aux leçons, un renforcement de la pratique des langues vivantes, des activités culturelles, artistiques ou une pratique sportive.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p061-t632 pages=61 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1967,10 +1925,8 @@ Ces crédits sont destinés à subventionner des associations ou d’autres orga
 
 ACTION N° 03 8,5 %
 
-### Besoins éducatifs particuliers
-
 <!-- tableau id=p063-t164 pages=63 -->
-Besoins éducatifs particuliers
+- **Titre** : Besoins éducatifs particuliers
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2033,10 +1989,8 @@ La mission des enseignants référents de scolarisation est de s’assurer de l�
 <!-- p. 66 -->
 <!-- entete-page: 66 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p066-t156 pages=66 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2053,10 +2007,8 @@ Cf. coûts synthétiques transversaux. Frais de déplacement : 2 990 000 € (pe
 
 ACTION N° 04 3,9 %
 
-### Formation des personnels enseignants
-
 <!-- tableau id=p066-t404 pages=66 -->
-Formation des personnels enseignants
+- **Titre** : Formation des personnels enseignants
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2079,10 +2031,8 @@ Les actions de formation selon des modalités hybrides (sessions en présence et
 
 Pour la formation initiale comme pour la formation continue, la formation ouverte à distance (FOAD) est mise en œuvre grâce à la plate-forme M@gistère tout en s’appuyant sur les ressources offertes par le réseau de création et d’accompagnement des nouvelles offres pédagogiques (CANOPE) et par le Centre national d’enseignement à distance (CNED).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p068-t320 pages=68 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2120,10 +2070,8 @@ Les crédits prévus sur cette action intègrent la priorité en matière de for
 
 ACTION N° 05 8,4 %
 
-### Remplacement
-
 <!-- tableau id=p069-t393 pages=69 -->
-Remplacement
+- **Titre** : Remplacement
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2144,16 +2092,14 @@ Les personnels affectés au remplacement sont principalement des enseignants tit
 | Taux national | 7,97 % | 7,8 % | 7,8 % | 8,0 % | 8,3 % | 8,7 % |
 | › Disparités académiques | 7,00 % | 6,95 % | 6,95 % | 7,0 % | 7,2 % | 7,3 % |
 | › | 11,34 % | 11,81 % | 10,66 % | 11,1 % | 11,2 % | 12,2 % |
-<!-- /tableau -->
 
-Source : MEN – DGESCO Champ : Enseignement public. France métropolitaine + DOM
+- **Source** : MEN – DGESCO Champ : Enseignement public. France métropolitaine + DOM
+<!-- /tableau -->
 
 ACTION N° 06 5,9 %
 
-### Pilotage et encadrement pédagogique
-
 <!-- tableau id=p070-t424 pages=70 -->
-Pilotage et encadrement pédagogique
+- **Titre** : Pilotage et encadrement pédagogique
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2170,10 +2116,8 @@ La diversification des missions des directeurs d’école et l’augmentation de
 <!-- p. 71 -->
 <!-- entete-page: PLF 2018 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 71 -->
 
-### Décharges des directeurs d’école :
-
 <!-- tableau id=p071-t136 pages=71 -->
-Décharges des directeurs d’école :
+- **Titre** : Décharges des directeurs d’école :
 
 |  |  | 2011-2012 | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2182,14 +2126,12 @@ Décharges des directeurs d’école :
 | ›› | Tiers de décharge |  |  |  |  | 5 % | 14 % |
 | ››› | Demi-décharges | 14 % | 14 % | 15 % | 15 % | 15 % | 15 % |
 | ›› | Décharges complètes | 5 % | 5 % | 5 % | 5 % | 6 % | 6 % |
+
+- **Source** : MEN -DGESCO Champ : Enseignement public. France métropolitaine + DOM Ainsi, un allègement ou une décharge renforcée sur le service des activités pédagogiques complémentaires (APC), la mise en place, à la rentrée 2014, d’une décharge « de rentrée scolaire » de 4 jours pour tous les directeurs d’école de 1 à 3 classes (contre 2 jours précédemment), ainsi que les augmentations des décharges, notamment pour les directions d’écoles de 8 et 9 classes, permettent de dégager du temps pour l’exercice des missions de direction. Ces dispositions visent à simplifier le travail administratif et à renforcer l’aide à la direction. Les IEN 1er degré sont des cadres supérieurs placés sous l’autorité du directeur académique des services de l’éducation nationale (DASEN) et ont la responsabilité d'une circonscription. Les inspecteurs chargés d’une circonscription du premier degré ont un rôle majeur dans la mise en œuvre des réformes, au plus près des élèves et des personnels sous l’angle du pilotage pédagogique et éducatif. Ils préparent et exécutent les actes d’administration et de gestion de leur circonscription, en particulier la carte scolaire et la gestion des personnels. Ils veillent à la mise en œuvre de la politique éducative dans les classes et les écoles, évaluent le travail des personnels enseignants, des procédures et des résultats de la politique éducative. Ils inspectent et conseillent les personnels enseignants et s’assurent du respect des objectifs et des programmes nationaux, dans le cadre des cycles d’enseignement. Ils participent à l’animation pédagogique dans les formations initiales, continues et par alternance des personnels de l’éducation nationale, en lien avec l’université. Interlocuteurs institutionnels des parents d’élèves, des élus locaux, ainsi que des responsables des services de l’État impliqués dans les politiques éducatives territoriales, ils contribuent à la mise en œuvre d’une politique de communication et d’information en direction des élus locaux. Ils exercent leurs fonctions dans le cadre du programme de travail académique.
 <!-- /tableau -->
 
-Source : MEN -DGESCO Champ : Enseignement public. France métropolitaine + DOM Ainsi, un allègement ou une décharge renforcée sur le service des activités pédagogiques complémentaires (APC), la mise en place, à la rentrée 2014, d’une décharge « de rentrée scolaire » de 4 jours pour tous les directeurs d’école de 1 à 3 classes (contre 2 jours précédemment), ainsi que les augmentations des décharges, notamment pour les directions d’écoles de 8 et 9 classes, permettent de dégager du temps pour l’exercice des missions de direction. Ces dispositions visent à simplifier le travail administratif et à renforcer l’aide à la direction. Les IEN 1er degré sont des cadres supérieurs placés sous l’autorité du directeur académique des services de l’éducation nationale (DASEN) et ont la responsabilité d'une circonscription. Les inspecteurs chargés d’une circonscription du premier degré ont un rôle majeur dans la mise en œuvre des réformes, au plus près des élèves et des personnels sous l’angle du pilotage pédagogique et éducatif. Ils préparent et exécutent les actes d’administration et de gestion de leur circonscription, en particulier la carte scolaire et la gestion des personnels. Ils veillent à la mise en œuvre de la politique éducative dans les classes et les écoles, évaluent le travail des personnels enseignants, des procédures et des résultats de la politique éducative. Ils inspectent et conseillent les personnels enseignants et s’assurent du respect des objectifs et des programmes nationaux, dans le cadre des cycles d’enseignement. Ils participent à l’animation pédagogique dans les formations initiales, continues et par alternance des personnels de l’éducation nationale, en lien avec l’université. Interlocuteurs institutionnels des parents d’élèves, des élus locaux, ainsi que des responsables des services de l’État impliqués dans les politiques éducatives territoriales, ils contribuent à la mise en œuvre d’une politique de communication et d’information en direction des élus locaux. Ils exercent leurs fonctions dans le cadre du programme de travail académique.
-
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p071-t582 pages=71 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2205,10 +2147,8 @@ Les dépenses regroupent les frais de déplacement des personnels d’inspection
 
 ACTION N° 07 0,4 %
 
-### Personnels en situations diverses
-
 <!-- tableau id=p072-t164 pages=72 -->
-Personnels en situations diverses
+- **Titre** : Personnels en situations diverses
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -2309,10 +2249,8 @@ Tous les établissements, quelles que soient les caractéristiques des territoir
 
 L'optimisation et l'équité dans l'utilisation des moyens nécessitent que tous les élèves bénéficient de l'intégralité des heures d'enseignement auxquelles ils ont droit. Pour limiter les heures d'enseignement non assurées, l'efficacité et l'efficience de la gestion du remplacement sont renforcées et la formation des enseignants est organisée dan s un souci constant d'assurer les enseignements (anticipation des absences pour formation, développement de la formation en dehors des heures d'enseignement et à distance).
 
-### Taux de bacheliers dans une génération
-
 <!-- tableau id=p076-t410 pages=76 -->
-Taux de bacheliers dans une génération
+- **Titre** : Taux de bacheliers dans une génération
 
 | Années › Années 50 | Taux (en %) › ≈ 10 |
 | --- | --- |
@@ -2336,9 +2274,9 @@ Taux de bacheliers dans une génération
 | 2014 | 78,6 |
 | 2015p | 77,9 |
 | 2016p | 78,8 |
-<!-- /tableau -->
 
-Source : MEN-DEPP Champ : public + privé. France métropolitaine jusqu’en 1990, France métropolitaine + DOM hors Mayotte depuis 2000. Données démographiques INSEE : Base recensement de 1999 pour les années antérieures à 2000, enquêtes annuelles de recensement depuis. Les indicateurs des sessions 2012 à 2014 sont recalculés à partir du dernier recensement de l’INSEE (janvier 2015). Les populations de 2013 et 2014 sont encore provisoires et les taux pourront être légèrement modifiés. Le taux 2015 est calculé sur les résultats provisoires de la session de juin 2015.
+- **Source** : MEN-DEPP Champ : public + privé. France métropolitaine jusqu’en 1990, France métropolitaine + DOM hors Mayotte depuis 2000. Données démographiques INSEE : Base recensement de 1999 pour les années antérieures à 2000, enquêtes annuelles de recensement depuis. Les indicateurs des sessions 2012 à 2014 sont recalculés à partir du dernier recensement de l’INSEE (janvier 2015). Les populations de 2013 et 2014 sont encore provisoires et les taux pourront être légèrement modifiés. Le taux 2015 est calculé sur les résultats provisoires de la session de juin 2015.
+<!-- /tableau -->
 
 <!-- p. 77 -->
 <!-- entete-page: PLF 2018 Enseignement scolaire public du second degré PROJET ANNUEL DE PERFORMANCES Programme n° 141 77 -->
@@ -2502,7 +2440,7 @@ Arrêtés – Arrêté du 16 juin 2017 modifiant l'arrêté du 19 mai 2015 relat
 ### Environnement (partenaires / cofinanceurs)
 
 <!-- tableau id=p079-t660 pages=79 -->
-Nombre d’EPLE :
+- **Titre** : Nombre d’EPLE :
 
 | Années | 2002-2003 | 2003-2004 | 2004-2005 | 2005-2006 | 2006-2007 | 2007-2008 | 2008-2009 | 2009-2010 | 2010-2011 | 2011-2012 | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2511,19 +2449,17 @@ Nombre d’EPLE :
 | LEGT | 1 531 | 1 538 | 1 545 | 1 553 | 1 554 | 1563 | 1 567 | 1 571 | 1 576 | 1 584 | 1 587 | 1589 | 1595 | 1600 | 1602 |
 | LP | 1 083 | 1 072 | 1 061 | 1 050 | 1 043 | 1027 | 1 012 | 990 | 973 | 960 | 942 | 924 | 901 | 874 | 860 |
 | Total | 7 862 | 7 873 | 7 886 | 7 903 | 7 915 | 7917 | 7 919 | 7 902 | 7 882 | 7 893 | 7 882 | 7863 | 7854 | 7843 | 7836 |
-<!-- /tableau -->
 
-Source : MEN-DEPP Champ : Public. France métropolitaine + DOM y compris Mayotte depuis 2011
+- **Source** : MEN-DEPP Champ : Public. France métropolitaine + DOM y compris Mayotte depuis 2011
+<!-- /tableau -->
 
 <!-- p. 80 -->
 <!-- entete-page: 80 Enseignement scolaire public du second degré Programme n° 141 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ### Éléments de contexte
 
-### Évolution des effectifs du second degré dans les EPLE (en milliers) :
-
 <!-- tableau id=p080-t166 pages=80 -->
-Évolution des effectifs du second degré dans les EPLE (en milliers) :
+- **Titre** : Évolution des effectifs du second degré dans les EPLE (en milliers) :
 
 | Constats | Constats › 1995 | 2005 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | Prévisions › 2015 | Prévisions › Estimation 2016 rentrée 2017 | Prévisions › Estimation 2016 rentrée 2017 | Prévisions › Estimation rentrée 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2533,14 +2469,12 @@ Source : MEN-DEPP Champ : Public. France métropolitaine + DOM y compris Mayotte
 | Ens. Adapté (y.c. EREA) | 121,6 | 110,5 | 100,2 | 98,1 | 96,9 | 95,9 | 115,9 | 115,3 | 114,3 | 89.2 | 89.1 | 88.1 |
 | Total | 4 606,2 | 4 358,4 | 4 201,0 | 4 213,9 | 4 234,4 | 4 234,7 | 4 311,3 | 4 335,0 | 4 358,4 | 4398.8 | 4398.4 | 4432.5 |
 | Évolution générale en % |  | -1,2 | -0,3 | \+0,3 | \+0,5 | 0 | \+1,8 | \+0,5 | \+0,5 |  |  |  |
+
+- **Source** : MEN-DEPP Champ : Public. France métropolitaine + DOM y compris Mayotte depuis 2011
 <!-- /tableau -->
 
-Source : MEN-DEPP Champ : Public. France métropolitaine + DOM y compris Mayotte depuis 2011
-
-### Les enseignants* dans le programme du second degré public en janvier 2017
-
 <!-- tableau id=p080-t377 pages=80 -->
-Les enseignants* dans le programme du second degré public en janvier 2017
+- **Titre** : Les enseignants* dans le programme du second degré public en janvier 2017
 
 | France métropolitaine et DOM | Collèges (hors SEGPA) | LEGT & post-bac | LP & apprentissage | Besoins éducatifs particuliers | Remplacement | Divers 2nd degré | Total 2nd degré Sans Mayotte | Total 2nd degré avec Mayotte |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2564,10 +2498,8 @@ Les enseignants* dans le programme du second degré public en janvier 2017
 <!-- p. 81 -->
 <!-- entete-page: PLF 2018 Enseignement scolaire public du second degré PROJET ANNUEL DE PERFORMANCES Programme n° 141 81 -->
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p081-t154 pages=81 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -2643,7 +2575,7 @@ La loi du 11 février 2005 pour l’égalité des droits et des chances, la part
 ### Proportion d'élèves maîtrisant, en fin de sixième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun
 
 <!-- tableau id=p083-t533 pages=83 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2688,7 +2620,7 @@ La deuxième réalisation de l'évaluation de fin de 6ème aura lieu en 2021. La
 ### INDICATEUR 1.2 Proportion d'élèves maîtrisant, en fin de troisième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun
 
 <!-- tableau id=p085-t455 pages=85 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2019 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2741,7 +2673,7 @@ Les résultats des évaluations de fin de 3eseront renseignés au RAP 2019, la c
 ### INDICATEUR 1.3 Écart de taux de réussite au diplôme national du brevet (DNB) entre éducation prioritaire (EP) et hors EP
 
 <!-- tableau id=p087-t218 pages=87 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2777,7 +2709,7 @@ Malgré une accentuation des écarts entre éducation prioritaire et hors éduca
 ### INDICATEUR 1.4 Mixité des filles et des garçons dans les formations technologiques et professionnelles
 
 <!-- tableau id=p088-t287 pages=88 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2815,7 +2747,7 @@ Enfin, en filière générale, le maintien d'une proportion conséquente de fill
 ### INDICATEUR 1.5 Taux d'accès au diplôme correspondant des élèves ou apprentis inscrits en première année d'un cycle de formation
 
 <!-- tableau id=p089-t586 pages=89 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2870,7 +2802,7 @@ Les élèves ayant échoué au baccalauréat ont également la possibilité de c
 ### INDICATEUR 1.6 Taux de redoublement
 
 <!-- tableau id=p091-t381 pages=91 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2903,7 +2835,7 @@ Les présentes prévisions 2017 et 2018 et cibles 2020 prennent en compte l’im
 ### INDICATEUR 1.7 Proportion d'élèves entrant en 3ème avec au moins un an de retard
 
 <!-- tableau id=p092-t285 pages=92 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2941,7 +2873,7 @@ Une étude conduite par la Direction de l'évaluation, de la prospective et de l
 ### INDICATEUR 1.8 Scolarisation des élèves du second degré en situation de handicap
 
 <!-- tableau id=p093-t206 pages=93 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3014,7 +2946,7 @@ C’est dans cet objectif que les relations entre l’école, l’entreprise et 
 ### INDICATEUR 2.1 Poursuite d'études des nouveaux bacheliers
 
 <!-- tableau id=p095-t653 pages=95-96 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3104,7 +3036,7 @@ Après avoir fortement augmenté au cours des dernières années, les taux de po
 ### INDICATEUR 2.2 Écarts de pourcentages entre les jeunes en situation d’emploi 7 mois après leur sortie du lycée (hors ceux qui poursuivent des études), selon le diplôme, et les 25-49 ans en situation d'emploi
 
 <!-- tableau id=p097-t684 pages=97 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3179,7 +3111,7 @@ En outre, la pertinence du déploiement des moyens, doit conduire à optimiser l
 ### INDICATEUR 3.1 Nombre d’académies bénéficiant d'une dotation équilibrée parmi les 30 académies
 
 <!-- tableau id=p100-t353 pages=100 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3206,7 +3138,7 @@ Dans une logique d'équité, la répartition des moyens doit conduire à rapproc
 ### INDICATEUR 3.2 Écart de taux d’encadrement au collège entre éducation prioritaire (EP) et hors EP et proportion des enseignants de 5 ans d’ancienneté et plus en EP
 
 <!-- tableau id=p101-t183 pages=101 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3241,7 +3173,7 @@ En conséquence de ces mesures, les prévisions 2018 et la cible 2020 des sous-i
 ### INDICATEUR 3.3 Pourcentage d'heures d'enseignement non assurées (pour indisponibilité des locaux, absence d'enseignants non remplacés)
 
 <!-- tableau id=p102-t170 pages=102 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3272,7 +3204,7 @@ Les deux prévisions 2018 du « pourcentage d’heures d’enseignement non assu
 ### INDICATEUR 3.4 Pourcentage d'heures d'enseignement délivrées devant des groupes de dix élèves ou moins
 
 <!-- tableau id=p102-t685 pages=102 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3313,10 +3245,8 @@ Le principal effort de rationalisation concerne donc les LEGT. Il vise à souten
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p104-t255 pages=104 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -3339,10 +3269,8 @@ Le principal effort de rationalisation concerne donc les LEGT. Il vise à souten
 <!-- p. 105 -->
 <!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement scolaire public du second degré Programme n° 141 105 -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p105-t256 pages=105 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -3367,10 +3295,8 @@ Le principal effort de rationalisation concerne donc les LEGT. Il vise à souten
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p106-t255 pages=106 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -3393,10 +3319,8 @@ Le principal effort de rationalisation concerne donc les LEGT. Il vise à souten
 <!-- p. 107 -->
 <!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement scolaire public du second degré Programme n° 141 107 -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p107-t256 pages=107 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -3419,10 +3343,8 @@ Le principal effort de rationalisation concerne donc les LEGT. Il vise à souten
 <!-- p. 108 -->
 <!-- entete-page: 108 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p108-t237 pages=108 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Demandées pour 2018 | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Demandés pour 2018 |
 | --- | --- | --- | --- | --- |
@@ -3450,10 +3372,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2018 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2018. L'impact des dispositions fiscales de ce dernier sur les recettes 2018 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
-
-<!-- tableau id=p109-t328 pages=109 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
+<!-- tableau id=p109-t328 pages=109 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage pour 2016 | Chiffrage pour 2017 | Chiffrage pour 2018 |
 | --- | --- | --- | --- | --- |
@@ -3471,10 +3392,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p110-t224 pages=110 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3524,7 +3443,7 @@ Mis en place à la rentrée scolaire 2016, prioritairement dans les REP+, pour s
 Au total, ce sont 53 818 957 € qui sont destinés aux EPLE.
 
 <!-- tableau id=p111-t336 pages=111 -->
-Les subventions versées aux EPLE se répartissent ainsi :
+- **Titre** : Les subventions versées aux EPLE se répartissent ainsi :
 
 | Actions | Montant programmé en 2018 dont Parcours d’excellence |
 | --- | --- |
@@ -3549,7 +3468,7 @@ Par ailleurs, les deux accords couvrant la période 2009-2011 signés le 4 déce
 <!-- entete-page: 112 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p112-t143 pages=112 -->
-Le montant de ces contributions au titre du programme 141 pour 2018 est de 606 931 € et se répartit de la façon suivante :
+- **Titre** : Le montant de ces contributions au titre du programme 141 pour 2018 est de 606 931 € et se répartit de la façon suivante :
 
 | Actions | Montant programmé en 2018 |
 | --- | --- |
@@ -3567,7 +3486,7 @@ Le montant de ces contributions au titre du programme 141 pour 2018 est de 606 9
 La dotation globale de fonctionnement versée au territoire de Polynésie française contribue aux dépenses d’éducation et de fonctionnement des établissements d’enseignement publics du second degré (lycées, collèges et centres d’éducation aux technologies appropriées au développement du territoire – CETAD). La convention n° 099 16 du 22 octobre 2016 conclue entre l’État et la Polynésie Française, applicable au 1 er janvier 2017 pour une durée de 10 ans, prévoit que les crédits alloués pour l'année budgétaire en cours sont notifiés par le ministre de l'éducation nationale à la Polynésie Française.
 
 <!-- tableau id=p112-t395 pages=112 -->
-Il est prévu pour 2018 une subvention de 5 544 166 € qui se répartit ainsi :
+- **Titre** : Il est prévu pour 2018 une subvention de 5 544 166 € qui se répartit ainsi :
 
 | Actions | Montant programmé en 2018 |
 | --- | --- |
@@ -3602,10 +3521,8 @@ La dépense prévue à ce titre pour 2018 s’élève à 20 000 000 € en augme
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### MESURES DE TRANSFERTS
-
 <!-- tableau id=p113-t182 pages=113 -->
-MESURES DE TRANSFERTS
+- **Titre** : MESURES DE TRANSFERTS
 
 |  | Crédits › T2 hors CAS Pensions | Crédits › T2 CAS Pensions | Crédits › Total T2 | Crédits › Hors T2 AE | Crédits › Hors T2 CP | Crédits › Total AE | Crédits › Total CP | Emplois › ETPT ministériels | Emplois › ETPT Hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3639,10 +3556,8 @@ Ces mesures correspondent à des ajustements techniques des plafonds d’emplois
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
 <!-- tableau id=p114-t176 pages=114 -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 
 | Catégorie d’emplois | Plafond autorisé pour 2017 (1) | Effet des mesures de périmètre pour 2018 (2) | Effet des mesures de transfert pour 2018 (3) | Effet des corrections techniques pour 2018 (4) | Impact des schémas d’emplois pour 2018 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2017 sur 2018 (7) | dont impact des schémas d'emplois 2018 sur 2018 (8) | Plafond demandé pour 2018 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3657,10 +3572,9 @@ EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 
 Les données figurant dans la colonne « Effet des corrections techniques pour 2018 » correspondent à des ajustements d’emplois répondant à la nécessité d’adapter la structure d’emplois du programme aux besoins du système éducatif.
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p114-t436 pages=114 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p114-t436 pages=114 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3714,10 +3628,8 @@ Compte tenu de l’évolution des postes ouverts aux concours de recrutement des
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p115-t618 pages=115 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2017 ETPT | PLF 2018 ETPT |
 | --- | --- | --- |
@@ -3735,10 +3647,8 @@ La rubrique « Services régionaux » regroupe les effectifs des services décon
 <!-- p. 116 -->
 <!-- entete-page: 116 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p116-t162 pages=116 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | ETPT |
 | --- | --- |
@@ -3758,10 +3668,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Total | 463 644 |
 <!-- /tableau -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p116-t415 pages=116 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2017 | PLF 2018 |
 | --- | --- | --- |
@@ -3830,10 +3738,9 @@ Le montant des dépenses de personnel de ce programme s’élève à 32 609,8 M�
 
 - le montant des autres cotisations (contribution solidarité autonomie, cotisations aux assurances privées, cotisations aux autres organismes sociaux…) s’élève à 175,7 M€.
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p118-t255 pages=118 unite="(en millions d’euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p118-t255 pages=118 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d’euros)
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
@@ -3881,10 +3788,8 @@ L’hypothèse retenue dans le cadre de l’élaboration du PLF 2018 est celle d
 
 Les montants présentés seront susceptibles d'évoluer au regard des décisions qui seront prises par le Gouvernement à l'issue du rendez-vous salarial prévu à l'automne 2017.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p119-t224 pages=119 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût moyen chargé HCAS › Coût d’entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d’entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3900,10 +3805,8 @@ Les indices retenus sont respectivement, pour les coûts d’entrée, les indice
 
 Les coûts globaux sont calculés, à partir des plafonds d'emplois de chaque catégorie, sur l'ensemble des crédits prévus pour 2018 hors prestations sociales et hors dispositif spécifique de l'apprentissage.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p119-t517 pages=119-120 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2018 | Coût 2018 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3936,20 +3839,16 @@ Les mesures présentées seront susceptibles d'évoluer au regard des décisions
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2017
-
 <!-- tableau id=p121-t187 pages=121 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2017
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2017
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 (RAP 2016) | 2 098 929 | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 y.c. travaux de fin de gestion postérieurs au RAP 2016 | AE LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | 211 374 674 | CP LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | 212 258 615 | Évaluation des engagements non couverts par des paiements au 31/12/2017 | 1 214 988 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p121-t311 pages=121 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2018 |  | CP 2019 |  | CP 2020 |  | CP au-delà de 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3961,10 +3860,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2017
 
 Totaux 135 031 200 1 214 988
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
-
 <!-- tableau id=p121-t535 pages=121 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
 
 | CP 2018 demandés sur AE nouvelles en 2018 / AE 2018 | CP 2019 sur AE nouvelles en 2018 / AE 2018 | CP 2020 sur AE nouvelles en 2018 / AE 2018 | CP au-delà de 2020 sur AE nouvelles en 2018 / AE 2018 |
 | --- | --- | --- | --- |
@@ -3980,10 +3877,8 @@ L’essentiel des consommations sur ce programme s’effectue en AE = CP. Néanm
 
 ACTION N° 01 35,4 %
 
-### Enseignement en collège
-
 <!-- tableau id=p122-t222 pages=122 -->
-Enseignement en collège
+- **Titre** : Enseignement en collège
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -4051,10 +3946,8 @@ Les sections d’enseignement général et professionnel adapté (SEGPA) dispens
 
 Enfin, pour renforcer la mixité sociale et territoriale, des secteurs multi-collèges sont créés depuis la rentrée 2016. À la rentrée 2017, plus de 80 projets dans près de la moitié des départements français prennent appui sur des diagnostics territoriaux et sont conçus en partenariat avec les collectivités locales.
 
-### Le collège en 2016-2017
-
 <!-- tableau id=p124-t358 pages=124 -->
-Le collège en 2016-2017
+- **Titre** : Le collège en 2016-2017
 
 |  |  |  |
 | --- | --- | --- |
@@ -4073,14 +3966,12 @@ Le collège en 2016-2017
 | › | entre 200 et 600 élèves | 68,4 % |
 | › | >= 600 élèves | 25,7 % |
 | ›› Nombre d'enseignants devant élèves (titulaires et non titulaires en premier cycle, hors EREA) en ETP |  | 175 019 |
+
+- **Source** : MENESR – DEPP Champ : Enseignement public, France métropolitaine + DOM hors Mayotte
 <!-- /tableau -->
 
-Source : MENESR – DEPP Champ : Enseignement public, France métropolitaine + DOM hors Mayotte
-
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p124-t631 pages=124 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4113,10 +4004,8 @@ Cf. coûts synthétiques transversaux. Polynésie Française : 3 221 993 € Cf.
 
 ACTION N° 02 22,2 %
 
-### Enseignement général et technologique en lycée
-
 <!-- tableau id=p125-t442 pages=125 -->
-Enseignement général et technologique en lycée
+- **Titre** : Enseignement général et technologique en lycée
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -4156,7 +4045,7 @@ Une enveloppe horaire globale est laissée à la libre disposition des établiss
 <!-- /tableau -->
 
 <!-- tableau id=p126-t566 pages=126 -->
-Source : MENESR - DEPP Champ : Enseignement public, France métropolitaine + DOM hors Mayotte, hors EREA Le second cycle général et technologique en 2016-2017
+- **Titre** : Source : MENESR - DEPP Champ : Enseignement public, France métropolitaine + DOM hors Mayotte, hors EREA Le second cycle général et technologique en 2016-2017
 
 |  |  |  |
 | --- | --- | --- |
@@ -4173,17 +4062,15 @@ Source : MENESR - DEPP Champ : Enseignement public, France métropolitaine + DOM
 | › | entre 200 et 600 élèves | 15,9 % |
 | › | > 600 élèves | 82,6 % |
 | ›› Nombre d'enseignants devant élèves (titulaires et non titulaires en second cycle général et technologique) en ETP |  | 94 774 |
-<!-- /tableau -->
 
-Source : MENESR - DEPP Champ : Enseignement public, France métropolitaine + DOM hors Mayotte, hors EREA.
+- **Source** : MENESR - DEPP Champ : Enseignement public, France métropolitaine + DOM hors Mayotte, hors EREA.
+<!-- /tableau -->
 
 <!-- p. 127 -->
 <!-- entete-page: PLF 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 127 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p127-t156 pages=127 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4210,10 +4097,8 @@ Cf. coûts synthétiques transversaux. Polynésie Française : 1 112 392 € Cf.
 
 ACTION N° 03 13,5 %
 
-### Enseignement professionnel sous statut scolaire
-
 <!-- tableau id=p128-t164 pages=128 -->
-Enseignement professionnel sous statut scolaire
+- **Titre** : Enseignement professionnel sous statut scolaire
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -4252,10 +4137,8 @@ Ce dispositif est complété, depuis la rentrée 2016, par un accompagnement ren
 
 Lorsque les élèves ont effectué une partie de leur période de formation dans le cadre d'une mobilité dans un État membre de l'Union européenne, de l'Espace économique européen ou de l'Association européenne de libre échange, et qu'ils ont satisfait à l'évaluation de l'unité facultative mobilité, l'attestation EUROMOBIPRO, expérimentée depuis 2015, est jointe au diplôme du baccalauréat professionnel.
 
-### Le second cycle professionnel en 2016-2017 :
-
 <!-- tableau id=p129-t440 pages=129 -->
-Le second cycle professionnel en 2016-2017 :
+- **Titre** : Le second cycle professionnel en 2016-2017 :
 
 |  |  |  |
 | --- | --- | --- |
@@ -4281,17 +4164,15 @@ Le second cycle professionnel en 2016-2017 :
 | › | entre 300 et 700 élèves | 64 % |
 | › | > 700 élèves | 7,4 % |
 | ›› Nombre d'enseignants devant élèves (titulaires et non titulaires en second cycle professionnel) en ETP |  | 60 967 |
-<!-- /tableau -->
 
-Sources : MENESR - DEPP Champ : Enseignement public, France métropolitaine + DOM hors Mayotte, hors EREA
+- **Source** : MENESR - DEPP Champ : Enseignement public, France métropolitaine + DOM hors Mayotte, hors EREA
+<!-- /tableau -->
 
 <!-- p. 130 -->
 <!-- entete-page: 130 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p130-t156 pages=130 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4319,10 +4200,8 @@ Cf. coûts synthétiques transversaux. Polynésie Française : 982 541 € Cf. c
 
 ACTION N° 04 0,0 %
 
-### Apprentissage
-
 <!-- tableau id=p130-t597 pages=130 -->
-Apprentissage
+- **Titre** : Apprentissage
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -4363,7 +4242,7 @@ Nombre de jeunes suivant une formation dans un centre de formation d’apprentis
 Répartition des apprentis en apprentissage public sous tutelle de l’éducation nationale
 
 <!-- tableau id=p132-t198 pages=132 -->
-par type de formations suivies (en % – hors UFA)
+- **Titre** : par type de formations suivies (en % – hors UFA)
 
 |  | 2003-2004 | 2004-2005 | 2005-2006 | 2006-2007 | 2007-2008 | 2008-2009 | 2009-2010 | 2010-2011 | 2011-2012 | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4377,14 +4256,12 @@ par type de formations suivies (en % – hors UFA)
 | BTS | 7,85 | 8,84 | 11,8 | 13,95 | 15,72 | 17,22 | 18,86 | 20,89 | 23,34 | 27,16 | 26,14 | 26,79 | 28,38 |
 | DUT et autres diplômes de niveau III | 0,32 | 0,32 | 0,22 | 0,21 | 0,51 | 0,91 | 0,76 | 0,91 | 1,46 | 1,57 | 1,46 | 1,49 | 1,77 |
 | Total niveau III | 8,17 | 9,16 | 12,02 | 14,16 | 16,23 | 18,13 | 19,63 | 21,81 | 24,80 | 28,73 | 27,60 | 28,28 | 30,15 |
+
+- **Source** : SIFA, MENESR-DEPPA1. Champ : Enseignement public, France métropolitaine + DOM
 <!-- /tableau -->
 
-Source : SIFA, MENESR-DEPPA1. Champ : Enseignement public, France métropolitaine + DOM
-
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p132-t459 pages=132 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4405,10 +4282,8 @@ L’apprentissage étant décentralisé, l’État n’intervient plus, depuis l
 
 ACTION N° 05 6,5 %
 
-### Enseignement post-baccalauréat en lycée
-
 <!-- tableau id=p133-t164 pages=133 -->
-Enseignement post-baccalauréat en lycée
+- **Titre** : Enseignement post-baccalauréat en lycée
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -4432,7 +4307,7 @@ La loi du 22 juillet 2013 relative à l’enseignement supérieur et à la reche
 Effectifs d’étudiants en cursus post-baccalauréat dans les lycées publics
 
 <!-- tableau id=p134-t148 pages=134 -->
-sous tutelle du ministère chargé de l’éducation nationale
+- **Titre** : sous tutelle du ministère chargé de l’éducation nationale
 
 | Années scolaires | + | 2006-2007 | 2007-2008 | 2008-2009 | 2009-2010 | 2010-2011 | 2011-2012 | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4444,10 +4319,8 @@ sous tutelle du ministère chargé de l’éducation nationale
 
 (1) Sections préparant aux BTS en 1 an, BTS en 2 ans, BTS et DTS en 3 ans et aux DCESF, DMA et classes de mise à niveau. (2) DCG et DSCG, DNTS, DSAA, préparations diverses post bac, formations complémentaires diplômantes post-niveaux III et IV. Source : MENESR – DGESIP - DGRI – SIES A2-1 Champ : Enseignement public, France métropolitaine + DOM, y compris Mayotte depuis la rentrée 2011
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p134-t346 pages=134 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4465,10 +4338,8 @@ Cf. coûts synthétiques transversaux. Polynésie Française : 227 240 € Cf. c
 
 ACTION N° 06 3,7 %
 
-### Besoins éducatifs particuliers
-
 <!-- tableau id=p134-t672 pages=134 -->
-Besoins éducatifs particuliers
+- **Titre** : Besoins éducatifs particuliers
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -4509,7 +4380,7 @@ Ces dispositifs permettent un accueil temporaire adapté et ont pour objectif de
 - Les élèves allophones nouvellement arrivés (EANA) sont inscrits dans les classes du cursus ordinaire et sont parallèlement rattachés à une « unité pédagogique pour élèves allophones arrivants » (UPE2A). L’objectif est d’amener chaque enfant à un usage de la langue française compatible avec les exigences des apprentissages en milieu scolaire et de réaliser son insertion dans le cursus normal.
 
 <!-- tableau id=p136-t290 pages=136 -->
-Scolarisation des élèves allophones dans le second degré
+- **Titre** : Scolarisation des élèves allophones dans le second degré
 
 |  | 2006-2007 | 2007-2008 | 2008-2009 | 2009-2010 | 2010-2011 | 2011-2012 | 2012-2013 | 2013-2014* | 2014-2015 | 2015-2016** | 2016-2017** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4544,16 +4415,16 @@ Les outils numériques proposent des réponses personnalisées et efficaces aux 
 La mission des enseignants référents de scolarisation est de s’assurer de l’effectivité de la mise en œuvre du PPS et d’en évaluer les effets. Le nombre de postes (en ETP) d’enseignants référents de scolarisation s’élève à la rentrée 2016 à 1 657 (1 580 du premier degré et 77 du second degré), soit une progression de 53 % depuis 2006 (1 082 à la rentrée 2006).
 
 <!-- tableau id=p137-t402 pages=137 -->
-Effectifs d’élèves handicapés scolarisés dans le second degré (public)
+- **Titre** : Effectifs d’élèves handicapés scolarisés dans le second degré (public)
 
 | Mode de scolarisation | 2006-2007 | 2007-2008 | 2008-2009 | 2009-2010 | 2010-2011 | 2011-2012 | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 | évolution 2006-2007 à 2016-2017 › effectifs | évolution 2006-2007 à 2016-2017 › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Classe ordinaire | 17 546 | 26 303 | 32 028 | 36 488 | 41 854 | 46 765 | 51 791 | 55 769 | 61 385 | 66 714 | 72 246 | 54 700 | 312 % |
 | ULIS | 7 798 | 10 517 | 13 116 | 15 440 | 18 093 | 20 742 | 23 195 | 26 101 | 29 223 | 32 222 | 34 543 | 26 745 | 343 % |
 | Total 2d degré | 25 344 | 36 820 | 45 144 | 51 928 | 59 947 | 67 507 | 74 986 | 81 870 | 90 608 | 98 936 | 106 789 | 81 445 | 321 % |
-<!-- /tableau -->
 
-Source : DEPP Champ : Enseignement public, France métropolitaine + DOM Les élèves en situation de handicap peuvent bénéficier d’une aide humaine (cf. circulaire n°2017-084 du 3 mai 2017 sur les missions et les activités de ces personnels), la présence d’un accompagnement pouvant constituer, dans de nombreux cas, un facteur de réussite du parcours scolaire. Le financement de ce dispositif relève du programme 230 "Vie de l'élève". Les problématiques et pédagogies spécifiques adaptées aux élèves à besoins éducatifs particuliers constituent une des composantes essentielles de la formation initiale et continue des enseignants. Elles font partie du cursus de formation des écoles supérieures du professorat de l’éducation (ESPE).
+- **Source** : DEPP Champ : Enseignement public, France métropolitaine + DOM Les élèves en situation de handicap peuvent bénéficier d’une aide humaine (cf. circulaire n°2017-084 du 3 mai 2017 sur les missions et les activités de ces personnels), la présence d’un accompagnement pouvant constituer, dans de nombreux cas, un facteur de réussite du parcours scolaire. Le financement de ce dispositif relève du programme 230 "Vie de l'élève". Les problématiques et pédagogies spécifiques adaptées aux élèves à besoins éducatifs particuliers constituent une des composantes essentielles de la formation initiale et continue des enseignants. Elles font partie du cursus de formation des écoles supérieures du professorat de l’éducation (ESPE).
+<!-- /tableau -->
 
 L’arrêté du 27 août 2013 fixant le cadre national des formations dispensées au sein des masters « métiers de l’enseignement, de l’éducation et de la formation » (MEEF) précise dans son article 2 que « la formation aux métiers du professorat et de l’éducation vise l’acquisition des compétences nécessaires à leur exercice. Elle comprend un tronc commun de formation proposé à tous les étudiants se destinant aux métiers de l’enseignement, de l’éducation et de la formation, portant notamment sur les domaines suivants : gestes professionnels liés aux situations d’apprentissage, dont la conduite de classe et la prévention des violences scolaires, la prise en compte de la diversité des publics et en particulier des élèves en situation de handicap, les méthodes de différenciation pédagogique et de soutien aux élèves en difficulté. » Afin d’harmoniser la formation professionnelle des enseignants spécialisés (certificat d’aptitude professionnelle pour les aides spécialisées, les enseignements adaptés et la scolarisation des élèves en situation de handicap (CAPA-SH) et du certificat complémentaire pour les enseignements adaptés et la scolarisation des élèves en situation de handicap (2CA-SH), la certification professionnelle conduit maintenant au certificat d’aptitude professionnelle aux pratiques de l’éducation inclusive (CAPPEI) régi par le décret du 10 février 2017 relatif à la certification d’aptitude professionnelle aux pratiques de l’éducation inclusive et à la formation professionnelle spécialisée.
 
@@ -4566,10 +4437,8 @@ En 2016, 79 714 jeunes malades ou en situation de handicap ont été accueillis 
 
 Pour éviter des ruptures de scolarité, l’élève qui suit un enseignement à domicile peut bénéficier de l’intervention d’un enseignant dans le cadre du service d’assistance pédagogique à domicile (SAPAD). Lorsqu'un élève est temporairement empêché de suivre une scolarité en établissement solaire pour des raisons de santé, il peut bénéficier d'un service de soutien pédagogique gratuit, même après ses 16 ans.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p138-t376 pages=138 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4583,10 +4452,8 @@ DEPENSES D’INTERVENTION Dispositifs relais : 5 710 419 € Ce montant, qui rec
 
 ACTION N° 07 0,2 %
 
-### Aide à l'insertion professionnelle
-
 <!-- tableau id=p138-t670 pages=138 -->
-Aide à l'insertion professionnelle
+- **Titre** : Aide à l'insertion professionnelle
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -4620,10 +4487,8 @@ Ce dispositif de remédiation s’appuie sur :
 
 - les réseaux FOQUALE, qui rassemblent les établissements et dispositifs susceptibles de conduire les jeunes « décrocheurs » vers un retour en formation initiale sous statut scolaire (modules « SAS » MLDS, structures de retour à l’école, clauses sociales de formation, actions de formation combinées avec le service civique). Dans le cadre de la stratégie Europe 2020 qui vise une « croissance intelligente, durable et inclusive » et face aux enjeux d’évolution des métiers et d’élévation du niveau de formation et de qualification des jeunes, le développement des relations école – entreprise permet d’améliorer l’accès des jeunes au marché du travail. Notamment, l’association « réseau national des entreprises au service de l’égalité des chances dans l’éducation » contribue à la préparation des jeunes de l’éducation prioritaire et de milieu rural à la vie professionnelle et à leur insertion dans l’emploi, au renforcement des actions conduites par les entreprises en faveur de l’éducation, de l’orientation et de l’insertion de ces jeunes et à la mobilisation des entreprises dans une démarche citoyenne au profit de ce public. Les 78 campus des métiers et des qualifications regroupent des acteurs de la formation professionnelle autour d’une activité à enjeu économique national ou régional porté par la collectivité et les entreprises, et facilitent l’insertion des jeunes dans l’emploi. Ils contribuent à soutenir, par la formation, les politiques territoriales de développement économique et social.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p140-t542 pages=140 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4650,10 +4515,8 @@ L’association « Réseau national des entreprises au service de l’égalité 
 
 ACTION N° 08 1,0 %
 
-### Information et orientation
-
 <!-- tableau id=p141-t368 pages=141 -->
-Information et orientation
+- **Titre** : Information et orientation
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -4668,10 +4531,8 @@ Sur le terrain, la multiplicité des opérateurs et des procédures a nécessit�
 <!-- p. 143 -->
 <!-- entete-page: PLF 2018 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 143 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p143-t280 pages=143 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4684,10 +4545,8 @@ DEPENSES DE FONTIONNEMENT Frais de déplacement (personnels d’orientation) : 1
 
 ACTION N° 09 0,4 %
 
-### Formation continue des adultes et validation des acquis de l'expérience
-
 <!-- tableau id=p143-t490 pages=143 -->
-Formation continue des adultes et validation des acquis de l'expérience
+- **Titre** : Formation continue des adultes et validation des acquis de l'expérience
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -4702,10 +4561,8 @@ La loi n° 2014-288 du 5 mars 2014 relative à la formation professionnelle, à 
 
 Les groupements d’établissements (Greta) organisent des formations pour adultes. Les Greta, qui rassemblent des collèges, lycées et lycées professionnels, sont chargés d’une mission de service public de formation continue d’adultes. Ils accueillent chaque année plus d’un demi-million de stagiaires, salariés, demandeurs d’emploi et personnes à titre individuel. Il est possible d’y préparer un diplôme du CAP au BTS, ou un simple module de formation. L’action des Greta s’inscrit dans le cadre d’orientations et de plans académiques de développement élaborés et animés par les délégués académiques en charge de la formation continue (30 DAFCO ou DAFPIC). Les Greta s’appuient sur les ressources en équipement et en personnel des établissements supports qui mutualisent leurs moyens pour accueillir et orienter le public salarié ou demandeur d’emploi, l’accompagner à définir un projet et un parcours de qualification, et pour mettre en place une offre de formation adaptée à l’économie locale. Les formations proposées sont collectives ou individualisées, conçues sur mesure et de durées variables en fonction des objectifs poursuivis. Elles peuvent se dérouler en alternance avec des périodes de travail en entreprise. Le réseau des Greta est engagé dans le dispositif « cléA » qui vise l'acquisition d'un « socle de connaissances et de compétences professionnelles » et dans le développement d'une offre de formation appuyée sur les blocs de compétences, pour favoriser l'accès progressif à la certification, en lien avec le déploiement du compte personnel de formation. Le décret n°2017-239 du 24 février 2017 a créé le label qualité « Eduform ». L’obtention du label garantit la conformité de l’ensemble des prestations de formation continue et d'évaluation certificative des adultes au référentiel de bonnes pratiques élaboré avec le concours de l’AFNOR : le référentiel BP X50-762. Le label qualité « Eduform » se substitue aux anciens labels qualité GretaPlus et VAE+ et est attribué pour une période de trois ans par décision du ministre chargé de l'éducation nationale sur proposition d'une commission nationale de labellisation.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p144-t490 pages=144 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4726,10 +4583,8 @@ Les établissements participant à la formation tout au long de la vie, fédère
 
 ACTION N° 10 2,1 %
 
-### Formation des personnels enseignants et d'orientation
-
 <!-- tableau id=p145-t164 pages=145 -->
-Formation des personnels enseignants et d'orientation
+- **Titre** : Formation des personnels enseignants et d'orientation
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -4760,10 +4615,8 @@ Elle est également une réponse aux questions et aux situations d'enseignement 
 
 Pour la formation initiale comme pour la formation continue, la formation ouverte à distance (FOAD) est mise en œuvre grâce à la plateforme M@gistère tout en s’appuyant sur les ressources offertes par le réseau de création et d’accompagnement des nouvelles offres pédagogiques (CANOPE) et par le Centre national d’enseignement à distance (CNED).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p146-t620 pages=146 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4791,10 +4644,8 @@ Les crédits de cette action, soit 36 800 000 €, (hors rémunération des inte
 
 ACTION N° 11 4,5 %
 
-### Remplacement
-
 <!-- tableau id=p147-t388 pages=147 -->
-Remplacement
+- **Titre** : Remplacement
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -4815,10 +4666,8 @@ Les moyens correspondants sont inclus dans les dotations académiques. L’indem
 
 ACTION N° 12 10,2 %
 
-### Pilotage, administration et encadrement pédagogique
-
 <!-- tableau id=p148-t269 pages=148 -->
-Pilotage, administration et encadrement pédagogique
+- **Titre** : Pilotage, administration et encadrement pédagogique
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -4860,7 +4709,7 @@ Ils évaluent le travail des personnels enseignants d’éducation et d’orient
 Par ailleurs, ils peuvent se voir confier des missions particulières ou d’expertise, par le recteur d’académie, pour une durée déterminée, dans le cadre départemental ou académique. Ils peuvent être amenés à conseiller les chefs d’établissement à la demande du recteur. Les IEN chargés de l’information et de l’orientation (IEN-IO) exercent principalement leur fonction sous l’autorité du directeur académique des services de l’éducation nationale (DA-SEN). Les IEN de l’enseignement technique et de l’enseignement général (IEN ET-EG) exercent leur fonction dans le cadre d’une académie sous l’autorité du recteur. Les IA-IPR travaillent en relation fonctionnelle avec l'inspection générale de l'Éducation nationale, ainsi qu'avec l'inspection générale de l'administration de l'Éducation nationale et de la recherche.
 
 <!-- tableau id=p149-t320 pages=149 -->
-Potentiel de pilotage
+- **Titre** : Potentiel de pilotage
 
 |  | 2006-2007 | 2007-2008 | 2008-2009 | 2009-2010 | 2010-2011 | 2011-2012 | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4868,14 +4717,12 @@ Potentiel de pilotage
 | Nb d’IEN (ET et EG) | 553 | 555 | 542 | 547 | 535 | 532 | 537 | 531 | 518 | 488 | 535 |
 | Nb d’IEN IO | 109 | 110 | 104 | 99 | 100 | 105 | 108 | 104 | 108 | 114 | 104 |
 | TOTAL | 1 785 | 1 797 | 1 805 | 1 813 | 1 835 | 1 820 | 1 800 | 1 809 | 1 827 | 1 814 | 1 802 |
+
+- **Source** : MENESR - DEPP Champ : Enseignement public. France métropolitaine + DOM hors Mayotte
 <!-- /tableau -->
 
-Source : MENESR - DEPP Champ : Enseignement public. France métropolitaine + DOM hors Mayotte
-
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p149-t481 pages=149 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4888,10 +4735,8 @@ DEPENSES DE FONCTIONNEMENT Frais de déplacement (personnels d’inspection) : 6
 
 ACTION N° 13 0,3 %
 
-### Personnels en situations diverses
-
 <!-- tableau id=p149-t691 pages=149 -->
-Personnels en situations diverses
+- **Titre** : Personnels en situations diverses
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -5098,7 +4943,7 @@ Code de l’éducation (livre V principalement) – Loi n° 98-657 du 29 juillet
 Ce programme est placé sous la responsabilité du directeur général de l’enseignement scolaire. Sa mise en œuvre est fortement déconcentrée au niveau académique, sous l’autorité des recteurs, qui peuvent en confier certains segments aux directeurs académiques des services de l’éducation nationale (DASEN). Cette déconcentration conduit à la fixation d’objectifs académiques. La répartition des moyens entre les académies est établie sur critères : effectifs d’élèves, dont élèves en réseaux d'éducation prioritaire (REP+ et REP), nombre et nature des établissements, dont internats de la réussite et internats-relais. Elle s’accompagne de la définition d’un budget opérationnel de programme (BOP) par académie constitué d’unités opérationnelles au niveau académique ou départemental. Au sein de chaque académie, les établissements publics locaux d’enseignement (EPLE) constituent un échelon important de mise en œuvre de ce programme. Contexte
 
 <!-- tableau id=p156-t325 pages=156 -->
-Les personnels d'éducation (personnes physiques) :
+- **Titre** : Les personnels d'éducation (personnes physiques) :
 
 |  | 2008-2009 | 2009-2010 | 2010-2011 | 2011-2012 | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5106,18 +4951,18 @@ Les personnels d'éducation (personnes physiques) :
 | Assistants d'éducation (hors AVS-I) | 67 538 | 68 949 | 68 321 | 68 821 | 73 625 | 72 650 | 73 887 | 74 494 |
 | Maîtres d'internat – surveillants d'externat | 1 943 | 375 | 51 | 66 | 55 | 52 | 49 | 49 |
 | TOTAL | 81 300 | 80 874 | 79 753 | 80 152 | 84 946 | 84 039 | 85 596 | 86 277 |
-<!-- /tableau -->
 
-Source : MEN-DEPP-DGESCO. Champ : enseignement public, France métropolitaine et DOM, avec Mayotte depuis 2011-2012. Titulaires des corps concernés (hors contractuels et personnels faisant fonction de CPE) au mois de janvier. Les personnels de santé (personnes physiques) :
+- **Source** : MEN-DEPP-DGESCO. Champ : enseignement public, France métropolitaine et DOM, avec Mayotte depuis 2011-2012. Titulaires des corps concernés (hors contractuels et personnels faisant fonction de CPE) au mois de janvier. Les personnels de santé (personnes physiques) :
+<!-- /tableau -->
 
 <!-- tableau id=p156-t483 pages=156 -->
 |  | 2007-2008 | 2008-2009 | 2009-2010 | 2010-2011 | 2011-2012 | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Médecins | 1 292 | 1 267 | 1 242 | 1 201 | 1 133 | 1 113 | 1 120 | 1 084 | 1 031 |
 | Personnels infirmiers | 6 622 | 6 874 | 7 148 | 7 396 | 7 335 | 7 462 | 7457 | 7 507 | 7 582 |
-<!-- /tableau -->
 
-Source : MEN-DEPP. Champ : enseignement public. France métropolitaine et DOM, avec Mayotte depuis 2011-2012. Titulaires des corps concernés (hors contractuels et personnels rémunérés à la vacation) au mois de janvier.
+- **Source** : MEN-DEPP. Champ : enseignement public. France métropolitaine et DOM, avec Mayotte depuis 2011-2012. Titulaires des corps concernés (hors contractuels et personnels rémunérés à la vacation) au mois de janvier.
+<!-- /tableau -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5164,7 +5009,7 @@ L’école doit accomplir sa mission dans un climat de sérénité, favorable au
 ### INDICATEUR 1.1 Taux d’absentéisme des élèves
 
 <!-- tableau id=p158-t171 pages=158 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5199,7 +5044,7 @@ Au collège, la prévision pour 2017 est revue à la hausse (3 % au lieu de 2 %)
 ### INDICATEUR 1.2 Proportion d’actes de violence grave signalés
 
 <!-- tableau id=p159-t330 pages=159 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5238,7 +5083,7 @@ Les autres parcours éducatifs (d’éducation artistique et culturelle, de sant
 ### INDICATEUR 1.3 Taux de participation des lycéens aux élections des "Conseils des délégués pour la vie lycéenne" (CVL)
 
 <!-- tableau id=p160-t444 pages=160 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5284,7 +5129,7 @@ Dans le domaine de la santé et de la qualité de vie, l’école n’est pas se
 ### INDICATEUR 2.1 Proportion d’élèves des écoles en éducation prioritaire ayant bénéficié d’une visite médicale dans leur 6ème année
 
 <!-- tableau id=p162-t415 pages=162 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5314,7 +5159,7 @@ Les prévisions pour 2018 et les cibles pour 2020 du nouvel indicateur 2.1 sont 
 ### INDICATEUR 2.2 Qualité de vie perçue des élèves de troisième
 
 <!-- tableau id=p163-t221 pages=163 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5360,7 +5205,7 @@ Les prévisions pour 2018 et les cibles pour 2020 des différents sous-indicateu
 ### INDICATEUR 2.3 Taux de couverture des prescriptions des commissions des droits et de l’autonomie des personnes handicapées pour la scolarisation des élèves en situation de handicap
 
 <!-- tableau id=p164-t494 pages=164 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5408,10 +5253,8 @@ La mise à disposition de matériel pédagogique adapté, après avis de la CDAP
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p166-t255 pages=166 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -5424,10 +5267,8 @@ La mise à disposition de matériel pédagogique adapté, après avis de la CDAP
 | Total | 2 501 653 132 | 54 841 006 | 2 856 669 880 | 5 413 164 018 | 2 000 000 |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p166-t472 pages=166 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -5445,10 +5286,8 @@ La mise à disposition de matériel pédagogique adapté, après avis de la CDAP
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p167-t255 pages=167 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -5461,10 +5300,8 @@ La mise à disposition de matériel pédagogique adapté, après avis de la CDAP
 | Total | 2 059 769 565 | 53 091 500 | 2 961 177 321 | 5 074 038 386 | 3 000 000 |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p167-t472 pages=167 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -5480,10 +5317,8 @@ La mise à disposition de matériel pédagogique adapté, après avis de la CDAP
 <!-- p. 168 -->
 <!-- entete-page: 168 Vie de l'élève Programme n° 230 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p168-t237 pages=168 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Demandées pour 2018 | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Demandés pour 2018 |
 | --- | --- | --- | --- | --- |
@@ -5512,10 +5347,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2018 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2018. L'impact des dispositions fiscales de ce dernier sur les recettes 2018 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p169-t352 pages=169 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p169-t352 pages=169 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage pour 2016 | Chiffrage pour 2017 | Chiffrage pour 2018 |
 | --- | --- | --- | --- | --- |
@@ -5523,10 +5357,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 | Coût total des dépenses fiscales4 |  | 170 | 173 | 180 |
 <!-- /tableau -->
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p169-t508 pages=169 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p169-t508 pages=169 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage pour 2016 | Chiffrage pour 2017 | Chiffrage pour 2018 |
 | --- | --- | --- | --- | --- |
@@ -5543,10 +5376,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p170-t224 pages=170 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5577,10 +5408,8 @@ Une dotation de 5 100 000 € est prévue en 2018 au titre de la prise en charge
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### MESURES DE TRANSFERTS
-
 <!-- tableau id=p170-t715 pages=170 -->
-MESURES DE TRANSFERTS
+- **Titre** : MESURES DE TRANSFERTS
 
 |  | Crédits › T2 hors CAS Pensions | Crédits › T2 CAS Pensions | Crédits › Total T2 | Crédits › Hors T2 AE | Crédits › Hors T2 CP | Crédits › Total AE | Crédits › Total CP | Emplois › ETPT ministériels | Emplois › ETPT Hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5596,10 +5425,8 @@ Concernant le hors titre 2, une mesure de transfert de -130 000 € est interven
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
 <!-- tableau id=p171-t239 pages=171 -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 
 | Catégorie d’emplois | Plafond autorisé pour 2017 (1) | Effet des mesures de périmètre pour 2018 (2) | Effet des mesures de transfert pour 2018 (3) | Effet des corrections techniques pour 2018 (4) | Impact des schémas d’emplois pour 2018 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2017 sur 2018 (7) | dont impact des schémas d'emplois 2018 sur 2018 (8) | Plafond demandé pour 2018 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5613,10 +5440,9 @@ EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 
 La mesure de périmètre de 6 400 ETPT  effectuée sur la catégorie « personnels d’accompagnement et de suivi des élèves » concerne les personnels accompagnants d’élèves en situation de handicap sous contrats uniques d'insertion (CUI) et contrats d'accompagnement dans l'emploi (CAE). Elle traduit la transformation de ces contrats en contrats d’accompagnement d’élèves en situation de handicap (AESH) à hauteur de 6 400 ETP à la rentrée 2017 et autant à la rentrée 2018. En effet les contrats d’AESH sont pris en charge sur le titre 2 et décomptent du plafond d’emplois contrairement aux contrats CUI-CAE imputés hors titre 2 sur ce même programme.
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p171-t525 pages=171 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p171-t525 pages=171 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5668,10 +5494,8 @@ Les effectifs sont stables à la rentrée scolaire 2018.
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p172-t670 pages=172 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2017 ETPT | PLF 2018 ETPT |
 | --- | --- | --- |
@@ -5691,10 +5515,8 @@ Par convention, la rubrique « Services régionaux » regroupe les effectifs des
 
 Par convention, les personnels de ce programme affectés dans les établissements scolaires – qui ne font pas partie des opérateurs de L’État – sont comptabilisés parmi les effectifs affectés en service déconcentré.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p173-t188 pages=173 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | ETPT |
 | --- | --- |
@@ -5706,10 +5528,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Total | 55 598 |
 <!-- /tableau -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p173-t339 pages=173 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2017 | PLF 2018 |
 | --- | --- | --- |
@@ -5780,10 +5600,9 @@ Le montant des dépenses de personnel de ce programme s’élève à 2 501,7 M�
 <!-- p. 175 -->
 <!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 175 -->
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p175-t140 pages=175 unite="(en millions d’euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p175-t140 pages=175 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d’euros)
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
@@ -5825,10 +5644,8 @@ La ligne « Autres variations des dépenses de personnel » correspond essentiel
 
 Les montants présentés seront susceptibles d'évoluer au regard des décisions qui seront prises par le Gouvernement à l'issue du rendez-vous salarial prévu à l'automne 2017.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p176-t188 pages=176 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût moyen chargé HCAS › Coût d’entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d’entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5839,10 +5656,8 @@ COÛTS ENTRÉE-SORTIE
 
 Les indices retenus sont respectivement, pour les coûts d’entrée, les indices de recrutement et, pour les coûts de sortie, les indices que détiennent, en moyenne, les personnels sortant à titre définitif (retraite, décès, démission…) Pour les indemnités, la méthode de calcul tient compte des indemnités perçues en moyenne par l’ensemble des personnels. Les taux de cotisations en vigueur sont appliqués. Les coûts globaux sont calculés à partir des plafond d’emplois de chaque catégorie sur l’ensemble des crédits prévus pour 2018 hors prestations sociales.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p176-t422 pages=176 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2018 | Coût 2018 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5864,10 +5679,9 @@ Les mesures présentées seront susceptibles d'évoluer au regard des décisions
 <!-- p. 177 -->
 <!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 177 -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p177-t168 pages=177 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p177-t168 pages=177 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2018 | CP PLF 2018 |
 | --- | --- | --- |
@@ -5886,10 +5700,8 @@ Les crédits transférés à l’Agence de services et de paiement (ASP), soit 4
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2017
-
 <!-- tableau id=p178-t191 pages=178 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2017
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2017
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 (RAP 2016) |  | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 y.c. travaux de fin de gestion postérieurs au RAP 2016 | AE LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | CP LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -5907,10 +5719,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2017
 | Totaux |  | 2 913 510 886 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
-
 <!-- tableau id=p178-t535 pages=178 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
 
 | CP 2018 demandés sur AE nouvelles en 2018 / AE 2018 | CP 2019 sur AE nouvelles en 2018 / AE 2018 | CP 2020 sur AE nouvelles en 2018 / AE 2018 | CP au-delà de 2020 sur AE nouvelles en 2018 / AE 2018 |
 | --- | --- | --- | --- |
@@ -5926,10 +5736,8 @@ L’essentiel des consommations sur ce programme s’effectue en AE=CP. Néanmoi
 
 ACTION N° 01 45,9 %
 
-### Vie scolaire et éducation à la responsabilité
-
 <!-- tableau id=p179-t222 pages=179 -->
-Vie scolaire et éducation à la responsabilité
+- **Titre** : Vie scolaire et éducation à la responsabilité
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -5942,10 +5750,8 @@ Au sein des établissements du second degré, les conseillers principaux d’éd
 <!-- p. 180 -->
 <!-- entete-page: 180 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p180-t440 pages=180 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6032,10 +5838,8 @@ S’agissant du hors titre 2, la prévision correspond aux crédits attendus de 
 
 ACTION N° 02 9,4 %
 
-### Santé scolaire
-
 <!-- tableau id=p182-t387 pages=182 -->
-Santé scolaire
+- **Titre** : Santé scolaire
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6060,10 +5864,8 @@ L’école a des responsabilités importantes en matière de santé, considéré
 
 - documents relatifs à la prévention des conduites addictives. Pour assurer la mise en œuvre de ces orientations, 100 emplois d’infirmiers et 5 emplois de médecins ont été créés à la rentrée 2017, s’ajoutant aux 140 emplois créés depuis la rentrée 2014 (20 emplois de médecins et 120 d’infirmiers).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p183-t444 pages=183 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6092,10 +5894,8 @@ En 2018, il est prévu de verser une subvention aux collectivités territoriales
 
 ACTION N° 03 21,5 %
 
-### Inclusion scolaire des élèves en situation de handicap
-
 <!-- tableau id=p184-t195 pages=184 -->
-Inclusion scolaire des élèves en situation de handicap
+- **Titre** : Inclusion scolaire des élèves en situation de handicap
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6112,10 +5912,8 @@ Afin d’accompagner l’augmentation du nombre d’élèves en situation de han
 <!-- p. 185 -->
 <!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 185 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p185-t700 pages=185 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6173,10 +5971,8 @@ Le MEN cofinance, avec le ministère chargé de l’emploi, les contrats aidés 
 
 ACTION N° 04 16,3 %
 
-### Action sociale
-
 <!-- tableau id=p187-t408 pages=187 -->
-Action sociale
+- **Titre** : Action sociale
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6209,10 +6005,8 @@ Dans le premier degré en réseau d'éducation prioritaire (Rep+), l'interventio
 
 Deux grands dispositifs d’aides, les bourses et les fonds sociaux, sont destinées aux familles les plus défavorisées, afin d’assurer les frais liés à la scolarité de leurs enfants et de faire face aux situations difficiles que peuvent connaître certains élèves. Les bourses de collège ont été revalorisées de 25 % à la rentrée 2017 pour tous les échelons. Mise en œuvre depuis la rentrée 2016, la réforme des bourses de lycée, qui vise une harmonisation du dispositif avec celui des bourses de collège, en termes de critères et de modalités d’attribution, établit une continuité bénéfique à la poursuite d’études d’un plus grand nombre d’élèves. Cette réforme s’est accompagnée d’une revalorisation de 10 % du montant des bourses de lycée, au titre du plan jeunesse d’avril 2016, afin de renforcer le droit à la formation de tous les jeunes. À ce titre, les jeunes « décrocheurs » d’origine modeste de 16 à 18 ans, qui reprennent leurs études après une interruption scolaire d’au moins cinq mois, peuvent bénéficier, depuis la rentrée 2016, d’une prime d’un montant de 600 € versée en complément de la bourse de lycée pour une reprise d’études sous statut scolaire, soit un montant annuel global compris entre 1 000 € et 1 500 €. L’aide à la recherche du premier emploi (ARPE) contribue, en outre, à l’accompagnement vers l’insertion professionnelle des jeunes diplômés d’un certificat d’aptitude professionnelle (CAP) ou d’un baccalauréat professionnel (BAC PRO) ou technologique, bénéficiaires d’une bourse de lycée au cours de la dernière année de préparation et d’obtention de ce diplôme.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p188-t666 pages=188 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6266,10 +6060,8 @@ Parallèlement aux aides sociales à la scolarité attribuées sur critères dé
 
 ACTION N° 05 1,0 %
 
-### Politique de l'internat et établissements à la charge de l'État
-
 <!-- tableau id=p190-t331 pages=190 -->
-Politique de l'internat et établissements à la charge de l'État
+- **Titre** : Politique de l'internat et établissements à la charge de l'État
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6284,10 +6076,8 @@ L’internat est tout à la fois un lieu d’étude, d’éducation et de social
 
 Une évaluation, à l’initiative de l’ANRU et du Commissariat général à l’investissement (CGI) en partenariat avec le MEN, dont l’objectif vise à dresser le bilan qualitatif de certains établissements rattachés à l’ancien programme « Internat d’excellence et égalité des chances » et à en capitaliser les enseignements dans le cadre de la réflexion sur l’évolution de la politique des internats, a été réalisée et a permis de réorienter cette politique en fonction des observations de bonnes pratiques. Un référentiel de l’internat de la réussite a été proposé aux académies leur permettant la mise en place d’une évaluation académique et locale, lequel constitue une des annexes de l’appel à projets. Afin d’éclairer et d’orienter la mise en œuvre du programme des internats de la réussite, une étude portant sur l’analyse des besoins en France métropolitaine et en outre-mer a été lancée. Elle a permis de dresser un état des lieux de l’offre existante des places en internat et des perspectives à l’horizon 2020. Cette étude a par ailleurs aidé à estimer l’évolution de la demande sociale par territoire d’ici 2025 et à identifier clairement les territoires prioritaires dans l’appel à projets.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p191-t340 pages=191 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6318,10 +6108,8 @@ Cette dotation permet de financer les frais de fonctionnement des internats de S
 
 ACTION N° 06 6,0 %
 
-### Actions éducatives complémentaires aux enseignements
-
 <!-- tableau id=p192-t177 pages=192 -->
-Actions éducatives complémentaires aux enseignements
+- **Titre** : Actions éducatives complémentaires aux enseignements
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -6334,10 +6122,8 @@ La qualité de la vie scolaire est essentielle pour permettre aux élèves de b�
 <!-- p. 193 -->
 <!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 193 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p193-t156 pages=193 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -6469,10 +6255,8 @@ L’aide de l’État représente 7,4 milliards d’euros en 2017, dont 89,2 % c
 <!-- p. 201 -->
 <!-- entete-page: PLF 2018 Enseignement privé du premier et du second degrés PROJET ANNUEL DE PERFORMANCES Programme n° 139 201 -->
 
-### Evolution des effectifs d’élèves dans les établissements privés sous contrat, par niveau d’enseignement
-
 <!-- tableau id=p201-t152 pages=201 -->
-Evolution des effectifs d’élèves dans les établissements privés sous contrat, par niveau d’enseignement
+- **Titre** : Evolution des effectifs d’élèves dans les établissements privés sous contrat, par niveau d’enseignement
 
 | Années | 2007-2008 | 2008-2009 | 2009-2010 | 2010-2011 | 2011-2012 | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6482,9 +6266,9 @@ Evolution des effectifs d’élèves dans les établissements privés sous contr
 | LP | 98 208 | 96 354 | 95 527 | 96 923 | 93 761 | 90 519 | 92 042 | 91 410 | 90 511 | 87 225 |
 | Total 2nd degré y compris post bac et EREA | 1 153 927 | 1 154 534 | 1 160 820 | 1 169 331 | 1 181 223 | 1 188 635 | 1 197 770 | 1 201 196 | 1 210 995 | 1 222 454 |
 | Total | 2 038 802 | 2 032 963 | 2 036 865 | 2 042 981 | 2 056 257 | 2 060 044 | 2 067 627 | 2 079 149 | 2 097 763 | 2 116 857 |
-<!-- /tableau -->
 
-Source : MENESR-DEPP. Champ : privé sous contrat, France métropolitaine + DOM y compris Mayotte à partir de 2011.
+- **Source** : MENESR-DEPP. Champ : privé sous contrat, France métropolitaine + DOM y compris Mayotte à partir de 2011.
+<!-- /tableau -->
 
 ### Environnement (partenaires / co-financeurs)
 
@@ -6629,10 +6413,8 @@ Circulaires – Circulaire n° 2017-084 du 3 mai 2017 relative aux missions et a
 
 - Circulaire n° 2013-017 du 6 février 2013 relative à l’organisation du temps scolaire dans le premier degré et des activités pédagogiques complémentaires.
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p204-t320 pages=204 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -6695,7 +6477,7 @@ L’indicateur 1.3, qui mesure les taux de redoublement du CP au CM2 et l’indi
 ### INDICATEUR 1.1 Proportion d'élèves maîtrisant, en fin de CE2, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun
 
 <!-- tableau id=p206-t183 pages=206 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6741,7 +6523,7 @@ Les prévisions pour 2017 et prévisions actualisées 2017 concernant désormais
 ### Proportion d'élèves maîtrisant, en fin de sixième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun
 
 <!-- tableau id=p207-t183 pages=207 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6785,7 +6567,7 @@ La deuxième réalisation de l’évaluation de fin de sixième aura lieu en 202
 ### INDICATEUR 1.3 Taux de redoublement
 
 <!-- tableau id=p208-t171 pages=208 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6840,7 +6622,7 @@ L’accompagnement pédagogique des élèves, les différents leviers pédagogiq
 ### INDICATEUR 1.4 Proportion d'élèves venant du privé et entrant en sixième avec au moins un an de retard
 
 <!-- tableau id=p209-t171 pages=209 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6893,7 +6675,7 @@ Par ailleurs, la poursuite de la baisse des « taux de redoublement » (indicate
 ### INDICATEUR 2.1 Proportion d'élèves maîtrisant, en fin de troisième, les principales composantes du domaine 1 "les langages pour penser et communiquer" du socle commun
 
 <!-- tableau id=p210-t406 pages=210 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2019 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6933,7 +6715,7 @@ Les nouveaux programmes mis en place à la rentrée 2016 auront bénéficié aux
 ### INDICATEUR 2.2 Mixité des filles et des garçons dans les formations technologiques et professionnelles
 
 <!-- tableau id=p211-t361 pages=211 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6977,7 +6759,7 @@ Concernant les sous indicateurs « proportion de filles en terminale STI2D » et
 ### INDICATEUR 2.3 Taux d'accès au diplôme correspondant des élèves ou apprentis inscrits en première année d'un cycle de formation
 
 <!-- tableau id=p212-t371 pages=212 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7029,7 +6811,7 @@ Concernant l’apprentissage, l’amélioration de l’offre tant en qualité, q
 ### INDICATEUR 2.4 Taux de redoublement
 
 <!-- tableau id=p213-t656 pages=213 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7062,7 +6844,7 @@ Les prévisions actualisées pour 2017 sont maintenues afin d’intégrer le tem
 ### INDICATEUR 2.5 Proportion d'élèves entrant en 3ème avec au moins un an de retard
 
 <!-- tableau id=p214-t415 pages=214 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7105,7 +6887,7 @@ Le système scolaire doit non seulement permettre à chacun de réussir dans le 
 ### INDICATEUR 3.1 Poursuite d'études des nouveaux bacheliers
 
 <!-- tableau id=p215-t540 pages=215 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7195,7 +6977,7 @@ Cet indicateur est identique à l’indicateur 2.1 du programme 141 « Enseignem
 ### INDICATEUR 3.2 Ecarts de pourcentages entre les jeunes en situation d’emploi 7 mois après leur sortie du lycée (hors ceux qui poursuivent des études) - selon le diplôme - et les 25-49 ans en situation d'emploi
 
 <!-- tableau id=p217-t428 pages=217 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7271,7 +7053,7 @@ Toujours pour atteindre l’objectif général d’équité, l’institution vei
 ### INDICATEUR 4.1 Scolarisation des élèves en situation de handicap dans l'enseignement primaire et secondaire
 
 <!-- tableau id=p219-t273 pages=219 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7319,7 +7101,7 @@ Le décret n° 2017-169 du 10 février 2017 relatif au certificat d'aptitude pro
 ### INDICATEUR 4.2 Taux de remplacement (des congés maladie ou maternité)
 
 <!-- tableau id=p220-t529 pages=220 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7346,7 +7128,7 @@ La capacité des établissements de l’enseignement privé à remplacer les ma�
 ### INDICATEUR 4.3 Nombre d'académies bénéficiant d'une dotation en personnels équilibrée
 
 <!-- tableau id=p221-t171 pages=221 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7388,10 +7170,8 @@ Au regard des réalisations 2015 et 2016 restées stables, la prévision 2017 es
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p222-t255 pages=222 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -7410,10 +7190,8 @@ Au regard des réalisations 2015 et 2016 restées stables, la prévision 2017 es
 | Total | 6 759 020 663 | 5 288 096 | 788 877 456 | 7 553 186 215 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p222-t547 pages=222 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -7437,10 +7215,8 @@ Au regard des réalisations 2015 et 2016 restées stables, la prévision 2017 es
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p223-t255 pages=223 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -7459,10 +7235,8 @@ Au regard des réalisations 2015 et 2016 restées stables, la prévision 2017 es
 | Total | 6 634 273 852 | 5 288 096 | 795 157 309 | 7 434 719 257 | 4 363 727 |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p223-t547 pages=223 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- |
@@ -7484,10 +7258,8 @@ Au regard des réalisations 2015 et 2016 restées stables, la prévision 2017 es
 <!-- p. 224 -->
 <!-- entete-page: 224 Enseignement privé du premier et du second degrés Programme n° 139 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p224-t237 pages=224 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Demandées pour 2018 | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Demandés pour 2018 |
 | --- | --- | --- | --- | --- |
@@ -7511,10 +7283,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p225-t224 pages=225 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7537,10 +7307,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### MESURES DE TRANSFERTS
-
 <!-- tableau id=p225-t622 pages=225 -->
-MESURES DE TRANSFERTS
+- **Titre** : MESURES DE TRANSFERTS
 
 |  | Crédits › T2 hors CAS Pensions | Crédits › T2 CAS Pensions | Crédits › Total T2 | Crédits › Hors T2 AE | Crédits › Hors T2 CP | Crédits › Total AE | Crédits › Total CP | Emplois › ETPT ministériels | Emplois › ETPT Hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7558,10 +7326,8 @@ Concernant le titre 2, une seule mesure de transfert est réalisée au titre du 
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
 <!-- tableau id=p226-t176 pages=226 -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 
 | Catégorie d’emplois | Plafond autorisé pour 2017 (1) | Effet des mesures de périmètre pour 2018 (2) | Effet des mesures de transfert pour 2018 (3) | Effet des corrections techniques pour 2018 (4) | Impact des schémas d’emplois pour 2018 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2017 sur 2018 (7) | dont impact des schémas d'emplois 2018 sur 2018 (8) | Plafond demandé pour 2018 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7571,10 +7337,9 @@ EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 | Total | 134 123 |  | 1 |  | \+666 | 666 | 0 | 134 790 |
 <!-- /tableau -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p226-t332 pages=226 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p226-t332 pages=226 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7617,10 +7382,8 @@ Le nombre des ETPT résultant des extensions en année pleine sur 2018 des mesur
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p227-t450 pages=227 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2017 ETPT | PLF 2018 ETPT |
 | --- | --- | --- |
@@ -7635,10 +7398,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 La rubrique « Services régionaux » regroupe les effectifs pris en charge financièrement par les services déconcentrés du ministère chargé de l’éducation nationale, soit la quasi-totalité des personnels enseignants intervenant dans les établissements privés sous contrat.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p227-t646 pages=227 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | ETPT |
 | --- | --- |
@@ -7657,10 +7418,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- p. 228 -->
 <!-- entete-page: 228 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p228-t164 pages=228 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2017 | PLF 2018 |
 | --- | --- | --- |
@@ -7756,10 +7515,9 @@ La décomposition des crédits de rémunération en 2018 s’établit de la faç
 
 - le montant des autres cotisations (contribution solidarité autonomie, cotisations aux assurances privées, cotisations aux autres organismes sociaux…) s’élève à 15,9 M€.
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p229-t548 pages=229-230 unite="(en millions d’euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p229-t548 pages=229-230 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d’euros)
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
@@ -7805,10 +7563,8 @@ La ligne « rebasage dépenses au profil atypique – hors GIPA » correspond à
 
 L’hypothèse retenue dans le cadre de l’élaboration du PLF 2018 est celle d’un GVT solde s’élevant à 23,1 M€ (CAS pensions compris), et correspondant, hors CAS, à 0,3 % de la masse salariale du programme. Le GVT positif estimé à +101,2 M€ hors CAS pensions, est compensé pour partie par le différentiel de rémunération entre les sortants et les entrants (GVT négatif estimé à -78,3 M€ hors CAS pensions). Les montants présentés seront susceptibles d'évoluer au regard des décisions qui seront prises par le Gouvernement à l'issue du rendez-vous salarial prévu à l'automne 2017.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p230-t630 pages=230 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût moyen chargé HCAS › Coût d’entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d’entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7824,10 +7580,8 @@ Les indices retenus sont respectivement, pour les coûts d’entrée, les indice
 
 Les coûts globaux sont calculés, à partir des plafonds d’emploi de chaque catégorie, sur l’ensemble des crédits prévus pour 2018 hors prestations sociales et hors régime temporaire de retraite pour les enseignants du privé (RETREP),
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p231-t174 pages=231 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2018 | Coût 2018 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7849,20 +7603,16 @@ Les mesures présentées seront susceptibles d'évoluer au regard des décisions
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2017
-
 <!-- tableau id=p232-t191 pages=232 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2017
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2017
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 (RAP 2016) | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 y.c. travaux de fin de gestion postérieurs au RAP 2016 | AE LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | CP LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2017 |
 | --- | --- | --- | --- | --- |
 | 9 960 |  | 794 732 338 | 794 737 647 | 4 651 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p232-t315 pages=232 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2017 | CP 2018 › CP demandés sur AE antérieures à 2018 CP PLF / CP FDC et ADP | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2018 | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2018 | CP au-delà de 2020 › Estimation des CP au-delà de 2020 sur AE antérieures à 2018 |
 | --- | --- | --- | --- | --- |
@@ -7874,10 +7624,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2017
 | Totaux | 794 165 552 | 4 651 | 0 | 0 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
-
 <!-- tableau id=p232-t535 pages=232 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
 
 | CP 2018 demandés sur AE nouvelles en 2018 / AE 2018 | CP 2019 sur AE nouvelles en 2018 / AE 2018 | CP 2020 sur AE nouvelles en 2018 / AE 2018 | CP au-delà de 2020 sur AE nouvelles en 2018 / AE 2018 |
 | --- | --- | --- | --- |
@@ -7893,10 +7641,8 @@ L’essentiel des consommations sur ce programme s’effectue en AE = CP. Néanm
 
 ACTION N° 01 6,3 %
 
-### Enseignement pré-élémentaire
-
 <!-- tableau id=p233-t222 pages=233 -->
-Enseignement pré-élémentaire
+- **Titre** : Enseignement pré-élémentaire
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -7916,10 +7662,8 @@ Les classes maternelles sont confiées, dans les classes sous contrat simple, à
 
 ACTION N° 02 16,9 %
 
-### Enseignement élémentaire
-
 <!-- tableau id=p233-t633 pages=233 -->
-Enseignement élémentaire
+- **Titre** : Enseignement élémentaire
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -7959,10 +7703,8 @@ Les classes sont confiées à des maîtres agréés ou des contractuels selon la
 
 ACTION N° 03 26,0 %
 
-### Enseignement en collège
-
 <!-- tableau id=p235-t164 pages=235 -->
-Enseignement en collège
+- **Titre** : Enseignement en collège
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -8027,17 +7769,17 @@ Pour l’enseignement en collège, 45 002 enseignants sont mobilisés.
 <!-- entete-page: PLF 2018 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 237 -->
 
 <!-- tableau id=p237-t124 pages=237 -->
-Évolution des effectifs (en milliers)
+- **Titre** : Évolution des effectifs (en milliers)
 
 | Constat › 2010 667,7 | Constat › 2011 | Constat › 2012 | Constat › 2013 | Constat › 2014 | Constat › 2015 | Constat › 2016 | Prévisions à la rentrée scolaire › 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 679,7 | 685,8 | 689,2 | 692,1 | 693,2 | 698,6 | 709,8 |
+
+- **Source** : MENESR – DEPP Champ : Effectifs d’élèves des collèges d’enseignement privés sous contrat (avec enseignement spécialisé), France métropolitaine+DOM hors Mayotte, en milliers
 <!-- /tableau -->
 
-Source : MENESR – DEPP Champ : Effectifs d’élèves des collèges d’enseignement privés sous contrat (avec enseignement spécialisé), France métropolitaine+DOM hors Mayotte, en milliers
-
 <!-- tableau id=p237-t261 pages=237 -->
-Le premier cycle privé sous contrat en 2016-2017
+- **Titre** : Le premier cycle privé sous contrat en 2016-2017
 
 |  |  |  |
 | --- | --- | --- |
@@ -8054,16 +7796,14 @@ Le premier cycle privé sous contrat en 2016-2017
 | › dont nombre de collèges ayant des effectifs | < 200 élèves | 391 |
 | › | entre 200 et 600 élèves | 911 |
 | › | > 600 élèves | 358 |
-<!-- /tableau -->
 
-Source : MENESR-DEPP Champ : Effectifs d’élèves des divisions sous contrat des établissements privés, France métropolitaine + DOM hors Mayotte
+- **Source** : MENESR-DEPP Champ : Effectifs d’élèves des divisions sous contrat des établissements privés, France métropolitaine + DOM hors Mayotte
+<!-- /tableau -->
 
 ACTION N° 04 17,0 %
 
-### Enseignement général et technologique en lycée
-
 <!-- tableau id=p237-t548 pages=237 -->
-Enseignement général et technologique en lycée
+- **Titre** : Enseignement général et technologique en lycée
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -8110,9 +7850,9 @@ Prévisions Constat rentrée scolaire
 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 301,3 | 305,6 | 308,3 | 310,3 | 312 | 319,3 | 326,7 | 333,4 |
-<!-- /tableau -->
 
-Source : MENESR – DEPP Champ : Effectifs d’élèves des lycées d’enseignement général et technologique privés sous contrat (France métropolitaine+DOM hors Mayotte), en milliers Le second cycle général et technologique en2016-2017
+- **Source** : MENESR – DEPP Champ : Effectifs d’élèves des lycées d’enseignement général et technologique privés sous contrat (France métropolitaine+DOM hors Mayotte), en milliers Le second cycle général et technologique en2016-2017
+<!-- /tableau -->
 
 <!-- tableau id=p238-t590 pages=238 -->
 |  |  |  |
@@ -8139,10 +7879,8 @@ Source : MENESR – DEPP Champ : Effectifs d’élèves des lycées d’enseigne
 
 ACTION N° 05 10,4 %
 
-### Enseignement professionnel sous statut scolaire
-
 <!-- tableau id=p239-t177 pages=239 -->
-Enseignement professionnel sous statut scolaire
+- **Titre** : Enseignement professionnel sous statut scolaire
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -8181,10 +7919,8 @@ Des mentions complémentaires attestent une spécialisation obtenue après un pr
 
 Pour cette action, 14 289 enseignants sont mobilisés.
 
-### Le second cycle professionnel en 2016-2017
-
 <!-- tableau id=p240-t316 pages=240 -->
-Le second cycle professionnel en 2016-2017
+- **Titre** : Le second cycle professionnel en 2016-2017
 
 |  |  |  |
 | --- | --- | --- |
@@ -8209,16 +7945,14 @@ Le second cycle professionnel en 2016-2017
 | › dont nombre de LP ayant des effectifs | < 200 élèves | 191 |
 | › | entre 200 et 600 élèves | 181 |
 | › | > 600 élèves | 8 |
-<!-- /tableau -->
 
-Source : MENESR – DEPP Champ : Effectifs des divisions sous contrat des établissements privés, France métropolitaine+DOM hors Mayotte.
+- **Source** : MENESR – DEPP Champ : Effectifs des divisions sous contrat des établissements privés, France métropolitaine+DOM hors Mayotte.
+<!-- /tableau -->
 
 ACTION N° 06 3,8 %
 
-### Enseignement post-baccalauréat en lycée
-
 <!-- tableau id=p240-t643 pages=240 -->
-Enseignement post-baccalauréat en lycée
+- **Titre** : Enseignement post-baccalauréat en lycée
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -8244,7 +7978,7 @@ Les classes préparatoires aux grandes écoles (CPGE) ont pour fonction d’accr
 Pour cette action, 2 127 enseignants sont mobilisés.
 
 <!-- tableau id=p241-t362 pages=241 -->
-Effectifs d’élèves en cursus post-baccalauréat dans les divisions sous contrat
+- **Titre** : Effectifs d’élèves en cursus post-baccalauréat dans les divisions sous contrat
 
 | Années scolaires |  | 2008-2009 | 2009-2010 | 2010-2011 | 2011-2012 | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8259,10 +7993,8 @@ Effectifs d’élèves en cursus post-baccalauréat dans les divisions sous cont
 
 ACTION N° 07 2,1 %
 
-### Dispositifs spécifiques de scolarisation
-
 <!-- tableau id=p241-t588 pages=241 -->
-Dispositifs spécifiques de scolarisation
+- **Titre** : Dispositifs spécifiques de scolarisation
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -8336,7 +8068,7 @@ Par ailleurs, le certificat d’aptitude professionnelle aux pratiques de l’é
 <!-- entete-page: 244 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p244-t136 pages=244 -->
-Élèves handicapés scolarisés dans les établissements privés sous contrat
+- **Titre** : Élèves handicapés scolarisés dans les établissements privés sous contrat
 
 |  | Modalité de scolarité | 2008-2009 | 2009-2010 | 2010-2011 | 2011-2012 | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8346,16 +8078,14 @@ Par ailleurs, le certificat d’aptitude professionnelle aux pratiques de l’é
 | 2nd degré | Classes ordinaires | 6 733 | 7 682 | 8 732 | 9 954 | 11 470 | 12 704 | 14 476 | 16 161 | 17 831 |
 |  | ULIS | 1 356 | 1 728 | 2 093 | 2 417 | 2 686 | 3 021 | 3 365 | 3 838 | 4 034 |
 | Total 2nd degré |  | 8 089 | 9 410 | 10 825 | 12 371 | 14 156 | 15 725 | 17 841 | 19 999 | 21 865 |
-<!-- /tableau -->
 
-Sources : MENSR DEPP enquêtes n°3 et n°12 relatives aux élèves porteurs de maladies invalidantes ou de handicaps scolarisés dans le premier degré et dans le second degré.
+- **Source** : MENSR DEPP enquêtes n°3 et n°12 relatives aux élèves porteurs de maladies invalidantes ou de handicaps scolarisés dans le premier degré et dans le second degré.
+<!-- /tableau -->
 
 ACTION N° 08 1,0 %
 
-### Actions sociales en faveur des élèves
-
 <!-- tableau id=p244-t334 pages=244 -->
-Actions sociales en faveur des élèves
+- **Titre** : Actions sociales en faveur des élèves
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -8380,10 +8110,8 @@ Les fonds sociaux attribués aux collèges et lycées sont destinés à faire fa
 <!-- p. 245 -->
 <!-- entete-page: PLF 2018 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 245 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p245-t156 pages=245 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8425,10 +8153,8 @@ L’effort engagé depuis 2015 dans le cadre du plan de grande mobilisation de l
 
 ACTION N° 09 9,0 %
 
-### Fonctionnement des établissements
-
 <!-- tableau id=p246-t183 pages=246 -->
-Fonctionnement des établissements
+- **Titre** : Fonctionnement des établissements
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -8438,10 +8164,8 @@ Fonctionnement des établissements
 
 Cette action concerne les moyens financiers consacrés par l’État à l’organisation et aux actions scolaires des établissements privés sous contrat. Elle regroupe les crédits destinés au fonctionnement des établissements privés sous contrat (forfait d’externat, crédits pédagogiques et d’actions culturelles, fonctionnement des écoles de Wallis et Futuna et des établissements de la Polynésie française) et à la mise en œuvre de dispositifs conventionnés restant à la charge de l’employeur (prise en charges des redevances au titre des droits de reprographie et des droits d’auteurs, soutien pour la réalisation et la promotion d’activités physiques et sportives).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p246-t407 pages=246 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8552,10 +8276,8 @@ En 2018, la redevance à la charge du programme 139 s’élève à 175 100 €. 
 
 ACTION N° 10 2,0 %
 
-### Formation initiale et continue des enseignants
-
 <!-- tableau id=p249-t250 pages=249 -->
-Formation initiale et continue des enseignants
+- **Titre** : Formation initiale et continue des enseignants
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -8590,10 +8312,8 @@ La formation continue des enseignants exerçant dans les établissements d’ens
 
 Les moyens de la formation continue sont également utilisés pour la spécialisation de certains enseignants dans le domaine de l’adaptation scolaire et de la scolarisation des élèves handicapés.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p250-t290 pages=250 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8627,10 +8347,8 @@ Le montant de crédits inscrits au PLF 2018 s’élève à  37 027 632 €. Dest
 
 ACTION N° 11 2,4 %
 
-### Remplacement
-
 <!-- tableau id=p251-t164 pages=251 -->
-Remplacement
+- **Titre** : Remplacement
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -8656,10 +8374,8 @@ Contrairement à l’enseignement public, l’enseignement privé est dépourvu 
 
 ACTION N° 12 3,1 %
 
-### Soutien
-
 <!-- tableau id=p251-t452 pages=251 -->
-Soutien
+- **Titre** : Soutien
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -8696,10 +8412,8 @@ Les maîtres éligibles à ce dispositif bénéficient du versement des avantage
 
 Les maîtres contractuels et délégués exerçant dans des établissements de l’enseignement privé bénéficient des allocations d’aide au retour à l’emploi dans le cadre de la convention d’assurance chômage conclue le 14 mai 2014. Cette rubrique recouvre les crédits correspondant à l’indemnisation du chômage des maîtres contractuels et délégués exerçant dans les établissements sous contrat d’association. En effet, bien que la gestion du chômage ait été transférée des services académiques vers Pôle emploi, l’État assure lui-même la charge de l’indemnisation chômage des maîtres contractuels et délégués exerçant dans des établissements privés sous contrat, selon le principe de l’auto-assurance. Par ailleurs, l’État cotise à l’assurance chômage pour les maîtres agréés et délégués exerçant dans les établissements sous contrat simple.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p252-t404 pages=252 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -8845,10 +8559,8 @@ Plusieurs indicateurs interministériels illustrent les efforts réalisés pour 
 
 Cette performance illustre la mobilisation de tous les acteurs du programme en vue d’améliorer l’efficience du système éducatif et de lui permettre de jouer pleinement son rôle au service de la réussite éducative de tous les élèves.
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p257-t484 pages=257 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -8884,7 +8596,7 @@ Le premier objectif est d’éviter que des classes soient sans professeur à la
 ### INDICATEUR 1.1 Nombre de postes d'enseignants non pourvus à la rentrée scolaire et durée moyenne des vacances de postes (enseignement public)
 
 <!-- tableau id=p258-t426 pages=258 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8913,7 +8625,7 @@ La durée moyenne de vacance de poste est estimée à moins de 12 jours sur la p
 ### INDICATEUR 1.2 Coût des examens des élèves et des concours de personnels enseignants par candidat présent
 
 <!-- tableau id=p259-t444 pages=259 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9011,7 +8723,7 @@ Par ailleurs, la revalorisation de la carrière des personnels enseignants, d’
 Le remplacement : l’objectif est de remplacer les enseignants momentanément absents afin de ne pas pénaliser les élèves. La reconstitution des viviers permettra un remplacement plus efficace et efficient dans le premier comme dans le second degré, ce dernier étant soumis à une double contrainte géographique et disciplinaire.
 
 <!-- tableau id=p262-t662 pages=262 -->
-INDICATEUR 2.1 transversal Part des bénéficiaires de l'obligation d'emploi en faveur des personnes handicapées prévue par la loi n°87-517 du 10 juillet 1987
+- **Titre** : INDICATEUR 2.1 transversal Part des bénéficiaires de l'obligation d'emploi en faveur des personnes handicapées prévue par la loi n°87-517 du 10 juillet 1987
 
 | (du point de vue du citoyen) | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9042,7 +8754,7 @@ Grâce aux actions conduites par les services centraux et déconcentrés du MEN 
 L'administration centrale pilote le dispositif ministériel, en mobilisant les différents acteurs locaux (dont les équipes pluridisciplinaires académiques) dans le but de mettre en place un projet académique de formation et d’accompagnement relatif au handicap. S’agissant des services déconcentrés, chaque académie bâtira son plan d’actions selon ses spécificités et ses initiatives locales tout en tenant compte des objectifs et priorités fixés par le ministère notamment ceux relatifs au recrutement des agents handicapés.
 
 <!-- tableau id=p263-t599 pages=263 -->
-INDICATEUR 2.2 transversal Efficience de la gestion des ressources humaines
+- **Titre** : INDICATEUR 2.2 transversal Efficience de la gestion des ressources humaines
 
 | (du point de vue du contribuable) | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9071,7 +8783,7 @@ Il convient de noter que ce ratio ne tient pas compte de la charge de gestion de
 ### INDICATEUR 2.3 Part des surnombres disciplinaires
 
 <!-- tableau id=p264-t474 pages=264 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9106,7 +8818,7 @@ Pour atteindre cet objectif, les actions conduites sont les suivantes :
 ### INDICATEUR 2.4 Efficacité et efficience du remplacement des personnels enseignants des premier et second degrés public
 
 <!-- tableau id=p265-t358 pages=265 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9191,7 +8903,7 @@ Cet objectif vise à rendre compte de l’efficience de la gestion des fonctions
 ### INDICATEUR 3.1 Dépense de fonctionnement par agent
 
 <!-- tableau id=p267-t396 pages=267 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9227,7 +8939,7 @@ Le coût moyen national 2017 actualisé et initial 2018 est fixé respectivement
 Les données prévisionnelles sur le ratio « fonctionnement immobilier » sont inférieures à 830 € par agent à partir de l’actualisation 2017 au regard de la réalisation 2016 (829 €) et de la réduction du nombre d’implantations des services, engendrant des économies d’échelle en termes de charges, fluides, prestations de service (gardiennage, nettoyage, etc.) permettant d’absorber tout ou partie de l’évolution naturelle des prix. Ce levier est cependant fortement conditionné par la capacité ministérielle à financer les investissements nécessaires à la densification des locaux conservés et les mesures d’accompagnement (déménagements notamment).
 
 <!-- tableau id=p268-t477 pages=268 -->
-INDICATEUR 3.2 transversal Ratio d'efficience bureautique
+- **Titre** : INDICATEUR 3.2 transversal Ratio d'efficience bureautique
 
 | (du point de vue du contribuable) | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9271,7 +8983,7 @@ Ces prévisions tiennent notamment compte :
 - de la modification des standards d’équipement et d’usage (ordinateurs portables, smartphones et tablettes), notamment pour certains personnels : états-majors ministériels et académiques, personnels d’encadrement, d’inspection, médico-sociaux. Les dépenses relatives à ces nouveaux outils se cumulent avec celles des postes fixes.
 
 <!-- tableau id=p269-t497 pages=269 -->
-INDICATEUR 3.3 transversal Efficience de la gestion immobilière
+- **Titre** : INDICATEUR 3.3 transversal Efficience de la gestion immobilière
 
 | (du point de vue du contribuable) | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9356,7 +9068,7 @@ Pour l’administration centrale, l’évolution des coûts d’entretien lourd 
 ### INDICATEUR 3.4 transversal Respect des coûts et délais des grands projets
 
 <!-- tableau id=p272-t171 pages=272 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9427,7 +9139,7 @@ En ce qui concerne le projet de la Martinique, l’opération de regroupement de
 ### INDICATEUR 3.5 transversal Efficience de la fonction achat
 
 <!-- tableau id=p274-t209 pages=274 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9512,10 +9224,8 @@ Pour 2018, la prévision d’économies d’achats est estimée à 16 M€ dont 
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p276-t255 pages=276 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9532,10 +9242,8 @@ Pour 2018, la prévision d’économies d’achats est estimée à 16 M€ dont 
 | Total | 1 612 797 893 | 672 785 013 | 129 606 047 | 8 026 388 | 2 423 215 341 | 39 121 000 |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p276-t512 pages=276 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9557,10 +9265,8 @@ Pour 2018, la prévision d’économies d’achats est estimée à 16 M€ dont 
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p277-t255 pages=277 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9577,10 +9283,8 @@ Pour 2018, la prévision d’économies d’achats est estimée à 16 M€ dont 
 | Total | 1 543 728 131 | 601 253 103 | 24 028 147 | 9 778 208 | 2 178 787 589 | 156 810 058 |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p277-t512 pages=277 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9600,10 +9304,8 @@ Pour 2018, la prévision d’économies d’achats est estimée à 16 M€ dont 
 <!-- p. 278 -->
 <!-- entete-page: 278 Soutien de la politique de l'éducation nationale Programme n° 214 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p278-t237 pages=278 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Demandées pour 2018 | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Demandés pour 2018 |
 | --- | --- | --- | --- | --- |
@@ -9631,10 +9333,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p279-t224 pages=279 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9653,10 +9353,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### MESURES DE TRANSFERTS
-
 <!-- tableau id=p279-t532 pages=279 -->
-MESURES DE TRANSFERTS
+- **Titre** : MESURES DE TRANSFERTS
 
 |  | Crédits › T2 hors CAS Pensions | Crédits › T2 CAS Pensions | Crédits › Total T2 | Crédits › Hors T2 AE | Crédits › Hors T2 CP | Crédits › Total AE | Crédits › Total CP | Emplois › ETPT ministériels | Emplois › ETPT Hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9688,10 +9386,8 @@ Un ajustement technique  est effectué et concerne le transfert de 3 ETP du rés
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
 <!-- tableau id=p280-t480 pages=280 -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 
 | Catégorie d’emplois | Plafond autorisé pour 2017 (1) | Effet des mesures de périmètre pour 2018 (2) | Effet des mesures de transfert pour 2018 (3) | Effet des corrections techniques pour 2018 (4) | Impact des schémas d’emplois pour 2018 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2017 sur 2018 (7) | dont impact des schémas d'emplois 2018 sur 2018 (8) | Plafond demandé pour 2018 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9711,10 +9407,9 @@ Les données figurant dans la colonne « Effet des corrections techniques  pour 
 <!-- p. 281 -->
 <!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 281 -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p281-t148 pages=281 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p281-t148 pages=281 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9754,10 +9449,8 @@ La masse salariale intègre les rémunérations principales et accessoires qui l
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p282-t176 pages=282 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2017 ETPT | PLF 2018 ETPT |
 | --- | --- | --- |
@@ -9772,10 +9465,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Par convention, la rubrique « Services régionaux » regroupe les effectifs des services déconcentrés. Dans la rubrique « Autres » figurent les emplois de l’école supérieure de l’éducation nationale, de l’enseignement supérieur et de la recherche (ESENESR), service à compétence nationale dont les agents sont payés par l’administration centrale.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p282-t385 pages=282 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | ETPT |
 | --- | --- |
@@ -9790,10 +9481,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Total | 27 785 |
 <!-- /tableau -->
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p282-t575 pages=282 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2017 | PLF 2018 |
 | --- | --- | --- |
@@ -9874,10 +9563,9 @@ Cotisations sociales (part employeur) : 601,8 M€ se répartissant ainsi :
 <!-- p. 284 -->
 <!-- entete-page: 284 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p284-t140 pages=284 unite="(en millions d’euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p284-t140 pages=284 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d’euros)
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
@@ -9927,10 +9615,8 @@ Les montants présentés seront susceptibles d'évoluer au regard des décisions
 <!-- p. 285 -->
 <!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 285 -->
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p285-t162 pages=285 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût moyen chargé HCAS › Coût d’entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d’entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9943,10 +9629,8 @@ Les indices retenus sont, pour les coûts d’entrée, les indices de recrutemen
 
 Les coûts globaux sont calculés, à partir des plafonds d'emplois de chaque catégorie, sur l'ensemble des crédits prévus pour 2018, hors prestations sociales, hors dispositif spécifique de l'apprentissage et hors indemnités et vacations de jury et concours qui peuvent être versées à des personnels émargeant sur les autres programmes de la mission.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p285-t407 pages=285 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2018 | Coût 2018 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9976,7 +9660,7 @@ Afin de pallier les limites réglementaires, techniques et ergonomiques du SI OC
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p286-t266 pages=286 -->
-Coût détaillé par nature (en millions d’euros)
+- **Titre** : Coût détaillé par nature (en millions d’euros)
 
 |  | 2015 et années précédentes en cumul › AE | 2015 et années précédentes en cumul › CP | 2016 exécution › AE | 2016 exécution › CP | 2017 prévision › AE | 2017 prévision › CP | 2018 prévision › AE | 2018 prévision › CP | 2019 et années suivantes en cumul › AE | 2019 et années suivantes en cumul › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9986,7 +9670,7 @@ Coût détaillé par nature (en millions d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p286-t369 pages=286 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -10022,7 +9706,7 @@ Les bénéfices attendus du projet Cyclades sont :
 L’application Refonte GFC-RCBC concerne la gestion budgétaire et comptable en EPLE. Elle se décompose en comptabilité budgétaire (préparation et exécution du budget) et comptabilité générale qui inclut la production du compte financier. Les 35 000  utilisateurs sont les ordonnateurs, les agents comptables, les gestionnaires et les personnels des services d’intendance des 8 000 EPLE. La fonction financière de l’EPLE est soumise au titre I du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique. Dans le respect des dispositions définies dans le code de l’éducation et le code général des collectivités territoriales, l’instruction codificatrice M9-6 précise le cadre budgétaire et comptable de l’EPLE. Cette instruction a mis en œuvre, le 1er janvier 2013, un cadre budgétaire et comptable rénové. À la suite, plusieurs instructions applicables aux établissements publics nationaux, également applicables aux EPLE, ont été publiées et doivent être intégrées à l’instruction M9-6. Par ailleurs, le conseil de normalisation des comptes publics (CNoCP) a émis un avis le 5 juillet 2013 sur les modifications à apporter à ce cadre réglementaire. L’obsolescence technique du système d’information Refonte GFC n’autorise plus que soit poursuivie l’intégration de l’instruction M9-6 et les recommandations du CNOCP. Elle nécessite que le système d’information soit repensé et organisé sous format web.
 
 <!-- tableau id=p287-t376 pages=287 -->
-Le projet est terminé au 31 décembre 2017 et est remplacé par le projet Opale, décrit ci-après.
+- **Titre** : Le projet est terminé au 31 décembre 2017 et est remplacé par le projet Opale, décrit ci-après.
 
 |  |  |
 | --- | --- |
@@ -10034,7 +9718,7 @@ Le projet est terminé au 31 décembre 2017 et est remplacé par le projet Opale
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p287-t474 pages=287 -->
-Coût détaillé par nature (en millions d’euros)
+- **Titre** : Coût détaillé par nature (en millions d’euros)
 
 |  | 2015 et années précédentes en cumul › AE | 2015 et années précédentes en cumul › CP | 2016 exécution › AE | 2016 exécution › CP | 2017 prévision › AE | 2017 prévision › CP | 2018 prévision › AE | 2018 prévision › CP | 2019 et années suivantes en cumul › AE | 2019 et années suivantes en cumul › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10044,7 +9728,7 @@ Coût détaillé par nature (en millions d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p287-t577 pages=287 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -10089,7 +9773,7 @@ Le MEN a mis à disposition des EPLE une solution progicielle, appelée « GOSPE
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p288-t507 pages=288 -->
-Coût détaillé par nature (en millions d’euros)
+- **Titre** : Coût détaillé par nature (en millions d’euros)
 
 |  | 2015 et années précédentes en cumul › AE | 2015 et années précédentes en cumul › CP | 2016 exécution › AE | 2016 exécution › CP | 2017 prévision › AE | 2017 prévision › CP | 2018 prévision › AE | 2018 prévision › CP | 2019 et années suivantes en cumul › AE | 2019 et années suivantes en cumul › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10099,7 +9783,7 @@ Coût détaillé par nature (en millions d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p288-t610 pages=288 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -10155,7 +9839,7 @@ Le programme SIRHEN vise à rénover et à faire progresser les systèmes d'info
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p290-t150 pages=290 -->
-Coût détaillé par nature (en millions d’euros)
+- **Titre** : Coût détaillé par nature (en millions d’euros)
 
 |  | 2015 et années précédentes en cumul › AE | 2015 et années précédentes en cumul › CP | 2016 exécution › AE | 2016 exécution › CP | 2017 prévision › AE | 2017 prévision › CP | 2018 prévision › AE | 2018 prévision › CP | 2019 et années suivantes en cumul › AE | 2019 et années suivantes en cumul › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10165,7 +9849,7 @@ Coût détaillé par nature (en millions d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p290-t254 pages=290 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -10190,7 +9874,7 @@ La refondation du programme SIRHEN, débutée en 2015, permet le respect du budg
 ### GAINS DU PROJET
 
 <!-- tableau id=p290-t729 pages=290 -->
-Évaluation des gains quantitatifs en cible
+- **Titre** : Évaluation des gains quantitatifs en cible
 
 |  |  |
 | --- | --- |
@@ -10254,7 +9938,7 @@ Une étude d’opportunité conduite en 2015 a mis en évidence l’intérêt du
 ### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p292-t278 pages=292 -->
-Coût détaillé par nature (en millions d’euros)
+- **Titre** : Coût détaillé par nature (en millions d’euros)
 
 |  | 2015 et années précédentes en cumul › AE | 2015 et années précédentes en cumul › CP | 2016 exécution › AE | 2016 exécution › CP | 2017 prévision › AE | 2017 prévision › CP | 2018 prévision › AE | 2018 prévision › CP | 2019 et années suivantes en cumul › AE | 2019 et années suivantes en cumul › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10264,7 +9948,7 @@ Coût détaillé par nature (en millions d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p292-t381 pages=292 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -10291,10 +9975,9 @@ Les bénéfices attendus du projet OP@LE sont :
 <!-- p. 293 -->
 <!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 293 -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p293-t168 pages=293 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p293-t168 pages=293 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2018 | CP PLF 2018 |
 | --- | --- | --- |
@@ -10321,20 +10004,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2017
-
 <!-- tableau id=p294-t191 pages=294 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2017
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2017
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 (RAP 2016) | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 y.c. travaux de fin de gestion postérieurs au RAP 2016 | AE LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | CP LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2017 |
 | --- | --- | --- | --- | --- |
 | 418 465 375 |  | 821 643 777 | 830 082 163 | 410 026 989 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p294-t315 pages=294 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2017 | CP 2018 › CP demandés sur AE antérieures à 2018 CP PLF / CP FDC et ADP | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2018 | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2018 | CP au-delà de 2020 › Estimation des CP au-delà de 2020 sur AE antérieures à 2018 |
 | --- | --- | --- | --- | --- |
@@ -10346,10 +10025,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2017
 | Totaux | 778 471 168 | 217 618 906 | 70 015 089 | 192 870 274 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
-
 <!-- tableau id=p294-t535 pages=294 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
 
 | CP 2018 demandés sur AE nouvelles en 2018 / AE 2018 | CP 2019 sur AE nouvelles en 2018 / AE 2018 | CP 2020 sur AE nouvelles en 2018 / AE 2018 | CP au-delà de 2020 sur AE nouvelles en 2018 / AE 2018 |
 | --- | --- | --- | --- |
@@ -10365,10 +10042,8 @@ Les engagements non couverts par des CP au 31 décembre 2017 totalisent 410,03 M
 
 ACTION N° 01 17,6 %
 
-### Pilotage et mise en oeuvre des politiques éducatives
-
 <!-- tableau id=p295-t222 pages=295 -->
-Pilotage et mise en oeuvre des politiques éducatives
+- **Titre** : Pilotage et mise en oeuvre des politiques éducatives
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10397,10 +10072,8 @@ L’action « Pilotage et mise en œuvre des politiques éducatives » rassemble
 
 ACTION N° 02 3,4 %
 
-### Évaluation et contrôle
-
 <!-- tableau id=p296-t164 pages=296 -->
-Évaluation et contrôle
+- **Titre** : Évaluation et contrôle
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10410,10 +10083,8 @@ ACTION N° 02 3,4 %
 
 L’action « Évaluation et contrôle » rassemble les crédits de rémunération des inspections générales (IGEN, IGAENR), ainsi que les crédits de rémunération et de fonctionnement du Conseil national d’évaluation du système scolaire (Cnesco), de la direction de l’évaluation, de la prospective et de la performance (DEPP) et des services statistiques académiques. Les aspects pédagogiques et l’évaluation individuelle des enseignants relèvent de l’inspection générale de l’éducation nationale (IGEN) et des inspecteurs pédagogiques régionaux. La mission de contrôle, d’évaluation et de conseil de l’inspection générale de l’administration de l’éducation nationale et de la recherche (IGAENR) porte sur les aspects administratifs, financiers et comptables de l’organisation de toutes les structures, de statut public ou privé, recevant des fonds publics. La DEPP définit et met en œuvre le dispositif d’évaluation du système éducatif, assure, par sa fonction d'expertise et de conseil, la cohérence de la mesure de la performance aux niveaux national et territorial et contribue à l’évaluation des politiques conduites par le ministère. Le Cnesco a été créé selon les dispositions prévues à l’article 33 de la loi n°2013-595 du 8 juillet 2013 d’orientation et de programmation pour la refondation de l’école de la République, pour un mandat de six ans. Il est chargé d’évaluer, en toute indépendance, l’organisation et les résultats de l’enseignement scolaire. Il se prononce sur la méthodologie, les outils et les résultats des évaluations conduites pour le ministère et donne un avis sur celles conduites dans le cadre de programmes de coopération européens ou internationaux. Il évalue notamment les politiques publiques mises en œuvre pour scolariser en milieu ordinaire les élèves présentant un handicap ou un trouble de la santé invalidant. Le Cnesco remet chaque année un rapport sur ses travaux aux ministres chargés de l’éducation nationale et de l’enseignement agricole, rapport transmis et présenté aux commissions permanentes compétentes en matière d’éducation de l’Assemblée nationale et du Sénat.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p296-t597 pages=296 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10472,10 +10143,8 @@ La dotation 2016 (1 170 000 €) est majorée de 250 000 € en 2017 afin d’ac
 
 ACTION N° 03 0,6 %
 
-### Communication
-
 <!-- tableau id=p298-t177 pages=298 -->
-Communication
+- **Titre** : Communication
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10489,10 +10158,8 @@ Cette action rassemble :
 
 - les crédits de fonctionnement de la délégation à la communication qui pilote ces activités et coordonne les réseaux des chargés de communication.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p298-t421 pages=298 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10520,10 +10187,8 @@ Les crédits dédiés à la communication du ministère s’élèvent à 4 414 1
 
 ACTION N° 04 0,7 %
 
-### Expertise juridique
-
 <!-- tableau id=p299-t164 pages=299 -->
-Expertise juridique
+- **Titre** : Expertise juridique
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10549,10 +10214,8 @@ Cette action regroupe :
 
 - le conseil et l’assistance en cas de contentieux. Le réseau du médiateur de l’éducation nationale et de l’enseignement supérieur reçoit les réclamations individuelles concernant le fonctionnement du service public de l’éducation nationale dans ses relations avec les usagers et ses agents.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p299-t531 pages=299 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10582,10 +10245,8 @@ Les crédits dédiés aux dépenses juridiques s’élèvent à 5 979 908 € en
 
 ACTION N° 05 0,6 %
 
-### Action internationale
-
 <!-- tableau id=p300-t177 pages=300 -->
-Action internationale
+- **Titre** : Action internationale
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10615,10 +10276,8 @@ Cette action regroupe :
 
 - contribuer à de nouvelles coopérations scolaires et universitaires fondées sur le numérique.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p300-t677 pages=300 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10690,10 +10349,8 @@ Un montant de2 203 543 € en AE et CP est prévu pour financer les subventions 
 
 ACTION N° 06 30,1 %
 
-### Politique des ressources humaines
-
 <!-- tableau id=p302-t502 pages=302 -->
-Politique des ressources humaines
+- **Titre** : Politique des ressources humaines
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10726,10 +10383,8 @@ Cette action regroupe :
 
 La direction générale des ressources humaines et les services du secrétariat général en administration centrale, ainsi que les services académiques (rectorats, DSDEN, vice-rectorats) au niveau déconcentré, assurent le pilotage de cette action. L’école supérieure de l’éducation nationale, de l’enseignement supérieur et de la recherche (ESENESR) est chargée du pilotage et de la mise en œuvre de la formation des personnels d’encadrement des services centraux et déconcentrés ainsi que des établissements publics. Le service interacadémique des examens et concours (SIEC) participe également à la mise en œuvre de la politique RH de l’éducation nationale par l’organisation des concours de recrutement des personnels des trois académies d’Île-de-France.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p303-t308 pages=303 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10752,10 +10407,8 @@ La direction générale des ressources humaines et les services du secrétariat 
 
 - aux résidents, c’est-à-dire aux agents dont la collectivité d’affectation se confond avec la collectivité d’origine ou de résidence habituelle. Ceux-ci peuvent bénéficier d’un congé de trois mois tous les trois ans. Ce congé peut être pris soit en métropole soit outre-mer. Les frais de voyage de l’agent et de sa famille sont pris en charge.
 
-### Prévision de dépenses pour 2018
-
 <!-- tableau id=p303-t717 pages=303 -->
-Prévision de dépenses pour 2018
+- **Titre** : Prévision de dépenses pour 2018
 
 |  | Nombre de dossiers prévisionnels | Coût moyen d'un dossier constaté en 2016 (€) | Coût total (€) |
 | --- | --- | --- | --- |
@@ -10805,7 +10458,7 @@ Le nombre de candidats inscrits aux concours externes (enseignement public des 1
 | Concours 2nd degré (**) | 25 303 591 € | 160 809 | 157,4 € |
 | Total tous concours | 37 035 027 € | 398 146 | 93,0 € |
 
-* dont recrutement des personnels d'encadrement (corps d'inspection, personnels de direction,…) et de bibliothèques ** le coût des concours d'enseignants des premier et second degrés intègre les concours statutaires et réservés (Sauvadet) + session supplémentaire de recrutement de l’académie de Créteil (1er degré)
+- **Note** : * dont recrutement des personnels d'encadrement (corps d'inspection, personnels de direction,…) et de bibliothèques ** le coût des concours d'enseignants des premier et second degrés intègre les concours statutaires et réservés (Sauvadet) + session supplémentaire de recrutement de l’académie de Créteil (1er degré)
 <!-- /tableau -->
 
 Nota bene : la session coïncide avec l’année scolaire, les dépenses afférentes s’exécutent sur deux exercices budgétaires (ex : la session 2016 s’exécute sur les exercices budgétaires 2016 et 2017) Les crédits prévus au titre des honoraires médicaux, qui financent les visites obligatoires de contrôle, d’expertise et d’embauche, effectuées par un médecin agréé sans lien juridique avec l’État, représentent 7 % des dépenses hors titre 2 de concours, soit 1 200 000 €.
@@ -10831,10 +10484,8 @@ La prévision de dépense à ce titre s’élève à 5 738 800 €, pour un volu
 
 Pour 2018, la dotation prévisionnelle de l’ESENESR s’élève à 2 400 000 € dont 220 000 € au titre de la participation annuelle à la formation initiale des médecins scolaires dans le cadre de la convention entre le ministère et l’école des hautes études en santé publique (EHESP).
 
-### Indicateurs d’activité pour l’ESENESR :
-
 <!-- tableau id=p305-t454 pages=305 -->
-Indicateurs d’activité pour l’ESENESR :
+- **Titre** : Indicateurs d’activité pour l’ESENESR :
 
 | Exécution 2016 | Stagiaires | Journées stagiaires | Coût moyen de la journée stagiaire en € |
 | --- | --- | --- | --- |
@@ -10919,10 +10570,8 @@ S’agissant du titre 2, la prévision de fonds de concours, à hauteur de 500 0
 
 ACTION N° 07 6,5 %
 
-### Établissements d'appui de la politique éducative
-
 <!-- tableau id=p308-t164 pages=308 -->
-Établissements d'appui de la politique éducative
+- **Titre** : Établissements d'appui de la politique éducative
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10944,10 +10593,8 @@ Les missions des établissements dont le programme 214 est chef de file sont les
 
 - le CEREQ collecte et diffuse les informations utiles à la compréhension de la relation entre formation et emploi, auprès d’un public de responsables administratifs, syndicaux et d’entreprises au plan national et régional. Ces établissements jouent un rôle majeur dans la mise en œuvre du service public du numérique éducatif et de l’enseignement à distance créés par loi n° 2013-595 du 8 juillet 2013 d’orientation et de programmation pour la refondation de l’école de la République. Une description détaillée des missions et des budgets de ces établissements est présentée dans la partie « Opérateurs » de ce programme.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p308-t646 pages=308 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -10973,10 +10620,8 @@ Une dotation de 156 668 611 € en AE et en CP est destinée à couvrir une part
 
 ACTION N° 08 32,1 %
 
-### Logistique, système d'information, immobilier
-
 <!-- tableau id=p309-t296 pages=309 -->
-Logistique, système d'information, immobilier
+- **Titre** : Logistique, système d'information, immobilier
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -10998,10 +10643,8 @@ L’action 8 a pour finalités la définition, la mise en œuvre et le pilotage 
 
 - les crédits consacrés à la rémunération des personnels de l’administration centrale et des services déconcentrés chargés de ces missions. Le pilotage de cette action est assuré par la direction du numérique pour l’éducation (DNE) pour la part consacrée aux systèmes d’information et à l’informatique et par le service de l’action administrative et des moyens (SAAM) pour la part consacrée au fonctionnement général et à l’immobilier. Les services centraux et déconcentrés, en charge de l’organisation et de la logistique de l’administration du système éducatif, exécutent des dépenses de déplacement, de fonctionnement courant et immobilier, informatique et bureautique, d’investissement immobilier et informatique.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p309-t671 pages=309 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11030,9 +10673,9 @@ La prévision du nombre de missions est liée à la mise en œuvre de plusieurs 
 | Convocations des personnels des services académiques à l’initiative de l’administration centrale | 10 003 | 281 | 2 800 000 |
 | Déplacements des personnels de l’administration centrale (hors Inspections générales) | 2 166 | 410 | 880 000 |
 | Total | 54 801 | 133 | 7 280 000 |
-<!-- /tableau -->
 
-NB : les moyens destinés à couvrir les frais de déplacement des membres des inspections générales s’élèvent à 1,42 M€ et sont inscrits sur l’action 2.
+- **Note** : les moyens destinés à couvrir les frais de déplacement des membres des inspections générales s’élèvent à 1,42 M€ et sont inscrits sur l’action 2.
+<!-- /tableau -->
 
 ### 2/ Fonctionnement courant : 39 700 661 € en AE et CP
 
@@ -11069,10 +10712,8 @@ Le fonctionnement courant recouvre les dépenses de fournitures, matériels, mob
 
 ### 3/ Dépenses d’immobilier : 173 394 511 M€ en AE et 147 110 203 M€ en CP
 
-### - Loyers : 59 909 808 € en AE et 40 032 325 € en CP
-
 <!-- tableau id=p311-t246 pages=311 -->
-\- Loyers : 59 909 808 € en AE et 40 032 325 € en CP
+- **Titre** : - Loyers : 59 909 808 € en AE et 40 032 325 € en CP
 
 | Prévision 2017 | Surfaces en m² | Dépenses en € (AE) | Dépenses en € (CP) | Coût en € (CP) / m² |
 | --- | --- | --- | --- | --- |
@@ -11134,10 +10775,8 @@ Les grands projets informatiques s’inscrivent dans une démarche de renforceme
 
 - OPER@ (ex-Refonte SI Paie des EPLE) : remplacement de l’application « GOSPEL » et des autres applications de paie en EPLE pour assurer la paie des contrats aidés, des assistants d’éducation, des contractuels et des intervenants rémunérés à la vacation. Pour assurer le respect des coûts et des délais, ces projets font l’objet d’un suivi particulier du secrétariat général pour la modernisation de l'action publique (SGMAP) et figurent au panorama des grands projets SI de l’État. L’indicateur 3.4 « Respect des coûts et délais des grands projets » ainsi que les « éléments transversaux du programme » rendent compte de l’avancement de chacun de ces grands projets.
 
-### - Les systèmes d’information - services applicatifs : 25 940 000 € en AE et 24 390 000 € en CP
-
 <!-- tableau id=p312-t619 pages=312 -->
-\- Les systèmes d’information -  services applicatifs : 25 940 000 € en AE et 24 390 000 € en CP
+- **Titre** : - Les systèmes d’information -  services applicatifs : 25 940 000 € en AE et 24 390 000 € en CP
 
 | Prévisions (en M€) | 2018 › AE | 2018 › CP |
 | --- | --- | --- |
@@ -11166,10 +10805,8 @@ SI décisionnel et pilotage Les travaux et les enrichissements liés notamment �
 
 SI Domaine référentiels transverses Le ministère s’est engagé dans le développement de ses télé-services en articulation avec la stratégie interministérielle « État plate-forme ». À ce titre, il s’agit notamment de faire évoluer progressivement les télé-services de façon à faire profiter les utilisateurs (parents par exemple) des bénéfices de FranceConnect (service numérique d’identification en ligne sécurisée mis en œuvre par la DINSIC) pour accéder aux différents outils du ministère : demande de bourses, inscriptions, accès aux ENT, … Les premiers télé-services (TS Bourses, TS LSU) ont été réalisés, de nouveaux télé-services seront développés pour simplifier les démarches administratives.
 
-### Les systèmes d’information – services d’infrastructures : 30 870 000 € en AE et 27 420 000 € en CP
-
 <!-- tableau id=p313-t638 pages=313 -->
-Les systèmes d’information – services d’infrastructures : 30 870 000 € en AE et 27 420 000 € en CP
+- **Titre** : Les systèmes d’information – services d’infrastructures : 30 870 000 € en AE et 27 420 000 € en CP
 
 | Prévisions (en M€) | 2018 › AE | 2018 › CP |
 | --- | --- | --- |
@@ -11214,10 +10851,8 @@ Les services d’infrastructures assurent également l’hébergement des sites 
 
 Dans un contexte de la menace informatique croissante (cyberattaques) qui nécessite une mise à jour plus régulière des outils, des composants techniques et une adaptation des applications, le ministère doit prendre davantage en charge les enjeux de sécurité en renforçant sa capacité à adresser les différents sujets (référentiels, études et homologations, détection et correction, prévention et formation). Le ministère a notamment pour objectif la mise en sûreté urgente des applications jugées à risque, et à terme, l’homologation RGS (référentiel général de sécurité) de l’ensemble du patrimoine applicatif ainsi que la mise en œuvre des préconisations récentes de l’agence nationale de la sécurité des systèmes d’information (ANSSI) à des fins de sécurisation des outils, des infrastructures et des pratiques.
 
-### Les systèmes d’information – services bureautique : 15 000 000 € en AE et 12 200 000 € en CP
-
 <!-- tableau id=p315-t272 pages=315 -->
-Les systèmes d’information – services bureautique : 15 000 000 € en AE et 12 200 000 € en CP
+- **Titre** : Les systèmes d’information – services bureautique : 15 000 000 € en AE et 12 200 000 € en CP
 
 | Prévisions (en M€) | 2018 › AE | 2018 › CP |
 | --- | --- | --- |
@@ -11232,10 +10867,8 @@ Les dépenses sont impactées par le développement de la reprographie en résea
 
 La croissance des besoins et des exigences en matière de bureautique, de collaboratif, de téléphonie et de réseau sans fil est compensée par les économies régulièrement engendrées par l’optimisation régulière des marchés interministériels des outils et la diminution régulière des coûts unitaires.
 
-### Les systèmes d’information – services mutualisés : 3 390 000 € en AE et CP
-
 <!-- tableau id=p315-t581 pages=315 -->
-Les systèmes d’information – services mutualisés : 3 390 000 € en AE et CP
+- **Titre** : Les systèmes d’information – services mutualisés : 3 390 000 € en AE et CP
 
 | Prévisions (en M€) | 2018 › AE | 2018 › CP |
 | --- | --- | --- |
@@ -11267,10 +10900,8 @@ Le ministère poursuit également une stratégie de mutualisation nationale des 
 
 - les équipements d’infrastructures.
 
-### - Le numérique pour l’éducation : 12 080 000 € en AE et CP
-
 <!-- tableau id=p316-t448 pages=316 -->
-\- Le numérique pour l’éducation : 12 080 000 € en AE et CP
+- **Titre** : - Le numérique pour l’éducation : 12 080 000 € en AE et CP
 
 | Prévisions (en M€) | 2018 › AE | 2018 › CP | 2019 › AE | 2019 › CP | 2020 › AE | 2020 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11352,10 +10983,8 @@ La dotation de 2,5 M€ en AE et en CP prévue en 2018 au titre des opérations 
 
 ACTION N° 09 8,4 %
 
-### Certification
-
 <!-- tableau id=p319-t429 pages=319 -->
-Certification
+- **Titre** : Certification
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -11365,10 +10994,8 @@ Certification
 
 Cette action regroupe les crédits d’organisation des examens de l’enseignement général et technologique (brevet, baccalauréats général et technologique, brevet de technicien supérieur…) et de l’enseignement professionnel (CAP, BEP, baccalauréat professionnel…), ainsi que les indemnités de jury liées au déroulement de ces épreuves. Les principaux acteurs concernés sont la direction générale de l’enseignement scolaire, la direction générale de l’enseignement supérieur et de l’insertion professionnelle, l’inspection générale de l’éducation nationale, le service de l’action administrative et des moyens, ainsi que les autorités déconcentrées chargées d’organiser les examens (notamment le service interacadémique des examens et concours (SIEC) pour les trois académies d’Île-de-France).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p319-t666 pages=319 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11397,7 +11024,7 @@ En ce qui concerne les dépenses indemnitaires relevant du titre 2, 56,11 M€ s
 - l’évolution naturelle du coût de la matière d’œuvre.
 
 <!-- tableau id=p320-t546 pages=320 -->
-Synthèse du coût des examens et coût par candidat inscrit – SICEC 2016 (estimation du coût de session) (hors dépenses de rémunération des personnels chargés de l’organisation des examens)
+- **Titre** : Synthèse du coût des examens et coût par candidat inscrit – SICEC 2016 (estimation du coût de session) (hors dépenses de rémunération des personnels chargés de l’organisation des examens)
 
 | Examens * | Frais de jury (titre 2) (1) | Frais d’organisation et de déplacement (hors titre 2) (2) | Coût global d’un examen (3) = (1) + (2) | Nombre de candidats inscrits (4) | Coût par candidat inscrit (5)= (3) / (4) |
 | --- | --- | --- | --- | --- | --- |
@@ -11410,7 +11037,7 @@ Synthèse du coût des examens et coût par candidat inscrit – SICEC 2016 (est
 | Post-bac (dont BTS) | 8 966 794 € | 8 809 122 € | 17 775 916 € | 210 014 | 84,6 € |
 | TOTAL | 53 168 656 € | 27 219 079 € | 80 387 735 € | 2 410 335 | 33,4 € |
 
-* hors CCF Nota bene : la session coïncide avec l'année scolaire, les dépenses afférentes s'exécutent sur deux exercices budgétaires (ex : la session 2016 s'exécute sur les exercices budgétaires 2016 et 2017)
+- **Note** : * hors CCF Nota bene : la session coïncide avec l'année scolaire, les dépenses afférentes s'exécutent sur deux exercices budgétaires (ex : la session 2016 s'exécute sur les exercices budgétaires 2016 et 2017)
 <!-- /tableau -->
 
 <!-- p. 321 -->
@@ -11418,10 +11045,8 @@ Synthèse du coût des examens et coût par candidat inscrit – SICEC 2016 (est
 
 ACTION N° 10 0,1 %
 
-### Transports scolaires
-
 <!-- tableau id=p321-t164 pages=321 -->
-Transports scolaires
+- **Titre** : Transports scolaires
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -11431,10 +11056,8 @@ Transports scolaires
 
 Les crédits imputés sur cette action représentent la participation de l’État au financement des dépenses de transport scolaire (terrestre, aérien ou maritime) en Polynésie française, à Saint-Pierre-et-Miquelon et à Wallis-et-Futuna.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p321-t337 pages=321 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11458,10 +11081,9 @@ Les modalités de la participation financière de l’État aux dépenses de tra
 
 Le volet « Opérateurs » des projets annuels de performance évolue au PLF 2018. Ainsi, les opérateurs ne seront plus détaillés dans les programmes non chef de file et, pour les opérateurs soumis à la comptabilité budgétaire introduite par le décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique, les « compte de résultat » et « tableau de financement abrégé » établis en comptabilité générale ne seront plus publiés.
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p322-t281 pages=322 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p322-t281 pages=322 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | LFI 2017 › Autorisations d’engagement | LFI 2017 › Crédits de paiement | PLF 2018 › Autorisations d’engagement | PLF 2018 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -11475,10 +11097,8 @@ Outre les subventions pour charges de service public versées aux cinq opérateu
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
-
 <!-- tableau id=p322-t544 pages=322 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 
 | Intitulé de l’opérateur | Réalisation 2016 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2016 (1) › ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2016 (1) › ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2016 (1) › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2017 › ETPT rémunérés par ce programme (2) | LFI 2017 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2017 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2017 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2018 › ETPT rémunérés par ce programme (2) | PLF 2018 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2018 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2018 › ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11489,9 +11109,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR LES OPÉRATEURS OU PAR CE PROGRAMME
 | Réseau Canopé |  | 1 414 | 33 | 33 |  | 1 523 | 42 | 41 |  | 1 510 | 38 | 38 |
 | Total ETPT | 18 | 3 177 | 72 | 61 |  | 3 400 | 96 | 76 |  | 3 359 | 95 | 70 |
 
-(1) La réalisation 2016 reprend la présentation du RAP 2016.
-
-(2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
+- **Note** : (1) La réalisation 2016 reprend la présentation du RAP 2016.
+- **Note** : (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 <!-- /tableau -->
 
 La diminution des effectifs au titre du schéma d’emplois des établissements (-13 ETP) se répartit comme suit :
@@ -11506,10 +11125,8 @@ Un abattement technique de -25 ETPT correspondant à des postes demeurés vacant
 
 Dans le cadre des transferts au PLF 2018, une correction technique de -3 ETPT a été appliquée sur le plafond d’emplois du Réseau Canopé (décompte des emplois sur le titre 2).
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES
-
 <!-- tableau id=p323-t226 pages=323 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES
 
 | Intitulé de l’opérateur | Réalisation 2016 (1) | LFI 2017 (3) | PLF 2018 |
 | --- | --- | --- | --- |
@@ -11525,10 +11142,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES
 
 Les emplois rémunérés par d’autres programmes correspondent pour l’essentiel aux enseignants affectés en postes adaptés ou en réemploi au CNED.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p323-t470 pages=323 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | ETPT |
 | --- | --- |
@@ -11595,10 +11210,9 @@ En 2018, les efforts réalisés pour maîtriser les dépenses et, en particulier
 
 Les études réalisées pour définir les modalités de production des enquêtes Génération participent également de cet effort de maîtrise des dépenses publiques, en redéfinissant les modes de collecte et de financement de l’enquête.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p325-t324 pages=325 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p325-t324 pages=325 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement | LFI 2017 › Autorisations d’engagement | LFI 2017 › Crédits de paiement | PLF 2018 › Autorisations d’engagement | PLF 2018 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11614,7 +11228,7 @@ En raison de sa double tutelle, le CEREQ reçoit une subvention pour charges de 
 ### BUDGET INITIAL 2017 DE L’OPÉRATEUR
 
 <!-- tableau id=p325-t602 pages=325 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11640,7 +11254,7 @@ En raison du caractère cyclique des grands dispositifs d’enquêtes, l’activ
 Les ressources de l’établissement en 2017 sont composées de 87,7 % de subventions de l’État, de 0,7 % d’autres financements publics et de 11,6 % de recettes propres.
 
 <!-- tableau id=p326-t252 pages=326 -->
-Équilibre financier (budget initial 2017) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2017) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -11655,10 +11269,9 @@ Les ressources de l’établissement en 2017 sont composées de 87,7 % de subven
 | Total des besoins | 581 | Total des financements | 581 |
 <!-- /tableau -->
 
-### DÉPENSES 2017 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p326-t465 pages=326 unite="(en milliers d’euros)" -->
-DÉPENSES 2017 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p326-t465 pages=326 -->
+- **Titre** : DÉPENSES 2017 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11668,10 +11281,9 @@ DÉPENSES 2017 DE L’OPÉRATEUR PAR DESTINATION
 | Total | 7 253 | 7 253 | 2 044 | 2 217 | 0 | 0 | 39 | 39 | 9 336 | 9 509 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p326-t609 pages=326 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p326-t609 pages=326 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2016 (1) | LFI 2017 (2) | PLF 2018 |
 | --- | --- | --- | --- |
@@ -11733,10 +11345,9 @@ Les travaux d’isolation thermique des portes et fenêtres permettront par aill
 <!-- p. 328 -->
 <!-- entete-page: 328 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLF 2018 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p328-t172 pages=328 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p328-t172 pages=328 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement | LFI 2017 › Autorisations d’engagement | LFI 2017 › Crédits de paiement | PLF 2018 › Autorisations d’engagement | PLF 2018 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11754,7 +11365,7 @@ La subvention pour charges de service public attribuée par le ministère charg�
 ### BUDGET INITIAL 2017 DE L’OPÉRATEUR
 
 <!-- tableau id=p328-t426 pages=328 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11787,7 +11398,7 @@ Ces travaux génèrent un déficit budgétaire de 0,9 M€.
 Les ressources de l’établissement sont composées, en 2017, de 24 % de subventions de l’État, de 1 % d’autres subventions et de 74 % de ressources propres.
 
 <!-- tableau id=p329-t168 pages=329 -->
-Équilibre financier (budget initial 2017) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2017) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -11802,10 +11413,9 @@ Les ressources de l’établissement sont composées, en 2017, de 24 % de subven
 | Total des besoins | 892 | Total des financements | 892 |
 <!-- /tableau -->
 
-### DÉPENSES 2017 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p329-t381 pages=329 unite="(en milliers d’euros)" -->
-DÉPENSES 2017 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p329-t381 pages=329 -->
+- **Titre** : DÉPENSES 2017 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11817,10 +11427,9 @@ DÉPENSES 2017 DE L’OPÉRATEUR PAR DESTINATION
 | Total | 13 900 | 13 900 | 8 959 | 9 244 | 0 | 0 | 4 280 | 1 450 | 27 139 | 24 594 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p329-t571 pages=329 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p329-t571 pages=329 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2016 (1) | LFI 2017 (2) | PLF 2018 |
 | --- | --- | --- | --- |
@@ -11877,10 +11486,9 @@ A l’occasion du renouvellement de certains marchés de maintenance, des gains 
 
 Les budgets des opérations immobilières seront construits en priorisant les travaux orientés vers la sécurité, l’hygiène et les obligations réglementaires.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p330-t666 pages=330 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p330-t666 pages=330 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement | LFI 2017 › Autorisations d’engagement | LFI 2017 › Crédits de paiement | PLF 2018 › Autorisations d’engagement | PLF 2018 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11899,7 +11507,7 @@ La subvention pour charge de service public du CNED est majorée de 3 M€ par r
 ### BUDGET INITIAL 2017 DE L’OPÉRATEUR
 
 <!-- tableau id=p331-t206 pages=331 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -11925,7 +11533,7 @@ En raison de la forte diminution du chiffre d’affaires et du financement des i
 Les ressources de l’établissement en 2017 sont composées de 30,4 % de subventions pour charges de service public, de 1 % d’autres financements publics, et de 69 % de recettes propres.
 
 <!-- tableau id=p331-t585 pages=331 -->
-Équilibre financier (budget initial 2017) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2017) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -11943,10 +11551,9 @@ Les ressources de l’établissement en 2017 sont composées de 30,4 % de subven
 <!-- p. 332 -->
 <!-- entete-page: 332 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLF 2018 -->
 
-### DÉPENSES 2017 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p332-t148 pages=332 unite="(en milliers d’euros)" -->
-DÉPENSES 2017 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p332-t148 pages=332 -->
+- **Titre** : DÉPENSES 2017 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11959,10 +11566,9 @@ DÉPENSES 2017 DE L’OPÉRATEUR PAR DESTINATION
 | Total | 57 946 | 57 946 | 19 955 | 22 396 | 15 | 15 | 7 688 | 9 313 | 85 604 | 89 670 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p332-t350 pages=332 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p332-t350 pages=332 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2016 (1) | LFI 2017 (2) | PLF 2018 |
 | --- | --- | --- | --- |
@@ -12036,10 +11642,9 @@ En outre, des actions de rationalisation de l'offre de biens et de services cour
 <!-- p. 334 -->
 <!-- entete-page: 334 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLF 2018 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p334-t158 pages=334 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p334-t158 pages=334 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement | LFI 2017 › Autorisations d’engagement | LFI 2017 › Crédits de paiement | PLF 2018 › Autorisations d’engagement | PLF 2018 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12053,7 +11658,7 @@ La subvention pour charges de service public est minorée de 0,12 M€ en 2018. 
 ### BUDGET INITIAL 2017 DE L’OPÉRATEUR
 
 <!-- tableau id=p334-t351 pages=334 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12086,7 +11691,7 @@ Les ressources de l’établissement en 2017 sont composées de 71 % de subventi
 <!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 335 -->
 
 <!-- tableau id=p335-t130 pages=335 -->
-Équilibre financier (budget initial 2017) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2017) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -12101,10 +11706,9 @@ Les ressources de l’établissement en 2017 sont composées de 71 % de subventi
 | Total des besoins | 1 814 | Total des financements | 1 814 |
 <!-- /tableau -->
 
-### DÉPENSES 2017 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p335-t343 pages=335 unite="(en milliers d’euros)" -->
-DÉPENSES 2017 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p335-t343 pages=335 -->
+- **Titre** : DÉPENSES 2017 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12116,10 +11720,9 @@ DÉPENSES 2017 DE L’OPÉRATEUR PAR DESTINATION
 | Total | 27 550 | 27 550 | 11 645 | 11 635 | 0 | 0 | 2 248 | 2 480 | 41 443 | 41 665 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p335-t557 pages=335 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p335-t557 pages=335 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2016 (1) | LFI 2017 (2) | PLF 2018 |
 | --- | --- | --- | --- |
@@ -12191,10 +11794,9 @@ La suppression de certaines références (économiquement non pertinentes) sera 
 
 De même, la rationalisation du parc automobile et de la politique de déplacement des agents sera poursuivie.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p337-t264 pages=337 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p337-t264 pages=337 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2016 › Autorisations d’engagement | Réalisation 2016 › Crédits de paiement | LFI 2017 › Autorisations d’engagement | LFI 2017 › Crédits de paiement | PLF 2018 › Autorisations d’engagement | PLF 2018 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12214,7 +11816,7 @@ L’écart entre la LFI et le budget initial s’explique par le versement, par 
 ### BUDGET INITIAL 2017 DE L’OPÉRATEUR
 
 <!-- tableau id=p337-t569 pages=337 -->
-Autorisations budgétaires (en milliers d’euros)
+- **Titre** : Autorisations budgétaires (en milliers d’euros)
 
 | Dépenses | Autorisations d’engagement | Crédits de paiement | Recettes |  |
 | --- | --- | --- | --- | --- |
@@ -12249,7 +11851,7 @@ Le déficit budgétaire de l’établissement s’explique, pour l’essentiel, 
 Les ressources de l’établissement en 2017 sont composées de 77,6 % de subventions de l’État, 9,1 % de financements publics et 13,3 % de ressources propres.
 
 <!-- tableau id=p338-t332 pages=338 -->
-Équilibre financier (budget initial 2017) (en milliers d’euros)
+- **Titre** : Équilibre financier (budget initial 2017) (en milliers d’euros)
 
 | Besoins |  | Financement |  |
 | --- | --- | --- | --- |
@@ -12264,10 +11866,9 @@ Les ressources de l’établissement en 2017 sont composées de 77,6 % de subven
 | Total des besoins | 6 028 | Total des financements | 6 028 |
 <!-- /tableau -->
 
-### DÉPENSES 2017 DE L’OPÉRATEUR PAR DESTINATION
-
-<!-- tableau id=p338-t545 pages=338 unite="(en milliers d’euros)" -->
-DÉPENSES 2017 DE L’OPÉRATEUR PAR DESTINATION
+<!-- tableau id=p338-t545 pages=338 -->
+- **Titre** : DÉPENSES 2017 DE L’OPÉRATEUR PAR DESTINATION
+- **Unité** : (en milliers d’euros)
 
 | Destination | Personnel › AE | Personnel › CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12281,10 +11882,9 @@ DÉPENSES 2017 DE L’OPÉRATEUR PAR DESTINATION
 <!-- p. 339 -->
 <!-- entete-page: PLF 2018 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 339 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
-<!-- tableau id=p339-t148 pages=339 unite="(en ETPT)" -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+<!-- tableau id=p339-t148 pages=339 -->
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Unité** : (en ETPT)
 
 |  | Réalisation 2016 (1) | LFI 2017 (2) | PLF 2018 |
 | --- | --- | --- | --- |
@@ -12356,10 +11956,8 @@ Dans l’enseignement agricole, le « bien-vivre ensemble » a toujours été co
 
 Enfin, la volonté que l’appareil de formation agricole s’adapte, innove et expérimente, conformément aux nouvelles exigences de la société et aux besoins des futurs professionnels, s’accompagne de la préoccupation constante de maîtriser les coûts et de consolider la santé financière des établissements d’enseignement et de formation. Ces buts sont poursuivis à travers l’objectif 2 et se concrétisent, d’une part, via des dialogues de gestion portant sur l’adéquation entre la structure pédagogique et les moyens mis en œuvre (tant au niveau central, entre la DGER et les DRAAF, qu’au niveau local, entre les DRAAF et les établissements), d’autre part, par une action de vérification et, le cas échéant, de redressement, par la maîtrise des coûts, de la santé financière des établissements publics.
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p343-t670 pages=343 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -12397,7 +11995,7 @@ Cet indicateur permet de suivre :
 ### INDICATEUR 1.1 Taux de réussite aux examens
 
 <!-- tableau id=p344-t502 pages=344 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12426,7 +12024,7 @@ Il s'agit maintenant de consolider ces bons résultats. Ainsi, la prévision 201
 ### INDICATEUR 1.2 Taux d’insertion professionnelle
 
 <!-- tableau id=p345-t265 pages=345 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12466,7 +12064,7 @@ Le niveau d’atteinte de cet objectif est mesuré par deux indicateurs d’effi
 ### INDICATEUR 2.1 Coût unitaire de formation par élève pour l'État (enseignement agricole public)
 
 <!-- tableau id=p346-t332 pages=346 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12493,7 +12091,7 @@ L’augmentation annuelle des effectifs d’enseignants depuis 2014 était princ
 ### INDICATEUR 2.2 Taux d'heures d'enseignement devant des groupes de 10 élèves ou moins (classes, sections, groupes de TP/TD)
 
 <!-- tableau id=p347-t183 pages=347 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12519,10 +12117,8 @@ L’objectif, à terme, est de ne pas dépasser 1,5 à 2 % pour les classes enti
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p348-t255 pages=348 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12534,10 +12130,8 @@ L’objectif, à terme, est de ne pas dépasser 1,5 à 2 % pour les classes enti
 | Total | 955 698 076 | 9 456 495 | 487 226 996 | 170 000 | 1 452 551 567 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p348-t472 pages=348 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12554,10 +12148,8 @@ L’objectif, à terme, est de ne pas dépasser 1,5 à 2 % pour les classes enti
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p349-t255 pages=349 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12569,10 +12161,8 @@ L’objectif, à terme, est de ne pas dépasser 1,5 à 2 % pour les classes enti
 | Total | 934 547 731 | 5 521 995 | 477 428 706 | 170 000 | 1 417 668 432 |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p349-t472 pages=349 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12587,10 +12177,8 @@ L’objectif, à terme, est de ne pas dépasser 1,5 à 2 % pour les classes enti
 <!-- p. 350 -->
 <!-- entete-page: 350 Enseignement technique agricole Programme n° 143 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p350-t237 pages=350 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Demandées pour 2018 | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Demandés pour 2018 |
 | --- | --- | --- | --- | --- |
@@ -12619,10 +12207,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2018 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2018. L'impact des dispositions fiscales de ce dernier sur les recettes 2018 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p351-t352 pages=351 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p351-t352 pages=351 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (En millions d’euros)
 
 |  | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage pour 2016 | Chiffrage pour 2017 | Chiffrage pour 2018 |
 | --- | --- | --- | --- | --- |
@@ -12639,10 +12226,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p352-t224 pages=352 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12656,10 +12241,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### MESURES DE TRANSFERTS
-
 <!-- tableau id=p352-t485 pages=352 -->
-MESURES DE TRANSFERTS
+- **Titre** : MESURES DE TRANSFERTS
 
 |  | Crédits › T2 hors CAS Pensions | Crédits › T2 CAS Pensions | Crédits › Total T2 | Crédits › Hors T2 AE | Crédits › Hors T2 CP | Crédits › Total AE | Crédits › Total CP | Emplois › ETPT ministériels | Emplois › ETPT Hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12670,10 +12253,8 @@ MESURES DE TRANSFERTS
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
 <!-- tableau id=p352-t653 pages=352 -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 
 | Catégorie d’emplois | Plafond autorisé pour 2017 (1) | Effet des mesures de périmètre pour 2018 (2) | Effet des mesures de transfert pour 2018 (3) | Effet des corrections techniques pour 2018 (4) | Impact des schémas d’emplois pour 2018 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2017 sur 2018 (7) | dont impact des schémas d'emplois 2018 sur 2018 (8) | Plafond demandé pour 2018 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12688,10 +12269,9 @@ EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 <!-- p. 353 -->
 <!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 353 -->
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p353-t174 pages=353 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p353-t174 pages=353 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12715,10 +12295,8 @@ Le nombre de primo-recrutements ne peut être déterminé a priori. Il sera ajus
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p353-t523 pages=353 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2017 ETPT | PLF 2018 ETPT |
 | --- | --- | --- |
@@ -12733,10 +12311,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Le plafond d’emplois du programme 143 est imputé uniquement sur la catégorie « Autres » qui correspond aux personnels et enseignants des établissements locaux d’enseignement technique agricole publics et privés.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p353-t708 pages=353 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | ETPT |
 | --- | --- |
@@ -12752,10 +12328,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 Les effectifs du programme sont gérés par des agents rattachés au programme 215 « Conduite et pilotage des politiques de l’agriculture ». Les indicateurs de gestion des ressources humaines sont donc retracés au niveau ministériel sur ce programme.
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p354-t212 pages=354 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2017 | PLF 2018 |
 | --- | --- | --- |
@@ -12776,10 +12350,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 Il est prévu un versement d’allocations d’aide au retour à l’emploi à hauteur de 3 097 765 € pour 569 bénéficiaires.
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p354-t450 pages=354 unite="(en millions d’euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p354-t450 pages=354 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d’euros)
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
@@ -12821,10 +12394,8 @@ La ligne « Autres » de la rubrique « Débasage de dépenses au profil atypiqu
 
 Les montants présentés seront susceptibles d’évoluer au regard des décisions qui seront prises par le Gouvernement à l’issue du rendez-vous salarial prévu à l’automne 2017.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p355-t362 pages=355 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût moyen chargé HCAS › Coût d’entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d’entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -12835,10 +12406,8 @@ COÛTS ENTRÉE-SORTIE
 | Enseignants | 32 988 | 44 037 | 36 516 | 27 956 | 37 778 | 30 946 |
 <!-- /tableau -->
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p355-t504 pages=355 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2018 | Coût 2018 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12874,10 +12443,9 @@ Les mesures présentées seront susceptibles d’évoluer au regard des décisio
 
 Comme pour l'ensemble des programmes du ministère, l'action sociale du programme 143 est portée par le programme 215 « Conduite et pilotage des politiques de l'agriculture ». Le projet annuel de performance de ce programme en détaille les principaux dispositifs, montants et bénéficiaires.
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p356-t381 pages=356 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p356-t381 pages=356 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur | AE PLF 2018 | CP PLF 2018 |
 | --- | --- | --- |
@@ -12894,20 +12462,16 @@ SUBVENTIONS AUX OPÉRATEURS
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2017
-
 <!-- tableau id=p357-t187 pages=357 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2017
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2017
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 (RAP 2016) | 83 909 | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 y.c. travaux de fin de gestion postérieurs au RAP 2016 | AE LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | 476 778 481 | CP LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | 476 765 290 | Évaluation des engagements non couverts par des paiements au 31/12/2017 | 83 909 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p357-t311 pages=357 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2018 |  | CP 2019 |  | CP 2020 |  | CP au-delà de 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -12917,10 +12481,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2017
 
 Totaux 496 853 491 83 909
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
-
 <!-- tableau id=p357-t535 pages=357 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
 
 | CP 2018 demandés sur AE nouvelles en 2018 / AE 2018 | CP 2019 sur AE nouvelles en 2018 / AE 2018 | CP 2020 sur AE nouvelles en 2018 / AE 2018 | CP au-delà de 2020 sur AE nouvelles en 2018 / AE 2018 |
 | --- | --- | --- | --- |
@@ -12936,10 +12498,8 @@ Depuis 2013, les subventions allouées aux établissements privés ont été cal
 
 ACTION N° 01 52,3 %
 
-### Mise en oeuvre de l'enseignement dans les établissements publics
-
 <!-- tableau id=p358-t222 pages=358 -->
-Mise en oeuvre de l'enseignement dans les établissements publics
+- **Titre** : Mise en oeuvre de l'enseignement dans les établissements publics
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -12959,10 +12519,8 @@ Cette action regroupe les moyens humains et financiers affectés à la mise en �
 
 - Réparation des accidents du travail des élèves et des étudiants (2 296 109 € en AE=CP en hors titre 2).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p358-t658 pages=358 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13057,10 +12615,8 @@ L'EPN de Rambouillet, installé dans le cadre du Domaine national de Rambouillet
 
 ACTION N° 02 40,5 %
 
-### Mise en oeuvre des enseignements dans les établissements privés
-
 <!-- tableau id=p361-t460 pages=361 -->
-Mise en oeuvre des enseignements dans les établissements privés
+- **Titre** : Mise en oeuvre des enseignements dans les établissements privés
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -13079,10 +12635,8 @@ Ces moyens se répartissent principalement en :
 <!-- p. 362 -->
 <!-- entete-page: 362 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p362-t156 pages=362 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13120,10 +12674,8 @@ Les articles L. 813-10-2 et R. 813-56 à 59 du code rural et de la pêche mariti
 
 ACTION N° 03 6,6 %
 
-### Aide sociale aux élèves (enseignement public et privé)
-
 <!-- tableau id=p363-t457 pages=363 -->
-Aide sociale aux élèves (enseignement public et privé)
+- **Titre** : Aide sociale aux élèves (enseignement public et privé)
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -13140,10 +12692,8 @@ Cette action permet également la prise en charge des dépenses liées à la sco
 <!-- p. 364 -->
 <!-- entete-page: 364 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p364-t156 pages=364 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13216,10 +12766,8 @@ Cette dotation est en progression en 2018 (+14,4 %), renouvelant l’effort déj
 
 ACTION N° 04 0,2 %
 
-### Évolution des compétences et dynamique territoriale
-
 <!-- tableau id=p365-t667 pages=365 -->
-Évolution des compétences et dynamique territoriale
+- **Titre** : Évolution des compétences et dynamique territoriale
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -13246,10 +12794,8 @@ Cette action regroupe les moyens humains et financiers affectés à la mise en �
 
 - le développement des partenariats pour la mise en œuvre de la mission de coopération internationale, le développement de la mobilité à l’international des jeunes de l’enseignement technique agricole grâce à des bourses.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p366-t330 pages=366 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -13338,10 +12884,8 @@ Ces crédits financent :
 
 ACTION N° 05 0,4 %
 
-### Moyens communs à l'enseignement technique agricole, public et privé
-
 <!-- tableau id=p368-t232 pages=368 -->
-Moyens communs à l'enseignement technique agricole, public et privé
+- **Titre** : Moyens communs à l'enseignement technique agricole, public et privé
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -13369,10 +12913,8 @@ Ces moyens se répartissent comme suit :
 
 - Suivi de l’insertion professionnelle et Observatoire de l’enseignement technique agricole Un Observatoire de l’enseignement technique agricole a été créé par arrêté du 15 juillet 2015. Il est chargé d’évaluer l’organisation et les résultats de l’enseignement technique agricole public et privé, notamment au regard des besoins de qualification et d’emploi, et de l’insertion scolaire et professionnelle des élèves, étudiants, apprentis et stagiaires.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p368-t699 pages=368 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |

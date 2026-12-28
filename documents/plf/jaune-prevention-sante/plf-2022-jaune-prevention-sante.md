@@ -28,7 +28,6 @@ errata: []
 # PRÉVENTION EN SANTÉ
 
 <!-- p. 2 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 2 sur 334 -->
 
 # Avant-propos
 
@@ -39,7 +38,6 @@ errata: []
 ### Il s’agit, dans un premier temps, de définir les notions de prévention et de promotion de la santé, ainsi que le périmètre retenu pour mesurer les crédits mobilisés en faveur de cette politique publique. Le choix de détailler ces dépenses par programme budgétaire et par thématique permet d’offrir une vision globale et stratégique de la pré- vention en France.
 
 <!-- p. 3 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 3 sur 334 -->
 
 # Table des matières
 
@@ -79,7 +77,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 4 sur 334 -->
 
 ### 5.1.6.1 SG - Secrétariat général du ministère de l'éducation nationale, de la jeunesse et des
 
@@ -125,7 +122,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 5 sur 334 -->
 
 <!-- sommaire -->
 - 6. Explication des politiques de Prévention : DSS / ASSURANCE MALADIE - CNAM / ARS — p. 214
@@ -157,7 +153,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 7 sur 334 -->
 
 ## 1. Introduction
 
@@ -182,7 +177,6 @@ errata: []
 ### Elles visent, dans une démarche de responsabilisation, à permettre l'appropriation des outils de prévention et d'éducation à la santé.
 
 <!-- p. 8 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 8 sur 334 -->
 
 ## 1.2. Les modalités de mise en œuvre de cette politique publique
 
@@ -211,7 +205,6 @@ errata: []
 ### Par exemple, les actes de prévention non institutionnelle, c’est-à-dire financés par l’Assurance maladie et les mé- nages, sont intégrés dans la consommation de soins et biens médiaux (CSBM). Cependant, au sein de cet agrégat, les actes de prévention ne sont pas distingués. Cartographier l’ensemble des dépenses de prévention suppose de pouvoir identifier et isoler les soins préventifs dispersés au sein de la CSBM. Pour cela, il faudrait pouvoir s’appuyer sur une définition précise de la prévention et disposer d’informations suffisantes issues des systèmes d’information.
 
 <!-- p. 9 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 9 sur 334 -->
 
 ## 1.3. Les financements innovants de la prévention
 
@@ -234,7 +227,6 @@ errata: []
 ### Issue d’une recommandation du rapport de la commission des 1000 premiers jours publié en septembre 2020, une expérimentation intitulée « RéPAP » (pour référent parcours périnatalité) a été autorisée à l’été 2021. Pilotée par la Direction générale de la santé, cette expérimentation vise à construire un parcours coordonné personnalisé de périnatalité, de la grossesse aux trois mois de l’enfant, grâce à l’accompagnement d’un référent parcours périnata- lité. L’expérimentation s’adresse à toutes les femmes, et plus particulièrement aux femmes en situation de vulné- rabilité. Le financement de l’expérimentation s’élève à 1,5 million d’euros.
 
 <!-- p. 10 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 10 sur 334 -->
 
 ## 1.4. La prévention dans le cadre de la crise sanitaire de la Covid-19
 
@@ -267,7 +259,6 @@ errata: []
 ### vention selon l’objectif qu’elles poursuivent, toutes administrations confondues.
 
 <!-- p. 11 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 11 sur 334 -->
 
 ### Dans ce cadre, sept grandes thématiques ont été définies pour retracer les différents objectifs assignés à la politique de prévention et de promotion de la santé :
 
@@ -306,7 +297,6 @@ errata: []
 ### Les informations financières relatives aux collectivités territoriales ont été fournies par la DREES qui inclue les ac- tions de prévention en santé dans son document annuel dédié aux comptes de la santé. Les données fournies par la DREES prennent en compte exclusivement les dépenses institutionnelles.
 
 <!-- p. 12 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 12 sur 334 -->
 
 ## 3. Calendrier et recueil des données
 
@@ -316,10 +306,8 @@ errata: []
 
 ## 4.1. Présentation des directions et des opérateurs concourant à la politique transversale
 
-### Les acteurs « Porteurs Responsables » de l’action sont les entités ou DAC1 qui ont répondu aux questions budgétaires, entre juin et septembre 2021, pour la mise en place de ce jaune budgétaire.
-
 <!-- tableau id=p012-t352 pages=12 -->
-Les acteurs « Porteurs Responsables » de l’action sont les entités ou DAC1 qui ont répondu aux questions budgétaires, entre juin et septembre 2021, pour la mise en place de ce jaune budgétaire.
+- **Titre** : Les acteurs « Porteurs Responsables » de l’action sont les entités ou DAC1 qui ont répondu aux questions budgétaires, entre juin et septembre 2021, pour la mise en place de ce jaune budgétaire.
 
 | Caisses nationales (Santé), agences régionales et nationales (Santé) et opérateurs (Hors Santé) | Caisses nationales (Santé), agences régionales et nationales (Santé) et opérateurs (Hors Santé) |
 | --- | --- |
@@ -342,12 +330,9 @@ Les acteurs « Porteurs Responsables » de l’action sont les entités ou DAC1 
 [^1]: 1 DAC : Directions en Administration Centrale
 
 <!-- p. 13 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 13 sur 334 -->
-
-## Premier Ministre / PM
 
 <!-- tableau id=p013-t091 pages=13 -->
-Premier Ministre / PM
+- **Titre** : Premier Ministre / PM
 
 |  |  |
 | --- | --- |
@@ -356,10 +341,8 @@ Premier Ministre / PM
 | › SIG | Service d’informations du gouvernement |
 <!-- /tableau -->
 
-## Ministère de la cohésion des territoires et des relations avec les collectivités territoriales / MCTRCT
-
 <!-- tableau id=p013-t205 pages=13 -->
-Ministère de la cohésion des territoires et des relations avec les collectivités territoriales / MCTRCT
+- **Titre** : Ministère de la cohésion des territoires et des relations avec les collectivités territoriales / MCTRCT
 
 |  |  |
 | --- | --- |
@@ -371,10 +354,8 @@ Ministère de la cohésion des territoires et des relations avec les collectivit
 
 ## DGMIC Direction générale des médias et des industries culturelles
 
-## Ministère de la justice / MJ
-
 <!-- tableau id=p013-t362 pages=13 -->
-Ministère de la justice / MJ
+- **Titre** : Ministère de la justice / MJ
 
 |  |  |
 | --- | --- |
@@ -385,10 +366,8 @@ Ministère de la justice / MJ
 | › DPJJ | Direction de la protection judiciaire de la jeunesse |
 <!-- /tableau -->
 
-## Ministère de la transition écologique et solidaire / MTES
-
 <!-- tableau id=p013-t523 pages=13 -->
-Ministère de la transition écologique et solidaire / MTES
+- **Titre** : Ministère de la transition écologique et solidaire / MTES
 
 |  |  |
 | --- | --- |
@@ -400,10 +379,8 @@ Ministère de la transition écologique et solidaire / MTES
 | › DHUP | Direction de l’habitat, de l’urbanisme et des paysages |
 <!-- /tableau -->
 
-## Ministère de l’agriculture et de l’alimentation/ MAA
-
 <!-- tableau id=p013-t706 pages=13 -->
-Ministère de l’agriculture et de l’alimentation/ MAA
+- **Titre** : Ministère de l’agriculture et de l’alimentation/ MAA
 
 |  |  |
 | --- | --- |
@@ -412,12 +389,9 @@ Ministère de l’agriculture et de l’alimentation/ MAA
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 14 sur 334 -->
-
-## Ministère de l'économie, des finances et de la relance / MEFR
 
 <!-- tableau id=p014-t105 pages=14 -->
-Ministère de l'économie, des finances et de la relance / MEFR
+- **Titre** : Ministère de l'économie, des finances et de la relance / MEFR
 
 |  |  |
 | --- | --- |
@@ -426,10 +400,8 @@ Ministère de l'économie, des finances et de la relance / MEFR
 | › DGE | Direction générale des entreprises |
 <!-- /tableau -->
 
-## Ministère de l'éducation nationale, de la jeunesse et des sports / MENJS
-
 <!-- tableau id=p014-t219 pages=14 -->
-Ministère de l'éducation nationale, de la jeunesse et des sports / MENJS
+- **Titre** : Ministère de l'éducation nationale, de la jeunesse et des sports / MENJS
 
 |  |  |
 | --- | --- |
@@ -443,10 +415,8 @@ Ministère de l'éducation nationale, de la jeunesse et des sports / MENJS
 
 ## DGESIP Direction générale de l'enseignement supérieur et de l’insertion professionnelle
 
-## Ministère de l’intérieur / MI
-
 <!-- tableau id=p014-t419 pages=14 -->
-Ministère de l’intérieur / MI
+- **Titre** : Ministère de l’intérieur / MI
 
 |  |  |
 | --- | --- |
@@ -459,10 +429,8 @@ Ministère de l’intérieur / MI
 | › DEFAPI | Direction de l’évaluation de la performance, de l’achat, des finances et de l’immobilier |
 <!-- /tableau -->
 
-## Ministère des armées / MA
-
 <!-- tableau id=p014-t626 pages=14 -->
-Ministère des armées / MA
+- **Titre** : Ministère des armées / MA
 
 |  |  |
 | --- | --- |
@@ -471,12 +439,9 @@ Ministère des armées / MA
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 15 sur 334 -->
-
-## Ministère des solidarités et de la santé / MSS
 
 <!-- tableau id=p015-t112 pages=15 -->
-Ministère des solidarités et de la santé / MSS
+- **Titre** : Ministère des solidarités et de la santé / MSS
 
 |  |  |
 | --- | --- |
@@ -499,12 +464,9 @@ Ministère des solidarités et de la santé / MSS
 ## DGOM Direction générale de l'outre-mer
 
 <!-- p. 16 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 16 sur 334 -->
-
-## 4.2. Liste des programmes budgétaires contribuant à la politique transversale Prévention en santé
 
 <!-- tableau id=p016-t080 pages=16-19 -->
-4.2. Liste des programmes budgétaires contribuant à la politique transversale Prévention en santé
+- **Titre** : 4.2. Liste des programmes budgétaires contribuant à la politique transversale Prévention en santé
 
 | Programmes | Responsables de programmes |
 | --- | --- |
@@ -535,10 +497,8 @@ Ministère des solidarités et de la santé / MSS
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 19 sur 334 -->
 
 <!-- p. 20 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 20 sur 334 -->
 
 ## 5. Explication des politiques de Prévention : État / Ministères-DAC/Programmes
 
@@ -578,7 +538,6 @@ JAUNE PRIORITE PREVENTION
 ### questions attachées aux projets relevant des responsabilités fonctionnelles du SGA.
 
 <!-- p. 21 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 21 sur 334 -->
 
 ### Depuis 2015, l’ensemble des crédits de masse salariale sont inscrits sur le programme 212 « Soutien de la politique de défense ». Le ministère des Armées prend les mesures nécessaires pour préserver la santé et la sécurité de ses agents. Il applique les principes généraux de prévention et met en place une organisation permettant de mener des actions de prévention des risques professionnels, d'information et de formation.
 
@@ -588,10 +547,8 @@ JAUNE PRIORITE PREVENTION
 
 ## Méthode
 
-### Le périmètre des métiers retenus dans la valorisation est le suivant :
-
 <!-- tableau id=p021-t423 pages=21-22 -->
-Le périmètre des métiers retenus dans la valorisation est le suivant :
+- **Titre** : Le périmètre des métiers retenus dans la valorisation est le suivant :
 
 | Libellé Filière | Description Filière |
 | --- | --- |
@@ -610,7 +567,6 @@ Le périmètre des métiers retenus dans la valorisation est le suivant :
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 22 sur 334 -->
 
 ## 5.1.2. EMA / SSA - MINISTÈRE DES ARMÉES
 
@@ -628,7 +584,6 @@ Placé sous l’autorité du chef d’état-major des armées (CEMA), le program
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 23 sur 334 -->
 
 ### L’augmentation des crédits de l’action 5 « Logistique et soutien interarmées » entre la LFI 2020 (9,7 M€ en AE et 9,9 M€ en CP) et l’exécution 2020 (46,5 M€ en AE et 44,9 M€ en CP) s’explique par un montant des surcoûts générés par la prise en charge de dépenses liées à la crise sanitaire plus important que les moindres dépenses liées par ailleurs à cette crise :
 
@@ -647,7 +602,6 @@ Placé sous l’autorité du chef d’état-major des armées (CEMA), le program
 ### 135 692 VMP.
 
 <!-- p. 24 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 24 sur 334 -->
 
 ### Le SSA réalise également d’importantes campagnes de vaccination auprès du personnel militaire. En 2020 la direction des approvisionnements en produits de santé des armées (DAPSA) a approvisionné la médecine des forces en vaccins pour une valeur totale de 5,05 M€. Cette somme inclut notamment :
 
@@ -676,7 +630,6 @@ Placé sous l’autorité du chef d’état-major des armées (CEMA), le program
 ### 2019).Cette externalisation devrait continuer à se développer dans les années à venir pour compenser les départs à la retraite de médecins civils Le budget prévisionnel pour l’externalisation des marchés de médecine de prévention est estimé à 4,5 millions d’euros pour 2021 et 2022. En 2020, 198 médecins étaient désignés médecins adjoints chargés de la médecine de prévention. Ces derniers doivent bénéficier en priorité du développement professionnel continu (DPC) en médecine de prévention réalisé par les six médecins des armées qualifiés en médecine du travail sous la tutelle pédagogique de l’école du Val-de-Grâce. Par ailleurs, la mission du service de protection radiologique des armées (SPRA) est de participer à l'application, au sein des organismes du ministère des Armées, des mesures de protection des personnes contre les rayonnements ionisants. Enfin, les armées, dans le cadre de la formation continue, mettent en place des formations aux premiers secours et HSCT au profit de leur personnel.
 
 <!-- p. 25 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 25 sur 334 -->
 
 ## Prévention et lutte contre la consommation de drogues
 
@@ -705,7 +658,6 @@ Placé sous l’autorité du chef d’état-major des armées (CEMA), le program
 [^2]: 2 Impact des politiques de confinement sur le bien-être dans la communauté de défense
 
 <!-- p. 26 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 26 sur 334 -->
 
 - Enquête DéCAMil-BSPP : un protocole d’étude DéCAMil-BSPP (Déterminants des conduites addictives chez
 
@@ -721,10 +673,8 @@ Placé sous l’autorité du chef d’état-major des armées (CEMA), le program
 
 ### (Santé publique France - SPF).
 
-### Par ailleurs, des travaux universitaires abordant cette thématique sont régulièrement menés par les personnels du SSA. Le bilan des travaux réalisés ou en cours sur les deux dernières années fait état de cinq thèses de médecine :
-
 <!-- tableau id=p026-t418 pages=26 -->
-Par ailleurs, des travaux universitaires abordant cette thématique sont régulièrement menés par les personnels du SSA. Le bilan des travaux réalisés ou en cours sur les deux dernières années fait état de cinq thèses de médecine :
+- **Titre** : Par ailleurs, des travaux universitaires abordant cette thématique sont régulièrement menés par les personnels du SSA. Le bilan des travaux réalisés ou en cours sur les deux dernières années fait état de cinq thèses de médecine :
 
 | Titre | État actuel | Finalité |
 | --- | --- | --- |
@@ -736,7 +686,6 @@ Par ailleurs, des travaux universitaires abordant cette thématique sont réguli
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 27 sur 334 -->
 
 ## Plans de santé et actions de prévention et promotion de la santé
 
@@ -769,7 +718,6 @@ Par ailleurs, des travaux universitaires abordant cette thématique sont réguli
 [^3]: 3 Enquête sur la santé et les besoins en prévention des militaires, de leurs familles et des retraités.
 
 <!-- p. 28 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 28 sur 334 -->
 
 ### o Durant la carrière : pour les emplois à risque définis par les armées (personnel navigant par exemple) ou
 
@@ -800,7 +748,6 @@ Par ailleurs, des travaux universitaires abordant cette thématique sont réguli
 ### L’action 08 « qualité de l’alimentation et offre alimentaire » vise à assurer l’accès de la population à une alimentation sûre, diversifiée, en quantité suffisante, de bonne qualité gustative et nutritionnelle, et produite dans des conditions durables. Elle est mise en œuvre de façon opérationnelle par le programme national pour l’alimentation (PNA)
 
 <!-- p. 29 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 29 sur 334 -->
 
 ### qui repose sur trois axes : la justice sociale, l’éducation à l’alimentation et la lutte contre le gaspillage alimentaire et deux leviers transversaux : la restauration collective et les projets alimentaires territoriaux. Le PNA a été rénové en 2019 pour traduire les orientations de la feuille de route 2018-2022 de la politique de l’alimentation issue des États généraux de l’alimentation. Il accompagne en particulier l’application des dispositions de la loi dite EGalim qui sont relatives à la restauration collective, à l’alimentation favorable à la santé et au renforcement des dynamiques locales au service d’une meilleure alimentation. Les dépenses de l’action 08 permettent le financement de l’Observatoire de la qualité de l’alimentation (Oqali) afin de suivre les évolutions qualitatives de la qualité nutritionnelle de l’offre alimentaire, de disposer de paramètres socio-économiques dans un contexte de lutte contre les inégalités sociales, ainsi que d’évaluer l’impact des engagements contractuels pris par le secteur agroalimentaire en matière d’amélioration de la qualité de l’offre alimentaire et l’impact de la mise en œuvre de l’étiquetage nutritionnel (Nutri-Score). La subvention concernant l’Oqali au titre de l’action 08 du programme 206 est de 225 000 euros par an pour financer le fonctionnement de l’INRAE.
 
@@ -819,7 +766,6 @@ Par ailleurs, des travaux universitaires abordant cette thématique sont réguli
 ### Projets alimentaires territoriaux (PAT), qui peuvent notamment viser l’approvisionnement de la restauration collective en produits durables et de qualité, l’accompagnement de l’évolution des régimes alimentaires, l’introduction des légumineuses, l’éducation à l’alimentation, la lutte contre la précarité alimentaire ou la lutte contre le gaspillage alimentaire. Cet appel à projet permet également de financer des projets d’innovation ou d’essaimage sur ces thèmes liés à l’alimentation et la nutrition.
 
 <!-- p. 30 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 30 sur 334 -->
 
 ### L’appel à projet a fait l’objet en 2019 de 1 000 000 € en AE et 800 000 € en CP, et en 2020 et 2021 de 1 300 000 € d’AE et
 
@@ -858,7 +804,6 @@ Par ailleurs, des travaux universitaires abordant cette thématique sont réguli
 ### Ils constituent également une composante active du service de proximité. L’originalité de l’enseignement technique agricole réside, outre la mission de formation initiale et continue, dans la mise en œuvre de quatre missions supplémentaires, inscrites dans la loi : la contribution à l’insertion scolaire, sociale et professionnelle, la contribution à l’innovation et à l’expérimentation agricole et agroalimentaire, la participation à l’animation et au développement des territoires, la participation aux actions de coopération internationale. L'insertion sociale doit permettre à chacun d'appréhender les conditions de vie en société mais également intégrer les dimensions de promotion de la santé. La politique conduite s'inscrit dans l’axe 1 de la stratégie nationale de santé (SNS) et plus particulièrement dans les mesures relatives à l’école promotrice de santé, et de l’éducation pour la santé des jeunes. L'enseignement technique agricole participe activement à la promotion de la santé au bénéfice des jeunes accueillis dans ses établissements par la présence obligatoire d'un volet « éducation à la santé - prévention » dans tous les projets d'établissements (circulaire
 
 <!-- p. 31 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 31 sur 334 -->
 
 ### DGER/SDEPC/C2005-2015 du 19 octobre 2005) qui précise les objectifs et les modalités d'élaboration des projets d'établissements et note de service DGER/SDPOFE/N20072002 du 8 janvier 2007 relative aux modalités de mise en œuvre des orientations générales sur la politique globale de vie scolaire). Concourent à ce volet l'ensemble des personnels et plus particulièrement les personnels d’éducation et de surveillance, les personnels de santé et les professeurs d’éducation socioculturelle dans le cadre de leur tiers temps animation. Des projets spécifiques sont financés au niveau des établissements par des crédits déconcentrés.
 
@@ -883,12 +828,9 @@ Par ailleurs, des travaux universitaires abordant cette thématique sont réguli
 ### La DGER a mis en place dès 2001 un réseau d’acteurs de prévention dans le domaine de la santé et des conduites addictives (le Réseau d'éducation pour la santé, l'écoute et le développement de l'adolescent - RESEDA). La volonté de faire de l'éducation pour la santé et de la prévention des conduites addictives une question partagée par tous, incite à mobiliser l'ensemble des professions de l'enseignement agricole ainsi que des partenaires extérieurs, dont des professionnels de la santé et d'autres réseaux d'éducation pour la santé. Le réseau RESEDA est ainsi une organisation d'acteurs qui se regroupent régulièrement pour des temps de formation et de construction collective des projets pédagogiques de prévention mis en œuvre concrètement dans les établissements. Elle a par ailleurs déployé un programme de prévention dans les établissements de l'enseignement technique agricole, initiée à la rentrée scolaire 2016.
 
 <!-- p. 32 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 32 sur 334 -->
-
-### Enfin, les services de la DGER ont mis en service, au second trimestre 2021, une plateforme numérique dont les objectifs sont de sensibiliser les acteurs de l'enseignement agricole à la promotion de la santé en établissement scolaire et au développement / renforcement des compétences psychosociales des jeunes (CPS) et d'outiller ces acteurs en vue de la mise en place de projets en santé dans les établissements agricoles, reposant sur une approche systémique, sur le développement des CPS et en intégrant une dimension évaluative. Ces mesures sont présentées dans l’instruction technique DGER/SDPFE/2021-216 24/03/2021 relative à la mise en œuvre de la promotion de la santé dans les établissements d'enseignement et de formation agricoles.
 
 <!-- tableau id=p032-t230 pages=32 -->
-Enfin, les services de la DGER ont mis en service, au second trimestre 2021, une plateforme numérique dont les objectifs sont de sensibiliser les acteurs de l'enseignement agricole à la promotion de la santé en établissement scolaire et au développement / renforcement des compétences psychosociales des jeunes (CPS) et d'outiller ces acteurs en vue de la mise en place de projets en santé dans les établissements agricoles, reposant sur une approche systémique, sur le développement des CPS et en intégrant une dimension évaluative. Ces mesures sont présentées dans l’instruction technique DGER/SDPFE/2021-216 24/03/2021 relative à la mise en œuvre de la promotion de la santé dans les établissements d'enseignement et de formation agricoles.
+- **Titre** : Enfin, les services de la DGER ont mis en service, au second trimestre 2021, une plateforme numérique dont les objectifs sont de sensibiliser les acteurs de l'enseignement agricole à la promotion de la santé en établissement scolaire et au développement / renforcement des compétences psychosociales des jeunes (CPS) et d'outiller ces acteurs en vue de la mise en place de projets en santé dans les établissements agricoles, reposant sur une approche systémique, sur le développement des CPS et en intégrant une dimension évaluative. Ces mesures sont présentées dans l’instruction technique DGER/SDPFE/2021-216 24/03/2021 relative à la mise en œuvre de la promotion de la santé dans les établissements d'enseignement et de formation agricoles.
 
 | La prévention en santé. La contribution budgétaire à la politique transversale « Prévention en santé » s’élèvera | La prévention en santé. La contribution budgétaire à la politique transversale « Prévention en santé » s’élèvera | La prévention en santé. La contribution budgétaire à la politique transversale « Prévention en santé » s’élèvera | La prévention en santé. La contribution budgétaire à la politique transversale « Prévention en santé » s’élèvera | La prévention en santé. La contribution budgétaire à la politique transversale « Prévention en santé » s’élèvera | La prévention en santé. La contribution budgétaire à la politique transversale « Prévention en santé » s’élèvera | La prévention en santé. La contribution budgétaire à la politique transversale « Prévention en santé » s’élèvera | La prévention en santé. La contribution budgétaire à la politique transversale « Prévention en santé » s’élèvera |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -907,7 +849,6 @@ Enfin, les services de la DGER ont mis en service, au second trimestre 2021, une
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 33 sur 334 -->
 
 ### La prévention en santé. La contribution budgétaire à la politique transversale « Prévention en santé » s’élèvera
 
@@ -921,10 +862,8 @@ Enfin, les services de la DGER ont mis en service, au second trimestre 2021, une
 
 ## DGER - Direction générale des études et recherches
 
-#### Présentation des crédits budgétaires concourant à la politique transversale
-
 <!-- tableau id=p033-t212 pages=33 -->
-Présentation des crédits budgétaires concourant à la politique transversale
+- **Titre** : Présentation des crédits budgétaires concourant à la politique transversale
 
 |  |  | EXECUTIONS | 2020 | LFI | 2021 | PLFSS | PLFSS / PLF 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -941,7 +880,6 @@ Présentation des crédits budgétaires concourant à la politique transversale
 ### Ces démarches se rattachent aux deux programmes P180 Presse et médias et P334 Livre et industries culturelles. Les autorités attendent un engagement fort de la part des acteurs du secteur audiovisuel, en particulier des chaînes de télévision gratuites majoritairement financées par les recettes publicitaires (issues notamment du secteur de l’alimentaire), afin de favoriser le développement de comportements alimentaires équilibrés. Le cadre juridique en la matière vise à assurer la protection du public en tenant compte du modèle économique des chaînes gratuites. Il est par conséquent fondé sur une différenciation dans la loi entre chaînes publiques, pour lesquelles la publicité est prohibée dans les programmes jeunesse, et les chaînes privées, pour lesquelles la publicité pour les denrées alimentaires et boissons, dont la présence en quantités excessives dans le régime alimentaire global n'est pas recommandée, est encadrée dans une démarche de co-régulation.
 
 <!-- p. 34 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 34 sur 334 -->
 
 ### Ainsi, depuis 2009, l’ensemble des acteurs du secteur, en particulier les chaînes de télévision, les annonceurs, les régies et les producteurs, sont signataires de la « Charte alimentaire », dont les engagements ont été renouvelés et complétés en 2013 puis au début de l’année 2020. A travers la mise en œuvre de ces engagements, ce sont plus de
 
@@ -966,7 +904,6 @@ Présentation des crédits budgétaires concourant à la politique transversale
 ### affectés à la direction générale des douanes et droits indirects (DGDDI) pour l’exercice de ses missions. Les missions de la DGDDI sont articulées autour de trois axes : intensifier la lutte contre la fraude et renforcer la protection des entreprises et des consommateurs, soutenir le développement des entreprises à l’international, et améliorer l’efficacité de la collecte et des contrôles en matière douanière et fiscale. Par sa compétence sur la fiscalité des produits du tabac, la lutte contre la fraude et la tutelle qu’elle exerce sur le réseau des buralistes, la DGDDI est un acteur essentiel du Programme National de Lutte contre le Tabac 2018-2022, co-porté par le ministère des solidarités et de la santé et le ministère de l’économie, des finances et de la relance.
 
 <!-- p. 35 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 35 sur 334 -->
 
 ### La DGDDI est ainsi engagée, aux côtés de la MILDECA et de la DGS, afin de faire respecter l’interdiction de vente de produits du tabac aux mineurs par les buralistes. Dans ce cadre, une brochure relative à l’interdiction de la vente de produits du tabac aux mineurs, élaborée par le CNCT (comité national contre le tabagisme), a été diffusée par la
 
@@ -979,7 +916,6 @@ Présentation des crédits budgétaires concourant à la politique transversale
 ### Ces travaux visent à adapter les catégories fiscales de tabacs manufacturés aux nouveaux produits du tabac, ainsi qu’à parvenir à une meilleure harmonisation de la fiscalité applicable aux produits du tabac au sein de l’Union européenne. La DGDDI participe également, sous la coordination du SGAE, aux travaux en cours de révision de l’article 32 de la directive 2008/118/CE qui visent notamment à réduire les achats transfrontaliers de produits du tabac (NB : Pas de tableau budgétaire puisque les actions listées, ci-dessus, n'ont pas de budget dédié).
 
 <!-- p. 36 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 36 sur 334 -->
 
 ## 5.1.6. ▶ MINISTERE DE L’EDUCATION NATIONALE, DE LA JEUNESSE ET DES SPORTS
 
@@ -1018,7 +954,6 @@ JAUNE PRIORITE PREVENTION
 ### Le programme 214 « Soutien de la politique de l’éducation nationale » porte les ressources nécessaires aux fonctions support du ministère de l’Éducation nationale, de la jeunesse et des sports (MENJS) et du ministère de l’enseignement supérieur, de la recherche et de l’innovation (MESRI) permettant la mise en œuvre des politiques publiques relevant des missions interministérielles « enseignement scolaire » (MIES), « recherche et de l’enseignement supérieur » (MIRES) et, depuis le 1er janvier 2021, de la mission « sport, jeunesse et vie associative » (MSJVA). Les ressources du programme 214 ont pour finalité d’améliorer les résultats de notre système éducatif au service de la réussite de tous et de l’excellence de chacun des élèves.
 
 <!-- p. 37 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 37 sur 334 -->
 
 ### Le ministère s’est engagé pour une meilleure prise en compte du bien-être au travail et à l’amélioration de la surveillance médicale : lors du recrutement d’un agent afin de vérifier son aptitude générale à exercer un emploi public, puis tout au long de sa carrière dans le cadre de la médecine de prévention.
 
@@ -1055,7 +990,6 @@ JAUNE PRIORITE PREVENTION
 ### (995 771 €). La MGEN s’engage à fournir un financement au moins équivalent à celui accordé par le ministère dans le respect des objectifs assignés. Ces actions bénéficient à l’ensemble des agents, actifs et retraités ainsi qu’à leurs enfants en situation de handicap. La crise du coronavirus, notamment le confinement explique la baisse des indicateurs de ces actions (-43 % entre 2019 et 2020),
 
 <!-- p. 38 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 38 sur 334 -->
 
 ### o De l’emploi de techniciennes d’intervention sociale et familiale, et d’aides ménagères à domicile en
 
@@ -1074,7 +1008,6 @@ JAUNE PRIORITE PREVENTION
 ### Il convient de préciser que les dépenses engagées dans le cadre de la convention financière « MGEN Actions concertées » sont moins importantes qu’en 2019. Ce constat s’explique par la crise sanitaire, notamment par la période de confinement et les dispositions sanitaires mises en place par le gouvernement dès le mois de mars pour enrayer la propagation du virus de la COVID. La baisse du coût total des dispositifs et du nombre de bénéficiaires ne reflète pas les efforts qui ont été menés par le ministère et la MGEN durant cette période, notamment le renforcement des campagnes d’information auprès des personnels (newsletters du ministère), et le déploiement d’une campagne téléphonique auprès des personnels identifiés fragiles et des adhérents mutualistes MGEN.
 
 <!-- p. 39 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 39 sur 334 -->
 
 ### Par ailleurs, des dépenses exceptionnelles ont été engagées sur le programme 214 pour faire face à la crise sanitaire.
 
@@ -1139,7 +1072,6 @@ Thématique Santé AE CP AE CP AE CP
 ### Elle s’adosse au plan gouvernemental de mobilisation contre les conduites addictives coordonnée par la Mission interministérielle de lutte contre les drogues et les conduites addictives (MILDECA).
 
 <!-- p. 40 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 40 sur 334 -->
 
 ### La prévention des conduites addictives vise à développer chez l'élève des compétences psychosociales, lui permettant de faire des choix éclairés et responsables, pour lui-même comme vis-à-vis d'autrui et de l'environnement. Elle permet de le préparer à exercer sa citoyenneté avec responsabilité. Plusieurs programmes de prévention des conduites addictives peuvent être mis en œuvre à l’instar de Tabado, du programme mécanisme des addictions à l’alcool et aux drogues (MAAD), MAAD Digital, Unplugged, Assist, « Jouer à débattre sur les addictions » (JADA) et Good Behavior Game (GBG).
 
@@ -1158,7 +1090,6 @@ Thématique Santé AE CP AE CP AE CP
 ### En matière de promotion de la santé, les établissements d’enseignement scolaire sont interpellés à deux niveaux et en deux temps : d’une part, favoriser l’amélioration de la réussite des enfants et des jeunes, ce qui constitue un facteur de protection et un bénéfice pour leur vie et leur santé futures ; d’autre part, contribuer, dans le présent, à améliorer la santé des enfants et des jeunes, ce qui favorise leur apprentissage et plus largement leur réussite scolaire.
 
 <!-- p. 41 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 41 sur 334 -->
 
 ## 5.1.6.1.3 La promotion de la santé en milieu scolaire : éduquer, prévenir, protéger
 
@@ -1195,7 +1126,6 @@ Thématique Santé AE CP AE CP AE CP
 ### Elle se traite au quotidien pour créer un environnement scolaire bienveillant et de confiance favorable à l’épanouissement de chacun, afin d’assurer la réussite scolaire des élèves.
 
 <!-- p. 42 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 42 sur 334 -->
 
 ### La circulaire n° 2015-118 du 10 novembre 2015 fixe les missions des médecins de l’éducation nationale qui exercent dans un secteur regroupant écoles, collèges et qui sont sous l’autorité de l’inspecteur d’académie, directeur académique des services de l’éducation nationale (IA-DASEN).
 
@@ -1224,7 +1154,6 @@ Thématique Santé AE CP AE CP AE CP
 ### Le but est aussi de combattre les pratiques qui contribuent à banaliser l’usage de produits psychoactifs. La démarche adoptée conduit les élèves à être acteurs d’une démarche de prévention.
 
 <!-- p. 43 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 43 sur 334 -->
 
 ## 5.1.6.1.5 Le service sanitaire des étudiants en santé
 
@@ -1245,7 +1174,6 @@ Thématique Santé AE CP AE CP AE CP
 ### En 2018, l’enquête HBSC qui cible les adolescents de 11 à 15 ans et l’enquête european school survey project on alcohol and other drugs (ESPAD) sur les adolescents au lycée sont regroupées au sein de l’enquête nationale en collège et lycée chez les adolescents sur la santé et les substances (EnCLASS). Les résultats de l’enquête 2018 révèlent que 13 % des élèves en classe de 3ème déclarent aimer beaucoup leur collège, 21 % trouvent les exigences scolaires excessives et 35,5 % des élèves non porteurs de handicap déclarent avoir été brimés au collège au cours des deux derniers mois. En raison de la crise sanitaire, l’enquête, qui a lieu tous les deux ans, n’a pas pu être réalisée en 2020. En 2021, le dispositif EnCLASS est réalisé selon la même méthodologie que l’enquête de 2018 (enquête anonyme et confidentielle, renseignée en ligne) et sur la base d’un échantillon national représentatif d’environ
 
 <!-- p. 44 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 44 sur 334 -->
 
 ### 3 000 élèves de classe de troisième (France métropolitaine), constitué par la Direction de l’évaluation, de la prospective et de la performance (2 classes de 3e par établissement).
 
@@ -1274,7 +1202,6 @@ Thématique Santé AE CP AE CP AE CP
 ### À la prévention en santé répondent les éducations transversales déployées à l’école et en établissement dans le cadre des apprentissages et dans un continuum éducatif comme l’éducation à l’alimentation et la prévention des conduites addictives. Pour chacune de ces éducations transversales, des projets éducatifs de renforcement des compétences psychosociales peuvent être mis en œuvre par la communauté éducative en lien étroit avec le socle commun de compétences, de connaissances et de culture.
 
 <!-- p. 45 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 45 sur 334 -->
 
 ### L’Éducation nationale participe à des expérimentations pilotes de programmes de prévention des conduites addictives fondés sur le renforcement des compétences psychosociale sur différents territoires, en partenariat notamment avec la mission interministérielle de lutte contre les drogues et les conduites addictives (MILDECA). Il s’agit de programmes validés scientifiquement, réalisés par une communauté enseignante et de santé formée à la promotion du développement des compétences psychosociales, et comprenant des ressources pédagogiques permettant leurs mises en place. Ces programmes sont adaptés au besoin du public cible et mis en œuvre dans le cadre des CESC.
 
@@ -1303,7 +1230,6 @@ Thématique Santé AE CP AE CP AE CP
 ### saveurs-textures des aliments ;
 
 <!-- p. 46 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 46 sur 334 -->
 
 - Dimension nutritionnelle dans les disciplines scientifiques ;
 
@@ -1334,7 +1260,6 @@ Thématique Santé AE CP AE CP AE CP
 ### (CVEC) créée par la loi « Orientation et Réussite des étudiants » fait l’objet d’une programmation définie par la circulaire du 21 mars 2019 relative à la programmation et suivi des actions. Celle-ci oriente les financements issus de la CVEC vers la programmation d’actions en faveur de la santé des étudiants notamment sur la prévention des addictions, l’alcoolisation massive, la santé mentale et la santé sexuelle. Ces orientations ont pour objet d’apporter des réponses aux difficultés d’adaptation, de santé et d’accès aux soins que les étudiants peuvent rencontrer au cours de leur scolarité. L’article D841-11 du Code de l’éducation, relatif à la CVEC, dispose que les établissements mentionnés aux 1° et 2° de l'article D. 841-5 consacrent au minimum 30 % des montants fixés dans cet article au financement de projets portés par des associations étudiantes et aux actions sociales à destination des étudiants portées par les établissements dans les domaines énumérés au premier alinéa du I de l'article L. 841-5, et au minimum 15 % au financement de la médecine préventive. Il est à noter qu’entre mars 2020 et juillet 2021, 4,3 M€ ont été mobilisés par les établissements sur des fonds CVEC pour l’accompagnement sanitaire des étudiants dont
 
 <!-- p. 47 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 47 sur 334 -->
 
 ### 2,4 M€ pour les soins à distance, 1,4 M€ pour l’accompagnement et la prévention à distance, et 0,5 M€ pour les autres actions d’accompagnement sanitaire.
 
@@ -1351,7 +1276,6 @@ Thématique Santé AE CP AE CP AE CP
 ### Ces priorités concernent la santé mentale, la santé sexuelle, la lutte contre les addictions, la lutte contre les risques festifs et a valorisé des dispositifs contribuant à l’atteinte de ces objectifs (les étudiants relais santé).
 
 <!-- p. 48 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 48 sur 334 -->
 
 ## 5.1.7.1.1 Santé mentale
 
@@ -1368,7 +1292,6 @@ Thématique Santé AE CP AE CP AE CP
 ### prévention. Elles concernent la contraception, les IST, le HIV et des campagnes sur le consentement ou les relations affectives. Ces actions sont portées notamment par des médecins, des sages-femmes, des infirmiers, des chargés de prévention et des étudiants relais santé (ERS). Les services assurent également l’accompagnement des victimes et des auteurs de violences sexuelles. Le décret n° 2019-112 du 18 février 2019 relatif aux services universitaires et interuniversitaires de médecine préventive et de promotion de la santé permet aux services d’assurer la prescription de moyens de contraception, le dépistage, le diagnostic et le traitement ambulatoire des infections sexuellement transmissibles ainsi que la prescription et la réalisation des vaccinations.
 
 <!-- p. 49 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 49 sur 334 -->
 
 ## 5.1.7.1.3 La prévention des addictions
 
@@ -1395,7 +1318,6 @@ Thématique Santé AE CP AE CP AE CP
 ## Le programme 207 contribue à la politique de lutte contre les drogues et toxicomanies au travers de ses actions contre la conduite sous l’emprise d’alcool et de produits stupéfiants.
 
 <!-- p. 50 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 50 sur 334 -->
 
 ### En 2020, 2 780 personnes ont perdu la vie dans un accident de la route en France, dont 2 541 en métropole. Avec
 
@@ -1414,7 +1336,6 @@ Thématique Santé AE CP AE CP AE CP
 ### Dans le cadre du projet « VoieSUR » qui permet d’effectuer des analyses plus fines que celles réalisées à partir des BAAC, le CEREMA a analysé la part des 73 % de conducteurs ou piétons impliqués dans les accidents mortels de 2011 dont le résultat du test aux stupéfiants est connu.
 
 <!-- p. 51 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 51 sur 334 -->
 
 ### Il en ressort que :
 
@@ -1467,7 +1388,6 @@ Thématique Santé AE CP AE CP AE CP
 ### en ayant consommé de l’alcool, 20 % avant de conduire un vélo et 12 % avant de conduire une moto ou un scooter ;
 
 <!-- p. 52 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 52 sur 334 -->
 
 - Avant leur interpellation, 38 % des stagiaires déclarent avoir déjà consommé du cannabis avant de prendre
 
@@ -1504,7 +1424,6 @@ Thématique Santé AE CP AE CP AE CP
 ### L'alcoolémie des piétons tués est connue pour 60 % d’entre eux. Il concerne tous les âges. Sur les 231 piétons tués en 2020 avec une alcoolémie connue, 44 ont un taux d’alcool supérieur à 0,5 g/l (soit 19 % d’entre eux). Pour 23 d'entre eux, il est supérieur à 2 g/l.
 
 <!-- p. 53 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 53 sur 334 -->
 
 ### 30 des 46 piétons alcoolisés tués l’ont été hors agglomération, soit 2 sur 3 contre 3 sur 10 pour les piétons non alcoolisés.
 
@@ -1545,7 +1464,6 @@ Thématique Santé AE CP AE CP AE CP
 - Un quart cumule les deux.
 
 <!-- p. 54 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 54 sur 334 -->
 
 ### Parmi les 362 conducteurs positifs aux stupéfiants impliqués dans un accident mortel en 2020, la moitié (190)
 
@@ -1582,7 +1500,6 @@ Thématique Santé AE CP AE CP AE CP
 ### Skyrock), internet et réseaux sociaux…
 
 <!-- p. 55 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 55 sur 334 -->
 
 ### S’agissant de la communication relative aux stupéfiants, la DSR va déployer lors du troisième trimestre 2021 une campagne de sensibilisation multimédia aux risques liés à la conduite sous stupéfiants.
 
@@ -1605,7 +1522,6 @@ Thématique Santé AE CP AE CP AE CP
 ### De plus, tirant les conséquences de la jurisprudence de la Cour de cassation, la notion de dosage de stupéfiants est également supprimée. L’expert en toxicologie ou le laboratoire requis pour procéder à l’examen du prélèvement salivaire ou sanguin devra simplement confirmer ou infirmer la présence d’une ou plusieurs des substances stupéfiantes détectées par le dépistage sans mentionner le taux de concentration de celles-ci. En 2019, ces dispositions ont été étendues aux collectivités d’Outre-mer (cf. décret n° 2019-1284 du 2 décembre 2019).
 
 <!-- p. 56 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 56 sur 334 -->
 
 ### Les forces de sécurité intérieure ont pu réaliser en 2020, 465 000 dépistages de stupéfiants et 90 000 prélèvements lors de contrôles routiers. À titre de comparaison, le volume des contrôles relatifs à l’alcoolémie dépasse 9,4 millions par an.
 
@@ -1636,7 +1552,6 @@ Thématique Santé AE CP AE CP AE CP
 ### de stupéfiants (L. 234-8 et L. 235-3 du code de la route).
 
 <!-- p. 57 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 57 sur 334 -->
 
 ### Ces dispositions doivent être mises en perspective avec une modification opérée par le même article 98. Désormais, un juge peut prononcer une peine complémentaire de confiscation du véhicule ayant servi à commettre les délits de conduite susvisés.
 
@@ -1663,7 +1578,6 @@ Thématique Santé AE CP AE CP AE CP
 ### En 2021, ce dispositif a été mis en œuvre dans la quasi-totalité des départements.
 
 <!-- p. 58 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 58 sur 334 -->
 
 ### Parallèlement, le CISR a souhaité inciter tous les usagers de la route à l’auto-évaluation de leur taux d’alcool (cf.
 
@@ -1710,10 +1624,8 @@ JAUNE PRIORITE PREVENTION
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 59 sur 334 -->
 
 <!-- p. 60 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 60 sur 334 -->
 
 ## 5.1.8.1.2 DEPAFI - Sous-direction de la coordination et des ressources Le programme 216 « Conduite et pilotage des politiques de l'Intérieur » finance les différents champs
 
@@ -1732,7 +1644,6 @@ JAUNE PRIORITE PREVENTION
 ### DRH. L’année 2020 avec la survenue de la crise sanitaire à la mi-mars, a stoppé l’organisation de ce type d’actions, ces dépenses n’ont donc représenté que 8 K€.
 
 <!-- p. 61 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 61 sur 334 -->
 
 ### En revanche, la lettre de l’action sociale du Ministère qui a vu sa périodicité augmenter depuis la crise sanitaire a permis de relayer des conseils en matière de santé (maintien de l’activité sportive en période de confinement, ergonomie du poste de travail en télétravail…).
 
@@ -1757,7 +1668,6 @@ JAUNE PRIORITE PREVENTION
 ### De par leurs missions, les personnels de ces réseaux ont été particulièrement exposés dans la gestion de la crise sanitaire de la Covid-19.
 
 <!-- p. 62 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 62 sur 334 -->
 
 ## Le ministère s'est également inscrit dans l'organisation innovante de journées de sensibilisation à la QVT auprès des encadrants afin de leur permettre de mieux s'approprier ce type de démarche mais aussi en les sensibilisant autour de la prévention des risques professionnels et la santé au travail (4 K€). Ces
 
@@ -1765,10 +1675,8 @@ JAUNE PRIORITE PREVENTION
 
 ## Enfin, afin de favoriser l'expression collective, un baromètre social a été mis en place en 2021 auprès de l'ensemble des personnels des préfectures et des secrétariats généraux communs et sera étendue à l’administration centrale avec des questions portant notamment sur le contenu et les conditions de
 
-### travail (35 K€). Les résultats permettront de développer des axes de progression en faveur de la qualité de vie au travail.
-
 <!-- tableau id=p062-t331 pages=62 -->
-travail (35 K€). Les résultats permettront de développer des axes de progression en faveur de la qualité de vie au travail.
+- **Titre** : travail (35 K€). Les résultats permettront de développer des axes de progression en faveur de la qualité de vie au travail.
 
 | JAUNE PRIORITE PREVENTION | JAUNE PRIORITE PREVENTION |
 | --- | --- |
@@ -1790,10 +1698,9 @@ travail (35 K€). Les résultats permettront de développer des axes de progres
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 63 sur 334 -->
 
 <!-- tableau id=p063-t064 pages=63 -->
-JAUNE PRIORITE PREVENTION
+- **Titre** : JAUNE PRIORITE PREVENTION
 
 | Programme (N°/Nom) : › Nom de la DAC ou de l'Opérateur : | P216 Conduite et pilotage des politiques de l'Intérieur › Ministère de l'Intérieur - Direction des ressources humaines | P216 Conduite et pilotage des politiques de l'Intérieur › Ministère de l'Intérieur - Direction des ressources humaines | P216 Conduite et pilotage des politiques de l'Intérieur › Ministère de l'Intérieur - Direction des ressources humaines | P216 Conduite et pilotage des politiques de l'Intérieur › Ministère de l'Intérieur - Direction des ressources humaines | P216 Conduite et pilotage des politiques de l'Intérieur › Ministère de l'Intérieur - Direction des ressources humaines | P216 Conduite et pilotage des politiques de l'Intérieur › Ministère de l'Intérieur - Direction des ressources humaines |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1829,10 +1736,9 @@ Données recueillies auprès de la DEPAFI / MI
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 64 sur 334 -->
 
 <!-- tableau id=p064-t063 pages=64 -->
-JAUNE PRIORITE PREVENTION
+- **Titre** : JAUNE PRIORITE PREVENTION
 
 |  | P152 - Gendarmerie Nationale | P152 - Gendarmerie Nationale | P152 - Gendarmerie Nationale | P152 - Gendarmerie Nationale | P152 - Gendarmerie Nationale | P152 - Gendarmerie Nationale |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1859,7 +1765,6 @@ JAUNE PRIORITE PREVENTION
 ### Dans le cadre de sa mission de conception, le Bureau de la Santé et de la Sécurité au Travail (BSST) a lancé une campagne de transformation numérique de la SST de la gendarmerie. Ce projet se traduit d’un part par l’établissement et la diffusion, sous la forme d’un référentiel Wikimédia, d’une veille réglementaire accessible à l’ensemble des personnels de l’Institution, en assurant un effort de transcription et d’adaptation de la réglementation aux spécificités de la gendarmerie par le BSST.
 
 <!-- p. 65 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 65 sur 334 -->
 
 ### Dans un même temps, la Section Maîtrise des Risques Professionnels (SMRP) du BSST, assistée des acteurs locaux, a conçu et mis en œuvre un outil d’évaluation des risques dématérialisé avec le concours du Service des Technologies et des Systèmes d'Information de la Sécurité Intérieure.
 
@@ -1884,7 +1789,6 @@ JAUNE PRIORITE PREVENTION
 ### Concernant la santé mentale des personnels de la gendarmerie nationale, deux dispositifs ont été mis en œuvre :
 
 <!-- p. 66 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 66 sur 334 -->
 
 ### -Le dispositif de prévention des risques psychosociaux et d’amélioration de la qualité de vie au travail repose sur la
 
@@ -1909,7 +1813,6 @@ JAUNE PRIORITE PREVENTION
 ## Pour le programme 176 "Police nationale".
 
 <!-- p. 67 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 67 sur 334 -->
 
 <!-- tableau id=p067-t075 pages=67 -->
 | Programme (N°/Nom) : › Nom de la DAC ou de l'Opérateur : |  | JAUNE PRIORITE PREVENTION › Présentation des crédits budgétaires concourant à la politique transversale | JAUNE PRIORITE PREVENTION › Présentation des crédits budgétaires concourant à la politique transversale › EXECUTIONS 2020 | JAUNE PRIORITE PREVENTION › 176 / Police nationale › DGPN (Données issues de la DRCPN) › Présentation des crédits budgétaires concourant à la politique transversale › EXECUTIONS 2020 | JAUNE PRIORITE PREVENTION › 176 / Police nationale › DGPN (Données issues de la DRCPN) › Présentation des crédits budgétaires concourant à la politique transversale | JAUNE PRIORITE PREVENTION › 176 / Police nationale › DGPN (Données issues de la DRCPN) › Présentation des crédits budgétaires concourant à la politique transversale › LFI 2021 | JAUNE PRIORITE PREVENTION › 176 / Police nationale › DGPN (Données issues de la DRCPN) › Présentation des crédits budgétaires concourant à la politique transversale › LFI 2021 | JAUNE PRIORITE PREVENTION › 176 / Police nationale › DGPN (Données issues de la DRCPN) › Présentation des crédits budgétaires concourant à la politique transversale › PLFSS / PLF 2022 | JAUNE PRIORITE PREVENTION › Présentation des crédits budgétaires concourant à la politique transversale › PLFSS / PLF 2022 |
@@ -1942,7 +1845,6 @@ JAUNE PRIORITE PREVENTION
 ### du plan national de mobilisation contre les addictions 2018-2022 mis en œuvre par la mission interministérielle de lutte contre les drogues et les conduites addictives (MILDECA).
 
 <!-- p. 68 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 68 sur 334 -->
 
 ### Trois actions participent directement à cette politique transversale :
 
@@ -1991,7 +1893,6 @@ JAUNE PRIORITE PREVENTION
 ### coopération internationale en matière de lutte contre le narcotrafic ;
 
 <!-- p. 69 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 69 sur 334 -->
 
 ### -Aux effectifs et aux moyens du service national de police scientifique (SNPS) suite à la fusion de l’institut national de
 
@@ -2009,10 +1910,8 @@ JAUNE PRIORITE PREVENTION
 
 ### Compte-tenu de la crise sanitaire, le bilan de la police nationale en matière de lutte contre les trafics et les usages de produits stupéfiants est en recul en 2020.
 
-### En France métropolitaine, l’évolution 2014-2020 des faits constatés s’établit comme suit :
-
 <!-- tableau id=p069-t387 pages=69 -->
-En France métropolitaine, l’évolution 2014-2020 des faits constatés s’établit comme suit :
+- **Titre** : En France métropolitaine, l’évolution 2014-2020 des faits constatés s’établit comme suit :
 
 | Année | Faits constatés | Variation N/N-1 |
 | --- | --- | --- |
@@ -2023,14 +1922,13 @@ En France métropolitaine, l’évolution 2014-2020 des faits constatés s’ét
 | 2018 | 28 516 | \+10,50 % |
 | › 2019 | 30 004 | \+ 6,7 % |
 | 2020 | 26 881 | -10,4 % |
-<!-- /tableau -->
 
-Source : SSMSI - Cumul des index 55 (trafics et revente), 56 (usages et revente) et 58 (autres infractions à la législation sur les stupéfiants – ex : provocation à l’usage), à l’exclusion de l’index 57 (usages simples)
+- **Source** : SSMSI - Cumul des index 55 (trafics et revente), 56 (usages et revente) et 58 (autres infractions à la législation sur les stupéfiants – ex : provocation à l’usage), à l’exclusion de l’index 57 (usages simples)
+<!-- /tableau -->
 
 ### Au cours du premier semestre 2021, les services de police ont constaté 63 530 faits d’usage de stupéfiants, 8 450 faits d’usage-revente et 5 718 trafics. L’ensemble des indicateurs est à la hausse.
 
 <!-- p. 70 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 70 sur 334 -->
 
 ### Si la douane, compte tenu des missions qui lui sont confiées, est à l’origine d'une part importante des saisies de produits stupéfiants, les services de la police nationale ont pour autant saisi, en 2020, 2 900 kg de cocaïne, 28 903 kg de résine et d’herbe de cannabis, 520 kg d’héroïne, 324 202 comprimés de MDMA et 94 kg d’amphétamine/ métamphétamine. Bien que le volet répressif représente l’essentiel des activités de la police nationale dans le cadre des infractions à la législation sur les stupéfiants, la prévention constitue elle aussi un axe majeur de la lutte contre les conduites addictives. Les policiers formateurs antidrogues (PFAD) en sont le maillon essentiel.
 
@@ -2065,7 +1963,6 @@ Source : SSMSI - Cumul des index 55 (trafics et revente), 56 (usages et revente)
 ### -Et l’action 6 « Commandement, ressources humaines et logistique ».
 
 <!-- p. 71 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 71 sur 334 -->
 
 ### Les crédits dédiés à la politique transversale par le programme 176 correspondent à une partie des actions 01 « Ordre public et protection de la souveraineté », 02 « Sécurité et paix publiques », 05 « Missions de police judiciaire et concours à la justice » et 06 « Commandement, ressources humaines et logistique ».
 
@@ -2092,7 +1989,6 @@ Source : SSMSI - Cumul des index 55 (trafics et revente), 56 (usages et revente)
 ### Les services de police relèvent également sur la voie publique des infractions pour nuisances sonores. Ainsi, le bilan pour la DCSP s’établit comme suit (cf. : Tableau page suivante).
 
 <!-- p. 72 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 72 sur 334 -->
 
 <!-- tableau id=p072-t058 pages=72-73 -->
 | NATINF Libellé 2015 Infraction | NATINF Libellé 2015 Infraction | NATINF Libellé 2015 Infraction | 2016 | Evol. | 2017 | Evol. | 2018 | Evol. | 2019 | Evol. | 2020 | Evol. | Cumul Cumul 1ersemest. 1ersemest. Evol. 2020 2021 | Cumul Cumul 1ersemest. 1ersemest. Evol. 2020 2021 | Cumul Cumul 1ersemest. 1ersemest. Evol. 2020 2021 |
@@ -2102,7 +1998,6 @@ Source : SSMSI - Cumul des index 55 (trafics et revente), 56 (usages et revente)
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 73 sur 334 -->
 
 ### Il existe une procédure de mise en œuvre par les services territoriaux de contrôle routier du volume sonore des véhicules.
 
@@ -2121,7 +2016,6 @@ Source : SSMSI - Cumul des index 55 (trafics et revente), 56 (usages et revente)
 ### renforcée en matière de contrôle et de prévention ciblant particulièrement la lutte contre les conduites addictives (alcoolémie et stupéfiants).
 
 <!-- p. 74 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 74 sur 334 -->
 
 ### Trois actions participent directement à cette politique transversale :
 
@@ -2166,7 +2060,6 @@ Source : SSMSI - Cumul des index 55 (trafics et revente), 56 (usages et revente)
 ### la répression et la prévention des infractions à la législation des stupéfiants et des infractions d’alcoolémie ;
 
 <!-- p. 75 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 75 sur 334 -->
 
 ### -Aux effectifs et aux moyens de la direction de la coopération internationale de sécurité (DCIS) contribuant à la
 
@@ -2207,7 +2100,6 @@ Source : SSMSI - Cumul des index 55 (trafics et revente), 56 (usages et revente)
 ### infractions révélées (-3,49 %), ainsi que 48 549 dépistages d’alcoolémie (-0,45%) dont 1 911 se sont révélés positifs (-35,89%) ;
 
 <!-- p. 76 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 76 sur 334 -->
 
 ### o Pour la préfecture de police : en 2020, 14 662 dépistages réalisés dont 2 796 infractions de conduite sous
 
@@ -2248,14 +2140,11 @@ Source : SSMSI - Cumul des index 55 (trafics et revente), 56 (usages et revente)
 ### Les crédits consacrés à cette politique transversale correspondent aux effectifs et aux moyens de la direction centrale de la sécurité publique (DCSP) et de la préfecture de police.
 
 <!-- p. 77 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 77 sur 334 -->
 
 ### La police nationale apporte son appui aux services de contrôle spécialisés (autorités sanitaires et de répression des fraudes) dans le cadre de la répression des délits définis par le code pénal en matière d’hygiène et de santé publique (obstacles ou entraves aux fonctions des agents en charge des contrôles, inexécution de mesures administratives, violation de la réglementation relative aux médicaments ou aux denrées alimentaires, falsifications, etc.).
 
-### En 2020, 4 970 atteintes à l’hygiène et à la salubrité ont été relevées par les services de police en France métropolitaine.
-
 <!-- tableau id=p077-t172 pages=77 -->
-En 2020, 4 970 atteintes à l’hygiène et à la salubrité ont été relevées par les services de police en France métropolitaine.
+- **Titre** : En 2020, 4 970 atteintes à l’hygiène et à la salubrité ont été relevées par les services de police en France métropolitaine.
 
 |  | 2017 | 2018 | 2019 | 2020 | Évolution 2019/2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -2291,7 +2180,6 @@ En 2020, 4 970 atteintes à l’hygiène et à la salubrité ont été relevées
 ### délinquance de proximité, et regroupe les missions de surveillance et de patrouilles, de réponse aux appels des usagers, ainsi que les opérations de prévention et de sensibilisation ;
 
 <!-- p. 78 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 78 sur 334 -->
 
 ### -L’action 3 « Sécurité routière » vise à améliorer la sûreté des déplacements routiers par la prévention
 
@@ -2326,7 +2214,6 @@ En 2020, 4 970 atteintes à l’hygiène et à la salubrité ont été relevées
 ### et sur trois zones géographiques. La généralisation de ce dispositif prévoit à terme une formation pour une cible de 1 945 sentinelles pour 146 000 agents soit un ratio d’une sentinelle pour 75 agents. Le GEPS devrait former à compter de la fin de l’année 2021 et en 2022 les binômes de formateurs. Cette généralisation du dispositif comprend d’une part le montant de la formation du GEPS (50 000 €) et d’autre part un marché de « supervision ».
 
 <!-- p. 79 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 79 sur 334 -->
 
 ### L’action des sentinelles comportant une part de charge mentale, il est primordial qu’elles bénéficient d’une supervision. Cette supervision menée par des psychologues ou psychiatres, doit permettre aux sentinelles d’échanger et d’avoir une écoute « professionnelle » et adaptée. Compte tenu de la cible de 1 945 sentinelles, la supervision est évaluée à environ 350 000 € par an.
 
@@ -2351,7 +2238,6 @@ En 2020, 4 970 atteintes à l’hygiène et à la salubrité ont été relevées
 ### a pour vocation de proposer notamment des temps d’échanges entre blessés, des échanges avec les professionnels de soutien et de soin (nutritionniste, sophrologue, etc.), des activités ludiques et de contribuer ainsi à une meilleure reprise de service (80 000 €).
 
 <!-- p. 80 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 80 sur 334 -->
 
 - Des mesures pour améliorer les conditions de travail des policiers :
 
@@ -2380,7 +2266,6 @@ En 2020, 4 970 atteintes à l’hygiène et à la salubrité ont été relevées
 ### 123 projets ont été retenus au titre de l’enveloppe allouée pour l’année 2019. Ces projets ont été détaillés dans le rapport en annexe du PLF pour 2021.
 
 <!-- p. 81 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 81 sur 334 -->
 
 ### Cependant compte tenu de la crise sanitaire, aucun appel à projet n’a été lancé en 2020. En effet, la période de confinement et surtout la mobilisation des établissements de soins et des ARS par l'état d'urgence sanitaire n'ont pas permis de mettre en œuvre de nouvel appel à projet en 2020.
 
@@ -2396,10 +2281,8 @@ En 2020, 4 970 atteintes à l’hygiène et à la salubrité ont été relevées
 
 ## 5.1.9.1 DACG - Direction des affaires criminelles et des grâces
 
-#### JAUNE PRIORITE PREVENTION
-
 <!-- tableau id=p081-t365 pages=81 -->
-JAUNE PRIORITE PREVENTION
+- **Titre** : JAUNE PRIORITE PREVENTION
 
 | Programme (N°/Nom) : | Programme 166 - Justice judiciaire |
 | --- | --- |
@@ -2423,16 +2306,13 @@ JAUNE PRIORITE PREVENTION
 ### Le programme 166 « Justice judiciaire » dont le responsable est le directeur des services judiciaires, regroupe l’ensemble des juridictions de l’ordre judiciaire ainsi que le casier judiciaire et l’École nationale des greffes, qui sont des services à compétence nationale.
 
 <!-- p. 82 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 82 sur 334 -->
 
 ### L’action 2 « conduite de la politique pénale et jugement des affaires pénales » couvre les moyens humains et budgétaires permettant aux services judiciaires de rendre la justice en matière pénale. Cette action coordonnée par la Direction des affaires criminelles et des grâces (DACG), concourt plus particulièrement à la politique de prévention en santé.
 
 ## 5.1.9.1.1 Lutte contre l’alcoolisme La dépêche de la Direction des affaires criminelles et des grâces (DACG) du 1er février 2012 relative aux mesures
 
-### de lutte contre la consommation d’alcool chez les mineurs pointe une triple interdiction : interdiction de vente d’alcool aux mineurs, interdiction de recevoir des mineurs sur les lieux de vente d’alcool et interdiction de la pratique des « open bars ». Elle rappelle que la réponse pénale doit être systématique, rapide et adaptée dans une logique aussi bien pédagogique que répressive. Les parquets sont ainsi invités à requérir les peines complémentaires d'interdiction à titre temporaire d'exercer les droits attachés à une licence de débit de boissons à consommer sur place ou à emporter pour une durée d'un an au plus.
-
 <!-- tableau id=p082-t342 pages=82 -->
-de lutte contre la consommation d’alcool chez les mineurs pointe une triple interdiction : interdiction de vente d’alcool aux mineurs, interdiction de recevoir des mineurs sur les lieux de vente d’alcool et interdiction de la pratique des « open bars ». Elle rappelle que la réponse pénale doit être systématique, rapide et adaptée dans une logique aussi bien pédagogique que répressive. Les parquets sont ainsi invités à requérir les peines complémentaires d'interdiction à titre temporaire d'exercer les droits attachés à une licence de débit de boissons à consommer sur place ou à emporter pour une durée d'un an au plus.
+- **Titre** : de lutte contre la consommation d’alcool chez les mineurs pointe une triple interdiction : interdiction de vente d’alcool aux mineurs, interdiction de recevoir des mineurs sur les lieux de vente d’alcool et interdiction de la pratique des « open bars ». Elle rappelle que la réponse pénale doit être systématique, rapide et adaptée dans une logique aussi bien pédagogique que répressive. Les parquets sont ainsi invités à requérir les peines complémentaires d'interdiction à titre temporaire d'exercer les droits attachés à une licence de débit de boissons à consommer sur place ou à emporter pour une durée d'un an au plus.
 
 | Condamnations délictuelles | 2013 | 2014 | 2015 | 2016 | 2017 | 2018* |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2443,10 +2323,8 @@ de lutte contre la consommation d’alcool chez les mineurs pointe une triple in
 
 #### Source : SG-SDSE tables statistiques du Casier judiciaire national, traitement DACG-PEPP
 
-#### *données provisoires
-
 <!-- tableau id=p082-t570 pages=82 -->
-*données provisoires
+- **Titre** : *données provisoires
 
 | Infractions contraventionnelles ayant fait l'objet d'une décision de culpabilité devant les tribunaux de police et les juges de proximité | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- |
@@ -2458,7 +2336,6 @@ de lutte contre la consommation d’alcool chez les mineurs pointe une triple in
 #### Source : Infocentre Minos, traitement DACG-PEPP
 
 <!-- p. 83 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 83 sur 334 -->
 
 ### La peine d’interdiction d’exploiter un débit de boissons a été prononcée onze fois en 2014, 5 en 2015, 16 en
 
@@ -2472,10 +2349,8 @@ de lutte contre la consommation d’alcool chez les mineurs pointe une triple in
 
 ### Entre 2004 et mars 2021, 102 dossiers de contrebande de tabac ont été ouverts dans les juridictions interrégionales spécialisées (JIRS), et 20 sont toujours en cours. Ils sont principalement initiés par les douanes et comprennent pour
 
-### 23.53% d’entre eux (soit 24 dossiers) une dimension internationale.
-
 <!-- tableau id=p083-t474 pages=83 -->
-23.53% d’entre eux (soit 24 dossiers) une dimension internationale.
+- **Titre** : 23.53% d’entre eux (soit 24 dossiers) une dimension internationale.
 
 | Condamnations délictuelles | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2486,10 +2361,8 @@ de lutte contre la consommation d’alcool chez les mineurs pointe une triple in
 
 #### Source : SG-SDSE tables statistiques du Casier judiciaire national, traitement DACG-PEPP
 
-#### *données provisoires
-
 <!-- tableau id=p083-t659 pages=83 -->
-*données provisoires
+- **Titre** : *données provisoires
 
 | Infractions contraventionnelles ayant fait l'objet d'une décision de culpabilité devant les tribunaux de police et les juges de proximité | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- |
@@ -2499,14 +2372,11 @@ de lutte contre la consommation d’alcool chez les mineurs pointe une triple in
 #### Source : Infocentre Minos, traitement DACG-PEPP
 
 <!-- p. 84 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 84 sur 334 -->
 
 ## 5.1.9.1.3 Lutte contre l’habitat indigne
 
-### La circulaire commune du ministère de la justice et du ministère du logement du 8 février 2019 rappelle que la lutte contre l’habitat indigne s’articule notamment autour d’actions de prévention de ces situations et d’une meilleure coordination des actions administrative et judiciaire en la matière. Elle incite, pour ce faire, à la mise en place de pôles départementaux de lutte contre l’habitat indigne (PDLHI) permettant une meilleure identification des besoins et actions à mener. Elle sollicite également l’établissement de plans départementaux pluriannuels exposant les actions prioritaires et déclinant les objectifs annuels, en tenant compte des plans lancés au niveau national qui contribuent à l’amélioration de l’habitat. La quasi-totalité des départements est dorénavant dotée d’un tel plan couvrant la période 2019-2021.
-
 <!-- tableau id=p084-t247 pages=84 -->
-La circulaire commune du ministère de la justice et du ministère du logement du 8 février 2019 rappelle que la lutte contre l’habitat indigne s’articule notamment autour d’actions de prévention de ces situations et d’une meilleure coordination des actions administrative et judiciaire en la matière. Elle incite, pour ce faire, à la mise en place de pôles départementaux de lutte contre l’habitat indigne (PDLHI) permettant une meilleure identification des besoins et actions à mener. Elle sollicite également l’établissement de plans départementaux pluriannuels exposant les actions prioritaires et déclinant les objectifs annuels, en tenant compte des plans lancés au niveau national qui contribuent à l’amélioration de l’habitat. La quasi-totalité des départements est dorénavant dotée d’un tel plan couvrant la période 2019-2021.
+- **Titre** : La circulaire commune du ministère de la justice et du ministère du logement du 8 février 2019 rappelle que la lutte contre l’habitat indigne s’articule notamment autour d’actions de prévention de ces situations et d’une meilleure coordination des actions administrative et judiciaire en la matière. Elle incite, pour ce faire, à la mise en place de pôles départementaux de lutte contre l’habitat indigne (PDLHI) permettant une meilleure identification des besoins et actions à mener. Elle sollicite également l’établissement de plans départementaux pluriannuels exposant les actions prioritaires et déclinant les objectifs annuels, en tenant compte des plans lancés au niveau national qui contribuent à l’amélioration de l’habitat. La quasi-totalité des départements est dorénavant dotée d’un tel plan couvrant la période 2019-2021.
 
 | Condamnations délictuelles | 2013 | 2014 | 2015 | 2016 | 2017 | 2018* |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2527,7 +2397,6 @@ La circulaire commune du ministère de la justice et du ministère du logement d
 ### La DACG mène également depuis 2018 une action destinée à favoriser le développement d’un dispositif innovant visant à lutter plus efficacement contre la récidive : il consiste à proposer à des prévenus multirécidivistes ou multiréitérants, souffrant d’addictions (stupéfiants et alcool), un suivi intensif dans l’attente de leurs jugements devant le tribunal correctionnel. Il est proposé par le procureur de la République dès le stade des poursuites, dans le cadre du déferrement du prévenu, sans attendre le prononcé d’une mesure impliquant une obligation de soins.
 
 <!-- p. 85 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 85 sur 334 -->
 
 ### Ce dispositif, soumis à l’accord du prévenu, et conçu comme une alternative possible à l’incarcération, repose sur une prise en charge pluridisciplinaire et sur un partenariat fort de la Justice et de la Santé, notamment par l’intervention d’un coordonnateur (infirmier du centre de soins, d’accompagnement et de prévention en addictologie, ou membre d’une association de suivi du contrôle judiciaire) et du procureur de la République.
 
@@ -2554,7 +2423,6 @@ La circulaire commune du ministère de la justice et du ministère du logement d
 ### S'agissant de la LFI pour 2021, la prévision des moyens consacrés par le programme à la politique transversale s'établit à 134 M€, en progression de 7,3% par rapport à l'exécution 2020.
 
 <!-- p. 86 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 86 sur 334 -->
 
 ### Source des données : Les condamnations sont analysées à partir des données extraites du Casier Judiciaire National pour les crimes, délits et contraventions de la 5è classe. Les tables construites à partir du casier permettent de décrire précisément les décisions prononcées par les juridictions pénales à l’encontre de personnes physiques (condamnations et compositions pénales).
 
@@ -2591,7 +2459,6 @@ JAUNE PRIORITE PREVENTION
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 87 sur 334 -->
 
 ### Le programme 107 « Administration pénitentiaire » est l’un des six programmes de la mission justice.
 
@@ -2602,7 +2469,6 @@ JAUNE PRIORITE PREVENTION
 ### « régie Industrielle des Établissements Pénitentiaires (RIEP) et CC912 - « cantine et travail des détenus dans le cadre pénitentiaire ». Au 1er janvier 2021, la DAP compte 42 394 agents.
 
 <!-- p. 88 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 88 sur 334 -->
 
 ### Outre l'administration centrale, 187 établissements pénitentiaires et 103 services pénitentiaires d'insertion et de probation (SPIP) constituent les services déconcentrés, répartis en dix directions interrégionales ; elle compte en outre deux services à compétence nationale (service national du renseignement pénitentiaire (SNRP) et l’agence du travail d’intérêt général et l’insertion professionnelle des personnes placées sous main de justice (ATIGIP)), ainsi qu’une école de formation (ENAP).
 
@@ -2631,7 +2497,6 @@ JAUNE PRIORITE PREVENTION
 [^5]: 5 - élaborer des politiques favorables à la santé en détention (dans les domaines aussi variés que l’hébergement, l’hygiène, la nutrition…) ; - créer des environnements favorables, relationnels comme physiques ; - renforcer la capacité d’agir et la participation effective des personnes ;
 
 <!-- p. 89 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 89 sur 334 -->
 
 ### L’administration pénitentiaire a renouvelé en 2020 et 2021 sa campagne d’appel à projets sur la promotion de la santé. Ainsi, 16 projets ont été sélectionnés en 2020 pour un montant total de 71 000€ ; en 2021, 24 projets ont été sélectionnés pour un total de 109 516,05 €.
 
@@ -2666,7 +2531,6 @@ motion de la santé (IREPS).
 [^7]: 7 Dans le cadre de l’axe 2 de la feuille de route santé des PPSMJ 2019/2022 « Développer la promotion de la santé des PPSMJ : action 4 - mettre en place de manière concertée des programmes de promotion de la santé en établissements, pour et par et avec l’ensemble des acteurs : personnes détenues et professionnels pénitentiaires et sanitaires », la Fédération Nationale d’Éducation et de Promotion de la Santé (FNES) a été missionnée par la direction générale de la santé pour réaliser un recensement non exhaustif des actions de promotion de la santé en milieu pénitentiaire et diffuser les résultats de ce recensement au regard de critères de qualité des interventions de promotion de la santé.
 
 <!-- p. 90 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 90 sur 334 -->
 
 ### -Action n°13 : déployer des outils relatifs au repérage des addictions en détention et renforcer la
 
@@ -2705,7 +2569,6 @@ motion de la santé (IREPS).
 ### programmes d’insertion centrés sur l’éducation à la santé, séances de sensibilisation aux conduites addictives au cours d’un programme de prévention de la récidive- PPR, etc.) ;
 
 <!-- p. 91 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 91 sur 334 -->
 
 ### -Le développement d’un réseau diversifié et adapté aux problématiques individuelles, notamment en
 
@@ -2734,7 +2597,6 @@ motion de la santé (IREPS).
 ### À l’issue du dernier Comité interministériel de coordination de la santé pour les PPSMJ ou confiées par l’autorité judiciaire au titre de l’ordonnance du 2 février 1945 relative à l’enfance délinquante (CISJ), le 29 novembre 2019, et dans le prolongement du rapport IGAS-IGJ relatif à l’évaluation des UHSA8 pour les personnes détenues, la construction de trois nouvelles UHSA a été préconisée, ainsi que la sécurisation d’ailes des établissements publics de santé mentale, particulièrement en Outre-mer.
 
 <!-- p. 92 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 92 sur 334 -->
 
 ### Un groupe de travail « 2nde tranche UHSA », réunissant la DGOS, la DAP, les services déconcentrés et les professionnels de santé, a été mis en place afin de lancer la construction des nouvelles UHSA (définir le programme immobilier, arrêter un cahier des charges, identifier la prise en charge sanitaire au sein des UHSA et préparer l’actualisation des textes relatifs aux UHSA).
 
@@ -2761,7 +2623,6 @@ motion de la santé (IREPS).
 [^9]: 9 Dans le cadre de la mise en œuvre de l’accord franco-canadien sur la Justice
 
 <!-- p. 93 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 93 sur 334 -->
 
 ## Améliorer l’accès des personnes détenues aux structures d’aval pour les personnes âgées dépendantes.
 
@@ -2794,7 +2655,6 @@ motion de la santé (IREPS).
 ### La DAP veille à mettre en place des activités adaptées aux personnes en perte d’autonomie - ainsi qu’au public handicapé - et à les accompagner, afin de permettre leur participation. Ces activités leur permettent de sortir de l’isolement par des pratiques régulières individuelles ou collectives, de favoriser leur resocialisation dans un espace de vie en collectivité, d’améliorer leur condition physique et leur l’image de soi. Pour ce faire, la DAP a signé avec le ministère en charge du sport et différentes fédérations sportives, une convention relative au développement d’activités physiques et sportives en faveur des personnes détenues vieillissantes et/ou en situation de dépendance (Fédération française d’éducation physique et de gymnastique volontaire, Fédération française sports pour tous, Fédération française du sport adapté, Union nationale sportive Léo Lagrange) au moyen de conventions pluriannuelles, en cours de renouvellement pour une période de 4 ans (2021-2024) pour inclure l’année olympique.
 
 <!-- p. 94 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 94 sur 334 -->
 
 - Les crédits qui y sont consacrés sont les suivants :
 
@@ -2819,7 +2679,6 @@ motion de la santé (IREPS).
 ### S’agissant de la mise en conformité des anciens établissements pénitentiaires avec les normes prescrites par l’arrêté du 29 décembre 2016 relatif à l'accessibilité des établissements pénitentiaires existants aux personnes handicapées, les phases d’études ont débuté en 2018 dans 35 établissements. En 2019, des études ont été lancées dans 56 établissements pénitentiaires.
 
 <!-- p. 95 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 95 sur 334 -->
 
 ### Ce qui permet d’initier les travaux de mise en conformité depuis début 2020 dans l’ensemble de ces établissements. Les phases d’études ont débuté en 2018 et se sont poursuivies en 2019, mobilisant 1,3 M€ sur la période et permettant de lancer les premiers travaux de mise aux normes en 2020.
 
@@ -2846,7 +2705,6 @@ motion de la santé (IREPS).
 ### Une convention entre l'établissement pénitentiaire et le département doit définir les modalités de ce partenariat (article 38 de la loi pénitentiaire de 2009).
 
 <!-- p. 96 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 96 sur 334 -->
 
 ### Sa prise en charge doit être la plus proche possible de celle dont il pourrait bénéficier à l'extérieur (prestations familiales et aide sociale, accès aux soins et aux dispositifs en faveur de la petite enfance, couverture sociale etc.).
 
@@ -2875,10 +2733,9 @@ motion de la santé (IREPS).
 [^10]: 10 Tant en ce qui concerne les mineurs délinquants (Ordonnance n° 45-174 du 2 février 1945 relative à l'enfance délinquante) que les mineurs en danger (articles 375 et suivants du code civil). 11 Décret n° 2017-634 du 25 avril 2017 modifiant le décret n° 2008-689 du 9 juillet 2008 relatif à l'organisation du ministère de la justice.
 
 <!-- p. 97 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 97 sur 334 -->
 
 <!-- tableau id=p097-t064 pages=97 -->
-JAUNE PRIORITE PREVENTION
+- **Titre** : JAUNE PRIORITE PREVENTION
 
 | Programme (N°/Nom) : › Nom de la DAC ou de l'Opérateur : | 182-PROTECTION JUDICIAIRE DE LA JEUNESSE › SG - MJ | 182-PROTECTION JUDICIAIRE DE LA JEUNESSE › SG - MJ | 182-PROTECTION JUDICIAIRE DE LA JEUNESSE › SG - MJ | 182-PROTECTION JUDICIAIRE DE LA JEUNESSE › SG - MJ | 182-PROTECTION JUDICIAIRE DE LA JEUNESSE › SG - MJ | 182-PROTECTION JUDICIAIRE DE LA JEUNESSE › SG - MJ |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2914,7 +2771,6 @@ JAUNE PRIORITE PREVENTION
 - Financement : 40 000 euros en 2021, 120 000 euros au total.
 
 <!-- p. 98 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 98 sur 334 -->
 
 ## Étude de prévalence sur la santé des jeunes de la PJJ 2021-2022
 
@@ -2949,7 +2805,6 @@ JAUNE PRIORITE PREVENTION
 ### Placé sous la responsabilité de la secrétaire générale du ministère de la justice, le programme 310 « Conduite et pilotage de la politique de la justice » est un programme majoritairement composé de fonctions support ; il assure également le pilotage et le déploiement des politiques RH transverses sur le plan national, dont notamment les domaines de l’action sociale ministérielle, de la prévention santé et de la qualité de vie au travail.
 
 <!-- p. 99 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 99 sur 334 -->
 
 #### JAUNE PRIORITE PREVENTION
 
@@ -3002,7 +2857,6 @@ Santé AE CP AE CP AE CP
 ### -Élaborer la politique d’action territoriale en matière de handicap.
 
 <!-- p. 100 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 100 sur 334 -->
 
 ### En 2021, les effectifs contribuant à la prévention santé augmentent très légèrement compte tenu de la crise sanitaire, notamment pour le recrutement d’un psychologue.
 
@@ -3039,7 +2893,6 @@ Les crédits de personnels consacrés à la prévention en matière de santé re
 ### Aucune création d’emplois n’étant prévue au projet de loi de finances 2022, les effectifs restant stables, les ETPT et la dépense 2021 a été reconduite pour 2022.
 
 <!-- p. 101 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 101 sur 334 -->
 
 ## Dépenses hors-titre 2
 
@@ -3066,7 +2919,6 @@ Les crédits de personnels consacrés à la prévention en matière de santé re
 ### Lors des travaux d’élaboration du PLF 2022, le budget prévisionnel de la médecine de prévention est de 4,5 M€ en AE et CP, soit une augmentation de 1,6 M€ (+ 21 %) par rapport au PLF 2021.
 
 <!-- p. 102 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 102 sur 334 -->
 
 ## 5.1.10. ▶ MINISTÈRE DES OUTRE-MER
 
@@ -3076,10 +2928,8 @@ Les crédits de personnels consacrés à la prévention en matière de santé re
 
 ### En effet les subventions allouées aux associations dans le domaine de la prévention en santé sont englobées dans une activité plus vaste de l'action 4 du P123, comprenant également les thèmes sociaux, de la culture et du
 
-## sport.
-
 <!-- tableau id=p102-t194 pages=102 -->
-sport.
+- **Titre** : sport.
 
 |  | JAUNE PRIORITE PREVENTION |
 | --- | --- |
@@ -3113,7 +2963,6 @@ sport.
 ### leurs études ou leur formation professionnelle.
 
 <!-- p. 103 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 103 sur 334 -->
 
 ### Les collectivités d’outre-mer sont confrontées à des enjeux de santé publique identiques à ceux de l’Hexagone, mais également à des difficultés spécifiques liées notamment :
 
@@ -3154,7 +3003,6 @@ sport.
 - nutrition, prévention de l’obésité et sport-santé (5 000 €).
 
 <!-- p. 104 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 104 sur 334 -->
 
 ## 5.1.11. ▶ MINISTÈRE DES SOLIDARITÉS ET DE LA SANTÉ
 
@@ -3192,7 +3040,6 @@ JAUNE PRIORITE PREVENTION
 ### autour des priorités suivantes: réduire la pauvreté ; encourager l’activité et renforcer le pouvoir d’achat des travailleurs modestes ; soutenir les appels à projets lancés sur les thématiques de l’innovation et de la cohésion sociale sur les territoires ; fournir des denrées alimentaires à une population en situation de précarité ou de pauvreté ; développer les ressources pédagogiques et d’appui en matière de qualification en travail social, protéger les personnes vulnérables, majeures ou mineures, en accompagnement, en complément ou en substitution de l’aide familiale ; permettre l’autonomisation des jeunes, par un soutien à des dispositifs d’information et d’accompagnement ; financer les allocations et dépenses d’aide sociale.
 
 <!-- p. 105 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 105 sur 334 -->
 
 ### Les actions du programme 304 visées par la fiche ciblent l’action 14 en faveur de la lutte contre la précarité alimentaire.
 
@@ -3207,7 +3054,6 @@ JAUNE PRIORITE PREVENTION
 ### La lutte contre la précarité alimentaire est par ailleurs menée selon une approche interministérielle, qu’il convient de coordonner. L’action du ministère des solidarités et de la santé est ainsi complétée par des mesures portées par le programme national nutrition santé ainsi que par la stratégie nationale de prévention et de lutte contre la pauvreté.
 
 <!-- p. 106 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 106 sur 334 -->
 
 ### La crise sanitaire a entraîné une aggravation de la précarité et l’apparition de nouveaux profils de personnes ayant recours à une aide alimentaire.
 
@@ -3224,7 +3070,6 @@ JAUNE PRIORITE PREVENTION
 ### La précarité alimentaire et l’état de santé des personnes sont fortement corrélés. L’alimentation des personnes de position socioéconomique défavorisée est en particulier caractérisée par de plus faibles apports en fruits et légumes, produits céréaliers complets, poissons, fibres. Chez les enfants et les adolescents, les consommations alimentaires sont également moins favorables à la santé chez ceux vivant dans des foyers dont les conditions socioéconomiques sont les plus dégradées par rapport à ceux dont l’environnement de vie est plus favorable (INSERM, 2014 https://www.vie-
 
 <!-- p. 107 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 107 sur 334 -->
 
 ## publique.fr/sites/default/files/rapport/pdf/144000279.pdf ).
 
@@ -3257,7 +3102,6 @@ JAUNE PRIORITE PREVENTION
 ### denrées et produits de première nécessité dont elles ont besoin, promeut un modèle d’alimentation des personnes en situation de précarité favorisant un accueil de qualité, un accompagnement et des produits diversifiés.
 
 <!-- p. 108 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 108 sur 334 -->
 
 ### -Le cofinancement de l’appel à projet du Programme national de l’alimentation pour des projets relevant de
 
@@ -3296,7 +3140,6 @@ JAUNE PRIORITE PREVENTION
 [^12]: 12 Rapport de Jean-Paul Delahaye relatif à la grande pauvreté et la réussite scolaire (2015).
 
 <!-- p. 109 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 109 sur 334 -->
 
 ### L’objectif est de cibler 200 000 élèves à horizon 2022, en mars 2020, 155 000 élèves en ont bénéficié selon une
 
@@ -3335,7 +3178,6 @@ JAUNE PRIORITE PREVENTION
 ### L’action 21 « Politiques publiques - Accès aux droits » du programme porte les crédits concourant à la politique transversale de prévention de la santé au travers du soutien d’associations d’envergure nationale ou de dispositifs déclinés localement.
 
 <!-- p. 110 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 110 sur 334 -->
 
 ## Pour l’année 2021, les moyens du programme ont été fortement augmentés : +11,3 M€ par rapport à la
 
@@ -3374,7 +3216,6 @@ JAUNE PRIORITE PREVENTION
 ### Les priorités portées par la ministre déléguée auprès du Premier ministre, chargée de l'égalité entre les femmes et les hommes, de la diversité et de l'égalité des chances, visent à garantir l’accès à l’information et le libre choix des femmes à disposer de leurs corps, à prévenir et lutter contre les violences sexistes et sexuelles et à rendre effective sur les territoires l’éducation à la vie affective, relationnelle et sexuelle, véritable tremplin pour l’égalité réelle entre les filles et les garçons et le respect entre les personnes.
 
 <!-- p. 111 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 111 sur 334 -->
 
 ### Les actions financées par le programme 137 sont conformes aux orientations portées par le ministre des Solidarités et de la Santé en ce qui concerne la prévention, la promotion de la santé, l’accès à l’information et l’accompagnement des personnes en matière de vie affective, relationnelle et sexuelle, et l’accompagnement des parents dans l’exercice de leur parentalité.
 
@@ -3409,7 +3250,6 @@ JAUNE PRIORITE PREVENTION
 ### Les actions portées par le programme 137 apportent une spécificité aux actions globales de santé sexuelle en ce qu’elles privilégient l’approche par les droits des femmes et l’égalité entre les femmes et les hommes. Cet angle particulier d’action débouche sur un soutien de toutes les femmes, quels que soient leur parcours de vie et les difficultés qu’elles rencontrent.
 
 <!-- p. 112 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 112 sur 334 -->
 
 ### En outre, les actions financées par le programme 137 s’inscrivent en complémentarité des autres actions de santé sexuelle portées par le Gouvernement, notamment en terme de sensibilisation et d’information ; de surcroit dans le contexte particulier de la crise sanitaire qui a impliqué l’engagement de tous les acteurs et de tous les dispositifs pour assurer la continuité des services rendus aux usagers et usagères.
 
@@ -3430,7 +3270,6 @@ JAUNE PRIORITE PREVENTION
 ### Au travers de la CPO négociée pour la période 2020-2022, l’administration a pour ambition de renforcer le pilotage stratégique, la coordination et l’intervention de la confédération du MFPF auprès du réseau des associations départementales et fédérations régionales, de piloter le numéro vert national « Sexualités, Contraception, IVG » afin de répondre aux besoins du public et de participer à la promotion de l’égalité entre les femmes et les hommes et développer des partenariats.
 
 <!-- p. 113 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 113 sur 334 -->
 
 - Établissements d’information, de consultation ou de conseil familial (EICCF) (3 343 168 € - augmentation de l’enveloppe en 2021)
 
@@ -3459,7 +3298,6 @@ JAUNE PRIORITE PREVENTION
 ### La réforme clarifie ainsi le régime des subventions attribuées au regard des besoins spécifiques identifiés au niveau local et permet de renforcer le maillage EICCF-EVARS sur le territoire dans l’optique d’une amélioration pérenne du service rendu aux usagers.
 
 <!-- p. 114 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 114 sur 334 -->
 
 ### À cet égard, en 2021, les crédits affectés aux EICCF-EVARS comprennent la reconduction des crédits socles 2020
 
@@ -3494,7 +3332,6 @@ JAUNE PRIORITE PREVENTION
 ### Le GAMS a pour objectif la lutte contre toutes les formes de violences faites aux femmes, aux adolescentes et aux fillettes, ainsi que la promotion de la santé maternelle et infantile en direction des populations immigrées et issues des immigrations.
 
 <!-- p. 115 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 115 sur 334 -->
 
 ### Il contribue à l'éradication des pratiques traditionnelles néfastes telles que les mutilations sexuelles féminines, les mariages forcés et/ou précoces d’adolescentes, les tabous nutritionnels, les grossesses rapprochées, la répudiation, le lévirat/sororat, etc.
 
@@ -3517,7 +3354,6 @@ JAUNE PRIORITE PREVENTION
 ### Informations – 0 800 05 95 95 » et des actions de soutien à ces victimes (organisation de groupes de paroles, accompagnements lors de procédures judiciaires, …), et d’autre part des actions de sensibilisation et de formation à destination des professionnels concernés.
 
 <!-- p. 116 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 116 sur 334 -->
 
 ### Au travers de la CPO négociée pour la période 2021-2022, l’administration entend :
 
@@ -3550,7 +3386,6 @@ JAUNE PRIORITE PREVENTION
 ### - Une écoute et un soutien psychologique aux personnes âgées isolées et vulnérables (si nécessité d’une prise en charge médico-psychologique spécialisée, identifiée par les écoutants, un renvoi vers les référents zonaux du réseau national d’urgence médico-psychologique (CUMP) est opéré) ;
 
 <!-- p. 117 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 117 sur 334 -->
 
 ### - Une orientation sociale avec le service de conciergerie solidaire à domicile de la Croix-Rouge (ex : livraison de course, de médicaments, aide alimentaire) mais aussi en mobilisant des équipes citoyennes si elles existent sur le territoire ou en orientant vers des réponses de proximité (livraison de repas, difficultés aux quotidien) proposées par les CCAS de la ville.
 
@@ -3571,7 +3406,6 @@ JAUNE PRIORITE PREVENTION
 ### âgées. La semaine bleue fait partie des événements forts que le Ministère des Solidarités et de la Santé soutient et applaudit. Cet événement, qui a lieu la première semaine du mois d’octobre, permet d’apporter une visibilité aux actions de participation sociale, de promotion du bien-vieillir, de liens intergénérationnels engagées tout au long de l’année auprès des seniors par un ensemble d’acteurs du social et du médico-social et d’encourager le changement de regard sur le vieillissement. La DGCS apporte son soutien chaque année par une subvention à l’UNIIOPSS pour son organisation et par un prix d’un montant de 4 000 € décerné à un lauréat du prix concours
 
 <!-- p. 118 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 118 sur 334 -->
 
 ### « Semaine bleue ». Cette année 2020, le prix a été remis par la Ministre Brigitte Bourguignon à l’Association L’Agora pour son projet journal « Paroles Séniors ». Il a été choisi pour la mobilisation active des personnes âgées au projet, la valorisation de leur parole à travers des témoignages et idées inscrits dans le journal, la lutte contre l’isolement social, les liens de solidarités entre séniors encouragés lors la distribution du journal et les rencontres intergénérationnelles autour de la question du vieillissement lors des cafés marchés.
 
@@ -3590,7 +3424,6 @@ JAUNE PRIORITE PREVENTION
 ### - Un espace de réflexion et un outil d’aide à la décision à destination des acteurs de la filière Silver économie.
 
 <!-- p. 119 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 119 sur 334 -->
 
 ## 5.1.11.2 DGS - Direction générale de la santé
 
@@ -3638,7 +3471,6 @@ JAUNE PRIORITE PREVENTION
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 120 sur 334 -->
 
 ## 5.1.11.2.1.1 Activité physique et sportive
 
@@ -3651,7 +3483,6 @@ JAUNE PRIORITE PREVENTION
 ### Les données de l’étude « Esteban » (2014-2016) publiées en septembre 2017 ont révélé une progression de l’inactivité physique et de la sédentarité préoccupante. Le niveau global d’activité physique a plus particulièrement diminué chez les femmes et chez les enfants de 6-10 ans, et la sédentarité a augmenté chez tous.
 
 <!-- p. 121 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 121 sur 334 -->
 
 ### L’impact de la crise sanitaire est fort sur ce déterminant de santé, durant la période de confinement la moitié de la population n’a pas atteint les recommandations d’au moins 30 minutes d’activité physique par jour et un tiers a déclaré un niveau de sédentarité élevée, passant plus de 7 heures par jour en position assise. La fréquence de rupture de sédentarité a été inférieure aux recommandations spécifiques au confinement pour 55% des personnes interrogées.
 
@@ -3678,7 +3509,6 @@ JAUNE PRIORITE PREVENTION
 - Le renforcement et la diffusion des connaissances.
 
 <!-- p. 122 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 122 sur 334 -->
 
 ### La place de l’activité physique adaptée a été réaffirmée par la loi de financement de la sécurité sociale 2020, l’article
 
@@ -3709,7 +3539,6 @@ JAUNE PRIORITE PREVENTION
 ### Le lancement de la réalisation du projet final est prévu pour novembre 2020. D’une durée de 5 ans, ce programme est doté d’un budget de 3 millions d’euros.
 
 <!-- p. 123 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 123 sur 334 -->
 
 ### L’institut pilote également un groupe de travail sur "cancers pédiatriques et environnement".
 
@@ -3740,7 +3569,6 @@ JAUNE PRIORITE PREVENTION
 ### Le PNNS s’applique à tous, en métropole comme en outre-mer. Néanmoins, concernant plus spécifiquement les territoires d’outre-mer, la DGS a mandaté l’Institut de recherche pour le développement (IRD) afin de mener une expertise collective sur la nutrition en outre-mer dans l’objectif d’orienter les politiques publiques et de répondre aux spécificités locales. Un volet outre-mer du PNNS 4 est en cours de d’élaboration et devrait être finalisé pour fin 2021 sur la base, notamment, de cette expertise collective et des rapports d’expertise et d’évaluation publiés en 2019. Un bilan à mi-parcours du PNNS a été publié en mai 2021.
 
 <!-- p. 124 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 124 sur 334 -->
 
 ## 5.1.11.2.1.5 Rôle des agences sanitaires dans le domaine de la Nutrition et de la sécurité sanitaire des aliments L’Anses : Évaluation des risques dans le domaine de l’alimentation pour informer et prévenir. Face à la
 
@@ -3763,7 +3591,6 @@ JAUNE PRIORITE PREVENTION
 ### Ce site s’appuie sur la connaissance des besoins fondamentaux de l’enfant pour développer une information relative aux enjeux de promotion de la santé dans cette population.
 
 <!-- p. 125 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 125 sur 334 -->
 
 ### L’approche développée par le site est populationnelle, centrée sur la grossesse et les deux premières années de vie
 
@@ -3800,7 +3627,6 @@ JAUNE PRIORITE PREVENTION
 [^14]: 14 https://www.cnfpt.fr/sites/default/files/capitalisation_des_webinaires_et_seminaires_du_cnfpt_sur_les_perturbateurs_endocriniens.pdf
 
 <!-- p. 126 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 126 sur 334 -->
 
 ### La 3e Étude Alimentation Totale (EAT3), pilotée par l’Anses et en cours de préparation, permettra de mieux connaître l’exposition des consommateurs aux perturbateurs endocriniens. L’échantillonnage a débuté en mai
 
@@ -3833,7 +3659,6 @@ JAUNE PRIORITE PREVENTION
 ### REACH (enRegistrement, Evaluation et Autorisation des produits Chimiques) et CLP (classification, à l'étiquetage et à l'emballage).
 
 <!-- p. 127 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 127 sur 334 -->
 
 ### Elle propose à ce titre des mesures de gestion des risques pour certaines substances chimiques qu’elle transmet à ses tutelles et/ou à l’Agence Européenne des produits chimiques (ECHA).
 
@@ -3862,7 +3687,6 @@ JAUNE PRIORITE PREVENTION
 ### Plusieurs mesures sur le bruit et la prévention des risques auditifs (notamment par un renforcement de la communication vers les jeunes) sont prévues comme mesures-phares pour le CIS et dans le PNSE4.
 
 <!-- p. 128 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 128 sur 334 -->
 
 ## 5.1.11.2.1.11 Santé-environnement
 
@@ -3909,7 +3733,6 @@ JAUNE PRIORITE PREVENTION
 ### L’Organisation mondiale de la santé (OMS) estime que 23 % des décès et 25 % des pathologies chroniques dans le monde peuvent être attribués à des facteurs environnementaux et comportementaux.
 
 <!-- p. 129 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 129 sur 334 -->
 
 ### Ils peuvent contribuer à de nombreuses maladies d’origine souvent plurifactorielle :
 
@@ -3948,7 +3771,6 @@ JAUNE PRIORITE PREVENTION
 ### La mise en œuvre de la nouvelle gouvernance du plan, initiée en 2021, sera finalisée en 2022 (comité de pilotage interministériel, Groupe Santé Environnement, groupes de suivi des actions du plan et comité d’animation des territoires). En 2022, les actions suivantes seront prioritairement développées par le ministère de la santé, en lien avec ses opérateurs (Anses, SpF, HCSP) :
 
 <!-- p. 130 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 130 sur 334 -->
 
 - La poursuite du développement du service numérique Recosanté pour permettre à chacun de connaître la
 
@@ -4001,7 +3823,6 @@ JAUNE PRIORITE PREVENTION
 ### Ils ont permis d’améliorer les connaissances sur la contamination des milieux, l’exposition de la population et les effets sur la santé, mais aussi de renforcer le contrôle des aliments, les mesures de prévention des expositions ou encore l’accompagnement des professionnels fortement impactés par cette pollution.
 
 <!-- p. 131 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 131 sur 334 -->
 
 ### Le plan chlordécone III 2014-2020 est piloté conjointement par le ministère chargé de la santé (DGS) et le ministère chargé des Outre-mer (DGOM).
 
@@ -4032,7 +3853,6 @@ JAUNE PRIORITE PREVENTION
 ### Les services de santé au travail ne relèvent pas du champ du Ministère chargé de la santé.
 
 <!-- p. 132 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 132 sur 334 -->
 
 ### Les travaux d’élaboration du quatrième plan national santé au travail (PST) devraient offrir une opportunité pour intégrer des problématiques de santé publique par la convergence d’actions de promotion de la santé et de prévention des maladies et traumatismes professionnels.
 
@@ -4059,7 +3879,6 @@ JAUNE PRIORITE PREVENTION
 ### - L’organisation et la coordination du fonctionnement des comités de protection des personnes dans la recherche impliquant la personne humaine, dans le cadre de l’entrée en vigueur en 2021 du règlement européen relatif aux investigations cliniques sur les dispositifs médicaux et en 2022 du règlement européen relatif aux essais cliniques de médicaments avec en particulier la mise en place du portail européen
 
 <!-- p. 133 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 133 sur 334 -->
 
 ### « médicaments » (CTIS) ;
 
@@ -4084,7 +3903,6 @@ JAUNE PRIORITE PREVENTION
 ### Ce financement permettra également de poursuivre des actions de soutien et de partenariat en lien avec les priorités de la politique des pratiques et produits de santé (recommandations dans le domaine des produits de santé, soutien aux travaux conduits sur la sécurité des personnes et la qualité des pratiques de soins notamment dans un cadre européen, qui incluent des thématiques de santé publique, soutien à des actions d’information…).
 
 <!-- p. 134 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 134 sur 334 -->
 
 #### JAUNE PRIORITE PREVENTION
 
@@ -4096,10 +3914,8 @@ JAUNE PRIORITE PREVENTION
 
 #### l'Opérateur : DGS/PP
 
-#### Présentation des crédits budgétaires concourant à la politique transversale
-
 <!-- tableau id=p134-t196 pages=134 -->
-Présentation des crédits budgétaires concourant à la politique transversale
+- **Titre** : Présentation des crédits budgétaires concourant à la politique transversale
 
 |  |  | EXECUTIONS 2020 | EXECUTIONS 2020 | LFI | 2021 | PLFSS | PLFSS / PLF 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4113,10 +3929,8 @@ Présentation des crédits budgétaires concourant à la politique transversale
 
 ## 5.1.11.2.3 PNA / DGS : Projet national à l’antibiorésistance
 
-## Détails des 12 actions reportées, ci-dessous, dans le tableau de présentation des crédits budgétaires pour cette mission de la DGS « Projet national à l’antibiorésistance » :
-
 <!-- tableau id=p134-t474 pages=134 -->
-Détails des 12 actions reportées, ci-dessous, dans le tableau de présentation des crédits budgétaires pour cette mission de la DGS « Projet national à l’antibiorésistance » :
+- **Titre** : Détails des 12 actions reportées, ci-dessous, dans le tableau de présentation des crédits budgétaires pour cette mission de la DGS « Projet national à l’antibiorésistance » :
 
 | 1 Mettre en œuvre une campagne de marketing social, dans le cadre d’un programme de communication pluriannuel centré |
 | --- |
@@ -4126,7 +3940,6 @@ Détails des 12 actions reportées, ci-dessous, dans le tableau de présentation
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 135 sur 334 -->
 
 \4. Organisation territoriale de la prévention des infections associées aux soins et de l’antibiorésistance. Centres d’appui pour la prévention des infections associées aux soins (CPias) et équipes opérationnelles d’hygiène (EOH), centres régionaux en antibiothérapie (CRAtb) et équipes multidisciplinaires en antibiothérapie (EMA) / référents en antibiothérapie. L’enjeu est ici de mettre en place une organisation assurant un maillage territorial optimal pour promouvoir la prévention des infections associées aux soins et le contrôle de la transmission croisée (CPias et EOH), ainsi que le bon usage des antibiotiques (CRAtb et EMA/référents) auprès des professionnels de santé, des patients et des usagers.
 
@@ -4165,7 +3978,6 @@ En complément de la possibilité donnée aux médecins depuis de nombreuses ann
 - Mission Matis : Mission d'Appui Transversal à la prévention des Infections associées aux Soins Les données de surveillance sont accessibles sur l'observatoire cartographique de Santé publique France : GEODES (https://geodes.santepubliquefrance.fr/)
 
 <!-- p. 136 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 136 sur 334 -->
 
 <!-- tableau id=p136-t063 pages=136 -->
 | 8. Dispositif Incitation financière à l’amélioration de la qualité (IFAQ) : |
@@ -4187,7 +3999,6 @@ En complément de la possibilité donnée aux médecins depuis de nombreuses ann
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 137 sur 334 -->
 
 <!-- tableau id=p137-t064 pages=137 -->
 | JAUNE PRIORITE PREVENTION › Programme | JAUNE PRIORITE PREVENTION › P204 | JAUNE PRIORITE PREVENTION › P204 | JAUNE PRIORITE PREVENTION › P204 | JAUNE PRIORITE PREVENTION › P204 | JAUNE PRIORITE PREVENTION › P204 | JAUNE PRIORITE PREVENTION › P204 | JAUNE PRIORITE PREVENTION |  |
@@ -4212,7 +4023,6 @@ En complément de la possibilité donnée aux médecins depuis de nombreuses ann
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 138 sur 334 -->
 
 <!-- tableau id=p138-t057 pages=138 -->
 | JAUNE PRIORITE PREVENTION › Programme (N°/Nom) : › Nom de la DAC ou de l'Opérateur : | JAUNE PRIORITE PREVENTION › P204 › DGS/PNA – Projet National à l’antibiorésistance : Prévention des infections et de l'antibiorésistance | JAUNE PRIORITE PREVENTION › P204 › DGS/PNA – Projet National à l’antibiorésistance : Prévention des infections et de l'antibiorésistance | JAUNE PRIORITE PREVENTION › P204 › DGS/PNA – Projet National à l’antibiorésistance : Prévention des infections et de l'antibiorésistance | JAUNE PRIORITE PREVENTION › P204 › DGS/PNA – Projet National à l’antibiorésistance : Prévention des infections et de l'antibiorésistance | JAUNE PRIORITE PREVENTION › P204 › DGS/PNA – Projet National à l’antibiorésistance : Prévention des infections et de l'antibiorésistance | JAUNE PRIORITE PREVENTION › P204 › DGS/PNA – Projet National à l’antibiorésistance : Prévention des infections et de l'antibiorésistance | JAUNE PRIORITE PREVENTION |  |
@@ -4231,7 +4041,6 @@ En complément de la possibilité donnée aux médecins depuis de nombreuses ann
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 139 sur 334 -->
 
 ### L’antibiorésistance (approchée à l’international sous l’angle plus large « Antimicrobial resistance », ou AMR en anglais) est une priorité mondiale, identifiée par l’OMS comme l’une des 10 menaces les plus graves pour l’humanité.
 
@@ -4260,7 +4069,6 @@ En complément de la possibilité donnée aux médecins depuis de nombreuses ann
 ### lien avec les actions prévention des infections et de l’antibiorésistance. L’outil e-bug s’inscrit dans l’action n°7 « l’école promotrice de santé » tandis que le développement de ressources sur antibiotiques, infections et antibiorésistance sur le site Santé.fr et l’inclusion de dimension prévention des infections communautaires dans le Service Sanitaire des étudiants en santé s’inscrivent respectivement dans le 4ème et 5ème volet du PNSP.
 
 <!-- p. 140 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 140 sur 334 -->
 
 - Le programme 204 contient l’action n°16 « veille et sécurité sanitaire » qui mentionne la question du risque
 
@@ -4291,7 +4099,6 @@ En complément de la possibilité donnée aux médecins depuis de nombreuses ann
 ### Le Service Sanitaire des étudiants en santé : la prévention des infections et de l’antibiorésistance est la cinquième priorité nationale du service sanitaire depuis l’année universitaire 2020-2021.
 
 <!-- p. 141 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 141 sur 334 -->
 
 ### Le Service national universel avec la rédaction de cinq fiches traitant de la prévention des infections communautaires, dont les gestes universels d’hygiène, et de l’antibiorésistance. Le séjour de cohésion est l’opportunité de privilégier la prévention envers un public jeune.
 
@@ -4340,7 +4147,6 @@ En complément de la possibilité donnée aux médecins depuis de nombreuses ann
 ### MIG depuis 2017.
 
 <!-- p. 142 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 142 sur 334 -->
 
 - Un renforcement des équipes multidisciplinaires en antibiothérapie (EMA) est en train d’être mis en place au
 
@@ -4375,7 +4181,6 @@ En complément de la possibilité donnée aux médecins depuis de nombreuses ann
 ### Campagnes nationales : la CNAM mène très régulièrement des campagnes nationales promouvant le bon usage des antibiotiques auprès des médecins généralistes. Plan personnalisé d’accompagnement : ce nouveau mode d’accompagnement a été testé en 2019 et a ciblé les médecins généralistes fortement prescripteurs de certaines classes médicamenteuses, dont les antibiotiques.
 
 <!-- p. 143 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 143 sur 334 -->
 
 ## 7. Surveillance des infections associées aux soins, des consommations antibiotiques et des
 
@@ -4412,7 +4217,6 @@ En complément de la possibilité donnée aux médecins depuis de nombreuses ann
 ### Dans le cadre de la prévention de l’antibiorésistance, la DGS soutient, en 2021, 3 associations : le Collège de la médecine générale, la société française de microbiologie et la société de pathologie infectieuse de langue française. Une 4e association, Antibioclic, a reçu une subvention en 2020 qui se terminera fin 2021.
 
 <!-- p. 144 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 144 sur 334 -->
 
 ## 10. Actions Recherche
 
@@ -4429,7 +4233,6 @@ En complément de la possibilité donnée aux médecins depuis de nombreuses ann
 ### Financement en 2019 dans le cadre d’un accord de don à l’OMS d’un projet à hauteur de 50 000 euros pour l’optimisation de l’usage des antimicrobiens dans les hôpitaux, en renforçant la surveillance de l’usage et sur les programmes de bon usage des antimicrobiens dans le cadre d’une approche intégrée. Une contribution volontaire de 40 000 euros du MSS sur 2021 pour l’OECD pour un projet portant sur les politiques de lutte contre l’antibiorésistance dans les EHPAD.
 
 <!-- p. 145 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 145 sur 334 -->
 
 ## 5.1.11.2.4 Sous-direction SP - Prévention populations et des maladies chroniques
 
@@ -4459,7 +4262,6 @@ JAUNE PRIORITE PREVENTION
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 146 sur 334 -->
 
 ### Les grands objectifs poursuivis sont de créer un environnement favorable à la santé par une politique de prévention dans tous les milieux et tout au long de la vie et de lutter contre les inégalités sociales de santé, en soutenant des actions adaptées au bénéfice des populations les plus vulnérables.
 
@@ -4468,7 +4270,6 @@ JAUNE PRIORITE PREVENTION
 ### Elle s’inscrit dans le cadre des orientations fixées par la Stratégie nationale santé (SNS) 2018-2022 et des actions prévues par le programme national de santé publique « Priorité prévention » et différents plans, stratégies et feuilles de route (stratégie nationale de santé sexuelle, stratégie décennale de lutte contre le cancer, programme national de lutte contre le tabac 2018-2022, feuille de route psychiatrie et santé mentale, etc.) s’adressant à une population de tous âges et aux déterminants majeurs que sont notamment les addictions, la santé sexuelle ou la santé mentale.
 
 <!-- p. 147 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 147 sur 334 -->
 
 ## 5.1.11.2.4.1 Santé des populations en difficulté
 
@@ -4491,7 +4292,6 @@ JAUNE PRIORITE PREVENTION
 ### Des crédits permettent de soutenir des actions visant à améliorer la prévention des troubles sensoriels et des apprentissages, d'améliorer et de promouvoir la qualité de l'accueil et de la prise en charge des enfants malades en milieu intra et extra hospitalier, par la création, l’édition et la diffusion d'outils destinés aux enfants, aux familles, aux équipes soignantes et à toutes personnes concernées par la prise en charge de l'enfant.
 
 <!-- p. 148 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 148 sur 334 -->
 
 ## 5.1.11.2.4.3 Traumatismes et violences
 
@@ -4518,7 +4318,6 @@ JAUNE PRIORITE PREVENTION
 ### En matière de drogues illicites, les principaux enjeux concernent l’amélioration des pratiques de prise en charge, incluant la prise charge des comorbidités psychiatriques et infectieuses, l’amélioration de l’accessibilité aux soins, en particulier s’agissant des traitements de substitution aux opiacés, et aux structures de prise en charge, l’amélioration de l’accès aux matériels de réduction des risques et des dommages et l’adaptation de la politique de réduction des risques et des dommages à l’évolution des pratiques d’usages et des populations.
 
 <!-- p. 149 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 149 sur 334 -->
 
 ### Dans ce contexte, des crédits permettent de soutenir des associations du champ des addictions (tabac, alcool, autres pratiques à risque), dont la mobilisation a été renforcée par ces documents stratégiques.
 
@@ -4539,7 +4338,6 @@ JAUNE PRIORITE PREVENTION
 ### la diffusion d’informations relatives aux maladies rares, des actions d’associations contribuant au développement au niveau national d’outils d’information du public et des professionnels, à la suite de la loi du 2 février 2016 créant de nouveaux droits en faveur des personnes malades et des personnes en fin de vie (il s’agit en particulier de mieux faire connaître les dispositifs - directives anticipées, personnes de confiance, sédation profonde et continue), des actions en matière de lutte contre la douleur, concernant notamment la fibromyalgie et des actions d’associations contribuant au niveau national à la promotion de la prévention des maladies chroniques et à l’accompagnement des personnes atteintes de maladies chroniques et de leurs proches, comprenant la promotion de la santé buccodentaire. Des crédits sont également consacrés aux projets concernant l’accompagnement à l’autonomie en santé des personnes atteintes de maladies chroniques et de leurs proches.
 
 <!-- p. 150 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 150 sur 334 -->
 
 ## 5.1.11.2.4.9 Santé sexuelle
 
@@ -4558,7 +4356,6 @@ JAUNE PRIORITE PREVENTION
 ### Le programme 204 finance les actions entrant dans le champ de la veille et de la sécurité sanitaire et contribuant à la politique de prévention en santé. Dans le champ de la prévention des maladies infectieuses, le programme finance les actions en faveur de la prévention contre les maladies transmises par les insectes vecteurs et les outils nécessaires à la mise en œuvre de cette politique de prévention et de lutte. Dans ce domaine, d’autres financements sont alloués en vue de renforcer les outils permettant la détection des zones à risques.
 
 <!-- p. 151 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 151 sur 334 -->
 
 ### Une subvention annuelle est également attribuée pour le fonctionnement de la Cellule d'intervention biologique d'urgence (CIBU) à laquelle il a été confié notamment les missions de réponse aux urgences biologique et à l’émergence de maladies infectieuses.
 
@@ -4588,7 +4385,6 @@ JAUNE PRIORITE PREVENTION
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 152 sur 334 -->
 
 ## -Le numérique au service de la prévention : Santé.fr. Au sein du site Santé.fr, lancement d’un widget
 
@@ -4629,7 +4425,6 @@ JAUNE PRIORITE PREVENTION
 ### -Bon usage du médicament (dossiers thématiques et liens vers la base de données du médicament)
 
 <!-- p. 153 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 153 sur 334 -->
 
 ## Sur l’annuaire :
 
@@ -4680,7 +4475,6 @@ JAUNE PRIORITE PREVENTION
 ### -Flux automatique de reprise des contenus éditoriaux des sites des ARS
 
 <!-- p. 154 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 154 sur 334 -->
 
 ## Sur la crise COVID :
 
@@ -4737,7 +4531,6 @@ JAUNE PRIORITE PREVENTION
 ### arborescence thématique
 
 <!-- p. 155 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 155 sur 334 -->
 
 ## Sur l’annuaire :
 
@@ -4786,7 +4579,6 @@ SANTE / ENVIRONNEMENT
 ### Le programme intervient dans des domaines dans lesquels des engagements sont souscrits par la France, au niveau international et en particulier européen. Le programme porte également les actions à entreprendre en application des feuilles de routes de la transition écologique arrêtées à l’issue des conférences environnementales initialisées à partir de 2012. En 2018, l’adoption du plan biodiversité a souligné l’importance des actions relatives à la connaissance et à la protection de la biodiversité.
 
 <!-- p. 156 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 156 sur 334 -->
 
 ## Le programme 113 « Paysages, eau et biodiversité » n’intervient que marginalement en matière de
 
@@ -4817,7 +4609,6 @@ SANTE / ENVIRONNEMENT
 ### l’alimentation, fonds européen agricole pour le développement rural, conseils régionaux).
 
 <!-- p. 157 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 157 sur 334 -->
 
 ### De plus, la politique menée sur les captages prioritaires permet d’améliorer la qualité des eaux destinées à la consommation humaine. Ainsi, les agences de l’eau ont aidé 967 captages dits « prioritaires » identifiés dans le
 
@@ -4836,7 +4627,6 @@ SANTE / ENVIRONNEMENT
 ### Cette mission consiste à assurer le rôle de responsable thématique et de responsable de surveillance pour la thématique « questions sanitaires ». Les questions sanitaires regroupent la qualité sanitaire des produits de la pêche (contaminations chimiques, microbiologiques et par les biotoxines marines).
 
 <!-- p. 158 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 158 sur 334 -->
 
 ## 5.1.12.2 DGPR - Direction générale de la prévention des risques
 
@@ -4882,10 +4672,8 @@ JAUNE PRIORITE PREVENTION
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 159 sur 334 -->
 
 <!-- p. 160 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 160 sur 334 -->
 
 #### JAUNE PRIORITE PREVENTION
 
@@ -4895,10 +4683,8 @@ JAUNE PRIORITE PREVENTION
 
 #### l'Opérateur : DGPR
 
-#### Présentation des crédits budgétaires concourant à la politique transversale
-
 <!-- tableau id=p160-t181 pages=160 -->
-Présentation des crédits budgétaires concourant à la politique transversale
+- **Titre** : Présentation des crédits budgétaires concourant à la politique transversale
 
 |  |  | EXECUTIONS 2020 | EXECUTIONS 2020 | LFI | 2021 | PLFSS / | PLF 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4922,7 +4708,6 @@ Présentation des crédits budgétaires concourant à la politique transversale
 - à l’évaluation des risques en matière de santé/environnement, notamment ceux que présentent les produits chimiques ou les organismes génétiquement modifiés (OGM).
 
 <!-- p. 161 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 161 sur 334 -->
 
 ### Le programme porte le financement de l’Agence de la transition écologique (ADEME), un acteur majeur pour la mise en œuvre d’interventions importantes pour soutenir :
 
@@ -4947,7 +4732,6 @@ Présentation des crédits budgétaires concourant à la politique transversale
 - des mesures d’investigation environnementale visant à prévenir et remédier aux conséquences des pollutions de sols suite à une activité industrielle dont le responsable est défaillant ou ne peut plus être recherché pour financer les coûts de dépollution ;
 
 <!-- p. 162 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 162 sur 334 -->
 
 - l’action gouvernementale en matière de santé environnement, notamment pour les produits chimiques (stratégie nationale sur les perturbateurs endocriniens, nanoparticules, produits phytosanitaires…) et la mise en œuvre du 4ème plan national Santé Environnement pour la période 2021-2025 ;
 
@@ -4972,7 +4756,6 @@ Présentation des crédits budgétaires concourant à la politique transversale
 ### À cette fin, l’Autorité de sûreté nucléaire (ASN), autorité administrative indépendante créée par la loi de 2006 relative à la transparence et à la sécurité en matière nucléaire, assure, au nom de l’État, le contrôle de la sûreté nucléaire et de la radioprotection. Elle contribue à l’information des citoyens.
 
 <!-- p. 163 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 163 sur 334 -->
 
 ### Elle propose ou précise au Gouvernement la réglementation et l’assiste en cas de situation d’urgence radiologique. Les ressources budgétaires de l’ASN sont inscrites sur cette action du P 181.
 
@@ -5001,7 +4784,6 @@ Présentation des crédits budgétaires concourant à la politique transversale
 ### Cette stratégie se décline à l’ensemble des risques naturels susceptibles de survenir sur le territoire : inondations, submersions marines, mouvements de terrain, avalanches, feux de forêt, séismes, éruptions volcaniques, cyclones et tempêtes.
 
 <!-- p. 164 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 164 sur 334 -->
 
 ### Dans le domaine du risque inondations, les événements de ces dernières années (crues de la Seine de l’hiver 2017/2018, crues de l’automne 2018 dans l’Aude, tempête Alex dans les Alpes-Maritimes) ont montré l’efficacité du dispositif de surveillance et de prévision mis en place par l’État (Vigicrues et Vigicrues Flash) mais aussi des points d’amélioration à poursuivre. Plusieurs chantiers importants sont ainsi en cours : renouvellement, sécurisation et adaptation du réseau hydrométrique, développement de modèles plus performants.
 
@@ -5032,7 +4814,6 @@ Présentation des crédits budgétaires concourant à la politique transversale
 - le Département de Prévention et de Sécurité Minière (DPSM), département spécifique au sein du BRGM, pour la surveillance des anciens sites miniers, la gestion des installations hydrauliques de sécurité et la réalisation de travaux de mise en sécurité.
 
 <!-- p. 165 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 165 sur 334 -->
 
 ### Dans une optique de redéveloppement des territoires impactés par l’activité minière passée, il est important de déterminer les conditions de prise en compte des risques résiduels miniers (notamment par l’adoption de plans de prévention des risques miniers) dans l’aménagement et l’urbanisme des territoires concernés.
 
@@ -5063,7 +4844,6 @@ Présentation des crédits budgétaires concourant à la politique transversale
 ### automatisée des cartes de bruit demandées par la directive européenne sur le bruit dans l’environnement ;
 
 <!-- p. 166 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 166 sur 334 -->
 
 ### -La mise en place d’une expérimentation sur le développement de radars sonores capables de contrôler
 
@@ -5090,7 +4870,6 @@ Présentation des crédits budgétaires concourant à la politique transversale
 ### France.
 
 <!-- p. 167 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 167 sur 334 -->
 
 ### Dans le cadre de ce programme, un soutien est également apporté à la recherche sur les perturbateurs endocriniens et au développement d'alternatives aux produits chimiques dangereux.
 
@@ -5121,7 +4900,6 @@ Présentation des crédits budgétaires concourant à la politique transversale
 ### MaPrimeRénov’) et d’adaptation des logements à la perte d’autonomie.
 
 <!-- p. 168 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 168 sur 334 -->
 
 ### L’intervention sur le parc privé intervient notamment dans le cadre des plans gouvernementaux Action cœur de ville, Initiatives copropriétés et Petites villes de demain. Il vise un développement équilibré des territoires en mobilisant les outils des politiques d'urbanisme et d'aménagement.
 
@@ -5138,7 +4916,6 @@ Présentation des crédits budgétaires concourant à la politique transversale
 ### Ces interventions, financées sur une enveloppe nationale, après une instruction locale et l’avis d’une commission nationale, permettent de mobiliser de multiples outils de traitement de l’habitat très dégradé, y compris lorsque ce dernier requiert une acquisition publique. Le foncier disponible a vocation à permettre la création de logements dans un souci de mixité sociale. L’Agence a maintenu un effort constant ces dernières années en faveur de ces enjeux. Cet effort a été porté à un budget prévisionnel de 15 M€ pour 2019 et 2020 afin d’accompagner de la montée en puissance des programmes nationaux de la politique de la Ville, de la revitalisation des centres bourgs ou encore de la requalification des centres anciens de villes moyennes.
 
 <!-- p. 169 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 169 sur 334 -->
 
 ## 5.1.12.3.2 Bien vieillir : Adaptation des logements à la perte d’autonomie et aux handicaps
 
@@ -5163,7 +4940,6 @@ ANAH
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 170 sur 334 -->
 
 ## 5.1.12.4 DGITM - Direction générale des infrastructures, des transports et de la mer AFITF
 
@@ -5192,7 +4968,6 @@ JAUNE PRIORITE PREVENTION
 ### L’article 53 de la loi n° 2019-1428 du 24 décembre 2019 d'orientation des mobilités (LOM) évoque notamment le rôle préventif du vélo sur la santé publique : « Les mobilités actives, notamment la marche à pied et le vélo, sont l'ensemble des modes de déplacement pour lesquels la force motrice humaine est nécessaire, avec ou sans assistance motorisée. Elles contribuent (…) à la préservation de la santé publique. »
 
 <!-- p. 171 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 171 sur 334 -->
 
 ### Cette politique est une volonté forte du Gouvernement qui, sur la base des travaux des Assises nationales de la mobilité, a lancé un plan vélo et mobilités actives dont l’objectif est de multiplier par trois la part du vélo des trajets quotidiens, en passant d’une part de 2,7 % à 9 % d’ici à 2024. De nombreux ministères sont impliqués directement dans la réalisation de cet objectif aux côtés du MTES.
 
@@ -5225,7 +5000,6 @@ JAUNE PRIORITE PREVENTION
 ### en tant que dépense valorisée.
 
 <!-- p. 172 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 172 sur 334 -->
 
 ## 5.1.13. ▶ MINISTÈRE DU TRAVAIL, DE L'EMPLOI ET DE L'INSERTION
 
@@ -5243,10 +5017,8 @@ JAUNE PRIORITE PREVENTION
 
 #### Nom de la DAC ou de l'Opérateur :
 
-#### Présentation des crédits budgétaires concourant à la politique transversale
-
 <!-- tableau id=p172-t246 pages=172 -->
-Présentation des crédits budgétaires concourant à la politique transversale
+- **Titre** : Présentation des crédits budgétaires concourant à la politique transversale
 
 |  |  |  | EXECUTIONS 2020 | LFI 2021 | LFI 2021 | PLFSS / PLF 2022 | PLFSS / PLF 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5278,7 +5050,6 @@ Présentation des crédits budgétaires concourant à la politique transversale
 ### La responsabilité du programme incombe au directeur général du travail qui s’appuie tout à la fois sur les services centraux de la direction générale du travail (DGT), les services déconcentrés (directions régionales de l’économie, de l’emploi, du travail et des solidarités (DREETS), mises en place le 1er avril 2021 dans le cadre de la nouvelle organisation territoriale de l’État), ainsi que sur les opérateurs du programme (Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail – ANSES et Agence nationale pour l’amélioration des conditions de travail
 
 <!-- p. 173 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 173 sur 334 -->
 
 ### - ANACT). La contribution du programme 111 à la politique transversale de prévention est inscrite dans l’action 01 du programme : « santé et sécurité au travail ». La prévention des risques professionnels et l’amélioration des conditions de travail, reconnues aujourd’hui comme facteurs de compétitivité des entreprises, passent par l’information et la sensibilisation des acteurs : entreprises, branches, organisations syndicales et patronales, partenaires institutionnels de la prévention. Le Plan Santé au travail quadriennal constitue la feuille de route gouvernementale pour la définition et la programmation des actions de l’ensemble des partenaires institutionnels et notamment les opérateurs de l’État. Il vise à placer la prévention primaire au cœur de la santé au travail et à faire converger les efforts et les moyens des différents partenaires (État, organismes de sécurité sociale, agences d’expertise) autour de priorités stratégiques. Après l’année
 
@@ -5290,10 +5061,8 @@ Présentation des crédits budgétaires concourant à la politique transversale
 
 ### 1 : le financement de conventions d’études et de recherche conclues par l’administration centrale ou les services déconcentrés avec des organismes ayant un rôle d’appui des pouvoirs publics dans le domaine de la santé et la sécurité au travail (organismes certificateurs ou organismes compétents en matière de santé et sécurité tels que l'Institut national de recherche et de sécurité pour la prévention des accidents du travail et des maladies professionnelles (INRS) ou Santé publique France). Ces financements permettent par exemple de soutenir des actions pour la prévention des addictions en milieu professionnel en partenariat avec la Mildeca (Mission interministérielle de lutte contre les drogues et les conduites addictives), de recherche sur des expositions professionnelles liées au développement de cancer en partenariat avec le Giscop 93 (Groupement d’intérêt scientifique sur les cancers d’origine professionnelle en Sainte-Saint-Denis) ou encore de soutenir la création d’une
 
-### Chaire internationale d’études comparées en santé au travail hébergée par l’Université de Bordeaux.
-
 <!-- tableau id=p173-t591 pages=173 -->
-Chaire internationale d’études comparées en santé au travail hébergée par l’Université de Bordeaux.
+- **Titre** : Chaire internationale d’études comparées en santé au travail hébergée par l’Université de Bordeaux.
 
 | Exécution 2020 › AE | Exécution 2020 › CP | LFI 2021 › AE | LFI 2021 › CP | PLF 2022 › AE | PLF 2022 › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -5301,24 +5070,19 @@ Chaire internationale d’études comparées en santé au travail hébergée par
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 174 sur 334 -->
 
 ### 2 : Le financement par le biais d’une subvention pour charges de service public de l’agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail (ANSES).
 
-### La mission principale de l’établissement est de réaliser et de fournir aux autorités compétentes une expertise scientifique indépendante et pluridisciplinaire, ainsi que l’appui scientifique et technique nécessaire à l’élaboration des politiques de protection de la santé, liées à des expositions environnementales, professionnelles ou alimentaires, et à la mise en œuvre des mesures de gestion des risques dans ses domaines de compétence.
-
 <!-- tableau id=p174-t188 pages=174 -->
-La mission principale de l’établissement est de réaliser et de fournir aux autorités compétentes une expertise scientifique indépendante et pluridisciplinaire, ainsi que l’appui scientifique et technique nécessaire à l’élaboration des politiques de protection de la santé, liées à des expositions environnementales, professionnelles ou alimentaires, et à la mise en œuvre des mesures de gestion des risques dans ses domaines de compétence.
+- **Titre** : La mission principale de l’établissement est de réaliser et de fournir aux autorités compétentes une expertise scientifique indépendante et pluridisciplinaire, ainsi que l’appui scientifique et technique nécessaire à l’élaboration des politiques de protection de la santé, liées à des expositions environnementales, professionnelles ou alimentaires, et à la mise en œuvre des mesures de gestion des risques dans ses domaines de compétence.
 
 | Exécution 2020 › AE | Exécution 2020 › CP | LFI 2021 › AE | LFI 2021 › CP | PLF 2022 › AE | PLF 2022 › CP |
 | --- | --- | --- | --- | --- | --- |
 | 8 225 000 | 8 225 000 | 8 265 000 | 8 265 000 | 8 210 000 | 8 210 000 |
 <!-- /tableau -->
 
-### 3 : Le financement du fonds pour l’amélioration des conditions de travail (FACT), dont les crédits ont pour objet d'inciter et d'aider les entreprises, notamment les petites et moyennes entreprises, les associations ou les branches professionnelles au moyen de subventions et dans le cadre de démarches participatives, à concevoir et à mettre en œuvre des projets d'expérimentation dans le champ des missions confiées à l’ANACT. Il s’agit du seul dispositif d’aide aux entreprises et aux branches professionnelles à la main du ministère du travail. La mobilisation du FACT permet de toucher spécifiquement les PME-TPE qui sont les cibles prioritaires des politiques de prévention des risques professionnels, de la qualité de vie au travail et de la prévention de l’usure professionnelle et du maintien en emploi.
-
 <!-- tableau id=p174-t483 pages=174 -->
-3 : Le financement du fonds pour l’amélioration des conditions de travail (FACT), dont les crédits ont pour objet d'inciter et d'aider les entreprises, notamment les petites et moyennes entreprises, les associations ou les branches professionnelles au moyen de subventions et dans le cadre de démarches participatives, à concevoir et à mettre en œuvre des projets d'expérimentation dans le champ des missions confiées à l’ANACT. Il s’agit du seul dispositif d’aide aux entreprises et aux branches professionnelles à la main du ministère du travail. La mobilisation du FACT permet de toucher spécifiquement les PME-TPE qui sont les cibles prioritaires des politiques de prévention des risques professionnels, de la qualité de vie au travail et de la prévention de l’usure professionnelle et du maintien en emploi.
+- **Titre** : 3 : Le financement du fonds pour l’amélioration des conditions de travail (FACT), dont les crédits ont pour objet d'inciter et d'aider les entreprises, notamment les petites et moyennes entreprises, les associations ou les branches professionnelles au moyen de subventions et dans le cadre de démarches participatives, à concevoir et à mettre en œuvre des projets d'expérimentation dans le champ des missions confiées à l’ANACT. Il s’agit du seul dispositif d’aide aux entreprises et aux branches professionnelles à la main du ministère du travail. La mobilisation du FACT permet de toucher spécifiquement les PME-TPE qui sont les cibles prioritaires des politiques de prévention des risques professionnels, de la qualité de vie au travail et de la prévention de l’usure professionnelle et du maintien en emploi.
 
 | Exécution 2020 › AE | Exécution 2020 › CP | LFI 2021 › AE | LFI 2021 › CP | PLF 2022 › CP | PLF 2022 › AE |
 | --- | --- | --- | --- | --- | --- |
@@ -5332,7 +5096,6 @@ La mission principale de l’établissement est de réaliser et de fournir aux a
 ### TPE et PME…).
 
 <!-- p. 175 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 175 sur 334 -->
 
 ### À la suite de la remise du rapport de la députée Charlotte Lecocq en 2018, le gouvernement a lancé une concertation au sein du Conseil d’orientation des conditions de travail, qui n’a pas abouti mais a donné lieu à l’ouverture d’une négociation interprofessionnelle en 2020, sur la base d’un document d’orientation proposé par le gouvernement.
 
@@ -5371,7 +5134,6 @@ La mission principale de l’établissement est de réaliser et de fournir aux a
 ### travail : La mise en place d’un fonds pour la mise en œuvre d’actions pilotes dans le cadre du plan santé au travail (PST 4, 2021-2025) et des plans régionaux qui en découleront, sera une opportunité majeure pour la mise en œuvre concrète des orientations de la réforme.
 
 <!-- p. 176 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 176 sur 334 -->
 
 ## 5.1.14. ▶ SERVICES DU 1ER MINISTRE
 
@@ -5414,7 +5176,6 @@ JAUNE PRIORITE PREVENTION
 ### français sur l’épidémie et au besoin d’informations qui en découle : 1,6 M€ en AE et CP.
 
 <!-- p. 177 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 177 sur 334 -->
 
 ### En 2021, la crise sanitaire a également engendré des dépenses non programmées afin de poursuivre l’effort de lutte contre la Covid-19. Au 8 juillet 2021, le SIG a engagé 1,5 M€ et consommé 1,3 M€ en CP. Ces dépenses relèvent principalement des projets suivants :
 
@@ -5471,7 +5232,6 @@ TRANSMISSIBLES)
 [^5]: 5 317 560 € 5 424 670 € 5 100 000 € 5 100 000€ 5 100 000€ 5 100 000 €
 
 <!-- p. 178 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 178 sur 334 -->
 
 ### Le plan se donne cependant comme public prioritaire les jeunes et accorde une attention particulière aux groupes les plus exposés aux risques et dommages des conduites addictives, l’usage des substances psychoactives restant marqué par de fortes inégalités sociales.
 
@@ -5498,7 +5258,6 @@ TRANSMISSIBLES)
 ### Les chefs de projet MILDECA disposent de 75% des crédits LFI ouverts à la MILDECA, pour mettre en œuvre sur leur territoire une politique de prévention des conduites addictives qui soit adaptée aux spécificités locales.
 
 <!-- p. 179 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 179 sur 334 -->
 
 ## 5.2. Programmes budgétaires par « OPERATEUR » 5.2.1. ANACT - AGENCE NATIONALE POUR L’AMELIORATION DES CONDITIONS DE TRAVAIL
 
@@ -5526,7 +5285,6 @@ TRANSMISSIBLES)
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 180 sur 334 -->
 
 ## 5.2.2. ANSES - AGENCE NATIONALE SÉCURITÉ SANITAIRE ALIMENTAIRE NATIONALE
 
@@ -5538,10 +5296,8 @@ TRANSMISSIBLES)
 
 #### l'Opérateur : ANSES
 
-#### Présentation des crédits budgétaires concourant à la politique transversale
-
 <!-- tableau id=p180-t190 pages=180 -->
-Présentation des crédits budgétaires concourant à la politique transversale
+- **Titre** : Présentation des crédits budgétaires concourant à la politique transversale
 
 |  |  | EXECUTIONS 2020 | EXECUTIONS 2020 | LFI 2021 | LFI 2021 |  | PLFSS / PLF 2022 | PLFSS / PLF 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5563,7 +5319,6 @@ Présentation des crédits budgétaires concourant à la politique transversale
 ### « cocktails », approche « exposome », biosurveillance coordonnée au niveau européen, ...), actions d'observation et de collecte de données (dans les eaux de consommation humaine, l’air intérieur ou extérieur, des enquêtes alimentaires), contribution aux travaux européens réglementaires (évaluations de substances présentant des pré- occupations sanitaires fortes, restrictions de leurs présences dans des produits de grande distribution, construction des référentiels scientifiques comme les annexes de règlements relatives aux perturbateurs endocriniens ou aux nanomatériaux).
 
 <!-- p. 181 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 181 sur 334 -->
 
 ### Les travaux de recherche et d’observatoire qu’elle mène ou finance, ainsi que les travaux de vigilance et d’exper- tises en évaluation de risques de l’Agence contribuent, par les conclusions et recommandations produites et l’avan- cée des connaissances qu’elle favorise, à conseiller les ministères gestionnaires de risques à adopter les politiques de prévention ou de limitation des risques et partant, d’améliorer la situation de la population en matière de santé publique.
 
@@ -5586,7 +5341,6 @@ Présentation des crédits budgétaires concourant à la politique transversale
 ### Par essence, les saisines de l’Anses peuvent émaner de plusieurs ministères de tutelles, d’agences publiques ou parties prenantes habilitées, ce qui ne permet pas d’isoler de manière précise les dépenses spécifiques à la santé environnement.
 
 <!-- p. 182 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 182 sur 334 -->
 
 ## CANCER
 
@@ -5625,7 +5379,6 @@ Présentation des crédits budgétaires concourant à la politique transversale
 ### Les actions de l’Anses visent à améliorer et à diffuser les connaissances sur la composition des produits du tabac, des produits du vapotage et à fumer à base de plantes, à l’attention des décideurs, des professionnels de santé, des parties prenantes et du grand public (PNLT, axe 4, action n°26).
 
 <!-- p. 183 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 183 sur 334 -->
 
 ### Elles relèvent d’une mission d’information, pionnière en Europe, matérialisée par :
 
@@ -5654,7 +5407,6 @@ Présentation des crédits budgétaires concourant à la politique transversale
 ### La sécurité sanitaire des aliments et les questions nutritionnelles sont un enjeu majeur de société, de par leurs conséquences en termes économiques et sanitaires, et se trouvent au cœur des préoccupations de nombreux ci- toyens avec de fortes attentes à l’égard d’une alimentation plus saine et plus durable.
 
 <!-- p. 184 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 184 sur 334 -->
 
 ### Cette perception s’est renforcée durant la période de confinement en lien avec la crise sanitaire liée à la Covid-19 avec des attentes en matière de sécurité alimentaire, et des évolutions dans l’accès à l’alimentation comme l’illustre le recours aux circuits courts.
 
@@ -5689,7 +5441,6 @@ Présentation des crédits budgétaires concourant à la politique transversale
 - Poursuite de la démarche de hiérarchisation des dangers et des aliments à risque
 
 <!-- p. 185 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 185 sur 334 -->
 
 ## AXE 2 - Documenter l’offre alimentaire, les bénéfices et risques nutritionnels pour une alimentation saine
 
@@ -5732,7 +5483,6 @@ Présentation des crédits budgétaires concourant à la politique transversale
 ### Comme l’illustre l’implication de l’Anses dans les différents plans nationaux (Plan national santé environnement, Plan santé travail, Stratégie nationale sur les perturbateurs endocriniens), l’agence est un acteur majeur de la santé envi- ronnementale et de la santé au travail.
 
 <!-- p. 186 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 186 sur 334 -->
 
 ### Dans ce cadre, l’agence contribue plus précisément :
 
@@ -5771,7 +5521,6 @@ Présentation des crédits budgétaires concourant à la politique transversale
 [^15]: 15 À noter que les punaises de lit sont des nuisibles mais ne sont pas considérées comme vecteurs.
 
 <!-- p. 187 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 187 sur 334 -->
 
 ### Ce sujet est d’autant plus important, qu’à l’heure actuelle, une seule molécule dispose d’une autorisation de mise sur le marché (AMM)16 pour les traitements adulticides (la deltaméthrine), ce qui ne laisse aucune possibilité de prévenir la survenue des résistances par rotation d’insecticides et augmente les risques d’échecs opérationnels et de développement d’une résistance.
 
@@ -5806,7 +5555,6 @@ Présentation des crédits budgétaires concourant à la politique transversale
 [^18]: 18 https://www.anses.fr/fr/content/les-vecteurs-et-les-maladies-qu%E2%80%99ils-transmettent
 
 <!-- p. 188 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 188 sur 334 -->
 
 ### Elles répondent également toutes à l’enjeu n° 5 du plan climat (2021) qui consiste à « mettre en œuvre une politique de prévention et de surveillance relative aux évolutions environnementales et climatiques impactant la santé (no- tamment prévention des maladies transmises par les arthropodes vecteurs et espèces nuisibles à la santé hu- maine) ».
 
@@ -5837,7 +5585,6 @@ Présentation des crédits budgétaires concourant à la politique transversale
 [^19]: 19 https://www.anses.fr/fr/content/les-vecteurs-et-les-maladies-qu%E2%80%99ils-transmettent https://www.anses.fr/fr/content/la-lutte-anti-vectorielle-des-strat%C3%A9gies-multiples-contre-les-vecteurs https://www.anses.fr/fr/content/moustique-tigre-participez-%C3%A0-sa-surveillance-le-site-signalement-moustique
 
 <!-- p. 189 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 189 sur 334 -->
 
 ### Chaque année, le Conseil rend compte de la bonne application de la charte en cours à travers un bilan détaillé transmis au Parlement.
 
@@ -5860,16 +5607,13 @@ Présentation des crédits budgétaires concourant à la politique transversale
 ### Initialement prévue en avril 2021, le Conseil a fait le choix de reporter la publication du premier rapport d’applica- tion de la nouvelle charte alimentaire au troisième trimestre de cette même année afin de pouvoir adapter le péri- mètre de son étude aux éventuelles évolutions en la matière (ex : Projet de loi portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets ; conséquences de l’adoption par le Conseil d’adminis- tration de l’Association nationale des industries alimentaires (ANIA) de la suppression de la publicité alimentaire de ses adhérents autour des programmes destinés à la jeunesse et pour les programmes dont l’audience est composée à plus de 35% de moins de 12 ans).
 
 <!-- p. 190 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 190 sur 334 -->
 
 ## 5.2.4. CSTB - CENTRE SCIENTIFIQUE ET TECHNIQUE DU BÂTIMENT
 
 ### (Données reçues via : DAF / MTES)
 
-### Prévention en santé 2022 - Présentation des crédits et des programmes concourant à la politique transversale : Con- tribution du programme 190.
-
 <!-- tableau id=p190-t146 pages=190 -->
-Prévention en santé 2022 - Présentation des crédits et des programmes concourant à la politique transversale : Con- tribution du programme 190.
+- **Titre** : Prévention en santé 2022 - Présentation des crédits et des programmes concourant à la politique transversale : Con- tribution du programme 190.
 
 | Numéro et intitulé de l’action | Exécution 2020 › AE | Exécution 2020 › CP | LFI 2021 › AE | LFI 2021 › CP | PLF 2022 › AE | PLF 2022 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5897,7 +5641,6 @@ Prévention en santé 2022 - Présentation des crédits et des programmes concou
 ### Les travaux du CSTB contribuent à mettre à jour les freins et les leviers d’une mise à niveau d’une part plus impor- tante de bâtiments et notamment de logements du parc privé. Ils reposent les bases du bâtiment « décent » ou envisager la ré-interrogation des standards socialement et politiquement acceptables dans un modèle économique soutenable.
 
 <!-- p. 191 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 191 sur 334 -->
 
 ### Dans le domaine de prévention en santé, les priorités du CSTB des années à venir au vu de ces finalités sont donc les suivantes :
 
@@ -5936,7 +5679,6 @@ Prévention en santé 2022 - Présentation des crédits et des programmes concou
 ### conditions environnementales
 
 <!-- p. 192 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 192 sur 334 -->
 
 - Prévention/remédiation : Développement de matériaux fonctionnalisés et innovations technologiques,
 
@@ -5959,7 +5701,6 @@ Prévention en santé 2022 - Présentation des crédits et des programmes concou
 ### HAS a ainsi adapté itérativement ses recommandations concernant la stratégie vaccinale Covid-19 en tenant compte de l’évolution de la pandémie, de la disponibilité des vaccins, de l’émergence de variants et de populations particulières notamment les personnes vulnérables ou les personnes immunodéprimées. Dans le but de multiplier l'offre vaccinale en ambulatoire, aussi bien en ce qui concerne les lieux que les intervenants, et de simplifier l'accès à la vaccination, la HAS a également recommandé l’élargissement des compétences en matière d’administration du vaccin contre la Covid-19 aux infirmiers, sages-femmes et pharmaciens. Un document a été proposé aux usagers pour accompagner leur réflexion concernant la vaccination et les aider à prendre une décision partagée avec leur médecin traitant. Une autre fiche vise à accompagner les professionnels de santé dans la conduite de la vaccination contre la Covid-19 et leur présenter les nouveautés relatives à la vaccination à la suite des recommandations de la
 
 <!-- p. 193 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 193 sur 334 -->
 
 ### HAS. La contribution de la HAS au PNSP quant à elle touche différents champs de la prévention.
 
@@ -5978,7 +5719,6 @@ Prévention en santé 2022 - Présentation des crédits et des programmes concou
 ### La HAS a publié plusieurs recommandations de bonne pratique, entre 2009 et 2019, dans le champ des prises en charge médicale et chirurgicale de l’obésité chez l’enfant et l’adolescent et chez l’adulte. Une mise à jour des ces recommandations est en cours.
 
 <!-- p. 194 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 194 sur 334 -->
 
 ### Ces travaux s concernent de nombreux professionnels de santé, les professionnels du champ médico-social, et plus largement les équipes de soins en ville et en établissement de santé, les patients et leurs représentants. Ils visent à définir un parcours de soins en identifiant les étapes et les points critiques du parcours, en précisant les éléments- clés de la qualité en tenant compte des besoins, des situations cliniques, des caractéristiques (sociales, culturelles, âge, genre) et de l’environnement de chaque patient.
 
@@ -5999,7 +5739,6 @@ Prévention en santé 2022 - Présentation des crédits et des programmes concou
 ### allouées par les Ministères chargés de la recherche et de la santé (respectivement 62 et 39 millions d’euros budgé- tés en 2021).
 
 <!-- p. 195 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 195 sur 334 -->
 
 ### La dotation du Ministère en charge de la recherche a été significativement augmentée en 2021 pour améliorer le taux de sélectivité des principaux appels à projets dans le cadre de la mise en œuvre de la loi de programmation pluriannuelle de la recherche et pour permettre le démarrage de la stratégie décennale de lutte contre les cancers.
 
@@ -6036,7 +5775,6 @@ Prévention en santé 2022 - Présentation des crédits et des programmes concou
 ### Par ailleurs, l’Institut mène depuis 2018, conjointement avec l’Institut de Recherche en Santé Publique un programme de recherche appliquée et d'évaluation des interventions visant à lutter contre les addictions aux substances psy- choactives, notamment le tabagisme.
 
 <!-- p. 196 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 196 sur 334 -->
 
 ### Enfin, dans le cadre de la stratégie décennale de lutte contre les cancers, dont la prévention est un axe prioritaire, de nouveaux appels à projets ont été lancés dès 2021 concernant :
 
@@ -6046,10 +5784,8 @@ Prévention en santé 2022 - Présentation des crédits et des programmes concou
 
 - La mise en place de réseaux de recherche en prévention primaire des cancers.
 
-### Le tableau ci-après résume les contributions de l’institut national du cancer à la politique transversale de prévention en Santé :
-
 <!-- tableau id=p196-t207 pages=196 -->
-Le tableau ci-après résume les contributions de l’institut national du cancer à la politique transversale de prévention en Santé :
+- **Titre** : Le tableau ci-après résume les contributions de l’institut national du cancer à la politique transversale de prévention en Santé :
 
 |  | Exécution 2020 › AE | Exécution 2020 › CP | Prévision 2021 › AE | Prévision 2021 › CP | Projection 2022 › AE | Projection 2022 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6062,12 +5798,9 @@ Le tableau ci-après résume les contributions de l’institut national du cance
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 197 sur 334 -->
-
-## 5.2.7. INERIS - INSTITUT NATIONAL DE L’ENVIRONNEMENT INDUSTRIEL ET DES RISQUES (Retour de données via : DAF MTES - Direction des affaires financières)
 
 <!-- tableau id=p197-t107 pages=197 -->
-5.2.7. INERIS - INSTITUT NATIONAL DE L’ENVIRONNEMENT INDUSTRIEL ET DES RISQUES (Retour de données via : DAF MTES - Direction des affaires financières)
+- **Titre** : 5.2.7. INERIS - INSTITUT NATIONAL DE L’ENVIRONNEMENT INDUSTRIEL ET DES RISQUES (Retour de données via : DAF MTES - Direction des affaires financières)
 
 |  | JAUNE PRIORITE PREVENTION |
 | --- | --- |
@@ -6090,7 +5823,6 @@ Le tableau ci-après résume les contributions de l’institut national du cance
 ### Source Site Internet de l’opérateur : L’Institut national de l'environnement industriel et des risques (Ineris) est un établissement public à caractère industriel et commercial, placé sous la tutelle du ministère chargé de l'environnement.
 
 <!-- p. 198 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 198 sur 334 -->
 
 ## 5.2.8. INSERM - INSTITUT NATIONAL DE LA SANTÉ ET DE LA RECHERCHE MÉDICALE & IRESP - INSTITUT POUR LA RECHERCHE EN SANTE PUBLIQUE
 
@@ -6113,10 +5845,9 @@ JAUNE PRIORITE PREVENTION
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 199 sur 334 -->
 
 <!-- tableau id=p199-t077 pages=199-202 -->
-JAUNE PRIORITE PREVENTION
+- **Titre** : JAUNE PRIORITE PREVENTION
 
 | Programme | Confer détail sur lignes ci-dessous | Confer détail sur lignes ci-dessous | Confer détail sur lignes ci-dessous | Confer détail sur lignes ci-dessous | Confer détail sur lignes ci-dessous | Confer détail sur lignes ci-dessous |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6208,10 +5939,8 @@ JAUNE PRIORITE PREVENTION
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 202 sur 334 -->
 
 <!-- p. 203 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 203 sur 334 -->
 
 ## 5.2.8.1.1 Les actions de l’Inserm et de l’IReSP
 
@@ -6242,7 +5971,6 @@ JAUNE PRIORITE PREVENTION
 ### Les études alimentent les thématiques relatives à, notamment, l’offre de santé, produits de santé et qualité des pra- tiques, aux déterminants de santé et l’environnement).
 
 <!-- p. 204 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 204 sur 334 -->
 
 ### L’ISP finance des dépenses de fonctionnement ou de recrutements (415 k€ en 2019, 450 k€ en 2020 et 2021) le finan- cement sera poursuivi en 2022.
 
@@ -6265,7 +5993,6 @@ JAUNE PRIORITE PREVENTION
 ### Ces projets continueront à être soutenus et accompagnés sur les prochaines années pour connaître les conséquences à long terme de l’infection par SARS-CoV-2, permettre la surveillance de l’infection et, en collaboration avec les agences sanitaires concernées, valider un système réactif de surveillance épidémique à l’échelle du territoire.
 
 <!-- p. 205 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 205 sur 334 -->
 
 ### Ainsi, 20 k€ sont fléchés sur le budget 2021 afin de soutenir ces études dans le déploiement de leurs dernières com- mandes. D’autres projets en lien avec la Covid-19 sont également soutenus par l’ISP sur des volumes financiers relatifs à des besoins ponctuels (25 k€ durant le premier semestre 2021). L’Institut thématique santé publique continuera également de soutenir des demandes ponctuelles de fonctionnement sur des études Covid-19 formulées par les uni- tés de recherche.
 
@@ -6296,7 +6023,6 @@ JAUNE PRIORITE PREVENTION
 ### Décennale. En matière de recherche en prévention, l’ITMO Cancer Aviesan a financé sur les crédits du Plan Cancer 3 géré par l’Inserm, un consortium travaillant sur l'identification, la co-construction et l’évaluation d’une intervention multi-composantes qui vise à améliorer l’acceptabilité de la vaccination contre le Papilloma Virus Humain (HPV) en
 
 <!-- p. 206 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 206 sur 334 -->
 
 ### France « Prev’HPV ». Ce consortium a été sélectionné par un appel à manifestation d’intérêt lancé en 2018 par l’ITMO
 
@@ -6313,7 +6039,6 @@ JAUNE PRIORITE PREVENTION
 ### Aucune autre action dans le domaine de la PREVENTION n’est programmée par l'ITMO Cancer d’Aviesan dans les années à venir.
 
 <!-- p. 207 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 207 sur 334 -->
 
 ## 5.2.9. SPF - SANTÉ PUBLIQUE FRANCE (ANSP - AGENCE NATIONALE DE SANTÉ PUBLIQUE)
 
@@ -6335,10 +6060,9 @@ JAUNE PRIORITE PREVENTION
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 208 sur 334 -->
 
 <!-- tableau id=p208-t063 pages=208 -->
-JAUNE PRIORITE PREVENTION
+- **Titre** : JAUNE PRIORITE PREVENTION
 
 |  | ° | ° | ° | ° | ° | ° |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6364,10 +6088,9 @@ JAUNE PRIORITE PREVENTION
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 209 sur 334 -->
 
 <!-- tableau id=p209-t070 pages=209 -->
-JAUNE PRIORITE PREVENTION
+- **Titre** : JAUNE PRIORITE PREVENTION
 
 | Programme (N°/Nom) : › Nom de la DAC ou de l'Opérateur : | ° › SPF - SANTE PUBLIQUE FRANCE (ANSP - AGENCE NATIONALE DE SANTE PUBLIQUE) | ° › SPF - SANTE PUBLIQUE FRANCE (ANSP - AGENCE NATIONALE DE SANTE PUBLIQUE) | ° › SPF - SANTE PUBLIQUE FRANCE (ANSP - AGENCE NATIONALE DE SANTE PUBLIQUE) | ° › SPF - SANTE PUBLIQUE FRANCE (ANSP - AGENCE NATIONALE DE SANTE PUBLIQUE) | ° › SPF - SANTE PUBLIQUE FRANCE (ANSP - AGENCE NATIONALE DE SANTE PUBLIQUE) | ° › SPF - SANTE PUBLIQUE FRANCE (ANSP - AGENCE NATIONALE DE SANTE PUBLIQUE) |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6385,7 +6108,6 @@ JAUNE PRIORITE PREVENTION
 ### Santé publique France concourt à la prévention et à la promotion de la santé par la conduite d’études et d’expérimentations, la mise en œuvre de campagnes de marketing social, le financement de dispositifs d’appui aux acteurs et de réseaux en santé publique ainsi qu’à travers la mise à disposition des publics de services d’aide à distance (téléphonie, Internet).
 
 <!-- p. 210 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 210 sur 334 -->
 
 ### L’année 2021 a en outre été marquée par la mobilisation des équipes de prévention pour contribuer à la lutte contre l’épidémie de Covid-19, que ce soit en termes d’études ou d’actions de communication et d’information auprès du public, en particulier les publics précaires à faible littératie, ou pour limiter les effets des mesures sur la santé mentale des adultes et des jeunes.
 
@@ -6406,7 +6128,6 @@ JAUNE PRIORITE PREVENTION
 ### En 2021, l’agence poursuit ses actions dans la continuité des années précédentes avec trois populations-cibles prioritaires : les femmes enceintes (une campagne valorisant le soutien apporté par l’entourage pour ne pas consommer d’alcool pendant la grossesse), les jeunes (campagne de réduction des risques en contexte festif Amis aussi la nuit) et les consommateurs adultes dépassant les repères à moindre risque (campagne d’information sur les dommages associés à l’alcool à long terme et les repères à moindre risque). Le dispositif Alcool info service, incluant l’alcoomètre, sera promu à l’occasion de ces campagnes.
 
 <!-- p. 211 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 211 sur 334 -->
 
 ## 5.2.9.1.4 Autres addictions L’action de prévention des usages de drogues illicites et de pratiques excessives de jeux de hasard et d’argent de
 
@@ -6429,7 +6150,6 @@ JAUNE PRIORITE PREVENTION
 ### 1000 premiers jours là où tout commence » porté par le ministère de la solidarité et de la santé : recensement des interventions précoces à domicile déjà implantées et élaboration d’un « guide conseil à l’implantation » ; Mise en ligne du site 1000premiersjours.fr et élaboration et diffusion d’une campagne de sensibilisation grand public sur les enjeux de cette période.
 
 <!-- p. 212 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 212 sur 334 -->
 
 ## 5.2.9.1.7 Santé des populations en difficulté Les situations de vulnérabilité ou précarité (absence ou revenus plus faibles, conditions de logement, difficultés dans
 
@@ -6450,7 +6170,6 @@ JAUNE PRIORITE PREVENTION
 ### « choisir sa contraception » qui inclut un outil d’aide au choix contraceptif pour les femmes. Cette année, l’accent a été mis sur la contraception d’urgence (CU) suite à la publication des données du Baromètre santé 2016 qui ont montré que si les jeunes femmes avaient une bonne connaissance de la CU, elles n’en maitrisaient souvent pas les conditions d’utilisation.
 
 <!-- p. 213 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 213 sur 334 -->
 
 ## 5.2.9.1.9 Résistance aux antibiotiques et autres risques infectieux
 
@@ -6483,7 +6202,6 @@ JAUNE PRIORITE PREVENTION
 ### partenariat avec le Psycom pour mettre à disposition une information validée et de qualité sur la santé mentale et avec PSSM France pour le déploiement du programme de formation aux premiers secours en santé mentale.
 
 <!-- p. 214 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 214 sur 334 -->
 
 ## 5.2.9.1.12 Vaccination hors Covid
 
@@ -6512,7 +6230,6 @@ JAUNE PRIORITE PREVENTION
 ### 1° Des actions de pilotage régional et de soutien dans le domaine de la prévention et de l'observation en santé, de l'évaluation des programmes de santé et de la diffusion des bonnes pratiques ;
 
 <!-- p. 215 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 215 sur 334 -->
 
 ### 2° Des actions en matière de promotion de la santé, d'éducation à la santé et de prévention des maladies, des comportements à risque ainsi que des risques environnementaux, en particulier d'éducation thérapeu- tique des patients ;
 
@@ -6549,7 +6266,6 @@ JAUNE PRIORITE PREVENTION
 ### Comme le prévoit l’article R. 1435-16 du Code de la santé publique, relèvent des missions du FIR « des actions mises en œuvre dans le cadre de la prévention et de la gestion des situations sanitaires exceptionnelles ». Les ARS ont ainsi pu adapter leur gestion à la situation épidémiologique et à l’organisation des soins de sa région. Ce sont en tout 250 M€ qui ont été mobilisés par les ARS en réponse à la crise sanitaire de la Covid-19 en 2020. On y dénombre de nombreuses actions telles que :
 
 <!-- p. 216 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 216 sur 334 -->
 
 ### -Les centres Covid et dépistage (38 M€)
 
@@ -6618,19 +6334,15 @@ JAUNE PRIORITE PREVENTION
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 219 sur 334 -->
 
 <!-- p. 220 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 220 sur 334 -->
 
 #### JAUNE PRIORITE PREVENTION
 
 ## Entité ARS (FIR)
 
-#### Présentation des crédits Assurance maladie concourant à la politique transversale
-
 <!-- tableau id=p220-t167 pages=220 -->
-Présentation des crédits Assurance maladie concourant à la politique transversale
+- **Titre** : Présentation des crédits Assurance maladie concourant à la politique transversale
 
 |  |  | EXECUTIONS 2020 | EXECUTIONS 2020 | PREVISION 2021 | PREVISION 2021 | PREVISION 2022 | PREVISION 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6659,7 +6371,6 @@ Présentation des crédits Assurance maladie concourant à la politique transver
 ### -L’élaboration, au plan national, de statistiques des accidents du travail et des maladies professionnelles
 
 <!-- p. 221 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 221 sur 334 -->
 
 ### -L’appui aux employeurs dans leur démarche de prévention au travers de financements sous la forme
 
@@ -6690,7 +6401,6 @@ Présentation des crédits Assurance maladie concourant à la politique transver
 ### Pour cela, le conseil d’administration de la CNRACL a créé une commission de l’action sociale qui se réunit avant chaque conseil d’administration et examine régulièrement le nombre d’aides attribuées, la consommation des bud- gets consacrés aux aides, les prêts aux collectivités et établissements ainsi que l’offre de loisirs. Au travers de son action sociale, la CNRACL a très tôt développé un dispositif d’aides, expression de la solidarité du régime envers ses ressortissants les plus modestes.
 
 <!-- p. 222 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 222 sur 334 -->
 
 ### Elle s’attache désormais à favoriser le maintien à domicile et à accompagner les retraités en situation de fragilité en mettant en place une politique d’action sociale ciblée.
 
@@ -6717,10 +6427,9 @@ Présentation des crédits Assurance maladie concourant à la politique transver
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 223 sur 334 -->
 
 <!-- tableau id=p223-t070 pages=223-224 -->
-JAUNE PRIORITE PREVENTION
+- **Titre** : JAUNE PRIORITE PREVENTION
 
 | CNRACL › Numéro et intitulé des actions du programme concourant à la politique transversale | Présentation des crédits Assurance maladie concourant à la politique transversale › Thématique Santé | Présentation des crédits Assurance maladie concourant à la politique transversale › EXECUTIONS 2020 › AE | Présentation des crédits Assurance maladie concourant à la politique transversale › EXECUTIONS 2020 › CP | Présentation des crédits Assurance maladie concourant à la politique transversale › PREVISION 2021 › AE | Présentation des crédits Assurance maladie concourant à la politique transversale › PREVISION 2021 › CP | Présentation des crédits Assurance maladie concourant à la politique transversale › PREVISION 2022 › AE | Présentation des crédits Assurance maladie concourant à la politique transversale › PREVISION 2022 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6742,7 +6451,6 @@ JAUNE PRIORITE PREVENTION
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 224 sur 334 -->
 
 <!-- tableau id=p224-t452 pages=224 -->
 |  |  |  |  |  |  |  |  |
@@ -6758,7 +6466,6 @@ JAUNE PRIORITE PREVENTION
 ### 1984 « Le conseil d'administration délibère sur toutes les questions d'ordre général concernant l'organisation intérieure et l'administration de la caisse nationale, notamment sur les conditions dans lesquelles sont décidés et mis en œuvre les services aux actifs, retraités et employeurs de la caisse nationale, et en particulier les aides et secours en faveur des retraités… »
 
 <!-- p. 225 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 225 sur 334 -->
 
 ### Pour cela, le conseil d’administration de la CNRACL a créé une commission de l’action sociale qui se réunit avant chaque conseil d’administration et examine régulièrement le nombre d’aides attribuées, la consommation des budgets consacrés aux aides, les prêts aux collectivités et établissements ainsi que l’offre de loisirs.
 
@@ -6785,7 +6492,6 @@ JAUNE PRIORITE PREVENTION
 ### (ASV).
 
 <!-- p. 226 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 226 sur 334 -->
 
 ### Dans le cadre de la définition et de la mise en œuvre de politiques communes en matière de prévention de la perte d'autonomie, la CNRACL a signé à la fois la convention inter-régimes « la retraite pour le Bien Vieillir :
 
@@ -6824,7 +6530,6 @@ JAUNE PRIORITE PREVENTION
 ### -La prévention tertiaire, comme les programmes d’éducation du patient atteint de maladie chronique
 
 <!-- p. 227 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 227 sur 334 -->
 
 ## Ces thématiques sont fixées par la convention trisannuelle d’objectifs et de gestion (COG) négociée et signée par la Cnam et le Ministère des solidarités et de la santé.
 
@@ -6885,7 +6590,6 @@ JAUNE PRIORITE PREVENTION
 ### prévention et de prise en charge.
 
 <!-- p. 228 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 228 sur 334 -->
 
 ## Le Fonds de lutte contre les addictions (FLCA)
 
@@ -6917,10 +6621,8 @@ JAUNE PRIORITE PREVENTION
 
 ## Les dépenses du fonds sont engagées et exécutées dans la limite des plafonds définis par la COG 2018-2022
 
-### et du montant des contributions affectées au fonds. La programmation budgétaire pluriannuelle est la suivante :
-
 <!-- tableau id=p228-t518 pages=228 -->
-et du montant des contributions affectées au fonds. La programmation budgétaire pluriannuelle est la suivante :
+- **Titre** : et du montant des contributions affectées au fonds. La programmation budgétaire pluriannuelle est la suivante :
 
 | En millions d’euros | 2018 | 2019 | 2020 | Prévisions 2021 | Prévisions 2022 | Budget total 2018-2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6938,7 +6640,6 @@ et du montant des contributions affectées au fonds. La programmation budgétair
 ### - Des actions de marketing social visant la réduction des risques associés aux consommations d’alcool
 
 <!-- p. 229 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 229 sur 334 -->
 
 ### - Favoriser les dynamiques dans les domaines des études et de la recherche
 
@@ -6969,7 +6670,6 @@ Les jeunes constituent également un public prioritaire en matière de préventi
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 230 sur 334 -->
 
 ## 6.1.1. ▶ Présentation générale des fonds concernés 6.1.1.1 FNPEIS.
 
@@ -6992,7 +6692,6 @@ Les jeunes constituent également un public prioritaire en matière de préventi
 ### et signée entre la CNAM et le ministère.
 
 <!-- p. 231 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 231 sur 334 -->
 
 ## 6.1.1.2 Fonds national de lutte contre les addictions
 
@@ -7033,7 +6732,6 @@ Les jeunes constituent également un public prioritaire en matière de préventi
 ### en septembre 2011. Il consiste dans le financement de dépistages par test rapide (TROD VIH et VHC) et la remise d’autotests par des associations intervenant en milieu communautaire auprès de personnes particulièrement exposées et éloignées du système de soins traditionnel. Le financement est assuré par l’attribution par l’assurance maladie d’un montant forfaitaire par dépistage réalisé/autotests distribué.
 
 <!-- p. 232 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 232 sur 334 -->
 
 ### -Financement du fonctionnement des associations d’entraide et de lutte contre l’alcoolisme et de l’ANPAA,
 
@@ -7076,12 +6774,9 @@ Les jeunes constituent également un public prioritaire en matière de préventi
 ### Il est géré par la Cnam, qui en assure le secrétariat, et contribue au financement d’actions de lutte contre les addictions aux substances psychoactives.
 
 <!-- p. 233 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 233 sur 334 -->
-
-### Les dépenses du fonds sont engagées et exécutées dans la limite des plafonds définis par la COG 2018-2022 et du montant des contributions affectées au fonds. La programmation budgétaire pluriannuelle est la suivante :
 
 <!-- tableau id=p233-t104 pages=233 -->
-Les dépenses du fonds sont engagées et exécutées dans la limite des plafonds définis par la COG 2018-2022 et du montant des contributions affectées au fonds. La programmation budgétaire pluriannuelle est la suivante :
+- **Titre** : Les dépenses du fonds sont engagées et exécutées dans la limite des plafonds définis par la COG 2018-2022 et du montant des contributions affectées au fonds. La programmation budgétaire pluriannuelle est la suivante :
 
 | En millions d’euros | 2018 | 2019 | 2020 | Prévisions 2021 | Prévisions 2022 | Budget total 2018-2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7125,7 +6820,6 @@ Les dépenses du fonds sont engagées et exécutées dans la limite des plafonds
 ## déclinant les priorités définies par les pouvoirs publics en :
 
 <!-- p. 234 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 234 sur 334 -->
 
 ### -Renforçant le rôle du médecin traitant et des équipes de soins primaires (vaccinations, dépistages organi-
 
@@ -7174,7 +6868,6 @@ Les dépenses du fonds sont engagées et exécutées dans la limite des plafonds
 ### avec les référentiels en vigueur de santé publique notamment les p’tits ateliers nutritifs, la mission Re- trouve ton cap, Nutri Déclic, Nutri Activ, les Ateliers Nutrition Santé Séniors,
 
 <!-- p. 235 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 235 sur 334 -->
 
 ### -Le parcours de prévention santé / social pour les personnes en situation de précarité qui est une réponse
 
@@ -7223,10 +6916,8 @@ tions œuvrent notamment au développement d’une offre de services en ligne à
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 237 sur 334 -->
 
 <!-- p. 238 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 238 sur 334 -->
 
 ### FNPEISA (Fonds national de prévention, d'éducation et d'information sanitaire agricole)
 
@@ -7253,7 +6944,6 @@ tions œuvrent notamment au développement d’une offre de services en ligne à
 ### 2. les actions de prévention dentaire pour les jeunes de 4, 7, 10 et 13 ans non-consommants, les femmes venant d’accoucher et les personnes âgées de 60 ans,
 
 <!-- p. 239 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 239 sur 334 -->
 
 ### 3. les actions collectives de prévention de la perte d’autonomie qui regroupent notamment les conférences-débats, les ateliers du Bien Vieillir, Cap bien-être, les ateliers vitalité, les ateliers PEPS Eurêka, les ateliers de nutrition, les ateliers de prévention des chutes,
 
@@ -7271,10 +6961,8 @@ tions œuvrent notamment au développement d’une offre de services en ligne à
 
 ## 7. Explication des politiques budgétaires en Prévention : DGCL / Collectivités locales
 
-### Retours gérées et effectuées par la MSS / DREES : CP/EXECUTE-2020
-
 <!-- tableau id=p239-t414 pages=239-240 -->
-Retours gérées et effectuées par la MSS / DREES : CP/EXECUTE-2020
+- **Titre** : Retours gérées et effectuées par la MSS / DREES : CP/EXECUTE-2020
 
 | JAUNE PRIORITE PREVENTION › Programme (N°/Nom) : › Nom de la DAC ou de l'Opérateur : | JAUNE PRIORITE PREVENTION › Financement Collectivités › ETAT et COMMUNES | JAUNE PRIORITE PREVENTION › Financement Collectivités › ETAT et COMMUNES | JAUNE PRIORITE PREVENTION › Financement Collectivités › ETAT et COMMUNES | JAUNE PRIORITE PREVENTION |
 | --- | --- | --- | --- | --- |
@@ -7298,7 +6986,6 @@ Retours gérées et effectuées par la MSS / DREES : CP/EXECUTE-2020
 <!-- /tableau -->
 
 <!-- p. 240 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 240 sur 334 -->
 
 ## 8. Programmes budgétaires (données budgétaires) exposées par Thématiques-Santé.
 
@@ -7325,7 +7012,6 @@ Retours gérées et effectuées par la MSS / DREES : CP/EXECUTE-2020
 ## NON-TRANSMISSIBLES)
 
 <!-- p. 241 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 241 sur 334 -->
 
 ## 8.1. Thématique-Santé « PERINATALITE, NAISSANCE ET ENFANCE »
 
@@ -7351,15 +7037,11 @@ Retours gérées et effectuées par la MSS / DREES : CP/EXECUTE-2020
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 242 sur 334 -->
 
 <!-- p. 243 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 243 sur 334 -->
-
-## 8.2. Thématique-Santé « BIEN VIEILLIR »
 
 <!-- tableau id=p243-t086 pages=243 -->
-8.2. Thématique-Santé « BIEN VIEILLIR »
+- **Titre** : 8.2. Thématique-Santé « BIEN VIEILLIR »
 
 | DAC ou OP dépendant de l'AC suivante › MESRI -Ministère de l'Enseignement supé-rieur, de la Recherche | Nom de l'entité (DAC ou OP) › INSERM - Institut natio- | Intitulé des actions concourant à la poli-tique transversale en PREVENTION SANTE › P204 "Prévention, Sé- | Thématique Santé | EXECUTIONS 2020 AE | EXECUTIONS 2020 CP | LFI 2021 AE | LFI 2021 CP | PLFSS / PLF 2022 AE | PLFSS / PLF 2022 CP | SOURCE BUD |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7376,7 +7058,6 @@ Retours gérées et effectuées par la MSS / DREES : CP/EXECUTE-2020
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 244 sur 334 -->
 
 <!-- tableau id=p244-t038 pages=244 -->
 | DAC ou OP dépendant de l'AC suivante › MSS - Ministère des | Nom de l'entité (DAC ou OP) › DSS - CCMSA - CAISSE | Intitulé des actions concourant à la poli-tique transversale en PREVENTION SANTE | Thématique Santé | EXECUTIONS 2020 AE | EXECUTIONS 2020 CP | LFI 2021 AE | LFI 2021 CP | PLFSS / PLF 2022 AE | PLFSS / PLF 2022 CP | SOURCE BUD › ASSURANCE |
@@ -7390,12 +7071,9 @@ Retours gérées et effectuées par la MSS / DREES : CP/EXECUTE-2020
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 245 sur 334 -->
-
-## 8.3. Thématique-Santé « OFFRE DE SANTE, PRODUITS DE SANTE ET QUALITE DES PRATIQUES »
 
 <!-- tableau id=p245-t086 pages=245 -->
-8.3. Thématique-Santé « OFFRE DE SANTE, PRODUITS DE SANTE ET QUALITE DES PRATIQUES »
+- **Titre** : 8.3. Thématique-Santé « OFFRE DE SANTE, PRODUITS DE SANTE ET QUALITE DES PRATIQUES »
 
 | DAC ou OP dépen-dant de l'AC sui-vante › MA - Ministère des | Nom de l'entité (DAC ou OP) › SG / MA - Secréta-riat général du Mi- | Intitulé des actions concourant à la politique transversale en PREVENTION SANTE | Thématique Santé › OFFRE DE SANTE, | EXECUTIONS 2020 AE | EXECUTIONS 2020 CP | LFI 2021 AE | LFI 2021 CP | PLFSS / PLF 2022 AE | PLFSS / PLF 2022 CP | SOURCE BUD |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7413,7 +7091,6 @@ Retours gérées et effectuées par la MSS / DREES : CP/EXECUTE-2020
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 246 sur 334 -->
 
 <!-- tableau id=p246-t038 pages=246 -->
 |  | Nom de l'entité (DAC ou OP) | Intitulé des actions concourant à la politique transversale en PREVENTION SANTE | Thématique Santé | EXECUTIONS 2020 AE | EXECUTIONS 2020 CP | LFI 2021 AE | LFI 2021 CP | PLFSS / PLF 2022 AE | PLFSS / PLF 2022 CP | SOURCE BUD |
@@ -7437,7 +7114,6 @@ Retours gérées et effectuées par la MSS / DREES : CP/EXECUTE-2020
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 247 sur 334 -->
 
 <!-- tableau id=p247-t065 pages=247 -->
 | DAC ou OP dépen-dant de l'AC sui-vante › MESRI -Ministère de l'Enseignement supérieur, de la Recherche et de | Nom de l'entité (DAC ou OP) › INSERM - Institut na-tional de la santé et | Intitulé des actions concourant à la politique transversale en PREVENTION SANTE › FLCA / ADDICTIONS (DROGUES ILLICITES / TABAC / ALCOOL) Programme de re- | Thématique Santé › OFFRE DE SANTE, | EXECUTIONS 2020 AE | EXECUTIONS 2020 CP | LFI 2021 AE | LFI 2021 CP | PLFSS / PLF 2022 AE | PLFSS / PLF 2022 CP | SOURCE BUD |
@@ -7454,7 +7130,6 @@ Retours gérées et effectuées par la MSS / DREES : CP/EXECUTE-2020
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 248 sur 334 -->
 
 <!-- tableau id=p248-t038 pages=248-254 -->
 | DAC ou OP dépen-dant de l'AC sui-vante | Nom de l'entité (DAC ou OP) | Intitulé des actions concourant à la politique transversale en PREVENTION SANTE | Thématique Santé | EXECUTIONS 2020 AE | EXECUTIONS 2020 CP | LFI 2021 AE | LFI 2021 CP | PLFSS / PLF 2022 AE | PLFSS / PLF 2022 CP | SOURCE BUD |
@@ -7600,15 +7275,11 @@ Retours gérées et effectuées par la MSS / DREES : CP/EXECUTE-2020
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 254 sur 334 -->
 
 <!-- p. 255 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 255 sur 334 -->
-
-## 8.4. Thématique-Santé « PATHOLOGIES (TRANSMISSIBLES et NON-TRANSMISSIBLES) »
 
 <!-- tableau id=p255-t108 pages=255 -->
-8.4. Thématique-Santé « PATHOLOGIES (TRANSMISSIBLES et NON-TRANSMISSIBLES) »
+- **Titre** : 8.4. Thématique-Santé « PATHOLOGIES (TRANSMISSIBLES et NON-TRANSMISSIBLES) »
 
 |  | Nom de l'entité (DAC ou OP) | Intitulé des actions concourant à la politique transver-sale en PREVENTION SANTE | Thématique Santé | EXECUTIONS 2020 AE | EXECUTIONS 2020 CP | LFI 2021 AE | LFI 2021 CP | PLFSS / PLF 2022 AE | PLFSS / PLF 2022 CP | SOURCE BUD |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7635,7 +7306,6 @@ Retours gérées et effectuées par la MSS / DREES : CP/EXECUTE-2020
 <!-- /tableau -->
 
 <!-- p. 256 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 256 sur 334 -->
 
 <!-- tableau id=p256-t038 pages=256 -->
 | DAC ou OP dépendant de l'AC suivante | Nom de l'entité (DAC ou OP) › DEFAPI - Direction de l'évaluation de | Intitulé des actions concourant à la politique transver-sale en PREVENTION SANTE | Thématique Santé › PATHOLOGIES | EXECUTIONS 2020 AE | EXECUTIONS 2020 CP | LFI 2021 AE | LFI 2021 CP | PLFSS / PLF 2022 AE | PLFSS / PLF 2022 CP | SOURCE BUD |
@@ -7654,7 +7324,6 @@ Retours gérées et effectuées par la MSS / DREES : CP/EXECUTE-2020
 <!-- /tableau -->
 
 <!-- p. 257 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 257 sur 334 -->
 
 <!-- tableau id=p257-t065 pages=257-262 -->
 | DAC ou OP dépendant de l'AC suivante | Nom de l'entité (DAC ou OP) | Intitulé des actions concourant à la politique transver-sale en PREVENTION SANTE | Thématique Santé | EXECUTIONS 2020 AE | EXECUTIONS 2020 CP | LFI 2021 AE | LFI 2021 CP | PLFSS / PLF 2022 AE | PLFSS / PLF 2022 CP | SOURCE BUD |
@@ -7769,10 +7438,8 @@ Retours gérées et effectuées par la MSS / DREES : CP/EXECUTE-2020
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 262 sur 334 -->
 
 <!-- p. 263 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 263 sur 334 -->
 
 <!-- tableau id=p263-t065 pages=263 -->
 |  | Nom de l'entité (DAC ou OP) | Intitulé des actions concourant à la politique transver-sale en PREVENTION SANTE | Thématique Santé | EXECUTIONS 2020 AE | EXECUTIONS 2020 CP | LFI 2021 AE | LFI 2021 CP | PLFSS / PLF 2022 AE | PLFSS / PLF 2022 CP | SOURCE BUD |
@@ -7801,7 +7468,6 @@ Retours gérées et effectuées par la MSS / DREES : CP/EXECUTE-2020
 
 <!-- p. 264 -->
 <!-- entete-page: 8.5. Thématique-Santé « DETERMINANT DE SANTE / ENVIRONNEMENT » -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 264 sur 334 -->
 
 <!-- tableau id=p264-t060 pages=264 -->
 | DAC ou OP dépendant de l'AC suivante › MENJS - Ministre de l’Education nationale, | Nom de l'entité (DAC ou OP) › SG / MENJS - Secré-tariat général du mi-nistre de l'Éducation | Intitulé des actions concourant à la politique transversale en PREVENTION SANTE › Actions éducatives complé- | Thématique Santé › DETERMINANT DE | EXECUTIONS 2020 AE | EXECUTIONS 2020 CP | LFI 2021 AE | LFI 2021 CP | PLFSS / PLF 2022 AE | PLFSS / PLF 2022 CP | SOURCE BUD |
@@ -7820,7 +7486,6 @@ Retours gérées et effectuées par la MSS / DREES : CP/EXECUTE-2020
 <!-- /tableau -->
 
 <!-- p. 265 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 265 sur 334 -->
 
 <!-- tableau id=p265-t065 pages=265 -->
 | DAC ou OP dépendant de l'AC suivante › MI - Ministère de | Nom de l'entité (DAC ou OP) › DGGN - Direction | Intitulé des actions concourant à la politique transversale en PREVENTION SANTE › P152 | Thématique Santé › DETERMINANT DE | EXECUTIONS 2020 AE | EXECUTIONS 2020 CP | LFI 2021 AE | LFI 2021 CP | PLFSS / PLF 2022 AE | PLFSS / PLF 2022 CP | SOURCE BUD |
@@ -7841,7 +7506,6 @@ Retours gérées et effectuées par la MSS / DREES : CP/EXECUTE-2020
 <!-- /tableau -->
 
 <!-- p. 266 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 266 sur 334 -->
 
 <!-- tableau id=p266-t038 pages=266-272 -->
 | DAC ou OP dépendant de l'AC suivante | Nom de l'entité (DAC ou OP) | Intitulé des actions concourant à la politique transversale en PREVENTION SANTE | Thématique Santé | EXECUTIONS 2020 AE | EXECUTIONS 2020 CP | LFI 2021 AE | LFI 2021 CP | PLFSS / PLF 2022 AE | PLFSS / PLF 2022 CP | SOURCE BUD |
@@ -7985,15 +7649,11 @@ Retours gérées et effectuées par la MSS / DREES : CP/EXECUTE-2020
 <!-- /tableau -->
 
 <!-- p. 272 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 272 sur 334 -->
 
 <!-- p. 273 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 273 sur 334 -->
-
-## 8.6. Thématique-Santé « LUTTE CONTRE LES INEGALITES »
 
 <!-- tableau id=p273-t100 pages=273 -->
-8.6. Thématique-Santé « LUTTE CONTRE LES INEGALITES »
+- **Titre** : 8.6. Thématique-Santé « LUTTE CONTRE LES INEGALITES »
 
 | DAC ou OP dépendant de l'AC suivante › MESRI -Ministère de l'Enseignement supé-rieur, de la Recherche | Nom de l'entité (DAC ou OP) › INSERM - Institut natio- | Intitulé des actions concourant à la poli-tique transversale en PREVENTION SANTE | Thématique Santé › LUTTE | EXECUTIONS 2020 AE | EXECUTIONS 2020 CP | LFI 2021 AE | LFI 2021 CP | PLFSS / PLF 2022 AE | PLFSS / PLF 2022 CP | SOURCE BUD |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8009,7 +7669,6 @@ Retours gérées et effectuées par la MSS / DREES : CP/EXECUTE-2020
 <!-- /tableau -->
 
 <!-- p. 274 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 274 sur 334 -->
 
 <!-- tableau id=p274-t038 pages=274 -->
 | DAC ou OP dépendant de l'AC suivante › MSS - Ministère des | Nom de l'entité (DAC ou OP) › DGCS - Direction géné- | Intitulé des actions concourant à la poli-tique transversale en PREVENTION SANTE › P137 | Thématique Santé › LUTTE | EXECUTIONS 2020 AE | EXECUTIONS 2020 CP | LFI 2021 AE | LFI 2021 CP | PLFSS / PLF 2022 AE | PLFSS / PLF 2022 CP | SOURCE BUD |
@@ -8030,7 +7689,6 @@ Retours gérées et effectuées par la MSS / DREES : CP/EXECUTE-2020
 <!-- /tableau -->
 
 <!-- p. 275 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 275 sur 334 -->
 
 <!-- tableau id=p275-t065 pages=275 -->
 | DAC ou OP dépendant de l'AC suivante › MSS - Ministère des | Nom de l'entité (DAC ou OP) d'Assurance Maladie / Agences régionales en Santé › DSS - CCMSA - CAISSE CENTRALE DE LA | Intitulé des actions concourant à la poli-tique transversale en PREVENTION SANTE › Parcours de Prévention | Thématique Santé › LUTTE | EXECUTIONS 2020 AE | EXECUTIONS 2020 CP | LFI 2021 AE | LFI 2021 CP | PLFSS / PLF 2022 AE | PLFSS / PLF 2022 CP | SOURCE BUD › ASSURANCE |
@@ -8047,7 +7705,6 @@ Retours gérées et effectuées par la MSS / DREES : CP/EXECUTE-2020
 
 <!-- p. 276 -->
 <!-- entete-page: 8.7. Thématique-Santé « RISQUE, VEILLE ET SECURITE SANITAIRE » -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 276 sur 334 -->
 
 <!-- tableau id=p276-t060 pages=276-282 -->
 | Nom de l'entité (DAC ou OP) | Intitulé des actions concourant à la politique trans-versale en PREVENTION SANTE | Thématique Santé | EXECUTIONS 2020 AE | EXECUTIONS 2020 CP | LFI 2021 AE | LFI 2021 CP | PLFSS / PLF 2022 AE | PLFSS / PLF 2022 CP | SOURCE BUD |
@@ -8182,17 +7839,13 @@ Retours gérées et effectuées par la MSS / DREES : CP/EXECUTE-2020
 <!-- /tableau -->
 
 <!-- p. 282 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 282 sur 334 -->
 
 <!-- p. 283 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 283 sur 334 -->
 
 ## 8.8. Cumul des montants en CP/EXECUTE pour 2020 : Sources / Thématiques Santé
 
-#### (Données issues des retours de données envoyées à la DGS, lors de la campagne PLF/JAUNE, durant les mois de Juin/Juillet/Août 2021)
-
 <!-- tableau id=p283-t120 pages=283-284 -->
-(Données issues des retours de données envoyées à la DGS, lors de la campagne PLF/JAUNE, durant les mois de Juin/Juillet/Août 2021)
+- **Titre** : (Données issues des retours de données envoyées à la DGS, lors de la campagne PLF/JAUNE, durant les mois de Juin/Juillet/Août 2021)
 
 | CP - EXECUTIONS 2020 › Étiquettes de lignes | Étiquettes de colonnes › DETERMINANT DE SANTE / ENVIRONNEMENT | LUTTE CONTRE LES INEGALITES | OFFRE DE SANTE, PRODUITS DE SANTE ET QUALITE DES PRATIQUES | PATHOLOGIES (TRANSMISSIBLES et NON-TRANSMISSIBLES) | RISQUE, VEILLE ET SECURITE SANITAIRE | PERINATALITE, NAISSANCE ET ENFANCE | BIEN VIEILLIR | Total général |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8231,17 +7884,13 @@ Retours gérées et effectuées par la MSS / DREES : CP/EXECUTE-2020
 <!-- /tableau -->
 
 <!-- p. 284 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 284 sur 334 -->
 
 <!-- p. 285 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 285 sur 334 -->
 
 ## 8.9. Cumul des montants en CP/LFI pour 2021 : Sources / Thématiques Santé
 
-#### (Données issues des retours de données envoyées à la DGS, lors de la campagne PLF/JAUNE, durant les mois de Juin/Juillet/Août 2021)
-
 <!-- tableau id=p285-t124 pages=285 -->
-(Données issues des retours de données envoyées à la DGS, lors de la campagne PLF/JAUNE, durant les mois de Juin/Juillet/Août 2021)
+- **Titre** : (Données issues des retours de données envoyées à la DGS, lors de la campagne PLF/JAUNE, durant les mois de Juin/Juillet/Août 2021)
 
 | CP - LFI 2021 › Étiquettes de lignes | Étiquettes de colonnes › DETERMINANT DE SANTE / ENVIRONNEMENT | LUTTE CONTRE LES INEGALITES | OFFRE DE SANTE, PRODUITS DE SANTE ET QUALITE DES PRATIQUES | PATHOLOGIES (TRANSMISSIBLES et NON-TRANSMISSIBLES) | RISQUE, VEILLE ET SECURITE SANITAIRE | PERINATALITE, NA ISSANCE ET ENFANCE | BIEN VIEILLIR | Total général |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8272,7 +7921,6 @@ Retours gérées et effectuées par la MSS / DREES : CP/EXECUTE-2020
 <!-- /tableau -->
 
 <!-- p. 286 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 286 sur 334 -->
 
 <!-- tableau id=p286-t043 pages=286 -->
 | CP - LFI 2021 quettes de lignes | Étiquettes de colonnes › DETERMINANT DE SANTE / ENVIRONNEMENT | LUTTE CONTRE LES INEGALITES | OFFRE DE SANTE, PRODUITS DE SANTE ET QUALITE DES PRATIQUES | PATHOLOGIES (TRANSMISSIBLES et NON-TRANSMISSIBLES) | RISQUE, VEILLE ET SECURITE SANITAIRE | PERINATALITE, NA ISSANCE ET ENFANCE | BIEN VIEILLIR | Total général |
@@ -8291,12 +7939,9 @@ Il convient de rappeler que seul le montant exécuté en 2020 agrège l’ensemb
 Cette indisponibilité des données prospectives pour l’assurance maladie et les collectivités territoriales explique l’écart important entre le montant total exécuté en 2020 et les montants prévus en 2021 et 2022. A périmètre constant 2021, le montant des crédits consommés en 2020 s’établit à 3 104 821 234 € en AE et 2 520 318 359 € en CP.
 
 <!-- p. 287 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 287 sur 334 -->
-
-## 9. Tableau de synthèse globale, toute source de financement confondu
 
 <!-- tableau id=p287-t079 pages=287-323 -->
-\9. Tableau de synthèse globale, toute source de financement confondu
+- **Titre** : 9. Tableau de synthèse globale, toute source de financement confondu
 
 | DAC ou OP dépendant de l'AC suivante | Nom de l'entité (DAC ou OP) | Intitulé des actions concourant à la poli-tique transversale en PREVENTION SANTE | Thématiques Santé | EXECUTIONS 2020 AE | EXECUTIONS 2020 CP | LFI 2021 AE | LFI 2021 CP | PLFSS / PLF 2022 AE | PLFSS / PLF 2022 CP | SOURCE BUD |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9020,15 +8665,11 @@ Cette indisponibilité des données prospectives pour l’assurance maladie et l
 <!-- /tableau -->
 
 <!-- p. 323 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 323 sur 334 -->
 
 <!-- p. 324 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 324 sur 334 -->
-
-## 10. Synthèse globale par source de financement
 
 <!-- tableau id=p324-t078 pages=324 -->
-\10. Synthèse globale par source de financement
+- **Titre** : 10. Synthèse globale par source de financement
 
 | SOURCE BUD | EXECUTIONS 2020 EXECUTIONS 2020 LFI 2021 LFI 2021 PLFSS / PLF 2022 PLFSS / PLF 2022 AE CP AE CP AE CP |
 | --- | --- |
@@ -9060,7 +8701,6 @@ Cette indisponibilité des données prospectives pour l’assurance maladie et l
 <!-- /tableau -->
 
 <!-- p. 325 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 325 sur 334 -->
 
 <!-- tableau id=p325-t069 pages=325 -->
 | SOURCE BUD | EXECUTIONS 2020 AE | EXECUTIONS 2020 CP | LFI 2021 AE | LFI 2021 CP | PLFSS / PLF 2022 AE | PLFSS / PLF 2022 CP |
@@ -9081,7 +8721,6 @@ Il convient de rappeler que seul le montant exécuté en 2020 agrège l’ensemb
 Cette indisponibilité des données prospectives pour l’assurance maladie et les collectivités territoriales explique l’écart important entre le montant total exécuté en 2020 et les montants prévus en 2021 et 2022. A périmètre constant 2021, sur le budget de l’État, le montant des crédits consommés apparait globalement stable entre 2020 et 2022, puisqu’il s’établit à 3,1 Md€ en AE et 2,5 Md€ en CP en 2020, à 3,7 Md€ en AE et CP en 2021 et à 3,4 Md€ en AE et 3,7 Md€ en CP en 2022.
 
 <!-- p. 326 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 326 sur 334 -->
 
 ## 11. Annexe : Abréviations & acronymes
 
@@ -9146,7 +8785,6 @@ Cette indisponibilité des données prospectives pour l’assurance maladie et l
 ### AVC : Accident vasculaire cérébral
 
 <!-- p. 327 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 327 sur 334 -->
 
 ## B
 
@@ -9207,7 +8845,6 @@ Cette indisponibilité des données prospectives pour l’assurance maladie et l
 - CPIAS : Centre d’appui pour la prévention des infections associés aux soins
 
 <!-- p. 328 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 328 sur 334 -->
 
 ### CNCT : Comité national contre le tabagisme
 
@@ -9272,7 +8909,6 @@ Cette indisponibilité des données prospectives pour l’assurance maladie et l
 ### EMA : Équipes multidisciplinaires en antibiothérapie
 
 <!-- p. 329 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 329 sur 334 -->
 
 ### EMPP : Équipes mobiles psychiatrie précarité
 
@@ -9333,7 +8969,6 @@ Cette indisponibilité des données prospectives pour l’assurance maladie et l
 ### Handicap
 
 <!-- p. 330 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 330 sur 334 -->
 
 ## H
 
@@ -9392,7 +9027,6 @@ Cette indisponibilité des données prospectives pour l’assurance maladie et l
 - MIRES : Missions interministérielles de « recherche et de l’enseignement supérieur »
 
 <!-- p. 331 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 331 sur 334 -->
 
 ### MFPF : Mouvement français pour le planning familial
 
@@ -9449,7 +9083,6 @@ Cette indisponibilité des données prospectives pour l’assurance maladie et l
 ### P : Programme
 
 <!-- p. 332 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 332 sur 334 -->
 
 ### PAIA : Plan d’action interministériel amiante
 
@@ -9516,7 +9149,6 @@ Cette indisponibilité des données prospectives pour l’assurance maladie et l
 ### QPV : Quartiers prioritaires de la ville
 
 <!-- p. 333 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 333 sur 334 -->
 
 ### QVT : Qualité de vie au travail
 
@@ -9579,7 +9211,6 @@ Cette indisponibilité des données prospectives pour l’assurance maladie et l
 - SRU (Loi) : Loi n° 2000-1208 du 13 décembre 2000 relative à la solidarité et au renouvellement urbains
 
 <!-- p. 334 -->
-<!-- pied-page: PLF 2022 : Prévention en santé − page 334 sur 334 -->
 
 ### SST : Santé et sécurité au travail
 

@@ -202,7 +202,7 @@ Prix d’un paquet de 20 cigarettes « premium » au 1er janvier 2024
 (en €)
 
 <!-- tableau id=p008-t325 pages=8 -->
-Source : Direction générale des douanes et droits indirects
+- **Titre** : Source : Direction générale des douanes et droits indirects
 
 |  |
 | --- |
@@ -825,7 +825,7 @@ Les principales estimations disponibles du coût social de l’alcool, du tabac 
 Principales estimations du coût social de l’alcool, du tabac et de l’obésité
 
 <!-- tableau id=p035-t155 pages=35 -->
-(en millions d’euros, sauf OCDE (2019) en millions de dollars PPA)
+- **Titre** : (en millions d’euros, sauf OCDE (2019) en millions de dollars PPA)
 
 | Année prise en compte pour le chiffrage du coût social | Kopp (2023) › Alcool › 2019 | Kopp (2023) › Tabac › 2019 | OCDE (2021) › Alcool › 2015 | OCDE (2023) › Tabac › 2019 | Trésor-Eco (2016) (2016) › Obésité › 2012 | OCDE (2019) › Obésité › Moyenne 2020-2050 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -883,8 +883,9 @@ Ce chiffrage doit être affiné. Il illustre toutefois l’importance de la pré
 
 Chiffrage indicatif par la Mecss de l’impact de l’alcool, du tabac et de l’obésité
 
-<!-- tableau id=p037-t145 pages=37 unite="(en milliards d’euros)" -->
-sur les finances publiques (2023)
+<!-- tableau id=p037-t145 pages=37 -->
+- **Titre** : sur les finances publiques (2023)
+- **Unité** : (en milliards d’euros)
 
 |  | Tabac | Alcool | Obésité | Total (non corrigé des doublons)* |
 | --- | --- | --- | --- | --- |
@@ -896,7 +897,7 @@ sur les finances publiques (2023)
 | Impact de la perte de PIB sur les recettes | -13 | -13 | -13 | -40 |
 | Total | -13 | -17 | -22 | -53 |
 
-* L’impact total est moindre, du fait des personnes cumulant plusieurs risques.
+- **Note** : * L’impact total est moindre, du fait des personnes cumulant plusieurs risques.
 <!-- /tableau -->
 
 Les sources et hypothèses sont explicitées en annexe I au présent rapport.
@@ -1359,17 +1360,18 @@ La fiscalité du tabac a été modifiée par la LFSS 2023, essentiellement pour 
 
 Elle est présentée plus en détail en annexe II au présent rapport.
 
-<!-- tableau id=p059-t368 pages=59 unite="(en millions d’euros)" -->
-Montant des taxes sur les produits du tabac
+<!-- tableau id=p059-t368 pages=59 -->
+- **Titre** : Montant des taxes sur les produits du tabac
+- **Unité** : (en millions d’euros)
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Droits de consommation sur les tabacs | 11 133 | 11 169 | 11 236 | 11 421 | 11 224 | 11 394 | 12 324 | 12 632 | 14 420 | 14 346 | 13 398 | 13 252 | 13 592 |
 | Droit de licence sur la rémunération des débitants de tabacs | 325 | 325 | 325 | 330 | 327 | 330 | 344 | 394 | 420 | 393 | 366 | 362 | 360 |
 | Total | 11 458 | 11 494 | 11 561 | 11 751 | 11 551 | 11 724 | 12 668 | 13 026 | 14 840 | 14 739 | 13 764 | 13 614 | 13 952 |
-<!-- /tableau -->
 
-Source : DGFiP (réponse au questionnaire des rapporteures)
+- **Source** : DGFiP (réponse au questionnaire des rapporteures)
+<!-- /tableau -->
 
 a) Une fiscalité correspondant à plus de 80 % du prix des cigarettes, qui
 
@@ -1392,8 +1394,9 @@ Le prix de vente des différents produits est fixé par les fabricants et homolo
 
 Celui-ci est d’environ 12,5 euros, dont 8,5 euros d’accise (taux en % du prix de vente plus tarif à l’unité), 2 euros de TVA (taux de 16,6667 % du prix de vente), 1 euro pour le buraliste (taux de 10,09 % du prix de vente) et 1 euro pour le fabricant (par différence).
 
-<!-- tableau id=p060-t376 pages=60 unite="(en euros)" -->
-Décomposition du prix d’un paquet de 20 cigarettes (1er janvier 2024)
+<!-- tableau id=p060-t376 pages=60 -->
+- **Titre** : Décomposition du prix d’un paquet de 20 cigarettes (1er janvier 2024)
+- **Unité** : (en euros)
 
 | Structure du prix | Taux / Tarif | Cigarettes « bas de marché » | Cigarettes « premium » |
 | --- | --- | --- | --- |
@@ -1406,9 +1409,9 @@ Décomposition du prix d’un paquet de 20 cigarettes (1er janvier 2024)
 | Remise brute du débitant de tabac | 10,19 % | 1,17 | 1,27 |
 | Marge du fabricant |  | 0,66 | 0,84 |
 | Total |  | 11,5 | 12,5 |
-<!-- /tableau -->
 
-Source : DGDDI (réponse au questionnaire des rapporteures)
+- **Source** : DGDDI (réponse au questionnaire des rapporteures)
+<!-- /tableau -->
 
 [^1]: 1 Cigares et cigarillos, cigarettes, tabac à rouler, tabacs à chauffer commercialisés en bâtonnets, autres tabacs à chauffer, autres tabacs à fumer ou à inhaler après avoir été chauffés, tabacs à priser, tabacs à mâcher. 2 Elle prévoit en outre que la fiscalité du tabac est dorénavant liée à l’inflation de l’année précédente (et non plus à celle de l’année n-2), à partir de la prévision de l’indice des prix figurant dans le rapport économique, social et financier (Refs) joint au projet de loi de finances pour l’année de la révision. 3 Le prix de vente étant par nature TTC, la TVA qui s’applique est égale au taux normal de TVA (ici, 20 %, soit 0,2) divisé par la somme de 1 et du taux normal (ici, 1+0,2=1,2).
 
@@ -1661,17 +1664,18 @@ Santé publique France apprécie l’efficacité de la campagne sur la base d’
 
 Taux d’arrêt tabagique pendant au moins 24 heures
 
-<!-- tableau id=p071-t355 pages=71 unite="(en % du nombre de fumeurs)" -->
-dans les trois derniers mois de l’année
+<!-- tableau id=p071-t355 pages=71 -->
+- **Titre** : dans les trois derniers mois de l’année
+- **Unité** : (en % du nombre de fumeurs)
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- |
 | Total | 15,9 | 18,7 | 22,5 | 24,4 | 19,9 |
 | Dont imputable au « Mois sans tabac » (en points) | 2,9 | 2,9 | 4,8 | 4,3 | 2,5 |
 | En % du total | 18,2 | 15,5 | 21,3 | 17,6 | 12,6 |
-<!-- /tableau -->
 
-Sources : Romain Guignard, Arnaud Gautier, Raphaël Andler, Noémie Soullier, Viêt Nguyen-Thanh, « Tentatives d’arrêt du tabac pendant l’opération Mois sans tabac (2016-2019) : résultats des baromètres de Santé publique France », Bulletin épidémiologique hebdomadaire, Santé publique France, 26 octobre 2021 ; Romain Guignard, Anne Pasquereau, Raphaël Andler, Justine Avenel, François Beck, Viêt Nguyen Thanh, Effectiveness of the French Mois sans tabac on quit attempts in the first year of Covid-19: a population-based study, European Society for Prevention Research et Santé publique France, 4 novembre 2022
+- **Source** : Romain Guignard, Arnaud Gautier, Raphaël Andler, Noémie Soullier, Viêt Nguyen-Thanh, « Tentatives d’arrêt du tabac pendant l’opération Mois sans tabac (2016-2019) : résultats des baromètres de Santé publique France », Bulletin épidémiologique hebdomadaire, Santé publique France, 26 octobre 2021 ; Romain Guignard, Anne Pasquereau, Raphaël Andler, Justine Avenel, François Beck, Viêt Nguyen Thanh, Effectiveness of the French Mois sans tabac on quit attempts in the first year of Covid-19: a population-based study, European Society for Prevention Research et Santé publique France, 4 novembre 2022
+<!-- /tableau -->
 
 (c) Un impact direct modeste sur la prévalence ?
 
@@ -1758,7 +1762,7 @@ Les dix États consommant le plus d’alcool par habitant, selon l’OCDE (2019)
 (en litres d’alcool par personne
 
 <!-- tableau id=p075-t149 pages=75 -->
-de plus de 15 ans et par an)
+- **Titre** : de plus de 15 ans et par an)
 
 |  |  | Consommation |
 | --- | --- | --- |
@@ -1772,11 +1776,10 @@ de plus de 15 ans et par an)
 | Luxembourg |  | 11,0 |
 | Pologne |  | 11,0 |
 | Roumanie |  | 11,0 |
+
+- **Champ** : les 49 États suivis par l’OCDE (les 38 États membres, plus Afrique du Sud, Argentine, Brésil, Bulgarie, Chine, Croatie, Inde, Indonésie, Pérou, Roumanie, Russie).
+- **Source** : OCDE (https://data.oecd.org/healthrisk/alcohol-consumption.htm#indicator-chart)
 <!-- /tableau -->
-
-Champ : les 49 États suivis par l’OCDE (les 38 États membres, plus  Afrique du Sud, Argentine, Brésil, Bulgarie, Chine, Croatie, Inde, Indonésie, Pérou, Roumanie, Russie).
-
-Source : OCDE (https://data.oecd.org/healthrisk/alcohol-consumption.htm#indicator-chart)
 
 Après avoir connu un pic à 23,6 litres d’alcool par personne en 1994 à la suite de l’effondrement de l’URSS, la consommation en Russie aurait fortement diminué, pour atteindre 10,8 litres en 2019.
 
@@ -1814,8 +1817,9 @@ Les tarifs sont exprimés non par rapport au prix de vente, mais par rapport au 
 
 Le produit est de plus de 4 milliards d’euros, dont 0,7 milliard d’euros pour la cotisation spéciale sur les boissons alcooliques.
 
-<!-- tableau id=p077-t382 pages=77 unite="(en millions d’euros)" -->
-Montant des prélèvements sur les boissons alcooliques
+<!-- tableau id=p077-t382 pages=77 -->
+- **Titre** : Montant des prélèvements sur les boissons alcooliques
+- **Unité** : (en millions d’euros)
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1825,9 +1829,9 @@ Montant des prélèvements sur les boissons alcooliques
 | Droit sur les bières et les boissons non alcoolisées | 393 | 783 | 950 | 909 | 935 | 975 | 1 026 | 1 088 | 1 024 | 1 068 | 1 158 | 1 131 | 1 313 |
 | Droits de consommation sur les alcools | 1 992 | 2 241 | 2 218 | 2 224 | 2 229 | 2 234 | 2 202 | 2 181 | 2 160 | 2 276 | 2 270 | 2 188 | 2 312 |
 | Total | 3 232 | 3 926 | 4 098 | 4 057 | 4 089 | 4 134 | 4 135 | 4 165 | 4 061 | 4 268 | 4 347 | 4 203 | 4 565 |
-<!-- /tableau -->
 
-Source : DGFiP (réponse au questionnaire des rapporteures)
+- **Source** : DGFiP (réponse au questionnaire des rapporteures)
+<!-- /tableau -->
 
 <!-- p. 78 -->
 <!-- entete-page: - 78 - -->
@@ -1856,7 +1860,7 @@ La taxation d’un litre de boisson est quant à elle de respectivement 4 centim
 Taxation d’un verre standard d’alcool (10 g) pour les trois principaux
 
 <!-- tableau id=p079-t132 pages=79 -->
-types de boisson (2024)
+- **Titre** : types de boisson (2024)
 
 |  | Vin 12,5° | Bière 5° | Spiritueux 40° |
 | --- | --- | --- | --- |
@@ -1872,9 +1876,9 @@ types de boisson (2024)
 | › Unité standard d’alcool pur en ml (définie comme correspondant à 10 g d’éthanol) | 12,67 | 12,67 | 12,67 |
 | › Nombre d’unités standard d’alcool pur/litre | 9,86 | 3,95 | 31,56 |
 | › Taxation de l’unité standard d’alcool pur (€) | 0,004 | 0,10 | 0,31 |
-<!-- /tableau -->
 
-Source : calculs de la Mecss du Sénat
+- **Source** : calculs de la Mecss du Sénat
+<!-- /tableau -->
 
 (2) La quasi-absence de fiscalité sur le vin, correspondant à une « niche
 
@@ -2057,7 +2061,7 @@ Le tarif de la contribution s’échelonne sur quinze paliers compris entre 3,17
 <!-- entete-page: - 87 - -->
 
 <!-- tableau id=p087-t119 pages=87 -->
-Tarif de la contribution sur les boissons contenant des sucres ajoutés
+- **Titre** : Tarif de la contribution sur les boissons contenant des sucres ajoutés
 
 | Quantité de sucre (en kg de sucres ajoutés par hl de boisson) | Tarif applicable (en euros par hl de boisson) |
 | --- | --- |
@@ -2089,17 +2093,18 @@ Depuis le 1er janvier 2019, le recouvrement et le contrôle de ces deux contribu
 <!-- p. 88 -->
 <!-- entete-page: - 88 - -->
 
-<!-- tableau id=p088-t137 pages=88 unite="(en millions d’euros)" -->
-Montants recouvrés de la « taxe soda » de 2018 à 2023
+<!-- tableau id=p088-t137 pages=88 -->
+- **Titre** : Montants recouvrés de la « taxe soda » de 2018 à 2023
+- **Unité** : (en millions d’euros)
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | Évolution depuis 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Contribution sur les boissons avec sucres ajoutés | 375 | 418 | 383 | 414 | 453 | 443 | \+18,1 % |
 | Contribution sur les boissons avec édulcorants | 42 | 39 | 39 | 37 | 41 | 43 | \+ 2,4 % |
 | Total | 417 | 457 | 422 | 451 | 494 | 486 | \+ 16,5 % |
-<!-- /tableau -->
 
-Source : Sénat, d’après les données communiquées par la DGFiP
+- **Source** : Sénat, d’après les données communiquées par la DGFiP
+<!-- /tableau -->
 
 b) Un bilan décevant qui reflète une ambition trop réservée
 
@@ -2284,8 +2289,9 @@ La base juridique de ce fonds est l’article L. 221-1-4 du code de la sécurit�
 
 Dans le cas de l’exercice 2023, ce fonds est doté de près de 130 millions d’euros. Près des trois quarts des crédits ne sont fléchés vers aucun type d’addiction ; les montants explicitement fléchés vers le tabac et l’alcool représentent respectivement 14 % et 10 % des crédits environ.
 
-<!-- tableau id=p098-t364 pages=98 unite="(en euros)" -->
-Répartition des crédits du Fonds de lutte contre les addictions (2023)
+<!-- tableau id=p098-t364 pages=98 -->
+- **Titre** : Répartition des crédits du Fonds de lutte contre les addictions (2023)
+- **Unité** : (en euros)
 
 |  | Montant | Tabac | Alcool | Drogues illicites | Jeux d’argent et de hasard | Non explicité |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2365,7 +2371,7 @@ Un plus grand taux de succès des tentatives de sortie du tabagisme, par exemple
 Scénario indicatif d’évolution de la prévalence du tabagisme quotidien
 
 <!-- tableau id=p101-t299 pages=101 -->
-(2025-2050)
+- **Titre** : (2025-2050)
 
 |  | Par an | Au bout de 25 ans |
 | --- | --- | --- |
@@ -2862,16 +2868,16 @@ D’autre part, elle repose sur un dispositif ne fixant que deux tranches fiscal
 Enfin, le montant de la taxe britannique est globalement supérieur à celui de la taxe française.
 
 <!-- tableau id=p122-t295 pages=122 -->
-Comparaison des taxes sur les boissons sucrées au Royaume-Uni et en France
+- **Titre** : Comparaison des taxes sur les boissons sucrées au Royaume-Uni et en France
 
 |  | Royaume-Uni (taux de sucres total) | France (taux de sucres ajoutés) |
 | --- | --- | --- |
 | Boissons contenant moins de 50 g de sucres pour 1 litre (soit moins de 5 kg de sucres par hectolitre) | Pas de taxe | De 3,03 € à 4,55 € pour 1 kg à 4 kg de sucres ajoutés par hectolitre |
 | › Boissons contenant 50 g à 80 g de sucres pour 1 litre (soit 5 à 8 kg de sucres par hectolitre) | 18 pence (0,21 €) par litre 21 € pour 5 à 8 kg de sucres par hectolitre | De 5,56 € à 9,6 € pour 5 à 8 kg de sucres ajoutés par hectolitre |
 | ›› Boissons contenant plus de 80 g de sucres pour 1 litre (soit plus de 8 kg de sucres par hectolitre) | 24 pence (0,28 €) par litre 28 € pour plus de 8 kg de sucres par hectolitre | De 11,62 € à 23,74 € pour 9 à 15 kg de sucres ajoutés par hectolitre |
-<!-- /tableau -->
 
-Source : Mecss du Sénat
+- **Source** : Mecss du Sénat
+<!-- /tableau -->
 
 La mise en œuvre de la taxe britannique à compter de 2018 s’est traduite par un nombre conséquent de reformulations des compositions des boissons visées. Le niveau de taxation élevé a fortement incité les industriels à modifier la composition de leurs produits pour se situer en-dessous du seuil de 5 grammes de sucres pour 100 millilitres de boisson. Ainsi, la proportion de boissons sucrées dépassant le seuil à partir duquel les boissons sont taxées (soit 5 grammes par millilitre) est passée de 49 % en 2015 à 15 % en 20191. Environ un tiers des marques de boissons à sucres ajoutés ou avec édulcorants ont procédé à ces reformulations, à l’exception notable de certaines marques leaders (Coca-Cola, Pepsi ou Redbull)2.
 
@@ -3100,7 +3106,7 @@ Les principales estimations du coût social de l’alcool, du tabac et de l’ob
 <!-- entete-page: - 134 - -->
 
 <!-- tableau id=p134-t119 pages=134 -->
-Principales estimations du coût social de l’alcool, du tabac et de l’obésité
+- **Titre** : Principales estimations du coût social de l’alcool, du tabac et de l’obésité
 
 | Année prise en compte pour le chiffrage du coût social › Unité | Kopp (2015) › Alcool › 2010 › M€ | Kopp (2015) › Tabac › 2010 › M€ | Kopp (2023) › Alcool › 2019 › M€ | Kopp (2023) › Tabac › 2019 › M€ | OCDE (2021) › Alcool › 2015 › M€ | OCDE (2023) › Tabac › 2019 › M€ | Trésor-Eco (2016) › Obésité › 2012 › M€ | OCDE (2019) › Obésité › Moyenne 2020 2050 2020-2050 › M$ PPA (année de référence non spécifiée) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3289,8 +3295,9 @@ Ce chiffrage doit être affiné. Il paraît toutefois raisonnable de considérer
 
 Chiffrage indicatif par la Mecss de l’impact de l’alcool, du tabac et de l’obésité
 
-<!-- tableau id=p143-t144 pages=143 unite="(en milliards d’euros)" -->
-sur les finances publiques (2023)
+<!-- tableau id=p143-t144 pages=143 -->
+- **Titre** : sur les finances publiques (2023)
+- **Unité** : (en milliards d’euros)
 
 |  | Tabac | Alcool | Obésité | Total (non corrigé des doublons)* |
 | --- | --- | --- | --- | --- |
@@ -3302,7 +3309,7 @@ sur les finances publiques (2023)
 | Impact de la perte de PIB sur les recettes4 | -13 | -13 | -13 | -40 |
 | Total | -13 | -17 | -22 | -53 |
 
-* L’impact total est moindre, du fait des personnes cumulant plusieurs risques.
+- **Note** : * L’impact total est moindre, du fait des personnes cumulant plusieurs risques.
 <!-- /tableau -->
 
 Sources et hypothèses Les montants sont délibérément arrondis. 1 – Kopp (2023) pour le tabac et l’alcool ; Trésor-Eco (2016) pour l’obésité. 2 – Document de politique transversale Politique de lutte contre les drogues et les conduites addictives annexé au projet de loi de finances pour 2024 et arrêté du 25 juillet 2023 fixant la liste des bénéficiaires et les montants alloués par le FLCA ; répartition entre risques effectuée proportionnellement aux montants indiqués dans Kopp (2023). 3 – Cf. annexe I du présent rapport. 4 – Calculs de la Mecss, s’appuyant notamment sur des estimations de l’OCDE (cf. texte supra).
@@ -3321,8 +3328,9 @@ A. MONTANT ET AFFECTATION DES DIFFÉRENTES TAXES
 <!-- p. 145 -->
 <!-- entete-page: - 145 - -->
 
-<!-- tableau id=p145-t121 pages=145-146 unite="(en millions d’euros)" -->
-Montant et affectation des différentes taxes
+<!-- tableau id=p145-t121 pages=145-146 -->
+- **Titre** : Montant et affectation des différentes taxes
+- **Unité** : (en millions d’euros)
 
 | Montant | Montant › 2012 | Montant › 2013 | Montant › 2014 | Montant › 2015 | Montant › 2016 | Montant › 2017 | Montant › 2018 | Montant › 2019 | Montant › 2020 | Montant › 2021 | Montant › 2022 | Montant › 2023 | Montant › 2024 (p) | Affectation |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3409,7 +3417,7 @@ Le tableau ci-après indique les tarifs, taux et minima applicables en 2024 en m
 Taux, tarif et minima de perception applicables en 2024
 
 <!-- tableau id=p149-t132 pages=149 -->
-pour l’accise sur les tabacs
+- **Titre** : pour l’accise sur les tabacs
 
 | Catégorie fiscale | Paramètres de l’accise | Montant |
 | --- | --- | --- |
@@ -3474,8 +3482,9 @@ d) Un produit correspondant très majoritairement à la cigarette
 
 Plus de 80 % du produit des droits de consommation sont assis sur les cigarettes, comme le montre le tableau ci-après.
 
-<!-- tableau id=p150-t500 pages=150 unite="(en euros)" -->
-Répartition par catégorie du produit des droits de consommation sur le tabac
+<!-- tableau id=p150-t500 pages=150 -->
+- **Titre** : Répartition par catégorie du produit des droits de consommation sur le tabac
+- **Unité** : (en euros)
 
 |  | Total 2023 |
 | --- | --- |
@@ -3484,9 +3493,9 @@ Répartition par catégorie du produit des droits de consommation sur le tabac
 | Cigares | 317 077 182 |
 | Tabac à priser ou à mâcher | 25 387 975 |
 | TOTAL | 13 260 855 064 |
-<!-- /tableau -->
 
-Source : DGDDI (réponse au questionnaire des rapporteures)
+- **Source** : DGDDI (réponse au questionnaire des rapporteures)
+<!-- /tableau -->
 
 ## 5. La TVA « en dedans »
 
@@ -3503,8 +3512,9 @@ Dans le cas présent, avec un taux normal de TVA de 20 %, le taux de TVA applica
 
 Celui-ci est d’environ 12,5 euros, dont 8,5 euros d’accise (taux en % du prix de vente plus tarif à l’unité), 2 euros de TVA (taux de 16,6667 % du prix de vente), 1 euro pour le buraliste (taux de 10,09 % du prix de vente) et 1 euro pour le fabricant (par différence).
 
-<!-- tableau id=p151-t277 pages=151 unite="(en euros)" -->
-Décomposition du prix d’un paquet de 20 cigarettes (1er janvier 2024)
+<!-- tableau id=p151-t277 pages=151 -->
+- **Titre** : Décomposition du prix d’un paquet de 20 cigarettes (1er janvier 2024)
+- **Unité** : (en euros)
 
 | Structure du prix | Taux / Tarif | Cigarettes « bas de marché » | Cigarettes « premium » |
 | --- | --- | --- | --- |
@@ -3517,9 +3527,9 @@ Décomposition du prix d’un paquet de 20 cigarettes (1er janvier 2024)
 | Remise brute du débitant de tabac | 10,19 % | 1,17 | 1,27 |
 | Marge du fabricant |  | 0,66 | 0,84 |
 | Total |  | 11,5 | 12,5 |
-<!-- /tableau -->
 
-Source : DGDDI (réponse au questionnaire des rapporteures)
+- **Source** : DGDDI (réponse au questionnaire des rapporteures)
+<!-- /tableau -->
 
 C. LA FISCALITÉ DE L’ALCOOL
 
@@ -3551,7 +3561,7 @@ Le tableau ci-après synthétise les différents tarifs applicables en 2024.
 Droits de consommation sur les alcools et les boissons alcooliques
 
 <!-- tableau id=p152-t495 pages=152-153 -->
-applicables en 2024
+- **Titre** : applicables en 2024
 
 | Boisson | Droit de consommation | Article du CIBS* |
 | --- | --- | --- |
@@ -3600,7 +3610,7 @@ Ils sont synthétisés par le tableau ci-après.
 <!-- entete-page: - 154 - -->
 
 <!-- tableau id=p154-t119 pages=154 -->
-Cotisation de sécurité sociale sur les alcools applicable en 2024
+- **Titre** : Cotisation de sécurité sociale sur les alcools applicable en 2024
 
 | Boisson | Cotisation | Article du CSS* ou du CGI** |
 | --- | --- | --- |
@@ -3612,7 +3622,7 @@ Cotisation de sécurité sociale sur les alcools applicable en 2024
 | ›› Prémix à base de vin | 3 € par décilitre d’alcool pur | 1613 bis CGI |
 | ›› Autre prémix | 11 € par décilitre d’alcool pur | 1613 bis CGI |
 
-* Code de la sécurité sociale. ** Code général des impôts.
+- **Note** : * Code de la sécurité sociale. ** Code général des impôts.
 <!-- /tableau -->
 
 ## 4. Comparaison des impositions par unité d’alcool des trois principales boissons
@@ -3633,7 +3643,7 @@ Comme le montre le tableau ci-après, une unité standard d’éthanol est impos
 Taxation d’une unité standard d’alcool (10 g) pour les trois principaux
 
 <!-- tableau id=p155-t132 pages=155 -->
-types de boisson (2024)
+- **Titre** : types de boisson (2024)
 
 |  | Vin 12,5° | Bière 5° | Spiritueux 40° |
 | --- | --- | --- | --- |
@@ -3649,9 +3659,9 @@ types de boisson (2024)
 | › Unité standard d’alcool pur en ml (définie comme correspondant à 10 g d’éthanol) | 12,67 | 12,67 | 12,67 |
 | › Nombre d’unités standard d’alcool pur/litre | 9,86 | 3,95 | 31,56 |
 | › Taxation de l’unité standard d’alcool pur (€) | 0,004 | 0,10 | 0,31 |
-<!-- /tableau -->
 
-Source : calculs de la Mecss du Sénat
+- **Source** : calculs de la Mecss du Sénat
+<!-- /tableau -->
 
 ## 5. Le transfert du recouvrement à la DGFiP au 1er janvier 2024
 
@@ -3667,7 +3677,7 @@ Contrairement au tabac et à l’alcool, le droit européen ne fixe aucun cadre 
 En revanche, le règlement 2021/847 établissant le programme « Fiscalis » aux fins de la coopération dans le domaine fiscal1 a permis d’installer à l’échelle européenne un groupe de travail portant sur les taxes sur les boissons non alcoolisées. Ce groupe constitue un espace d’échanges d’informations et de bonnes pratiques pour l’ensemble des pays ayant mis en œuvre ou projetant la mise en œuvre de ce type de taxe.
 
 <!-- tableau id=p156-t220 pages=156-157 -->
-La fiscalité des boissons non alcooliques sucrées et édulcorées
+- **Titre** : La fiscalité des boissons non alcooliques sucrées et édulcorées
 
 | Taxe affectée* | Base légale | Dispositif technique | Affectataire(s) |
 | --- | --- | --- | --- |
@@ -3768,7 +3778,7 @@ A. TABAC
 l’OCDE
 
 <!-- tableau id=p160-t274 pages=160-161 -->
-(prévalence en %)
+- **Titre** : (prévalence en %)
 
 |  | 2000 | 2020 | Écart |
 | --- | --- | --- | --- |
@@ -4180,7 +4190,7 @@ Le tableau ci-après synthétise les principales méta-études relatives à l’
 Principales méta-études sur l’élasticité-prix de la demande de tabac dans
 
 <!-- tableau id=p177-t353 pages=177 -->
-les pays développés
+- **Titre** : les pays développés
 
 | Référence › Chaloupka Frank J., Warner Kenneth E., « The economics of smoking », in Handbook of Health Economics, volume 1, 2000, pages 1539-1627 https://fjc.people.uic.edu/Presentations/Papers/hand0623.pdf | Élasticité-prix › De -0,14 à -1,23 ; habituellement de -0,3 à -0,5 |
 | --- | --- |
@@ -4189,9 +4199,9 @@ les pays développés
 | International Agency for Research on Cancer, « Effectiveness of Tax and Price Policies for Tobacco Control », IARC Handbooks of Cancer Prevention, volume 14, 2011 https://www.nber.org/system/files/working_papers/w22296/w22296.pdf | -0,2 à -0,6 |
 | Banque Mondiale, Boîte à outils de l’économie de la fiscalité du tabac, mars 2018 https://documents1.worldbank.org/curated/en/926851541190614820/pdf/Economics-of-Tobacco-Taxation-Toolkit.pdf | -0,2 à -0,7, la plupart des estimations s’établissant autour de -0,4 |
 | Kohler A et al., « Cross-country and panel data estimates of the price elasticity of demand for cigarettes in Europe », British Medical Journal Open, 13(6), 16 juin 2023 https://bmjopen.bmj.com/content/13/6/e069970 | -0,4 |
-<!-- /tableau -->
 
-Source : Mecss du Sénat, d’après les sources indiquées
+- **Source** : Mecss du Sénat, d’après les sources indiquées
+<!-- /tableau -->
 
 [^1]: 1 Etilé F., Sharma A., « Do High Consumers of Sugar-Sweetened Beverages Respond Differently to Price Changes ? A Finite Mixture IV-Tobit Approach », Health Econ., septembre 2015 ; 24(9):1147-63. doi: 10.1002/hec.3157. Epub 2015 Feb 11. PMID : 25676493.
 
@@ -4201,16 +4211,16 @@ Source : Mecss du Sénat, d’après les sources indiquées
 Les études propres à la France suggèrent un résultat analogue. Cette élasticité a pu fortement varier d’une année à l’autre, avec en particulier une élasticité proche de -1 lors de la forte augmentation de fiscalité de 2003-2004.
 
 <!-- tableau id=p178-t181 pages=178 -->
-Principales études sur l’élasticité-prix de la demande de tabac en France
+- **Titre** : Principales études sur l’élasticité-prix de la demande de tabac en France
 
 | Référence | Élasticité-prix |
 | --- | --- |
 | Danielle Besson, « Consommation de tabac : la baisse s’est accentuée depuis 2003 », Insee Première n° 1110, décembre 2006 https://www.bnsp.insee.fr/ark:/12148/bc6p06zskkz.pdf | Jusqu’en 2002 : - 0,3 2003-2004 : environ - 1 |
 | › Fromentin Vincent, « L’impact de la taxation sur les ventes de cigarettes en France – Une approche économétrique », Revue économique 2015/3 (Vol. 66), Presses de Sciences Po, pages 601 à 614. https://www.cairn.info/revue-economique-2015-3-page-601.htm | 2000-2003 (fortes hausses de prix) : - 0,45 à court terme et - 0,47 à long terme 2004-2012 (hausses de prix moindres et plus espacées) : - 0,17 à court terme et - 0,2 à long terme |
 | › Hill Catherine, Legoupil Clémence, « Taxation et prix du tabac en France et conséquences sur la consommation », BEH 14-15, 29 mai 2018, p. 309 https://www.santepubliquefrance.fr/determinants-de-sante/tabac/documents/article/taxation-et-prix-du-tabac-en-france-et-consequences-sur-la-consommation | 1950-2015 : - 0,47 2000-2015 : - 0,41 |
-<!-- /tableau -->
 
-Source : Mecss du Sénat, d’après les sources indiquées
+- **Source** : Mecss du Sénat, d’après les sources indiquées
+<!-- /tableau -->
 
 ## 2. Principales estimations de l’élasticité-prix de la demande dans le cas de la consommation nocive d’alcool
 
@@ -4222,7 +4232,7 @@ Le tableau ci-après synthétise les principales méta-études relatives à l’
 Principales méta-études sur l’élasticité-prix de la demande d’alcool dans
 
 <!-- tableau id=p179-t132 pages=179 -->
-les pays développés
+- **Titre** : les pays développés
 
 | Référence | Élasticité-prix › Vin | Élasticité-prix › Bière | Élasticité-prix › Spiritueux |
 | --- | --- | --- | --- |
@@ -4233,10 +4243,9 @@ les pays développés
 | G. Emmanuel Guindon, Kevin Zhao, Tooba Fatima, Sophiya Garasia, Nicholas Quinn, N. Bruce Baskerville, Guillermo Paraje, « Prices, taxes and alcohol use: a systematic umbrella review », Addiction, n° 117, 2022, pp. 3004–3023 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9796894 / | - 0,6 | - 0,3 | - 0,65 |
 | OCDE, Rapport final sur le modèle international de simulation des politiques de lutte contre la consommation nocive d’alcool – résultats pour la France, mai 2021. https://www.oecd.org/health/Mod%C3%A8le-international-simulation-politiques-consommation-nocive-alcool-France-Mai2021.pdf | - 0,43 / - 0,65 | - 0,41/ - 0,62 | - 0,49/- 0,70 |
 
-* Selon le rapport d’expertise collective de l’Inserm Réduction des dommages associés à la consommation d’alcool (2021), « même si des controverses existent du fait de ses liens d’intérêt très marqués avec l’industrie de l’alcool (Nelson, 2016 ; Xuan et coll., 2016) puisqu’il travaille pour le IARD (Inter national Alliance for Responsible Drinking), un lobby alcoolier vantant les mérites de la consommation responsable d’alcool, ses travaux sont toujours inclus dans les méta-analyses établissant les élasticités prix de la demande d’alcool ».
+- **Note** : * Selon le rapport d’expertise collective de l’Inserm Réduction des dommages associés à la consommation d’alcool (2021), « même si des controverses existent du fait de ses liens d’intérêt très marqués avec l’industrie de l’alcool (Nelson, 2016 ; Xuan et coll., 2016) puisqu’il travaille pour le IARD (Inter national Alliance for Responsible Drinking), un lobby alcoolier vantant les mérites de la consommation responsable d’alcool, ses travaux sont toujours inclus dans les méta-analyses établissant les élasticités prix de la demande d’alcool ».
+- **Source** : Mecss du Sénat, d’après les sources indiquées
 <!-- /tableau -->
-
-Source : Mecss du Sénat, d’après les sources indiquées
 
 Selon le rapport d’expertise collective de l’Inserm Réduction des dommages associés à la consommation d’alcool (2021)1, « Au meilleur de notre connaissance, il n’existe pas d’estimation d’élasticité prix de la demande d’alcool en France ». De fait, les rares études concernant la France dont la Mecss du Sénat a connaissance sont anciennes, souvent étrangères (la France étant l’un des États étudiés) et donnent des résultats contradictoires.
 
@@ -4246,7 +4255,7 @@ Selon le rapport d’expertise collective de l’Inserm Réduction des dommages 
 <!-- entete-page: - 180 - -->
 
 <!-- tableau id=p180-t125 pages=180 -->
-Principales études sur l’élasticité-prix de la demande d’alcool en France
+- **Titre** : Principales études sur l’élasticité-prix de la demande d’alcool en France
 
 | Référence | Élasticité-prix › Vin | Élasticité-prix › Bière | Élasticité-prix › Spiritueux |
 | --- | --- | --- | --- |
@@ -4255,9 +4264,9 @@ Principales études sur l’élasticité-prix de la demande d’alcool en France
 | Saroja Selvanathan, Eliyathamby A. Selvanathan, The Demand for Alcohol, Tobacco and Marijuana: International Evidence, | - 0,05 à | - 0,06 à | - 0,06 à |
 | Routlege, 2005 | - 0,09 | - 0,08 | - 0,14 |
 | Nicolas Ruiz, Alain Trannoy, « Le caractère régressif des taxes indirectes : les enseignements d’un modèle de microsimulation », Economie et statistique, n°413, 2008, pp. 21-46 http://www.persee.fr/doc/estat_0336-1454_2008_num_413_1_7034 | Tabacs et alcools : - 0,522 |  |  |
-<!-- /tableau -->
 
-Source : Mecss du Sénat, d’après les sources indiquées
+- **Source** : Mecss du Sénat, d’après les sources indiquées
+<!-- /tableau -->
 
 ## 3. Principales estimations de l’élasticité-prix de la demande dans le cas des boissons sucrés et édulcorées
 
@@ -4266,7 +4275,7 @@ Dans le cas des boissons sucrées et édulcorées, il existe peu de méta-étude
 Principales méta-études et études sur l’élasticité-prix de la demande de
 
 <!-- tableau id=p180-t588 pages=180 -->
-boissons sucrées ou édulcorées dans les pays développés
+- **Titre** : boissons sucrées ou édulcorées dans les pays développés
 
 | Référence | Élasticité-prix |
 | --- | --- |
@@ -4295,15 +4304,15 @@ boissons sucrées ou édulcorées dans les pays développés
 Les méta-études relatives à l’élasticité-prix de la demande d’aliments sont également peu nombreuses. Les estimations sont habituellement entre    -  0,5 et - 0,6.
 
 <!-- tableau id=p181-t333 pages=181 -->
-Principales méta-études sur l’élasticité-prix de la demande des aliments
+- **Titre** : Principales méta-études sur l’élasticité-prix de la demande des aliments
 
 | Référence | Élasticité-prix |
 | --- | --- |
 | Fabienne Femenia, A meta-analysis of the price and income elasticities of food demand, Working Paper SMART – LERECO n° 19-03, avril 2019 | Généralement entre -0,5 et -0,6 |
 | › Tatiana Andreyeva, Keith Marple, Timothy E. Moore, et al., « Evaluation of Economic and Health Outcomes Associated With Food Taxes and Subsidies - A Systematic Review and Meta-analysis », Journal of the American Medical Association, 1er juin 2022 | Fruits et légumes : -0,59 pour les ventes mais -0,17 pour la consommation |
-<!-- /tableau -->
 
-Source : Mecss du Sénat, d’après les sources indiquées
+- **Source** : Mecss du Sénat, d’après les sources indiquées
+<!-- /tableau -->
 
 <!-- p. 183 -->
 <!-- entete-page: - 183 - -->
@@ -5798,7 +5807,7 @@ S’agissant des « interactions » avec l’industrie du tabac, elles ont consi
 # TABLEAU DE MISE EN ŒUVRE ET DE SUIVI DES PROPOSITIONS
 
 <!-- tableau id=p267-t181 pages=267-269 -->
-_______
+- **Titre** : _______
 
 | N° |  | Proposition |  | Acteurs concernés |  | Support |
 | --- | --- | --- | --- | --- | --- | --- |

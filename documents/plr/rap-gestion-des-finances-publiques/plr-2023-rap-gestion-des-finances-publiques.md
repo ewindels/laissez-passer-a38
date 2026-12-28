@@ -226,10 +226,8 @@ En déclinaison de la démarche interministérielle de contrôle de gestion port
 
 ##### OBJECTIF 1 : Renforcer la qualité de service aux usagers et l'efficience des réseaux du recouvrement fiscal
 
-##### Indicateur 1.1 : Coût de collecte des recettes douanières et fiscales
-
 <!-- tableau id=p010-t756 pages=10 -->
-Indicateur 1.1 : Coût de collecte des recettes douanières et fiscales
+- **Titre** : Indicateur 1.1 : Coût de collecte des recettes douanières et fiscales
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 Cible | 2023 Réalisation | Atteinte de la cible | 2024 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -253,10 +251,8 @@ Enfin, le ratio ainsi calculé est multiplié par 100 pour obtenir un coût de c
 
 Le coût de collecte des recettes douanières et fiscales est au niveau de sa cible pour 2023 à 0,67 €, pour 100 euros de recettes collectées, soit une amélioration par rapport à 2022. Cette évolution s’explique principalement par la diminution des coûts globaux de la DGFiP, alors que ses recettes sont constantes d’une année sur l’autre. En revanche, le résultat de la DGDDI se dégrade légèrement, passant de 0,54 € à 0,56 €. Cela s’explique par un effet retard des transferts d’emplois dans le cadre des transferts de fiscalité de la Douane vers la DGFiP. On constate ainsi une diminution immédiate des recettes recouvrées par la DGDDI, alors que ses coûts restent dans un premier temps constants.
 
-##### Indicateur 1.2 : Taux de réponse de la DGDDI et de la DGFiP aux demandes de rescrit dans les délais réglementaires
-
 <!-- tableau id=p011-t416 pages=11 -->
-Indicateur 1.2 : Taux de réponse de la DGDDI et de la DGFiP aux demandes de rescrit dans les délais réglementaires
+- **Titre** : Indicateur 1.2 : Taux de réponse de la DGDDI et de la DGFiP aux demandes de rescrit dans les délais réglementaires
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 Cible | 2023 Réalisation | Atteinte de la cible | 2024 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -291,7 +287,7 @@ assurer la qualité des prévisions présentées dans le projet de loi de financ
 ##### Indicateur 2.1 : Taux de déclaration et de recouvrement spontanés (civisme) (P156)
 
 <!-- tableau id=p012-t211 pages=12 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 Cible | 2023 Réalisation | Atteinte de la cible | 2024 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -461,7 +457,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | Total Prévision | 11 073 005 913 | 10 625 715 244 | 115 024 |
 | Total Exécution | 10 679 801 651 | 10 449 455 585 | 112 783 |
 
-* Répartition indicative par programme du plafond ministériel d’emplois
+- **Note** : * Répartition indicative par programme du plafond ministériel d’emplois
 <!-- /tableau -->
 
 <!-- p. 16 -->
@@ -676,7 +672,7 @@ Dans un contexte de hausse de l’activité (notamment en matière d’amendes, 
 #### 1.1 – Efficacité de la lutte contre la fraude fiscale
 
 <!-- tableau id=p023-t367 pages=23 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 Cible | 2023 Réalisation | Atteinte de la cible | 2024 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -755,7 +751,7 @@ L’objectif de taux de recouvrement de 69 % concernant « les droits et pénali
 #### 1.2 – Traitement des dépenses publiques
 
 <!-- tableau id=p025-t230 pages=25 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 Cible | 2023 Réalisation | Atteinte de la cible | 2024 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -781,7 +777,7 @@ Les centres de gestion financière (CGF) sont des services destinés à fluidifi
 #### 1.3 – Fiabilité des prévisions de dépenses fiscales
 
 <!-- tableau id=p025-t641 pages=25 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 Cible | 2023 Réalisation | Atteinte de la cible | 2024 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -816,7 +812,7 @@ En outre, cet indicateur a été supprimé à partir de 2024.
 #### 1.4 – Délais de production de la doctrine fiscale opposable à l'administration
 
 <!-- tableau id=p026-t338 pages=26 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 Cible | 2023 Réalisation | Atteinte de la cible | 2024 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -864,7 +860,7 @@ Le bon résultat de 2023 a été obtenu notamment par l’absence de loi de fina
 #### 2.1 – Proximité de l'administration, relation de confiance, rapidité et qualité de la transmission des informations aux usagers
 
 <!-- tableau id=p027-t359 pages=27 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 Cible | 2023 Réalisation | Atteinte de la cible | 2024 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1008,7 +1004,7 @@ Les usagers sont aussi sollicités pour exprimer leur avis concernant les applic
 #### 2.2 – Qualité des comptes publics
 
 <!-- tableau id=p030-t344 pages=30 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 Cible | 2023 Réalisation | Atteinte de la cible | 2024 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1037,7 +1033,7 @@ Le résultat national de l’indice de pilotage comptable (IPC) s’établit à 
 #### 2.3 – Délai de paiement des dépenses publiques
 
 <!-- tableau id=p031-t178 pages=31 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 Cible | 2023 Réalisation | Atteinte de la cible | 2024 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1077,7 +1073,7 @@ Pour ce qui concerne le secteur local, le délai de paiement par les comptables 
 #### 2.4 – Dématérialisation de l'offre de service aux usagers
 
 <!-- tableau id=p032-t178 pages=32 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 Cible | 2023 Réalisation | Atteinte de la cible | 2024 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1111,7 +1107,7 @@ Cet indicateur a été supprimé à compter du PAP 2024.
 #### 3.1 – Taux d'intervention et d'évolution de la productivité
 
 <!-- tableau id=p032-t709 pages=32 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 Cible | 2023 Réalisation | Atteinte de la cible | 2024 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1193,10 +1189,8 @@ Le taux annuel d’évolution de la productivité globale (sous-indicateur 3.1.3
 
 ##### 2023 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-##### 2023 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p035-t244 pages=35 lignes="Prévision LFI 2023|Consommation 2023" -->
-2023 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2023 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1225,10 +1219,8 @@ Le taux annuel d’évolution de la productivité globale (sous-indicateur 3.1.3
 | Total des AE consommées 6 687 415 695 1 189 958 648 183 148 428 1 242 870 |  |  |  |  |  | 8 061 765 641 |  |
 <!-- /tableau -->
 
-##### 2023 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p035-t612 pages=35-36 lignes="Prévision LFI 2023|Consommation 2023" -->
-2023 / CRÉDITS DE PAIEMENT
+- **Titre** : 2023 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1262,10 +1254,8 @@ Le taux annuel d’évolution de la productivité globale (sous-indicateur 3.1.3
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-##### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p036-t436 pages=36 lignes="Prévision LFI 2022|Consommation 2022" -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1294,10 +1284,8 @@ Le taux annuel d’évolution de la productivité globale (sous-indicateur 3.1.3
 <!-- p. 37 -->
 <!-- entete-page: PLR – RAP – Budget général / Budget annexe 37 -->
 
-##### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p037-t136 pages=37 lignes="Prévision LFI 2022|Consommation 2022" -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1323,10 +1311,8 @@ Le taux annuel d’évolution de la productivité globale (sous-indicateur 3.1.3
 | Total des CP consommés 6 616 920 957 931 734 480 98 907 254 545 939 |  |  |  |  |  |  | 7 648 108 630 |
 <!-- /tableau -->
 
-##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p037-t539 pages=37-38 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2022 | Autorisations d'engagement › Ouvertes en 2023 | Autorisations d'engagement › Consommées* en 2023 | Crédits de paiement › Consommés* en 2022 | Crédits de paiement › Ouverts en 2023 | Crédits de paiement › Consommés* en 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1349,16 +1335,14 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Ouvertures et annulations* hors titre 2 |  | \+49 615 064 |  |  | \+12 158 712 |  |
 | Total* | 7 727 634 024 | 8 276 803 642 | 8 061 765 641 | 7 648 108 630 | 7 975 812 988 | 7 870 464 019 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 38 -->
 <!-- entete-page: 38 PLR – RAP – Budget général / Budget annexe -->
 
-##### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p038-t299 pages=38 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d'engagement › Ouvertes en 2022 | Autorisations d'engagement › Prévues en LFI pour 2023 | Autorisations d'engagement › Ouvertes en 2023 | Crédits de paiement › Ouverts en 2022 | Crédits de paiement › Prévus en LFI pour 2023 | Crédits de paiement › Ouverts en 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1369,10 +1353,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-##### ARRÊTÉS DE RATTACHEMENT DE ADP
-
 <!-- tableau id=p038-t549 pages=38 -->
-ARRÊTÉS DE RATTACHEMENT DE ADP
+- **Titre** : ARRÊTÉS DE RATTACHEMENT DE ADP
 
 | Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1394,10 +1376,8 @@ ARRÊTÉS DE RATTACHEMENT DE ADP
 <!-- p. 39 -->
 <!-- entete-page: PLR – RAP – Budget général / Budget annexe 39 -->
 
-##### ARRÊTÉS DE RATTACHEMENT DE FDC
-
 <!-- tableau id=p039-t136 pages=39 -->
-ARRÊTÉS DE RATTACHEMENT DE FDC
+- **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
 
 | Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1407,10 +1387,8 @@ ARRÊTÉS DE RATTACHEMENT DE FDC
 | Total |  | 2 829 218 |  | 2 829 218 |  |  |  |  |
 <!-- /tableau -->
 
-##### ARRÊTÉS DE REPORT D'AENE
-
 <!-- tableau id=p039-t292 pages=39 -->
-ARRÊTÉS DE REPORT D'AENE
+- **Titre** : ARRÊTÉS DE REPORT D'AENE
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1418,10 +1396,8 @@ ARRÊTÉS DE REPORT D'AENE
 | Total |  | 63 098 636 |  |  |  |  |  |  |
 <!-- /tableau -->
 
-##### ARRÊTÉS DE REPORT DE FDC
-
 <!-- tableau id=p039-t420 pages=39 -->
-ARRÊTÉS DE REPORT DE FDC
+- **Titre** : ARRÊTÉS DE REPORT DE FDC
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1429,10 +1405,8 @@ ARRÊTÉS DE REPORT DE FDC
 | Total | 10 697 446 | 2 341 279 | 10 697 446 | 2 467 792 |  |  |  |  |
 <!-- /tableau -->
 
-##### ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
-
 <!-- tableau id=p039-t549 pages=39 -->
-ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
+- **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1440,10 +1414,8 @@ ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 | Total |  | 1 378 561 |  | 28 130 141 |  |  |  |  |
 <!-- /tableau -->
 
-##### DÉCRETS D'ANNULATION DE FDC OU DE ADP
-
 <!-- tableau id=p039-t678 pages=39 -->
-DÉCRETS D'ANNULATION DE FDC OU DE ADP
+- **Titre** : DÉCRETS D'ANNULATION DE FDC OU DE ADP
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1454,10 +1426,8 @@ DÉCRETS D'ANNULATION DE FDC OU DE ADP
 <!-- p. 40 -->
 <!-- entete-page: 40 PLR – RAP – Budget général / Budget annexe -->
 
-##### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p040-t136 pages=40 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1466,10 +1436,8 @@ DÉCRETS DE TRANSFERT
 | Total | 1 519 432 |  | 1 519 432 |  |  | 5 108 479 |  | 5 136 094 |
 <!-- /tableau -->
 
-##### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p040-t278 pages=40 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1479,10 +1447,8 @@ DÉCRETS DE VIREMENT
 | Total |  | 729 562 |  | 1 057 166 | 17 448 821 | 434 233 | 17 448 821 |  |
 <!-- /tableau -->
 
-##### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p040-t434 pages=40 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1490,10 +1456,8 @@ LOIS DE FINANCES RECTIFICATIVES
 | Total |  |  |  |  |  | 42 750 000 |  | 44 720 000 |
 <!-- /tableau -->
 
-##### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p040-t563 pages=40 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1517,10 +1481,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-##### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p041-t405 pages=41 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p041-t405 pages=41 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif 2022 | Chiffrage initial 2023 | Chiffrage actualisé 2023 |
 | --- | --- | --- | --- |
@@ -1537,10 +1500,8 @@ La dépense fiscale n° 110211 « Réduction d’impôt pour frais de comptabili
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p042-t254 pages=42 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1568,13 +1529,11 @@ La dépense fiscale n° 110211 « Réduction d’impôt pour frais de comptabili
 | Total des crédits consommés |  | 6 687 415 695 | 1 374 349 946 | 8 061 765 641 | 6 687 415 695 | 1 183 048 324 | 7 870 464 019 |
 | Crédits ouverts - crédits consommés |  | \+71 704 852 | \+143 333 149 | \+215 038 001 | \+71 704 852 | \+33 644 116 | \+105 348 969 |
 
-* hors FdC et AdP pour les montants de la LFI Total des autorisations de fongibilité asymétrique délivrées au programme : 54 867 769 €.
+- **Note** : * hors FdC et AdP pour les montants de la LFI Total des autorisations de fongibilité asymétrique délivrées au programme : 54 867 769 €.
 <!-- /tableau -->
 
-##### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p042-t682 pages=42 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1637,10 +1596,8 @@ L’arrêté du 09/12/2023 portant annulation de fonds de concours a minoré en 
 
 Les attributions de produits s’élèvent à 27,6 M€ en AE et en CP en HT2.
 
-##### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p044-t511 pages=44 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1663,10 +1620,9 @@ En 2023, le programme a bénéficié de deux mouvements de fongibilité asymétr
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-##### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p045-t272 pages=45 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p045-t272 pages=45 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Transferts de gestion 2022 (1) | Réalisation 2022 (2) | LFI + LFR 2023 (3) | Transferts de gestion 2023 (4) | Réalisation 2023 (5) | Écart à LFI + LFR 2023 (après transferts de gestion) (5 - (3 + 4)) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1677,7 +1633,9 @@ EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 | Total | \+4,83 | 93 025,00 | 93 597,00 | \+25,91 | 91 797,00 | -1 825,91 |
 <!-- /tableau -->
 
-<!-- tableau id=p045-t432 pages=45 unite="(en ETPT)" -->
+<!-- tableau id=p045-t432 pages=45 -->
+- **Unité** : (en ETPT)
+
 | Catégorie d'emplois | Mesures de périmètre en LFI (6) | Mesures de transfert en LFI (7) | Corrections techniques (8) | Impact des schémas d'emplois pour 2023 (5-4)-(2-1)-(6+7+8) | dont extension en année pleine du schéma d'emplois 2022 sur 2023 | dont impact du schéma d'emplois 2023 sur 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1024 – Catégorie A+ | 0,00 | \+1,00 | \+109,63 | -168,63 | -68,71 | -99,92 |
@@ -1716,10 +1674,9 @@ Entre 2022 et 2023, l’évolution de la consommation d’emplois à périmètre
 
 - la neutralisation des corrections techniques (44 ETPT) ces dernières étant liées essentiellement à une redistribution des effectifs entre catégories, les promotions inter-catégorielles n’étant pas identifiées dans le tableau de variation des effectifs, et à la variation du volume d’emploi des auxiliaires.
 
-##### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p046-t466 pages=46 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p046-t466 pages=46 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d'emploi | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois Réalisation | Schéma d'emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1732,10 +1689,8 @@ Entre 2022 et 2023, l’évolution de la consommation d’emplois à périmètre
 
 Pour l’année 2023, l’évolution des flux est retracée dans les tableaux ci-après :
 
-###### Sorties réalisées en 2023
-
 <!-- tableau id=p046-t646 pages=46 -->
-Sorties réalisées en 2023
+- **Titre** : Sorties réalisées en 2023
 
 | En ETP | Catégorie A+ | Catégorie A | Catégorie B | Catégorie C | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1756,10 +1711,8 @@ Le volume de départs constatés en 2023 est plus important que celui indiqué d
 
 - une réalisation 2023 des autres départs supérieure de +166 ETP à la prévision. Les autres départs correspondent à des réductions de quotités de travail, des départs en détachement d’agents du ministère, des départs réalisés dans le cadre d’une mobilité interne au ministère mais impliquant un changement de programme budgétaire, des départs en congé de longue durée (CLD), en congé de formation professionnelle, en congé parental et, enfin, en disponibilité. L’évolution à la hausse des « autres départs » s’explique par la forte croissance de la mobilité sortante. La DGFIP s’inscrit dans le cadre de la loi sur la mobilité et encourage la mobilité de ses agents dans leur parcours professionnel, ses personnels étant recherchés pour leur profil et leurs compétences.
 
-###### Entrées réalisées en 2023
-
 <!-- tableau id=p047-t348 pages=47 -->
-Entrées réalisées en 2023
+- **Titre** : Entrées réalisées en 2023
 
 | En ETP | Catégorie A+ | Catégorie A | Catégorie B | Catégorie C | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1780,10 +1733,9 @@ Les autres entrées, au nombre de 1 484 ETP pour 1 510 prévus, sont constituée
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-##### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p048-t192 pages=48 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p048-t192 pages=48 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | Prévision LFI | Réalisation | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2023 | dont extension en année pleine du schéma d'emplois 2022 sur 2023 | dont impact du schéma d'emplois 2023 sur 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1795,7 +1747,9 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 93 597,00 | 91 797,00 | \+129,20 | 0,00 | \+43,72 | -1 422,00 | -28,84 | -1 393,16 |
 <!-- /tableau -->
 
-<!-- tableau id=p048-t351 pages=48 unite="(en ETP)" -->
+<!-- tableau id=p048-t351 pages=48 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois Prévision PAP | ETP au 31/12/2023 Réalisation |
 | --- | --- | --- |
 | Administration centrale | \+132,00 | 2 509,00 |
@@ -1808,10 +1762,8 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
 La ligne « Autres » correspond aux directions et services dits « hors réseau » à savoir, les services à compétence nationale (notamment la DGE – Direction des Grandes Entreprises, la DPN - Direction des Projets Numériques, les directions interrégionales de services informatiques), les directions spécialisées (DIRCOFI – Direction de Contrôle Fiscal), les délégations interrégionales, les départements comptables ministériels (DCM), les personnels de l’école nationale des finances publiques ainsi que les stagiaires en formation, le service des retraites de l’État et les agents mis à disposition.
 
-##### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p048-t609 pages=48 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action ou de la sous-action | Prévision LFI ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -1841,10 +1793,8 @@ Le programme comprend 91 797 ETPT :
 
 - L’action n° 10 « Élaboration de la législation fiscale » comporte 200 ETPT qui correspondent à 0,22 % de l’ensemble des ETPT du programme.
 
-##### RECENSEMENT DU NOMBRE D'APPRENTIS
-
 <!-- tableau id=p049-t424 pages=49 -->
-RECENSEMENT DU NOMBRE D'APPRENTIS
+- **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
 
 | Nombre d’apprentis pour l’année scolaire 2022-2023 | Dépenses de titre 2 Coût total chargé (en M€) | Dépenses hors titre 2 Coût total (en M€) |
 | --- | --- | --- |
@@ -1855,10 +1805,8 @@ Nombre d’apprentis pour l’année scolaire 2022– 2023 : 478 Le montant du t
 
 Les trois principales filières d’emplois des apprentis sont la gestion fiscale, l’informatique et le secteur public local, même si d’autres familles de métiers sont également concernées, telles que les ressources humaines, la communication, la fonction comptable de l’État, le domaine.
 
-##### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p049-t639 pages=49 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios gestionnaires/ effectifs gérés | Ratios gestionnaires/ effectifs gérés | Effectifs gérés (inclus dans le plafond d’emplois) |
 | --- | --- | --- |
@@ -1904,10 +1852,8 @@ Périmètre retenu pour les effectifs gérés Le périmètre retenu intègre :
 | 94,97 % | 1,24 % | 2,06 % | 1,73 % |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p050-t696 pages=50-51 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | Exécution 2022 | Prévision LFI 2023 | Exécution 2023 |
 | --- | --- | --- | --- |
@@ -1931,10 +1877,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 La dépense relative à l’allocation d’aide au retour à l’emploi (ARE), s’élève à 9,6 M€ pour 1084 bénéficiaires.
 
-##### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p051-t334 pages=51 unite="(en millions d'euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p051-t334 pages=51 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |  |
 | --- | --- |
@@ -1999,10 +1944,8 @@ Le schéma d’emplois qui prévoyait une économie de −23,1 M€ en LFI s’�
 
 Au sein de ce poste, la rubrique « Prestations sociales » présente une hausse de +1,1 M€ par rapport à la LFI. L’augmentation plus forte que prévu des remboursements d’abonnements de transports en commun (+2,4 M€) (en lien avec la hausse du coût des abonnements de transport et au rehaussement à compter du 1er septembre 2023 du taux de remboursement de 50 à 75 %), l’EAP de la liquidation à compter du 1er novembre 2023 du forfait social (application non prévue d’une cotisation patronale de 8 % assise sur la dépense de financement de la protection sociale complémentaire des agents publics) pour +1,0 M€ et la hausse sur le forfait mobilité durable (+0,3 M€) sont partiellement compensées par une diminution de la dépense de capitaux décès (-1,1 M€), et par une augmentation moindre que prévue en LFI de l’allocation de retour à l’emploi (−1,4 M€) et par des économies sur diverses prestations sociales pour −0,1 M€. La rubrique « Autres » du poste « Autres variations des dépenses de personnel » affiche une économie de −22,3 M€ par rapport à la LFI. Cette variation est liée notamment à des fins de garanties indemnitaires (−6,5 M€), aux vacances d’emplois sur des missions transférées à la DGFiP dans le cadre de la LFI (−3,2 M€), à une baisse de l’indemnisation du télétravail (−1,3 M€), de la dépense de CLD (−1,0 M€) et une augmentation plus faible qu’attendue de la prime de précarité versée à certains contractuels (−0,8 M€), ainsi qu’à la redistribution de l’enveloppe de 8,5 M€ prévue en LFI pour financer l’accompagnement des transformations, sur différents postes de catégoriel ou d’éléments exceptionnels et à des économies de constatation (-1 M€) sur divers postes tels que l’indemnité dégressive.
 
-##### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p053-t419 pages=53 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2021,10 +1964,8 @@ Les écarts de coûts entre les données du PAP et du RAP, peu significatifs, pr
 <!-- p. 54 -->
 <!-- entete-page: 54 PLR – RAP – Budget général / Budget annexe -->
 
-##### MESURES CATÉGORIELLES
-
 <!-- tableau id=p054-t136 pages=54 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2023 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2110,7 +2051,7 @@ Dans le prolongement de la généralisation de la facture électronique entre le
 ##### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p056-t474 pages=56 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2020 et années précédentes › AE | 2020 et années précédentes › CP | 2021 Exécution › AE | 2021 Exécution › CP | 2022 Exécution › AE | 2022 Exécution › CP | 2023 Prévision › AE | 2023 Prévision › CP | 2023 Exécution › AE | 2023 Exécution › CP | 2024 Prévision PAP 2024 › AE | 2024 Prévision PAP 2024 › CP | 2025 et années suivantes › AE | 2025 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2120,7 +2061,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p056-t610 pages=56 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -2172,7 +2113,7 @@ Le Fichier des Comptes Bancaires et assimilés (FICOBA) permet de fournir aux pe
 ##### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p058-t152 pages=58 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2020 et années précédentes › AE | 2020 et années précédentes › CP | 2021 Exécution › AE | 2021 Exécution › CP | 2022 Exécution › AE | 2022 Exécution › CP | 2023 Prévision › AE | 2023 Prévision › CP | 2023 Exécution › AE | 2023 Exécution › CP | 2024 Prévision PAP 2024 › AE | 2024 Prévision PAP 2024 › CP | 2025 et années suivantes › AE | 2025 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2182,7 +2123,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p058-t288 pages=58 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -2217,7 +2158,7 @@ L’année 2023 s’accompagne de la stabilisation des nouvelles modalités de r
 ##### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p059-t323 pages=59 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2020 et années précédentes › AE | 2020 et années précédentes › CP | 2021 Exécution › AE | 2021 Exécution › CP | 2022 Exécution › AE | 2022 Exécution › CP | 2023 Prévision › AE | 2023 Prévision › CP | 2023 Exécution › AE | 2023 Exécution › CP | 2024 Prévision PAP 2024 › AE | 2024 Prévision PAP 2024 › CP | 2025 et années suivantes › AE | 2025 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2227,7 +2168,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p059-t459 pages=59 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -2259,7 +2200,7 @@ Fin 2022 et début 2023 de nouvelles fonctionnalités ont été déployées pour
 -la possibilité, pour les propriétaires de locaux, de réaliser leur déclaration foncière et/ou de taxes d’urbanisme, de suivre leurs obligations déclaratives et de répondre aux demandes de fiabilisation concernant des locaux existants ; - la modernisation de la surveillance et la mise à jour des propriétés bâties par les services fonciers de la DGFiP ; - la collecte, de manière facultative, auprès des propriétaires, des loyers des locaux d’habitation pratiqués, dans le cadre de la future révision des valeurs locatives ;
 
 <!-- tableau id=p060-t337 pages=60 -->
--la mise à disposition pour les agents de l’application GestODL permettant la consultation et la gestion de l’occupation et de la taxation.
+- **Titre** : -la mise à disposition pour les agents de l’application GestODL permettant la consultation et la gestion de l’occupation et de la taxation.
 
 | Année de lancement du projet | 2018 |
 | --- | --- |
@@ -2270,7 +2211,7 @@ Fin 2022 et début 2023 de nouvelles fonctionnalités ont été déployées pour
 ##### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p060-t427 pages=60 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2020 et années précédentes › AE | 2020 et années précédentes › CP | 2021 Exécution › AE | 2021 Exécution › CP | 2022 Exécution › AE | 2022 Exécution › CP | 2023 Prévision › AE | 2023 Prévision › CP | 2023 Exécution › AE | 2023 Exécution › CP | 2024 Prévision PAP 2024 › AE | 2024 Prévision PAP 2024 › CP | 2025 et années suivantes › AE | 2025 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2280,7 +2221,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p060-t563 pages=60 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -2311,7 +2252,7 @@ Le premier volet du projet permet de moderniser l’outil de gestion des implant
 ##### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p061-t395 pages=61 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2020 et années précédentes › AE | 2020 et années précédentes › CP | 2021 Exécution › AE | 2021 Exécution › CP | 2022 Exécution › AE | 2022 Exécution › CP | 2023 Prévision › AE | 2023 Prévision › CP | 2023 Exécution › AE | 2023 Exécution › CP | 2024 Prévision PAP 2024 › AE | 2024 Prévision PAP 2024 › CP | 2025 et années suivantes › AE | 2025 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2321,7 +2262,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p061-t531 pages=61 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -2349,7 +2290,7 @@ La réécriture iso-fonctionnelle de l’application PAY vise à assurer les obj
 La réécriture de cette application a débuté en 2015 et se poursuivra jusqu’en 2025.
 
 <!-- tableau id=p062-t275 pages=62 -->
-La gouvernance du projet PAYSAGE, conduite avec la DINUM depuis septembre 2016, contribue à la sécurisation de sa trajectoire et de son déploiement.
+- **Titre** : La gouvernance du projet PAYSAGE, conduite avec la DINUM depuis septembre 2016, contribue à la sécurisation de sa trajectoire et de son déploiement.
 
 | Année de lancement du projet | 2014 |
 | --- | --- |
@@ -2360,7 +2301,7 @@ La gouvernance du projet PAYSAGE, conduite avec la DINUM depuis septembre 2016, 
 ##### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p062-t364 pages=62 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2020 et années précédentes › AE | 2020 et années précédentes › CP | 2021 Exécution › AE | 2021 Exécution › CP | 2022 Exécution › AE | 2022 Exécution › CP | 2023 Prévision › AE | 2023 Prévision › CP | 2023 Exécution › AE | 2023 Exécution › CP | 2024 Prévision PAP 2024 › AE | 2024 Prévision PAP 2024 › CP | 2025 et années suivantes › AE | 2025 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2370,7 +2311,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p062-t500 pages=62 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -2411,7 +2352,7 @@ Ce projet permettra de moderniser et de simplifier les travaux de tous les acteu
 ##### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p063-t480 pages=63 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2020 et années précédentes › AE | 2020 et années précédentes › CP | 2021 Exécution › AE | 2021 Exécution › CP | 2022 Exécution › AE | 2022 Exécution › CP | 2023 Prévision › AE | 2023 Prévision › CP | 2023 Exécution › AE | 2023 Exécution › CP | 2024 Prévision PAP 2024 › AE | 2024 Prévision PAP 2024 › CP | 2025 et années suivantes › AE | 2025 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2421,7 +2362,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p063-t616 pages=63 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -2441,7 +2382,7 @@ La DGFiP a bénéficié d’un accompagnement de la DINUM au titre de l’articl
 Le projet ROCSP s’inscrit dans la réforme du recouvrement fiscal et social. Il vise à unifier progressivement le recouvrement forcé des différents types de créances de la sphère publique (impôts, amendes, condamnations pécuniaires, « recettes non fiscales », produits locaux, hospitaliers et cotisations sociales). L’ensemble des créances d’un même débiteur de la DGFiP seront, à terme, regroupées au sein d’un poste comptable unique par département, permettant ainsi la mise en place d’une politique globale des poursuites et la mise à disposition d’un interlocuteur unique pour les usagers.
 
 <!-- tableau id=p064-t413 pages=64 -->
-La première phase du projet vise le recouvrement forcé des créances des particuliers et des amendes et condamnations pécuniaires.
+- **Titre** : La première phase du projet vise le recouvrement forcé des créances des particuliers et des amendes et condamnations pécuniaires.
 
 | Année de lancement du projet | 2019 |
 | --- | --- |
@@ -2452,7 +2393,7 @@ La première phase du projet vise le recouvrement forcé des créances des parti
 ##### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p064-t502 pages=64 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2020 et années précédentes › AE | 2020 et années précédentes › CP | 2021 Exécution › AE | 2021 Exécution › CP | 2022 Exécution › AE | 2022 Exécution › CP | 2023 Prévision › AE | 2023 Prévision › CP | 2023 Exécution › AE | 2023 Exécution › CP | 2024 Prévision PAP 2024 › AE | 2024 Prévision PAP 2024 › CP | 2025 et années suivantes › AE | 2025 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2462,7 +2403,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p064-t638 pages=64 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -2486,10 +2427,8 @@ En raison de cette reconfiguration du projet, la durée est comprise entre 50 et
 <!-- p. 66 -->
 <!-- entete-page: 66 PLR – RAP – Budget général / Budget annexe -->
 
-##### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p066-t171 pages=66 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2023 |  | CP 2023 |
 | --- | --- | --- | --- |
@@ -2499,10 +2438,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2023 (E4 = E1 – E2 – E3) | 140 040 047 | dont CP consommés en 2023 sur engagements 2023 (P4) | 838 805 352 |
 <!-- /tableau -->
 
-##### RESTES À PAYER
-
 <!-- tableau id=p066-t405 pages=66 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2537,10 +2474,8 @@ Cette évolution s’explique :
 
 ### Justification par action
 
-#### ACTION 01 – Fiscalité des grandes entreprises
-
 <!-- tableau id=p068-t208 pages=68 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 01 – Fiscalité des grandes entreprises
+- **Titre** : ACTION 01 – Fiscalité des grandes entreprises
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2548,10 +2483,8 @@ ACTION 01 – Fiscalité des grandes entreprises
 | + | Réalisation | 116 731 025 | 3 884 611 | 120 615 636 | 116 731 025 | 8 496 043 | 125 227 068 |
 <!-- /tableau -->
 
-##### EFFECTIFS
-
 <!-- tableau id=p068-t330 pages=68 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  | Prévision en ETPT | Réalisation en ETPT |
 | --- | --- | --- |
@@ -2571,7 +2504,7 @@ Les effectifs affectés à l’action n° 01 « Fiscalité des grandes entrepris
 Ainsi, par rapport au RAP 2022, les effectifs de l’action 01 augmentent de 70 ETPT (1 273 au RAP 2022), soit de +5,5 %. Cette hausse s’explique par plusieurs facteurs. Elle découle pour partie du renfort des services centraux et des Directions nationales spécialisées au titre de la transformation numérique et du renforcement de son pilotage. A l’instar du dernier RAP, des ETP en provenance de la DGDDI sont transférés à la DGFiP dans le cadre de la prise en charge par cette dernière des missions fiscales et en particulier au profit des services centraux et des Directions nationales spécialisées (DNS). Enfin, cette augmentation est également favorisée par le renforcement des effectifs dédiés à la lutte contre la fraude.
 
 <!-- tableau id=p068-t655 pages=68 -->
-Ainsi, les effectifs de l’action n° 01 « Fiscalité des grandes entreprises » se répartissent de la manière suivante :
+- **Titre** : Ainsi, les effectifs de l’action n° 01 « Fiscalité des grandes entreprises » se répartissent de la manière suivante :
 
 |  |  |
 | --- | --- |
@@ -2585,10 +2518,8 @@ Ainsi, les effectifs de l’action n° 01 « Fiscalité des grandes entreprises 
 <!-- p. 69 -->
 <!-- entete-page: PLR – RAP – Budget général / Budget annexe 69 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p069-t157 pages=69 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2620,7 +2551,7 @@ Ces dépenses permettent la mise en conformité du restaurant administratif de S
 ##### COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p069-t656 pages=69 -->
-Les flux d’activité caractéristiques de l’action n° 01 « Fiscalité des grandes entreprises » sont les suivants :
+- **Titre** : Les flux d’activité caractéristiques de l’action n° 01 « Fiscalité des grandes entreprises » sont les suivants :
 
 | Périmètre DGE | 2022 | 2023 | Évolution |
 | --- | --- | --- | --- |
@@ -2634,7 +2565,7 @@ L’augmentation entre 2022 et 2023 du nombre des établissements recensés par 
 <!-- entete-page: 70 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p070-t140 pages=70 -->
-Évolution du coût direct (en €) de gestion d’un dossier d’une grande entreprise :
+- **Titre** : Évolution du coût direct (en €) de gestion d’un dossier d’une grande entreprise :
 
 | 2022 | 2023 | Évolution |
 | --- | --- | --- |
@@ -2645,10 +2576,8 @@ Le coût direct de gestion d’un dossier d’une grande entreprise est constitu
 
 Le calcul de ce coût englobe l’ensemble des effectifs de l’action 01 rattachés en JPE aux fonctions d’assiette, de contentieux et de recouvrement, à l’exclusion du contrôle fiscal et des missions foncières, soit ceux de la DGE ainsi qu’une quote-part de ceux des ESI et de la Centrale œuvrant aux applications permettant la gestion de l’assiette et du recouvrement des grandes entreprises. Le ratio se base sur un nombre d’établissements, ce qui permet une meilleure comparabilité avec le ratio présenté pour l’action 02 (coût direct de gestion d’un dossier d’une PME).
 
-#### ACTION 02 – Fiscalité des PME
-
 <!-- tableau id=p070-t494 pages=70 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 02 – Fiscalité des PME
+- **Titre** : ACTION 02 – Fiscalité des PME
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2656,10 +2585,8 @@ ACTION 02 – Fiscalité des PME
 | + | Réalisation | 1 453 378 254 | 105 120 580 | 1 558 498 833 | 1 453 378 254 | 89 816 186 | 1 543 194 440 |
 <!-- /tableau -->
 
-##### EFFECTIFS
-
 <!-- tableau id=p070-t616 pages=70 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  | Prévision en ETPT | Réalisation en ETPT |
 | --- | --- | --- |
@@ -2682,7 +2609,7 @@ Les effectifs consacrés à l’action n° 02 « Fiscalité des PME » correspon
 Pour 2023, les effectifs déclarés pour l’action 02 augmentent de 102 ETPT, soit 0,5 % par rapport au RAP 2022 (18 740 ETPT). Cette hausse est pour partie liée au transfert d’emplois au profit de la DGFiP dans le cadre du transfert de la gestion des taxes douanières. La hausse des effectifs de l’action 02 est plus significative pour la sous-action « contrôle fiscal » dû au renforcement de la mission par des redéploiements internes (DIRCOFI, BCR, BDV, PCRP, brigades de lutte contre la fraude...) ou la création d’un accompagnement fiscal des entreprises. La sous-action « mission foncière » augmente également du fait du renfort de certains services.
 
 <!-- tableau id=p071-t281 pages=71 -->
-Les effectifs de l’action n° 02 « Fiscalité des PME » se décomposent de la manière suivante :
+- **Titre** : Les effectifs de l’action n° 02 « Fiscalité des PME » se décomposent de la manière suivante :
 
 |  |  |
 | --- | --- |
@@ -2693,10 +2620,8 @@ Les effectifs de l’action n° 02 « Fiscalité des PME » se décomposent de l
 | Missions foncières | 683 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p071-t419 pages=71 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2765,7 +2690,7 @@ Il s’est agi de poursuivre la modernisation de l’application MEDOC - qui ass
 ##### COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p073-t176 pages=73 -->
-Les flux d’activité caractéristiques de l’action n° 02 « Fiscalité des PME » sont les suivants : Imposition sur les bénéfices (hors périmètre DGE) :
+- **Titre** : Les flux d’activité caractéristiques de l’action n° 02 « Fiscalité des PME » sont les suivants : Imposition sur les bénéfices (hors périmètre DGE) :
 
 | en milliers | 2022 | 2023 |
 | --- | --- | --- |
@@ -2780,7 +2705,7 @@ BIC/IS : bénéfices industriels et commerciaux/impôt sur les sociétés
 BNC : bénéfices non commerciaux
 
 <!-- tableau id=p073-t306 pages=73 -->
-BA : bénéfices agricoles Imposition à la TVA (hors périmètre DGE) :
+- **Titre** : BA : bénéfices agricoles Imposition à la TVA (hors périmètre DGE) :
 
 | en milliers | 2022 | 2023 |
 | --- | --- | --- |
@@ -2792,7 +2717,7 @@ BA : bénéfices agricoles Imposition à la TVA (hors périmètre DGE) :
 <!-- /tableau -->
 
 <!-- tableau id=p073-t439 pages=73 -->
-Flux d’activité des centres de contact des professionnels
+- **Titre** : Flux d’activité des centres de contact des professionnels
 
 | en milliers | 2022 | 2023 |
 | --- | --- | --- |
@@ -2814,10 +2739,8 @@ Le coût direct de gestion d’un dossier PME prend en compte l’ensemble des e
 <!-- p. 74 -->
 <!-- entete-page: 74 PLR – RAP – Budget général / Budget annexe -->
 
-#### ACTION 03 – Fiscalité des particuliers et fiscalité directe locale
-
 <!-- tableau id=p074-t167 pages=74 -->
-ACTION 03 – Fiscalité des particuliers et fiscalité directe locale
+- **Titre** : ACTION 03 – Fiscalité des particuliers et fiscalité directe locale
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2825,10 +2748,8 @@ ACTION 03 – Fiscalité des particuliers et fiscalité directe locale
 | directe locale | 1 914 255 134 | 131 571 614 | 2 045 826 748 | 1 914 255 134 | 119 494 833 | 2 033 749 967 |
 <!-- /tableau -->
 
-##### EFFECTIFS
-
 <!-- tableau id=p074-t289 pages=74 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  | Prévision en ETPT | Réalisation en ETPT |
 | --- | --- | --- |
@@ -2856,7 +2777,7 @@ Les effectifs affectés à l’action n° 03 « Fiscalité des particuliers et f
 Par rapport au RAP 2022, les effectifs de l’action 03 diminuent de 1 243 ETPT (29 252 ETPT en 2022), soit de -4,2 %. Cette évolution est plus significative pour les sous-actions « assiette », « contentieux » et « recouvrement » en raison des différentes réformes mises en œuvre générant des gains de productivité au sein des SIP (suppression de la Contribution à l’Audiovisuel Public et de la TH sur les résidences principales). En revanche, les sous-actions du « contrôle fiscal » et de la « mission foncière » suivent, pour les mêmes raisons (transferts d’emplois au profit de la DGFiP et renforcement des missions de contrôle fiscal et foncières), la même tendance que l’action 02.
 
 <!-- tableau id=p074-t693 pages=74 -->
-Les ETPT de l’action n° 03 « Fiscalité des particuliers et fiscalité directe locale » se décomposent comme suit :
+- **Titre** : Les ETPT de l’action n° 03 « Fiscalité des particuliers et fiscalité directe locale » se décomposent comme suit :
 
 |  |  |
 | --- | --- |
@@ -2870,10 +2791,8 @@ Les ETPT de l’action n° 03 « Fiscalité des particuliers et fiscalité direc
 <!-- p. 75 -->
 <!-- entete-page: PLR – RAP – Budget général / Budget annexe 75 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p075-t152 pages=75 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2933,7 +2852,7 @@ Ces dépenses, supérieures de 7,6 M€ en AE et 1,7 M€ en CP à la prévision
 ##### COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p076-t410 pages=76 -->
-Les flux d’activité significatifs de la fiscalité des particuliers sont les suivants :
+- **Titre** : Les flux d’activité significatifs de la fiscalité des particuliers sont les suivants :
 
 | en milliers | 2022 | 2023 |
 | --- | --- | --- |
@@ -2948,7 +2867,7 @@ Les flux d’activité significatifs de la fiscalité des particuliers sont les 
 3 IR (+9,7 %), s’expliquant par une forte hausse du montant pris en charge pour le solde en 2023. TF (+3 %) en raison de l’augmentation du montant des prises en charges pour la TF. TH (-56,2 %) suite à la suppression de la contribution audiovisuel public en 2022.
 
 <!-- tableau id=p076-t642 pages=76 -->
-Flux d’activité des centres de contact des particuliers
+- **Titre** : Flux d’activité des centres de contact des particuliers
 
 | en milliers | 2022 | 2023 |
 | --- | --- | --- |
@@ -2959,7 +2878,7 @@ Flux d’activité des centres de contact des particuliers
 Le nombre d’appels augmente particulièrement en lien avec la campagne GMBI.
 
 <!-- tableau id=p076-t753 pages=76 -->
-Évolution du coût direct (en €) de gestion d’un foyer fiscal :
+- **Titre** : Évolution du coût direct (en €) de gestion d’un foyer fiscal :
 
 | 2022 | 2023 | Évolution |
 | --- | --- | --- |
@@ -2971,10 +2890,8 @@ Le nombre d’appels augmente particulièrement en lien avec la campagne GMBI.
 
 Le coût de gestion d’un foyer fiscal représente le rapport entre les dépenses directes associées à l’ensemble des effectifs de la DGFiP exerçant des activités d’assiette, de contentieux et de recouvrement sur les impôts des usagers particuliers – y compris ceux des services informatiques –, et le nombre de foyers fiscaux. Les dépenses directes correspondent aux dépenses de personnel (hors contribution au CAS pensions), de fonctionnement et d’équipement. Le coût direct de gestion d’un foyer fiscal baisse de 8 % entre 2022 et 2023, en raison de la baisse de -6 % des dépenses T2/HT2 engagées par la DGFiP conjuguée à une augmentation de +1,1 % du nombre de foyers fiscaux.
 
-#### ACTION 05 – Gestion financière de l'État hors fiscalité
-
 <!-- tableau id=p077-t309 pages=77 -->
-ACTION 05 – Gestion financière de l'État hors fiscalité
+- **Titre** : ACTION 05 – Gestion financière de l'État hors fiscalité
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2982,10 +2899,8 @@ ACTION 05 – Gestion financière de l'État hors fiscalité
 | fiscalité | 863 995 616 | 28 734 330 | 892 729 946 | 863 995 616 | 25 283 555 | 889 279 171 |
 <!-- /tableau -->
 
-##### EFFECTIFS
-
 <!-- tableau id=p077-t430 pages=77 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  | Prévision en ETPT | Réalisation en ETPT |
 | --- | --- | --- |
@@ -3032,7 +2947,7 @@ Cette tendance s’explique par le renforcement de certains métiers :
 - afin de répondre aux besoins prioritaires définis par la DGFiP, les missions de suivi des entreprises en difficulté et du domaine ont été renforcées.
 
 <!-- tableau id=p078-t346 pages=78 -->
-La répartition par métier des ETPT de l’action n° 05 est la suivante :
+- **Titre** : La répartition par métier des ETPT de l’action n° 05 est la suivante :
 
 |  | ETPT |
 | --- | --- |
@@ -3048,10 +2963,8 @@ La répartition par métier des ETPT de l’action n° 05 est la suivante :
 | Activités domaniales | 1 492 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p078-t567 pages=78 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -3112,7 +3025,7 @@ Cette exécution, supérieure à la prévision en AE (5,5 M€ contre 3,1 M€),
 ##### COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p080-t163 pages=80 -->
-Les flux d’activité significatifs de l’action n° 05 sont les suivants :
+- **Titre** : Les flux d’activité significatifs de l’action n° 05 sont les suivants :
 
 | en milliers | 2022 | 2023 |
 | --- | --- | --- |
@@ -3127,7 +3040,7 @@ Les flux d’activité significatifs de l’action n° 05 sont les suivants :
 (2) La baisse de 11 % est liée à l’impact cumulé de la baisse du volume de titres de taxe d’aménagement, de la redevance d’archéologie préventive et d’indus du fonds de solidarité.
 
 <!-- tableau id=p080-t380 pages=80 -->
-En ce qui concerne plus particulièrement la Direction de l’Immobilier de l’État, les flux suivants sont retenus pour caractériser leur activité :
+- **Titre** : En ce qui concerne plus particulièrement la Direction de l’Immobilier de l’État, les flux suivants sont retenus pour caractériser leur activité :
 
 | Domaine immobilier de l’État : | 2022 | 2023 |
 | --- | --- | --- |
@@ -3155,7 +3068,7 @@ En ce qui concerne plus particulièrement la Direction de l’Immobilier de l’
 (1) Données mises à jour.
 
 <!-- tableau id=p080-t642 pages=80 -->
-Évolution du coût direct (en €) unitaire du visa et du paiement des dépenses de l’État après ordonnancement :
+- **Titre** : Évolution du coût direct (en €) unitaire du visa et du paiement des dépenses de l’État après ordonnancement :
 
 | 2022 | 2023 | Évolution |
 | --- | --- | --- |
@@ -3169,10 +3082,8 @@ Ce coût est en augmentation par rapport à 2022 suite à une hausse des dépens
 <!-- p. 81 -->
 <!-- entete-page: PLR – RAP – Budget général / Budget annexe 81 -->
 
-#### ACTION 06 – Gestion des pensions
-
 <!-- tableau id=p081-t167 pages=81 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 06 – Gestion des pensions
+- **Titre** : ACTION 06 – Gestion des pensions
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3180,10 +3091,8 @@ ACTION 06 – Gestion des pensions
 | + | Réalisation | 80 726 566 | 11 046 946 | 91 773 512 | 80 726 566 | 8 922 513 | 89 649 079 |
 <!-- /tableau -->
 
-##### EFFECTIFS
-
 <!-- tableau id=p081-t289 pages=81 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  | Prévision en ETPT | Réalisation en ETPT |
 | --- | --- | --- |
@@ -3205,7 +3114,7 @@ Les effectifs de l’action n° 06 « Gestion des pensions » ont pour missions 
 Ils correspondent aux effectifs du service des retraites de l’État (SRE), de services des directions participant à la gestion des pensions par les centres de gestion des retraites et à une part des services de la DSFiPE, des services informatiques et des services centraux. En comparaison avec 2023, les ETPT de l’action 06 augmentent de 30 ETPT (1 097 en RAP 2022), soit de +2,7 %. Cette hausse concerne principalement les centres de gestion des pensions et en particulier celui rattaché à la DSFIPE, dont les effectifs du CGR ne pouvaient jusqu’alors être ventilés et identifiés sur cette mission dans le cadre du recensement fonctionnel réalisé chaque année.
 
 <!-- tableau id=p081-t597 pages=81 -->
-Les ETPT de l’action n° 06 « Gestion des pensions » se répartissent de la manière suivante :
+- **Titre** : Les ETPT de l’action n° 06 « Gestion des pensions » se répartissent de la manière suivante :
 
 |  | ETPT |
 | --- | --- |
@@ -3216,10 +3125,8 @@ Les ETPT de l’action n° 06 « Gestion des pensions » se répartissent de la 
 <!-- p. 82 -->
 <!-- entete-page: 82 PLR – RAP – Budget général / Budget annexe -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p082-t152 pages=82 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -3274,7 +3181,7 @@ Non budgétées en LFI 2023, ces dépenses correspondent à la facturation émis
 ##### COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p083-t404 pages=83 -->
-Les flux d’activité caractéristiques de l’action n° 06 « Gestion des pensions » sont les suivants :
+- **Titre** : Les flux d’activité caractéristiques de l’action n° 06 « Gestion des pensions » sont les suivants :
 
 | en milliers | 2022 | 2023 |
 | --- | --- | --- |
@@ -3284,10 +3191,8 @@ Les flux d’activité caractéristiques de l’action n° 06 « Gestion des pen
 | Nombre moyen total de dossiers | 3 524 | 3 474 |
 <!-- /tableau -->
 
-#### ACTION 07 – Gestion financière du secteur public local hors fiscalité
-
 <!-- tableau id=p083-t581 pages=83 -->
-ACTION 07 – Gestion financière du secteur public local hors fiscalité
+- **Titre** : ACTION 07 – Gestion financière du secteur public local hors fiscalité
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3295,10 +3200,8 @@ ACTION 07 – Gestion financière du secteur public local hors fiscalité
 | local hors fiscalité | 1 252 923 628 | 40 126 200 | 1 293 049 828 | 1 252 923 628 | 39 735 384 | 1 292 659 012 |
 <!-- /tableau -->
 
-##### EFFECTIFS
-
 <!-- tableau id=p083-t702 pages=83 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  | Prévision en ETPT | Réalisation en ETPT |
 | --- | --- | --- |
@@ -3319,7 +3222,7 @@ Les effectifs affectés à l’action n° 07 « Gestion financière du secteur p
 Par rapport au RAP 2022, les effectifs de l’action 07 diminuent de 127 ETPT, soit -0,7 % (17 922 ETPT en RAP 2022). La hausse de la sous-action « Conseil » est corrélée à la baisse des sous-actions « Produits » et « Dépenses ». En effet, la réorganisation de la sphère publique locale a conduit au renfort par redéploiement en emplois des trésoreries SPL vers les SGC et les services de direction.
 
 <!-- tableau id=p084-t296 pages=84 -->
-En 2023, la répartition des ETPT par métier propre à cette action est la suivante :
+- **Titre** : En 2023, la répartition des ETPT par métier propre à cette action est la suivante :
 
 |  | ETPT |
 | --- | --- |
@@ -3329,10 +3232,8 @@ En 2023, la répartition des ETPT par métier propre à cette action est la suiv
 | Prestations d’expertise et d’appui au secteur public local | 2 248 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p084-t435 pages=84 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -3370,10 +3271,8 @@ Ces crédits proviennent du produit de la rémunération de services rendus au t
 
 Ces dépenses correspondent à des prestations pour les projets Hélios et SLAM (système des liquidations des avances mensuelles aux collectivités locales).
 
-##### COÛTS SYNTHÉTIQUES
-
 <!-- tableau id=p085-t425 pages=85 -->
-COÛTS SYNTHÉTIQUES
+- **Titre** : COÛTS SYNTHÉTIQUES
 
 | en milliers | 2022 | 2023 |
 | --- | --- | --- |
@@ -3385,7 +3284,7 @@ COÛTS SYNTHÉTIQUES
 Une augmentation significative du nombre de payes EPS/ESMS (+25 %) est à noter. Cette augmentation est à mettre en regard d’une modification du suivi budgétaire du régime indemnitaire des agents de la fonction publique hospitalière. En examinant un échantillon de payes, il est relevé une modification de la ventilation des comptes nature de racine 63 ou 64. Cela étant, si le nombre de mandats augmente fortement, le montant total correspondant augmente très peu (+0,8 % pour l’échantillon).
 
 <!-- tableau id=p085-t600 pages=85 -->
-Évolution du coût direct unitaire (en €) du contrôle et du paiement des dépenses du secteur public local :
+- **Titre** : Évolution du coût direct unitaire (en €) du contrôle et du paiement des dépenses du secteur public local :
 
 | 2022 | 2023 | Évolution |
 | --- | --- | --- |
@@ -3397,10 +3296,8 @@ Le coût moyen du contrôle et du paiement d’une dépense du secteur public lo
 <!-- p. 86 -->
 <!-- entete-page: 86 PLR – RAP – Budget général / Budget annexe -->
 
-#### ACTION 08 – Gestion des fonds déposés
-
 <!-- tableau id=p086-t167 pages=86 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 08 – Gestion des fonds déposés
+- **Titre** : ACTION 08 – Gestion des fonds déposés
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3408,10 +3305,8 @@ ACTION 08 – Gestion des fonds déposés
 | + | Réalisation | 57 051 501 | 2 199 208 | 59 250 709 | 57 051 501 | 2 053 562 | 59 105 064 |
 <!-- /tableau -->
 
-##### EFFECTIFS
-
 <!-- tableau id=p086-t289 pages=86 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 |  | Prévision en ETPT | Réalisation en ETPT |
 | --- | --- | --- |
@@ -3429,7 +3324,7 @@ L’action n° 08 « Gestion des fonds déposés » est articulée autour de deu
 - gestionnaire de comptes de dépôts de fonds au Trésor (DFT), (collectivités locales, établissements publics nationaux et locaux, régisseurs d’État ou du secteur public local). Ces missions sont principalement exercées dans les DR/DFiP, les ESI, les trésoreries, les services de gestion comptable (SGC), ainsi qu’en administration centrale.
 
 <!-- tableau id=p086-t520 pages=86 -->
-Les effectifs de l’action 08 augmentent de 34 ETPT, soit +4,1 %, entre 2022 et 2023 (826 ETPT en RAP 2022). Le partage des effectifs entre les deux activités de l’action n° 08 est le suivant :
+- **Titre** : Les effectifs de l’action 08 augmentent de 34 ETPT, soit +4,1 %, entre 2022 et 2023 (826 ETPT en RAP 2022). Le partage des effectifs entre les deux activités de l’action n° 08 est le suivant :
 
 |  | ETPT |
 | --- | --- |
@@ -3437,10 +3332,8 @@ Les effectifs de l’action 08 augmentent de 34 ETPT, soit +4,1 %, entre 2022 et
 | Activités de dépôts de fonds au Trésor (DFT) | 556 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p086-t647 pages=86-87 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -3469,7 +3362,7 @@ Ces crédits proviennent de la rémunération des services rendus par la DGFiP a
 ##### COÛTS SYNTHÉTIQUES
 
 <!-- tableau id=p087-t416 pages=87 -->
-Les flux d’activité caractéristiques de l’action n° 08 sont les suivants :
+- **Titre** : Les flux d’activité caractéristiques de l’action n° 08 sont les suivants :
 
 |  | 2022 | 2023 |
 | --- | --- | --- |
@@ -3481,10 +3374,8 @@ Le nombre de comptes à vue des clientèles CDC augmente de +27,4 % sur la péri
 
 A l’instar des exercices précédents, l’augmentation du nombre de compte DFT tenus par les services de la DGFiP se poursuit en 2023, avec une hausse de 4,4 %. Elle résulte principalement des régies du SPL pour lesquelles l’ouverture d’un compte DFT permet l’optimisation du fonctionnement et facilite le recours à des moyens modernes de paiement.
 
-#### ACTION 09 – Soutien
-
 <!-- tableau id=p087-t643 pages=87 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 09 – Soutien
+- **Titre** : ACTION 09 – Soutien
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3492,10 +3383,8 @@ ACTION 09 – Soutien
 | + | Réalisation | 929 835 938 | 1 050 964 782 | 1 980 800 720 | 929 835 938 | 888 561 432 | 1 818 397 370 |
 <!-- /tableau -->
 
-##### EFFECTIFS
-
 <!-- tableau id=p087-t765 pages=87-88 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 | Catégorie | Prévision | Réalisation en ETPT |
 | --- | --- | --- |
@@ -3513,10 +3402,8 @@ Les effectifs affectés à l’action « Soutien » comprennent : les personnels
 
 Les effectifs de l’action 09 baissent de 1 350 ETPT entre 2022 et 2023, soit de 10,8 % (12 464 ETPT en RAP 2022). Cette évolution est corrélative au redéploiement de près de 900 emplois pour répondre aux besoins prioritaires définis par la DGFIP : accélérer la transformation numérique ; renforcer certains métiers comme la lutte contre la fraude, l’accompagnement fiscal des entreprises, le recouvrement des amendes, la publicité foncière, soutenir des directions dans l’exercice de certaines missions fragiles comme le suivi des entreprises en difficultés, la fiscalité directe locale, les dépôts de fonds au trésor et les domaines. Par ailleurs, la ventilation plus fine des fonctions de paye dans les directions, qui abonde l’action 5, et de pensions dans la DSFiPE, qui augmente le nombre d’ ETPT de l’action 6, contribue aussi à cette baisse.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p088-t456 pages=88 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -3665,10 +3552,8 @@ Plusieurs projets immobiliers ont, par ailleurs, été conduits afin de poursuiv
 
 Ces dépenses correspondent pour partie au remboursement de dépenses supportées par l’Institut national de l’information géographie et forestière au titre d’une convention signée avec la DGFiP en 2018, sur la base des prestations réalisées.
 
-#### ACTION 10 – Élaboration de la législation fiscale
-
 <!-- tableau id=p092-t441 pages=92 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 10 – Élaboration de la législation fiscale
+- **Titre** : ACTION 10 – Élaboration de la législation fiscale
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3676,10 +3561,8 @@ ACTION 10 – Élaboration de la législation fiscale
 | + | Réalisation | 18 518 033 | 701 674 | 19 219 708 | 18 518 033 | 684 815 | 19 202 848 |
 <!-- /tableau -->
 
-##### EFFECTIFS
-
 <!-- tableau id=p092-t562 pages=92 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 | Catégorie | Prévision | Réalisation en ETPT |
 | --- | --- | --- |
@@ -3695,10 +3578,8 @@ Les effectifs de l’action 10 comprennent uniquement les emplois de la Directio
 <!-- p. 93 -->
 <!-- entete-page: PLR – RAP – Budget général / Budget annexe 93 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p093-t157 pages=93 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -3732,10 +3613,8 @@ Au niveau de l’UE, la DGFIP a participé activement aux groupes de travail ain
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p094-t199 pages=94 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3743,9 +3622,9 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 | › Transferts |  | 71 242 |  |  |  | 10 185 |
 | Total |  | 71 242 |  |  |  | 10 185 |
 | Total des transferts |  | 71 242 |  |  |  | 10 185 |
-<!-- /tableau -->
 
-Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023, leur réalisation 2022 est sans objet.
+- **Note** : les subventions d'investissement sont introduites par la LOLF au PAP 2023, leur réalisation 2022 est sans objet.
+<!-- /tableau -->
 
 Dans le cadre de la convention financière du 2 juillet 2018 régissant les relations entre l’IGN et le Ministère de l’action et des comptes publics et relative à la constitution de la représentation parcellaire cadastrale unique (RPCU), la DGFiP s’est engagée à rembourser à l’IGN une partie des sommes acquittées par ce dernier au titre des dépenses fixées dans le contrat (fourniture et développement des outils logiciels, développement de nouvelles fonctionnalités...). En 2023, ces dépenses se sont élevées pour le programme 156 à 10 185 € en CP.
 
@@ -3892,7 +3771,7 @@ c) L’amélioration de l’efficience des fonctions support, en poursuivant le 
 #### 1.1 – Qualité des objectifs, des indicateurs et de la JPE des programmes du budget de l'Etat
 
 <!-- tableau id=p099-t339 pages=99 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 Cible | 2023 Réalisation | Atteinte de la cible | 2024 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3927,7 +3806,7 @@ Les résultats de 2023 sont l’ensemble des résultats analysés avant le 29 f�
 #### 1.2 – Taux de satisfaction des commanditaires/clients
 
 <!-- tableau id=p100-t178 pages=100 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 Cible | 2023 Réalisation | Atteinte de la cible | 2024 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3951,7 +3830,7 @@ Le dépassement de la cible en 2023 (98 %, en progression d’un point par rappo
 #### 1.3 – Indice de satisfaction des bénéficiaires des prestations de l'AIFE
 
 <!-- tableau id=p100-t496 pages=100 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 Cible | 2023 Réalisation | Atteinte de la cible | 2024 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3994,7 +3873,7 @@ Pour les autres solutions applicatives, les indices de satisfactions progressent
 #### 2.1 – Part des agents bénéficiant de prestations d'action sociale dans les secteurs de la restauration, de l'aide au logement et des séjours vacances pour enfants et adolescents
 
 <!-- tableau id=p101-t478 pages=101 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 Cible | 2023 Réalisation | Atteinte de la cible | 2024 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4039,7 +3918,7 @@ La politique d’aide au logement se décline en réservations de logements soci
 #### 3.1 – Gains relatifs aux actions achat interministérielles animées par la DAE
 
 <!-- tableau id=p102-t598 pages=102 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 Cible | 2023 Réalisation | Atteinte de la cible | 2024 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4080,7 +3959,7 @@ Les résultats des trois sous-indicateurs seront connus d’ici mai 2024 et sero
 #### 3.2 – Indicateur d'efficience de la fonction achat
 
 <!-- tableau id=p103-t388 pages=103 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 Cible | 2023 Réalisation | Atteinte de la cible | 2024 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4102,7 +3981,7 @@ Compte tenu des incertitudes quant à l’évolution des volumes d’achats de c
 #### 3.3 – Efficience de la gestion immobilière
 
 <!-- tableau id=p103-t670 pages=103 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 Cible | 2023 Réalisation | Atteinte de la cible | 2024 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4149,10 +4028,8 @@ Le résultat du ratio d’entretien lourd / SUB, bien que légèrement inférieu
 
 ##### 2023 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-##### 2023 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p105-t244 pages=105 lignes="Prévision LFI 2023|Consommation 2023" -->
-2023 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2023 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4173,10 +4050,8 @@ Le résultat du ratio d’entretien lourd / SUB, bien que légèrement inférieu
 | Total des AE consommées 498 607 714 436 283 984 34 402 511 2 026 254 701 130 |  |  |  |  |  |  | 972 021 593 |  |
 <!-- /tableau -->
 
-##### 2023 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p105-t541 pages=105 lignes="Prévision LFI 2023|Consommation 2023" -->
-2023 / CRÉDITS DE PAIEMENT
+- **Titre** : 2023 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4202,10 +4077,8 @@ Le résultat du ratio d’entretien lourd / SUB, bien que légèrement inférieu
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-##### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p106-t245 pages=106 lignes="Prévision LFI 2022|Consommation 2022" -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4223,10 +4096,8 @@ Le résultat du ratio d’entretien lourd / SUB, bien que légèrement inférieu
 | Total des AE consommées 481 175 500 374 931 724 27 673 373 786 997 423 045 |  |  |  |  |  |  |  | 884 990 639 |
 <!-- /tableau -->
 
-##### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p106-t484 pages=106 lignes="Prévision LFI 2022|Consommation 2022" -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4247,10 +4118,8 @@ Le résultat du ratio d’entretien lourd / SUB, bien que légèrement inférieu
 <!-- p. 107 -->
 <!-- entete-page: PLR – RAP – Budget général / Budget annexe 107 -->
 
-##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p107-t223 pages=107 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2022 | Autorisations d'engagement › Ouvertes en 2023 | Autorisations d'engagement › Consommées* en 2023 | Crédits de paiement › Consommés* en 2022 | Crédits de paiement › Ouverts en 2023 | Crédits de paiement › Consommés* en 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4277,13 +4146,11 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Ouvertures et annulations* hors titre 2 |  | \+36 217 017 |  |  | \+42 383 176 |  |
 | Total* | 884 990 639 | 1 121 756 772 | 972 021 593 | 876 096 631 | 1 007 550 146 | 956 499 269 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
-##### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p107-t668 pages=107 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d'engagement › Ouvertes en 2022 | Autorisations d'engagement › Prévues en LFI pour 2023 | Autorisations d'engagement › Ouvertes en 2023 | Crédits de paiement › Ouverts en 2022 | Crédits de paiement › Prévus en LFI pour 2023 | Crédits de paiement › Ouverts en 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4297,10 +4164,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-##### ARRÊTÉS DE RATTACHEMENT DE ADP
-
 <!-- tableau id=p108-t245 pages=108 -->
-ARRÊTÉS DE RATTACHEMENT DE ADP
+- **Titre** : ARRÊTÉS DE RATTACHEMENT DE ADP
 
 | Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4319,10 +4184,8 @@ ARRÊTÉS DE RATTACHEMENT DE ADP
 | Total |  | 1 788 986 |  | 1 788 986 |  |  |  |  |
 <!-- /tableau -->
 
-##### ARRÊTÉS DE RATTACHEMENT DE FDC
-
 <!-- tableau id=p108-t524 pages=108 -->
-ARRÊTÉS DE RATTACHEMENT DE FDC
+- **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
 
 | Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4340,10 +4203,8 @@ ARRÊTÉS DE RATTACHEMENT DE FDC
 <!-- p. 109 -->
 <!-- entete-page: PLR – RAP – Budget général / Budget annexe 109 -->
 
-##### ARRÊTÉS DE REPORT D'AENE
-
 <!-- tableau id=p109-t136 pages=109 -->
-ARRÊTÉS DE REPORT D'AENE
+- **Titre** : ARRÊTÉS DE REPORT D'AENE
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4351,10 +4212,8 @@ ARRÊTÉS DE REPORT D'AENE
 | Total |  | 310 617 |  |  |  |  |  |  |
 <!-- /tableau -->
 
-##### ARRÊTÉS DE REPORT DE FDC
-
 <!-- tableau id=p109-t264 pages=109 -->
-ARRÊTÉS DE REPORT DE FDC
+- **Titre** : ARRÊTÉS DE REPORT DE FDC
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4362,10 +4221,8 @@ ARRÊTÉS DE REPORT DE FDC
 | Total | 12 600 | 11 827 826 | 12 600 | 12 151 467 |  |  |  |  |
 <!-- /tableau -->
 
-##### ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
-
 <!-- tableau id=p109-t393 pages=109 -->
-ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
+- **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4373,10 +4230,8 @@ ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 | Total |  | 43 537 151 |  | 45 216 208 |  |  |  |  |
 <!-- /tableau -->
 
-##### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p109-t522 pages=109 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4386,10 +4241,8 @@ DÉCRETS DE TRANSFERT
 | Total |  | 1 088 430 |  | 1 127 949 | 113 925 | 424 718 | 113 925 | 424 718 |
 <!-- /tableau -->
 
-##### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p109-t678 pages=109 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4402,10 +4255,8 @@ DÉCRETS DE VIREMENT
 <!-- p. 110 -->
 <!-- entete-page: 110 PLR – RAP – Budget général / Budget annexe -->
 
-##### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p110-t136 pages=110 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4413,10 +4264,8 @@ LOIS DE FINANCES RECTIFICATIVES
 | Total |  |  |  |  |  | 21 430 954 |  | 18 023 664 |
 <!-- /tableau -->
 
-##### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p110-t264 pages=110 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4430,10 +4279,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p111-t254 pages=111 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4453,13 +4300,11 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | Total des crédits consommés |  | 498 607 714 | 473 413 879 | 972 021 593 | 498 607 714 | 457 891 555 | 956 499 269 |
 | Crédits ouverts - crédits consommés |  | \+12 315 252 | \+137 419 927 | \+149 735 179 | \+12 315 252 | \+38 735 624 | \+51 050 876 |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
-##### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p111-t568 pages=111 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4639,10 +4484,8 @@ Le programme 218 « Conduite et pilotage des politiques économiques et financi�
 
 Les rattachements de crédits en attributions de produits hors titre 2 sont supérieurs aux montants prévus initialement en raison notamment d’ouvertures sur l’ADP 2-2-00373 « Rémunération de prestations fournies par l’IGPDE » (+0,57 M€), qui surcompensent les moindres rattachements de 0,07 M€ sur l’ADP 2-2-00438 « Recettes provenant de la rémunération pour services rendus par les laboratoires d’État » et de 0,03 M€ sur l’ADP 2-2-00252 « Recettes provenant de la rémunération pour services rendus au titre de certaines prestations du SG ».
 
-##### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p116-t332 pages=116 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4658,10 +4501,9 @@ En hors titre 2, le taux de réserve total appliqué au programme a été en 202
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-##### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p116-t661 pages=116 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p116-t661 pages=116 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Transferts de gestion 2022 (1) | Réalisation 2022 (2) | LFI + LFR 2023 (3) | Transferts de gestion 2023 (4) | Réalisation 2023 (5) | Écart à LFI + LFR 2023 (après transferts de gestion) (5 - (3 + 4)) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4675,7 +4517,9 @@ EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 <!-- p. 117 -->
 <!-- entete-page: PLR – RAP – Budget général / Budget annexe 117 -->
 
-<!-- tableau id=p117-t127 pages=117 unite="(en ETPT)" -->
+<!-- tableau id=p117-t127 pages=117 -->
+- **Unité** : (en ETPT)
+
 | Catégorie d'emplois | Mesures de périmètre en LFI (6) | Mesures de transfert en LFI (7) | Corrections techniques (8) | Impact des schémas d'emplois pour 2023 (5-4)-(2-1)-(6+7+8) | dont extension en année pleine du schéma d'emplois 2022 sur 2023 | dont impact du schéma d'emplois 2023 sur 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1024 – Catégorie A+ | 0,00 | -5,00 | \+7,30 | \+23,91 | \+11,57 | \+12,34 |
@@ -4689,10 +4533,9 @@ La LFI fixe le plafond d’emplois à 4 913 équivalents temps plein travaillés
 
 Les corrections techniques (+23,89 ETPT) correspondent aux flux hors schéma d’emplois ainsi qu’aux promotions internes (à somme nulle au global mais qui ont un impact par catégorie d’emplois).
 
-##### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p117-t455 pages=117 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p117-t455 pages=117 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d'emploi | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois Réalisation | Schéma d'emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4717,7 +4560,7 @@ Le schéma d’emplois réalisé en 2023 s’élève à +54,7 ETP à comparer à
 <!-- entete-page: 118 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p118-t167 pages=118 -->
-Pour l’année 2023, l’évolution des effectifs est retracée dans les tableaux ci-après : SORTIES RÉALISÉES EN 2023
+- **Titre** : Pour l’année 2023, l’évolution des effectifs est retracée dans les tableaux ci-après : SORTIES RÉALISÉES EN 2023
 
 | (En ETP) | Catégorie A+ | Catégorie A | Catégorie B | Catégorie C | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -4729,10 +4572,8 @@ Pour l’année 2023, l’évolution des effectifs est retracée dans les tablea
 
 Les autres départs définitifs comportent les radiations, les décès, les démissions, les licenciements ainsi que les fins de contrat. Le nombre de départs constatés en 2023 (899 ETP) est supérieur aux prévisions indiquées dans le PAP 2023 (852 ETP) en raison d’un volume plus important de départs en retraite et d’autres départs définitifs.
 
-##### ENTRÉES RÉALISÉES EN 2023
-
 <!-- tableau id=p118-t344 pages=118 -->
-ENTRÉES RÉALISÉES EN 2023
+- **Titre** : ENTRÉES RÉALISÉES EN 2023
 
 | (En ETP) | Catégorie A+ | Catégorie A | Catégorie B | Catégorie C | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -4745,10 +4586,9 @@ Les primo-recrutements comprennent les concours externes ou internes (dès lors 
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-##### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p118-t557 pages=118 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p118-t557 pages=118 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | Prévision LFI | Réalisation | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2023 | dont extension en année pleine du schéma d'emplois 2022 sur 2023 | dont impact du schéma d'emplois 2023 sur 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4757,7 +4597,9 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 4 913,00 | 4 743,01 | -44,00 | 0,00 | \+23,89 | \+47,98 | \+13,25 | \+34,73 |
 <!-- /tableau -->
 
-<!-- tableau id=p118-t675 pages=118 unite="(en ETP)" -->
+<!-- tableau id=p118-t675 pages=118 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois Prévision PAP | ETP au 31/12/2023 Réalisation |
 | --- | --- | --- |
 | Administration centrale | \+148,00 | 3 785,00 |
@@ -4784,10 +4626,8 @@ La ligne « Autres » porte principalement sur les effectifs :
 
 - de l’autorité administrative indépendante rattachée au programme : ANJ (Autorité nationale des jeux) 71,3 ETPT.
 
-##### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p119-t231 pages=119 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action ou de la sous-action | Prévision LFI ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -4812,10 +4652,8 @@ Le programme comprend 4 743 ETPT :
 
 - les effectifs de l’action n° 09 correspondent à 13,6 % de l’ensemble des ETPT du programme.
 
-##### RECENSEMENT DU NOMBRE D'APPRENTIS
-
 <!-- tableau id=p119-t506 pages=119 -->
-RECENSEMENT DU NOMBRE D'APPRENTIS
+- **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
 
 | Nombre d’apprentis pour l’année scolaire 2022-2023 | Dépenses de titre 2 Coût total chargé (en M€) | Dépenses hors titre 2 Coût total (en M€) |
 | --- | --- | --- |
@@ -4825,7 +4663,7 @@ RECENSEMENT DU NOMBRE D'APPRENTIS
 Le nombre d’apprentis représente les apprentis présents pendant l’année scolaire 2022-2023.
 
 <!-- tableau id=p119-t594 pages=119 -->
-Les apprentis sont accueillis au sein du programme 218 sur les filières suivantes :
+- **Titre** : Les apprentis sont accueillis au sein du programme 218 sur les filières suivantes :
 
 | Nombre d’apprentis | Filière |
 | --- | --- |
@@ -4848,10 +4686,8 @@ Les apprentis sont accueillis au sein du programme 218 sur les filières suivant
 <!-- p. 120 -->
 <!-- entete-page: 120 PLR – RAP – Budget général / Budget annexe -->
 
-##### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p120-t164 pages=120 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | Exécution 2022 | Prévision LFI 2023 | Exécution 2023 |
 | --- | --- | --- | --- |
@@ -4874,10 +4710,9 @@ L’exécution des crédits de titre 2 du programme 218 est supérieure de 17,43
 
 Le montant des prestations sociales relatives aux allocations pour retour à l’emploi s’est élevé à 1,86 M€ et a concerné 120 bénéficiaires.
 
-##### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p120-t537 pages=120-121 unite="(en millions d'euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p120-t537 pages=120-121 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |  |
 | --- | --- |
@@ -4942,10 +4777,8 @@ L’écart à la LFI s’explique par :
 <!-- p. 122 -->
 <!-- entete-page: 122 PLR – RAP – Budget général / Budget annexe -->
 
-##### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p122-t136 pages=122 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4961,10 +4794,8 @@ Ces coûts s’entendent charges patronales incluses (hors CAS « Pensions ») e
 
 Les coûts liés aux rémunérations d’activité s’entendent hors charges patronales, hors CAS « Pensions » et hors prestations sociales.
 
-##### MESURES CATÉGORIELLES
-
 <!-- tableau id=p122-t381 pages=122 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2023 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5004,10 +4835,8 @@ Les crédits concourant à l’action sociale ministérielle sont présentés da
 
 ##### COÛTS SYNTHÉTIQUES
 
-##### INDICATEURS IMMOBILIERS
-
 <!-- tableau id=p123-t474 pages=123 -->
-INDICATEURS IMMOBILIERS
+- **Titre** : INDICATEURS IMMOBILIERS
 
 | Nature | Repère | Libellé | Unité | Administration centrale | Administration centrale | Services déconcentrés | Services déconcentrés | Total | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5073,7 +4902,7 @@ La mise en production de la nouvelle version est prévue pour mai 2024. La duré
 ##### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p124-t669 pages=124 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2020 et années précédentes › AE | 2020 et années précédentes › CP | 2021 Exécution › AE | 2021 Exécution › CP | 2022 Exécution › AE | 2022 Exécution › CP | 2023 Prévision › AE | 2023 Prévision › CP | 2023 Exécution › AE | 2023 Exécution › CP | 2024 Prévision PAP 2024 › AE | 2024 Prévision PAP 2024 › CP | 2025 et années suivantes › AE | 2025 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5086,7 +4915,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- entete-page: PLR – RAP – Budget général / Budget annexe 125 -->
 
 <!-- tableau id=p125-t130 pages=125 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -5114,7 +4943,7 @@ La Mission France recouvrement (MFR), rattachée au Secrétariat général des m
 ##### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p125-t664 pages=125 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2020 et années précédentes › AE | 2020 et années précédentes › CP | 2021 Exécution › AE | 2021 Exécution › CP | 2022 Exécution › AE | 2022 Exécution › CP | 2023 Prévision › AE | 2023 Prévision › CP | 2023 Exécution › AE | 2023 Exécution › CP | 2024 Prévision PAP 2024 › AE | 2024 Prévision PAP 2024 › CP | 2025 et années suivantes › AE | 2025 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5127,7 +4956,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- entete-page: 126 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p126-t130 pages=126 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -5155,7 +4984,7 @@ Ainsi le Secrétariat général du ministère, en coordination avec la DGDDI, a 
 ##### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p126-t674 pages=126 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2020 et années précédentes › AE | 2020 et années précédentes › CP | 2021 Exécution › AE | 2021 Exécution › CP | 2022 Exécution › AE | 2022 Exécution › CP | 2023 Prévision › AE | 2023 Prévision › CP | 2023 Exécution › AE | 2023 Exécution › CP | 2024 Prévision PAP 2024 › AE | 2024 Prévision PAP 2024 › CP | 2025 et années suivantes › AE | 2025 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5168,7 +4997,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- entete-page: PLR – RAP – Budget général / Budget annexe 127 -->
 
 <!-- tableau id=p127-t130 pages=127 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -5181,7 +5010,7 @@ Les dépenses réalisées antérieurement à 2022 correspondent aux derniers pai
 ##### GAINS DU PROJET
 
 <!-- tableau id=p127-t365 pages=127 -->
-Évaluation des gains quantitatifs du projet
+- **Titre** : Évaluation des gains quantitatifs du projet
 
 |  | Au lancement | Actualisation | Écarts en % |
 | --- | --- | --- | --- |
@@ -5217,7 +5046,7 @@ Le projet SIRANO concerne la rénovation du système d’information décisionne
 ##### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p128-t206 pages=128 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2020 et années précédentes › AE | 2020 et années précédentes › CP | 2021 Exécution › AE | 2021 Exécution › CP | 2022 Exécution › AE | 2022 Exécution › CP | 2023 Prévision › AE | 2023 Prévision › CP | 2023 Exécution › AE | 2023 Exécution › CP | 2024 Prévision PAP 2024 › AE | 2024 Prévision PAP 2024 › CP | 2025 et années suivantes › AE | 2025 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5227,7 +5056,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p128-t342 pages=128 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -5255,7 +5084,7 @@ Ses objectifs sont plus précisément :
 -d’accélérer le processus de dématérialisation complète des marchés publics ; - de générer des économies de fonctionnement importantes, pour les acheteurs comme pour les opérateurs économiques ; - de favoriser la professionnalisation de la fonction « achats » ;
 
 <!-- tableau id=p129-t275 pages=129 -->
--de permettre l’émergence de nouveaux services autour de l’open data.
+- **Titre** : -de permettre l’émergence de nouveaux services autour de l’open data.
 
 | Année de lancement du projet | 2017 |
 | --- | --- |
@@ -5266,7 +5095,7 @@ Ses objectifs sont plus précisément :
 ##### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p129-t364 pages=129 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2020 et années précédentes › AE | 2020 et années précédentes › CP | 2021 Exécution › AE | 2021 Exécution › CP | 2022 Exécution › AE | 2022 Exécution › CP | 2023 Prévision › AE | 2023 Prévision › CP | 2023 Exécution › AE | 2023 Exécution › CP | 2024 Prévision PAP 2024 › AE | 2024 Prévision PAP 2024 › CP | 2025 et années suivantes › AE | 2025 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5276,7 +5105,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p129-t500 pages=129 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -5312,10 +5141,8 @@ En permettant la diffusion d’un grand nombre de données ouvertes de la comman
 <!-- p. 131 -->
 <!-- entete-page: PLR – RAP – Budget général / Budget annexe 131 -->
 
-##### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p131-t171 pages=131 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2023 |  | CP 2023 |
 | --- | --- | --- | --- |
@@ -5325,10 +5152,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2023 (E4 = E1 – E2 – E3) | 136 856 022 | dont CP consommés en 2023 sur engagements 2023 (P4) | 319 619 750 |
 <!-- /tableau -->
 
-##### RESTES À PAYER
-
 <!-- tableau id=p131-t405 pages=131 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5361,10 +5186,8 @@ Le montant des engagements non couverts par des crédits de paiement au 31/12/20
 
 ### Justification par action
 
-#### ACTION 02 – Expertise, audit, évaluation et contrôle
-
 <!-- tableau id=p133-t208 pages=133 -->
-ACTION 02 – Expertise, audit, évaluation et contrôle
+- **Titre** : ACTION 02 – Expertise, audit, évaluation et contrôle
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5374,10 +5197,8 @@ ACTION 02 – Expertise, audit, évaluation et contrôle
 
 L’exécution de la masse salariale de l’action 02 (161,18 M€) est inférieure de 6,26 M€ à la prévision de LFI (167,44 M€), en lien, notamment, avec la sous-exécution des schéma et plafond d’emplois (1 525 ETPT pour 1 613 ETPT en LFI).
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p133-t389 pages=133 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -5393,10 +5214,8 @@ L’exécution de la masse salariale de l’action 02 (161,18 M€) est inférie
 | Total | 197 861 282 | 194 404 572 | 197 573 521 | 190 515 224 |
 <!-- /tableau -->
 
-##### DÉPENSES LIÉES AUX ACTIVITÉS DES ORGANISMES DE CONTRÔLE : 0,43 M€ en AE et 0,39 M€ en CP
-
 <!-- tableau id=p133-t623 pages=133 -->
-DÉPENSES LIÉES AUX ACTIVITÉS DES ORGANISMES DE CONTRÔLE : 0,43 M€ en AE et 0,39 M€ en CP
+- **Titre** : DÉPENSES LIÉES AUX ACTIVITÉS DES ORGANISMES DE CONTRÔLE : 0,43 M€ en AE et 0,39 M€ en CP
 
 | DÉPENSES DE FONCTIONNEMENT | AE | CP |
 | --- | --- | --- |
@@ -5409,10 +5228,8 @@ Les dépenses de l’Inspection générale des finances (IGF) (0,43 M€ en AE e
 <!-- p. 134 -->
 <!-- entete-page: 134 PLR – RAP – Budget général / Budget annexe -->
 
-##### L’AGENCE FRANÇAISE ANTICORRUPTION (AFA) : 0,44 € en AE et 1,28 M€ en CP
-
 <!-- tableau id=p134-t140 pages=134 -->
-L’AGENCE FRANÇAISE ANTICORRUPTION (AFA) : 0,44 € en AE et 1,28 M€ en CP
+- **Titre** : L’AGENCE FRANÇAISE ANTICORRUPTION (AFA) : 0,44 € en AE et 1,28 M€ en CP
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -5423,10 +5240,8 @@ Ces crédits ont été utilisés aux fins d’exécution de cinq Conventions jud
 
 L’écart à la prévision initiale (0,35 M€ en AE et CP) résulte des décalages de trésorerie entre avances et des remboursements, dans le cadre des CJIP.
 
-##### L’AUTORITÉ NATIONALE DES JEUX (ANJ) : 3,07 M€ en AE et 4,32 M€ en CP
-
 <!-- tableau id=p134-t315 pages=134 -->
-L’AUTORITÉ NATIONALE DES JEUX (ANJ) : 3,07 M€ en AE et 4,32 M€ en CP
+- **Titre** : L’AUTORITÉ NATIONALE DES JEUX (ANJ) : 3,07 M€ en AE et 4,32 M€ en CP
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -5453,10 +5268,8 @@ Des crédits ont également été utilisés pour :
 
 - du lancement de deux études nationales en matière de lutte contre l’addiction et de lutte contre l’offre illégale.
 
-##### TRACFIN : 9,36 M€ en AE et 8,49 M€ en CP
-
 <!-- tableau id=p134-t674 pages=134 -->
-TRACFIN : 9,36 M€ en AE et 8,49 M€ en CP
+- **Titre** : TRACFIN : 9,36 M€ en AE et 8,49 M€ en CP
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -5482,10 +5295,8 @@ Les dépenses d’investissement ont principalement concerné des projets de nou
 
 L’écart dans la ventilation entre fonctionnement et investissement provient d’une bascule difficilement prévisible de modules informatiques de la phase développement (imputée en investissement) à la phase production (imputée en fonctionnement).
 
-##### DIRECTION DES AFFAIRES JURIDIQUES (DAJ) : 5,59 M€ en AE et 5,11 M€ en CP
-
 <!-- tableau id=p135-t338 pages=135 -->
-DIRECTION DES AFFAIRES JURIDIQUES (DAJ) : 5,59 M€ en AE et 5,11 M€ en CP
+- **Titre** : DIRECTION DES AFFAIRES JURIDIQUES (DAJ) : 5,59 M€ en AE et 5,11 M€ en CP
 
 | DÉPENSES DE FONCTIONNEMENT | AE | CP |
 | --- | --- | --- |
@@ -5504,10 +5315,8 @@ De manière générale, ces dépenses sont difficilement prévisibles. La DAJ ne
 
 A ces dépenses liées au contentieux, s’ajoute la prise en charge des frais d’avocat d’agents bénéficiant de la protection fonctionnelle, marquée également par son imprévisibilité. La DAJ a, par ailleurs, continué à bénéficier du fonds de concours, créé en 2021, destiné à couvrir les dépenses juridiques liées au contentieux du naufrage du navire « Le Prestige ». Sur un montant disponible de 7,2 M€ en AE et CP au 1er janvier 2023, les dépenses se sont élevées à 1,17 M€ AE et 1.13 M€ en CP. Ce contentieux s’inscrit dans un processus de versement d’indemnisation long, toujours en cours et tributaire de décisions d’instances internationales et nationales.
 
-##### SERVICE COMMUN DES LABORATOIRES (SCL) : 11,40 M€ en AE et 7,89 M€ en CP
-
 <!-- tableau id=p135-t734 pages=135 -->
-SERVICE COMMUN DES LABORATOIRES (SCL) : 11,40 M€ en AE et 7,89 M€ en CP
+- **Titre** : SERVICE COMMUN DES LABORATOIRES (SCL) : 11,40 M€ en AE et 7,89 M€ en CP
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -5544,10 +5353,8 @@ Ces crédits ont également permis de financer la quote-part nationale (1,15 M�
 
 Les dépenses diverses de fonctionnement de l’action 02 concernent essentiellement les remboursements d’agents mis à disposition d’organismes extérieurs à l’administration (2,4 M€ en AE et 1,1 M€ en CP), le financement du marché d’audit et de l’outil de gestion des risques de l’Autorité nationale d’audits des fonds européens (AnAFe), ex-CICC (0,49 M€ en AE et 0,66 M€ en CP), des dépenses de fonctionnement de la CCCOP (0,04 M€ en AE et en CP) et des erreurs d’imputation pour des dépenses relevant d’autres actions (communication, informatique, ressources humaines).
 
-#### ACTION 05 – Prestations d'appui et support
-
 <!-- tableau id=p136-t675 pages=136 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 05 – Prestations d'appui et support
+- **Titre** : ACTION 05 – Prestations d'appui et support
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5560,10 +5367,8 @@ L’exécution de la masse salariale de l’action 05 (211,29 M€) est inférie
 <!-- p. 137 -->
 <!-- entete-page: PLR – RAP – Budget général / Budget annexe 137 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p137-t157 pages=137 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -5584,10 +5389,8 @@ L’exécution de la masse salariale de l’action 05 (211,29 M€) est inférie
 | Total | 533 208 501 | 428 236 714 | 421 393 579 | 426 580 851 |
 <!-- /tableau -->
 
-##### L’INFORMATIQUE DES SERVICES CENTRAUX (SNUM) : 38,93 M€ en AE et 30,47 M€ en CP
-
 <!-- tableau id=p137-t462 pages=137 -->
-L’INFORMATIQUE DES SERVICES CENTRAUX (SNUM) : 38,93 M€ en AE et 30,47 M€ en CP
+- **Titre** : L’INFORMATIQUE DES SERVICES CENTRAUX (SNUM) : 38,93 M€ en AE et 30,47 M€ en CP
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -5638,10 +5441,8 @@ L’application de gestion de parc n’étant plus à la hauteur des enjeux de m
 <!-- p. 139 -->
 <!-- entete-page: PLR – RAP – Budget général / Budget annexe 139 -->
 
-##### L’IMMOBILIER DES SERVICES CENTRAUX (SIEP) : 110,13 M€ en AE et 111,25 M€ en CP
-
 <!-- tableau id=p139-t140 pages=139 -->
-L’IMMOBILIER DES SERVICES CENTRAUX (SIEP) : 110,13 M€ en AE et 111,25 M€ en CP
+- **Titre** : L’IMMOBILIER DES SERVICES CENTRAUX (SIEP) : 110,13 M€ en AE et 111,25 M€ en CP
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -5670,10 +5471,8 @@ L’écart à la prévision sur les dépenses d’exploitation et sécurité des
 
 Les dépenses de travaux s’élèvent à 13,59 M€ en AE et 14,67 M€ en CP, ramenés à 12,50 M€ en AE et 13,64 M€ en CP suite à rétablissements de crédits (1,03 M€). La dépense correspond à la réalisation de projets à forts enjeux dans le cadre de la mise en œuvre des orientations du SPSI 2019 – 2023 : travaux de réaménagement des espaces d’administration centrale dont le site Bercy, ainsi que des travaux de sécurisation et de rénovation énergétique. L’écart à la prévision s’explique par les rétablissements de crédits en AE et en CP, avec pour ces derniers, des charges à payer issues de la gestion 2022. Sur le poste de dépenses couvrant le fonctionnement immobilier, l’année 2023 a été marquée par une augmentation des prix, cependant plus limitée qu’escomptée concernant ceux de l’énergie. Par ailleurs, une nouvelle prise à bail non programmée a été réalisée en toute fin d’année pour un montant de 0,40 M€, et la part forfaitaire du marché de maintenance du parc des ascenseurs et escaliers mécaniques du grand Bercy a été prise en charge sur le programme 218 faute de crédits disponibles sur le programme 723 (1 M€). L’écart à la prévision en AE et en CP s’explique principalement par l’augmentation des prix, répercutée sur les baux et les marchés couvrant ce périmètre, atténuée par la diminution des coûts de l’énergie.
 
-##### Dépenses d’investissement (0,15 M€ EN AE ET 0,97 M€ EN CP)
-
 <!-- tableau id=p139-t700 pages=139 -->
-Dépenses d’investissement (0,15 M€ EN AE ET 0,97 M€ EN CP)
+- **Titre** : Dépenses d’investissement (0,15 M€ EN AE ET 0,97 M€ EN CP)
 
 |  | Prévision PAP | Prévision PAP | Consommation | Consommation | Écart | Écart |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5690,10 +5489,8 @@ Dépenses d’investissement (0,15 M€ EN AE ET 0,97 M€ EN CP)
 
 L’écart en AE et en CP s’explique essentiellement par le report de l’opération immobilière Vincent Auriol (travaux structurants). La consommation 2023 sur les travaux correspond en AE et en CP à des dépenses engagées et payées dans le cadre de la sobriété énergétique. Les dépenses d’investissements payées sur l’activité Exploitation et sécurité des locaux relèvent de charges à payer pour des dépenses liées à la sécurité des bâtiments (achat fin 2022 d’une armoire VigiClé).
 
-##### LA LOGISTIQUE DES SERVICES CENTRAUX (SIEP) : 19,96 M€ en AE et 19,55 M€ en CP
-
 <!-- tableau id=p140-t231 pages=140 -->
-LA LOGISTIQUE DES SERVICES CENTRAUX (SIEP) : 19,96 M€ en AE et 19,55 M€ en CP
+- **Titre** : LA LOGISTIQUE DES SERVICES CENTRAUX (SIEP) : 19,96 M€ en AE et 19,55 M€ en CP
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -5740,10 +5537,8 @@ L’écart à la prévision de +0,36 M€ en AE et de +0,12 M€ en CP correspon
 <!-- p. 141 -->
 <!-- entete-page: PLR – RAP – Budget général / Budget annexe 141 -->
 
-##### INSTITUT DE LA GESTION PUBLIQUE ET DU DÉVELOPPEMENT ÉCONOMIQUE (IGPDE) : 4,89 M€ en AE et 4,54 M€ en CP
-
 <!-- tableau id=p141-t153 pages=141 -->
-INSTITUT DE LA GESTION PUBLIQUE ET DU DÉVELOPPEMENT ÉCONOMIQUE (IGPDE) : 4,89 M€ en AE et 4,54 M€ en CP
+- **Titre** : INSTITUT DE LA GESTION PUBLIQUE ET DU DÉVELOPPEMENT ÉCONOMIQUE (IGPDE) : 4,89 M€ en AE et 4,54 M€ en CP
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -5754,10 +5549,8 @@ INSTITUT DE LA GESTION PUBLIQUE ET DU DÉVELOPPEMENT ÉCONOMIQUE (IGPDE) : 4,89 
 
 L’exécution 2023, légèrement supérieure à la prévision, s’est de nouveau traduite par une consommation dynamique en raison notamment du coût de la formation des apprentis qui ne cesse de progresser depuis 2017 (+37 % par rapport aux montants engagés en 2022). Cette sur-exécution par rapport à la LFI a été rendue possible par l’encaissement des attributions de produits à hauteur d’un montant de 1 338 265 € correspondant au remboursement des prestations de formation assurées au profit de tiers externes à l’État.
 
-##### SERVICE DE LA COMMUNICATION (SIRCOM) : 11,89 M€ en AE et 12,28 M€ en CP
-
 <!-- tableau id=p141-t341 pages=141 -->
-SERVICE DE LA COMMUNICATION (SIRCOM) : 11,89 M€ en AE et 12,28 M€ en CP
+- **Titre** : SERVICE DE LA COMMUNICATION (SIRCOM) : 11,89 M€ en AE et 12,28 M€ en CP
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -5770,10 +5563,8 @@ Le rythme des dépenses a été soutenu sur le dernier trimestre, en lien avec l
 
 ##### POLITIQUES DES RESSOURCES HUMAINES (SRH) : 3,87 M€ en AE et 3,50 M€ en CP
 
-###### Hors fonds de concours :
-
 <!-- tableau id=p141-t605 pages=141 -->
-Hors fonds de concours :
+- **Titre** : Hors fonds de concours :
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -5856,10 +5647,8 @@ Ces dépenses concernent le versement d’une subvention accordée à la Fondati
 <!-- p. 143 -->
 <!-- entete-page: PLR – RAP – Budget général / Budget annexe 143 -->
 
-#### ACTION 07 – Pilotage des finances publiques et projets interministériels
-
 <!-- tableau id=p143-t180 pages=143 -->
-ACTION 07 – Pilotage des finances publiques et projets interministériels
+- **Titre** : ACTION 07 – Pilotage des finances publiques et projets interministériels
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5869,10 +5658,8 @@ ACTION 07 – Pilotage des finances publiques et projets interministériels
 
 L’exécution de la masse salariale de l’action 07 (64,7 M€) est supérieure de 3,4 M€ à la prévision de LFI (61,3 M€) en dépit d’une sous-exécution du plafond d’emplois de 18 ETPT (607 ETPT pour 625 ETPT en LFI).
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p143-t359 pages=143 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -5895,10 +5682,8 @@ L’exécution de la masse salariale de l’action 07 (64,7 M€) est supérieur
 | Total | 157 877 703 | 161 018 614 | 149 607 600 | 148 990 012 |
 <!-- /tableau -->
 
-##### AGENCE POUR L’INFORMATION FINANCIÈRE DE L’ÉTAT (AIFE) : 87,58 M€ en AE et 78,10 M€ en CP
-
 <!-- tableau id=p143-t694 pages=143 -->
-AGENCE POUR L’INFORMATION FINANCIÈRE DE L’ÉTAT (AIFE) : 87,58 M€ en AE et 78,10 M€ en CP
+- **Titre** : AGENCE POUR L’INFORMATION FINANCIÈRE DE L’ÉTAT (AIFE) : 87,58 M€ en AE et 78,10 M€ en CP
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -5935,7 +5720,7 @@ Le budget de fonctionnement de l’AIFE retrace :
 <!-- /tableau -->
 
 <!-- tableau id=p144-t444 pages=144 -->
-Les crédits de fonctionnement permanent de Chorus se décomposent de la façon suivante :
+- **Titre** : Les crédits de fonctionnement permanent de Chorus se décomposent de la façon suivante :
 
 | Nature de la dépense | AE Prévision LFI | AE Consommation | CP Prévision LFI | CP Consommatio n |
 | --- | --- | --- | --- | --- |
@@ -5973,7 +5758,7 @@ Les dépenses d’investissement ont porté principalement sur :
 - l’acquisition du code de Chorus DT dans la perspective d’internalisation de la solution au sein de l’agence.
 
 <!-- tableau id=p145-t271 pages=145 -->
-Les dépenses d’investissement se répartissent comme suit :
+- **Titre** : Les dépenses d’investissement se répartissent comme suit :
 
 | Activité | AE Prévision LFI | AE Consommatio n | CP Prévision LFI | CP Consommatio n |
 | --- | --- | --- | --- | --- |
@@ -5997,10 +5782,8 @@ Les principaux écarts concernent :
 
 - L’annulation de la montée de version technique de Chorus Formulaires, compte tenu de la décision de refonte de Chorus Formulaires, dont l’étude a été lancée en 2023, soit une moindre consommation de l’ordre de 1 M€ en AE et CP.
 
-##### DIRECTION DU BUDGET : 0,71 M€ en AE et 0,67 M€ en CP
-
 <!-- tableau id=p145-t629 pages=145 -->
-DIRECTION DU BUDGET : 0,71 M€ en AE et 0,67 M€ en CP
+- **Titre** : DIRECTION DU BUDGET : 0,71 M€ en AE et 0,67 M€ en CP
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -6018,10 +5801,8 @@ Le budget de la direction a également financé en 2023 plusieurs projets liés 
 
 Les importants écarts à la prévision (2,4 M€ en AE et 2,3 M€ en CP, soit -1,7 M€ et -1,6 M€) proviennent essentiellement des retards importants pris sur le développement de projets informatiques dont la direction du budget est maîtrise d’ouvrage (notamment UNISSON et INDIA Rému) mais aussi du déroulé de projets auxquels la direction contribue, comme l’accompagnement de prestations sur Chorus 2025.
 
-##### DIRECTION DES ACHATS DE L’ÉTAT (DAE) : 8,03 M€ en AE et 5,52 M€ en CP
-
 <!-- tableau id=p146-t232 pages=146 -->
-DIRECTION DES ACHATS DE L’ÉTAT (DAE) : 8,03 M€ en AE et 5,52 M€ en CP
+- **Titre** : DIRECTION DES ACHATS DE L’ÉTAT (DAE) : 8,03 M€ en AE et 5,52 M€ en CP
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -6040,10 +5821,8 @@ La consommation de la DAE s’élève à 8 M€ en AE et 5,5 M€ en CP et a per
 
 - les études nécessaires et les actions de formation, de communication et d’animation interministérielles pour évaluer, piloter ou conduire les actions d’achat susceptibles de générer des économies (0,4 M€ en AE et 0,5 M€ en CP). L’écart à la prévision (8,9 M€ en AE et 8,0 M€ en CP, soit seulement -0,9 M€ en AE et -2,5 M€ en CP) provient essentiellement du déport des paiements liés au fonds innovation (-1,5 M€ en CP).
 
-#### ACTION 08 – Accompagnement du changement de l'action publique
-
 <!-- tableau id=p146-t590 pages=146 -->
-ACTION 08 – Accompagnement du changement de l'action publique
+- **Titre** : ACTION 08 – Accompagnement du changement de l'action publique
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6056,10 +5835,8 @@ L’exécution de la masse salariale de l’action 08 (2,28 M€) est inférieur
 <!-- p. 147 -->
 <!-- entete-page: PLR – RAP – Budget général / Budget annexe 147 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p147-t157 pages=147 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -6078,10 +5855,8 @@ L’exécution de la masse salariale de l’action 08 (2,28 M€) est inférieur
 | Total | 13 923 790 | 12 975 834 | 13 923 790 | 14 431 189 |
 <!-- /tableau -->
 
-##### FONDS DE TRANSFORMATION MINISTÉRIEL (FTM) : 8,99 M€ en AE et 9,97 M€ en CP
-
 <!-- tableau id=p147-t435 pages=147 -->
-FONDS DE TRANSFORMATION MINISTÉRIEL (FTM) : 8,99 M€ en AE et 9,97 M€ en CP
+- **Titre** : FONDS DE TRANSFORMATION MINISTÉRIEL (FTM) : 8,99 M€ en AE et 9,97 M€ en CP
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -6102,10 +5877,8 @@ Le FTM a également contribué à la mise en place du Centre de Cyberdéfense de
 
 Enfin, le FTM a financé le déploiement des bonnes pratiques, faisant suite aux 88 projets retenus l’année précédente dans le cadre de « Tous acteurs de Bercy vert », lui permettant d’entrer dans une seconde phase en dupliquant les expérimentations vertueuses et de poursuivre ainsi l’accélération de la transition écologique grâce aux agents porteurs de projets.
 
-##### DÉLÉGATION « SYNTHÈSE, COORDINATION, INNOVATION » (DSCI) : 0,70 M€ en AE et 0,66 M€ en CP
-
 <!-- tableau id=p148-t218 pages=148 -->
-DÉLÉGATION « SYNTHÈSE, COORDINATION, INNOVATION » (DSCI) : 0,70 M€ en AE et 0,66 M€ en CP
+- **Titre** : DÉLÉGATION « SYNTHÈSE, COORDINATION, INNOVATION » (DSCI) : 0,70 M€ en AE et 0,66 M€ en CP
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -6145,10 +5918,8 @@ Les dépenses diverses de fonctionnement de l’action 08 concernent essentielle
 
 Les dépenses diverses d’investissement de l’action 08 concernent celles de SIEP pour le Datacenter de Toulouse (0,02 M€ en AE et en CP).
 
-#### ACTION 09 – Action sociale ministérielle
-
 <!-- tableau id=p149-t232 pages=149 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 09 – Action sociale ministérielle
+- **Titre** : ACTION 09 – Action sociale ministérielle
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6158,10 +5929,8 @@ ACTION 09 – Action sociale ministérielle
 
 L’exécution de la masse salariale de l’action 09 (59,17 M€) est inférieure de 4,09 M€ à la prévision de LFI (63,26 M€), en lien, notamment, avec la sous-exécution des schéma et plafond d’emplois (645 ETPT pour 667 ETPT en LFI).
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p149-t411 pages=149 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -6181,10 +5950,8 @@ L’exécution de la masse salariale de l’action 09 (59,17 M€) est inférieu
 | Total | 187 874 079 | 175 385 858 | 187 874 079 | 175 981 994 |
 <!-- /tableau -->
 
-##### Dépenses relatives aux politiques d’action sociale, de santé et de sécurité au travail (SRH3) : 116,22 M€ en AE et 116,82 M€ en CP
-
 <!-- tableau id=p149-t717 pages=149 -->
-Dépenses relatives aux politiques d’action sociale, de santé et de sécurité au travail (SRH3) : 116,22 M€ en AE et 116,82 M€ en CP
+- **Titre** : Dépenses relatives aux politiques d’action sociale, de santé et de sécurité au travail (SRH3) : 116,22 M€ en AE et 116,82 M€ en CP
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -6262,10 +6029,8 @@ L’écart par rapport à la prévision (17,07 M€ en AE et en CP, soit -3,04 M
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p152-t199 pages=152 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6301,9 +6066,9 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 | Total des dotations en fonds propres |  |  |  |  | 116 700 | 79 200 |
 | Total des transferts | 56 500 | 20 600 |  |  | 927 163 | 592 686 |
 | Total des subventions d'investissement |  |  |  |  | 313 531 | 313 531 |
-<!-- /tableau -->
 
-Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023, leur réalisation 2022 est sans objet.
+- **Note** : les subventions d'investissement sont introduites par la LOLF au PAP 2023, leur réalisation 2022 est sans objet.
+<!-- /tableau -->
 
 <!-- p. 153 -->
 
@@ -6380,7 +6145,7 @@ En 2023, le programme valorisation des données s’est poursuivi, pour atteindr
 #### 1.1 – Amplifier la lutte contre les trafics et la criminalité organisée
 
 <!-- tableau id=p157-t353 pages=157 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 Cible | 2023 Réalisation | Atteinte de la cible | 2024 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6443,7 +6208,7 @@ Avec un résultat de 90 organisations entravées et une progression de +17 % par
 #### 1.2 – Garantir la conformité des marchandises sur l'ensemble de la chaîne logistique
 
 <!-- tableau id=p158-t630 pages=158 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 Cible | 2023 Réalisation | Atteinte de la cible | 2024 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6511,7 +6276,7 @@ Avec 29 534 constatations en 2023, la cible inscrite au PAP 2023 a été atteint
 #### 2.1 – Accompagner les entreprises en sécurisant leurs opérations douanières
 
 <!-- tableau id=p160-t251 pages=160 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 Cible | 2023 Réalisation | Atteinte de la cible | 2024 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6545,7 +6310,7 @@ Le taux 2023 a dépassé la cible, de +6 points. Ce résultat s’explique notam
 #### 2.2 – Consolider l'accompagnement des entreprises
 
 <!-- tableau id=p160-t670 pages=160 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 Cible | 2023 Réalisation | Atteinte de la cible | 2024 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6584,7 +6349,7 @@ La baisse du taux global provient d’une diminution du taux de satisfaction con
 #### 3.1 – Faire de la donnée un outil central de la douane
 
 <!-- tableau id=p161-t531 pages=161 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2021 Réalisation | 2022 Réalisation | 2023 Cible | 2023 Réalisation | Atteinte de la cible | 2024 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6638,10 +6403,8 @@ Elle s’établit à 31,4 % pour l’année 2023 et a donc dépassé la cible. C
 
 ##### 2023 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-##### 2023 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p163-t244 pages=163 lignes="Prévision LFI 2023|Consommation 2023" -->
-2023 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2023 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6664,10 +6427,8 @@ Elle s’établit à 31,4 % pour l’année 2023 et a donc dépassé la cible. C
 | Total des AE consommées 1 295 988 100 242 380 783 29 543 871 78 101 663 |  |  |  |  |  | 1 646 014 418 |  |
 <!-- /tableau -->
 
-##### 2023 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p163-t570 pages=163-164 lignes="Prévision LFI 2023|Consommation 2023" -->
-2023 / CRÉDITS DE PAIEMENT
+- **Titre** : 2023 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6695,10 +6456,8 @@ Elle s’établit à 31,4 % pour l’année 2023 et a donc dépassé la cible. C
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-##### 2022 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p164-t377 pages=164 lignes="Prévision LFI 2022|Consommation 2022" -->
-2022 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2022 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6718,10 +6477,8 @@ Elle s’établit à 31,4 % pour l’année 2023 et a donc dépassé la cible. C
 | Total des AE consommées 1 256 718 774 235 070 744 25 813 715 79 408 401 |  |  |  |  |  |  | 1 597 011 633 |
 <!-- /tableau -->
 
-##### 2022 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p164-t654 pages=164-165 lignes="Prévision LFI 2022|Consommation 2022" -->
-2022 / CRÉDITS DE PAIEMENT
+- **Titre** : 2022 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6744,10 +6501,8 @@ Elle s’établit à 31,4 % pour l’année 2023 et a donc dépassé la cible. C
 <!-- p. 165 -->
 <!-- entete-page: PLR – RAP – Budget général / Budget annexe 165 -->
 
-##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p165-t364 pages=165 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2022 | Autorisations d'engagement › Ouvertes en 2023 | Autorisations d'engagement › Consommées* en 2023 | Crédits de paiement › Consommés* en 2022 | Crédits de paiement › Ouverts en 2023 | Crédits de paiement › Consommés* en 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6770,16 +6525,14 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Ouvertures et annulations* hors titre 2 |  | \+33 438 764 |  |  | \+9 602 271 |  |
 | Total* | 1 597 011 633 | 1 674 445 499 | 1 646 014 418 | 1 581 728 869 | 1 642 352 111 | 1 622 492 297 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 166 -->
 <!-- entete-page: 166 PLR – RAP – Budget général / Budget annexe -->
 
-##### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p166-t182 pages=166 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d'engagement › Ouvertes en 2022 | Autorisations d'engagement › Prévues en LFI pour 2023 | Autorisations d'engagement › Ouvertes en 2023 | Crédits de paiement › Ouverts en 2022 | Crédits de paiement › Prévus en LFI pour 2023 | Crédits de paiement › Ouverts en 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6790,10 +6543,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-##### ARRÊTÉS DE RATTACHEMENT DE ADP
-
 <!-- tableau id=p166-t432 pages=166 -->
-ARRÊTÉS DE RATTACHEMENT DE ADP
+- **Titre** : ARRÊTÉS DE RATTACHEMENT DE ADP
 
 | Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6815,10 +6566,8 @@ ARRÊTÉS DE RATTACHEMENT DE ADP
 <!-- p. 167 -->
 <!-- entete-page: PLR – RAP – Budget général / Budget annexe 167 -->
 
-##### ARRÊTÉS DE RATTACHEMENT DE FDC
-
 <!-- tableau id=p167-t136 pages=167 -->
-ARRÊTÉS DE RATTACHEMENT DE FDC
+- **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
 
 | Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6834,10 +6583,8 @@ ARRÊTÉS DE RATTACHEMENT DE FDC
 | Total | 423 704 | 6 343 764 | 423 704 | 6 343 764 |  |  |  |  |
 <!-- /tableau -->
 
-##### ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
-
 <!-- tableau id=p167-t374 pages=167 -->
-ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
+- **Titre** : ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6845,10 +6592,8 @@ ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
 | Total | 5 265 682 |  | 5 265 682 |  |  |  |  |  |
 <!-- /tableau -->
 
-##### ARRÊTÉS DE REPORT D'AENE
-
 <!-- tableau id=p167-t503 pages=167 -->
-ARRÊTÉS DE REPORT D'AENE
+- **Titre** : ARRÊTÉS DE REPORT D'AENE
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6856,10 +6601,8 @@ ARRÊTÉS DE REPORT D'AENE
 | Total |  | 3 332 686 |  |  |  |  |  |  |
 <!-- /tableau -->
 
-##### ARRÊTÉS DE REPORT DE FDC
-
 <!-- tableau id=p167-t631 pages=167 -->
-ARRÊTÉS DE REPORT DE FDC
+- **Titre** : ARRÊTÉS DE REPORT DE FDC
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6870,10 +6613,8 @@ ARRÊTÉS DE REPORT DE FDC
 <!-- p. 168 -->
 <!-- entete-page: 168 PLR – RAP – Budget général / Budget annexe -->
 
-##### ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
-
 <!-- tableau id=p168-t136 pages=168 -->
-ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
+- **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6881,10 +6622,8 @@ ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 | Total |  | 11 441 904 |  | 9 966 173 |  |  |  |  |
 <!-- /tableau -->
 
-##### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p168-t264 pages=168 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6894,10 +6633,8 @@ DÉCRETS DE TRANSFERT
 | Total | 60 000 | 300 000 | 60 000 | 437 785 |  | 2 810 886 |  | 471 202 |
 <!-- /tableau -->
 
-##### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p168-t420 pages=168 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6907,10 +6644,8 @@ DÉCRETS DE VIREMENT
 | Total | 24 426 957 | 483 030 | 24 426 957 |  | 185 672 | 393 159 | 185 672 | 937 398 |
 <!-- /tableau -->
 
-##### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p168-t576 pages=168 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6918,10 +6653,8 @@ LOIS DE FINANCES RECTIFICATIVES
 | Total |  | 1 390 148 |  |  |  |  |  | 19 391 170 |
 <!-- /tableau -->
 
-##### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p168-t705 pages=168 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6945,10 +6678,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-##### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p169-t405 pages=169 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p169-t405 pages=169 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif 2022 | Chiffrage initial 2023 | Chiffrage actualisé 2023 |
 | --- | --- | --- | --- |
@@ -6963,10 +6695,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p170-t254 pages=170 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6988,13 +6718,11 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 | Total des crédits consommés |  | 1 295 988 100 | 350 026 318 | 1 646 014 418 | 1 295 988 100 | 326 504 197 | 1 622 492 297 |
 | Crédits ouverts - crédits consommés |  | \+764 977 | \+27 666 105 | \+28 431 082 | \+764 977 | \+19 094 838 | \+19 859 815 |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
-##### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p170-t606 pages=170 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7168,10 +6896,8 @@ La consommation 2023 des attributions de produits s’élèvent à 2 M€ en AE 
 <!-- p. 176 -->
 <!-- entete-page: 176 PLR – RAP – Budget général / Budget annexe -->
 
-##### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p176-t151 pages=176 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7193,10 +6919,9 @@ La réserve a été dégelée en intégralité en AE et partiellement en CP pour
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-##### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p176-t495 pages=176 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p176-t495 pages=176 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Transferts de gestion 2022 (1) | Réalisation 2022 (2) | LFI + LFR 2023 (3) | Transferts de gestion 2023 (4) | Réalisation 2023 (5) | Écart à LFI + LFR 2023 (après transferts de gestion) (5 - (3 + 4)) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7207,7 +6932,9 @@ EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 | Total | -7,00 | 16 381,11 | 16 490,13 | \+1,00 | 16 243,05 | -248,08 |
 <!-- /tableau -->
 
-<!-- tableau id=p176-t655 pages=176 unite="(en ETPT)" -->
+<!-- tableau id=p176-t655 pages=176 -->
+- **Unité** : (en ETPT)
+
 | Catégorie d'emplois | Mesures de périmètre en LFI (6) | Mesures de transfert en LFI (7) | Corrections techniques (8) | Impact des schémas d'emplois pour 2023 (5-4)-(2-1)-(6+7+8) | dont extension en année pleine du schéma d'emplois 2022 sur 2023 | dont impact du schéma d'emplois 2023 sur 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1024 – Catégorie A+ | 0,00 | 0,00 | \+54,11 | -5,61 | -6,40 | \+0,79 |
@@ -7228,10 +6955,9 @@ En LFI 2023 le plafond autorisé d’emploi s’élevait à 16 490 équivalents 
 
 -l’impact en ETPT du schéma d’emplois 2023. Le schéma d’emplois de -11 ETP représente une consommation de -94,70 ETPT en 2023 compte tenu de la quotité de travail des agents et de leur durée de présence sur l’année civile. Les corrections techniques (46,77 ETPT) s’expliquent notamment par les promotions inter-catégorielles qui ne sont pas prises en compte dans le schéma d’emplois et qui conduisent à modifier la répartition des effectifs par catégorie.
 
-##### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p177-t449 pages=177 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p177-t449 pages=177 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d'emploi | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois Réalisation | Schéma d'emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7246,10 +6972,8 @@ A périmètre constant, le schéma d’emplois s’établit à -11 ETP en 2023 d
 
 A périmètre courant, les flux d’entrée et de sorties intègrent les transferts d’emplois inscrits dans le PAP 2023 au titre du transfert des missions fiscales à la DGFiP, à savoir 35 transferts sortants. L’évolution des flux de l’année 2023 à périmètre courant est retracée dans les tableaux ci-après
 
-##### SORTIES RÉALISÉES EN 2023
-
 <!-- tableau id=p177-t710 pages=177 -->
-SORTIES RÉALISÉES EN 2023
+- **Titre** : SORTIES RÉALISÉES EN 2023
 
 | (En ETP) | Catégorie A+ | Catégorie A | Catégorie B | Catégorie C | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -7268,10 +6992,8 @@ Les 929 départs réalisés en 2023 se décomposent comme suit :
 
 - les autres départs définitifs (radiation, décès, démissions, fin de contrat et rupture conventionnelle) et les autres départs (départs en détachement hors douane, congé de longue durée, congé parental et disponibilité) s’élèvent respectivement à 92 ETP et 282 ETP. Ces volumes sont comparables à ceux constatés l’an passé avec respectivement 95 ETP et 293 ETP.
 
-##### ENTRÉES RÉALISÉES EN 2023
-
 <!-- tableau id=p178-t233 pages=178 -->
-ENTRÉES RÉALISÉES EN 2023
+- **Titre** : ENTRÉES RÉALISÉES EN 2023
 
 | (En ETP) | Catégorie A+ | Catégorie A | Catégorie B | Catégorie C | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -7288,10 +7010,9 @@ Les 883 entrées se décomposent comme suit :
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-##### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p178-t485 pages=178 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p178-t485 pages=178 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | Prévision LFI | Réalisation | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2023 | dont extension en année pleine du schéma d'emplois 2022 sur 2023 | dont impact du schéma d'emplois 2023 sur 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7302,7 +7023,9 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 16 490,13 | 16 243,05 | -35,00 | 0,00 | -46,77 | -64,29 | \+30,41 | -94,70 |
 <!-- /tableau -->
 
-<!-- tableau id=p178-t630 pages=178 unite="(en ETP)" -->
+<!-- tableau id=p178-t630 pages=178 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois Prévision PAP | ETP au 31/12/2023 Réalisation |
 | --- | --- | --- |
 | Administration centrale | -1,00 | 660,21 |
@@ -7323,10 +7046,8 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
 - La rubrique « Autres » réunit les services à compétence nationale de la DGDDI qui sont, par ordre décroissant des effectifs : la direction nationale garde-côtes des douanes (DNGCD) créée au 1 er juillet 2019, la direction nationale du renseignement et des enquêtes douanières (DNRED), la direction nationale du recrutement et de la formation professionnelle (DNRFP) comprenant les écoles de formation de la Rochelle et de Tourcoing, le centre informatique douanier (CID) et la direction nationale des statistiques et du commerce extérieur (DNSCE), le service d’enquêtes judiciaires des finances (SEJF), et le service d’analyse de risque et de ciblage (SARC).
 
-##### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p179-t318 pages=179 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action ou de la sous-action | Prévision LFI ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -7351,10 +7072,8 @@ En 2023, le programme a réalisé 16 243 ETPT :
 
 - L’action n° 06 « Soutien des services opérationnels » comporte 3 122 ETPT qui correspondent à 19,22 % de l’ensemble des ETPT du programme.
 
-##### RECENSEMENT DU NOMBRE D'APPRENTIS
-
 <!-- tableau id=p179-t690 pages=179 -->
-RECENSEMENT DU NOMBRE D'APPRENTIS
+- **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
 
 | Nombre d’apprentis pour l’année scolaire 2022-2023 | Dépenses de titre 2 Coût total chargé (en M€) | Dépenses hors titre 2 Coût total (en M€) |
 | --- | --- | --- |
@@ -7366,10 +7085,8 @@ Au titre de l’année scolaire 2022-2023, la direction générale des douanes e
 <!-- p. 180 -->
 <!-- entete-page: 180 PLR – RAP – Budget général / Budget annexe -->
 
-##### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p180-t151 pages=180 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios effectifs gestionnaires / effectifs gérés | Ratios effectifs gestionnaires / effectifs gérés | Effectifs intégralement gérés (inclus dans le plafond d’emplois) |
 | --- | --- | --- |
@@ -7474,10 +7191,8 @@ Le périmètre retenu intègre les agents :
 | 92,34 % | 2,30 % | 2,49 % | 2,87 % |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p181-t547 pages=181 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | Exécution 2022 | Prévision LFI 2023 | Exécution 2023 |
 | --- | --- | --- | --- |
@@ -7501,10 +7216,9 @@ Les prestations relatives aux allocations pour perte d’emplois s’élèvent �
 <!-- p. 182 -->
 <!-- entete-page: 182 PLR – RAP – Budget général / Budget annexe -->
 
-##### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p182-t165 pages=182 unite="(en millions d'euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p182-t165 pages=182 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |  |
 | --- | --- |
@@ -7577,10 +7291,8 @@ Les écarts à la baisse portent sur :
 
 - Des retenues pour service non fait liées aux grèves à hauteur de 3,1 M€.
 
-##### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p183-t363 pages=183 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7592,10 +7304,8 @@ COÛTS ENTRÉE-SORTIE
 
 Le tableau ci-dessus détaille par catégorie les coûts moyens d’entrée et de sortie, ainsi que les coûts moyens globaux actualisés à l’issue de la gestion 2023. Ces coûts s’entendent charges patronales incluses, hors CAS « Pensions » et hors prestations sociales. Les coûts afférents aux rémunérations d’activité s’entendent hors charges patronales, hors CAS « Pensions » et hors prestations sociales.
 
-##### MESURES CATÉGORIELLES
-
 <!-- tableau id=p183-t593 pages=183-184 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2023 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7651,7 +7361,7 @@ Le projet 3D (« Développement de la Donnée en Douane ») vise à développer 
 ##### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p185-t404 pages=185 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2020 et années précédentes › AE | 2020 et années précédentes › CP | 2021 Exécution › AE | 2021 Exécution › CP | 2022 Exécution › AE | 2022 Exécution › CP | 2023 Prévision › AE | 2023 Prévision › CP | 2023 Exécution › AE | 2023 Exécution › CP | 2024 Prévision PAP 2024 › AE | 2024 Prévision PAP 2024 › CP | 2025 et années suivantes › AE | 2025 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7661,7 +7371,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p185-t540 pages=185 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -7694,7 +7404,7 @@ FRANCE SESAME est une plateforme numérique interministérielle (ministère de l
 ##### COÛT ET DURÉE DU PROJET
 
 <!-- tableau id=p186-t334 pages=186 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2020 et années précédentes › AE | 2020 et années précédentes › CP | 2021 Exécution › AE | 2021 Exécution › CP | 2022 Exécution › AE | 2022 Exécution › CP | 2023 Prévision › AE | 2023 Prévision › CP | 2023 Exécution › AE | 2023 Exécution › CP | 2024 Prévision PAP 2024 › AE | 2024 Prévision PAP 2024 › CP | 2025 et années suivantes › AE | 2025 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7704,7 +7414,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p186-t469 pages=186 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -7719,10 +7429,8 @@ S’agissant de la couverture géographique de la plateforme, deux vagues d’ou
 <!-- p. 187 -->
 <!-- entete-page: PLR – RAP – Budget général / Budget annexe 187 -->
 
-##### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p187-t166 pages=187 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2023 |  | CP 2023 |
 | --- | --- | --- | --- |
@@ -7732,10 +7440,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2023 (E4 = E1 – E2 – E3) | 20 177 430 | dont CP consommés en 2023 sur engagements 2023 (P4) | 261 203 358 |
 <!-- /tableau -->
 
-##### RESTES À PAYER
-
 <!-- tableau id=p187-t400 pages=187 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7774,10 +7480,8 @@ Dans le détail, les restes à payer au 31 décembre 2023 concernent principalem
 
 ### Justification par action
 
-#### ACTION 01 – Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière.
-
 <!-- tableau id=p189-t222 pages=189 -->
-ACTION 01 – Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière.
+- **Titre** : ACTION 01 – Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière.
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7787,10 +7491,8 @@ ACTION 01 – Surveillance douanière des flux de personnes et de marchandises e
 
 L’action retrace les moyens consacrés à la lutte contre les trafics internationaux de produits prohibés et au démantèlement des organisations criminelles qui se livrent à ces trafics. Elle couvre les contrôles exercés sur les marchandises en mouvement en vue de vérifier leur situation au regard des réglementations douanières ou fiscales.
 
-##### EFFECTIFS
-
 <!-- tableau id=p189-t404 pages=189 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 | Catégorie | ETPT Exécution 2023 |
 | --- | --- |
@@ -7803,10 +7505,8 @@ EFFECTIFS
 
 Les effectifs correspondant à cette action sont ceux des brigades de surveillance douanière présentes sur les frontières tierces terrestres, portuaires, aéroportuaires ainsi que sur les nœuds routiers et autoroutiers, des services régionaux d’enquête (SRE) qui réalisent les contrôles douaniers et fiscaux des entreprises, ainsi que la direction nationale du renseignement et des enquêtes douanières (DNRED) qui dispose de compétences spécialisées en matière de renseignement, d’enquêtes et d’action anti-fraude. Ils intègrent également les effectifs du service d’enquêtes judiciaires des finances (SEJF) qui assure les développements judiciaires de dossiers de délinquance douanière, économique ou financière et constitue un service d’enquête judiciaire spécialisé.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p189-t672 pages=189-190 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -7852,10 +7552,8 @@ L’écart entre les crédits d’investissement inscrits sur l’action 1 du PA
 <!-- p. 191 -->
 <!-- entete-page: PLR – RAP – Budget général / Budget annexe 191 -->
 
-#### ACTION 03 – Préservation de la sécurité et de la sûreté de l'espace national et européen
-
 <!-- tableau id=p191-t167 pages=191 -->
-ACTION 03 – Préservation de la sécurité et de la sûreté de l'espace national et européen
+- **Titre** : ACTION 03 – Préservation de la sécurité et de la sûreté de l'espace national et européen
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7869,10 +7567,8 @@ La Douane exerce la mission de garde-frontières sur les 77 points de passage fr
 
 En mer, la direction nationale garde-côtes des douanes (DNGCD) met en œuvre un dispositif aéronaval dans le cadre de missions de surveillance générale et de contrôle des navires. Ce dispositif participe également à la réalisation des autres missions de l’action de l’État en mer (police des pêches, détection de pollutions du milieu marin, sauvetage et d’assistance en mer). La DNGCD est par ailleurs associée au dispositif de sûreté maritime et de lutte contre le terrorisme maritime et participe aux opérations de contrôle de l’immigration menées sous l’égide de l’agence européenne FRONTEX.
 
-##### EFFECTIFS
-
 <!-- tableau id=p191-t590 pages=191 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 | Catégorie | ETPT Exécution 2023 |
 | --- | --- |
@@ -7888,10 +7584,8 @@ Les effectifs correspondent aux services de pilotage opérationnel des contrôle
 <!-- p. 192 -->
 <!-- entete-page: 192 PLR – RAP – Budget général / Budget annexe -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p192-t157 pages=192 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -7938,10 +7632,8 @@ L’écart entre les crédits d’investissement inscrits sur l’action 03 du P
 <!-- p. 193 -->
 <!-- entete-page: PLR – RAP – Budget général / Budget annexe 193 -->
 
-#### ACTION 04 – Promotion des échanges internationaux et qualité du dédouanement
-
 <!-- tableau id=p193-t180 pages=193 -->
-ACTION 04 – Promotion des échanges internationaux et qualité du dédouanement
+- **Titre** : ACTION 04 – Promotion des échanges internationaux et qualité du dédouanement
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7953,10 +7645,8 @@ Cette action représente l’activité de dédouanement des marchandises import�
 
 L’action s’inscrit dans un mouvement encouragé par de l’Organisation mondiale du commerce (OMC), l’Organisation mondiale des douanes (OMD) et, surtout, par l’Union européenne avec le programme « e-customs » de douanes sans papier. Elle comprend la personnalisation des prestations offertes (statut d’opérateur économique agréé, mission dédiée aux « grands comptes », entretiens-conseils avec les PME), une démarche qualité volontariste (constitution d’un guichet unique national dans lequel la douane devient l’interlocuteur unique pour l’accomplissement de l’ensemble des formalités administratives liées au passage de la frontière) et des méthodes de travail rénovées (recours à l’audit, à l’analyse de risque et au ciblage pour mieux sélectionner les contrôles).
 
-##### EFFECTIFS
-
 <!-- tableau id=p193-t437 pages=193 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 | Catégorie | ETPT Exécution 2023 |
 | --- | --- |
@@ -7967,10 +7657,8 @@ EFFECTIFS
 | Total | 2 988,72 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p193-t591 pages=193 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -8025,10 +7713,8 @@ L’année 2023 a aussi été l’occasion d’offrir un nouveau service en mobi
 <!-- p. 195 -->
 <!-- entete-page: PLR – RAP – Budget général / Budget annexe 195 -->
 
-#### ACTION 05 – Fiscalité douanière, énergétique et environnementale
-
 <!-- tableau id=p195-t167 pages=195 -->
-ACTION 05 – Fiscalité douanière, énergétique et environnementale
+- **Titre** : ACTION 05 – Fiscalité douanière, énergétique et environnementale
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8040,10 +7726,8 @@ Cette action a pour finalité la perception des droits et taxes confiées à la 
 
 Les lois de finances 2019, 2020, 2021, 2022 et 2023 ont acté les transferts de plusieurs fiscalités, ainsi que des amendes, de la DGDDI vers la direction générale des Finances publiques (DGFiP) et la direction des Affaires maritimes (DAM), selon un calendrier établi jusqu’en 2025. Les premiers transferts (dont certains encore en cours) regroupent notamment les taxes sur les boissons non alcooliques, la taxe générale sur les activités polluantes (TGAP), la TVA sur les produits pétroliers, les taxes intérieures de consommation (TIC) portant sur l’électricité, le gaz et le charbon, ainsi que le recouvrement des droits de navigation. En 2023, l’action 05 supporte un transfert au profit de la DGFiP de -35 ETPT au titre de la gestion et du recouvrement des amendes.
 
-##### EFFECTIFS
-
 <!-- tableau id=p195-t468 pages=195 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 | Catégorie | ETPT Exécution 2023 |
 | --- | --- |
@@ -8054,10 +7738,8 @@ EFFECTIFS
 | Total | 1 461,87 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p195-t621 pages=195-196 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -8104,10 +7786,8 @@ L’écart par rapport à la prévision du PAP 2023 s’explique principalement 
 <!-- p. 197 -->
 <!-- entete-page: PLR – RAP – Budget général / Budget annexe 197 -->
 
-#### ACTION 06 – Soutien des services opérationnels
-
 <!-- tableau id=p197-t167 pages=197 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 06 – Soutien des services opérationnels
+- **Titre** : ACTION 06 – Soutien des services opérationnels
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8117,10 +7797,8 @@ ACTION 06 – Soutien des services opérationnels
 
 Cette action regroupe les services dont les activités de soutien permettent l’exercice des missions opérationnelles. Le périmètre de l’action correspond aux fonctions d’état-major et de pilotage des services (commandement et secrétariat général des directions territoriales, services de l’administration centrale), à la gestion des ressources humaines (y compris la formation professionnelle) et des moyens budgétaires, informatiques et immobiliers.
 
-##### EFFECTIFS
-
 <!-- tableau id=p197-t353 pages=197 -->
-EFFECTIFS
+- **Titre** : EFFECTIFS
 
 | Catégorie | ETPT Exécution 2023 |
 | --- | --- |
@@ -8131,10 +7809,8 @@ EFFECTIFS
 | Total | 3 121,92 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p197-t505 pages=197 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -8251,10 +7927,8 @@ La subvention annuelle versée à l’établissement public administratif de la 
 
 Par ailleurs, la Douane a participé au financement de plusieurs organisations internationales, principalement l’Organisation mondiale des douanes (OMD), à hauteur de 0,4 M€ en AE et CP. Une dépense correspondant à la mise en paiement au profit de l’Union européenne des mises à disposition tardives des droits de douane a été effectuée pour un montant de 2,5 M€ en AE et en CP.
 
-#### ACTION 08 – Soutien au réseau des débitants de tabac
-
 <!-- tableau id=p200-t430 pages=200 -->
-ACTION 08 – Soutien au réseau des débitants de tabac
+- **Titre** : ACTION 08 – Soutien au réseau des débitants de tabac
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8264,10 +7938,8 @@ ACTION 08 – Soutien au réseau des débitants de tabac
 
 Cette action regroupe l’ensemble des dépenses d’intervention pour le soutien et la transformation du réseau des débitants de tabac.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p200-t610 pages=200 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |

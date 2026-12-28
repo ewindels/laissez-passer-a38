@@ -72,10 +72,8 @@ La structure de la mission devrait être simplifiée en 2017 par le maintien de 
 
 Les crédits budgétaires de la mission sont complétés par 337 M€ de dépenses fiscales et 723,9 M€ de taxes affectées, soit un total de 1 254 M€ attribués à cette mission.
 
-#### Les principales observations
-
 <!-- tableau id=p005-t381 pages=5 -->
-Les principales observations
+- **Titre** : Les principales observations
 
 |  |
 | --- |
@@ -153,10 +151,8 @@ Par l’effet des trois décrets d’avance, la mission Médias, livre et indust
 
 Cette diminution des crédits fait suite à trois exercices également en baisse. Ces crédits initiaux ont en outre été corrigés à la baisse par l’effet de trois décrets d’avance et d’un décret d’annulation.
 
-##### Tableau n° 1 : La programmation initiale en M€
-
 <!-- tableau id=p009-t517 pages=9 -->
-Tableau n° 1 :  La programmation initiale en M€
+- **Titre** : Tableau n° 1 :  La programmation initiale en M€
 
 | CP | LFI 2015 | Mesures de périmètre et de transfert | Tendanciel | Mesures nouvelles | LFI 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -167,9 +163,9 @@ Tableau n° 1 :  La programmation initiale en M€
 | dont programme 313 | 189,6 | -160,4 | 0 | 0,09 | 29,2 |
 | dont programme 334 | 268,9 | 1,2 | 0,07 | 6,2 | 276,5 |
 | Total mission hors CAS | 714,8 | -158,6 | -5,4 | 10,2 | 561 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
@@ -288,10 +284,8 @@ En 2016, 93 % des AE et 93,7 % des CP inscrits en LFI ont été consommés. Depu
 
 Rapportée aux seuls CP finalement disponibles, cette sous-consommation représente 19,8 M€, soit 3,6 % des crédits. Ce solde relève, pour la plus large part, du programme 180 Presse.  Il s’explique par des engagements tardifs et des paiements différés.
 
-##### Tableau n° 2 : Programmation et exécution des crédits en 2016
-
 <!-- tableau id=p016-t280 pages=16 -->
-Tableau n° 2 :  Programmation et exécution des crédits en 2016
+- **Titre** : Tableau n° 2 :  Programmation et exécution des crédits en 2016
 
 | En M€ LFI | Programme AE 255, 3 | 180 CP 255, 3 | Programme AE 29,2 | 313 CP 29,2 | Programme AE 266 | 334 CP 276,5 | Total AE 550,7 | mission CP 561,1 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -436,7 +430,7 @@ En comparaison de la loi de programmation des finances publiques, l’exécution
 ##### Tableau n° 3 : Comparaison LPFP – exécution 2016
 
 <!-- tableau id=p022-t248 pages=22 -->
-2016
+- **Titre** : 2016
 
 | En CP (M€) | P180 | P313 | P334 | MLIC |
 | --- | --- | --- | --- | --- |
@@ -448,9 +442,9 @@ En comparaison de la loi de programmation des finances publiques, l’exécution
 | Contribution de la mission au CAS pensions (e) | 0 | 0 | 0 | 0 |
 | Exécution 2016 hors fonds de concours et pensions (II = c-d-e) | 231 | 29,1 | 265,5 | 525,6 |
 | Ecart Exécution-LPFP (III=I-II) | 23,2 | -0,1 | 1,9 | 25 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 Les données sur les économies au sens de la LPFP sont en cours de traitement par la DGMIC.
 
@@ -463,10 +457,8 @@ Le report de charge de la mission est présenté dans le tableau suivant. Il exc
 <!-- p. 23 -->
 <!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 2 -->
 
-##### Tableau n° 4 : restes à payer en fin d'exercice (en M€)
-
 <!-- tableau id=p023-t194 pages=23 -->
-Tableau n° 4 : restes à payer en fin d'exercice (en M€)
+- **Titre** : Tableau n° 4 : restes à payer en fin d'exercice (en M€)
 
 |  | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- |
@@ -475,9 +467,9 @@ Tableau n° 4 : restes à payer en fin d'exercice (en M€)
 | Programme 313 |  |  |  |  |
 | Programme 115 |  |  |  |  |
 | Total | 55,1 | 71,4 | 60,7 | 41,1 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 Les restes à payer du programme 180 sont liés notamment au rythme de décaissement du fonds stratégique pour le développement de la presse. La Cour recommandait dans sa note d’exécution budgétaire de 2014 de veiller à ce que le report de charges n’augmente pas. Alors que le montant de 2013 intégrait un « taux de chute » qui estimait la proportion d’engagements qui n’ouvriraient pas de paiements et qui occasionneraient par conséquent des retraits d’EJ, l’année 2015 a vu le début d’un « nettoyage » des engagements antérieurs à 2015, qui ont permis de revenir en 2015 à un montant de restes à payer comparable à celui de 2013. Ce travail a été poursuivi en 2016.
 
@@ -513,17 +505,15 @@ Les dépenses d’intervention s’élèvent en 2016 à 285,5 M€ alors que 313
 
 La dotation totale de l’Agence France Presse qui comprend à la fois les abonnements de l’État (dépenses de fonctionnement) et la compensation des missions d’intérêt général (MIG) (dépenses d’intervention) de l’Agence continue d’augmenter.
 
-##### Tableau n° 5 : Évolution de la dotation versée à l’AFP (abonnements et compensation des MIG entre 2009 et 2015 (en M€)
-
 <!-- tableau id=p025-t259 pages=25 -->
-Tableau n° 5 : Évolution de la dotation versée à l’AFP (abonnements et compensation des MIG entre 2009 et 2015 (en M€)
+- **Titre** : Tableau n° 5 : Évolution de la dotation versée à l’AFP (abonnements et compensation des MIG entre 2009 et 2015 (en M€)
 
 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | Prev. 2017 | Variation 2009 – 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 111,4 | 113,4 | 115,4 | 117,9 | 119,6 | 123 | 126 | 127,4 | 132,4 | 14,4 % |
-<!-- /tableau -->
 
-Source : RAP, Chorus, DGMIC
+- **Source** : RAP, Chorus, DGMIC
+<!-- /tableau -->
 
 En 2016, la seule compensation des missions d’intérêt général aura été augmenté de 2,4 M€ par rapport à 2015 (+ 1,6 M€ par rapport au COM 2014-2018). En 2017, la LFI prévoit une nouvelle augmentation de la compensation de 5 M€ à 110,8 M€ (+ 4,6 M€ par rapport à l’annuité 2017 prévue dans le COM 2017).
 
@@ -557,10 +547,8 @@ Le chantier est divisé en deux phases. La première a été inaugurée en avril
 <!-- p. 27 -->
 <!-- entete-page: MISSION MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES 2 -->
 
-##### Tableau n° 6 : Restauration du quadrilatère Richelieu (en M€)
-
 <!-- tableau id=p027-t193 pages=27 -->
-Tableau n° 6 :  Restauration du quadrilatère Richelieu (en M€)
+- **Titre** : Tableau n° 6 :  Restauration du quadrilatère Richelieu (en M€)
 
 | AE=CP (M€) | Phase 1 | Phase 2 | Total |
 | --- | --- | --- | --- |
@@ -570,9 +558,9 @@ Tableau n° 6 :  Restauration du quadrilatère Richelieu (en M€)
 | Clos et couvert (MCC) (P175) | 17,60 | 16,60 | 34,20 |
 | Total | 125,14 | 107,23 | 232,37 |
 | dont part Culture | 82,50 | 107,20 | 189,70 |
-<!-- /tableau -->
 
-Source : DGMIC
+- **Source** : DGMIC
+<!-- /tableau -->
 
 Au regard de ces éléments, on discerne mal comment les 52,6 M€ prévus par la DGMIC dans son échéancier de paiements pourront permettre de financer la deuxième phase du projet, d’autant qu’un certain nombre d’éléments ne semblent pas pris en compte à ce stade (muséographie, opérations financées par du mécénat, premier équipement).
 
@@ -613,10 +601,8 @@ Les opérateurs relevant de la mission sont de deux types, ceux qui sont financ�
 
 L’ensemble de ces opérateurs est rattaché au programme 334.
 
-##### Tableau n° 7 : Évolution des subventions pour charges de service public (en M€)
-
 <!-- tableau id=p028-t647 pages=28-29 -->
-Tableau n° 7 : Évolution des subventions pour charges de service public (en M€)
+- **Titre** : Tableau n° 7 : Évolution des subventions pour charges de service public (en M€)
 
 |  | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2015/2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

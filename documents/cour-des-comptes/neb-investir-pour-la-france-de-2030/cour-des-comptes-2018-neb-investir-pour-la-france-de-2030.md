@@ -90,10 +90,8 @@ Source : Cour des comptes d’après les données de la LFI 2018 et de Chorus. N
 
 ## Synthèse
 
-##### Les chiffres clés de la mission
-
 <!-- tableau id=p004-t242 pages=4 -->
-Les chiffres clés de la mission
+- **Titre** : Les chiffres clés de la mission
 
 |  | PIA 3 | PIA 1 et 2 (*) |
 | --- | --- | --- |
@@ -101,9 +99,9 @@ Les chiffres clés de la mission
 | Montant des enveloppes de crédits disponibles (AE en M€) | 10 000 | 39 050 |
 | dont crédits maastrichtiens (**) | 6 000 | 13 220 |
 | Part de crédits maastrichtiens | 60 % | 33,9 % |
-<!-- /tableau -->
 
-Notes : (*) Sur le périmètre des quatre « opérateurs » du PIA 3 = CDC, ADEME, ANR, Bpifrance. Les montants de crédits du PIA 3 correspondent à l’enveloppe telle que modifiée par redéploiements en gestion 2018.
+- **Note** : (*) Sur le périmètre des quatre « opérateurs » du PIA 3 = CDC, ADEME, ANR, Bpifrance. Les montants de crédits du PIA 3 correspondent à l’enveloppe telle que modifiée par redéploiements en gestion 2018.
+<!-- /tableau -->
 
 (**) Les crédits « maastrichtiens » correspondent au volet subventionnel du PIA, qui peut prendre dans la mission Investissements d’avenir, la forme de subventions, de dotations décennales et d’avances remboursables. Les crédits « non maastrichtiens » correspondent aux seules prises de participation, dès lors que celles-ci sont celles d’un investisseur avisé.
 
@@ -158,10 +156,8 @@ Au demeurant, devant la grande diversité des opérations financées par le PIA 
 
 8 COUR DES COMPTES
 
-###### Tableau n° 1 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
-
 <!-- tableau id=p008-t204 pages=8 -->
-Tableau n° 1 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
+- **Titre** : Tableau n° 1 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
 
 | N° 2017 | Recommandation formulée au sein de la note d’exécution budgétaire 2017 | Réponse de l’administration | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- |
@@ -170,10 +166,8 @@ Tableau n° 1 : Suivi des recommandations formulées au titre de l’exécution 
 
 <!-- p. 9 -->
 
-###### MISSION INVESTISSEMENTS D’AVENIR 9
-
 <!-- tableau id=p009-t178 pages=9 -->
-MISSION INVESTISSEMENTS D’AVENIR 9
+- **Titre** : MISSION INVESTISSEMENTS D’AVENIR 9
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -478,10 +472,8 @@ De même s’agissant des CP 2018, une concentration de la consommation est obse
 
 ###### 1.2.2.2 Une surconsommation des crédits votés induites par les redéploiements de la LFR
 
-###### Tableau n° 3 : Des crédits ouverts à l’exécution en 2018 (en M€)
-
 <!-- tableau id=p025-t225 pages=25 -->
-Tableau n° 3 :  Des crédits ouverts à l’exécution en 2018 (en M€)
+- **Titre** : Tableau n° 3 :  Des crédits ouverts à l’exécution en 2018 (en M€)
 
 | En € | Programme 421 › AE | Programme 421 › CP | Programme 422 › AE | Programme 422 › CP | Programme 423 › AE | Programme 423 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -503,9 +495,9 @@ Tableau n° 3 :  Des crédits ouverts à l’exécution en 2018 (en M€)
 | › Annulation de crédits gelés ( d ) |  | 0,00 |  | 0,00 |  | 0,00 | 0,00 | 0,00 |
 | Crédits disponibles | 900,00 | 142,50 | 2 370,00 | 227,00 | 1 683,50 | 743,50 | 4 953,50 | 1 113,00 |
 | Crédits consommés | 650,00 | 142,50 | 2 370,00 | 227,00 | 983,50 | 743,50 | 4 003,50 | 1 113,00 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après des données du SGPI
+- **Source** : Cour des comptes d’après des données du SGPI
+<!-- /tableau -->
 
 Les reports d’AE et les redéploiements se traduisent par un écart entre crédits votés et crédits disponibles puis exécutés. Cet écart, lisible en détail au tableau ci-dessus, est représenté synthétiquement au graphique ci-dessous, montrant le passage de la LFI à l’exécution en CP.
 
@@ -860,10 +852,8 @@ Les tableaux ci-après rappellent le nombre d’actions et les moyens dévolus �
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
-###### Tableau n° 4 : répartition des enveloppes de crédits (AE en M€) par programmes et opérateurs du PIA 3 au 1er janvier 2019
-
 <!-- tableau id=p042-t206 pages=42 -->
-Tableau n° 4 : répartition des enveloppes de crédits (AE en M€) par programmes et opérateurs du PIA 3 au 1er janvier 2019
+- **Titre** : Tableau n° 4 : répartition des enveloppes de crédits (AE en M€) par programmes et opérateurs du PIA 3 au 1er janvier 2019
 
 | Programme | CDC | Bpifrance | ANR | ADEME | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -871,14 +861,12 @@ Tableau n° 4 : répartition des enveloppes de crédits (AE en M€) par program
 | 422 - Valorisation de la recherche (5 actions) | 1 050 | 500 | 850 | 850 | 3 250 |
 | 423 - Accélération de la modernisation des entreprises (9 actions) | 985 | 2 715 | 0 | 150 | 3 850 |
 | Total mission | 2 935 | 3 215 | 2 850 | 1 000 | 10 000 |
+
+- **Source** : Cour des comptes d’après des données du SGPI.
 <!-- /tableau -->
 
-Source : Cour des comptes d’après des données du SGPI.
-
-###### Tableau n° 5 : répartition des actions et des crédits (AE en M€) entre opérateurs du PIA 3
-
 <!-- tableau id=p042-t374 pages=42 -->
-Tableau n° 5 : répartition des actions et des crédits (AE en M€) entre opérateurs du PIA 3
+- **Titre** : Tableau n° 5 : répartition des actions et des crédits (AE en M€) entre opérateurs du PIA 3
 
 | Programme | CDC | Bpifrance | ANR | ADEME | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -886,19 +874,17 @@ Tableau n° 5 : répartition des actions et des crédits (AE en M€) entre opé
 | Volume des AE concernées (M€) | 2 685 | 3 465 | 2 850 | 1 000 | 10 000 |
 | dont crédits "maastrichtiens" (subventions et dotations décennales) en M€ | 985 | 1565 | 2 850 | 600 | 6 000 |
 | Part de crédits "maastrichtiens" | 37% | 45% | 100% | 60% | 60% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après des données du SGPI. Note : (*) une même action du PIA pouvant être mise en œuvre par plusieurs opérateurs, le total des actions affiché par opérateur (30) est supérieur au nombre d’actions des programmes 421, 422 et 423 (21).
+- **Source** : Cour des comptes d’après des données du SGPI. Note : (*) une même action du PIA pouvant être mise en œuvre par plusieurs opérateurs, le total des actions affiché par opérateur (30) est supérieur au nombre d’actions des programmes 421, 422 et 423 (21).
+<!-- /tableau -->
 
 Par rapport aux précédents PIA (voir tableau ci-dessous), on relève le poids accru de la CDC et de Bpifrance, ces deux opérateurs étant chargés de gérer plus de la moitié des enveloppes.
 
 <!-- p. 43 -->
 <!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 43 -->
 
-###### Tableau n° 6 : répartition des actions et des crédits entre les mêmes opérateurs au titre des PIA précédents
-
 <!-- tableau id=p043-t207 pages=43 -->
-Tableau n° 6 : répartition des actions et des crédits entre les mêmes opérateurs au titre des PIA précédents
+- **Titre** : Tableau n° 6 : répartition des actions et des crédits entre les mêmes opérateurs au titre des PIA précédents
 
 | Programme | CDC | Bpifrance | ANR | ADEME | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -907,9 +893,9 @@ Tableau n° 6 : répartition des actions et des crédits entre les mêmes opéra
 | Répartition | 14,6 % | 17,9 % | 60,1 % | 7,4 % | 100,0 % |
 | dont crédits "maastrichtiens" en M€ | 2 900 | 3 400 | 4 670 | 2 250 | 13 220 |
 | part des crédits "maastrichtiens" | 50,9 % | 48,6 % | 19,9 % | 77,9 % | 33,9 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après une réponse du SGPI à un questionnaire parlementaire (PLF 2018).
+- **Source** : Cour des comptes d’après une réponse du SGPI à un questionnaire parlementaire (PLF 2018).
+<!-- /tableau -->
 
 Un tableau détaillé des enveloppes attribuées par action et par opérateur du PIA 3 figure en annexe.
 
@@ -1096,7 +1082,6 @@ Cour des comptes, Le budget de l’État en 2017, rapport annuel prévu par le 4
 ‐ les notes d’exécution budgétaire 2017 (NEB) relatives aux Investissements d’avenir, aux Recettes non fiscales ainsi qu’aux Participations financières de l’État (CAS PFE).
 
 <!-- p. 54 -->
-<!-- pied-page: **les estimations de CP au-delà de 2021 tiennent compte des mouvements internes en AE effectués en LFR 2018 -->
 
 54 COUR DES COMPTES
 
@@ -1143,10 +1128,8 @@ Cour des comptes, Le budget de l’État en 2017, rapport annuel prévu par le 4
 <!-- p. 55 -->
 <!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 55 -->
 
-#### Annexe n° 3 : Enveloppes des actions PIA 3 au 1er janvier 2019 et détail de la budgétisation 2018
-
 <!-- tableau id=p055-t215 pages=55 -->
-Annexe n° 3 : Enveloppes des actions PIA 3 au 1er janvier 2019 et détail de la budgétisation 2018
+- **Titre** : Annexe n° 3 : Enveloppes des actions PIA 3 au 1er janvier 2019 et détail de la budgétisation 2018
 
 | Identifiant Action | Opérateur | PIA | P rogramme LOLF | Répartition au 01/01/2019 avances fonds Dotations subventions Total remboursables propres décennales | Répartition au 01/01/2019 avances fonds Dotations subventions Total remboursables propres décennales | Répartition au 01/01/2019 avances fonds Dotations subventions Total remboursables propres décennales | Répartition au 01/01/2019 avances fonds Dotations subventions Total remboursables propres décennales | Répartition au 01/01/2019 avances fonds Dotations subventions Total remboursables propres décennales |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1181,7 +1164,7 @@ Annexe n° 3 : Enveloppes des actions PIA 3 au 1er janvier 2019 et détail de la
 | Grands défis | CDC | 3 | 423 |  | 700 000 000 |  |  | 700 000 000 |
 | TOTAL |  |  |  | 950 000 000 | 4 000 000 000 | 3 050 000 000 | 2 000 000 000 | 10 000 000 000 |
 
-* N'inclut pas l'augmentation de l'enveloppe de +33,5 M€ en exécution et issue des redéploiements en LFR 2018 depuis les programmes 192 et 343 des anciens PIA
+- **Note** : * N'inclut pas l'augmentation de l'enveloppe de +33,5 M€ en exécution et issue des redéploiements en LFR 2018 depuis les programmes 192 et 343 des anciens PIA
 <!-- /tableau -->
 
 <!-- p. 56 -->
@@ -1219,7 +1202,7 @@ Subventions et dotations décennales
 0
 
 <!-- tableau id=p056-t412 pages=56 -->
-Bpifrance CDC Ademe ANR Total
+- **Titre** : Bpifrance CDC Ademe ANR Total
 
 |  |
 | --- |
@@ -1293,10 +1276,8 @@ Source : LFI 2018 et PAP 2019 de la mission. La répartition en % se lit sur l�
 
 Le contenu et les modalités de financement retenues pour les différentes actions des programmes de la mission sont présentés dans les trois tableaux suivants.
 
-###### Tableau n° 1 : présentation synthétique des sept actions du P. 421
-
 <!-- tableau id=p058-t319 pages=58-60 -->
-Tableau n° 1 :  présentation synthétique des sept actions du P. 421
+- **Titre** : Tableau n° 1 :  présentation synthétique des sept actions du P. 421
 
 | Action | Contenu | Modalités de financement |
 | --- | --- | --- |
@@ -1314,10 +1295,8 @@ Tableau n° 1 :  présentation synthétique des sept actions du P. 421
 
 Source : Cour des comptes d’après les projets annuels de performance (PAP) du programme 421
 
-###### Tableau n° 2 : présentation synthétique des actions du P. 422
-
 <!-- tableau id=p060-t382 pages=60-63 -->
-Tableau n° 2 : présentation synthétique des actions du P. 422
+- **Titre** : Tableau n° 2 : présentation synthétique des actions du P. 422
 
 | Action | Contenu | Modalités de financement |
 | --- | --- | --- |
@@ -1338,10 +1317,8 @@ Source : Cour des comptes d’après les projets annuels de performance (PAP) du
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
 
-###### Tableau n° 3 : Présentation synthétique des neuf actions du P. 423
-
 <!-- tableau id=p064-t194 pages=64-67 -->
-Tableau n° 3 :  Présentation synthétique des neuf actions du P. 423
+- **Titre** : Tableau n° 3 :  Présentation synthétique des neuf actions du P. 423
 
 | Action | Contenu | Modalités de financement |
 | --- | --- | --- |
@@ -1516,10 +1493,8 @@ Dans le domaine du numérique, En 2019, les AAP suivants devraient être lancés
 
 - Dans le cadre de l’action « intégration des SATT, incubateurs et accélérateurs » (programme 422), des appels à projets vont être lancés en 2019, en vue de financer des initiatives d’accompagnement de jeunes start-up « deep tech » d’une part et des dispositifs sensibilisant les chercheurs à l’entreprenariat d’autre part.
 
-###### Tableau n° 4 : Liste des AAP et AMI lancés dans le cadre du PIA 3
-
 <!-- tableau id=p076-t534 pages=76 -->
-Tableau n° 4 : Liste des AAP et AMI lancés dans le cadre du PIA 3
+- **Titre** : Tableau n° 4 : Liste des AAP et AMI lancés dans le cadre du PIA 3
 
 | Statut Clos | Action Ecoles universitaires de recherche | AAP AMI AAP | Intitulé Ecoles universitaires de recherche (1ère vague) | Programmes LOLF 421 | Opérateur ANR | Lancement (publication JO) 20/02/2017 | Clôture (intermédiaire ou finale) 08/06/2017 | Nombre de dossiers sélectionnés 29 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1576,9 +1551,9 @@ Tableau n° 4 : Liste des AAP et AMI lancés dans le cadre du PIA 3
 | Lancement Clôture Nombre de AAP Programmes Statut Action Intitulé Opérateur (publication (intermédiaire dossiers AMI LOLF JO) ou finale) sélectionnés Accompagnement Mutualisation de moyens au service En et transformation AAP des filières et plateformes 423 BPI 19/11/2018 29/01/2020 ligne des filières numériques de filières | Lancement Clôture Nombre de AAP Programmes Statut Action Intitulé Opérateur (publication (intermédiaire dossiers AMI LOLF JO) ou finale) sélectionnés Accompagnement Mutualisation de moyens au service En et transformation AAP des filières et plateformes 423 BPI 19/11/2018 29/01/2020 ligne des filières numériques de filières | Lancement Clôture Nombre de AAP Programmes Statut Action Intitulé Opérateur (publication (intermédiaire dossiers AMI LOLF JO) ou finale) sélectionnés Accompagnement Mutualisation de moyens au service En et transformation AAP des filières et plateformes 423 BPI 19/11/2018 29/01/2020 ligne des filières numériques de filières | Lancement Clôture Nombre de AAP Programmes Statut Action Intitulé Opérateur (publication (intermédiaire dossiers AMI LOLF JO) ou finale) sélectionnés Accompagnement Mutualisation de moyens au service En et transformation AAP des filières et plateformes 423 BPI 19/11/2018 29/01/2020 ligne des filières numériques de filières | Lancement Clôture Nombre de AAP Programmes Statut Action Intitulé Opérateur (publication (intermédiaire dossiers AMI LOLF JO) ou finale) sélectionnés Accompagnement Mutualisation de moyens au service En et transformation AAP des filières et plateformes 423 BPI 19/11/2018 29/01/2020 ligne des filières numériques de filières | Lancement Clôture Nombre de AAP Programmes Statut Action Intitulé Opérateur (publication (intermédiaire dossiers AMI LOLF JO) ou finale) sélectionnés Accompagnement Mutualisation de moyens au service En et transformation AAP des filières et plateformes 423 BPI 19/11/2018 29/01/2020 ligne des filières numériques de filières | Lancement Clôture Nombre de AAP Programmes Statut Action Intitulé Opérateur (publication (intermédiaire dossiers AMI LOLF JO) ou finale) sélectionnés Accompagnement Mutualisation de moyens au service En et transformation AAP des filières et plateformes 423 BPI 19/11/2018 29/01/2020 ligne des filières numériques de filières | Lancement Clôture Nombre de AAP Programmes Statut Action Intitulé Opérateur (publication (intermédiaire dossiers AMI LOLF JO) ou finale) sélectionnés Accompagnement Mutualisation de moyens au service En et transformation AAP des filières et plateformes 423 BPI 19/11/2018 29/01/2020 ligne des filières numériques de filières |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | En ligne | Sociétés universitaires et de recherche | AMI | Sociétés universitaires et de recherche | 421 | CDC | 23/03/2018 | 31/03/2023 |
-<!-- /tableau -->
 
-Source : SGPI, réponse à questionnaire de la Cour des comptes
+- **Source** : SGPI, réponse à questionnaire de la Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
@@ -1597,10 +1572,8 @@ Quatre mouvements internes au PIA 3 sont intervenus, exclusivement en AE, entre 
 
 Par ailleurs, les reliquats de crédits des PIA 1 et 2 affectés à l’action « concours d’innovation » du PIA 3, laquelle prend la suite d’actions semblables des PIA 1 et 2, ont été redéployés vers le programme 423 par rétablissement de crédits sur les programme 343 et 192. Le détail de ces mouvements est présenté dans les tableaux suivants.
 
-###### Tableau n° 5 : Redéploiements PIA 3 sur AE consommées
-
 <!-- tableau id=p080-t513 pages=80 -->
-Tableau n° 5 : Redéploiements PIA 3 sur AE consommées
+- **Titre** : Tableau n° 5 : Redéploiements PIA 3 sur AE consommées
 
 | Action contributrice › Programme de soutien à l'innovation majeure | PIA | Opérateur donneur | Nature de crédits › Subventions / Avances | Montant redéployé (M€) | N° de programme | Action cible | PIA | Opérateur receveur | Nature de crédits › Subventions / Avances remboursabl | Montant redéployé (M€) | N° de programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1611,26 +1584,24 @@ Tableau n° 5 : Redéploiements PIA 3 sur AE consommées
 | transformation des filières | 3 | Bpifrance | remboursables | 50 | 423 | collaborative | 3 | Bpifrance | es | 50 | 423 |
 | Accompagnement et |  |  | Subventions / Avances |  |  | Développement des écosystèmes d'innovation |  | Caisse des dépôts et | Subventions / Avances remboursabl |  |  |
 | transformation des filières | 3 | Bpifrance | remboursables | 50 | 423 | performants ‐ Nano 2022 | 3 | consignations | es | 50 | 422 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après des données du SGPI
+- **Source** : Cour des comptes d’après des données du SGPI
+<!-- /tableau -->
 
 <!-- p. 81 -->
 <!-- entete-page: MISSION INVESTISSEMENTS D’AVENIR 81 -->
 
-###### Tableau n° 6 : Redéploiements PIA 3 sur AE non consommées
-
 <!-- tableau id=p081-t209 pages=81 -->
-Tableau n° 6 : Redéploiements PIA 3 sur AE non consommées
+- **Titre** : Tableau n° 6 : Redéploiements PIA 3 sur AE non consommées
 
 | Action contributrice › Industrie du futur ‐ FDG | PIA | Opérateur donneur | Nature de crédits | Montant redéployé (M€) | N° de programme | Action cible › Développement des écosystèmes d'innovation | PIA | Opérateur receveur › Caisse des dépôts et | Nature de crédits | Montant redéployé (M€) | N° de programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | prêt industrie du futur | 3 | Bpifrance | Subventions | 200 | 423 | performants ‐ Nano 2022 | 3 | consignations Subventions |  | 200 | 422 |
 | Nouveaux écosystèmes |  |  | Subventions / dotations |  |  | Développement des écosystèmes d'innovation |  |  | Subventions / dotations |  |  |
 | d'innovation | 3 | ANR | décennales | 105 | 422 | performants ‐ RHU | 3 | ANR | décennales | 105 | 422 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après des données du SGPI
+- **Source** : Cour des comptes d’après des données du SGPI
+<!-- /tableau -->
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->

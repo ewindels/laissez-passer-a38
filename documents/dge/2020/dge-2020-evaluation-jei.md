@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: 1 -->
 
 # ´Evaluation du dispositif Jeune entreprise innovante (JEI) Un exemple d’application du mod`ele d’analyse de sensibilit´e
 
@@ -37,7 +36,6 @@ En supposant qu’apr`es appariement, l’une des deux entreprises pr´esentent 
 ∗Auteur correspondant, Insee, simon.quantin@insee.fr †Insee ‡Crest-Ensae
 
 <!-- p. 2 -->
-<!-- pied-page: 2 -->
 
 # Table des mati`eres
 
@@ -74,7 +72,6 @@ En supposant qu’apr`es appariement, l’une des deux entreprises pr´esentent 
 <!-- /sommaire -->
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 1 Introduction
 
@@ -87,7 +84,6 @@ Afin de r´eduire leurs contraintes de financement et leur difficult´e `a recru
 \1. voir Kerr et Nanda (2015) pour une revue de litt´erature sur le financement de l’innovation avec une distinction entre entreprises matures et nouvellement cr´e´ees.
 
 <!-- p. 4 -->
-<!-- pied-page: 4 -->
 
 Les effets du dispositif JEI, essentiellement sur l’emploi et les salaires, ont ´et´e question-n´es `a plusieurs reprises depuis sa mise en place en 2004. En se restreignant aux entreprises cr´e´ees avant l’entr´ee en vigueur du dispositif JEI dans le secteur des services aux entre-prises 2, Lelarge (2008), en s’appuyant sur une m´ethode de diff´erence de diff´erences apr`es appariement sur plusieurs grandeurs socio´economiques, met en ´evidence que b´en´eficier des aides JEI acrroˆıtrait la dynamique de l’emploi, la croissance du salaire par tˆete et ainsi celle de la masse salariale (hors cotisations sociales patronales). Ces conclusions seront en partie contredites dans sa th`ese, o`u sur un champ similaire mais en adoptant une approche ´econom´etrique diff´erente, Lelarge (2009) ne conclut plus `a un ´eventuel effet du dispositif `a tr`es court terme sur l’emploi. Ces deux travaux d’´evaluation s’accordent cependant sur un effet positif `a court terme sur le salaire moyen au sein des entreprises b´en´eficiaires sans augmentation du coˆut du travail pour l’entreprise. Hall´ep´ee et Houlou-Garcia (2012) s’int´eressent aussi aux effets sur la dynamique de l’emploi des entreprises b´en´eficiaires qui entrent dans le dispositif en 2004 ou en 2005, mais `a moyen terme. En s’appuyant sur une d´emarche m´ethodologique identique aux premiers travaux de Lelarge, ils concluent `a un effet important du dispositif JEI, apr`es cinq ans de recours, sur la masse salariale qui r´esulterait `a la fois d’une augmentation de l’emploi et des salaires.
 
@@ -98,7 +94,6 @@ Notre ´etude se propose d’apporter une r´eponse `a ces diff´erentes remarqu
 \2. dans lequel exercent 80 % des JEI cr´e´ees avant 2004. 3. Les entreprises ´evalu´ees ont toutes b´en´efici´e au moins une fois du dispositif entre 2004 et 2012. 4. L’effet sur le salaire moyen dans l’entreprise observ´e sur l’´echantillon complet serait, d’apr`es les auteurs, dˆu `a un effet de composition : les exon´erations de cotisations sociales patronales permettraient d’accroˆıtre les heures travaill´ees des emplois qualifi´es plus rapidement que celles des autres postes, ce qui expliquerait la hausse du salaire moyen au sein de l’entreprise. En effet, ils ne mettent en ´evidence aucune corr´elation positive sur les salaires moyens de chaque cat´egorie.
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 du biais de s´election inobserv´ee qu’il faudrait pour disqualifier toute causalit´e dans les corr´elations mise en ´evidence en supposant son absence.
 
@@ -117,10 +112,9 @@ Les all`egements fiscaux correspondent `a un all`egement d’impˆot sur les soc
 \5. leur cr´eation ne peut r´esulter d’une concentration, restructuration, extension ou reprise d’activit´e. 6. Petites et moyennes entreprises, c’est-`a-dire des entreprises qui emploient moins de 250 personnes (nombre de salari´es moyens annuels) et ont un chiffre d’affaires inf´erieur `a 50 millions d’euros ou un total de bilan inf´erieur `a 43 millions d’euros.
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 <!-- tableau id=p006-t096 pages=6 -->
-Tableau 1 – All`egements fiscaux et exon´erations de cotisations sociales patronales du dispositif JEI
+- **Titre** : Tableau 1 – All`egements fiscaux et exon´erations de cotisations sociales patronales du dispositif JEI
 
 | 2004-2010 | 2011 | 2012-2013 2014-2017 |
 | --- | --- | --- |
@@ -147,7 +141,6 @@ Le cr´edit d’impˆot recherche (et son extension, le cr´edit d’impˆot inn
 \7. au cours de ses 7 premi`eres ann´ees d’activit´e. 8. selon que l’entreprise est soumise `a l’impˆot sur le revenu ou sur les soci´et´es 9. jusqu’`a 100 millions d’euros d’assiette de d´epense 10. dont la nature est pr´esent´ee en Annexe A.
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 modalit´es de calcul du Cir sur la p´eriode de l’´etude 2004-2017.
 
@@ -172,7 +165,6 @@ Pour chaque entreprise b´en´eficiaire du dispositif JEI, nous disposons tout d
 \12. Au total, 3600 entreprises par an touchent au moins une des aides `a l’innovation Bpifrance mentionn´ees ci-dessus.
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 2004 (date d’entr´ee en vigueur de la mesure) et 2016 13. Cependant, comme nous l’avons soulign´e, plusieurs dispositifs d’aides `a la RDI peuvent ˆetre cumul´es par les entreprises qu’elles soient ou non JEI. L’exhaustivit´e des montants annuels au titre du CIR, re¸cus par chaque entreprise entre 2000 et 2016 (auxquels s’ajoutent ceux vers´es au titre du cr´edit d’impˆot innovation `a partir de 2013), nous est fournie par la base MVC-CIR 14. Pour chaque entreprise, nous disposons ´egalement du montant des aides vers´ees, entre 2000 et 2016, par Bpifrance. Ainsi, pour toutes les entreprises, les montants annuels d’aide `a l’innovation de ces diff´erents dispositifs nous sont connus.
 
@@ -193,7 +185,6 @@ Entre 2004 et 2015, 8 868 entreprises ont b´en´efici´e au moins une fois du d
 \16. afin d’int´egrer les emplois d´edi´es `a la recherche dans les Jeunes Entreprises Universitaires qui b´en´eficient aussi des aides du dispositif JEI. Les Jeunes Entreprises Universitaires sont, comme les JEI, des jeunes PME ind´ependantes, mais dont les dirigeants sont des ´etudiants ou des personnes ayant des activit´es d’enseignement ou de recherche, et dont l’activit´e principale vise la valorisation de travaux de recherche men´es au sein d’un ´etablissement d’enseignement sup´erieur.
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 Graphique 1 – Mont´ee en charge du dispositif JEI
 
@@ -252,7 +243,7 @@ Nombre de JEI Exonérations
 Notes : En 2009, les exon´erations de cotisation sociales patronales associ´ees au 2 402 JEI repr´esentaient environ 120 millions d’euros. Source : Acoss Champ : Entreprises b´en´eficiaires du dispositif JEI.
 
 <!-- tableau id=p009-t364 pages=9 -->
-Tableau 2 – Dur´ee de recours au dispositif JEI (en %)
+- **Titre** : Tableau 2 – Dur´ee de recours au dispositif JEI (en %)
 
 | Aˆge `a l’entr´ee | Moins de 5 ans | Aˆge `a la sortie du dispositif › Au moins 5 ans dont ˆage limite | Ensemble |
 | --- | --- | --- | --- |
@@ -261,11 +252,10 @@ Tableau 2 – Dur´ee de recours au dispositif JEI (en %)
 | Entre 2 et 5 ans | 7,5 | 35,5 25,8 | 43,1 |
 | Apr`es 5 ans |  | 5,0 4,2 | 4,9 |
 | Ensemble | 25,3 | 74,7 55,1 | 100 |
+
+- **Lecture** : 17,6 % des entreprises b´en´eficient pour la premi`ere fois d’exon´erations de cotisations sociales l’ann´ee (civile) de leur cr´eation ou l’ann´ee suivante et pour la derni`ere fois avant leur 5e ann´ee d’activit´e.
+- **Source** : Acoss Champ : Entreprises JEI cr´e´ees entre 2004 et 2008.
 <!-- /tableau -->
-
-Lecture : 17,6 % des entreprises b´en´eficient pour la premi`ere fois d’exon´erations de cotisations sociales l’ann´ee (civile) de leur cr´eation ou l’ann´ee suivante et pour la derni`ere fois avant leur 5e ann´ee d’activit´e.
-
-Source : Acoss Champ : Entreprises JEI cr´e´ees entre 2004 et 2008.
 
 Les JEI exercent principalement leur activit´e dans le secteur des services : 41 % d’entre elles sont dans le secteur de la programmation informatique, 34 % dans le secteur de la recherche et du d´eveloppement, et 11 % appartiennent au secteur des services aux entreprises. Une faible proportion des JEI, environ 5%, appartient au secteur manufacturier.
 
@@ -276,10 +266,9 @@ D’autres explications qu’un recours tardif impactent cependant le nombre d�
 \17. c’est-`a-dire pour les entreprises b´en´eficiaires pour lesquelles nous disposons d’un suivi sur les sept ann´ees suivant leur cr´eation.
 
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
 
 <!-- tableau id=p010-t082 pages=10 -->
-Tableau 3 – R´epartition des motifs de sortie du dispositif JEI (en %)
+- **Titre** : Tableau 3 – R´epartition des motifs de sortie du dispositif JEI (en %)
 
 | Motifs de sortie | Sorties pr´ecoces | Sorties ˆage limite | Toutes sorties |
 | --- | --- | --- | --- |
@@ -301,7 +290,7 @@ sa 8e ann´ee. Elle peut aussi ne plus ˆetre ´eligible par exemple apr`es avoi
 La plupart des JEI ont recours fr´equemment au Cir et/ou aux aides Bpifrance au cours de leurs 7 premi`eres ann´ees d’activit´e. Ainsi, 59 % des JEI cr´e´ees `a partir de 2004 ont utilis´e les deux autres dispositifs au moins une fois et seules 10 % n’ont eu recours qu’aux aides JEI (cf. tableau 4). Les b´en´eficiaires qui cumulent les trois dispositifs per¸coivent en moyenne par an un montant d’exon´erations de cotisations sociales patronales au titre du dispositif JEI nettement sup´erieur aux autres b´en´eficiaires, les d´epenses de recherche engag´ees ´eligibles au CIR et aux exon´erations JEI y sont donc en moyenne plus ´elev´ees.
 
 <!-- tableau id=p010-t602 pages=10 -->
-Tableau 4 – Recours aux aides RDI et exon´erations de cotisations sociales au titre du dispositif JEI
+- **Titre** : Tableau 4 – Recours aux aides RDI et exon´erations de cotisations sociales au titre du dispositif JEI
 
 |  | Recours ( %) | Montant de l’exon´eration (en ke) › Moyenne | Montant de l’exon´eration (en ke) › M´ediane | Montant de l’exon´eration (en ke) › P25 P75 |
 | --- | --- | --- | --- | --- |
@@ -310,14 +299,12 @@ Tableau 4 – Recours aux aides RDI et exon´erations de cotisations sociales au
 | JEI+Bpi | 5,5 | 16,5 | 10,0 | 5,4 19,5 |
 | JEI+Cir+Bpi | 59,0 | 40,6 | 29,1 | 15,9 51,7 |
 | Ensemble | 100 | 34,0 | 22,1 | 10,4 43,6 |
+
+- **Note** : Distribution du montant annuel moyen d’exon´erations de cotisations sociales au titre du dispositif JEI.
+- **Source** : MESRI, Acoss, Bpifrance Champ : Entreprises JEI cr´e´ees `a partir de 2004.
 <!-- /tableau -->
 
-Note : Distribution du montant annuel moyen d’exon´erations de cotisations sociales au titre du dispositif JEI.
-
-Source : MESRI, Acoss, Bpifrance Champ : Entreprises JEI cr´e´ees `a partir de 2004.
-
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 ## 4.3 Les jeunes entreprises innovantes en comparaison des autres entre-prises cr´e´ees en France
 
@@ -342,10 +329,9 @@ Avoir une activit´e de recherche et d’innovation semble poser aux futurs b´e
 \19. Seulement 13% des JEI d´eclarent n’avoir rencontr´e aucune difficult´e particuli`ere `a la cr´eation, contre 18% des b´en´eficiaires d’autres aides `a la RDI, et 24% des non b´en´eficiaires d’aides `a la RDI.
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
 
 <!-- tableau id=p012-t221 pages=12 -->
-Tableau 5 – Caract´eristiques sociod´emographiques des cr´eateurs d’entreprise (en %)
+- **Titre** : Tableau 5 – Caract´eristiques sociod´emographiques des cr´eateurs d’entreprise (en %)
 
 |  | JEI | Non JEI B´en´eficiaires RDI | Secteurs |
 | --- | --- | --- | --- |
@@ -370,17 +356,15 @@ Tableau 5 – Caract´eristiques sociod´emographiques des cr´eateurs d’entre
 | › Premi`ere cr´eation d’entreprise | 62 | 56 | 68 |
 | › Existence de chefs d’entreprises dans l’entourage | 73 | 77 | 71 |
 | › Nombre d’entreprises | 311 | 809 | 9 992 |
+
+- **Lecture** : 85 % des entreprises cr´e´ees en France qui ne sont pas des JEI mais qui percevront une aide `a la RDI (CIR et/ou aides Bpifrance) sont cr´e´ees par des hommes. Parmi les entreprises cr´e´ees dans les mˆemes secteurs d’activit´e que les JEI et qui ne b´en´eficieront d’aucune aide RDI, ils sont 80 %.
+- **Source** : Acoss, MESRI, Bpifrance, Enquˆetes Sine Champ : Entreprises cr´e´ees en 2002, 2006, 2010 et 2014 de l’enquˆete Sine, b´en´eficiaires d’aides `a l’innovation ou appartenant aux secteurs des JEI.
 <!-- /tableau -->
 
-Lecture : 85 % des entreprises cr´e´ees en France qui ne sont pas des JEI mais qui percevront une aide `a la RDI (CIR et/ou aides Bpifrance) sont cr´e´ees par des hommes. Parmi les entreprises cr´e´ees dans les mˆemes secteurs d’activit´e que les JEI et qui ne b´en´eficieront d’aucune aide RDI, ils sont 80 %.
-
-Source : Acoss, MESRI, Bpifrance, Enquˆetes Sine Champ : Entreprises cr´e´ees en 2002, 2006, 2010 et 2014 de l’enquˆete Sine, b´en´eficiaires d’aides `a l’innovation ou appartenant aux secteurs des JEI.
-
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 <!-- tableau id=p013-t248 pages=13 -->
-Tableau 6 – Motivations et objectif (en %)
+- **Titre** : Tableau 6 – Motivations et objectif (en %)
 
 |  | JEI Non JEI B´en´eficiaires RDI | Secteurs |
 | --- | --- | --- |
@@ -398,19 +382,17 @@ Tableau 6 – Motivations et objectif (en %)
 | Objectif principal : Plutˆot d´evelopper fortement son entreprise (emploi et in-vestissement) | 83 71 | 33 |
 | Plutˆot assurer son emploi | 17 29 | 67 |
 | Nombre d’entreprises | 311 809 | 9 992 |
+
+- **Lecture** : 47 % des cr´eateurs d’ entreprises dans les secteurs repr´esentatifs des JEI d´eclarent avoir cr´e´e leur entreprise par goˆut d’entreprendre. Ils sont 60% si l’on consid`ere les cr´eateurs d’entreprises qui ne recourront pas au dispositif JEI, mais b´en´eficieront d’aides RDI et 66 % parmi les b´en´eficiaires du dispositif JEI.
+- **Source** : Acoss, MESRI, Bpifrance, Enquˆetes Sine Champ : Entreprises cr´e´ees en 2002, 2006, 2010 et 2014 de l’enquˆete Sine, b´en´eficiaires d’aides `a l’innovation ou appartenant aux secteurs des JEI.
 <!-- /tableau -->
 
-Lecture : 47 % des cr´eateurs d’ entreprises dans les secteurs repr´esentatifs des JEI d´eclarent avoir cr´e´e leur entreprise par goˆut d’entreprendre. Ils sont 60% si l’on consid`ere les cr´eateurs d’entreprises qui ne recourront pas au dispositif JEI, mais b´en´eficieront d’aides RDI et 66 % parmi les b´en´eficiaires du dispositif JEI.
-
-Source : Acoss, MESRI, Bpifrance, Enquˆetes Sine Champ : Entreprises cr´e´ees en 2002, 2006, 2010 et 2014 de l’enquˆete Sine, b´en´eficiaires d’aides `a l’innovation ou appartenant aux secteurs des JEI.
-
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 peut ˆetre dˆu aux besoins de financement souvent importants des entreprises b´en´eficiaires d’aides `a l’innovation. En effet, 32 % des JEI n´ecessitent plus de 80 000 e pour d´emarrer leur activit´e. C’est le cas pour 26 % des b´en´eficiaires d’autres aides `a l’innovation, `a la recherche et au d´eveloppement mais de seulement 4 % des autres cr´eateurs d’entreprises. Par ailleurs, 22 % des fondateurs de JEI et 16 % des cr´eateurs d’entreprises b´en´eficiaires d’autres aides RDI d´eclarent avoir eu des difficult´es `a embaucher du personnel qualifi´e contre 9 % des entrepreneurs des mˆemes secteurs (cf. tableau 7).
 
 <!-- tableau id=p014-t200 pages=14 -->
-Tableau 7 – Difficult´es rencontr´ees et financement `a leur cr´eation (en %)
+- **Titre** : Tableau 7 – Difficult´es rencontr´ees et financement `a leur cr´eation (en %)
 
 |  | JEI | Non JEI B´en´eficiaires RDI | Secteurs |
 | --- | --- | --- | --- |
@@ -438,10 +420,9 @@ Toutefois, les entreprises b´en´eficiaires d’aides `a la RDI ont plus fr´eq
 Les futurs b´en´eficiaires du dispositif JEI, du Cir ou des aides Bpifrance, ont aussi un nombre de dirigeants plus important `a la cr´eation que les entreprises de secteurs similaires non b´en´eficiaires de ces aides. En effet, quand 33 % des JEI et 29 % des b´en´eficiaires d’autres aides `a la RDI ont plus d’un chef d’entreprise ou associ´e, elles ne sont que 9 % chez les non b´en´eficiaires d’aides `a l’innovation.
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 <!-- tableau id=p015-t082 pages=15 -->
-Tableau 8 – L’emploi des entreprises `a leur cr´eation (en %)
+- **Titre** : Tableau 8 – L’emploi des entreprises `a leur cr´eation (en %)
 
 |  | JEI | Non JEI B´en´eficiaires RDI | Secteurs |
 | --- | --- | --- | --- |
@@ -464,10 +445,9 @@ L’enquˆete Sine interroge aussi les entrepreneurs sur leurs r´ealisations, l
 Finalement, pour la tr`es grande majorit´e des caract´eristiques `a la cr´eation pr´esent´ees au sein de cette section, les entreprises b´en´eficiaires du dispositif JEI ressemblent fortement aux entreprises b´en´eficiant d’autres aides `a la RDI (Cir ou aides Bpifrance). En revanche, elles se distinguent assez nettement d’entreprises op´erant dans les mˆemes secteurs d’activit´e, mais ne b´en´eficiant pas d’aides `a la R&D ou l’innovation.
 
 <!-- p. 16 -->
-<!-- pied-page: 16 -->
 
 <!-- tableau id=p016-t225 pages=16 -->
-Tableau 9 – Client`ele et innovation r´ealis´ee au cours de la premi`ere ann´ee d’activit´e (en %)
+- **Titre** : Tableau 9 – Client`ele et innovation r´ealis´ee au cours de la premi`ere ann´ee d’activit´e (en %)
 
 | Innovation |  | JEI d´ej`a r´ealis´ee1 | Non JEI B´en´eficiaires RDI | Secteurs |
 | --- | --- | --- | --- | --- |
@@ -490,14 +470,13 @@ Tableau 9 – Client`ele et innovation r´ealis´ee au cours de la premi`ere ann
 | › Un grand nombre mais avec quelques | clients importants 10 |  | 14 | 7 |
 | › Nombre d’entreprises |  | 311 | 809 | 9 992 |
 | › dont cohorte 2006, 2010 ou 2014 |  | 265 | 601 | 8 346 |
-<!-- /tableau -->
 
-Source : Acoss, MESRI, Bpifrance, Enquˆetes SINE Champ : Entreprises cr´e´ees en 2002, 2006, 2010 et 2014 de l’enquˆete SINE, b´en´eficiaires d’aides `a l’innovation ou appartenant aux secteurs repr´esentatifs des JEI.
+- **Source** : Acoss, MESRI, Bpifrance, Enquˆetes SINE Champ : Entreprises cr´e´ees en 2002, 2006, 2010 et 2014 de l’enquˆete SINE, b´en´eficiaires d’aides `a l’innovation ou appartenant aux secteurs repr´esentatifs des JEI.
+<!-- /tableau -->
 
 [^1]: 1 Uniquement pour les cohortes 2006, 2010 et 2014 Lecture : 18 % des entreprises cr´e´ees en France qui ne sont pas des JEI mais qui percevront une aide `a la RDI d´eclarent avoir une client`ele principalement internationale. C’est le cas pour 28 % des JEI et 12 % des entreprises nouvelles des mˆemes secteurs mais qui ne recourent `a aucune aide RDI.
 
 <!-- p. 17 -->
-<!-- pied-page: 17 -->
 
 5 Appariement sur caract´eristiques observ´ees
 
@@ -516,10 +495,9 @@ Au final, notre ´evaluation porte sur les b´en´eficiaires du dispositif JEI c
 \21. ou au cours de leur premi`ere ann´ee 22. Les cotisations sociales patronales d´eclar´ees int`egrent par exemple les exon´erations JEI pour les entreprises b´en´eficiaires.
 
 <!-- p. 18 -->
-<!-- pied-page: 18 -->
 
 <!-- tableau id=p018-t082 pages=18 -->
-Tableau 10 – R´epartition des JEI cr´e´ees entre 2004 et 2010 (en %)
+- **Titre** : Tableau 10 – R´epartition des JEI cr´e´ees entre 2004 et 2010 (en %)
 
 | Caract´eristiques |  |  |
 | --- | --- | --- |
@@ -531,9 +509,9 @@ Tableau 10 – R´epartition des JEI cr´e´ees entre 2004 et 2010 (en %)
 | dont en activit´e continue sur les 5 premi`eres ann´ees et JEI avant leur 5 ann´ee |  | 38,9 |
 |  | avec emploi ETP ≥ 3 | 7,2 |
 |  | avec emploi ETP < 3 | 31,7 |
-<!-- /tableau -->
 
-Source : MESRI, Acoss, Bpifrance, DADS, calcul des auteurs Champ : Entreprises b´en´eficiaires du dispositif JEI cr´e´ees entre 2004 et 2010.
+- **Source** : MESRI, Acoss, Bpifrance, DADS, calcul des auteurs Champ : Entreprises b´en´eficiaires du dispositif JEI cr´e´ees entre 2004 et 2010.
+<!-- /tableau -->
 
 et 2010, qui ne b´en´eficieront du dispositif qu’`a partir de leur 2e ann´ee (civile) d’activit´e. Le choix de 2004 comme premi`ere ann´ee r´esulte de notre volont´e de ne retenir que les entreprises cr´e´ees apr`es la mise en place du dispositif JEI, tandis que l’´etude des effets du dispositif `a moyen terme (c’est-`a-dire sur les r´esultats observ´es au cours des 5 premi`eres ann´ees d’activit´e) impose 2010 comme derni`ere ann´ee. Les JEI ´evalu´ees devront par ailleurs exercer continˆument leur activit´e pendant 5 ans et avoir un emploi salari´e en ETP inf´erieur `a 3 au cours de leur premi`ere ann´ee d’exercice. Le tableau 10 d´etaille la r´epartition des entreprises b´en´eficiaires du dispositif JEI cr´e´ees entre 2004 et 2010 selon ces diff´erents crit`eres. Il apparaˆıt que se limiter aux entreprises qui ne recourent au dispositif JEI qu’apr`es leur deuxi`eme ann´ee (civile) d’activit´e r´eduit d’un peu plus de la moiti´e le nombre d’entreprises ´evalu´ees. Cette condition est la plus restrictive parmi celles adopt´ees. En tenant compte aussi des autres crit`eres, nous ´evaluons au total le dispositif JEI sur pr`es d’un tiers des b´en´eficiaires cr´e´es entre 2004 et 2010.
 
@@ -546,10 +524,9 @@ Afin de contrˆoler de ces diff´erences de caract´eristiques et donc de r´edu
 \23. Les appariements et les estimations sont men´ees successivement et s´epar´ement par cohorte ; en cela nous autorisons une mˆeme entreprise non b´en´eficiaire `a ˆetre possiblement appari´ee avec plusieurs entreprises b´en´eficiaires, si celles-ci n’appartiennent pas `a la mˆeme cohorte.
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
 
 <!-- tableau id=p019-t101 pages=19 -->
-Tableau 11 – Description des entreprises retenues
+- **Titre** : Tableau 11 – Description des entreprises retenues
 
 |  | Non b´en´eficiaires | JEI |
 | --- | --- | --- |
@@ -572,12 +549,12 @@ Tableau 11 – Description des entreprises retenues
 | 2008 | 13.8 | 14.9 |
 | 2009 | 15.7 | 19.0 |
 | 2010 | 15.1 | 18.4 |
+
+- **Source** : MESRI, Bpifrance, DADS, calcul des auteurs Champ : Entreprises cr´e´ees entre 2004 et 2010 et v´erifiant les crit`eres ´enonc´es `a la section 5.1.
 <!-- /tableau -->
 
-Source : MESRI, Bpifrance, DADS, calcul des auteurs Champ : Entreprises cr´e´ees entre 2004 et 2010 et v´erifiant les crit`eres ´enonc´es `a la section 5.1.
-
 <!-- tableau id=p019-t521 pages=19 -->
-Tableau 12 – Description des entreprises retenues
+- **Titre** : Tableau 12 – Description des entreprises retenues
 
 |  | Non b´en´eficiaires | JEI | Diff´erence de moyennes standardis´ee |
 | --- | --- | --- | --- |
@@ -590,14 +567,12 @@ Tableau 12 – Description des entreprises retenues
 | Part du chiffre d’affaires `a l’export | 0.06 (0.19) | 0.05 (0.17) | 0.056 |
 | (en %) Cr´edits impˆot recherche | 11.80 (71.24) | 14.32 (42.12) | 0.043 |
 | Aides Bpifrance | 7.78 (46.40) | 21.02 (70.24) | 0.222 |
+
+- **Note** : Pour chaque caract´eristique, les colonnes 1 et 2 renseigne la moyenne et l’´ecart-type (entre parenth`eses). Le chiffre d’affaires, les montants de Cir et d’aides Bpifrance sont mesur´es en ke.
+- **Source** : MESRI, Bpifrance, DADS, calcul des auteurs Champ : Entreprises cr´e´ees entre 2004 et 2010. Toutes les entreprises v´erifient les crit`eres ´enonc´es `a la section 5.1.
 <!-- /tableau -->
 
-Note : Pour chaque caract´eristique, les colonnes 1 et 2 renseigne la moyenne et l’´ecart-type (entre parenth`eses). Le chiffre d’affaires, les montants de Cir et d’aides Bpifrance sont mesur´es en ke.
-
-Source : MESRI, Bpifrance, DADS, calcul des auteurs Champ : Entreprises cr´e´ees entre 2004 et 2010. Toutes les entreprises v´erifient les crit`eres ´enonc´es `a la section 5.1.
-
 <!-- p. 20 -->
-<!-- pied-page: 20 -->
 
 Plusieurs caract´eristiques ´economiques sont retenues pour l’appariement. Tout d’abord, l’entreprise du groupe de contrˆole s´electionn´ee doit exercer dans le mˆeme secteur d’activit´e, avoir elle aussi recouru (ou non) aux autres aides R&D avant sa 2e ann´ee d’activit´e, et pr´esenter un emploi strictement positif (ou non) au cours de la premi`ere ann´ee. Sur ces ´el´ements, l’appariement doit donc ˆetre exact. Puis, parmi les entreprises du groupe de contrˆole qui v´erifient ces caract´eristiques, l’entreprise non b´en´eficiaire qui est s´electionn´ee doit aussi avoir un chiffre d’affaire, un montant d’aides (Cir et/ou aides Bpifrance), un volume d’emploi salari´e total et d´edi´e `a la R&D en ´equivalent temps-plein, un salaire horaire moyen, une intensit´e capitalistique, un r´esultat d’exploitation 24 et une rentabilit´e 25 la premi`ere ann´ee d’activit´e et l’ann´ee qui pr´ec`ede son entr´ee dans le dispositif, similaires
 
@@ -614,7 +589,6 @@ V´erifier la qualit´e de l’appariement est une ´etape primordiale dans la d
 \28. tel que d´efini `a la section 3.
 
 <!-- p. 21 -->
-<!-- pied-page: 21 -->
 
 Graphique 2 – Comparaison des distributions apr`es appariement
 
@@ -702,7 +676,6 @@ Contrôles Traités
 Note : Chaque graphique repr´esente la distribution de la variable consid´er´ee, la 1re ann´ee, dans le groupe des JEI (entrant dans le dispositif au cours de leur 2e ann´ee d’activit´e) et dans le groupe des entreprises non b´en´eficiaires auxquelles elles sont appari´ees. La distribution des variables d’emploi salari´e et de salaire horaire moyen est restreinte `a celle des seules entreprises employeuses. De mˆeme, la distribution du Cr´edit Impˆot Recherche et des aides Bpifrance est restreinte `a celle des seules entreprises ayant recouru au moins une fois `a l’une des deux aides.
 
 <!-- p. 22 -->
-<!-- pied-page: 22 -->
 
 6 L’analyse de sensibilit´e sur donn´ees appari´ees
 
@@ -723,7 +696,6 @@ Contrairement aux exp´eriences al´eatoires contrˆol´ees, le recours au dispo
 \29. et donc sans r´efuter son existence.
 
 <!-- p. 23 -->
-<!-- pied-page: 23 -->
 
 Chaque paire compte cependant au moins une entreprise trait´ee (Z = {Zs1 + Zs2 = 1}). D`es lors, la probabilit´e pour que l’entreprise 1 de la paire s soit la b´en´eficiaire du dispositif JEI correspond `a :
 
@@ -758,7 +730,6 @@ Explicitons l’interpr´etation de Γ. Sch´ematiquement, par exemple, Γ = 4 p
 \30. `A ces ´el´ements, il convient d’ajouter 0 < πsi < 1, c’est-`a-dire que chaque entreprise a une chance d’ˆetre b´en´eficiaire du dispositif JEI. Ce point n’est pas compl`etement anodin. En effet, la non connaissance du dispositif JEI pourrait expliquer, de mani`ere certaine, le non recours aux aides octroy´ees par les entreprises de notre groupe de contrˆole. `A cette critique l´egitime, nous proposons deux r´eponses indirectes par notre m´ethodologie. La premi`ere s’appuie sur le fait que toutes les entreprises du groupe de contrˆole recourront au moins une fois au Cir ou aux aides Bpifrance, ce qui nous semble sugg´erer une connaissance des dispositifs publiques de soutien `a l’innovation. On notera par ailleurs que le formulaire du Cr´edit impˆot recherche comporte notamment une case demandant explicitement de pr´eciser si l’entreprise est aussi JEI. La deuxi`eme r´eponse est apport´ee par l’un de nos tests de robustesse o`u nous utilisons cette fois comme groupe de contrˆole pour une entreprise b´en´eficiaire une ann´ee donn´ee, les JEI dont le premier recours aux aides est plus tardif.
 
 <!-- p. 24 -->
-<!-- pied-page: 24 -->
 
 mˆeme qu’elles sont similaires sur plusieurs caract´eristiques. La situation inverse est tout aussi envisageable (80 % de chances pour l’entreprise 2 et 20 % pour l’entreprise 1). Enfin, le mod`ele d’analyse de sensibilit´e autorise aussi des ´ecarts moins importants (60 % pour l’entreprise 1 et 40 % pour l’entreprise 2) mais jamais plus grands que ceux ´enonc´es pr´ec´edemment. `A l’inverse, on notera que lorsque Γ = 1, les probabilit´es d’assignation de chaque entreprise sont identiques et que l’on se ram`ene ainsi au cas de l’ind´ependance conditionnelle, o`u chaque entreprise au sein d’une paire a 50 % de chances d’ˆetre l’entreprise b´en´eficiaire.
 
@@ -815,7 +786,6 @@ n’est pas connue, et donc la probabilit´e d’observer la diff´erence d’em
 Ds = (Zs1 −Zs2)(rCs1 −rCs2)
 
 <!-- p. 25 -->
-<!-- pied-page: 25 -->
 
 `A chaque « borne » du mod`ele d’analyse de sensibilit´e, la diff´erence d’emploi salari´e observ´ee Ds peut prendre deux valeurs possibles lorsque H0 est v´erifi´ee, ±(Rs1 −Rs2), avec des probabilit´es connues, 1 (1+Γ) et Γ (1+Γ) selon l’´egalit´e v´erifi´ee.
 
@@ -848,7 +818,6 @@ En pratique, dans le cas de la statistique de test de Wilcoxon sign´ee du rang,
 \32. qui est alors ´egale, sous H0 `a (Zs1 −Zs2)(rCs1 −rCs2) 33. qui plus est, elles ne d´ependent pas des valeurs de Ds mais de leur rang.
 
 <!-- p. 26 -->
-<!-- pied-page: 26 -->
 
 Nous donnons ci-dessous l’esp´erance et la variance, d´etermin´ees par Rosenbaum (2010), des statistiques T min et T max :
 
@@ -899,7 +868,6 @@ s µsqs = S(S+1)
 2 en l’absence de paires pour lesquelles la diff´erence observ´ee est ´egale (pas de jumeaux) 35. La totalit´e de cette d´emarche pour la statistique de Wilcoxon sign´ee du rang peut ˆetre impl´ement´ee par le package DOS de Rosenbaum (2018).
 
 <!-- p. 27 -->
-<!-- pied-page: 27 -->
 
 Graphique 3 – Une illustration de l’estimateur d’Hodges-Lehmann de l’effet du traitement et de l’intervalle de confiance correspondant
 
@@ -938,7 +906,6 @@ Graphique 4 – Un exemple des valeurs possibles de l’effet du traitement pour
 Note : Intervalles des valeurs possibles de l’effet du traitement (segments verticaux noirs) sur l’emploi salari´e ETP `a trois ans estim´e pour diff´erentes valeurs de Γ, pour les JEI qui b´en´eficient du dispositif `a partir de leur 2e ann´ee d’activit´e. Pour Γ = 1, cet intervalle se r´eduit `a un point car les bornes sup´erieures et inf´erieures sont ´egales. En gris, l’intervalle de confiance `a 95% correspondant. Estimation `a partir de la statistique de test de Wilcoxon sign´ee du rang. Les r´esultats obtenus ne sont sensibles qu’`a un biais de grande amplitude, par exemple Γ = 3.4, puisque ce n’est qu’`a partir de cette valeur que l’intervalle de confiance inclut un effet nul.
 
 <!-- p. 28 -->
-<!-- pied-page: 28 -->
 
 7 R´esultats
 
@@ -957,7 +924,6 @@ En l’absence d’h´et´erog´en´eit´e inobserv´ee, nos estimations font ap
 \37. d´efinie par l’ˆage `a l’entr´ee dans le dispostif 38. y compris ant´erieure `a l’entr´ee dans le dispositif pour les entreprises qui ne recourent pas aux aides avant leur 3e ann´ee d’activit´e
 
 <!-- p. 29 -->
-<!-- pied-page: 29 -->
 
 Graphique 5 – Effet du dispositif sur l’emploi salari´e ETP pour Γ = 1
 
@@ -1020,7 +986,6 @@ Le graphique 6 repr´esente ainsi pour Γ = 2 cet intervalle des valeurs possibl
 \39. bien que ces diff´erences dans le temps ne soient pas significatives. 40. ou d’ampleur importante.
 
 <!-- p. 30 -->
-<!-- pied-page: 30 -->
 
 Graphique 6 – Effet du dispositif sur l’emploi salari´e ETP pour Γ = 2
 
@@ -1059,10 +1024,9 @@ Le graphique 6 montre ainsi que pour les JEI entrant dans le dispositif au cours
 La grandeur Γ quantifie l’ampleur de la diff´erence de probabilit´es de recours au dispositif JEI entre deux entreprises appari´ees. Dans la partie pr´ec´edente, nous avons illustr´e son impact sur la significativit´e des estimations pour l’emploi salari´e ETP. Dans quelle ampleur faudrait-il relˆacher l’hypoth`ese d’ind´ependance conditionnelle pour infirmer, par exemple, la conclusion d’un effet (mˆeme faible) sur l’emploi salari´e ETP quelque soit l’ˆage `a laquelle l’entreprise recourt au dispositif JEI ? Comme nous l’avons pr´ecis´e dans la partie 6.3, lorsque Γ augmente, l’intervalle des valeurs possibles de l’effet s’accroˆıt, de mˆeme que l’intervalle de confiance correspondant de telle sorte qu’il existe une valeur Γmax `a partir de laquelle il n’est plus possible de rejeter l’hypoth`ese d’absence d’effet sur l’emploi salari´e.
 
 <!-- p. 31 -->
-<!-- pied-page: 31 -->
 
 <!-- tableau id=p031-t117 pages=31 -->
-Tableau 13 – Γmax pour l’emploi salari´e total ETP
+- **Titre** : Tableau 13 – Γmax pour l’emploi salari´e total ETP
 
 | Aˆge | Γ max › Entr´ee `a 2 ans (500 ent.) | IC `a Γ max | Effet `a Γ = 1 |
 | --- | --- | --- | --- |
@@ -1085,18 +1049,16 @@ Tableau 13 – Γmax pour l’emploi salari´e total ETP
 | › 3 | n.s. | [-0.04 ; 0.560] | 0.240 |
 | › 4 | 1.0 | [0.00 ; 0.680] | 0.275 |
 | 5 | 1.9 | [0.00 ; 3.055] | 1.380 |
+
+- **Note** : Analyse de sensibilit´e pour l’intervalle de confiance d’un effet constant et additif, τ, du dispositif JEI sur l’emploi salari´e total ETP, `a diff´erents ˆages et en fonction de la date d’entr´ee dans le dispositif. Lorsque Γ augmente, on autorise un relˆachement plus important de l’hypoth`ese d’ind´ependance conditionnelle, et l’intervalle de confiance s’accroˆıt. Le tableau reporte la valeur Γmax de Γ la plus ´elev´ee qu’il est possible d’obtenir sans que cet intervalle de confiance n’inclut la valeur 0. La valeur n.s. signifie que l’effet n’est pas significatif mˆeme en posant Γ = 1. L’effet estim´e pour Γ = 1 correspond `a l’estimateur de Hodges-Lehman de la statistique de Wilcoxon sign´ee du rang dans le cas de l’hypoth`ese d’ind´ependance conditionnelle.
+- **Source** : MESRI, Bpifrance, Insee, calcul des auteurs.
 <!-- /tableau -->
-
-Note : Analyse de sensibilit´e pour l’intervalle de confiance d’un effet constant et additif, τ, du dispositif JEI sur l’emploi salari´e total ETP, `a diff´erents ˆages et en fonction de la date d’entr´ee dans le dispositif. Lorsque Γ augmente, on autorise un relˆachement plus important de l’hypoth`ese d’ind´ependance conditionnelle, et l’intervalle de confiance s’accroˆıt. Le tableau reporte la valeur Γmax de Γ la plus ´elev´ee qu’il est possible d’obtenir sans que cet intervalle de confiance n’inclut la valeur 0. La valeur n.s. signifie que l’effet n’est pas significatif mˆeme en posant Γ = 1. L’effet estim´e pour Γ = 1 correspond `a l’estimateur de Hodges-Lehman de la statistique de Wilcoxon sign´ee du rang dans le cas de l’hypoth`ese d’ind´ependance conditionnelle.
-
-Source : MESRI, Bpifrance, Insee, calcul des auteurs.
 
 Le tableau 13 reporte ainsi pour chaque cohorte d’entreprises b´en´eficiaires et `a chaque ann´ee, la valeur maximale Γmax obtenue et l’intervalle de confiance correspondant 41. Tout d’abord, il est notable de constater que quelque soit la cohorte consid´er´ee, ce n’est qu’`a partir de leur entr´ee dans le dispositif que nous obtenons une valeur de Γ diff´erente de 1, c’est-`a-dire que l’on peut consid´erer un relˆachement de l’hypoth`ese d’ind´ependance conditionnelle et ne pas conclure `a l’absence d’effet du dispositif sur l’emploi salari´e en ´equivalent temps plein. De plus, quelque soit l’ˆage d’entr´ee dans le dispositif, on notera que pour les ann´ees de recours au JEI, Γmax est compris entre 1,8 et 3,3. Nos estimations autorisent donc `a conclure `a l’existence d’un effet sur l’emploi salari´e ETP du dispositif JEI, potentiellement tr`es faible. . . ou au contraire plus du double de celui estim´e avec Γ = 1, si l’on suppose qu’apr`es appariement, l’une des deux entreprises pr´esente au maximum toujours 1,8 fois plus de chances d’ˆetre b´en´eficiaire que l’autre.
 
 \41. Par d´efinition, la borne inf´erieure de cet intervalle de confiance est proche de z´ero. Il nous renseigne cependant de la valeur maximale de l’effet sur l’emploi salari´e total ETP qui est alors atteinte.
 
 <!-- p. 32 -->
-<!-- pied-page: 32 -->
 
 Par ailleurs, pour les entreprises qui recourent d`es leur 2e ann´ee d’activit´e pour la premi`ere fois aux aides JEI, les valeurs de Γmax pour les premi`eres ann´ees de b´en´efice sont particuli`erement ´elev´ees. Ainsi, pour rejeter l’existence d’un effet significatif sur l’emploi salari´e ETP les deux premi`eres ann´ees d’aides, il faudrait qu’apr`es appariement, l’une des deux entreprises aient toujours au moins 3 fois plus de chances d’ˆetre b´en´eficiaire que l’entreprise `a laquelle elle est appari´ee. De mˆeme, pour les entreprises qui retardent leur recours au dispositif JEI `a leur 3e ann´ee d’activit´e, Γmax s’´el`eve au cours des deux premi`eres ann´ees d’aides `a 2,6, une valeur plus faible que pr´ec´edemment mais toujours ´elev´ee. `A l’inverse, ces grandeurs diminuent sensiblement trois ans apr`es l’ann´ee de premier recours au dispositif JEI. Pour les entreprises b´en´eficiaires `a partir de leur 2e ou de leur 3e ann´ees d’activit´e, Γmax n’exc`ede plus 2 au bout de 5 ans d’activit´e. Enfin, les valeurs de Γmax obtenues apparaissent par ailleurs d’autant plus ´elev´ees que les entreprises recourent pr´ecocement au dispositif JEI. Ainsi, pour les b´en´eficiaires du dispositif JEI `a partir de leur 4e ann´ee d’activit´e, Γmax n’exc`ede jamais 1,9. Ce constat questionne la robustesse `a l’h´et´erog´en´eit´e inobserv´ee de l’hypoth`ese d’un effet sur l’emploi salari´e du dispositif JEI pour les entreprises qui commencent `a b´en´eficier des aides tardivement. N´eanmoins, il faut aussi souligner que leur nombre diminue, ce qui fragilise bien ´evidemment nos estimations.
 
@@ -1111,10 +1073,9 @@ Pour cela, nous avons estim´e pour chaque cohorte, l’ampleur des rapports de 
 o`u πsi et πsj d´esignent respectivement les probabilit´es d’assignation au traitement des entre-prises i et j appari´ees au sein de la paire s. Plus pr´ecis´ement, nos estimations proviennent d’une r´egression logistique du recours au dispositif JEI sur l’ensemble des caract´eristiques, avant appariement, et sont pr´esent´ees dans le tableau 14. Nos r´esultats soulignent que le recours au Cir et/ou aux aides Bpifrance avant l’entr´ee dans le dispositif et la pr´esence d’emploi salari´e sont les caract´eristiques ´economiques, parmi celles retenues, qui sont le plus corr´el´ees avec un recours aux aides. Pour ces variables, les rapports de chance sont sup´erieurs `a deux, mais n’exc`edent pas 4 dans la quasi-totalit´e des cas. Un tel constat n’est pas surprenant, tant le recours aux autres aides `a l’innovation peut conduire, par exemple, `a prendre connaissance du dispositif JEI, tout comme la pr´esence de salari´es au sein de l’entreprise accroˆıt la probabilit´e que certains soient effectivement ´eligibles aux exon´erations de cotisations sociales patronales, et donc celle de recourir `a ces aides. `A l’inverse, exercer une activit´e dans le secteur de la Recherche et du d´eveloppement ne conduirait pas `a de tels ´ecarts des rapports de chance, contrairement `a ce que l’intuition pourrait porter `a croire.
 
 <!-- p. 33 -->
-<!-- pied-page: 33 -->
 
 <!-- tableau id=p033-t109 pages=33 -->
-Tableau 14 – Rapports de chance
+- **Titre** : Tableau 14 – Rapports de chance
 
 |  | t=2 | Entr´ee `a › t=3 | Entr´ee `a › t=4 | t=5 |
 | --- | --- | --- | --- | --- |
@@ -1133,9 +1094,9 @@ Tableau 14 – Rapports de chance
 | ›› Chiffre d’affaires |  | 1.0 | 1.0 | 1.0 |
 | ›› EBE > 0 |  | 0.7 | 0.9 | 0.7 |
 | › Ratio r´esultat d’exploitation |  | 1.0 | 1.0 | 1.0 |
-<!-- /tableau -->
 
-Note : Les cellules gris´ees correspondent aux estimations sup´erieures `a 2.. Source : MESRI, Bpifrance, Insee, calcul des auteurs.
+- **Note** : Les cellules gris´ees correspondent aux estimations sup´erieures `a 2.. Source : MESRI, Bpifrance, Insee, calcul des auteurs.
+<!-- /tableau -->
 
 Ces constats nous paraissent sugg´erer qu’une fois appari´ees sur ces caract´eristiques 42, il est envisageable de consid´erer que les ´ecarts de probabilit´e de recours au dispositif JEI entre deux entreprises dˆus `a une caract´eristique inobserv´ee n’exc`edent pas 2. Cette approche empirique ne justifie bien sˆur pas rigoureusement une valeur maximale de Γ « raisonnable » sur laquelle asseoir l’interpr´etation des r´esultats de nos estimations, mais elle nous paraˆıt offrir au lecteur des ´el´ements pour accorder (ou infirmer) qu’un Γ maximal de 2 puisse ˆetre retenu dans la pr´esentation de nos conclusions sur les effets du dispositif JEI sur les diff´erentes grandeurs ´etudi´ees.
 
@@ -1146,7 +1107,6 @@ Les exon´erations de sociales patronales accord´ees aux JEI concernent les emp
 \42. On notera que notre appariement croise par ailleurs ces diff´erentes grandeurs, en retient d’autres et s’assure de la proximit´e des entreprises appari´ees.
 
 <!-- p. 34 -->
-<!-- pied-page: 34 -->
 
 proc´ed´es, de m´ethodes ou de syst`emes nouveaux » pour reprendre la d´efinition de l’activit´e des « chercheurs » et des « techniciens travaillant en ´etroite collaboration avec eux » retenue par le d´ecret d’application instituant les exon´erations de cotisations sociales patronales 43. Comme nous l’avons explicit´e dans la partie 3, nous disposons d’une estimation de l’emploi salari´e en ´equivalent temps-plein des postes d’ing´enieurs, cadres techniques et techniciens de chaque entreprise. Cette mesure, que nous d´esignons ci-dessous comme « l’emploi sa-lari´e d´edi´e `a la R&D » vise `a fournir une estimation de l’emploi des « chercheurs » et « techniciens » ´eligibles aux exon´erations de cotisations sociales. Le tableau 15 compare ainsi les r´esultats obtenus pour l’emploi salari´e total et d´edi´e `a la R&D en autorisant la pr´esence d’une caract´eristique inobserv´ee en posant comme pr´ec´edemment Γ = 2 44. Comme pr´ec´edemment, nos estimations mettent ainsi en ´evidence un effet significatif sur l’emploi salari´e ETP d´edi´e `a la R&D pour les JEI les plus pr´ecoces. Celui-ci serait plus faible que l’effet estim´e sur l’emploi salari´e total, mˆeme si l’on notera que cette diff´erence n’est pas toujours significative 45.
 
@@ -1157,10 +1117,9 @@ proc´ed´es, de m´ethodes ou de syst`emes nouveaux » pour reprendre la d´efi
 \45. Comme pour l’emploi salari´e total ETP, nous avons aussi d´etermin´e la valeur Γmax qui nous conduirait `a infirmer nos conclusions sur l’existence d’un effet significatif sur l’emploi salari´e d´edi´e `a la R&D. Les r´esultats sont pr´esent´es au tableau C.3. Nos estimations autorisent `a conclure `a l’existence d’un effet sur l’emploi salari´e R&D du dispositif JEI, potentiellement tr`es faible ou comme pr´ec´edemment plus du double de celui estim´e avec Γ = 1, mˆeme si l’on suppose qu’apr`es appariement, l’une des deux entreprises pr´esente toujours 1,4 fois plus de chances d’ˆetre b´en´eficiaire que l’autre. Comme dans le cas de l’emploi salari´e total, on constate qu’un relˆachement plus important de l’hypoth`ese d’ind´ependance conditionnelle peut ˆetre obtenue pour les entreprises qui recourent le plus pr´ecocement au dispositif JEI.
 
 <!-- p. 35 -->
-<!-- pied-page: 35 -->
 
 <!-- tableau id=p035-t233 pages=35 -->
-Tableau 15 – Analyse de sensibilit´e (avec Γ=2) de l’effet du dispositif JEI sur l’emploi salari´e total et d´edi´e `a la R&D en ´equivalent temps-plein
+- **Titre** : Tableau 15 – Analyse de sensibilit´e (avec Γ=2) de l’effet du dispositif JEI sur l’emploi salari´e total et d´edi´e `a la R&D en ´equivalent temps-plein
 
 |  |  | Aˆge d’entr´ee |  |
 | --- | --- | --- | --- |
@@ -1176,14 +1135,12 @@ Tableau 15 – Analyse de sensibilit´e (avec Γ=2) de l’effet du dispositif J
 | Aˆge=4 | [0.28; 1.58] [0.115;1.88] | [0.3; 1.53] [0; 1.19] [0.07;1.845] [−0.21;1.575] | [−0.07; 0.36] [−0.29;0.635] |
 | Aˆge=5 | [0.18; 1.76] [0;2.105] | [0.24; 1.73] [0.08; 1.82] [0;2.135] [−0.195;2.435] | [0.02; 1.2] [−0.17;1.725] |
 | Nombre de paires | 500 | 347 232 | 132 |
+
+- **Note** : Analyse de sensibilit´e lorsque Γ = 2, en utilisant la statistique de Wilcoxon sign´ee du rang, pour un effet constant et additif, τ, du dispositif JEI sur l’emploi salari´e total et d´edi´e `a la R&D ETP, `a diff´erents ˆages et en fonction de la date d’entr´ee dans le dispositif. Le tableau reporte l’intervalle des valeurs possibles de l’effet estim´e et pour chacun (en dessous) l’intervalle de confiance `a 95% correspondant. Les cellules gris´ees distinguent les effets significativement diff´erents de 0.
+- **Source** : MESRI, Bpifrance, Insee, calcul des auteurs.
 <!-- /tableau -->
 
-Note : Analyse de sensibilit´e lorsque Γ = 2, en utilisant la statistique de Wilcoxon sign´ee du rang, pour un effet constant et additif, τ, du dispositif JEI sur l’emploi salari´e total et d´edi´e `a la R&D ETP, `a diff´erents ˆages et en fonction de la date d’entr´ee dans le dispositif. Le tableau reporte l’intervalle des valeurs possibles de l’effet estim´e et pour chacun (en dessous) l’intervalle de confiance `a 95% correspondant. Les cellules gris´ees distinguent les effets significativement diff´erents de 0.
-
-Source : MESRI, Bpifrance, Insee, calcul des auteurs.
-
 <!-- p. 36 -->
-<!-- pied-page: 36 -->
 
 Cette hausse de l’emploi salari´e en ´equivalent temps-plein s’accompagne-t’elle d’une augmentation du salaire horaire moyen qui n’aurait pas ´et´e observ´ee en l’absence du disposi-tif ? Le tableau 16 pr´esente les r´esultats obtenus sur l’´evolution 46 du salaire horaire moyen, de la masse salariale et du nombre d’heures salari´ees en restreignant notre ´echantillon aux seules entreprises qui emploient au moins un salari´e avant leur entr´ee dans le dispositif.
 
@@ -1194,7 +1151,6 @@ En ce qui concerne les entreprises qui commencent `a recourir aux exon´erations
 \47. bien que ces diff´erences dans le temps ne soient pas significatives.
 
 <!-- p. 37 -->
-<!-- pied-page: 37 -->
 
 Tableau 16 – Analyse de sensibilit´e (avec Γ = 2) de l’effet du dispositif JEI sur l’´evolution du salaire horaire moyen, de la masse salariale totale brute, du nombre d’heures salari´ees et de l’emploi ´equivalent temps plein
 
@@ -1220,14 +1176,12 @@ Tableau 16 – Analyse de sensibilit´e (avec Γ = 2) de l’effet du dispositif
 | ›› 3 |  | [−0.29; 1.12] [−1;2.005] | [−0.1; 0.23] [−0.272;0.374] | [−0.81; 2.15] [−2.506;4.535] | [−0.72; 1.21] [−1.871;2.545] |
 | › 4 |  | [−0.53; 1.07] [−1.38;2.075] | [−0.07; 0.19] [−0.184;0.324] | [−1.16; 2.62] [−3.995;6.751] | [−1.29; 1.38] [−3.506;3.521] |
 | › 5 |  | [0.1; 2.58] [−1.37;3.845] | [−0.08; 0.3] [−0.234;0.5] | [−1.52; 4.72] [−7.306;9.162] | [−0.59; 3.45] [−3.651;6.382] |
+
+- **Note** : Analyse de sensibilit´e lorsque Γ = 2, en utilisant la statistique de Wilcoxon sign´ee du rang, pour un effet constant et additif, τ, du dispositif JEI sur l’´evolution du salaire horaire moyen, de la masse salariale totale brute, du nombre d’heures salari´ees et de l’emploi ´equivalent temps plein, `a diff´erents ˆages et en fonction de la date d’entr´ee dans le dispositif. Le tableau reporte l’intervalle des valeurs possibles de l’effet estim´e et pour chacun (en dessous) l’intervalle de confiance `a 95% correspondant. Les cellules gris´ees distinguent les effets significativement diff´erents de 0.
+- **Source** : MESRI, Bpifrance, Insee, calcul des auteurs.
 <!-- /tableau -->
 
-Note : Analyse de sensibilit´e lorsque Γ = 2, en utilisant la statistique de Wilcoxon sign´ee du rang, pour un effet constant et additif, τ, du dispositif JEI sur l’´evolution du salaire horaire moyen, de la masse salariale totale brute, du nombre d’heures salari´ees et de l’emploi ´equivalent temps plein, `a diff´erents ˆages et en fonction de la date d’entr´ee dans le dispositif. Le tableau reporte l’intervalle des valeurs possibles de l’effet estim´e et pour chacun (en dessous) l’intervalle de confiance `a 95% correspondant. Les cellules gris´ees distinguent les effets significativement diff´erents de 0.
-
-Source : MESRI, Bpifrance, Insee, calcul des auteurs.
-
 <!-- p. 38 -->
-<!-- pied-page: 38 -->
 
 ## 7.4 L’importance d’un recours continu aux aides et du cumul avec le Cir et les aides Bpifrance
 
@@ -1240,10 +1194,9 @@ Enfin, les aides octroy´ees par le dispositif JEI suffisent-elles `a comprendre
 \48. voir les graphiques 2e et 2f pour une illustration dans le cas des entreprises b´en´eficiaires du dispositif JEI d`es leur 2e ann´ee d’activit´e.
 
 <!-- p. 39 -->
-<!-- pied-page: 39 -->
 
 <!-- tableau id=p039-t216 pages=39 -->
-Tableau 17 – Γmax pour l’emploi salari´e total ETP, pour les entreprises continˆument JEI
+- **Titre** : Tableau 17 – Γmax pour l’emploi salari´e total ETP, pour les entreprises continˆument JEI
 
 | Aˆge | Γ max › Entr´ee `a 2 ans (379 ent.) | IC `a Γ max | Effet `a Γ = 1 |
 | --- | --- | --- | --- |
@@ -1266,19 +1219,17 @@ Tableau 17 – Γmax pour l’emploi salari´e total ETP, pour les entreprises c
 | › 3 | 1.0 | [-0.04 ; 0.560] | 0.240 |
 | › 4 | 1.0 | [0.00 ; 0.680] | 0.275 |
 | 5 | 1.9 | [0.00 ; 3.055] | 1.380 |
+
+- **Note** : Analyse de sensibilit´e pour l’intervalle de confiance d’un effet constant et additif, τ, du dispositif JEI sur l’emploi salari´e total ETP, `a diff´erents ˆages et en fonction de la date d’entr´ee dans le dispositif. Lorsque Γ augmente, on autorise un relˆachement plus important de l’hypoth`ese d’ind´ependance conditionnelle, et l’intervalle de confiance s’accroˆıt. Le tableau reporte la valeur Γmax de Γ la plus ´elev´ee qu’il est possible d’obtenir sans que cet intervalle de confiance n’inclut la valeur 0. L’effet estim´e pour Γ = 1 correspond `a l’estimateur de Hodges-Lehman de la statistique de Wilcoxon sign´ee du rang dans le cas de l’hypoth`ese d’ind´ependance conditionnelle.
+- **Source** : MESRI, Bpifrance, Insee, calcul des auteurs.
 <!-- /tableau -->
 
-Note : Analyse de sensibilit´e pour l’intervalle de confiance d’un effet constant et additif, τ, du dispositif JEI sur l’emploi salari´e total ETP, `a diff´erents ˆages et en fonction de la date d’entr´ee dans le dispositif. Lorsque Γ augmente, on autorise un relˆachement plus important de l’hypoth`ese d’ind´ependance conditionnelle, et l’intervalle de confiance s’accroˆıt. Le tableau reporte la valeur Γmax de Γ la plus ´elev´ee qu’il est possible d’obtenir sans que cet intervalle de confiance n’inclut la valeur 0. L’effet estim´e pour Γ = 1 correspond `a l’estimateur de Hodges-Lehman de la statistique de Wilcoxon sign´ee du rang dans le cas de l’hypoth`ese d’ind´ependance conditionnelle.
-
-Source : MESRI, Bpifrance, Insee, calcul des auteurs.
-
 <!-- p. 40 -->
-<!-- pied-page: 40 -->
 
 leur 2e ann´ee d’activit´e cumulent au moins deux fois plus souvent le cr´edit impˆot recherche et/ou les aides Bpifrance que les entreprises similaires auxquelles elles ont ´et´e appari´ees, alors mˆeme que ce cumul ´etait identique avant l’entr´ee dans le dispositif JEI. Ce constat impose donc de consid´erer que les effets mis en ´evidence sur l’emploi salari´e total ne sont pas r´eductibles au seul b´en´efice des aides JEI, mais imputables aussi aux autres aides `a l’innovation. Diff´erencier l’ampleur des effets de ces diff´erents dispositifs reste `a mener.
 
 <!-- tableau id=p040-t192 pages=40 -->
-Graphique 7 – Recours aux aides R&D apr`es appariement - JEI entrant dans le dispositif `a 2 ans appari´ees avec des non b´en´eficiaires
+- **Titre** : Graphique 7 – Recours aux aides R&D apr`es appariement - JEI entrant dans le dispositif `a 2 ans appari´ees avec des non b´en´eficiaires
 
 |  |  |  |
 | --- | --- | --- |
@@ -1330,7 +1281,6 @@ Cependant, quelque soit le groupe de contrˆole retenu, la m´ethodologie mise e
 \49. L’emploi salari´e total de 75% des JEI cr´e´ees `a partir de 2004 n’exc`edent pas trois emplois salari´es en d’emplois salari´es parmi les entreprises b´en´eficiaires 50. De plus, l’hypoth`ese d’un effet identique permet d’´elaborer un cadre d’analyse simple et assure des conclusions facilement communicables. N´eanmoins, il est n´ecessaire de v´erifier si les conclusions ´enonc´ees jusqu’`a pr´esent restent valides si l’on autorise des effets diff´erenci´es du dispositif JEI sur l’emploi salari´e des entreprises b´en´eficiaires. Pour cela, nous nous int´eresserons dans un second temps au nombre minimal d’entreprises b´en´eficiaires pour lesquelles il est raisonnable de conclure que la situation de leur emploi salari´e a ´et´e modifi´ee (sans pr´esager de l’ampleur de ce changement) par les aides dont elles ont b´en´efici´e, ce que Rosenbaum (2010) appelle l’effet attribuable au traitement.
 
 <!-- p. 41 -->
-<!-- pied-page: 41 -->
 
 ## 8.1 Un autre groupe de contrˆole : les entreprises b´en´eficiaires tardive-ment
 
@@ -1343,10 +1293,9 @@ ETP (cf. tableau ??)
 \50. Par ailleurs, on notera que la statistique de Wilcoxon utilis´ee dans les tests s’appuie moins sur les ´evolutions observ´ees que sur leurs rangs dans les ´echantillons ´etudi´es aides accord´ees. Ce r´esultat intuitif conforte les conclusions obtenues avec le premier groupe de contrˆole sur l’existence d’un effet sur l’emploi salari´e total ETP.
 
 <!-- p. 42 -->
-<!-- pied-page: 42 -->
 
 <!-- tableau id=p042-t146 pages=42 -->
-Tableau 18 – Analyse de sensibilit´e de l’effet sur l’emploi salari´e ETP apr`es appariement avec les entreprises b´en´eficiaires plus tardivement
+- **Titre** : Tableau 18 – Analyse de sensibilit´e de l’effet sur l’emploi salari´e ETP apr`es appariement avec les entreprises b´en´eficiaires plus tardivement
 
 | Emploi ETP Emploi R&D ETP › Entr´ee `a 2 ans Entr´ee `a 3 ans | Emploi ETP Emploi R&D ETP › Entr´ee `a 2 ans | Emploi ETP Emploi R&D ETP › Entr´ee `a 3 ans |
 | --- | --- | --- |
@@ -1357,19 +1306,17 @@ Tableau 18 – Analyse de sensibilit´e de l’effet sur l’emploi salari´e ET
 | › Γ = 2 |  |  |
 | › ˆAge=2 [−0.28; 0.36] [0.18; 1.25] [0;1.435] [−0.43;0.525] ˆAge=3 [−0.22; 1.65] [0.05; 1.58] [−0.535;2] [−0.315;1.955] ˆAge=4 [−1.27; 1.29] [−0.43; 1.84] [−1.715;1.78] [−0.955;2.395] ˆAge=5 [−2.08; 1.29] [−1.42; 1.69] [−2.69;1.94] [−2.155;2.45] | [0; 0.64] [−0.1;0.76] [−0.16; 0.92] [−0.35;1.145] [−0.77; 0.65] [−1.02;0.925] [−1.17; 0.64] [−1.49;1.015] | [−0.18; 0.12] [−0.265;0.24] [−0.11; 0.68] [−0.295;0.915] [−0.48; 0.73] [−0.79;1.055] [−0.85; 0.7] [−1.2;1.12] |
 | › Nombre de paires 500 347 | 500 | 347 |
+
+- **Note** : Effet du dispositif JEI sur l’emploi salari´e total et d´edi´e `a la R&D ETP, `a diff´erents ˆages et en fonction de la date d’entr´ee dans le dispositif. L’hypoth`ese d’ind´ependance conditionnelle est suppos´ee v´erifi´ee apr`es appariement (Γ = 1). L’effet estim´e correspond `a l’estimateur de Hodges-Lehman de la statistique de Wilcoxon sign´ee du rang d’un test sur un effet additif et constant τ. Le tableau reporte l’estimation obtenue et (en dessous) l’intervalle de confiance `a 95% correspondant. ∗∗∗, ∗∗et ∗pr´ecisent si l’effet est significatif respectivement au seuil de 1%, 5% ou 10%. Analyse de sensibilit´e lorsque Γ = 1.5 et Γ = 2. Dans ce cas, le tableau reporte l’intervalle des valeurs possibles de l’effet estim´e et pour chacun (en dessous) l’intervalle de confiance `a 95% correspondant ; les cellules gris´ees distinguant les effets significativement diff´erents de 0.
+- **Source** : MESRI, Bpifrance, Insee, calcul des auteurs.
 <!-- /tableau -->
-
-Note : Effet du dispositif JEI sur l’emploi salari´e total et d´edi´e `a la R&D ETP, `a diff´erents ˆages et en fonction de la date d’entr´ee dans le dispositif. L’hypoth`ese d’ind´ependance conditionnelle est suppos´ee v´erifi´ee apr`es appariement (Γ = 1). L’effet estim´e correspond `a l’estimateur de Hodges-Lehman de la statistique de Wilcoxon sign´ee du rang d’un test sur un effet additif et constant τ. Le tableau reporte l’estimation obtenue et (en dessous) l’intervalle de confiance `a 95% correspondant. ∗∗∗, ∗∗et ∗pr´ecisent si l’effet est significatif respectivement au seuil de 1%, 5% ou 10%. Analyse de sensibilit´e lorsque Γ = 1.5 et Γ = 2. Dans ce cas, le tableau reporte l’intervalle des valeurs possibles de l’effet estim´e et pour chacun (en dessous) l’intervalle de confiance `a 95% correspondant ; les cellules gris´ees distinguant les effets significativement diff´erents de 0.
-
-Source : MESRI, Bpifrance, Insee, calcul des auteurs.
 
 Comme l’illustre le graphique 8, il ressort cependant que l’effet sur l’emploi salari´e mis en ´evidence avec ce nouveau groupe de contrˆole est lui aussi concomitant `a un recours plus important, des entreprises b´en´eficiaires, au cr´edit impˆot recherche et aux aides Bpifrance `a partir de leur entr´ee dans le dispositif JEI, comme nous l’avions d´ej`a soulign´e avec nos premiers r´esultats. Ce constat est d’autant plus remarquable que ce surcroˆıt de recours aux autres aides s’estompe avec le temps, c’est-`a-dire au fur et `a mesure que les futures b´en´eficiaires deviennent JEI, tout comme l’existence (et la robustesse `a l’analyse de sensibilit´e) d’un effet du dispositif JEI sur l’emploi salari´e. Cette fois encore, il apparaˆıt donc difficile dans les effets sur l’emploi salari´e mis en ´evidence de diff´erencier la part imputable aux seules aides JEI ind´ependamment des autres aides `a l’innovation.
 
 <!-- p. 43 -->
-<!-- pied-page: 43 -->
 
 <!-- tableau id=p043-t118 pages=43 -->
-Graphique 8 – Recours aux aides R&D apr`es appariement - JEI entrant dans le dispositif `a 2 ans appari´ees avec des futures b´en´eficiaires
+- **Titre** : Graphique 8 – Recours aux aides R&D apr`es appariement - JEI entrant dans le dispositif `a 2 ans appari´ees avec des futures b´en´eficiaires
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -1421,7 +1368,6 @@ Consid´erons dans un premier temps, comme « succ`es », par exemple, l’obser
 \51. en distinguant toutefois l’ampleur de l’effet selon la cohorte (telle que d´efinie par l’ˆage de l’entreprise `a son premier recours au dispositif JEI) et l’ann´ee d’utilisation mais aussi en autorisant un relˆachement de cette hypoth`ese dont l’ampleur est d´efinie par le param`etre Γ des mod`eles d’analyse de sensibilit´e. Dans ce premier exemple, dont nous d´etaillons les r´esultats ci-dessous, la d´efinition d’un « succ`es » ne s’appuie sur aucune hypoth`ese sur l’ampleur de l’effet individuel, ce qui nous permet de confronter les r´esultats de cette analyse `a ceux pr´esent´es pr´ec´edemment o`u l’effet du traitement ´etait suppos´e identique et additif pour toutes les entreprises b´en´eficiaires.
 
 <!-- p. 44 -->
-<!-- pied-page: 44 -->
 
 N´eanmoins, si cette premi`ere approche nous permet d’introduire la notion d’effet at-tribuable au traitement sur laquelle repose notre analyse, sa d´efinition du « succ`es » reste par trop restrictive puisqu’elle met sur un pied d’´egalit´e toute hausse de l’emploi salari´e quelle qu’en soit son ampleur, notamment ind´ependamment du recours au dispositif par l’entreprise.
 
@@ -1442,10 +1388,9 @@ H0 : τi = 0, pour tout i = 1 . . . , n
 \53. deux b´en´eficiaires et deux non b´en´eficiaires. 54. Nous d´etaillerons dans ce qui suit ce que l’on entend pr´ecis´ement.
 
 <!-- p. 45 -->
-<!-- pied-page: 45 -->
 
 <!-- tableau id=p045-t096 pages=45 -->
-Tableau 19 – Tableau de contingence en fonction du revenu observ´e et du traitement
+- **Titre** : Tableau 19 – Tableau de contingence en fonction du revenu observ´e et du traitement
 
 |  | ∆ETP > 0 R = 1 i | ∆ETP ≤0 R = 0 i | Total |
 | --- | --- | --- | --- |
@@ -1454,7 +1399,7 @@ Tableau 19 – Tableau de contingence en fonction du revenu observ´e et du trai
 <!-- /tableau -->
 
 <!-- tableau id=p045-t243 pages=45 -->
-Note : Le nombre total d’entreprises de notre ´echantillon, n, correspond `a deux fois le nombre de paires m, soit deux fois le nombre d’entreprises b´en´eficiaires.
+- **Titre** : Note : Le nombre total d’entreprises de notre ´echantillon, n, correspond `a deux fois le nombre de paires m, soit deux fois le nombre d’entreprises b´en´eficiaires.
 
 |  | ∆ETP > 0 R = 1 i | ∆ETP ≤0 R = 0 i | Total |
 | --- | --- | --- | --- |
@@ -1463,7 +1408,7 @@ Note : Le nombre total d’entreprises de notre ´echantillon, n, correspond `a 
 <!-- /tableau -->
 
 <!-- tableau id=p045-t403 pages=45 -->
-Si le traitement n’a pas d’effet, Ri = rCi, i = 1, . . . , n, et donc sous H0, le tableau de contingence correspond `a :
+- **Titre** : Si le traitement n’a pas d’effet, Ri = rCi, i = 1, . . . , n, et donc sous H0, le tableau de contingence correspond `a :
 
 |  | ∆ETP > 0 R = 1 i | ∆ETP ≤0 R = 0 i | Total |
 | --- | --- | --- | --- |
@@ -1482,7 +1427,6 @@ Par exemple, si l’on s’int´eresse `a l’´evolution de l’emploi salari´
 \55. soit 2m dans le cadre de cette ´etude, puisque que chaque entreprise b´en´eficiaire du dispositif JEI est appari´ee `a une seule entreprise non b´en´eficiaire.
 
 <!-- p. 46 -->
-<!-- pied-page: 46 -->
 
 Tableau 20 – Tableau de contingence pour les entre-prises b´en´eficiaires au cours de leur 2e ann´ee d’activit´e, de l’´evolution de l’emploi salari´e total cette mˆeme ann´ee en fonction de leur recours au dispositif JEI
 
@@ -1501,7 +1445,7 @@ Ce premier r´esultat peut n´eanmoins ˆetre compl´et´e en d´eterminant le n
 Ainsi, pour tester par exemple, H0 : A = 200, il suffit d’appliquer la mˆeme d´emarche au tableau de contingence modifi´e (cf. tableau 20). La loi de la statistique de test reste une loi hyperg´eom´etrique, dont les param`etres sont connus mais diff´erents. Dans notre exemple, la P(T ≥251) = 0.74, ce qui nous conduit `a rejeter l’hypoth`ese que A ≥200, ou pour le plus dire autrement d’affirmer qu’au moins 44% (= 200/451) des hausses d’emploi salari´e total ETP observ´ees chez les entreprises b´en´eficiaires soient dˆus au recours au dispositif JEI.
 
 <!-- tableau id=p046-t606 pages=46 -->
-Tableau 21 – Tableau de contingence pour tester H0 : A = 200
+- **Titre** : Tableau 21 – Tableau de contingence pour tester H0 : A = 200
 
 |  | ∆ETP > 0 R = 1 i | ∆ETP ≤0 R = 0 i | Total |
 | --- | --- | --- | --- |
@@ -1513,12 +1457,11 @@ Tableau 21 – Tableau de contingence pour tester H0 : A = 200
 D`es lors, pour d´eterminer la proportion d’effet attribuable au traitement, il suffit de d´eterminer la valeur A qui conduit `a ne plus rejeter l’hypoth`ese nulle d’absence d’effet du traitement. Cette approche peut ˆetre ´etendue au cadre du mod`ele d’analyse de sensibilit´e, en utilisant les bornes de la distribution hyperg´eom´etrique d´efinies par le param`etre Γ, comme dans le cas de la statistique de Wilcoxon sign´ee du rang (nous renvoyons le lecteur int´eress´e `a Rosenbaum (1995)).
 
 <!-- p. 47 -->
-<!-- pied-page: 47 -->
 
 Les graphiques 9a et 9b illustrent les r´esultats obtenus pour les entreprises b´en´eficiaires du dispositif JEI `a partir de leur 2e ann´ee d’activit´e, respectivement sous l’hypoth`ese d’ind´ependance conditionnelle et pour Γ = 1.8. Ainsi, sous l’hypoth`ese d’ind´ependance conditionnelle, nous ne pouvons rejeter l’hypoth`ese que moins de 32% des entreprises b´en´eficiaires ont connu une croissance de leur emploi salari´e la 2e ann´ee grˆace aux aides JEI 56. Si l’on relˆache cette hypoth`ese en posant Γ = 2, 16.2% des entreprises b´en´eficiaires auraient connu une croissance de leur emploi salari´e total grˆace au dispositif JEI. Cette proportion se r´eduit cependant avec le temps de recours au dispositif, de telle sorte qu’il n’est plus possible, par exemple, d’attribuer un effet sur l’emploi salari´e la 5e ann´ee si l’on relˆache l’hypoth`ese d’ind´ependance conditionnelle. Des r´esultats similaires sont pr´esent´es pour les autres cohortes et pour des valeurs plus ´elev´ees de Γ (cf. tableau C.4). Ils concluent tous `a l’existence d’une hausse de l’emploi salari´e attribuable au traitement pour une proportion d’entreprises b´en´eficiaires du dispositif JEI, d`es lors qu’elles commencent `a recourir au dispositif. Si ce constat apparaˆıt robuste `a un relˆachement de l’hypoth`ese d’ind´ependance conditionnelle de l’ordre de Γ = 2, il ne saurait masquer que cette proportion diminue avec le temps et un recours tardif au dispositif.
 
 <!-- tableau id=p047-t396 pages=47 -->
-Graphique 9 – Proportion d’entreprises JEI, `a partir de leur 2e ann´ee d’activit´e, qui connaissent une hausse de leur emploi salari´e imputable au traitement
+- **Titre** : Graphique 9 – Proportion d’entreprises JEI, `a partir de leur 2e ann´ee d’activit´e, qui connaissent une hausse de leur emploi salari´e imputable au traitement
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -1566,12 +1509,11 @@ Comme nous l’avions soulign´e pr´ec´edemment, il est important de noter que
 \56. Intuitivement, sur le graphique, il apparaˆıt que « retirer » `a chaque ˆage la proportion attribuable au traitement conduit `a « ´egaliser » les proportions dans le groupe des b´en´eficiaires et des non b´en´eficiaires. L’´ecart restant est bien sˆur d’autant plus important que l’on autorise la pr´esence d’un biais de s´election ´elev´e (c’est-`a-dire lorsque Γ augmente).
 
 <!-- p. 48 -->
-<!-- pied-page: 48 -->
 
 qui serait imputable au traitement, selon l’ˆage consid´er´e. Cette proportion se r´eduirait n´eanmoins avec le temps (cf. graphiques 10a et 10b) et avec l’ˆage d’entr´ee dans le dispositif comme le montre le tableau C.5. Au final, ces r´esultats confirment donc un effet positif sur l’emploi salari´e du recours au dispositif JEI, qui perdurerait dans le temps, mais celui-ci ne concernerait qu’une proportion de plus en plus faible d’entreprises b´en´eficiaires au fil des ans. N´eanmoins, cette fois encore, ces conclusions ne sont valides que pour les entreprises qui entrent avant leur 4e ann´ee d’activit´e dans le dispositif JEI.
 
 <!-- tableau id=p048-t209 pages=48 -->
-Graphique 10 – Proportion d’entreprises continˆument JEI, `a partir de leur 2e ann´ee d’activit´e, qui connaissent une hausse de leur emploi salari´e imputable au traitement
+- **Titre** : Graphique 10 – Proportion d’entreprises continˆument JEI, `a partir de leur 2e ann´ee d’activit´e, qui connaissent une hausse de leur emploi salari´e imputable au traitement
 
 |  |  |  |
 | --- | --- | --- |
@@ -1629,7 +1571,6 @@ rTs1 −rTs1 + rCs2
 \58. L’approche d´etaill´ee par Rosenbaum dans son ouvrage est similaire dans le cas de donn´ees appari´ees deux `a deux `a celle de Rosenbaum (2002b) qui s’appuie non sur les r´eponses align´ees mais sur les moyennes de Walsh.
 
 <!-- p. 49 -->
-<!-- pied-page: 49 -->
 
 Avec cette ´ecriture, il apparaˆıt par ailleurs que si l’hypoth`ese d’absence d’effet du traitement est vraie, ce couple de valeurs correspond `a :
 
@@ -1660,7 +1601,6 @@ Nous supposons v´erifi´ee, dans un premier temps, l’hypoth`ese d’ind´epen
 \61. pour reprendre les notations de Rosenbaum
 
 <!-- p. 50 -->
-<!-- pied-page: 50 -->
 
 ˜TC s’en d´eduit en remarquant que pour cette statistique, chaque paire, c’est-`a-dire chacune des S variables al´eatoires, peut prendre l’une ou l’autre de ses deux valeurs, avec la mˆeme probabilit´e, 1/2 62. Connaˆıtre cette distribution permet de d´eterminer le quantile tα telle que P( ˜Tc ≤tα) ≥1 −α. Or, Rosenbaum (2010) montre qu’alors :
 
@@ -1679,10 +1619,9 @@ Les estimations men´ees sur les diff´erentes cohortes d’entreprises b´en´e
 \64. entendu au sens de la r´eponse align´ee.
 
 <!-- p. 51 -->
-<!-- pied-page: 51 -->
 
 <!-- tableau id=p051-t242 pages=51 -->
-Tableau 22 – Effet attribuable au traitement sur une hausse de l’emploi salari´e total ETP pour diff´erentes valeurs de Γ
+- **Titre** : Tableau 22 – Effet attribuable au traitement sur une hausse de l’emploi salari´e total ETP pour diff´erentes valeurs de Γ
 
 |  |  | Aˆge d’entr´ee | Aˆge d’entr´ee |  |
 | --- | --- | --- | --- | --- |
@@ -1703,14 +1642,12 @@ Tableau 22 – Effet attribuable au traitement sur une hausse de l’emploi sala
 | Aˆge=4 | 51 | 54 | n.c. | n.c. |
 | Aˆge=5 | n.c. | n.c. | n.c. | n.c. |
 | Nombre de paires | 500 | 347 | 232 | 132 |
+
+- **Note** : Part des effets attribuables au dispositif JEI sur l’emploi salari´e total ETP, `a diff´erents ˆages et en fonction de la date d’entr´ee dans le dispositif. Pour chaque couple de paires d’entreprises appari´ees, un succ`es correspond au fait que l’entreprise qui pr´esente la r´eponse align´ee la plus ´elev´ee est une entreprise trait´ee. La part des effets attribuables correspond `a la proportion minimale de succ`es dˆus au dispositif JEI en l’absence de biais li´e `a une caract´eristique inobserv´ee (Γ = 1) ou en relˆachant dans une certaine ampleur (Γ = 2) le respect de cette hypoth`ese. C’est-`a-dire `a la proportion minimale de succ`es que l’on n’aurait pas observ´es si l’entreprise n’avait pas ´et´e b´en´eficiaire du dispositif.
+- **Source** : MESRI, Bpifrance, Insee, calcul des auteurs.
 <!-- /tableau -->
 
-Note : Part des effets attribuables au dispositif JEI sur l’emploi salari´e total ETP, `a diff´erents ˆages et en fonction de la date d’entr´ee dans le dispositif. Pour chaque couple de paires d’entreprises appari´ees, un succ`es correspond au fait que l’entreprise qui pr´esente la r´eponse align´ee la plus ´elev´ee est une entreprise trait´ee. La part des effets attribuables correspond `a la proportion minimale de succ`es dˆus au dispositif JEI en l’absence de biais li´e `a une caract´eristique inobserv´ee (Γ = 1) ou en relˆachant dans une certaine ampleur (Γ = 2) le respect de cette hypoth`ese. C’est-`a-dire `a la proportion minimale de succ`es que l’on n’aurait pas observ´es si l’entreprise n’avait pas ´et´e b´en´eficiaire du dispositif.
-
-Source : MESRI, Bpifrance, Insee, calcul des auteurs.
-
 <!-- p. 52 -->
-<!-- pied-page: 52 -->
 
 Ces premi`eres conclusions corroborent l’existence d’un effet sur l’emploi salari´e total des entreprises b´en´eficiaires, mais si l’on suppose apr`es appariement valide l’hypoth`ese d’absence d’h´et´erog´en´eit´e inobserv´ee. Il est possible cependant de relˆacher cette hypoth`ese avec le mod`ele d’analyse de sensibilit´e propos´e par Rosenbaum d´ej`a explicit´e dans la partie 6.3. En effet, pour s’en convaincre, il suffit de remarquer que la statistique de Wilcoxon sign´ee du rang que nous utilisons dans cette partie peut ˆetre `a nouveau encadr´ee par deux statistiques de Wilcoxon 65, ˜T min et ˜T max qui attribuent `a chacune des deux valeurs possibles pour chaque paire une probabilit´e fonction de Γ. Formellement, si l’on note cmax
 
@@ -1735,7 +1672,6 @@ Mis en place en 2004, le dispositif « Jeune entreprise innovante » permet `a d
 \65. cf. l’in´egalit´e (2) de la partie 6.3
 
 <!-- p. 53 -->
-<!-- pied-page: 53 -->
 
 Cette ´etude propose une ´evaluation ex post de l’impact des all`egements re¸cus par les jeunes entreprises innovantes, `a la fois en termes d’emplois et de salaires. En effet, comme le soulignent Gautier et Wolff(2019), ces aides diminuant le coˆut du travail peuvent conduire les entreprises b´en´eficiaires `a accroˆıtre aussi bien leur nombre d’emplois salari´es, que les salaires vers´es. Notre approche m´ethodologique s’appuie sur un appariement des JEI avec des entreprises non b´en´eficiaires de ces aides mais a priori « similaires », afin de contrˆoler du biais de s´election dans le recours `a ce dispositif. L’identification de l’effet causal repose alors sur la validit´e de l’hypoth`ese d’ind´ependance conditionnelle qui pose que « conditionnellement aux caract´eristiques socio´economiques retenues pour l’apparie-ment, recourir au dispositif JEI est seulement li´e au hasard ». Cette hypoth`ese forte se heurte cependant `a l’existence possible d’un biais de s´election qui r´esulterait d’une ca-ract´eristique non observ´ee, conduisant par exemple `a une estimation biais´ee de l’effet causal.
 
@@ -1748,7 +1684,6 @@ Comme le sugg`erent ces quelques r´esultats, notre ´etude met ainsi en ´evide
 \66. et donc toutes choses observ´ees ´egales par ailleurs 67. d`es lors qu’elles sollicitent ces aides (cf. partie 8.2.1)
 
 <!-- p. 54 -->
-<!-- pied-page: 54 -->
 
 sur l’ensemble des entreprises b´en´eficiaires au moins une fois entre 2004 et 2012. Notre approche compl`ete cependant leur analyse en plusieurs points. Tout d’abord soulignons que l’approche par l’effet attribuable mise en œuvre ici n’impose aucune forme fonctionnelle `a l’impact du dispositif sur les diff´erentes grandeurs ´evalu´ees (additive, multiplicative ou constante, par exemple), offrant en cela une plus grande robustesse `a nos conclusions. De plus, notre ´evaluation s’appuie explicitement sur les trajectoires en termes d’emploi des entreprises non b´en´eficiaires. Cela permet d’´evaluer l’impact des aides octroy´ees par le dispositif, et non l’effet d’un recours plus pr´ecoce tel que le permet leur comparaison avec les JEI entr´ees plus tardivement dans le dispositif. De plus, si Gautier et Wolffexcluent toute interpr´etation causale de leurs principaux r´esultats 68, notre ´evaluation s’attache au contraire `a quantifier l’incertitude li´ee `a l’existence d’une caract´eristique inobserv´ee sur les hypoth`eses test´ees. Dans notre interpr´etation, nous avons retenu l’´eventualit´e que l’entreprise b´en´eficiaire puisse ˆetre jusqu’`a deux fois plus susceptible de b´en´eficier des all`egements du dispositif JEI que l’entreprise non aid´ee `a laquelle elle est appari´ee. Comme nous l’avons soulign´e dans la partie 7.2, un d´eterminant du recours au dispositif JEI aussi important qu’avoir d´ej`a b´en´efici´e du Cr´edit impˆot recherche ou des aides Bpifrance quadruple la probabilit´e d’ˆetre JEI. Choisir une amplitude moins ´elev´ee du biais de s´elec-tion, mˆeme apr`es appariement, peut ˆetre discut´e, mais une telle comparaison nous paraˆıt offrir au lecteur des ´el´ements de r´eflexion pour infirmer ou conforter les conclusions ´enonc´ees.
 
@@ -1757,7 +1692,6 @@ Enfin, que l’on accorde ou non une certaine pertinence `a l’ampleur, retenue
 \68. Rappelons que l’analyse restreinte qu’ils m`enent sur les premi`eres entreprises b´en´eficiaires, c’est-`a-dire en 2004, ann´ee d’introduction du dispositif, peut cependant s’interpr´eter comme issue d’une exp´erience naturelle pour ces jeunes entreprises innovantes.
 
 <!-- p. 55 -->
-<!-- pied-page: 55 -->
 
 # R´ef´erences
 
@@ -1818,7 +1752,6 @@ Ben B. Hansen et Stephanie Olsen Klopfer : Optimal Full Matching and Related Des
 via Network Flows. Journal of Computational and Graphical Statistics, 15(3):609–627, 2006. URL https://doi.org/10.1198/106186006X137047.
 
 <!-- p. 56 -->
-<!-- pied-page: 56 -->
 
 J.L. Hodges et E.L. Lehmann : Rank Methods for Combination of Independent Expe-
 
@@ -1887,7 +1820,6 @@ the Signed Rank Test. The American Statistician, 57(2):132–138, 2002b. URL htt
 Paul R. Rosenbaum : Observational Studies. Springer Series in Statistics, 2002c.
 
 <!-- p. 57 -->
-<!-- pied-page: 57 -->
 
 Paul R. Rosenbaum : Sensitivity analysis for m-estimates, tests, and confidence intervals
 
@@ -1910,12 +1842,10 @@ Jaeyong Song, Paul Almeida et Geraldine Wu : Learning–by–Hiring : When is Mo
 More Likely to Facilitate Interfirm Knowledge Transfer ? Management science, 49 (4):351–365, 2003. URL https://doi.org/10.1287/mnsc.49.4.351.14429.
 
 <!-- p. 58 -->
-<!-- pied-page: 58 -->
 
 # Annexes
 
 <!-- p. 59 -->
-<!-- pied-page: 59 -->
 
 # Annexe A D´efinition des d´epenses de recherches ´eligibles au CIR
 
@@ -1929,27 +1859,24 @@ Sont ´eligibles au CIR les activit´es de recherche et de d´eveloppement telle
 - d´epenses de recherche confi´ees `a des organismes agr´e´es par le minist`ere de la recherche (limit´ees `a 3 fois le montant total des autres d´epenses de recherche ouvrant droit au cr´edit d’impˆot) ; — frais de brevets ; — d´epenses de normalisation des produits de l’entreprise (pour 50 % du montant) ; — d´epenses de veille technologique (60 000 e par an maximum) ; — d´epenses de nouvelles collections dans le secteur textile-habillement-cuir.
 
 <!-- p. 60 -->
-<!-- pied-page: 60 -->
 
 <!-- tableau id=p060-t232 pages=60 -->
-Tableau A.1 – ´Evolution du cr´edit impˆot recherche
+- **Titre** : Tableau A.1 – ´Evolution du cr´edit impˆot recherche
 
 | Modalit´es de calcul | Calcul du CIR | Montant Maximal |
 | --- | --- | --- |
 | Incr´ementale et Volume 0.45 × [RD(t)˘RD(t −1)] + 0.05 × RD(t) 8 Me 2004 2006 0.40 × [RD(t)˘RD(t −1)] + 0.10 × RD(t) 10 Me 2007 0.45 × [RD(t)˘RD(t −1)] + 0.10 × RD(t) 16 Me |  |  |
 | Volume 2008 Entreprises ayant d´ej`a eu recours au CIR : - 0.30 × RD(t) si RD(t) ≤100Me - 30M + 0.05 × [RD(t)˘100] si RD(t) >100Me |  |  |
 
+- **Note** : RD(t) est le montant de d´epenses de recherche ´eligible au CIR en euros. En 2011, les entreprises recourant pour la troisi`eme fois ou plus au cr´edit impˆot recherche ont b´en´efici´e d’un cr´edit d’impˆot de 30 % de leur d´epenses ´eligibles si celles-ci sont inf´erieures `a 100 Millions d’euros et d’un cr´edit d’impˆot de 30 millions d’euros plus 5 % des d´epenses ´eligibles au del`a des 100 millions d’euros.
+- **Source** : IPP, Bozio et al. (2014)
+
 2011 Entreprises ayant d´ej`a eu recours au CIR : - 0.30 × RD(t) si RD(t) ≤100Me - 30M + 0.05 × [RD(t)˘100] si RD(t) > 100Me Entreprises recourant la premi`ere fois au CIR : - 0.40 × RD(t) Entreprises recourant la deuxi`eme fois au CIR : - 0.35 × RD(t)
 
 2013 Toutes les entreprises : - 0.30 × RD(t) si RD(t) ≤100Me - 30M + 0.05 × [RD(t)˘100] si RD(t) > 100Me Pour les PME : - Cr´edit d’impˆot innovation
 <!-- /tableau -->
 
-Notes : RD(t) est le montant de d´epenses de recherche ´eligible au CIR en euros. En 2011, les entreprises recourant pour la troisi`eme fois ou plus au cr´edit impˆot recherche ont b´en´efici´e d’un cr´edit d’impˆot de 30 % de leur d´epenses ´eligibles si celles-ci sont inf´erieures `a 100 Millions d’euros et d’un cr´edit d’impˆot de 30 millions d’euros plus 5 % des d´epenses ´eligibles au del`a des 100 millions d’euros.
-
-Source : IPP, Bozio et al. (2014)
-
 <!-- p. 61 -->
-<!-- pied-page: 61 -->
 
 # Annexe B Les r´eformes du dispositif JEI
 
@@ -1964,12 +1891,11 @@ le plafond de la s´ecurit´e sociale (106 056e). — d’un plafonnement par sa
 - Le plafonnement par ´etablissement des exon´erations a ´et´e relev´e de 3 `a 5 fois le plafond annuel de la s´ecurit´e sociale. — Les all`egements de cotisations sociales pour les JEI de plus de quatre ont ´et´e augment´es, le taux d’exon´eration est pass´e `a 80 % l’ann´ee 5, 70% l’ann´ee 6, 60 % l’ann´ee 7 et 50 % l’ann´ee 8. — une rectification du r´egime d’exon´erations fiscales dont b´en´eficient les JEI, les ramenant d’une dur´ee de cinq ans `a une dur´ee de deux ans. Au 1er janvier 2014, les dispositions relatives aux taux d´egressifs ont ´et´e supprim´ees, et l’exon´eration des cotisations sociales patronales s’applique depuis lors `a taux plein tant que la JEI `a moins de 8 ans `a la clˆoture de l’exercice consid´er´e.
 
 <!-- p. 62 -->
-<!-- pied-page: 62 -->
 
 # Annexe C R´esultats additionnels
 
 <!-- tableau id=p062-t128 pages=62 -->
-Tableau C.1 – Estimation des effets du dispositif JEI sur l’emploi salari´e total et d´edi´e `a la R&D ETP sous l’hypoth`ese d’ind´ependance conditionnelle (Γ = 1)
+- **Titre** : Tableau C.1 – Estimation des effets du dispositif JEI sur l’emploi salari´e total et d´edi´e `a la R&D ETP sous l’hypoth`ese d’ind´ependance conditionnelle (Γ = 1)
 
 |  |  | Aˆge d’entr´ee |  |
 | --- | --- | --- | --- |
@@ -1985,14 +1911,12 @@ Tableau C.1 – Estimation des effets du dispositif JEI sur l’emploi salari´e
 | Aˆge=4 | 0.84∗∗∗ [0.64;1.02] | 0.86∗∗∗ 0.52∗∗∗ [0.64;1.08] [0.3;0.81] | 0.1∗ [0;0.27] |
 | Aˆge=5 | 0.87∗∗∗ [0.64;1.09] | 0.905∗∗∗ 0.85∗∗∗ [0.62;1.18] [0.5;1.27] | 0.495∗∗∗ [0.22;0.91] |
 | Nombre de paires | 500 | 347 232 | 132 |
+
+- **Note** : Effet du dispositif JEI sur l’emploi salari´e total et d´edi´e `a la R&D ETP, `a diff´erents ˆages et en fonction de la date d’entr´ee dans le dispositif. L’hypoth`ese d’ind´ependance conditionnelle est suppos´ee v´erifi´ee apr`es appariement (Γ = 1). L’effet estim´e correspond `a l’estimateur de Hodges-Lehman de la statistique de Wilcoxon sign´ee du rang d’un test sur un effet additif et constant τ. Le tableau reporte l’estimation obtenue et (en dessous) l’intervalle de confiance `a 95% correspondant. ∗∗∗, ∗∗et ∗pr´ecisent si l’effet est significatif respectivement au seuil de 1%, 5% ou 10%.
+- **Source** : MESRI, Bpifrance, Insee, calcul des auteurs.
 <!-- /tableau -->
 
-Note : Effet du dispositif JEI sur l’emploi salari´e total et d´edi´e `a la R&D ETP, `a diff´erents ˆages et en fonction de la date d’entr´ee dans le dispositif. L’hypoth`ese d’ind´ependance conditionnelle est suppos´ee v´erifi´ee apr`es appariement (Γ = 1). L’effet estim´e correspond `a l’estimateur de Hodges-Lehman de la statistique de Wilcoxon sign´ee du rang d’un test sur un effet additif et constant τ. Le tableau reporte l’estimation obtenue et (en dessous) l’intervalle de confiance `a 95% correspondant. ∗∗∗, ∗∗et ∗pr´ecisent si l’effet est significatif respectivement au seuil de 1%, 5% ou 10%.
-
-Source : MESRI, Bpifrance, Insee, calcul des auteurs.
-
 <!-- p. 63 -->
-<!-- pied-page: 63 -->
 
 Tableau C.2 – Estimation des effets du dispositif JEI sur l’´evolution du salaire horaire moyen, de la masse salariale totale brute, du nombre d’heures salari´ees et de l’emploi ´equivalent temps plein sous l’hypoth`ese d’ind´ependance conditionnelle (Γ = 1)
 
@@ -2022,17 +1946,15 @@ Tableau C.2 – Estimation des effets du dispositif JEI sur l’´evolution du s
 |  | [−0.17;0.98] | [−0.07;0.19] | [−0.5;1.76] | [−0.5;1.01] |
 | › 4 | 0.275 | 0.057 | 0.583 | 0.114 |
 | › 5 | [−0.38;0.92] 1.377∗∗ [0.38;2.33] | [−0.05;0.16] 0.096 [−0.05;0.27] | [−0.75;2.15] 1.439 [−0.84;3.81] | [−0.94;1.17] 1.366∗ [−0.12;3.06] |
+
+- **Note** : Effet du dispositif JEI sur l’´evolution de l’emploi salari´e total (ETP), du salaire horaire moyen (Salh), de la masse salariale brute totale (Sal) et du nombre d’heures salari´ees (Nbh) `a diff´erents ˆages et en fonction de la date d’entr´ee dans le dispositif. L’hypoth`ese d’ind´ependance conditionnelle est suppos´ee v´erifi´ee apr`es appariement (Γ = 1). L’effet estim´e correspond `a l’estimateur de Hodges-Lehman de la statistique de Wilcoxon sign´ee du rang d’un test sur un effet additif et constant τ. Le tableau reporte l’estimation obtenue et (en dessous) l’intervalle de confiance `a 95% correspondant. ∗∗∗, ∗∗et ∗pr´ecisent si l’effet est significatif respectivement au seuil de 1%, 5% ou 10%.
+- **Source** : MESRI, Bpifrance, Insee, calcul des auteurs.
 <!-- /tableau -->
 
-Note : Effet du dispositif JEI sur l’´evolution de l’emploi salari´e total (ETP), du salaire horaire moyen (Salh), de la masse salariale brute totale (Sal) et du nombre d’heures salari´ees (Nbh) `a diff´erents ˆages et en fonction de la date d’entr´ee dans le dispositif. L’hypoth`ese d’ind´ependance conditionnelle est suppos´ee v´erifi´ee apr`es appariement (Γ = 1). L’effet estim´e correspond `a l’estimateur de Hodges-Lehman de la statistique de Wilcoxon sign´ee du rang d’un test sur un effet additif et constant τ. Le tableau reporte l’estimation obtenue et (en dessous) l’intervalle de confiance `a 95% correspondant. ∗∗∗, ∗∗et ∗pr´ecisent si l’effet est significatif respectivement au seuil de 1%, 5% ou 10%.
-
-Source : MESRI, Bpifrance, Insee, calcul des auteurs.
-
 <!-- p. 64 -->
-<!-- pied-page: 64 -->
 
 <!-- tableau id=p064-t188 pages=64 -->
-Tableau C.3 – Γmax pour l’emploi salari´e R&D ETP
+- **Titre** : Tableau C.3 – Γmax pour l’emploi salari´e R&D ETP
 
 | Aˆge | Γ IC `a Γ max max › Entr´ee `a 2 ans | Effet `a Γ = 1 |
 | --- | --- | --- |
@@ -2055,17 +1977,15 @@ Tableau C.3 – Γmax pour l’emploi salari´e R&D ETP
 | › 3 | 1.0 [0 ; 0.335] | 0.095 |
 | › 4 | 1.0 [0 ; 0.270] | 0.100 |
 | 5 | 1.4 [0 ; 1.250] | 0.495 |
+
+- **Note** : Analyse de sensibilit´e pour l’intervalle de confiance d’un effet constant et additif, τ, du dispositif JEI sur l’emploi salari´e d´edi´e `a la R&D ETP, `a diff´erents ˆages et en fonction de la date d’entr´ee dans le dispositif. Lorsque Γ augmente, on autorise un relˆachement plus important de l’hypoth`ese d’ind´ependance conditionnelle, et l’intervalle de confiance s’accroˆıt. Le tableau reporte la valeur Γmax de Γ la plus ´elev´ee qu’il est possible d’obtenir sans que cet intervalle de confiance n’inclut la valeur 0. L’effet estim´e pour Γ = 1 correspond `a l’estimateur de Hodges-Lehman de la statistique de Wilcoxon sign´ee du rang dans le cas de l’hypoth`ese d’ind´ependance conditionnelle.
+- **Source** : MESRI, Bpifrance, Insee, calcul des auteurs.
 <!-- /tableau -->
 
-Note : Analyse de sensibilit´e pour l’intervalle de confiance d’un effet constant et additif, τ, du dispositif JEI sur l’emploi salari´e d´edi´e `a la R&D ETP, `a diff´erents ˆages et en fonction de la date d’entr´ee dans le dispositif. Lorsque Γ augmente, on autorise un relˆachement plus important de l’hypoth`ese d’ind´ependance conditionnelle, et l’intervalle de confiance s’accroˆıt. Le tableau reporte la valeur Γmax de Γ la plus ´elev´ee qu’il est possible d’obtenir sans que cet intervalle de confiance n’inclut la valeur 0. L’effet estim´e pour Γ = 1 correspond `a l’estimateur de Hodges-Lehman de la statistique de Wilcoxon sign´ee du rang dans le cas de l’hypoth`ese d’ind´ependance conditionnelle.
-
-Source : MESRI, Bpifrance, Insee, calcul des auteurs.
-
 <!-- p. 65 -->
-<!-- pied-page: 65 -->
 
 <!-- tableau id=p065-t165 pages=65 -->
-Tableau C.4 – Analyse de sensibilit´e de la proportion, attribuable au traitement, des entreprises trait´ees qui connaissent une hausse de l’emploi salari´e total ETP, pour diff´erentes valeurs de Γ
+- **Titre** : Tableau C.4 – Analyse de sensibilit´e de la proportion, attribuable au traitement, des entreprises trait´ees qui connaissent une hausse de l’emploi salari´e total ETP, pour diff´erentes valeurs de Γ
 
 | Γ | t=2 | t=3 | t=4 | t=5 |
 | --- | --- | --- | --- | --- |
@@ -2097,14 +2017,12 @@ Tableau C.4 – Analyse de sensibilit´e de la proportion, attribuable au traite
 | 2.0 | n.s. | n.s. | n.s. | 2 |
 | 2.4 | n.s. | n.s. | n.s. | 1 |
 | 3.0 | n.s. | n.s. | n.s. | n.s. |
+
+- **Lecture** : Parmi les entreprises de notre ´echantillon qui recourent pour la premi`ere fois au dispositif JEI leur 2e ann´ee activit´e, 90 % connaissent une hausse de leur emploi salari´e ETP total cette mˆeme ann´ee, contre 53 % des entreprises auxquelles elles sont appari´ees. De plus, il n’est pas possible de rejeter l’hypoth`ese (au seuil de 5 %) que moins de 35 % des 90 % de hausses constat´ees soient attribuables au traitement si l’on suppose v´erifi´ee l’hypoth`ese d’ind´ependance conditionnelle (Γ = 1). De mˆeme, si l’on autorise un relˆachement de cette hypoth`ese d’ind´ependance conditionnelle avec Γ = 3, il est exclu que moins de 10 % des hausses soient attribuables au traitement.
+- **Source** : MESRI, Bpifrance, Insee, calcul des auteurs.
 <!-- /tableau -->
 
-Lecture : Parmi les entreprises de notre ´echantillon qui recourent pour la premi`ere fois au dispositif JEI leur 2e ann´ee activit´e, 90 % connaissent une hausse de leur emploi salari´e ETP total cette mˆeme ann´ee, contre 53 % des entreprises auxquelles elles sont appari´ees. De plus, il n’est pas possible de rejeter l’hypoth`ese (au seuil de 5 %) que moins de 35 % des 90 % de hausses constat´ees soient attribuables au traitement si l’on suppose v´erifi´ee l’hypoth`ese d’ind´ependance conditionnelle (Γ = 1). De mˆeme, si l’on autorise un relˆachement de cette hypoth`ese d’ind´ependance conditionnelle avec Γ = 3, il est exclu que moins de 10 % des hausses soient attribuables au traitement.
-
-Source : MESRI, Bpifrance, Insee, calcul des auteurs.
-
 <!-- p. 66 -->
-<!-- pied-page: 66 -->
 
 Tableau C.5 – Analyse de sensibilit´e de la proportion, attribuable au traitement, des entreprises continˆument trait´ees qui connaissent une hausse de l’emploi salari´e total ETP, pour diff´erentes valeurs de Γ
 
@@ -2139,8 +2057,7 @@ Tableau C.5 – Analyse de sensibilit´e de la proportion, attribuable au traite
 | 2.0 | n.s. | n.s. | n.s. | 2 |
 | 2.4 | n.s. | n.s. | n.s. | 1 |
 | 3.0 | n.s. | n.s. | n.s. | n.s. |
+
+- **Lecture** : Parmi les entreprises de notre ´echantillon qui recourent pour la premi`ere fois au dispositif JEI leur 2e ann´ee activit´e, 92 % connaissent une hausse de leur emploi salari´e ETP total cette mˆeme ann´ee, contre 52 % des entreprises auxquelles elles sont appari´ees. De plus, il n’est pas possible de rejeter l’hypoth`ese (au seuil de 5 %) que moins de 36 % des 92 % de hausses constat´ees soient attribuables au traitement si l’on suppose v´erifi´ee l’hypoth`ese d’ind´ependance conditionnelle (Γ = 1). De mˆeme, si l’on autorise un relˆachement de cette hypoth`ese d’ind´ependance conditionnelle avec Γ = 3, il est exclu que moins de 11 % des hausses soient attribuables au traitement.
+- **Source** : MESRI, Bpifrance, Insee, calcul des auteurs.
 <!-- /tableau -->
-
-Lecture : Parmi les entreprises de notre ´echantillon qui recourent pour la premi`ere fois au dispositif JEI leur 2e ann´ee activit´e, 92 % connaissent une hausse de leur emploi salari´e ETP total cette mˆeme ann´ee, contre 52 % des entreprises auxquelles elles sont appari´ees. De plus, il n’est pas possible de rejeter l’hypoth`ese (au seuil de 5 %) que moins de 36 % des 92 % de hausses constat´ees soient attribuables au traitement si l’on suppose v´erifi´ee l’hypoth`ese d’ind´ependance conditionnelle (Γ = 1). De mˆeme, si l’on autorise un relˆachement de cette hypoth`ese d’ind´ependance conditionnelle avec Γ = 3, il est exclu que moins de 11 % des hausses soient attribuables au traitement.
-
-Source : MESRI, Bpifrance, Insee, calcul des auteurs.

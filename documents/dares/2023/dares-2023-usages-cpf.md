@@ -79,7 +79,6 @@ Les formations obligatoires pour l’exercice d’une activité ou achetées sui
 3
 
 <!-- p. 4 -->
-<!-- pied-page: Premiers résultats enquête sortants 4 -->
 
 Graphique 2 | Combien de temps y a-t-il eu entre votre décision de suivre une formation et votre inscription?
 
@@ -92,7 +91,6 @@ Graphique 3 | Part des personnes ayant suivi une formation CPF déclarant comme 
 * Question non posée aux indépendants ** non posée aux personnes en recherche d’emploi *** posée seulement aux salariés ****posée seulement aux indépendants Source : Enquête CPF sortants, France compétences-Dares, 2022. Champ : Ensemble des personnes ayant suivi une formation CPF s’achevant en novembre 2021. Note : Les enquêtés peuvent sélectionner plusieurs objectifs.
 
 <!-- p. 5 -->
-<!-- pied-page: Premiers résultats enquête sortants 5 -->
 
 Pour beaucoup d'utilisateurs du CPF, les dimensions professionnelles et personnelles se mêlent.
 
@@ -117,7 +115,6 @@ Interrogé après la fin de la formation, une personne sur cinq aurait été pr�
 C’est le cas plus souvent pour les hommes (22 %) que les femmes (15 %), pour les plus jeunes (25 % pour les moins de 30 ans, contre 8 % pour les 60 ans et plus), pour les personnes en recherche d’emploi (22 %) et pour les indépendants (21 %, contre 17 % pour les salariés du privé). Parmi les salariés, les titulaires d’un CDD ou en intérim sont également plus nombreux à être prêts à financer l’intégralité de leur formation (29 % pour les CDD et l’intérim de plus de 3 mois, contre 16 % pour les CDI). À l’inverse, les utilisateurs qui ont mobilisé leur CPF à l’initiative de leur employeur ou d’un démarchage commercial se déclarent rarement prêts à le faire. De même pour les utilisateurs qui ne mentionnent aucun objectif professionnel pour suivre la formation.
 
 <!-- p. 6 -->
-<!-- pied-page: Premiers résultats enquête sortants 6 -->
 
 Les formations que les utilisateurs auraient rétrospectivement été prêts à payer intégralement sont en moyenne plus courtes, moins chères, avec un prix horaire inférieur, et plus souvent suivies en présentiel que les autres. Les formations RNCP sont rarement dans ce cas (12 %), en revanche les formations obligatoires (30 %), les formations au permis B (33 %) et les formations de français (26 %) le sont plus souvent que la moyenne.
 
@@ -132,7 +129,6 @@ Graphique 5 | Avez-vous l’occasion d’utiliser ce que vous avez appris en for
 Source : Enquête CPF sortants, France compétences-Dares, 2022. Champ : Ensemble des personnes ayant suivi une formation CPF s’achevant en novembre 2021 – Hors VAE.
 
 <!-- p. 7 -->
-<!-- pied-page: Premiers résultats enquête sortants 7 -->
 
 64 % des personnes ayant suivi une formation CPF déclarent avoir utilisé ce qu’elles ont appris pendant la formation, 19 % pensent l’utiliser plus tard. Seulement 5 % pensent ne pas utiliser du tout ces compétences. Le permis de conduire B est la formation la plus utilisée. Les formations suivies suite à un démarchage semblent être les moins utiles : seulement 39 % ont été mobilisées 8 à 9 mois après la fin de la formation.
 
@@ -179,7 +175,6 @@ Source : Enquête CPF sortants, France compétences-Dares, 2022. Champ : Ensembl
 [^11]: 11 % des salariés
 
 <!-- p. 8 -->
-<!-- pied-page: Premiers résultats enquête sortants 8 -->
 
 La proportion de personnes déclarant avoir atteint au moins un de leurs objectifs en suivant une formation CPF est un peu plus importante pour les personnes en emploi à l’inscription.
 
@@ -200,7 +195,6 @@ Source : Enquête CPF sortants, France compétences-Dares, 2022. Champ : Ensembl
 Un tiers des personnes ayant suivi une formation « obligatoire » estiment qu’elle leur a permis de trouver un nouveau travail. Cette part s’élève à un peu plus de 20 % pour celles ayant préparé un permis de conduire, fait un bilan de compétence ou suivi une formation RNCP. Elle est beaucoup plus faible pour les personnes ayant suivi une formation « non obligatoire » relevant du répertoire spécifique (6 %).
 
 <!-- p. 9 -->
-<!-- pied-page: Premiers résultats enquête sortants 9 -->
 
 Graphique 8 | Devenir des salariés à l’inscription selon le type de formation
 
@@ -211,7 +205,6 @@ Graphique 9 | Devenir des personnes en recherche d’emploi à l’inscription s
 Source : Enquête CPF sortants, France compétences-Dares, 2022. Champ : Ensemble des personnes en recherche d’emploi (à la date d’inscription) ayant suivi une formation CPF s’achevant en novembre 2021.
 
 <!-- p. 10 -->
-<!-- pied-page: Premiers résultats enquête sortants 10 -->
 
 Graphique 10 | Estimez-vous que la formation que vous avez suivie vous a permis de trouver un (nouveau) travail ? – Part des personnes ayant répondu « oui » selon le type de formation
 
@@ -588,7 +581,7 @@ Les données présentées ici proviennent du système d’information sur le CPF
 ## 8 % des personnes devant entrer en formation CPF en septembre 2022 ont payé une partie de leur formation.
 
 <!-- tableau id=p024-t315 pages=24 -->
-Tableau 2 | Origine des financements des formations CPF devant débuter en septembre 2022
+- **Titre** : Tableau 2 | Origine des financements des formations CPF devant débuter en septembre 2022
 
 | Origine du financement | Part des formations |
 | --- | --- |
@@ -599,14 +592,14 @@ Tableau 2 | Origine des financements des formations CPF devant débuter en septe
 | › ...par un Opco ou l'Agefiph (hors parcours d'achat direct) uniquement | 3 % |
 | › ...par l'employeur uniquement | 0 % |
 | ...autre (plusieurs abondements hors titulaire, automatisé) | 0 % |
-<!-- /tableau -->
 
-Source : Système d’information CPF ; traitements Dares. Champ : Ensemble des formations CPF devant débuter en septembre 2022.
+- **Source** : Système d’information CPF ; traitements Dares. Champ : Ensemble des formations CPF devant débuter en septembre 2022.
+<!-- /tableau -->
 
 ## Sept utilisateurs avec un reste à charge sur dix ont payé moins de 500€
 
 <!-- tableau id=p024-t576 pages=24 -->
-Tableau 3 | Répartition des utilisateurs du CPF avec reste à charge selon le montant du reste à charge
+- **Titre** : Tableau 3 | Répartition des utilisateurs du CPF avec reste à charge selon le montant du reste à charge
 
 | En proportion du coût de la formation | Part des utilisateurs |
 | --- | --- |
@@ -628,9 +621,9 @@ Tableau 3 | Répartition des utilisateurs du CPF avec reste à charge selon le m
 | Entre 500 et 999€ | 12 % |
 | 1 000 ou plus | 17 % |
 | Ensemble | 100 % |
-<!-- /tableau -->
 
-Source : Système d’information CPF ; traitements Dares. Champ : Ensemble des formations CPF devant débuter en septembre 2022 et ayant occasionné un reste à charge pour l’utilisateur.
+- **Source** : Système d’information CPF ; traitements Dares. Champ : Ensemble des formations CPF devant débuter en septembre 2022 et ayant occasionné un reste à charge pour l’utilisateur.
+<!-- /tableau -->
 
 24
 

@@ -151,10 +151,8 @@ L’organisation gouvernementale depuis mai 2017 se traduit par le rattachement 
 <!-- p. 9 -->
 <!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 9 -->
 
-###### Tableau n° 1 : Poids de chaque programme au sein de la mission Solidarité
-
 <!-- tableau id=p009-t206 pages=9 -->
-Tableau n° 1 : Poids de chaque programme au sein de la mission Solidarité
+- **Titre** : Tableau n° 1 : Poids de chaque programme au sein de la mission Solidarité
 
 | CP (en M€) | LFI 2018 | Part (%) des CP LFI | Exécution 2018 | Part (%) des CP exécutés |
 | --- | --- | --- | --- | --- |
@@ -163,9 +161,9 @@ Tableau n° 1 : Poids de chaque programme au sein de la mission Solidarité
 | Programme 157 | 11 341 | 57,7% | 11 333 | 57,1% |
 | Programme 304 | 6 761 | 34,4% | 6 986 | 35,2% |
 | Total | 19 651 |  | 19 847 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après LFI et Chorus au 27/03/2019
+- **Source** : Cour des comptes d’après LFI et Chorus au 27/03/2019
+<!-- /tableau -->
 
 ###### Les dépenses fiscales 20182 rattachées à la mission représentent 72,1 % du montant des dépenses 2018 (CP).
 
@@ -226,19 +224,17 @@ La mission Solidarité fait l’objet d’une NEB « prioritaire » selon les te
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
 
-###### Graphique n° 3 : La budgétisation initiale 2018 (CP en M€)
-
 <!-- tableau id=p012-t203 pages=12 -->
-Graphique n° 3 : La budgétisation initiale 2018 (CP en M€)
+- **Titre** : Graphique n° 3 : La budgétisation initiale 2018 (CP en M€)
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  | \+86 | \+1331 | \+392 | ‐244 |  |
 | 17 846 |  |  |  |  |  | 19 651 |
 |  | \+240 |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ##### 1.1.1 Des transferts et changements de périmètre modestes
 
@@ -298,10 +294,8 @@ Les deux tableaux ci-dessous illustrent le fait que pour la première fois, les 
 
 ###### calendrier actuel contraint le gouvernement, s’il souhaite les prendre en compte, à procéder par amendement, - comme il l’a fait du reste en 2018 pour la prime d’activité.
 
-###### Tableau n° 2 : Comparaison entre les prévisions de la CNAF, la LFI et les crédits exécutés pour les dépenses d’AAH (en M€)
-
 <!-- tableau id=p016-t257 pages=16 -->
-Tableau n° 2 : Comparaison entre les prévisions de la CNAF, la LFI et les crédits exécutés pour les dépenses d’AAH (en M€)
+- **Titre** : Tableau n° 2 : Comparaison entre les prévisions de la CNAF, la LFI et les crédits exécutés pour les dépenses d’AAH (en M€)
 
 | AAH y/c compléments | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- |
@@ -313,14 +307,12 @@ Tableau n° 2 : Comparaison entre les prévisions de la CNAF, la LFI et les cré
 | Ecart LFI/estimation CNAF octobre 2017/2018 |  | -338,7 | 8,8 | 60,0 |
 | Exécution | 9 051,7 | 9 389,6 | 9 690,0 |  |
 | Ouvertures LFR | 423,8 | 337,3 | 0,0 |  |
+
+- **Source** : notes de la CNAF, LFI 2018, LFR 2018 et Chorus
 <!-- /tableau -->
 
-Source : notes de la CNAF, LFI 2018, LFR 2018 et Chorus
-
-###### Tableau n° 3 : Comparaison entre les prévisions de la CNAF, la LFI et l’exécution pour la prime d’activité (en M€)
-
 <!-- tableau id=p016-t458 pages=16 -->
-Tableau n° 3 :  Comparaison entre les prévisions de la CNAF, la LFI et l’exécution pour la prime d’activité (en M€)
+- **Titre** : Tableau n° 3 :  Comparaison entre les prévisions de la CNAF, la LFI et l’exécution pour la prime d’activité (en M€)
 
 | Prime d'activité | 2017 | 2018 |
 | --- | --- | --- |
@@ -332,9 +324,9 @@ Tableau n° 3 :  Comparaison entre les prévisions de la CNAF, la LFI et l’ex�
 | Ecart LFI/estimation CNAF octobre 2017 | -870,0 | -178,4 |
 | Exécution | 5 320,4 | 5 599,6 |
 | Ouvertures LFR | 839,5 | 261,5 |
-<!-- /tableau -->
 
-Source : Notes de la CNAF, LFI 2018, LFR 2018 et Chorus
+- **Source** : Notes de la CNAF, LFI 2018, LFR 2018 et Chorus
+<!-- /tableau -->
 
 <!-- p. 17 -->
 <!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 17 -->
@@ -410,10 +402,8 @@ Comme les années précédentes, des exonérations partielles de mise en réserv
 <!-- p. 21 -->
 <!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 21 -->
 
-###### Tableau n° 4 : Mise en réserve en gestion 2018 des quatre programmes de la mission (M€)
-
 <!-- tableau id=p021-t206 pages=21 -->
-Tableau n° 4 : Mise en réserve en gestion 2018 des quatre programmes de la mission (M€)
+- **Titre** : Tableau n° 4 : Mise en réserve en gestion 2018 des quatre programmes de la mission (M€)
 
 | Réserve | Réserve | Utilisation | Utilisation |
 | --- | --- | --- | --- |
@@ -421,9 +411,9 @@ Tableau n° 4 : Mise en réserve en gestion 2018 des quatre programmes de la mis
 | Surgel des reports | 0,00 | Dégels en gestion | 543,52 |
 | Surgels éventuels | 6,01 | Annulations | 13,13 |
 |  |  | Réserve fin de gestion | 7,04 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des réponses de la direction du budget
+- **Source** : Cour des comptes à partir des réponses de la direction du budget
+<!-- /tableau -->
 
 ##### 1.2.2 Des mouvements intervenus par voie législative et règlementaire limités
 
@@ -446,19 +436,17 @@ La mission Solidarité a bénéficié, comme tous les ans, mais dans une plus fa
 
 ###### Le tableau ci-dessous résume les ouvertures de crédits sur les cinq dernières années pour les programmes 304 et 157, seuls programmes concernés par des ouvertures en fin de gestion :
 
-###### Tableau n° 5 : Évolution du montant des ouvertures en LFR sur les programmes 157 et 304 (en M€)
-
 <!-- tableau id=p022-t257 pages=22 -->
-Tableau n° 5 : Évolution du montant des ouvertures en LFR sur les programmes 157 et 304 (en M€)
+- **Titre** : Tableau n° 5 : Évolution du montant des ouvertures en LFR sur les programmes 157 et 304 (en M€)
 
 | Ouvertures nettes (CP) en LFR | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- |
 | Programme 304 | 373,8 | 209,4 | 319,3 | 840,6 | 261,5 |
 | Programme 157 | 81,8 | 313,7 | 410,5 | 368,7 | 0,0 |
 | Total | 455,6 | 523,0 | 729,7 | 1 209,3 | 261,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes et RAP
+- **Source** : Cour des comptes et RAP
+<!-- /tableau -->
 
 12,9 M€ d’AE et 13,1 M€ de CP (dont 2,6 M€ de titre II) ont été annulés sur la réserve sur le programme 124 en LFR (alors que le décret d’avance de novembre 2017 avait annulé 65,2 M€ en AE et 75,7 M€ en CP sur ce même programme).
 
@@ -573,10 +561,8 @@ Le plafond d’emplois voté en LFI 2018 est fixé à 9 938 ETPT soit -287 par r
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-###### Tableau n° 6 : Évolution du plafond d’emplois et de son exécution entre 2015 et 2018
-
 <!-- tableau id=p026-t206 pages=26 -->
-Tableau n° 6 : Évolution du plafond d’emplois et de son exécution entre 2015 et 2018
+- **Titre** : Tableau n° 6 : Évolution du plafond d’emplois et de son exécution entre 2015 et 2018
 
 | En ETPT | 2015 | 2016 | 2017 | 2018 | 2019 | évolution 2018/2017 | évolution sur 5 ans |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -585,9 +571,9 @@ Tableau n° 6 : Évolution du plafond d’emplois et de son exécution entre 201
 | Total plafond et transferts prévus | 10 339 | 10 264 | 10 256 | 9 967 |  | -289 | -372 |
 | Exécution du plafond d'emploi | 10 326 | 10 137 | 10 070 | 9 858 |  | -212 | -468 |
 | Ecart entre plafond transferts/exécution | -13 | -127 | -186 | -109 |  |  |  |
-<!-- /tableau -->
 
-Source : Secrétariat général des ministères chargés des affaires sociales - DFAS
+- **Source** : Secrétariat général des ministères chargés des affaires sociales - DFAS
+<!-- /tableau -->
 
 Le PLF 2019 prévoit un plafond d’emploi de 9 524 ETPT, ce qui représente une baisse de 414 ETPT par rapport à la LFI 2018 du fait notamment de la contribution du ministère à la maîtrise des effectifs de l’État (-254 ETPT) et du transfert au 1er janvier 2019 des personnels administratifs des tribunaux des affaires de sécurité sociale, des tribunaux du contentieux de l’incapacité et des commissions départementales d’aide sociale vers les futurs pôles sociaux des TGI et cours d’appel.
 
@@ -602,10 +588,8 @@ Le PLF 2019 prévoit un plafond d’emploi de 9 524 ETPT, ce qui représente une
 <!-- p. 27 -->
 <!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 27 -->
 
-###### Tableau n° 7 : Le schéma d’emplois 2015-2018
-
 <!-- tableau id=p027-t193 pages=27 -->
-Tableau n° 7 :  Le schéma d’emplois 2015-2018
+- **Titre** : Tableau n° 7 :  Le schéma d’emplois 2015-2018
 
 | Schéma d'emplois en ETP | Exécution 2015 | Exécution 2016 | Exécution 2017 | LFI 2018 | exécution 2018 | écart exécution 2018/LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -613,27 +597,25 @@ Tableau n° 7 :  Le schéma d’emplois 2015-2018
 | dont sorties pour retraite | 344 | 388 | 395 | 400 | 390 | -10 |
 | Entrées (2) | 867 | 990 | 1 094 | 842 | 980 | 138 |
 | Variation ETP (2-1) | -212 | -127 | -188 | -272 | -274 | -2 |
-<!-- /tableau -->
 
-Source : Secrétariat général des ministères chargés des affaires sociales, DFAS
+- **Source** : Secrétariat général des ministères chargés des affaires sociales, DFAS
+<!-- /tableau -->
 
 ###### iii. Les dépenses de personnel
 
 Les dépenses de personnel (titre II) au titre de l’année 2018 s’élèvent à 723,3 M€ dont 199,8 M€ au titre du CAS Pensions et 523,5 M€ hors CAS Pensions. Les dépenses de titre II ont diminué de 1,35 % entre 2017 et 2018 sous l’effet de la réduction des effectifs et d’un montant de rétablissements de crédits21 plus important en 2018 (6,78 M€) qu’en 2017 (3,16 M€). La masse salariale est exécutée à un niveau inférieur à la dotation initiale (723,3 M€ soit 8,2 M€ de moins que la LFI).
 
-###### Tableau n° 8 : Évolution des dépenses de personnel 2016/2018
-
 <!-- tableau id=p027-t465 pages=27 -->
-Tableau n° 8 :  Évolution des dépenses de personnel 2016/2018
+- **Titre** : Tableau n° 8 :  Évolution des dépenses de personnel 2016/2018
 
 | En M€ (AE=CP) | LFI 2016 | Exécution 2016 | LFI 2017 | Exécution 2017 | LFI 2018 | Exécution 2018 | Exé. 2018/ exé. 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total titre 2 | 730,81 | 723,59 | 742,98 | 733,17 | 731,47 | 723,25 | -1,35% |
 | dont crédits hors CAS Pensions | 524,78 | 522,44 | 533,01 | 528,57 | 525,21 | 523,50 | -0,96% |
 | dont crédits CAS Pensions | 206,03 | 201,16 | 209,97 | 204,6 | 206,26 | 199,75 | -2,37% |
-<!-- /tableau -->
 
-Source : Secrétariat général des ministères chargés des affaires sociales, DFAS
+- **Source** : Secrétariat général des ministères chargés des affaires sociales, DFAS
+<!-- /tableau -->
 
 21 Le rétablissement de crédits a pour objet d'annuler une dépense sur le programme qui a supporté la dépense initiale et a pour effet de reconstituer des crédits budgétaires disponibles pour engager et payer à hauteur des remboursements obtenus. Sauf dérogation du ministre chargé du budget, il s'exécute sur l'imputation budgétaire et comptable de la dépense initiale (source : arrêté du 19 juillet 2013 pris en application de l'article 17-IV de la loi organique n° 2001-692 du 1er août 2001 modifiée relative aux lois de finances).
 
@@ -642,10 +624,8 @@ Source : Secrétariat général des ministères chargés des affaires sociales, 
 
 ###### Les éléments relatifs à la décomposition de l’évolution de la masse salariale pour 2018 transmis par le ministère des affaires sociales sont détaillés dans le tableau ci-dessous :
 
-###### Tableau n° 9 : Principaux facteurs d’évolution de la masse salariale hors CAS Pensions (en M€)
-
 <!-- tableau id=p028-t257 pages=28 -->
-Tableau n° 9 :  Principaux facteurs d’évolution de la masse salariale hors CAS Pensions (en M€)
+- **Titre** : Tableau n° 9 :  Principaux facteurs d’évolution de la masse salariale hors CAS Pensions (en M€)
 
 | En M€ (CP) | 2017 | 2018 |
 | --- | --- | --- |
@@ -668,9 +648,9 @@ Tableau n° 9 :  Principaux facteurs d’évolution de la masse salariale hors C
 | Prestations sociales et allocations diverses | -0,4 | 1,4 |
 | Autres | -0,8 | -0,8 |
 | Total | 528,6 | 523,5 |
-<!-- /tableau -->
 
-Source : Réponses de la DFAS
+- **Source** : Réponses de la DFAS
+<!-- /tableau -->
 
 <!-- p. 29 -->
 <!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 29 -->
@@ -679,19 +659,17 @@ L’évolution de la consommation des crédits de titre II hors CAS Pensions con
 
 ###### 1.3.1.2 Les dépenses de fonctionnement (catégories 31 et 32)
 
-###### Tableau n° 10 : Évolution des dépenses de fonctionnement de la mission entre 2017 et 2018
-
 <!-- tableau id=p029-t294 pages=29 -->
-Tableau n° 10 : Évolution des dépenses de fonctionnement de la mission entre 2017 et 2018
+- **Titre** : Tableau n° 10 : Évolution des dépenses de fonctionnement de la mission entre 2017 et 2018
 
 | En M€ | LFI 2017 | Exéc. 2017 | LFI 2017 (format 2018) | Exécution 2017 (format 2018) | LFI 2018 | Exéc. 2018 | Év. 2017/ 2018 (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement (cat. 31) | 161,81 | 177,84 | 198,31 | 177,84 | 185,73 | 184,01 | 3,5% |
 | Subvention pour charges de service public (cat. 32) | 609,00 | 573,69 | 609,00 | 573,69 | 599,31 | 601,20 | 4,8% |
 | Total | 770,81 | 751,53 | 807,31 | 751,53 | 785,04 | 785,21 | 4,5% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ###### À périmètre constant, les dépenses 2018 progressent de 4,5 % par rapport aux dépenses 2017, contraintes par des mises en réserve et annulations importantes.
 
@@ -704,10 +682,8 @@ Les subventions pour charges de service public versées aux opérateurs rattach�
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-###### Tableau n° 11 : Exécution des dépenses de fonctionnement (catégorie 31) du programme 124
-
 <!-- tableau id=p030-t206 pages=30 -->
-Tableau n° 11 :  Exécution des dépenses de fonctionnement (catégorie 31) du programme 124
+- **Titre** : Tableau n° 11 :  Exécution des dépenses de fonctionnement (catégorie 31) du programme 124
 
 | CP en M€ | Exécution 2017 › AE | Exécution 2017 › CP | Exécution 2018 › AE | Exécution 2018 › CP | Évolution en % › AE | Évolution en % › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -719,9 +695,9 @@ Tableau n° 11 :  Exécution des dépenses de fonctionnement (catégorie 31) du 
 | Statistiques, études et recherche | 5,91 | 6,71 | 6,72 | 6,29 | 13,75% | -6,20% |
 | Autres dépenses de personnel | 25,38 | 25,32 | 22,45 | 22,84 | -11,53% | -9,80% |
 | Total | 142,2 | 175 | 157,89 | 179,91 | 11,04% | 2,81% |
-<!-- /tableau -->
 
-Source : Cour des comptes (extrait Farandole)
+- **Source** : Cour des comptes (extrait Farandole)
+<!-- /tableau -->
 
 ###### Globalement, les dépenses de fonctionnement du ministère chargé des affaires sociales progressent de 2,8 % entre 2017 et 2018.
 
@@ -777,10 +753,8 @@ Les reports de 2018 sur 2019 s’élèvent théoriquement à 79,9 M€ en AE et 
 
 ###### Le tableau ci-dessous précise le montant des charges à payer constatées au 31 décembre 2018 pour les années 2017 et 2018.
 
-###### Tableau n° 12 : Charges à payer des programmes de la mission
-
 <!-- tableau id=p033-t492 pages=33 -->
-Tableau n° 12 : Charges à payer des programmes de la mission
+- **Titre** : Tableau n° 12 : Charges à payer des programmes de la mission
 
 | en € programme | Charges à payer au 31 décembre › 2017 | Charges à payer au 31 décembre › 2018 | évolution % |
 | --- | --- | --- | --- |
@@ -789,9 +763,9 @@ Tableau n° 12 : Charges à payer des programmes de la mission
 | programme 157 | 1 079 662 662,22 | 913 671 064,03 | -15,4% |
 | programme 304 | 542 514 765,60 | 573 106 586,00 | 5,6% |
 | total | 1 633 393 440,41 | 1 493 671 352,31 | -8,6% |
-<!-- /tableau -->
 
-Source : Réponses DFAS et CBCM des ministères sociaux
+- **Source** : Réponses DFAS et CBCM des ministères sociaux
+<!-- /tableau -->
 
 ###### Les charges à payer sont en baisse de 8,6 % entre 2017 et 2018. Leur montant élevé s’explique par le fait que le versement de la prime d’activité et de l’allocation adulte handicapé s’effectue non en fin de mois mais au début du mois suivant (le mois de décembre 2018, versé en janvier 2019, est comptabilisé en charges à payer).
 
@@ -802,10 +776,8 @@ Source : Réponses DFAS et CBCM des ministères sociaux
 
 Les restes à payer sur la mission Solidarité sont essentiellement concentrés sur le programme 124. Il s’agit pour l’essentiel des restes à payer sur les baux, qui font l’objet d’un engagement pour la totalité de leur durée lors de leur renouvellement, et sur les dépenses informatiques, notamment les projets « métiers ». Sur les autres programmes, les restes à payer sont résiduels en raison de la structure des dépenses, qui sont constituées quasi-exclusivement de dépenses d’intervention.
 
-###### Tableau n° 13 : Les restes à payer de la mission
-
 <!-- tableau id=p034-t365 pages=34 -->
-Tableau n° 13 : Les restes à payer de la mission
+- **Titre** : Tableau n° 13 : Les restes à payer de la mission
 
 | en € › Programme | Restes à payer au 31 décembre › 2017 | Restes à payer au 31 décembre › 2018 |
 | --- | --- | --- |
@@ -814,23 +786,21 @@ Tableau n° 13 : Les restes à payer de la mission
 | Programme 157 | 970 520 | 604 910 |
 | Programme 304 | 836 604 | 2 327 320 |
 | Total | 151 575 719 | 130 821 759 |
-<!-- /tableau -->
 
-Source : Réponse du CBCM des ministères sociaux – requête janvier 2019
+- **Source** : Réponse du CBCM des ministères sociaux – requête janvier 2019
+<!-- /tableau -->
 
 ##### 1.4.3 Le non-respect de la loi de programmation des finances publiques en 2019
 
-###### Tableau n° 14 : Source : LPFP 2018-2022 (hors CAS Pensions)
-
 <!-- tableau id=p034-t574 pages=34 -->
-Tableau n° 14 : Source : LPFP 2018-2022 (hors CAS Pensions)
+- **Titre** : Tableau n° 14 : Source : LPFP 2018-2022 (hors CAS Pensions)
 
 | En Md€ | LFI 2017 | LFI 2017 (format 2018) | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- |
 | Mission Solidarité | 17,64 | 17,67 | 19,44 | 21,31 | 21,94 |
-<!-- /tableau -->
 
-Source : Loi de programmation des finances publiques
+- **Source** : Loi de programmation des finances publiques
+<!-- /tableau -->
 
 <!-- p. 35 -->
 <!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 35 -->
@@ -1002,10 +972,8 @@ Au total, les dépenses consacrées en 2018 à l’aide alimentaire se sont éle
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
 
-###### Tableau n° 15 : Décomposition des dépenses d’aide alimentaire (M€)
-
 <!-- tableau id=p044-t206 pages=44 -->
-Tableau n° 15 :  Décomposition des dépenses d’aide alimentaire (M€)
+- **Titre** : Tableau n° 15 :  Décomposition des dépenses d’aide alimentaire (M€)
 
 |  | Exécution 2017 › AE | Exécution 2017 › CP | LFI 2018 › AE | LFI 2018 › CP | Exécution 2018 › AE | Exécution 2018 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1021,9 +989,9 @@ Tableau n° 15 :  Décomposition des dépenses d’aide alimentaire (M€)
 | Crédits d’assistance technique | 0,01 | 0,07 | 0,13 | 0,13 | 0,09 | - |
 | Réserve parlementaire | 1,02 | 1,06 | - | - | - | - |
 | Total | 43,38 | 43,65 | 51,92 | 51,92 | 50,24 | 49,27 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données DGCS
+- **Source** : Cour des comptes d’après données DGCS
+<!-- /tableau -->
 
 Les crédits de compensation des refus d’apurement s’élèvent en exécution à 7,66 M€ en 2018 (taux de consommation de 72 %) contre 15,33 M€ en 2017. Cette baisse s’explique par la diminution du taux de correction moyen sur les appels de fonds au titre de la campagne 2015 par rapport à la campagne 2014, ainsi que par le rythme de déclaration de dépenses par FAM. Une dotation complémentaire de 9 M€ est prévue à ce titre dans le PAP 2019.
 
@@ -1053,10 +1021,8 @@ Les primes de Noël représentent la plus grande partie de ce montant. Les dépe
 
 ###### Tableau n° 16 : Aides exceptionnelles de fin d’année (primes de Noël)
 
-###### de 2015 à 2018
-
 <!-- tableau id=p046-t310 pages=46 -->
-de 2015 à 2018
+- **Titre** : de 2015 à 2018
 
 |  | Montant total (M€)37 | Nombre de bénéficiaires (millions) | Montant moyen de l’aide (€) |
 | --- | --- | --- | --- |
@@ -1064,9 +1030,9 @@ de 2015 à 2018
 | 2016 | 508 | 2,47 | 201 |
 | 2017 | 482 | 2,40 | 201 |
 | 2018 | 473 | 2,34 | 202 |
-<!-- /tableau -->
 
-Source : DGCS
+- **Source** : DGCS
+<!-- /tableau -->
 
 ##### 2.1.5 La protection juridique des majeurs : une réforme qui vise à contenir les dépenses
 
@@ -1079,28 +1045,24 @@ Ces dispositifs sont marqués par une progression particulièrement dynamique du
 <!-- p. 47 -->
 <!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 47 -->
 
-###### Tableau n° 17 : Nombre de mesures de protection juridique des majeurs
-
 <!-- tableau id=p047-t206 pages=47 -->
-Tableau n° 17 : Nombre de mesures de protection juridique des majeurs
+- **Titre** : Tableau n° 17 : Nombre de mesures de protection juridique des majeurs
 
 |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Services | 320 645 | 328 783 | 334 390 | 341 245 | 347 986 | 354 629 | 364 067 | 372 877 | 381 901 |
 | Individuels | 36 294 | 37 925 | 44 271 | 52 206 | 59 397 | 65 051 | 70 980 | 78 708 | 85 792 |
 | Total | 356 939 | 366 708 | 378 661 | 393 451 | 407 383 | 419 680 | 435 047 | 451 585 | 467 693 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données DGCS
+- **Source** : Cour des comptes d’après données DGCS
+<!-- /tableau -->
 
 ###### Les dépenses se sont élevées à 646,9 M€ en 2018, un chiffre quasiment égal aux crédits prévus en LFI (647,2 M€), et en très légère baisse (-0,4 %) par rapport à l’exécution 2017.
 
 Cette quasi-stabilité s’explique par la mise en place le 1er septembre 2018 d’un nouveau barème de participation des majeurs protégés au financement de leur mesure. En effet, le ministère des solidarités et de la santé est conscient de ne pas maîtriser l’évolution du nombre de mesures, qui dépend exclusivement des décisions des juges. Aussi, le décret n°2018-767 du 31 août 2018 relatif au financement des mandataires judiciaires a été adopté afin d’accroître la participation des majeurs protégés au financement de leur mesure et in fine de faire face à l’augmentation continue du nombre de mesures.
 
-###### Tableau n° 18 : Comparaison entre l’ancien et le nouveau barème de participation des majeurs protégés
-
 <!-- tableau id=p047-t478 pages=47 -->
-Tableau n° 18 :  Comparaison entre l’ancien et le nouveau barème de participation des majeurs protégés
+- **Titre** : Tableau n° 18 :  Comparaison entre l’ancien et le nouveau barème de participation des majeurs protégés
 
 | Niveau de ressources des personnes | Taux de participation de l’ancien barème | Taux de participation du nouveau barème |
 | --- | --- | --- |
@@ -1108,9 +1070,9 @@ Tableau n° 18 :  Comparaison entre l’ancien et le nouveau barème de particip
 | › Entre l’AAH et le SMIC brut | 7 % | 8,5 % |
 | › Entre le SMIC brut et 2,5 fois le SMIC brut | 15 % | 20 % |
 | › Entre 2,5 fois le SMIC brut et 6 fois le SMIC brut | 15 % | 3 % |
-<!-- /tableau -->
 
-Source : DGCS
+- **Source** : DGCS
+<!-- /tableau -->
 
 ###### Le montant des crédits inscrits en LFI 2019 est de 668,3 M€, en hausse de 3 % par rapport à la LFI 2018 et de 4,4 % par rapport à l’exécution 2018.
 
@@ -1136,29 +1098,25 @@ L’allocation aux adultes handicapés (AAH) est une aide financière visant à 
 
 Cette dépense, de loin la plus importante en volume de la mission, connaît une dynamique très forte : son montant total est passé de 6,6 Md€ en 2010 à 9,7 Md€ en 2018, soit une hausse de 47 %. Sur la même période, le nombre de bénéficiaires a augmenté de 27 % et le montant moyen mensuel de la prestation de 17 %.
 
-###### Tableau n° 19 : Évolution du nombre de bénéficiaires de l’AAH au 31/12 entre 2010 et 2018
-
 <!-- tableau id=p049-t281 pages=49 -->
-Tableau n° 19 : Évolution du nombre de bénéficiaires de l’AAH au 31/12 entre 2010 et 2018
+- **Titre** : Tableau n° 19 : Évolution du nombre de bénéficiaires de l’AAH au 31/12 entre 2010 et 2018
 
 | 2010 (constaté) | 2011 (constaté) | 2012 (constaté) | 2013 (constaté) | 2014 (constaté) | 2015 (constaté) | 2016 (constaté) | 2017 (constaté) | 2018 (prévision) | Ev. 2010-2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 914 950 | 956 589 | 996 957 | 1 023 300 | 1 041 775 | 1 063 306 | 1 091 900 | 1 129 300 | 1 161 400 | \+ 27 % |
+
+- **Source** : PAP 2019
 <!-- /tableau -->
 
-Source : PAP 2019
-
-###### Tableau n° 20 : Évolution du montant moyen mensuel de l’AAH en € entre 2010 et 2018
-
 <!-- tableau id=p049-t369 pages=49 -->
-Tableau n° 20 : Évolution du montant moyen mensuel de l’AAH en € entre 2010 et 2018
+- **Titre** : Tableau n° 20 : Évolution du montant moyen mensuel de l’AAH en € entre 2010 et 2018
 
 | 2010 (constaté) | 2011 (constaté) | 2012 (constaté) | 2013 (constaté) | 2014 (constaté) | 2015 (constaté) | 2016 (constaté) | 2017 (constaté) | 2018 (prévision) | Ev. 2010-2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 573 | 596 | 622 | 640 | 653 | 666 | 666 | 667 | 671 | \+17,1 % |
-<!-- /tableau -->
 
-Source : PAP 2019
+- **Source** : PAP 2019
+<!-- /tableau -->
 
 La dynamique de l’AAH appelle une réflexion sur la place des différents acteurs dans le dispositif : l’attribution de la prestation est décidée par les CDAPH, au sein desquelles l’État, financeur exclusif, est représenté de manière minoritaire. L’enquête en cours de la cinquième chambre sur l’AAH a notamment pour objet d’analyser cette question de manière approfondie.
 
@@ -1186,10 +1144,8 @@ La Cour avait constaté de façon récurrente une sous-budgétisation de la dép
 
 L’année 2018 marque à cet égard une rupture : c’est la première année depuis 2006 qu’aucune ouverture de crédits n’a été nécessaire pour le financement de l’AAH. La recommandation n°1 précitée de la NEB 2017 est donc totalement mise en œuvre en ce qui concerne l’AAH.
 
-###### Tableau n° 21 : Budgétisation et consommation de l’AAH (en M€, AE=CP)
-
 <!-- tableau id=p051-t388 pages=51 -->
-Tableau n° 21 :  Budgétisation et consommation de l’AAH (en M€, AE=CP)
+- **Titre** : Tableau n° 21 :  Budgétisation et consommation de l’AAH (en M€, AE=CP)
 
 |  | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1197,9 +1153,9 @@ Tableau n° 21 :  Budgétisation et consommation de l’AAH (en M€, AE=CP)
 | Exécution | 5 650,1 | 6 149,6 | 6 624,6 | 7 150,0 | 7 806,2 | 8 165,4 | 8 482,1 | 8 831,0 | 9 051,7 | 9 389,6 | 9 690,0 |
 | Ecart | -240,1 | -337,7 | -390,4 | -211,8 | -291,0 | -10,6 | -81,8 | -317,9 | -446,2 | -337,3 | \+44,8 |
 | Ouverture LFR | 236,0 | 321,3 | 351,9 | 152,8 | 285,7 | 25,0 | 43,3 | 313,7 | 423,8 | 337,3 | 0 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ###### Cette situation est due au fait que les prévisions techniques de la DREES et de la CNAF ont pour la première fois cette année été prises en compte dès la LFI43 (voir tableaux en première partie).
 
@@ -1305,10 +1261,8 @@ Sur la période 2011-2017, pour l’ensemble des dépenses fiscales de la missio
 <!-- p. 57 -->
 <!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 57 -->
 
-###### Tableau n° 22 : Les dépenses fiscales rattachées aux programmes 304 et 157 > 500 M€ (en M€)
-
 <!-- tableau id=p057-t206 pages=57 -->
-Tableau n° 22 :  Les dépenses fiscales rattachées aux programmes 304 et 157 > 500 M€ (en M€)
+- **Titre** : Tableau n° 22 :  Les dépenses fiscales rattachées aux programmes 304 et 157 > 500 M€ (en M€)
 
 | N° | Objet | Prog | Estimation 2017 PLF 2017 | Estimation 2017 PLF 2018 | exécuté 2017 PLF 2019 | Estimation 2018 PLF 2018 | Estimation 2018 PLF 2019 | Estimation 2019 PLF 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1321,9 +1275,9 @@ Tableau n° 22 :  Les dépenses fiscales rattachées aux programmes 304 et 157 >
 | n° 110110 | Demi-part supplémentaire ou quart de part supplémentaire en cas de résidence alternée des enfants à charge, accordée aux parents isolés | 304 | 575 | 580 | 600 | 580 | 650 | 610 |
 | n° 110102 | Demi-part supplémentaire pour les contribuables vivant seuls ayant eu à titre exclusif ou principal, en vivant seuls, la charge d'enfants pendant au moins cinq ans | 304 | 555 | 547 | 560 | 550 | 565 | 550 |
 | Total |  |  | 11 685 | 11 599 | 11 708 | 11 718 | 12 183 | 11 973 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir du tome II des voies et moyens 2017, 2018 et 2019
+- **Source** : Cour des comptes à partir du tome II des voies et moyens 2017, 2018 et 2019
+<!-- /tableau -->
 
 Alors que l’écart entre prévisions et exécution s’était amélioré pour l’année 2017 (23 M€ entre l’estimation initiale et l’exécution et 109 M€ entre l’estimation actualisée et l’exécution), il recommence à se creuser pour l’année 2018. Ainsi, l’écart pour l’estimation initiale en PLF 2018 et l’estimation actualisée en PLF 2019 s’élève à 465 M€ en cumulé pour les huit dépenses fiscales les plus importantes.
 
@@ -1480,10 +1434,8 @@ Signe de cette absence de travail interministériel, les courriers adressés par
 
 ###### 3.2.1.1 La subvention pour charges de service public
 
-###### Tableau n° 23 : Subvention pour charges de service public aux ARS
-
 <!-- tableau id=p066-t232 pages=66 -->
-Tableau n° 23 : Subvention pour charges de service public aux ARS
+- **Titre** : Tableau n° 23 : Subvention pour charges de service public aux ARS
 
 | En M€ | 2016 | 2017 | 2018 | 2019 | Év. 2018/2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -1492,18 +1444,16 @@ Tableau n° 23 : Subvention pour charges de service public aux ARS
 | disponible après MER | 590,2 | 595,9 | 590,1 |  | 0,0% |
 | Exécution | 563,1 | 552,9 | 584,1 |  | 3,7% |
 | Écart | 95,4% | 92,8% | 99,0% |  | 3,7% |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des RAP 2016 à 2017, réponses et PAP 2019.
+- **Source** : Cour des comptes à partir des RAP 2016 à 2017, réponses et PAP 2019.
+<!-- /tableau -->
 
 La subvention pour charges de service public versée aux ARS par la mission Solidarité a diminué très légèrement entre 2016 et 2018 (-0,6 %). La consommation des crédits a progressé de 3,7 % sur la même période. Outre cette subvention, les ARS disposent d’une contribution de l’’assurance maladie (163,5 M€ en 2018) et dans une moindre proportion, de crédits de la (CNSA et de recettes propres résultant de facturations de prestations auprès de tiers.
 
 ###### 3.2.1.2 Le plafond et le schéma d’emplois des ARS
 
-###### Tableau n° 24 : Plafond et schéma d’emplois des ARS
-
 <!-- tableau id=p066-t498 pages=66 -->
-Tableau n° 24 :  Plafond et schéma d’emplois des ARS
+- **Titre** : Tableau n° 24 :  Plafond et schéma d’emplois des ARS
 
 | en ETPT | 2016 | 2017 | 2018 | 2019 | évolution 2018/2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -1514,9 +1464,9 @@ Tableau n° 24 :  Plafond et schéma d’emplois des ARS
 | Exécution | 8 410 | 8 409 | 8 245 |  | -2,0% |
 | Écart | -307 | -187 | -93 |  |  |
 | hors plafond | 167 | 132 | 135 |  |  |
-<!-- /tableau -->
 
-Source : RAP 2016 à 2017 ; réponses DFAS
+- **Source** : RAP 2016 à 2017 ; réponses DFAS
+<!-- /tableau -->
 
 ###### En 2017, les agences régionales de santé employaient 8 596 ETPT sous plafond. Ces effectifs sont pour environ 80 % des agents de l’État en position d’affectation et pour 20 % des agents de l’assurance maladie.
 
@@ -1538,10 +1488,8 @@ Le plafond d’emploi 2018 est exécuté à hauteur de 8 245 ETPT, contre 8 409 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
 
-###### Tableau n° 25 : Les comptes de résultat des ARS (en K€)
-
 <!-- tableau id=p068-t194 pages=68 -->
-Tableau n° 25 :  Les comptes de résultat des ARS (en K€)
+- **Titre** : Tableau n° 25 :  Les comptes de résultat des ARS (en K€)
 
 | En K€ | 2016 CF | 2017 CF | 2018 BI | 2018 CF | évolution 2016/2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -1560,9 +1508,9 @@ Tableau n° 25 :  Les comptes de résultat des ARS (en K€)
 | Fonds de roulement structure | 33 662 | 9 098 | 7 963 | 23 369 | -30,6% |
 | en jours de fonctionnement courant | 16 | 4 | 4 | 11 |  |
 | Trésorerie | 143 835 | 157 516 | 133 982 | 221 623 | 54,1% |
-<!-- /tableau -->
 
-Source : Les comptes financiers des ARS 2016 à 2017 ; réponses DFAS pour 2018
+- **Source** : Les comptes financiers des ARS 2016 à 2017 ; réponses DFAS pour 2018
+<!-- /tableau -->
 
 Le fonds de roulement et la trésorerie des ARS font l’objet d’un suivi régulier en volume et en flux par le secrétariat général du ministère des solidarités et de la santé. Celui-ci distingue le fonds de roulement dit « structure », qui est généré par le cycle d’exploitation courant du budget principal hors dépenses d’intervention et le fonds de roulement global.
 
@@ -1577,10 +1525,8 @@ Le niveau de trésorerie global atteint 221,6 M€ dont 65 M€ pour la part « 
 
 ##### 3.2.2 L’Agence française de l’adoption
 
-###### Tableau n° 26 : Subvention versée à l’AFA et plafond d’emplois (en ETPT)
-
 <!-- tableau id=p069-t424 pages=69 -->
-Tableau n° 26 :  Subvention versée à l’AFA et plafond d’emplois (en ETPT)
+- **Titre** : Tableau n° 26 :  Subvention versée à l’AFA et plafond d’emplois (en ETPT)
 
 | En € et en ETPT | 2016 | 2017 | 2018 | PLF 2019 | évolution 2018/2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -1591,9 +1537,9 @@ Tableau n° 26 :  Subvention versée à l’AFA et plafond d’emplois (en ETPT)
 | Exécution | 27 | 25 | 26 |  | -3,7% |
 | Hors plafond (LFI) | 12 | 18 | 15 | 15 | 25,0% |
 | Hors plafond | 11 | 10,6 | 10,2 |  | -7,3% |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des réponses de la DGCS
+- **Source** : Cour des comptes à partir des réponses de la DGCS
+<!-- /tableau -->
 
 ###### Les plafonds d’emplois et la subvention pour charges de service public ont été revus à la baisse en 2018. Suite à l’absence de support législatif pour porter la fusion du GIP AFA et du GIP pour l’enfance en
 
@@ -1673,10 +1619,8 @@ Ce fonds, doté en 2017 par un prélèvement sur les ressources propres de la CN
 
 ###### Treize objectifs, vingt et un indicateurs et vingt-cinq sous-indicateurs figurent dans le PAP 2019 au titre de la mesure de la performance des programmes de la mission Solidarité.
 
-###### Tableau n° 27 : Objectifs et indicateurs, sous-indicateurs de la mission Solidarité
-
 <!-- tableau id=p073-t362 pages=73 -->
-Tableau n° 27 :   Objectifs et indicateurs, sous-indicateurs de la mission Solidarité
+- **Titre** : Tableau n° 27 :   Objectifs et indicateurs, sous-indicateurs de la mission Solidarité
 
 |  | Prog. 304 | Prog. 157 | Prog. 137 | Prog. 124 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1684,9 +1628,9 @@ Tableau n° 27 :   Objectifs et indicateurs, sous-indicateurs de la mission Soli
 | Nombre d'indicateurs | 5 | 4 | 5 | 7 | 21 |
 | Nombre de sous-indicateurs | 9 | 7 | 2 | 7 | 25 |
 | Total par programme | 17 | 15 | 10 | 17 | 59 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir du PAP 2019
+- **Source** : Cour des comptes à partir du PAP 2019
+<!-- /tableau -->
 
 Les seules modifications substantielles intervenues en 2018 dans la maquette de performance des programmes de la mission Solidarité concernent le programme 157. La DGCS ne finançant plus directement les MDPH, les deux sous-indicateurs relatifs au respect des délais légaux d’instruction des demandes d’AAH ont été supprimés. Selon la DGCS, le fait que leurs résultats étaient positifs depuis plusieurs années et ne constituaient donc plus un indicateur de performance a également joué dans cette suppression. On peut s’interroger sur la pertinence de cette modification au regard de la réflexion précitée sur la place de l’État dans le dispositif de pilotage de l’AAH : en supprimant deux sous-indicateurs de performance sur cette prestation, l’État se place lui-même encore un peu plus en retrait du dispositif. La dépense d’AAH est pourtant intégralement à sa charge et son pilotage constitue un enjeu majeur pour la mission. Au total, la maquette actuelle des objectifs et indicateurs du programme 157 ne paraît pas à la hauteur des enjeux budgétaires qu’il porte.
 
@@ -1731,18 +1675,16 @@ S’agissant de l’AAH, l’indicateur de performance 1.2 du programme 157 port
 
 ###### Les résultats de ces deux sous-indicateurs figurent dans le tableau ci-dessous :
 
-###### Tableau n° 28 : Résultats des sous-indicateurs 1.2.3 et 1.2.4 du programme 157 relatifs aux écarts-types des taux départementaux d’attribution de l’AAH pour mille habitants de 20 à 59 ans
-
 <!-- tableau id=p076-t467 pages=76 -->
-Tableau n° 28 :  Résultats des sous-indicateurs 1.2.3 et 1.2.4 du programme 157 relatifs aux écarts-types des taux départementaux d’attribution de l’AAH pour mille habitants de 20 à 59 ans
+- **Titre** : Tableau n° 28 :  Résultats des sous-indicateurs 1.2.3 et 1.2.4 du programme 157 relatifs aux écarts-types des taux départementaux d’attribution de l’AAH pour mille habitants de 20 à 59 ans
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 | 2018* | 2019** | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Premier accord | 1,4 | 1,6 | 2,1 | 1,7 | 1,8 | 1,5 | 1,5 | 1 ,5 |
 | Renouvellement | 2,6² | 3 | 3,8 | 3,8 | 3 | 3 | 2,75 | 2,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après PLF * prévision actualisée 2018 PLF 2019 ** prévision 2019 PLF 2019
+- **Source** : Cour des comptes d’après PLF * prévision actualisée 2018 PLF 2019 ** prévision 2019 PLF 2019
+<!-- /tableau -->
 
 En pratique, on observe que les différences dans les taux départementaux de première attribution et de renouvellement de l’AAH augmentent sur la période étudiée. Elles semblent certes se tasser en 2018 mais les chiffres 2018 sont seulement à l’état de prévisions. La cible fixée pour 2020 se situe à 1,5. Les écarts-types effectivement observés depuis 2014 ont toujours été supérieurs à cette cible. Le PLF 2019 prévoit de l’atteindre en 2018 et en 2019 mais ces prévisions demandent à être confirmées car elles se sont souvent révélées trop optimistes par le passé.
 
@@ -1755,18 +1697,16 @@ S’agissant de la prime d’activité, l’objectif 1, « inciter à l’activi
 
 ###### Les résultats de ces deux sous-indicateurs sont retracés dans le tableau ci-dessous :
 
-###### Tableau n° 29 : Résultats des sous-indicateurs 1-1-1 et 1-1-3 relatifs au programme 304 relatifs à la prime d’activité
-
 <!-- tableau id=p077-t388 pages=77 -->
-Tableau n° 29 : Résultats des sous-indicateurs 1-1-1 et 1-1-3 relatifs au programme 304 relatifs à la prime d’activité
+- **Titre** : Tableau n° 29 : Résultats des sous-indicateurs 1-1-1 et 1-1-3 relatifs au programme 304 relatifs à la prime d’activité
 
 |  | 2016 › Réalisé | 2017 › Réalisé | 2018 › Prévision PAP 2018 | 2018 › Prévision actualisée | 2019 › Prévision | 2020 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Part des foyers allocataires du RSA sans emploi dont au moins l'un des membres reprend une activité et accède à la PA | 8,5 % | 8,5 % | 9,5 % | 9,5 % | 9,5 % | 10,5 % |
 | › Taux de maintien dans l’emploi des travailleurs bénéficiaires de la prime d’activité | SO | 81,3 % | 79,5 % | 79,5 % | 80 % | 80,5 % |
-<!-- /tableau -->
 
-Source : PAP 2019
+- **Source** : PAP 2019
+<!-- /tableau -->
 
 ###### La prime d’activité ayant été créée en 2016, deux exercices seulement peuvent être étudiés.
 
@@ -1800,10 +1740,8 @@ COUR DES COMPTES
 
 ###### 80 COUR DES COMPTES
 
-##### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
-
 <!-- tableau id=p080-t202 pages=80 -->
-Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
+- **Titre** : Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2017 | Réponse de l’administration | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- |
@@ -1815,10 +1753,8 @@ Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution 
 
 81
 
-###### MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES
-
 <!-- tableau id=p081-t176 pages=81 -->
-MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES
+- **Titre** : MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES
 
 |  | regard de ceux assignés à la mission et les assortir d’indicateurs de performance (recommandation nouvelle). | sont rattachées et certains rattachements apparaissent parfois artificiels. A cet égard, il convient de signaler que dans le cadre du travail préparatoire à la conférence fiscale du 06 juin 2018 la DGCS a réalisé un 1er examen de ses dispositifs fiscaux afin notamment d’en vérifier la cohérence avec ses programmes, ce qui l’a conduite à faire deux propositions (cf. plus haut : l’une portant sur la DF N°180101, l’autre sur la DF N° 120203). Pour autant, le rattachement des dépenses fiscales à tel ou tel programme (à titre principal et à titre subsidiaire) dépend au final des services de Bercy sans qu’on en connaisse les modalités précises (les critères utilisés). Seul un véritable travail interministériel, sous l’égide de la DLF et sur la base d’une information partagée, permettrait de gagner en cohérence. |  |
 | --- | --- | --- | --- |
@@ -1859,10 +1795,8 @@ COUR DES COMPTES
 
 ###### 84 COUR DES COMPTES
 
-##### Annexe n° 4 : Détail des dépenses d’intervention (en M€)
-
 <!-- tableau id=p084-t202 pages=84 -->
-Annexe n° 4 : Détail des dépenses d’intervention (en M€)
+- **Titre** : Annexe n° 4 : Détail des dépenses d’intervention (en M€)
 
 |  | Guichet / Discrét. | Exéc. 2016 format 2018 | LFI 2017 (format 2018) | Exéc. 2017 (format 2018) | LFI 2018 | Exéc. 2018 | Evol. exéc. 18-17 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1879,10 +1813,8 @@ Annexe n° 4 : Détail des dépenses d’intervention (en M€)
 
 85
 
-###### MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES
-
 <!-- tableau id=p085-t177 pages=85 -->
-MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES
+- **Titre** : MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES
 
 |  | Guichet / Discrét. | Exéc. 2016 format 2018 | LFI 2017 (format 2018) | Exéc. 2017 (format 2018) | LFI 2018 | Exéc. 2018 | Evol. exéc. 18-17 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1903,10 +1835,8 @@ MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES
 
 COUR DES COMPTES
 
-###### 86 COUR DES COMPTES
-
 <!-- tableau id=p086-t177 pages=86 -->
-86 COUR DES COMPTES
+- **Titre** : 86 COUR DES COMPTES
 
 |  | Guichet / Discrét. | Exéc. 2016 format 2018 | LFI 2017 (format 2018) | Exéc. 2017 (format 2018) | LFI 2018 | Exéc. 2018 | Evol. exéc. 18-17 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1917,9 +1847,9 @@ COUR DES COMPTES
 | Total mission |  | 16 358,32 | 16 331,7 | 17 533,9 | 18 127,7 | 18 337,9 | 4,6% |
 | total dépenses guichet | G | 16 243,91 | 16 215,41 | 17 435,7 | 17 961,0 | 18 167,2 | 4,2% |
 | total dépenses discrétionnaires | D | 114,41 | 116,31 | 99,99 | 116,67 | 122,24 | 22,3% |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des réponses de la DGCS et de la DFAS
+- **Source** : Cour des comptes à partir des réponses de la DGCS et de la DFAS
+<!-- /tableau -->
 
 <!-- p. 87 -->
 
@@ -1933,10 +1863,8 @@ Source : Cour des comptes à partir des réponses de la DGCS et de la DFAS
 
 COUR DES COMPTES
 
-###### 88 COUR DES COMPTES
-
 <!-- tableau id=p088-t176 pages=88 -->
-88 COUR DES COMPTES
+- **Titre** : 88 COUR DES COMPTES
 
 | impôt | Intitulé dépense fiscale | identifiant | 2008 définitif | 2009 définitif | 2010 définitif | 2011 définitif | 2012 définitif | 2013 définitif | 2014 définitif | 2015 définitif | 2016 définitif | 2017 définitif | 2018 (actua. PLF 2019) | 2019 (prévisio ns PLF 2019) | évolution 08/17 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -210,10 +210,8 @@ Le rétablissement de crédits est une procédure comptable d’atténuation d�
 
 La direction du budget et la CBCM considèrent que les stocks de rétablissements de crédits de la mission AGTE sont revenus à des niveaux raisonnables. Ils sont attentifs dans leurs échanges avec le ministère à ce que les rétablissements de crédits soient pleinement mobilisés. Le tableau ci-dessous illustre les résultats de ces efforts pour les stocks de rétablissements de crédits du titre 2, notamment s’agissant du programme 216, dont ces stocks qui avaient pu atteindre 16,91 M€ au 31 décembre 2019 sont revenus à 6,47 M€ au 31 décembre 2021.
 
-###### Tableau n° 1 : Montant des stocks de RdC du titre 2 à rétablir au 31 décembre de chaque année
-
 <!-- tableau id=p015-t396 pages=15 -->
-Tableau n° 1 : Montant des stocks de RdC du titre 2 à rétablir au 31 décembre de chaque année
+- **Titre** : Tableau n° 1 : Montant des stocks de RdC du titre 2 à rétablir au 31 décembre de chaque année
 
 |  | P 216 | P 232 | P 354 | Total AGTE |
 | --- | --- | --- | --- | --- |
@@ -222,9 +220,9 @@ Tableau n° 1 : Montant des stocks de RdC du titre 2 à rétablir au 31 décembr
 | 2019 | 16,91 | 0,07 | 6,12 | 23,10 |
 | 2020 | 7,05 | 0,07 | 6,82 | 13,94 |
 | 2021 | 6,47 | 0,07 | 7,76 | 14,30 |
-<!-- /tableau -->
 
-Source : CBCM du ministère de l’intérieur.
+- **Source** : CBCM du ministère de l’intérieur.
+<!-- /tableau -->
 
 Les responsables de programme font néanmoins état de leur difficulté à rétablir les crédits liés aux indus de paye. En effet, chaque indu de paye est nominatif et il est nécessaire de le retrouver dans Chorus grâce à un numéro de pièce. Afin de reconstituer une somme à rétablir dont le montant peut être significatif au niveau du responsable de programme, il convient de réunir des dossiers de plusieurs milliers de lignes car les indus de paye font souvent l’objet d’une procédure de paiement étalée dans le temps. Ainsi, un montant à rétablir correspondant à un indu de paye peut générer dans l’outil des dizaines de lignes comptables. Ces recherches sont particulièrement chronophages et nécessitent des agents parfaitement formés sur l’outil. Le gain budgétaire est faible par rapport au temps de travail mobilisé. Cette difficulté, qui n’est pas spécifique à la mission AGTE, est toutefois accrue pour le programme 354, compte tenu du grand nombre de ses BOP déconcentrés.
 
@@ -270,10 +268,8 @@ Source : Cour des comptes
 
 #### A - L’exécution des crédits de la mission
 
-###### Tableau n° 2 : Exécution des crédits de la mission en 2021
-
 <!-- tableau id=p019-t213 pages=19 -->
-Tableau n° 2 : Exécution des crédits de la mission en 2021
+- **Titre** : Tableau n° 2 : Exécution des crédits de la mission en 2021
 
 | En M€ | AE | Total mission AGTE CP |
 | --- | --- | --- |
@@ -290,9 +286,9 @@ Tableau n° 2 : Exécution des crédits de la mission en 2021
 | › Crédits ouverts | 4 725,21* | 4 406,44 |
 | › Crédits disponibles** | 4748,88 | 4430,12 |
 | › Crédits consommés | 4 412,50 | 4242,54 |
-<!-- /tableau -->
 
-Source : Cour des comptes   *La CBCM précise que, sur ces AE, 19,97 M€ on fait l’objet d’un blocage au titre des nettoyages d’engagements juridiques. **Les crédits disponibles sont ici entendus comme la somme des crédits ouverts et des rétablissements de crédits, dans la mesure où les rétablissements de crédits représentent une dépense négative qui a pour conséquence d’augmenter le solde de crédits disponibles du programme.
+- **Source** : Cour des comptes *La CBCM précise que, sur ces AE, 19,97 M€ on fait l’objet d’un blocage au titre des nettoyages d’engagements juridiques. **Les crédits disponibles sont ici entendus comme la somme des crédits ouverts et des rétablissements de crédits, dans la mesure où les rétablissements de crédits représentent une dépense négative qui a pour conséquence d’augmenter le solde de crédits disponibles du programme.
+<!-- /tableau -->
 
 Les crédits non consommés de 163,9 M€ par rapport aux crédits ouverts se répartissent en CP de la façon suivante : 34,80 M€ pour le programme 216, 90,52 M€ pour le programme 232 et 38,58 M€ pour le programme 354. L’importance des crédits non consommés du programme 232 s’explique par le report des élections départementales et régionales, qui a décalé l’examen des comptes de campagne par la Commission nationale des comptes de campagne et des financements politiques (CNCCFP).
 
@@ -426,17 +422,15 @@ Les dépenses supplémentaires constatées ont trait aux dépenses d’entretien
 <!-- p. 25 -->
 <!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 25 -->
 
-###### Tableau n° 4 : Impacts budgétaires de la crise sanitaire pour le programme 216
-
 <!-- tableau id=p025-t200 pages=25 -->
-Tableau n° 4 : Impacts budgétaires de la crise sanitaire pour le programme 216
+- **Titre** : Tableau n° 4 : Impacts budgétaires de la crise sanitaire pour le programme 216
 
 | Dépenses supplémentaires ou moindres recettes › 0,55 M€ : - dépenses de nettoyage et entretien | Moindres dépenses › Aucune |
 | --- | --- |
 | Solde | \+ 0,55 M€ |
-<!-- /tableau -->
 
-Source : Responsable du programme
+- **Source** : Responsable du programme
+<!-- /tableau -->
 
 #### E - La récurrence de mouvements inadaptés
 
@@ -628,10 +622,8 @@ Source : Cour des comptes
 
 Le plafond d’emplois des opérateurs et son exécution sont stables depuis 2016.
 
-###### Tableau n° 5 : Schéma d’emplois de la mission de 2018 à 2021 (en ETP)
-
 <!-- tableau id=p033-t480 pages=33 -->
-Tableau n° 5 : Schéma d’emplois de la mission de 2018 à 2021 (en ETP)
+- **Titre** : Tableau n° 5 : Schéma d’emplois de la mission de 2018 à 2021 (en ETP)
 
 |  | Exécution 2018 | Exécution 2019 | Exécution 2020 | LFI 2021 | Exécution 2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -639,9 +631,9 @@ Tableau n° 5 : Schéma d’emplois de la mission de 2018 à 2021 (en ETP)
 | › Programme 354 | -436 | -371 | -436 | 0 | 0 |
 | › Programme 232 | 0 | 0 | 0 | 0 | 0 |
 | › Programme 216 | -35 | -35 | -82 | -111 | -115 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 Depuis 2018, le schéma d’emplois était exigeant pour l’ensemble de la mission et plus particulièrement, en 2020, pour le programme 354. Le schéma d’emplois de 2021 est porté entièrement par le programme 216.
 
@@ -652,10 +644,8 @@ La mission a été autorisée à recruter au-delà du schéma d’emplois 2020 e
 
 ##### 2 - Les dépenses de personnels et la gestion des crédits de titre 2
 
-###### Tableau n° 6 : Dépenses de personnels par programme de la mission (2020-2021)
-
 <!-- tableau id=p034-t322 pages=34 -->
-Tableau n° 6 : Dépenses de personnels par programme de la mission (2020-2021)
+- **Titre** : Tableau n° 6 : Dépenses de personnels par programme de la mission (2020-2021)
 
 | En M€ | LFI 2020 |  | Exéc. › 2020 |  | LFI › 2021 | Exéc. › 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -735,10 +725,8 @@ L’écart de 8,22 M€ de crédits hors CAS entre les crédits consommés et le
 
 #### C - Les dépenses de fonctionnement
 
-###### Tableau n° 7 : Dépenses de fonctionnement de la mission par programme 2020 - 2021 (en CP, en M€)
-
 <!-- tableau id=p038-t556 pages=38 -->
-Tableau n° 7 : Dépenses de fonctionnement de la mission par programme 2020 - 2021 (en CP, en M€)
+- **Titre** : Tableau n° 7 : Dépenses de fonctionnement de la mission par programme 2020 - 2021 (en CP, en M€)
 
 | En M€ | LFI 2020 | LFI 2020 |  | Exéc. › 2020 |  | LFI › 2021 |  | Exéc. › 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -747,9 +735,9 @@ Tableau n° 7 : Dépenses de fonctionnement de la mission par programme 2020 - 2
 | P354 |  | 483,04 |  | 507,62 |  | 469,65 |  | 522 |
 | P232 |  | 132,8 |  | 132,7 |  | 293,4 |  | 249,07 |
 | Mission AGTE |  | 1 072,88 |  | 1 186,01 |  | 1 258,88 |  | 1358,78 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 <!-- p. 39 -->
 <!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 39 -->
@@ -775,18 +763,16 @@ Par ailleurs, d’autres marges de manœuvre sont recherchées par les responsab
 
 #### D - Les dépenses d’investissement
 
-###### Tableau n° 8 : Dépenses d’investissement de la mission 2020 - 2021
-
 <!-- tableau id=p040-t603 pages=40 -->
-Tableau n° 8 : Dépenses d’investissement de la mission 2020 - 2021
+- **Titre** : Tableau n° 8 : Dépenses d’investissement de la mission 2020 - 2021
 
 | En M€ | LFI 2020 | Exéc. 2020 | LFI 2021 | Exéc. 2021 |
 | --- | --- | --- | --- | --- |
 | AE | 170,39 | 103,74 | 129,2 | 397,88 |
 | CP | 189,92 | 109,5 | 160,8 | 147,02 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 Le programme 354 concentre 42 % des CP d’investissement de la mission inscrits en LFI et 33,3 % des crédits exécutés. Le programme 216 quant à lui disposait en LFI de 57,8 % des CP d’investissement de la mission et en a exécuté 66,3 %. Le taux d’exécution des crédits de la mission s’établit à 307 % en AE et 91,3 % en CP. Le taux d’exécution exceptionnellement élevé des AE provient du programme 216 et s’explique par le vote de crédits (284,9 M€ en AE et 28,5 M€ en CP), en loi de finances rectificative, destinés à l’acquisition auprès de la société Vinci d’un ensemble immobilier en état futur d’achèvement (VEFA), destiné à accueillir les services support du ministère, en remplacement de l’actuel site locatif parisien Lumière.
 
@@ -797,19 +783,17 @@ La Cour avait noté la tendance du programme 216 à la sous-exécution les créd
 
 #### E - Les dépenses d’intervention
 
-###### Tableau n° 9 : Dépenses d’intervention de la mission 2019 – 2020
-
 <!-- tableau id=p041-t440 pages=41 -->
-Tableau n° 9 : Dépenses d’intervention de la mission 2019 – 2020
+- **Titre** : Tableau n° 9 : Dépenses d’intervention de la mission 2019 – 2020
 
 | En M€ | LFI 2020 | Exéc. 2020 | LFI 2021 | Exéc. 2021 |
 | --- | --- | --- | --- | --- |
 | Dépenses de guichet | 81,7 | 78,4 | 100,2 | 103,6 |
 | Dépenses discrétionnaires | 69,1 | 65,1 | 69,1 | 71,3 |
 | Total des dépenses d'intervention | 151 | 144 | 169,3 | 174,9 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 Les dépenses d’intervention relèvent des programmes 232 – Vie politique, cultuelle et associative pour les dépenses de guichet et du programme 216 – Conduite et pilotage des politiques de l’intérieur pour les dépenses discrétionnaires.
 
@@ -1194,17 +1178,15 @@ Cependant, les sommes perçues au titre de la redevance destinée à couvrir en 
 
 Il conviendra de rester vigilant sur les conséquences du report en 2022 de deux projets majeurs, l’Identité numérique régalienne et le SIV. La notification de l’accord-cadre portant sur la réalisation du service de garantie de l’identité numérique (SGIN) a été reportée au mois de mai 2021, du fait des arbitrages à rendre pour tenir compte de la complexité et de la sensibilité du projet (l’ANSSI ayant notamment fait évoluer sa doctrine), ce qui a retardé les premiers développements. La mise en place des premières solutions et applications utilisables par les usagers a été reportée à la fin du premier trimestre 2022. Le projet de refonte complète du système d’immatriculation des véhicules (SIV), compte tenu de son ampleur et de sa complexité, a, quant à lui, fait l’objet d’un avis favorable de la DINUM rendu fin septembre. Cela a repoussé la publication de l’appel d’offres (procédure avec négociation) à octobre 2021. La notification de l’accord-cadre est prévue pour l’été 2022.
 
-###### Tableau n° 10 : Évolution des dépenses de l’ANTS (2017 – 2021)
-
 <!-- tableau id=p065-t466 pages=65 -->
-Tableau n° 10 : Évolution des dépenses de l’ANTS (2017 – 2021)
+- **Titre** : Tableau n° 10 : Évolution des dépenses de l’ANTS (2017 – 2021)
 
 |  | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- |
 | Dépenses | 236,2 | 238,3 | 246,63 | 239,05 | 285,86 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 Le budget initial, en hausse par rapport aux années précédentes, a fait l’objet de deux budgets rectificatifs. Comme chaque année, les flux, nombreux entre le budget de l’État et le budget de l’ANTS, sont reportés en annexe.
 
@@ -1213,17 +1195,15 @@ Le plafond d’emplois de l’ANTS est porté à 140 ETPT, soit une augmentation
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
 
-###### Tableau n° 11 : Évolution des emplois de l’ANTS (2020 -2021)
-
 <!-- tableau id=p066-t186 pages=66 -->
-Tableau n° 11 : Évolution des emplois de l’ANTS (2020 -2021)
+- **Titre** : Tableau n° 11 : Évolution des emplois de l’ANTS (2020 -2021)
 
 | 2020 › Cat A en ETPT | 2020 › Cat B en ETPT | 2020 › Cat C en ETPT | 2021 › Cat A en ETPT | 2021 › Cat B en ETPT | 2021 › Cat C en ETPT |
 | --- | --- | --- | --- | --- | --- |
 | 45,85 | 44,15 | 44 | 52,6 | 48,8 | 38,6 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 En avril 2021, l’ANTS a pris en charge, sous enveloppe constante de moyens, le soutien des usagers de l’administration électronique des étrangers de France (ANEF). Le volume de sollicitations est croissant et, en raison de la complexité de la plupart des situations, le temps moyen de traitement des demandes est plus long que prévu. À ce stade et dans l’attente du renouvellement de l’accord-cadre d’externalisation du soutien aux usagers au printemps 2022, l’agence assure cette mission en ayant recours à l’intérim.
 
@@ -1236,10 +1216,8 @@ Le plan de relance a apporté aux actions relevant de la mission AGTE des financ
 <!-- p. 67 -->
 <!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 67 -->
 
-###### Tableau n° 12 : Mission AGTE – LFI 2021 (hors CAS) + plan de relance
-
 <!-- tableau id=p067-t200 pages=67 -->
-Tableau n° 12 : Mission AGTE – LFI 2021 (hors CAS) + plan de relance
+- **Titre** : Tableau n° 12 : Mission AGTE – LFI 2021 (hors CAS) + plan de relance
 
 | CP (en M€) T HCAS | LFI 2020 (format 2021) | LFI 2021 | Plan de relance 2021 | LFI 2021 + plan de relance | Consommation plan de relance au 31/12/21 |
 | --- | --- | --- | --- | --- | --- |
@@ -1255,9 +1233,9 @@ Tableau n° 12 : Mission AGTE – LFI 2021 (hors CAS) + plan de relance
 | Mission AGTE | 3 257,82 | 3 452,67 | 188,24 | 3640,91 | 71,09 |
 | dont T2 | 1 848,19 | 1 869,21 | 0,00 | 1 869,21 | Sans objet |
 | dont HT2 | 1 409,63 | 1 583,46 | 188,24 | 1771,70 | 71,09 |
-<!-- /tableau -->
 
-Source : Ministère de l’intérieur
+- **Source** : Ministère de l’intérieur
+<!-- /tableau -->
 
 Pour 63,27 M€ (en CP), ces crédits ont fait l’objet de transferts en gestion des programmes de la mission Plan de relance vers les programmes de la mission AGTE. Ainsi, le programme 216 s’est vu transférer 57,32 M€ (en CP), en provenance du programme 363-compétitivité de la mission Plan de relance, destinés au financement de la mise en place de systèmes d'informations européens (SIE)42 ainsi que des investissements relatifs au réseau radio du futur (RRF)43 et de leur MCO. La consommation de ces crédits au 31 décembre 2021 s’élève à 17,53 M€ pour les SIE et à 0,08 M€ pour le RRF. Le programme 354 a, quant à lui, bénéficié d’un transfert en gestion de 5,95 M€ en AE et CP destiné au financement de dotations aux préfectures de région et de département pour financer leurs dépenses de communication au titre de la relance, en provenance des programmes 362, 363, 364 et 425. Ces crédits ont été consommés à hauteur de 4 M€ au 31 décembre 2021.
 
@@ -1281,10 +1259,8 @@ S’agissant du pilotage budgétaire et financier, le ministère de l’intérie
 
 Pour 2022, le ministère de l’intérieur a obtenu48, par dérogation au régime de droit commun qui privilégie le recours à la convention de gestion, que l’ensemble des crédits dont il disposerait au titre du plan de relance soient transférés sur ses programmes en début de gestion.
 
-###### Tableau n° 13 : Mission AGTE – LFI 2022 (hors CAS) + plan de relance
-
 <!-- tableau id=p069-t462 pages=69-70 -->
-Tableau n° 13 : Mission AGTE – LFI 2022 (hors CAS) + plan de relance
+- **Titre** : Tableau n° 13 : Mission AGTE – LFI 2022 (hors CAS) + plan de relance
 
 | CP (en M€) T HCAS | LFI 2022 | Evolution LFI 2022 / LFI 2021 | Total Plan de relance 2022 | LFI 2022 + plan de relance | Evolution LFI 2022 (+relance) / LFI 2021 (+ relance) |
 | --- | --- | --- | --- | --- | --- |
@@ -1362,10 +1338,8 @@ D’une part, un nouvel objectif « Assurer la parité des emplois de la filièr
 
 D’autre part, l’objectif « Améliorer l’efficience de l’administration territoriale de l’État » compte un nouvel indicateur, en relation avec la mise en place des SGC en 2021. Il s’agit du ratio soutenants/soutenus sur le volet des ressources humaines. Compte tenu de la date récente de mise en place de la réforme et de l’absence de données RH automatiquement consolidées sur le périmètre de l’administration territoriale de l’État, les prévisions 2020 et 2021 revêtent toujours un caractère provisoire. Les actions lancées en matière de convergence RH et le bilan des expérimentations en cours permettront de fiabiliser les données élémentaires de cet indicateur.
 
-###### Tableau n° 14 : Résultats 2021 des indicateurs PAP/RAP du programme 354
-
 <!-- tableau id=p073-t470 pages=73 -->
-Tableau n° 14 : Résultats 2021 des indicateurs PAP/RAP du programme 354
+- **Titre** : Tableau n° 14 : Résultats 2021 des indicateurs PAP/RAP du programme 354
 
 | Indicateur PAP 2020 | Cible 202153 |  | Résultats 202054 |  | Résultats 202155 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1391,9 +1365,9 @@ Tableau n° 14 : Résultats 2021 des indicateurs PAP/RAP du programme 354
 | Taux de contrôle des actes budgétaires des collectivités locales et établissements publics |  |  | 61% |  | 56,6% |  | 58% |
 | › | Taux d’actes transmis via le système d’information @ctes | 68% |  | 68,7% |  | 73% |  |
 | Taux de préfectures certifiées ou labellisées sur le nouveau référentiel |  |  | 75% |  | 22% |  | 27% |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur /* résultats sur les trois premiers trimestres.
+- **Source** : ministère de l’intérieur /* résultats sur les trois premiers trimestres.
+<!-- /tableau -->
 
 S’agissant des CNI et des passeports, les prévisions de délai de traitement sont maintenues en l’état faute de disposer d’une visibilité suffisante sur l’évolution des flux entrants, soit 14 jours pour les CNI et 10 jours pour les passeports. En outre, le potentiel effet d’attractivité de la nouvelle CNI constitue un élément de vigilance. Les CERT CNI ont pu atteindre des délais conformes à la cible alors même que la nouvelle CNI a été déployée à effectifs constants.
 
@@ -1406,19 +1380,17 @@ Le délai médian d’instruction des titres en CERT, plus conforme à la réali
 
 Certains indicateurs non présentés dans la maquette des PAP et RAP sont également intéressants pour apprécier la performance d’ensemble des services, notamment s’agissant de la délivrance des titres.
 
-###### Tableau n° 15 : Résultats 2021 des indicateurs de délivrance de titres absents des PAP/RAP
-
 <!-- tableau id=p075-t332 pages=75 -->
-Tableau n° 15 : Résultats 2021 des indicateurs de délivrance de titres absents des PAP/RAP
+- **Titre** : Tableau n° 15 : Résultats 2021 des indicateurs de délivrance de titres absents des PAP/RAP
 
 | Indicateur | Cible 2021 | Résultat 2020 | Résultat 2021 |
 | --- | --- | --- | --- |
 | Délai d’instruction en CERT des certificats d’immatriculation (en jours)56 | 17 | 19 | 13 |
 | Délai moyen de délivrance des premières demandes d’admission au séjour (en jours) | 90 | 114,5 | 100 |
 | Délai moyen des demandes de renouvellement de titres de séjour (en jours) | 30 | 63,4 | 64 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 Avec la mise en œuvre du plan préfectures nouvelle génération, les demandes relatives aux certificats d’immatriculation sont transmises par télé-procédures (TP) ou réalisées directement par des professionnels dans le système d’immatriculation des véhicules (SIV). Ces dernières, qui représentent 85 % des opérations, ne passent donc pas en CERT. Au final, 15 % seulement des opérations, représentant les cas les plus sensibles ou complexes, sont instruites par télé-procédures en CERT.
 
@@ -1447,7 +1419,7 @@ S’agissant de l’indicateur spécifique au programme et relatif à l’activi
 ###### Tableau n° 16 : Résultats de certains indicateurs PAP du programme
 
 <!-- tableau id=p077-t196 pages=77-78 -->
-216
+- **Titre** : 216
 
 | Indicateurs | Résultat 2019 | Résultat 2020 | Cible 2021 | Cible actualisée |
 | --- | --- | --- | --- | --- |
@@ -1523,10 +1495,8 @@ https://www.ccomptes.fr/fr/publications/le-rapport-public-annuel-2019.
 
 82 COUR DES COMPTES
 
-### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
-
 <!-- tableau id=p082-t184 pages=82 -->
-Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
+- **Titre** : Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
 
 | N° 2020 | Recommandation formulée au sein de la note d’exécution budgétaire 2020 | Réponse de l’administration | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- |
@@ -1538,7 +1508,7 @@ Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution b
 <!-- p. 83 -->
 
 <!-- tableau id=p083-t149 pages=83 -->
-83
+- **Titre** : 83
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -1576,17 +1546,15 @@ Annexe n° 3 :  Évolution des flux croisés entre l’ANTS et la mission AGTE 2
 | ››› 2020 | Remboursement des dépenses liées à l’exploitation et l’hébergement de l’application Alicem | 157 041,66 € |
 | ››› 2021 | Remboursement des dépenses liées à l’exploitation et l’hébergement de l’application Alicem | 27 500€ |
 | ›› 2021 | Remboursement des dépenses liées à l’exploitation et l’hébergement de l’application TES | 2 580 228, 69 € |
-<!-- /tableau -->
 
-Source : Ministère de l’intérieur
+- **Source** : Ministère de l’intérieur
+<!-- /tableau -->
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
 
-### Annexe n° 4 : Évolution des plafonds et produits des taxes affectées à l’ANTS (2015- 2021)
-
 <!-- tableau id=p086-t221 pages=86 -->
-Annexe n° 4 :  Évolution des plafonds et produits des taxes affectées à l’ANTS (2015- 2021)
+- **Titre** : Annexe n° 4 :  Évolution des plafonds et produits des taxes affectées à l’ANTS (2015- 2021)
 
 |  | 2015 Produit* Plafond 357,17 193,19 | 2015 Produit* Plafond 357,17 193,19 | 2016 Produit* Plafond 379,17 187,69 | 2016 Produit* Plafond 379,17 187,69 | 2017 Produit* Plafond 372,2 195 | 2017 Produit* Plafond 372,2 195 | 2018 Produit* Plafond 386,2 195 | 2018 Produit* Plafond 386,2 195 | 2019 Produit* Plafond 407,21 195 | 2019 Produit* Plafond 407,21 195 | 2020 Produit* Plafond 275,55 206 | 2020 Produit* Plafond 275,55 206 | 2021 Produit* Plafond 282,41 206 | 2021 Produit* Plafond 282,41 206 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -310,7 +310,7 @@ Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d�
 Conformément aux dispositions du II de l’article 1er de la présente loi de finances, ces dispositions sont applicables à compter de l’IR dû au titre de 2013 sur les revenus de 2012 et aux impositions établies en matière de fiscalité directe locale à compter du 1er janvier 2013.
 
 <!-- tableau id=p012-t512 pages=12 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -322,7 +322,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p012-t634 pages=12 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -371,7 +371,7 @@ La réforme proposée n’a pas d’incidence environnementale.
 ##### Disposition fiscale :
 
 <!-- tableau id=p013-t480 pages=13 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en M€
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en M€
 
 |  | 2013 | 2014 | 2015 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -439,7 +439,7 @@ L’IR est personnalisé, c’est-à-dire que son montant est proportionné à l
 Les revenus soumis au barème progressif de l’IR sont répartis en sept catégories : les bénéfices industriels et commerciaux (BIC), les bénéfices non commerciaux (BNC), les bénéfices agricoles (BA), les revenus fonciers (RF), les traitements, salaires, pensions et rentes viagères, les revenus de capitaux mobiliers (RCM) et les gains en capital (plus-values réalisées par les particuliers dans le cadre de la gestion de leur patrimoine privé).
 
 <!-- tableau id=p015-t566 pages=15 -->
-Le calcul de l’IR résulte de l’application au revenu imposable d’un barème dont les taux sont progressifs, de 0 % à 41 %, par tranches :
+- **Titre** : Le calcul de l’IR résulte de l’application au revenu imposable d’un barème dont les taux sont progressifs, de 0 % à 41 %, par tranches :
 
 | Tranches actuelles de revenus (en €) | Taux applicables |
 | --- | --- |
@@ -550,7 +550,7 @@ Ces dispositions sont applicables à compter de l’imposition des revenus de l�
 <!-- entete-page: 18 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2013 -->
 
 <!-- tableau id=p018-t129 pages=18 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -562,7 +562,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p018-t250 pages=18 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -625,7 +625,7 @@ Le gain budgétaire est estimé à 320 M€ à compter de 2013.
 ##### Disposition fiscale :
 
 <!-- tableau id=p019-t290 pages=19 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en M€
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en M€
 
 |  | 2013 | 2014 | 2015 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -787,17 +787,15 @@ Le plafonnement actuel du quotient familial ne s’applique cependant qu’à pa
 
 Ainsi, le revenu imposable à partir duquel le quotient est actuellement plafonné est au moins de 73 674 € pour un couple marié avec deux enfants à charge, soit environ 4,5 SMIC.
 
-##### Tableau présentant les revenus imposables du foyer à partir desquels s’applique le plafonnement des effets du quotient familial pour les contribuables mariés ou pacsés pour l’imposition des revenus de 2011
-
 <!-- tableau id=p023-t628 pages=23 -->
-Tableau présentant les revenus imposables du foyer à partir desquels s’applique le plafonnement des effets du quotient familial pour les contribuables mariés ou pacsés pour l’imposition des revenus de 2011
+- **Titre** : Tableau présentant les revenus imposables du foyer à partir desquels s’applique le plafonnement des effets du quotient familial pour les contribuables mariés ou pacsés pour l’imposition des revenus de 2011
 
 | 2,5 parts (1 enfant) | 3 parts (2 enfants) | 4 parts (3 enfants) | 5 parts (4 enfants) | 6 parts (5 enfants) |
 | --- | --- | --- | --- | --- |
 | 63 258 € | 73 674 € | 94 504 € | 115 304 € | 136 164 € |
-<!-- /tableau -->
 
-Source : DGFiP - Brochure pratique IR 2012
+- **Source** : DGFiP - Brochure pratique IR 2012
+<!-- /tableau -->
 
 Au total, le mécanisme de plafonnement général des effets du quotient familial ne s’applique qu’à un nombre restreint de contribuables et leur permet de bénéficier d’une réduction d’impôt relativement importante au regard de leurs revenus ou en comparaison du montant des prestations familiales.
 
@@ -826,7 +824,7 @@ Cet article s’applique à compter de l’imposition des revenus de l’année 
 <!-- entete-page: PLF 2013 ÉVALUATIONS PRÉALABLES Projet de loi de finances 25 -->
 
 <!-- tableau id=p025-t130 pages=25 -->
-Le tableau suivant résume les évolutions proposées :
+- **Titre** : Le tableau suivant résume les évolutions proposées :
 
 | Dispositif | + |  | Avantage maximal en impôt |  | Avantage maximal en impôt |
 | --- | --- | --- | --- | --- | --- |
@@ -909,7 +907,7 @@ Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d�
 Ces dispositions sont applicables à compter de l’imposition des revenus de l’année 2012 et donc à l’IR payé en 2013.
 
 <!-- tableau id=p027-t172 pages=27 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -921,7 +919,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p027-t293 pages=27 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -955,10 +953,8 @@ er janvier 2014.
 <!-- p. 28 -->
 <!-- entete-page: 28 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2013 -->
 
-##### Répartition des déciles de foyers fiscaux concernés par la mesure en fonction du revenu fiscal de référence (RFR)
-
 <!-- tableau id=p028-t130 pages=28 -->
-Répartition des déciles de foyers fiscaux concernés par la mesure en fonction du revenu fiscal de référence (RFR)
+- **Titre** : Répartition des déciles de foyers fiscaux concernés par la mesure en fonction du revenu fiscal de référence (RFR)
 
 | Borne inférieure de RFR | Borne supérieure de RFR | Déciles des foyers fiscaux perdants | Gain budgétaire (en M€) |
 | --- | --- | --- | --- |
@@ -996,7 +992,7 @@ Le gain budgétaire est estimé à 490 M€ à compter de 2013.
 ##### Disposition fiscale :
 
 <!-- tableau id=p028-t580 pages=28 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en M€
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en M€
 
 |  | 2013 | 2014 | 2015 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -1218,7 +1214,7 @@ er janvier 2014.
 <!-- entete-page: 38 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2013 -->
 
 <!-- tableau id=p038-t134 pages=38 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -1265,7 +1261,7 @@ La réforme proposée n’a pas d’incidence environnementale.
 ##### Disposition fiscale :
 
 <!-- tableau id=p039-t333 pages=39 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en M€
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en M€
 
 | Etat Barémisation Imputation du PFL Suppression du PFL Création d’un acompte Collectivités territoriales Sécurité sociale Autres administrations publiques | 2013 › \+ 3,33 Mds€ -2,94 Mds€ - 2,94 Mds€ + 4,57Mds€ | 2014 › \+ 3,33 Mds€ 0 - 2,94 Mds€ + 0 Md€ | 2015 › \+ 3,33 Mds€ 0 - 2,94 Mds€ + 0 Md€ | Augmentation pérenne (+) ou diminution pérenne (-) › \+ 3,33 Mds€ 0 - 2,94 Mds€ + 0 Md€ |
 | --- | --- | --- | --- | --- |
@@ -1513,7 +1509,7 @@ Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d�
 <!-- /tableau -->
 
 <!-- tableau id=p047-t262 pages=47 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -1567,7 +1563,7 @@ La réforme proposée n’a pas d’incidence environnementale.
 ##### Disposition fiscale :
 
 <!-- tableau id=p049-t190 pages=49 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
 
 |  | 2013 | 2014 | 2015 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -1813,7 +1809,7 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 Les mesures prendront effet pour les cessions intervenues à compter du 1er janvier 2012.
 
 <!-- tableau id=p057-t437 pages=57 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -1825,7 +1821,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p057-t558 pages=57 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -1876,7 +1872,7 @@ La réforme proposée n’a pas d’incidence environnementale.
 ##### Disposition fiscale :
 
 <!-- tableau id=p058-t501 pages=58 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en M€
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en M€
 
 |  | 2013 | 2014 | 2015 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -2085,7 +2081,7 @@ Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d�
 Ces dispositions sont applicables au titre de l’imposition des revenus des années 2012 et 2013.
 
 <!-- tableau id=p064-t408 pages=64 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -2097,7 +2093,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p064-t530 pages=64 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -2158,7 +2154,7 @@ Le gain budgétaire est estimé à 210 M€ à compter de 2013.
 ##### Disposition fiscale :
 
 <!-- tableau id=p065-t640 pages=65 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en M€
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en M€
 
 |  | 2013 | 2014 | 2015 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -2274,7 +2270,7 @@ Article 885 A : l’article 885 A du code général des impôts (CGI) définit l
 Article 885 O ter : l’article 885 O ter du CGI issu de l’article 26 de la loi n° 88-1149 du 23 décembre 1988 de finances pour 1989, prévoit que seule la fraction des parts ou actions correspondant aux éléments du patrimoine social nécessaires à l’activité industrielle, commerciale, artisanale, agricole ou libérale de la société est considérée comme un bien professionnel.
 
 <!-- tableau id=p069-t671 pages=69 -->
-Article 885 U : l’article 885 U du code précité prévoit que l’ISF est calculé sur l’ensemble de la valeur nette taxable du patrimoine selon le tarif suivant :
+- **Titre** : Article 885 U : l’article 885 U du code précité prévoit que l’ISF est calculé sur l’ensemble de la valeur nette taxable du patrimoine selon le tarif suivant :
 
 | Valeur nette taxable du patrimoine | Tarif applicable % |
 | --- | --- |
@@ -2350,7 +2346,7 @@ Aussi, il est proposé :
 - de rétablir un barème progressif de l'ISF et de l’accompagner d’un mécanisme de plafonnement au taux de 75 %, renforcé par un élargissement de la « base revenus » ;
 
 <!-- tableau id=p071-t312 pages=71 -->
-Ce barème serait le suivant :
+- **Titre** : Ce barème serait le suivant :
 
 | Fraction de la valeur nette taxable du patrimoine | Tarif applicable (en %) |
 | --- | --- |
@@ -2396,7 +2392,7 @@ Il n’est par ailleurs pas incompatible avec le droit européen en vigueur ou e
 ###### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p072-t189 pages=72 -->
-Modalités d’application dans les départements et régions d’outre–mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre–mer :
 
 |  |  |
 | --- | --- |
@@ -2408,7 +2404,7 @@ Modalités d’application dans les départements et régions d’outre–mer :
 <!-- /tableau -->
 
 <!-- tableau id=p072-t305 pages=72 -->
-Application éventuelle dans les collectivités d’outre–mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre–mer :
 
 |  |  |
 | --- | --- |
@@ -2457,7 +2453,7 @@ er janvier 2014.
 ##### Disposition fiscale :
 
 <!-- tableau id=p073-t190 pages=73 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
 
 |  | 2013 | 2014 | 2015 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -2637,7 +2633,7 @@ Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d�
 ###### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p078-t572 pages=78 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -2656,7 +2652,7 @@ er janvier 2014.
 <!-- entete-page: PLF 2013 ÉVALUATIONS PRÉALABLES Projet de loi de finances 79 -->
 
 <!-- tableau id=p079-t134 pages=79 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -2696,7 +2692,7 @@ La réforme proposée n’a pas d’incidence environnementale.
 ##### Disposition fiscale :
 
 <!-- tableau id=p079-t588 pages=79 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
 
 |  | 2013 | 2014 | 2015 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -2894,7 +2890,7 @@ Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d�
 ###### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p083-t660 pages=83 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -2913,7 +2909,7 @@ er janvier 2014.
 <!-- entete-page: 84 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2013 -->
 
 <!-- tableau id=p084-t134 pages=84 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -2962,7 +2958,7 @@ Augmentation du produit perçu au profit du budget de l’Etat.
 ##### Disposition fiscale :
 
 <!-- tableau id=p085-t206 pages=85 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
 
 |  | 2013 | 2014 | 2015 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -3025,7 +3021,7 @@ Dispositions pérennes.
 ### Article 12 : Prorogation et durcissement du malus automobile
 
 <!-- tableau id=p087-t245 pages=87 -->
-I.- Le III de l’article 1011 bis du code général des impôts est ainsi modifié : a) Le tableau annexé au a est remplacé par le tableau suivant :
+- **Titre** : I.- Le III de l’article 1011 bis du code général des impôts est ainsi modifié : a) Le tableau annexé au a est remplacé par le tableau suivant :
 
 | TAUX D'ÉMISSION de dioxyde de carbone (en grammes par kilomètre) | TARIF DE LA TAXE (en euros) › Année d’immatriculation › A partir de 2013 |
 | --- | --- |
@@ -3042,10 +3038,8 @@ I.- Le III de l’article 1011 bis du code général des impôts est ainsi modif
 | 200 < taux | 6 000 |
 <!-- /tableau -->
 
-#### b) Le tableau annexé au b est remplacé par le tableau suivant :
-
 <!-- tableau id=p087-t458 pages=87 -->
-b) Le tableau annexé au b est remplacé par le tableau suivant :
+- **Titre** : b) Le tableau annexé au b est remplacé par le tableau suivant :
 
 | PUISSANCE FISCALE (en chevaux-vapeur) | MONTANT DE LA TAXE (en euros) |
 | --- | --- |
@@ -3140,7 +3134,7 @@ Le dispositif du bonus/malus est un outil contribuant à orienter la production 
 Le barème proposé s’applique tant en métropole qu’en outre-mer.
 
 <!-- tableau id=p089-t508 pages=89 -->
-Modalités d’application dans les départements et régions d’outre–mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre–mer :
 
 |  |  |
 | --- | --- |
@@ -3159,7 +3153,7 @@ er janvier 2014.
 <!-- entete-page: 90 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2013 -->
 
 <!-- tableau id=p090-t134 pages=90 -->
-Application éventuelle dans les collectivités d’outre–mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre–mer :
 
 |  |  |
 | --- | --- |
@@ -3204,7 +3198,7 @@ Le dispositif a pour effet d'orienter les choix des acheteurs automobilistes ver
 ##### Disposition fiscale :
 
 <!-- tableau id=p091-t190 pages=91 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
 
 |  | 2013 | 2014 | 2015 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -3506,7 +3500,7 @@ Mise en conformité du dispositif national avec le droit communautaire, en raiso
 ###### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p098-t160 pages=98 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -3518,7 +3512,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p098-t277 pages=98 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -3604,7 +3598,7 @@ On constate qu’une augmentation du taux de la TGAP SOx est indispensable. Il p
 <!-- entete-page: 100 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2013 -->
 
 <!-- tableau id=p100-t140 pages=100 -->
-Le tableau suivant permet de faire une comparaison des taux appliqués en France et dans quelques Etats membres pour les émissions de SOx en 2010.
+- **Titre** : Le tableau suivant permet de faire une comparaison des taux appliqués en France et dans quelques Etats membres pour les émissions de SOx en 2010.
 
 | Pays/Type de polluant | Dioxyde de soufre (SO2) |
 | --- | --- |
@@ -3655,7 +3649,7 @@ La taxe poursuit un objectif environnemental (cf.1.4).
 ##### Disposition fiscale :
 
 <!-- tableau id=p101-t278 pages=101 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€.
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€.
 
 |  | 2013 | 2014 | 2015 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -3800,7 +3794,7 @@ Elles sont par ailleurs compatible avec le droit européen en vigueur.
 ###### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p105-t468 pages=105 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -3812,7 +3806,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p105-t585 pages=105 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -3857,7 +3851,7 @@ Pas d’incidence prévisible.
 ##### Disposition fiscale :
 
 <!-- tableau id=p106-t416 pages=106 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
 
 |  | 2013 | 2014 | 2015 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -4025,7 +4019,7 @@ Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d�
 <!-- /tableau -->
 
 <!-- tableau id=p111-t427 pages=111 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -4070,7 +4064,7 @@ La réforme proposée n’a pas d’incidence environnementale.
 ##### Disposition fiscale :
 
 <!-- tableau id=p112-t235 pages=112 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en M€
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en M€
 
 |  | 2013 | 2014 | 2015 | 2016 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- | --- |
@@ -4216,7 +4210,7 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 Mesure pérenne.
 
 <!-- tableau id=p115-t635 pages=115 -->
-Modalités d’application dans les départements et régions d’outre–mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre–mer :
 
 |  |  |
 | --- | --- |
@@ -4233,7 +4227,7 @@ Modalités d’application dans les départements et régions d’outre–mer :
 <!-- entete-page: 116 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2013 -->
 
 <!-- tableau id=p116-t134 pages=116 -->
-Application éventuelle dans les collectivités d’outre–mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre–mer :
 
 |  |  |
 | --- | --- |
@@ -4273,7 +4267,7 @@ La réforme proposée n’a pas d’incidence environnementale.
 ##### Disposition fiscale :
 
 <!-- tableau id=p116-t594 pages=116 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
 
 |  | 2013 | 2014 | 2015 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -4420,7 +4414,7 @@ Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d�
 ###### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer) (
 
 <!-- tableau id=p120-t397 pages=120 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -4432,7 +4426,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p120-t513 pages=120 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -4487,7 +4481,7 @@ Le gain budgétaire est estimé à 800 M€ au titre de 2013.
 ##### Disposition fiscale :
 
 <!-- tableau id=p121-t466 pages=121 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
 
 |  | 2013 | 2014 | 2015 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -4640,7 +4634,7 @@ Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d�
 ###### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p125-t611 pages=125 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -4657,7 +4651,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- entete-page: 126 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2013 -->
 
 <!-- tableau id=p126-t134 pages=126 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -4697,7 +4691,7 @@ La mesure proposée n’a pas d’incidence sur l’environnement.
 ##### Disposition fiscale :
 
 <!-- tableau id=p126-t582 pages=126 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
 
 |  | 2013 | 2014 | 2015 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -4877,7 +4871,7 @@ Les exonérations ou abattements soumis à délibération des collectivités ou 
 Lorsque les exonérations sont compensées, la compensation s’effectue au moyen de prélèvements sur recettes évalués en loi de finances de l’année. Toutefois, afin de respecter l’objectif global d’évolution des concours financiers de l’État aux collectivités locales, une partie des compensations d’exonérations a été minorée en loi de finances pour 2012 à hauteur de - 14,5 % environ. Par rapport à 2011, cette minoration s’est appliquée en 2012 sur le périmètre définitif post-réforme de la fiscalité directe locale, intégrant les allocations compensatrices de CVAE par poursuite de l’existant en matière de taxe professionnelle jusqu’en 2010.
 
 <!-- tableau id=p133-t361 pages=133 -->
-Les compensations et fractions de dotations de compensation qui ont fait l’objet d’une minoration en loi de finances pour 2012 sont présentées dans le tableau ci-après :
+- **Titre** : Les compensations et fractions de dotations de compensation qui ont fait l’objet d’une minoration en loi de finances pour 2012 sont présentées dans le tableau ci-après :
 
 | Impôts et dotations concernés | Compensations d’exonérations et fraction de dotations concernées |
 | --- | --- |
@@ -4903,7 +4897,7 @@ Exonération dans les zones franches urbaines (ZFU) : articles 4 de la loi n° 9
 er août 2003 d’orientation et de programmation pour la ville et la rénovation urbaine, 29 de la loi n° 2006-396 du 31 mars 2006 pour l’égalité des chances, 157 de la loi n° 2012-1977 du 28 décembre 2011 de finances pour 2012. Cotisation sur la valeur ajoutée des entreprises
 
 <!-- tableau id=p134-t195 pages=134 -->
-Exonérations de zones associées aux exonérations de CFE : I de l’article 33 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012.
+- **Titre** : Exonérations de zones associées aux exonérations de CFE : I de l’article 33 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012.
 
 | Impôts et dotations concernés | Compensations d’exonérations et fraction de dotations concernées |
 | --- | --- |
@@ -5348,7 +5342,7 @@ Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d�
 ###### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p146-t481 pages=146 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -5545,7 +5539,7 @@ I. - L’article 52 de la loi n° 2004-1484 du 30 décembre 2004 de finances pou
 <!-- entete-page: 150 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2013 -->
 
 <!-- tableau id=p150-t441 pages=150 -->
-II. - L’article 40 de la loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006 est ainsi modifié : 1° Le tableau du I est remplacé par le tableau suivant :
+- **Titre** : II. - L’article 40 de la loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006 est ainsi modifié : 1° Le tableau du I est remplacé par le tableau suivant :
 
 | Région | Gazole | Supercarburant sans plomb |
 | --- | --- | --- |
@@ -5739,7 +5733,7 @@ Enfin, dans la mesure où les charges nouvelles résultant pour les régions de 
 ##### Disposition fiscale :
 
 <!-- tableau id=p155-t527 pages=155 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
 
 |  | 2013 | 2014 | 2015 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -5943,10 +5937,8 @@ I. - Le I de l’article 51 de la loi n° 2008-1425 du 27 décembre 2008 de fina
 
 Les diminutions réalisées en application du b. du 1., des b. et c. du 2. et du 3. du présent II sont imputées sur le produit de la taxe intérieure de consommation sur les produits énergétiques attribué aux collectivités concernées en application du I de l’article 51 de la loi n° 2008-1425 du 27 décembre 2008 de finances pour 2009. Elles sont réparties conformément aux colonnes B, pour le b. du 1., D, pour les b. des 2. et 3. et E, pour les c des 2. et 3., du tableau suivant :
 
-#### (En euros)
-
 <!-- tableau id=p162-t500 pages=162-164 -->
-(En euros)
+- **Titre** : (En euros)
 
 | Départements | Montant à verser (en euros) (col. A) | Diminution de produit versé (en euros) (col. B) | Montant à verser (en euros) (col. C) | Diminution de produit versé (en euros) (col. D) | Diminution de produit versé (en euros) (col. E) | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6190,7 +6182,7 @@ Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d�
 Cet article n’appelle pas de mesure transitoire ; il s’appliquera intégralement dès l’entrée en vigueur de la loi de finances.
 
 <!-- tableau id=p168-t487 pages=168 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -6261,7 +6253,7 @@ Symétriquement, ces compensations se traduisent par des recettes équivalentes 
 ##### Disposition fiscale :
 
 <!-- tableau id=p169-t642 pages=169 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
 
 |  | 2013 | 2014 | 2015 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -6474,7 +6466,7 @@ Ainsi, l’évolution du coût de la mesure sur la période 2013/2015, comme l�
 ##### Disposition fiscale :
 
 <!-- tableau id=p176-t429 pages=176 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
 
 |  | 2013 | 2014 | 2015 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -6566,10 +6558,8 @@ I. – Le I de l’article 46 de la loi n°2011-1977 du 28 décembre 2011 de fin
 | Article 1605 nonies du code général des impôts | Agence de services et de paiement | 20 000 |
 <!-- /tableau -->
 
-#### 5° La dix-septième ligne est supprimée ; 6° Après la vingt-troisième ligne, sont insérés les trois lignes suivantes :
-
 <!-- tableau id=p179-t478 pages=179 -->
-5° La dix-septième ligne est supprimée ; 6° Après la vingt-troisième ligne, sont insérés les trois lignes suivantes :
+- **Titre** : 5° La dix-septième ligne est supprimée ; 6° Après la vingt-troisième ligne, sont insérés les trois lignes suivantes :
 
 |  |  |  |
 | --- | --- | --- |
@@ -6578,10 +6568,8 @@ I. – Le I de l’article 46 de la loi n°2011-1977 du 28 décembre 2011 de fin
 | Article 1601 du code général des impôts | Chambres de métiers et de l’artisanat | 280 000 |
 <!-- /tableau -->
 
-#### 7° A la vingt-septième ligne, le montant « 2 700 » est remplacé par le montant « 2 900 » ; 8° Après la vingt-huitième ligne, il est inséré la ligne suivante :
-
 <!-- tableau id=p179-t589 pages=179 -->
-7° A la vingt-septième ligne, le montant « 2 700 » est remplacé par le montant « 2 900 » ; 8° Après la vingt-huitième ligne, il est inséré la ligne suivante :
+- **Titre** : 7° A la vingt-septième ligne, le montant « 2 700 » est remplacé par le montant « 2 900 » ; 8° Après la vingt-huitième ligne, il est inséré la ligne suivante :
 
 |  |  |  |
 | --- | --- | --- |
@@ -6590,10 +6578,8 @@ I. – Le I de l’article 46 de la loi n°2011-1977 du 28 décembre 2011 de fin
 | I de l’article 22 de la loi 2005-1720 du 30 décembre 2005 de finances rectificative pour 2005 | Fonds de solidarité pour le développement | 60 000 |
 <!-- /tableau -->
 
-#### 10° A la trente-deuxième ligne, le montant « 15 000 » est remplacé par le montant « 14 800 » ; 11° Après la trentième-deuxième ligne, il est inséré la ligne suivante :
-
 <!-- tableau id=p179-t697 pages=179 -->
-10° A la trente-deuxième ligne, le montant « 15 000 » est remplacé par le montant « 14 800 » ; 11° Après la trentième-deuxième ligne, il est inséré la ligne suivante :
+- **Titre** : 10° A la trente-deuxième ligne, le montant « 15 000 » est remplacé par le montant « 14 800 » ; 11° Après la trentième-deuxième ligne, il est inséré la ligne suivante :
 
 |  |  |  |
 | --- | --- | --- |
@@ -6806,7 +6792,7 @@ Les principes suivants de comptabilisation seront désormais appliqués :
 - les années suivant celle du plafonnement, c’est l’évolution du niveau du plafond, à la hausse comme à la baisse qui est comptabilisée dans la norme de dépense, en tant qu’autorisation de perception d’une recette affectée, au même titre que l’autorisation d’attribution d’une subvention budgétaire.
 
 <!-- tableau id=p186-t344 pages=186 -->
-Prises dans leur ensemble les dispositions du présent projet de loi de finances relatives aux ressources affectées permettent de réaliser une économie nette de 126 M€ sur ces organismes.
+- **Titre** : Prises dans leur ensemble les dispositions du présent projet de loi de finances relatives aux ressources affectées permettent de réaliser une économie nette de 126 M€ sur ces organismes.
 
 | (en M€) | Plafond 2012 ou rende-ment 2013 | Mesures | Plafond nouveau |
 | --- | --- | --- | --- |
@@ -6979,7 +6965,7 @@ L’affectation d’une recette au Fonds de solidarité pour le développement c
 Au titre de l’année 2013, cette affectation est fixée à 60 M€. Elle montera en puissance pour atteindre 160 M€ en 2015. En 2013, la France prendra des engagements à hauteur d’au moins 160 M€ en faveur de projets qui seront financés par le Fonds de solidarité pour le développement grâce à l’affectation de la TTF.
 
 <!-- tableau id=p191-t362 pages=191 -->
-L’emploi des ressources allouées par la TTF sera ainsi réparti :
+- **Titre** : L’emploi des ressources allouées par la TTF sera ainsi réparti :
 
 |  | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- |
@@ -7153,7 +7139,7 @@ La disposition proposée engendre une recette de 150 M€ pour le budget génér
 ##### Disposition fiscale :
 
 <!-- tableau id=p195-t564 pages=195 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
 
 |  | 2013 | 2014 | 2015 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -7215,7 +7201,7 @@ Les étrangers non communautaires sont soumis à un visa d’entrée et à un ti
 Les taxes sont affectées aux deux opérateurs compétents relevant du ministère de l’intérieur : l’Office français de l’immigration et de l’intégration (OFII) et l’Agence nationale des titres sécurisés (ANTS), au titre de la fabrication des titres biométriques.
 
 <!-- tableau id=p197-t733 pages=197-198 -->
-Les taxes perçues à l’occasion de la délivrance des titres aux étrangers sont décrites dans le tableau ci-dessous.
+- **Titre** : Les taxes perçues à l’occasion de la délivrance des titres aux étrangers sont décrites dans le tableau ci-dessous.
 
 |  | Personnes assujetties | Fourchette définie par la loi (€) | Tarif en vigueur | Rendement 2011 en € |
 | --- | --- | --- | --- | --- |
@@ -7437,7 +7423,7 @@ En revanche, les dispositions relatives aux « taxes employeurs » (II du prése
 ##### Modalités d’application dans les départements et régions d’outre-mer
 
 <!-- tableau id=p202-t604 pages=202 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -7498,7 +7484,7 @@ La disposition proposée n’a pas d’incidence sur l’environnement.
 ##### Disposition fiscale :
 
 <!-- tableau id=p203-t526 pages=203 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2013 | 2014 | 2015 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -8008,7 +7994,7 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 ###### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p218-t464 pages=218 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -8075,7 +8061,7 @@ Les dispositions proposées n’ont pas d’incidence environnementale.
 S’agissant du décalage de la revalorisation des tarifs de la TAC au 1er avril :
 
 <!-- tableau id=p219-t691 pages=219 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2013 | 2014 | 2015 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -8091,15 +8077,15 @@ Le manque à gagner annuel de - 1,4 M€ affecte les recettes du budget annexe �
 S’agissant de l’instauration de frais d’assiette et de recouvrement sur la TAC, la TS et la TNSA :
 
 <!-- tableau id=p220-t166 pages=220 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2013 | 2014 | 2015 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
 | État Collectivités territoriales Sécurité sociale Autres administrations publiques | \+5,5 | \+5,5 | \+5,5 | \+5,5 |
 | Total pour l’ensemble des APU | \+5,5 | \+5,5 | \+5,5 | \+5,5 |
-<!-- /tableau -->
 
-Note : cette recette est sans incidence sur le contribuable et constitue une redistribution de taxes perçues au bénéfice de tiers
+- **Note** : cette recette est sans incidence sur le contribuable et constitue une redistribution de taxes perçues au bénéfice de tiers
+<!-- /tableau -->
 
 ###### 4.2.2 Incidences sur l’emploi public et la charge administrative
 
@@ -8160,7 +8146,7 @@ Le compte d’affectation spéciale (CAS) « Contrôle de la circulation et du s
 - la seconde section comprend les programmes 753 « Contrôle et modernisation de la politique de la circulation et du stationnement routiers », 754 « Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières » et 755 « Désendettement de l’État ».
 
 <!-- tableau id=p222-t565 pages=222 -->
-Affectation aux programmes du CAS et à l’AFITF du produit des amendes forfaitaires perçues par la voie de systèmes automatiques de contrôle et sanction en 2011, 2012 et PLF 2013 (M€) :
+- **Titre** : Affectation aux programmes du CAS et à l’AFITF du produit des amendes forfaitaires perçues par la voie de systèmes automatiques de contrôle et sanction en 2011, 2012 et PLF 2013 (M€) :
 
 |  | CAS › P.751 | CAS › P.752 | CAS › P.754 | AFITF |
 | --- | --- | --- | --- | --- |
@@ -8258,7 +8244,7 @@ Le présente mesure entre en vigueur avec la loi de finances, aucune disposition
 <!-- entete-page: PLF 2013 ÉVALUATIONS PRÉALABLES Projet de loi de finances 225 -->
 
 <!-- tableau id=p225-t131 pages=225 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -8945,10 +8931,8 @@ Option n°1 (retenue) : intégrer les dépenses de pensions correspondant au sto
 
 Option n°2 : intégrer les dépenses de pensions correspondant au stock de pensions dues aux agents mahorais ayant acquis des droits à la CRFM et repris en gestion par le SRE à la troisième section du CAS « Pensions », intitulée « Pension militaire d’invalidité et des victimes de guerre et autres pensions » et intégrer le paiement du flux à la première section du CAS « Pensions ».
 
-###### 2.2 Description des avantages/inconvénients des différentes options
-
 <!-- tableau id=p243-t498 pages=243 -->
-2.2  Description des avantages/inconvénients des différentes options
+- **Titre** : 2.2  Description des avantages/inconvénients des différentes options
 
 | Option | Avantages | Inconvénient |
 | --- | --- | --- |
@@ -8982,7 +8966,7 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 Aucune disposition spécifique d’entrée en vigueur n’est nécessaire.
 
 <!-- tableau id=p244-t378 pages=244 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -9271,7 +9255,7 @@ Disposition fiscale :
 <!-- entete-page: 252 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2013 -->
 
 <!-- tableau id=p252-t127 pages=252 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
 
 |  | 2012 | 2012 | 2013 | 2014 | 2015 | 2015 | Augmentation pérenne (+) ou diminution pérenne (-) | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9368,7 +9352,7 @@ Les recouvrements bruts comprennent les recettes de redevance sur les particulie
 <!-- /tableau -->
 
 <!-- tableau id=p255-t241 pages=255 -->
-Depuis la réforme de 2005, le taux de recouvrement a été sensiblement amélioré.
+- **Titre** : Depuis la réforme de 2005, le taux de recouvrement a été sensiblement amélioré.
 
 | en % | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9495,7 +9479,7 @@ Elle est d'application immédiate : l'augmentation de la contribution à l'audio
 <!-- entete-page: 258 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2013 -->
 
 <!-- tableau id=p258-t131 pages=258 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -9554,7 +9538,7 @@ L'impact sur la mission « Remboursements et dégrèvements » du budget génér
 ##### Disposition fiscale :
 
 <!-- tableau id=p259-t142 pages=259 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
 
 |  | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- |
@@ -9727,7 +9711,7 @@ Cet article n’appelle pas de mesure transitoire ; il s’appliquera intégrale
 Compte tenu de sa nature, la mesure proposée ne nécessite pas d’adaptation outre-mer.
 
 <!-- tableau id=p263-t292 pages=263 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -9739,7 +9723,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p263-t388 pages=263 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -9918,7 +9902,7 @@ Cet article n’appelle pas de mesure transitoire ; il s’appliquera intégrale
 Les mesures proposées ne nécessitent pas d’adaptation dans les départements d’outre-mer. Elles ne s’appliquent pas dans les  collectivités régies par l'article 74 de la Constitution et en Nouvelle-Calédonie, qui continueront à fixer les dispositions applicables à leur territoire.
 
 <!-- tableau id=p268-t207 pages=268 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -9930,7 +9914,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p268-t303 pages=268 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -9977,7 +9961,7 @@ La disposition proposée n’a pas d’incidence sur l’environnement.
 ##### Disposition fiscale :
 
 <!-- tableau id=p269-t174 pages=269 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2013 | 2014 | 2015 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -10380,10 +10364,8 @@ Le suivi de l’application de ces dispositions par l’ensemble des Etats membr
 
 ### Article 51 : Plafonds des emplois des opérateurs de l’État
 
-#### Le plafond des autorisations d’emplois des opérateurs de l’État, pour 2013, exprimé en équivalents temps plein, est fixé à 385 513 emplois. Ce plafond est réparti comme suit :
-
 <!-- tableau id=p280-t260 pages=280-281 -->
-Le plafond des autorisations d’emplois des opérateurs de l’État, pour 2013, exprimé en équivalents temps plein, est fixé à 385 513 emplois. Ce plafond est réparti comme suit :
+- **Titre** : Le plafond des autorisations d’emplois des opérateurs de l’État, pour 2013, exprimé en équivalents temps plein, est fixé à 385 513 emplois. Ce plafond est réparti comme suit :
 
 | MISSION / PROGRAMME | PLAFOND exprimé en ETP |
 | --- | --- |
@@ -11033,10 +11015,8 @@ Afin d’améliorer la sécurité juridique des entreprises éligibles au CIR, l
 
 Dans le Tableau de bord de l’Union de l’innovation69, la France est en 11ème position de l’Union européenne (UE) et fait partie du groupe des pays suiveurs, alors que l’Allemagne, par exemple, est en 3ème position. Cela s’explique principalement par le fait que les entreprises françaises, tout particulièrement les PME, ne sont pas assez nombreuses à s’engager dans des démarches d’innovation : ainsi, dans le tableau de bord 2011, moins d’un tiers des PME françaises ont mis en place une innovation de produit ou de procédé contre 54 % des PME allemandes.
 
-##### Tableau de bord de l’Union de l’innovation 2011
-
 <!-- tableau id=p296-t237 pages=296 -->
-Tableau de bord de l’Union de l’innovation 2011
+- **Titre** : Tableau de bord de l’Union de l’innovation 2011
 
 |  | France | Moyenne UE | Danemark | Allemagne | Finlande | Royaume-Uni |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11139,7 +11119,7 @@ La définition des PME est prévue par l’annexe I au règlement (CE) n° 800/2
 ###### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p298-t421 pages=298 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -11151,7 +11131,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p298-t537 pages=298 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -11200,7 +11180,7 @@ La disposition proposée n’a aucune incidence environnementale.
 ##### Disposition fiscale :
 
 <!-- tableau id=p299-t490 pages=299 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
 
 |  | 2013 | 2014 | 2015 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -11483,7 +11463,7 @@ d) des travaux de réhabilitation d’immeuble pour lesquels des acomptes au moi
 <!-- entete-page: 308 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2013 -->
 
 <!-- tableau id=p308-t134 pages=308 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -11495,7 +11475,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p308-t250 pages=308 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -11556,7 +11536,7 @@ En effet, un plafond forfaitaire de 10 000 € permet de laisser un espace suffi
 ##### Disposition fiscale :
 
 <!-- tableau id=p309-t288 pages=309 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
 
 |  | 2013 | 2014 | 2015 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -11755,7 +11735,7 @@ Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d�
 ###### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p317-t172 pages=317 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -11767,7 +11747,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p317-t289 pages=317 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -11820,7 +11800,7 @@ Les bâtiments existants ouvrant droit au dispositif seront également soumis à
 ##### Disposition fiscale :
 
 <!-- tableau id=p318-t282 pages=318 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
 
 |  | 2013 | 2014 | 2015 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -12023,7 +12003,7 @@ Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d�
 ###### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p324-t166 pages=324 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -12035,7 +12015,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p324-t287 pages=324 -->
-Application éventuelle dans les collectivités d’outre–mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre–mer :
 
 |  |  |
 | --- | --- |
@@ -12084,7 +12064,7 @@ Augmentation du produit perçu par les communes et les EPCI.
 ##### Disposition fiscale :
 
 <!-- tableau id=p325-t206 pages=325 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en M€
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en M€
 
 |  | 2013 | 2014 | 2015 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -12234,7 +12214,7 @@ Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d�
 ###### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p328-t266 pages=328 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -12246,7 +12226,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- /tableau -->
 
 <!-- tableau id=p328-t383 pages=328 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -12291,7 +12271,7 @@ Augmentation du montant d’une taxe au profit du budget des collectivités loca
 ##### Disposition fiscale :
 
 <!-- tableau id=p329-t206 pages=329 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
 
 |  | 2013 | 2014 | 2015 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -12367,16 +12347,16 @@ Cette exonération est totale pour les rémunérations égales ou inférieures �
 | Total Contrats TO-DE | 78 625 | 973 057 | 141 Mh | 1 515 M€ |
 | Secteur de la production - tous contrats | 156 549 | 1 559 248 | 598 Mh | 6 787 M€ |
 | Rapport TO-DE / tous contrats | 50% | 62% | 24% | 22% |
-<!-- /tableau -->
 
-Source : Ministère de l’agriculture, de l’agroalimentaire et de la forêt (MAAF). Données 2011.
+- **Source** : Ministère de l’agriculture, de l’agroalimentaire et de la forêt (MAAF). Données 2011.
+<!-- /tableau -->
 
 Le coût du dispositif TO-DE au titre de l’année 2011 s’élève à 570 M€ contre 452 M€ en 2010. L’augmentation du coût du dispositif résulte de plusieurs phénomènes, notamment une première application du dispositif rénové en année pleine90, la hausse du SMIC, l’avancée des travaux agricoles en 2011 en raison de la canicule, une production viticole en hausse de 10 % et une appropriation du dispositif par les employeurs.
 
 La majorité des rémunérations des saisonniers est comprise entre 1,1 et 1,15 SMIC. 78 % des contrats sont rémunérés à niveau inférieur ou égal à 1,25 SMIC. Pour le secteur des cultures spécialisées91, ce pourcentage s’élève à 89 % des contrats. Seulement 9 % des contrats saisonniers sont rémunérés au-dessus de 1,5 SMIC. Cette répartition est partagée entre les trois principales filières employeuses de main d’œuvre saisonnière (viticulture, cultures spécialisées et cultures et élevage non spécialisés).
 
 <!-- tableau id=p331-t349 pages=331 -->
-Distribution cumulée des contrats TO-DE selon les niveaux de rémunération (y compris heures supplémentaires)
+- **Titre** : Distribution cumulée des contrats TO-DE selon les niveaux de rémunération (y compris heures supplémentaires)
 
 | Niveaux de rémunération en SMIC | Tous secteurs | Viticulture | Cultures spécialisées | Cultures et élevage non spécialisés |
 | --- | --- | --- | --- | --- |
@@ -12392,9 +12372,9 @@ Distribution cumulée des contrats TO-DE selon les niveaux de rémunération (y 
 | 1,45 | 90% | 90% | 95% | 89% |
 | 1,50 | 91% | 92% | 96% | 91% |
 | > 1,5 | 100% | 100% | 100% | 100% |
-<!-- /tableau -->
 
-Source : MSA.
+- **Source** : MSA.
+<!-- /tableau -->
 
 [^90]: 90 Le coût de compensation au titre d’un exercice N correspond aux cotisations émises en N qui se rapportent aux périodes d’emploi du 4ème trimestre N-1 et des 3 premiers trimestres N. Le coût 2010 comprend les cotisations du 4ème trimestre 2009 exonérés au titre du dispositif antérieur. L’avancée des travaux agricoles en 2011 s’est traduite par un déport d’exonérations du 4ème trimestre vers le 3ème trimestre, ce qui a conduit à un accroissement de la facturation 2011. 91 Les cultures spécialisées recouvrent notamment le maraichage et l’arboriculture.
 
@@ -12459,7 +12439,7 @@ Ce dispositif apparaît déresponsabilisant pour les employeurs en matière de p
 | Stockage, conditionnement de fleurs, fruits, légumes 12 12 13 12 13 12 |  |
 | › Traitement des produits laitiers | 13 11 10 13 11 11 |
 
-Source : MSA
+- **Source** : MSA
 <!-- /tableau -->
 
 N. B : La note de risque globale combine le nombre d'accidents, la fréquence, la gravité et leurs conséquences économiques.
@@ -12472,7 +12452,7 @@ Avec un point de sortie à 3 SMIC et un barème dégressif pour les rémunérati
 <!-- entete-page: PLF 2013 ÉVALUATIONS PRÉALABLES Projet de loi de finances 333 -->
 
 <!-- tableau id=p333-t130 pages=333 -->
-Rémunération brute moyenne en niveau de SMIC en 2009 – Salariés à temps complet hors fonction publique
+- **Titre** : Rémunération brute moyenne en niveau de SMIC en 2009 – Salariés à temps complet hors fonction publique
 
 | Ensemble | Cadres | Professions intermédiaires | Employés | Ouvriers qualifiés | Ouvriers non qualifiés |
 | --- | --- | --- | --- | --- | --- |
@@ -12549,7 +12529,7 @@ Il est prévu que la mesure s’applique au recouvrement des cotisations dues au
 En application de l’article L. 751-1 du code de la sécurité sociale, les salariés agricoles dans les départements d'outre-mer relèvent du régime général, ils ne sont donc pas concernés par le dispositif.
 
 <!-- tableau id=p334-t644 pages=334 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -12564,7 +12544,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- entete-page: PLF 2013 ÉVALUATIONS PRÉALABLES Projet de loi de finances 335 -->
 
 <!-- tableau id=p335-t127 pages=335 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -12588,7 +12568,7 @@ Le dispositif d’exonérations TO-DE est recentré sur les bas salaires. Plus d
 Coût du travail au SMIC
 
 <!-- tableau id=p335-t397 pages=335 -->
-Valeur du SMIC 9,40 €
+- **Titre** : Valeur du SMIC 9,40 €
 
 | Nature des cotisations | Taux | Taux cibles | Cotisations |
 | --- | --- | --- | --- |
@@ -12623,7 +12603,7 @@ Il offre une réduction supplémentaire horaire allant de 0,73 € à 2,49 € p
 <!-- entete-page: 336 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2013 -->
 
 <!-- tableau id=p336-t133 pages=336 -->
-Comparaison des différents dispositifs d'exonérations
+- **Titre** : Comparaison des différents dispositifs d'exonérations
 
 |  | Actuel TO-DE | Nouveau dispositif 1 | Allégements généraux 2 | Ecart 1-2 |
 | --- | --- | --- | --- | --- |
@@ -12644,7 +12624,7 @@ Comparaison des différents dispositifs d'exonérations
 La mesure proposée nécessite de modifier les logiciels de paie des employeurs de main d’œuvre agricole.
 
 <!-- tableau id=p336-t311 pages=336 -->
-Impacts financier pour l’employeur : coût horaire du travail
+- **Titre** : Impacts financier pour l’employeur : coût horaire du travail
 
 |  | Actuel TO-DE | Futur | Delta 1 heure |
 | --- | --- | --- | --- |
@@ -12663,7 +12643,7 @@ Impacts financier pour l’employeur : coût horaire du travail
 Sur la base des contrats 2011, 9 % seulement des contrats seraient exclus du nouveau dispositif. Cette fraction s’établirait à 4 % dans la filière des cultures spécialisées.
 
 <!-- tableau id=p336-t495 pages=336 -->
-Le tableau ci-après présente les parts de contrats concernés selon les secteurs :
+- **Titre** : Le tableau ci-après présente les parts de contrats concernés selon les secteurs :
 
 | Situations | Tous secteurs | Cultures spécialisée | Cultures et élevages non spécialisés | Viticulture |
 | --- | --- | --- | --- | --- |
@@ -12690,7 +12670,7 @@ L’abaissement du coût du travail saisonnier permet de maintenir certaines pro
 ##### Incidence budgétaire ou financière de la disposition prévue :
 
 <!-- tableau id=p337-t184 pages=337 -->
-Coûts nets ou économies nettes (-), exprimés en M€
+- **Titre** : Coûts nets ou économies nettes (-), exprimés en M€
 
 |  | 2013 | 2014 | 2015 | Coût pérenne (+) ou économie pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -12872,7 +12852,7 @@ Les dispositions du présent article s’appliquent à partir de l’entrée en 
 <!-- entete-page: 342 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2013 -->
 
 <!-- tableau id=p342-t131 pages=342 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -12918,7 +12898,7 @@ La présente disposition n’a aucune incidence environnementale.
 ##### Disposition fiscale :
 
 <!-- tableau id=p342-t659 pages=342 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en millions d’euros
 
 |  | 2013 | 2014 | 2015 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -13268,7 +13248,7 @@ Les dispositions du présent article sont applicables aux constructions pour les
 Il est applicable de plein droit dans les départements et régions d’outre-mer, à l’exception de Mayotte où il entrera en vigueur le 1er mars 2014. En effet, conformément au 3° du IV de l’article 79 de la loi n° 2011-1978 du 28 décembre 2011 de finances rectificative pour 2011, les dispositions du code du patrimoine modifiées par le présent projet d’article ne seront elles-mêmes applicables à Mayotte qu’à compter du 1er mars 2014.
 
 <!-- tableau id=p351-t487 pages=351 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -13321,7 +13301,7 @@ L'exonération actuelle apparaît contraire à l’objectif de lutte contre l’
 ##### Disposition fiscale :
 
 <!-- tableau id=p352-t518 pages=352 -->
-Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
+- **Titre** : Augmentation nette (+) ou diminution nette (-) des recettes fiscales, exprimée en M€
 
 |  | 2013 | 2014 | 2015 | Augmentation pérenne (+) ou diminution pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -13589,7 +13569,7 @@ Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d�
 Cet article n’appelle pas de mesure transitoire ; il s’appliquera intégralement dès l’entrée en vigueur de la loi de finances.
 
 <!-- tableau id=p359-t624 pages=359 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -13651,7 +13631,7 @@ Le présent article a pour objet d’étendre le financement par le fonds de pr�
 ##### Incidence budgétaire ou financière de la disposition prévue94 :
 
 <!-- tableau id=p361-t142 pages=361 -->
-Coûts nets ou économies nettes (-) exprimés en millions d’euros
+- **Titre** : Coûts nets ou économies nettes (-) exprimés en millions d’euros
 
 |  | 2013 | 2014 | 2015 | Coût pérenne ou économie pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -13845,7 +13825,7 @@ Cette mesure nécessitera une ouverture de crédits  budgétaires en 2013, en au
 ##### Incidence budgétaire ou financière de la disposition prévue 95 :
 
 <!-- tableau id=p366-t346 pages=366 -->
-Coûts nets ou économies nettes (-), exprimés en M€
+- **Titre** : Coûts nets ou économies nettes (-), exprimés en M€
 
 |  | 2013 | 2014 | 2015 | Coût pérenne (+) ou économie pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -14278,7 +14258,7 @@ Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d�
 ###### 3.4 Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- tableau id=p382-t394 pages=382 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -14505,7 +14485,7 @@ Le FSRIF sera réparti à compter de 2013 en tenant compte des ajustements port�
 S’agissant du FPIC :
 
 <!-- tableau id=p389-t281 pages=389 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -14700,7 +14680,7 @@ La refonte d’un mécanisme de péréquation des ressources fiscales des collec
 Les fonds de péréquation de la CVAE des départements et des régions seront répartis pour la première fois à compter de 2013. Pour le fonds CVAE des départements, il concerne tous les départements de métropole et d’outre-mer. Pour les fonds CVAE des régions, il concerne toutes les régions de métropole et d’outre-mer. Le fonds de péréquation des DMTO est en place depuis 2011. Il sera réparti à compter de 2013 en tenant compte des ajustements prévus dans cet article. Il concerne tous les départements de métropole et d’outre-mer.
 
 <!-- tableau id=p396-t586 pages=396 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -14717,7 +14697,7 @@ Modalités d’application dans les départements et régions d’outre-mer :
 <!-- entete-page: PLF 2013 ÉVALUATIONS PRÉALABLES Projet de loi de finances 397 -->
 
 <!-- tableau id=p397-t127 pages=397 -->
-Application éventuelle dans les collectivités d’outre-mer :
+- **Titre** : Application éventuelle dans les collectivités d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -14936,7 +14916,7 @@ Il est par ailleurs compatible avec le droit européen en vigueur ou en cours d�
 a. S’agissant de la prise en charge des primes exceptionnelles de fin d’année.
 
 <!-- tableau id=p402-t534 pages=402 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -14965,7 +14945,7 @@ La mesure proposée porte sur les modalités de financement du RSA jeunes pour 2
 Les modalités de financement à retenir pour le RSA jeunes pour les années ultérieures seront fixées par les prochaines lois de finances. A titre conventionnel, la programmation budgétaire triennale retient à ce stade la reconduction de cette modalité de financement pour les années 2013-2015.
 
 <!-- tableau id=p403-t168 pages=403 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -15024,7 +15004,7 @@ Toutefois, la mise à la charge des départements de 13 M€ au titre de la part
 ##### Incidence budgétaire ou financière de la disposition prévue100 :
 
 <!-- tableau id=p404-t236 pages=404 -->
-Coûts nets ou économies nettes (-) exprimés en millions d’euros
+- **Titre** : Coûts nets ou économies nettes (-) exprimés en millions d’euros
 
 |  | 2013 | 2014 | 2015 | Coût pérenne ou économie pérenne (-) |
 | --- | --- | --- | --- | --- |
@@ -15173,7 +15153,7 @@ Elle ne nécessite aucune disposition d’application spécifique outre mer.
 <!-- entete-page: 408 Projet de loi de finances ÉVALUATIONS PRÉALABLES PLF 2013 -->
 
 <!-- tableau id=p408-t135 pages=408 -->
-Modalités d’application dans les départements et régions d’outre-mer :
+- **Titre** : Modalités d’application dans les départements et régions d’outre-mer :
 
 |  |  |
 | --- | --- |
@@ -15232,7 +15212,7 @@ L’incidence de la mesure proposée est de 4 M€, correspondant au coût de la
 ##### Incidence budgétaire ou financière de la disposition prévue 101 :
 
 <!-- tableau id=p409-t146 pages=409 -->
-Coûts nets ou économies nettes (-), exprimés en M€
+- **Titre** : Coûts nets ou économies nettes (-), exprimés en M€
 
 |  | 2013 | 2014 | 2015 | Coût pérenne (+) ou économie pérenne (-) |
 | --- | --- | --- | --- | --- |

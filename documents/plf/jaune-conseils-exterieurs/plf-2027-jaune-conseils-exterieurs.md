@@ -29,7 +29,6 @@ errata: []
 # 2027
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 ## NOTE EXPLICATIVE
 
@@ -60,7 +59,6 @@ Pour chacune de ces prestations, la liste indique l'objet résumé de la prestat
 Tel est l’objet du présent rapport.
 
 <!-- p. 4 -->
-<!-- pied-page: 4 -->
 
 ## PRÉCISIONS MÉTHODOLOGIQUES
 
@@ -95,7 +93,6 @@ La fiabilité des informations dépend du niveau de qualité comptable des écri
 [^1]: 1 Y compris les annulations de commande faites par les ministères en 2024 ou en 2025 sur des commandes engagées lors d’exercices précédents, ce qui explique que certains montants indiqués dans ce rapport présentent un solde négatif.
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 ## SOMMAIRE
 
@@ -122,7 +119,6 @@ La fiabilité des informations dépend du niveau de qualité comptable des écri
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 ## ANNEXES
 
@@ -147,7 +143,6 @@ Annexe 9 - Liste des prestations de conseil en stratégie et en organisation aya
 Annexe 10 - Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépense ou de libérations de crédits au cours des exercices 2024 et 2025 : Ministère du travail et des solidarités, Ministère de la santé, des familles, de l’autonomie et des personnes handicapées
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 Annexe 11 - Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépense ou de libérations de crédits au cours des exercices 2024 et 2025 : Ministère de la transition écologique, de la biodiversité et des négociations internationales sur le climat et la nature, Ministère de l’aménagement du territoire et de la décentralisation, Ministère des transports, Ministère de la ville et du logement
 
@@ -156,7 +151,6 @@ Annexe 12 - Liste des prestations de conseil en stratégie et en organisation ay
 Annexe 13 - Détail des commandes de conseil en stratégie et organisation passées auprès de l’UGAP en 2024 et en 2025
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 # 1. Orientations stratégiques
 
@@ -187,7 +181,6 @@ La Cour des comptes a également publié le 10 juillet 2023 un rapport d’initi
 La circulaire précitée définit un dispositif de contrôle interne à mettre en œuvre par chaque ministère. Elle fixe plusieurs principes dans la conduite des missions de prestations intellectuelles en termes de responsabilité et d’évaluation, de prévention des conflits d’intérêts et de protection des données.
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 Ce dispositif a pour objectif de s’assurer que le recours à un prestataire externe est bien justifié (en raison de l’absence de disponibilités, de compétences ou de ressources internes permettant de répondre au besoin). Il vérifie la qualité de la transcription des besoins dans le bon de commande et l’adéquation du prix à la prestation demandée. Il s’assure du respect des règles, notamment d’exclusivité, des marchés concernés par le besoin identifié.
 
@@ -210,7 +203,6 @@ Depuis 2022, des moyens supplémentaires ont été affectés à la DITP pour int
 Compte tenu de la nécessité de conduire plusieurs missions simultanément, un renfort capacitaire de consultants externes était nécessaire. Toutes les autres missions lancées depuis 2023 ont été menées avec des équipes composées intégralement d’agents du service « conseil interne » de la DITP.
 
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
 
 En 2024, la LFI a ouvert 20 ETP complémentaires pour créer l’Agence de conseil interne de l’État, au sein de la direction interministérielle à la transformation publique avec un effectif de 55 ETPT fin 2024. Au-delà des missions conduites avec ses ressources pour d’autres administrations, l’Agence développe des activités de formation, de partage des connaissances et d’animation de communautés à destination des agents de l’État impliqués dans des activités de transformation publique. Le pôle interministériel d’achat de prestations intellectuelles (voir ci-dessous) conduit les actions d’expertise sur le recours aux prestations intellectuelles de conseil et les actions de capitalisation de la connaissance au sein de l’agence. En 2025, les effectifs de l’agence ont augmenté de 10 consultants qui sont venus renforcer la capacité de l’agence à conduire des missions en interne et à promouvoir la culture du conseil au sein des services de l’État.
 
@@ -249,7 +241,6 @@ Le PIAPI a pour mission en matière de conseil en stratégie et en organisation 
 - d’apporter, en tant que de besoin, les éléments de comparaison dont il dispose pour per-mettre aux ministères d’apprécier la tarification proposée par les fournisseurs de prestations intellectuelles ;
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 - d’informer les ministères sur les prestations déjà commandées par l’État, les agents publics ayant porté ces projets et éventuellement les livrables qui peuvent être partagés ;
 
@@ -276,7 +267,6 @@ Il comporte trois lots : le premier porte sur le conseil en stratégie, le deuxi
 Le nouvel accord-cadre pose le principe d’un recours exclusif et obligatoire pour tout projet compris entre 40 000 euros HT et 2 millions d’euros HT. Les projets supérieurs à ce montant doivent donner lieu à un appel d’offres dédié, avec une mise en concurrence ouverte à tous les opérateurs économiques, titulaires ou non de l’accord-cadre interministériel. Pour les projets d’un montant supérieur au seuil de 40 000 euros, l’État ne peut pas recourir à l’accord-cadre de l’UGAP, à un autre accord-cadre ou à un autre groupement d’achats.
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
 
 De plus, le droit de suite est limité pour les premier et deuxième lots. L’administration ne peut conclure qu’un seul bon de commande complémentaire sur la base du bon de commande initial dans les limites suivantes :
 
@@ -303,7 +293,6 @@ Des clauses additionnelles de sécurité informatique viennent renforcer ces dis
 Une évaluation systématique des prestataires est effectuée à la fin de chaque mission. Les bénéficiaires établissent à la fin de chaque mission une fiche d’évaluation qualitative des prestations réalisées par les titulaires / co-traitants / sous-traitants qui permet de noter les prestations et éventuellement d’appliquer une pénalité au prestataire ou d’opérer une réfaction. Le cahier des charges précise que ces évaluations pourront être publiées, sous réserve des éléments protégés par le secret et des règles édictées par le Code des relations entre le public et l'administration (CRPA) et précisées par la Commission d'accès aux documents administratifs (CADA).
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 En sus des réunions semestrielles organisées par la DITP, l’accord-cadre prévoit une remontée trimestrielle par les prestataires de la liste des missions réalisées et des évaluations de fin de mission réalisées par les administrations. Des réunions ad hoc de suivi du marché peuvent également être organisées, sans surcoût.
 
@@ -324,7 +313,6 @@ Au-delà de ces dispositions contractuelles, la DITP mène un projet de capitali
 Cet accord-cadre sera renouvelé en 2027 avec des montants ajustés par rapport à l’exécution de l’accord-cadre 2023-2027, avec une attention renforcée aux sujets relatifs à la souveraineté et une intégration, dans les prestations des différents lots, de l’émergence de l’intelligence artificielle.
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 ##### 6. Bilan d’exécution
 
@@ -407,7 +395,6 @@ Etat (nombre de bons de commande) Etablissements publics (nombre de bons de comm
 [^500]: 500 000 €
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 ### Evolution des dépenses de conseil entre 2018 et 2026 sur les accords-cadres interministériels Conseil de la DITP
 
@@ -441,10 +428,8 @@ Etat (nombre de bons de commande) Etablissements publics (nombre de bons de comm
 
 #### Consommation des crédits
 
-#### Tableau présentant les consommations en autorisations d’engagement (AE) depuis 2021 :
-
 <!-- tableau id=p015-t504 pages=15 -->
-Tableau présentant les consommations en autorisations d’engagement (AE) depuis 2021 :
+- **Titre** : Tableau présentant les consommations en autorisations d’engagement (AE) depuis 2021 :
 
 | Consommation | AE 2021 | AE 2022 | AE 2023 | AE 2024 | AE 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -456,12 +441,9 @@ Après une diminution importante des engagements jusqu’en 2023, suivie d’un 
 La tendance des dépenses de « conseil en stratégie et organisation » suivies dans le cadre du présent rapport est en effet globalement celle d’une baisse très marquée de 78 % par rapport au niveau des engagements constatés sur ce périmètre en 2021 (la consommation des crédits en AE étant passée de 271,5 M€ en 2021 à 59,9 M€ en 2025).
 
 <!-- p. 16 -->
-<!-- pied-page: 16 -->
-
-#### Répartition des engagements par ministère
 
 <!-- tableau id=p016-t085 pages=16 -->
-Répartition des engagements par ministère
+- **Titre** : Répartition des engagements par ministère
 
 | Ministères (format LFI 2024) | 2024 | Ministères (format LFI 2025) | 2025 |
 | --- | --- | --- | --- |
@@ -489,12 +471,9 @@ Répartition des engagements par ministère
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- pied-page: 17 -->
-
-#### Répartition des engagements par mission du budget de l’État
 
 <!-- tableau id=p017-t086 pages=17-18 -->
-Répartition des engagements par mission du budget de l’État
+- **Titre** : Répartition des engagements par mission du budget de l’État
 
 | Mission | AE 2021 | AE 2022 | AE 2023 | AE 2024 | AE 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -535,10 +514,9 @@ Répartition des engagements par mission du budget de l’État
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- pied-page: 18 -->
 
 <!-- tableau id=p018-t458 pages=18-19 -->
-En 2025, les missions ”Écologie, développement et mobilité durables” (31,6 %) et ”Défense” (20,5 %) représentent à elles seules plus de la moitié des dépenses constatées.
+- **Titre** : En 2025, les missions ”Écologie, développement et mobilité durables” (31,6 %) et ”Défense” (20,5 %) représentent à elles seules plus de la moitié des dépenses constatées.
 
 | Mission | Nombre d’engagements 2021 | Nombre d’engagements 2022 | Nombre d’engagements 2023 | Nombre d’engagements 2024 | Nombre d’engagements 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -579,17 +557,13 @@ En 2025, les missions ”Écologie, développement et mobilité durables” (31,
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
 
 <!-- p. 20 -->
-<!-- pied-page: 20 -->
 
 En 2025, le montant moyen d’une commande est de 13 401 € (contre 23 222 € en 2024, 15 686 € en 2023, 26 982 € en 2022 et 55 930 € en 2021).
 
-#### Part des dépenses dans le total des crédits alloués à la mission
-
 <!-- tableau id=p020-t132 pages=20-21 -->
-Part des dépenses dans le total des crédits alloués à la mission
+- **Titre** : Part des dépenses dans le total des crédits alloués à la mission
 
 |  | AE consommées | AE ouvertes | Part | AE consommées | AE ouvertes | Part |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -644,10 +618,8 @@ Part des dépenses dans le total des crédits alloués à la mission
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- pied-page: 21 -->
 
 <!-- p. 22 -->
-<!-- pied-page: 22 -->
 
 <!-- tableau id=p022-t066 pages=22 -->
 | Missions | AE consommées 2024 | AE ouvertes en LFI 2024 | Part 2024 | AE consommées 2025 | AE ouvertes en LFI 2025 | Part 2025 |
@@ -659,10 +631,8 @@ Part des dépenses dans le total des crédits alloués à la mission
 | › Exploitations industrielles des ateliers aéronautiques de l'Etat TOTAL | 888 036 € 96 115 562 € | / 818 305 206 219 € | / 0,012% | 392 802 € 59 901 488 € | / 844 278 222 026 € | / 0,007% |
 <!-- /tableau -->
 
-#### Part des dépenses dans le total des crédits alloués au programme
-
 <!-- tableau id=p022-t360 pages=22 -->
-Part des dépenses dans le total des crédits alloués au programme
+- **Titre** : Part des dépenses dans le total des crédits alloués au programme
 
 | Programmes | AE consommées 2024 Ministère de | AE ouvertes en LFI 2024 l’action et des | Part 2024 comptes publics | AE consommées 2025 | AE ouvertes en LFI 2025 | Part 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -680,7 +650,6 @@ Part des dépenses dans le total des crédits alloués au programme
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- pied-page: 23 -->
 
 <!-- tableau id=p023-t066 pages=23-24 -->
 | Programmes | AE consommées 2024 | AE ouvertes en LFI 2024 | Part 2024 | AE consommées 2025 | AE ouvertes en LFI 2025 | Part 2025 |
@@ -726,10 +695,8 @@ Part des dépenses dans le total des crédits alloués au programme
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- pied-page: 24 -->
 
 <!-- p. 25 -->
-<!-- pied-page: 25 -->
 
 <!-- tableau id=p025-t066 pages=25 -->
 | Programmes P.902 – Exploitations industrielles des ateliers aéronautiques de l'État | AE consommées 2024 888 036 € | AE ouvertes en LFI 2024 / Ministère de la culture | Part 2024 / | AE consommées 2025 392 802 € | AE ouvertes en LFI 2025 / | Part 2025 / |
@@ -757,7 +724,6 @@ Part des dépenses dans le total des crédits alloués au programme
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- pied-page: 26 -->
 
 <!-- tableau id=p026-t066 pages=26-29 -->
 | Programmes | AE consommées 2024 | AE ouvertes en LFI 2024 | Part 2024 | AE consommées 2025 | AE ouvertes en LFI 2025 | Part 2025 |
@@ -843,10 +809,8 @@ Part des dépenses dans le total des crédits alloués au programme
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- pied-page: 29 -->
 
 <!-- p. 30 -->
-<!-- pied-page: 30 -->
 
 <!-- tableau id=p030-t066 pages=30 -->
 | Programmes P.119 – Concours financiers aux collectivités territoriales et à leurs groupements | AE consommées 2024 / | AE ouvertes en LFI 2024 3 798 201 744 € | Part 2024 / | AE consommées 2025 / | AE ouvertes en LFI 2025 3 661 377 110 € | Part 2025 / |
@@ -870,7 +834,6 @@ Part des dépenses dans le total des crédits alloués au programme
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- pied-page: 31 -->
 
 <!-- tableau id=p031-t066 pages=31 -->
 | Programmes P.155 – Conception, gestion et évaluation des politiques de l'emploi et du travail | AE consommées 2024 32 067 € | AE ouvertes en LFI 2024 700 313 241 € | Part 2024 0,005% | AE consommées 2025 4 587 800 € | AE ouvertes en LFI 2025 1 920 811 899 € | Part 2025 0,239% |
@@ -905,7 +868,6 @@ En 2025, l’État a passé commande de prestations de conseil en stratégie et 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- pied-page: 32 -->
 
 <!-- tableau id=p032-t064 pages=32 -->
 |  |  |  |  |  |  |  | 40.01.13 - étude technique métier | 40.01.13 - étude technique métier |  |
@@ -945,7 +907,6 @@ En 2025, l’État a passé commande de prestations de conseil en stratégie et 
 * Le tableau figurant en annexe 13 apporte des précisions sur les prestataires des commandes passées en 2024 et en 2025 auprès de l’Union des groupements d’achats publics (UGAP).
 
 <!-- p. 33 -->
-<!-- pied-page: 33 -->
 
 #### Répartition des commandes de conseils extérieurs par nature d’achat
 
@@ -994,7 +955,7 @@ expertise juridique
 assurance
 
 <!-- tableau id=p033-t507 pages=33 -->
-2021 2022 2023 2024 2025
+- **Titre** : 2021 2022 2023 2024 2025
 
 | Natures d'achat - Groupes de marchan-dises | + | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1010,7 +971,6 @@ assurance
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- pied-page: 34 -->
 
 #### Répartition des commandes de conseils extérieurs par périmètre ministériel
 
@@ -1033,7 +993,6 @@ assurance
 2021 2022 2023 2024 2025
 
 <!-- p. 35 -->
-<!-- pied-page: 35 -->
 
 # 2. Politiques ministérielles de recours aux conseils extérieurs
 
@@ -1058,16 +1017,13 @@ Par ailleurs, a posteriori, une analyse de la dépense issue de Chorus permet de
 La représentation du Conseil Général de l'Alimentation, de l'Agriculture et des Espaces ruraux au comité d’engagement ministériel permet d’identifier les projets pouvant être inscrits dans le plan de charge de l’inspection générale. Par ailleurs, lors de la présentation des dossiers est examinée la possibilité d’internaliser le processus.
 
 <!-- p. 36 -->
-<!-- pied-page: 36 -->
 
 Le choix de recourir à des conseils extérieurs prend en compte la plus-value d’une telle prestation par rapport à une expertise interne. Cette analyse s’appuie sur le contenu de la prestation, la technicité et/ou la complexité des problématiques, les délais impartis et à l'évaluation des compétences disponibles en interne.
 
 #### 2.1.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-#### Consommation des crédits
-
 <!-- tableau id=p036-t277 pages=36 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 |  | Ministère de l’Agriculture, de l’agro-alimentaire et de la | 2022 | 2023 | 2024 |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1106,10 +1062,8 @@ Consommation des crédits
 
 Consommation en AE brutes Consommation en AE nettes
 
-#### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p036-t725 pages=36 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Ministère | Prog. | Libellé du programme | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1119,7 +1073,6 @@ Détail des AE consommées par programme budgétaire
 [^0]: 0 €
 
 <!-- p. 37 -->
-<!-- pied-page: 37 -->
 
 <!-- tableau id=p037-t114 pages=37 -->
 |  |  |  |  |  |  |  |  |
@@ -1133,10 +1086,8 @@ Détail des AE consommées par programme budgétaire
 | TOTAL |  |  |  | 807 955 € | 343 027 € | 1 289 871 € | 1 880 129 € |
 <!-- /tableau -->
 
-#### Détail des AE consommées par nature d’achat
-
 <!-- tableau id=p037-t308 pages=37 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d'achat - Groupes de marchandises | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- |
@@ -1152,7 +1103,6 @@ Détail des AE consommées par nature d’achat
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- pied-page: 38 -->
 
 ### Évolution des consommations d’AE par nature d’achat
 
@@ -1191,14 +1141,12 @@ Détail des AE consommées par nature d’achat
 40.03.01 - Conseil et expertise juridique 45.01.04 - Conseil et expertise en assurance
 
 <!-- p. 39 -->
-<!-- pied-page: 39 -->
 
 #### 2.1.5) Liste des prestations de conseil engagées au cours des deux exercices précédents
 
 L’annexe 1 du présent rapport recense les prestations de conseil en stratégie et en organisation ayant fait l’objet de nouveaux engagements ou de libérations de crédits au cours des exercices 2024 et 2025.
 
 <!-- p. 40 -->
-<!-- pied-page: 40 -->
 
 ## 2.2. Ministère des Armées
 
@@ -1223,7 +1171,6 @@ Ce dispositif d'encadrement a été renforcé en 2024 par la création de l'Agen
 - L'AMC apporte une capacité supplémentaire permettant d'aider à l'analyse et l'expression des besoins (hors informatique) ; d'appuyer le pilotage et le contrôle des prestations extérieures au cours de leur exécution ; de proposer une approche hybride en organisant une mission conjointe interne/externe pour couvrir l'ensemble du besoin en positionnant l'AMC comme intégrateur des prestations pour le compte du bénéficiaire ; de capitaliser les livrables et les méthodologies employées et de les diffuser à la communauté ministérielle.
 
 <!-- p. 41 -->
-<!-- pied-page: 41 -->
 
 #### 2.2.2) Mesures de contrôle interne déployées par le ministère
 
@@ -1244,7 +1191,6 @@ Des dispositions de contrôle interne sont mises en œuvre tout au long du proce
 Enfin, depuis 2022, une application dédiée de datavisualisation (QlikSense) a été mise à la disposition des responsables de programme. Cette application, en recensant automatiquement des données de consommation à flux tendu, permet aux responsables de programme de disposer d’une vision précise, en temps réel, de leur taux de consommation du plafond autorisé en cours d’année. Cet outil a également permis d’éviter toute erreur de périmètre et de contrôler d’éventuelles erreurs d’imputation.
 
 <!-- p. 42 -->
-<!-- pied-page: 42 -->
 
 #### 2.2.3) Développement et valorisation des compétences de conseil en interne
 
@@ -1287,16 +1233,13 @@ L'offre de service de l'AMC repose sur les domaines suivants :
 - l'innovation d'usages et design de services.
 
 <!-- p. 43 -->
-<!-- pied-page: 43 -->
 
 Les missions de l'AMC sont articulées avec le Contrôle général des Armées et les inspections, dans une logique de complémentarité et de respect de leurs prérogatives respectives.
 
 #### 2.2.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-#### Consommation des crédits
-
 <!-- tableau id=p043-t234 pages=43 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Ministère des armées | 2022 | 2023 |  | 2024 |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1339,10 +1282,8 @@ MINARM
 
 Consommation en AE brutes Consommation en AE nettes
 
-#### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p043-t681 pages=43 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Ministère | Prog. | Libellé du programme | Libellé du programme | 2022 | 2023 | 2023 |  | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1359,7 +1300,6 @@ Détail des AE consommées par programme budgétaire
 [^0]: 0 €
 
 <!-- p. 44 -->
-<!-- pied-page: 44 -->
 
 <!-- tableau id=p044-t114 pages=44 -->
 |  |  |  |  |  |  |  |  |  |  |  |
@@ -1374,12 +1314,9 @@ Détail des AE consommées par programme budgétaire
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- pied-page: 45 -->
-
-#### Détail des AE consommées par nature d’achat
 
 <!-- tableau id=p045-t140 pages=45 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d'achat - Groupes de marchandises | 2022 | 2023 | 2024 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -1424,14 +1361,12 @@ Détail des AE consommées par nature d’achat
 [^0]: 0 €
 
 <!-- p. 46 -->
-<!-- pied-page: 46 -->
 
 #### 2.2.5) Liste des prestations de conseil engagées au cours des deux exercices précédents
 
 L’annexe 2 du présent rapport recense les prestations de conseil en stratégie et en organisation ayant fait l’objet de nouveaux engagements ou de libérations de crédits au cours des exercices 2024 et 2025.
 
 <!-- p. 47 -->
-<!-- pied-page: 47 -->
 
 ## 2.3. Ministère de la Culture
 
@@ -1460,14 +1395,11 @@ Le ministère de la Culture s’attache depuis 2024 à solliciter autant que fai
 L’IGAC est par ailleurs membre observateur de droit de l’instance décisionnelle examinant les demandes de recours aux prestations intellectuelles.
 
 <!-- p. 48 -->
-<!-- pied-page: 48 -->
 
 #### 2.3.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-#### Consommation des crédits
-
 <!-- tableau id=p048-t245 pages=48 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Ministère de la Culture | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- |
@@ -1500,10 +1432,8 @@ Consommation des crédits
 
 Consommation en AE brutes Consommation en AE nettes
 
-#### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p048-t699 pages=48-49 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Ministère | Prog. | Libellé du programme | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1517,22 +1447,17 @@ Détail des AE consommées par programme budgétaire
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- pied-page: 49 -->
 
 <!-- p. 48 -->
-<!-- pied-page: 48 -->
 
 [^500]: 500 000 €
 
 [^0]: 0 €
 
 <!-- p. 49 -->
-<!-- pied-page: 49 -->
-
-#### Détail des AE consommées par nature d’achat
 
 <!-- tableau id=p049-t332 pages=49 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d'achat - Groupes de marchandises | + | 2022 | 2022 | 2023 | 2023 | 2024 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1549,7 +1474,6 @@ Détail des AE consommées par nature d’achat
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- pied-page: 50 -->
 
 ### Évolution des consommations d’AE par nature d’achat
 
@@ -1588,14 +1512,12 @@ Détail des AE consommées par nature d’achat
 40.03.01 - Conseil et expertise juridique 45.01.04 - Conseil et expertise en assurance
 
 <!-- p. 51 -->
-<!-- pied-page: 51 -->
 
 #### 2.3.5) Liste des prestations de conseil engagées au cours des deux exercices précédents
 
 L’annexe 3 du présent rapport recense les prestations de conseil en stratégie et en organisation ayant fait l’objet de nouveaux engagements ou de libérations de crédits au cours des exercices 2024 et 2025.
 
 <!-- p. 52 -->
-<!-- pied-page: 52 -->
 
 ## 2.4. Ministère de l’économie, des finances et de la souveraineté industrielle, énergétique et numérique, Ministère de l’action et des comptes publics
 
@@ -1620,7 +1542,6 @@ Le Comité ministériel d’engagement (CME) constitue l’instance de pilotage 
 Les engagements relatifs aux prestations intellectuelles sont intégrés dans un exercice ministériel unique de programmation des achats qui permet de disposer d’une vision consolidée des besoins, d’anticiper la trajectoire des engagements et d’identifier en amont les possibilités de réinternalisation.
 
 <!-- p. 53 -->
-<!-- pied-page: 53 -->
 
 Le dispositif prévoit par ailleurs une articulation avec le cabinet du ministre pour certains besoins rele-vant du conseil en stratégie et politiques publiques.
 
@@ -1651,7 +1572,6 @@ Le dispositif ministériel se traduit par un contrôle interne structuré, exerc
 - Contrôle a priori Le contrôle a priori repose notamment sur : o une programmation annuelle des engagements, désormais intégrée dans l’exercice ministé-riel unique de programmation des achats ; o une procédure de validation préalable des projets d’achat relevant du périmètre de l’instruc-tion ministérielle, mise en œuvre au niveau ministériel, notamment par le CME, ou au niveau directionnel selon les seuils et la nature des besoins ;
 
 <!-- p. 54 -->
-<!-- pied-page: 54 -->
 
 o un contrôle ministériel pour les besoins dont le montant estimé est supérieur à 300 000 € TTC, ainsi que pour les besoins relevant du conseil en stratégie et politiques publiques, quel que soit leur montant ; o un avis conforme du RMA pour les marchés de prestations intellectuelles dépassant les seuils réglementaires ; o une attention particulière portée à l’identification préalable des solutions d’internalisation et à la prévention des conflits d’intérêts.
 
@@ -1678,16 +1598,13 @@ Au sein des MEF, la cellule de conseil interne de la DSCI mobilise son expertise
 Depuis 2023, 4 postes de consultants internes, de profil senior, ont été créés au sein du Secrétariat gé-néral des MEF afin de constituer cette capacité de conseil interne et de proposer aux directions minis-térielles une offre d’accompagnement dans les domaines de la revue de processus, de la construction de feuilles de route stratégiques et de la transformation des organisations.
 
 <!-- p. 55 -->
-<!-- pied-page: 55 -->
 
 Le développement de ces capacités internes constitue ainsi un levier de réinternalisation des compé-tences et de maîtrise du recours aux prestations intellectuelles externes, en permettant de mobiliser prioritairement les ressources et expertises disponibles au sein de l’État.
 
 #### 2.4.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-#### Consommation des crédits
-
 <!-- tableau id=p055-t234 pages=55 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Ministères économiques et financiers | 2022 | 2023 | 2024 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -1724,10 +1641,8 @@ Consommation des crédits
 
 Consommation en AE brutes Consommation en AE nettes
 
-#### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p055-t710 pages=55-56 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Ministère | Prog. | Libellé du programme | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1745,20 +1660,15 @@ Détail des AE consommées par programme budgétaire
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- pied-page: 56 -->
 
 <!-- p. 55 -->
-<!-- pied-page: 55 -->
 
 [^0]: 0 €
 
 <!-- p. 56 -->
-<!-- pied-page: 56 -->
-
-#### Détail des AE consommées par nature d’achat
 
 <!-- tableau id=p056-t436 pages=56 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d'achat - Groupes de marchandises | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- |
@@ -1775,7 +1685,6 @@ Détail des AE consommées par nature d’achat
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- pied-page: 57 -->
 
 ### Évolution des consommations d’AE par nature d’achat
 
@@ -1804,14 +1713,12 @@ Détail des AE consommées par nature d’achat
 40.03.01 - Conseil et expertise juridique 45.01.04 - Conseil et expertise en assurance
 
 <!-- p. 58 -->
-<!-- pied-page: 58 -->
 
 #### 2.4.5) Liste des prestations de conseil engagées au cours des deux exercices précédents
 
 L’annexe 4 du présent rapport recense les prestations de conseil en stratégie et en organisation ayant fait l’objet de nouveaux engagements ou de libérations de crédits au cours des exercices 2024 et 2025.
 
 <!-- p. 59 -->
-<!-- pied-page: 59 -->
 
 ## 2.5. Ministère de l’Éducation nationale, Ministère de l’enseignement supérieur, de la recherche et de l’espace et Ministère des sports, de la jeunesse et de la vie associative
 
@@ -1836,7 +1743,6 @@ La procédure ministérielle d’encadrement du recours aux marchés de prestati
 L’inspection générale de l’éducation, du sport et de la recherche (IGÉSR) a vocation à accompagner la mise en œuvre de réformes et à aider à la transformation des ministères, de leurs services déconcentrés et de leurs opérateurs. Sa participation au comité ministériel d’engagement permet de s’assurer, avant chaque décision d’externalisation d’une prestation, que le ministère ne dispose pas d’une ressource interne adéquate et mobilisable.
 
 <!-- p. 60 -->
-<!-- pied-page: 60 -->
 
 Par ailleurs, concernant les ressources internes permettant de limiter le recours à des prestataires externes, le ministère dispose depuis 1999 d’une cellule de consultants internes (CCI) rattachée directement au secrétariat général. Composée de quatre consultants, issus de cabinets de conseil privés, la CCI intervient sur trois types de mission : - l’appui au pilotage et à la mise en œuvre des réformes ; - la transformation des organisations et des processus ; - l’innovation dans les méthodes de travail et de management.
 
@@ -1844,10 +1750,8 @@ Cette structure ancienne permet d’internaliser au bénéfice des trois minist�
 
 #### 2.5.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-#### Consommation des crédits
-
 <!-- tableau id=p060-t352 pages=60 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | MEN+MESRE+MSJVA | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- |
@@ -1887,7 +1791,6 @@ Consommation en AE brutes Consommation en AE nettes
 [^0]: 0 €
 
 <!-- p. 61 -->
-<!-- pied-page: 61 -->
 
 <!-- tableau id=p061-t114 pages=61 -->
 | Ministère | Prog. | Libellé du programme | Libellé du programme | 2022 | 2022 | 2023 | 2023 | 2024 | 2024 | 2025 |
@@ -1906,10 +1809,8 @@ Consommation en AE brutes Consommation en AE nettes
 |  |  |  |  |  | € |  | € |  | € |  |
 <!-- /tableau -->
 
-#### Détail des AE consommées par nature d’achat
-
 <!-- tableau id=p061-t539 pages=61 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d'achat - Groupes de marchandises | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- |
@@ -1925,7 +1826,6 @@ Détail des AE consommées par nature d’achat
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- pied-page: 62 -->
 
 ### Évolution des consommations en AE par nature d’achat MEN+MESRE+MSJVA
 
@@ -1962,14 +1862,12 @@ Détail des AE consommées par nature d’achat
 40.03.01 - Conseil et expertise juridique 45.01.04 - Conseil et expertise en assurance
 
 <!-- p. 63 -->
-<!-- pied-page: 63 -->
 
 #### 2.5.5) Liste des prestations de conseil engagées au cours des deux exercices précédents
 
 L’annexe 5 du présent rapport recense les prestations de conseil en stratégie et en organisation ayant fait l’objet de nouveaux engagements ou de libérations de crédits au cours des exercices 2024 et 2025.
 
 <!-- p. 64 -->
-<!-- pied-page: 64 -->
 
 ## 2.6. Ministère de l’Europe et des Affaires étrangères
 
@@ -1991,10 +1889,8 @@ Lorsqu’ils s’avèrent incontournables, les marchés d’audit et d’évalua
 
 #### 2.6.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-#### Consommation des crédits
-
 <!-- tableau id=p064-t658 pages=64 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | MEAE | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- |
@@ -2004,7 +1900,6 @@ Consommation des crédits
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- pied-page: 65 -->
 
 ### Evolution de la consommation des crédits
 
@@ -2034,10 +1929,8 @@ Consommation des crédits
 
 Consommation en AE brutes Consommation en AE nettes
 
-#### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p065-t451 pages=65 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Ministère | Prog. | Libellé du programme | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2047,10 +1940,8 @@ Détail des AE consommées par programme budgétaire
 | TOTAL |  |  | 237 119 € | 879 521 € | 291 973 € | 351 798 € |
 <!-- /tableau -->
 
-#### Détail des AE consommées par nature d’achat
-
 <!-- tableau id=p065-t620 pages=65 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d'achat - Groupes de marchandises | + | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -2064,7 +1955,6 @@ Détail des AE consommées par nature d’achat
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- pied-page: 66 -->
 
 <!-- tableau id=p066-t114 pages=66 -->
 |  |  |  |  |  |
@@ -2110,14 +2000,12 @@ Détail des AE consommées par nature d’achat
 40.03.01 - Conseil et expertise juridique 45.01.04 - Conseil et expertise en assurance
 
 <!-- p. 67 -->
-<!-- pied-page: 67 -->
 
 #### 2.6.5) Liste des prestations de conseil engagées au cours des deux exercices précédents
 
 L’annexe 6 du présent rapport recense les prestations de conseil en stratégie et en organisation ayant fait l’objet de nouveaux engagements ou de libérations de crédits au cours des exercices 2024 et 2025.
 
 <!-- p. 68 -->
-<!-- pied-page: 68 -->
 
 ## 2.7. Ministère de l’Intérieur et Ministère des Outre-mer
 
@@ -2148,7 +2036,6 @@ Le ministère de l’Intérieur a mis en place une gouvernance renforcée qui s�
 - Identifier les potentielles alertes de surconsommation et prendre contact avec les directions métier concernées pour obtenir des explications et mettre en place un dispositif d’accompagnement adapté.
 
 <!-- p. 69 -->
-<!-- pied-page: 69 -->
 
 #### 2.7.3) Développement et valorisation des compétences de conseil en interne
 
@@ -2162,10 +2049,8 @@ Il est également précisé que les missions externalisées ont vocation à term
 
 #### 2.7.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-#### Consommation des crédits
-
 <!-- tableau id=p069-t523 pages=69 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | MI+MOM | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- |
@@ -2175,7 +2060,6 @@ Consommation des crédits
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- pied-page: 70 -->
 
 ### Evolution de la consommation des crédits
 
@@ -2205,10 +2089,8 @@ Consommation des crédits
 
 Consommation en AE brutes Consommation en AE nettes
 
-#### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p070-t432 pages=70 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Ministère | Prog. | Libellé du programme | Libellé du programme | 2022 | 2022 | 2023 | 2023 | 2024 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2229,12 +2111,9 @@ Détail des AE consommées par programme budgétaire
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- pied-page: 71 -->
-
-#### Détail des AE consommées par nature d’achat
 
 <!-- tableau id=p071-t144 pages=71 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d'achat - Groupes de marchandises | + | 2022 | 2023 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2283,14 +2162,12 @@ Détail des AE consommées par nature d’achat
 [^0]: 0 €
 
 <!-- p. 72 -->
-<!-- pied-page: 72 -->
 
 #### 2.7.5) Liste des prestations de conseil engagées au cours des deux exercices précédents
 
 L’annexe 7 du présent rapport recense les prestations de conseil en stratégie et en organisation ayant fait l’objet de nouveaux engagements ou de libérations de crédits au cours des exercices 2024 et 2025.
 
 <!-- p. 73 -->
-<!-- pied-page: 73 -->
 
 ## 2.8. Ministère de la Justice
 
@@ -2315,7 +2192,6 @@ Le contrôle des dépenses de prestations intellectuelles s’appuie sur plusieu
 -l’avis du responsable ministériel des achats (RMA) : l'avis du RMA vise à s'assurer de l'application de la politique achat de l'Etat par l'ensemble des services acheteurs du ministère, du respect des stratégies et marchés publics interministériels ou ministériels existants, et de la mise en œuvre des pratiques achats soutenant un achat performant. Chaque projet de marché public, y compris ceux relatifs aux prestations intellectuelles, à partir de 143 000 € HT (montant estimatif de la consultation) pour les marchés fournitures et services et 1 000 000 € HT pour les marchés de travaux, est proposé à l’avis conforme du RMA qui porte notamment sur la bonne prise en compte dans le projet de marché public des objectifs achats de l'Etat, d'économies achats, de développement durable, d'accès des petites et moyennes entreprises à la commande publique, d'utilisation de solutions innovantes, ainsi que des éventuels objectifs ministériels complémentaires pertinents. Dans le cadre de la circulaire ministérielle du 13 juillet 2023, il est maintenant demandé un complément d’information (questionnaire) lors de l’avis au RMA concernant les besoins couvrant les dépenses de conseil extérieur. Ainsi, le RMA peut mieux vérifier la mise en œuvre des « bonnes pratiques » destinées à garantir la qualité de la transcription des besoins et l’adéquation du prix à la prestation demandée.
 
 <!-- p. 74 -->
-<!-- pied-page: 74 -->
 
 -le Comité ministériel d’engagement (CME) : un contrôle a priori et a posteriori est opéré en fonction des groupes de marchandises :
 
@@ -2337,10 +2213,8 @@ Cependant, pour l’essentiel, les besoins exprimés de commandes de prestations
 
 #### 2.8.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-#### Consommation des crédits
-
 <!-- tableau id=p074-t572 pages=74 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Ministère de la justice | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- |
@@ -2350,7 +2224,6 @@ Consommation des crédits
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- pied-page: 75 -->
 
 ### Evolution de la consommation des crédits
 
@@ -2380,10 +2253,8 @@ Consommation des crédits
 
 Consommation en AE brutes Consommation en AE nettes
 
-#### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p075-t459 pages=75 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Ministère | Prog. | Libellé du programme | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2396,12 +2267,9 @@ Détail des AE consommées par programme budgétaire
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- pied-page: 76 -->
-
-#### Détail des AE consommées par nature d’achat
 
 <!-- tableau id=p076-t144 pages=76 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d'achat - Groupes de marchandises | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- |
@@ -2451,14 +2319,12 @@ Détail des AE consommées par nature d’achat
 [^0]: 0 €
 
 <!-- p. 77 -->
-<!-- pied-page: 77 -->
 
 #### 2.8.5) Liste des prestations de conseil engagées au cours des deux exercices précédents
 
 L’annexe 8 du présent rapport recense les prestations de conseil en stratégie et en organisation ayant fait l’objet de nouveaux engagements ou de libérations de crédits au cours des exercices 2024 et 2025.
 
 <!-- p. 78 -->
-<!-- pied-page: 78 -->
 
 ## 2.9. Services du Premier ministre
 
@@ -2483,7 +2349,6 @@ En 2025, le comité d’engagement a reçu dix-huit fiches relatives à des proj
 Le contrôle opéré par les directions, comme par le comité de pilotage, porte sur les principaux points suivants : justification du recours à un prestataire externe, qualité de l’expression des besoins et adéquation du prix à la prestation demandée, respect des règles (notamment celles d’exclusivité des marchés existants).
 
 <!-- p. 79 -->
-<!-- pied-page: 79 -->
 
 Le dispositif mis en place prévoit qu’un compte-rendu d’exécution des prestations achevées est transmis au secrétariat du comité (sauf en ce qui concerne les prestations informatiques purement techniques).
 
@@ -2523,10 +2388,8 @@ Cette équipe de consultants internes est actuellement mobilisée pour accompagn
 
 #### 2.9.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-#### Consommation des crédits
-
 <!-- tableau id=p079-t605 pages=79 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Services du Premier ministre | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- |
@@ -2536,7 +2399,6 @@ Consommation des crédits
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- pied-page: 80 -->
 
 ### Evolution de la consommation des crédits
 
@@ -2566,10 +2428,8 @@ Consommation des crédits
 
 Consommation en AE brutes Consommation en AE nettes
 
-#### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p080-t459 pages=80 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Ministère | Prog. | Libellé du programme | Libellé du programme | 2022 | 2023 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2587,7 +2447,6 @@ Détail des AE consommées par programme budgétaire
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- pied-page: 81 -->
 
 <!-- tableau id=p081-t114 pages=81 -->
 |  |  |  |  |  |  |  |  |
@@ -2599,10 +2458,8 @@ Détail des AE consommées par programme budgétaire
 | TOTAL |  |  |  | 4 300 402 € | 3 420 621 € | 3 299 007 € | 2 928 581 € |
 <!-- /tableau -->
 
-#### Détail des AE consommées par nature d’achat
-
 <!-- tableau id=p081-t285 pages=81 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d'achat - Groupes de marchandises | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- |
@@ -2618,7 +2475,6 @@ Détail des AE consommées par nature d’achat
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- pied-page: 82 -->
 
 ### Évolution des consommations d’AE par nature d’achat
 
@@ -2659,12 +2515,10 @@ Détail des AE consommées par nature d’achat
 #### 2.9.5) Liste des prestations de conseil engagées au cours des deux exercices précédents
 
 <!-- p. 83 -->
-<!-- pied-page: 83 -->
 
 L’annexe 9 du présent rapport recense les prestations de conseil en stratégie et en organisation ayant fait l’objet de nouveaux engagements ou de libérations de crédits au cours des exercices 2024 et 2025.
 
 <!-- p. 84 -->
-<!-- pied-page: 84 -->
 
 ## 2.10 Ministère du travail et des solidarités, Ministère de la santé, des familles, de l’autonomie et des personnes handicapées
 
@@ -2689,7 +2543,6 @@ La circulaire du Premier ministre du 19 janvier 2022 a conduit, au sein des mini
 -Instruction N°SGMCAS/Pôle Modernisation/2024/115 du 12 juillet 2024 visant à améliorer l’encadrement et le suivi du recours aux prestations intellectuelles. Cette instruction a abrogé celle du 22 avril 2022 suite à la note DAE/DB/DITP du 6 mars 2024 relative à l’encadrement du recours aux prestations intellectuelles ; cette note a élargi le périmètre du comité d’engagement ministériel à partir des expertises métier du champ de la DITP.
 
 <!-- p. 85 -->
-<!-- pied-page: 85 -->
 
 #### 2.10.2) Mesures de contrôle interne déployées par le ministère
 
@@ -2704,7 +2557,6 @@ En lien avec les différents dispositifs internes cités précédemment, certain
 - Dans le cadre de la clôture budgétaire 2024, et afin de sécuriser les engagements relatifs aux huit groupes de marchandises PI suivis, une série de recommandations a été instaurée. Ces mesures visent à garantir le respect des directives ministérielles et à encadrer strictement les projets d’achat associés aux GM plafonnés. Elles soulignent l’importance d’un suivi rigoureux par les RPROG et le bureau de l’exécution de la dépense, ainsi que l’identification anticipée des engagements à formaliser avant la fin d’exercice. Par ailleurs, pour disposer d’une vision globale du recours aux prestations intellectuelles, le tableau de bord de pilotage du Secrétaire Général a intégré un indicateur de suivi des dépenses de prestations intellectuelles mensuel qui concerne tout le périmètre ministériel sur différents axes d’analyse : consommation globale, programme budgétaire, mission, groupe de marchandises. La DFAS envoie mensuellement l’état des consommations aux RPA/ RPROG et/ou RBOP et en informe les cabinets ministériels le cas échéant. Cet état fait apparaître des alertes sur les niveaux de consommation rapportés à la cible d’économies préalablement définie. Spécifiquement sur le secteur travail/emploi, les achats des services territoriaux sont intégrés à la programmation établie par la DGT et la DGEFP. Il est demandé aux directeurs des DREETS de mettre en place localement un dispositif de contrôle interne en amont du visa de l’engagement de ces dépenses. Le recours aux centrales d’achat doit faire l’objet d’une sollicitation préalable de la DFAS de même que sur le choix du groupe de marchandises.
 
 <!-- p. 86 -->
-<!-- pied-page: 86 -->
 
 - Simplification de la « fiche d’instruction achat PI » à la suite de la mise en œuvre du nouveau marché de prestations de conseil de la DITP, notifié en janvier 2023 permettant un meilleur accompagnement des directions dans le cadre de leur achat de prestations intellectuelles.
 
@@ -2729,14 +2581,11 @@ L’inspection générale des affaires sociales (IGAS) constitue également une 
 Plus spécifiquement, pour les projets relevant du périmètre du comité ministériel d’engagement, l’IGAS est interrogée par le secrétariat général pour tout projet supérieur à 500 000 € TTC, qui s’assure, dans un premier temps, que la prestation envisagée dans l’expression de besoin ne correspond pas à une mission récemment réalisée ou en cours. Dans un second temps, elle se prononce sur l’opportunité que la mission puisse lui être confiée, en cohérence avec ses missions, ses compétences techniques et les autres sollicitations de ses ressources humaines. Sa position est transmise au secrétariat général qui en assure la diffusion auprès de l’entité qui demande la prestation.
 
 <!-- p. 87 -->
-<!-- pied-page: 87 -->
 
 #### 2.10.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-#### Consommation des crédits
-
 <!-- tableau id=p087-t164 pages=87 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Ministères sociaux | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- |
@@ -2775,10 +2624,8 @@ Consommation des crédits
 
 Consommation en AE brutes Consommation en AE nettes
 
-#### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p087-t623 pages=87-88 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Ministère | Prog. | Libellé du programme | Libellé du programme | 2022 | 2023 | 2024 | 2025 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2797,20 +2644,15 @@ Détail des AE consommées par programme budgétaire
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- pied-page: 88 -->
 
 <!-- p. 87 -->
-<!-- pied-page: 87 -->
 
 [^0]: 0 €
 
 <!-- p. 89 -->
-<!-- pied-page: 89 -->
-
-#### Détail des AE consommées par nature d’achat
 
 <!-- tableau id=p089-t144 pages=89 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d'achat - Groupes de marchandises | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- |
@@ -2854,14 +2696,12 @@ Détail des AE consommées par nature d’achat
 [^0]: 0 €
 
 <!-- p. 90 -->
-<!-- pied-page: 90 -->
 
 #### 2.10.5) Liste des prestations de conseil engagées au cours des deux exercices précédents
 
 L’annexe 10 du présent rapport recense les prestations de conseil en stratégie et en organisation ayant fait l’objet de nouveaux engagements ou de libérations de crédits au cours des exercices 2024 et 2025.
 
 <!-- p. 91 -->
-<!-- pied-page: 91 -->
 
 ## 2.11. Ministère de la transition écologique, de la biodiversité et des négociations internationales sur le climat et la nature, ministère de l’aménagement du territoire et de la décentralisation, ministère des transports, ministère de la ville et du logement
 
@@ -2874,7 +2714,6 @@ Ce dispositif repose sur l’établissement, par chacun des responsables de prog
 Le dispositif de contrôle a priori a donné lieu en 2025 à 10 réunions du comité d’engagement ministériel qui a examiné, en présentiel ou de manière dématérialisée, 20 demandes d’achats pour un montant total de 67,5 M€. L’augmentation par rapport à 2024 s’explique par le recours à des conseils extérieurs dans le cadre du renouvellement des concessions autoroutières et aéroportuaires ainsi que sur les projets « trains équilibre territoire » et « CDG Express », pour un montant total estimé à 51,04 M€ TTC, générant des engagements budgétaires sur plusieurs années. Ces projets, par leur nature et leur ampleur, revêtent un caractère ponctuel et exceptionnel et ne sont pas amenés à se renouveler de manière récurrente d’une année sur l’autre.
 
 <!-- p. 92 -->
-<!-- pied-page: 92 -->
 
 #### 2.11.2) Mesures de contrôle interne déployées par le ministère
 
@@ -2899,19 +2738,15 @@ Le dispositif mis en place contribue au développement et à la valorisation des
 -Depuis 2022, le pôle conseil interne du secrétariat général s’est recentré, d’une part, sur l'aide au cadrage de demandes d'appui des services pour le recours à l’accord-cadre relatif à la réa-lisation de prestations de conseil en stratégie, en cadrage et conduite de projets et en effica-cité opérationnelle porté par la DITP (aide à la formalisation du besoin, pré-diagnostic, appui à la négociation et au suivi de la réalisation des prestations de conseil en stratégie) et, d’autre part, sur l’appui à la conduite opérationnelle de projets de transformation de l’action publique : réorganisation de services, simplification / optimisation des moyens, … (formalisation de sup-ports d’instances de gouvernance et de pilotage ; mise en place outils de suivi ; analyse de données quantitatives et qualitatives, analyse des risques, planification, suivi d'actions…, coa-nimation et restitution d’ateliers de travail participatifs, analyse ...).
 
 <!-- p. 93 -->
-<!-- pied-page: 93 -->
 
 Les directions générales doivent également mettre en place une capitalisation des connaissances sur les prestations réalisées, qui permettra de tirer des retours d’expérience pertinents pour d’éventuelles nouvelles prestations. Le STMAR est en charge de la coordination et de la diffusion de cet exercice de capitalisation des connaissances pour les achats sur le groupe de marchandises « Conseil en stratégie et organisation ».
 
 <!-- p. 94 -->
-<!-- pied-page: 94 -->
 
 #### 2.11.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-#### Consommation des crédits
-
 <!-- tableau id=p094-t174 pages=94 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | MATD+MTE | 2022 | 2022 | 2023 | 2023 | 2024 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2946,10 +2781,8 @@ Consommation des crédits
 
 Consommation en AE brutes Consommation en AE nettes
 
-#### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p094-t647 pages=94 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Ministère | Prog. | Libellé du programme | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2962,7 +2795,6 @@ Détail des AE consommées par programme budgétaire
 [^0]: 0 €
 
 <!-- p. 95 -->
-<!-- pied-page: 95 -->
 
 <!-- tableau id=p095-t114 pages=95 -->
 |  |  |  |  |  |  |  |  |  |  |
@@ -2981,10 +2813,8 @@ Détail des AE consommées par programme budgétaire
 | TOTAL |  |  | 25 356 483 € |  | 18 409 502 € |  | 27 263 646 € |  | 21 314 604 € |
 <!-- /tableau -->
 
-#### Détail des AE consommées par nature d’achat
-
 <!-- tableau id=p095-t473 pages=95 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d'achat - Groupes de marchandises | 2022 | 2022 | 2023 | 2023 | 2024 | 2024 |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3009,7 +2839,6 @@ Détail des AE consommées par nature d’achat
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- pied-page: 96 -->
 
 ### Évolution des consommations d’AE par nature d’achat
 
@@ -3042,17 +2871,15 @@ Détail des AE consommées par nature d’achat
 #### 2.11.5) Liste des prestations de conseil engagées au cours des deux exercices précédents
 
 <!-- p. 97 -->
-<!-- pied-page: 97 -->
 
 L’annexe 11 du présent rapport recense les prestations de conseil en stratégie et en organisation ayant fait l’objet de nouveaux engagements ou de libérations de crédits au cours des exercices 2024 et 2025.
 
 <!-- p. 98 -->
-<!-- pied-page: 98 -->
 
 ## 2.12. Crédits interministériels
 
 <!-- tableau id=p098-t238 pages=98 -->
-Les dépenses dites sur « crédits interministériels », c’est-à-dire celles imputées sur les programmes 348-349-362-363 et 723, font l’objet d’un suivi ad hoc. Consommation des crédits
+- **Titre** : Les dépenses dites sur « crédits interministériels », c’est-à-dire celles imputées sur les programmes 348-349-362-363 et 723, font l’objet d’un suivi ad hoc. Consommation des crédits
 
 | CRÉDITS INTERMINISTÉRIELS | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- |
@@ -3079,10 +2906,8 @@ Les dépenses dites sur « crédits interministériels », c’est-à-dire celle
 
 Consommation en AE brutes Consommation en AE nettes
 
-#### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p098-t648 pages=98 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Prog. | Prog. | Libellé du programme | Libellé du programme | 2022 | 2022 | 2023 | 2023 | 2024 | 2024 | 2025 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3097,12 +2922,9 @@ Détail des AE consommées par programme budgétaire
 [^0]: 0 €
 
 <!-- p. 99 -->
-<!-- pied-page: 99 -->
-
-#### Détail des AE consommées par nature d’achat
 
 <!-- tableau id=p099-t164 pages=99 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d'achat - Groupes de marchandises | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- |
@@ -3142,19 +2964,15 @@ Détail des AE consommées par nature d’achat
 [^0]: 0 €
 
 <!-- p. 100 -->
-<!-- pied-page: 100 -->
 
 L’annexe 12 du présent rapport recense les prestations de conseil en stratégie et en organisation ayant fait l’objet de nouveaux engagements ou de libérations de crédits au cours des exercices 2024 et 2025.
 
 ##### _____________________________
 
 <!-- p. 101 -->
-<!-- pied-page: 101 -->
-
-##### Annexe 1 Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépense ou de libération s de crédits au cours des exercices 2024 et 2025 ____________ Ministère de l’agriculture, de l’agro-alimentaire et de la souveraineté alimentaire
 
 <!-- tableau id=p101-t145 pages=101-109 -->
-Annexe 1 Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépense ou de libération s de crédits au cours des exercices 2024 et 2025 ____________ Ministère de l’agriculture, de l’agro-alimentaire et de la souveraineté alimentaire
+- **Titre** : Annexe 1 Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépense ou de libération s de crédits au cours des exercices 2024 et 2025 ____________ Ministère de l’agriculture, de l’agro-alimentaire et de la souveraineté alimentaire
 
 | Exer-cice | Ministère | Prog. | Montant de la commande | Nature d'achat | Objet résumé de la commande | Organisme bénéficiaire de la prestation | Nom du prestataire |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3263,15 +3081,11 @@ Annexe 1 Liste des prestations de conseil en stratégie et en organisation ayant
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- pied-page: 109 -->
 
 <!-- p. 110 -->
-<!-- pied-page: 110 -->
-
-##### Annexe 2 Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépenses ou de libératio ns de crédits au cours des exercices 2024 et 2025 ____________ Ministère des armées
 
 <!-- tableau id=p110-t145 pages=110-189 -->
-Annexe 2 Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépenses ou de libératio ns de crédits au cours des exercices 2024 et 2025 ____________ Ministère des armées
+- **Titre** : Annexe 2 Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépenses ou de libératio ns de crédits au cours des exercices 2024 et 2025 ____________ Ministère des armées
 
 | Exer-cice | Ministère | Prog. | Montant de la commande | Nature d'achat | Objet résumé de la commande | Organisme bénéficiaire de la prestation | Nom du prestataire |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4387,15 +4201,11 @@ Annexe 2 Liste des prestations de conseil en stratégie et en organisation ayant
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- pied-page: 189 -->
 
 <!-- p. 190 -->
-<!-- pied-page: 190 -->
-
-##### Annexe 3 Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépense ou de libérations de crédits au cours des exercices 2024 et 2025 ____________ Ministère de la culture
 
 <!-- tableau id=p190-t145 pages=190-239 -->
-Annexe 3 Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépense ou de libérations de crédits au cours des exercices 2024 et 2025 ____________ Ministère de la culture
+- **Titre** : Annexe 3 Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépense ou de libérations de crédits au cours des exercices 2024 et 2025 ____________ Ministère de la culture
 
 | Exer-cice | Ministère | Prog. | Montant de la commande | Nature d'achat | Objet résumé de la commande | Organisme bénéficiaire de la prestation | Nom du prestataire |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5019,15 +4829,11 @@ Annexe 3 Liste des prestations de conseil en stratégie et en organisation ayant
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- pied-page: 239 -->
 
 <!-- p. 240 -->
-<!-- pied-page: 240 -->
-
-##### Annexe 4 Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépense ou de libération s de crédits au cours des exercices 2024 et 2025 ____________ Ministère de l’économie, des finances et de la souveraineté industrielle, énergétique et numérique Ministère de l’action et des comptes publics
 
 <!-- tableau id=p240-t159 pages=240-274 -->
-Annexe 4 Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépense ou de libération s de crédits au cours des exercices 2024 et 2025 ____________ Ministère de l’économie, des finances et de la souveraineté industrielle, énergétique et numérique Ministère de l’action et des comptes publics
+- **Titre** : Annexe 4 Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépense ou de libération s de crédits au cours des exercices 2024 et 2025 ____________ Ministère de l’économie, des finances et de la souveraineté industrielle, énergétique et numérique Ministère de l’action et des comptes publics
 
 | Exercice | Minis-tère | Prog . | Montant de la commande | Nature d'achat | Objet résumé de la commande | Organisme bénéficiaire de la prestation | Nom du prestataire |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5480,15 +5286,11 @@ Annexe 4 Liste des prestations de conseil en stratégie et en organisation ayant
 <!-- /tableau -->
 
 <!-- p. 274 -->
-<!-- pied-page: 274 -->
 
 <!-- p. 275 -->
-<!-- pied-page: 275 -->
-
-##### Annexe 5 Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépenses ou de libératio ns de crédits au cours des exercices 2024 et 2025 ____________ Ministère de l’éducation nationale, de l’enseignement supérieur et de la recherche Ministère des sports, de la jeunesse et de la vie associative
 
 <!-- tableau id=p275-t159 pages=275-305 -->
-Annexe 5 Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépenses ou de libératio ns de crédits au cours des exercices 2024 et 2025 ____________ Ministère de l’éducation nationale, de l’enseignement supérieur et de la recherche Ministère des sports, de la jeunesse et de la vie associative
+- **Titre** : Annexe 5 Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépenses ou de libératio ns de crédits au cours des exercices 2024 et 2025 ____________ Ministère de l’éducation nationale, de l’enseignement supérieur et de la recherche Ministère des sports, de la jeunesse et de la vie associative
 
 | Exer-cice | Ministère | Prog. | Montant de la commande | Nature d'achat | Objet résumé de la commande | Organisme bénéficiaire de la prestation | Nom du prestataire |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5998,15 +5800,11 @@ Annexe 5 Liste des prestations de conseil en stratégie et en organisation ayant
 <!-- /tableau -->
 
 <!-- p. 305 -->
-<!-- pied-page: 305 -->
 
 <!-- p. 306 -->
-<!-- pied-page: 306 -->
-
-##### Annexe 6 Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépenses ou de libératio ns de crédits au cours des exercices 2024 et 2025 ____________ Ministère de l’Europe et des affaires étrangères
 
 <!-- tableau id=p306-t145 pages=306-309 -->
-Annexe 6 Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépenses ou de libératio ns de crédits au cours des exercices 2024 et 2025 ____________ Ministère de l’Europe et des affaires étrangères
+- **Titre** : Annexe 6 Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépenses ou de libératio ns de crédits au cours des exercices 2024 et 2025 ____________ Ministère de l’Europe et des affaires étrangères
 
 | Exer-cice | Ministère | Prog. | Montant de la commande | Nature d'achat | Objet résumé de la commande | Organisme bénéficiaire de la prestation | Nom du prestataire |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6061,15 +5859,11 @@ Annexe 6 Liste des prestations de conseil en stratégie et en organisation ayant
 <!-- /tableau -->
 
 <!-- p. 309 -->
-<!-- pied-page: 309 -->
 
 <!-- p. 311 -->
-<!-- pied-page: 311 -->
-
-##### Annexe 7 Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépenses ou de libératio ns de crédits au cours des exercices 2024 et 2025 ____________ Ministère de l’intérieur Ministère des outre-mer
 
 <!-- tableau id=p311-t159 pages=311 -->
-Annexe 7 Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépenses ou de libératio ns de crédits au cours des exercices 2024 et 2025 ____________ Ministère de l’intérieur Ministère des outre-mer
+- **Titre** : Annexe 7 Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépenses ou de libératio ns de crédits au cours des exercices 2024 et 2025 ____________ Ministère de l’intérieur Ministère des outre-mer
 
 |  | Exer-cice | Ministère | Prog › . | Montant de la commande | Nature d'achat | Objet résumé de la commande |  | Organisme bénéficiaire de la prestation | Nom du prestataire |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6086,7 +5880,6 @@ Annexe 7 Liste des prestations de conseil en stratégie et en organisation ayant
 <!-- /tableau -->
 
 <!-- p. 312 -->
-<!-- pied-page: 312 -->
 
 <!-- tableau id=p312-t057 pages=312-391 -->
 |  |  |  |  |  |  |  | GNEMENT SCIENTI-FIQUE TECHNIQUE ET ECONOMIQUE (ACESTE-CNAM) |
@@ -7091,10 +6884,8 @@ Annexe 7 Liste des prestations de conseil en stratégie et en organisation ayant
 <!-- /tableau -->
 
 <!-- p. 391 -->
-<!-- pied-page: 391 -->
 
 <!-- p. 392 -->
-<!-- pied-page: 392 -->
 
 2025 Intérieur 751 -320 995,21 € Conseil en com-
 
@@ -7107,12 +6898,9 @@ LA CHOSE
 munication
 
 <!-- p. 393 -->
-<!-- pied-page: 393 -->
-
-##### Annexe 8 Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépenses ou de libératio ns de crédits au cours des exercices 2024 et 2025 ____________ Ministère de la justice
 
 <!-- tableau id=p393-t145 pages=393-414 -->
-Annexe 8 Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépenses ou de libératio ns de crédits au cours des exercices 2024 et 2025 ____________ Ministère de la justice
+- **Titre** : Annexe 8 Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépenses ou de libératio ns de crédits au cours des exercices 2024 et 2025 ____________ Ministère de la justice
 
 | Exer-cice | Ministère | Prog. | Montant de la commande | Nature d'achat | Objet résumé de la commande | Organisme bénéficiaire de la prestation | Nom du prestataire |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7407,15 +7195,11 @@ Annexe 8 Liste des prestations de conseil en stratégie et en organisation ayant
 <!-- /tableau -->
 
 <!-- p. 414 -->
-<!-- pied-page: 414 -->
 
 <!-- p. 415 -->
-<!-- pied-page: 415 -->
-
-##### Annexe 9 Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépense ou de libérations de crédits au cours des exercices 2024 et 2025 ____________ Services du Premier ministre
 
 <!-- tableau id=p415-t143 pages=415-438 -->
-Annexe 9 Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépense ou de libérations de crédits au cours des exercices 2024 et 2025 ____________ Services du Premier ministre
+- **Titre** : Annexe 9 Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépense ou de libérations de crédits au cours des exercices 2024 et 2025 ____________ Services du Premier ministre
 
 | Exer-cice | Ministère | Prog. | Montant de la commande | Nature d'achat | Objet résumé de la commande | Organisme bénéficiaire de la prestation | Nom du prestataire |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7755,15 +7539,11 @@ Annexe 9 Liste des prestations de conseil en stratégie et en organisation ayant
 <!-- /tableau -->
 
 <!-- p. 438 -->
-<!-- pied-page: 438 -->
 
 <!-- p. 439 -->
-<!-- pied-page: 439 -->
-
-##### Annexe 10 Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépenses ou de libératio ns de crédits au cours des exercices 2024 et 2025 ____________ Ministère du travail et des solidarités, Ministère de la santé, des familles, de l’autonomie et des personnes handicapées
 
 <!-- tableau id=p439-t151 pages=439-466 -->
-Annexe 10 Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépenses ou de libératio ns de crédits au cours des exercices 2024 et 2025 ____________ Ministère du travail et des solidarités, Ministère de la santé, des familles, de l’autonomie et des personnes handicapées
+- **Titre** : Annexe 10 Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépenses ou de libératio ns de crédits au cours des exercices 2024 et 2025 ____________ Ministère du travail et des solidarités, Ministère de la santé, des familles, de l’autonomie et des personnes handicapées
 
 | Exer-cice | Ministère | Prog. | Montant de la commande | Nature d'achat | Objet résumé de la commande | Organisme bénéficiaire de la prestation | Nom du prestataire |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8049,15 +7829,11 @@ Annexe 10 Liste des prestations de conseil en stratégie et en organisation ayan
 <!-- /tableau -->
 
 <!-- p. 466 -->
-<!-- pied-page: 466 -->
 
 <!-- p. 467 -->
-<!-- pied-page: 467 -->
-
-##### Annexe 11 Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépenses ou de libératio ns de crédits au cours des exercices 2024 et 2025 ____________ Ministère de la transition écologique, de la biodiversité et des négociations internationales sur le climat et la nature Ministère de l’aménagement du territoire et de la décentralisation Ministère des transports Ministère de la ville et du logement
 
 <!-- tableau id=p467-t176 pages=467-665 -->
-Annexe 11 Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépenses ou de libératio ns de crédits au cours des exercices 2024 et 2025 ____________ Ministère de la transition écologique, de la biodiversité et des négociations internationales sur le climat et la nature Ministère de l’aménagement du territoire et de la décentralisation Ministère des transports Ministère de la ville et du logement
+- **Titre** : Annexe 11 Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépenses ou de libératio ns de crédits au cours des exercices 2024 et 2025 ____________ Ministère de la transition écologique, de la biodiversité et des négociations internationales sur le climat et la nature Ministère de l’aménagement du territoire et de la décentralisation Ministère des transports Ministère de la ville et du logement
 
 | Exer-cice | Ministère | Prog. | Montant de la com-mande | Nature d'achat | Objet résumé de la commande | Organisme bénéficiaire de la prestation | Nom du prestataire |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10326,15 +10102,11 @@ Annexe 11 Liste des prestations de conseil en stratégie et en organisation ayan
 <!-- /tableau -->
 
 <!-- p. 665 -->
-<!-- pied-page: 665 -->
 
 <!-- p. 666 -->
-<!-- pied-page: 666 -->
-
-##### Annexe 12 Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépenses ou de libératio ns de crédits au cours des exercices 2024 et 2025 ____________ Crédits interministériels
 
 <!-- tableau id=p666-t145 pages=666-707 -->
-Annexe 12 Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépenses ou de libératio ns de crédits au cours des exercices 2024 et 2025 ____________ Crédits interministériels
+- **Titre** : Annexe 12 Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépenses ou de libératio ns de crédits au cours des exercices 2024 et 2025 ____________ Crédits interministériels
 
 | Exer-cice | Ministère | Prog. | Montant de la com-mande | Nature d'achat | Objet résumé de la commande | Organisme bénéficiaire de la prestation | Nom du prestataire |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10880,15 +10652,13 @@ Annexe 12 Liste des prestations de conseil en stratégie et en organisation ayan
 <!-- /tableau -->
 
 <!-- p. 707 -->
-<!-- pied-page: 707 -->
 
 <!-- p. 708 -->
-<!-- pied-page: 708 -->
 
 ##### Annexe 13 Détail des commandes de conseil en stratégie et organisation passées auprès de l’UGAP en 2024 et en 2025 ____________
 
 <!-- tableau id=p708-t151 pages=708 -->
-Le tableau suivant apporte des précisions sur les prestataires des commandes passées en 2024 et en 2025 auprès de l’Union des groupements d’achats publics (UGAP) :
+- **Titre** : Le tableau suivant apporte des précisions sur les prestataires des commandes passées en 2024 et en 2025 auprès de l’Union des groupements d’achats publics (UGAP) :
 
 | Exercice gagé | Ministère | N° commande | gagé | Montant en-gagé | Titulaire du marché | Titulaire du marché | Objet du marché | SIREN |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10915,7 +10685,6 @@ Le tableau suivant apporte des précisions sur les prestataires des commandes pa
 <!-- /tableau -->
 
 <!-- p. 709 -->
-<!-- pied-page: 709 -->
 
 <!-- tableau id=p709-t057 pages=709-710 -->
 | 2024 MTECT 1512808933 191 052 € CAPGEMINI TECHNOLOGY SER- Prestations Intellectuelles Informatique 479766842 VICES (AMOA) | 2024 MTECT 1512808933 191 052 € CAPGEMINI TECHNOLOGY SER- Prestations Intellectuelles Informatique 479766842 VICES (AMOA) | 2024 MTECT 1512808933 191 052 € CAPGEMINI TECHNOLOGY SER- Prestations Intellectuelles Informatique 479766842 VICES (AMOA) | 2024 MTECT 1512808933 191 052 € CAPGEMINI TECHNOLOGY SER- Prestations Intellectuelles Informatique 479766842 VICES (AMOA) | 2024 MTECT 1512808933 191 052 € CAPGEMINI TECHNOLOGY SER- Prestations Intellectuelles Informatique 479766842 VICES (AMOA) | 2024 MTECT 1512808933 191 052 € CAPGEMINI TECHNOLOGY SER- Prestations Intellectuelles Informatique 479766842 VICES (AMOA) | 2024 MTECT 1512808933 191 052 € CAPGEMINI TECHNOLOGY SER- Prestations Intellectuelles Informatique 479766842 VICES (AMOA) | 2024 MTECT 1512808933 191 052 € CAPGEMINI TECHNOLOGY SER- Prestations Intellectuelles Informatique 479766842 VICES (AMOA) | 2024 MTECT 1512808933 191 052 € CAPGEMINI TECHNOLOGY SER- Prestations Intellectuelles Informatique 479766842 VICES (AMOA) | 2024 MTECT 1512808933 191 052 € CAPGEMINI TECHNOLOGY SER- Prestations Intellectuelles Informatique 479766842 VICES (AMOA) | 2024 MTECT 1512808933 191 052 € CAPGEMINI TECHNOLOGY SER- Prestations Intellectuelles Informatique 479766842 VICES (AMOA) | 2024 MTECT 1512808933 191 052 € CAPGEMINI TECHNOLOGY SER- Prestations Intellectuelles Informatique 479766842 VICES (AMOA) | 2024 MTECT 1512808933 191 052 € CAPGEMINI TECHNOLOGY SER- Prestations Intellectuelles Informatique 479766842 VICES (AMOA) |
@@ -10969,10 +10738,8 @@ Le tableau suivant apporte des précisions sur les prestataires des commandes pa
 <!-- /tableau -->
 
 <!-- p. 710 -->
-<!-- pied-page: 710 -->
 
 <!-- p. 711 -->
-<!-- pied-page: 711 -->
 
 <!-- tableau id=p711-t057 pages=711 -->
 | 2024 MTECT 1512363162 36 039 € PRICEWATERHOUSECOOPERS AD- Conseil en Stratégie 338112733 VISORY | 2024 MTECT 1512363162 36 039 € PRICEWATERHOUSECOOPERS AD- Conseil en Stratégie 338112733 VISORY | 2024 MTECT 1512363162 36 039 € PRICEWATERHOUSECOOPERS AD- Conseil en Stratégie 338112733 VISORY | 2024 MTECT 1512363162 36 039 € PRICEWATERHOUSECOOPERS AD- Conseil en Stratégie 338112733 VISORY | 2024 MTECT 1512363162 36 039 € PRICEWATERHOUSECOOPERS AD- Conseil en Stratégie 338112733 VISORY | 2024 MTECT 1512363162 36 039 € PRICEWATERHOUSECOOPERS AD- Conseil en Stratégie 338112733 VISORY | 2024 MTECT 1512363162 36 039 € PRICEWATERHOUSECOOPERS AD- Conseil en Stratégie 338112733 VISORY | 2024 MTECT 1512363162 36 039 € PRICEWATERHOUSECOOPERS AD- Conseil en Stratégie 338112733 VISORY | 2024 MTECT 1512363162 36 039 € PRICEWATERHOUSECOOPERS AD- Conseil en Stratégie 338112733 VISORY | 2024 MTECT 1512363162 36 039 € PRICEWATERHOUSECOOPERS AD- Conseil en Stratégie 338112733 VISORY | 2024 MTECT 1512363162 36 039 € PRICEWATERHOUSECOOPERS AD- Conseil en Stratégie 338112733 VISORY | 2024 MTECT 1512363162 36 039 € PRICEWATERHOUSECOOPERS AD- Conseil en Stratégie 338112733 VISORY | 2024 MTECT 1512363162 36 039 € PRICEWATERHOUSECOOPERS AD- Conseil en Stratégie 338112733 VISORY | 2024 MTECT 1512363162 36 039 € PRICEWATERHOUSECOOPERS AD- Conseil en Stratégie 338112733 VISORY |
@@ -11005,7 +10772,6 @@ Le tableau suivant apporte des précisions sur les prestataires des commandes pa
 <!-- /tableau -->
 
 <!-- p. 712 -->
-<!-- pied-page: 712 -->
 
 <!-- tableau id=p712-t057 pages=712 -->
 | 2024 MTSS 1512533717 18 354 € GRANT THORNTON Conseil en Finance 632013843 | 2024 MTSS 1512533717 18 354 € GRANT THORNTON Conseil en Finance 632013843 | 2024 MTSS 1512533717 18 354 € GRANT THORNTON Conseil en Finance 632013843 | 2024 MTSS 1512533717 18 354 € GRANT THORNTON Conseil en Finance 632013843 | 2024 MTSS 1512533717 18 354 € GRANT THORNTON Conseil en Finance 632013843 | 2024 MTSS 1512533717 18 354 € GRANT THORNTON Conseil en Finance 632013843 | 2024 MTSS 1512533717 18 354 € GRANT THORNTON Conseil en Finance 632013843 | 2024 MTSS 1512533717 18 354 € GRANT THORNTON Conseil en Finance 632013843 | 2024 MTSS 1512533717 18 354 € GRANT THORNTON Conseil en Finance 632013843 | 2024 MTSS 1512533717 18 354 € GRANT THORNTON Conseil en Finance 632013843 | 2024 MTSS 1512533717 18 354 € GRANT THORNTON Conseil en Finance 632013843 | 2024 MTSS 1512533717 18 354 € GRANT THORNTON Conseil en Finance 632013843 | 2024 MTSS 1512533717 18 354 € GRANT THORNTON Conseil en Finance 632013843 | 2024 MTSS 1512533717 18 354 € GRANT THORNTON Conseil en Finance 632013843 |
@@ -11036,7 +10802,6 @@ Le tableau suivant apporte des précisions sur les prestataires des commandes pa
 <!-- /tableau -->
 
 <!-- p. 713 -->
-<!-- pied-page: 713 -->
 
 <!-- tableau id=p713-t057 pages=713-714 -->
 | 2025 MEF 1513378962 60 679 € CAPGEMINI TECHNOLOGY SER- Assistance à Maitrise d’Ouvrage 479766842 VICES | 2025 MEF 1513378962 60 679 € CAPGEMINI TECHNOLOGY SER- Assistance à Maitrise d’Ouvrage 479766842 VICES | 2025 MEF 1513378962 60 679 € CAPGEMINI TECHNOLOGY SER- Assistance à Maitrise d’Ouvrage 479766842 VICES | 2025 MEF 1513378962 60 679 € CAPGEMINI TECHNOLOGY SER- Assistance à Maitrise d’Ouvrage 479766842 VICES | 2025 MEF 1513378962 60 679 € CAPGEMINI TECHNOLOGY SER- Assistance à Maitrise d’Ouvrage 479766842 VICES | 2025 MEF 1513378962 60 679 € CAPGEMINI TECHNOLOGY SER- Assistance à Maitrise d’Ouvrage 479766842 VICES | 2025 MEF 1513378962 60 679 € CAPGEMINI TECHNOLOGY SER- Assistance à Maitrise d’Ouvrage 479766842 VICES | 2025 MEF 1513378962 60 679 € CAPGEMINI TECHNOLOGY SER- Assistance à Maitrise d’Ouvrage 479766842 VICES | 2025 MEF 1513378962 60 679 € CAPGEMINI TECHNOLOGY SER- Assistance à Maitrise d’Ouvrage 479766842 VICES | 2025 MEF 1513378962 60 679 € CAPGEMINI TECHNOLOGY SER- Assistance à Maitrise d’Ouvrage 479766842 VICES | 2025 MEF 1513378962 60 679 € CAPGEMINI TECHNOLOGY SER- Assistance à Maitrise d’Ouvrage 479766842 VICES | 2025 MEF 1513378962 60 679 € CAPGEMINI TECHNOLOGY SER- Assistance à Maitrise d’Ouvrage 479766842 VICES | 2025 MEF 1513378962 60 679 € CAPGEMINI TECHNOLOGY SER- Assistance à Maitrise d’Ouvrage 479766842 VICES | 2025 MEF 1513378962 60 679 € CAPGEMINI TECHNOLOGY SER- Assistance à Maitrise d’Ouvrage 479766842 VICES |
@@ -11090,4 +10855,3 @@ Le tableau suivant apporte des précisions sur les prestataires des commandes pa
 <!-- /tableau -->
 
 <!-- p. 714 -->
-<!-- pied-page: 714 -->

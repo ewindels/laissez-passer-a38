@@ -32,7 +32,6 @@ errata: []
 ###### Avril 2026
 
 <!-- p. 3 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 ## Sommaire
 
@@ -64,7 +63,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 <!-- sommaire -->
 - CHAPITRE III DES EFFETS SIGNIFICATIFS SUR LES REVENUS DES MÉNAGES MODESTES MAIS PEU OBSERVABLES SUR L’EMPLOI — p. 65
@@ -82,7 +80,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 ## Procédures et méthodes
 
@@ -104,7 +101,6 @@ Le Parlement peut demander à la Cour des comptes la réalisation d’enquêtes,
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 La Cour des comptes a été saisie par le président de la commission des finances du Sénat, par
 
@@ -125,7 +121,6 @@ Un comité scientifique a également été constitué, composé de onze personna
 En effet, de manière complémentaire aux travaux conduits par la juridiction, l’Institut des politiques publiques (IPP) a conduit une évaluation des effets de la réforme de 2019 de la prime d’activité sur les comportements d’emploi, travaux co-financés par la Cour des comptes et la direction générale de la cohésion sociale (DGCS).
 
 <!-- p. 7 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 PROCÉDURES ET MÉTHODES
 
@@ -146,7 +141,6 @@ Il a été examiné et approuvé, le 7 avril 2026, par le comité du rapport pub
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 
 <!-- p. 9 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 ## Synthèse
 
@@ -172,7 +166,6 @@ Gérée par la Caisse nationale des allocations familiales (CNAF) et par la Cais
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 Si les effets de la prime d’activité, et en particulier ceux de la réforme de 20192, sur les revenus et la pauvreté sont bien documentés, notamment grâce aux travaux de la direction de la recherche, des études, de l’évaluation et des statistiques (DREES), le dispositif n’a, en dépit de son ampleur, jamais fait l’objet d’une évaluation de ses impacts sur l’emploi. L’importance budgétaire de la prestation, du soutien aux revenus qu’elle procure aux ménages qui en bénéficient, ainsi que l’absence d’étude conclusive à ce jour sur ses impacts en termes d’emploi, ont donc justifié que la Cour conduise une évaluation de politique publique de ce dispositif, en particulier de la réforme du dispositif intervenue en 2019.
 
@@ -195,7 +188,6 @@ La prime d’activité est une prestation sociale soumise à des conditions de r
 [^2]: 2 La réforme de la prime d’activité de 2019, intervenue à la suite de la crise des « gilets jaunes », a consisté à augmenter le montant de cette prestation via un renforcement du bonus individuel, qui en est l’une de ses composantes (+ 90 € par mois pour un travailleur célibataire rémunéré au niveau du SMIC à temps plein).
 
 <!-- p. 11 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 SYNTHÈSE
 
@@ -223,7 +215,6 @@ L’ampleur du dispositif a crû fortement depuis sa mise en place, en particuli
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 Le coût de la prime d’activité a par ailleurs continué à augmenter au-delà de 2019, principalement sous l’effet de l’inflation et des conditions favorables sur le marché du travail dans la période qui a suivi la crise sanitaire.
 
@@ -244,7 +235,6 @@ En revanche, du fait de la nécessité jusqu’à une période récente pour les
 [^3]: 3 Direction générale de la cohésion sociale, Rapport d’évaluation de la prime d’activité, 2017.
 
 <!-- p. 13 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 SYNTHÈSE
 
@@ -264,7 +254,6 @@ Deux problèmes persistent néanmoins. Des publics qui devraient logiquement, co
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 ###### La prime d’activité permet-elle d’augmenter l’offre de travail des ménages modestes ?
 
@@ -291,7 +280,6 @@ Sur un plan empirique, des effets sur l’emploi de la réforme de 2019 difficil
 À la demande de la Cour, l’Institut des politiques publiques a conduit une évaluation des effets de la réforme de 2019 de la prime d’activité – qui faisait suite à la crise des « gilets jaunes » – sur les comportements d’offre de travail. Les résultats suggèrent que la réforme de 2019, si elle s’est traduite par une augmentation du montant de prime d’activité perçu, n’a pas eu d’impact observable sur le volume de l’emploi, et ce dans les différentes sous-populations analysées. Ceci est, au demeurant, cohérent avec le fait que cette réforme se présentait davantage comme un soutien au revenu des personnes, que comme une incitation au travail.
 
 <!-- p. 15 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 SYNTHÈSE
 
@@ -317,14 +305,11 @@ Au vu de ces constats, la Cour formule six recommandations qui doivent permettre
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 Pour établir ces recommandations, la Cour a pris comme hypothèses de travail la stabilisation, voire la réduction du coût budgétaire de la prestation, et la priorisation donnée à l’objectif d’incitation à l’emploi. Dans la loi de finances initiale pour 2026, une approche différente a été retenue, celle d’un soutien au pouvoir d’achat au prix d’une forte augmentation des crédits alloués au dispositif. Le présent rapport met à disposition des pouvoirs publics des pistes de réforme que ceux-ci devront mobiliser s’ils décident de faire prévaloir les hypothèses de travail retenues par la Cour dans son évaluation.
 
-###### Tableau n° 1 : synthèse des réponses apportées aux questions évaluatives et des recommandations
-
 <!-- tableau id=p016-t258 pages=16 -->
-Tableau n° 1 : synthèse des réponses apportées aux questions évaluatives et des recommandations
+- **Titre** : Tableau n° 1 : synthèse des réponses apportées aux questions évaluatives et des recommandations
 
 |  | Questions évaluatives | Réponses aux questions évaluatives | Recommandations |
 | --- | --- | --- | --- |
@@ -334,7 +319,6 @@ Tableau n° 1 : synthèse des réponses apportées aux questions évaluatives et
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 SYNTHÈSE
 
@@ -344,12 +328,11 @@ SYNTHÈSE
 | Questions évaluatives | Réponses aux questions évaluatives | Recommandations |
 | --- | --- | --- |
 | La prime d’activité permet-elle d’augmenter l’offre de travail des ménages ? | Il existe un gain théorique au travail dans la majorité des situations. Ainsi, depuis la mise en place du RSA en 2009, puis de la prime d’activité en 2016, il est financièrement plus avantageux de travailler que de ne pas travailler dans la grande majorité des cas, c’est-à-dire qu’un euro supplémentaire issu du travail se traduit effectivement par une hausse du revenu disponible. Pour autant, les évaluations empiriques conduites dans le cadre de cette évaluation ne mettent pas en évidence l’existence d’impacts de la prime d’activité sur l’emploi. L’étude conduite par l’Institut des politiques publiques à la demande de la Cour montre que la réforme de la prime d’activité de 2019 n’a pas eu d’effets observables sur l’emploi, selon. Les bénéficiaires de la prime d’activité affirment par ailleurs majoritairement ne pas tenir compte de la prime d’activité dans leur comportement d’emploi, selon le sondage réalisé par la Cour. | Recommandation n° 4 : Mettre fin au traitement dérogatoire de l’AAH pour le calcul de la prime d’activité afin de rétablir un gain au travail pour les bénéficiaires des deux prestations. Recommandation n° 5 : Mieux communiquer sur l’existence des simulateurs de droits de la CNAF, de la CCMSA et du site Mes droits sociaux. Recommandation n° 6 : Renforcer les incitations à l’emploi dès le premier euro de revenu du travail. |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
 <!-- p. 19 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 ## Recommandations
 
@@ -366,7 +349,6 @@ Source : Cour des comptes
 6  Renforcer les incitations à l’emploi dès le premier euro de revenu du travail ; échéance : 2027 (ministère du travail et des solidarités, CNAF, CCMSA).
 
 <!-- p. 21 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 ## Introduction
 
@@ -386,7 +368,6 @@ Au total, la prime d’activité emprunte un grand nombre de caractéristiques a
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 ###### Un nombre de bénéficiaires et un poids budgétaire qui ont fortement crû à la suite de la réforme de 2019
 
@@ -409,7 +390,6 @@ Cette question de l’efficacité de la prime d’activité se pose d’ailleurs
 [^6]: 6 La réforme de 2019 de la prime d’activité : analyse sur la possibilité de mesurer les effets sur l’emploi, octobre 2023.
 
 <!-- p. 23 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 INTRODUCTION
 
@@ -444,7 +424,6 @@ Enfin, le rapport formule plusieurs propositions d’évolution de la prime d’
 Dans la loi de finances initiale pour 2026, une approche différente a été retenue, celle d’un soutien au pouvoir d’achat au prix d’une forte augmentation des crédits alloués au dispositif. Le présent rapport met à disposition des pouvoirs publics des pistes de réforme que ceux-ci devront mobiliser s’ils décident de faire prévaloir les hypothèses de travail retenues par la Cour dans son évaluation.
 
 <!-- p. 25 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 # Chapitre I
 
@@ -468,7 +447,6 @@ Le Gouvernement a réformé ces instruments à l’occasion de l’élaboration 
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 Conseil constitutionnel, qui a considéré que la réduction de cotisations salariés envisagée aurait instauré une rupture d’égalité entre les assurés sociaux puisque les droits à prestation auraient été maintenus pour l’ensemble des assurés, alors même qu’une partie de ceux-ci n’auraient plus contribué au financement de ces prestations7. C’est dans ce contexte que la loi n °2015-994 du 17 août 2015 relative au dialogue social et à l’emploi a institué la prime d’activité, un dispositif prenant la forme d’une prestation soumise à des conditions de ressources, qui se substitue au RSA activité et à la PPE.
 
@@ -485,7 +463,6 @@ Les conditions d’éligibilité à la prime d’activité reposent sur le tript
 [^7]: 7 Décision n° 2014-698 DC du 6 août 2014. 8 Article L. 841-1 du code de la sécurité sociale. 9 Cf. en ce sens les travaux de l’économiste Jan Tinbergen (On the theory of economic policy, 1952).
 
 <!-- p. 27 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 UN INSTRUMENT AU SERVICE DU POUVOIR D’ACHAT ET DE L’EMPLOI, QUI A CONNU UN CHANGEMENT D’ÉCHELLE AVEC LA RÉFORME DE 2019
 
@@ -515,7 +492,6 @@ Si le projet initial du Gouvernement était d’exclure ces publics du bénéfic
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 b) Les retraités en cumul emploi-retraite
 
@@ -534,7 +510,6 @@ Pour un couple avec un enfant dont un seul conjoint travaille, locataire, sans a
 [^13]: 13 Les pensions de retraite / avantages de vieillesse sont pris en compte dans la base ressources de la prime d’activité, en tant que revenus de remplacement. À la différence de la catégorie des revenus professionnels, qui sont pris en compte avec un abattement, les revenus de remplacement sont intégrés en totalité dans la base ressources.
 
 <!-- p. 29 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 UN INSTRUMENT AU SERVICE DU POUVOIR D’ACHAT ET DE L’EMPLOI, QUI A CONNU UN CHANGEMENT D’ÉCHELLE AVEC LA RÉFORME DE 2019
 
@@ -554,7 +529,6 @@ Le plus souvent, ces dispositifs poursuivent un double objectif : le soutien aux
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 Un premier groupe de pays fait du soutien aux revenus une priorité. Dans ce modèle, on observe
 
@@ -573,7 +547,6 @@ L’analyse de la base ressources de la prime d’activité appelle deux types d
 [^14]: 14 Article R.844-5 du code de la sécurité sociale.
 
 <!-- p. 31 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 UN INSTRUMENT AU SERVICE DU POUVOIR D’ACHAT ET DE L’EMPLOI, QUI A CONNU UN CHANGEMENT D’ÉCHELLE AVEC LA RÉFORME DE 2019
 
@@ -595,7 +568,6 @@ L’option la plus cohérente pour harmoniser le traitement de ces deux types de
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 La prise en compte des pensions alimentaires dans le calcul de la prime d’activité
 
@@ -612,7 +584,6 @@ Le calcul de la prime d’activité comprend deux éléments (cf. schéma n° 1)
 [^17]: 17 HCFEA, Les ruptures de couple avec enfants mineurs, dossier adopté le 21 janvier 2020. 18 Par exemple, une personne très faiblement rémunérée en couple avec une personne ayant des revenus très élevés n’est pas éligible à la prestation.
 
 <!-- p. 33 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 UN INSTRUMENT AU SERVICE DU POUVOIR D’ACHAT ET DE L’EMPLOI, QUI A CONNU UN CHANGEMENT D’ÉCHELLE AVEC LA RÉFORME DE 2019
 
@@ -632,7 +603,6 @@ Hors bonification individuelle, chaque euro issu du travail rapporte donc 59,85 
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 ###### 2 - Une part individuelle, revalorisée en 2019, avec l’objectif d’apporter un surcroît de gain au travail et de favoriser la bi-activité au sein des couples
 
@@ -653,7 +623,6 @@ Le choix a été fait de revaloriser la part individuelle de la prime d’activi
 [^25]: 25 Ce montant est égal à 184,27 € au 1er avril 2025.
 
 <!-- p. 35 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 UN INSTRUMENT AU SERVICE DU POUVOIR D’ACHAT ET DE L’EMPLOI, QUI A CONNU UN CHANGEMENT D’ÉCHELLE AVEC LA RÉFORME DE 2019
 
@@ -669,7 +638,6 @@ Cette double évolution a eu pour effet d’augmenter les « points de sortie »
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 ###### Graphique n° 3 : points de sortie de la prime d’activité avant et après réforme par configuration familiale
 
@@ -686,7 +654,6 @@ Le Premier ministre a annoncé le 16 janvier 2026 une augmentation de la prime d
 [^27]: 27 « Le budget initial envisageait d’en réduire la portée. Il faut le reconnaître, c’était une erreur. Il faut donc non seulement revenir sur cette mesure d’économie, mais nous allons aller plus loin en réformant cette prime car il faut que le travail paie plus. Plus de trois millions de ménages qui gagnent le SMIC ou un peu plus que le SMIC seront désormais garantis de gagner plus à la fin du mois. Ils verront leur prime d’activité augmenter en moyenne de 50 euros par mois. C’était une demande clairement formulée, le Gouvernement s’y engage ». 28 En année pleine, la mesure aura un coût de 1,8 Md€.
 
 <!-- p. 37 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 UN INSTRUMENT AU SERVICE DU POUVOIR D’ACHAT ET DE L’EMPLOI, QUI A CONNU UN CHANGEMENT D’ÉCHELLE AVEC LA RÉFORME DE 2019
 
@@ -718,7 +685,6 @@ Source : Cour des comptes, avec la maquette Edifis (DREES), législation au 1er 
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 #### D - Un montant de prestation stable sur trois mois
 
@@ -737,7 +703,6 @@ La prime d’activité a connu un essor significatif, tant en termes de nombre d
 [^31]: 31 Avant le 1er mars 2025, la période de référence était constituée des mois M-1 à M-3. Le « vieillissement » de la base ressources a été rendu nécessaire par la mise en œuvre du projet de « solidarité à la source ». En effet l’utilisation du mois M-1 était rendue difficile par le fait que les employeurs déposent les déclarations sociales nominatives après le versement des salaires (le 5 et ou le 15 du mois suivant, selon la taille de l’entreprise) et par le fait que les organismes versant des revenus de remplacement les déclarent le 10 du mois suivant celui du versement. Aussi, pour garantir un niveau élevé de complétude des données et permettre aux allocataires de disposer du délai nécessaire pour compléter et modifier les déclarations, un vieillissement d’un mois de la période de référence est apparu nécessaire au pré-remplissage, ce qui a conduit à passer à une période de M-2 à M-4. 32 L’article R.843-2 du code de la sécurité sociale prévoit la possibilité d'un réexamen du montant de prime d’activité versé, entre deux échéances trimestrielles, en cas de survenance d'une situation ouvrant droit à la majoration pour isolement. 33 L’article 14 de la loi n° 88-1088 du 1er décembre 1988 (aujourd’hui abrogé) disposait que « le droit à l'allocation est renouvelable, par périodes comprises entre trois mois et un an, par décision du représentant de l'État dans le département, après avis de la commission locale d'insertion sur la mise en œuvre du contrat d'insertion mentionné à l'article 42-4 et, le cas échéant, au vu du nouveau contrat d'insertion ».
 
 <!-- p. 39 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 UN INSTRUMENT AU SERVICE DU POUVOIR D’ACHAT ET DE L’EMPLOI, QUI A CONNU UN CHANGEMENT D’ÉCHELLE AVEC LA RÉFORME DE 2019
 
@@ -767,7 +732,6 @@ Les personnes seules sans enfants étaient majoritaires parmi les bénéficiaire
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 Les femmes sont surreprésentées parmi les bénéficiaires (57 %), du fait qu’elles ont des
 
@@ -796,7 +760,6 @@ Près des deux tiers (66 %) des bénéficiaires sondés par la Cour indiquent tr
 [^39]: 39 DREES, Minima sociaux et prestations de solidarité, édition 2025. 40 Source : données CCMSA. 41 DREES, Minima sociaux et prestations de solidarité, édition 2025. 42 Source : Rapports annuels de performance annexés aux projets de loi de règlement pour 2021 et 2024.
 
 <!-- p. 41 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 UN INSTRUMENT AU SERVICE DU POUVOIR D’ACHAT ET DE L’EMPLOI, QUI A CONNU UN CHANGEMENT D’ÉCHELLE AVEC LA RÉFORME DE 2019
 
@@ -824,7 +787,6 @@ La part de la population bénéficiant de la prestation présente des disparité
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 ###### 2 - Une augmentation du montant moyen de prestation au moment de la réforme de 2019 suivie d’une relative stabilisation
 
@@ -843,7 +805,6 @@ Le principal point d’inflexion des dépenses se situe en 2019 : l’augmentati
 [^49]: 49 Cette hausse moyenne traduit également les effets des évolutions du marché du travail entre 2018 et 2019, ainsi que ceux d’autres réformes socio-fiscales mises en œuvre en 2019 (en particulier, à partir du 1er janvier 2019, les exonérations de cotisations sociales sur les heures supplémentaires ont augmenté les salaires nets perçus, ce qui a pu induire une baisse des montants moyens de prime d’activité). 50 Données CNAF.
 
 <!-- p. 43 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 UN INSTRUMENT AU SERVICE DU POUVOIR D’ACHAT ET DE L’EMPLOI, QUI A CONNU UN CHANGEMENT D’ÉCHELLE AVEC LA RÉFORME DE 2019
 
@@ -865,7 +826,6 @@ La réforme de 2019 ne suffit cependant pas à expliquer entièrement la dynamiq
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 Les déterminants de la dépense
 
@@ -892,7 +852,6 @@ Cet effet capte l’incidence sur les dépenses de prime d’activité des mesur
 [^51]: 51 Les élasticités, c’est-à-dire le rapport entre le pourcentage d’évolution d’un paramètre et le pourcentage d’évolution de la dépense de prime d’activité, présentées ici sont celles mesurées par la CNAF pour l’année 2023.
 
 <!-- p. 45 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 UN INSTRUMENT AU SERVICE DU POUVOIR D’ACHAT ET DE L’EMPLOI, QUI A CONNU UN CHANGEMENT D’ÉCHELLE AVEC LA RÉFORME DE 2019
 
@@ -916,7 +875,6 @@ L’harmonisation du traitement des pensions alimentaires et de l’allocation d
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 La Cour formule les recommandations suivantes :
 
@@ -925,7 +883,6 @@ La Cour formule les recommandations suivantes :
 \2. harmoniser le traitement des pensions alimentaires et de l’allocation de soutien familial pour le calcul de la prime d’activité, échéance : 2027 (ministère du travail et des solidarités).
 
 <!-- p. 47 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 # Chapitre II
 
@@ -953,7 +910,6 @@ L’un des objectifs des pouvoirs publics au moment de la mise en place de la pr
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 La mise en place de la prime d’activité devait permettre une amélioration du niveau de recours en simplifiant les paramètres d’accès à la prestation : le processus de demande est dématérialisé, les déclarations de ressources sont trimestrialisées et le montant de la prime d’activité est stabilisé sur trois mois, cet « effet figé » étant censé améliorer la situation des bénéficiaires en rendant plus prévisible le revenu disponible du foyer. L’objectif affiché était d’atteindre un niveau de recours de 50 %. La première étude relative à la mise en place de la prime d’activité réalisée en 201753 montre que la montée en charge du dispositif a été plus forte et plus rapide qu’attendue. En décembre 2016, 2,58 millions de foyers bénéficiaient de la prime d’activité, et le taux de recours sur l’année 2016 dépassait 70 % en moyenne par trimestre.
 
@@ -970,7 +926,6 @@ Une nouvelle étude est en cours qui doit permettre de surmonter cette difficult
 [^52]: 52 Domingo P. et Pucci M., 2012, « Le non-recours au revenu de solidarité active et ses motifs », annexe n°1 du rapport du Comité national d’évaluation du RSA. 53 Direction générale de la cohésion sociale, Rapport d’évaluation de la prime d’activité, 2017.
 
 <!-- p. 49 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 UN DISPOSITIF ACCESSIBLE, MAIS QUI NE TOUCHE PAS TOUTES LES PERSONNES ÉLIGIBLES ET QUI GÉNÈRE DES MONTANTS INDUS IMPORTANTS
 
@@ -996,24 +951,21 @@ Les « rendez-vous des droits » ont été mis en place en 2014 et prévoient un
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 L’évaluation réalisée55 montre que la participation effective aux rendez-vous augmente de près d’un tiers la proportion de personnes ouvrant au moins un nouveau droit dans les six mois (8,39 points de plus par rapport à une moyenne de 26,7 %). Cet effet est principalement lié aux prestations « revenu » (RSA et prime d’activité). De fait, le « rendez-vous des droits » augmente de moitié la proportion de demandeurs d’emploi ouvrant un nouveau droit au RSA ou à la prime d’activité (+ 7 points par rapport aux 15 % du groupe de contrôle).
 
 Les données de bilan sur les campagnes des « rendez-vous des droits » réalisées entre 2018 et 2023 attestent par ailleurs de deux réalités paradoxales. La première est le bilan globalement positif de l’exercice en termes d’ouverture de droits, en particulier à la prime d’activité pour les deux exercices sur lesquels la donnée est disponible : environ 10 % des « rendez-vous des droits » permettent l’ouverture d’un droit à la prime d’activité, soit 32 000 droits ouverts en moyenne en 2022 et 2023.
 
-###### Tableau n° 2 : bilan des « rendez-vous des droits » réalisés en 2022 et 2023
-
 <!-- tableau id=p050-t319 pages=50 -->
-Tableau n° 2 : bilan des « rendez-vous des droits » réalisés en 2022 et 2023
+- **Titre** : Tableau n° 2 : bilan des « rendez-vous des droits » réalisés en 2022 et 2023
 
 |  | RDVD | OD | % OD / RDVD | Dont OD PA | Part OD PA / total OD | Part OD PA / total RDVD |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2022 | 329 412 | 82 716 | 25,1 % | 31 504 | 38,1 % | 9,6 % |
 | 2023 | 306 516 | 86 832 | 28,3 % | 32 511 | 37,4 % | 10,6 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données CNAF
+- **Source** : Cour des comptes, d’après données CNAF
+<!-- /tableau -->
 
 La seconde est que, après une montée en puissance forte du dispositif ayant permis à la branche famille de dépasser les objectifs fixés par la COG en 2020 et surtout en 2021, la dynamique s’est essoufflée dans les années suivantes (le nombre de « rendez-vous des droits » est passé de 289 245 en 2018 à 387 344 en 2021 avant de redescendre à 329 412 puis 306 516 en 2022 et 2023 ; il s’est établi à 319 922 en 2024).
 
@@ -1024,7 +976,6 @@ Sur le terrain, l’essoufflement observé dans les données chiffrées se perç
 [^55]: 55 DREES, « Les rendez-vous des droits des CAF : quels effets sur le non-recours ? Enseignements de l’expérimentation des « rendez-vous des droits élargis », Dossiers de la DREES n° 47, janvier 2020, Kim Antunez, Laura Castelle, Etienne Perron-Bailly.
 
 <!-- p. 51 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 UN DISPOSITIF ACCESSIBLE, MAIS QUI NE TOUCHE PAS TOUTES LES PERSONNES ÉLIGIBLES ET QUI GÉNÈRE DES MONTANTS INDUS IMPORTANTS
 
@@ -1048,7 +999,6 @@ Si la réforme de la « solidarité à la source » et l’utilisation des donn�
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 b) Des démarches d’ « aller vers » trop peu développées au sein de la branche famille
 
@@ -1069,7 +1019,6 @@ Les informations demandées dans le cadre d’une première demande concernent p
 [^58]: 58 https://www.ccomptes.fr/fr/publications/la-mise-en-place-de-lexperimentation-territoires-zero-non-recours
 
 <!-- p. 53 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 UN DISPOSITIF ACCESSIBLE, MAIS QUI NE TOUCHE PAS TOUTES LES PERSONNES ÉLIGIBLES ET QUI GÉNÈRE DES MONTANTS INDUS IMPORTANTS
 
@@ -1087,10 +1036,8 @@ La cible fixée par la COG en matière de délai moyen de démarche59 des presta
 
 Toutes prestations confondues, la branche famille atteint les objectifs qu’elle s’est fixée annuellement, sauf pour l’année 2022. Le délai moyen de démarche pour la seule prime d’activité est en revanche supérieur aux objectifs fixés dans la COG (16 jours) et en dégradation ces dernières années. Il a légèrement baissé à 24 jours en 2023 après avoir atteint un point haut à 25,7 jours en 2022 mais demeure supérieur à l’objectif.
 
-###### Tableau n° 3 : indicateurs COG / délais de démarche
-
 <!-- tableau id=p053-t521 pages=53 -->
-Tableau n° 3 : indicateurs COG / délais de démarche
+- **Titre** : Tableau n° 3 : indicateurs COG / délais de démarche
 
 | Indicateurs | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- |
@@ -1108,7 +1055,6 @@ Cour des comptes, d’après données CNAF
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 Les coûts de gestion de la prime d’activité par la CNAF
 
@@ -1129,7 +1075,6 @@ La principale difficulté en matière de gestion du dispositif réside dans la n
 [^60]: 60 Le montant net social (MNS) est, depuis le 1er février 2024, le montant de référence des ressources à déclarer pour bénéficier de la prime d’activité et du RSA. Affiché sur l’ensemble des bulletins de paie et sur les relevés de prestations, le MNS est constitué de l’ensemble des sommes brutes correspondant aux rémunérations et revenus de remplacement versés par les employeurs à leurs salariés (salaires, primes, rémunération des heures supplémentaires, avantages en nature, indemnités de rupture, etc.), diminuées des cotisations et contributions sociales qui leur sont applicables, en application de l’article R.844-1 du code de la sécurité sociale.
 
 <!-- p. 55 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 UN DISPOSITIF ACCESSIBLE, MAIS QUI NE TOUCHE PAS TOUTES LES PERSONNES ÉLIGIBLES ET QUI GÉNÈRE DES MONTANTS INDUS IMPORTANTS
 
@@ -1155,23 +1100,20 @@ Le nombre des indus non frauduleux61 identifiés par les CAF atteint 1,8 million
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 L’ensemble des indus, frauduleux ou non, représentaient en montant 6 % de la prestation versée en 2024 (contre 4,8 % en 2020).
 
-###### Tableau n° 4 : indus de prime d’activité, 2020-2024
-
 <!-- tableau id=p056-t175 pages=56 -->
-Tableau n° 4 : indus de prime d’activité, 2020-2024
+- **Titre** : Tableau n° 4 : indus de prime d’activité, 2020-2024
 
 |  | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- |
 | Nombre d’indus | 1 393 267 | 1 591 851 | 1 684 139 | 1 715 153 | 1 845 847 |
 | Montant des indus | 458 413 784 | 506 696 624 | 553 872 426 | 590 131 773 | 642 699 185 |
 | Montant moyen / indus | 329 € | 318 € | 329 € | 344 € | 348 € |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données CNAF
+- **Source** : Cour des comptes, d’après données CNAF
+<!-- /tableau -->
 
 b) Une part importante d’indus non détectés
 
@@ -1188,7 +1130,6 @@ Le recouvrement des indus à la prime d’activité s’opère, comme pour les a
 [^62]: 62 Le risque résiduel relatif aux données déclaratives est calculé par la CNAF en mobilisant les résultats d’une enquête sur échantillon dite « paiement à bon droit et fraude », qui repose sur un contrôle sur pièces et sur place d’un échantillon représentatif de bénéficiaires de prestations sociales gérées par les CAF, à partir duquel est extrapolé une estimation du risque financier dit résiduel total. L’évolution de cet indicateur, au niveau de l’ensemble des prestations légales, fait l’objet d’un suivi dans le cadre de la certification des comptes de la sécurité sociale au titre des erreurs résiduelles imputables aux données corrigées après contrôle interne. Dans le rapport de certification des comptes du régime général de sécurité sociale de l’exercice 2024, ce motif est l’un des six retenus par la Cour pour constater qu’il ne lui était pas possible d’exprimer une position sur les comptes de la branche famille et de la CNAF. (https://www.ccomptes.fr/sites/default/files/2025-05/20250516-certification-comptes-securite-sociale-2024.pdf)
 
 <!-- p. 57 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 UN DISPOSITIF ACCESSIBLE, MAIS QUI NE TOUCHE PAS TOUTES LES PERSONNES ÉLIGIBLES ET QUI GÉNÈRE DES MONTANTS INDUS IMPORTANTS
 
@@ -1201,7 +1142,7 @@ Les indus recouvrés ont fortement augmenté entre 2020 et 2024 (+ 38 %), repré
 ###### Tableau n° 5 : niveau et taux de recouvrement des indus de prime d’activité,
 
 <!-- tableau id=p057-t278 pages=57 -->
-2020 – 2024
+- **Titre** : 2020 – 2024
 
 |  | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -1212,9 +1153,9 @@ Les indus recouvrés ont fortement augmenté entre 2020 et 2024 (+ 38 %), repré
 | › ∆ N-1 / N |  | 21,1 % | 31,8 % | 12,6 % | 16,2 % |
 | ›› ∆ 2024 / 2020 |  |  |  |  | 108,8 % |
 | › Taux de recouvrement effectif | 74,4 % | 71,8 % | 67,1 % | 66,8 % | 65,1 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données CNAF
+- **Source** : Cour des comptes, d’après données CNAF
+<!-- /tableau -->
 
 Le nombre important d’indus couplé avec l’efficacité des procédures de recouvrement confirme qu’un grand nombre de bénéficiaires a été confronté à cette difficulté, même si c’est pour un montant relativement modeste en moyenne.
 
@@ -1222,7 +1163,6 @@ Le constat de l’ampleur du phénomène a conduit les acteurs du recouvrement a
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 ### III - La réforme de la solidarité à la source, un potentiel levier d’amélioration de la gestion de la prestation
 
@@ -1251,7 +1191,6 @@ Après une phase de préparation ayant duré deux années, qui a permis notammen
 La généralisation du déploiement de la réforme à l’ensemble du territoire national à compter du 1er mars 2025 a été annoncée par la ministre du travail, de la santé, des solidarités et des familles, le 14 février 2025. Elle repose sur le bilan de l’expérimentation qui porte notamment, en application du décret précité, sur l'efficience du dispositif de collecte des données relatives aux revenus des allocataires du RSA et de la prime d'activité auprès du DRM, sur l'efficience de l'instruction des droits par les caisses d'allocations familiales et sur la satisfaction des allocataires concernés.
 
 <!-- p. 59 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 UN DISPOSITIF ACCESSIBLE, MAIS QUI NE TOUCHE PAS TOUTES LES PERSONNES ÉLIGIBLES ET QUI GÉNÈRE DES MONTANTS INDUS IMPORTANTS
 
@@ -1277,7 +1216,6 @@ La mise en œuvre de l’expérimentation s’est accompagnée d’une augmentat
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 Deux études menées par le CAF Lab63 sur l’appropriation de la réforme par les usagers ont mis en évidence la persistance d’incompréhensions concernant le montant net social (MNS), des ressources non préremplies et des dates de paiement, ainsi que d’un besoin d’accompagnement des publics précaires et éloignés du numérique. Ces études ont également permis de souligner la satisfaction générale des usagers quant à la réforme avec un pré-remplissage jugé « simple et rapide ».
 
@@ -1296,7 +1234,6 @@ La première difficulté qui a pu gêner les gestionnaires et perturber la chain
 [^63]: 63 Le CAF Lab est une structure mise en place par la branche famille en 2016 dont l’objet est de soutenir l’innovation et la conception d’une offre de service à la fois plus efficace et mieux adaptée aux besoins des usagers. Centrée sur l’utilisateur, le CAF Lab fait appel à des « méthodes de créativité et de coconstruction. Il favorise des façons de travailler qui mobilisent l'intelligence collective, le collaboratif, l'ouverture sur l'extérieur et l'apprentissage » (présentation du CAF Lab sur le site de la branche famille).
 
 <!-- p. 61 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 UN DISPOSITIF ACCESSIBLE, MAIS QUI NE TOUCHE PAS TOUTES LES PERSONNES ÉLIGIBLES ET QUI GÉNÈRE DES MONTANTS INDUS IMPORTANTS
 
@@ -1306,10 +1243,8 @@ La deuxième difficulté, qui résultait en partie de la première, est la fragi
 
 Enfin la troisième difficulté est la persistance d’un important flux de signalements, légèrement inférieur néanmoins à celui observé pendant la phase expérimentale, mais qui s’est maintenu à un niveau plus élevé qu’attendu, pour un volume de demandes multiplié par 20 avec le passage de 5 à 101 CAF.
 
-###### Tableau n° 6 : déclarations trimestrielles de ressources (DTR) et signalements, mars-juin 2025
-
 <!-- tableau id=p061-t306 pages=61 -->
-Tableau n° 6 : déclarations trimestrielles de ressources (DTR) et signalements, mars-juin 2025
+- **Titre** : Tableau n° 6 : déclarations trimestrielles de ressources (DTR) et signalements, mars-juin 2025
 
 |  | Mars 2025 | Avril 2025 | Mai 2025 | Juin 2025 |
 | --- | --- | --- | --- | --- |
@@ -1318,9 +1253,9 @@ Tableau n° 6 : déclarations trimestrielles de ressources (DTR) et signalements
 | Signalements | 283 772 | 389 666 | 304 067 | 262 007 |
 | ∆ N / N-1 | so | 37,3 % | - 22,0 % | - 13,8 % |
 | Nombre de DTR avec signalement | 5,00 % | 5,40 % | 4,98 % | 4,57 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données CNAF
+- **Source** : Cour des comptes, d’après données CNAF
+<!-- /tableau -->
 
 ###### 3 - Un changement de stratégie en matière de prise en charge des signalements
 
@@ -1328,12 +1263,9 @@ Face à ce flux important de signalements, la stratégie de traitement mise en �
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
-
-###### Tableau n° 7 : signalements acceptés / rejetés, mars à début juin 2025
 
 <!-- tableau id=p062-t136 pages=62 -->
-Tableau n° 7 : signalements acceptés / rejetés, mars à début juin 2025
+- **Titre** : Tableau n° 7 : signalements acceptés / rejetés, mars à début juin 2025
 
 |  | Signalements acceptés | Signalements rejetés | Total |
 | --- | --- | --- | --- |
@@ -1343,9 +1275,9 @@ Tableau n° 7 : signalements acceptés / rejetés, mars à début juin 2025
 | Part relative justifiés / injustifiés | 93 % | 7 % | 100 % |
 | Total | 864 636 | 227 934 | 1 092 570 |
 | Part relative justifiés / injustifiés | 79 % | 21 % | 100 % |
-<!-- /tableau -->
 
-Note de lecture : la différence dans le nombre total de signalements entre les tableaux 5 et 6 tient à une différence de période d’observation. Source : Cour des comptes, d’après données CNAF
+- **Lecture** : la différence dans le nombre total de signalements entre les tableaux 5 et 6 tient à une différence de période d’observation. Source : Cour des comptes, d’après données CNAF
+<!-- /tableau -->
 
 Bien que la phase d’expérimentation ait montré que plus de 85 % des signalements étaient erronés (proportion qui monte à plus de 88 % pour les signalements vérifiés entre mars et juin 2025), le fait que, a contrario, entre 12 % et 15 % des signalements sont justifiés, avec une surreprésentation de certaines catégories de bénéficiaires (les salariés de particuliers employeurs par exemple) rendait impossible l’inversion de la logique de traitement et l’option du rejet systématique des signalements non vérifiés, ce qui reviendrait à pénaliser fortement ces personnes et à les placer dans des situations difficiles. Les bénéficiaires concernés pourraient remettre en cause l’intérêt même de prévoir une procédure de signalement, ce qui nuirait à la confiance dans le dispositif tout entier. Enfin une analyse réalisée par le service étude de la CNAF a chiffré le surcoût résultant de cette pratique. Par rapport à une situation contrefactuelle où l’ensemble des signalements ne seraient pas pris en compte dans le calcul des prestations, l’impact d’une prise en compte intégrale des signalements des allocataires dans le calcul du RSA et de la prime d’activité aurait pour effet un coût annuel supplémentaire relativement limité, soit + 25 M€ (+ 31 M€ pour la prime d’activité compensé par 6 M€ d’économies pour le RSA).
 
@@ -1354,7 +1286,6 @@ Bien que la phase d’expérimentation ait montré que plus de 85 % des signalem
 Le bilan de la généralisation de la solidarité à la source peut à ce stade être considéré comme satisfaisant sur le plan opérationnel en termes de conduite de la réforme. Cette évolution complexe et d’ampleur, qui modernise de manière substantielle les modalités de demande de deux prestations majeures et facilite la vie des usagers, qui vise à sécuriser également la phase de liquidation des droits en limitant fortement le risque d’erreur déclarative et donc à permettre d’assurer le paiement à bon droit des prestations concernées, s’est accomplie sans incident majeur ni inconvénient pour les usagers comme pour les gestionnaires.
 
 <!-- p. 63 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 UN DISPOSITIF ACCESSIBLE, MAIS QUI NE TOUCHE PAS TOUTES LES PERSONNES ÉLIGIBLES ET QUI GÉNÈRE DES MONTANTS INDUS IMPORTANTS
 
@@ -1372,7 +1303,6 @@ Pour ces raisons, l’automatisation de la liquidation et du versement de la pre
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 ###### ___________________ CONCLUSION ET RECOMMANDATIONS __________________
 
@@ -1399,7 +1329,6 @@ La Cour formule la recommandation suivante :
 \3. Mettre en place et systématiser les campagnes de communication ciblées en utilisant l’exploration des données (datamining) et remobiliser les dispositifs du type des rendez-vous des droits ; échéance 2026. (CNAF, CCMSA).
 
 <!-- p. 65 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 # Chapitre III
 
@@ -1419,7 +1348,6 @@ Au sein de la population des travailleurs modestes, la prime d’activité a pou
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 Au total, deux populations sont donc particulièrement ciblées par le dispositif : les travailleurs rémunérés entre 0,5 SMIC et le « point de sortie » de la prestation, c’est-à-dire environ 1,5 SMIC pour une personne seule sans enfants depuis la réforme de 2019, et au sein de ces travailleurs, les familles monoparentales modestes.
 
@@ -1431,40 +1359,35 @@ La prime d’activité constitue un complément de revenus pour un nombre import
 
 Elle bénéficie aussi, de façon plus marginale, à des ménages appartenant aux cinq derniers déciles de niveau de vie et même jusqu’à 3,5 % des ménages du dernier décile. Le fait qu’une petite part des ménages des derniers déciles perçoive la prime s’explique par l’existence de ménages « complexes » au sens de l’INSEE (collocations, familles dont le périmètre excède celui du foyer au regard de la prime d’activité, etc.). Ainsi, par exemple, les jeunes adultes bénéficiaires de la prime d’activité et vivant chez leurs parents, dont le ménage se situe dans les derniers déciles, sont comptabilisés comme appartenant à ce ménage par l’INSEE pour le calcul des déciles de niveau de vie.
 
-###### Tableau n° 8 : part des ménages percevant la prime d’activité en fonction du décile de niveau de vie en 2021
-
 <!-- tableau id=p066-t484 pages=66 -->
-Tableau n° 8 : part des ménages percevant la prime d’activité en fonction du décile de niveau de vie en 2021
+- **Titre** : Tableau n° 8 : part des ménages percevant la prime d’activité en fonction du décile de niveau de vie en 2021
 
 |  | < à D1 | D1 à D2 | D2 à D3 | D3 à D4 | D4 à D5 | D5 à D6 | D6 à D7 | D7 à D8 | D8 à D9 | > à D9 | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des ménages percevant la PA | 26,0 | 29,3 | 30,0 | 28,1 | 21,6 | 15,8 | 9,7 | 7,8 | 5,3 | 3,5 | 17,9 |
-<!-- /tableau -->
 
-Source : Revenus et patrimoine des ménages, INSEE référence, édition 2024
+- **Source** : Revenus et patrimoine des ménages, INSEE référence, édition 2024
+<!-- /tableau -->
 
 La prime d’activité représente entre 2,4 % et 3,2 % du niveau de vie65 des ménages des trois premiers déciles (cf. tableau n° 9 et graphique n° 6). Au sein des troisième, quatrième et cinquième déciles, elle représente plus de 15 % du total des prestations sociales non contributives, devant les allocations logement (cf. graphique n° 7).
 
 [^65]: 65 Le niveau de vie est égal au revenu disponible du ménage divisé par le nombre d’unités de consommation (UC). Il est donc le même pour tous les individus d’un même ménage.
 
 <!-- p. 67 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 DES EFFETS SIGNIFICATIFS SUR LES REVENUS DES MÉNAGES MODESTES MAIS PEU OBSERVABLES SUR L’EMPLOI
 
 67
 
-###### Tableau n° 9 : part de la prime d’activité dans le revenu disponible en fonction du décile de niveau de vie en 2021
-
 <!-- tableau id=p067-t149 pages=67 -->
-Tableau n° 9 : part de la prime d’activité dans le revenu disponible en fonction du décile de niveau de vie en 2021
+- **Titre** : Tableau n° 9 : part de la prime d’activité dans le revenu disponible en fonction du décile de niveau de vie en 2021
 
 |  | < à D1 | D1 à D2 | D2 à D3 | D3 à D4 | D4 à D5 | D5 à D6 | D6 à D7 | D7 à D8 | D8 à D9 | > à D9 | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part de la prime d’activité dans le revenu disponible | 3,2 | 3,2 | 2,4 | 1,5 | 0,8 | 0,5 | 0,3 | 0,2 | 0,1 | 0,0 | 0,7 |
-<!-- /tableau -->
 
-Source : Revenus et patrimoine des ménages, INSEE références, édition 2024
+- **Source** : Revenus et patrimoine des ménages, INSEE références, édition 2024
+<!-- /tableau -->
 
 ###### Graphique n° 6 : composition du niveau de vie en fonction du décile de niveau de vie en 2021
 
@@ -1472,7 +1395,6 @@ Source : Revenus et patrimoine des ménages, INSEE référence, édition 2024 Le
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 ###### Graphique n° 7 : part des prestations sociales dans le niveau de vie selon le niveau de vie en 2021
 
@@ -1481,16 +1403,13 @@ Source : Revenus et patrimoine des ménages, INSEE référence, édition 2024 Le
 La prime d’activité représentait en 2021, d’après les données présentées par la DREES en 2024, 0,7 % du revenu disponible des ménages, 2,3 % pour les personnes modestes et 3 % pour les personnes pauvres. Pour les ménages modestes, sur 1 837 € de revenu disponible après transferts, la prime d’activité représente 42 €, soit 12,5 % des prestations sociales non contributives qu’ils perçoivent avant impôts mais le quart des 159 € de transferts sociaux dont ils bénéficient après impôts. Elle représente 37 € pour les ménages pauvres (ceux dont les revenus sont inférieurs au seuil de 60 % du revenu médian par unité de consommation), soit un peu plus de 10 % des 327 € de transferts sociaux contribuant aux 1 248 € de revenu disponible, et 24 € sur 3 353 € de revenu disponible pour l’ensemble des ménages. La moindre intensité de l’aide constituée par la prime d’activité pour les ménages pauvres par rapport aux ménages modestes (et plus encore aux ménages modestes non pauvres) est liée au fait que les bénéficiaires du seul RSA, qui ne perçoivent pas de prime d’activité car ils n’ont pas de revenu d’activité, sont largement surreprésentés parmi les ménages pauvres.
 
 <!-- p. 69 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 DES EFFETS SIGNIFICATIFS SUR LES REVENUS DES MÉNAGES MODESTES MAIS PEU OBSERVABLES SUR L’EMPLOI
 
 69
 
-###### Tableau n° 10 : montants mensuels moyens des différents transferts sociaux et fiscaux vers les ménages et des revenus avant et après transferts, en 2021, selon la position des ménages dans la distribution du niveau de vie des personnes
-
 <!-- tableau id=p069-t163 pages=69 -->
-Tableau n° 10 : montants mensuels moyens des différents transferts sociaux et fiscaux vers les ménages et des revenus avant et après transferts, en 2021, selon la position des ménages dans la distribution du niveau de vie des personnes
+- **Titre** : Tableau n° 10 : montants mensuels moyens des différents transferts sociaux et fiscaux vers les ménages et des revenus avant et après transferts, en 2021, selon la position des ménages dans la distribution du niveau de vie des personnes
 
 |  |  | Ensemble des ménages | Ensemble des ménages | Modestes | Catégories de ménages › Modestes | Catégories de ménages › Dont pauvres | Catégories de ménages › Dont pauvres | Catégories de ménages | Catégories de ménages › Dont modestes non pauvres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1507,9 +1426,9 @@ Tableau n° 10 : montants mensuels moyens des différents transferts sociaux et 
 | › Indemnité inflation |  |  | 3 |  | 4 |  | 3 |  | 4 |
 | › Impôts directs |  |  | - 589 |  | - 176 |  | - 150 |  | - 191 |
 | › Revenus disponibles (revenus après transferts) |  |  | 3 353 |  | 1 837 |  | 1 248 |  | 2 163 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données DREES, Minima sociaux et de solidarité, 2024 Lecture : en 2021, pour les ménages modestes, la prime d’activité représente en moyenne 42 € par mois.
+- **Source** : Cour des comptes, d’après données DREES, Minima sociaux et de solidarité, 2024 Lecture : en 2021, pour les ménages modestes, la prime d’activité représente en moyenne 42 € par mois.
+<!-- /tableau -->
 
 ###### 2 - Une analyse de cas type qui montre le soutien important représenté par la prime d’activité pour les ménages bénéficiaires
 
@@ -1519,14 +1438,13 @@ Ces valeurs agrégées ne rendent qu’imparfaitement compte de la contribution 
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 Pour les personnes qui la perçoivent en revanche, la prime d’activité peut représenter une fraction significative des revenus disponibles. Une construction de cas types montre que dans les foyers monoparentaux où le niveau de revenus du travail est de 0,5 SMIC, la prime d’activité représente jusqu’à 22,5 % du revenu disponible, soit 379 €. Pour une famille composée de deux adultes vivant avec le même niveau de revenus, soit 0,5 SMIC, le conjoint ne travaillant pas, la prime d’activité représente jusqu’à près de 30 % du revenu disponible quand le foyer n’a pas d’enfants, et elle est comprise entre 420 € et 459 € par mois. Enfin pour les familles biactives, les deux adultes disposant de revenus de 0,5 SMIC, la prime d’activité représente de 9,7 % à 18 % des revenus du foyer.
 
 ###### Tableau n° 11 : analyses de cas types : prime d’activité pour un revenu du travail autour de 0,5 SMIC en fonction de différentes configurations familiales
 
 <!-- tableau id=p070-t310 pages=70 -->
-Personne seule rémunérée à 0,5 SMIC
+- **Titre** : Personne seule rémunérée à 0,5 SMIC
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -1540,7 +1458,7 @@ Personne seule rémunérée à 0,5 SMIC
 <!-- /tableau -->
 
 <!-- tableau id=p070-t455 pages=70 -->
-Couple, bénéficiaire rémunéré à 0,5 SMIC, conjoint sans revenu
+- **Titre** : Couple, bénéficiaire rémunéré à 0,5 SMIC, conjoint sans revenu
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -1559,12 +1477,11 @@ Couple, bénéficiaire rémunéré à 0,5 SMIC, conjoint sans revenu
 | › Autres prestations | 56 € | 221 € | 483 € | 1 069 € |
 | › Revenu disponible | 1 735 € | 1 957 € | 2 256 € | 2 714 € |
 | PA / Revenu disponible | 17,1 % | 18,0 % | 17,3 % | 9,7 % |
+
+- **Source** : Cour des comptes, à partir de l’outil de la DREES, EDIFIS - maquette d’évaluation des dispositifs fiscaux et sociaux sur cas-types, législation au 1er juillet 2024
 <!-- /tableau -->
 
-Source : Cour des comptes, à partir de l’outil de la DREES, EDIFIS - maquette d’évaluation des dispositifs fiscaux et sociaux sur cas-types, législation au 1er juillet 2024
-
 <!-- p. 71 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 DES EFFETS SIGNIFICATIFS SUR LES REVENUS DES MÉNAGES MODESTES MAIS PEU OBSERVABLES SUR L’EMPLOI
 
@@ -1584,12 +1501,9 @@ Ces foyers monoparentaux perçoivent des montants de prime d’activité plus é
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
-
-###### Tableau n° 12 : montant moyen de prime d’activité en fonction de la situation familiale en décembre 2023
 
 <!-- tableau id=p072-t151 pages=72 -->
-Tableau n° 12 : montant moyen de prime d’activité en fonction de la situation familiale en décembre 2023
+- **Titre** : Tableau n° 12 : montant moyen de prime d’activité en fonction de la situation familiale en décembre 2023
 
 |  | Situation familiale | Part des bénéficiaires | Montant moyen de prime d’activité en euros |
 | --- | --- | --- | --- |
@@ -1602,16 +1516,14 @@ Tableau n° 12 : montant moyen de prime d’activité en fonction de la situatio
 | En couple | En couple avec un enfant | 6 % | 229,49 |
 | En couple | En couple avec deux enfants | 6 % | 246,68 |
 | En couple | En couple avec trois enfants | 3 % | 244,39 |
-<!-- /tableau -->
 
-Source : CNAF, Allstat FR6 au titre du mois décembre 2023
+- **Source** : CNAF, Allstat FR6 au titre du mois décembre 2023
+<!-- /tableau -->
 
 Les montants moyens de prime versés sont plus faibles pour une personne seule et pour les couples sans enfants, et sont comparables dès lors que le ménage accueille un ou plusieurs enfants quel que soit leur nombre.
 
-###### Tableau n° 13 : répartition des montants de prime d’activité par foyer allocataire (régime général uniquement)
-
 <!-- tableau id=p072-t441 pages=72 -->
-Tableau n° 13 : répartition des montants de prime d’activité par foyer allocataire (régime général uniquement)
+- **Titre** : Tableau n° 13 : répartition des montants de prime d’activité par foyer allocataire (régime général uniquement)
 
 | Montants mensuels versables | Familles monoparentales | % | Ensemble des foyers | % |
 | --- | --- | --- | --- | --- |
@@ -1623,14 +1535,13 @@ Tableau n° 13 : répartition des montants de prime d’activité par foyer allo
 | Entre 500 et 999 € | 50 305 | 5 % | 125 180 | 3 % |
 | 1000 € ou plus | 20 | 0 % | 137 | 0 % |
 | Ensemble | 950 791 | 100 % | 4 544 782 | 100 % |
-<!-- /tableau -->
 
-Source : CNAF, Allstat FR6 au titre du mois de décembre 2023
+- **Source** : CNAF, Allstat FR6 au titre du mois de décembre 2023
+<!-- /tableau -->
 
 Cet écart de 68 € évoqué ci-dessus entre le montant moyen perçu par les familles monoparentales et le montant moyen calculé sur l’ensemble des bénéficiaires s’explique d’abord par les caractéristiques de la prestation et notamment le fait que le montant forfaitaire est majoré en présence d’enfants et le cas échéant, pour isolement (cf. chapitre I).
 
 <!-- p. 73 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 DES EFFETS SIGNIFICATIFS SUR LES REVENUS DES MÉNAGES MODESTES MAIS PEU OBSERVABLES SUR L’EMPLOI
 
@@ -1638,10 +1549,8 @@ DES EFFETS SIGNIFICATIFS SUR LES REVENUS DES MÉNAGES MODESTES MAIS PEU OBSERVAB
 
 Par ailleurs, pour rappel le barème de la prime d’activité est favorable aux familles monoparentales jusqu’au premier enfant : ainsi, hors dispositif de majoration pour isolement, la majoration du montant forfaitaire pour le premier enfant est plus élevée pour les parents seuls (+ 316,61 €) que pour les couples (+ 189,96 €) (cf. première partie, tableau n° 14). La majoration est ensuite, à partir du deuxième enfant, équivalente pour les foyers monoparentaux et les couples.
 
-###### Tableau n° 14 : montant forfaitaire en fonction de la situation familiale, selon le barème en vigueur au 1er avril 2025 (hors dispositif de majoration pour isolement)
-
 <!-- tableau id=p073-t244 pages=73 -->
-Tableau n° 14 : montant forfaitaire en fonction de la situation familiale, selon le barème en vigueur au 1er avril 2025 (hors dispositif de majoration pour isolement)
+- **Titre** : Tableau n° 14 : montant forfaitaire en fonction de la situation familiale, selon le barème en vigueur au 1er avril 2025 (hors dispositif de majoration pour isolement)
 
 |  | Personne célibataire | Couple |
 | --- | --- | --- |
@@ -1649,9 +1558,9 @@ Tableau n° 14 : montant forfaitaire en fonction de la situation familiale, selo
 | › Un enfant | 949,82 € | 1139,78 € |
 | › Deux enfants | 1139,78 € | 1329,74 € |
 | › Trois enfants | 1369,79 € | 1556,58 € |
-<!-- /tableau -->
 
-Source : CNAF
+- **Source** : CNAF
+<!-- /tableau -->
 
 Le fait que le montant moyen de prime d’activité des familles monoparentales soit plus élevé que celui de l’ensemble des bénéficiaires reflète dans une large mesure les caractéristiques socio-économiques de ces dernières. Ainsi, les familles monoparentales bénéficiaires de la prime d’activité sont surreprésentées dans les tranches de revenus qui bénéficient d’un bonus à taux plein : selon le rapport d’évaluation de la réforme de 2019, 51 % des familles monoparentales bénéficiaires de la prime d’activité avaient des revenus professionnels supérieurs à 1 250 €, contre 39 % pour l’ensemble des bénéficiaires en mars 2019. La quasi-totalité (90 %) des familles monoparentales bénéficiaires de la prime d’activité percevait un bonus et avait donc des revenus supérieurs à 0,5 SMIC.
 
@@ -1661,7 +1570,6 @@ Si le système socio-fiscal dans sa globalité (constitué de l’ensemble des p
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 ###### Graphique n° 8 : montant de prime d’activité selon le salaire brut
 
@@ -1676,7 +1584,6 @@ Une autre approche permettant d’évaluer l’atteinte de l’objectif de souti
 [^68]: 68 Muriel Pucci, blog de l’OFCE, 20 février 2024, « Près de la moitié des travailleurs proches du SMIC ne touchent pas la prime d’activité ».
 
 <!-- p. 75 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 DES EFFETS SIGNIFICATIFS SUR LES REVENUS DES MÉNAGES MODESTES MAIS PEU OBSERVABLES SUR L’EMPLOI
 
@@ -1696,10 +1603,8 @@ Plusieurs indicateurs normalisés ont été définis par Eurostat au début des 
 
 La DREES mesure la contribution des différents transferts fiscaux et sociaux à la réduction du taux de pauvreté et de l’intensité de la pauvreté. D’après ces travaux, en 2021, la prime d’activité a permis de réduire le taux de pauvreté de 1,3 points et l’intensité de la pauvreté de 0,5 points (cf. tableau n°15). Ces estimations ont été réalisées toutes choses égales par ailleurs, c’est-à-dire sans tenir compte des changements de comportement induits par le dispositif.
 
-###### Tableau n° 15 : effet de chaque étape de la redistribution sur le taux et l’intensité de la pauvreté en 2021
-
 <!-- tableau id=p075-t492 pages=75 -->
-Tableau n° 15 : effet de chaque étape de la redistribution sur le taux et l’intensité de la pauvreté en 2021
+- **Titre** : Tableau n° 15 : effet de chaque étape de la redistribution sur le taux et l’intensité de la pauvreté en 2021
 
 |  | Taux de pauvreté › Niveau (en %) | Taux de pauvreté › Effet en niveau (en points) | Intensité de la pauvreté › Niveau (en %) | Intensité de la pauvreté › Effet en niveau (en points) |
 | --- | --- | --- | --- | --- |
@@ -1712,20 +1617,17 @@ Tableau n° 15 : effet de chaque étape de la redistribution sur le taux et l’
 | Prime d’activité | 14,5 | - 1,3 | 20,2 | - 0,5 |
 | Indemnité inflation | 14,5 | 0,0 | 20,2 | 0,0 |
 | Revenu disponible | 14,5 | - 6,9 | 20,2 | - 18,4 |
-<!-- /tableau -->
 
-Source : DREES, Minima sociaux et prestations de solidarité, 2024, tableau 1 de la fiche 3 portant sur les effets des transferts sociaux et fiscaux sur la réduction de la pauvreté monétaire
+- **Source** : DREES, Minima sociaux et prestations de solidarité, 2024, tableau 1 de la fiche 3 portant sur les effets des transferts sociaux et fiscaux sur la réduction de la pauvreté monétaire
+<!-- /tableau -->
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 36 % des personnes bénéficiant de la prime d’activité vivent sous le seuil de pauvreté monétaire, soit plus de deux fois plus que l’ensemble de la population, mais l’intensité de la pauvreté monétaire de ces bénéficiaires est inférieure à celle qui est observée parmi les personnes en situation de pauvreté et bénéficiant d’un minima social ou parmi les personnes pauvres en population générale.
 
-###### Tableau n° 16 : pauvreté monétaire et part des personnes modestes non pauvres, selon la prestation perçue, en 2018
-
 <!-- tableau id=p076-t222 pages=76 -->
-Tableau n° 16 : pauvreté monétaire et part des personnes modestes non pauvres, selon la prestation perçue, en 2018
+- **Titre** : Tableau n° 16 : pauvreté monétaire et part des personnes modestes non pauvres, selon la prestation perçue, en 2018
 
 |  | Taux de pauvreté monétaire › France métropolitaine, en 2018 | Intensité de la pauvreté monétaire › France métropolitaine, en 2018 | Part de modestes non pauvres › France métropolitaine, en 2018 |
 | --- | --- | --- | --- |
@@ -1737,25 +1639,22 @@ Tableau n° 16 : pauvreté monétaire et part des personnes modestes non pauvres
 | Prime d’activité | 36 | 16 | 45 |
 | Ensemble des revenus minima garantis | 47 | 22 | 37 |
 | Ensemble de la population | 15 | 20 | 25 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données DREES, minima sociaux et prestations de solidarité, 2024 Lecture : 75 % des personnes appartenant à un ménage bénéficiaire du RSA fin 2017 en France (hors Mayotte) sont pauvres en 2018. L’intensité de leur pauvreté est de 26 %. 18 % des personnes appartenant à un ménage bénéficiaire du RSA fin 2017 sont des personnes modestes non pauvres, c’est-à-dire qu’elles ont un niveau de vie supérieur au seuil de pauvreté, mais inférieur au quatrième décile de niveau de vie.
+- **Source** : Cour des comptes, d’après données DREES, minima sociaux et prestations de solidarité, 2024 Lecture : 75 % des personnes appartenant à un ménage bénéficiaire du RSA fin 2017 en France (hors Mayotte) sont pauvres en 2018. L’intensité de leur pauvreté est de 26 %. 18 % des personnes appartenant à un ménage bénéficiaire du RSA fin 2017 sont des personnes modestes non pauvres, c’est-à-dire qu’elles ont un niveau de vie supérieur au seuil de pauvreté, mais inférieur au quatrième décile de niveau de vie.
+<!-- /tableau -->
 
 Enfin la mesure de la pauvreté en condition de vie des bénéficiaires de la prime d’activité révèle par ailleurs un niveau de privation des biens essentiels supérieur à ce que révèle le seul taux de pauvreté monétaire de ces mêmes profils (46 % contre 34 %)69. 25 % des bénéficiaires de la prime d’activité sont pauvres en condition de vie sans être pauvres monétairement, un des plus forts taux observés parmi l’ensemble des bénéficiaires de minima garantis. Ce constat suggère que ces profils sont plus soumis à des difficultés ou des privations qui ne sont pas mesurées et restitués par le critère de pauvreté monétaire.
 
 [^69]: 69 Les revenus minima garantis sont les minima sociaux (RSA, ASS, AAH et minimum vieillesse) et la prime d’activité. Les statistiques permettant d’établir le niveau de pauvreté en condition de vie portent sur les seuls bénéficiaires de revenus minima garantis, c’est-à-dire les allocataires et, dans le cas du RSA et de la prime d’activité, leur éventuel conjoint. Les autres personnes du ménage ne sont pas prises en compte : en effet, la mesure de la pauvreté en conditions de vie est individuelle et seuls les individus bénéficiaires sont interrogés dans l’enquête auprès des bénéficiaires de minima sociaux (BMS). Pour l’ensemble de la population, le champ est limité aux seuls individus de 16 ans ou plus : cet élément, ainsi que le recours à l’enquête statistique sur les ressources et les conditions de vie (SRCV) plutôt qu’à l’enquête Revenus fiscaux et sociaux (ERFS), explique l’écart par rapport au taux de pauvreté monétaire de l’ensemble de la population calculé par ailleurs (15 %). La pauvreté en condition de vie tente de décrire le phénomène à travers les privations et difficultés ressentis par les ménages. Vingt-sept difficultés sont recensées, et la pauvreté en condition de vie caractérise conventionnellement la situation dans laquelle huit carences ou difficultés sont recensées.
 
 <!-- p. 77 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 DES EFFETS SIGNIFICATIFS SUR LES REVENUS DES MÉNAGES MODESTES MAIS PEU OBSERVABLES SUR L’EMPLOI
 
 77
 
-###### Tableau n° 17 : pauvreté monétaire et en condition de vie des bénéficiaires selon la prestation perçue, en 2018
-
 <!-- tableau id=p077-t149 pages=77 -->
-Tableau n° 17 : pauvreté monétaire et en condition de vie des bénéficiaires selon la prestation perçue, en 2018
+- **Titre** : Tableau n° 17 : pauvreté monétaire et en condition de vie des bénéficiaires selon la prestation perçue, en 2018
 
 |  | Pauvreté monétaire | Pauvreté en conditions de vie | Pauvreté monétaire et en conditions de vie | Pauvreté monétaire seule | Pauvreté en conditions de vie seule |
 | --- | --- | --- | --- | --- | --- |
@@ -1767,9 +1666,9 @@ Tableau n° 17 : pauvreté monétaire et en condition de vie des bénéficiaires
 | Prime d’activité | 34 | 46 | 20 | 13 | 25 |
 | Ensemble des revenus minima garantis | 47 | 53 | 31 | 16 | 22 |
 | Ensemble de la population | 13 | 11 | 5 | 8 | 6 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données DREES, Minima sociaux et prestations de solidarité, 2024 (données DREES, BMS 2018 ; INSEE, SRCV 2019 portant sur les revenus 2018 Lecture : 46 % des bénéficiaires de la prime d’activité fin 2017 sont pauvres en conditions de vie en 2018.
+- **Source** : Cour des comptes, d’après données DREES, Minima sociaux et prestations de solidarité, 2024 (données DREES, BMS 2018 ; INSEE, SRCV 2019 portant sur les revenus 2018 Lecture : 46 % des bénéficiaires de la prime d’activité fin 2017 sont pauvres en conditions de vie en 2018.
+<!-- /tableau -->
 
 ###### 2 - La réforme de 2019 a eu un impact significatif sur la réduction du taux de pauvreté
 
@@ -1779,28 +1678,23 @@ Cet impact de la réforme sur la réduction de la pauvreté monétaire est d’a
 
 La réforme a diminué moins fortement le taux de pauvreté des personnes seules ou des couples sans enfant (- 0,2 point).
 
-###### Tableau n° 18 : impact de la réforme sur le taux de pauvreté selon la configuration familiale du ménage
-
 <!-- tableau id=p077-t656 pages=77 -->
-Tableau n° 18 : impact de la réforme sur le taux de pauvreté selon la configuration familiale du ménage
+- **Titre** : Tableau n° 18 : impact de la réforme sur le taux de pauvreté selon la configuration familiale du ménage
 
 | Célibataires sans enfant | Couples sans enfant | Célibataires avec enfant(s) | Couples avec enfants(s) | Ensemble |
 | --- | --- | --- | --- | --- |
 | - 0,2 | - 0,2 | - 1,7 | - 1,0 | - 0,6 |
-<!-- /tableau -->
 
-Lecture : la réforme du bonus de la prime d’activité a fait baisser le taux de pauvreté de 0,2 point pour les célibataires sans enfants. Source : DREES, d’après INSEE / ERFS 2017 (actualisé en 2019) ; DREES, Études et Résultats, mars 2022, n° 1225, La revalorisation du bonus individuel en 2019 a fortement élargi le champ des bénéficiaires de la prime d’activité
+- **Lecture** : la réforme du bonus de la prime d’activité a fait baisser le taux de pauvreté de 0,2 point pour les célibataires sans enfants. Source : DREES, d’après INSEE / ERFS 2017 (actualisé en 2019) ; DREES, Études et Résultats, mars 2022, n° 1225, La revalorisation du bonus individuel en 2019 a fortement élargi le champ des bénéficiaires de la prime d’activité
+<!-- /tableau -->
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 Si la prime d’activité a contribué à éloigner de la situation de pauvreté monétaire toutes les personnes travaillant à temps plein au SMIC, y compris au sein des familles monoparentales, cette contribution diminue à partir du deuxième enfant et devient nulle au troisième enfant. Le revenu disponible de ces ménages continue néanmoins à progresser grâce aux autres prestations sociales (de soutien familial et d’aide au logement). À nouveau, les familles de plus de deux enfants bénéficient d’un soutien au revenu, mais pas d’une incitation à travailler, ce qui est contre-intuitif au regard des freins à l’activité qu’elles connaissent.
 
-###### Tableau n° 19 : montant mensuel des prestations sociales, de l’impôt sur le revenu, du revenu disponible et du niveau de vie d’un foyer monoparental ayant un revenu d’activité net égal à un SMIC net à temps plein, selon sa composition familiale
-
 <!-- tableau id=p078-t262 pages=78 -->
-Tableau n° 19 : montant mensuel des prestations sociales, de l’impôt sur le revenu, du revenu disponible et du niveau de vie d’un foyer monoparental ayant un revenu d’activité net égal à un SMIC net à temps plein, selon sa composition familiale
+- **Titre** : Tableau n° 19 : montant mensuel des prestations sociales, de l’impôt sur le revenu, du revenu disponible et du niveau de vie d’un foyer monoparental ayant un revenu d’activité net égal à un SMIC net à temps plein, selon sa composition familiale
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -1817,9 +1711,9 @@ Tableau n° 19 : montant mensuel des prestations sociales, de l’impôt sur le 
 | Niveau de vie | 1 621 | 1 616 | 1 536 | 1 608 |
 | Niveau de vie/seuil de pauvreté (en %) | 127 | 127 | 120 | 126 |
 | Revenu d’activité net | 1 399 | 1 399 | 1 399 | 1 399 |
-<!-- /tableau -->
 
-Source : DREES, Minima sociaux et prestations de solidarité, 2024
+- **Source** : DREES, Minima sociaux et prestations de solidarité, 2024
+<!-- /tableau -->
 
 ###### 3 - Une revalorisation de la prime d’activité qui a été plus efficace pour lutter contre la pauvreté que ne l’aurait été une hausse du SMIC d’un montant équivalent
 
@@ -1828,7 +1722,6 @@ Le groupe d’experts sur le SMIC70 a montré dans son rapport du 1er décembre 
 [^70]: 70 Le groupe d'experts sur le SMIC, prévu par l’article 24 de la loi n° 2008-1258 du 3 décembre 2008 en faveur des revenus du travail et installé par le décret n° 2009-552 du 19 mai 2009, a pour mission de se prononcer chaque année sur l'évolution du SMIC. Il est composé de cinq personnalités choisies à raison de leur compétence et de leur expérience dans le domaine économique et social et nommées par arrêté du Premier ministre sur proposition des ministres chargés du travail, de l'emploi et de l'économie.
 
 <!-- p. 79 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 DES EFFETS SIGNIFICATIFS SUR LES REVENUS DES MÉNAGES MODESTES MAIS PEU OBSERVABLES SUR L’EMPLOI
 
@@ -1858,7 +1751,6 @@ Cette seconde partie porte sur les impacts de la prime d’activité sur l’emp
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 #### A - Un gain au travail positif dans la grande majorité des cas
 
@@ -1877,7 +1769,6 @@ Source : maquette Edifis (DREES) au 1er juillet 2024 Lecture : principaux param�
 [^71]: 71 Audition de Fabrice Lenglart, rapporteur général à la réforme du revenu universel d'activité (RUA), au Sénat le 5 janvier 2022. 72 Communes d’Île-de-France hors agglomération parisienne et villes nouvelles, agglomérations de 100 000 habitants ou plus, villes nouvelles de province, Corse et DROM, y compris Mayotte.
 
 <!-- p. 81 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 DES EFFETS SIGNIFICATIFS SUR LES REVENUS DES MÉNAGES MODESTES MAIS PEU OBSERVABLES SUR L’EMPLOI
 
@@ -1893,7 +1784,6 @@ Les « droits connexes » sont des aides sociales complémentaires venant s’aj
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 L’étude sur les droits connexes et aides sociales locales menée par Denis Anne et Yannick
 
@@ -1914,7 +1804,6 @@ Note de lecture : pour un adulte célibataire sans enfant percevant un salaire n
 [^73]: 73 Droits connexes et aides sociales locales : un nouvel état des lieux, mai 2021 ; étude réalisée sur la base du simulateur EQUINOXE.
 
 <!-- p. 83 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 DES EFFETS SIGNIFICATIFS SUR LES REVENUS DES MÉNAGES MODESTES MAIS PEU OBSERVABLES SUR L’EMPLOI
 
@@ -1932,7 +1821,6 @@ Rétablir l’incitation au travail pour les bénéficiaires de l’AAH et de la
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 ###### Graphique n° 12 : progression du revenu disponible avec celle des revenus du travail : cas d’une personne célibataire sans enfants locataire en zone 2 et bénéficiaire de l’AAH
 
@@ -1949,7 +1837,6 @@ En conséquence, l’augmentation du nombre d’enfants ne se traduit pas mécan
 [^75]: 75 Muriel Pucci, blog de l’OFCE, 20 février 2024, « Près de la moitié des travailleurs proches du SMIC ne touchent pas la prime d’activité ». 76 Il est pris ici l’hypothèse que le conjoint est rémunéré à hauteur d’un SMIC temps plein.
 
 <!-- p. 85 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 DES EFFETS SIGNIFICATIFS SUR LES REVENUS DES MÉNAGES MODESTES MAIS PEU OBSERVABLES SUR L’EMPLOI
 
@@ -1967,7 +1854,6 @@ Ceci s’explique par le fait que les revenus de remplacement sont intégralemen
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 #### B - Une évaluation empirique qui ne permet pas de mettre en évidence d’effets sur l’emploi
 
@@ -1992,7 +1878,6 @@ L’une des études disponibles81 concluait à un effet négatif de la prime pou
 [^78]: 78 Le Earned Income Tax Credit (EITC) a été mis en place aux États-Unis en 1975 pour soutenir les travailleurs à faibles revenus ; le Working Families’ Tax Credit (WFTC) a été introduit en 1999 au Royaume-Uni et a été depuis lors fondu dans l’Universal Credit. 79 Kleven, H. (2024). The EITC and the extensive margin : A reappraisal. Journal of Public Economics, 236, p. 105135. 80 Chetty, R. et Saez, E. (2008). Information and Behavioral Responses to Taxation : Evidence from an Experiment with EITC Clients at H&R Block. UC-Berkeley mimeo ; Chetty, R. et Saez, E. (2013). Teaching the tax code : Earnings responses to an experiment with eitc recipients. American Economic Journal : Applied Economics, 5(1), p. 1–31. 81 Stancanelli, E. G. (2008). Evaluating the impact of the French tax credit on the employment rate of women. Journal of Public Economics, 92(10-11), p. 2036–2047. 82 Vermare, S., Junod-Mesqui, B., Cochard, M., et Arnaud, F. (2008). Les effets incitatifs de la prime pour l’emploi : une évaluation difficile. Économie et Statistique, 412, p. 57–80.
 
 <!-- p. 87 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 DES EFFETS SIGNIFICATIFS SUR LES REVENUS DES MÉNAGES MODESTES MAIS PEU OBSERVABLES SUR L’EMPLOI
 
@@ -2028,7 +1913,6 @@ Les résultats de la première approche ne montrent aucun effet significatif sur
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 La seconde approche, plus robuste au plan méthodologique, montre que si la réforme induit une hausse significative du montant mensuel de prime d’activité perçue (de l’ordre de 15 à 20 € par mois), elle n’a en revanche eu aucun effet significatif sur l’emploi. Cette absence d’impact est confirmée dans les différentes sous-populations analysées : les effets observés sur l’emploi demeurent non significatifs tant pour les hommes que pour les femmes, quels que soient le statut marital et le nombre d’enfants. Cette absence d’impact observable est constatée y compris chez les célibataires sans enfant, population théoriquement la plus simple à analyser et potentiellement la plus réactive aux incitations.
 
@@ -2045,7 +1929,6 @@ L’IPP formule deux hypothèses fondées sur les caractéristiques de la réfor
 Il est en revanche difficile d’attribuer au manque de publicité autour de la réforme l’absence d’effet de celle-ci sur les comportements individuels. Si cette explication a pu être mise en avant dans la littérature économique pour expliquer les moindres effets de réformes de dispositifs comparables à la prime d’activité, elle est en revanche moins plausible dans le contexte français, la réforme de 2019 ayant bénéficié d’une communication gouvernementale d’ampleur.
 
 <!-- p. 89 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 DES EFFETS SIGNIFICATIFS SUR LES REVENUS DES MÉNAGES MODESTES MAIS PEU OBSERVABLES SUR L’EMPLOI
 
@@ -2077,7 +1960,6 @@ Près des trois quarts des sondés (70 %) estiment que le montant de prime d’a
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 Parmi les personnes estimant que le montant de prestation a fluctué depuis qu’ils en sont bénéficiaires, plus du tiers (38 %) n’a pas compris les raisons de ces variations. L’ancienneté dans la prime d’activité améliore cependant la compréhension de celle-ci et la capacité des bénéficiaires à en comprendre les fluctuations de montants : les sondés bénéficiaires du dispositif depuis 2022 ou avant sont 64 % à avoir compris les raisons des fluctuations de leur prime, contre seulement 46 % des personnes bénéficiaires depuis 2024.
 
@@ -2096,7 +1978,6 @@ Ces résultats suggèrent que l’opacité du dispositif de la prime d’activit
 Enfin, la Cour a interrogé les sondés sur la question de savoir s’ils tenaient compte de la prime d’activité dans leur comportement d’emploi. À la question de savoir si la prime d’activité avait incité les bénéficiaires à modifier leur comportement d’offre de travail, à la hausse ou à la baisse, plus des trois quarts des répondants (77 %) ont indiqué que la prestation n’avait pas eu d’impact. Seuls 14 % des sondés estiment que la prime d’activité les a conduits à augmenter leur temps de travail ou à reprendre un emploi.
 
 <!-- p. 91 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 DES EFFETS SIGNIFICATIFS SUR LES REVENUS DES MÉNAGES MODESTES MAIS PEU OBSERVABLES SUR L’EMPLOI
 
@@ -2114,7 +1995,6 @@ Source : Cour des comptes
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 Au total, ces résultats suggèrent que les incitations financières procurées par la prime d’activité sont modestes du point de vue des bénéficiaires. Sans qu’il soit possible d’établir un lien de causalité clair, il est néanmoins probable que le manque de clarté de la prime, qui se traduit notamment par la difficulté pour les bénéficiaires à anticiper les montants à percevoir ou à en comprendre leurs évolutions ex post, en soit responsable.
 
@@ -2133,7 +2013,6 @@ L’étude de l’IPP n’identifie pas d’effet observable sur l’emploi de l
 Une approche radicale pour accroître la simplicité de la prime d’activité consisterait à transformer la prestation en un dispositif purement individualisé, à la manière du dispositif suédois d’incitation à l’emploi : toute personne travaillant jusqu’à un certain niveau de revenu mensuel recevrait un complément indépendant de la composition du ménage et des autres prestations perçues. La Cour estime qu’une telle évolution n’est pas souhaitable dans la mesure où il est établi que le caractère familialisé du dispositif permet de soutenir plus efficacement les revenus des ménages modestes et de mieux lutter contre la pauvreté. Le progrès possible pour atteindre l’un des deux objectifs voulus par le législateur s’effectuerait ainsi aux dépens du second.
 
 <!-- p. 93 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 DES EFFETS SIGNIFICATIFS SUR LES REVENUS DES MÉNAGES MODESTES MAIS PEU OBSERVABLES SUR L’EMPLOI
 
@@ -2159,7 +2038,6 @@ Quelle que soit l’option retenue, une attention particulière devrait être po
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 ###### __________________ CONCLUSION ET RECOMMANDATIONS __________________
 
@@ -2182,7 +2060,6 @@ Compte tenu de ces constats, la Cour formule trois recommandations pour augmente
 Elle recommande, en premier lieu, de mieux communiquer sur l’existence des simulateurs mis en place par la CNAF et les caisses de la mutualité sociale agricole ainsi que sur celui du site Mes droits sociaux, pour accroître la clarté du dispositif pour le grand public.
 
 <!-- p. 95 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 DES EFFETS SIGNIFICATIFS SUR LES REVENUS DES MÉNAGES MODESTES MAIS PEU OBSERVABLES SUR L’EMPLOI
 
@@ -2203,21 +2080,18 @@ La Cour formule les recommandations suivantes :
 \6. renforcer les incitations à l’emploi dès le premier euro de revenu du travail ; échéance : 2027. (ministère du travail et des solidarités, CNAF, CCMSA).
 
 <!-- p. 97 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 ## Liste des abréviations
 
 AAH ................. Allocation adulte handicapé ARE .................. Allocation de retour à l’emploi ASF .................. Allocation de soutien familial ASU .................. Allocation sociale unique BMS ................. Enquête auprès des bénéficiaires de minima sociaux CAF .................. Caisse d’allocation familiale CCMSA ............ Caisse centrale de la mutualité sociale agricole CNAF ............... Caisse nationale des allocations familiales CNAV .............. Caisse nationale de l’assurance vieillesse COG ................. Convention d’objectifs et de gestion DGCS ............... Direction générale de la cohésion sociale DARES ............. Direction de l'animation de la recherche, des études et des statistiques DREES ............. Direction de la recherche, des études, de l'évaluation et des statistiques DRM ................. Dispositif de ressources mensuelles DSN .................. Déclaration sociale nominative DSS .................. Direction de la sécurité sociale DTR .................. Déclaration trimestrielle de ressources EITC ................. Earned income tax credit (crédit d'impôt pour le revenu gagné) ERFS ................ Enquête revenus fiscaux et sociaux ETP ................... Équivalent temps plein HCFEA ............. Haut conseil de la famille, de l’enfance et de l’âge IGAS ................ Inspection générale des affaires sociales INSEE .............. Institut national de la statistique et des études économiques IPP .................... Institut des politiques publiques IWB .................. In-work benefits (dispositifs de compléments de revenus pour les travailleurs pauvres) MiDAS ............. Base de données Minima sociaux, droits d’assurance chômage et parcours salariés MNF ................. Montant net fiscal MNS ................. Montant net social MSA ................. Mutualité sociale agricole OCDE ............... Organisation de coopération et de développement économiques PASRAU .......... Prélèvement à la source pour les revenus autres PPE ................... Prime pour l’emploi RMI .................. Revenu minimum d’insertion RSA .................. Revenu de solidarité active RUA ................. Revenu universel d’activité SMIC ................ Salaire minimum interprofessionnel de croissance SRCV  .............. Enquête statistique sur les ressources et les conditions de vie URSSAF ........... Union de recouvrement des cotisations de sécurité sociale et d'allocations familiales. WFTC ............... Working families’ tax credit (crédit d’impôt pour les familles qui travaillent)
 
 <!-- p. 98 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 ## Annexes
 
 Annexe n° 1 : liste des membres du comité d’accompagnement ................................................ 99 Annexe n° 2 : exemples de calculs de prime d’activité selon trois cas types, au 1er avril 2025 ........ 100 Annexe n° 3 : les coûts de gestion de la prime d’activité .......................................................... 101 Annexe n° 4 : les indus de prime d’activité ............................................................................... 104 Annexe n° 5 : parangonnage dans sept pays de l’OCDE .......................................................... 109
 
 <!-- p. 99 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 ANNEXES
 
@@ -2251,7 +2125,6 @@ CEPR.
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 ##### Annexe n° 2 : exemples de calculs de prime d’activité selon trois cas types, au 1er avril 202587
 
@@ -2290,7 +2163,6 @@ Les ressources (275,99 €) sont inférieures au montant forfaitaire (633,21 €
 [^87]: 87 La prime n’est versée que si son montant est au moins égal à 15 €.
 
 <!-- p. 101 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 ANNEXES
 
@@ -2316,7 +2188,6 @@ En utilisant la méthode ABC88, la CNAF réalise une estimation des ETP mobilis�
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 Appliqué à la masse salariale globale de la branche famille en 2023, soit 1 999,8 M€, ce ratio permet une valorisation des coûts de gestion de la prime d’activité pour la CNAF à 272 M€, soit un coût par dossier de 60 €. Cette évaluation ne prend pas en compte les coûts de structure, et peut être considérée comme un minorant. Appliqué à l’ensemble des coûts de gestion de la CNAF (soit 3 Md€), le même ratio permet une valorisation des coûts de gestion à 408 M€. Les frais de gestion de la prime d’activité seraient compris entre 272 M€ et 408 M€.
 
@@ -2331,7 +2202,6 @@ Au final, la part des coûts de fonctionnement prise en charge annoncée dans le
 [^89]: 89 Il s’agit d’une évaluation des coûts remontés par chaque caisse hors Mayotte et la Lozère. Le coût complet prend en compte le coût des moyens humains, des locaux et de tous les processus (y compris les processus supports et pilotage) mais aussi les coûts nationaux. Le coût direct, quant à lui, englobe uniquement le coût des moyens humains des processus métiers pour l’accueil physique, la liquidation, la vérification et les contrôles sur pièces et sur place, mais aussi la gestion de la fraude et des recouvrements (hors activités mutualisées). 90 Ces chiffres correspondent à une estimation issue d’une extrapolation nationale à partir des dépenses de gestion déclarées par les neuf départements de l’échantillon étudié par la Cour (Allier, Aude, Bas-Rhin, Gironde, Ille-et-Vilaine, Pas-de-Calais, Seine-Saint-Denis, Martinique et La Réunion). 91 Cour des comptes, Le revenu de solidarité active, 2022.
 
 <!-- p. 103 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 ANNEXES
 
@@ -2343,17 +2213,15 @@ La CCMSA évalue les effectifs alloués à la prime d’activité directement gr
 
 La mission IGAS-CGAAER93 portant sur l’évaluation de la COG 2016-202094 notait que la prime d’activité mobilisait en 2020 20 ETP de plus qu’attendus à la création du dispositif. L’écart résultait d’une hausse d’activité générée, d’une part, par l’augmentation du nombre de foyers bénéficiaires, passé de 96 150 en 2016 à 155 640 en 2020, et, d’autre part, de l’élargissement des conditions d’éligibilité en 2019 dans le cadre des mesures prises pour faire face à la crise dite des « gilets jaunes ».
 
-###### Tableau n° 20 : évolution des effectifs de la CCMSA alloués à la prime d’activité
-
 <!-- tableau id=p103-t313 pages=103 -->
-Tableau n° 20 : évolution des effectifs de la CCMSA alloués à la prime d’activité
+- **Titre** : Tableau n° 20 : évolution des effectifs de la CCMSA alloués à la prime d’activité
 
 | Années | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETPMA | 72,22 | 71,06 | 66,29 | 65,16 | 63,00 | 60,40 | 60,33 | 58,98 |
-<!-- /tableau -->
 
-Source : CCMSA
+- **Source** : CCMSA
+<!-- /tableau -->
 
 La CCMSA signale que l’essentiel des effectifs mobilisés sur la gestion de cette activité sont des techniciens de prestations affectés au domaine famille, en majorité polyvalents, ainsi que des experts et des responsables de service.
 
@@ -2361,7 +2229,6 @@ La CCMSA signale que l’essentiel des effectifs mobilisés sur la gestion de ce
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 ##### Annexe n° 4 : les indus de prime d’activité
 
@@ -2373,19 +2240,17 @@ Les données disponibles pour les années 2020 à 202496 montrent la persistance
 
 Le nombre des indus frauduleux détectés a en revanche tendance à décroître sur la même période (de - 21,6 %). L’ensemble des indus, frauduleux ou non, représentaient en montant 6 % de la prestation versée en 2024 (contre 4,8 % en 2020).
 
-###### Tableau n° 21 : indus de prime d’activité, 2020 – 2024
-
 <!-- tableau id=p104-t424 pages=104 -->
-Tableau n° 21 : indus de prime d’activité, 2020 – 2024
+- **Titre** : Tableau n° 21 : indus de prime d’activité, 2020 – 2024
 
 |  | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- |
 | Nombre d’indus | 1 393 267 | 1 591 851 | 1 684 139 | 1 715 153 | 1 845 847 |
 | Montant des indus | 458 413 784 | 506 696 624 | 553 872 426 | 590 131 773 | 642 699 185 |
 | Montant moyen / indus | 329 € | 318 € | 329 € | 344 € | 348 € |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données CNAF
+- **Source** : Cour des comptes, d’après données CNAF
+<!-- /tableau -->
 
 La part importante des indus « non détectés »
 
@@ -2394,7 +2259,6 @@ La part des indus détectés, suivis financièrement et faisant l’objet d’un
 [^95]: 95 Les indus sont par ailleurs également alimentés par les erreurs de gestion des CAF et par les erreurs volontaires (indus frauduleux et fautifs). 96 Les analyses développées ici sont fondées sur l’exploitation des données métier de la CNAF, produites grâce au système d’information décisionnel (SID). Elles peuvent légèrement différer des données comptables retracées annuellement dans les états financiers consolidés de la branche. 97 Les indus frauduleux résultent d’un acte intentionnel (fausse déclaration en particulier) entraînant un préjudice pour l’organisme ayant versé les prestations. Dans les CAF, tous les autres types (qui résultent pour la plupart d’erreurs, soit de gestion soit de déclaration) d’indus sont dits simples.
 
 <!-- p. 105 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 ANNEXES
 
@@ -2418,7 +2282,6 @@ Si la part des indus frauduleux détectés constitue une faible part du total de
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 Dans son rapport de 2020 sur la fraude sociale99, la Cour estimait déjà que la fraude qualifiée à la prime d’activité représentait 19 % du total de la fraude aux prestations en 2019, estimée à 323,7 M€, derrière la fraude au RSA (45,9 %) et devant celle concernant les allocations logement (18 %).
 
@@ -2439,7 +2302,6 @@ Le recouvrement des indus à la prime d’activité s’opère, comme pour les a
 [^99]: 99 Cour des comptes, La lutte contre les fraudes aux prestations sociales, des progrès trop lents, un changement d’échelle indispensable, communication à la commission des affaires sociales du Sénat, septembre 2020.
 
 <!-- p. 107 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 ANNEXES
 
@@ -2452,7 +2314,7 @@ Les indus décelés sont en forte augmentation entre 2020 et 2024 (+ 40 %), et c
 ###### Tableau n° 22 : niveau et taux de recouvrement des indus de prime d’activité,
 
 <!-- tableau id=p107-t292 pages=107 -->
-2020-2024
+- **Titre** : 2020-2024
 
 |  | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -2463,9 +2325,9 @@ Les indus décelés sont en forte augmentation entre 2020 et 2024 (+ 40 %), et c
 | › ∆ N-1 / N |  | 21,1 % | 31,8 % | 12,6 % | 16,2 % |
 | ›› ∆ 2024 / 2020 |  |  |  |  | 108,8 % |
 | › Taux de recouvrement effectif | 74,4 % | 71,8 % | 67,1 % | 66,8 % | 65,1 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données CNAF
+- **Source** : Cour des comptes, d’après données CNAF
+<!-- /tableau -->
 
 Bien que le taux de recouvrement atteigne des niveaux élevés comparés à ce qui est observé pour les autres prestations sociales gérées par les CAF, il ne permet pas de maintenir voire de réduire le stock des indus (ou restes à recouvrer) au 31/12, qui n’a cessé de progresser sur les quatre derniers exercices et a doublé entre 2020 et 2024.
 
@@ -2477,7 +2339,6 @@ Le nombre important d’indus implantés (1,8 M€ pour la seule année 2024) co
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 Le constat de l’ampleur du phénomène a conduit les acteurs du recouvrement au sein de la branche famille à solliciter une révision des règles en la matière pour relever le seuil d’abandon de créance (aujourd’hui fixé à 82 €). La CNAF a calculé le seuil à partir duquel le coût du recouvrement serait supérieur au montant de la créance elle-même, seuil qui s’établit à 205 €. Une évolution réglementaire en ce sens permettrait à la fois de réduire la charge pesant sur les équipes chargées du recouvrement, qui pourraient se concentrer sur les créances les plus significatives, et réduire le nombre d’allocataires concernées par cette problématique, ce qui aurait pour effet de réduire l’aversion de certains profils à cette prestation et donc de réduire le niveau de non-recours.
 
@@ -2488,7 +2349,6 @@ En matière d’indus à la prime d’activité, l’analyse de la fraction du d
 Les données plus précises produites par la MSA d’Île-de-France permettent de mieux caractériser le niveau des indus détectés dans cette région. En Ile de France, le nombre des indus détecté représente environ un tiers du nombre total de prime d’activité versée, ce qui montre là aussi l’ampleur du phénomène. Le montant total des indus détecté représente entre 6 % et 9 % du montant total de la prime d’activité versée. Enfin chaque indu représente entre 405 € et 569 €, un montant supérieur à celui qui est observée en CAF, qui représente près de trois mois de prime d’activité mensuelle.
 
 <!-- p. 109 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 ANNEXES
 
@@ -2516,7 +2376,6 @@ Deux types de publics sont généralement éligibles à ces dispositifs :
 
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 Il convient de distinguer les in-work benefits de deux autres types de dispositifs :
 
@@ -2543,7 +2402,6 @@ Les données mobilisées dans cette étude proviennent des organisations interna
 [^101]: 101 En 1990, l’économiste et sociologue danois Gøsta Esping-Andersen élabore dans son ouvrage The Three Worlds of Welfare Capitalism une typologie de l’État-providence à partir de l’étude de dix-huit pays membres de l’OCDE.
 
 <!-- p. 111 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 ANNEXES
 
@@ -2575,7 +2433,6 @@ La présence d’enfants n’est pas une condition de l’éligibilité, mais le
 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 Une forme variable de l’aide financière selon les pays : les transferts monétaires
 
@@ -2600,7 +2457,6 @@ Certains dispositifs présentent au contraire un ciblage très large et bénéfi
 [^103]: 103 Taux de change applicable au 16 janvier 2026.
 
 <!-- p. 113 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 ANNEXES
 
@@ -2621,7 +2477,7 @@ L’exemple néo-zélandais : le In-work tax credit
 Le In-Work Tax Credit (IWTC) est une aide financière pour les familles à revenus faibles ou modestes ayant des enfants. Il est l’une des composantes du Working for Families package. Jusqu’en 2020, le bénéfice de l’aide était conditionné au fait d’exercer un certain nombre d’heures d’activité professionnelle par semaine (égal à 20 heures hebdomadaires pour un parent seul et à 30 heures hebdomadaires en cumulé pour un couple). Ce n’est plus le cas depuis lors.
 
 <!-- tableau id=p113-t434 pages=113 -->
-Le montant de l’IWTC est fixe en deçà d’un certain niveau de salaire (en 2025, ce seuil était de 42 700 NZD par an environ, soit 21 165€104) et diminue ensuite progressivement.
+- **Titre** : Le montant de l’IWTC est fixe en deçà d’un certain niveau de salaire (en 2025, ce seuil était de 42 700 NZD par an environ, soit 21 165€104) et diminue ensuite progressivement.
 
 |  |
 | --- |
@@ -2632,7 +2488,6 @@ Le montant de l’IWTC est fixe en deçà d’un certain niveau de salaire (en 2
 
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 L’exemple britannique : le Universal credit
 
@@ -2649,16 +2504,13 @@ Les pays ayant mis en place des dispositifs fortement dégressifs avec un ciblag
 105https://ifs.org.uk/publications/universal-credit-incomes-incentives-and-remaining-roll-out?utm_source=chatgpt.com
 
 <!-- p. 115 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 ANNEXES
 
 115
 
-###### Tableau n° 23 : dépense budgétaire consacrée aux dispositifs de compléments de revenus pour les travailleurs modestes selon les pays
-
 <!-- tableau id=p115-t149 pages=115 -->
-Tableau n° 23 : dépense budgétaire consacrée aux dispositifs de compléments de revenus pour les travailleurs modestes selon les pays
+- **Titre** : Tableau n° 23 : dépense budgétaire consacrée aux dispositifs de compléments de revenus pour les travailleurs modestes selon les pays
 
 |  | Nom du dispositif | Coût budgétaire annuel en valeur absolue (en euros) | Coût exprimé en part de PIB | Nombre de bénéficiaires | Coût annuel moyen par bénéficiaire en euros (106) |
 | --- | --- | --- | --- | --- | --- |
@@ -2669,15 +2521,14 @@ Tableau n° 23 : dépense budgétaire consacrée aux dispositifs de compléments
 | France | Prime d’activité | 10,59 Md€ en 2024 (en exécution) | 0,36 % | 4,81M (115) | 2 200 |
 | Royaume-Uni | Universal credit |  |  | - |  |
 | États-Unis | EITC | 55,78 Md€ (en 2023) (116) | 0,22 % | 23 millions de foyers (117) | 2 743 |
-<!-- /tableau -->
 
-Sources : sites internet institutionnels des pays concernés
+- **Source** : sites internet institutionnels des pays concernés
+<!-- /tableau -->
 
 106 Calculé en rapportant le coût budgétaire du dispositif au nombre de bénéficiaires. 107 Ministère des Finances suédois, Redovisning av skatteutgifter 2024 (Présentation des dépenses fiscales 2024), tableau 2.8 « G11 Jobbskatteavdrag », 2023. Disponible sur le site du ministère des Finances : https://www.regeringen.se/contentassets/2eadb6df26084547b5f85c9a1cad3b77/redovisning-av-skatteutgifter-2024-skr.-20232498.pdf. Taux de change en vigueur au 19 juin 2025. 108 Estimation réalisée en appliquant le taux de 90 % à la population en emploi. 109 D’après le Rapport sur les dépenses fiscales fédérales : Concepts, estimations et évaluations 2024, publié par le ministère des Finances du Canada (version en ligne consultable ici : Rapport sur les dépenses fiscales fédérales : Concepts, estimations et évaluations 2024 : partie 4 - Canada.ca). Taux de change en vigueur au 19 juin 2025. 110 D’après le Rapport sur les dépenses fiscales fédérales : Concepts, estimations et évaluations 2024, publié par le ministère des Finances du Canada (version en ligne consultable ici : Rapport sur les dépenses fiscales fédérales : Concepts, estimations et évaluations 2024 : partie 4 - Canada.ca). 111 Données statistiques sur le WFP : https://assets.gov.ie/static/documents/2023-annual-statistics-report.pdf 112 Données statistiques sur le WFP : https://assets.gov.ie/static/documents/2023-annual-statistics-report.pdf 113 https://www.ird.govt.nz/-/media/project/ir/home/documents/oia-responses/august-2024/2024-08-30-inland-revenue-documents-prepared-for-the-working-for-families-review.pdf?modified=20250117010426&utm_source=chatgpt.comTaux de change en vigueur au 19 juin 2025. 114 https://www.ird.govt.nz/-/media/project/ir/home/documents/oia-responses/august-2024/2024-08-30-inland-revenue-documents-prepared-for-the-working-for-families-review.pdf?modified=20250117010426&utm_source=chatgpt.com 115 En décembre 2024, Source : DREES, Minima sociaux et prestations de solidarité, édition 2025. 116 Données statistiques sur l’EITC : Statistics for tax returns with the Earned Income Tax Credit (EITC) | Earned Income Tax Credit. Taux de change en vigueur le 19 juin 2025. 117 Données statistiques sur l’EITC : Statistics for tax returns with the Earned Income Tax Credit (EITC) | Earned Income Tax Credit.
 
 <!-- p. 116 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La prime d’activité - juin 2026 -->
 
 Les IWB varient également en fonction de la durée de versement dans le temps
 

@@ -123,10 +123,8 @@ Les crédits exécutés de la mission se montent à 686,5 M€ en AE et à 685,6
 
 # Analyse de l’execution budgetaire
 
-##### Tableau n° 1 : synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés
-
 <!-- tableau id=p007-t300 pages=7 -->
-Tableau n° 1 : synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés
+- **Titre** : Tableau n° 1 : synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés
 
 |  |  |  |  |  |  |  |  | Programme |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -150,9 +148,9 @@ Tableau n° 1 : synthèse des crédits initiaux, des mouvements de crédits et d
 | Annulation de crédits gelés ( d ) |  |  |  |  |  |  |  |  |  |  |
 | Crédits disponibles | 46,82 | 46,82 | 509,20 | 434,83 | 237,62 | 225,20 | 0,43 | 0,43 | 794,06 | 707,28 |
 | Crédits consommés | 46,82 | 46,82 | 407,33 | 417,73 | 232,03 | 220,70 | 0,34 | 0,35 | 686,52 | 685,60 |
-<!-- /tableau -->
 
-Source : CHORUS retraité en AE pour le programme 164 pour tenir compte des retraits d’engagements juridiques basculés (REJB) d’années antérieures (1,2 M€)
+- **Source** : CHORUS retraité en AE pour le programme 164 pour tenir compte des retraits d’engagements juridiques basculés (REJB) d’années antérieures (1,2 M€)
+<!-- /tableau -->
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
@@ -358,10 +356,8 @@ Pour le programme 340, la consommation s’élève à 0,34 M€ en AE et 0,35 M�
 
 ### A - Les emplois et les dépenses de personnel
 
-##### Graphique n° 6 : évolution du plafond d’emplois et de son exécution
-
 <!-- tableau id=p019-t321 pages=19 -->
-Graphique n° 6 : évolution du plafond d’emplois et de son exécution
+- **Titre** : Graphique n° 6 : évolution du plafond d’emplois et de son exécution
 
 |  | Schéma d'emplois en ETP | 2017 › 133* | 2018 › 141** | 2019 › 164*** |
 | --- | --- | --- | --- | --- |
@@ -408,10 +404,8 @@ Pour le programme 340, le plafond d’emplois était maintenu à 3 ETPT en 2019.
 
 #### 1 - La gestion des crédits de titre 2
 
-##### Tableau n° 2 : décomposition de l’évolution de la masse salariale (hors CAS « Pensions »)
-
 <!-- tableau id=p021-t230 pages=21 -->
-Tableau n° 2 : décomposition de l’évolution de la masse salariale (hors CAS « Pensions »)
+- **Titre** : Tableau n° 2 : décomposition de l’évolution de la masse salariale (hors CAS « Pensions »)
 
 | en M€ | PGR 165 | PGR 126 | PGR 164 | PGR 340 |
 | --- | --- | --- | --- | --- |
@@ -424,9 +418,9 @@ Tableau n° 2 : décomposition de l’évolution de la masse salariale (hors CAS
 | GVT positif (mesures individuelles) | 3,01 | 0,08 | 2,06 | 0,01 |
 | Mesures diverses | 1,43 | 0,65 | -0,01 | 0,00 |
 | Exécution 2019 | 256,91 | 11,24 | 144,62 | 0,26 |
-<!-- /tableau -->
 
-Sources : CE, CESE, CC
+- **Source** : CE, CESE, CC
+<!-- /tableau -->
 
 Les dépenses de personnel s’élèvent à 561,2 M€ en 2019, soit 85 % des crédits consommés et 100 % des crédits prévus en LFI. Elles ont augmenté de 19,7 M€ (3,5 %) par rapport à 2018. La gestion de ces dépenses est néanmoins apparue maîtrisée et soutenable pour tous les programmes de la mission.
 
@@ -447,10 +441,8 @@ Pour le programme 340, les crédits initiaux étaient de 0,38 M€ puis la LFR a
 
 ### B - Les dépenses de fonctionnement de l’État
 
-##### Tableau n° 3 : évolution des dépenses de fonctionnement
-
 <!-- tableau id=p022-t510 pages=22 -->
-Tableau n° 3 : évolution des dépenses de fonctionnement
+- **Titre** : Tableau n° 3 : évolution des dépenses de fonctionnement
 
 | En M€ | Exéc. 2018 retraitée des loyers budgétaires › AE | Exéc. 2018 retraitée des loyers budgétaires › CP | LFI 2019 › AE | LFI 2019 › CP | Exéc. 2019 › AE | Exéc. 2019 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -459,9 +451,9 @@ Tableau n° 3 : évolution des dépenses de fonctionnement
 | PGR 164 | 23,83 | 26,36 | 35,86 | 23,51 | 37,36 | 26,97 |
 | PGR 340 | 0,03 | 0,01 | 0,05 | 0,05 | 0,00 | 0,02 |
 | Total mission | 92,02 | 89,98 | 111,86 | 89,88 | 99,12 | 96,97 |
-<!-- /tableau -->
 
-Source : CHORUS
+- **Source** : CHORUS
+<!-- /tableau -->
 
 En 2019, les dépenses de fonctionnement s’élèvent à 99,1 M€ en AE et 97 M€ en CP, soit respectivement 14 % des AE en CP consommés de la mission. La consommation représente 89 % en AE et 108 % en CP prévus en LFI. Elle augmente de 7,1 M€ (3 %) en AE (8 %) et 7 M€ en CP (8 %) par rapport à 2018 à périmètre constant.
 
@@ -504,10 +496,8 @@ La mission ne compte qu’une dépense d’intervention, sur le programme 164, q
 
 ### D - Les dépenses d’investissement et d’opérations financières
 
-##### Tableau n° 4 : évolution des dépenses d’investissement
-
 <!-- tableau id=p025-t227 pages=25 -->
-Tableau n° 4 : évolution des dépenses d’investissement
+- **Titre** : Tableau n° 4 : évolution des dépenses d’investissement
 
 | En M€ | Exéc. 2018 › AE | Exéc. 2018 › CP | LFI 2019 › AE | LFI 2019 › CP | Exéc. 2019 › AE | Exéc. 2019 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -515,9 +505,9 @@ Tableau n° 4 : évolution des dépenses d’investissement
 | PGR 165 | 5,22 | 7,92 | 62,56 | 8,81 | 4,32 | 6,48 |
 | PGR 164 | 0,23 | 0,35 | 1,24 | 1,28 | 2,11 | 1,19 |
 | Total mission | 5,46 | 8,27 | 63,80 | 10,09 | 6,43 | 7,67 |
-<!-- /tableau -->
 
-Source : CHORUS
+- **Source** : CHORUS
+<!-- /tableau -->
 
 Pour la mission, les dépenses d’investissement sont peu importantes. Elles ne représentent, en effet, en exécution, que 6,4 M€ en AE, soit 1 % des AE consommées de la mission, et 7,7 M€ en CP, soit 1 % des CP consommés. Elles représentent un montant comparable en CP à celui de 2018.
 

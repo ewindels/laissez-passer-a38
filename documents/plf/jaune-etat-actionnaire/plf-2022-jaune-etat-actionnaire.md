@@ -921,7 +921,7 @@ Panorama général 29
 | TÉLÉCOM | Orange | 13,39 % | 3 425 | (9,68%) | \+10,82% | (25,81%) | (16,06%) |
 | SERVICES FINANCIERS | FDJ | 20,46 % | 1 937 | \+80,55% | \+54,97% | \+57,02% | (15,47%) |
 
-* Une part des actions EDF et Thales – représentant respectivement 10,6 % et 25,7 % du capital de ces sociétés au 30 juin 2021 – servent à la constitution du fonds pour l’innovation (« FII ») annoncé par le Ministre de l’économie et des finances, Bruno Le Maire, le 15 janvier 2018 et doté initialement de 10 Md€.
+- **Note** : * Une part des actions EDF et Thales – représentant respectivement 10,6 % et 25,7 % du capital de ces sociétés au 30 juin 2021 – servent à la constitution du fonds pour l’innovation (« FII ») annoncé par le Ministre de l’économie et des finances, Bruno Le Maire, le 15 janvier 2018 et doté initialement de 10 Md€.
 <!-- /tableau -->
 
 Les indices sectoriels pris en compte sont le Stoxx Europe 600 Industrial Goods & Services (ADP), le Stoxx Europe 600 Aerospace and Defense (Airbus, Safran et Thalès), le Stoxx Europe 600 Travel & Leisure (Air France-KLM et FDJ), le Stoxx Europe 600 Utilities (EDF et Engie), le Stoxx Europe 600 Basic Resources (Eramet), le Stoxx Europe 600 Telecommunications (Orange) et le Stoxx Europe 600 Automobiles & Parts (Renault).
@@ -1040,10 +1040,8 @@ Le premier semestre 2021 se conclut sur une performance exceptionnelle des march
 
 par des rotations sectorielles massives qui ont bénéficié aux secteurs de l’énergie, de l’aéronautique et des transports aériens et infrastructures - ces secteurs représentant plus de 90 % du portefeuille coté de l’État - qui comptent pourtant parmi les plus touchés par la crise.
 
-###### Composition sectorielle du portefeuille coté
-
 <!-- tableau id=p034-t273 pages=34 -->
-Composition sectorielle du portefeuille coté
+- **Titre** : Composition sectorielle du portefeuille coté
 
 | PORTEFEUILLE COTÉ APE | PORTEFEUILLE COTÉ APE | ÉNERGIE ET NUCLÉAIRE | AÉRONAUTIQUE DÉFENSE | TRANSPORT AÉRIEN ET INFRASTRUCTURES | TÉLÉCOM | SERVICES FINANCIERS | AUTOMOBILE |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1069,10 +1067,8 @@ Fortes de cette situation exceptionnelle, les entreprises du portefeuille de l�
 
 Panorama général 33
 
-###### Dividendes perçus par l’État des entreprises cotées et non cotées du portefeuille (Md€)
-
 <!-- tableau id=p035-t152 pages=35 -->
-Dividendes perçus par l’État des entreprises cotées et non cotées du portefeuille (Md€)
+- **Titre** : Dividendes perçus par l’État des entreprises cotées et non cotées du portefeuille (Md€)
 
 | Numéraire | 2010 4,3 | 2011 4,4 | 2012 3,2 | 2013 4,2 | 2014 4,1 | 2015 3,0 | 2016 1,8 | 2017 1,5 | 2018 1,8 | 2019 1,7 | 2020 0,3 | TOTAL 30,3 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1080,10 +1076,8 @@ Dividendes perçus par l’État des entreprises cotées et non cotées du porte
 | TOTAL | 4,4 | 4,4 | 4,6 | 4,4 | 4,1 | 3,9 | 3,5 | 2,8 | 2,4 | 2,3 | 0,3 | 37,1 |
 <!-- /tableau -->
 
-###### Dividendes perçus par l’État des entreprises cotées du portefeuille (Md€)
-
 <!-- tableau id=p035-t237 pages=35 -->
-Dividendes perçus par l’État des entreprises cotées du portefeuille (Md€)
+- **Titre** : Dividendes perçus par l’État des entreprises cotées du portefeuille (Md€)
 
 | Numéraire | 2010 3,7 | 2011 3,7 | 2012 2,6 | 2013 3,7 | 2014 3,6 | 2015 2,5 | 2016 1,4 | 2017 1,2 | 2018 1,4 | 2019 1,2 | 2020 0,2 | TOTAL 25,2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1091,10 +1085,8 @@ Dividendes perçus par l’État des entreprises cotées du portefeuille (Md€)
 | TOTAL | 3,9 | 3,7 | 3,9 | 3,8 | 3,6 | 3,4 | 3,2 | 2,5 | 2,0 | 1,8 | 0,2 | 32,0 |
 <!-- /tableau -->
 
-###### Portefeuille coté de l’APE vs. CAC 40 – dividendes en numéraire et en actions (Md€)
-
 <!-- tableau id=p035-t326 pages=35 -->
-Portefeuille coté de l’APE vs. CAC 40 – dividendes en numéraire et en actions (Md€)
+- **Titre** : Portefeuille coté de l’APE vs. CAC 40 – dividendes en numéraire et en actions (Md€)
 
 | Entreprises du CAC 40 | 2010 36,9 | 2011 38,9 | 2012 36,3 | 2013 38,8 | 2014 45,8 | 2015 37,6 | 2016 46,1 | 2017 44,4 | 2018 46,8 | 2019 54,1 | 2020 28,6 | TOTAL 454,3 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1282,10 +1274,8 @@ Panorama général 39
 
 ###### Données chiffrées des comptes combinés de l’État actionnaire
 
-###### Compte de résultat
-
 <!-- tableau id=p041-t189 pages=41 -->
-Compte de résultat
+- **Titre** : Compte de résultat
 
 |  | 31/12/2018 | 31/12/2018 pro forma | 31/12/2019 | 31/12/2019 pro forma | 2019 pro forma retraité * | 31/12/2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1305,10 +1295,8 @@ Compte de résultat
 
 Au 31 décembre 2020, le chiffre d’affaires a diminué de 23,1 Md€ par rapport à l’exercice précédent. Cette baisse est principalement due à l’effet année pleine de la sortie du périmètre de combinaison de La Poste, SFIL et La Française des Jeux (-11,7 Md€) ainsi qu’à l’impact de la pandémie, qui explique une part substantielle de la diminution, à périmètre constant (- 11,4 Md€, soit -8,8 %).
 
-###### Chiffre d’affaires par secteur
-
 <!-- tableau id=p041-t523 pages=41 -->
-Chiffre d’affaires par secteur
+- **Titre** : Chiffre d’affaires par secteur
 
 |  | 31/12/2018 | 31/12/2019 | 31/12/2019 retraité * | 31/12/2020 |
 | --- | --- | --- | --- | --- |
@@ -1526,10 +1514,8 @@ La variation des capitaux propres de la période (+7 Md€), qui passent de 110,
 
 Panorama sectoriel 45
 
-### FICHES ENTREPRISES
-
 <!-- tableau id=p047-t680 pages=47 -->
-FICHES ENTREPRISES
+- **Titre** : FICHES ENTREPRISES
 
 |  |  |
 | --- | --- |
@@ -3019,10 +3005,8 @@ Annexe 9 129 L’équipe dirigeante
 <!-- p. 98 -->
 <!-- entete-page: 96 Rapport d’activité 2020 – 2021 de l’APE -->
 
-## Annexe 1 Participations directes de l’État (en M€)
-
 <!-- tableau id=p098-t216 pages=98 -->
-Annexe 1 Participations directes de l’État (en M€)
+- **Titre** : Annexe 1 Participations directes de l’État (en M€)
 
 | Entreprises EDF | % détenu par l’État 2020 83,68% | Chiffre d’affaires 2020 69 031 | Résultat d’exploita­ tion 2020 3 875 | Résultat net part du Groupe 2020 650 | Capitaux propres part du Groupe 2020 45 633 | Dettes financières nettes 2020 37 987 | Capacité d’autofinan­ cement 2020 17 646 | Dividendes versés 2019 0 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3101,10 +3085,8 @@ Annexes 97
 
 ###### Annexe 2
 
-## Gouvernance
-
 <!-- tableau id=p100-t180 pages=100 -->
-Gouvernance
+- **Titre** : Gouvernance
 
 | Entreprise | Administrateurs | Autres participants |
 | --- | --- | --- |
@@ -3955,10 +3937,8 @@ Annexes 123
 
 ## Recettes et emplois du CAS PFE depuis 2010
 
-###### Recettes
-
 <!-- tableau id=p125-t277 pages=125 -->
-Recettes
+- **Titre** : Recettes
 
 | Année 2010 | Produits de cessions, par l’État, de titres, parts ou droits de sociétés détenus directement ou indirectement 208 | Reversement de dotations en capital et de produits de réduction de capital ou de liquidation 319 | Remboursement des avances d'actionnaires et créances assimilées | Remboursements de créances liées à d'autres investisse­ ments, de l'État de nature patrimoniale 7 | Versement du budget général 2.449 | TOTAL 2 983 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3981,10 +3961,8 @@ Recettes
 <!-- p. 126 -->
 <!-- entete-page: 124 Rapport d’activité 2020 – 2021 de l’APE -->
 
-###### Emplois
-
 <!-- tableau id=p126-t146 pages=126 -->
-Emplois
+- **Titre** : Emplois
 
 | Année 2010 | Augmentations de capital, dotations en fonds propres, Avances d'actionnaire et prêts assimilés 6.243 | Achats ou souscriptions de titres, parts ou droits de société 60 | Autres investissements financiers de nature patrimoniale 407 | Prestations de services : Commissions bancaires frais juridiques et frais liés aux opérations | Versements au profit du Mécanisme européen de stabilité | Désendettement de l’État ou d’éta­ blissements publics de l’État | TOTAL 6 710 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4000,9 +3978,9 @@ Emplois
 | 2020 | 9 912 | 1 142 | 647 | 0, 175 | 0 | 0 | 11 701,17 |
 | 2021* | 2 626 | 225 | 295 | 0 | 0 | 0 | 3 146 |
 | TOTAL | 43 824 | 5 434 | 2 690 | 99,18 | 16 308 | 2 500 | 70 855,18 |
-<!-- /tableau -->
 
-NB : En dehors des crises exceptionnelles comme celle du Covid-19, les abondements du budget général visent essentiellement à financer les PIA, dont les fonds transitent par le CAS PFE. Les abondements du budget général ont également permis dans le passé le financement du Mécanisme Européen de Stabilité et le renforcement des fonds propres de l’AFD. Ainsi sur la période 2010 à 2020, avant la crise, ce sont 24 518  M€ qui ont été versés sur le CAS en tant que recettes puis décaissés du CAS pour le financement de ces opérations.
+- **Note** : En dehors des crises exceptionnelles comme celle du Covid-19, les abondements du budget général visent essentiellement à financer les PIA, dont les fonds transitent par le CAS PFE. Les abondements du budget général ont également permis dans le passé le financement du Mécanisme Européen de Stabilité et le renforcement des fonds propres de l’AFD. Ainsi sur la période 2010 à 2020, avant la crise, ce sont 24 518 M€ qui ont été versés sur le CAS en tant que recettes puis décaissés du CAS pour le financement de ces opérations.
+<!-- /tableau -->
 
 ###### *au 30 juin 2021
 
@@ -4052,10 +4030,8 @@ Annexes 125
 
 ###### Parité dans les conseils d’administration ou de surveillance des entreprises périmètre de l’APE après les AG 2021
 
-###### (Hors administrateurs représentant les salariés et hors participants n’ayant pas de statut d’administrateur)
-
 <!-- tableau id=p127-t325 pages=127 -->
-(Hors administrateurs représentant les salariés et hors participants n’ayant pas de statut d’administrateur)
+- **Titre** : (Hors administrateurs représentant les salariés et hors participants n’ayant pas de statut d’administrateur)
 
 | Taux de féminisation des administrateurs Global – Portefeuille APE 37% |
 | --- |
@@ -4064,10 +4040,8 @@ Annexes 125
 
 ###### Parité dans les conseils d’administration ou de surveillance des entreprises cotées du périmètre de l’APE après les AG 2021 (11 entreprises)
 
-###### (Hors administrateurs représentant les salariés et hors participants n’ayant pas de statut d’administrateur)
-
 <!-- tableau id=p127-t504 pages=127 -->
-(Hors administrateurs représentant les salariés et hors participants n’ayant pas de statut d’administrateur)
+- **Titre** : (Hors administrateurs représentant les salariés et hors participants n’ayant pas de statut d’administrateur)
 
 | Entreprises Représentants de l'État (RE/AE) | Taux de féminisation des administrateurs 48% | Nombre d’administrateurs (hors RS) 33 | Nombre de femmes 16 |
 | --- | --- | --- | --- |
@@ -4096,10 +4070,8 @@ Annexes 125
 
 ###### Parité dans les conseils d’administration ou de surveillance des entreprises non cotées du périmètre de l’APE après les AG 2021 (50 entreprises)
 
-###### (Hors administrateurs salariés et censeurs)
-
 <!-- tableau id=p128-t188 pages=128 -->
-(Hors administrateurs salariés et censeurs)
+- **Titre** : (Hors administrateurs salariés et censeurs)
 
 | Représentants de l’État (RE/AE/PQ) | Taux de féminisation des administrateurs 37% | Collège parité 351 | Nombre de femmes 130 |
 | --- | --- | --- | --- |

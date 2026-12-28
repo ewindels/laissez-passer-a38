@@ -33,7 +33,6 @@ errata: []
 # 2025
 
 <!-- p. 2 -->
-<!-- pied-page: 2 -->
 
 # NOTICE EXPLICATIVE
 
@@ -58,7 +57,6 @@ de la Participation des Employeurs à l’Effort de Construction, et ses évolut
 -L’ensemble des emplois de la Participation des Employeurs à l’Effort de Construction destinés au financement des politiques nationales.
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 # Table des matières
 
@@ -93,7 +91,6 @@ de la Participation des Employeurs à l’Effort de Construction, et ses évolut
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 # I. ORGANISATION D’ACTION LOGEMENT
 
@@ -122,7 +119,6 @@ L’ordonnance du 19 janvier 2017, ratifiée par la loi ELAN, intègre au groupe
 [^1]: 1 Le rôle spécifique de la société immobilière des chemins de fer français (SICF), a été maintenu dans le cadre de la réforme, en faisant le seul collecteur encore agréé à collecter la PEEC en dehors d’ALS.
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 Un premier bilan global de la réforme du groupe Action Logement a été effectué par la Cour des comptes en 2020-2021.
 
@@ -153,7 +149,6 @@ Action Logement est également soumis au contrôle de la Cour des comptes, qui a
 3Action Logement : un premier bilan de la réforme. Cour des comptes, 04/10/2021.
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 ## 4. Requalification d’Action Logement Services (ALS) en administration publique (APU).
 
@@ -180,7 +175,6 @@ Selon l’article L. 313-3 du code de la construction et de l’habitation, les 
 [^4]: 4 Le comité des partenaires, composé de trois collèges représentants respectivement le groupe Action logement, les collectivités territoriales et l’Union sociale pour l’habitat, est chargé d'émettre des avis sur les orientations et le suivi de la distribution par Action Logement des emplois de la PEEC relatifs au soutien à la construction, à la réhabilitation et à l'acquisition de logements locatifs sociaux (Article L313-17-2 du CCH). Il doit veiller au respect du principe de non-discrimination entre les personnes morales éligibles, notamment au regard de l’existence de liens capitalistiques directs ou indirects entre le groupe Action logement et les personnes morales bénéficiaires, et à une répartition des aides adaptée aux besoins de chaque territoire. Depuis la réforme de 2016, l’État a pris les textes nécessaires à l’installation du comité des partenaires, avec le décret en Conseil d’État du 22 mai 2019 définissant les modalités de fonctionnement du comité des partenaires, ainsi que l’arrêté du 10 janvier 2022 de désignation des membres du comité.
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 Par ailleurs, dans le cadre de la convention quinquennale 2023-2027 entre l’État et le groupe Action Logement le 16 juin 2023, le Gouvernement s’est engagé à permettre la fusion des cinq fonds d‘ALS :
 
@@ -196,10 +190,8 @@ Conformément aux engagements de l’État, la fusion des fonds d’ALS en un fo
 
 La convention quinquennale du 16 janvier 2018 entre l’État et Action Logement a défini des priorités fortes pour la période 2018-2022, que sont venues abonder les mesures prises dans le cadre de la convention du 25 avril 2019 relative au plan d’investissement volontaire (PIV) valant avenant à la convention quinquennale (détaillées dans le paragraphe suivant) et de l’avenant dit « relance » du 15 février 2021.
 
-### a. Ressources 2018-2022
-
 <!-- tableau id=p008-t657 pages=8-9 -->
-a. Ressources 2018-2022
+- **Titre** : a. Ressources 2018-2022
 
 | Ressources PEEC (en M€)5 | + | 2018 | 2019 | 2020 | 2021 | 2022 | Cumul 2018-2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -216,15 +208,12 @@ a. Ressources 2018-2022
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 [^5]: 5 Les ressources sont composées de la collecte et des retours de prêts de la PEEC, de la PEAEC et de la PSEEC.
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 Sources : Ancols (RASF 2022 paru en 2024)
 
@@ -250,7 +239,6 @@ Avec le recours à l’emprunt, le total des ressources de la période 2018-2022
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
 
 Source : ALS, comptes consolidés 2022.
 
@@ -299,22 +287,19 @@ S’agissant des emplois, le total cumulé des emplois engagés sur la période 
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
 
 [^6]: 6 Les réservations de crédits au titre du programme ACV correspondent à la matérialisation de la négociation avec les collectivités locales d’enveloppes portant sur des opérations déjà identifiées mais dont les modalités d’intervention restent à préciser. Ces enveloppes ont vocation à se traduire en engagements de financement avec les opérateurs, lorsque les projets deviennent matures. A compter de 2023 et de la nouvelle période quinquennale, il n’y a plus de réservation de crédit, seuls les engagements comptables sont pris en compte dans la valorisation des réalisations. Le solde de réservations de crédits était porté à 266M€ à fin 2022. Ce solde correspond à la réalisation des objectifs de la période quinquennale 2018-2022, avec la fin du programme 2018-2022, les réservations locatives ont ainsi été intégrées au bilan des réalisations 2018-2022. Cependant, sur le solde de 266M€, 60M€ ne déboucheront finalement pas sur une opération, et 40M€ ont été engagés dès 2023, portant le solde résiduel de réservations de crédit 2018-2022 à 166M€.
 
 [^7]: 7 ONV : opérateur national de vente HLM. Filiale d’ALS.
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 Source : Action Logement (bilan d’exécution 2018-2022). Données exprimées en engagements comptables.
 
 <!-- tableau id=p011-t534 pages=11 -->
-Le tableau suivant présente les engagements résiduels issus du PIV (2019-2022) ayant été constatés en 2023
+- **Titre** : Le tableau suivant présente les engagements résiduels issus du PIV (2019-2022) ayant été constatés en 2023
 
 | Montants en M€ | + | Réalisé 2023 |
 | --- | --- | --- |
@@ -324,14 +309,13 @@ Le tableau suivant présente les engagements résiduels issus du PIV (2019-2022)
 | › PIV Personnes physiques* | Aides PIV | -20 |
 |  | TOTAL PIV Personnes physiques | -20 |
 | TOTAL PIV |  | 246 |
-<!-- /tableau -->
 
-Source : ALS, rapport de gestion 2023. Données exprimées en engagements comptables.
+- **Source** : ALS, rapport de gestion 2023. Données exprimées en engagements comptables.
+<!-- /tableau -->
 
 *Concernant les personnes physiques, le montant négatif s’explique par l’annulation de dossiers de subventions pour l’adaptation et/ou la rénovation énergétique de logements, pour lesquels les montants engagés n’ont pas été décaissés dans les délais contractuels.
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
 
 ## 2. La convention entre l’État et Action Logement 2023-2027 du 16 juin 2023
 
@@ -354,7 +338,6 @@ Ce principe vise les catégories d’emploi relevant des b et c de l’article L
 [^9]: 9 Note relative aux droits de réservation du secteur de la participation des employeurs à l’effort de construction (ALS, SICF, AFL) – Exercice 2022. Ancols, mars 2024.
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 -c) A des interventions à caractère très social dans le domaine du logement, notamment sous la forme d'opérations relatives au logement ou à l'hébergement des personnes défavorisées et de dépenses d'accompagnement social ».
 
@@ -389,7 +372,6 @@ Aides aux personnes physiques :
 - Des aides à la mobilité et aux salariés en difficulté pour respectivement 850 M€ et 300 M€.
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 <!-- tableau id=p014-t071 pages=14 -->
 | Montants en M€ | + | 2023 | 2024 | 2025 | 2026 | 2027 | Cumul 2023-2027 |
@@ -426,7 +408,7 @@ Tableau Emplois – Ressources annexé à la convention quinquennale 2023-2027.
 Les ressources d’Action Logement sont constituées de la collecte de la PEEC auprès des entreprises assujetties – depuis la loi PACTE (2021) seules les entreprises de plus de 50 salariés sont assujetties à la PEEC, contre 20 auparavant - et des retours de prêts, correspondant aux différents prêts contractés auprès d’Action Logement par des personnes morales et physiques au cours des exercices précédents.
 
 <!-- tableau id=p014-t642 pages=14 -->
-Les prévisions de ressources inscrites dans la convention quinquennale 2023-2027 sont les suivantes :
+- **Titre** : Les prévisions de ressources inscrites dans la convention quinquennale 2023-2027 sont les suivantes :
 
 | Montants en M€ | 2023 | 2024 | 2025 | 2026 | 2027 | Cumul 2023-2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -439,7 +421,6 @@ Tableau Emplois – Ressources annexé à la convention quinquennale 2023-2027.
 Au-delà de ces ressources, Action Logement Services prévoit, sur la période 2023-2027, un programme d’émissions obligataires d’un montant maximum de 3,3Md€ pour financer les engagements pris conformément à la convention quinquennale 2018-2022 et ses avenants.
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 ### c. La soutenabilité économique du modèle de la PEEC
 
@@ -460,7 +441,6 @@ Les retours de prêts Personnes physiques et Personnes Morales s’élèvent à 
 [^10]: 10 Les ressources sont composées de la collecte et des retours de prêts de la PEEC, de la PEAEC et de la PSEEC.
 
 <!-- p. 16 -->
-<!-- pied-page: 16 -->
 
 En 2023, Action Logement a également émis 2,2Md€ d’émissions obligataires. Comme mentionné supra, une première émission de 1,2Md€ a été réalisée en février 2023, puis une deuxième émission obligataire d’un montant de 1Md€ le 26 septembre 2023, sur les 3,3Md€ prévus dans la convention quinquennale 2023-2027.
 
@@ -495,16 +475,15 @@ Le niveau d’emplois de l’exercice 2023 est en baisse par rapport à 2022, pa
 |  | Aides aux salariés en difficulté, ingénierie sociale | 39 | 45 | 87% |
 |  | TOTAL Personnes physiques | 1007 | 836 | 120% |
 | TOTAL emplois |  | 3359 | 3166 | 106% |
-<!-- /tableau -->
 
-Source : ALS, rapport de gestion 2023. Données exprimées en engagements comptables.
+- **Source** : ALS, rapport de gestion 2023. Données exprimées en engagements comptables.
+<!-- /tableau -->
 
 *Des prêts à destination de l’AFL ont été engagés en 2023 sur la base d’enveloppes de prêts précédemment contractualisées dans le cadre de la convention quinquennale 2018-2022, du PIV et de l’Avenant relance de 2021, à
 
 11Sur les 184M€ de financements au programme ACV en 2023, 40M€ correspondent à l’engagement financier de réservations de crédits réalisées au titre de la période quinquennale précédente.
 
 <!-- p. 17 -->
-<!-- pied-page: 17 -->
 
 hauteur de 140M€ pour le NPNRU et 200M€ pour le programme de traitement de l’habitat indigne Digneo. L’année 2023 a marqué l’engagement de ces enveloppes de prêts antérieures conformément à une convention conclue entre ALS et l’AFL le 21 juin 2023.
 
@@ -527,7 +506,6 @@ La convention quinquennale 2023-2027 a par ailleurs introduit une plus grande so
 Créée en 2016 pour lever les freins qui pèsent entre logement et emploi, la garantie Visale (Visa pour le Logement et l’Emploi) est un système de cautionnement entièrement gratuit et dématérialisé. Cette garantie est intégralement financée par Action Logement, et déployée en son sein par l’APAGL. Elle permet de garantir aux bailleurs le paiement des loyers impayés durant la totalité du bail dans la limite de 36 mensualités pour le parc privé et 9 pour le parc social et les résidences étudiantes, ainsi que la prise en charge des dégradations locatives.
 
 <!-- p. 18 -->
-<!-- pied-page: 18 -->
 
 La création de la garantie Visale visait à répondre aux défaillances des dispositifs qui l’ont précédée et à compléter l’offre privée. Visale a ainsi succédé à la Garantie Universelle des Loyers (GUL), ainsi qu’à la Garantie des risques locatifs (GRL), dispositif assurantiel de garantie des risques locatifs pour le parc privé, financé par l’État et Action Logement, apparu complexe et peu efficient.
 
@@ -550,7 +528,6 @@ A l’occasion du Conseil national de la refondation (CNR) Logement, dont les co
 [^12]: 12 Crédoc – Mission d’évaluation nationale du dispositif Visale, février 2021.
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
 
 Le conseil d’administration d’ALG a ainsi validé le lancement d’un appel à manifestation d’intérêt (AMI) portant sur une cible de 30 000 logements, en réponse à cette demande. Action
 
@@ -575,7 +552,6 @@ L'Agence nationale pour la rénovation urbaine (ANRU) est un établissement publ
 [^14]: 14 Dans le cadre du PNRQAD, l'ANAH peut bénéficier de subventions d'Action Logement pour des actions de soutien à l'amélioration du parc privé (réhabilitation, amélioration des performances énergétiques des bâtiments et lutte contre l'habitat indigne (article L. 313-3 du CCH). En revanche, la convention quinquennale 2023-2027 (comme celle de 2018-2022) n'a prévu aucune enveloppe consacrée à ces actions, via des subventions à l'ANAH.
 
 <!-- p. 20 -->
-<!-- pied-page: 20 -->
 
 L’ANRU mutualise, pour le financement du PNRU, les contributions financières de l’État, d’Action Logement, de la Caisse des dépôts et consignations (CDC) et des bailleurs sociaux via la Caisse de garantie du logement locatif social (CGLLS). L’essentiel de ses ressources est versé par Action Logement et provient de la PEEC. L’agence est sous la tutelle conjointe du ministère chargé de la politique de la ville (DGCL) et du ministère chargé du logement (DGALN/DHUP).
 
@@ -604,7 +580,6 @@ Rapport AL d’exécution de la convention quinquennale au titre des programmes 
 [^15]: 15 Chiffre arrondi
 
 <!-- p. 21 -->
-<!-- pied-page: 21 -->
 
 Concernant le NPNRU uniquement, la convention 2023-2027 prévoit une contribution totale d’Action Logement de 3,8 Md€, dont 2,2 Md€ en subventions sur la période, sur sa contribution globale de 10,1Md€ de concours financiers Une convention tripartite ente l’État, Action Logement et l’ANRU précise ces engagements, elle a été signée en date du 28 juin 2024.
 
@@ -633,7 +608,6 @@ Conformément à la convention quinquennale signée entre l’État et Action Lo
 La convention quinquennale 2018-2022 prévoyait initialement le versement de 50 M€ par an au FNAP, afin de contribuer au soutien de la production de logements locatifs sociaux. Ce montant a été porté à 350 M€ par an pour les années 2020, 2021 et 2022 dans le cadre du PIV.
 
 <!-- p. 22 -->
-<!-- pied-page: 22 -->
 
 La nouvelle convention quinquennale 2023-2027 prévoit une contribution d’Action Logement, à hauteur de 450 M€, pour les années 2023 (300M€) et 2024 (150M€). A compter de 2025, il n’est pas prévu de contribution spécifique au FNAP.
 
@@ -658,7 +632,6 @@ L’année 2023 a également été marquée par un renforcement des exigences en
 [^17]: 17 Sur les 184M€ de financements au programme ACV en 2023, 40M€ correspondent à l’engagement financier de réservations de crédits réalisées au titre de la période quinquennale précédente.
 
 <!-- p. 23 -->
-<!-- pied-page: 23 -->
 
 Construction neuve : en avance de phase par rapport à la RE 20204. Contribution de la PEEC au financement de l’Agence Nationale pour l’Information sur le Logement (ANIL) et le réseau des Agences Départementales d’Information sur le Logement (ADIL)
 

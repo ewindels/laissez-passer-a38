@@ -114,7 +114,7 @@ Pour les recettes fiscales, la prévision consiste essentiellement à simuler le
 Pour les recettes non fiscales, dont les déterminants sont très variés, des données spécifiques sont nécessaires : hypothèses conjoncturelles dans certains cas (produits de participation, résultat de procédures gérées pour le compte de l’État), échéanciers conventionnels de versements et évolutions du cadre juridique.
 
 <!-- tableau id=p008-t419 pages=8 -->
-Les prévisions de recettes de l’État pour 2026 et 2027 s’établissent comme suit dans le présent PLF :
+- **Titre** : Les prévisions de recettes de l’État pour 2026 et 2027 s’établissent comme suit dans le présent PLF :
 
 | En Md€ | Exécution 2025 | LFI 2026 | Révisé 2026 | Écart révisé 2026 / LFI 2026 | PLF 2027 | Écart PLF 2027 / révisé 2026 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -253,7 +253,7 @@ L’assiette imposable est considérée au niveau du foyer fiscal et résulte de
 - bénéfices agricoles.
 
 <!-- tableau id=p014-t482 pages=14 -->
-Le barème proposé dans le cadre du présent PLF (impôt sur les revenus 2026) est le suivant (par rapport à l’impôt sur les revenus 2025, les seuils des tranches sont revalorisés avec l’inflation) :
+- **Titre** : Le barème proposé dans le cadre du présent PLF (impôt sur les revenus 2026) est le suivant (par rapport à l’impôt sur les revenus 2025, les seuils des tranches sont revalorisés avec l’inflation) :
 
 | Revenu imposable par part | Taux |
 | --- | --- |
@@ -1356,7 +1356,7 @@ En 2025, les recettes non fiscales se sont élevées à 24,0 Md€, soit un nive
 - la baisse des remboursements et intérêts des prêts, avances et autres immobilisations financières (-0,1 Md€), en raison, principalement, de moindres recettes d’intérêts des prêts à des banques et à des États étrangers (-0,1 Md€).
 
 <!-- tableau id=p052-t485 pages=52 -->
-Le produit de la vente de biens et services est en ligne avec la prévision.
+- **Titre** : Le produit de la vente de biens et services est en ligne avec la prévision.
 
 |  |  |
 | --- | --- |
@@ -2268,7 +2268,9 @@ Les opérations enregistrées sur cette ligne correspondent à des soultes sur r
 
 ## Prélèvements sur les recettes de l’État au profit des collectivités territoriales
 
-<!-- tableau id=p088-t197 pages=88 unite="(en euros)" -->
+<!-- tableau id=p088-t197 pages=88 -->
+- **Unité** : (en euros)
+
 | Libellé | Exécution 2025 | Évaluation initiale pour 2026 | Évaluation révisée pour 2026 | Évaluation proposée pour 2027 |
 | --- | --- | --- | --- | --- |
 | Prélèvements sur les recettes de l'État au profit des collectivités territoriales 3101 - Prélèvement sur les recettes de l'État au titre de la dotation globale de fonctionnement 3103 - Prélèvement sur les recettes de l'État au titre de la dotation spéciale pour le logement des instituteurs 3104 - Dotation de compensation des pertes de bases de la taxe professionnelle et de redevance des mines des communes et de leurs groupements 3106 - Prélèvement sur les recettes de l'État au profit du Fonds de compensation pour la taxe sur la valeur ajoutée (FCTVA) 3107 - Prélèvement sur les recettes de l'État au titre de la compensation d'exonérations relatives à la fiscalité locale 3108 - Dotation élu local 3109 - Prélèvement sur les recettes de l'État au profit de la collectivité de Corse 3111 - Fonds de mobilisation départementale pour l'insertion 3112 - Dotation départementale d'équipement des collèges 3113 - Dotation régionale d'équipement scolaire 3118 - Dotation globale de construction et d'équipement scolaire 3119 - Dotation de compensation de la réforme de la taxe professionnelle (régions) 3120 - Dotation de compensation de la réforme de la taxe professionnelle (départements) 3122 - Dotation de compensation de la réforme de la taxe professionnelle (communes) 3123 - Dotation pour transferts de compensations d'exonérations de fiscalité directe locale 3130 - Dotation de compensation de la réforme de la taxe sur les logements vacants pour les communes et les établissements publics de coopération intercommunale percevant la taxe d'habitation sur les logements vacants 3131 - Dotation de compensation liée au processus de départementalisation de Mayotte 3133 - Fonds de compensation des nuisances aéroportuaires 3134 - Dotation de garantie des reversements des fonds départementaux de taxe professionnelle 3135 - Prélèvement sur les recettes de l'État au titre de la compensation des pertes de recettes liées au relèvement du seuil d'assujettissement des entreprises au versement transport 3136 - Prélèvement sur les recettes de l’État au profit de la collectivité territoriale de Guyane 3137 - Prélèvement sur les recettes de l'État au profit des régions au titre de la neutralisation financière de la réforme de l'apprentissage 3138 - Prélèvement sur les recettes de l'État au titre de la dotation globale d'autonomie de la Polynésie française 3141 - Soutien exceptionnel de l’État au profit des collectivités du bloc communal confrontées à des pertes de recettes fiscales et domaniales du fait de la crise sanitaire 3145 - Prélèvement sur les recettes de l'État au titre de la compensation de la réduction de 50 % des valeurs locatives de taxe foncière sur les propriétés bâties et de cotisation foncière des entreprises des locaux industriels 3146 - Prélèvement sur les recettes de l'État au titre de la compensation des communes et des établissements publics de coopération intercommunale contributeurs au fonds national de garantie individuelle des ressources (FNGIR) subissant une perte de base de cotisation foncière des entreprises 3151 - Prélèvement sur les recettes de l’État au titre du soutien exceptionnel pour les communes et leurs groupements face à la croissance des prix de l’énergie et de la revalorisation du point d’indice de la fonction publique en 2022 3158 - Prélèvement sur les recettes de l’État au titre du soutien exceptionnel, au titre de l’année 2023, pour les collectivités territoriales face à la croissance des prix de l’énergie 3159 - Prélèvement sur les recettes de l'État au titre de la compensation de la réforme de 2023 de la taxe sur les logements vacants pour les communes et les établissements publics de coopération intercommunale percevant la taxe d'habitation sur les logements vacants 3160 - Prélèvement sur les recettes de l'État en faveur des communes nouvelles 3163 - Prélèvement sur les recettes de l'État au titre de la compensation et du lissage des pertes exceptionnelles de recettes de taxe foncière sur les propriétés bâties 3165 - Prélèvement sur les recettes de l'Etat compensant les pertes de recettes résultant du recentrage de l'assiette de taxe d'habitation sur les résidences secondaires | 46 074 157 228 27 392 281 971 2 611 157 5 000 077 8 135 884 838 855 751 965 123 501 694 54 992 765 431 738 376 326 316 128 661 186 704 2 685 550 304 738 185 1 185 119 247 923 648 774 367 588 780 3 374 078 107 000 000 6 821 923 214 278 401 48 020 650 27 000 000 122 559 085 90 552 000 - 5 788 4 513 666 707 1 668 552 - 391 355 - 81 755 32 775 882 33 089 556 10 009 065 90 774 016 | 44 824 084 905 27 405 973 591 3 575 438 15 000 000 7 866 719 297 896 979 349 183 000 000 42 946 742 431 738 376 326 317 000 661 186 000 2 686 000 97 697 769 1 174 315 500 610 909 392 370 103 970 3 308 187 107 000 000 6 822 000 164 278 401 48 020 649 27 000 000 122 559 085 90 552 000 - 3 983 647 589 3 000 000 - - 33 366 000 33 201 983 17 393 977 94 786 610 | 44 462 004 561 27 405 973 591 3 575 438 15 000 000 7 491 713 012 936 346 757 183 000 000 42 946 742 431 738 376 326 317 000 661 186 000 2 686 000 97 697 769 1 176 992 863 610 909 401 370 298 778 3 308 187 107 000 000 6 822 000 164 278 401 48 020 649 27 000 000 122 559 085 90 552 000 - 3 954 333 942 3 000 000 - - 33 366 000 33 201 983 17 393 977 94 786 610 | 43 096 363 228 27 543 261 857 3 075 438 15 000 000 5 866 780 493 998 300 636 183 000 000 42 946 742 431 738 376 326 317 000 661 186 000 2 686 000 97 697 769 1 176 992 860 615 324 763 346 103 970 - 107 000 000 6 822 000 164 278 401 48 020 649 27 000 000 129 759 085 90 552 000 - 4 064 136 619 3 000 000 - - - 33 201 983 17 393 977 94 786 610 |
@@ -2541,10 +2543,9 @@ Le PLF pour 2027 reconduit le montant voté en LFI pour 2026, soit 94,8 M€.
 <!-- p. 99 -->
 <!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 99 -->
 
-## Prélèvement sur les recettes de l’État au profit de l’Union européenne
-
-<!-- tableau id=p099-t157 pages=99 unite="(en euros)" -->
-Prélèvement sur les recettes de l’État au profit de l’Union européenne
+<!-- tableau id=p099-t157 pages=99 -->
+- **Titre** : Prélèvement sur les recettes de l’État au profit de l’Union européenne
+- **Unité** : (en euros)
 
 |  |  |
 | --- | --- |
@@ -2604,10 +2605,9 @@ Sur ces bases, le prélèvement sur recettes au profit de l’Union européenne 
 <!-- p. 102 -->
 <!-- entete-page: 102 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
-## Fonds de concours et attributions de produits
-
-<!-- tableau id=p102-t184 pages=102-107 unite="(en milliers d’euros)" -->
-Fonds de concours et attributions de produits
+<!-- tableau id=p102-t184 pages=102-107 -->
+- **Titre** : Fonds de concours et attributions de produits
+- **Unité** : (en milliers d’euros)
 
 | Mission / Programme | Autorisations d’engagement › LFI 2026 | Autorisations d’engagement › PLF 2027 | Crédits de paiement › LFI 2026 | Crédits de paiement › PLF 2027 |
 | --- | --- | --- | --- | --- |
@@ -2841,10 +2841,8 @@ Le même article indique qu’à compter du 1er janvier 2018 le niveau de plafon
 
 En outre, la loi organique n° 2021-1836 du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques a renforcé les règles applicables aux affectations d’impositions de toutes natures de la LOLF. L’article 2 de la LOLF modifiée introduit de nouveaux critères : le tiers affectataire doit désormais être doté de la personnalité morale et il doit exister un lien entre sa mission de service public et l’imposition qui lui est affectée. Ces dispositions sont entrées en vigueur depuis le dépôt du projet de loi de finances pour 2025.
 
-#### ÉVOLUTIONS PROPOSÉES DANS LE CADRE DU PROJET DE LOI DE FINANCES POUR 2027
-
 <!-- tableau id=p112-t556 pages=112 -->
-ÉVOLUTIONS PROPOSÉES DANS LE CADRE DU PROJET DE LOI DE FINANCES POUR 2027
+- **Titre** : ÉVOLUTIONS PROPOSÉES DANS LE CADRE DU PROJET DE LOI DE FINANCES POUR 2027
 
 |  |  |
 | --- | --- |
@@ -2901,7 +2899,7 @@ Cette évolution s’explique notamment par :
 <!-- entete-page: 114 Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes -->
 
 <!-- tableau id=p114-t147 pages=114 -->
-Taxes dont le plafond augmente en PLF pour 2027
+- **Titre** : Taxes dont le plafond augmente en PLF pour 2027
 
 | Affectataires | Ressources | Évolution en M€ |
 | --- | --- | --- |
@@ -2920,7 +2918,7 @@ Taxes dont le plafond augmente en PLF pour 2027
 <!-- /tableau -->
 
 <!-- tableau id=p114-t617 pages=114-115 -->
-Taxes dont le plafond diminue en PLF 2027
+- **Titre** : Taxes dont le plafond diminue en PLF 2027
 
 | Affectataires | Ressources | Évolution en M€ |
 | --- | --- | --- |
@@ -2936,7 +2934,7 @@ Taxes dont le plafond diminue en PLF 2027
 <!-- entete-page: Annexe au PLF – Évaluation des voies et moyens tome 1 : recettes 115 -->
 
 <!-- tableau id=p115-t208 pages=115 -->
-Création de taxe affectée plafonnée en PLF pour 2027
+- **Titre** : Création de taxe affectée plafonnée en PLF pour 2027
 
 | Affectataire | Ressource | Évolution en M€ |
 | --- | --- | --- |
@@ -2945,7 +2943,7 @@ Création de taxe affectée plafonnée en PLF pour 2027
 <!-- /tableau -->
 
 <!-- tableau id=p115-t354 pages=115 -->
-Évolutions des reversements à un opérateur en PLF pour 2027
+- **Titre** : Évolutions des reversements à un opérateur en PLF pour 2027
 
 | Affectataire | Ressource | Évolution en M€ |
 | --- | --- | --- |

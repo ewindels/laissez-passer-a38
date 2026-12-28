@@ -80,10 +80,8 @@ errata: []
 <!-- p. 7 -->
 <!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 7 -->
 
-# Synthèse
-
 <!-- tableau id=p007-t215 pages=7 -->
-Synthèse
+- **Titre** : Synthèse
 
 | (Md€) | LFI AE : 2,57 CP : 2,45 ; |
 | --- | --- |
@@ -170,10 +168,8 @@ La mission Administration générale et territoriale de l’État (AGTE) est gé
 
 La mission AGTE a été dotée de 2,57 Md€ d’autorisations d’engagement (AE) et 2,45 Md€ de crédits de paiement (CP). Finalement, ce sont plus de 3 Md€ d’AE et 2,59 Md€ de CP qui ont été ouverts. Ils ont été consommés à hauteur de 93,2 % pour les AE et de 98,6 % pour les CP.
 
-##### Aperçu général de l'exécution (AE) en M€
-
 <!-- tableau id=p011-t491 pages=11 -->
-Aperçu général de l'exécution (AE) en M€
+- **Titre** : Aperçu général de l'exécution (AE) en M€
 
 | Programmes | LFI | Crédits ouverts (a) | Dépenses nettes (b) |
 | --- | --- | --- | --- |
@@ -181,17 +177,15 @@ Aperçu général de l'exécution (AE) en M€
 | n° 232 Vie politique, cultuelle et associative | 191,07 | 190,46 | 174,27 |
 | n° 307 Administration territoriale | 1 679,78 | 1 799,23 | 1 692,59 |
 | Mission AGTE | 2 570,50 | 3 007,55 | 2 800,34 |
-<!-- /tableau -->
 
-Source: ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
 
-##### Aperçu général de l'exécution (CP) en M€
-
 <!-- tableau id=p012-t197 pages=12 -->
-Aperçu général de l'exécution (CP) en M€
+- **Titre** : Aperçu général de l'exécution (CP) en M€
 
 |  | Programmes | Programmes | LFI | Crédits ouverts (a) | Dépenses nettes (b) |
 | --- | --- | --- | --- | --- | --- |
@@ -309,10 +303,8 @@ L’évaluation des crédits nécessaires est difficile à cause de la nature al
 <!-- p. 17 -->
 <!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 17 -->
 
-##### Évolution des crédits de contentieux
-
 <!-- tableau id=p017-t215 pages=17 -->
-Évolution des crédits de contentieux
+- **Titre** : Évolution des crédits de contentieux
 
 | CP (M€) | LFI (PLF) (I) | Réalisation (II) | Écart (II) - (I) |
 | --- | --- | --- | --- |
@@ -322,9 +314,9 @@ L’évaluation des crédits nécessaires est difficile à cause de la nature al
 | 2010 | 86 902 581 | 141 557 055 | 54 654 474 |
 | 2011 | 83 000 000 | 148 428 332 | 65 425 332 |
 | 2012 | 82 000 000 |  |  |
-<!-- /tableau -->
 
-Source: Ministère de l’intérieur
+- **Source** : Ministère de l’intérieur
+<!-- /tableau -->
 
 L’abondement de crédits en 2011 a été nettement supérieur aux 40 M€ prévus par la lettre-plafond. Les besoins complémentaires évalués successivement au stade du document prévisionnel de gestion puis de la programmation budgétaire rectifiée confirment le caractère structurel de cette sous-budgétisation. Pour 2012, les services estiment les dépenses à 126,57 M€, sous réserve des résultats du recensement des provisions pour litiges, alors que seulement 82 M€ de crédits ont été ouverts par la LFI.
 
@@ -403,10 +395,8 @@ Le montant des CP de titre 3 consommés a baissé, ce qui s’explique notamment
 
 ##### Principales évolutions par rapport à 2010 en AE (y compris fonds de
 
-##### concours)
-
 <!-- tableau id=p020-t489 pages=20 -->
-concours)
+- **Titre** : concours)
 
 | AE en Md€ | + | Exécution 2010 | Exécution 2011 | Evolution 2010-2011 |
 | --- | --- | --- | --- | --- |
@@ -418,17 +408,15 @@ concours)
 | 307 | Titre 5 | 44 | 34,2 | -9,82 -22,30% |
 | Total | Titre 3 | 829,15 | 857,34 | 28,18 3,40% |
 | mission | Titre 5 | -104,77 | 48,17 | 152,95 -146,0% |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur.
+- **Source** : ministère de l’intérieur.
+<!-- /tableau -->
 
 <!-- p. 21 -->
 <!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT 21 -->
 
-##### Principales évolutions en CP
-
 <!-- tableau id=p021-t192 pages=21 -->
-Principales évolutions en CP
+- **Titre** : Principales évolutions en CP
 
 | CP en Md€ | + | Exécution 2010 | Exécution 2011 | Evolution 2010-2011 | Evolution 2010-2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -440,9 +428,9 @@ Principales évolutions en CP
 | › | Titre 5 | 51,14 | 50,53 | - 0,6 | -1,20% |
 | Total mission | Titre 3 | 658 | 584,6 | -73,3 | -11,10% |
 | › | Titre 5 | 81,7 | 77,04 | -4,7 | -5,80% |
-<!-- /tableau -->
 
-Source: ministère de l’intérieur.
+- **Source** : ministère de l’intérieur.
+<!-- /tableau -->
 
 ## II - LE PILOTAGE DES MOYENS ALLOUES A
 
@@ -567,19 +555,17 @@ Les plafonds d’emplois sont ministériels4. Toutefois, les PAP décomposent ce
 
 ##### Évolution et exécution du plafond d'emplois ministériel 2007-
 
-##### 2011 (en ETPT)
-
 <!-- tableau id=p026-t291 pages=26 -->
-2011 (en ETPT)
+- **Titre** : 2011 (en ETPT)
 
 |  | 2007 | 2008 | 2009 | 2010 | 2011 | Évolution 2011-2010 | Évolution 2011-2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Plafond d'emplois (ETPT) | 35 113 | 35 727 | 34 904 | 34 100 | 33 402 | -698 | -1 711 |
 | Exécution du plafond d'emplois (ETPT) | 34 478 | 35 156 | 34 523 | 33 750 | 32 840 | -910 | -1 638 |
 | Écart | -635 | -571 | -381 | -350 | -562 | -212 |  |
-<!-- /tableau -->
 
-Source: ministère de l’intérieur.
+- **Source** : ministère de l’intérieur.
+<!-- /tableau -->
 
 #### 2 - Le plafond d’emplois du programme 307–AT
 
@@ -594,10 +580,8 @@ Le total des réductions prévues entre 2009 et 2011 sur ce programme a été re
 
 #### 3 - Emplois et masse salariale : l’impact budgétaire du « 1 sur 2 »
 
-##### Le « 1 sur 2 » - Impact sur les effectifs de la mission AGTE (en ETP)
-
 <!-- tableau id=p027-t210 pages=27 -->
-Le « 1 sur 2 » - Impact sur les effectifs de la mission AGTE (en ETP)
+- **Titre** : Le « 1 sur 2 » - Impact sur les effectifs de la mission AGTE (en ETP)
 
 | Exécution du schéma d'emplois en ETP | 2009 | 2010 | 2011 | Triennal 2009-2011 |
 | --- | --- | --- | --- | --- |
@@ -609,9 +593,9 @@ Le « 1 sur 2 » - Impact sur les effectifs de la mission AGTE (en ETP)
 | Écart (6) = (3) – (2) | -627 | -1 058 | -786 | -2 471 |
 | « 1 sur 2 » théorique (7) = (2) / 2 | -413 | -561 | -571 | -1 544 |
 | Écart avec le "1 sur 2" théorique en ETP | -214 | -498 | -215 | -927 |
-<!-- /tableau -->
 
-Source: ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 a) L’évolution des emplois rémunérés sur le programme 307–AT
 
@@ -646,10 +630,8 @@ fonctions et de résultats pour les attachés du ministère de l’intérieur ;
 
 fonctionnaires.
 
-##### Tableau n° 1 : Le « 1 sur 2 » – Impact sur la masse salariale
-
 <!-- tableau id=p028-t498 pages=28 -->
-Tableau n° 1 : Le « 1 sur 2 » – Impact sur la masse salariale
+- **Titre** : Tableau n° 1 : Le « 1 sur 2 » – Impact sur la masse salariale
 
 | en M€ | 2009 | 2010 | 2011 | Triennal 2009-2011 |
 | --- | --- | --- | --- | --- |
@@ -657,9 +639,9 @@ Tableau n° 1 : Le « 1 sur 2 » – Impact sur la masse salariale
 | Retour catégoriel | 13,4 | 17,1 |  |  |
 | Économie nette | 4,2 | -4,4 |  |  |
 | Économie nette en % | 24 % | -35 % |  |  |
-<!-- /tableau -->
 
-Source: ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 Faute de données relatives à l’effet de la règle du « 1 sur 2 » sur les dépenses de rémunérations en 2011, on ne peut que constater, globalement, que les importantes suppressions d’emplois n’ont pas permis de réduire la masse salariale ; le montant des crédits de titre 2 du programme 307–AT consommés a augmenté en raison de l’augmentation du taux de contribution au CAS pensions (1 442 M€ en 2011 contre 1 439 M€ en 2010).
 
@@ -763,10 +745,8 @@ L’exercice 2011 s’écarte significativement des trajectoires fixées par les
 
 #### 1 - Appréciation synthétique sur l’exécution du triennal 2009-2011
 
-##### Triennal 2009-2011 (AE)
-
 <!-- tableau id=p034-t223 pages=34 -->
-Triennal 2009-2011 (AE)
+- **Titre** : Triennal 2009-2011 (AE)
 
 | (Md€) | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- |
@@ -776,13 +756,11 @@ Triennal 2009-2011 (AE)
 | Exécution (4) | 2,55 | 2,59 | 2,78 |
 | Écart cumulé entre dépenses et plafonds du triennal (5)=(4)-(1) | -0,05 | -0,08 | 0,14 |
 
-Source: ministère de l’intérieur
+- **Source** : ministère de l’intérieur
 <!-- /tableau -->
 
-##### Triennal 2009-2011 (CP)
-
 <!-- tableau id=p034-t390 pages=34 -->
-Triennal 2009-2011 (CP)
+- **Titre** : Triennal 2009-2011 (CP)
 
 | (Md€) | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- |
@@ -792,7 +770,7 @@ Triennal 2009-2011 (CP)
 | Exécution (4) | 2,55 | 2,61 | 2,52 |
 | Écart cumulé entre dépenses et plafonds du triennal (5)=(4)-(1) | -0,04 | -0,05 | -0,08 |
 
-Source: ministère de l’intérieur
+- **Source** : ministère de l’intérieur
 <!-- /tableau -->
 
 La programmation pluriannuelle des crédits a offert une meilleure visibilité aux gestionnaires du programme 307–AT dont la gestion est particulièrement déconcentrée avec 32 BOP.
@@ -804,10 +782,8 @@ L’exécution du budget triennal 2009-2011 n’a pas présenté de difficulté 
 
 #### 2 - L’exercice 2011 au regard du triennal 2011-2013
 
-##### Triennal 2011-2013 (AE)
-
 <!-- tableau id=p035-t228 pages=35 -->
-Triennal 2011-2013 (AE)
+- **Titre** : Triennal 2011-2013 (AE)
 
 | (Md€) | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- |
@@ -817,13 +793,11 @@ Triennal 2011-2013 (AE)
 | Exécution (4) | 2,78 |  |  |
 | Écart cumulé entre dépenses et plafonds du triennal (5)=(4)-(1) | 0,14 |  |  |
 
-Source: ministère de l’intérieur
+- **Source** : ministère de l’intérieur
 <!-- /tableau -->
 
-##### Triennal 2011-2013 (CP)
-
 <!-- tableau id=p035-t419 pages=35 -->
-Triennal 2011-2013 (CP)
+- **Titre** : Triennal 2011-2013 (CP)
 
 | (Md€) | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- |
@@ -833,7 +807,7 @@ Triennal 2011-2013 (CP)
 | Exécution (4) | 2,52 |  |  |
 | Écart cumulé entre dépenses et plafonds du triennal (5)=(4)-(1) | 0,01 |  |  |
 
-Source: ministère de l’intérieur
+- **Source** : ministère de l’intérieur
 <!-- /tableau -->
 
 ## B - LA GESTION DES DEPENSES
@@ -1005,10 +979,8 @@ b) doter le programme 216-CPPI d’un indicateur de performance spécifique aux 
 
 ## V - ANNEXES
 
-##### Facteurs d’évolution du plafond d’emplois du programme 307-AT
-
 <!-- tableau id=p041-t216 pages=41 -->
-Facteurs d’évolution du plafond d’emplois du programme 307-AT
+- **Titre** : Facteurs d’évolution du plafond d’emplois du programme 307-AT
 
 |  | Mandat | 2011 |  | Total 2009-2011 |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1025,7 +997,7 @@ Facteurs d’évolution du plafond d’emplois du programme 307-AT
 <!-- p. 42 -->
 
 <!-- tableau id=p042-t152 pages=42 -->
-42 COUR DES COMPTES
+- **Titre** : 42 COUR DES COMPTES
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -1040,10 +1012,8 @@ Facteurs d’évolution du plafond d’emplois du programme 307-AT
 
 43
 
-##### Évolution par rapport à 2010 en AE
-
 <!-- tableau id=p043-t191 pages=43 -->
-Évolution par rapport à 2010 en AE
+- **Titre** : Évolution par rapport à 2010 en AE
 
 |  |  | Exécution 2010 | Exécution 2011 | Evolution 2010-2011 › M€ | Evolution 2010-2011 › % |
 | --- | --- | --- | --- | --- | --- |
@@ -1055,10 +1025,8 @@ Facteurs d’évolution du plafond d’emplois du programme 307-AT
 | › | Total | 2 615,63 | 2 800,34 | 184,71 | 7% |
 <!-- /tableau -->
 
-##### Évolution par rapport à 2010 en CP
-
 <!-- tableau id=p043-t395 pages=43 -->
-Évolution par rapport à 2010 en CP
+- **Titre** : Évolution par rapport à 2010 en CP
 
 | Total mission (CP en M€) |  | Exécution 2010 | Exécution 2011 | Evolution 2010-2011 › M€ | Evolution 2010-2011 › % |
 | --- | --- | --- | --- | --- | --- |
@@ -1073,10 +1041,8 @@ Facteurs d’évolution du plafond d’emplois du programme 307-AT
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
 
-##### Évolutions par rapport à 2007 en AE (y compris fonds de concours)
-
 <!-- tableau id=p044-t191 pages=44 -->
-Évolutions par rapport à 2007 en AE (y compris fonds de concours)
+- **Titre** : Évolutions par rapport à 2007 en AE (y compris fonds de concours)
 
 | Total mission |  | Exécution 2007 | Exécution 2011 | Evolution 2007-2011 | Evolution 2007-2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -1088,10 +1054,8 @@ Facteurs d’évolution du plafond d’emplois du programme 307-AT
 |  | Total | 2 640 837 616 | 2 800 337 443 | 159 499 827 | 6% |
 <!-- /tableau -->
 
-##### Évolutions par rapport à 2007 en CP (y compris fonds de concours)
-
 <!-- tableau id=p044-t388 pages=44 -->
-Évolutions par rapport à 2007 en CP (y compris fonds de concours)
+- **Titre** : Évolutions par rapport à 2007 en CP (y compris fonds de concours)
 
 | Total mission |  | Exécution 2007 | Exécution 2011 | Evolution 2007-2011 |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1105,10 +1069,8 @@ Facteurs d’évolution du plafond d’emplois du programme 307-AT
 
 ##### Facteurs d'évolution du plafond d'emplois 2011 sur le
 
-##### programme 307-AT
-
 <!-- tableau id=p044-t572 pages=44 -->
-programme 307-AT
+- **Titre** : programme 307-AT
 
 |  |  |  |
 | --- | --- | --- |
@@ -1122,23 +1084,21 @@ programme 307-AT
 <!-- p. 45 -->
 
 <!-- tableau id=p045-t173 pages=45 -->
-45
+- **Titre** : 45
 
 |  |  |  |
 | --- | --- | --- |
 | Réduction du plafond d'emplois entre 2010 et 2011 : |  | -767 |
 | Mesure - Correctif Chorus | 0 |  |
 | Mesure – Amendements | -3 | Amendement gouvernemental au PLF pour 2011 motivé par « l'ajustement des transferts aux départements et régions de services et d'agents ayant opté pour l'intégration dans la fonction publique territoriale » |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données transmises par le ministère.
+- **Source** : Cour des comptes à partir des données transmises par le ministère.
+<!-- /tableau -->
 
 ##### Facteurs d'évolution du plafond d'emplois 2011 sur le
 
-##### programme 216-CPPI
-
 <!-- tableau id=p045-t368 pages=45 -->
-programme 216-CPPI
+- **Titre** : programme 216-CPPI
 
 |  |  |  |
 | --- | --- | --- |
@@ -1152,10 +1112,8 @@ programme 216-CPPI
 | Mesure – Amendements |  | L’amendement gouvernemental de -3 ETPT au PLF 2011 ne porte que sur le programme 307-AT. |
 <!-- /tableau -->
 
-##### Le « 1 sur 2 » - Impact sur les effectifs du programme 216-CPPI
-
 <!-- tableau id=p045-t633 pages=45-46 -->
-Le « 1 sur 2 » - Impact sur les effectifs du programme 216-CPPI
+- **Titre** : Le « 1 sur 2 » - Impact sur les effectifs du programme 216-CPPI
 
 | Exécution du schéma d'emplois en ETP | 2011 | Triennal 2009-2011 |
 | --- | --- | --- |
@@ -1171,10 +1129,8 @@ Le « 1 sur 2 » - Impact sur les effectifs du programme 216-CPPI
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
 
-##### Le « 1 sur 2 » - Impact sur les effectifs du programme 307-AT
-
 <!-- tableau id=p046-t357 pages=46 -->
-Le « 1 sur 2 » - Impact sur les effectifs du programme 307-AT
+- **Titre** : Le « 1 sur 2 » - Impact sur les effectifs du programme 307-AT
 
 | Exécution du schéma d'emplois en ETP | 2011 | Triennal 2009-2011 |
 | --- | --- | --- |
@@ -1187,28 +1143,24 @@ Le « 1 sur 2 » - Impact sur les effectifs du programme 307-AT
 | Écart avec le "1 sur 2" théorique en ETP (7) = (4)-(6) | -210 | -919 |
 <!-- /tableau -->
 
-##### Programme 216-CPPI – Triennal 2009-2011 (AE)
-
 <!-- tableau id=p046-t581 pages=46 -->
-Programme 216-CPPI – Triennal 2009-2011 (AE)
+- **Titre** : Programme 216-CPPI – Triennal 2009-2011 (AE)
 
 | (M€) | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- |
 | Triennal2009-2011 | 58293 | 58804 | 59042 |
 | LFI | , 588,54 | , 599,17 | , 699,95 |
 | Exécution | 61758 | 63731 | 93349 |
-<!-- /tableau -->
 
-Source : MIOMCTI.
+- **Source** : MIOMCTI.
+<!-- /tableau -->
 
 <!-- p. 47 -->
 
 47
 
-##### Programme 216-CPPI – Triennal 2009-2011 (CP)
-
 <!-- tableau id=p047-t191 pages=47 -->
-Programme 216-CPPI – Triennal 2009-2011 (CP)
+- **Titre** : Programme 216-CPPI – Triennal 2009-2011 (CP)
 
 | (M€) | 2009 | 2010 |
 | --- | --- | --- |
@@ -1227,10 +1179,8 @@ Programme 216-CPPI – Triennal 2009-2011 (CP)
 
 Source : MIOMCTI.
 
-##### Programme 216-CPPI – Triennal 2011-2013 (AE)
-
 <!-- tableau id=p047-t363 pages=47 -->
-Programme 216-CPPI – Triennal 2011-2013 (AE)
+- **Titre** : Programme 216-CPPI – Triennal 2011-2013 (AE)
 
 | (M€) | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- |
@@ -1239,10 +1189,8 @@ Programme 216-CPPI – Triennal 2011-2013 (AE)
 | Exécution | 933,49 |  |  |
 <!-- /tableau -->
 
-##### Programme 216-CPPI – Triennal 2011-2013 (CP)
-
 <!-- tableau id=p047-t462 pages=47 -->
-Programme 216-CPPI – Triennal 2011-2013 (CP)
+- **Titre** : Programme 216-CPPI – Triennal 2011-2013 (CP)
 
 | (M€) | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- |

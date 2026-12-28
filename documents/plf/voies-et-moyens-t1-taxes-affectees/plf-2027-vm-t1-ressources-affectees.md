@@ -24,7 +24,7 @@ errata: []
 # Ressources affectées
 
 <!-- tableau id=p001-t003 feuille="Ressources affectées" plage=A3:W297 -->
-Annexe 2 du Voies et moyens T1 - Ressources affectées
+- **Titre** : Annexe 2 du Voies et moyens T1 - Ressources affectées
 
 | Nature juridique du bénéficiaire › Secteur | Nature juridique du bénéficiaire › Catégorie d'opérateur ou répartition nature juridique | Nature juridique du bénéficiaire › Catégorie d'opérateur ou nature juridique | Nature juridique du bénéficiaire › Numéro SIREN | Nature juridique du bénéficiaire › Programme | Rattachement d'un operateur › Mission | Rattachement d'un operateur › Programme | Code affectation | Bénéficiaire de la ressource › Code | Bénéficiaire de la ressource › Libellé | Ressource affectée › Code | Ressource affectée › Libellé | Rendement de la ressource affectée › Exécution 2025 | Rendement de la ressource affectée › Plafond 2025 | Rendement de la ressource affectée › Reversement BG 2025 | Rendement de la ressource affectée › Rendement prévisionnel 2026 | Rendement de la ressource affectée › Plafond 2026 | Rendement de la ressource affectée › Reversement BG 2026 | Rendement de la ressource affectée › Rendement prévisionnel 2027 | Rendement de la ressource affectée › Plafond 2027 | Rendement de la ressource affectée › Reversement BG 2027 | Référence juridique › Début du plafonnement | Référence juridique |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

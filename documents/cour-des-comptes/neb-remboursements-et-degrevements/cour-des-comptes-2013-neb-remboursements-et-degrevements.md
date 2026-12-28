@@ -203,10 +203,8 @@ L’évolution des dépenses de remboursements et dégrèvements est soumise à 
 
 ### I - Les dépenses de l’exercice et la gestion des crédits
 
-###### Dépenses de la mission R et D en 2013 (M€, CP)
-
 <!-- tableau id=p012-t549 pages=12 -->
-Dépenses de la mission R et D en 2013 (M€, CP)
+- **Titre** : Dépenses de la mission R et D en 2013 (M€, CP)
 
 |  | P. 200 | P. 201 | Mission R et D |
 | --- | --- | --- | --- |
@@ -236,10 +234,8 @@ En sens inverse, les dépenses du programme 201 ont été supérieures à la pr�
 
 ##### 1 - Le programme 200
 
-###### Crédits prévus en LFI pour le programme 200 (CP, millions d’euros)
-
 <!-- tableau id=p014-t255 pages=14 -->
-Crédits prévus en LFI pour le programme 200 (CP, millions d’euros)
+- **Titre** : Crédits prévus en LFI pour le programme 200 (CP, millions d’euros)
 
 | Intitulé | Prévision révisée pour 2012 (PLF 2013) | Exécution 2012 | Prévision 2013 (LFI 2013) |
 | --- | --- | --- | --- |
@@ -294,10 +290,8 @@ L’exécution 2012 est assez proche de la prévision révisée retenue dans le 
 
 ##### 2 - Le programme 201
 
-###### Crédits prévus en LFI pour le programme 201 (CP, millions d’euros)
-
 <!-- tableau id=p016-t228 pages=16 -->
-Crédits prévus en LFI pour le programme 201 (CP, millions d’euros)
+- **Titre** : Crédits prévus en LFI pour le programme 201 (CP, millions d’euros)
 
 | Action | Intitulé | Prévision révisée pour 2012 (PLF 2013) | Exécution 2012 | Prévision 2013 (LFI 2013) |
 | --- | --- | --- | --- | --- |
@@ -350,9 +344,9 @@ En consolidant le budget général et le comptes d’avances aux collectivités 
 | compte d'avances acomptes n solde n-1 | acomptes n-1 solde n-2 - restitutions n-2 | Dans le compte d'avances, les restitutions ne sont pas déduites des recettes, alors qu'elles sont déduites des dépenses |
 | › programme 201 | restitutions n-1 | Le programme 201 enregistre les restitutions alors qu'elles ne sont pas à la charge de l'Etat |
 |  |  | L'ensemble des enregistrements s'équilibre, au décalage d'exercice près. |
-<!-- /tableau -->
 
-Note : Les sommes enregistrées au cours d'un exercice n sont relatives à cet exercice ou aux deux exercices antérieurs (n-1 et n-2)
+- **Note** : Les sommes enregistrées au cours d'un exercice n sont relatives à cet exercice ou aux deux exercices antérieurs (n-1 et n-2)
+<!-- /tableau -->
 
 L’administration ne conteste pas l’analyse de la Cour et réfléchit à une solution. Mais elle indique que, compte tenu de la complexité de l’instruction à mener, la solution ne pourra être mise en œuvre avant le 1er janvier 2015.
 
@@ -367,10 +361,8 @@ L’administration ne conteste pas l’analyse de la Cour et réfléchit à une 
 
 a) Les ouvertures de crédits et l’exécution en 2013
 
-###### Crédits ouverts et exécutés sur le programme 200 en 2013 (en M€, CP)
-
 <!-- tableau id=p019-t280 pages=19 -->
-Crédits ouverts et exécutés sur le programme 200 en 2013 (en M€, CP)
+- **Titre** : Crédits ouverts et exécutés sur le programme 200 en 2013 (en M€, CP)
 
 |  | Intitulé | LFI 2013 | LFR 2013 | Exécution 2013 | Écart exécution / LFI | Écart exécution LFR |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -416,10 +408,8 @@ Cette sous-consommation résulte de corrections notables sur les deux principale
 
 Pour l’IS comme pour la TVA, la diminution des remboursements a accompagné une baisse des recettes nettes
 
-###### Prévisions et exécution des recettes brutes et nettes d’IS en 2013 (Md€)
-
 <!-- tableau id=p020-t421 pages=20 -->
-Prévisions et exécution des recettes brutes et nettes d’IS en 2013 (Md€)
+- **Titre** : Prévisions et exécution des recettes brutes et nettes d’IS en 2013 (Md€)
 
 |  | Exécution 2012 | LFI2013 | LFR 2013 | Exécution 2013 | Écart exécution - LFI | Écart exécution - LFR |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -436,10 +426,8 @@ Les remboursements d’excédents d’impôt sur les sociétés ont finalement r
 <!-- p. 21 -->
 <!-- entete-page: MISSION REMBOURSEMENTS ET DEGREVEMENTS 19 -->
 
-###### Prévisions et exécution des recettes brutes et nettes de TVA en 2013 (Md€)
-
 <!-- tableau id=p021-t234 pages=21 -->
-Prévisions et exécution des recettes brutes et nettes de TVA en 2013 (Md€)
+- **Titre** : Prévisions et exécution des recettes brutes et nettes de TVA en 2013 (Md€)
 
 | TVA | Exéc. 2012 | LFI 2013 | LFR 2013 | Exécution 2013 | Écart exécution - LFI | Écart exécution - LFR |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -463,10 +451,8 @@ Enfin la ligne « Autres » correspond aux dégrèvements de contribution social
 
 Les dépenses au titre de la prime pour l’emploi ont continué à diminuer en 2013, un peu plus que prévu en LFI. Le gel des seuils et du barème explique cette baisse continue.
 
-###### Restitutions au titre de la prime pour l’emploi en 2013 (M€)
-
 <!-- tableau id=p022-t348 pages=22 -->
-Restitutions au titre de la prime pour l’emploi en 2013 (M€)
+- **Titre** : Restitutions au titre de la prime pour l’emploi en 2013 (M€)
 
 | Année budgétaire | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- |
@@ -501,10 +487,8 @@ Pour l’action 13 - gestion de l’impôt, les dépenses exécutées sont très
 <!-- p. 24 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-###### Dépenses prévues et réalisées au titre des contentieux, y compris intérêts moratoires (millions d’euros)
-
 <!-- tableau id=p024-t197 pages=24 -->
-Dépenses prévues et réalisées au titre des contentieux, y compris intérêts moratoires (millions d’euros)
+- **Titre** : Dépenses prévues et réalisées au titre des contentieux, y compris intérêts moratoires (millions d’euros)
 
 |  | LFI | LFR | Dépense exécutée |
 | --- | --- | --- | --- |
@@ -562,10 +546,8 @@ b) L’évolution des dépenses entre 2012 et 2013
 <!-- p. 28 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-###### Évolution des dépenses du programme 200 entre 2012 et 2013 (en millions d’euros)
-
 <!-- tableau id=p028-t203 pages=28 -->
-Évolution des dépenses du programme 200 entre 2012 et 2013 (en millions d’euros)
+- **Titre** : Évolution des dépenses du programme 200 entre 2012 et 2013 (en millions d’euros)
 
 |  | Intitulé | Exécution 2012 | LFI 2013 | Exécution 2013 | Ecart 2013/2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -614,10 +596,8 @@ Les principales autres évolutions sont :
 
 a) Les ouvertures de crédits et l’exécution en 2013
 
-###### Prévisions et exécution des dépenses du programme 201 (millions d’euros)
-
 <!-- tableau id=p029-t440 pages=29 -->
-Prévisions et exécution des dépenses du programme 201 (millions d’euros)
+- **Titre** : Prévisions et exécution des dépenses du programme 201 (millions d’euros)
 
 | Action | Intitulé | LFI 2013 | LFR 2013 | Exécution 2013 | Écart exécution / LFI | Écart exécution LFR |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -633,10 +613,8 @@ Pour l’action 01, taxe professionnelle et contribution économique territorial
 <!-- p. 30 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-###### Détail de l’action 01 Taxe professionnelle - contribution économique territoriale en 2013 (millions d’euros)
-
 <!-- tableau id=p030-t203 pages=30 -->
-Détail de l’action 01 Taxe professionnelle - contribution économique territoriale en 2013 (millions d’euros)
+- **Titre** : Détail de l’action 01 Taxe professionnelle - contribution économique territoriale en 2013 (millions d’euros)
 
 |  | LFI 2013 | LFR 2013 | Exécution 2013 | Écart exécution /LFI | Écart exécution /LFR |
 | --- | --- | --- | --- | --- | --- |
@@ -677,10 +655,8 @@ Enfin, les ANV sont supérieures de 55 M€ à la prévision initiale, cet écar
 
 b) L’évolution des dépenses entre 2012 et 2013
 
-###### Évolution des dépenses du programme 201 entre 2012 et 2013 (en millions d’euros)
-
 <!-- tableau id=p031-t488 pages=31 -->
-Évolution des dépenses du programme 201 entre 2012 et 2013 (en millions d’euros)
+- **Titre** : Évolution des dépenses du programme 201 entre 2012 et 2013 (en millions d’euros)
 
 | Action | Intitulé | Exécution 2012 | Prévision 2013 (LFI 2013) | Exécution 2013 | Écart 2013/2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -706,10 +682,8 @@ Par ailleurs, les dégrèvements relatifs à la taxe d’habitation ont augment�
 
 Les dépenses de la mission R et D sont pour l’essentiel classées dans les dépenses d’intervention (titre 6). Quelques-unes relèvent du titre 3 : il s’agit notamment des ANV, des intérêts moratoires, des remises de débet.
 
-###### Dépenses de la mission par titres en 2013 (Md€ ; CP)
-
 <!-- tableau id=p032-t406 pages=32 -->
-Dépenses de la mission par titres en 2013 (Md€ ; CP)
+- **Titre** : Dépenses de la mission par titres en 2013 (Md€ ; CP)
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -901,10 +875,8 @@ Les huit recommandations de l’exercice 2012 sont reconduites en 2013.
 
 ###### Annexe - nomenclatures des programmes 200 et 201
 
-###### Nomenclature du programme 200
-
 <!-- tableau id=p043-t209 pages=43 -->
-Nomenclature du programme 200
+- **Titre** : Nomenclature du programme 200
 
 |  | Action 11 - mécanique de l'impôt |
 | --- | --- |
@@ -933,10 +905,8 @@ Nomenclature du programme 200
 <!-- p. 44 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
-###### Nomenclature du programme 201
-
 <!-- tableau id=p044-t191 pages=44 -->
-Nomenclature du programme 201
+- **Titre** : Nomenclature du programme 201
 
 |  |  |
 | --- | --- |

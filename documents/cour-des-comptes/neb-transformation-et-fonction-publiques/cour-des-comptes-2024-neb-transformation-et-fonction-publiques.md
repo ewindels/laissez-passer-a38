@@ -239,10 +239,8 @@ En LFI 2024, les autorisations d’engagement de la mission s’élèvent à 1,2
 
 Les crédits de paiement ouverts en LFI 2024 s’élèvent à 1,1 Md€, en légère diminution par rapport à ceux de 2023 (- 64,4 M€). La baisse de 88,5 M€ de crédits de paiement ouverts par rapport à 2023 pour le programme 349 - Transformation de l’action publique explique l’essentiel de la réduction des crédits de paiements de la mission.
 
-###### Tableau n° 1 : crédits ouverts en LFI pour 2024 par programme à périmètre courant
-
 <!-- tableau id=p015-t536 pages=15 -->
-Tableau n° 1 : crédits ouverts en LFI pour 2024 par programme à périmètre courant
+- **Titre** : Tableau n° 1 : crédits ouverts en LFI pour 2024 par programme à périmètre courant
 
 | En M€ | AE | Évolution LFI 2024/LFI 2023 | CP | Évolution LFI 2024/LFI 2023 |
 | --- | --- | --- | --- | --- |
@@ -252,9 +250,9 @@ Tableau n° 1 : crédits ouverts en LFI pour 2024 par programme à périmètre c
 | Programme 352 | 74,1 | 7 | 74,1 | 7 |
 | Programme 368 | 48,3 | 1,1 | 48,3 | 1,0 |
 | Mission | 1 253,5 | 1,5 | 1 095,7 | -0,9 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 [^19]: 19 En LFI 2024, les crédits du programme 148 relatifs à l’INSP sont inscrits sur le programme 129 - Coordination du travail gouvernemental.
 
@@ -553,10 +551,8 @@ Les enjeux attachés à la trajectoire budgétaire sont principalement ceux du p
 
 Le montant des restes à payer du programme 348 au 31 décembre 2024 est de 272,9 M€, en recul de 15 % par rapport à 2023. La réduction des restes à payer traduit l’avancement des travaux mais le détail des restes à payer 2024 révèle la part conséquente de ceux du nouveau dispositif « Transition écologique 2024 ».
 
-###### Tableau n° 2 : restes à payer du programme 348 en 2023 et 2024 (en M€)
-
 <!-- tableau id=p025-t530 pages=25 -->
-Tableau n° 2 :  restes à payer du programme 348 en 2023 et 2024 (en M€)
+- **Titre** : Tableau n° 2 :  restes à payer du programme 348 en 2023 et 2024 (en M€)
 
 | Restes à payer du programme | Au 31/12/2023 | Au 31/12/2024 |
 | --- | --- | --- |
@@ -564,9 +560,9 @@ Tableau n° 2 :  restes à payer du programme 348 en 2023 et 2024 (en M€)
 | Action 14 - 01 AAP Résilience | 60,2 | 53,7 |
 | Action 14 - 02 AAP Transition écologique 2024 | 0 | 50,5 |
 | Total | 322,3 | 272,9 |
-<!-- /tableau -->
 
-Source : DIE
+- **Source** : DIE
+<!-- /tableau -->
 
 Le programme 348 prévoit par ailleurs une trajectoire de travaux pour 2025 de 450 M€ en AE et 364 M€ en CP et, pour 2026, de 150 M€ en AE et 327 M€ en CP.
 
@@ -615,10 +611,8 @@ L’impact du plan de formation à la transition écologique est en cours d’é
 
 L’action sociale interministérielle renvoie aux politiques mises en place par l’État en sa qualité d’employeur. Elles se déclinent principalement en quatre prestations individuelles (le chèque-vacances, le CESU - garde d’enfant 0/6 ans, l’aide à l’installation des personnels de l’État et la prestation d’aide au maintien à domicile pour les pensionnés civils de l’État)37. Cinq dispositifs collectifs complètent les prestations de l’action sociale interministérielle : la réservation de berceaux en crèches, la rénovation et remise aux normes des restaurants inter-administratifs, le financement d’actions entreprises par les sections régionales interministérielles d’action sociale (SRIAS), la réservation de logements conventionnels et la mise en œuvre de dispositifs de logements temporaires.
 
-###### Tableau n° 3 : dépenses d’action sociale interministérielle par nature et par type d’aide
-
 <!-- tableau id=p029-t522 pages=29 -->
-Tableau n° 3 :  dépenses d’action sociale interministérielle par nature et par type d’aide
+- **Titre** : Tableau n° 3 :  dépenses d’action sociale interministérielle par nature et par type d’aide
 
 | Prestation | Aide | Dépenses 2023 en M€ | Dépenses 2024 en M€ |
 | --- | --- | --- | --- |
@@ -630,9 +624,9 @@ Tableau n° 3 :  dépenses d’action sociale interministérielle par nature et 
 | Collective | Rénovation des restaurants inter-administratifs | 11,1 | 15,7 |
 | Collective | Sections interministérielles régionales d’action sociale | 6,2 | 6,3 |
 | Collective | Logements temporaires | 0,75 | 1,4 |
-<!-- /tableau -->
 
-Source : DGAFP
+- **Source** : DGAFP
+<!-- /tableau -->
 
 [^37]: 37 Le détail de ces prestations est présenté en annexe.
 
@@ -657,10 +651,8 @@ LES POLITIQUES PUBLIQUES
 
 31
 
-###### Tableau n° 4 : financement des instituts régionaux d’administration (CP en exécution)
-
 <!-- tableau id=p031-t136 pages=31 -->
-Tableau n° 4 :  financement des instituts régionaux d’administration (CP en exécution)
+- **Titre** : Tableau n° 4 :  financement des instituts régionaux d’administration (CP en exécution)
 
 |  | En M€ |  | 2019 |  | 2020 |  | 2021 |  | 2022 |  | 2023 |  | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -671,9 +663,9 @@ Tableau n° 4 :  financement des instituts régionaux d’administration (CP en 
 | Subventions / ETPT |  | 63 |  | 62,1 |  | 63,1 |  | 62,1 |  | 72,3 |  | 91 |  |
 | (en K€) |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Subventions totales (en M€) |  |  | 75,4 |  | 70,1 |  | 70,5 |  | 71,4 |  | 85,5 |  | 72,3 |
-<!-- /tableau -->
 
-Source : DGAFP
+- **Source** : DGAFP
+<!-- /tableau -->
 
 #### C - Une évaluation en attente des classes « Prépas Talents »
 
@@ -704,10 +696,8 @@ LES POLITIQUES PUBLIQUES
 
 33
 
-###### Tableau n° 5 : prévisions des trois indicateurs de performance du programme 348
-
 <!-- tableau id=p033-t143 pages=33 -->
-Tableau n° 5 :  prévisions des trois indicateurs de performance du programme 348
+- **Titre** : Tableau n° 5 :  prévisions des trois indicateurs de performance du programme 348
 
 | Objectif | Intitulé | Réalisé 2021 | Réalisé 2022 | Réalisé 2023 | Prévision 2024 | Prévision 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -716,9 +706,9 @@ Tableau n° 5 :  prévisions des trois indicateurs de performance du programme 3
 | ›› Indicateur 1.2 | Optimisation de la surface occupée (indicateur en m² SUB de surfaces restituées en fin de programme) | 246 000 m² SUB | 243 000 m² SUB | 241 400 m² SUB | 241 400 m² SUB | 241 400 m² SUB |
 | ›› Objectif 2 | S’assurer de l’efficience des projets financés |  |  |  |  |  |
 | ››› Indicateur 2.1 | Efficience énergétique – Coût du kWhep économisé (indicateur en € investi / kWhep économisé en fin de programme) | 7,5 €/kWhep | 7,75 €/kWhep | 7,82 €/kWhep | 7,82 €/kWhep | 7,83 €/kWhep |
-<!-- /tableau -->
 
-Source : DIE
+- **Source** : DIE
+<!-- /tableau -->
 
 La circulaire PM 6425/SG du 23 novembre 2023 relative aux services publics écoresponsables45 n’a été prise en compte que marginalement dans les programmes, dans la mesure où les marchés de travaux de l’ensemble de cités administratives ont été signés avant le premier trimestre 2023 à l’exception de celle de Bourges.
 
@@ -735,10 +725,8 @@ Le financement de la mesure en 2024 est partagé entre le programme 348, pour 51
 
 Les dix-sept autres programmes budgétaires, comme par exemple le programme 214 - Soutien de la politique de l'éducation nationale, cofinancent les opérations pour un montant total de 87,6 M€. Ces cofinancements sont exécutés soit via un transfert sur le programme 348, soit directement sur le programme co-financeur.
 
-###### Tableau n° 6 : liste des dix premiers programmes ou opérateurs co-finançant des opérations d’accélération de la rénovation énergétique en 2024
-
 <!-- tableau id=p034-t227 pages=34 -->
-Tableau n° 6 :  liste des dix premiers programmes ou opérateurs co-finançant des opérations d’accélération de la rénovation énergétique en 2024
+- **Titre** : Tableau n° 6 :  liste des dix premiers programmes ou opérateurs co-finançant des opérations d’accélération de la rénovation énergétique en 2024
 
 | Programme ou opérateur | montants en M€ des co-financements |
 | --- | --- |
@@ -752,9 +740,9 @@ Tableau n° 6 :  liste des dix premiers programmes ou opérateurs co-finançant 
 | P156 Gestion fiscale et financière de l'État et du secteur public | 17 |
 | P349 Fonds pour la transformation de l'action publique (Ftap) | 17 |
 | CROUS de Bordeaux - Centre régional des œuvres universitaires et scolaires | 16 |
-<!-- /tableau -->
 
-Source : DIE
+- **Source** : DIE
+<!-- /tableau -->
 
 ### III - Programme 349 – Transformation publique
 
@@ -817,10 +805,8 @@ de -0,83 M€ HCAS entre la LFI 2024 et l’exécution réelle résulte notammen
 
 Le schéma d’emplois 2024 du programme 368 a été exécuté à hauteur de + 50 ETP, légèrement au-delà du schéma d’emplois accordé en LFI 2024 (+ 48 ETP). L’exécution est répartie de la façon suivante : - 2,4 ETP pour le CISRIH ; 0 ETP pour la DGAFP ; + 52,6 ETP pour la DITP. Le schéma d’emplois de la LFI (+ 48 ETP) reposait sur 129 entrées et 81 sorties (dont 3 retraites). L’exécution réelle ressort à + 50 ETP et traduit le solde des flux correspondant à 157 entrées et 107 sorties (dont 8 retraites).
 
-###### Tableau n° 7 : répartition du plafond d’emploi du programme par directions et service
-
 <!-- tableau id=p037-t288 pages=37 -->
-Tableau n° 7 :  répartition du plafond d’emploi du programme par directions et service
+- **Titre** : Tableau n° 7 :  répartition du plafond d’emploi du programme par directions et service
 
 |  | 2022 | Exécution 2022 | 2023 | Exécution 2023 | 2024 | Exécution 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -828,9 +814,9 @@ Tableau n° 7 :  répartition du plafond d’emploi du programme par directions 
 | Détail plafond d’emplois DGAFP (LFI+LFFG) | 186 | 175 | 191 | 179,8 | 194 | 181,6 |
 | Détail plafonds d’emplois DITP (LFI+LFFG) | 107 | 91,1 | 130 | 112,3 | 167 | 148,4 |
 | Plafonds d’emplois CISIRH (LFI + LFFG) | 140 | 128,5 | 149 | 140,2 | 153 | 144,8 |
-<!-- /tableau -->
 
-Source : SG des MEF. Note de lecture : Le programme 368 n’a été créé qu’en LFI 2022, les années antérieures (période de 2018 à 2021 inclus) ne sont donc pas retracées dans le tableau51.
+- **Source** : SG des MEF. Note de lecture : Le programme 368 n’a été créé qu’en LFI 2022, les années antérieures (période de 2018 à 2021 inclus) ne sont donc pas retracées dans le tableau51.
+<!-- /tableau -->
 
 Le solde des entrées et sorties à hauteur de 50 ETP génère un impact sur 2024 de 17 ETPT compte tenu des dates moyennes d’entrée et de sorties effectivement constatées, soit un impact au titre des extensions en année pleine (EAP) de 2024 sur 2025 de 33 ETPT.
 
@@ -852,10 +838,8 @@ Au 31 décembre 2024, les effectifs de l’agence de conseil interne s’élève
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
 
-##### Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2023
-
 <!-- tableau id=p040-t161 pages=40 -->
-Annexe n° 1 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2023
+- **Titre** : Annexe n° 1 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2023
 
 | N° | Recommandation formulée au sein de la note d’analyse de l’exécution budgétaire 2022 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -998,10 +982,8 @@ des dispositifs de logements temporaires sont mis en place au niveau déconcentr
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
 
-##### Annexe n° 5 : programmes, opérateurs et établissements publics cofinançant les actions du programme 348 en 2024 et montant des crédits
-
 <!-- tableau id=p046-t161 pages=46 -->
-Annexe n° 5 :  programmes, opérateurs et établissements publics cofinançant les actions du programme 348 en 2024 et montant des crédits
+- **Titre** : Annexe n° 5 :  programmes, opérateurs et établissements publics cofinançant les actions du programme 348 en 2024 et montant des crédits
 
 | Programme ou opérateur | Montants › M€ |
 | --- | --- |

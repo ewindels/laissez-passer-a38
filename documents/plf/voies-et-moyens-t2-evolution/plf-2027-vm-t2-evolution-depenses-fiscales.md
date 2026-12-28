@@ -24,7 +24,7 @@ errata: []
 # Bilan mesures 2026-2027
 
 <!-- tableau id=p001-t002 feuille="Bilan mesures 2026-2027" plage=A2:I120 -->
-Augmentation (+) ou diminution (-) des recettes fiscales de l'Etat en conséquence de la mesure (en M€)
+- **Titre** : Augmentation (+) ou diminution (-) des recettes fiscales de l'Etat en conséquence de la mesure (en M€)
 
 | Impôt | Numéro | Dépenses fiscales | Sort | Texte | Article | Nature | 2026 | 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -156,8 +156,9 @@ AMDT = Mesure adoptée par voie d'amendement
 
 # DFi parvenues à échéance
 
-<!-- tableau id=p002-t002 feuille="DFi parvenues à échéance" plage=A2:F12 unite="(en millions d'euros)" -->
-(en millions d'euros)
+<!-- tableau id=p002-t002 feuille="DFi parvenues à échéance" plage=A2:F12 -->
+- **Titre** : (en millions d'euros)
+- **Unité** : (en millions d'euros)
 
 | Impôt | Numéro | Dépenses fiscales parvenues à échéance | 2025 | 2026 | 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -189,8 +190,9 @@ Dépenses fiscales bornées classées par ordre croissant d'année de fin de fai
 
 2027
 
-<!-- tableau id=p003-t004 feuille="DFI fait générateur éteint" plage=A4:F73 unite="(en M€)" -->
-1996
+<!-- tableau id=p003-t004 feuille="DFI fait générateur éteint" plage=A4:F73 -->
+- **Titre** : 1996
+- **Unité** : (en M€)
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |

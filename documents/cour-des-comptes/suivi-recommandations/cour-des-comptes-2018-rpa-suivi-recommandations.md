@@ -30,7 +30,6 @@ errata: []
 ## Tome II Le suivi des recommandations
 
 <!-- p. 3 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 # Sommaire
 
@@ -60,7 +59,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 <!-- sommaire -->
 - 7 Les missions fiscales de la Douane : des coûts trop élevés, une modernisation et une simplification à mettre en œuvre — p. 307
@@ -75,7 +73,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 # Introduction
 
@@ -97,7 +94,6 @@ Rendre mieux compte des résultats et de l’efficacité de leurs interventions 
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 L’examen par la Cour des suites données aux interventions des juridictions financières repose sur l’organisation suivante, dont les principes sont repris dans les normes professionnelles dont elle s’est dotée :
 
@@ -122,7 +118,6 @@ Le présent tome II s’ouvre sur deux premiers chapitres :
 - le chapitre II concerne le suivi des recommandations formulées par les chambres régionales et territoriales des comptes aux collectivités
 
 <!-- p. 7 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 INTRODUCTION
 
@@ -156,7 +151,6 @@ Pour la deuxième catégorie (orange ; deuxième partie), sept exemples illustre
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 - la gestion des amendes de circulation : une dématérialisation achevée, des insuffisances à surmonter ;
 
@@ -179,7 +173,6 @@ Pour la troisième catégorie (rouge ; troisième partie), trois cas illustrent 
 - les stations de ski des Alpes du Nord face au réchauffement climatique : une vulnérabilité croissante, le besoin d’un nouveau modèle de développement.
 
 <!-- p. 9 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 # Chapitre I
 
@@ -199,7 +192,6 @@ Ainsi, le suivi 2017 des recommandations a porté sur 1 647 recommandations.
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ### I - L’évolution de l’indicateur de suivi
 
@@ -209,22 +201,19 @@ Cet indicateur synthétique rend compte des suites données par leurs destinatai
 
 L’indicateur de suivi est défini comme la part, dans les recommandations les plus significatives formulées au cours de la période, de celles qui ont été suivies d’une mise en œuvre effective. Pour être considérée comme effective, elle peut être cotée, soit totalement suivie, soit partiellement suivie (mise en œuvre en cours ou mise en œuvre incomplète).
 
-###### Tableau n° 1 : évolution de l’indicateur de suivi des recommandations pour les trois dernières années
-
 <!-- tableau id=p010-t501 pages=10 -->
-Tableau n° 1 : évolution de l’indicateur de suivi des recommandations pour les trois dernières années
+- **Titre** : Tableau n° 1 : évolution de l’indicateur de suivi des recommandations pour les trois dernières années
 
 |  | 2015 (suivi des recommandations formulées en 2012, 2013 et 2014) | 2016 (suivi des recommandations formulées en 2013, 2014 et 2015) | 2017 (suivi des recommandations formulées en 2014, 2015 et 2016) |
 | --- | --- | --- | --- |
 | Nombre de recommandations faisant l’objet d’un suivi | 1 792 | 1 623 | 1 647 |
 | dont recommandations partiellement ou totalement mises en œuvre | 1 256 | 1 168 | 1 197 |
 | soit | 70 % | 72 % | 72,7 % |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
 <!-- p. 11 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2017
 
@@ -234,10 +223,8 @@ Après une augmentation significative du nombre de recommandations formulées et
 
 L’indicateur de suivi des recommandations connaît une légère amélioration en 2017 : 72,7 % des recommandations sont totalement ou partiellement mises en œuvre. Ainsi, sur 1 647 recommandations suivies en 2017, 1 197 ont été partiellement ou totalement mises en œuvre.
 
-###### Tableau n° 2 : cotation des recommandations suivies en 2017
-
 <!-- tableau id=p011-t357 pages=11 -->
-Tableau n° 2 : cotation des recommandations suivies en 2017
+- **Titre** : Tableau n° 2 : cotation des recommandations suivies en 2017
 
 | Cotation | 2015 (suivi des recommandations formulées en 2012, 2013 et 2014) › Nombre | 2015 (suivi des recommandations formulées en 2012, 2013 et 2014) › % | 2016 (suivi des recommandations formulées en 2013, 2014 et 2015) › Nombre | 2016 (suivi des recommandations formulées en 2013, 2014 et 2015) › % | 2017 (suivi des recommandations formulées en 2014, 2015 et 2016) › Nombre | 2017 (suivi des recommandations formulées en 2014, 2015 et 2016) › % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -248,15 +235,14 @@ Tableau n° 2 : cotation des recommandations suivies en 2017
 | Devenue sans objet | 27 | 1,5 % | 21 | 1,3 % | 16 | 1 % |
 | Refus de mise en œuvre | 142 | 7,9 % | 118 | 7,3 % | 93 | 5,6 % |
 |  | 1 792 | 100 % | 1 623 | 100 % | 1 647 | 100 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Toutefois, il convient de remarquer que les recommandations totalement mises en œuvre sont en baisse de 0,8 point et que l’amélioration de l’indicateur global est liée à la progression des recommandations partiellement mises en œuvre qui augmentent de 1,5 point. Les recommandations qui ont fait l’objet d’un refus de mise en œuvre sont en baisse de 1,7 point par rapport à 2016.
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ### II - Des rythmes différents de mises en œuvre
 
@@ -273,7 +259,6 @@ Enfin, dans certains cas, les recommandations de la Cour restent, au moins un te
 Ces exemples illustrent la contribution de la Cour à l’amélioration non seulement de la gestion publique, mais aussi de l’efficacité et de l’efficience des politiques publiques.
 
 <!-- p. 13 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2017
 
@@ -305,7 +290,6 @@ Dans un référé du 21 juillet 20172 adressé aux ministres de l’économie et
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Ce programme a pour objet de rembourser à diverses compagnies d’assurances et mutuelles, le coût de l’indexation sur les prix des rentes qu’elles versent à certains de leurs clients, en application de contrats d’assurance vie. Ce dispositif a été institué à partir de 1948, en même temps que l’État imposait aux assureurs d’indexer le niveau des rentes sur le coût de la vie, à une époque de forte inflation. L’État rembourse avec une année de décalage et sur justifications les dépenses exposées par les assureurs.
 
@@ -318,7 +302,6 @@ La Cour a rappelé que la charge prévisible du dispositif sur les comptes publi
 Le Gouvernement a décidé, lors de la préparation du projet de loi de finances pour 2018, de suivre la recommandation de la Cour et a proposé dans l’article 55 la suppression du droit à remboursement qui sera effective au 1er janvier 2019, les crédits ouverts en 2018 remboursant les dépenses exposées en 2017.
 
 <!-- p. 15 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2017
 
@@ -348,7 +331,6 @@ Par ailleurs, la recommandation relative à la formalisation de la stratégie de
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 d) L’externalisation du traitement des demandes de visa à l’étranger
 
@@ -371,7 +353,6 @@ Dans son rapport public annuel de 20165, la Cour des comptes, a formulé six rec
 [^4]: 4 Cour des comptes, Rapport public annuel 2017, Tome II. L’externalisation du traitement des demandes de visa à l’étranger : une réforme réussie, un succès à conforter, p. 177-194. La Documentation française, février 2017, 525 p., disponible sur www.ccomptes.fr 5 Cour des comptes, Rapport public annuel 2016, Tome II. La lutte contre la fraude fiscale, des progrès à confirmer, p. 357-358. La Documentation française, février 2016, 639 p., disponible sur www.ccomptes.fr
 
 <!-- p. 17 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2017
 
@@ -399,7 +380,6 @@ Dans son rapport public annuel de février 20166, la Cour s’était montrée tr
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Les objectifs quantitatifs visés par le Gouvernement n’ont jamais été atteints et une part importante des jeunes bénéficiaires s’est avérée déjà présente dans les entreprises, si bien que l’effet du dispositif sur le niveau du chômage est apparu négligeable.
 
@@ -418,7 +398,6 @@ Dans son rapport public annuel de 20167, la Cour a examiné les suites données 
 [^7]: 7 Cour des comptes, Rapport public annuel 2016, Tome II. La lutte contre le tabagisme : une politique à consolider, p. 325-348. La Documentation française, février 2016, 639 p., disponible sur www.ccomptes.fr
 
 <!-- p. 19 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2017
 
@@ -440,7 +419,6 @@ Par ailleurs, certaines évolutions en cours peuvent être annonciatrices de mes
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### 1 - La mise en œuvre des recommandations de la Cour par le ministère de la justice
 
@@ -459,7 +437,6 @@ S’agissant de la protection juridique des majeurs, les réformes engagées dé
 [^8]: 8 Cour des comptes, Communication à la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale, La protection juridique des majeurs. Septembre 2016, 117 p., disponible sur www.ccomptes.fr 9 Cour des comptes, Référé, Les écoles de formation du ministère de la justice. 22 décembre 2014, 6 p., disponible sur www.ccomptes.fr
 
 <!-- p. 21 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2017
 
@@ -485,7 +462,6 @@ Ainsi, la date de mise en service complète de ce système a été confirmée po
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 b) La refonte du circuit de paie des agents de l’État
 
@@ -502,7 +478,6 @@ Toutefois, d’autres améliorations devront conduire à la mise en œuvre d’u
 [^11]: 11 Cour des comptes, Rapport public annuel 2015, Tome I volume 2. La refonte des circuits de paye des agents de l’État : un échec coûteux, p. 65-92. La Documentation française, février 2015, 455 p., disponible sur www.ccomptes.fr
 
 <!-- p. 23 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2017
 
@@ -526,7 +501,6 @@ La mise en place du site internet majdc.fr doit permettre fin 2017 d’automatis
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Ainsi la réforme de la JDC paraît bien lancée même s’il convient de noter que deux recommandations n’ont fait l’objet d’aucune réponse de la part du ministère des Armées.
 
@@ -541,7 +515,6 @@ Ce progrès au bénéfice des collectivités locales s’accompagnera de gains d
 [^13]: 13 Cour des comptes, Référé, Les concours financiers de l’État aux collectivités territoriales – l’exécution des prélèvements sur les recettes de l’État et la gestion du FCTVA. 11 juin 2015, 9 p., disponible sur www.ccomptes.fr
 
 <!-- p. 25 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2017
 
@@ -563,7 +536,6 @@ Enfin, la troisième recommandation sur le respect de la réglementation en vigu
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 b) Pôle Emploi à l’épreuve du chômage de masse
 
@@ -578,7 +550,6 @@ S’agissant des entreprises, au-delà des équipes dédiées à la relation ave
 [^15]: 15 Cour des comptes, Rapport public thématique, Pôle emploi à l’épreuve du chômage de masse. La Documentation française, juillet 2015, 176 p., disponible sur www.ccomptes.fr
 
 <!-- p. 27 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2017
 
@@ -600,7 +571,6 @@ Ainsi, s’agissant de la meilleure intégration de la grande vitesse aux choix 
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 La Cour recommandait aussi de faire prévaloir l’évaluation socio-économique des projets de LGV dont la réalisation est prévue d’ici 2030 et leur contre-expertise par le commissariat général à l’investissement (CGI), y compris pour ceux ayant fait l’objet d’une enquête d’utilité publique avant le 23 décembre 2013. L’instruction du Gouvernement du 16 juin 2014 et la note technique de la direction générale des infrastructures, des transports et de la mer (DGITM) du 27 juin 2014 témoignent de la prise en compte des améliorations méthodologiques dans ce domaine.
 
@@ -611,7 +581,6 @@ Enfin, la Cour recommandait de concentrer en priorité les moyens financiers sur
 Dans 17,1 % des cas, les recommandations de la Cour ne font l’objet que d’une mise en œuvre partielle dans leur contenu. Seule une partie de la recommandation est alors suivi d’effet. Par ailleurs, le suivi des recommandations formalisé pendant trois années suivant leur publication permet de mettre en évidence que certaines améliorations peuvent dans certains cas ne pas aboutir à une mise en œuvre totale dans ce délai.
 
 <!-- p. 29 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2017
 
@@ -637,7 +606,6 @@ Sur les onze recommandations formulées dans le rapport de 2014, une seule n’a
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Sur les huit recommandations formulées fin 2015, quatre peuvent être considérées comme en cours de mise en œuvre. Elles concernent la fin du recours à des opérateurs écrans, mise en œuvre pour le PIA 3, la poursuite de la simplification des procédures de sélection et de gestion des opérations, l’amélioration de la définition des données budgétaires et des résultats et l’amélioration du pilotage interministériel et transversal du PIA, qui est en cours de refonte pour le PIA 3.
 
@@ -660,7 +628,6 @@ Sept trésoreries d’ambassade demeurent en activité et sont principalement en
 [^19]: 19 Cour des comptes, Rapport public annuel 2015, Tome I volume 2. Les trésoreries auprès des ambassades de France : une survivance injustifiée, p. 9-21. La Documentation française, février 2015, 455 p., disponible sur www.ccomptes.fr
 
 <!-- p. 31 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2017
 
@@ -684,7 +651,6 @@ S’agissant de l’objectif de tendre vers une comptabilisation effective des e
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Enfin, la Cour recommandait de clarifier le régime de TVA et celui des cotisations sociales applicables aux collaborateurs occasionnels du service public de la justice. Sur ce plan, les évolutions intervenues, tant sur le plan fiscal qu’en matière de prélèvements sociaux, restent minimes.
 
@@ -705,7 +671,6 @@ Ainsi, l’ordonnance n° 2017-644 du 27 avril 2017 relative à l'adaptation des
 [^21]: 21 Cour des comptes, Rapport public annuel 2017, Tome I. L’Ordre national des chirurgiens-dentistes : retrouver le sens de ses missions de service public, p. 116-141. La Documentation française, février 2017, 760 p., disponible sur www.ccomptes.fr
 
 <!-- p. 33 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2017
 
@@ -729,7 +694,6 @@ Afin de mettre fin à ces distorsions, la Cour a recommandé d’établir un cad
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Les pouvoirs publics ont partiellement donné suite à cette demande, en formalisant dans le cadre d’une annexe au projet de loi de programmation des finances publiques pour les années 2018 à 2022 une « charte relative à la détermination de l’évolution de l’ONDAM » qui a pour objet, « en précisant les modalités de prise en compte des modifications de champ dans le calcul de la norme, de déterminer l’évolution de la dépense au sein de l’ONDAM à champ constant ».
 
@@ -740,7 +704,6 @@ A contrario, la « charte » de l’ONDAM est muette sur trois distorsions relev
 Par ailleurs, l’excès éventuel de mesures de fin de gestion sur les enveloppes « fermées » de dépenses par rapport au dépassement constaté sur les enveloppes « non fermées » (soins de ville, séjours dans les établissements de santé) n’est pas pris en compte dans le taux de progression des dépenses, tout en l’étant dans le montant des dépenses. Ce mode de calcul du taux de progression vise à traduire le fait qu’il ne sera
 
 <!-- p. 35 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2017
 
@@ -764,7 +727,6 @@ Toutefois, malgré cette évolution, la Cour considère que la mise en œuvre de
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Pour 93 recommandations suivies en 2017 (soit 5,6 %), leur absence de mise en œuvre tient plutôt au refus explicite des administrations concernées.
 
@@ -781,7 +743,6 @@ De manière générale, le ministère indique qu’un bilan de la dernière réf
 [^24]: 24 Cour des comptes, Rapport public thématique, Le coût du lycée. La Documentation française, septembre 2015, 133 p., disponible sur www.ccomptes.fr
 
 <!-- p. 37 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2017
 
@@ -803,7 +764,6 @@ Ainsi, les 3,5 Md€ d’aides publiques à la souscription d’une assurance co
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Or, l’état de santé des salariés et des membres de leurs familles couverts par des contrats collectifs d’entreprise est en moyenne meilleur que celui des personnes, en grande partie inactives, couvertes par des contrats individuels. Tandis qu’une partie des contrats collectifs ont été négociés par les entreprises, soit directement, soit collectivement dans le cadre des branches professionnelles, les contrats individuels sont des contrats d’adhésion généralement tarifés en fonction du principal facteur prédictif de l’état de santé de leurs souscripteurs que constitue leur âge. À cet égard, le déport des salariés vers les contrats collectifs conduit à faire reposer le financement des contrats individuels sur des adhérents à l’âge moyen plus élevé.
 
@@ -816,7 +776,6 @@ c) Les services économiques à l’étranger des ministères économiques et fi
 [^26]: 26 Cour des comptes, Référé, Les services économiques à l’étranger des ministères économiques et financiers. 3 septembre 2014, 6 p., disponible sur www.ccomptes.fr
 
 <!-- p. 39 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2017
 
@@ -840,7 +799,6 @@ Or la Cour faisait le constat que ses conditions de pilotage, de suivi et de con
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Par ailleurs, la modélisation des bénéfices économiques des taux réduits de TVA n’a pas fait l’objet de la part du ministère chargé du logement de travaux récents, et le ministère chargé de l’économie (direction générale du Trésor) déclare ne pas être outillé pour évaluer rigoureusement les effets des taux réduits de TVA sectoriels.
 
@@ -855,7 +813,6 @@ L’absence d’installation de services des ministères sociaux à Metz auprès
 Enfin, la question du temps de travail des fonctionnaires est également un sujet sensible pour lequel un refus de mise en œuvre apparaît comme un moyen de reculer des réformes structurelles importantes dans ce domaine (exemple du refus de réviser le régime de travail des douaniers dans les aéroports parisiens).
 
 <!-- p. 41 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2017
 
@@ -877,7 +834,6 @@ Dans son insertion au rapport public annuel de 2017 sur le Muséum d’histoire 
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Sur le premier point, le ministère de l’enseignement supérieur et de la recherche a expressément indiqué qu’il n’entendait pas suivre la Cour dans sa remise en question de l’existence de corps spécifiques des enseignants-chercheurs du Muséum. Il justifie ce refus par plusieurs arguments : les obligations de service spécifiques de ces corps, la résolution des difficultés de gestion statutaire relevées par la Cour et une absence de partage du constat d’un manque d’attractivité des corps concernés.
 
@@ -892,7 +848,6 @@ Au stade de sa formulation, dès lors qu’une recommandation vise à réduire l
 Le suivi annuel permet à la Cour, lorsqu’une recommandation s’y prête, de chiffrer les effets plus ou moins directs de ses interventions antérieures. Dans certains cas, la Cour peut ainsi apprécier les économies potentielles ou effectivement réalisées résultant de la mise en œuvre d’une recommandation qu’elle a formulée. Ces estimations se révèlent difficiles à réaliser et doivent donc être appréciées avec prudence, dans la mesure où un chiffrage fiable suppose souvent un recul de plusieurs années.
 
 <!-- p. 43 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2017
 
@@ -914,7 +869,6 @@ Dès lors, la Cour a recommandé d’utiliser efficacement le levier des nouveau
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Le plan ONDAM 2015-2017 ne comporte pas d’objectifs d’économies qui seraient spécifiquement liées à une rationalisation des volumes d’actes et de prestations prescrits par les établissements de santé et réalisés au sein de ces derniers. Le projet de loi de financement de la sécurité sociale pour 2018 mentionne un objectif de 250 M€ d’économies annuelles au titre des prescriptions hospitalières, principalement au titre de celles exécutées en ville, par rapport à la hausse tendancielle des dépenses.
 
@@ -923,7 +877,6 @@ La structure et la tarification des séances de dialyse des patients atteints d�
 Dans le cadre du plan ONDAM 2015-2017, ont été programmées 80 M€ d’économies sur les tarifs des séances de dialyse en cumul. Les baisses de tarifs sont mises en œuvre par la voie d’arrêtés annuels fixant les tarifs des actes effectués par les différentes catégories d’établissements de santé. Afin de réduire la place des centres lourds dans l’ensemble des prises en charge, les tarifs des séances de dialyse correspondantes ont été
 
 <!-- p. 45 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2017
 
@@ -941,7 +894,6 @@ En convergence avec les analyses de la Cour, mais sur un périmètre plus étroi
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Pour leur part, les modalités de rémunération des officines n’ont pas été révisées. Or, comme l’a souligné la Cour dans son rapport public annuel sur la sécurité sociale de 201732, les coûts de distribution des génériques par les pharmacies d’officine sont particulièrement élevés et absorbent une grande partie des économies permises par leur diffusion croissante : pour 2016, ils peuvent être estimés à 2,2 Md€, soit la moitié des 4,4 Md€ de dépenses remboursables par l’assurance maladie au titre des ventes de génériques. Ce montant intègre non seulement la rémunération réglementée des officines, mais aussi les rétributions complémentaires connues qui leur sont accordées par les entreprises pharmaceutiques et par les distributeurs en gros. Il justifierait d’augmenter très significativement le taux de la décote du prix des génériques par rapport aux médicaments princeps, fixé à 60 % par l’accord-cadre entre le comité économique des produits de santé (CEPS), qui négocie le prix des médicaments pour le compte des pouvoirs publics, et les représentants des entreprises pharmaceutiques (LEEM). Une économie de 800 M€ est envisageable à ce titre.
 
@@ -952,7 +904,6 @@ Suivant une recommandation de la Cour, les pouvoirs publics ont, sur le modèle 
 [^32]: 32 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale 2017. La Documentation française, septembre 2017, 729 p., disponible sur www.ccomptes.fr
 
 <!-- p. 47 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2017
 
@@ -970,7 +921,6 @@ Dans son rapport public annuel sur la sécurité sociale de 201533, la Cour a so
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Dans une communication de 2016 à la commission des affaires sociales du Sénat sur l’imagerie médicale35 (près de 6 Md€ de dépenses d’assurance maladie par an au total, dont 3,9 Md€ en ville et 2 Md€ en établissement de santé), la Cour a recommandé de réviser en priorité le montant des forfaits techniques afin de tenir compte de l’évolution des techniques et de la réalisation de gains de productivité et d’écarter ainsi les effets de rente propres à l’absence d’actualisation des tarifs. Par rapport à la prolongation des tendances actuelles de dépenses, elle estimait ainsi que 190 M€ d’économies pouvaient être dégagées en hypothèse basse par une rationalisation des prescriptions et des baisses de tarifs et 460 M€ en hypothèse haute.
 
@@ -985,7 +935,6 @@ Dans son rapport public annuel sur la sécurité sociale de 2015, la Cour a soul
 [^35]: 35 Cour des comptes, Communication à la commission des affaires sociales du Sénat, L’imagerie médicale. Avril 2016, 163 p., disponible sur www.ccomptes.fr
 
 <!-- p. 49 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2017
 
@@ -1001,7 +950,6 @@ Ces évolutions encore partielles de l’organisation des activités des organis
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### 2 - La mise en œuvre des recommandations de rationalisation et de mutualisation souvent génératrices d’économies
 
@@ -1020,7 +968,6 @@ Dans le cadre du suivi du rapport particulier de 2015 relatif aux activités soc
 [^36]: 36 Cour des comptes, Référé, Caisse des dépôts et consignations, banque du service public de la justice. 12 février 2015, 7 p., disponible sur www.ccomptes.fr 37 Cour des comptes, Rapport particulier, Les activités sociales et culturelles en faveur des agents de la Poste. Juillet 2015, 92 p., disponible sur www.ccomptes.fr
 
 <!-- p. 51 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SUIVI DES RECOMMANDATIONS DE LA COUR EN 2017
 
@@ -1041,7 +988,6 @@ Le chapitre II présente pour la première fois le bilan du suivi des recommanda
 [^38]: 38 Cour des comptes, Rapport public annuel 2016, Tome I. Les facteurs face au défi de la baisse du courrier : des mutations à accélérer, p. 397-428. La Documentation française, février 2016, 696 p., disponible sur www.ccomptes.fr
 
 <!-- p. 53 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 # Chapitre II
 
@@ -1057,7 +1003,6 @@ L’article 107 de la loi n° 2015-991 du 7 août 2015, portant nouvelle organis
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Chaque CRC rédige une synthèse des différents rapports, laquelle est présentée par son président à la conférence territoriale de l’action publique (CTAP) et transmise à la Cour des comptes. Conformément aux dispositions de l’article L. 143-9 du code des juridictions financières, le présent chapitre propose, pour la première fois, une synthèse des rapports de suivi des recommandations réalisés par l’ensemble des chambres régionales et territoriales des comptes. Ces dispositions légales s’appliquent au seul contrôle des comptes et de la gestion, parmi les trois missions attribuées aux chambres régionales des comptes et n’intéressent pas l’ensemble des organismes soumis au contrôle des CRC puisqu’elles ne concernent que les seules collectivités locales (communes, départements, régions) et les établissements publics de coopération intercommunale à fiscalité propre.
 
@@ -1072,7 +1017,6 @@ Pour cette première étude nationale, la période retenue par les chambres rég
 Chaque chambre régionale a adressé à la Cour une synthèse récapitulant les rapports de suivi qui lui ont été adressés à sa demande. Les synthèses sont donc bâties sur une base déclarative. Elles reposent sur l'exploitation des rapports de suivi que chaque CRTC a reçus des ordonnateurs des collectivités territoriales et des EPCI à fiscalité propre de sa région et sur l’appréciation qui a pu en être donnée, sans que la chambre concernée ait mené de nouvelles investigations ni contredit avec eux. Dans certains cas, des éclaircissements ou compléments ont été sollicités.
 
 <!-- p. 55 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SUIVI DES RECOMMANDATIONS DES CHAMBRES RÉGIONALES ET TERRITORIALES DES COMPTES EN 2017
 
@@ -1080,10 +1024,8 @@ LE SUIVI DES RECOMMANDATIONS DES CHAMBRES RÉGIONALES ET TERRITORIALES DES COMPT
 
 Durant la période retenue, 358 rapports d’observations définitives, retraçant 2 021 recommandations formulées par les CRTC, sont concernés par ces nouvelles dispositions légales.
 
-###### Tableau n° 1 : rapports de suivi transmis conformément à la loi NOTRé
-
 <!-- tableau id=p055-t248 pages=55 -->
-Tableau n° 1 : rapports de suivi transmis conformément à la loi NOTRé
+- **Titre** : Tableau n° 1 : rapports de suivi transmis conformément à la loi NOTRé
 
 | CRTC | rapports CRTC sur la période Nombre de | rapports de suivi transmis par les collectivités Nombre de | % des rapports transmis | recommandations Nombre de initiales | recommandations avec un rapport Nombre de de suivi |
 | --- | --- | --- | --- | --- | --- |
@@ -1108,13 +1050,12 @@ Tableau n° 1 : rapports de suivi transmis conformément à la loi NOTRé
 | Nouvelle Calédonie | 3 | 2 | 67 % | 65 | 52 |
 | Polynésie française | 3 | 3 | 100 % | 22 | 22 |
 | Total | 358 | 307 | 86 % | 2 021 | 1 703 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 En réponse, les CRTC ont reçu 307 rapports de suivi qui fondent la présente synthèse, laquelle porte au total sur 1 703 recommandations, 51 ordonnateurs n’ayant pas satisfait à l’obligation légale.
 
@@ -1133,7 +1074,6 @@ Si, dans la grande majorité des cas, les chambres régionales constatent que le
 Les réponses apportées consistent parfois en des affirmations et en l’énoncé d’intentions qui sont assez peu développées et justifiées par des pièces à l’appui de ces déclarations. À cet égard, très peu d’organismes présentent un calendrier de mise en œuvre et des détails sur les modalités envisagées. La plupart des chambres régionales et territoriales constatent qu’en dehors de quelques rares cas, les rapports sont peu détaillés dans la description des mesures prises ou des processus enclenchés. De même, le chiffrage des mesures reste l’exception, ce qui limite l’appréciation qui peut être donnée, tant pour les CRTC que pour les assemblées délibérantes.
 
 <!-- p. 57 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SUIVI DES RECOMMANDATIONS DES CHAMBRES RÉGIONALES ET TERRITORIALES DES COMPTES EN 2017
 
@@ -1157,21 +1097,18 @@ En matière de régularité, de l’ensemble des rapports de suivi transmis aux 
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
-
-###### Tableau n° 2 : classement des recommandations par nature
 
 <!-- tableau id=p058-t242 pages=58 -->
-Tableau n° 2 : classement des recommandations par nature
+- **Titre** : Tableau n° 2 : classement des recommandations par nature
 
 | Classement | Nombre de recommandations | En % du nombre de recommandations |
 | --- | --- | --- |
 | Régularité | 888 | 52,1 % |
 | Performance | 815 | 47,9 % |
 | Total | 1 703 | 100 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Si une plus grande diversité caractérise les recommandations relevant de la performance, deux catégories s’en détachent néanmoins : la mise en place, en matière d’investissement, de plans pluriannuels d’investissement ou l’élaboration de procédures dans le domaine de la commande publique.
 
@@ -1184,7 +1121,6 @@ Quatre cent dix des 1 703 recommandations (soit 24,1 %) intéressent la gouverna
 Enfin, la participation des CRTC aux travaux de la formation inter-juridictions sur les finances publiques locales, dont le thème d’enquête en 2016 portait sur la gestion de la fonction publique territoriale, explique, pour partie, la part des recommandations concernant la gestion des ressources humaines (près de 20 %), lesquelles portent, le plus souvent, sur le respect de la durée légale du travail, fréquemment mis à mal par l’octroi aux agents de jours de congés sans base légale ou réglementaire, et sur les
 
 <!-- p. 59 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SUIVI DES RECOMMANDATIONS DES CHAMBRES RÉGIONALES ET TERRITORIALES DES COMPTES EN 2017
 
@@ -1192,10 +1128,8 @@ LE SUIVI DES RECOMMANDATIONS DES CHAMBRES RÉGIONALES ET TERRITORIALES DES COMPT
 
 modalités d’attribution des rémunérations accessoires versées aux agents dans les collectivités.
 
-###### Tableau n° 3 : classement des recommandations par domaine
-
 <!-- tableau id=p059-t242 pages=59 -->
-Tableau n° 3 : classement des recommandations par domaine
+- **Titre** : Tableau n° 3 : classement des recommandations par domaine
 
 | Cotation | Nombre de recommandations | En % |
 | --- | --- | --- |
@@ -1207,9 +1141,9 @@ Tableau n° 3 : classement des recommandations par domaine
 | Situation patrimoniale | 84 | 4,9 % |
 | Relations avec les tiers | 152 | 8,9 % |
 | Total | 1 703 | 100 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ### II - La prise en compte des recommandations
 
@@ -1221,12 +1155,9 @@ L’échelle de cotation permet de distinguer les recommandations totalement mis
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
-
-###### Tableau n° 4 : cotation des recommandations suivies en 2016
 
 <!-- tableau id=p060-t198 pages=60 -->
-Tableau n° 4 : cotation des recommandations suivies en 2016
+- **Titre** : Tableau n° 4 : cotation des recommandations suivies en 2016
 
 | Cotation | Nombre de recommandations suivies | En % du nombre de recommandations |
 | --- | --- | --- |
@@ -1237,9 +1168,9 @@ Tableau n° 4 : cotation des recommandations suivies en 2016
 | Devenue sans objet | 74 | 4,3 % |
 | Refus de mise en œuvre | 30 | 1,8 % |
 | Total | 1 703 | 100 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Pour apprécier le degré de mise en œuvre des recommandations formulées, les chambres régionales se sont parfois heurtées à des difficultés d’analyse, faute de justifications ou d’explications suffisantes.
 
@@ -1252,7 +1183,6 @@ Inversement, d’autres recommandations, nécessitant des réformes structurelle
 Enfin, dans certains cas, les recommandations formulées par les CRTC restent, au moins un temps, sans effet, ou, pour 1,8 % d’entre elles, font l’objet d’un refus explicite de la part des collectivités concernées.
 
 <!-- p. 61 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SUIVI DES RECOMMANDATIONS DES CHAMBRES RÉGIONALES ET TERRITORIALES DES COMPTES EN 2017
 
@@ -1276,7 +1206,6 @@ La ville d’Herblay (Val d’Oise), sur la recommandation de mettre en place un
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 La commune de La Possession (La Réunion) a manifesté dès le stade des observations définitives la volonté de s’appuyer sur le rapport de la CRC La Réunion pour guider son action et moderniser son administration et l’engagement d’un processus de fiabilisation de ses comptes peut être regardé comme une recommandation de performance totalement mise en œuvre.
 
@@ -1293,7 +1222,6 @@ En matière de lutte contre l’absentéisme, la commune de Tarnos (Landes) anno
 [^39]: 39 Association pour la gestion des œuvres sociales des personnels des administrations parisiennes.
 
 <!-- p. 63 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SUIVI DES RECOMMANDATIONS DES CHAMBRES RÉGIONALES ET TERRITORIALES DES COMPTES EN 2017
 
@@ -1317,7 +1245,6 @@ Un département a pris des mesures pour sécuriser sa dette structurée. Il a re
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Les recommandations sur la mise en place d’outils de pilotage de la dette ou d’une meilleure information de l’assemblée délibérante sur les conditions d’emprunt adressées à certaines collectivités semblent avoir été mises en œuvre. Ainsi la commune de Manosque (Alpes-de-Haute-Provence) a dit s’être dotée en 2016 d’un logiciel spécifique. Elle a également indiqué avoir porté à la connaissance de la commission des finances et du conseil municipal les conditions de réalisation des emprunts en 2015 et 2016 et apporté, dans le débat d’orientations budgétaires de 2017, des informations détaillées sur son endettement.
 
@@ -1332,7 +1259,6 @@ De même, des efforts ont été relevés :
 - pour la mise en place d’indicateurs de suivi des délais de liquidation ou de computation des seuils de la commande publique (communes de Châteauneuf-les-Martigues (Bouches-du-Rhône), Châteauneuf-du-
 
 <!-- p. 65 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SUIVI DES RECOMMANDATIONS DES CHAMBRES RÉGIONALES ET TERRITORIALES DES COMPTES EN 2017
 
@@ -1356,7 +1282,6 @@ La communauté de communes Grand Cognac (Charente) renvoie ainsi certaines répo
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 La mise en œuvre de la recommandation sur la fiabilisation des données de l'absentéisme faite à la commune du Taillan-Médoc (Gironde) trouvera sa concrétisation dans la mutualisation de la DRH de Bordeaux métropole (Gironde) et la convergence des systèmes d'information des communes. De la même manière, le suivi plus rigoureux de ses régies de recettes trouvera une mise en œuvre dans le cadre d'une stratégie globale de contrôle des pièces et sur place de l'ensemble des régies des communes ayant mutualisé la compétence financière.
 
@@ -1371,7 +1296,6 @@ S’agissant des recommandations relatives à la maîtrise des dépenses de fonc
 Il en est de même pour le département de la Gironde qui a formalisé des procédures pour accroître le contrôle des états de frais de mission, veiller à la présence des pièces justificatives nécessaires aux remboursements de frais de déplacement et réserver la gratuité des trajets domicile-travail (usage d'un véhicule de service) uniquement aux agents exerçant effectivement des activités itinérantes.
 
 <!-- p. 67 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SUIVI DES RECOMMANDATIONS DES CHAMBRES RÉGIONALES ET TERRITORIALES DES COMPTES EN 2017
 
@@ -1391,7 +1315,6 @@ De même, la commune de Valenciennes (Nord) a présenté au comité technique pu
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 La question du temps de travail a également été inscrite à l’ordre du jour du comité technique paritaire du 23 juin 2015 d’un EPCI breton. Même si l’ordonnateur y a proposé de réduire de 27 à 25 jours le nombre de jours de congés annuels, ces dispositions ne répondent pas totalement aux carences observées par la CRC Bretagne, puisque le temps de travail y était inférieur de cinq jours à la durée légale. La recommandation a donc été considérée comme faisant l’objet d’une mise en œuvre incomplète.
 
@@ -1408,7 +1331,6 @@ Dans certains cas (14,9 % des recommandations suivies), les recommandations ne d
 Parmi les recommandations des chambres régionales et territoriales des comptes non mises en œuvre, certaines concernent un manquement aux principes budgétaires (annualité, unité, universalité, spécialité). D’autres
 
 <!-- p. 69 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SUIVI DES RECOMMANDATIONS DES CHAMBRES RÉGIONALES ET TERRITORIALES DES COMPTES EN 2017
 
@@ -1432,7 +1354,6 @@ Une communauté de communes de Centre Val de Loire estime que sa méthode utilis
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 d) Le cadrage prospectif du débat d’orientations budgétaires
 
@@ -1449,7 +1370,6 @@ Un EPCI breton a estimé qu’il était préférable de mettre en place une comp
 La commune de Saint-Sever (Landes) a refusé de doter ses budgets annexes de l'eau et de l'assainissement de leur propre compte au Trésor au motif que la trésorerie du budget principal deviendrait alors négative sans l'apport des budgets annexes, ce qui la contraindrait à souscrire une ligne de trésorerie.
 
 <!-- p. 71 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SUIVI DES RECOMMANDATIONS DES CHAMBRES RÉGIONALES ET TERRITORIALES DES COMPTES EN 2017
 
@@ -1471,7 +1391,6 @@ Cependant, alors que certaines collectivités n'ont pas hésité à se mettre en
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Ainsi, alors que le rapport de la chambre régionale des comptes Nouvelle-Aquitaine avait démontré que le cadre légal du temps de travail n'était pas respecté par la commune de Tarnos (Landes), cette dernière a répondu en ces termes : « Attachée à sa politique sociale, se posant en rempart face aux attaques contre les droits des salariés et des salariées, la municipalité n'a, à ce jour, pas pris de disposition permettant d'aligner sur la durée maximale réglementaire la durée annuelle du temps de travail en vigueur au sein des services municipaux, qu'ayant délibéré avant le 1er janvier 2002 sur ce régime plus favorable comme le permettait alors la loi 2001-2 du 3 janvier 2001, la collectivité respecte pleinement le cadre légal en vigueur. Sauf évolution législative, elle n'entend pas, à ce jour, revenir sur ce régime ».
 
@@ -1486,7 +1405,6 @@ De son côté, la commune de Longué-Jumelles (Maine-et-Loire) ne veut pas réal
 La commune de Sainte-Suzanne (La Réunion), était invitée à se doter d’un nouveau règlement de la commande publique prévoyant des procédures propres à assurer plus de transparence dans la mise en concurrence des fournitures. Elle a jugé inopportune la mise en œuvre de cette recommandation dans la mesure où elle viendrait, selon elle, alourdir les procédures alors même qu’elle a fait le choix d’appliquer de façon stricte et rigoureuse la règlementation issue des réformes successives applicables depuis l’ordonnance de 2015 et le décret de 2016. Cette réponse
 
 <!-- p. 73 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SUIVI DES RECOMMANDATIONS DES CHAMBRES RÉGIONALES ET TERRITORIALES DES COMPTES EN 2017
 
@@ -1512,12 +1430,10 @@ Des enseignements peuvent néanmoins être tirés de cette première restitution
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Pour ce qui les concerne, les chambres régionales et territoriales des comptes veilleront à engager, à l’issue de ce premier rapport de synthèse, une réflexion pour améliorer la présentation de leurs recommandations afin d’en améliorer le traitement et d’en faciliter le suivi.
 
 <!-- p. 75 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 # Chapitre III
 
@@ -1528,7 +1444,6 @@ Pour ce qui les concerne, les chambres régionales et territoriales des comptes 
 ##### 2. La Caisse nationale de solidarité pour l’autonomie : des missions mieux assurées, des progrès à poursuivre
 
 <!-- p. 77 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 # 1 Les aides pour l’électrification rurale : un instrument de péréquation efficace, qui doit s’adapter à de nouveaux besoins
 
@@ -1544,7 +1459,6 @@ Doté de 377 M€ de crédits, le FACÉ constitue aujourd’hui encore un instru
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 En 2012, le FACÉ a été transformé en compte d’affectation spéciale (CAS), pour mettre en conformité sa gestion avec les règles financières et comptables de l’État. La réforme a été conduite sans que ne soient modifiées ses priorités et modalités d’intervention, ainsi que sa gouvernance.
 
@@ -1559,7 +1473,6 @@ En 2017, la Cour a dressé, un bilan de la réforme. Le taux de consommation des
 [^44]: 44 La distribution d’électricité recouvre son acheminement en moyenne et basse tensions, depuis les postes source situés à la sortie du réseau de haute tension jusqu’aux compteurs des usagers. 45 Cour des comptes, Rapport public annuel 2013, Tome I. Les concessions de distribution d’électricité : une organisation à simplifier, des investissements à financer. La Documentation française, p. 105-217, février 2013, 547 p., disponible sur www.ccomptes.fr 46 Cour des comptes, rapport sur Le budget de l'État en 2014, 2015 et 2016, notes d’analyse de l’exécution budgétaire du compte d’affectation spéciale Financement des aides aux collectivités pour l’électrification rurale, disponibles sur www.ccomptes.fr
 
 <!-- p. 79 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES AIDES POUR L’ÉLECTRIFICATION RURALE (FACÉ) : UN INSTRUMENT DE PÉRÉQUATION EFFICACE, QUI DOIT S’ADAPTER À DE NOUVEAUX BESOINS
 
@@ -1581,14 +1494,12 @@ La loi de nationalisation de l’électricité du 8 avril 1946, qui a entraîné
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### Schéma n° 1 : financement des investissements sur les réseaux de distribution d’électricité (réseau basse tension)
 
 Source : Cour des comptes. Le TURPE, tarif d’utilisation des réseaux publics d’électricité, est la part de la facture des abonnés qui finance le coût des réseaux.
 
 <!-- p. 81 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES AIDES POUR L’ÉLECTRIFICATION RURALE (FACÉ) : UN INSTRUMENT DE PÉRÉQUATION EFFICACE, QUI DOIT S’ADAPTER À DE NOUVEAUX BESOINS
 
@@ -1614,7 +1525,6 @@ Depuis 1994, le FACÉ finance également des travaux qui visent à différer ou 
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Le système repose sur un dispositif de péréquation, assurée de deux façons : d’une part entre territoires, grâce à une contribution prélevée sur les recettes des concessionnaires pour financer les investissements des AODE rurales, via le FACÉ, d’autre part, entre abonnés, grâce à un tarif d’utilisation des réseaux publics d’électricité (TURPE), qui garantit à tous les usagers un prix d’accès au réseau identique, quelle que soit la distance parcourue par l’énergie.
 
@@ -1627,25 +1537,22 @@ Les efforts d’investissements permis par le FACÉ traduisent une forme de pér
 [^50]: 50 Entre 0,03 et 0,05 centime d'euro par kWh pour les communes de moins de 2 000 habitants et entre 0,15 et 0,25 centime d'euro par kWh pour les autres. Pour les collectivités d’outre-mer, le taux « urbain » s’applique à un nombre limité de communes, qui ne tient pas strictement compte de la dimension démographique. 51 Contrairement au réseau de transport d’électricité, il n’appartient pas à la CRE de valider le volume des investissements envisagés sur les réseaux de distribution, dont les programmes prévisionnels sont élaborés à l'occasion des conférences départementales organisées sous l’égide des préfets, et soumis à l’examen du comité du système de distribution publique d'électricité. 52 Le linéaire des réseaux ruraux représente 375 713 km de longueur en haute tension (HTA) et 355 689 km de longueur en basse tension (BT), contre 253 735 km de HTA et 353 716 km en BT pour les réseaux urbains.
 
 <!-- p. 83 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES AIDES POUR L’ÉLECTRIFICATION RURALE (FACÉ) : UN INSTRUMENT DE PÉRÉQUATION EFFICACE, QUI DOIT S’ADAPTER À DE NOUVEAUX BESOINS
 
 83
 
-###### Tableau n° 1 : répartition des investissements d’Enedis et des AODE entre urbain et rural (en %)
-
 <!-- tableau id=p083-t210 pages=83 -->
-Tableau n° 1 : répartition des investissements d’Enedis et des AODE entre urbain et rural (en %)
+- **Titre** : Tableau n° 1 : répartition des investissements d’Enedis et des AODE entre urbain et rural (en %)
 
 | Par régime | 2011 | 2015 | Population totale 2016 | Linéaire total |
 | --- | --- | --- | --- | --- |
 | Rural | 43 | 40 | 22 | 54 |
 | Urbain | 57 | 60 | 78 | 46 |
 | Total | 100 | 100 | 100 | 100 |
-<!-- /tableau -->
 
-Source : Enedis.
+- **Source** : Enedis.
+<!-- /tableau -->
 
 La qualité de la distribution et la sécurisation du réseau sur les territoires ruraux ont été améliorées, avec une résorption moyenne de 4 à 5 000 km par an.
 
@@ -1655,7 +1562,6 @@ Source : DGEC
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### Carte n° 1 : évolution du nombre de clients mal alimentés dans les communes relevant du régime de l’électrification rurale
 
@@ -1670,7 +1576,6 @@ Après avoir été géré par la Caisse des dépôts et consignations, le Fonds 
 Ses recettes constituant une contribution obligatoire justifiant le contrôle du Parlement et l’application de la LOLF, le dispositif a été transformé en compte d’affectation spéciale par l’article 7 de la loi de finances rectificative du 28 décembre 2011, le FACÉ signifiant désormais Financement des aides aux collectivités pour l’électrification rurale. Lors du débat, le gouvernement s’est engagé à ne bouleverser ni la gouvernance,
 
 <!-- p. 85 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES AIDES POUR L’ÉLECTRIFICATION RURALE (FACÉ) : UN INSTRUMENT DE PÉRÉQUATION EFFICACE, QUI DOIT S’ADAPTER À DE NOUVEAUX BESOINS
 
@@ -1696,7 +1601,6 @@ Sur l’ensemble de ces problématiques, la Cour a émis des recommandations qui
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 substitution de personnels du ministère de la transition écologique et solidaire aux agents d’EDF, contrôle étroit du circuit des recettes, projet de dématérialisation des procédures, pour améliorer le traitement des dossiers notamment. Ces améliorations méritent d’être saluées.
 
@@ -1715,7 +1619,6 @@ Des simulations récentes montrent qu’en l’état actuel des efforts consenti
 [^57]: 57 Le courant est transporté par des câbles qui forment des conducteurs électriques, non isolés, ce qui correspond aux anciennes techniques, et sont moins coûteux.
 
 <!-- p. 87 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES AIDES POUR L’ÉLECTRIFICATION RURALE (FACÉ) : UN INSTRUMENT DE PÉRÉQUATION EFFICACE, QUI DOIT S’ADAPTER À DE NOUVEAUX BESOINS
 
@@ -1739,7 +1642,6 @@ Le réseau de distribution dans les territoires ultramarins se caractérise éga
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Au-delà de leurs spécificités propres, les outre-mer sont confrontés à l’insertion croissante d’énergies intermittentes et à la nécessité d’une réflexion sur les « réseaux intelligents », le stockage de l’énergie et la maîtrise de la demande énergétique.
 
@@ -1756,7 +1658,6 @@ Enfin, les collectivités d’outre-mer et l’administration qui en a la charge
 La transition énergétique entraîne des bouleversements pour le système électrique : émergence de nouvelles formes de production intermittentes (éolienne et photovoltaïque) et décentralisées sur le territoire, création de nouveaux objets de consommation, comme le véhicule électrique ou les objets connectés, développement de « boucles
 
 <!-- p. 89 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES AIDES POUR L’ÉLECTRIFICATION RURALE (FACÉ) : UN INSTRUMENT DE PÉRÉQUATION EFFICACE, QUI DOIT S’ADAPTER À DE NOUVEAUX BESOINS
 
@@ -1778,7 +1679,6 @@ Dans ce contexte de transformation profonde du système électrique, les propri�
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Le FACÉ pourrait ainsi, à enveloppe totale constante, soutenir davantage les investissements favorisant la transition énergétique dans les territoires ruraux (contribution à l’équilibre d’opérations telles que : rénovation de l’éclairage ou des bâtiments publics pour en réduire la consommation, solutions de stockage de l’électricité, raccordement des sites de production d’énergies renouvelables au réseau ou encore déploiement de bornes publiques de recharge pour les véhicules électriques).
 
@@ -1797,7 +1697,6 @@ Il est également souhaitable de passer d’une logique exclusive d’inventaire
 [^62]: 62 La loi du 17 août 2015 relative à la transition énergétique pour la croissance verte prévoit ainsi dans son article 1 que l’État coopère avec les collectivités locales, les entreprises, associations et citoyens pour réaliser cette transition. 63 Les aides du FACÉ aux AODE sont décidées sur la base d’inventaires de l’état des réseaux, établis tous les deux ans contradictoirement par les AODE et les gestionnaires, sous l’égide des préfets.
 
 <!-- p. 91 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES AIDES POUR L’ÉLECTRIFICATION RURALE (FACÉ) : UN INSTRUMENT DE PÉRÉQUATION EFFICACE, QUI DOIT S’ADAPTER À DE NOUVEAUX BESOINS
 
@@ -1819,7 +1718,6 @@ L’ancienneté du FACÉ, son originalité et la place des élus dans sa gouvern
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -1838,12 +1736,9 @@ En conséquence, la Cour formule les recommandations suivantes au ministère de 
 \2. centrer les financements du FACÉ sur les investissements prioritaires pour la qualité de la distribution d’électricité et la transition énergétique en diversifiant ses modalités d’attribution et en renouvelant ses règles d’intervention.
 
 <!-- p. 93 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
-
-## Réponses
 
 <!-- tableau id=p093-t263 pages=93 -->
-Réponses
+- **Titre** : Réponses
 
 |  |
 | --- |
@@ -1854,10 +1749,8 @@ Réponses
 | Réponse du président du directoire d’Enedis .......................................... 101 |
 <!-- /tableau -->
 
-#### Destinataires n’ayant pas d’observations
-
 <!-- tableau id=p093-t437 pages=93 -->
-Destinataires n’ayant pas d’observations
+- **Titre** : Destinataires n’ayant pas d’observations
 
 |  |
 | --- |
@@ -1869,7 +1762,6 @@ Destinataires n’ayant pas d’observations
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### RÉPONSE DU MINISTRE D’ÉTAT, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE
 
@@ -1886,7 +1778,6 @@ S'agissant des défis que la Cour a identifiés en termes d’adaptation du disp
 La réponse aux aléas climatiques et à la sensibilité des réseaux ruraux en basse tension aux événements climatiques exceptionnels, constitue une priorité du FACÉ. C'est le sens des programmes de sécurisation des réseaux en fil nu, dont le volume a été considérablement augmenté pour représenter actuellement près de 30 % des aides. Par le biais du sous-programme spécial dédié aux intempéries, le FACÉ a par ailleurs toujours su faire preuve de sa capacité à mobiliser des fonds, en faisant appel à la solidarité des autres territoires, pour apporter une aide financière exceptionnelle aux territoires affectés par les intempéries, comme cela a été le cas pour la tempête Klaus en 2009, plus récemment pour la tempête Zeus, et comme cela sera également le cas s'agissant des
 
 <!-- p. 95 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES AIDES POUR L’ÉLECTRIFICATION RURALE (FACÉ) : UN INSTRUMENT DE PÉRÉQUATION EFFICACE, QUI DOIT S’ADAPTER À DE NOUVEAUX BESOINS
 
@@ -1908,7 +1799,6 @@ Certains territoires d'outre-mer sont confrontés à des problématiques de prem
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Les règles nationales de répartition des aides entre les départements ne prennent que très imparfaitement en compte ces besoins spécifiques mais l'insuffisance de moyens financiers ne doit pas masquer d'autres difficultés, rencontrées par les collectivités pour consommer dans les délais impartis et dans des conditions satisfaisantes les crédits qui leur sont d'ores et déjà alloués au titre du CAS FACÉ.
 
@@ -1923,12 +1813,11 @@ J’ai pris connaissance avec intérêt de votre insertion au rapport public ann
 À cet égard, je souscris pleinement à vos recommandations visant à améliorer l’efficience du dispositif de financement des aides pour l’électrification rurale (FACE) en l’adaptant aux nouveaux besoins et enjeux liés à la transition écologique notamment.
 
 <!-- p. 97 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES AIDES POUR L’ÉLECTRIFICATION RURALE (FACÉ) : UN INSTRUMENT DE PÉRÉQUATION EFFICACE, QUI DOIT S’ADAPTER À DE NOUVEAUX BESOINS
 
 <!-- tableau id=p097-t163 pages=97 -->
-97
+- **Titre** : 97
 
 |  |
 | --- |
@@ -1946,7 +1835,6 @@ J’approuve donc sans réserve les orientations proposées.
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### RÉPONSE DU PRÉSIDENT DE LA FÉDÉRATION NATIONALE DES COLLECTIVITÉS CONCÉDANTES ET RÉGIES
 
@@ -1973,7 +1861,6 @@ Dans un tel contexte, il convient de reconsidérer les besoins de financements a
 Par ailleurs, la définition actuelle de la ruralité, fondée sur des seuils administratifs de population, est de plus en plus éloignée de la réalité
 
 <!-- p. 99 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES AIDES POUR L’ÉLECTRIFICATION RURALE (FACÉ) : UN INSTRUMENT DE PÉRÉQUATION EFFICACE, QUI DOIT S’ADAPTER À DE NOUVEAUX BESOINS
 
@@ -1989,7 +1876,6 @@ Certes, le législateur a pris temporairement en compte cette difficulté. En ef
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Dans ces conditions, les autorités organisatrices de la distribution d’électricité représentées par la FNCCR estiment nécessaire que le décret du 14 janvier 2013 susmentionné soit adapté à cette évolution administrative. La FNCCR a transmis à la direction générale de l’énergie et du climat une proposition de modification, qui conduirait à retenir, pour la définition de la ruralité, un critère de densité pouvant correspondre soit à un plafond du nombre de clients par kilomètre de ligne de distribution d’électricité, soit au ratio de densité démographique classique (plafond en nombre d’habitants par km²), la discussion demeurant ouverte sur ce point. En tout état de cause, la FNCCR considère qu’il est nécessaire que le territoire de communes rurales bénéficiant des aides du FACE au moment de la prise d’effet du plus récent arrêté préfectoral fixant la liste des communes éligibles à ces aides (1er janvier 2015), continue à en bénéficier au-delà du prochain renouvellement des conseils municipaux, nonobstant le regroupement de ces communes dans une commune nouvelle dont la population regroupée viendrait à dépasser les plafonds communaux de 2000 ou (en cas de dérogation motivée par l’isolement ou le caractère dispersé de l’habitat) de 5000 habitants, et souhaite que cette question soit traitée dès que possible.
 
@@ -2000,7 +1886,6 @@ La proposition de fusion de la conférence de l’inventaire de l’électrifica
 Toutefois ces deux types de conférences se distinguent nettement quant à leur objet (les conférences FACE sont centrées sur la basse tension en secteur rural, les conférences de programmation des investissements concernent l’ensemble de la distribution d’électricité, HTA incluse, sur l’ensemble du territoire départemental), leur approche de la qualité (centrée sur les critères limitatifs propres à chaque programme ou sous-programme pour le FACE, plus globale pour les conférences départementales de programmation), leurs participants (en ce qui concerne les autorités organisatrices, les conférences FACE n’intéressent que les maîtres d’ouvrages de travaux relevant de l’électrification rurale, les conférences départementales associent toutes les autorités organisatrices, y compris celles qui relèvent du régime urbain), leur périodicité (annuelle pour les conférences départementales de
 
 <!-- p. 101 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES AIDES POUR L’ÉLECTRIFICATION RURALE (FACÉ) : UN INSTRUMENT DE PÉRÉQUATION EFFICACE, QUI DOIT S’ADAPTER À DE NOUVEAUX BESOINS
 
@@ -2020,7 +1905,6 @@ Le CSDPE est l'instance idoine pour conduire la concertation souhaitée par la C
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Par ailleurs, à l'appui de sa conclusion sur une adaptation des axes et modalités d’intervention du CAS FACE, la Cour souligne la nécessité d'un effort d'évaluation des dépenses.
 
@@ -2031,7 +1915,6 @@ Ceci afin d'évaluer les marges de manœuvre potentielles du CAS FACE dans une l
 En outre, il convient d’intégrer à cette réflexion l'ensemble des dispositifs budgétaires qui viennent en soutien des politiques de transition énergétique des territoires.
 
 <!-- p. 103 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 # 2 La Caisse nationale de solidarité pour l’autonomie : des missions mieux assurées, des progrès à poursuivre
 
@@ -2051,7 +1934,6 @@ Dans son rapport précédent sur « la mise en œuvre des missions de la CNSA »
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ### I - Un acteur central des politiques médico-sociales
 
@@ -2072,7 +1954,6 @@ Depuis sa création, la CNSA a pris en charge un nombre croissant de missions qu
 [^65]: 65 www.pour-les-personnes-âgées.gouv.fr
 
 <!-- p. 105 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA CAISSE NATIONALE DE SOLIDARITÉ POUR L’AUTONOMIE : DES MISSIONS MIEUX ASSURÉES, DES PROGRÈS À POURSUIVRE
 
@@ -2096,7 +1977,6 @@ Seules les recettes affectées dont elle bénéficie (d’un montant total de 4,
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Le budget de la CNSA est divisé en sept sections, ayant chacune un
 
@@ -2115,7 +1995,6 @@ Sur le plan local, l’une des particularités du fonctionnement de la CNSA rés
 Les liens institutionnels de la CNSA avec les agences régionales de santé sont étroits : elle est membre de leur conseil national de pilotage depuis 2009 et organise, avec la DGCS, le volet médico-social du dialogue de gestion noué avec ces agences. La CNSA leur notifie chaque année une dotation régionale limitative, c’est-à-dire les crédits qui leur permettent d’assurer leurs missions en matière de programmation, d’autorisation et de tarification des ESMS. Elle leur délègue également les dotations du plan d’aide à l’investissement, qui vise à soutenir la modernisation du parc immobilier des ESMS. Elle joue enfin un rôle d’impulsion et d’animation
 
 <!-- p. 107 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA CAISSE NATIONALE DE SOLIDARITÉ POUR L’AUTONOMIE : DES MISSIONS MIEUX ASSURÉES, DES PROGRÈS À POURSUIVRE
 
@@ -2133,7 +2012,6 @@ Enfin, le rôle de chef de file confié à la CNSA pour le développement du sys
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ### II - Des progrès qui doivent se poursuivre dans la répartition des moyens et la connaissance des coûts
 
@@ -2146,7 +2024,6 @@ Pour créer les conditions d’une égalité de traitement des usagers sur l’e
 [^70]: 70 Aux termes de l’article L. 14-10-1 du code de l’action sociale et des familles, modifié par la loi ASV, cette mission d’animation doit tendre à : permettre l’échange d’expériences et d’informations entre les départements ; diffuser les « bonnes pratiques » en matière d’accueil, d’évaluation des besoins, d’organisation et de suivi des décisions ; favoriser la comparaison dans le temps et sur le territoire, des services rendus aux personnes accueillies par les maisons départementales ; améliorer la connaissance sur les besoins des personnes handicapées pour adapter les réponses individuelles et l’offre collective.
 
 <!-- p. 109 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA CAISSE NATIONALE DE SOLIDARITÉ POUR L’AUTONOMIE : DES MISSIONS MIEUX ASSURÉES, DES PROGRÈS À POURSUIVRE
 
@@ -2170,7 +2047,6 @@ La « réserve nationale » est une pratique dérogatoire qui consiste à préle
 
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 La Cour s’est montrée très critique vis-à-vis du mécanisme de la réserve nationale dans son rapport de 2013 et a recommandé sa suppression, en rappelant que « les décisions prises dans le cadre de la réserve nationale, non seulement ne vont pas dans le sens d’une répartition équitable des moyens sur le territoire, pourtant prévue par la loi et par la convention d’objectifs et de gestion, mais accroissent souvent les écarts de taux d’équipement entre les régions ».
 
@@ -2185,7 +2061,6 @@ En définitive, la ministre de la Santé et la secrétaire d’État auprès du 
 Les critères de répartition des moyens que la CNSA utilise depuis l’origine viennent d’être réformés pour la troisième fois, au terme d’une longue période d’hésitation. La nécessité de revoir ces critères était pourtant largement reconnue depuis plusieurs années. Le rapport Vachey-
 
 <!-- p. 111 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA CAISSE NATIONALE DE SOLIDARITÉ POUR L’AUTONOMIE : DES MISSIONS MIEUX ASSURÉES, DES PROGRÈS À POURSUIVRE
 
@@ -2205,7 +2080,6 @@ La CNSA a engagé dès 2013 des travaux visant à refondre ces critères, l’ob
 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 L’indice global de besoins qui est désormais retenu pour pondérer les populations est composé de plusieurs indicateurs permettant de refléter les différences d’intensité des besoins en accompagnement médico-social selon les populations locales77. Ces nouveaux critères apportent un réel progrès par rapport aux critères précédents.
 
@@ -2222,7 +2096,6 @@ La Cour s’était montrée critique dans son rapport de 2013, jugeant « diffic
 [^77]: 77 La méthode retenue consiste à pondérer les populations de chaque département par des indicateurs de « besoins » pour déterminer la part de chaque territoire dans le volume total des « besoins » nationaux (somme des populations pondérées) et à considérer celle-ci comme sa part « légitime » de l’enveloppe. Les crédits sont répartis ensuite en fonction de l’écart entre la situation de chaque territoire et cette dotation-cible.
 
 <!-- p. 113 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA CAISSE NATIONALE DE SOLIDARITÉ POUR L’AUTONOMIE : DES MISSIONS MIEUX ASSURÉES, DES PROGRÈS À POURSUIVRE
 
@@ -2242,7 +2115,6 @@ En revanche, l’étude de coûts menée dans le secteur des SSIAD, pilotée par
 
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ##### D - Des aides à l’investissement qui se tarissent
 
@@ -2271,7 +2143,6 @@ PAI de l’année Dont PAI PA Dont PAI PH
 Source : Cour des comptes à partir de données CNSA – PA : personnes âgées ; PH : personnes handicapées
 
 <!-- p. 115 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA CAISSE NATIONALE DE SOLIDARITÉ POUR L’AUTONOMIE : DES MISSIONS MIEUX ASSURÉES, DES PROGRÈS À POURSUIVRE
 
@@ -2293,7 +2164,6 @@ Les « fonds propres » de la CNSA sont passés de 744 M€ à la fin de l’exe
 
 <!-- p. 116 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ### III - Le maintien de grandes disparités territoriales dans l’octroi des aides individuelles
 
@@ -2304,7 +2174,6 @@ La CNSA participe au financement de l’allocation personnalisée d’autonomie 
 Le rapport sur les finances publiques locales publié par la Cour en octobre 2017 a relevé la persistance des disparités territoriales dans les montants alloués aux bénéficiaires de l’APA et de la PCH. Ainsi, s’agissant de l’APA, la dépense moyenne par bénéficiaire s’élève en 2014 à 4 374 € sur le plan national (y compris les DOM), mais elle présente des écarts importants entre départements, ainsi que l’illustre la carte ci-dessous : le montant le plus faible est celui de la Lozère (3 461 €) et le plus élevé celui de la Guyane (8 606 €).
 
 <!-- p. 117 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA CAISSE NATIONALE DE SOLIDARITÉ POUR L’AUTONOMIE : DES MISSIONS MIEUX ASSURÉES, DES PROGRÈS À POURSUIVRE
 
@@ -2318,7 +2187,6 @@ S’agissant de la PCH, selon le rapport précité, la dépense moyenne par bén
 
 <!-- p. 118 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### Carte n° 2 : montant moyen annuel de la PCH par bénéficiaire (données 2015)
 
@@ -2327,7 +2195,6 @@ Source : Cour des comptes à partir de données DGCL
 La CNSA a fait réaliser en juillet 2015 une étude sur les conditions d’attribution de l’APA et de la PCH, afin d’identifier les causes de ces disparités constatées entre les départements. Cette étude rappelle que le mode de gestion décentralisé de ces prestations se traduit par la mise en place de quatre étapes de traitement : l’accueil, l’instruction, l’évaluation et la décision. À chacune de ces étapes, des pratiques différenciées peuvent être constatées selon l’existence ou non de conventions avec des partenaires, les modalités d’accueil des demandeurs, les circuits d’instruction administrative, la composition de l’équipe d’évaluation ou bien encore les modalités d’examen du dossier en commission. Ces facteurs multiples expliquent les fortes disparités observées en termes de taux de demande par habitant, de taux d’accord, de délai moyen de traitement, et de montant moyen des plans d’aide.
 
 <!-- p. 119 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA CAISSE NATIONALE DE SOLIDARITÉ POUR L’AUTONOMIE : DES MISSIONS MIEUX ASSURÉES, DES PROGRÈS À POURSUIVRE
 
@@ -2345,7 +2212,6 @@ Par la suite, un groupe de travail portant plus largement sur la dépendance a �
 
 <!-- p. 120 -->
 <!-- entete-page: 120 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -2364,12 +2230,9 @@ Au total, de réels progrès ont été accomplis depuis le dernier contrôle de 
 \3. modifier les critères de péréquation pour l’attribution des concours de la CNSA en matière d’aide personnalisée pour l’autonomie (APA) et de prestation de compensation du handicap (PCH) pour compenser les disparités territoriales.
 
 <!-- p. 121 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
-
-## Réponses
 
 <!-- tableau id=p121-t263 pages=121 -->
-Réponses
+- **Titre** : Réponses
 
 |  |
 | --- |
@@ -2378,10 +2241,8 @@ Réponses
 | Réponse commune de la présidente du conseil et de la directrice de la caisse nationale de solidarité pour l’autonomie ...................................... 127 |
 <!-- /tableau -->
 
-#### Destinataire n’ayant pas d’observations
-
 <!-- tableau id=p121-t401 pages=121 -->
-Destinataire n’ayant pas d’observations
+- **Titre** : Destinataire n’ayant pas d’observations
 
 |  |
 | --- |
@@ -2395,7 +2256,6 @@ Destinataire n’ayant pas d’observations
 
 <!-- p. 122 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### RÉPONSE DE LA MINISTRE DES SOLIDARITÉS ET DE LA SANTÉ
 
@@ -2414,7 +2274,6 @@ S’agissant du renforcement du rôle de la CNSA en matière de création et de 
 Par ailleurs, concernant les plans régionaux de santé (PRS), la Cour indique que : « ni la DGCS ni le SGMAS n’ont estimé nécessaire, jusqu’à présent, de préciser davantage le rôle que devrait jouer la CNSA dans l’accompagnement de l’élaboration des plans régionaux de santé car elles considèrent que la Caisse est déjà largement associée à la programmation médico-sociale grâce à sa participation aux instances nationales et aux circulaires qu’elle cosigne sur ce sujet.
 
 <!-- p. 123 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA CAISSE NATIONALE DE SOLIDARITÉ POUR L’AUTONOMIE : DES MISSIONS MIEUX ASSURÉES, DES PROGRÈS À POURSUIVRE
 
@@ -2440,7 +2299,6 @@ Je tiens à souligner que cette application limitée des nouveaux critères est 
 
 <!-- p. 124 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 La seconde insuffisance notée par la Cour porte sur les nouveaux indicateurs retenus qui « reposent essentiellement sur les prestations attribuées, et non sur des données de prévalence », et donne lieu à la formulation de la recommandation n° 2 : « assurer une répartition plus équitable des DRL en appliquant les nouveaux critères de répartition fondés sur l’« indice global de besoins ».
 
@@ -2459,7 +2317,6 @@ La Cour pose la question du financement futur des PAI, dans le contexte du taris
 Bien qu’étant en baisse, les « fonds propres » de la CNSA, estimés à 263 M€ en 2ème budget rectificatif pour l’année 2017, ont été révisés dans le troisième et dernier budget rectificatif à hauteur de 463,7 M€.  Ce budget a été approuvé par le vote des membres du conseil de la CNSA le 21 novembre 2017. Le financement des PAI est par conséquent assuré jusqu’à fin 2018, et des réflexions sont menées pour trouver des relais de financement au sein de l’OGD au-delà de 2018.
 
 <!-- p. 125 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA CAISSE NATIONALE DE SOLIDARITÉ POUR L’AUTONOMIE : DES MISSIONS MIEUX ASSURÉES, DES PROGRÈS À POURSUIVRE
 
@@ -2483,7 +2340,6 @@ Vous m’avez adressé, pour réponse, un projet d’insertion au rapport public
 
 <!-- p. 126 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 De même, l’évolution du budget alloué à la CNSA depuis sa création témoigne de l’effort consenti par la collectivité nationale en faveur de l’autonomie des personnes âgées et handicapées, malgré la contrainte importante pesant sur l’objectif national des dépenses d’assurance-maladie. Le budget initial pour 2018 qui vient d’être voté par la Caisse est ainsi en progression de 2 % par rapport à celui de 2017. L’objectif global de dépenses (OGD), qui rassemble la totalité des financements destinés à la prise en charge des soins dans les établissements et services médico-sociaux, est en hausse de 2,4 %, à près de 22 milliards d’euros.
 
@@ -2492,7 +2348,6 @@ La Cour souligne à juste titre, la diminution des « fonds propres » de la CNS
 La suppression du mécanisme dérogatoire de la « réserve nationale », à laquelle le Gouvernement s’est récemment engagé, répond à une recommandation expresse de la Cour. Elle contribuera à renforcer l’objectif d’une allocation équitable et efficiente des places d’établissements et services médico-sociaux sur l’ensemble du territoire, selon des besoins clairement objectivés, et de mieux résorber les écarts. Ces progrès, indéniables, n’occultent pas les nombreux chantiers qui restent à mener par la CNSA, sur la période de la présente convention d’objectifs et de gestion qui la lie à l’État (2016-2019) et sans doute au-delà. Ainsi, elle doit œuvrer pour une meilleure connaissance des coûts et outiller les tarificateurs en ce sens, en poursuivant notamment les enquêtes et études de coûts, dont le degré de maturité reste inégal selon les secteurs. Elle pourrait également envisager, en lien avec ses tutelles, d’élargir ses réflexions sur la refonte des critères de répartition de l’OGD y compris sur le stock des dépenses dans un objectif d’équité inter-régionale. En outre, comme le rappelle la Cour dans la deuxième partie de son insertion, il s’agit de garantir le déploiement effectif du système d’informations
 
 <!-- p. 127 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA CAISSE NATIONALE DE SOLIDARITÉ POUR L’AUTONOMIE : DES MISSIONS MIEUX ASSURÉES, DES PROGRÈS À POURSUIVRE
 
@@ -2512,7 +2367,6 @@ Nous nous réjouissons de voir que la CNSA, au terme de ses douze années d’ex
 
 <!-- p. 128 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### La Cour souligne en premier lieu la position de la CNSA, acteur central reconnu des politiques médico-sociales.
 
@@ -2525,7 +2379,6 @@ Soulignant les liens entre CNSA et ARS, la Cour estime que l’équilibre est pl
 [^82]: 82 Rapport de la Cour des Comptes de 2013 sur la CNSA.
 
 <!-- p. 129 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA CAISSE NATIONALE DE SOLIDARITÉ POUR L’AUTONOMIE : DES MISSIONS MIEUX ASSURÉES, DES PROGRÈS À POURSUIVRE
 
@@ -2547,7 +2400,6 @@ Une utilisation croissante de ces fonds propres a certes bénéficié en partie 
 
 <!-- p. 130 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 À défaut de recettes nouvelles spécifiquement affectées, la CNSA ne dispose plus en effet aujourd’hui de marge de manœuvre pour soutenir l’investissement ou porter de nouveaux engagements de la CNH annoncée pour le printemps 2018. Mais, au-delà même des questions de soutien à l’investissement, c’est la soutenabilité financière de la caisse qui est en jeu en cas de nouveau prélèvement sur fonds propres.
 
@@ -2562,7 +2414,6 @@ La Cour recommande ensuite que les progrès accomplis dans la répartition des m
 Concernant ce que la Cour qualifie de «  difficile modification des critères de répartition des dotations régionales limitatives », la CNSA rappelle que cette période s’est caractérisée par une significative succession de travaux, malheureusement ralentie par une prestation
 
 <!-- p. 131 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA CAISSE NATIONALE DE SOLIDARITÉ POUR L’AUTONOMIE : DES MISSIONS MIEUX ASSURÉES, DES PROGRÈS À POURSUIVRE
 
@@ -2576,7 +2427,6 @@ Cette perspective est enfin conditionnée par la robustesse de l’évaluation d
 
 <!-- p. 132 -->
 <!-- entete-page: 132 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 En ce qui concerne les outils de connaissance des coûts, la CNSA a en effet engagé des travaux importants, parmi lesquels la Cour cite les enquêtes et les études de coûts. Il conviendrait de citer également les travaux conduits de longue date par la caisse à partir des données des comptes administratifs des établissements et services médico-sociaux (CA 2010, 2011, 2012, 2013, 2014) : les systèmes d’information REBECA puis Import-CA ont permis le recueil de ces données, qui ont fait l’objet de plusieurs publications analysant le niveau et les déterminants des coûts des établissements et services, et fournissant des points de repère appréciés pour les agents en charge de l’allocation de ressources en ARS.
 
@@ -2593,7 +2443,6 @@ Afin de contribuer à l’harmonisation des pratiques professionnelles, l’inte
 - un outillage par la mise à disposition de guides techniques.
 
 <!-- p. 133 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA CAISSE NATIONALE DE SOLIDARITÉ POUR L’AUTONOMIE : DES MISSIONS MIEUX ASSURÉES, DES PROGRÈS À POURSUIVRE
 
@@ -2608,7 +2457,6 @@ En ce qui concerne les personnes âgées en perte de d’autonomie, l’élabora
 En ce qui concerne plus spécifiquement la modification des critères de répartition pour l’attribution des concours en matière d’APA et de PCH, des pistes peuvent être étudiées pour mieux tenir compte de la contrainte de la dépense réelle, des particularités démographiques du territoire et de la capacité contributive de la collectivité. Les travaux confiés récemment par le Premier ministre à Alain Richard et Richard Bur auront à aborder la question de la péréquation.
 
 <!-- p. 135 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 # Chapitre IV
 
@@ -2629,7 +2477,6 @@ En ce qui concerne plus spécifiquement la modification des critères de répart
 ##### 7. Les missions fiscales de la douane : des coûts trop élevés, une modernisation et une simplification à mettre en œuvre
 
 <!-- p. 137 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 # 1 La mise en œuvre des contrats aidés : un recentrage nécessaire sur l’objectif d’insertion professionnelle
 
@@ -2645,7 +2492,6 @@ Dans son rapport intitulé « Les contrats aidés dans la politique de l’emplo
 
 <!-- p. 138 -->
 <!-- entete-page: 138 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 L’enquête menée par la Cour en 2017 montre que, malgré des inflexions récentes, la plupart de ces constats demeurent d’actualité. La priorité donnée à l’impact sur les statistiques du chômage a conduit à maintenir un volume élevé de contrats aidés, au prix d’un effort financier mal maîtrisé et en dépit de résultats décevants (I). Le recentrage récemment annoncé sur l’objectif d’insertion professionnelle doit désormais s’accompagner d’une mise en œuvre et d’une gestion plus rigoureuses, afin de garantir l’efficience de ces dispositifs (II).
 
@@ -2662,7 +2508,6 @@ Sous l’effet de cette évolution, le coût unitaire des contrats aidés n’a 
 [^84]: 84 Article L. 5134-20 (CUI-CAE) et L. 5134-65 (CUI-CIE) du code du travail.
 
 <!-- p. 139 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA MISE EN ŒUVRE DES CONTRATS AIDÉS : UN RECENTRAGE NÉCESSAIRE SUR L’OBJECTIF D’INSERTION PROFESSIONNELLE
 
@@ -2672,18 +2517,16 @@ thématique publié en octobre 2016 sur l’accès des jeunes à l’emploi85, l
 
 Pourtant, les enquêtes réalisées par la direction de l'animation de la recherche, des études et des statistiques (DARES) révèlent des résultats décevants en termes d’insertion professionnelle. Ainsi, 43 % seulement des personnes sorties d’un CUI-CAE en 2016 se déclarent en emploi six mois après la fin de l’aide financière versée par l’État, et 29 % seulement sont en emploi durable (CDI ou contrat de six mois ou plus). Dans le secteur marchand, les résultats sont meilleurs, compte tenu notamment du profil des bénéficiaires, généralement moins éloignés du marché du travail, mais ils plafonnent à 66 % de personnes en emploi six mois après la fin de l’aide, et à 54 % en emploi durable. Ainsi que la Cour a eu l’occasion de l’observer dans le rapport public précédemment mentionné, ces résultats ne sont pas à la hauteur des moyens engagés.
 
-###### Tableau n° 1 : insertion professionnelle des bénéficiaires de CUI
-
 <!-- tableau id=p139-t399 pages=139 -->
-Tableau n° 1 : insertion professionnelle des bénéficiaires de CUI
+- **Titre** : Tableau n° 1 : insertion professionnelle des bénéficiaires de CUI
 
 |  | CUI-CIE | CUI-CAE |
 | --- | --- | --- |
 | Part des sortants de contrats aidés en 2016 qui se disent en emploi six mois après la fin de l’aide | 66 % | 43 % |
 | › Part des sortants de contrats aidés en 2016 qui se disent en emploi durable six mois après la fin de l’aide | 54 % | 29 % |
-<!-- /tableau -->
 
-Source : DARES
+- **Source** : DARES
+<!-- /tableau -->
 
 Plus encore, les études disponibles87 montrent que le passage par un contrat aidé du secteur non marchand peut avoir un effet nul, voire négatif, sur la trajectoire professionnelle des bénéficiaires. Plusieurs explications peuvent être proposées pour expliquer ce phénomène, dont celle d’un « enfermement » des personnes sur des postes n’ayant pas vocation à être pérennisés, dans un secteur offrant peu de débouchés, et avec une expérience non transférable vers d’autres employeurs88.
 
@@ -2691,20 +2534,17 @@ Plus encore, les études disponibles87 montrent que le passage par un contrat ai
 
 <!-- p. 140 -->
 <!-- entete-page: 140 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
-
-###### Tableau n° 2 : impact du passage en contrat aidé entre 2002 et 2007 sur la trajectoire professionnelle des bénéficiaires
 
 <!-- tableau id=p140-t207 pages=140 -->
-Tableau n° 2 : impact du passage en contrat aidé entre 2002 et 2007 sur la trajectoire professionnelle des bénéficiaires
+- **Titre** : Tableau n° 2 : impact du passage en contrat aidé entre 2002 et 2007 sur la trajectoire professionnelle des bénéficiaires
 
 |  | CIE | CAE |
 | --- | --- | --- |
 | Impact sur la probabilité d’être en emploi non aidé deux ans et demi après le début de l’aide | \+ 23 points | - 5 points |
 | › Impact sur la probabilité d’être en CDI non aidé deux ans et demi après le début de l’aide | \+ 31 points | - 8 points |
-<!-- /tableau -->
 
-Source : DARES, Quels effets du recrutement en contrat aidé sur la trajectoire professionnelle ? une évaluation à partir du Panel 2008 de la DARES, document d’études n° 192, publié en juillet 2015 Lecture : Deux ans et demi après leur entrée en CAE, les bénéficiaires ont une probabilité d’être en CDI de 8 points plus faible que s’ils n’étaient pas passés par ce dispositif.
+- **Source** : DARES, Quels effets du recrutement en contrat aidé sur la trajectoire professionnelle ? une évaluation à partir du Panel 2008 de la DARES, document d’études n° 192, publié en juillet 2015 Lecture : Deux ans et demi après leur entrée en CAE, les bénéficiaires ont une probabilité d’être en CDI de 8 points plus faible que s’ils n’étaient pas passés par ce dispositif.
+<!-- /tableau -->
 
 ##### B - Un objectif de réduction du chômage à court terme, source de dérapages financiers récurrents
 
@@ -2715,7 +2555,6 @@ Bien que l’ampleur du recours aux contrats aidés soit à relativiser par rapp
 Source : Cour des comptes, d’après DARES et INSEE
 
 <!-- p. 141 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA MISE EN ŒUVRE DES CONTRATS AIDÉS : UN RECENTRAGE NÉCESSAIRE SUR L’OBJECTIF D’INSERTION PROFESSIONNELLE
 
@@ -2739,12 +2578,9 @@ Ces résultats doivent enfin être mis en regard du taux de prise en charge par 
 
 <!-- p. 142 -->
 <!-- entete-page: 142 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
-
-###### Tableau n° 3 : taux de prise en charge et effets macroéconomiques des différents types de contrats aidés
 
 <!-- tableau id=p142-t210 pages=142 -->
-Tableau n° 3 : taux de prise en charge et effets macroéconomiques des différents types de contrats aidés
+- **Titre** : Tableau n° 3 : taux de prise en charge et effets macroéconomiques des différents types de contrats aidés
 
 |  | Effet-emploi* | Effet-profil | Effet total* | Effet d’aubaine | Taux de prise en charge** |
 | --- | --- | --- | --- | --- | --- |
@@ -2753,7 +2589,7 @@ Tableau n° 3 : taux de prise en charge et effets macroéconomiques des différe
 | CUI-CAE | 0,67 | 0,5 | 0,72 | 0,28 | 77,6 % |
 | EAV non marchands | 0,56 | 0,13 | 0,69 | 0,31 | 75,0 % |
 
-* Il s’agit d’un effet à court terme, à défaut de données quant à la pérennisation des emplois créés au-delà de la durée de l’aide financière. ** Taux de prise en charge moyens constatés au 1er semestre 2016, en pourcentage du SMIC brut. Source : Cour des comptes, d’après DARES, « Le recours aux contrats aidés – Résultats détaillés de l’enquête auprès des employeurs de contrats aidés en 2014 », Synthèse Stat’ n° 18, publié en janvier 2016. Lecture : 100 CUI-CAE pris en charge par l’État à hauteur de 77,6 % du SMIC permettent l’embauche de 72 personnes dont la candidature n’aurait pas abouti en l’absence d’aide financière dont, à court terme, 67 créations nettes d’emplois.
+- **Note** : * Il s’agit d’un effet à court terme, à défaut de données quant à la pérennisation des emplois créés au-delà de la durée de l’aide financière. ** Taux de prise en charge moyens constatés au 1er semestre 2016, en pourcentage du SMIC brut. Source : Cour des comptes, d’après DARES, « Le recours aux contrats aidés – Résultats détaillés de l’enquête auprès des employeurs de contrats aidés en 2014 », Synthèse Stat’ n° 18, publié en janvier 2016. Lecture : 100 CUI-CAE pris en charge par l’État à hauteur de 77,6 % du SMIC permettent l’embauche de 72 personnes dont la candidature n’aurait pas abouti en l’absence d’aide financière dont, à court terme, 67 créations nettes d’emplois.
 <!-- /tableau -->
 
 Par ailleurs, la prise en compte de l’impact à court terme sur le chômage implique de maintenir un flux soutenu d’entrées dans les dispositifs, afin de compenser l’arrivée à échéance des contrats issus des programmations précédentes. Les volumes-cibles prévus pour chaque type de contrats aidés ont été fréquemment revus à la hausse après l’adoption de la loi de finances initiale (LFI). En 2016, les objectifs fixés par circulaires s’élevaient ainsi à 445 000 nouveaux contrats contre 295 000 prévus en LFI : les réalisations effectives ont finalement dépassé 460 000 contrats. En 2017, la LFI prévoyait 280 000 signatures : les deux tiers de cette enveloppe étant consommés dès la fin du mois de juin, le Gouvernement a annoncé, dans un courrier adressé aux préfets en date du 6 septembre, un effort supplémentaire de 30 000 à 40 000 contrats.
@@ -2761,7 +2597,6 @@ Par ailleurs, la prise en compte de l’impact à court terme sur le chômage im
 Les enveloppes financières votées en lois de finances initiales sont fréquemment dépassées. En 2016, l’écart entre prévision et exécution a atteint un niveau record, avec un surcoût de 1,7 Md€ en autorisations d’engagement (+ 78 %) et de 0,88 Md€ en crédits de paiement (+ 36 %).
 
 <!-- p. 143 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA MISE EN ŒUVRE DES CONTRATS AIDÉS : UN RECENTRAGE NÉCESSAIRE SUR L’OBJECTIF D’INSERTION PROFESSIONNELLE
 
@@ -2779,7 +2614,6 @@ Les contrats aidés du secteur non marchand ont été délaissés dans tous les 
 
 <!-- p. 144 -->
 <!-- entete-page: 144 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### Graphique n° 3 : évolution des dépenses consacrées aux contrats aidés du secteur non marchand* (en % du PIB)
 
@@ -2816,7 +2650,6 @@ Autres mesures de soutien au marché du travail
 Chiffres 2015. Source : Commission européenne * Les mesures de soutien au marché du travail regroupent : la formation professionnelle, les incitations à l’emploi (y compris les contrats aidés du secteur marchand), l’emploi protégé, les créations directes d’emplois (contrats aidés du secteur non marchand) et les aides à la création d’entreprise.
 
 <!-- p. 145 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA MISE EN ŒUVRE DES CONTRATS AIDÉS : UN RECENTRAGE NÉCESSAIRE SUR L’OBJECTIF D’INSERTION PROFESSIONNELLE
 
@@ -2832,7 +2665,6 @@ Cette dépendance croissante des employeurs du secteur non marchand a pour effet
 
 <!-- p. 146 -->
 <!-- entete-page: 146 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### L’Éducation nationale employeur : une illustration des limites du recrutement en contrats aidés dans le secteur public
 
@@ -2843,7 +2675,6 @@ Aux termes du code du travail, l’État ne peut pas être employeur de salarié
 [^91]: 91 La seule exception concerne les adjoints de sécurité de la police nationale (art. L. 411-6 du code de la sécurité intérieure). 92 Voir notamment : Cass, 23 mai 2012, n° 11-12.796, 11-12.801 et 11-12.804. 93 90 % des CUI-CAE en EPLE sont conclus ou renouvelés pour moins de 12 mois, la durée totale de ces contrats ne pouvant en tout état de cause pas excéder 24 mois. 94 En équivalents temps plein (ETP), d’où une différence entre nombre de postes et emplois budgétaires.
 
 <!-- p. 147 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA MISE EN ŒUVRE DES CONTRATS AIDÉS : UN RECENTRAGE NÉCESSAIRE SUR L’OBJECTIF D’INSERTION PROFESSIONNELLE
 
@@ -2863,7 +2694,6 @@ L’enquête de la Cour sur l’accès des jeunes à l’emploi d’octobre 2016
 
 <!-- p. 148 -->
 <!-- entete-page: 148 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Pour l’avenir, la réduction annoncée du volume des contrats aidés doit être l’occasion d’un recentrage sur les publics qu’il n’est pas possible d’orienter directement vers des dispositifs plus intensifs en formation, et dont la situation ne requiert pas un accompagnement global.
 
@@ -2878,7 +2708,6 @@ Ainsi, Pôle emploi n’a pas défini de modalités d’accompagnement spécifiq
 [^97]: 97 Le bénéficiaire a vocation à être suivi pendant son contrat par l’organisme qui l’a orienté vers ce dispositif. Selon les cas, il s’agira de Pôle emploi, d’une mission locale (jeunes de 16 à 25 ans), d’un Cap emploi (personnes reconnues travailleurs handicapés) ou d’un conseil départemental (bénéficiaires du RSA).
 
 <!-- p. 149 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA MISE EN ŒUVRE DES CONTRATS AIDÉS : UN RECENTRAGE NÉCESSAIRE SUR L’OBJECTIF D’INSERTION PROFESSIONNELLE
 
@@ -2900,7 +2729,6 @@ Le code du travail prévoit que le CUI-CAE et le CUI-CIE comportent « des actio
 
 <!-- p. 150 -->
 <!-- entete-page: 150 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 En réalité, les enquêtes réalisées par la DARES révèlent un taux insuffisant de respect des obligations de formation pour les CUI-CAE. Moins de la moitié des bénéficiaires disent avoir suivi au moins une formation pendant leur contrat. Les chiffres sont encore plus faibles dans le secteur marchand, où ces actions sont facultatives : à peine un quart des salariés en ont bénéficié. Les déclarations des employeurs eux-mêmes tempèrent à peine ce constat : s’ils affirment avoir formé les trois quarts de leurs salariés en contrat aidé, les actions menées se limitent le plus souvent à une simple adaptation au poste de travail. Or, ce type de formation ne répond pas aux obligations prévues par la loi.
 
@@ -2925,7 +2753,6 @@ Source : Cour des comptes, d’après DARES * Statistique portant sur la premiè
 [^98]: 98 Article L. 5134-114 du code du travail.
 
 <!-- p. 151 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA MISE EN ŒUVRE DES CONTRATS AIDÉS : UN RECENTRAGE NÉCESSAIRE SUR L’OBJECTIF D’INSERTION PROFESSIONNELLE
 
@@ -2951,7 +2778,6 @@ Le taux de prise en charge des contrats aidés est un paramètre encadré par la
 
 <!-- p. 152 -->
 <!-- entete-page: 152 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Ces écarts posent la question de la qualité des prévisions retenues en LFI, tout en illustrant la nécessité d’une convergence des pratiques locales. L’encadrement des marges de manœuvre dont disposent les préfets de région pour fixer les taux de prise en charge constitue un premier élément de réponse : la circulaire de programmation du premier semestre 2017 définit, pour la première fois, des « planchers » et des « plafonds » contraignants en fonction des publics visés. Toutefois, les écarts ainsi autorisés demeurent larges : ils s’élèvent à 10 points dans le secteur non-marchand et à 6 points dans le secteur marchand.
 
@@ -2962,7 +2788,6 @@ Dans les faits, à l’exception notable de l’Île-de-France, les préfets de 
 La Cour avait préconisé en 2011 de mettre en place un système bloquant dès que l’enveloppe limitative des autorisations de programme et des crédits de paiement serait atteinte. Cette recommandation n’a pas été suivie d’effet. Au second semestre 2016, face à l’ampleur du dérapage budgétaire, une instruction a limité les possibilités de recours aux différents contrats. Un nouveau coup d’arrêt est intervenu au second semestre 2017, à l’occasion du courrier aux préfets précédemment mentionné, tirant les conséquences d’une « impasse budgétaire ». Ces mesures de régulation
 
 <!-- p. 153 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA MISE EN ŒUVRE DES CONTRATS AIDÉS : UN RECENTRAGE NÉCESSAIRE SUR L’OBJECTIF D’INSERTION PROFESSIONNELLE
 
@@ -2982,7 +2807,6 @@ Ces ambitions ne pourront toutefois porter leurs fruits que si plusieurs autres 
 
 <!-- p. 154 -->
 <!-- entete-page: 154 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 La Cour sera d’autant plus attentive à la mise en œuvre effective de ces mesures que la décision a été prise de renoncer aux contrats aidés marchands pour concentrer les efforts sur le seul secteur non marchand. La Cour a pourtant déjà souligné à de nombreuses reprises, notamment dans le cadre de son récent rapport public thématique d’octobre 2016 sur l’accès des jeunes à l’emploi, la moindre efficacité de ces contrats en termes de retour à l’emploi des bénéficiaires.
 
@@ -2997,12 +2821,9 @@ En conséquence, la Cour insiste sur la nécessité de recentrer la politique de
 \4. lisser la programmation des enveloppes de contrats aidés sur l’ensemble de l’année en tenant compte, dans leur calibrage, de la nécessité d’assurer pour chaque bénéficiaire un accompagnement et un accès à la formation effectifs.
 
 <!-- p. 155 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
-
-## Réponses
 
 <!-- tableau id=p155-t263 pages=155 -->
-Réponses
+- **Titre** : Réponses
 
 |  |
 | --- |
@@ -3014,7 +2835,6 @@ Réponses
 
 <!-- p. 156 -->
 <!-- entete-page: 156 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### RÉPONSE DE LA MINISTRE DU TRAVAIL
 
@@ -3029,7 +2849,6 @@ Ce choix s’inscrit en cohérence avec les transformations structurelles engag�
 L’ensemble de ces mesures sera articulé avec la dynamique de développement des compétences portée par le grand plan d’investissement pour les compétences pour les cinq prochaines années qui vise à agir structurellement sur la situation des demandeurs d’emploi peu qualifiés et des jeunes sans qualification, dans un double objectif : assurer un retour de la croissance économique riche en emplois, et redonner des perspectives aux personnes qui sont durablement éloignées du marché du travail.
 
 <!-- p. 157 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA MISE EN ŒUVRE DES CONTRATS AIDÉS : UN RECENTRAGE NÉCESSAIRE SUR L’OBJECTIF D’INSERTION PROFESSIONNELLE
 
@@ -3053,7 +2872,6 @@ La recherche de la qualité des contrats via l’effectivité de l’accompagnem
 
 <!-- p. 158 -->
 <!-- entete-page: 158 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Recentrés sur son seul objectif d’insertion professionnelle des publics éloignés de l’emploi, les contrats aidés demeurent un dispositif pertinent car ils associent l’acquisition d’une expérience professionnelle, la montée en compétence et en savoir-être et enfin la mise à l’essai qui peuvent conduire à l’embauche. Ils répondent en cela parfaitement au triptyque emploi-accompagnement-formation sur lequel je souhaite faire reposer les dispositifs de la politique de l’emploi.
 
@@ -3066,7 +2884,6 @@ Obligation de formalisation des engagements et déclinaison des postes par comp�
 Enfin, s’agissant du calibrage des enveloppes en tenant compte de l’accompagnement et de l’accès à la formation effectifs des bénéficiaires de contrats aidés, proposé par la recommandation n° 4, il suppose des données partagées fiables et exhaustives sur la mise en œuvre effective des engagements des employeurs en matière d’accompagnement et de formation. Le système informatique de l’ASP, principalement budgétaire et comptable, ne dispose pas de telles informations qui relèvent plutôt d’une application métier. Le système informatique de Pôle emploi serait plus approprié pour ce type de données. Un reporting de cette nature
 
 <!-- p. 159 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA MISE EN ŒUVRE DES CONTRATS AIDÉS : UN RECENTRAGE NÉCESSAIRE SUR L’OBJECTIF D’INSERTION PROFESSIONNELLE
 
@@ -3088,7 +2905,6 @@ La mise en œuvre opérationnelle d’un blocage des prescriptions nécessite de
 
 <!-- p. 160 -->
 <!-- entete-page: 160 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### RÉPONSE DU MINISTRE DE L’ÉDUCATION NATIONALE
 
@@ -3107,12 +2923,11 @@ Le décret n° 2014-724 du 27 juin 2014 relatif aux conditions de recrutement et
 Par ailleurs, lors de la conférence nationale du handicap de mai 2016, il a été annoncé la transformation, sur cinq ans, des 56 000 contrats aidés assurant la mission d'accompagnement des élèves en situation de handicap en 32 000 emplois d'AESH, au rythme de 11 200 contrats aidés par an, soit 6 400 ETP d'AESH supplémentaires.
 
 <!-- p. 161 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA MISE EN ŒUVRE DES CONTRATS AIDÉS : UN RECENTRAGE NÉCESSAIRE SUR L’OBJECTIF D’INSERTION PROFESSIONNELLE
 
 <!-- tableau id=p161-t154 pages=161 -->
-161
+- **Titre** : 161
 
 |  |
 | --- |
@@ -3128,7 +2943,6 @@ Enfin, je partage votre souhait d’actualisation et d’approfondissement des �
 
 <!-- p. 162 -->
 <!-- entete-page: 162 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### RÉPONSE DU DIRECTEUR GÉNÉRAL DE PÔLE EMPLOI
 
@@ -3149,7 +2963,6 @@ Pôle emploi devant être suffisamment anticipée afin d’organiser le rythme d
 - sur la gestion des enveloppes, ce mode de pilotage impliquant d’adopter une vision de la consommation de l’enveloppe en Autorisations d’Engagement (AE) et en Crédits de Paiement (CP), jusqu’au niveau de l’agence. Actuellement, cette répartition est
 
 <!-- p. 163 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA MISE EN ŒUVRE DES CONTRATS AIDÉS : UN RECENTRAGE NÉCESSAIRE SUR L’OBJECTIF D’INSERTION PROFESSIONNELLE
 
@@ -3171,7 +2984,6 @@ Des réflexions sont actuellement en cours, en lien avec la DGEFP, afin d’envi
 
 <!-- p. 164 -->
 <!-- entete-page: 164 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Les remarques relatives à la lutte contre la fraude appellent de notre part les observations suivantes :
 
@@ -3186,7 +2998,6 @@ Depuis début 2017, Pôle emploi a lancé une démarche qui amène à sensibilis
 Pôle emploi a donc le souci d’améliorer ses processus de détection de cas de fraude en mobilisant des ressources à ce titre de façon proportionnée. Cette démarche connaît toutefois des limites provenant du cloisonnement des informations entre les acteurs intervenant dans les processus de prescription et de suivi des contrats aidés. Le rapprochement des fichiers des Direccte, de l’inspection du travail, de Pôle emploi et de l’ASP, en privilégiant les informations de sources judiciaires et en s’appuyant sur une démarche commune d’exploitation des données, pourrait être étudié selon des modalités appropriées.
 
 <!-- p. 165 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 # 2 La gestion des amendes de circulation :
 
@@ -3204,7 +3015,6 @@ Si les infractions les plus graves sont des délits donnant lieu à poursuites p
 
 <!-- p. 166 -->
 <!-- entete-page: 166 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Au cours de la période récente, la Cour des comptes a examiné à deux reprises le dispositif des amendes de circulation et de stationnement routiers. En 2010104, elle a souligné les nombreuses insuffisances d’une gestion complexe, parfois opaque, dont le contrôle était approximatif. En 2014105, elle a relevé les progrès sensibles apportés par la dématérialisation malgré une coordination insuffisante des différentes actions en la matière.
 
@@ -3215,7 +3025,6 @@ L’analyse de la gestion des amendes de circulation dont les conclusions sont i
 [^103]: 103 En outre, les policiers municipaux ayant la qualité d’agents de police judiciaire peuvent dresser des contraventions aux règles de stationnement : leurs procès-verbaux sont eux-mêmes soit électroniques soit manuels. 104 Cour des comptes, Rapport public annuel 2010, Tome I. La gestion du produit des amendes de circulation routière, p. 103-125. La Documentation française, février 2010, 671 p., disponible sur www.ccomptes.fr 105 Cour des comptes, Rapport public annuel 2014, Tome II. Les amendes de circulation et de stationnement routiers : des progrès dans la gestion, p. 37-67. La Documentation française, février 2014, 428 p., disponible sur www.ccomptes.fr
 
 <!-- p. 167 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA GESTION DES AMENDES DE CIRCULATION : UNE DÉMATÉRIALISATION ACHEVÉE, DES INSUFFISANCES À SURMONTER
 
@@ -3235,7 +3044,6 @@ En réponse aux résultats décevants de la politique de sécurité routière à
 
 <!-- p. 168 -->
 <!-- entete-page: 168 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### Graphique n° 1 : déploiement des radars au 1/1/2017
 
@@ -3250,7 +3058,6 @@ La crédibilité de la politique de sécurité routière a été soutenue par un
 [^106]: 106 Cour des comptes, Rapport public annuel 2014, Tome II. Les amendes de circulation et de stationnement routiers : des progrès dans la gestion, p. 37-67. La Documentation française, février 2014, 428 p., disponible sur www.ccomptes.fr : recommandation n° 6, p. 60 : Asseoir pleinement le rôle du délégué interministériel à la sécurité et à la circulation routière dans le pilotage de la gestion des amendes. 107 Décret n° 2013-728 du 12 avril 2013 et décret n° 2017-667 et arrêté du 27 avril 2017 portant organisation interne de la délégation à la sécurité routière.
 
 <!-- p. 169 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA GESTION DES AMENDES DE CIRCULATION : UNE DÉMATÉRIALISATION ACHEVÉE, DES INSUFFISANCES À SURMONTER
 
@@ -3270,14 +3077,12 @@ La présente insertion n’aborde pas la gestion de l’établissement public en
 
 <!-- p. 170 -->
 <!-- entete-page: 170 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### Schéma n° 1 : du constat de l’infraction au paiement de l’amende
 
 Source : Cour des comptes
 
 <!-- p. 171 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA GESTION DES AMENDES DE CIRCULATION : UNE DÉMATÉRIALISATION ACHEVÉE, DES INSUFFISANCES À SURMONTER
 
@@ -3289,10 +3094,8 @@ LA GESTION DES AMENDES DE CIRCULATION : UNE DÉMATÉRIALISATION ACHEVÉE, DES IN
 
 Les difficultés posées par la verbalisation par carnet à souches ont été soulignées par la Cour des comptes dans ses rapports publics de 2010 et 2014 : erreurs imputables aux ressaisies, délais parfois importants entre la constatation et l’envoi de la contravention, annulations ne relevant pas de la responsabilité de l’officier du ministère public (OMP), coûts de gestion élevés. Pour résoudre ces difficultés, un objectif de dématérialisation de la verbalisation des infractions a été fixé. Dans le cadre de priorités clairement affichées, portées par le DSR et l’ANTAI, cet objectif est atteint puisque plus de 98 % des constats d’infraction sont désormais dématérialisés.
 
-###### Tableau n° 1 : évolution des modes de verbalisation
-
 <!-- tableau id=p171-t408 pages=171 -->
-Tableau n° 1 : évolution des modes de verbalisation
+- **Titre** : Tableau n° 1 : évolution des modes de verbalisation
 
 | Parts dans la nombre total de procès-verbaux | 2012 | 2016 |
 | --- | --- | --- |
@@ -3300,9 +3103,9 @@ Tableau n° 1 : évolution des modes de verbalisation
 | › Procès-verbal électronique | 27,8 % | 46,7 % |
 | › Carnets à souches | 40,7 % | 1,4 % |
 | Total | 100,0 % | 100,0 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Cette modernisation des modes de verbalisation est acquise dans la police nationale comme dans la gendarmerie nationale.
 
@@ -3312,7 +3115,6 @@ Dans les collectivités locales, où l’abandon de la verbalisation manuelle re
 
 <!-- p. 172 -->
 <!-- entete-page: 172 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### 2 - Des actions en faveur de la crédibilité de la verbalisation automatisée par radar
 
@@ -3329,7 +3131,6 @@ Cette politique volontariste de l’ANTAI contraste avec l’insuffisante adapta
 [^110]: 110 Rapport entre le nombre d’équipements en état de fonctionnement et le nombre d’équipements en service. 111 Belgique, Suisse, Luxembourg, Allemagne, Pays-Bas, Espagne, Portugal, Roumanie, Italie, Autriche. 112 Les services en charge du SIV sont la DSR au ministère de l’Intérieur et son opérateur, l’Agence nationale des titres sécurisés. La DSIC du ministère de l’Intérieur assure l’exploitation informatique.
 
 <!-- p. 173 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA GESTION DES AMENDES DE CIRCULATION : UNE DÉMATÉRIALISATION ACHEVÉE, DES INSUFFISANCES À SURMONTER
 
@@ -3349,7 +3150,6 @@ L’ANTAI a développé une politique de dématérialisation des services aux us
 
 <!-- p. 174 -->
 <!-- entete-page: 174 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### 2 - La contestation des amendes : un renforcement du rôle de l’officier du ministère public mais une hétérogénéité persistante des pratiques
 
@@ -3368,7 +3168,6 @@ Par ailleurs, la centralisation des avis d’infraction issus des radars au Cent
 Ce renforcement du rôle des officiers du ministère public devrait inciter les ministères de l’Intérieur et de la Justice à harmoniser leurs actions. La Cour soulignait en 2014 l’hétérogénéité des décisions des OMP et de leurs relations avec les procureurs généraux. Malgré la confirmation
 
 <!-- p. 175 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA GESTION DES AMENDES DE CIRCULATION : UNE DÉMATÉRIALISATION ACHEVÉE, DES INSUFFISANCES À SURMONTER
 
@@ -3390,7 +3189,6 @@ Alors que le ratio contraventions/verbalisations s’était maintenu jusqu’en 
 
 <!-- p. 176 -->
 <!-- entete-page: 176 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 La dégradation de ce ratio s’est accompagnée d’un allongement du délai de traitement des dossiers, qui a été multiplié par deux entre 2015 et 2016, passant de 4,5 à 8,9 jours.
 
@@ -3433,7 +3231,6 @@ Les données de décembre 2017 montrent une nette amélioration de la situation.
 Néanmoins, l’alerte de 2016 ne peut pas être négligée. D’une part, l’augmentation de l’activité était le résultat des mesures portées par le plan
 
 <!-- p. 177 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA GESTION DES AMENDES DE CIRCULATION : UNE DÉMATÉRIALISATION ACHEVÉE, DES INSUFFISANCES À SURMONTER
 
@@ -3453,7 +3250,6 @@ En effet l’automatisation change l’analyse qu’il est possible d’effectue
 
 <!-- p. 178 -->
 <!-- entete-page: 178 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### 1 - Le taux de rebut des constats d’infractions : un indicateur important dont la signification est altérée
 
@@ -3466,7 +3262,6 @@ En revanche, la verbalisation par radar ne permet pas de poursuivre le raisonnem
 La Délégation à la sécurité routière a défini de façon empirique, en 2017, une cible de 75 % pour le ratio « contraventions/verbalisations » pour les radars, appliquée aux véhicules immatriculés en France. Cependant, le fait qu’un quart des infractions relevées ne donne pas lieu à contravention peut atténuer la crainte de la sanction de la part des conducteurs. Le perfectionnement continu des radars devrait permettre de diminuer le taux de rebut.
 
 <!-- p. 179 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA GESTION DES AMENDES DE CIRCULATION : UNE DÉMATÉRIALISATION ACHEVÉE, DES INSUFFISANCES À SURMONTER
 
@@ -3486,7 +3281,6 @@ Les données chiffrées établies par l’ANTAI montrent une diminution constant
 
 <!-- p. 180 -->
 <!-- entete-page: 180 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 b) Une augmentation de la productivité dans la police
 
@@ -3507,7 +3301,6 @@ Le paiement des amendes de circulation et de stationnement représente un enjeu 
 [^118]: 118 Chiffres RAP 2016 : 90,4 M€, RAP 2013 : 95,79 M€. 119 La trésorerie du contrôle automatisé est un poste comptable à compétence nationale, qui assure le recouvrement de toutes les amendes forfaitaires majorées prononcées pour des infractions relevées par radar. 120 Issues de la verbalisation par radar ou procès-verbal électronique.
 
 <!-- p. 181 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA GESTION DES AMENDES DE CIRCULATION : UNE DÉMATÉRIALISATION ACHEVÉE, DES INSUFFISANCES À SURMONTER
 
@@ -3537,7 +3330,6 @@ Les contrevenants qui paient de manière anticipée peuvent bénéficier d’une
 
 <!-- p. 182 -->
 <!-- entete-page: 182 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Le schéma ci-dessous formalise de manière simplifiée121 ces processus.
 
@@ -3554,7 +3346,6 @@ L’augmentation de près de 10 % des recettes issues des amendes (1 818 M€ en
 [^121]: 121 En ce sens qu’il faut aussi tenir compte des décalages d’exercice entre émissions et recouvrement.
 
 <!-- p. 183 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA GESTION DES AMENDES DE CIRCULATION : UNE DÉMATÉRIALISATION ACHEVÉE, DES INSUFFISANCES À SURMONTER
 
@@ -3576,7 +3367,6 @@ La progression des moyens de paiement dématérialisés (+ 60 % en quatre ans), 
 
 <!-- p. 184 -->
 <!-- entete-page: 184 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Le taux de paiement au stade de l’amende forfaitaire issue de la verbalisation par radar a même légèrement diminué, de 80,1 % en 2013 à 77,8 % en 2016, tandis qu’il stagnait à 62 % pour la verbalisation par procès-verbal électronique sur cette période.
 
@@ -3589,7 +3379,6 @@ Pourtant le développement du nouveau logiciel a pris beaucoup de retard. Alors 
 L’achèvement de la dématérialisation des procédures crée un contexte désormais favorable pour que la priorité soit donnée à l’amélioration des systèmes d’information encore défaillants (en matière de recouvrement des amendes mais aussi d’immatriculation des véhicules) et à la mise en place d’un système interministériel de mesure globale de l’efficience de la gestion des amendes dont le coût cumulé doit être rapproché du montant des amendes recouvrées mais tout autant de la masse des infractions relevées.
 
 <!-- p. 185 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA GESTION DES AMENDES DE CIRCULATION : UNE DÉMATÉRIALISATION ACHEVÉE, DES INSUFFISANCES À SURMONTER
 
@@ -3618,7 +3407,6 @@ Et renouvelle deux recommandations émises en 2014 :
 \5. s’agissant du changement d’adresse des titulaires de carte grise, lancer une campagne d’information du public rappelant les obligations déclaratives et les sanctions en cas de non-respect de celles-ci.
 
 <!-- p. 187 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ## Réponses
 
@@ -3635,7 +3423,6 @@ Et renouvelle deux recommandations émises en 2014 :
 
 <!-- p. 188 -->
 <!-- entete-page: 188 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### RÉPONSE DU MINISTRE D’ÉTAT, MINISTRE DE L’INTÉRIEUR
 
@@ -3650,7 +3437,6 @@ En 2016 et 2017, les actions ont porté sur la dématérialisation de la délivr
 Sur la question de l'anticipation des conséquences du plan gouvernemental de 2015 sur le volume d'activité des radars (recommandation n° 1), il est rappelé que l'objectif des mesures est bien de faire baisser les comportements dangereux et non d'augmenter le nombre d'infractions, étant souligné que l'ajustement des comportements peut cependant ne pas être immédiat un décalage pouvant se produire. De fait, est observée aujourd'hui une tendance nette à la baisse du nombre d'infractions constatées pour le contrôle automatisé depuis la fin de l'été 2017 après la forte augmentation de 2016. Malgré la difficulté à évaluer les effets, en nombre d'infractions, des mesures nouvelles, la DSR s'applique à améliorer la modélisation de ses prévisions. Par ailleurs, la DSR et l'ANTAI comme la direction générale de la police nationale (DGPN) et la direction générale de la gendarmerie nationale (DGGN) s'attachent, de manière permanente afin d'adapter les besoins et les ressources, à accompagner le centre automatisé de constatation des infractions routières (CACIR), comme cela a été indiqué par la Cour, pour lui permettre de faire face à l'augmentation de son activité et en accompagner l'évolution.
 
 <!-- p. 189 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA GESTION DES AMENDES DE CIRCULATION : UNE DÉMATÉRIALISATION ACHEVÉE, DES INSUFFISANCES À SURMONTER
 
@@ -3674,7 +3460,6 @@ Comme le souligne la Cour des comptes, le remplacement de l'outil informatique a
 
 <!-- p. 190 -->
 <!-- entete-page: 190 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Sur ce point, la DGFiP a d'ores et déjà pris l'attache de l’Agence nationale de traitement automatisé des infractions (ANTAI) afin de mettre en place une gouvernance renforcée du projet, associant à haut niveau l'ensemble des acteurs concernés et permettant d'en piloter précisément les étapes et les ressources. Comme elle y a été invitée par ailleurs par la Direction interministérielle du numérique et du système d 'information et de communication de l'État (DINSIC), la DGFiP a également travaillé récemment avec l’ANTAI pour permettre des évolutions créatrices de valeurs pour les agents en charge du recouvrement avant même la livraison globale de cette nouvelle application, de sot1e à éviter un trop long « effet tunnel » du projet.
 
@@ -3687,7 +3472,6 @@ Enfin, s'agissant des coûts de recouvrement des amendes, la granularité des re
 Les données concernant les amendes sont, en effet, regroupées sous cette dénomination générique, sans distinction de leur nature (sécurité routière, amende pénale). Le coût des amendes de circulation ne peut donc être isolé et distingué des amendes pénales par exemple. Bien qu'appréciable, un affinement des restitutions exigerait un investissement conséquent sur le plan informatique et en termes de personnels, qui ne peuvent être mobilisés à court terme dans le système d'information existant au regard de la contrainte pesant sur les ressources de la DGFiP, mais qui doivent faire partie de ses objectifs à moyen terme dans le cadre du projet Rocade.
 
 <!-- p. 191 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 # 3 Le service civique : une montée en charge réussie, un dispositif mal financé aux effets mal connus
 
@@ -3705,7 +3489,6 @@ Une hausse rapide des effectifs du service civique a été obtenue par une mobil
 
 <!-- p. 192 -->
 <!-- entete-page: 192 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### Qu’est-ce que le service civique ?
 
@@ -3738,7 +3521,6 @@ Le dispositif atteint en 2013 et 2014 35 000 volontaires125. Les attentats perp�
 [^125]: 125 Il existe deux modalités de décompte : le nombre de contrats signés au cours d’une année (flux annuel de recrutements) et le nombre de volontaires en mission au cours de l’année (stock), qui inclut des jeunes ayant commencé en n-1 et achevant leur service au cours de l’année n et des volontaires ayant commencé en n et dont la mission s’achèvera soit dans la même année soit l’année suivante.
 
 <!-- p. 193 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SERVICE CIVIQUE : UNE MONTÉE EN CHARGE RÉUSSIE, UN DISPOSITIF MAL FINANCÉ AUX EFFETS MAL CONNUS
 
@@ -3760,7 +3542,6 @@ La forme juridique du groupement d’intérêt public (GIP) retenue à l’origi
 
 <!-- p. 194 -->
 <!-- entete-page: 194 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Qu’il s’agisse des actions en direction des structures d’accueil ou de l’information des jeunes, les équipes de l’ASC ont su s’adapter pour organiser la croissance rapide du nombre de volontaires. Elles ont multiplié les partenariats à l’intérieur et en dehors du mouvement associatif et ont diversifié les modalités de pilotage. Outre la production régulière de circulaires et notes à l’usage des délégués territoriaux et des structures d’accueil, elles ont forgé de nouveaux outils opérationnels (guides, plaquettes, stages de formation des tuteurs, vidéos pédagogiques, etc.) et organisé leur diffusion numérique à grande échelle.
 
@@ -3775,7 +3556,6 @@ Si ces transformations progressives ont été efficientes, elles doivent être e
 [^127]: 127 Depuis le 1er janvier 2016, l’ASC met en œuvre le volet Jeunesse du programme Erasmus+, précédemment assuré par 42 agents de l’Institut national jeunesse et éducation populaire (INJEP) qui ont rejoint l’ASC.
 
 <!-- p. 195 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SERVICE CIVIQUE : UNE MONTÉE EN CHARGE RÉUSSIE, UN DISPOSITIF MAL FINANCÉ AUX EFFETS MAL CONNUS
 
@@ -3799,7 +3579,6 @@ Compte tenu de l’intensité des efforts demandés aux ministères, les modalit
 
 <!-- p. 196 -->
 <!-- entete-page: 196 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### 2 - D’autres services publics moins investis
 
@@ -3818,7 +3597,6 @@ Dans son rapport public annuel de 2014, la Cour relevait que l’État assumait 
 Le financement du dispositif repose uniquement sur une subvention pour charge de service public inscrite au programme 163 Jeunesse et vie
 
 <!-- p. 197 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SERVICE CIVIQUE : UNE MONTÉE EN CHARGE RÉUSSIE, UN DISPOSITIF MAL FINANCÉ AUX EFFETS MAL CONNUS
 
@@ -3842,7 +3620,6 @@ Cette gestion infra-annuelle, au demeurant mal maîtrisée, n’est pas satisfai
 
 <!-- p. 198 -->
 <!-- entete-page: 198 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Pour satisfaire l’exigence d’une cible de 150 000 jeunes, fixée aujourd’hui, le montant de la subvention pour charges de service public serait de 534 M€ (selon les calculs de l’ASC, confirmés par la Cour). Un tel montant, qui équivaut à un quadruplement des crédits budgétaires en cinq années pour le service civique, devrait être inscrit chaque année au budget de l’État, dans le cas où ce volume serait seulement maintenu. Or si le projet de loi de finances pour 2018 confirme la cible, il n’y associe que 447 M€ de crédits.
 
@@ -3857,7 +3634,6 @@ La charge budgétaire en forte progression impose, comme la Cour l’évoquait d
 L’engagement de service civique ouvre droit à une indemnité de base financée par l’État, indépendante de la durée hebdomadaire de la mission et à une majoration (dite bourse) selon la situation sociale du jeune. Par ailleurs, les organismes d’accueil doivent servir aux volontaires une prestation complémentaire en nature (allocation de titres repas, accès à la cantine, remboursements de frais, etc.) ou en numéraire. Ces trois indemnités étant indexées sur l’indice de la fonction publique, leur montant a bénéficié de la revalorisation du point d’indice.
 
 <!-- p. 199 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SERVICE CIVIQUE : UNE MONTÉE EN CHARGE RÉUSSIE, UN DISPOSITIF MAL FINANCÉ AUX EFFETS MAL CONNUS
 
@@ -3869,17 +3645,15 @@ Source : Agence du service civique
 
 L’État prend également en charge la protection sociale intégrale (maladie, maternité, invalidité et accident du travail) des volontaires. La loi de financement de la sécurité sociale pour 2014 a aligné le service civique sur le régime de droit commun. Cette simplification a entraîné une diminution de 18 % du coût mensuel d'un volontaire, le coût « chargé » du mois/jeune passant de 1 000 € à environ 800 €. Depuis 2014 et ce changement indépendant du mode de gestion du dispositif, ce coût unitaire a très peu évolué. Les variations sont dues à d’infimes modifications, ou du dispositif ou du profil des volontaires (plus ou moins de boursiers par exemple).
 
-###### Tableau n° 1 : coût du mois jeune (en €)
-
 <!-- tableau id=p199-t572 pages=199 -->
-Tableau n° 1 : coût du mois jeune (en €)
+- **Titre** : Tableau n° 1 : coût du mois jeune (en €)
 
 |  | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- |
 | Coût du mois jeune | 819 | 808 | 793 | 796 |
-<!-- /tableau -->
 
-Source : Agence du service civique
+- **Source** : Agence du service civique
+<!-- /tableau -->
 
 Aucune modification des modalités d’indemnisation n’est intervenue.
 
@@ -3887,7 +3661,6 @@ Pourtant le principe d’un montant uniforme de l’indemnité devrait être rev
 
 <!-- p. 200 -->
 <!-- entete-page: 200 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### 2 - L’efficacité incertaine de certaines aides aux structures d’accueil
 
@@ -3904,7 +3677,6 @@ L’aide au tutorat doit être remise à plat : d’une part, elle n’est déj�
 [^131]: 131 Certains volontaires ont des heures de présence proches du plancher, soit 24 heures hebdomadaires. 132 Cf. Instruction de mise en œuvre des dispositions relatives au service civique adressée aux préfets de région, du 24 juin 2010. 133 Les personnes morales de droit public (services de l’État, établissements publics, collectivités territoriales, etc.) en sont exclues.
 
 <!-- p. 201 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SERVICE CIVIQUE : UNE MONTÉE EN CHARGE RÉUSSIE, UN DISPOSITIF MAL FINANCÉ AUX EFFETS MAL CONNUS
 
@@ -3930,7 +3702,6 @@ Il faut attendre la loi du 27 janvier 2017 dite Égalité et Citoyenneté pour q
 
 <!-- p. 202 -->
 <!-- entete-page: 202 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 - la complémentarité : les missions des volontaires sont complémentaires des activités confiées aux salariés ou aux agents publics ;
 
@@ -3955,7 +3726,6 @@ Toutefois, la diversité des domaines d’action et des structures d’accueil l
 La loi du 10 mars 2010 donne pour objet au service civique de « renforcer la cohésion nationale et la mixité sociale ». Selon l’agence, la mixité sociale consiste d’une part, à accueillir d’importants effectifs de volontaires en difficulté scolaire ou d’insertion professionnelle, issus des quartiers prioritaires ou victimes d’un handicap, d’autre part à organiser le brassage de jeunes dans des missions communes.
 
 <!-- p. 203 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SERVICE CIVIQUE : UNE MONTÉE EN CHARGE RÉUSSIE, UN DISPOSITIF MAL FINANCÉ AUX EFFETS MAL CONNUS
 
@@ -3987,7 +3757,6 @@ L’ASC, et les grands réseaux associatifs pour leurs propres volontaires, orga
 
 <!-- p. 204 -->
 <!-- entete-page: 204 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 La généralisation des conventions-cadres avec les grandes structures d’accueil135 permettrait de leur assigner des objectifs quantifiés de mixité sociale.
 
@@ -4006,7 +3775,6 @@ Des mesures consistant d’une part à conduire une analyse des risques, d’aut
 [^135]: 135 Les dix organismes accueillant le plus de volontaires totalisent le tiers des contrats signés dans l’année. 136 Les sanctions concernent l’agrément (décalage dans le temps ou retrait) et sont rares : le nombre de retraits d’agrément est passé de 5 en 2012 à 19 entre mai 2015 et mai 2016.
 
 <!-- p. 205 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SERVICE CIVIQUE : UNE MONTÉE EN CHARGE RÉUSSIE, UN DISPOSITIF MAL FINANCÉ AUX EFFETS MAL CONNUS
 
@@ -4026,7 +3794,6 @@ Le deuxième volet du programme d’évaluation est encore moins fourni : en deh
 
 <!-- p. 206 -->
 <!-- entete-page: 206 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -4051,7 +3818,6 @@ C’est dans ce contexte que la Cour émet les recommandations suivantes :
 \5. développer le recours aux fonds privés ou publics d’autres collectivités (maintenue mais reformulée) ;
 
 <!-- p. 207 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SERVICE CIVIQUE : UNE MONTÉE EN CHARGE RÉUSSIE, UN DISPOSITIF MAL FINANCÉ AUX EFFETS MAL CONNUS
 
@@ -4060,12 +3826,9 @@ LE SERVICE CIVIQUE : UNE MONTÉE EN CHARGE RÉUSSIE, UN DISPOSITIF MAL FINANCÉ 
 \6. donner un contenu plus opérationnel au contrôle en l’appuyant sur une analyse des risques et en diversifiant ses modalités, développer le dispositif d’évaluation notamment par des enquêtes de suivi de cohortes de volontaires (nouvelle).
 
 <!-- p. 209 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
-
-## Réponses
 
 <!-- tableau id=p209-t219 pages=209 -->
-Réponses
+- **Titre** : Réponses
 
 |  |
 | --- |
@@ -4079,7 +3842,6 @@ Ministre de l’économie et des finances
 
 <!-- p. 210 -->
 <!-- entete-page: 210 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### RÉPONSE DU MINISTRE DE L’ÉDUCATION NATIONALE
 
@@ -4090,7 +3852,6 @@ La Cour des comptes maintient, en la reformulant, une préconisation déjà émi
 Le prochain contrat d’objectifs et de performance (COP) prévoit notamment des indicateurs relatifs au suivi des jeunes en situation de décrochage scolaire, des jeunes en situation de handicap ou disposant de moins d’opportunités. Les démarches d’évaluation que vous soutenez viendront questionner, sur un temps plus long que la déclinaison opérationnelle du COP, l’impact de cette politique publique. Il n’est cependant pas envisagé de fixer des objectifs chiffrés à certaines catégories d’organismes d’accueil. En effet, une telle mesure pourrait être de nature à freiner la mixité sociale au sein des organismes visés, détournant ainsi de ces missions d’autres publics. Plutôt que de fixer à certaines catégories de structures des objectifs chiffrés, il semble plus efficace de faciliter la mobilisation de volontaires de profils diversifiés en agissant sur l’attractivité des missions ainsi qu’en leur proposant un accompagnement renforcé.
 
 <!-- p. 211 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SERVICE CIVIQUE : UNE MONTÉE EN CHARGE RÉUSSIE, UN DISPOSITIF MAL FINANCÉ AUX EFFETS MAL CONNUS
 
@@ -4110,7 +3871,6 @@ S’agissant du recours aux financements privés, que la Cour juge inexploité, 
 
 <!-- p. 212 -->
 <!-- entete-page: 212 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Les indemnités des volontaires, les aides liées au tutorat ou à la formation civique et citoyenne doivent être impérativement prises en charge par l’État ou l’Agence du service civique et représentent plus de 93 % du budget de l’Agence. Comme l’a confirmé la Direction des affaires juridiques des ministères sociaux, les financements des mécènes ne peuvent dès lors servir qu’au financement d’actions de promotion et de communication qui sont les charges les moins élevées du dispositif. Pour autant, j’ai noté le souhait de l’Agence de rénover, à partir de 2018, sa stratégie de partenariat avec le secteur privé. Les premières approches conduites très récemment démontrent l’intérêt de grands groupes du secteur privé pour la thématique liée à l’engagement.
 
@@ -4127,7 +3887,6 @@ Il convient de noter que même pour les années où la budgétisation initiale s
 La mise en place par l’Agence du service civique – avec le soutien de ses tutelles – d’outils statistiques d’analyse prospective devrait
 
 <!-- p. 213 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LE SERVICE CIVIQUE : UNE MONTÉE EN CHARGE RÉUSSIE, UN DISPOSITIF MAL FINANCÉ AUX EFFETS MAL CONNUS
 
@@ -4138,7 +3897,6 @@ permettre, en tout état de cause, d’améliorer l’exercice de prévision et 
 Enfin, le renforcement des dispositifs de contrôle et d’évaluation du service civique dans le sens des préconisations de la Cour me paraît essentiel pour accompagner la montée en charge de ce dispositif, qui continue à faire l’objet d’importantes attentes. La connaissance de la suite du parcours socio-professionnel des volontaires demeure à ce jour insuffisante.
 
 <!-- p. 215 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 # 4 Les services publics numériques en santé : des avancées à amplifier, une cohérence à organiser
 
@@ -4154,7 +3912,6 @@ La Cour avait constaté dans son rapport public annuel 2013140 la forte dynamiqu
 
 <!-- p. 216 -->
 <!-- entete-page: 216 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Dans le prolongement de ces différentes enquêtes ainsi que de la communication plus large qu’elle a remise, en janvier 2016, à l’Assemblée nationale sur le développement des services numériques au sein de l’État142, la Cour a cherché à mesurer les évolutions intervenues au cours des années récentes en matière de services publics numériques en santé.
 
@@ -4171,7 +3928,6 @@ En septembre 2012, le service ameli.fr (pour « assurance maladie en ligne ») c
 [^142]: 142 Cour des comptes, Communication au Comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale, Relations aux usagers et modernisation de l’État, vers une généralisation des services publics numériques, janvier 2016, disponible sur www.ccomptes.fr
 
 <!-- p. 217 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES SERVICES PUBLICS NUMÉRIQUES EN SANTÉ : DES AVANCÉES À AMPLIFIER, UNE COHÉRENCE À ORGANISER
 
@@ -4191,7 +3947,6 @@ Sa mise en place s’avère cependant techniquement complexe. En septembre 2017,
 
 <!-- p. 218 -->
 <!-- entete-page: 218 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ##### B - Des outils de coordination des soins à la diffusion lente
 
@@ -4208,7 +3963,6 @@ Environ 53 000 boîtes aux lettres et 900 établissements de santé étaient rac
 [^143]: 143 Groupement d’intérêt public (GIP) créé en 2009 par fusion des GIP chargés du dossier médical personnel et de la carte de professionnel de santé, l’ASIP Santé est l’opérateur principal de l’État en matière d’édiction des normes d’interopérabilité et de sécurité des systèmes d’information de santé d’une part et de maîtrise d’ouvrage opérationnelle des projets de services publics numériques en santé d’autre part.
 
 <!-- p. 219 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES SERVICES PUBLICS NUMÉRIQUES EN SANTÉ : DES AVANCÉES À AMPLIFIER, UNE COHÉRENCE À ORGANISER
 
@@ -4230,7 +3984,6 @@ Cette décision de suspension a été de fait suivie d’un attentisme coûteux 
 
 <!-- p. 220 -->
 <!-- entete-page: 220 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Le transfert du DMP à la CNAMTS a d’ores et déjà permis sa relance, avec de premiers résultats non négligeables.
 
@@ -4247,7 +4000,6 @@ L’évolution des modes de création fait apparaître que la création au trave
 La consultation de documents par les professionnels de santé reste pour sa part stable. Cette stagnation met en évidence le fait que l’entrée du DMP dans les usages des professionnels de santé reste le principal enjeu.
 
 <!-- p. 221 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES SERVICES PUBLICS NUMÉRIQUES EN SANTÉ : DES AVANCÉES À AMPLIFIER, UNE COHÉRENCE À ORGANISER
 
@@ -4265,7 +4017,6 @@ Les avis d’arrêt de travail dématérialisés sont passés de 7,89 % à 22,69
 
 <!-- p. 222 -->
 <!-- entete-page: 222 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Le développement continu des services publics numériques en santé apporte une contribution réelle mais encore inégale à l’efficience de la gestion et, de manière plus limitée en raison de la lenteur du déploiement des outils conçus dans cette optique, à l’amélioration de l’efficience des prises en charge. Dans un domaine marqué par l’évolution rapide des technologies, les projets arrivant à maturité ont cependant souvent été lancés dans le courant des années 2000. Au-delà des problématiques techniques que cette ancienneté relative impose désormais de traiter de manière pressante, la question reste entière de leur ancrage plus fort dans les usages des assurés et des professionnels.
 
@@ -4280,7 +4031,6 @@ Maîtriser les risques inhérents au développement des services numériques en 
 La condition sine qua non du développement des services numériques en santé réside dans la garantie d’une sécurité au plus haut niveau des systèmes d’information qui en forment l’infrastructure, afin d’assurer la confidentialité, l’intégrité, la disponibilité et la traçabilité des données dématérialisées. La sécurisation des systèmes d’information en santé constitue en effet le fondement décisif de la confiance des patients comme des professionnels de santé pour s’engager dans de nouveaux usages. L’extension des pratiques de santé collaboratives dans une approche de parcours de santé qui a vocation à se systématiser
 
 <!-- p. 223 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES SERVICES PUBLICS NUMÉRIQUES EN SANTÉ : DES AVANCÉES À AMPLIFIER, UNE COHÉRENCE À ORGANISER
 
@@ -4302,7 +4052,6 @@ L’interopérabilité entre deux systèmes informatiques désigne leur capacit�
 
 <!-- p. 224 -->
 <!-- entete-page: 224 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 « traduction » de ces données soit nécessaire. Elle est la condition première du partage de données entre opérateurs.
 
@@ -4321,7 +4070,6 @@ L’interopérabilité des services numériques en santé, et donc leur généra
 Or, un même assuré dispose actuellement de plusieurs identifiants au sein du système de santé. Pour la facturation des soins, il est identifié à partir du « numéro de sécurité sociale » (ou numéro d’inscription au répertoire national des personnes physiques – NIR). Pour le suivi médical, les établissements de santé utilisent chacun pour leur part un identifiant
 
 <!-- p. 225 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES SERVICES PUBLICS NUMÉRIQUES EN SANTÉ : DES AVANCÉES À AMPLIFIER, UNE COHÉRENCE À ORGANISER
 
@@ -4345,7 +4093,6 @@ Les services numériques en santé représentent, en premier lieu, un apport dé
 
 <!-- p. 226 -->
 <!-- entete-page: 226 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Le développement des systèmes numériques d’aide à la décision constitue une autre modalité particulièrement importante de la participation des services numériques en santé à la modernisation du système de soins en renforçant l’efficience et la pertinence des soins, qui constitue un enjeu considérable tant pour la qualité de la prise en charge des patients que pour la maîtrise des dépenses d’assurance maladie.
 
@@ -4358,7 +4105,6 @@ Plus généralement, les services numériques en santé, ceux de l’assurance m
 Les enjeux de complétude et de médicalisation des données de santé apparaissent ainsi cruciaux : celles-ci seraient en effet de nature à permettre des progrès considérables dans l’analyse des parcours de soins comme dans le pilotage du système de santé.
 
 <!-- p. 227 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES SERVICES PUBLICS NUMÉRIQUES EN SANTÉ : DES AVANCÉES À AMPLIFIER, UNE COHÉRENCE À ORGANISER
 
@@ -4382,7 +4128,6 @@ Le développement de la médicalisation des bases de données, objectif ancien, 
 
 <!-- p. 228 -->
 <!-- entete-page: 228 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Le nouveau dossier médical partagé souffre toujours pour sa part des mêmes limites que le dossier médical personnel.
 
@@ -4395,7 +4140,6 @@ L’enjeu de la mise en place du nouveau DMP exige une vigilance active de la pa
 [^147]: 147 Un document structuré est un document dont le contenu est organisé en une liste d'éléments codés selon un langage national ou international partagé, ce qui le rend lisible par un système informatique. À l'inverse, une mention manuscrite sur un document scanné constitue un document non structuré.
 
 <!-- p. 229 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES SERVICES PUBLICS NUMÉRIQUES EN SANTÉ : DES AVANCÉES À AMPLIFIER, UNE COHÉRENCE À ORGANISER
 
@@ -4413,7 +4157,6 @@ Une stratégie d’ensemble, claire et structurante, de modernisation numérique
 
 <!-- p. 230 -->
 <!-- entete-page: 230 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Cette prise en compte dans toutes ses dimensions des enjeux du numérique en santé ne saurait pour autant se concevoir isolément. Elle doit impérativement s’intégrer plus largement dans la stratégie globale de l’État numérique que portent les pouvoirs publics et s’articuler en particulier étroitement avec le projet d’« État plateforme148 » qui en constitue le fondement.
 
@@ -4426,7 +4169,6 @@ Plus généralement, les services publics numériques en santé ne jouent pas en
 [^148]: 148 Voir dans le même rapport, Tome I, chapitre II-1 « Amplifier la modernisation numérique de l’État ».
 
 <!-- p. 231 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES SERVICES PUBLICS NUMÉRIQUES EN SANTÉ : DES AVANCÉES À AMPLIFIER, UNE COHÉRENCE À ORGANISER
 
@@ -4443,22 +4185,17 @@ En conséquence, la Cour formule les recommandations suivantes :
 \3. rendre opposables aux éditeurs de logiciels les référentiels d’interopérabilité et de sécurité et intensifier les travaux visant à compléter les corpus de normes existants.
 
 <!-- p. 233 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
-
-## Réponses
 
 <!-- tableau id=p233-t263 pages=233 -->
-Réponses
+- **Titre** : Réponses
 
 |  |
 | --- |
 | Réponse commune de la ministre des solidarités et de la santé et du secrétaire d’État chargé du numérique .................................................... 234 réponse du directeur de la Caisse nationale de l’assurance maladie des travailleurs salariés ................................................................................. 238 |
 <!-- /tableau -->
 
-#### Destinataires n’ayant pas répondu
-
 <!-- tableau id=p233-t400 pages=233 -->
-Destinataires n’ayant pas répondu
+- **Titre** : Destinataires n’ayant pas répondu
 
 |  |
 | --- |
@@ -4468,7 +4205,6 @@ Destinataires n’ayant pas répondu
 
 <!-- p. 234 -->
 <!-- entete-page: 234 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### RÉPONSE COMMUNE DE LA MINISTRE DES SOLIDARITÉS ET DE LA SANTÉ ET DU SECRÉTAIRE D’ÉTAT CHARGÉ DU NUMÉRIQUE
 
@@ -4481,7 +4217,6 @@ Concernant la première des trois recommandations de la Cour relative à l’am�
 La seconde recommandation de la Cour vise à renforcer l’apport effectif du dossier médical partagé (DMP) aux parcours de soins en examinant le principe d’une création systématique sans solliciter le
 
 <!-- p. 235 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES SERVICES PUBLICS NUMÉRIQUES EN SANTÉ : DES AVANCÉES À AMPLIFIER, UNE COHÉRENCE À ORGANISER
 
@@ -4499,7 +4234,6 @@ Cependant, sur la base des dispositions de la loi de modernisation de notre syst
 
 <!-- p. 236 -->
 <!-- entete-page: 236 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Par ailleurs, faisant référence à sa récente enquête sur le système national d’information inter régimes de l’assurance maladie (SNIIRAM), la Cour préconise le développement de l’utilisation des données de santé par l’administration et les agences sanitaires. Afin d’accroître l’efficience des dépenses de santé et plus globalement le pilotage des dépenses d’assurance maladie, nous souscrivons à l’analyse visant à renforcer la médicalisation des bases de données et à accroître l’usage des données de santé. Il nous semble néanmoins nécessaire, dans un contexte de forte contrainte sur la dépense publique, de disposer en amont des décisions d’investissement d’une analyse des impacts attendus et de garanties sur le niveau d’efficience qu’apporteront ces évolutions.
 
@@ -4510,7 +4244,6 @@ Au-delà de ces recommandations, la Cour préconise de mettre le numérique au s
 [^150]: 150 Loi n° 2016-41 du 26 janvier 2016 de modernisation de notre système de santé, article 193.
 
 <!-- p. 237 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES SERVICES PUBLICS NUMÉRIQUES EN SANTÉ : DES AVANCÉES À AMPLIFIER, UNE COHÉRENCE À ORGANISER
 
@@ -4530,7 +4263,6 @@ Dans ce contexte, il nous paraît nécessaire, comme le recommande la Cour, de m
 
 <!-- p. 238 -->
 <!-- entete-page: 238 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### RÉPONSE DU DIRECTEUR DE LA CAISSE NATIONALE DE
 
@@ -4543,7 +4275,6 @@ Au cours des prochaines années, l’Assurance maladie continuera de mener des a
 L’Assurance maladie déploiera dans les prochaines années deux outils essentiels à la coordination des soins. Le dossier médical partagé (DMP) dont le pilotage lui a été confié par la loi de modernisation de notre système de santé, a vocation à devenir le carnet de santé numérique des assurés, en permettant aux professionnels de santé d’accéder aux informations utiles à une prise en charge de qualité, et en partageant avec les autres professionnels de santé les informations médicales pertinentes (antécédents, allergies, compte-rendu d’hospitalisation)… Ainsi que la Cour le souligne dans son rapport, l’enjeu dans les prochaines années sera à la fois de multiplier le nombre de dossiers médicaux créés, mais également de multiplier les usages de ce dossier, aussi bien par les patients que par les professionnels de santé. Dans ce cadre, l’accès direct par le patient à ses données de santé sera enrichi en lui offrant la possibilité d’en consulter le contenu sur une application mobile.
 
 <!-- p. 239 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES SERVICES PUBLICS NUMÉRIQUES EN SANTÉ : DES AVANCÉES À AMPLIFIER, UNE COHÉRENCE À ORGANISER
 
@@ -4558,7 +4289,6 @@ L’Assurance maladie partage avec la Cour l’intérêt pour l’amélioration 
 L’enjeu sera également de continuer à bien évaluer les actions et services proposés, afin de définir les modalités de partenariats à construire avec différents acteurs aux premiers rangs desquels les autres acteurs publics, mais également les éditeurs, les starts up, les assurances maladie complémentaires, ou les acteurs locaux.
 
 <!-- p. 241 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 # 5 La lutte contre la fraude aux cotisations sociales : une politique à relancer
 
@@ -4588,7 +4318,6 @@ Source : Cour des comptes
 
 <!-- p. 242 -->
 <!-- entete-page: 242 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 La fraude susceptible de les affecter se caractérise par un élément intentionnel la différenciant de la simple erreur. La lutte contre celle-ci n’entre nullement en contradiction avec la volonté de simplifier les procédures administratives et de reconnaître un « droit à l’erreur ». Au contraire, ces évolutions sont de nature à permettre de concentrer les efforts de contrôle sur la fraude organisée. Cette dernière constitue une priorité  au regard de l’enjeu financier majeur qu’elle représente et de préoccupations telles que la loyauté de la concurrence entre acteurs économiques, la garantie des droits des salariés et l’acceptation du prélèvement social, alors que tend à se diffuser une sorte de tolérance à l’égard de cette forme de fraude153.
 
@@ -4599,7 +4328,6 @@ Plus de trois ans après, les progrès constatés dans la mise à niveau des moy
 [^153]: 153 D’après un sondage rendu public par le CREDOC en 2015, 76 % des personnes interrogées trouvent totalement inacceptable le fait de percevoir une prestation à laquelle on n’a pas droit, contre seulement 43 %, celui de travailler sans le déclarer. 154 Cour des comptes, Rapport sur l’application des lois de financement de la sécurité sociale pour 2014, chapitre IV, « La lutte contre la fraude aux cotisations sociales : des enjeux sous-estimés, une action à intensifier », p. 123-150, disponible sur www.ccomptes.fr
 
 <!-- p. 243 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA LUTTE CONTRE LA FRAUDE AUX COTISATIONS SOCIALES : UNE POLITIQUE À RELANCER
 
@@ -4621,7 +4349,6 @@ Face à l’augmentation soutenue du nombre de travailleurs détachés en France
 
 <!-- p. 244 -->
 <!-- entete-page: 244 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Ces dispositifs apparaissent néanmoins de portée limitée, notamment l’obligation de présentation du formulaire « A1 ».
 
@@ -4638,7 +4365,6 @@ Une révision de la directive européenne sur ce sujet ainsi que du règlement e
 [^155]: 155 En 2015, il représentait 37 % du nombre total de jours d’emploi de salariés détachés. 156 Même lorsqu’il est constaté par celles-ci que les conditions de l’activité du travailleur ne correspondent pas à la situation ayant justifié la délivrance du formulaire. La CJUE se fonde en cela sur le principe d’unicité de la législation applicable et sur le principe de coopération loyale entre États (arrêt Rosa-Flussschiff du 27 avril 2017).
 
 <!-- p. 245 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA LUTTE CONTRE LA FRAUDE AUX COTISATIONS SOCIALES : UNE POLITIQUE À RELANCER
 
@@ -4658,7 +4384,6 @@ Le développement exponentiel de l’économie collaborative sur internet fait q
 
 <!-- p. 246 -->
 <!-- entete-page: 246 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 La loi de financement de la sécurité sociale pour 2017 a étendu à la sphère sociale le droit de communication, dont disposaient déjà les services fiscaux, des informations concernant des personnes non identifiées, sur requête des inspecteurs auprès des plateformes internet. En revanche, les organismes sociaux ne bénéficient toujours pas, contrairement aux services de la direction générale des finances publiques, de la transmission automatique par les plateformes des données relatives aux revenus tirés de l’économie collaborative. Une telle source d’information est pourtant plus riche et immédiate qu’un simple droit de communication qui requiert d’avoir préalablement identifié des cas suspects (sinon leurs auteurs eux-mêmes), en observant directement les transactions sur internet.
 
@@ -4671,7 +4396,6 @@ Le dispositif de sanctions en cas d’obstacles à contrôle, renforcé par la l
 [^157]: 157 Source : PriceWaterhouseCoopers, « Assessing the size and presence of the collaborative economy in Europe », avril 2016. 158 Comme la remise en cause, en 2013, de la possibilité de calculer les cotisations sociales sur la base forfaitaire du SMIC, qui s’est accompagnée au cours de cette année de la baisse de 5,8 % en équivalent temps plein de l’emploi direct par des particuliers.
 
 <!-- p. 247 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA LUTTE CONTRE LA FRAUDE AUX COTISATIONS SOCIALES : UNE POLITIQUE À RELANCER
 
@@ -4691,7 +4415,6 @@ Le travail illégal constitue une infraction pénale159. Toutefois, en 2015, seu
 
 <!-- p. 248 -->
 <!-- entete-page: 248 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 La loi de financement pour 2015 a porté la majoration de cotisations dues de 25 % à 40 % dans un certain nombre de situations de travail illégal : dissimulation de plusieurs salariés, d’un salarié mineur soumis à l’obligation scolaire, de personnes vulnérables, commission de l’infraction en bande organisée. Les majorations complémentaires ont atteint un total de 102 M€ en 2016, soit près de 20 % des redressements pour fraude prononcés par les URSSAF. Cet accroissement des pénalités, dans des cas limités et particulièrement graves, ne comble cependant pas l’écart qui existe avec les sanctions applicables dans le cadre du contrôle fiscal : la majoration est de 40 % s’agissant de manquements délibérés et de 80 % pour les « manœuvres frauduleuses ».
 
@@ -4706,7 +4429,6 @@ L’efficacité des actions de contrôle constitue un enjeu très important pour
 [^160]: 160 Même s’il faut rappeler que les contrôles comptables peuvent aussi aboutir à des restitutions au profit des cotisants.
 
 <!-- p. 249 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA LUTTE CONTRE LA FRAUDE AUX COTISATIONS SOCIALES : UNE POLITIQUE À RELANCER
 
@@ -4726,7 +4448,6 @@ L’ACOSS a rendu publique en 2016 une évaluation fondée sur une méthode diff
 
 <!-- p. 250 -->
 <!-- entete-page: 250 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Au total, la fourchette de ces estimations demeure très large et
 
@@ -4741,7 +4462,6 @@ Le nombre de contrôles comptables d’assiette (CCA) effectués sur place par l
 [^162]: 162 S’étendant à tous les secteurs, toutes les cotisations sociales et toutes les formes de fraude, ce qui n’existe pas à ce jour.
 
 <!-- p. 251 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA LUTTE CONTRE LA FRAUDE AUX COTISATIONS SOCIALES : UNE POLITIQUE À RELANCER
 
@@ -4793,7 +4513,6 @@ Inverser cette tendance exige de fixer aux organismes des objectifs ambitieux no
 
 <!-- p. 252 -->
 <!-- entete-page: 252 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ##### B - Une organisation et des méthodes qui tardent à se moderniser
 
@@ -4806,7 +4525,6 @@ L’organisation territoriale des équipes de contrôle n’a en effet pas été
 En matière de LCTI, l’ACOSS ne souhaite pas la création d’une direction nationale en charge des enquêtes les plus lourdes (l’essentiel des actions demeurerait, en tout état de cause, de la compétence des unités locales), malgré les exemples de l’apport d’une telle organisation à la
 
 <!-- p. 253 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA LUTTE CONTRE LA FRAUDE AUX COTISATIONS SOCIALES : UNE POLITIQUE À RELANCER
 
@@ -4826,7 +4544,6 @@ La principale forme de fraude aux cotisations consistant dans le travail dissimu
 
 <!-- p. 254 -->
 <!-- entete-page: 254 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ##### C - Une stagnation du montant des redressements prononcés
 
@@ -4835,7 +4552,6 @@ Si les résultats de la lutte contre le travail illégal (LCTI) se caractérisen
 [^168]: 168 À la MSA, la contribution des procès-verbaux transmis par des partenaires de la lutte contre le travail illégal demeure marginale (1,6 % des actions en 2016).
 
 <!-- p. 255 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA LUTTE CONTRE LA FRAUDE AUX COTISATIONS SOCIALES : UNE POLITIQUE À RELANCER
 
@@ -4869,7 +4585,6 @@ Comme la Cour l’avait précédemment mis en évidence, une forte concentration
 
 <!-- p. 256 -->
 <!-- entete-page: 256 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 En effet, les objectifs assignés aux différentes caisses ne mettent pas suffisamment sous tension celles qui ont accumulé du retard. De fait, ils déclinent de manière trop fruste au plan local une cible nationale elle-même peu ambitieuse. En effet, l’objectif national fixé pour 2017 (350 M€) représente une hausse de 9 % par rapport à 2013, alors que ces montants avaient augmenté de près de 150 % au cours des quatre années couvertes par la convention d’objectifs et de gestion précédente. La cible de 2017 a ainsi été atteinte et dépassée de 15 % dès 2014.
 
@@ -4884,7 +4599,6 @@ Le recul de redressements notifiés à la suite de constats d’erreur s’expli
 [^171]: 171 Les redressements notifiés par les URSSAF tant à la suite de contrôles comptables qu’au titre de la LCTI, soit 1,16 Md€ en net, peuvent aussi être mis en regard d’un total de 19,5 Md€ d’impôts éludés et de sanctions dans le domaine fiscal. 172 Notamment, les recettes fiscales encaissées par la DGFiP en 2016 (504 Md€) dépassaient le montant des prélèvements collectés par les URSSAF (342 Md€).
 
 <!-- p. 257 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA LUTTE CONTRE LA FRAUDE AUX COTISATIONS SOCIALES : UNE POLITIQUE À RELANCER
 
@@ -4933,7 +4647,6 @@ Le système d’information de l’ACOSS ne permet pas de connaître le total de
 
 <!-- p. 258 -->
 <!-- entete-page: 258 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Comme la part des redressements notifiés par les URSSAF au titre du travail illégal a sensiblement augmenté au détriment des simples régularisations pour erreurs, dont le taux de recouvrement est bien meilleur, il s’ensuit donc une régression du niveau des recettes liées à l’activité de contrôle prise globalement.
 
@@ -4948,7 +4661,6 @@ Les cotisations aux régimes de retraite complémentaire de salariés du  secteu
 [^174]: 174 Cinquante-et-un pour cent pour le taux de recouvrement constaté au 31/12/2015 sur les émissions des années 2012 et 2013. Pour donner un ordre de grandeur, on peut indiquer que les montants encaissés au titre des contrôles fiscaux atteignaient 11,1 Md€ en 2016. 175 59,95 Md€ de cotisations à l’AGIRC-ARRCO et 11,3 Md€ à l’association pour la gestion du fonds de financement (AGFF), qui prend en charge le service de pensions sans abattement avant l’âge d’obtention du taux plein aux régimes complémentaires.
 
 <!-- p. 259 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA LUTTE CONTRE LA FRAUDE AUX COTISATIONS SOCIALES : UNE POLITIQUE À RELANCER
 
@@ -4968,7 +4680,6 @@ La dernière COG entre l’État et l’ACOSS indiquait que « sur la base du bi
 
 <!-- p. 260 -->
 <!-- entete-page: 260 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ##### C - La faiblesse durable du contrôle des cotisations des travailleurs indépendants
 
@@ -4981,7 +4692,6 @@ La suppression du RSI au 1er janvier 2018, mise en œuvre par la loi de financem
 [^178]: 178 Qui s’exerce a priori jusqu’à la fin de la troisième année suivant le dépôt de la déclaration afférente par les entreprises.
 
 <!-- p. 261 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA LUTTE CONTRE LA FRAUDE AUX COTISATIONS SOCIALES : UNE POLITIQUE À RELANCER
 
@@ -5001,7 +4711,6 @@ De façon plus générale, au-delà de cette non-application du droit restée no
 
 <!-- p. 262 -->
 <!-- entete-page: 262 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Par comparaison, les collectivités territoriales et les établissements publics sont davantage contrôlés, avec des taux respectifs de 7,5 % (786 M€ contrôlés sur 10,5 Md€ contrôlables) et 6,5 % (1,2 Md€ contrôlés sur 18,8 Md€ contrôlables).
 
@@ -5016,7 +4725,6 @@ Le renforcement et la relance de l’activité de contrôle doivent ainsi consti
 Cette échéance offre aussi l’opportunité qui ne doit pas être manquée d’élargir le champ des contrôles à des prélèvements et des dispositifs représentant des montants particulièrement importants et peu ou pas contrôlés : cotisations de retraite complémentaire des salariés aux régimes AGIRC-ARRCO, crédit d’impôt compétitivité emploi, cotisations à acquitter par l’État, notamment au titre des collaborateurs occasionnels du service public, mais aussi plus généralement dans ses fonctions d’employeur, et cotisations des travailleurs indépendants.
 
 <!-- p. 263 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA LUTTE CONTRE LA FRAUDE AUX COTISATIONS SOCIALES : UNE POLITIQUE À RELANCER
 
@@ -5033,12 +4741,9 @@ La Cour formule ainsi les recommandations suivantes :
 \4. régulariser sans délai l’ensemble des cotisations dues par l’État au titre des collaborateurs occasionnels du service public sous peine de pénalités de retard et définir une politique de contrôle régulier de l’État employeur (nouvelle recommandation).
 
 <!-- p. 265 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
-
-## Réponses
 
 <!-- tableau id=p265-t263 pages=265 -->
-Réponses
+- **Titre** : Réponses
 
 |  |
 | --- |
@@ -5047,10 +4752,8 @@ Réponses
 | Réponse du directeur général du GIE AGIRC-ARRCO ......................... 276 |
 <!-- /tableau -->
 
-#### Destinataires n’ayant pas d’observations
-
 <!-- tableau id=p265-t405 pages=265 -->
-Destinataires n’ayant pas d’observations
+- **Titre** : Destinataires n’ayant pas d’observations
 
 |  |
 | --- |
@@ -5064,7 +4767,6 @@ Destinataires n’ayant pas d’observations
 
 <!-- p. 266 -->
 <!-- entete-page: 266 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### RÉPONSE COMMUNE DE LA MINISTRE DE LA SANTÉ ET DES SOLIDARITÉS ET DU MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
@@ -5077,7 +4779,6 @@ La Cour des comptes regrette la très faible utilisation de l’opposition à ti
 Notre analyse des résultats des contrôles comptables d’assiette réalisés par les Urssaf au cours des deux dernières années conduit au même constat que la Cour, à savoir une tendance à la diminution du produit des contrôles. Les raisons en sont diverses et sont en partie le reflet d’une meilleure appropriation des règles d’établissement des cotisations, règles elles même plus stables. Mais il est nécessaire toutefois de s’interroger également sur les procédures et les actions de contrôles ; la prochaine COG entre l’État et l’ACOSS visera à déterminer de nouveaux
 
 <!-- p. 267 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA LUTTE CONTRE LA FRAUDE AUX COTISATIONS SOCIALES : UNE POLITIQUE À RELANCER
 
@@ -5091,7 +4792,6 @@ Concernant l’absence de contrôle du CICE, il convient de souligner que le pro
 
 <!-- p. 268 -->
 <!-- entete-page: 268 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 En ce qui concerne la faiblesse du contrôle des travailleurs indépendants et de l’État employeur, nous ne partageons que partiellement les propositions du rapport. S’agissant des travailleurs indépendants, 16 000 contrôles sur pièces ont été réalisés en 2016 et 20 000 sont prévus en 2017. Il convient de préciser que rien n’était entrepris jusqu’en 2014 et que ce n’est que très récemment que ces contrôles ont été réinitiés.
 
@@ -5102,7 +4802,6 @@ Parallèlement, les équipes de la DSS poursuivront leurs échanges avec la Chan
 Enfin, nous tenons à vous préciser que la prochaine COG État-ACOSS, en cours de négociation, vise à renforcer et à optimiser les contrôles conduits par les Urssaf à la fois dans le champ du contrôle comptable d’assiette mais également au titre de la lutte contre le travail illégal. L’objectif poursuivi est de concilier les différents indicateurs de résultat – taux de couverture du fichier, taux de redressement et taux de recouvrement – afin de permettre à l’ACOSS d’améliorer les résultats des contrôles. Ce point de vigilance souligné par la Cour des comptes dans son rapport retient toute notre attention.
 
 <!-- p. 269 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA LUTTE CONTRE LA FRAUDE AUX COTISATIONS SOCIALES : UNE POLITIQUE À RELANCER
 
@@ -5126,7 +4825,6 @@ Certaines modifications du cadre légal d’exercice des missions des URSSAF imp
 
 <!-- p. 270 -->
 <!-- entete-page: 270 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Par ailleurs, la lutte contre la fraude procède du double objectif :
 
@@ -5147,7 +4845,6 @@ La planification d’actions ciblées a globalement permis de redresser près de
 En matière d’organisation de la lutte contre la fraude, la branche s’attache à réaffirmer la nécessité de pérenniser la mise en place de
 
 <!-- p. 271 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA LUTTE CONTRE LA FRAUDE AUX COTISATIONS SOCIALES : UNE POLITIQUE À RELANCER
 
@@ -5171,7 +4868,6 @@ L’ACOSS souhaite cependant avoir une approche globale de la gestion des effect
 
 <!-- p. 272 -->
 <!-- entete-page: 272 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 L’ensemble de ces constats conduit l’ACOSS à mesurer, dans le cadre des négociations conventionnelles, les impacts d’un accroissement des moyens consacrés à la LCTI par une analyse préalable approfondie.
 
@@ -5186,7 +4882,6 @@ L’ACOSS a par ailleurs mis en place sur la fonction contrôle/LCTI, un suivi e
 Il convient également de rappeler que les objectifs sont déclinés et adaptés en tenant compte des spécificités des organismes. Pour autant, cette individualisation n’exclut pas le partage d’objectifs entre les organismes, ce qui ne remet pas en question la prise en compte ni du niveau de performance de l’organisme, ni même les marges d’évolutions identifiées. La performance de chacune des régions doit concourir, au regard notamment des moyens alloués et de la configuration de son fichier de cotisants, à l’atteinte des objectifs contractuels assignés collectivement à la branche. En effet, les principes retenus dans le cadre de la déclinaison des CPG ont notamment vocation à répartir au plus juste la contribution des régions à la performance collective et limiter l’hétérogénéité des résultats entre les organismes.
 
 <!-- p. 273 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA LUTTE CONTRE LA FRAUDE AUX COTISATIONS SOCIALES : UNE POLITIQUE À RELANCER
 
@@ -5210,7 +4905,6 @@ Cependant comme évoqué, les contrôles de cette population ne s’effectuent p
 
 <!-- p. 274 -->
 <!-- entete-page: 274 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Il parait ainsi nécessaire de rappeler que lors d’un contrôle comptable d’assiette l’ensemble de la législation applicable dans l’entreprise fait l’objet d’une vérification pour toute la période non prescrite. Dès lors les plans visant une catégorie de population de salariés ou une mesure spécifique sont très exceptionnels. La situation des intermittents du spectacle est donc systématiquement vérifiée à l’occasion du contrôle des entreprises les employant.
 
@@ -5231,7 +4925,6 @@ Depuis 1995, c’est donc 90 % des entreprises faisant l’objet d’un CCA qui 
 Pour mémoire entre 1995 et 2016 la fréquence de redressement est passée de 35 % à 66 %.
 
 <!-- p. 275 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA LUTTE CONTRE LA FRAUDE AUX COTISATIONS SOCIALES : UNE POLITIQUE À RELANCER
 
@@ -5255,7 +4948,6 @@ S'agissant de l'évaluation des cotisations éludées, l'Acoss confirme à l'app
 
 <!-- p. 276 -->
 <!-- entete-page: 276 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### RÉPONSE DU DIRECTEUR GÉNÉRAL DU GIE AGIRC-ARRCO
 
@@ -5272,7 +4964,6 @@ Il faut ici rappeler que la convention d’objectifs et de gestion entre l’Ét
 [^180]: 180 Il s’agissait de supprimer la référence au contrôle des taux et du calcul de cotisations. 181 L’ACOSS souhaitait voir modifier le texte pour adapter le contrôle URSSAF au cas spécifique AGIRC-ARRCO.
 
 <!-- p. 277 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LA LUTTE CONTRE LA FRAUDE AUX COTISATIONS SOCIALES : UNE POLITIQUE À RELANCER
 
@@ -5287,7 +4978,6 @@ L’objectif des travaux en cours est de définir un calendrier de mise en œuvr
 Les deux organismes sont fermement attachés à la mise en œuvre, dans un cadre rationnel et sécurisé, du dispositif de contrôle des cotisations de retraite complémentaire. Toutefois, comme l’a rappelé la Cour dans son rapport de mai 2016 « simplifier la collecte des prélèvements versés par les entreprises », « malgré l’enjeu financier majeur qui s’y attache, les cotisations de retraites complémentaires des salariés ne font toujours l’objet d’aucun contrôle d’assiette, les dispositions de la loi de financement de la sécurité sociale pour 2007 confiant cette mission aux URSSAF étant demeurée lettre morte » du côté de la DSS.
 
 <!-- p. 279 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 # 6 La dette des hôpitaux : des améliorations fragiles, une vigilance à maintenir
 
@@ -5303,7 +4993,6 @@ Dans ce contexte, la Cour appelait à une action renforcée des pouvoirs publics
 
 <!-- p. 280 -->
 <!-- entete-page: 280 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 À la suite d’une nouvelle enquête sur ce sujet, la Cour a relevé des améliorations inégales et fragiles dans la maîtrise des risques liés à la dette des établissements publics de santé (I). Si une diminution des dépenses d’investissement se constate depuis 2014, leur reprise est prévisible, ce qui rend nécessaire une vigilance accrue dans les choix d’investissement (II).
 
@@ -5320,12 +5009,11 @@ La Cour avait constaté en 2014 que, dans un cadre juridique devenu laxiste - su
 La charte dite Gissler constitue une cotation du niveau de risque des emprunts structurés. Elle est présentée sous la forme d’une matrice à double entrée en fonction, d’une part de la structure de l’emprunt (i.e. la formule de calcul de l’intérêt) et, d’autre part, de l’indice sous-jacent (i.e. la variable prise en compte pour cette formule de calcul).
 
 <!-- p. 281 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 281
 
 <!-- tableau id=p281-t200 pages=281 -->
-LA DETTE DES HÔPITAUX : DES AMÉLIORATIONS FRAGILES, UNE VIGILANCE À MAINTENIR
+- **Titre** : LA DETTE DES HÔPITAUX : DES AMÉLIORATIONS FRAGILES, UNE VIGILANCE À MAINTENIR
 
 | Indices sous-jacents | + | Structures | Structures › Taux fixe simple. Taux variable simple. Échange de taux fixe contre taux variable ou inversement. |
 | --- | --- | --- | --- |
@@ -5335,9 +5023,9 @@ LA DETTE DES HÔPITAUX : DES AMÉLIORATIONS FRAGILES, UNE VIGILANCE À MAINTENIR
 |  | Indices hors zone euro. Écart d’indices dont l’un |  | Multiplicateur jusqu’à 3 : |
 | 4 | est un indice hors zone euro. | 4 | multiplicateur jusqu’à 5 capé. |
 | 5 | Écarts d’indices hors zone euro | 5 | Multiplicateur jusqu’à 5 |
-<!-- /tableau -->
 
-Source : Charte Gissler
+- **Source** : Charte Gissler
+<!-- /tableau -->
 
 Les contrats présentant un niveau de risque plus élevé que ceux ainsi cotés sont usuellement qualifiés de 6F ou de « hors charte ».
 
@@ -5347,7 +5035,6 @@ Un examen des encours de la Société de financement local (SFIL), héritière d
 
 <!-- p. 282 -->
 <!-- entete-page: 282 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 « structurés sensibles », soit une proportion équivalente à celle constatée pour les collectivités locales (20 %).
 
@@ -5368,7 +5055,6 @@ Ce fonds de soutien a été doté, à hauteur de 400 M€ au total, par une cont
 [^183]: 183 Une insertion figurant au tome I du présent rapport public annuel 2018 : La sortie des emprunts à risque des collectivités locales : un exercice mené à bien mais un coût élevé pour les finances publiques, dresse le bilan de son fonctionnement.
 
 <!-- p. 283 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 283
 
@@ -5384,10 +5070,8 @@ Dans le dispositif hospitalier, seuls les emprunts dits « hors charte » ont é
 
 Comme le montre le tableau suivant, les plus gros bénéficiaires des aides accordées sont ainsi des établissements de dimension moyenne.
 
-###### Tableau n° 1 : les dix principaux bénéficiaires d’aide
-
 <!-- tableau id=p283-t477 pages=283 -->
-Tableau n° 1 : les dix principaux bénéficiaires d’aide
+- **Titre** : Tableau n° 1 : les dix principaux bénéficiaires d’aide
 
 |  | Établissement | Montant de l’aide |
 | --- | --- | --- |
@@ -5401,15 +5085,14 @@ Tableau n° 1 : les dix principaux bénéficiaires d’aide
 | › CH Arras |  | 15,1 M€ |
 | › CH Roanne |  | 13,6 M€ |
 | › CH Saint-Dizier |  | 13,4 M€ |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 La répartition des aides a été décidée par les seuls services du ministère de la santé, sans qu’une doctrine d’emploi explicite ait été définie, contrairement au fonds de soutien des collectivités territoriales, et sans qu’ils puissent bénéficier, malgré leur demande, du concours de la
 
 <!-- p. 284 -->
 <!-- entete-page: 284 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Banque de France pour expertiser, comme pour ce dernier, le montant des indemnités de remboursement anticipé (IRA) réclamées par les banques. Dans ces conditions, le ministère s’est appuyé sur les travaux d’un cabinet privé.
 
@@ -5428,24 +5111,21 @@ Le coût de ces indemnités a été pris en charge majoritairement par les étab
 [^184]: 184 Des négociations restent en cours pour deux autres emprunts, portant sur des encours d’un peu plus de 20 M€.
 
 <!-- p. 285 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 285
 
 LA DETTE DES HÔPITAUX : DES AMÉLIORATIONS FRAGILES, UNE VIGILANCE À MAINTENIR
 
-###### Tableau n° 2 : répartition du coût des IRA (hôpitaux/collectivités territoriales) 185
-
 <!-- tableau id=p285-t210 pages=285 -->
-Tableau n° 2 : répartition du coût des IRA (hôpitaux/collectivités territoriales) 185
+- **Titre** : Tableau n° 2 : répartition du coût des IRA (hôpitaux/collectivités territoriales) 185
 
 |  | IRA | Assurance maladie (hôpitaux) ou État (collectivités territoriales) | Participation ou taxation banques186 | Organisme emprunteur |
 | --- | --- | --- | --- | --- |
 | Hôpitaux | 657,8M (100 %)187 | 75,0 M€ (12 %) | 325,0 M€ (49 %) | 257,8 M€188 (39 %) |
 | › Collectivités territoriales | 4 500 M€ (100 %) | 939,5 M€ (21 %) | 1 672,5 M€ (37 %) | 1 889 M€ (42 %) |
-<!-- /tableau -->
 
-Source : Cour des Comptes
+- **Source** : Cour des Comptes
+<!-- /tableau -->
 
 b) Une désensibilisation restée partielle
 
@@ -5459,7 +5139,6 @@ Le caractère limité du périmètre du fonds de soutien fait que des encours d�
 
 <!-- p. 286 -->
 <!-- entete-page: 286 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### La situation du CHU de Saint-Etienne
 
@@ -5476,7 +5155,6 @@ L’endettement hospitalier consiste essentiellement en des emprunts bancaires (
 [^189]: 189 Cf. Rapport d’observations définitives sur les comptes et la gestion du CHU de Saint-Etienne, Chambre régionale des comptes d’Auvergne, Rhône-Alpes, mai 2016. 190 Selon l’observatoire de la dette de l’ATIH, les trois quarts des emprunts à plus de 20 ans contractés en 2015 (et qui représentaient eux-mêmes plus la moitié des nouveaux encours) ont été à taux fixe. 191 Dont 1,5 Md€ au titre de l’AP-HP. Les autres emprunts obligataires sont principalement (pour 0,7 Md€) le fait d’un groupement de coopération sanitaire associant 20 CHU.
 
 <!-- p. 287 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 287
 
@@ -5488,10 +5166,8 @@ Ce recours à des modalités d’emprunt exposant moins les établissements à d
 
 Dans ce contexte, la structure de l’endettement hospitalier a évolué dans un sens plus favorable. Au regard de la charte Gissler, 90 % des encours relevaient en 2016 de la catégorie la moins risquée (A1).
 
-###### Tableau n° 3 : évolution de la répartition des encours de dette par niveau de risque
-
 <!-- tableau id=p287-t415 pages=287 -->
-Tableau n° 3 : évolution de la répartition des encours de dette par niveau de risque
+- **Titre** : Tableau n° 3 : évolution de la répartition des encours de dette par niveau de risque
 
 |  | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- |
@@ -5500,9 +5176,9 @@ Tableau n° 3 : évolution de la répartition des encours de dette par niveau de
 | ›› Part des risques limités (A3 à A5, B3 à B5, C1 à C5) | 1,9 % | 1,7 % | 1,5 % |
 | ›› Part des emprunts classés D1 à D5 et E1 à E5 | 4,0 % | 3,4 % | 2,9 % |
 | › Part des emprunts 6F | 3,2 % | 2,5 % | 1,7 % |
-<!-- /tableau -->
 
-Source : Cour des Comptes
+- **Source** : Cour des Comptes
+<!-- /tableau -->
 
 Selon les informations fournies par le ministère des solidarités et de la santé, l’encours d’emprunts structurés des établissements publics de santé s’est contracté à 494 M€ en 2016, soit une baisse de 50 % par rapport à 2012. Désormais, les encours classés 6F ne représentent plus que 1,7 % de la dette totale, contre 3,9 % en 2012. L’encours de l’ensemble des emprunts structurés risqués ne représente plus, quant à lui, que 4,6 % de la dette des établissements publics de santé, contre plus de 9 % en 2012.
 
@@ -5510,7 +5186,6 @@ Selon les informations fournies par le ministère des solidarités et de la sant
 
 <!-- p. 288 -->
 <!-- entete-page: 288 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### 2 - Malgré un début de diminution en 2016, un niveau d’endettement qui demeure élevé
 
@@ -5522,23 +5197,20 @@ Néanmoins, dans le même temps, le secteur hospitalier a continué à accumuler
 
 Même si la dette s’est réduite en 2016, elle est ainsi devenue plus lourde à supporter pour les établissements. La part qu’elle représente dans les ressources à long terme des hôpitaux (ratio de dépendance financière) a continué à s’accroître, alors même que leur capacité à faire face à leurs remboursements d’emprunt (rapport de la dette à la CAF) s’amenuise chaque année depuis 2011.
 
-###### Tableau n° 4 : évolution des indicateurs de soutenabilité financière de la dette des établissements de santé
-
 <!-- tableau id=p288-t519 pages=288 -->
-Tableau n° 4 : évolution des indicateurs de soutenabilité financière de la dette des établissements de santé
+- **Titre** : Tableau n° 4 : évolution des indicateurs de soutenabilité financière de la dette des établissements de santé
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dépendance financière. | 49 % | 51 % | 51 % | 51 % | 51 % | 53 % |
 | Dette/CAF | 6,6 | 7,5 | 8,4 | 9,0 | 9,3 | 9,7 |
-<!-- /tableau -->
 
-Source : Cour des Comptes, d’après données DGFiP
+- **Source** : Cour des Comptes, d’après données DGFiP
+<!-- /tableau -->
 
 [^195]: 195 Source : données comptables produites par la DGFiP et centralisées par la Cour. 196 Pour le budget principal ; les excédents constatés sur les budgets annexes (en particulier celui lié au patrimoine immobilier non affecté aux soins, souvent issu de dons et legs) compensent en partie ces déficits. 197 La CAF désigne l’ensemble des ressources financières générées par les opérations de gestion de l’établissement, disponibles pour couvrir les remboursements d’emprunt et participer au financement des dépenses d’investissement.
 
 <!-- p. 289 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 289
 
@@ -5566,7 +5238,6 @@ Le régime d’autorisation préalable par l’agence régionale de santé du re
 
 <!-- p. 290 -->
 <!-- entete-page: 290 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Cette situation concerne un nombre d’établissements qui demeure très important : 319 en 2015. Sont ainsi dans ce cas un tiers des établissements publics de santé, dont 19 CHR198 et 300 centres hospitaliers (parmi lesquels 193 établissements ayant moins de 70 M€ de produits de fonctionnement et 107 présentant plus de 70 M€ de produits de fonctionnement), essentiellement en Auvergne Rhône-Alpes (50 établissements) et en Occitanie (33 établissements).
 
@@ -5577,7 +5248,6 @@ Si les risques pesant sur l’endettement hospitalier apparaissent ainsi globale
 [^198]: 198 HCL, AP-HM, CHU de Nice, Caen, Dijon, Besançon, Toulouse, Rennes, Grenoble, Saint-Etienne, Orléans, Nancy, Metz-Thionville, Clermont-Ferrand, Strasbourg, Amiens, Guadeloupe, Martinique, La Réunion Ces établissements représentent 47 % des produits de fonctionnement (en 2016) de l’ensemble des CHU. 199 Déficits du budget principal.
 
 <!-- p. 291 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 291
 
@@ -5603,7 +5273,6 @@ Plusieurs facteurs sont de nature à se conjuguer pour relancer les dépenses d�
 
 <!-- p. 292 -->
 <!-- entete-page: 292 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 En premier lieu, un ensemble de 22 projets d’investissement – portant sur un total de 5,4 Md€ HT avant aides – ont fait l’objet d’une approbation par les administrations centrales200. Les chantiers correspondant ayant vocation à être engagés prochainement par les établissements, il s’en suivra mécaniquement des dépenses supplémentaires.
 
@@ -5616,7 +5285,6 @@ Dans ce contexte, une nouvelle phase de recours à l’emprunt pourrait être vu
 [^200]: 200 Cf. développements infra consacrés à la procédure d’approbation par le COPERMO. 201 Courant sur la période 2016 à 2020, ce protocole implique un ensemble de modifications statutaires tendant à des revalorisations de grilles indiciaires et à des améliorations de carrière, notamment dans la fonction publique hospitalière. Le Gouvernement a toutefois décidé d’en reporter l’application d’un an.
 
 <!-- p. 293 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 293
 
@@ -5638,12 +5306,9 @@ En outre, dans le cadre de la législation sur l’évaluation des investissemen
 
 <!-- p. 294 -->
 <!-- entete-page: 294 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
-
-###### Tableau n° 5 : les projets d’investissement les plus importants validés par le COPERMO
 
 <!-- tableau id=p294-t210 pages=294 -->
-Tableau n° 5 : les projets d’investissement les plus importants validés par le COPERMO
+- **Titre** : Tableau n° 5 : les projets d’investissement les plus importants validés par le COPERMO
 
 | Établissement › CHU de | Date de validation | Objet › Regroupement sur un site | Coût prévisionnel des travaux204 |
 | --- | --- | --- | --- |
@@ -5652,9 +5317,9 @@ Tableau n° 5 : les projets d’investissement les plus importants validés par 
 | AP-HP | 2017 | campus regroupant les activités des hôpitaux Bichat et Beaujon | 719,0 M€ |
 | CHU de Caen | 2017 | Reconstruction du CHU sur un nouveau site | 501,7 M€ |
 | CHU de Pointe à Pitre | 2015 | Reconstruction du CHU | 590,0 M€ |
-<!-- /tableau -->
 
-Source : commissariat général à l’investissement
+- **Source** : commissariat général à l’investissement
+<!-- /tableau -->
 
 Dans la majorité des cas, ces projets portent sur des constructions de sites neufs ou des reconstructions, de manière à rationaliser les activités de soins ou médico-techniques.
 
@@ -5665,7 +5330,6 @@ La trajectoire financière qui doit être exposée dans le cadre de cette procé
 [^204]: 204 Hors coûts d’acquisition du foncier ou achat d’équipements. 205 Annoncé en 2016, ce plan porte sur un montant de 2 Md€ pour la période 2017-2021 et vise à favoriser le déploiement de projets médicaux partagés pour la mise en place de groupements hospitaliers de territoire.
 
 <!-- p. 295 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 295
 
@@ -5691,7 +5355,6 @@ La grille d’analyse du COPERMO ne définit pas de manière suffisamment préci
 
 <!-- p. 296 -->
 <!-- entete-page: 296 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 C’est ainsi que dans le cas du CHU de Caen, le projet validé par le COPERMO, qui porte sur la reconstruction sur un autre site de l’établissement, ne prend pas en considération le coût de démolition (120 M€ HT) du bâtiment actuel qui est sujet à des risques importants en termes d’exposition à l’amiante et de sécurité-incendie. Il en est allé de même, pour des enjeux financiers moindres (30 M€), pour un projet de restructuration sur deux sites des activités cliniques du CHU de Tours.
 
@@ -5708,7 +5371,6 @@ Pour mieux prévenir ces risques sur un plan général, l’article 26 de loi de
 Pour autant, c’est d’abord par une rigueur accrue dans la détermination des projets d’investissement retenus que seront mieux
 
 <!-- p. 297 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 297
 
@@ -5728,7 +5390,6 @@ Depuis la communication de la Cour d’avril 2014, l’endettement hospitalier a
 
 <!-- p. 298 -->
 <!-- entete-page: 298 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Un fonds spécifique de soutien aux hôpitaux a été mis en place pour renégocier les emprunts structurés les plus risqués. La sortie des emprunts en question est restée cependant très partielle, au rebours du traitement adopté pour les collectivités territoriales, et s’est avérée particulièrement coûteuse. Malgré un infléchissement récent de l’encours de la dette et l’amélioration de sa structure par la diminution de la part des emprunts à risque, des difficultés persistent et se concentrent sur certains établissements. Un tiers d’entre eux reste en endettement excessif et les déficits hospitaliers sont largement liés au poids des charges financières.
 
@@ -5741,7 +5402,6 @@ La Cour formule ainsi les recommandations suivantes :
 \1. donner une assise réglementaire au comité interministériel de la performance et de la modernisation de l’offre de soins hospitaliers (COPERMO) et préciser par ce texte les conditions de validation par ses soins des projets aidés en y intégrant l’obligation d’un taux de marge de 8 % et en définissant de manière limitative les possibilités de dérogation à ce taux (recommandation réajustée) ;
 
 <!-- p. 299 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 299
 
@@ -5754,12 +5414,9 @@ LA DETTE DES HÔPITAUX : DES AMÉLIORATIONS FRAGILES, UNE VIGILANCE À MAINTENIR
 \4. faire soumettre annuellement par le directeur de l’établissement au conseil de surveillance un rapport sur la situation de la dette et sa stratégie de gestion (recommandation réajustée).
 
 <!-- p. 301 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
-
-## Réponses
 
 <!-- tableau id=p301-t282 pages=301 -->
-Réponses
+- **Titre** : Réponses
 
 |  |
 | --- |
@@ -5769,10 +5426,8 @@ Réponses
 | Réponse de la directrice par intérim du centre hospitalier de Bonifacio. 305 |
 <!-- /tableau -->
 
-#### Destinataires n’ayant pas d’observations
-
 <!-- tableau id=p301-t435 pages=301 -->
-Destinataires n’ayant pas d’observations
+- **Titre** : Destinataires n’ayant pas d’observations
 
 |  |
 | --- |
@@ -5789,7 +5444,6 @@ Destinataires n’ayant pas d’observations
 
 <!-- p. 302 -->
 <!-- entete-page: 302 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### RÉPONSE DE LA MINISTRE DES SOLIDARITÉS ET DE LA SANTÉ
 
@@ -5804,7 +5458,6 @@ Aussi, plutôt que d’imposer une cible uniforme de marge brute, l’instructio
 La Cour souligne les progrès réalisés dans l’analyse des projets par le niveau national et l’apport de la contre-expertise du Commissariat
 
 <!-- p. 303 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 303
 
@@ -5824,7 +5477,6 @@ Je souhaite vous faire part d’une observation, relative à votre dernière rec
 
 <!-- p. 304 -->
 <!-- entete-page: 304 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 <!-- tableau id=p304-t154 pages=304 -->
 |  |
@@ -5846,7 +5498,6 @@ Le Commissariat général à l'investissement (CGI) est essentiellement cité da
 Vous proposez d'abaisser ce seuil pour les hôpitaux à 70 millions d'euros. Ceci peut être fait sans bouleversement du décret puisque le CGI
 
 <!-- p. 305 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 305
 
@@ -5868,14 +5519,12 @@ L'insertion est tout à fait pertinente à la lumière du poids de la dette des 
 
 <!-- p. 306 -->
 <!-- entete-page: 306 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Les outils de gestion financière (calcul du retour sur investissement, calcul médico- économique, contrôle de gestion) et de comptabilité analytique doivent servir à maitriser les dépenses mais d'autant plus à adopter une stratégie d'investissement pertinente.
 
 Les recommandations apportées dans l’insertion sont tout à fait pertinentes notamment la proposition 4 relative à la présentation d'un rapport annuel en Conseil de Surveillance. La transparence et le dialogue de gestion favorisant largement la maitrise de la situation de la dette et sa stratégie de gestion.
 
 <!-- p. 307 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 # 7 Les missions fiscales de la Douane : des coûts trop élevés, une modernisation et une simplification à mettre en œuvre
 
@@ -5887,12 +5536,9 @@ La Douane gère aujourd’hui un ensemble de taxes diverses, portant principalem
 
 <!-- p. 308 -->
 <!-- entete-page: 308 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
-
-###### Tableau n° 1 : recettes fiscales de la Douane par blocs de taxes
 
 <!-- tableau id=p308-t194 pages=308 -->
-Tableau n° 1 : recettes fiscales de la Douane par blocs de taxes
+- **Titre** : Tableau n° 1 : recettes fiscales de la Douane par blocs de taxes
 
 | Montants en milliards d’euros (Md€) | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- |
@@ -5905,16 +5551,15 @@ Tableau n° 1 : recettes fiscales de la Douane par blocs de taxes
 | Fiscalités diverses | 0,1 | 0,1 | 0,1 |
 | Divers et produits à ventiler | 0,2 | 0,3 | 0,2 |
 | Total général | 69,1 | 70,3 | 76,0 |
-<!-- /tableau -->
 
-Source : Douane (retraitements Cour des comptes)
+- **Source** : Douane (retraitements Cour des comptes)
+<!-- /tableau -->
 
 La Cour a relevé dans son rapport public annuel 2014 que la gestion de cette fiscalité était peu performante en raison du faible rendement et de la complexité de certaines de ces taxes, de l’insuffisance du recours à la dématérialisation des échanges avec les redevables et de la trop grande dispersion des structures administratives de gestion et de contrôle. Elle a également constaté que la France n’autorisait pas l’autoliquidation de la TVA à l’importation, alors que cette possibilité constituait un facteur d’attractivité des plateformes portuaires et aéroportuaires de nos principaux voisins. Elle a enfin estimé que le maintien de deux réseaux comptables séparés de l’État ne se justifiait pas et que l’ensemble du recouvrement des créances fiscales devait être regroupé au sein de la DGFiP.
 
 Quatre ans après cette enquête, le bilan des réformes mises en œuvre par la Douane est décevant : la législation a peu évolué et laisse perdurer une pluralité de petites taxes à faible rendement dont le coût de gestion est exorbitant (I) ; la Douane doit encore accélérer la modernisation de la gestion de la fiscalité qui lui est confiée (II).
 
 <!-- p. 309 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES MISSIONS FISCALES DE LA DOUANE : DES COÛTS TROP ÉLEVÉS, UNE MODERNISATION ET UNE SIMPLIFICATION À METTRE EN ŒUVRE
 
@@ -5936,7 +5581,6 @@ La taxe spéciale sur certains véhicules routiers (TSVR) est communément appel
 
 <!-- p. 310 -->
 <!-- entete-page: 310 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Comme la Cour l’a relevé dans son dernier rapport public annuel209, cet impôt a été créé en 1968 dans le but précis de compenser les dépenses d’entretien de la voirie occasionnées par les véhicules à fort tonnage. De ce point de vue, il s’agissait alors d’un impôt innovant, dont la finalité a été ultérieurement consacrée par la directive du Parlement et du Conseil européen du 17 juin 1999 relative à la taxation des poids lourds pour l’utilisation de certaines infrastructures, sur le fondement de laquelle devait reposer l’écotaxe poids lourds, dont le projet a été abandonné en 2014.
 
@@ -5949,7 +5593,6 @@ Les taux de la TSVR ont été significativement réduits en 2009 pour être alig
 [^209]: 209 Cour de comptes, Rapport public annuel 2017, tome 1, page 199 : L’écotaxe poids lourds : un échec stratégique, un abandon coûteux, p. 199-230. La Documentation française, février 2017, 760 p., disponible sur www.ccomptes.fr 210 Cour des comptes, Les politiques publiques de lutte contre la pollution de l’air, décembre 2015. Rapport établi à la demande du Président de l’Assemblée nationale agissant au nom du comité d’évaluation et de contrôle des politiques publiques (CEC), dans le cadre de la procédure d’assistance au Parlement prévue à l’article L. 132-5 du code des juridictions financières.
 
 <!-- p. 311 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES MISSIONS FISCALES DE LA DOUANE : DES COÛTS TROP ÉLEVÉS, UNE MODERNISATION ET UNE SIMPLIFICATION À METTRE EN ŒUVRE
 
@@ -5975,7 +5618,6 @@ Ces mesures ne sont cependant pas suffisantes pour ramener à un niveau raisonna
 
 <!-- p. 312 -->
 <!-- entete-page: 312 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 La TSVR est donc un impôt peu efficient et d’un produit faible, inéquitable et économiquement contre-productif dans la mesure où il défavorise les entreprises de transport françaises sans contribuer suffisamment au financement des dépenses d’entretien de la voirie rendues nécessaires par la circulation des véhicules à fort tonnage.
 
@@ -5994,7 +5636,6 @@ Les taxes sur les farines et les céréales présentent la caractéristique comm
 [^211]: 211 Cour des comptes, Rapport public thématique : Les prélèvements fiscaux et sociaux en France et en Allemagne. La Documentation française, mars 2011., 319 p., disponible sur www.ccomptes.fr
 
 <!-- p. 313 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES MISSIONS FISCALES DE LA DOUANE : DES COÛTS TROP ÉLEVÉS, UNE MODERNISATION ET UNE SIMPLIFICATION À METTRE EN ŒUVRE
 
@@ -6004,10 +5645,8 @@ volumes de farines vendues à des industriels agroalimentaires ou des boulangeri
 
 Il en résulte que 98,97 % du produit de la taxe sur les farines est acquitté par 436 redevables à raison d’un produit moyen de 147 680 € (données pour 2016), quand 1 % de ce produit est acquitté par 602 redevables.
 
-###### Tableau n° 2 : répartition du produit de la taxe sur les farines (2016)
-
 <!-- tableau id=p313-t320 pages=313 -->
-Tableau n° 2 : répartition du produit de la taxe sur les farines (2016)
+- **Titre** : Tableau n° 2 : répartition du produit de la taxe sur les farines (2016)
 
 | Montant déclaré et acquitté par tranche | Nombre de redevables par tranche | Produit par tranche (en €) | Produit moyen par redevable (en €) | Produit cumulé en pourcentage du total |
 | --- | --- | --- | --- | --- |
@@ -6022,20 +5661,17 @@ Tableau n° 2 : répartition du produit de la taxe sur les farines (2016)
 | De 1000 à 2500 € | 142 | 231 284 | 1 629 | 0,355512 % |
 | De 2500 à 5000 € | 94 | 328 067 | 3 490 | 0,504279 % |
 | Plus de 5000 € | 436 | 64 388 265 | 147 680 | 98,972637 % |
-<!-- /tableau -->
 
-Source : Douane
+- **Source** : Douane
+<!-- /tableau -->
 
 La taxe sur les céréales présente les mêmes caractéristiques : 348 redevables ont acquitté en 2016 un montant moyen de 44 827 € représentant 95,19 % du produit total, alors que 773 redevables n’en ont acquitté que 4,81 %.
 
 <!-- p. 314 -->
 <!-- entete-page: 314 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
-
-###### Tableau n° 3 : répartition du produit de la taxe sur les céréales (2016)
 
 <!-- tableau id=p314-t198 pages=314 -->
-Tableau n° 3 : répartition du produit de la taxe sur les céréales (2016)
+- **Titre** : Tableau n° 3 : répartition du produit de la taxe sur les céréales (2016)
 
 | Montant déclaré et acquitté par tranche | Nombre de redevables par tranche | Produit par tranche (en €) | Produit moyen par redevable (en €) | Produit cumulé en pourcentage du total |
 | --- | --- | --- | --- | --- |
@@ -6050,16 +5686,15 @@ Tableau n° 3 : répartition du produit de la taxe sur les céréales (2016)
 | De 1000 à 2500 € | 155 | 258 801 | 1 670 | 1,579163 % |
 | De 2500 à 5000 € | 108 | 388 874 | 3 601 | 2,372848 % |
 | Plus de 5000 € | 348 | 15 599 723 | 44 827 | 95,187050 % |
-<!-- /tableau -->
 
-Source : Douane
+- **Source** : Douane
+<!-- /tableau -->
 
 La gestion de ces deux taxes n’est pas particulièrement complexe : on estime à environ deux minutes le temps nécessaire pour enregistrer dans les applications informatiques de la Douane la déclaration d’un redevable. Lorsque ce dernier est un gros contributeur, par exemple un meunier dans le cas de la taxe sur les farines, le coût de gestion est insignifiant. Mais ces deux taxes s’appliquent également à des petits opérateurs : dans ce cas, le coût de gestion même modeste devient excessif par rapport aux montants collectés.
 
 Or, afin d’assurer une égalité entre les farines de blé tendre mises à la consommation en France et celles contenues dans les produits en provenance d’un autre pays, membre ou non de l’Union européenne, il est nécessaire de taxer ces dernières, ce qui aboutit à la collecte d’un grand nombre de petites sommes ne couvrant pas ou très partiellement le coût de réalisation de l’opération. Cette situation explique, en dépit de la simplicité de leur mise en œuvre, le coût élevé de la gestion des taxes sur les farines et les céréales (2,78 % de son produit en 2016, soit environ 2,5 M€). La mise en œuvre de la télédéclaration et du télépaiement de ces taxes ne constitue pas une solution utile : elle ne se justifie pas pour les gros opérateurs qui déclarent et acquittent des montants élevés au regard du coût de traitement de leur déclaration ; elle ne se justifie pas non plus pour les petits opérateurs : l’économie serait faible au regard du montant collecté.
 
 <!-- p. 315 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES MISSIONS FISCALES DE LA DOUANE : DES COÛTS TROP ÉLEVÉS, UNE MODERNISATION ET UNE SIMPLIFICATION À METTRE EN ŒUVRE
 
@@ -6079,7 +5714,6 @@ La Cour renouvelle sa précédente recommandation de supprimer les taxes sur les
 
 <!-- p. 316 -->
 <!-- entete-page: 316 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 La TSVR et les taxes sur les farines et les céréales constituent des exemples parmi les plus patents d’impôts de création ancienne, à faible rendement et aujourd’hui inadaptés pour répondre aux objectifs qu’on avait souhaité leur assigner.
 
@@ -6098,7 +5732,6 @@ La Douane a en charge, principalement pour le compte des autorités portuaires (
 La gestion de ces taxes par la Douane n’est justifiée que dans la mesure où elle peut être associée aux opérations de dédouanement confiées à cette administration. Or, l’entrée en vigueur le 1er mai 2016 du code des douanes de l’Union (CDU) va conduire, en principe en 2019, à la mise en œuvre de la procédure de dédouanement centralisé communautaire, permettant de dissocier les flux déclaratifs d'importation et d'exportation et les flux physiques de marchandises. Il permettra aux opérateurs de
 
 <!-- p. 317 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES MISSIONS FISCALES DE LA DOUANE : DES COÛTS TROP ÉLEVÉS, UNE MODERNISATION ET UNE SIMPLIFICATION À METTRE EN ŒUVRE
 
@@ -6118,7 +5751,6 @@ Depuis le 1er janvier 2013, les propriétaires de véhicules nautiques à moteur
 
 <!-- p. 318 -->
 <!-- entete-page: 318 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### L’immatriculation et la francisation des navires : une double formalité mal organisée pour les usagers
 
@@ -6133,7 +5765,6 @@ La simplification de ces procédures et une meilleure coordination entre la Doua
 Le produit du DAFN (45,3 M€ en 2016) est attribué au Conservatoire national du littoral et des rivages lacustres à concurrence de 38,5 M€ et pour le surplus à l’État. En Corse, le produit est attribué à la collectivité de Corse.
 
 <!-- p. 319 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES MISSIONS FISCALES DE LA DOUANE : DES COÛTS TROP ÉLEVÉS, UNE MODERNISATION ET UNE SIMPLIFICATION À METTRE EN ŒUVRE
 
@@ -6157,7 +5788,6 @@ La taxe intérieure de consommation des produits énergétiques (TICPE) est per�
 
 <!-- p. 320 -->
 <!-- entete-page: 320 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Une directive européenne du 27 octobre 2003 autorise les États membres de l’Union à accorder sous certaines conditions des exonérations ou des réductions du niveau de taxation des produits énergétiques, soit directement, soit sous la forme d’un taux de taxe différenciée, soit sous la forme d’un remboursement, dont les modalités sont laissées à l’initiative des États membres213. Après avoir contrôlé les dépenses de carburant déclarées par les professionnels concernés, la Douane procède à des remboursements de TICPE aux transporteurs routiers de marchandises et de passagers, ainsi qu’aux taxis. Ces remboursements sont instruits par trois services spécialisés : le service national douanier de fiscalité routière (SNDFR) à Metz pour les transporteurs routiers métropolitains, le bureau de douane de Lille-Lesquin pour les autres transporteurs européens ou étrangers, un service de la direction interrégionale d’Île-de-France pour les taxis parisiens.
 
@@ -6170,7 +5800,6 @@ Ce souci de rationaliser ces tâches est louable mais il ne met pas fin à certa
 [^213]: 213 La directive du 27 octobre 2003 s’est substituée à une directive précédente, en date du 19 octobre 1992, qui avait autorisé les États membres à accorder des exonérations ou réductions de taxes sur les carburants au moyen d’un remboursement de l’accise payée. Sur cette base, la loi de finances pour 1999 a instauré un remboursement au profit des transporteurs routiers, pour tenir compte de la forte hausse du prix des carburants à cette époque.
 
 <!-- p. 321 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES MISSIONS FISCALES DE LA DOUANE : DES COÛTS TROP ÉLEVÉS, UNE MODERNISATION ET UNE SIMPLIFICATION À METTRE EN ŒUVRE
 
@@ -6188,7 +5817,6 @@ Enfin, la directive européenne du 27 octobre 2003 autorise d’autres modalité
 
 <!-- p. 322 -->
 <!-- entete-page: 322 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Compte tenu du coût disproportionné de la procédure mise en place par la Douane, la Cour recommande de mettre fin au système coûteux des remboursements de TICPE et lui substituer un autre mécanisme (ex. crédit d’impôt, carte de paiement utilisable exclusivement pour l’achat de grandes quantités de carburant, ne pouvant être introduites que dans des réservoirs de forte contenance214).
 
@@ -6201,7 +5829,6 @@ Pour la gestion de la filière économique des vins et alcools, le programme CIE
 [^214]: 214 Les véhicules poids lourds sont dotés de réservoirs d’une capacité de plusieurs centaines de litres.
 
 <!-- p. 323 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES MISSIONS FISCALES DE LA DOUANE : DES COÛTS TROP ÉLEVÉS, UNE MODERNISATION ET UNE SIMPLIFICATION À METTRE EN ŒUVRE
 
@@ -6225,7 +5852,6 @@ De même, la Douane avait créé à Metz un service spécialisé pour la gestion
 
 <!-- p. 324 -->
 <!-- entete-page: 324 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 La décision a été néanmoins prise de maintenir ce service, devenu le service national douanier de la fiscalité routière (SNDFR), auquel a été progressivement confiée la gestion centralisée de la TSVR et des remboursements de TICPE aux transporteurs routiers. Cette centralisation s’est achevée le 1er juillet 2017.
 
@@ -6244,7 +5870,6 @@ Parallèlement, l’administration centrale de la direction générale des douan
 La Douane met principalement en recouvrement des taxes pour lesquelles la marchandise constitue un gage ou qui bénéficient d’un report de paiement garanti par une caution ou un crédit d’enlèvement. Tel est le cas des droits perçus lors du dédouanement, de la TVA à l’importation (hors la TVA autoliquidée), de la TICPE ou de la TVA sur les produits
 
 <!-- p. 325 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES MISSIONS FISCALES DE LA DOUANE : DES COÛTS TROP ÉLEVÉS, UNE MODERNISATION ET UNE SIMPLIFICATION À METTRE EN ŒUVRE
 
@@ -6262,7 +5887,6 @@ Le maintien de deux réseaux de recouvrement séparés dans les ministères éco
 
 <!-- p. 326 -->
 <!-- entete-page: 326 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -6275,7 +5899,6 @@ En continuant à employer des effectifs nombreux à des tâches fréquemment à 
 Une démarche ambitieuse de modernisation et de simplification est parfaitement réalisable, à condition de prendre enfin à bras le corps le sujet et redéployer les moyens de la Douane vers son cœur de métier, sans les disperser dans des tâches qui seraient aussi bien assumées par d’autres administrations.
 
 <!-- p. 327 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES MISSIONS FISCALES DE LA DOUANE : DES COÛTS TROP ÉLEVÉS, UNE MODERNISATION ET UNE SIMPLIFICATION À METTRE EN ŒUVRE
 
@@ -6302,12 +5925,9 @@ En conséquence, la Cour formule les recommandations suivantes :
 \9. organiser le transfert de la fonction de recouvrement de la Douane à la DGFiP.
 
 <!-- p. 329 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
-
-## Réponses
 
 <!-- tableau id=p329-t318 pages=329 -->
-Réponses
+- **Titre** : Réponses
 
 |  |
 | --- |
@@ -6322,7 +5942,6 @@ Réponses
 
 <!-- p. 330 -->
 <!-- entete-page: 330 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### RÉPONSE COMMUNE DU MINISTRE D’ÉTAT, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET SOLIDAIRE ET DE LA MINISTRE AUPRÈS DU MINISTRE D’ÉTAT, CHARGÉE DU TRANSPORT
 
@@ -6341,7 +5960,6 @@ Parmi les propositions formulées par la Cour pour réduire le coût de gestion 
 Nous soutenons l’objectif d’optimisation des coûts de gestion préconisé par la Cour mais tenons à exprimer notre désaccord sur tout mécanisme qui augmenterait le délai de remboursement aux entreprises par rapport à la situation actuelle, à l’image d’un crédit d’impôt. En effet, un différé dans le temps plus important du remboursement aux entreprises du secteur présenterait un impact négatif très fort sur leur trésorerie et donc sur leur situation financière, dans un contexte de concurrence
 
 <!-- p. 331 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES MISSIONS FISCALES DE LA DOUANE : DES COÛTS TROP ÉLEVÉS, UNE MODERNISATION ET UNE SIMPLIFICATION À METTRE EN ŒUVRE
 
@@ -6365,7 +5983,6 @@ Pour les navires de plaisance, il convient de noter que les procédures d’imma
 
 <!-- p. 332 -->
 <!-- entete-page: 332 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### RÉPONSE DU MINISTRE DE L’AGRICULTURE ET DE L’ALIMENTATION
 
@@ -6386,7 +6003,6 @@ Par conséquent, le maintien de cette taxe me paraît important pour la filière
 S'agissant de la taxe sur les farines, en application de l'article 1618 septies du code général des impôts et de l'article 333 H bis à quinquies de l'annexe III du même code, une taxe portant sur les quantités de farines
 
 <!-- p. 333 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES MISSIONS FISCALES DE LA DOUANE : DES COÛTS TROP ÉLEVÉS, UNE MODERNISATION ET UNE SIMPLIFICATION À METTRE EN ŒUVRE
 
@@ -6408,7 +6024,6 @@ Un travail sur la suppression de cette taxe pourrait donc être envisagé. La su
 
 <!-- p. 334 -->
 <!-- entete-page: 334 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### RÉPONSE DU MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
@@ -6427,7 +6042,6 @@ Ces axes correspondent aux objectifs du plan de réforme que j’ai assigné à 
 Ainsi, le réexamen de la taxe spéciale sur les véhicules routiers pourrait trouver sa place dans une réflexion globale de la fiscalité sur les transports. Je rappelle en effet que cette taxe est, en France, au niveau minimal prévu par la réglementation communautaire, et qu’en conséquence une évolution de cette taxe ne peut s’envisager que dans le cadre d’une réforme plus vaste des textes communautaires qui la prévoient.
 
 <!-- p. 335 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES MISSIONS FISCALES DE LA DOUANE : DES COÛTS TROP ÉLEVÉS, UNE MODERNISATION ET UNE SIMPLIFICATION À METTRE EN ŒUVRE
 
@@ -6446,7 +6060,6 @@ Simplifier la fiscalité me semble enfin constituer un préalable aux propositio
 En ce qui concerne enfin les organismes en charge de la collecte de manière générale, les propositions de simplifications doivent être analysées au regard de la recherche du meilleur service pour le contribuable et du plus faible coût pour la collectivité.
 
 <!-- p. 337 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 # Chapitre V
 
@@ -6459,7 +6072,6 @@ En ce qui concerne enfin les organismes en charge de la collecte de manière gé
 \3. Les stations de ski des Alpes du Nord face au réchauffement climatique : une vulnérabilité croissante, le besoin d’un nouveau modèle de développement
 
 <!-- p. 339 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 # 1 Les aides à la presse écrite : des choix nécessaires
 
@@ -6473,7 +6085,6 @@ Depuis 1985, la Cour s’est interrogée, à de nombreuses reprises, sur la pert
 
 <!-- p. 340 -->
 <!-- entete-page: 340 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### Périmètre et références
 
@@ -6488,7 +6099,6 @@ La Cour prend acte, en 2018, de la mise en œuvre d’un certain nombre de ses r
 [^217]: 217 Selon que l’on évalue le manque à gagner pour l’État lié au taux super-réduit de TVA par rapport au taux de 5,5 % pratiqué pour le livre ou par rapport aux taux normal de 20 %, comme c’est, par exemple, le cas au Royaume-Uni, l’estimation évolue entre 165 et 970 M€. 218 La loi de finances retrace les crédits d’État affectés bénéficiant à la presse dans la programme n° 180. Ces crédits sont désignés sous l’appellation d’aides directes parce que leur montant est directement versé aux entreprises du secteur de la presse, et principalement aux éditeurs, quand bien même ceux-ci n’en seraient pas les bénéficiaires finaux comme c’est le cas pour les sommes versées au titre de la modernisation de la distribution de la presse qui visent à subventionner Presstalis. En revanche, la compensation versée par l’État à La Poste au titre de l’aide au transport postal, qui relève du programme n° 134 « Développement des entreprises et du tourisme » n’est pas comptabilisée comme une aide directe. Par ailleurs, la compensation de l’État à la mission d’intérêt général de l’AFP, figurant dans le programme n° 180, n’est pas prise en compte dans les développements de la présente insertion.
 
 <!-- p. 341 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 341
 
@@ -6512,7 +6122,6 @@ Comptant comme l’un des principaux leviers de l’intervention de la puissance
 
 <!-- p. 342 -->
 <!-- entete-page: 342 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Visant à rééquilibrer le postage et le portage221 de la presse au numéro au profit du second, la politique engagée à l’issue de États généraux de la presse écrite en 2008 s’est traduite à la fois par une accentuation de l’aide au portage et par une revalorisation progressive des tarifs postaux.
 
@@ -6523,7 +6132,6 @@ Par ailleurs, en 2015, à l’issue de la période couverte par les accords post
 [^221]: 221 L'expression « portage de la presse » recouvre un ensemble d'activités consistant à acheminer durant une période déterminée, par des moyens exclusivement ou principalement affectés à cette fin, un ou plusieurs exemplaires d'un quotidien ou d'une publication directement jusqu'au domicile ou à la résidence d'un particulier ou au siège d'un établissement. Le portage est généralement assis sur un abonnement ; en cela, il ne se différencie de l'abonnement postal que par le mode utilisé pour l'acheminement de l'exemplaire. 222 Il y a effet d'aubaine si l'acteur qui bénéficie d’un avantage visant à l’inciter à agir dans un certain sens aurait eu, de toute façon, l'intention d'agir de le faire même si l'avantage n'avait pas été accordé. 223 Signés par La Poste, les organisations professionnelles représentatives des éditeurs de presse et l’État.
 
 <!-- p. 343 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 343
 
@@ -6545,7 +6153,6 @@ Cependant cette extension du bénéfice du taux super-réduit de TVA et l’imbr
 
 <!-- p. 344 -->
 <!-- entete-page: 344 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ##### B - Une réduction progressive du coût pour l’État
 
@@ -6558,7 +6165,6 @@ Par ailleurs, le reste de la baisse des coûts budgétaires constatée depuis 20
 Hors ces deux postes de dépenses pour l’État, les montants des crédits budgétaires relatifs au dispositif d’aide n’ont quasiment pas évolué. De leur côté, le coût pour les finances publiques des aides fiscales et sociales, tel qu’il est comptabilisé dans les documents budgétaires, a baissé, suivant en cela la diminution continue du chiffre d’affaires du secteur (entre 2013 et 2017, environ – 30 M€ pour le coût du taux super-réduit de TVA ; en revanche, si l’on peut présumer qu’il a diminué du fait de la baisse de la valeur ajoutée du secteur, l’évolution du coût de l’exonération de CET n’est pas connue).
 
 <!-- p. 345 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 345
 
@@ -6576,7 +6182,6 @@ Ont été ainsi introduites en 2015 deux nouvelles dispositions fiscales : l’a
 
 <!-- p. 346 -->
 <!-- entete-page: 346 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Cette multiplication des aides s’assortit, en outre, d’une certaine hétérogénéité. Ainsi, dans le RPA 2013, la Cour avait recommandé de « mettre en cohérence » les différentes aides à la distribution d’ici 2015. Pourtant, aujourd’hui encore, les trois canaux en sont subventionnés dans des proportions variables et peu maîtrisées en raison de l’ignorance des coûts supportés par chacun. La distribution de la presse au numéro, qui représente 37 % des exemplaires vendus, bénéficie de 25 M€ d’aides versées. Le portage, qui en représente 39 %, est quant à lui subventionné à hauteur de 53 M€. L’aide au postage, qui assure le solde de la distribution (24 %), est évaluée au minimum à 121 M€ hors prise en compte du déficit résiduel laissé à la charge de La Poste. La Cour avait donc recommandé en 2013 de viser, à l’horizon de trois à cinq ans, le versement aux éditeurs d’une aide à l’exemplaire payant et de leur laisser la responsabilité de choisir le canal de distribution le mieux adapté à leurs objectifs de rentabilité ou de satisfaction de leur lectorat. Cette option n’a cependant pas été retenue jusqu’à présent en raison des importants transferts financiers entre les différentes familles de presse que sa mise en œuvre pourrait occasionner. Enfin, pour ce qui est des aides réunies dans les différents fonds du programme n°180, leur faible montant unitaire moyen se traduit par un niveau élevé de coût de gestion.
 
@@ -6587,7 +6192,6 @@ Les documents budgétaires continuent de donner une image partielle et éclatée
 En outre, certaines modalités du dispositif de soutien demeurent opaques, ce qui ne facilite pas l’évaluation globale de la pertinence de l’ensemble. Ainsi, certaines exonérations fiscales ne sont pas chiffrées (contribution économique territoriale des éditeurs, avantages fiscaux dont bénéficient les journalistes, alors même que les exonérations sociales correspondantes sont évaluées à l’annexe V du PLFSS).
 
 <!-- p. 347 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 347
 
@@ -6603,7 +6207,6 @@ Pour permettre aux pouvoirs publics de mieux apprécier l’ampleur et l’artic
 
 <!-- p. 348 -->
 <!-- entete-page: 348 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### Les différentes familles de presse
 
@@ -6626,7 +6229,6 @@ Ces différentes familles se distinguent aussi bien par la part des recettes pub
 En conséquence, le ministère connaît mal la situation particulière de chaque famille de presse et la réalité des difficultés dont elles se prévalent. Le fait que les titres d’IPG subissent une attrition continue de leur diffusion et de leurs ventes, tandis que la presse spécialisée grand public est passée en 30 ans de 750 à 2 000 titres, devrait pourtant conduire, moyennant le recueil de données permettant d’objectiver les différences de situation, à envisager une approche du soutien plus ciblée que celle qui est mise en œuvre aujourd’hui.
 
 <!-- p. 349 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 349
 
@@ -6648,7 +6250,6 @@ La présentation des objectifs du programme n° 180 et des indicateurs qui en me
 
 <!-- p. 350 -->
 <!-- entete-page: 350 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Leur contribution à l’information de l’opinion publique, les conditions particulières de leur exploitation, l’importance des outils industriels que mobilise leur fabrication et la péremption rapide des éditions quotidiennes ont valu aux quotidiens de la presse IPG d’être les cibles prioritaires du soutien au pluralisme dont le Conseil Constitutionnel a consacré le principe en 1986228. Au regard de cet objectif central, dont la visée sous-tend une grande part du dispositif des aides directes et qui figure comme tel dans le PAP229, les indicateurs utilisés ne caractérisent que très imparfaitement le pluralisme puisque l’un concerne l’audience et l’autre le nombre de titres sans prise en compte de la concentration du lectorat dans leur zone de diffusion. Ces indicateurs gagneraient à être complétés par des données plus représentatives de la diversité des opinions qui s’expriment tant au niveau national que local, par exemple en utilisant des indicateurs de concentration (part du ou des titres les plus diffusés dans leurs aires de distribution). En outre, les indicateurs budgétaires utilisés pour estimer l’efficacité des aides dispensées par le Fonds stratégique pour le développement de la presse ne permettent nullement de distinguer effets de levier et effets d’aubaine, quand bien même ils prétendent rendre compte des premiers.
 
@@ -6663,7 +6264,6 @@ Mélangeant des principes d’économie administrée avec ceux de l’économie 
 [^228]: 228 Décision n° 86-210 DC du 29 juillet 1986. 229 Cf. l’objectif n° 2 du projet annuel de performance (PAP) du programme n° 180 : « Veiller au maintien du pluralisme de la presse ». 230 En outre, le système prévoit le libre accès de chaque éditeur à la coopérative de son choix et un principe d’égalité qui donne à chaque éditeur, quelle que soit son importance, le même poids au sein de la coopérative.
 
 <!-- p. 351 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 351
 
@@ -6689,7 +6289,6 @@ Au titre de ce plan, la société Presstalis a bénéficié de concours financie
 
 <!-- p. 352 -->
 <!-- entete-page: 352 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Dans son rapport de 2013, la Cour concluait que si les résultats escomptés des effets des réformes alors en cours ne se concrétisaient pas d’ici 2016, l’État devrait reconsidérer les conditions de son soutien. En outre, elle suggérait à la puissance publique d’engager une réflexion sur la pertinence du maintien en l’état actuel de la loi Bichet dans un contexte de transformation majeure de la presse écrite, initiative désormais plus que nécessaire.
 
@@ -6702,7 +6301,6 @@ Enfin, l’efficacité des aides au portage n’est, quant à elle, pas établie
 Les évolutions dont le système d’aide à la presse a fait l’objet depuis 2013 relèvent d’ajustements opérés sur les dispositifs existants. La Cour avait pourtant préconisé in fine d’aller au-delà et d’en revoir les fondements pour adapter ce système aux réalités d’un contexte désormais très différent de celui qui avait présidé à son instauration sans toutefois méconnaître les difficultés inhérentes à l’engagement d’une telle réforme. Les années qui se sont écoulées depuis lors attestent que l’inertie liée à la stratification des aides, les équilibres qui président à leur répartition entre les différents acteurs, les incertitudes quant à leurs effets et la capacité des différentes familles de presse écrite à défendre collectivement leurs intérêts spécifiques ont constitué autant de facteurs qui ont fait obstacle à la mise en œuvre d’une telle refondation.
 
 <!-- p. 353 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 353
 
@@ -6720,7 +6318,6 @@ Dans son rapport de juillet 2013, la Cour avait préconisé de simplifier le sys
 
 <!-- p. 354 -->
 <!-- entete-page: 354 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### 1 - Substituer une aide globalisée à l’exemplaire aux différentes aides à la diffusion
 
@@ -6733,7 +6330,6 @@ Il paraît désormais souhaitable de conduire jusqu’à son terme le processus 
 Une telle perspective pourrait, en outre, être mise à profit pour réexaminer l’opportunité de substituer aux aides existantes à la diffusion, au portage et au postage une aide unique à l’exemplaire payant diffusé de la presse IPG, quelles qu’en soient les modalités d’achat (au numéro ou par abonnement) et quel qu’en soit le support de diffusion (papier ou numérique). Outre le fait qu’elle permettrait de répondre à l’objectif de neutralité concurrentielle de l’aide par rapport aux différences de structures éditoriales, cette réforme ouvrirait aux éditeurs qui continuent de produire de la presse imprimée une plus grande flexibilité quant au choix de leurs vecteurs de distribution et à l’adaptation de leur offre aux attentes nouvelles des lecteurs. Sous réserve qu’elle s’inscrive dans un plan pluriannuel permettant, par des modalités techniques appropriées, de lisser les effets de transferts financiers qui en résulteraient, une telle mesure paraît adaptée à la nécessité de mieux accompagner les éditeurs traditionnels sur la voie du basculement de leur lectorat vers les supports numériques.
 
 <!-- p. 355 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 355
 
@@ -6749,7 +6345,6 @@ La combinaison de ces différentes dispositions fait à l’évidence obstacle �
 
 <!-- p. 356 -->
 <!-- entete-page: 356 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ##### B - Des perspectives à considérer
 
@@ -6764,7 +6359,6 @@ En outre, à l’édition quotidienne s’ajoute désormais pour les éditeurs t
 [^232]: 232 Source : CPPAP. 233 Source : Alliance pour les chiffres de la presse et des médias. 234 Pour environ un tiers d’entre elles, ces audiences numériques comprennent des lecteurs « dupliquants » qui consomment de la presse à la fois sur support papier et sur support digital. Il résulte de ces données que, désormais, moins de la moitié du lectorat lit la presse exclusivement sur support papier. 235 Cette catégorie désigne les éditeurs qui produisent exclusivement de la presse diffusée en ligne.
 
 <!-- p. 357 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 357
 
@@ -6782,7 +6376,6 @@ Au regard de ces mutations, le dispositif d’aides reste essentiellement fondé
 
 <!-- p. 358 -->
 <!-- entete-page: 358 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Dès lors que les transformations induites par la numérisation de la presse se sont accélérées ces dernières années et que tout indique qu’elles sont appelées à se poursuivre, il pourrait être opportun de repenser globalement l’action publique en faveur du pluralisme des médias dans la perspective de leur convergence. À tout le moins, il semble souhaitable de redéfinir l’information politique et générale en univers mixte imprimé et numérique en redessinant, si nécessaire, le périmètre de l’information pertinente pour le citoyen : cercle restreint des informations relatives à la vie politique ou conception qui engloberait tout ce qui participe à « la vie de la cité » au sens large, dans toutes ses dimensions politique, économique, culturelle, sociale, scientifique, environnementale, professionnelle, artistique, éducative et qui n’exclurait que la presse strictement récréative ou celle qui s’adresse aux consommateurs.
 
@@ -6791,7 +6384,6 @@ Dans ce contexte, les définitions traditionnelles de la presse IPG, telles qu�
 Enfin, pour des raisons qui tiennent à l’économie de la presse imprimée et plus particulièrement à l’importance de ses besoins capitalistiques au regard de la limitation de son marché publicitaire, le pluralisme de l’IPG locale reste insuffisant à l’échelle d’un pays qui compte 100 départements et 450 villes moyennes, alors même que la transformation numérique ouvre sur ce plan des perspectives prometteuses. Les bourses d’émergence récemment créées traduisent une volonté de renouvellement mais elle est insuffisante : sur les 31 bourses accordées pour un montant global de 1,3 M€, 16 concernaient des sites ou des publications d’IPG, mais seulement 4 finançaient le pluralisme local dont une seule bénéficiait à un service en ligne.
 
 <!-- p. 359 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 359
 
@@ -6809,7 +6401,6 @@ L’accompagnement de la modernisation de l’appareil productif qu’implique l
 
 <!-- p. 360 -->
 <!-- entete-page: 360 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Pareillement, alors que les délais et les coûts d’acheminement rendaient illusoire toute diffusion d’importance significative de la presse quotidienne imprimée à l’échelle internationale, l’on peut se demander si la voie numérique n’ouvre pas des perspectives au développement du lectorat français ou francophone résidant hors de France bien plus larges et moins coûteuses que celles auxquelles s’efforcent de pourvoir les aides actuelles à la diffusion des exemplaires imprimés.
 
@@ -6826,7 +6417,6 @@ En particulier, la nécessité d’assurer la neutralité de l’action publique
 Compte tenu des constats qu’elle a dressés, et indépendamment des possibles évolutions ouvertes par la transformation numérique de la
 
 <!-- p. 361 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 361
 
@@ -6849,7 +6439,6 @@ Au titre de l’efficacité :
 \5. refonder le cadre juridique de la distribution de la presse au numéro pour la rapprocher du droit commun des entreprises (nouvelle recommandation).
 
 <!-- p. 363 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ## Réponses
 
@@ -6871,7 +6460,6 @@ Destinataires n’ayant pas répondu Ministre de l’économie et des finances P
 
 <!-- p. 364 -->
 <!-- entete-page: 364 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### RÉPONSE DE LA MINISTRE DE LA CULTURE
 
@@ -6898,7 +6486,6 @@ S’agissant du portage, s’il ne peut être contesté que les deux réformes s
 [^240]: 240 Hors inflation et par an, le tarif des QFRP/A augmentera de 0 %, celui de la presse IPG de 1 % et celui de la presse CPPAP de 3 % sur la période 2016-2020. La recommandation 5 visait à « encourager la transition du postage vers le portage par un rééquilibrage des tarifs de ces deux modes de distribution, obtenu par une baisse de l’aide au transport postal et la poursuite après 2015 de la hausse des tarifs du transport postal ».
 
 <!-- p. 365 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 365
 
@@ -6920,7 +6507,6 @@ La deuxième partie du rapport de la Cour évoque les « défauts persistants »
 
 <!-- p. 366 -->
 <!-- entete-page: 366 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Pourtant, la création de ces nouveaux dispositifs n’est pas la marque d’une dispersion, mais bien d’un souci d’adapter les aides aux exigences du temps en préservant les objectifs constants de la politique publique, dans leur diversité. C'est le cas du soutien au pluralisme, qui se doit d'évoluer avec les habitudes de lecture et tenir compte de la fragilité des titres représentant la diversité des courants de pensée, d'où l'extension des aides à des titres aux périodicités plus longues. Le dispositif doit également contrebalancer le mouvement de concentration de l'actionnariat, d'où le soutien aux financements participatifs dans la presse IPG. C'est le cas aussi du soutien à l'innovation et à la transition numérique avec la création du FSEIP qui vient remédier aux lacunes du dispositif précédent diagnostiquées par le rapport Charon241. Cette création s’inscrit d'ailleurs pleinement dans les précédentes recommandations de la Cour qui préconisait un soutien accentué aux projets innovants. Les trois mesures nouvelles que comporte ce fonds (bourses d’émergence, programmes d’incubation et programmes de recherche) correspondent à une approche différente des subventions d’investissement du fonds stratégique pour le développement de la presse (FSDP), et ne pouvaient donc être inscrites dans le même vecteur juridique.
 
@@ -6931,7 +6517,6 @@ Le soutien au système de distribution de la presse vendue au numéro s’inscri
 [^241]: 241 Jean-Marie Charon, Presse et numérique, l’invention d’un nouvel écosystème, juin 2015.
 
 <!-- p. 367 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 367
 
@@ -6957,7 +6542,6 @@ La Cour reproche à l’administration une vision indifférenciée de la situati
 
 <!-- p. 368 -->
 <!-- entete-page: 368 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Par ailleurs, les dispositifs d’aides directes sont déjà ciblés en quasi-totalité sur la presse d’IPG.
 
@@ -6970,7 +6554,6 @@ La Cour déplore que les indicateurs de performance du programme 180 « ne carac
 [^243]: 243 C’est d’ailleurs d’initiatives communes, comme la promotion de la valeur ajoutée du journalisme et de la « marque presse » que pourra émerger une partie des solutions (login unique, plateformes communes, etc.). 244 Ces tarifs sont cependant beaucoup moins avantageux que pour la presse IPG : le tarif de service universel est couvert à 62 % par le tarif CPPAP, à 33 % par le tarif IPG et à 13 % par le tarif QFRP/A.
 
 <!-- p. 369 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 369
 
@@ -6990,7 +6573,6 @@ Même si ces écarts s'expliquent par les conditions historiques dans lesquelles
 
 <!-- p. 370 -->
 <!-- entete-page: 370 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### Le soutien au numérique va croissant, mais le poids de l’imprimé reste majoritaire
 
@@ -7003,7 +6585,6 @@ La Cour estime par ailleurs que la part des aides attribuée au numérique est i
 [^245]: 245 D’après les chiffres du SPQN, en 2016, 79 % du chiffre d’affaires de la presse quotidienne nationale est issu des publications imprimées (soit 574 M€). La même année, pour la presse quotidienne locale, qui représente 66 % des titres, sur un chiffre d'affaires de 2,2 Md€, seuls 93 millions sont réalisés sur le digital (soit 4 % du CA total).
 
 <!-- p. 371 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 371
 
@@ -7019,7 +6600,6 @@ La Cour observe ensuite que le pluralisme de l’IPG locale reste insuffisant, e
 
 <!-- p. 372 -->
 <!-- entete-page: 372 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Enfin, le ministère partage le constat de la Cour sur la nécessité d’éduquer le jeune public à la lecture de la presse, et considère également que le numérique permet des possibilités nouvelles en la matière. L’éducation aux médias est d’ailleurs un de ses axes d’action importants, à travers plusieurs dispositifs (FSMISP, conventions-cadres, projet de « mallette numérique » financé par le FSDP, résidences de journalistes, partenariat avec le CLEMI…). Il est plus dubitatif sur le caractère fortement stratégique du développement du lectorat francophone à l’étranger via la presse, auquel elle contribue néanmoins à travers le FSDP et la section « export » de l’aide à la modernisation de la PQN.
 
@@ -7028,7 +6608,6 @@ En conclusion, le ministère partage l’essentiel du diagnostic de la Cour éno
 Dans le prolongement de la réforme de l’aide au portage intervenue en 2017, les réformes vont se poursuivre en 2018 et les années suivantes, notamment dans le domaine de la distribution de la presse vendue au numéro et des annonces judiciaires et légales.
 
 <!-- p. 373 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 373
 
@@ -7044,7 +6623,6 @@ Je partage votre constat d’une accumulation de dispositifs d’aide trop nombr
 
 <!-- p. 374 -->
 <!-- entete-page: 374 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Cela permettrait en effet de mieux cibler le soutien à la presse d’information politique et générale, même si cette subtitution serait difficile à conduire du fait des transferts importants qu’elle occasionnerait entre les différentes familles de presse, en particulier entre presse nationale et régionale.
 
@@ -7059,7 +6637,6 @@ La Poste est l'un des principaux acteurs de la diffusion de la presse française
 Symétriquement, les flux de presse contribuent de manière significative à façonner le réseau Industriel postal. Les volumes de presse
 
 <!-- p. 375 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 375
 
@@ -7083,7 +6660,6 @@ Cependant, à l'occasion de la discussion de son contrat d'entreprise 2018-2022 
 
 <!-- p. 376 -->
 <!-- entete-page: 376 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 C'est pourquoi, La Poste souscrit à la proposition du rapport d'étudier la mise en place d'une aide à l'exemplaire pour la presse IPG, incluant la diffusion postale. Ce mécanisme permettrait aux éditeurs de presse de choisir sans biais le canal de diffusion correspondant le mieux à leurs besoins, à l'heure où les canaux de diffusion sont de plus en plus complémentaires.
 
@@ -7102,7 +6678,6 @@ Nous croyons donc possible d'innover dans ce sens pour la diffusion de la presse
 Votre lettre du 28 novembre 2017, par laquelle vous m’adressez le projet d’insertion au rapport annuel relative aux aides à la presse écrite, m’est bien parvenue. Comme mon prédécesseur, je tenais à vous remercier de cet envoi, qui a permis au collège de l’Autorité de régulation de la distribution de la presse (ARDP) de prendre connaissance, avec intérêt, des constats et des recommandations de la Cour.
 
 <!-- p. 377 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 377
 
@@ -7122,7 +6697,6 @@ Dès lors, la recommandation de la Cour de refonder le cadre juridique issu de l
 
 <!-- p. 378 -->
 <!-- entete-page: 378 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 -la régulation détaillée et au final restrictive de la diffusion, qui n’a pu empêcher la réduction de la capillarité du réseau, doit être assouplie, afin d’accroitre  ce réseau en tenant compte du fait que la vente de la presse au numéro est un marché d’offre ;
 
@@ -7139,7 +6713,6 @@ Dans les réponses au relevé d'observations provisoires (ROP) que j'avais adres
 Je précise qu'à la date de la présente lettre, le nombre de dépositaires en activité a été ramené à 64 (le nombre de plateformes logistiques étant toujours de 92). Or, à la date d'adoption du schéma directeur, en 2012, on dénombrait 133 dépositaires de presse.
 
 <!-- p. 379 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 379
 
@@ -7159,7 +6732,6 @@ La loi du 14 novembre 2016 visant à renforcer la liberté, l'indépendance et l
 
 <!-- p. 380 -->
 <!-- entete-page: 380 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 La même mesure devrait être employée contre toutes les entreprises qui se sont contentées de publier un texte sans aucune négociation ou sans négociation avec les représentants réels des journalistes.
 
@@ -7178,7 +6750,6 @@ D’une manière générale, l’emploi de journalistes sous un autre statut –
 S’agissant du pluralisme, le SNJ demande que l’attribution des aides soit assujettie à des mesures concrètes en matière de préservation de
 
 <!-- p. 381 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 381
 
@@ -7206,7 +6777,6 @@ Les éditeurs du Syndicat de la Presse Quotidienne Nationale souhaitent apporter
 
 <!-- p. 382 -->
 <!-- entete-page: 382 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Préalable
 
@@ -7225,7 +6795,6 @@ La presse quotidienne et IPG se distingue par le rôle particulier qui lui est a
 Les publications IPG ont l’obligation réglementaire de fournir à l’ensemble de leurs lecteurs une information couvrant tout le champ de l’actualité, qu’elle soit politique, économique, sociale, scientifique, culturelle, sportive ou relative à d’autres thèmes divers, par des exposés et analyses des faits qui « tendent à éclairer le jugement du citoyen ». Leur contenu ne doit être spécialisé ni par son objet ni par ses lecteurs.
 
 <!-- p. 383 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 383
 
@@ -7253,7 +6822,6 @@ Les principes de l’aide au portage, mis en place dès 2014, sont sains : ils v
 
 <!-- p. 384 -->
 <!-- entete-page: 384 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 L’aide au portage a été réformée en septembre 2017, pour accélérer les synergies économiques entre les éditeurs de PQN et de PQR, dont les intérêts sont par nature complémentaires sur cette question.
 
@@ -7278,7 +6846,6 @@ Elle repose sur une définition d’objectifs généraux, notamment à l’occas
 Face à ces constats, la substitution des aides existantes à la diffusion, au portage et au postage en une aide unique à l’exemplaire de la presse IPG, ne peut être mise en œuvre sans rompre les objectifs justifiés assignés à chacune d’elles.
 
 <!-- p. 385 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 385
 
@@ -7308,7 +6875,6 @@ Grâce à ses développements numériques, la PQN a développé son lectorat et 
 
 <!-- p. 386 -->
 <!-- entete-page: 386 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Le développement du lectorat numérique, a fortiori jeune, est déjà une réalité.
 
@@ -7331,7 +6897,6 @@ Ces constats sont mal appréhendés aujourd’hui, l’évaluation de l’effica
 La confusion induite par le cumul des aides directement perçues par les éditeurs et des aides aux prestataires du secteur (au premier rang desquels La Poste) est récurrente. Or il convient de souligner que les aides directes, effectivement perçues par les titres de PQN, sont limitées. Avec un montant de 20,3 M€ en 2015, elles accompagnent au plus près les stratégies de développement des titres.
 
 <!-- p. 387 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 387
 
@@ -7351,7 +6916,6 @@ La Cour s'interroge sur l'adéquation des aides existantes à une transition num
 
 <!-- p. 388 -->
 <!-- entete-page: 388 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### La définition de la Presse d'Information Politique et Générale (IPG) en question
 
@@ -7368,7 +6932,6 @@ La FNPS n'est pas favorable à une aide à l'exemplaire, sans avoir préalableme
 La FNPS souligne en tout état de cause que la mise en place d'une telle réforme ne peut être considérée que dans l'hypothèse d'une mise en œuvre d'une définition élargie de la presse prioritaire pour bénéficier d'un
 
 <!-- p. 389 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 389
 
@@ -7388,7 +6951,6 @@ Mais, au-delà, dans le prolongement du développement du portage, en 2017, La P
 
 <!-- p. 390 -->
 <!-- entete-page: 390 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 On voit ainsi que la politique de l'État manque de cohérence. Avec son assentiment, la fragilité du modèle économique du service public du transport postal de la presse s'est accrue par la fuite de trafics de presse magazine à grand tirage vers le portage ou en dehors du service public. Ces bascules s'exercent dans les zones à forte densité de population où les coûts de distribution sont les plus faibles et détournent de La Poste les flux économiquement les plus viables.
 
@@ -7403,7 +6965,6 @@ Il est important de rappeler que les éditeurs que nous représentons devaient i
 La Cour des comptes doute de l'efficacité du FSDP dont l'existence présuppose que sans cette aide, "le secteur serait moins disposé à innover ou qu'il n'en aurait pas les moyens" en soulignant que la plupart des titres de presse bénéficiaires (en montants) appartiennent à des groupes puissants. Le pluralisme ne peut cependant reposer sur ces seuls groupes puissants dont le cœur de métier est souvent éloigné de la presse. La défense du pluralisme repose sur le dynamisme des TPE et PME qui forment l'immense majorité du tissu économique de ce secteur. La presse spécialisée et professionnelle est particulièrement représentative de cette diversité avec des acteurs multiples qui ont pour cœur de métier précisément la presse. Pour ces entreprises ayant une capacité de financement limitée, l'aide du FSDP est indéniablement une incitation à
 
 <!-- p. 391 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 391
 
@@ -7427,7 +6988,6 @@ Pour gérer le bien commun des éditeurs que représente le réseau de distribut
 
 <!-- p. 392 -->
 <!-- entete-page: 392 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### II - Une spécialisation des messageries souhaitable
 
@@ -7450,7 +7010,6 @@ Etendre le champ du lectorat de la presse à l'étranger et aux jeunes générat
 En particulier, la presse culturelle et scientifique, tout comme la presse médicale, jouent un rôle essentiel dans la diffusion de la réflexion et de la recherche françaises et participent au rayonnement de la pensée
 
 <!-- p. 393 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 393
 
@@ -7478,7 +7037,6 @@ Le SEPM a choisi de concentrer sa réponse sur deux sujets majeurs du rapport, r
 
 <!-- p. 394 -->
 <!-- entete-page: 394 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Les questions liées à la distribution et à la situation des messageries, d’une dramatique actualité, nous semblent en effet devoir être abordées globalement, approche choisie par le gouvernement   via la mission confiée récemment à Gérard Rameix.
 
@@ -7495,7 +7053,6 @@ Ces comparaisons ont également permis d’établir que la poste française a or
 Ces éléments objectivés, récemment apportés au débat, auraient donc pu amener la Cour à s’interroger sur la structure du déficit affiché par le compte presse, - et, partant, sur la pertinence du montant d’« aides » mis en correspondance. Le transfert de « l’aide postale » du programme
 
 <!-- p. 395 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 395
 
@@ -7515,7 +7072,6 @@ Sans visibilité de moyen terme, la spirale destructrice risque de s’accentuer
 
 <!-- p. 396 -->
 <!-- entete-page: 396 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### II. Que signifie le souhait d’un « meilleur ciblage » dans un dispositif qui cible déjà les aides directes à plus de 97 % ?
 
@@ -7526,7 +7082,6 @@ Aujourd’hui, le dispositif d’aides directes est « ciblé » à plus de 97 %
 Le SEPM partage le point de vue exprimé par le rapport d’une justification du ciblage des aides directes par l’objectif de pluralisme de la presse IPG. S’agissant des aides accordées au produit physique, la presse d’information politique et générale (IPG) concentre un grand nombre de contraintes (exigence d’exhaustivité, de profondeur, de fréquence et d’urgence) lesquelles entraînent des coûts de rédaction et de distribution élevés, et que ne connaissent pas, dans les mêmes proportions, les acteurs numériques pure players.  Il est donc nécessaire de maintenir des dispositifs spécifiques et vitaux pour les titres de presse d’information politique et générale, tout en assurant pour les autres, sans biais concurrentiel ni élitisme, des conditions d’exercice transparentes, équitables, et compétitives.
 
 <!-- p. 397 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 397
 
@@ -7546,7 +7101,6 @@ La transparence des aides est un second pilier de l’action du Spiil : depuis 2
 
 <!-- p. 398 -->
 <!-- entete-page: 398 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 En adoptant une définition des aides à la presse conforme à leur réel périmètre248, la Cour inclut l’aide au soutien du transport postal de la presse, bien qu’elle ait été reportée dans un autre programme du budget de l’État ou encore les annonces judiciaires et légales, à l’instar de ce que fait le Spiil lorsqu’il réalise son panorama annuel des aides à la presse. Le besoin de lisibilité est essentiel pour évaluer l’efficacité de ces aides mais aussi pour en finir avec l’impression d’opacité de ces financements entraînant et entretenant un sentiment de défiance des Français envers les médias. Le Spiil salue à ce titre la recommandation 3 de la Cour de « substituer aux indicateurs actuels des instruments pertinents de mesure du pluralisme de la presse écrite, nationale et locale ». L’absence de ces instruments de mesure jette un doute sur la sincérité de l’objectif du soutien public au secteur.
 
@@ -7563,7 +7117,6 @@ Le caractère massif du soutien par l’État à un support en particulier (le p
 [^248]: 248 « intégrant toutes les dispositions se traduisant par un bénéfice économique pour les acteurs de la filière (...), inscrites au budget du ministère de la culture ou à ceux d’autres ministères, et qu’ils constituent ou non des dépenses ou des manques à gagner pour les finances publiques ».
 
 <!-- p. 399 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 399
 
@@ -7597,7 +7150,6 @@ C’est pourquoi le Spiil est opposé aux aides directes, sauf dans le cas où e
 
 <!-- p. 400 -->
 <!-- entete-page: 400 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 En 2016, seuls 37 % des aides directes qui ont été versées l’ont été pour des projets. Le pendant naturel de ce format d’aide est l’exigence, de la part de l’administration, d’un rapport d’activité, post-projet et/ou d’étape, rendant compte des projets effectivement menés. Là encore, la bourse à l’émergence ou le FSDP font figure d’exemple.
 
@@ -7622,7 +7174,6 @@ Il ne s’agirait pas de l’ouverture d’un nouveau guichet d’aides directes
 Ces aides prendraient la forme d’une aide par lecteur payant, tout support de diffusion, limitée aux quatre premières années de l’existence d’une offre payante
 
 <!-- p. 401 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 401
 
@@ -7644,7 +7195,6 @@ Le Spiil reprend sa proposition formulée dès 2014 (à l’occasion d’un grou
 
 <!-- p. 402 -->
 <!-- entete-page: 402 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 À ce titre, la presse d'IPC joue un rôle essentiel dans une démocratie
 
@@ -7671,7 +7221,6 @@ Depuis 2009, en analysant les distorsions de concurrence introduites par le rég
 La Cour souligne dans son rapport que peu de pure players locaux ont été accompagnés par l’État au travers des dispositifs existants notamment les bourses à l'émergence : dans un état des lieux du marché
 
 <!-- p. 403 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 403
 
@@ -7705,7 +7254,6 @@ Depuis sa création, le Spiil a, à plusieurs reprises, dénoncé le régime des
 
 <!-- p. 404 -->
 <!-- entete-page: 404 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Le Spiil demande une évolution de ce marché réglementé pour qu’il réponde réellement aux objectifs et de la loi de 1955 autour de la transparence de l’information économique et à celui du pluralisme de l’information locale :
 
@@ -7718,7 +7266,6 @@ Le Spiil demande une évolution de ce marché réglementé pour qu’il réponde
 Un autre phénomène préoccupant est la montée en puissance de la communication institutionnelle des collectivités locales qui disposent aujourd’hui de moyens beaucoup plus importants que la presse indépendante dans un même périmètre géographique. Dans son étude de la presse territoriale publiée en juin 2017, Cap’Com, la fédération des professionnels de la communication publique et territoriale, se félicite ainsi que “la presse territoriale” soit un « groupe de presse qui pèse 150 millions d’exemplaires par an », soit « 10 % de celui de la presse magazine et 50% de la presse news magazine », et que son « chiffre d’affaire global annuel avoisine les 200 millions d’euros ». Concernant le budget alloué à ces publications, l’étude indique qu’il correspond en moyenne à un tiers du budget communication et qu’il tourne autour de 28 000 euros pour les communes de 5 à 20 000 habitants et 90 000 euros pour les communes de
 
 <!-- p. 405 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 405
 
@@ -7736,7 +7283,6 @@ Le Spiil fera part publiquement, à la parution du rapport, de sa satisfaction �
 
 <!-- p. 406 -->
 <!-- entete-page: 406 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Le Spiil tient néanmoins à apporter quelques nuances quant à la présentation du secteur faite par la Cour des comptes en introduction, décrit comme « dégradé » : créé en 2009, le Spiil voit depuis plus de huit ans, à l’inverse, la vitalité d’un secteur qui se réinvente. C’est ainsi qu’il a assisté et a accompagné la création de plusieurs dizaines de médias d’information en moins de dix ans, des entreprises de presse qui pour près de 70 % d’entre elles aujourd’hui sont rentables et dont le taux de survie est plus élevé que pour la moyenne des entreprises française (source Insee). Il ne s’agit pas néanmoins de nier les difficultés rencontrées par ces acteurs pour développer et asseoir leur modèle : si la Cour souligne le poids des charges salariales liées à la rédaction, elle omet un autre investissement majeur, celui qui motive notamment la proposition du Spiil visant à réformer les aides au pluralisme vers une aide au lecteur payant : celui de la mise en place d’une offre payante, seule à même d’assurer la rentabilité de l’entreprise et in fine son indépendance.
 
@@ -7747,7 +7293,6 @@ Le Spiil tient néanmoins à apporter quelques nuances quant à la présentation
 Il est clair qu’une telle proposition va dans le sens d’une clarification de la mission de l’État dans son soutien à la Presse. La Presse Hebdomadaire Régionale, dont 80% des titres sont labellisés IPG par la CPPAP, pourrait soutenir une telle perspective, sous réserve d’un lissage dans le temps des modalités à mettre en œuvre pour atteindre l’objectif final. En effet, une telle démarche ne doit pas mettre en difficulté les publications non IPG dont le rôle dans les domaines de l’information technique ou professionnelle, ou spécialisée, ou du divertissement et autres, sont une composante indispensable de l’information générale de nos concitoyens.
 
 <!-- p. 407 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 407
 
@@ -7767,7 +7312,6 @@ L’organisation et la structuration de la distribution physique de la presse pa
 
 <!-- p. 408 -->
 <!-- entete-page: 408 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### V. Les Annonces Judiciaires et Légales
 
@@ -7776,7 +7320,6 @@ Assimiler ces publications économiques obligatoires à des aides, même indirec
 Que le dispositif actuel soit modernisé, fluidifié, numérisé… la Presse s’y emploie et propose d’y intégrer les supports numériques. Que cette activité soit analysée et traitée comme une aide publique, donc soumise aux aléas budgétaires et financiers de la Puissance Publique, est tout à fait contestable et cette vision ne peut prospérer.
 
 <!-- p. 409 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 # 2 L’État et le mouvement sportif : mieux garantir l’intérêt général
 
@@ -7792,7 +7335,6 @@ La rénovation attendue n’a pas été menée à bien. Les interventions de l�
 
 <!-- p. 410 -->
 <!-- entete-page: 410 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Les cent quatorze fédérations sportives dans leur diversité – unisport, multisports, affinitaires250 – organisent la pratique d’une ou plusieurs disciplines et regroupent les associations sportives, les clubs. Elles sont représentées par le Comité national olympique et sportif français (CNOSF) qui mène en leur nom des activités d’intérêt commun251. Elles sont placées sous la tutelle du ministre chargé des sports252. Elles peuvent participer à une mission de service public – elles sont alors agréées – et pour soixante-seize d’entre elles, sont délégataires de service public. L’État dispose à leur égard d’un important pouvoir normatif. Il met à leur disposition des moyens financiers ou humains utiles à la réalisation de leur mission.
 
@@ -7809,7 +7351,6 @@ Les fédérations sportives agréées reçoivent des subventions prévues par le
 [^250]: 250 Ces dernières organisent la pratique de différents sports, selon des affinités diverses centrées sur « l'être humain dans sa globalité » (définition donnée par l’Insee) le plus souvent d’ordre philosophique, religieux, syndical ou territorial. 251 Articles L.141-1 et R.141-1 du code du sport. 252 Article R. 131-1 du code du sport.
 
 <!-- p. 411 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 411
 
@@ -7831,7 +7372,6 @@ Le processus d’élaboration des COP est lui-même particulier. La préparation
 
 <!-- p. 412 -->
 <!-- entete-page: 412 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ##### B - Les conseillers techniques sportifs : une amélioration trop timorée de leur gestion
 
@@ -7848,7 +7388,6 @@ Les entraîneurs nationaux (au nombre de 346) encadrent les membres de l’équi
 Les conseilleurs techniques nationaux et régionaux (au nombre de 1 187) ont pour mission de décliner au niveau national et régional la politique fédérale d’encadrement des sportifs, de participation à des examens et certifications, de formation des cadres, d’organisation de compétitions et de développement de la pratique. Ils doivent fournir leur appui et expertise aux clubs et ligues.
 
 <!-- p. 413 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 413
 
@@ -7866,7 +7405,6 @@ S’agissant des rémunérations des CTS, la Cour avait recommandé une prise en
 
 <!-- p. 414 -->
 <!-- entete-page: 414 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### 2 - Une répartition géographique et disciplinaire toujours figée
 
@@ -7887,7 +7425,6 @@ Un service à compétence nationale, le Centre de gestion opérationnelle des ca
 [^258]: 258 Athlétisme, ski, natation, gymnastique, basket-ball, judo, voile, canoë-kayak, football et handball.
 
 <!-- p. 415 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 415
 
@@ -7905,7 +7442,6 @@ La nomination des DTN, bien que relevant d’une procédure formalisée, dépend
 
 <!-- p. 416 -->
 <!-- entete-page: 416 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 De surcroît les DTN assument fréquemment des responsabilités managériales au sein des fédérations dépassant leur rôle au titre de l’État260, ils peuvent par exemple être directeurs des services des fédérations261, sortant alors de leur seule prérogative sportive.
 
@@ -7924,7 +7460,6 @@ Cette autonomie ne s’est pas accompagnée de la mise en place de garanties de 
 [^260]: 260 En 2013, les DTN dirigeaient des équipes de 4 803 salariés dont seulement 1 633 étaient des agents de l’État (soit 34 %). 261 C’était le cas pour six d’entre eux en 2013. 262 Article L. 131-3 du code du sport. 263 Article R. 131-3 du code du sport. 264 Article L. 131-8 du code du sport.
 
 <!-- p. 417 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 417
 
@@ -7946,7 +7481,6 @@ La plupart des fédérations ont mis en place une comitologie importante et coû
 
 <!-- p. 418 -->
 <!-- entete-page: 418 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 112 dirigeants du mouvement sportif, en sus de ceux du CNOSF, étaient invités par ce dernier à assister aux jeux de Londres266 ; en 2014, la FFF affrétait un avion « Airbus » pour permettre aux présidents de districts et de ligues d’assister au quart de finale de l’équipe de France lors de la coupe du monde au Brésil (environ 130 invités), pour un montant de l’opération de 1 M€, soit 7 700 € par invité.
 
@@ -7959,7 +7493,6 @@ L’inertie de la gouvernance associative et son défaut de contrôle interne so
 [^266]: 266 Le coût moyen par invité s’est élevé à 2 200 € pour le CNOSF (estimation Cour des comptes). 267 À la FFF, la plupart des résolutions des assemblées générales sont adoptées par plus de 90 % des voix et les interventions retranscrites dans les comptes rendus ne révèlent pas de grands débats ou de grandes divergences d’orientation. 268 Le contrôle de la FFN a ainsi mis en évidence l’attribution de deux contrats dans des conditions contestables au profit d’organismes dans lesquels des dirigeants de la fédération ou des membres de leur famille exerçaient des responsabilités.
 
 <!-- p. 419 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 419
 
@@ -7979,7 +7512,6 @@ Aussi les fédérations peinent-elles à maîtriser leurs organisations territor
 
 <!-- p. 420 -->
 <!-- entete-page: 420 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 La capacité à conduire une politique nationale en faveur du développement de la discipline est aléatoire. Par exemple le CNOSF, malgré les efforts de concertation qu’il conduit, ne parvient pas à coordonner les actions de ses échelons territoriaux, ni assurer la cohérence de leurs interventions. La « structure faîtière » revendiquée du sport français274 ne s’impose guère à son propre réseau. La FFN est incapable d’obtenir des clubs affiliés qu’ils obligent leurs membres à souscrire une licence fédérale275 et n’est même pas sûre qu’ils lui reversent la part fédérale de la licence. La perte potentielle pour cette fédération est estimée à 3,6 M€, soit l’équivalent des subventions versées par l’État au titre de la convention d’objectifs et de performance et des aides personnalisées aux sportifs de haut niveau. Une telle situation limite les possibilités de la fédération de conduire une politique nationale.
 
@@ -7994,7 +7526,6 @@ Les fédérations comportant une ligue professionnelle prévoient généralement
 [^274]: 274 Article 2 des statuts du CNOSF adopté lors de l’assemblée générale de mai 2015. 275 Les statuts de la FFN prévoient que « tout membre adhérent à une structure visée à l’article 3 [les associations sportives légalement constituées qui lui sont affiliées] doit être en possession d’une licence délivrée, quelle que soit la discipline pratiquée. » 276 Le principe en est arrêté dans l’article L. 333-3 du code du sport. 277 Article 32-8 des statuts de la FFF : « À compter de la saison 2012/2013, la contribution financière unique en faveur du football amateur sera calculée à hauteur de 2,5 % de l’assiette constituée des droits d'exploitation audiovisuelle négociés par la Ligue de football professionnel (L.F.P.) […] et des recettes de la L.F.P. sur les paris sportifs. Cette contribution ne pourra être inférieure à un minimum garanti fixé à 14 260 000 € ».
 
 <!-- p. 421 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 421
 
@@ -8012,7 +7543,6 @@ Le cas de la FFF, pour particulier qu’il soit, n’est pas isolé. La FFN a un
 
 <!-- p. 422 -->
 <!-- entete-page: 422 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 La question de la mobilisation des ressources propres des fédérations n’est jamais évoquée par l’État au moment des négociations contractuelles. Une appréciation partagée sur les engagements propres des fédérations au vu de leur situation financière devrait être un préalable à l’octroi de nouvelles subventions publiques.
 
@@ -8027,7 +7557,6 @@ La Cour des comptes dans son rapport de 2013 avait demandé un élargissement de
 [^281]: 281 Article 302 bis ZE du code général des impôts. 282 Pour les seules manifestations concernant les équipes de France, directement dans le champ de la délégation du service public aux fédérations, les montants sont plus limités. D’après les calculs de la Cour des comptes, le manque à gagner annuel a été estimé à 1,5 M€ pour les droits liés aux matchs de l’équipe de France de football masculine. 283 Le Parlement estima à environ 1 M€ le surcroît de recettes attendu de cet élargissement.
 
 <!-- p. 423 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 423
 
@@ -8053,7 +7582,6 @@ Or, l’État ne s’est pas saisi, pour porter son action, de l’acte juridiqu
 
 <!-- p. 424 -->
 <!-- entete-page: 424 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Ces délégations ont une grande valeur économique ; elles sont souvent la principale source de revenus des fédérations délégataires. Pour la FFF, l’équipe de France masculine génère près de 78 M€ de recettes nettes soit plus de 35 % des ressources annuelles de la fédération287. Cet actif immatériel de l’État remis à un tiers qui l’exploite à son compte doit être pris en considération dans la relation avec les fédérations. Cela permet de réduire ou supprimer le niveau des subventions aux « grandes » fédérations. Il pourrait même être directement valorisé par exemple à travers un prélèvement sur les recettes commerciales des équipes de France (contrats avec les équipementiers ou les partenaires).
 
@@ -8068,7 +7596,6 @@ Celle-ci pourrait être accompagnée d’un contrat stratégique unique qui repr
 [^286]: 286 Articles L .131-14 et L.131-15 du code du sport. 287 Calcul de la Cour pour 2015. Les recettes comprennent notamment les droits TV, les partenariats (notamment une partie du partenariat équipementier) et la billetterie. 288 Article L.132-1 du code du sport : « Les fédérations sportives délégataires peuvent créer une ligue professionnelle, pour la représentation, la gestion et la coordination des activités sportives à caractère professionnel des associations qui leur sont affiliées et des sociétés sportives ».
 
 <!-- p. 425 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 425
 
@@ -8090,7 +7617,6 @@ Le ministère des sports estime aujourd’hui que le contrôle de l’État sur 
 
 <!-- p. 426 -->
 <!-- entete-page: 426 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Pour avancer dans ce débat, l’État et notamment le ministère de l’économie chargé des règles de la commande publique, devrait préciser son interprétation. Pour se prémunir de risques dans leur politique d’achats, les fédérations pourraient en tout état de cause s’inspirer, dans leur règlement financier, des grands principes de la commande publique.
 
@@ -8105,7 +7631,6 @@ Les obstacles d’une régulation internationale du sport sont connus : l’abse
 [^292]: 292 Agrément des statuts, capacité dont dispose le ministre de retirer l’agrément ou la délégation pour différents motifs dont une atteinte à l’ordre public ou à la moralité publique ou encore pour un « motif justifié par l'intérêt général qui s'attache à la promotion et au développement des activités physiques et sportives », obligation de faire connaître tous les changements intervenus dans la direction des fédérations, mise à disposition de leurs registres et pièces comptables sur réquisition, transmission de leur rapport annuel et de leurs comptes. 293 Pas toujours : la « World Rugby » (ex IRB) est implantée à Dublin, l’IAAF (athlétisme) à Monaco. 294 Fédération internationale de basket.
 
 <!-- p. 427 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 427
 
@@ -8129,7 +7654,6 @@ La Cour estime qu’il dispose des moyens pour faire prévaloir cet objectif et 
 
 <!-- p. 428 -->
 <!-- entete-page: 428 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 \1. redéfinir les critères d’allocation aux fédérations des moyens financiers et en conseillers sportifs (recommandation maintenue) ;
 
@@ -8146,12 +7670,9 @@ La Cour estime qu’il dispose des moyens pour faire prévaloir cet objectif et 
 \5. prendre l’initiative d’une réflexion européenne et internationale pour développer les coopérations internationales portant en premier lieu sur les conditions d’accueil des grands événements sportifs et les exigences fiscales des fédérations internationales (recommandation reformulée et précisée).
 
 <!-- p. 429 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
-
-## Réponses
 
 <!-- tableau id=p429-t263 pages=429 -->
-Réponses
+- **Titre** : Réponses
 
 |  |
 | --- |
@@ -8169,7 +7690,6 @@ Réponses
 
 <!-- p. 430 -->
 <!-- entete-page: 430 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### RÉPONSE DU MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
@@ -8188,7 +7708,6 @@ Si je partage assez largement le constat fait par la Cour, il convient toutefois
 S'agissant des conventions pluriannuelles d'objectifs, il convient de signaler que je souhaite lancer la nouvelle campagne de conventions d'objectifs conformément à la circulaire du Premier ministre du 29 septembre 2015. Cette évolution concernera en premier lieu, pour le
 
 <!-- p. 431 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 431
 
@@ -8206,7 +7725,6 @@ C'est bien l'ambition que je porte, puisque je souhaite notamment faire de l'org
 
 <!-- p. 432 -->
 <!-- entete-page: 432 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Les pistes de travail suggérées dans la partie « III - Une régulation à revoir en profondeur » seront étudiées dans le cadre du chantier évoqué précédemment concernant l'évolution du modèle sportif. J'ai bien noté l'interrogation concernant l'application des règles des marchés publics pour les fédérations dont le financement public est supérieur à 50 %. Cette interrogation est la résultante d'une divergence d'interprétation de la notion de contrôle par un pouvoir adjudicateur. J'envisage donc de saisir le ministère chargé de l'économie et, notamment, sa direction des affaires juridiques (DAJ) afin de recueillir son analyse.
 
@@ -8221,7 +7739,6 @@ L'intégrité dans le sport au niveau national et international est un des axes 
 Enfin, conformément à la suggestion de la Cour, le gouvernement français est bien conscient que l'internationalisation du sport appelle une plus grande coopération internationale. C'est pourquoi je compte déployer une véritable stratégie européenne et internationale.
 
 <!-- p. 433 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 433
 
@@ -8243,7 +7760,6 @@ En second lieu, le rapport souligne un certain nombre de points qui ont trait à
 
 <!-- p. 434 -->
 <!-- entete-page: 434 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 En troisième lieu, le rapport formule un certain nombre d’observations et de recommandations relatives à la gouvernance et au modèle économique des fédérations.
 
@@ -8256,12 +7772,11 @@ Concernant le second sujet, le projet d’insertion préconise de travailler à 
 Le mouvement sportif, qui a démontré sa capacité à réussir quand il est responsabilisé, comme ce fut le cas concernant la candidature de
 
 <!-- p. 435 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 435
 
 <!-- tableau id=p435-t163 pages=435 -->
-L’ÉTAT ET LE MOUVEMENT SPORTIF : MIEUX GARANTIR L’INTÉRÊT GÉNÉRAL
+- **Titre** : L’ÉTAT ET LE MOUVEMENT SPORTIF : MIEUX GARANTIR L’INTÉRÊT GÉNÉRAL
 
 |  |
 | --- |
@@ -8285,7 +7800,6 @@ Si l’État se désengage du financement des fédérations et confie la délég
 
 <!-- p. 436 -->
 <!-- entete-page: 436 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 S’agissant de la gouvernance et de la démocratie sportive, la FFF déplore qu’un travail de cartographie des processus électoraux n’ait pas été effectué. Cela aurait permis au projet d’insertion d’être plus précis et moins généraliste. En effet, force est de constater que la gouvernance de la FFF a connu des évolutions qui infirment l’image d’une démocratie « indirecte et diluée » relevée par la Cour.
 
@@ -8304,7 +7818,6 @@ L’invitation de la FFF à participer à cet évènement majeur, dont le financ
 S’agissant enfin des besoins du football amateur, la Cour prétend que la fédération dispose de marges de manœuvre financières qui
 
 <!-- p. 437 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 437
 
@@ -8330,7 +7843,6 @@ Enfin, dans le cadre du plan fédéral, Horizon Bleu 2016, ce sont 40 M€ suppl
 
 <!-- p. 438 -->
 <!-- entete-page: 438 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### RÉPONSE DU PRÉSIDENT DE LA FÉDÉRATION FRANÇAISE DE RUGBY
 
@@ -8353,7 +7865,6 @@ Je voulais juste attirer votre attention sur un point particulier relatif « à 
 S’il est bien évident que la Fédération Française de Voile souhaite adopter un comportement irréprochable tant sur le plan juridique qu’éthique quant à la passation des contrats / commandes qu’elle effectue,
 
 <!-- p. 439 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 439
 
@@ -8366,7 +7877,6 @@ Je suis confiant dans la prochaine appréciation annoncée de règles précises 
 Soyez certain que la FFVoile, soucieuse de transparence et de bon fonctionnement de la concurrence, veillera à respecter les règles applicables, à la fois dans le respect des réglementation étatique et de sa réglementation interne au niveau financier, mais tout en veillant à ne pas entraver son bon fonctionnement administratif qui se doit d’être avant tout au service des projets sportifs.
 
 <!-- p. 441 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 # 3 Les stations de ski des Alpes du nord face au réchauffement climatique : une vulnérabilité croissante, le besoin d’un nouveau modèle de développement
 
@@ -8384,7 +7894,6 @@ En 2011, la Cour des comptes a publié une insertion sur « la gestion des domai
 
 <!-- p. 442 -->
 <!-- entete-page: 442 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 17 stations299 en élargissant le panel retenu en 2011 à quelques opérateurs nouveaux. À l’évidence, les recommandations de 2011 ont été peu entendues, notamment celles invitant les stations à privilégier les voies d’un développement durable.
 
@@ -8407,7 +7916,6 @@ Les 17 domaines examinés affichent un chiffre d’affaires (CA) de 568,3 M€, 
 [^299]: 299 Chamonix Mont Blanc, La Plagne, Courchevel, Les Arcs, Morzine Avoriaz, Tignes, Les Deux Alpes, Méribel, Châtel, Megève, Les Gets, Valloire, Villard-Corrençon, Monts Jura, Autrans-Méaudre, Saint-Pierre-de-Chartreuse. 300 Pour la saison 2015/2016, selon « Domaine skiable de France », organisation professionnelle des opérateurs de domaines skiables.
 
 <!-- p. 443 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
@@ -8427,7 +7935,6 @@ Source : Montagne Leaders, IGN BD Alti, CAIRN – STRMTG, Irstea BD Stations 201
 
 <!-- p. 444 -->
 <!-- entete-page: 444 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Dans ces conditions, le contrôle du service délégué par des communes de taille modeste se révèle difficile.
 
@@ -8450,7 +7957,6 @@ Plus des quatre cinquièmes des autorités organisatrices des domaines skiables 
 [^301]: 301 Loi du 28 décembre 2016 de modernisation, de développement et de protection des territoires de montagne, dite « loi Montagne II ».
 
 <!-- p. 445 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
@@ -8490,7 +7996,6 @@ Lorsque la coopération est indispensable, notamment lorsque le domaine skiable 
 
 <!-- p. 446 -->
 <!-- entete-page: 446 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Faisant le constat d’une organisation territoriale fragmentée et du manque de pilotage et de moyens qui en résulte, la Cour invitait en 2011 les collectivités à s’organiser face à des opérateurs puissants. La présente enquête a constaté la persistance de cette dispersion qui ne peut répondre à la concentration croissante des opérateurs dans les domaines les plus rentables, et risque de faire primer, dans la gestion des stations, des stratégies communales potentiellement inadaptées, voire préjudiciables, comme dans le cas de la station de Monts Jura.
 
@@ -8505,7 +8010,6 @@ Enfin la mise en œuvre d’une politique de développement globale et cohérent
 [^306]: 306 Monts Jura est une station de moyenne montagne (900 m -1 700 m) au-dessus de l’agglomération genevoise.
 
 <!-- p. 447 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
@@ -8531,7 +8035,6 @@ La gestion publique (régie directe, marchés de service, recours à des sociét
 
 <!-- p. 448 -->
 <!-- entete-page: 448 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 La concession de service public310 permet aux autorités organisatrices d’exercer périodiquement leur pouvoir d’orientation stratégique et fonde leurs prérogatives de contrôle. En pratique, la concentration des délégataires, la durée des contrats et les politiques commerciales déséquilibrent la relation contractuelle.
 
@@ -8539,19 +8042,17 @@ Des domaines skiables311 relevant d’autorités organisatrices distinctes peuve
 
 La durée des contrats excède parfois largement celle nécessaire à la juste rémunération et à l’amortissement des investissements mis à la charge de l’exploitant. Dans de nombreux cas, la conclusion d’avenants aboutit à des durées totales excessives au regard de la nature des équipements concédés et de la rentabilité effective des contrats.
 
-###### Tableau n° 1 : durée des contrats de concessions (en années)
-
 <!-- tableau id=p448-t476 pages=448 -->
-Tableau n° 1 : durée des contrats de concessions (en années)
+- **Titre** : Tableau n° 1 : durée des contrats de concessions (en années)
 
 | Station | Durée initiale | Après prorogation |
 | --- | --- | --- |
 | Morzine | 30 | 39 |
 | La Plagne | 30 | 40 |
 | Courchevel | 8 | 30 |
-<!-- /tableau -->
 
-Source : CRC Auvergne-Rhône-Alpes
+- **Source** : CRC Auvergne-Rhône-Alpes
+<!-- /tableau -->
 
 Généralement motivés par l’ajustement du plan d’investissement pour moderniser ou étendre les infrastructures, ces avenants de prorogation peuvent modifier de manière significative l’économie de la délégation.
 
@@ -8560,7 +8061,6 @@ Dans le massif du Mont-Blanc, la présence d’un seul acteur historique a permi
 [^310]: 310 Ordonnance du 29 janvier 2016 relative aux contrats de concession. 311 C’est le cas par exemple des Deux Alpes, de Courchevel, Megève, ou Tignes.
 
 <!-- p. 449 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
@@ -8586,7 +8086,6 @@ La politique tarifaire, qui relève des autorités délégantes, leur échappe s
 
 <!-- p. 450 -->
 <!-- entete-page: 450 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Les politiques commerciales des exploitants, accordant notamment des remises de volume dans le cadre d’offres globales proposées par des opérateurs touristiques, ne donnent pas toujours lieu à une information complète et précise des délégants, obscurcissant la grille tarifaire.
 
@@ -8605,7 +8104,6 @@ Contreparties de la mise à disposition des domaines skiables, ces redevances so
 [^314]: 314 Les redevances d’exploitation du domaine skiable (RODP) sont prévues par le code général de la propriété des personnes publiques (CG3P). 315 Le CGCT réglemente la taxe de séjour. La loi de finances pour 2015 du 29 décembre 2014 en a récemment modifié le régime en autorisant une taxation forfaitaire. 316 Des dispositions fiscales spécifiques, notamment les articles 85 à 89 de la loi Montagne, complétés par l’article 47 de la loi du 19 août 1986 ont institué une taxe communale et départementale sur les entreprises exploitant des remontées mécaniques. Elle frappe, au taux maximum de 3 ou 5 % selon l’antériorité de la perception, les recettes brutes de la vente des titres de transport. Les départements peuvent également instituer une taxe complémentaire au taux maximum de 2 %. 317 Au taux de 5 % du chiffre d’affaires à Tignes.
 
 <!-- p. 451 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
@@ -8631,7 +8129,6 @@ Entre 1880 et 2012, les températures moyennes dans les Alpes ont augmenté de p
 
 <!-- p. 452 -->
 <!-- entete-page: 452 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Pour les stations des Alpes du nord321, dont les altitudes moyennes vont de 984 m à 2 501 m322, les conséquences du réchauffement sont immédiates et importantes.
 
@@ -8652,7 +8149,6 @@ L’exploitation de séries longues de température et d’enneigement323 permet
 [^323]: 323 Météo France : évolution passée et future de l’enneigement naturel dans les Alpes Juillet 2017. 324 Les Gets, Chablais 1 172 m, Col de Portes Chartreuse 1 325 m, Pralognan-la-Vanoise 1 420 m, Saint-Christophe-en-Oisans 1 570 m, Les Karellis-Maurienne 1 610 m, Bessans Vanoise 1 715 m, Les Ménuires Vanoise 1 800 m.
 
 <!-- p. 453 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
@@ -8678,7 +8174,6 @@ En haute montagne, le recul des glaciers remet en cause la pratique du ski d’�
 
 <!-- p. 454 -->
 <!-- entete-page: 454 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 grâce au glacier du mont de Lans ; la station a procédé, à l’automne 2017, à l’installation de six enneigeurs entre 3 200 et 3 300 m d’altitude. À Tignes, l’accès au glacier de la Grande Motte, au cœur du parc national, devient de plus en plus difficile. Les remontées mécaniques qui le desservent sont moins accessibles en été et en automne. Les aléas climatiques ne permettent plus 294 jours d’exploitation par an, mais un ambitieux projet d’enneigement artificiel au-dessus de 2 800 m a été engagé, pour éviter l’abandon des ouvertures estivales et automnale.
 
@@ -8699,7 +8194,6 @@ L’agrégation des budgets principaux des communes de montagne examinées328 pe
 [^327]: 327 La sureté en neige détermine les conditions d’enneigement minimales autorisant l’ouverture d’un domaine skiable, notamment une épaisseur moyenne de 30 cm. 328 Autrans, Méaudre, Corrençon-en-Vercors, Mont de Lans, Saint-Christophe-en-Oisans, Saint-Pierre-de-Chartreuse, Venosc, Villards-de-Lans, Les Allues, Bourg-Saint-Maurice, Macot la Plagne, Saint-Bon-en-Tarentaise, Tignes, Chamonix, Les Gets, Châtel, Megève, Morzine.
 
 <!-- p. 455 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
@@ -8721,7 +8215,6 @@ La préconisation du rapport de la Cour de 2011 relative aux nouveaux investisse
 
 <!-- p. 456 -->
 <!-- entete-page: 456 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 L’objectif de préservation d’un enneigement suffisant conduit à recourir à des expédients coûteux qui seront difficilement soutenables : aménagement de nouveaux espaces skiables, déplacement en altitude, remodelage des pistes, apports de neige artificielle.
 
@@ -8742,7 +8235,6 @@ La production de neige nécessite cependant des températures suffisamment basse
 [^329]: 329 Près de 70 % en Autriche ou en Italie mais sur des domaines d’altitude moins élevée. 330 Le taux d’équipement est le pourcentage de pistes enneigées ou enneigeables, rapporté à la surface totale des pistes.
 
 <!-- p. 457 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
@@ -8762,7 +8254,6 @@ En sécurisant l’enneigement ou en permettant l’ouverture d’espaces nouvea
 
 <!-- p. 458 -->
 <!-- entete-page: 458 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ### II - Construire un développement plus équilibré
 
@@ -8781,7 +8272,6 @@ Le département de la Drôme a la particularité de gérer en régie directe, av
 [^331]: 331 Col de Rousset (1 433 m alpin, nordique), Font d’Urle (1 405 m alpin et nordique), Herbouilly (alpin et nordique), Lus-La Jarjatte (1 357 m alpin), Valdrôme (alpin).
 
 <!-- p. 459 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
@@ -8801,7 +8291,6 @@ L’approche suivie montre le souhait du département d’anticiper les coûts d
 
 <!-- p. 460 -->
 <!-- entete-page: 460 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 b) La SEM Savoie Stations Participations (SSP) : un mode d’intervention fondé sur la péréquation des ressources et la
 
@@ -8820,7 +8309,6 @@ La SSP assure enfin un rôle d’interface entre les financeurs et les opérateu
 [^332]: 332 Cette société a changé de dénomination en juillet 2017 pour devenir Savoie Stations Ingénierie Touristique.
 
 <!-- p. 461 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
@@ -8850,7 +8338,6 @@ La gestion par les EPCI à fiscalité propre n’apparaît pas toujours pertinen
 
 <!-- p. 462 -->
 <!-- entete-page: 462 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 L’enjeu est donc la définition de coopérations à une échelle adaptée, en particulier pour déterminer les perspectives d’investissements, mieux peser dans les négociations des contrats avec les concessionnaires et optimiser la ressource financière générée par l’exploitation des domaines.
 
@@ -8867,7 +8354,6 @@ Des cadres juridiques existent pour concevoir et faire vivre de telles coopérat
 [^333]: 333 Selon l’article L. 122-16 du code de l’urbanisme, « Toute opération de développement touristique effectuée en zone de montagne et contribuant aux performances socioéconomiques de l'espace montagnard constitue une "unité touristique nouvelle" ». L’UTN constitue une dérogation au principe d’urbanisation en continu. Elle a pour objet la réalisation d’opérations de développement touristique en zone de montagne tout en respectant la qualité des sites et les grands équilibres naturels. 334 Décret du 10 mai 2017 relatif à la procédure de création ou d'extension des unités touristiques nouvelles.
 
 <!-- p. 463 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
@@ -8893,7 +8379,6 @@ La loi du 17 août 2015 relative à la transition énergétique pour la croissan
 
 <!-- p. 464 -->
 <!-- entete-page: 464 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### 2 - Diversifier les axes de développement
 
@@ -8912,7 +8397,6 @@ La station de Chamonix, bénéficiant de sites historiques renommés et accessib
 [^335]: 335 Ces plans doivent définir les objectifs stratégiques et opérationnels visant à l’atténuation et à l’adaptation du changement climatique, le programme des actions à réaliser, et un dispositif de suivi et d'évaluation des résultats. 336 La baisse du nombre de journées skieurs est variable selon les stations, les saisons et l’enneigement : Chatel -2 % entre 2012 et 2016 ; Chamonix - 9,7 % entre 2009 et 2015 ; Tignes - 8 % entre 2007 et 2014 ; Valloire - 11,5 % entre 2009 et 2014.
 
 <!-- p. 465 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
@@ -8938,7 +8422,6 @@ Par ailleurs, les stations les plus vulnérables au changement climatique, telle
 
 <!-- p. 466 -->
 <!-- entete-page: 466 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 b) Améliorer l’hébergement touristique
 
@@ -8957,7 +8440,6 @@ La région et les départements s’impliquent ainsi dans le financement de diag
 [^338]: 338 Dispositifs dits « Demessine » et « Censi Bouvard » 339 Source Atout France 340 ORIL : Opération de rénovation de l’immobilier de loisir. Ce dispositif permet à la collectivité d’octroyer des aides directes aux propriétaires en vue d’une rénovation, assorties d’un engagement de location via une agence pour une durée minimale de 9 ans. 341 Schéma régional de développement économique, d’innovation et d’internationalisation, adopté le 16 décembre 2016.
 
 <!-- p. 467 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
@@ -8983,14 +8465,12 @@ Ces perspectives doivent être intégrées dans la gestion des domaines comme da
 
 <!-- p. 468 -->
 <!-- entete-page: 468 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Le regroupement à bonne échelle des autorités organisatrices, et l’optimisation des conditions de liquidation de la taxe sur les remontées mécaniques doivent, à cet égard, être systématiquement recherchés.
 
 Il appartient à l’État comme aux collectivités régionales et départementales, de favoriser de tels regroupements aux niveaux pertinents, et de conditionner toute attribution d’aide à la prise en compte des perspectives liées au changement climatique.
 
 <!-- p. 469 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ## Réponses
 
@@ -9013,12 +8493,9 @@ Destinataires n’ayant pas d’observations Ministre d’État, ministre de l�
 
 <!-- p. 470 -->
 <!-- entete-page: 470 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
-
-#### Destinataires n’ayant pas répondu
 
 <!-- tableau id=p470-t230 pages=470 -->
-Destinataires n’ayant pas répondu
+- **Titre** : Destinataires n’ayant pas répondu
 
 |  |
 | --- |
@@ -9041,7 +8518,6 @@ Destinataires n’ayant pas répondu
 <!-- /tableau -->
 
 <!-- p. 471 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
@@ -9059,7 +8535,6 @@ Ces travaux seront ensuite prolongés par des études prospectives spécifiques 
 
 <!-- p. 472 -->
 <!-- entete-page: 472 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### RÉPONSE DE LA MINISTRE DES SPORTS
 
@@ -9080,7 +8555,6 @@ En relation avec le CGET et le ministère du tourisme, le ministère des sports 
 Enfin, pour améliorer la connaissance des sports de nature, le ministère des sports publie avec l’Union sport et cycle un baromètre des sports et loisirs de nature. Les données du baromètre servent à mieux
 
 <!-- p. 473 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
@@ -9104,7 +8578,6 @@ Comme tous les territoires de moyenne montagne, il doit évoluer vers une offre 
 
 <!-- p. 474 -->
 <!-- entete-page: 474 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Ainsi, le Projet de territoire a d’emblée considéré la situation particulière de la Station des Monts-Jura (La Vattay – Col de la Faucille – Lélex / Crozet – Menthières) qui reste un équipement central du Pays de Gex et a considéré que cette station devait impérativement se restructurer et évoluer vers une offre « quatre saisons ».
 
@@ -9123,7 +8596,6 @@ De même, l’OTI du Pays de Gex, constitué sous la forme d’un EPIC, doit ame
 [^343]: 343 Actuellement propriété privée. 344 https://www.cc-pays-de-gex.fr/institution/suivez-en-direct-laction-de-vos-elus
 
 <!-- p. 475 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
@@ -9147,7 +8619,6 @@ Il est indiqué dans le rapport que dans le Massif du Mont-Blanc, la présence d
 
 <!-- p. 476 -->
 <!-- entete-page: 476 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 De plus, concernant le programme d'investissement conventionné, il s'agit d'un programme ferme. La possibilité d'adaptation du programme d'investissements après les 10 premières années permet de prendre en considération les évolutions climatiques et techniques (lesquelles peuvent nécessiter d'adapter la nature des équipements initialement envisagés) afin que la définition des investissements soit en cohérence avec la réalité des besoins au moment où les investissements doivent être réalisés.
 
@@ -9160,7 +8631,6 @@ Sous le paragraphe b) « Une politique tarifaire mal maîtrisée », la Commune 
 Sous le paragraphe c) « Des recettes à optimiser » au sujet de la taxe sur les remontées mécaniques, la Commune de Chamonix Mont-Blanc entend rappeler que l'article L. 2339-49 du CGCT dispose :
 
 <!-- p. 477 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
@@ -9186,7 +8656,6 @@ Le chapitre « Un développement durable et plus diversifié », sous le paragra
 
 <!-- p. 478 -->
 <!-- entete-page: 478 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Au-delà de ces thématiques, la commune a obtenu de l’opérateur qu'il participe aux politiques locales ressortant de son Plan Climat Energie Territorial, notamment sur les thématiques des transports collectifs (contribution au principe de libre circulation), la qualité du traitement des espaces aménagés, leur requalification éventuelle.
 
@@ -9203,7 +8672,6 @@ On doit dépasser le cadre restreint des communes supports de stations, elles ne
 Le regroupement d'autorités organisatrices dans une structure à imaginer (par exemple, un SIVU ayant capacité à reverser à ses
 
 <!-- p. 479 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
@@ -9231,7 +8699,6 @@ Nous sommes dans une DSP particulière très concurrentielle, où le gestionnair
 
 <!-- p. 480 -->
 <!-- entete-page: 480 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Je pense qu'une réflexion devrait s'engager sur la solution pertinente qui tienne compte de ce contexte particulier : activité économique   fortement concurrentielle mais aussi souci du légitime retour sur la collectivité   pour tenir compte des « privilèges » relevant de la loi montagne ; exploitation de terrains d'autrui (privés ou publics) des zones Nski en hiver faisant fi en quelque sorte du droit de propriété. C'est un sujet sensible pour les collectivités de plus en plus confrontées aux demandes des propriétaires d'une indemnisation qu’ils trouvent légitime au-delà de celles souvent prévues pour les survols et les implantations de pylônes. Le problème   concerne aussi l'été notamment pour l'implantation des pistes de VTI. On ne peut, légitimement d'ailleurs, demander aux stations de se diversifier si on ne les aide pas dans la concrétisation de nouvelles activités.
 
@@ -9250,7 +8717,6 @@ On ne peut nier que : « Le réchauffement climatique modifie profondément les 
 À cet égard, je veux relever que les stations en sont les victimes et non pas les coupables (ou alors au même titre que toutes les activités
 
 <!-- p. 481 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
@@ -9274,7 +8740,6 @@ Pour le reste, j'adhère totalement à vos conclusions et particulièrement :
 
 <!-- p. 482 -->
 <!-- entete-page: 482 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 - « il appartient à l'État, comme aux autorités régionales et départementales, de favoriser de tels regroupements aux niveaux pertinents ».
 
@@ -9291,7 +8756,6 @@ I.  Les stations nord-alpines sont confrontées à des défis croissants
 Vous notez la faiblesse des autorités organisatrices face à des opérateurs de dimension nationale voire internationale. Vous relevez que « ces collectivités ne disposent pas de moyens adaptés pour prendre en charge la préparation, la négociation et le contrôle de contrats complexes face à des opérateurs de dimension nationale voire internationale ». Dans votre rapport public de 2011, vous incitiez « au renforcement du poids des autorités organisatrices et de leur capacité de contrôle ».
 
 <!-- p. 483 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
@@ -9321,7 +8785,6 @@ Enfin, la commune de Megève est particulièrement attentive à la présentation
 
 <!-- p. 484 -->
 <!-- entete-page: 484 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 - Rappel des composantes majeures de la société du délégataire,
 
@@ -9346,7 +8809,6 @@ En ce sens, la municipalité, soutenue par Monsieur le Préfet de la Haute-Savoi
 En outre, afin de déterminer un nouveau plan d’affaires prévisionnel et une prospective financière ainsi que limiter le déficit d’exploitation et trouver des gisements d’économie réalistes, la collectivité
 
 <!-- p. 485 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
@@ -9370,7 +8832,6 @@ Le conseil municipal, conscient du coût induit par cette consommation énergét
 
 <!-- p. 486 -->
 <!-- entete-page: 486 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 ###### Les travaux de restructuration de l’existant (à venir)
 
@@ -9385,7 +8846,6 @@ Les rendus effectués par l’assistant maitre d’ouvrage ont mis en lumière l
 Afin de s’assurer l’adéquation du projet avec les besoins de la clientèle en matière de congrès, la municipalité a mandaté le cabinet Coach Omnium pour la réalisation d’une étude de marché flash et de positionnement pour la création d’un espace congrès et séminaires. S’agissant de la restructuration et de l’expansion de l’espace congrès, un avis favorable a été émis en septembre 2017 et présenté au conseil
 
 <!-- p. 487 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
@@ -9407,7 +8867,6 @@ Enfin, compte tenu du transfert futur de localisation du casino, la commune s’
 
 <!-- p. 488 -->
 <!-- entete-page: 488 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 S’il est exact que les travaux projetés sur l’existant sont financés par des ressources exceptionnelles provenant de cessions foncières importantes, ces cessions permettront de créer des lits chauds, d’augmenter la capacité d’hébergement sur la commune et de maintenir notre population permanente, fortement impactée par la pression foncière, sur le village. En outre, des opérations comme le bail à construction permettront de dégager des financements pour les opérations de travaux tout en développement des activités commerciales.
 
@@ -9416,7 +8875,6 @@ S’il est exact que les travaux projetés sur l’existant sont financés par d
 La fréquentation future du Palais reposera sur la capacité de la commune à héberger sur place touristes et congressistes. La commune dispose d’une offre d’hébergement spécifique, axée davantage sur le confort et le standing que sur l’affluence, principalement composée de résidences secondaires (70 % de « lits froids » c’’est à dire de logements occupés ponctuellement) et d’hôtels de luxe. Néanmoins, la municipalité a impulsé dès 2015 la création de 950 lits commerciaux à l’horizon 2020, avec un projet de réalisation de résidence de tourisme de 800 lits et d’un hôtel moyenne gamme à proximité directe du Palais de 150 lits. Sans compter les projets exclusivement privés. Par ailleurs, la municipalité prévoit dans son PLU un certain nombre d’OAP spécifiques prescrivant des destinations hôtelières sur des tènements à développer ou à requalifier.
 
 <!-- p. 489 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
@@ -9440,7 +8898,6 @@ En suivant quasiment à la lettre les recommandations de la CRC lors de son dern
 
 <!-- p. 490 -->
 <!-- entete-page: 490 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 L’insertion évoque ensuite le déséquilibre entre les autorités délégantes et les délégataires. En fait, s'agissant des domaines délégués, est-il utile de rappeler que l'opérateur n° 1 est un organisme contrôlé majoritairement par l'État ? Quelle est la stratégie de l'État en matière de domaines skiables et comment son bras armé- la Compagnie des Alpes pour ne citer que la « holding - y contribue-t-il ?
 
@@ -9453,7 +8910,6 @@ Le fond du problème ne serait-il pas plutôt l'inadéquation du cadre juridique
 Aussi, j'ose espérer que cette insertion a pour vocation principale d'alerter le législateur sur la nécessité de réformer le cadre actuel, ce que soulignent du reste certains acteurs principaux de ce secteur d'activité comme DSF.
 
 <!-- p. 491 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
@@ -9479,7 +8935,6 @@ Cette affirmation n’est pas teintée du moindre soupçon d’égoïsme à notr
 
 <!-- p. 492 -->
 <!-- entete-page: 492 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Vous comprendrez donc aisément que loin de contraintes à l’instar de celles introduites par la loi NOTRe du 7 août 2015, c’est avant tout de « liberté » dont nous avons besoin dans le respect naturel bien entendu de l’état de droit, élément essentiel du pacte républicain qui nous lie.
 
@@ -9500,12 +8955,11 @@ Je ne m’attarderai pas plus longtemps sur les sujets que je qualifierai « d�
 Ces deux sujets confirment qu’une commune support de station se doit d’être gérée conformément à la règle de droit et force est d’admettre
 
 <!-- p. 493 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
 <!-- tableau id=p493-t172 pages=493 -->
-493
+- **Titre** : 493
 
 |  |
 | --- |
@@ -9527,7 +8981,6 @@ En effet, lorsque l’on analyse les différents signaux climatiques actuels, il
 
 <!-- p. 494 -->
 <!-- entete-page: 494 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 En effet, lorsque l’on regarde avec une granulométrie plus précise, on constate, s’agissant des cumuls de neige, notamment en Isère à 1570 mètres d’altitude, que la température a crû brusquement dès la fin des années 80, mais que toutefois, à compter de cette date, les courbes de températures se maintiennent aujourd’hui sur un palier.
 
@@ -9544,7 +8997,6 @@ Il est donc projeté que cette perturbation, à tout le moins la disparition de 
 Aussi, nous entrons aujourd’hui également dans une période de très faible irradiance solaire, qui correspond au flux d’énergie solaire reçue à la surface de la Terre, ce qu’on l’appelle « l’insolation », et les scientifiques ont constaté depuis le début de la prise des mesures que la
 
 <!-- p. 495 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
@@ -9568,7 +9020,6 @@ Par suite, par la très grande spécificité de l’économie de montagne en gé
 
 <!-- p. 496 -->
 <!-- entete-page: 496 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 III. Sur les perspectives de développement
 
@@ -9587,7 +9038,6 @@ L’échelon qui a récemment retenu l’attention et la mise en pratique des é
 En effet, l’article 68 de la loi NOTRe du 7 août 2015, n° 2015-991, prévoyait le transfert obligatoire au 1er janvier 2017 de la compétence et la promotion du tourisme dont la création des offices de tourisme. Sur la pression insistante des personnes confrontées à la réalité de l’économique de montagne, les élus des territoires de montagne ont obtenu une
 
 <!-- p. 497 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
@@ -9611,7 +9061,6 @@ En effet, les déséquilibres contractuels synallagmatiques, parfois constatés,
 
 <!-- p. 498 -->
 <!-- entete-page: 498 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Le tourisme étant sans conteste un terrain privilégié de développement des politiques dites « identitaires », le tourisme de montagne l’est d’autant plus, et il apparaît que l’échelon communal est l’échelon le plus approprié, le plus adapté à la réalité en termes de contrôle, de maîtrise des investissements, et des coûts de fonctionnement des domaines skiables. Dans ce cadre, rappelons, que la commune de Villard de Lans a appelé à une fusion de commune entre Corrençon en Vercors et Villard de Lans, or celle-ci n’a pas abouti en raison du refus de la commune de Corrençon en Vercors de réaliser cette fusion.
 
@@ -9628,7 +9077,6 @@ Historiquement, les délégations de service public, antérieures à la loi Sapi
 Aujourd’hui, eu égard au développement jurisprudentiel, et plus particulièrement des dernières dispositions de l’Ordonnance n°2016-65 du 29 janvier 2016, et son décret d’application du 1er février 2016, il apparaît que les longueurs excessives de durée de contrat appartiennent au passé, même si beaucoup de contrats ont fait l’objet d’un avenant de prolongation. En effet, l’article 5 de l’Ordonnance du 29 janvier 2016 impose un niveau de transfert de risque condition consubstantielle à la qualification de délégation de service public, tellement élevé qu’il nécessite une implication et une prise de risque du délégataire qui conditionnera inéluctablement, à investissements constants, une remise en
 
 <!-- p. 499 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
@@ -9648,7 +9096,6 @@ Tout d’abord, des mesures particulières ont été prises concernant la format
 
 <!-- p. 500 -->
 <!-- entete-page: 500 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Aussi, afin de généraliser ces pratiques, le législateur a mis une nouvelle obligation à la charge des communes ou des OPCI : à savoir, l’article 47 qui a imposé que toute commune ayant reçu la dénomination de « commune touristique » doit conclure avec l’État une convention pour le logement des travailleurs saisonniers.
 
@@ -9673,7 +9120,6 @@ Dans le cadre de sa politique montagne, le département de l’Isère s’est do
 L’enjeu de la neige de culture est aujourd’hui au cœur de l’avenir du tourisme en montagne, car il concourt bien évidemment à contrecarrer les incertitudes liées au changement climatique.
 
 <!-- p. 501 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
@@ -9699,7 +9145,6 @@ Ainsi, aujourd’hui, la contrainte majeure de la neige de culture n’est ni l�
 
 <!-- p. 502 -->
 <!-- entete-page: 502 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Ainsi pour les stations moyennes inférieures à 1700 mètres d’altitude, l’analyse a montré que l’impact du déficit d’enneigement naturel est atténué par la production de neige de culture. On observe une corrélation forte et directe entre la production de neige de culture et la fréquentation de la station. Au-dessus de 2000 mètres d’altitude, l’analyse a montré que la fréquentation de la station est insensible aux conditions d’enneigement, qu’il s’agisse de neige naturelle damée, ou de neige de culture.8) Les perspectives d’un développement distinct entre les stations de haute altitude et les stations de moyenne et basse altitude
 
@@ -9716,7 +9161,6 @@ VIII. S’agissant de la problématique de l’hébergement
 Il est clair qu’aujourd’hui, l’extension physique des hébergements sur les stations, que ce soit en haute ou en basse altitudes, n’est topographiquement et urbanistiquement plus possible. Aussi, convient-il d’appréhender l’amélioration de l’hébergement par l’augmentation de l’occupation des hébergements, et ce phénomène doit être appréhendé et
 
 <!-- p. 503 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
@@ -9752,7 +9196,6 @@ Dans sa rédaction initiale, la loi montagne du 9 janvier 1985 prévoyait que la
 
 <!-- p. 504 -->
 <!-- entete-page: 504 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Au fur et à mesure des évolutions de la loi et de sa codification dans le code du tourisme, cette limite maximale de 30 ans a disparu et désormais l’article L 342-3 du code du tourisme fait référence à l’article 34 de l’ordonnance du 29 janvier 2016 relative aux contrats de concession, lequel dispose que la durée de ces contrats est modulée en fonction de la nature et de l'importance des investissements consentis par l'aménageur ou l'exploitant.
 
@@ -9773,7 +9216,6 @@ Le renforcement des normes de sécurité, comme l’allongement constant des dé
 [^345]: 345 Articles 42 et 47 de la loi n° 85-30 du 9 janvier 1985. 346 Source STRMTG
 
 <!-- p. 505 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
@@ -9801,7 +9243,6 @@ De surcroît, le forfait de remontées mécaniques français est le moins cher d
 
 <!-- p. 506 -->
 <!-- entete-page: 506 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Une réflexion d’ensemble, à laquelle la Cour invite les autorités organisatrices et les exploitants sur la définition d’une nouvelle politique tarifaire est souhaitable.
 
@@ -9824,7 +9265,6 @@ Elle a, corrélativement, modifié sa raison sociale en devenant la société d�
 [^349]: 349 Source : Domaines Skiables de France – Indicateurs et analyses 2017 350 Source : Domaines Skiables de France – Indicateurs et analyses 2017
 
 <!-- p. 507 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
@@ -9852,7 +9292,6 @@ Savoie Stations Promotion Immobilière : cette structure intervient directement 
 
 <!-- p. 508 -->
 <!-- entete-page: 508 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Cependant, ces initiatives, comme les autres initiatives locales, pourraient utilement être encouragées par une politique fiscale adaptée.
 
@@ -9873,7 +9312,6 @@ COMPAGNIE DES ALPES
 La Cour présente les enjeux auxquels font face les stations de ski des Alpes du Nord dans un contexte de réchauffement climatique. La Compagnie des Alpes partage le constat de la Cour selon lequel le réchauffement climatique modifie profondément les équilibres sur lesquels se sont construits le dynamisme et l’économie des stations de ski. Par voie de conséquence, l’équilibre des contrats de concession de remontées
 
 <!-- p. 509 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
@@ -9897,7 +9335,6 @@ Contrairement à ce que soutient la Cour, c’est moins l’asymétrie de la rel
 
 <!-- p. 510 -->
 <!-- entete-page: 510 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 La grille de lecture de la Cour ne met pas en évidence une question pourtant essentielle : le service de transport par remontées mécaniques n’est pas un service public comme un autre dans la mesure où, à la différence des autres grands services publics industriels et commerciaux communaux (services de transports urbains, services d’eau et d’assainissement), il n’est pas fourni à des usagers « captifs » et n’est en soi pas indispensable à la vie de tous les jours des usagers.
 
@@ -9910,7 +9347,6 @@ La rentabilité de l’activité des remontées mécaniques dépend également d
 La Compagnie des Alpes est d’ailleurs directement impliquée et joue un rôle actif dans la conception et la mise en œuvre de réponses globales à ces enjeux en investissant - de plus en plus significativement - au-delà même du champ d’application des contrats de concession (+ 35 % en moyenne d’investissements annuels nets entre 2009/2011 et 2015/2017). La CDA s’efforce par ailleurs de jouer un rôle de catalyseur (sur la rénovation des lits touristiques ou projets nouveaux, promotion et commercialisation des destinations) auprès de l’ensemble de l’écosystème de chacune des stations, car sans une mobilisation de l’ensemble des acteurs économiques des stations, toute démarche individuelle perd singulièrement de portée.
 
 <!-- p. 511 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
@@ -9932,7 +9368,6 @@ La Cour critique le manque de transparence de la politique tarifaire des sociét
 
 <!-- p. 512 -->
 <!-- entete-page: 512 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 La Cour fait toutefois l’impasse sur le rôle que peuvent jouer les tarifs pour assurer l’attractivité des domaines exploités par les sociétés concessionnaires et le frein qu’est susceptible de constituer une politique tarifaire rigide qui ne prend pas en considération la réalité de la situation concurrentielle des offres touristiques où des politiques appropriées de « yield management » sont mises en œuvre pour maximiser le volume de clients et le panier moyen qu’ils dépensent. Les stations de ski françaises bien que régulées différemment des destinations touristiques classiques et des autres stations de ski européennes ne peuvent ignorer cet état de fait.
 
@@ -9945,7 +9380,6 @@ La pratique des modulations tarifaires gagnerait également à être renforcée 
 Ces tarifs doivent également pouvoir refléter une meilleure prise en compte de l’avantage économique que peut retirer un skieur en empruntant
 
 <!-- p. 513 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
@@ -9967,7 +9401,6 @@ Comme toute activité de loisirs, la gestion de stations requiert des investisse
 
 <!-- p. 514 -->
 <!-- entete-page: 514 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Les attentes de la clientèle doivent être prises en considération et la réponse à ces attentes implique la réalisation d’investissements dans de nombreux domaines :
 
@@ -9986,7 +9419,6 @@ Le plus beau domaine skiable du monde avec les meilleures installations possible
 Dans ces conditions, compte tenu des spécificités évoquées des concessions de remontées mécaniques qui placent le concessionnaire dans une situation de pleine concurrence où il est tenu d’investir tout au long de
 
 <!-- p. 515 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
@@ -10014,7 +9446,6 @@ Mais dans tous les pays européens ailleurs qu’en France, l’exploitation des
 
 <!-- p. 516 -->
 <!-- entete-page: 516 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Le régime privé de ces domaines skiables leur permet d’être souples et réactifs, notamment en matière de prix et d’investissements. À la différence des domaines français, ils ne sont pas soumis aux obligations de la directive européenne sur les concessions. Assurés de la durée, leurs exploitants peuvent développer des politiques de long terme.
 
@@ -10033,7 +9464,6 @@ Cette loi a eu des conséquences importantes aussi bien pour les exploitants pri
 Malgré quelques éléments de souplesse introduits depuis par la jurisprudence du Conseil d’Etat cette exception française est une source de rigidité pour l’exploitation et le développement de nos domaines skiables.
 
 <!-- p. 517 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
@@ -10059,7 +9489,6 @@ Ces produits commerciaux sont évidemment destinés à placer la destination Cha
 
 <!-- p. 518 -->
 <!-- entete-page: 518 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Par protocole, les autorités organisatrices peuvent s’assurer, comme elles l’ont fait lors du dernier appel d’offres, que l’usage de ces produits sera ouvert à de nouveaux entrants.
 
@@ -10082,7 +9511,6 @@ Mais cette différentiation forte des pouvoirs n’entraine pas nécessairement 
 D’abord parce que les nouveaux contrats imposent de nombreuses obligations aux concessionnaires. Le contrat conclu en 2013 entre la commune de Chamonix et la Compagnie du Mont-Blanc donne à la
 
 <!-- p. 519 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
@@ -10108,7 +9536,6 @@ Redéfinir les rapports contractuels entre les autorités organisatrices et leur
 
 <!-- p. 520 -->
 <!-- entete-page: 520 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 - Enfin, offrir des alternatives à la reprise des infrastructures en fin de contrat. Le régime des biens de retour a normalement pour objectif d’assurer la continuité du service public et de permettre à la personne publique de décider périodiquement du mode de gestion de ce service. Mais le montant très élevé de l’indemnité que l’autorité délégante doit régler préalablement à la remise des installations, du fait des investissements non amortis, rend cette liberté de choix plus théorique que réelle. D’autres solutions seraient possibles dans un cadre contractuel plus assoupli.
 
@@ -10125,7 +9552,6 @@ V. Les préoccupations environnementales sont au cœur de notre action.
 La Cour reprend à ce sujet les observations de la Chambre Régionale des Comptes selon lesquelles la convention en vigueur ne comporte aucune disposition relative à la stratégie en matière d’enneigement de culture, d’utilisation économe de l’eau et de l’énergie, de pollution sonore et visuelle ou de démontage des équipements
 
 <!-- p. 521 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 LES STATIONS DE SKI DES ALPES DU NORD FACE AU RÉCHAUFFEMENT CLIMATIQUE : UNE VULNÉRABILITÉ CROISSANTE, LE BESOIN D’UN NOUVEAU MODÈLE DE DÉVELOPPEMENT
 
@@ -10151,6 +9577,5 @@ Quant aux actions alternatives à l’usage de la voiture, on rappellera que la 
 
 <!-- p. 522 -->
 <!-- entete-page: 522 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Rapport public annuel 2018 – février 2018 -->
 
 Il est dommage que la Cour ne mentionne ce service que pour estimer discutable que cette charge ne supporte pas la taxe sur les remontées mécaniques… Pour plus de détails notre rapport annuel peut être consulté.

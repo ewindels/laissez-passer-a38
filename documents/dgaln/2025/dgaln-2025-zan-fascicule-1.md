@@ -28,7 +28,6 @@ errata: []
 ###### Version du 01/08/2025
 
 <!-- p. 2 -->
-<!-- pied-page: 2 -->
 
 © Gety Images
 
@@ -68,7 +67,6 @@ AUTRES FASCICULES DISPONIBLES :
 
 <!-- p. 3 -->
 <!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
-<!-- pied-page: 3 -->
 
 ## EDITO
 
@@ -100,7 +98,6 @@ Ils présentent également les dispositifs d’accompagne-ment publics des colle
 
 <!-- p. 4 -->
 <!-- entete-page: PRÉAMBULE -->
-<!-- pied-page: 4 -->
 
 ## PRÉAMBULE
 
@@ -131,7 +128,6 @@ Cette trajectoire progressive est à décliner dans les documents de planificati
 
 <!-- p. 5 -->
 <!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
-<!-- pied-page: 5 -->
 
 La trajectoire de sobriété foncière doit être conciliée avec l’objectif de soutien de la construction durable, en particulier dans les territoires où l’offre de loge-ments et de surfaces économiques est insuffisante au regard de la demande. La territorialisation de la tra-jectoire dans les documents de planification et d’ur-banisme vise en effet à moduler le rythme d’artificia-lisation des sols en tenant compte des besoins et des enjeux locaux.
 
@@ -151,7 +147,6 @@ Les maires et présidents d’intercommunalités disposent également de nouveau
 
 <!-- p. 6 -->
 <!-- entete-page: PRÉAMBULE -->
-<!-- pied-page: 6 -->
 
 talisant les cœurs des petites et moyennes centralités, en recyclant les 170 000 ha de friches en France, en mobilisant les 1,1 M de logements vacants, et en révé-lant le potentiel des périphéries urbaines déqualifiées.
 
@@ -197,7 +192,6 @@ Pour accompagner les territoires à s’engager en faveur de la sobriété fonci
 
 <!-- p. 7 -->
 <!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
-<!-- pied-page: 7 -->
 
 ### POURQUOI RÉDUIRE L’ARTIFICIALISATION DES SOLS ?
 
@@ -229,7 +223,6 @@ Les distances parcourues en voiture sont 1,5 moins importantes pour les habitant
 
 <!-- p. 8 -->
 <!-- entete-page: DÉFINIR ET OBSERVER LA CONSOMMATION D’ESPACES NATURELS, AGRICOLES ET FORESTIERS ET L’ARTIFICIALISATION DES SOLS FASCICULE 1 -->
-<!-- pied-page: 8 -->
 
 ### OBJECTIF « ZÉRO ARTIFICIALISATION NETTE » :
 
@@ -255,7 +248,6 @@ Les distances parcourues en voiture sont 1,5 moins importantes pour les habitant
 
 <!-- p. 9 -->
 <!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
-<!-- pied-page: 9 -->
 
 © Arnaud Buissou
 
@@ -275,7 +267,6 @@ Les distances parcourues en voiture sont 1,5 moins importantes pour les habitant
 
 <!-- p. 10 -->
 <!-- entete-page: DÉFINIR ET OBSERVER LA CONSOMMATION D’ESPACES NATURELS, AGRICOLES ET FORESTIERS ET L’ARTIFICIALISATION DES SOLS FASCICULE 1 -->
-<!-- pied-page: 10 -->
 
 # F
 
@@ -309,7 +300,6 @@ La mesure de la consommation d’ENAF permet d’ap-précier les changements de 
 
 <!-- p. 11 -->
 <!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
-<!-- pied-page: 11 -->
 
 # Définir et mesurer la consommation des ENAF
 
@@ -349,7 +339,6 @@ Les objectifs de la loi Climat et résilience portent sur la réduction de la co
 
 <!-- p. 12 -->
 <!-- entete-page: DÉFINIR ET OBSERVER LA CONSOMMATION D’ESPACES NATURELS, AGRICOLES ET FORESTIERS ET L’ARTIFICIALISATION DES SOLS FASCICULE 1 -->
-<!-- pied-page: 12 -->
 
 Elle ne correspond pas non plus à la délimitation de l’enveloppe urbaine, qui peut comprendre des espaces urbanisés (ex. : terrains bâtis) et des ENAF (ex. : vaste parcelle boisée).
 
@@ -387,7 +376,6 @@ Ainsi la consommation d’espaces d’une ZAC dont les travaux portant sur un p�
 
 <!-- p. 13 -->
 <!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
-<!-- pied-page: 13 -->
 
 ###### Figure 2 Enclaves cultivées au sein et en limite de l'enveloppe urbaine à Saint-Lary
 
@@ -419,7 +407,6 @@ Le mitage est ici entendu comme l’implantation ou la ré-alisation de construc
 
 <!-- p. 14 -->
 <!-- entete-page: DÉFINIR ET OBSERVER LA CONSOMMATION D’ESPACES NATURELS, AGRICOLES ET FORESTIERS ET L’ARTIFICIALISATION DES SOLS FASCICULE 1 -->
-<!-- pied-page: 14 -->
 
 ###### aint-Lunaire – PLU – OAP – Avril 2022
 
@@ -427,7 +414,6 @@ Le mitage est ici entendu comme l’implantation ou la ré-alisation de construc
 
 <!-- p. 15 -->
 <!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
-<!-- pied-page: 15 -->
 
 ###### Figure 6 Vue aérienne d’un territoire présentant du mitage.
 
@@ -451,7 +437,6 @@ Dans de nombreux cas, le retour à l’état naturel demeure possible. Ce n’es
 
 <!-- p. 16 -->
 <!-- entete-page: DÉFINIR ET OBSERVER LA CONSOMMATION D’ESPACES NATURELS, AGRICOLES ET FORESTIERS ET L’ARTIFICIALISATION DES SOLS FASCICULE 1 -->
-<!-- pied-page: 16 -->
 
 L’évolution de ces franges, dans la mesure où un espace est renaturé et conduit à une contraction de l’espace ur-banisé, pourra par ailleurs être prise en compte, au titre de la déduction de la consommation rendue possible depuis la loi du 20 juillet 202318.
 
@@ -483,13 +468,11 @@ L’ensemble des espaces en eau à caractère naturel tels que les cours d’eau
 
 <!-- p. 17 -->
 <!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
-<!-- pied-page: 17 -->
 
 Figure 9  Exemple de bâtiments agricoles (serres) situés en zone agricole du PLU, en continuité de la zone urbanisée, et comptabilisés dans les fichiers fonciers comme consommés. De haut en bas : une photographie aérienne, à droite le PLU, le stock de parcelles urbanisées par les fichiers fonciers, la couverture de l’OCSGE.
 
 <!-- p. 18 -->
 <!-- entete-page: DÉFINIR ET OBSERVER LA CONSOMMATION D’ESPACES NATURELS, AGRICOLES ET FORESTIERS ET L’ARTIFICIALISATION DES SOLS FASCICULE 1 -->
-<!-- pied-page: 18 -->
 
 # Définir et observer l’artificialisation nette des sols
 
@@ -531,7 +514,6 @@ d’une surface, passant d’une surface à caractère naturel, agricole ou fore
 
 <!-- p. 19 -->
 <!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
-<!-- pied-page: 19 -->
 
 ###### L’article L.101-2-1 définit aussi l’artificialisation nette :
 
@@ -561,7 +543,6 @@ Les articles L.101-2-1 et R. 101-1 du code de l’urbanisme précisent la conven
 
 <!-- p. 20 -->
 <!-- entete-page: DÉFINIR ET OBSERVER LA CONSOMMATION D’ESPACES NATURELS, AGRICOLES ET FORESTIERS ET L’ARTIFICIALISATION DES SOLS FASCICULE 1 -->
-<!-- pied-page: 20 -->
 
 ###### Une qualification des surfaces terrestres au vu de l’occupation des sols
 
@@ -592,7 +573,6 @@ Les surfaces terrestres sont qualifiées comme artifi-cialisées ou non artifici
 
 <!-- p. 21 -->
 <!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
-<!-- pied-page: 21 -->
 
 ###### Une qualification des surfaces à l’échelle infra-parcellaire
 
@@ -626,7 +606,6 @@ La catégorie 4° de la nomenclature qualifie d’artifi-cialisées les surfaces
 
 <!-- p. 22 -->
 <!-- entete-page: DÉFINIR ET OBSERVER LA CONSOMMATION D’ESPACES NATURELS, AGRICOLES ET FORESTIERS ET L’ARTIFICIALISATION DES SOLS FASCICULE 1 -->
-<!-- pied-page: 22 -->
 
 pas accueillir une végétation arborée sont présumés avoir une fonctionnalité écologique moindre que les sols qui sont suffisamment épais pour voir se dévelop-per une végétation arbustive voire arborée. Comme le rappelle le CEREMA, « en fonction de chaque type de végétation (herbacée, arbustive, arborée), les be-soins en profondeur de sol ne sont pas les mêmes : par exemple, la profondeur du système racinaire de la pelouse est généralement inférieure à 20 cm, les ra-cines les plus profondes d’un arbre sont aux alentours d’1,20m à 1,50 m, peu de racines dépassent toutefois une profondeur d’1 m (Xie et al., 2020). ». En d’autres termes, la catégorie 4° permet de mettre en avant les espaces de « pleine terre », qui ont possiblement la capacité de remplir tout ou partie des fonctions d’un sol naturel29.
 
@@ -648,7 +627,6 @@ D’autres outils complémentaires à cette nomencla-ture permettent également 
 
 <!-- p. 23 -->
 <!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
-<!-- pied-page: 23 -->
 
 ###### Un espace aéroportuaire (en rouge, figurent les surfaces artificialisées et en vert celles non artificialisées).
 
@@ -664,7 +642,6 @@ D’autres outils complémentaires à cette nomencla-ture permettent également 
 
 <!-- p. 24 -->
 <!-- entete-page: DÉFINIR ET OBSERVER LA CONSOMMATION D’ESPACES NATURELS, AGRICOLES ET FORESTIERS ET L’ARTIFICIALISATION DES SOLS FASCICULE 1 -->
-<!-- pied-page: 24 -->
 
 # Préserver les fonctionnalités écologiques et agronomiques des sols
 
@@ -694,7 +671,6 @@ Il existe une grande diversité de sols représentée dans une carte dynamique d
 
 <!-- p. 25 -->
 <!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
-<!-- pied-page: 25 -->
 
 Cette carte nationale est complétée par des référen-tiels pédologiques régionaux ou départementaux, toujours à l’échelle 1/250000e, qui constituent une synthèse actualisable des connaissances sur la répar-tition et la nature des grands types de sols.
 
@@ -714,7 +690,6 @@ La loi Climat et résilience a créé un titre IV au Livre II du code de l’env
 
 <!-- p. 26 -->
 <!-- entete-page: DÉFINIR ET OBSERVER LA CONSOMMATION D’ESPACES NATURELS, AGRICOLES ET FORESTIERS ET L’ARTIFICIALISATION DES SOLS FASCICULE 1 -->
-<!-- pied-page: 26 -->
 
 L’articulation entre les différentes réglementations et stratégies, voire leur mise en cohérence, appelle au-jourd’hui à considérer les sols à travers une approche vo-lumique et par le prisme de leur qualité. La préservation des sols à travers leurs fonctions - telle qu’elle figure dans la loi Climat et résilience - consolide d’ailleurs la recon-naissance des sols comme un milieu en 3 Dimensions et pas seulement comme une surface en deux dimensions.
 
@@ -738,7 +713,6 @@ La définition des fonctions des sols retenue s’appuie sur plusieurs rapports 
 
 <!-- p. 27 -->
 <!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
-<!-- pied-page: 27 -->
 
 ###### de l’artificialisation des sols (« land take ») et même de leur imperméabilisation (« soil sealing »).49
 
@@ -754,7 +728,6 @@ Les fonctions agronomiques de sols mettent, quant à elles, en avant la valeur e
 
 <!-- p. 28 -->
 <!-- entete-page: DÉFINIR ET OBSERVER LA CONSOMMATION D’ESPACES NATURELS, AGRICOLES ET FORESTIERS ET L’ARTIFICIALISATION DES SOLS FASCICULE 1 -->
-<!-- pied-page: 28 -->
 
 Dans la définition qu’il donne de l’artificialisation des sols, le code de l’urbanisme écarte les atteintes non substantielles ou réversibles car le choix de certaines pratiques de gestion ou de certaines techniques d’aménagement ou de construction permettent dé-sormais d’éviter ou de réduire les atteintes aux fonc-tions d’un sol, voire de les restaurer à court terme. C’est le sens de la mention « durable ». La qualifica-tion des atteintes substantielles50, estimées durables, sans en préciser la durée, dépend de :
 
@@ -794,7 +767,6 @@ Les deux indices sont représentés par deux cartes dif-férentes, l’une pour 
 
 <!-- p. 29 -->
 <!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
-<!-- pied-page: 29 -->
 
 ###### Multifonctionnalité potentielle des sols : Le cas de Nantes Métropole
 
@@ -810,7 +782,6 @@ Un autre outil d’aide à la décision, DESTISOL, financé par l’ADEME et dé
 
 <!-- p. 30 -->
 <!-- entete-page: DÉFINIR ET OBSERVER LA CONSOMMATION D’ESPACES NATURELS, AGRICOLES ET FORESTIERS ET L’ARTIFICIALISATION DES SOLS FASCICULE 1 -->
-<!-- pied-page: 30 -->
 
 ###### opportunités) et les services qu’ils rendent dans le but d’atteindre une adéquation optimale entre potentiali-tés, couverture et usages des sols en place.
 
@@ -832,7 +803,6 @@ L’utilisateur peut ainsi comparer plusieurs scénarii et faire les choix d’a
 
 <!-- p. 31 -->
 <!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
-<!-- pied-page: 31 -->
 
 Figure 11  Exemple de mise en forme des résultats de Destisol concernant la compatibilité sol-couverture.
 
@@ -846,7 +816,6 @@ Ces indicateurs sont des outils au service d’une vision stratégique territori
 
 <!-- p. 32 -->
 <!-- entete-page: DÉFINIR ET OBSERVER LA CONSOMMATION D’ESPACES NATURELS, AGRICOLES ET FORESTIERS ET L’ARTIFICIALISATION DES SOLS FASCICULE 1 -->
-<!-- pied-page: 32 -->
 
 Mettre à disposition les données publiques et outils d’observation de la consommation d’espaces et de l’artificialisation des sols
 
@@ -868,7 +837,6 @@ et inconnu) s’ajoutent maintenant deux nouvelles destinations (ferroviaire et 
 
 <!-- p. 33 -->
 <!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
-<!-- pied-page: 33 -->
 
 ###### Figure 13 Flux de consommation d’espace (en orangé) issus des fichiers fonciers représenté à la parcelle cadastrale sur une période donnée. En grisé, le stock de consommation d’espace antérieur à une date donnée.
 
@@ -876,7 +844,6 @@ et inconnu) s’ajoutent maintenant deux nouvelles destinations (ferroviaire et 
 
 <!-- p. 34 -->
 <!-- entete-page: DÉFINIR ET OBSERVER LA CONSOMMATION D’ESPACES NATURELS, AGRICOLES ET FORESTIERS ET L’ARTIFICIALISATION DES SOLS FASCICULE 1 -->
-<!-- pied-page: 34 -->
 
 Le CEREMA produit également des millésimes de don-nées de consommation d’espace issues des « fichiers fonciers » à la maille communale. Ces derniers sont mis à disposition gratuitement sur le portail de l’arti-ficialisation des sols56, accompagnés de la méthodolo-gie du CEREMA57 pour les créer.
 
@@ -902,7 +869,6 @@ Le territoire national est en effet régulièrement cou-vert par des photographi
 
 <!-- p. 35 -->
 <!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
-<!-- pied-page: 35 -->
 
 #### La mise à disposition de données d’occupation des sols à grande échelle (OCSGE) pour suivre le rythme d’artificialisation des sols
 
@@ -922,13 +888,11 @@ Par exemple, pour un aéroport, l’occupation va distin-guer les hangars, des p
 
 <!-- p. 36 -->
 <!-- entete-page: DÉFINIR ET OBSERVER LA CONSOMMATION D’ESPACES NATURELS, AGRICOLES ET FORESTIERS ET L’ARTIFICIALISATION DES SOLS FASCICULE 1 -->
-<!-- pied-page: 36 -->
 
 ###### NOMENCLATURE EN DEUX DIMENSIONS (COUVERTURE/USAGE) DE L’OCSGE
 
 <!-- p. 37 -->
 <!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
-<!-- pied-page: 37 -->
 
 Pour la première étape de production, le processus de  production de l’OCSGE fait appel à des procédés d’intelligence artificielle (IA) de type « deep learning » pour classifier la couverture (ou occupation). Une ex-périmentation a eu lieu sur Arcachon en 2021, et un département pilote (le Gers) a été produit en 2022. Ce prototypage a permis d’optimiser la chaîne de produc-tion actuelle afin de parvenir à une automatisation la plus grande possible.
 
@@ -956,7 +920,6 @@ La production de l’OCSGE est intégralement financée par l’État, notamment
 
 <!-- p. 38 -->
 <!-- entete-page: DÉFINIR ET OBSERVER LA CONSOMMATION D’ESPACES NATURELS, AGRICOLES ET FORESTIERS ET L’ARTIFICIALISATION DES SOLS FASCICULE 1 -->
-<!-- pied-page: 38 -->
 
 ###### Ortho 2019 Zones bâties Zones imperméables
 
@@ -968,7 +931,6 @@ Lieu : AUCH - Date : 2019 Les modèles IA entraînés en amont permettent de dé
 
 <!-- p. 39 -->
 <!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
-<!-- pied-page: 39 -->
 
 ###### Surface d'eau Arboré Herbacé
 
@@ -980,7 +942,6 @@ Enrichissement et correction par des photo-interprètes. Ce premier jeu de donn�
 
 <!-- p. 40 -->
 <!-- entete-page: DÉFINIR ET OBSERVER LA CONSOMMATION D’ESPACES NATURELS, AGRICOLES ET FORESTIERS ET L’ARTIFICIALISATION DES SOLS FASCICULE 1 -->
-<!-- pied-page: 40 -->
 
 ###### De gauche à droite : vue aérienne (photographie), couche cartographie OCSGE (représentant la couverture des sols)
 
@@ -990,7 +951,6 @@ Lieu : AUCH - Date : 2019 Dans le cadre de l’Observatoire de l’artificialisa
 
 <!-- p. 41 -->
 <!-- entete-page: MISE EN ŒUVRE DE LA RÉFORME SUR L’ARTIFICIALISATION DES SOLS ZÉRO ARTIFICIALISATION NETTE -->
-<!-- pied-page: 41 -->
 
 © IGN
 

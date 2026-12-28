@@ -129,9 +129,9 @@ Les foyers très aisés se distinguent assez nettement du profil démographique 
 | Foyers propriétaires par décile de revenu et si THP non [min;3e[ THP non [3e;6e[ THP non [6e;9e[ THP non [9e;max] THP non Totaux THP | Répartition des foyers à l'IFI (%) 3,7 1,7 3,1 0,7 14,6 2,5 51,9 21,8 73,3 26,7 | Patri-moine Immobilier net (%) 18,8 0,4 23,2 0,1 31,1 0,4 22,1 3,8 95,3 4,7 | Impôts fonciers TF (%) IFI (%) TF + IFI (%) 18,0 1,8 17,1 0,1 5,2 0,4 25,1 1,4 23,7 0,0 1,2 0,1 35,8 6,7 34,1 0,1 4,5 0,4 19,6 25,7 20,0 1,3 53,4 4,4 98,5 35,7 94,8 1,5 64,3 5,2 | Poids de l'IFI dans TF+IFI (%) 0,6 84,3 0,4 75,0 1,2 72,9 7,6 72,0 2,2 73,0 | % 100 80 60 40 | Foyers très aisés Foyers THR Foyers THP 10 29 22 48 24 35 28 26 |  | Autres foyers 20 14 16 16 16 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | HVP - par |  |  |  |  | 20 24 15 17 0 15 18 1 5 0 30 ans et moins 31 - 40 ans 51 - 60 ans 61 - 70 ans |  | 17 41 - 50 ans Plus de 70 ans |  |
-<!-- /tableau -->
 
-Source : Fichier des déclarations sur les revenus 2020, DGFiP et Enquête Histoire de Vie et Patrimoine 2020 Insee
+- **Source** : Fichier des déclarations sur les revenus 2020, DGFiP et Enquête Histoire de Vie et Patrimoine 2020 Insee
+<!-- /tableau -->
 
 La comparaison de la distribution des différents impôts fonciers en fonction des déciles de revenu et de l’appartenance aux THP du foyer propriétaire, montre que l’IFI impacte de manière marquée l’imposition foncière entre les propriétaires selon leur catégorie de revenu. Ainsi la contribution à la taxe foncière des foyers sous le 3e décile de revenu est de 18 %, mais passe à 17 % une fois que l’on tient compte de l’IFI ; par contraste, pour les THP, l’IFI fait passer la contribution de 0,1 à 0,4 %. Au-dessus du 9e décile de revenu, les foyers THP et non THP sont impactés par l’IFI pour leur imposition foncière totale, les THP étant très impactés avec un triplement de leur contribution à l’imposition foncière grâce à l’IFI. Globalement quel que soit le groupe de revenu dans lequel se situe les THP, l’essentiel de leur imposition foncière est constitué de l’IFI. S’agissant des foyers à la fois THR et THP, soit 0,02 % de l’ensemble des foyers, ils perçoivent 0,9 % des revenus, possèdent 0,4 % du patrimoine immobilier, et payent 3,9% de l’IR et 1,3 % de l’impôt sur le patrimoine.
 
@@ -197,18 +197,16 @@ Le regroupement des individus en foyers fiscaux (la « cohabitation ») affecte 
 
 sociales importantes (nuptialité, phénomènes l’effet conjugué d’une baisse de la nuptialité et d’une hausse de la divortialité parmi les foyers fiscaux se fait sentir avec un peu plus d’acuité en bas de l’échelle des revenus, mais pas sur la tranche des revenus le s plus modestes [tableau 3].
 
-## Tableau 3 : La hausse relative des décohabitations entre 2003 et 2022
-
 <!-- tableau id=p005-t142 pages=5 -->
-Tableau 3 : La hausse relative des décohabitations entre 2003 et 2022
+- **Titre** : Tableau 3 : La hausse relative des décohabitations entre 2003 et 2022
 
 |  |
 | --- |
 | Différence en % de foyers % de foyers unis Différence en points des divorcés (mariés-pacsés) points 2003-2022 Les foyers répartis par décoha-quantile de revenu (1) bitations 2003 2022 2003 2022 Divorces Unions 2003-2022 (2) |
 | min-1er quartile (Qtle) 15,2 17,5 11,4 8,3 2,3 -3,1 5,4 1er Qtle - 2e Qtle 13,7 20,1 17,8 10,7 6,4 -7,0 13,4 2e Qtle - 3e Qtle 14,1 18,5 41,0 33,0 4,4 -7,9 12,4 3e Qtle-9e décile 8,6 9,8 71,4 70,6 1,2 -0,7 1,9 9e décile-centile 99,9 5,4 6,6 84,8 83,4 1,1 -1,4 2,5 THR 7,2 8,9 83,9 82,3 1,6 -1,6 3,2 Ensemble 12,6 16,2 36,7 32,0 3,6 -4,8 8,3 |
-<!-- /tableau -->
 
-Note : (1) Les différents quantiles : Q25 à Q75 les quartiles, puis le 9e décile puis le percentile 99.9%. (2) La hausse des décohabitations, différence entre les deux colonnes précédentes, reflète la tendance plus forte de foyers unis à se séparer et de la tendance plus faible de foyers célibataires à s’unir. Source : Fichier des déclarations sur les revenus 2003-2022, DGFiP.
+- **Note** : (1) Les différents quantiles : Q25 à Q75 les quartiles, puis le 9e décile puis le percentile 99.9%. (2) La hausse des décohabitations, différence entre les deux colonnes précédentes, reflète la tendance plus forte de foyers unis à se séparer et de la tendance plus faible de foyers célibataires à s’unir. Source : Fichier des déclarations sur les revenus 2003-2022, DGFiP.
+<!-- /tableau -->
 
 # Les plus aisés ont des revenus plus diversifiés que les autres foyers
 
@@ -241,13 +239,13 @@ Montant (M€) Part dans les
 revenus (%) Montant (M€) Part dans les
 
 <!-- tableau id=p006-t520 pages=6 -->
-revenus (%)
+- **Titre** : revenus (%)
 
 |  |  |
 | --- | --- |
 | traitements et salaires 14 841,3 35,5 3 504,1 pensions et retraites 1 122,8 2,7 1 896,9 bénéfices agricoles 194,8 0,5 23,9 bénéfices industriels et commerciaux 646,7 1,5 127,0 bénéfices non commerciaux 3 564,3 8,5 760,8 revenus de capitaux mobiliers 19 631,6 47,0 9 018,5 revenus fonciers 1 384,2 3,3 3 003,7 revenus accessoires 422,4 1,0 190,7 | 18,9 10,2 0,1 0,7 4,1 48,7 16,2 1,0 |
 
-Source : Fichier des déclarations sur les revenus 2022, DGFiP.
+- **Source** : Fichier des déclarations sur les revenus 2022, DGFiP.
 <!-- /tableau -->
 
 Chez les THP, les revenus d’activités indépendantes sont davantage prépondérants (11 % contre 5 % pour les THR), et les revenus fonciers sont cinq fois plus importants (16 % contre 3 %) Ce n’est pas une surprise puisque les THP ont par définition des biens immobiliers considérables : ils ont un patrimoine dix-huit fois plus élevé que les foyers qui ne sont ni THP, ni THR. Par exemple, 39 % des foyers THP possèdent au moins 3 biens immobiliers et 23 % possèdent 4 biens immobiliers ou plus10 . Remarquablement, la valeur locative11 moyenne des locaux des foyers THP est
@@ -290,10 +288,8 @@ générale des valeurs locatives cadastrales (VLC) a été effectuée en 1970. U
 
 <!-- p. 7 -->
 
-## Tableau 5 : Évolution du revenu des foyers THR et des autres foyers
-
 <!-- tableau id=p007-t081 pages=7 -->
-Tableau 5 : Évolution du revenu des foyers THR et des autres foyers
+- **Titre** : Tableau 5 : Évolution du revenu des foyers THR et des autres foyers
 
 |  |  |
 | --- | --- |
@@ -399,10 +395,8 @@ et
 
 <!-- p. 9 -->
 
-## Tableau 7 : Contributions inter-et intra-groupes à l’évolution de la concentration 2003-2022
-
 <!-- tableau id=p009-t081 pages=9 -->
-Tableau 7 : Contributions inter-et intra-groupes à l’évolution de la concentration 2003-2022
+- **Titre** : Tableau 7 : Contributions inter-et intra-groupes à l’évolution de la concentration 2003-2022
 
 |  | Intergroupe › Niveau 2022 | Intergroupe › Différence 2003-2022 | Intragroupe › Niveau 2022 | Intragroupe › Diff. x 10 3 (1) 2003-2022 | Répartition des revenus (en %) › 2003 | Répartition des revenus (en %) › 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -413,9 +407,9 @@ Tableau 7 : Contributions inter-et intra-groupes à l’évolution de la concent
 | 3e Qtle-9e décile | 0,07 | 0,002 | 0,003 | 0,03 | 23,2 | 23,0 |
 | 9e décile-centile 99,9 | 0,11 | 0,005 | 0,007 | 0,65 | 30,3 | 31,0 |
 | › THR | 0,01 | 0,005 | 0,000 | 0,01 | 2,1 | 3,1 |
-<!-- /tableau -->
 
-Lecture : En 2021, le niveau de l’indice 0,47 se décompose de façon additive en une composante intergroupe (0,447), et une composante intragroupe (0,023). (1) : La différence calculée dans cette colonne a été multipliée par 1000 pour faciliter la lecture des décimales. Source : Fichier des déclarations sur les revenus 2003 et 2022, DGFiP17
+- **Lecture** : En 2021, le niveau de l’indice 0,47 se décompose de façon additive en une composante intergroupe (0,447), et une composante intragroupe (0,023). (1) : La différence calculée dans cette colonne a été multipliée par 1000 pour faciliter la lecture des décimales. Source : Fichier des déclarations sur les revenus 2003 et 2022, DGFiP17
+<!-- /tableau -->
 
 Au final, en une vingtaine d’années, le poids du dernier décile a augmenté de 1,7 point dans l’ensemble des revenus bruts (avant fiscalité et transferts sociaux), quand celui du premier quartile a perdu 0,9 point. Mais cette progression est à relativiser, car ces évolutions ne sont pas forcément tendancielles. L’augmentation du poids du dernier décile n’a pas été linaire, et à l’intérieur de ce groupe les évolutions des THR n’ont pas toujours été parallèles à celles du 9e décile (diminué des foyers THR) ; par convention et simplicité de langage nous désignons dans la suite ces 9,9% des foyers précédant les THR en termes de revenu par « 9e décile » [encadré 1. Trois sous-périodes peuvent être distinguées sur ces vingt années en fonction de l’évolution des écarts inter-quantiles de nos groupes de références (1er quartile, 9e décile et THR). La première de 2003 à 2010 qui couvre la crise financière de 2007, puis une deuxième période de 2010 à 2013 qui inclut le passage au barème des revenus de capitaux mobiliers en 2013, et enfin la dernière sous-période de 2013 à 2022 qui inclut la crise sanitaire graphique 9. Durant la première période de 2003 à 2010, les THR ont accru leur écart continuellement avec le 1er quartile, la crise de 2007 a marqué une inflexion mais sans remettre en cause, à la fin de cette première sous-période, un accroissement de l’écart avec le premier quartile. Le dernier décile a connu une évolution plutôt opposée en forme de U sur la même période, et en 2010 son écart de revenu avec le premier quartile était identique à celui de 2003. Ce qui laisse supposer que les THR ont relativement mieux supporté la crise financière que les foyers du 9e décile qui les suivent. Durant la deuxième période de 2010 à 2013, l’évolution de l’écart des THR avec le 1er quartile semble de nouveau s’opposer à celle concernant le 9e décile. Mais c’est en grande partie dû à l’effet « barème » sur les revenus du capital qui a plus impacté les THR que les
 
@@ -569,10 +563,8 @@ Les revenus fonciers sont relativement plus importants chez les stables par rapp
 
 difficile de distinguer un profil clair du point de vue financier sur la « recette » pour rester parmi les stables. Hormis qu’assez banalement une progression du poids des revenus des capitaux mobiliers semble avoir davantage protégé du risque de basculer en résilient et en déclinant que celle du poids des revenus fonciers.
 
-## Tableau 9 : Les différences des THR dans chacun des trois grands groupes
-
 <!-- tableau id=p012-t182 pages=12 -->
-Tableau 9 : Les différences des THR dans chacun des trois grands groupes
+- **Titre** : Tableau 9 : Les différences des THR dans chacun des trois grands groupes
 
 | Stables Résilients Eléments démographiques en 2006 › Proportion des individus en union (%) 78,3 79,7 Désunions sur la période (%) (1) 10,5 14,4 - pour les THR en 2006 11,4 17,9 - pour les THR en 2006 et en 2022 10,0 12,7 Structure des revenus des THR en 2006 (%) › Traitement et salaires 46,9 42,6 Pensions et retraites 2,8 2,8 Revenus professionnels 26,1 30,0 Revenus fonciers 7,2 5,3 Revenus des capitaux mobiliers 17,0 19,4 Revenu fiscal de référence par déclarant des THR 2006-2022 | Déclinants › 68,9 27,7 34,6 12,8 › 57,8 1,0 19,5 3,7 18,1 | Stables Résilients Part en % des individus de chaque groupe résidant en : › Île-de-France 45,1 33,5 Villes-centre (%) 44,6 35,9 Villes-banlieue (%) 37,8 38,6 Communes isolées et rurales (%) 17,6 25,5 Structure des revenus en 2022 des THR de 2006 (%) › Traitement et salaires 29,3 19,3 Pensions et retraites 28,2 54,2 Revenus professionnels 11,3 1,5 Revenus fonciers 12,3 13,1 Revenus des capitaux mobiliers 19,0 11,9 Opérations des THR sur les plus-values sur la période (3) | Déclinants › 37,9 40,4 37,7 21,9 › 25,0 23,4 14,6 22,6 14,5 |
 | --- | --- | --- | --- |
@@ -580,9 +572,9 @@ Tableau 9 : Les différences des THR dans chacun des trois grands groupes
 | Niveau médian en 2006 (K€) 148,0 133,0 | 168,0 |  |  |
 | TCAM (2) de l'agrégat (%) 2,1 -5,5 | -12,5 | Nombre moyen d'opé. négatives 0,6 0,5 | 0,4 |
 | Moyenne des TCAM individuels 0,8 -5,4 | -13,0 |  |  |
-<!-- /tableau -->
 
-Notes  : (1) Pourcentage d’individus mariés ou pacsés en début de période et qui étaient célibataires, divorcés ou veufs en fin de période. (2) Taux de Croissance Annuel Moyen entre 2006 et 2022. (3) Le nombre moyen (par individu) d’opérations donnant lieu à une plus-value positive (respectivement négative). Source : Fichier des déclarations sur les revenus, DGFiP
+- **Note** : (1) Pourcentage d’individus mariés ou pacsés en début de période et qui étaient célibataires, divorcés ou veufs en fin de période. (2) Taux de Croissance Annuel Moyen entre 2006 et 2022. (3) Le nombre moyen (par individu) d’opérations donnant lieu à une plus-value positive (respectivement négative). Source : Fichier des déclarations sur les revenus, DGFiP
+<!-- /tableau -->
 
 <!-- p. 13 -->
 
@@ -617,7 +609,7 @@ La typologie des parcours fiscaux est élaborée en mobilisant des techniques de
 L’influence des caractéristiques distinguant les trois groupes (stables, résilients et déclinants) se confirme au niveau individuel, grâce à une modélisation de la probabilité d’appartenir à l’un des trois groupes pour les individus THR en 2006. Les régressions logistiques multinomiales confirment que les déterminants identifiés sont significati fs [figure A], avec un meilleur pouvoir prédictif qu’un tirage aléatoire. Un individu est bien classé par le modèle une fois sur deux alors qu’il ne le serait qu’une fois sur trois au hasard [figure B]. Ceci peut être dû à l’influence de facteurs non pris en compte, ou très spécifiques à ces individus et leur histoire propre. Ce type de modélisation est sensible à l’équilibre des individus par groupe. Les deux sous-populations les plus nombreuses (les « stables » et les « résilients ») ont donc été sous-échantillonnées à hauteur des THR « déclinants ». Cet échantillonnage aléatoire a été stratifié autour des quartiles de revenus fiscal de référence, et de la résidence en Ile-de-France ou non. Au final, le modèle est estimé sur une population de trois groupes de 5 480 chacun. Les variables retenues sont en lien avec ce qui a été observé au niveau des agrégats dans l’étude [tableau 9]. Les variables binaires (oui/non) sont : la résidence en Ile-de-France en 2006, la localisation dans une commune isolée ou rurale en 2006 et l’existence d’un processus de désunion au cours de la période. Les variables continues ont été centrées et réduites [figure A Figure A : Déterminants de la probabilité d’être « résilient » ou « déclinant » plutôt que « stable »
 
 <!-- tableau id=p015-t301 pages=15 -->
-] .
+- **Titre** : ] .
 
 | Classement par pouvoir explicatif décroissant (1) | Résilients par rapport aux stables › Coefficients | Résilients par rapport aux stables › Significa -tivité (2) |
 | --- | --- | --- |

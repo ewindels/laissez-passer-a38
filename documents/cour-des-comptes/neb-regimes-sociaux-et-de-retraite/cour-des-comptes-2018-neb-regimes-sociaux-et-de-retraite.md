@@ -239,19 +239,17 @@ En 2018, environ17 3 % du montant des crédits disponibles ont été « gelés �
 
 Malgré cette baisse de 5 points par rapport à l’année précédente, l’ensemble de la réserve des trois programmes de la mission a été levée, comme en 2016 et 2017.
 
-###### Tableau n° 1 : Mise en réserve et levée de réserve par programme
-
 <!-- tableau id=p018-t319 pages=18 -->
-Tableau n° 1 :  Mise en réserve et levée de réserve par programme
+- **Titre** : Tableau n° 1 :  Mise en réserve et levée de réserve par programme
 
 |  | Taux de mise en réserve | Montant mis en réserve en € | Levée de la réserve | Réserve résiduelle |
 | --- | --- | --- | --- | --- |
 | P195 | 3% | 41 642 625 | 14/11/2018 | 0 |
 | P197 | 2,98 % | 24 559 848 | 14/11/2018 | 0 |
 | P198 | 3% | 123 594 515 | 14/11/2018 | 0 |
-<!-- /tableau -->
 
-Source : Extraits des DRICE ministériels, CBCM MINEFI et MTES
+- **Source** : Extraits des DRICE ministériels, CBCM MINEFI et MTES
+<!-- /tableau -->
 
 Malgré la baisse du taux de mise en réserve, la Cour conteste la pertinence de cette pratique au cas d’espèce. La mise en réserve ainsi effectuée demeure purement faciale pour une mission qui couvre des dépenses non pilotables dans leur quasi intégralité. Par ailleurs, cette mise en réserve ne peut être utilisée comme un système d’amortissement en cas de difficultés d’exécution, puisque les responsables de programmes savent dès la LFI que ces crédits devront intégralement être libérés pour couvrir les dépenses des différentes caisses. C’est d’ailleurs à ce titre que les CBCM des deux ministères concernés émettent systématiquement des avis réservés sur les documents prévisionnels de gestion des programmes. Par conséquent, cette pratique, qui a un sens pour d’autres missions budgétaires, mériterait d’être revue pour cette mission.
 
@@ -306,10 +304,8 @@ Le tableau ci-après présente les autorisations de crédits en loi de finances 
 <!-- p. 23 -->
 <!-- entete-page: MISSION REGIME SOCIAUX ET DE RETRAITE 23 -->
 
-###### Tableau n° 2 : Synthèse des crédits programmés et exécutés en 2018 (en M€)
-
 <!-- tableau id=p023-t206 pages=23 -->
-Tableau n° 2 :  Synthèse des crédits programmés et exécutés en 2018 (en M€)
+- **Titre** : Tableau n° 2 :  Synthèse des crédits programmés et exécutés en 2018 (en M€)
 
 |  | P195 › AE | P195 › CP | P197 › AE | P197 › CP | P198 › AE | P198 › CP | Total Mission › AE | Total Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -321,9 +317,9 @@ Tableau n° 2 :  Synthèse des crédits programmés et exécutés en 2018 (en M�
 | Loi de finances rectificative 2018 |  |  |  |  | 115,5 | 115,5 | 115,5 | 115,5 |
 | Total des crédits consommés | 1 376,8 | 1 376,8 | 824,3 | 824,3 | 4 246,8 | 4 246,8 | 6 447,9 | 6 447,9 |
 | LFI 2019 | 1 305,1 | 1 305,1 | 815,7 | 815,7 | 4 163,5 | 4 163,5 | 6 284,3 | 6 284,3 |
-<!-- /tableau -->
 
-Source : DGTIM, DB, DAM.
+- **Source** : DGTIM, DB, DAM.
+<!-- /tableau -->
 
 #### 1.3.1 Une consommation de crédits en augmentation par rapport à 2017, en raison de dépenses exceptionnelles
 
@@ -355,10 +351,8 @@ Les principales explications de ce dépassement sont imputables au régime de la
 <!-- p. 25 -->
 <!-- entete-page: MISSION REGIME SOCIAUX ET DE RETRAITE 25 -->
 
-###### Tableau n° 3 : Crédits autorisés et exécutés par action (AE=CP, en M€)
-
 <!-- tableau id=p025-t206 pages=25 -->
-Tableau n° 3 :  Crédits autorisés et exécutés par action (AE=CP, en M€)
+- **Titre** : Tableau n° 3 :  Crédits autorisés et exécutés par action (AE=CP, en M€)
 
 |  | LFI 2018 | Exécution 2018 | Exé finale-LFI |
 | --- | --- | --- | --- |
@@ -380,19 +374,17 @@ Tableau n° 3 :  Crédits autorisés et exécutés par action (AE=CP, en M€)
 | Total | 6 332,1 | 6 447,9 | 115,8 |
 | titre 3 - dépenses de fonctionnement | 11,1 | 11,1 | 0,0 |
 | titre 6 - dépenses d'intervention | 6 321,0 | 6 436,8 | 115,8 |
-<!-- /tableau -->
 
-Note : crédits hors reports 2017 Source : DAM, DB, DGTIM
+- **Note** : crédits hors reports 2017 Source : DAM, DB, DGTIM
+<!-- /tableau -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
 Le redéploiement des crédits au sein de la mission a permis de modérer légèrement le dérapage par rapport à la LFI. Toutefois, c’est la seconde année où une ouverture en LFR est rendue nécessaire par un redéploiement insuffisant. Si on retraite les années 2017 et 2018 des éléments exceptionnels liés aux remboursements de dettes, on constate que le dérapage structurel de la mission augmente sur ces trois dernières années, confirmant l’absence de marge de manœuvre au sein de la mission pour faire face aux éléments imprévus.
 
-###### Tableau n° 4 : Dérapage structurel de la mission (CP, M€)
-
 <!-- tableau id=p026-t305 pages=26 -->
-Tableau n° 4 :  Dérapage structurel de la mission (CP, M€)
+- **Titre** : Tableau n° 4 :  Dérapage structurel de la mission (CP, M€)
 
 |  | 2016 › LFI | 2016 › Exécution | 2017 › LFI | 2017 › Exécution | 2018 › LFI | 2018 › Exécution |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -401,9 +393,9 @@ Tableau n° 4 :  Dérapage structurel de la mission (CP, M€)
 | Dette SNCF |  |  |  |  | 14,7 | 99,3 |
 | Montant net | 6 320,4 | 6 320,4 | 6 307,9 | 6 323,1 | 6 309,5 | 6 344,2 |
 | Dérapage |  | 0 |  | 15,2 |  | 34,6 |
-<!-- /tableau -->
 
-Source : Calculs Cour des comptes
+- **Source** : Calculs Cour des comptes
+<!-- /tableau -->
 
 ### 1.4 Perspectives associées à la trajectoire budgétaire
 
@@ -414,25 +406,21 @@ Les subventions apportées par l’État contribuent à financer la majeure part
 <!-- p. 27 -->
 <!-- entete-page: MISSION REGIME SOCIAUX ET DE RETRAITE 27 -->
 
-###### Tableau n° 5 : Évolution du rapport entre la subvention versée et la masse des pensions servies par la CPRP SNCF et la CRP RATP
-
 <!-- tableau id=p027-t216 pages=27 -->
-Tableau n° 5 :  Évolution du rapport entre la subvention versée et la masse des pensions servies par la CPRP SNCF et la CRP RATP
+- **Titre** : Tableau n° 5 :  Évolution du rapport entre la subvention versée et la masse des pensions servies par la CPRP SNCF et la CRP RATP
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CPRP SNCF | 61,9% | 62,8% | 62,7% | 62,3% | 62,0% | 62,0% | 61,6% | 62,1% |
 | › CRP RATP | 56,6% | 58,0% | 59,4% | 59,3% | 58,3% | 58,5% | 60,6% | 61,8% |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir RAP et exécution 2018
+- **Source** : Cour des comptes à partir RAP et exécution 2018
+<!-- /tableau -->
 
 Comme l’indique le tableau suivant, la situation est particulièrement dégradée pour les régimes en voie d’extinction, comme celui de la CANSSM, pour lequel l’État couvre 90 % des dépenses (+5 points par rapport à 2017), alors que les cotisations représentent 0,81 % des recettes totales (+0,06 point par rapport à 2017).
 
-###### Tableau n° 6 : Part de la subvention de l’État par rapport aux dépenses des principaux régimes de la mission, en M€ (2018).
-
 <!-- tableau id=p027-t448 pages=27 -->
-Tableau n° 6 :  Part de la subvention de l’État par rapport aux dépenses des principaux régimes de la mission, en M€ (2018).
+- **Titre** : Tableau n° 6 :  Part de la subvention de l’État par rapport aux dépenses des principaux régimes de la mission, en M€ (2018).
 
 |  | Dépenses de la branche vieillesse de ces régimes | Montant de la subvention de l'État | Montant des cotisations | Part des cotisations ramenée aux dépenses en % | Part de la subvention de l'État ramenée aux dépenses en % |
 | --- | --- | --- | --- | --- | --- |
@@ -441,9 +429,9 @@ Tableau n° 6 :  Part de la subvention de l’État par rapport aux dépenses de
 | CRP RATP | 1 153 | 712 | 472 | 40,9 % | 61,8 % |
 | ENIM | 1 035 | 824 | 153 | 14,8 % | 79,7 % |
 | Total | 8 803 | 6 013 | 2 643 | 30 % | 68,3 % |
-<!-- /tableau -->
 
-Note : Pour la CPRP SNCF, hors remboursement dette T1 Source : Cour des comptes à partir données direction du budget
+- **Note** : Pour la CPRP SNCF, hors remboursement dette T1 Source : Cour des comptes à partir données direction du budget
+<!-- /tableau -->
 
 À l’exception de celles versées à la CANSSM et à l’ENIM, pour lesquels l’État n’est pas juridiquement tenu d’équilibrer le solde annuel, ces subventions constituent des subventions d’équilibre.
 
@@ -495,10 +483,8 @@ Les réformes, en ressources et en dépenses, engagées depuis 2008 (cf. supra) 
 <!-- p. 31 -->
 <!-- entete-page: MISSION REGIME SOCIAUX ET DE RETRAITE 31 -->
 
-###### Tableau n° 7 : Évolution de la masse des pensions à horizon 2032 (M€ constants)
-
 <!-- tableau id=p031-t206 pages=31 -->
-Tableau n° 7 :  Évolution de la masse des pensions à horizon 2032 (M€ constants)
+- **Titre** : Tableau n° 7 :  Évolution de la masse des pensions à horizon 2032 (M€ constants)
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2020 | 2022 | 2028 | 2032 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -506,9 +492,9 @@ Tableau n° 7 :  Évolution de la masse des pensions à horizon 2032 (M€ const
 | CPRPSNCF | 5 313 | 5 289 | 5 265 | 5 254 | 5 327 | 5 242 | 5 093 | 4 631 | 4 444 |
 | CRPRATP | 1 043 | 1 059 | 1 088 | 1 124 | 1 153 | 1 205 | 1 220 | 1 275 | 1 300 |
 | ENIM | 1 083,27 | 1 069,65 | 1 054.53 | 1 043,87 | 1 035,6 | 1 006,7 | 983,2 | 890,9 | NC |
-<!-- /tableau -->
 
-Source : données DAM, DGTIM et DB.
+- **Source** : données DAM, DGTIM et DB.
+<!-- /tableau -->
 
 #### 1.4.5 Une projection à long terme affectée par l’adoption du « pacte ferroviaire » en 2018
 
@@ -564,17 +550,15 @@ Malgré la difficulté d’anticipation du nombre de professionnels souhaitant i
 <!-- p. 35 -->
 <!-- entete-page: MISSION REGIME SOCIAUX ET DE RETRAITE 35 -->
 
-###### Tableau n° 8 : Nombre de bénéficiaires du CFA depuis 2011
-
 <!-- tableau id=p035-t194 pages=35 -->
-Tableau n° 8 :  Nombre de bénéficiaires du CFA depuis 2011
+- **Titre** : Tableau n° 8 :  Nombre de bénéficiaires du CFA depuis 2011
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de nouveaux entrants | 1790 | 1118 | 2025 | 1816 | 1135 | 1844 | 2578 | 2324 |
-<!-- /tableau -->
 
-Source : DGTIM
+- **Source** : DGTIM
+<!-- /tableau -->
 
 ### 2.2 Programme 197
 
@@ -605,10 +589,8 @@ Si l’opérateur et les caisses de sécurité sociale « rattachés » à la mi
 
 Le financement du RCO par des taxes affectées fait l’objet à compter de 2019 d’une modification importante.
 
-###### Tableau n° 9 : Compte de résultat technique du RCO (prévisions 2018, M€)
-
 <!-- tableau id=p036-t496 pages=36 -->
-Tableau n° 9 :  Compte de résultat technique du RCO (prévisions 2018, M€)
+- **Titre** : Tableau n° 9 :  Compte de résultat technique du RCO (prévisions 2018, M€)
 
 |  | 2017 | 2018 |
 | --- | --- | --- |
@@ -620,9 +602,9 @@ Tableau n° 9 :  Compte de résultat technique du RCO (prévisions 2018, M€)
 | Dont mesure « dividendes » art 9 LFSS 2014 | 28,3 | 23,6 |
 | Dont dotation État36 | 55 | 55 |
 | Résultat | 0,2 | 78,2 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 [^35]: 35 Prévue à l’article 1618 septies du code général des impôts. 36 Article L732-58 du code rural et de la pêche maritime.
 
@@ -656,9 +638,9 @@ Il faut également noter que cette subvention est versée pour sa totalité pré
 | --- |
 | Tableau n° 10 :  Évolution de la subvention depuis 2011 en M€ courants (AE=CP) |
 | 880 14 860 13 840 820 12 800 11 780 760 10 740 9 720 700 8 2011 2012 2013 2014 2015 2016 2017 2018 2019 0 Subvention totale (échelle de gauche) SCSP (échelle de droite) |
-<!-- /tableau -->
 
-Source : DAM, calculs Cour des comptes
+- **Source** : DAM, calculs Cour des comptes
+<!-- /tableau -->
 
 Les recettes de l’ENIM proviennent de plusieurs sources :
 
@@ -671,10 +653,8 @@ L’ENIM bénéficie d’une triple tutelle (DAM, DB, DSS). La deuxième convent
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
 
-###### Tableau n° 11 : Dépenses de fonctionnement de l’ENIM depuis 2013, en M€ courants
-
 <!-- tableau id=p040-t206 pages=40 -->
-Tableau n° 11 :  Dépenses de fonctionnement de l’ENIM depuis 2013, en M€ courants
+- **Titre** : Tableau n° 11 :  Dépenses de fonctionnement de l’ENIM depuis 2013, en M€ courants
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | LFI 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -693,9 +673,9 @@ Tableau n° 11 :  Dépenses de fonctionnement de l’ENIM depuis 2013, en M€ c
 | Total dépenses de fonctionnement |  |  |  |  |  |  |  |
 | Objectif de la COG | 34,09 | 32,21 | 30,41 | 28,09 | 28,4 | 27,4 | 26,97 |
 | Exécution | 29,87 | 27,95 | 28,08 | 27,05 | 26,86 | 27,1 |  |
-<!-- /tableau -->
 
-Source : direction des affaires maritimes, ENIM.
+- **Source** : direction des affaires maritimes, ENIM.
+<!-- /tableau -->
 
 Plusieurs pistes d’économies sont mises en œuvre dans le cadre de la trajectoire fixée par la nouvelle COG. L’impact pour le budget de l’État ne pourra cependant rester que marginal au regard du montant de la SCSP. Sur un budget total de 1,5 Md€ (vieillesse et maladie), 97,94 % des dépenses sont des dépenses obligatoires.
 
@@ -704,10 +684,8 @@ Le plafond d’emplois de 319 ETPT fixé dans la LFI 2018 a été exécuté à h
 <!-- p. 41 -->
 <!-- entete-page: MISSION REGIME SOCIAUX ET DE RETRAITE 41 -->
 
-###### Tableau n° 12 : Évolution des emplois depuis 2014 (ETPT)
-
 <!-- tableau id=p041-t194 pages=41 -->
-Tableau n° 12 :  Évolution des emplois depuis 2014 (ETPT)
+- **Titre** : Tableau n° 12 :  Évolution des emplois depuis 2014 (ETPT)
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | Évolution 2018/2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -716,27 +694,25 @@ Tableau n° 12 :  Évolution des emplois depuis 2014 (ETPT)
 | plafond |  |  |  | 326 | 314 |  |
 | d'emplois opérateurs | 374 ETP | 352 | 344 |  |  |  |
 | Écart | -16 | 0 | 0 | -11 | -12 | -3,7 % |
-<!-- /tableau -->
 
-Source : DAM, ENIM
+- **Source** : DAM, ENIM
+<!-- /tableau -->
 
 Un programme de cessions immobilières a été initié en 2016. Seule une des deux promesses de vente signée fin 2017 a été encaissée par l’ENIM en 2018, pour un montant de 1,5 M€ (-0,4 M€ par rapport à la prévision). En tout état de cause, l’estimation des produits de cessions ne devrait pas conduire à une réduction du besoin de financement de l’ENIM : les produits des ventes soit sont prioritairement affectés aux investissements qui seraient alors autofinancés, soit serviraient à assurer le coût d’entretien du patrimoine immobilier. Ces produits font également l’objet d’une ventilation entre les branches maladie et vieillesse (la clé de répartition affecte seulement 12 % à la branche vieillesse). Au surplus, certains biens identifiés à la vente ont par leur occupation actuelle (bail emphytéotique, immeuble à vocation sociale, etc.), une valeur vénale qui pourrait se révéler faible. En 2019, les dernières ventes en cours pourraient rapporter 2,9 M€.
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
-###### Tableau n° 13 : Résultat et trésorerie de l’ENIM 2012-2018 (M€ courants)
-
 <!-- tableau id=p042-t206 pages=42 -->
-Tableau n° 13 : Résultat et trésorerie de l’ENIM 2012-2018 (M€ courants)
+- **Titre** : Tableau n° 13 : Résultat et trésorerie de l’ENIM 2012-2018 (M€ courants)
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 (p) | 2019 (BI) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Déficit de la branche vieillesse | 22,2 | 32,9 | 42 | 7 | 24 | 2,5 | 6 | 4,8 |
 | Trésorerie ENIM puis branche vieillesse (2015) | 142,3 | 182,4 | 46,1 | 41,7 | 14,9 | 4,8 | 9,6 | 0 |
-<!-- /tableau -->
 
-Note : avant 2015, la trésorerie inclut celle relative à la branche maladie (56,7 M€ en 2015). Source : ENIM.
+- **Note** : avant 2015, la trésorerie inclut celle relative à la branche maladie (56,7 M€ en 2015). Source : ENIM.
+<!-- /tableau -->
 
 Depuis 2012, l’État a ajusté sa subvention à l’ENIM en faisant appel à la trésorerie de l’opérateur pour verser ses prestations : alors que la tendance de la subvention était à la hausse, les subventions des années 2013, 2014 et 2016 ont été revues sensiblement à la baisse.
 
@@ -754,10 +730,8 @@ Bien que relevant du titre 6, les subventions accordées par cette mission couvr
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
 
-###### Tableau n° 14 : Évolution des coûts de gestion des caisses et établissement sous COG depuis 2014
-
 <!-- tableau id=p044-t206 pages=44 -->
-Tableau n° 14 :  Évolution des coûts de gestion des caisses et établissement sous COG depuis 2014
+- **Titre** : Tableau n° 14 :  Évolution des coûts de gestion des caisses et établissement sous COG depuis 2014
 
 |  |  | 2014 | 2015 | 2016 | 2017 | 201844 (p) | 201945 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -769,9 +743,9 @@ Tableau n° 14 :  Évolution des coûts de gestion des caisses et établissement
 |  | Ratio de gestion (%)33 | NC | NC | 0,81 | 0,82 | 0,90 | 0,82 |
 | CRP RATP (intégralement financé par la RATP48) | Frais de gestion (M€ courants) | 5,5 | 5,8 | 6,05 | 5,49 | 5,88 | 5,84 |
 |  | Ratio de gestion49 (%) | 0,53 | 0,55 | 0,55 | 0,49 | 0,50 | 0,48 |
-<!-- /tableau -->
 
-Note : Pour la CPRP SNCF, données actualisées par la caisse en février 2018. Source : DB, DAM, DGTIM et, pour l’année 2019, PAP 2019.
+- **Note** : Pour la CPRP SNCF, données actualisées par la caisse en février 2018. Source : DB, DAM, DGTIM et, pour l’année 2019, PAP 2019.
+<!-- /tableau -->
 
 [^44]: 44 Les données fournies ici sont les prévisions actualisées de la gestion 2018, telles que présentées début 2019 par les responsables des programmes budgétaires concernés ou, à défaut, au sein des PAP 2019. 45 Les données fournies ici sont les prévisions actualisées de la gestion 2018, telles que présentées dans le projet annuel de performances pour le PLF 2019. 46 Ce ratio ne compte pas parmi les indicateurs de performance obligatoires de la CANSSM et de l’ENIM pour la préparation du budget de l’État. Il ne fait pas non plus partie des indicateurs de gestion des COG passées avec la Caisse des dépôts et des consignations et avec l’ENIM. 47 Ce ratio rapporte le budget de gestion administrative voté par le CA de la caisse au volume des prestations servies, soit les prestations de retraite et d’invalidité. 48 Du fait de l’importance des prestations versées, la CRP RATP conclut périodiquement une COG avec l’État qui détermine notamment ses ressources de gestion. Celles-ci étant intégralement prises en charge par la RATP, elles ne relèvent cependant pas à proprement parler du budget de l’État. 49 Ce ratio rapporte le budget de gestion administrative voté par le CA de la caisse au volume des prestations servies, soit les prestations de retraite et d’invalidité.
 
@@ -1010,10 +984,8 @@ Rapport sur l’application des lois de financement de la sécurité sociale, ch
 
 58 COUR DES COMPTES
 
-#### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
-
 <!-- tableau id=p058-t220 pages=58 -->
-Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
+- **Titre** : Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
 
 | N° 2017 | Recommandation formulée au sein de la note d’exécution budgétaire 2017 | Réponse de l’administration | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- |
@@ -1025,7 +997,7 @@ Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution 
 <!-- p. 59 -->
 
 <!-- tableau id=p059-t176 pages=59 -->
-MISSION REGIME SOCIAUX ET DE RETRAITE 59
+- **Titre** : MISSION REGIME SOCIAUX ET DE RETRAITE 59
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -1076,10 +1048,8 @@ MISSION REGIME SOCIAUX ET DE RETRAITE
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
 
-#### Annexe n° 4 : Revalorisation des pensions depuis 2003
-
 <!-- tableau id=p062-t208 pages=62 -->
-Annexe n° 4 : Revalorisation des pensions depuis 2003
+- **Titre** : Annexe n° 4 : Revalorisation des pensions depuis 2003
 
 | Date | Revalorisation des pensions | Revalorisation des pensions › Taux | Année | Inflation | Inflation › Taux |
 | --- | --- | --- | --- | --- | --- |
@@ -1100,8 +1070,7 @@ Annexe n° 4 : Revalorisation des pensions depuis 2003
 | 1er octobre 2017 |  | 0,8% | 2017 |  | 1,0 % |
 | › 2018 |  | 0 % | 2018 |  | 1,8 % |
 | 1er janvier 2019 |  | 0,3% | 2019 |  | 1,4 % |
+
+- **Note** : le taux d’inflation retracé dans le tableau est le taux annuel constaté ex post
+- **Source** : Inflation : 2004-2018 : INSEE, 2019 : avis du Haut Conseil des Finances Publiques sur le PLF 2019.
 <!-- /tableau -->
-
-Note : le taux d’inflation retracé dans le tableau est le taux annuel constaté ex post
-
-Sources : Inflation :  2004-2018 : INSEE, 2019 : avis du Haut Conseil des Finances Publiques sur le PLF 2019.

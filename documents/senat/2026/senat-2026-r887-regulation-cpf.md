@@ -155,14 +155,16 @@ bénéficiaires du CPF entre 2020 et 2025
 
 (en millions d’euros et en nombre de bénéficiaires)
 
-<!-- tableau id=p009-t210 pages=9 unite="(en millions d’euros et en nombre de bénéficiaires)" -->
+<!-- tableau id=p009-t210 pages=9 -->
+- **Unité** : (en millions d’euros et en nombre de bénéficiaires)
+
 |  | 2020 | 2021 | 2022 | 2023 | 2024 | 2025* |
 | --- | --- | --- | --- | --- | --- | --- |
 | Engagé FC | 1 187 | 2 635 | 2 086 | 1 839 | 1 898 | 1 815 |
 | Nombre de bénéficiaires | 934 486 | 1 913 271 | 1 677 114 | 1 253 406 | 1 327 462 | 1 204 643 |
-<!-- /tableau -->
 
-Source : commission des finances, d’après les données de France compétences
+- **Source** : commission des finances, d’après les données de France compétences
+<!-- /tableau -->
 
 II. UNE EFFICACITÉ AMOINDRIE PAR LA FRAUDE ET UN ÉLOIGNEMENT DE L’OBJECTIF INITIAL DU CPF
 
@@ -276,8 +278,9 @@ Les mesures de régulation du CPF depuis 2024
 <!-- p. 15 -->
 <!-- entete-page: - 15 - -->
 
-<!-- tableau id=p015-t137 pages=15 unite="(en millions d’euros)" -->
-Impact budgétaire des mesures de régulation instituées depuis 2024
+<!-- tableau id=p015-t137 pages=15 -->
+- **Titre** : Impact budgétaire des mesures de régulation instituées depuis 2024
+- **Unité** : (en millions d’euros)
 
 | Mesure de régulation | Impact budgétaire › Première année | Impact budgétaire › Année pleine |
 | --- | --- | --- |
@@ -288,9 +291,9 @@ Impact budgétaire des mesures de régulation instituées depuis 2024
 | Inéligibilité ACRE | 60 | 60 |
 | Restriction d’éligibilité et plafonnement permis de conduire | 252 | 302 |
 | TOTAL |  | 949 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après les réponses au questionnaire du rapporteur spécial
+- **Source** : commission des finances du Sénat, d’après les réponses au questionnaire du rapporteur spécial
+<!-- /tableau -->
 
 Si la remise en cause frontale de ces mesures n’apparait pas souhaitable compte-tenu de la situation actuelle des finances publiques (recommandation n° 3), elles présentent toutefois quelques effets plus regrettables : par exemple, le « ticket modérateur » introduit en 2024 a réussi à réduire les recours « de confort » au CPF, il semble également avoir légèrement fait diminuer le recours des non-cadres au CPF, ce qui est regrettable. En outre, le rapporteur a été alerté sur le risque que le plafonnement des droits mobilisables, appliqué uniformément à toutes les formations inscrites au répertoire spécifique, ne favorise les formations « low cost » dont la qualité serait moindre.
 
@@ -618,13 +621,15 @@ Nombre de dossiers acceptés entre 2019 et 2025
 
 (en millions de dossiers)
 
-<!-- tableau id=p030-t137 pages=30 unite="(en millions de dossiers)" -->
+<!-- tableau id=p030-t137 pages=30 -->
+- **Unité** : (en millions de dossiers)
+
 |  | 2019-2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dossiers acceptés | 1,18 | 2,35 | 2,09 | 1,45 | 1,49 | 1,34 |
-<!-- /tableau -->
 
-Source : Caisse des dépôts et consignations
+- **Source** : Caisse des dépôts et consignations
+<!-- /tableau -->
 
 Le CPF a donc facilité l’accès à la formation et permis à des millions d’actifs de financer une formation sans passer systématiquement par l’employeur ou un intermédiaire : le nombre de dossiers cumulés atteint ainsi 9,9 millions à fin 2025.
 
@@ -647,8 +652,9 @@ La réforme de 2018 a créé France compétences comme acteur central du finance
 
 De manière plus anecdotique, les contrats à durée déterminée (CDD) donnent lieu au versement d’une contribution distincte au financement du CPF.
 
-<!-- tableau id=p031-t210 pages=31 unite="(en millions d’euros)" -->
-Ressources affectées à France compétence pour le financement du CPF
+<!-- tableau id=p031-t210 pages=31 -->
+- **Titre** : Ressources affectées à France compétence pour le financement du CPF
+- **Unité** : (en millions d’euros)
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -657,9 +663,9 @@ Ressources affectées à France compétence pour le financement du CPF
 | dont part principale TA | - | 2 739 | 3 005 | 3 484 | 3 694 | 3 808 | 3 925 |
 | CSA | 208 | 185 | 194 | - | 191 | 169 | 150 |
 | Contribution au CPF des CDD | 231 | 176 | 212 | 296 | 299 | 300 | 304 |
-<!-- /tableau -->
 
-Source : DGEFP
+- **Source** : DGEFP
+<!-- /tableau -->
 
 Le produit de ces ressources est d’environ 11 milliards d’euros en 2025, la CFP étant la principale recette (environ 6,8 milliards d’euros), devant la part principale de la taxe d’apprentissage (3,9 milliards d’euros).
 
@@ -699,32 +705,34 @@ et du nombre de bénéficiaires du CPF entre 2020 et 2025
 
 (en millions d’euros et en nombre de bénéficiaires)
 
-<!-- tableau id=p033-t150 pages=33 unite="(en millions d’euros et en nombre de bénéficiaires)" -->
+<!-- tableau id=p033-t150 pages=33 -->
+- **Unité** : (en millions d’euros et en nombre de bénéficiaires)
+
 |  | 2020 | 2021 | 2022 | 2023 | 2024 | 2025* |
 | --- | --- | --- | --- | --- | --- | --- |
 | Engagé FC | 1 187 | 2 635 | 2 086 | 1 839 | 1 898 | 1 815 |
 | Nombre de bénéficiaires | 934 486 | 1 913 271 | 1 677 114 | 1 253 406 | 1 327 462 | 1 204 643 |
+
+- **Note** : Les montants pour 2025 ne sont pas définitifs.
+- **Source** : commission des finances, d’après les données de France compétences
 <!-- /tableau -->
-
-Note : Les montants pour 2025 ne sont pas définitifs.
-
-Source : commission des finances, d’après les données de France compétences
 
 Le compte personnel de formation représente un peu moins de 15 % des dépenses de France Compétences sur les dernières années. En 2025, le CPF représente 1,97 milliards d’euros de dépenses engagées, sur un total de 13,8 milliards d’euros.
 
 Évolution des dépenses du CPF parmi les dépenses totales
 
-<!-- tableau id=p033-t616 pages=33 unite="(en millions d’euros)" -->
-de France compétences
+<!-- tableau id=p033-t616 pages=33 -->
+- **Titre** : de France compétences
+- **Unité** : (en millions d’euros)
 
 |  | 2022 | 2023 | 2024 | 2025* |
 | --- | --- | --- | --- | --- |
 | CPF | 2 086 | 1 839 | 1 898 | 1 969 |
 | Dépenses totales | 15 556 | 14 667 | 13 687 | 13 757 |
 | Part du CPF | 13% | 13% | 14% | 14% |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, données DGEFP
+- **Source** : commission des finances du Sénat, données DGEFP
+<!-- /tableau -->
 
 <!-- p. 34 -->
 <!-- entete-page: - 34 - -->
@@ -741,17 +749,17 @@ Source : Commission des finances du Sénat, données France compétences
 
 Toutefois, cette résorption n’a été possible que grâce au versement de subventions d’équilibre de l’État : « corrigé » des éléments exceptionnels – notamment ces subventions de l’État – ce déficit a atteint jusqu’à 6,1 milliards d’euros et sa résorption est plus lente.
 
-<!-- tableau id=p034-t647 pages=34 unite="(en millions d’euros)" -->
-Évolution du montant de la subvention versée à France Compétences
+<!-- tableau id=p034-t647 pages=34 -->
+- **Titre** : Évolution du montant de la subvention versée à France Compétences
+- **Unité** : (en millions d’euros)
 
 | 2021 | 2022 | 2023 | 2024 | LFI 2025* | PLF 2026* |
 | --- | --- | --- | --- | --- | --- |
 | 0 | 4 000 | 1 596 | 1 350 | 913 | 673 |
 
-* Selon les données du projet annuel de performances annexé au PLF 2026.
+- **Note** : * Selon les données du projet annuel de performances annexé au PLF 2026.
+- **Source** : commission des finances du Sénat
 <!-- /tableau -->
-
-Source : commission des finances du Sénat
 
 <!-- p. 35 -->
 <!-- entete-page: - 35 - -->
@@ -1109,19 +1117,19 @@ Le travail mené par France compétences sur la rationalisation des certificatio
 
 Nombre de certification enregistrées dans les répertoires gérés
 
-<!-- tableau id=p051-t426 pages=51 unite="(en nombre de certification et en pourcentages)" -->
-par France compétences en 2018 et en 2025
+<!-- tableau id=p051-t426 pages=51 -->
+- **Titre** : par France compétences en 2018 et en 2025
+- **Unité** : (en nombre de certification et en pourcentages)
 
 | Fiches actives | 31 déc. 2018 | 31 déc. 2025 | Évolution |
 | --- | --- | --- | --- |
 | RNCP | 7 966 | 5 074 | - 36,3 % |
 | RS | 2 178 | 1 490 | - 31,6 % |
 | TOTAL | 10 144 | 6 564 | - 35,3 % |
+
+- **Note** : répertoire national des certifications professionnelle (RNCP) et répertoire spécifique (RS).
+- **Source** : commission des finances du Sénat, d’après France compétences
 <!-- /tableau -->
-
-Note : répertoire national des certifications professionnelle (RNCP) et répertoire spécifique (RS).
-
-Source : commission des finances du Sénat, d’après France compétences
 
 b) La lutte contre la fraude au CPF souffre toutefois d’une insuffisante
 
@@ -1213,7 +1221,7 @@ Entendus par le rapporteur spécial, les représentants de la direction du budge
 Formations les plus suivies par le biais du CPF en 2025
 
 <!-- tableau id=p056-t135 pages=56 -->
-(en unités, en millions d’euros, en euros et en euros par heure)
+- **Titre** : (en unités, en millions d’euros, en euros et en euros par heure)
 
 | Intitulé | Nombre de dossiers | Montant engagé (M€) | Coût moyen (€) | Coût horaire (€/h) |
 | --- | --- | --- | --- | --- |
@@ -1237,9 +1245,9 @@ Formations les plus suivies par le biais du CPF en 2025
 | Certificat d’aptitude à conduire en sécurité (CACES) - recommandation 489 catégorie 1B : gerbeurs à conducteur porté à hauteur de levée > 1,20 m | 11 054 | 8,9 | 802 | 33,5 |
 | Communiquer en français dans les secteurs du social et du médico-social (niveau B1) | 10 526 | 20,9 | 1 990 | 66,9 |
 | Test d’aptitude à travailler en anglais - LILATE | 9 135 | 20,1 | 2 203 | 74,1 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après les données de la Caisse des dépôts et consignations
+- **Source** : commission des finances du Sénat, d’après les données de la Caisse des dépôts et consignations
+<!-- /tableau -->
 
 Le tableau ci-dessus confirme le motif de cet étonnement : de très loin, les formations les plus suivies visent à obtenir le permis de conduire, à faire un bilan de ses compétences ou à obtenir un accompagnement en VAE. Si plusieurs formations inscrites au répertoire spécifique se trouvent parmi les plus suivies (CACES, anglais, etc.), on peine à trouver une formation du RNCP avec un tel succès.
 
@@ -1253,7 +1261,7 @@ Toutefois, force est de constater que la domination du classement des formations
 Domaines des formations les plus suivies par le biais du CPF en 2025
 
 <!-- tableau id=p057-t217 pages=57 -->
-(en unités, en millions d’euros, en euros et en euros par heure)
+- **Titre** : (en unités, en millions d’euros, en euros et en euros par heure)
 
 | Intitulé | Nombre de dossiers | Montant engagé (M€) | Coût moyen (€) | Coût horaire (€/h) |
 | --- | --- | --- | --- | --- |
@@ -1277,9 +1285,9 @@ Domaines des formations les plus suivies par le biais du CPF en 2025
 | Agro-alimentaire, alimentation, cuisine | 3 460 | 7,6 | 2 190 | 7,8 |
 | Travail social | 3 265 | 9,1 | 2 796 | 7,6 |
 | Animation sportive, culturelle et de Loisirs | 3 145 | 7,4 | 2 341 | 8,0 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après les données de la Caisse des dépôts et consignations
+- **Source** : commission des finances du Sénat, d’après les données de la Caisse des dépôts et consignations
+<!-- /tableau -->
 
 Au vrai, cette intuition est validée par les données sur le nombre d’utilisateurs ayant suivi telle ou telle formation au cours d’une année. On constate, quelle que soit l’année depuis 2020, que la proportion de dossiers de formation visant une certification inscrite au RNCP est relativement stable et systématiquement minoritaire : le RNCP ne représente ainsi que 17,4 % des formations suivies en 2025.
 
@@ -1351,14 +1359,16 @@ financées par le CPF entre 2020 et 2025
 
 (en millions d’euros et en euros)
 
-<!-- tableau id=p061-t296 pages=61 unite="(en millions d’euros et en euros)" -->
+<!-- tableau id=p061-t296 pages=61 -->
+- **Unité** : (en millions d’euros et en euros)
+
 |  | 2019-2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Coût pédagogique (en M€) | 1 377 | 3 175 | 2 998 | 2 256 | 2 361 | 2 379 |
 | Prix moyen (en €) | 1 215 | 1 350 | 1 438 | 1 559 | 1 587 | 1 777 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après les données de la Caisse des dépôts et consignations
+- **Source** : commission des finances du Sénat, d’après les données de la Caisse des dépôts et consignations
+<!-- /tableau -->
 
 Cette hausse du prix moyen global observée entre 2023 et 2024 s’explique par les mesures de régulation (cf. infra) ayant participé à modifier la part relative des différents types de formation. Ces évolutions ont également eu pour effets de renforcer la part des demandeurs d’emploi dans le total des bénéficiaires, alors qu’ils choisissent généralement des formations plus longues – et donc plus coûteuses en valeur absolue – que les salariés.
 
@@ -1371,14 +1381,16 @@ et la durée moyenne des formations engagées
 
 (en euros et en euros par heure)
 
-<!-- tableau id=p062-t144 pages=62 unite="(en euros et en euros par heure)" -->
+<!-- tableau id=p062-t144 pages=62 -->
+- **Unité** : (en euros et en euros par heure)
+
 |  | RNCP | RS | Formations non-certifiantes |
 | --- | --- | --- | --- |
 | Coût moyen | 2 208 | 1 549 | 1 229 |
 | Coût moyen par heure de formation | 11,0 | 46,0 | 55,0 |
-<!-- /tableau -->
 
-Note : Coût moyen (échelle de gauche) et coût moyen par heure de formation (échelle de droite). Source : France compétences (2024)
+- **Note** : Coût moyen (échelle de gauche) et coût moyen par heure de formation (échelle de droite). Source : France compétences (2024)
+<!-- /tableau -->
 
 En 2023, le coût unitaire moyen d’une formation préparant au passage d’une certification inscrite au RNCP s’élevait à 2 208 euros et sa durée moyenne est supérieure à 250 heures. On comptait 1 549 euros et plus de 35 heures dans le cas d’une certification inscrite au répertoire spécifique. Enfin, ce coût était de 1 229 euros et environ 24 heures pour les actions éligibles au CPF au titre des exceptions législatives.
 
@@ -1404,16 +1416,18 @@ Résultat, une part très significative (44 % en 2021 et de 30,8 % en 2025) des 
 
 (en milliards d’euros)
 
-<!-- tableau id=p064-t131 pages=64 unite="(en milliards d’euros)" -->
+<!-- tableau id=p064-t131 pages=64 -->
+- **Unité** : (en milliards d’euros)
+
 |  | 2020 › Montant | 2020 › Part | 2021 › Montant | 2021 › Part | 2022 › Montant | 2022 › Part | 2023 › Montant | 2023 › Part | 2024 › Montant | 2024 › Part | 2025 › Montant | 2025 › Part |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | RS | 573 | 41,6 % | 1 256 | 39,6 % | 1 438 | 48,0 % | 950 | 42,1 % | 891 | 37,7 % | 1 035 | 43,5 % |
 | RNCP | 290 | 21,1 % | 521 | 16,4 % | 506 | 16,9 % | 633 | 28,1 % | 576 | 24,4 % | 611 | 25,7 % |
 | Autre | 514 | 37,3 % | 1 398 | 44,0 % | 1 053 | 35,1 % | 674 | 29,9 % | 894 | 37,9 % | 732 | 30,8 % |
 | Total | 1 377 |  | 3 175 |  | 2 998 |  | 2 257 |  | 2 361 |  | 2 379 |  |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après les données de la Caisse des dépôts et consignations
+- **Source** : commission des finances du Sénat, d’après les données de la Caisse des dépôts et consignations
+<!-- /tableau -->
 
 Parmi les formations non-qualifiantes, celles qui induisent le plus de dépenses publiques sont le permis de conduire (entre 13 et 20 % selon les années), les actions destinées aux créateurs et repreneurs d’entreprises (ACRE – jusqu’à 12 % en 2021) ou encore les bilans de compétences (entre 5 et 10 % du total des dépenses selon les années).
 
@@ -1453,13 +1467,15 @@ Mais le risque financier que font peser ces droits acquis sur les finances publi
 
 (en pourcentages)
 
-<!-- tableau id=p066-t517 pages=66 unite="(en pourcentages)" -->
+<!-- tableau id=p066-t517 pages=66 -->
+- **Unité** : (en pourcentages)
+
 |  | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- |
 | Taux de recours | 5,2% | 4,5% | 3,1% | 3,3% | 2,9% |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, d’après la Caisse des dépôts et consignations
+- **Source** : commission des finances du Sénat, d’après la Caisse des dépôts et consignations
+<!-- /tableau -->
 
 <!-- p. 67 -->
 <!-- entete-page: - 67 - -->
@@ -1621,8 +1637,9 @@ Le gain lié à l’inéligibilité de droit des formations « ACRE » est estim
 <!-- p. 74 -->
 <!-- entete-page: - 74 - -->
 
-<!-- tableau id=p074-t186 pages=74 unite="(en millions d’euros)" -->
-Impact budgétaire des mesures de régulation instituées depuis 2024
+<!-- tableau id=p074-t186 pages=74 -->
+- **Titre** : Impact budgétaire des mesures de régulation instituées depuis 2024
+- **Unité** : (en millions d’euros)
 
 | Mesure de régulation | Impact budgétaire › Première année | Impact budgétaire › Année pleine |
 | --- | --- | --- |
@@ -1634,11 +1651,10 @@ Impact budgétaire des mesures de régulation instituées depuis 2024
 | Inéligibilité ACRE | 60 | 60 |
 | Restriction d’éligibilité permis de conduire | 252 | 302 |
 | TOTAL |  | 949 |
+
+- **Note** : l’impact des mesures d’éligibilité et de plafonnement du permis de conduire sont difficiles à distinguer, c’est pourquoi il ne figure d’une fois.
+- **Source** : commission des finances du Sénat, d’après les réponses au questionnaire du rapporteur spécial
 <!-- /tableau -->
-
-Note : l’impact des mesures d’éligibilité et de plafonnement du permis de conduire sont difficiles à distinguer, c’est pourquoi il ne figure d’une fois.
-
-Source : commission des finances du Sénat, d’après les réponses au questionnaire du rapporteur spécial
 
 Les impacts des plafonnements de droits mobilisables s’élèvent à 342 millions d’euros en 2026 et sont estimés à 410 millions d’euros en année pleine pour les plafonds applicables au répertoire spécifique et aux bilans de compétences.
 
@@ -2116,10 +2132,8 @@ La commission a adopté les recommandations du rapporteur spécial et autorisé 
 <!-- p. 99 -->
 <!-- entete-page: - 99 - -->
 
-# TABLEAU DE MISE EN ŒUVRE ET DE SUIVI (TEMIS)
-
 <!-- tableau id=p099-t143 pages=99 -->
-TABLEAU DE MISE EN ŒUVRE ET DE SUIVI (TEMIS)
+- **Titre** : TABLEAU DE MISE EN ŒUVRE ET DE SUIVI (TEMIS)
 
 | N° de la proposition | Proposition | Acteurs concernés | Calendrier prévisionnel | Support |
 | --- | --- | --- | --- | --- |

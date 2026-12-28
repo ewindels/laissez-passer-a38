@@ -828,10 +828,8 @@ Source : compte général de l’État pour 2025
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
 
-## Annexe n° 2 : suivi des observations de la Cour
-
 <!-- tableau id=p046-t207 pages=46 -->
-Annexe n° 2 : suivi des observations de la Cour
+- **Titre** : Annexe n° 2 : suivi des observations de la Cour
 
 | Observations sur les comptes de l’État de 2025 | Premier exercice concerné | Position de l’administration |
 | --- | --- | --- |

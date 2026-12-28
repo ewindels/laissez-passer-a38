@@ -177,10 +177,9 @@ Comme la ministre de l’Europe et des affaires étrangères l’a annoncé le 2
 <!-- p. 10 -->
 <!-- entete-page: 10 Aide publique au développement Mission Présentation stratégique de la mission PLF 2023 -->
 
-##### TAXES AFFECTÉES PLAFONNÉES
-
-<!-- tableau id=p010-t150 pages=10 unite="(en millions d'euros)" -->
-TAXES AFFECTÉES PLAFONNÉES
+<!-- tableau id=p010-t150 pages=10 -->
+- **Titre** : TAXES AFFECTÉES PLAFONNÉES
+- **Unité** : (en millions d'euros)
 
 | Programme | Taxe | Plafond 2022 | Plafond 2023 |
 | --- | --- | --- | --- |
@@ -193,10 +192,8 @@ TAXES AFFECTÉES PLAFONNÉES
 
 ##### OBJECTIF 1 : Renforcer l'évaluation et la redevabilité de l'action en matière de développement
 
-##### Indicateur 1.1 : Efficience de l'aide bilatérale
-
 <!-- tableau id=p010-t386 pages=10 -->
-Indicateur 1.1 : Efficience de l'aide bilatérale
+- **Titre** : Indicateur 1.1 : Efficience de l'aide bilatérale
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -438,7 +435,7 @@ S’assurer que les crédits affectés aux fonds multilatéraux de développemen
 #### 1.1 – Part des ressources subventionnées des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
 
 <!-- tableau id=p019-t470 pages=19 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -462,7 +459,7 @@ Indicateur par institution (les chiffres fournis par les administrateurs des ban
 #### 1.2 – Part, dans le coût pour l'État des prêts mis en œuvre par l'AFD, des coûts des prêts à destination des priorités géographiques du CICID
 
 <!-- tableau id=p020-t230 pages=20 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -492,7 +489,7 @@ Aussi, le coût-État calculé pour une année donnée (à partir des montants d
 #### 1.3 – Part des ressources subventionnées des fonds multilatéraux qui sont affectées aux priorités thématiques du CICID
 
 <!-- tableau id=p020-t577 pages=20 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -522,7 +519,7 @@ Indicateur Santé par institution  : (Les données pour 2022 ne sont pas encor
 #### 1.4 – Part des prêts de l'AFD qui sont affectés aux priorités thématiques du CICID
 
 <!-- tableau id=p021-t598 pages=21 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -561,7 +558,7 @@ Trois indicateurs ont été retenus pour cet objectif :
 #### 2.1 – Effet de levier de l'activité de prêts de l'AFD
 
 <!-- tableau id=p022-t431 pages=22 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -586,7 +583,7 @@ Cet indicateur remplace l’ancien indicateur d’effet de levier et mesure l’
 #### 2.2 – Capacité des fonds multilatéraux à mener avec succès des projets compatibles avec la réalisation de leurs objectifs de développement
 
 <!-- tableau id=p023-t184 pages=23 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -615,7 +612,7 @@ Les variations à la hausse ou la baisse de ces sous-indicateurs doit être inte
 #### 2.3 – Frais de gestion du programme 110
 
 <!-- tableau id=p024-t175 pages=24 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -643,10 +640,8 @@ L’indicateur vise à évaluer le montant des frais administratifs qu’engagen
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2022 ET 2023
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p025-t263 pages=25 lignes="LFI 2022|PLF 2023" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -660,10 +655,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 680 000 000 | 8 930 000 | 3 147 965 132 | 3 836 895 132 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p025-t441 pages=25 lignes="LFI 2022|PLF 2023" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -680,10 +673,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 26 -->
 <!-- entete-page: 26 Aide économique et financière au développement Programme n° 110 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
-
 <!-- tableau id=p026-t206 pages=26 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -705,10 +696,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 | + | Prévision indicative 2025 | 3 870 714 441 |  | 2 754 611 034 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
-
 <!-- tableau id=p026-t514 pages=26 lignes="LFI 2022|PLF 2023" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -749,10 +738,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable («nc») en 2023, le montant pris en compte dans le total 2023 correspond au dernier chiffrage connu (montant 2022 ou 2021); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-##### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p027-t425 pages=27 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p027-t425 pages=27 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2021 | Chiffrage 2022 | Chiffrage 2023 |
 | --- | --- | --- | --- | --- |
@@ -767,10 +755,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p028-t258 pages=28 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -786,10 +772,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
 En 2023, la seule évolution du programme 110 est le transfert de la rémunération NATIXIS (2,5 M€ en AE = CP) au programme 134.
 
-##### TRANSFERTS EN CRÉDITS
-
 <!-- tableau id=p028-t581 pages=28 -->
-TRANSFERTS EN CRÉDITS
+- **Titre** : TRANSFERTS EN CRÉDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -805,20 +789,16 @@ TRANSFERTS EN CRÉDITS
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2022
-
 <!-- tableau id=p029-t305 pages=29 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2022
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2022
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 (RAP 2021) | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 y.c. travaux de fin de gestion postérieurs au RAP 2021 | AE (LFI + LFR + Décret d’avance) 2022 + Reports 2021 vers 2022 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance) 2022 + Reports 2021 vers 2022 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2022 |
 | --- | --- | --- | --- | --- |
 | 8 686 423 933 | 0 | 3 264 781 493 | 1 876 852 247 | 9 724 492 689 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p029-t420 pages=29 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2022 | CP 2023 › CP demandés sur AE antérieures à 2023 CP PLF CP FdC et AdP | CP 2024 › Estimation des CP 2024 sur AE antérieures à 2023 | CP 2025 › Estimation des CP 2025 sur AE antérieures à 2023 | CP au-delà de 2025 › Estimation des CP au-delà de 2025 sur AE antérieures à 2023 |
 | --- | --- | --- | --- | --- |
@@ -842,10 +822,8 @@ Compte-tenu de nombreux engagements pluriannuels du programme 110 (fonds multila
 
 #### ACTION (52,4 %)
 
-#### 01 – Aide économique et financière multilatérale
-
 <!-- tableau id=p031-t213 pages=31 -->
-01 – Aide économique et financière multilatérale
+- **Titre** : 01 – Aide économique et financière multilatérale
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -872,10 +850,8 @@ Pour soutenir plus directement certaines de ses priorités, la France cofinance 
 <!-- p. 32 -->
 <!-- entete-page: 32 Aide économique et financière au développement Programme n° 110 Justification au premier euro PLF 2023 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p032-t193 pages=32 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1160,10 +1136,8 @@ La France a annoncé en février 2021 lors de la dernière réunion de la 12e re
 
 #### ACTION (44,9 %)
 
-#### 02 – Aide économique et financière bilatérale
-
 <!-- tableau id=p042-t161 pages=42 -->
-02 – Aide économique et financière bilatérale
+- **Titre** : 02 – Aide économique et financière bilatérale
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1200,10 +1174,8 @@ Le programme 110 contribue par ailleurs à la mise en œuvre de nouvelles métho
 
 [2] Services à l’étranger de la direction générale du Trésor.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p043-t414 pages=43 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1439,10 +1411,8 @@ Le FFEM sera reconstitué en 2023 pour la période 2023 - 2026 à hauteur de 13
 
 #### ACTION (2,6 %)
 
-#### 03 – Traitement de la dette des pays pauvres
-
 <!-- tableau id=p050-t351 pages=50 -->
-03 – Traitement de la dette des pays pauvres
+- **Titre** : 03 – Traitement de la dette des pays pauvres
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1467,10 +1437,8 @@ Cette action comprend également les crédits destinés à compenser le coût, p
 <!-- p. 51 -->
 <!-- entete-page: PLF 2023 Aide économique et financière au développement Justification au premier euro Programme n° 110 51 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p051-t179 pages=51 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1568,10 +1536,8 @@ Les crédits du présent programme permettent d’honorer les engagements du pro
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2022 ET 2023
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p055-t263 pages=55 lignes="LFI 2022|PLF 2023" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -1581,10 +1547,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 150 000 000 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p055-t398 pages=55 lignes="LFI 2022|PLF 2023" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
 | --- | --- | --- | --- |
@@ -1597,10 +1561,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 56 -->
 <!-- entete-page: 56 Renforcement des fonds propres de l'Agence française de développement Programme n° 365 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
-
 <!-- tableau id=p056-t226 pages=56 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1614,10 +1576,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 | + | Prévision indicative 2025 | 100 000 000 |  | 100 000 000 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
-
 <!-- tableau id=p056-t479 pages=56 lignes="LFI 2022|PLF 2023" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1636,10 +1596,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p057-t258 pages=57 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1654,10 +1612,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2022
-
 <!-- tableau id=p058-t305 pages=58 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2022
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2022
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 (RAP 2021) |  | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 y.c. travaux de fin de gestion postérieurs au RAP 2021 | AE (LFI + LFR + Décret d’avance) 2022 + Reports 2021 vers 2022 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance) 2022 + Reports 2021 vers 2022 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -1683,10 +1639,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2022
 
 #### ACTION (100,0 %)
 
-#### 01 – Renforcement des fonds propres de l'Agence française de développement
-
 <!-- tableau id=p059-t213 pages=59 -->
-01 – Renforcement des fonds propres de l'Agence française de développement
+- **Titre** : 01 – Renforcement des fonds propres de l'Agence française de développement
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -1702,10 +1656,8 @@ L’entrée en vigueur du règlement européen CRR2 en juin 2021 a exclu les fon
 
 Cette opération est rendue possible grâce au remboursement anticipé par l’AFD de prêts RCS pour 150  M€, enregistrés en recettes du programme 853. L’opération est donc neutre pour le solde budgétaire.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p059-t575 pages=59 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1861,7 +1813,7 @@ Comme la Ministre de l’Europe et des affaires étrangères l’a annoncé le 2
 #### 1.1 – Part des crédits bilatéraux du programme et des taxes dédiés aux priorités du CICID
 
 <!-- tableau id=p067-t500 pages=67 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1959,7 +1911,7 @@ Aucune cible thématique portant sur la santé ne peut être établie pour 2024 
 #### 1.2 – Part des crédits multilatéraux du programme et des taxes dédiés aux priorités sectorielles du CICID
 
 <!-- tableau id=p069-t718 pages=69 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1990,7 +1942,7 @@ L’APD multilatérale imputée à un secteur particulier se calcule en trois é
 \3. Addition des chiffres obtenus pour chaque OM.
 
 <!-- tableau id=p070-t276 pages=70 -->
-Secteurs CAD correspondant aux indicateurs 1, 2 et 3 :
+- **Titre** : Secteurs CAD correspondant aux indicateurs 1, 2 et 3 :
 
 |  |  |
 | --- | --- |
@@ -2035,7 +1987,7 @@ Aucune cible thématique portant sur la santé ne être établie pour 2024 et 20
 #### 1.3 – Part des crédits du programme et des taxes destinés à des pays prioritaires
 
 <!-- tableau id=p071-t394 pages=71 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2107,7 +2059,7 @@ En ce sens, la DAECT œuvre à la mise en place de partenariats mettant en exerg
 #### 2.1 – Part de l'APD bilatérale française transitant par la société civile dans l'APD bilatérale française totale
 
 <!-- tableau id=p073-t318 pages=73 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2152,7 +2104,7 @@ Cette croissance passe par :
 #### 2.2 – Evolution de l'APD support transitant par les collectivités territoriales françaises
 
 <!-- tableau id=p074-t344 pages=74 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2230,7 +2182,7 @@ Enfin, une réflexion est menée sur la mise en place de nouvelles formes d’AA
 #### 2.3 – Volume de l'activité des opérateurs AFD et Expertise France en gestion déléguée par l'Union européenne
 
 <!-- tableau id=p076-t341 pages=76 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2295,7 +2247,7 @@ Le Fonds européen de développement (FED) représente environ 11 % des crédit
 #### 3.1 – Part des versements du FED sur les priorités stratégiques françaises
 
 <!-- tableau id=p078-t190 pages=78 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2378,7 +2330,7 @@ Le CICID de février 2018 appelle à un meilleur contrôle des coûts de l’aid
 #### 4.1 – Part de la rémunération sur les projets gérés par l'AFD
 
 <!-- tableau id=p080-t613 pages=80 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2437,7 +2389,7 @@ La justification des cibles est ainsi rendue compliquée du fait de l’impact m
 #### 4.2 – Frais de gestion du programme 209
 
 <!-- tableau id=p081-t710 pages=81 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2020 | 2021 | 2022 (Cible PAP 2022) | 2023 (Cible) | 2024 (Cible) | 2025 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2481,10 +2433,8 @@ En 2023, la part des versements du FED pour couvrir les frais de gestion devrait
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2022 ET 2023
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p083-t263 pages=83 lignes="LFI 2022|PLF 2023" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2500,10 +2450,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 161 428 965 | 717 133 | 3 892 665 470 | 4 054 811 568 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p083-t462 pages=83 lignes="LFI 2022|PLF 2023" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2522,10 +2470,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 84 -->
 <!-- entete-page: 84 Solidarité à l'égard des pays en développement Programme n° 209 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
-
 <!-- tableau id=p084-t226 pages=84 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2547,10 +2493,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 | + | Prévision indicative 2025 | 3 974 996 737 |  | 4 152 704 692 |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
-
 <!-- tableau id=p084-t554 pages=84-85 lignes="LFI 2022|PLF 2023" -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -2590,10 +2534,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p086-t258 pages=86 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2606,10 +2548,9 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-##### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
-<!-- tableau id=p086-t550 pages=86 unite="(en ETPT)" -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+<!-- tableau id=p086-t550 pages=86 -->
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2022 (1) | Effet des mesures de périmètre pour 2023 (2) | Effet des mesures de transfert pour 2023 (3) | Effet des corrections techniques pour 2023 (4) | Impact des schémas d’emplois pour 2023 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2022 sur 2023 | dont impact des schémas d'emplois 2023 sur 2023 | Plafond demandé pour 2023 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2651,10 +2592,9 @@ Ces effectifs supplémentaires permettront de soutenir les priorités politiques
 
 La ventilation entre les différentes priorités identifiées et, au sein de celles-ci, entre les directions et les différents postes sera fixée à l’issue de la programmation des effectifs pour 2023. La répartition par programme et catégorie est donc à ce stade indicative et pourra être ajustée, dans le strict respect du plafond d’emplois, en fonction des résultats de l’exercice de programmation des effectifs pour 2023.
 
-##### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p087-t589 pages=87 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p087-t589 pages=87 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2670,10 +2610,9 @@ La ventilation entre les différentes priorités identifiées et, au sein de cel
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-##### RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p088-t187 pages=88 unite="(en ETPT)" -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p088-t187 pages=88 -->
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2022 | PLF 2023 | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2023 | dont extension en année pleine du schéma d'emplois 2022 sur 2023 | dont impact du schéma d'emplois 2023 sur 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2683,21 +2622,21 @@ RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 1 458,00 | 1 462,00 | 0,00 | 0,00 | 0,00 | \+4,00 | 0,00 | \+4,00 |
 <!-- /tableau -->
 
-<!-- tableau id=p088-t318 pages=88 unite="(en ETP)" -->
+<!-- tableau id=p088-t318 pages=88 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois | ETP au 31/12/2023 |
 | --- | --- | --- |
 | Administration centrale | \+3,00 | 155,00 |
 | Services à l'étranger | \+2,00 | 297,00 |
 | Autres | 0,00 | 1 068,00 |
 | Total | \+5,00 | 1 520,00 |
+
+- **Note** : les personnels relevant des catégories LOLF G3 « CDD et volontaires internationaux » pouvant être affectés soit en administration centrale, soit à l’étranger, il n’est pas possible de les ventiler, en prévision, selon cet axe. Ils sont donc inscrits par défaut dans la rubrique « Autres ».
 <!-- /tableau -->
 
-N.B. : les personnels relevant des catégories LOLF G3 « CDD et volontaires internationaux » pouvant être affectés soit en administration centrale, soit à l’étranger, il n’est pas possible de les ventiler, en prévision, selon cet axe. Ils sont donc inscrits par défaut dans la rubrique « Autres ».
-
-##### RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p088-t521 pages=88 -->
-RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Action / Sous-action | ETPT |
 | --- | --- |
@@ -2731,20 +2670,16 @@ Ces 1 462 ETPT sont regroupés au sein de l’action 8 et rassemblent les pers
 
 - des quelques experts techniques mis à la disposition des institutions des pays partenaires encore rattachés au MEAE, la plupart d’entre eux relevant désormais des opérateurs.
 
-##### RECENSEMENT DU NOMBRE D'APPRENTIS
-
 <!-- tableau id=p089-t564 pages=89 -->
-RECENSEMENT DU NOMBRE D'APPRENTIS
+- **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
 
 | Nombre d’apprentis pour l’année scolaire 2022-2023 | Dépenses de titre 2 Coût total chargé (en M€) | Dépenses hors titre 2 Coût total (en M€) |
 | --- | --- | --- |
 | 5,00 | 0,07 | 0,00 |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p089-t686 pages=89-90 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2022 | PLF 2023 |
 | --- | --- | --- |
@@ -2770,10 +2705,9 @@ Le montant de la contribution employeur au compte d’affectation spéciale (CAS
 
 Le montant prévu au titre du versement de l’allocation d’aide au retour à l’emploi (ARE) s’élève à 6,7  M€ pour l’ensemble des programmes du MEAE pour un nombre prévisionnel de bénéficiaires de 220. Le montant prévu sur le programme 209 est de 3,9 M€ pour un nombre prévisionnel de 129 bénéficiaires.
 
-##### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p090-t382 pages=90 unite="(en millions d'euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p090-t382 pages=90 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |  |
 | --- | --- |
@@ -2817,10 +2751,8 @@ Le glissement vieillesse-technicité (GVT) solde est evalué à 0,89 M€. Il s
 
 À la suite de la parution du décret n° 2022-994 du 7 juillet 2022 portant majoration de la rémunération des personnels civils et militaires de l’État, des personnels des collectivités territoriales et des établissements publics d’hospitalisation et du décret n° 2022-1209 du 31 août modifiant les dispositions communes relatives à l’organisation des carrières des fonctionnaires de la catégorie B de la fonction publique, un montant de 0,55 M€ HCAS a été évalué sur le programme 209 afin de tenir compte notamment du dégel du point fonction publique et correspondant à l’extension en année pleine de cette mesure mise en application à compter du 1 er juillet 2022 et de la revalorisation des grilles indiciaires pour les agents de catégorie B.
 
-##### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p091-t394 pages=91 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2837,10 +2769,8 @@ L’impact des revalorisations salariales sur les catégories G3, y compris la v
 <!-- p. 92 -->
 <!-- entete-page: 92 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLF 2023 -->
 
-##### MESURES CATÉGORIELLES
-
 <!-- tableau id=p092-t136 pages=92 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2023 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2880,20 +2810,16 @@ La répartition par programme est indicative et pourra être amenée à évoluer
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2022
-
 <!-- tableau id=p093-t305 pages=93 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2022
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2022
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 (RAP 2021) | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 y.c. travaux de fin de gestion postérieurs au RAP 2021 | AE (LFI + LFR + Décret d’avance) 2022 + Reports 2021 vers 2022 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance) 2022 + Reports 2021 vers 2022 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2022 |
 | --- | --- | --- | --- | --- |
 | 3 071 840 284 | 0 | 3 060 584 203 | 2 896 892 763 | 3 244 963 928 |
 <!-- /tableau -->
 
-##### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p093-t420 pages=93 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2022 | CP 2023 › CP demandés sur AE antérieures à 2023 CP PLF CP FdC et AdP | CP 2024 › Estimation des CP 2024 sur AE antérieures à 2023 | CP 2025 › Estimation des CP 2025 sur AE antérieures à 2023 | CP au-delà de 2025 › Estimation des CP au-delà de 2025 sur AE antérieures à 2023 |
 | --- | --- | --- | --- | --- |
@@ -2915,10 +2841,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2022
 
 #### ACTION (53,4 %)
 
-#### 02 – Coopération bilatérale
-
 <!-- tableau id=p094-t213 pages=94 -->
-02 – Coopération bilatérale
+- **Titre** : 02 – Coopération bilatérale
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -2945,10 +2869,8 @@ Les interventions peuvent être mises en œuvre par le ministère ou par des ét
 <!-- p. 95 -->
 <!-- entete-page: PLF 2023 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 95 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p095-t156 pages=95 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3039,10 +2961,8 @@ Cette enveloppe de crédits permettra notamment :
 <!-- p. 97 -->
 <!-- entete-page: PLF 2023 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 97 -->
 
-###### Opération budgétaire « Moyens attribués aux établissements partenaires » : 77 288 434 € en AE et 71 698 434 € en CP
-
 <!-- tableau id=p097-t158 pages=97 -->
-Opération budgétaire « Moyens attribués aux établissements partenaires »      : 77 288 434 € en AE et 71 698 434 € en CP
+- **Titre** : Opération budgétaire « Moyens attribués aux établissements partenaires »      : 77 288 434 € en AE et 71 698 434 € en CP
 
 | Moyens attribués aux établissements partenaires - DÉPENSES D’INTERVENTION | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3279,10 +3199,8 @@ En complément de l’Initiative en faveur des pays pauvres très endettés (IPP
 
 Afin de redonner aux pays en développement endettés des marges de manœuvres budgétaires pour faire face à la crise du Covid-19, le G20 et le Club de Paris ont agréé le 15 avril 2020 un moratoire temporaire sur le service de la dette. Cette initiative de suspension du service de la dette (ISSD), a affecté la disponibilité des financements du dispositif C2D en 2020 ainsi qu’en 2021. Les cinq pays bénéficiaires d’un C2D actif (Cameroun, Congo, Côte d’Ivoire, Guinée et République démocratique du Congo) ont obtenu une suspension du service de leur dette entre avril 2020 et décembre 2021. Les remboursements de ces cinq pays ont donc été rééchelonnés à partir de 2022 et jusqu’en 2027. Cette situation a pu entraîner des tensions de trésorerie dans certains pays, sans pour autant affecter la bonne exécution des projets financés sur C2D.
 
-###### Prévisions des crédits budgétaires au titre des C2D par pays en 2023
-
 <!-- tableau id=p104-t562 pages=104 -->
-Prévisions des crédits budgétaires au titre des C2D par pays en 2023
+- **Titre** : Prévisions des crédits budgétaires au titre des C2D par pays en 2023
 
 | Pays | 2023 › Part AFD (P209) | 2023 › Part État |
 | --- | --- | --- |
@@ -3299,10 +3217,8 @@ Prévisions des crédits budgétaires au titre des C2D par pays en 2023
 <!-- p. 105 -->
 <!-- entete-page: PLF 2023 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 105 -->
 
-###### Opération budgétaire « Gestion et sortie de crise » : 730 000 000 € en AE = CP
-
 <!-- tableau id=p105-t144 pages=105 -->
-Opération budgétaire « Gestion et sortie de crise »      : 730 000 000 € en AE =     CP
+- **Titre** : Opération budgétaire « Gestion et sortie de crise »      : 730 000 000 € en AE =     CP
 
 | Gestion et sortie de crise - DÉPENSES D’INTERVENTION | AE | CP |
 | --- | --- | --- |
@@ -3523,10 +3439,8 @@ c) Le déploiement du potentiel de l’expertise territoriale
 
 La DAECT a ainsi mis en place une dynamique volontariste de soutien aux collectivités territoriales dans le déploiement de leurs projets internationaux et la promotion de leur expertise. Cette dynamique s’appuie sur la mobilisation et la fédération d’un grand nombre d’acteurs de la coopération décentralisée, et vise à créer les conditions favorables à l’utilisation des crédits en augmentation alloués à la DAECT dans le cadre du PLF 2023.
 
-##### Tableau récapitulatif :
-
 <!-- tableau id=p113-t224 pages=113 -->
-Tableau récapitulatif :
+- **Titre** : Tableau récapitulatif :
 
 | Sujet | Budget prévu pour 2022 (en M€) | Prévisions 2023 (en M€) |
 | --- | --- | --- |
@@ -3541,10 +3455,8 @@ Tableau récapitulatif :
 
 #### ACTION (33,4 %)
 
-#### 05 – Coopération multilatérale
-
 <!-- tableau id=p113-t414 pages=113 -->
-05 – Coopération multilatérale
+- **Titre** : 05 – Coopération multilatérale
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -3563,10 +3475,8 @@ Pour la première fois, le PLF 2023 introduit une budgétisation en AE différen
 <!-- p. 114 -->
 <!-- entete-page: 114 Solidarité à l'égard des pays en développement Programme n° 209 Justification au premier euro PLF 2023 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p114-t156 pages=114 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3577,10 +3487,8 @@ Pour la première fois, le PLF 2023 introduit une budgétisation en AE différen
 | Total | 1 353 080 208 | 825 438 830 |
 <!-- /tableau -->
 
-###### Opération budgétaire « Francophonie » : 63 500 000 € en AE et 69 199 043 € en CP
-
 <!-- tableau id=p114-t310 pages=114 -->
-Opération budgétaire « Francophonie »     : 63 500 000 € en AE et 69 199 043 € en CP
+- **Titre** : Opération budgétaire « Francophonie »     : 63 500 000 € en AE et 69 199 043 € en CP
 
 | Francophonie - DÉPENSES DE FONCTIONNEMENT | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3594,7 +3502,7 @@ Traduction d’un engagement pris par la France, la mise à disposition de la Ma
 Le bail a été conclu pour une durée ferme de dix ans, prenant effet le 1er avril 2020, pour finir le 31 mars 2030. Le loyer annuel a été fixé à 5 300 000 € hors taxes et hors charges, soit un loyer de 751 € / m². Il n’est assujetti ni à la TVA ni à la contribution annuelle sur les revenus locatifs mais est toutefois indexé sur l’Indice des loyers des activités tertiaires (ILAT), d’où la hausse des crédits chaque année. Le MEAE doit également rembourser à la SOVAFIM les primes d’assurances, la taxe foncière, la taxe sur les bureaux et tous droits ou taxes qui pourraient remplacer ultérieurement les dites taxes.
 
 <!-- tableau id=p114-t633 pages=114 -->
-La réglementation budgétaire imposant de bloquer les AE sur la période de l’engagement juridique du bail, un engagement a été conclu sur une base décennale.
+- **Titre** : La réglementation budgétaire imposant de bloquer les AE sur la période de l’engagement juridique du bail, un engagement a été conclu sur une base décennale.
 
 | Francophonie - DÉPENSES D’INTERVENTION | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3670,10 +3578,8 @@ Enfin, la hausse des crédits dédiés à la francophonie en 2023 permettra le l
 <!-- p. 117 -->
 <!-- entete-page: PLF 2023 Solidarité à l'égard des pays en développement Justification au premier euro Programme n° 209 117 -->
 
-###### Opération budgétaire « Contributions multilatérales » : 1 289 580 208 € en AE et 756 239 787 € en CP
-
 <!-- tableau id=p117-t144 pages=117 -->
-Opération budgétaire « Contributions multilatérales »      : 1 289 580 208 € en AE et 756 239 787 € en CP
+- **Titre** : Opération budgétaire « Contributions multilatérales »      : 1 289 580 208 € en AE et 756 239 787 € en CP
 
 | Contributions multilatérales - DÉPENSES D’INTERVENTION | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3807,7 +3713,7 @@ L’augmentation de 1 M€ en 2023 répond à la hausse des recrutements sur le
 ##### C) Autres contributions volontaires : 914 600 208 € en AE et 416 431 100 € en CP
 
 <!-- tableau id=p121-t360 pages=121 -->
-Les autres contributions volontaires se traduisent par des versements à des organisations internationales qui n’appartiennent pas à la sphère des Nations unies.
+- **Titre** : Les autres contributions volontaires se traduisent par des versements à des organisations internationales qui n’appartiennent pas à la sphère des Nations unies.
 
 | Éducation | AE | CP |
 | --- | --- | --- |
@@ -4152,10 +4058,8 @@ Ce soutien du MEAE se matérialise à travers un appui aux structures suivantes,
 
 #### ACTION (9,2 %)
 
-#### 07 – Coopération communautaire
-
 <!-- tableau id=p134-t188 pages=134 -->
-07 – Coopération communautaire
+- **Titre** : 07 – Coopération communautaire
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -4163,10 +4067,8 @@ Ce soutien du MEAE se matérialise à travers un appui aux structures suivantes,
 | Crédits de paiement | 0 | 374 066 490 | 374 066 490 | 0 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p134-t330 pages=134 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4218,7 +4120,7 @@ Dans le cadre de la clôture des anciens FED (8e, 9e, 10e et 11e FED), la Commis
 À partir de 2023, la décision du Conseil de l’UE du 12 juillet 20222 de réengager 600 M€ des fonds désengagés des 10e et 11e FED pour soutenir les pays partenaires les plus fragilisés par la crise alimentaire et ses conséquences économiques représentera un coût budgétaire pour la France de 135 M€ (dont 112 M€ pour le 10e FED et 23 M€ pour le 11e FED). Ces montants ne seront donc pas déduits des prochaines contributions annuelles de la France au FED. Cette décision du Conseil est en phase avec les priorités françaises dans la mesure où elle fait référence à la Mission de résilience alimentaire et agricole (FARM) et bénéficiera uniquement aux pays de la zone ACP, en particulier sur le continent africain.
 
 <!-- tableau id=p136-t545 pages=136 -->
-Du fait de la possibilité d’une déduction des fonds désengagés restants des prochaines contributions annuelles de la France au FED, les montants 2023, 2024 et 2025 sont à ce stade indicatifs.
+- **Titre** : Du fait de la possibilité d’une déduction des fonds désengagés restants des prochaines contributions annuelles de la France au FED, les montants 2023, 2024 et 2025 sont à ce stade indicatifs.
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4238,10 +4140,8 @@ Les montants indicatifs pour 2023-2025 sont issus des projections de la Commissi
 
 #### ACTION (4,0 %)
 
-#### 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement"
-
 <!-- tableau id=p137-t174 pages=137 -->
-08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement"
+- **Titre** : 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement"
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -4249,10 +4149,8 @@ Les montants indicatifs pour 2023-2025 sont issus des projections de la Commissi
 | Crédits de paiement | 161 428 965 | 0 | 161 428 965 | 0 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p137-t330 pages=137 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4268,10 +4166,8 @@ Les montants indicatifs pour 2023-2025 sont issus des projections de la Commissi
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p138-t208 pages=138 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2022 › Autorisations d’engagement | LFI 2022 › Crédits de paiement | PLF 2023 › Autorisations d’engagement | PLF 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4286,10 +4182,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p138-t494 pages=138 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -4348,10 +4242,8 @@ Ces actions de coopération et de développement ne seront pas comptabilisées e
 
 ##### PRÉSENTATION DES CRÉDITS PAR ACTION ET TITRE POUR 2022 ET 2023
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p141-t263 pages=141 lignes="LFI 2022|PLF 2023" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | FdC et AdP attendus |
 | --- | --- | --- |
@@ -4359,10 +4251,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 0 |
 <!-- /tableau -->
 
-##### CRÉDITS DE PAIEMENTS
-
 <!-- tableau id=p141-t376 pages=141 lignes="LFI 2022|PLF 2023" -->
-CRÉDITS DE PAIEMENTS
+- **Titre** : CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | FdC et AdP attendus |
 | --- | --- | --- |
@@ -4373,10 +4263,8 @@ CRÉDITS DE PAIEMENTS
 <!-- p. 142 -->
 <!-- entete-page: 142 Restitution des "biens mal acquis" Programme n° 370 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
-
 <!-- tableau id=p142-t226 pages=142 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
 |  | Autorisations d'engagement | Autorisations d'engagement | Crédits de paiement | Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4384,10 +4272,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 | Totaux |  |  |  |  |
 <!-- /tableau -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
-
 <!-- tableau id=p142-t442 pages=142 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 |  | Autorisations d'engagement | Autorisations d'engagement | Crédits de paiement | Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4402,10 +4288,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p143-t258 pages=143 -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4421,10 +4305,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES À PAYER AU 31/12/2022
-
 <!-- tableau id=p144-t305 pages=144 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2022
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2022
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 (RAP 2021) |  | Engagements sur années antérieures non couverts par des paiements au 31/12/2021 y.c. travaux de fin de gestion postérieurs au RAP 2021 | AE (LFI + LFR + Décret d’avance) 2022 + Reports 2021 vers 2022 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance) 2022 + Reports 2021 vers 2022 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -4440,10 +4322,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2022
 | Totaux |  | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
-
 <!-- tableau id=p144-t649 pages=144 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
 
 | CP 2023 demandés sur AE nouvelles en 2023 / AE 2023 | CP 2024 sur AE nouvelles en 2023 / AE 2023 | CP 2025 sur AE nouvelles en 2023 / AE 2023 | CP au-delà de 2025 sur AE nouvelles en 2023 / AE 2023 |
 | --- | --- | --- | --- |
@@ -4455,10 +4335,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2023
 
 ### Justification par action
 
-#### ACTION 01 – BMA_Coopération bilatérale
-
 <!-- tableau id=p145-t213 pages=145 -->
-ACTION 01 – BMA_Coopération bilatérale
+- **Titre** : ACTION 01 – BMA_Coopération bilatérale
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
@@ -4474,10 +4352,8 @@ Le volume des crédits de paiement sera ajusté en tenant compte du rythme antic
 
 Plusieurs organisations ou opérateurs de l’État, notamment l’Agence française de développement, se verront confier la responsabilité de mise en œuvre des projets financés par ces fonds, selon des modalités conventionnelles en cours de définition.
 
-#### ACTION 02 – BMA_Coopération multilatérale
-
 <!-- tableau id=p145-t528 pages=145 -->
-ACTION 02 – BMA_Coopération multilatérale
+- **Titre** : ACTION 02 – BMA_Coopération multilatérale
 
 |  | Titre 2 | Hors titre 2 | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |

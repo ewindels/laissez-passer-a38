@@ -171,10 +171,8 @@ Enfin, les années 2023 / 2024 ont été marquées par le déploiement de l’ou
 
 Les prévisions de dépenses de la mission Remboursements et dégrèvements en PLF (140,3 Md€) ont d’abord été relevés légèrement en LFI (+ 0,2 Md€) puis de manière plus significative en loi de finances de fin de gestion (+ 7,7 Md€). Finalement, en exécution, les dépenses (146,5 Md€) sont inférieures de 1,6 Md€ à la LFG et supérieures de plus de 6 Md€ à la LFI.
 
-###### Tableau n° 1 : prévisions et exécution des dépenses de la mission (M€)
-
 <!-- tableau id=p012-t479 pages=12 -->
-Tableau n° 1 :  prévisions et exécution des dépenses de la mission (M€)
+- **Titre** : Tableau n° 1 :  prévisions et exécution des dépenses de la mission (M€)
 
 | Programme / action | PLF | LFI | LFG | Exécution |
 | --- | --- | --- | --- | --- |
@@ -184,9 +182,9 @@ Tableau n° 1 :  prévisions et exécution des dépenses de la mission (M€)
 | Total P. 200 | 135 960 | 136 189 | 143 116 | 141 568 |
 | Total P. 201 | 4 291 | 4 291 | 5 058 | 4 955 |
 | Total mission | 140 251 | 140 480 | 148 174 | 146 523 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 L’exécution a été supérieure de 13,2 Md€ à la LFI pour 16 sous-actions et inférieure de 7,2 Md€ à la LFI pour 9 autres sous-actions. Les écarts de prévision par sous-actions sont donc
 
@@ -198,19 +196,17 @@ EN 2024, UN NIVEAU DE DÉPENSES SUPÉRIEUR AUX PRÉVISIONS INITIALES
 
 importants mêmes s’ils se compensent en partie quand les montants par sous-actions sont agrégés au niveau de la mission. Ils devraient amener l’administration à s’interroger sur ces méthodes de prévisions car elles ne permettent de prévoir ni les sens des écarts (en plus ou en moins) ni les montants (ils varient en valeur absolue entre 6 624 M€ et 16 M€).
 
-###### Tableau n° 2 : écarts entre LFI et exécution (M€)
-
 <!-- tableau id=p013-t213 pages=13 -->
-Tableau n° 2 :  écarts entre LFI et exécution (M€)
+- **Titre** : Tableau n° 2 :  écarts entre LFI et exécution (M€)
 
 | Ecart | Exécution 2024 › / › LFI |
 | --- | --- |
 | Positif | 13 241 |
 | Négatif | -7 198 |
 | Total | 6 043 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ### II - Des écarts à la prévision qui affectent surtout les remboursements de dégrèvements d’impôts d’État
 
@@ -229,10 +225,8 @@ En ce qui concerne, les remboursements d’impôts sur le revenu, leur montant a
 
 ###### Tableau n° 3 : prévisions et exécution des dépenses de l’action « mécanique de l’impôt »
 
-###### du programme 200 (M€)
-
 <!-- tableau id=p014-t240 pages=14 -->
-du programme 200 (M€)
+- **Titre** : du programme 200 (M€)
 
 | Sous- action | Intitulé | PLF | LFI | LFG | Exécution |
 | --- | --- | --- | --- | --- | --- |
@@ -241,18 +235,16 @@ du programme 200 (M€)
 | 11-05 | Impôt sur le revenu | 11 610 | 11 949 | 13 400 | 13 527 |
 |  | Autres | 700 | 700 | 1 200 | 1 199 |
 | 200-11 | Total | 103 019 | 103 358 | 108 700 | 107 982 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Au cours de l’année, les révisions sur l’action politiques publiques ont été modérées (+ 0,3 Md€ entre la LFI et la LFG). Les dépenses ont été conformes aux prévisions (l’exécution est inférieure de 0,2 Md€ à la LFG et supérieure de de 0,1 Md€ à la LFI).
 
 ###### Tableau n° 4 : prévisions et exécution des dépenses de l’action « politiques publiques »
 
-###### du programme 200 (M€)
-
 <!-- tableau id=p014-t496 pages=14 -->
-du programme 200 (M€)
+- **Titre** : du programme 200 (M€)
 
 | Sous-action | Intitulé | PLF | LFI | LFG | Exécution |
 | --- | --- | --- | --- | --- | --- |
@@ -263,9 +255,9 @@ du programme 200 (M€)
 | 12-09 | Taxe intérieure sur la consommation finale d’électricité (TICFE) | 100 | 100 | 100 | 78 |
 |  | Autres | 1 903 | 1 903 | 1 400 | 1 331 |
 | 200-12 | Total | 17 914 | 17 804 | 18 100 | 17 935 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 <!-- p. 15 -->
 
@@ -275,10 +267,8 @@ EN 2024, UN NIVEAU DE DÉPENSES SUPÉRIEUR AUX PRÉVISIONS INITIALES
 
 Les révisions entre la LFI et la LFG sur l’action gestion des produits de l’État s’élèvent à 1,3 Md€, avec des sens différents selon les sous-actions. L’exécution est inférieure de 0,6 Md€ à la LFG et supérieure de 0,6 Md€ à la LFI.
 
-###### Tableau n° 5 : explications des écarts entre la LFI et la LFG et entre la LFG et l’exécution (Md€)
-
 <!-- tableau id=p015-t212 pages=15 -->
-Tableau n° 5 : explications des écarts entre la LFI et la LFG et entre la LFG et l’exécution (Md€)
+- **Titre** : Tableau n° 5 : explications des écarts entre la LFI et la LFG et entre la LFG et l’exécution (Md€)
 
 | Sous-action | Intitulé | Ecart entre la LFI et la LFG | Explication | Ecart entre l'exécution et la LFG | Explication |
 | --- | --- | --- | --- | --- | --- |
@@ -291,14 +281,12 @@ Tableau n° 5 : explications des écarts entre la LFI et la LFG et entre la LFG 
 | › | Autres | 1,3 | Annulation de fonds de concours et report de 2023 à |  | Réalisation d’opérations exceptionnelles, non-exécution de |
 | + |  |  | 2024 de l’admission en non-valeur d’une créance sur une entreprise en liquidation | - 0,6 | l’ANV reportée en 2024, croissance des autres montants d'admissions en non-valeur |
 | 200-13 | Total | 1,3 |  | - 0,7 |  |
+
+- **Source** : DGFiP
 <!-- /tableau -->
 
-Source : DGFiP
-
-###### Tableau n° 6 : prévisions et exécution des dépenses de l’action « gestion des produits de l’État » du programme 200 (M€)
-
 <!-- tableau id=p015-t609 pages=15-16 -->
-Tableau n° 6 :  prévisions et exécution des dépenses de l’action « gestion des produits de l’État » du programme 200 (M€)
+- **Titre** : Tableau n° 6 :  prévisions et exécution des dépenses de l’action « gestion des produits de l’État » du programme 200 (M€)
 
 | Sous-action | Intitulé | PLF | LFI | LFG | Exécution |
 | --- | --- | --- | --- | --- | --- |
@@ -328,10 +316,8 @@ EN 2024, UN NIVEAU DE DÉPENSES SUPÉRIEUR AUX PRÉVISIONS INITIALES
 
 17
 
-###### Tableau n° 7 : prévisions et exécution des dépenses du programme 201 – Remboursements et dégrèvements d’impôts locaux (M€)
-
 <!-- tableau id=p017-t152 pages=17 -->
-Tableau n° 7 :  prévisions et exécution des dépenses du programme 201 – Remboursements et dégrèvements d’impôts locaux (M€)
+- **Titre** : Tableau n° 7 :  prévisions et exécution des dépenses du programme 201 – Remboursements et dégrèvements d’impôts locaux (M€)
 
 | Action | Intitulé | PLF | LFI | LFG | Exécution |
 | --- | --- | --- | --- | --- | --- |
@@ -340,9 +326,9 @@ Tableau n° 7 :  prévisions et exécution des dépenses du programme 201 – Re
 | 201-03 | Taxe d'habitation | 311 | 311 | 1 158 | 1 255 |
 | 201-04 | Admission en non-valeur d'impôts locaux | 443 | 443 | 467 | 489 |
 | 201 | Total | 4 291 | 4 291 | 5 058 | 4 955 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 <!-- p. 19 -->
 
@@ -354,47 +340,41 @@ Source : DGFiP
 
 Après une croissance modérée entre 2021 et 2022 (+ 1,8 %), les remboursements et dégrèvements ont augmenté de 9,7 Md€ entre 2022 et 2023 (+ 7,3 %) et de 4,1 Md€ entre 2023 et 2024 (+ 2,9 %). Cette hausse est le fait des remboursements et dégrèvements d’impôts d’État (+ 4,2 Md€ soit + 3,1 %) sous l’effet de la croissance des restitutions d’excédents d’IR et des remboursements de crédits de TVA. Quant aux remboursements et dégrèvements d’impôts locaux, ils diminuent globalement (- 0,2 Md€ soit - 3,3 %).
 
-###### Tableau n° 8 : dépenses de la mission « Remboursements et dégrèvements » (M€)
-
 <!-- tableau id=p019-t439 pages=19 -->
-Tableau n° 8 :  dépenses de la mission « Remboursements et dégrèvements » (M€)
+- **Titre** : Tableau n° 8 :  dépenses de la mission « Remboursements et dégrèvements » (M€)
 
 | Programme | Exécution 2023 | Exécution 2024 | Évolution 2023 - 2024 › en M€ | Évolution 2023 - 2024 › en % |
 | --- | --- | --- | --- | --- |
 | P. 200 | 137 322 | 141 568 | 4 246 | 3,1% |
 | P. 201 | 5 124 | 4 955 | -169 | -3,3% |
 | Mission | 142 446 | 146 523 | 4 077 | 2,9% |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 L’exécution 2024 a été supérieure de 6,8 Md€ à l’exécution 2023 pour 18 sous-actions et inférieure de 2,7 Md€ à l’exécution 2023 pour 7 autres sous-actions, ce qui amène à s’interroger sur les méthodes de prévisions déployées par l’administration fiscale.
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
 
-###### Tableau n° 9 : écarts entre l’exécution 2024 et 2023 par sous-actions (M€)
-
 <!-- tableau id=p020-t138 pages=20 -->
-Tableau n° 9 :  écarts entre l’exécution 2024 et 2023 par sous-actions (M€)
+- **Titre** : Tableau n° 9 :  écarts entre l’exécution 2024 et 2023 par sous-actions (M€)
 
 | Écart | Exécution 2024 › / › Exécution 2023 |
 | --- | --- |
 | Positif | 6 830 |
 | Négatif | -2 753 |
 | Total | 4 077 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ### I - Une croissance de 4,3 Md€ des remboursements et dégrèvements d’impôts d’État entre 2023 et 2024
 
 La hausse des remboursements et dégrèvements d’impôts d’État entre 2023 et 2024 (+ 4,3 Md€) s’explique par celle de l’action mécanique de l’impôt (+ 2,8 Md€) et de l’action gestion des produits de l’État (+ 1,7 Md€), non compensée par la baisse des dépenses des actions politiques publiques (- 0,2 Md€).
 
-###### Tableau n° 10 : dépenses du programme 200- Remboursements et dégrèvements d’impôts d’État (en Md€)
-
 <!-- tableau id=p020-t440 pages=20 -->
-Tableau n° 10 :  dépenses du programme 200- Remboursements et dégrèvements d’impôts d’État (en Md€)
+- **Titre** : Tableau n° 10 :  dépenses du programme 200- Remboursements et dégrèvements d’impôts d’État (en Md€)
 
 | Action | Intitulé | Exécution 2023 | Exécution 2024 | Évolution 2023 - 2024 | Évolution 2023 - 2024 › en M€ | Évolution 2023 - 2024 › en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -402,9 +382,9 @@ Tableau n° 10 :  dépenses du programme 200- Remboursements et dégrèvements d
 | 200-12 | Politiques publiques | 18 126 | 17 935 |  | -191 | -1% |
 | 200-13 | Gestion des produits de l'Etat | 13 995 | 15 651 |  | 1 656 | 12% |
 | Total | Impôts d'Etat | 137 322 | 141 568 |  | 4 246 | 3% |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 #### A - Des dépenses liées à la mécanique de l’impôt en hausse en 2024
 
@@ -432,10 +412,8 @@ Compte tenu des montants en jeu (les RCTVA représentent plus de la moitié des 
 
 Concernant les remboursements d’impôt sur le revenu, leur hausse de 1,1 Md€ entre 2023 et 2024 s’explique essentiellement par le faible dynamisme des revenus depuis 2022.
 
-###### Tableau n° 11 : dépenses de l’action « mécanique de l’impôt » du programme 200
-
 <!-- tableau id=p021-t601 pages=21 -->
-Tableau n° 11 :  dépenses de l’action « mécanique de l’impôt » du programme 200
+- **Titre** : Tableau n° 11 :  dépenses de l’action « mécanique de l’impôt » du programme 200
 
 | Sous-action | Intitulé | Exécution › 2023 | Exécution 2024 | évolution 2023-2024 › en M€ | évolution 2023-2024 › en % |
 | --- | --- | --- | --- | --- | --- |
@@ -444,9 +422,9 @@ Tableau n° 11 :  dépenses de l’action « mécanique de l’impôt » du prog
 | 11-05 | IR | 12 423 | 13 527 | 1 104 | 9% |
 |  | Autres | 883 | 1 199 | 316 | 36% |
 | 200-11 | Total | 105 201 | 107 982 | 2 781 | 3% |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
@@ -457,19 +435,17 @@ Les remboursements de l’action politiques publiques ont diminué de 0,2 Md€ 
 
 Les restitutions de crédits d’impôt sur les sociétés diminuent (- 0,6 Md€), principalement en raison de l’extinction progressive du crédit d’impôt compétitivité emploi (CICE) suite à sa suppression en 2019 (- 1 Md€), partiellement compensée par une hausse des restitutions de crédit d’impôt recherche (+ 0,1 Md€), de crédit d’impôt pour investissement en Corse (+ 0,1 Md€) et de crédit d'impôt en faveur du logement social outre-mer (+ 0,1 Md€).
 
-###### Tableau n° 12 : principaux crédits d’impôt à l’IS (en Md€)
-
 <!-- tableau id=p022-t289 pages=22 -->
-Tableau n° 12 :  principaux crédits d’impôt à l’IS (en Md€)
+- **Titre** : Tableau n° 12 :  principaux crédits d’impôt à l’IS (en Md€)
 
 |  | 2023 › Part imputée | 2023 › Part restituée | 2024 › Part imputée | 2024 › Part restituée |
 | --- | --- | --- | --- | --- |
 | Crédit impôt recherche | 4,8 | 3,3 | 4,9 | 3,1 |
 | CICE | 1,1 | 0 | 0,1 | 0 |
 | Crédit d’impôt Outre-Mer productif | 0,2 | 0,1 | 0,2 | 0,1 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 La mise en place du bouclier tarifaire sur la TICFE a eu, à compter de 2022, deux effets de sens opposé sur les dépenses comptabilisées sur la sous-action 200-12-09 :
 
@@ -477,10 +453,8 @@ La mise en place du bouclier tarifaire sur la TICFE a eu, à compter de 2022, de
 
 - une hausse des dépenses en raison de la mise à jour progressive des tarifs dans les échéanciers de certains consommateurs. La mise en place du bouclier tarifaire sur la TICFE a diminué les tarifs à partir de février 2022. Cependant, les fournisseurs d’électricité n’ont pu appliquer cette baisse de prix que lors de la régularisation à l’échéance des contrats de leurs clients soumis à un échéancier fixe. Les fournisseurs d’électricité ont ainsi collecté, et reversé à l’Etat, un surplus de TICFE pendant cette période. Ce trop-versé a pu être ensuite régularisé par les fournisseurs de deux manières : d’abord, en imputant ces montants à régulariser sur la TICFE due, puis en demandant le remboursement d’un éventuel reliquat. Les montants restitués dans le cadre du bouclier tarifaire se sont élevés à 0,47 Md€ en 2023 et 78 M€ en 2024.
 
-###### Tableau n° 13 : dépenses de l’action « politiques publiques » du programme 200
-
 <!-- tableau id=p022-t671 pages=22 -->
-Tableau n° 13 :  dépenses de l’action « politiques publiques » du programme 200
+- **Titre** : Tableau n° 13 :  dépenses de l’action « politiques publiques » du programme 200
 
 | Sous-action | Intitulé | Exécution › 2023 | Exécution › 2024 | évolution 2023-2024 › en M€ | évolution 2023-2024 › en % |
 | --- | --- | --- | --- | --- | --- |
@@ -502,9 +476,9 @@ DES DÉPENSES QUI AUGMENTENT EN 2024 PAR RAPPORT À 2023
 | 12-09 | TICFE | 474 | 78 | -396 | -84% |
 |  | Autres | 881 | 1 331 | 450 | 51% |
 | 200-12 | Total | 18 126 | 17 935 | -191 | -1% |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 La Cour a recommandé d’enrichir le tome II des Voies et moyens annexé au PLF d’informations issues du Compte général de l’État (CGE) présentant l’ensemble des engagements financiers liés à ces dispositifs.
 
@@ -523,10 +497,8 @@ Après une baisse importante en 2022, conséquence du contrecoup de l’octroi e
 
 ###### Tableau n° 14 : dépenses de l’action « gestion des produits de l’État »
 
-###### du programme 200
-
 <!-- tableau id=p024-t152 pages=24 -->
-du programme 200
+- **Titre** : du programme 200
 
 | Sous-action | Intitulé | Exécution 2023 | Exécution 2024 | évolution 2023-2024 › en Md€ | évolution 2023-2024 › en % |
 | --- | --- | --- | --- | --- | --- |
@@ -537,9 +509,9 @@ du programme 200
 | 13-05 | ENR | 654 | 993 | 339 | 52% |
 |  | Autres | 4 360 | 4 065 | -295 | -1 |
 | 200-13 | Total | 13 995 | 15 651 | 1 656 | 12% |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Parmi les nombreux contentieux de série traités par l’administration, trois sont particulièrement significatifs :
 
@@ -575,10 +547,8 @@ Concernant les règlements d’ensemble, ils ne sont identifiés dans le systèm
 
 Les remboursements et dégrèvements d’impôts locaux ont atteint 5 Md€ en 2024, en diminution de 0,2 Md€ par rapport à 2023 (- 3,3 %).
 
-###### Tableau n° 15 : dépenses du programme 201 - Remboursements et dégrèvements d’impôts locaux
-
 <!-- tableau id=p025-t608 pages=25-26 -->
-Tableau n° 15 :  dépenses du programme 201 - Remboursements et dégrèvements d’impôts locaux
+- **Titre** : Tableau n° 15 :  dépenses du programme 201 - Remboursements et dégrèvements d’impôts locaux
 
 | Action | Intitulé | Exécution 2023 (CP) | Exécution 2024 | Évolution 2023-2024 › en Md€ | Évolution 2023-2024 › en % |
 | --- | --- | --- | --- | --- | --- |
@@ -598,19 +568,17 @@ La diminution des dépenses du programme s’explique, à la sous-actions 201-01
 
 Cette baisse est compensée, à l’action 201-03, par la progression des dégrèvements de taxe d’habitation sur les résidences secondaires et sur les logements vacants. Ces dégrèvements représentaient 0,69 Md€ en 2023 ; ils ont atteint 1,25 Md€ en 2024. Ces dégrèvements constituaient 19 % des recettes budgétaires de taxe d’habitation sur les résidences secondaires et sur les logements vacants en 2023. Ils représentent 28 % des recettes en 2024.
 
-###### Tableau n° 16 : . dégrèvements et recettes de taxe d’habitation (Md€)
-
 <!-- tableau id=p026-t399 pages=26 -->
-Tableau n° 16 : . dégrèvements et recettes de taxe d’habitation (Md€)
+- **Titre** : Tableau n° 16 : . dégrèvements et recettes de taxe d’habitation (Md€)
 
 | Intitulé | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- |
 | Recettes taxe d’habitation | 8,9 | 6,2 | 3,6 | 4,6 |
 | Dégrèvements | 0,8 | 0,7 | 0,7 | 1,3 |
 | % | 9 % | 11 % | 19 % | 28 % |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 La DGFiP a été amenée à taxer à tort un nombre important de locataires dans les grands centres urbains, en raison notamment de déménagements récents non déclarés par les bailleurs ou par les locataires eux-mêmes, ce qui a conduit à un nombre élevé de déclarations contentieuses. La DGFiP a élaboré un plan d’action pluriannuel afin de réduire à terme le volume de ces dégrèvements visant à limiter les défaillances déclaratives pour améliorer la qualité des bases et de la taxation. Elle a amélioré le dispositif de déclaration par fichiers pour les grands comptes (ceux possédant plus de 200 biens), mis en œuvre des actions renforcées de communication envers l’ensemble des propriétaires pour rappeler l’objet et les modalités de mise en œuvre de l’obligation déclarative, et créé un formulaire papier pour les usagers éloignés du numérique.
 
@@ -667,10 +635,8 @@ Lorsqu’on limite l’analyse aux remboursements et dégrèvements d’impôts 
 
 Si l’analyse est centrée sur les seules actions 200-11 et 200-12, les ratios sont, en 2024, les suivants.
 
-###### Tableau n° 17 : part des actions 200-11 et 200-12 dans les RFB et le PIB (en Md€)
-
 <!-- tableau id=p030-t219 pages=30 -->
-Tableau n° 17 :  part des actions 200-11 et 200-12 dans les RFB et le PIB (en Md€)
+- **Titre** : Tableau n° 17 :  part des actions 200-11 et 200-12 dans les RFB et le PIB (en Md€)
 
 |  | 2024 |
 | --- | --- |
@@ -679,9 +645,9 @@ Tableau n° 17 :  part des actions 200-11 et 200-12 dans les RFB et le PIB (en M
 | Part des deux actions dans le PIB | 4,30 % |
 | RFB | 467,2 |
 | Part des deux actions dans les RFB | 26,95 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Plusieurs raisons expliquent le fort dynamisme de la mission jusqu’en 2020 : création du CICE conduisant à une hausse sensible des restitutions d’IS à partir de 2014, plus que compensé par la disparition de la prime pour l’emploi ; mise en place du prélèvement à la source de l’impôt sur le revenu : le nouveau système permet d’encaisser dès l’année de perception des revenus une part importante de l’IR11 mais conduit en contrepartie à des remboursements accrus au moment du solde l’année d’après ; émergence de contentieux de série (précompte, OPCVM, taxe à 3 % sur les dividendes) ; dégrèvement de taxe d’habitation.
 
@@ -705,19 +671,17 @@ Cependant la Cour relève que certains des mécanismes de gestin de l’impôt o
 
 La hausse continue des dépenses de remboursements et dégrèvements devrait également conduire à s’interroger sur les méthodes de prévision comme le montre le tableau suivant (l’exécution est systémiquement supérieure à la prévision) :
 
-###### Tableau n° 18 : écarts entre la LFI et l’exécution (en Md€)
-
 <!-- tableau id=p031-t363 pages=31 -->
-Tableau n° 18 :  écarts entre la LFI et l’exécution (en Md€)
+- **Titre** : Tableau n° 18 :  écarts entre la LFI et l’exécution (en Md€)
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI | 135,9 | 140,8 | 129,3 | 130,6 | 131,6 | 140,5 |
 | Exécution | 140,1 | 151,0 | 130,4 | 132,8 | 142,4 | 146,5 |
 | Ecart | 4,2 | 10,2 | 1,1 | 2,2 | 10,8 | 6,0 |
-<!-- /tableau -->
 
-Source : documents budgétaires
+- **Source** : documents budgétaires
+<!-- /tableau -->
 
 Au sein de la mission, les évolutions sont contrastées. Depuis 2006, les dépenses du programme 200 ont augmentées de 238 % alors que celles du programme 201ont baissé de 60 %. La baisse des dépenses du programme 201 est toutefois à rapprocher de la baisse du montant des impôts directs locaux acquittés par les ménages et les entreprises Si les premières ont baissé de 60 % entre 2017 et 2023, les secondes ont baissé de 30 %12.
 
@@ -738,19 +702,17 @@ Les crédits liés à la gestion des produits de l’Etat devraient baisser en 2
 
 Enfin, les remboursements et dégrèvements d’impôts locaux devraient diminuer en 2025 après plusieurs années de baisses consécutives aux réformes de la taxe d’habitation, des impôts de production et de la suppression de la CVAE. L’amélioration du processus GMBI devait également contribuer à cette baisse. Les travaux de fiabilisation de la taxation seront en effet poursuivis en 2025. En parallèle, des campagnes de communication et un lien plus étroit avec la déclaration d’impôts sur le revenu pour les particuliers propriétaires seront planifiés afin de réduire les erreurs déclaratives contribuant à des taxations erronées.
 
-###### Tableau n° 19 : dépenses 2024 et prévisions 2025 de remboursements et dégrèvements
-
 <!-- tableau id=p032-t396 pages=32 -->
-Tableau n° 19 :  dépenses 2024 et prévisions 2025 de remboursements et dégrèvements
+- **Titre** : Tableau n° 19 :  dépenses 2024 et prévisions 2025 de remboursements et dégrèvements
 
 |  | Exécution 2024 | PLF 2025 | LFI 2025 | en Md€ | Écart au PLF 2025 | Écart au PLF 2025 › en % |
 | --- | --- | --- | --- | --- | --- | --- |
 | Programme 200 | 141 568 | 142 742 | 143 577 |  | 1 174 | 0,8 % |
 | Programme 201 | 4 955 | 4 399 | 4 729 |  | -556 | -11,2 % |
 | Total | 146 523 | 147 141 | 148 306 |  | 618 | 0,4 % |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 <!-- p. 33 -->
 
@@ -764,17 +726,15 @@ La mission comporte quatre indicateurs. Trois concernent le programme 200 et un 
 
 L’indicateur 1.1 du programme 200 « Part des demandes de remboursement de crédit de TVA et des restitutions de trop versé d’IS, ayant reçu une suite favorable ou partiellement favorable, traitées dans un délai égal ou inférieur à 30 jours » passe de 89,1% en 2023 à 91,5 % en 2024.
 
-###### Tableau n° 20 : valeur de l’indicateur 1.1 du programme 200
-
 <!-- tableau id=p033-t518 pages=33 -->
-Tableau n° 20 :  valeur de l’indicateur 1.1 du programme 200
+- **Titre** : Tableau n° 20 :  valeur de l’indicateur 1.1 du programme 200
 
 | Exécuté › 2021 | Exécuté › 2022 | Exécuté › 2023 | Cible › 2024 | Exécuté › 2024 | Cible › 2025 |
 | --- | --- | --- | --- | --- | --- |
 | 91,9 % | 91,1 % | 89,1 % | 80,0 % | 91,5 % | 80,0 % |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Depuis dix ans, cet indicateur évolue dans une fourchette étroite (entre 88 % et 92 %). Le résultat de l’indicateur reste durablement au-dessus de l’objectif fixé à 80 %.
 
@@ -817,34 +777,30 @@ Source : DGFiP
 
 L’indicateur 1.2 « Ancienneté des demandes de remboursement de crédit de TVA non imputable qui ont fait l’objet d’un remboursement (partiel ou total) dans un délai strictement supérieur à 30 jours » s’est dégradé en 2024 par rapport à 2023. La cible n’est pas atteinte.
 
-###### Tableau n° 21 : valeur de l’indicateur 1.2 du programme 200
-
 <!-- tableau id=p034-t379 pages=34 -->
-Tableau n° 21 :  valeur de l’indicateur 1.2 du programme 200
+- **Titre** : Tableau n° 21 :  valeur de l’indicateur 1.2 du programme 200
 
 |  | Exécuté | Exécuté | Exécuté | Exécuté | Exécuté |  | Cible |  | Exécuté |  | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 2021 |  | 2022 |  | 2023 |  | 2024 |  |  |  | 2025 |
 | 64,1 j |  | 65,4 j |  | 64,0 j |  | 60,0 j |  | 67,1 j |  | 60,0 j |  |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Les deux indicateurs suivants reposent en partie sur des taxes qui n’existent plus : la taxe d’habitation sur les résidences principales et la taxe de contribution à l’audiovisuel public. Il parait nécessaire de les repenser.
 
 L’indicateur 1.3 « Taux net de réclamations contentieuses en matière d'IR et de contribution à l'audiovisuel public des particuliers traitées dans un délai de 30 jours par les services locaux » a augmenté en 2024 par rapport à 2023. La cible est dépassée.  Elle a été modifiée pour tenir compte de la suppresion de la contribution à l’audoivisuel public.
 
-###### Tableau n° 22 : valeur de l’indicateur 1.3 du programme 200
-
 <!-- tableau id=p034-t594 pages=34 -->
-Tableau n° 22 :  valeur de l’indicateur 1.3 du programme 200
+- **Titre** : Tableau n° 22 :  valeur de l’indicateur 1.3 du programme 200
 
 | Exécuté › 2021 | Exécuté › 2022 | Exécuté › 2023 | Cible › 2024 | Exécuté › 2024 | Cible › 2025 |
 | --- | --- | --- | --- | --- | --- |
 | 95,4 % | 95,3 % | 94,8 % | 94,0 % | 95,9 % | 94,0 % |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Enfin, le seul indicateur du programme 201, le « Taux net de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai de 30 jours par les services locaux », a légèrement baissé en 2024 par rapport à 2023. La cible est dépassée14. Compte-tenu de la
 
@@ -858,17 +814,15 @@ DES INDICATEURS DE PERFORMANCE À RÉNOVER
 
 suppression de la taxe d’habitation sur les résidences principales, cet indicateur ne porte plus que sur la taxe d’habitation des résidences secondaires.
 
-###### Tableau n° 23 : valeur de l’indicateur du programme 201
-
 <!-- tableau id=p035-t186 pages=35 -->
-Tableau n° 23 :  valeur de l’indicateur du programme 201
+- **Titre** : Tableau n° 23 :  valeur de l’indicateur du programme 201
 
 | Exécuté › 2021 | Exécuté › 2022 | Exécuté › 2023 | Cible › 2024 | Exécuté › 2024 | Cible › 2025 |
 | --- | --- | --- | --- | --- | --- |
 | 96,5% | 97,3% | 97,6% | 95,0% | 97,3% | 95,0% |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 La Cour a proposé dans son rapport de janvier 2025 « Gérer mes biens immobiliers (GMBI) : une campagne 2023 chaotique aux très lourdes conséquences financières pour l’État » l’ajout d’un indicateur sur le taux de dégrèvement des impôts locaux (recommandation n°3).
 
@@ -895,10 +849,8 @@ ANNEXES
 
 39
 
-##### Annexe n° 2 : suivi des recommandations formulées au titre de l’exercice budgétaire 2024
-
 <!-- tableau id=p039-t143 pages=39 -->
-Annexe n° 2 : suivi des recommandations formulées au titre de l’exercice budgétaire 2024
+- **Titre** : Annexe n° 2 : suivi des recommandations formulées au titre de l’exercice budgétaire 2024
 
 | N° |  | Recommandation formulée au sein de la note d’exécution budgétaire 2023 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |

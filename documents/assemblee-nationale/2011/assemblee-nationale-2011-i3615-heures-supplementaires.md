@@ -1287,7 +1287,7 @@ Les données extraites des déclarations de revenus ne permettent pas de quantif
 <!-- entete-page: — 59 — -->
 
 <!-- tableau id=p058-t107 pages=58 -->
-VOLET FISCAL DE L’EXONÉRATION DE L’IMPÔT SUR LE REVENU DES HEURES COMPLÉMENTAIRES ET SUPPLÉMENTAIRES 2008-2010
+- **Titre** : VOLET FISCAL DE L’EXONÉRATION DE L’IMPÔT SUR LE REVENU DES HEURES COMPLÉMENTAIRES ET SUPPLÉMENTAIRES 2008-2010
 
 |  | Au titre des revenus 2007 (année incomplète) | Au titre des revenus 2008 | Au titre des revenus 2009 | Au titre des revenus 2010 |
 | --- | --- | --- | --- | --- |
@@ -1295,9 +1295,9 @@ VOLET FISCAL DE L’EXONÉRATION DE L’IMPÔT SUR LE REVENU DES HEURES COMPLÉM
 | Nombre de foyers fiscaux concernés (2), en millions | ND | ND | 8,638 dont - 5,7 de foyers imposables - 2,9 de foyers non imposables | ND |
 | Assiette d’exonération, en milliards d’euros | 1,9 | 11,6 | 11,6 | ND |
 | Total de la dépense fiscale en milliards d’euros | 0,220 | 1,290 | 1,390 (3) | 1,360 |
-<!-- /tableau -->
 
-Source : Direction de la législation fiscale et tome II du fascicule « Voies et moyens » annexé aux projets de lois de finances.
+- **Source** : Direction de la législation fiscale et tome II du fascicule « Voies et moyens » annexé aux projets de lois de finances.
+<!-- /tableau -->
 
 Le chiffre de 9,2 millions de bénéficiaires est à rapprocher de l’emploi salarié total, soit 23,6 millions de salariés et assimilés en 2009 (4). Le dispositif a donc concerné près de 40 % des salariés. De ce point de vue, l’application est bien massive, même si le montant du gain par déclarant peut varier très sensiblement : il suffit en effet à un salarié de déclarer une heure supplémentaire exonérée pour être décompté comme bénéficiaire (cf. infra, troisième partie).
 
@@ -1315,7 +1315,7 @@ Le tableau suivant donne des indications sur le nombre total d’heures supplém
 ÉVOLUTION DU NOMBRE D’HEURES SUPPLÉMENTAIRES
 
 <!-- tableau id=p059-t093 pages=59 -->
-SUR LA PÉRIODE 2008 – 2010
+- **Titre** : SUR LA PÉRIODE 2008 – 2010
 
 | Tranches d’entreprises par nombre de salariés | Volume total d’heures supplémentaires › 2008 | Volume total d’heures supplémentaires › 2009 | Volume total d’heures supplémentaires › 2010 |
 | --- | --- | --- | --- |
@@ -1329,9 +1329,9 @@ SUR LA PÉRIODE 2008 – 2010
 | 2 000 et plus | 72 523 611 | 61 473 226 | 67 963 755 |
 | TOTAL (Acoss) | 727 746 544 | 677 508 794 | 704 024 920 |
 | Nombre de salariés (tous régimes) concernés en millions | 6,035 | 5,16 (soit - 19 % par rapport à 2008) | NC |
-<!-- /tableau -->
 
-Source : Acoss et annexe 5 aux projets de loi de financement de la sécurité sociale pour le nombre de salariés.
+- **Source** : Acoss et annexe 5 aux projets de loi de financement de la sécurité sociale pour le nombre de salariés.
+<!-- /tableau -->
 
 Des développements infra procéderont à une analyse de ces données.
 
@@ -1372,16 +1372,16 @@ Contrairement à la situation prévalant dans le secteur privé (cf. infra), des
 LES HEURES SUPPLÉMENTAIRES DANS LA FONCTION PUBLIQUE D’ÉTAT,
 
 <!-- tableau id=p061-t190 pages=61 -->
-DÉPENSES ET EFFECTIFS CONCERNÉS POUR LA PÉRIODE 2007 - 2010
+- **Titre** : DÉPENSES ET EFFECTIFS CONCERNÉS POUR LA PÉRIODE 2007 - 2010
 
 |  | 2006 | 2007 | 2008 | 2009 | 2010 |
 | --- | --- | --- | --- | --- | --- |
 | Dépenses totales au titre des heures supplémentaires en milliards d’euros (Croissance en % par rapport à l’année antérieure) | 0,986 | 0,979 | 1,293 (+ 32) | 1,431 (+ 10,7) | 1,495 (+ 4,5) (NB : dont 732,7 millions d’euros au titre des heures supplémentaires réalisées par les enseignants de l’enseignement secondaire et technique) |
 | Effectifs concernés en milliers (1) (Croissance en % par rapport à l’année antérieure) | 509 514 | 507 064 | 549 893 (+ 8,4) | 552 718 (soit + 0,5) | 557 870 (soit + 0,9) |
 | Estimation du montant moyen par fonctionnaire en euros (2) (Croissance en % par rapport à l’année antérieure) | 1 935 | 1 930 | 2 351 (+ 21,8) | 2 589 (+ 10,1) | 2 680 (+ 3,5) |
-<!-- /tableau -->
 
-Source : Direction générale de l’administration et de la fonction publique (DGAFP)
+- **Source** : Direction générale de l’administration et de la fonction publique (DGAFP)
+<!-- /tableau -->
 
 Le nombre d’agents concernés constitue environ un cinquième du nombre total des fonctionnaires de l’État (3) : le dispositif n’est donc pas appliqué de manière aussi massive que dans le secteur privé. Le nombre d’agents concernés par le versement de rémunérations pour heures supplémentaires n’augmente que faiblement entre 2006 et 2010. Il semble donc que l’application du nouveau dispositif soit assez concentrée, probablement sur les fonctionnaires bénéficiant des « retours catégoriels » et les fonctionnaires dont le régime indemnitaire est peu favorable. Selon les données fournies par la DGAFP, le dispositif bénéficie (1) Données de la Direction générale de la fonction publique. Les effectifs concernent les bénéficiaires d’au moins un dispositif d’heures supplémentaires dans l’année. (2) Rappel : cette somme n’est pas l’avantage en termes d’exonérations de cotisations salariales mais son assiette. (3) 2,42 millions au 31 décembre 2008 selon le site Internet http://www.fonction-publique.gouv.fr/rubrique113.html principalement aux agents titulaires, et parmi eux, aux enseignants (1) et aux agents des catégories B et C. Les autres bénéficiaires à titre principal sont les policiers, les personnels de l’administration pénitentiaire et les conducteurs automobiles. Il est à noter que si les bénéficiaires sont à parts égales des hommes et des femmes, les montants versés aux hommes sont plus importants (58 % contre 42 %), ce qui pourrait être imputable aux différences globales constatées de niveaux de rémunération.
 
@@ -1539,19 +1539,19 @@ Néanmoins, la mesure, malgré la majoration de la déduction forfaitaire de cot
 
 ÉVOLUTION DU COÛT D’UNE HEURE SUPPLÉMENTAIRE
 
-<!-- tableau id=p069-t160 pages=69 unite="(en %)" -->
-À LA SUITE DE L’APPLICATION DE LA LOI TEPA
+<!-- tableau id=p069-t160 pages=69 -->
+- **Titre** : À LA SUITE DE L’APPLICATION DE LA LOI TEPA
+- **Unité** : (en %)
 
 | Salaire horaire | 1 smic | 1,1 smic | 1,2 smic | 1,3 smic | 1,4 smic | 1,5 smic | 1,6 smic et plus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Entreprises de 20 salariés au plus | - 4,6 | - 1,7 | 0,5 | 2,2 | 3,6 | 4,7 | 5,7 |
 | Entreprises de plus de 20 salariés | - 4,8 | - 4,1 | - 3,6 | - 3,2 | - 2,9 | - 2,6 | - 2,4 |
 | Répartition des effectifs salariés (en %) | 13 | 11 | 11 | 9 | 7 | 6 | 43 |
+
+- **Source** : calculs COE-Rexecode et DADS pour la répartition des effectifs salariés.
+- **Lecture** : pour une entreprise de moins de 20 salariés, le coût d’une heure supplémentaire d’un salarié rémunéré 1,1 smic est, suite à l’application de la loi Tepa, inférieur de 1,7 % au coût supporté avant la réforme.
 <!-- /tableau -->
-
-Source : calculs COE-Rexecode et DADS pour la répartition des effectifs salariés.
-
-Note de lecture : pour une entreprise de moins de 20 salariés, le coût d’une heure supplémentaire d’un salarié rémunéré 1,1 smic est, suite à l’application de la loi Tepa, inférieur de 1,7 % au coût supporté avant la réforme.
 
 Le tableau supra établit que la combinaison des différents mécanismes à l’œuvre conduit bien à l’accroissement du coût de l’heure supplémentaire, dans les entreprises de vingt salariés au plus, pour les salariés rémunérés à plus de 1,2 smic. Cet accroissement peut être sensible dans le cas des salariés rémunérés au-delà de 1,6 smic (à titre de rappel, le salaire médian en 2006 se montait à 1 555 euros nets) (1).
 
@@ -1638,15 +1638,15 @@ Sans même s’interroger sur la nature des heures supplémentaires identifiées
 Une publication de la Dares a estimé le nombre d’heures supplémentaires pour 2006 à 630 millions et pour 2007 à 730 millions (cf. supra). Il s’agit bien d’estimations, la croissance de 2007 étant marquée par des facteurs exogènes à la loi Tepa (cf. infra). Sur cette base et sur le champ de l’Acoss, le tableau suivant fait le point sur l’évolution du nombre d’heures supplémentaires entre 2007 et 2009 :
 
 <!-- tableau id=p073-t206 pages=73 -->
-ÉVOLUTION DU NOMBRE D’HEURES SUPPLÉMENTAIRES ENTRE 2007 ET 2010
+- **Titre** : ÉVOLUTION DU NOMBRE D’HEURES SUPPLÉMENTAIRES ENTRE 2007 ET 2010
 
 |  | 2007 (estimation) | 2008 | 2009 | 2010 |
 | --- | --- | --- | --- | --- |
 | Nombre d’heures supplémentaires sur le champ Acoss | 730 000 000 | 727 746 544 | 677 508 794 | 704 024 920 |
 | Nombre de salariés concernés par la mesure (champ Direction de la sécurité sociale), en millions | ND | 6 (1) | 5,160 | ND |
-<!-- /tableau -->
 
-Source : Dares (estimation 2007), Acoss (2008-2010)
+- **Source** : Dares (estimation 2007), Acoss (2008-2010)
+<!-- /tableau -->
 
 - 2007-2008
 
@@ -1733,7 +1733,7 @@ Il est intéressant de se pencher sur le nombre moyen d’heures supplémentaire
 NOMBRE MOYEN D’HEURES SUPPLÉMENTAIRES TRIMESTRIELLES DÉCLARÉES
 
 <!-- tableau id=p077-t104 pages=77 -->
-PAR SALARIÉ DEPUIS 2002 (1)*
+- **Titre** : PAR SALARIÉ DEPUIS 2002 (1)*
 
 | Date | Ensemble des salariés à temps complet | Salariés des entreprises avec durée collective du travail à 35 heures | Salariés des entreprises avec durée collective du travail supérieure à 35 heures |
 | --- | --- | --- | --- |
@@ -2239,7 +2239,7 @@ ESTIMATIONS DES GAINS TOTAUX DE POUVOIR D’ACHAT
 PAR SALARIÉ DANS UNE ENTREPRISE EFFECTUANT
 
 <!-- tableau id=p092-t170 pages=92 -->
-4 HEURES SUPPLÉMENTAIRES PAR SEMAINE
+- **Titre** : 4 HEURES SUPPLÉMENTAIRES PAR SEMAINE
 
 | Rémunération du salarié (1) | Taille de l’entreprise | Gain total net (en euros par an) | Dont gain salarial et social | Dont gain fiscal | Gain par mois |
 | --- | --- | --- | --- | --- | --- |
@@ -2247,11 +2247,10 @@ PAR SALARIÉ DANS UNE ENTREPRISE EFFECTUANT
 | 1,6 smic | 20 salariés au plus | 1 361,8 | 1063,80 | 298 | 113 |
 | 1 smic | Plus de 20 salariés | 676,4 | 461,40 | 215 | 56 |
 | 1,6 smic | Plus de 20 salariés | 1 079,4 | 738,36 | 298 | 89 |
+
+- **Note** : Les gains nets sont exprimés en euros par salarié, hors la rémunération des 4 heures supplémentaires hebdomadaires.
+- **Source** : Rapport n° 62 de M. Gilles Carrez, rapporteur pour la commission des finances de l’Assemblée nationale sur le projet de loi Tepa et secrétariat du CEC
 <!-- /tableau -->
-
-N.B. : Les gains nets sont exprimés en euros par salarié, hors la rémunération des 4 heures supplémentaires hebdomadaires.
-
-Source : Rapport n° 62 de M. Gilles Carrez, rapporteur pour la commission des finances de l’Assemblée nationale sur le projet de loi Tepa et secrétariat du CEC
 
 À titre de comparaison, l’Insee indique que le montant du salaire net moyen d’un salarié (privé et semi-public) à temps complet en 2008 atteignait 2 069 euros par mois (2).
 
@@ -2377,7 +2376,7 @@ Le tableau suivant fait le point sur l’application de la mesure par régions a
 <!-- entete-page: — 99 — -->
 
 <!-- tableau id=p098-t115 pages=98 -->
-HEURES SUPPLÉMENTAIRES ET EMPLOI PAR RÉGION
+- **Titre** : HEURES SUPPLÉMENTAIRES ET EMPLOI PAR RÉGION
 
 |  | Heures supplémentaires › En nombre | Heures supplémentaires › En % | Emploi › En nombre | Emploi › En % |
 | --- | --- | --- | --- | --- |
@@ -2405,9 +2404,9 @@ HEURES SUPPLÉMENTAIRES ET EMPLOI PAR RÉGION
 | Provence-Alpes-Côte d’Azur | 13 786 534 | 7,8 % | 1 263 154 | 7,1 % |
 | Corse | 906 969 | 0,5 % | 68 335 | 0,4 % |
 | TOTAL | 175 785 674 | 100,0 % | 17 696 092 | 100,0 % |
-<!-- /tableau -->
 
-Source : Acoss (4e trimestre 2010). En grisé les régions utilisant proportionnellement plus le dispositif par rapport à leur part dans l’emploi total.
+- **Source** : Acoss (4e trimestre 2010). En grisé les régions utilisant proportionnellement plus le dispositif par rapport à leur part dans l’emploi total.
+<!-- /tableau -->
 
 # c) Une application fonction de la taille de l’entreprise
 
@@ -2594,7 +2593,7 @@ Cette somme constitue un minimum. En effet, d’autres données permettent d’a
 ESTIMATION DES COÛTS TOTAUX NETS DU DISPOSITIF
 
 <!-- tableau id=p106-t319 pages=106 -->
-DE L’ARTICLE PREMIER DE LA LOI TEPA
+- **Titre** : DE L’ARTICLE PREMIER DE LA LOI TEPA
 
 | Coûts en millions d’euros | 2007 | 2008 | 2009 | 2010 |
 | --- | --- | --- | --- | --- |
@@ -2606,9 +2605,9 @@ DE L’ARTICLE PREMIER DE LA LOI TEPA
 | 5. Coûts de l’exonération salariale fonction publique d’État | NC | 300 | 300 | 300 |
 | Coûts de la « niche » sociale salariale (Acoss et CCMSA (4)) | 196 | 2 239 | 2 276 | 2 386 |
 | Coûts de la « niche sociale » patronale (Acoss et CCMSA) | 55 | 707 | 691 | 704 |
-<!-- /tableau -->
 
-Source : CEC d’après données DSS, Acoss, CCMSA, DGTPE.
+- **Source** : CEC d’après données DSS, Acoss, CCMSA, DGTPE.
+<!-- /tableau -->
 
 (1) En raison du caractère forfaitaire de la déduction patronale, la hausse de la majoration des heures sup- plémentaires de certains salariés a conduit à des gains de recettes de cotisations sociales. (2) Dont les régimes spéciaux et les  fonctions publiques hospitalière et territoriale. (3) Source : annexe 5 au PLFSS pour 2011. (4) CCMSA : Caisse centrale de la mutualité sociale agricole.
 
@@ -3390,7 +3389,7 @@ PUBLICS ET DE LA FONCTION PUBLIQUE À M. LE PRÉSIDENT DE LA COMMISSION DES FINA
 <!-- p. 161 -->
 
 <!-- tableau id=p161-t074 pages=161 -->
-— 162 —
+- **Titre** : — 162 —
 
 | Après TEPA | Gain pour l'entreprise | oui | oui | oui | oui | oui | oui | oui |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3419,7 +3418,7 @@ Source : secrétariat du CEC
 DURÉE ANNUELLE EFFECTIVE DU TRAVAIL
 
 <!-- tableau id=p162-t151 pages=162 -->
-DE 2003 À 2009
+- **Titre** : DE 2003 À 2009
 
 | Années | Pour les salariés à temps complet |
 | --- | --- |
@@ -3430,15 +3429,12 @@ DE 2003 À 2009
 | 2007 | 1 658 |
 | 2008 | 1 673 |
 | 2009 | 1 640 |
+
+- **Source** : Insee, Enquêtes Emploi en continu 2003-2009
+- **Champ** : France métropolitaine, population des ménages, personnes de 15 ans ou plus ayant un emploi.
+- **Lecture** : En 2009, les salariés à temps complet ont, sur une base annuelle, travaillé 1 640 heures.
+- **Note** : sur la période considérée, la durée du temps de travail augmente d’environ 1 % par an.
 <!-- /tableau -->
-
-Source : Insee, Enquêtes Emploi en continu 2003-2009
-
-Champ : France métropolitaine, population des ménages, personnes de 15 ans ou plus ayant un emploi.
-
-Lecture : En 2009, les salariés à temps complet ont, sur une base annuelle, travaillé 1 640 heures.
-
-NB : sur la période considérée, la durée du temps de travail augmente d’environ 1 % par an.
 
 <!-- p. 164 -->
 <!-- entete-page: — 165 — -->
@@ -3448,7 +3444,7 @@ NB : sur la période considérée, la durée du temps de travail augmente d’en
 DURÉE HEBDOMADAIRE MOYENNE DU TRAVAIL
 
 <!-- tableau id=p164-t130 pages=164 -->
-1990-2008
+- **Titre** : 1990-2008
 
 | (1) Année | Pour les salariés à temps complet |
 | --- | --- |
@@ -3472,13 +3468,11 @@ DURÉE HEBDOMADAIRE MOYENNE DU TRAVAIL
 | 2007 | 39,2 |
 | 2008 | 39,3 |
 | 2009 | 39,4 |
+
+- **Source** : Insee, Enquêtes Emploi annuelles 1990-2002 ; Enquêtes Emploi en continu 2003-2009.
+- **Champ** : France métropolitaine, population des ménages, personnes de 15 ans ou plus ayant un emploi.
+- **Lecture** : En 2009, la durée hebdomadaire moyenne du travail des salariés à temps complet a été de 39,4 heures.
 <!-- /tableau -->
-
-Source : Insee, Enquêtes Emploi annuelles 1990-2002 ; Enquêtes Emploi en continu 2003-2009.
-
-Champ : France métropolitaine, population des ménages, personnes de 15 ans ou plus ayant un emploi.
-
-Lecture : En 2009, la durée hebdomadaire moyenne du travail des salariés à temps complet a été de 39,4 heures.
 
 (1) Rupture de sérieen 2002 pour la durée hebdomadaire individuelle moyenne dans les enquêtes « Emploi ».
 

@@ -217,18 +217,16 @@ Le total des crédits disponibles s’est élevé à 3,1 Md€ en AE3 et 2,8 Md�
 
 Alors que la consommation des CP est quasi stable entre 2014 et 2015, l’engagement des AE est en hausse de 8 % sur un an. Cette situation s’explique notamment par la forte augmentation des AE au titre de la DETR (+ 167 M€ en exécution) et par la progression de celles pour l’indemnisation des collectivités territoriales au titre des calamités publiques. Depuis 2011, les crédits de la mission n’ont fait que progresser, de 15 % pour les AE et de 6 % pour les CP.
 
-###### Tableau n° 1 : Evolution des crédits exécutés de la mission entre 2011 et 2015
-
 <!-- tableau id=p009-t486 pages=9 -->
-Tableau n° 1 : Evolution des crédits exécutés de la mission entre 2011 et 2015
+- **Titre** : Tableau n° 1 : Evolution des crédits exécutés de la mission entre 2011 et 2015
 
 | M€ | 2011 | 2012 | 2013 | 2014 | 2015 | Evolution 2011/2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | AE | 2 621,5 | 2 677,3 | 2 709,7 | 2 775,9 | 3 005,2 | 15% |
 | CP | 2 603,5 | 2 661,4 | 2 720,6 | 2 738,0 | 2 747,6 | 6% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les trois principales dotations globales de décentralisation au profit des communes, des départements et des régions ont peu évolué entre 2014 et 2015. La DGD des communes a légèrement diminué (-14,9 M€), en partie compensée par l’augmentation du soutien aux projets d’investissement des communes et des groupements de communes (+ 17 M€). La DGD des régions a progressé de 10,3 M€ entre 2014 et 2015.
 
@@ -258,10 +256,8 @@ En dépit du montant important d’une augmentation des AE de la DDU/DPV entre 2
 
 La DGCL tient à préciser que « les annulations en AE n’ont porté ni sur la DETR ni sur la DPV, dépenses d’investissements soumises à programmation, mais sur la DGE des départements dont le montant est établi sur le fondement des dépenses engagées par les conseils départementaux. Ces annulations conduisent donc à un report de charge au titre de la DGE sans pour autant diminuer le montant de crédits nécessaires au titre de cette dotation ».
 
-###### Tableau n° 2 : Crédits en AE et CP dédiés à la DETR et à la DDU/DPV
-
 <!-- tableau id=p011-t376 pages=11 -->
-Tableau n° 2 : Crédits en AE et CP dédiés à la DETR et à la DDU/DPV
+- **Titre** : Tableau n° 2 : Crédits en AE et CP dédiés à la DETR et à la DDU/DPV
 
 | M€ | DETR › AE | DETR › CP | DDU/DPV › AE | DDU/DPV › CP |
 | --- | --- | --- | --- | --- |
@@ -279,9 +275,9 @@ Tableau n° 2 : Crédits en AE et CP dédiés à la DETR et à la DDU/DPV
 | Crédits disponibles 2015 | 816,2 | 590,8 | 100,4 | 70,0 |
 | Exécution 2015 | 778,0 | 572,4 | 96,3 | 56,4 |
 | LFI 2016 | 815,7 | 666,6 | 100,0 | 120,0 |
-<!-- /tableau -->
 
-Source : Ministère de l’intérieure, DGCL
+- **Source** : Ministère de l’intérieure, DGCL
+<!-- /tableau -->
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->

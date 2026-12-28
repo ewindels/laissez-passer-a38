@@ -56,7 +56,7 @@ Le II de l’article 1613 ter du code général des impôts est ainsi modifié :
 1° Le tableau du deuxième alinéa est ainsi rédigé :
 
 <!-- tableau id=p001-t605 pages=1 -->
-«
+- **Titre** : «
 
 | QUANTITÉ DE SUCRE (en kg de sucre ajoutés par hl de boisson) | TARIF APPLICABLE |
 | --- | --- |

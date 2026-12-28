@@ -195,10 +195,9 @@ Le Rapporteur spécial tient à souligner que la part des dépenses consacrées 
 <!-- p. 10 -->
 <!-- entete-page: — 10 — -->
 
-### PART DU BCRD PUIS DE LA PART RECHERCHE DE LA MIRES AU SEIN DU BUDGET DE L’ÉTAT (EN STRUCTURE COURANTE)
-
-<!-- tableau id=p010-t101 pages=10 unite="(en millions d’euros)" -->
-PART DU BCRD PUIS DE LA PART RECHERCHE DE LA MIRES AU SEIN DU BUDGET DE L’ÉTAT (EN STRUCTURE COURANTE)
+<!-- tableau id=p010-t101 pages=10 -->
+- **Titre** : PART DU BCRD PUIS DE LA PART RECHERCHE DE LA MIRES AU SEIN DU BUDGET DE L’ÉTAT (EN STRUCTURE COURANTE)
+- **Unité** : (en millions d’euros)
 
 |  | BCRD (en CP) › LFI 2005 | MIRES (en CP) périmètre recherche* › LFI 2006 | MIRES (en CP) périmètre recherche* › LFI 2007 | MIRES (en CP) périmètre recherche* › LFI 2008 | MIRES (en CP) périmètre recherche* › LFI 2009 | MIRES (en CP) périmètre recherche* › LFI 2010 | MIRES (en CP) périmètre recherche* › PLF 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -206,7 +205,7 @@ PART DU BCRD PUIS DE LA PART RECHERCHE DE LA MIRES AU SEIN DU BUDGET DE L’ÉTA
 | Montant BCRD puis recherche de la MIRES * | 9 270,84 | 11 445,59 | 11 690,62 | 13 588,44 | 13 194,08 | 13 439,46 | 14 098,15 |
 | Part du BCRD puis recherche de la MIRES sur le budget général de l’État | 3,21 % | 4,29 % | 4,38 % | 5,01 % | 4,76 % | 3,54 % | 4,92 % |
 
-* Le périmètre recherche inclut les dépenses des programmes « recherche » : 172, 187, 193, 190, 191 et 186 et la part recherche des programmes 142,192 et 150 (actions n° 6 à 12)
+- **Note** : * Le périmètre recherche inclut les dépenses des programmes « recherche » : 172, 187, 193, 190, 191 et 186 et la part recherche des programmes 142,192 et 150 (actions n° 6 à 12)
 <!-- /tableau -->
 
 Les moyens inscrits en loi de finances sont loin de constituer toute la progression des moyens dont disposera la mission interministérielle : elle est en effet le premier bénéficiaire du programme d’investissement d’avenir avec 21,9 milliards d’euros. Pour 2011, les montants des dotations qui pourront être disponibles pour les lauréats des appels à projets sont de 3,58 milliards d’euros de produits financiers et de dotations consomptibles.
@@ -222,19 +221,18 @@ La part de la recherche effectuée dans les entreprises dans la dépense totale 
 <!-- p. 11 -->
 <!-- entete-page: — 11 — -->
 
-### INDICATEURS DE L’EFFORT DE RECHERCHE DES PRINCIPAUX PAYS DE L’OCDE
-
-<!-- tableau id=p011-t092 pages=11 unite="(en %)" -->
-INDICATEURS DE L’EFFORT DE RECHERCHE DES PRINCIPAUX PAYS DE L’OCDE
+<!-- tableau id=p011-t092 pages=11 -->
+- **Titre** : INDICATEURS DE L’EFFORT DE RECHERCHE DES PRINCIPAUX PAYS DE L’OCDE
+- **Unité** : (en %)
 
 | États-Unis Japon Allemagne Corée du Sud France Royaume-Uni | DIRD/PIB › 1996 › 2,54 a 2,81 r 2,19 e 2,33 s 2,27 1,83 | DIRD/PIB › 2001 › 2,72 a 3,12 2,46 2,47 s 2,20 1,79 | DIRD/PIB › 2006 › 2,61 a 3,40 2,53 3,01 s 2,10 r 1,75 | DIRD/PIB › 2007 › 2,66 a 3,44 2,53 3,21 r 2,07 1,79 | DIRD/PIB › 2008 › 2,77 ap 3,42 2,64 e 3,37 r 2,11 p 1,77 |
 | --- | --- | --- | --- | --- | --- |
 | Suède | ... | 4,17 g | 3,74 | 3,61 | 3,75 e |
 | Finlande | 2,53 e | 3,32 | 3,48 | 3,48 | 3,73 |
 | UE 27 Total OCDE | 1,66 e 2,08 e | 1,75 e 2,23 e | 1,76 e 2,24 e | 1,77 e 2,28 e | 1,81 ep 2,33 ep |
-<!-- /tableau -->
 
-Sources : OCDE (PIST 2010-1) et MESR-DGESIP/DGRI-SIES (a) Dépenses en capital exclues (toutes ou en partie) (e) Estimation ou projection (g) Sous-estimé ou fondé sur des données sous-estimées (h) Diplômes universitaires au lieu de chercheurs (s) Sciences sociales et humaines exclues (p) Provisoire (r) Rupture de série
+- **Source** : OCDE (PIST 2010-1) et MESR-DGESIP/DGRI-SIES (a) Dépenses en capital exclues (toutes ou en partie) (e) Estimation ou projection (g) Sous-estimé ou fondé sur des données sous-estimées (h) Diplômes universitaires au lieu de chercheurs (s) Sciences sociales et humaines exclues (p) Provisoire (r) Rupture de série
+<!-- /tableau -->
 
 Dans le domaine de l’emploi scientifique, la France emploie en 2008 près de 230 000 chercheurs en équivalent temps ce qui, selon les dernières estimations, la place loin derrière les États-Unis (plus de 1 413 000 chercheurs en 2007) et le Japon (680 000 chercheurs). Au sein de l’Union européenne, la France occupe la seconde position, derrière l’Allemagne (301 000 chercheurs) et le Royaume-Uni (252 000), mais devant l’Espagne (131 000) et l’Italie (96 000).
 
@@ -257,10 +255,9 @@ Ces comparaisons mettent en évidence l’importance des moyens dont disposent c
 
 # Le tableau suivant présente les crédits demandés pour 2011 pour chacun des programmes et leur évolution par rapport à 2010.
 
-### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME (AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT)
-
-<!-- tableau id=p012-t333 pages=12 unite="(en millions d’euros)" -->
-RÉCAPITULATION DES CRÉDITS PAR PROGRAMME (AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT)
+<!-- tableau id=p012-t333 pages=12 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME (AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT)
+- **Unité** : (en millions d’euros)
 
 | Programme | AE LFI 2010 | AE PLF 2011 | Évolution (en %) | CP LFI 2010 | CP PLF 2011 | Évolution (en %) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -273,9 +270,9 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME (AUTORISATIONS D’ENGAGEMENT ET CRÉ
 | 186 – Recherche culturelle et culture scientifique | 125,09 | 121,83 | - 2,61 | 122,55 | 121,53 | - 0,83 |
 | 142 – Enseignement supérieur et recherches agricoles | 299,40 | 297,62 | - 0,59 | 303,03 | 300,14 | - 0,95 |
 | Total | 10 804,17 | 10 809,74 | 0,05 | 10 566,66 | 10 840,26 | 2,59 |
-<!-- /tableau -->
 
-Source : projet de loi de finances pour 2011
+- **Source** : projet de loi de finances pour 2011
+<!-- /tableau -->
 
 L’évolution est légèrement différente à périmètre courant : les crédits s’élèvent à 10,24 milliards d’euros en autorisations d’engagement et 10,27 milliards d’euros en crédits de paiement, soit une quasi reconduction en autorisations d’engagement (+ 1,51 million d’euros ; + 0,01 %) et une progression de 2,29 % en crédits de paiement (+ 230,48 millions d’euros par rapport à 2010).
 
@@ -429,10 +426,9 @@ L’agence se voit confier un rôle d’organisation des appels à projets, de g
 <!-- p. 20 -->
 <!-- entete-page: — 20 — -->
 
-### PROGRAMMES D’INVESTISSEMENTS D’AVENIR DONT L’OPÉRATEUR EST L’ANR
-
-<!-- tableau id=p020-t106 pages=20 unite="(en milliards d’euros)" -->
-PROGRAMMES D’INVESTISSEMENTS D’AVENIR DONT L’OPÉRATEUR EST L’ANR
+<!-- tableau id=p020-t106 pages=20 -->
+- **Titre** : PROGRAMMES D’INVESTISSEMENTS D’AVENIR DONT L’OPÉRATEUR EST L’ANR
+- **Unité** : (en milliards d’euros)
 
 | Action | Dotation totale | Dotation non consomptible | Dotation consomptible |
 | --- | --- | --- | --- |
@@ -513,10 +509,9 @@ Cette créance avait été estimée à plus de 5 milliards d’euros pour 2010. 
 
 # Le tableau suivant fait apparaître la progression des déclarants et le montant de la créance fiscale.
 
-### ÉVOLUTION DU MONTANT DU CIR ET DU NOMBRE DE DÉCLARANTS DEPUIS 2004
-
-<!-- tableau id=p023-t251 pages=23 unite="(en millions d’euros)" -->
-ÉVOLUTION DU MONTANT DU CIR ET DU NOMBRE DE DÉCLARANTS DEPUIS 2004
+<!-- tableau id=p023-t251 pages=23 -->
+- **Titre** : ÉVOLUTION DU MONTANT DU CIR ET DU NOMBRE DE DÉCLARANTS DEPUIS 2004
+- **Unité** : (en millions d’euros)
 
 | Année | Montant du CIR | Nombre de déclarants |
 | --- | --- | --- |
@@ -527,9 +522,9 @@ Cette créance avait été estimée à plus de 5 milliards d’euros pour 2010. 
 | 2008, au titre de l’année 2007 | 1 687 | 9 658 |
 | 2009, au titre de l’année 2008 | 4 155 | 12 949 |
 | 2010, au titre de l’année 2009 | 4 500 (estimation) |  |
-<!-- /tableau -->
 
-Source : ministère de l’Enseignement supérieur et de la recherche
+- **Source** : ministère de l’Enseignement supérieur et de la recherche
+<!-- /tableau -->
 
 Les déclarations reçues à fin 2009 permettent de savoir que 12 949 entreprises auront envoyé une déclaration CIR au titre de l’année 2008. Le nombre d’entreprises bénéficiant du CIR devient ainsi très proche du nombre total d’entreprises ayant une activité de R&D en France telles qu’elles sont identifiées dans le cadre de l’enquête annuelle sur les dépenses de R&D du ministère.
 
@@ -699,10 +694,8 @@ Le tableau suivant présente la synthèse des dépenses des organismes de recher
 
 ### SYNTHÈSE DES DÉPENSES (HORS CHARGES CALCULÉES)
 
-### ET DES CRÉDITS INCITATIFS (EN RESSOURCES)
-
 <!-- tableau id=p031-t113 pages=31 -->
-ET DES CRÉDITS INCITATIFS (EN RESSOURCES)
+- **Titre** : ET DES CRÉDITS INCITATIFS (EN RESSOURCES)
 
 | Comptes financiers 2009 | Ensemble des EPST › Montants | Ensemble des EPST › % |
 | --- | --- | --- |
@@ -937,10 +930,9 @@ Cet appel à candidatures dont la gestion a été confiée au CEMAGREF vise à i
 
 # Les crédits demandés pour chacun des programmes « Recherche » de la mission et leur évolution par rapport aux crédits ouverts en loi de finances initiale pour 2010 figurent dans le tableau suivant.
 
-### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME (CRÉDITS DE PAIEMENT)
-
-<!-- tableau id=p043-t183 pages=43 unite="(en millions d’euros)" -->
-RÉCAPITULATION DES CRÉDITS PAR PROGRAMME (CRÉDITS DE PAIEMENT)
+<!-- tableau id=p043-t183 pages=43 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME (CRÉDITS DE PAIEMENT)
+- **Unité** : (en millions d’euros)
 
 | Programme | LFI 2010 | PLF 2011 | Évolution (en %) |
 | --- | --- | --- | --- |
@@ -953,9 +945,9 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME (CRÉDITS DE PAIEMENT)
 | 186 – Recherche culturelle et culture scientifique | 122,55 | 121,53 | - 0,83 |
 | 142 – Enseignement supérieur et recherche agricoles | 303,03 | 300,14 | - 0,95 |
 | Total | 10 566,66 | 10 840,26 | 2,59 |
-<!-- /tableau -->
 
-Source : projet de loi de finances pour 2010
+- **Source** : projet de loi de finances pour 2010
+<!-- /tableau -->
 
 # Le Rapporteur spécial présentera cette année trois des huit programmes « Recherche » de la mission, deux autres programmes faisant l’objet d’un rapport spécial distinct présenté par M. Alain Claeys.
 
@@ -1010,10 +1002,8 @@ L’érosion de la part mondiale de la France entre 2003 et 2008 n’est pas un 
 <!-- p. 46 -->
 <!-- entete-page: — 46 — -->
 
-### PRODUCTION DE LA FRANCE ET ÉVOLUTIONS 2003-2008, PAR DISCIPLINE
-
 <!-- tableau id=p046-t082 pages=46 -->
-PRODUCTION DE LA FRANCE ET ÉVOLUTIONS 2003-2008, PAR DISCIPLINE
+- **Titre** : PRODUCTION DE LA FRANCE ET ÉVOLUTIONS 2003-2008, PAR DISCIPLINE
 
 | Part/Monde (%) de publications › Discipline | Part/Monde (%) de publications › 2003 | Part/Monde (%) de publications › 2008 | Part/Monde (%) de publications › Évolution 2008/2003 (%) | Indice de spécialisation mondiale › 2003 | Indice de spécialisation mondiale › 2008 | Indice de spécialisation mondiale › Évolution 2008/2003 (%) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1026,9 +1016,9 @@ PRODUCTION DE LA FRANCE ET ÉVOLUTIONS 2003-2008, PAR DISCIPLINE
 | Sciences pour l'ingénieur | 4,3 | 4,1 | – 3 | 0,89 | 0,99 | \+ 11 |
 | Mathématiques | 7,7 | 6,2 | – 19 | 1,58 | 1,47 | – 7 |
 | Total | 4,8 | 4,2 | – 13 | 1,00 | 1,00 | - |
-<!-- /tableau -->
 
-Source : Données Thomson Reuters, traitements OST ; les données 2003 et 2008 sont issues du Web of Science
+- **Source** : Données Thomson Reuters, traitements OST ; les données 2003 et 2008 sont issues du Web of Science
+<!-- /tableau -->
 
 Notre système public de recherche souffre d’une valorisation insuffisante de ses résultats, aussi bien en ce qui concerne les organismes que les universités. Le ministère a pris des initiatives en 2009, destinées à professionnaliser les équipes de valorisation, à mutualiser la valorisation, enfin à permettre la mise en place d’un mandat unique de négociation et de gestion des brevets en copropriété par les personnes publiques (décret du 9 juin 2009).
 
@@ -1139,10 +1129,9 @@ Cependant, les nouveaux engagements souscrits par la France lors du conseil mini
 <!-- p. 51 -->
 <!-- entete-page: — 51 — -->
 
-### CONTRIBUTION FRANÇAISE À L’ESA ET ÉVOLUTION DE LA DETTE POUR LA PÉRIODE 2005-2010
-
-<!-- tableau id=p051-t101 pages=51 unite="(en millions d’euros)" -->
-CONTRIBUTION FRANÇAISE À L’ESA ET ÉVOLUTION DE LA DETTE POUR LA PÉRIODE 2005-2010
+<!-- tableau id=p051-t101 pages=51 -->
+- **Titre** : CONTRIBUTION FRANÇAISE À L’ESA ET ÉVOLUTION DE LA DETTE POUR LA PÉRIODE 2005-2010
+- **Unité** : (en millions d’euros)
 
 |  | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2362,10 +2351,8 @@ Cette limitation de la dépense au titre du dispositif JEI est largement compens
 
 I. – Modifier ainsi les autorisations d'engagement :
 
-#### (en euros)
-
 <!-- tableau id=p103-t221 pages=103 -->
-(en euros)
+- **Titre** : (en euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -2390,10 +2377,8 @@ I. – Modifier ainsi les autorisations d'engagement :
 
 II. – Modifier ainsi les crédits de paiement :
 
-#### (en euros)
-
 <!-- tableau id=p103-t430 pages=103 -->
-(en euros)
+- **Titre** : (en euros)
 
 |  |  |  |
 | --- | --- | --- |
@@ -2450,8 +2435,9 @@ Le présent amendement permettra enfin une véritable contractualisation indispe
 
 ### Mission « Recherche et enseignement supérieur »
 
-<!-- tableau id=p105-t208 pages=105 unite="(en euros)" -->
-Modifier ainsi les autorisations d'engagement et les crédits de paiement :
+<!-- tableau id=p105-t208 pages=105 -->
+- **Titre** : Modifier ainsi les autorisations d'engagement et les crédits de paiement :
+- **Unité** : (en euros)
 
 |  |  |  |
 | --- | --- | --- |

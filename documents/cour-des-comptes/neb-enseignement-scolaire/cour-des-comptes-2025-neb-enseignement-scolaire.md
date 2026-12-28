@@ -203,10 +203,8 @@ Le tableau ci-dessous offre une vue synthétique des moyens alloués à la missi
 
 ###### Tableau n° 1 : crédits en M€ et plafond d’emplois en ETPT adoptés
 
-###### en loi de finances initiale pour 2025
-
 <!-- tableau id=p011-t496 pages=11 -->
-en loi de finances initiale pour 2025
+- **Titre** : en loi de finances initiale pour 2025
 
 | Programmes | Crédits › AE | Crédits › CP | Crédits › dont titre 2 | Crédits › T2/Total des crédits | Plafond d’emplois › Effectifs en ETPT | Plafond d’emplois › % du total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -218,9 +216,9 @@ en loi de finances initiale pour 2025
 | s/ total MEN | 86 939,0 | 86 929,8 | 82 046,0 | 94,4 % | 1 078 986 | 98,6 % |
 | P 143 | 1 714,7 | 1 712,2 | 1 172,4 | 68,5 % | 15 872 | 1,4 % |
 | Total mission | 88 653,7 | 88 642,0 | 83 218,4 | 93,9 % | 1 094 858 | 100 % |
-<!-- /tableau -->
 
-Source : LFI
+- **Source** : LFI
+<!-- /tableau -->
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
@@ -264,10 +262,8 @@ La promulgation de la loi de finances pour 2025 le 15 février 2025 a privé de 
 
 ###### Tableau n° 2 : les crédits ouverts et disponibles au titre des services votés du MEN
 
-###### et les prévisions d’exécution, en M€
-
 <!-- tableau id=p014-t552 pages=14 -->
-et les prévisions d’exécution, en M€
+- **Titre** : et les prévisions d’exécution, en M€
 
 |  | Titre 2 › AE=CP | HT2 › AE | HT2 › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -278,7 +274,7 @@ et les prévisions d’exécution, en M€
 | Déblocage exceptionnel (P 139) |  | 73,2 | 73,2 | 73,2 | 73,2 |
 | Total des crédits disponibles | 19 913,2 | 1 723,9 | 1 384,3 | 21 637,1 | 21 297,5 |
 
-* Basculement de tous les AESH sur le titre 2 Source : Cour des comptes d’après données CBCM
+- **Note** : * Basculement de tous les AESH sur le titre 2 Source : Cour des comptes d’après données CBCM
 <!-- /tableau -->
 
 Au titre des services votés, le programme 143 a bénéficié d’une ouverture de crédits de 278,7 M€ en titre 2.  Sur le hors titre 2, le blocage de crédits a été abaissé à 50 % après avis du
@@ -294,10 +290,8 @@ Le budget de la mission Enseignement scolaire ouvert en LFI 2025 est en hausse d
 
 Pour la troisième année de suite, la loi de finances pour 2025 a été adoptée après que le gouvernement a engagé sa responsabilité en application de l’article 49-3 de la Constitution.
 
-###### Tableau n° 3 : la loi de finances initiale pour 2025, en M€
-
 <!-- tableau id=p015-t490 pages=15 -->
-Tableau n° 3 : la loi de finances initiale pour 2025, en M€
+- **Titre** : Tableau n° 3 : la loi de finances initiale pour 2025, en M€
 
 | Programmes | T2 › AE | T2 › CP | HT2 › AE | HT2 › CP | T2+HT2 › AE | T2+HT2 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -412,19 +406,17 @@ La méthodologie de programmation de ces crédits a été revue lors du PLF 2026
 
 ###### Tableau n° 4 : comparaison entre l’exercice 2025 et la prévision 2026
 
-###### des dépenses de personnel à destination de la formation, en M€
-
 <!-- tableau id=p021-t339 pages=21 -->
-des dépenses de personnel à destination de la formation, en M€
+- **Titre** : des dépenses de personnel à destination de la formation, en M€
 
 |  | P139 – action 10 | P140 – action 4 | P141 – action 10 | Total |
 | --- | --- | --- | --- | --- |
 | Prévision LFI 2025 | 125,9 | 965,8 | 734,6 | 1 826,4 |
 | Consommation 2025 | 52,1 | 352,7 | 236,0 | 640,8 |
 | Prévision LFI 2026 | 64,2 | 396,1 | 263,5 | 723,8 |
-<!-- /tableau -->
 
-Source : Cour d’après documents budgétaires et Chorus
+- **Source** : Cour d’après documents budgétaires et Chorus
+<!-- /tableau -->
 
 Néanmoins, ces crédits ne rendent pas compte de l’intégralité de la dépense de formation des personnels enseignants13. En outre, ils ne distinguent pas l’effort de formation initiale de celui de formation continue14. Comme la Cour l’a déjà recommandé15, il apparaît essentiel de procéder à une distinction claire dans les documents budgétaires entre ces deux dépenses, par exemple par l’introduction de sous-actions pertinentes. Cette opacité réduit en effet les capacités de suivi des moyens réellement engagés au regard des efforts programmés. Elle est d’autant plus préjudiciable que la réforme de la formation initiale des enseignants devrait être amorcée à la rentrée 2026.
 
@@ -439,10 +431,8 @@ La sous-consommation récurrente des crédits de formation des enseignants s’i
 
 ###### Tableau n° 5 : prévision et exécution des dépenses de masse salariales du P141
 
-###### par action, en M€
-
 <!-- tableau id=p022-t272 pages=22 -->
-par action, en M€
+- **Titre** : par action, en M€
 
 | Action | Prévision en LFI 2025 | Exécution 2025 | Différence | Consommation |
 | --- | --- | --- | --- | --- |
@@ -460,9 +450,9 @@ par action, en M€
 | 12 - Pilotage, administration et encadrement pédagogique | 4 125,89 | 4 404,70 | 278,80 | 106,8 % |
 | 13 - Personnels en situations diverses | 111,29 | 207,90 | 96,61 | 186,8 % |
 | Total | 39 002,13 | 38 601,57 | - 400,56 | 99,0 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données LFI et Chorus
+- **Source** : Cour des comptes, d’après données LFI et Chorus
+<!-- /tableau -->
 
 Comme illustré en Annexe n° 10 :, cette situation n’est pas récente. Elle découle du fait que le ministère n’effectue pas ses prévisions par action, mais par facteurs d’évolution de la masse salariale (glissement vieillesse-technicité, mesures catégorielles, etc.). Ces prévisions sont ensuite ventilées par action, sans que cette répartition n’ait réellement d’impact au niveau de la programmation. L’imputation budgétaire repose ainsi sur le statut et l’affectation principale des agents, et non sur la réalité de leur service effectif. Cette situation ne favorise pas la bonne information du citoyen comme de la représentation nationale. En outre, elle donne artificiellement l’impression que la mission dispose de réserves budgétaires. Cela a ainsi conduit au dépôt d’un amendement visant à « remédier à un défaut de sincérité » en minorant les crédits du programme de 1,1 Md€17.
 
@@ -505,10 +495,8 @@ Les crédits ouverts en LFI ont été abondés en gestion de 92,1 M€ en AE (+ 
 <!-- p. 25 -->
 <!-- entete-page: L’ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
-###### Tableau n° 6 : des crédits initiaux aux crédits consommés, en M€
-
 <!-- tableau id=p025-t135 pages=25 -->
-Tableau n° 6 : des crédits initiaux aux crédits consommés, en M€
+- **Titre** : Tableau n° 6 : des crédits initiaux aux crédits consommés, en M€
 
 |  | T2 › AE=CP | HT2 › AE | HT2 › CP | TOTAL › AE | TOTAL › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -533,17 +521,15 @@ Tableau n° 6 : des crédits initiaux aux crédits consommés, en M€
 | dont rétablissements de crédits |  |  |  | -117,6 | -117,6 |
 | Taux de consommation | 99,1 % | 94,2 % | 100,4 % | 98,8 % | 99,2 % |
 
-* hors reports vers 2026 et hors mouvement de fongibilité Source : Cour des comptes d’après Chorus et données ministères
+- **Note** : * hors reports vers 2026 et hors mouvement de fongibilité Source : Cour des comptes d’après Chorus et données ministères
 <!-- /tableau -->
 
 #### A - Les mouvements effectués par voie règlementaire
 
 Le montant total des reports de crédits s’élève à 360,8 M€ en AE et 44,6 M€ en CP. Les reports sont en baisse par rapport à 2024 tant en AE (- 33,3 M€ entre les exercices) qu’en CP (- 115,6 M€). Les reports concernent majoritairement des crédits de hors titre 2 des programmes du MEN.
 
-###### Tableau n° 7 : les reports de crédits effectués en 2025, en M€
-
 <!-- tableau id=p025-t634 pages=25 -->
-Tableau n° 7 : les reports de crédits effectués en 2025, en M€
+- **Titre** : Tableau n° 7 : les reports de crédits effectués en 2025, en M€
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -552,9 +538,9 @@ Tableau n° 7 : les reports de crédits effectués en 2025, en M€
 | Dont T2 | 5,68 | 5,68 |
 | Crédits généraux | 15,00 | 12,91 |
 | Total reports | 360,78 | 44,61 |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
@@ -571,10 +557,8 @@ Conformément aux recommandations de la circulaire du Premier ministre du 23 avr
 
 #### B - La réserve de précaution
 
-###### Tableau n° 8 : mise en réserve de crédits pour 2025, en M€
-
 <!-- tableau id=p026-t466 pages=26 -->
-Tableau n° 8 : mise en réserve de crédits pour 2025, en M€
+- **Titre** : Tableau n° 8 : mise en réserve de crédits pour 2025, en M€
 
 |  | Titre 2 › AE = CP | Hors titre 2 › AE | Hors titre 2 › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -584,9 +568,9 @@ Tableau n° 8 : mise en réserve de crédits pour 2025, en M€
 | Dégels | 296,0 | 9,6 | 13,5 | 299,7 | 303,6 |
 | Annulations de crédits gelés |  | 263,8 | 226,0 | 263,8 | 226,0 |
 | Réserve en fin de gestion | 120,1 | 0,0 | 0,0 | 126,0 | 126,0 |
-<!-- /tableau -->
 
-Source : ministères La présentation détaillée des crédits mis en réserve figure en Annexe n° 7 :. La réserve de précaution sur les programmes relevant du MEN.
+- **Source** : ministères La présentation détaillée des crédits mis en réserve figure en Annexe n° 7 :. La réserve de précaution sur les programmes relevant du MEN.
+<!-- /tableau -->
 
 [^20]: 20 Le détail des reports de crédits figure en Annexe n° 4.
 
@@ -643,10 +627,8 @@ Deux décrets de virement ont permis de redéployer des crédits entre les progr
 
 Le détail des décrets de transfert et de virement figure en Annexe n° 5.
 
-###### Tableau n° 9 : solde des transferts et virements de crédits intervenus en gestion, en M€
-
 <!-- tableau id=p029-t430 pages=29 -->
-Tableau n° 9 : solde des transferts et virements de crédits intervenus en gestion, en M€
+- **Titre** : Tableau n° 9 : solde des transferts et virements de crédits intervenus en gestion, en M€
 
 |  | T2 › AE=CP | HT2 › AE | HT2 › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -657,9 +639,9 @@ Tableau n° 9 : solde des transferts et virements de crédits intervenus en gest
 | 214 | 22,39 | 12,10 | 34,03 | 34,50 | 56,42 |
 | 143 | -9,45 | 0,39 | -0,11 | -9,06 | -9,56 |
 | Total | -7,42 | -35,83 | -30,20 | -43,25 | -37,61 |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 #### E - Les fonds de concours et attributions de produits
 
@@ -678,10 +660,8 @@ Sur le périmètre du MEN, le mouvement le plus élevé (30 M€) a été opér�
 
 Le détail des mesures de fongibilité asymétrique figure en Annexe n° 6 :.
 
-###### Tableau n° 10 : mouvements de fongibilité asymétrique, en M€
-
 <!-- tableau id=p030-t376 pages=30 -->
-Tableau n° 10 : mouvements de fongibilité asymétrique, en M€
+- **Titre** : Tableau n° 10 : mouvements de fongibilité asymétrique, en M€
 
 |  | Programmes | Montant |
 | --- | --- | --- |
@@ -692,9 +672,9 @@ Tableau n° 10 : mouvements de fongibilité asymétrique, en M€
 | ›› 214 - Soutien de la politique de l’éducation nationale |  | 9,9 M€ |
 | ›› 143 - Enseignement technique agricole |  | 33,1 M€ |
 | Total |  | 80,6 M€ |
-<!-- /tableau -->
 
-Source : MEN et MAASA
+- **Source** : MEN et MAASA
+<!-- /tableau -->
 
 En ce qui concerne l’enseignement technique agricole, le mouvement de fongibilité asymétrique qui abonde chaque année les crédits HT2 du programme 143 pour le financement des établissements privés du temps plein s’est élevé à 22,3 M€ (cf. point I -D -2 -). Le passage sur le titre 2 des AESH en CDD n’ayant pu être mis en œuvre par le ministère, un mouvement de fongibilité asymétrique de 6,8 M€ a été opéré en fin d’exercice afin d’abonder les crédits du hors titre 2, soit l’équivalent de 198,8 ETPT. Enfin, une fongibilité asymétrique de 4 M€ a été réalisée de fin de gestion afin de couvrir l’impasse sur le hors titre 2 par l’excédent prévisionnel constaté sur les crédits de titre 2 hors CAS Pensions. Ces crédits se sont avérés nécessaires pour permettre la délégation des subventions aux établissements privés sous contrat relevant du rythme approprié.
 
@@ -715,10 +695,8 @@ La loi de finances de fin de gestion (LFFG) adoptée en décembre 2025 a annulé
 
 Les crédits exécutés en 2025 s’élèvent à 87 690,2 M€ en AE et 87 745,9 M€ en CP. Les crédits continuent d’augmenter de 1,3 % en AE et de 1,6 % en CP, mais à un rythme moins soutenu que lors des exercices précédents (+ 4,5 % en 2023 et + 5,3 % en 2024). La dépense sur le titre 2 augmente de 2 Md€ en CP (+ 2,5 %) tandis que celle que HT2 recule de 672,6 M€ en CP (- 11,3 %) en raison du transfert en titre 2 de la rémunération des AESH et d’une partie des AED. Pour la première fois depuis 2014, l’augmentation de la dépense de titre 2 est majoritairement due au CAS Pensions (+ 1,4 Md€), et non à la masse salariale « active ».
 
-###### Tableau n° 11 : exécution de la dépense, en M€
-
 <!-- tableau id=p031-t510 pages=31 -->
-Tableau n° 11 : exécution de la dépense, en M€
+- **Titre** : Tableau n° 11 : exécution de la dépense, en M€
 
 |  | T2 › AE | T2 › CP | HT2 › AE | HT2 › CP | T2+HT2 › AE | T2+HT2 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -765,10 +743,8 @@ En 2025, le plafond d’emplois global de la mission a donc de nouveau progress�
 
 Concernant le plafond d’emploi des programmes d’enseignement, la tendance à la baisse observée en 2024 continue en 2025 (- 0,4 % pour le P140, - 0,2 % pour le P141 et - 0,3 % pour le P139), ce qui est à mettre en rapport avec la déprise démographique.
 
-###### Tableau n° 12 : plafond d’emplois 2025 par programme, en ETPT
-
 <!-- tableau id=p033-t399 pages=33 -->
-Tableau n° 12 : plafond d’emplois 2025 par programme, en ETPT
+- **Titre** : Tableau n° 12 : plafond d’emplois 2025 par programme, en ETPT
 
 |  | 140 - 1er degré public | 141 - 2nd degré public | 230 - Vie de l'élève | 139 - Ens privé 1er & 2nd degrés | 214 - Soutien | S/total MEN | 143 - Ens.tech. agricole | Total mission |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -783,9 +759,9 @@ Tableau n° 12 : plafond d’emplois 2025 par programme, en ETPT
 | Plafond d'emploi LFI 2025 | 341 540 | 451 083 | 124 815 | 132 607 | 28 941 | 1 078 986 | 15 872 | 1 094 858 |
 | Écart plafond LFI 2024 / LFI 2025 | -1 407 | -270 | 21 101 | -353 | 271 | 19 342 | 267 | 19 609 |
 | Evol. plafond LFI 2024 / LFI 2025 | -0, 4% | -0,1 % | 20,3 % | -0,3 % | 0,9 % | 1,8 % | 1,7 % | 1,8 % |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 En 2025, l’exécution est de nouveau marquée par une sous-réalisation du plafond d’emplois adopté en LFI. Elle est contenue par rapport aux années précédentes. Le plafond d’emploi a été consommé à hauteur de 99,1 % de la prévision en LFI (contre 99,5 % en 2024).
 
@@ -798,10 +774,8 @@ Source : ministères
 
 La sous-consommation du plafond d’emplois de la mission est essentiellement portée par le MEN qui affiche une sous-réalisation de 9 224 ETPT par rapport à la LFI. En 2025, c’est encore le programme 214 qui connait le taux d’exécution le plus bas (94,9 %).
 
-###### Tableau n° 13 : consommation du plafond d’emplois, en ETPT
-
 <!-- tableau id=p034-t453 pages=34 -->
-Tableau n° 13 : consommation du plafond d’emplois, en ETPT
+- **Titre** : Tableau n° 13 : consommation du plafond d’emplois, en ETPT
 
 | Prog. | 2024 › LFI + mouvements en gestion | 2024 › Réalisation | 2025 › LFI | 2025 › Mouve -ments en gestion | 2025 › LFI + mouve-ments en gestion | 2025 › Réali-sation | 2025 › Écart à la LFI | 2025 › Taux de consom-mation | Évolution 2024-2025 › Prévi-sions | Évolution 2024-2025 › Réalisa-tion |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -813,9 +787,9 @@ Tableau n° 13 : consommation du plafond d’emplois, en ETPT
 | S/total MEN | 1 059 682 | 1 054 131 | 1 078 986 | 36 | 1 079 022 | 1 069 762 | -9 224 | 99,1 % | 1,8 % | 1,5 % |
 | P 143 | 15 605 | 15 428 | 15 872 | -205 | 15 667 | 15 622 | -250 | 99,7 % | 0,4 % | 1,3 % |
 | Total MIES | 1 075 287 | 1 069 559 | 1 094 858 | -169 | 1 094 689 | 1 085 384 | -9 474 | 99,1 % | 1,8 % | 1,5 % |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 <!-- p. 35 -->
 <!-- entete-page: L’ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 -->
@@ -830,10 +804,8 @@ Des autorisations complémentaires en gestion ont augmenté de 500 ETP le schém
 
 ###### Tableau n° 14 : évolution du schéma d’emplois de la MIES (hors AED du MEN),
 
-###### en ETP
-
 <!-- tableau id=p035-t393 pages=35 -->
-en ETP
+- **Titre** : en ETP
 
 |  | Exécution 2023 | Exécution 2024 | LFI 2025 | Exécution 2025 |
 | --- | --- | --- | --- | --- |
@@ -843,7 +815,7 @@ en ETP
 | Schéma d’emplois réalisé | 1 997 | -419* |  | 1 799 |
 | Schéma d’emploi prévu | -1 974 | -2 420 | 1 955 |  |
 
-* hors AESH Note : personnels enseignants et non enseignants des programmes du MEN (hors AED) et du programme 143. Le détail du schéma d’emplois figure en Annexe n° 11 :. Source : ministères
+- **Note** : * hors AESH Note : personnels enseignants et non enseignants des programmes du MEN (hors AED) et du programme 143. Le détail du schéma d’emplois figure en Annexe n° 11 :. Source : ministères
 <!-- /tableau -->
 
 Le schéma d’emplois réalisé à l’échelle de la mission s’établit à + 1 799 ETP, dont + 1 844 ETP pour le MEN. Le schéma d’emploi prévu pour le P143 a été respecté. Par rapport à la programmation en LFI, le MEN a sur-consommé de 473 ETP le schéma d’emploi du P230, et sous-consommé de 629 ETP le solde, soit une sous-exécution totale de 155 ETP. En intégrant les autorisations en gestion, la sous-consommation totale augmente à 243 ETP, le schéma d’emploi des AESH étant sur-consommé de 77 ETP. Cette sous-consommation provient principalement des deux programmes d’enseignement public (- 277 ETP sur le P140 et - 133 ETP sur le P141), le programme 139 étant en surconsommation (+187 ETP).
@@ -853,10 +825,8 @@ Le schéma d’emplois réalisé à l’échelle de la mission s’établit à +
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
 
-###### Tableau n° 15 : exécution du schéma d’emplois du MEN par programme, en ETP
-
 <!-- tableau id=p036-t135 pages=36 -->
-Tableau n° 15 : exécution du schéma d’emplois du MEN par programme, en ETP
+- **Titre** : Tableau n° 15 : exécution du schéma d’emplois du MEN par programme, en ETP
 
 |  | Entrées | Sorties | Dont départs en retraite | Schéma d'emplois exécuté (a) | Schéma d'emplois prévu* (b) | Écart schéma d'emplois (a) - (b) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -867,17 +837,15 @@ Tableau n° 15 : exécution du schéma d’emplois du MEN par programme, en ETP
 | 214 | 1 963 | 1 908 | 613 | 55 | 48 | 7 |
 | Total MEN | 55 229 | 53 385 | 17 444 | 1 844 | 2 088 | -243 |
 
-* prenant en compte les autorisations complémentaires en gestion, augmentant le schéma d’emploi prévu de 88 ETP Source : MEN
+- **Note** : * prenant en compte les autorisations complémentaires en gestion, augmentant le schéma d’emploi prévu de 88 ETP Source : MEN
 <!-- /tableau -->
 
 Le total des sorties a été sous-estimé (- 3 759 ETP par rapport à la prévision), même si les départs en retraite se sont avérés de nouveau bien moins nombreux que prévu (- 1 436 ETP). Un affinement de l’estimation des effectifs réels de départs en retraite, en lien avec les régimes de retraite et leurs évolutions, serait nécessaire pour améliorer l’exécution du schéma d’emploi. Les entrées ont en revanche été moins nombreuses que prévu au MEN (- 3 912 ETP par rapport à la prévision) comme au MAASA (- 224 ETP).
 
 Le recours aux enseignants contractuels a continué de croître. Des actions ont été menées pour anticiper les besoins et fidéliser ces agents (recrutement anticipé avant la rentrée scolaire, notamment pour former les personnels, adaptation des durées des contrats, etc.).
 
-###### Tableau n° 16 : exécution du schéma d’emplois des personnels enseignants, en ETP
-
 <!-- tableau id=p036-t477 pages=36 -->
-Tableau n° 16 : exécution du schéma d’emplois des personnels enseignants, en ETP
+- **Titre** : Tableau n° 16 : exécution du schéma d’emplois des personnels enseignants, en ETP
 
 | Program -mes | ENSEIGNANTS (titulaires et contractuels) › Entrées (a) | ENSEIGNANTS (titulaires et contractuels) › Sorties (b) | ENSEIGNANTS (titulaires et contractuels) › dont départs en retraite | ENSEIGNANTS (titulaires et contractuels) › Schéma d'emplois réalisé (a) - (b) | ENSEIGNANTS (titulaires et contractuels) › Schéma d'emploi s prévu en LFI | ENSEIGNANTS (titulaires et contractuels) › Écarts au schéma d'emplois | ENSEIGNANTS STAGIAIRES › Entrées (a) | ENSEIGNANTS STAGIAIRES › Sorties (b) | ENSEIGNANTS STAGIAIRES › Schéma d'emploi s réalisé (a) - (b) | ENSEIGNANTS STAGIAIRES › Schéma d'emploi s prévu en LFI | ENSEIGNANTS STAGIAIRES › Écarts au schéma d'emplois |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -889,9 +857,9 @@ Tableau n° 16 : exécution du schéma d’emplois des personnels enseignants, e
 | S/total MEN | 25 874 | 27 227 | 14 372 | -1 353 | -205 | -1 148 | 18 944 | 18 523 | 421 | 0 | 421 |
 | 143 | 893 | 926 | 212 | - 33 |  | - 33 | nd | nd | nd | nd | nd |
 | Total MIES | 26 767 | 28 153 | 14 584 | -1 386 | -205 | -1 181 | 18 944 | 18 523 | 421 | 0 | 421 |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 <!-- p. 37 -->
 <!-- entete-page: L’ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 37 -->
@@ -900,10 +868,8 @@ Source : ministères
 
 En 2025, le montant des crédits de titre 2 consommés sur le périmètre de la mission a été de 82,482 Md€, soit un taux d’exécution de 99,1 % au regard des crédits ouverts en LFI, en baisse par rapport à 2024 (99,6 %). Cette sous-exécution résulte majoritairement d’une sous-consommation du CAS Pensions : la dépense de titre 2 hors CAS Pensions se monte à 58,821 Md€, soit seulement 73 M€ de moins que les crédits ouverts en LFI.
 
-###### Tableau n° 17 : prévision et consommation des crédits T2, en M€
-
 <!-- tableau id=p037-t243 pages=37 -->
-Tableau n° 17 : prévision et consommation des crédits T2, en M€
+- **Titre** : Tableau n° 17 : prévision et consommation des crédits T2, en M€
 
 |  | P 140 | P 141 | P 230 | P 139 | P 214 | S / total MEN | P 143 | Total mission |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -920,24 +886,22 @@ Tableau n° 17 : prévision et consommation des crédits T2, en M€
 | Taux d'exécution CAS | 98,6 % | 97,4 % | 96,9 % | 97,9 % | 98,6 % | 97,9 % | 97,7 % | 98 % |
 | Taux d'exécution T2 hors CAS | 100 % | 100 % | 100 % | 100 % | 99,9 % | 100 % | 99,2 % | 100 % |
 
-* après fongibilité asymétrique, et dont 5,7 M€ de reports de FDC sur 2025 Source : ministères et Chorus
+- **Note** : * après fongibilité asymétrique, et dont 5,7 M€ de reports de FDC sur 2025 Source : ministères et Chorus
 <!-- /tableau -->
 
 La dépense de titre 2 de la MIES croit de 2,02 M€ (+ 2,5 %), mettant ainsi fin à la période de croissance accélérée observée depuis 202128. Cette hausse est en trompe-l’œil : en neutralisant le CAS Pensions et le transfert des AESH et AED, l’augmentation de la dépense de masse salariale « active » de la mission est de 226 M€ (cf. partie V -).
 
-###### Tableau n° 18 : évolution des crédits T2 de la mission, en Md€
-
 <!-- tableau id=p037-t585 pages=37 -->
-Tableau n° 18 : évolution des crédits T2 de la mission, en Md€
+- **Titre** : Tableau n° 18 : évolution des crédits T2 de la mission, en Md€
 
 |  | exécution 2024 | LFI 2025 | exécution 2025 | Evol. 24/25 en Md€ | Evol. 24/25 en % | Taux exécution |
 | --- | --- | --- | --- | --- | --- | --- |
 | T2 hors CAS Pensions | 58,19 | 58,89 | 58,82 | 0,63 | 1,1% | 99,9% |
 | CAS Pensions | 22,27 | 24,32 | 23,66 | 1,39 | 6,3% | 97,3% |
 | Total T2 | 80,46 | 83,22 | 82,48 | 2,02 | 2,5% | 99,1% |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 [^28]: 28 La dépense de titre 2 avait augmenté de 4,77 Md€ (+ 6,3 %) en 2024, 3,49 Md€ (+ 4,8 %) en 2023, 2,27 Md€ en 2022 (+ 3,2 %) et 1,38 Md€ en 2021 (+ 2 %).
 
@@ -946,10 +910,8 @@ Source : ministères
 
 Comme illustré ci-dessous, l’augmentation de la masse salariale « active » a été inférieure à celle des emplois consommés, illustrant l’effort budgétaire consenti par la mission.
 
-###### Tableau n° 19 : évolution des emplois et de la masse salariale hors CAS Pensions en exécution
-
 <!-- tableau id=p038-t189 pages=38 -->
-Tableau n° 19 : évolution des emplois et de la masse salariale hors CAS Pensions en exécution
+- **Titre** : Tableau n° 19 : évolution des emplois et de la masse salariale hors CAS Pensions en exécution
 
 |  | Emplois en ETPT › 2024 | Emplois en ETPT › 2025 | Emplois en ETPT › Evol. | Emplois en ETPT › % | Masse salariale hors CAS Pensions, en M€ › 2024 | Masse salariale hors CAS Pensions, en M€ › 2025 | Masse salariale hors CAS Pensions, en M€ › Evol. | Masse salariale hors CAS Pensions, en M€ › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -961,9 +923,9 @@ Tableau n° 19 : évolution des emplois et de la masse salariale hors CAS Pensio
 | S/total MEN | 1 054 131 | 1 069 762 | 15 631 | 1,5% | 57 335,5 | 57 948,2 | 612,7 | 1,1 % |
 | P 143 | 15 428 | 15 622 | 194 | 1,3% | 857,7 | 873,1 | 15,5 | 1,8 % |
 | Total MIES | 1 069 559 | 1 085 384 | 15 825 | 1,5% | 58 193,2 | 58 821,4 | 628,2 | 1,1 % |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 L’évolution de la dépense de titre 2 peut être décomposée en quatre déterminants :
 
@@ -979,10 +941,8 @@ Après trois années marquées par l’importance des mesures catégorielles et 
 
 ###### Tableau n° 20 : les composantes de l’évolution de la masse salariale hors CAS Pensions,
 
-###### en M€
-
 <!-- tableau id=p038-t576 pages=38 -->
-en M€
+- **Titre** : en M€
 
 |  | MEN | MAASA | Total |
 | --- | --- | --- | --- |
@@ -1033,10 +993,8 @@ La réduction de la dépense du MEN30 a principalement porté sur le Pacte ensei
 
 La dépense en heures supplémentaires32 du MEN s’est élevée à 1 492,14 M€ (hors charges), en baisse pour la deuxième année consécutive (- 45 M€, soit - 3 % par rapport à 2024). Comme en 2024, cette diminution résulte de deux effets contraires. Les HSA, prédominantes, connaissent une légère augmentation pour compenser de moindres recrutements dans le second degré. Au contraire, les HSE connaissent une baisse importante (- 23 %), traduction de l’effort d’économie réalisé. La hausse des dépenses d’HI (+ 8 %) résulte à la fois de l’augmentation de leur coût unitaire et de celle du contingent, liée à la croissance du nombre d’étudiants en CPGE.
 
-###### Tableau n° 21 : les heures supplémentaires au MEN (dépense hors charges)
-
 <!-- tableau id=p040-t484 pages=40 -->
-Tableau n° 21 : les heures supplémentaires au MEN (dépense hors charges)
+- **Titre** : Tableau n° 21 : les heures supplémentaires au MEN (dépense hors charges)
 
 | Heures | 2023 › Dépenses en M€ | 2023 › Évaluation des contingents | 2024 › Dépenses en M€ | 2024 › Évaluation des contingents | 2025 › Dépenses en M€ | 2025 › Évaluation des contingents | Évolution des dépenses 24/25 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1056,10 +1014,8 @@ Périmètre : programmes 140, 141, 230 et 139, dépenses hors charges. Source : 
 
 Outre les heures supplémentaires, les indemnités pour missions particulières (IMP)33 ont aussi participées à l’effort d’économie. Ainsi, après une forte progression de la dépense entre 2020 et 2024 (+ 12,9 %), l’exercice a vu une baisse de 4,4 % de la dépense associée, touchant l’ensemble des programmes du MEN.
 
-###### Tableau n° 22 : évolution des indemnités pour missions particulières (IMP), hors charges
-
 <!-- tableau id=p041-t216 pages=41 -->
-Tableau n° 22 : évolution des indemnités pour missions particulières (IMP), hors charges
+- **Titre** : Tableau n° 22 : évolution des indemnités pour missions particulières (IMP), hors charges
 
 | Programmes | 2023 › Dépenses en M€ | 2024 › Dépenses en M€ | 2025 › Dépenses en M€ | 2025 › Nombre | Évolution 24/25 |
 | --- | --- | --- | --- | --- | --- |
@@ -1068,9 +1024,9 @@ Tableau n° 22 : évolution des indemnités pour missions particulières (IMP), 
 | 141 | 130,65 | 128,35 | 122,43 | 97 947 | -4,6 % |
 | 230 | 4,64 | 4,37 | 4,31 | 3 448 | -1,4 % |
 | Total | 161,57 | 163,15 | 156,03 | 124 825 | -4,4 % |
-<!-- /tableau -->
 
-Source : MEN
+- **Source** : MEN
+<!-- /tableau -->
 
 L’effort d’économie réalisé par le MEN sur les heures supplémentaires et les IMP a dépassé de 21 M€ celui prévu en LFI.
 
@@ -1114,10 +1070,8 @@ Le passage sur le titre 2 des assistants d’éducation (AED) dès lors qu’ils
 
 Pour le MEN, ce mouvement a concerné 2 562 ETP en 2025, en baisse par rapport à 2024 (2 869 ETP) et à un niveau inférieur aux prévisions de la LFI (2 700 ETP). Néanmoins, le plafond d’emploi programmé a été légèrement dépassé (8 731 ETPT contre 8 464 ETPT). Cela est dû à des passages en CDI intervenant plus tôt que prévu, car la LFI prévoit que les agents concernés passent en CDI à la rentrée scolaire, alors qu’ils le font à la date anniversaire de leur contrat. Les AED en CDI représentent 16,7 % des emplois d’AED du MEN.
 
-###### Tableau n° 23 : évolution des effectifs et dépenses des AED du MEN (T2 et HT2)
-
 <!-- tableau id=p043-t304 pages=43 -->
-Tableau n° 23 : évolution des effectifs et dépenses des AED du MEN (T2 et HT2)
+- **Titre** : Tableau n° 23 : évolution des effectifs et dépenses des AED du MEN (T2 et HT2)
 
 | Exécution 2025 | Effectifs en ETPT | Montant en M€ | Solde entrées/sorties 24/25 |
 | --- | --- | --- | --- |
@@ -1125,9 +1079,9 @@ Tableau n° 23 : évolution des effectifs et dépenses des AED du MEN (T2 et HT2
 | AED en CDD (HT2) | 41 292 | 1 347,5 | - 2 318 |
 | AED prépro* (HT2) | 2 155 | 64,3 | - 980 |
 | Total | 52 178 | 1 697,7 | - 598 |
-<!-- /tableau -->
 
-Note : l’évolution des effectifs prend en compte l’extension en année pleine des mouvements réalisés en 2024. * Dispositif en voie d’extinction. Source : MEN
+- **Note** : l’évolution des effectifs prend en compte l’extension en année pleine des mouvements réalisés en 2024. * Dispositif en voie d’extinction. Source : MEN
+<!-- /tableau -->
 
 Concernant l’enseignement agricole aussi, le nombre de passage d’AED sous le plafond d’emploi (52,8 ETPT) est plus faible que l’année dernière (59,7 ETPT) et inférieur aux prévisions de la LFI (59 ETPT). Sur les 1 294,5 ETPT d’AED rémunérés par le P143, seuls 159,5 ETPT le sont sur le titre 2, soit 12,3 % des emplois.
 
@@ -1148,10 +1102,8 @@ Le plafond des crédits ouverts pendant la période des services votés a été 
 
 ###### Tableau n° 24 : la consommation des crédits hors titre 2 pendant la période
 
-###### des services votés, en M€
-
 <!-- tableau id=p044-t284 pages=44 -->
-des services votés, en M€
+- **Titre** : des services votés, en M€
 
 | Programmes | Crédits ouverts au titre des services votés › AE | Crédits ouverts au titre des services votés › CP | Dérogations obtenues › AE | Dérogations obtenues › CP | Crédits consommés au 14/02/25 › AE | Crédits consommés au 14/02/25 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1163,9 +1115,9 @@ des services votés, en M€
 | Sous-total MEN | 1 444,6 | 1 419,1 | 73,3 | 73,3 | 658,9 | 633,4 |
 | 143 | 145,7 | 145,7 | 145,7 | 145,7 | 72,2 | 63,4 |
 | Total MIES | 1 590,3 | 1 564,8 | 219,0 | 219,0 | 731,1 | 696,8 |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 ###### 2 - Des dépenses de fonctionnement en baisse
 
@@ -1173,10 +1125,8 @@ Les crédits de titre 3 ouverts en LFI 2025 s’élevaient à 839,4 M€ en AE e
 
 En exécution, les dépenses de fonctionnement s’élèvent à 805,5 M€ en AE et à 823,9 M€ en CP. Le montant des autorisations d’engagement consommé est en net recul, de 202,1 M€, principalement sur le programme 214 (- 180,3 M€), tandis que celui des crédits de paiement baisse de 18,2 M€.
 
-###### Tableau n° 25 : les dépenses de fonctionnement, CP en M€
-
 <!-- tableau id=p044-t654 pages=44-45 -->
-Tableau n° 25 : les dépenses de fonctionnement, CP en M€
+- **Titre** : Tableau n° 25 : les dépenses de fonctionnement, CP en M€
 
 | Programmes | LFI 2024 | Exécution 2024 | LFI 2025 | Exécution 2025 | Évolution 24/25 | Évolution 24/25 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1216,19 +1166,17 @@ Les dépenses de fonctionnement du programme 143 – Enseignement technique agri
 
 Les dépenses d’intervention de la mission (4,3 Md€ dont 3,7 Md€ pour le MEN et 0,6 Md€ pour le MAASA) sont en recul pour la troisième année consécutive de 625,4 M€ en CP (- 12,7 %) en raison principalement de l’achèvement du transfert de la rémunération des AESH vers le titre 2 et de celle d’une partie des AED. Cette baisse concerne principalement le programme 230 − Vie scolaire (- 517,3 M€), mais affecte également tous les autres programmes de la mission.
 
-###### Tableau n° 26 : les dépenses d’intervention par catégories, en M€
-
 <!-- tableau id=p046-t373 pages=46 -->
-Tableau n° 26 : les dépenses d’intervention par catégories, en M€
+- **Titre** : Tableau n° 26 : les dépenses d’intervention par catégories, en M€
 
 |  | MEN | P143 | Total | Évolution 24/25 | Évolution 24/25 |
 | --- | --- | --- | --- | --- | --- |
 | Dépenses de guichet | 1 839,8 | 546,2 | 2 386,0 | - 211,4 | - 8,1 % |
 | Dépenses discrétionnaires | 1 900,7 | 10,8 | 1 911,5 | - 414,0 | - 17,8 % |
 | Total | 3 740,5 | 557,0 | 4 297,5 | - 625,4 | - 12,7 % |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 a) Les dépenses de guichet
 
@@ -1279,10 +1227,8 @@ Les dépenses d’investissement de la mission s’élèvent à 114,8 M€ en AE
 <!-- p. 49 -->
 <!-- entete-page: L’ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 49 -->
 
-###### Tableau n° 27 : les dépenses d’investissement, en M€
-
 <!-- tableau id=p049-t135 pages=49 -->
-Tableau n° 27 : les dépenses d’investissement, en M€
+- **Titre** : Tableau n° 27 : les dépenses d’investissement, en M€
 
 |  | 2024 › AE | 2024 › CP | 2025 › AE | 2025 › CP | Évolution 24/25 › AE | Évolution 24/25 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1293,9 +1239,9 @@ Tableau n° 27 : les dépenses d’investissement, en M€
 | Grands projets informatiques | 24,7 | 26,8 | 17,6 | 17,3 | -7,1 | -9,5 |
 | Autres immobilisations | 2,8 | 2,7 | 3,1 | 3,2 | 0,3 | 0,5 |
 | Total | 164,2 | 169,5 | 113,9 | 141,3 | -50,3 | -28,3 |
-<!-- /tableau -->
 
-Source : MEN
+- **Source** : MEN
+<!-- /tableau -->
 
 Les constructions scolaires en outre-mer (50,9 M€ en AE et 64,4 M€ en CP) concernent essentiellement les établissements de Mayotte. Outre la construction de nouvelles infrastructures scolaires financées dans le cadre du contrat de convergence et de transformation (CCT) 2024-202743, le ministère doit assumer le coût de la reconstruction des établissements scolaires du second degré endommagés par le cyclone Chido estimé à 55 M€ pour le second degré. Un redéploiement provisoire de crédits a permis de financer la reconstruction des 33 établissements scolaires endommagés, mais ce redéploiement a pour conséquence le rééchelonnement de la programmation de constructions nouvelles.
 
@@ -1387,10 +1333,8 @@ L’effort de ralentissement de la dépense est plus important que celui qui ét
 
 ###### Tableau n° 28 : évolution des plafonds de crédits de paiements de la mission
 
-###### Enseignement scolaire 2023-2026 (hors CAS Pensions), en Md€
-
 <!-- tableau id=p053-t245 pages=53 -->
-Enseignement scolaire 2023-2026 (hors CAS Pensions), en Md€
+- **Titre** : Enseignement scolaire 2023-2026 (hors CAS Pensions), en Md€
 
 |  | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- |
@@ -1398,9 +1342,9 @@ Enseignement scolaire 2023-2026 (hors CAS Pensions), en Md€
 | LFI votée | 60,26 | 64,36 | 64,32 | 64,46 |
 | Écart LPFP / LFI | -0,04 | 0,16 | -0,78 | -0,94 |
 | Exécution | 60,26 | 64,13 | 64,09 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données LPFP 2023-2027 et LFI 2026
+- **Source** : Cour des comptes d’après données LPFP 2023-2027 et LFI 2026
+<!-- /tableau -->
 
 La trajectoire budgétaire prévue par la LPFP a été rendue caduque par la mise en place d’un plan budgétaire et structurel à moyen terme (PSMT). Ce plan, envoyé à la Commission européenne en octobre 2024 et couvrant la période 2025-2029, présente une nouvelle trajectoire pour les finances publiques et un allongement de la période d’ajustement budgétaire de quatre à sept ans. Dans ce cadre, les amendements adoptés en commission mixte ont diminué les crédits de la mission de 175,1 M€ en CP, dont 97,4 M€ sur le hors-titre 2 (soit 1,8 % de ces titres). Des économies supplémentaires ont été réalisées en gestion, principalement sur les crédits hors titre 2 (226 M€ de CP ont été annulés). En effet, la rigidité de la dépense de masse salariale fait peser mécaniquement l’essentiel de l’effort sur les crédits de hors titre 2.
 
@@ -1736,10 +1680,8 @@ INTRODUCTION
 
 Les dépenses fiscales de la MIES sont estimées pour 2025 à 1 250 M€ (1,4 % des crédits de la MIES), en hausse de 120 M€ par rapport à 2024 (données provisoires). Elles se déclinent en dépenses fiscales à titre principal (229 M€, + 8 M€) et en dépenses fiscales à titre subsidiaire (1 021 M€, + 112 M€).
 
-###### Tableau n° 29 : dépenses fiscales depuis 2023, en M€
-
 <!-- tableau id=p069-t440 pages=69 -->
-Tableau n° 29 : dépenses fiscales depuis 2023, en M€
+- **Titre** : Tableau n° 29 : dépenses fiscales depuis 2023, en M€
 
 |  | de manière principale › 2023 | Dépenses fiscales contribuant au programme | Dépenses fiscales contribuant au programme › de manière principale › 2024 | Dépenses fiscales contribuant au programme › de manière principale › 2025 | Dépenses fiscales contribuant au programme › de manière subsidiaire › 2023 | Dépenses fiscales contribuant au programme › de manière subsidiaire › 2024 | Dépenses fiscales contribuant au programme › de manière subsidiaire › 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1752,9 +1694,9 @@ Tableau n° 29 : dépenses fiscales depuis 2023, en M€
 | 730207 – Taux de 10 % pour les recettes provenant de la fourniture des repas par les cantines d’entreprises ou d’administrations, et taux de 5,5 % pour la fourniture de repas par des prestataires dans les établissements publics ou privés d’enseignement du 1er et 2nd degré ainsi que pour les repas livrés par des fournisseurs extérieurs aux cantines scolaires et universitaires |  |  |  |  | 149 | 173 | 174 |
 | Total programme 230 |  | 222 | 221 | 229 | 149 | 173 | 174 |
 | Ensemble |  | 222 | 221 | 229 | 807 | 909 | 1 021 |
-<!-- /tableau -->
 
-Source : réponses du MEN. Note : chiffrage définitif pour 2023 et 2024, estimations pour 2025. * La réduction d’impôt pour frais de scolarité dans l’enseignement secondaire est également rattachée au programme 143 à titre subsidiaire. Le montant rattaché à chaque programme n’est pas connu.
+- **Source** : réponses du MEN. Note : chiffrage définitif pour 2023 et 2024, estimations pour 2025. * La réduction d’impôt pour frais de scolarité dans l’enseignement secondaire est également rattachée au programme 143 à titre subsidiaire. Le montant rattaché à chaque programme n’est pas connu.
+<!-- /tableau -->
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
@@ -1841,10 +1783,8 @@ Les opérateurs sont majoritairement financés par le MEN qui leur verse une sub
 
 ###### Tableau n° 30 : subventions pour charge de service public attribuées aux opérateurs,
 
-###### en M€
-
 <!-- tableau id=p074-t149 pages=74 -->
-en M€
+- **Titre** : en M€
 
 | Opérateurs | LFI 2024 | Exéc. 2024 | PLF 2025 | LFI 2025 | Exéc. 2025 | Évolution LFI 24/25 | Évolution exécution 24/25 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1854,9 +1794,9 @@ en M€
 | ONISEP | 21,5 | 21,2 | 22,7 | 17,2 | 19,8 | -4,3 | -1,4 |
 | Réseau Canopé | 83,3 | 81,8 | 85,0 | 83,0 | 81,4 | -0,2 | -0,4 |
 | Total | 149,9 | 141,3 | 151,1 | 142,3 | 135,9 | -7,6 | -5,4 |
-<!-- /tableau -->
 
-Source : MEN et PAP 2025
+- **Source** : MEN et PAP 2025
+<!-- /tableau -->
 
 Les crédits votés en LFI sont inférieurs de 7,6 M€ par rapport à ceux votés en LFI 2024. Les dotations prévues en PLF ont été revues à la baisse. Un amendement a réduit de 5 M€ les crédits du programme 214 destinés à l’ONISEP en raison du transfert aux régions des compétence sur l’information à l’orientation. En gestion, les subventions aux opérateurs ont été réduites de 6,4 M€ par rapport aux crédits votés.
 
@@ -1864,10 +1804,8 @@ Les crédits votés en LFI sont inférieurs de 7,6 M€ par rapport à ceux vot�
 
 Le plafond d’emplois des opérateurs a été abaissé de 30 ETPT en LFI et s’élève à 2 830 ETPT. Il a subi une baisse de 168 ETPT depuis 2023. En exécution, il s’établit à 2 661 ETPT (- 46 ETPT par rapport à 2024), ce qui correspond à une sous-exécution globale du plafond d’emplois de 169 ETPT. Le Céreq, l’ONISEP et le Réseau Canopé n’ont pas saturé leur plafond afin de maîtriser leur masse salariale. Le CNED, en raison de la hausse des élèves inscrits, et FEi qui s’est vu confier de nouvelles missions, voient leur plafond progresser en exécution, respectivement de + 16 ETPT et + 6 ETPT.
 
-###### Tableau n° 31 : emplois sous plafond législatif des opérateurs, en ETPT
-
 <!-- tableau id=p074-t555 pages=74 -->
-Tableau n° 31 : emplois sous plafond législatif des opérateurs, en ETPT
+- **Titre** : Tableau n° 31 : emplois sous plafond législatif des opérateurs, en ETPT
 
 | Opérateurs | LFI 2024 | Exéc. 2024 | LFI 2025 | Exéc. 2025 | Évolution |
 | --- | --- | --- | --- | --- | --- |
@@ -1877,9 +1815,9 @@ Tableau n° 31 : emplois sous plafond législatif des opérateurs, en ETPT
 | ONISEP | 322 | 302 | 316 | 295 | -7 |
 | Réseau Canopé | 1 261 | 1 189 | 1 237 | 1 134 | -55 |
 | Total | 2 860 | 2 707 | 2 830 | 2 655 | -52 |
-<!-- /tableau -->
 
-Source : MEN
+- **Source** : MEN
+<!-- /tableau -->
 
 [^99]: 99 La SCSP de FEi avait été annulée en gestion en 2024 en raison des mesures de maîtrise de la trajectoire des finances publiques.
 
@@ -1893,18 +1831,16 @@ LES MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE L’ENSEIGNEMENT SCOLAIRE
 
 Source : MEN
 
-###### Tableau n° 32 : emplois des opérateurs sous plafond et hors plafond, en ETPT
-
 <!-- tableau id=p075-t392 pages=75 -->
-Tableau n° 32 : emplois des opérateurs sous plafond et hors plafond, en ETPT
+- **Titre** : Tableau n° 32 : emplois des opérateurs sous plafond et hors plafond, en ETPT
 
 |  | 2023 | 2024 | 2025 | Variation 2023-2025 |
 | --- | --- | --- | --- | --- |
 | Emplois sous plafond | 2 730 | 2 701 | 2 655 | - 75 |
 | Emplois hors plafond | 120 | 131 | 132 | 12 |
-<!-- /tableau -->
 
-Source : MEN
+- **Source** : MEN
+<!-- /tableau -->
 
 Les emplois hors plafond ont progressé de 12 ETPT depuis 2023 en raison des projets dans lesquels sont engagés plusieurs opérateurs : les Territoires Numériques Éducatifs portés par Réseau Canopé, la plateforme Avenir(s) de l’ONISEP et le projet Académie Numérique du CNED. Tous ces projets sont financés par les programmes d’investissement d’avenir, de la mission Investir pour la France de 2030.
 
@@ -2069,10 +2005,8 @@ RERS Repères et références statistiques RETREP Régime temporaire de retraite
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
 
-##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
-
 <!-- tableau id=p084-t161 pages=84 -->
-Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
+- **Titre** : Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
 | Titre de la publication |  | Date de la |
 | --- | --- | --- |
@@ -2097,10 +2031,8 @@ Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien a
 
 ##### Annexe n° 2 : suivi des recommandations formulées au titre de
 
-##### l’exécution budgétaire 2024
-
 <!-- tableau id=p085-t161 pages=85-86 -->
-l’exécution budgétaire 2024
+- **Titre** : l’exécution budgétaire 2024
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2024 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -2113,7 +2045,7 @@ l’exécution budgétaire 2024
 |  | (recommandation reformulée) (MEN, MAASA). | Le MAASA indique qu’il ne prévoit pas de basculer tous les AED en titre 2 d’ici 2026. | masquer l’importance des effectifs relevant de la mission Cette recommandation peut donc être reconduite dans l’attente de sa mise en œuvre. |  |
 | 7 | Indiquer, au niveau de la présentation stratégique de la mission, la dépense publique par élève aux différents niveaux de formation, et distinguer enseignements public, privé sous contrat et technique agricole (recommandation reformulée) (MEN). | Le ministère considère que la publication par la DEPP de la dépense intérieure d’éducation couvre partiellement cette recommandation. Il n’est pas favorable à l’affichage d’un coût ventilé par niveau de formation, en raison de la complexité du calcul sous-jacent (notamment à cause des problèmes d’imputation soulignés en partie Chapitre I I -E -2 - du présent rapport). | Pour fiables qu’elles soient, les publications de la DEPP n’ont pas vocation à se substituer aux documents budgétaires. En outre, la dépense par élève figurait dans les documents budgétaires jusqu’en 2022, la réintroduire semble donc techniquement réalisable. | Non mis en œuvre |
 
-* Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
+- **Note** : * Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
 <!-- /tableau -->
 
 <!-- p. 86 -->
@@ -2125,10 +2057,8 @@ ANNEXES
 
 87
 
-##### Annexe n° 3 : loi de finances initiale pour 2025
-
 <!-- tableau id=p087-t144 pages=87 -->
-Annexe n° 3 : loi de finances initiale pour 2025
+- **Titre** : Annexe n° 3 : loi de finances initiale pour 2025
 
 | Programmes | 2024 › AE | 2024 › CP | 2025 › AE | 2025 › CP | Évolution 24/25 › AE | Évolution 24/25 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2153,17 +2083,15 @@ Annexe n° 3 : loi de finances initiale pour 2025
 | Total MIES | 87 105,63 | 87 002,15 | 88 653,73 | 88 642,00 | 1,8 % | 1,9 % |
 | Titre 2 - Dépenses de personnel | 80 744,72 | 80 744,72 | 83 218,35 | 83 218,35 | 3,1 % | 3,1 % |
 | Hors titre 2 | 6 360,91 | 6 257,43 | 5 435,38 | 5 423,65 | -14,6 % | -13,3 % |
-<!-- /tableau -->
 
-Source : LFI
+- **Source** : LFI
+<!-- /tableau -->
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
 
-###### Tableau n° 33 : les modifications apportées au PLF 2025, en M€
-
 <!-- tableau id=p088-t135 pages=88 -->
-Tableau n° 33 : les modifications apportées au PLF 2025, en M€
+- **Titre** : Tableau n° 33 : les modifications apportées au PLF 2025, en M€
 
 | Prog. | Titre 2 › PLF › AE=CP | Titre 2 › Amendements › AE=CP | Titre 2 › LFI › AE=CP | Hors titre 2 › PLF › AE | Hors titre 2 › PLF › CP | Hors titre 2 › Amendements › AE | Hors titre 2 › Amendements › CP | Hors titre 2 › LFI › AE | Hors titre 2 › LFI › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2174,14 +2102,12 @@ Tableau n° 33 : les modifications apportées au PLF 2025, en M€
 | 214 | 2 147,5 | -2,0 | 2 145,5 | 852,5 | 833,3 | -10,8 | -10,8 | 841,7 | 822,6 |
 | 143 | 1 176,3 | -3,9 | 1 172,4 | 556,5 | 554,7 | -14,2 | -14,9 | 542,4 | 539,8 |
 | Total | 83 296,1 | -77,7 | 83 218,4 | 5 532,1 | 5 521,1 | -96,7 | -97,4 | 5 435,4 | 5 423,6 |
+
+- **Source** : MEN et MAASA
 <!-- /tableau -->
 
-Source : MEN et MAASA
-
-###### Tableau n° 34 : les amendements au PLF 2025 adoptés par le Parlement, en M€
-
 <!-- tableau id=p088-t358 pages=88 -->
-Tableau n° 34 : les amendements au PLF 2025 adoptés par le Parlement, en M€
+- **Titre** : Tableau n° 34 : les amendements au PLF 2025 adoptés par le Parlement, en M€
 
 | Amendement | Prog. | Hors titre 2 › AE | Hors titre 2 › CP | Titre 2 › AE | Titre 2 › CP | Montant › AE | Montant › CP | Objet |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2229,17 +2155,15 @@ ANNEXES
 |  |  |  |  |  |  |  |  | jeunes |
 | Sous total |  |  |  |  |  | 0,0 | 0,0 | victimes de harcèlement |
 | TOTAL |  | -82,5 | -82,5 | -73,8 | -73,8 | -156,3 | -156,3 |  |
-<!-- /tableau -->
 
-Source : MEN et MAASA
+- **Source** : MEN et MAASA
+<!-- /tableau -->
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
 
-##### Annexe n° 4 : les reports de crédits
-
 <!-- tableau id=p090-t144 pages=90 -->
-Annexe n° 4 : les reports de crédits
+- **Titre** : Annexe n° 4 : les reports de crédits
 
 |  |  | Total reports › AE | Total reports › CP | dont T2 › AE | dont T2 › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -2264,9 +2188,9 @@ Annexe n° 4 : les reports de crédits
 | + |  | 0 | 0 | 0 | 0 |
 |  | Total reports P143 | 360 779 293 | 44 607 997 | 5 684 769 | 5 684 769 |
 | Total MIES |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 ###### Graphique n° 10 : les reports de crédits
 
@@ -2278,10 +2202,8 @@ ANNEXES
 
 91
 
-##### Annexe n° 5 : les décrets de transfert et de virement, en milliers d’euros
-
 <!-- tableau id=p091-t145 pages=91-92 -->
-Annexe n° 5 : les décrets de transfert et de virement, en milliers d’euros
+- **Titre** : Annexe n° 5 : les décrets de transfert et de virement, en milliers d’euros
 
 | Transferts entrants | Prog. | T2 | HT2 › AE | HT2 › CP | ETPT |
 | --- | --- | --- | --- | --- | --- |
@@ -2410,10 +2332,8 @@ ANNEXES
 
 97
 
-##### Annexe n° 6 : les mouvements de fongibilité asymétrique, en milliers d'euros
-
 <!-- tableau id=p097-t161 pages=97 -->
-Annexe n° 6 : les mouvements de fongibilité asymétrique, en milliers d'euros
+- **Titre** : Annexe n° 6 : les mouvements de fongibilité asymétrique, en milliers d'euros
 
 | Programmes | Montant en k€ | Motif |
 | --- | --- | --- |
@@ -2434,17 +2354,15 @@ Annexe n° 6 : les mouvements de fongibilité asymétrique, en milliers d'euros
 | + | 4 000 | Subventions aux établissements privés sous contrat relevant du rythme approprié |
 | Sous-total MAASA | 33 100 |  |
 | Total mission | 80 566,3 |  |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
 
-##### Annexe n° 7 : la gestion des crédits mis en réserve, en milliers d'euros
-
 <!-- tableau id=p098-t145 pages=98 -->
-Annexe n° 7 : la gestion des crédits mis en réserve, en milliers d'euros
+- **Titre** : Annexe n° 7 : la gestion des crédits mis en réserve, en milliers d'euros
 
 | AE › Prog. | Titre 2 › Crédits LFI | Titre 2 › Réserve initiale | Titre 2 › Surgels | Titre 2 › Dégels | Titre 2 › Annulations de crédits gelés | Titre 2 › Réserve en fin de gestion | Autres titres › Crédits LFI | Autres titres › Réserve initiale | Autres titres › Surgels | Autres titres › Dégels | Autres titres › Annulations de crédits gelés | Autres titres › Réserve en fin de gestion |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2466,9 +2384,9 @@ Annexe n° 7 : la gestion des crédits mis en réserve, en milliers d'euros
 | s/total MEN | 82 046,0 | 410,2 |  | -290,1 |  | 120,1 | 4 883,8 | 153,4 | 72,6 |  | -226,0 |  |
 | P 143 | 1 172,4 | 5,9 |  | 5,9 |  | 0 | 539,8 | 13,5 | 0,0 | -13,5 | 0,0 |  |
 | Total MIES | 83 218,4 | 416,1 |  | -296,0 |  | 126,0 | 5 423,6 | 166,9 | 72,6 | -13,5 | -226,0 |  |
-<!-- /tableau -->
 
-Source : ministères
+- **Source** : ministères
+<!-- /tableau -->
 
 <!-- p. 99 -->
 
@@ -2478,10 +2396,8 @@ ANNEXES
 
 ##### Annexe n° 8 : l’exécution de la loi de finances
 
-###### Tableau n° 35 : évolution de la dépense en AE, en M€
-
 <!-- tableau id=p099-t167 pages=99 -->
-Tableau n° 35 : évolution de la dépense en AE, en M€
+- **Titre** : Tableau n° 35 : évolution de la dépense en AE, en M€
 
 | Programmes | 2024 › Crédits disponibles (a) | 2024 › Exécution (b) | 2024 › Taux d'exécution | 2025 › Crédits disponibles (a) | 2025 › Exécution (b) | 2025 › Taux d'exécution | Évol. crédits consommés 2024/2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2513,10 +2429,8 @@ a) : LFI + solde des mouvements de toutes natures + fonds de concours et attribu
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
 
-###### Tableau n° 36 : évolution de la dépense en CP, en M€
-
 <!-- tableau id=p100-t136 pages=100 -->
-Tableau n° 36 : évolution de la dépense en CP, en M€
+- **Titre** : Tableau n° 36 : évolution de la dépense en CP, en M€
 
 | Programmes | 2024 › Crédits disponibles (a) | 2024 › Exécution (b) | 2024 › Taux d'exécution | 2025 › Crédits disponibles (a) | 2025 › Exécution (b) | 2025 › Taux d'exécution | Évol. crédits consommés 2024/2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2601,10 +2515,8 @@ ANNEXES
 
 ###### Tableau n° 37 : évolution des dépenses de personnel (T2) à destination de la formation
 
-###### depuis 2019, en M€
-
 <!-- tableau id=p105-t177 pages=105 -->
-depuis 2019, en M€
+- **Titre** : depuis 2019, en M€
 
 |  |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2622,16 +2534,14 @@ depuis 2019, en M€
 | personnels enseignants et d'orientation | Taux de consommation | 75 % | 68 % | 67% | 59% | 37% | 33% | 32% |
 | TOTAL T2 non consommé |  | 354,8 | 402,3 | 454,3 | 648,4 | 1 090,3 | 1 178,7 | 1 185,5 |
 | Taux de consommation des crédits |  | 77,9 % | 74,7 % | 72,0 % | 60,9 % | 37,8 % | 35,7 % | 35,1 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données MEN et Chorus pour 2025
+- **Source** : Cour des comptes d’après données MEN et Chorus pour 2025
+<!-- /tableau -->
 
 ###### Tableau n° 38 : évolution des dépenses hors T2 à destination de la formation depuis
 
-###### 2019, en M€
-
 <!-- tableau id=p105-t489 pages=105 -->
-2019, en M€
+- **Titre** : 2019, en M€
 
 |  |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2648,9 +2558,9 @@ Source : Cour des comptes d’après données MEN et Chorus pour 2025
 |  | Moindre consommation | 7,04 | 7,83 | 15,59 | 4,39 | 7,98 | 4,38 | 0,52 |
 |  | Taux de consommation | 77% | 66% | 39% | 84% | 78% | 86% | 98% |
 | Total HT2 non consommé |  | 10,99 | 13,87 | 23,79 | 9,85 | 16,65 | 15,59 | 6,59 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données MEN
+- **Source** : Cour des comptes d’après données MEN
+<!-- /tableau -->
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
@@ -2740,9 +2650,9 @@ ANNEXES
 | S/total MEN | 3 688 | 3 533 | 1 505 | -155 | 1 893 | 746 | 1 137 | -1 148 | 3 361 | 3 782 | 421 | -1 566 | -995 | 571 |
 | P 143 | 224 | 224 | -69 | 0 | 138 | 150 | -87 | -12 | nd | nd | nd | 0 | 0 | 0 |
 | Total MIES | 3 912 | 3 757 | 1 436 | -156 | 2 031 | 896 | 1 050 | 1 136 | 3 361 | 3 782 | 421 | -1 566 | -995 | 571 |
-<!-- /tableau -->
 
-Source : MEN et MAASA
+- **Source** : MEN et MAASA
+<!-- /tableau -->
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
@@ -2808,10 +2718,8 @@ Source : ministères
 
 ##### Annexe n° 13 : les dépenses fiscales
 
-###### Tableau n° 39 : évolution des dépenses fiscales de 2016 à 2025, en M€
-
 <!-- tableau id=p110-t166 pages=110 -->
-Tableau n° 39 : évolution des dépenses fiscales de 2016 à 2025, en M€
+- **Titre** : Tableau n° 39 : évolution des dépenses fiscales de 2016 à 2025, en M€
 
 | Nom du dispositif | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2823,9 +2731,9 @@ Tableau n° 39 : évolution des dépenses fiscales de 2016 à 2025, en M€
 | Taux de 10 % pour les recettes provenant de la fourniture des repas par les cantines d'entreprises ou d'administrations, et taux de 5,5 % par des prestataires dans les établissements publics ou privés d'enseignement 1er et 2nd degrés (n° 730207) | 880 | 983 | 909 | 423 | 385 | 330 | 159 | 149 | 172 | 174 |
 | Sous-total P230 | 1 050 | 1 153 | 1 082 | 593 | 589 | 543 | 379 | 371 | 396 | 403 |
 | TOTAL MIES | 1 815 | 1 928 | 1 879 | 1 483 | 1 469 | 1 106 | 1 058 | 1 029 | 1 078 | 1 250 |
-<!-- /tableau -->
 
-Notes : données prévisionnelles pour 2024 et 2025 Source : MEN
+- **Note** : données prévisionnelles pour 2024 et 2025 Source : MEN
+<!-- /tableau -->
 
 <!-- p. 111 -->
 
@@ -2860,10 +2768,8 @@ ANNEXES
 
 ##### Annexe n° 15 : les données relatives aux fonds de concours
 
-###### Tableau n° 40 : crédits de fonds de concours rattachés en 2025, en euros
-
 <!-- tableau id=p113-t166 pages=113-114 -->
-Tableau n° 40 : crédits de fonds de concours rattachés en 2025, en euros
+- **Titre** : Tableau n° 40 : crédits de fonds de concours rattachés en 2025, en euros
 
 | Prog | Titre | Code fonds | Libellé | AE | CP |
 | --- | --- | --- | --- | --- | --- |

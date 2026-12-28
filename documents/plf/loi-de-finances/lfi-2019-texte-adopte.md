@@ -53,7 +53,9 @@ Assemblée nationale : 1re lecture : 1255, 1302, 1285, 1288, 1303, 1304, 1305, 1
 
 La prévision de solde structurel et de solde effectif de l’ensemble des administrations publiques pour 2019, l’exécution de l’année 2017 et la prévision d’exécution de l’année 2018 s’établissent comme suit :
 
-<!-- tableau id=p003-t170 pages=3 unite="(En points de produit intérieur brut)" -->
+<!-- tableau id=p003-t170 pages=3 -->
+- **Unité** : (En points de produit intérieur brut)
+
 |  | Exécution 2017 | Prévision d’exécution 2018 | Prévision 2019 |
 | --- | --- | --- | --- |
 | Solde structurel (1) | -2,3 | -2,3 | -2,3 |
@@ -62,7 +64,7 @@ La prévision de solde structurel et de solde effectif de l’ensemble des admin
 | Solde effectif (1 + 2 + 3) | -2,7 | -2,7 * | -3,2 * |
 | Solde effectif hors mesures exceptionnelles (1 + 2) | -2,6 | -2,4 | -2,2 |
 
-* L’écart entre le solde effectif et la somme de ses composantes s’explique par l’arrondi au dixième des différentes valeurs
+- **Note** : * L’écart entre le solde effectif et la somme de ses composantes s’explique par l’arrondi au dixième des différentes valeurs
 <!-- /tableau -->
 
 PREMIÈRE PARTIE
@@ -4030,7 +4032,7 @@ XIV. – A. – Le I de l’article 59 de la loi n° 2003-1311 du 30 décembre 2
 « À compter du 1er janvier 2019, les pourcentages de la part du produit de la taxe intérieure de consommation sur les produits énergétiques attribués aux départements au titre des transferts de compétences prévus par la loi n° 2003-1200 du 18 décembre 2003 portant décentralisation en matière de revenu minimum d’insertion et créant un revenu minimum d’activité sont fixés comme suit :
 
 <!-- tableau id=p156-t262 pages=156-159 -->
-«
+- **Titre** : «
 
 | Département | Pourcentage |
 | --- | --- |
@@ -4163,7 +4165,7 @@ B. – Le I de l’article 51 de la loi n° 2008-1425 du 27 décembre 2008 de fi
 « À compter du 1er janvier 2019, les pourcentages de la part du produit de la taxe intérieure de consommation sur les produits énergétiques attribués aux départements et à Saint-Pierre-et-Miquelon au titre du transfert de compétence résultant de la loi n° 2008-1249 du 1er décembre 2008 précitée et de l’ordonnance n° 2010-686 du 24 juin 2010 précitée sont fixés comme suit :
 
 <!-- tableau id=p160-t349 pages=160-163 -->
-«
+- **Titre** : «
 
 | Département | Pourcentage |
 | --- | --- |
@@ -4297,8 +4299,9 @@ c) Au début du 2°, le montant : « 0,077 € » est remplacé par le montant :
 
 ## Article 82
 
-<!-- tableau id=p164-t414 pages=164-165 unite="(En euros)" -->
-Pour 2019, les prélèvements opérés sur les recettes de l’État au profit des collectivités territoriales sont évalués à 40 575 360 000 € qui se répartissent comme suit :
+<!-- tableau id=p164-t414 pages=164-165 -->
+- **Titre** : Pour 2019, les prélèvements opérés sur les recettes de l’État au profit des collectivités territoriales sont évalués à 40 575 360 000 € qui se répartissent comme suit :
+- **Unité** : (En euros)
 
 | Intitulé du prélèvement | Montant |
 | --- | --- |
@@ -4478,7 +4481,7 @@ b) À la dernière colonne, le montant : « 8 300 » est remplacé par le montan
 50° À la quatre-vingt-septième ligne de la dernière colonne, le montant : « 67 000 » est remplacé par le montant : « 75 000 » ;
 
 <!-- tableau id=p169-t352 pages=169 -->
-51° Après la même quatre-vingt-septième ligne, sont insérées deux lignes ainsi rédigées :
+- **Titre** : 51° Après la même quatre-vingt-septième ligne, sont insérées deux lignes ainsi rédigées :
 
 |  |  |  |
 | --- | --- | --- |
@@ -4744,7 +4747,7 @@ Le tableau du deuxième alinéa du a du III de l’article 1011 bis du code gén
 <!-- entete-page: – 179 – -->
 
 <!-- tableau id=p179-t092 pages=179-181 -->
-«
+- **Titre** : «
 
 | Taux d’émission de dioxyde de carbone (en grammes par kilomètre) | Tarif de la taxe (en euros) |
 | --- | --- |
@@ -4933,7 +4936,9 @@ I. – Pour 2019, les ressources affectées au budget, évaluées dans l’état
 <!-- p. 185 -->
 <!-- entete-page: – 185 – -->
 
-<!-- tableau id=p185-t102 pages=185 unite="(En millions d’euros *)" -->
+<!-- tableau id=p185-t102 pages=185 -->
+- **Unité** : (En millions d’euros *)
+
 |  | Ressources | Charges | Soldes |
 | --- | --- | --- | --- |
 | Budget général |  |  |  |
@@ -4973,7 +4978,9 @@ II. – Pour 2019 :
 <!-- p. 186 -->
 <!-- entete-page: – 186 – -->
 
-<!-- tableau id=p186-t102 pages=186 unite="(En milliards d’euros)" -->
+<!-- tableau id=p186-t102 pages=186 -->
+- **Unité** : (En milliards d’euros)
+
 | Besoin de financement |  |
 | --- | --- |
 | Amortissement de la dette à moyen et long termes .............................. | 130,2 |
@@ -5099,7 +5106,7 @@ Le plafond des autorisations d’emplois de l’État, pour 2019, exprimé en é
 ## Article 104
 
 <!-- tableau id=p190-t479 pages=190-193 -->
-Le plafond des autorisations d’emplois des opérateurs de l’État, pour 2019, exprimé en équivalents temps plein travaillé, est fixé à 401 849 emplois. Ce plafond est réparti comme suit :
+- **Titre** : Le plafond des autorisations d’emplois des opérateurs de l’État, pour 2019, exprimé en équivalents temps plein travaillé, est fixé à 401 849 emplois. Ce plafond est réparti comme suit :
 
 | Mission / Programme | Plafond exprimé en équivalents temps plein travaillé |
 | --- | --- |
@@ -8083,7 +8090,7 @@ Nouvelle-Calédonie, des Terres australes et antarctiques françaises et de l’
 « 2° Le potentiel de réchauffement planétaire mentionné à cette même section 1.
 
 <!-- tableau id=p307-t349 pages=307 -->
-« IV. – Le tarif de la taxe, au sens du 7 de l’article 2 du même règlement, est le suivant :
+- **Titre** : « IV. – Le tarif de la taxe, au sens du 7 de l’article 2 du même règlement, est le suivant :
 
 | Année | 2021 | 2022 | 2023 | 2024 | À compter de 2025 |
 | --- | --- | --- | --- | --- | --- |
@@ -8522,7 +8529,7 @@ b) Le dixième alinéa est ainsi modifié :
 <!-- entete-page: – 326 – -->
 
 <!-- tableau id=p326-t092 pages=326 -->
-«
+- **Titre** : «
 
 | Période | Du 1er mars 2019 au 31 octobre 2019 | Du 1er novembre 2019 au 29 février 2020 | Du 1er mars 2020 au 31 octobre 2020 | À compter du 1er novembre 2020 |
 | --- | --- | --- | --- | --- |
@@ -8571,7 +8578,7 @@ b) À la fin du troisième alinéa, les mots : « deuxième mois suivant celui a
 <!-- entete-page: – 328 – -->
 
 <!-- tableau id=p328-t092 pages=328 -->
-«
+- **Titre** : «
 
 | Groupe de produits | Du 1er mars 2019 au 31 octobre 2019 | Du 1er novembre 2019 au 29 février 2020 | Du 1er mars 2020 au 31 octobre 2020 | À compter du 1er novembre 2020 |
 | --- | --- | --- | --- | --- |
@@ -8609,7 +8616,7 @@ B. – Le b du 1° et le 3° du I entrent en vigueur le 1er juillet 2019.
 Le tableau du deuxième alinéa de l’article 1601-0 A du code général des impôts est ainsi rédigé :
 
 <!-- tableau id=p329-t260 pages=329 -->
-« (En pourcentage)
+- **Titre** : « (En pourcentage)
 
 |  | Hors départements du Bas-Rhin, du Haut-Rhin et de la Moselle | Départements du Bas-Rhin et du Haut-Rhin | Département de la Moselle |
 | --- | --- | --- | --- |
@@ -10189,8 +10196,9 @@ Le Président, Signé : RICHARD FERRAND
 
 ## VOIES ET MOYENS
 
-<!-- tableau id=p395-t189 pages=395-398 unite="(En euros)" -->
-I. – BUDGET GÉNÉRAL
+<!-- tableau id=p395-t189 pages=395-398 -->
+- **Titre** : I. – BUDGET GÉNÉRAL
+- **Unité** : (En euros)
 
 | Numéro de ligne | Intitulé de la recette › 1. Recettes fiscales | Évaluation pour 2019 |
 | --- | --- | --- |
@@ -10378,7 +10386,9 @@ I. – BUDGET GÉNÉRAL
 <!-- p. 399 -->
 <!-- entete-page: – 399 – -->
 
-<!-- tableau id=p399-t088 pages=399 unite="(En euros)" -->
+<!-- tableau id=p399-t088 pages=399 -->
+- **Unité** : (En euros)
+
 | Numéro de ligne | Intitulé de la recette › 3. Prélèvements sur les recettes de l’État | Évaluation pour 2019 |
 | --- | --- | --- |
 |  | 31. Prélèvements sur les recettes de l’État au profit des collectivités territoriales | 40 575 360 000 |
@@ -10431,8 +10441,9 @@ I. – BUDGET GÉNÉRAL
 <!-- p. 400 -->
 <!-- entete-page: – 400 – -->
 
-<!-- tableau id=p400-t134 pages=400 unite="(En euros)" -->
-RÉCAPITULATION DES RECETTES DU BUDGET GÉNÉRAL
+<!-- tableau id=p400-t134 pages=400 -->
+- **Titre** : RÉCAPITULATION DES RECETTES DU BUDGET GÉNÉRAL
+- **Unité** : (En euros)
 
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2019 |
 | --- | --- | --- |
@@ -10465,8 +10476,9 @@ RÉCAPITULATION DES RECETTES DU BUDGET GÉNÉRAL
 <!-- p. 401 -->
 <!-- entete-page: – 401 – -->
 
-<!-- tableau id=p401-t111 pages=401 unite="(En euros)" -->
-II. – BUDGETS ANNEXES
+<!-- tableau id=p401-t111 pages=401 -->
+- **Titre** : II. – BUDGETS ANNEXES
+- **Unité** : (En euros)
 
 | Numéro de ligne | Intitulé de la recette › Contrôle et exploitation aériens | Évaluation pour 2019 |
 | --- | --- | --- |
@@ -10497,7 +10509,9 @@ II. – BUDGETS ANNEXES
 <!-- p. 402 -->
 <!-- entete-page: – 402 – -->
 
-<!-- tableau id=p402-t089 pages=402 unite="(En euros)" -->
+<!-- tableau id=p402-t089 pages=402 -->
+- **Unité** : (En euros)
+
 | Numéro de ligne | Intitulé de la recette › Publications officielles et information administrative | Évaluation pour 2019 |
 | --- | --- | --- |
 | 7010 | Ventes de produits ................................................................................... | 177 800 000 |
@@ -10516,8 +10530,9 @@ II. – BUDGETS ANNEXES
 <!-- p. 403 -->
 <!-- entete-page: – 403 – -->
 
-<!-- tableau id=p403-t111 pages=403-408 unite="(En euros)" -->
-III. – COMPTES D’AFFECTATION SPÉCIALE
+<!-- tableau id=p403-t111 pages=403-408 -->
+- **Titre** : III. – COMPTES D’AFFECTATION SPÉCIALE
+- **Unité** : (En euros)
 
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2019 |
 | --- | --- | --- |
@@ -10658,8 +10673,9 @@ III. – COMPTES D’AFFECTATION SPÉCIALE
 <!-- p. 409 -->
 <!-- entete-page: – 409 – -->
 
-<!-- tableau id=p409-t113 pages=409 unite="(En euros)" -->
-IV. – COMPTES DE CONCOURS FINANCIERS
+<!-- tableau id=p409-t113 pages=409 -->
+- **Titre** : IV. – COMPTES DE CONCOURS FINANCIERS
+- **Unité** : (En euros)
 
 | Numéro de ligne | Intitulé de la recette | Évaluation pour 2019 |
 | --- | --- | --- |
@@ -10727,7 +10743,9 @@ Prêts et avances à des particuliers ou à des organismes privés 7 053 000 Sec
 
 BUDGET GÉNÉRAL
 
-<!-- tableau id=p411-t213 pages=411-416 unite="(En euros)" -->
+<!-- tableau id=p411-t213 pages=411-416 -->
+- **Unité** : (En euros)
+
 | Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Action et transformation publiques | 1 202 200 000 | 312 100 000 |
@@ -10957,8 +10975,9 @@ BUDGET GÉNÉRAL
 
 ## RÉPARTITION, PAR MISSION ET PROGRAMME, DES CRÉDITS DES BUDGETS ANNEXES
 
-<!-- tableau id=p417-t222 pages=417 unite="(En euros)" -->
-BUDGETS ANNEXES
+<!-- tableau id=p417-t222 pages=417 -->
+- **Titre** : BUDGETS ANNEXES
+- **Unité** : (En euros)
 
 |  | Autorisations | Crédits |
 | --- | --- | --- |
@@ -10987,8 +11006,9 @@ RÉPARTITION, PAR MISSION ET PROGRAMME, DES CRÉDITS DES COMPTES D’AFFECTATION
 
 ET DES COMPTES DE CONCOURS FINANCIERS
 
-<!-- tableau id=p419-t216 pages=419-420 unite="(En euros)" -->
-I. – COMPTES D’AFFECTATION SPÉCIALE
+<!-- tableau id=p419-t216 pages=419-420 -->
+- **Titre** : I. – COMPTES D’AFFECTATION SPÉCIALE
+- **Unité** : (En euros)
 
 | Mission / programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11041,7 +11061,7 @@ I. – COMPTES D’AFFECTATION SPÉCIALE
 <!-- entete-page: – 421 – -->
 
 <!-- tableau id=p421-t113 pages=421 -->
-II. – COMPTES DE CONCOURS FINANCIERS (En euros)
+- **Titre** : II. – COMPTES DE CONCOURS FINANCIERS (En euros)
 
 | Mission / programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -11086,8 +11106,9 @@ II. – COMPTES DE CONCOURS FINANCIERS (En euros)
 
 ## RÉPARTITION DES AUTORISATIONS DE DÉCOUVERT
 
-<!-- tableau id=p423-t196 pages=423 unite="(En euros)" -->
-I. – COMPTES DE COMMERCE
+<!-- tableau id=p423-t196 pages=423 -->
+- **Titre** : I. – COMPTES DE COMMERCE
+- **Unité** : (En euros)
 
 | Numéro du compte | Intitulé du compte | Autorisation de découvert |
 | --- | --- | --- |
@@ -11108,8 +11129,9 @@ I. – COMPTES DE COMMERCE
 |  | Total .................................................................................. | 19 860 809 800 |
 <!-- /tableau -->
 
-<!-- tableau id=p423-t494 pages=423 unite="(En euros)" -->
-II. – COMPTES D’OPÉRATIONS MONÉTAIRES
+<!-- tableau id=p423-t494 pages=423 -->
+- **Titre** : II. – COMPTES D’OPÉRATIONS MONÉTAIRES
+- **Unité** : (En euros)
 
 | Numéro du compte | Intitulé du compte | Autorisation de découvert |
 | --- | --- | --- |

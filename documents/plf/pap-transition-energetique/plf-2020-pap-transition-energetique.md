@@ -168,8 +168,9 @@ Le programme 765 « Engagements financiers liés à la transition énergétique
 
 ### ÉVOLUTION DES CRÉDITS
 
-<!-- tableau id=p010-t478 pages=10 unite="(en millions d'euros)" -->
-Plafonds de la mission sur le périmètre de la norme de dépenses pilotables au format du PLF pour 2020
+<!-- tableau id=p010-t478 pages=10 -->
+- **Titre** : Plafonds de la mission sur le périmètre de la norme de dépenses pilotables au format du PLF pour 2020
+- **Unité** : (en millions d'euros)
 
 |  | LFI 2019 | PLF 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- |
@@ -183,10 +184,9 @@ La stabilité des crédits de soutien aux énergies renouvelables (programme 764
 <!-- p. 11 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Transition énergétique Mission 11 -->
 
-### CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
-
-<!-- tableau id=p011-t150 pages=11 unite="(en millions d'euros)" lignes=AE|CP -->
-CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
+<!-- tableau id=p011-t150 pages=11 lignes=AE|CP -->
+- **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
+- **Unité** : (en millions d'euros)
 
 | Initiative / Action GPI |  | 2019 Exécution au 30 Juin 2019 | 2020 |
 | --- | --- | --- | --- |
@@ -384,7 +384,7 @@ La loi relative à la transition énergétique pour la croissance verte a introd
 ### INDICATEUR Part des ENR dans la production d'électricité (%)
 
 <!-- tableau id=p020-t317 pages=20 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -417,7 +417,7 @@ Il est à noter que la programmation pluriannuelle de l’énergie pour la métr
 ### INDICATEUR Volume de bio-méthane injecté
 
 <!-- tableau id=p021-t222 pages=21 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -439,10 +439,8 @@ Dans le cadre de sa délibération du 11 juillet 2019 relative à l’évaluatio
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p022-t262 pages=22 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2020 |
 | --- | --- | --- |
@@ -453,10 +451,8 @@ Dans le cadre de sa délibération du 11 juillet 2019 relative à l’évaluatio
 | Total | 5 413 100 000 | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p022-t432 pages=22 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2020 |
 | --- | --- | --- |
@@ -472,10 +468,8 @@ Dans le cadre de sa délibération du 11 juillet 2019 relative à l’évaluatio
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p023-t263 pages=23 -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FDC et ADP prévus en 2019 |
 | --- | --- | --- |
@@ -486,10 +480,8 @@ Dans le cadre de sa délibération du 11 juillet 2019 relative à l’évaluatio
 | Total | 5 440 400 000 | 0 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p023-t433 pages=23 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FDC et ADP prévus en 2019 |
 | --- | --- | --- |
@@ -503,10 +495,8 @@ Dans le cadre de sa délibération du 11 juillet 2019 relative à l’évaluatio
 <!-- p. 24 -->
 <!-- entete-page: 24 Soutien à la transition énergétique Programme n° 764 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p024-t226 pages=24 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2019 | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Ouverts en LFI pour 2019 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -548,20 +538,16 @@ Conformément au code de l’énergie, le paiement effectif des charges prévisi
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2019
-
 <!-- tableau id=p026-t256 pages=26 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2019
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 (RAP 2018) | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 y.c. travaux de fin de gestion postérieurs au RAP 2018 | AE LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | CP LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2019 |
 | --- | --- | --- | --- | --- |
 | 1 015 050 | 0 | 5 444 791 681 | 5 445 806 731 | 5 000 000 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p026-t364 pages=26 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2019 | CP 2020 › CP demandés sur AE antérieures à 2020 CP PLF / CP FDC et ADP | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2020 | CP 2022 › Estimation des CP 2022 sur AE antérieures à 2020 | CP au-delà 2022 › Estimation des CP au-delà de 2022 sur AE antérieures à 2020 |
 | --- | --- | --- | --- | --- |
@@ -573,10 +559,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2019
 | Totaux | 5 413 100 000 | 5 000 000 | 0 | 0 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
-
 <!-- tableau id=p026-t576 pages=26 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 | CP 2020 demandés sur AE nouvelles en 2020 / AE 2020 | CP 2021 sur AE nouvelles en 2020 / AE 2020 | CP 2022 sur AE nouvelles en 2020 / AE 2020 | CP au-delà de 2022 sur AE nouvelles en 2020 / AE 2020 |
 | --- | --- | --- | --- |
@@ -590,10 +574,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 ### ACTION n° 01 94,3%
 
-### Soutien aux énergies renouvelables électriques
-
 <!-- tableau id=p027-t218 pages=27 -->
-Soutien aux énergies renouvelables électriques
+- **Titre** : Soutien aux énergies renouvelables électriques
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -614,7 +596,7 @@ Le surcoût résultant de l’application de ces contrats correspond à la diff�
 Au regard des prévisions communiquées par la Commission de régulation de l’énergie en juillet 2019, les charges prévisionnelles liées aux énergies renouvelables en 2020 sont stables sur le périmètre du compte d’affectation spéciale (CAS) « Transition énergétique » par rapport aux charges supportées par les opérateurs au titre de 2019. Cette stabilité procède de deux effets antagonistes : la hausse des charges entre 2019 et 2020 liée à la poursuite du développement des filières renouvelables en métropole continentale et dans les zones non interconnectées est compensée par l’augmentation du prix de marché moyen de l’énergie et de la capacité sur la même période.
 
 <!-- tableau id=p027-t626 pages=27 -->
-Dans sa délibération du 11 juillet 2019, la Commission de régulation de l’énergie (CRE) prévoit que le coût du soutien à la production d’électricité renouvelable en 2020 sera de 5 030,4 M€ :
+- **Titre** : Dans sa délibération du 11 juillet 2019, la Commission de régulation de l’énergie (CRE) prévoit que le coût du soutien à la production d’électricité renouvelable en 2020 sera de 5 030,4 M€ :
 
 | Filières renouvelables | Production bénéficiant d’un dispositif de soutien (en TWh) | Surcoût (en M€) |
 | --- | --- | --- |
@@ -635,7 +617,7 @@ Dans sa délibération du 11 juillet 2019, la Commission de régulation de l’�
 <!-- entete-page: 28 Soutien à la transition énergétique Programme n° 764 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p028-t173 pages=28 -->
-En 2020, ce coût est composé principalement à 58 % par les charges de la filière photovoltaïque et à 26 % par celles de la filière éolienne.
+- **Titre** : En 2020, ce coût est composé principalement à 58 % par les charges de la filière photovoltaïque et à 26 % par celles de la filière éolienne.
 
 | M€ | 2017 constaté en 2018 | 2018 prévu en 2017 | 2018 réévalué en 2018 | 2018 constaté en 2019 | 2019 prévu en 2018 | 2019 réévalué en 2019 | 2020 prévu en 2019 | Evolution sur 1 an | Evolution sur 2 an |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -652,10 +634,8 @@ L’identification de zones propices au développement des énergies renouvelabl
 
 Par ailleurs, les éventuels contentieux résultant des procédures d’appels d’offres mises en œuvre dans le cadre du soutien aux énergies renouvelables relèvent également de cette sous-action.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p028-t538 pages=28 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -666,10 +646,8 @@ Par ailleurs, les éventuels contentieux résultant des procédures d’appels d
 
 ### ACTION n° 02 0,7%
 
-### Soutien à l'effacement de consommation électrique
-
 <!-- tableau id=p028-t712 pages=28 -->
-Soutien à l'effacement de consommation électrique
+- **Titre** : Soutien à l'effacement de consommation électrique
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -682,10 +660,8 @@ Soutien à l'effacement de consommation électrique
 
 Cette dépense correspond au financement des appels d’offres prévus par l’article L 271-4 du code de l’énergie organisés à partir de 2018 et visant à développer les capacités d’effacement de consommation électrique. Le montant prévisionnel retenu pour l’appel d’offres au titre de l’année 2020 dans le cadre de la délibération du 11 juillet 2019 de la Commission de régulation de l'énergie s’élève à 40 M€.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p029-t230 pages=29 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -696,10 +672,8 @@ Cette dépense correspond au financement des appels d’offres prévus par l’a
 
 ### ACTION n° 03 4,6%
 
-### Soutien à l'injection de bio-méthane
-
 <!-- tableau id=p029-t403 pages=29 -->
-Soutien à l'injection de bio-méthane
+- **Titre** : Soutien à l'injection de bio-méthane
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -711,10 +685,8 @@ La politique du gouvernement en faveur de la transition énergétique repose sur
 
 Afin de favoriser l’injection de biométhane dans les réseaux de transport et de distribution de gaz naturel, les fournisseurs de gaz naturel sont tenus de conclure des contrats d’achat de biométhane produit par les installations éligibles à l’obligation d’achat. Le surcoût résultant de l’application de ces contrats correspond, d’une part, à la différence entre le prix d’acquisition du biométhane et le prix moyen constaté sur le marché de gros du gaz naturel et, d’autre part, aux coûts de gestion supplémentaires directement induits pour les fournisseurs de gaz naturel par la mise en œuvre de ce dispositif. Cette dépense correspond à la compensation de ce surcoût pour les opérateurs.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p029-t649 pages=29 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -728,10 +700,8 @@ Afin de favoriser l’injection de biométhane dans les réseaux de transport et
 
 ### ACTION n° 04 0,4%
 
-### Fonds d'interconnexion
-
 <!-- tableau id=p030-t162 pages=30 -->
-Fonds d'interconnexion
+- **Titre** : Fonds d'interconnexion
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -741,10 +711,8 @@ Fonds d'interconnexion
 
 Cette dotation matérialise l’engagement de la France, pris auprès de la Commission européenne par la Note des Autorités Françaises du 23 novembre 2016, de compenser pour l’année 2016 un mécanisme de soutien aux énergies renouvelables considéré par la Commission comme incompatible avec les articles 30 et 110 du Traité sur le Fonctionnement de l’Union Européenne (interdiction des droits de douane ou autres impositions intérieures favorisant les produits nationaux). Le montant des garanties d’origines d’électricité renouvelable importée au titre de l’année 2016 doit être compensé par une subvention à l’opérateur Réseau de transport d’électricité (RTE) pour un projet d’interconnexion pour lequel la rentabilité est faible ou non avérée. À ce titre, la France s’est engagée à verser sur plusieurs années une somme totale de 42,7 M€. Les projets proposés étaient soit la ligne d’interconnexion avec l’Espagne par le Golfe de Gascogne, soit un projet d’interconnexion entre la France et l’Irlande (projet «  Celtic »). La France ayant bénéficié au titre du projet Gascogne d’une subvention européenne de 350 M€, il est proposé d’attribuer cette subvention au projet « Celtic » de ligne en courant continu de 700 MW entre le Finistère et le sud de l’Irlande. Ce projet a été déclaré d’intérêt commun européen mais n’est pas encore en phase de travaux, le choix final du tracé ne faisant actuellement pas encore l’objet d'une décision.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p030-t452 pages=30 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -808,10 +776,8 @@ Le programme 765 retrace également les remboursements liés aux régimes d’ex
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p033-t262 pages=33 -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2020 |
 | --- | --- | --- |
@@ -820,10 +786,8 @@ Le programme 765 retrace également les remboursements liés aux régimes d’ex
 | Total | 896 800 000 | 0 |
 <!-- /tableau -->
 
-### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p033-t413 pages=33 -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2020 |
 | --- | --- | --- |
@@ -837,10 +801,8 @@ Le programme 765 retrace également les remboursements liés aux régimes d’ex
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2019 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p034-t263 pages=34 -->
-2019 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2019 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FDC et ADP prévus en 2019 |
 | --- | --- | --- |
@@ -848,10 +810,8 @@ Le programme 765 retrace également les remboursements liés aux régimes d’ex
 | Total | 1 839 000 000 | 0 |
 <!-- /tableau -->
 
-### 2019 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p034-t392 pages=34 -->
-2019 / CRÉDITS DE PAIEMENT
+- **Titre** : 2019 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action | Titre 6 Dépenses d’intervention | FDC et ADP prévus en 2019 |
 | --- | --- | --- |
@@ -862,10 +822,8 @@ Le programme 765 retrace également les remboursements liés aux régimes d’ex
 <!-- p. 35 -->
 <!-- entete-page: PLF 2020 Engagements financiers liés à la transition énergétique PRÉSENTATION STRATÉGIQUE Programme n° 765 35 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p035-t226 pages=35 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre ou catégorie | Autorisations d'engagement › Ouvertes en LFI pour 2019 | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Ouverts en LFI pour 2019 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -896,20 +854,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2019
-
 <!-- tableau id=p037-t256 pages=37 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2019
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2019
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 (RAP 2018) | Engagements sur années antérieures non couverts par des paiements au 31/12/2018 y.c. travaux de fin de gestion postérieurs au RAP 2018 | AE LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | CP LFI 2019 + reports 2018 vers 2019 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2019 |
 | --- | --- | --- | --- | --- |
 | 0 | 0 | 1 853 881 006 | 1 853 881 006 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p037-t364 pages=37 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2019 | CP 2020 › CP demandés sur AE antérieures à 2020 CP PLF / CP FDC et ADP | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2020 | CP 2022 › Estimation des CP 2022 sur AE antérieures à 2020 | CP au-delà 2022 › Estimation des CP au-delà de 2022 sur AE antérieures à 2020 |
 | --- | --- | --- | --- | --- |
@@ -921,10 +875,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2019
 | Totaux | 896 800 000 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
-
 <!-- tableau id=p037-t576 pages=37 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 | CP 2020 demandés sur AE nouvelles en 2020 / AE 2020 | CP 2021 sur AE nouvelles en 2020 / AE 2020 | CP 2022 sur AE nouvelles en 2020 / AE 2020 | CP au-delà de 2022 sur AE nouvelles en 2020 / AE 2020 |
 | --- | --- | --- | --- |
@@ -938,10 +890,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENT SUR AE 2020
 
 ### ACTION n° 01 100,0%
 
-### Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité
-
 <!-- tableau id=p038-t218 pages=38 -->
-Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité
+- **Titre** : Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -953,10 +903,8 @@ Cette dépense vise à rembourser la dette qui s’est constituée auprès d’E
 
 Conformément à l’échéancier défini par l’arrêté du 2 décembre 2016, le remboursement du principal du déficit de compensation s’élève à 896,8 M€ en 2020. Cette dernière échéance de remboursement solde la dette accumulée jusqu’en 2015 au titre du défaut de compensation des charges de service public de l’énergie.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p038-t428 pages=38 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 |  | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -967,10 +915,8 @@ Conformément à l’échéancier défini par l’arrêté du 2 décembre 2016, 
 
 ### ACTION n° 03 0,0%
 
-### Remboursement d'anciens plafonnements de CSPE
-
 <!-- tableau id=p038-t602 pages=38 -->
-Remboursement d'anciens plafonnements de CSPE
+- **Titre** : Remboursement d'anciens plafonnements de CSPE
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |

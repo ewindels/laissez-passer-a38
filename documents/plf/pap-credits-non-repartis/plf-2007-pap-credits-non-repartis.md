@@ -133,10 +133,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p014-t255 pages=14 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Titre 2 Fonds Dépenses de de concours personnel attendus en 2007 | Titre 2 Fonds Dépenses de de concours personnel attendus en 2007 | Titre 2 Fonds Dépenses de de concours personnel attendus en 2007 |
 | --- | --- | --- |
@@ -144,10 +142,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 | Totaux 0 |  |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p014-t386 pages=14 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Titre 2 Fonds Dépenses de de concours personnel attendus en 2007 | Titre 2 Fonds Dépenses de de concours personnel attendus en 2007 | Titre 2 Fonds Dépenses de de concours personnel attendus en 2007 |
 | --- | --- | --- |
@@ -160,10 +156,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p015-t255 pages=15 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Titre 2 Prévisions Dépenses de de fonds de personnel concours 2006 | Titre 2 Prévisions Dépenses de de fonds de personnel concours 2006 | Titre 2 Prévisions Dépenses de de fonds de personnel concours 2006 |
 | --- | --- | --- |
@@ -171,10 +165,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 | Totaux 0 |  |  |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p015-t385 pages=15 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Titre 2 Prévisions Dépenses de de fonds de personnel concours 2006 | Titre 2 Prévisions Dépenses de de fonds de personnel concours 2006 | Titre 2 Prévisions Dépenses de de fonds de personnel concours 2006 |
 | --- | --- | --- |
@@ -185,10 +177,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- p. 16 -->
 <!-- entete-page: 16 Provision relative aux rémunérations publiques Programme n° 551 CRÉDITS DU PROGRAMME PLF 2007 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p016-t237 pages=16 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -204,10 +194,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p017-t236 pages=17 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -248,7 +236,7 @@ Autres titres Total
 0 0 0 0 0 0
 
 <!-- tableau id=p019-t322 pages=19 -->
-Totaux 0 0 0 0 0 0
+- **Titre** : Totaux 0 0 0 0 0 0
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -273,10 +261,8 @@ MINISTRE CONCERNÉ : THIERRY BRETON, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET 
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p022-t255 pages=22 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Titre 3 Fonds Dépenses de de concours fonctionnement attendus en 2007 | Titre 3 Fonds Dépenses de de concours fonctionnement attendus en 2007 | Titre 3 Fonds Dépenses de de concours fonctionnement attendus en 2007 |
 | --- | --- | --- |
@@ -284,10 +270,8 @@ MINISTRE CONCERNÉ : THIERRY BRETON, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET 
 | Totaux 80 000 000 |  |  |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p022-t386 pages=22 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Titre 3 Fonds Dépenses de de concours fonctionnement attendus en 2007 | Titre 3 Fonds Dépenses de de concours fonctionnement attendus en 2007 | Titre 3 Fonds Dépenses de de concours fonctionnement attendus en 2007 |
 | --- | --- | --- |
@@ -300,10 +284,8 @@ MINISTRE CONCERNÉ : THIERRY BRETON, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET 
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p023-t255 pages=23 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Titre 3 Prévisions Dépenses de de fonds de fonctionnement concours 2006 | Titre 3 Prévisions Dépenses de de fonds de fonctionnement concours 2006 | Titre 3 Prévisions Dépenses de de fonds de fonctionnement concours 2006 |
 | --- | --- | --- |
@@ -311,10 +293,8 @@ MINISTRE CONCERNÉ : THIERRY BRETON, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET 
 | Totaux 463 113 546 |  |  |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p023-t385 pages=23 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Titre 3 Prévisions Dépenses de de fonds de fonctionnement concours 2006 | Titre 3 Prévisions Dépenses de de fonds de fonctionnement concours 2006 | Titre 3 Prévisions Dépenses de de fonds de fonctionnement concours 2006 |
 | --- | --- | --- |
@@ -325,10 +305,8 @@ MINISTRE CONCERNÉ : THIERRY BRETON, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET 
 <!-- p. 24 -->
 <!-- entete-page: 24 Dépenses accidentelles et imprévisibles Programme n° 552 CRÉDITS DU PROGRAMME PLF 2007 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p024-t237 pages=24 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -342,10 +320,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p025-t236 pages=25 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -367,10 +343,8 @@ ACTION n° 01 : Dépenses accidentelles et imprévisibles
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p027-t221 pages=27 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |

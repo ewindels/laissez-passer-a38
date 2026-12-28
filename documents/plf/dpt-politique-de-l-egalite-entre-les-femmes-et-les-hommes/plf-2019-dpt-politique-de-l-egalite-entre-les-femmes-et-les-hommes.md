@@ -438,7 +438,7 @@ L’indicateur concernant la mixité des filles et des garçons dans les formati
 ### INDICATEUR 1.1 Mixité des filles et des garçons dans les formations technologiques et professionnelles [Programme 141]
 
 <!-- tableau id=p021-t440 pages=21 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -515,15 +515,14 @@ Session définitive 2017 Hommes Femmes Ensemble BTSA 71,9 % 79,7 % 74,8 % Bac S 
 | ›››› Bac pro (diplômés 2012, enquêtés en 2015) | 85,1 % | 78,2 % | 82,1 % |
 | ››› CAPA (diplômés en 2011, enquêtés en 2014) | 71,5 % | 61,5 % | 67,7 % |
 
-Source : MAA-DGER et AgroSupDijon - Eduter.
-
-* Les résultats des enquêtes d’insertion à 33 mois et à 7 mois ont bénéficié d’une rénovation de la méthode de pondération pour une plus grande fiabilité des indicateurs, ce qui explique pour les écarts constatés avec les données des mêmes enquêtes fournies pour le DPT Égalité 2017 pour l’enquête d’insertion à 33 mois.
+- **Source** : MAA-DGER et AgroSupDijon - Eduter.
+- **Note** : * Les résultats des enquêtes d’insertion à 33 mois et à 7 mois ont bénéficié d’une rénovation de la méthode de pondération pour une plus grande fiabilité des indicateurs, ce qui explique pour les écarts constatés avec les données des mêmes enquêtes fournies pour le DPT Égalité 2017 pour l’enquête d’insertion à 33 mois.
 <!-- /tableau -->
 
 ### INDICATEUR 2.1 Poursuite d'études des nouveaux bacheliers [Programme 141]
 
 <!-- tableau id=p024-t586 pages=24 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -587,7 +586,7 @@ Le taux de poursuite des bacheliers professionnels vers un BTS connaît une amé
 ### INDICATEUR 2.2 Taux d’insertion professionnelle [Programme 143]
 
 <!-- tableau id=p026-t668 pages=26 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -650,7 +649,7 @@ Conformément aux dispositions du code du sport (articles L.100-1 et L.100-2), l
 ### INDICATEUR 3.1 Proportion des crédits de la part territoriale du CNDS affectée aux publics, territoires ou thématiques prioritaires [Programme 219]
 
 <!-- tableau id=p029-t183 pages=29 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -707,7 +706,7 @@ Des mesures correctrices ont été prises en 2018, le seuil de 1 000 euros (en Z
 ### INDICATEUR 3.2 Pratique sportive des publics prioritaires [Programme 219]
 
 <!-- tableau id=p030-t657 pages=30 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -750,7 +749,7 @@ Depuis 2010, les engagés sont majoritairement des jeunes femmes (59 % en 2017).
 ### INDICATEUR 4.1 Part des jeunes peu ou pas diplômés engagés dans le service civique par sexe [Programme 163]
 
 <!-- tableau id=p032-t435 pages=32 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision DPT 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -866,7 +865,7 @@ Pour le second indicateur, la stratégie Europe 2020 prévoit un de taux d’emp
 ### INDICATEUR 5.1 Taux d’activité par sexe dans les quartiers [Programme 147]
 
 <!-- tableau id=p039-t171 pages=39 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision DPT 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -886,7 +885,7 @@ En 2017, les femmes de 15 à 64 ans dans les quartiers prioritaires présentent 
 ### INDICATEUR 5.2 Taux de retour à l'emploi de tous les publics [Programme 102]
 
 <!-- tableau id=p039-t511 pages=39 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -955,7 +954,7 @@ Second indicateur : Le conventionnement entre les structures d’insertion par l
 ### INDICATEUR 6.1 Taux d'insertion dans l'emploi 6 mois après la sortie d'un contrat aidé [Programme 102]
 
 <!-- tableau id=p041-t345 pages=41 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -984,7 +983,7 @@ Au vu des efforts engagés pour la transformation des contrats aidés en parcour
 ### INDICATEUR 6.2 Taux d'insertion dans l'emploi à la sortie des structures d'insertion par l'activité économique [Programme 102]
 
 <!-- tableau id=p042-t170 pages=42 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1043,7 +1042,7 @@ Le deuxième indicateur vise à objectiver et quantifier l’existence d’un ef
 ### INDICATEUR 7.1 Part des foyers bénéficiaires de la prime d'activité percevant un montant de prime bonifié [Programme 304]
 
 <!-- tableau id=p044-t183 pages=44 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1073,7 +1072,7 @@ Au regard des premières années de mise en œuvre de la prestation, les objecti
 ### INDICATEUR 7.2 Part des foyers allocataires du RSA en reprise d’activité qui accèdent à la prime d’activité et se maintiennent dans l’emploi [Programme 304]
 
 <!-- tableau id=p045-t183 pages=45 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1118,7 +1117,7 @@ La stratégie de prise en charge des personnes sans domicile est guidée par plu
 ### INDICATEUR 8.1 Part des personnes sortant de CHRS qui accèdent à un logement [Programme 177]
 
 <!-- tableau id=p046-t522 pages=46 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1306,7 +1305,7 @@ En 2018, cette contribution du P 137 a permis de renouveler l’action publique 
 ### INDICATEUR 9.1 Montant des crédits FSE mobilisés pour un euro investi sur le programme 137 [Programme 137]
 
 <!-- tableau id=p054-t562 pages=54 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1342,7 +1341,7 @@ Le premier indicateur est repris du programme 150 « Formations supérieures et 
 Dans la société de la connaissance, l’élévation du niveau de qualification de la population constitue un enjeu majeur et la clé de la croissance économique et de la consolidation de l’emploi. Il convient de rappeler la meilleure réussite scolaire globale des filles, phénomène connu depuis les années 1990. Cette circonstance oblige à poursuivre les efforts pour une plus grande mixité dans les différentes filières de l’enseignement supérieur général, professionnel et technique afin que cette réussite se traduise par une égalité professionnelle dès l’insertion sur le marché du travail.
 
 <!-- tableau id=p055-t526 pages=55 -->
-INDICATEUR 1.1 – POURCENTAGE D’UNE CLASSE D’ÂGE TITULAIRE D’UN DIPLÔME DE L’ENSEIGNEMENT SUPÉRIEUR PAR SEXE :
+- **Titre** : INDICATEUR 1.1 – POURCENTAGE D’UNE CLASSE D’ÂGE TITULAIRE D’UN DIPLÔME DE L’ENSEIGNEMENT SUPÉRIEUR PAR SEXE :
 
 |  | unité de mesure | périodicité de mesure | 2009 réalisé | 2012 réalisé | 2013 réalisé | 2014 réalisé | 2015 réalisé | 2016* réalisé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1350,7 +1349,7 @@ INDICATEUR 1.1 – POURCENTAGE D’UNE CLASSE D’ÂGE TITULAIRE D’UN DIPLÔME
 | Etudiants | % | annuelle | 37,2 | 40,0 | 41,3 | 42,3 | 42,4 | 43,8 |
 | Etudiantes | % | annuelle | 48,8 | 52,1 | 54,1 | 54,4 | 55,6 | 57,2 |
 
-* dernière valeur connue
+- **Note** : * dernière valeur connue
 <!-- /tableau -->
 
 Mode de calcul : L’indicateur 1.1 « Pourcentage d’une classe d’âge obtenant un diplôme de l’enseignement supérieur en formation initiale » est un indicateur « synthétique » dont la valeur est obtenue en calculant, pour chaque âge, le rapport du nombre de lauréats à la population totale de cet âge et en faisant la somme de ces taux par âge, dans une tranche d'âge de 17 à 33 ans. Les diplômes retenus sont les premiers diplômes de l'université (DUT, DEUST, licence), les BTS et les autres diplômes : diplômes des formations paramédicales et sociales, des écoles supérieures d'enseignement artistique et culturel, des écoles d'ingénieurs, des écoles de commerce, administratives, de journalisme, juridiques, vétérinaires, etc. Source des données : Système d’information SISE et enquête sur les établissements d’enseignement supérieur non rattachés aux universités (MESRI, DGESIP-DGRI-SIES), système d’information SCOLARITE (MEN-Depp), estimations de population (INSEE). Commentaire L’objectif de 50 % d’une classe d’âge titulaire d’un diplôme de l’enseignement supérieur a été fixé au niveau national et européen et nécessite d’améliorer la réussite dans le cursus licence. La réalisation de cet objectif sera notamment le résultat de la mise en œuvre de différents leviers : politique d’orientation active, renforcement des dispositifs d'aide à la réussite, élaboration d’une offre de formation prenant en compte la diversité des publics accueillis et la hausse des inscriptions dans les différents cursus.
@@ -1363,7 +1362,7 @@ Pourcentage d’une classe d’âge obtenant un diplôme de l’enseignement sup
 Le deuxième indicateur est repris du programme 150 « formations supérieures et recherche universitaire » décliné, ci-dessous, en valeur sexuée.
 
 <!-- tableau id=p056-t489 pages=56 -->
-INDICATEUR 1.2  – INSERTION PROFESSIONNELLE DES JEUNES DIPLÔMÉS
+- **Titre** : INDICATEUR 1.2  – INSERTION PROFESSIONNELLE DES JEUNES DIPLÔMÉS
 
 |  | unité de mesure | périodicité de date mesure d’interrogation | diplômés en 2014 Hommes Femmes Ensemble | diplômés en 2014 Hommes Femmes Ensemble |
 | --- | --- | --- | --- | --- |
@@ -1407,7 +1406,7 @@ Le quatrième indicateur est repris duprogramme 142 « Enseignement supérieur e
 Concernant leurs conditions d’exercice professionnel, l’enquête annuelle, réalisée en 2018 par les écoles auprès de leurs diplômés, donne les résultats suivants :
 
 <!-- tableau id=p058-t251 pages=58 -->
-Taux net d’emploi* des sortants diplômés de l'enseignement supérieur agronomique 6 mois 16 après leur sortie de l’école :
+- **Titre** : Taux net d’emploi* des sortants diplômés de l'enseignement supérieur agronomique 6 mois 16 après leur sortie de l’école :
 
 |  | Hommes | Femmes | Total |
 | --- | --- | --- | --- |
@@ -1415,7 +1414,7 @@ Taux net d’emploi* des sortants diplômés de l'enseignement supérieur agrono
 <!-- /tableau -->
 
 <!-- tableau id=p058-t318 pages=58 -->
-Taux net d’emploi* des sortants diplômés de l’enseignement supérieur agronomique, vétérinaire et de paysage 12 mois après leur sortie de l’école :
+- **Titre** : Taux net d’emploi* des sortants diplômés de l’enseignement supérieur agronomique, vétérinaire et de paysage 12 mois après leur sortie de l’école :
 
 |  | Hommes | Femmes | Total |
 | --- | --- | --- | --- |
@@ -1425,7 +1424,7 @@ Taux net d’emploi* des sortants diplômés de l’enseignement supérieur agro
 <!-- /tableau -->
 
 <!-- tableau id=p058-t416 pages=58 -->
-Taux net d’emploi* des sortants diplômés de l'enseignement supérieur agronomique, vétérinaire et de paysage 24 mois après leur sortie de l’école :
+- **Titre** : Taux net d’emploi* des sortants diplômés de l'enseignement supérieur agronomique, vétérinaire et de paysage 24 mois après leur sortie de l’école :
 
 |  | Hommes | Femmes | Total |
 | --- | --- | --- | --- |
@@ -1437,7 +1436,7 @@ Taux net d’emploi* des sortants diplômés de l'enseignement supérieur agrono
 * TNE = (Taux net d'emploi) = [Individus en emploi] / [Individus en emploi ou en volontariat + Individus en recherche d'emploi]. ** Pour les paysagistes, il convient d’interpréter avec la plus grande prudence les indicateurs d’insertion professionnelle, car ils sont calculés sur des effectifs d’une soixantaine de diplômés par an, ainsi un unique étudiant représente ≈3% d’un sexe et ≈2% du total.
 
 <!-- tableau id=p058-t569 pages=58 -->
-Part des femmes ingénieurs dans les différents secteurs d’activités, 12 mois après la sortie de l’école :
+- **Titre** : Part des femmes ingénieurs dans les différents secteurs d’activités, 12 mois après la sortie de l’école :
 
 | Secteurs d’activités | Répartition (%) | Femmes (%) |
 | --- | --- | --- |
@@ -1453,9 +1452,9 @@ Part des femmes ingénieurs dans les différents secteurs d’activités, 12 moi
 | Administrations (Etat, collectivités territoriales, …) | 7 | 70 |
 | Autres secteurs | 3 | 76 |
 | Ensemble | 100 | 63 |
-<!-- /tableau -->
 
-Lecture : 25% des ingénieurs diplômés en 2016 qui exercent une activité professionnelle au moment de l’enquête (1er trimestre 2018) travaillent dans le secteur d’activité de l’industrie agro alimentaire et parmi eux 68% sont des femmes.
+- **Lecture** : 25% des ingénieurs diplômés en 2016 qui exercent une activité professionnelle au moment de l’enquête (1er trimestre 2018) travaillent dans le secteur d’activité de l’industrie agro alimentaire et parmi eux 68% sont des femmes.
+<!-- /tableau -->
 
 [^16]: 16 Cette enquête à 6 mois n’est réalisée que par les écoles d’ingénieurs, dans le cadre de la Conférence des grandes écoles (CGE), contrairement aux enquêtes à 12 et 24 mois, réalisées par tous les établissements d’enseignement supérieur (dont ceux relevant du MAA), selon le pas de temps défini dans la loi n° 2013-660 du 22 juillet 2013 relative à l'enseignement supérieur et à la recherche (art.24).
 
@@ -1473,7 +1472,7 @@ Le cinquième indicateur, ci-dessous, est repris du programme 138 « Emploi outr
 ### INDICATEUR 10.1 Taux d'insertion professionnelle des Femmes et des Hommes ayant bénéficiés d'une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure [Programme 138]
 
 <!-- tableau id=p059-t272 pages=59 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision DPT 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1498,7 +1497,7 @@ Programme 103 : Accompagnement des mutations économiques et développement de l
 ### INDICATEUR 11.1 Taux de satisfaction des entreprises bénéficiaires d'actions mises en oeuvre dans le cadre d'un accord ADEC  [Programme 103]
 
 <!-- tableau id=p059-t696 pages=59 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1661,7 +1660,7 @@ Depuis 2004, un programme de dépistage organisé a été généralisé afin de 
 ### INDICATEUR 13.1 Taux de dépistage organisé du cancer du sein pour les femmes de 50 ans à 74 ans [Programme 204]
 
 <!-- tableau id=p066-t270 pages=66 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision DPT 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1706,7 +1705,7 @@ La même dynamique de prévention prévaut pour le dépistage du cancer colorect
 ### INDICATEUR 14.1 Taux de participation au dépistage organisé du cancer colorectal pour les personnes de 50 ans à 74 ans [Programme 204]
 
 <!-- tableau id=p067-t478 pages=67 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision DPT 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1904,7 +1903,7 @@ L’école doit accomplir sa mission dans un climat de sérénité, favorable au
 Chaque année la direction de l’évaluation, de la prospective et de la performance (DEPP), du ministère de l’éducation nationale réalise une enquête SIVIS (Système d’information et de vigilance sur la sécurité scolaire) destinée à mesurer la violence en milieu scolaire. À la suite des « États généraux de la sécurité à l’école », l’enquête SIVIS a subi trois modifications majeures depuis la rentrée 2010 : d’abord, de nouveaux incidents sont repérés ; ensuite, l’échantillon a été étendu pour améliorer la représentativité géographique (départementale) de l’enquête ; enfin, la fréquence a été augmentée, passant du trimestre au mois. Puis à la rentrée 2013, la taille de l’échantillon a été réduite de près de moitié. L’échantillon ne vise plus à être représentatif au niveau départemental, mais seulement au niveau académique. L’échantillon d’établissements du second degré concernés par l’enquête est ainsi composé de 3 300 établissements à partir de 2013-2014. La violence en milieu scolaire demeure un phénomène fortement sexué. Qu’ils soient auteurs ou victimes, les garçons sont davantage impliqués que les filles dans les actes de violence commis par les élèves. En 2015-2016, le nombre moyen d’incidents graves par établissement dont l’auteur est un élève de sexe masculin est de 17,3 pour 1 000 garçons, 4,8 incidents pour 1 000 filles étant le fait d’élèves de sexe féminin. La violence entre élèves se caractérise principalement par des violences physiques, qui représentent 58 % des actes commis par les filles et 61 % des actes commis par les garçons. La violence sexuelle représente 5 % des actes commis par les garçons (1 % des actes commis par les filles). À l’inverse, les atteintes à la vie privée, notamment via les réseaux sociaux, constituent une part plus importante des actes attribués aux filles (8 %, contre 3 % des actes commis par les garçons). Les élèves s’en prennent généralement à des camarades de même sexe (près des trois quarts des victimes des garçons sont des garçons, et les filles visent les filles dans 82 % des cas), mais les filles sont davantage victimes de violences sexuelles (17 % des actes visant les filles, contre 1 % des actes à l’encontre des garçons)
 
 <!-- tableau id=p074-t448 pages=74 -->
-Nature des violences subies par les élèves selon le genre, quel que soit le type d’auteur - Évolution 2007-2008 / 2015-2016
+- **Titre** : Nature des violences subies par les élèves selon le genre, quel que soit le type d’auteur - Évolution 2007-2008 / 2015-2016
 
 |  | Garçons victimes 2007-2008 | Garçons victimes 2015-2016 | Filles victimes 2007-2008 | Filles victimes 2015-2016 |
 | --- | --- | --- | --- | --- |
@@ -1914,9 +1913,9 @@ Nature des violences subies par les élèves selon le genre, quel que soit le ty
 | › Vol | 9 % | 6 % | 12 % | 5% |
 | › Racket | 5 % | 6 % | 2 % | 2 % |
 | › Autres atteintes | 7 % | 6 % | 6 % | 10 % |
-<!-- /tableau -->
 
-Source : MEN-DEPP, enquête SIVIS Champ : ensemble des établissements publics du second degré (France métropolitaine et DOM) Indépendamment de l’enquête SIVIS, les enquêtes nationales de climat scolaire et de victimation menées par la DEPP permettent d’étendre les connaissances quant à l’étendue, la nature et les contextes de la violence en milieu scolaire, notamment les violences sexistes et sexuelles.
+- **Source** : MEN-DEPP, enquête SIVIS Champ : ensemble des établissements publics du second degré (France métropolitaine et DOM) Indépendamment de l’enquête SIVIS, les enquêtes nationales de climat scolaire et de victimation menées par la DEPP permettent d’étendre les connaissances quant à l’étendue, la nature et les contextes de la violence en milieu scolaire, notamment les violences sexistes et sexuelles.
+<!-- /tableau -->
 
 La dernière étude, menée au cours du printemps 2017 auprès de 21 600 collégiens, a montré que les insultes liées au sexe concernent près de 9 % des élèves de collège interrogés – et 11 % de filles – contre 5,2 % en 2011. Un peu moins de 5 % des collégiens interrogés déclarent avoir subi des baisers forcés (5,3 % de filles, 4,2 % des garçons). Ils sont 6 % à témoigner de caresses forcées (7,6 % de filles, 4,5 % de garçons). 8,3 % évoquent des injures à caractère sexuel (11,1 % de filles, 5,9 % de garçons). Enfin, 18 % des collégiens déclarent en 2017 avoir subi au moins une atteinte via les réseaux sociaux ou par téléphone portable (par exemple des vidéos humiliantes) et 11 % des élèves interrogés déclarent avoir été insultés ou humiliés via ces nouvelles technologies.
 
@@ -1926,7 +1925,7 @@ La dernière étude, menée au cours du printemps 2017 auprès de 21 600 collég
 ### INDICATEUR 15.1 Proportion d’actes de violence grave signalés [Programme 230]
 
 <!-- tableau id=p075-t171 pages=75 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1976,7 +1975,7 @@ Parmi les enjeux de la Grande cause nationale du quinquennat consacrée à l’�
 ### INDICATEUR 16.1 Taux d'appels traités par la permanence téléphonique nationale de référence [Programme 137]
 
 <!-- tableau id=p077-t171 pages=77 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2009,7 +2008,7 @@ Programme 152 : Gendarmerie nationale Programme 176 : Police nationale
 ### INDICATEUR 17.1 Evolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) constatés en zone gendarmerie  [Programme 152]
 
 <!-- tableau id=p078-t288 pages=78 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2057,7 +2056,7 @@ La mesure de l’évolution du nombre de victimes de violences physiques non cra
 ### INDICATEUR 17.2 Évolution du nombre de crimes et délits et de victimes en matière d'atteintes volontaires à l'intégrité physique (AVIP) constatés en zone police [Programme 176]
 
 <!-- tableau id=p079-t406 pages=79 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2016 Réalisation | 2017 Réalisation | 2018 Prévision PAP 2018 | 2018 Prévision actualisée | 2019 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2243,7 +2242,9 @@ Cette même dynamique a été renforcée lors de la COP21 en 2015, en mettant en
 
 ### PRÉSENTATION DES PRINCIPALES DÉPENSES FISCALES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
-<!-- tableau id=p087-t237 pages=87 unite="(en millions d’euros)" -->
+<!-- tableau id=p087-t237 pages=87 -->
+- **Unité** : (en millions d’euros)
+
 | Dépenses fiscales concourant à la politique transversale | Chiffrage pour 2017 | Chiffrage pour 2018 | Chiffrage pour 2019 |
 | --- | --- | --- | --- |
 | 110203 Crédit d'impôt pour frais de garde des enfants âgés de moins de 6 ans Impôt sur le revenu Bénéficiaires 2017 : 1 806 664 ménages - Méthode de chiffrage : Simulation - Fiabilité : Très bonne - Création : 1988 - Dernière modification : 2004 - Fin d'incidence budgétaire : dépense fiscale non-bornée - Fin du fait générateur : dépense fiscale non-bornée - CGI : 200 quater B | 1 200 | 1 200 | 1 220 |
@@ -2256,10 +2257,8 @@ Cette même dynamique a été renforcée lors de la COP21 en 2015, en mettant en
 
 ### PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
-### ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES (137)
-
 <!-- tableau id=p088-t278 pages=88 -->
-ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES (137)
+- **Titre** : ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES (137)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2361,10 +2360,8 @@ Le pilotage du programme 137 est assuré au niveau national par la DGCS.
 <!-- p. 92 -->
 <!-- entete-page: 92 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
-### CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE (124)
-
 <!-- tableau id=p092-t176 pages=92 -->
-CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE (124)
+- **Titre** : CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE (124)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2399,10 +2396,8 @@ Les femmes constituent 60 % des lauréats de concours de catégorie A et 75 % po
 
 La responsable du programme 124 est Valérie DELAHAYE-GUILLOCHEAU, directrice des finances, des achats et des services (DFAS) au secrétariat général des ministères sociaux.
 
-### ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ (140)
-
 <!-- tableau id=p093-t363 pages=93 -->
-ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ (140)
+- **Titre** : ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ (140)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2429,10 +2424,8 @@ Le programme 140 participe à la mise en œuvre des objectifs de la Convention i
 
 - S'engager pour une plus grande mixité des filières de formation et à tous les niveaux d’étude.
 
-### ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ (141)
-
 <!-- tableau id=p094-t279 pages=94 -->
-ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ (141)
+- **Titre** : ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ (141)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2494,7 +2487,7 @@ L’enseignement technique agricole a accueilli à la rentrée scolaire 2017 plu
 <!-- entete-page: PLF 2019 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES DPT 97 -->
 
 <!-- tableau id=p097-t152 pages=97 -->
-La répartition par genre des effectifs en formation initiale scolaire et supérieur court de l'enseignement agricole selon les secteurs professionnels et en formation générale est la suivante :
+- **Titre** : La répartition par genre des effectifs en formation initiale scolaire et supérieur court de l'enseignement agricole selon les secteurs professionnels et en formation générale est la suivante :
 
 | Secteur professionnel | Effectifs rentrée scolaire 2017 › Femmes | Effectifs rentrée scolaire 2017 › Hommes | Effectifs rentrée scolaire 2017 › Total | Part dans le secteur (%) › Femmes | Part dans le secteur (%) › Hommes |
 | --- | --- | --- | --- | --- | --- |
@@ -2546,10 +2539,8 @@ Enfin, suite aux résultats obtenus de l’enquête menée en 2015 dans l'enseig
 
 Il en ressort notamment une implication forte du Conseil national des délégués élèves et étudiants de l’enseignement agricole public dans la construction et la mise en place à la rentrée scolaire 2018 d’un appel à projets à destination des élèves, des étudiants et des apprentis de l’enseignement agricole, sur les questions relatives à l’égalité femmes/hommes.
 
-### SPORT (219)
-
 <!-- tableau id=p098-t328 pages=98 -->
-SPORT (219)
+- **Titre** : SPORT (219)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2892,10 +2883,8 @@ Néanmoins, le recours des femmes victimes de violences à une formule d’hébe
 
 - les diagnostics territoriaux à 360° prévus par le plan pluriannuel contre la pauvreté et pour l’inclusion sociale qui reposent sur une approche globale afin d’embrasser tous les types de situations. Ces diagnostics ont fait l’objet d’une démarche expérimentale dans quatre départements, puis dix supplémentaires afin d’élaborer leur méthodologie de réalisation. Ce travail achevé, la démarche des diagnostics territoriaux partagés « du sans-abrisme aux difficultés de logement » a été généralisé en 2015. L’actualisation annuelle des diagnostics territoriaux en amont de l’élaboration des programmes départementaux d’accès au logement et à l’hébergement des personnes défavorisées (PDALHPD) permettra de développer l’observation sociale et objectivée de la politique d’hébergement et d’accès au logement. Elle permet de mieux connaître les conditions de prise en charge de ce public et d’identifier les besoins des femmes et plus particulièrement des femmes victimes de violences en termes de logement et d’hébergement. Le montant des crédits mobilisés en faveur de l’hébergement des femmes victimes de violence n’est pas connu de manière précise au sein de l’enveloppe générale des crédits affectés à l’hébergement. Le déploiement de systèmes d’information à l’usage des services intégrés d’accueil et d’orientation et l’informatisation de l’étude nationale des coûts, destinée à affiner la connaissance des places et des structures, permettront à terme d’affiner les données d’observation sociales recueillies. Toutefois, à partir du coût moyen budgétaire d’une place en CHRS, soit 20 000 €, le coût des places créées dédiées aux femmes victimes de violences, au 31 décembre 2017, est évalué à 40,68 M€ Les services et opérateurs participant à la mise en œuvre du programme sont principalement des opérateurs associatifs avec lesquels la Direction Générale de la Cohésion Sociale (DGCS), ou les services déconcentrés du ministère, conclut, par exemple, des conventions pluriannuelles d’objectifs et de moyens.
 
-### CONDITIONS DE VIE OUTRE-MER (123)
-
 <!-- tableau id=p112-t705 pages=112 -->
-CONDITIONS DE VIE OUTRE-MER (123)
+- **Titre** : CONDITIONS DE VIE OUTRE-MER (123)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2941,10 +2930,8 @@ Le soutien financier au secteur associatif s’est élevé à 153 000€ en 2017
 
 ### ÉVALUATION DES CRÉDITS CONSACRÉS À LA POLITIQUE TRANSVERSALE
 
-### chiffrages des crédits du programme 150 dédiés à la politique d’égalité hommes femmes
-
 <!-- tableau id=p114-t388 pages=114 -->
-chiffrages des crédits du programme 150 dédiés à la politique d’égalité hommes femmes
+- **Titre** : chiffrages des crédits du programme 150 dédiés à la politique d’égalité hommes femmes
 
 | Intitulé des actions › Personnels DSRHPADI | Exécution 2017 | LFI 2018 | PLF 2019 | commentaires › 1 cheffe de département à 50 %, 1 adjointe à 50 %, 2 chargéesd’études à 100 %, 1 chargée de médiation scientifique à 60 |
 | --- | --- | --- | --- | --- |
@@ -3032,10 +3019,8 @@ En 2016, sur 50,4 % d’une classe d’âge titulaire d’un diplôme de l’ens
 
 Pour les personnels non enseignants de l’enseignement supérieur, la part des femmes est de 63 % ;  cela va de 90 % pour les adjoints administratifs, 85 % pour les secrétaires administratifs, 76 % de bibliothécaires à 52 % pour les ingénieurs d’études et 37 % pour les ingénieurs de recherche.
 
-### RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES (172)
-
 <!-- tableau id=p117-t228 pages=117 -->
-RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES (172)
+- **Titre** : RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES (172)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3043,10 +3028,8 @@ RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES (172)
 | Total | 111 000 | 111 000 | 205 000 | 205 000 | 105 000 | 105 000 |
 <!-- /tableau -->
 
-### ÉVALUATION DES CRÉDITS CONSACRÉS À LA POLITIQUE TRANSVERSALE
-
 <!-- tableau id=p117-t350 pages=117 -->
-ÉVALUATION DES CRÉDITS CONSACRÉS À LA POLITIQUE TRANSVERSALE
+- **Titre** : ÉVALUATION DES CRÉDITS CONSACRÉS À LA POLITIQUE TRANSVERSALE
 
 | Intitulé de l’action : Action 1 Pilotage et animation | Exécution 2017 | LFI 2018 | PLF 2019 |
 | --- | --- | --- | --- |
@@ -3174,7 +3157,7 @@ Sur la même période, au sein des treize écoles d’art ayant le statut d’EP
 <!-- entete-page: 122 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p122-t152 pages=122 -->
-Pour ce qui est du nombre d’étudiant-e-s ayant suivi un cursus d’enseignement supérieur Culture pour l’année universitaire 2016-2017, le taux de féminisation est le suivant :
+- **Titre** : Pour ce qui est du nombre d’étudiant-e-s ayant suivi un cursus d’enseignement supérieur Culture pour l’année universitaire 2016-2017, le taux de féminisation est le suivant :
 
 | domaines | nombre d’établissements | nombre d’élèves | part des femmes (en %) |
 | --- | --- | --- | --- |
@@ -3184,11 +3167,10 @@ Pour ce qui est du nombre d’étudiant-e-s ayant suivi un cursus d’enseigneme
 | patrimoine | 2 | 1 700 | 80 |
 | cinéma et audiovisuel | 2 | 300 | 56 |
 | TOTAL1 | 106 | 35 500 | 60 |
+
+- **Note** : les effectifs d’élèves sont arrondis à la centaine 1-Trois écoles pluridisciplinaires apparaissent à la fois dans le domaine du Spectacle vivant et des Arts Plastiques. 2-L’effectif en architecture comprend les 1er et 2e cycles, 3e cycle DPLG, l'HMONP (habilitation à l'exercice de la maîtrise d'œuvre en son nom propre). Il ne comprend pas les doctorants (383), les formations spécialisées (900), la formation professionnelle continue (166), et les autres formations (254). Soit un total général de 19 836 étudiants. 3-Pour les écoles nationales et territoriales d’art, seul le cursus conduisant aux diplômes nationaux est pris en compte.
+- **Champ** : établissements de l'enseignement supérieur Culture. Source : DEPS, Ministère de la Culture / Ministère de l'Enseignement supérieur et de la Recherche, 2018. Au titre de l'action 7, des crédits permettent de réaliser chaque année une vingtaine d’études et recherches sur des thématiques socio-culturelles ou transversales, comme l’économie de la culture ou l'emploi. Les travaux menés par le département des études, de la prospective et des statistiques (DEPS), service statistique ministériel, permettent de contribuer à une approche par sexe des pratiques culturelles. Par ailleurs, la sixième édition de l’Observatoire de l’égalité entre les femmes et les hommes du ministère de la Culture a été publiée le 8 mars 2018. Coordonné par le DEPS avec le concours de l’ensemble des directions du ministère, le rapport livre une photographie chiffrée de la répartition des hommes et des femmes dans les diverses activités et professions de la culture et de la communication. Les données présentées couvrent l’ensemble des professions et secteurs culturels, tant dans les services du ministère qu’au sein de ses opérateurs. Cette édition 2018 montre la progression de l’égalité dans les cadres d’emploi, notamment grâce à l’encadrement législatif mis en place en 2012. Cependant, les écarts de rémunération persistent. De même, les femmes ont très peu accès à la production et à la consécration artistique. La feuille de route Égalité 2018-2022 fixe désormais des objectifs quantifiés très précis s’agissant à la fois de la résorption des disparités salariales entre les femmes et les hommes (une enveloppe annuelle de 0,1 M€ est réservée à cet effet, soit 0,5 M€ sur cinq ans) et de meilleure représentation des femmes à la tête et dans la programmation des institutions de création (arts visuels et spectacle vivant). La non atteinte des objectifs de progression emportera un « malus » financier appliqué à la subvention versée par le ministère de la Culture à l’institution concernée. En matière de politique de gestion des ressources humaines, différents leviers sont activés pour promouvoir une égalité réelle au sein de l’administration du ministère, que ce soit par la formation de l’encadrement, la recherche systématique de parité dans les jurys, la mise en œuvre rigoureuse de la nouvelle procédure de recrutement qui garantit la transparence et l’objectivation des choix, etc. En 2019, le ministère de la Culture poursuivra son action en s’attachant particulièrement à :
 <!-- /tableau -->
-
-Note : les effectifs d’élèves sont arrondis à la centaine 1-Trois écoles pluridisciplinaires apparaissent à la fois dans le domaine du Spectacle vivant et des Arts Plastiques. 2-L’effectif en architecture comprend les 1er et 2e cycles, 3e cycle DPLG, l'HMONP (habilitation à l'exercice de la maîtrise d'œuvre en son nom propre). Il ne comprend pas les doctorants (383), les formations spécialisées (900), la formation professionnelle continue (166), et les autres formations (254). Soit un total général de 19 836 étudiants. 3-Pour les écoles nationales et territoriales d’art, seul le cursus conduisant aux diplômes nationaux est pris en compte.
-
-Champ : établissements de l'enseignement supérieur Culture. Source : DEPS, Ministère de la Culture / Ministère de l'Enseignement supérieur et de la Recherche, 2018. Au titre de l'action 7, des crédits permettent de réaliser chaque année une vingtaine d’études et recherches sur des thématiques socio-culturelles ou transversales, comme l’économie de la culture ou l'emploi. Les travaux menés par le département des études, de la prospective et des statistiques (DEPS), service statistique ministériel, permettent de contribuer à une approche par sexe des pratiques culturelles. Par ailleurs, la sixième édition de l’Observatoire de l’égalité entre les femmes et les hommes du ministère de la Culture a été publiée le 8 mars 2018. Coordonné par le DEPS avec le concours de l’ensemble des directions du ministère, le rapport livre une photographie chiffrée de la répartition des hommes et des femmes dans les diverses activités et professions de la culture et de la communication. Les données présentées couvrent l’ensemble des professions et secteurs culturels, tant dans les services du ministère qu’au sein de ses opérateurs. Cette édition 2018 montre la progression de l’égalité dans les cadres d’emploi, notamment grâce à l’encadrement législatif mis en place en 2012. Cependant, les écarts de rémunération persistent. De même, les femmes ont très peu accès à la production et à la consécration artistique. La feuille de route Égalité 2018-2022 fixe désormais des objectifs quantifiés très précis s’agissant à la fois de la résorption des disparités salariales entre les femmes et les hommes (une enveloppe annuelle de 0,1 M€ est réservée à cet effet, soit 0,5 M€ sur cinq ans) et de meilleure représentation des femmes à la tête et dans la programmation des institutions de création (arts visuels et spectacle vivant). La non atteinte des objectifs de progression emportera un « malus » financier appliqué à la subvention versée par le ministère de la Culture à l’institution concernée. En matière de politique de gestion des ressources humaines, différents leviers sont activés pour promouvoir une égalité réelle au sein de l’administration du ministère, que ce soit par la formation de l’encadrement, la recherche systématique de parité dans les jurys, la mise en œuvre rigoureuse de la nouvelle procédure de recrutement qui garantit la transparence et l’objectivation des choix, etc. En 2019, le ministère de la Culture poursuivra son action en s’attachant particulièrement à :
 
 - renforcer l’égalité entre les femmes et les hommes en accompagnant l’ensemble des établissements ESC dans l’élaboration d’une Charte Égalité dont ils doivent se doter et veiller à la mise en œuvre des dispositifs annoncés ;
 
@@ -3247,7 +3229,7 @@ Le programme n’ayant pas de dispositif dédié a l’égalité entre les femme
 Le maintien et la création d’emplois ainsi que l’amélioration de l’employabilité des populations ultramarines constituent une priorité du Gouvernement dans les outre-mer, soutenue par les crédits du programme 138 « empoi outre-mer ». L’objectif d’égalité entre les femmes et les hommes est une des composantes de la politique de soutien de l’emploi outre-mer.
 
 <!-- tableau id=p124-t399 pages=124 -->
-Taux de chômage en 2016 et 2017
+- **Titre** : Taux de chômage en 2016 et 2017
 
 |  | 2016 | 2017 | Δ sur un an en point de pourcentage |
 | --- | --- | --- | --- |
@@ -3258,7 +3240,7 @@ Taux de chômage en 2016 et 2017
 | Mayotte | 27,1 % | 25,9 % | -1,2 |
 | Hexagone* | 9,7 % | 8,8 % | -0,9 |
 
-Sources : Enquêtes emploi en continu INSEE 2017
+- **Source** : Enquêtes emploi en continu INSEE 2017
 <!-- /tableau -->
 
 L'évolution du taux de chômage est contrastée en fonction des territoires. Ainsi, malgré la  baisse du taux de chômage à Mayotte, en Guyane et en Guadeloupe, et une légère hausse constatée en 2017 en Martinique et à la Réunion, les départements d’outre-mer demeurent marqués par un chômage élevé, comparativement à la métropole (8,8%). On observe également un taux de chômage plus prononcé chez les femmes, à l’exception de la Réunion, ou l’écart est nul. Ainsi, pour Mayotte, la Martinique, la Guyane et la Guadeloupe, les écarts de taux de chômage étaient respectivement de 6,7 points, 4,5 points, 4,4 points et 2,4 points.
@@ -3271,9 +3253,9 @@ L'évolution du taux de chômage est contrastée en fonction des territoires. Ai
 | Guyane | 21,90% | 23,20% | 22,40% | 17,70% | 21,40% | 20,40% | 26,60% | 25,20% | 24,80% | 4,4 |
 | Mayotte | 23,60% | 27,10% | 25,90% | 18,00% | 22,60% | 22,80% | 30,60% | 32,60% | 29,50% | 6,7 |
 | La Réunion | 24,10% | 22,40% | 22,80% | 23,30% | 22,30% | 22,80% | 25,00% | 22,50% | 22,80% | 0 |
-<!-- /tableau -->
 
-Source : Insee, taux de chômage localisés, enquête emploi DOM.
+- **Source** : Insee, taux de chômage localisés, enquête emploi DOM.
+<!-- /tableau -->
 
 <!-- p. 125 -->
 <!-- entete-page: PLF 2019 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES 125 DPT -->
@@ -3301,9 +3283,9 @@ La formation professionnelle en mobilité est ainsi un vecteur important du dév
 | Saint-Pierre-et-Miquelon | 0 | 0 % | 7 | 100 % | 7 |
 | Polynésie | 0 | 0 % | 0 | 0 % | 0 |
 | Total | 1680 | 46,8 % | 1913 | 53,2 % | 3 593 |
-<!-- /tableau -->
 
-Source : LADOM. Données Passeport Mobilité Formation Professionnelle 2017
+- **Source** : LADOM. Données Passeport Mobilité Formation Professionnelle 2017
+<!-- /tableau -->
 
 Il existe également des dispositifs situés dans le Pacifique (Nouvelle-Calédonie, Polynésie française, Wallis-et-Futuna), qui se décomposent en :
 
@@ -3335,9 +3317,9 @@ Dans le cadre du doublement de ses offres de formation décidé en 2010 et avec 
 | ›› Objectif cible du SMA | 25,1 % | 23,7 % | 25,1 % | 25,0 % | 28,0 % | 29,0 % | 26,0 % | 27 % | 27 % |
 | › % Volontaires féminines parmi les diplômés du CAPI | 18,2 % | 19,8 % | 18,7 % | 25,4 % | 25,1 % | 26,3 % | 26,1 % | 25,34 % | 24,9 % |
 | › Taux d’insertion des volontaires féminines |  |  |  |  |  |  | 74,42 % | 75,15 % | 74,8 % |
-<!-- /tableau -->
 
-Source : SMA CAPI = Certificat d'aptitude personnelle à l'insertion
+- **Source** : SMA CAPI = Certificat d'aptitude personnelle à l'insertion
+<!-- /tableau -->
 
 Enfin, l’action n° 3 du programme 138 contribue à l’égalité des chances à travers les actions de la délégation interministérielle à l'égalité des chances des Français de l'outre-mer (DIECFOM).
 
@@ -3454,10 +3436,8 @@ Part des femmes dirigeant des institutions labellisées selon le budget de l’�
 <!-- p. 133 -->
 <!-- entete-page: PLF 2019 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES 133 DPT -->
 
-### FONCTION PUBLIQUE (148)
-
 <!-- tableau id=p133-t164 pages=133 -->
-FONCTION PUBLIQUE (148)
+- **Titre** : FONCTION PUBLIQUE (148)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3483,10 +3463,8 @@ Une politique volontariste en faveur de l’égalité professionnelle entre les 
 
 L’annexe 2 du présent DPT rend compte de ces avancées et des perspectives 2019.
 
-### PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS (204)
-
 <!-- tableau id=p133-t672 pages=133 -->
-PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS (204)
+- **Titre** : PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS (204)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3581,10 +3559,8 @@ La lutte contre les stéréotypes qui alimentent la violence faite aux femmes pa
 <!-- p. 137 -->
 <!-- entete-page: PLF 2019 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES 137 DPT -->
 
-### ACCÈS AU DROIT ET À LA JUSTICE (101)
-
 <!-- tableau id=p137-t164 pages=137 -->
-ACCÈS AU DROIT ET À LA JUSTICE (101)
+- **Titre** : ACCÈS AU DROIT ET À LA JUSTICE (101)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3618,7 +3594,7 @@ Le programme 101 met en œuvre les quatre composantes de cette politique : l’a
 L’aide juridictionnelle se traduit par la prise en charge par l’État de tout ou partie des frais de procès ou de contentieux et des rétributions d’avocats auxquels ont à faire face les justiciables les plus démunis financièrement. Elle est attribuée en matière gracieuse ou contentieuse, en demande ou en défense, devant toute juridiction. Elle est versée directement aux auxiliaires de justice.
 
 <!-- tableau id=p137-t707 pages=137 -->
-Le tableau suivant récapitule la situation, par type de contentieux, des femmes au regard de l’aide juridictionnelle :
+- **Titre** : Le tableau suivant récapitule la situation, par type de contentieux, des femmes au regard de l’aide juridictionnelle :
 
 | Nature de procédure | Proportion de femmes parmi les bénéficiaires de l’aide juridictionnelle en 2017 |
 | --- | --- |
@@ -3816,16 +3792,14 @@ Outre ces dispositions, la loi du 4 août 2014 a généralisé le dispositif de 
 | Crimes | 130 | 117 | 93 | 125 | 112 |
 | Délits | 17 067 | 17 406 | 17 619 | 18 606 | 19 128 |
 | Total | 17 197 | 17 523 | 17 712 | 18 731 | 19 240 |
-<!-- /tableau -->
 
-Source : Casier judiciaire national, *données provisoires
+- **Source** : Casier judiciaire national, *données provisoires
+<!-- /tableau -->
 
 ### Détails des condamnations par type d’infractions :
 
-#### Condamnations (infraction principale) par groupe de violences :
-
 <!-- tableau id=p146-t306 pages=146 -->
-Condamnations (infraction principale) par groupe de violences :
+- **Titre** : Condamnations (infraction principale) par groupe de violences :
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016* |
 | --- | --- | --- | --- | --- | --- |
@@ -3835,23 +3809,21 @@ Condamnations (infraction principale) par groupe de violences :
 | Violences | 16 288 | 16 403 | 16 394 | 17 146 | 17 491 |
 | Menaces / Harcèlement | 559 | 809 | 1 029 | 1 238 | 1 429 |
 | Total | 17 197 | 17 523 | 17 712 | 18 731 | 19 24 |
+
+- **Source** : Casier judiciaire national, *données provisoires
 <!-- /tableau -->
 
-Source : Casier judiciaire national, *données provisoires
-
-#### Condamnations délictuelles et criminelles de violences conjugales en récidive (et taux de récidive) :
-
 <!-- tableau id=p146-t455 pages=146 -->
-Condamnations délictuelles et criminelles de violences conjugales en récidive (et taux de récidive) :
+- **Titre** : Condamnations délictuelles et criminelles de violences conjugales en récidive (et taux de récidive) :
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016* |
 | --- | --- | --- | --- | --- | --- |
 | Crimes | 5 (3,8 %) | 7 (6,0 %) | 5 (5,4 %) | 7 (5,6 %) | 6 (5,4 %) |
 | › Délits | 2335 (13,7 %) | 2425 (13,9 %) | 2408 (13,7 %) | 2557 (13,7 %) | 2669 (14,0 %) |
 | Total | 2340 (13,6 %) | 2432 (13,9 %) | 2413 (13,6 %) | 2564 (13,7 %) | 2675 (13,9 %) |
-<!-- /tableau -->
 
-Source : Casier judiciaire national, *données provisoires Le taux de récidive légale est stable ces 5 dernières années allant de 13,6 % en 2012 à 13,9 % en 2016. Cette stabilité exprime le résultat d’une politique pénale volontariste et ferme à l’encontre des auteurs de violences conjugales.
+- **Source** : Casier judiciaire national, *données provisoires Le taux de récidive légale est stable ces 5 dernières années allant de 13,6 % en 2012 à 13,9 % en 2016. Cette stabilité exprime le résultat d’une politique pénale volontariste et ferme à l’encontre des auteurs de violences conjugales.
+<!-- /tableau -->
 
 ### La lutte contre les préjugés sexistes
 
@@ -3928,10 +3900,8 @@ L’action de l’association n’est cependant recevable que si elle justifie a
 
 Le législateur a ainsi intégré dans l’article 2-22 les dispositions qui figuraient dans la loi n° 75-229 du 9 avril 1975 habilitant les associations constituées pour la lutte contre le proxénétisme à exercer l’action civile, loi qui a été abrogée par coordination.
 
-### PROTECTION JUDICIAIRE DE LA JEUNESSE (182)
-
 <!-- tableau id=p149-t638 pages=149 -->
-PROTECTION JUDICIAIRE DE LA JEUNESSE (182)
+- **Titre** : PROTECTION JUDICIAIRE DE LA JEUNESSE (182)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4008,7 +3978,7 @@ La gendarmerie nationale contribue ainsi à la politique transversale de l’ég
 La gendarmerie nationale a développé des outils statistiques qui permettent d’isoler le nombre des victimes de violences intrafamiliales, notamment en fonction de leur âge et de leur sexe.
 
 <!-- tableau id=p153-t709 pages=153 -->
-Données Gendarmerie – Métropole et Outre-mer – Année 2017
+- **Titre** : Données Gendarmerie – Métropole et Outre-mer – Année 2017
 
 |  | Nombre de victimes | Part des femmes victimes | Evolution annuelle du nombre de femmes victimes |
 | --- | --- | --- | --- |
@@ -4169,10 +4139,8 @@ Depuis 2014, la police nationale s’est engagée dans une démarche de professi
 
 Du fait de leur expertise en matière d’accueil comme de leur positionnement au sein des services de sécurité publique, les référents accueil ont vocation à assurer également le rôle de référents racisme, antisémitisme et discriminations. Une évolution de la formation de ces référents, mais également de celle destinée à l’ensemble des agents occupant des fonctions d’accueil sera effective à l’automne 2018.
 
-### CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR (216)
-
 <!-- tableau id=p160-t650 pages=160 -->
-CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR (216)
+- **Titre** : CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR (216)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4206,10 +4174,8 @@ S’y ajoutent les permanences d’aide aux victimes à vocation plus générale
 
 Parmi les priorités de l’axe 2, il est nécessaire de pérenniser et de développer les postes d’ISCG. L’intégration du dispositif dans le cadre du contrat de ville peut servir de levier d’incitation au cofinancement par les communes et les conseils départementaux. Les intercommunalités ont également l’avantage de pouvoir répartir les coûts et de minimiser la contribution de chacun pour le bénéfice des populations. Il convient également de continuer à soutenir les associations « référentes TGD », désignées par les procureurs de la République, qui prennent en charge les femmes victimes éligibles au dispositif de téléprotection. Le Secrétariat général du Comité Interministériel de Prévention de la Délinquance et de la Radicalisation (SG-CIPDR) a été chargé par le Gouvernement, le 12 juillet 2018, d’animer les travaux d’élaboration de la nouvelle politique de prévention de la délinquance 2018-2022. La méthode de travail comporte notamment la mise en place de quatre groupes thématiques, dont un groupe relatif à la prise en charge sociale des personnes les plus vulnérables.
 
-### DIPLOMATIE CULTURELLE ET D'INFLUENCE (185)
-
 <!-- tableau id=p162-t504 pages=162 -->
-DIPLOMATIE CULTURELLE ET D'INFLUENCE (185)
+- **Titre** : DIPLOMATIE CULTURELLE ET D'INFLUENCE (185)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4254,10 +4220,8 @@ Le directeur général de la mondialisation, du développement et des partenaria
 
 Les services de coopération et d’action culturelle à l’étranger sont chargés, sous l’autorité du chef de poste diplomatique, de la conception, de l’animation des actions de coopération dans les domaines afférents au programme 185.
 
-### SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT (209)
-
 <!-- tableau id=p163-t562 pages=163 -->
-SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT (209)
+- **Titre** : SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT (209)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4269,10 +4233,8 @@ SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT (209)
 <!-- p. 164 -->
 <!-- entete-page: 164 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
-### ÉVALUATION DES CRÉDITSCONSACRÉS À LA POLITIQUE TRANSVERSALE
-
 <!-- tableau id=p164-t167 pages=164 -->
-ÉVALUATION DES CRÉDITSCONSACRÉS À LA POLITIQUE TRANSVERSALE
+- **Titre** : ÉVALUATION DES CRÉDITSCONSACRÉS À LA POLITIQUE TRANSVERSALE
 
 | Action 2 - Aide bilatérale (chiffres en euros) | Exécution 2017 › AE | Action 2 - Aide bilatérale › Exécution 2017 › CP | Action 2 - Aide bilatérale › AE | LFI 2018 | CP | PLF 2019 › AE | CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4377,10 +4339,8 @@ L’opérateur pivot en charge de la mise en œuvre de la politique française d
 
 Le champ sectoriel et géographique de la stratégie internationale de la France pour l’égalité entre les femmes et les hommes est élargi et les douze opérateurs du Ministère seront pleinement intégrés au dispositif. L’AFD, en qu’en opérateur central de l’APD française jouera naturellement un rôle particulier. Pour ce faire, l’agence s’est dotée d’un nouveau plan d’orientation stratégique 2018-2022, pour mettre en œuvre les objectifs ambitieux fixés par la France en matière de politique du développement dont les cinq priorités thématiques sont l’éducation, l’égalité entre les femmes et les hommes, la stabilité internationale, l’éducation, le climat, et la santé.
 
-### AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT (110)
-
 <!-- tableau id=p167-t374 pages=167 -->
-AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT (110)
+- **Titre** : AIDE ÉCONOMIQUE ET FINANCIÈRE AU DÉVELOPPEMENT (110)
 
 | Numéro et intitulé de l’action | Exécution 2017 › Autorisations d’engagement | Exécution 2017 › Crédits de paiement | LFI 2018 › Autorisations d’engagement | LFI 2018 › Crédits de paiement | PLF 2019 › Autorisations d’engagement | PLF 2019 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4562,10 +4522,8 @@ Le taux de féminisation du recrutement dans les IRA, toutes voies confondues, �
 
 Si les promotions de l’ENA restent majoritairement masculines, le taux de féminisation global de la promotion 2018-2019 est le plus fort enregistré depuis 2008. La promotion 2018-2019 est en effet composée à  38,75 % de femmes (concours externe : 37,50 % de femmes ; concours interne : 43,75 % de femmes ; 3e concours : 25 % de femmes). Cet taux de féminisation des admis est à comparer avec le taux de féminisation des inscriptions, dont il se rapproche (concours externe : 40,36 % ; concours interne : 39 % ; 3e concours : 30,5%) : en 2017, pour le concours interne, le taux de candidates admises est supérieur à leur taux de présence. En raison de l’attention particulière portée à la féminisation du recrutement, l’école poursuit les axes développés depuis le contrat d’objectifs et de performance 2013-2015 en veillant à la formation de tous les membres de jurys et en intégrant la dimension « diversité » au sein des conventions signées avec les centres de préparation. Par ailleurs, en cours de scolarité, les situations individuelles et familiales sont tout particulièrement prises en compte, qu’il s’agisse des affectations en stage ou de la poursuite de la scolarité pour les élèves enceintes.
 
-### ENA : taux de féminisation 2006 – 2017
-
 <!-- tableau id=p175-t558 pages=175 -->
-ENA : taux de féminisation 2006 – 2017
+- **Titre** : ENA : taux de féminisation 2006 – 2017
 
 | en % | Concours 2006 | Concours 2007 | Concours 2008 | Concours 2009 | Concours 2010 | Concours 2011 | Concours 2012 | Concours 2013 | Concours 2014 | Concours 2015 | Concours 2016 | Concours 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4582,11 +4540,10 @@ ENA : taux de féminisation 2006 – 2017
 | - Externe | 24,44 | 41,45 | 40,00 | 37,50 | 30,00 | 40,00 | 27,50 | 35,00 | 25,58 | 25,58 | 25,58 | 37,50 |
 | - 3e concours | 33,33 | 12,50 | 37,50 | 25,00 | 25,00 | 37,50 | 37,50 | 33,33 | 22,22 | 22,22 | 11,11 | 25,00 |
 | Global promo | 33,80 | 36,20 | 38,78 | 36,25 | 32,50 | 37,50 | 28,75 | 45,00 | 28,89 | 36,00 | 35,50 | 38,75 |
+
+- **Source** : Service du recrutement et des évaluations de l'ENA
+- **Note** : l’année du concours est toujours N-1 par rapport à l’année de promotion : concours 2017 = scolarité en 2018-2019.
 <!-- /tableau -->
-
-Source : Service du recrutement et des évaluations de l'ENA
-
-NB : l’année du concours est toujours N-1 par rapport à l’année de promotion : concours 2017 = scolarité en 2018-2019.
 
 <!-- p. 176 -->
 <!-- entete-page: 176 Politique de l'égalité entre les femmes et les hommes DPT ANNEXES PLF 2019 -->

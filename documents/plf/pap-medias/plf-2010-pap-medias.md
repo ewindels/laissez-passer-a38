@@ -35,7 +35,6 @@ errata: []
 # MÉDIAS
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -161,7 +160,9 @@ Avertissement
 
 Les montants reprennent les plafonds par mission hors contribution au compte d'affectation spéciale « Pensions » prévus à l'article 6 de la loi n° 2009-135 du 9 février 2009 de programmation des finances publiques pour les années 2009-2012.
 
-<!-- tableau id=p011-t217 pages=11 unite="(en milliards d’euros)" -->
+<!-- tableau id=p011-t217 pages=11 -->
+- **Unité** : (en milliards d’euros)
+
 |  | LFI 2009 / LPFP 2009 hors CAS Pensions | LPFP 2010 hors CAS Pensions | LPFP 2011 hors CAS Pensions |
 | --- | --- | --- | --- |
 | Plafond des autorisations d’engagement | 1,02 | 1,01 | 0,99 |
@@ -170,7 +171,9 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 
 #### 2010 / PLAFOND DE LA MISSION
 
-<!-- tableau id=p011-t372 pages=11 unite="(en millions d’euros)" -->
+<!-- tableau id=p011-t372 pages=11 -->
+- **Unité** : (en millions d’euros)
+
 |  | PLF 2010 au format LPFP (1) hors CAS Pensions | PLF 2010 (2) hors CAS Pensions | PLF 2010 |
 | --- | --- | --- | --- |
 | Plafond des autorisations d’engagement | 1 145 | 1 145 | 1 145 |
@@ -186,10 +189,8 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 
 #### OBJECTIF : Contribuer au développement de la diffusion de la presse
 
-#### Indicateur 180-2.1 : Diffusion des titres aidés
-
 <!-- tableau id=p012-t226 pages=12 -->
-Indicateur 180-2.1 : Diffusion des titres aidés
+- **Titre** : Indicateur 180-2.1 : Diffusion des titres aidés
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 2 du programme n° 180) | Unité | Prévision 2010 |
 | --- | --- | --- |
@@ -197,10 +198,8 @@ Indicateur 180-2.1 : Diffusion des titres aidés
 | Diffusion des titres aidés à faibles ressources publicitaires et de petites annonces | M d’ex. | 188,5 |
 <!-- /tableau -->
 
-#### Indicateur 180-2.2 : Développement du portage de la presse
-
 <!-- tableau id=p012-t316 pages=12 -->
-Indicateur 180-2.2 : Développement du portage de la presse
+- **Titre** : Indicateur 180-2.2 : Développement du portage de la presse
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 2 du programme n° 180) | Unité | Prévision 2010 |
 | --- | --- | --- |
@@ -209,10 +208,8 @@ Indicateur 180-2.2 : Développement du portage de la presse
 
 #### OBJECTIF : Développer la présence française et francophone dans le paysage audiovisuel mondial
 
-#### Indicateur 115-1.1 : Audience réelle
-
 <!-- tableau id=p012-t437 pages=12-13 -->
-Indicateur 115-1.1 : Audience réelle
+- **Titre** : Indicateur 115-1.1 : Audience réelle
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 115) › Audience réelle | Unité › % audience | Prévision 2010 |
 | --- | --- | --- |
@@ -366,10 +363,8 @@ S’agissant de l’Agence France-Presse, un nouveau contrat d’objectifs et de
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p020-t254 pages=20 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -378,10 +373,8 @@ S’agissant de l’Agence France-Presse, un nouveau contrat d’objectifs et de
 | Total |  | 113 387 230 | 305 924 107 | 419 311 337 |  |
 <!-- /tableau -->
 
-#### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p020-t384 pages=20 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -395,10 +388,8 @@ S’agissant de l’Agence France-Presse, un nouveau contrat d’objectifs et de
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p021-t255 pages=21 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -407,10 +398,8 @@ S’agissant de l’Agence France-Presse, un nouveau contrat d’objectifs et de
 | Total |  | 111 382 348 | 171 309 003 | 282 691 351 |  |
 <!-- /tableau -->
 
-#### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p021-t385 pages=21 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -422,10 +411,8 @@ S’agissant de l’Agence France-Presse, un nouveau contrat d’objectifs et de
 <!-- p. 22 -->
 <!-- entete-page: 22 Presse Programme n° 180 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p022-t237 pages=22 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -446,10 +433,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2010 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2010. L'impact des dispositions fiscales de ce dernier sur les recettes 2010 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (3)
-
-<!-- tableau id=p023-t342 pages=23 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
+<!-- tableau id=p023-t342 pages=23 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -474,10 +460,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 <!-- p. 24 -->
 <!-- entete-page: 24 Presse Programme n° 180 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
-#### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p024-t137 pages=24 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p024-t137 pages=24 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -493,10 +478,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p025-t236 pages=25 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -565,7 +548,7 @@ Deux indicateurs et six sous-indicateurs ont été retenus pour cet objectif. Il
 #### INDICATEUR 1.1 : Développement de produits et de marchés à fort potentiel de croissance
 
 <!-- tableau id=p030-t507 pages=30 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -580,7 +563,7 @@ Les marchés à fort potentiel de croissance sont l’Amérique du Nord, le Moye
 #### INDICATEUR 1.2 : Chiffre d’affaires et résultat net de l’AFP
 
 <!-- tableau id=p030-t690 pages=30 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -643,7 +626,7 @@ Ce deuxième objectif assigné à la politique publique des aides directes à la
 #### INDICATEUR 3.1 : Nombre de titres d’information politique et générale
 
 <!-- tableau id=p033-t148 pages=33 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -660,7 +643,7 @@ Le souci de l’efficacité et du meilleur ciblage des dispositifs d’aides pub
 #### INDICATEUR 4.1 : Effet de levier des aides directes d’investissement à la presse
 
 <!-- tableau id=p033-t659 pages=33 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -677,7 +660,7 @@ L’effet de levier des aides à l’investissement attribuées dans le cadre du
 #### INDICATEUR 4.2 : Part de l’aide publique globale accordée à la presse quotidienne d’information politique et générale
 
 <!-- tableau id=p034-t160 pages=34 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -694,10 +677,8 @@ L’indicateur relatif aux aides indirectes retrace les données concernant le t
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p035-t221 pages=35 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -709,10 +690,8 @@ L’indicateur relatif aux aides indirectes retrace les données concernant le t
 <!-- p. 36 -->
 <!-- entete-page: 36 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p036-t173 pages=36 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -728,14 +707,14 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 12 086 591 |
 | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 14 541 274 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. L’écart entre la consommation d’AE et celle de CP est exclusivement lié à la gestion de l’aide à la modernisation de la presse. En effet, les subventions accordées et engagées au titre de cette aide ne sont effectivement payées, par tranches, qu’à réception des factures correspondantes. Les opérations de paiement s’étalent donc sur plusieurs mois voire plusieurs années selon le rythme d’investissement des entreprises. Les CP demandés sur AE antérieures à 2010 et les estimations de CP 2011, 2012 et après 2012 sur les engagements non couverts au 31/12/2010 correspondent donc aux crédits de paiement prévisionnels nécessaires au versement aux éditeurs des subventions au titre de l'aide à la modernisation de la presse, après réalisation des projets aidés. (À noter : ces prévisions s'appuient sur la moyenne des % des CP dépensés sur les AE de chaque année entre 1999 et 2009 avec prise en compte de la liquidation des 5 M€ de CP du projet « abonnements jeune » la même année que les engagements correspondants).
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. L’écart entre la consommation d’AE et celle de CP est exclusivement lié à la gestion de l’aide à la modernisation de la presse. En effet, les subventions accordées et engagées au titre de cette aide ne sont effectivement payées, par tranches, qu’à réception des factures correspondantes. Les opérations de paiement s’étalent donc sur plusieurs mois voire plusieurs années selon le rythme d’investissement des entreprises. Les CP demandés sur AE antérieures à 2010 et les estimations de CP 2011, 2012 et après 2012 sur les engagements non couverts au 31/12/2010 correspondent donc aux crédits de paiement prévisionnels nécessaires au versement aux éditeurs des subventions au titre de l'aide à la modernisation de la presse, après réalisation des projets aidés. (À noter : ces prévisions s'appuient sur la moyenne des % des CP dépensés sur les AE de chaque année entre 1999 et 2009 avec prise en compte de la liquidation des 5 M€ de CP du projet « abonnements jeune » la même année que les engagements correspondants).
 <!-- /tableau -->
 
 <!-- p. 37 -->
 <!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 37 -->
 
 <!-- tableau id=p037-t150 pages=37 -->
-Le tableau ci-après correspond à la dernière estimation réalisée par la DDM des besoins prévisionnels en CP sur des engagements antérieurs à 2010 :
+- **Titre** : Le tableau ci-après correspond à la dernière estimation réalisée par la DDM des besoins prévisionnels en CP sur des engagements antérieurs à 2010 :
 
 | CP sur En € | engagements CP sur engagements antérieurs à 2006 | antérieurs CP sur engagements 2006 | à 2009 et sur CP sur engagements 2007 | engagements CP sur engagements 2008 | 2009-2010 CP sur engagements 2009 | - Estimation CP sur engagements 2010 | prévisionnelle Total CP sur engagements antérieurs |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -761,10 +740,8 @@ Le montant prévisionnel des besoins en CP sur des engagements réalisés en 200
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Abonnement de l’État à l’AFP
-
 <!-- tableau id=p038-t207 pages=38 -->
-ACTION n° 01 : Abonnement de l’État à l’AFP
+- **Titre** : ACTION n° 01 : Abonnement de l’État à l’AFP
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -774,10 +751,8 @@ ACTION n° 01 : Abonnement de l’État à l’AFP
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p038-t346 pages=38 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -795,10 +770,8 @@ Le nouveau contrat d’objectif et de moyens (COM) qui lie l’État et l’Agen
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p038-t646 pages=38 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -914,7 +887,7 @@ Pour 2008, les investissements relatifs à la chaîne de fabrication ont représ
 <!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 47 -->
 
 <!-- tableau id=p047-t165 pages=47 -->
-CP sur engagements antérieurs à 2009 et sur engagements 2009-2010 - Estimation prévisionnelle :
+- **Titre** : CP sur engagements antérieurs à 2009 et sur engagements 2009-2010 - Estimation prévisionnelle :
 
 |  | CP sur engagements antérieurs à 2006 | CP sur engagements 2006 | CP sur engagements 2007 | CP sur engagements 2008 | CP sur engagements 2009 | CP sur engagements 2010 | Total CP sur engagements antérieurs |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -961,10 +934,8 @@ Aides à la presse
 
 Aides à la presse
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p048-t600 pages=48 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence au sein du programme entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- |
@@ -1035,10 +1006,8 @@ Depuis l’entrée en vigueur, le 28 février 2007, du décret n° 2006-1067 du 
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p054-t254 pages=54 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -1047,10 +1016,8 @@ Depuis l’entrée en vigueur, le 28 février 2007, du décret n° 2006-1067 du 
 | Total |  | 116 000 | 28 884 000 | 29 000 000 |  |
 <!-- /tableau -->
 
-#### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p054-t392 pages=54 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -1064,10 +1031,8 @@ Depuis l’entrée en vigueur, le 28 février 2007, du décret n° 2006-1067 du 
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p055-t255 pages=55 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -1076,10 +1041,8 @@ Depuis l’entrée en vigueur, le 28 février 2007, du décret n° 2006-1067 du 
 | Total |  | 106 000 | 26 418 800 | 26 524 800 |  |
 <!-- /tableau -->
 
-#### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p055-t393 pages=55 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -1091,10 +1054,8 @@ Depuis l’entrée en vigueur, le 28 février 2007, du décret n° 2006-1067 du 
 <!-- p. 56 -->
 <!-- entete-page: 56 Soutien à l’expression radiophonique locale Programme n° 312 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p056-t237 pages=56 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -1110,10 +1071,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p057-t236 pages=57 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1172,7 +1131,7 @@ Le soutien aux radios associatives tel que prévu à l’article 80 de la loi du
 #### INDICATEUR 1.1 : Contribution des subventions sélectives à l’expression radiophonique locale
 
 <!-- tableau id=p060-t490 pages=60 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1194,7 +1153,7 @@ La part moyenne des ressources propres des radios dans les produits d’exploita
 #### INDICATEUR 2.1 : Part moyenne des ressources propres des radios locales associatives au sein de leur chiffre d’affaires
 
 <!-- tableau id=p061-t265 pages=61 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1210,10 +1169,8 @@ L’indicateur est calculé en rapportant le montant du chiffre d’affaires hor
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p062-t221 pages=62 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1225,10 +1182,8 @@ L’indicateur est calculé en rapportant le montant du chiffre d’affaires hor
 <!-- p. 63 -->
 <!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 312 Soutien à l’expression radiophonique locale 63 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p063-t173 pages=63 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -1244,7 +1199,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 0 |
 | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 0 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 <!-- /tableau -->
 
 <!-- p. 64 -->
@@ -1252,10 +1207,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Soutien à l’expression radiophonique locale
-
 <!-- tableau id=p064-t207 pages=64 -->
-ACTION n° 01 : Soutien à l’expression radiophonique locale
+- **Titre** : ACTION n° 01 : Soutien à l’expression radiophonique locale
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1265,10 +1218,8 @@ ACTION n° 01 : Soutien à l’expression radiophonique locale
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p064-t346 pages=64 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1307,10 +1258,8 @@ Depuis sa création, en 1982, le FSER a permis la consolidation d’un secteur a
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p065-t417 pages=65 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1358,10 +1307,8 @@ Fonction support
 
 Fonction support
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p066-t611 pages=66 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence au sein du programme entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- |
@@ -1455,10 +1402,8 @@ Les objectifs et indicateurs de performance relatifs à France Télévisions son
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p072-t254 pages=72 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
@@ -1467,10 +1412,8 @@ Les objectifs et indicateurs de performance relatifs à France Télévisions son
 | Total |  | 497 875 000 |  |
 <!-- /tableau -->
 
-#### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p072-t392 pages=72 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
@@ -1484,10 +1427,8 @@ Les objectifs et indicateurs de performance relatifs à France Télévisions son
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
-#### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p073-t255 pages=73 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- |
@@ -1496,10 +1437,8 @@ Les objectifs et indicateurs de performance relatifs à France Télévisions son
 | Total |  | 488 000 000 |  |
 <!-- /tableau -->
 
-#### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p073-t393 pages=73 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- |
@@ -1511,10 +1450,8 @@ Les objectifs et indicateurs de performance relatifs à France Télévisions son
 <!-- p. 74 -->
 <!-- entete-page: 74 Contribution au financement de l’audiovisuel Programme n° 313 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p074-t237 pages=74 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -1532,10 +1469,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2010 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2010. L'impact des dispositions fiscales de ce dernier sur les recettes 2010 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (2)
-
-<!-- tableau id=p075-t342 pages=75 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
+<!-- tableau id=p075-t342 pages=75 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -1558,10 +1494,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p076-t236 pages=76 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1724,7 +1658,7 @@ pour aboutir à une approche d’extinction adéquate ;
 #### INDICATEUR 1.1 : Respect du calendrier fixé par les pouvoirs publics
 
 <!-- tableau id=p081-t236 pages=81 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1738,7 +1672,7 @@ Cet indicateur est binaire même si l’action est une action continue dans le t
 #### INDICATEUR 1.2 : Information de la population
 
 <!-- tableau id=p081-t387 pages=81 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1759,10 +1693,8 @@ L’information de la population est recueillie grâce à des sondages à raison
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p082-t221 pages=82 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1774,10 +1706,8 @@ L’information de la population est recueillie grâce à des sondages à raison
 <!-- p. 83 -->
 <!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 313 Contribution au financement de l’audiovisuel 83 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p083-t173 pages=83 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -1793,7 +1723,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 0 |
 | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 0 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 <!-- /tableau -->
 
 <!-- p. 84 -->
@@ -1801,10 +1731,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : France Télévisions
-
 <!-- tableau id=p084-t207 pages=84 -->
-ACTION n° 01 : France Télévisions
+- **Titre** : ACTION n° 01 : France Télévisions
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1814,10 +1742,8 @@ ACTION n° 01 : France Télévisions
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p084-t346 pages=84 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1835,10 +1761,8 @@ La dotation publique allouée à France Télévisions via le programme 313 est d
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p084-t707 pages=84 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1940,10 +1864,8 @@ Toutefois, cette augmentation des ressources publiques nécessaire au financemen
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p090-t254 pages=90 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
@@ -1951,10 +1873,8 @@ Toutefois, cette augmentation des ressources publiques nécessaire au financemen
 | Total |  | 199 070 000 |  |
 <!-- /tableau -->
 
-#### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p090-t380 pages=90 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
@@ -1967,10 +1887,8 @@ Toutefois, cette augmentation des ressources publiques nécessaire au financemen
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p091-t255 pages=91 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- |
@@ -1978,10 +1896,8 @@ Toutefois, cette augmentation des ressources publiques nécessaire au financemen
 | Total |  | 233 070 000 |  |
 <!-- /tableau -->
 
-#### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p091-t372 pages=91 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- |
@@ -1992,10 +1908,8 @@ Toutefois, cette augmentation des ressources publiques nécessaire au financemen
 <!-- p. 92 -->
 <!-- entete-page: 92 Action audiovisuelle extérieure Programme n° 115 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p092-t237 pages=92 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -2009,10 +1923,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p093-t236 pages=93 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2155,7 +2067,7 @@ Précisions méthodologiques
 Les chiffres fournis par l’étude EMS 2009, réalisée dans 16 pays auprès d’un échantillon de 16 000 Européens appartenant aux 20% des foyers les plus riches, correspondent au pourcentage de personnes interrogées affirmant avoir regardé la chaîne durant les 30 jours précédant le sondage. Pour France 24, les chiffres d’audience au Maghreb, Moyen-Orient et en Afrique francophone sont issus de sondages effectués en janvier 2008 et en janvier 2009 par TNS Sofres sur commande de France 24, auprès d’un panel global de 1200 leaders d’opinion (cadres d’entreprise, élus et hauts fonctionnaires, journalistes, universitaires, artistes et intellectuels) dans sept pays d’Afrique. Ils correspondent au pourcentage de répondants déclarant avoir regardé France 24 au moins deux minutes au cours des trente jours précédant le sondage. Pour RFI, les pourcentages d’audience veille correspondent aux pourcentages de personnes interrogées déclarant avoir écouté la station la veille. Pour TV5 Monde, les chiffres d’audience en Afrique francophone sont issus d’études menées par TNS Sofres auprès d’un échantillon représentatif de la population âgée de 15 ans et plus. Ils indiquent le pourcentage de personnes interrogées qui déclarent avoir regardé la chaîne au cours des 7 jours précédant l’enquête. Pour les chiffres Dakar, en même unité, l’audience cumulée quotidienne passe de 10% en 2008 à 15% en 2009 ce qui indique que la fréquence d’écoute des téléspectateurs est en forte progression. Les chiffres d’audience au Maghreb et Moyen Orient, qui concernent plus précisément l’Algérie, sont issus de sondages effectués en avril 2008 et 2009. Les chiffres d’audience Asie (Inde) sont issus de l’enquête Tam India 2009. En 2010, les chiffres d’audience des sociétés devront être globalement en augmentation par rapport à la prévision actualisée 2009.
 
 <!-- tableau id=p100-t660 pages=100 -->
-Sources des données : EMS 2008, EMS 2009, TNS Sofres, IMMAR, Ipsos-Stat, Tam India 2009. Indicateur de contexte 1-1-1 : Pour France 24, notoriété totale :
+- **Titre** : Sources des données : EMS 2008, EMS 2009, TNS Sofres, IMMAR, Ipsos-Stat, Tam India 2009. Indicateur de contexte 1-1-1 : Pour France 24, notoriété totale :
 
 | Notoriété totale | Unité › % | Réalisation 2008 | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -2177,7 +2089,7 @@ Sources des données : EMS 2008, EMS 2009, TNS Sofres, IMMAR, Ipsos-Stat, Tam In
 Précisions méthodologiques : Le pourcentage de notoriété totale est obtenu en comptabilisant le nombre de répondants qui déclarent avoir entendu parler de la marque France 24. Les pourcentages de notoriété totale de France 24 en Afrique francophone, au Maghreb et au Moyen Orient sont issus d’un sondage effectué par TNS Sofres sur commande de France 24 auprès d’un panel de 1 200 leaders d’opinion (cadres d’entreprise, élus et hauts fonctionnaires, universitaires, artistes/intellectuels) dans sept pays d’Afrique. Le pourcentage de notoriété totale pour France 24 en Europe est issu de l’étude EMS réalisée dans 16 pays auprès d’un échantillon de 16 000 Européens appartenant aux 20% des foyers les plus riches.
 
 <!-- tableau id=p101-t212 pages=101 -->
-Sources des données : EMS 2008, EMS 2009 et TNS Sofres. Indicateur de contexte 1-1-2 : Pour TV5 Monde, notoriété totale :
+- **Titre** : Sources des données : EMS 2008, EMS 2009 et TNS Sofres. Indicateur de contexte 1-1-2 : Pour TV5 Monde, notoriété totale :
 
 | Notoriété totale | Unité › % | Réalisation 2007 | Réalisation 2008 | Prévision 2009 |
 | --- | --- | --- | --- | --- |
@@ -2195,7 +2107,7 @@ Sources des données : EMS 2008, EMS 2009, TNS Sofres et IMMAR.
 #### INDICATEUR 1.2 : Nombre de visiteurs uniques du ou des sites Internet
 
 <!-- tableau id=p101-t427 pages=101 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2279,7 +2191,7 @@ De plus, dans le cadre du projet de contrat d’objectifs et de moyens en cours 
 #### INDICATEUR 2.1 : Part des ressources propres dans les ressources totales
 
 <!-- tableau id=p103-t383 pages=103 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2295,7 +2207,7 @@ Les ressources propres sont constituées des recettes publicitaires et de parrai
 Pour France 24 et RFI : l’évolution du ratio entre 2008 et 2009 reflète la situation économique globale, non propice à l’accroissement des investissements publicitaires des annonceurs. Pour TV5 Monde : l’augmentation du ratio entre 2008 et 2009, s’explique par une augmentation des abonnements des cablo-opérateurs et par l’accord signé avec France Télévisions Publicité sur un chiffre d’affaire minimum garanti de 3,3M€. Cet indicateur n’a pas été retenu pour la société Audiovisuel Extérieur de la France qui, en tant que holding, ne dégage pas de ressources propres.
 
 <!-- tableau id=p103-t628 pages=103 -->
-Sources de données : France 24, RFI et TV5 Monde Indicateur de contexte 2-1-1 : Pour TV5 Monde, Part des « ressources propres élargies »
+- **Titre** : Sources de données : France 24, RFI et TV5 Monde Indicateur de contexte 2-1-1 : Pour TV5 Monde, Part des « ressources propres élargies »
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2310,7 +2222,7 @@ Le PAP se plaçant du point de vue du contribuable français, l’indicateur de 
 #### INDICATEUR 2.2 : Part de la masse salariale dans les charges d’exploitation
 
 <!-- tableau id=p104-t148 pages=104 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2327,7 +2239,7 @@ La masse salariale prend en compte le total des salaires, des indemnités, des p
 Concernant France 24, les prévisions 2009 et 2010 s’inscrivent dans le cadre de la convention signé avec l’État, à savoir < 40%. Pour RFI et TV5 Monde, la part de la masse salariale dans les charges d’exploitation devra être en diminution en 2010.
 
 <!-- tableau id=p104-t361 pages=104 -->
-Sources de données : Audiovisuel Extérieur de la France, France 24, RFI et TV5 Monde. Indicateur de contexte 2-2-1 : Part de l’emploi non permanent dans l’emploi total :
+- **Titre** : Sources de données : Audiovisuel Extérieur de la France, France 24, RFI et TV5 Monde. Indicateur de contexte 2-2-1 : Part de l’emploi non permanent dans l’emploi total :
 
 | Part de l’emploi non permanent dans l’emploi total | Unité › % | Réalisation 2006 | Réalisation 2007 | Réalisation 2008 |
 | --- | --- | --- | --- | --- |
@@ -2344,7 +2256,7 @@ Sources des données : Audiovisuel Extérieur de la France, France 24, RFI et TV
 #### INDICATEUR 2.3 : Part des dépenses de programmes dans les dépenses totales
 
 <!-- tableau id=p104-t524 pages=104 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2367,7 +2279,7 @@ Sources de données : Audiovisuel Extérieur de la France, France 24, RFI et TV5
 <!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 115 Action audiovisuelle extérieure 105 -->
 
 <!-- tableau id=p105-t128 pages=105 -->
-Indicateur de contexte 2-3-1 : Pour RFI, volume d’heures produites pour la diffusion sur RFI, rapporté au total des effectifs permanents :
+- **Titre** : Indicateur de contexte 2-3-1 : Pour RFI, volume d’heures produites pour la diffusion sur RFI, rapporté au total des effectifs permanents :
 
 |  | Unité | Réalisation 2006 | Réalisation 2007 | Réalisation 2008 |
 | --- | --- | --- | --- | --- |
@@ -2381,7 +2293,7 @@ Sources des données : RFI.
 #### INDICATEUR 2.4 : Frais généraux rapportés aux dépenses totales
 
 <!-- tableau id=p105-t242 pages=105 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2404,10 +2316,8 @@ Sources des données : Audiovisuel Extérieur de la France, France 24, RFI et TV
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p106-t221 pages=106 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2418,10 +2328,8 @@ Sources des données : Audiovisuel Extérieur de la France, France 24, RFI et TV
 <!-- p. 107 -->
 <!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 115 Action audiovisuelle extérieure 107 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p107-t173 pages=107 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -2437,7 +2345,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 0 |
 | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 0 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Ce programme est en AE=CP.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Ce programme est en AE=CP.
 <!-- /tableau -->
 
 <!-- p. 108 -->
@@ -2445,10 +2353,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Action audiovisuelle extérieure
-
 <!-- tableau id=p108-t207 pages=108 -->
-ACTION n° 01 : Action audiovisuelle extérieure
+- **Titre** : ACTION n° 01 : Action audiovisuelle extérieure
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2458,10 +2364,8 @@ ACTION n° 01 : Action audiovisuelle extérieure
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p108-t346 pages=108 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |

@@ -204,10 +204,8 @@ En 2012, la mission Culture compte 75 opérateurs (contre 76 en 2011) qui sont d
 
 La mission Culture ne saurait à elle seule rendre compte de l’ensemble des crédits destinés à la politique culturelle. Ceux-ci sont retracés dans un document budgétaire1 annexé à la loi de finances initiale. L’effort financier de l’Etat dans le domaine de la culture et de la communication, provenant de 13 ministères et 20 missions, y est estimé à 11,09 Md€ en AE et 11,26 Md€ en CP (crédits budgétaires et avances à l’audiovisuel public). Ainsi, à l’aune de cette annexe qui prend le parti d’une conception large du domaine culturel, la mission Culture ne constitue que 23,4 % en AE et 24,3 % en CP de l’effort financier global en faveur de la culture et de la communication (cf. tableau n°1).
 
-###### Tableau n° 1 : Effort de l’État dans le domaine de la culture et de la communication
-
 <!-- tableau id=p009-t368 pages=9 -->
-Tableau n° 1 :  Effort de l’État dans le domaine de la culture et de la communication
+- **Titre** : Tableau n° 1 :  Effort de l’État dans le domaine de la culture et de la communication
 
 | En millions d’euros et en % | En millions d’euros et en % | En millions d’euros et en % | PLF 2012 › Montants (en M€) | PLF 2012 › Part dans le financement de la culture | PLF 2013 › Montants (en M€) | PLF 2013 › Part dans le financement de la culture |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -234,18 +232,16 @@ Tableau n° 1 :  Effort de l’État dans le domaine de la culture et de la comm
 | Sous-total | 1 367 | 10,12% | 1 369 | 10,28% |
 | Sous-total des recettes et dépenses fiscales | 2 245,65 | 16,63% | 2 245,70 | 16,87% |
 | Total | 13 504,29 | 100% | 13 314,22 | 100% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les annexes aux projets de loi de finances pour 2012 et 2013 « effort financier de l’État dans le domaine de la culture et de la communication » et pour les dépenses fiscales des chiffrages PAP 2013 de la mission Culture, de la mission Médias et du Compte avances à l’audiovisuel public.
+- **Source** : Cour des comptes, d’après les annexes aux projets de loi de finances pour 2012 et 2013 « effort financier de l’État dans le domaine de la culture et de la communication » et pour les dépenses fiscales des chiffrages PAP 2013 de la mission Culture, de la mission Médias et du Compte avances à l’audiovisuel public.
+<!-- /tableau -->
 
 <!-- p. 11 -->
 
 MISSION CULTURE 11
 
-###### Tableau n° 2 : Evolution des taxes affectées aux opérateurs de la mission Culture depuis 2008 (en M€)
-
 <!-- tableau id=p011-t180 pages=11 -->
-Tableau n° 2 : Evolution des taxes affectées aux opérateurs de la mission Culture depuis 2008 (en M€)
+- **Titre** : Tableau n° 2 : Evolution des taxes affectées aux opérateurs de la mission Culture depuis 2008 (en M€)
 
 |  | 2008 | 2009 | 2010 | 2011 | 2012* | 2013* |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -288,10 +284,8 @@ La baisse substantielle des AE consommées entre 2011 et 2012 s’explique en gr
 
 La baisse des CP consommés en 2012 est majoritairement imputable à la baisse des crédits consommés au titre des dépenses de fonctionnement (-14,7 % entre 2011 et 2012).
 
-###### Tableau n° 3 : Evolution des crédits consommés par nature de dépenses en AE (2011-2012)
-
 <!-- tableau id=p012-t573 pages=12 -->
-Tableau n° 3 : Evolution des crédits consommés par nature de dépenses en AE (2011-2012)
+- **Titre** : Tableau n° 3 : Evolution des crédits consommés par nature de dépenses en AE (2011-2012)
 
 | En M€ | 2011 | 2012 | Evolution 2011-2012 |
 | --- | --- | --- | --- |
@@ -306,10 +300,8 @@ Tableau n° 3 : Evolution des crédits consommés par nature de dépenses en AE 
 <!-- p. 13 -->
 <!-- entete-page: MISSION CULTURE 13 -->
 
-###### Tableau n° 4 : Evolution des crédits consommés par nature de dépenses en CP (2011-2012)
-
 <!-- tableau id=p013-t203 pages=13 -->
-Tableau n° 4 : Evolution des crédits consommés par nature de dépenses en CP (2011-2012)
+- **Titre** : Tableau n° 4 : Evolution des crédits consommés par nature de dépenses en CP (2011-2012)
 
 | En M€ | 2011 | 2012 | Evolution 2011-2012 |
 | --- | --- | --- | --- |
@@ -319,20 +311,17 @@ Tableau n° 4 : Evolution des crédits consommés par nature de dépenses en CP 
 | Titre 6 | 824 | 823,07 | -0,1% |
 | Titre 7 | 21 | 76, 85 | \+265,8% |
 | Total | 2 753,75 | 2 650,19 | -3,8% |
+
+- **Source** : Cour des comptes, à partir des données du MCC
+- **Note** : l’augmentation importante des dépenses sur le titre 7 est due au rapatriement des dépenses d’investissement courant des opérateurs sur ce titre.
 <!-- /tableau -->
-
-Source : Cour des comptes, à partir des données du MCC
-
-NB : l’augmentation importante des dépenses sur le titre 7 est due au rapatriement des dépenses d’investissement courant des opérateurs sur ce titre.
 
 <!-- p. 14 -->
 
 COUR DES COMPTES
 
-#### Tableau n° 5 : Synthèse de l’exécution des crédits de la mission Culture en 2012 (crédits initiaux, mouvements de crédits, crédits consommés)
-
 <!-- tableau id=p014-t178 pages=14 -->
-Tableau n° 5 :  Synthèse de l’exécution des crédits de la mission Culture en 2012 (crédits initiaux, mouvements de crédits, crédits consommés)
+- **Titre** : Tableau n° 5 :  Synthèse de l’exécution des crédits de la mission Culture en 2012 (crédits initiaux, mouvements de crédits, crédits consommés)
 
 | En euros |  | Programme 175 › AE | Programme 175 › CP | Programme 131 › AE | Programme 131 › CP | Programme 224 › AE | Programme 224 › CP | Mission › AE | Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -355,9 +344,9 @@ Tableau n° 5 :  Synthèse de l’exécution des crédits de la mission Culture 
 | Attribution de produits |  | 930 933 | 930 933 | 825 604 | 825 604 | 489 489 | 489 489 | 2 246 026 | 2 246 026 |
 | Total des crédits disponibles |  | 805 247 489 | 872 040 887 | 729 537 754 | 790 701 719 | 1 062 163 906 | 1 078 286 757 | 2 596 949 149 | 2 741 029 363 |
 | Crédits consommés |  | 774 418 209 | 801 843 879 | 727 602 180 | 787 495 950 | 1 044 413 807 | 1 060 851 817 | 2 546 434 196 | 2 650 191 646 |
-<!-- /tableau -->
 
-Source : Cour des comptes, à partir des données du ministère de la culture et de la communication
+- **Source** : Cour des comptes, à partir des données du ministère de la culture et de la communication
+<!-- /tableau -->
 
 <!-- p. 15 -->
 <!-- entete-page: MISSION CULTURE 15 -->
@@ -456,10 +445,8 @@ La Cour rappelle que le dégel, même partiel, ne peut être tenu pour acquis. D
 
 COUR DES COMPTES
 
-###### Tableau n° 6 : Analyse de la réserve de précaution de la mission Culture en 2012
-
 <!-- tableau id=p020-t214 pages=20 -->
-Tableau n° 6 : Analyse de la réserve de précaution de la mission Culture en 2012
+- **Titre** : Tableau n° 6 : Analyse de la réserve de précaution de la mission Culture en 2012
 
 | AE › (en M€) | Titre 2 › LFI › 2012 | Titre 2 › Mise en réserve › initiale | Titre 2 › Mise en réserve › compl. | Titre 2 › Mise en réserve › % LFI | Autres titres › LFI 2012 | Autres titres › Mise en réserve › initiale | Autres titres › Mise en réserve › compl. | Autres titres › Mise en réserve › % LFI | Total mission › LFI 2012 | Total mission › Mise en réserve › initiale | Total mission › Mise en réserve › compl. | Total mission › Annulations › LFR | Total mission › Annulations › décret d'avance | Total mission › Annulations › total | Total mission › Dégel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -476,11 +463,10 @@ Tableau n° 6 : Analyse de la réserve de précaution de la mission Culture en 2
 | P 175 |  |  |  |  | 861,51 | 44,54 | 11,91 | 6,55 | 861,51 | 44,54 | 11,91 | 23,20 | 16,2 | 39,40 | 14,39 |
 | P 224 | 642,21 | 3,21 | 0 | 0,5 | 437,32 | 22,14 | 0,52 | 5,18 | 1 079,52 | 25,35 | 0,52 | 9,32 | 6,11 | 15,43 | 5,71 |
 | Total | 642,21 | 3,21 |  |  | 2 086,72 | 101,74 | 24,29 | 6,04 | 2 728,92 | 104,95 | 24,29 | 36,02 | 22,3 | 58,33 | 63,48 |
+
+- **Source** : Cour des comptes à partir des données du ministère de la culture et de la communication (tableau 6 deuxième version et tableau gel/dégel)
+- **Note** : le taux de mise en réserve de crédits ouverts en LFI a été calculé en prenant en compte la réserve initiale et la réserve complémentaire. Ce taux n’atteint pas 6% pour certains programmes car sont compris dans les crédits du programme les subventions pour charge de service public versées aux opérateurs qui peuvent se voir appliquer un taux réduit.
 <!-- /tableau -->
-
-Source : Cour des comptes à partir des données du ministère de la culture et de la communication (tableau 6 deuxième version et tableau gel/dégel)
-
-NB : le taux de mise en réserve de crédits ouverts en LFI a été calculé en prenant en compte la réserve initiale et la réserve complémentaire. Ce taux n’atteint pas 6% pour certains programmes car sont compris dans les crédits du programme les subventions pour charge de service public versées aux opérateurs qui peuvent se voir appliquer un taux réduit.
 
 <!-- p. 21 -->
 <!-- entete-page: MISSION CULTURE 21 -->
@@ -543,18 +529,16 @@ Le montant des crédits non consommés sur la mission s’élèvent à 161,03 M�
 
 La forte concentration des reliquats de crédits sur le programme 175 – Patrimoines, tant en AE qu’en CP, s’explique notamment par la sous-consommation récurrente des crédits d’entretien des monuments historiques.
 
-###### Tableau n° 7 : Demandes de reports de crédits sur crédits ouverts de 2012 sur 2013, hors reports techniques (en €)
-
 <!-- tableau id=p023-t547 pages=23 -->
-Tableau n° 7 : Demandes de reports de crédits sur crédits ouverts de 2012 sur 2013, hors reports techniques (en €)
+- **Titre** : Tableau n° 7 : Demandes de reports de crédits sur crédits ouverts de 2012 sur 2013, hors reports techniques (en €)
 
 |  | Programme 175 | Programme 131 | Programme 224 | Total mission |
 | --- | --- | --- | --- | --- |
 | AE | 137 764 435 | 1 670 503 | 20 697 181 | 160 132 119 |
 | CP | 70 421 251 | 3 206 369 | 16 227 436 | 89 855 056 |
-<!-- /tableau -->
 
-Source : Cour des comptes (à partir des données du ministère de la culture et de la communication – tableaux compléments reports)
+- **Source** : Cour des comptes (à partir des données du ministère de la culture et de la communication – tableaux compléments reports)
+<!-- /tableau -->
 
 Outre les AE affectées et non engagées et les AE et CP non consommés au titre des fonds de concours et attributions de produits qui sont reportables de droit (hors plafond de 3 %), les demandes de reports de 2012 vers 2013 concernent :
 
@@ -575,10 +559,8 @@ A contrario, certaines dépenses 2013 ont été anticipées dès 2012 pour un mo
 
 Comme les deux exercices précédents, l’année 2012 a été marquée par une exécution du plafond d’emplois ministériel inférieure aux prévisions, dans un contexte qui demeure marqué par une réduction du volume d’emplois publics. Le ministère a donc respecté son plafond d’emplois.
 
-#### Tableau n° 8 : Evolution du plafond d’emplois du ministère de la culture entre 2010 et 2012 (en ETPT)
-
 <!-- tableau id=p024-t611 pages=24-25 -->
-Tableau n° 8 : Evolution du plafond d’emplois du ministère de la culture entre 2010 et 2012 (en ETPT)
+- **Titre** : Tableau n° 8 : Evolution du plafond d’emplois du ministère de la culture entre 2010 et 2012 (en ETPT)
 
 |  | 2010 | 2011 | 2012 | Evolution 2011 / 2012 |
 | --- | --- | --- | --- | --- |
@@ -624,10 +606,8 @@ Ainsi, les schémas d’emplois définitifs à mettre en œuvre ont porté sur -
 
 Les départs en retraite réalisés en 2012 se sont élevés à 363 ETP, parmi lesquels 71 ETP d’enseignants. Le taux effectif de non-remplacement a été de 38 % en 2012.
 
-###### Tableau n° 9 : Les départs à la retraite au sein du ministère de la culture et de la communication en 2011 et 2012 (en ETP)
-
 <!-- tableau id=p026-t644 pages=26 -->
-Tableau n° 9 :  Les départs à la retraite au sein du ministère de la culture et de la communication en 2011 et 2012 (en ETP)
+- **Titre** : Tableau n° 9 :  Les départs à la retraite au sein du ministère de la culture et de la communication en 2011 et 2012 (en ETP)
 
 |  | 2011 | 2012 |
 | --- | --- | --- |
@@ -693,10 +673,8 @@ publique, à la lutte contre les discriminations et portant diverses disposition
 
 L’action conduite par le ministère de la culture et de la communication demeure néanmoins fortement marquée par le poids de ses opérateurs. Ceux-ci concentrent en effet près de 47 % de l’effort financier de la mission Culture et près de 75 % des emplois sous plafonds (plafonds ministériels et opérateurs confondus).
 
-###### Tableau n° 10 : Part des opérateurs dans les crédits de paiement et le plafond d’emplois de la mission Culture en 2012
-
 <!-- tableau id=p029-t308 pages=29 -->
-Tableau n° 10 :  Part des opérateurs dans les crédits de paiement et le plafond d’emplois de la mission Culture en 2012
+- **Titre** : Tableau n° 10 :  Part des opérateurs dans les crédits de paiement et le plafond d’emplois de la mission Culture en 2012
 
 |  |  |  |
 | --- | --- | --- |
@@ -710,9 +688,9 @@ Tableau n° 10 :  Part des opérateurs dans les crédits de paiement et le plafo
 | › | Emplois sous plafond rémunérés par les opérateurs (en ETPT) | 15 204 |
 | Total des emplois sous plafond |  | 25 971 |
 |  | Part des opérateurs | 74,6% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après jaune « opérateurs » 2013, évaluation
+- **Source** : Cour des comptes, d’après jaune « opérateurs » 2013, évaluation
+<!-- /tableau -->
 
 des voies et moyens (tome 1) pour 2013 et données du ministère
 
@@ -753,10 +731,8 @@ Plus globalement, la situation de l’emploi des opérateurs s’explique par le
 <!-- p. 32 -->
 <!-- entete-page: COUR DES COMPTES -->
 
-#### Tableau n° 11 : Evolution des emplois sous plafond de la mission Culture, à périmètre constant, entre 2007 et 2012 (en ETPT)
-
 <!-- tableau id=p032-t221 pages=32 -->
-Tableau n° 11 :  Evolution des emplois sous plafond de la mission Culture, à périmètre constant, entre 2007 et 2012 (en ETPT)
+- **Titre** : Tableau n° 11 :  Evolution des emplois sous plafond de la mission Culture, à périmètre constant, entre 2007 et 2012 (en ETPT)
 
 |  | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2012/ 2011 | 2012/ 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -766,9 +742,9 @@ Tableau n° 11 :  Evolution des emplois sous plafond de la mission Culture, à p
 | Total des emplois opérateurs | 18 317 | 18 534 | 18 385 | 19 030 | 18 975 | 19 381 | 2,14% | 5,81% |
 | Total des emplois sous plafond | 25 550 | 25 596 | 25 213 | 25 357 | 25 736 | 25 971 | 0,91% | 1,65% |
 | Part des emplois "opérateurs" dans le plafond consolidé de la mission (en %) | 71,69 | 72,41 | 72,92 | 75,05 | 73,73 | 74,63 | - | - |
-<!-- /tableau -->
 
-Source : ministère de la culture et de la communication ; les données d’exécution des plafonds d’emplois des opérateurs pour 2012 n’étant pas encore connues, les chiffres pour 2012 sont issus de la LFI. Transférés à la mission Médias en 2011, la BnF, la Cinémathèque, la BPI et le CNL ne sont pas comptabilisés dans ce tableau. L’augmentation des effectifs en administration centrale pour l’année 2011 s’explique par le rattachement de 480 ETPT en provenance du programme 186 de la MIRES.
+- **Source** : ministère de la culture et de la communication ; les données d’exécution des plafonds d’emplois des opérateurs pour 2012 n’étant pas encore connues, les chiffres pour 2012 sont issus de la LFI. Transférés à la mission Médias en 2011, la BnF, la Cinémathèque, la BPI et le CNL ne sont pas comptabilisés dans ce tableau. L’augmentation des effectifs en administration centrale pour l’année 2011 s’explique par le rattachement de 480 ETPT en provenance du programme 186 de la MIRES.
+<!-- /tableau -->
 
 Au total, l’évolution de l’emploi dans l’ensemble des opérateurs culturels ne peut s’analyser comme de simples transferts « mécaniques » entre plafonds d’emplois. En effet, au niveau de la mission, les emplois sous plafond en termes consolidés continuent à augmenter en 2012 (+ 235 ETPT, soit + 0,91 % par rapport à 2011), en dépit des réductions d’emplois opérées en administration centrale et en services déconcentrés.
 
@@ -794,10 +770,8 @@ Au 1er février 2013, 38 établissements sont inscrits dans une démarche de per
 <!-- p. 34 -->
 <!-- entete-page: COUR DES COMPTES -->
 
-###### Tableau n° 12 : Evolution des dispositifs de pilotage des opérateurs de la mission Culture entre 2011 et 2012
-
 <!-- tableau id=p034-t203 pages=34 -->
-Tableau n° 12 : Evolution des dispositifs de pilotage des opérateurs de la mission Culture entre 2011 et 2012
+- **Titre** : Tableau n° 12 : Evolution des dispositifs de pilotage des opérateurs de la mission Culture entre 2011 et 2012
 
 |  | 2011 | 2012 |
 | --- | --- | --- |
@@ -808,9 +782,9 @@ Tableau n° 12 : Evolution des dispositifs de pilotage des opérateurs de la mis
 | Part des opérateurs inclus dans une démarche de performance (en %) | 57 | 51 |
 | Montant des subventions pour charges de service public couvertes par un contrat de performance en cours d’exécution | Ns | 334,3 |
 | Part des subventions pour charges de services publiques couvertes par un contrat de performance en cours d’exécution | Ns | 41 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère de la culture et de la communication (réponse à la question 28). Transférés à la mission Médias en 2011, la BnF, la Cinémathèque, la BPI et le CNL ne sont pas comptabilisés dans ce tableau.
+- **Source** : Cour des comptes, d’après ministère de la culture et de la communication (réponse à la question 28). Transférés à la mission Médias en 2011, la BnF, la Cinémathèque, la BPI et le CNL ne sont pas comptabilisés dans ce tableau.
+<!-- /tableau -->
 
 Une partie des contrats de performance étant parvenue à échéance en 2012 aura vocation à être renouvelée en 2013 ou en 2014 et n’est actuellement pas comptabilisée parmi les contrats « en cours de préparation ».
 
@@ -836,10 +810,8 @@ En 2012, la mise en réserve des crédits au sein de la mission Culture a finale
 
 ###### Tableau n° 13 : Régulation en gestion des subventions pour charges de service public des opérateurs de la mission Culture en 2012
 
-#### (en M€ et en parts relatives)
-
 <!-- tableau id=p036-t219 pages=36 -->
-(en M€ et en parts relatives)
+- **Titre** : (en M€ et en parts relatives)
 
 |  | En M€ | En % du montant total théorique des SCSP |
 | --- | --- | --- |
@@ -849,9 +821,9 @@ En 2012, la mise en réserve des crédits au sein de la mission Culture a finale
 | Crédits rétablis en gestion et versés aux opérateurs | 7,1 | 0,88% |
 | Crédits annulés | 16,3 | 2,02% |
 | Crédits restés sans emploi | 0,0 | 0,00% |
-<!-- /tableau -->
 
-Source : ministère de la culture et de la communication (réponse à la question 40) ; les subventions d’investissement versées à partir de 2012 partiellement en catégorie 72 sont intégrées dans les données b. L’analyse dans une perspective pluriannuelle
+- **Source** : ministère de la culture et de la communication (réponse à la question 40) ; les subventions d’investissement versées à partir de 2012 partiellement en catégorie 72 sont intégrées dans les données b. L’analyse dans une perspective pluriannuelle
+<!-- /tableau -->
 
 Le ministère indique que les opérateurs ont été confrontés à des « subventions en stagnation ou en diminution » au cours des dernières années. Il prend pour exemple les « principaux musées », dont les subventions pour charges de service public ont connu une diminution de 5 % en 2009, une stagnation en 2010, une nouvelle diminution de 5 % en 2011, puis à nouveau une stagnation en 2012. Le ministère ajoute que « le niveau d’économie atteint sur le triennal 2010-2013 n’est pas reconductible sur le triennal 2013-2015. »
 
@@ -864,19 +836,17 @@ Comme en 2011, le ministère n’a pas été en mesure d’atteindre les objecti
 
 opérateurs. En 2012, les subventions pour charges de service public avaient été prévues en LFI à hauteur de 808 M€17, ce qui devait se traduire par une baisse de 112 M€ par rapport à l’exécution 2011 (- 12,2 %). En gestion, les subventions aux opérateurs dépassent de 23 M€ (+ 2,8 %) le montant prévu en LFI 2012. Ces dépassements s’expliquent principalement par le versement de compléments de subventions aux musées nationaux au titre de la compensation de la gratuité pour les citoyens de l’Union européenne âgés de 18 à 25 ans (20 M€). En effet, en 2012 comme pour les années précédentes, cette mesure n’était pas budgétée en LFI mais financée en gestion.
 
-###### Tableau n° 14 : Evolution des subventions versées aux opérateurs de la mission Culture, à périmètre constant 2012 et en crédits de paiement (en M€)
-
 <!-- tableau id=p037-t350 pages=37 -->
-Tableau n° 14 : Evolution des subventions versées aux opérateurs de la mission Culture, à périmètre constant 2012 et en crédits de paiement (en M€)
+- **Titre** : Tableau n° 14 : Evolution des subventions versées aux opérateurs de la mission Culture, à périmètre constant 2012 et en crédits de paiement (en M€)
 
 |  | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2012/ 2011 | 2012/ 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public et dotation en fonds propres (CP) | 814,27 | 829,84 | 883,44 | 847,16 | 919,90 | 830,80 | -9,7% | 2,0% |
 | Autres subventions (CP) | 27,83 | 27,85 | 26,93 | 19,99 | 10,46 | 9,48 | -9,4% | -65,9% |
 | Total | 842,09 | 857,70 | 910,37 | 867,15 | 930,36 | 840,28 | -9,7% | -0,2% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données du ministère de la culture et de la communication (réponse à la question 38). Transférés à la mission Médias en 2011, la BnF, la Cinémathèque, la BPI et le CNL ne sont pas comptabilisés dans ce tableau. A l’inverse, les dépenses de personnel de l’ancienne direction du développement des médias, rattachée au ministère de la culture et de la communication en 2009, sont réintégrées dès 2007. De la même façon, les crédits correspondant aux emplois recherche payés jusqu’en 2010 sur le programme 186 sont réintégrés dans ce tableau dès 2007. Enfin, les subventions d’investissement versées à partir de 2012 partiellement sur le titre 7 sont réintégrées dans le tableau afin de garder la visibilité sur l’évolution des chiffres en dehors des effets de périmètre.
+- **Source** : Cour des comptes d’après données du ministère de la culture et de la communication (réponse à la question 38). Transférés à la mission Médias en 2011, la BnF, la Cinémathèque, la BPI et le CNL ne sont pas comptabilisés dans ce tableau. A l’inverse, les dépenses de personnel de l’ancienne direction du développement des médias, rattachée au ministère de la culture et de la communication en 2009, sont réintégrées dès 2007. De la même façon, les crédits correspondant aux emplois recherche payés jusqu’en 2010 sur le programme 186 sont réintégrés dans ce tableau dès 2007. Enfin, les subventions d’investissement versées à partir de 2012 partiellement sur le titre 7 sont réintégrées dans le tableau afin de garder la visibilité sur l’évolution des chiffres en dehors des effets de périmètre.
+<!-- /tableau -->
 
 Dans le cadre de la programmation budgétaire triennale 2013-2015, l’ensemble des opérateurs du ministère de la culture et de la communication voient leur subvention de fonctionnement et d’investissement baisser de manière pérenne selon un taux forfaitaire allant de -1 % à -2,5 % par an.
 
@@ -898,10 +868,8 @@ Conformément aux dispositions de la loi de programmation pour les finances publ
 <!-- p. 39 -->
 <!-- entete-page: MISSION CULTURE 39 -->
 
-#### Tableau n° 15 : Evolution, en euros constants, des dépenses de fonctionnement (catégorie 31) de la mission Culture entre 2010 et 2013 (en €)
-
 <!-- tableau id=p039-t226 pages=39 -->
-Tableau n° 15 : Evolution, en euros constants, des dépenses de fonctionnement (catégorie 31) de la mission Culture entre 2010 et 2013 (en €)
+- **Titre** : Tableau n° 15 : Evolution, en euros constants, des dépenses de fonctionnement (catégorie 31) de la mission Culture entre 2010 et 2013 (en €)
 
 |  | Exécution 2010 | Exécution 2011 | Exécution 2012 | LFI 2013 |
 | --- | --- | --- | --- | --- |
@@ -918,9 +886,9 @@ Tableau n° 15 : Evolution, en euros constants, des dépenses de fonctionnement 
 | › Programme 175 | 24,47% | 5,80% | 5,94% |
 | › Programme 224 | -1,07% | -16,14% | -31,55% |
 | › Mission Culture | 9,07% | -8,13% | -17,75% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après RAP 2010 (pour l’année 2010) et réponses du ministère de la culture et de la communication pour les années 2011 à 2013
+- **Source** : Cour des comptes d’après RAP 2010 (pour l’année 2010) et réponses du ministère de la culture et de la communication pour les années 2011 à 2013
+<!-- /tableau -->
 
 Le ministère indique que « la situation des crédits de fonctionnement est extrêmement tendue. » A titre d’exemple, l’exercice 2012 a en effet été marqué, sur le programme-support 224, par une surconsommation de dépenses de fonctionnement par rapport aux prévisions initiales, tant en AE qu’en CP, « au détriment des autres briques du programme », cette situation révélant, pour le secrétariat général, « que le ministère semble désormais avoir atteint une limite en matière d’économies sur les fonctions support. »
 
@@ -935,10 +903,8 @@ En effet, le volume global des dépenses d’intervention de la mission s’est 
 
 Une analyse à périmètre constant20 met notamment en évidence le poids des crédits du spectacle vivant et des arts plastiques dans les dispositifs d’intervention de la mission Culture. Ces crédits, qui représentent 57 % des dépenses d’intervention de la mission, ont en effet régulièrement augmenté depuis 2009, alors même que les dispositifs d’intervention ont connu une baisse significative sur les autres programmes.
 
-###### Tableau n° 16 : Evolution à périmètre constant des dépenses d’intervention de la mission Culture entre 2009 et 2012 (en M€)
-
 <!-- tableau id=p040-t366 pages=40 -->
-Tableau n° 16 : Evolution à périmètre constant des dépenses d’intervention de la mission Culture entre 2009 et 2012 (en M€)
+- **Titre** : Tableau n° 16 : Evolution à périmètre constant des dépenses d’intervention de la mission Culture entre 2009 et 2012 (en M€)
 
 |  | 2009 | 2010 | 2011 | 2012 | 2012/2011 | 2012/2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -946,9 +912,9 @@ Tableau n° 16 : Evolution à périmètre constant des dépenses d’interventio
 | Programme 131 | 406,03 | 408,19 | 436,64 | 467,68 | 7,1% | 15,2% |
 | Programme 224 | 191,4 | 199,82 | 195,81 | 179,1 | -8,5% | -6,4% |
 | Mission Culture | 795,45 | 807,92 | 823,95 | 823,08 | -0,1% | 3,5% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après NEB 2011 et données du ministère de la
+- **Source** : Cour des comptes d’après NEB 2011 et données du ministère de la
+<!-- /tableau -->
 
 culture et de la communication
 
@@ -1002,10 +968,8 @@ Le prélèvement de 150 M€ sur le fonds de roulement du CNC, inscrit au profit
 
 dépenses d’investissement exécutées en 2012 se caractérisent par une diminution sensible des AE et une maîtrise des crédits de paiement.
 
-###### Tableau n° 18 : Evolution des dépenses d’investissement de la mission Culture entre 2009 et 2012 (en M€)
-
 <!-- tableau id=p044-t240 pages=44 -->
-Tableau n° 18 : Evolution des dépenses d’investissement de la mission Culture entre 2009 et 2012 (en M€)
+- **Titre** : Tableau n° 18 : Evolution des dépenses d’investissement de la mission Culture entre 2009 et 2012 (en M€)
 
 |  |  | 2009 AE CP | 2009 AE CP | 2009 AE CP | 2009 AE CP | 2009 AE CP | 2009 AE CP |  |  | 2010 AE CP | 2010 AE CP | 2010 AE CP | 2010 AE CP | 2010 AE CP | 2010 AE CP |  |  | 2011 AE CP | 2011 AE CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1019,9 +983,9 @@ Tableau n° 18 : Evolution des dépenses d’investissement de la mission Cultur
 | Programme 175 |  |  |  | 183,67 |  |  |  | 217,19 |  |  |  | 108,37 |  |  |  | 176,95 |  |  |  |
 | Programme 224 |  |  |  | 15,34 |  |  |  | 25,96 |  |  |  | 12,09 |  |  |  | 26,46 |  |  |  |
 |  | Mission Culture |  |  |  | 212,16 |  |  |  | 262,20 |  |  |  | 128,24 |  |  |  | 217,07 |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données ministère de la culture et de la communication ; les données ne concernent que le titre 5 et sont comptabilisées en intégrant les fonds de concours ; en raison des changements de périmètre intervenus en 2011, les données d’exécution retenues pour les exercices 2009 et 2010 sont pro forma 2011.
+- **Source** : Cour des comptes d’après données ministère de la culture et de la communication ; les données ne concernent que le titre 5 et sont comptabilisées en intégrant les fonds de concours ; en raison des changements de périmètre intervenus en 2011, les données d’exécution retenues pour les exercices 2009 et 2010 sont pro forma 2011.
+<!-- /tableau -->
 
 Cette évolution résulte :
 
@@ -1034,10 +998,8 @@ Dans le cadre du triennal 2013-2015, en revanche, ces décisions conduisent à d
 <!-- p. 45 -->
 <!-- entete-page: MISSION CULTURE 45 -->
 
-###### Tableau n° 19 : Impact de l’annulation des projets d’investissement majeurs du ministère de la culture et de la communication sur le budget triennal 2013-2015 (en M€)
-
 <!-- tableau id=p045-t215 pages=45 -->
-Tableau n° 19 : Impact de l’annulation des projets d’investissement majeurs du ministère de la culture et de la communication sur le budget triennal 2013-2015 (en M€)
+- **Titre** : Tableau n° 19 : Impact de l’annulation des projets d’investissement majeurs du ministère de la culture et de la communication sur le budget triennal 2013-2015 (en M€)
 
 |  | Crédits demandés en vue du triennal 2013-2015 › AE | Crédits demandés en vue du triennal 2013-2015 › CP | Crédits obtenus en vue du triennal après conférences de répartition › AE | Crédits obtenus en vue du triennal après conférences de répartition › CP | Economie réalisée › AE | Economie réalisée › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1047,9 +1009,9 @@ Tableau n° 19 : Impact de l’annulation des projets d’investissement majeurs
 | Hôtel de la Marine | 11,25 | 11,25 | 0 | 0 | 11,25 | 11,25 |
 | Maison de l'Histoire de France | 273,66 | 195,26 | 6,67 | 6,67 | 266,99 | 188,59 |
 | Total | 311,41 | 231,59 | 6,67 | 6,67 | 304,74 | 224,92 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données ministère de la culture et de la communication ; ne figure pas dans ce tableau le centre de réserve de Cergy, projet annulé  mais qui n’avait pas fait l’objet d’une budgétisation dans le cadre de la programmation triennale 2013-2015
+- **Source** : Cour des comptes d’après données ministère de la culture et de la communication ; ne figure pas dans ce tableau le centre de réserve de Cergy, projet annulé mais qui n’avait pas fait l’objet d’une budgétisation dans le cadre de la programmation triennale 2013-2015
+<!-- /tableau -->
 
 En vue de pérenniser la contribution de 304,74 M€ à la réduction des dépenses publiques la Cour formule la recommandation suivante :
 
@@ -1060,10 +1022,8 @@ Sans être abandonnés, plusieurs autres projets d’investissement majeurs ont 
 <!-- p. 46 -->
 <!-- entete-page: COUR DES COMPTES -->
 
-###### Tableau n° 20 : Evolution des crédits obtenus pour le budget triennal 2013-2015 en vue du financement des principaux projets d’investissement et des coûts de fonctionnement associés (en M€)
-
 <!-- tableau id=p046-t221 pages=46 -->
-Tableau n° 20 : Evolution des crédits obtenus pour le budget triennal 2013-2015 en vue du financement des principaux projets d’investissement et des coûts de fonctionnement associés (en M€)
+- **Titre** : Tableau n° 20 : Evolution des crédits obtenus pour le budget triennal 2013-2015 en vue du financement des principaux projets d’investissement et des coûts de fonctionnement associés (en M€)
 
 |  | Crédits obtenus en vue du triennal après conférences techniques 2012 AE CP | Crédits obtenus en vue du triennal après conférences techniques 2012 AE CP | Crédits obtenus en vue du triennal après conférences de répartition 2012 AE CP | Crédits obtenus en vue du triennal après conférences de répartition 2012 AE CP |
 | --- | --- | --- | --- | --- |
@@ -1083,9 +1043,9 @@ Tableau n° 20 : Evolution des crédits obtenus pour le budget triennal 2013-201
 | Fonctionnement écoles | 134,39 | 134,39 | 123,63 | 123,63 |
 | Total écoles | 356,16 | 331,93 | 187,79 | 192,95 |
 | Total | 699,51 | 765,15 | 505,11 | 538,29 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données ministère de la culture et de la communication
+- **Source** : Cour des comptes, d’après données ministère de la culture et de la communication
+<!-- /tableau -->
 
 Ces évolutions font également naître un doute sérieux quant à la capacité du ministère à assurer la prise en charge du fonctionnement de ces infrastructures dans les prochaines années. En effet, plusieurs risques d’impasses de crédits de fonctionnement sont d’ores et déjà perceptibles s’agissant du Palais de Tokyo, de la Philharmonie de Paris et du Centre des archives de Pierrefitte, les crédits programmés pour ces projets dans le cadre du triennal apparaissant insuffisants pour permettre au ministère de couvrir l’ensemble des besoins de fonctionnement matérialisés en 2012.
 
@@ -1173,10 +1133,8 @@ L’application d’un taux super-réduit de TVA à la billetterie de certains s
 <!-- p. 50 -->
 <!-- entete-page: COUR DES COMPTES -->
 
-###### Tableau n° 22 : Evolution du coût du taux de 2,10 % applicable aux droits d’entrée des 140 premières représentations de certains spectacles, entre 2006 et 2012 (en M€)
-
 <!-- tableau id=p050-t221 pages=50 -->
-Tableau n° 22 :  Evolution du coût du taux de 2,10 % applicable aux droits d’entrée des 140 premières représentations de certains spectacles, entre 2006 et 2012 (en M€)
+- **Titre** : Tableau n° 22 :  Evolution du coût du taux de 2,10 % applicable aux droits d’entrée des 140 premières représentations de certains spectacles, entre 2006 et 2012 (en M€)
 
 |  |  |  |
 | --- | --- | --- |
@@ -1188,9 +1146,9 @@ Tableau n° 22 :  Evolution du coût du taux de 2,10 % applicable aux droits d�
 | 2011 |  | 60 |
 | 2012 |  | 90 |
 |  | 2012/2006 | 100 % |
-<!-- /tableau -->
 
-Source : Fascicules « évaluation des voies et moyens » (tome 2) annexés aux PLF 2008 à 2013
+- **Source** : Fascicules « évaluation des voies et moyens » (tome 2) annexés aux PLF 2008 à 2013
+<!-- /tableau -->
 
 En 2012, un taux de référence de 7 % a été retenu par la direction de la législation fiscale pour l’estimation de cette dépense fiscale, suite au passage du taux de TVA de 5,5 % à 7 % pour les spectacles concernés (article 278-0 bis du code général des impôts). Le retour à un taux de 5,5 % à partir du 1er janvier 2013 devrait normalement se traduire par une diminution du coût de cette dépense fiscale.
 
@@ -1232,10 +1190,8 @@ La reconstitution des crédits d'intervention en faveur du spectacle vivant a é
 
 En l’absence de tout arbitrage écrit concernant cette opération, 23,2 M€ de crédits ont donc été gagés (cf. tableau ci-après), principalement sur le dernier quart de la subvention de certains opérateurs afin de financer l’enveloppe de crédits destinée au spectacle vivant. Plus de 76 % des crédits gagés, soit 17,7 M€, l’ont été sur des crédits de fonctionnement de l’Opéra national de Paris.
 
-###### Tableau n° 23 : Crédits gagés afin de financer la reconstitution des crédits du spectacle vivant
-
 <!-- tableau id=p052-t486 pages=52 -->
-Tableau n° 23 : Crédits gagés afin de financer la reconstitution des crédits du spectacle vivant
+- **Titre** : Tableau n° 23 : Crédits gagés afin de financer la reconstitution des crédits du spectacle vivant
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1245,9 +1201,9 @@ Tableau n° 23 : Crédits gagés afin de financer la reconstitution des crédits
 | Comédie Française - fonctionnement | 2 283 664 | 2 283 664 |
 | Prélèvement sur réserve pour aléas de gestion | 1 067 993 | 1 067 993 |
 | Total | 23 209 178 | 23 209 178 |
-<!-- /tableau -->
 
-Source : Ministère de la culture et de la communication
+- **Source** : Ministère de la culture et de la communication
+<!-- /tableau -->
 
 Finalement, un dégel des crédits du programme 131 – Création est intervenu le 30 novembre 2012, soit cinq mois après l’annonce de la reconstitution des crédits du spectacle vivant, pour un montant de 36,55 M€ en AE et de 43,88 M€ en CP, permettant de couvrir le paiement des soldes de subvention aux opérateurs, notamment les crédits qui avaient été gagés.
 
@@ -1357,10 +1313,8 @@ Dans sa note d’exécution budgétaire 2011, la Cour soulignait qu’en dépit 
 <!-- p. 58 -->
 <!-- entete-page: COUR DES COMPTES -->
 
-##### Tableau n° 24 : Ecart avec l'exécution du budget triennal 2011- 2013, en AE (M€)
-
 <!-- tableau id=p058-t239 pages=58 -->
-Tableau n° 24 : Ecart avec l'exécution du budget triennal 2011- 2013, en AE (M€)
+- **Titre** : Tableau n° 24 : Ecart avec l'exécution du budget triennal 2011- 2013, en AE (M€)
 
 |  | 2011 |  | 2012 | 2013 |  |
 | --- | --- | --- | --- | --- | --- |
@@ -1371,10 +1325,8 @@ Tableau n° 24 : Ecart avec l'exécution du budget triennal 2011- 2013, en AE (M
 | Ecart triennal - dépenses |  | \+ 225,92 | - 20,24 |  |  |
 <!-- /tableau -->
 
-##### Tableau n° 25 : Ecart avec l'exécution du budget triennal 2011- 2013, en CP (en M€)
-
 <!-- tableau id=p058-t404 pages=58 -->
-Tableau n° 25 : Ecart avec l'exécution du budget triennal 2011- 2013, en CP (en M€)
+- **Titre** : Tableau n° 25 : Ecart avec l'exécution du budget triennal 2011- 2013, en CP (en M€)
 
 |  | 2011 | 2012 | 2013 |  |
 | --- | --- | --- | --- | --- |
@@ -1383,9 +1335,9 @@ Tableau n° 25 : Ecart avec l'exécution du budget triennal 2011- 2013, en CP (e
 | Ecart triennal - crédits ouverts | \+ 9,25 | \+ 51,36 |  |  |
 | Dépenses de la mission (hors fonds de concours) | 2 748,45 | 2 650,19 |  |  |
 | Ecart triennal – dépenses | \+ 75,64 | - 27,37 |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données du Ministère de la Culture
+- **Source** : Cour des comptes à partir des données du Ministère de la Culture
+<!-- /tableau -->
 
 ###### 2- La soutenabilité de la trajectoire au-delà de 2012
 
@@ -1404,10 +1356,8 @@ Le solde des engagements non couverts par des CP à la fin 2012 s’établit à 
 
 -92,97 M€ de restes à payer pour le programme 224- Transmission des savoirs et démocratisation de la culture, soit une diminution de 7,4 % par rapport à fin 2011 (109,42 M€). La prévision de consommation de CP en 2013 sur AE engagées antérieurement s’élève à 35,66 M€, soit 8,52 % des CP demandés en 2013 dont 18 M€ (soit 50,48 %) devraient permettre de financer les opérations d’investissement en cours dans les établissements d’enseignement supérieur culture et 9 M€ (soit 25,24 %) devraient abonder les marchés pluriannuels de fonctionnement, les loyers privés et les investissements informatiques.
 
-###### Tableau n° 26 : Evolution des restes à payer en fin d’exercice de la mission Culture depuis 2008 (en M€)
-
 <!-- tableau id=p059-t578 pages=59 -->
-Tableau n° 26 :  Evolution des restes à payer en fin d’exercice de la mission Culture depuis 2008 (en M€)
+- **Titre** : Tableau n° 26 :  Evolution des restes à payer en fin d’exercice de la mission Culture depuis 2008 (en M€)
 
 |  | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -1415,9 +1365,9 @@ Tableau n° 26 :  Evolution des restes à payer en fin d’exercice de la missio
 | Programme 131 | 84,14 | 82,70 | 95,85 | 194,71 | 142,84 |
 | Programme 224 | 103,98 | 59,37 | 74,23 | 109,42 | 101,89 |
 | Mission Culture | 979,60 | 858,70 | 891,3 | 922,54 | 893,18 |
-<!-- /tableau -->
 
-Source : Cour des comptes (données du ministère de la culture et de la communication)
+- **Source** : Cour des comptes (données du ministère de la culture et de la communication)
+<!-- /tableau -->
 
 <!-- p. 60 -->
 <!-- entete-page: COUR DES COMPTES -->
@@ -1438,10 +1388,8 @@ Fin 2012, les charges à payer de la mission Culture s’établissent à 44,107 
 
 Deux traits distinctifs, déjà identifiés en 2011, méritent d’être soulignés : la majorité des charges à payer (85,5 %) se concentrent sur le programme 175 – Patrimoines et sur le niveau déconcentré (84,2 %).
 
-###### Tableau n° 27 : Evolution des charges à payer de la mission Culture (en M€)
-
 <!-- tableau id=p060-t481 pages=60 -->
-Tableau n° 27 :  Evolution des charges à payer de la mission Culture (en M€)
+- **Titre** : Tableau n° 27 :  Evolution des charges à payer de la mission Culture (en M€)
 
 |  | Fin 2010 | Fin 2011 | Fin 2012 |
 | --- | --- | --- | --- |
@@ -1451,9 +1399,9 @@ Tableau n° 27 :  Evolution des charges à payer de la mission Culture (en M€)
 | Mission Culture | 15,630 | 39,543 | 44,107 |
 | › Central | 2,490 | 3,050 | 6,982 |
 | › Déconcentré | 13,140 | 36,494 | 37,124 |
-<!-- /tableau -->
 
-Source : ministère de la culture et de la communication, à partir des documents prévisionnels de gestion 2011, 2012, 2013(pour 2010 et 2011), MCC (question 11 pour 2012)
+- **Source** : ministère de la culture et de la communication, à partir des documents prévisionnels de gestion 2011, 2012, 2013(pour 2010 et 2011), MCC (question 11 pour 2012)
+<!-- /tableau -->
 
 Bien qu’il reste d’un niveau limité, le montant des charges à payer au niveau central a progressé rapidement. Il a plus que doublé en l’espace d’un an, passant de 3 M€ à un niveau proche de 7 M€. Cette hausse, majoritairement imputable au programme 224 (4,330 M€) et, dans une moindre mesure, au programme 175 (2,652 M€), devra faire l’objet d’un contrôle attentif par le ministère.
 
@@ -1479,10 +1427,8 @@ c. L’examen des autorisations d’engagement affectées non engagées
 
 ###### Tableau n° 28 : Analyse détaillée des reliquats d’AE fin 2012 (en €)
 
-###### (hors reports techniques)
-
 <!-- tableau id=p062-t203 pages=62 -->
-(hors reports techniques)
+- **Titre** : (hors reports techniques)
 
 |  | Programme 175 | Programme 131 | Programme 224 | Total mission |
 | --- | --- | --- | --- | --- |
@@ -1493,7 +1439,7 @@ c. L’examen des autorisations d’engagement affectées non engagées
 | ›› - Reliquat (E) | 6 017 390 € | 548 479 € | 7 031 454 € | 13 597 323 € |
 | › Demande de report sur 2013 * (F) | 6 017 390 € | 548 479 € | 7 031 454 € | 13 597 323 € |
 
-* les demandes ici mentionnées sont les demandes, hors reports de droit et reports techniques **les AE non reportables correspondent aux AENE non mouvementées depuis deux ans. Source : Cour des comptes à partir des données du ministère de la culture et de la communication (Annexe 2 questionnaire complémentaire).
+- **Note** : * les demandes ici mentionnées sont les demandes, hors reports de droit et reports techniques **les AE non reportables correspondent aux AENE non mouvementées depuis deux ans. Source : Cour des comptes à partir des données du ministère de la culture et de la communication (Annexe 2 questionnaire complémentaire).
 <!-- /tableau -->
 
 Parmi les reliquats d’AE non engagées (161,03 M€), 123,19 M€ (soit 76,5 %) correspondent à des crédits affectés à des projets mais n’ayant pas fait l’objet d’un engagement dans l’année. 12,45 M€ (soit 7,7 %) correspondent à des AE non engagées provenant de fonds de concours. Au total, les AE reportables de droit (135,64 M€) ou faisant l’objet d’une demande de report sur 2013 (13,60 M€) s’élèvent à 148,24 M€, à un niveau extrêmement proche de celui observé en 2011 (148,78 M€).
@@ -1555,10 +1501,8 @@ S’associant aux réserves du rapport conjoint IGF-IGAC, le sénateur indique q
 
 Alors même qu’un tel chiffrage dépendra, in fine, des discussions actuellement en cours entre l’Etat, la région Ile-de-France et la ville de Paris quant à la possibilité de mutualiser l’équipement avec la Cité de la musique, le ministère a indiqué, en réponse à la présente instruction, avoir budgété, au titre des coûts de fonctionnement prévisionnels de la Philharmonie, les sommes de 4 M€ en 2013, 7,4 M€ en 2014 et 12 M€ en 2015.
 
-###### Tableau n° 29 : Echéancier d’inscription des AE et des CP pour le projet « Philharmonie » depuis le commencement du projet (en M€)
-
 <!-- tableau id=p065-t425 pages=65 -->
-Tableau n° 29 :  Echéancier d’inscription des AE et des CP pour le projet « Philharmonie » depuis le commencement du projet (en M€)
+- **Titre** : Tableau n° 29 :  Echéancier d’inscription des AE et des CP pour le projet « Philharmonie » depuis le commencement du projet (en M€)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1572,9 +1516,9 @@ Tableau n° 29 :  Echéancier d’inscription des AE et des CP pour le projet «
 | PLF 2013 | 25 | 50 |
 | Restes à payer au 1er mars 2013 | 0 | 30,55 |
 | TOTAL | 183,3 | 183,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données NEB 2011, PAP 2013, et RAP 2011
+- **Source** : Cour des comptes, d’après données NEB 2011, PAP 2013, et RAP 2011
+<!-- /tableau -->
 
 Par ailleurs, les éléments communiqués au cours de l’instruction montrent que le ministère a inscrit, en prévisions de dépenses à l’horizon 2014-2015, 76,33 M€ complémentaires en CP sur l’opération « Philharmonie », ce qui porterait le total des crédits de paiement sur ce projet à 259,7 M€, soit un dépassement de plus de 100 M€ de la participation financière de l’Etat par rapport à l’épure retenue en octobre 2011.
 
@@ -1617,10 +1561,8 @@ Recommandation n° 5: Fiabiliser la comptabilisation des restes et charges à pa
 <!-- p. 68 -->
 <!-- entete-page: COUR DES COMPTES -->
 
-## Annexe
-
 <!-- tableau id=p068-t198 pages=68 -->
-Annexe
+- **Titre** : Annexe
 
 | Suivi des recommandations – Ministère la culture et de la communication | Suivi des recommandations – Ministère la culture et de la communication | Suivi des recommandations – Ministère la culture et de la communication |
 | --- | --- | --- |

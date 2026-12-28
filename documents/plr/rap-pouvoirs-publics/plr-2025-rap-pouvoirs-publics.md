@@ -214,7 +214,9 @@ Le montant des crédits initiaux ouverts au titre des dotations des assemblées 
 
 L’utilisation de la dotation de l’Assemblée nationale et les résultats de son exécution budgétaire sont développés dans le rapport du Collège des Questeurs à la Commission spéciale chargée de vérifier et d’apurer les comptes, disponible sur le site internet de l’Assemblée nationale.
 
-<!-- tableau id=p013-t433 pages=13 unite="(En euros)" -->
+<!-- tableau id=p013-t433 pages=13 -->
+- **Unité** : (En euros)
+
 | Intitulé de l’action | Dotation prévue en LFI pour 2024 | Dotation supplémentaire prévue en LFFG pour 2024 | Total des crédits ouverts | Dépenses constatées |
 | --- | --- | --- | --- | --- |
 | Assemblée nationale | 607 647 569 | 19 534 273 | 627 181 842 | 627 181 842 |
@@ -267,7 +269,7 @@ Ce montant correspond à la reconduction de la dotation allouée au Conseil cons
 De cette situation résulte un écart entre la programmation qui avait été établie dans le cadre du projet annuel de performance, à une date où était envisagée une dotation de 16 850 000 €, et l’exécution.
 
 <!-- tableau id=p016-t403 pages=16 -->
-Initialement, la programmation restituée dans le projet annuel de performance répartissait comme suit la dotation prévisionnelle de 16 850 000 € entre les quatre actions[1] :
+- **Titre** : Initialement, la programmation restituée dans le projet annuel de performance répartissait comme suit la dotation prévisionnelle de 16 850 000 € entre les quatre actions[1] :
 
 | Action | Membres | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -280,7 +282,7 @@ Initialement, la programmation restituée dans le projet annuel de performance r
 <!-- /tableau -->
 
 <!-- tableau id=p016-t584 pages=16 -->
-A la suite de l’adoption de la loi spéciale, la dotation budgétaire de 17 930 000 € a été répartie comme suit entre les quatre actions :
+- **Titre** : A la suite de l’adoption de la loi spéciale, la dotation budgétaire de 17 930 000 € a été répartie comme suit entre les quatre actions :
 
 | Action | Membres | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |

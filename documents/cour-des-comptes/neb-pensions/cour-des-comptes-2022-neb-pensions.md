@@ -249,10 +249,8 @@ INTRODUCTION
 
 L’exécution 2022 du CAS Pensions s’est soldée par un déficit de 551 M€ alors que la loi de finances initiale prévoyait un excédent de 151 M€, soit un écart négatif de - 703 M€.
 
-###### Tableau n° 1 : exécution 2022 du CAS Pensions, en M€
-
 <!-- tableau id=p013-t410 pages=13 -->
-Tableau n° 1 : exécution 2022 du CAS Pensions, en M€
+- **Titre** : Tableau n° 1 : exécution 2022 du CAS Pensions, en M€
 
 |  | Recettes › LFI | Recettes › Exécution | Dépenses › LFI | Dépenses › Exécution | Solde › LFI | Solde › Exécution |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -260,9 +258,9 @@ Tableau n° 1 : exécution 2022 du CAS Pensions, en M€
 | P. 742 | 1 920 | 1 938 | 1 936 | 1 967 | - 15 | - 30 |
 | P. 743 | 1 479 | 1 477 | 1 481 | 1 475 | - 2 | \+ 2 |
 | Total CAS | 61 256 | 61 729 | 61 104 | 62 280 | \+ 151 | - 551 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Les dépenses réalisées en 2022 ont été de 1 176 M€ supérieures à la prévision, l’écart portant principalement sur le programme 741 (+ 1 151 M€). Au total, les dépenses ont progressé de 3,1 % en 2022, contre + 1,4 % l’année précédente et + 1,1 % en moyenne annuelle 2016-2021.
 
@@ -305,10 +303,8 @@ La quasi-totalité des dépenses du CAS correspondent à des dépenses de « gui
 
 Trois mesures en faveur du pouvoir d’achat ont eu une incidence notable sur les dépenses et les recettes du CAS en 2022. Au total, ces différentes mesures ont conduit à des dépenses supplémentaires d’au moins3 1 162,6 M€ et à une dégradation d’au moins 196,8 M€ du solde du compte sur l’exercice.
 
-###### Tableau n° 2 : incidence financière des principales mesures de soutien au pouvoir d’achat mises en œuvre en 2022, en M€
-
 <!-- tableau id=p014-t586 pages=14 -->
-Tableau n° 2 : incidence financière des principales mesures de soutien au pouvoir d’achat mises en œuvre en 2022, en M€
+- **Titre** : Tableau n° 2 : incidence financière des principales mesures de soutien au pouvoir d’achat mises en œuvre en 2022, en M€
 
 | Nature de la mesure | Recettes supplémentaires | Dépenses supplémentaires | Solde |
 | --- | --- | --- | --- |
@@ -316,9 +312,9 @@ Tableau n° 2 : incidence financière des principales mesures de soutien au pouv
 | Revalorisation exceptionnelle de 4 % des pensions | 0 | 1 092,2 | - 1 092,2 |
 | Augmentation de 3,5 % de la valeur du point d’indice de la fonction publique | 965,8 | 10,6 | \+ 955,2 |
 | Total | 965,8 | 1 162,6 | - 196,8 |
-<!-- /tableau -->
 
-Source : Direction du budget
+- **Source** : Direction du budget
+<!-- /tableau -->
 
 [^3]: 3 L’incidence financière sur le programme 742 de la revalorisation des pensions et de l’augmentation de la valeur du point d’indice de la fonction publique n’est pas connue.
 
@@ -343,19 +339,17 @@ Depuis 2016, le calcul du coefficient de revalorisation6 repose en effet sur l�
 
 La revalorisation exceptionnelle, appliquée de manière rétroactive à partir du 1er juillet 2022, a représenté un coût de 1 092,2 M€ sur le programme 741. L’incidence sur le programme 742 n’est pas connue. Elle est nulle pour le programme 743.
 
-###### Tableau n° 3 : dépense supplémentaire du programme 741 liée à la revalorisation des pensions de 4 % en juillet 2022, en M€
-
 <!-- tableau id=p015-t603 pages=15 -->
-Tableau n° 3 : dépense supplémentaire du programme 741 liée à la revalorisation des pensions de 4 % en juillet 2022, en M€
+- **Titre** : Tableau n° 3 : dépense supplémentaire du programme 741 liée à la revalorisation des pensions de 4 % en juillet 2022, en M€
 
 |  | Public concerné | Dépense supplémentaire |
 | --- | --- | --- |
 | Pensionnés civils (droits directs et dérivés) |  | 911,8 |
 | Pensionnés militaires (droits directs et dérivés) |  | 180,4 |
 | Total |  | 1 092,2 |
-<!-- /tableau -->
 
-Source : SRE / DGFiP
+- **Source** : SRE / DGFiP
+<!-- /tableau -->
 
 [^4]: 4 Loi n° 2021-1549 du 1er décembre 2021. 5 Loi n° 2022-1158 du 16 août 2022. 6 Défini à l’article L. 161-25 du code de la sécurité sociale.
 
@@ -376,10 +370,8 @@ La revalorisation a ainsi eu pour effet d’augmenter de 966 M€ les recettes d
 
 Au total, cette revalorisation a conduit à une amélioration de 955,2 M€ du solde du CAS sur l’exercice. L’incidence sur le programme 742 n’est pas connue. Elle est nulle pour le programme 743.
 
-###### Tableau n° 4 : incidence financière de l’augmentation de 3,5 % de la valeur du point d’indice en juillet 2022, en M€
-
 <!-- tableau id=p016-t356 pages=16 -->
-Tableau n° 4 : incidence financière de l’augmentation de 3,5 % de la valeur du point d’indice en juillet 2022, en M€
+- **Titre** : Tableau n° 4 : incidence financière de l’augmentation de 3,5 % de la valeur du point d’indice en juillet 2022, en M€
 
 |  | Dépense / Recette supplémentaire | Montant |
 | --- | --- | --- |
@@ -388,9 +380,9 @@ Tableau n° 4 : incidence financière de l’augmentation de 3,5 % de la valeur 
 | Dont contributions employeurs |  | 845,4 |
 | Dépenses |  | 10,6 |
 | Solde |  | 955,2 |
-<!-- /tableau -->
 
-Source : SRE / DGFiP
+- **Source** : SRE / DGFiP
+<!-- /tableau -->
 
 ### II - La programmation et l’exécution des recettes du CAS
 
@@ -452,10 +444,8 @@ Ces prévisions ont fait l’objet de modifications en cours d’exercice à l�
 
 Les recettes du programme ont été de 58 315 M€ sur l’exercice, soit une sur-réalisation de 459 M€ (0,8 %) par rapport aux prévisions faites en LFI pour 2022, alors que les années précédentes affichaient une sous-réalisation par rapport à la LFI.
 
-###### Tableau n° 5 : recettes du programme 741, en M€
-
 <!-- tableau id=p018-t338 pages=18 -->
-Tableau n° 5 : recettes du programme 741, en M€
+- **Titre** : Tableau n° 5 : recettes du programme 741, en M€
 
 |  | Exécution 2021 | LFI 2022 | LFR 2022 | Exécution 2022 | Écart LFI / exécution |
 | --- | --- | --- | --- | --- | --- |
@@ -482,9 +472,9 @@ Tableau n° 5 : recettes du programme 741, en M€
 | CNRACL | 483 | 450 | 0 | 464 | 14 |
 | Autres | 9 | 14 | 0 | 9 | - 5 |
 | Total des recettes du P. 741 | 57 290 | 57 856 | 750 | 58 315 | 459 |
-<!-- /tableau -->
 
-Source : Direction du budget
+- **Source** : Direction du budget
+<!-- /tableau -->
 
 <!-- p. 19 -->
 <!-- entete-page: LES RÉSULTATS DE L’EXERCICE 2022 19 -->
@@ -586,10 +576,8 @@ Ces prévisions de recettes n’ont pas été modifiées en cours d’année.
 
 Les recettes réalisées sur le programme 742 ont été de 1 938, soit 17 M€ (0,9 %) de plus que la prévision de la LFI.
 
-###### Tableau n° 6 : recettes du programme 742, en M€
-
 <!-- tableau id=p021-t212 pages=21 -->
-Tableau n° 6 : recettes du programme 742, en M€
+- **Titre** : Tableau n° 6 : recettes du programme 742, en M€
 
 |  | Exécution 2021 | LFI 2022 | Exécution 2022 | Écart à la LFI 2022 |
 | --- | --- | --- | --- | --- |
@@ -599,9 +587,9 @@ Tableau n° 6 : recettes du programme 742, en M€
 | Recettes diverses | 0,2 | 0,5 | 0,8 | 0,8 |
 | Autres financements (FSV, FSI, cotisations rétroactives) | 0,1 | 0,3 | 0,1 | - 0,2 |
 | Total des recettes du P 742 | 1 924 | 1 921 | 1 938 | 17 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 L’écart porte quasi exclusivement sur les cotisations salariales et patronales et s’explique principalement par la revalorisation du point d’indice de la fonction publique intervenue au 1er juillet 2022, sur lequel sont indexés les salaires des ouvriers d’État. Celle-ci s’est donc traduite par une hausse des recettes de cotisations salariales et des contributions employeurs, respectivement supérieures de 2,9 M€ et 14,4 M€ aux prévisions de la LFI.
 
@@ -624,10 +612,8 @@ Les recettes réalisées sur le programme 743 ont été de 1 477 M€, soit 2 M�
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-###### Tableau n° 7 : recettes du programme 743, en M€
-
 <!-- tableau id=p022-t134 pages=22 -->
-Tableau n° 7 : recettes du programme 743, en M€
+- **Titre** : Tableau n° 7 : recettes du programme 743, en M€
 
 |  | Exécution 2021 | LFI 2022 | Exécution 2022 | Écart à la LFI |
 | --- | --- | --- | --- | --- |
@@ -639,9 +625,9 @@ Tableau n° 7 : recettes du programme 743, en M€
 | Sapeurs-pompiers et anciens agents de la défense passive | 12 | 12 | 11 | - 1 |
 | ORTF | 0,1 | 0 | 0 | 0 |
 | Total des recettes du P. 743 | 1 550 | 1 479 | 1 477 | - 2 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Les recettes couvrant exactement les dépenses réalisées, l’écart entre la prévision et la réalisation provient de l’actualisation des dépenses en cours d’année.
 
@@ -680,10 +666,8 @@ Au total, les crédits disponibles sur l’exercice étaient de 59 965 M€.
 
 Les dépenses exécutées au cours de l’exercice ont été de 58 838 M€, soit un dépassement de 1 151 M€ par rapport crédits prévus en LFI mais une sous-exécution de 1 126 M€ par rapport au total des crédits disponibles.
 
-###### Tableau n° 8 : les dépenses du programme 741, crédits de paiement, en M€
-
 <!-- tableau id=p023-t432 pages=23 -->
-Tableau n° 8 : les dépenses du programme 741, crédits de paiement, en M€
+- **Titre** : Tableau n° 8 : les dépenses du programme 741, crédits de paiement, en M€
 
 |  | Exécution 2021 | LFI 2022 | Crédits ouverts (LFI + reports* + LFR) 2022 | Exécution 2022 |
 | --- | --- | --- | --- | --- |
@@ -701,7 +685,7 @@ Tableau n° 8 : les dépenses du programme 741, crédits de paiement, en M€
 | Total action 3 – ATI | 134 | 135 | 138 | 136 |
 | Total des dépenses du P.741 | 56 933 | 57 687 | 59 965 | 58 838 |
 
-* L’affectation des reports n’est pas précisée Source : direction du budget
+- **Note** : * L’affectation des reports n’est pas précisée Source : direction du budget
 <!-- /tableau -->
 
 <!-- p. 24 -->
@@ -721,10 +705,8 @@ Les données disponibles pour 2022, limitées aux dix premiers mois de l’anné
 
 En 2022, les entrées de pensions ont été de 4,1 % supérieures à la prévision (3 900 personnes) tandis que les sorties ont dépassé la prévision de 5,3 % (4 300 personnes), ce qui aboutit à un solde positif (13 700 personnes) inférieur à la prévision et, par conséquent, à une moindre dépense.
 
-###### Tableau n° 9 : entrées et sorties de pensions en 2022
-
 <!-- tableau id=p024-t491 pages=24 -->
-Tableau n° 9 : entrées et sorties de pensions en 2022
+- **Titre** : Tableau n° 9 : entrées et sorties de pensions en 2022
 
 |  | Civils › LFI | Civils › Réalisation | Militaires › LFI | Militaires › Réalisation | Total › LFI | Total › Réalisation |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -799,10 +781,8 @@ Au total, les crédits disponibles sur le programme étaient de 2 063 M€ en 20
 
 L’exécution 2022 affiche une réalisation de 1 967 M€ de dépenses soit, 32 M€ (1,6 %) de plus que la prévision initiale. Elles sont toutefois en retrait de 95 M€ (4,8 %) par rapport au total des crédits disponibles (LFI + reports + LFR).
 
-###### Tableau n° 10 : les dépenses du programme 742, crédits de paiement, en M€
-
 <!-- tableau id=p026-t386 pages=26 -->
-Tableau n° 10 : les dépenses du programme 742, crédits de paiement, en M€
+- **Titre** : Tableau n° 10 : les dépenses du programme 742, crédits de paiement, en M€
 
 |  | Exécution 2021 | LFI 2022 | Crédits ouverts (LFI + reports* + LFR) 2022 | Exécution 2022 |
 | --- | --- | --- | --- | --- |
@@ -812,7 +792,7 @@ Tableau n° 10 : les dépenses du programme 742, crédits de paiement, en M€
 | Ratocem | 53 | 54 | 54 | 53 |
 | Total des dépenses du P. 742 | 1 922 | 1 936 | 2 063 | 1 967 |
 
-* L’affectation des reports n’est pas précisée Source : direction du budget
+- **Note** : * L’affectation des reports n’est pas précisée Source : direction du budget
 <!-- /tableau -->
 
 L’écart entre la prévision et l’exécution s’explique par plusieurs facteurs. D’une part, les dépenses liées à l’aide exceptionnelle pour faire face à l’inflation avaient été surestimées (1,7 M€ réalisés contre 5 M€ prévus en LFI). D’autre part, l’effectif total des pensionnés est inférieur à la prévision initiale (- 218 personnes par rapport à la prévision). Enfin, l’incidence financière de la revalorisation exceptionnelle des pensions au 1er juillet 2022 avait été surévalué dans le cadre de la loi de finances rectificative.
@@ -836,10 +816,8 @@ Les crédits non consommés l’année précédente ont été reportés sur l’
 
 En exécution, les dépenses du programme (1 475 M€) ont été de 6 M€ (0,4 %) inférieures à la prévision de la LFI et de 87 M€ (6 %) au total des crédits disponibles.
 
-###### Tableau n° 11 : les dépenses du programme 743, crédits de paiement, en M€
-
 <!-- tableau id=p027-t374 pages=27 -->
-Tableau n° 11 : les dépenses du programme 743, crédits de paiement, en M€
+- **Titre** : Tableau n° 11 : les dépenses du programme 743, crédits de paiement, en M€
 
 |  | Exécution 2021 | LFI 2022 | Crédits ouverts (LFI + reports* + LFR) 2022 | Exécution 2022 |
 | --- | --- | --- | --- | --- |
@@ -852,7 +830,7 @@ Tableau n° 11 : les dépenses du programme 743, crédits de paiement, en M€
 | Pensions de l'ORTF | 0,1 | 0,1 | 0,1 | 0,1 |
 | Total des dépenses du P. 743 | 1 538 | 1 481 | 1 562 | 1 475 |
 
-* L’affectation des reports n’est pas précisée Source : direction du budget
+- **Note** : * L’affectation des reports n’est pas précisée Source : direction du budget
 <!-- /tableau -->
 
 Les écarts par rapport à la prévision initiale sont relativement faibles et portent principalement sur les pensions militaires d’invalidité et de retraite du combattant, dont la démographie est difficile à anticiper.
@@ -988,10 +966,8 @@ La projection de dépenses fait quant à elle appel aux prévisions démographiq
 
 Il en résulte une trajectoire pluriannuelle affichant une croissance des dépenses de 9 % entre 2023 et 2025, qui ne serait que partiellement compensée par l’augmentation des recettes de 2 % sur la période. Cela conduirait à une nette détérioration du solde annuel, dont le déficit passerait de 820 M€ en 2023 à 5 229 M€ en 2025. Dans ce scénario, l’excédent cumulé du compte serait intégralement consommé en 2025, obligeant à prendre des mesures pour que le CAS respecte l’obligation d’équilibre imposée par la Lolf.
 
-###### Graphique n° 12 : prévisions de soldes annuels et cumulés du compte, en M€
-
 <!-- tableau id=p031-t560 pages=31 -->
-Graphique n° 12 : prévisions de soldes annuels et cumulés du compte, en M€
+- **Titre** : Graphique n° 12 : prévisions de soldes annuels et cumulés du compte, en M€
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -1076,10 +1052,8 @@ Aucune irrégularité n’a été constatée à l’occasion de l’examen de l�
 
 Les dépenses exécutées en 2022 ont été inférieures aux crédits disponibles. La dépense totale au titre de l’exercice 2022 est de 62 280 M€, soit une sous-consommation de 1 309 M€ par rapport au total des crédits disponibles (63 590 M€), supérieure de 102 M€ à 2021 (1 207 M€ non-consommés).
 
-###### Tableau n° 12 : exécution des dépenses du CAS en 2022, crédits de paiement, en M€
-
 <!-- tableau id=p035-t485 pages=35 -->
-Tableau n° 12 : exécution des dépenses du CAS en 2022, crédits de paiement, en M€
+- **Titre** : Tableau n° 12 : exécution des dépenses du CAS en 2022, crédits de paiement, en M€
 
 |  | P. 741 | P. 742 | P. 743 | Total CAS |
 | --- | --- | --- | --- | --- |
@@ -1090,9 +1064,9 @@ Tableau n° 12 : exécution des dépenses du CAS en 2022, crédits de paiement, 
 | Exécution | 58 838 | 1 967 | 1 475 | 62 280 |
 | Écart à la LFI | 1 151 | 32 | - 6 | 1 176 |
 | Écart aux crédits disponibles | - 1 127 | - 95 | - 87 | - 1 309 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Chaque année, les crédits non-consommés sont intégralement reportés sur l’exercice suivant alors même que la sous-consommation des crédits ouverts est récurrente.
 
@@ -1103,10 +1077,8 @@ Depuis 2019, les crédits reportés sur les programmes 742 et 743 ne sont pas co
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
 
-###### Tableau n° 13 : crédits non-consommés et reportés sur l’exercice suivant, en M€
-
 <!-- tableau id=p036-t134 pages=36 -->
-Tableau n° 13 : crédits non-consommés et reportés sur l’exercice suivant, en M€
+- **Titre** : Tableau n° 13 : crédits non-consommés et reportés sur l’exercice suivant, en M€
 
 |  | P741 | P742 | P743 |
 | --- | --- | --- | --- |
@@ -1116,9 +1088,9 @@ Tableau n° 13 : crédits non-consommés et reportés sur l’exercice suivant, 
 | 2020 | 1 233 | 68 | 76 |
 | 2021 | 1 044 | 83 | 81 |
 | 2022 | 1 126 | 95 | 87 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après des données direction du budget
+- **Source** : Cour des comptes d’après des données direction du budget
+<!-- /tableau -->
 
 Le taux de sous-consommation du programme 741 est relativement stable sur la période 2018-2022, proche de 2 % des crédits disponibles. Il progresse depuis 2019 pour le programme 743 et a presque doublé pour le programme 742, passant de 2,4 % des crédits disponibles en 2017 à 4,7 % en 2022.
 
@@ -1186,33 +1158,29 @@ La cible pour 2022 (un coût global de 19,70 €) n’a pas été actualisée à
 
 Cet indicateur affiche une trajectoire décroissante qui correspond aux gains de productivité permis par le déploiement du compte individuel retraite et par la centralisation partielle de la gestion des retraites au SRE.
 
-###### Tableau n° 14 : coût de gestion d’un ressortissant, avec et sans les coûts supportés par les employeurs, en €
-
 <!-- tableau id=p038-t308 pages=38 -->
-Tableau n° 14 : coût de gestion d’un ressortissant, avec et sans les coûts supportés par les employeurs, en €
+- **Titre** : Tableau n° 14 : coût de gestion d’un ressortissant, avec et sans les coûts supportés par les employeurs, en €
 
 |  | 2019 | 2020 | 2021 | Cible 2022 | Cible 2023 |
 | --- | --- | --- | --- | --- | --- |
 | Coût de gestion d’un ressortissant du régime PCMR | 18,01 | 18,54 | 18,29 | 18,90 | 17,63 |
 | Coût de gestion d’un ressortissant incluant les coûts des employeurs | 25,62 | 23,00 | 19,35 | 19,70 | 18,05 |
-<!-- /tableau -->
 
-Source : direction du budget, SRE / DGFiP
+- **Source** : direction du budget, SRE / DGFiP
+<!-- /tableau -->
 
 Le second indicateur, qui mesure le coût de gestion pour 100 € de pensions versés, affiche aussi une diminution tendancielle, y compris en intégrant les coûts engagés par les employeurs, grâce à la centralisation de la gestion au SRE.
 
-###### Tableau n° 15 : coût de gestion d’un ressortissant du régime des pensions civiles et militaires de retraite pour 100 € de pensions versées
-
 <!-- tableau id=p038-t491 pages=38 -->
-Tableau n° 15 : coût de gestion d’un ressortissant du régime des pensions civiles et militaires de retraite pour 100 € de pensions versées
+- **Titre** : Tableau n° 15 : coût de gestion d’un ressortissant du régime des pensions civiles et militaires de retraite pour 100 € de pensions versées
 
 |  | 2019 | 2020 | 2021 | Cible 2022 | Cible 2023 |
 | --- | --- | --- | --- | --- | --- |
 | Coût de gestion pour 100 € de pensions versés | 0,14 | 0,147 | 0,142 | 0,147 | 0,129 |
 | Coût de gestion incluant les coûts des employeurs pour 100 € de pensions versés | 0,20 | 0,18 | 0,150 | 0,153 | 0,132 |
-<!-- /tableau -->
 
-Source : direction du budget, SRE / DGFiP
+- **Source** : direction du budget, SRE / DGFiP
+<!-- /tableau -->
 
 La cible pour 2022 (un coût global de 0,153 € pour 100 € de pensions versés) n’a pas été actualisée à l’occasion du PLF pour 2023. Comme le précédent, cet indicateur suit une trajectoire décroissante.
 
@@ -1239,19 +1207,17 @@ Le troisième indicateur du programme 741 mesure l’écart relatif entre la pr�
 
 La cible pour 2022 n’a pas été actualisée à l’occasion du PLF pour 2023.
 
-###### Tableau n° 16 : écart entre la prévision et l’exécution des dépenses de pensions, en %
-
 <!-- tableau id=p039-t518 pages=39 -->
-Tableau n° 16 : écart entre la prévision et l’exécution des dépenses de pensions, en %
+- **Titre** : Tableau n° 16 : écart entre la prévision et l’exécution des dépenses de pensions, en %
 
 |  | 2019 | 2020 | 2021 | Cible 2022 | Cible 2023 |
 | --- | --- | --- | --- | --- | --- |
 | Écart entre la prévision et l’exécution | 0,01 | 0,18 | 0,03 | 0,80 | 0,80 |
 | Écart entre la prévision et l’exécution hors effet de revalorisation des pensions | 0,01 | 0,14 | 0,03 | 0,80 | 0,80 |
 | Écart entre la prévision et l’exécution hors effet de revalorisation des pensions et des changements de comportements de départs à la retraite | 0,02 | 0,14 | 0,23 | 0,30 | 0,30 |
-<!-- /tableau -->
 
-Source : direction du budget, SRE / DGFiP
+- **Source** : direction du budget, SRE / DGFiP
+<!-- /tableau -->
 
 L’indicateur a connu une nette dégradation en 2020 en raison de la crise sanitaire liée à la Covid-19. Les cibles définies pour 2022 et 2023 sont élevées par rapport à la situation antérieure et les données pour 2022 ne sont pas encore définitives.
 
@@ -1266,37 +1232,33 @@ La loi du 21 mars 192820 confie à la CDC la gestion administrative des régimes
 
 Le premier indicateur renseigne à la fois sur le coût du processus de contrôle des liquidations (coûts informatiques et salariaux liés au traitement des dossiers), le nombre de contrôles effectués et, par calcul, le coût unitaire d’un contrôle.
 
-###### Tableau n° 17 : coût du processus de contrôle d’une liquidation
-
 <!-- tableau id=p040-t312 pages=40 -->
-Tableau n° 17 : coût du processus de contrôle d’une liquidation
+- **Titre** : Tableau n° 17 : coût du processus de contrôle d’une liquidation
 
 |  | 2019 | 2020 | 2021 | Cible 2022 | Prévision actualisée 2022 |
 | --- | --- | --- | --- | --- | --- |
 | Coût du processus de contrôle de liquidation (en k€) | 1 287 | 1 369 | 1 361 | 1 260 | 1 473 |
 | Nombre de contrôles de liquidations | 4 665 | 3 716 | 3 652 | 3 800 | 3 320 |
 | Coût unitaire d’un contrôle (en €) | 276 | 368 | 373 | 332 | 444 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Le nombre de contrôles est en baisse constante depuis 2019 et la prévision actualisée pour 2022 est inférieure à la cible. Le coût total du processus étant en progression, il en résulte un coût unitaire en augmentation de 61 % entre 2019 et 2022. L’administration attribue cette hausse, d’une part, à des recrutements supplémentaires pour remplacer les départs en retraite d’agents expérimentés et, d’autre part, à la mise en place en 2019 de nouvelles modalités de facturation des dépenses informatiques.
 
 Le second indicateur mesure la dépense de gestion pour 100 € de pension versés au titre du FSPOEIE. Il renseigne par ailleurs sur la rémunération de la CDC pour la gestion de ce fonds ainsi que sur le montant des prestations servies.
 
-###### Tableau n° 18 : dépenses de gestion pour 100 € de pension
-
 <!-- tableau id=p040-t572 pages=40 -->
-Tableau n° 18 : dépenses de gestion pour 100 € de pension
+- **Titre** : Tableau n° 18 : dépenses de gestion pour 100 € de pension
 
 |  | 2019 | 2020 | 2021 | Cible 2022 | Prévision actualisée 2022 |
 | --- | --- | --- | --- | --- | --- |
 | Rémunération de la CDC au titre de sa gestion du FSPOEIE (en M€) | 6,1 | 6,1 | 5,9 | 6,1 | 6,4 |
 | Montant des prestations services (en M€) | 1 858 | 1 862 | 1 862 | 1 869 | 1 905 |
 | Dépense pour 100 € de pension (en €) | 0,330 | 0,327 | 0,323 | 0,327 | 0,335 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 [^20]: 20 Loi du 21 mars 1928 portant réforme des régimes de retraite des ouvriers des établissements industriels de l'État.
 
@@ -1311,17 +1273,15 @@ Pour les mêmes raisons que l’indicateur précédent, celui-ci affiche une hau
 
 Le programme est assorti d’un indicateur portant sur le taux de recouvrement par la CDC des indus et trop-versés, qui s’établit à 90 % en prévision actualisée pour 2022, en retrait par rapport aux années précédentes (98,8 % en 2021 et 94,6 % en 2020).
 
-###### Tableau n° 19 : taux de récupération des indus et trop-versés
-
 <!-- tableau id=p041-t285 pages=41 -->
-Tableau n° 19 : taux de récupération des indus et trop-versés
+- **Titre** : Tableau n° 19 : taux de récupération des indus et trop-versés
 
 |  | 2019 | 2020 | 2021 | Cible 2022 | Prévision actualisée 2022 |
 | --- | --- | --- | --- | --- | --- |
 | Taux de récupération des indus et trop-versés au titre du FSPOEIE | 89 % | 94,6 % | 98,8 % | 90 % | 90 % |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Cette prévision actualisée pour 2022 tient compte de l’existence de créances dont le recouvrement est incertain voire compromis en raison de l’insolvabilité de pensionnés ou de jugements défavorables au Fonds.
 
@@ -1336,19 +1296,17 @@ Comme le programme 741, le programme 742 comprend un indicateur mesurant l’éc
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
-###### Tableau n° 20 : écart entre la prévision et l’exécution des dépenses de pensions
-
 <!-- tableau id=p042-t138 pages=42 -->
-Tableau n° 20 : écart entre la prévision et l’exécution des dépenses de pensions
+- **Titre** : Tableau n° 20 : écart entre la prévision et l’exécution des dépenses de pensions
 
 |  | 2019 | 2020 | 2021 | Cible 2022 | Prévision actualisée 2022 |
 | --- | --- | --- | --- | --- | --- |
 | Écart entre la prévision et l’exécution des dépenses de pensions des ouvriers des établissements industriels de l’État | 0,64 % | 0,48 % | 0,59 % | ≤ 1 % | ≤ 1 % |
 | Dépense prévue | 1 870 | 1 871 | 1 873 | 1 869 | 1 875 |
 | Dépense exécutée | 1 859 | 1 862 | 1 862 |  |  |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 L’augmentation des dépenses décrite supra, notamment liée à la mise en œuvre des différents plans gouvernementaux de soutien au pouvoir d’achat, va se traduire par une dégradation de cet indicateur.
 
@@ -1367,10 +1325,8 @@ La Cour formule la recommandation suivante :
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
 
-##### Annexe n° 1. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
-
 <!-- tableau id=p044-t156 pages=44 -->
-Annexe n° 1. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
+- **Titre** : Annexe n° 1. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
 
 | N° | Recommandation formulée au titre de l’exécution 2021 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- |

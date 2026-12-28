@@ -79,10 +79,8 @@ errata: []
 <!-- p. 7 -->
 <!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 7 -->
 
-# Synthèse
-
 <!-- tableau id=p007-t216 pages=7 -->
-Synthèse
+- **Titre** : Synthèse
 
 |  |  |
 | --- | --- |
@@ -176,10 +174,8 @@ Enfin, la gouvernance budgétaire du programme 198 souffre toujours du défaut d
 
 L’exécution 2011 des crédits de la mission s’inscrit en hausse de 333 M€ (+5,5 %) par rapport aux inscriptions de LFI. Cependant, hors dépenses « exceptionnelles » (cf. ci-après), l’écart se limite à 93 M€ (+1,5 %). Cet écart a été intégralement financé par des ouvertures en loi de finances rectificative de fin d’année. En revanche, des dépenses exceptionnelles ont été financées pour partie en LFR, à hauteur de 84 M€, et pour partie par décret de transfert, à hauteur de 156 M€.
 
-##### Exécution de la mission en 2011 (en AE et CP)
-
 <!-- tableau id=p012-t404 pages=12 -->
-Exécution de la mission en 2011 (en AE et CP)
+- **Titre** : Exécution de la mission en 2011 (en AE et CP)
 
 | Programmes | Programmes | Programmes | Autorisations d'engagement en M€ › LFI | Autorisations d'engagement en M€ › Crédits ouverts (a) | Autorisations d'engagement en M€ › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- | --- |
@@ -215,7 +211,7 @@ l’analyse de soutenabilité au sein de la mission
 L’ouverture de crédits sur l’action 09 « contributions exceptionnelles au compte d’affectation spéciale Pensions » du programme 195, et leur consommation, perturbent fortement la lecture et l’analyse des évolutions des crédits et de la dépense de ce programme d’une année sur l’autre. Les montants en cause, s’ils sont marginaux au regard de l’ensemble des contributions de l’Etat employeur au CAS Pensions, ont représenté en 2011 une augmentation de 16 % des dépenses du programme 195 financée à hauteur de 156 M€ par décret de transfert5 et de 70 M€ par ouverture de crédits en LFR de fin d’année.
 
 <!-- tableau id=p013-t480 pages=13 -->
-Contributions exceptionnelles au CAS Pensions
+- **Titre** : Contributions exceptionnelles au CAS Pensions
 
 | contributions exceptionnelles au compte d’affectation spéciale « Pensions » - action 09 du P.195 | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -400,10 +396,8 @@ La nature particulière des crédits de la mission justifie aux yeux de l’admi
 
 Le budget triennal 2009-2011 prévu par l’article 6 de la loi 2009-135 du 9 février 2009 de programmation des finances publiques pour les années 2009 à 2012 était fondé sur deux hypothèses pluriannuelles majeures qui ont été infirmées dès la préparation du PLF 2010 : une quasi-stabilisation du taux de la compensation spécifique jusqu’en 2011, pour une suppression totale en 2012, et un programme de cessions du patrimoine immobilier de la caisse des mines évalué de façon très optimiste à 1 Md€.
 
-##### Ecart à l'exécution du budget triennal 2009-2011
-
 <!-- tableau id=p024-t480 pages=24 -->
-Ecart à l'exécution du budget triennal 2009-2011
+- **Titre** : Ecart à l'exécution du budget triennal 2009-2011
 
 | Mission "Régimes sociaux et de retraite" › En Md€ | en AE et CP › 2009 | en AE et CP › 2010 | en AE et CP › 2011 |
 | --- | --- | --- | --- |
@@ -413,7 +407,7 @@ Ecart à l'exécution du budget triennal 2009-2011
 | Dépenses de la mission - hors contribution au CAS Pensions* | 5,09 | 5,62 | 6,13 |
 | Ecart cumulé 2009-2011 - dépenses |  |  | 0,46 |
 
-* la prise en compte de la contribution au CAS pensions accroît l’écart cumulé en dépense de 0,2 Md€.
+- **Note** : * la prise en compte de la contribution au CAS pensions accroît l’écart cumulé en dépense de 0,2 Md€.
 <!-- /tableau -->
 
 Les LFI 2010 puis 2011 ont tiré correctement les conséquences de la révision en profondeur de ces hypothèses. D’où une trajectoire plus dynamique que prévue. A contrario, l’effet d’une inflation nettement plus modérée que prévue en 2009 et, surtout, l’impact sur les volumes de départs en retraite 2009-2010 des réforme de 2008 sur les régimes spéciaux de la SNCF et de la RATP ont atténué, à partir de l’exercice 2010, d’une part l’écart entre lois de finances initiales et triennal et d’autre part l’écart entre l’exécution 2010 et le plafond correspondant du triennal. L’inversion de ces deux effets en 2011, avec un tassement des effets de la réforme sur l’évolution du rapport démographique du régime SNCF et une reprise relative de l’inflation, accroît en revanche l’écart entre le plafond du triennal et l’exécution, même sans tenir compte de la contribution « exceptionnelle » au CAS Pensions.
@@ -422,7 +416,7 @@ Les LFI 2010 puis 2011 ont tiré correctement les conséquences de la révision 
 <!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 25 -->
 
 <!-- tableau id=p025-t317 pages=25 -->
-Explications des écarts à l'exécution du budget triennal 2009-2011
+- **Titre** : Explications des écarts à l'exécution du budget triennal 2009-2011
 
 | hors contribution au CAS Pensions | Contribution à l'écart entre prévision et exécution en dépenses (CP) › en M€ | Contribution à l'écart entre prévision et exécution en dépenses (CP) › en % |
 | --- | --- | --- |
@@ -688,10 +682,8 @@ Enfin, la Cour invite le gouvernement à clarifier au plus vite les conditions d
 
 ##### Annexe 1 - Liste des caisses, régimes et dispositifs subventionnés par
 
-##### les programmes de la mission Régimes sociaux et de retraite
-
 <!-- tableau id=p037-t249 pages=37 -->
-les programmes de  la mission Régimes sociaux et de retraite
+- **Titre** : les programmes de  la mission Régimes sociaux et de retraite
 
 |  | N° du programme | Crédits en PLF 2012 |
 | --- | --- | --- |

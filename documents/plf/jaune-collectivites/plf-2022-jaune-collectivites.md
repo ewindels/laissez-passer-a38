@@ -869,7 +869,7 @@ En 2014, les dotations ont été réduites de 1,5 Md€ dans le cadre du pacte d
 <!-- entete-page: 42 Transferts financiers de l’État aux collectivités territoriales VUE D’ENSEMBLE SUR L’EVOLUTION DES FINANCES LOCALES PLF 2022 -->
 
 <!-- tableau id=p042-t174 pages=42 -->
-DGF par rapport au montant ouvert en loi de finances initiale pour 2017. Ces collectivités ont bénéficié de la dynamique de cette ressource fiscale dès 2018.
+- **Titre** : DGF par rapport au montant ouvert en loi de finances initiale pour 2017. Ces collectivités ont bénéficié de la dynamique de cette ressource fiscale dès 2018.
 
 | Baisse de la DGF | 2014/2015 | 2015/2016 | 2016/2017 | 2017/2018 | 2014-2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -1652,7 +1652,7 @@ Source : Direction du budget, sur la base des données de la DGFiP
 #### contra-cyclique de l’État visant le soutien de l’investissement local. Le FCTVA a été évalué à 6,5 Md€ en LFI pour 2021. Dans le PLF pour 2022, le FCTVA est également estimé à 6,5 Md€, soit environ 66,3 % des concours d’investissement versés par l’État aux collectivités territoriales.
 
 <!-- tableau id=p071-t506 pages=71 -->
-En 2020, l’État a financé 18 % de l’investissement public local, hors subventions, soit 9,8 Md€.
+- **Titre** : En 2020, l’État a financé 18 % de l’investissement public local, hors subventions, soit 9,8 Md€.
 
 | Prélèvements sur recettes et crédits budgétaires (en M€, en AE) | Exécution 2020 | LFI 2021 | PLF 2022 |
 | --- | --- | --- | --- |
@@ -1924,7 +1924,7 @@ Les dégrèvements et les admissions en non-valeur sont des prises en charge par
 <!-- entete-page: 84 Transferts financiers de l’État aux collectivités territoriales DEGREVEMENTS D’IMPOTS LOCAUX ET COMPENSATIONS D’EXONERATIONS PLF 2022 -->
 
 <!-- tableau id=p084-t158 pages=84 -->
-Règles Contribuables Collectivités État
+- **Titre** : Règles Contribuables Collectivités État
 
 | Les dégrèvements n'affectent pas le produit de l'impôt versé aux collectivités. Les hausses de taux sont répercutées sur le montant des dégrèvements | Diminution partielle ou totale de la cotisation | Sans incidence. Perception de l'intégralité des produits attendus. Ces produits attendus sont déterminés lors du vote des taux par les collectivités après communication des bases taxables par les services de la DGFIP | Prise en charge du paiement de l'impôt dû par les contribuables afin de garantir aux collectivités les produits attendus |
 | --- | --- | --- | --- |
@@ -2012,7 +2012,7 @@ La part de la fiscalité directe locale prise en charge par l’État toutes col
 Figure IV-A-3-1 : Part de la fiscalité locale prise en charge par l’État par catégorie de collectivités de 2010 à 2020
 
 <!-- tableau id=p088-t466 pages=88 -->
-Source : Données d’exécution (DGFiP), calculs direction du budget
+- **Titre** : Source : Données d’exécution (DGFiP), calculs direction du budget
 
 |  | Communes | EPCI | Départements | Régions | Autres |
 | --- | --- | --- | --- | --- | --- |
@@ -2036,7 +2036,7 @@ Départements 6 002 3 241 3 131 2 995 2 917 2 736 3 073 2 042 2 253 2 055 2 021
 Régions 1 543 1 355 1 316 1 245 1 212 1 179 1 252 2 273 2 443 2 236 2 182
 
 <!-- tableau id=p088-t639 pages=88 -->
-Autres 1 726 206 213 212 223 226 268 263 359 451 739 Total 20 785 13 805 13 499 13 133 13 030 13 109 13 893 13 941 17 805 21 451 22 448
+- **Titre** : Autres 1 726 206 213 212 223 226 268 263 359 451 739 Total 20 785 13 805 13 499 13 133 13 030 13 109 13 893 13 941 17 805 21 451 22 448
 
 | dont dégrèvements |
 | --- |
@@ -2230,10 +2230,8 @@ Figure V-B-1 : Répartition des principales missions contribuant au versement de
 <!-- p. 101 -->
 <!-- entete-page: PLF 2022 Transferts financiers de l’État aux collectivités territoriales SUBVENTIONS DES MINISTERES 101 -->
 
-### 1. La mission « Travail et emploi » PLF 2022 : 1,9 Md€ en AE et 1,8 Md€ en CP destinés aux collectivités territoriales.
-
 <!-- tableau id=p101-t181 pages=101 -->
-\1. La mission « Travail et emploi » PLF 2022 : 1,9 Md€ en AE et 1,8 Md€ en CP destinés aux collectivités territoriales.
+- **Titre** : 1. La mission « Travail et emploi » PLF 2022 : 1,9 Md€ en AE et 1,8 Md€ en CP destinés aux collectivités territoriales.
 
 | Objet de la mission | Récapitulatif des crédits en exécution 2020 |
 | --- | --- |
@@ -2264,10 +2262,8 @@ Le programme 103 regroupe depuis 2018, outre la contribution de l’État au fin
 <!-- p. 102 -->
 <!-- entete-page: 102 Transferts financiers de l’État aux collectivités territoriales SUBVENTIONS DES MINISTERES PLF 2022 -->
 
-### 2. La mission « Enseignement scolaire » PLF 2022 : 267,9 M€ en CP destinés aux collectivités territoriales.
-
 <!-- tableau id=p102-t176 pages=102 -->
-\2. La mission « Enseignement scolaire » PLF 2022 : 267,9 M€ en CP destinés aux collectivités territoriales.
+- **Titre** : 2. La mission « Enseignement scolaire » PLF 2022 : 267,9 M€ en CP destinés aux collectivités territoriales.
 
 | Objet de la mission | Récapitulatif des crédits en exécution 2020 | Récapitulatif des crédits en exécution 2020 | Récapitulatif des crédits en exécution 2020 | Récapitulatif des crédits en exécution 2020 | Récapitulatif des crédits en exécution 2020 | Récapitulatif des crédits en exécution 2020 | Récapitulatif des crédits en exécution 2020 | Récapitulatif des crédits en exécution 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2308,10 +2304,8 @@ Les crédits relevant du programme 230 versés aux collectivités demeurent prin
 <!-- p. 104 -->
 <!-- entete-page: 104 Transferts financiers de l’État aux collectivités territoriales SUBVENTIONS DES MINISTERES PLF 2022 -->
 
-### 3. La mission « Outre-mer » PLF 2022 : 573,2 M€ d’AE et 447,5 M€ de CP destinés aux collectivités territoriales.
-
 <!-- tableau id=p104-t175 pages=104 -->
-\3. La mission « Outre-mer » PLF 2022 : 573,2 M€ d’AE et 447,5 M€ de CP destinés aux collectivités territoriales.
+- **Titre** : 3. La mission « Outre-mer » PLF 2022 : 573,2 M€ d’AE et 447,5 M€ de CP destinés aux collectivités territoriales.
 
 | Objet de la mission Récapitulatif des crédits en exécution 2020 | Objet de la mission Récapitulatif des crédits en exécution 2020 | Objet de la mission Récapitulatif des crédits en exécution 2020 | Objet de la mission Récapitulatif des crédits en exécution 2020 |
 | --- | --- | --- | --- |
@@ -2334,10 +2328,8 @@ L’action n° 06 « Collectivités territoriales » regroupe plusieurs dotation
 <!-- p. 106 -->
 <!-- entete-page: 106 Transferts financiers de l’État aux collectivités territoriales SUBVENTIONS DES MINISTERES PLF 2022 -->
 
-### 4. La mission « Cohésion des territoires » PLF 2022 : 360 M€ en AE et 370 M€ en CP destinés aux collectivités.
-
 <!-- tableau id=p106-t175 pages=106 -->
-\4. La mission « Cohésion des territoires » PLF 2022 : 360 M€ en AE et 370 M€ en CP destinés aux collectivités.
+- **Titre** : 4. La mission « Cohésion des territoires » PLF 2022 : 360 M€ en AE et 370 M€ en CP destinés aux collectivités.
 
 | Objet de la mission | Récapitulatif des crédits en exécution 2020 | Récapitulatif des crédits en exécution 2020 | Récapitulatif des crédits en exécution 2020 | Récapitulatif des crédits en exécution 2020 | Récapitulatif des crédits en exécution 2020 | Récapitulatif des crédits en exécution 2020 | Récapitulatif des crédits en exécution 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2396,10 +2388,8 @@ Le PITE a pour objectifs le financement et la réalisation de sept actions dont 
 <!-- p. 109 -->
 <!-- entete-page: PLF 2022 Transferts financiers de l’État aux collectivités territoriales SUBVENTIONS DES MINISTERES 109 -->
 
-### 5. La mission « Financement des aides aux collectivités pour l’électrification rurale » PLF 2022 : 359,7 M€ en AE et en CP destinés aux collectivités.
-
 <!-- tableau id=p109-t175 pages=109 -->
-\5. La mission « Financement des aides aux collectivités pour l’électrification rurale » PLF 2022 : 359,7 M€ en AE et en CP destinés aux collectivités.
+- **Titre** : 5. La mission « Financement des aides aux collectivités pour l’électrification rurale » PLF 2022 : 359,7 M€ en AE et en CP destinés aux collectivités.
 
 | Objet de la mission | Récapitulatif des crédits en exécution 2020 | Récapitulatif des crédits en exécution 2020 | Récapitulatif des crédits en exécution 2020 | Récapitulatif des crédits en exécution 2020 | Récapitulatif des crédits en exécution 2020 | Récapitulatif des crédits en exécution 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2430,10 +2420,8 @@ L’ensemble des crédits du programme 794 est transféré aux collectivités lo
 <!-- p. 111 -->
 <!-- entete-page: PLF 2022 Transferts financiers de l’État aux collectivités territoriales SUBVENTIONS DES MINISTERES 111 -->
 
-### 6. La mission « Culture » PLF 2022 : 324,5 M€ en AE et 301,4 M€ en CP destinés aux collectivités territoriales.
-
 <!-- tableau id=p111-t175 pages=111 -->
-\6. La mission « Culture » PLF 2022 : 324,5 M€ en AE et 301,4 M€ en CP destinés aux collectivités territoriales.
+- **Titre** : 6. La mission « Culture » PLF 2022 : 324,5 M€ en AE et 301,4 M€ en CP destinés aux collectivités territoriales.
 
 | Objet de la mission | Récapitulatif des crédits en exécution 2020 | Récapitulatif des crédits en exécution 2020 | Récapitulatif des crédits en exécution 2020 | Récapitulatif des crédits en exécution 2020 | Récapitulatif des crédits en exécution 2020 | Récapitulatif des crédits en exécution 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2490,10 +2478,8 @@ Le programme 304 « Inclusion sociale et protection des personnes » est le supp
 <!-- p. 113 -->
 <!-- entete-page: PLF 2022 Transferts financiers de l’État aux collectivités territoriales SUBVENTIONS DES MINISTERES 113 -->
 
-### 8. La mission « Agriculture, alimentation, forêt et affaires rurales » PLF 2022 : 45,0 M€ en AE et 45,9 M€ en CP destinés aux collectivités.
-
 <!-- tableau id=p113-t176 pages=113 -->
-\8. La mission « Agriculture, alimentation, forêt et affaires rurales » PLF 2022 : 45,0 M€ en AE et 45,9 M€ en CP destinés aux collectivités.
+- **Titre** : 8. La mission « Agriculture, alimentation, forêt et affaires rurales » PLF 2022 : 45,0 M€ en AE et 45,9 M€ en CP destinés aux collectivités.
 
 | Objet de la mission | Récapitulatif des crédits en exécution 2020 | Récapitulatif des crédits en exécution 2020 | Récapitulatif des crédits en exécution 2020 | Récapitulatif des crédits en exécution 2020 | Récapitulatif des crédits en exécution 2020 | Récapitulatif des crédits en exécution 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2524,10 +2510,8 @@ En PLF 2022, sur les 45,0 M€ en AE et 45,9 M€ en CP prévus sur la mission a
 <!-- p. 114 -->
 <!-- entete-page: 114 Transferts financiers de l’État aux collectivités territoriales SUBVENTIONS DES MINISTERES PLF 2022 -->
 
-### 9. La mission « Sécurités » PLF 2022 : 135,3 M€ en AE et 132,1 M€ en CP destinés aux collectivités.
-
 <!-- tableau id=p114-t186 pages=114 -->
-\9. La mission « Sécurités » PLF 2022 : 135,3 M€ en AE et 132,1 M€ en CP destinés aux collectivités.
+- **Titre** : 9. La mission « Sécurités » PLF 2022 : 135,3 M€ en AE et 132,1 M€ en CP destinés aux collectivités.
 
 | Objet de la mission | Récapitulatif des crédits en exécution 2020 | Récapitulatif des crédits en exécution 2020 | Récapitulatif des crédits en exécution 2020 | Récapitulatif des crédits en exécution 2020 | Récapitulatif des crédits en exécution 2020 | Récapitulatif des crédits en exécution 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2570,10 +2554,8 @@ d. Programme 207 « Sécurité et éducation routière » En 2020, les collectiv
 <!-- p. 116 -->
 <!-- entete-page: 116 Transferts financiers de l’État aux collectivités territoriales SUBVENTIONS DES MINISTERES PLF 2022 -->
 
-### 10. La mission « Écologie, développement et mobilité durables » PLF 2022 : 227 M€ en AE et 231 M€ en CP destinés aux collectivités territoriales.
-
 <!-- tableau id=p116-t175 pages=116 -->
-\10. La mission « Écologie, développement et mobilité durables » PLF 2022 : 227 M€ en AE et 231 M€ en CP destinés aux collectivités territoriales.
+- **Titre** : 10. La mission « Écologie, développement et mobilité durables » PLF 2022 : 227 M€ en AE et 231 M€ en CP destinés aux collectivités territoriales.
 
 | Objet de la mission | Récapitulatif des crédits en exécution 2020 | Récapitulatif des crédits en exécution 2020 | Récapitulatif des crédits en exécution 2020 | Récapitulatif des crédits en exécution 2020 |
 | --- | --- | --- | --- | --- |
@@ -2765,7 +2747,7 @@ Source : Direction du budget Chaque année, le Gouvernement remet au Parlement u
 | › Pour 2017 | 71,4% | 73,9% | 64,7% |
 | › Pour 2018 | 71,4% | 74,4% | 77,3% |
 
-* Y compris la Métropole de Lyon pour 2015
+- **Note** : * Y compris la Métropole de Lyon pour 2015
 <!-- /tableau -->
 
 Tableau VI-A-1-2 : Evolution du ratio d’autonomie financière depuis 2003
@@ -2871,7 +2853,7 @@ Source : Direction du budget
 ### 2. Sur longue période, le dynamisme des recettes de fiscalité transférée est favorable aux collectivités territoriales et génère de surcompensations.
 
 <!-- tableau id=p132-t448 pages=132 -->
-L’augmentation des montants inscrits en LFI démontre le dynamisme de la fiscalité transférée sur longue période.
+- **Titre** : L’augmentation des montants inscrits en LFI démontre le dynamisme de la fiscalité transférée sur longue période.
 
 | Evolution de la fiscalité transférée 2013 2014 2015 › Droit départemental d'enregistrement et taxe de publicité foncière Fiscalité transférée au titre (Départements - Hors DMTO-RTP) de l'acte I de la décentralisation Cartes grises - (régions - décentralisation acte I) › TICPE - RMI/RSA (départements) TICPE - Acte II hors RSA (loi LRL de 2004 et compensation de la suppression de la "vignette") Fiscalité transférée au titre de l'acte II de la dont TICPE - régions décentralisation dont TICPE - départements dont TSCA - départements (article 52) › TSCA - article 77 (départements - réforme de la fiscalité directe locale) Fiscalité transférée au titre TASCOM (communes - réforme de la fiscalité directe locale) de la réforme de la fiscalité Droit départemental d'enregistrement et taxe de publicité foncière (DMTO-directe locale RTP) Rebasage des taux de frais de gestion (TH, TFPB, TFPNB) › TSCA - article 53 (départements - SDIS) Fiscalité transférée au titre du pacte de confiance et de responsabilité pour les départements TSCA - article 11-II (Marseille - BMP) Fiscalité transférée à des titres divers TICPE - Mayotte (départementalisation) TICPE - Maptam et NOTRe TICPE attribuée à la Collectivité européenne d'Alsace (CEA) | Evolution de la fiscalité transférée 2013 2014 2015 › 7 880 8 085 7 779 1 988 2 051 2 062 › 5 859 5 861 5 861 6 442 6 449 6 536 3 212 3 214 3 213 652 658 655 2 577 2 577 2 668 › 3 132 3 330 3 408 657 692 803 495 508 489 2 278 2 372 › 991 1 029 1 057 827 874 10 10 10 5 20 17 | LFI 2016 2017 2018 2019 › 7 924 9 159 10 263 10 658 2 140 2 174 2 244 2 300 › 5 861 5 861 5 862 5 782 6 727 6 840 6 971 7 027 3 437 3 555 3 490 3 524 671 672 679 679 2 619 2 613 2 802 2 824 › 3 359 3 394 3 409 3 430 753 771 772 790 498 576 645 670 2 476 2 570 2 571 2 659 › 1 037 1 037 1 096 1 136 906 951 959 970 10 10 10 10 17 26 77 62 18 48 59 60 | PLF 2022 constant 2020 2021 › 12 244 12 362 14 430 2 459 2 225 2 332 › 5 273 5 141 5 377 7 060 7 105 7 242 3 418 3 324 3 504 674 658 667 2 968 3 123 3 071 › 3 596 3 718 3 792 821 780 792 770 777 907 2 756 2 811 2 853 › 1 189 1 217 1 242 1 017 1 067 974 10 10 10 62 62 26 62 62 64 16 16 |
 | --- | --- | --- | --- |
@@ -2887,7 +2869,7 @@ Source : Direction du budget
 <!-- entete-page: PLF 2022 Transferts financiers de l’État aux collectivités territoriales FISCALITE TRANSFEREE 133 -->
 
 <!-- tableau id=p133-t151 pages=133 -->
-Les montants de fiscalité transférée exécutés confirment également cette tendance à la hausse :
+- **Titre** : Les montants de fiscalité transférée exécutés confirment également cette tendance à la hausse :
 
 | Evolution de la fiscalité transférée en exécution 2013 2014 2015 2016 2017 2018 2019 2020 |  |
 | --- | --- |
@@ -3192,7 +3174,7 @@ L’État garantit aux collectivités territoriales le montant intégral des imp
 Impôts
 
 <!-- tableau id=p150-t674 pages=150 -->
-Mise en recouvrement Majoration
+- **Titre** : Mise en recouvrement Majoration
 
 | Taxes foncières 31 août 15 octobre | Taxes foncières 31 août 15 octobre | Taxes foncières 31 août 15 octobre |
 | --- | --- | --- |
@@ -3339,7 +3321,7 @@ l'année précédant celle du versement de la compensation (N-1) X Taux de TFPB 
 et départements
 
 <!-- tableau id=p157-t260 pages=157 -->
-de plus de 75 ans selon revenus
+- **Titre** : de plus de 75 ans selon revenus
 
 |  |
 | --- |
@@ -3417,7 +3399,7 @@ le taux 2205) évoluant chaque année selon le taux de
 EPCI
 
 <!-- tableau id=p157-t621 pages=157 -->
-croissance de la DGF
+- **Titre** : croissance de la DGF
 
 |  |  |  |
 | --- | --- | --- |
@@ -3451,7 +3433,7 @@ Source : Direction du budget
 Modes d'évolution Références juridiques Modalités de calcul de la compensation Collectivités bénéficiaires
 
 <!-- tableau id=p158-t146 pages=158 -->
-Compensations versées au titre de l'exonération
+- **Titre** : Compensations versées au titre de l'exonération
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -3497,7 +3479,7 @@ générations Taux 2005 pour 3ème génération
 EPCI
 
 <!-- tableau id=p158-t254 pages=158 -->
-2014.
+- **Titre** : 2014.
 
 |  |
 | --- |
@@ -3647,7 +3629,7 @@ Somme algébrique des écarts entre le panier réel de ressources fiscales 2010 
 Régions
 
 <!-- tableau id=p159-t519 pages=159 -->
-2010.
+- **Titre** : 2010.
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -3671,7 +3653,7 @@ DEGREVEMENTS
 Allègements fiscaux
 
 <!-- tableau id=p160-t198 pages=160 -->
-Bénéficiaires Dispositifs
+- **Titre** : Bénéficiaires Dispositifs
 
 | Taxe professionnelle / Contribution économique territoriale | Plafonnement en fonction de la Valeur Ajoutée (PVA) | Art 1647 B sexies du Code Général des Impôts | Personnes physiques et morales | Le Plafonnement en fonction de la Valeur Ajoutée de la Contribution Economique Territoriale se substitue au PVA de la Taxe Professionnelle à/c de 2010. L'esprit du dispositif reste identique (seuil de plafonnement à 3% de la valeur ajoutée) et vise à adapter le montant de la contribution aux capacités contributives des contribuables. |
 | --- | --- | --- | --- | --- |
@@ -3694,7 +3676,7 @@ DEGREVEMENTS
 Allègements fiscaux
 
 <!-- tableau id=p161-t174 pages=161 -->
-Bénéficiaires Dispositifs
+- **Titre** : Bénéficiaires Dispositifs
 
 | Taxes foncières | Dégrèvement partiel de la taxe foncière sur les propriétés non bâties pour les pertes de recoltes | Art 1398 du Code Général des Impôts | Propriétaires fonciers | Dégrèvement accordé sur réclamation, en cas de pertes de récoltes ou de pertes de betails. |
 | --- | --- | --- | --- | --- |
@@ -3713,10 +3695,8 @@ Source : Direction du budget
 
 ## Annexe 3. Les dotations de l’Etat aux collectivités territoriales
 
-### Les prélèvements sur les recettes de l’État en faveur des collectivités territoriales
-
 <!-- tableau id=p162-t198 pages=162 -->
-Les prélèvements sur les recettes de l’État en faveur des collectivités territoriales
+- **Titre** : Les prélèvements sur les recettes de l’État en faveur des collectivités territoriales
 
 | Dotation globale de fonctionnement (DGF) |
 | --- |
@@ -3879,7 +3859,7 @@ Les prélèvements sur les recettes de l’État en faveur des collectivités te
 Objet Compenser une partie des accroissements nets de charges de Saint-Martin à la suite des transferts de compétences effectués à leur profit. Bénéficiaires Collectivité de Saint-Martin Critères d'éligibilité N.A. Modalités de répartition Montants individuels fixes depuis 2009. Modalités d'évolution Montant fixé par l'article L. 6364-5 du CGCT.
 
 <!-- tableau id=p165-t324 pages=165 -->
-Principales évolutions proposées dans le PLF pour 2022 Aucune évolution proposée.
+- **Titre** : Principales évolutions proposées dans le PLF pour 2022 Aucune évolution proposée.
 
 |  | Fonds de mobilisation départemental pour l’insertion (FMDI) |
 | --- | --- |
@@ -3922,7 +3902,7 @@ Objet Compenser les pertes de recettes résultant des exonérations et allègeme
 Modalités d'évolution Évaluation chaque année en loi de finances selon l'évaluation des différentes mesures d'exonération ou d'allègement de fiscalité locale. Principales évolutions proposées dans le PLF pour 2022
 
 <!-- tableau id=p166-t351 pages=166 -->
-Aucune évolution proposée.
+- **Titre** : Aucune évolution proposée.
 
 | PSR au titre de la dotation pour transferts de compensations d’exonérations de fiscalité directe locale (Dot²) |
 | --- |
@@ -3981,7 +3961,7 @@ Communes et EPCI percevant la taxe d'habitation sur les logements vacants (THLV)
 Critères d'éligibilité
 
 <!-- tableau id=p167-t368 pages=167 -->
-Principales évolutions proposées dans le PLF pour 2022 Aucune évolution proposée.
+- **Titre** : Principales évolutions proposées dans le PLF pour 2022 Aucune évolution proposée.
 
 | Dotation de compensation liée au processus de départementalisation de Mayotte |
 | --- |
@@ -4204,10 +4184,8 @@ Principales évolutions proposées dans le PLF pour 2022 Aucune évolution propo
 <!-- p. 172 -->
 <!-- entete-page: 172 Transferts financiers de l’État aux collectivités territoriales ANNEXES PLF 2021 -->
 
-### La mission « Relations avec les collectivités territoriales »
-
 <!-- tableau id=p172-t156 pages=172 -->
-La mission « Relations avec les collectivités territoriales »
+- **Titre** : La mission « Relations avec les collectivités territoriales »
 
 |  | Dotation d’équipement des territoires ruraux (DETR) |
 | --- | --- |

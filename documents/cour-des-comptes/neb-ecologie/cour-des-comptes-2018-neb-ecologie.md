@@ -226,10 +226,8 @@ Par rapport à la LFI 2017, les crédits de la mission en LFI ont augmenté de f
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
 
-###### Tableau n° 1 : Évolution des crédits initiaux à périmètre courant et à périmètre constant
-
 <!-- tableau id=p012-t223 pages=12 -->
-Tableau n° 1 : Évolution des crédits initiaux à périmètre courant et à périmètre constant
+- **Titre** : Tableau n° 1 : Évolution des crédits initiaux à périmètre courant et à périmètre constant
 
 | (en M€) | Autorisations d’engagements › LFI 2018 | Autorisations d’engagements › LFI 2017 | Autorisations d’engagements › Évol. périmètre courant | Autorisations d’engagements › Évol. périmètre constant | Crédits de paiement › LFI 2018 | Crédits de paiement › LFI 2017 | Crédits de paiement › Évol. périmètre courant | Crédits de paiement › Évol. périmètre constant |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -248,9 +246,9 @@ Tableau n° 1 : Évolution des crédits initiaux à périmètre courant et à p�
 | Total Mission | 11 345,00 | 9 562,22 | 18,64% | 5,24% | 11 309,18 | 9 619,76 | 17,56% | 4,36% |
 | dont HT2 | 8 510,69 | 7 515,96 | 13,23% | 7,01% | 8 474,87 | 7 573,49 | 11,90% | 5,81% |
 | dont T2 | 2 834,30 | 2 046,26 | 38,51% | 0,26% | 2 834,30 | 2 046,26 | 38,51% | 0,26% |
-<!-- /tableau -->
 
-Source : Cour des comptes - les retraitements effectués pour disposer d’une structure constante ont consisté à retraiter les montants de la LFI 2017 au format 2018, en tenant compte de la mesure de périmètre et des transferts observés en LFI 2018.
+- **Source** : Cour des comptes - les retraitements effectués pour disposer d’une structure constante ont consisté à retraiter les montants de la LFI 2017 au format 2018, en tenant compte de la mesure de périmètre et des transferts observés en LFI 2018.
+<!-- /tableau -->
 
 À périmètre constant, l’évolution est moindre mais reste importante (+ 5,24 % en AE et + 4,36 % en CP). Elle est concentrée sur le programme 345 – Service public de l’énergie.
 
@@ -300,10 +298,8 @@ Le taux effectif de mise en réserve des crédits initiaux hors titre 2 de la mi
 
 Il n’y a pas eu de mise en réserve complémentaire en cours d’année.
 
-###### Tableau n° 1 : Montant et taux de mise en réserve initiale et de surgel par rapport aux crédits de LFI (2013-2018)
-
 <!-- tableau id=p016-t289 pages=16 -->
-Tableau n° 1 : Montant et taux de mise en réserve initiale et de surgel par rapport aux crédits de LFI (2013-2018)
+- **Titre** : Tableau n° 1 : Montant et taux de mise en réserve initiale et de surgel par rapport aux crédits de LFI (2013-2018)
 
 |  | AE hors titre 2 | CP hors titre 2 | Titre 2 (AE-CP) |
 | --- | --- | --- | --- |
@@ -314,18 +310,16 @@ Tableau n° 1 : Montant et taux de mise en réserve initiale et de surgel par ra
 | 2015 | 7,77% | 7,74% | 0,72% |
 | 2014 | 7,70% | 7,52% | 0,86% |
 | 2013 | 9,52% | 9,17% | 0,96% |
-<!-- /tableau -->
 
-Source : Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 Rapporté à l’ensemble des crédits ouverts durant l’exercice, le montant total des mises en réserve s’est élevé à 1,71 % en AE et à 1,78 % en CP2.
 
 Hors titre 2, les crédits de la réserve ont été soit annulés soit libérés en fin d’année.
 
-###### Tableau n° 2 : Mouvements intervenus sur la réserve en 2018
-
 <!-- tableau id=p016-t511 pages=16 -->
-Tableau n° 2 : Mouvements intervenus sur la réserve en 2018
+- **Titre** : Tableau n° 2 : Mouvements intervenus sur la réserve en 2018
 
 | (En M€) | AE hors titre 2 | CP hors titre 2 | Titre 2 (AE-CP) |
 | --- | --- | --- | --- |
@@ -334,7 +328,7 @@ Tableau n° 2 : Mouvements intervenus sur la réserve en 2018
 | Total des crédits libérés dans l’année | -105,94 | -55,88 | -9,42 |
 | Total restant gelé | 0 | 0 | 24,75 |
 
-* inclus 20 M€ de blocage de la réserve en T2 CAS en date du 10 décembre 2018 Source : MTES
+- **Note** : * inclus 20 M€ de blocage de la réserve en T2 CAS en date du 10 décembre 2018 Source : MTES
 <!-- /tableau -->
 
 [^2]: 2 Hors blocage de 20 M€ de la réserve T2 CAS intervenu le 10 décembre 2018.
@@ -376,10 +370,8 @@ Hors titre 2, les mouvements sont d’ampleur très limitée (moins de 5 M€ po
 
 Le schéma d’annulation de gestion 2018 a été porté par la seule LFR. En effet, la mission n’a fait l’objet d’aucun décret d’avance ou décret d’annulation à la différence des années précédentes. Les annulations ont donc porté sur la réserve.
 
-###### Tableau n° 3 : Annulations et ouvertures par programme
-
 <!-- tableau id=p019-t382 pages=19 -->
-Tableau n° 3 : Annulations et ouvertures par programme
+- **Titre** : Tableau n° 3 : Annulations et ouvertures par programme
 
 | En M€ et en % | Annulation ou ouverture, HT2 › AE | Annulation ou ouverture, HT2 › CP | Taux d'annulation ou d'ouverture /LFI HT2 › AE | Taux d'annulation ou d'ouverture /LFI HT2 › CP | Taux d’annulation ou d’ouverture /crédits disponibles HT2 › AE | Taux d’annulation ou d’ouverture /crédits disponibles HT2 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -404,9 +396,9 @@ Tableau n° 3 : Annulations et ouvertures par programme
 | total 2018 |  | -51,63 | -114,60 |  | -0,6% | -1,4% | -0,4% | -1,0% |
 | Dont annulations |  |  |  |  |  |  |  |  |
 |  |  | -151,12 | -200,10 |  | -1,8% | -2,4% | -1,3% | -1,8% |
-<!-- /tableau -->
 
-Source : Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 Au total, le solde des ouvertures et des annulations en gestion6 s’élèvent à 51,6 M€ en AE et 114,6 M€ en CP hors titre 2 soit 1,0 % des crédits disponibles. Ce niveau d’annulation est faible par rapport aux années précédentes (en CP, 434 M€ en 2017, 361 M€ en 2016, 464 M€ en 2015), premier indice d’une gestion apaisée à l’échelle de la mission.
 
@@ -483,10 +475,8 @@ La consommation de CP du programme 203 est supérieure, en 2018, de 766,32 M€ 
 
 À périmètre constant de 2018, les dépenses de la mission augmentent de 10,8 %.
 
-###### Tableau n° 4 : Évolution des crédits consommés à périmètre courant et à périmètre constant
-
 <!-- tableau id=p025-t500 pages=25-26 -->
-Tableau n° 4 : Évolution des crédits consommés à périmètre courant et à périmètre constant
+- **Titre** : Tableau n° 4 : Évolution des crédits consommés à périmètre courant et à périmètre constant
 
 | Crédits de paiement (en M€) | Crédits consommés 2018 | Crédits consommés 2017 | % évol 2017-2018 › Périmètre courant | % évol 2017-2018 › Périmètre constant |
 | --- | --- | --- | --- | --- |
@@ -536,10 +526,8 @@ Le total des crédits de paiement ouverts pour la mission a représenté 122,1 %
 
 L’article 15 de la loi n°2018-32 de programmation des finances publiques pour les années 2018 à 2022 fixe à 10,39 Md€ le plafond de crédits alloués à la mission (hors contribution au CAS Pensions) à périmètre constant. L’exécution 2018 hors fonds de concours et CAS Pensions s’élève à 10,55 Md€, soit 167,2 M€ de plus que le plafond fixé.
 
-###### Tableau n° 5 : Comparaison LPFP – Exécution 2018
-
 <!-- tableau id=p028-t312 pages=28 -->
-Tableau n° 5 : Comparaison LPFP – Exécution 2018
+- **Titre** : Tableau n° 5 : Comparaison LPFP – Exécution 2018
 
 |  | En CP (M€) | 2018 |
 | --- | --- | --- |
@@ -551,9 +539,9 @@ Tableau n° 5 : Comparaison LPFP – Exécution 2018
 | Contribution de la mission au CAS pensions (e) |  | 900,3 |
 | Exécution 2018 hors fonds de concours et pensions (II = c-d-e) |  | 10 553,7 |
 | Écart Exécution-LPFP (III=I-II) |  | -167,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données Chorus et ministère. Hors redéploiements PIA sur le programme 181. 2018 étant le premier exercice de la LPFP 2018-2022, il a été considéré que la norme LPFP était identique à la norme LPFP format 2018.
+- **Source** : Cour des comptes, d’après données Chorus et ministère. Hors redéploiements PIA sur le programme 181. 2018 étant le premier exercice de la LPFP 2018-2022, il a été considéré que la norme LPFP était identique à la norme LPFP format 2018.
+<!-- /tableau -->
 
 #### 1.3.2 Analyse rétrospective sur longue période de l’exécution de la dépense
 
@@ -617,10 +605,8 @@ Source : Cour des comptes, d’après Chorus
 
 Les dépenses en crédits de paiement destinées aux entreprises (catégorie 62) sont extrêmement variées et représentent 85% du total de ces dépenses, tandis que les transferts aux ménages (catégorie 61) d’une part et aux collectivités territoriales et autres collectivités d’autre part (catégories 63 et 64) représentent respectivement 11 % et 5 % du total des crédits de paiement.
 
-###### Tableau n° 6 : Répartition des dépenses d’intervention de la mission en 2018 par catégories
-
 <!-- tableau id=p031-t310 pages=31 -->
-Tableau n° 6 : Répartition des dépenses d’intervention de la mission en 2018 par catégories
+- **Titre** : Tableau n° 6 : Répartition des dépenses d’intervention de la mission en 2018 par catégories
 
 |  | AE | AE › En M€ | AE › En % | CP | CP › En M€ | CP › En % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -631,9 +617,9 @@ Tableau n° 6 : Répartition des dépenses d’intervention de la mission en 201
 | Transferts aux collectivités territoriales |  | 122,09 | 2% |  | 117,25 | 2% |
 | Transferts aux autres collectivités |  | 209,56 | 3% |  | 204,21 | 3% |
 | Total |  | 7 076,13 | 100% |  | 6 998,55 | 100% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Chorus.
+- **Source** : Cour des comptes, d’après Chorus.
+<!-- /tableau -->
 
 Sur le programme 203 – Infrastructures et services de transports, les concours de l’État à l’équilibre des péages de SNCF Réseau pour les circulations des trains express régionaux, des trains d’équilibre du territoire et des trains de fret représentent 67 % des dépenses d’intervention et ont atteint 2,27 Md€.
 
@@ -648,18 +634,16 @@ Si elles sont moins importantes en volume, les dépenses d’intervention n’en
 
 Le titre 2 représente 20,9 % des CP consommés de la mission. Les dépenses de personnel, portées uniquement par deux des huit programmes de la mission (les programmes 181 et 217) sont essentiellement concentrées au sein du programme support 217. Le programme 181 ne porte quant à lui que les emplois et la masse salariale de l’Autorité de sûreté nucléaire (ASN).
 
-###### Tableau n° 7 : Évolution 2017-2018 des crédits de personnel et des emplois de la mission
-
 <!-- tableau id=p032-t383 pages=32 -->
-Tableau n° 7 : Évolution 2017-2018 des crédits de personnel et des emplois de la mission
+- **Titre** : Tableau n° 7 : Évolution 2017-2018 des crédits de personnel et des emplois de la mission
 
 |  | Exécution 2017 | LFI + LFR 2018 | Exécution 2018 | % évol. 2017-2018 | % réalisation LFI-LFR |
 | --- | --- | --- | --- | --- | --- |
 | Titre 2 (en M€) | 2 812,30 | 2 834,30 | 2 823,84 | 0,41% | 99,6% |
 | Emplois (en ETPT) | 41 088 | 40 328 | 40 250 | -2,04% | 99,8% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus
+- **Source** : Cour des comptes d’après Chorus
+<!-- /tableau -->
 
 Le plafond d’emplois, qui s’établissait à 40 328 ETPT, a été mieux exécuté que les années antérieures et s’établit à 40 250 ETPT. L’écart entre le plafond d’emplois et son exécution représente moins de 1 % des emplois exécutés. Les crédits de masse salariale ont été consommés à 99,6 %. D’ailleurs, l’exécution a nécessité un dégel partiel de la réserve initiale de précaution en vue de pouvoir assurer l’intégralité de la paie de décembre (cf. point 2.3.2).
 
@@ -668,10 +652,8 @@ Le plafond d’emplois, qui s’établissait à 40 328 ETPT, a été mieux exéc
 <!-- p. 33 -->
 <!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 33 -->
 
-###### Tableau n° 8 : Évolution du plafond d’emplois entre 2015 et 2018
-
 <!-- tableau id=p033-t204 pages=33 -->
-Tableau n° 8 : Évolution du plafond d’emplois entre 2015 et 2018
+- **Titre** : Tableau n° 8 : Évolution du plafond d’emplois entre 2015 et 2018
 
 | (en ETPT) | 2015 | 2016 | 2017 | 2018 | Évolution 2018/2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -679,9 +661,9 @@ Tableau n° 8 : Évolution du plafond d’emplois entre 2015 et 2018
 | Transferts prévus en gestion | -5 | 638 | 667 | 242 | -425 |
 | Exécution du plafond d'emplois | 43 561 | 42 257 | 41 088 | 40 250 | -838 |
 | Écart entre plafond et exécution | -873 | -784 | -970 | -320 |  |
-<!-- /tableau -->
 
-Source : Ministère et RAP NB : Le tableau est présenté au format de gestion (soit P181+P217+P337 en 2015, 2016 et 2017, et P181+P217 en 2018). Les écarts entre les plafonds d’emplois votés et exécutés tiennent compte, en 2015, du gel de 10 ETPT pour le renfort de la SGP.
+- **Source** : Ministère et RAP NB : Le tableau est présenté au format de gestion (soit P181+P217+P337 en 2015, 2016 et 2017, et P181+P217 en 2018). Les écarts entre les plafonds d’emplois votés et exécutés tiennent compte, en 2015, du gel de 10 ETPT pour le renfort de la SGP.
+<!-- /tableau -->
 
 Les principales raisons de la diminution du plafond d’emplois entre les LFI 2017 et 2018 (- 586 ETPT) sont :
 
@@ -713,10 +695,8 @@ D’abord fixé à - 828 ETP, l’objectif du schéma d’emplois et de recrutem
 
 Contrairement aux années précédentes où il était souvent exécuté au-delà de sa cible, le schéma d’emplois a été respecté d’un point de vue global puisque la diminution des effectifs atteint - 801 ETP, soit une sur-exécution de 4 ETP (58 en 2017).
 
-###### Tableau n° 9 : Évolution du schéma d’emplois entre 2015 et 2018
-
 <!-- tableau id=p035-t326 pages=35 -->
-Tableau n° 9 : Évolution du schéma d’emplois entre 2015 et 2018
+- **Titre** : Tableau n° 9 : Évolution du schéma d’emplois entre 2015 et 2018
 
 | (en ETP) | Exécution 2015 | Exécution 2016 | Exécution 2017 | LFI 2018 | Exécution 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -724,9 +704,9 @@ Tableau n° 9 : Évolution du schéma d’emplois entre 2015 et 2018
 | dont sorties pour retraite | 1 564 | 1 490 | 1 677 | 1 463 | 1 524 |
 | Entrées | 2 445 | 2 249 | 2 638 | 2 196 | 2 437 |
 | Variation des ETP (entrées moins sorties totales) | -828 | -890 | -728 | -828 | -801 |
-<!-- /tableau -->
 
-Source : Ministère
+- **Source** : Ministère
+<!-- /tableau -->
 
 Cependant, comme les années précédentes, l’exécution du schéma d’emplois s’est traduite par une mesure de déqualification de la structure des emplois (ou « dépyramidage »), obtenue par un moindre recrutement d’agents de catégorie A pour recruter davantage d’agents de catégorie B et C.
 
@@ -735,10 +715,8 @@ Cependant, comme les années précédentes, l’exécution du schéma d’emploi
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
 
-###### Tableau n° 10 : Modification de la structure des emplois de la mission EDMD après exécution du schéma d’emplois 2018 révisé (en ETP)
-
 <!-- tableau id=p036-t230 pages=36 -->
-Tableau n° 10 : Modification de la structure des emplois de la mission EDMD après exécution du schéma d’emplois 2018 révisé (en ETP)
+- **Titre** : Tableau n° 10 : Modification de la structure des emplois de la mission EDMD après exécution du schéma d’emplois 2018 révisé (en ETP)
 
 | Catégories | Schéma d’emplois | Exécution du schéma | Différence |
 | --- | --- | --- | --- |
@@ -747,16 +725,14 @@ Tableau n° 10 : Modification de la structure des emplois de la mission EDMD apr
 | C | -437 | -319 | 118 |
 | OPA | 0 | -49 | -49 |
 | TOTAL | -797 | -801 | -4 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après chiffres communiqués par le ministère.
+- **Source** : Cour des comptes, d’après chiffres communiqués par le ministère.
+<!-- /tableau -->
 
 En 2018, le ministère n’a procédé à aucun recrutement d’ouvrier d’État. La Cour considère donc que la recommandation qu’elle formulait depuis plusieurs années en la matière est mise en œuvre, mais restera attentive à ce sujet.
 
-###### Tableau n° 11 : Déqualification de la structure des emplois du ministère (2014-2018)
-
 <!-- tableau id=p036-t460 pages=36 -->
-Tableau n° 11 : Déqualification de la structure des emplois du ministère (2014-2018)
+- **Titre** : Tableau n° 11 : Déqualification de la structure des emplois du ministère (2014-2018)
 
 | Catégories | 2014 | 2015 | 2016 | 2017 | 2018 | Total 2014-2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -764,9 +740,9 @@ Tableau n° 11 : Déqualification de la structure des emplois du ministère (201
 | B | -128 | -108 | -25 | -37 | 71 | -227 |
 | C | 312 | 125 | 155 | 163 | 118 | 873 |
 | OPA | -24 | -16 | -43 | -57 | -49 | -189 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère. Note de lecture : les nombres mentionnés correspondent à l’écart entre la cible de schéma d’emplois initial et le schéma d’emplois réalisé par catégories.
+- **Source** : Cour des comptes, d’après ministère. Note de lecture : les nombres mentionnés correspondent à l’écart entre la cible de schéma d’emplois initial et le schéma d’emplois réalisé par catégories.
+<!-- /tableau -->
 
 Au total, entre 2014 et 2018, le ministère a ainsi « détruit » 521 emplois de catégorie A au-delà des cibles, tandis qu’il « créait » dans le même temps 873 emplois de catégorie C, en contradiction totale avec les besoins exprimés par le ministère en personnels qualifiés compte tenu de l’évolution de ses missions.
 
@@ -790,19 +766,17 @@ Compte tenu de la particularité des emplois et de la masse salariale rattachés
 
 ###### 1.3.3.3 Les dépenses de fonctionnement (titre 3)
 
-###### Tableau n° 12 : Répartition des dépenses de fonctionnement de la mission par catégories
-
 <!-- tableau id=p038-t246 pages=38 -->
-Tableau n° 12 : Répartition des dépenses de fonctionnement de la mission par catégories
+- **Titre** : Tableau n° 12 : Répartition des dépenses de fonctionnement de la mission par catégories
 
 |  | AE | AE › En M€ | AE › En % | CP | CP › En M€ | CP › En % |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  | 1 483,74 | 66% |  | 1 484,92 | 64% |
 | Fonctionnement courant |  | 756,81 | 34% |  | 848,88 | 36% |
 | Total |  | 2 240,55 | 1,00 |  | 2 333,80 | 1,00 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Chorus. La consommation des crédits de la catégorie 32 (subventions pour charges de service public) a été retraitée des 25 M€ de rétablissement de crédits au titre du PIA qui ont été imputés sur l’ADEME.
+- **Source** : Cour des comptes, d’après Chorus. La consommation des crédits de la catégorie 32 (subventions pour charges de service public) a été retraitée des 25 M€ de rétablissement de crédits au titre du PIA qui ont été imputés sur l’ADEME.
+<!-- /tableau -->
 
 ###### Les dépenses de fonctionnement courant
 
@@ -859,10 +833,8 @@ S’ajoutent les charges à payer complémentaires20 et supplémentaires21 pour 
 
 Le montant total des charges à payer de la mission au titre de 2018 s’élève à 730,64 M€, en diminution de 18,8 % par rapport à 2017. Cette diminution s’explique également par les modalités de gestion mises en œuvre au cours de l’année.
 
-###### Tableau n° 13 : Montant total des charges à payer automatiques, complémentaires et supplémentaires 2017 -2018
-
 <!-- tableau id=p041-t379 pages=41 -->
-Tableau n° 13 : Montant total des charges à payer automatiques, complémentaires et supplémentaires 2017 -2018
+- **Titre** : Tableau n° 13 : Montant total des charges à payer automatiques, complémentaires et supplémentaires 2017 -2018
 
 | (En M€) | 2017 › CAP auto. | 2017 › CAP compl. +suppl. | 2017 › Total CAP | 2018 › CAP auto. | 2018 › CAP compl. +suppl. | 2018 › Total CAP | % des CAP totales 2018 | Évol. › 2017-2018 en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -875,9 +847,9 @@ Tableau n° 13 : Montant total des charges à payer automatiques, complémentair
 | P 217 | 11,09 | 31,47 | 42,56 | 4,69 | 29,59 | 34,28 | 4,69% | -19,46% |
 | P 345 | 0,08 | 644,09 | 644,17 | 0,62 | 591,22 | 591,84 | 81,00% | -8,12% |
 | Total mission | 174,72 | 724,79 | 899,51 | 66,57 | 664,08 | 730,64 | 100,00% | -18,77% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après CBCM
+- **Source** : Cour des comptes, d’après CBCM
+<!-- /tableau -->
 
 [^20]: 20 Les charges à payer complémentaires correspondent aux services faits qui ont été constatés avant le 31 décembre de l’année mais n’ont pas été certifiés avant cette date. 21 Les charges à payer supplémentaires correspondent à des biens et/ou des services réceptionnés dans l’année mais dont le service fait n’a pas été saisi dans Chorus.
 
@@ -888,10 +860,8 @@ Source : Cour des comptes, d’après CBCM
 
 En fin de gestion 2018, les restes à payer (RAP)22 atteignent 5,14 Md€ contre 5,56 Md€ en 2017, soit une diminution de 483,25 M€, poursuivant ainsi la baisse du montant des restes à payer constatés au 31 décembre depuis 2016 (5,91 Md€). Le programme 203 représente un peu moins des trois-quarts des restes à payer de la mission (3,72 Md€) ; ces restes à payer excèdent les crédits de paiement ouverts en LFI, comme les années précédentes.
 
-###### Tableau n° 14 : Évolution du montant des restes à payer
-
 <!-- tableau id=p042-t323 pages=42 -->
-Tableau n° 14 : Évolution du montant des restes à payer
+- **Titre** : Tableau n° 14 : Évolution du montant des restes à payer
 
 | En M€ | 2017 | 2018 | Évol. 2017-2018 en % | Évol. 2017-2018 en valeur | % de la mission | % de la LFI HT2 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -904,9 +874,9 @@ Tableau n° 14 : Évolution du montant des restes à payer
 | P 217 | 809,377 | 754,82 | -7% | -54,56 | 14,69% | 303,60% |
 | P 345 | 1,14 | 120,60 | 10479% | 119,46 | 2,35% | 3,97% |
 | Total mission | 5 621,57 | 5 138,32 | -8,60% | -483,25 | 100% | 60,68% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données Chorus fournies par le CBCM.
+- **Source** : Cour des comptes d’après les données Chorus fournies par le CBCM.
+<!-- /tableau -->
 
 Bien qu’ils représentent une faible part du total des restes à payer de la mission (respectivement 0,26 % et 2,35 %), les programmes 159 et 345 connaissent une augmentation importante de leurs restes à payer. S’agissant du programme 159, cette hausse résulte d’une part de la fin du paiement des développements sur un logiciel23 (pour 9,3 M€) et des dispositifs de l’économie sociale et solidaire24 (pour 4,9 M€).
 
@@ -1012,10 +982,8 @@ Les redevances d’accès au réseau versées au titre des trains express régio
 
 ###### 2.1.3.1 Les concours de l’État en faveur du ferroviaire : des dispositifs obligatoires pour l’essentiel
 
-###### Tableau n° 15 : Principaux concours du programme 203 à la SNCF (hors subvention à la régénération au réseau ferré national)
-
 <!-- tableau id=p048-t377 pages=48 -->
-Tableau n° 15 : Principaux concours du programme 203 à la SNCF (hors subvention à la régénération au réseau ferré national)
+- **Titre** : Tableau n° 15 : Principaux concours du programme 203 à la SNCF (hors subvention à la régénération au réseau ferré national)
 
 | Domaine fonctionnel | LFI | Annulation | Transfert | Dépense › 2018 | Taux/LFI | Dépense › 2017 | Évolution › 2018/2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1024,9 +992,9 @@ Tableau n° 15 : Principaux concours du programme 203 à la SNCF (hors subventio
 | 41-04 Subvention SNCF réseau (fret) | 127,0 | -74,8 | -41,4 | 10,0 | 8% |  |  |
 | 41-05 Compensation fret | 79,2 |  | -2,5 | 76,7 | 97% | 52,4 | \+46,3% |
 | Total | 2 402,3 | -74,8 | -43,9 | 2 282,7 | 95% | 2 224,6 | \+2,6% |
-<!-- /tableau -->
 
-Source : MTES
+- **Source** : MTES
+<!-- /tableau -->
 
 La compensation fret vise à couvrir la différence entre le coût marginal d’utilisation de l’infrastructure ferroviaire et les redevances facturées aux entreprises ferroviaires de fret. La compensation fret découle de la tarification soumise à l’avis conforme de l’ARAFER et des trafics. Le montant versé en 2018 résulte du versement de la compensation prévue au titre de l’année 2018 (64,4 M€) complétée de 12,3 M€ au titre de 201733.
 
@@ -1037,18 +1005,16 @@ La compensation fret vise à couvrir la différence entre le coût marginal d’
 
 Le concours fret, versé par l’État à SNCF Réseau pour la première fois depuis 2012, est une contribution à la couverture de la quote-part des coûts fixes de l’établissement imputable au fret. Il ne s’agit pas d’un dispositif obligatoire et il sert traditionnellement de variable d’ajustement dans le cadre des contraintes budgétaires.
 
-###### Tableau n° 16 : Compensation fret, concours fret, évolution 2010- 2018, en M€
-
 <!-- tableau id=p049-t292 pages=49 -->
-Tableau n° 16 : Compensation fret, concours fret, évolution 2010- 2018, en M€
+- **Titre** : Tableau n° 16 : Compensation fret, concours fret, évolution 2010- 2018, en M€
 
 |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Concours fret | 515 | 353 | 63 | 0 | 0 | 0 | 0 | 0 | 10 |
 | Compensation fret | 230 | 224 | 257 | 137 | 136 | 37 | 90 | 62 | 77 |
-<!-- /tableau -->
 
-Source : MTES
+- **Source** : MTES
+<!-- /tableau -->
 
 ###### 2.1.3.2 Un transfert de dividendes pour soutenir la régénération ferroviaire
 
@@ -1100,10 +1066,8 @@ L’examen de l’évolution des dépenses tous titres confondus confirme la hau
 <!-- p. 53 -->
 <!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 53 -->
 
-###### Tableau n° 17 : Dépenses en faveur de la route, hors développement routier, tous titres confondus (en M€)
-
 <!-- tableau id=p053-t216 pages=53 -->
-Tableau n° 17 : Dépenses en faveur de la route, hors développement routier, tous titres confondus (en M€)
+- **Titre** : Tableau n° 17 : Dépenses en faveur de la route, hors développement routier, tous titres confondus (en M€)
 
 | titre | 2017 › 0203-12-xx (ensemble des dépenses pour l’entretien et la régénération du RRN) › AE | 2017 › 0203-12-xx (ensemble des dépenses pour l’entretien et la régénération du RRN) › CP | 2018 › 203-04-01 (entretien routier) et 203-04-02 (régénération routière) – évolution 2017-2018 entre parenthèses › AE | 2018 › 203-04-01 (entretien routier) et 203-04-02 (régénération routière) – évolution 2017-2018 entre parenthèses › CP |
 | --- | --- | --- | --- | --- |
@@ -1111,23 +1075,21 @@ Tableau n° 17 : Dépenses en faveur de la route, hors développement routier, t
 | 5 | 450,2 | 443,7 | 488,9 (+38,7) | 508,9 (+65,2) |
 | 6 | 3,5 | 3,5 | 6,7 (+3,2) | 6,7 (+3,2) |
 | total | 694,0 | 679,9 | 812,0 (+118,0) | 814,4 (+134,5) |
-<!-- /tableau -->
 
-Source : Cour des Comptes, d’après restitution Chorus
+- **Source** : Cour des Comptes, d’après restitution Chorus
+<!-- /tableau -->
 
 Les efforts entrepris depuis 2012 ne se traduisent pas encore dans l’indicateur composite de l’état des chaussées du réseau routier national. L’inertie forte – de plusieurs années – de cet indicateur a été signalée dans les NEB précédentes de la mission40.
 
-###### Tableau n° 18 : Indicateur de l’état du réseau routier national (IQRN)
-
 <!-- tableau id=p053-t503 pages=53 -->
-Tableau n° 18 : Indicateur de l’état du réseau routier national (IQRN)
+- **Titre** : Tableau n° 18 : Indicateur de l’état du réseau routier national (IQRN)
 
 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 (P) | 2019 (P) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 16,4 | 16,2 | 16,3 | 16,26 | 16,17 | 16,06 | 15,9 | 15,9 |
-<!-- /tableau -->
 
-Source : Cour des Comptes, PAP 2019 (pour les valeurs à compter de 2016)
+- **Source** : Cour des Comptes, PAP 2019 (pour les valeurs à compter de 2016)
+<!-- /tableau -->
 
 L’absence d’évolution positive de cet indicateur doit interroger à la fois sur le niveau des crédits consacrés (seront-ils désormais suffisants même avec le GPI?) et leur bonne utilisation.
 
@@ -1538,10 +1500,8 @@ En 2018, les financements sur crédits budgétaires en provenance des programmes
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
 
-###### Tableau n° 19 : Évolution des ressources des opérateurs principaux de la mission (périmètre courant)
-
 <!-- tableau id=p078-t218 pages=78 -->
-Tableau n° 19 : Évolution des ressources des opérateurs principaux de la mission (périmètre courant)
+- **Titre** : Tableau n° 19 : Évolution des ressources des opérateurs principaux de la mission (périmètre courant)
 
 | En CP, M€ | LFI 2016 | Exéc. 2016 | LFI 2017 | Exéc. 2017 | LFI 2018 | Exéc. 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1550,9 +1510,9 @@ Tableau n° 19 : Évolution des ressources des opérateurs principaux de la miss
 | Dotations en fonds propres hors PIA | 1,00 | 71,50 | 71,50 | 71,95 | 81,01 | 83,56 |
 | Impôts et taxes affectées | 5 742,20 | 5 869,20 | 6 067,56 | 6 403,50 | 4 822,08 | 5 104,58 |
 | Concours bruts de la mission | 7 175,60 | 7 297,54 | 7 570,24 | 7 782,57 | 6 797,02 | 7 062,83 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données Chorus, ministère, Direction du budget (ITAF, données prévisionnelles connues au stade de l’examen du PLF 2019), Jaune budgétaire « Opérateurs » annexé au PLF 2019 et « Verte » budgétaire de la mission 2018. Quand les données d'exécution 2018 n'étaient pas disponibles, ce sont les données LFI qui ont été prises en compte.
+- **Source** : Cour des comptes, d’après données Chorus, ministère, Direction du budget (ITAF, données prévisionnelles connues au stade de l’examen du PLF 2019), Jaune budgétaire « Opérateurs » annexé au PLF 2019 et « Verte » budgétaire de la mission 2018. Quand les données d'exécution 2018 n'étaient pas disponibles, ce sont les données LFI qui ont été prises en compte.
+<!-- /tableau -->
 
 Les subventions pour charges de service public versées aux opérateurs par la mission s’élèvent à 1 484,92 M€ en exécution. La progression par rapport à 2017 résulte principalement de la « rebudgétisation » du financement de l’ADEME. Vingt-deux opérateurs ne reçoivent aucune subvention pour charges de service public en provenance du budget général : l’Agence de financement des infrastructures de transport de France (AFITF), l’Établissement public de sécurité ferroviaire (EPSF), la Société du Grand Paris (SGP), les six agences de l’eau ainsi que l’Agence française pour la biodiversité, l’Office national de la chasse et de la faune sauvage et les parcs nationaux.
 
@@ -1867,19 +1827,17 @@ S’agissant du Grand Plan d’Investissement, dans le cadre de la LPFP 2018-202
 <!-- p. 97 -->
 <!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 97 -->
 
-###### Tableau n° 20 : Volets du Grand plan d’investissement relevant de la mission EDMD
-
 <!-- tableau id=p097-t216 pages=97 -->
-Tableau n° 20 : Volets du Grand plan d’investissement relevant de la mission EDMD
+- **Titre** : Tableau n° 20 : Volets du Grand plan d’investissement relevant de la mission EDMD
 
 | Investissements | Initiative GPI | Mise en œuvre |
 | --- | --- | --- |
 | 0,7 Md€ | Soutenir la rénovation du réseau routier | Fonds de concours de l’AFITF au programme 203 |
 | › 2,1 Md€ | Accélérer la rénovation du réseau ferré | Augmentation des dépenses d’investissement de SNCF Réseau, financée par l’ensemble des ressources du gestionnaire d’infrastructure, dont le programme 203 |
 | ›› 0,7 Md€ | Développer le fonds chaleur, le fonds qualité de l’air, l’accompagnement des TPE-PME pour optimiser leurs flux matière-énergie-déchets-eau | Augmentation des fonds de l’ADEME, financée par une augmentation de la ressource État, programme 181 |
-<!-- /tableau -->
 
-Source : MTES
+- **Source** : MTES
+<!-- /tableau -->
 
 Ces enveloppes représentent l’effort financier supplémentaire calculé en référence à la LFI 2017 pour contribuer sur la période 2018-2022 aux objectifs fixés par le GPI. Au titre de 2018, l’effort supplémentaire initialement visé pour le réseau routier était de 100 M€, de 240 M€ pour le ferroviaire102 et 164 M€ pour l’ADEME. Des comités de pilotage stratégique des différents volets du GPI, associant des personnalités qualifiées extérieures, ont été mis en place.
 
@@ -2054,10 +2012,8 @@ Février 2015, Rapport public annuel, tome 1 : Les agences de l’eau et la poli
 
 MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 107
 
-#### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
-
 <!-- tableau id=p107-t219 pages=107 -->
-Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
+- **Titre** : Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
 
 | N° 2017 | Recommandation formulée au sein de la note d’exécution budgétaire 2017 | Réponse de l’administration | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- |
@@ -2089,7 +2045,7 @@ effectifs ne soit pas absorbée par une hausse des dépenses unitaires de person
 <!-- p. 111 -->
 
 <!-- tableau id=p111-t177 pages=111 -->
-MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 111
+- **Titre** : MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 111
 
 |  |  | contribuer à éclairer le dialogue de gestion avec les organismes pour la construction de leur budget dans le cadre de la réduction programmée de leurs moyens d'origine budgétaire puis les arbitrages en cours d'exécution. |  |
 | --- | --- | --- | --- |
@@ -2112,7 +2068,7 @@ MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 111
 <!-- p. 113 -->
 
 <!-- tableau id=p113-t177 pages=113 -->
-MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 113
+- **Titre** : MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 113
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -2269,10 +2225,8 @@ Enfin, en 2018 ont été payés 21 M€ AE/CP au titre du remboursement aux coll
 
 ###### Les facteurs d’évolution de la masse salariale entre 2017 et 2018
 
-###### Tableau n° 22 : Décomposition de l'évolution de la masse salariale du programme 217 entre 2017 et 2018
-
 <!-- tableau id=p122-t300 pages=122 -->
-Tableau n° 22 : Décomposition de l'évolution de la masse salariale du programme 217 entre 2017 et 2018
+- **Titre** : Tableau n° 22 : Décomposition de l'évolution de la masse salariale du programme 217 entre 2017 et 2018
 
 | (en M€) | Grands étapes | Commentaires | Prévision 2018 P217 (PAP 2018) | Prévision 2018 P 217 (LFI 2018) | Exécution 2018 P 217 (données ministère) |
 | --- | --- | --- | --- | --- | --- |
@@ -2307,9 +2261,9 @@ Tableau n° 22 : Décomposition de l'évolution de la masse salariale du program
 | › | dont autres |  |  | -3,2 | 0,7 |
 | › 13 | Autres variations |  |  | -1,1 | 5,2 |
 | › 14=1+4+7+ 8+11+12+1 3 | Masse salariale 2016 |  | 1 864,2 | 1 869,2 | 1 894,6 |
-<!-- /tableau -->
 
-Source : Ministère de la transition écologique et solidaire
+- **Source** : Ministère de la transition écologique et solidaire
+<!-- /tableau -->
 
 Les dépenses de personnel 2017 ont fait l’objet de deux principaux retraitements :
 
@@ -2366,17 +2320,15 @@ Le tableau ci-dessous retrace le bilan des options exercées par les ouvriers mi
 <!-- p. 125 -->
 <!-- entete-page: MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES 125 -->
 
-###### Tableau n° 23 : Bilan des options 2015-2019 des ouvriers mis à disposition des collectivités territoriales
-
 <!-- tableau id=p125-t216 pages=125 -->
-Tableau n° 23 : Bilan des options 2015-2019 des ouvriers mis à disposition des collectivités territoriales
+- **Titre** : Tableau n° 23 : Bilan des options 2015-2019 des ouvriers mis à disposition des collectivités territoriales
 
 |  | Total OPA concernés | Options 2015 | Options 2016 | Options 2017 | Options individuelles 2018 | Options individuelles 2019 | Total options 2015-2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’OPA | 4 010 | 1 955 | 755 | 619 | 7 | 12 | 3 348 |
-<!-- /tableau -->
 
-Source : Ministère.
+- **Source** : Ministère.
+<!-- /tableau -->
 
 <!-- p. 126 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
@@ -2401,7 +2353,7 @@ Source : Cour des Comptes, d’après restitution Chorus
 <!-- entete-page: 129 -->
 
 <!-- tableau id=p129-t177 pages=129-130 -->
-MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES
+- **Titre** : MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES
 
 | Programmes | Nom de la dépense fiscale (Données en M€) | Impôt concerné | Année de création | Fiabilité | Fin de l'incidence budgétaire | Fin du fait générateur | 2017 › Evaluation initiale (PAP 2017 Sept. 2016) | 2017 › Evaluation actualisée (PAP 2018 Sept. 2017) | 2017 › Evaluation définitive (PAP 2019 Sept. 2018) | 2018 › Evaluation initiale (PAP 2018 Sept. 2017) | 2018 › Evaluation actualisée (PAP 2019 Sept. 2018)* | Statistiques 2018 › % initiale 2018 - actualisée 2018 | Statistiques 2018 › Ecart initiale 2018 - actualisée 2018 | Statistiques 2018 › % définitive 2017-actualisée 2018 | Statistiques 2018 › Ecart définitive 2017 - actualisée 2018 | Statistiques 2018 › % du total actualisé 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2461,7 +2413,7 @@ MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES
 |  | Sous-total P 217 Dépenses principales |  |  |  |  |  |  |  | 0 | ε | 0 | - | 0 | - | 0 | 0,00% |
 | TOTAL DEPENSES FISCALES PRINCIPALES MISSION EDMD |  |  |  |  |  |  | 3 827 | 3 692 | 3 663 | 4 232 | 4 725 | 11,65% | 493 | 28,99% | 1 062 | 100,00% |
 
-* Sauf pour le CITE, donnée issue du RAP 2018
+- **Note** : * Sauf pour le CITE, donnée issue du RAP 2018
 <!-- /tableau -->
 
 <!-- p. 130 -->
@@ -2474,10 +2426,8 @@ Source : Cour des comptes d’après PAP 2011 à 2019 et RAP 2011 à 2017 de la 
 
 MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES
 
-#### Annexe n° 8 : Évolution des effectifs des opérateurs de la mission
-
 <!-- tableau id=p131-t220 pages=131 -->
-Annexe n° 8 : Évolution des effectifs des opérateurs de la mission
+- **Titre** : Annexe n° 8 : Évolution des effectifs des opérateurs de la mission
 
 | Programmes | Emplois rémunérés par les opérateurs Données en ETP rémunérés par les opérateurs jusqu'en 2014 inclus, en ETPT à/c 2015 | 2008 › Sous plafond | 2008 › Hors plafond | 2008 › TOTAL | 2009 › Sous plafond | 2009 › Hors plafond | 2009 › TOTAL | 2010 › Sous plafond | 2010 › Hors plafond | 2010 › TOTAL | 2011 › Sous plafond | 2011 › Hors plafond | 2011 › TOTAL | 2012 › Sous plafond | 2012 › Hors plafond | 2012 › TOTAL | 2013 › Sous plafond | 2013 › Hors plafond | 2013 › TOTAL | 2014 › Sous plafond | 2014 › Hors plafond | 2014 › TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2558,19 +2508,17 @@ Annexe n° 8 : Évolution des effectifs des opérateurs de la mission
 | ›› 205 | ENSM - Ecole nationale supérieure maritime | 223 | 16 | 239 | 229 | 9 | 238 | 230 | 16 | 246 | 235 | 16 | 251 | 222 | 4 | 226 | -3% | -75% | -8% | -13 | -12 | -25 |
 | › | Affaires maritimes | 223 | 16 | 239 | 229 | 9 | 238 | 230 | 16 | 246 | 235 | 16 | 251 | 222 | 4 | 226 | -3% | -75% | -8% | -13 | -12 | -25 |
 | Total mission EDMD |  | 20 473 | 1 100 | 21 573 | 20 272 | 1 183 | 21 455 | 19 941 | 1 167 | 21 108 | 19 791 | 1 306 | 21 097 | 19 567 | 1 130 | 20 697 | -2% | -3% | -2% | -224 | -176 | -400 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après RAP de la mission EDMD et ministère
+- **Source** : Cour des comptes d’après RAP de la mission EDMD et ministère
+<!-- /tableau -->
 
 <!-- p. 133 -->
 <!-- entete-page: 133 -->
 
 MISSION ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES
 
-#### Annexe n° 9 : Les ressources de l’AFITF de 2014 à 2018
-
 <!-- tableau id=p133-t213 pages=133 -->
-Annexe n° 9 : Les ressources de l’AFITF de 2014 à 2018
+- **Titre** : Annexe n° 9 : Les ressources de l’AFITF de 2014 à 2018
 
 |  | En M€ | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2587,17 +2535,15 @@ Annexe n° 9 : Les ressources de l’AFITF de 2014 à 2018
 | Produits financiers |  | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 | Produits divers ou exceptionnels, remboursements d'avances |  | 0,00 | 1,43 | 0,52 | 0,14 | 35,43 |
 | Total |  | 1 742,80 | 2 355,56 | 2 058,05 | 2 400,22 | 2 231,31 |
-<!-- /tableau -->
 
-Source : MTES
+- **Source** : MTES
+<!-- /tableau -->
 
 <!-- p. 134 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
 
-#### Annexe n° 10 : Présentation des objectifs et des indicateurs de performance de la mission (PLF 2019)
-
 <!-- tableau id=p134-t215 pages=134 -->
-Annexe n° 10 : Présentation des objectifs et des indicateurs de performance de la mission (PLF 2019)
+- **Titre** : Annexe n° 10 : Présentation des objectifs et des indicateurs de performance de la mission (PLF 2019)
 
 | Programme Objectif Indicateur Sous-indicateur | Programme Objectif Indicateur Sous-indicateur | Programme Objectif Indicateur Sous-indicateur | Programme Objectif Indicateur Sous-indicateur |
 | --- | --- | --- | --- |

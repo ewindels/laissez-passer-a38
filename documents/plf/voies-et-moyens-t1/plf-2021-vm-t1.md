@@ -120,7 +120,7 @@ Pour les recettes non fiscales, dont les déterminants sont très variés, des d
 Pour chacune des recettes, le document comprend trois éléments : le retour sur l’exécution 2019, la révision de l’évaluation pour l’année 2020 et les prévisions associées au projet de loi de finances pour 2021.
 
 <!-- tableau id=p008-t441 pages=8 -->
-Les prévisions de recettes de l’État pour 2020 et 2021 s’établissent comme suit dans le présent PLF.
+- **Titre** : Les prévisions de recettes de l’État pour 2020 et 2021 s’établissent comme suit dans le présent PLF.
 
 | En Md€ | Exécution 2019 | LFI 2020 | LFR III 2020 | Révisé 2020 | Écart révisé 2020 / LFR III 2020 | PLF 2021 | Écart 2021 / révisé 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -135,7 +135,7 @@ Les prévisions de recettes de l’État pour 2020 et 2021 s’établissent comm
 <!-- /tableau -->
 
 <!-- tableau id=p008-t680 pages=8 -->
-Pour rappel sont présentées ci-dessous les hypothèses macroéconomiques sous-jacentes aux prévisions de recettes fiscales nettes (RFN), ainsi que l’évolution spontanée et l’élasticité de ces recettes :
+- **Titre** : Pour rappel sont présentées ci-dessous les hypothèses macroéconomiques sous-jacentes aux prévisions de recettes fiscales nettes (RFN), ainsi que l’évolution spontanée et l’élasticité de ces recettes :
 
 |  | PIB en valeur | PIB en volume | IPC hors tabac* | Évolution spontanée des RFN (2) | Élasticité des RFN (2)/(1) |
 | --- | --- | --- | --- | --- | --- |
@@ -252,7 +252,9 @@ En 2021, ces mesures concernent notamment :
 
 ## TABLEAU RÉCAPITULATIF DES MESURES DE PÉRIMÈTRE ET DE TRANSFERT
 
-<!-- tableau id=p012-t212 pages=12 unite="(en millions d'euros)" -->
+<!-- tableau id=p012-t212 pages=12 -->
+- **Unité** : (en millions d'euros)
+
 |  | Mesure de périmètre | Mesure Collectivités territoriales | de transfert Sécurité sociale | Autres | Total |
 | --- | --- | --- | --- | --- | --- |
 | Recettes fiscales | 353 | -27 520 | -271 | 6 715 | -20 723 |
@@ -290,7 +292,9 @@ En 2021, ces mesures concernent notamment :
 
 ## TABLEAU RÉCAPITULATIF DES MESURES NOUVELLES AU PRÉSENT PLF
 
-<!-- tableau id=p013-t212 pages=13 unite="(en milliers d'euros)" -->
+<!-- tableau id=p013-t212 pages=13 -->
+- **Unité** : (en milliers d'euros)
+
 | Mesures nouvelles du présent PLF |  |
 | --- | --- |
 | Recettes fiscales | 1 276 243 |
@@ -342,7 +346,9 @@ En 2021, ces mesures concernent notamment :
 
 ## ÉVOLUTION DES RECETTES DU BUDGET GÉNÉRAL
 
-<!-- tableau id=p014-t198 pages=14 unite="(en millions d'euros)" -->
+<!-- tableau id=p014-t198 pages=14 -->
+- **Unité** : (en millions d'euros)
+
 | Désignation des recettes | Exécution 2019 | Évaluation initiale pour 2020 LFI LFI+LFR | Évaluation révisée pour 2020 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2021 Mesures nouvelles du présent PLF | 2020 et Mesures de périmètre et de transfert | Évaluation proposée pour 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A Recettes fiscales |  | 433 832 |  |  |  |  |  |  |
@@ -428,7 +434,9 @@ La ligne B6 correspond au programme 201.
 
 ## IMPÔT NET SUR LE REVENU
 
-<!-- tableau id=p016-t201 pages=16 unite="(en milliers d'euros)" -->
+<!-- tableau id=p016-t201 pages=16 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2019 | Évaluation initiale pour 2020 LFI LFI+LFR | Évaluation révisée pour 2020 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2021 Mesures nouvelles du présent PLF | 2020 et Mesures de périmètre et de transfert | Évaluation proposée pour 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôt net sur le revenu * | 71 743 305 | 75 499 000 | 72 654 603 | 1 411 059 | 899 664 | -29 000 |  | 74 936 326 |
@@ -438,7 +446,7 @@ La ligne B6 correspond au programme 201.
 | Remboursements de prime pour l’emploi | 193 |  |  |  |  |  |  |  |
 | Autres remboursements et dégrèvements d’impôt sur le revenu | 16 210 421 | 19 051 000 | 22 588 046 | -3 688 046 | 282 000 |  |  | 18 900 000 |
 
-* LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
+- **Note** : * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->
 
 ##### Encadré méthodologique
@@ -475,7 +483,7 @@ L’assiette imposable est considérée au niveau du foyer fiscal et résulte de
 <!-- entete-page: PLF 2021 IMPÔT NET SUR LE REVENU Recettes fiscales Voies et Moyens I 17 -->
 
 <!-- tableau id=p017-t167 pages=17 -->
-Le barème proposé dans le cadre du présent PLF est le suivant (par rapport à 2020, les seuils des tranches sont revalorisés avec l’inflation) :
+- **Titre** : Le barème proposé dans le cadre du présent PLF est le suivant (par rapport à 2020, les seuils des tranches sont revalorisés avec l’inflation) :
 
 | Revenu imposable par part | Taux |
 | --- | --- |
@@ -607,7 +615,9 @@ L’évolution spontanée de l’impôt est évaluée à +2,3 % (après -0,5 %
 | Impôt net sur le revenu | 71,7 | 72,7 | 74,9 |
 <!-- /tableau -->
 
-<!-- tableau id=p020-t574 pages=20-22 unite="(en milliers d'euros)" -->
+<!-- tableau id=p020-t574 pages=20-22 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | -2 276 987 |
@@ -701,7 +711,9 @@ L’évolution spontanée de l’impôt est évaluée à +2,3 % (après -0,5 %
 
 ## AUTRES IMPÔTS DIRECTS PERÇUS PAR VOIE D'ÉMISSION DE RÔLES
 
-<!-- tableau id=p023-t215 pages=23 unite="(en milliers d'euros)" -->
+<!-- tableau id=p023-t215 pages=23 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2019 | Évaluation initiale pour 2020 LFI LFI+LFR | Évaluation révisée pour 2020 | Écarts entre Effet de l'évolution spontanée | les évaluations pour Mesures antérieures au présent PLF | pour 2020 2021 Mesures nouvelles du présent PLF | et proposées Mesures de périmètre et de transfert | Évaluation proposée pour 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres impôts directs perçus par voie d'émission de rôles * | 3 201 308 | 3 381 000 | 3 245 000 | 125 000 | -226 000 |  | -200 000 | 2 944 000 |
@@ -709,7 +721,7 @@ L’évolution spontanée de l’impôt est évaluée à +2,3 % (après -0,5 %
 | › 1201 Autres impôts directs perçus par voie d'émission de rôles | 3 201 308 | 3 381 000 | 3 245 000 | 125 000 | -226 000 |  | -200 000 | 2 944 000 |
 | + |  | 2 878 052 |  |  |  |  |  |  |
 
-* LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
+- **Note** : * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->
 
 Les autres impôts directs perçus par voie d’émission de rôles comprennent les frais de dégrèvement des impôts directs locaux et les majorations et frais de poursuite. Ces derniers sont très volatils et difficiles à prévoir.
@@ -728,7 +740,9 @@ La prévision retenue en LFI s’élevait à 3 381 M€ et à 2 878 M€ en LF
 
 La prévision s’établit à 2 944 M€ en 2021, soit une baisse de – 301 M€ par rapport à la prévision pour 2020. Cette prévision tient compte de la réforme de la taxe d’habitation réduisant les émissions suite à l’exonération de 80% des foyers et de la baisse des impôts de production (réduisant les émissions de taxe foncière et de contribution foncière des entreprises).
 
-<!-- tableau id=p023-t695 pages=23 unite="(en milliers d'euros)" -->
+<!-- tableau id=p023-t695 pages=23 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 125 000 |
@@ -745,7 +759,9 @@ La prévision s’établit à 2 944 M€ en 2021, soit une baisse de – 301 M�
 
 ## IMPÔT NET SUR LES SOCIÉTÉS
 
-<!-- tableau id=p024-t201 pages=24 unite="(en milliers d'euros)" -->
+<!-- tableau id=p024-t201 pages=24 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2019 | Évaluation initiale pour 2020 LFI LFI+LFR | Évaluation révisée pour 2020 | Écarts entre Effet de l'évolution spontanée | les évaluations pour Mesures antérieures au présent PLF | pour 2020 et 2021 Mesures nouvelles du présent PLF | proposées Mesures de périmètre et de transfert | Évaluation proposée pour 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôt net sur les sociétés * | 33 465 562 | 48 179 902 | 29 927 203 | 11 404 670 | -4 936 808 | 1 395 000 |  | 37 790 065 |
@@ -754,7 +770,7 @@ La prévision s’établit à 2 944 M€ en 2021, soit une baisse de – 301 M�
 | + |  | 45 734 875 |  |  |  |  |  |  |
 | Remboursements et dégrèvements Impôt sur les sociétés | 35 581 222 | 26 250 867 | 29 665 811 | 805 205 | 17 000 |  |  | 30 488 017 |
 
-* LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
+- **Note** : * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->
 
 ##### Encadré méthodologique
@@ -857,7 +873,9 @@ En 2020, les recettes d’impôt sur les sociétés seraient supérieures de 14,
 
 En 2021, les recettes d’impôt sur les sociétés augmenteraient de 7,9 Md€ par rapport à 2020. Le bénéfice fiscal augmenterait de +31,5 % mais ce rebond ne se matérialiserait dans le produit de l’impôt que progressivement, dans les acomptes de fin d’année puis dans le solde perçu en 2022. Il est à noter que la prévision du cinquième acompte est rendue particulièrement difficile dans un contexte d’évolutions très marquées du bénéfice fiscal, aussi bien en 2020 qu’en 2021.
 
-<!-- tableau id=p027-t375 pages=27-30 unite="(en milliers d'euros)" -->
+<!-- tableau id=p027-t375 pages=27-30 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 12 209 876 |
@@ -964,7 +982,9 @@ En 2021, les recettes d’impôt sur les sociétés augmenteraient de 7,9 Md€ 
 
 ## CONTRIBUTION SOCIALE NETTE SUR LES BÉNÉFICES DES SOCIÉTÉS
 
-<!-- tableau id=p031-t215 pages=31 unite="(en milliers d'euros)" -->
+<!-- tableau id=p031-t215 pages=31 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2019 | Évaluation initiale pour 2020 LFI LFI+LFR | Évaluation révisée pour 2020 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2021 Mesures nouvelles du présent PLF | 2020 et Mesures de périmètre et de transfert | Évaluation proposée pour 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Contribution sociale nette sur les bénéfices des sociétés * | 1 240 060 | 1 224 000 | 1 412 734 | -263 999 |  |  |  | 1 148 735 |
@@ -973,7 +993,7 @@ En 2021, les recettes d’impôt sur les sociétés augmenteraient de 7,9 Md€ 
 | + |  | 1 518 733 |  |  |  |  |  |  |
 | Remboursements et dégrèvements contribution sociale sur les bénéfices des sociétés | 216 462 | 221 000 | 195 466 | 16 224 |  |  |  | 211 689 |
 
-* LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
+- **Note** : * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->
 
 #### RETOUR SUR 2019
@@ -988,7 +1008,9 @@ La prévision de la loi de finances initiale s’établit à 1 445 M€ en 202
 
 La prévision s’établit à 1 360 M€ en 2021, en baisse par rapport à la prévision révisée pour 2020. Cette diminution s’explique par le fait que l’assiette est décalée d’un an. Le calcul du montant est basé sur l’impôt sur les sociétés de l’année N-1, soit l’IS 2020.
 
-<!-- tableau id=p031-t628 pages=31 unite="(en milliers d'euros)" -->
+<!-- tableau id=p031-t628 pages=31 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | -247 775 |
@@ -1001,7 +1023,9 @@ La prévision s’établit à 1 360 M€ en 2021, en baisse par rapport à la pr
 
 ## CONTRIBUTION DE LA CAISSE DES DÉPÔTS ET CONSIGNATIONS REPRÉSENTATIVE DE L'IMPÔT SUR LES SOCIÉTÉS
 
-<!-- tableau id=p032-t215 pages=32 unite="(en milliers d'euros)" -->
+<!-- tableau id=p032-t215 pages=32 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2019 | Évaluation initiale pour 2020 | Évaluation révisée pour 2020 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2021 Mesures nouvelles du présent PLF | 2020 et Mesures de périmètre et de transfert | Évaluation proposée pour 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Contribution de la Caisse des dépôts et consignations représentative de l'impôt sur les sociétés |  |  |  |  |  |  | 60 300 | 60 300 |
@@ -1020,8 +1044,9 @@ La loi de finances initiale pour 2020 prévoyait un montant de 449 M€. En LFR 
 
 #### ÉVALUATION PROPOSÉE POUR 2021
 
-<!-- tableau id=p032-t736 pages=32 unite="(en milliers d'euros)" -->
-Le  PLF pour 2021 prévoit un rendement de 60,3 M€ pour l’année 2021 pour prendre en compte le rebond du résultat de la CDC en cours d’année 2021, conséquence de la dégradation du résultat 2020.
+<!-- tableau id=p032-t736 pages=32 -->
+- **Titre** : Le  PLF pour 2021 prévoit un rendement de 60,3 M€ pour l’année 2021 pour prendre en compte le rebond du résultat de la CDC en cours d’année 2021, conséquence de la dégradation du résultat 2020.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1034,7 +1059,9 @@ Le  PLF pour 2021 prévoit un rendement de 60,3 M€ pour l’année 2021 pour 
 
 ## AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES
 
-<!-- tableau id=p033-t201 pages=33 unite="(en milliers d'euros)" -->
+<!-- tableau id=p033-t201 pages=33 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2019 | Évaluation initiale pour 2020 LFI LFI+LFR | Évaluation révisée pour 2020 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2021 Mesures nouvelles du présent PLF | 2020 et Mesures de périmètre et de transfert | Évaluation proposée pour 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres impôts directs et taxes assimilées * | 20 104 264 | 20 361 246 | 18 369 170 | 859 889 | -122 000 | -30 257 | 5 910 000 | 24 986 801 |
@@ -1079,7 +1106,7 @@ Le  PLF pour 2021 prévoit un rendement de 60,3 M€ pour l’année 2021 pour 
 | › 1499 Recettes diverses | 798 183 | 826 246 | 705 784 | 157 798 | 4 000 | -30 257 | 293 000 | 1 130 324 |
 | + |  | 694 058 |  |  |  |  |  |  |
 
-* LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
+- **Note** : * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->
 
 <!-- p. 34 -->
@@ -1097,8 +1124,9 @@ En 2020, la prévision s’élève à 897 M€, en moins-value de 41 M€ par ra
 
 #### L’ÉVALUATION PROPOSÉE POUR 2021
 
-<!-- tableau id=p034-t366 pages=34 unite="(en milliers d'euros)" -->
-La prévision s’établit à 996 M€ en 2021, en hausse de 99 M€ par rapport à la prévision pour 2020, en cohérence avec le rebond de l’économie en 2021.
+<!-- tableau id=p034-t366 pages=34 -->
+- **Titre** : La prévision s’établit à 996 M€ en 2021, en hausse de 99 M€ par rapport à la prévision pour 2020, en cohérence avec le rebond de l’économie en 2021.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1117,8 +1145,9 @@ La prévision s’établit à 3 500 M€ en 2020, en moins-value de 710 M€ pa
 
 #### L’ÉVALUATION PROPOSÉE POUR 2021
 
-<!-- tableau id=p034-t701 pages=34 unite="(en milliers d'euros)" -->
-La prévision s’établit à 3 986 M€ en 2021, en hausse de 486 M€ par rapport à la prévision pour 2020, en cohérence avec le rebond de la croissance en 2021.
+<!-- tableau id=p034-t701 pages=34 -->
+- **Titre** : La prévision s’établit à 3 986 M€ en 2021, en hausse de 486 M€ par rapport à la prévision pour 2020, en cohérence avec le rebond de la croissance en 2021.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1173,7 +1202,9 @@ La prévision s’établit à 2 031 M€ en 2020, en moins-value de 126 M€ pa
 
 La prévision s’établit à 2 146 M€ en 2021, en hausse de 115 M€ par rapport à la prévision pour 2020. Cette évolution est cohérente avec l’hypothèse d’une bonne tenue des prix de l’immobilier en 2020 (+3%) malgré la crise sanitaire. En effet, l’assiette de l’IFI réglée en 2021 correspond au patrimoine immobilier détenu au 31 décembre 2020.
 
-<!-- tableau id=p036-t306 pages=36 unite="(en milliers d'euros)" -->
+<!-- tableau id=p036-t306 pages=36 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 115 000 |
@@ -1251,8 +1282,9 @@ La prévision s’établit à 101 M€ en 2020, en hausse de 6 M€ par rapport 
 
 #### L’ÉVALUATION PROPOSÉE POUR 2021
 
-<!-- tableau id=p038-t251 pages=38 unite="(en milliers d'euros)" -->
-La prévision s’établit à 39 M€ en 2021, soit un niveau cohérent avec celui de l’exécution 2019.
+<!-- tableau id=p038-t251 pages=38 -->
+- **Titre** : La prévision s’établit à 39 M€ en 2021, soit un niveau cohérent avec celui de l’exécution 2019.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1271,8 +1303,9 @@ La prévision s’établit à 90 M€ en 2020, en baisse de 25 M€ par rapport 
 
 #### L’ÉVALUATION PROPOSÉE POUR 2021
 
-<!-- tableau id=p038-t580 pages=38 unite="(en milliers d'euros)" -->
-La prévision s’établit à 97 M€ en 2021, en cohérence avec l’évolution prévisionnelle du cours de l’or et de l’économie dans son ensemble.
+<!-- tableau id=p038-t580 pages=38 -->
+- **Titre** : La prévision s’établit à 97 M€ en 2021, en cohérence avec l’évolution prévisionnelle du cours de l’or et de l’économie dans son ensemble.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1298,8 +1331,9 @@ La prévision s’établit à 194 M€ en 2020, en légère baisse par rapport �
 
 #### L’ÉVALUATION PROPOSÉE POUR 2021
 
-<!-- tableau id=p039-t313 pages=39 unite="(en milliers d'euros)" -->
-La prévision s’établit à 210 M€ en 2021, en hausse de 16 M€ par rapport à la prévision pour 2020. Cette hausse est cohérente avec l’évolution du PIB en 2021.
+<!-- tableau id=p039-t313 pages=39 -->
+- **Titre** : La prévision s’établit à 210 M€ en 2021, en hausse de 16 M€ par rapport à la prévision pour 2020. Cette hausse est cohérente avec l’évolution du PIB en 2021.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1341,7 +1375,9 @@ La prévision est néanmoins plus faible que celle prévue en LFI 2020 (10 493�
 
 La prévision s’établit à 10 203 M€ en 2021, soit un niveau inférieur à celui de l’exercice 2019 (10 644 M€). Il est fait l’hypothèse que les revenus du patrimoine et de placement n’auront pas retrouvé en 2021 le niveau qui était le leur en 2019, en cohérence avec le scénario macroéconomique d’ensemble. En particulier, une fraction de l’assiette imposée en 2021 portera sur des revenus 2020 (revenus du patrimoine imposés au barème de l’impôt sur le revenu).
 
-<!-- tableau id=p040-t384 pages=40 unite="(en milliers d'euros)" -->
+<!-- tableau id=p040-t384 pages=40 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 74 531 |
@@ -1379,7 +1415,9 @@ La prévision s’établit à 358 M€ en 2021, en baisse de 47 M€ par rapport
 
 À la suite de la suppression progressive de la taxe d'habitation sur les résidences principales conduite dans le cadre de la loi de finances initiale pour 2020, les recettes de taxe d'habitation sur les résidences principales sont affectées temporairement, en 2021 et 2022, au budget général.
 
-<!-- tableau id=p041-t256 pages=41 unite="(en milliers d'euros)" -->
+<!-- tableau id=p041-t256 pages=41 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Mesures nouvelles, de périmètre ou de transfert | 5 617 000 |
@@ -1442,7 +1480,9 @@ La prévision s’établit à 1 129 M€ en 2021, en hausse de 424 M€ par rapp
 | 1499-Recettes diverses | 798 | 706 | 1043 |
 <!-- /tableau -->
 
-<!-- tableau id=p042-t516 pages=42 unite="(en milliers d'euros)" -->
+<!-- tableau id=p042-t516 pages=42 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 157 798 |
@@ -1467,7 +1507,9 @@ La prévision s’établit à 1 129 M€ en 2021, en hausse de 424 M€ par rapp
 
 ## TAXE INTÉRIEURE DE CONSOMMATION SUR LES PRODUITS ÉNERGÉTIQUES
 
-<!-- tableau id=p043-t215 pages=43 unite="(en milliers d'euros)" -->
+<!-- tableau id=p043-t215 pages=43 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2019 | Évaluation initiale pour 2020 LFI LFI+LFR | Évaluation révisée pour 2020 | Écarts entre Effet de l'évolution spontanée | les évaluations pour Mesures antérieures au présent PLF | pour 2020 2021 Mesures nouvelles du présent PLF | et proposées Mesures de périmètre et de transfert | Évaluation proposée pour 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taxe intérieure de consommation sur les produits énergétiques * | 11 336 494 | 12 532 255 | 7 775 016 | 1 851 567 | 2 091 333 |  | 6 578 000 | 18 295 916 |
@@ -1476,7 +1518,7 @@ La prévision s’établit à 1 129 M€ en 2021, en hausse de 424 M€ par rapp
 | + |  | 12 720 700 |  |  |  |  |  |  |
 | Remboursement et dégrèvement de taxe intérieure sur les produits énergétiques | 2 041 378 | 1 998 000 | 2 426 184 | 125 677 | -433 677 |  |  | 2 118 184 |
 
-* LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
+- **Note** : * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->
 
 ##### Encadré méthodologique
@@ -1559,7 +1601,9 @@ La prévision de TICPE nette revenant à l’État s’établit à 18,3 Md€. A
 | TICPE nette État | 11,4 | 12,5 | 7,8 | 18,3 |
 <!-- /tableau -->
 
-<!-- tableau id=p045-t423 pages=45-46 unite="(en milliers d'euros)" -->
+<!-- tableau id=p045-t423 pages=45-46 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 1 977 244 |
@@ -1608,7 +1652,9 @@ La prévision de TICPE nette revenant à l’État s’établit à 18,3 Md€. A
 
 ## TAXE SUR LA VALEUR AJOUTÉE
 
-<!-- tableau id=p047-t201 pages=47 unite="(en milliers d'euros)" -->
+<!-- tableau id=p047-t201 pages=47 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2019 | Évaluation initiale pour 2020 LFI LFI+LFR | Évaluation révisée pour 2020 | Écarts entre Effet de l'évolution spontanée | les évaluations pour Mesures antérieures au présent PLF | pour 2020 2021 Mesures nouvelles du présent PLF | et proposées Mesures de périmètre et de transfert | Évaluation proposée pour 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taxe sur la valeur ajoutée * | 128 976 633 | 125 991 376 | 111 312 741 | 11 032 529 | -182 153 | 2 000 | -33 208 000 | 88 957 118 |
@@ -1617,7 +1663,7 @@ La prévision de TICPE nette revenant à l’État s’établit à 18,3 Md€. A
 | + |  | 163 920 000 |  |  |  |  |  |  |
 | Remboursements et dégrèvements Taxe sur la valeur ajoutée | 59 597 677 | 61 111 459 | 63 764 648 | -4 763 557 |  |  |  | 59 001 091 |
 
-* LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
+- **Note** : * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->
 
 ##### Encadré méthodologique
@@ -1686,8 +1732,9 @@ La prévision de TVA s’établit à 111,3 Md€ en 2020, soit une baisse de 14
 
 La prévision de TVA s’établit à 89,0 Md€, en baisse de 22,4 Md€ par rapport à la prévision pour 2020. Cette prévision repose sur une hypothèse d’évolution spontanée de +9,3 %, en cohérence avec le rebond de l’activité économique. Néanmoins les recettes budgétaires de l’État seraient amoindries du fait de la hausse des transferts aux collectivités locales, au titre des compensations prévues en LFI 2020 de la suppression de la taxe d’habitation (23,2  Md€ à destination des départements, des établissements publics de coopération intercommunale et de la ville de Paris), ainsi que de la compensation de la baisse des impôts de production prévue dans le PLF2021 (9,7  Md€ à destination des régions).
 
-<!-- tableau id=p049-t522 pages=49-50 unite="(en milliers d'euros)" -->
-Enfin, la prévision tient compte de l’impact de l’article du présent projet de loi de finances relatif aux relations entre l’État et la sécurité sociale.
+<!-- tableau id=p049-t522 pages=49-50 -->
+- **Titre** : Enfin, la prévision tient compte de l’impact de l’article du présent projet de loi de finances relatif aux relations entre l’État et la sécurité sociale.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1725,7 +1772,9 @@ Enfin, la prévision tient compte de l’impact de l’article du présent proje
 
 ## ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES
 
-<!-- tableau id=p051-t215 pages=51-52 unite="(en milliers d'euros)" -->
+<!-- tableau id=p051-t215 pages=51-52 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2019 | Évaluation initiale pour 2020 LFI LFI+LFR | Évaluation révisée pour 2020 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2021 Mesures nouvelles du présent PLF | 2020 et Mesures de périmètre et de transfert | Évaluation proposée pour 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enregistrement, timbre, autres contributions et taxes indirectes * | 37 638 251 | 38 030 607 | 35 535 207 | 2 085 155 | -238 000 | -61 500 | 137 000 | 37 457 861 |
@@ -1805,7 +1854,7 @@ Enfin, la prévision tient compte de l’impact de l’article du présent proje
 | 1799 Autres taxes | 519 338 | 774 500 | 440 000 | 98 397 | -91 800 | 3 000 | 137 000 | 586 597 |
 | + |  | 580 500 |  |  |  |  |  |  |
 
-* LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
+- **Note** : * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->
 
 <!-- p. 52 -->
@@ -1836,8 +1885,9 @@ La prévision s’établit à 703 M€ en 2020, en baisse de 29 M€ par rapport
 
 #### L’ÉVALUATION PROPOSÉE POUR 2021
 
-<!-- tableau id=p053-t294 pages=53 unite="(en milliers d'euros)" -->
-La prévision s’établit à 773 M€ en 2021, en hausse de 70 M€ par rapport à 2020, en cohérence avec l’hypothèse de croissance de 2021.
+<!-- tableau id=p053-t294 pages=53 -->
+- **Titre** : La prévision s’établit à 773 M€ en 2021, en hausse de 70 M€ par rapport à 2020, en cohérence avec l’hypothèse de croissance de 2021.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1879,7 +1929,9 @@ La prévision s’établit à 12 287 M€ en 2020, en baisse de 62 M€ par ra
 
 La prévision s’établit à 12 260 M€ en 2021, à un niveau très proche de celui constaté en 2020. Les recettes de droits de successions bénéficient de la bonne tenue du marché immobilier en 2020 et 2021. Cependant, les recettes sont marquées par une absence de rebond en 2021 en raison de la baisse du marché des actions en 2020, qui a un fort impact sur les opérations de succession de l’année suivante.
 
-<!-- tableau id=p054-t486 pages=54 unite="(en milliers d'euros)" -->
+<!-- tableau id=p054-t486 pages=54 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 233 000 |
@@ -1903,8 +1955,9 @@ La prévision s’établit à 732 M€, en hausse de 120 M€ par rapport à la 
 
 #### L’ÉVALUATION PROPOSÉE POUR 2021
 
-<!-- tableau id=p055-t202 pages=55 unite="(en milliers d'euros)" -->
-La prévision s’établit à 784 M€ en 2021, en hausse de 52 M€ par rapport à la prévision pour 2020, en cohérence avec le scénario macroéconomique d’ensemble.
+<!-- tableau id=p055-t202 pages=55 -->
+- **Titre** : La prévision s’établit à 784 M€ en 2021, en hausse de 52 M€ par rapport à la prévision pour 2020, en cohérence avec le scénario macroéconomique d’ensemble.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1923,8 +1976,9 @@ La prévision s’établit à 382 M€ en 2020, en baisse de 68 M€ par rapport
 
 #### L’ÉVALUATION PROPOSÉE POUR 2021
 
-<!-- tableau id=p055-t500 pages=55 unite="(en milliers d'euros)" -->
-La prévision s’établit à 431 M€ en 2021, en hausse de 50 M€ par rapport à la prévision pour 2020, en cohérence avec le scénario macroéconomique d’ensemble.
+<!-- tableau id=p055-t500 pages=55 -->
+- **Titre** : La prévision s’établit à 431 M€ en 2021, en hausse de 50 M€ par rapport à la prévision pour 2020, en cohérence avec le scénario macroéconomique d’ensemble.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -1964,8 +2018,9 @@ La prévision s’établit à 289 M€ en 2020, en hausse de 23 M€ par rapport
 
 #### L’ÉVALUATION PROPOSÉE POUR 2021
 
-<!-- tableau id=p056-t411 pages=56 unite="(en milliers d'euros)" -->
-La prévision s’établit à 292 M€ en 2021, soit un niveau proche de celui prévu en 2020, en cohérence avec l’évolution historique de cette ligne.
+<!-- tableau id=p056-t411 pages=56 -->
+- **Titre** : La prévision s’établit à 292 M€ en 2021, soit un niveau proche de celui prévu en 2020, en cohérence avec l’évolution historique de cette ligne.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2005,8 +2060,9 @@ La prévision s’établit à 290 M€ en 2020, en baisse de 125 M€ par rappor
 
 #### L’ÉVALUATION PROPOSÉE POUR 2021
 
-<!-- tableau id=p057-t329 pages=57 unite="(en milliers d'euros)" -->
-La prévision s’établit à 378 M€ en 2021, en hausse de 88 M€ par rapport à la prévision pour 2020, en cohérence avec le scénario macroéconomique d’ensemble.
+<!-- tableau id=p057-t329 pages=57 -->
+- **Titre** : La prévision s’établit à 378 M€ en 2021, en hausse de 88 M€ par rapport à la prévision pour 2020, en cohérence avec le scénario macroéconomique d’ensemble.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2031,7 +2087,9 @@ La prévision s’établit à 740 M€ en 2020, soit un niveau très proche de c
 
 La prévision s’établit à 933 M€ en 2021, en hausse de 53 M€ par rapport à la prévision pour 2020, en cohérence avec le scénario macroéconomique d’ensemble et avec prise en compte d'une mesure nouvelle de +140 M€ d'instauration d'un malus votée dans le présent PLF.
 
-<!-- tableau id=p057-t771 pages=57 unite="(en milliers d'euros)" -->
+<!-- tableau id=p057-t771 pages=57 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 53 000 |
@@ -2055,7 +2113,7 @@ La prévision s’établit à 9 493 M€ en 2020, soit un niveau identique à ce
 #### L’ÉVALUATION PROPOSÉE POUR 2021
 
 <!-- tableau id=p058-t408 pages=58 -->
-La prévision s’établit à 10 158 M€ en 2021, en hausse de 665 M€ par rapport à la prévision pour 2020, en cohérence avec le scénario macroéconomique d’ensemble.
+- **Titre** : La prévision s’établit à 10 158 M€ en 2021, en hausse de 665 M€ par rapport à la prévision pour 2020, en cohérence avec le scénario macroéconomique d’ensemble.
 
 | en M€ | Exécution 2019 | Prévision 2020 | Prévision 2021 |
 | --- | --- | --- | --- |
@@ -2066,7 +2124,9 @@ La prévision s’établit à 10 158 M€ en 2021, en hausse de 665 M€ par ra
 | Total autres taxes intérieures | 10 324 | 9 493 | 10 158 |
 <!-- /tableau -->
 
-<!-- tableau id=p058-t569 pages=58 unite="(en milliers d'euros)" -->
+<!-- tableau id=p058-t569 pages=58 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 665 200 |
@@ -2112,8 +2172,9 @@ La prévision s’établit à 47 M€ 2020, soit un niveau identique à celui pr
 
 #### L’ÉVALUATION PROPOSÉE POUR 2021
 
-<!-- tableau id=p059-t561 pages=59 unite="(en milliers d'euros)" -->
-La prévision s’établit à 47 M€ 2021, soit un niveau identique à celui prévu en 2020.
+<!-- tableau id=p059-t561 pages=59 -->
+- **Titre** : La prévision s’établit à 47 M€ 2021, soit un niveau identique à celui prévu en 2020.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2135,8 +2196,9 @@ La prévision s’établit à 716 M€ 2020, en baisse de 23 M€ par rapport à
 
 #### L’ÉVALUATION PROPOSÉE POUR 2021
 
-<!-- tableau id=p060-t196 pages=60 unite="(en milliers d'euros)" -->
-La prévision s’établit à 901 M€ en 2021, en hausse de 186 M€ par rapport à la prévision pour 2020, en cohérence avec le scénario macroéconomique d’ensemble.
+<!-- tableau id=p060-t196 pages=60 -->
+- **Titre** : La prévision s’établit à 901 M€ en 2021, en hausse de 186 M€ par rapport à la prévision pour 2020, en cohérence avec le scénario macroéconomique d’ensemble.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2181,7 +2243,9 @@ La prévision s’établit à 165 M€ en 2020, en baisse de 18 M€ par rapport
 
 La prévision est nulle en 2021. En effet, la modification des modalités de paiement de la taxe  entraîne mécaniquement une absence de perception de recettes en 2021, caractérisée par une mesure nouvelle de -180M€ (exonération des véhicules de plus de huit places) votée dans le présent PLF.
 
-<!-- tableau id=p061-t203 pages=61 unite="(en milliers d'euros)" -->
+<!-- tableau id=p061-t203 pages=61 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 15 348 |
@@ -2201,8 +2265,9 @@ La prévision s’établit à 11 M€ en 2020, soit un niveau identique à celui
 
 #### L’ÉVALUATION PROPOSÉE POUR 2021
 
-<!-- tableau id=p061-t494 pages=61 unite="(en milliers d'euros)" -->
-La prévision s’établit à 11 M€ 2021, soit un niveau identique à celui prévu en 2020.
+<!-- tableau id=p061-t494 pages=61 -->
+- **Titre** : La prévision s’établit à 11 M€ 2021, soit un niveau identique à celui prévu en 2020.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2226,8 +2291,9 @@ La prévision s’établit à 10 M€, soit un niveau légèrement inférieur à
 
 #### L’ÉVALUATION PROPOSÉE POUR 2021
 
-<!-- tableau id=p062-t161 pages=62 unite="(en milliers d'euros)" -->
-Cette taxe étant supprimée à compter de 2020, plus aucune recette n’est attendue en 2021.
+<!-- tableau id=p062-t161 pages=62 -->
+- **Titre** : Cette taxe étant supprimée à compter de 2020, plus aucune recette n’est attendue en 2021.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2247,10 +2313,8 @@ Les recettes se sont élevées à 52 M€ en 2019, en ligne avec la prévision d
 
 La prévision s’établit à 51 M€ en 2020, soit un niveau quasiment identique à celui prévu dans le cadre de la LFR III.
 
-#### L’ÉVALUATION PROPOSÉE POUR 2021
-
 <!-- tableau id=p062-t428 pages=62 -->
-L’ÉVALUATION PROPOSÉE POUR 2021
+- **Titre** : L’ÉVALUATION PROPOSÉE POUR 2021
 
 | La prévision s’établit à 52 M€ 2021, soit un niveau quasiment identique à celui prévu en 2020. | (en milliers d'euros) |
 | --- | --- |
@@ -2267,10 +2331,8 @@ Les recettes se sont élevées à 23 M€ en 2019, en ligne avec la prévision d
 
 La prévision s’établit à 21 M€ en 2020, soit un niveau quasiment identique à celui prévu dans le cadre de la LFR III.
 
-#### L’ÉVALUATION PROPOSÉE POUR 2021
-
 <!-- tableau id=p062-t684 pages=62 -->
-L’ÉVALUATION PROPOSÉE POUR 2021
+- **Titre** : L’ÉVALUATION PROPOSÉE POUR 2021
 
 | La prévision s’établit à 23 M€ 2021, soit un niveau quasiment identique à celui prévu en 2020. | (en milliers d'euros) |
 | --- | --- |
@@ -2329,8 +2391,9 @@ La prévision s’établit à 2 471 M€ en 2020, soit un niveau identique à ce
 
 #### L’ÉVALUATION PROPOSÉE POUR 2021
 
-<!-- tableau id=p064-t166 pages=64 unite="(en milliers d'euros)" -->
-La prévision s’établit à 2 561 M€, en hausse de 89 M€ par rapport à 2020, en cohérence avec le scénario macroéconomique d’ensemble.
+<!-- tableau id=p064-t166 pages=64 -->
+- **Titre** : La prévision s’établit à 2 561 M€, en hausse de 89 M€ par rapport à 2020, en cohérence avec le scénario macroéconomique d’ensemble.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2349,8 +2412,9 @@ La prévision s’établit à 599 M€ en 2020, soit un niveau identique à celu
 
 #### L’ÉVALUATION PROPOSÉE POUR 2021
 
-<!-- tableau id=p064-t434 pages=64 unite="(en milliers d'euros)" -->
-La prévision s’établit à 803 M€ en 2021, en hausse de 204 M€ par rapport à la prévision pour 2020, en cohérence avec le scénario macroéconomique d’ensemble.
+<!-- tableau id=p064-t434 pages=64 -->
+- **Titre** : La prévision s’établit à 803 M€ en 2021, en hausse de 204 M€ par rapport à la prévision pour 2020, en cohérence avec le scénario macroéconomique d’ensemble.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2369,8 +2433,9 @@ La prévision s’établit à 303 M€ en 2020, soit un niveau identique à celu
 
 #### L’ÉVALUATION PROPOSÉE POUR 2021
 
-<!-- tableau id=p064-t720 pages=64 unite="(en milliers d'euros)" -->
-La prévision s’établit à 422 M€ en 2021, en hausse de 118 M€ par rapport à la prévision pour 2020, en cohérence avec le scénario macroéconomique d’ensemble.
+<!-- tableau id=p064-t720 pages=64 -->
+- **Titre** : La prévision s’établit à 422 M€ en 2021, en hausse de 118 M€ par rapport à la prévision pour 2020, en cohérence avec le scénario macroéconomique d’ensemble.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2392,8 +2457,9 @@ La prévision s’établit à 519 M€ en 2020, soit un niveau identique à celu
 
 #### L’ÉVALUATION PROPOSÉE POUR 2021
 
-<!-- tableau id=p065-t317 pages=65 unite="(en milliers d'euros)" -->
-La prévision s’établit à 568 M€ en 2021, en hausse de 50 M€ par rapport à la prévision pour 2020, en cohérence avec le scénario macroéconomique d’ensemble.
+<!-- tableau id=p065-t317 pages=65 -->
+- **Titre** : La prévision s’établit à 568 M€ en 2021, en hausse de 50 M€ par rapport à la prévision pour 2020, en cohérence avec le scénario macroéconomique d’ensemble.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2412,8 +2478,9 @@ La prévision s’établit à 92 M€ en 2020, soit un niveau identique à celui
 
 #### L’ÉVALUATION PROPOSÉE POUR 2021
 
-<!-- tableau id=p065-t609 pages=65 unite="(en milliers d'euros)" -->
-La prévision s’établit à 66 M€ en 2021, en baisse de 27 M€ par rapport à 2020, contrecoup du caractère exceptionnel des résultats de l’année 2020.
+<!-- tableau id=p065-t609 pages=65 -->
+- **Titre** : La prévision s’établit à 66 M€ en 2021, en baisse de 27 M€ par rapport à 2020, contrecoup du caractère exceptionnel des résultats de l’année 2020.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2437,8 +2504,9 @@ La prévision s’établit à 1 217 M€ en 2020, en hausse de 87 M€ par rapp
 
 #### L’ÉVALUATION PROPOSÉE POUR 2021
 
-<!-- tableau id=p066-t387 pages=66 unite="(en milliers d'euros)" -->
-La prévision s’établit à 1 044 M€ en 2021, en baisse de 173 M€ par rapport à 2020, contrecoup du caractère exceptionnel des résultats de l’année 2020.
+<!-- tableau id=p066-t387 pages=66 -->
+- **Titre** : La prévision s’établit à 1 044 M€ en 2021, en baisse de 173 M€ par rapport à 2020, contrecoup du caractère exceptionnel des résultats de l’année 2020.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2464,7 +2532,9 @@ La prévision s’établit à 440 M€ en 2020, en baisse de 141 M€ par rappor
 
 La prévision s’établit à 587 M€ en 2021, en hausse de 147 M€ par rapport à la prévision de la LFR III. Cette prévision intègre la rebudgétisation des recettes du fonds Barnier, prévue dans le présent projet de loi de finances.
 
-<!-- tableau id=p067-t265 pages=67 unite="(en milliers d'euros)" -->
+<!-- tableau id=p067-t265 pages=67 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 98 397 |
@@ -2493,7 +2563,9 @@ La prévision s’établit à 587 M€ en 2021, en hausse de 147 M€ par rappor
 
 ## RÉCAPITULATION DES REMBOURSEMENTS ET DÉGRÈVEMENTS
 
-<!-- tableau id=p070-t201 pages=70-71 unite="(en milliers d'euros)" -->
+<!-- tableau id=p070-t201 pages=70-71 -->
+- **Unité** : (en milliers d'euros)
+
 | Répartition des remboursements et dégrèvements | Exécution 2019 | Évaluation initiale pour 2020 LFI LFI+LFR | Évaluation révisée pour 2020 | Écarts entre Effet de l'évolution spontanée | les évaluations pour Mesures antérieures au présent PLF | pour 2020 2021 Mesures nouvelles du présent PLF | et proposées Mesures de périmètre et de transfert | Évaluation proposée pour 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Remboursements et |  | 117 668 325 |  |  |  |  |  |  |
@@ -2608,8 +2680,9 @@ Les remboursements et dégrèvements liés à la gestion des produits de l’Ét
 
 ### Remboursements et restitutions liés à la mécanique de l'impôt
 
-<!-- tableau id=p073-t666 pages=73 unite="(en milliers d'euros)" -->
-Impôts sur les sociétés (200-11-01)
+<!-- tableau id=p073-t666 pages=73 -->
+- **Titre** : Impôts sur les sociétés (200-11-01)
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2629,7 +2702,7 @@ Impôts sur les sociétés (200-11-01)
 ### Remboursements et dégrèvements liées à des politiques publiques
 
 <!-- tableau id=p074-t146 pages=74 -->
-Prime pour l'emploi (200-12-01)
+- **Titre** : Prime pour l'emploi (200-12-01)
 
 | (en milliers d'euros) Impôt sur le revenu (200-12-02) (en milliers d'euros) | (en milliers d'euros) Impôt sur le revenu (200-12-02) (en milliers d'euros) | (en milliers d'euros) Impôt sur le revenu (200-12-02) (en milliers d'euros) |
 | --- | --- | --- |
@@ -2673,7 +2746,7 @@ Prime pour l'emploi (200-12-01)
 <!-- /tableau -->
 
 <!-- tableau id=p075-t247 pages=75 -->
-(en milliers d'euros)
+- **Titre** : (en milliers d'euros)
 
 | Remboursements et dégrèvements liés à la gestion des produits de l'État Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues (200-13-01) (en milliers d'euros) | Remboursements et dégrèvements liés à la gestion des produits de l'État Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues (200-13-01) (en milliers d'euros) |
 | --- | --- |
@@ -2739,8 +2812,9 @@ Les remboursements et dégrèvements d’impôts locaux sont estimés pour 2021 
 
 ### Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle
 
-<!-- tableau id=p077-t176 pages=77 unite="(en milliers d'euros)" -->
-Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle (201-01-01)
+<!-- tableau id=p077-t176 pages=77 -->
+- **Titre** : Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle (201-01-01)
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2757,8 +2831,9 @@ Taxes foncières (201-02-01)
 
 ### Taxe d'habitation
 
-<!-- tableau id=p077-t364 pages=77 unite="(en milliers d'euros)" -->
-Taxe d'habitation (201-03-01)
+<!-- tableau id=p077-t364 pages=77 -->
+- **Titre** : Taxe d'habitation (201-03-01)
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -2783,7 +2858,9 @@ Admission en non valeur d'impôts locaux (201-04-01)
 
 ##### TABLEAU RÉCAPITULATIF
 
-<!-- tableau id=p080-t191 pages=80 unite="(en milliers d'euros)" -->
+<!-- tableau id=p080-t191 pages=80 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2019 | Évaluation initiale pour 2020 LFI LFI+LFR | Évaluation révisée pour 2020 | Écarts entre Effet de l'évolution spontanée | les évaluations pour Mesures antérieures au présent PLF | pour 2020 et 2021 Mesures nouvelles du présent PLF | proposées Mesures de périmètre et de transfert | Évaluation proposée pour 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 Dividendes et recettes assimilées |  | 5 655 770 |  |  |  |  |  |  |
@@ -2943,7 +3020,9 @@ Cette évolution s’explique par :
 
 ## DIVIDENDES ET RECETTES ASSIMILÉES
 
-<!-- tableau id=p083-t201 pages=83 unite="(en milliers d'euros)" -->
+<!-- tableau id=p083-t201 pages=83 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2019 | Évaluation initiale pour 2020 LFI LFI+LFR | Évaluation révisée pour 2020 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2021 Mesures nouvelles du présent PLF | 2020 et Mesures de périmètre et de transfert | Évaluation proposée pour 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dividendes et recettes assimilées * | 5 675 931 | 5 655 770 | 4 464 994 | 323 427 |  |  |  | 4 788 421 |
@@ -2956,7 +3035,7 @@ Cette évolution s’explique par :
 | › 2199 Autres dividendes et recettes assimilées | 17 328 | 32 270 | 113 200 | -83 800 |  |  |  | 29 400 |
 | + |  | 17 270 |  |  |  |  |  |  |
 
-* LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
+- **Note** : * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->
 
 ### Produits des participations de l'État dans des entreprises financières (ligne 2110)
@@ -2992,8 +3071,9 @@ Par rapport à la LFR III, une révision de la clé de répartition du résultat
 
 En 2021, la prévision de la ligne s’établit à 2 965 M€, en baisse de 1 094 M€ par rapport à la prévision 2020. L’incertitude sur les marchés financiers et l'impact de la crise sur les résultats 2020 conduisent à une prévision prudente s’agissant du dividende qui sera versé par la Banque de France (2 600 M€).
 
-<!-- tableau id=p084-t291 pages=84 unite="(en milliers d'euros)" -->
-S’agissant de la CDC, un versement d’environ 0,4 Md€ est anticipé .
+<!-- tableau id=p084-t291 pages=84 -->
+- **Titre** : S’agissant de la CDC, un versement d’environ 0,4 Md€ est anticipé .
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3020,7 +3100,9 @@ Le PLF pour 2021 prévoit 292 M€ de recettes sur cette ligne, soit un niveau t
 
 Le PLF pour 2021 prévoit 1794 M€ de recettes sur cette ligne, anticipant une reprise de l’activité économique qui générera la reprise des versements de dividendes.
 
-<!-- tableau id=p084-t677 pages=84 unite="(en milliers d'euros)" -->
+<!-- tableau id=p084-t677 pages=84 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 1 501 617 |
@@ -3058,7 +3140,9 @@ Le PLF pour 2021 prévoit 29 M€.
 
 ## PRODUITS DU DOMAINE DE L'ÉTAT
 
-<!-- tableau id=p086-t201 pages=86 unite="(en milliers d'euros)" -->
+<!-- tableau id=p086-t201 pages=86 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2019 | Évaluation initiale pour 2020 LFI LFI+LFR | Évaluation révisée pour 2020 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2021 Mesures nouvelles du présent PLF | 2020 et Mesures de périmètre et de transfert | Évaluation proposée pour 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Produits du domaine de l'État * | 792 711 | 1 389 000 | 1 374 950 | -60 059 |  |  |  | 1 314 891 |
@@ -3078,7 +3162,7 @@ Le PLF pour 2021 prévoit 29 M€.
 | › 2299 Autres revenus du Domaine | 1 404 | 6 000 | 2 000 | -1 000 |  |  |  | 1 000 |
 | + |  | 2 000 |  |  |  |  |  |  |
 
-* LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
+- **Note** : * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->
 
 ### Revenus du domaine public non militaire (ligne 2201)
@@ -3153,7 +3237,9 @@ Le PLF pour 2021 prévoit un montant de 251 M€, au regard des encaissements co
 
 Le PLF pour 2021 prévoit un montant de 272 M€ pour tenir compte du niveau des encaissements constatés sur les derniers exercices.
 
-<!-- tableau id=p088-t284 pages=88 unite="(en milliers d'euros)" -->
+<!-- tableau id=p088-t284 pages=88 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 20 941 |
@@ -3221,7 +3307,9 @@ Le PLF pour 2021 maintient la prévision de 380 M€, le versement en question a
 
 Le PLF pour 2021 prévoit un montant de 300 M€. Ce montant correspond aux estimations de recettes liées à diverses cessions d’actifs.
 
-<!-- tableau id=p090-t198 pages=90 unite="(en milliers d'euros)" -->
+<!-- tableau id=p090-t198 pages=90 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | -80 000 |
@@ -3256,7 +3344,9 @@ Le PLF pour 2021 prévoit un rendement de 1 M€.
 
 ## PRODUITS DE LA VENTE DE BIENS ET SERVICES
 
-<!-- tableau id=p091-t201 pages=91 unite="(en milliers d'euros)" -->
+<!-- tableau id=p091-t201 pages=91 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2019 | Évaluation initiale pour 2020 LFI LFI+LFR | Évaluation révisée pour 2020 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2021 Mesures nouvelles du présent PLF | 2020 et Mesures de périmètre et de transfert | Évaluation proposée pour 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Produits de la vente de biens et services * | 1 762 797 | 1 806 874 | 1 728 705 | 254 942 |  |  |  | 1 983 647 |
@@ -3274,7 +3364,7 @@ Le PLF pour 2021 prévoit un rendement de 1 M€.
 | › 2399 Autres recettes diverses | 313 093 | 500 000 | 303 000 |  |  |  |  | 303 000 |
 | + |  | 20 000 |  |  |  |  |  |  |
 
-* LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
+- **Note** : * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->
 
 ### Remboursement par l'Union européenne des frais d'assiette et de perception des impôts et taxes perçus au profit de son budget (ligne 2301)
@@ -3300,8 +3390,9 @@ Le PLF pour 2021 prévoit un rendement de 398 M€ compte tenu du niveau des enc
 
 #### Prévision pour 2021
 
-<!-- tableau id=p092-t180 pages=92 unite="(en milliers d'euros)" -->
-Le PLF pour 2021 prévoit un rendement de 513 M€ compte tenu des décisions prises lors d’un Conseil européen de juillet 2020.
+<!-- tableau id=p092-t180 pages=92 -->
+- **Titre** : Le PLF pour 2021 prévoit un rendement de 513 M€ compte tenu des décisions prises lors d’un Conseil européen de juillet 2020.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3328,7 +3419,9 @@ La loi de finances initiale prévoyait un montant de 807 M€, revu à 983 M€ 
 
 Le PLF pour 2021 prévoit un montant de 1 126 M€, pour prendre en compte les frais d’assiette et de recouvrement relatifs à l’affectation d’une part du produit de la TVA aux départements et aux EPCI dans le cadre de la réforme de la taxe d’habitation.
 
-<!-- tableau id=p092-t624 pages=92 unite="(en milliers d'euros)" -->
+<!-- tableau id=p092-t624 pages=92 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 142 441 |
@@ -3396,8 +3489,9 @@ La loi de finances pour 2020 prévoyait un montant de 3 M€, non révisé dans 
 
 #### Prévision pour 2021
 
-<!-- tableau id=p094-t263 pages=94 unite="(en milliers d'euros)" -->
-Le PLF pour 2021 prévoit un montant de 3 M€.
+<!-- tableau id=p094-t263 pages=94 -->
+- **Titre** : Le PLF pour 2021 prévoit un montant de 3 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3437,7 +3531,9 @@ Le PLF pour 2021 prévoit un montant à 303 M€, identique à celui de 2020.
 
 ## REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS, AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES
 
-<!-- tableau id=p095-t215 pages=95 unite="(en milliers d'euros)" -->
+<!-- tableau id=p095-t215 pages=95 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2019 | Évaluation initiale pour 2020 LFI LFI+LFR | Évaluation révisée pour 2020 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2021 Mesures nouvelles du présent PLF | 2020 et Mesures de périmètre et de transfert | Évaluation proposée pour 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Remboursements et intérêts des prêts, avances et autres immobilisations financières * | 712 392 | 1 200 555 | 506 393 | 356 017 |  |  |  | 862 410 |
@@ -3456,7 +3552,7 @@ Le PLF pour 2021 prévoit un montant à 303 M€, identique à celui de 2020.
 | › 2413 Reversement au titre des créances garanties par l'État | 12 864 | 13 555 | 13 555 | -241 |  |  |  | 13 315 |
 | › 2499 Autres remboursements d'avances, de prêts et d'autres créances immobilisées | 325 051 | 750 000 | 187 900 | -5 700 |  |  |  | 182 200 |
 
-* LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
+- **Note** : * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->
 
 ### Intérêts des prêts à des banques et à des États étrangers (ligne 2401)
@@ -3496,7 +3592,9 @@ Le PLF pour 2021 prévoit un montant de 117 M€ au regard des encaissements con
 
 Le PLF pour 2021 prévoit un montant de 523 M€. La hausse est principalement portée par le traitement d’une dette importante.
 
-<!-- tableau id=p096-t352 pages=96 unite="(en milliers d'euros)" -->
+<!-- tableau id=p096-t352 pages=96 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 405 762 |
@@ -3555,7 +3653,9 @@ Le PLF pour 2021 prévoit un rendement de 12 M€ au regard des encaissements co
 
 Le PLF pour 2021 prévoit un rendement de 17 M€.
 
-<!-- tableau id=p097-t482 pages=97 unite="(en milliers d'euros)" -->
+<!-- tableau id=p097-t482 pages=97 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 5 262 |
@@ -3588,7 +3688,9 @@ Le PLF pour 2021 prévoit un montant de 20 M€.
 
 Le PLF pour 2021 prévoit un rendement de 32 M€. Cette hausse est principalement due aux retours prévus au budget général au titre des investissements d’avenir.
 
-<!-- tableau id=p098-t198 pages=98 unite="(en milliers d'euros)" -->
+<!-- tableau id=p098-t198 pages=98 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 11 500 |
@@ -3616,7 +3718,9 @@ Le PLF pour 2021 prévoit un montant de 127 M€, conséquence directe du ralent
 
 Le PLF pour 2021 prévoit un rendement de 92 M€. Cette baisse s’explique par le fait que les livraisons d’aéronefs ont été fortement réduites à cause de la crise. Étant donné que dans de nombreuses conventions, les ventes réalisées constituent l’assiette des redevances  des industriels, il y a une baisse importante attendue sur les recettes correspondantes pour l’État.
 
-<!-- tableau id=p098-t626 pages=98 unite="(en milliers d'euros)" -->
+<!-- tableau id=p098-t626 pages=98 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | -35 000 |
@@ -3704,7 +3808,9 @@ Le PLF pour 2021 prévoit un montant de 188 M€ compte tenu d'un changement de 
 
 Le PLF pour 2021 prévoit un montant de 182 M€ en raison des retours financiers prévus au titre des programmes d’investissement d’avenir.
 
-<!-- tableau id=p100-t476 pages=100 unite="(en milliers d'euros)" -->
+<!-- tableau id=p100-t476 pages=100 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | -5 700 |
@@ -3715,7 +3821,9 @@ Le PLF pour 2021 prévoit un montant de 182 M€ en raison des retours financier
 
 ## AMENDES, SANCTIONS, PÉNALITÉS ET FRAIS DE POURSUITES
 
-<!-- tableau id=p101-t201 pages=101 unite="(en milliers d'euros)" -->
+<!-- tableau id=p101-t201 pages=101 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2019 | Évaluation initiale pour 2020 LFI LFI+LFR | Évaluation révisée pour 2020 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2021 Mesures nouvelles du présent PLF | 2020 et Mesures de périmètre et de transfert | Évaluation proposée pour 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Amendes, sanctions, pénalités et frais de poursuites * | 1 977 101 | 1 552 904 | 6 090 453 | -4 360 635 |  |  |  | 1 729 818 |
@@ -3738,7 +3846,7 @@ Le PLF pour 2021 prévoit un montant de 182 M€ en raison des retours financier
 | › 2513 Pénalités | 2 858 | 2 385 | 3 385 | 186 |  |  |  | 3 571 |
 | + |  | 3 385 |  |  |  |  |  |  |
 
-* LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
+- **Note** : * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->
 
 ### Produits des amendes de la police de la circulation et du stationnement routiers (ligne 2501)
@@ -3764,8 +3872,9 @@ Le PLF pour 2021 prévoit désormais 728 M€ de recettes.
 
 #### Prévision 2021
 
-<!-- tableau id=p102-t248 pages=102 unite="(en milliers d'euros)" -->
-Le PLF pour 2021 prévoit 652 M€ de recettes. Ce montant repose sur l’hypothèse d’une progression des amendes issues du contrôle automatisé par rapport à 2020.
+<!-- tableau id=p102-t248 pages=102 -->
+- **Titre** : Le PLF pour 2021 prévoit 652 M€ de recettes. Ce montant repose sur l’hypothèse d’une progression des amendes issues du contrôle automatisé par rapport à 2020.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3794,7 +3903,9 @@ Le PLF pour 2021 augmente cette prévision à 2 600 M€ compte tenu des décisi
 
 Le PLF pour 2021 prévoit un montant de 400 M€. Les décisions de l’Autorité de la concurrence étant difficilement prévisibles, il est fait l’hypothèse d’un retour au montant moyen constaté sur les derniers exercices.
 
-<!-- tableau id=p102-t646 pages=102 unite="(en milliers d'euros)" -->
+<!-- tableau id=p102-t646 pages=102 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | -2 200 000 |
@@ -3886,8 +3997,9 @@ Le PLF pour 2021 augmente cette prévision à 2 642 M€.
 
 #### Prévision 2021
 
-<!-- tableau id=p104-t497 pages=104 unite="(en milliers d'euros)" -->
-Le PLF pour 2021 prévoit un montant de 548 M€.
+<!-- tableau id=p104-t497 pages=104 -->
+- **Titre** : Le PLF pour 2021 prévoit un montant de 548 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -3941,8 +4053,9 @@ Le PLF pour 2021 maintient cette prévision de 10 M€.
 
 #### Prévision 2021
 
-<!-- tableau id=p105-t452 pages=105 unite="(en milliers d'euros)" -->
-Le PLF pour 2021 prévoit un rendement de 10 M€.
+<!-- tableau id=p105-t452 pages=105 -->
+- **Titre** : Le PLF pour 2021 prévoit un rendement de 10 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -4001,7 +4114,9 @@ Le PLF pour 2021 prévoit un montant de 4 M€.
 
 ## DIVERS
 
-<!-- tableau id=p107-t201 pages=107 unite="(en milliers d'euros)" -->
+<!-- tableau id=p107-t201 pages=107 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2019 | Évaluation initiale pour 2020 LFI LFI+LFR | Évaluation révisée pour 2020 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2021 Mesures nouvelles du présent PLF | 2020 et Mesures de périmètre et de transfert | Évaluation proposée pour 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Divers * | 2 992 488 | 2 310 169 | 2 045 372 | 1 835 758 |  | 10 388 000 |  | 14 269 129 |
@@ -4044,7 +4159,7 @@ Le PLF pour 2021 prévoit un montant de 4 M€.
 | › 2699 Autres produits divers | 491 086 | 204 876 | 346 876 | 30 162 |  | 32 000 |  | 409 038 |
 | + |  | 346 876 |  |  |  |  |  |  |
 
-* LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
+- **Note** : * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->
 
 <!-- p. 108 -->
@@ -4070,8 +4185,9 @@ Le PLF pour 2021 maintient cette prévision à 54 M€.
 
 #### Prévision 2021
 
-<!-- tableau id=p108-t413 pages=108 unite="(en milliers d'euros)" -->
-Le PLF pour 2021 prévoit un montant de 62 M€, en cohérence avec la prévision de résultat de 2021.
+<!-- tableau id=p108-t413 pages=108 -->
+- **Titre** : Le PLF pour 2021 prévoit un montant de 62 M€, en cohérence avec la prévision de résultat de 2021.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -4154,7 +4270,9 @@ Le PLF pour 2021 prévoit un montant de 2 641 M€. Ce montant tient compte de l
 <!-- p. 110 -->
 <!-- entete-page: 110 Recettes non fiscales Voies et Moyens I DIVERS PLF 2021 -->
 
-<!-- tableau id=p110-t133 pages=110 unite="(en milliers d'euros)" -->
+<!-- tableau id=p110-t133 pages=110 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 1 932 690 |
@@ -4178,8 +4296,9 @@ Le PLF pour 2021 diminue cette prévision à 124 M€ en raison de l’impact de
 
 #### Prévision 2021
 
-<!-- tableau id=p110-t495 pages=110 unite="(en milliers d'euros)" -->
-Le PLF pour 2021 prévoit un montant de 166 M€. Ce montant anticipe une reprise de ces recettes, conséquence de l’amélioration de la situation sanitaire.
+<!-- tableau id=p110-t495 pages=110 -->
+- **Titre** : Le PLF pour 2021 prévoit un montant de 166 M€. Ce montant anticipe une reprise de ces recettes, conséquence de l’amélioration de la situation sanitaire.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -4307,8 +4426,9 @@ Le PLF pour 2021 maintient cette prévision à 10 M€.
 
 #### Prévision 2021
 
-<!-- tableau id=p113-t292 pages=113 unite="(en milliers d'euros)" -->
-Le PLF pour 2021 prévoit un montant de 10 M€.
+<!-- tableau id=p113-t292 pages=113 -->
+- **Titre** : Le PLF pour 2021 prévoit un montant de 10 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -4333,8 +4453,9 @@ Le PLF pour 2021 maintient cette prévision à 9 M€.
 
 #### Prévisions 2021
 
-<!-- tableau id=p113-t579 pages=113 unite="(en milliers d'euros)" -->
-Le PLF pour 2021 prévoit un montant de 8 M€.
+<!-- tableau id=p113-t579 pages=113 -->
+- **Titre** : Le PLF pour 2021 prévoit un montant de 8 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -4419,8 +4540,9 @@ Le PLF pour 2021 maintient cette prévision à 127 M€.
 
 #### Prévision 2021
 
-<!-- tableau id=p115-t469 pages=115 unite="(en milliers d'euros)" -->
-Le PLF pour 2021 prévoit un montant de 121 M€.
+<!-- tableau id=p115-t469 pages=115 -->
+- **Titre** : Le PLF pour 2021 prévoit un montant de 121 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -4458,7 +4580,9 @@ Le PLF pour 2021 maintient cette prévision à 0 M€.
 
 Le PLF pour 2021 prévoit un montant de 10 000 M€, correspondant au financement par l’Union européenne d’une partie du plan de relance. Compte tenu des incertitudes demeurant sur l’assiette des dépenses de relance éligibles à la Facilité et la quote-part qui sera remboursée en 2021, ce montant constitue, à ce stade, une évaluation forfaitaire.
 
-<!-- tableau id=p116-t249 pages=116 unite="(en milliers d'euros)" -->
+<!-- tableau id=p116-t249 pages=116 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Mesures nouvelles, de périmètre ou de transfert | 10 000 000 |
@@ -4485,7 +4609,9 @@ Le PLF pour 2021 abaisse cette prévision à 33 M€, au regard des encaissement
 
 Le PLF pour 2021 prévoit un montant de 36 M€.
 
-<!-- tableau id=p116-t635 pages=116 unite="(en milliers d'euros)" -->
+<!-- tableau id=p116-t635 pages=116 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 2 787 |
@@ -4571,8 +4697,9 @@ Le PLF pour 2021 maintient cette prévision à 3 M€.
 
 #### Prévision 2021
 
-<!-- tableau id=p118-t446 pages=118 unite="(en milliers d'euros)" -->
-Le PLF pour 2021 prévoit un montant de 3 M€.
+<!-- tableau id=p118-t446 pages=118 -->
+- **Titre** : Le PLF pour 2021 prévoit un montant de 3 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -4604,8 +4731,9 @@ Le PLF pour 2021 maintient cette prévision à 327 M€.
 
 #### Prévision 2021
 
-<!-- tableau id=p119-t236 pages=119 unite="(en milliers d'euros)" -->
-Le PLF pour 2021 prévoit un montant de 355 M€.
+<!-- tableau id=p119-t236 pages=119 -->
+- **Titre** : Le PLF pour 2021 prévoit un montant de 355 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -4638,7 +4766,9 @@ Le PLF pour 2021 prévoit un montant de 376 M€. Cette prévision tient compte 
 
 - la rebudgétisation du Fonds de prévention des risques naturels majeurs (ou fonds « Barnier »), portée par l’article 24 du présent projet de loi de finances, conduisant à la perception d’un produit de 100 M€.
 
-<!-- tableau id=p119-t678 pages=119 unite="(en milliers d'euros)" -->
+<!-- tableau id=p119-t678 pages=119 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | -11 020 |
@@ -4681,7 +4811,9 @@ Le PLF pour 2021 maintient cette prévision à 347 M€.
 
 Le PLF pour 2021 prévoit un montant de 409 M€. Cette prévision tient notamment compte de 32 M€ de revenus tirés de la mise aux enchères des garanties d’origine à la suite de la rebudgétisation du compte d’affectation spéciale « Transition énergétique ».
 
-<!-- tableau id=p120-t654 pages=120 unite="(en milliers d'euros)" -->
+<!-- tableau id=p120-t654 pages=120 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 30 162 |
@@ -4698,7 +4830,9 @@ Le PLF pour 2021 prévoit un montant de 409 M€. Cette prévision tient notamme
 
 ## PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES
 
-<!-- tableau id=p122-t215 pages=122-123 unite="(en milliers d'euros)" -->
+<!-- tableau id=p122-t215 pages=122-123 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2019 | Évaluation initiale pour 2020 LFI LFI+LFR | Évaluation révisée pour 2020 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2021 Mesures nouvelles du présent PLF | 2020 et Mesures de périmètre et de transfert | Évaluation proposée pour 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prélèvements sur les recettes de l'État au profit des collectivités territoriales * | 40 889 962 | 41 246 740 | 42 190 624 | 45 401 |  | 3 240 000 | -2 227 898 | 43 248 126 |
@@ -4737,7 +4871,7 @@ Le PLF pour 2021 prévoit un montant de 409 M€. Cette prévision tient notamme
 | › Barthélémy et Wallis-et-Futuna confrontées à certaines pertes de recettes fiscales spécifiques du fait de la crise sanitaire |  |  |  |  |  |  |  |  |
 | › 3145 Prélèvement sur les recettes de l'État au titre de la compensation de la réduction de 50% des valeurs locatives de TFPB et de CFE des locaux industriels |  |  |  |  |  | 3 290 000 |  | 3 290 000 |
 
-* LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
+- **Note** : * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->
 
 <!-- p. 123 -->
@@ -4764,7 +4898,9 @@ Ainsi, en projet de loi de finances pour 2021, la DGF s’élève à 26 756 M€
 <!-- p. 124 -->
 <!-- entete-page: 124 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES PLF 2021 -->
 
-<!-- tableau id=p124-t125 pages=124 unite="(en milliers d'euros)" -->
+<!-- tableau id=p124-t125 pages=124 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | -1 500 |
@@ -4783,7 +4919,9 @@ L’évaluation révisée pour l’année 2020 s’établit, à ce stade de l’
 
 Le montant de la DSI en PLF 2021 est évalué à 6,85 M€, soit -1,4 M€ par rapport à la LFI 2020 (et de -0,2 M€ par rapport à la prévision révisée 2020), tenant compte de la décroissance de cette dépense liée à la baisse mécanique du nombre de bénéficiaires.
 
-<!-- tableau id=p124-t452 pages=124 unite="(en milliers d'euros)" -->
+<!-- tableau id=p124-t452 pages=124 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | -159 |
@@ -4831,7 +4969,9 @@ Les autres compensations versées via ce PSR en 2021 connaissent une évolution 
 <!-- p. 126 -->
 <!-- entete-page: 126 Prélèvements sur les recettes de l'État Voies et Moyens I PRÉLÈVEMENTS SUR LES RECETTES DE L'ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES PLF 2021 -->
 
-<!-- tableau id=p126-t125 pages=126 unite="(en milliers d'euros)" -->
+<!-- tableau id=p126-t125 pages=126 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Évolution spontanée | 186 984 |
@@ -4876,7 +5016,9 @@ La LFR 2006 a porté la dotation du fonds à 500 M€ par an en 2006, 2007, 2008
 
 Le PLF 2021 diminue ce prélèvement sur recettes de -1,1 M€ par rapport à la LFI 2020 afin de tirer les conséquences de la recentralisation de la compétence de financement et d’attribution du revenu de solidarité active (RSA) à La Réunion. Le montant inscrit en 2021 s’établit à 466 M€.
 
-<!-- tableau id=p127-t399 pages=127 unite="(en milliers d'euros)" -->
+<!-- tableau id=p127-t399 pages=127 -->
+- **Unité** : (en milliers d'euros)
+
 |  |  |
 | --- | --- |
 | Mesures nouvelles, de périmètre ou de transfert | -1 090 |
@@ -4912,8 +5054,9 @@ Il a été créé, à compter de 2011, un prélèvement sur les recettes de l’
 
 Dans le PLF pour 2021, la dotation de compensation de la réforme de la taxe professionnelle (DCRTP) est minorée dans le cadre du mécanisme des variables d’ajustement afin de maîtriser la hausse tendancielle des concours financiers de l’État aux collectivités territoriales, hors FCTVA et hors TVA des régions, par rapport au niveau des crédits fixé par la loi de finances pour 2020.
 
-<!-- tableau id=p128-t556 pages=128 unite="(en milliers d'euros)" -->
-Cette minoration est de -5 M€ pour les départements et de -7,5 M€ pour les régions. La DCRTP atteindra ainsi 2 905 M€ en PLF 2021.
+<!-- tableau id=p128-t556 pages=128 -->
+- **Titre** : Cette minoration est de -5 M€ pour les départements et de -7,5 M€ pour les régions. La DCRTP atteindra ainsi 2 905 M€ en PLF 2021.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -4932,8 +5075,9 @@ Depuis 2011, seules certaines allocations compensatrices composant la dotation p
 
 A l’instar de ce qui est pratiqué sur la DCRTP, la dot² se voit minorée dans le cadre du mécanisme des variables d’ajustement à hauteur de 37,5 M€ par rapport à la LFI 2020 (-20 M€ pour les départements et -17,5 M€ pour les régions).
 
-<!-- tableau id=p129-t200 pages=129 unite="(en milliers d'euros)" -->
-Ainsi, le montant à verser au titre de la dot² en 2021 s’élève à 414 M€.
+<!-- tableau id=p129-t200 pages=129 -->
+- **Titre** : Ainsi, le montant à verser au titre de la dot² en 2021 s’élève à 414 M€.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -5036,8 +5180,9 @@ Le montant de la dotation est égal à la différence entre le produit moyen de 
 
 La dotation fait l’objet d’un acompte versé en 2020, sur le fondement d’une estimation des pertes de recettes fiscales et de produits d’utilisation du domaine subies au cours de cet exercice, puis d’un ajustement en 2021. La différence entre le montant de la dotation définitive, calculée une fois connues les pertes réelles subies en 2020, et cet acompte est versée en 2021. Si l’acompte est supérieur à la dotation définitive, la collectivité concernée doit reverser cet excédent.
 
-<!-- tableau id=p132-t418 pages=132 unite="(en milliers d'euros)" -->
-Le coût du dispositif est estimé à 60 M€ en 2020.
+<!-- tableau id=p132-t418 pages=132 -->
+- **Titre** : Le coût du dispositif est estimé à 60 M€ en 2020.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -5052,8 +5197,9 @@ Le montant de la dotation versée à chaque collectivité mentionnée aux I et I
 
 La dotation fait l’objet d’un acompte versé en 2020, sur le fondement d’une estimation des pertes de recettes fiscales et de produits d’utilisation du domaine mentionnées aux II et III subies au cours de cet exercice, puis d’un ajustement en 2021. La différence entre le montant de la dotation définitive, calculée une fois connues les pertes réelles subies en 2020, et cet acompte est versée en 2021. Si l’acompte est supérieur à la dotation définitive, la collectivité concernée doit reverser cet excédent.
 
-<!-- tableau id=p132-t705 pages=132 unite="(en milliers d'euros)" -->
-Le coût du dispositif est estimé à 8 M€ en 2020.
+<!-- tableau id=p132-t705 pages=132 -->
+- **Titre** : Le coût du dispositif est estimé à 8 M€ en 2020.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -5081,8 +5227,9 @@ Il est institué un nouveau PSR visant à compenser aux communes, aux établisse
 
 Dynamique, la compensation sera égale au produit obtenu en multipliant, chaque année, la perte de bases résultant de la mesure par le taux de TFPB et de CFE appliqué en 2020 dans la commune ou l’établissement public de coopération intercommunale.
 
-<!-- tableau id=p133-t638 pages=133 unite="(en milliers d'euros)" -->
-Le montant de ce PSR est évalué à 3 290 M€ en PLF 2021.
+<!-- tableau id=p133-t638 pages=133 -->
+- **Titre** : Le montant de ce PSR est évalué à 3 290 M€ en PLF 2021.
+- **Unité** : (en milliers d'euros)
 
 |  |  |
 | --- | --- |
@@ -5095,7 +5242,9 @@ Le montant de ce PSR est évalué à 3 290 M€ en PLF 2021.
 
 ## PRÉLÈVEMENT SUR LES RECETTES DE L'ÉTAT AU PROFIT DE L'UNION EUROPÉENNE
 
-<!-- tableau id=p134-t215 pages=134 unite="(en milliers d'euros)" -->
+<!-- tableau id=p134-t215 pages=134 -->
+- **Unité** : (en milliers d'euros)
+
 | Désignation des recettes | Exécution 2019 | Évaluation initiale pour 2020 LFI LFI+LFR | Évaluation révisée pour 2020 | Écarts Effet de l'évolution spontanée | entre les proposées Mesures antérieures au présent PLF | évaluations pour pour 2021 Mesures nouvelles du présent PLF | 2020 et Mesures de périmètre et de transfert | Évaluation proposée pour 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prélèvement sur les recettes de l'État | 21 024 623 | 21 480 000 | 23 353 000 | 3 511 000 |  |  |  | 26 864 000 |
@@ -5103,7 +5252,7 @@ Le montant de ce PSR est évalué à 3 290 M€ en PLF 2021.
 | › 3201 Prélèvement sur les recettes de l'État au profit du budget de l'Union européenne | 21 024 623 | 21 480 000 | 23 353 000 | 3 511 000 |  |  |  | 26 864 000 |
 | + |  | 23 424 000 |  |  |  |  |  |  |
 
-* LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
+- **Note** : * LFI+LFR hors impact de la variation des remboursements et dégrèvements en LFR, le cas échéant car cette variation en LFR est présentée et votée au programme. Elle est présente dans la récapitulation des remboursements et dégrèvements et l'évolution des recettes.
 <!-- /tableau -->
 
 Le financement du budget de l’Union européenne est assuré par les ressources propres dites traditionnelles (RPT), constituées des droits de douane, collectés par les États pour le compte de l’Union européenne, et par des contributions assises, sur une assiette de TVA harmonisée, sur le revenu national brut (RNB) et – à compter de 2021 – sur les déchets plastiques non recyclés de chaque État membre. Les États membres financent en outre les rabais dont bénéficient certains États membres comme l’Allemagne, les Pays-Bas et la Suède depuis 2007 et l’Autriche et le Danemark à compter de 2014.
@@ -5161,7 +5310,9 @@ Le prélèvement sur recettes au profit de l’Union européenne est évalué à
 
 ## FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
-<!-- tableau id=p138-t198 pages=138-141 unite="(en milliers d'euros)" -->
+<!-- tableau id=p138-t198 pages=138-141 -->
+- **Unité** : (en milliers d'euros)
+
 | Mission / Programme | Autorisations d’engagement › LFI 2020 | Autorisations d’engagement › PLF 2020 | Crédits de paiement › LFI 2021 | Crédits de paiement › PLF 2021 |
 | --- | --- | --- | --- | --- |
 | Action extérieure de l'État | 9 490 | 10 069 | 13 040 | 10 069 |
@@ -5493,7 +5644,7 @@ Cette évolution s’explique notamment par :
 <!-- entete-page: 148 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS PLF 2021 -->
 
 <!-- tableau id=p148-t133 pages=148 -->
-Taxes dont le plafond augmente aux termes du PLF 2021
+- **Titre** : Taxes dont le plafond augmente aux termes du PLF 2021
 
 | Ressources | Affectataires | Évolution en M€ |
 | --- | --- | --- |
@@ -5509,7 +5660,7 @@ Taxes dont le plafond augmente aux termes du PLF 2021
 <!-- /tableau -->
 
 <!-- tableau id=p148-t491 pages=148 -->
-Taxes dont le plafond diminue aux termes du PLF 2021
+- **Titre** : Taxes dont le plafond diminue aux termes du PLF 2021
 
 | Ressources | Affectataires | Évolution en M€ |
 | --- | --- | --- |
@@ -5582,7 +5733,7 @@ Les montants figurant dans les tableaux sont arrondis au millier d’euros le pl
 Une case est vide si aucun bénéficiaire n'existe pour la nature juridique en regard.
 
 <!-- tableau id=p150-t426 pages=150 -->
-(recettes nettes en milliers d'euros)
+- **Titre** : (recettes nettes en milliers d'euros)
 
 | Secteur / Catégorie juridique | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- |
@@ -5618,7 +5769,7 @@ Avertissement
 Le tableau suivant est un extrait de la "Liste des taxes affectées" dématérialisée qui intègre les voies et moyens. Cet extrait restitue la prévision des affectations plafonnées en 2020 et 2021 réparties selon l'ordre chronologique de la mise en place de la mesure de plafonnement. La même information pour 2019 est disponible dans la liste dématérialisée.
 
 <!-- tableau id=p151-t245 pages=151-155 -->
-(recettes nettes en milliers d'euros)
+- **Titre** : (recettes nettes en milliers d'euros)
 
 | Loi fixant le plafonnement Taxe et bénéficiaire | + | Produit | 2020 Plafond | Reverse-ment | Produit | 2021 Plafond | Reverse-ment |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5743,10 +5894,8 @@ Les symboles ou abréviations suivants signifient :
 
 Une case est grisée quand la taxe n'existe pas.
 
-### Organismes d'administration centrale
-
 <!-- tableau id=p156-t453 pages=156 -->
-Organismes d'administration centrale
+- **Titre** : Organismes d'administration centrale
 
 | Description | Execution 2019 | (recettes nettes Prévision 2020 | en milliers d'euros) Prévision 2021 |
 | --- | --- | --- | --- |
@@ -5844,7 +5993,7 @@ Contributions pour frais de contrôle Art. L612-20 du Code monétaire et financi
 ### Secteur social
 
 <!-- tableau id=p160-t736 pages=160 -->
-(recettes nettes en milliers d'euros)
+- **Titre** : (recettes nettes en milliers d'euros)
 
 | Description | Execution 2019 | Prévision 2020 | Prévision 2021 |
 | --- | --- | --- | --- |
@@ -5900,10 +6049,8 @@ Contribution forfaitaire des organismes assureurs et contribution forfaitaire de
 
 Cotisation au profit des caisses d’assurances d’accidents agricoles d’Alsace-Moselle -
 
-### Secteur local
-
 <!-- tableau id=p163-t627 pages=163 -->
-Secteur local
+- **Titre** : Secteur local
 
 | Description | Execution 2019 | (recettes nettes Prévision 2020 | en milliers d'euros) Prévision 2021 |
 | --- | --- | --- | --- |
@@ -5988,10 +6135,8 @@ Redevance proportionnelle sur l'énergie hydraulique
 
 Taxe additionnelle à la taxe foncière sur les propriétés non baties, pour frais de chambres d'agriculture (TCA-TFPNB) Art. 1604 du CGI
 
-### Autres bénéficiaires
-
 <!-- tableau id=p167-t718 pages=167 -->
-Autres bénéficiaires
+- **Titre** : Autres bénéficiaires
 
 | Description | Execution 2019 | (recettes nettes Prévision 2020 | en milliers d'euros) Prévision 2021 |
 | --- | --- | --- | --- |

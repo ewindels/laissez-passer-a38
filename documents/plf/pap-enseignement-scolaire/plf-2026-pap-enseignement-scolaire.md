@@ -281,7 +281,7 @@ Il s’agit d’un objectif majeur du système éducatif, qui souligne la priori
 ##### Indicateur 1.1 : Proportion d'élèves les plus performants et score moyen de l'ensemble des élèves en français à l'entrée en 6e
 
 <!-- tableau id=p013-t170 pages=13 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -329,7 +329,7 @@ En français, la cible 2026 est fixée à 79 %, celle de 2027 à 81 % et celle d
 ##### Indicateur 1.2 : Proportion d'élèves les plus performants et score moyen de l'ensemble des élèves en mathématiques à l'entrée en 6e
 
 <!-- tableau id=p014-t326 pages=14 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -383,7 +383,7 @@ Le deuxième objectif de la mission, « Conduire le maximum de jeunes aux niveau
 ##### Indicateur 2.1 : Taux d'accès au diplôme national du brevet (DNB)
 
 <!-- tableau id=p015-t630 pages=15 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -435,7 +435,7 @@ La mise en œuvre du « choc des savoirs » impactera les résultats du DNB à p
 ##### Indicateur 2.2 : Taux d'accès au baccalauréat (champs public et privé)
 
 <!-- tableau id=p017-t148 pages=17 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -488,7 +488,7 @@ Les cibles 2026 à 2028 prennent en compte à la fois les évolutions à la bais
 ##### Indicateur 2.3 : Proportion de jeunes âgés de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus élevé et qui ne poursuivent ni études, ni formation (champs public et privé)
 
 <!-- tableau id=p018-t444 pages=18 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -525,7 +525,7 @@ Les cibles 2026 à 2028 prennent en compte la trajectoire des réalisations pré
 ##### Indicateur 2.4 : Taux d'accès au diplôme correspondant des élèves ou apprentis inscrits en première année d'un cycle de formation
 
 <!-- tableau id=p019-t470 pages=19 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -580,7 +580,7 @@ Ce troisième objectif offre une vision plus complète de la performance du syst
 ##### Indicateur 3.1 : Poursuite d'études des nouveaux bacheliers issus de l'enseignement public et privé
 
 <!-- tableau id=p020-t738 pages=20 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1058,7 +1058,7 @@ La loi du 11 février 2005 pour l’égalité des chances, la participation et l
 #### 1.1 – Proportion d’élèves ayant une maîtrise satisfaisante des savoirs fondamentaux à l’entrée en CP
 
 <!-- tableau id=p034-t191 pages=34 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1114,7 +1114,7 @@ La compétence « Résoudre des problèmes » s’inscrit spécifiquement dans l
 #### 1.2 – Proportion d’élèves ayant une maîtrise satisfaisante des savoirs fondamentaux à l’entrée en CM1
 
 <!-- tableau id=p035-t556 pages=35-36 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1175,7 +1175,7 @@ Ces mesures devraient entraîner une amélioration notable des compétences des 
 #### 1.3 – Proportion d'élèves entrant en sixième avec au moins un an de retard
 
 <!-- tableau id=p037-t294 pages=37 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1227,7 +1227,7 @@ Le retard à l’entrée en 6e en Rep est ciblé à 5,5 % pour 2028. La cible 20
 #### 1.4 – Scolarisation des élèves du 1er degré en situation de handicap
 
 <!-- tableau id=p038-t446 pages=38 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1290,7 +1290,7 @@ Ce cadre général est complété pour des territoires spécifiques : ainsi, les
 #### 2.1 – Nombre d'académies bénéficiant d'une dotation globale équilibrée parmi les 30 académies
 
 <!-- tableau id=p040-t420 pages=40 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1334,7 +1334,7 @@ Le « nombre d’académies bénéficiant d’une dotation globale équilibrée 
 #### 2.2 – Écarts de taux d'encadrement à l'école primaire entre éducation prioritaire (EP) et hors EP et proportion d'enseignants avec 5 ans et plus d'ancienneté en EP
 
 <!-- tableau id=p041-t244 pages=41 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1394,10 +1394,8 @@ Le vivier d’enseignants expérimentés exerçant en éducation prioritaire mes
 
 ##### PRESENTATION DES CREDITS PAR ACTION ET TITRE POUR 2025 ET 2026
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p043-t267 pages=43 lignes="LFI 2025|PLF 2026" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1419,10 +1417,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2026 | 27 853 974 129 | 46 824 105 | 8 647 567 | 27 909 445 801 | 590 000 |
 <!-- /tableau -->
 
-##### CREDITS DE PAIEMENTS
-
 <!-- tableau id=p043-t528 pages=43 lignes="LFI 2025|PLF 2026" -->
-CREDITS DE PAIEMENTS
+- **Titre** : CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1447,10 +1443,8 @@ CREDITS DE PAIEMENTS
 <!-- p. 44 -->
 <!-- entete-page: 44 PLF – PAP – Budget général / Budget annexe -->
 
-##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
-
 <!-- tableau id=p044-t152 pages=44 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
-PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1472,10 +1466,8 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 | + | Prévision indicative 2028 | 28 366 238 895 | 60 000 | 28 366 238 895 | 60 000 |
 <!-- /tableau -->
 
-##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
-
 <!-- tableau id=p044-t490 pages=44 lignes="LFI 2025|PLF 2026" -->
-PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1508,10 +1500,8 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p045-t254 pages=45 -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1531,10 +1521,8 @@ Conformément aux engagements pris par le Gouvernement, le projet de loi de fina
 
 Les crédits pédagogiques sont répartis selon les actions budgétaires suivantes :
 
-##### Répartition par action de la prévision de dépense 2026
-
 <!-- tableau id=p045-t572 pages=45 -->
-Répartition par action de la prévision de dépense 2026
+- **Titre** : Répartition par action de la prévision de dépense 2026
 
 |  |  |
 | --- | --- |
@@ -1601,10 +1589,9 @@ Pour le PLF 2026, une augmentation des frais de déplacement (+4,5 M€) a été
 
 ##### EMPLOIS ET DEPENSES DE PERSONNEL
 
-##### EMPLOIS REMUNERES PAR LE PROGRAMME
-
-<!-- tableau id=p047-t194 pages=47 unite="(en ETPT)" -->
-EMPLOIS REMUNERES PAR LE PROGRAMME
+<!-- tableau id=p047-t194 pages=47 -->
+- **Titre** : EMPLOIS REMUNERES PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2025 (1) | Effet des mesures de périmètre pour 2026 (2) | Effet des mesures de transfert pour 2026 (3) | Effet des corrections techniques pour 2026 (4) | Impact des schémas d’emplois pour 2026 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2025 sur 2026 | dont impact des schémas d'emplois 2026 sur 2026 | Plafond demandé pour 2026 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1620,10 +1607,9 @@ Le plafond autorisé pour 2025 correspond au plafond inscrit en projet de loi de
 
 Les données figurant dans la colonne « Effet des corrections techniques pour 2026 » correspondent à des ajustements techniques des plafonds d’emplois des programmes demandés par les académies dans le cadre du programme prévisionnel académique de gestion des ressources humaines (PPAGRH), ainsi qu’à la correction, à la marge, de la répartition du plafond autorisé pour 2026 entre programmes et catégories d’emploi sans impact sur le plafond ministériel de la mission.
 
-##### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p047-t537 pages=47 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p047-t537 pages=47 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1652,10 +1638,9 @@ Le schéma d’emplois du programme connaît une hausse de 1 615 emplois à la r
 
 ##### EFFECTIFS ET ACTIVITES DES SERVICES
 
-##### REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p048-t481 pages=48 unite="(en ETPT)" -->
-REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p048-t481 pages=48 -->
+- **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2025 | PLF 2026 | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2026 | dont extension en année pleine du schéma d'emplois › 2025 sur 2026 | dont impact du schéma d'emplois › 2026 sur 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1663,7 +1648,9 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 341 540,00 | 341 897,25 | 0,00 | 0,00 | 132,25 | \+225,01 | -313,33 | \+538,34 |
 <!-- /tableau -->
 
-<!-- tableau id=p048-t586 pages=48 unite="(en ETP)" -->
+<!-- tableau id=p048-t586 pages=48 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois | ETP au 31/12/2026 |
 | --- | --- | --- |
 | Services régionaux | \+1 615,00 | 342 257,59 |
@@ -1695,10 +1682,8 @@ ETPT
 | Total | 341 897,25 |
 <!-- /tableau -->
 
-##### PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p049-t327 pages=49 -->
-PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2025 | PLF 2026 |
 | --- | --- | --- |
@@ -1785,10 +1770,9 @@ Les indemnités mentionnées ci-dessus sont prévues en tenant compte du niveau 
 <!-- p. 51 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 51 -->
 
-##### ÉLEMENTS SALARIAUX
-
-<!-- tableau id=p051-t156 pages=51 unite="(en millions d'euros)" -->
-ÉLEMENTS SALARIAUX
+<!-- tableau id=p051-t156 pages=51 -->
+- **Titre** : ÉLEMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
@@ -1832,10 +1816,8 @@ La ligne « Autres variations des dépenses de personnels » correspond notammen
 <!-- p. 52 -->
 <!-- entete-page: 52 PLF – PAP – Budget général / Budget annexe -->
 
-##### COUTS ENTREE-SORTIE
-
 <!-- tableau id=p052-t136 pages=52 -->
-COUTS ENTREE-SORTIE
+- **Titre** : COUTS ENTREE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1846,10 +1828,8 @@ COUTS ENTREE-SORTIE
 | Personnels éducatifs et médicaux sociaux | 38 760 | 53 671 | 59 787 | 34 140 | 46 889 | 52 162 |
 <!-- /tableau -->
 
-##### MESURES CATEGORIELLES
-
 <!-- tableau id=p052-t316 pages=52 -->
-MESURES CATEGORIELLES
+- **Titre** : MESURES CATEGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2026 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1870,20 +1850,16 @@ L’incidence budgétaire des taux de promotion à la hors classe pour 2026, non
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES A PAYER AU 31/12/2025
-
 <!-- tableau id=p053-t245 pages=53 -->
-ESTIMATION DES RESTES A PAYER AU 31/12/2025
+- **Titre** : ESTIMATION DES RESTES A PAYER AU 31/12/2025
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 (RAP 2024) | 20 384 686 | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 y.c. travaux de fin de gestion postérieurs au RAP 2024 | 0 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | 62 575 207 | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | 63 239 211 | Évaluation des engagements non couverts par des paiements au 31/12/2025 | 19 720 682 |
 <!-- /tableau -->
 
-##### ÉCHEANCIER DES CP A OUVRIR
-
 <!-- tableau id=p053-t360 pages=53 -->
-ÉCHEANCIER DES CP A OUVRIR
+- **Titre** : ÉCHEANCIER DES CP A OUVRIR
 
 |  | AE |  | CP 2026 |  | CP 2027 |  | CP 2028 |  | CP au-delà de 2028 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1895,10 +1871,8 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2025
 
 Totaux 58 481 672 17 270 682 0 0
 
-##### CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
-
 <!-- tableau id=p053-t588 pages=53 -->
-CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
+- **Titre** : CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1912,10 +1886,8 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
 
 #### ACTION (24,9 %)
 
-#### 01 – Enseignement pré-élémentaire
-
 <!-- tableau id=p054-t213 pages=54 -->
-01 – Enseignement pré-élémentaire
+- **Titre** : 01 – Enseignement pré-élémentaire
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1953,10 +1925,8 @@ Les crédits de fonctionnement de l’action « Enseignement pré-élémentaire 
 
 #### ACTION (50,6 %)
 
-#### 02 – Enseignement élémentaire
-
 <!-- tableau id=p055-t596 pages=55 -->
-02 – Enseignement élémentaire
+- **Titre** : 02 – Enseignement élémentaire
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2042,10 +2012,8 @@ Ces subventions financent également des partenariats avec les écoles dans le c
 
 #### ACTION (8,4 %)
 
-#### 03 – Besoins éducatifs particuliers
-
 <!-- tableau id=p058-t354 pages=58 -->
-03 – Besoins éducatifs particuliers
+- **Titre** : 03 – Besoins éducatifs particuliers
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2085,10 +2053,8 @@ L’école est un droit pour tous les enfants résidant sur le territoire nation
 
 Les élèves allophones nouvellement arrivés (EANA) sont inscrits dans les classes du cursus ordinaire et bénéficient parallèlement, en fonction des besoins identifiés, d’un soutien linguistique renforcé, notamment dans le cadre d’« unités pédagogiques pour élèves allophones arrivants » (UPE2A). Les élèves allophones nouvellement arrivés (EANA), non scolarisés antérieurement (NSA), ou très peu, dans leur pays d’origine, sont inscrits dans des unités pédagogiques pour élèves allophones arrivants non scolarisés antérieurement (UPE2A-NSA) pour acquérir dans un premier temps le français oral courant, puis des bases en lecture et écriture.
 
-##### Scolarisation des élèves allophones nouvellement arrivés (EANA) dans le premier degré au cours des cinq dernières années
-
 <!-- tableau id=p059-t632 pages=59 -->
-Scolarisation des élèves allophones nouvellement arrivés (EANA) dans le premier degré au cours des cinq dernières années
+- **Titre** : Scolarisation des élèves allophones nouvellement arrivés (EANA) dans le premier degré au cours des cinq dernières années
 
 |  | 2017-2018 | 2018-2019 | 2019-2020 | 2020-2021 | 2021-2022 | 2022-2023 | 2023-2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2100,19 +2066,17 @@ Scolarisation des élèves allophones nouvellement arrivés (EANA) dans le premi
 <!-- p. 60 -->
 <!-- entete-page: 60 PLF – PAP – Budget général / Budget annexe -->
 
-##### Scolarisation des élèves allophones nouvellement arrivés (EANA) dans le second degré au cours des cinq dernières années
-
 <!-- tableau id=p060-t166 pages=60 -->
-Scolarisation des élèves allophones nouvellement arrivés (EANA) dans le second degré au cours des cinq dernières années
+- **Titre** : Scolarisation des élèves allophones nouvellement arrivés (EANA) dans le second degré au cours des cinq dernières années
 
 |  | 2017-2018 | 2018-2019 | 2019-2020 | 2020-2021 | 2021-2022 | 2022-2023 | 2023 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’élèves allophones nouvellement arrivés (EANA) | 33 965 | 37 055 | n.d. | 34 062** | 42 061 | 48 507 | 50 000 |
 | Effectifs d’élèves en UPE2A et UPE2A-NSA * | 22 852 | 25 920 | n.d. | 25 056** | 30 060 | 33 417 | 33772 |
 | Effectifs d’élèves en modules de suivi FLS | 7 506 | 7 903 | n.d. | 6 204** | 8 434 | 9 830 | 8325 |
-<!-- /tableau -->
 
-Source : MENESR-DEPP Champ : Enseignements public et privé, France métropolitaine + DROM (y c Mayotte depuis 2016)
+- **Source** : MENESR-DEPP Champ : Enseignements public et privé, France métropolitaine + DROM (y c Mayotte depuis 2016)
+<!-- /tableau -->
 
 Les nouvelles modalités d’enquête pour l’année 2016-2017 permettent de distinguer le mode d’accompagnement (UPE2A = 12h/semaine minimum ; module de suivi = moins de 12h/semaine) *NSA pour « non scolarisés antérieurement »
 
@@ -2164,10 +2128,8 @@ Les crédits de fonctionnement de l’action « Besoins éducatifs particuliers 
 
 #### ACTION (1,5 %)
 
-#### 04 – Formation des personnels enseignants
-
 <!-- tableau id=p062-t362 pages=62 -->
-04 – Formation des personnels enseignants
+- **Titre** : 04 – Formation des personnels enseignants
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2268,10 +2230,8 @@ Les crédits prévus pour 2026 permettent de financer les formations liées aux 
 
 #### ACTION (8,2 %)
 
-#### 05 – Remplacement
-
 <!-- tableau id=p066-t172 pages=66 -->
-05 – Remplacement
+- **Titre** : 05 – Remplacement
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2293,31 +2253,26 @@ Dans le premier degré, les personnels titulaires remplaçants sont mobilisés, 
 
 Les personnels affectés au remplacement sont principalement des enseignants titulaires qui bénéficient d’une indemnité de sujétion spéciale de remplacement (ISSR) pendant la durée du remplacement. Les modalités d’organisation du remplacement varient d’une académie à l’autre et d’un département à l’autre afin de répondre au mieux aux besoins et spécificités du terrain.
 
-##### Proportion des emplois affectés au remplacement :
-
 <!-- tableau id=p066-t655 pages=66 -->
-Proportion des emplois affectés au remplacement :
+- **Titre** : Proportion des emplois affectés au remplacement :
 
 |  | 2017-2018 | 2018-2019 | 2019-2020 | 2020-2021 | 2021-2022 | 2022-2023 | 2023-2024 | 2024-2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux national | 8,9 % | 9,1 % | 8,8 % | 8,7 % | 8,7 % | 8,7 % | 8,7 % | 8,8 % |
 | › Disparités académiques | 7,4 % | 6,9 % | 7,3 % | 6,6 % | 7,0 % | 6,9 % | 7,0 % | 7,8 % |
 | › | 14 % | 14,7 % | 15,7 % | 17 % | 14,9 % | 17,2 % | 16,6 % | 16 % |
+
+- **Source** : MENESR – DGESCO
+- **Champ** : Enseignement public. France métropolitaine + DROM
 <!-- /tableau -->
-
-Source : MENESR – DGESCO
-
-Champ : Enseignement public. France métropolitaine + DROM
 
 <!-- p. 67 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 67 -->
 
 #### ACTION (5,9 %)
 
-#### 06 – Pilotage et encadrement pédagogique
-
 <!-- tableau id=p067-t172 pages=67 -->
-06 – Pilotage et encadrement pédagogique
+- **Titre** : 06 – Pilotage et encadrement pédagogique
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2340,10 +2295,8 @@ La diversification des missions des directeurs d’école et l’augmentation de
 
 Des actions visant à alléger les tâches administratives ont été mises en place dans le cadre de protocoles de simplification des tâches des directeurs d’école.
 
-##### Décharge des directeurs d’école
-
 <!-- tableau id=p067-t602 pages=67 -->
-Décharge des directeurs d’école
+- **Titre** : Décharge des directeurs d’école
 
 |  |  | 2016-2017 | 2017-2018 | 2018-2019 | 2019-2020 | 2020-2021 | 2021-2022 | 2022-2023 | 2023-2024 | 2024-2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2354,11 +2307,10 @@ Décharge des directeurs d’école
 | › différents taux de décharge | Demi-décharges | 16 % | 16 % | 16 % | 16 % | 16 % | 20 % | 16 % | 16 % | 16 % |
 | ›› | Trois-quarts de décharges |  |  |  |  |  | 3 % |  |  |  |
 | › | Décharges complètes | 6 % | 7 % | 8 % | 9 % | 10 % | 10 % | 16 % | 17 % | 17 % |
+
+- **Source** : MENJ – DGESCO
+- **Champ** : Enseignement public. France métropolitaine + DROM
 <!-- /tableau -->
-
-Source : MENJ – DGESCO
-
-Champ : Enseignement public. France métropolitaine + DROM
 
 <!-- p. 68 -->
 <!-- entete-page: 68 PLF – PAP – Budget général / Budget annexe -->
@@ -2382,10 +2334,8 @@ Les crédits de fonctionnement de l’action « Pilotage et encadrement pédagog
 
 #### ACTION (0,4 %)
 
-#### 07 – Personnels en situations diverses
-
 <!-- tableau id=p069-t172 pages=69 -->
-07 – Personnels en situations diverses
+- **Titre** : 07 – Personnels en situations diverses
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2543,7 +2493,7 @@ Destinés à faciliter la prise en compte des besoins de chaque élève pour lui
 #### 1.1 – Proportion d’élèves ayant une maîtrise satisfaisante des savoirs fondamentaux à l’entrée en 6e
 
 <!-- tableau id=p076-t191 pages=76 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2609,7 +2559,7 @@ Tous ces dispositifs concourent à la consolidation des acquis, tout particuliè
 #### 1.2 – Résultats des élèves aux épreuves écrites de français et de mathématiques au DNB
 
 <!-- tableau id=p077-t625 pages=77-78 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2658,7 +2608,7 @@ C’est pourquoi les cibles affichées pour les trois années à venir sont volo
 #### 1.3 – Écart de taux de réussite au diplôme national du brevet (DNB) entre éducation prioritaire (EP) et hors EP
 
 <!-- tableau id=p079-t244 pages=79 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2704,7 +2654,7 @@ Le renforcement et la mise en place de ces différents dispositifs justifient le
 #### 1.4 – Mixité des filles et des garçons en terminale
 
 <!-- tableau id=p080-t178 pages=80 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2750,7 +2700,7 @@ Ainsi, les trajectoires positives observées autorisent une projection ambitieus
 #### 1.5 – Proportion d'élèves entrant en 3ème avec au moins un an de retard
 
 <!-- tableau id=p081-t270 pages=81 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2790,7 +2740,7 @@ La proportion d’élèves entrant en 3e avec un an de retard, dont la baisse a 
 #### 1.6 – Scolarisation des élèves du second degré en situation de handicap
 
 <!-- tableau id=p082-t178 pages=82 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2861,7 +2811,7 @@ Les relations entre l’école, l’entreprise et le monde de la recherche sont 
 #### 2.1 – Poursuite d'études des nouveaux bacheliers
 
 <!-- tableau id=p084-t242 pages=84 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2918,7 +2868,7 @@ Le « taux de poursuite d’études des nouveaux bacheliers » dans l’enseigne
 #### 2.2 – Taux d’emploi 6 mois après la sortie de formation selon le diplôme préparé
 
 <!-- tableau id=p085-t549 pages=85 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2975,7 +2925,7 @@ La densité du réseau des collèges et des lycées (plus de 7 800 EPLE au nivea
 #### 3.1 – Nombre d'académies bénéficiant d'une dotation équilibrée parmi les 30 académies
 
 <!-- tableau id=p087-t446 pages=87 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3027,7 +2977,7 @@ Les dotations académiques tiennent compte de la structure du réseau des collè
 #### 3.2 – Écart de taux d'encadrement au collège entre éducation prioritaire (EP) et hors EP et proportion des enseignants avec 5 ans d'ancienneté et plus en EP
 
 <!-- tableau id=p088-t363 pages=88 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3077,7 +3027,7 @@ Ainsi la « proportion d’enseignants avec 5 ans et plus d’ancienneté dans u
 #### 3.3 – Pourcentage d'heures d'enseignement non assurées (pour indisponibilité des locaux, absence d'enseignants non remplacés)
 
 <!-- tableau id=p089-t448 pages=89 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3125,7 +3075,7 @@ La maîtrise du « pourcentage d’heures d’enseignement non assurées » trad
 #### 3.4 – Pourcentage d'heures d'enseignement délivrées devant des groupes de dix élèves ou moins
 
 <!-- tableau id=p090-t432 pages=90 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3170,10 +3120,8 @@ En lycée d’enseignement général et technologique (LEGT) pré-bac, le « pou
 
 ##### PRESENTATION DES CREDITS PAR ACTION ET TITRE POUR 2025 ET 2026
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p092-t267 pages=92 lignes="LFI 2025|PLF 2026" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3207,10 +3155,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2026 | 39 646 484 228 | 58 566 543 | 302 803 853 | 40 007 854 624 | 4 865 000 |
 <!-- /tableau -->
 
-##### CREDITS DE PAIEMENTS
-
 <!-- tableau id=p092-t659 pages=92-93 lignes="LFI 2025|PLF 2026" -->
-CREDITS DE PAIEMENTS
+- **Titre** : CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3247,10 +3193,8 @@ CREDITS DE PAIEMENTS
 <!-- p. 93 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 93 -->
 
-##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
-
 <!-- tableau id=p093-t467 pages=93 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
-PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -3275,10 +3219,8 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 <!-- p. 94 -->
 <!-- entete-page: 94 PLF – PAP – Budget général / Budget annexe -->
 
-##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
-
 <!-- tableau id=p094-t152 pages=94 lignes="LFI 2025|PLF 2026" -->
-PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -3325,10 +3267,9 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- p. 95 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 95 -->
 
-##### DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (2)
-
-<!-- tableau id=p095-t151 pages=95 unite="(en millions d'euros)" -->
-DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (2)
+<!-- tableau id=p095-t151 pages=95 -->
+- **Titre** : DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (2)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2024 | Chiffrage 2025 | Chiffrage 2026 |
 | --- | --- | --- | --- | --- |
@@ -3344,10 +3285,8 @@ DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (2)
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p096-t254 pages=96 -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3393,7 +3332,7 @@ Les contrats locaux d’accompagnement (CLA) : 1 480 000 € La mise en place de
 Les conventions « territoires éducatifs ruraux » (TER) : 2 760 000 € Le programme « territoires éducatifs ruraux » vise à renforcer les prises en charge pédagogiques et éducatives des enfants et des jeunes, avant, pendant, autour et après le cadre scolaire, en construisant des solutions appuyées sur une stratégie territoriale ambitieuse et partagée, accompagnée par le ministère chargé de l’Éducation nationale. Pour la rentrée 2026, 50 nouveaux TER sont en cours de labellisation.
 
 <!-- tableau id=p097-t648 pages=97 -->
-La dotation destinée aux EPLE en 2026 s’élève à 51 654 644 € et se répartit par action de la façon suivante :
+- **Titre** : La dotation destinée aux EPLE en 2026 s’élève à 51 654 644 € et se répartit par action de la façon suivante :
 
 | Actions | Montant programmé en 2026 › Dont dispositifs d’égalité des chances |
 | --- | --- |
@@ -3416,7 +3355,7 @@ Un protocole d’accord pour la période 2016-2019 a été signé le 22 juillet 
 Par ailleurs, les deux accords couvrant la période 2009-2011 signés le 4 décembre 2009, avec d’une part, la Société des auteurs, compositeurs et éditeurs de musique (SACEM) pour l’interprétation vivante d’œuvres musicales, l’utilisation d’enregistrements sonores d’œuvres musicales et l’utilisation de vidéo-musiques, et d’autre part, avec la Société des producteurs de cinéma et de télévision (PROCIREP) pour l’utilisation des œuvres cinématographiques et audiovisuelles, ont été reconduits pour la période 2024-2026. Les droits versés à ces deux sociétés sont indexés sur l’indice de l’évolution des salaires dans le secteur des arts, spectacles et activités récréatives.
 
 <!-- tableau id=p098-t448 pages=98 -->
-Le montant de ces contributions au titre du programme 141 pour 2026 est estimé à 954 377 € et se répartit de la façon suivante :
+- **Titre** : Le montant de ces contributions au titre du programme 141 pour 2026 est estimé à 954 377 € et se répartit de la façon suivante :
 
 | Actions | Montant programmé en 2026 |
 | --- | --- |
@@ -3432,7 +3371,7 @@ Le montant de ces contributions au titre du programme 141 pour 2026 est estimé 
 La dotation globale de fonctionnement (DGF) versée au territoire de Polynésie française contribue aux dépenses d’éducation et de fonctionnement des établissements d’enseignement publics du second degré (lycées, collèges et centres d’éducation aux technologies appropriées au développement du territoire - CETAD). La convention n° 099 16 du 22 octobre 2016 conclue entre l’État et la Polynésie Française, applicable au 1er janvier 2017 pour une durée de 10 ans, prévoit que les crédits alloués pour l’année budgétaire en cours sont notifiés par le ministre chargé de l’éducation nationale à la Polynésie française.
 
 <!-- tableau id=p098-t677 pages=98 -->
-La subvention pour 2026 est répartie ainsi :
+- **Titre** : La subvention pour 2026 est répartie ainsi :
 
 | Actions | Montant programmé en 2026 |
 | --- | --- |
@@ -3477,10 +3416,8 @@ La dépense prévue à ce titre pour 2026 s’élève à 29 152 196 €. Elle ti
 
 ##### ÉVOLUTION DU PERIMETRE DU PROGRAMME
 
-##### TRANSFERTS EN CREDITS
-
 <!-- tableau id=p099-t596 pages=99 -->
-TRANSFERTS EN CREDITS
+- **Titre** : TRANSFERTS EN CREDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3494,10 +3431,9 @@ TRANSFERTS EN CREDITS
 
 ##### EMPLOIS ET DEPENSES DE PERSONNEL
 
-##### EMPLOIS REMUNERES PAR LE PROGRAMME
-
-<!-- tableau id=p100-t194 pages=100 unite="(en ETPT)" -->
-EMPLOIS REMUNERES PAR LE PROGRAMME
+<!-- tableau id=p100-t194 pages=100 -->
+- **Titre** : EMPLOIS REMUNERES PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2025 (1) | Effet des mesures de périmètre pour 2026 (2) | Effet des mesures de transfert pour 2026 (3) | Effet des corrections techniques pour 2026 (4) | Impact des schémas d’emplois pour 2026 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2025 sur 2026 | dont impact des schémas d'emplois 2026 sur 2026 | Plafond demandé pour 2026 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3512,10 +3448,9 @@ EMPLOIS REMUNERES PAR LE PROGRAMME
 
 Le plafond autorisé pour 2025 correspond au plafond inscrit en projet de loi de finances pour 2025 corrigé des amendements apportés lors de l’examen du texte. Les données figurant dans la colonne « Effet des corrections techniques pour 2026 » correspondent à des ajustements techniques des plafonds d’emplois des programmes demandés par les académies dans le cadre du programme prévisionnel académique de gestion des ressources humaines (PPAGRH), ainsi qu’à la correction, à la marge, de la répartition du plafond autorisé pour 2026 entre programmes et catégories d’emplois sans impact sur le plafond ministériel de la mission.
 
-##### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p100-t573 pages=100 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p100-t573 pages=100 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3545,10 +3480,9 @@ Le schéma d’emplois du programme connaît une hausse de 2 059 emplois à la r
 
 ##### EFFECTIFS ET ACTIVITES DES SERVICES
 
-##### REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p101-t495 pages=101 unite="(en ETPT)" -->
-REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p101-t495 pages=101 -->
+- **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2025 | PLF 2026 | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2026 | dont extension en année pleine du schéma d'emplois 2025 sur 2026 | dont impact du schéma d'emplois 2026 sur 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3557,7 +3491,9 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 451 082,83 | 451 966,41 | 0,00 | 0,00 | -18,75 | \+902,33 | \+216,00 | \+686,33 |
 <!-- /tableau -->
 
-<!-- tableau id=p101-t614 pages=101 unite="(en ETP)" -->
+<!-- tableau id=p101-t614 pages=101 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois | ETP au 31/12/2026 |
 | --- | --- | --- |
 | Services régionaux | \+2 059,00 | 453 127,10 |
@@ -3565,10 +3501,8 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | \+2 059,00 | 453 804,10 |
 <!-- /tableau -->
 
-##### REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p101-t773 pages=101-102 -->
-REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Action / Sous-action | ETPT |
 | --- | --- |
@@ -3599,10 +3533,8 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 <!-- p. 102 -->
 <!-- entete-page: 102 PLF – PAP – Budget général / Budget annexe -->
 
-##### PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p102-t409 pages=102 -->
-PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2025 | PLF 2026 |
 | --- | --- | --- |
@@ -3693,10 +3625,9 @@ Les indemnités mentionnées ci-dessus sont prévues en tenant compte du niveau 
 
 - le montant des autres cotisations (contribution solidarité autonomie, cotisations aux assurances privées, cotisations aux autres organismes sociaux…) s’élève à 354,99 M€
 
-##### ÉLEMENTS SALARIAUX
-
-<!-- tableau id=p104-t195 pages=104 unite="(en millions d'euros)" -->
-ÉLEMENTS SALARIAUX
+<!-- tableau id=p104-t195 pages=104 -->
+- **Titre** : ÉLEMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
@@ -3738,10 +3669,8 @@ La ligne « Débasage de dépenses au profil atypique » correspond notamment au
 
 La ligne « Autres variations des dépenses de personnels » correspond notamment à la mise en œuvre de la protection sociale complémentaire (PSC) santé et prévoyance (120 M€). Elle inclut également le rebasage de la prime précarité (+24,5 M€), le paiement de la prime de fidélisation territoriale (+15,8 M€), ainsi que diverses autres dépenses et mesures d’économies prévues sur 2026.
 
-##### COUTS ENTREE-SORTIE
-
 <!-- tableau id=p105-t201 pages=105 -->
-COUTS ENTREE-SORTIE
+- **Titre** : COUTS ENTREE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3753,10 +3682,8 @@ COUTS ENTREE-SORTIE
 | Personnels éducatifs et médicaux sociaux | 40 064 | 49 584 | 64 850 | 35 326 | 43 401 | 56 796 |
 <!-- /tableau -->
 
-##### MESURES CATEGORIELLES
-
 <!-- tableau id=p105-t395 pages=105 -->
-MESURES CATEGORIELLES
+- **Titre** : MESURES CATEGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2026 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3778,20 +3705,16 @@ Cette enveloppe finance la poursuite de la revalorisation des enseignants mise e
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES A PAYER AU 31/12/2025
-
 <!-- tableau id=p106-t245 pages=106 -->
-ESTIMATION DES RESTES A PAYER AU 31/12/2025
+- **Titre** : ESTIMATION DES RESTES A PAYER AU 31/12/2025
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 (RAP 2024) | 5 126 715 | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 y.c. travaux de fin de gestion postérieurs au RAP 2024 | 0 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | 423 427 642 | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | 424 500 463 | Évaluation des engagements non couverts par des paiements au 31/12/2025 | 4 143 894 |
 <!-- /tableau -->
 
-##### ÉCHEANCIER DES CP A OUVRIR
-
 <!-- tableau id=p106-t360 pages=106 -->
-ÉCHEANCIER DES CP A OUVRIR
+- **Titre** : ÉCHEANCIER DES CP A OUVRIR
 
 |  | AE |  | CP 2026 |  | CP 2027 |  | CP 2028 |  | CP au-delà de 2028 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3803,10 +3726,8 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2025
 
 Totaux 365 570 396 4 143 894 0 0
 
-##### CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
-
 <!-- tableau id=p106-t588 pages=106 -->
-CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
+- **Titre** : CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3820,10 +3741,8 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
 
 #### ACTION (35,2 %)
 
-#### 01 – Enseignement en collège
-
 <!-- tableau id=p107-t213 pages=107 -->
-01 – Enseignement en collège
+- **Titre** : 01 – Enseignement en collège
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -3935,10 +3854,8 @@ Il prend également en compte une partie du renouvellement des manuels scolaires
 
 #### ACTION (23,3 %)
 
-#### 02 – Enseignement général et technologique en lycée
-
 <!-- tableau id=p111-t472 pages=111 -->
-02 – Enseignement général et technologique en lycée
+- **Titre** : 02 – Enseignement général et technologique en lycée
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -4017,10 +3934,8 @@ Le montant des crédits pédagogiques prévus pour 2026 intègre la dotation con
 
 #### ACTION (13,9 %)
 
-#### 03 – Enseignement professionnel sous statut scolaire
-
 <!-- tableau id=p114-t172 pages=114 -->
-03 – Enseignement professionnel sous statut scolaire
+- **Titre** : 03 – Enseignement professionnel sous statut scolaire
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -4095,10 +4010,8 @@ En application à la rentrée 2023 du décret n° 2023-765 du 11 août 2023 rela
 
 #### ACTION (0,0 %)
 
-#### 04 – Apprentissage
-
 <!-- tableau id=p116-t354 pages=116 -->
-04 – Apprentissage
+- **Titre** : 04 – Apprentissage
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -4163,10 +4076,8 @@ Ces crédits participent au fonctionnement de CFA, sections d’apprentissage et
 
 #### ACTION (6,4 %)
 
-#### 05 – Enseignement post-baccalauréat en lycée
-
 <!-- tableau id=p118-t184 pages=118 -->
-05 – Enseignement post-baccalauréat en lycée
+- **Titre** : 05 – Enseignement post-baccalauréat en lycée
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -4224,10 +4135,8 @@ La certification en langue anglaise est étendue à l’ensemble des élèves de
 
 #### ACTION (3,9 %)
 
-#### 06 – Besoins éducatifs particuliers
-
 <!-- tableau id=p120-t172 pages=120 -->
-06 – Besoins éducatifs particuliers
+- **Titre** : 06 – Besoins éducatifs particuliers
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -4337,10 +4246,8 @@ En effet, les crédits concernant l’achat de matériels pédagogiques destiné
 
 #### ACTION (0,2 %)
 
-#### 07 – Aide à l'insertion professionnelle
-
 <!-- tableau id=p124-t452 pages=124 -->
-07 – Aide à l'insertion professionnelle
+- **Titre** : 07 – Aide à l'insertion professionnelle
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -4425,10 +4332,8 @@ Ce dispositif consiste à détacher de leur entreprise une cinquantaine d’ing�
 
 #### ACTION (1,0 %)
 
-#### 08 – Information et orientation
-
 <!-- tableau id=p127-t250 pages=127 -->
-08 – Information et orientation
+- **Titre** : 08 – Information et orientation
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -4475,10 +4380,8 @@ Les crédits de fonctionnement sont destinés aux frais de déplacement des pers
 
 #### ACTION (0,4 %)
 
-#### 09 – Formation continue des adultes et validation des acquis de l'expérience
-
 <!-- tableau id=p129-t172 pages=129 -->
-09 – Formation continue des adultes et validation des acquis de l'expérience
+- **Titre** : 09 – Formation continue des adultes et validation des acquis de l'expérience
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -4524,10 +4427,8 @@ En outre, le ministère finance par convention les trois centres nationaux de re
 
 #### ACTION (0,7 %)
 
-#### 10 – Formation des personnels enseignants et d'orientation
-
 <!-- tableau id=p130-t492 pages=130 -->
-10 – Formation des personnels enseignants et d'orientation
+- **Titre** : 10 – Formation des personnels enseignants et d'orientation
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -4605,10 +4506,8 @@ Ces crédits couvrent les coûts liés à la gratification des stagiaires titula
 
 #### ACTION (4,4 %)
 
-#### 11 – Remplacement
-
 <!-- tableau id=p133-t172 pages=133 -->
-11 – Remplacement
+- **Titre** : 11 – Remplacement
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -4641,10 +4540,8 @@ En effet, dans les collèges, lycées généraux et technologiques et dans les l
 
 #### ACTION (10,5 %)
 
-#### 12 – Pilotage, administration et encadrement pédagogique
-
 <!-- tableau id=p134-t172 pages=134 -->
-12 – Pilotage, administration et encadrement pédagogique
+- **Titre** : 12 – Pilotage, administration et encadrement pédagogique
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -4667,10 +4564,8 @@ Le chef d’établissement dirige l’EPLE en qualité de représentant de l’�
 
 Les personnels de direction travaillent avec les représentants des collectivités territoriales et veillent au développement de partenariats avec le monde économique, social et culturel. Ils collaborent avec les autres services de l’État, travaillent de concert avec les corps d’inspection pédagogique et les autres chefs d’établissement, afin d’améliorer la qualité de l’offre éducative. Dans le cadre du protocole « Parcours professionnels carrières rémunération » (PPCR), le corps des personnels de direction a été revalorisé au 1er septembre 2017. Les décrets n° 2017-955 et n° 2017-958 du 10 mai 2017 ont restructuré ce corps en deux grades, mis en place une nouvelle grille indiciaire et créé un échelon spécial au sein de la hors classe. En 2020, le décret statutaire n° 2001-1174 du 11 décembre 2001 a été modifié pour faciliter l’entrée dans le corps et renouveler les viviers notamment par la création d’un concours de « troisième voie » permettant d’intégrer des actifs justifiant d’une expérience professionnelle managériale dans le secteur privé ou associatif.
 
-##### Personnels de direction et d’administration des établissements
-
 <!-- tableau id=p134-t680 pages=134 -->
-Personnels de direction et d’administration des établissements
+- **Titre** : Personnels de direction et d’administration des établissements
 
 |  | 2015-2016 | 2016-2017 | 2017-2018 | 2018-2019 | 2019-2020 | 2020-2021 | 2021-2022 | 2022-2023 | 2023-2024 | 2024-2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4679,9 +4574,9 @@ Personnels de direction et d’administration des établissements
 | Personnels administratifs | 30 377 | 30 409 | 30 299 | 30 104 | 29 745 | 29 523 | 29 080 | 28840 | 28681 | 28798 |
 | dont catégorie A | 5 624 | 5 693 | 5 674 | 5 668 | 5 680 | 5 704 | 5 628 | 5808 | 5966 | 6218 |
 | TOTAL | 43 676 | 43 849 | 43 711 | 43 611 | 43 082 | 48 728 | 48 141 | 42191 | 42099 | 42321 |
-<!-- /tableau -->
 
-Source : MENESR – DEPP.
+- **Source** : MENESR – DEPP.
+<!-- /tableau -->
 
 <!-- p. 135 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 135 -->
@@ -4698,10 +4593,8 @@ Ils peuvent être amenés à conseiller les chefs d’établissement à la deman
 
 Les IA-IPR et les IEN sont également en relation fonctionnelle avec l’inspection générale de l’éducation, du sport et de la recherche (IGÉSR). Annoncé le lundi 17 mars 2025, le plan « Brisons le silence, agissons ensemble » prévoit le redéploiement de personnels au profit de l’inspection sur les deux rentrées scolaires 2025 et 2026 afin de renforcer les contrôles au sein des établissements privés sous contrat. A ce titre, dix emplois supplémentaires sont redéployés dans le second degré dès la rentrée 2025.
 
-##### Potentiel de pilotage
-
 <!-- tableau id=p135-t529 pages=135 -->
-Potentiel de pilotage
+- **Titre** : Potentiel de pilotage
 
 |  | 2015-2016 | 2016-2017 | 2017-2018 | 2018-2019 | 2019-2020 | 2020-2021 | 2021-2022 | 2022-2023 | 2023-2024 | 2024-2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4709,9 +4602,9 @@ Potentiel de pilotage
 | Nb d’IEN (ET-EG) | 488 | 535 | 536 | 539 | 547 | 545 | 559 | 556 | 563 | 576 |
 | Nb d’IEN-IO | 114 | 104 | 109 | 118 | 120 | 112 | 115 | 116 | 121 | 114 |
 | TOTAL | 1 814 | 1 802 | 1866 | 1 788 | 1 819 | 1 864 | 1885 | 1937 | 1993 | 2013 |
-<!-- /tableau -->
 
-Source : MENESR - DEPP Champ : personnels rémunérés au titre de l’Éducation nationale, en activité au 30 novembre, France métropolitaine + DROM hors Mayotte.
+- **Source** : MENESR - DEPP Champ : personnels rémunérés au titre de l’Éducation nationale, en activité au 30 novembre, France métropolitaine + DROM hors Mayotte.
+<!-- /tableau -->
 
 ##### JUSTIFICATION DES CRÉDITS
 
@@ -4722,10 +4615,8 @@ Les crédits de fonctionnement sont destinés aux frais de déplacement des pers
 
 #### ACTION (0,3 %)
 
-#### 13 – Personnels en situations diverses
-
 <!-- tableau id=p136-t172 pages=136 -->
-13 – Personnels en situations diverses
+- **Titre** : 13 – Personnels en situations diverses
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -4863,7 +4754,7 @@ Les instances de représentation et d’expression, tels les délégués de clas
 #### 1.1 – Taux d'absentéisme des élèves
 
 <!-- tableau id=p143-t724 pages=143 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4911,7 +4802,7 @@ La réforme en cours de la voie professionnelle, notamment l’allocation destin
 #### 1.2 – Taux d'incidents graves pour 1 000 élèves
 
 <!-- tableau id=p145-t178 pages=145 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4961,7 +4852,7 @@ Le travail de fond mené sur les facteurs de la violence scolaire, associé à l
 #### 1.3 – Taux de participation des lycéens aux élections des "Conseils des délégués pour la vie lycéenne" (CVL)
 
 <!-- tableau id=p146-t374 pages=146 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5039,7 +4930,7 @@ Le troisième indicateur permet d’apprécier la prise en charge des élèves e
 #### 2.1 – Proportion d’élèves ayant bénéficié de visites médicales et de dépistage obligatoires
 
 <!-- tableau id=p148-t411 pages=148 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5078,7 +4969,7 @@ Pour l’ensemble des élèves soumis à un dépistage infirmier au cours de leu
 #### 2.2 – Proportion d'élèves considérés comme harcelés
 
 <!-- tableau id=p149-t464 pages=149 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5139,7 +5030,7 @@ L’engagement du ministère dans la lutte contre le harcèlement et le cyberhar
 #### 2.3 – Taux de couverture des prescriptions des commissions des droits et de l'autonomie des personnes handicapées pour la scolarisation des élèves en situation de handicap
 
 <!-- tableau id=p151-t192 pages=151 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5187,10 +5078,8 @@ La mise à disposition de matériel pédagogique adapté, après avis de la CDAP
 
 ##### PRESENTATION DES CREDITS PAR ACTION ET TITRE POUR 2025 ET 2026
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p153-t267 pages=153 lignes="LFI 2025|PLF 2026" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5212,10 +5101,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2026 | 5 631 528 394 | 51 341 983 | 2 391 659 179 | 8 074 529 556 | 1 000 000 |
 <!-- /tableau -->
 
-##### CREDITS DE PAIEMENTS
-
 <!-- tableau id=p153-t528 pages=153 lignes="LFI 2025|PLF 2026" -->
-CREDITS DE PAIEMENTS
+- **Titre** : CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5240,10 +5127,8 @@ CREDITS DE PAIEMENTS
 <!-- p. 154 -->
 <!-- entete-page: 154 PLF – PAP – Budget général / Budget annexe -->
 
-##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
-
 <!-- tableau id=p154-t152 pages=154 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
-PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -5265,10 +5150,8 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 | + | Prévision indicative 2028 | 8 131 686 209 | 950 000 | 8 131 301 409 | 950 000 |
 <!-- /tableau -->
 
-##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
-
 <!-- tableau id=p154-t465 pages=154 lignes="LFI 2025|PLF 2026" -->
-PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -5317,10 +5200,9 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 
 Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc ») en 2026, le montant pris en compte dans le total 2026 correspond au dernier chiffrage connu (montant 2025 ou 2024); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-##### DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (1)
-
-<!-- tableau id=p155-t413 pages=155 unite="(en millions d'euros)" -->
-DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (1)
+<!-- tableau id=p155-t413 pages=155 -->
+- **Titre** : DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2024 | Chiffrage 2025 | Chiffrage 2026 |
 | --- | --- | --- | --- | --- |
@@ -5328,10 +5210,9 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (1)
 | Coût total des dépenses fiscales |  | 221 | 229 |  |
 <!-- /tableau -->
 
-##### DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (1)
-
-<!-- tableau id=p155-t578 pages=155 unite="(en millions d'euros)" -->
-DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (1)
+<!-- tableau id=p155-t578 pages=155 -->
+- **Titre** : DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2024 | Chiffrage 2025 | Chiffrage 2026 |
 | --- | --- | --- | --- | --- |
@@ -5346,10 +5227,8 @@ DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (1)
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p156-t254 pages=156 -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5409,10 +5288,8 @@ Depuis la rentrée 2024, des pôles d’appui à la scolarisation (PAS) se subst
 
 ##### ÉVOLUTION DU PERIMETRE DU PROGRAMME
 
-##### TRANSFERTS EN CREDITS
-
 <!-- tableau id=p157-t624 pages=157 -->
-TRANSFERTS EN CREDITS
+- **Titre** : TRANSFERTS EN CREDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5426,10 +5303,9 @@ TRANSFERTS EN CREDITS
 
 ##### EMPLOIS ET DEPENSES DE PERSONNEL
 
-##### EMPLOIS REMUNERES PAR LE PROGRAMME
-
-<!-- tableau id=p158-t194 pages=158 unite="(en ETPT)" -->
-EMPLOIS REMUNERES PAR LE PROGRAMME
+<!-- tableau id=p158-t194 pages=158 -->
+- **Titre** : EMPLOIS REMUNERES PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2025 (1) | Effet des mesures de périmètre pour 2026 (2) | Effet des mesures de transfert pour 2026 (3) | Effet des corrections techniques pour 2026 (4) | Impact des schémas d’emplois pour 2026 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2025 sur 2026 | dont impact des schémas d'emplois 2026 sur 2026 | Plafond demandé pour 2026 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5443,10 +5319,9 @@ EMPLOIS REMUNERES PAR LE PROGRAMME
 
 La mesure de périmètre (2 667 ETPT) correspond à la poursuite du passage sur le titre 2 des assistants d’éducation (AED) dès lors qu’ils signent un contrat à durée indéterminée avec le rectorat (les AED en CDD demeurant rémunérés par les EPLE sur les crédits hors titre 2), la prévision 2026 prend en compte un volume de CDIsation de 867 ETPT en 2026 en plus de l’extension en année pleine des bascules de 2025. Les données figurant dans la colonne « Effets des corrections techniques pour 2026 » correspondent à des ajustements techniques des plafonds d’emplois des programmes demandés par les académies dans le cadre du programme prévisionnel académique de gestion des ressources humaines (PPAGRH), ainsi qu’à la correction, à la marge, de la répartition du plafond autorisé pour 2026 entre programmes et catégories d’emplois sans impact sur le plafond ministériel de la mission.
 
-##### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p158-t578 pages=158 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p158-t578 pages=158 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5473,10 +5348,9 @@ Le schéma d’emplois du programme connaît une hausse de 1 590 emplois à la r
 
 ##### EFFECTIFS ET ACTIVITES DES SERVICES
 
-##### REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p159-t503 pages=159 unite="(en ETPT)" -->
-REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p159-t503 pages=159 -->
+- **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2025 | PLF 2026 | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2026 | dont extension en année pleine du schéma d'emplois › 2025 sur 2026 | dont impact du schéma d'emplois › 2026 sur 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5484,7 +5358,9 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 124 815,00 | 129 577,33 | 0,00 | \+2 666,67 | 119,00 | \+1 976,66 | \+1 446,66 | \+530,00 |
 <!-- /tableau -->
 
-<!-- tableau id=p159-t608 pages=159 unite="(en ETP)" -->
+<!-- tableau id=p159-t608 pages=159 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois | ETP au 31/12/2026 |
 | --- | --- | --- |
 | Services régionaux | \+1 590,00 | 127 409,00 |
@@ -5496,10 +5372,8 @@ Les données ci-dessus sont présentées en ETPT pour le premier tableau et en E
 <!-- p. 160 -->
 <!-- entete-page: 160 PLF – PAP – Budget général / Budget annexe -->
 
-##### REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p160-t151 pages=160 -->
-REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Action / Sous-action | ETPT |
 | --- | --- |
@@ -5513,10 +5387,8 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 | Total | 129 577,33 |
 <!-- /tableau -->
 
-##### PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p160-t378 pages=160 -->
-PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2025 | PLF 2026 |
 | --- | --- | --- |
@@ -5609,10 +5481,9 @@ Cotisations sociales (part employeur) : 1 786,6 M€ se répartissant ainsi :
 <!-- p. 162 -->
 <!-- entete-page: 162 PLF – PAP – Budget général / Budget annexe -->
 
-##### ÉLEMENTS SALARIAUX
-
-<!-- tableau id=p162-t156 pages=162 unite="(en millions d'euros)" -->
-ÉLEMENTS SALARIAUX
+<!-- tableau id=p162-t156 pages=162 -->
+- **Titre** : ÉLEMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
@@ -5656,10 +5527,8 @@ La ligne « Autres variations des dépenses de personnels » correspond notammen
 <!-- p. 163 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 163 -->
 
-##### COUTS ENTREE-SORTIE
-
 <!-- tableau id=p163-t176 pages=163 -->
-COUTS ENTREE-SORTIE
+- **Titre** : COUTS ENTREE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5670,10 +5539,8 @@ COUTS ENTREE-SORTIE
 | Personnels éducatifs et médicaux sociaux | 40 191 | 51 292 | 57 867 | 35 565 | 44 105 | 50 736 |
 <!-- /tableau -->
 
-##### MESURES CATEGORIELLES
-
 <!-- tableau id=p163-t356 pages=163 -->
-MESURES CATEGORIELLES
+- **Titre** : MESURES CATEGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2026 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5693,20 +5560,16 @@ Cette légère baisse est due à l’effet en année pleine d’une baisse de la
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES A PAYER AU 31/12/2025
-
 <!-- tableau id=p164-t245 pages=164 -->
-ESTIMATION DES RESTES A PAYER AU 31/12/2025
+- **Titre** : ESTIMATION DES RESTES A PAYER AU 31/12/2025
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 (RAP 2024) | 6 767 471 | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 y.c. travaux de fin de gestion postérieurs au RAP 2024 | 0 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | 2 616 033 000 | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | 2 624 332 671 | Évaluation des engagements non couverts par des paiements au 31/12/2025 | 0 |
 <!-- /tableau -->
 
-##### ÉCHEANCIER DES CP A OUVRIR
-
 <!-- tableau id=p164-t360 pages=164 -->
-ÉCHEANCIER DES CP A OUVRIR
+- **Titre** : ÉCHEANCIER DES CP A OUVRIR
 
 |  | AE |  | CP 2026 |  | CP 2027 |  | CP 2028 |  | CP au-delà de 2028 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5718,10 +5581,8 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2025
 
 Totaux 2 448 231 562 0 0 0
 
-##### CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
-
 <!-- tableau id=p164-t588 pages=164 -->
-CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
+- **Titre** : CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5735,10 +5596,8 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
 
 #### ACTION (35,5 %)
 
-#### 01 – Vie scolaire et éducation à la responsabilité
-
 <!-- tableau id=p165-t213 pages=165 -->
-01 – Vie scolaire et éducation à la responsabilité
+- **Titre** : 01 – Vie scolaire et éducation à la responsabilité
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -5860,10 +5719,8 @@ La dotation prévue au PLF 2026 de 12 728 100 € finance les 1 500 contrats d�
 
 #### ACTION (9,3 %)
 
-#### 02 – Santé scolaire
-
 <!-- tableau id=p169-t262 pages=169 -->
-02 – Santé scolaire
+- **Titre** : 02 – Santé scolaire
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -5920,10 +5777,8 @@ Il est prévu en 2026 de verser aux collectivités qui continuent de prendre en 
 
 #### ACTION (38,5 %)
 
-#### 03 – Inclusion scolaire des élèves en situation de handicap
-
 <!-- tableau id=p171-t276 pages=171 -->
-03 – Inclusion scolaire des élèves en situation de handicap
+- **Titre** : 03 – Inclusion scolaire des élèves en situation de handicap
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -6001,10 +5856,8 @@ Il s’agit des frais de déplacement des AESH dans le cadre de leur formation a
 
 #### ACTION (13,8 %)
 
-#### 04 – Action sociale
-
 <!-- tableau id=p174-t172 pages=174 -->
-04 – Action sociale
+- **Titre** : 04 – Action sociale
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -6083,10 +5936,8 @@ En outre, la circulaire du 21 juin 2022 applicable depuis la rentrée scolaire 2
 
 #### ACTION (1,0 %)
 
-#### 05 – Politique de l'internat et établissements à la charge de l'Etat
-
 <!-- tableau id=p176-t548 pages=176 -->
-05 – Politique de l'internat et établissements à la charge de l'Etat
+- **Titre** : 05 – Politique de l'internat et établissements à la charge de l'Etat
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -6137,10 +5988,8 @@ Cette dotation intègre par ailleurs les crédits versés à une association d�
 
 #### ACTION (2,0 %)
 
-#### 06 – Actions éducatives complémentaires aux enseignements
-
 <!-- tableau id=p178-t184 pages=178 -->
-06 – Actions éducatives complémentaires aux enseignements
+- **Titre** : 06 – Actions éducatives complémentaires aux enseignements
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -6266,10 +6115,8 @@ Les objectifs du pass Culture scolaire sont les suivants :
 <!-- p. 182 -->
 <!-- entete-page: 182 PLF – PAP – Budget général / Budget annexe -->
 
-#### ACTION 07 – Scolarisation à 3 ans
-
 <!-- tableau id=p182-t167 pages=182 -->
-ACTION 07 – Scolarisation à 3 ans
+- **Titre** : ACTION 07 – Scolarisation à 3 ans
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -6291,10 +6138,8 @@ A compter de 2026, ces crédits sont inscrits au programme 119 « Concours finan
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
-
 <!-- tableau id=p183-t199 pages=183 -->
-RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
+- **Titre** : RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
 | Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -6308,10 +6153,8 @@ Crédits correspondants à la part collective du Pass culture. L’absence de cr
 
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
-
 <!-- tableau id=p183-t486 pages=183 -->
-SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
+- **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -6406,9 +6249,9 @@ Le financement par l’État obéit au principe de parité avec l’enseignement
 | LP | 90 519 | 92 042 | 91 410 | 90 511 | 87 225 | 85 312 | 80 988 | 79 617 | 78 242 | 76 723 | 74 768 | 74 642 | 120 471 |
 | Total 2d degré y compris post bac et EREA | 1 188 635 | 1 197 770 | 1 201 196 | 1 210 995 | 1 222 454 | 1 234 667 | 1 239 714 | 1 248 368 | 1 254 688 | 1 259 441 | 1 249 344 | 1 249 883 | 1 191 447 |
 | Total | 2 060 044 | 2 067 627 | 2 079 149 | 2 097 763 | 2 116 857 | 2 130 529 | 2 130 833 | 2 131 229 | 2 123 509 | 2 121 509 | 2 102 307 | 2 097 526 | 2 041 578 |
-<!-- /tableau -->
 
-Source : MENESR – DEPP. Champ : privé sous contrat, France métropolitaine + DROM à partir de 2011.
+- **Source** : MENESR – DEPP. Champ : privé sous contrat, France métropolitaine + DROM à partir de 2011.
+<!-- /tableau -->
 
 Environnement (partenaires / co-financeurs) Les principaux partenaires et co-financeurs sont :
 
@@ -6484,7 +6327,7 @@ Ainsi, les évaluations obligatoires en début de CP permettent l’analyse des 
 #### 1.1 – Proportion d’élèves ayant une maîtrise satisfaisante des savoirs fondamentaux à l’entrée en CP
 
 <!-- tableau id=p191-t191 pages=191 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6544,7 +6387,7 @@ Compte tenu des résultats observés lors des évaluations précédentes, ainsi 
 #### 1.2 – Proportion d’élèves ayant une maîtrise satisfaisante des savoirs fondamentaux à l’entrée en CM1
 
 <!-- tableau id=p192-t462 pages=192 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6590,7 +6433,7 @@ Cette évaluation standardisée a été instaurée à la rentrée de l’année 
 #### 1.3 – Proportion d’élèves ayant une maîtrise satisfaisante des savoirs fondamentaux à l’entrée en 6e
 
 <!-- tableau id=p193-t479 pages=193 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6636,7 +6479,7 @@ Au regard des dispositifs mis en œuvre dès la maternelle ainsi que de l’évo
 #### 1.4 – Proportion d'élèves venant du privé et entrant en sixième avec au moins un an de retard
 
 <!-- tableau id=p194-t534 pages=194 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6684,7 +6527,7 @@ Destinés à faciliter la prise en compte des besoins et capacités de chaque é
 #### 2.1 – Résultats des élèves aux épreuves écrites de français et de mathématiques au DNB
 
 <!-- tableau id=p196-t191 pages=196 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6734,7 +6577,7 @@ La révision du mode de notation aux épreuves du DNB qui interviendra à compte
 #### 2.2 – Mixité des filles et des garçons en terminale
 
 <!-- tableau id=p197-t385 pages=197 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6780,7 +6623,7 @@ La mise en œuvre combinée de ces actions devrait contribuer à la réalisation
 #### 2.3 – Proportion d'élèves entrant en 3ème avec au moins un an de retard
 
 <!-- tableau id=p198-t462 pages=198 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6834,7 +6677,7 @@ Le système scolaire doit non seulement permettre à chacun de réussir dans le 
 #### 3.1 – Poursuite d'études des nouveaux bacheliers
 
 <!-- tableau id=p200-t172 pages=200 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6897,7 +6740,7 @@ De plus, les mesures issues de l’accord conclu en 2023 par le ministre de l’
 #### 3.2 – Taux d’emploi 6 mois après la sortie de formation selon le diplôme préparé
 
 <!-- tableau id=p201-t567 pages=201 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6958,7 +6801,7 @@ Pour atteindre l’objectif général d’équité, l’institution veille à ce
 #### 4.1 – Scolarisation des élèves en situation de handicap dans l'enseignement primaire et secondaire
 
 <!-- tableau id=p203-t488 pages=203 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7006,7 +6849,7 @@ Le renforcement de l’école inclusive incite à des cibles ambitieuses mais r�
 #### 4.2 – Nombre d'académies bénéficiant d'une dotation globale équilibrée parmi les 30 académies
 
 <!-- tableau id=p204-t716 pages=204 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7050,10 +6893,8 @@ Au moment où elle est effectuée, cette répartition s’appuie très largement
 
 ##### PRESENTATION DES CREDITS PAR ACTION ET TITRE POUR 2025 ET 2026
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p206-t267 pages=206 lignes="LFI 2025|PLF 2026" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7085,10 +6926,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2026 | 7 974 120 679 | 3 695 516 | 896 675 127 | 8 874 491 322 | 5 000 |
 <!-- /tableau -->
 
-##### CREDITS DE PAIEMENTS
-
 <!-- tableau id=p206-t637 pages=206-207 lignes="LFI 2025|PLF 2026" -->
-CREDITS DE PAIEMENTS
+- **Titre** : CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7123,10 +6962,8 @@ CREDITS DE PAIEMENTS
 <!-- p. 207 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 207 -->
 
-##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
-
 <!-- tableau id=p207-t423 pages=207 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
-PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -7151,10 +6988,8 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 <!-- p. 208 -->
 <!-- entete-page: 208 PLF – PAP – Budget général / Budget annexe -->
 
-##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
-
 <!-- tableau id=p208-t152 pages=208 lignes="LFI 2025|PLF 2026" -->
-PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -7189,10 +7024,8 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p209-t254 pages=209 -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7215,10 +7048,9 @@ Conformément aux engagements pris par le Gouvernement, le projet de loi de fina
 
 ##### EMPLOIS ET DEPENSES DE PERSONNEL
 
-##### EMPLOIS REMUNERES PAR LE PROGRAMME
-
-<!-- tableau id=p209-t728 pages=209-210 unite="(en ETPT)" -->
-EMPLOIS REMUNERES PAR LE PROGRAMME
+<!-- tableau id=p209-t728 pages=209-210 -->
+- **Titre** : EMPLOIS REMUNERES PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2025 (1) | Effet des › mesures de › périmètre pour 2026 (2) | Effet des › mesures de › transfert pour 2026 (3) | Effet des › corrections techniques pour 2026 (4) | Impact des schémas d’emplois pour 2026 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois › 2025 sur 2026 | dont impact des schémas d'emplois › 2026 sur 2026 | Plafond demandé pour 2026 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7233,10 +7065,9 @@ EMPLOIS REMUNERES PAR LE PROGRAMME
 
 Les données figurant dans la colonne « Effet des corrections techniques pour 2026 » correspondent à la correction de la répartition du plafond autorisé pour 2026 entre programmes et catégories d’emplois sans impact sur le plafond ministériel de la mission.
 
-##### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p210-t358 pages=210 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p210-t358 pages=210 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7261,10 +7092,9 @@ Le schéma d’emplois du programme « Enseignement privé du premier et du seco
 
 ##### EFFECTIFS ET ACTIVITES DES SERVICES
 
-##### REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p211-t272 pages=211 unite="(en ETPT)" -->
-REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p211-t272 pages=211 -->
+- **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2025 | PLF 2026 | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2026 | dont extension en année pleine du schéma d'emplois › 2025 sur 2026 | dont impact du schéma d'emplois › 2026 sur 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7272,7 +7102,9 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 132 606,92 | 132 343,00 | 0,00 | 0,00 | -243,00 | -20,93 | -39,60 | \+18,67 |
 <!-- /tableau -->
 
-<!-- tableau id=p211-t377 pages=211 unite="(en ETP)" -->
+<!-- tableau id=p211-t377 pages=211 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois | ETP au 31/12/2026 |
 | --- | --- | --- |
 | Services régionaux | \+56,00 | 130 927,93 |
@@ -7281,10 +7113,8 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
 Les données ci-dessus sont présentées en ETPT pour le premier tableau et en ETP pour le second. La rubrique « Services régionaux » regroupe les effectifs pris en charge financièrement par les services déconcentrés du ministère chargé de l’Éducation nationale, soit la population des personnels enseignants intervenant dans les établissements privés sous contrat.
 
-##### REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p211-t570 pages=211 -->
-REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Action / Sous-action | ETPT |
 | --- | --- |
@@ -7306,10 +7136,8 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 <!-- p. 212 -->
 <!-- entete-page: 212 PLF – PAP – Budget général / Budget annexe -->
 
-##### PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p212-t151 pages=212 -->
-PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2025 | PLF 2026 |
 | --- | --- | --- |
@@ -7408,10 +7236,9 @@ Cotisations sociales (part employeur), RETREP et RAR : 2 116,8 M€ se répartis
 <!-- p. 214 -->
 <!-- entete-page: 214 PLF – PAP – Budget général / Budget annexe -->
 
-##### ÉLEMENTS SALARIAUX
-
-<!-- tableau id=p214-t156 pages=214 unite="(en millions d'euros)" -->
-ÉLEMENTS SALARIAUX
+<!-- tableau id=p214-t156 pages=214 -->
+- **Titre** : ÉLEMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
@@ -7457,10 +7284,8 @@ La ligne « Rebasage de dépenses au profil atypique - hors GIPA » correspond p
 
 La ligne « Autres variations des dépenses de personnel » correspond notamment à la mise en œuvre de la protection sociale complémentaire (PSC) santé et prévoyance (41,7 M€). Elle inclut également l’abondement du RAR au titre de la revalorisation de 2022 (+4,6 M€), le rebasage de la prime de précarité (+20,5 M€), la prise en compte d’une baisse tendancielle des dépenses liées au régime temporaire de retraite des maîtres des établissements d’enseignement privé (-7 M€) ainsi que diverses autres dépenses et mesures d’économies prévues en 2026.
 
-##### COUTS ENTREE-SORTIE
-
 <!-- tableau id=p215-t213 pages=215 -->
-COUTS ENTREE-SORTIE
+- **Titre** : COUTS ENTREE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7469,10 +7294,8 @@ COUTS ENTREE-SORTIE
 | Enseignants stagiaires | 32 523 | 32 997 | 33 234 | 24 100 | 24 508 | 24 712 |
 <!-- /tableau -->
 
-##### MESURES CATEGORIELLES
-
 <!-- tableau id=p215-t366 pages=215 -->
-MESURES CATEGORIELLES
+- **Titre** : MESURES CATEGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2026 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7490,20 +7313,16 @@ Au total, les mesures catégorielles représentent une enveloppe estimée à 0,6
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES A PAYER AU 31/12/2025
-
 <!-- tableau id=p216-t245 pages=216 -->
-ESTIMATION DES RESTES A PAYER AU 31/12/2025
+- **Titre** : ESTIMATION DES RESTES A PAYER AU 31/12/2025
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 (RAP 2024) | 1 394 727 | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 y.c. travaux de fin de gestion postérieurs au RAP 2024 | 0 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | 892 518 207 | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | 892 518 207 | Évaluation des engagements non couverts par des paiements au 31/12/2025 | 1 394 728 |
 <!-- /tableau -->
 
-##### ÉCHEANCIER DES CP A OUVRIR
-
 <!-- tableau id=p216-t360 pages=216 -->
-ÉCHEANCIER DES CP A OUVRIR
+- **Titre** : ÉCHEANCIER DES CP A OUVRIR
 
 |  | AE |  | CP 2026 |  | CP 2027 |  | CP 2028 |  | CP au-delà de 2028 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7515,10 +7334,8 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2025
 
 Totaux 900 375 643 1 394 728 0 0
 
-##### CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
-
 <!-- tableau id=p216-t588 pages=216 -->
-CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
+- **Titre** : CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7532,10 +7349,8 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
 
 #### ACTION (6,9 %)
 
-#### 01 – Enseignement pré-élémentaire
-
 <!-- tableau id=p217-t213 pages=217 -->
-01 – Enseignement pré-élémentaire
+- **Titre** : 01 – Enseignement pré-élémentaire
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -7566,10 +7381,8 @@ De nouveaux programmes d’enseignement pour le développement et la structurati
 
 Les classes maternelles sont confiées, dans les classes sous contrat simple, à des maîtres agréés, et, dans les classes sous contrat d’association, à des maîtres contractuels. Près de 10 000 personnes enseignent majoritairement à des élèves de classe pré-élémentaire.
 
-##### L’enseignement pré-élémentaire : 2024-2025
-
 <!-- tableau id=p218-t193 pages=218 -->
-L’enseignement pré-élémentaire : 2024-2025
+- **Titre** : L’enseignement pré-élémentaire : 2024-2025
 
 | Âge | Nombre d’élèves |
 | --- | --- |
@@ -7578,18 +7391,15 @@ L’enseignement pré-élémentaire : 2024-2025
 | 4 ans | 89 117 |
 | 5 ans et plus | 91 822 |
 | Total | 286 024 |
+
+- **Source** : MENESR - DEPP.
+- **Champ** : privé sous contrat, France métropolitaine + DROM.
 <!-- /tableau -->
-
-Source : MENESR - DEPP.
-
-Champ : privé sous contrat, France métropolitaine + DROM.
 
 #### ACTION (18,2 %)
 
-#### 02 – Enseignement élémentaire
-
 <!-- tableau id=p218-t425 pages=218 -->
-02 – Enseignement élémentaire
+- **Titre** : 02 – Enseignement élémentaire
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -7632,7 +7442,7 @@ La réduction des inégalités territoriales constitue également un puissant le
 Ces enseignants peuvent exercer la fonction de directeur d’école, fonction relevant d’un statut de droit privé, mais pour laquelle ils bénéficient à ce titre du même régime de décharge de service que les directeurs des écoles publiques (un quart de décharge, soit une journée par semaine, un tiers de décharge, soit une journée et demie par semaine, une demi-décharge ou une décharge complète). Depuis le 1er septembre 2017, les décharges varient selon le nombre de classes placées sous leur responsabilité.
 
 <!-- tableau id=p220-t233 pages=220 -->
-L’enseignement élémentaire : 2024-2025
+- **Titre** : L’enseignement élémentaire : 2024-2025
 
 |  |  |
 | --- | --- |
@@ -7643,16 +7453,14 @@ L’enseignement élémentaire : 2024-2025
 | 9 ans | 116 438 |
 | 10 ans | 117 402 |
 | 11 ans ou plus | 7 039 |
-<!-- /tableau -->
 
-Source : MENESR - DEPP. Champ : privé sous contrat, France métropolitaine + DROM.
+- **Source** : MENESR - DEPP. Champ : privé sous contrat, France métropolitaine + DROM.
+<!-- /tableau -->
 
 #### ACTION (25,7 %)
 
-#### 03 – Enseignement en collège
-
 <!-- tableau id=p220-t464 pages=220 -->
-03 – Enseignement en collège
+- **Titre** : 03 – Enseignement en collège
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -7725,22 +7533,18 @@ Dans le cadre de leur « parcours Avenir », sont proposés à tous les élèves
 
 Cette action regroupe les crédits de rémunération des 45 503 maîtres enseignant dans les collèges de l’enseignement privé sous contrat.
 
-##### Évolution des effectifs (en milliers)
-
 <!-- tableau id=p223-t452 pages=223 -->
-Évolution des effectifs (en milliers)
+- **Titre** : Évolution des effectifs (en milliers)
 
 | Année scolaire | 2011-2012 | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 | 2017-2018 | 2018-2019 | 2019-2020 | 2020-2021 | 2021-2022 | 2022-2023 | 2023-2024 | 2024-2025 | Prévisions à la rentrée scolaire 2025-2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’élèves | 679,7 | 685,8 | 689,2 | 692,1 | 693,8 | 699,1 | 708,6 | 714,7 | 720,3 | 722,3 | 725,5 | 726,2 | 726,5 | 727,0 | 725,3 |
+
+- **Source** : MENESR– DEPP Champ : Effectifs d’élèves des collèges d’enseignement privés sous contrat (avec enseignement spécialisé), France métropolitaine + DROM, en milliers
 <!-- /tableau -->
 
-Source : MENESR– DEPP Champ : Effectifs d’élèves des collèges d’enseignement privés sous contrat (avec enseignement spécialisé), France métropolitaine + DROM, en milliers
-
-##### Le premier cycle privé sous contrat en 2024-2025
-
 <!-- tableau id=p223-t607 pages=223 -->
-Le premier cycle privé sous contrat en 2024-2025
+- **Titre** : Le premier cycle privé sous contrat en 2024-2025
 
 |  |  |  |
 | --- | --- | --- |
@@ -7767,10 +7571,8 @@ Champ : Effectifs d’élèves des divisions sous contrat des établissements pr
 
 #### ACTION (17,1 %)
 
-#### 04 – Enseignement général et technologique en lycée
-
 <!-- tableau id=p224-t251 pages=224 -->
-04 – Enseignement général et technologique en lycée
+- **Titre** : 04 – Enseignement général et technologique en lycée
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -7811,19 +7613,16 @@ Cette action regroupe les crédits de rémunération des maîtres enseignant dan
 | Année scolaire | 2011-2012 | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 | 2017-2018 | 2018-2019 | 2019-2020 | 2020-2021 | 2021-2022 | 2022-2023 | 2023-2024 | 2024-2025 | Prévisions à la rentrée scolaire 2025-2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’élèves | 305,6 | 308,3 | 310,3 | 312 | 319,3 | 326,7 | 332,0 | 332,1 | 335,7 | 339,2 | 346,7 | 345,5 | 346,6 | 343,4 | 344,4 |
+
+- **Source** : MENESR– DEPP
+- **Champ** : Effectifs d’élèves des lycées d’enseignement général et technologique privés sous contrat France métropolitaine + DROM, en milliers.
 <!-- /tableau -->
-
-Source : MENESR– DEPP
-
-Champ : Effectifs d’élèves des lycées d’enseignement général et technologique privés sous contrat France métropolitaine + DROM, en milliers.
 
 <!-- p. 226 -->
 <!-- entete-page: 226 PLF – PAP – Budget général / Budget annexe -->
 
-##### Le second cycle général et technologique en 2024-2025
-
 <!-- tableau id=p226-t140 pages=226 -->
-Le second cycle général et technologique en 2024-2025
+- **Titre** : Le second cycle général et technologique en 2024-2025
 
 |  |  |  |
 | --- | --- | --- |
@@ -7849,10 +7648,8 @@ Source : MENESR -DEPP Champ : Effectifs des divisions sous contrat des établiss
 
 #### ACTION (11,1 %)
 
-#### 05 – Enseignement professionnel sous statut scolaire
-
 <!-- tableau id=p226-t532 pages=226 -->
-05 – Enseignement professionnel sous statut scolaire
+- **Titre** : 05 – Enseignement professionnel sous statut scolaire
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -7887,10 +7684,8 @@ L’accompagnement personnalisé en bac professionnel, désormais nommé « sout
 <!-- p. 228 -->
 <!-- entete-page: 228 PLF – PAP – Budget général / Budget annexe -->
 
-##### Le second cycle professionnel en 2024-2025
-
 <!-- tableau id=p228-t127 pages=228 -->
-Le second cycle professionnel en 2024-2025
+- **Titre** : Le second cycle professionnel en 2024-2025
 
 |  |  |  |
 | --- | --- | --- |
@@ -7911,9 +7706,9 @@ Le second cycle professionnel en 2024-2025
 | › dont nombre de LP ayant des effectifs | < 200 élèves | 162 |
 | › | entre 200 et 600 élèves | 166 |
 | › | > 600 élèves | 4 |
-<!-- /tableau -->
 
-Source : MENESR – DEPP Champ : Effectifs des divisions sous contrat des établissements privés, France métropolitaine + DROM
+- **Source** : MENESR – DEPP Champ : Effectifs des divisions sous contrat des établissements privés, France métropolitaine + DROM
+<!-- /tableau -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -7956,10 +7751,8 @@ En 2026, le montant prévisionnel de la subvention qui sera versée à l’Agenc
 
 #### ACTION (3,4 %)
 
-#### 06 – Enseignement post-baccalauréat en lycée
-
 <!-- tableau id=p229-t555 pages=229 -->
-06 – Enseignement post-baccalauréat en lycée
+- **Titre** : 06 – Enseignement post-baccalauréat en lycée
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -7984,10 +7777,8 @@ Les enseignements post-baccalauréat assurés dans les lycées sont organisés d
 
 - Les classes préparatoires aux grandes écoles (CPGE) qui préparent les étudiants aux concours d’admission de nombreux établissements de l’enseignement supérieur dans les filières littéraires, économiques, commerciales et scientifiques.
 
-##### Effectifs d’élèves en cursus post-baccalauréat dans les divisions sous contrat depuis l’année scolaire 2011-2012
-
 <!-- tableau id=p230-t257 pages=230 -->
-Effectifs d’élèves en cursus post-baccalauréat dans les divisions sous contrat depuis l’année scolaire 2011-2012
+- **Titre** : Effectifs d’élèves en cursus post-baccalauréat dans les divisions sous contrat depuis l’année scolaire 2011-2012
 
 | Années scolaires | + | 2011-2012 | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 | 2017-2018 | 2018-2019 | 2019-2020 | 2020-2021 | 2021-2022 | 2022-2023 | 2023-2024 | 2024-2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8009,10 +7800,8 @@ Champ : France métropolitaine + DROM, depuis la rentrée 2011.
 
 #### ACTION (2,2 %)
 
-#### 07 – Dispositifs spécifiques de scolarisation
-
 <!-- tableau id=p230-t622 pages=230 -->
-07 – Dispositifs spécifiques de scolarisation
+- **Titre** : 07 – Dispositifs spécifiques de scolarisation
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -8050,10 +7839,8 @@ La stratégie nationale 2023-2027 pour les troubles du neurodéveloppement (5e p
 
 La lutte contre le harcèlement en milieu scolaire se poursuivra à la rentrée 2025 avec notamment le déploiement du programme pHARe aux établissements de l’enseignement privé sous contrat.
 
-##### Élèves handicapés scolarisés dans les établissements privés sous contrat :
-
 <!-- tableau id=p232-t244 pages=232 -->
-Élèves handicapés scolarisés dans les établissements privés sous contrat :
+- **Titre** : Élèves handicapés scolarisés dans les établissements privés sous contrat :
 
 | Modalité de scolarité | 2011- | 2012- | 2013- | 2014- | 2015 | 2016- | 2017- | 2018- | 2019- | 2020- | 2021- | 2022- | 2023- | 2024- |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8073,10 +7860,8 @@ Sources : MENESR DEPP enquêtes n°  3 et n°  12 relatives aux élèves bé
 
 #### ACTION (1,0 %)
 
-#### 08 – Actions sociales en faveur des élèves
-
 <!-- tableau id=p232-t628 pages=232 -->
-08 – Actions sociales en faveur des élèves
+- **Titre** : 08 – Actions sociales en faveur des élèves
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -8129,10 +7914,8 @@ Ces fonds sont destinés à faire face à des situations difficiles que peuvent 
 
 #### ACTION (8,0 %)
 
-#### 09 – Fonctionnement des établissements
-
 <!-- tableau id=p234-t402 pages=234 -->
-09 – Fonctionnement des établissements
+- **Titre** : 09 – Fonctionnement des établissements
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -8236,10 +8019,8 @@ Le programme n’est pas doté de crédits au titre du fonds d’innovation péd
 
 #### ACTION (1,1 %)
 
-#### 10 – Formation des personnels enseignants
-
 <!-- tableau id=p237-t574 pages=237 -->
-10 – Formation des personnels enseignants
+- **Titre** : 10 – Formation des personnels enseignants
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -8288,10 +8069,8 @@ La dotation prévisionnelle au titre de la formation continue regroupée sous ce
 
 #### ACTION (2,5 %)
 
-#### 11 – Remplacement
-
 <!-- tableau id=p239-t361 pages=239 -->
-11 – Remplacement
+- **Titre** : 11 – Remplacement
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -8328,10 +8107,8 @@ En outre, dans le cadre du « PACTE enseignant » mis en œuvre depuis 2023, cha
 
 #### ACTION (2,8 %)
 
-#### 12 – Soutien
-
 <!-- tableau id=p240-t172 pages=240 -->
-12 – Soutien
+- **Titre** : 12 – Soutien
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -8524,7 +8301,7 @@ Ces prévisions tiennent également compte d’évolutions réglementaires (reva
 #### 1.1 – Nombre de postes d'enseignants non pourvus à la rentrée scolaire et durée moyenne des vacances de postes (enseignement public)
 
 <!-- tableau id=p247-t688 pages=247 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8565,7 +8342,7 @@ Il est rappelé que le nombre de postes non pourvus à la rentrée scolaire repr
 #### 1.2 – Coût des examens des élèves et des concours de personnels enseignants par candidat présent
 
 <!-- tableau id=p248-t629 pages=248 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8685,7 +8462,7 @@ Cette performance résulte notamment d’une organisation mutualisée des servic
 #### 2.2 – Part des surnombres disciplinaires
 
 <!-- tableau id=p251-t607 pages=251 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8720,7 +8497,7 @@ Une diminution plus importante de ce volume paraît difficilement atteignable à
 #### 2.3 – Efficacité et efficience du remplacement des personnels enseignants des premier et second degrés publics
 
 <!-- tableau id=p252-t410 pages=252 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8762,7 +8539,7 @@ Dans le cadre de la préparation de la rentrée scolaire, différents leviers so
 #### 2.4 – Index égalité femmes-hommes
 
 <!-- tableau id=p253-t533 pages=253 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8791,7 +8568,7 @@ Le ministère poursuit ses efforts d’amélioration de l’efficience de la ges
 #### 3.1 – Dépense de fonctionnement par agent
 
 <!-- tableau id=p254-t333 pages=254 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9074,10 +8851,8 @@ Pour les ministères de l’Éducation nationale, de l’Enseignement supérieur
 
 ##### PRESENTATION DES CREDITS PAR ACTION ET TITRE POUR 2025 ET 2026
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p261-t267 pages=261 lignes="LFI 2025|PLF 2026" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9107,10 +8882,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2026 | 2 199 743 616 | 655 426 758 | 159 465 693 | 8 423 735 | 3 023 059 802 | 13 640 000 |
 <!-- /tableau -->
 
-##### CREDITS DE PAIEMENTS
-
 <!-- tableau id=p261-t632 pages=261-262 lignes="LFI 2025|PLF 2026" -->
-CREDITS DE PAIEMENTS
+- **Titre** : CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9143,10 +8916,8 @@ CREDITS DE PAIEMENTS
 <!-- p. 262 -->
 <!-- entete-page: 262 PLF – PAP – Budget général / Budget annexe -->
 
-##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
-
 <!-- tableau id=p262-t418 pages=262 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
-PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -9175,10 +8946,8 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 <!-- p. 263 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 263 -->
 
-##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
-
 <!-- tableau id=p263-t152 pages=263 lignes="LFI 2025|PLF 2026" -->
-PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -9221,10 +8990,8 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p264-t254 pages=264 -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9244,10 +9011,8 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
 ##### ÉVOLUTION DU PERIMETRE DU PROGRAMME
 
-##### TRANSFERTS EN CREDITS
-
 <!-- tableau id=p264-t627 pages=264 -->
-TRANSFERTS EN CREDITS
+- **Titre** : TRANSFERTS EN CREDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9263,10 +9028,8 @@ TRANSFERTS EN CREDITS
 <!-- p. 265 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 265 -->
 
-##### TRANSFERTS EN ETPT
-
 <!-- tableau id=p265-t136 pages=265 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -9279,10 +9042,9 @@ TRANSFERTS EN ETPT
 
 ##### EMPLOIS ET DEPENSES DE PERSONNEL
 
-##### EMPLOIS REMUNERES PAR LE PROGRAMME
-
-<!-- tableau id=p265-t379 pages=265 unite="(en ETPT)" -->
-EMPLOIS REMUNERES PAR LE PROGRAMME
+<!-- tableau id=p265-t379 pages=265 -->
+- **Titre** : EMPLOIS REMUNERES PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2025 (1) | Effet des mesures de périmètre pour 2026 (2) | Effet des mesures de transfert pour 2026 (3) | Effet des corrections techniques pour 2026 (4) | Impact des schémas d’emplois pour 2026 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2025 sur 2026 | dont impact des schémas d'emplois 2026 sur 2026 | Plafond demandé pour 2026 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9295,10 +9057,9 @@ EMPLOIS REMUNERES PAR LE PROGRAMME
 
 Les données figurant dans la colonne « Effet des corrections techniques pour 2026 » correspondent à des ajustements techniques des plafonds d’emplois des programmes demandés par les académies dans le cadre du programme prévisionnel académique de gestion des ressources humaines (PPAGRH), ainsi qu’à la correction, à la marge, de la répartition du plafond autorisé pour 2026 entre programmes et catégories d’emploi sans impact sur le plafond ministériel de la mission.
 
-##### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p265-t685 pages=265 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p265-t685 pages=265 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9340,10 +9101,9 @@ Les agents titulaires appartiennent pour 41 % à un corps de catégorie A, pour 
 
 ##### EFFECTIFS ET ACTIVITES DES SERVICES
 
-##### REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p266-t680 pages=266 unite="(en ETPT)" -->
-REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p266-t680 pages=266 -->
+- **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2025 | PLF 2026 | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2026 | dont extension en année pleine du schéma d'emplois 2025 sur 2026 | dont impact du schéma d'emplois 2026 sur 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9356,7 +9116,9 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 <!-- p. 267 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 267 -->
 
-<!-- tableau id=p267-t128 pages=267 unite="(en ETP)" -->
+<!-- tableau id=p267-t128 pages=267 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois | ETP au 31/12/2026 |
 | --- | --- | --- |
 | Administration centrale | \+28,00 | 3 240,73 |
@@ -9369,10 +9131,8 @@ Les données ci-dessus sont présentées en ETPT pour le premier tableau et en E
 
 Dans la rubrique « Autres » figurent les emplois de l’Institut des hautes études de l’Éducation nationale et de la formation (IH2EF), service à compétence nationale, dont les personnels sont rémunérés par l’administration centrale.
 
-##### REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p267-t361 pages=267 -->
-REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Action / Sous-action | ETPT |
 | --- | --- |
@@ -9390,10 +9150,8 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 | Total | 28 974,17 |
 <!-- /tableau -->
 
-##### PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p267-t610 pages=267 -->
-PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2025 | PLF 2026 |
 | --- | --- | --- |
@@ -9466,10 +9224,9 @@ Cotisations sociales (part employeur) : 809,6 M€ se répartissant ainsi :
 <!-- p. 269 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 269 -->
 
-##### ÉLEMENTS SALARIAUX
-
-<!-- tableau id=p269-t156 pages=269 unite="(en millions d'euros)" -->
-ÉLEMENTS SALARIAUX
+<!-- tableau id=p269-t156 pages=269 -->
+- **Titre** : ÉLEMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
@@ -9515,10 +9272,8 @@ La ligne « Autres variations des dépenses de personnels » correspond notammen
 
 « autres » le rebasage de la prime précarité (2,9 M€), le paiement de la prime de fidélisation territoriale (0,3 M€) ainsi que diverses autres dépenses et mesures d’économies prévues sur 2026.
 
-##### COUTS ENTREE-SORTIE
-
 <!-- tableau id=p270-t189 pages=270 -->
-COUTS ENTREE-SORTIE
+- **Titre** : COUTS ENTREE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9528,10 +9283,8 @@ COUTS ENTREE-SORTIE
 | Personnels éducatifs et médicaux sociaux | 41 191 | 52 292 | 58 867 | 36 565 | 45 105 | 51 736 |
 <!-- /tableau -->
 
-##### MESURES CATEGORIELLES
-
 <!-- tableau id=p270-t340 pages=270 -->
-MESURES CATEGORIELLES
+- **Titre** : MESURES CATEGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2026 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9567,7 +9320,7 @@ Le projet OP@LE porte sur la refonte du système d’information de gestion fina
 ##### COUT ET DUREE DU PROJET
 
 <!-- tableau id=p271-t489 pages=271 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2023 et années précédentes › AE | 2023 et années précédentes › CP | 2024 Exécution › AE | 2024 Exécution › CP | 2025 Prévision › AE | 2025 Prévision › CP | 2026 Prévision › AE | 2026 Prévision › CP | 2027 et années suivantes › AE | 2027 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9577,7 +9330,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p271-t612 pages=271 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -9606,10 +9359,8 @@ Pour l’exercice 2026, le budget a été évalué à 8 M€ en AE et en CP en L
 
 Le projet doit basculer sur la brique « services applicatifs » du programme 214 à partir de 2028.
 
-##### SIERH ENSEIGNANTS
-
 <!-- tableau id=p272-t526 pages=272 -->
-SIERH ENSEIGNANTS
+- **Titre** : SIERH ENSEIGNANTS
 
 | Année de lancement du projet | 2020 |
 | --- | --- |
@@ -9620,7 +9371,7 @@ SIERH ENSEIGNANTS
 ##### COUT ET DUREE DU PROJET
 
 <!-- tableau id=p272-t619 pages=272 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2023 et années précédentes › AE | 2023 et années précédentes › CP | 2024 Exécution › AE | 2024 Exécution › CP | 2025 Prévision › AE | 2025 Prévision › CP | 2026 Prévision › AE | 2026 Prévision › CP | 2027 et années suivantes › AE | 2027 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9630,7 +9381,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p272-t742 pages=272 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -9680,7 +9431,7 @@ En parallèle, les travaux de planification de mise en œuvre de la réforme sur
 ##### COUT ET DUREE DU PROJET
 
 <!-- tableau id=p274-t152 pages=274 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2023 et années précédentes › AE | 2023 et années précédentes › CP | 2024 Exécution › AE | 2024 Exécution › CP | 2025 Prévision › AE | 2025 Prévision › CP | 2026 Prévision › AE | 2026 Prévision › CP | 2027 et années suivantes › AE | 2027 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9690,7 +9441,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p274-t276 pages=274 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -9702,10 +9453,8 @@ La nouvelle trajectoire SIRH hors enseignant est désormais dans sa phase finale
 
 De plus, le projet Virtuo de gestion RH qualitative est rentré, depuis 2024, dans une phase active de déploiement des différents modules – recrutement hors concours, formation continue, évaluation – sur un périmètre étendu des populations du ministère. Ainsi, le nouveau portail candidat (https ://recrutement.education.gouv.fr) remplace depuis mai 2024 les 70 portails de recrutement opérés précédemment par les académies. Au 1er juillet 2025, près de 600 000 candidatures y avaient été enregistrées. L’exercice 2025 doit permettre d’assurer une montée en puissance progressive des différents modules avec notamment l’ouverture du module recrutement à l’administration centrale en novembre 2025, l’ouverture du module formation aux pilotes académiques au premier trimestre 2026, puis à toutes les académies en 2027. Le projet Virtuo est suivi depuis 2024 dans les projets TOP50 de la DINUM et son calendrier d’exécution actualisé. Le plan projet Virtuo partagé avec la DINUM en mai 2025 prend en compte le report d’un an des travaux sur le périmètre généralisation formation aux académies afin de prendre en compte les spécificités de chaque académie (+3,9 M€). Les dépenses de fonctionnement courant et de maintenance des SIRH, résultant de la première phase 2019-2026 (nouvelle trajectoire SIRH hors enseignants), basculeront progressivement hors périmètre « projet » conformément aux échéances de chaque projet.
 
-##### VIRTUO
-
 <!-- tableau id=p274-t754 pages=274 -->
-VIRTUO
+- **Titre** : VIRTUO
 
 | Année de lancement du projet | 2021 |
 | --- | --- |
@@ -9719,7 +9468,7 @@ VIRTUO
 ##### COUT ET DUREE DU PROJET
 
 <!-- tableau id=p275-t152 pages=275 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2023 et années précédentes › AE | 2023 et années précédentes › CP | 2024 Exécution › AE | 2024 Exécution › CP | 2025 Prévision › AE | 2025 Prévision › CP | 2026 Prévision › AE | 2026 Prévision › CP | 2027 et années suivantes › AE | 2027 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9735,20 +9484,16 @@ S’agissant de Virtuo, il convient de se référer aux informations mentionnée
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES A PAYER AU 31/12/2025
-
 <!-- tableau id=p276-t198 pages=276 -->
-ESTIMATION DES RESTES A PAYER AU 31/12/2025
+- **Titre** : ESTIMATION DES RESTES A PAYER AU 31/12/2025
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 (RAP 2024) | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 y.c. travaux de fin de gestion postérieurs au RAP 2024 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2025 |
 | --- | --- | --- | --- | --- |
 | 771 061 773 | 0 | 1 169 283 324 | 833 897 429 | 1 106 447 668 |
 <!-- /tableau -->
 
-##### ÉCHEANCIER DES CP A OUVRIR
-
 <!-- tableau id=p276-t314 pages=276 -->
-ÉCHEANCIER DES CP A OUVRIR
+- **Titre** : ÉCHEANCIER DES CP A OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au | CP 2026 › CP demandés sur AE antérieures à 2026 › CP PLF › CP FdC et AdP |  | CP 2027 › Estimation des CP 2027 sur AE antérieures à 2026 | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2026 | CP au-delà de 2028 › Estimation des CP au-delà de 2028 sur AE antérieures à 2026 |
 | --- | --- | --- | --- | --- | --- |
@@ -9775,10 +9520,8 @@ Le montant des engagements non couverts par des CP au 31 décembre 2025 est esti
 
 #### ACTION (17,7 %)
 
-#### 01 – Pilotage et mise en oeuvre des politiques éducatives
-
 <!-- tableau id=p277-t213 pages=277 -->
-01 – Pilotage et mise en oeuvre des politiques éducatives
+- **Titre** : 01 – Pilotage et mise en oeuvre des politiques éducatives
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -9795,10 +9538,8 @@ Le montant des engagements non couverts par des CP au 31 décembre 2025 est esti
 
 #### ACTION (3,4 %)
 
-#### 02 – Évaluation et contrôle
-
 <!-- tableau id=p277-t508 pages=277 -->
-02 – Évaluation et contrôle
+- **Titre** : 02 – Évaluation et contrôle
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -9865,10 +9606,8 @@ La dotation pour les déplacements, en 2026 des membres de l’IGESR et du CEE, 
 
 #### ACTION (0,6 %)
 
-#### 03 – Communication
-
 <!-- tableau id=p279-t634 pages=279 -->
-03 – Communication
+- **Titre** : 03 – Communication
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -9910,10 +9649,8 @@ Ces crédits sont destinés à financer :
 
 #### ACTION (0,7 %)
 
-#### 04 – Expertise juridique
-
 <!-- tableau id=p280-t522 pages=280 -->
-04 – Expertise juridique
+- **Titre** : 04 – Expertise juridique
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -9974,10 +9711,8 @@ Ces crédits doivent permettre de couvrir notamment les dépenses relatives :
 
 #### ACTION (0,3 %)
 
-#### 05 – Action internationale
-
 <!-- tableau id=p282-t172 pages=282 -->
-05 – Action internationale
+- **Titre** : 05 – Action internationale
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -10048,10 +9783,8 @@ Ces contributions obligatoires concernent :
 
 #### ACTION (29,4 %)
 
-#### 06 – Politique des ressources humaines
-
 <!-- tableau id=p284-t172 pages=284 -->
-06 – Politique des ressources humaines
+- **Titre** : 06 – Politique des ressources humaines
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -10095,10 +9828,8 @@ Les congés administratifs sont accordés, après un certain temps de séjour do
 
 - aux résidents, c’est-à-dire aux agents dont la collectivité d’affectation se confond avec la collectivité d’origine ou de résidence habituelle. Ceux-ci peuvent bénéficier d’un congé de trois mois tous les trois ans. Ce congé peut être pris soit en métropole, soit en outre-mer. Les frais de voyage de l’agent et de sa famille sont pris en charge.
 
-###### Prévision de dépenses pour 2026
-
 <!-- tableau id=p285-t244 pages=285 -->
-Prévision de dépenses pour 2026
+- **Titre** : Prévision de dépenses pour 2026
 
 |  | Nombre de dossiers prévisionnels | Coût total (€) | Coût moyen d’un dossier constaté en 2024 (€) |
 | --- | --- | --- | --- |
@@ -10206,10 +9937,8 @@ Les subventions versées aux associations ou mutuelles couvrent les actions suiv
 
 - le renforcement des équipes pluridisciplinaires de médecine de prévention, à la prévention des risques professionnels, à l’accompagnement et au soutien psychologique des agents.
 
-##### Synthèse prévisionnelle des aides sociales pour 2026 (CP)
-
 <!-- tableau id=p288-t285 pages=288 -->
-Synthèse prévisionnelle des aides sociales pour 2026 (CP)
+- **Titre** : Synthèse prévisionnelle des aides sociales pour 2026 (CP)
 
 |  | Nombre de repas | CP | Coût du repas |
 | --- | --- | --- | --- |
@@ -10274,10 +10003,8 @@ Plusieurs facteurs expliquent l’augmentation prévisionnelle des dépenses rel
 
 #### ACTION (4,7 %)
 
-#### 07 – Établissements d'appui de la politique éducative
-
 <!-- tableau id=p290-t471 pages=290 -->
-07 – Établissements d'appui de la politique éducative
+- **Titre** : 07 – Établissements d'appui de la politique éducative
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -10313,10 +10040,8 @@ Une description détaillée des missions et des budgets de ces établissements e
 
 #### ACTION (27,4 %)
 
-#### 08 – Logistique, système d'information, immobilier
-
 <!-- tableau id=p292-t172 pages=292 -->
-08 – Logistique, système d'information, immobilier
+- **Titre** : 08 – Logistique, système d'information, immobilier
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -10363,10 +10088,8 @@ La dotation comprend un effort de la maîtrise de la fréquence des déplacement
 
 La prévision du nombre de missions est liée à la mise en œuvre de plusieurs réformes nécessitant l’organisation de consultations et/ou de groupes de travail (dédoublement des classes primaires dans les réseaux d’éducation prioritaires et REP+, etc.) et des réunions des instances telles que le Conseil supérieur des programmes (CSP), le Conseil national de l’innovation pour la réussite éducative (CNIRE) et le Conseil d’évaluation de l’école (CEE).
 
-##### Coûts prévisionnels 2026 des frais de déplacement
-
 <!-- tableau id=p293-t192 pages=293 -->
-Coûts prévisionnels 2026 des frais de déplacement
+- **Titre** : Coûts prévisionnels 2026 des frais de déplacement
 
 | Prévisions 2026 | Nombre de missions prévues | Coût moyen prévisionnel / mission (en €) (1) | Coût total (en €) |
 | --- | --- | --- | --- |
@@ -10565,10 +10288,8 @@ Les locaux de 7 509 m² font l’objet d’une convention d’utilisation au bé
 
 - d’accompagner plus massivement le développement du numérique éducatif auprès des enseignants, des élèves et des familles.
 
-##### A/ Les grands projets informatiques : 50 691 000 € en AE et 49 985 864 € en CP
-
 <!-- tableau id=p298-t496 pages=298 -->
-A/ Les grands projets informatiques : 50 691 000 € en AE et 49 985 864 € en CP
+- **Titre** : A/ Les grands projets informatiques : 50 691 000 € en AE et 49 985 864 € en CP
 
 |  | 2026 | 2026 |
 | --- | --- | --- |
@@ -10730,10 +10451,8 @@ Le ministère se concentre sur le maintien des outils existants et des plateform
 
 #### ACTION (7,9 %)
 
-#### 09 – Certification
-
 <!-- tableau id=p303-t445 pages=303 -->
-09 – Certification
+- **Titre** : 09 – Certification
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -10767,10 +10486,8 @@ Les réformes pédagogiques, notamment concernant la voie professionnelle, ainsi
 
 #### ACTION (0,1 %)
 
-#### 10 – Transports scolaires
-
 <!-- tableau id=p304-t441 pages=304 -->
-10 – Transports scolaires
+- **Titre** : 10 – Transports scolaires
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -10805,10 +10522,8 @@ Pour rappel, en 2024, le coût moyen par élève constaté est de 579 € pour l
 
 #### ACTION (7,9 %)
 
-#### 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de l'éducation populaire et de la vie associative
-
 <!-- tableau id=p305-t316 pages=305 -->
-11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de l'éducation populaire et de la vie associative
+- **Titre** : 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de l'éducation populaire et de la vie associative
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -10825,10 +10540,8 @@ Pour rappel, en 2024, le coût moyen par élève constaté est de 579 € pour l
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
-
 <!-- tableau id=p306-t199 pages=306 -->
-RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
+- **Titre** : RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
 | Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -10852,10 +10565,8 @@ RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
-
 <!-- tableau id=p306-t589 pages=306 -->
-EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes (1) | LFI 2025 › ETPT rémunérés par ce programme (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes (1) | PLF 2026 › ETPT rémunérés par ce programme (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -10872,10 +10583,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 <!-- p. 307 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 307 -->
 
-##### SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
-
 <!-- tableau id=p307-t151 pages=307 -->
-SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
+- **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -10925,10 +10634,9 @@ Le CEREQ engagera également les travaux préparatoires visant à définir son p
 <!-- p. 309 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 309 -->
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p309-t151 pages=309 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p309-t151 pages=309 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -10948,7 +10656,9 @@ Le tableau ci-dessus ne fait pas mention de la subvention pour charges de servic
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p309-t500 pages=309 unite="(en ETPT)" -->
+<!-- tableau id=p309-t500 pages=309 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2025 (1) | PLF 2026 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 107 | 102 |
@@ -10997,10 +10707,9 @@ Avec le concours financier du Secrétariat général pour l’investissement (SG
 <!-- p. 311 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 311 -->
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p311-t151 pages=311 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p311-t151 pages=311 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -11020,7 +10729,9 @@ La différence entre le montant indiqué dans le tableau « Financement de l’�
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p311-t488 pages=311 unite="(en ETPT)" -->
+<!-- tableau id=p311-t488 pages=311 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2025 (1) | PLF 2026 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 957 | 957 |
@@ -11066,10 +10777,9 @@ Les enjeux numériques seront au cœur des priorités de l’établissement avec
 
 Après l’achèvement des premiers travaux de rénovation du site immobilier de Sèvres, un nouveau schéma pluriannuel de stratégie immobilière (SPSI) est en cours de validation afin de programmer les travaux restants.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p312-t687 pages=312-313 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p312-t687 pages=312-313 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -11090,7 +10800,9 @@ FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p313-t353 pages=313 unite="(en ETPT)" -->
+<!-- tableau id=p313-t353 pages=313 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2025 (1) | PLF 2026 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 277 | 281 |
@@ -11152,10 +10864,9 @@ Par ailleurs, conformément à la recommandation de la Cour des comptes, la comp
 <!-- p. 315 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 315 -->
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p315-t151 pages=315 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p315-t151 pages=315 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -11178,7 +10889,9 @@ FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p315-t507 pages=315 unite="(en ETPT)" -->
+<!-- tableau id=p315-t507 pages=315 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2025 (1) | PLF 2026 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 348 | 326 |
@@ -11227,10 +10940,9 @@ Le volet international sera également un axe important de développement des re
 
 Dans le cadre de son plan de retour à l’équilibre, des actions seront poursuivies pour réaliser des économies : schéma d’emplois négatif, réduction des dépenses structurelles, développement des recettes commerciales.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p317-t231 pages=317 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p317-t231 pages=317 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -11248,7 +10960,9 @@ FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p317-t518 pages=317 unite="(en ETPT)" -->
+<!-- tableau id=p317-t518 pages=317 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2025 (1) | PLF 2026 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 1 301 | 1 190 |
@@ -11374,7 +11088,7 @@ Dans le cadre du « budget intégrant l’égalité », ces indicateurs sont enr
 #### 1.1 – Taux de réussite aux examens
 
 <!-- tableau id=p324-t191 pages=324 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11415,7 +11129,7 @@ L’enseignement agricole vise à former chaque année davantage de professionne
 #### 1.2 – Taux d'emploi après la sortie de formation selon le diplôme préparé
 
 <!-- tableau id=p325-t178 pages=325 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11457,7 +11171,7 @@ Malgré ces éléments qui pèsent sur les taux d’insertion des formations agr
 #### 1.3 – Nombre d'apprenants formés dans les filières permettant le renouvellement des générations en agriculture
 
 <!-- tableau id=p326-t192 pages=326 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11486,7 +11200,7 @@ Le niveau d’atteinte de cet objectif est mesuré par l’indicateur « Dépens
 #### 2.1 – Dépense de l’État pour la formation d’un élève de l’enseignement agricole technique
 
 <!-- tableau id=p327-t172 pages=327 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 | 2024 | 2025 (Cible PAP 2025) | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11538,10 +11252,8 @@ Pour mémoire, les crédits destinés à la rémunération des enseignants des �
 
 ##### PRESENTATION DES CREDITS PAR ACTION ET TITRE POUR 2025 ET 2026
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p329-t267 pages=329 lignes="LFI 2025|PLF 2026" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11559,10 +11271,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2026 | 1 149 864 516 | 21 868 954 | 545 564 705 | 16 477 000 | 1 733 775 175 | 0 |
 <!-- /tableau -->
 
-##### CREDITS DE PAIEMENTS
-
 <!-- tableau id=p329-t487 pages=329 lignes="LFI 2025|PLF 2026" -->
-CREDITS DE PAIEMENTS
+- **Titre** : CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11583,10 +11293,8 @@ CREDITS DE PAIEMENTS
 <!-- p. 330 -->
 <!-- entete-page: 330 PLF – PAP – Budget général / Budget annexe -->
 
-##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
-
 <!-- tableau id=p330-t152 pages=330 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
-PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -11612,10 +11320,8 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 | + | Prévision indicative 2028 | 1 723 353 280 |  | 1 729 068 076 |  |
 <!-- /tableau -->
 
-##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
-
 <!-- tableau id=p330-t515 pages=330-331 lignes="LFI 2025|PLF 2026" -->
-PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -11666,10 +11372,9 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 
 Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc ») en 2026, le montant pris en compte dans le total 2026 correspond au dernier chiffrage connu (montant 2025 ou 2024); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-##### DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (1)
-
-<!-- tableau id=p331-t544 pages=331 unite="(en millions d'euros)" -->
-DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (1)
+<!-- tableau id=p331-t544 pages=331 -->
+- **Titre** : DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2024 | Chiffrage 2025 | Chiffrage 2026 |
 | --- | --- | --- | --- | --- |
@@ -11684,10 +11389,8 @@ DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (1)
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p332-t254 pages=332 -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11701,10 +11404,8 @@ DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (1)
 
 ##### ÉVOLUTION DU PERIMETRE DU PROGRAMME
 
-##### TRANSFERTS EN CREDITS
-
 <!-- tableau id=p332-t513 pages=332 -->
-TRANSFERTS EN CREDITS
+- **Titre** : TRANSFERTS EN CREDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11722,10 +11423,8 @@ TRANSFERTS EN CREDITS
 <!-- p. 333 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 333 -->
 
-##### TRANSFERTS EN ETPT
-
 <!-- tableau id=p333-t136 pages=333 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -11742,10 +11441,9 @@ Une mesure de périmètre est appliquée afin de prendre en compte les effectifs
 
 ##### EMPLOIS ET DEPENSES DE PERSONNEL
 
-##### EMPLOIS REMUNERES PAR LE PROGRAMME
-
-<!-- tableau id=p333-t550 pages=333 unite="(en ETPT)" -->
-EMPLOIS REMUNERES PAR LE PROGRAMME
+<!-- tableau id=p333-t550 pages=333 -->
+- **Titre** : EMPLOIS REMUNERES PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2025 (1) | Effet des mesures de périmètre pour 2026 (2) | Effet des mesures de transfert pour 2026 (3) | Effet des corrections techniques pour 2026 (4) | Impact des schémas d’emplois pour 2026 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2025 sur 2026 | dont impact des schémas d'emplois 2026 sur 2026 | Plafond demandé pour 2026 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11768,10 +11466,9 @@ Le plafond d’emplois du programme pour 2026 est fixé à 16 046 ETPT, intégra
 
 2 - Une mesure de transfert de +5 ETPT en provenance du programme 142 « enseignement supérieur et recherche agricoles » concernant les ingénieurs « chef de projet de partenariat dans l’enseignement agricole » en EPLEFPA permet de renforcer les effectifs du programme 143.
 
-##### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p334-t257 pages=334 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p334-t257 pages=334 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11789,10 +11486,9 @@ Hypothèses d’Entrées : Le programme prévoit également 1 518 entrées, dont
 
 ##### EFFECTIFS ET ACTIVITES DES SERVICES
 
-##### REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p334-t636 pages=334 unite="(en ETPT)" -->
-REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p334-t636 pages=334 -->
+- **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2025 | PLF 2026 | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2026 | dont extension en année pleine du schéma d'emplois › 2025 sur 2026 | dont impact du schéma d'emplois › 2026 sur 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11800,7 +11496,9 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 15 872,00 | 16 046,00 | \+5,00 | \+179,00 | 0,00 | -10,00 | -30,00 | \+20,00 |
 <!-- /tableau -->
 
-<!-- tableau id=p334-t741 pages=334 unite="(en ETP)" -->
+<!-- tableau id=p334-t741 pages=334 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois | ETP au 31/12/2026 |
 | --- | --- | --- |
 | Autres | \+40,00 | 15 555,00 |
@@ -11812,10 +11510,8 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
 Le plafond d’emplois du programme 143 est imputé exclusivement sur la catégorie « Autres », qui regroupe les effectifs affectés dans les établissements publics locaux d’enseignement et de formation professionnelle agricole (EPLEFPA), ainsi que les enseignants et personnels de documentation de l’enseignement technique agricole privé dits du « temps plein ».
 
-##### REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p335-t228 pages=335 -->
-REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Action / Sous-action | ETPT |
 | --- | --- |
@@ -11827,10 +11523,8 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 | Total | 16 046,00 |
 <!-- /tableau -->
 
-##### RECENSEMENT DU NOMBRE D'APPRENTIS
-
 <!-- tableau id=p335-t388 pages=335 -->
-RECENSEMENT DU NOMBRE D'APPRENTIS
+- **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
 
 | Nombre d’apprentis pour l’année scolaire 2025-2026 | Dépenses de titre 2 Coût total chargé (en M€) | Dépenses hors titre 2 Coût total (en M€) |
 | --- | --- | --- |
@@ -11841,10 +11535,8 @@ RECENSEMENT DU NOMBRE D'APPRENTIS
 
 Les effectifs du programme sont gérés par des agents rattachés au programme 215 « Conduite et pilotage des politiques de l’agriculture ». Par conséquent, les indicateurs de gestion des ressources humaines sont centralisés et retracés au niveau ministériel dans ce programme.
 
-##### PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p335-t600 pages=335 -->
-PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2025 | PLF 2026 |
 | --- | --- | --- |
@@ -11868,10 +11560,9 @@ PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 La ligne « Prestations sociales et allocations diverses » intègre une prévision de dépenses de 5,3 M€ au titre du versement de l’allocation d’aides au retour à l’emploi.
 
-##### ÉLEMENTS SALARIAUX
-
-<!-- tableau id=p336-t195 pages=336 unite="(en millions d'euros)" -->
-ÉLEMENTS SALARIAUX
+<!-- tableau id=p336-t195 pages=336 -->
+- **Titre** : ÉLEMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
@@ -11906,10 +11597,8 @@ La ligne « Prestations sociales et allocations diverses » intègre une prévis
 
 Les montants inscrits dans la ligne « Autres » de la rubrique « Autres variations des dépenses de personnels » portent principalement sur la mesure d’économie du Pacte Enseignant pour un montant de 20 M€
 
-##### COUTS ENTREE-SORTIE
-
 <!-- tableau id=p336-t647 pages=336 -->
-COUTS ENTREE-SORTIE
+- **Titre** : COUTS ENTREE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -11921,10 +11610,8 @@ COUTS ENTREE-SORTIE
 <!-- p. 337 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 337 -->
 
-##### MESURES CATEGORIELLES
-
 <!-- tableau id=p337-t151 pages=337 -->
-MESURES CATEGORIELLES
+- **Titre** : MESURES CATEGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2026 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11944,20 +11631,16 @@ Les mesures catégorielles pour le programme 143 concernent la réforme de la ha
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES A PAYER AU 31/12/2025
-
 <!-- tableau id=p338-t245 pages=338 -->
-ESTIMATION DES RESTES A PAYER AU 31/12/2025
+- **Titre** : ESTIMATION DES RESTES A PAYER AU 31/12/2025
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 (RAP 2024) | 4 714 458 | Engagements sur années antérieures non couverts par des paiements au 31/12/2024 y.c. travaux de fin de gestion postérieurs au RAP 2024 | 0 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | 542 365 287 | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2025 + Reports 2024 vers 2025 + Prévision de FdC et AdP | 539 813 722 | Évaluation des engagements non couverts par des paiements au 31/12/2025 | 3 634 153 |
 <!-- /tableau -->
 
-##### ÉCHEANCIER DES CP A OUVRIR
-
 <!-- tableau id=p338-t360 pages=338 -->
-ÉCHEANCIER DES CP A OUVRIR
+- **Titre** : ÉCHEANCIER DES CP A OUVRIR
 
 |  | AE |  | CP 2026 |  | CP 2027 |  | CP 2028 |  | CP au-delà de 2028 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11969,10 +11652,8 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2025
 
 Totaux 564 939 851 9 461 708 7 653 443 5 489 810
 
-##### CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
-
 <!-- tableau id=p338-t588 pages=338 -->
-CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
+- **Titre** : CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2026
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -11988,10 +11669,8 @@ Au 31 décembre 2025, le montant des engagements non couverts par des paiements 
 
 #### ACTION (53,9 %)
 
-#### 01 – Enseignement public
-
 <!-- tableau id=p339-t213 pages=339 -->
-01 – Enseignement public
+- **Titre** : 01 – Enseignement public
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -12100,10 +11779,8 @@ Ce financement complémentaire doit permettre de couvrir les coûts de la recons
 
 #### ACTION (38,0 %)
 
-#### 02 – Enseignement privé
-
 <!-- tableau id=p342-t172 pages=342 -->
-02 – Enseignement privé
+- **Titre** : 02 – Enseignement privé
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -12178,10 +11855,8 @@ Ces établissements assurent une formation initiale à temps plein conduisant au
 
 #### ACTION (4,4 %)
 
-#### 03 – Aide sociale aux élèves et santé scolaire
-
 <!-- tableau id=p344-t172 pages=344 -->
-03 – Aide sociale aux élèves et santé scolaire
+- **Titre** : 03 – Aide sociale aux élèves et santé scolaire
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -12269,10 +11944,8 @@ La part des crédits de la ligne « Suivi médical des élèves et des étudiant
 
 #### ACTION (0,4 %)
 
-#### 04 – Actions pédagogiques et éducatives
-
 <!-- tableau id=p346-t682 pages=346 -->
-04 – Actions pédagogiques et éducatives
+- **Titre** : 04 – Actions pédagogiques et éducatives
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -12368,10 +12041,8 @@ La dotation 2026 est identique à la LFI 2025.
 
 #### ACTION (3,4 %)
 
-#### 05 – Moyens communs à l'enseignement technique agricole
-
 <!-- tableau id=p350-t172 pages=350 -->
-05 – Moyens communs à l'enseignement technique agricole
+- **Titre** : 05 – Moyens communs à l'enseignement technique agricole
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |

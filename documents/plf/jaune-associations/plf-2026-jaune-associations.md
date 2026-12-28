@@ -102,10 +102,8 @@ La présence de prestations témoigne des effets consécutifs à l’évolution 
 
 Un peu plus de 114 700 versements aux associations au niveau des programmes constituent le périmètre des versements décrit plus haut, qu’il s’agisse de subventions ou d’autres crédits dont notamment les prestations de service. Au total, les versements représentent 9,5 milliards d’euros, soit une moyenne de 83 000 € par versement d’un programme au siège d’une association ou à un de ses établissements. Le montant médian est, quant à lui, égal à 4 900 euros (pour la moitié des versements, le montant est inférieur ou égal à 4 900 euros).
 
-#### Répartition des versements des programmes aux sièges des associations ou à leurs établissements par type de flux financier
-
 <!-- tableau id=p008-t534 pages=8 -->
-Répartition des versements des programmes aux sièges des associations ou à leurs établissements par type de flux financier
+- **Titre** : Répartition des versements des programmes aux sièges des associations ou à leurs établissements par type de flux financier
 
 | Type de flux financier | Nombre de versements | Répartition en % | Montant en M€ | Montant en % du total | Montant moyen en € |
 | --- | --- | --- | --- | --- | --- |
@@ -113,19 +111,17 @@ Répartition des versements des programmes aux sièges des associations ou à le
 | Prestations de service | 27 261 | 23,8 | 923 | 9,7 | 33 847 |
 | Autres flux | 5 512 | 4,8 | 1 297 | 13,6 | 235 338 |
 | Total | 114 778 | 100 | 9 521 | 100 | 82 951 |
-<!-- /tableau -->
 
-Source : versements de l’État alloués aux associations sur l’année 2024 ; direction du Budget
+- **Source** : versements de l’État alloués aux associations sur l’année 2024 ; direction du Budget
+<!-- /tableau -->
 
 71,4 % des versements aux associations au niveau des programmes sont des subventions et leur montant représente 76,7 % des montants versés, soit 7,3 milliards d’euros. Les prestations de services s’élèvent à 923 millions d’euros, soit 9,7 % du total des montants versés mais correspondent à 23,8 % des versements. Le montant moyen des prestations de service par association est proche de 34 000 euros, mais la moitié des prestations de service sont inférieures à 2 000 euros et 10 % sont supérieures à 33 030 euros.
 
 <!-- p. 9 -->
 <!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 9 -->
 
-#### Répartition des versements des programmes aux sièges des associations ou à leurs établissements par tranche de montant versé
-
 <!-- tableau id=p009-t147 pages=9 -->
-Répartition des versements des programmes aux sièges des associations ou à leurs établissements par tranche de montant versé
+- **Titre** : Répartition des versements des programmes aux sièges des associations ou à leurs établissements par tranche de montant versé
 
 | Montant versé | Nombre de versements › Ensemble | Nombre de versements › Subventions | Part des versements en % › Ensemble | En % cumulé › Ensemble | Montant en M€ › Ensemble | Montant en M€ › Subventions | Part du montant en % › Ensemble | Montant moyen en k€ › Ensemble | Montant moyen en k€ › Subventions |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -139,9 +135,9 @@ Répartition des versements des programmes aux sièges des associations ou à le
 | De 100 K € à 500 k€ | 8 068 | 6 730 | 7,0 | 97,5 | 1 774,9 | 1 500,4 | 18,6 | 220,0 | 222,9 |
 | Plus de 500 k€ | 2 902 | 2 576 | 2,5 | 100,0 | 6 537,1 | 4 870,3 | 68,7 | 2 252,6 | 1 890,7 |
 | Total | 114 778 | 82 005 | 100 | 100 | 9 520,9 | 7 301,0 | 100 | 83,0 | 89,0 |
-<!-- /tableau -->
 
-Source : versements de l’État alloués aux associations sur l’année 2024 ; direction du Budget
+- **Source** : versements de l’État alloués aux associations sur l’année 2024 ; direction du Budget
+<!-- /tableau -->
 
 73,7 % de l’ensemble des versements aux associations au niveau des programmes sont constitués de montants inférieurs à 20 k€. Le montant de ces versements compte pour 3,7 % dans le montant total des versements aux associations. À l’opposé, 9,6 % des versements aux associations au niveau des programmes sont constitués de montants supérieurs ou égaux à 100 k€ (2,5 % sont mêmes constitués de montants supérieurs ou égaux à 500 k€) et représentent 87,3 % du montant total des versements aux associations au niveau des programmes (68,7 % pour les versements supérieurs ou égaux à 500 k€). La part des versements de subventions dont le montant est inférieur à 20 k€ est un peu plus faible (70,2 %) et 11,3 % sont supérieurs ou égaux à 100 k€. Le montant moyen des versements de subventions (89 000 €) est ainsi légèrement supérieur à celui de l’ensemble des versements (83 000 €).
 
@@ -155,10 +151,8 @@ Source : versements de l’État alloués aux associations sur l’année 2024 ;
 <!-- p. 11 -->
 <!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 11 -->
 
-#### Répartition des montants versés par politique publique
-
 <!-- tableau id=p011-t147 pages=11-12 -->
-Répartition des montants versés par politique publique
+- **Titre** : Répartition des montants versés par politique publique
 
 | Domaine | Montant en M€ › Ensemble | Montant en M€ › Subventions | Part du montant en % › Ensemble | Nombre de versements › Ensemble | Nombre de versements › Subventions | Part des versements en % › Ensemble | Montant moyen en k€ › Ensemble | Montant moyen en k€ › Subventions |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -240,9 +234,9 @@ La localisation géographique est celle du code officiel géographique. Cette lo
 | Corse | 25,0 | 22,4 | 0,3 | 895 | 687 | 0,8 | 27,9 | 32,5 |
 | Autres | 0,0 | 0,0 | 0,0 | 4 | 1 | 0,0 | 5,2 | 3,5 |
 | Total | 9 520,9 | 7 301,0 | 100 | 114 778 | 82 005 | 100 | 83,0 | 89,0 |
-<!-- /tableau -->
 
-Source : versements de l’État alloués aux associations sur l’année 2024 ; direction du Budget
+- **Source** : versements de l’État alloués aux associations sur l’année 2024 ; direction du Budget
+<!-- /tableau -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
@@ -265,7 +259,9 @@ Le fonds pour le développement de la vie associative (FDVA) accompagne financi�
 
 Les dépenses fiscales relatives aux associations sont celles qui peuvent concerner une association soit comme bénéficiaire de la mesure, soit comme tierce partie pour laquelle le bénéficiaire de la mesure peut bénéficier de la dépense fiscale quand il lui verse des fonds. Les associations ne sont pas forcément exclusivement concernées par les dépenses fiscales de cette liste. Les informations sont extraites de l’annexe « Évaluation des voies et moyens » (tome 2).
 
-<!-- tableau id=p014-t705 pages=14-17 unite="(en millions d'euros)" -->
+<!-- tableau id=p014-t705 pages=14-17 -->
+- **Unité** : (en millions d'euros)
+
 | Dépense fiscale | Chiffrage 2024 | Chiffrage 2025 | Chiffrage 2026 |
 | --- | --- | --- | --- |
 | 070201 Dégrèvement d'office en faveur des gestionnaires de foyers et des organismes sans but lucratif agréés pour les logements loués à des personnes défavorisées Taxe d'habitation Bénéficiaires 2024 : 13400 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 1998 - Dernière modification : 2025 - Dernière incidence budgétaire : 2025 - Fin du fait générateur : 2025 - code général des impôts : 1414-II | 33 | 51 | - |
@@ -735,10 +731,8 @@ La liste des crédits attribués est fondée à partir des paiements effectués,
 <!-- p. 34 -->
 <!-- entete-page: 34 Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations -->
 
-##### Interprétation des colonnes dans leur ordre d’apparition de gauche à droite
-
 <!-- tableau id=p034-t140 pages=34-35 -->
-Interprétation des colonnes dans leur ordre d’apparition de gauche à droite
+- **Titre** : Interprétation des colonnes dans leur ordre d’apparition de gauche à droite
 
 | Nom de la colonne | Description du contenu |
 | --- | --- |

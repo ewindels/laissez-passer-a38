@@ -63,7 +63,6 @@ La recherche conduisant à ces travaux a bénéficié du soutien de l’ANR (ANR
 
 <!-- p. 2 -->
 <!-- entete-page: purement individuelle indépendante des facteurs -->
-<!-- pied-page: P2 BREF 451 | 2024 -->
 
 Précisions sur les données 1
 
@@ -100,7 +99,6 @@ On peut supposer que l’expression d’un souhait de formation est plus probabl
 Les réformes successives de la formation en 2004, 2014 et 2018 ont développé des instruments, à la charge des entreprises, pour favoriser l’accès à la formation professionnelle. L’organisation systéma-tique d’entretiens professionnels et la diffusion de l’information à l’ensemble des salariés, notamment de la part de la hiérarchie ou du service des res-sources humaines [1], occupent une place cruciale dans le processus d'accès à la formation. Les sala-riés évoluant au sein d'une entreprise qui leur a per-mis de participer à un entretien professionnel sont deux fois plus nombreux à avoir suivi une formation que ceux qui n’ont pas participé à un entretien (70 % contre 35 %). Ce lien se vérifie également pour les
 
 <!-- p. 3 -->
-<!-- pied-page: P3 BREF 451 | 2024 -->
 
 Aspirer à se former selon sa situation contractuelle et l’environnement professionnel 3
 
@@ -226,7 +224,6 @@ Lecture : les salariés qui ont suivi un entretien professionnel mais qui ne sou
 Lorsque les salariés aspirent à se former, ceux en emploi qualifié ont plus de chances d’accéder effec-tivement à la formation. En dépit de l’effet performatif de l’aspiration à se former et des dispositifs organisa-
 
 <!-- p. 4 -->
-<!-- pied-page: Établissement public national sous la tutelle du ministère chargé de l’éducation et du ministère chargé de l’emploi. de votre abonnement > Mise à jour +33 (0)4 91 13 28 28 • F. +33 (0)4 91 13 28 80 -->
 
 #### En savoir plus
 

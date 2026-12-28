@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: 13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr -->
 
 Le 8 décembre 2020 Le Premier président
 
@@ -45,7 +44,6 @@ L’importance des associations dans la vie de la société française, mais ég
 
 <!-- p. 2 -->
 <!-- entete-page: Cour des comptes – Référé S2020-1998 2./.5 -->
-<!-- pied-page: 13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr -->
 
 # 1. UN REGIME FISCAL DU MÉCÉNAT FAVORABLE
 
@@ -73,7 +71,6 @@ Comme tous les contribuables, les associations peuvent interroger l’administra
 
 <!-- p. 3 -->
 <!-- entete-page: Cour des comptes – Référé S2020-1998 3./.5 -->
-<!-- pied-page: 13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr -->
 
 À la suite des discussions engagées en 1998 entre le mouvement associatif et l’administration fiscale, il a été convenu d’accroître le recours à cette procédure de rescrit. Le nombre de « rescrits mécénat » est en progression : 5 405 « rescrits mécénat » ont ainsi été traités en 2019, contre 4 672 en 2017 ; ils représentent chaque année environ le tiers de l’ensemble des rescrits délivrés par les services fiscaux.
 
@@ -93,7 +90,6 @@ Enfin, cette note sur les associations à contenu idéologique, tout comme les a
 
 <!-- p. 4 -->
 <!-- entete-page: Cour des comptes – Référé S2020-1998 4./.5 -->
-<!-- pied-page: 13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr -->
 
 # 3. UN CONTRÔLE INSUFFISANT DES DONS DÉFISCALISÉS FAITS AUX ASSOCIATIONS
 
@@ -119,7 +115,6 @@ Recommandation n° 3 (DGFiP, DLF) : rétablir l’annexe à la déclaration de r
 
 <!-- p. 5 -->
 <!-- entete-page: Cour des comptes – Référé S2020-1998 5./.5 -->
-<!-- pied-page: 13 rue Cambon - 75100 PARIS CEDEX 01 - T +33 1 42 98 95 00 - www.ccomptes.fr -->
 
 Je vous serais obligé de me faire connaître, dans le délai de deux mois prévu à l’article L. 143-4 du code des juridictions financières, la réponse, sous votre signature, que vous aurez donnée à la présente communication12.
 

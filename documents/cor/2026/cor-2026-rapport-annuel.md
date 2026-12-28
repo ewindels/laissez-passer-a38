@@ -72,7 +72,6 @@ Sommaire 3
 
 <!-- p. 6 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 4 -->
 
 ### La sensibilité des dépenses et du solde du système de retraite aux différentes
 
@@ -111,7 +110,6 @@ Synthèse 7 associés aux nouvelles hypothèses démographiques relatives au sol
 
 <!-- p. 10 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 8 -->
 
 ### Solde, dépenses et ressources du système de retraite en part de PIB
 
@@ -258,7 +256,6 @@ Synthèse 9
 
 <!-- p. 12 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 10 -->
 
 ### Dépenses du système de retraite en % du PIB observées et projetées dans le scénario de référence
 
@@ -377,7 +374,6 @@ Synthèse 11 diminution de la part des dépenses dans le PIB. Le recul de la pen
 
 <!-- p. 14 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 12 -->
 
 ### Niveau de vie moyen des retraités rapporté à celui de l’ensemble de la population observé et projeté dans le scénario de référence
 
@@ -446,7 +442,6 @@ Synthèse 13
 
 <!-- p. 16 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 14 -->
 
 ### Niveau de vie individuel moyen relatif des retraités et des actifs en 2023 (100 % pour l’ensemble des ménages)
 
@@ -467,7 +462,6 @@ Synthèse 15
 
 <!-- p. 18 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 16 -->
 
 ### Ressources du système de retraite en % dans le PIB observées et projetées dans le scénario de référence
 
@@ -484,7 +478,6 @@ Synthèse 17
 
 <!-- p. 20 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 18 -->
 
 1,8 milliards d’euros en année plein jusqu’en 2032) et d’une conjoncture plus défavorable à court et moyen terme. À plus long terme, toutefois, la situation financière du système de retraite se détériorerait davantage. Cette évolution s’expliquerait, d’une part, par la révision à la baisse de l’hypothèse de fécondité retenue – désormais fixée à 1,45 enfant par femme, contre 1,8 auparavant –, qui accentuerait le vieillissement de la population française et pèserait sur le financement des retraites et, d’autre part, par l’entrée en vigueur à compter de 2038 de nouvelles hypothèses de revalorisation de la valeur du point Agirc-Arrco, plus favorables et définies conventionnellement par les partenaires sociaux gestionnaires du régime.
 
@@ -567,7 +560,6 @@ Synthèse 19
 
 <!-- p. 22 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 20 -->
 
 La baisse des pensions entraîne une diminution immédiate du revenu disponible des ménages, se traduisant par un recul de la consommation, un ralentissement de l’activité et une baisse de l’emploi à court terme. À moyen et long termes, la modération des prix qui en résulte améliore la compétitivité et soutient l’investissement : les effets récessifs s’atténuent, sans toutefois compenser la perte durable de revenu pour les ménages16. L’augmentation des cotisations pèse quant à elle à court terme sur l’emploi en creusant l’écart entre le coût du travail pour les entreprises et le salaire net perçu par les salariés (coin socio-fiscal). Selon qu’elle est supportée par les salariés ou les employeurs, elle réduit les revenus des ménages et/ou accroît les coûts de production, avec des effets négatifs sur la consommation et/ou l’investissement et la compétitivité. L’ensemble de ces mécanismes freine l’activité. À plus long terme, les effets tendent à converger, l’incidence des cotisations étant le plus souvent supportée in fine par les salariés. À l’inverse, le relèvement de l’âge effectif de départ à la retraite se traduit, dans les simulations, par une hausse de l’offre de travail et du niveau d’activité. Le relèvement d’un an de l’âge d’ouverture des droits induirait temporairement une augmentation du chômage – d’ampleur variable selon les modèles – ainsi que des effets de report vers d’autres dépenses publiques. Ces effets s’estompent toutefois à plus long terme, sous l’effet de l’ajustement progressif du marché du travail et du surcroît d’activité. Quel que soit le levier mobilisé – baisse des pensions, hausse des cotisations employeurs et salariales, ou report de l’âge de départ – le solde du système de retraite s’améliore mécaniquement, contribuant ainsi à l’amélioration du solde des finances publiques dans leur ensemble. Les trois premiers leviers ont toutefois un impact récessif, qui pèse sur les recettes publiques et dégrade le solde hors retraites : ils renforcent les difficultés à financer les dépenses publiques autres que les retraites, à l’instar de l’école, la santé ou la sécurité. À l’inverse, le report de l’âge de départ soutient l’emploi et l’activité, ce qui améliore à la fois le solde des retraites et celui des finances publiques hors retraites. Cette quatrième voie est expansive et contribue à améliorer toutes les recettes fiscales et sociales des administrations publiques au-delà des seuls prélèvements finançant les retraites. La croissance de richesse que l’on peut attendre d’une telle mesure est dès lors susceptible d’améliorer le bien-être des Français ; elle a toutefois pour contrepartie une diminution du « temps libre » qui peut, à l’inverse, le diminuer. Le bilan global demeure difficile à établir et dépend à l’échelle individuelle des préférences personnelles, du niveau d’éducation ainsi que de la nature des emplois occupés17.
 
@@ -579,7 +571,7 @@ La baisse des pensions entraîne une diminution immédiate du revenu disponible 
 ### Effets sur le PIB, l’emploi et les finances publiques
 
 <!-- tableau id=p023-t103 pages=23 -->
-de différentes mesures de consolidation En écart au compte central
+- **Titre** : de différentes mesures de consolidation En écart au compte central
 
 | Modération des pensions de 6 milliards d'euros | Court terme 2 ans | Moyen terme 10 ans | Long terme 20 ans |
 | --- | --- | --- | --- |
@@ -610,9 +602,9 @@ de différentes mesures de consolidation En écart au compte central
 | PIB (en %) | \+0,1 à +0,5 | \+0,5 à +0,7 | \+0,1 à +0,8 |
 | Emploi (en milliers) | \+50 à +140 | \+160 à +250 | \+200 à +240 |
 | Solde primaire des APU (en pts de PIB) | \+0,05 à +0,4 | \+0,3 à +0,6 | \+0,3 à +0,65 |
-<!-- /tableau -->
 
-Source : SG COR d’après les simulations de la DG Trésor (Mésange et modèle comptable), I-MIP (modèle CepreHANK) et OFCE (modèle EmeRaude).
+- **Source** : SG COR d’après les simulations de la DG Trésor (Mésange et modèle comptable), I-MIP (modèle CepreHANK) et OFCE (modèle EmeRaude).
+<!-- /tableau -->
 
 ### 5. Les projections intègrent les dernières projections démographiques de l’Insee et les dynamiques macroéconomiques actuelles
 
@@ -622,7 +614,6 @@ Synthèse 21
 
 <!-- p. 24 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 22 -->
 
 Les projections reposent par ailleurs jusqu’en 2029 sur les hypothèses économiques du Rapport d’avancement annuel (RAA) du 22 avril 2026. Par rapport au précédent rapport annuel, la prévision de croissance effective a été revue à la baisse sur la période 2026-2028 (+ 0,9 % en 2026, + 1,0 % en 2027 et + 1,2 % en 2028) et inchangée en 2029 (+ 1,2 %). Cette révision reflète l’intégration des informations économiques les plus récentes, notamment la dégradation de l’environnement international à la suite du conflit au Moyen-Orient. Après une phase de transition, le scénario de référence est construit à partir de 2040 sur la base d’hypothèses fixées par le COR concernant le taux de chômage et l’évolution de la productivité horaire du travail, c’est-à-dire la valeur ajoutée moyenne créée par une heure de travail. L’évolution de la productivité horaire du travail détermine l’évolution de la rémunération horaire du travail dès lors qu’il est fait l’hypothèse d’une stabilité du partage de la valeur ajoutée entre le capital et le travail et de la durée travaillée. Les résultats des projections ont été présentés sur la base d’hypothèses de long terme de gains de productivité horaire du travail de 0,7 % et de taux de chômage à 7,0 %. L’analyse de sensibilité est par la suite déclinée selon deux autres scénarios de gains de productivité horaire du travail (scénarios 0,4 % et 1,0 %) et deux hypothèses alternatives de taux de chômage (5,0 % et 10,0 %). Ces projections sont établies sur la base de la législation actuellement en vigueur. Elles intègrent les dispositions de la loi du 14 avril 2023, ainsi que celles prévues par la loi de financement de la sécurité sociale pour 2026, notamment la suspension de la réforme de 2023. Elles prennent également en compte les mesures de revalorisation des pensions, en particulier la hausse de 0,9 % des retraites de base au 1er janvier 2026. Enfin, les paramètres de l’Agirc-Arrco évoluent conformément aux hypothèses de l’accord conclu le 5 octobre 2023 par les organisations syndicales et patronales jusqu’en 2037, puis, à compter de 2038, selon une nouvelle hypothèse conventionnelle d’évolution des valeurs de service et d’achat du point, définie par les partenaires sociaux gestionnaires du régime. 6. Les projections financières du système de retraite demeurent fortement tributaires des évolutions démographiques et économiques à venir. Les hypothèses retenues en matière d’évolution démographique et économique exercent une influence déterminante sur les résultats des projections financières. Or, ces hypothèses demeurent entourées d’incertitudes significatives à long terme. Aussi, après la présentation du scénario de référence, est-il nécessaire de consacrer une analyse spécifique à l’évaluation de la sensibilité des projections à des hypothèses alternatives. Cette analyse repose sur l’élaboration de variantes autour des principaux déterminants démographiques et économiques du scénario central. Elle constitue un éclairage essentiel pour apprécier l’ampleur des incertitudes pesant sur l’équilibre financier du système de retraite. À cet égard, le seul scénario de référence ne saurait suffire à rendre compte de l’ensemble des trajectoires possibles du système de retraite français.
 
@@ -635,7 +626,6 @@ Synthèse 23 indiciaires des fonctionnaires établies par la direction du Budget
 
 <!-- p. 26 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 24 -->
 
 ### Analyse de sensibilité : écarts de dépenses et de solde du système de retraite en point de PIB par rapport au scénario de référence
 
@@ -701,7 +691,6 @@ Introduction 25
 [^18]: 18 Définis au II. de l’article L. 111-2-1 du code de la sécurité sociale ; voir l’annexe 4. 19 Voir Annexe 6 – Lexique. 20 « Retraites : annuités, points ou comptes notionnels ? Options et modalités techniques », septième rapport du COR, janvier 2010.
 
 <!-- p. 28 -->
-<!-- pied-page: 26 -->
 
 Le rapport intègre les éléments connus à sa date d’élaboration, notamment les prévisions économiques élaborées dans le cadre du Rapport d’avancement annuel (RAA) du 22 avril 2026, ainsi que les résultats des comptes nationaux publiés fin mai par l’Insee. Les projections sont réalisées à législation constante : dans la mesure où l’un des usages des projections est d’éclairer la prise de décision sur d’éventuelles modifications des règles de retraite, il est en effet nécessaire pour cela de connaître les évolutions spontanées qui auraient lieu en l’absence de nouvelles modifications législatives et réglementaires. Pour le suivi des objectifs du système de retraite, le décret n° 2014-654 du 20 juin 2014 relatif au Comité de suivi des retraites définit un petit nombre d’indicateurs (voir l’annexe 4). Mais le Conseil a jugé utile de retenir également d’autres indicateurs de référence pour suivre les évolutions du système de retraite dans toutes ses dimensions et de les compléter, en amont, par des indicateurs permettant de suivre les évolutions démographiques et économiques, dont dépend le système de retraite, et, en aval, par des données complémentaires utiles au suivi du système de retraite. Le choix des indicateurs a été dicté par le souci de rechercher, autant que possible, des indicateurs prospectifs et pas seulement rétrospectifs, pour répondre aux finalités de suivi et de pilotage sur le long terme. En outre, deux types d’indicateurs sont calculés, des indicateurs année après année pour examiner notamment l’objectif de pérennité financière, et des indicateurs par génération pour appréhender les objectifs d’équité. Les indicateurs par génération se justifient d’autant plus que les principaux paramètres de retraite sont eux-mêmes définis selon la génération et que leurs évolutions ne sont pas perturbées par des effets de composition démographique. Ces indicateurs sont, pour la plupart, déclinés par genre, compte tenu de l’attention accrue portée aux différences de situation entre les femmes et les hommes. Cela répond en particulier à la mission du Conseil, désormais formulée explicitement dans la loi, « de suivre l’évolution des écarts et inégalités de pensions des femmes et des hommes ». Tous les indicateurs rassemblés ici ne suffisent pas à eux seuls à dresser un panorama complet du système de retraite français et des problématiques qui lui sont associées, ceci n’étant ni l’objet, ni l’enjeu du présent rapport. À ce titre, ce rapport ne constitue pas un état des lieux du système de retraite, ni un annuaire statistique exhaustif. Il a pour vocation d’illustrer les principales évolutions du système de retraite au fil des générations, en vue d’éclairer les éventuels ajustements des paramètres actuels21.
 
@@ -997,19 +986,17 @@ Partie 1 – Chapitre 1 43 modérée en 2027, à + 1,6 %, avant de converger ver
 <!-- p. 46 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
 
-### Tableau 1.1 – Croissance du PIB en volume et écart de production à l’horizon 2029
-
 <!-- tableau id=p046-t366 pages=46 -->
-Tableau 1.1 – Croissance du PIB en volume et écart de production à l’horizon 2029
+- **Titre** : Tableau 1.1 – Croissance du PIB en volume et écart de production à l’horizon 2029
 
 | Taux, en % | 2025 2026 2027 2028 2029 |
 | --- | --- |
 | INSEE, comptes nationaux, hors CJO Croissance effective Mai 2026 | 0,8% |
 | › Croissance effective RAA 2026 Croissance potentielle Avril 2026 Écart de production (% PIB) | 0,9% 0,9% 1,0% 1,2% 1,2% 1,2% 1,2% 1,2% 1,2% 1,0% -0,2% -0,5% -0,7% -0,7% -0,5% |
 | › Croissance effective RAA 2025 Croissance potentielle Avril 2025 Écart de production (% PIB) | 0,7% 1,2% 1,4% 1,4% 1,2% 1,2% 1,2% 1,2% 1,2% 1,0% -1,2% -1,1% -0,9% -0,6% -0,4% |
-<!-- /tableau -->
 
-Note : le PIB potentiel correspond au PIB qui résulte du seul jeu des facteurs d'offre : il dépend à la fois des quantités de facteurs de production (travail et capital) et des gains d'efficacité réalisés par les entreprises (progrès techniques et/ou organisationnels). L’écart de production (ou « output gap ») est la mesure de l’écart entre le PIB effectif et le PIB potentiel, mesuré en % de PIB potentiel. Il s’explique par l’utilisation partielle (en cas d’écart négatif) ou par une surutilisation (en cas d’écart positif) des facteurs de production disponibles, ainsi que par l’efficacité de ces facteurs. Champ : France entière. Sources : Insee, comptes nationaux 2026, Rapport d’avancement annuel (RAA) 2026.
+- **Note** : le PIB potentiel correspond au PIB qui résulte du seul jeu des facteurs d'offre : il dépend à la fois des quantités de facteurs de production (travail et capital) et des gains d'efficacité réalisés par les entreprises (progrès techniques et/ou organisationnels). L’écart de production (ou « output gap ») est la mesure de l’écart entre le PIB effectif et le PIB potentiel, mesuré en % de PIB potentiel. Il s’explique par l’utilisation partielle (en cas d’écart négatif) ou par une surutilisation (en cas d’écart positif) des facteurs de production disponibles, ainsi que par l’efficacité de ces facteurs. Champ : France entière. Sources : Insee, comptes nationaux 2026, Rapport d’avancement annuel (RAA) 2026.
+<!-- /tableau -->
 
 44
 
@@ -1188,17 +1175,15 @@ Champ : population des 15-64ans. Sources : INSEE, enquête Emploi ; scénarios C
 <!-- p. 53 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
 
-### Tableau 1.2 – Taux de croissance annuels moyens de la population active et du PIB en volume par tranche décennale
-
 <!-- tableau id=p053-t087 pages=53 -->
-Tableau 1.2 – Taux de croissance annuels moyens de la population active et du PIB en volume par tranche décennale
+- **Titre** : Tableau 1.2 – Taux de croissance annuels moyens de la population active et du PIB en volume par tranche décennale
 
 |  |  |
 | --- | --- |
 | Rythme annuel de croissance 2012-2022 2023-2033 2034-2044 2045-2055 moyen | 2056-2066 |
 | › PIB scénario de référence 0,7% 1,2% 0,8% 0,3% 1,1% PIB variante 1% 1,2% 1,1% 0,6% PIB variante 0,4% 1,1% 0,5% 0,0% Population active 0,5% 0,5% 0,1% -0,4% | 0,3% 0,6% 0,0% -0,4% |
 
-Champ : France entière. Sources : Insee, comptes nationaux ; RAA 2026 ; scénarios COR 2026 en prévision.
+- **Champ** : France entière. Sources : Insee, comptes nationaux ; RAA 2026 ; scénarios COR 2026 en prévision.
 <!-- /tableau -->
 
 ### La déclinaison des hypothèses démographiques et économiques par régime
@@ -1227,18 +1212,16 @@ Champ : emplois dans les trois fonctions publiques. Sources : Direction du budge
 <!-- p. 55 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
 
-### Tableau 1.3 – Récapitulatif des hypothèses relatives aux rémunérations des fonctionnaires et des contractuels de la fonction publique
-
 <!-- tableau id=p055-t093 pages=55 -->
-Tableau 1.3 – Récapitulatif des hypothèses relatives aux rémunérations des fonctionnaires et des contractuels de la fonction publique
+- **Titre** : Tableau 1.3 – Récapitulatif des hypothèses relatives aux rémunérations des fonctionnaires et des contractuels de la fonction publique
 
 | Scénario de référence |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | Progression de 0,1 % par Rejoint le rythme de progression Traitement an en euros courants des prix + 0,1 % par an indiciaire Quasi gel de la valeur du point d’indice SMPT des Progression égale à Rejoint le rythme de progression fonctionnaires l’inflation de l’ensemble des et des La part des primes augmente rémunérations, La part des primes contractuels continue de progresser |  |  | Rejoint le rythme de progression de l’ensemble des rémunérations en fin de période Progresse comme l’ensemble des rémunérations. La part des primes n’augmente plus |  |
 | › 2026 | 2027 | 2032 |  | 2037 |
-<!-- /tableau -->
 
-Source : hypothèses Direction du budget pour COR, juin 2026 Ces hypothèses impliquent, en termes réels – c'est-à-dire après prise en compte de l'inflation anticipée –, une baisse de 2,6 % du traitement indiciaire entre 2025 et 2037, traduisant ainsi une érosion relative de l'assiette de cotisation des régimes de la fonction publique sur cette période. Le salaire moyen par tête (SMPT) des fonctionnaires et des contractuels progresserait néanmoins de 6,0 % en termes réels, sous l’effet notamment des évolutions des primes, mais à un rythme légèrement inférieur à celui du revenu moyen par tête (RMPT) de l’ensemble de l’économie, attendu à + 7,8 %. Sur l’ensemble de la période de projection, ces progressions atteindraient respectivement 22,6 % pour le traitement indiciaire, 33,4 % pour le SMPT des fonctionnaires et contractuels et 35,7 % pour le RMPT de l’économie.
+- **Source** : hypothèses Direction du budget pour COR, juin 2026 Ces hypothèses impliquent, en termes réels – c'est-à-dire après prise en compte de l'inflation anticipée –, une baisse de 2,6 % du traitement indiciaire entre 2025 et 2037, traduisant ainsi une érosion relative de l'assiette de cotisation des régimes de la fonction publique sur cette période. Le salaire moyen par tête (SMPT) des fonctionnaires et des contractuels progresserait néanmoins de 6,0 % en termes réels, sous l’effet notamment des évolutions des primes, mais à un rythme légèrement inférieur à celui du revenu moyen par tête (RMPT) de l’ensemble de l’économie, attendu à + 7,8 %. Sur l’ensemble de la période de projection, ces progressions atteindraient respectivement 22,6 % pour le traitement indiciaire, 33,4 % pour le SMPT des fonctionnaires et contractuels et 35,7 % pour le RMPT de l’économie.
+<!-- /tableau -->
 
 ### Figure 1.14 – Évolution des rémunérations moyennes des cotisants aux régimes de la fonction publique (régime des fonctionnaires de l’État, CNRACL et Ircantec, base 100 en 2025)
 
@@ -1319,7 +1302,6 @@ Partie 1 – Chapitre 2 57
 
 <!-- p. 60 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 58 -->
 
 ### Tableau 1.4 – L’aménagement de la montée en charge de l’âge d’ouverture des droits et
 
@@ -1350,10 +1332,8 @@ Partie 1 – Chapitre 2 57
 
 D’autre part, la durée d’assurance requise pour le taux plein atteint 172 trimestres pour la génération 1966, contre la génération 1965 initialement prévue par la réforme 2023. Cet aménagement ne concerne toutefois pas les quatre bornes d’âge prévues par le dispositif et s’applique uniquement à celle fixée à 62 ans, qui bénéficie aux assurés qui justifient de la durée d’assurance requise ainsi que de quatre à cinq trimestres cotisés avant l’âge de 20 ans. Pour les assurés des régimes SRE et CNRACL, la loi ne modifie pas l’âge d’ouverture des droits pour les carrières longues mais abaisse seulement la durée d’assurance requise pour toutes les bornes d’âge du dispositif dans les mêmes conditions que celles prévues pour les salariés du secteur privé.
 
-### Tableau 1.5 – L’aménagement de la montée en charge de l’âge d’ouverture des droits et de la durée d’assurance requise pour l’accès au dispositif de retraite anticipée pour carrière longue
-
 <!-- tableau id=p061-t274 pages=61 -->
-Tableau 1.5 – L’aménagement de la montée en charge de l’âge d’ouverture des droits et de la durée d’assurance requise pour l’accès au dispositif de retraite anticipée pour carrière longue
+- **Titre** : Tableau 1.5 – L’aménagement de la montée en charge de l’âge d’ouverture des droits et de la durée d’assurance requise pour l’accès au dispositif de retraite anticipée pour carrière longue
 
 | Catégorie | Génération | Âge d'ouverture des droits › Après réforme | Âge d'ouverture des droits › Après suspension | Catégorie | Durée d'assurance nécessaire au taux plein › Après réforme | Durée d'assurance nécessaire au taux plein › Après suspension |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1373,15 +1353,14 @@ Tableau 1.5 – L’aménagement de la montée en charge de l’âge d’ouvertu
 |  |  |  |  | publique |  |  |
 |  | 1969 | 61 ans et 9 mois | 61 ans et 9 mois |  | 172 | 172 |
 |  | 1970 | 62 ans | 62 ans |  | 172 | 172 |
-<!-- /tableau -->
 
-Source : Loi de financement de la sécurité sociale pour 2026 1.3 Les mesures visant à revaloriser le montant des pensions a) Le nouveau calcul de la pension au régime de base des salariées du secteur privé Pour améliorer le montant de la pension des mères du secteur privé, le nombre d’années retenues pour calculer le revenu annuel moyen sera établi sur la base des 24 meilleures années de carrière pour les mères d’un enfant et des 23 meilleures années pour les mères de deux enfants ou plus. Cette mesure devrait être prise par décret et s’appliquerait aux liquidations ayant lieu à compter du 1er septembre 2026.
+- **Source** : Loi de financement de la sécurité sociale pour 2026 1.3 Les mesures visant à revaloriser le montant des pensions a) Le nouveau calcul de la pension au régime de base des salariées du secteur privé Pour améliorer le montant de la pension des mères du secteur privé, le nombre d’années retenues pour calculer le revenu annuel moyen sera établi sur la base des 24 meilleures années de carrière pour les mères d’un enfant et des 23 meilleures années pour les mères de deux enfants ou plus. Cette mesure devrait être prise par décret et s’appliquerait aux liquidations ayant lieu à compter du 1er septembre 2026.
+<!-- /tableau -->
 
 Partie 1 – Chapitre 2 59 b) L’évolution des conditions de prise en compte de certaines périodes dans les droits à la retraite La LFSS pour 2026 modifie les modalités de prise en compte de certaines périodes dans les droits à la retraite des assurés, en distinguant leur rattachement à la durée d’assurance validée au titre des périodes assimilées ou à la durée d’assurance cotisée pour l’accès à certains dispositifs. Pour les enfants nés ou adoptés à partir du 1er juillet 2026, les périodes de congé indemnisé couvertes par le nouveau dispositif de congé supplémentaire de naissance50 seront prises en compte pour la retraite et pourront générer un trimestre assimilé. Au sein des régimes de la fonction publique, les deux trimestres de majoration de durée d’assurance pour enfants nés après 2004 sont actuellement uniquement retenus dans la durée d’assurance validée, prise en compte dans le taux de liquidation au moment du calcul de la pension. Dans une optique de valorisation de la pension des mères fonctionnaires, l’un des deux trimestres, pour chacun des enfants, sera désormais également intégré à la durée de service et ainsi pris en compte pour le calcul du coefficient de proratisation. Cette mesure s’appliquera aux pensions prenant effet à compter du 1er septembre 2026. Afin d’élargir l’accès au départ anticipé pour carrière longue, les périodes retenues pour la durée cotisée requise pour accéder à ce dispositif sont élargies pour les assurés du régime général, des régimes alignés et des régimes de la fonction publique. Les trimestres accordés au titre de la naissance, l’éducation, l’adoption d’un enfant et du congé parental pourront être pris en compte, dans une certaine limite, pour le calcul de la durée cotisée. Un décret fixera le nombre de trimestres maximum retenu à ce titre. Par convention, les projections pour le rapport en retiennent deux, conformément au nombre indiqué dans le projet de loi. Cette mesure s’appliquera aux pensions liquidées à compter du 1er septembre 2026.
 
 <!-- p. 62 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 60 -->
 
 ### 1.4 La réforme du dispositif de cumul emploi-retraite
 
@@ -1404,7 +1383,6 @@ Partie 1 – Chapitre 2 61
 
 <!-- p. 64 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 62 -->
 
 ### Le pilotage de l’Agirc-Arrco
 
@@ -1425,7 +1403,6 @@ Partie 2 63
 
 <!-- p. 66 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 64 -->
 
 Sur longue période (en rétrospectif et en projection), le solde analysé est un solde élargi, comprenant l’intégralité des ressources (cotisations mais également transferts externes et fiscalité) et dépenses (pensions, transferts, autres charges techniques), mais hors produits financiers (pour les régimes ayant des réserves) et charges financières (pour les régimes endettés). Seule la dernière année observée (2025) fait l’objet d’une analyse complémentaire comprenant les charges et produits financiers.
 
@@ -1445,7 +1422,6 @@ Partie 2 – Chapitre 2 65
 [^56]: 56 Voir Annexe 6 – Lexique. 57 Le reste des dépenses (0,7 % du PIB) correspond notamment aux dépenses de gestion et d’action sociale, dont l’Aspa (ex- minimum vieillesse).
 
 <!-- p. 68 -->
-<!-- pied-page: 66 -->
 
 De 2002 à 201958, les dépenses de retraite ont constitué une part de plus en plus importante de l’ensemble de dépenses publiques, passant de 21,8 % à 24,7 % sur cette période. Elles sont ainsi à l’origine d’une grande majorité de la progression des dépenses publiques dans le PIB sur cette période (1,4 point alors que la part des dépenses de retraite dans le PIB a progressé de 2 points). Avec la crise sanitaire de 2020, puis la poussée inflationniste liée aux difficultés d'approvisionnement en énergie, les dépenses publiques ont, en proportion, augmenté plus que les dépenses de retraite, notamment en raison de la hausse des dépenses de santé et de la mise en œuvre de dispositifs de soutien à l’économie. La fin de la crise sanitaire et l’allègement du bouclier tarifaire en 2024 marquent le retour d’une hausse de la part des dépenses de retraite dans les dépenses publiques. Cette part est de 24,3 % en 2025 et retrouve ainsi des niveaux similaires à ceux prévalant avant la crise sanitaire.
 
@@ -1525,14 +1501,13 @@ Lecture : en 2021, les dépenses de retraite (publiques et privées) représente
 Partie 2 – Chapitre 2 67
 
 <!-- p. 70 -->
-<!-- pied-page: 68 -->
 
 Une hiérarchie des pays différente à l’aune des dépenses de retraite par habitant En 2021, s’agissant des dépenses de retraite par habitant, la France se situe en sixième position parmi les pays suivis par le COR, derrière les États-Unis, l’Italie, la Suède, l’Allemagne et la Belgique, et juste devant les Pays-Bas. Ce classement contraste avec celui fondé sur la part des dépenses dans le PIB et suggère que le niveau relativement élevé observé en France s’explique en partie par un PIB par habitant plus faible que dans d’autres pays. Les écarts de PIB par habitant peuvent refléter des différences de productivité, de taux d’emploi (dont celui des seniors), mais aussi de structure démographique, notamment la répartition par âge de la population.
 
 Figure 2.B - Montant des dépenses de retraite (publiques et privées) par habitant en 2000 et
 
 <!-- tableau id=p070-t213 pages=70 -->
-2021 dans les pays suivis par le COR
+- **Titre** : 2021 dans les pays suivis par le COR
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1688,17 +1663,14 @@ Partie 2 – Chapitre 2 69
 [^61]: 61 La réduction en fin de période est légèrement plus sensible en considérant les dépenses de retraite nettes de prélèvements du fait de la hausse des taux de CSG intervenue en 2018.
 
 <!-- p. 72 -->
-<!-- pied-page: 70 -->
 
 Enfin, après un nouveau pic à 14,7 % en 2020 lié à la crise sanitaire et à ses conséquences économiques, la part des dépenses de retraite dans le PIB est repartie à la hausse depuis 2022, passant de 13,6 % cette année-là à 14,1 % en 2025. Entre 2025 et 2030, les dépenses de retraite progresseraient en réel de 0,9 % en moyenne annuelle dans le scénario de référence, portées à la fois par l’augmentation du nombre de retraités (+ 0,5 % en moyenne annuelle sur la période) et par la hausse de la pension moyenne (+ 0,5 % en réel par an). Le PIB en volume progresserait, quant à lui, de 1,1 % et la part des dépenses de retraite dans le PIB serait stable sur la période pour s'établir à 14,1 % en 2030. Comme les pensions sont indexées sur l’inflation observée entre les années n-1 et n-2, l’accélération des prix entre 2022 et 2023 a eu un impact important mais décalé sur l’augmentation des dépenses de retraite de 2023 et 2025. La baisse de l’inflation en 2024 et 2025 devrait donc conduire à une stabilisation des dépenses de retraite dans le PIB en 2026, même avec la prise en compte de la suspension de la réforme de 2023. Entre 2030 et 2045, les dépenses de retraite progresseraient de 0,9 % par an en termes réels dans le scénario de référence. Cette évolution résulterait principalement d’une hausse du nombre de retraités (+ 0,8 % en moyenne annuelle). La croissance des effectifs de retraités serait toutefois plus soutenue en début de période qu’en fin de période, l’arrivée à la retraite des dernières générations nombreuses du baby-boom n’étant que partiellement compensée par les effets de la réforme de 2023. Dans la mesure où les dépenses de retraite progresseraient au même rythme que le PIB en volume (+ 0,9 % par an en moyenne), leur part dans le PIB resterait globalement stable sur l’ensemble de la période, à 14,2 % en 2045. De 2045 à 2070, enfin, la progression des dépenses (+ 0,6 % par an en réel) résulterait légèrement moins de l’évolution de la pension moyenne (+ 0,2 % par an) que du nombre de retraités (+ 0,4 % par an). Le PIB en volume progresserait très faiblement (+ 0,3 % en moyenne annuelle), en raison de la baisse de la population active. En conséquence, la part des dépenses de retraite dans le PIB augmenterait sur cette période et s'établirait à 15,3 % en 2070.
 
 <!-- p. 73 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
 
-### Tableau 2.1 - Taux de croissance annuel moyen des dépenses de retraite (euros constants 2023), des effectifs de retraités, de la pension moyenne réelle et du PIB en volume par sous-périodes dans le scénario de référence
-
 <!-- tableau id=p073-t102 pages=73 -->
-Tableau 2.1 - Taux de croissance annuel moyen des dépenses de retraite (euros constants 2023), des effectifs de retraités, de la pension moyenne réelle et du PIB en volume par sous-périodes dans le scénario de référence
+- **Titre** : Tableau 2.1 - Taux de croissance annuel moyen des dépenses de retraite (euros constants 2023), des effectifs de retraités, de la pension moyenne réelle et du PIB en volume par sous-périodes dans le scénario de référence
 
 |  |
 | --- |
@@ -1714,7 +1686,6 @@ Un effet significatif des réformes sur la maîtrise des dépenses de retraite D
 Partie 2 – Chapitre 2 71
 
 <!-- p. 74 -->
-<!-- pied-page: 72 -->
 
 ### Figure 2.C – L’impact de 40 ans de réforme sur la masse des pensions rapportées au PIB
 
@@ -1794,7 +1765,6 @@ Partie 2 – Chapitre 2 73
 [^63]: 63 L’indicateur retenu ici est l’emploi total issu des données de la comptabilité nationale de l’Insee. 64 Le nombre de retraités est estimé à partir des données des modèles Ancètre et Trajectoire de la Drees. Il s’agit du champ des retraités vivant en France et à l’étranger. 65 Voir les données complémentaires en ligne.
 
 <!-- p. 76 -->
-<!-- pied-page: 74 -->
 
 La pension moyenne des retraités serait ainsi plus élevée en valeur réelle que la pension moyenne perçue aujourd’hui (de 11 %). Mais comme elle augmenterait moins que la rémunération moyenne (qui progresserait de 36 % sur cette période), la pension relative des retraités passerait de 54,6 % en 2025 à 45,3 % en 2070 (voir figure 2.3). Entre 2005 et 2015, la pension relative des retraités a progressé de manière continue, passant de 50,2 % à 52,8 %. Cette évolution s’explique principalement par le renouvellement de la population des retraités (« effet noria ») 66 : les générations nouvellement retraitées perçoivent en moyenne des pensions plus élevées que celles des générations plus anciennes qui disparaissent. Au cours des décennies passées, la montée en charge du système de retraite et l’augmentation de l’activité féminine ont fortement alimenté cet effet noria. Toutefois, ces facteurs se sont progressivement atténués. D’une part, les taux de remplacement diminuent dans l’ensemble des régimes. Pour les salariés du secteur privé, cette baisse résulte notamment de l’indexation des droits sur les prix67 dans le régime de base et de la diminution du rendement instantané à l’Agirc-Arrco. Pour les fonctionnaires, elle tient à la hausse de la part des primes dans la rémunération ainsi qu’au gel de la valeur du point d’indice. D’autre part, l’allongement de la durée d’assurance requise pour obtenir une retraite à taux plein exerce également un effet à la baisse sur les coefficients de proratisation des pensions de base pour les assurés ayant des carrières incomplètes. Enfin, à ces facteurs structurels de ralentissement se sont ajoutées, sur la période récente, des revalorisations de pensions inférieures à l’inflation : décalage des dates de revalorisation entre 2014 et 2018 et sous-indexation en 2019 et 2020 pour les pensions de base ; gel de la valeur du point entre 2013 et 2018, puis sous-revalorisation en 2019 et 2020 pour les pensions complémentaires. La pension relative a ainsi reculé entre 2015 et 2019, pour atteindre 51,5 %. À l’inverse, la crise sanitaire a provoqué une baisse des revenus d’activité tandis que les pensions continuaient d’être revalorisées sur la base de l’inflation observée. La pension relative a donc fortement augmenté jusqu’en 2025, où elle s’établit à 54,6 %, sous l’effet notamment des importantes revalorisations intervenues cette année-là, qui intègrent avec décalage l’inflation élevée des années précédentes. En raison du retour d’une hausse de l’inflation prévu en 2026, la pension relative devrait augmenter dans les deux prochaines années, pour atteindre 55,3 % en 2028. Elle baisserait ensuite assez nettement jusqu’en 2038, car les pensions continueraient à progresser en réel (de 0,1 % par en an en moyenne) mais plus faiblement que les revenus d'activité (0,7 % par an). À cet horizon, les effets du passage de l’indexation des droits sur les prix à la Cnav seraient quasiment terminés68 et la croissance du salaire de référence pris en compte dans le calcul de la pension dans ce régime (25 meilleures années) rejoindrait la cible de long terme de croissance du salaire moyen (0,7 %) dans le scénario de référence. La pension relative serait ainsi de 48,8 % en 2055. Ensuite, les effets de la baisse du rendement à l’Agirc-Arrco (pour un euro cotisé, les droits acquis en contrepartie sont deux fois moins importants actuellement qu’au début des années 1990), continueraient à se diffuser au fur et à mesure que les générations concernées arriveraient à l’âge de la retraite. Ces effets seraient atténués du fait d’une revalorisation de la valeur de service du point un peu plus favorable qu’entre 2027 et 2038. Les taux de remplacement continueraient également à baisser dans la fonction publique de l’État en raison de la baisse du coefficient de proratisation moyen au fil des générations à la suite des entrées plus tardives dans le régime de la FPE69. Enfin, la croissance de la pension moyenne serait modérée par le vieillissement de la population retraitée. Comme les pensions des retraités les plus âgés sont en général plus faibles que celles des retraités les plus jeunes du fait de l’effet noria, l’allongement de la durée de retraite, qui augmente la part des plus âgés dans les effectifs de retraités, contribue mécaniquement à ralentir la croissance de la pension moyenne70. Ce phénomène serait accentué par l’arrivée de nombreux retraités issus du solde migratoire et dont la pension serait plus faible en raison d’une durée de cotisation plus faible. La pension relative devrait donc continuer de baisser à l’horizon 2070 où elle serait de 45,3 %.
 
@@ -1860,7 +1830,6 @@ Partie 2 – Chapitre 2 75
 [^69]: 69 La durée retenue pour le coefficient de proratisation serait en baisse d’environ 6 ans entre les générations qui partent actuellement à la retraite et la génération 2000. 70 Voir à ce sujet le document 4 de la séance du COR du 26 janvier 2023, « Évolution de la pension relative projetée : les règles d’indexation expliquent-elles tout ? »
 
 <!-- p. 78 -->
-<!-- pied-page: 76 -->
 
 ### 3.2 L’âge de départ à la retraite augmenterait jusqu’en 2040, puis se stabiliserait à l’horizon 2070
 
@@ -1912,7 +1881,6 @@ Partie 2 – Chapitre 2 77
 [^73]: 73 L’augmentation jusqu’en 2050 est due à l’allongement de la durée de carrière des femmes. 74 Agirc-Arrco, Ircantec, CRPNPAC, sections complémentaires de la CNAVPL, CNBF complémentaire, régime complémentaire des exploitants agricoles et RCI.
 
 <!-- p. 80 -->
-<!-- pied-page: 78 -->
 
 ### Figure 2.6 - Dépenses de retraite en % du PIB par groupe de régimes observées et projetées dans le scénario de référence
 
@@ -1963,7 +1931,7 @@ Dépenses yc transferts inter régimes
 2025 2030 2035 2040 2045 2050 2055 2060 2065 2070
 
 <!-- tableau id=p080-t239 pages=80 -->
-2025 2030 2035 2040 2045 2050 2055 2060 2065 2070
+- **Titre** : 2025 2030 2035 2040 2045 2050 2055 2060 2065 2070
 
 |  |  |  |
 | --- | --- | --- |
@@ -2031,7 +1999,6 @@ Partie 2 – Chapitre 2 79
 [^75]: 75 Le régime des salariés agricoles (MSA salariés) est également intégré à la Cnav depuis 1963. 76 422 Mds€ en intégrant les produits financiers.
 
 <!-- p. 82 -->
-<!-- pied-page: 80 -->
 
 L’évolution de la part des ressources du système de retraite (hors produits financiers) dans le PIB et ses déterminants 1.1 En 2025, les ressources représentent 13,9 % du PIB Avec près de 417 milliards d’euros (hors produits financiers), les ressources du système de retraite représentaient 13,9 % du PIB en 202577. Cette part a régulièrement augmenté entre 2002 et 2025 du fait de la hausse des taux légaux de cotisation dans les régimes de base et complémentaires, mais aussi de l’apport de nouvelles ressources fiscales à la Cnav, au FSV et à certains régimes spéciaux78. Le taux de cotisation salariés des fonctionnaires a été progressivement aligné sur le taux de cotisations des salariés du secteur privé79. Les taux de cotisation des employeurs de fonctionnaires de l’État ont été, selon la réglementation en vigueur, ajustés au fil du temps de manière à assurer l’équilibre financier du régime de la fonction publique de l’État ; ils sont ainsi passés, entre 2006 et 2026, de 49,9 % à 82,28 % pour les fonctionnaires civils, et de 100 % à 126,07 % (depuis 2014) pour les militaires. Enfin, le taux de cotisation employeur de la CNRACL, fixé également par décret, a régulièrement augmenté depuis 2012 ; il était de 30,65 % depuis 2017 et a été porté à 31,65 % en 2024 et 34,65 % en 2025.
 
@@ -2052,7 +2019,6 @@ Partie 2 – Chapitre 2 81
 [^80]: 80 Le taux de prélèvement est égal à la masse de l’ensemble des ressources du système de retraite rapporté à la masse totale des revenus d’activité.
 
 <!-- p. 84 -->
-<!-- pied-page: 82 -->
 
 ### Figure 2.9 – Les déterminants de l’évolution des ressources du système de retraite dans le scénario de référence
 
@@ -2069,7 +2035,6 @@ Partie 2 – Chapitre 2 83 traitement indiciaire des fonctionnaires) et proposen
 [^81]: 81 Cf. l’annexe 2 de ce rapport.
 
 <!-- p. 86 -->
-<!-- pied-page: 84 -->
 
 [^82]: 82 Selon une étude de la Drees de 2022, en appliquant les règles du privé au public, les pensions des fonctionnaires sédentaires (i.e. en excluant les catégories actives) nés en 1958 auraient été en moyenne de +1,5 % plus élevées, sous l’hypothèse d’une rémunération brute égale et d’un âge de départ inchangé. Voir le document n° 8 de la séance du COR du 24 novembre 2022. 83 Les ratios démographiques sont ici calculés en EQCC (équivalent carrière complète) pour prendre en compte les différences de durée de cotisation dans les régimes. 84 P. Aubert, M. Pedrono, M. Tô et T. Tochev, « Retraites des fonctionnaires d’État : faut-il changer la convention comptable ? », Étude présentée lors de la conférence budget du 30 juin 2025. 85 Cour des Comptes (2024), « Sécurité sociale 2024 – Rapport sur l'application des lois de financement de la sécurité sociale. Chapitre III : « La compensation démographique entre régimes de retraite : un dispositif complexe, artificiel et mal géré », mai.
 
@@ -2086,7 +2051,6 @@ Partie 2 – Chapitre 2 85
 [^86]: 86 Dans le prolongement de cette étude, le Conseil d’analyse économique estimait que sur cette base la contribution d’équilibre au régime des fonctionnaires de l’État serait de 21,5 md€ en 2023 alors que la contribution inscrite au CAS Pensions s’élevait à 50,4 Md€ (39,6 Md€ au titre des fonctionnaires civils et 10,8 Md€ au titre des fonctionnaires militaires). Source : Paris H. (2025), « Retraites des fonctionnaires d’État : pas de déficit caché mais un coût salarial surévalué », CAE, Focus n° 121, septembre.
 
 <!-- p. 88 -->
-<!-- pied-page: 86 -->
 
 ### Figure 2.10 – Financement et répartition
 
@@ -2112,10 +2076,8 @@ Note : cotisations des actifs = cotisations acquittées par les salariés et leu
 
 <!-- p. 89 -->
 
-### Tableau 2.2 – Structure des ressources du système de retraite en 2025 (y compris produits financiers)
-
 <!-- tableau id=p089-t091 pages=89 -->
-Tableau 2.2 – Structure des ressources du système de retraite en 2025 (y compris produits financiers)
+- **Titre** : Tableau 2.2 – Structure des ressources du système de retraite en 2025 (y compris produits financiers)
 
 | En 2025 | En milliards d'euros | en % |
 | --- | --- | --- |
@@ -2139,7 +2101,7 @@ Tableau 2.2 – Structure des ressources du système de retraite en 2025 (y comp
 | Autres produits | 1,4 | 0,3% |
 | TOTAL ressources | 422,2 | 100,0% |
 
-* CN = Comptabilité nationale. ** Dont compensation des allègements généraux de cotisations employeur sur les salaires. Note : dans les Itaf sont comptabilisés également les transferts de l’État vers l’Agirc-Arrco au titre de divers dispositifs (apprentissage, aide aux agriculteurs, etc…). Source : rapport à la CCSS 2025, calculs SG-COR.
+- **Note** : * CN = Comptabilité nationale. ** Dont compensation des allègements généraux de cotisations employeur sur les salaires. Note : dans les Itaf sont comptabilisés également les transferts de l’État vers l’Agirc-Arrco au titre de divers dispositifs (apprentissage, aide aux agriculteurs, etc…). Source : rapport à la CCSS 2025, calculs SG-COR.
 <!-- /tableau -->
 
 ### 2.2 Depuis 2004, le financement du système de retraite s’est diversifié
@@ -2151,7 +2113,6 @@ Partie 2 – Chapitre 2 87
 [^88]: 88 Cour des Comptes, « La sécurité sociale - Rapport sur l’application des lois de financement de la sécurité sociale ». 89 Cf. paragraphe 2 du chapitre 2 du rapport « Les politiques d’exonérations de cotisations sociales : une inflexion nécessaire », A. Bozio, E. Wasmer.
 
 <!-- p. 90 -->
-<!-- pied-page: 88 -->
 
 En deuxième lieu, la part des apports de l’État via la contribution d’équilibre au régime de la fonction publique de l’État et les subventions d’équilibre aux régimes spéciaux90 ont baissé de 2,3 points, en raison de la baisse des dépenses de ces régimes dans le PIB. Enfin, la part des financements externes, qui proviennent principalement de la branche famille, pour le financement des droits à retraite liés aux enfants, et de l’Unedic, pour les droits Agirc-Arrco liés aux périodes de chômage indemnisé, a baissé de 4,6 points depuis 2004. Ces différentes ressources du système de retraite visent à financer les droits acquis à travers l’exercice d’un emploi (droits contributifs) mais également les droits acquis lors des périodes hors de l’emploi, les majorations de pensions, etc. (droits non contributifs)91. Le financement des dispositifs de solidarité peut être externe, les régimes recevant des transferts en provenance d’autres organismes en contrepartie des droits attribués. Si tel n’est pas le cas, l’absence d’une ressource spécialement affectée signifie que ces droits sont financés par les ressources générales des régimes, au même titre que les prestations versées au titre des contributions passées92.
 
@@ -2205,7 +2166,6 @@ Partie 2 – Chapitre 2 89
 
 <!-- p. 93 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 2 – Chapitre 3 91 -->
 
 ## Le solde du système de retraite
 
@@ -2217,7 +2177,6 @@ L’évolution du solde du système de retraite 1.1 Le système de retraite affi
 
 <!-- p. 94 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 92 -->
 
 Ce déficit reste néanmoins modéré en raison des mesures décidées par les pouvoirs publics et les partenaires sociaux depuis 30 ans : recul de l’âge de départ à la retraite, règles d’indexation des droits et des pensions, sous-revalorisations, voire gel des pensions ou encore augmentation des taux de cotisations vieillesse (voir les chapitres 1 et 2 de cette partie). La déclinaison de cette situation financière (hors charges et produits financiers) est très hétérogène selon les régimes. Les régimes de base des salariés du secteur privé et des indépendants (artisans et commerçants) présentaient un déficit de l’ordre de - 6,0 Md€ en 2025. La CNRACL connaissait une situation moins dégradée avec un besoin de financement de l’ordre de - 2,1 Md€. Le régime des fonctionnaires de l’État et les régimes spéciaux étaient, quant à eux, en léger excédent (+ 0,7 Md€). Ce solde est conventionnel puisque l’essentiel de ces régimes sont, par construction, à l’équilibre en raison des contributions et subventions de l’État97. Enfin, les régimes de base des non-salariés et surtout les régimes complémentaires étaient excédentaires en 2025 (respectivement + 0,6 Md€ et + 1,8 Md€). De 2002 à 2010, le solde du système de retraite s’est continûment dégradé sous l’effet de dépenses plus dynamiques (+ 2,8 % en moyenne en réel par an) que les recettes (+ 1,8 %), la crise financière de 2008 accentuant cette dégradation. Les mesures d’âges de la réforme de 2010 et l’accroissement des ressources – hausse de taux et mobilisation de davantage d’impôts et taxes – ont par la suite amélioré la situation financière du système de retraite. Cette amélioration s’est interrompue brutalement en 2020 compte tenu du contexte sanitaire et économique. Malgré la surmortalité liée à la covid, les dépenses ont continué de progresser quand les recettes diminuaient. Le système de retraite a ainsi enregistré un besoin de financement de l’ordre de 14 Md€ en 2020, soit 0,6 % du PIB. La forte reprise de la croissance en 2021 et 2022 a permis au système de retraite de retrouver l’équilibre financier. Cette situation s’est maintenue en 2023 malgré le ralentissement de l’activité économique. En revanche, sous l’effet conjugué de ce ralentissement et de la forte revalorisation des pensions, l’équilibre n’a pas été préservé en 2024 et le système est redevenu déficitaire. En 2025, il présente à nouveau un besoin de financement, de l’ordre de 5,1 milliards d’euros, soit - 0,2 % du PIB.
 
@@ -2225,7 +2184,6 @@ Ce déficit reste néanmoins modéré en raison des mesures décidées par les p
 
 <!-- p. 95 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 2 – Chapitre 3 93 -->
 
 ### Figure 2.12 – Solde observé du système de retraite et par groupe de régimes, en % du PIB
 
@@ -2275,7 +2233,6 @@ L’évolution du solde dépend de la dynamique respective des dépenses et des 
 
 <!-- p. 96 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 94 -->
 
 ### Figure 2.13 - Dépenses et ressources du système de retraite en % du PIB observées et projetées dans le scénario de référence
 
@@ -2321,7 +2278,6 @@ Scénario de référence : hypothèses démographiques centrales de l’Insee (p
 
 <!-- p. 97 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 2 – Chapitre 3 95 -->
 
 ### Figure 2.14 – Solde du système de retraite observé et projeté dans le scénario de référence, en % du PIB
 
@@ -2391,7 +2347,6 @@ L’indicateur de solde du système de retraite, utilisé pour le suivi des obje
 
 <!-- p. 98 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 96 -->
 
 ### Figure 2.15 - Solde projeté par groupe de régime dans le scénario de référence (en % du PIB)
 
@@ -2445,7 +2400,6 @@ Dans un contexte de changement démographique et/ou de fluctuations économiques
 
 <!-- p. 99 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 2 – Chapitre 3 97 -->
 
 Celui-ci serait de - 0,2 % du PIB en 2030, de - 0,4 % en 2045, de - 0,6 % à l’horizon de 25 ans et de - 1,1 % sur l’ensemble de la période de projection.
 
@@ -2481,13 +2435,11 @@ La situation patrimoniale du système de retraite fin 2025 3.1 Les réserves des
 
 <!-- p. 100 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 98 -->
 
 [^100]: 100 Réserves techniques de financement à moyen et long termes et fonds de roulement. 101 Les règles de pilotage de l’Agirc-Arrco prévoient que les réserves doivent représenter au moins six mois de prestation.
 
 <!-- p. 101 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 2 – Chapitre 3 99 -->
 
 À l’inverse, certains régimes ne disposent d’aucune réserve financière. C’est le cas de la Cnav dont les besoins de financement (et ceux du FSV) ont été repris par la Cades en application de la loi de financement de la sécurité sociale pour 2011, ainsi que des régimes qui disposent de ressources venant, en dernier ressort, assurer leur équilibre financier, tels que les régimes de la SNCF et de la RATP. C’est le cas également du régime de la fonction publique de l’État, retracé en comptabilité budgétaire de l’État au sein du compte d’affectation spéciale « Pensions » qui, pour respecter son obligation législative de couvrir toutes ses dépenses par des recettes identifiées, dispose d’un indicateur dénommé « solde cumulé » qui doit rester positif à tout instant – et qui atteignait 2,1 Md€ fin 2025102. Ce solde cumulé relève d’une convention comptable, il n’est pas pris en compte dans le total des réserves. C’est enfin le cas de la CNRACL qui ne dispose plus de réserves depuis 2020 et dont la dette est désormais également reprise par la Cades.
 
@@ -2503,12 +2455,9 @@ La part imputable à la branche retraite de la dette restant à rembourser par l
 
 <!-- p. 102 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 100 -->
-
-### Tableau 2.3 - Montants des réserves financières (en valeur de marché) au sein du système de retraite par répartition au 31 décembre 2025
 
 <!-- tableau id=p102-t210 pages=102 -->
-Tableau 2.3 - Montants des réserves financières (en valeur de marché) au sein du système de retraite par répartition au 31 décembre 2025
+- **Titre** : Tableau 2.3 - Montants des réserves financières (en valeur de marché) au sein du système de retraite par répartition au 31 décembre 2025
 
 | Réserves des régimes en répartition | En milliards d'euros |  | En mois de prestations Variation des réserves par rapport à 2024 |
 | --- | --- | --- | --- |
@@ -2530,7 +2479,7 @@ Tableau 2.3 - Montants des réserves financières (en valeur de marché) au sein
 | Total des réserves | 223,9 |  | 4,7% |
 | FRR | 20,7 |  | 1,5% |
 
-* Les réserves de la MSA complémentaire sont en valeur comptable. Note : les réserves comprennent l’ensemble des fonds placés par l’ensemble des régimes, quelle que soit l’échéance des actifs admis en représentation ; elles agrègent les réserves de moyen et long terme au fonds de roulement. Pour l’Agirc-Arrco, les réserves techniques de financement représentent 92,1 Md€, sur un total de réserves de 113,6 Md€ fin 2025. Source : données des régimes.
+- **Note** : * Les réserves de la MSA complémentaire sont en valeur comptable. Note : les réserves comprennent l’ensemble des fonds placés par l’ensemble des régimes, quelle que soit l’échéance des actifs admis en représentation ; elles agrègent les réserves de moyen et long terme au fonds de roulement. Pour l’Agirc-Arrco, les réserves techniques de financement représentent 92,1 Md€, sur un total de réserves de 113,6 Md€ fin 2025. Source : données des régimes.
 <!-- /tableau -->
 
 ### 3.4 Les provisions des régimes en capitalisation représentent 1,4 % du PIB
@@ -2541,26 +2490,22 @@ Si les régimes gérés en répartition n’ont pas vocation à constituer des r
 
 <!-- p. 103 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 2 – Chapitre 3 101 -->
 
 À la fin de l’année 2025, l’actif financier du régime de la retraite additionnelle de la fonction publique (RAFP) s’élève à 44,7 Md€ en valeur comptable – soit une couverture de 121 % de ses engagements estimés à 36,9 Md€. Ce régime en capitalisation n’étant pas encore parvenu à maturité, les actifs et les engagements sont appelés à croître régulièrement. En valeur de marché, l’actif financier du régime représente 53,6 Md€, soit une couverture de 146 %. C’est notamment le résultat d’un taux de rendement interne du portefeuille d’actifs de 4,7 % de 2006 à fin 2025. Le rendement technique du régime (rapport de la valeur de service sur la valeur d’achat du point) s’élève à 3,89 % en 2025. La Caisse d’assurance vieillesse des pharmaciens dispose également d’un régime en capitalisation, provisionné à hauteur de 5,6 Md€, pour un actif net estimé à 7,6 Md€ en valeur de marché à fin 2025 soit un surfinancement de 136 %. Au total, les provisions des régimes en capitalisation représentent 1,4 % du PIB à fin 2025, pour un actif évalué à près de 61,2 Md€ en valeur de marché, en hausse de 11 % par rapport à 2024.
 
-### Tableau 2.4 – Montants des provisions des régimes préfinancés au sein du système de retraite au 31 décembre 2025
-
 <!-- tableau id=p103-t349 pages=103 -->
-Tableau 2.4 – Montants des provisions des régimes préfinancés au sein du système de retraite au 31 décembre 2025
+- **Titre** : Tableau 2.4 – Montants des provisions des régimes préfinancés au sein du système de retraite au 31 décembre 2025
 
 | Régimes préfinancés (capitalisation et répartition provisionnée) | Provisions (en milliards d'euros) | Actif en valeur comptable (en milliards d'euros) | Actif en valeur de marché (en milliards d'euros) |
 | --- | --- | --- | --- |
 | RAFP | 36,9 | 44,7 | 53,6 |
 | CAVP | 5,6 | 6,4 | 7,6 |
 | Total | 42,5 | 51,1 | 61,2 |
+
+- **Source** : calculs SG-COR à partir des données des régimes.
 <!-- /tableau -->
 
-Source : calculs SG-COR à partir des données des régimes.
-
 <!-- p. 105 -->
-<!-- pied-page: Partie 2 – Chapitre 3 103 -->
 
 ## Les écarts de dépenses, de ressources et de solde entre le rapport de juin 2026 et les projections de 2025
 
@@ -2577,7 +2522,6 @@ Sous les hypothèses démographiques et économiques du scénario de référence
 Scénario de référence de 2026 : hypothèses démographiques centrales de l’Insee (poursuite des gains d’espérance de vie, fécondité de 1,45 enfant par femme à partir de 2028 et solde migratoire net de 150 000 personnes par an), croissance annuelle de la productivité horaire du travail de 0,7 % et taux de chômage de 7,0 % (à partir de 2040). Scénario de référence de 2025 : hypothèses démographiques centrales de l’Insee (poursuite des gains d’espérance de vie, fécondité de 1,8 enfant par femme et solde migratoire net de 70 000 personnes par an), croissance annuelle de la productivité horaire du travail de 0,7 % (à partir de 2040) et taux de chômage de 7,0 % (à partir de 2032). Note : données hors produits et charges financières, hors dotations et reprises sur provisions. Champ : ensemble des régimes de retraite français légalement obligatoires, y compris FSV, hors RAFP. Sources : projections COR juin 2026 et projections COR 2025. Le tableau suivant montre une décomposition de cet écart pour le scénario de référence des deux années. Les hypothèses démographiques expliqueraient - 0,1 point de la révision de la part des dépenses de retraite dans le PIB en 2030, - 0,3 point en 2045 et + 0,4 point à l’horizon 2070. Dans un premier temps, le solde migratoire plus important (supérieur de 80 000 personnes par an sur toute la période de projection) permettrait d’augmenter le PIB via une population active en emploi plus élevée alors que les dépenses de retraite seraient inchangées. Cet effet sur le PIB serait atténué à plus long terme par la hausse des dépenses induite par un nombre de retraités plus élevés que dans le scénario de référence. De même, la variation à la baisse de l’espérance de vie aurait un effet immédiat et prolongé de même sens sur la part des dépenses de retraite dans le PIB. À l’inverse, la moindre fécondité conduirait le ratio de dépenses de retraite dans le PIB à être plus élevé, mais seulement à partir du milieu des années 2040 environ, au moment où les effets des moindres naissances se feront sentir sur la population active : les dépenses de retraite seraient identiques mais le PIB serait plus faible en raison d’une moindre population en emploi.
 
 <!-- p. 107 -->
-<!-- pied-page: Partie 2 – Chapitre 3 105 -->
 
 Les hypothèses économiques expliqueraient quant à elles + 0,2 point de la révision de la part des dépenses de retraite dans le PIB en 2030 puis + 0,1 point en 2045 et 2070. À court terme, le PIB serait en effet moins élevé que prévu l’an passé en raison de la dégradation des prévisions de croissance pour les prochaines années, en lien avec la situation au Moyen-Orient. Cet écart perdurerait le temps que l’écart de production se referme, soit en 2033. Ensuite, jusqu’en 2040, l’emploi et donc le PIB continuerait à progresser un peu moins rapidement que prévu car le taux de chômage serait plus élevé par rapport à la trajectoire du rapport 2025 : il atteindrait ainsi sa cible de long terme en 2040 (soit 7,0 %), contre 2032 dans les projections de 2025. La suspension de la réforme de 2023 et les autres mesures concernant les retraites contenues dans le PLFSS 2026, en particulier les mesures concernant les retraites des mères, conduiraient à des écarts sur la dynamique des dépenses de retraite très faibles, de l’ordre de 0,1 point de PIB. Les effets de la suspension de la réforme, qui s’élèveraient à environ 1,8 milliard d’euros courants chaque année106, seraient limités à la période 2026-2032. Après cette période, l’âge d’ouverture des droits serait de 64 ans comme prévu par la réforme et la suspension n’aurait plus aucun effet. Enfin, la révision des hypothèses de revalorisation de la valeur de service du point à l’Agirc-Arrco emporterait une augmentation des dépenses de 0,3 point de PIB à l’horizon de la projection. Dans l’exercice de 2025, les valeurs de service et d’achat du point évoluaient comme le salaire moyen des salariés du secteur privé diminué de 1,16 point. Ce coefficient correcteur reste inchangé jusqu’en 2037, puis est de 0,86 point de 2038 à l’horizon de la projection. En conséquence, les pensions du régime sont un peu plus dynamiques que prévu l’an dernier.
 
@@ -2585,10 +2529,8 @@ Les hypothèses économiques expliqueraient quant à elles + 0,2 point de la ré
 
 <!-- p. 108 -->
 
-### Tableau 2.5 – Décomposition des écarts de dépenses en part de PIB entre 2026 et 2025 (scénario de référence)
-
 <!-- tableau id=p108-t102 pages=108 -->
-Tableau 2.5 – Décomposition des écarts de dépenses en part de PIB entre 2026 et 2025 (scénario de référence)
+- **Titre** : Tableau 2.5 – Décomposition des écarts de dépenses en part de PIB entre 2026 et 2025 (scénario de référence)
 
 | Entre le rapport 2026 et le rapport de 2025 Écart de dépenses en part de PIB Dont hypothèses démographiques Dont fécondité Dont solde migratoire Dont espérance de vie Dont hypothèses économiques Dont mesures LFSS 2026 (dont suspension de la réforme)1 Dont hypothèse de revalorisation Agirc-Arrco | 2030 2045 2070 0,1 pt 0,0 pt 1,1 pt -0,1 pt -0,3 pt 0,4 pt 0,0 pt 0,1 pt 1,5 pt -0,1 pt -0,3 pt -1,0 pt 0,0 pt -0,1 pt -0,2 pt 0,2 pt 0,1 pt 0,1 pt 0,1 pt 0,0 pt 0,1 pt 0,0 pt 0,1 pt 0,3 pt |
 | --- | --- |
@@ -2601,14 +2543,11 @@ Tableau 2.5 – Décomposition des écarts de dépenses en part de PIB entre 202
 Dans le scénario de référence de 2025, les ressources du système de retraite en part de PIB représentaient 13,9 % en 2025 et cette part était en baisse sur la période de projection, pour s’établir à 12,8 % du PIB en 2070. Le constat est quasiment identique en 2026 : si les ressources sont moins élevées en niveau, leur part dans le PIB est, elle, inchangée car elles évoluent comme le PIB à partage de la valeur ajoutée inchangée. Les ressources en part de PIB seraient toutefois un peu plus élevées en fin de période de projection (+ 0,1 point) en raison des contributions et subventions d’équilibre versées par l’État au régime de la fonction publique de l’État, aux régimes spéciaux et à la Cnav pour les régimes en fermeture. Les dépenses de ces régimes et ainsi l’apport financier de l’État pour les équilibrer ne seraient pas encore affectés par les nouvelles hypothèses démographiques mais comme le PIB serait plus faible, la part des contributions et subventions d’équilibre serait plus élevée.
 
 <!-- p. 109 -->
-<!-- pied-page: Partie 2 – Chapitre 3 107 -->
 
 Une fois pris en compte les écarts constatés sur la part des dépenses dans le PIB, le solde du système de retraite serait identique en 2030 et 2045 à ce qui était projeté en 2025, puis l’écart irait en grandissant pour atteindre 1 point de PIB en 2070 dans le scénario de référence (soit - 2,4 % du PIB dans les projections de 2026 contre - 1,4 % du PIB dans les projections de 2025).
 
-### Tableau 2.6 – Décomposition des écarts de dépenses, de ressources et de solde en part de PIB entre 2026 et 2025 (scénario de référence)
-
 <!-- tableau id=p109-t194 pages=109 -->
-Tableau 2.6 – Décomposition des écarts de dépenses, de ressources et de solde en part de PIB entre 2026 et 2025 (scénario de référence)
+- **Titre** : Tableau 2.6 – Décomposition des écarts de dépenses, de ressources et de solde en part de PIB entre 2026 et 2025 (scénario de référence)
 
 |  |
 | --- |
@@ -2621,7 +2560,6 @@ Tableau 2.6 – Décomposition des écarts de dépenses, de ressources et de sol
 
 <!-- p. 111 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 2 – Chapitre 5 109 -->
 
 ## La sensibilité des dépenses et du solde du système de retraite aux différentes hypothèses
 
@@ -2629,16 +2567,13 @@ Ce chapitre examine la sensibilité des résultats aux hypothèses retenues pour
 
 <!-- p. 112 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 110 -->
 
 ### La sensibilité aux hypothèses démographiques
 
 La situation financière projetée du système de retraite dépend des hypothèses démographiques retenues sur la fécondité, la mortalité et le solde migratoire.
 
-### Tableau 2.7 – Récapitulatif des différentes hypothèses démographiques
-
 <!-- tableau id=p112-t164 pages=112 -->
-Tableau 2.7 – Récapitulatif des différentes hypothèses démographiques
+- **Titre** : Tableau 2.7 – Récapitulatif des différentes hypothèses démographiques
 
 |  |  |  |
 | --- | --- | --- |
@@ -2650,7 +2585,7 @@ Tableau 2.7 – Récapitulatif des différentes hypothèses démographiques
 | Migrations |  |  |
 | › \+ 150 000 par an Solde migratoire annuel à partir de 2026 | \+ 70 000 par an à partir de 2026 | \+ 230 000 par an à partir de 2026 |
 
-Champ : France entière. Source : Insee, projections de population 2026.
+- **Champ** : France entière. Source : Insee, projections de population 2026.
 <!-- /tableau -->
 
 ### 1.1 Sensibilité à l’hypothèse de fécondité
@@ -2661,7 +2596,6 @@ Dans ses nouvelles projections démographiques, l’Insee a retenu comme hypoth�
 
 <!-- p. 113 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 2 – Chapitre 5 111 -->
 
 ### Figure 2.18 – Sensibilité de la part des dépenses et du solde du système de retraite dans le PIB aux hypothèses de fécondité
 
@@ -2673,7 +2607,6 @@ D’après le scénario central du dernier exercice de projections démographiqu
 
 <!-- p. 114 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 112 -->
 
 ### Figure 2.19 – Sensibilité de la part des dépenses et du solde du système de retraite dans le PIB aux hypothèses d’espérance de vie
 
@@ -2685,7 +2618,6 @@ Le solde migratoire, qui est la différence entre le nombre de personnes qui son
 
 <!-- p. 115 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 2 – Chapitre 5 113 -->
 
 ### Figure 2.20 – Sensibilité de la part des dépenses et du solde du système de retraite dans le PIB aux hypothèses de solde migratoire
 
@@ -2695,17 +2627,15 @@ Scénario de référence : hypothèses démographiques centrales de l’Insee (p
 
 La situation financière projetée du système de retraite dépend également des cibles de taux de croissance annuelle de la productivité horaire du travail et de taux de chômage retenues par les membres du COR.
 
-### Tableau 2.8 – Récapitulatif des différentes hypothèses économiques
-
 <!-- tableau id=p115-t455 pages=115 -->
-Tableau 2.8 – Récapitulatif des différentes hypothèses économiques
+- **Titre** : Tableau 2.8 – Récapitulatif des différentes hypothèses économiques
 
 | Croissance de la productivité horaire du travail | Scénario de référence (hypothèses centrales de l'Insee) 0,7 % à partir de 2040 | Hypothèses basses 0,4 % à partir de 2040 | Hypothèses hautes 1,0 % à partir de 2040 |
 | --- | --- | --- | --- |
 | Taux de chômage | 7 % à partir de 2040 | 5 % à partir de 2040 | 10 % à partir de 2040 |
-<!-- /tableau -->
 
-Source : hypothèses COR 2026.
+- **Source** : hypothèses COR 2026.
+<!-- /tableau -->
 
 ### 2.1 La sensibilité à l’hypothèse de taux de chômage
 
@@ -2713,7 +2643,6 @@ Deux hypothèses alternatives de taux de chômage, à 5 % et à 10 %, par rappor
 
 <!-- p. 116 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 114 -->
 
 A contrario, lorsque le taux de chômage à terme est plus faible (5 %), la part des dépenses de retraite dans le PIB serait plus basse sur l’ensemble de la projection. L’écart serait relativement stable sur l’ensemble de la période de projection, de l’ordre de - 0,3 point de PIB. L’effet du taux de chômage sur le solde du système de retraite serait en grande partie le reflet de son impact sur la part des dépenses de retraite dans le PIB, la part des ressources dans le PIB étant relativement insensible à la croissance, les cotisations et les Itaf évoluant peu ou prou comme le PIB. Le système de retraite bénéficierait cependant de transferts Unédic, qui financent en partie les droits attribués pendant les périodes de chômage indemnisé à l’Agirc-Arrco, plus élevés. Cet apport supplémentaire de ressources serait toutefois obtenu en contrepartie d’une dégradation financière équivalente du régime de l’assurance chômage. En outre, les contributions et subventions d’équilibre au régime de la fonction publique de l’État et aux régimes spéciaux étant indépendantes du taux de chômage, leur part dans le PIB est d’autant plus élevée que le chômage est élevé et le PIB plus faible. Au final, en 2070, le solde du système de retraite serait dégradé de - 0,3 point de PIB dans le scénario de chômage à 10 % et, au contraire, amélioré de + 0,2 point dans celui à 5 %.
 
@@ -2769,7 +2698,6 @@ Scénario de référence : hypothèses démographiques centrales de l’Insee (p
 
 <!-- p. 117 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 2 – Chapitre 5 115 -->
 
 ### 2.2 La sensibilité à l’hypothèse de croissance de la productivité horaire
 
@@ -2779,7 +2707,6 @@ Des analyses de sensibilité à l’hypothèse de croissance de la productivité
 
 <!-- p. 118 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 116 -->
 
 ### Figure 2.22 – Sensibilité de la part des dépenses et du solde du système de retraite dans le PIB à l’hypothèse de croissance de la productivité
 
@@ -2863,7 +2790,6 @@ La sensibilité à l’hypothèse d’évolution des traitements indiciaires des
 
 <!-- p. 119 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 2 – Chapitre 5 117 -->
 
 Une variante supposant des traitements indiciaires progressant comme l’ensemble des rémunérations de 2026 à 2037 est ici étudiée. Dans ce cas, ils seraient de 6 % plus élevés que dans le scénario de référence en 2030 et de près de 9 % à partir de 2037. En contrepartie, à hypothèse de croissance de l’ensemble des rémunérations inchangée, les salaires dans le secteur privé progresseraient très légèrement moins rapidement.
 
@@ -2873,7 +2799,6 @@ Dans cette variante, le dynamisme plus soutenu des rémunérations des fonctionn
 
 <!-- p. 120 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 118 -->
 
 Au total, cette variante se traduirait, en écart au scénario de référence, par une amélioration du solde élargi du système de retraite d’environ + 0,1 point de PIB en 2030 et 2045, dates auxquelles l’effet ressources serait prédominant. À plus long terme, l’augmentation des dépenses viendrait contrecarrer cet effet et le solde du système de retraite serait légèrement amélioré en 2070 (un peu moins de 0,1 point de PIB). Cette amélioration résulterait principalement de l’amélioration du solde de la CNARCL, tandis que le solde des régimes du secteur privé (Cnav + Agirc-Arrco) serait quasiment inchangé. Il en serait de même pour le solde du régime de la fonction publique, ce résultat étant obtenu par construction dans la convention conforme à la législation.
 
@@ -2925,7 +2850,6 @@ Scénario de référence : hypothèses démographiques centrales de l’Insee (p
 
 <!-- p. 121 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 2 – Chapitre 6 119 -->
 
 ## Le pilotage de l’équilibre financier du système de retraite
 
@@ -2933,7 +2857,6 @@ Face aux déséquilibres persistants entre les ressources et les dépenses du sy
 
 <!-- p. 122 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 120 -->
 
 ### Effets macroéconomiques d’une réforme des retraites selon le levier mobilisé
 
@@ -2943,7 +2866,6 @@ Les résultats présentés s’appuient sur les travaux conduits par la Directio
 
 <!-- p. 123 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 2 – Chapitre 6 121 -->
 
 Malgré la diversité des cadres de modélisation employés, les équipes parviennent à des résultats globalement cohérents et convergents. Quel que soit le modèle retenu, trois des quatre leviers étudiés – baisse relative des pensions, hausse des cotisations salariales et hausse des cotisations employeurs – présentent un caractère récessif. Seul le recul de l’âge de départ à la retraite apparaît, dans les modèles étudiés, comme expansionniste pour garantir la soutenabilité du système de retraite. Une baisse des pensions calibrée ex ante à 6 milliards d’euros réduit elle aussi immédiatement le revenu disponible des ménages, ce qui entraîne une contraction de la consommation, un ralentissement de l’activité et un recul de l’emploi à court terme. Cette contraction de la demande se traduirait par un ralentissement de l’activité de l’ordre de - 0,1 % selon les résultats des simulations, et par une baisse de l’emploi d’environ 10 000 postes. La hausse du chômage induite (autour de + 0,05 point à un horizon de deux ans) conduirait à une diminution des salaires, ce qui renforcerait la baisse des revenus des ménages et accentuerait les effets récessifs. À moyen terme, la baisse des prix qui en résulte améliore la compétitivité et soutient l’investissement, contribuant à stabiliser progressivement le niveau du PIB et les revenus réels des ménages. À long terme, les effets récessifs sur l’activité et l’emploi s’atténuent, mais le revenu disponible réel des ménages demeure durablement inférieur à son niveau initial. Une modification du niveau des pensions pourrait également agir en sens inverse via un effet de richesse intertemporel : une baisse de la générosité du système peut inciter les individus à accroître leur épargne ou leur participation au marché du travail, ce qui peut soutenir la croissance : cet effet n’est ici pas mis en évidence dans les modèles mobilisés113. Une augmentation des cotisations tend à peser sur l’emploi à court terme en accroissant l’écart entre le coût du travail pour les entreprises et le salaire net perçu par les salariés (labour tax wedge ou coin fiscalo-social). Selon qu’elle est supportée par les salariés ou par les employeurs, la hausse des cotisations peut réduire les revenus et/ou accroître les coûts de production, avec des répercussions sur la consommation et/ou l’investissement. L’ensemble de ces mécanismes tend à peser sur la croissance. À long terme, les effets tendent à se rapprocher, l’incidence in fine de la cotisation étant le plus souvent supportée par les salariés.
 
@@ -2951,18 +2873,16 @@ Malgré la diversité des cadres de modélisation employés, les équipes parvie
 
 <!-- p. 124 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 122 -->
 
 Une hausse des cotisations sociales salariales se traduit à court terme, quant à elle, par une diminution du salaire net, qui pèse sur la consommation des ménages, l’emploi et le niveau du PIB. Cet effet récessif de court terme apparaît dans les résultats des trois équipes, qui l’évaluent à environ - 0,1 point de PIB à un horizon de deux ans pour une hausse ex ante de 6 milliards d’euros de cotisations sociales salariales. L’impact sur l’emploi à court terme est estimé entre - 20 000 et - 30 000 postes dans les simulations à horizon de 1 à 2 ans. À moyen terme, la hausse des cotisations salariés exercerait une pression à la hausse sur les salaires via la hausse des coûts de production qui se répercuterait sur les prix. Cependant, l’effet serait en partie modéré par la hausse du chômage qui conduit à un moindre pouvoir de négociation des travailleurs. En parallèle, la compétitivité se dégraderait progressivement avec la hausse des prix. À long terme, l’emploi et le PIB demeurent inférieurs à ceux du scénario de référence, en dépit d’une amélioration du solde des administrations publiques, tandis que le chômage reste plus élevé et que le revenu disponible réel des ménages est durablement réduit. Une hausse des taux de cotisation employeur accroît le coût du travail et les prix à la production. Elle pèserait ainsi sur la compétitivité de la production française et sur l’investissement, ce qui se traduirait par un recul de l’emploi, du PIB et du salaire réel. L’effet récessif sur le PIB d’une hausse des cotisations sociales employeur de 6 milliards d’euros est d’un ordre de grandeur comparable dans les simulations des trois équipes : il serait de - 0,1 point à court terme. Le recul de l’emploi environ 10 000 à 50 000 à cet horizon, pour une hausse du chômage de 0,1 à 0,2 point. La contraction de l’emploi, conjuguée à la baisse du salaire réel induite par la hausse du chômage et des prix, entraînerait une diminution du revenu des ménages et de la demande conduisant à une diminution durable du niveau d’activité (de l’ordre de - 0,35 point). À l’inverse, le relèvement de l’âge effectif de départ à la retraite se traduit, dans les simulations, par une augmentation de l’offre de travail et du niveau d’activité. L’accroissement d’un an de l’âge d’ouverture des droits générerait entre 210 000 et 240 000 emplois supplémentaires et entraînerait une augmentation du PIB comprise entre 0,7 et 0,9 point. Le solde public s’améliorerait durablement d’environ 0,3 à 0,7 point de PIB, en dépit de dépenses sociales initialement plus élevées en raison d’une hausse transitoire du chômage à court terme. En effet, le relèvement d’un an de l’âge d’ouverture des droits se traduirait temporairement par une hausse du chômage selon les modèles, cet effet disparaissant toutefois à plus long terme sous l’effet de l’augmentation de l’activité et de l’ajustement progressif du marché du travail. Il en résulterait une amélioration de la situation des finances publiques dans leur ensemble – au-delà du seul champ des retraites – via des recettes fiscales et sociales supplémentaires (TVA, impôt sur le revenu, impôt sur les sociétés, cotisations sociales, etc.). Cette modalité de retour à l’équilibre apparaît ainsi, dans les modèles étudiés, comme la seule voie expansionniste parmi les quatre examinées. Quel que soit le levier mobilisé – baisse des pensions hausse des cotisations employeurs et salariales, ou report de l’âge de départ – le solde du système de retraite s’améliore mécaniquement, contribuant ainsi à l’amélioration du solde des finances publiques dans leur ensemble. Les trois premiers leviers ont toutefois un impact récessif, qui pèse sur les recettes publiques et dégrade le solde hors retraites : ils renforcent les difficultés à financer les dépenses publiques autres que les retraites, à l’instar de l’école, la santé ou la sécurité. À l’inverse, le report de l’âge de départ soutient l’emploi et l’activité, ce qui améliore à la fois le solde des retraites et celui des finances publiques hors retraites. Cette quatrième voie est expansive et contribue à améliorer toutes les recettes fiscales et sociales des administrations publiques au-delà des seuls prélèvements finançant les retraites. La croissance de richesse attendue d’une telle mesure est dès lors susceptible d’améliorer le bien-être des Français ; elle a toutefois pour contrepartie une diminution du « temps libre » qui peut, à l’inverse, le diminuer. Le bilan global demeure difficile à établir et dépend à l’échelle individuelle des préférences personnelles, du niveau d’éducation ainsi que de la nature des emplois occupés114.
 
 <!-- p. 125 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 2 – Chapitre 6 123 -->
 
 ### Tableau 2.10 – Effets sur le PIB, l’emploi et les finances publiques
 
 <!-- tableau id=p125-t256 pages=125 -->
-de différentes mesures de consolidation En écart au compte central
+- **Titre** : de différentes mesures de consolidation En écart au compte central
 
 | Modération des pensions de 6 milliards d'euros | Court terme 2 ans | Moyen terme 10 ans | Long terme 20 ans |
 | --- | --- | --- | --- |
@@ -2993,15 +2913,14 @@ de différentes mesures de consolidation En écart au compte central
 | PIB (en %) | \+0,1 à +0,5 | \+0,5 à +0,7 | \+0,1 à +0,8 |
 | Emploi (en milliers) | \+50 à +140 | \+160 à +250 | \+200 à +240 |
 | Solde primaire des APU (en pts de PIB) | \+0,05 à +0,4 | \+0,3 à +0,6 | \+0,3 à +0,65 |
-<!-- /tableau -->
 
-Source : SG COR d’après les simulations de la DG Trésor (Mésange et modèle comptable), I-MIP (modèle CepreHANK) et OFCE (modèle EmeRaude).
+- **Source** : SG COR d’après les simulations de la DG Trésor (Mésange et modèle comptable), I-MIP (modèle CepreHANK) et OFCE (modèle EmeRaude).
+<!-- /tableau -->
 
 [^114]: 114 Voir à cet effet A. Martinez et M. Perona, « Est-on plus heureux à la retraite ? », Observatoire du Bien-être Cepremap n°2026-06, mars 2026, étude financée par l’EN3S.
 
 <!-- p. 126 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 124 -->
 
 ### Ajustements à effectuer pour équilibrer le système de retraite chaque année jusqu’en 2070
 
@@ -3011,7 +2930,6 @@ Source : SG COR d’après les simulations de la DG Trésor (Mésange et modèle
 
 <!-- p. 127 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 2 – Chapitre 6 125 -->
 
 ### Figure 2.24 – Ajustement des leviers disponibles pour équilibrer structurellement le système de retraite chaque année jusqu’à 2070
 
@@ -3097,14 +3015,11 @@ Scénario de référence : hypothèses démographiques centrales de l’Insee (p
 
 <!-- p. 128 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 126 -->
 
 Le premier de ces indicateurs (tax gap118) correspond à l’augmentation du taux de prélèvement qu’il faudrait appliquer dès à présent (c’est-à-dire à partir du 1er janvier 2025) et jusqu'à la fin de la période de 5 ans, 20 ans, 25 ans ou de 45 ans sur tous les revenus d’activité pour obtenir l’équilibre structurel moyen. Le second rapport (pension gap119) correspond à l’abattement qu’il faudrait appliquer dès à présent et jusqu'à la fin de la période de 5 ans, 20 ans, 25 ans ou de 45 ans à toutes les pensions de retraite, pour assurer dans les deux cas l’équilibre structurel en moyenne à l’horizon 2030, 2045, 2050 ou bien 2070120. Par exemple, dans le scénario de référence, et en n’agissant que sur ce seul levier, la masse de pension des retraités devrait diminuer de 1,4 % dès 2026 par rapport au niveau qu’elle atteindrait spontanément sur cette période pour assurer l’équilibre sur les 5 prochaines années dans le scénario de référence, et de 4,5 % au cours des 25 prochaines années. Enfin, pour assurer l’équilibre moyen jusqu’à 2070, toutes les pensions de retraite devrait être 8,6 % moins élevées. De façon alternative, l’équilibre structurel du système de retraite pourrait être assuré sur les 5 prochaines années en augmentant, dès 2025, le taux de prélèvement de 0,4 point. Ce taux devrait augmenter respectivement de 1,1 point et de 2,8 points de pourcentage aux horizons 2045 et 2070.
 
-### Tableau 2.11 – Ajustement immédiat de la masse de pension des retraités ou du taux de prélèvement nécessaire pour équilibrer le système de retraite sur les 5, 20 ou 25 prochaines années, ainsi qu’à l’horizon de projection (tax gap et pension gap)
-
 <!-- tableau id=p128-t426 pages=128 -->
-Tableau 2.11 – Ajustement immédiat de la masse de pension des retraités ou du taux de prélèvement nécessaire pour équilibrer le système de retraite sur les 5, 20 ou 25 prochaines années, ainsi qu’à l’horizon de projection (tax gap et pension gap)
+- **Titre** : Tableau 2.11 – Ajustement immédiat de la masse de pension des retraités ou du taux de prélèvement nécessaire pour équilibrer le système de retraite sur les 5, 20 ou 25 prochaines années, ainsi qu’à l’horizon de projection (tax gap et pension gap)
 
 |  |
 | --- |
@@ -3117,7 +3032,6 @@ Tableau 2.11 – Ajustement immédiat de la masse de pension des retraités ou d
 
 <!-- p. 129 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 2 – Chapitre 6 127 -->
 
 Les indicateurs de tax gap et de pension gap portent sur deux leviers de l'équilibre du système de retraite (respectivement le taux de prélèvement et in fine la pension moyenne relative). Il serait également possible de définir des indicateurs synthétiques portant sur le troisième levier de l’équilibre, à savoir l’âge effectif moyen de départ à la retraite. Leur interprétation serait toutefois délicate. Ces indicateurs ne seraient pas de même nature que les indicateurs de tax gap et de pension gap. Ces derniers, qui sont des indicateurs financiers, correspondent à des ajustements de paramètres de retraite, appliqués uniformément et dès la première année sur toute la période de projection (variation du taux de prélèvement dans un cas, abattement/majoration uniforme des montants de pension dans l’autre). Or, il n’existe pas d’indicateur équivalent permettant d’ajuster directement et uniformément dès la première année de projection, tous les âges effectifs de départ à la retraite
 
@@ -3134,7 +3048,6 @@ Partie 3 129
 
 <!-- p. 133 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 3 – Chapitre 1 131 -->
 
 ## Les évolutions du système de retraite au regard de l’objectif d’équité intergénérationnelle
 
@@ -3144,7 +3057,6 @@ La question de l’équité intergénérationnelle occupe une place importante d
 
 <!-- p. 134 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 132 -->
 
 ### L’effort contributif des assurés : le taux de cotisation et la durée de carrière au fil des générations
 
@@ -3208,7 +3120,6 @@ Lecture : en 2025, le taux de cotisation Cnav et Agirc-Arrco d’un salarié non
 
 <!-- p. 135 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 3 – Chapitre 1 133 -->
 
 ### 1.2 Par rapport aux générations qui partent actuellement à la retraite, les durées de carrière des jeunes générations sont plus courtes
 
@@ -3282,7 +3193,6 @@ Scénario de référence : hypothèses démographiques centrales de l’Insee (p
 
 <!-- p. 136 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 134 -->
 
 Le bénéfice de la retraite : le montant des pensions et la durée de la retraite au fil des générations127 2.1 Des taux de remplacement en baisse au fil des générations128 a) Le cas type de salarié non-cadre du privé Afin d’étudier l’évolution des taux de remplacement en projection, le COR a retenu depuis quelques années différentes carrières type129. Deux de ces cas types font l’objet d’un suivi particulier : un salarié non-cadre du secteur privé et un fonctionnaire de catégorie B. Le cas type de non-cadre du secteur privé part à la retraite au taux plein130. Depuis le 1er décembre 2023, le coefficient de solidarité introduit par l’accord Agirc-Arrco du 30 octobre 2015 est supprimé131. L’indicateur de taux de remplacement à la liquidation est donc désormais calculé uniquement hors application du coefficient de solidarité quelle que soit la génération considérée132. En 2020, la crise sanitaire provoque une baisse du montant des salaires versés (- 3,5 % en réel et - 3,1 % en nominal). Cette baisse de salaire a été compensée, en partie, par le paiement d’une indemnité d’activité partielle directement versée par l’employeur. Afin de bien estimer le taux de remplacement, qui vise à mesurer la perte de pouvoir d’achat au moment du passage à la retraite, cette indemnité a été intégrée dans les salaires perçus en 2020 et 2021. En projection, l’indicateur conduit à un diagnostic de diminution du taux de remplacement entre les générations nées dans les années 1950 et celles nées à partir du milieu des années 1970. La baisse se poursuit par la suite mais à un rythme plus faible, alimentée par la diminution du rendement à l’Agirc-Arrco133.
 
@@ -3290,7 +3200,6 @@ Le bénéfice de la retraite : le montant des pensions et la durée de la retrai
 
 <!-- p. 137 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 3 – Chapitre 1 135 -->
 
 Le taux de remplacement resterait supérieur à deux tiers (66,6 %) pour les dix générations qui suivent celle de 1963, soit le seuil et l’horizon temporel fixés par le décret n° 2014-654 du 20 juin 2014. Le taux de remplacement à l’issue d’une carrière de non-cadre du secteur privé continue donc de satisfaire à l’objectif d’adéquation du montant des pensions sur un horizon de 10 années. Il resterait supérieur à cette limite jusqu’aux générations nées en 2000. Le taux de remplacement du cas type de non-cadre du secteur privé est supérieur à celui présenté dans les rapports précédents à long terme en raison des nouvelles hypothèses conventionnelles de l’Agirc-Arrco134.
 
@@ -3358,7 +3267,6 @@ Scénario de référence : hypothèses démographiques centrales de l’Insee (p
 
 <!-- p. 138 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 136 -->
 
 Le COR suit également trois autres cas types de salariés du privé, dont les taux de remplacement sont analysés dans le chapitre 3 de la présente partie 3. À titre informatif, le cas type de cadre du secteur privé est présenté dans cette partie. L’évolution du taux de remplacement du cas type de salarié cadre du secteur privé suit celle du cas type de non-cadre mais à un niveau plus faible, les taux de remplacement étant d’autant plus faibles que les rémunérations sont élevées.
 
@@ -3428,7 +3336,6 @@ Le taux de remplacement du cas type de fonctionnaire sédentaire de catégorie B
 
 <!-- p. 139 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 3 – Chapitre 1 137 -->
 
 Les hypothèses d’évolution des traitements indiciaires sont inchangées par rapport à 2025. En 2026 et 2027, le traitement indiciaire moyen évolue de 0,1 % en euros courants et le SMPT total des fonctionnaires évolue comme l’inflation. De 2028 à 2032, le SMPT total des fonctionnaires converge vers le SMPT de l’ensemble de l’économie alors que la progression du traitement indiciaire moyen est limitée à + 0,1 % par an en euros constants. Entre 2033 et 2037, le rythme d’évolution du traitement indiciaire moyen est raccordé en cinq ans à celui de l’ensemble de l’économie puis évolue ensuite au même rythme. La part des primes augmente en conséquence jusqu’en 2037 puis devient stable136. Le taux de remplacement diminue légèrement entre les générations 1940 et celles nées au milieu des années 50 du fait de l’augmentation de la part des primes dans la rémunération. Il augmente par la suite jusqu’aux générations nées au début des années 60 en lien avec la bascule d’une part des primes en traitement indiciaire dans le cadre du protocole parcours professionnels, carrières rémunérations (PPCR). Il diminue ensuite continûment jusqu’à la génération 1975 sous l’effet de la diminution de la part du traitement indiciaire dans la rémunération totale. Il se stabiliserait par la suite autour de 56 %. La diminution du taux de remplacement du fonctionnaire de catégorie B s’avère beaucoup plus rapide et prononcée que celle du salarié non cadre du secteur privé.
 
@@ -3492,7 +3399,6 @@ Scénario de référence : hypothèses démographiques centrales de l’Insee (p
 
 <!-- p. 140 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 138 -->
 
 En rapprochant le taux de remplacement du non-cadre du secteur privé de celui du fonctionnaire de catégorie B, le premier devrait être supérieur au second d’environ 13 points pour la génération 2000. Il convient de souligner que le taux de remplacement des fonctionnaires de catégorie B est inférieur au seuil de 66,6 %, qui ne constitue toutefois un objectif fixé par le législateur que pour les salariés non-cadres du secteur privé. Le taux de remplacement du cas type de fonctionnaire sédentaire de catégorie B est supérieur à celui présenté dans les rapports précédents à long terme en raison des nouvelles hypothèses de rémunération dans la fonction publique137. Le taux de remplacement à la liquidation du cas type de fonctionnaire sédentaire de catégorie B est dépendant du scénario de productivité retenu à travers son incidence sur le taux de prime. Une analyse de sa sensibilité est présentée dans le chapitre 4 de cette partie 3.
 
@@ -3504,7 +3410,6 @@ Dans le scénario central des gains d’espérance de vie, la durée de retraite
 
 <!-- p. 141 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 3 – Chapitre 1 139 -->
 
 ### Figure 3.6 – Durée de retraite par génération
 
@@ -3612,7 +3517,6 @@ Afin de pouvoir porter un jugement global sur l’équité, il est utile de disp
 
 <!-- p. 142 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 140 -->
 
 ### Figure 3.7 – Taux de rendement interne net du cas type de salarié non-cadre du secteur privé à carrière complète (actualisation selon le SMPT, scénario de référence)140
 
@@ -3649,7 +3553,6 @@ Taux de rendement interne selon le niveau de revenu, le genre et le nombre d’e
 
 <!-- p. 143 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 3 – Chapitre 1 141 -->
 
 Figure 3.A – Taux de rendement interne net (actualisation selon le SMPT) – génération 2000
 
@@ -3736,7 +3639,6 @@ Note graphique de gauche : les cas types considérés n’ont pas de genre déte
 
 <!-- p. 145 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 3 – Chapitre 2 143 -->
 
 ## L’objectif d’un niveau de vie satisfaisant pour les retraités
 
@@ -3761,7 +3663,6 @@ Les effets de la rénovation de l’enquête Revenus fiscaux et sociaux sur la m
 
 <!-- p. 147 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 3 – Chapitre 2 145 -->
 
 À ces revenus viennent également s’ajouter 555 euros de revenus du patrimoine pour les retraités et 383 euros pour les actifs. Ces revenus sont plus importants pour les retraités que pour les actifs en raison d’un patrimoine plus important (voir le point suivant sur le patrimoine des ménages retraités). Les retraités, en fin de cycle de vie, ont en effet pu épargner sur une période plus longue que les actifs et hériter plus souvent. Enfin, les retraités perçoivent moins de prestations sociales que les actifs (59 euros contre 209 euros), mais acquittent également moins d’impôts et de prélèvements (respectivement 415 euros et 787 euros). Au total, le revenu disponible des ménages retraités s’élève en moyenne à 2 978 euros mensuels et celui des ménages actifs à 4 263 euros en 2023. Le revenu disponible des ménages retraités représente ainsi 80,2 % du revenu de l’ensemble des ménages (3 715 euros) alors que celui des actifs en représente 114,7 %.
 
@@ -3780,7 +3681,6 @@ Lecture : en 2023, le niveau de vie des retraités avec loyers imputés nets des
 
 <!-- p. 149 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 3 – Chapitre 2 147 -->
 
 La situation relative des retraités par rapport aux actifs est très liée à la situation des actifs sur le marché du travail. Ainsi, avec 2 763 euros mensuels, les personnes en emploi ont un niveau de vie supérieur de 12 % à celui de l'ensemble de la population alors que les chômeurs ont un niveau de vie moyen de 1 835 euros mensuels, inférieur de 26 % à celui de l’ensemble de la population. La situation relative des retraités est aussi liée à celle des autres inactifs dont le niveau de vie (1 918 euros mensuels) est inférieur de 22 % à celui de l'ensemble de la population.
 
@@ -3801,7 +3701,6 @@ Comparaison du niveau de vie des 65 ans et plus : influence de l’âge et du pa
 
 <!-- p. 151 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 3 – Chapitre 2 149 -->
 
 Figure 3.B - Niveau de vie des seniors rapporté au niveau de vie de l’ensemble de la
 
@@ -3818,10 +3717,8 @@ Début 2021, selon l’enquête Histoire de Vie et Patrimoine (HVP) réalisée p
 <!-- p. 152 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
 
-### Tableau 3.1 – Montants moyens de patrimoine et endettement début 2021 pour l’ensemble des ménages, les ménages retraités et les ménages actifs
-
 <!-- tableau id=p152-t102 pages=152 -->
-Tableau 3.1 – Montants moyens de patrimoine et endettement début 2021 pour l’ensemble des ménages, les ménages retraités et les ménages actifs
+- **Titre** : Tableau 3.1 – Montants moyens de patrimoine et endettement début 2021 pour l’ensemble des ménages, les ménages retraités et les ménages actifs
 
 |  |
 | --- |
@@ -3838,7 +3735,6 @@ Cette détention accrue de patrimoine s’explique d’abord par un effet d’â
 
 <!-- p. 153 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 3 – Chapitre 2 151 -->
 
 ### Figure 3.12 – Taux d’épargne nette des ménages par âge, en 2022
 
@@ -3857,7 +3753,6 @@ Le niveau de vie des retraités relatif à celui de l’ensemble de la populatio
 
 <!-- p. 155 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 3 – Chapitre 2 153 -->
 
 La perception par l’opinion du niveau de vie relatif des retraités et de son évolution est en décalage avec ces statistiques. Selon le baromètre d’opinions de la Drees réalisé en 2024, 49 % des enquêtés évaluent le niveau de vie moyen des retraités comme étant moins bon que celui de l'ensemble de la population, contre seulement 20 % qui l’évaluent comme meilleur, ce quel que soit leur âge. Depuis le lancement du baromètre en 2002, cette proportion de ceux qui le considèrent comme moins bon est d’ailleurs en forte augmentation ; elle était de 31 % alors que 30 % de la population le jugeaient meilleur. À l’avenir, le niveau de vie relatif des retraités dépendrait pour l’essentiel de l’évolution de la pension moyenne relativement au revenu moyen d’activité. Entre 2025 et 2070, les pensions augmenteraient ainsi de 0,2 % par an en réel dans le scénario de référence, soit moins que les revenus d’activité (0,7 %) qui bénéficieraient des gains de productivité. La pension relative diminuerait donc en projection149 et le niveau de vie relatif des retraités s’établirait à 90,3 % en 2070. Cet indicateur retrouverait dès lors des valeurs comparables à celles qu’il avait connues au début des années 1990. Cette tendance à la baisse sur longue période ne se retrouve toutefois pas à court terme où le niveau de vie relatif des retraités augmente de 2023 à 2025, notamment sous l’effet des revalorisations importantes de pensions. La période d’inflation qu’a connu la France de 2022 à 2024 se répercute en effet différemment dans le temps pour les retraités et les actifs en emploi. Comme les pensions de base sont indexées au 1er janvier sur l’inflation constatée en moyenne entre l’année n-1 et l’année n-2, l’accélération des prix constatée en 2022 et 2023 se répercute sur les revalorisations de pensions de base jusqu’en 2025 alors que l’inflation a nettement ralenti dès 2024. En outre, comme les pensions complémentaires sont indexées au 1er novembre sur l’inflation prévisionnelle de l’année n, les revalorisations se répercutent pleinement sur les pensions l’année n+1. Ainsi, la pension moyenne augmenterait de 2,2 % en 2025, puis encore de 1,2 % en 2026. La RMPT progresserait, quant à elle, de 1,3 % en 2025 et de 1,7 % en 2026. En 2027, la pension moyenne et la RMPT progresseraient au même rythme (2,1 %). Par ailleurs, la revalorisation du Mico en 2023 prévue par la réforme des retraites contribue également à augmenter le niveau relatif des pensions. En conséquence, la pension brute des retraités relative au revenu moyen d’activité (en brut), qui s’établissait à 54,1 % en 2023, remonterait sensiblement jusqu’en 2027 pour s’établir à 57,0 % en 2027. Le niveau de vie des retraités connaîtrait ainsi une évolution plus favorable que celui de l’ensemble de la population sur cette période : il passerait de 100,2 % en 2023 à 103,2 % en 2025 et 2026 avant de commencer à diminuer de nouveau.
 
@@ -3874,7 +3769,6 @@ Scénario de référence : hypothèses démographiques centrales de l’Insee (p
 
 <!-- p. 157 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 3 – Chapitre 2 155 -->
 
 ### L’évolution du pouvoir d’achat au cours de la retraite
 
@@ -3943,7 +3837,6 @@ Cette baisse du pouvoir d’achat des anciens cadres et non-cadres à la retrait
 
 <!-- p. 159 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 3 – Chapitre 2 157 -->
 
 Pour pouvoir tirer des enseignements plus larges en termes d’équité entre générations, ces différences d’évolution du pouvoir d’achat à partir du départ à la retraite suivant les générations doivent être mises en regard des différences de taux de remplacement au moment de la liquidation – une évolution plus défavorable du pouvoir d’achat pour une génération donnée de retraité pouvant par exemple trouver une contrepartie dans un taux de liquidation plus élevé. C’est notamment le cas pour les cas types de salariés du privé étudiés dans ce rapport pour lesquels le taux de remplacement net au moment de la liquidation151 est plus élevé pour les générations anciennes que pour les générations plus jeunes
 
@@ -3951,7 +3844,6 @@ Pour pouvoir tirer des enseignements plus larges en termes d’équité entre g�
 
 <!-- p. 161 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 3 – Chapitre 3 159 -->
 
 ## Les évolutions du système de retraite au regard de l’objectif d’équité intragénérationnelle
 
@@ -3961,7 +3853,6 @@ Ce chapitre est consacré à l’équité entre les assurés152. Les montants de
 
 <!-- p. 162 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 160 -->
 
 Les montants de pension par régime et les taux de remplacement selon le statut et l’âge 1.1 Les montants de pension par régime sont le reflet des parcours professionnels Les montants de pension globale, par régime principal d’affiliation154, permettent d’apprécier la situation des retraités en fonction de leur carrière (secteur public ou privé, indépendant ou salarié, etc.), même si les changements de statut en cours de carrière, conduisant à ce qu’un tiers des retraités perçoive simultanément des pensions de plusieurs régimes de base (retraités dits « polypensionnés », contrairement aux « monopensionnés »155), rendent l’analyse délicate. Les polypensionnés à carrière complète reçoivent un montant de pension globale légèrement supérieur à celui des monopensionnés à carrière complète. L’écart est nettement plus important dès lors que l’on ne se limite pas aux seules carrières complètes mais que l’on prend en compte l’ensemble des retraités. Le régime principal d’affiliation est un facteur explicatif important des écarts de montants de pension. Les montants moyens de pension sont les plus élevés pour les retraités ayant pour régime principal d’affiliation les régimes des professions libérales, de la fonction publique et des autres régimes spéciaux, et les plus faibles pour les retraités ayant pour régime principal d’affiliation le régime de la MSA non-salariés. Ces écarts sont le reflet de différences de salaires ou de revenus d’activité, la proportion de cadres et de personnes très qualifiées étant plus importante parmi les professions libérales et au sein de la fonction publique, d’efforts contributifs et de règles de calcul des pensions différents.
 
@@ -3969,12 +3860,9 @@ Les montants de pension par régime et les taux de remplacement selon le statut 
 
 <!-- p. 163 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 3 – Chapitre 3 161 -->
-
-### Tableau 3.2 – Pension brute moyenne de droit direct (y compris majoration pour 3 enfants ou plus), selon le régime principal d’affiliation au cours de la carrière, fin 2024 (en euros par mois)
 
 <!-- tableau id=p163-t117 pages=163 -->
-Tableau 3.2 – Pension brute moyenne de droit direct (y compris majoration pour 3 enfants ou plus), selon le régime principal d’affiliation au cours de la carrière, fin 2024 (en euros par mois)
+- **Titre** : Tableau 3.2 – Pension brute moyenne de droit direct (y compris majoration pour 3 enfants ou plus), selon le régime principal d’affiliation au cours de la carrière, fin 2024 (en euros par mois)
 
 |  |
 | --- |
@@ -3996,7 +3884,6 @@ Les écarts de pension entre les femmes et les hommes sont relativement réduits
 
 <!-- p. 164 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 162 -->
 
 #### a) Des taux de remplacement décroissants avec le niveau de revenu
 
@@ -4006,12 +3893,9 @@ Le tableau suivant illustre les niveaux atteints par les taux de remplacement po
 
 <!-- p. 165 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 3 – Chapitre 3 163 -->
-
-### Tableau 3.3 – Taux de remplacement net à l’âge d’ouverture des droits, du taux plein et d’annulation de la décote pour les cas types du COR pour la génération 1964 (sauf aide- soignant : génération 1969, policier : génération 1974 et médecin : génération 1960) – Scénario de référence
 
 <!-- tableau id=p165-t132 pages=165 -->
-Tableau 3.3 – Taux de remplacement net à l’âge d’ouverture des droits, du taux plein et d’annulation de la décote pour les cas types du COR pour la génération 1964 (sauf aide- soignant : génération 1969, policier : génération 1974 et médecin : génération 1960) – Scénario de référence
+- **Titre** : Tableau 3.3 – Taux de remplacement net à l’âge d’ouverture des droits, du taux plein et d’annulation de la décote pour les cas types du COR pour la génération 1964 (sauf aide- soignant : génération 1969, policier : génération 1974 et médecin : génération 1960) – Scénario de référence
 
 | Cas type | Taux de CSG appliqué sur la pension | Salaire brut de fin de carrière (et part des primes pour les fonctionnaires) | Taux de remplacement à l'âge d'ouverture des droits › âge | Taux de remplacement à l'âge d'ouverture des droits › TR | Taux de remplacement à l'âge du taux plein › âge | Taux de remplacement à l'âge du taux plein › TR | Taux de remplacement à l'âge d'annulation de la décote › âge | Taux de remplacement à l'âge d'annulation de la décote › TR |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4035,7 +3919,6 @@ Scénario de référence : hypothèses démographiques centrales de l’Insee (p
 
 <!-- p. 166 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 164 -->
 
 Si cette analyse par taux de remplacement suggère que le système de retraite français est favorable aux personnes ayant des revenus modestes, elle ne permet pas pour autant de se prononcer sur son potentiel caractère redistributif dès lors que les taux de remplacement ne prennent en compte ni le montant des contributions versées pendant la vie active, ni la durée de perception des retraites. Une analyse actuarielle (à travers le calcul d’un TRI), intégrant ces dimensions, permet d’apporter des éléments complémentaires (voir l’annexe méthodologique en ligne).
 
@@ -4125,7 +4008,6 @@ Scénario de référence : hypothèses démographiques centrales de l’Insee (p
 
 <!-- p. 167 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 3 – Chapitre 3 165 -->
 
 Les taux de remplacement pour chaque cas type sont plus élevés pour un départ plus tardif. Ainsi, pour le cas type de fonctionnaire sédentaire de catégorie B (cas type n° 5), le taux de remplacement pour la génération 1964 est estimé à 61,4 % en cas de départ à 63 ans au taux plein158 (sans décote ni surcote) et à 71,4 % en cas de départ quatre ans plus tard à l’âge d’annulation de la décote. Pour le cas type de non-cadre salarié du secteur privé à carrière complète (cas type n°2), le taux de remplacement serait de 74,7 % en cas de départ à 62 ans et de 86,8 % en cas de départ à 67 ans. Le taux de remplacement augmente donc régulièrement en cas de décalage de l’âge de départ à la retraite. Il ne faut pas en déduire que le système de retraite est largement favorable aux départs tardifs. L’analyse actuarielle, à travers les taux de rendement interne (TRI), parce qu’elle prend en compte les contributions et les prestations retraites sur l’ensemble du cycle de vie, révèle au contraire, que sur un strict plan financier, les assurés n’ont pas intérêt à décaler leur départ à la retraite à partir de l’âge où ils peuvent bénéficier du taux plein (voir l’annexe méthodologique en ligne). Ceci s’explique en grande partie par la faiblesse des dispositifs d’incitation à la poursuite d’activité, notamment à l’Agirc-Arrco (absence de surcote viagère), qui ne permettent pas de prendre en compte la moindre durée de perception de la retraite en cas de report de l’âge. Cette analyse ne tient toutefois pas compte des externalités positives qu’un report de l’âge de départ à la retraite pourrait générer pour les finances publiques en dehors du champ des retraites.
 
@@ -4137,7 +4019,6 @@ Les taux de remplacement permettent des comparaisons entre des cas types relevan
 
 <!-- p. 168 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 166 -->
 
 Taux de remplacement médian selon le secteur d’activité et le genre Les taux de remplacement médians observés sont définis, par la DREES, comme le rapport entre le montant de pension nette perçue en 2016 et la moyenne des derniers salaires nets avant la liquidation, dans la limite de cinq années, exprimée en euros 2016. Quel que soit le secteur d’activité considéré et le sexe, le taux de remplacement médian diminue d’environ 5 points entre les générations 1938 et 1948 (- 4 points pour les femmes et – 5 points pour les hommes) en raison d’une évolution des pensions moins dynamique au fil des générations que celle des salaires de fin de carrière. Le taux de remplacement médian de la génération 1950 continue de baisser pour les retraités ayant terminé leur carrière dans le secteur public alors qu’il se stabilise pour ceux du secteur privé. La baisse est plus importante pour le secteur public en raison de l’augmentation de la part des primes dans la rémunération, à individu donné, et de la déformation de la structure des fonctionnaires avec de plus en plus de catégories A ayant un fort taux de prime. La diminution pour le secteur privé s’explique par l’indexation des salaires reportés au compte au régime général et par la baisse du rendement Agirc-Arrco. Si les taux de remplacement médians des hommes sont supérieurs à ceux des femmes pour les générations nées dans les années 1940, l’écart se réduit au fil des générations en raison de l’amélioration des carrières féminines. Ils deviennent équivalents pour les retraités nés en 1950.
 
@@ -4221,7 +4102,6 @@ Note : le secteur d’activité (privé ou public) correspond au régime de fin 
 
 <!-- p. 169 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 3 – Chapitre 3 167 -->
 
 Ces résultats dépendent néanmoins du profil de l’individu et de sa carrière. Les individus aux pensions les plus élevées (notamment en raison d’une carrière ascendante) sont majoritairement perdants, car les droits seraient acquis en grande partie au-dessus du plafond de la sécurité sociale (l’intégration des primes joue peu sur le niveau de pension servi par le régime général et le complément de pension à l’Agirc-Arrco serait important mais pas suffisant pour maintenir le niveau initialement perçu). En revanche, les individus aux pensions des tranches intermédiaires seraient plus souvent gagnants. Par conséquent, le passage des fonctionnaires aux règles du secteur privé aurait plutôt tendance à resserrer les écarts de pension entre individus. Par ailleurs, les fonctionnaires de la génération 1958 seraient amenés à acquitter un quart de cotisations salariales en plus si on leur appliquait les règles du secteur privé. Dès lors, le bilan sur cycle de vie serait légèrement négatif en moyenne pour la génération 1958, avec un effet défavorable concentré sur les hautes pensions.
 
@@ -4233,12 +4113,9 @@ Les retraités sont loin de constituer un ensemble homogène. Il est donc pertin
 
 <!-- p. 170 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 168 -->
-
-### Tableau 3.4 – Inégalités de niveau de vie parmi les retraités, les actifs et l’ensemble de la population en 2023
 
 <!-- tableau id=p170-t102 pages=170 -->
-Tableau 3.4 – Inégalités de niveau de vie parmi les retraités, les actifs et l’ensemble de la population en 2023
+- **Titre** : Tableau 3.4 – Inégalités de niveau de vie parmi les retraités, les actifs et l’ensemble de la population en 2023
 
 |  | Actifs y Rapport Rapport Ensemble de Retraités compris Retraités/ Retraités/ la population chômeurs Actifs Ensemble |
 | --- | --- |
@@ -4254,15 +4131,14 @@ Tableau 3.4 – Inégalités de niveau de vie parmi les retraités, les actifs e
 | › 9ème décile (D9) | 3 733 4 215 3 913 89% 95% |
 | › 95ème centile (P95) | 4 656 5 253 4 906 89% 95% |
 | › rapport interdécile (D9/D1) | 3,0 3,3 3,5 |
-<!-- /tableau -->
 
-Lecture : en 2023, 10 % des retraités ont un niveau de vie inférieur à 1 253 euros par mois et par unité de consommation (D1), et 5 % des retraités ont un niveau de vie supérieur à 4 656 euros par mois et par unité de consommation (P95). Champ : personnes vivant en France métropolitaine dans un logement ordinaire, classées selon leur situation d’activité : retraités inactifs au sens BIT (hors cumul emploi-retraite) ; personnes actives au sens du BIT (en emploi ou au chômage) ; ensemble de la population (personnes retraitées, actives, ou inactives non retraitées). Sources : Insee-DGFiP-Cnaf-Cnav-CCMSA, enquête Revenus fiscaux et sociaux 2023. Le rapport interdécile (D9/D1) des niveaux de vie163 des retraités s’établit à 3,0 en 2023 et demeure globalement stable sur les trente dernières années. Entre 1996 et 2012, il oscillait entre 3,0 et 3,2. La baisse observée par la suite est en grande partie imputable à la rupture de série intervenue en 2012. En neutralisant cet effet, la valeur de 2023 (3,0) apparaît en réalité très proche de celle de 1996 (3,1)164. Sur longue période, les inégalités de niveau de vie sont légèrement moins marquées parmi les retraités que parmi les actifs ou l’ensemble de la population. En 2023, le rapport interdécile atteint ainsi 3,3 pour les actifs (y compris les chômeurs) et 3,5 pour l’ensemble de la population (actifs, retraités et autres inactifs).
+- **Lecture** : en 2023, 10 % des retraités ont un niveau de vie inférieur à 1 253 euros par mois et par unité de consommation (D1), et 5 % des retraités ont un niveau de vie supérieur à 4 656 euros par mois et par unité de consommation (P95). Champ : personnes vivant en France métropolitaine dans un logement ordinaire, classées selon leur situation d’activité : retraités inactifs au sens BIT (hors cumul emploi-retraite) ; personnes actives au sens du BIT (en emploi ou au chômage) ; ensemble de la population (personnes retraitées, actives, ou inactives non retraitées). Sources : Insee-DGFiP-Cnaf-Cnav-CCMSA, enquête Revenus fiscaux et sociaux 2023. Le rapport interdécile (D9/D1) des niveaux de vie163 des retraités s’établit à 3,0 en 2023 et demeure globalement stable sur les trente dernières années. Entre 1996 et 2012, il oscillait entre 3,0 et 3,2. La baisse observée par la suite est en grande partie imputable à la rupture de série intervenue en 2012. En neutralisant cet effet, la valeur de 2023 (3,0) apparaît en réalité très proche de celle de 1996 (3,1)164. Sur longue période, les inégalités de niveau de vie sont légèrement moins marquées parmi les retraités que parmi les actifs ou l’ensemble de la population. En 2023, le rapport interdécile atteint ainsi 3,3 pour les actifs (y compris les chômeurs) et 3,5 pour l’ensemble de la population (actifs, retraités et autres inactifs).
+<!-- /tableau -->
 
 [^163]: 163 Par unité de consommation. 164 La rupture de série intervenue en 2012 (voir l’annexe méthodologique en ligne) a conduit à réviser le rapport interdécile à la baisse de 0,1. Ainsi, en conservant la même méthodologie depuis 1996 jusqu’en 2023, la valeur du ratio interdécile en 2023 serait sans doute proche de 3,1.
 
 <!-- p. 171 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 3 – Chapitre 3 169 -->
 
 Après 1996, les inégalités parmi les actifs ont diminué, se rapprochant de celles des retraités autour de 2007. Entre 2007 et 2017, elles ont ensuite eu tendance à augmenter, notamment à la suite de la crise de 2008, avant de se stabiliser, tandis que celles des retraités diminuaient progressivement. Sur cette période, la baisse des inégalités chez les retraités a compensé la hausse observée chez les actifs, contribuant ainsi à une quasi-stabilité des inégalités pour l’ensemble de la population. À partir de 2017, les inégalités de niveau de vie des actifs reculent de nouveau de manière assez nette, sous l’effet notamment de la baisse du chômage et de la montée en puissance de la prime d’activité, alors que celles des retraités restent globalement stables. Cette évolution se traduit par une diminution des inégalités au niveau de l’ensemble de la population jusqu’en 2020, suivie d’une forte remontée en 2021. Les évolutions observées entre 2019 et 2021 doivent toutefois être interprétées avec prudence, en raison des conditions particulières de collecte des enquêtes en 2020 et de la fragilité des indicateurs pour cette année atypique165. En 2023, les inégalités repartent à la hausse par rapport à 2022, tant parmi les actifs que parmi les retraités.
 
@@ -4274,7 +4150,6 @@ Lecture : le rapport interdécile des niveaux de vie des ménages retraités (ra
 
 <!-- p. 172 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 170 -->
 
 ### Le taux de pauvreté des retraités 3.1 Des retraités significativement moins pauvres que l’ensemble de la population
 
@@ -4282,7 +4157,6 @@ En 2023, le taux de pauvreté monétaire des retraités s’élève à 10,5 %, s
 
 <!-- p. 173 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 3 – Chapitre 3 171 -->
 
 ### Figure 3.17 – Le taux de pauvreté monétaire des retraités de 1996 à 2023
 
@@ -4360,7 +4234,6 @@ Lecture : en 2023, le taux de pauvreté (proportion de personnes ayant un niveau
 
 <!-- p. 174 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 172 -->
 
 L’intensité de la pauvreté des retraités167 a eu tendance à légèrement diminuer entre 1996 et 2005 (passant de 14,6 % en 1996 à 12,2 % en 2005), puis à stagner jusqu’en 2022 autour de 12 %. Entre cette date et 2023, elle augmente fortement (+ 1 point) et s’établit à 13,4 %. Sur toute la période, celle des retraités est restée nettement inférieure à celle de l’ensemble de la population. Cet écart s’est même accentué à partir de l’année 2002, où il était de - 3,9 points de différence, contre - 5,8 points en 2023. Parmi les retraités, les femmes connaissent une intensité de la pauvreté supérieure à celle des hommes entre 1996 et 2008. Cependant, à partir de 2009, l’intensité de la pauvreté entre les hommes et les femmes est globalement similaire : elle s’établit en 2023 à 13 % pour les hommes et 13,7 % pour les femmes.
 
@@ -4436,7 +4309,6 @@ Lecture : en 2023, l'intensité de la pauvreté serait de 13,4 % pour les retrai
 
 <!-- p. 175 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 3 – Chapitre 3 173 -->
 
 Regard international sur le taux de pauvreté monétaire des retraités et des jeunes L’OCDE propose un indicateur de pauvreté monétaire, avec un seuil de pauvreté fixé à 50 % du revenu médian (après impôts et transferts). En France, il est d’usage de fixer ce seuil à 60 %, c’est pourquoi les taux de pauvreté dans la figure ci-dessous diffèrent des données présentées précédemment et sont mécaniquement inférieurs. La France se caractérise non seulement par l’un des taux de pauvreté global les plus faibles parmi les pays suivis par le COR (8,7 % en 2023), mais également par un taux de pauvreté des personnes âgées de plus de 65 ans particulièrement bas (6,2 %). Seuls les Pays-Bas et la Belgique présentent des taux plus faibles pour cette tranche d’âge (respectivement 4,6 % et 5,4 %). En outre, la France se caractérise aussi par un fort écart, d’environ 6 points, entre la pauvreté des plus jeunes (moins de 18 ans) et la pauvreté des personnes âgées (plus de 65 ans) : le taux de pauvreté des enfants est plutôt dans la moyenne, similaire au Japon ou à l’Allemagne par exemple.
 
@@ -4464,13 +4336,11 @@ Lecture : en 2023, le taux de pauvreté au seuil de 50 % du niveau de vie média
 
 <!-- p. 176 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 174 -->
 
 [^168]: 168 Par exemple, le fait de ne pas pouvoir s’acheter de vêtements neufs ou ne pas pouvoir maintenir le logement à bonne température pour des raisons financières. 169 Insee focus n° 380, avril 2026 : « Privation matérielle et sociale en 2025 : La privation matérielle et sociale reste à un niveau élevé ». 170 Données provisoires. 171 Le paiement des pensions par l’État a assuré une stabilité économique relative aux retraités. Ils ont néanmoins rencontré d’autres difficultés non-monétaires, comme l’isolement. Voir Célia Bouchet, Nicolas Duvoux. Did the Covid-19 pandemic create poverty in France ?. LIEPP Policy Brief n°65 bis, 2023. hal-04102226.
 
 <!-- p. 177 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 3 – Chapitre 3 175 -->
 
 ### Figure 3.19 – La privation matérielle et sociale selon la situation vis-à-vis de l’emploi
 
@@ -4512,7 +4382,6 @@ Le décret n° 2014-654 du 20 juin 2014 mentionne le suivi du « rapport, par g�
 
 <!-- p. 178 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 176 -->
 
 ### Figure 3.20 – Rapport entre le seuil de pension nette des 10 % les moins aisés et la pension nette moyenne, par génération
 
@@ -4553,7 +4422,6 @@ Lecture : parmi la génération 1953, les 10 % de retraités ayant les pensions 
 
 <!-- p. 179 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 3 – Chapitre 3 177 -->
 
 ### Figure 3.21 – Taux de remplacement par génération à l'issue d'une carrière entièrement cotisée au Smic, hors coefficient de solidarité à l’Agirc-Arrco – Scénario de référence
 
@@ -4617,7 +4485,6 @@ Scénario de référence : hypothèses démographiques centrales de l’Insee (p
 
 <!-- p. 180 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 178 -->
 
 L’équité entre les femmes et les hommes au regard de la retraite 5.1 Les femmes valident des durées d’assurance désormais plus longues que celles des hommes La légère diminution des durées d’assurance validées par les hommes et, surtout, l’amélioration régulière des carrières féminines au fil des générations ont progressivement rapproché les durées validées des femmes de celles des hommes. Ainsi, la durée de carrière moyenne des femmes, qui représentait les trois quarts de celle des hommes pour la génération née en 1926, en représente 94 % pour la génération née en 1950 (source : EIR 2020). La durée moyenne validée par les femmes (y compris MDA et AVPF notamment), continue à progresser depuis la génération 1940 jusqu’à rejoindre et même dépasser celle des hommes pour les générations nées après 1955.
 
@@ -4705,7 +4572,6 @@ Les écarts de montant de pension entre les femmes et les hommes peuvent être s
 
 <!-- p. 181 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 3 – Chapitre 3 179 -->
 
 a) La pension moyenne des femmes se rapproche de celle des hommes tout en restant inférieure Le rapport entre le montant moyen des pensions des femmes et celui des hommes174, augmente au fil des générations, tout en restant inférieur à 100 %. Pour la dernière génération observée, à savoir la génération née en 1957 qui a 67 ans en 2024175, le rapport des montants de pension de droit direct, hors majorations et hors réversion, vaut 72,1 %, alors que, pour la génération née en 1940, il valait 54,6 %. L’analyse par génération apparaît plus pertinente pour apprécier les évolutions structurelles des écarts de pension entre femmes et hommes. Elle permet en effet de comparer des cohortes ayant connu des contextes économiques et sociaux proches tout au long de leur vie active, et d’isoler plus clairement les effets liés aux transformations des carrières féminines. Les projections par générations sont par contre plus délicates. En projection176, le montant des pensions de droits directs des femmes (y compris les majorations) atteindrait 87,1 % de celui des hommes pour les personnes nées en 1987 et 86,4 % pour celles de la génération 2000177. Les pensions de réversion ne sont pas prises en compte dans l’analyse, dans la mesure où un assuré peut percevoir une pension de droit direct dans un régime et une pension de réversion dans un autre. Leur prise en compte réduirait l’écart constaté sur les droits directs, les femmes étant les très grandes bénéficiaires des réversions.
 
@@ -4713,7 +4579,6 @@ a) La pension moyenne des femmes se rapproche de celle des hommes tout en restan
 
 <!-- p. 182 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 180 -->
 
 ### Figure 3.23 – Montant brut moyen des pensions des femmes et des hommes par génération (ratio et valeurs)
 
@@ -4723,7 +4588,6 @@ Lecture : pour la génération née en 1957 (qui a 68 ans en 2025), le montant m
 
 <!-- p. 183 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 3 – Chapitre 3 181 -->
 
 En projection, ce rapport (y compris majorations et réversion) devrait atteindre 87,6 % en 2040 et augmenter plus modérément par la suite, pour se stabiliser autour de 95,5 % à partir de 2060. Il faut noter, que même si les pensions moyennes de femmes étaient égales à celles des hommes pour une même génération, le ratio annuel entre la pension des femmes et celle des hommes n’atteindrait pas 100 %, compte tenu des effets de structure démographique : ainsi les femmes ayant une espérance de vie plus élevée que celle des hommes, elles sont sur-représentées parmi les retraités les plus âgés ; or les générations féminines les plus anciennes ont en moyenne des pensions relatives plus faibles que les générations les plus récentes (effet noria), du fait de carrières plus souvent incomplètes et de moins bonnes rémunérations. Cet effet de composition par âge tend ainsi à tirer vers le bas le ratio moyen observé.
 
@@ -4735,7 +4599,6 @@ Scénario de référence : hypothèses démographiques centrales de l’Insee (p
 
 <!-- p. 184 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 182 -->
 
 Ces chiffres reflètent à la fois les progrès réalisés en matière d’égalité de pensions de retraite et les disparités persistantes selon les systèmes de retraite et les carrières professionnelles (notamment l’usage du temps partiel) propres à chaque pays.
 
@@ -4747,7 +4610,6 @@ b) La réversion contribue à réduire les écarts de pension entre les femmes e
 
 <!-- p. 185 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 3 – Chapitre 3 183 -->
 
 ### Figure 3.25 – Décomposition de la pension moyenne totale en pension moyenne de droit direct et de réversion pour les femmes et les hommes en 2014 et 2024
 
@@ -4755,7 +4617,6 @@ Champ : retraités percevant un droit direct résidant en France et à l’étra
 
 <!-- p. 186 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 184 -->
 
 ### Figure 3.26 – Contribution des pensions moyennes de droit direct et de réversion à l'écart de pension moyenne totale projeté entre les femmes et les hommes
 
@@ -4769,7 +4630,6 @@ Si les écarts de montant individuel de pension entre les femmes et les hommes a
 
 <!-- p. 187 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 3 – Chapitre 3 185 -->
 
 ### Figure 3.27 – Niveau de vie relatif des femmes et des hommes retraités à l’ensemble de la population en 2023
 
@@ -4779,7 +4639,6 @@ Lecture : en 2023, le niveau de vie des femmes retraitées s’élève à 98 % d
 
 <!-- p. 188 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 186 -->
 
 b) Le niveau de vie des retraités, qui dépend de leur situation matrimoniale, est particulièrement faible pour les femmes retraitées divorcées et pour les hommes célibataires Pour analyser plus finement les écarts de niveau de vie, le niveau de vie moyen et le taux de pauvreté des retraités sont examinés en fonction de leur situation conjugale et matrimoniale. De manière générale, les personnes vivant en couple disposent d’un niveau de vie supérieur à celui des personnes vivant seules183. Les différences de niveau de vie selon le sexe et la situation conjugale montrent que l’écart principal se situe entre les retraités vivant seuls et ceux vivant en couple, plutôt qu’entre femmes seules et hommes seuls. En 2023, le niveau de vie moyen des femmes seules est inférieur de 21 % à celui des couples, tandis que celui des hommes seuls est inférieur de 17 %, quelle que soit leur situation matrimoniale (veuf, célibataire ou divorcé). Ce constat est relativement récent : il y a vingt ans, l’écart concernait principalement les femmes retraitées vivant seules par rapport à l’ensemble des autres retraités (hommes ou femmes vivant en couple et hommes seuls). La faiblesse du niveau de vie est particulièrement marquée pour les femmes divorcées à la retraite : leur niveau de vie moyen est inférieur de 26 % à celui des retraités vivant en couple. Les femmes veuves, qui représentent 36 % des retraités vivant seuls, sont également concernées, avec un niveau de vie moyen inférieur de 20 % à celui des retraités en couple. Leurs taux de pauvreté s’élèvent respectivement à 24,8 % et 15,8 %, contre 5,6 % pour les retraités vivant en couple. Comme elles ne perçoivent pas ou peu de pensions de réversion184, contrairement aux veuves, les femmes divorcées ou célibataires vivant seules au moment de la retraite devraient logiquement disposer en moyenne d’un niveau de vie nettement inférieur aux veuves. Or ce n’est pas le cas pour les célibataires et la différence de niveau de vie entre les divorcées et les veuves se réduit au fil du temps. L’explication réside sans doute dans la sociologie du divorce et du célibat. La montée du divorce et du célibat s’est d’abord effectuée parmi les femmes les plus diplômées et les plus investies dans leur vie professionnelle, avant de se diffuser dans tous les milieux sociaux. Parmi les générations actuelles de retraitées, les femmes divorcées ou célibataires disposent ainsi de pensions de droit direct plus élevées que les autres femmes de leur génération. Cependant, ceci pourrait se révéler de moins en moins vrai au fil des générations : parmi les jeunes générations (nées après les années 1960), les femmes les plus diplômées vivent au contraire plus souvent en couple que les femmes les moins diplômées185.
 
@@ -4787,12 +4646,9 @@ b) Le niveau de vie des retraités, qui dépend de leur situation matrimoniale, 
 
 <!-- p. 189 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 3 – Chapitre 3 187 -->
-
-### Tableau 3.5 – Niveau de vie moyen et taux de pauvreté des femmes et des hommes retraités selon les situations conjugale et matrimoniale en 2023
 
 <!-- tableau id=p189-t102 pages=189 -->
-Tableau 3.5 – Niveau de vie moyen et taux de pauvreté des femmes et des hommes retraités selon les situations conjugale et matrimoniale en 2023
+- **Titre** : Tableau 3.5 – Niveau de vie moyen et taux de pauvreté des femmes et des hommes retraités selon les situations conjugale et matrimoniale en 2023
 
 |  |
 | --- |
@@ -4809,7 +4665,6 @@ Le niveau de vie des veuves retraitées se situe également en dessous de celui 
 
 <!-- p. 190 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 188 -->
 
 Les hommes vivant seuls au moment de la retraite ont un niveau de vie supérieur de 4 % à leurs homologues féminines. Le niveau de vie des célibataires est inférieur de 8 % à celui des divorcés parmi les hommes, alors que c’est l’inverse parmi les femmes. Si un divorce entraîne généralement une moindre baisse de niveau de vie pour l’homme que pour la femme, les hommes célibataires se caractérisent sans doute par des situations sociales et économiques défavorables. 5.4 La situation relative des femmes au regard de la durée de retraite a) Les femmes partent plus tardivement à la retraite que les hommes, mais la tendance s’inverserait pour les générations nées après le milieu des années 1970 Les femmes des générations nées dans les années 1930 sont parties à la retraite en moyenne à 61,6 ans, soit environ un an et demi après les hommes. À partir de la génération 1942, l’écart d’âge moyen de départ est devenu inférieur à un an en moyenne. En projection, cette tendance se poursuivrait et l’écart d’âge entre les femmes et les hommes s’inverserait dès les générations nées après le milieu des années 1970. À terme, les femmes partiraient à la retraite en moyenne un peu avant les hommes, de l’ordre de 2 à 4 mois selon la génération considérée en raison de durées d’assurance légèrement plus élevées en lien avec le bénéfice des majorations de durée d’assurance.
 
@@ -4881,7 +4736,6 @@ Champ : retraités de droit direct, résidant en France et à l’étranger. Sou
 
 <!-- p. 191 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 3 – Chapitre 3 189 -->
 
 b) Les femmes ont une durée espérée de retraite de quatre ans supérieure à celle des hommes mais l’écart de durée de retraite entre les femmes et les hommes devrait se réduire pour les générations futures Les écarts d’âge moyen de départ à la retraite et les écarts d’espérance de vie expliquent les écarts de durée de retraite entre les femmes et les hommes. La durée espérée de retraite des femmes retraitées, qui correspond à leur espérance de vie à l’âge de départ à la retraite, est supérieure d’environ quatre ans à celle des hommes retraités pour les générations 1930 à 1945 en raison d’une longévité supérieure. Selon les projections du COR, cet écart devrait continuer de décroître en raison de la réduction des écarts d’espérance de vie entre les hommes et les femmes188 pour atteindre un peu moins de 2,5 années pour la génération 2000. A partir des générations nées au milieu des années 1970, les écarts de durée de retraite seraient guidés par les écarts d’espérance de vie entre les femmes et les hommes et par des départs à la retraite légèrement plus précoces pour les femmes.
 
@@ -4953,7 +4807,6 @@ Champ : retraités de droit direct, résidant en France et à l’étranger. Sou
 
 <!-- p. 193 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 3 – Chapitre 4 191 -->
 
 ## La sensibilité des résultats du point de vue des assurés aux hypothèses démographiques
 
@@ -4967,7 +4820,6 @@ Les hypothèses de fécondité n’ont pas d’effet sur l’équité intergén�
 
 <!-- p. 194 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 192 -->
 
 1.2 Sensibilité à l’hypothèse d’espérance de vie a) La sensibilité des durées de carrière et de retraite à l’hypothèse d’espérance de vie La durée de carrière en proportion de la durée de vie totale est fortement dépendante de l’hypothèse d’espérance de vie retenue190. Elle atteindrait entre 40 % et 43 % pour la génération 2000 selon le scénario retenu. Entre les générations 1940 et 2000, elle serait plus faible d’un point dans le scénario d’espérance de vie haute. En revanche, elle serait plus élevée de respectivement 0,6 point et 2 points dans le scénario central d’espérance de vie et dans le scénario d’espérance de vie basse.
 
@@ -5008,7 +4860,6 @@ Scénario de référence : hypothèses démographiques centrales de l’Insee (p
 
 <!-- p. 195 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 3 – Chapitre 4 193 -->
 
 ### Figure 3.31 – Durée de retraite par génération selon l’hypothèse d’espérance de vie
 
@@ -5122,7 +4973,6 @@ Le taux de rendement interne191, qui intègre les dimensions de montant des cont
 
 <!-- p. 196 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 194 -->
 
 ### Figure 3.32 – Taux de rendement interne net du cas type de salarié non-cadre du secteur privé à carrière complète (actualisation selon le SMPT)
 
@@ -5173,7 +5023,6 @@ Par construction, le taux de chômage n’a pas d’effet sur le taux de remplac
 
 <!-- p. 197 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 3 – Chapitre 4 195 -->
 
 Les effets du taux de chômage sur le niveau de vie relatif des retraités resteraient limités. En cas de chômage plus faible, les actifs auraient un niveau de vie un peu plus élevé qu’en cas de chômage à 7 % (hypothèse du scénario de référence) et le niveau de vie moyen de l’ensemble de la population en emploi et en conséquence de l’ensemble de la population serait ainsi également plus élevé. Le niveau de vie relatif des retraités serait ainsi légèrement plus faible, de l’ordre de 1,5 point. À l’inverse, le niveau de vie relatif des retraités par rapport à celui de l’ensemble de la population serait légèrement plus élevée de 1,2 point en moyenne en cas de chômage à 10 %.
 
@@ -5183,7 +5032,6 @@ Scénario de référence : hypothèses démographiques centrales de l’Insee (p
 
 <!-- p. 198 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 196 -->
 
 #### a) La sensibilité des taux de remplacement à l’hypothèse de productivité
 
@@ -5193,7 +5041,6 @@ Si le taux de remplacement ne dépend pas des hypothèses démographiques, il d�
 
 <!-- p. 199 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 3 – Chapitre 4 197 -->
 
 ### Figure 3.34 – Taux de remplacement net à la liquidation du cas type de non-cadre du secteur privé (départ à la retraite au taux plein au régime général sans décote ni surcote) hors coefficient de solidarité à l’Agirc-Arrco selon l’hypothèse de productivité
 
@@ -5259,7 +5106,6 @@ Scénario de référence : hypothèses démographiques centrales de l’Insee (p
 
 <!-- p. 200 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 198 -->
 
 ### Figure 3.35 – Taux de remplacement net à la liquidation du cas type de fonctionnaire sédentaire de catégorie B selon l’hypothèse de productivité
 
@@ -5325,7 +5171,6 @@ Si le taux de rendement interne dépend de l’hypothèse d’espérance de vie 
 
 <!-- p. 201 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 3 – Chapitre 4 199 -->
 
 ### Figure 3.36 – Taux de rendement interne net du cas type de salarié non-cadre du secteur privé à carrière complète (actualisation selon le SMPT) selon l’hypothèse de productivité
 
@@ -5366,7 +5211,6 @@ Le niveau de vie relatif des retraités est essentiellement déterminé par la p
 
 <!-- p. 202 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 200 -->
 
 Avec un rythme de croissance des revenus d’activité à long terme de 1,0 % par an, le rapport entre la pension moyenne des retraités et le revenu d’activité moyen serait de 45,1 % et l’écart sur le niveau de vie moyen des retraités de - 3,8 points.
 
@@ -5382,7 +5226,6 @@ La part des primes dans la rémunération des fonctionnaires est un déterminant
 
 <!-- p. 203 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 3 – Chapitre 4 201 -->
 
 ### Figure 3.38 – Taux de remplacement net à la liquidation du cas type de fonctionnaire sédentaire de catégorie B selon l’hypothèse d’évolution de la part des primes
 
@@ -5439,7 +5282,6 @@ Partie 4 203
 
 <!-- p. 207 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 4 – Chapitre 1 205 -->
 
 ## Les conditions du passage à la retraite
 
@@ -5453,7 +5295,6 @@ Après une longue période de baisse, les taux d’emploi des 55-69 ans se redre
 
 <!-- p. 208 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 206 -->
 
 Le report des âges de départ à la retraite après 60 ans peut avoir des effets sur l’emploi avant 60 ans, les salariés et les employeurs confrontés à la perspective d’un maintien en activité prolongée modifient par anticipation leurs comportements (« effet horizon »)204. Les agents des catégories actives de la fonction publique qui peuvent liquider leurs droits avant 60 ans sont incités à prolonger leur activité par l’augmentation des exigences en termes de durée requise. Pour les 60-64 ans, le taux d’emploi a augmenté de plus de 33,2 points entre 2000 et 2025. Il progresse de 2,0 points sur l’année 2025 pour atteindre 44,4 %, après une nette augmentation en 2024 (+ 3,4 points par rapport à 2023). Pour cette tranche d’âge, il s’agit d’un net retournement de tendance, tant pour les femmes que pour les hommes. Les personnes âgées de 60 ans à 64 ans sont en effet particulièrement concernées par l’ensemble des réformes des retraites qui augmentent l’âge effectif de départ à la retraite205. Néanmoins, le taux d’emploi de cette tranche d’âge se situe à un niveau bien inférieur à ceux des pays suivis par le COR (voir l’encadré ci-dessous). Enfin, le taux d’emploi des 65-69 ans demeure toujours faible, autour de 11 % en 2025 (9,4 % pour les femmes et 12,3 % pour les hommes). Après avoir progressé depuis le début des années 2000, il semble désormais se stabiliser à ce niveau depuis 2023. L’emploi des seniors semble moins sensible à la conjoncture économique que l’emploi des actifs plus jeunes. Le taux d’emploi des 55-69 ans a ainsi continué d’augmenter depuis la crise de 2008. Les écarts de taux d’emploi entre les femmes et les hommes se sont par ailleurs nettement réduits avec le temps chez les 55-64 ans.
 
@@ -5461,7 +5302,6 @@ Le report des âges de départ à la retraite après 60 ans peut avoir des effet
 
 <!-- p. 209 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 4 – Chapitre 1 207 -->
 
 ### Figure 4.1 – Taux d’emploi des 55-69 ans par tranche d’âge quinquennal
 
@@ -5609,7 +5449,6 @@ Comparaisons internationales du taux d’emploi des seniors Entre 1985 et 2000, 
 
 <!-- p. 210 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 208 -->
 
 Figure 4.A – Taux d'emploi des travailleurs âgés de 55 à 64 ans en 1985, 2000 et 2025 (en %)
 
@@ -5671,7 +5510,6 @@ Source : OCDE.
 
 <!-- p. 211 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 4 – Chapitre 1 209 -->
 
 Les comparaisons internationales révèlent que les pays où le taux d’emploi des seniors est le plus élevé sont également, dans l’ensemble, ceux où l’emploi des jeunes est le plus dynamique. Les analyses économiques soulignent en effet que dans les économies les plus performantes, la progression de l’activité et de l’emploi bénéficie simultanément aux différentes classes d’âge. En outre, les jeunes et les seniors occupent généralement des fonctions complémentaires plutôt que substituables, les seconds contribuant notamment à la transmission des compétences et de l’expérience.
 
@@ -5775,7 +5613,6 @@ D’éventuelles difficultés de santé aux âges élevés sont un obstacle au m
 
 <!-- p. 212 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 210 -->
 
 ### Figure 4.2 – Proportion de personnes ayant des limitations d’activité entre 55 et 69 ans
 
@@ -5813,7 +5650,6 @@ Champ : France entière. Sources : Insee, Statistiques d’état civil et donné
 
 <!-- p. 213 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 4 – Chapitre 1 211 -->
 
 Les incapacités deviennent théoriquement plus fréquentes avec l’âge, une personne sans incapacité à 55 ans peut subir des handicaps par la suite. Néanmoins, il apparaît que la part des personnes déclarant une limitation d’activité est relativement similaire pour la tranche d’âge 55-60 ans et pour la tranche d’âge 65-69 ans. On pourrait en déduire que l’état de santé se dégrade peu à ces âges de la vie. Il faut toutefois tenir compte d’un effet de « sélection » : les personnes les plus fragiles ont une probabilité de décès plus élevée. Par ailleurs, il faut aussi prendre en considération le caractère « relatif » des limitations – il est demandé aux répondants de déclarer des limitations relativement « aux activités que les gens font habituellement » : il est possible que, juste avant l’âge légal de départ à la retraite, les personnes se comparent aux individus qui sont encore en emploi, et peuvent ainsi se sentir davantage limitées dans les activités habituelles que quelques années plus tard, lorsqu’elles se comparent plutôt aux personnes retraitées. Les proportions de personnes ayant des limitations d’activité entre 55 et 69 ans sont à rapprocher du taux de personnes ayant pris leur retraite pour inaptitude et invalidité : parmi les nouveaux retraités du régime général dont la pension a pris effet en 2024, 19 % ont obtenu une retraite à ce titre. Plus de la moitié d’entre eux sont d’ex-invalides, les autres relevant des dispositifs propres à l’inaptitude. Les femmes sont majoritaires au sein des nouveaux retraités partis pour inaptitude (56 %) ou invalidité (55 %).
 
@@ -5827,7 +5663,6 @@ Sur la période 2023-2025209, la proportion de personnes en emploi (à temps par
 
 <!-- p. 214 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 212 -->
 
 À l’âge de 61 ans, près de 24,5 % des personnes ne sont ni en emploi ni à la retraite (NER)210, une situation le plus souvent subie pour des raisons de santé ou de handicap211 : 3,8 % sont au chômage et 20,7 % sont inactives (dont 14,5 % sont des inactifs en mauvaise santé). À 62 ans, la proportion de personnes NER diminue à 14,7 % : 2,2 % au chômage et 12,5 % inactives. D’une part, les personnes sorties du marché du travail après 50 ans peuvent être incitées à liquider leur pension dès l’âge d’ouverture des droits. D’autre part, une frange des personnes inactives avant 50 ans ou n’ayant jamais travaillé, commence à liquider leurs droits à partir de 62 ans212. Cette part de personnes ni en emploi ni à la retraite baisse ensuite progressivement pour s’établir à 3,9 % à 67 ans, âge d’annulation de la décote, tandis que celle à la retraite ne cesse d’augmenter et atteint 87,8 %.
 
@@ -5835,7 +5670,6 @@ Sur la période 2023-2025209, la proportion de personnes en emploi (à temps par
 
 <!-- p. 215 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 4 – Chapitre 1 213 -->
 
 ### Figure 4.3 – Ventilation des situations vis-à-vis du marché du travail par âge détaillé de 50 à 69 ans entre 2023 et 2025
 
@@ -5881,7 +5715,6 @@ Même si une proportion non négligeable des personnes connaît encore en 2025 u
 
 <!-- p. 216 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 214 -->
 
 Globalement, le recul de l’âge d’ouverture des droits à la retraite s’est accompagné d’un recul presque aussi marqué de l’âge moyen de sortie de l’emploi.
 
@@ -5935,7 +5768,6 @@ taux d’activité calculés sur le champ des personnes encore en activité apr�
 
 <!-- p. 217 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 4 – Chapitre 2 215 -->
 
 ## Les âges de la retraite et les départs anticipés
 
@@ -5947,7 +5779,6 @@ L’âge moyen de départ à la retraite augmente depuis la génération 1950 et
 
 <!-- p. 218 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 216 -->
 
 ### Figure 4.5 – Âge moyen de départ à la retraite par génération
 
@@ -5987,7 +5818,6 @@ Départ à la retraite à l’international : hétérogénéité des âges de d�
 
 <!-- p. 219 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 4 – Chapitre 2 217 -->
 
 Figure 4.D - Âges d’ouverture des droits, au 1er janvier 2026 et à terme, âges effectifs moyens
 
@@ -5999,7 +5829,6 @@ Lecture : En Belgique, il est possible de partir à la retraite sans condition �
 
 <!-- p. 220 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 218 -->
 
 Figure 4.E - Espérance de vie à l’âge effectif moyen de sortie du marché du travail en 2024
 
@@ -6013,7 +5842,6 @@ Le taux de retraités par âge consiste à appréhender la proportion de personn
 
 <!-- p. 221 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: Partie 4 – Chapitre 2 219 -->
 
 La répartition des départs à la retraite est trimodale pour les femmes et les hommes. Les départs se concentrent aux âges de 60 ans, 62 ans et à l’âge d’annulation de la décote (67 ans). Les hommes sont plus nombreux que les femmes à partir à l’âge de 60 ans (10,3 % d’entre eux contre 4,8 % des femmes) notamment car ils sont plus souvent en position de partir au titre des carrières longues. La tendance s’inverse pour les départs à 62 ans (26,6 % des femmes contre 22,4 % des hommes). En raison de carrières plus heurtées, les femmes sont plus nombreuses que les hommes à partir à l’âge d’annulation de la décote (10,5 % d’entre elles partent à 67 ans contre 7,6 % des hommes). La répartition des âges de départ se modifie progressivement avec la montée en charge de la réforme de 2023, qui augmente au fil des années la part des départs à compter de 63 ans. Une concentration de départs à l’âge de 62 ans devrait toutefois continuer à s’observer dans le futur dans la mesure où l’âge d’ouverture des droits n’est pas modifié pour les personnes invalides, inaptes au travail et en situation d’incapacité permanente d’origine professionnelle, et en raison des dispositions prévues pour le dispositif de carrière longue.
 
@@ -6077,7 +5905,6 @@ Selon des critères d’éligibilité liés à l’âge de début de carrière e
 
 <!-- p. 222 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 220 -->
 
 ### Figure 4.7 – Taux de retraités par génération et par âge aux âges inférieurs à l’âge d’ouverture des droits
 
@@ -6152,7 +5979,6 @@ Annexes 225
 
 <!-- p. 228 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 226 -->
 
 ### Figure A.1 – Ressources observées et projetées du système de retraite en % dans le PIB selon la convention comptable retenue dans le scénario de référence
 
@@ -6226,7 +6052,6 @@ Annexes 229
 
 <!-- p. 232 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 230 -->
 
 Le Conseil s’appuie sur un secrétariat général composé de huit personnes, placé sous l’autorité du président du Conseil. Le secrétariat général assure une fonction d’animation, d’expertise et de synthèse : il commande aux administrations et caisses de retraite notamment des travaux permettant d’alimenter la réflexion du Conseil, élabore les documents d’analyse et de synthèse et prépare les projets de rapport en vue de leur adoption. 2. La composition du COR au 11 juin 2026 (par ordre alphabétique au sein de chaque catégorie) Le Président M. Gilbert Cette Les parlementaires Mme Gabrielle Cathala, députée du Val-d’Oise M. Marc Ferracci, député, 6ème circonscription des Français établis hors de France Mme Félicie Gérard, députée du Nord Mme Pascale Gruny, sénatrice de l’Aisne M. Olivier Henno, sénateur du Nord Mme Monique Lubin, sénatrice des Landes M. Thomas Ménagé, député du Loiret En attente de désignation, sénateur Les partenaires sociaux M. Michel Beaugas, secrétaire confédéral de FO M. Nicolas Bondonneau, membre du Conseil Exécutif du MEDEF M. Laurent Boulangeat, représentant de l’UNAPL M. Pierre-Yves Chanu, conseiller confédéral de la CGT M. Éric Chevée, vice-président chargé des affaires sociales et de la formation – CPME M. Dominique Corona, représentant de l’UNSA Mme Sylvie Durand, secrétaire nationale de l’Ugict-CGT Mme Hélène Fauvel, secrétaire confédérale de FO M. Francis Lemire, représentant de la CFTC M. David Martin, représentant de l’U2P Mme Diane Milleron-Deperrois, membre du Conseil Exécutif du MEDEF Mme Cécilia Rapine, secrétaire confédérale de la CFDT M. Yvan Ricordeau, secrétaire national de la CFDT M. Cédric Saur, vice-président de la commission fiscale/sociale de la FNSEA M. Érick Staëlen, secrétaire national du SNES-FSU Mme Christelle Thieffinne, secrétaire nationale de la CFE-CGC
 
@@ -6256,7 +6081,6 @@ Annexes 233
 
 <!-- p. 236 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 234 -->
 
 ### 1.2. Les indicateurs de suivi
 
@@ -6269,7 +6093,6 @@ Annexes 235
 
 <!-- p. 238 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 236 -->
 
 3° En cas d'évolutions économiques ou démographiques plus favorables que celles retenues pour fonder les prévisions d'équilibre du régime de retraite par répartition, des mesures permettant de renforcer la solidarité du régime, prioritairement au profit du pouvoir d'achat des retraités les plus modestes, de l'égalité entre les femmes et les hommes et de la prise en compte de la pénibilité et des accidents de la vie professionnelle ; 4° Le niveau du taux de cotisation d'assurance vieillesse, de base et complémentaire ; 5° L'affectation d'autres ressources au système de retraite, notamment pour financer les prestations non contributives ; 6° Les mesures permettant d’atteindre l’objectif mentionné au 4° du II. »
 
@@ -6284,12 +6107,9 @@ Annexes 237
 
 <!-- p. 240 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 238 -->
-
-### Tableau A.1 – Procédures de suivi sur le long terme des systèmes de retraite à l’étranger
 
 <!-- tableau id=p240-t086 pages=240 -->
-Tableau A.1 – Procédures de suivi sur le long terme des systèmes de retraite à l’étranger
+- **Titre** : Tableau A.1 – Procédures de suivi sur le long terme des systèmes de retraite à l’étranger
 
 | Allemagne › Belgique | Organisme en charge des projections › Ministère des affaires sociales (BMAS) https://www.bmas.de/DE/Soziales/Rente-und-Altersvorsorge/rentenversicherungsbericht-art.html › Comité d’étude sur le vieillissement (CEV) https://www.plan.be/publications/publication-2370-fr-comite_d_etude_sur_le_vieillissement_rapport_annuel_2023 | Périodicité › Annuelle | Horizon › 15 ans › 2070 |
 | --- | --- | --- | --- |
@@ -6302,9 +6122,9 @@ Tableau A.1 – Procédures de suivi sur le long terme des systèmes de retraite
 | Royaume-Uni | Actuaire en chef et Ministère des affaires sociales Government Actuary’s Quinquennial Review of the National Insurance Fund as at April 2020 (publishing.service.gov.uk) | Tous les 5 ans | 65 ans |
 | › Suède | Agence des pensions (Pensionsmyndigheten) Pensionssystemets framtid i tre scenarier \| Pensionsmyndigheten | Annuelle | 75 ans |
 | Union Européenne | Ageing Working Group (AWG) https://economy-finance.ec.europa.eu/publications/2024-ageing-report-underlying-assumptions-and-projection-methodologies_en | Tous les 3 ans | 2070 |
-<!-- /tableau -->
 
-Source : SG-COR
+- **Source** : SG-COR
+<!-- /tableau -->
 
 <!-- p. 241 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
@@ -6312,7 +6132,7 @@ Source : SG-COR
 ## Annexe 6 – Lexique
 
 <!-- tableau id=p241-t170 pages=241 -->
-La plupart des définitions qui suivent sont tirées de l’édition 2025 de Les Retraités et les Retraites de la Drees (à l’exception des définitions précédées d’un *).
+- **Titre** : La plupart des définitions qui suivent sont tirées de l’édition 2025 de Les Retraités et les Retraites de la Drees (à l’exception des définitions précédées d’un *).
 
 | A |  |
 | --- | --- |
@@ -6328,7 +6148,6 @@ Annexes 239
 
 <!-- p. 242 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 240 -->
 
 B *Bonifications de service Attributions de périodes de temps non cotisées permettant d’ajouter des trimestres à la durée de services et à la durée d’assurance qui serviront de base au calcul de la pension de retraite. Elles ne doivent pas être confondues avec la majoration du montant de la pension (voir définition).
 
@@ -6363,10 +6182,8 @@ Le modèle DESTINIE (modèle Démographique Économique et Social de Trajectoire
 
 Durée d’assurance Nombre de trimestres acquis auprès des régimes de retraite, au titre de l’activité professionnelle ou de l’éducation des enfants (dans le cadre de l’assurance vieillesse des parents au foyer) mais aussi de périodes assimilées (voir définition période assimilée), telles que le chômage indemnisé, la maladie, la maternité, et des majorations de durée d’assurance.
 
-### E
-
 <!-- tableau id=p243-t389 pages=243 -->
-E
+- **Titre** : E
 
 |  |  |
 | --- | --- |
@@ -6380,16 +6197,13 @@ Annexes 241
 
 <!-- p. 244 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 242 -->
 
 *Espérance de vie instantanée
 
 L’espérance de vie instantanée (appelée plus simplement « espérance de vie ») correspond à l’espérance de vie conjoncturelle pour une année donnée, qui est l’indicateur habituellement publié par l’Insee en la matière : il se calcule comme l’espérance de vie d’une génération fictive dont les probabilités de décès à chaque âge seraient celles de cette année d’observation. Il peut être calculé à la naissance, ou à n’importe quel âge.
 
-### F
-
 <!-- tableau id=p244-t222 pages=244 -->
-F
+- **Titre** : F
 
 |  |
 | --- |
@@ -6442,7 +6256,6 @@ Annexes 243
 
 <!-- p. 246 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 244 -->
 
 P Pension de retraite Rente viagère versée par une ou plusieurs caisses de retraite. Elle peut être composée de plusieurs éléments distincts, régis par des règles d’attribution différentes. Aux éventuels avantages principal de droit direct ou de droit dérivé (voir définitions) peuvent s’ajouter, selon les régimes et les situations individuelles, d’autres éléments qualifiés d’avantages accessoires. Le plus répandu est la « majoration pour trois enfants ou plus ». Elle est servie par presque tous les régimes aux retraités ayant élevé au moins trois enfants. Enfin, si les ressources du ménage auquel appartient le retraité sont inférieures au montant du minimum vieillesse, celui-ci peut demander à bénéficier de ce dispositif.
 
@@ -6465,10 +6278,8 @@ La productivité horaire apparente du travail rapporte la richesse créée, mesu
 <!-- p. 247 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
 
-### R
-
 <!-- tableau id=p247-t116 pages=247 -->
-R
+- **Titre** : R
 
 |  |  |
 | --- | --- |
@@ -6486,7 +6297,6 @@ Annexes 245
 
 <!-- p. 248 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 246 -->
 
 T *Taux de pauvreté Le taux de pauvreté est calculé à partir du niveau de vie : il correspond à la proportion de personnes dont le niveau de vie se situe en dessous du seuil de pauvreté (à 60 % du niveau de vie médian).
 
@@ -6507,10 +6317,8 @@ Modèle de micro-simulation de la Drees qui simule la carrière d’un échantil
 <!-- p. 249 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
 
-## Annexe 7 – Liste des sigles utilisés
-
 <!-- tableau id=p249-t124 pages=249 -->
-Annexe 7 – Liste des sigles utilisés
+- **Titre** : Annexe 7 – Liste des sigles utilisés
 
 |  |  |
 | --- | --- |
@@ -6544,7 +6352,6 @@ Annexes 247
 
 <!-- p. 250 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 248 -->
 
 <!-- tableau id=p250-t074 pages=250-251 -->
 |  |  |
@@ -6606,7 +6413,6 @@ Annexes 249
 
 <!-- p. 252 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 250 -->
 
 <!-- tableau id=p252-t074 pages=252-253 -->
 |  |  |
@@ -6671,7 +6477,6 @@ Annexes 251
 
 <!-- p. 254 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 252 -->
 
 <!-- tableau id=p254-t074 pages=254 -->
 |  |  |
@@ -6718,7 +6523,6 @@ Annexes 251
 
 <!-- p. 256 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 254 -->
 
 <!-- sommaire -->
 - Figure 2.6 - Dépenses de retraite en % du PIB par groupe de régimes observées et projetées dans le scénario de référence — p. 78
@@ -6774,7 +6578,6 @@ Annexes 251
 
 <!-- p. 258 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 256 -->
 
 <!-- sommaire -->
 - Figure 3.24 – Montant brut moyen des pensions des femmes rapporté à celui des hommes, projeté par année — p. 181
@@ -6840,7 +6643,6 @@ Annexes 257
 
 <!-- p. 260 -->
 <!-- entete-page: Rapport annuel du COR – Juin 2026 -->
-<!-- pied-page: 258 -->
 
 <!-- sommaire -->
 - Tableau 2.9 – Hypothèses relatives aux rémunérations des fonctionnaires dans le scénario de référence et dans la variante étudiée — p. 117

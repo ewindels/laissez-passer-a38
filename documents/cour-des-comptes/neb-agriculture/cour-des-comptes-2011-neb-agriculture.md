@@ -206,10 +206,8 @@ Cette amélioration a été permise par la mobilisation partielle des crédits e
 
 ### A - APERCU GENERAL DE L’EXECUTION DES
 
-### CREDITS DE LA MISSION EN 2011
-
 <!-- tableau id=p013-t410 pages=13 -->
-CREDITS DE LA MISSION EN 2011
+- **Titre** : CREDITS DE LA MISSION EN 2011
 
 | Programmes | + | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › LFI | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › Crédits ouverts (a) | Aperçu général de l'exécution 2011 - Autorisations d'engagement (AE) en M€ › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |
@@ -234,7 +232,7 @@ CREDITS DE LA MISSION EN 2011
 | n°215 | Conduite et pilotage des politiques de l'agriculture | 757,85 | 762,14 | 760,73 |
 | Mission " APAFAR " |  | 3 669,13 | 3 779,72 | 3 574,97 |
 
-Source : Cour des comptes. (a) LFI + solde des mouvements de toutes natures + fonds de concours et attributions de produits (hors fonds de concours tardifs). (b) Dépenses totales, y compris fonds de concours, nettes des remboursements et dégrèvements.
+- **Source** : Cour des comptes. (a) LFI + solde des mouvements de toutes natures + fonds de concours et attributions de produits (hors fonds de concours tardifs). (b) Dépenses totales, y compris fonds de concours, nettes des remboursements et dégrèvements.
 <!-- /tableau -->
 
 En 2011, les crédits de la mission APAFAR sont stables par rapport aux crédits votés en loi de finances initiale 2010 : les AE diminuent de 1,9 % tandis que les CP progressent de 1,6 %.
@@ -267,10 +265,8 @@ Les dépenses d’intervention de la mission qui relèvent souvent de dispositif
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
 
-##### Evolution de l’exécution par titre des crédits de la mission
-
 <!-- tableau id=p016-t206 pages=16 -->
-Evolution de l’exécution par titre des crédits de la mission
+- **Titre** : Evolution de l’exécution par titre des crédits de la mission
 
 | En M€ |  | Exécution 2011 | Evolution 2010-2011 |  | Evolution 2007-2011 |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -284,9 +280,9 @@ Evolution de l’exécution par titre des crédits de la mission
 | APAFAR |  |  |  |  |  |  |
 | › (CP) | Titre 5 | 14,16 | -1,73 | -11 % | -9,21 | -39 % |
 | › | Titre 6 | 1 835,10 | -436,09 | -19 % | 74,05 | 4 % |
-<!-- /tableau -->
 
-Source : Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 Le ministère chargé de l’agriculture a également pris en compte la contrainte d’économie imposée lors de l’élaboration du triennum 2011-2013 en réalisant des efforts tant sur ses moyens de fonctionnement que sur ceux alloués aux opérateurs (titre 3).
 
@@ -332,10 +328,8 @@ En dépit des risques encourus en termes de soutenabilité autant sur les dépen
 
 <!-- p. 19 -->
 
-##### Ouverture des crédits de la mission APAFAR en AE et en CP au cours de l’exercice 2011 (M€)
-
 <!-- tableau id=p019-t174 pages=19 -->
-Ouverture des crédits de la mission APAFAR en AE et en CP au cours de l’exercice 2011 (M€)
+- **Titre** : Ouverture des crédits de la mission APAFAR en AE et en CP au cours de l’exercice 2011 (M€)
 
 | AE › Mission APAFAR | LFI › Total | LFI › Dont titre 2 | Reports › Total | Reports › Dont titre 2 | LFR › Total | LFR › Dont titre 2 | Mouvements administratifs en gestion › Total | Mouvements administratifs en gestion › Dont titre 2 | Fonds de concours et attributions de produits › Total | Fonds de concours et attributions de produits › Dont titre 2 | Crédits ouverts (hors fdC tardifs) › Total | Crédits ouverts (hors fdC tardifs) › Dont titre 2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -350,9 +344,9 @@ Ouverture des crédits de la mission APAFAR en AE et en CP au cours de l’exerc
 | › 206 | 509,48 | 270,22 | 32,00 |  | -11,02 |  | 4,43 | 4,70 | 12,10 |  | 546,99 | 274,92 |
 | › 215 | 757,85 | 651,94 | 4,14 |  | -5,24 | -0,54 | -2,30 | -1,12 | 7,71 | 0,28 | 762,14 | 650,57 |
 | Total | 3 669,13 | 922,17 | 96,77 | 0,00 | -11,56 | -0,54 | 0,13 | 3,58 | 25,26 | 0,28 | 3 779,72 | 925,49 |
-<!-- /tableau -->
 
-Source : Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
@@ -396,7 +390,7 @@ Ainsi, ces deux lignes ont été autofinancées :
 <!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t227 pages=22 -->
-Financement de la crise de la sécheresse
+- **Titre** : Financement de la crise de la sécheresse
 
 | En € | AE | CP |
 | --- | --- | --- |
@@ -411,9 +405,9 @@ Financement de la crise de la sécheresse
 | Crédits versés par l'Etat au FNGRA en 2011 [c] | 77 336 985 | - |
 | Crédits versés par l'Etat au FNGRA en 2012 [d+e] | 34 475 106 | 111 812 091 |
 | Total | 243 883 101 | 243 883 10 |
-<!-- /tableau -->
 
-Source : MAAPRAT.
+- **Source** : MAAPRAT.
+<!-- /tableau -->
 
 #### 3 - Les évolutions au cours de la période 2007-2011
 
@@ -485,19 +479,17 @@ Les redéploiements du programme 206, utilisés pour financer les impasses, ont 
 
 Depuis 2009, à l’échelle du ministère, il ne subsiste que des mouvements de fongibilité technique30 ; la disparition de la fongibilité asymétrique proprement dite31 est la conséquence directe de la réduction des marges de gestion sur le titre 2.
 
-##### Evolution de la fongibilité asymétrique
-
 <!-- tableau id=p026-t283 pages=26 -->
-Evolution de la fongibilité asymétrique
+- **Titre** : Evolution de la fongibilité asymétrique
 
 | En M€ | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2006/2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Fongibilité asymétrique dont : | 64,74 | 46,83 | 36,96 | 22,00 | 23,40 | 23,40 | -41,34 |
 | Technique | 52,69 | 33,53 | 28,98 | 22,00 | 23,40 | 23,40 | -29,29 |
 | Autre | 12,05 | 13,30 | 7,98 | 0,00 | 0,00 | 0,00 | -12,05 |
-<!-- /tableau -->
 
-Source : CBCM.
+- **Source** : CBCM.
+<!-- /tableau -->
 
 La fongibilité de 2011 a été limitée à un mouvement technique de 23,4 M€, qui correspond au paiement de la subvention dite de « l’article 44 » pour les établissements privés de l’enseignement technique agricole du programme 143 – Enseignement technique agricole. La fin d’exécution du titre 2 a été si délicate en termes de crédits disponibles que le ministère n’a pas pu procéder au paiement de la fongibilité asymétrique liée au remboursement des agents mis à disposition par divers opérateurs au MAAPRAT, ce qui a eu pour effet d’augmenter le report de charges sur cette ligne.
 
@@ -595,10 +587,8 @@ Les écarts constatés en 2009 et 201041 par rapport à la programmation plurian
 
 ##### Programmations pluriannuelles des crédits de la mission APAFAR
 
-##### (M€)
-
 <!-- tableau id=p032-t215 pages=32 -->
-(M€)
+- **Titre** : (M€)
 
 | Loi du 9 février 2009 › Année | Loi du 9 février 2009 › AE | Loi du 9 février 2009 › CP | Loi du 28 décembre 2010 › Année | Loi du 28 décembre 2010 › AE |  | Loi du 28 décembre 2010 › CP |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -607,9 +597,9 @@ Les écarts constatés en 2009 et 201041 par rapport à la programmation plurian
 | › 2011 | 2,92 | 3,03 | 2011 |  | 3,41 |  | 3,49 |
 | › |  |  | 2012 | 3,41 |  | 3,44 |  |
 | › |  |  | 2013 | 3,32 |  | 3,36 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 Il est cependant à noter que les plafonds 2009-2011 prévus par la loi de programmation pluriannuelle n’intègrent ni les prévisions de rattachement de fonds de concours, ni les transferts et les amendements adoptés en 2010.
 
@@ -643,9 +633,9 @@ Leur nombre est en très légère diminution en 2012.
 | 2010 | 28 | 1 914 | 8 | 395 | 8 | 85 | 1 | 7 | 45 | 2,40 |
 | 2011 | 26 | 1 832 | 9 | 265 | 9 | 83 | 1 | 7 | 45 | 2,19 |
 | 2012 | 26 | 1 648 | 6 | 212 | 9 | 67 | 1 | 7 | 42 | 1,93 |
-<!-- /tableau -->
 
-Source : Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 Le programme 154 regroupe, en 2011, 35 dépenses fiscales mesurées pour un montant de 2,10 Md€. Les deux principales dépenses fiscales portent sur la taxe intérieure de consommation sur les produits énergétiques. La première43 (1 Md€) applique un taux réduit au fioul domestique utilisé comme carburant diesel. La seconde44 (0,2 Md€) exonère partiellement les biocarburants de cette taxe.
 
@@ -716,7 +706,7 @@ Les transferts57 vers les opérateurs et à destination d’autres ministères i
 ##### Solde des transferts entrant – sortant des effectifs de la mission
 
 <!-- tableau id=p037-t424 pages=37-38 -->
-En équivalent temps plein travaillé (ETPT)
+- **Titre** : En équivalent temps plein travaillé (ETPT)
 
 |  | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -773,9 +763,9 @@ Les opérateurs pour lesquels aucun schéma d’emplois n’avait été fixé po
 | ONF | 10 021 | 9 863 | -158 | -1,6 % |
 | GIP PULVES | 4 | 4 | 0 | 0,0 % |
 | Total | 16 534 | 16 268 | -266 | -1,6 % |
-<!-- /tableau -->
 
-Source : projets annuels de performance 2012 et rapport annuel de performance 2010
+- **Source** : projets annuels de performance 2012 et rapport annuel de performance 2010
+<!-- /tableau -->
 
 Des efforts en termes de réduction d’emplois commencent donc bien à être demandés aux opérateurs, même s’ils sont parfois annulés par des évolutions de périmètre.
 
@@ -793,7 +783,7 @@ Le ministère explique les hausses par des facteurs conjoncturels comme la prise
 ##### Evolution des subventions pour charges de service public
 
 <!-- tableau id=p040-t281 pages=40 -->
-Périmètre constant – CP – en M€
+- **Titre** : Périmètre constant – CP – en M€
 
 |  | 2007 | 2008 | 2009 | 2010 | 2011 | Evolution en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -807,9 +797,9 @@ Périmètre constant – CP – en M€
 | INAO | 16,48 | 15,00 | 15,49 | 15,54 | 15,46 | -6 % |
 | ODEADOM | 3,52 | 4,02 | 3,94 | 4,00 | 3,91 | 11 % |
 | ONF | 144,76 | 180,54 | 187,57 | 198,66 | 202,70 | 40 % |
-<!-- /tableau -->
 
-Source : CBCM / MAAPRAT (exécution 2011) – calculs Cour des comptes
+- **Source** : CBCM / MAAPRAT (exécution 2011) – calculs Cour des comptes
+<!-- /tableau -->
 
 c) L’évolution des dépenses de fonctionnement des opérateurs
 
@@ -820,10 +810,8 @@ Le MAAPRAT explique les hausses constatées : « concernant FAM, l'augmentation 
 <!-- p. 41 -->
 <!-- entete-page: RURALES MISSION AGRICULTURE PECHE ALIMENTATION FORET ET AFFAIRES 41 -->
 
-##### Evolution des crédits de fonctionnement des opérateurs
-
 <!-- tableau id=p041-t197 pages=41 -->
-Evolution des crédits de fonctionnement des opérateurs
+- **Titre** : Evolution des crédits de fonctionnement des opérateurs
 
 | Fonctionnement hors charges décaissables en M€ | BP 2010 | BP 2010 | Exécution 2010 | BP 2011 | Evolution 10-11 |
 | --- | --- | --- | --- | --- | --- |
@@ -839,9 +827,9 @@ Evolution des crédits de fonctionnement des opérateurs
 | INAO |  | 5,34 | 5,55 | 4,57 | -15 % |
 | ODEADOM |  | 1,60 | 1,48 | 1,51 | -6 % |
 | ONF |  | 233,77 | 228,43 | 260,51 | 11 % |
-<!-- /tableau -->
 
-Source : PAP 2011 et 2012, RAP 2010, BP 2011 opérateurs, MAAPRAT.
+- **Source** : PAP 2011 et 2012, RAP 2010, BP 2011 opérateurs, MAAPRAT.
+<!-- /tableau -->
 
 d) L’utilisation des crédits d’intervention résiduels chez les
 

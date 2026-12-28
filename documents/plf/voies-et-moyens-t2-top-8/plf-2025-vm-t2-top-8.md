@@ -36,9 +36,9 @@ Conformément à l'article 34 de la loi n° 2018-32 du 22 janvier 2018 de progra
 | 120146 | Impôt sur le revenu | Exonération de l’impôt sur le revenu, sous certaines conditions et limites, des rémunérations versées à raison des heures supplémentaires et complémentaires réalisées à compter du 1er janvier 2019 | 1 814 | 1 840 | 1 787 | Non déterminé | Chiffrage réalisé en ordre de grandeur à partir de données autres que fiscales. La ventilation par décile de revenu n'est donc pas réalisable. |
 | 110203 | Impôt sur le revenu | Crédit d'impôt pour frais de garde des enfants âgés de moins de 6 ans | 1 614 | 1 721 | 1 721 | 1 891 497 | Distribution par décile de revenu jointe. |
 | 120202 | Impôt sur le revenu | Exonération des prestations familiales et de l'allocation aux adultes handicapés | 1 605 | 1 755 | 1 755 | Non déterminé | Chiffrage réalisé en ordre de grandeur à partir de données autres que fiscales. La ventilation par décile de revenu n'est donc pas réalisable. |
-<!-- /tableau -->
 
-Source : Tome II de l'annexe Voies et moyens au PLF pour 2023
+- **Source** : Tome II de l'annexe Voies et moyens au PLF pour 2023
+<!-- /tableau -->
 
 nc : non chiffrable
 
@@ -49,7 +49,7 @@ nd : non déterminé
 Dépense fiscale n° 110246
 
 <!-- tableau id=p002-t003 feuille="DF 110246" plage=A3:D14 -->
-Répartition par revenu fiscal de référence des foyers fiscaux dans le champ du crédit d'impôt au titre de l'emploi d'un salarié à domicile au titre des revenus 2020 (incidence budgétaire 2021)
+- **Titre** : Répartition par revenu fiscal de référence des foyers fiscaux dans le champ du crédit d'impôt au titre de l'emploi d'un salarié à domicile au titre des revenus 2020 (incidence budgétaire 2021)
 
 | Borne inférieure de RFR (en €) | Borne supérieure de RFR (en €) | Nombre de foyers concernés | Répartition du coût (en M€) |
 | --- | --- | --- | --- |
@@ -64,12 +64,12 @@ Répartition par revenu fiscal de référence des foyers fiscaux dans le champ d
 | 75 524 | 109 224 | 429 269 | 593 |
 | 109 224 |  | 429 268 | 962 |
 | TOTAL |  | 4 292 689 | 4 734 |
+
+- **Source** : ORISON, fichier des revenus 2020
 <!-- /tableau -->
 
-Source : ORISON, fichier des revenus 2020
-
 <!-- tableau id=p002-t018 feuille="DF 110246" plage=A18:D29 -->
-Répartition par revenu fiscal de référence des foyers fiscaux dans le champ du crédit d'impôt au titre de l'emploi d'un salarié à domicile au titre des revenus 2021 (incidence budgétaire 2022)
+- **Titre** : Répartition par revenu fiscal de référence des foyers fiscaux dans le champ du crédit d'impôt au titre de l'emploi d'un salarié à domicile au titre des revenus 2021 (incidence budgétaire 2022)
 
 | Borne inférieure de RFR (en €) | Borne supérieure de RFR (en €) | Nombre de foyers concernés | Répartition du coût (en M€) |
 | --- | --- | --- | --- |
@@ -91,7 +91,7 @@ La différence entre 5 313 M€ et le chiffrage final de 5 670 M€ s'explique p
 Source : ORISON, fichier des revenus 2021
 
 <!-- tableau id=p002-t034 feuille="DF 110246" plage=A34:D45 -->
-Répartition par revenu fiscal de référence des foyers fiscaux dans le champ du crédit d'impôt au titre de l'emploi d'un salarié à domicile au titre des revenus 2022 (incidence budgétaire 2023)
+- **Titre** : Répartition par revenu fiscal de référence des foyers fiscaux dans le champ du crédit d'impôt au titre de l'emploi d'un salarié à domicile au titre des revenus 2022 (incidence budgétaire 2023)
 
 | Borne inférieure de RFR (en €) | Borne supérieure de RFR (en €) | Nombre de foyers concernés | Répartition du coût (en M€) |
 | --- | --- | --- | --- |
@@ -132,9 +132,9 @@ Répartition par revenu fiscal de référence des foyers fiscaux dans le champ d
 | 37 917 | 51 299 | 1 474 852 | 789 |
 | 51 299 |  | 1 474 852 | 1 286 |
 | TOTAL |  | 14 748 524 | 4 339 |
-<!-- /tableau -->
 
-Source : ORISON, fichier des revenus 2020
+- **Source** : ORISON, fichier des revenus 2020
+<!-- /tableau -->
 
 Répartition par revenu fiscal de référence des foyers fiscaux dans le champ de l'abattement de 10 % sur le montant des pensions (y compris les pensions alimentaires) et des retraites au titre des revenus 2021 (incidence budgétaire 2022)
 
@@ -152,9 +152,9 @@ Répartition par revenu fiscal de référence des foyers fiscaux dans le champ d
 | 38 616 | 52 279 | 1 484 446 | 801 |
 | 52 279 |  | 1 484 446 | 1 308 |
 | TOTAL |  | 14 844 462 | 4 443 |
-<!-- /tableau -->
 
-Source : ORISON, fichier des revenus 2021
+- **Source** : ORISON, fichier des revenus 2021
+<!-- /tableau -->
 
 Répartition par revenu fiscal de référence des foyers fiscaux dans le champ de l'abattement de 10 % sur le montant des pensions (y compris les pensions alimentaires) et des retraites au titre des revenus 2022 (incidence budgétaire 2023)
 
@@ -172,16 +172,16 @@ Répartition par revenu fiscal de référence des foyers fiscaux dans le champ d
 | 39 810 | 53 783 | 1 496 020 | 837 |
 | 53 783 |  | 1 496 020 | 1 356 |
 | TOTAL |  | 14 960 197 | 4 533 |
-<!-- /tableau -->
 
-Source : ORISON, fichier des revenus 2022
+- **Source** : ORISON, fichier des revenus 2022
+<!-- /tableau -->
 
 # DF 110201
 
 Dépense fiscale n° 110201
 
 <!-- tableau id=p004-t003 feuille="DF 110201" plage=A3:D14 -->
-Répartition par revenu fiscal de référence des foyers fiscaux dans le champ de la réduction d'impôt au titre des dons au titre des revenus 2020 (incidence budgétaire 2021)
+- **Titre** : Répartition par revenu fiscal de référence des foyers fiscaux dans le champ de la réduction d'impôt au titre des dons au titre des revenus 2020 (incidence budgétaire 2021)
 
 | Borne inférieure de RFR (en €) | Borne supérieure de RFR (en €) | Nombre de foyers concernés | Répartition du coût (en M€) |
 | --- | --- | --- | --- |
@@ -196,12 +196,12 @@ Répartition par revenu fiscal de référence des foyers fiscaux dans le champ d
 | 66 591 | 90 651 | 516 616 | 246 |
 | 90 651 |  | 516 612 | 489 |
 | TOTAL |  | 5 166 156 | 1 620 |
+
+- **Source** : ORISON, fichier des revenus 2020
 <!-- /tableau -->
 
-Source : ORISON, fichier des revenus 2020
-
 <!-- tableau id=p004-t018 feuille="DF 110201" plage=A18:D29 -->
-Répartition par revenu fiscal de référence des foyers fiscaux dans le champ de la réduction d'impôt au titre des dons au titre des revenus 2021 (incidence budgétaire 2022)
+- **Titre** : Répartition par revenu fiscal de référence des foyers fiscaux dans le champ de la réduction d'impôt au titre des dons au titre des revenus 2021 (incidence budgétaire 2022)
 
 | Borne inférieure de RFR (en €) | Borne supérieure de RFR (en €) | Nombre de foyers concernés | Répartition du coût (en M€) |
 | --- | --- | --- | --- |
@@ -216,12 +216,12 @@ Répartition par revenu fiscal de référence des foyers fiscaux dans le champ d
 | 68 053 | 93 146 | 536 925 | 257 |
 | 93 146 |  | 536 924 | 527 |
 | TOTAL |  | 5 369 249 | 1 725 |
+
+- **Source** : ORISON, fichier des revenus 2021
 <!-- /tableau -->
 
-Source : ORISON, fichier des revenus 2021
-
 <!-- tableau id=p004-t033 feuille="DF 110201" plage=A33:D44 -->
-Répartition par revenu fiscal de référence des foyers fiscaux dans le champ de la réduction d'impôt au titre des dons au titre des revenus 2022 (incidence budgétaire 2023)
+- **Titre** : Répartition par revenu fiscal de référence des foyers fiscaux dans le champ de la réduction d'impôt au titre des dons au titre des revenus 2022 (incidence budgétaire 2023)
 
 | Borne inférieure de RFR (en €) | Borne supérieure de RFR (en €) | Nombre de foyers concernés | Répartition du coût (en M€) |
 | --- | --- | --- | --- |
@@ -236,9 +236,9 @@ Répartition par revenu fiscal de référence des foyers fiscaux dans le champ d
 | 69 945 | 95 519 | 553 699 | 285 |
 | 95 519 |  | 553 699 | 565 |
 | TOTAL |  | 5 536 992 | 1 880 |
-<!-- /tableau -->
 
-Source : ORISON, fichier des revenus 2022
+- **Source** : ORISON, fichier des revenus 2022
+<!-- /tableau -->
 
 # DF 110203
 
@@ -260,9 +260,9 @@ Répartition par revenu fiscal de référence des foyers fiscaux dans le champ d
 | 60 641 | 79 560 | 180 858 | 149 |
 | 79 560 |  | 180 849 | 165 |
 | TOTAL |  | 1 808 571 | 1 118 |
-<!-- /tableau -->
 
-Source : ORISON, fichier des revenus 2020
+- **Source** : ORISON, fichier des revenus 2020
+<!-- /tableau -->
 
 Répartition par revenu fiscal de référence des foyers fiscaux dans le champ du crédit d'impôt au titre des frais de garde des enfants âgés de moins de 6 ans au titre des revenus 2021 (incidence budgétaire 2022)
 
@@ -280,9 +280,9 @@ Répartition par revenu fiscal de référence des foyers fiscaux dans le champ d
 | 63 003 | 83 154 | 185 255 | 165 |
 | 83 154 |  | 185 248 | 180 |
 | TOTAL |  | 1 852 543 | 1 260 |
-<!-- /tableau -->
 
-Source : ORISON, fichier des revenus 2021
+- **Source** : ORISON, fichier des revenus 2021
+<!-- /tableau -->
 
 Répartition par revenu fiscal de référence des foyers fiscaux dans le champ du crédit d'impôt au titre des frais de garde des enfants âgés de moins de 6 ans au titre des revenus 2022 (incidence budgétaire 2023)
 
@@ -300,9 +300,9 @@ Répartition par revenu fiscal de référence des foyers fiscaux dans le champ d
 | 65 974 | 87 029 | 189 150 | 230 |
 | 87 029 |  | 189 150 | 249 |
 | TOTAL |  | 1 891 497 | 1 614 |
-<!-- /tableau -->
 
-Source : ORISON, fichier des revenus 2022
+- **Source** : ORISON, fichier des revenus 2022
+<!-- /tableau -->
 
 # DFi 130201
 
@@ -324,9 +324,9 @@ Répartition par revenu fiscal de référence des foyers fiscaux dans le champ d
 | 95 166 | 134 569 | 170 | 219 |
 | 134 569 |  | 170 | 472 |
 | TOTAL |  | 1 700 | 1 700 |
-<!-- /tableau -->
 
-Source :  Fichier des revenus 2020
+- **Source** : Fichier des revenus 2020
+<!-- /tableau -->
 
 Répartition par revenu fiscal de référence des foyers fiscaux dans le champ de la déduction des revenus fonciers des dépenses de réparations et d'amélioration au titre des revenus 2021 (incidence budgétaire 2022)
 
@@ -344,9 +344,9 @@ Répartition par revenu fiscal de référence des foyers fiscaux dans le champ d
 | 92 447 | 126 971 | 158 | 205 |
 | 126 971 | 94 856 943 | 158 | 419 |
 | TOTAL |  | 1 580 | 1 650 |
-<!-- /tableau -->
 
-Source :  Fichier des revenus 2021
+- **Source** : Fichier des revenus 2021
+<!-- /tableau -->
 
 Répartition par revenu fiscal de référence des foyers fiscaux dans le champ de la déduction des revenus fonciers des dépenses de réparations et d'amélioration au titre des revenus 2022 (incidence budgétaire 2023)
 
@@ -364,6 +364,6 @@ Répartition par revenu fiscal de référence des foyers fiscaux dans le champ d
 | 100 538 | 142 647 | 166 | 237 |
 | 142 647 |  | 166 | 481 |
 | TOTAL |  | 1 659 | 1 836 |
-<!-- /tableau -->
 
-Source :  Fichier des revenus 2022
+- **Source** : Fichier des revenus 2022
+<!-- /tableau -->

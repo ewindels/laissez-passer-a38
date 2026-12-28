@@ -310,10 +310,8 @@ Les crédits ouverts en LFI 2015 ont atteint 58,01 M€ en AE et 58,57 M€ en C
 
 Les tableaux ci-après retracent, en exécution, de manière détaillée les différents mouvements de crédits au cours de l’exercice 2015 en AE et en CP.
 
-###### Tableau n° 1 : Programmation et exécution des crédits en 2015 Autorisations d’engagements
-
 <!-- tableau id=p015-t458 pages=15 -->
-Tableau n° 1 : Programmation et exécution des crédits en 2015 Autorisations d’engagements
+- **Titre** : Tableau n° 1 : Programmation et exécution des crédits en 2015 Autorisations d’engagements
 
 | Autorisations d'engagements | Programme | Programme |  |
 | --- | --- | --- | --- |
@@ -330,19 +328,17 @@ Tableau n° 1 : Programmation et exécution des crédits en 2015 Autorisations d
 | Fonds de concours et att. Produits | 8 575 055,00 | 25 881 938 | 34 456 993,00 |
 | Total des crédits disponibles | 60 628 764,00 | 617 393 548,00 | 678 022 312,00 |
 | Crédits consommés | 59 568 374,00 | 610 788 87000 | 670 357 244,00 |
-<!-- /tableau -->
 
-Source : Dépafi et DGEF, février 2016
+- **Source** : Dépafi et DGEF, février 2016
+<!-- /tableau -->
 
 [^8]: 8 Référé du Premier président au Premier ministre n° S 2015 0977 1, en date du 30 juillet 2015 sur l’accueil et l’hébergement des demandeurs d’asile.
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
 
-###### Tableau n° 2 : Programmation et exécution des crédits en 2015 – Crédits de paiement
-
 <!-- tableau id=p016-t206 pages=16 -->
-Tableau n° 2 : Programmation et exécution des crédits en 2015 – Crédits de paiement
+- **Titre** : Tableau n° 2 : Programmation et exécution des crédits en 2015 – Crédits de paiement
 
 | Crédits de paiement (en M€) | Programme 104 | Programme 303 | Mission IAI |
 | --- | --- | --- | --- |
@@ -352,9 +348,9 @@ Tableau n° 2 : Programmation et exécution des crédits en 2015 – Crédits de
 | Fonds de concours et att. produits | 8 575 055,00 | 25 881 938,00 | 34 456 99300 |
 | Total des crédits disponibles | 61 451 530,00 | 628 789 942,00 | 690 241 472,00 |
 | Crédits consommés | 59 624 233,00 | 617 892 548,00 | 677 516 781,00 |
-<!-- /tableau -->
 
-Source : Dépafi et DGEF, février 2016
+- **Source** : Dépafi et DGEF, février 2016
+<!-- /tableau -->
 
 Les taux d’exécution des crédits disponibles sont inférieurs à ceux de l’année passée. Mais le problème budgétaire majeur de cette mission ne concerne pas seulement l’exécution des crédits mais réside fondamentalement dans leur calibrage très insuffisant en LFI comme en LFR.
 
@@ -394,10 +390,8 @@ La légère sous-exécution globale du programme 104 (98 % en Ae et CP par rappo
 
 Il est intéressant de comparer l’exécution 2015 (par programme, et à l’intérieur des programmes par actions) avec les prévisions du budget triennal 2013-2015.
 
-###### Tableau n° 3 : Comparaison entre la LFI 2015 et l’annuité 2015 du budget triennal
-
 <!-- tableau id=p018-t282 pages=18 -->
-Tableau n° 3 : Comparaison entre la LFI 2015 et l’annuité 2015 du budget triennal
+- **Titre** : Tableau n° 3 : Comparaison entre la LFI 2015 et l’annuité 2015 du budget triennal
 
 | M€ | LFI 2015 › AE | LFI 2015 › CP | Exécution 2015 › AE | Exécution 2015 › CP | LPFP 2013-2015 › Annuité 2013 › AE | LPFP 2013-2015 › Annuité 2013 › CP | LPFP 2013-2015 › Annuité 2014 › AE | LPFP 2013-2015 › Annuité 2014 › CP | LPFP 2013-2015 › Annuité 2015 retraitée › AE | LPFP 2013-2015 › Annuité 2015 retraitée › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -522,18 +516,16 @@ En 2013, la programmation et la gestion de la mission ont connu des évolutions 
 
 Depuis la LFI 2015 (art. 55), les plafonds d’emplois des opérateurs sont fixés en ETPT et non plus en ETP. Pour permettre la comparaison des trois années, les chiffres pour 2013 et 2014 sont également présentés en ETPT.
 
-###### Tableau n° 4 : Les plafonds d’emplois prévus et exécutés pour les deux opérateurs
-
 <!-- tableau id=p023-t486 pages=23 -->
-Tableau n° 4 :  Les plafonds d’emplois prévus et exécutés pour les deux opérateurs
+- **Titre** : Tableau n° 4 :  Les plafonds d’emplois prévus et exécutés pour les deux opérateurs
 
 | OFII en ETPT | 2013 | 2014 | 2015 | OFPRA en ETPT | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Plafond d'emplois opérateurs (LFI) | 805 | 801 | 801 | Plafond d'emplois opérateurs (LFI) | 465 | 470 | 525 |
 | Exécution du plafond d'emplois opérateurs | 807 | 801 | 822 | Exécution du plafond d'emplois opérateurs | 458 | 463 | 530 |
-<!-- /tableau -->
 
-Source : Dépafi et DGEF, février 2016
+- **Source** : Dépafi et DGEF, février 2016
+<!-- /tableau -->
 
 ###### 2.1.3 L’OFPRA
 
@@ -552,19 +544,17 @@ Le montant de la subvention pour charge de service public au profit de l’OFII 
 
 ###### 2.2.1 Panorama général
 
-###### Tableau n° 5 : Les dépenses de fonctionnement (catégorie 31)
-
 <!-- tableau id=p024-t455 pages=24 -->
-Tableau n° 5 : Les dépenses de fonctionnement (catégorie 31)
+- **Titre** : Tableau n° 5 : Les dépenses de fonctionnement (catégorie 31)
 
 | Dépenses à périmètre courant/Constant | Exécution 2013 › AE | Exécution 2013 › CP | Exécution 2014 › AE | Exécution 2014 › CP | LFI 2015 › AE | LFI 2015 › CP | Exécution 2015 › AE | Exécution 2015 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | P303 | 74,68 | 81,09 | 88,51 | 86,92 | 69,92 | 68,32 | 87,52 | 94,7 |
 | P104 | 6,31 | 1,93 | 1,14 | 1,64 | 1,15 | 1,72 | 1,13 | 1,67 |
 | Total | 80,99 | 83,02 | 89,65 | 88,56 | 71,07 | 70,04 | 88,65 | 96,37 |
-<!-- /tableau -->
 
-Source : Dépafi et DGEF, février 2016
+- **Source** : Dépafi et DGEF, février 2016
+<!-- /tableau -->
 
 Comme le montre le tableau des dépenses de fonctionnement (catégorie 31) depuis 2013, le programme 303 présente un montant d’exécution relativement stable tant en AE qu’en CP.
 
@@ -583,19 +573,17 @@ En ce qui concerne les opérateurs, le montant des SCSP à l’OFII diminue fort
 
 Le tableau qui suit récapitule les montants des subventions pour charges de service public reçues par ces deux opérateurs, en exécution, depuis 2011 :
 
-###### Tableau n° 6 : Les subventions pour charges de service public
-
 <!-- tableau id=p025-t448 pages=25 -->
-Tableau n° 6 : Les subventions pour charges de service public
+- **Titre** : Tableau n° 6 : Les subventions pour charges de service public
 
 |  | Exécut ion 2011 | Exécut ion 2012 | LF I 20 13 | Exécut ion 2013 | LF I 20 14 | Exécut ion 2014 | LF I 20 15 | Exécut ion 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | SCSP de l’OFII – P104 | 13,8 | 10,4 | 11, 6 | 7,7 | 10, 4 | 0,0 | 10, 4 | 4,4 |
 | SCSP de l’OFP RA – P303 | 34,7 | 38,9 | 38, 9 | 37,1 | 39, 3 | 39,3 | 46, 0 | 46,9 |
 | SCSP totales | 48,5 | 49,3 | 50, 5 | 44,8 | 49, 8 | 39,3 | 56, 4 | 51,4 |
-<!-- /tableau -->
 
-Source : Dépafi et DGEF, février 2016
+- **Source** : Dépafi et DGEF, février 2016
+<!-- /tableau -->
 
 Le montant de SCSP inscrit au PAP 2015 pour l’OFII était de 10,4 M€. Le montant effectivement versé à cet opérateur a été de 4,43 M€. Cet écart résulte :
 
@@ -626,7 +614,7 @@ En revanche, les dépenses dites réglementées relatives aux CADA ont augmenté
 Les bénéficiaires de dépenses d’intervention sont principalement des associations, établissements publics, collectivités locales, et particuliers.
 
 <!-- tableau id=p027-t351 pages=27-28 -->
-Tableau n° 7 : Dépenses d’intervention par catégories
+- **Titre** : Tableau n° 7 : Dépenses d’intervention par catégories
 
 | Catégorie | Liste › Allocation temporaire | RAP 2012 › CP | RAP 2013 › CP › Dépenses de guichet | RAP 2014 › CP | LFI 2015 › CP | Exécution 2015 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -673,18 +661,16 @@ Le niveau d’exécution des dépenses réglementées est conforme aux dotations
 
 #### 2.4 Les dépenses d’investissement
 
-###### Tableau n° 8 : Les dépenses d’investissement du programme 303
-
 <!-- tableau id=p028-t608 pages=28 -->
-Tableau n° 8 :  Les dépenses d’investissement du programme 303
+- **Titre** : Tableau n° 8 :  Les dépenses d’investissement du programme 303
 
 | en Md€ | Exécution 2013 › AE | Exécution 2013 › CP | Exécution 2014 › AE | Exécution 2014 › CP | LFI 2015 › AE | LFI 2015 › CP | Exécution 2015 › AE | Exécution 2015 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | P104 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 | P303 | 2,61 | 4,09 | 0,70 | 17,21 | 2,98 | 13,15 | 1,04 | 9, 91 |
-<!-- /tableau -->
 
-Source : Dépafi et DGEF, février 2016
+- **Source** : Dépafi et DGEF, février 2016
+<!-- /tableau -->
 
 <!-- p. 29 -->
 <!-- entete-page: MISSION IMMIGRATION, ASILE ET INTGRATION 29 -->
@@ -727,10 +713,8 @@ Le tableau ci-dessous rappelle, par taxe, le montant inscrit au budget initial p
 <!-- p. 31 -->
 <!-- entete-page: MISSION IMMIGRATION, ASILE ET INTGRATION 31 -->
 
-###### Tableau n° 9 : Détail des taxes affectées alimentant le budget de l’OFII dans le budget initial de l’opérateur
-
 <!-- tableau id=p031-t206 pages=31 -->
-Tableau n° 9 : Détail des taxes affectées alimentant le budget de l’OFII dans le budget initial de l’opérateur
+- **Titre** : Tableau n° 9 : Détail des taxes affectées alimentant le budget de l’OFII dans le budget initial de l’opérateur
 
 | (en M€) | 2015 |
 | --- | --- |
@@ -740,9 +724,9 @@ Tableau n° 9 : Détail des taxes affectées alimentant le budget de l’OFII da
 | Total Taxes plafonnées | 139,90 |
 | Redevance Famille | 0,78 |
 | Total Taxes affectées | 140,68 |
-<!-- /tableau -->
 
-Source : Dépafi et DGEF, février 2016
+- **Source** : Dépafi et DGEF, février 2016
+<!-- /tableau -->
 
 Aucune réforme d’envergure des taxes affectées n’est envisagée actuellement, si ce n’est un réajustement des tarifs pour tenir compte de la prochaine création de la carte pluriannuelle par le projet de loi relatif au droit des étrangers.
 
@@ -818,18 +802,16 @@ Au total, le montant des impayés à Pôle emploi au 31 décembre 2015 s’est �
 
 Depuis 2008, la France fait face à une augmentation quasi-constante de la demande d’asile :
 
-###### Tableau n° 10 : L’augmentation de la demande d’asile
-
 <!-- tableau id=p035-t449 pages=35 -->
-Tableau n° 10 :  L’augmentation de la demande d’asile
+- **Titre** : Tableau n° 10 :  L’augmentation de la demande d’asile
 
 |  | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de demandes d’asile | 42 599 | 47 686 | 52 762 | 57 337 | 61 468 | 66 251 | 64 811 | 79 130 |
 | % par rapport à l’année précédente | 19,9% | 11,9% | 10,6% | 8,7% | 7,2% | 7,8% | -2,2% | 22% |
-<!-- /tableau -->
 
-Source : Dépafi et DGEF, février 2016
+- **Source** : Dépafi et DGEF, février 2016
+<!-- /tableau -->
 
 L’augmentation de 84,3% de la demande d’asile entre 2007 et 2015, de 84,3%, a eu des conséquences sur les dispositifs de prise en charge des demandeurs d’asile, et plus particulièrement le financement des structures d’hébergement d’urgence (HUDA) et sur le coût de la prise en charge financière des demandeurs (ATA, puis ADA). Des besoins complémentaires importants ont dû être comblés sur ces deux postes de dépenses. Or les crédits initialement inscrits en LFI sont systématiquement en deçà des besoins de financement. Ceux-ci sont couverts chaque année grâce à une levée de la mise en réserve de la totalité des crédits gelés au programme et par l’ouverture de crédits complémentaires dans le cadre d’un décret d’avance ou d’une loi de finances rectificative (de 2010 à 2014).
 
@@ -840,10 +822,8 @@ L’augmentation de 84,3% de la demande d’asile entre 2007 et 2015, de 84,3%, 
 
 Le tableau ci-dessous retrace les dépenses d’hébergement et de prise en charge financière des demandeurs depuis 2011 (en M€). Il convient de noter que l’ATA a cessé d’être versée aux demandeurs d’asile à compter du 1er novembre 2015. Le montant inscrit dans le tableau intègre également un paiement de plus de 30 M€ au titre de l’ADA.
 
-###### Tableau n° 11 : Les dépenses d’hébergement et de prise en charge financière des demandeurs d’asile
-
 <!-- tableau id=p036-t310 pages=36 -->
-Tableau n° 11 : Les dépenses d’hébergement et de prise en charge financière des demandeurs d’asile
+- **Titre** : Tableau n° 11 : Les dépenses d’hébergement et de prise en charge financière des demandeurs d’asile
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -854,9 +834,9 @@ Tableau n° 11 : Les dépenses d’hébergement et de prise en charge financièr
 | HU | 40,0 | 135,0 | 90,9 | 135,3 | 125,0 | 149,9 | 115,4 | 141,9 | 136,0 | 138,4 |
 | Total | 293,0 | 479,4 | 374,6 | 493,8 | 463,8 | 527,1 | 464,2 | 524,8 | 450,1 | 441,9 |
 | Ecart | 186,4 |  | 119,3 |  |  | 63,2 |  | 60,6 |  | -8,2 |
-<!-- /tableau -->
 
-Source : Dépafi et DGEF, février 2016
+- **Source** : Dépafi et DGEF, février 2016
+<!-- /tableau -->
 
 ###### 3.2.2 Les tensions budgétaires apparues en cours de gestion
 
@@ -881,17 +861,15 @@ De la même façon, la progression des dépenses d’hébergement d’urgence s�
 
 Le tableau ci-après retrace les dotations en loi de finances initiales de 2011 à 2015, au titre de l’allocation temporaire d’attente :
 
-###### Tableau n° 12 : Les dotations initiales inscrites en LFI pour l’ATA
-
 <!-- tableau id=p037-t511 pages=37 -->
-Tableau n° 12 :  Les dotations initiales inscrites en LFI pour l’ATA
+- **Titre** : Tableau n° 12 :  Les dotations initiales inscrites en LFI pour l’ATA
 
 | En M€ | 2011 | 2012 | 2013 | 2014 | 2015 | Ecart 2015/2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | ATA/ADA | 54,0 | 89,7 | 140,0 | 135,0 | 93,3 | -41,7 |
-<!-- /tableau -->
 
-Source : Dépafi et DGEF, février 2016
+- **Source** : Dépafi et DGEF, février 2016
+<!-- /tableau -->
 
 De nombreux « rebasages » sont intervenus entre 2011 et 2014. En revanche, en 2015, il n’y a pas de rebasage budgétaire du programme à proprement parler. Les crédits consacrés aux CADA et à l’hébergement d’urgence ont été augmentés, mais ceux dédiés au paiement de l’ATA et de l’ADA ont fortement diminué.
 

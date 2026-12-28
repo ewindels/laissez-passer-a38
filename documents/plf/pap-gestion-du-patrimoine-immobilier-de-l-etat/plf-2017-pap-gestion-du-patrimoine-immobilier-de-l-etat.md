@@ -177,7 +177,7 @@ L'effort observé depuis plusieurs années, qui se traduit par une baisse contin
 La mise à jour des ratios d'occupation, la fiabilisation et l'objectif de qualité des données immobilières constituent une exigence forte à laquelle la direction de l’immobilier de l’État s'attache en priorité avec le concours de son réseau de responsables de la politique immobilière de l’État et des services utilisateurs, dans le cadre de la mise à jour du système d’information immobilier de l’État.
 
 <!-- tableau id=p010-t526 pages=10 -->
-Indicateur MYB.1.1 : Rendement d'occupation des surfaces (du point de vue du contribuable)
+- **Titre** : Indicateur MYB.1.1 : Rendement d'occupation des surfaces (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -324,10 +324,8 @@ La contribution au désendettement pour 2017 étant forfaitaire, la performance 
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p019-t260 pages=19 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus |
 | --- | --- | --- |
@@ -336,10 +334,8 @@ La contribution au désendettement pour 2017 étant forfaitaire, la performance 
 01 – Contribution au désendettement de 60 000 000 l'État
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p019-t388 pages=19 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | FDC et ADP attendus |
 | --- | --- | --- |
@@ -353,10 +349,8 @@ La contribution au désendettement pour 2017 étant forfaitaire, la performance 
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p020-t259 pages=20 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | FDC et ADP prévus |
 | --- | --- | --- |
@@ -365,10 +359,8 @@ La contribution au désendettement pour 2017 étant forfaitaire, la performance 
 01 – Contribution au désendettement de 155 000 000 l'État
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p020-t387 pages=20 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | FDC et ADP prévus |
 | --- | --- | --- |
@@ -380,10 +372,8 @@ La contribution au désendettement pour 2017 étant forfaitaire, la performance 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2017 Contributions des cessions immobilières à l'étranger au désendettement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 721 l'État 21 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p021-t237 pages=21 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Demandées pour 2017 | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Demandés pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -397,10 +387,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p022-t224 pages=22 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -413,20 +401,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2016
-
 <!-- tableau id=p023-t187 pages=23 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2016
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2016
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 (RAP 2015) | 0 | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 y.c. travaux de fin de gestion postérieurs au RAP 2015 | AE LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | 172 618 574 | CP LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | 172 618 574 | Évaluation des engagements non couverts par des paiements au 31/12/2016 | 0 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p023-t319 pages=23 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2017 |  | CP 2018 |  | CP 2019 |  | CP au-delà de 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -438,10 +422,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2016
 
 Totaux 60 000 000 0 0 0
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
-
 <!-- tableau id=p023-t542 pages=23 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
 
 | CP 2017 demandés sur AE nouvelles en 2017 / AE 2017 | CP 2018 sur AE nouvelles en 2017 / AE 2017 | CP 2019 sur AE nouvelles en 2017 / AE 2017 | CP au-delà de 2019 sur AE nouvelles en 2017 / AE 2017 |
 | --- | --- | --- | --- |
@@ -463,10 +445,8 @@ Pour les motifs indiqués ci-dessus, il n'y a pas d’engagements non couverts p
 
 ACTION N° 01 100,0 %
 
-### Contribution au désendettement de l'État
-
 <!-- tableau id=p024-t222 pages=24 -->
-Contribution au désendettement de l'État
+- **Titre** : Contribution au désendettement de l'État
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -570,7 +550,7 @@ Les cibles annuelles ont été ajustées pour tenir compte de plusieurs facteurs
 ### INDICATEUR 1.1 Durée moyenne de vente d'un bien immobilier en central
 
 <!-- tableau id=p028-t596 pages=28 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -594,10 +574,8 @@ Cet indicateur identifie donc la durée moyenne des cessions réalisées par la 
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p029-t255 pages=29 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -608,10 +586,8 @@ Cet indicateur identifie donc la durée moyenne des cessions réalisées par la 
 | Total | 98 710 000 | 256 932 000 | 8 678 000 | 11 223 000 | 375 543 000 |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p029-t452 pages=29 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -627,10 +603,8 @@ Cet indicateur identifie donc la durée moyenne des cessions réalisées par la 
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p030-t255 pages=30 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -638,10 +612,8 @@ Cet indicateur identifie donc la durée moyenne des cessions réalisées par la 
 | Total | 74 801 936 | 330 322 446 | 15 363 284 | 13 333 785 | 433 821 451 |  |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p030-t382 pages=30 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -652,10 +624,8 @@ Cet indicateur identifie donc la durée moyenne des cessions réalisées par la 
 <!-- p. 31 -->
 <!-- entete-page: PLF 2017 Opérations immobilières nationales et des administrations centrales PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 723 31 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p031-t237 pages=31 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Demandées pour 2017 | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Demandés pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -675,10 +645,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p032-t224 pages=32 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -702,20 +670,16 @@ Toutefois, cela n’exclut pas la réalisation de dépenses de maintenance corre
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2016
-
 <!-- tableau id=p033-t187 pages=33 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2016
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2016
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 (RAP 2015) | 308 018 339 | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 y.c. travaux de fin de gestion postérieurs au RAP 2015 | AE LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | 782 578 685 | CP LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | 1 054 413 155 | Évaluation des engagements non couverts par des paiements au 31/12/2016 | 298 282 643 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p033-t322 pages=33 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2016 | CP 2017 › CP demandés sur AE antérieures à 2017 › CP PLF / CP FDC et ADP | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2017 | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2017 | CP au-delà de 2019 › Estimation des CP au-delà de 2019 sur AE antérieures à 2017 |
 | --- | --- | --- | --- | --- |
@@ -726,10 +690,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2016
 | Totaux | 374 793 000 | 189 033 060 | 87 784 208 | 22 215 375 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
-
 <!-- tableau id=p033-t542 pages=33 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
 
 | CP 2017 demandés sur AE nouvelles en 2017 / AE 2017 | CP 2018 sur AE nouvelles en 2017 / AE 2017 | CP 2019 sur AE nouvelles en 2017 / AE 2017 | CP au-delà de 2019 sur AE nouvelles en 2017 / AE 2017 |
 | --- | --- | --- | --- |
@@ -774,10 +736,8 @@ Cette évaluation est la somme :
 
 ACTION N° 11 83,0 %
 
-### Opérations structurantes et cessions
-
 <!-- tableau id=p035-t222 pages=35 -->
-Opérations structurantes et cessions
+- **Titre** : Opérations structurantes et cessions
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -787,10 +747,8 @@ Opérations structurantes et cessions
 
 Les dépenses liées à l’action n°11 concernent les opérations immobilières structurantes et les frais préalables aux cessions. Pour l’année 2017, 83 % de l'enveloppe totale du programme n° 723 sera consacrée aux opérations immobilières structurantes.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p035-t396 pages=35 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -811,10 +769,8 @@ Les dépenses liées à l'action n°11 relèvent majoritairement des crédits d'
 
 ACTION N° 12 3,6 %
 
-### Contrôles règlementaires, audits, expertises et diagnostiques
-
 <!-- tableau id=p035-t707 pages=35 -->
-Contrôles règlementaires, audits, expertises et diagnostiques
+- **Titre** : Contrôles règlementaires, audits, expertises et diagnostiques
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -833,10 +789,8 @@ Les contrôles réglementaires ont pour objectif d’effectuer le diagnostic des
 
 - de diagnostics préalables à des opérations lourdes devant permettre de juger de l’opportunité et de la faisabilité d’une opération donnée. Pour l’année 2017, 3,6 % de l'enveloppe du programme n° 723 sera consacrée à l'action n°12, qui correspond à des dépenses dont la réalisation revêt un caractère obligatoire pour l’État et permet d’améliorer la connaissance du bâti. Cependant le taux s’élève à près de 21 % si l’on retient uniquement l’enveloppe du programme n° 723 dédiée à l'entretien lourd immobilier du propriétaire (c'est-à-dire hors action n°11).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p036-t392 pages=36 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -851,10 +805,8 @@ Les dépenses liées à l'action n°12 relèvent très majoritairement des créd
 
 ACTION N° 13 4,8 %
 
-### Maintenance à la charge du propriétaire
-
 <!-- tableau id=p036-t637 pages=36 -->
-Maintenance à la charge du propriétaire
+- **Titre** : Maintenance à la charge du propriétaire
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -877,10 +829,8 @@ La maintenance corrective correspond à l’ensemble des activités réalisées 
 
 - la maintenance corrective palliative qui permet de répondre à un besoin immédiat de dépannage permettant au composant ou à l’équipement d’assurer tout ou partie de sa fonction antérieure sans qu’elle soit pérenne. Pour l’année 2017, 4,8 % de l'enveloppe totale du programme n° 723 sera consacrée aux dépenses de maintenance. Le taux s'élève à 28 % de l’enveloppe dédiée à l'entretien lourd du propriétaire (c'est-à-dire hors action n°11).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p037-t280 pages=37 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -895,10 +845,8 @@ Les crédits de l'action n°13 sont dans leur grande majorité du titre 3 (97 %)
 
 ACTION N° 14 8,6 %
 
-### Gros entretien, réhabilitation, mise en conformité et remise en état
-
 <!-- tableau id=p037-t539 pages=37 -->
-Gros entretien, réhabilitation, mise en conformité et remise en état
+- **Titre** : Gros entretien, réhabilitation, mise en conformité et remise en état
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -915,10 +863,8 @@ L'action n°14 identifie les dépenses de gros entretien et de réhabilitation p
 <!-- p. 38 -->
 <!-- entete-page: 38 Opérations immobilières nationales et des administrations centrales Programme n° 723 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p038-t156 pages=38 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1007,7 +953,7 @@ Les cibles annuelles ont été ajustées pour tenir compte de plusieurs facteurs
 ### INDICATEUR 1.1 Durée moyenne de vente d'un bien immobilier en déconcentré
 
 <!-- tableau id=p042-t668 pages=42 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1034,10 +980,8 @@ Cet indicateur identifie donc la durée moyenne des cessions réalisées par la 
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p044-t255 pages=44 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1048,10 +992,8 @@ Cet indicateur identifie donc la durée moyenne des cessions réalisées par la 
 | Total | 67 402 000 | 86 978 000 | 1 610 000 | 2 083 000 | 158 073 000 |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p044-t452 pages=44 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1065,10 +1007,8 @@ Cet indicateur identifie donc la durée moyenne des cessions réalisées par la 
 <!-- p. 45 -->
 <!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Opérations immobilières déconcentrées Programme n° 724 45 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p045-t237 pages=45 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI Demandées pour 2016 pour 2017 | Crédits de paiement › Ouverts en LFI Demandés pour 2016 pour 2017 |
 | --- | --- | --- |
@@ -1088,10 +1028,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p046-t224 pages=46 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1153,10 +1091,8 @@ d’avance
 
 104 219 496
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p047-t319 pages=47 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2017 |  | CP 2018 |  | CP 2019 |  | CP au-delà de 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1168,10 +1104,8 @@ d’avance
 
 Totaux 150 207 000 82 224 908 23 711 548 6 149 040
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
-
 <!-- tableau id=p047-t542 pages=47 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
 
 | CP 2017 demandés sur AE nouvelles en 2017 / AE 2017 | CP 2018 sur AE nouvelles en 2017 / AE 2017 | CP 2019 sur AE nouvelles en 2017 / AE 2017 | CP au-delà de 2019 sur AE nouvelles en 2017 / AE 2017 |
 | --- | --- | --- | --- |
@@ -1218,10 +1152,8 @@ Ainsi, les restes à payer au 31 décembre 2016 seraient en grande majorité pay
 
 ACTION N° 11 36,6 %
 
-### Opérations structurantes et cessions
-
 <!-- tableau id=p049-t222 pages=49 -->
-Opérations structurantes et cessions
+- **Titre** : Opérations structurantes et cessions
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1231,10 +1163,8 @@ Opérations structurantes et cessions
 
 Les dépenses liées à l'action n°11 concernent les opérations immobilières structurantes et les frais préalables aux cessions. Pour l’année 2017, 36,6% de l'enveloppe totale du programme 724 sera consacrée aux opérations immobilières structurantes.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p049-t396 pages=49 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1256,10 +1186,8 @@ Les dépenses liées à l'action n°11 relèvent majoritairement des crédits d'
 
 ACTION N° 12 6,3 %
 
-### Contrôles règlementaires, audits, expertises et diagnostiques
-
 <!-- tableau id=p050-t183 pages=50 -->
-Contrôles règlementaires, audits, expertises et diagnostiques
+- **Titre** : Contrôles règlementaires, audits, expertises et diagnostiques
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1281,10 +1209,8 @@ Les audits, expertises et diagnostics pourront être affectés sur le programme 
 
 Pour l’année 2017, 6,3 % de l'enveloppe du programme n° 724 sera consacrée à l'action n° 12 qui correspond à des dépenses dont la réalisation revêt un caractère obligatoire pour l’État et permet d’améliorer la connaissance du bâti. Cependant le taux s'élève à près de 10 % si l’on retient uniquement l’enveloppe dédiée à l'entretien lourd immobilier du propriétaire du programme n° 724 (c'est-à-dire hors action n°11).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p050-t596 pages=50 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1302,10 +1228,8 @@ Les dépenses liées à l'action n°12 relèvent très majoritairement des créd
 
 ACTION N° 13 28,0 %
 
-### Maintenance à la charge du propriétaire
-
 <!-- tableau id=p051-t164 pages=51 -->
-Maintenance à la charge du propriétaire
+- **Titre** : Maintenance à la charge du propriétaire
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1329,10 +1253,8 @@ La maintenance corrective correspond à l’ensemble des activités réalisées 
 
 Pour l’année 2017, 28,0 % de l'enveloppe du programme n° 724 sera consacrée aux dépenses de l'action n°13. Mais ce taux s'élève à 44% de l’enveloppe dédiée à l'entretien lourd du propriétaire du programme n° 724 (c'est-à-dire hors action n°11).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p051-t565 pages=51 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1352,10 +1274,8 @@ En effet, la maintenance préventive à la charge du propriétaire relève par n
 
 ACTION N° 14 29,1 %
 
-### Gros entretien, réhabilitation, mise en conformité et remise en état
-
 <!-- tableau id=p052-t164 pages=52 -->
-Gros entretien, réhabilitation, mise en conformité et remise en état
+- **Titre** : Gros entretien, réhabilitation, mise en conformité et remise en état
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1373,10 +1293,8 @@ Les travaux lourds, à la charge du propriétaire, sont scindés en deux rubriqu
 
 Pour l’année 2017, 29,1 % de l'enveloppe du programme n° 724 sera consacrée aux dépenses de maintenance. Le taux s'élève à 46% si on ne retient que l’enveloppe dédiée à l'entretien lourd du propriétaire du programme n° 724 (c'est-à-dire hors action n°11).
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p052-t526 pages=52 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |

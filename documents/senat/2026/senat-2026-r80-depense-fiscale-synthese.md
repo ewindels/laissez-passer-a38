@@ -20,7 +20,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: 1 -->
 
 # Pratique des dépenses fiscales : où se situe la
 
@@ -35,7 +34,6 @@ Le rapporteur spécial a donc souhaité s’intéresser à la pratique des dépe
 #### OCTOBRE 2026
 
 <!-- p. 2 -->
-<!-- pied-page: 2 -->
 
 # Les principales recommandations
 
@@ -54,7 +52,6 @@ Le rapporteur spécial a donc souhaité s’intéresser à la pratique des dépe
 # 4. En s’inspirant de l’exemple irlandais, définir et mettre en œuvre un cadre effectif d’évaluation publique et indépendante des dépenses fiscales (Gouvernement).
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 ## I. La France a accompagné un mouvement général de recours
 
@@ -77,7 +74,6 @@ La comparaison reste toutefois intéressante et montre une appétence diverse po
 Ce qui est vrai pour la Suède, avec une centaine de dépenses fiscales, l’est d’autant plus pour la France, avec un nombre quatre fois supérieur : près de 20 ans après le rapport Migaud-Carrez, le rapporteur spécial estime qu’il est temps de passer en revue le stock de dépenses fiscales, pour ramener leur nombre à un niveau plus proche de celui observé dans les grands pays européens. Le maintien et la prorogation de chaque dispositif devraient être subordonnés à une évaluation publique et régulière de son efficacité, appréciée au regard de ses effets économiques, sociaux et environnementaux.
 
 <!-- p. 4 -->
-<!-- pied-page: 4 -->
 
 #### 2. En termes de coût, en revanche la pratique française apparaît plus mesurée, ce qui s’explique toutefois pour partie par une définition expansive de sa norme fiscale de référence
 
@@ -104,7 +100,6 @@ Les incitations fiscales présentent l’avantage de réduire le coût de la R&D
 Le recours aux incitations fiscales à la R&D s’est fortement développé : en 2025, 34 des 38 pays de l’OCDE en proposaient, contre seulement quelques pays au début des années 2000. Parmi les économies les plus proches de la France, le Royaume Uni soutient largement la recherche de ses entreprises par des dépenses fiscales, pour un coût total proche de 10 milliards d’euros en 2025. Quant à l’Allemagne, longtemps réticente, elle a à son tour instauré en 2020 un crédit d’impôt recherche, principalement destiné aux PME, dont le coût progresse, pour passer d‘un peu plus d’un milliard d’euros, initialement à 4 milliards d’euros désormais. Pour mémoire, le coût anticipé du CIR français est de 7,4 milliards d’euros dans le projet de loi de finances pour 2027. Dans le reste de l’Europe, les dispositifs sont d’ampleur moindre, de l’ordre du milliard d’euros.
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 ## II. La théorie économique et la pratique de nos pairs européens
 
@@ -133,7 +128,6 @@ Autre exemple à étudier, le service économique de Rome indique que pour le di
 [^1]: 1 Commission d'enquête sur l'utilisation des aides publiques aux grandes entreprises et à leurs sous-traitants, rapport adopté n° 808 (2024-2025) du 1er juillet 2025.
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 ## III. La définition des dépenses fiscales doit composer avec un
 
@@ -164,7 +158,6 @@ Dans ce contexte, le rapporteur spécial préconise de contenir le coût du CIR 
 En outre, les partenaires européens de la France ne se cantonnent pas aux dépenses fiscales pour soutenir leurs entreprises en général et leur R&D en particulier, y compris dans les pays très favorables à la pratique. Ainsi, au Royaume-Uni, l’ambition britannique de s’imposer comme « une superpuissance scientifique » ne se limite pas au seul maintien d’une dépense fiscale de poids, mais s’accompagne d’un effort de recherche généralisé et diversifié. De même, aux Pays-Bas, un rapport du « ministère des finances y conclut que les dépenses fiscales peuvent s’avérer moins efficaces, moins ciblées et moins contrôlées que les subventions directes, justifiant ainsi une rationalisation de ces dispositifs »
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 ## IV. Une gestion des dépenses fiscales encore perfectible
 
@@ -191,7 +184,6 @@ Source : www.rijksfinancien.nl/fiscale-regelingen
 [^1]: 1 Rapport général n° 128 (2023-2024), tome I, déposé le 21 novembre 2023.
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 #### .
 

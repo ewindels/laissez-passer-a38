@@ -345,10 +345,8 @@ Les projets peuvent être réalisés :
 
 - en maîtrise d’ouvrage publique (MOP), en substitution de plusieurs contrats de partenariat abandonnés en 2013 ; pour les sites bénéficiant d’une dotation non consomptible, le financement est assuré grâce à la souscription d’un emprunt auprès de la Banque européenne d’investissement et de la Caisse des dépôts et consignations.
 
-#### Tableau 1 : Répartition des crédits de paiement destinés à l’investissement ouverts en PLF 20224
-
 <!-- tableau id=p013-t591 pages=13 -->
-Tableau 1 : Répartition des crédits de paiement destinés à l’investissement ouverts en PLF 20224
+- **Titre** : Tableau 1 : Répartition des crédits de paiement destinés à l’investissement ouverts en PLF 20224
 
 | Mission › Défense Justice Plan de relance Sécurités Transformation et fonction publiques Culture Autres | CP ouverts en PLF Proportion des 2022 (Md€) investissements du BG › 13,35 75,8% 1,10 6,3% 0,80 4,6% 0,74 4,2% 0,35 2% 0,19 1,1% 1,09 6% |
 | --- | --- |
@@ -523,7 +521,7 @@ Les projets d’investissement à l’étude ne concernent pas tous les ministè
 #### Tableau 2 : Nombre de projets d’investissement par ministère
 
 <!-- tableau id=p020-t387 pages=20 -->
-(Inventaire 2021 du SGPI)
+- **Titre** : (Inventaire 2021 du SGPI)
 
 | Ministère pilote | Nombre de fiches de l’inventaire › 2014 | Nombre de fiches de l’inventaire › 2015 | Nombre de fiches de l’inventaire › 2016 | Nombre de fiches de l’inventaire › 2017 | Nombre de fiches de l’inventaire › 2018 | Nombre de fiches de l’inventaire › 2019 | Nombre de fiches de l’inventaire › 2020 | Nombre de fiches de l’inventaire › 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -564,7 +562,7 @@ L’interprétation des tableaux et graphiques qui suivent doit en effet intégr
 #### Tableau 3 : Nombre et coûts (en M€) des projets d’investissement par région et par domaine
 
 <!-- tableau id=p021-t277 pages=21 -->
-(Inventaire 2021 du SGPI)
+- **Titre** : (Inventaire 2021 du SGPI)
 
 |  | Coût total des projets (en M€) | Financement de l’Etat (en M€) | Nombre de projets | Aménagement | Autre immobilier | Culture | Energie | Hôpitaux | Immobilier ESR | Justice | Modernisation de l'Etat | Recherche | THD | transport |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -628,7 +626,7 @@ L’inventaire permet de repérer les évaluations disponibles en distinguant le
 #### Tableau 4 : Nombre de projets à l’étude bénéficiant d’une évaluation socio-économique
 
 <!-- tableau id=p024-t145 pages=24 -->
-(Inventaire 2021 du SGPI)
+- **Titre** : (Inventaire 2021 du SGPI)
 
 | Grand domaine | Evaluation socio-économique | Evaluation environnementale |
 | --- | --- | --- |
@@ -697,7 +695,7 @@ Les secteurs des transports (27 projets) et des hôpitaux (28) sont des sources 
 #### Tableau 5 : Répartition par domaine des contre-expertises réalisées 2013-2021
 
 <!-- tableau id=p028-t161 pages=28 -->
-(registre SGPI des contre-expertises)
+- **Titre** : (registre SGPI des contre-expertises)
 
 | Projets contre-expertisés | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2013-2020 | Montants (Mds €) | Dont financement Etat (Mds €) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -760,10 +758,8 @@ Le tableau 6 caractérise les projets dont l’évaluation socio-économique a d
 <!-- p. 31 -->
 <!-- entete-page: PLF 2022 Évaluation des grands projets d’investissements publics CONTRE-EXPERTISES DES ÉVALUATIONS DES PROJETS 31 -->
 
-#### Tableau 6 : Les contre-expertises organisées par le SGPI de juillet 2020 à juillet 2021
-
 <!-- tableau id=p031-t134 pages=31 -->
-Tableau 6 : Les contre-expertises organisées par le SGPI de juillet 2020 à juillet 2021
+- **Titre** : Tableau 6 : Les contre-expertises organisées par le SGPI de juillet 2020 à juillet 2021
 
 | Nom du projet | Domaine | Dossier adressé au SGPI par : | Région | Coût total (M€) | Financeme nt Etat (M€) | Date de l'avis du SGPI | Avis |
 | --- | --- | --- | --- | --- | --- | --- | --- |

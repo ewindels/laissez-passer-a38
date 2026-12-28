@@ -134,10 +134,8 @@ Le périmètre de la mission est extrêmement large, mais la direction des servi
 
 ## I - Les dépenses de l’exercice et la gestion des crédits
 
-#### Tableau de synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés (en M€)
-
 <!-- tableau id=p007-t254 pages=7 -->
-Tableau de synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés (en M€)
+- **Titre** : Tableau de synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés (en M€)
 
 |  |  | Programme 129 › AE | Programme 129 › CP | Programme 308 › AE | Programme 308 › CP | Programme 333 › AE | Programme 333 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -170,10 +168,8 @@ L’exercice 2012 ne fait ressortir aucune dérive de dépenses par rapport aux 
 
 Ce sont ainsi, sur l’ensemble de la mission, 73,19 % des crédits qui ont été consommés en AE et 95,37 % en CP. L’écart de la consommation en AE résulte, principalement, de l’ouverture en LFR du 29 décembre 2012 de 370 M€ destinés à la signature du protocole locatif entre l’Etat et la société immobilière SOVAFIM dans le cadre du projet de regroupement des services du Premier ministre dans le bâtiment de l’avenue de Ségur (ces AE ont été reportées en 2013 pour permettre la signature du protocole dès le mois de janvier de cette même année). S’il était fait abstraction de cette ouverture, l’exécution 2012 en AE serait de 94,96 %.
 
-#### Synthèse de l’exécution par titres, en AE et en CP
-
 <!-- tableau id=p008-t318 pages=8 -->
-Synthèse de l’exécution par titres, en AE et en CP
+- **Titre** : Synthèse de l’exécution par titres, en AE et en CP
 
 | En M€ |  | Exécution 2012 | Evolution 2011-2012 |  |
 | --- | --- | --- | --- | --- |
@@ -211,10 +207,8 @@ Quant à l’écart entre les crédits disponibles et la consommation pour le pr
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
 
-#### Evolution des crédits consommés en 2012 par rapport à 2011
-
 <!-- tableau id=p010-t192 pages=10 -->
-Evolution des crédits consommés en 2012 par rapport à 2011
+- **Titre** : Evolution des crédits consommés en 2012 par rapport à 2011
 
 | Exécution en M€ | + | Exécution AE 2011 | Exécution CP 2011 | Exécution AE 2012 | Exécution CP 2012 | Evolution AE | Evolution CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -289,10 +283,8 @@ Ces différents mouvements ne démontrent pas d’erreur de programmation ou de 
 
 ### A - La masse salariale et la gestion des emplois (titre 2)
 
-#### Tableau des emplois
-
 <!-- tableau id=p015-t252 pages=15 -->
-Tableau des emplois
+- **Titre** : Tableau des emplois
 
 |  |  | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- |
@@ -323,10 +315,8 @@ Pour l’ensemble de la mission, près de 292,27 M€ de crédits en titre 2 (CA
 
 Les deux tableaux ci-dessous font le point de la décomposition de l’évolution de la masse salariale pour chacun des programmes :
 
-#### Programme 129
-
 <!-- tableau id=p016-t348 pages=16 -->
-Programme 129
+- **Titre** : Programme 129
 
 |  |  |
 | --- | --- |
@@ -348,10 +338,8 @@ Les mesures catégorielles se sont élevées à 701 161 €, alors que l’envel
 <!-- p. 17 -->
 <!-- entete-page: MISSION DIRECTION DE L’ACTION DU GOUVERNEMENT 17 -->
 
-#### Programme 308
-
 <!-- tableau id=p017-t240 pages=17 -->
-Programme 308
+- **Titre** : Programme 308
 
 |  |  |
 | --- | --- |
@@ -377,10 +365,8 @@ L’évolution globale à la baisse (-2,40 %) des dépenses de fonctionnement su
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
-#### Comparaison LFI et exécution du budget
-
 <!-- tableau id=p018-t234 pages=18 -->
-Comparaison LFI et exécution du budget
+- **Titre** : Comparaison LFI et exécution du budget
 
 | En M€ | LFI 2011 | Exec. 2011 | LFI 2012 | Exec. 2012 | LFI 2013 |
 | --- | --- | --- | --- | --- | --- |
@@ -409,10 +395,8 @@ Il convient, en outre, de noter que des efforts ont été entrepris sur la ratio
 
 ### C - Les dépenses d’intervention (titre 6)
 
-#### Dépenses d’intervention
-
 <!-- tableau id=p019-t411 pages=19 -->
-Dépenses d’intervention
+- **Titre** : Dépenses d’intervention
 
 | Programme | Catégorie | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- |
@@ -423,7 +407,7 @@ Dépenses d’intervention
 <!-- /tableau -->
 
 <!-- tableau id=p019-t496 pages=19 -->
-Dépenses d’intervention par action
+- **Titre** : Dépenses d’intervention par action
 
 | Liste | Montant 2012 (en M€) |
 | --- | --- |
@@ -457,10 +441,8 @@ Les dépenses d’investissement sont assez peu importantes sur l’ensemble de 
 
 Pour l’année 2012, les dépenses d’investissement de la mission se sont élevées à 29,71 M€ en AE et à 36,37 M€ en CP, ce qui représente une part de 2,51 % des crédits consommés en AE et de 3,42 % des crédit consommés en CP.
 
-#### Tableau de la consommation des crédits AE/CP
-
 <!-- tableau id=p021-t300 pages=21 -->
-Tableau de la consommation des crédits AE/CP
+- **Titre** : Tableau de la consommation des crédits AE/CP
 
 |  |  | LFI 2012 › AE | LFI 2012 › CP | Réalisation › AE | Réalisation › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -480,10 +462,8 @@ Pour le programme 129, la principale raison de l’écart entre prévision et r�
 
 Le montant des AE affectées non engagées du programme 129 s’élève à 9,58 M€ et celui du programme 333 à 0,34 M€. Leur report a été demandé en 2013. Quant aux investissements financés par des crédits extérieurs au budget de l’Etat, ils ne concernent que le programme 129. L’Ordre de la Légion d’honneur a, ainsi, recueilli 0,5 M€ de mécènes et de donateurs pour rénover trois salons du Palais de la Légion d’honneur. Quant à l’Ordre de la libération, il a reçu 2 M€ pour des travaux de rénovation.
 
-#### Tableau des restes à payer sur investissements (autorisations d’engagement)
-
 <!-- tableau id=p022-t306 pages=22 -->
-Tableau des restes à payer sur investissements (autorisations d’engagement)
+- **Titre** : Tableau des restes à payer sur investissements (autorisations d’engagement)
 
 | En M€ | 2013 | 2014 | 2015 | 2016 | 2017 et au-delà | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -517,10 +497,8 @@ Cependant, l’exécution 2012 du financement des opérateurs démontre une bais
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-#### Tableau des subventions aux opérateurs
-
 <!-- tableau id=p024-t209 pages=24 -->
-Tableau des subventions aux opérateurs
+- **Titre** : Tableau des subventions aux opérateurs
 
 | Opérateurs | LFI 2010 | Exec. 2010 | LFI 2011 | Exec. 2011 | LFI 2012 | Exec. 2012 | LFI 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -604,10 +582,8 @@ Pour la budgétisation du programme 333, créé en 2011, l’absence de référe
 
 Pour l’exécution de l’ensemble de la mission, elle a, tant en 2011 qu’en 2012, respecté les plafonds arrêtés par le budget triennal, comme l’illustre le tableau ci-dessous, qui comprend les retraitements nécessaires pour neutraliser les changements de périmètre.
 
-#### Tableau de l’exécution du budget triennal
-
 <!-- tableau id=p029-t402 pages=29 -->
-Tableau de l’exécution du budget triennal
+- **Titre** : Tableau de l’exécution du budget triennal
 
 | En M€ | Autorisations d’engagement › 2011 | Autorisations d’engagement › 2012 | Crédits de paiement › 2011 | Crédits de paiement › 2012 |
 | --- | --- | --- | --- | --- |

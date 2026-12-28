@@ -34,10 +34,8 @@ errata: []
 
 ### Recettes fiscales de l’État
 
-###### Prévision et exécution des recettes fiscales nettes de l’État en 2018
-
 <!-- tableau id=p002-t242 pages=2 -->
-Prévision et exécution des recettes fiscales nettes de l’État en 2018
+- **Titre** : Prévision et exécution des recettes fiscales nettes de l’État en 2018
 
 | Md€ | Révisé 2017 (PLF 2018) | Exécution 2017 | LFI 2018 | LFR 2018 | Exécution 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -47,9 +45,9 @@ Prévision et exécution des recettes fiscales nettes de l’État en 2018
 | Taxe sur la valeur ajoutée nette | 150,5 | 152,4 | 154,6 | 157,0 | 156,7 |
 | Autres recettes fiscales | 28,2 | 23,4 | 20,1 | 23,7 | 24,6 |
 | Recettes fiscales nettes | 290,1 | 295,6 | 286,6 | 293,3 | 295,4 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 ###### Ventilation des recettes fiscales nettes, 2018 (pourcentage du total)
 
@@ -358,10 +356,8 @@ L’évolution spontanée fléchit en 2018 par rapport à 2017 pour l’IS, la T
 
 ###### Tableau n° 1 : Évolution spontanée des différents impôts (%)
 
-###### corrigée
-
 <!-- tableau id=p016-t257 pages=16 -->
-corrigée
+- **Titre** : corrigée
 
 |  | 2017 | 2018 | Écart 18/17 |
 | --- | --- | --- | --- |
@@ -371,11 +367,10 @@ corrigée
 | ›› TICPE | 0,7 % | 0,5 % | -0,2 % |
 | ›› Taxe sur la valeur ajoutée nette | 4,9 % | 3,6 % | -1,3 % |
 | › Autres recettes fiscales nettes | 10,1 % | 10,1 % | 0,0 % |
+
+- **Source** : ministère de l’économie et des finances, synthèse Cour des comptes. Les droits de mutation budgétairement comptabilisés en 2018 ont été rattachés à la gestion 2017.
+- **Note** : s’agissant de la TICPE brute totale, son évolution spontanée est négative en 2018. Celle de la part État demeure positive en raison des règles d’affectation entre les différentes personnes publiques affectataires de TICPE.
 <!-- /tableau -->
-
-Source : ministère de l’économie et des finances, synthèse Cour des comptes. Les droits de mutation budgétairement comptabilisés en 2018 ont été rattachés à la gestion 2017.
-
-NB : s’agissant de la TICPE brute totale, son évolution spontanée est négative en 2018. Celle de la part État demeure positive en raison des règles d’affectation entre les différentes personnes publiques affectataires de TICPE.
 
 ###### Graphique n° 4 : Évolution spontanée de l’IS, de la TVA et de l’IR
 
@@ -408,19 +403,17 @@ Source : documentation budgétaire jusqu’en 2017, ministère de l’économie 
 
 La croissance spontanée de la TVA est un peu moins forte qu’en 2017 à 3,6 % (au lieu de 4,9 % en 2017). Elle est toutefois relativement élevée par comparaison avec les années précédentes, soutenue par la croissance des emplois taxables (3,1 % en 2018 au lieu de 3,3 % en 2017), elle-même portée par la demande privée (consommation et investissement) dynamique. Une part de la croissance de la TVA demeure, comme en 2017, inexpliquée selon les modèles actuels utilisés par l’administration.
 
-###### Tableau n° 2 : Croissance spontanée de la TVA et croissance des emplois taxables (%) – estimations provisoires
-
 <!-- tableau id=p017-t305 pages=17 -->
-Tableau n° 2 : Croissance spontanée de la TVA et croissance des emplois taxables (%) – estimations provisoires
+- **Titre** : Tableau n° 2 : Croissance spontanée de la TVA et croissance des emplois taxables (%) – estimations provisoires
 
 | % | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- |
 | Croissance spontanée des recettes de TVA au sens de la comptabilité nationale | \+1,9 % | \+4,9 % | \+3,5 % |
 | › dont croissance des emplois taxables | \+1,8 % | \+3,3 % | \+3,1 % |
 | › dont « inexpliqué » par le modèle utilisé | \+0,1 % | \+1,6 % | \+0,5 % |
-<!-- /tableau -->
 
-Source : ministère de l’économie et des finances
+- **Source** : ministère de l’économie et des finances
+<!-- /tableau -->
 
 L’évolution spontanée des « autres recettes fiscales nettes » est forte +10,1 % soit 2,5 Md€ hors effet des droits de mutation non comptabilisés au titre de la gestion 2017. Elle résulte notamment du niveau plus élevé qu’en 2017 des retenues à la source sur les revenus de capitaux mobiliers (+0,5 Md€), des donations et successions10 (+0,5 Md€), et de remboursements et dégrèvements moins élevés qu’en 2017 (+0,6 Md€) en particulier en raison de moindres dépenses de contentieux (taxe sur les dividendes).
 
@@ -529,17 +522,15 @@ Source : documentation budgétaire, ministère de l’économie et des finances 
 
 L’impact des mesures résulte pour – 7,4 Md€ de mesures antérieures à la LFI 2018, pour - 9,6 Md€ de mesures nouvelles adoptées en LFI ou au cours de 2018 et pour +0,5 Md€ de mesures de périmètre et de transfert.
 
-###### Tableau n° 3 : Impact net des mesures sur les recettes fiscales en 2018 (Md€)
-
 <!-- tableau id=p020-t512 pages=20 -->
-Tableau n° 3 : Impact net des mesures sur les recettes fiscales en 2018 (Md€)
+- **Titre** : Tableau n° 3 : Impact net des mesures sur les recettes fiscales en 2018 (Md€)
 
 | Mesures antérieures à la LFI | Mesures nouvelles LFI et LFR | Mesures de périmètre et de transfert | Total des mesures |
 | --- | --- | --- | --- |
 | - 7,4 | - 9,6 | \+ 0,5 | -16,5 |
-<!-- /tableau -->
 
-Source : ministère de l’économie et des finances
+- **Source** : ministère de l’économie et des finances
+<!-- /tableau -->
 
 ##### 1.2.1 Les mesures antérieures s’établissent à -7,4 Md€
 
@@ -548,10 +539,8 @@ Les mesures antérieures ont diminué l’IS à hauteur de -5,6 Md€ principale
 <!-- p. 21 -->
 <!-- entete-page: RECETTES FISCALES DE L’ÉTAT 21 -->
 
-###### Tableau n° 4 : Principales mesures antérieures (Md€)
-
 <!-- tableau id=p021-t194 pages=21 -->
-Tableau n° 4 : Principales mesures antérieures (Md€)
+- **Titre** : Tableau n° 4 : Principales mesures antérieures (Md€)
 
 | Impôt | Mesure | Exécution |
 | --- | --- | --- |
@@ -562,9 +551,9 @@ Tableau n° 4 : Principales mesures antérieures (Md€)
 | IR | Universalisation du crédit d’impôt au titre de l’emploi d’un salarié à domicile | -1,0 |
 | › Effet net des autres mesures |  | -1,2 |
 | Total |  | -7,4 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 ##### 1.2.2 Les mesures nouvelles s’établissent à -9,6 Md€
 
@@ -585,10 +574,8 @@ Enfin, la première tranche de réduction de taxe d’habitation à hauteur de 3
 
 Les estimations du montant de recettes fiscales en exécution des mesures nouvelles restent encore provisoires et sont susceptibles d’être mises à jour.
 
-###### Tableau n° 5 : Principales mesures nouvelles (Md€)
-
 <!-- tableau id=p022-t352 pages=22 -->
-Tableau n° 5 : Principales mesures nouvelles (Md€)
+- **Titre** : Tableau n° 5 : Principales mesures nouvelles (Md€)
 
 | Md€ | Impôt | Mesure | Exécution |
 | --- | --- | --- | --- |
@@ -604,9 +591,9 @@ Tableau n° 5 : Principales mesures nouvelles (Md€)
 | ›› | IR | Mise en œuvre du prélèvement forfaitaire unique de droit commun | -1,6 |
 | ›› Effet net des autres mesures |  |  | 0,7 |
 | Total |  |  | -9,6 |
-<!-- /tableau -->
 
-Source : direction du budget, synthèse Cour des comptes
+- **Source** : direction du budget, synthèse Cour des comptes
+<!-- /tableau -->
 
 ##### 1.2.3 Les mesures de périmètre et de transfert ont une incidence légèrement positive (+0,5 Md€)
 
@@ -615,10 +602,8 @@ Les mesures de périmètre et de transfert ont un effet de +0,5 Md€, résultat
 <!-- p. 23 -->
 <!-- entete-page: RECETTES FISCALES DE L’ÉTAT 23 -->
 
-###### Tableau n° 6 : Mesures de périmètre et de transfert affectant le niveau des recettes fiscales en 2018 (Md€)
-
 <!-- tableau id=p023-t245 pages=23 -->
-Tableau n° 6 : Mesures de périmètre et de transfert affectant le niveau des recettes fiscales en 2018 (Md€)
+- **Titre** : Tableau n° 6 : Mesures de périmètre et de transfert affectant le niveau des recettes fiscales en 2018 (Md€)
 
 |  | Impôt |  | Loi |  | Mesure | Exécution |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -633,9 +618,9 @@ Tableau n° 6 : Mesures de périmètre et de transfert affectant le niveau des r
 | TVA |  | LFI 2018 |  | Ajustement du transfert de TVA aux administrations de Sécurité sociale |  | \+1,8 |
 | Autres RFN |  | LFI 2018 |  | Modifications de plafonds de taxes affectées |  | \+0,3 |
 | Total des mesures de transfert 2018 |  |  |  |  |  | \+1,5 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 *  *
 
@@ -648,10 +633,8 @@ En définitive, l’ensemble des mesures ont une incidence totale de - 16,5 Md�
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-###### Tableau n° 7 : principales mesures nouvelles et antérieures (estimation)
-
 <!-- tableau id=p024-t212 pages=24 -->
-Tableau n° 7 : principales mesures nouvelles et antérieures (estimation)
+- **Titre** : Tableau n° 7 : principales mesures nouvelles et antérieures (estimation)
 
 |  | Md€ › Suite du |  | Impôt |  | Mesure › Suppression des contributions exceptionnelles sur l'impôt sur les sociétés |  | Exécution | Exécution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -673,9 +656,9 @@ Tableau n° 7 : principales mesures nouvelles et antérieures (estimation)
 | › |  | IS |  | Diminution du taux d’IS |  | - 1,2 |  |  |
 | Effet net des autres mesures (dont périmètre/transfert) |  |  |  |  |  |  |  | - 0,9 |
 | Total |  |  |  |  |  | - 16,5 |  |  |
-<!-- /tableau -->
 
-Source : données direction du budget, synthèse Cour des comptes
+- **Source** : données direction du budget, synthèse Cour des comptes
+<!-- /tableau -->
 
 #### 1.3 Une répartition par impôt sensiblement différente de 2017
 
@@ -684,10 +667,8 @@ Par impôt, l’exécution 2018 est sensiblement différente de 2017 (détail en
 <!-- p. 25 -->
 <!-- entete-page: RECETTES FISCALES DE L’ÉTAT 25 -->
 
-###### Tableau n° 8 : Décomposition de l’évolution des recettes fiscales nettes de l’État (Md€)
-
 <!-- tableau id=p025-t233 pages=25 -->
-Tableau n° 8 : Décomposition de l’évolution des recettes fiscales nettes de l’État (Md€)
+- **Titre** : Tableau n° 8 : Décomposition de l’évolution des recettes fiscales nettes de l’État (Md€)
 
 |  | Montant 2017 | Évolution spontanée | Mesures antérieure s à la LFI | Mesures nouvelles LFI | Mesures périmètre transfert | Montant 2018 | Écart 18/17 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -697,9 +678,9 @@ Tableau n° 8 : Décomposition de l’évolution des recettes fiscales nettes de
 | › TICPE | 11,1 | 0,1 | 0,0 | 3,1 | -0,6 | 13,7 | \+2,6 |
 | › TVA | 152,4 | 5,5 | -0,0 | 1,3 | -2,4 | 156,7 | \+4,3 |
 | › Autres recettes fiscales | 23,4 | 5,3 | -0,4 | -7,2 | 3,6 | 24,6 | \+1,2 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 L’impôt sur le revenu est stable par rapport à 2017 à 73 Md€, résultat d’une évolution spontanée forte et des mesures d’allègement d’impôt les plus fortes de la décennie.
 
@@ -720,10 +701,8 @@ Les mesures nouvelles (-7,2 Md€), en particulier la transformation de l’ISF 
 
 Les encaissements du STDR s’élèvent, pour la part État, à 0,8 Md€.
 
-###### Tableau n° 9 : Encaissements du STDR depuis 2014, toutes administrations publiques (droits et pénalités, Md€)
-
 <!-- tableau id=p026-t477 pages=26 -->
-Tableau n° 9 :  Encaissements du STDR depuis 2014, toutes administrations publiques (droits et pénalités, Md€)
+- **Titre** : Tableau n° 9 :  Encaissements du STDR depuis 2014, toutes administrations publiques (droits et pénalités, Md€)
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | Total | en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -734,26 +713,24 @@ Tableau n° 9 :  Encaissements du STDR depuis 2014, toutes administrations publi
 | Amendes | 118 | 298 | 331 | 59 | 51 | 857 | 9% |
 | Divers (taxe sur les métaux précieux, TVA ...) |  | 0,2 | 0,2 | 3 | 8 | 11,4 | 0% |
 | Total | 1 914 | 2 654 | 2 476 | 1 315 | 938 | 9 297 | 100% |
-<!-- /tableau -->
 
-Source : Cour des comptes, direction du budget
+- **Source** : Cour des comptes, direction du budget
+<!-- /tableau -->
 
 Le mécanisme de plafonnement et d’écrêtement des taxes affectées apporterait une recette à l’État de 0,9 Md€ en 2018 (prévision PLF 2019) et de 0,7 Md€ en 2017.
 
 <!-- p. 27 -->
 <!-- entete-page: RECETTES FISCALES DE L’ÉTAT 27 -->
 
-###### Tableau n° 10 : Reversements au budget général (M€)
-
 <!-- tableau id=p027-t221 pages=27 -->
-Tableau n° 10 : Reversements au budget général (M€)
+- **Titre** : Tableau n° 10 : Reversements au budget général (M€)
 
 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 136 | 218 | 296 | 630 | 728 | 719 | 933 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 * *
 
@@ -838,10 +815,8 @@ L’écart entre prévision de la LFI et exécution des recettes fiscales peut �
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-###### Tableau n° 11 : Décomposition de l’évolution des recettes fiscales en 2018, en prévision et en exécution (Md€)
-
 <!-- tableau id=p030-t206 pages=30 -->
-Tableau n° 11 : Décomposition de l’évolution des recettes fiscales en 2018, en prévision et en exécution (Md€)
+- **Titre** : Tableau n° 11 : Décomposition de l’évolution des recettes fiscales en 2018, en prévision et en exécution (Md€)
 
 |  | 2017 | Effet de l'évolution spontanée | Mesures antérieures | Mesures nouvelles | Mesures de périmètre et de transfert | 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -856,10 +831,8 @@ Tableau n° 11 : Décomposition de l’évolution des recettes fiscales en 2018,
 
 En exécution, les recettes fiscales en 2017 se sont élevées à 295,6 Md€, en hausse de 4,3 Md€ par rapport à la prévision de la LFR pour 2017 qui avait servi de base à la construction de la prévision des recettes fiscales en 2018.
 
-###### Tableau n° 12 : Évaluation révisée en LFR et exécution pour 2017 (Md€)
-
 <!-- tableau id=p030-t488 pages=30 -->
-Tableau n° 12 : Évaluation révisée en LFR et exécution pour 2017 (Md€)
+- **Titre** : Tableau n° 12 : Évaluation révisée en LFR et exécution pour 2017 (Md€)
 
 |  | Évaluation de LFR pour 2017 | Exécution 2017 | Écart |
 | --- | --- | --- | --- |
@@ -869,9 +842,9 @@ Tableau n° 12 : Évaluation révisée en LFR et exécution pour 2017 (Md€)
 | TICPE | 10,9 | 11,1 | \+0,2 |
 | Taxe sur la valeur ajoutée nette | 151,4 | 152,4 | \+1,0 |
 | Autres recettes fiscales nettes | 23,3 | 23,4 | 0,0 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 <!-- p. 31 -->
 <!-- entete-page: RECETTES FISCALES DE L’ÉTAT 31 -->
@@ -880,10 +853,8 @@ Source : direction du budget
 
 L’évolution spontanée s’établit finalement au-dessus de la prévision de LFI à 5,5 % soit 4,5 % corrigée du rattachement des droits de mutation 2017 au lieu d’une prévision initiale de 4,0 % en LFI (sur la base des évaluations de LFR pour 2017).
 
-###### Tableau n° 13 : Révisions des hypothèses de croissance du PIB et d’évolution spontanée des recettes fiscales en 2018
-
 <!-- tableau id=p031-t326 pages=31 -->
-Tableau n° 13 : Révisions des hypothèses de croissance du PIB et d’évolution spontanée des recettes fiscales en 2018
+- **Titre** : Tableau n° 13 : Révisions des hypothèses de croissance du PIB et d’évolution spontanée des recettes fiscales en 2018
 
 |  | PIB en valeur (1) | PIB en volume | Évolution spontanée (2) | Élasticité (2)/(1) |
 | --- | --- | --- | --- | --- |
@@ -896,9 +867,9 @@ Tableau n° 13 : Révisions des hypothèses de croissance du PIB et d’évoluti
 | Exécution |  |  |  |  |
 | Corrigés des droits de mutation 2017 |  |  | 5,5 % | 2,2 |
 | + | 2,5 % | 1,6 % | 4,5 % | 1,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes (données : PLF 2018, programme de stabilité d’avril 2018, ministère de l’économie et des finances pour LFR et exécution), données PIB Insee mars 2019
+- **Source** : Cour des comptes (données : PLF 2018, programme de stabilité d’avril 2018, ministère de l’économie et des finances pour LFR et exécution), données PIB Insee mars 2019
+<!-- /tableau -->
 
 Le rattachement artificiel des droits de mutation 2017 à la gestion 2018 augmente l’évolution spontanée de 2,8 Md€ en diminuant la base 2017 et en augmentant les recettes 2018. Cette dernière est supérieure à la prévision initiale de 4,7 Md€. Corrigée de cet effet, l’évolution spontanée s’établit 1,9 Md€ au-dessus de la prévision initiale.
 
@@ -907,10 +878,8 @@ Cet écart résulte de l’évolution spontanée plus favorable que prévu de la
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-###### Tableau n° 14 : Évolution spontanée par impôt des recettes fiscales nettes (%)
-
 <!-- tableau id=p032-t206 pages=32 -->
-Tableau n° 14 : Évolution spontanée par impôt des recettes fiscales nettes (%)
+- **Titre** : Tableau n° 14 : Évolution spontanée par impôt des recettes fiscales nettes (%)
 
 |  | Prévision LFI 2018 | Exécution 2018 | Écart |
 | --- | --- | --- | --- |
@@ -920,9 +889,9 @@ Tableau n° 14 : Évolution spontanée par impôt des recettes fiscales nettes (
 | ›› TICPE (part État) | 2,5 % | 0,5 % | -2,0 % |
 | ›› Taxe sur la valeur ajoutée nette | 2,9 % | 3,6 % | \+0,7% |
 | › Autres recettes fiscales nettes | 4,3 % | 10,1 % | \+5,8 % |
-<!-- /tableau -->
 
-Source : documentation budgétaire, ministère de l’économie et des finances, synthèse Cour des comptes – l’évolution spontanée est corrigée de l’erreur d’imputation des droits de mutation de 2017
+- **Source** : documentation budgétaire, ministère de l’économie et des finances, synthèse Cour des comptes – l’évolution spontanée est corrigée de l’erreur d’imputation des droits de mutation de 2017
+<!-- /tableau -->
 
 L’évolution spontanée de la TVA est un peu plus forte qu’anticipé (+1,1 Md€). Elle était attendue en LFI à 2,9 %, au même niveau que la croissance des emplois taxables. En exécution, la croissance des emplois taxables s’établit à 3,1 % et l’évolution spontanée à 3,6 %. Il subsiste, comme au cours des exercices précédents, une part d’inexpliqué dans l’évolution de la TVA. Cette analyse est provisoire et sera révisée lorsque la croissance du PIB 2018 et ses composantes sera connue.
 
@@ -987,10 +956,8 @@ En définitive, l’élasticité des recettes à la croissance est supérieure a
 
 -la croissance du PIB est légèrement plus faible (1,6 % au lieu de 1,7 %)16.
 
-###### Tableau n° 15 : Croissance du PIB en valeur et élasticité des recettes fiscales, en prévision et en exécution, de 2013 à 2018 (estimations provisoires)
-
 <!-- tableau id=p035-t257 pages=35 -->
-Tableau n° 15 : Croissance du PIB en valeur et élasticité des recettes fiscales, en prévision et en exécution, de 2013 à 2018 (estimations provisoires)
+- **Titre** : Tableau n° 15 : Croissance du PIB en valeur et élasticité des recettes fiscales, en prévision et en exécution, de 2013 à 2018 (estimations provisoires)
 
 |  | PLF › PIB en valeur | PLF › Élasticité | Exécution (PLF n+2) › PIB en valeur | Exécution (PLF n+2) › Élasticité |
 | --- | --- | --- | --- | --- |
@@ -1000,9 +967,9 @@ Tableau n° 15 : Croissance du PIB en valeur et élasticité des recettes fiscal
 | 2016 | 2,5 % | 1,3 | 1,6 % | 1,1 |
 | 2017 | 2,4 % | 1,4 | 2,8 % | 1,9 |
 | 2018 | 2,9 % | 1,2 | 2,5 % | 1,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes (données : projets de lois de finances n+2 pour les années 2013-2017 ; ministère de l’économie et des finances et Insee pour 2018 en exécution). L’exécution 2018 est corrigée du rattachement des droits de mutation 2017 à l’exercice.
+- **Source** : Cour des comptes (données : projets de lois de finances n+2 pour les années 2013-2017 ; ministère de l’économie et des finances et Insee pour 2018 en exécution). L’exécution 2018 est corrigée du rattachement des droits de mutation 2017 à l’exercice.
+<!-- /tableau -->
 
 #### 2.3 Un impact des mesures cumulées un peu plus élevé que prévu
 
@@ -1019,17 +986,15 @@ Les mesures nouvelles sont plus coûteuses que prévu (-0,8 Md€), principaleme
 
 L’IFI s’établit à 1,9 Md€ au lieu de de 1,8 Md€ prévu initialement en LFI. En LFR, l’IFI a été légèrement sous-estimé.
 
-###### Tableau n° 16 : Prévision et exécution de l’IFI (M€)
-
 <!-- tableau id=p036-t262 pages=36 -->
-Tableau n° 16 : Prévision et exécution de l’IFI (M€)
+- **Titre** : Tableau n° 16 : Prévision et exécution de l’IFI (M€)
 
 | M€ | LFI 2018 | Révisé 2018 (PLF 2019) | LFR | Exécution |
 | --- | --- | --- | --- | --- |
 | Total | 1819 | 1767 | 1667 | 1900 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Les mesures de périmètre et de transfert ont une incidence à la hausse sur les recettes un peu supérieure aux prévisions (+0,2 Md€)
 
@@ -1050,10 +1015,8 @@ L’écart entre l’exécution et la prévision de LFR résulte :
 <!-- p. 37 -->
 <!-- entete-page: RECETTES FISCALES DE L’ÉTAT 37 -->
 
-###### Tableau n° 17 : Prévision et exécution des recettes fiscales en 2018 (Md€)
-
 <!-- tableau id=p037-t206 pages=37 -->
-Tableau n° 17 : Prévision et exécution des recettes fiscales en 2018 (Md€)
+- **Titre** : Tableau n° 17 : Prévision et exécution des recettes fiscales en 2018 (Md€)
 
 |  | Exécution 2017 | LFI 2018 | LFR | Exécution 2018 | Écart Exécution / LFI | Écart Exécution / LFR |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1064,9 +1027,9 @@ Tableau n° 17 : Prévision et exécution des recettes fiscales en 2018 (Md€)
 | produits énergétiques | 11,1 | 13,6 | 13,9 | 13,7 | \+0,1 |  |
 | › Taxe sur la valeur ajoutée nette | 152,4 | 154,6 | 157,0 | 156,7 | \+2,2 | -0,3 |
 | › Autres recettes fiscales nettes | 23,4 | 20,1 | 23,7 | 24,6 | \+4,5 | \+0,9 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
+- **Source** : direction du budget – Cour des comptes
+<!-- /tableau -->
 
 ###### * *
 
@@ -1161,31 +1124,27 @@ Modifier la présentation du tableau d’équilibre des ressources et des dépen
 
 ##### Annexe n° 1 : Impôt sur le revenu
 
-###### Tableau n° 18 : Prévision et exécution de l’impôt sur le revenu en 2017 (Md€)
-
 <!-- tableau id=p043-t234 pages=43 -->
-Tableau n° 18 : Prévision et exécution de l’impôt sur le revenu en 2017 (Md€)
+- **Titre** : Tableau n° 18 : Prévision et exécution de l’impôt sur le revenu en 2017 (Md€)
 
 | Exécution 2017 | Prévision LFI 2018 |  | Évaluation LFR 2018 |  | Exécution 2018 |  | Écart à la en % LFI |  |  | Écart en % 2018/2017 |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 73,0 |  | 72,6 |  | 73,1 |  | 73,0 |  | 0,5 | \+0,6 % |  | 0,0 | 0 % |
+
+- **Source** : direction du budget – Cour des comptes
 <!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
-
-###### Tableau n° 19 : Décomposition de l’évolution de l’impôt sur le revenu en 2018, en prévision et en exécution (Md€)
-
 <!-- tableau id=p043-t337 pages=43 -->
-Tableau n° 19 : Décomposition de l’évolution de l’impôt sur le revenu en 2018, en prévision et en exécution (Md€)
+- **Titre** : Tableau n° 19 : Décomposition de l’évolution de l’impôt sur le revenu en 2018, en prévision et en exécution (Md€)
 
 |  | Exécution 2017 | Évolution spontanée | Mesures antérieures | Mesures nouvelles | Mesures de périmètre et de transfert | Exécution 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2018 | 72,6* | 2,9* | -1,4 | -1,5 | 0 | 72,6 |
 | Exécution | 73,0 | 3,2 | -1,4 | -1,8 | 0 | 73,0 |
 | Écart | \+0,5 | \+0,3 | 0 | -0,3 | 0 | \+0,5 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes *LFR2 2017
+- **Source** : direction du budget – Cour des comptes *LFR2 2017
+<!-- /tableau -->
 
 Par rapport à la prévision initiale 2018, l’exécution est légèrement supérieure, à hauteur de 0,5 Md€.
 
@@ -1208,10 +1167,8 @@ En LFR, la prévision d’IR a été relevée de 0,5 Md€, à 73,1 Md€.
 
 L’exécution est supérieure de 0,5 Md€ à la prévision initiale et conforme à la prévision de LFR.
 
-###### Tableau n° 20 : Récapitulatif des mesures – IR (M€)
-
 <!-- tableau id=p044-t349 pages=44 -->
-Tableau n° 20 : Récapitulatif des mesures – IR (M€)
+- **Titre** : Tableau n° 20 : Récapitulatif des mesures – IR (M€)
 
 | Loi | Mesure | LFI 2018 | Montant exécuté |
 | --- | --- | --- | --- |
@@ -1227,9 +1184,9 @@ Tableau n° 20 : Récapitulatif des mesures – IR (M€)
 | LFR 2015 | Alignement des conditions d'application de l'avantage fiscal "Madelin" sur celles de la réduction d'impôt ISF PME | -149 | -149 |
 |  | Autres | 90 | 90 |
 |  | Total des mesures antérieures | -1 427 | -1 415 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 <!-- p. 45 -->
 <!-- entete-page: RECETTES FISCALES DE L’ÉTAT 45 -->
@@ -1328,22 +1285,18 @@ Source : documentation budgétaire ; direction du budget pour 2018 ; prévision 
 
 ##### Annexe n° 2 : Impôt sur les sociétés
 
-###### Tableau n° 21 : Prévision et exécution de l’impôt sur les sociétés en 2018 (Md€)
-
 <!-- tableau id=p047-t232 pages=47 -->
-Tableau n° 21 : Prévision et exécution de l’impôt sur les sociétés en 2018 (Md€)
+- **Titre** : Tableau n° 21 : Prévision et exécution de l’impôt sur les sociétés en 2018 (Md€)
 
 | Exécution 2017 | LFI 2018 | Évaluation LFR 2018 | Exécution 2018 | Écart à la LFI | en % | Écart à la LFR | en % | Écart 2018/2017 | en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 35,7 | 25,9 | 25,7 | 27,4 | \+1,5 | \+6 % | 1,7 | \+7 % | -8,3 | -23 % |
+
+- **Source** : direction du budget – Cour des comptes
 <!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
-
-###### Tableau n° 22 : Décomposition de l’évolution de l’impôt sur les sociétés en 2018, en prévision et en exécution (Md€)
-
 <!-- tableau id=p047-t323 pages=47 -->
-Tableau n° 22 : Décomposition de l’évolution de l’impôt sur les sociétés en 2018, en prévision et en exécution (Md€)
+- **Titre** : Tableau n° 22 : Décomposition de l’évolution de l’impôt sur les sociétés en 2018, en prévision et en exécution (Md€)
 
 |  | Montant 2017 | Évolution spontanée | Mesures antérieures à la LFI | Mesures nouvelles LFI, LFR | Mesures de périmètre et de transfert | Montant 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1434,10 +1387,8 @@ Les mesures nouvelles diminuent les recettes d’IS de -5,0 Md€ dont l’essen
 
 Source : documentation budgétaire, ministère de l’économie et des finances pour 2018 – synthèse Cour des comptes
 
-###### Graphique n° 16 : Récapitulatif des mesures IS (M€)
-
 <!-- tableau id=p049-t379 pages=49 -->
-Graphique n° 16 : Récapitulatif des mesures IS (M€)
+- **Titre** : Graphique n° 16 : Récapitulatif des mesures IS (M€)
 
 | Loi | Mesure | LFI 2018 | Montant exécuté |
 | --- | --- | --- | --- |
@@ -1452,9 +1403,9 @@ Graphique n° 16 : Récapitulatif des mesures IS (M€)
 | LFR 3 2012 | CICE - effet net | -2 052 | -1 962 |
 |  | Autres | -393 | -257 |
 |  | Total des mesures antérieures | -5 916 | -5 614 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
@@ -1493,19 +1444,17 @@ Sources : documentation budgétaire ; direction du budget pour 2018 ; synthèse 
 
 Le coût budgétaire annuel du CICE a atteint un pic en 2018, selon les prévisions du ministère de l’économie et des finances. Il devrait décroître à partir de 2019 du fait d’une part du retour au taux de 6 % en 2018 et d’autre part de l’épuisement progressif des créances imputables, le dispositif ayant été transformé en allègements pérenne de cotisations sociales patronales à compter du 1er janvier 2019.
 
-###### Tableau n° 23 : Chronique du coût budgétaire prévisionnel du CICE (prévisions du PLF 2019)
-
 <!-- tableau id=p050-t561 pages=50 -->
-Tableau n° 23 : Chronique du coût budgétaire prévisionnel du CICE (prévisions du PLF 2019)
+- **Titre** : Tableau n° 23 : Chronique du coût budgétaire prévisionnel du CICE (prévisions du PLF 2019)
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | CICE budgétaire | -12,5 | -12,8 | -15,7 | -20,1 | -19,6 | -9,9 | -8,6 |
 | Dont IS | -11,7 | -11,9 | -14,8 | -19,1 | -18,8 | -9,9 | -8,6 |
 | Dont IR | -0,8 | -0,9 | -0,9 | -1,0 | -0,9 | 0,0 | 0,0 |
-<!-- /tableau -->
 
-Source : direction du budget, PLF pour 2019 NB : les données sont prévisionnelles à partir de 2018 (prévisions fournies dans le cadre du PLF 2019), le coût budgétaire net du CICE en 2018 n’étant pas encore connu du fait de la non-observation des montants d’imputation.
+- **Source** : direction du budget, PLF pour 2019 NB : les données sont prévisionnelles à partir de 2018 (prévisions fournies dans le cadre du PLF 2019), le coût budgétaire net du CICE en 2018 n’étant pas encore connu du fait de la non-observation des montants d’imputation.
+<!-- /tableau -->
 
 <!-- p. 51 -->
 <!-- entete-page: RECETTES FISCALES DE L’ÉTAT 51 -->
@@ -1529,31 +1478,27 @@ S’agissant des modalités de versement, l’impôt est payé selon un système
 
 ##### Annexe n° 3 : TICPE
 
-###### Tableau n° 24 : Prévision et exécution de la TICPE en 2018 – part État (Md€)
-
 <!-- tableau id=p052-t235 pages=52 -->
-Tableau n° 24 : Prévision et exécution de la TICPE en 2018 – part État (Md€)
+- **Titre** : Tableau n° 24 : Prévision et exécution de la TICPE en 2018 – part État (Md€)
 
 | Exécution 2017 | LFI 2018 | LFR 2018 | Exécution | Écart exécution / LFI | Écart exécution / LFR | Écart 2018 / 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 11,1 | 13,6 | 13,9 | 13,7 | \+0,1 | -0,2 | \+2,6 |
+
+- **Source** : direction du budget – Cour des comptes
 <!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
-
-###### Tableau n° 25 : Décomposition de l’évolution de la TICPE en 2018, en prévision et en exécution (Md€)
-
 <!-- tableau id=p052-t344 pages=52 -->
-Tableau n° 25 : Décomposition de l’évolution de la TICPE en 2018, en prévision et en exécution (Md€)
+- **Titre** : Tableau n° 25 : Décomposition de l’évolution de la TICPE en 2018, en prévision et en exécution (Md€)
 
 |  | Montant 2017 | Évolution spontanée | Mesures antérieures à la LFI | Mesures nouvelles LFI, LFR | Mesures de périmètre et de transfert | Montant 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI | 10,9* | 0,3* | 0 | 3,0 | -0,6 | 13,6 |
 | Exécution | 11,1 | 0,1 | 0 | 3,1 | -0,6 | 13,7 |
 | Écart | \+0,2 | -0,2 | 0 | \+0,1 | 0 | \+0,1 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes * LFR2 pour 2017
+- **Source** : direction du budget – Cour des comptes * LFR2 pour 2017
+<!-- /tableau -->
 
 Par rapport à la prévision initiale pour 2018, l’exécution est légèrement supérieure (+0,1 Md€) et légèrement inférieure à la prévision de LFR s’agissant de la part État.
 
@@ -1609,31 +1554,27 @@ Sources : documentation budgétaire ; direction du budget pour 2018 ; prévision
 
 ##### Annexe n° 4 : TVA
 
-###### Tableau n° 26 : Prévision et exécution de la TVA en 2018 (Md€)
-
 <!-- tableau id=p054-t222 pages=54 -->
-Tableau n° 26 : Prévision et exécution de la TVA en 2018 (Md€)
+- **Titre** : Tableau n° 26 : Prévision et exécution de la TVA en 2018 (Md€)
 
 | Exécution 2017 | LFI 2018 | Évaluation LFR 2018 | Exécution 2018 | Écart exécution / LFI |  | en % | Écart exécution / LFR |  | en % | Écart 2018 / 2017 |  | en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 152,4 | 154,6 | 157,0 | 156,7 |  | \+2,2 | \+ 1,4 % |  | -0,3 | - 0,2 % |  | \+ 4,3 | \+ 2,8 % |
+
+- **Source** : direction du budget – Cour des comptes
 <!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
-
-###### Tableau n° 27 : Décomposition de l’évolution de la TVA en 2018, en prévision et en exécution (Md€)
-
 <!-- tableau id=p054-t331 pages=54 -->
-Tableau n° 27 : Décomposition de l’évolution de la TVA en 2018, en prévision et en exécution (Md€)
+- **Titre** : Tableau n° 27 : Décomposition de l’évolution de la TVA en 2018, en prévision et en exécution (Md€)
 
 |  | Montant 2017 | Évolution spontanée | Mesures antérieures à la LFI | Mesures nouvelles LFI, LFR | Mesures de périmètre et de transfert | Montant 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2018 | 151,4* | 4,4* | 0 | 1,2 | -2,4 | 154,6 |
 | Exécution | 152,4 | 5,5 | 0 | 1,3 | -2,4 | 156,7 |
 | Écart | \+1,0 | \+1,1 | 0 | \+0,1 | 0 | \+2,2 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes * montant LFR2 pour 2017
+- **Source** : direction du budget – Cour des comptes * montant LFR2 pour 2017
+<!-- /tableau -->
 
 Par rapport à la prévision pour 2018, l’exécution est plus favorable, du fait d’une base 2017 plus favorable que prévu en LFR2 pour 2017 (+1,0 Md€) et d’une évolution spontanée également plus dynamique que prévu (+ 1,1 Md€). Ainsi, l’évolution spontanée est forte (+ 5,5 Md€ au lieu de 4,4 Md€ estimé initialement) portée par une croissance des emplois taxables un peu plus élevée que prévu (3,1 % au lieu de 2,9 %). Il subsiste ainsi, comme au cours des exercices précédents une part d’inexpliqué dans l’évolution de la TVA. Cette analyse est toutefois provisoire et sera révisée lorsque la croissance du PIB 2018 et ses composantes sera connue.
 
@@ -1664,19 +1605,17 @@ L’évolution spontanée des recettes de TVA connaît un certain ralentissement
 
 Source : documentation budgétaire ; synthèse Cour des comptes
 
-###### Tableau n° 28 : Croissance spontanée de la TVA et croissance des emplois taxables (%) – estimations provisoires
-
 <!-- tableau id=p055-t531 pages=55 -->
-Tableau n° 28 : Croissance spontanée de la TVA et croissance des emplois taxables (%) – estimations provisoires
+- **Titre** : Tableau n° 28 : Croissance spontanée de la TVA et croissance des emplois taxables (%) – estimations provisoires
 
 | Loi | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- |
 | Croissance spontanée des recettes de TVA au sens de la comptabilité nationale | \+1,9 % | \+4,9 % | \+3,5 % |
 | › dont croissance des emplois taxables | \+1,8 % | \+3,3 % | \+3,1 % |
 | › dont « inexpliqué » par le modèle utilisé | \+0,1 % | \+1,6 % | \+0,5 % |
-<!-- /tableau -->
 
-Source : ministère de l’économie et des finances
+- **Source** : ministère de l’économie et des finances
+<!-- /tableau -->
 
 L’impact élevé des mesures de transfert pour 2018 (- 2,4 Md€ de recettes) est la conséquence du transfert d’une fraction TVA aux régions, en remplacement de la dotation globale de fonctionnement, qui grève les recettes de TVA de l’État à hauteur de 4,2 Md€ ; ce transfert est toutefois en partie compensé par l’ajustement du transfert de TVA au profit des organismes de sécurité sociale (+ 1,7 Md€).
 
@@ -1685,10 +1624,8 @@ L’impact élevé des mesures de transfert pour 2018 (- 2,4 Md€ de recettes) 
 
 Les mesures nouvelles ont un impact favorable (+ 1,3 Md€). Il s’agit essentiellement du relèvement du taux de TVA applicable à certaines opérations dans le secteur du logement et de la construction et de l’impact sur la TVA de la hausse de la composante carbone en TICPE, prévue par la loi de transition énergétique et en loi de finances pour 2018).
 
-###### Tableau n° 29 : Récapitulatif des mesures – TVA (M€)
-
 <!-- tableau id=p056-t298 pages=56 -->
-Tableau n° 29 : Récapitulatif des mesures – TVA (M€)
+- **Titre** : Tableau n° 29 : Récapitulatif des mesures – TVA (M€)
 
 | Loi | Mesure | LFI 2018 | Montant exécuté |
 | --- | --- | --- | --- |
@@ -1703,9 +1640,9 @@ Tableau n° 29 : Récapitulatif des mesures – TVA (M€)
 | LFI 2015 | Application du taux réduit de 5,5% de la TVA aux opérations d’accession sociale à la propriété réalisées dans les quartiers prioritaires de la politique de la ville | -37 | -37 |
 | LFR 2015 | Impact de la hausse de la composante carbone en TICPE | 29 | 29 |
 |  | Total des mesures antérieures | - 12 | - 12 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 <!-- p. 57 -->
 <!-- entete-page: RECETTES FISCALES DE L’ÉTAT 57 -->
@@ -1729,31 +1666,27 @@ Sources : documentation budgétaire ; direction du budget pour 2018 ; prévision
 
 ##### Annexe n° 5 : Les autres recettes fiscales
 
-###### Tableau n° 30 : Prévision et exécution des autres recettes fiscales en 2018 (Md€)
-
 <!-- tableau id=p058-t235 pages=58 -->
-Tableau n° 30 : Prévision et exécution des autres recettes fiscales en 2018 (Md€)
+- **Titre** : Tableau n° 30 : Prévision et exécution des autres recettes fiscales en 2018 (Md€)
 
 | Exécution 2017 | LFI 2018 | LFR 2018 | Exécution | Écart exécution / LFI | Écart exécution / LFR | Écart 2018 / 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 23,4 | 20,1 | 23,7 | 24,6 | \+4,5 | \+0,9 | \+1,2 |
+
+- **Source** : direction du budget – Cour des comptes
 <!-- /tableau -->
 
-Source : direction du budget – Cour des comptes
-
-###### Tableau n° 31 : Décomposition de l’évolution des autres recettes fiscales en 2018, en prévision et en exécution (Md€)
-
 <!-- tableau id=p058-t344 pages=58 -->
-Tableau n° 31 : Décomposition de l’évolution des autres recettes fiscales en 2018, en prévision et en exécution (Md€)
+- **Titre** : Tableau n° 31 : Décomposition de l’évolution des autres recettes fiscales en 2018, en prévision et en exécution (Md€)
 
 |  | Montant 2017 | Évolution spontanée | Mesures antérieures à la LFI | Mesures nouvelles LFI, LFR | Mesures de périmètre et de transfert | Montant 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
 | LFI 2018 | 23,4* | 1,0 | -0,4 | -7,2 | \+3,4 | 20,1 |
 | Exécution | 23,4 | 5,3 | -0,4 | -7,2 | \+3,6 | 24,6 |
 | Écart | 0 | \+4,3 | 0 | 0 | \+0,2 | \+4,5 |
-<!-- /tableau -->
 
-Source : direction du budget – Cour des comptes * LFR2 2017
+- **Source** : direction du budget – Cour des comptes * LFR2 2017
+<!-- /tableau -->
 
 Les autres recettes fiscales nettes regroupent un grand nombre de prélèvements et les remboursements et dégrèvements d’impôts locaux y sont affectés comptablement, présentation conventionnelle choisie par l’administration et contestée par la Cour qui estime que les R&D d’impôts locaux ne doivent pas être imputés en moindre recettes fiscales mais en dépenses de l’État.
 
@@ -1766,10 +1699,8 @@ L’exécution est supérieure à la prévision concernant l’ensemble des gran
 <!-- p. 59 -->
 <!-- entete-page: RECETTES FISCALES DE L’ÉTAT 59 -->
 
-###### Tableau n° 32 : Prévision et exécution des autres recettes fiscales nettes 2018 – grandes masses (Md€)
-
 <!-- tableau id=p059-t245 pages=59 -->
-Tableau n° 32 : Prévision et exécution des autres recettes fiscales nettes 2018 – grandes masses (Md€)
+- **Titre** : Tableau n° 32 : Prévision et exécution des autres recettes fiscales nettes 2018 – grandes masses (Md€)
 
 | Autres recettes fiscales | LFI 2018 | Exécution 2018 | Écart exécution / LFI 2018 |
 | --- | --- | --- | --- |
@@ -1782,9 +1713,9 @@ Tableau n° 32 : Prévision et exécution des autres recettes fiscales nettes 20
 | Remboursement et dégrèvements d'impôts locaux | -15,2 | -15,7 | -0,5 |
 | R&D | -28,1 | -28,0 | 0,2 |
 | AUTRES RECETTES FISCALES NETTES | 20,1 | 24,6 | 4,5 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 -Les donations et successions sont exécutées à un niveau supérieur de 3,3 Md€ à la prévision (« enregistrements, timbres, autres contributions et taxes indirectes ») expliqué en partie par le rattrapage des droits de mutation. Les successions et donations demeurent à un niveau élevé par rapport aux années précédentes, ce qui s’explique par le vieillissement des classes nombreuses nées après-guerre et le dynamisme du prix des actifs immobiliers et des actions depuis 2016.
 
@@ -1835,10 +1766,8 @@ Par rapport à 2017, l’exécution s’établit en hausse de 1,2 Md€. En effe
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
 
-###### Tableau n° 33 : Mesures nouvelles et antérieures – autres recettes fiscales (Md€)
-
 <!-- tableau id=p062-t206 pages=62 -->
-Tableau n° 33 : Mesures nouvelles et antérieures – autres recettes fiscales (Md€)
+- **Titre** : Tableau n° 33 : Mesures nouvelles et antérieures – autres recettes fiscales (Md€)
 
 | Loi | Mesure | LFI 2018 | Montant exécuté |
 | --- | --- | --- | --- |
@@ -1853,14 +1782,12 @@ Tableau n° 33 : Mesures nouvelles et antérieures – autres recettes fiscales 
 | LFR 2 2014 | Suppression progressive de la taxe sur les risques systémiques (1499) | -149 | -149 |
 |  | Autres | -30 | -30 |
 |  | Total des mesures antérieures | - 414 | - 405 |
+
+- **Source** : direction du budget
 <!-- /tableau -->
 
-Source : direction du budget
-
-###### Tableau n° 34 : Principales composantes des autres recettes fiscales comptabilisées en 2018
-
 <!-- tableau id=p062-t509 pages=62-63 -->
-Tableau n° 34 : Principales composantes des autres recettes fiscales comptabilisées en 2018
+- **Titre** : Tableau n° 34 : Principales composantes des autres recettes fiscales comptabilisées en 2018
 
 | (En Mds €) | 2013 | 2014 | 2015 | 2016 | 2017 | LFI 2018 | Exécution 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -107,7 +107,6 @@ Source : Urssaf, Dares (effectifs intérimaires)
 
 <!-- p. 2 -->
 <!-- entete-page: Stat’ur n°66 - Septembre 2026 -->
-<!-- pied-page: 2 -->
 
 13  % 12  % 11  % 10  % 9  %
 
@@ -235,12 +234,9 @@ Sur un an, la croissance du Salaire moyen par tête (SMPT) est de 1,6 %, soit un
 
 <!-- p. 3 -->
 <!-- entete-page: Stat’ur n°66 - Septembre 2026 -->
-<!-- pied-page: 3 -->
-
-## TABLEAU 2 : Évolution de l’emploi salarié par secteur détaillé d’activité
 
 <!-- tableau id=p003-t089 pages=3 -->
-TABLEAU 2 : Évolution de l’emploi salarié par secteur détaillé d’activité
+- **Titre** : TABLEAU 2 : Évolution de l’emploi salarié par secteur détaillé d’activité
 
 | Nace 38 | Secteurs | Secteurs | Niveau trimestriel (en milliers) | Glissement annuel | Glissement annuel | Glissement annuel | Glissement annuel |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -284,13 +280,12 @@ TABLEAU 2 : Évolution de l’emploi salarié par secteur détaillé d’activit
 | › | Tertiaire |  | 4 413,2 - 0,0 % + 0,2 % + 0,9 % + 1,8 % |  |  |  |  |
 | ›› | dont | Tertiaire hors intérim | 4 301,4 - 0,1 % + 0,2 % + 0,6 % + 1,7 % |  |  |  |  |
 | ›› |  | Intérim | 111,8 - 2,5 % - 2,0 % - 7,0 % - 1,1 % |  |  |  |  |
-<!-- /tableau -->
 
-Source : Urssaf, Dares (effectifs intérimaires)
+- **Source** : Urssaf, Dares (effectifs intérimaires)
+<!-- /tableau -->
 
 <!-- p. 4 -->
 <!-- entete-page: Stat’ur n°66 - Septembre 2026 -->
-<!-- pied-page: 4 -->
 
 <!-- tableau id=p004-t072 pages=4 -->
 | 2026 T2 |  | 2026 T2 › Emploi (en milliers) | 2026 T2 › SMPT (en €uros) |
@@ -304,9 +299,9 @@ Source : Urssaf, Dares (effectifs intérimaires)
 |  | 94 - Val-de-Marne | 424 | 3 352 |
 |  | 95 - Val-d'Oise | 337 | 2 835 |
 |  | National | 20 229 | 3 088 |
-<!-- /tableau -->
 
-Source : Urssaf, Dares (effectifs intérimaires)
+- **Source** : Urssaf, Dares (effectifs intérimaires)
+<!-- /tableau -->
 
 # Sources et méthodologie
 

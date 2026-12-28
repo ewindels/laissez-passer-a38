@@ -992,7 +992,7 @@ Panorama général 31
 | › Dexia - (actions cotées) |  |  | - | (87,73 %) | (29,54 %) | (86,73 %) | \+8,22 % | (62,78 %) | (28,04 %) |
 | › FDJ |  | 21,91 % | 1 149 | \+20,97 %** | (36,17 %)** | \+4,96 %** | \+3,38 %** | - | (16,24 %) |
 
-* Une part des actions EDF et Thales – représentant respectivement 12,6% et 25,7% du capital de ces sociétés au 30 juin 2020 – ont servi à la constitution du fonds pour l’innovation (« FII ») doté de 10 Mds€ annoncé par le Ministre de l’économie et des finances, Bruno Le Maire, le 15 janvier 2018.
+- **Note** : * Une part des actions EDF et Thales – représentant respectivement 12,6% et 25,7% du capital de ces sociétés au 30 juin 2020 – ont servi à la constitution du fonds pour l’innovation (« FII ») doté de 10 Mds€ annoncé par le Ministre de l’économie et des finances, Bruno Le Maire, le 15 janvier 2018.
 <!-- /tableau -->
 
 Les indices sectoriels pris en compte sont le Stoxx Europe 600 Industrial Goods & Services (ADP), le Stoxx Europe 600 Aerospace and Defense (Airbus, Safran et Thalès), le Stoxx Europe 600 Travel & Leisure (Air France-KLM et FDJ), le Stoxx Europe 600 Utilities (EDF et Engie), le Stoxx Europe 600 Basic Resources (Eramet), le Stoxx Europe
@@ -1100,10 +1100,8 @@ Portefeuille APE coté CAC 40 Portefeuille APE coté hors secteur énergétique
 
 Les secteurs de l’énergie, de l’aéronautique et des transports représentent plus de 88% du portefeuille coté de l’État. Dans le contexte de crise sanitaire lié au Covid-19 depuis fin février 2020, la dynamique de rotation sectorielle des investisseurs en faveur des valeurs de croissance, notamment la technologie et la santé, au détriment des valeurs cycliques européennes a fortement pesé sur la performance globale du portefeuille sur les six premiers mois de l’année 2020.
 
-###### Composition sectorielle du portefeuille coté
-
 <!-- tableau id=p037-t526 pages=37 -->
-Composition sectorielle du portefeuille coté
+- **Titre** : Composition sectorielle du portefeuille coté
 
 | PORTEFEUILLE COTÉ APE | PORTEFEUILLE COTÉ APE | ÉNERGIE ET NUCLÉAIRE | AÉRONAUTIQUE DÉFENSE | TRANSPORT AÉRIEN ET INFRASTRUCTURES | TÉLÉCOM | SERVICES FINANCIERS | AUTOMOBILE |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1126,10 +1124,8 @@ Le montant total des dividendes perçus en 2019, au titre de l’année 2018, es
 
 ###### Dividendes perçus par l’État des entreprises cotées et non cotées du portefeuille (Md€)
 
-###### Portefeuille APE coté et non coté
-
 <!-- tableau id=p038-t301 pages=38 -->
-Portefeuille APE coté et non coté
+- **Titre** : Portefeuille APE coté et non coté
 
 |  | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1138,10 +1134,8 @@ Portefeuille APE coté et non coté
 | TOTAL | 5,5 | 4,4 | 4,4 | 4,6 | 4,4 | 4,1 | 3,9 | 3,5 | 2,8 | 2,4 | 2,3 | 42,3 |
 <!-- /tableau -->
 
-###### Portefeuille APE coté uniquement
-
 <!-- tableau id=p038-t398 pages=38 -->
-Portefeuille APE coté uniquement
+- **Titre** : Portefeuille APE coté uniquement
 
 |  | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1152,10 +1146,8 @@ Portefeuille APE coté uniquement
 
 ###### Portefeuille coté et non coté de l’APE vs. CAC 40 – dividendes en numéraire (Md€)
 
-###### Portefeuille APE coté et non coté vs CAC 40
-
 <!-- tableau id=p038-t523 pages=38 -->
-Portefeuille APE coté et non coté vs CAC 40
+- **Titre** : Portefeuille APE coté et non coté vs CAC 40
 
 |  | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1165,10 +1157,8 @@ Portefeuille APE coté et non coté vs CAC 40
 
 ###### * Dont respectivement 1,2 Md€ et 1,4 Md€ perçus en 2017 et 2018 des entreprises cotées du portefeuille
 
-###### Portefeuille APE coté uniquement vs CAC 40
-
 <!-- tableau id=p038-t625 pages=38 -->
-Portefeuille APE coté uniquement vs CAC 40
+- **Titre** : Portefeuille APE coté uniquement vs CAC 40
 
 |  | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1182,10 +1172,8 @@ Portefeuille APE coté uniquement vs CAC 40
 
 Panorama général 35
 
-###### Portefeuille coté de l’APE vs. CAC 40 – dividendes en numéraire et en actions (Md€)
-
 <!-- tableau id=p039-t152 pages=39 -->
-Portefeuille coté de l’APE vs. CAC 40 – dividendes en numéraire et en actions (Md€)
+- **Titre** : Portefeuille coté de l’APE vs. CAC 40 – dividendes en numéraire et en actions (Md€)
 
 |  | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1199,10 +1187,8 @@ En moyenne sur les 4 dernières années, le rendement actionnarial total du port
 
 Le rendement actionnarial total du portefeuille hors énergie fait apparaître une performance globale annuelle en moyenne de -0,4% entre le 31 décembre 2016 et le 30 juin 2020.
 
-###### Participation de l’État dans les entreprises cotées : taille du portefeuille et performance globale (Md€) 30 juin 2020
-
 <!-- tableau id=p039-t466 pages=39 -->
-Participation de l’État dans les entreprises cotées : taille du portefeuille et performance globale (Md€) 30 juin 2020
+- **Titre** : Participation de l’État dans les entreprises cotées : taille du portefeuille et performance globale (Md€) 30 juin 2020
 
 | Principales participations EDF 21 296 | Principales participations EDF 21 296 | Part détenue 83,6% | Évolution sur 1 an (25,9%) CAC 40 (10,89%) |
 | --- | --- | --- | --- |
@@ -1216,9 +1202,9 @@ Participation de l’État dans les entreprises cotées : taille du portefeuil
 | Renault | 1 002 | 15,0% | (59,2%) |
 | Air France - KLM | 247 | 14,3% | (52,3%) |
 | Eramet | 217 | 25,6% | (45,4%) |
-<!-- /tableau -->
 
-Note : La participation de l’État dans Engie en droits de vote se situe au-dessus du seuil du tiers.
+- **Note** : La participation de l’État dans Engie en droits de vote se situe au-dessus du seuil du tiers.
+<!-- /tableau -->
 
 <!-- p. 40 -->
 <!-- entete-page: 36 Rapport d’activité 2019 – 2020 de l’APE -->
@@ -1356,10 +1342,8 @@ Panorama général 39
 
 ###### Données chiffrées des comptes combinés de l’État actionnaire
 
-###### Compte de résultat
-
 <!-- tableau id=p043-t188 pages=43 -->
-Compte de résultat
+- **Titre** : Compte de résultat
 
 | Chiffre d’affaires | 31/12/17 145 147 | 31/12/2017 proforma 140 331 | 31/12/18 143 477 | 31/12/2018 proforma 142 756 | 31/12/19 138 771 |
 | --- | --- | --- | --- | --- | --- |
@@ -1703,10 +1687,8 @@ L’État actionnaire a demandé aux entreprises de son portefeuille d’examine
 
 Panorama sectoriel 47
 
-#### FICHES ENTREPRISES
-
 <!-- tableau id=p051-t680 pages=51 -->
-FICHES ENTREPRISES
+- **Titre** : FICHES ENTREPRISES
 
 |  |  |
 | --- | --- |
@@ -3273,10 +3255,8 @@ Annexe 9 138 L’équipe dirigeante
 <!-- p. 104 -->
 <!-- entete-page: 100 Rapport d’activité 2019 – 2020 de l’APE -->
 
-### Annexe 1 Participations directes de l’État
-
 <!-- tableau id=p104-t216 pages=104 -->
-Annexe 1 Participations directes de l’État
+- **Titre** : Annexe 1 Participations directes de l’État
 
 | Entreprises Airbus | % détenu par l’État 2019 11,06% | Chiffre d’affaires 2019 70 478 | Résultat d’exploita-tion 2019 1 339 | Résultat net part du Groupe 2019 -1 362 | Capitaux propres part du Groupe 2019 5 975 | Dettes financières nettes 2019 -12 534 | Capacité d’autofinan-cement 2019 1 537 | Dividendes versés 2019 1 280 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3362,10 +3342,8 @@ Annexes 101
 
 ###### Annexe 2
 
-### Gouvernance
-
 <!-- tableau id=p106-t180 pages=106 -->
-Gouvernance
+- **Titre** : Gouvernance
 
 | Entreprise | Administrateurs | Autres participants |
 | --- | --- | --- |
@@ -4246,10 +4224,8 @@ Annexes 127
 
 ### Recettes et emplois du CAS PFE depuis 2010
 
-###### Recettes
-
 <!-- tableau id=p132-t277 pages=132 -->
-Recettes
+- **Titre** : Recettes
 
 | Année 2010 | Produits de cessions, par l’État, de titres, parts ou droits de sociétés détenus directement ou indirectement 208 | Reversement de dotations en capital et de produits de réduction de capital ou de liquidation 319 | Remboursement des avances d'actionnaires et créances assimilées | Remboursements de créances liées à d'autres investisse-ments, de l'État de nature patrimoniale 7 | Versement du budget général 2.449 | TOTAL 2.983 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4272,10 +4248,8 @@ Recettes
 
 Annexes 129
 
-###### Emplois
-
 <!-- tableau id=p133-t277 pages=133 -->
-Emplois
+- **Titre** : Emplois
 
 | Année 2010 | Augmentations de capital, dotations en fonds propres, Avances d'actionnaire et prêts assimilés 6.243 | Achats ou souscriptions de titres, parts ou droits de société 60 | Autres investissements financiers de nature patrimoniale 407 | Prestations de services : Commissions bancaires frais juridiques et frais liés aux opérations | Versements au profit du Mécanisme européen de stabilité | Désendettement de l’État ou d’éta-blissements publics de l’État | TOTAL 6.710 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4303,10 +4277,8 @@ Emplois
 
 ###### Parité dans les conseils d’administration ou de surveillance des entreprises périmètre de l’APE après les AG 2020
 
-###### (Hors administrateurs représentant les salariés et hors participants n’ayant pas de statut d’administrateur)
-
 <!-- tableau id=p134-t319 pages=134 -->
-(Hors administrateurs représentant les salariés et hors participants n’ayant pas de statut d’administrateur)
+- **Titre** : (Hors administrateurs représentant les salariés et hors participants n’ayant pas de statut d’administrateur)
 
 | Portefeuille APE | Taux de féminisation des administrateurs 36% | Collège parité 717 | Nombre de femmes 259 |
 | --- | --- | --- | --- |
@@ -4315,10 +4287,8 @@ Emplois
 
 Parité dans les conseils d’administration ou de surveillance des entreprises cotées du périmètre de l’APE après les AG 2020 (11 entreprises)
 
-###### (Hors administrateurs représentant les salariés et hors participants n’ayant pas de statut d’administrateur)
-
 <!-- tableau id=p134-t504 pages=134 -->
-(Hors administrateurs représentant les salariés et hors participants n’ayant pas de statut d’administrateur)
+- **Titre** : (Hors administrateurs représentant les salariés et hors participants n’ayant pas de statut d’administrateur)
 
 | Représentants de l'État (RE/AE) | Taux de féminisation des administrateurs 52% | Nombre d’administrateurs (hors RS) 33 | Nombre de femmes 17 |
 | --- | --- | --- | --- |
@@ -4348,10 +4318,8 @@ Annexes 131
 
 Parité dans les conseils d’administration ou de surveillance des entreprises non cotées du périmètre de l’APE après les AG 2020 (51 entreprises)
 
-###### (Hors administrateurs représentant les salariés et hors participants n’ayant pas de statut d’administrateur)
-
 <!-- tableau id=p135-t210 pages=135 -->
-(Hors administrateurs représentant les salariés et hors participants n’ayant pas de statut d’administrateur)
+- **Titre** : (Hors administrateurs représentant les salariés et hors participants n’ayant pas de statut d’administrateur)
 
 | Représentants de l'État (RE/AE/PQ) | Taux de féminisation des administrateurs 35% | Collège parité 357 | Nombre de femmes 125 |
 | --- | --- | --- | --- |

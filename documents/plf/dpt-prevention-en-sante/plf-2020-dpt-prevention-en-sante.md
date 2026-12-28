@@ -272,7 +272,7 @@ Le troisième indicateur permet d’apprécier les conditions de prise en charge
 ### INDICATEUR P230-349-348
 
 <!-- tableau id=p016-t170 pages=16 -->
-Proportion d'élèves des écoles en éducation prioritaire ayant bénéficié d'une visite médicale dans leur 6ème année (du point de vue du citoyen)
+- **Titre** : Proportion d'élèves des écoles en éducation prioritaire ayant bénéficié d'une visite médicale dans leur 6ème année (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -310,7 +310,7 @@ La gouvernance de la politique éducative sociale et de santé, à tous les éch
 ### INDICATEUR P230-349-12646
 
 <!-- tableau id=p017-t158 pages=17 -->
-Qualité de vie perçue des élèves de troisième (du point de vue du citoyen)
+- **Titre** : Qualité de vie perçue des élèves de troisième (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -413,7 +413,7 @@ Installée le 21 mai 2019, elle a rassemblé les ministères certificateurs, les
 ### INDICATEUR P231-619-10349
 
 <!-- tableau id=p019-t744 pages=19 -->
-Pourcentage des étudiants de(s) l'université(s) vus au S(I)UMPPS à titre individuel (du point de vue du citoyen)
+- **Titre** : Pourcentage des étudiants de(s) l'université(s) vus au S(I)UMPPS à titre individuel (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -477,7 +477,7 @@ Le ministère examine avec l’ensemble des partenaires les leviers à actionner
 ### INDICATEUR P219-775-775
 
 <!-- tableau id=p021-t340 pages=21 -->
-Pratique sportive des publics prioritaires (du point de vue de l'usager)
+- **Titre** : Pratique sportive des publics prioritaires (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -604,7 +604,7 @@ Les personnes socialement défavorisées pratiquent nettement moins d’activit�
 ### INDICATEUR P219-775-775
 
 <!-- tableau id=p025-t339 pages=25 -->
-Pratique sportive des publics prioritaires (du point de vue de l'usager)
+- **Titre** : Pratique sportive des publics prioritaires (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -665,7 +665,7 @@ En effet, le tabagisme est l’un des déterminants majeurs des maladies chroniq
 ### INDICATEUR P204-727-14095
 
 <!-- tableau id=p027-t177 pages=27 -->
-Prévalence du tabagisme quotidien en population de 18 ans à 75 ans (du point de vue du citoyen)
+- **Titre** : Prévalence du tabagisme quotidien en population de 18 ans à 75 ans (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -718,7 +718,7 @@ La mesure du délai de prise en compte des signalements s’inscrit dans le cadr
 ### INDICATEUR P204-3578-14668
 
 <!-- tableau id=p028-t392 pages=28 -->
-Pourcentage d'unités de distribution d'eau potable présentant des dépassements des limites de qualité microbiologique (du point de vue de l'usager)
+- **Titre** : Pourcentage d'unités de distribution d'eau potable présentant des dépassements des limites de qualité microbiologique (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -784,7 +784,7 @@ L’indicateur relatif à l’amiante a lui pour objet de mesurer le renforcemen
 ### INDICATEUR P111-953-14813
 
 <!-- tableau id=p030-t198 pages=30 -->
-Part du temps opérationnel de l'ANACT consacré au plan santé au travail (du point de vue du contribuable)
+- **Titre** : Part du temps opérationnel de l'ANACT consacré au plan santé au travail (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -819,7 +819,7 @@ Cette thématique n’entrant pas dans le cadre du PST 3, il est important de ve
 ### INDICATEUR P111-953-14019
 
 <!-- tableau id=p031-t175 pages=31 -->
-Part des interventions "amiante" des services de l'inspection du travail sur l'ensemble des interventions (du point de vue du contribuable)
+- **Titre** : Part des interventions "amiante" des services de l'inspection du travail sur l'ensemble des interventions (du point de vue du contribuable)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -866,7 +866,7 @@ L’indicateur 4.3 « Indice d’efficacité du dépistage des stupéfiants sur 
 ### INDICATEUR P152-2215-2215
 
 <!-- tableau id=p032-t368 pages=32 -->
-Indice d'efficacité du dépistage d'alcoolémie sur les accidents corporels dus à l'alcool (du point de vue du citoyen)
+- **Titre** : Indice d'efficacité du dépistage d'alcoolémie sur les accidents corporels dus à l'alcool (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -903,7 +903,7 @@ Afin de maintenir cet indice à une valeur supérieure à 1, la gendarmerie nati
 ### INDICATEUR P152-2215-2216
 
 <!-- tableau id=p033-t175 pages=33 -->
-Indice d'efficacité du dépistage des stupéfiants sur les accidents corporels impliquant l'usage de stupéfiants (du point de vue du citoyen)
+- **Titre** : Indice d'efficacité du dépistage des stupéfiants sur les accidents corporels impliquant l'usage de stupéfiants (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -999,7 +999,7 @@ Les personnes socialement défavorisées pratiquent nettement moins d’activit�
 ### INDICATEUR P219-775-775
 
 <!-- tableau id=p035-t679 pages=35 -->
-Pratique sportive des publics prioritaires (du point de vue de l'usager)
+- **Titre** : Pratique sportive des publics prioritaires (du point de vue de l'usager)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1042,7 +1042,7 @@ Les indicateurs retenus pour cet objectif participent de cette dynamique avec no
 ### INDICATEUR P204-727-14574
 
 <!-- tableau id=p036-t744 pages=36 -->
-Taux de participation au dépistage organisé du cancer colorectal pour les personnes de 50 ans à 74 ans (du point de vue du citoyen)
+- **Titre** : Taux de participation au dépistage organisé du cancer colorectal pour les personnes de 50 ans à 74 ans (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1083,7 +1083,7 @@ Une réflexion visant l’augmentation de la participation est en cours, en s’
 ### INDICATEUR P204-727-14573
 
 <!-- tableau id=p037-t716 pages=37 -->
-Taux de couverture vaccinale contre la grippe chez les personnes de 65 ans et plus (du point de vue du citoyen)
+- **Titre** : Taux de couverture vaccinale contre la grippe chez les personnes de 65 ans et plus (du point de vue du citoyen)
 
 |  | Unité | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2019 | 2019 Prévision actualisée | 2020 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1207,10 +1207,8 @@ P104 Intégration et accès à la nationalité française
 
 ### PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
-### P204 PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
-
 <!-- tableau id=p042-t269 pages=42 -->
-P204 PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
+- **Titre** : P204 PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1752,10 +1750,8 @@ La DGS a conduit des travaux sur la vaccination par le pharmacien : au comité d
 
 Une note d’information relative à la mise en œuvre de dispositifs spécifiques de gestion des vaccins contre la grippe saisonnière dans les pharmacies d’officine en France pendant la période de tension survenue au cours de la campagne 2018 de vaccination contre la grippe saisonnière. Elle participe à la mise en place de mesures préventives de luttes contre les ruptures de vaccins.
 
-### P124 CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE
-
 <!-- tableau id=p055-t545 pages=55 -->
-P124 CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE
+- **Titre** : P124 CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1786,10 +1782,8 @@ RESPONSABLE DU PROGRAMME
 
 Valérie DELAHAYE-GUILLOCHEAU est responsable du programme 124 , en tant que directrice des finances, des achats et des services (DFAS) au secrétariat général des ministères sociaux.
 
-### P137 ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
-
 <!-- tableau id=p056-t357 pages=56 -->
-P137 ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
+- **Titre** : P137 ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1925,10 +1919,8 @@ Quelques exemples :
 <!-- p. 60 -->
 <!-- entete-page: 60 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
-### P304 INCLUSION SOCIALE ET PROTECTION DES PERSONNES
-
 <!-- tableau id=p060-t152 pages=60 -->
-P304 INCLUSION SOCIALE ET PROTECTION DES PERSONNES
+- **Titre** : P304 INCLUSION SOCIALE ET PROTECTION DES PERSONNES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2036,10 +2028,8 @@ A terme, la mesure a pour objectif de concerner 70 000 élèves pour 140 repas /
 <!-- p. 63 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 63 -->
 
-### P178 PRÉPARATION ET EMPLOI DES FORCES
-
 <!-- tableau id=p063-t152 pages=63 -->
-P178 PRÉPARATION ET EMPLOI DES FORCES
+- **Titre** : P178 PRÉPARATION ET EMPLOI DES FORCES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2112,10 +2102,8 @@ f) Formation initiale et continue du personnel du SSA :
 <!-- p. 65 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 65 -->
 
-### P212 SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
-
 <!-- tableau id=p065-t152 pages=65 -->
-P212 SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
+- **Titre** : P212 SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2144,7 +2132,7 @@ Le ministère des armées prend les mesures nécessaires pour préserver la sant
 Les emplois occupés dans cette filière ont pour objet de concevoir des règles administratives et techniques, de former les agents qui les mettent en œuvre, de conseiller les autorités hiérarchiques, de contrôler et de veiller à l'application des dispositions réglementaires en matière de santé et sécurité au travail. Ces emplois peuvent être occupés par du personnel civil ou militaire relevant notamment des états-majors, directions et services centraux ou échelons subordonnés (zonaux, territoriaux).
 
 <!-- tableau id=p065-t685 pages=65 -->
-Le périmètre des métiers retenus dans la valorisation est le suivant :
+- **Titre** : Le périmètre des métiers retenus dans la valorisation est le suivant :
 
 | Libellé Filière | Description Filière |
 | --- | --- |
@@ -2163,10 +2151,8 @@ Le périmètre des métiers retenus dans la valorisation est le suivant :
 | › MEDECINE-CHIRURGIE | La filière professionnelle "médecine-chirurgie" regroupe l'ensemble des emplois relatifs à la prise en charge médicale ou chirurgicale des êtres humains. Ces emplois sont exercés par du personnel civil et/ou militaire, au sein des établissements du service de santé des armées, de la défense et hors défense. N'ont été retenus que les médecins de santé publique et les médecins de prévention. |
 <!-- /tableau -->
 
-### P143 ENSEIGNEMENT TECHNIQUE AGRICOLE
-
 <!-- tableau id=p066-t321 pages=66 -->
-P143 ENSEIGNEMENT TECHNIQUE AGRICOLE
+- **Titre** : P143 ENSEIGNEMENT TECHNIQUE AGRICOLE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2249,10 +2235,8 @@ L'enseignement technique agricole participe activement à la promotion de la san
 
 ⇒ d'outiller ces acteurs en vue de la mise en place de projets en santé dans les établissements agricoles, reposant sur une approche systémique, sur le développement des CPS et en intégrant une dimension évaluative.
 
-### P230 VIE DE L'ÉLÈVE
-
 <!-- tableau id=p068-t569 pages=68 -->
-P230 VIE DE L'ÉLÈVE
+- **Titre** : P230 VIE DE L'ÉLÈVE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2348,10 +2332,8 @@ Enfin, depuis la rentrée 2018, les étudiants inscrits dans une formation donna
 <!-- p. 72 -->
 <!-- entete-page: 72 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
-### P214 SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE
-
 <!-- tableau id=p072-t197 pages=72 -->
-P214 SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE
+- **Titre** : P214 SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2577,10 +2559,8 @@ Sont financées les actions suivantes relevant du secteur de la santé :
 
 ⇒ l’aide au maintien à domicile par l’équipement des logements en mobilier adapté au vieillissement de certains résidents.
 
-### P152 GENDARMERIE NATIONALE
-
 <!-- tableau id=p078-t211 pages=78 -->
-P152 GENDARMERIE NATIONALE
+- **Titre** : P152 GENDARMERIE NATIONALE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2630,10 +2610,8 @@ Si le pilotage de la prévention s’effectue au niveau de l’administration ce
 
 Enfin, au sein de chaque formation administrative, une commission locale de prévention prend en charge la question des RPS et dans chaque région et outre-mer, des psychologues cliniciens sont en charge de l’accompagnement psychologique.
 
-### P207 SÉCURITÉ ET ÉDUCATION ROUTIÈRES
-
 <!-- tableau id=p079-t490 pages=79 -->
-P207 SÉCURITÉ ET ÉDUCATION ROUTIÈRES
+- **Titre** : P207 SÉCURITÉ ET ÉDUCATION ROUTIÈRES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2749,10 +2727,8 @@ En l’espace de 4 mois, près de 1 000 arrêtés de restriction du droit de co
 
 [1] Convention tripartite DSCR-IFSTTAR-CEESAR n° 2200868646 – Actualisation des principaux résultats de l’étude SAM (Stupéfiants et Accidents Mortels – ActuSAM)
 
-### P176 POLICE NATIONALE
-
 <!-- tableau id=p083-t265 pages=83 -->
-P176 POLICE NATIONALE
+- **Titre** : P176 POLICE NATIONALE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2801,7 +2777,7 @@ La police nationale représente l’acteur principal de la lutte contre les traf
 ⇒ 87 % des démantèlements de réseaux de trafic de stupéfiants (pour 85 % en 2017).
 
 <!-- tableau id=p084-t267 pages=84 -->
-Le niveau de sollicitation des services de police dans ce domaine a progressé de manière continue au cours des quatre années précédentes :
+- **Titre** : Le niveau de sollicitation des services de police dans ce domaine a progressé de manière continue au cours des quatre années précédentes :
 
 | Année | Faits constatés | Variation N/N-1 |
 | --- | --- | --- |
@@ -2864,10 +2840,8 @@ Au cours de l’année 2018, les contrôles effectués dans ce domaine par la po
 <!-- p. 86 -->
 <!-- entete-page: 86 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
-### P107 ADMINISTRATION PÉNITENTIAIRE
-
 <!-- tableau id=p086-t152 pages=86 -->
-P107 ADMINISTRATION PÉNITENTIAIRE
+- **Titre** : P107 ADMINISTRATION PÉNITENTIAIRE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2963,10 +2937,8 @@ De nombreuses dépenses d’investissement, de fonctionnement et de personnels s
 
 - orienter au mieux les services de santé et en améliorer l’accès pour répondre aux besoins spécifiques des personnes
 
-### P166 JUSTICE JUDICIAIRE
-
 <!-- tableau id=p088-t468 pages=88 -->
-P166 JUSTICE JUDICIAIRE
+- **Titre** : P166 JUSTICE JUDICIAIRE
 
 | Numéro et intitulé du programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3001,16 +2973,16 @@ Elle rappelle que la réponse pénale doit être systématique, rapide et adapt�
 <!-- /tableau -->
 
 <!-- tableau id=p089-t373 pages=89 -->
-Source : Casier judiciaire national - Traitement DACG-PEPP *2017 : données provisoires
+- **Titre** : Source : Casier judiciaire national - Traitement DACG-PEPP *2017 : données provisoires
 
 | Infractions contraventionnelles ayant fait l'objet d'une décision de culpabilité devant les tribunaux de police et les juges de proximité | 2016 | 2017 |
 | --- | --- | --- |
 | Ivresse publique de personnes mineures | 280 | 215 |
 | Vente d’alcool | 371 | 370 |
 | Apposition d’affiches sur la protection des mineurs | 293 | 231 |
-<!-- /tableau -->
 
-Source : Infocentre Minos, traitement DACG-PEPP
+- **Source** : Infocentre Minos, traitement DACG-PEPP
+<!-- /tableau -->
 
 La peine d’interdiction d’exploiter un débit de boissons a été prononcée 11 fois en 2014, 5 en 2015, 16 en 2016 et 22 en 2017.
 
@@ -3028,9 +3000,9 @@ Entre 2004 et juin 2019, 92 dossiers de contrebande de tabac ont été ouverts d
 | Fraude douanière |  | 25 | 131 | 174 | 237 |
 | Fraude fiscale | 13 | 20 | 35 | 79 | 112 |
 | Autres délits fiscaux (Fabrication, importation, vente) |  | 2 | 4 | 1 | 5 |
-<!-- /tableau -->
 
-Source : Casier judiciaire national - Traitement DACG-PEPP *2017 : données provisoires
+- **Source** : Casier judiciaire national - Traitement DACG-PEPP *2017 : données provisoires
+<!-- /tableau -->
 
 <!-- p. 90 -->
 <!-- entete-page: 90 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
@@ -3039,9 +3011,9 @@ Source : Casier judiciaire national - Traitement DACG-PEPP *2017 : données prov
 | Infractions contraventionnelles ayant fait l'objet d'une décision de culpabilité devant les tribunaux de police et les juges de proximité | 2016 | 2017 |
 | --- | --- | --- |
 | Infractions prévues par le code de la santé publique (vente de tabac à un mineur) | 37 | 15 |
-<!-- /tableau -->
 
-Source : Infocentre Minos, traitement DACG-PEPP
+- **Source** : Infocentre Minos, traitement DACG-PEPP
+<!-- /tableau -->
 
 - Lutte contre l’habitat indigne
 
@@ -3054,9 +3026,9 @@ La circulaire commune du ministère de la justice et du ministère du logement d
 | Code de la santé publique (L.1337-4) | 24 | 31 | 31 | 30 | 29 |
 | Code pénal (225-14 et 225-15) | 48 | 54 | 44 | 48 | 36 |
 | Total | 90 | 106 | 96 | 99 | 75 |
-<!-- /tableau -->
 
-Source : Casier judiciaire national - Traitement DACG-PEPP *2017 : données provisoires
+- **Source** : Casier judiciaire national - Traitement DACG-PEPP *2017 : données provisoires
+<!-- /tableau -->
 
 - Lutte contre les conduites addictives dans le cadre des procédures judiciaires
 
@@ -3073,10 +3045,8 @@ A partir de quelques dispositifs existants, la DACG a sélectionné six parquets
 <!-- p. 91 -->
 <!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Prévention en santé DPT 91 -->
 
-### P182 PROTECTION JUDICIAIRE DE LA JEUNESSE
-
 <!-- tableau id=p091-t211 pages=91 -->
-P182 PROTECTION JUDICIAIRE DE LA JEUNESSE
+- **Titre** : P182 PROTECTION JUDICIAIRE DE LA JEUNESSE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3156,10 +3126,8 @@ Par ailleurs, en lien avec le ministère de la santé, la circulaire du 3 mai 20
 
 Dans le cadre de la prévention des addictions, la DPJJ participe et contribue à plusieurs instances de la MILDECA : la commission interministérielle de prévention des conduites addictives, le comité interministériel de suivi du fonds de concours, des groupes de travail interinstitutionnels dans le champ de la prévention des addictions et notamment avec la convention tripartite en cours de signature MILDECA/DPJJ/Union française des œuvres laïques d'éducation physique. Les jeunes sous main de justice constituent une des populations cibles prioritaires du Plan national de lutte contre les addictions piloté par la MILDECA.
 
-### P310 CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE
-
 <!-- tableau id=p093-t710 pages=93 -->
-P310 CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE
+- **Titre** : P310 CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3223,10 +3191,8 @@ Les dépenses de prévention dans le domaine de la santé sont évaluées à 2,6
 
 Les crédits de masse salariale consacrés à la prévention en matière de santé représentent environ 8,7  M€ en 2018, dont 35,5 % consacrés à la rémunération des médecins de prévention (3,1 M€) sous contrat avec le ministère.
 
-### P129 COORDINATION DU TRAVAIL GOUVERNEMENTAL
-
 <!-- tableau id=p095-t318 pages=95 -->
-P129 COORDINATION DU TRAVAIL GOUVERNEMENTAL
+- **Titre** : P129 COORDINATION DU TRAVAIL GOUVERNEMENTAL
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3273,10 +3239,8 @@ En 2018, 56% des actions conduites par le réseau territorial de la MILDECA rel�
 
 En 2019 et en 2020, cette proportion est évaluée à 60%, compte tenu des orientations nationales transmises au réseau territorial de la MILDECA, que celui-ci a décliné au premier trimestre 2019 en feuilles de route.
 
-### P123 CONDITIONS DE VIE OUTRE-MER
-
 <!-- tableau id=p096-t636 pages=96 -->
-P123 CONDITIONS DE VIE OUTRE-MER
+- **Titre** : P123 CONDITIONS DE VIE OUTRE-MER
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3354,10 +3318,8 @@ Par ailleurs, l’action 4 finance à hauteur de 1,9 M€ un projet de télémé
 
 La dotation permettra de financer la modernisation des infrastructures et des systèmes informatiques, ainsi que l’acquisition des équipements de télémédecine (chariots, salles télémédecines, etc,).
 
-### P219 SPORT
-
 <!-- tableau id=p098-t263 pages=98 -->
-P219 SPORT
+- **Titre** : P219 SPORT
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3483,10 +3445,8 @@ Le CNDS a financé, de 2006 à 2018, 210 projets de parcours de santé et d’é
 
 37 projets de parcours de santé et d’équipements destinés aux activités de forme et de santé ont fait l’objet d’une subvention en 2018 pour un total de 1,38M€ dans le cadre de l’enveloppe " Héritage & Société"  et de l’enveloppe Outre-mer & Corse dont 0,42M€ pour 4 parcours de santé en outre-mer, très importants localement, notamment dans la lutte contre l’obésité et les maladies chroniques comme le diabète et les maladies cardio-vasculaires.
 
-### P181 PRÉVENTION DES RISQUES
-
 <!-- tableau id=p101-t450 pages=101 -->
-P181 PRÉVENTION DES RISQUES
+- **Titre** : P181 PRÉVENTION DES RISQUES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3657,10 +3617,8 @@ Cette modalité de financement a été remplacée à compter de 2018 par une dot
 
 Dans le cadre de la prochaine programmation pluriannuelle de l’énergie, l’ADEME pourra ainsi poursuivre et amplifier la réalisation des objectifs de la loi relative à la transition énergétique pour la croissance verte, du plan climat et de la feuille de route économie circulaire auxquels ses actions contribuent et qui nécessitent des soutiens financiers pour déclencher des modifications sociales et économiques, notamment au travers du fonds chaleur ou du fonds déchets. Ce financement permettra également de garantir les interventions de l’opérateur sur sites et sols pollués et de démarrer les nouveaux fonds d’intervention (air, mobilité, hydrogène).
 
-### P190 RECHERCHE DANS LES DOMAINES DE L'ÉNERGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
-
 <!-- tableau id=p106-t359 pages=106 -->
-P190 RECHERCHE DANS LES DOMAINES DE L'ÉNERGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
+- **Titre** : P190 RECHERCHE DANS LES DOMAINES DE L'ÉNERGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3716,10 +3674,8 @@ Les missions de l’ANSES couvrent l’évaluation des risques dans le domaine d
 <!-- p. 108 -->
 <!-- entete-page: 108 Prévention en santé DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
-### P111 AMÉLIORATION DE LA QUALITÉ DE L'EMPLOI ET DES RELATIONS DU TRAVAIL
-
 <!-- tableau id=p108-t152 pages=108 -->
-P111 AMÉLIORATION DE LA QUALITÉ DE L'EMPLOI ET DES RELATIONS DU TRAVAIL
+- **Titre** : P111 AMÉLIORATION DE LA QUALITÉ DE L'EMPLOI ET DES RELATIONS DU TRAVAIL
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2018 › Autorisations d'engagement | Exécution 2018 › Crédits de paiement | LFI 2019 › Autorisations d'engagement | LFI 2019 › Crédits de paiement | PLF 2020 › Autorisations d'engagement | PLF 2020 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |

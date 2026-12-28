@@ -531,10 +531,8 @@ Pour les trois programmes de la mission Culture, la réserve de précaution init
 <!-- p. 29 -->
 <!-- entete-page: MISSION CULTURE 29 -->
 
-###### Tableau n° 1 : Évolution de la réserve de précaution
-
 <!-- tableau id=p029-t197 pages=29 -->
-Tableau n° 1 : Évolution de la réserve de précaution
+- **Titre** : Tableau n° 1 : Évolution de la réserve de précaution
 
 | Mouvements sur crédits gelés | P224 › AE | P224 › CP | P131 › AE | P131 › CP | P175 › AE | P175 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -546,9 +544,9 @@ Tableau n° 1 : Évolution de la réserve de précaution
 | Décret d'avance n°2017-1639 du 30/11/2017 - Annulation sur crédits gelés | -10 366 629 | -10 547 163 | -5 656 314 | -1 146 931 | -35 029 920 | -28 162 010 |
 | Dégel de fin de gestion | -3 483 519 | -3 483 519 | -7 000 000 | -7 359 773 | -18 021 310 | -19 560 036 |
 | Total | 0 | 0 | 0 | 0 | 0 | 0 |
-<!-- /tableau -->
 
-Source : MC – Retraitement Cour des comptes
+- **Source** : MC – Retraitement Cour des comptes
+<!-- /tableau -->
 
 La réserve de précaution du programme 131, d’un montant de 46,84 M€ en AE et de 45,36 M€ en CP, se décomposait de la manière suivante :
 
@@ -764,10 +762,8 @@ Les crédits exécutés en 2017 demeurent inférieurs aux crédits disponibles �
 
 ###### Tableau n° 2 : Crédits autorisés, disponibles et exécutés en 2017 (AE)
 
-###### en M€
-
 <!-- tableau id=p038-t531 pages=38 -->
-en M€
+- **Titre** : en M€
 
 | AE en M€ | P175 | P131 | P224 | Mission Culture |
 | --- | --- | --- | --- | --- |
@@ -776,17 +772,15 @@ en M€
 | Crédits consommés | 931,48 | 780,49 | 1 196,05 | 2 908,02 |
 | Crédits consommés-LFI | -33,89 | -16,54 | -69,96 | -120,39 |
 | Crédits consommés-crédits disponibles | -76,2 | -12,28 | -3,68 | -91,98 |
-<!-- /tableau -->
 
-Source : Données Chorus – Retraitement Cour des comptes
+- **Source** : Données Chorus – Retraitement Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 39 -->
 <!-- entete-page: MISSION CULTURE 39 -->
 
-###### Tableau n° 3 : Crédits autorisés, disponibles et exécutés en 2017 (CP)
-
 <!-- tableau id=p039-t194 pages=39 -->
-Tableau n° 3 : Crédits autorisés, disponibles et exécutés en 2017 (CP)
+- **Titre** : Tableau n° 3 : Crédits autorisés, disponibles et exécutés en 2017 (CP)
 
 | CP en M€ | P175 | P131 | P224 | Mission Culture |
 | --- | --- | --- | --- | --- |
@@ -795,9 +789,9 @@ Tableau n° 3 : Crédits autorisés, disponibles et exécutés en 2017 (CP)
 | Crédits consommés | 877,7 | 784,21 | 1 187,2 | 2 849,11 |
 | Crédits consommés-LFI | -22,14 | \+5,75 | -46,07 | -62,46 |
 | Crédits consommés-crédits disponibles | -12,97 | -0,21 | -2,89 | -16,06 |
-<!-- /tableau -->
 
-Source : Données Chorus – Retraitement Cour des comptes
+- **Source** : Données Chorus – Retraitement Cour des comptes
+<!-- /tableau -->
 
 Les crédits consommés en 2017 restent dans l’enveloppe des crédits votés en LFI, ainsi que dans l’enveloppe des crédits disponibles (le montant de cette dernière étant moins élevé que celui de l’enveloppe des crédits votés en LFI, en raison notamment des annulations de juillet et novembre 2017).
 
@@ -805,28 +799,24 @@ Par rapport à 2016, l’exercice 2017 se caractérise par une hausse des crédi
 
 L’exécution 2017 confirme donc l’évolution à la hausse des crédits consommés en AE comme en CP, observée à compter de 2015, en rupture avec la trajectoire constatée de 2012 à 2014, à savoir la baisse quasi-ininterrompue des AE consommés et la diminution continue des CP exécutés.
 
-###### Tableau n° 4 : Evolution des crédits consommés, d’une année sur l’autre, entre 2012 et 2016
-
 <!-- tableau id=p039-t576 pages=39 -->
-Tableau n° 4 : Evolution des crédits consommés, d’une année sur l’autre, entre 2012 et 2016
+- **Titre** : Tableau n° 4 : Evolution des crédits consommés, d’une année sur l’autre, entre 2012 et 2016
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Evolution des AE consommées | -13,6 % | \+0,23 % | -1,94 % | \+3,4 % | \+5,48 % | \+6,52 % |
 | › Evolution des CP consommés | -3,8 % | -1,21 % | -2,42 % | \+1,82 % | \+5,35 % | \+3,96 % |
-<!-- /tableau -->
 
-Source : Cour des comptes, à partir des données du MC
+- **Source** : Cour des comptes, à partir des données du MC
+<!-- /tableau -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
 
 Lors de l’exercice précédent, tous les titres de dépenses avaient enregistré une hausse, à l’exception des dépenses d’investissement (titre 5) dont les crédits avaient diminué de - 25,46 % en AE et -27,45 % en CP. En 2017, la tendance à l’augmentation des dépenses perdure, tous titres confondus. Si le titre 3 (dépenses de fonctionnement) reste stable l’exécution des crédits de titre 5 connaît une hausse de + 74 % en AE et + 43 % en CP.
 
-###### Tableau n° 5 : Exécution des crédits de la mission Culture en AE par titre de dépenses depuis 2013, en M€
-
 <!-- tableau id=p040-t305 pages=40 -->
-Tableau n° 5 : Exécution des crédits de la mission Culture en AE par titre de dépenses depuis 2013, en M€
+- **Titre** : Tableau n° 5 : Exécution des crédits de la mission Culture en AE par titre de dépenses depuis 2013, en M€
 
 | En M€ | 2013 | 2014 | 2015 | 2016 | 2017 | Evol. 2016-2017 en M€ | Evol. 2016-2017 en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -838,10 +828,8 @@ Tableau n° 5 : Exécution des crédits de la mission Culture en AE par titre de
 | Total | 2552,36 | 2 502,94 | 2 588,13 | 2729,90 | 2 908,02 | \+178,12 M€ | \+ 6,52 % |
 <!-- /tableau -->
 
-###### Tableau n° 6 : Exécution des crédits de la mission Culture en CP par titre de dépenses depuis 2013, en M€
-
 <!-- tableau id=p040-t476 pages=40 -->
-Tableau n° 6 : Exécution des crédits de la mission Culture en CP par titre de dépenses depuis 2013, en M€
+- **Titre** : Tableau n° 6 : Exécution des crédits de la mission Culture en CP par titre de dépenses depuis 2013, en M€
 
 | En M€ | 2013 | 2014 | 2015 | 2016 | 2017 | Evol.2016-2017 en M€ | Evol.2016-2017 en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -851,9 +839,9 @@ Tableau n° 6 : Exécution des crédits de la mission Culture en CP par titre de
 | Titre 6 | 869,12 | 842,54 | 788,24 | 840,53 | 870,05 | \+ 29,52 M€ | \+3,51 % |
 | Titre 7 | 96,71 | 86,01 | 127,98 | 148,72 | 165,03 | \+ 16,31 M€ | \+ 10,97 % |
 | Total | 2618,12 | 2 554,82 | 2 601,28 | 2740,62 | 2849,11 | \+ 108,49 M€ | \+3,96 % |
-<!-- /tableau -->
 
-Source : Ministère de la Culture, retraitement Cour des Comptes
+- **Source** : Ministère de la Culture, retraitement Cour des Comptes
+<!-- /tableau -->
 
 Les dépenses de personnel (titre 2) connaissent une augmentation de + 4,19 %, nettement plus sensible que pour les exercices précédents (+1,07 % en 2016, + 1,32 % en 2015 et + 1,67 % en 2014).
 
@@ -872,19 +860,17 @@ Comme en 2015 et 2016, les dépenses de titre 7 (dotations en fonds propres des 
 
 Selon le ministère, les taux d’exécution sur les programmes de la mission Culture en 2017, à comparer aux crédits ouverts hors reports bloqués, sont les suivants :
 
-###### Tableau n° 7 : Taux d’exécution sur les programmes de la mission Culture
-
 <!-- tableau id=p041-t571 pages=41 -->
-Tableau n° 7 : Taux d’exécution sur les programmes de la mission Culture
+- **Titre** : Tableau n° 7 : Taux d’exécution sur les programmes de la mission Culture
 
 |  | Taux de consommation › AE | Taux de consommation › CP |
 | --- | --- | --- |
 | P-175 | 97,79 % | 98,55 % |
 | › P-131 | 98,74 % | 99,97 % |
 | › P-224 | 99,75 % | 99,76 % |
-<!-- /tableau -->
 
-Source : Ministère de la Culture et de la communication
+- **Source** : Ministère de la Culture et de la communication
+<!-- /tableau -->
 
 Ces taux d’exécution sur les programmes 175, 131 et 224 sont très comparables à ceux de 2016. La consommation quasi-totale des crédits
 
@@ -905,10 +891,8 @@ Cf. tableau sur l’évolution des restes à payer en fin d’exercice en annexe
 
 Fin 2017, les restes à payer (RAP) qui correspondent au solde des engagements (AE) n’ayant pas donné lieu à consommation de CP au 31 décembre sont estimés pour la mission Culture à 750,30 M€ (contre 694,83 M€ au 31 décembre 2016, soit une augmentation de + 8 % en un an). De 2012 à 2016, la mission Culture avait enregistré une baisse continue de ses RAP (- 3 % en 2012 ; - 14 % en 2013 ; - 7 % en 2014 ; -1% en 2015 ; -1,49 % en 2016), qui s’expliquait en grande partie par la fin des grands chantiers culturels.
 
-###### Tableau n° 8 : Ventilation par programme des restes à payer en 2017
-
 <!-- tableau id=p042-t480 pages=42 -->
-Tableau n° 8 : Ventilation par programme des restes à payer en 2017
+- **Titre** : Tableau n° 8 : Ventilation par programme des restes à payer en 2017
 
 | Programme | Restes à payer (en €) |
 | --- | --- |
@@ -916,9 +900,9 @@ Tableau n° 8 : Ventilation par programme des restes à payer en 2017
 | › 175 | 638,75 M€ |
 | › 224 | 59,47 M€ |
 | Total Mission Culture | 750,30 M€ |
-<!-- /tableau -->
 
-Source : Ministère de la Culture
+- **Source** : Ministère de la Culture
+<!-- /tableau -->
 
 [^18]: 18 Source Chorus : restitution INF-BUD-42 « État des restes à payer ».
 
@@ -969,10 +953,8 @@ Fin 2017, les charges à payer (CAP) de la mission Culture qui correspondent aux
 
 Les charges à payer au niveau central (2,61 M€) représentent environ un quart des CAP constatées au niveau déconcentré (10,27 M€).
 
-###### Tableau n° 9 : Charges à payer en fin d’exercice de 2012 à 2017 (M€)
-
 <!-- tableau id=p045-t262 pages=45 -->
-Tableau n° 9 : Charges à payer en fin d’exercice de 2012 à 2017 (M€)
+- **Titre** : Tableau n° 9 : Charges à payer en fin d’exercice de 2012 à 2017 (M€)
 
 | Source : montants des dépenses obligatoires transmis par l'AIFE | Fin 2012 | Fin 2013 | Fin 2014 | Fin 2015 | Fin 2016 | Fin 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -983,9 +965,9 @@ Tableau n° 9 : Charges à payer en fin d’exercice de 2012 à 2017 (M€)
 | › Central | 6,982 | 4,21 | 16,56 | 15,36 | 9,29 | 2,61 |
 | › Déconcentré | 37,124 | 16,81 | 12,65 | 9,22 | 12,67 | 10,27 |
 | › Programme 186 | 0,226 | 3,112 | 0,4 | 1,33 | 1,24 | 0,13 |
-<!-- /tableau -->
 
-Source : Ministère de la Culture et de la communication
+- **Source** : Ministère de la Culture et de la communication
+<!-- /tableau -->
 
 ###### 1.4.1.3 Une baisse sensible des AE affectées non engagées fin 2017
 
@@ -1109,10 +1091,8 @@ Les dépenses de titre 2 se sont élevées à 696,77 M€ en 2017 (668,74 M€ e
 
 ###### 2.1.1.1 Un plafond d’emplois (LFI) ministériel et un plafond d’emplois exécuté en hausse par rapport à 2016
 
-###### Tableau n° 11 : Évolution et exécution du plafond d’emplois de la mission Culture entre 2015 et 2017 (en ETPT)
-
 <!-- tableau id=p051-t415 pages=51 -->
-Tableau n° 11 : Évolution et exécution du plafond d’emplois de la mission Culture entre 2015 et 2017 (en ETPT)
+- **Titre** : Tableau n° 11 : Évolution et exécution du plafond d’emplois de la mission Culture entre 2015 et 2017 (en ETPT)
 
 | en ETPT | 2015 | 2015 | 2016 | 2016 | 2017 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1125,9 +1105,9 @@ Tableau n° 11 : Évolution et exécution du plafond d’emplois de la mission C
 | › Evolution n - n+1 de l'exécution | 45 | 45 | -34 | -64 | 103 | 91 |
 | › Ecart entre plafond et exécution (plafond d'emplois + transferts en gestion - exécution) | 79 | 27 | 203 | 181 | 251 | 241 |
 |  | hors Sauvadet | Sauvadet inclus | hors Sauvadet | Sauvadet inclus | Hors Sauvadet | Sauvadet inclus |
-<!-- /tableau -->
 
-Source : ministère de la Culture et de la communication
+- **Source** : ministère de la Culture et de la communication
+<!-- /tableau -->
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
@@ -1193,10 +1173,8 @@ Les différences constatées dans la réalisation du schéma par filières sont 
 <!-- p. 55 -->
 <!-- entete-page: MISSION CULTURE 55 -->
 
-###### Tableau n° 12 : Schéma d’emploi 2015-2017
-
 <!-- tableau id=p055-t266 pages=55 -->
-Tableau n° 12 : Schéma d’emploi 2015-2017
+- **Titre** : Tableau n° 12 : Schéma d’emploi 2015-2017
 
 | Schéma d'emplois en ETP | Exécution 2015 | Exécution 2016 | LFI 2017 | Exécution 2017 |
 | --- | --- | --- | --- | --- |
@@ -1204,9 +1182,9 @@ Tableau n° 12 : Schéma d’emploi 2015-2017
 | dont sorties pour retraite | 313 | 340 | 364 | 307,5 |
 | Entrées | 795 | 767 | 761 | 793 |
 | Variation des ETP (entrées moins sorties totales) | -50 | 4 | 0 | 3 |
-<!-- /tableau -->
 
-Source : ministère de la Culture et de la communication
+- **Source** : ministère de la Culture et de la communication
+<!-- /tableau -->
 
 ##### 2.1.2 La masse salariale et la gestion des crédits de titre 2
 
@@ -1229,18 +1207,16 @@ Ces dépenses (catégorie 31) comprennent toutes les dépenses de fonctionnement
 
 ###### Tableau n° 13 : Évolution des dépenses de fonctionnement (cat.31)
 
-###### entre 2013 et 2017, en CP
-
 <!-- tableau id=p056-t364 pages=56 -->
-entre 2013 et 2017, en CP
+- **Titre** : entre 2013 et 2017, en CP
 
 |  | Exéc. 2013 | Exéc. 2014 | Exéc. 2015 | Exéc. 2016 | LFI 2017 | Exéc.2017 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses à périmètre courant | 152,3 | 142,98 | 138,44 | 145,77 | 120,55 | 145,9 |
 | Dépenses à périmètre constant | 149,3 | 142,53 | 138,40 | 145,77 | 120,55 | 145,9 |
-<!-- /tableau -->
 
-Source : ministère de la Culture et de la communication
+- **Source** : ministère de la Culture et de la communication
+<!-- /tableau -->
 
 Les crédits consommés, qui avaient connu deux baisses successives en 2014 et 2015, ont recommencé à augmenter en 2016 et se sont maintenus au même niveau en 2017.
 
@@ -1261,10 +1237,8 @@ Recommandation n° 3 : Veiller à poursuivre une politique volontariste d’éco
 
 D’un montant de 870,05 M€ en CP (contre 840,5 M€ en 2016), les dépenses de titre 6 représentent 30,54 % des crédits exécutés de la mission Culture en 2017 (30,67 % en 2016).
 
-###### Tableau n° 14 : Dépenses d’intervention à périmètre constant entre 2012 et 2016, en M€, en CP
-
 <!-- tableau id=p057-t551 pages=57 -->
-Tableau n° 14 : Dépenses d’intervention à périmètre constant entre 2012 et 2016, en M€, en CP
+- **Titre** : Tableau n° 14 : Dépenses d’intervention à périmètre constant entre 2012 et 2016, en M€, en CP
 
 | En M€ | + | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | Evol. 2014-2015 | Evol. 2015-2016 | Evol. 2016-2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1272,28 +1246,26 @@ Tableau n° 14 : Dépenses d’intervention à périmètre constant entre 2012 e
 | Programme 131 |  | 467,68 | 461,2 | 465,1 | 433,2 | 426,5 | 440,2 | -6,9 % | -1,55 % | \+3,2 % |
 | Programme 224 |  | 179,1 | 179,28 | 166,6 | 173,6 | 192,7 | 203,7 | 4,2 % | \+11 % | \+5,7 % |
 |  | Mission Culture | 823,08 | 870,83 | 842,5 | 788,2 | 840,5 | 870 | -6,4 % | \+6,63 % | \+3,5 % |
-<!-- /tableau -->
 
-Source : ministère de la Culture et de la communication
+- **Source** : ministère de la Culture et de la communication
+<!-- /tableau -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
 
 Seules les bourses sur critères sociaux et les aides (type aides à la mobilité ou aides à l’emploi) entrent dans le champ des dépenses de guichet, soit environ 4 % du total des crédits sur titre 6, pour un montant de 35,68 M€. Le reste des crédits est constitué de dépenses dites discrétionnaires à hauteur de 834,37 M€, soit près de 96 % du total (cf. annexe sur les dépenses d’intervention 2017 par catégories).
 
-###### Tableau n° 15 : Évolution des dépenses d’intervention de la mission Culture en M€
-
 <!-- tableau id=p058-t293 pages=58 -->
-Tableau n° 15 : Évolution des dépenses d’intervention de la mission Culture en M€
+- **Titre** : Tableau n° 15 : Évolution des dépenses d’intervention de la mission Culture en M€
 
 | Catégorie | Exec. › 2015 | Exéc. › 2016 | Exéc. › 2017 |
 | --- | --- | --- | --- |
 | Dépenses de guichet | 30,14 | 0,00 | 35,68 |
 | Dépenses discrétionnaires | 758,10 | 840,53 | 834,37 |
 | Total des dépenses d'intervention | 788,24 | 840,53 | 870,05 |
-<!-- /tableau -->
 
-Source : Ministère de la Culture et de la communication
+- **Source** : Ministère de la Culture et de la communication
+<!-- /tableau -->
 
 Après deux années consécutives de baisse, en 2014 et 2015, au titre de la contribution du ministère de la Culture à la politique de réduction des dépenses publiques entreprise depuis 2012 par le gouvernement, la LFI 2016 s’était caractérisée par une augmentation prononcée des crédits d’intervention de la mission Culture. Cette dynamique a été confirmée en PLF 2017, avec près de 988,81 M€ consacrés aux dispositifs financés sur titre 6.
 
@@ -1320,10 +1292,8 @@ Dans un proche avenir, tandis que s’amorce une politique de redémarrage des t
 
 Les dépenses d’investissement portées par le titre 5 représentent 6,11 % des dépenses de la mission Culture en AE et 5,12 % en CP.
 
-###### Tableau n° 16 : Evolution des dépenses d’investissement en M€
-
 <!-- tableau id=p059-t474 pages=59 -->
-Tableau n° 16 : Evolution des dépenses d’investissement en M€
+- **Titre** : Tableau n° 16 : Evolution des dépenses d’investissement en M€
 
 | en M€ | Exécution 2014 › AE | Exécution 2014 › CP | Exécution 2015 › AE | Exécution 2015 › CP | Exécution 2016 › AE | Exécution 2016 › CP | Exécution 2017 › AE | Exécution 2017 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1331,9 +1301,9 @@ Tableau n° 16 : Evolution des dépenses d’investissement en M€
 | P-175 | 107,84 | 114,39 | 103,72 | 109,73 | 98,91 | 84,98 | 122,36 | 92,89 |
 | P-224 | 7,95 | 15,09 | 33,89 | 25,80 | 1,55 | 12,57 | 39,96 | 35,72 |
 | Total | 116,08 | 134,38 | 137,05 | 140,65 | 102,16 | 102,04 | 177,82 | 145,88 |
-<!-- /tableau -->
 
-Source : Ministère de la Culture et de la communication
+- **Source** : Ministère de la Culture et de la communication
+<!-- /tableau -->
 
 Les dépenses exécutées en 2017 s’élèvent à 177,82 M€ en AE et 145,88 M€ en CP, ce qui constitue une hausse très significative des crédits consommés par rapport à 2016 (+ 74 % en AE et + 43 % en CP), liée à la reprise des grands projets d’investissement, mentionnée dans les NEB 2015 et 2016, dont les chantiers commencent à se mettre en place.
 
@@ -1350,10 +1320,8 @@ En 2017, les dépenses de titre 7 (183,17 M€ en AE et 165,03 M€ en CP) enreg
 
 En 2017, l’exécution des opérations d’investissement (titres 5 et 7 confondus) s’est élevée à 360,98 M€ en AE et 310,91 M€ en CP, ce qui représente respectivement 12,41 % et 10,91 % de l’ensemble des AE et des CP de la mission Culture. Le détail par programme figure dans le tableau ci-dessous (données issues de la restitution CHORUS INF-BUD 40).
 
-###### Tableau n° 17 : Exécution 2017 des opérations d’investissement (titres 5 et 7) en M€
-
 <!-- tableau id=p060-t512 pages=60 -->
-Tableau n° 17 : Exécution 2017 des opérations d’investissement (titres 5 et 7) en M€
+- **Titre** : Tableau n° 17 : Exécution 2017 des opérations d’investissement (titres 5 et 7) en M€
 
 | Programme/Titre/Catégorie | Exécution 2017 › AE | Exécution 2017 › CP |
 | --- | --- | --- |
@@ -1370,9 +1338,9 @@ Tableau n° 17 : Exécution 2017 des opérations d’investissement (titres 5 et
 | T7 | 24, 74 | 19, 97 |
 | Total P-224 | 64,7 | 55,69 |
 | Total (T5 + T7) mission Culture | 360,98 M€ | 310,91 M€ |
-<!-- /tableau -->
 
-Source : CHORUS INF-BUD 40 – Retraitement Cour des comptes
+- **Source** : CHORUS INF-BUD 40 – Retraitement Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 61 -->
 <!-- entete-page: MISSION CULTURE 61 -->
@@ -1501,10 +1469,8 @@ Ainsi, à périmètre courant, le total des crédits budgétaires en CP (SCSP + 
 <!-- p. 67 -->
 <!-- entete-page: MISSION CULTURE 67 -->
 
-###### Tableau n° 18 : Évolution des crédits budgétaires alloués aux opérateurs de la mission Culture, à périmètre courant (en M€)
-
 <!-- tableau id=p067-t206 pages=67 -->
-Tableau n° 18 : Évolution des crédits budgétaires alloués aux opérateurs de la mission Culture, à périmètre courant (en M€)
+- **Titre** : Tableau n° 18 : Évolution des crédits budgétaires alloués aux opérateurs de la mission Culture, à périmètre courant (en M€)
 
 | Tous opérateurs de la mission | Exécution 2015 | Exécution 2016 | Exécution 2017 |
 | --- | --- | --- | --- |
@@ -1514,10 +1480,8 @@ Tableau n° 18 : Évolution des crédits budgétaires alloués aux opérateurs d
 | Total des crédits budgétaires | 950 | 1 081,83 | 1 118,46 |
 <!-- /tableau -->
 
-###### Tableau n° 19 : Evolution des crédits budgétaires alloués aux opérateurs de la mission Culture, à périmètre constant (en M€)
-
 <!-- tableau id=p067-t396 pages=67 -->
-Tableau n° 19 : Evolution des crédits budgétaires alloués aux opérateurs de la mission Culture, à périmètre constant (en M€)
+- **Titre** : Tableau n° 19 : Evolution des crédits budgétaires alloués aux opérateurs de la mission Culture, à périmètre constant (en M€)
 
 | Tous opérateurs de la mission | Exécution 2015 | Exécution 2016 | Exécution 2017 |
 | --- | --- | --- | --- |
@@ -1525,9 +1489,9 @@ Tableau n° 19 : Evolution des crédits budgétaires alloués aux opérateurs de
 | Dotation en fonds propres (cat.72) (CP) | 116,06 | 134,95 | 139,33 |
 | Autres subventions (CP) | 94,68 | 112,57 | 93,78 |
 | Total des crédits budgétaires | 904,37 | 934 | 935,86 |
-<!-- /tableau -->
 
-Source : MC – Retraitement Cour des Comptes
+- **Source** : MC – Retraitement Cour des Comptes
+<!-- /tableau -->
 
 ###### Commentaire du ministère :
 
@@ -1686,10 +1650,8 @@ En 2016, cinq dispositifs fiscaux et 177 M€ de crédits d’impôt ont été t
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
 
-###### Tableau n° 20 : Évolution du coût des dépenses fiscales de la mission Culture en M€
-
 <!-- tableau id=p074-t206 pages=74 -->
-Tableau n° 20 : Évolution du coût des dépenses fiscales de la mission Culture en M€
+- **Titre** : Tableau n° 20 : Évolution du coût des dépenses fiscales de la mission Culture en M€
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 | Estimation 2018 | Évol. 2016-2017 | Évol. 2016-2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1699,9 +1661,9 @@ Tableau n° 20 : Évolution du coût des dépenses fiscales de la mission Cultur
 | P-224 | 133 | 158 | 173 | - | - |  | - | - |
 | Total mission Culture | 397 | 432 | 467 | 376 | 293 |  | -83 | -22,1 % |
 | Crédits d'impôt transférés à la Mission Médias Livre et industries culturelles |  |  |  | 177 |  |  |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après RAP 2016 et PAP 2018
+- **Source** : Cour des comptes, d’après RAP 2016 et PAP 2018
+<!-- /tableau -->
 
 ###### Des dépenses fiscales à suivre
 
@@ -1746,10 +1708,8 @@ Aucune irrégularité n’a été relevée dans l’application des principes de
 
 Le montant global des attributions de produits (ADP) bénéficiant aux trois programmes de la mission Culture sur l’exercice 2017 s’élève à 1,78 M€ en AE et en CP (contre 1,71 M€ en 2016).
 
-###### Tableau n° 21 : Mission Culture – Attributions de produits en M€ (Cumul des ADP intervenus en gestion)
-
 <!-- tableau id=p077-t364 pages=77 -->
-Tableau n° 21 : Mission Culture – Attributions de produits en M€ (Cumul des ADP intervenus en gestion)
+- **Titre** : Tableau n° 21 : Mission Culture – Attributions de produits en M€ (Cumul des ADP intervenus en gestion)
 
 | Mission | Programme | ADP en AE | ADP en CP |
 | --- | --- | --- | --- |
@@ -1757,9 +1717,9 @@ Tableau n° 21 : Mission Culture – Attributions de produits en M€ (Cumul des
 | › Culture | P.131 | 0,48 M€ | 0,48 M€ |
 | ›› Culture (T2 compris) | P.224 | 0,17 M€ | 0,17 M€ |
 | › Culture | Total mission Culture | 1,78 M€ | 1,78 M€ |
-<!-- /tableau -->
 
-Source : Données Chorus -18 janvier 2018
+- **Source** : Données Chorus -18 janvier 2018
+<!-- /tableau -->
 
 En 2017, le programme 224 s’est vu rattacher un rétablissement de crédits provenant des fonds du programme des investissements d’avenir (PIA 1) pour le projet ELISE, à hauteur de 1,66 M€40.
 
@@ -1770,10 +1730,8 @@ Hors PIA, la mission Culture bénéficie en 2017, selon le MC, de rétablissemen
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
 
-###### Tableau n° 22 : Mission Culture - Synthèse des rétablissements de crédits (RDC) 2017 en M€
-
 <!-- tableau id=p078-t206 pages=78 -->
-Tableau n° 22 : Mission Culture - Synthèse des rétablissements de crédits (RDC) 2017 en M€
+- **Titre** : Tableau n° 22 : Mission Culture - Synthèse des rétablissements de crédits (RDC) 2017 en M€
 
 | Mission | Programme | RDC en AE | RDC en CP |
 | --- | --- | --- | --- |
@@ -1781,9 +1739,9 @@ Tableau n° 22 : Mission Culture - Synthèse des rétablissements de crédits (R
 | Culture | P.131 | 0,28 | 0,28 |
 | Culture (T2 compris) | P.224 | 5,05 | 5,05 |
 | Culture | Total mission Culture | 7,54 | 7,54 |
-<!-- /tableau -->
 
-Source : Restitution Chorus INF BUD 45 « Suivi des rétablissements de crédits » au 17 janvier 2018
+- **Source** : Restitution Chorus INF BUD 45 « Suivi des rétablissements de crédits » au 17 janvier 2018
+<!-- /tableau -->
 
 ### 3.2 La démarche de performance
 
@@ -1819,10 +1777,8 @@ Enfin, on peut regretter que sur les trois programmes, un seul indicateur (2-3 �
 
 ##### 3.2.3 Le rôle récemment renforcé des opérateurs dans la stratégie de performance
 
-###### Tableau n° 23 : Évolution des dispositifs de pilotage de la performance des opérateurs de la mission Culture
-
 <!-- tableau id=p080-t312 pages=80 -->
-Tableau n° 23 : Évolution des dispositifs de pilotage de la performance des opérateurs de la mission Culture
+- **Titre** : Tableau n° 23 : Évolution des dispositifs de pilotage de la performance des opérateurs de la mission Culture
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1833,9 +1789,9 @@ Tableau n° 23 : Évolution des dispositifs de pilotage de la performance des op
 | Part des opérateurs inclus dans une démarche de performance | - | - | - | 60 % | 78 % | 77 % |
 | Montant des SCSP couvertes par un contrat de performance en cours d’exécution (en M€) |  | 559,34 | 296,30 | 262,65 | 439,77 | 462,45 |
 | Part des SCSP couvertes par un contrat de performance en cours d’exécution |  | 55 % | 42 % | 35 % | 53 % | 58 % |
-<!-- /tableau -->
 
-Source : MC – Retraitement Cour des Comptes
+- **Source** : MC – Retraitement Cour des Comptes
+<!-- /tableau -->
 
 <!-- p. 81 -->
 <!-- entete-page: MISSION CULTURE 81 -->
@@ -2175,10 +2131,8 @@ Enfin, la création de l’action 8 « Fonds pour l’emploi pérenne dans le sp
 
 ##### Annexe n° 3 : Exécution générale
 
-###### Tableau n° 24 : Aperçu général de l’exécution 2017
-
 <!-- tableau id=p098-t222 pages=98 -->
-Tableau n° 24 : Aperçu général de l’exécution 2017
+- **Titre** : Tableau n° 24 : Aperçu général de l’exécution 2017
 
 | Autorisations d'engagement (AE) en M€ | programme 175 | programme 131 | programme 224 HT2 | mission Culture |
 | --- | --- | --- | --- | --- |
@@ -2188,7 +2142,7 @@ Tableau n° 24 : Aperçu général de l’exécution 2017
 <!-- /tableau -->
 
 <!-- tableau id=p098-t365 pages=98 -->
-(a) LFI + solde des mouvements de toutes natures + fonds de concours et attributions de produits-blocages REJB
+- **Titre** : (a) LFI + solde des mouvements de toutes natures + fonds de concours et attributions de produits-blocages REJB
 
 | Crédits de paiement (CP) en M€ | programme 175 | programme 131 | programme 224 HT2 | mission Culture |
 | --- | --- | --- | --- | --- |
@@ -2204,10 +2158,8 @@ Tableau n° 24 : Aperçu général de l’exécution 2017
 
 ##### Annexe n° 4 : Restes à payer en fin d’exercice
 
-###### Tableau n° 25 : Restes à payer en fin d’exercice, de 2012 à 2017
-
 <!-- tableau id=p099-t246 pages=99 -->
-Tableau n° 25 : Restes à payer en fin d’exercice, de 2012 à 2017
+- **Titre** : Tableau n° 25 : Restes à payer en fin d’exercice, de 2012 à 2017
 
 | Source : restitution Chorus INF-BUD-42 "État des restes à payer" (produite le 07/01/2016 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2251,9 +2203,9 @@ Tableau n° 27 : Exécution des mesures catégorielles 2017
 |  | Revalorisation de l'indemnité de fonctions, de sujétions et d'expertise (IFSE) | Tous les corps de catégorie A, B et C éligibles au RIFSEEP | 2 088 223 | 2 088 223 |
 |  | Revalorisation du complément indemnitaire annuel (CIA) | Tous les corps de catégorie A, B et C éligibles au RIFSEEP | 467 133 | 467 133 |
 | TOTAL DES MESURES CATEGORIELLES |  |  | 5 120 000 | 5 120 000 |
-<!-- /tableau -->
 
-Source : Ministère de la Culture et de la communication
+- **Source** : Ministère de la Culture et de la communication
+<!-- /tableau -->
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
@@ -2299,10 +2251,8 @@ Source : Ministère de la Culture et de la communication
 
 ##### Annexe n° 8 : Dépenses d’intervention par catégories
 
-###### Tableau n° 28 : Dépenses d’intervention 2017 par catégories (en M€)
-
 <!-- tableau id=p105-t246 pages=105-106 -->
-Tableau n° 28 : Dépenses d’intervention 2017 par catégories (en M€)
+- **Titre** : Tableau n° 28 : Dépenses d’intervention 2017 par catégories (en M€)
 
 | Catégorie | Dispositifs | Bénéficiaires | Montant 2017 |
 | --- | --- | --- | --- |

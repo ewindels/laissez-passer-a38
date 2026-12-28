@@ -288,10 +288,8 @@ Concernant le programme 350 – Jeux olympiques et paralympiques 2024, la réser
 
 ### 1.2 La gestion des crédits et sa régularité
 
-##### Tableau n° 1 : Des crédits initiaux aux crédits consommés (en M€)
-
 <!-- tableau id=p018-t260 pages=18 -->
-Tableau n° 1 : Des crédits initiaux aux crédits consommés (en M€)
+- **Titre** : Tableau n° 1 : Des crédits initiaux aux crédits consommés (en M€)
 
 | En M€ LFI | Programme 163 AE CP 563,87 563,87 | Programme 163 AE CP 563,87 563,87 | Programme 219 AE CP 346,14 347,22 | Programme 219 AE CP 346,14 347,22 | Programme 350 AE CP 58,00 48,00 | Programme 350 AE CP 58,00 48,00 | Total mission AE CP 968,01 959,09 | Total mission AE CP 968,01 959,09 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -438,10 +436,8 @@ Il n’y a pas de report de charges ni de procédure d’attribution de produits
 
 ### 1.3 L’évolution de la dépense et son exécution
 
-##### Tableau n° 2 : Crédits initiaux, consommés et non consommés (en M€)
-
 <!-- tableau id=p025-t466 pages=25 -->
-Tableau n° 2 : Crédits initiaux, consommés et non consommés (en M€)
+- **Titre** : Tableau n° 2 : Crédits initiaux, consommés et non consommés (en M€)
 
 | En M€ LFI | Programme AE 563,87 | 163 CP 563,87 | Programme AE 346,14 | 219 CP 347,22 | Programme AE 58,00 | 350 CP 48,00 | Total AE 968,01 | mission CP 959,09 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -465,10 +461,8 @@ La loi de programmation des finances publiques du 22 janvier 2018 a fixé le pla
 <!-- p. 27 -->
 <!-- entete-page: MISSION SPORT, JEUNESSE, VIE ASSOCIATIVE 27 -->
 
-##### Tableau n° 3 : Programme 219 – Mouvements intervenus entre la LPFP et la LFI (M€ et CP)
-
 <!-- tableau id=p027-t206 pages=27 -->
-Tableau n° 3 : Programme 219 – Mouvements intervenus entre la LPFP et la LFI (M€ et CP)
+- **Titre** : Tableau n° 3 : Programme 219 – Mouvements intervenus entre la LPFP et la LFI (M€ et CP)
 
 | En CP (M€) | 2018 |
 | --- | --- |
@@ -479,16 +473,14 @@ Tableau n° 3 : Programme 219 – Mouvements intervenus entre la LPFP et la LFI 
 | Fonds de concours et attribution de produits (d) | 0,02 |
 | Contribution de la mission au CAS pensions (e) | 0,00 |
 | Ecart Exécution‐LFI | 19,47 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 S’agissant du programme 219 – Sport, le plafond de la LPFP pour 2018 avait été fixé à 275,45 M€ en CP. L’écart entre les crédits de paiement prévus par la LPFP 2018-2022 (275,4 M€) et la LFI 2018 (347,2 M€) correspond à la rebudgétisation partielle du CNDS (+72,8 M€) et aux amendements qui ont affecté le PLF 2018 (-1 M€). L’écart entre la LFI 2018 et l’exécution 2018 (327,75 M€) s’élève à 19,47 M€ dont 11,13 M€ correspondant à l’annulation en LFR des crédits gelés et 896 M€ (cf. 1.3.2.).
 
-##### Tableau n° 4 : Programme 163 – Mouvements intervenus entre la LPFP et la LFI (M€ et CP)
-
 <!-- tableau id=p027-t471 pages=27 -->
-Tableau n° 4 : Programme 163 – Mouvements intervenus entre la LPFP et la LFI (M€ et CP)
+- **Titre** : Tableau n° 4 : Programme 163 – Mouvements intervenus entre la LPFP et la LFI (M€ et CP)
 
 | En CP (M€) | 2018 |
 | --- | --- |
@@ -499,9 +491,9 @@ Tableau n° 4 : Programme 163 – Mouvements intervenus entre la LPFP et la LFI 
 | Fonds de concours et attribution de produits (d) | 0,00 |
 | Contribution de la mission au CAS pensions (e) | 0,00 |
 | Ecart Exécution‐LFI | 3,62 |
-<!-- /tableau -->
 
-Source : DJEPVA
+- **Source** : DJEPVA
+<!-- /tableau -->
 
 S’agissant du programme 163 – Jeunesse et vie associative, l’exécution finale est globalement conforme à la loi de finances initiales et à la cible d’exécution fixée en fin de gestion par la direction du budget. Il n’y a pas d’écart entre les crédits de paiement prévus par la LPFP 2018-2022 pour l’année 2018 et en LFI 2018. L’écart entre la LPFP / LFI 2018 (563,87 M€) et l’exécution 2018 (560,25 M€) s’explique principalement par la moindre consommation constatée en 2018 sur le CEC (-1,5 M€) et par les transferts en gestion (2,13 M€).
 
@@ -591,10 +583,8 @@ Concernant les opérateurs, le plafond d’emplois a été respecté.
 
 Ces dépenses2 sont peu élevées : elles représentent 22,2 M€ en CP en 2018, soit 2,4 % des crédits consommés de la mission. Entre 2016 et 2017, l’évolution était une baisse de 7,3 %. Entre 2017 et 2018 la hausse est de 9,4 %, concentrée sur le programme 163, soit +1,9 M€.
 
-##### Tableau n° 5 : Evolution des dépenses de fonctionnement (en M€)
-
 <!-- tableau id=p033-t528 pages=33 -->
-Tableau n° 5 : Evolution des dépenses de fonctionnement (en M€)
+- **Titre** : Tableau n° 5 : Evolution des dépenses de fonctionnement (en M€)
 
 | En M€ | Exéc. 2014 | Exéc. 2015 | Exéc. 2016 | LFI 2017 | Exéc. 2017 | LFI 2018 | Exéc. 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -630,10 +620,8 @@ Quant au programme 219 – Sport, la consommation des crédits de fonctionnement
 
 Les dépenses d’intervention représentent 352,1 M€ en 2018 dont 109,2 M€ pour le programme 163 (91,6 M€ en 2017), 195 M€ pour le programme 219 (179,4 M€ en 2017) et 48 M€ pour le programme 350 pour sa première année d’existence. Il s’agit d’une progression de 30 %, après une progression de 35,90 % l’an passé, qui s’explique par la création du programme 350, la montée en charge de l’ASC et enfin le transfert de dispositifs du CNDS vers le programme 219.
 
-##### Tableau n° 6 : Evolution des dépenses d'intervention (en M€)
-
 <!-- tableau id=p035-t317 pages=35 -->
-Tableau n° 6 : Evolution des dépenses d'intervention (en M€)
+- **Titre** : Tableau n° 6 : Evolution des dépenses d'intervention (en M€)
 
 | En M€ | 2013 | 2014 | 2015 | 2016 | LFI 2017 | Exéc. 2017 | LFI 2018 | Exéc. 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -650,9 +638,9 @@ Tableau n° 6 : Evolution des dépenses d'intervention (en M€)
 | dont programme 219 | 0,0 | 1,2 | 0,1 | 3,4 | 0,0 | 0,0 | 1,5 | 1,5 |
 | dont programme 350 |  |  |  |  |  |  | 0,0 | 0,0 |
 | Total des dépenses d'intervention | 242,9 | 182,8 | 199,2 | 270,5 | 271,7 | 271,0 | 440,4 | 352,1 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 Les dépenses dites discrétionnaires représentent la majeure partie des dépenses d'intervention du programme 219 – Sport, mais leur rigidité est cependant importante compte tenu du fait qu’elles sont essentiellement constituées des subventions aux fédérations sportives (76 fédérations unisports et 25 fédérations multisports) pour 77,04 M€ en 2018 (73,8 M€ en 2017, 78,71 M€ en 2016, 78,4 M€ en 2016, 78,4 M€ en 2015), hors aides personnalisées, de subventions allouées aux CREPS composées essentiellement de masse salariale des agents, donc peu ajustables en infra annuel, des dispositifs d'accompagnement de l'emploi, de formation et professionnalisation de l'encadrement) et d'autres dépenses (aides personnalisées aux sportifs de haut niveau, subventions à l'AFLD et à l'AMA. Les dépenses discrétionnaires augmentent en 2018 par rapport à 2017 suite au transfert de dispositifs en provenance du CNDS (pour 72,8 M€ au total sur le programme 219), qui constituent des dépenses de transfert (dotations aux organismes nationaux – CNOSF et CPSF, subventions pour l’organisation des grands événements sportifs internationaux, subventions aux emplois sportifs qualifiés (ESQ), soutien aux équipements nationaux structurants, financements de projets innovants.
 
@@ -688,10 +676,8 @@ Le programme 350 – Jeux olympiques et paralympiques 2024 a versé 48 M€ à l
 
 Les dépenses d’investissement (titre 5) représentent 7,8 % du total des dépenses de la mission (contre 1,12 % en 2017, 0,95 % en 2016 et 3,48 % en 2015). Le programme 163 – Jeunesse et vie associative ne comprend pas de dépenses d’investissement.
 
-##### Tableau n° 7 : Dépenses d’investissement et d’opérations financières
-
 <!-- tableau id=p038-t424 pages=38 -->
-Tableau n° 7 : Dépenses d’investissement et d’opérations financières
+- **Titre** : Tableau n° 7 : Dépenses d’investissement et d’opérations financières
 
 | En M€ | Exéc. 2014 › AE | Exéc. 2014 › CP | Exéc. 2015 › AE | Exéc. 2015 › CP | Exéc. 2016 › AE | Exéc. 2016 › CP | LFI 2017 › AE | LFI 2017 › CP | Exéc. 2017 › AE | Exéc. 2017 › CP | LFI 2018 › AE | LFI 2018 › CP | Exéc. 2018 › AE | Exéc. 2018 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -734,32 +720,28 @@ D’autre part, les charges à payer 2018 sont estimées à 1,80 M€ (0,88 M€
 
 #### 1.5.2 Les restes à payer et les AE non engagées (AENE)
 
-##### Tableau n° 8 : Montant des restes à payer en fin d’exercice (en M€)
-
 <!-- tableau id=p041-t222 pages=41 -->
-Tableau n° 8 : Montant des restes à payer en fin d’exercice (en M€)
+- **Titre** : Tableau n° 8 : Montant des restes à payer en fin d’exercice (en M€)
 
 |  | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- |
 | Programme 163 | 1,76 | 1,30 | 1,61 | 1,51 |
 | Programme 219 | 64,04 | 51,30 | 49,22 | 64,35 |
 | TOTAL | 65,80 | 52,61 | 50,83 | 65,86 |
+
+- **Source** : DFAS
 <!-- /tableau -->
 
-Source : DFAS
-
-##### Tableau n° 9 : Montant des AE non engagées (en €)
-
 <!-- tableau id=p041-t333 pages=41 -->
-Tableau n° 9 : Montant des AE non engagées (en €)
+- **Titre** : Tableau n° 9 : Montant des AE non engagées (en €)
 
 |  | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- |
 | Programme 163 | 0 | 0 | 0 | 0 |
 | Programme 219 | 3 562 016 | 2 234 183 | 2 626 | 2 952 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 S’agissant du programme 163 – Jeunesse et vie associative, le montant des restes à payer (1,51 M€) reste estimatif, en l’absence de restitutions disponibles à date par l’outil Chorus. Pour l’essentiel ces restes à payer proviennent du Compte engagement citoyen à hauteur de 0,58 M€, la convention signée avec la Caisse des dépôts d’un montant de 1 M€ ayant fait l’objet d’une avance de 0,5 M€, des commandes concernant le marché AEGIS pour la campagne de communication 2018 de l’Agence du service civique (0,56 M) au titre quatrième trimestre4, et de conventions ou marchés d’études pluriannuels de l’INJEP (0,19 M€). Par ailleurs, il n’y a pas d’autorisations d’engagement affectées non engagées sur ce programme.
 
@@ -1146,10 +1128,8 @@ En prenant en compte les taxes affectées et les différentes catégories de sub
 
 Les subventions pour charges de service public (titre 32, hors taxes affectées) représentent 489,16 M€, soit 52,3 % du total des dépenses de la mission (contre 61,9 % en 2017). Elles ont augmenté de 1,8 % par rapport à l’exécution 2017.
 
-##### Tableau n° 11 : Financement des opérateurs (en M€)
-
 <!-- tableau id=p062-t446 pages=62 -->
-Tableau n° 11 : Financement des opérateurs (en M€)
+- **Titre** : Tableau n° 11 : Financement des opérateurs (en M€)
 
 | En M€ | Exéc. 2014 | Exéc. 2015 | Exéc. 2016 | LFI 2017 | Exéc. 2017 | LFI 2018 | Exéc. 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1159,9 +1139,9 @@ Tableau n° 11 : Financement des opérateurs (en M€)
 | Taxes affectées | 272,20 | 270,00 | 264,25 | 259,20 | 297,00 | 133,44 | 133,00 |
 | Dotation en fonds propres | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,10 | 68,71 |
 | Total général | 507,20 | 544,13 | 630,94 | 679,94 | 777,68 | 621,31 | 690,87 |
-<!-- /tableau -->
 
-Source : RPROG
+- **Source** : RPROG
+<!-- /tableau -->
 
 #### 3.2.2 La mise en réserve appliquée aux subventions
 
@@ -1193,10 +1173,8 @@ Sur une période de cinq ans (2014-2018), l’évolution est de + 6,3 % ; elle s
 
 - l’IFCE, pour un montant de 200 000 €, pour le concours hippique international officiel (CHIO) qui aura lieu à Aix-la-Chapelle (Allemagne) en juillet prochain et pour lequel la France est le pays invité. A ce titre, l’IFCE est désigné pour assurer la coordination opérationnelle de cette opération.
 
-##### Tableau n° 12 : Subventions pour charges de service public – Programme 219 Sport (M€)
-
 <!-- tableau id=p064-t299 pages=64 -->
-Tableau n° 12 : Subventions pour charges de service public – Programme 219 Sport (M€)
+- **Titre** : Tableau n° 12 : Subventions pour charges de service public – Programme 219 Sport (M€)
 
 | OPERATEURS (1) | SCSP | 2014 | 2015 | 2016 | 2017 | 2018 | Evolution entre 2018 et 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1261,19 +1239,17 @@ Cette progression mesurée s’explique en 2018 par un prélèvement exceptionne
 
 #### 3.2.5 L’évolution des plafonds d’emplois
 
-##### Tableau n° 13 : Emplois des opérateurs sous plafond (ETP)
-
 <!-- tableau id=p066-t384 pages=66 -->
-Tableau n° 13 : Emplois des opérateurs sous plafond (ETP)
+- **Titre** : Tableau n° 13 : Emplois des opérateurs sous plafond (ETP)
 
 | Tous opérateurs de la mission | 2012 | 2013 | 2014 | 2015 | 2016 | LFI 2017 | 2017 | LFI 2018 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 163 | 54,0 | 56,0 | 54,0 | 63,0 | 46,0 | 51,0 | 50,6 | 51,0 | 51,0 |
 | Programme 219 | 524,8 | 524,8 | 524,8 | 521,7 | 524,8 | 529,5 | 521,7 | 529,0 | nc |
 | Total | 578,8 | 580,8 | 578,8 | 584,7 | 570,8 | 580,5 | 572,3 | 580,0 |  |
-<!-- /tableau -->
 
-Source : PAP et RAP - DFAS
+- **Source** : PAP et RAP - DFAS
+<!-- /tableau -->
 
 Pour le programme 219 – Sport, l’ensemble des opérateurs contribue à l’effort de réduction des effectifs sauf le MNS qui augmente ses effectifs de 2 ETPT en 2 ans. Cette progression est particulière et s’inscrit dans une démarche de renforcer l’équipe du musée (à raison d’1 ETP par an pendant 3 ans à compter de 2016), afin de prendre en compte la nouvelle dimension de cet établissement installé à Nice en 2014. A ce jour, le responsable du programme ne disposait pas encore des données relatives à l’exécution 2017.
 
@@ -1445,10 +1421,8 @@ https://www.ccomptes.fr/fr/publications/limpact-pour-letat-du-projet-de-construc
 
 MISSION SPORT, JEUNESSE, VIE ASSOCIATIVE
 
-#### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
-
 <!-- tableau id=p077-t220 pages=77 -->
-Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
+- **Titre** : Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
 
 | N° 2017 | Recommandation formulée au sein de la note d’exécution budgétaire 2017 | Réponse de l’administration | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- |

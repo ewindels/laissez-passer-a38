@@ -168,10 +168,8 @@ Hors mesure de transferts (32,7 M€) et au-delà des évolutions ci-dessus, la 
 <!-- p. 15 -->
 <!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 15 -->
 
-#### Tableau n° 1 : Comparaison LFI 2019 et LFI 2020 (hors fonds de concours – à périmètre constant)
-
 <!-- tableau id=p015-t189 pages=15 -->
-Tableau n° 1 : Comparaison LFI 2019 et LFI 2020 (hors fonds de concours – à périmètre constant)
+- **Titre** : Tableau n° 1 : Comparaison LFI 2019 et LFI 2020 (hors fonds de concours – à périmètre constant)
 
 | en M€ | Action | Action | UB | Titre | Sous Unité | LFI 2019 › AE | LFI 2019 › CP | LFI 2020 › AE | LFI 2020 › CP | Evolution LFI 2019/LFI 2020 écart en euros écart en % › AE | Evolution LFI 2019/LFI 2020 écart en euros écart en % › CP | Evolution LFI 2019/LFI 2020 écart en euros écart en % › AE | Evolution LFI 2019/LFI 2020 écart en euros écart en % › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -217,9 +215,9 @@ Tableau n° 1 : Comparaison LFI 2019 et LFI 2020 (hors fonds de concours – à 
 | Part du Programme 104 dans la mission IAI |  |  |  |  |  | 21,9% | 24,0% | 22,4% | 23,8% |  |  |  |  |
 | Total mission IAI hors FDC |  |  |  |  |  | 1 866,71 | 1 704,21 | 1 927,29 | 1 811,82 | 60,58 | 107,62 | 3,2% | 6,3% |
 | Total mission IAI hors FDC hors mesure de transfert |  |  |  |  |  |  |  | 1 959,99 | 1 844,52 | 93,28 | 140,32 | 5,0% | 8,2% |
-<!-- /tableau -->
 
-Source : DGEF, février 2021.
+- **Source** : DGEF, février 2021.
+<!-- /tableau -->
 
 ###### 1.1.2.1 Le programme 303 – « Immigration et asile »
 
@@ -301,10 +299,8 @@ Recommandation n° 1 : Revoir la budgétisation et la programmation des crédits
 
 ## 1.2 La gestion des crédits et sa régularité
 
-#### Tableau n° 2 : Mouvements de crédits de la mission IAI
-
 <!-- tableau id=p021-t208 pages=21 -->
-Tableau n° 2 : Mouvements de crédits de la mission IAI
+- **Titre** : Tableau n° 2 : Mouvements de crédits de la mission IAI
 
 | En M€ LFI | Programme AE 1 496 460 666 | 303 CP 1 380 929 352 | Programme AE 431 353 664 | 104 CP 431 414 995 | Total AE 1 927 814 330 | mission CP 1 812 344 347 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -322,9 +318,9 @@ Tableau n° 2 : Mouvements de crédits de la mission IAI
 | Crédits disponibles | 1 571 886 645 | 1 452 731 508 | 410 387 472 | 404 396 843 | 1 982 274 117 | 1 857 128 351 |
 | Crédits consommés | 1 530 310 302 | 1 423 070 925 | 391 858 231 | 391 288 557 | 1 922 168 534 | 1 814 359 482 |
 | Solde | 41 576 343 | 29 660 583 | 18 529 241 | 13 108 286 | 60 105 583 | 42 768 869 |
-<!-- /tableau -->
 
-Source : DGEF février 2021
+- **Source** : DGEF février 2021
+<!-- /tableau -->
 
 ### Une réserve de précaution mobilisée pour le financement de l’accueil des demandeurs d’asile
 
@@ -341,10 +337,8 @@ Les efforts « d’auto-assurance » au sein de la mission, au total, conduisent
 
 Ainsi, pour le programme 303, la totalité de la réserve de précaution a été dégelée le 9 novembre 2020 pour financer les dépenses obligatoires de l’ADA. Concernant le programme 104, la loi de finances rectificatives du 1er décembre 2020 a annulé la totalité de la réserve du programme 104, afin de financer les dépenses de l’action 02 du programme 303. Comme les années précédentes, la totalité des crédits gelés des programmes 303 et 104 a donc été utilisée pour faire face aux dépenses de guichet de la demande d’asile, ce qui illustre le caractère artificiel de cette réserve de précaution.
 
-#### Tableau n° 3 : Évolution de la réserve de précaution
-
 <!-- tableau id=p022-t430 pages=22 -->
-Tableau n° 3 : Évolution de la réserve de précaution
+- **Titre** : Tableau n° 3 : Évolution de la réserve de précaution
 
 | En M€ | Programme 303 › AE | Programme 303 › CP | programme 104 › AE | programme 104 › CP | Mission › AE | Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -354,9 +348,9 @@ Tableau n° 3 : Évolution de la réserve de précaution
 | Dégels pour emploi | 48,05 | 43,43 |  |  | 48,05 | 43,43 |
 | Dégels pour annulation en LFR | 0,00 | 0,00 | 38,73 | 37,84 | 38,73 | 37,84 |
 | Solde | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-<!-- /tableau -->
 
-Source : Cour des comptes ; données DGEF 2021
+- **Source** : Cour des comptes ; données DGEF 2021
+<!-- /tableau -->
 
 Comme en 2017, en 2018 et en 2019, la levée intégrale de la réserve de précaution résultait moins de nécessités imprévisibles apparues en gestion que d’un optimisme exagéré lors de la construction du PLF, et d’une sous-budgétisation identifiée par les gestionnaires eux-mêmes dès la mise en place des crédits de la LFI.
 
@@ -412,7 +406,7 @@ Total Action 01
 0,52 0,52 0,60 0,60 0,08 0,08 14,6% 14,6%
 
 <!-- tableau id=p025-t307 pages=25 -->
-UB3 6 ADA 447,99 447,99 485,16 485,16 37,17 37,17 8,3% 8,3%
+- **Titre** : UB3 6 ADA 447,99 447,99 485,16 485,16 37,17 37,17 8,3% 8,3%
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -462,14 +456,14 @@ Total UB 13 - Informatique
 FONDS DE CONCOURS Gestionnaire
 
 <!-- tableau id=p025-t580 pages=25 -->
-0,36 1,80 3,55 2,68 3,19 0,88 887,6% 48,7%
+- **Titre** : 0,36 1,80 3,55 2,68 3,19 0,88 887,6% 48,7%
 
 | Total Action 04 hors FDC 5,70 5,70 2,91 2,89 -2,79 -2,81 -48,9% Total Action 04 14,62 12,46 9,15 6,09 -5,47 -6,37 -37,4% 1 521,12 1 409,36 1 530,31 1 423,07 9,19 13,71 0,6% | -49,3% -51,1% 1,0% |
 | --- | --- |
 | Fonds de concours rattachés en gestion 2020 24,66 28,43 6,12 6,88 -18,54 -21,56 -75,2% Reports FDC 2021 sur Dépenses FAMI sur crédits nationaux 22,95 18,03 2020 TOTAL FONDS DE CONCOURS 24,66 28,43 29,07 24,91 | -75,8% |
 | Total Programme 303 hors FDC 1 496,46 1 380,93 1 501,25 1 398,16 4,78 17,23 0,3% | 1,2% |
 
-Source : Cour des comptes, données DGEF, février 2021
+- **Source** : Cour des comptes, données DGEF, février 2021
 <!-- /tableau -->
 
 [^3]: 3 et 5 Informatique 3,81 3,81 2,45 1,65 -1,37 -2,16 -35,8% -56,8%
@@ -530,10 +524,8 @@ Conséquences également de la crise sanitaire, 0,25 M€ ont été dépensés s
 <!-- p. 29 -->
 <!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 29 -->
 
-#### Tableau n° 5 : dépenses supplémentaires liées à la crise sanitaire :
-
 <!-- tableau id=p029-t229 pages=29 -->
-Tableau n° 5 : dépenses supplémentaires liées à la crise sanitaire :
+- **Titre** : Tableau n° 5 : dépenses supplémentaires liées à la crise sanitaire :
 
 | Intitulé | Antériorité | Montant (M€) | Fiabilité du chiffrage | Programme |
 | --- | --- | --- | --- | --- |
@@ -549,27 +541,25 @@ Tableau n° 5 : dépenses supplémentaires liées à la crise sanitaire :
 | Surcoût des travaux du CRA liés à l'organisation des chantiers pour respecter le protocole sanitaire, chiffrés par les entreprises | Existant | 0,59 | Moyenne |  |
 | Surcoût des dispositifs sanitaires des Hauts de France | Existant | 1,41 | Moyenne |  |
 | Total |  | 17,96 |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes, données DEGF, février 2021
+- **Source** : Cour des comptes, données DEGF, février 2021
+<!-- /tableau -->
 
 Au total, ce sont 17,96 M€ qui ont été dépensés en plus, au sein de la mission Immigration, asile et intégration, en conséquence de la crise sanitaire.
 
 Les moindres dépenses permises par la crise sanitaire concernent le programme 303, il s’agit d’une baisse au total de 26 M€, résultant à la fois du retard des recrutements prévus à l’Ofpra, freinés par le premier confinement de mars-avril (cf. infra parties 2 et 3), et surtout de la baisse très marquée des reconduites aux frontière, en raison de la fermeture de ces dernières.
 
-#### Tableau n° 6 : moindres dépenses liées à la crise sanitaire
-
 <!-- tableau id=p029-t565 pages=29 -->
-Tableau n° 6 : moindres dépenses liées à la crise sanitaire
+- **Titre** : Tableau n° 6 : moindres dépenses liées à la crise sanitaire
 
 | Intitulé | Montant (M€) | Fiabilité du chiffrage | Programme |
 | --- | --- | --- | --- |
 | Réduction de la SCSP selon les prévisions de dépenses de l'OFPRA | 7,50 | Moyenne | 303 |
 | Activité d'éloignement limitée en lien avec la fermeture des frontières | 19,13 | Moyenne |  |
 | Total | 26,63 |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes, données DGEF, février 2021
+- **Source** : Cour des comptes, données DGEF, février 2021
+<!-- /tableau -->
 
 La crise sanitaire a aussi eu des effets marqués sur le volume des dispositifs déployés en matière d’asile et d’intégration, à la baisse et à la hausse, entraînant des mouvements de crédits difficiles à chiffrer et qui se compensent partiellement.
 
@@ -701,10 +691,8 @@ L’exécution des dépenses en centres d’accueil des demandeurs d’asile (CA
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
 
-#### Tableau n° 7 : Nombre de place dans le dispositif d’hébergement
-
 <!-- tableau id=p040-t176 pages=40 -->
-Tableau n° 7 : Nombre de place dans le dispositif d’hébergement
+- **Titre** : Tableau n° 7 : Nombre de place dans le dispositif d’hébergement
 
 |  | Nombre de places effectives au 31/12/2019 | Nombre de places ouvertes par la circulaire pour 2020 | Nombre de places effectives au 31/12/2020 |
 | --- | --- | --- | --- |
@@ -718,9 +706,9 @@ Tableau n° 7 : Nombre de place dans le dispositif d’hébergement
 | Total | 98 626 | 98 564 | 99 264 |
 | Total hors transfert du CHUM IdF | 90 242 | 90 462 | 91 162 |
 | CPH | 8710 | 8 710 | 8 710 |
-<!-- /tableau -->
 
-Source : DGEF, février 2021
+- **Source** : DGEF, février 2021
+<!-- /tableau -->
 
 Les opérateurs gestionnaires de CADA ont également bénéficié d’une prise en charge des surcoûts occasionnés par la crise sanitaire en termes d’équipements d’hygiène, ainsi que des primes exceptionnelles versées à leurs salariés. Les montants remboursés aux opérateurs représentent 4,2 M€.
 
@@ -834,10 +822,8 @@ Les crédits de la subvention pour charges de service public (SCSP) de l’Ofii 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
 
-#### Tableau n° 8 : Évolution des crédits du programme 104 depuis 2018
-
 <!-- tableau id=p048-t177 pages=48 -->
-Tableau n° 8 : Évolution des crédits du programme 104 depuis 2018
+- **Titre** : Tableau n° 8 : Évolution des crédits du programme 104 depuis 2018
 
 |  |  |  |  |  | 2018 › PAP › AE | 2018 › PAP › AE | 2018 › PAP › CP | 2018 › PAP › CP | 2018 | 2018 › RAP › AE | 2018 › RAP | 2018 › RAP › CP | 2019 › PAP › AE | 2019 › PAP › AE | 2019 › PAP › CP | 2019 › PAP › CP | 2019 | 2019 › RAP › AE | 2019 › RAP | 2019 › RAP › CP | 2020 › PAP › AE | 2020 › PAP › AE | 2020 › PAP › CP | 2020 › PAP › CP | 2020 | 2020 › Exécuté › AE | 2020 › Exécuté | 2020 › Exécuté › CP | 2021 › PAP › AE | 2021 › PAP › AE | 2021 › PAP › CP | 2021 › PAP › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -859,9 +845,9 @@ Tableau n° 8 : Évolution des crédits du programme 104 depuis 2018
 |  | Total Prog 104 |  |  |  |  | 336,19 |  | 336,32 |  | 302,99 |  | 303,04 |  | 447,5 |  | 447,5 |  | 386,91 |  | 386,33 |  | 531,16 |  | 531,22 |  | 391,86 |  | 391,29 |  | 433,27 |  | 433,33 |
 |  | FDC P104 |  |  |  |  | 54,47 |  | 54,64 |  | 34,07 |  | 33,97 |  | 33,89 |  | 33,89 |  | 33,35 |  | 33,42 |  | 93,66 |  | 93,66 |  | 43,43 |  | 43,33 |  | 43,06 |  | 43,06 |
 |  | Total Hors FDC |  |  |  |  | 281,72 |  | 281,69 |  | 268,92 |  | 269,07 |  | 413,61 |  | 413,66 |  | 353,57 |  | 352,91 |  | 437,50 |  | 437,57 |  | 348,43 |  | 347,96 |  | 390,21 |  | 390,27 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données de la DGEF (février 2021). Les chiffres du tableau ci-dessous n’intègrent pas les amendements votés dans la loi de finances pour 6,2 M€. Ils sont conformes au PAP.
+- **Source** : Cour des comptes à partir des données de la DGEF (février 2021). Les chiffres du tableau ci-dessous n’intègrent pas les amendements votés dans la loi de finances pour 6,2 M€. Ils sont conformes au PAP.
+<!-- /tableau -->
 
 <!-- p. 49 -->
 <!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 49 -->
@@ -895,34 +881,30 @@ Accompagnement des réfugiés », les opérateurs gestionnaires de CPH ont par a
 
 L’année 2020 devait être la première année pleine d’application du CIR rénové. Dans cette perspective, le budget initial de l’Ofii avait pris en compte un besoin financier pour 2020 en hausse de près de 52 M€ par rapport au montant exécuté en 2019. Compte tenu de la situation sanitaire, les dépenses des formations linguistiques et civiques apparaissent en sous-exécution de 44,6 M€ soit – 38%.
 
-#### Tableau n° 9 : Coût des formations civiques et linguistiques
-
 <!-- tableau id=p050-t406 pages=50 -->
-Tableau n° 9 : Coût des formations civiques et linguistiques
+- **Titre** : Tableau n° 9 : Coût des formations civiques et linguistiques
 
 | En M€ (CP) | Exé 2018 | Exé 2019 | BI 2020 | Exé 2020 |
 | --- | --- | --- | --- | --- |
 | Formations linguistiques | 49,13 | 50,55 | 94,81 | 56,38 |
 | Formations civiques | 8,14 | 13,97 | 21,66 | 15,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données de la DGEF
+- **Source** : Cour des comptes à partir des données de la DGEF
+<!-- /tableau -->
 
 Cette situation tient d’une part à une baisse du nombre de CIR signés et d’autre part à la non réalisation complète de ceux-ci.
 
 Si le nombre de signatures de CIR a augmenté de +3 % au cours des mois de janvier et février 2020 par rapport à la même période en 2019, le confinement intervenu le 17 mars 2020 a stoppé cette dynamique. Au 31 décembre 2020, 78 764 CIR ont été signés en baisse de 27 % par rapport au nombre de CIR signés en 2019.
 
-#### Tableau n° 10 : Nombre de CIR signés par an 2018 - 2020
-
 <!-- tableau id=p050-t605 pages=50 -->
-Tableau n° 10 : Nombre de CIR signés par an 2018 - 2020
+- **Titre** : Tableau n° 10 : Nombre de CIR signés par an 2018 - 2020
 
 |  | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- |
 | Nbre CIR | 97 940 | 107 402 | 78 764 |
-<!-- /tableau -->
 
-Source : DGEF
+- **Source** : DGEF
+<!-- /tableau -->
 
 Par ailleurs, la réalisation des formations des CIR déjà signés a été profondément impactée.
 
@@ -1000,10 +982,8 @@ L’objectif n°2 « améliorer l’efficacité du traitement des dossiers de na
 
 En tout état de cause, compte tenu de l’évolution régulière des indicateurs, une analyse des résultats sur série longue ne présente pas d’intérêt.
 
-#### Tableau n° 11 : Principaux indicateurs du programme 104
-
 <!-- tableau id=p054-t227 pages=54 -->
-Tableau n° 11 : Principaux indicateurs du programme 104
+- **Titre** : Tableau n° 11 : Principaux indicateurs du programme 104
 
 |  |  | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- |
@@ -1033,19 +1013,17 @@ La mission finance deux opérateurs : l’Office français de protection des ré
 
 ### Les subventions pour charges de service public
 
-#### Tableau n° 12 : Les subventions pour charges de service public
-
 <!-- tableau id=p055-t359 pages=55 -->
-Tableau n° 12 : Les subventions pour charges de service public
+- **Titre** : Tableau n° 12 : Les subventions pour charges de service public
 
 |  | LFI 2017 | Exéc. 2017 | LFI 2018 | Exéc. 2018 | LFI 2019 | Exéc. 2019 | LFI 2020 | Exéc. 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ofpra | 65 | 63,2 | 69,9 | 67,9 | 70,6 | 70 | 91,67 | 81,92 |
 | Ofii | 163,0 | 113,8 | 180,9 | 173,9 | 238,5 | 194,6 | 244,4 | 174,9 |
 | Total | 228,0 | 177,0 | 250,8 | 241,8 | 309,1 | 264,6 | 336,1 | 256,8 |
-<!-- /tableau -->
 
-Source : Dépafi et DGEF, février 2021
+- **Source** : Dépafi et DGEF, février 2021
+<!-- /tableau -->
 
 Pour le programme 303, les crédits prévus en LFI 2020 pour l’Ofpra s’élèvent à 91,7 M€ et sont en très nette augmentation (+ 21,1 M€) par rapport à la LFI 2019.
 
@@ -1084,15 +1062,15 @@ Cette année encore, l’Ofii confirme son rôle d’amortisseur budgétaire au 
 #### Tableau n° 13 : Exécution du budget des opérateurs Ofii et Ofpra
 
 <!-- tableau id=p057-t190 pages=57 -->
-2017- 2020
+- **Titre** : 2017- 2020
 
 | (En M€) | Ofii › Exé 2017 | Ofii › Exé 2018 | Ofii › Exé 2019 | Ofii › Exé 2020 | Ofpra › Exé 2017 | Ofpra › Exé 2018 | Ofpra › Exé 2019 | Ofpra › Exé 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Recettes | 147,8 | 233,38 | 232,12 | 220,19 | 63,91 | 68,83 | 71,7 | 83,4 |
 | Dépenses | 196,67 | 224,42 | 228,55 | 228,83 | 66,93 | 71,25 | 69,1 | 78,8 |
-<!-- /tableau -->
 
-Source : DEPAFI et DGEF, février 2021.
+- **Source** : DEPAFI et DGEF, février 2021.
+<!-- /tableau -->
 
 ### Les dépenses de personnel
 
@@ -1117,18 +1095,16 @@ Le plan a été pratiquement finalisé entre septembre et octobre 2020, avec l�
 
 Néanmoins, ces arrivées ne permettront pas une réduction des délais rapide, dans la mesure où l’exercice de fonctions d’instruction des demandes d’asile nécessite un programme de formation de trois mois. Accompagné d’une montée en charge progressive les nouveaux agents ne sont pleinement opérationnels qu’au bout de six mois. Dans ce contexte, l’Office doit attacher une importance au suivi du turn-over de ses effectifs pour garantir une baisse des délais de traitement.
 
-#### Tableau n° 14 : Le turnover de 2016 à 2020
-
 <!-- tableau id=p058-t305 pages=58 -->
-Tableau n° 14 : Le turnover de 2016 à 2020
+- **Titre** : Tableau n° 14 : Le turnover de 2016 à 2020
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- |
 | Effectif physique au 31 déc. | 695 | 804 | 808 | 886 | 1016 |
 | Turn-over | 14% | 11% | 15% | 19% | 18% |
-<!-- /tableau -->
 
-Source : DGEF (données de févier 2021).
+- **Source** : DGEF (données de févier 2021).
+<!-- /tableau -->
 
 #### Graphique n° 7 : Exécution du plafond d’emplois des opérateurs (en ETPT)
 
@@ -1167,18 +1143,16 @@ Cette baisse du plafond d’emplois en 2020 est à mettre en relation avec le d�
 
 Ces dernières années, l’Ofii a bénéficié d’une augmentation régulière de son plafond d’emploi pour remplir les nouvelles missions relatives au contrôle de l’ADA, l’armement des équipes mobiles et des centres d’accueil et d’examen des situations (CAES) et les mesures décidées à l’occasion du comité interministériel à l’intégration (C2I) du 5 juin 2018.
 
-#### Tableau n° 15 : Les plafonds d’emplois prévus et exécutés par les opérateurs
-
 <!-- tableau id=p059-t280 pages=59 -->
-Tableau n° 15 : Les plafonds d’emplois prévus et exécutés par les opérateurs
+- **Titre** : Tableau n° 15 : Les plafonds d’emplois prévus et exécutés par les opérateurs
 
 | ETPT | 2016 › LFI | 2016 › Exéc. | 2017 › LFI | 2017 › Exéc. | 2018 › LFI | 2018 › Exéc. | 2019 › LFI | 2019 › Exéc. | 2020 › LFI | 2020 › Exéc. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ofpra | 640 | 620 | 780 | 774 | 795 | 793,1 | 805 | 868,6 | 1 005 | 910,35 |
 | Ofii | 970 | 919 | 1049 | 1 024 | 1 084 | 1 080,5 | 1 179 | 1 134,5 | 1 168 | 1 143,7 |
-<!-- /tableau -->
 
-Source : DEPAFI et DGEF, février 2021
+- **Source** : DEPAFI et DGEF, février 2021
+<!-- /tableau -->
 
 ### Les méthodes de travail durant l’année 2020 et la crise sanitaire
 
@@ -1301,10 +1275,8 @@ Compte tenu de leurs montants, les fonds de concours jouent un rôle important s
 
 Ces fonds de concours proviennent pour l’essentiel des fonds européen Asile, immigration et intégration (FAMI) et du Fonds pour la sécurité intérieure (FSI) dont la DGEF est autorité responsable. Ils participent au financement de projets dans le domaine de l’asile (accueil, orientation, accompagnement des demandeurs d’asile), de l’intégration (accès à l’emploi et au logement), des visas, ou de la réinstallation et du retour dans le pays d’origine des étrangers en situation irrégulière). Cette prévision a été largement prise en défaut puisqu’en exécution, ces fonds de concours n’ont atteint que 29,83 M€ en CP, soit 82 % de moins que les montants inscrits au PAP 2020. Par ailleurs, la mission Immigration, Asile et intégration a contribué à hauteur de 38,9 M€ à la réalisation des opérations européennes en substitution des crédits FAMI/FSI qui devaient initialement être versés.
 
-#### Tableau n° 17 : Fonds de concours 2020
-
 <!-- tableau id=p064-t348 pages=64 -->
-Tableau n° 17 : Fonds de concours 2020
+- **Titre** : Tableau n° 17 : Fonds de concours 2020
 
 |  |  | PAP › AE | PAP › CP | Exécution › AE | Exécution › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -1319,9 +1291,9 @@ Tableau n° 17 : Fonds de concours 2020
 | › Mission | FDC rattachés en gestion 2020 |  |  | 28,86 | 29,83 |
 | IAI |  | 163,05 | 163,05 |  |  |
 |  | Total opérations FAM/FSI |  |  | 72,49 | 68,24 |
-<!-- /tableau -->
 
-Source : PAP 2020 et DGEF. * un écart apparaît entre les chiffres annoncés par programme (18,03 M€ et 20,4 M€) et les chiffres annoncés au niveau de la mission (38,9 M€).
+- **Source** : PAP 2020 et DGEF. * un écart apparaît entre les chiffres annoncés par programme (18,03 M€ et 20,4 M€) et les chiffres annoncés au niveau de la mission (38,9 M€).
+<!-- /tableau -->
 
 <!-- p. 65 -->
 <!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 65 -->
@@ -1412,10 +1384,8 @@ Rapport public thématique - L’entrée, le séjour et le premier accueil des p
 <!-- p. 71 -->
 <!-- entete-page: MISSION IMMIGRATION, ASILE ET INTEGRATION 71 -->
 
-### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
-
 <!-- tableau id=p071-t200 pages=71-72 -->
-Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
+- **Titre** : Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2019 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |

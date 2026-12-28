@@ -30,7 +30,6 @@ NOR : MTRX1834337L/Bleue-2
 19 décembre 2018
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 # TABLE DES MATIÈRES
 
@@ -43,7 +42,6 @@ Article 2 – Anticipation de l’exonération des heures supplémentaires _____
 Article 3 -  Rétablissement de la CSG à 6,6% pour certains titulaires de revenus de remplacement __________________________________________________________________________ 21
 
 <!-- p. 4 -->
-<!-- pied-page: 4 -->
 
 # INTRODUCTION GÉNÉRALE
 
@@ -56,7 +54,6 @@ Précisées ces derniers jours par le Premier ministre, ces mesures apportent, a
 -Permettre à tous les salariés et les fonctionnaires qui réalisent des heures supplémentaires de ne plus payer ni cotisations ni impôt sur le revenu sur ces heures dès le 1er janvier 2019 ; - Augmenter les rémunérations au niveau du SMIC de 100€, via le renforcement de la prime d’activité ; - Permettre aux entreprises de verser, pour les salariés rémunérés moins de trois fois le SMIC (soit jusqu’à 3600 euros par mois), une prime exceptionnelle exonérée, jusqu’à 1000 euros, de cotisations et d’impôts ; - Ramener enfin la CSG au taux de 6,6% pour la moitié des retraités concernés par la hausse de 1,7 point de en 2018 (qui s’appliquerait à compter d’un seuil de 2000 euros de pensions pour un retraité célibataire n’ayant pas d’autre source de revenu) Le présent projet donne donc, pour celles qui le nécessitent, une traduction législative à ces mesures. Le Gouvernement remettra par ailleurs au Parlement un rapport sur la revalorisation exceptionnelle de la prime d’activité au 1er janvier 2019, six mois après la promulgation de la présente loi.
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 ## Article 1 : Prime exceptionnelle de pouvoir d’achat
 
@@ -81,7 +78,6 @@ La création d’une exonération de cotisations et contributions sociales ou d�
 L’exonération pourrait porter sur les seules cotisations sociales. L’incitation pour les entreprises à verser ce type de prime serait alors préservée mais en l’absence d’exonération de contributions sociales (CSG-CRDS) et d’impôt sur le revenu, le gain aurait été alors moindre pour le salarié. Par exemple, pour un salarié non assujetti à l’impôt sur le revenu, l’exonération de CSG et de CRDS permet un gain annuel supplémentaire de pouvoir d’achat de 95 € pour une prime de 1000 € bruts versée par l’employeur. Ce gain est encore renforcé pour un salarié assujetti à l’impôt sur le revenu.
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 ## Option 2 : mettre en place une prime liée aux revenus distribués.
 
@@ -110,7 +106,6 @@ Très proche des précédents dispositifs de prime exceptionnelle, l’option re
 [^1]: 1 DARES, Analyse de juillet 2015.
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 ## 4. ANALYSE DES IMPACTS DES DISPOSITIONS ENVISAGÉES
 
@@ -133,7 +128,6 @@ L’exonération de cotisation et contribution crée une incitation forte pour l
 Dès lors que les primes n’auraient pas été versées sans ce dispositif, son impact  est neutre pour les finances publiques. Dès lors, il ne déroge pas aux règles de compensation prévues à l’article L.131-7 du code de la sécurité sociale,
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 ## IMPACTS SUR LES PARTICULIERS
 
@@ -162,7 +156,6 @@ En ce qui concerne les collectivités d’outre-mer, l’exonération de cotisat
 La mesure proposée ne nécessite pas de mesures réglementaires d’application.
 
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
 
 ## Article 2 – Anticipation de l’exonération des heures supplémentaires
 
@@ -183,7 +176,6 @@ Le montant net imposable de ces rémunérations est également pris en compte po
 Enfin, à compter du 1er janvier 2019, compte-tenu de l’entrée en vigueur du prélèvement à la source de l’impôt sur le revenu, le montant imposable de la rémunération de l’heure supplémentaire ou complémentaire et de sa majoration, diminué des cotisations et contributions sociales et assimilées déductibles ainsi que d’une fraction de la CSG, sera soumis à la retenue à la source effectuée par l’employeur.
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 ## 1.2 NÉCESSITÉ DE LÉGIFÉRER ET OBJECTIFS POURSUIVIS
 
@@ -202,7 +194,6 @@ La mesure aurait un coût pour les finances publiques de 3,8 Md€ en année ple
 [^2]: 2 Enquête sur le coût de la main d’œuvre et la structure des salaires (https://dares.travail-emploi.gouv.fr/dares-etudes-et-statistiques/statistiques-de-a-a-z/article/les-heures-supplementaires-remunerees).
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
 
 ## 2. OPTIONS POSSIBLES ET MESURE RETENUE
 
@@ -233,7 +224,6 @@ La mesure n’aura aucune incidence sur les droits sociaux pour les assurés en 
 L’exonération d’impôt sur le revenu concerne le même champ que la mesure portée par l’article 7 de la loi de financement de la sécurité sociale pour 2019, soit les périodes de travail ainsi définies :
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 - Les heures supplémentaires telles que définies aux articles L.3121-28 à L.3121-39 du code du travail : heures de travail accomplies, à la demande de l'employeur, au-delà de la durée légale, heures de travail accomplies au-delà de la durée applicable à l’entreprise en application d’une convention ou d’un accord d’entreprise, etc. ;
 - lorsqu'est mis en place un dispositif d'aménagement du temps de travail sur une période de référence supérieure à la semaine, les heures supplémentaires décomptés à l’issue de cette période de référence (article L. 3121-41 du même code) ;
@@ -264,7 +254,6 @@ Le IV de l’article 1417 du code général des impôts qui définit les éléme
 Cette mesure a vocation à renforcer la valeur travail, afin de stimuler l’activité économique et la demande de biens et services, d’augmenter le pouvoir d’achat des salariés, ainsi que l’offre de travail. En stimulant également le pouvoir d’achat des ménages, et notamment de ceux dont la propension marginale à consommer est la plus importante, la mesure est susceptible d’avoir des effets positifs à court terme sur l’activité économique.
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 - Pour les actifs du secteur privé (données hors secteur agricole)
 
@@ -300,14 +289,13 @@ Sur la base des données 2015 de la DARES, le gain moyen par salarié lié à l�
 | Activités financières et d'assurance ; activités immobilières | 46 394 | 74 | 19,0 | 1 407 | 159 |
 | Activités scientifiques et techniques; services administratifs et de soutien | 36 007 | 106 | 16,2 | 1 710 | 193 |
 | Enseignement, santé, action sociale, activités récréatives | 29 071 | 72 | 15,3 | 1 106 | 125 |
-<!-- /tableau -->
 
-Sources : calculs DSS à partir de données DARES 2015
+- **Source** : calculs DSS à partir de données DARES 2015
+<!-- /tableau -->
 
 Le gain net par salarié de l’exonération de cotisations salariales correspond au taux d’exonération et est donc, pour un salarié non-cadre du secteur privé, de 11,3 % de la rémunération brute de son heure supplémentaire.
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 Sur la base d’une moyenne de 109 heures supplémentaires effectuées par an, le gain annuel pour un salarié au SMIC est de 155 € par an sur le volet social. Pour un salarié à 1,8 SMIC, il est de 279 € sur le volet social.
 
@@ -322,9 +310,9 @@ Sur la base d’une moyenne de 109 heures supplémentaires effectuées par an, l
 | supérieur à 71 898 € et inférieur ou égal à 152 260 € | 41% | 394 977 | 1% |
 | supérieur à 152 260 € | 45% | 71 215 | 0% |
 | TOTAL |  | 37 889 181 | 100% |
-<!-- /tableau -->
 
-Source : Ministère de l'Action et des Comptes Publics - DGFiP, données statistiques
+- **Source** : Ministère de l'Action et des Comptes Publics - DGFiP, données statistiques
+<!-- /tableau -->
 
 (1) Le quotient familial se détermine par le rapport entre le revenu net imposable et le nombre de parts. Cependant, un plafonnement limitant l'avantage fiscal résultant de l'application du quotient familial est fixé chaque année par la Loi de Finances.
 
@@ -335,12 +323,9 @@ Au total, en année pleine, le gain de pouvoir d’achat lié à ces mesures sur
 [^3]: 3 Du fait de la décote et de la réduction d’impôt créée en 2017, le taux marginal d’imposition peut être supérieur à 14 % pour les foyers proches du seuil d’entrée dans l’impôt sur le revenu. Le gain lié à la mesure sera donc relativement plus élevé pour ces foyers fiscaux.
 
 <!-- p. 16 -->
-<!-- pied-page: 16 -->
-
-## Estimation des gains pour différents niveaux de rémunération (secteur privé)
 
 <!-- tableau id=p016-t170 pages=16 -->
-Estimation des gains pour différents niveaux de rémunération (secteur privé)
+- **Titre** : Estimation des gains pour différents niveaux de rémunération (secteur privé)
 
 | Statut du salarié | Salaire horaire brut de base | Rémunération brute d'une heure supplémentaire (taux de majoration de 25%) | Taux des cotisations exonérées | Gain par heure supplémentaire effectuée › Gain net pour le salarié de l'exonération de cotisations | Gain annuel pour 109 heures supplémentaires effectuées › Gain net pour le salarié de l'exonération de cotisations | Gain annuel pour 109 heures supplémentaires effectuées › Gain net pour le salarié de l'exonération dd'impôt sur le revenu | Gain annuel pour 109 heures supplémentaires effectuées › Gain net pour le salarié de l'exonération de cotisations et d'impôt sur le revenu | Gain mensuel total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -365,14 +350,11 @@ Dans la fonction publique hospitalière, le taux de recours global est estimé �
 Dans la fonction publique territoriale, le taux de recours global est estimé à 33 %, avec une moyenne de 21 heures supplémentaires par an. Une fois encore, ces chiffres diffèrent sensiblement entre corps : parmi les professions effectuant le plus d’heures supplémentaires, la police municipale se distingue avec 96 heures supplémentaires par an en moyenne.
 
 <!-- p. 17 -->
-<!-- pied-page: 17 -->
 
 Le gain net annuel par agent dépend des cotisations qui sont exonérées. Pour les fonctionnaires, qui ne sont pas soumis aux cotisations sociales de base sur la rémunération de leurs heures supplémentaires, l’exonération ne porterait que sur la cotisation au régime de retraite additionnel de la fonction publique, ce qui représente 5 % de la rémunération. Pour les contractuels de la fonction publique, l’exonération porterait sur les cotisations de retraite de base et complémentaire (IRCANTEC), soit 10,1 % pour une rémunération inférieure au plafond de la sécurité sociale. Le tableau ci-dessous fournit quelques cas-types pour la fonction publique d’État :
 
-## Estimation des gains pour différents niveaux de rémunération (secteur public)
-
 <!-- tableau id=p017-t207 pages=17 -->
-Estimation des gains pour différents niveaux de rémunération (secteur public)
+- **Titre** : Estimation des gains pour différents niveaux de rémunération (secteur public)
 
 | Statut de l'agent | Traitement indiciaire brut mensuel | dont heures supplémentaires | Taux des cotisations exonérées | Gain net mensuel pour le fonctionnaire hors effet de l'exonération d'impôt sur le revenu | Gain net annuel pour le fonctionnaire hors effet de l'exonération d'impôt sur le revenu |
 | --- | --- | --- | --- | --- | --- |
@@ -395,7 +377,6 @@ Pour le secteur privé hors agricole, l’évaluation est basée sur un taux de 
 Le coût de l’exonération d’impôt sur le revenu est estimé à 1,9 Md€ en année pleine, mais à 1,0 Md€ seulement en 2019. Cet effet partiel en 2019 de la défiscalisation est lié au prélèvement à la source, qui permet aux ménages de bénéficier d’emblée d’une partie de l’effet de la mesure puisque le taux de prélèvement à la source ne s’appliquera pas sur ces revenus. L’effet en année pleine résulte quant à lui de la minoration de l’impôt sur le revenu qui sera constatée en 2020 du fait de la réduction du revenu imposable des personnes qui réalisent des heures supplémentaires.
 
 <!-- p. 18 -->
-<!-- pied-page: 18 -->
 
 Par ailleurs, le coût en 2019 dépendra de la capacité des employeurs à distinguer intégralement et immédiatement ces heures supplémentaires des autres heures travaillées. Or ce ne sera vraisemblablement pas le cas pour tous les salariés dès janvier 2019, et pour toutes les modalités de réalisation des heures supplémentaires.
 
@@ -408,7 +389,7 @@ Le plafonnement annuel des heures supplémentaires pour l’application de l’e
 Sur la base de ces données et de ces hypothèses, le coût global pour les finances publiques et les finances sociales est estimé à 3,0 Md€ en 2019 puis à 3,8 Md€ en 2020.
 
 <!-- tableau id=p018-t472 pages=18 -->
-Le tableau ci-dessous présente le surcoût pour les finances publiques en écart au coût de la mesure portée par l’article 7 de la loi de financement de la sécurité sociale pour 2019 :
+- **Titre** : Le tableau ci-dessous présente le surcoût pour les finances publiques en écart au coût de la mesure portée par l’article 7 de la loi de financement de la sécurité sociale pour 2019 :
 
 | Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en Md€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2018 (rectificatif) | Impact financier en droits constatés (en Md€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2019 | Impact financier en droits constatés (en Md€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2020 | Impact financier en droits constatés (en Md€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2021 | Impact financier en droits constatés (en Md€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -420,7 +401,6 @@ Le tableau ci-dessous présente le surcoût pour les finances publiques en écar
 Le coût indiqué dans le tableau ci-dessus est un coût au niveau de l’ensemble des administrations publiques. Cette présentation ne prend pas en compte le fait que, en application de l’article L. 131-7 du code de la sécurité sociale, auquel le projet ne déroge pas, le coût pour la sécurité sociale doit faire l’objet d’une compensation par crédits budgétaires sauf à ce qu’une autre compensation soit prévue ou qu’une disposition de LFSS prévoie explicitement la non compensation. Les conséquences financières seront en tout état de cause tirées dans les prochains projets de loi de financement de la sécurité sociale et de finances.
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
 
 ## 3.3 IMPACTS SUR LES SERVICES ADMINISTRATIFS
 
@@ -447,7 +427,6 @@ Afin de suivre la limite annuelle d’exonération spécifique à l’impôt sur
 Dès lors qu'en cas de pluralité de contrats, chaque employeur ne peut connaître l'ensemble des rémunérations des heures supplémentaires et complémentaires versées au cours de l'année, chacun d'eux appréciera séparément la fraction excédant le plafond d'exonération afin de l'assujettir, le cas échéant, à la retenue à la source.
 
 <!-- p. 20 -->
-<!-- pied-page: 20 -->
 
 Exemple : Un contribuable employé à temps plein au cours de l’année civile perçoit d’un employeur, chaque mois, une rémunération (incluant la majoration) correspondant à des heures supplémentaires éligibles à la réduction de cotisations salariales pour un montant de 600 € chaque mois. L'employeur prélèvera de la retenue à la source à compter du mois de septembre à hauteur de 400 sur la rémunération des heures supplémentaires puis sur une assiette de 600 € en octobre, novembre et en décembre.
 
@@ -462,7 +441,6 @@ En revanche, elle n’est pas applicable en Polynésie française, en Nouvelle-C
 [^4]: 4 Article 95 ZO de l’annexe II au code général des impôts.
 
 <!-- p. 21 -->
-<!-- pied-page: 21 -->
 
 ## Article n° 3 : Rétablissement de la CSG à 6,6% pour certains titulaires de revenus de remplacement
 
@@ -487,7 +465,6 @@ L’article 8 de la LFSS pour 2018 a relevé le taux de la CSG de 1,7 point. Par
 En 2018, le régime suivant a donc été appliqué aux pensions de retraite ou d’invalidité, allocations de chômage (pour une personne en métropole) :
 
 <!-- p. 22 -->
-<!-- pied-page: 22 -->
 
 <!-- tableau id=p022-t071 pages=22 -->
 |  |  |
@@ -515,14 +492,13 @@ Le dispositif proposé consiste, pour les retraités les plus modestes, à reven
 [^5]: 5 Les revenus de remplacement sont exclus de l’assiette des cotisations sociales définie à l’article L. 242-1 du code de la sécurité sociale. 6 Parmi les revenus de remplacement seules les allocations de chômage bénéficient de l’abattement d’assiette de 1,75 % au titre des frais professionnels. Les contributions à la charge des allocataires de l’assurance chômage peuvent être réduites en tout ou partie si leur prélèvement a pour effet de porter le montant de l’allocation versée en-deçà du montant du SMIC brut.
 
 <!-- p. 23 -->
-<!-- pied-page: 23 -->
 
 Pour un retraité célibataire n’ayant pas d’autre source de revenus que sa pension de retraite et dont le montant net de pension est compris entre environ 1 300 € et 2 000 €7, le taux de CSG passera donc de 8,3% à 6,6%. Cette mesure concernera les bénéficiaires de revenus de remplacement dont le RFR N-2 se situe entre 14 548 € et 22 580 € (34 636 € pour un couple).
 
 Par ailleurs, et comme avant 2018, les personnes assujetties à la CSG à 6,6 % le seront également à la contribution de solidarité pour l’autonomie et à la contribution de 1 % sur les retraites complémentaires, seuls les retraités assujettis à 3,8 % étant exonérés de ces deux contributions.
 
 <!-- tableau id=p023-t274 pages=23 -->
-De même le niveau de CSG déductible du revenu imposable sera rétabli au niveau de 2017, soit 4,2 points.
+- **Titre** : De même le niveau de CSG déductible du revenu imposable sera rétabli au niveau de 2017, soit 4,2 points.
 
 | Seuils applicables pour la CSG 2019 en métropole | Seuil de RFR N-2 | Valeur de la demi-part supplémentaire |
 | --- | --- | --- |
@@ -543,7 +519,6 @@ La présente mesure conduira à la modification de la rédaction des articles L.
 [^7]: 7 Pour une personne de moins de 65 ans.
 
 <!-- p. 24 -->
-<!-- pied-page: 24 -->
 
 ## 4.2 IMPACTS ÉCONOMIQUES ET FINANCIERS
 
@@ -568,7 +543,6 @@ Le coût indiqué dans le tableau ci-dessous est un coût au niveau de l’ensem
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- pied-page: 25 -->
 
 Le nombre de foyers fiscaux bénéficiaires de la mesure de rétablissement du taux de CSG à 6,6 % est d’environ 3,8 millions (soit 5,0 millions de retraités).
 
@@ -591,7 +565,6 @@ Les gains ne seront pas immédiatement perceptibles pour les assurés puisque le
 Le gain moyen hors effet impôt sur le revenu s’établit à 448 € par foyer. Les déciles de gains, et les gains par déciles de RFR des mesures CSG prévues pour 2019 (en PLFSS 2019 et dans le présent projet de loi) sont présentés ci-dessous :
 
 <!-- p. 26 -->
-<!-- pied-page: 26 -->
 
 <!-- tableau id=p026-t075 pages=26 -->
 | Déciles de gains | Gagnants Nombre (milliers) Montant (M€) | Gagnants Nombre (milliers) Montant (M€) |
@@ -623,9 +596,9 @@ Le gain moyen hors effet impôt sur le revenu s’établit à 448 € par foyer.
 | 09. 18 404 € < RFR par part <= 20 287 € | 387 | 152 |
 | 10. RFR par part > 20 287 € | 387 | 202 |
 | TOTAL | 3 871 | 1 733 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 ## 5. CONSULTATIONS ET MODALITÉS D’APPLICATION
 
@@ -636,7 +609,6 @@ Les conseils d’administration de l’ACOSS, de la CNAF et de la CNAV, le conse
 .
 
 <!-- p. 27 -->
-<!-- pied-page: 27 -->
 
 ## 5.2 MODALITÉS D’APPLICATION
 
@@ -646,10 +618,8 @@ Les mesures entreront en vigueur au 1er janvier 2019. Néanmoins, le taux de 6,6
 
 Étant donné ce décalage entre date d’entrée en vigueur et application technique, une date de régularisation sera spécifiée par décret, de manière à arrêter de manière transparente la date de matérialisation des gains de pouvoir d’achat des retraités concernés.
 
-## 5.2.2 Application dans l’espace
-
 <!-- tableau id=p027-t275 pages=27 -->
-5.2.2 Application dans l’espace
+- **Titre** : 5.2.2 Application dans l’espace
 
 | Départements et Régions d'Outre-mer | Départements et Régions d'Outre-mer |
 | --- | --- |
@@ -666,7 +636,7 @@ Les mesures entreront en vigueur au 1er janvier 2019. Néanmoins, le taux de 6,6
 La présente mesure fera l’objet d’un décret fixant les modalités et la date de régularisation du trop versé par les personnes dont les revenus sont assujettis au taux de 6,6 % au 1er janvier 2019 en application de la présente mesure.
 
 <!-- tableau id=p027-t570 pages=27 -->
-Annexe : version consolidée des articles modifiés
+- **Titre** : Annexe : version consolidée des articles modifiés
 
 | Article L. 131-8 actuel du code de la sécurité sociale | Article L. 131-8 modifié du code de la sécurité sociale |
 | --- | --- |
@@ -674,7 +644,6 @@ Annexe : version consolidée des articles modifiés
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- pied-page: 28 -->
 
 44,97 % ;
 
@@ -741,7 +710,6 @@ d) A l'organisme mentionné au premier alinéa de l'article L. 5427-1 du code du
 e) Au fonds mentionné à l’article L. 135-1 du code de la sécurité sociale pour la contribution sur les revenus de sécurité sociale pour la contribution sur les revenus de remplacement mentionnée au 2° du II de l’article L. 136-8 pour la part correspondant à un taux de 1,72 % ;
 
 <!-- p. 29 -->
-<!-- pied-page: 29 -->
 
 f) A la Caisse nationale de solidarité pour l’autonomie pour les contributions mentionnées au 1° du I de l’article L. 136-8 du présent code pour la part correspondant à un taux de 0,23 % » ;
 
@@ -804,7 +772,6 @@ b) Au régime d'allocations viagères des gérants de débits de tabac, pour une
 L'Agence centrale des organismes de sécurité sociale
 
 <!-- p. 30 -->
-<!-- pied-page: 30 -->
 
 <!-- tableau id=p030-t071 pages=30 -->
 |  |
@@ -861,7 +828,6 @@ III.- Par dérogation au I et au II, sont assujettis à la contribution sociale 
 2° D'autre part, dont les revenus définis au IV de l’article 1417 du code général des impôts perçus l’avant-dernière ou l’antépénultième année sont inférieurs à 14 548 € pour la première part de quotient familial, majorée de 3 884 € pour chaque demi-part supplémentaire. Pour la Martinique, la Guadeloupe et La Réunion, les montants des revenus sont fixés à 15 915 € pour la première part, majorés de 4 271 € pour la première demi-part et 3 884 € pour chaque demi-part supplémentaire à compter de la deuxième. Pour la Guyane et Mayotte, ces montants sont fixés, respectivement, à 16 474 €, 4 414 € et 3 838 €.
 
 <!-- p. 31 -->
-<!-- pied-page: 31 -->
 
 Les seuils mentionnés au présent III sont revalorisés au 1er janvier de chaque année, conformément à l'évolution en moyenne annuelle des prix à la consommation, hors tabac, constatée pour l'avant-dernière année et arrondis à l'euro le plus proche, la fraction d'euro égale à 0,50 étant comptée pour 1.
 
@@ -892,7 +858,6 @@ Les produits affectés à la Caisse nationale de solidarité pour l'autonomie so
 1° bis Une contribution au taux de 0,3 % due sur les avantages de retraite et d'invalidité ainsi que sur les allocations de préretraite qui ne sont pas assujetties à la contribution mentionnée au 2° et sont perçues par les personnes dont le montant des revenus de l'avant-dernière année et de l’antépénultième, définis au IV de l'article 1417 du code général des impôts, est supérieur ou égal au seuil mentionné au 2° du III de l'article L. 136-8 du code de la sécurité sociale. Elle est recouvrée et contrôlée selon les règles, garanties et sanctions mentionnées pour les mêmes revenus à l'article L. 136-5 du même code.
 
 <!-- p. 32 -->
-<!-- pied-page: 32 -->
 
 Sont exonérées de la contribution mentionnée au premier alinéa du présent 1° bis les pensions mentionnées au a du 4° et aux 12°, 14° et 14° bis de l'article 81 du code général des impôts et les personnes titulaires d'un avantage de vieillesse ou d'invalidité non contributif attribué par le service mentionné au deuxième alinéa de l'article L. 815-7 du code de la sécurité sociale ou par un régime de base de sécurité sociale sous les conditions de ressources mentionnées à l'article L. 815-9 du même code ;
 
@@ -927,7 +892,6 @@ des impôts
 I. – Pour la détermination des bases d'imposition à l'impôt sur le revenu, la contribution prévue à l'article L. 136-1 du code de la sécurité sociale au titre des revenus d'activité et de remplacement est, à hauteur de 6,8 points ou, pour les revenus mentionnés au II de l'article L. 136-8 du même code, à hauteur de 3,8 points lorsqu'elle est prélevée au taux de 3,8 % ou 6,2 %, à hauteur de 4,2 points lorsqu'elle est prélevée au taux de 6,6 % et à hauteur de 5,9 points lorsqu'elle est prélevée au taux de 8,3 %, admise en déduction du montant brut des sommes payées et des avantages en desquels la contribution a été acquittée. La contribution due sur l'avantage mentionné au I de l'article 80 bis ainsi que sur l'avantage mentionné au I de l'article 80 quaterdecies lorsque ce dernier est imposé à l'impôt sur le revenu selon les règles de droit commun des traitements et salaires est admise en déduction du revenu imposable de l'année de son paiement.
 
 <!-- p. 33 -->
-<!-- pied-page: 33 -->
 
 II.-La contribution afférente aux revenus mentionnés aux a à e et f du I et au II de l'article L. 136-6 du code de la sécurité sociale ainsi qu'aux premier alinéa et 1° du I de l'article L. 136-7 du même code, imposés dans les conditions prévues à l'article 197 du présent code, est admise en déduction du revenu imposable de l'année de son paiement, à hauteur de 6,8 points. La contribution est déductible, dans les conditions et pour la part définies au premier alinéa du présent II, à hauteur du rapport entre le montant du revenu soumis à l'impôt sur le revenu et le montant de ce même revenu soumis à la contribution pour : a) Les gains mentionnés à l'article 150-0 A qui bénéficient de l'abattement prévu au 1 quater de l'article 150-0 D ou de l'abattement fixe prévu au 1 du I de l'article 150-0 D ter ; b) Les avantages salariaux mentionnés au I de l'article 80 quaterdecies qui bénéficient des abattements prévus aux 1 ter ou 1 quater de l'article 150-0 D, dans sa rédaction antérieure au 1er janvier 2018, de l'abattement fixe prévu au 1 du I de l'article 150-0 D ter ou de l'abattement de 50 % prévu au 3 de l'article 200 A.
 

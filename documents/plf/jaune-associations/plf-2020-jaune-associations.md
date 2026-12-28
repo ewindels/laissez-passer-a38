@@ -125,10 +125,8 @@ Il convient enfin de noter que les critères de classement des crédits attribu�
 
 Près de 92 600 versements1 aux associations au niveau des programmes constituent le périmètre des versements décrit plus haut, qu’il s’agisse de subventions ou d’autres crédits dont notamment les prestations de service. Au total, les versements représentent 7,2 milliards d’euros, soit une moyenne de 78 200 € par versement d’un programme au siège d’une association ou à un de ses établissements. Le montant médian est, quant à lui, égal à 4 900 euros (pour la moitié des versements, le montant est inférieur ou égal à 4 900 euros).
 
-#### RÉPARTITION DES VERSEMENTS DES PROGRAMMES AUX SIÈGES DES ASSOCIATIONS OU À LEURS ÉTABLISSEMENTS PAR TYPE DE FLUX FINANCIER
-
 <!-- tableau id=p008-t486 pages=8 -->
-RÉPARTITION DES VERSEMENTS DES PROGRAMMES AUX SIÈGES DES ASSOCIATIONS OU À LEURS ÉTABLISSEMENTS PAR TYPE DE FLUX FINANCIER
+- **Titre** : RÉPARTITION DES VERSEMENTS DES PROGRAMMES AUX SIÈGES DES ASSOCIATIONS OU À LEURS ÉTABLISSEMENTS PAR TYPE DE FLUX FINANCIER
 
 | Type de flux financier | Nombre de versements | Répartition en % | Montant en M€ | Montant en % du total | Montant moyen en K€ |
 | --- | --- | --- | --- | --- | --- |
@@ -145,10 +143,8 @@ Plus de 60 % des versements aux associations au niveau des programmes sont des s
 <!-- p. 9 -->
 <!-- entete-page: PLF 2020 Effort financier de l’État en faveur des associations ORIENTATIONS STRATÉGIQUES 9 -->
 
-#### RÉPARTITION DES VERSEMENTS DES PROGRAMMES AUX SIÈGES DES ASSOCIATIONS OU À LEURS ÉTABLISSEMENTS PAR TRANCHE DE MONTANT VERSÉ
-
 <!-- tableau id=p009-t158 pages=9 -->
-RÉPARTITION DES VERSEMENTS DES PROGRAMMES AUX SIÈGES DES ASSOCIATIONS OU À LEURS ÉTABLISSEMENTS PAR TRANCHE DE MONTANT VERSÉ
+- **Titre** : RÉPARTITION DES VERSEMENTS DES PROGRAMMES AUX SIÈGES DES ASSOCIATIONS OU À LEURS ÉTABLISSEMENTS PAR TRANCHE DE MONTANT VERSÉ
 
 | Montant versé moins de 1 000 € de 1 000 € à 2 000 € de 2 000 € à 4 900 € de 4 900 € à 10 K€ de 10 K€ à 20 K€ de 20 K€ à 50 K€ de 50 K€ à 100 K€ 100 K € à 500 K€ plus de 500 K€ | Nombre de versements 15 167 12 475 18 638 13 778 10 151 9 370 4 500 5 573 2 954 | Répartition en % 16,4 13,5 20,0 14,9 11,0 10,1 4,9 6,0 3,2 | En % cumulé 16,4 29,8 50,0 64,9 75,8 85,9 90,8 96,8 100 | Montant en M€ 6 17 57 93 137 289 308 1 298 5 037 | Montant en % du total 0,1 0,2 0,8 1,3 1,9 4,0 4,3 17,9 69,5 | Montant moyen en K€ 0,4 1,3 3,0 6,7 13,5 30,8 68,5 233,0 1 705,2 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -233,7 +229,7 @@ Répartition du montant des versements au niveau des programmmes
 Montants versés Répartition des montants versés par politique publique
 
 <!-- tableau id=p010-t357 pages=10-11 -->
-Montants versés
+- **Titre** : Montants versés
 
 | Missions du budget général | Montant des versements en M€ | En % du montant total | Nombre de versements | en % du nombre total | Montant moyen en K€ |
 | --- | --- | --- | --- | --- | --- |
@@ -302,7 +298,7 @@ Toutefois, ces résultats doivent être relativisés car la localisation des sub
 Les dépenses fiscales relatives aux associations sont celles qui peuvent concerner une association soit comme bénéficiaire de la mesure, soit comme tierce partie pour laquelle le bénéficiaire de la mesure peut bénéficier de la dépense fiscale quand il lui verse des fonds. Les associations ne sont pas forcément exclusivement concernées par les dépenses fiscales de cette liste.
 
 <!-- tableau id=p012-t286 pages=12-13 -->
-Les informations sont extraites de l’annexe « Évaluation des voies et moyens» (tome 2).
+- **Titre** : Les informations sont extraites de l’annexe « Évaluation des voies et moyens» (tome 2).
 
 | Numéro | Impôt | Dépense fiscale | Prévision PLF 2020 (en M€) | Nombre de bénéficiaires de la mesure |
 | --- | --- | --- | --- | --- |
@@ -707,7 +703,7 @@ L’administration utilise le service public des données de référence prévu 
 #### DESCRIPTION DES INFORMATIONS
 
 <!-- tableau id=p030-t200 pages=30-31 -->
-Interprétation des colonnes dans leur ordre d’apparition de gauche à droite.
+- **Titre** : Interprétation des colonnes dans leur ordre d’apparition de gauche à droite.
 
 | Nom de la colonne | Description du contenu |
 | --- | --- |

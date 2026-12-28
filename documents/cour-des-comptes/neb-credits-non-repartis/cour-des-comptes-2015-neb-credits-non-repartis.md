@@ -138,10 +138,8 @@ La direction du budget n’a pas souhaité répondre au rapport provisoire sur c
 
 ### 1.1 Résultat 2015
 
-###### Tableau n° 1 : crédits initiaux, mouvements de crédits et crédits consommés
-
 <!-- tableau id=p007-t258 pages=7 -->
-Tableau n° 1 :  crédits initiaux, mouvements de crédits et crédits consommés
+- **Titre** : Tableau n° 1 :  crédits initiaux, mouvements de crédits et crédits consommés
 
 | M€ | Programme 551 Provision relative aux rémunérations publiques | Programme 552 Dépenses accidentelles et imprévisibles › AE | Programme 552 Dépenses accidentelles et imprévisibles › CP |
 | --- | --- | --- | --- |
@@ -150,9 +148,9 @@ Tableau n° 1 :  crédits initiaux, mouvements de crédits et crédits consommé
 | Annulations | 0,0 | -300,0 | 0,0 |
 | Total des crédits disponibles | 0,0 | 14,4 | 14,4 |
 | Crédits consommés | 0,0 | 12,2 | 12,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Le passage du PLF à la LFI (-150,8 M€) s’explique par la répartition des crédits de la « réserve parlementaire » en cours d’examen du PLF.
 
@@ -330,19 +328,17 @@ Source : Cour des comptes
 
 ### 1.3 Gestion des crédits en cours d’exercice
 
-###### Tableau n° 2 : Annulations d’AE prévues pour les prises à bail
-
 <!-- tableau id=p011-t486 pages=11 -->
-Tableau n° 2 :  Annulations d’AE prévues pour les prises à bail
+- **Titre** : Tableau n° 2 :  Annulations d’AE prévues pour les prises à bail
 
 | décret | M€ | part dans les annulations de crédit des décrets du 9 avril et 27 novembre |
 | --- | --- | --- |
 | 9 avril | - 100,3 | 25,0 % |
 | 27 novembre | - 199,6 | 9,5 % |
 | total | - 300,0 | 12,0 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Ces annulations sont rendues possibles par une sous-consommation de la provision spécifique en AE du programme pour les éventuelles prises à bail privées des administrations centrales et déconcentrées.
 
@@ -351,10 +347,8 @@ Ces annulations sont rendues possibles par une sous-consommation de la provision
 
 ## 2 Grandes composantes de la dépense
 
-###### Tableau n° 3 : AE et CP consommés
-
 <!-- tableau id=p012-t211 pages=12 -->
-Tableau n° 3 :  AE et CP consommés
+- **Titre** : Tableau n° 3 :  AE et CP consommés
 
 |  | Affectation |  | Décret |  | M€ |
 | --- | --- | --- | --- | --- | --- |
@@ -364,9 +358,9 @@ Tableau n° 3 :  AE et CP consommés
 |  |  | 8 octobre 2015 |  | 3,7 |  |
 |  | mission « direction de l’action du gouvernement » |  |  |  |  |
 | Total |  |  |  |  | 12,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les crédits ont été annulés sur la dotation « dépenses accidentelles » de la mission « crédits non répartis » et ouverts sur la mission « direction de l’action du gouvernement » par trois décrets, non publiés s’agissant de « fonds spéciaux ». Cet abondement est habituel, la DGSE en est généralement la principale bénéficiaire2. Cette ouverture de crédits représente 24 % des « fonds spéciaux » prévus en loi de finances initiale pour 2015 (49,9 M€3) sur le programme 129 coordination du travail gouvernemental, action n°2.
 

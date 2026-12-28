@@ -37,7 +37,6 @@ errata: []
 # ET TERRITORIALE DE L’ÉTAT
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -126,10 +125,8 @@ L’année 2011 se traduira par la poursuite des efforts de rationalisation et d
 <!-- p. 9 -->
 <!-- entete-page: PLF 2011 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Administration générale et territoriale de l’État 9 -->
 
-##### ÉVOLUTION DES CRÉDITS POUR 2011-2013
-
 <!-- tableau id=p009-t137 pages=9 -->
-ÉVOLUTION DES CRÉDITS POUR 2011-2013
+- **Titre** : ÉVOLUTION DES CRÉDITS POUR 2011-2013
 
 | Numéro et intitulé du programme | + | PLF 2011 › AE | PLF 2011 › CP | 2012 › AE | 2012 › CP | 2013 › AE | 2013 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -154,10 +151,8 @@ Deux indicateurs ont été retenus pour la mission AGTE comme étant particuliè
 
 ##### OBJECTIF : Améliorer la prévention dans le domaine de la sécurité nationale
 
-##### Indicateur 307-1.3 : Taux d’exercices de sécurité civile réalisés dans les délais réglementaires sur les sites soumis à PPI
-
 <!-- tableau id=p010-t361 pages=10 -->
-Indicateur 307-1.3 : Taux d’exercices de sécurité civile réalisés dans les délais réglementaires sur les sites soumis à PPI
+- **Titre** : Indicateur 307-1.3 : Taux d’exercices de sécurité civile réalisés dans les délais réglementaires sur les sites soumis à PPI
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 307) | Unité | Prévision 2011 |
 | --- | --- | --- |
@@ -166,10 +161,8 @@ Indicateur 307-1.3 : Taux d’exercices de sécurité civile réalisés dans les
 
 ##### OBJECTIF : Améliorer les conditions de délivrance de titres fiables et l’efficience des services de délivrance de titres
 
-##### Indicateur 307-2.2 : Délais moyens de délivrance des titres
-
 <!-- tableau id=p010-t497 pages=10 -->
-Indicateur 307-2.2 : Délais moyens de délivrance des titres
+- **Titre** : Indicateur 307-2.2 : Délais moyens de délivrance des titres
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 2 du programme n° 307) | Unité | Prévision 2011 |
 | --- | --- | --- |
@@ -330,10 +323,8 @@ Le réseau des sous-préfectures pourra faire l’objet d’adaptations ponctuel
 
 ##### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-##### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p018-t254 pages=18 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -345,10 +336,8 @@ Le réseau des sous-préfectures pourra faire l’objet d’adaptations ponctuel
 | Total |  | 1 436 209 015 | 189 434 820 | 54 614 023 | 1 680 257 858 | 58 614 560 |
 <!-- /tableau -->
 
-##### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p018-t486 pages=18 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -365,10 +354,8 @@ Le réseau des sous-préfectures pourra faire l’objet d’adaptations ponctuel
 
 ##### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-##### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p019-t255 pages=19 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2010 | Prévisions › FDC et ADP › 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -380,10 +367,8 @@ Le réseau des sous-préfectures pourra faire l’objet d’adaptations ponctuel
 | Total |  | 1 437 254 632 | 250 372 957 | 45 430 865 | 1 733 058 454 | 55 065 800 |
 <!-- /tableau -->
 
-##### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p019-t487 pages=19 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2010 | Prévisions › FDC et ADP › 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -398,10 +383,8 @@ Le réseau des sous-préfectures pourra faire l’objet d’adaptations ponctuel
 <!-- p. 20 -->
 <!-- entete-page: 20 Administration territoriale Programme n° 307 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p020-t237 pages=20 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Demandées pour 2011 | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Demandés pour 2011 |
 | --- | --- | --- | --- | --- |
@@ -425,10 +408,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-##### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p021-t236 pages=21 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -589,7 +570,7 @@ L’indicateur choisi est le taux d’exercices de sécurité civile réalisés 
 ##### INDICATEUR 1.1 : Taux de plans de prévention des risques naturels (PPRN) approuvés
 
 <!-- tableau id=p027-t148 pages=27 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -605,7 +586,7 @@ Cet indicateur est renseigné annuellement, le résultat national est la moyenne
 ##### INDICATEUR 1.2 : Taux d’établissements recevant du public soumis à obligation de contrôle visités par la commission de sécurité
 
 <!-- tableau id=p027-t342 pages=27 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -652,7 +633,7 @@ Les services de délivrance de titres ont un triple objectif : garantir la fiabi
 ##### INDICATEUR 2.1 : Nombre de dossiers de fraude documentaire détectés par les préfectures
 
 <!-- tableau id=p028-t438 pages=28 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -698,7 +679,7 @@ Dans cette perspective, les services de préfecture ont développé une importan
 ##### INDICATEUR 3.1 : Taux de contrôle des actes prioritaires reçus en préfecture
 
 <!-- tableau id=p029-t513 pages=29 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -714,7 +695,7 @@ Seuls les actes contrôlés sur le fond et sur la forme sont pris en compte. Cet
 ##### INDICATEUR 3.2 : Taux d’actes retirés ou réformés après une intervention de la préfecture
 
 <!-- tableau id=p029-t733 pages=29 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -731,7 +712,7 @@ Source de données : Préfectures / SDAT Mode de calcul : Sont comptabilisés au
 ##### INDICATEUR 3.3 : Taux d’actes télétransmis par l’application ACTES
 
 <!-- tableau id=p030-t285 pages=30 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -750,7 +731,7 @@ Le préfet, garant de la cohérence de l’action territoriale de l’État, ass
 ##### INDICATEUR 4.1 : Délai d’instruction des dossiers ICPE et loi sur l’eau
 
 <!-- tableau id=p031-t148 pages=31 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -774,7 +755,7 @@ Afin de mettre en lumière l’engagement des préfectures, l’indicateur reten
 ##### INDICATEUR 5.1 : Nombre de sites labellisés ou certifiés
 
 <!-- tableau id=p031-t650 pages=31 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -790,10 +771,8 @@ Source de données : Préfectures / SDAT Cet indicateur mesure le nombre total d
 
 ## JUSTIFICATION AU PREMIER EURO
 
-##### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p032-t221 pages=32 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -805,10 +784,8 @@ Source de données : Préfectures / SDAT Cet indicateur mesure le nombre total d
 | Total |  | 1 436 209 015 | 244 048 843 | 1 680 257 858 | 1 436 209 015 | 217 880 903 | 1 654 089 918 |
 <!-- /tableau -->
 
-##### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p032-t474 pages=32 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2010 | Emplois (ETPT) › Demandés pour 2011 | Emplois (ETPT) › Variation 2011/ 2010 | Crédits › Demandés pour 2011 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
@@ -852,10 +829,9 @@ Le programme « Administration territoriale » compte 28 265 ETPT, dont 587 haut
 | Prestations sociales et allocations diverses |  | 10 010 161 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p033-t246 pages=33 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p033-t246 pages=33 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emploi | Entrées prévues | dont primo-recrutements | Sorties prévues | dont départs en retraite | dont autres départs définitifs | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1008,10 +984,8 @@ Le GVT positif (ou effet de carrière) est estimé à 1,4 % en 2011, ce qui repr
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-##### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p034-t667 pages=34 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 |  | Service | ETPT |
 | --- | --- | --- |
@@ -1030,10 +1004,8 @@ L’intégralité du plafond d’emplois du programme est rattachée aux service
 
 Au sein des préfectures chef-lieu de région, y compris l’Île-de-France, 918 ETPT sont affectés dans les secrétariats généraux pour les affaires régionales (SGAR). Il est cependant précisé que les préfectures de département accomplissent aussi des missions de portée régionale.
 
-##### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p035-t199 pages=35 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -1082,10 +1054,8 @@ La ventilation par action des ETPT inscrits au programme « administration terri
 <!-- p. 36 -->
 <!-- entete-page: 36 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
-##### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p036-t137 pages=36 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
@@ -1111,10 +1081,8 @@ La ventilation par action des ETPT inscrits au programme « administration terri
 
 La ligne « autres » intègre notamment les mesures en faveur du pouvoir d’achat (rachat des jours CET, prise en charge des transports domicile-travail…) à raison de 1,1 M€ ainsi qu’une mesure spécifique de 3,5 M€ pour financer le surcoût de l’intégration des agents mahorais auparavant mis à disposition de la préfecture de Mayotte. Afin de répondre aux aspirations locales d’intégration dans le droit commun métropolitain de la fonction publique, l’article 64-1 de la loi du 11 juillet 2001 relative à Mayotte prévoit l’intégration, au plus tard le 31 décembre 2010, des agents titulaires et non titulaires de la collectivité départementale mis à disposition de la préfecture, dans des corps de la fonction publique d’Etat. Un protocole d’accord a été signé le 8 avril 2009 par le préfet de Mayotte, les employeurs principaux et l’ensemble des organisations syndicales. Il prévoit les conditions d’adaptation des statuts, qui permettront de remplir les objectifs d’intégration. A titre indicatif, le montant prévisionnel de la fongibilité asymétrique pour rembourser la collectivité départementale de Mayotte s’élevait à 1 M€ en 2010. Il ne devrait plus y avoir de mouvement de fongibilité asymétrique en 2011, les intégrations devant être achevées d’ici la fin de l’année 2010 et les agents directement rémunérés par la préfecture en 2011.
 
-##### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p036-t610 pages=36 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût d’entrée (1) | Coût de sortie (1) |
 | --- | --- | --- |
@@ -1132,10 +1100,8 @@ Le PLF 2011 a été construit avec l'hypothèse d'une valeur du point fonction p
 <!-- p. 37 -->
 <!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 307 Administration territoriale 37 -->
 
-##### MESURES CATÉGORIELLES
-
 <!-- tableau id=p037-t135 pages=37 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Mois | Coût 2011 | Coût en année pleine |
 | --- | --- | --- | --- | --- |
@@ -1176,10 +1142,8 @@ Elles comprennent :
 <!-- p. 38 -->
 <!-- entete-page: 38 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
-##### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p038-t150 pages=38 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2010 | PLF 2011 |
 | --- | --- | --- |
@@ -1199,10 +1163,8 @@ Le Fonds national d'aide au logement (FNAL) s’élève à 3,28 M€ en 2011.
 
 Le montant de la contribution employeur au compte d'affectation spéciale des pensions est de 410,37 M€ au titre des personnels civils (taux de 65,72 %, y compris ATI). La contribution versée au titre de la subvention d’équilibre au Fonds spécial des pensions des ouvriers des établissements industriels de l’État (FSPOIE) est positionnée pour l’ensemble du ministère sur le programme 216 « Conduite et pilotage des politiques de l’Intérieur ». Elle s’élève à 11,35 M€ pour l’ensemble du ministère.
 
-##### PRESTATIONS SOCIALES
-
 <!-- tableau id=p038-t440 pages=38 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision |
 | --- | --- | --- |
@@ -1244,10 +1206,8 @@ Le programme « Administration territoriale » regroupe les dépenses de fonctio
 <!-- p. 40 -->
 <!-- entete-page: 40 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
-##### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p040-t173 pages=40 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -1273,9 +1233,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 31 842 966 |
 | Estimation du montant maximal de CP nécessaires après 2013 pour couvrir les engagements non couverts au 31/12/2011 *** | (11) = (8) - (9) - (10) | 5 238 843 |
 | + |  | 5 238 843 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. La prévision du solde des engagements non couverts par des CP au 31/12/2011 a été estimée sur la base du montant du solde des engagements non couverts par des CP au 31/12/2009 inscrit dans le RAP 2009 (% de ces restes à payer au 31/12/2009). L’estimation des CP nécessaires après 2011 pour couvrir les AE non couvertes au 31/12/2011 concernent principalement des opérations immobilières.
 
@@ -1284,10 +1244,8 @@ N.B. : les montants en italiques correspondent aux montants hors T2.
 
 ##### JUSTIFICATION PAR ACTION
 
-##### ACTION n° 01 : Coordination de la sécurité des personnes et des biens
-
 <!-- tableau id=p041-t207 pages=41 -->
-ACTION n° 01 : Coordination de la sécurité des personnes et des biens
+- **Titre** : ACTION n° 01 : Coordination de la sécurité des personnes et des biens
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1299,10 +1257,8 @@ ACTION n° 01 : Coordination de la sécurité des personnes et des biens
 
 L’action n°1 « coordination de la sécurité des personnes et des biens » correspond aux activités de sécurité publique et civile exercées par les préfectures et les sous-préfectures. La ventilation opérée à partir des effectifs 2010 impactés des réductions d’emplois au titre des mandats RGPP (-51 ETPT correspondant à la part des fonctions support ventilée sur cette action) conduit à rattacher 4 531 ETPT à cette action. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-##### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p041-t451 pages=41 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1319,10 +1275,8 @@ Concernant ces dépenses d’exploitation et de maintenance immobilière, il con
 
 Les chiffres énoncés tiennent compte de ce transfert de crédits vers le programme 333, dont le montant pour l’action 1 est de 10,63 M€ en AE et en CP.
 
-##### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p041-t711 pages=41 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1347,10 +1301,8 @@ Ils sont programmés afin de tenir compte de l’exécution 2009 de ces dépense
 
 L’action n°2 « Garantie de l’identité et de la nationalité, délivrance des titres » recouvre les activités de délivrance des cartes d’identité, des passeports, des cartes grises et de la police des étrangers exercées par les préfectures et les sous-préfectures. La ventilation a été opérée à partir des effectifs 2010 impactés des réductions d’emplois au titre des mandats RGPP (-426 ETPT). Ont également été pris en compte l’intégration de 28 ETPT au titre du transfert aux préfectures des naturalisations par mariage, le transfert entrant de 14 ETPT en provenance de l’office français de l’immigration et de l’intégration (OFII) ainsi que le transfert sortant des 3 agents affectés à l’agence nationale des titres sécurisés (ANTS). En conséquence, 11 319 ETPT sont rattachés à cette action. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-##### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p042-t481 pages=42 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1368,10 +1320,8 @@ des préfectures pour un montant de 5,15 M€ en AE et en CP ;
 <!-- p. 43 -->
 <!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 307 Administration territoriale 43 -->
 
-##### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p043-t154 pages=43 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1391,10 +1341,8 @@ Les crédits d’investissement de l’action 2 s’élèvent à 4,92 M€ en AE
 
 L’action n°3 « contrôle de légalité et conseil aux collectivités territoriales » retrace les activités de contrôle et de conseil exercées par les préfectures et les sous-préfectures. La ventilation opérée à partir des effectifs 2010 impactés des réductions d’emplois au titre des mandats RGPP (-147 ETPT) conduit à rattacher 3 391 ETPT à cette action. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-##### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p043-t547 pages=43 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1403,10 +1351,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les crédits de l’action n°3, concernent des dépenses de fonctionnement courant des préfectures et des sous-préfectures (dépenses de fournitures, formation, action sociale, parc automobile,…), à hauteur de 11,78 M€ en AE et 11,79 M€ en CP, et divers frais liés aux locaux (dépenses d’agencement, de nettoyage, de surveillance et de gardiennage) pour un montant de 7 M€ en AE et 4,06 M€ en CP. Ces crédits prennent en compte le transfert de charges au profit du nouveau programme 333 « moyens mutualisés des administrations déconcentrées », dont le montant est de 7,65 M€ en AE et en CP pour cette action.
 
-##### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p043-t733 pages=43 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1433,10 +1379,8 @@ Ont également été pris en compte le transfert sortant de 32 ETPT pour le regr
 
 En conséquence, 8 208 ETPT sont rattachés à cette action. Par ailleurs, l’action n°4 porte les crédits relatifs au fonds de concours « Participation du FEDER aux dépenses de rémunération d’assistance technique ». Ce fonds de concours, dont le montant pour 2011 est évalué à 14,03 M€, a vocation à prendre en charge une partie des dépenses de rémunération des personnels affectés à la gestion des fonds structurels dans les cellules Europe des préfectures de région. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-##### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p044-t626 pages=44 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1458,10 +1402,8 @@ Les crédits de l’action 4 intègrent également le transfert début 2011 de c
 
 - le transfert sortant de 94 041 € au titre du regroupement des emplois de direction au sein des DDI, le transfert sortant de 9 600 € au profit du MEEDDM au titre de l’affectation de 4 agents au STIIIC, celui de 112 500 € dans le cadre de la reprise par les services du MEIE des procédures relatives au FISAC, aux hébergements touristiques et aux opérateurs de voyage et le transfert sortant de 11 238 € au titre de la suppression d’1 ETPT au profit des services du Premier ministre. Par ailleurs, l’action 4 bénéficie du fonds de concours « participation du FEDER aux dépenses de fonctionnement d’assistance technique », dont le montant pour 2011 est évalué à 15,50 M€ destiné à financer une partie des dépenses de fonctionnement des missions « Europe » des préfectures de région qui ont en charge la gestion des fonds structurels (comités de suivi, communication, information, formation, programmation, gestion d’opérations,…).
 
-##### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p045-t406 pages=45 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1486,10 +1428,8 @@ L’action n°5 « animation du réseau, soutien au service des préfectures et 
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-##### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p046-t197 pages=46 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1506,10 +1446,8 @@ Les crédits de fonctionnement de l’action 5, d’un montant total de 16,19 M�
 
 15,40 M€ en CP. Outre le fonctionnement du centre national de production des titres (CNPT) de Lognes pour la production des titres de séjour des étrangers (7 M€ en AE et CP), ces dépenses concernent principalement la maintenance des réseaux locaux informatiques des préfectures, l’évolution des applications réglementaires (6,7 M€ en AE et 6,4 M€ en CP), ainsi que la mesure RGPP relative à la vidéo-protection des bâtiments pour accompagner la suppression des gardes statiques des forces de l’ordre dans les préfectures (2 M€ en AE et CP). Les crédits de fonctionnement au titre du PNI permettront également d’effectuer des opérations de câblage dans les préfectures et sous-préfectures comme la téléphonie sur IP, la visioconférence ou la mise en place d’applications consommatrices en ressource réseau, notamment pour accompagner la réforme de l’administration territoriale de l’État. Ils permettront de financer les équipements indispensables pour assurer la continuité du service public (PABX pour l’accueil téléphonique), et de contribuer à la mise en place d’un véritable réseau dans la perspective d’une mutualisation des services d’accueil des services déconcentrés de l’État. La mesure RGPP concernant la mise en place de systèmes de vidéo-protection bâtimentaires pour compenser la suppression des gardes statiques dans les préfectures est reconduite en 2011. Le montant des crédits destinés à ce dispositif est de 2 M€ en AE et en CP pour assurer la prise en charge du coût des marchés de maintenance de la vidéo-protection. A noter que les crédits de fonctionnement des hauts-commissariats et représentations de l’État à l’outre-mer sont désormais, dans le cadre de l’intégration progressive de la gestion des collectivités d’outre-mer dans le dispositif de droit commun, ventilés sur les actions 1 à 4 comme pour les préfectures de métropole et d’outre-mer.
 
-##### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p046-t664 pages=46 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1526,7 +1464,7 @@ L’action 5 relative à l’animation du réseau porte l’intégralité des cr
 La ventilation de ces crédits par finalité est retracée dans le tableau ci-dessous :
 
 <!-- tableau id=p047-t165 pages=47 -->
-Prévisions 2010 PLF 2011
+- **Titre** : Prévisions 2010 PLF 2011
 
 |  | Ratio en AE | Ratio en CP | AE 2010 En K€ | CP 2010 En K€ | Ratio en AE | Ratio en CP | AE 2011 En K€ | CP 2011 En K€ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1537,7 +1475,7 @@ Prévisions 2010 PLF 2011
 | accessibilité | 2,65 % | 4,01 % | 1 204 | 1 819 | 2,72 % | 2,94 % | 1 157 | 1 249 |
 | TOTAL |  |  | 45 330 | 45 330 |  |  | 42 494 | 42 494 |
 
-* Ces montants tiennent compte du transfert,  vers le programme 309, d’un montant de 1 091 446 € en AE/CP. La décomposition qui précède indique la catégorisation d’opérations nouvelles ou d’opérations déjà engagées. Les principales opérations prévues en 2011 sont les suivantes :
+- **Note** : * Ces montants tiennent compte du transfert, vers le programme 309, d’un montant de 1 091 446 € en AE/CP. La décomposition qui précède indique la catégorisation d’opérations nouvelles ou d’opérations déjà engagées. Les principales opérations prévues en 2011 sont les suivantes :
 <!-- /tableau -->
 
 ##### - restructuration et construction (29,81 M€ en AE et 27,50 M€ en CP) : préfectures de Rennes, Lyon (bâtiment
@@ -1563,10 +1501,8 @@ Les crédits d’investissement de l’action 5 couvrent des dépenses informati
 
 ## OPÉRATEURS
 
-##### RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p048-t221 pages=48 -->
-RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 |  | LFI 2010 | LFI 2010 | PLF 2011 | PLF 2011 |
 | --- | --- | --- | --- | --- |
@@ -1579,10 +1515,8 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 ##### CONSOLIDATION DES EMPLOIS
 
-##### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p048-t423 pages=48 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT rémunérés par ce programme | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › contrats | Prévision 2011 › ETPT rémunérés par ce programme | Prévision 2011 › ETP rémunérés par les opérateurs › sous | Prévision 2011 › ETP rémunérés par les opérateurs › hors | Prévision 2011 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1647,10 +1581,9 @@ Les autres activités menées par l’agence sont les suivantes :
 
 - le déploiement des lecteurs de titres sécurisés pour la gendarmerie et la police nationales. Le montant estimé des projets susmentionnés pour l’année 2011 est de 22 M€.
 
-##### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p051-t489 pages=51 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p051-t489 pages=51 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Action ou programme intéressé ou nature de la dépense | Exécution 2009 › Autorisations d’engagement | Exécution 2009 › Crédits de paiement | LFI 2010 › Autorisations d’engagement | LFI 2010 › Crédits de paiement | PLF 2011 › Autorisations d’engagement | PLF 2011 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1667,7 +1600,7 @@ FINANCEMENT DE L’ÉTAT
 ##### BUDGET PRÉVISIONNEL 2010 DE L’OPÉRATEUR
 
 <!-- tableau id=p052-t155 pages=52 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Dépenses | Exécution 2009 | Budget prévisionnel 2010 | Recettes | Exécution 2009 | Budget prévisionnel 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -1682,7 +1615,7 @@ Compte de résultat (en milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p052-t332 pages=52 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Exécution 2009 | Budget prévisionnel 2010 | Ressources | Exécution 2009 | Budget prévisionnel 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -1696,10 +1629,8 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Le budget prévisionnel 2010 correspond au budget primitif voté par le conseil d’administration.
 
-##### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p052-t530 pages=52 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2009 (1) | Prévision actualisée 2010 (2) | Prévision 2011 |
 | --- | --- | --- | --- |
@@ -1760,10 +1691,8 @@ Contrôle de légalité et conseil aux collectivités territoriales
 
 ### RÉFORME DE L'ÉTAT
 
-### RÉFORME DE L'ÉTAT
-
 <!-- tableau id=p053-t524 pages=53 -->
-RÉFORME DE L'ÉTAT
+- **Titre** : RÉFORME DE L'ÉTAT
 
 |  |
 | --- |
@@ -1800,10 +1729,8 @@ Animation du réseau, soutien au service des préfectures et gestion des Hauts-C
 <!-- p. 54 -->
 <!-- entete-page: 54 Administration territoriale Programme n° 307 ANALYSE DES COÛTS PLF 2011 -->
 
-##### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p054-t171 pages=54 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -1918,10 +1845,8 @@ Les objectifs et les indicateurs choisis pour rendre compte du programme « Vie 
 
 ##### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-##### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p059-t254 pages=59 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1933,10 +1858,8 @@ Les objectifs et les indicateurs choisis pour rendre compte du programme « Vie 
 | Total |  | 18 219 928 | 78 267 400 | 4 825 000 | 89 601 008 | 190 913 336 |  |
 <!-- /tableau -->
 
-##### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p059-t438 pages=59 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1953,10 +1876,8 @@ Les objectifs et les indicateurs choisis pour rendre compte du programme « Vie 
 
 ##### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-##### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p060-t255 pages=60 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1968,10 +1889,8 @@ Les objectifs et les indicateurs choisis pour rendre compte du programme « Vie 
 | Total |  | 35 647 535 | 135 719 131 | 1 656 470 | 97 892 708 | 270 915 844 |  |
 <!-- /tableau -->
 
-##### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p060-t438 pages=60 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1986,10 +1905,8 @@ Les objectifs et les indicateurs choisis pour rendre compte du programme « Vie 
 <!-- p. 61 -->
 <!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 232 Vie politique, cultuelle et associative 61 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p061-t237 pages=61 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Demandées pour 2011 | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Demandés pour 2011 |
 | --- | --- | --- | --- | --- |
@@ -2013,10 +1930,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-##### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p062-t236 pages=62 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2143,7 +2058,7 @@ L’indicateur retenu est le coût moyen de l’élection par électeur inscrit 
 ##### INDICATEUR 1.1 : Coût moyen de l’élection par électeur inscrit sur les listes électorales
 
 <!-- tableau id=p066-t399 pages=66 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2183,7 +2098,7 @@ L’objectif de la commission est de renforcer la transparence sur le financemen
 ##### INDICATEUR 2.1 : Délai de traitement des comptes
 
 <!-- tableau id=p067-t558 pages=67 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2204,7 +2119,7 @@ Le régime juridique des fondations reconnues d’utilité publique est précis�
 ##### INDICATEUR 3.1 : Taux de demandes traitées en moins de six mois
 
 <!-- tableau id=p068-t425 pages=68 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2222,10 +2137,8 @@ Commentaires : Les demandes d’approbation ministérielle de modifications appo
 
 ## JUSTIFICATION AU PREMIER EURO
 
-##### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p069-t221 pages=69 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2237,10 +2150,8 @@ Commentaires : Les demandes d’approbation ministérielle de modifications appo
 | Total |  | 18 219 928 | 172 693 408 | 190 913 336 | 18 219 928 | 166 400 000 | 184 619 928 |
 <!-- /tableau -->
 
-##### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p069-t417 pages=69 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2010 | Emplois (ETPT) › Demandés pour 2011 | Emplois (ETPT) › Variation 2011/ 2010 | Crédits › Demandés pour 2011 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
@@ -2271,10 +2182,8 @@ Le programme « Vie politique, cultuelle et associative » compte 41 ETPT, ratta
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-##### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p070-t162 pages=70 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | ETPT |
 | --- | --- |
@@ -2296,10 +2205,8 @@ Les 41 ETPT de la Commission nationale des comptes de campagne et des financemen
 
 Leur nombre varie en fonction du surcroît d’activité de la commission, essentiellement lié au contrôle des comptes de campagne lors des scrutins nationaux, et à l’examen dans des délais très contraints des documents comptables transmis par les partis politiques dans le cadre de leurs obligations légales. En 2011, la CNCCFP, outre ses activités permanentes de contrôle du respect des obligations comptables des formations politiques et de publication de leurs comptes simplifiés, devra examiner les comptes (environ 8 000 comptes) des candidats aux élections cantonales du mois de mars 2011, ainsi que les comptes des candidats aux élections partielles.
 
-##### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p070-t661 pages=70 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -2310,10 +2217,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- p. 71 -->
 <!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique, cultuelle et associative 71 -->
 
-##### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p071-t137 pages=71 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 |  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
@@ -2343,10 +2248,8 @@ Les crédits de titre 2 consommés en 2010 dans le cadre de l'organisation maté
 
 Le PLF 2011 a été construit avec l’hypothèse d’une valeur de point d’indice de 55,5635 €, en intégrant une hausse de 0,5 % au 1er juillet 2010 et son extension en année pleine.
 
-##### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p071-t611 pages=71 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2010 | PLF 2011 |
 | --- | --- | --- |
@@ -2365,10 +2268,8 @@ Pour la commission nationale des comptes de campagne et des financements politiq
 <!-- p. 72 -->
 <!-- entete-page: 72 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
-##### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p072-t173 pages=72 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -2394,9 +2295,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 0 |
 | Estimation du montant maximal de CP nécessaires après 2013 pour couvrir les engagements non couverts au 31/12/2011 *** | (11) = (8) - (9) - (10) | 0 |
 | + |  | 0 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. La prévision du solde des engagements non couverts par des crédits de paiements au 31/12/2011 est basée sur les échéanciers établis dans le cadre des projets informatiques et immobiliers du programme. Cette prévision prend aussi en compte le fait qu’à l’occasion de la bascule des crédits du programme dans CHORUS le 1er juillet 2010, toutes les AE obsolètes engagées sur les exercices antérieurs ont été identifiées pour être minorées et annulées au 31/12/2010.
 
@@ -2405,10 +2306,8 @@ N.B. : les montants en italiques correspondent aux montants hors T2.
 
 ##### JUSTIFICATION PAR ACTION
 
-##### ACTION n° 01 : Financement des partis
-
 <!-- tableau id=p073-t207 pages=73 -->
-ACTION n° 01 : Financement des partis
+- **Titre** : ACTION n° 01 : Financement des partis
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2420,10 +2319,8 @@ ACTION n° 01 : Financement des partis
 
 Cette action ne comporte que les crédits relatifs au financement des partis politiques : elle ne compte aucun agent. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-##### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p073-t415 pages=73 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2479,10 +2376,8 @@ Cette action ne compte pas d’effectifs. 15,1 M€ sont néanmoins inscrits sur
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-##### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p075-t210 pages=75 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2511,10 +2406,8 @@ Les dépenses de fonctionnement concernent, d’une part, la fin du paiement des
 
 - dépenses communes, matériel électoral notamment : 4,7 M€. Enfin, 0,2 M€ en AE et CP sont consacrés à la maintenance du système d’information élections.
 
-##### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p075-t614 pages=75 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2532,10 +2425,8 @@ Pour 2011, 4 M€ en AE et 1,9 M€ en CP sont programmés pour :
 <!-- p. 76 -->
 <!-- entete-page: 76 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
-##### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p076-t154 pages=76 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2555,10 +2446,8 @@ DÉPENSES D’INTERVENTION
 
 Cette action comprend 41 ETPT, dont 34 emplois permanents. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-##### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p076-t494 pages=76 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2581,10 +2470,8 @@ Par rapport à 2010, les crédits accordés en 2011 augmentent légèrement (+2,
 
 L’action « Cultes » regroupait jusqu’en 2008 les ministres des cultes reconnus en Alsace et Moselle. Depuis 2009, les emplois et les crédits de rémunération concourant à cette action sont inscrits sur le programme 216 « Conduite et pilotage des politiques de l’Intérieur ». ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-##### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p077-t289 pages=77 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2601,10 +2488,8 @@ Les crédits d’investissement demandés dans le cadre de l’action 4 « Culte
 
 -divers travaux d’entretien des bâtiments du culte de Metz et du Bas-Rhin (0,1M€ en AE et CP).
 
-##### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p077-t491 pages=77 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2630,10 +2515,8 @@ Il n’y a pas d’effectif sur cette action, les emplois concourant à cette ac
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-##### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p078-t197 pages=78 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2642,10 +2525,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les crédits de fonctionnement sont destinés à la maintenance du « répertoire national des associations ». Par arrêté en date du 14 octobre 2009, le ministère de l'intérieur a rendu publique la création du répertoire national des associations (R.N.A., anciennement dénommé Waldec), système d'information national qui contient les données de l'ensemble des associations déclarées dans les départements où s'appliquent les dispositions de la loi du 1er juillet 1901 et de son décret d'application. Cet outil interministériel, implanté sur le réseau ADER (réseau intranet des services de l'Etat) a pour objet de permettre aux préfectures, sous-préfectures et directions départementales interministérielles de tenir le greffe des associations dites "loi 1901" dans le cadre d'un réseau national, et à l'ensemble des services de l'Etat de consulter les données communicables de ces associations. Le R.N.A. a également pour objectif de simplifier les démarches administratives des associations en réduisant de façon significative le nombre de pièces à fournir dans la constitution des divers dossiers à présenter à l'administration, et de permettre la production de statistiques en matière de démographie associative Actuellement, le ministère de l'intérieur et la direction générale de la modernisation de l'Etat (D.G.M.E.- ministère du budget, des comptes publics, de la fonction publique et de la réforme de l'Etat) élaborent l'environnement informatique support de la dématérialisation totale des procédures de déclaration, de modification et de dissolution d'association. Le R.N.A. est opérationnel dans les 97 départements métropolitains et ultra-marins où s’applique le régime juridique de la loi 1901.  Au cours du second semestre 2010, le R.N.A. sera déployé en Polynésie française, à Wallis et Futuna et à Saint Pierre et Miquelon. Par ailleurs, l’intégration des associations de droit alsacien-mosellan dans le R.N.A sera mise à l’étude.
 
-##### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p078-t568 pages=78 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2716,10 +2597,8 @@ L’INTÉRIEUR
 <!-- p. 80 -->
 <!-- entete-page: 80 Vie politique, cultuelle et associative Programme n° 232 ANALYSE DES COÛTS PLF 2011 -->
 
-##### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p080-t171 pages=80 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -2841,10 +2720,8 @@ Les moyens obtenus en 2011 permettront de garantir la pérennité du patrimoine 
 
 ##### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-##### 2011 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p087-t254 pages=87 -->
-2011 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2011 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2857,10 +2734,8 @@ Les moyens obtenus en 2011 permettront de garantir la pérennité du patrimoine 
 | Total |  | 328 809 911 | 356 189 463 | 14 950 000 | 699 949 374 | 5 100 056 |
 <!-- /tableau -->
 
-##### 2011 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p087-t450 pages=87 -->
-2011 / CRÉDITS DE PAIEMENT
+- **Titre** : 2011 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2878,10 +2753,8 @@ Les moyens obtenus en 2011 permettront de garantir la pérennité du patrimoine 
 
 ##### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-##### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p088-t255 pages=88 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2894,10 +2767,8 @@ Les moyens obtenus en 2011 permettront de garantir la pérennité du patrimoine 
 | Total |  | 318 049 837 | 261 724 010 | 13 783 957 | 200 000 | 593 757 804 | 5 414 000 |
 <!-- /tableau -->
 
-##### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p088-t451 pages=88 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2010 | Prévisions FDC et ADP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2913,10 +2784,8 @@ Les moyens obtenus en 2011 permettront de garantir la pérennité du patrimoine 
 <!-- p. 89 -->
 <!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 216 Conduite et pilotage des politiques de l’intérieur 89 -->
 
-##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p089-t237 pages=89 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2010 | Autorisations d’engagement › Demandées pour 2011 | Crédits de paiement › Ouverts en LFI pour 2010 | Crédits de paiement › Demandés pour 2011 |
 | --- | --- | --- | --- | --- |
@@ -2941,10 +2810,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-##### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p090-t236 pages=90 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2998,7 +2865,7 @@ ACTION n° 06 : Conseil juridique et traitement du contentieux
 ##### ACTION n° 01 État-major
 
 <!-- tableau id=p092-t194 pages=92 -->
-5,1 %
+- **Titre** : 5,1 %
 
 |  |
 | --- |
@@ -3044,7 +2911,7 @@ Cet objectif est rattaché à l’action « État-major ». L’indicateur de pe
 ##### INDICATEUR 1.1 : Délai moyen de publication des textes d’application des lois
 
 <!-- tableau id=p094-t294 pages=94 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3060,7 +2927,7 @@ La direction des ressources humaines (DRH) coordonne les activités de gestion e
 ##### INDICATEUR 2.1 : Taux de couverture des besoins de formation à la prise de poste
 
 <!-- tableau id=p094-t693 pages=94 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3081,7 +2948,7 @@ Le programme « Conduite et pilotage des politiques de l’intérieur » compren
 ##### INDICATEUR 3.1 : Efficience de la gestion des ressources humaines
 
 <!-- tableau id=p095-t352 pages=95 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3098,7 +2965,7 @@ Sources des données : Recensement des effectifs auprès des différents service
 ##### INDICATEUR 3.2 : Efficience informatique et bureautique
 
 <!-- tableau id=p095-t750 pages=95-96 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3120,7 +2987,7 @@ Source des données : MIOMCT / DSIC / SDES / BCPG Mode de calcul : L’indisponi
 ##### INDICATEUR 3.3 : Efficience immobilière
 
 <!-- tableau id=p096-t660 pages=96 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3161,10 +3028,8 @@ Source des données : MIOMCT / DEPAFI / SDAI (BAIAT, BAIPN, BAIAC, BAIGN) et le 
 
 ## JUSTIFICATION AU PREMIER EURO
 
-##### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p099-t221 pages=99 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3177,10 +3042,8 @@ Source des données : MIOMCT / DEPAFI / SDAI (BAIAT, BAIPN, BAIAC, BAIGN) et le 
 | Total |  | 328 809 911 | 371 139 463 | 699 949 374 | 328 809 911 | 282 610 199 | 611 420 110 |
 <!-- /tableau -->
 
-##### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p099-t454 pages=99 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2010 | Emplois (ETPT) › Demandés pour 2011 | Emplois (ETPT) › Variation 2011/ 2010 | Crédits › Demandés pour 2011 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
@@ -3215,10 +3078,9 @@ Le tableau n’inclut pas la subvention d’équilibre au fonds spécial des pen
 | Prestations sociales et allocations diverses | 8 795 393 |
 <!-- /tableau -->
 
-##### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p100-t246 pages=100 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p100-t246 pages=100 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emploi | Entrées prévues | dont primo-recrutements | Sorties prévues | dont départs en retraite | dont autres départs définitifs | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3243,10 +3105,8 @@ Les primo-recrutements comprennent les recrutements par concours ainsi que les r
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-##### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p100-t706 pages=100 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | ETPT |
 | --- | --- |
@@ -3263,10 +3123,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 Les effectifs mentionnés dans la rubrique « services régionaux » correspondent aux agents affectés dans les services zonaux des systèmes d’information et de communication et dans les secrétariats généraux pour l’administration de la police (SGAP) pour l’assistance immobilière. Les personnels des cultes sont positionnés sur la ligne « autres ».
 
-##### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p101-t225 pages=101 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -3476,10 +3334,8 @@ Le transfert entrant de 135 emplois se décompose ainsi :
 
 - 1 ETPT en provenance du programme 307 Administration territoriale pour la réorganisation du suivi de la masse salariale.
 
-##### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p104-t225 pages=104 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
@@ -3529,10 +3385,8 @@ Dans le tableau ci-dessus, la ligne « autres » comprend le montant des crédit
 
 Le PLF 2011 a été construit avec l’hypothèse d’une valeur du point fonction publique de 55,5635 €. L’extension en année pleine de l’augmentation de l’année 2010  (+0,5% au 1er juillet 2010) est prévue à hauteur de 0,52 M€. Le montant prévu au titre de la garantie individuelle du pouvoir d’achat (GIPA) est de 0,45 M€.
 
-##### MESURES CATÉGORIELLES
-
 <!-- tableau id=p105-t209 pages=105 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Mois | Coût 2011 | Coût en année pleine |
 | --- | --- | --- | --- | --- |
@@ -3562,10 +3416,8 @@ En 2011, le GVT positif (ou effet de carrière) du programme « Conduite et pilo
 <!-- p. 106 -->
 <!-- entete-page: 106 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
-##### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p106-t150 pages=106 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2010 | PLF 2011 |
 | --- | --- | --- |
@@ -3589,10 +3441,8 @@ Le montant de la cotisation employeur à la caisse nationale d’allocations fam
 
 Le montant de la contribution employeur au compte d’affectation spéciale des pensions est de 92,24 M€ (taux de 65,72% pour les personnels civils dont 0,33% pour les allocations temporaires d’invalidité et de 114,14% pour les personnels militaires). Les pensions des ministres des cultes sont traitées dans un dispositif spécifique. Le CAS pension des cultes fera l’objet d’une provision de 15,80 M€ en 2011. Enfin, la contribution versée au titre de la subvention d’équilibre au fonds spécial des pensions des ouvriers des établissements industriels de l’État (FSPOEIE) est positionnée pour l’ensemble du ministère sur le programme 216 « Conduite et pilotage des politiques de l’intérieur ». Elle s’élève  au total à 11,35 M€.
 
-##### PRESTATIONS SOCIALES
-
 <!-- tableau id=p106-t568 pages=106 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision |
 | --- | --- | --- |
@@ -3617,10 +3467,8 @@ Le montant des prestations d’action sociale est estimé à 6,19 M€. Leur ver
 
 Les prestations sociales (congés longue durée, allocations de retour à l’emploi, remboursement domicile-travail, capital-décès ...) s’élèvent pour le programme CPPI à  2,61 M€. Dans le tableau ci-dessus la ligne « autres » comprend les subventions individuelles pour séjours d’enfants, les secours pécuniaires, l’allocation spéciale pour jeune adulte handicapé et les bourses d’études aux orphelins.
 
-##### ACTION SOCIALE
-
 <!-- tableau id=p107-t229 pages=107 -->
-ACTION SOCIALE
+- **Titre** : ACTION SOCIALE
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -3642,10 +3490,9 @@ L’action sociale, collective ou individuelle, vise à améliorer les condition
 
 ##### PARTENARIATS PUBLIC-PRIVÉ
 
-##### AOT-LOA / POLE DE RENSEIGNEMENTS DE LEVALLOIS
-
-<!-- tableau id=p108-t215 pages=108 unite="(en millions d’euros)" lignes="Autorisations d’engagement|Crédits de paiement" -->
-AOT-LOA / POLE DE RENSEIGNEMENTS DE LEVALLOIS
+<!-- tableau id=p108-t215 pages=108 lignes="Autorisations d’engagement|Crédits de paiement" -->
+- **Titre** : AOT-LOA / POLE DE RENSEIGNEMENTS DE LEVALLOIS
+- **Unité** : (en millions d’euros)
 
 |  |  | 2009 (réalisé) | 2010 | 2011 | 2012 | 2013 | 2014et après | Total achevé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3662,10 +3509,8 @@ Afin de mettre en œuvre le schéma pluriannuel de stratégie immobilière du mi
 <!-- p. 109 -->
 <!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 109 -->
 
-##### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p109-t173 pages=109 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -3691,9 +3536,9 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | + |  | 16 667 000 |
 | Estimation du montant maximal de CP nécessaires après 2013 pour couvrir les engagements non couverts au 31/12/2011 *** | (11) = (8) - (9) - (10) | 256 749 544 |
 | + |  | 256 749 544 |
-<!-- /tableau -->
 
-N.B. : les montants en italiques correspondent aux montants hors T2.
+- **Note** : les montants en italiques correspondent aux montants hors T2.
+<!-- /tableau -->
 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Le solde des engagements non couverts par des paiements au 31 décembre 2009, tient compte de la budgétisation de l’opération immobilière du ministère consacrée au pôle renseignements de Levallois-Perret (177 M€).
 
@@ -3702,10 +3547,8 @@ N.B. : les montants en italiques correspondent aux montants hors T2.
 
 ##### JUSTIFICATION PAR ACTION
 
-##### ACTION n° 01 : État-major
-
 <!-- tableau id=p110-t207 pages=110 -->
-ACTION n° 01 : État-major
+- **Titre** : ACTION n° 01 : État-major
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3733,10 +3576,8 @@ L’action « État-major » comporte 357 ETPT : 3 ministres et secrétaire d’
 
 - secrétariat général du comité interministériel de prévention de la délinquance. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-##### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p110-t610 pages=110 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3748,10 +3589,8 @@ L’action « état-major » est dotée de 10,02 M€ d’AE et CP affectés au 
 <!-- p. 111 -->
 <!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 111 -->
 
-##### ACTION n° 02 : Expertise, audit, prévision, études
-
 <!-- tableau id=p111-t151 pages=111 -->
-ACTION n° 02 : Expertise, audit, prévision, études
+- **Titre** : ACTION n° 02 : Expertise, audit, prévision, études
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3763,10 +3602,8 @@ ACTION n° 02 : Expertise, audit, prévision, études
 
 L’action 2 comprend les effectifs de l’inspection générale de l’administration, soit 75 ETPT dont 57 hauts fonctionnaires, 9 personnels administratifs, 3 personnes techniques, 3 personnels relevant de la catégorie « hauts fonctionnaires, corps de conception et de direction, corps de commandement » de la police nationale et 3 agents du corps d’encadrement et d’application de la police nationale. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-##### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p111-t394 pages=111 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3791,10 +3628,8 @@ L’action 3 « Système d’information et de communication » regroupe l’ens
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-##### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p112-t197 pages=112 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3854,10 +3689,8 @@ L’exploitation des applications informatiques nationales est dorénavant regro
 
 Sous cette rubrique figurent diverses dépenses de support (coût des procédures de marchés publics, documentation technique, transport des matériels entre les différents sites sur le territoire) et de diverses applications informatiques relevant du programme CPPI (système d’information des ressources humaines, gestion des retraites, du courrier, des formations, des missions, etc.).
 
-##### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p113-t438 pages=113 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3865,7 +3698,7 @@ DÉPENSES D’INVESTISSEMENT
 <!-- /tableau -->
 
 <!-- tableau id=p113-t586 pages=113 -->
-Le détail de ces crédits destinés à couvrir les investissements informatiques a été présenté ci-dessus avec les crédits de fonctionnement. ACTION n° 04 : Pilotage des ressources humaines
+- **Titre** : Le détail de ces crédits destinés à couvrir les investissements informatiques a été présenté ci-dessus avec les crédits de fonctionnement. ACTION n° 04 : Pilotage des ressources humaines
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3892,10 +3725,8 @@ L’action 4 « Pilotage des ressources humaines » compte 2 957 ETPT. Ces perso
 
 La répartition de ces agents par catégorie d’emplois est la suivante : 358 hauts fonctionnaires, 1 114 personnels administratifs, 80 personnels techniques, 3 ouvriers d’État, 5 personnels relevant de la catégorie « hauts fonctionnaires, corps de conception et de direction, corps de commandement » de la police nationale et 4  agents du corps d’encadrement et d’application de la police nationale. Les ministres des cultes, au nombre de 1 393, sont également rattachés à cette action. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-##### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p114-t285 pages=114 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3975,10 +3806,8 @@ L’effort en matière de restauration collective permet la prise en charge de l
 
 Par ailleurs, en matière de santé, la politique de prévention reste une priorité essentielle pour l’action sociale en 2011 avec un niveau préservé quant au nombre de visites malgré la hausse des coûts liée notamment à la revalorisation des conventions avec les services de santé au travail dans un contexte de pénurie médicale. Le montant de l’enveloppe du partenariat social est actualisé pour tenir compte des évolutions des fonctions supports. En ce qui concerne le secteur « hygiène et de sécurité », les coûts sont ajustés et tiennent compte de l’augmentation du nombre d’inspecteurs (+6) liée à l’extension du périmètre d’action du ministère (intégration de la gendarmerie nationale).
 
-##### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p116-t604 pages=116 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3990,10 +3819,8 @@ Les crédits d'investissement de l'action 4 s'établissent pour 2011 à 0,30 M�
 <!-- p. 117 -->
 <!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 117 -->
 
-##### ACTION n° 05 : Affaires financières et immobilières
-
 <!-- tableau id=p117-t151 pages=117 -->
-ACTION n° 05 : Affaires financières et immobilières
+- **Titre** : ACTION n° 05 : Affaires financières et immobilières
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -4005,10 +3832,8 @@ ACTION n° 05 : Affaires financières et immobilières
 
 Les effectifs de l’action 5 « affaires financières et immobilières » sont ceux de la direction de l’évaluation de la performance et des affaires financières et immobilières, soit 457 ETPT (331 personnels administratifs, 101 personnels techniques et 1 agent du corps d’encadrement et d’application de la police nationale, 11 officiers de gendarmerie, 6 sous officiers de gendarmerie, et 7 volontaires de gendarmerie). ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-##### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p117-t393 pages=117 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4025,10 +3850,8 @@ L’action 5 « Affaires financières et immobilières » est dotée de 169,4 M�
 
 - charges de fonctionnement (fluides, entretien, aménagement, maintenance) : 11,54 M€ en AE/CP. Le solde des crédits de fonctionnement (7,43 M€ en AE/CP) est destiné à couvrir les dépenses de fonctionnement courant et les dépenses indivises de l’administration centrale. Il comporte notamment à compter de 2011, les moyens relatifs à la gestion du parc automobile des services administratifs centraux (470 000 €), permettant d’assurer la mise en œuvre rationalisée du plan d’action relatif à une gestion exemplaire de ces moyens conformément aux instructions du Premier ministre.
 
-##### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p117-t704 pages=117 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4041,7 +3864,7 @@ DÉPENSES D’INVESTISSEMENT
 ##### DÉPENSES D’IMMOBILIER
 
 <!-- tableau id=p118-t164 pages=118 -->
-La ventilation des crédits 2011 d’immobilier de l’administration centrale par grand poste d’opérations est retracée dans le tableau ci-dessous :
+- **Titre** : La ventilation des crédits 2011 d’immobilier de l’administration centrale par grand poste d’opérations est retracée dans le tableau ci-dessous :
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -4063,10 +3886,8 @@ Les moyens seront consacrés à poursuivre la mise en sécurité électrique et 
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-##### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p118-t491 pages=118 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -4214,10 +4035,8 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 <!-- p. 121 -->
 <!-- entete-page: PLF 2011 Conduite et pilotage des politiques de l’intérieur ANALYSE DES COÛTS Programme n° 216 121 -->
 
-##### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p121-t171 pages=121 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |

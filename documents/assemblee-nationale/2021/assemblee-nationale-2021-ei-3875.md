@@ -602,10 +602,8 @@ Le Conseil économique, social et environnemental, le Conseil national de la tra
 
 <!-- p. 28 -->
 
-### TABLEAU SYNOPTIQUE DES MESURES D’APPLICATION
-
 <!-- tableau id=p028-t128 pages=28 -->
-TABLEAU SYNOPTIQUE DES MESURES D’APPLICATION
+- **Titre** : TABLEAU SYNOPTIQUE DES MESURES D’APPLICATION
 
 | Article › 1er | Objet de l’article › Affichage environnemental | Textes d’application › Décrets simples Décret en Conseil d’Etat | Administration compétente › Commissariat général au développement durable |
 | --- | --- | --- | --- |
@@ -6713,9 +6711,9 @@ Plusieurs de ces lignes se caractérisent par une part importante de voyageurs e
 | CDG-NANTES | 116 | 445 338 | 3 533 | AF | 78,6% |
 | CDG-RENNES | 85 | 147 464 | 2 061 | AF | 83,1% |
 | LYON-MARSEILLE | 99 | 53 858 | 1 416 | AF | 87,5% |
-<!-- /tableau -->
 
-Source : DGAC + SABRE + SNCF
+- **Source** : DGAC + SABRE + SNCF
+<!-- /tableau -->
 
 Outre Air France, la mesure impacte indirectement Air Caraïbes et Corsair, dont les liaisons vers les DOM partent également d’Orly : la fin des opérations Air France vers Orly, par exemple, obligera leurs passagers en provenance de Bordeaux à arriver par voie terrestre à Orly.
 
@@ -7097,10 +7095,8 @@ Cette hypothèse est basée sur le niveau actuel du prix la tonne de CO2 dans le
 
 CO2. Cette hypothèse, basée sur le prix atteint par la tonne de CO2 avant la crise dans le cadre de l’EU ETS, est plus représentative des perspectives de coût du quota EU-ETS à court-terme76 ainsi que de celui des crédits plus qualitatifs, comme ceux qui bénéficient du label bas carbone (> 30€/tCO2).
 
-#### Montant annuel total des émissions soumis à la compensation (hors effet covid) :
-
 <!-- tableau id=p324-t537 pages=324 -->
-Montant annuel total des émissions soumis à la compensation (hors effet covid) :
+- **Titre** : Montant annuel total des émissions soumis à la compensation (hors effet covid) :
 
 | Scénario | Montant total d’émissions à compenser lors de la mise en œuvre du dispositif (millions de tonnes de CO ) 2,eq |
 | --- | --- |
@@ -7118,10 +7114,8 @@ Montant annuel total des émissions soumis à la compensation (hors effet covid)
 
 <!-- p. 325 -->
 
-#### Coût annuel total de la mesure lors de sa mise en œuvre (hors effet covid):
-
 <!-- tableau id=p325-t097 pages=325 -->
-Coût annuel total de la mesure lors de sa mise en œuvre (hors effet covid):
+- **Titre** : Coût annuel total de la mesure lors de sa mise en œuvre (hors effet covid):
 
 | Scénario / valorisation | Compensation à 5€/tCO 2 | Compensation à 30€/tCO 2 |
 | --- | --- | --- |
@@ -7334,7 +7328,7 @@ Le parc immobilier français compte environ 450 000 immeubles (source : registre
 Parmi les 444 000 immeubles en copropriétés, 32% ont une installation collective de chauffage (source : voir supra).
 
 <!-- tableau id=p334-t267 pages=334 -->
-La répartition de ces 444 000 immeubles est précisée ci-dessous selon le nombre de lots :
+- **Titre** : La répartition de ces 444 000 immeubles est précisée ci-dessous selon le nombre de lots :
 
 | Taille | Nombre de copropriétés | % |
 | --- | --- | --- |
@@ -7365,7 +7359,7 @@ DPE. La mesure envisagée demande donc que mêmes les DPE indiquant les meilleur
 Les immeubles de plus de 50 lots au chauffage collectif devront réaliser un audit énergétique selon l’obligation fixée (un audit énergétique ne valant pas DPE). Etant donné que ces bâtiments disposeront tout de même d’un audit énergétique, le coût du DPE peut être réduit (1000 €) puisque les informations de cet audit pourront alimenter le DPE.
 
 <!-- tableau id=p335-t234 pages=335 -->
-Le tableau suivant représente les impacts financiers totaux pour les bâtiments équipés d’un chauffage collectif :
+- **Titre** : Le tableau suivant représente les impacts financiers totaux pour les bâtiments équipés d’un chauffage collectif :
 
 | Taille | Nombre de copropriétés B à G équipées d'un chauffage collectif | Impact total estimé |
 | --- | --- | --- |
@@ -7473,10 +7467,8 @@ Il est prévu un DPE opérationnel et opposable pour l’Outre-mer au 1er juille
 
 C’est sur la base de ce DPE-DOM adapté au contexte ultramarin que des mesures coercitives relatives à la performance énergétique d’un logement pourront être mis en place.
 
-#### 5.2.3. Textes d’application
-
 <!-- tableau id=p339-t399 pages=339 -->
-5.2.3.  Textes d’application
+- **Titre** : 5.2.3.  Textes d’application
 
 | Article | Objet de l’article | Textes d’application | Administration compétente |
 | --- | --- | --- | --- |
@@ -7653,7 +7645,7 @@ Une estimation du nombre de logements impactés dans le tableau ci-dessous est i
 La consommation moyenne des logements de classes F/G est de 446 kWhep/m².an (source : Base DPE redressée et Enerter).
 
 <!-- tableau id=p347-t542 pages=347 -->
-Or les consommations énergétiques des logements dans les départements et régions d’outre-mer sont les suivantes :
+- **Titre** : Or les consommations énergétiques des logements dans les départements et régions d’outre-mer sont les suivantes :
 
 |  | Consommation moyenne des logements en énergie primaire (kWhep/m².an) |
 | --- | --- |
@@ -7673,7 +7665,7 @@ Or les consommations énergétiques des logements dans les départements et rég
 De plus, le rapport REX RTAA DOM « Retour d’expérience sur la réglementation thermique, aéraulique et acoustique des logements à La Réunion », réalisé dans le cadre du programme PACTE en 2019 nous donne des informations supplémentaires quant à la consommation des logements.
 
 <!-- tableau id=p348-t175 pages=348 -->
-L’étude réalisée sur 368 logements, nous permet d’établir les résultats suivants :
+- **Titre** : L’étude réalisée sur 368 logements, nous permet d’établir les résultats suivants :
 
 | Consommation d’énergie primaire (kWh/m².an) | Etude REX RTAA ( 368 logements) › Studio | Etude REX RTAA ( 368 logements) › 2 pièces | Etude REX RTAA ( 368 logements) › 3 pièces | Etude REX RTAA ( 368 logements) › 4 pièces | Etude REX RTAA ( 368 logements) › 5 et plus |
 | --- | --- | --- | --- | --- | --- |
@@ -7710,7 +7702,7 @@ En synthèse, même en cas de hausse de loyer, la rénovation énergétique du l
 #### Simulations du montant d'augmentation non perçu par les bailleurs des logements concernés
 
 <!-- tableau id=p349-t602 pages=349 -->
-Les loyers moyens pour l'année 2018 sont les suivants :
+- **Titre** : Les loyers moyens pour l'année 2018 sont les suivants :
 
 | Observatoire | Année | Agglomération | Zone tendue TLV / hors TLV | loyer moyen | surface moyenne | Loyer moyen en € |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7724,7 +7716,7 @@ Les loyers moyens pour l'année 2018 sont les suivants :
 <!-- p. 350 -->
 
 <!-- tableau id=p350-t100 pages=350 -->
-B0600 2018 Agglomération de Nice-Menton TLV 13,00 €/m² 55 m² 715 €
+- **Titre** : B0600 2018 Agglomération de Nice-Menton TLV 13,00 €/m² 55 m² 715 €
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8114,7 +8106,7 @@ La présente mesure n’entraîne donc pas d’impact additionnel en elle-même.
 Néanmoins, il est possible de présenter ci-après quelques éléments de chiffrages relatifs à la rénovation de ces logements.
 
 <!-- tableau id=p365-t246 pages=365 -->
-Les hypothèses retenues sont les suivantes :
+- **Titre** : Les hypothèses retenues sont les suivantes :
 
 | Coût rénovation d’une passoire (maison individuelle) pour passer sur une classe E du DPE › Coût rénovation d’une passoire (logement collectif) pour passer sur une classe E du DPE › Facture énergétique moyenne annuelle d’une passoire (maison individuelle) › Facture énergétique moyenne annuelle d’une passoire (logement collectif) › Gain relatif moyen sur la facture énergétique lors de la rénovation d’une passoire (passage à la classe E du DPE) | 15 000 €95 › 9 300 €96 › 2500 €97 › 1700 €98 › 25%99 |
 | --- | --- |
@@ -8148,7 +8140,7 @@ A partir des données issues de l’étude du ministère de la transition écolo
 <!-- /tableau -->
 
 <!-- tableau id=p366-t228 pages=366 -->
-Sur la base de ces chiffres et des hypothèses de coût des travaux pour la rénovation d’une passoire, énergétique, ainsi que de factures énergétiques, on peut en déduire les résultats suivants :
+- **Titre** : Sur la base de ces chiffres et des hypothèses de coût des travaux pour la rénovation d’une passoire, énergétique, ainsi que de factures énergétiques, on peut en déduire les résultats suivants :
 
 |  |  |  |
 | --- | --- | --- |
@@ -8216,7 +8208,7 @@ La mesure les impactera et permettra notamment de réduire la précarité énerg
 L’impact environnemental de la rénovation des logements concernés pourrait-être le suivant:
 
 <!-- tableau id=p368-t458 pages=368 -->
-Pour rappel, le nombre de logements impactés est le suivant :
+- **Titre** : Pour rappel, le nombre de logements impactés est le suivant :
 
 |  | Parc locatif privé | Parc locatif social |
 | --- | --- | --- |
@@ -8530,7 +8522,7 @@ Le caractère facultatif du diagnostic technique global (DTG) et du plan plurian
 Ainsi, le diagnostic technique global, dont le contenu est très étendu108, est perçu comme lourd et coûteux (en particulier dans les petites copropriétés, où l’effet « économie d’échelle » est moindre109) et a été peu utilisé, comme l’illustrent les tableaux ci-après :
 
 <!-- tableau id=p383-t159 pages=383 -->
-Nombre de DTG réalisés entre 2017 et 2020 (quatre années) selon la taille des copropriétés
+- **Titre** : Nombre de DTG réalisés entre 2017 et 2020 (quatre années) selon la taille des copropriétés
 
 | Nombre de DTG | Moins de 10 lots | 11 à 49 lots principaux | 50 à 199 lots | Plus de 200 lots |
 | --- | --- | --- | --- | --- |
@@ -8538,7 +8530,7 @@ Nombre de DTG réalisés entre 2017 et 2020 (quatre années) selon la taille des
 <!-- /tableau -->
 
 <!-- tableau id=p383-t292 pages=383 -->
-Pourcentage de copropriétés ayant réalisé un DTG sur une base de 400 000 copropriétés entre 2017 et 2020 (quatre années)
+- **Titre** : Pourcentage de copropriétés ayant réalisé un DTG sur une base de 400 000 copropriétés entre 2017 et 2020 (quatre années)
 
 | Copropriétés existantes avec syndic professionnel | Copropriétés existantes sans syndic professionnel |
 | --- | --- |
@@ -8570,7 +8562,7 @@ Il fait apparaître une évaluation sommaire du coût et une liste des travaux n
 <!-- p. 384 -->
 
 <!-- tableau id=p384-t099 pages=384 -->
-Coût d’un DTG110
+- **Titre** : Coût d’un DTG110
 
 | Moins de 10 lots | 11 à 49 lots principaux | 50 à 199 lots principaux | Plus de 200 lots principaux |
 | --- | --- | --- | --- |
@@ -8752,7 +8744,7 @@ Ce diagnostic technique portait ainsi constat de l'état apparent de la solidit�
 Le coût de cette prestation peut donc valablement servir de référence pour estimer le coût d’élaboration du projet de plan pluriannuel de travaux.
 
 <!-- tableau id=p391-t329 pages=391 -->
-Estimation du coût du projet de plan pluriannuel de travaux, n’intégrant pas le coût du DPE, en fonction de la taille des copropriétés :
+- **Titre** : Estimation du coût du projet de plan pluriannuel de travaux, n’intégrant pas le coût du DPE, en fonction de la taille des copropriétés :
 
 | Moins de 10 lots | De 11 à 49 lots | De 50 à 199 lots | Plus de 200 lots |
 | --- | --- | --- | --- |
@@ -8762,7 +8754,7 @@ Estimation du coût du projet de plan pluriannuel de travaux, n’intégrant pas
 \2. Ce coût doit également être rapporté aux économies potentiellement réalisées par les copropriétaires.
 
 <!-- tableau id=p391-t484 pages=391 -->
-S’il n’est pas possible d’être exhaustif, il est toutefois possible de faire état de l’action de l’ANAH en matière de rénovation énergétique entre 2014 et 2020.
+- **Titre** : S’il n’est pas possible d’être exhaustif, il est toutefois possible de faire état de l’action de l’ANAH en matière de rénovation énergétique entre 2014 et 2020.
 
 | Année | Nombre de logements/ de copropriétés concernés | Gain énergétique moyen | Observations › Dont 14 copropriétés financées en |
 | --- | --- | --- | --- |
@@ -10524,10 +10516,8 @@ de taxes et impôts générés142.
 
 S’agissant de la procédure de délivrance de l’autorisation d’exploitation commerciale (AEC) elle-même, la CNAC (Commission nationale d’aménagement commercial), instance de recours des CDAC (Commission Départementale d’aménagement commercial) examine les demandes d’autorisation d’exploitation commerciale ayant fait l’objet d’une saisine particulière, recours administratif, et donc examine un nombre minoritaire de projets au regard de tous ceux déposés en CDAC.   La CNAC a examiné depuis 2018 683 dossiers au total dont 373 créations d’équipements nouveaux et 310 extensions. 303 dossiers ont fait l’objet d’un avis favorable de la CNAC (146 créations et 157 extensions).
 
-#### Nombre de dossiers examinés en CNAC depuis 2018
-
 <!-- tableau id=p479-t424 pages=479 -->
-Nombre de dossiers examinés en CNAC depuis 2018
+- **Titre** : Nombre de dossiers examinés en CNAC depuis 2018
 
 |  | Création | Extension | TOTAL |
 | --- | --- | --- | --- |
@@ -13537,10 +13527,8 @@ Le contentieux de l’environnement représente une faible part de l’activité
 
 <!-- p. 629 -->
 
-#### Tableau avec la part du contentieux de l’environnement par cour d’appel
-
 <!-- tableau id=p629-t143 pages=629 -->
-Tableau avec la part du contentieux de l’environnement par cour d’appel
+- **Titre** : Tableau avec la part du contentieux de l’environnement par cour d’appel
 
 | Cour d’appel | 2012 › Affai res orient | 2012 | 2013 › Affaires orientées | 2013 | 2014 › Affaires | 2014 | 2015 › Affaires | 2015 | 2016 › Affaires | 2016 | 2017 › Affaires | 2017 | 2018 › Affaires | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13616,7 +13604,7 @@ Toutefois, les quantums prononcés par les juridictions pénales apparaissent re
 <!-- p. 631 -->
 
 <!-- tableau id=p631-t115 pages=631 -->
-Infractions sanctionnées, condamnations et peines prononcées en 2018 à l’encontre des personnes physiques par cours d’appel - délits du code de l’environnement -
+- **Titre** : Infractions sanctionnées, condamnations et peines prononcées en 2018 à l’encontre des personnes physiques par cours d’appel - délits du code de l’environnement -
 
 | Cour d'appel | Infractions ayant donné lieu à condamnation | Condamnation (infraction principale) | Emprisonnement | Dont ferme (tout ou partie) | Quantum emprisonnement ferme (mois) | Ensemble des amendes | Dont amende ferme | Montant moyen de l'ensemble des amendes fermes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13702,9 +13690,9 @@ Source : SG-SDSE tables statistiques du Casier judiciaire national, traitement D
 | TOULOUSE | 5 | 3 | 4 | 4 | 7 750 € |
 | VERSAILLES | 8 | 5 | 5 | 5 | 26 000 € |
 | TOTAL | 139 | / |  |  |  |
-<!-- /tableau -->
 
-Source : SG-SDSE tables statistiques du Casier judiciaire national des personnes morales, traitement DACG-PEPP
+- **Source** : SG-SDSE tables statistiques du Casier judiciaire national des personnes morales, traitement DACG-PEPP
+<!-- /tableau -->
 
 632
 
@@ -13716,10 +13704,8 @@ Environ 60% des affaires orientées sont dites poursuivables (auteur connu et in
 
 La réponse pénale est très majoritairement constituée de procédures alternatives (plus de 90%). Les poursuites ne concernant qu’un peu plus d’une affaire sur 10.
 
-#### Tableau 1 : Structure des orientations des affaires de pollution des eaux fluviales ou rejet en eaux douces186 entre 2013 et 2019
-
 <!-- tableau id=p633-t294 pages=633 -->
-Tableau 1 : Structure des orientations des affaires de pollution des eaux fluviales ou rejet en eaux douces186 entre 2013 et 2019
+- **Titre** : Tableau 1 : Structure des orientations des affaires de pollution des eaux fluviales ou rejet en eaux douces186 entre 2013 et 2019
 
 | Pollution des eaux fluviales / Rejet en eaux douces – Nb d’affaires | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -13781,14 +13767,12 @@ Tableau 1 : Structure des orientations des affaires de pollution des eaux fluvia
 | -Ordonnances pénales | 8 | 1 | 1 | 1 |  |  | 3 |
 | dt poursuites mineurs |  | 1 |  |  |  |  |  |
 | dt poursuites devant le TP | 55 | 33 | 17 | 8 |  | 1 |  |
+
+- **Source** : SG-SDSE SID/CASSIOPEE-Traitement DACG/PEPP
 <!-- /tableau -->
 
-Source : SG-SDSE SID/CASSIOPEE-Traitement DACG/PEPP
-
-#### Tableau 2 : Nombre de condamnations prononcées entre 2015 et 2019 dont l’infraction principale est définie par les articles L. 216-6, L. 218-73 ou L. 432-2 du code de l’environnement
-
 <!-- tableau id=p634-t462 pages=634 -->
-Tableau 2 : Nombre de condamnations prononcées entre 2015 et 2019 dont l’infraction principale est définie par les articles L. 216-6, L. 218-73 ou L. 432-2 du code de l’environnement
+- **Titre** : Tableau 2 : Nombre de condamnations prononcées entre 2015 et 2019 dont l’infraction principale est définie par les articles L. 216-6, L. 218-73 ou L. 432-2 du code de l’environnement
 
 | Année | Personnes physiques | Personnes morales | Ensemble |
 | --- | --- | --- | --- |
@@ -13797,9 +13781,9 @@ Tableau 2 : Nombre de condamnations prononcées entre 2015 et 2019 dont l’infr
 | 2017 | 28 | 29 | 57 |
 | 2018 | 37 | 25 | 62 |
 | 2019 | 28 | 27 | 55 |
-<!-- /tableau -->
 
-Source : SG-SDSE SID/CASSIOPEE-Traitement DACG/PEPP
+- **Source** : SG-SDSE SID/CASSIOPEE-Traitement DACG/PEPP
+<!-- /tableau -->
 
 S’agissant de la structure des peines prononcées contre les personnes physiques pour les délits de pollution des eaux entre 2015 et 2019, 16,5% des personnes physiques condamnées ont fait l’objet d’une peine d’emprisonnement. Le taux d’emprisonnement ferme est de 2%, pour un quantum moyen de 4,5 mois.
 

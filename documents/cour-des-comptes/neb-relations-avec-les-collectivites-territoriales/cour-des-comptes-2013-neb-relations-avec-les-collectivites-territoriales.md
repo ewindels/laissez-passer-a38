@@ -159,7 +159,7 @@ A droit constant, des économies ne semblent pas possibles sur ces dotations au 
 ##### Programmation et exécution des crédits en AE
 
 <!-- tableau id=p008-t440 pages=8 -->
-(après retraitement par la DGCL)
+- **Titre** : (après retraitement par la DGCL)
 
 | Autorisations d'engagements | Programme | Programme | Programme | Programme |  |
 | --- | --- | --- | --- | --- | --- |
@@ -183,10 +183,8 @@ A droit constant, des économies ne semblent pas possibles sur ces dotations au 
 <!-- p. 9 -->
 <!-- entete-page: MISSION COLLECTIVITES TERRITORIALES INTERMINISTERIELLE RELATIONS 9 AVEC LES -->
 
-##### Programmation et exécution des crédits en CP
-
 <!-- tableau id=p009-t191 pages=9 -->
-Programmation et exécution des crédits en CP
+- **Titre** : Programmation et exécution des crédits en CP
 
 |  |  |
 | --- | --- |
@@ -208,7 +206,7 @@ La direction générale des collectivités locales a procédé à un retraitemen
 ##### Aperçu général de l’exécution des crédits en AE
 
 <!-- tableau id=p009-t582 pages=9 -->
-(après retraitement par la DGCL)
+- **Titre** : (après retraitement par la DGCL)
 
 | Autorisations d'engagement (AE) en M€ | programme 119 | programme 120 | programme 121 | programme 122 | mission |
 | --- | --- | --- | --- | --- | --- |
@@ -224,10 +222,8 @@ La direction générale des collectivités locales a procédé à un retraitemen
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
 
-##### Aperçu général de l’exécution des crédits en CP
-
 <!-- tableau id=p010-t191 pages=10 -->
-Aperçu général de l’exécution des crédits en CP
+- **Titre** : Aperçu général de l’exécution des crédits en CP
 
 | Crédits de paiement (CP) en M€ | programme 119 | programme 120 | programme 121 | programme 122 | mission |
 | --- | --- | --- | --- | --- | --- |
@@ -255,10 +251,8 @@ Les dotations au titre de la décentralisation sont exécutées à 100 %. En out
 
 Dès le document prévisionnel de gestion (DPG) de 2013, la direction générale des collectivités locales a fait valoir un besoin complémentaire en AE et CP de 14,5 M€ pour la dotation de développement urbain (DDU) et de 9,2 M€ pour la dotation d’équipement des territoires ruraux (DETR), qui devait être financé par des reports de crédits. Or, les arrêtés de reports des 28 et 29 mars 2013 n’ont octroyé au programme 119 que 1,3 M€ en AE et 0,65 M€ en CP. Le responsable de programme prévoyait de consommer 100 M€ de plus en 2013 qu’en 201210. In fine, si toutes les AE disponibles ont été consommées, sans reports, près de 40 M€ de CP ont été annulés dans le cadre de la loi de finances rectificative, dont 4,5 M€ au titre de la DETR et 35 M€ pour la DDU. Ces crédits étaient devenus sans emploi (cf. infra). Il existe donc un écart significatif entre les besoins exprimés, les crédits votés et l’exécution en CP, principalement pour la DDU. Il convient néanmoins de noter que la DDU avait bénéficié d’une augmentation de 25 M€, par amendement gouvernemental, lors des débats au Parlement à la suite de la grève de la faim du maire de Sevran.
 
-##### Crédits en AE et CP dédiés à la DETR et à la DDU
-
 <!-- tableau id=p011-t433 pages=11 -->
-Crédits en AE et CP dédiés à la DETR et à la DDU
+- **Titre** : Crédits en AE et CP dédiés à la DETR et à la DDU
 
 | M€ | DETR › AE | DETR › CP | DDU › AE | DDU › CP |
 | --- | --- | --- | --- | --- |
@@ -268,9 +262,9 @@ Crédits en AE et CP dédiés à la DETR et à la DDU
 | DPG 2013 | 624,9 | 586,9 | 89,5 | 94,5 |
 | Exécution 2013 | 615,7 | 574,7 | 75,0 | 43,4 |
 | LFI 2014 | 615,7 | 570,0 | 75,0 | 60,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Le DPG du programme 122 faisait également apparaître des besoins complémentaires de 56 M€ en AE et de 51,7 M€ en CP qui correspondaient à un report et à un dégel intégraux des crédits même si tous les crédits n’ont pas été dépensés. Il reste 59,2 M€ d’AE et 24,6 M€ de CP non consommés.
 
@@ -369,7 +363,7 @@ Les trois autres programmes sont soumis au plafond de 3 % qui limite le report p
 119 120 121 122
 
 <!-- tableau id=p017-t545 pages=17 -->
-M€ AE CP AE CP AE CP AE CP
+- **Titre** : M€ AE CP AE CP AE CP AE CP
 
 |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -380,9 +374,9 @@ M€ AE CP AE CP AE CP AE CP
 | Consommés en 2012 | 766,8 | 743,5 | 480,7 | 480,7 | 908,2 | 908,2 | 521,7 | 529,1 |
 | Non consommés | 50,5 | 28,5 | 8,4 | 4,5 | 1,0 | 1,0 | 67,7 | 54,2 |
 | Ecrêté | - | 27,8 | - | 0,0 | - | 0,0 | - | 0,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes b) Un décret ouvrant plus de crédits que nécessaire
+- **Source** : Cour des comptes b) Un décret ouvrant plus de crédits que nécessaire
+<!-- /tableau -->
 
 [^22]: 22 Exposé des motifs de l’article 39 du projet de loi de finances pour 2012 et de l’article 54 du projet de loi de finances pour 2013. 23 Article 4 de la loi de finances rectificatives du 29 décembre 2012.
 
@@ -485,10 +479,8 @@ Enfin, les subventions pour travaux divers d’intérêt local, au sein du progr
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-##### Crédits disponibles et crédits consommés pour les « subventions pour travaux divers d’intérêt local »
-
 <!-- tableau id=p024-t203 pages=24 -->
-Crédits disponibles et crédits consommés pour les « subventions pour travaux divers d’intérêt local »
+- **Titre** : Crédits disponibles et crédits consommés pour les « subventions pour travaux divers d’intérêt local »
 
 | Année | AE disponibles | AE consommées | CP disponibles | CP consommés | Taux de consommation des CP |
 | --- | --- | --- | --- | --- | --- |
@@ -498,9 +490,9 @@ Crédits disponibles et crédits consommés pour les « subventions pour travaux
 | 2012 | 143,36 | 124,00 | 134,27 | 134,17 | 99,92 % |
 | 2013 | 133,51 | 131,80 | 123,40 | 138,93 | 112,59 % |
 | 201439 | 117,75 | - | 117,75 | - | - |
-<!-- /tableau -->
 
-Source : DGCL
+- **Source** : DGCL
+<!-- /tableau -->
 
 Si les AE correspondantes ouvertes en 2013 étaient en diminution depuis 2010, le montant des CP disponibles40 est relativement stable sur la même période. Cependant, le montant des CP consommés a excédé de 13 % la dotation initialement prévue grâce à des mouvements au sein du programme 122.
 
@@ -730,10 +722,8 @@ Recommandation 5 : Supprimer l’attribution de produits pour les dépenses de f
 
 38 COUR DES COMPTES
 
-### C - Programmation et exécution des aides exceptionnelles aux collectivités territoriales sur le programme 122
-
 <!-- tableau id=p038-t257 pages=38 -->
-C - Programmation et exécution des aides exceptionnelles aux collectivités territoriales sur le programme 122
+- **Titre** : C - Programmation et exécution des aides exceptionnelles aux collectivités territoriales sur le programme 122
 
 | M€ | TDIL › AE | TDIL › CP | Calamités publiques › AE | Calamités publiques › CP | Restructurations Défense › AE | Restructurations Défense › CP | Communes en difficulté › AE | Communes en difficulté › CP | Communes minières › AE | Communes minières › CP | Etablissements scolaires › AE | Etablissements scolaires › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -751,10 +741,8 @@ C - Programmation et exécution des aides exceptionnelles aux collectivités ter
 
 MISSION INTERMINISTERIELLE RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 39
 
-### D - Cibles et résultats des indicateurs de mission
-
 <!-- tableau id=p039-t233 pages=39 -->
-D - Cibles et résultats des indicateurs de mission
+- **Titre** : D - Cibles et résultats des indicateurs de mission
 
 | Objectif | Indicateur › N° | Indicateur › Intitulé | Cibles › 2009 | Cibles › 2010 | Cibles › 2011 | Cibles › 2012 | Cibles › 2013 | Cibles › 2014 | Cibles › 2015 | Résultats › 2009 | Résultats › 2010 | Résultats › 2011 | Résultats › 2012 | Résultats › Prév. 2013 | Résultats › Prév. 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -770,10 +758,8 @@ D - Cibles et résultats des indicateurs de mission
 
 40 COUR DES COMPTES
 
-### E - Subventions pour travaux divers d’intérêt local 2008-2013
-
 <!-- tableau id=p040-t218 pages=40 -->
-E - Subventions pour travaux divers d’intérêt local 2008-2013
+- **Titre** : E - Subventions pour travaux divers d’intérêt local 2008-2013
 
 |  |  | Montants consommés en CP (milliers d'euros) | Montants consommés en CP (milliers d'euros) | Montants consommés en CP (milliers d'euros) | Montants consommés en CP (milliers d'euros) | Montants consommés en CP (milliers d'euros) | Montants consommés en CP (milliers d'euros) | Montant par habitant (€) | Montant par habitant (€) | Montant par habitant (€) | Montant par habitant (€) | Montant par habitant (€) | Montant par habitant (€) | Montant par habitant (€) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -811,7 +797,7 @@ E - Subventions pour travaux divers d’intérêt local 2008-2013
 <!-- p. 41 -->
 
 <!-- tableau id=p041-t146 pages=41 -->
-MISSION INTERMINISTERIELLE RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 41
+- **Titre** : MISSION INTERMINISTERIELLE RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 41
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -860,7 +846,7 @@ MISSION INTERMINISTERIELLE RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 41
 <!-- p. 42 -->
 
 <!-- tableau id=p042-t146 pages=42 -->
-42 COUR DES COMPTES
+- **Titre** : 42 COUR DES COMPTES
 
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -908,10 +894,8 @@ MISSION INTERMINISTERIELLE RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 41
 
 MISSION INTERMINISTERIELLE RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 43
 
-### F - Dotation d’équipement des territoires ruraux 2011-2013
-
 <!-- tableau id=p043-t218 pages=43 -->
-F - Dotation d’équipement des territoires ruraux 2011-2013
+- **Titre** : F - Dotation d’équipement des territoires ruraux 2011-2013
 
 | Départements | + | Population 2013 DGF | Richesse fiscale 2013 | Montants consommés en CP (milliers d'euros) › DETR 2011 | Montants consommés en CP (milliers d'euros) › DETR 2012 | Montants consommés en CP (milliers d'euros) › DETR 2013 | Montant par habitant (€) › 2011 | Montant par habitant (€) › 2012 | Montant par habitant (€) › 2013 | Montant par habitant (€) › Moyenne |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -938,7 +922,7 @@ F - Dotation d’équipement des territoires ruraux 2011-2013
 <!-- p. 44 -->
 
 <!-- tableau id=p044-t164 pages=44 -->
-44 COUR DES COMPTES
+- **Titre** : 44 COUR DES COMPTES
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -975,7 +959,7 @@ F - Dotation d’équipement des territoires ruraux 2011-2013
 <!-- p. 45 -->
 
 <!-- tableau id=p045-t165 pages=45 -->
-MISSION INTERMINISTERIELLE RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 45
+- **Titre** : MISSION INTERMINISTERIELLE RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 45
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1014,7 +998,7 @@ MISSION INTERMINISTERIELLE RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 45
 <!-- p. 46 -->
 
 <!-- tableau id=p046-t147 pages=46 -->
-46 COUR DES COMPTES
+- **Titre** : 46 COUR DES COMPTES
 
 |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

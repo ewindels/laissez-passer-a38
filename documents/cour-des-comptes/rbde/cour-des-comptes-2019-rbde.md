@@ -32,7 +32,6 @@ errata: []
 ###### Avril 2020
 
 <!-- p. 3 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ## Sommaire
 
@@ -70,7 +69,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 <!-- sommaire -->
     - C - La stabilité des autres dépenses du budget général — p. 106
@@ -105,7 +103,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ## Procédures et méthodes
 
@@ -127,7 +124,6 @@ Trois principes fondamentaux gouvernent l’organisation et l’activité de la 
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 L’indépendance institutionnelle des juridictions financières et
 
@@ -146,7 +142,6 @@ Le projet de rapport soumis à la chambre du conseil a été préparé par une f
 Le rapporteur général était M. Pelé, conseiller maître en service extraordinaire, assisté de M. Vazeille, conseiller référendaire, et de M. Canivenc, auditeur, rapporteurs, et de Mme Bergonzi, vérificatrice, avec le concours, en tant que rapporteurs, de MM. Bourquard, Fosseux et Valette-Valla, conseillers référendaires, et de Mme Clarens et MM. Borgy, Cabaret, Le Roux et Zérah, rapporteurs extérieurs.
 
 <!-- p. 7 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 PROCÉDURES ET MÉTHODES 7
 
@@ -165,7 +160,6 @@ Ces 66 analyses sont consultables sur le site internet de la Cour des comptes : 
 Le rapport de la Cour des comptes sur le budget de l’État est accessible en ligne sur le site internet de la Cour des comptes et des chambres régionales et territoriales des comptes : www.ccomptes.fr. Il est également diffusé par La Documentation française.
 
 <!-- p. 9 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ## Délibéré
 
@@ -185,7 +179,6 @@ Ont été entendus :
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 - en ses conclusions, sans avoir pris part au délibéré, Mme Hirsch de Kersauson, procureure générale, accompagnée de Mme Camby, première avocate générale, et de M. Ferriol, avocat général.
 
@@ -194,7 +187,6 @@ M. Lefort, secrétaire général, assurait le secrétariat de la chambre du cons
 Fait le 22 avril 2020.
 
 <!-- p. 11 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ## Synthèse
 
@@ -212,7 +204,6 @@ Le rythme de progression des dépenses de l’État s’est accru mais l’amél
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ###### Le déficit budgétaire s’est de nouveau creusé en 2019
 
@@ -229,7 +220,6 @@ Au-delà de ces pertes de recettes exceptionnelles et temporaires, la dégradati
 En le corrigeant des deux effets exceptionnels (le coût du CICE, 19,2 Md€, et la perte de recettes d’impôt sur le revenu, 5,2 Md€), le déficit de l’État en 2019 ressortirait à 68,3 Md€, en amélioration de 7,7 Md€ par rapport à 2018.
 
 <!-- p. 13 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 SYNTHÈSE 13
 
@@ -247,7 +237,6 @@ L’accroissement de la dette de l’État ne s’est toutefois pas traduit par 
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ###### Les recettes nettes de l’État ont fortement diminué en 2019, en raison de l’augmentation de la fraction de TVA affectée à la sécurité sociale
 
@@ -264,7 +253,6 @@ Les recettes fiscales ont par ailleurs eu un rendement supérieur de 7,8 Md€ �
 L’année 2019 marque une évolution dans le partage des recettes fiscales de l’État. Avec une augmentation de 31,2 Md€ du montant de TVA affecté aux administrations de sécurité sociale, c’est désormais plus du quart de cet impôt qui n’est plus perçu par l’État, les régions en percevant elles-mêmes une fraction (2,45 %). Ce partage devrait s’amplifier à l’avenir puisqu’à compter de 2021, les départements devraient à leur tour percevoir une part de TVA en compensation de la suppression de la taxe d’habitation.
 
 <!-- p. 15 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 SYNTHÈSE 15
 
@@ -282,7 +270,6 @@ L’amélioration sensible de la budgétisation des dépenses et de la gestion d
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 En ce qui concerne les normes de dépenses, le plafond défini dans la LFI sur le périmètre des « dépenses pilotables » a été respecté : en exécution, les dépenses se sont établies 1 Md€ en dessous de ce plafond. Toutefois, le Gouvernement avait annoncé, en début d’année 2019, vouloir réaliser 1,5 Md€ d’économies pour contribuer au financement des mesures décidées à la suite des mouvements sociaux de l’automne 2018 : cette ambition n’a donc pas été tenue. De surcroît, compte tenu de l’accélération des dépenses en 2019, le plafond fixé par la loi de programmation des finances publiques de janvier 2018 sur le même périmètre des dépenses pilotables a été dépassé de 3,3 Md€.
 
@@ -295,7 +282,6 @@ Au-delà de l’examen du seul budget général, la Cour a souhaité cette anné
 Il en va ainsi des budgets annexes et des comptes spéciaux, dont le temps d’examen parlementaire est réduit et dont les dépenses font l’objet d’un pilotage insuffisant alors qu’elles représentent 21,8 Md€ en 2019 (après déduction des doubles comptes). C’est le cas aussi de la fiscalité que l’État affecte à des opérateurs ou à d’autres organismes pour la mise en œuvre de politiques publiques, qui s’élève à 30,2 Md€ en 2019. Pourtant, cette modalité de financement de l’action publique n’est pas sans effet sur la portée du contrôle parlementaire, l’allocation des deniers publics et la lisibilité de la fiscalité.
 
 <!-- p. 17 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 SYNTHÈSE 17
 
@@ -306,7 +292,6 @@ Enfin, les ressources et les dépenses des fonds sans personnalité juridique, v
 Au terme de son analyse de l’exercice 2019, la Cour met de nouveau l’accent sur la diversité des moyens consacrés aux politiques publiques de l’État, notamment les moyens autres que ceux du budget général (budgets annexes, comptes spéciaux, taxes affectées, dépenses fiscales, fonds sans personnalité juridique) dont le suivi et le pilotage sont moins encadrés que pour les crédits budgétaires. Parmi les dix recommandations que la Cour formule cette année, huit (dont trois nouvelles) portent sur ces autres moyens. Elles invitent à mieux les encadrer, à les évaluer et, le cas échéant, à les réintégrer dans le budget général.
 
 <!-- p. 19 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ## Récapitulatif des recommandations1
 
@@ -328,7 +313,6 @@ Au terme de son analyse de l’exercice 2019, la Cour met de nouveau l’accent 
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 \8. Compléter les documents budgétaires en précisant les objectifs auxquels concourent les dépenses fiscales rattachées à chaque programme et en les assortissant, pour les plus significatives, d’indicateurs de performance (recommandation reconduite).
 
@@ -343,7 +327,6 @@ Au terme de son analyse de l’exercice 2019, la Cour met de nouveau l’accent 
 \10. Substituer au fonds pour l’innovation et l’industrie un dispositif de soutien à l’innovation inclus dans le budget général (recommandation reconduite).
 
 <!-- p. 21 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ## Introduction
 
@@ -363,7 +346,6 @@ Le deuxième chapitre présente les recettes, fiscales et non fiscales, du budge
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 Le troisième chapitre analyse les dépenses de l’État. Sur le champ du budget général, elles ont augmenté de 1,8 % en 2019 (hors fonds de concours et attributions de produits), sensiblement plus vite qu’en 2018 (0,3 %). Elles sont toutefois légèrement inférieures à la prévision initiale, comme en 2018. Si, sur les deux périmètres de la norme, les dépenses ont respecté les plafonds prévus dans la loi de finances initiale, les dépenses pilotables ont en revanche dépassé le plafond prévu dans la loi de programmation des finances publiques pour 2018-2022, sous l’effet des mesures de soutien au pouvoir d’achat adoptées à la fin de l’année 2018.
 
@@ -378,7 +360,6 @@ Cette évolution est positive dans son principe, mais elle ne saurait se poursui
 [^3]: 3 Cour des comptes, Référé sur les recommandations des notes d’exécution budgétaire susceptibles d’être mises en œuvre dans la prochaine loi de finances. 19 juillet 2017, 11 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 23 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ## Chapitre I
 
@@ -394,12 +375,9 @@ En 2019, le déficit budgétaire de l’État s’est élevé à 92,7 Md€, un 
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
-
-###### Tableau n° 1 : formation du solde budgétaire 20194
 
 <!-- tableau id=p024-t197 pages=24 -->
-Tableau n° 1 : formation du solde budgétaire 20194
+- **Titre** : Tableau n° 1 : formation du solde budgétaire 20194
 
 | En M€ | Exécution 2018 | PLF 2019 | LFI 2019 | Exécution 2019 |
 | --- | --- | --- | --- | --- |
@@ -423,14 +401,13 @@ Tableau n° 1 : formation du solde budgétaire 20194
 | Solde comptes d'opérations monétaires (o) | 59 | 79 | 79 | 105 |
 | Solde comptes spéciaux (p = l + m + n + o) | 823 | 639 | 985 | 4 062 |
 | Solde général (j + k + p) | - 76 004 | - 98 722 | - 107 678 | - 92 686 |
-<!-- /tableau -->
 
-Source : direction du budget R & D : remboursements et dégrèvements. PSR : prélèvements sur recettes.
+- **Source** : direction du budget R & D : remboursements et dégrèvements. PSR : prélèvements sur recettes.
+<!-- /tableau -->
 
 [^4]: 4 Dans ce tableau, comme dans l’ensemble de ce rapport, les additions ne produisent pas toujours le montant exact de l’agrégat correspondant, du fait d’arrondis.
 
 <!-- p. 25 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES RÉSULTATS DE L’ANNÉE 25
 
@@ -448,7 +425,6 @@ Ce fort accroissement du déficit budgétaire était prévu dès la préparation
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 Ces deux opérations sont toutefois exceptionnelles. La première n’aura plus d’effet en 2020 et la seconde verra son impact sur le solde budgétaire diminuer au cours du temps avec l’extinction des créances de CICE des entreprises : dès 2020, le coût budgétaire du CICE devrait diminuer de plus de moitié et se situer aux environs de 9 Md€8.
 
@@ -463,7 +439,6 @@ En exécution, le déficit de l’État s’établit à 92,7 Md€, à un niveau
 remboursement de la fraction non imputée. En conséquence, la créance de CICE au titre d’une année n peut être imputée sur les impôts pendant les quatre années qui suivent l’exercice. 7 Tome 2 de l’annexe Voies et moyens au PLF pour 2019. 8 Tome 2 de l’annexe Voies et moyens au PLF pour 2020. 9 Cette prévision de la LFR 2018 était en légère amélioration par rapport à la prévision révisée du solde pour 2018 qui figurait dans le PLF 2019 (-81,3 Md€). 10 Déficit en exécution en 2018, inférieur de 4 Md€ à celui prévu en LFR de fin d’année (80 Md€).
 
 <!-- p. 27 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES RÉSULTATS DE L’ANNÉE 27
 
@@ -481,14 +456,11 @@ L’effet des mesures les plus importantes intervenues en 2019 est proche de cel
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 La moindre dégradation du solde budgétaire résulte, pour une large part, de recettes beaucoup plus dynamiques qu’attendu en loi de finances initiale et qu’en 2018 : plus de la moitié de l’écart s’explique par les recettes fiscales, dont le rendement a été supérieur de 7,8 Md€ à la prévision initiale ; les recettes non fiscales ont également dépassé de 1,5 Md€ la prévision de la LFI. Les autres sources d’amélioration sont les dépenses nettes du budget général, légèrement inférieures à la prévision (- 2,4 Md€), grâce notamment à de moindres charges de la dette, et les comptes spéciaux, dont le solde total est en amélioration de 3,1 Md€ par rapport à la prévision de la LFI.
 
-###### Tableau n° 2 : solde de l’État, écart entre la LFI et l’exécution en 2019 (en Md€)
-
 <!-- tableau id=p028-t334 pages=28 -->
-Tableau n° 2 : solde de l’État, écart entre la LFI et l’exécution en 2019 (en Md€)
+- **Titre** : Tableau n° 2 : solde de l’État, écart entre la LFI et l’exécution en 2019 (en Md€)
 
 |  | LFI 2019 | LFR 2019 | Exécution 2019 | Écart Exéc. - LFI | Écart Exéc. - LFR |
 | --- | --- | --- | --- | --- | --- |
@@ -512,7 +484,6 @@ Les comptes spéciaux ont fortement contribué à l’amélioration du solde bud
 Participations financières de l’État, qui résulte de la cession partielle par l’État de sa participation dans le capital de La Française des jeux (1,8 Md€) ;
 
 <!-- p. 29 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES RÉSULTATS DE L’ANNÉE 29
 
@@ -532,7 +503,6 @@ Néanmoins, plusieurs éléments, notamment ceux qui ont permis l’amélioratio
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 Même s’il est difficile d’identifier l’ensemble des éléments exceptionnels, leur retraitement conduirait à ne constater qu’une amélioration modeste du solde de l’État en 2019.
 
@@ -547,7 +517,6 @@ L’enregistrement en comptabilité nationale d’opérations qui n’ont pas de
 12 La comptabilité en droits constatés prend en compte une opération lorsqu’intervient son fait générateur, indépendamment du moment où interviennent les encaissements ou les décaissements. 13 Les différences de comptabilisation portent sur les intérêts courus non échus, les obligations assimilables du Trésor (OAT) indexées sur l’inflation et l’étalement des primes et décotes. 14 Dans cet ensemble, le traitement de la charge d’intérêts contribue à cette amélioration à hauteur de 9,7 Md€. Les écarts de comptabilisation portent notamment sur les crédits d’impôt, sur les achats de matériels militaires et sur certains impôts (décalage d’un mois entre droits constatés et recettes budgétaires). 15 Le remboursement de la dette de l’État vis-à-vis d’EDF au titre de la compensation des charges de service public d’électricité (1,6 Md€) ne constitue pas une dépense au sens de Maastricht. Symétriquement, les recettes de cession de titres (2,1 Md€ dont 1,9 Md€ de titres La Française des Jeux) ne sont pas des recettes au sens de Maastricht. Les prêts et remboursements de prêts n’interviennent pas non plus dans le calcul du solde de comptabilité nationale (+0,3 Md€).
 
 <!-- p. 31 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES RÉSULTATS DE L’ANNÉE 31
 
@@ -569,12 +538,9 @@ Les recettes nettes (fiscales et non fiscales) du budget général de l’État 
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
-
-###### Tableau n° 3 : recettes du budget général de l’État (en Md€)
 
 <!-- tableau id=p032-t198 pages=32 -->
-Tableau n° 3 : recettes du budget général de l’État (en Md€)
+- **Titre** : Tableau n° 3 : recettes du budget général de l’État (en Md€)
 
 |  | Exéc. 2018 | LFI 2019 | Exéc. 2019 | Exéc-LFI 2019 | Exéc 2019 - Exéc 2018 |
 | --- | --- | --- | --- | --- | --- |
@@ -597,7 +563,6 @@ Cette réduction s’explique principalement par le transfert de produits fiscau
 [^19]: 19 PLF pour 2019. La compensation est assurée par l’affectation de TVA nette à compter du 1er février 2019, ce qui entraînera en 2020 un effet d’extension en année pleine.
 
 <!-- p. 33 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES RÉSULTATS DE L’ANNÉE 33
 
@@ -613,7 +578,6 @@ En l’absence des deux mesures exceptionnelles temporaires (mise en œuvre du p
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 Les recettes non fiscales se sont, pour leur part, élevées à 14,0 Md€ en 2019, un niveau comparable à celui de 2018 (13,9 Md€).
 
@@ -632,16 +596,13 @@ La plus grande part de cette plus-value, soit 7,8 Md€, relève des recettes fi
 [^20]: 20 Cf. note d’analyse de l’exécution budgétaire de la mission Remboursements et dégrèvements.
 
 <!-- p. 35 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES RÉSULTATS DE L’ANNÉE 35
 
 « autres recettes fiscales nettes » (+ 4,5 Md€). Cette catégorie, qui regroupe différents types de recettes (retenues à la source sur les revenus de capitaux mobiliers, droits de donation et de succession, impôt sur la fortune immobilière, prélèvements sociaux auparavant affectés aux organismes de sécurité sociale…), a bénéficié du dynamisme des revenus de capitaux mobiliers et de la bonne tenue du marché immobilier. Elle inclut également le produit de la taxe sur les services numériques (0,3 Md€), créée postérieurement à la LFI pour 2019.
 
-###### Tableau n° 4 : les recettes fiscales de l’État en 2019 (Md€)
-
 <!-- tableau id=p035-t315 pages=35 -->
-Tableau n° 4 : les recettes fiscales de l’État en 2019 (Md€)
+- **Titre** : Tableau n° 4 : les recettes fiscales de l’État en 2019 (Md€)
 
 |  | Exéc. 2018 | LFI 2019 | Exéc. 2019 | Écart exéc. - LFI |
 | --- | --- | --- | --- | --- |
@@ -651,9 +612,9 @@ Tableau n° 4 : les recettes fiscales de l’État en 2019 (Md€)
 | › Taxe intérieure de consommation sur les produits énergétiques | 13,7 | 13,2 | 13,4 | 0,1 |
 | › Taxe sur la valeur ajoutée | 156,7 | 129,2 | 129,0 | - 0,2 |
 | › Autres recettes fiscales | 24,6 | 29,2 | 33,7 | 4,5 |
-<!-- /tableau -->
 
-Source : direction du budget, situation mensuelle budgétaire de l’État en décembre 2019
+- **Source** : direction du budget, situation mensuelle budgétaire de l’État en décembre 2019
+<!-- /tableau -->
 
 Le rendement des recettes non fiscales en 2019 (14,0 Md€) est supérieur de 1,5 Md€ à ce qui était attendu en loi de finances initiale, du fait de plus-values sur différentes catégories de recettes, notamment les amendes.
 
@@ -663,7 +624,6 @@ Le PSR au profit de l’Union européenne est inférieur de 0,4 Md€ à la pré
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ##### C - Des dépenses en forte augmentation, conformément à la loi de finances initiale
 
@@ -682,7 +642,6 @@ En sens inverse, le faible niveau des taux d’intérêt a conduit à une écono
 [^22]: 22 Hors fonds de concours et attributions de produits. 23 C’est-à-dire en neutralisant l’impact des mesures de périmètre et de transfert. 24 La hausse s’élève à 6,1 Md€ à champ constant.
 
 <!-- p. 37 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES RÉSULTATS DE L’ANNÉE 37
 
@@ -700,7 +659,6 @@ Par ailleurs, si la mise en réserve de crédits a légèrement augmenté en 201
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 L’exécution globalement conforme des dépenses au budget voté a permis de limiter les mouvements de fin de gestion (0,2 Md€ d’ouvertures nettes) et de les inclure dans une LFR déposée et promulguée selon un calendrier à nouveau anticipé par rapport aux années précédentes. Pour la seconde fois consécutive en plus de trente ans, aucune ouverture de crédits par voie de décret d’avance n’a été réalisée.
 
@@ -715,7 +673,6 @@ Afin de contribuer au financement des mesures de pouvoir d’achat annoncées fi
 [^25]: 25 Ce montant tient compte des changements de périmètre intervenus entre la LPFP et la LFI pour 2019. Dans la LPFP, le plafond fixé pour l’année 2019 était de 259,5 Md€. 26 Le montant total des mesures incluses dans la loi portant mesures d’urgence économiques et sociales du 24 décembre 2018 (dite MUES) était estimé en décembre 2018 à 3,7 Md€, dont 1,0 Md€ à la charge de l’État (défiscalisation des heures supplémentaires). 27 Cour des comptes, Rapport sur la situation et les perspectives des finances publiques, 25 juin 2019, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 39 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES RÉSULTATS DE L’ANNÉE 39
 
@@ -735,7 +692,6 @@ En 2019, le besoin de financement de l’État, correspondant essentiellement à
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ###### Graphique n° 5 : besoin de financement de l’État (en Md€)
 
@@ -744,14 +700,11 @@ Source : Agence France Trésor Nota bene : la présentation du tableau de financ
 En 2019, près de 60 % de ce besoin de financement découle du remboursement de titres arrivés à échéance. Le solde s’explique par la nécessité de financer le déficit de l’année.
 
 <!-- p. 41 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES RÉSULTATS DE L’ANNÉE 41
 
-###### Tableau n° 5 : tableau de financement de l’État
-
 <!-- tableau id=p041-t198 pages=41 -->
-Tableau n° 5 : tableau de financement de l’État
+- **Titre** : Tableau n° 5 : tableau de financement de l’État
 
 |  | Exécution 2017 | Exécution 2018 | LFI 2019 | Exécution 2019 |
 | --- | --- | --- | --- | --- |
@@ -769,9 +722,9 @@ Tableau n° 5 : tableau de financement de l’État
 | Primes et décotes | 9,6 | 10,8 | 3,0 | 19,9 |
 | Autres ressources de trésorerie | 0,4 | 1,0 | 0,5 | 0,7 |
 | Total | 183,1 | 191,9 | 236,6 | 220,5 |
-<!-- /tableau -->
 
-Source : Agence France Trésor Nota bene : (1) un signe négatif traduit une hausse de la trésorerie de l’État.
+- **Source** : Agence France Trésor Nota bene : (1) un signe négatif traduit une hausse de la trésorerie de l’État.
+<!-- /tableau -->
 
 Ce besoin de financement a été essentiellement couvert par des émissions de dette à moyen et long terme, dont le plafond voté en loi de finances initiale (200,0 Md€ en 2019) est en augmentation régulière depuis quelques années compte tenu des déficits accumulés.
 
@@ -779,7 +732,6 @@ Les encaissements de primes à l’émission, nettes des décotes à l’émissi
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 Le fort accroissement (+ 11,5 Md€) des dépôts des correspondants du Trésor28 a de nouveau contribué à accroître le solde de trésorerie du compte de l’État à la Banque de France, diminuant d’autant le besoin d’endettement de l’État. Cette forte croissance provient notamment des banques centrales africaines (+ 3,1 Md€) et de la centralisation de la trésorerie de la caisse d’amortissement de la dette sociale (Cades) (+ 3,1 Md€). La dynamique de l’encours des dépôts des correspondants depuis plusieurs années tient notamment au fait que l’absence de rémunération de ces dépôts est attractive dans un contexte de taux à court terme devenus négatifs.
 
@@ -790,7 +742,6 @@ Ces rachats permettent de lisser le programme de financement de l’État et, se
 [^28]: 28 Les correspondants du Trésor (collectivités locales et établissements publics, notamment) sont des organismes qui déposent des fonds au Trésor, de manière obligatoire ou facultative. 29 Sur un total de 47,4 Md€ de rachats y compris sur des titres à échéance l’année en cours (2019).
 
 <!-- p. 43 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES RÉSULTATS DE L’ANNÉE 43
 
@@ -802,7 +753,6 @@ La réduction du programme d’achats nets de la Banque centrale européenne (BC
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ###### Graphique n° 7 : proportion de l’encours total de dette détenue par les non-résidents
 
@@ -813,7 +763,6 @@ Le déficit budgétaire a excédé de 43,9 Md€ (1,8 point de PIB) le déficit 
 [^30]: 30 Le « déficit stabilisant la dette rapportée au PIB » est le montant du déficit tel que le taux de croissance de la dette est égal au taux de croissance du PIB en valeur ; par conséquent le ratio dette/PIB ne se modifie pas par rapport à l’année précédente.
 
 <!-- p. 45 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES RÉSULTATS DE L’ANNÉE 45
 
@@ -829,7 +778,6 @@ En 2019, l’AFT a poursuivi ses émissions d’obligations vertes. Les trois é
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 Ces émissions rencontrent une demande de la part des investisseurs et
 
@@ -848,46 +796,40 @@ En 2019, le montant des primes et décotes, net des rachats, atteint 19,9 Md€,
 [^31]: 31 Dominic Kini, Green Bond Insights: Green bonds in 2020 – great deal more?, HSBC Global Research, 27 janvier 2020. 32 Les primes ont toutefois pour contrepartie, au cours des exercices suivants, une charge de la dette plus élevée en comptabilité budgétaire (Cour des comptes, Rapport sur le budget de l’État en 2018, mai 2019, La Documentation française, disponible sur www.ccomptes.fr, page 50).
 
 <!-- p. 47 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES RÉSULTATS DE L’ANNÉE 47
 
 Les primes nettes de décotes sur souches anciennes ont sensiblement augmenté (+ 11,0 Md€ après + 7,5 Md€). Les primes nettes de décotes sur des « titres de référence », c’est-à-dire sur les titres émis pour la première fois au cours de l’année, ont également fortement augmenté (+ 8,0 Md€ en 2019 après + 0,7 Md€ en 2018). L’écart entre taux de coupon et taux de marché à l’émission sur les titres de référence, qui était de 6 points de base en 2018, a augmenté pour s’établir à 37 points de base en 2019 (cf. tableau ci-dessous). Les primes à l’émission sur titres indexés ont légèrement diminué par rapport à 2018, l’écart entre le taux de coupon et le taux de marché des titres indexés étant quasiment inchangé entre 2018 et 2019.
 
-###### Tableau n° 6 : répartition des titres émis
-
 <!-- tableau id=p047-t329 pages=47 -->
-Tableau n° 6 : répartition des titres émis
+- **Titre** : Tableau n° 6 : répartition des titres émis
 
 |  | Titres de référence › Volume émis (Md€) | Titres de référence › Écart de taux | Souches anciennes › Volume émis (Md€) | Souches anciennes › Écart de taux | Titres indexés › Volume émis (Md€) | Titres indexés › Écart de taux |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2017 | 160,4 | 0,09 % | 32,8 | 2,16 % | 20,0 | 1,24 % |
 | 2018 | 148,7 | 0,06 % | 54,3 | 1,41 % | 22,4 | 1,39 % |
 | 2019 | 175,3 | 0,37 % | 53,0 | 2,11 % | 17,3 | 1,41 % |
-<!-- /tableau -->
 
-Source : Agence France Trésor
+- **Source** : Agence France Trésor
+<!-- /tableau -->
 
 De nouveau, le niveau de primes, nettes des décotes, sur les émissions et rachats a été très supérieur au montant inscrit dans le tableau de financement de la loi de finances initiale (19,9 Md€ contre 3 Md€).
 
-###### Tableau n° 7 : primes nettes des décotes (Md€)
-
 <!-- tableau id=p047-t537 pages=47 -->
-Tableau n° 7 : primes nettes des décotes (Md€)
+- **Titre** : Tableau n° 7 : primes nettes des décotes (Md€)
 
 |  | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- |
 | LFI | 4,0 | 3,0 | 3,0 | 3,0 |
 | Exécution | 9,6 | 10,8 | 19,9 |  |
-<!-- /tableau -->
 
-Source : Agence France Trésor
+- **Source** : Agence France Trésor
+<!-- /tableau -->
 
 Les primes n’étant pas comptabilisées dans la dette au sens de Maastricht en comptabilité nationale (cf. encadré pour une définition), le ratio de dette publique à la fin de l’année 2019 (98,1 points de PIB pour les administrations publiques dans leur ensemble) en a donc été réduit de 3,2 points de PIB.
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ###### La dette publique au sens du Traité de Maastricht33
 
@@ -906,7 +848,6 @@ Les primes encaissées constituent une ressource de trésorerie qui permet de li
 [^33]: 33 Encadré réalisé à partir d’informations de l’Insee et de l’AFT.
 
 <!-- p. 49 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES RÉSULTATS DE L’ANNÉE 49
 
@@ -924,7 +865,6 @@ La charge d’intérêts a fortement diminué entre 2018 et 2019, de 1,4 Md€ e
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 De ce fait, le taux apparent de la dette, c’est-à-dire le rapport entre la charge totale d’intérêts versés et la dette totale émise par l’État, a de nouveau diminué en 2019 pour s’établir à 2,1 %.
 
@@ -939,7 +879,6 @@ Le solde des opérations de trésorerie est à nouveau déficitaire en 2019 (- 1
 La forte croissance de la dette de l’État depuis la crise de 2008 (+ 98 %) le rend très vulnérable à une hausse des taux. L’AFT estime qu’une hausse d’un point de pourcentage des taux d’intérêt renchérirait la charge d’intérêts de 2,0 Md€ la première année, 4,8 Md€ la deuxième année et 21,2 Md€ à l’horizon de dix ans.
 
 <!-- p. 51 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES RÉSULTATS DE L’ANNÉE 51
 
@@ -957,7 +896,6 @@ Cette aggravation est en grande partie due à des mesures nouvelles aux effets e
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 Mais la dégradation du déficit est aussi la conséquence des mesures décidées au mois de décembre 2018, à la suite des mouvements sociaux de l’automne, qui se traduisent par des dépenses ou de moindres recettes pérennes pour l’État (7 Md€ en 2019).
 
@@ -970,7 +908,6 @@ L’évolution de la dette de l’État a été freinée par le montant élevé 
 L’accroissement de la dette de l’État ne s’est pas traduit par une augmentation de la charge d’intérêts. Au contraire, la poursuite de la baisse des taux d’intérêt et la diminution de l’inflation ont réduit la charge de la dette, qui a reculé de 1,4 Md€ entre 2018 et 2019. La forte croissance de la dette de l’État depuis la crise de 2008 (+ 98 %) la rend néanmoins très vulnérable à une hausse des taux.
 
 <!-- p. 53 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES RÉSULTATS DE L’ANNÉE 53
 
@@ -979,7 +916,6 @@ LES RÉSULTATS DE L’ANNÉE 53
 \1. modifier la présentation du tableau d’équilibre des ressources et des charges dans les lois de finances, en déduisant des recettes fiscales brutes de l’État les seuls remboursements et dégrèvements relatifs à des impôts d’État, pour la détermination des recettes fiscales nettes (recommandation reconduite).
 
 <!-- p. 55 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ## Chapitre II
 
@@ -987,10 +923,8 @@ LES RÉSULTATS DE L’ANNÉE 53
 
 Les recettes nettes du budget général de l’État en 2019 se sont élevées à 295,3 Md€, avant prélèvements sur recettes (et hors fonds de concours et attributions de produits), dont 281,3 Md€ pour les recettes fiscales nettes et 14,0 Md€ pour les recettes non fiscales. Après prélèvements sur recettes (PSR) au profit des collectivités territoriales et de l’Union européenne, elles se sont établies à 233,3 Md€ (hors fonds de concours et attributions de produits).
 
-###### Tableau n° 8 : recettes du budget général de l’État en 2019
-
 <!-- tableau id=p055-t448 pages=55 -->
-Tableau n° 8 : recettes du budget général de l’État en 2019
+- **Titre** : Tableau n° 8 : recettes du budget général de l’État en 2019
 
 | En Md€ | Exéc. 2018 | LFI 2019 | LFR 2019 | Exéc. 2019 |
 | --- | --- | --- | --- | --- |
@@ -1003,13 +937,12 @@ Tableau n° 8 : recettes du budget général de l’État en 2019
 | PSR au profit de l'Union européenne | - 20,6 | - 21,4 | - 21,2 | - 21,0 |
 | PSR au profit des collectivités territoriales | - 40,3 | - 40,6 | - 40,8 | - 40,9 |
 | Recettes nettes, après prélèvements sur recettes | 248,3 | 224,0 | 231,6 | 233,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes (données direction du budget)
+- **Source** : Cour des comptes (données direction du budget)
+<!-- /tableau -->
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ###### Graphique n° 12 : recettes nettes du budget général – passage de la LFI à l’exécution (Md€)
 
@@ -1028,7 +961,6 @@ Les recettes nettes sont plus élevées (+ 9,3 Md€) qu’attendu en LFI en rai
 Les recettes fiscales nettes des remboursements et dégrèvements en 2019 sont nettement en retrait par rapport à leur niveau de l’année précédente (A) mais plus élevées qu’en loi de finances initiale (B). En 2019, le partage des impôts nationaux avec d’autres acteurs publics s’est accru (C).
 
 <!-- p. 57 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES RECETTES DE L’ÉTAT 57
 
@@ -1048,14 +980,11 @@ Pour une grande part, les nouveaux allègements de cotisations sociales se subst
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 Cette mesure de transfert de fiscalité avec les administrations de sécurité sociale constitue la principale mesure nouvelle fiscale, les autres mouvements se compensant globalement.
 
-###### Tableau n° 9 : effet des mesures nouvelles fiscales en 2019 (Md€)
-
 <!-- tableau id=p058-t246 pages=58 -->
-Tableau n° 9 : effet des mesures nouvelles fiscales en 2019 (Md€)
+- **Titre** : Tableau n° 9 : effet des mesures nouvelles fiscales en 2019 (Md€)
 
 |  | Mesures nouvelles | Mesures de transfert | Total |
 | --- | --- | --- | --- |
@@ -1065,9 +994,9 @@ Tableau n° 9 : effet des mesures nouvelles fiscales en 2019 (Md€)
 | TVA | 0,2 | - 31,2 | - 31,0 |
 | Autres recettes fiscales nettes | - 0,4 | 8,3 | 7,9 |
 | Total recettes fiscales nettes | - 0,5 | - 23,0 | - 23,5 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Le produit de l’IR a été freiné par les mesures nouvelles (- 3,9 Md€). La non-perception d’un mois de retenues de prélèvement à la source (- 5,2 Md€) et l’exonération sur les heures supplémentaires (- 1,0 Md€) n’ont pas été compensées par l’imposition des revenus exceptionnels 2018 (2,2 Md€, non inclus dans la prévision initiale) ainsi que par la réforme du crédit d’impôt pour la transition énergétique (CITE, + 0,8 Md€).
 
@@ -1080,7 +1009,6 @@ Pour éviter une double imposition en 2019, les revenus de 2018 (hors revenus ex
 L’entrée en vigueur de ce nouveau mode de prélèvement de l’impôt aurait entraîné un gain de 2,0 Md€ (chiffre encore provisoire qui sera ajusté une fois les déclarations des revenus de l’année 2019 connues), découlant notamment de l’imposition de revenus de l’année en cours et non plus de l’année passée. L’imposition des revenus exceptionnels de 2018 s’est traduite par une recette de 2,2 Md€.
 
 <!-- p. 59 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES RECETTES DE L’ÉTAT 59
 
@@ -1096,12 +1024,9 @@ Le montant des mesures nouvelles relatives aux autres recettes fiscales nettes (
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
-
-###### Tableau n° 10 : mesures nouvelles en 2019 sur les recettes fiscales nettes (Md€)
 
 <!-- tableau id=p060-t205 pages=60 -->
-Tableau n° 10 : mesures nouvelles en 2019 sur les recettes fiscales nettes (Md€)
+- **Titre** : Tableau n° 10 : mesures nouvelles en 2019 sur les recettes fiscales nettes (Md€)
 
 |  | Impôt | Mesure nouvelle | Montant |
 | --- | --- | --- | --- |
@@ -1125,12 +1050,11 @@ Tableau n° 10 : mesures nouvelles en 2019 sur les recettes fiscales nettes (Md�
 | › | R&D | Contrecoup contentieux taxe 3 % dividendes | 4,2 |
 | ›› Autres |  |  | - 0,1 |
 | Total |  |  | - 23,5 |
+
+- **Source** : ministère de l’action et des comptes publics, calculs Cour des comptes * Chiffre provisoire qui sera actualisé lorsque l’impôt sur les revenus 2019 sera connu (solde à l’été 2020).
 <!-- /tableau -->
 
-Source : ministère de l’action et des comptes publics, calculs Cour des comptes * Chiffre provisoire qui sera actualisé lorsque l’impôt sur les revenus 2019 sera connu (solde à l’été 2020).
-
 <!-- p. 61 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES RECETTES DE L’ÉTAT 61
 
@@ -1146,7 +1070,6 @@ Les recettes fiscales nettes ont crû spontanément de 3,2 %, soit un peu plus r
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ###### Graphique n° 15 : élasticité des recettes fiscales nettes au PIB
 
@@ -1154,10 +1077,8 @@ Source : documents budgétaires, direction du budget pour 2019, calculs Cour des
 
 L’impôt sur le revenu, l’impôt sur les sociétés et les autres recettes fiscales nettes ont crû spontanément plus vite que le PIB tandis que la TVA a progressé moins rapidement et que la TICPE a reculé.
 
-###### Tableau n° 11 : niveau et croissance spontanée des principaux impôts (en Md€ sauf mention contraire)
-
 <!-- tableau id=p062-t506 pages=62 -->
-Tableau n° 11 : niveau et croissance spontanée des principaux impôts (en Md€ sauf mention contraire)
+- **Titre** : Tableau n° 11 : niveau et croissance spontanée des principaux impôts (en Md€ sauf mention contraire)
 
 |  | 2018 Exéc. | 2019 Spont. | 2019 Exéc. | 2019 Spont. |
 | --- | --- | --- | --- | --- |
@@ -1167,12 +1088,11 @@ Tableau n° 11 : niveau et croissance spontanée des principaux impôts (en Md�
 | Taxe sur la valeur ajoutée | 156,7 | 159,9 | 129,0 | 2,0 % |
 | Autres recettes fiscales nettes | 24,6 | 25,8 | 33,7 | 4,8 % |
 | Recettes fiscales nettes | 295,4 | 304,8 | 281,3 | 3,2 % |
+
+- **Source** : direction du budget, calculs Cour des comptes
 <!-- /tableau -->
 
-Source : direction du budget, calculs Cour des comptes
-
 <!-- p. 63 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES RECETTES DE L’ÉTAT 63
 
@@ -1190,12 +1110,9 @@ Si le service de traitement des déclarations rectificatives (STDR), permettant 
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
-
-###### Tableau n° 12 : encaissements du service de traitement des déclarations rectificatives (STDR ; en M€)
 
 <!-- tableau id=p064-t210 pages=64 -->
-Tableau n° 12 : encaissements du service de traitement des déclarations rectificatives (STDR ; en M€)
+- **Titre** : Tableau n° 12 : encaissements du service de traitement des déclarations rectificatives (STDR ; en M€)
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1206,9 +1123,9 @@ Tableau n° 12 : encaissements du service de traitement des déclarations rectif
 | Amendes | 118 | 298 | 331 | 59 | 51 | 25 | 882 |
 | Divers | 0,0 | 0,2 | 0,2 | 3 | 8 | 3 | 14,4 |
 | Total | 1 914 | 2 654 | 2 476 | 1 315 | 938 | 358 | 9 655 |
-<!-- /tableau -->
 
-Source : Cour des comptes, direction du budget
+- **Source** : Cour des comptes, direction du budget
+<!-- /tableau -->
 
 ##### B - Des recettes fiscales supérieures de 7,8 Md€ aux prévisions de la LFI
 
@@ -1219,14 +1136,11 @@ Entre les estimations du projet de loi de finances et celles de la loi de financ
 Le débat parlementaire a également été l’occasion de prendre en compte les dernières informations conjoncturelles, ce qui a conduit à revoir à la baisse les recettes attendues de la TVA (- 1,1 Md€) et des autres recettes fiscales nettes (- 0,4 Md€).
 
 <!-- p. 65 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES RECETTES DE L’ÉTAT 65
 
-###### Tableau n° 13 : recettes fiscales nettes de l’État en 2019 (en Md€)
-
 <!-- tableau id=p065-t198 pages=65 -->
-Tableau n° 13 : recettes fiscales nettes de l’État en 2019 (en Md€)
+- **Titre** : Tableau n° 13 : recettes fiscales nettes de l’État en 2019 (en Md€)
 
 |  | PLF | LFI | LFR | Exéc. |
 | --- | --- | --- | --- | --- |
@@ -1236,9 +1150,9 @@ Tableau n° 13 : recettes fiscales nettes de l’État en 2019 (en Md€)
 | Taxe sur la valeur ajoutée | 130,3 | 129,2 | 129,2 | 129,0 |
 | Autres recettes fiscales nettes | 29,6 | 29,2 | 32,2 | 33,7 |
 | Recettes fiscales nettes | 278,9 | 273,5 | 279,2 | 281,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes (données direction du budget) Les recettes de TICPE sont brutes des remboursements et dégrèvements
+- **Source** : Cour des comptes (données direction du budget) Les recettes de TICPE sont brutes des remboursements et dégrèvements
+<!-- /tableau -->
 
 ###### 2 - Des recettes sensiblement supérieures au niveau de la LFI
 
@@ -1254,7 +1168,6 @@ Le produit de l’IR, désormais prélevé à la source, a excédé de 1,3 Md€
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 Au titre de ces deux facteurs, les recettes nettes d’IR auraient dû excéder la prévision initiale d’environ 3,7 Md€.
 
@@ -1273,14 +1186,11 @@ La plus grande part de la révision par rapport à la LFI (4,5 Md€) provient t
 [^40]: 40 Loi n° 2018-1213 du 24 décembre 2018. 41 En effet, on ne peut exclure à ce stade que des contribuables aient sollicité de trop fortes modulations à la baisse de leur taux d’imposition ou bien que des taux d’imposition trop faibles, déterminés à partir de la dernière déclaration connue, se soient appliqués à l’assiette imposable en 2019.
 
 <!-- p. 67 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES RECETTES DE L’ÉTAT 67
 
-###### Tableau n° 14 : principales révisions des autres recettes fiscales nettes en 2019 (Md€)
-
 <!-- tableau id=p067-t210 pages=67 -->
-Tableau n° 14 : principales révisions des autres recettes fiscales nettes en 2019 (Md€)
+- **Titre** : Tableau n° 14 : principales révisions des autres recettes fiscales nettes en 2019 (Md€)
 
 |  | LFI | Exéc. | Écart › Md€ | Écart › % |
 | --- | --- | --- | --- | --- |
@@ -1291,9 +1201,9 @@ Tableau n° 14 : principales révisions des autres recettes fiscales nettes en 2
 | Droits de donations (1705) | 2,4 | 3,0 | 0,6 | 27,6% |
 | Droits de succession (1706) | 11,8 | 12,3 | 0,6 | 4,7% |
 | Remb. et dégrèvements d'impôts locaux | - 19,9 | - 18,9 | 1,0 | - 4,9% |
-<!-- /tableau -->
 
-Source : Cour des comptes Nota bene : les chiffres entre parenthèses correspondent au code des différents impôts dans la nomenclature budgétaire des recettes.
+- **Source** : Cour des comptes Nota bene : les chiffres entre parenthèses correspondent au code des différents impôts dans la nomenclature budgétaire des recettes.
+<!-- /tableau -->
 
 Les retenues à la source sur les revenus de capitaux mobiliers (RCM) ont dépassé de 0,5 Md€ le niveau attendu en LFI sans qu’il soit possible, selon l’administration, de décomposer la plus-value selon les différents types de prélèvements regroupés dans cette catégorie42.
 
@@ -1303,7 +1213,6 @@ Les droits de donation et de succession ont, dans les deux cas, dépassé de 0,6
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 L’impôt sur la fortune immobilière (IFI) a également excédé la prévision de 0,6 Md€ en raison de la poursuite, au second semestre 2018, de la hausse des prix de l’immobilier à un rythme supérieur à ce qui était prévu en PLF pour 2019. Cela a revalorisé les actifs des assujettis et conduit à l’assujettissement de nouveaux contribuables qui ont dépassé le seuil d’assujettissement. La plus-value provient également de la hausse du taux de recouvrement, de l’effet base favorable de 2018 et de l’encaissement de recettes du service de traitement des déclarations rectificatives (STDR) pour 0,1 Md€ alors qu’aucun produit n’avait été inscrit en loi de finances initiale à ce titre.
 
@@ -1330,7 +1239,6 @@ La France a annoncé que la taxe serait supprimée dès lors qu’un accord perm
 [^43]: 43 Par la loi n° 2019-759 du 24 juillet 2019 portant création d'une taxe sur les services numériques et modification de la trajectoire de baisse de l'impôt sur les sociétés. 44 Pour les redevables de la taxe soumis au régime réel normal d’imposition à la TVA.
 
 <!-- p. 69 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES RECETTES DE L’ÉTAT 69
 
@@ -1350,7 +1258,6 @@ Il apparaît également indispensable de mieux expliquer la dynamique des recett
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ### Des recettes non fiscales stables
 
@@ -1365,7 +1272,6 @@ Source : Cour des comptes
 [^45]: 45 Il s’agit de loyers fictifs versés par les administrations pour l’occupation de locaux appartenant à l’État. Ces dépenses sont prévues dans les crédits des ministères en loi de finances. Elles ont pour contrepartie l’enregistrement de recettes non fiscales de l’État, également fictives.
 
 <!-- p. 71 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES RECETTES DE L’ÉTAT 71
 
@@ -1373,10 +1279,8 @@ LES RECETTES DE L’ÉTAT 71
 
 Le montant des recettes non fiscales évolue habituellement dans une fourchette de valeurs resserrée – plus ou moins cinq pour cent environ – autour des montants prévus en lois de finances initiales. Tel n’a cependant pas été le cas en 2019, les recettes ayant été supérieures de plus de 10 % à la prévision.
 
-###### Tableau n° 15 : prévision et exécution des recettes non fiscales
-
 <!-- tableau id=p071-t306 pages=71 -->
-Tableau n° 15 : prévision et exécution des recettes non fiscales
+- **Titre** : Tableau n° 15 : prévision et exécution des recettes non fiscales
 
 | En Md€ | Exécution 2018 | LFI 2019 | Exécution 2019 |
 | --- | --- | --- | --- |
@@ -1389,9 +1293,9 @@ Tableau n° 15 : prévision et exécution des recettes non fiscales
 | › Divers | 2,5 | 2,4 | 3,0 |
 | › Loyers budgétaires | 1,0 | 0,1 | 0,1 |
 | Recettes de fonds de concours et d'attributions de produits | 4,5 | 5,3 | 5,8 |
-<!-- /tableau -->
 
-Source : documents budgétaires et Chorus
+- **Source** : documents budgétaires et Chorus
+<!-- /tableau -->
 
 Ainsi, à l’exception des dividendes et recettes assimilées (- 0,5 Md€), toutes les autres catégories de recettes non fiscales s’établissent à un niveau supérieur à celui de la prévision, qui n’intégrait pas, notamment :
 
@@ -1401,7 +1305,6 @@ Ainsi, à l’exception des dividendes et recettes assimilées (- 0,5 Md€), to
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 - une « amende d’intérêt public » (0,5 Md€) à la charge des sociétés de services technologiques Google France et Google Ireland Limited, dans le cadre d’une convention judiciaire d’intérêt public46 ;
 
@@ -1414,7 +1317,6 @@ Depuis 2013, les dividendes et les recettes assimilées ont représenté, selon 
 [^46]: 46 Convention du 3 septembre 2019 entre le Parquet national financier, la SARL Google France et Google Ireland Limited. L’article 41-1-2 du code de procédure pénale permet au procureur de la République de conclure, avec une personne morale mise en cause ou mise en examen pour certaines infractions, une convention comprenant une ou des obligations déterminées (notamment des amendes) dont l’exécution éteint l’action publique.
 
 <!-- p. 73 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES RECETTES DE L’ÉTAT 73
 
@@ -1428,7 +1330,6 @@ La progression avait été particulièrement marquée en 2016 et 2017, notamment
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ###### 1 - Les dividendes des entreprises financières
 
@@ -1443,7 +1344,6 @@ Outre son dividende, la CDC verse également à l’État une « contribution re
 [^47]: 47 Hors contribution représentative de l’impôt sur les sociétés (CRIS). 48 Dont 0,1 Md€ transférés au compte d’affectation spéciale (CAS) Participation de la France au désendettement de la Grèce. 49 Banque de France, rapport annuel 2018, page 106. 50 Dans ses notes d’analyse de l’exécution budgétaire des recettes non fiscales.
 
 <!-- p. 75 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES RECETTES DE L’ÉTAT 75
 
@@ -1459,7 +1359,6 @@ Dans le cas d’EDF, l’État a choisi, à compter de 2015, de se faire payer e
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ###### Graphique n° 18 : évolution des dividendes des entreprises non financières
 
@@ -1474,7 +1373,6 @@ Il est attendu de la mise en œuvre des programmes d’investissements d’aveni
 [^52]: 52 Les cessions de titres de participation et les plus ou moins-values constatées à cette occasion sont retracées par le compte d’affectation spéciale (CAS) Participations financières de l’État. 53 Uniquement pour ceux d’entre eux qui n’entrent pas dans le champ d’un compte de concours financier ou du CAS précité.
 
 <!-- p. 77 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES RECETTES DE L’ÉTAT 77
 
@@ -1496,7 +1394,6 @@ Les recettes perçues par l’État sont diminuées par un prélèvement sur rec
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ##### A - La poursuite de la remontée du prélèvement européen
 
@@ -1513,7 +1410,6 @@ Après trois exercices en retrait sensible par rapport aux prévisions initiales
 [^56]: 56 Cf. note d’analyse de l’exécution budgétaire du prélèvement sur recettes au profit de l’Union européenne.
 
 <!-- p. 79 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES RECETTES DE L’ÉTAT 79
 
@@ -1523,25 +1419,22 @@ La LFI 2019 a anticipé la poursuite de la hausse du PSR-UE mais l’exécution 
 
 Sur la dernière année de la programmation 2014-2020, la LFI pour 2020 prévoit une progression de la contribution de la France au budget européen avec un PSR-UE attendu à 21,5 Md€. Ce montant reste très en deçà des prévisions de la dernière loi de programmation des finances publiques (LPFP), qui, en janvier 2018, faisant l’hypothèse d’une accélération des dépenses en fin de programmation, indiquait un montant de PSR-UE en 2020 de 24,1 Md€.
 
-###### Tableau n° 16 : le PSR-UE dans la LPFP 2018-2022, son exécution en 2019, sa prévision 2020
-
 <!-- tableau id=p079-t431 pages=79 -->
-Tableau n° 16 : le PSR-UE dans la LPFP 2018-2022, son exécution en 2019, sa prévision 2020
+- **Titre** : Tableau n° 16 : le PSR-UE dans la LPFP 2018-2022, son exécution en 2019, sa prévision 2020
 
 | (en CP, en Md€) | 2019 | 2020 |
 | --- | --- | --- |
 | LPFP 2018-2022 | 23,3 | 24,1 |
 | Exécution 2019 et LFI 2020 | 21,0 | 21,5 |
 | Écart | -9,9 % | -10,8 % |
-<!-- /tableau -->
 
-Source : loi de programmation des finances publiques 2018-2022, direction du budget pour l’exécution 2019, LFI 2020
+- **Source** : loi de programmation des finances publiques 2018-2022, direction du budget pour l’exécution 2019, LFI 2020
+<!-- /tableau -->
 
 Des corrections de bases difficiles à anticiper peuvent intervenir. Deux sont d’ores et déjà certaines. D’une part, l’actualisation des bases de ressources propres traditionnelles, qui n’a pu intervenir fin 2019 faute d’adoption du budget rectificatif n° 4 de l’Union européenne, est reportée sur 2020, ce qui a conduit à modifier la prévision entre le PLF et la LFI en intégrant un accroissement de charge de 151 M€ (comprenant également l’actualisation de la clé de contribution à la correction britannique et du produit définitif des droits de douane). D’autre part, la Commission a notifié en janvier 2020 une révision des bases de revenu national brut (RNB) due à l’ajout d’une série de données sur le logement dont l’impact sur le PSR-UE est de 300 M€. Par ailleurs, la Commission a prononcé en 2019 une réserve générale sur la méthode de calcul du RNB. L’évaluation de l’impact budgétaire éventuel n’est pas connue, la direction générale de l’Insee devant transmettre à la Commission un nouvel inventaire de RNB d’ici au 31 mars 2020.
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 Il convient par ailleurs de relever le risque que fait peser sur le budget de l’Union européenne, et donc sur les contributions des États-membres, le niveau très élevé des restes à liquider (RAL), c’est-à-dire des engagements pris par l’Union qui n’ont pas encore donné lieu à des paiements. Atteignant près de 300 Md€ fin 2019, ils représentent un risque sur l’exécution 2020 et sur celle des premières années d’exécution de la programmation 2021-2027 en cours de discussion57.
 
@@ -1556,7 +1449,6 @@ Les modalités financières de la sortie définitive du Royaume-Uni de l’Union
 [^57]: 57 La part de la France concernant ces paiements (dont devrait être déduite la part payée par le Royaume-Uni) correspond à son taux de contribution au budget de l’Union européenne, c’est-à-dire 17,18 % à partir de 2021.
 
 <!-- p. 81 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES RECETTES DE L’ÉTAT 81
 
@@ -1576,7 +1468,6 @@ Source : Cour des comptes (données DB)
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 La loi de programmation des finances publiques (LPFP) pour 2018-2022 a mis en place à compter de 2018 un mécanisme contractuel par lequel l’État garantit la prévisibilité et la stabilité des concours financiers, en contrepartie du respect par les collectivités d’une trajectoire compatible avec les engagements européens de la France. Ce mécanisme se substitue à celui qui reposait sur la réduction des concours financiers de l’État aux collectivités territoriales, conformément aux dispositions de la LPFP pour 2014-2019.
 
@@ -1591,23 +1482,20 @@ La loi du 22 janvier 2018 de programmation des finances publiques (LPFP) pour 20
 [^58]: 58 En comptabilité générale, tous budgets confondus, les dépenses réelles de fonctionnement de l’ensemble des collectivités et de leurs groupements ont augmenté de 0,4 % entre 2017 et 2018.
 
 <!-- p. 83 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES RECETTES DE L’ÉTAT 83
 
-###### Tableau n° 17 : comparaison de l’évolution des concours financiers de l’État prévue dans la LPFP avec l’exécution 2018-2019 (Md€)
-
 <!-- tableau id=p083-t210 pages=83 -->
-Tableau n° 17 : comparaison de l’évolution des concours financiers de l’État prévue dans la LPFP avec l’exécution 2018-2019 (Md€)
+- **Titre** : Tableau n° 17 : comparaison de l’évolution des concours financiers de l’État prévue dans la LPFP avec l’exécution 2018-2019 (Md€)
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
 | LPFP | 48,11 | 48,09 | 48,43 | 48,49 | 48,49 |
 | en exécution | 48,03 | 48,58 |  |  |  |
 | dont PSR | 40,33 | 40,89 |  |  |  |
-<!-- /tableau -->
 
-Source : données de la loi de programmation des finances publiques ; direction du budget
+- **Source** : données de la loi de programmation des finances publiques ; direction du budget
+<!-- /tableau -->
 
 La progression des concours constatée dans les comptes de 2019 résulte principalement du dynamisme du fonds de compensation de la taxe sur la valeur ajoutée (FCTVA), dont le montant exécuté s’établit à 5 949 M€ (+ 430 M€ par rapport à 2018). Ce niveau est à relié à la hausse de l’investissement local en fin de cycle électoral et l’élargissement de l’assiette depuis 2017.
 
@@ -1619,7 +1507,6 @@ Le PSR de compensation d’exonérations de fiscalité directe locale a égaleme
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 Enfin, le montant des prélèvements sur recettes issus de la réforme de la fiscalité directe locale a diminué en 2019 de 127 M€ du fait des minorations votées en LFI 2019 dans le cadre du dispositif des variables d’ajustement60.
 
@@ -1632,7 +1519,6 @@ Source : données direction du budget
 [^60]: 60 Les variables d’ajustement sont un dispositif permettant de faire varier à la baisse les montants de certaines dotations pour compenser l’augmentation d’autres montants. Il était utilisé jusqu’en 2014 pour contenir l’évolution des dotations de l’État aux collectivités territoriales dans l’enveloppe dite « normée ». Depuis la loi du 29 décembre 2014 de programmation des finances publiques pour 2014-2019, c’est désormais l’intégralité des concours financiers de l’État aux collectivités qui est incluse dans l’objectif de dépenses totales de l’État (Odete).
 
 <!-- p. 85 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES RECETTES DE L’ÉTAT 85
 
@@ -1652,7 +1538,6 @@ Les produits de fiscalité transférée par l’État aux collectivités locales
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ###### Les prélèvements sur recettes : un mécanisme dont la justification est incertaine
 
@@ -1669,7 +1554,6 @@ Cette baisse contribue fortement à l’aggravation du déficit budgétaire de l
 Les effets exceptionnels et temporaires de deux mesures nouvelles qui ont pesé sur les recettes fiscales (et donc sur le solde) en 2019 sont amenés disparaître : dès 2020, l’État percevra les retenues de prélèvement à la source sur l’ensemble de l’année (contre seulement 11 mois en 2019, soit une perte de 5,2 Md€) ; le CICE, remplacé à partir de 2019 par des exonérations de cotisations sociales, verra son coût sensiblement diminuer en 2020 (9,0 Md€ après 19,2 Md€ en 2019).
 
 <!-- p. 87 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES RECETTES DE L’ÉTAT 87
 
@@ -1687,7 +1571,6 @@ Les recettes non fiscales se sont élevées à 14,0 Md€ en 2019, soit un monta
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 Les prélèvements sur recettes (PSR), d’un montant total de 61,9 Md€ en 2019, ont augmenté de 0,9 Md€ en 2018. Le PSR au profit de l’Union européenne s’est élevé à 21,0 Md€ en 2019, soit 0,4 Md€ de plus qu’en 2018, mais 0,4 Md€ de moins qu’attendu en LFI, pour des raisons a priori ponctuelles et non pérennes. Les prélèvements sur recettes au profit des collectivités territoriales se sont élevés à 40,9 Md€, en augmentation de 0,6 Md€ par rapport à 2018. Cette progression des PSR-CT est conforme au nouveau cadre contractuel entre l’État et les collectivités locales mis en place par la loi de programmation des finances publiques (LPFP) pour 2018-2022.
 
@@ -1696,7 +1579,6 @@ En vue d’améliorer l’information a posteriori sur les évolutions des recet
 \2. présenter, dans un document budgétaire (projet de loi de règlement, annexe Voies et moyens du projet de loi de finances), l’évolution du produit des impôts de l’année révolue en la décomposant entre évolution spontanée et mesures nouvelles et en précisant l’impact de chacune des mesures (recommandation reformulée).
 
 <!-- p. 89 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ## Chapitre III
 
@@ -1714,14 +1596,11 @@ Source : Cour des comptes
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 La hausse des dépenses inscrite dans la loi de finances initiale s’est réalisée au cours de l’exécution. Hors fonds de concours et attributions de produits63, les dépenses nettes du budget général atteignent 330,3 Md€, en hausse de 6,0 Md€ à champ constant par rapport à 2018. Elles s’établissent néanmoins à un niveau inférieur de 2,4 Md€ à la LFI pour 2019. L’augmentation globale du niveau de dépenses recouvre des évolutions contrastées selon les natures de dépenses.
 
-###### Tableau n° 18 : dépenses nettes du budget général (Md€)
-
 <!-- tableau id=p090-t293 pages=90 -->
-Tableau n° 18 : dépenses nettes du budget général (Md€)
+- **Titre** : Tableau n° 18 : dépenses nettes du budget général (Md€)
 
 | En Md€ | Exéc. 2018 | 2018 format 2019 | Exéc. 2019 | 2018-2019 › en Md€ | 2018-2019 › en % |
 | --- | --- | --- | --- | --- | --- |
@@ -1736,16 +1615,15 @@ Tableau n° 18 : dépenses nettes du budget général (Md€)
 | Total | 329,7 | 328,8 | 336,1 | 7,3 | 2,2% |
 | dont fonds de concours et attribution de produits | 4,5 | 4,5 | 5,8 | 1,3 | 28,9% |
 | Total hors fonds de concours et attribution de produits | 325,2 | 324,3 | 330,3 | 6,0 | 1,8% |
-<!-- /tableau -->
 
-Source : Cour des comptes (données : direction du budget)
+- **Source** : Cour des comptes (données : direction du budget)
+<!-- /tableau -->
 
 En dépit d’une forte baisse de la charge de la dette, les dépenses de l’État ont enregistré en 2019 une nette hausse, portée principalement par les transferts aux ménages et, dans une moindre mesure, la masse salariale. Les dépenses pilotables ont ainsi excédé significativement le plafond fixé par la loi de programmation (I). Facilitée par l’augmentation des crédits ouverts en loi de finances initiale, l’exécution des dépenses a été conforme à la programmation initiale grâce à la poursuite de l’amélioration de la budgétisation et de la gestion des risques en cours d’exécution (II).
 
 [^63]: 63 Pour des raisons d’indisponibilité des données (voir annexe n° 9), la partie I inclut les fonds de concours et attributions de produits, la partie II les exclut.
 
 <!-- p. 91 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT 91
 
@@ -1763,7 +1641,6 @@ Cette hausse est principalement portée par l’accélération des dépenses d�
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ###### Graphique n° 24 : évolution des dépenses du budget général (Md€)
 
@@ -1778,16 +1655,13 @@ Les dépenses d’intervention, c’est-à-dire de transferts et de subventions 
 [^65]: 65 Les fonds de concours et attributions de produits, définis en annexe n° 9, sont des procédures particulières d’affectation de recettes (prévues à l’article 17 de la LOLF).
 
 <!-- p. 93 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT 93
 
 L’évolution des dépenses d’intervention est très contrastée selon les missions. L’augmentation brute des dépenses d’intervention du budget général par rapport à 2018 (+ 8,0 Md€) est essentiellement concentrée sur les missions Solidarité, insertion et égalité des chances (+ 4,9 Md€) et Écologie, développement et mobilité durables (+ 1,2 Md€). Elles sont partiellement compensées par une réduction brute des dépenses d’intervention (- 2,8 Md€), notamment des missions Travail et emploi (- 0,7 Md€) et Agriculture, alimentation, forêt et affaires rurales (- 0,4 Md€).
 
-###### Tableau n° 19 : dépenses d’intervention de quatre missions (Md€)
-
 <!-- tableau id=p093-t340 pages=93 -->
-Tableau n° 19 : dépenses d’intervention de quatre missions (Md€)
+- **Titre** : Tableau n° 19 : dépenses d’intervention de quatre missions (Md€)
 
 | Missions | Missions › (en CP et en M€) | 2018 | 2019 | Variation (M€) | Variation (%) |
 | --- | --- | --- | --- | --- | --- |
@@ -1795,9 +1669,9 @@ Tableau n° 19 : dépenses d’intervention de quatre missions (Md€)
 | Écologie, développement et mobilité durables |  | 6 999 | 8 227 | 1 229 | 14,9 % |
 | Agriculture, alimentation, forêts et affaires rurales |  | 1 526 | 1 125 | - 402 | - 35,7 % |
 | Travail et emploi |  | 12 403 | 11 714 | - 689 | - 5,9 % |
-<!-- /tableau -->
 
-Source : Cour des comptes (données Chorus)
+- **Source** : Cour des comptes (données Chorus)
+<!-- /tableau -->
 
 La hausse des dépenses d’intervention de la mission Solidarité, insertion et égalité des chances (+ 4,9 Md€) résulte principalement de la revalorisation de la prime d’activité (+ 4,0 Md€) décidée au mois de décembre 2018, et du dynamisme de l’allocation aux adultes handicapés66 (+ 0,6 Md€).
 
@@ -1805,7 +1679,6 @@ La hausse des dépenses d’intervention de la mission Solidarité, insertion et
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ###### La prime d’activité en 2019 : une accélération des dépenses plus forte que prévu
 
@@ -1820,7 +1693,6 @@ La mission Écologie présente la seconde plus forte hausse de dépenses d’int
 [^67]: 67 Loi n° 2015-994 du 17 août 2015 relative au dialogue social et à l’emploi. La prime succède au RSA-activité et à la prime pour l’emploi. 68 Montant moyen national en juin 2019 (source : CAF). 69 Cour des comptes, Rapport sur la situation et les perspectives des finances publiques, juin 2019, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 95 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT 95
 
@@ -1832,7 +1704,6 @@ Enfin, le recul des dépenses sur le champ de la mission Agriculture, alimentati
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ##### B - Des emplois en diminution mais des dépenses de personnel qui continuent à augmenter
 
@@ -1849,7 +1720,6 @@ Hors CAS Pensions, la progression de la masse salariale pour l’exercice 2019 e
 [^72]: 72 Comme pour les précédents rapports sur le budget de l’État, le périmètre retenu pour l’analyse de la masse salariale est celui des ministères et exclut les budgets annexes.
 
 <!-- p. 97 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT 97
 
@@ -1865,7 +1735,6 @@ Le glissement vieillesse technicité (GVT), c’est-à-dire l’évolution des r
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 L’impact des mesures générales est quant à lui très faible en 2019 (+ 11 M€), de même que l’effet du schéma d’emplois (+ 11 M€)75, l’effet des suppressions de postes réalisées en 2019 étant pour une large part compensé par l’extension en année pleine de l’effet des créations de postes de 2018 dans les ministères considérés comme prioritaires.
 
@@ -1878,7 +1747,6 @@ Source : direction du budget - retraitement Cour des comptes
 [^75]: 75 Le schéma d’emplois est le solde des recrutements nets des départs.
 
 <!-- p. 99 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT 99
 
@@ -1896,7 +1764,6 @@ L’exercice 2019 est marqué par une baisse des effectifs. La LFI pour 2019 pr�
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ###### Graphique n° 27 : évolution du nombre de postes entre 2012 et 2019
 
@@ -1911,7 +1778,6 @@ En exécution, 3 601 ETP ont été supprimés en 2019, soit 2 029 suppressions d
 L’évolution de la masse salariale en 2019 n’est pas uniforme d’un ministère à l’autre. Un examen rétrospectif sur la période 2012-2019 met lui aussi en évidence des disparités entre ministères, l’augmentation de la masse salariale ayant été portée principalement par les ministères de l’éducation nationale (+ 6,0 Md€), de l’intérieur (+ 1,5 Md€) et de la justice (+ 0,8 Md€), ce qui reflète la priorité qui leur est accordée.
 
 <!-- p. 101 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT 101
 
@@ -1929,7 +1795,6 @@ Entre 2012 et 2017, la hausse de la masse salariale résulte, à parts quasi ég
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ###### Graphique n° 29 : schémas d’emploi de l’éducation nationale
 
@@ -1944,7 +1809,6 @@ Au ministère de la justice, les créations nettes d’emplois représentent en 
 [^76]: 76 Le protocole d’accord signé le 19 décembre 2018 avec les organisations syndicales représentatives du corps d’encadrement et d’application de la police nationale prévoit notamment la revalorisation de l’allocation de maîtrise de 40 € par mois à compter du 1er janvier 2019 et l’augmentation de l’indemnité de sujétion spéciale police (ISSP) de 0,5 point au 1er janvier 2019.
 
 <!-- p. 103 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT 103
 
@@ -1962,7 +1826,6 @@ Les créations nettes d’emplois de la mission Justice ont été inférieures e
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 c) Ministère des armées
 
@@ -1979,7 +1842,6 @@ Les dépenses de personnel (hors CAS Pensions) des ministères économiques et f
 En 2019, le ministère de l’action et des comptes publics a connu des suppressions d’emplois à hauteur de 2 082 ETP. Pour la deuxième année consécutive, ces suppressions sont plus importantes que prévu en LFI (- 135 ETP supplémentaires en 2019 et - 452 en 2018). Ce résultat contraste avec les années antérieures, où la DGFiP faisait en sorte d’exécuter son schéma à l’emploi près en recrutant en fin d’année, principalement des agents de catégorie C, afin de saturer son schéma d’emplois. Cette pratique avait été critiquée par la Cour dans le rapport sur le budget de l’État (RBDE) relatif à l’année 2017. Le ministère de l’économie a quant à lui supprimé 326 emplois.
 
 <!-- p. 105 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT 105
 
@@ -1995,7 +1857,6 @@ La succession d’exercices excédentaires depuis 2013 conduit à un solde cumul
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ##### C - La stabilité des autres dépenses du budget général
 
@@ -2008,7 +1869,6 @@ Source : Cour des comptes (données Chorus)
 Les dépenses du budget général hors dépenses de personnel et d’intervention sont en légère baisse (- 0,9 Md€) par rapport à 2018 (109,6 Md€). Cette baisse (- 0,8 %), après une progression en 2018 (+ 2,0 %), s’explique essentiellement par des charges d’intérêts plus faibles (- 1,2 Md€, cf. chapitre I). Les dépenses de fonctionnement sont globalement stables (- 0,1 Md€ à champ constant) tandis que celles d’investissement sont en légère hausse (+ 0,6 Md€).
 
 <!-- p. 107 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT 107
 
@@ -2028,7 +1888,6 @@ En 2019, les dépenses d’investissement (12,4 Md€ en crédits de paiement) o
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ###### Le programme d’investissements d’avenir : une normalisation budgétaire partielle, une montée en charge progressive
 
@@ -2041,7 +1900,6 @@ Ce retour à une gestion budgétaire plus conforme aux principes fixés par la L
 [^80]: 80 Cf. note d’exécution budgétaire de la mission Investissements d’avenir. 81 Cour des comptes, Le programme des investissements d’avenir : une démarche exceptionnelle, des dérives à corriger, rapport public thématique, décembre 2015, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 109 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT 109
 
@@ -2059,12 +1917,9 @@ Néanmoins, la consommation des autorisations d’engagement et des crédits de 
 
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
-
-###### Tableau n° 20 : missions dont les dépenses d’investissement ont été significativement plus faibles que prévu (crédits de paiement, M€)
 
 <!-- tableau id=p110-t210 pages=110 -->
-Tableau n° 20 : missions dont les dépenses d’investissement ont été significativement plus faibles que prévu (crédits de paiement, M€)
+- **Titre** : Tableau n° 20 : missions dont les dépenses d’investissement ont été significativement plus faibles que prévu (crédits de paiement, M€)
 
 | Mission | LFI 2019 | Exécution 2019 | Écart (en M€) | Écart (en %) |
 | --- | --- | --- | --- | --- |
@@ -2072,9 +1927,9 @@ Tableau n° 20 : missions dont les dépenses d’investissement ont été signif
 | Écologie, développement et mobilité durables | 2 253 | 1 028 | - 1 225 | - 50 % |
 | Justice | 675 | 455 | - 220 | - 33 % |
 | Action et transformation publiques | 172 | 8 | - 163 | - 95 % |
-<!-- /tableau -->
 
-Source : Cour des comptes (données : LFI 2019 et direction du budget, y compris fonds de concours et attributions de produits).
+- **Source** : Cour des comptes (données : LFI 2019 et direction du budget, y compris fonds de concours et attributions de produits).
+<!-- /tableau -->
 
 En particulier, les crédits de paiement du ministère des armées ont été affectés par de moindre dépenses immobilières (- 572 M€) et des retards de certains grands programmes d’armement (- 370 M€). En revanche, la moindre dépense d’investissement de la mission Écologie, développement et mobilité durables (- 1,2 Md€) tient avant tout à une comptabilisation différente des dépenses d’investissement des opérateurs de l’État ou d’entreprises entre la LFI et la gestion84. La sous-exécution des dépenses d’investissement en 2019, retraitée de cet enregistrement comptable, demeure néanmoins à un niveau significatif, de l’ordre de 15 %.
 
@@ -2083,7 +1938,6 @@ La sous-consommation des crédits d’investissement votés en LFI est récurren
 [^84]: 84 Une partie des crédits de fonds de concours budgétés comme investissement (titre 5) pour le programme 203 Infrastructures et services de transport ont finalement été consommés en tant que dépenses d’intervention (titre 6). Cette situation participe de la « compréhension biaisée de la nature de la dépense » soulignée par la Cour dans son rapport sur l’exécution du budget de l’État en 2018. 85 Il s’agit de la somme sur la période 2016-2019 des écarts constatés entre le montant des crédits votés en LFI et ceux effectivement consommés.
 
 <!-- p. 111 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT 111
 
@@ -2101,7 +1955,6 @@ Par conséquent, les normes de dépenses établies par la loi de programmation d
 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ###### 1 - Des normes de dépenses partiellement respectées
 
@@ -2114,14 +1967,11 @@ Ce risque identifié par la Cour s’est matérialisé et l’objectif révisé 
 [^86]: 86 Le montant total des mesures incluses dans la loi portant mesures d’urgence économiques et sociales (dite MUES) était estimé en décembre 2018 à 3,7 Md€. 87 Cour des comptes, Rapport sur la situation et les perspectives des finances publiques, 25 juin 2019, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 113 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT 113
 
-###### Tableau n° 21 : exécution 2019 des dépenses sous norme
-
 <!-- tableau id=p113-t198 pages=113 -->
-Tableau n° 21 : exécution 2019 des dépenses sous norme
+- **Titre** : Tableau n° 21 : exécution 2019 des dépenses sous norme
 
 | En Md€ | Exéc. 2018 | LFI 2019 | Exéc. 2019 | Écarts › LFI 2019 / Exéc. 2018 | Écarts › Exéc. 2019 / LFI 2019 | Écarts › Exéc. 2019 / Exéc. 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2137,13 +1987,12 @@ Tableau n° 21 : exécution 2019 des dépenses sous norme
 | Prélèvements sur recettes | 65,2 | 66,3 | 66,2 | 1,1 | -0,1 | 1,1 |
 | Comptes spéciaux inclus dans l'objectif | 4,4 | 4,5 | 4,7 | 0,2 | 0,2 | 0,4 |
 | Objectif de dépenses totales de l'État (Odete) | 425,4 | 434,1 | 431,3 | 8,7 | - 2,8 | 6,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes (données direction du budget) Note : ces montants ne tiennent pas compte de la décision du Gouvernement en avril 2019 d’abaisser d’1,5 Md€ la norme de dépenses pilotables. Les montants sont exprimés hors fonds de concours et attributions de produits, et à périmètre courant.
+- **Source** : Cour des comptes (données direction du budget) Note : ces montants ne tiennent pas compte de la décision du Gouvernement en avril 2019 d’abaisser d’1,5 Md€ la norme de dépenses pilotables. Les montants sont exprimés hors fonds de concours et attributions de produits, et à périmètre courant.
+<!-- /tableau -->
 
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 La sous-exécution de l’objectif fixé en LFI 2019 tient notamment au compte d’affectation spéciale Transition énergétique, dont les charges ont été revues à la baisse en LFR (- 575 M€88), et à la mission Action et transformation publiques (- 260 M€), dont la montée en charge plus lente que prévu conduit à reporter le décaissement des crédits.
 
@@ -2158,7 +2007,6 @@ Les crédits alloués à la mission en LFI pour 2019 ont été multipliés par p
 [^88]: 88 Le compte recouvre notamment les compensations dues aux opérateurs, telles qu’évaluées annuellement par la Commission de régulation de l’énergie (CRE), en contrepartie des dispositifs de soutien aux énergies renouvelables. Le 11 juillet 2019, la CRE a révisé à la baisse les prévisions de charges supportées par le compte, en raison de la hausse des prix de marché, de l’ampleur inférieure aux prévisions prise par les dispositifs de soutien à l’effacement et à la production de biométhane et de la météorologie défavorable à l’éolien durant l’été 2018. Cette révision constitue un aléa de gestion réduisant le montant des dépenses pilotables. 89 Dossier de presse de présentation du GPI, septembre 2017. 90 Cour des comptes, Note d’analyse de l’exécution budgétaire de la mission Action et transformation publiques, 2018.
 
 <!-- p. 115 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT 115
 
@@ -2176,7 +2024,6 @@ Source : Cour des comptes. Pour l’année 2019, la programmation de la LPFP est
 
 <!-- p. 116 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 En revanche, sur le périmètre des dépenses totales de l’État (Odete), plus large que celui de la norme pilotable, les plafonds prévus dans la LFI 2019 comme dans la LPFP ont été respectés. Les dépenses se sont élevées à 431,3 Md€, contre une prévision en LFI de 434,1 Md€ et un plafond 432,0 Md€ (à périmètre 2019) dans la LPFP. La sous-exécution de 2,8 Md€ par rapport à l’objectif de la LFI est en grande partie due à la moindre charge de la dette (- 1,8 Md€).
 
@@ -2186,10 +2033,8 @@ La Cour identifie chaque année les mesures de contournement des normes budgéta
 
 Les contournements de la norme de dépenses pilotables identifiés par la Cour poursuivent leur forte réduction. Après s’être établis à 3 Md€ en 2017 puis à 650 M€ en 201891, ils sont réduits à 271 M€ en 2019 (voir annexe n° 8). À titre d’exemple, la Cour a relevé une débudgétisation à hauteur de 40,9 M€ concernant l’activité de garantie de prêts de Bpifrance financement, en partie financée par une minoration de dividendes92.
 
-###### Tableau n° 22 : contournements de la norme de dépenses pilotables
-
 <!-- tableau id=p116-t520 pages=116 -->
-Tableau n° 22 : contournements de la norme de dépenses pilotables
+- **Titre** : Tableau n° 22 : contournements de la norme de dépenses pilotables
 
 | Contournement | 2018 › Montant en M€ | 2018 › Nombre | 2019 › Montant en M€ | 2019 › Nombre |
 | --- | --- | --- | --- | --- |
@@ -2197,14 +2042,13 @@ Tableau n° 22 : contournements de la norme de dépenses pilotables
 | Mesures de périmètre | 130 | 1 | 77 | 2 |
 | Contraction de recettes et dépenses | 282 | 2 | 41 | 1 |
 | Total | 649 | 7 | 271 | 4 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 [^91]: 91 L’élargissement de la norme de dépenses en 2018 a contribué à la réduction du champ des contournements. 92 La Cour relevait régulièrement une pratique similaire en matière de dividendes versés par la Banque de France à l’Etat, pratique abandonnée en 2019.
 
 <!-- p. 117 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT 117
 
@@ -2222,12 +2066,9 @@ Le constat d’une exécution des dépenses proche de la programmation de la LFI
 
 <!-- p. 118 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
-
-###### Tableau n° 23 : missions dont l’exécution s’écarte le plus de la LFI (crédits de paiement, M€)
 
 <!-- tableau id=p118-t210 pages=118 -->
-Tableau n° 23 : missions dont l’exécution s’écarte le plus de la LFI (crédits de paiement, M€)
+- **Titre** : Tableau n° 23 : missions dont l’exécution s’écarte le plus de la LFI (crédits de paiement, M€)
 
 | Missions - exécution supérieure à la LFI | LFI 2019 | Exécution 2019 | Écart | Écart (% LFI) |
 | --- | --- | --- | --- | --- |
@@ -2242,14 +2083,13 @@ Tableau n° 23 : missions dont l’exécution s’écarte le plus de la LFI (cr�
 | › Action et transformation publiques | 312 | 52 | - 260 | - 83,2 % |
 | › Défense | 44 354 | 44 123 | - 231 | -0,5 % |
 | › Outre-mer | 2 576 | 2 385 | - 191 | - 7,4 % |
-<!-- /tableau -->
 
-Source : Chorus, hors fonds de concours et attributions de produit. Note de lecture : missions du budget général dont l'écart de l'exécution à la LFI est le plus élevé, en dépassement (signe positif) comme en sous-exécution (signe négatif).
+- **Source** : Chorus, hors fonds de concours et attributions de produit. Note de lecture : missions du budget général dont l'écart de l'exécution à la LFI est le plus élevé, en dépassement (signe positif) comme en sous-exécution (signe négatif).
+<!-- /tableau -->
 
 Deux évolutions expliquent l’essentiel des dépassements. L’accélération plus forte que prévu des dépenses liées à la prime d’activité (+ 0,8 Md€) et l’important retard pris dans la mise en œuvre de la réforme des aides personnelles au logement (+ 0,6 Md€, voir encadré ci-dessous) sont à l’origine des dépassements constatés pour les missions Solidarité, insertion et égalité des chances et Cohésion des territoires.
 
 <!-- p. 119 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT 119
 
@@ -2265,7 +2105,6 @@ Dans la continuité de ces mesures, la loi de programmation des finances publiqu
 
 <!-- p. 120 -->
 <!-- entete-page: 120 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 Selon le Gouvernement, la mesure se traduirait par une économie de
 
@@ -2282,7 +2121,6 @@ L’exécution globalement conforme des dépenses au budget voté a permis de li
 [^96]: 96 Le projet de LFR a été déposé le 7 novembre 2019 et promulgué le 2 décembre 2019, avec quelques jours d’avance par rapport à 2018 et plus de trois semaines d’avance par rapport au calendrier habituel des LFR de fin de gestion.
 
 <!-- p. 121 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT 121
 
@@ -2300,7 +2138,6 @@ L’amélioration de la budgétisation et de la gestion des risques budgétaires
 
 <!-- p. 122 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ###### 1 - Une poursuite de l’amélioration des prévisions de dépenses
 
@@ -2317,7 +2154,6 @@ La Cour avait constaté une amélioration sensible, bien qu’incomplète, de la
 [^98]: 98 Cour des comptes, Rapport sur la situation et les perspectives des finances publiques, juin 2019, La Documentation française, disponible sur www.ccomptes.fr. 99 Les écarts, constatés lors de l’exécution par rapport à la LFI sur le champ des crédits des ministères (hors dette, pensions, fonds de concours et attributions de produit), sont examinés de façon brute. Il n’est pas tenu compte de la façon dont ils ont été financés. L’analyse, non exhaustive, se concentre sur les écarts identifiés dans les rapports sur la situation et les perspectives des finances publiques 2018 et 2019.
 
 <!-- p. 123 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT 123
 
@@ -2335,7 +2171,6 @@ La sous-budgétisation des surcoûts tenant aux Opex-Missint a atteint son nivea
 
 <!-- p. 124 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 Les remboursements perçus de la part d’organisations
 
@@ -2352,7 +2187,6 @@ La loi de programmation militaire prévoit la poursuite de l’augmentation de l
 [^102]: 102 L’auto-assurance implique que les surcoûts ont été couverts par des redéploiements internes, ainsi que par des ouvertures de crédits intégralement gagées par des annulations de crédits de la mission Défense mis en réserve.
 
 <!-- p. 125 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT 125
 
@@ -2372,7 +2206,6 @@ Source : données direction du budget, calculs Cour des comptes
 
 <!-- p. 126 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 La réserve de précaution a donné lieu à 3,6 Md€ de dégels pour consommation et à 2,4 Md€ de dégels pour annulation. Ces niveaux sont équivalents à ceux observés en 2018 (respectivement 2,8 Md€ et 2,0 Md€), ce qui confirme l’amélioration de la gestion des risques budgétaires.
 
@@ -2387,7 +2220,6 @@ Néanmoins, l’ampleur du dégel s’explique également par son caractère in�
 À cet égard, l’exercice 2020 connaît une amélioration. Le taux de mise en réserve des crédits hors masse salariale est réduit à 0,5 % pour trois programmes de prestations sociales et dont les crédits sont
 
 <!-- p. 127 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT 127
 
@@ -2407,7 +2239,6 @@ Une démarche de mise en conformité de la dotation est néanmoins engagée. La 
 
 <!-- p. 128 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ##### C - Des reports de crédits contenus, des restes à payer qui poursuivent leur hausse
 
@@ -2426,7 +2257,6 @@ Les restes à payer, c’est-à-dire les engagements pris par l’État et non s
 [^108]: 108 Lancé au printemps 2013, le « Plan France très haut débit » est doté par l’État d’une enveloppe totale de 3,3 Md€ de dépenses d’ici 2022. 109 Les chiffres concernant les reports des fonds de concours et attributions de produits vers 2020 tiennent compte des arrêtés de reports publiés au 4 mars 2020. 110 Il s’agit notamment du programme 135, qui finance de multiples dispositifs relevant du logement, de la construction, de l’urbanisme et de l’aménagement.
 
 <!-- p. 129 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT 129
 
@@ -2442,7 +2272,6 @@ Les restes à payer sur le budget général (y compris fonds de concours et attr
 
 <!-- p. 130 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 Ils augmentent également sur les missions Aide au développement (+ 1 Md€), qui porte des engagements croissants de l’Agence française de développement, et Écologie (+ 0,7 Md€), en raison d’engagements liés à la fermeture de la centrale nucléaire de Fessenheim. En sens inverse, les restes à payer de la mission Investissements d’avenir diminuent en 2019 (- 0,6 Md€), en cohérence avec le calendrier de mise en œuvre du PIA 3112.
 
@@ -2455,7 +2284,6 @@ Source : Chorus (données de l’exercice 2018 et 2019 retraitées)
 [^112]: 112 Après avoir engagé la quasi-totalité des autorisations d’engagement ouvertes en 2017, la consommation progressive des crédits de paiement diminue les restes à payer.
 
 <!-- p. 131 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT 131
 
@@ -2473,14 +2301,12 @@ L’amélioration sensible de la budgétisation des dépenses et de la gestion d
 
 <!-- p. 132 -->
 <!-- entete-page: 132 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 S’agissant des normes de dépenses, l’objectif défini par la loi de finances initiale sur le périmètre des dépenses pilotables a été respecté, mais l’ambition de réduire la cible de 1,5 Md€, annoncée par le Gouvernement en début d’année 2019 pour contribuer au financement des mesures décidées à la suite des mouvements sociaux de l’automne 2018, n’a pas été tenue : après réintégration des mesures de contournement de la norme, les dépenses pilotables se sont établies 0,7 Md€ en deçà de la cible de la LFI mais 0,8 Md€ au-dessus de l’objectif révisé. Sous l’effet de l’augmentation des dépenses en 2019, le plafond fixé par la loi de programmation des finances publiques sur le champ des dépenses pilotables a été dépassé de 3,3 Md€.
 
 Cette situation résulte d’une croissance marquée des dépenses nettes du budget général (+ 2,2 % à périmètre constant), après le très net ralentissement observé en 2018 (+ 0,4 %). Ce dynamisme découle d’une forte hausse des dépenses d’intervention (+ 6,1 Md€) : à la suite de sa revalorisation, la prime d’activité a vu son coût augmenter de 4,0 Md€ en 2019. Les dépenses de personnel ont aussi connu une croissance relativement dynamique (+ 2,0 Md€).
 
 <!-- p. 133 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ## Chapitre IV
 
@@ -2500,7 +2326,6 @@ De surcroît, les moyens mis en œuvre par l’État dans la conduite des politi
 
 <!-- p. 134 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ###### Schéma n° 2 : les moyens de l’État au service des politiques publiques
 
@@ -2511,7 +2336,6 @@ Enfin les transferts de l’État aux collectivités locales, qui atteignent 112
 [^114]: 114 Source : PLF pour 2020. 115 Il s’agit de la somme des impôts et taxes affectées à des tiers autres que les collectivités territoriales et les organismes de sécurité sociale. On trouve notamment parmi ces tiers les opérateurs de l’État. À noter qu’en 2019, les 484 opérateurs de l’État ont par ailleurs bénéficié de 42,2 Md€ de crédits provenant du budget général (LFI pour 2019), dont 28,7 Md€ sous forme de subventions pour charges de service public pour couvrir leurs dépenses de personnel et de fonctionnement, 12,8 Md€ sous forme de transferts pour leurs dépenses d’interventions, et 0,7 Md€ de dotations en fonds propres destinées à financer leurs investissements.
 
 <!-- p. 135 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 AU-DELÀ DU BUDGET GÉNÉRAL, DES MOYENS FINANCIERS DE L’ÉTAT À ENCADRER DAVANTAGE
 
@@ -2519,10 +2343,8 @@ AU-DELÀ DU BUDGET GÉNÉRAL, DES MOYENS FINANCIERS DE L’ÉTAT À ENCADRER DAV
 
 Dès lors, apprécier la dynamique d’ensemble des moyens financiers que l’État consacre aux politiques publiques suppose de s’appuyer sur un champ d’analyse plus étendu que le seul budget général. L’ensemble des moyens consacrés par l’État à la mise en œuvre de ses missions peut ainsi être évalué en 2019 à 487,5 Md€, en hausse 1,1 % (+ 5,2 Md€) par rapport à 2018 et de 14,1 % (+ 60,2 Md€) par rapport à 2010.
 
-###### Tableau n° 24 : synthèse des moyens de l’État pour la mise en œuvre des politiques publiques (Md€)
-
 <!-- tableau id=p135-t286 pages=135 -->
-Tableau n° 24 : synthèse des moyens de l’État pour la mise en œuvre des politiques publiques (Md€)
+- **Titre** : Tableau n° 24 : synthèse des moyens de l’État pour la mise en œuvre des politiques publiques (Md€)
 
 |  | 2010 | 2018 | 2019 | Variation 2019/2018 › Md€ | Variation 2019/2018 › % | Variation 2019/2010 › Md€ | Variation 2019/2010 › % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2535,9 +2357,9 @@ Tableau n° 24 : synthèse des moyens de l’État pour la mise en œuvre des po
 | dont impôts et taxes affectés3 | 32,7 | 31,1 | 30,2 | - 0,9 | - 2,9% | - 2,5 | - 7,6 % |
 | dont FSPJ4 | nd | nd | nd | nd | nd | nd | nd |
 | Total des moyens de l'État (hors FSPJ) | 427,3 | 482,3 | 487,5 | 5,2 | 1,1% | 60,2 | 14,1 % |
-<!-- /tableau -->
 
-Source : Cour des comptes (données direction du budget) 1 Afin d’éviter les doubles comptes et de ne pas comptabiliser les simples transferts d’impôts ou des opérations n’ayant aucune incidence sur le budget ou la trésorerie de l’État, des comptes ont été exclus du champ : Pensions, Avances aux collectivités territoriales, Avances à divers services de l’État ou organismes chargés d’un service public, Participation de la France au désendettement de la Grèce, Participations financières de l’État, Gestion de la dette et de la trésorerie de l’État, Cantine et travail des détenus dans le cadre pénitentiaire, Exploitations industrielles des ateliers aéronautiques de l’État et Opérations avec le Fonds monétaire international. 2 Chiffres du PLF pour 2020. 3 Taxes affectées à des tiers autres que les collectivités territoriales et les organismes de sécurité sociale, selon la méthode du Conseil des prélèvements obligatoires (2018, voir annexe n° 5). 4 FSPJ : fonds sans personnalité juridique.
+- **Source** : Cour des comptes (données direction du budget) 1 Afin d’éviter les doubles comptes et de ne pas comptabiliser les simples transferts d’impôts ou des opérations n’ayant aucune incidence sur le budget ou la trésorerie de l’État, des comptes ont été exclus du champ : Pensions, Avances aux collectivités territoriales, Avances à divers services de l’État ou organismes chargés d’un service public, Participation de la France au désendettement de la Grèce, Participations financières de l’État, Gestion de la dette et de la trésorerie de l’État, Cantine et travail des détenus dans le cadre pénitentiaire, Exploitations industrielles des ateliers aéronautiques de l’État et Opérations avec le Fonds monétaire international. 2 Chiffres du PLF pour 2020. 3 Taxes affectées à des tiers autres que les collectivités territoriales et les organismes de sécurité sociale, selon la méthode du Conseil des prélèvements obligatoires (2018, voir annexe n° 5). 4 FSPJ : fonds sans personnalité juridique.
+<!-- /tableau -->
 
 À champ courant, les « autres moyens » apparaissent moins dynamiques que les moyens budgétaires, à court terme (- 0,4 % contre + 1,6 % entre 2018 et 2019) comme à plus long terme (+ 3,3 % contre + 18,6 % entre 2010 et 2019). Cette évolution est néanmoins susceptible de masquer d’importantes mesures de périmètre, notamment en matière de dépenses fiscales. Entre 2018 et 2019, des dispositifs s’élevant à 3,6 Md€ ont ainsi été sortis de leur champ. Après réintégration de ces mesures, le dynamisme des « autres moyens » atteindrait + 2,4 %, enregistrant donc une croissance supérieure à celle des moyens budgétaires (+ 1,6 %)116.
 
@@ -2545,7 +2367,6 @@ Source : Cour des comptes (données direction du budget) 1 Afin d’éviter les 
 
 <!-- p. 136 -->
 <!-- entete-page: 136 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 Les notes d’analyse de l’exécution budgétaire en 2019, poursuivant le chantier entrepris pour l’exécution 2018, se sont attachées à présenter l’ensemble des autres moyens financiers mobilisés pour la conduite de l’action publique. Elles témoignent de la variété des leviers financiers à disposition de l’État mais aussi de la place parfois modeste des crédits budgétaires dans le financement de certaines politiques publiques. À titre d’exemple, seuls 13,1 % des moyens financiers concourant à la mise en œuvre des politiques publiques portées par la mission Économie sont des crédits budgétaires.
 
@@ -2556,7 +2377,6 @@ Source : Cour des comptes
 Les enjeux financiers importants qui sont associés aux budgets annexes et comptes spéciaux justifient que leur rationalisation soit accélérée (I). Similairement, la démarche de simplification de la fiscalité que l’État affecte à des opérateurs ou à d’autres organismes doit être poursuivie (II). Rarement évaluées et insuffisamment pilotées en dépit de leur dynamisme, les dépenses fiscales devraient également faire l’objet d’un suivi approfondi et d’évaluations plus systématiques (III). Enfin, compte tenu de leur opacité, il convient de mener une revue d’ensemble des fonds sans personnalité juridique (IV).
 
 <!-- p. 137 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 AU-DELÀ DU BUDGET GÉNÉRAL, DES MOYENS FINANCIERS DE L’ÉTAT À ENCADRER DAVANTAGE
 
@@ -2574,12 +2394,9 @@ Après ce retraitement, le montant total des dépenses des budgets annexes et co
 
 <!-- p. 138 -->
 <!-- entete-page: 138 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
-
-###### Tableau n° 25 : dépenses des budgets annexes et des comptes spéciaux en 2019 (Md€)
 
 <!-- tableau id=p138-t210 pages=138 -->
-Tableau n° 25 : dépenses des budgets annexes et des comptes spéciaux en 2019 (Md€)
+- **Titre** : Tableau n° 25 : dépenses des budgets annexes et des comptes spéciaux en 2019 (Md€)
 
 |  | LFI 2018 | Exéc. 2018 | LFI 2019 | Exéc. 2019 | Ecart exéc. 2018/2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -2592,16 +2409,15 @@ Tableau n° 25 : dépenses des budgets annexes et des comptes spéciaux en 2019 
 | Total comptes d'opérations monétaires4 | 0 | 0,2 | 0,2 | 0,1 | - 50,0 % |
 | TOTAL COMPTES SPÉCIAUX | 20,5 | 20,2 | 20,0 | 19,5 | - 3,7 % |
 | TOTAL GÉNÉRAL | 22,8 | 22,5 | 22,3 | 21,8 | - 3,6 % |
-<!-- /tableau -->
 
-Source : Cour des comptes (données : LFI 2019 et direction du budget, champ constant) 1 Hors comptes Pensions, Participations financières de l’État et Participation de la France au désendettement de la Grèce. 2 Hors comptes Avances aux collectivités territoriales et Avances à divers services de l’État et organismes chargés d’un service public. 3 Hors comptes Gestion de la dette et de la trésorerie de l’État, Cantine et travail des détenus dans le cadre pénitentiaire et Exploitations industrielles des ateliers aéronautiques de l'État. 4 Hors comptes Opération avec le Fonds monétaire international.
+- **Source** : Cour des comptes (données : LFI 2019 et direction du budget, champ constant) 1 Hors comptes Pensions, Participations financières de l’État et Participation de la France au désendettement de la Grèce. 2 Hors comptes Avances aux collectivités territoriales et Avances à divers services de l’État et organismes chargés d’un service public. 3 Hors comptes Gestion de la dette et de la trésorerie de l’État, Cantine et travail des détenus dans le cadre pénitentiaire et Exploitations industrielles des ateliers aéronautiques de l'État. 4 Hors comptes Opération avec le Fonds monétaire international.
+<!-- /tableau -->
 
 Les budgets annexes et comptes spéciaux constituent un aménagement des principes d’unité et d’universalité. Ils suivent des règles de présentation et de fonctionnement pour partie spécifiques. Les budgets annexes sont scindés en deux sections (opérations courantes et en capital) et fonctionnent avec des crédits limitatifs. Certains comptes spéciaux sont dépourvus de crédits budgétaires118 et, à l’exception du compte d’affectation spéciale (CAS) Pensions, ils ne peuvent financer des dépenses de personnel. Les différents types de comptes spéciaux obéissent à des règles différentes.
 
 [^118]: 118 Il s’agit des comptes de commerce et des comptes d’opérations monétaires.
 
 <!-- p. 139 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 AU-DELÀ DU BUDGET GÉNÉRAL, DES MOYENS FINANCIERS DE L’ÉTAT À ENCADRER DAVANTAGE
 
@@ -2623,7 +2439,6 @@ Les dépenses des budgets annexes et comptes spéciaux constituent une contribut
 
 <!-- p. 140 -->
 <!-- entete-page: 140 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ###### 2 - Un pilotage insuffisant
 
@@ -2640,7 +2455,6 @@ Odete : objectif de dépenses totales de l’État. Source : Cour des comptes (d
 [^120]: 120 Circulaire 1BE-19-3857 (NOR CPAB1936721C) relative à la préparation des rapports annuels de performances de l'exercice 2019.
 
 <!-- p. 141 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 AU-DELÀ DU BUDGET GÉNÉRAL, DES MOYENS FINANCIERS DE L’ÉTAT À ENCADRER DAVANTAGE
 
@@ -2660,7 +2474,6 @@ La Cour recommande, dans la NEB pour 2019 du budget annexe Publications officiel
 
 <!-- p. 142 -->
 <!-- entete-page: 142 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 Similairement, la Cour propose, dans la NEB pour 2019 du compte d’affectation spéciale Contrôle de la circulation et du stationnement routier, soit de le supprimer, soit d’en réviser le périmètre et l’architecture. Créé par la loi de finances pour 2006, le compte n’atteint en effet pas l’objectif qui lui était fixé de lisibilité de l’usage des recettes des amendes issues de la verbalisation par radar. Il n’intègre pas l’ensemble des recettes issues de la verbalisation des infractions de circulation et de stationnement et, inversement, verse 35 % de ses recettes à un programme sans rapport avec la sécurité routière123.
 
@@ -2673,7 +2486,6 @@ Le développement des taxes affectées vise à identifier des ressources au prof
 [^123]: 123 Le programme 135 Désendettement de l’État bénéficie de 35 % des dépenses du compte en 2019. Même si l’objectif de contribution au désendettement est louable, ce fonctionnement n’est pas conforme à l’article 21 de la LOLF, qui prévoit que les comptes d'affectation spéciale retracent des opérations budgétaires financées par des recettes en relation directe avec les dépenses concernées. 124 Cour des comptes, note d’exécution budgétaire Compte d’affectation spéciale Transition énergétique, 2018, disponible sur www.ccomptes.fr. 125 Instruction du 24 février 2020 du ministre de l’action et des comptes publics.
 
 <!-- p. 143 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 AU-DELÀ DU BUDGET GÉNÉRAL, DES MOYENS FINANCIERS DE L’ÉTAT À ENCADRER DAVANTAGE
 
@@ -2693,7 +2505,6 @@ Les taxes affectées constituent un ensemble hétérogène. Une partie de cette 
 
 <!-- p. 144 -->
 <!-- entete-page: 144 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 Au total, en 2019, de l’ordre de 150 impositions de toutes natures sont affectées à des tiers autres que les collectivités territoriales et les organismes de sécurité sociale, pour un montant total de 30,2 Md€ (contre 214 taxes recensées en 2013 pour un montant équivalent).
 
@@ -2712,7 +2523,6 @@ Certaines politiques publiques reposent exclusivement sur l’action des opérat
 [^129]: 129 Rapport sur les opérateurs de l’État annexé au projet de loi de finances.
 
 <!-- p. 145 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 AU-DELÀ DU BUDGET GÉNÉRAL, DES MOYENS FINANCIERS DE L’ÉTAT À ENCADRER DAVANTAGE
 
@@ -2732,7 +2542,6 @@ Source : Cour des comptes (données PLF pour les années 2014 à 2019).  * Pour 
 
 <!-- p. 146 -->
 <!-- entete-page: 146 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ##### C - Une démarche de simplification de la fiscalité affectée à poursuivre
 
@@ -2749,7 +2558,6 @@ Ces constats ont conduit en 2018 le Conseil des prélèvements obligatoires à p
 [^132]: 132 Dans le cas des taxes comportementales, l’objectif premier n’est pas le rendement mais la modification des comportements qui, si elle se réalise, induit une baisse du rendement de la taxe. Le CPO note toutefois que, s’agissant des taxes affectées aux agences de l’eau, l’objectif de rendement reste encore très présent aux dépens de la logique pollueur-payeur. 133 Conseil des prélèvements obligatoires, Les taxes affectées : un instrument à mieux encadrer, 2018. 134 Ibid.
 
 <!-- p. 147 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 AU-DELÀ DU BUDGET GÉNÉRAL, DES MOYENS FINANCIERS DE L’ÉTAT À ENCADRER DAVANTAGE
 
@@ -2771,7 +2579,6 @@ Enfin, le CPO recommande de renouveler et d’enrichir les outils de pilotage de
 
 <!-- p. 148 -->
 <!-- entete-page: 148 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ### Des dépenses fiscales en progression et rarement évaluées
 
@@ -2786,7 +2593,6 @@ L’exercice 2019 a toutefois été marqué pour la première fois par certains 
 [^136]: 136 Discours de politique générale du Premier ministre à l'Assemblée nationale le 12 juin 2019.
 
 <!-- p. 149 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 AU-DELÀ DU BUDGET GÉNÉRAL, DES MOYENS FINANCIERS DE L’ÉTAT À ENCADRER DAVANTAGE
 
@@ -2800,26 +2606,22 @@ Le coût des dépenses fiscales continue de croître, même hors CICE, traduisan
 
 Le coût total des 474 dépenses fiscales137 a progressé de 0,42 Md€ entre 2018 et 2019, soit une hausse de 0,43 % en un an. Elles augmentent plus rapidement que les recettes fiscales nettes (RFN).
 
-###### Tableau n° 26 : coût des dépenses fiscales depuis 2013
-
 <!-- tableau id=p149-t339 pages=149 -->
-Tableau n° 26 : coût des dépenses fiscales depuis 2013
+- **Titre** : Tableau n° 26 : coût des dépenses fiscales depuis 2013
 
 | Année | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019* |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût (Md€) | 72,1 | 78,3 | 85,1 | 87,6 | 93,4 | 98,9 | 99,4 |
 | Coût (% PIB) | 3,4 | 3,6 | 3,9 | 3,9 | 4,1 | 4,3 | 4,3 |
 | Coût (% RFN) | 25,4 | 28,5 | 30,4 | 30,8 | 31,6 | 33,5 | 35 ,7 |
-<!-- /tableau -->
 
-Source : PIB courant, PLF pour les années 2014 à 2020, * chiffrage PLF pour 2020
+- **Source** : PIB courant, PLF pour les années 2014 à 2020, * chiffrage PLF pour 2020
+<!-- /tableau -->
 
 En outre, depuis 2015, le chiffrage du coût des dépenses fiscales en année n est presque systématiquement (sauf en 2018) sous-évalué dans les prévisions associées au projet de loi de finances par rapport au montant effectivement constaté en exécution, en moyenne de 2,53 Md€.
 
-###### Tableau n° 27 : écarts de chiffrage du coût des dépenses fiscales d’un PLF à l’autre depuis 2015 (Md€)
-
 <!-- tableau id=p149-t525 pages=149 -->
-Tableau n° 27 : écarts de chiffrage du coût des dépenses fiscales d’un PLF à l’autre depuis 2015 (Md€)
+- **Titre** : Tableau n° 27 : écarts de chiffrage du coût des dépenses fiscales d’un PLF à l’autre depuis 2015 (Md€)
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- |
@@ -2828,15 +2630,14 @@ Tableau n° 27 : écarts de chiffrage du coût des dépenses fiscales d’un PLF
 | Révision année n +2 | \+ 0,75 | \+ 1,86 | \+ 0,45 | - 1,19 | n.c. |
 | Chiffrage final (PLF n+2) | 85,10 | 87,62 | 93,43 | 98,98 | n.c. |
 | Écart total d’estimation | \+ 3,17 | \+ 4,25 | \+ 3,55 | -0,83 | n.c. |
-<!-- /tableau -->
 
-Source : PLF pour 2015, 2016, 2017, 2018, 2019 et 2020
+- **Source** : PLF pour 2015, 2016, 2017, 2018, 2019 et 2020
+<!-- /tableau -->
 
 [^137]: 137 Définies selon le tome II de l’annexe Voies et moyens des projets de loi de finances, qui les présente et évalue leur coût, comme « les dispositions fiscales dérogatoires induisant un coût pour le budget de l’État ».
 
 <!-- p. 150 -->
 <!-- entete-page: 150 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 La révision à la hausse de 1,2 Md€ du coût global des dépenses fiscales en 2019 entre l'estimation en PLF pour 2019 et celle réalisée en PLF pour 2020 résulte avant tout de mesures nouvelles, que ne compense pas une baisse due à une mesure exceptionnelle de périmètre portant sur les dépenses fiscales relatives aux taux réduits de TVA.
 
@@ -2849,7 +2650,6 @@ Le CICE explique 70 % de la hausse du coût total des dépenses fiscales entre 2
 [^138]: 138 Cette variation nominale ne tient pas compte des absences de chiffrage ou des éventuels effets de périmètre.
 
 <!-- p. 151 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 AU-DELÀ DU BUDGET GÉNÉRAL, DES MOYENS FINANCIERS DE L’ÉTAT À ENCADRER DAVANTAGE
 
@@ -2867,12 +2667,9 @@ Le nombre de dépenses fiscales ayant eu un impact budgétaire en 2019 est estim
 
 <!-- p. 152 -->
 <!-- entete-page: 152 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
-
-###### Tableau n° 28 : les 15 principales dépenses fiscales en 2019 (M€)
 
 <!-- tableau id=p152-t198 pages=152 -->
-Tableau n° 28 : les 15 principales dépenses fiscales en 2019 (M€)
+- **Titre** : Tableau n° 28 : les 15 principales dépenses fiscales en 2019 (M€)
 
 | N° DF | Impôt | Dispositif | PLF pour 2019 | PLF pour 2020 | Écart |
 | --- | --- | --- | --- | --- | --- |
@@ -2892,12 +2689,11 @@ Tableau n° 28 : les 15 principales dépenses fiscales en 2019 (M€)
 | 110201 | IR | Réduction d'impôt au titre des dons | 1495 | 1500 | 5 |
 | 140119 | IR | Exonération […] capitalisation et assurance vie | 1523 | 1464 | - 59 |
 | Total (en M€) |  |  | 55 696 | 56 948 | 1 252 |
+
+- **Source** : PLF pour 2020
 <!-- /tableau -->
 
-Source : PLF pour 2020
-
 <!-- p. 153 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 AU-DELÀ DU BUDGET GÉNÉRAL, DES MOYENS FINANCIERS DE L’ÉTAT À ENCADRER DAVANTAGE
 
@@ -2921,7 +2717,6 @@ La LPFP 2014-2019 prévoyait un double plafonnement, en montant, du coût total 
 
 <!-- p. 154 -->
 <!-- entete-page: 154 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 La LPFP 2018-2022 a fixé un plafond, désormais exprimé en pourcentage, examinant le rapport entre le coût annuel des dépenses fiscales et la somme des recettes fiscales du budget général, nettes des remboursements et dégrèvements, et des dépenses fiscales141.
 
@@ -2936,7 +2731,6 @@ Source : Cour des comptes d’après PLF Tome 2, Voies et moyens depuis 2011
 [^141]: 141 Ne pouvant excéder 28 % pour les années 2018 et 2019, 27 % pour 2020, 26 % pour 2021 et 25 % pour 2022. 142 Cour des comptes, Rapport sur le budget de l’État en 2018, mai 2019, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 155 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 AU-DELÀ DU BUDGET GÉNÉRAL, DES MOYENS FINANCIERS DE L’ÉTAT À ENCADRER DAVANTAGE
 
@@ -2956,28 +2750,24 @@ Enfin, l’identification du nombre de bénéficiaires, première étape d’une
 
 <!-- p. 156 -->
 <!-- entete-page: 156 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 La carence dans l’évaluation porte sur des dispositifs de toutes natures et montants, y compris parmi les plus coûteux.
 
-###### Tableau n° 29 : dépenses fiscales de plus d’1 Md€ jamais évaluées144
-
 <!-- tableau id=p156-t272 pages=156 -->
-Tableau n° 29 : dépenses fiscales de plus d’1 Md€ jamais évaluées144
+- **Titre** : Tableau n° 29 : dépenses fiscales de plus d’1 Md€ jamais évaluées144
 
 | Numéro de la mesure | Description | Coût/ nombre de bénéficiaires | Mission |
 | --- | --- | --- | --- |
 | 820203 | Tarif réduit de taxe intérieure sur la consommation finale d’électricité (TICFE) consommée sur des sites industriels électro-intensifs où sont exploitées des installations industrielles et pour l’électricité consommée par des entreprises industrielles électro intensives exploitant des installations industrielles | 1,03 Md€/non déterminé | Économie |
 | 730221 | Taux de 10 % applicable aux ventes à consommer sur place, à l’exception des ventes de boissons alcooliques | 2,98 Md€/non déterminé | Économie |
 | 730223 | Taux de 5,5 % pour les travaux d’amélioration de la qualité énergétique des locaux à usage d’habitation achevés depuis plus de deux ans ainsi que sur les travaux induits qui leur sont indissociablement liés | 1,20 Md€/315 000 | Cohésion des territoires |
-<!-- /tableau -->
 
-Source: PLF pour 2020 Tome II, IGF juin 2019
+- **Source** : PLF pour 2020 Tome II, IGF juin 2019
+<!-- /tableau -->
 
 [^143]: 143 Il s’agit par exemple des taux réduit de TVA s’appliquant aux ventes à consommer sur place (chiffrée à 2,88 Md€), aux travaux d’amélioration, d’aménagement et d’entretien des logements (chiffrée à 3,40 Md€), à la fourniture de repas dans les cantines (chiffrée à 937 M€). Il est intéressant de souligner que, parmi ces derniers, figurent plusieurs des dispositifs qui ne sont plus considérés comme des dépenses fiscales dans le PLF 2020 tels que le taux réduit applicable à la contribution à l’audiovisuel public (chiffré à 655 M€) ou aux médicaments (chiffré à 2,34 Md€). 144 Aucune évaluation recensée par l’IGF dans son rapport de juin 2019 précité qu’il s’agisse de travaux des inspections, de la Cour ou du Parlement.
 
 <!-- p. 157 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 AU-DELÀ DU BUDGET GÉNÉRAL, DES MOYENS FINANCIERS DE L’ÉTAT À ENCADRER DAVANTAGE
 
@@ -2999,7 +2789,6 @@ Un certain nombre de dépenses fiscales du programme 304 Inclusion sociale et pr
 
 <!-- p. 158 -->
 <!-- entete-page: 158 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ###### Les dépenses fiscales défavorables à l’environnement
 
@@ -3016,7 +2805,6 @@ Enfin, la démarche de performance ne s’applique quasiment pas aux dépenses f
 [^146]: 146 Inspection générale des finances, Conseil général de l’environnement et du développement durable, Green Budgeting : proposition de méthode pour une budgétisation environnementale, septembre 2019. 147 Cour des comptes, L’efficience des dépenses fiscales relatives au développement durable, communication à la commission des finances du Sénat, septembre 2016, disponible sur www.ccomptes.fr.
 
 <!-- p. 159 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 AU-DELÀ DU BUDGET GÉNÉRAL, DES MOYENS FINANCIERS DE L’ÉTAT À ENCADRER DAVANTAGE
 
@@ -3036,7 +2824,6 @@ Cet objectif ne s’est toutefois pas traduit par un suivi précis de ces fonds 
 
 <!-- p. 160 -->
 <!-- entete-page: 160 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ###### Des moyens financiers très significatifs : l’exemple de la mission Cohésion des territoires
 
@@ -3053,7 +2840,6 @@ Le fonds pour l’innovation est maintenu en 2020 alors qu’il n’a financé d
 [^152]: 152 Cour des comptes, note d’exécution budgétaire de la mission Cohésion des territoires en 2019, disponible sur www.ccomptes.fr. 153 Cour des comptes, Le programme des investissements d’avenir : une démarche exceptionnelle, des dérives à corriger, rapport public thématique, décembre 2015.
 
 <!-- p. 161 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 AU-DELÀ DU BUDGET GÉNÉRAL, DES MOYENS FINANCIERS DE L’ÉTAT À ENCADRER DAVANTAGE
 
@@ -3073,7 +2859,6 @@ Créé en 2012, le fonds national d’accompagnement vers et dans le logement es
 
 <!-- p. 162 -->
 <!-- entete-page: 162 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 Ce fonds, dont le montage complexe a été régulièrement critiqué154, permet à l’État de récupérer les astreintes prononcées à son encontre au titre du droit au logement opposable (27 M€ en 2019155). Le caractère circulaire du fonds n’est pas satisfaisant. La politique d’accompagnement vers le logement pourrait être financée directement par le budget général sans transiter par ce fonds.
 
@@ -3086,7 +2871,6 @@ La Cour a relevé que l’abondance de projets a provoqué une dispersion des cr
 [^154]: 154 IGAS-CGEDD, Évaluation des dispositifs d’accompagnement vers et dans le logement, novembre 2015 ; Cour des comptes, La CGLLS, communication à la commission des finances du Sénat, janvier 2019 ; Cour des comptes, note d’exécution budgétaire de la mission Cohésion des territoires en 2018, mai 2019 ; Cour des comptes, Le budget de l’État en 2018, résultats et gestion, mai 2019, la Documentation française. Les trois documents de la Cour sont disponibles sur www.ccomptes.fr. 155 Le fonds va être abondé de 15 M€ chaque année à partir de 2020. 156 Cour des comptes, note d’exécution budgétaire de la mission Sport, jeunesse et vie associative en 2019, disponible sur www.ccomptes.fr.
 
 <!-- p. 163 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 AU-DELÀ DU BUDGET GÉNÉRAL, DES MOYENS FINANCIERS DE L’ÉTAT À ENCADRER DAVANTAGE
 
@@ -3104,7 +2888,6 @@ Dans le cadre de la stratégie nationale de prévention et de protection de l’
 
 <!-- p. 164 -->
 <!-- entete-page: 164 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -3123,7 +2906,6 @@ Les ressources et les dépenses des fonds sans personnalité juridique, véhicul
 \3. pour chacun des budgets annexes et des comptes spéciaux, examiner si la nature de ses dépenses nécessite de déroger aux règles budgétaires et comptables de droit commun et en tirer les conséquences sur son périmètre, sa fusion avec un autre budget annexe ou compte spécial ou sa réintégration au sein du budget général (recommandation nouvelle) ;
 
 <!-- p. 165 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 AU-DELÀ DU BUDGET GÉNÉRAL, DES MOYENS FINANCIERS DE L’ÉTAT À ENCADRER DAVANTAGE
 
@@ -3150,7 +2932,6 @@ AU-DELÀ DU BUDGET GÉNÉRAL, DES MOYENS FINANCIERS DE L’ÉTAT À ENCADRER DAV
 \10. substituer au fonds pour l’innovation et l’industrie un dispositif de soutien à l’innovation inclus dans le budget général (recommandation reconduite).
 
 <!-- p. 167 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ## Le suivi des recommandations
 
@@ -3160,10 +2941,8 @@ Le suivi des recommandations du rapport annuel de la Cour sur le budget de l’�
 
 Le suivi porte sur la mise en œuvre des dix recommandations formulées dans le RBDE portant sur 2017, et des douze recommandations formulées dans le RBDE portant sur 2018, dont trois étaient reconduites du RBDE précédent et quatre avaient été reformulées.
 
-###### Tableau n° 30 : suivi des recommandations des RBDE sur 2017 et 2018
-
 <!-- tableau id=p167-t481 pages=167 -->
-Tableau n° 30 : suivi des recommandations des RBDE sur 2017 et 2018
+- **Titre** : Tableau n° 30 : suivi des recommandations des RBDE sur 2017 et 2018
 
 | Recommandations | RBDE pour 2017 - suivi par le RBDE pour 2018 | RBDE pour 2017 - suivi par le présent RBDE pour 2019 | RBDE pour 2018 - suivi par le présent RBDE pour 2019 |
 | --- | --- | --- | --- |
@@ -3174,13 +2953,12 @@ Tableau n° 30 : suivi des recommandations des RBDE sur 2017 et 2018
 | Refus | 2 | 2 | 2 |
 | Devenues sans objet | 0 | 0 | 0 |
 | Total | 10 | 10 | 12 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 168 -->
 <!-- entete-page: 168 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ###### 1 - Recommandations relatives à la présentation des lois de finances
 
@@ -3195,7 +2973,6 @@ La recommandation n° 3 du RBDE pour 2018 (recommandation nouvelle) sur la prés
 La recommandation n° 4 du RBDE pour 2018 (n° 3 du RBDE pour 2017 reformulée) relative à la présentation d’une décomposition, impôt par impôt, de l’évolution spontanée et de l’effet des mesures, dans la loi de règlement et dans la prochaine annexe Voies et moyens, recueille un accord partiel de la direction du budget. Elle estime qu’une telle présentation serait difficile dans la loi de règlement, mais en partie possible dans l’annexe Voies et moyens. Des éléments figurent d’ores et déjà dans les documents budgétaires. Compte tenu des écarts encore constatés cette année entre prévision et exécution des recettes fiscales, la Cour reconduit sa recommandation en la reformulant.
 
 <!-- p. 169 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LE SUIVI DES RECOMMANDATIONS 169
 
@@ -3223,7 +3000,6 @@ Les recommandations n° 9 et 10 du RBDE pour 2018 (recommandations nouvelles) re
 
 <!-- p. 170 -->
 <!-- entete-page: 170 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 La recommandation n° 7 du RBDE pour 2017, relative à la mise en place d’un dispositif de suivi infra-annuel de la norme, est mise en œuvre, selon la direction du budget, dès lors qu’un suivi de la norme pour l’année en cours est présenté au moment du programme de stabilité en avril, puis du projet de loi de finances rectificative de fin d'année en novembre. L’information est en effet disponible en cours d’année ; la Cour considère que la mise en œuvre est en cours. Cette recommandation du RBDE pour 2017 n’a pas été reconduite dans le RBDE pour 2018.
 
@@ -3244,7 +3020,6 @@ S’agissant de la définition d’un calendrier de revues de dépenses et d’�
 Dans ces conditions, la Cour invite l’administration à examiner ces questions dans le cadre des discussions en cours sur la réforme de la LOLF. Elle ne reconduit pas ses recommandations.
 
 <!-- p. 171 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LE SUIVI DES RECOMMANDATIONS 171
 
@@ -3256,10 +3031,8 @@ Un suivi sur trois ans des recommandations du référé a été prévu dans les 
 
 Au terme de cette troisième et dernière année de suivi, 34 recommandations conservent le même degré de mise en œuvre, 11 recommandations évoluent positivement tandis que 2 se dégradent, et 3 deviennent sans objet.
 
-###### Tableau n° 31 : suivi des recommandations issues du référé des 50 recommandations issues des NEB
-
 <!-- tableau id=p171-t469 pages=171 -->
-Tableau n° 31 : suivi des recommandations issues du référé des 50 recommandations issues des NEB
+- **Titre** : Tableau n° 31 : suivi des recommandations issues du référé des 50 recommandations issues des NEB
 
 |  | Référé 50 recommandations-suivi 2018 | Référé 50 recommandations-suivi 2019 |
 | --- | --- | --- |
@@ -3270,15 +3043,14 @@ Tableau n° 31 : suivi des recommandations issues du référé des 50 recommanda
 | Refus | 5 | 6 |
 | Devenues sans objet | 1 | 4 |
 | Total | 50 | 50 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Le taux de recommandations mises en œuvre passe de 54 % à 60 %, cette augmentation portant en totalité sur la catégorie « totalement mises en œuvre ». Le taux de recommandations non mises en œuvre diminue nettement, passant de 34 % à 20 %. Le taux de refus augmente légèrement, de 10 % à 12 %, et la proportion des recommandations devenues sans objet augmente de 2 % à 8 %.
 
 <!-- p. 172 -->
 <!-- entete-page: 172 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ##### C - Le suivi des recommandations des NEB pour 2018
 
@@ -3286,10 +3058,8 @@ Au sein des 66 NEB portant sur l’exercice 2018, 186 recommandations ont été 
 
 Sur les 186 recommandations formulées sur l’exécution 2018, la Cour a décidé de reconduire ou de reformuler 140 d’entre elles au titre de l’exécution 2019.
 
-###### Tableau n° 32 : suivi des recommandations des NEB pour 2018
-
 <!-- tableau id=p172-t372 pages=172 -->
-Tableau n° 32 : suivi des recommandations des NEB pour 2018
+- **Titre** : Tableau n° 32 : suivi des recommandations des NEB pour 2018
 
 | Recommandations des NEB | Suivi 2019 | (%) |
 | --- | --- | --- |
@@ -3300,12 +3070,11 @@ Tableau n° 32 : suivi des recommandations des NEB pour 2018
 | Refus | 17 | 9,1 % |
 | Devenues sans objet | 5 | 2,7 % |
 | Total | 186 | 100 % |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
 <!-- p. 173 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ## Liste des abréviations
 
@@ -3360,7 +3129,6 @@ DGEFP ............. Délégation générale à l’emploi et à la formation
 professionnelle
 
 <!-- p. 174 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 <!-- tableau id=p174-t144 pages=174 -->
 |  |  |
@@ -3394,7 +3162,6 @@ professionnelle
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 LISTE DES ABRÉVIATIONS 175
 
@@ -3425,7 +3192,6 @@ TICPE ............... Taxe intérieure de consommation sur les produits
 T2 ..................... Titre 2 (dépenses de personnel)
 
 <!-- p. 177 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ## Annexes
 
@@ -3447,7 +3213,6 @@ T2 ..................... Titre 2 (dépenses de personnel)
 
 <!-- p. 178 -->
 <!-- entete-page: 178 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 #### Annexe n° 1 : les subventions exceptionnelles accordées aux communes
 
@@ -3456,10 +3221,9 @@ En application de l’article L. 132-2 du code des juridictions financières, «
 Les articles L. 2335-2 et D. 2335-3 du code général des collectivités territoriales (CGCT) prévoient que des subventions exceptionnelles de fonctionnement peuvent être attribuées, par arrêté conjoint des ministres de l’intérieur et de l’économie et des finances, aux communes « dans lesquelles des circonstances anormales entraînent des difficultés particulières ». En 2019, 29 collectivités territoriales ont bénéficié d’une subvention exceptionnelle, dont 21 collectivités territoriales de l’Aude touchées par les intempéries exceptionnelles d’octobre 2018.
 
 <!-- p. 179 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 <!-- tableau id=p179-t176 pages=179 -->
-ANNEXES 179
+- **Titre** : ANNEXES 179
 
 | Département | Collectivité | Montant de la subvention exceptionnelle |
 | --- | --- | --- |
@@ -3493,20 +3257,17 @@ ANNEXES 179
 | ››› Aude | Villemoustaussou | 27 880 € |
 | ››› Aude | Communauté d’agglomération de Carcassonne | 441 286 € |
 | Total |  | 2 963 706 € |
-<!-- /tableau -->
 
-Source : direction générale des collectivités locales
+- **Source** : direction générale des collectivités locales
+<!-- /tableau -->
 
 <!-- p. 180 -->
 <!-- entete-page: 180 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 #### Annexe n° 2 : relations financières entre l’État et la protection sociale
 
-###### Tableau n° 33 : recettes fiscales recouvrées par l'État et affectées à la sécurité sociale (montants en droits constatés comptabilisés par les organismes de sécurité sociale)
-
 <!-- tableau id=p180-t274 pages=180 -->
-Tableau n° 33 : recettes fiscales recouvrées par l'État et affectées à la sécurité sociale (montants en droits constatés comptabilisés par les organismes de sécurité sociale)
+- **Titre** : Tableau n° 33 : recettes fiscales recouvrées par l'État et affectées à la sécurité sociale (montants en droits constatés comptabilisés par les organismes de sécurité sociale)
 
 | en M€ | 2018 | 2019 | Évolution 2018-2019 |
 | --- | --- | --- | --- |
@@ -3526,19 +3287,16 @@ Tableau n° 33 : recettes fiscales recouvrées par l'État et affectées à la s
 | TVA nette affectée à la compensation des allègements de cotisations (ACOSS) | 9 570 | 5 079 | - 47 % |
 | Taxe sur les salaires affectée à la compensation des allègements de cotisations (ACOSS) | - | 1 410 | - |
 | Total général | 49 262 | 79 627 | 62 % |
+
+- **Source** : Cour des comptes, d’après les données de la DGFiP ; montants en droits constatés pour les recettes versées à l’ACOSS, données provisoires pour les recettes versées à la MSA (alcools, boissons et huiles), hors CSG et CRDS recouvrés par l'État. La contribution sociale à la charge des fournisseurs de tabacs a été abrogée par la LFI pour 2020, à compter de l’exercice 2019.
 <!-- /tableau -->
 
-Source : Cour des comptes, d’après les données de la DGFiP ; montants en droits constatés pour les recettes versées à l’ACOSS, données provisoires pour les recettes versées à la MSA (alcools, boissons et huiles), hors CSG et CRDS recouvrés par l'État. La contribution sociale à la charge des fournisseurs de tabacs a été abrogée par la LFI pour 2020, à compter de l’exercice 2019.
-
 <!-- p. 181 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ANNEXES 181
 
-###### Tableau n° 34 : les principales prestations de sécurité sociale prises en charge par l’État (coût* et compensation) et subventions
-
 <!-- tableau id=p181-t210 pages=181 -->
-Tableau n° 34 : les principales prestations de sécurité sociale prises en charge par l’État (coût* et compensation) et subventions
+- **Titre** : Tableau n° 34 : les principales prestations de sécurité sociale prises en charge par l’État (coût* et compensation) et subventions
 
 | DISPOSITIFS (en M€) | Coût total de la mesure en 2018 | Coût total de la mesure en 2019 | Variation % | Versements État 2018 au titre de 2019 |
 | --- | --- | --- | --- | --- |
@@ -3559,12 +3317,9 @@ Tableau n° 34 : les principales prestations de sécurité sociale prises en cha
 
 <!-- p. 182 -->
 <!-- entete-page: 182 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
-
-###### Tableau n° 35 : les principales exonérations de cotisations sociales prises en charge par l’État (coût* et compensation)
 
 <!-- tableau id=p182-t210 pages=182 -->
-Tableau n° 35 : les principales exonérations de cotisations sociales prises en charge par l’État (coût* et compensation)
+- **Titre** : Tableau n° 35 : les principales exonérations de cotisations sociales prises en charge par l’État (coût* et compensation)
 
 | DISPOSITIFS (en M€) | Coût total de la mesure en 2018 | Coût total de la mesure en 2019 | Variation % | Versements État 2018 au titre de 2019 |
 | --- | --- | --- | --- | --- |
@@ -3584,7 +3339,6 @@ Tableau n° 35 : les principales exonérations de cotisations sociales prises en
 * Le coût 2019 est celui supporté par les régimes au titre des mesures faisant l’objet d’une compensation. Les versements budgétaires de l’État au titre de 2019 permettent d’apprécier le respect du principe de neutralité en trésorerie fixé par l’art. L. 139-2 du code de la sécurité sociale Source : Cour des comptes à partir de l’état semestriel des relations financières entre l’État et la sécurité sociale au 31 décembre 2019 (champ : tous régimes de base).
 
 <!-- p. 183 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ANNEXES 183
 
@@ -3600,7 +3354,6 @@ Cette nouvelle définition présente des progrès notables mais continue d’exc
 
 <!-- p. 184 -->
 <!-- entete-page: 184 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 #### Annexe n° 4 : les obligations assimilables du Trésor, « émissions de référence »
 
@@ -3613,7 +3366,6 @@ Lorsqu’il émet une nouvelle obligation ou « émission de référence », l�
 À titre d’exemple, l’AFT a créé en mars 2019 l’OAT 0,50 % mai 2029. Comme elle le fait usuellement, l’AFT a fixé pour ce titre un taux de coupon proche au moment de sa création de celui du taux de marché (0,50 %). Ce titre a fait l’objet de 6 adjudications au cours des mois qui ont suivi. Ces adjudications ont permis de générer 0,9 Md€ de primes nettes en 2019. En effet, entre son émission inaugurale en mars et le début du mois de septembre 2019 (date de la dernière adjudication de ce titre en 2019), les taux de marché ont fortement diminué (passant de 0,5 % début mars à -0,4 % fin août). À chacune des dates d’adjudication, les taux de marché étaient moins élevés que le montant du coupon, et les investisseurs ont donc dû compenser cet écart de taux au moment de l’acquisition du titre.
 
 <!-- p. 185 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ANNEXES 185
 
@@ -3623,7 +3375,6 @@ ANNEXES 185
 
 <!-- p. 186 -->
 <!-- entete-page: 186 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 #### Annexe n° 5 : les impôts et taxes affectés à des tiers autres que les organismes de sécurité sociale et les collectivités territoriales
 
@@ -3654,14 +3405,11 @@ En 2019, environ 150 impositions de toutes natures sont affectées à des tiers 
 [^159]: 159 Les chiffres qui suivent sont prévisionnels, issus du PLF 2019 (Voies et moyens, Tome I).
 
 <!-- p. 187 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ANNEXES 187
 
-#### Annexe n° 6 : principales évolutions de la mission Travail et emploi depuis 2017
-
 <!-- tableau id=p187-t241 pages=187 -->
-Annexe n° 6 : principales évolutions de la mission Travail et emploi depuis 2017
+- **Titre** : Annexe n° 6 : principales évolutions de la mission Travail et emploi depuis 2017
 
 | En M€ | 2017 | 2018 | 2019 | Total |
 | --- | --- | --- | --- | --- |
@@ -3680,18 +3428,15 @@ Annexe n° 6 : principales évolutions de la mission Travail et emploi depuis 20
 | › ASS | 0 | 2 358 | - 307 | 2 052 |
 | › Exonérations contrats d'apprentissage et de professionnalisation | 71 | 39 | - 745 | - 635 |
 | › Exonération de cotisations sociales aide à domicile | 1 547 | 245 | 193 | 1 985 |
-<!-- /tableau -->
 
-Source : Cour des comptes Lecture : le tableau présente l’évolution des crédits dépensés pour certains dispositifs de la mission Travail et Emploi entre l’année indiquée en tête de colonne (2017, 2018, 2019) et l’année qui précède (2016, 2017, 2018). Le recensement des mesures n’est pas exhaustif.
+- **Source** : Cour des comptes Lecture : le tableau présente l’évolution des crédits dépensés pour certains dispositifs de la mission Travail et Emploi entre l’année indiquée en tête de colonne (2017, 2018, 2019) et l’année qui précède (2016, 2017, 2018). Le recensement des mesures n’est pas exhaustif.
+<!-- /tableau -->
 
 <!-- p. 188 -->
 <!-- entete-page: 188 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
-
-#### Annexe n° 7 : évolution des sous-budgétisations identifiées, par rapport à 2018 (M€)
 
 <!-- tableau id=p188-t223 pages=188 -->
-Annexe n° 7 : évolution des sous-budgétisations identifiées, par rapport à 2018 (M€)
+- **Titre** : Annexe n° 7 : évolution des sous-budgétisations identifiées, par rapport à 2018 (M€)
 
 | Missions | 2018 › Écart à la LFI | 2018 › Dont sous-budgétisation | 2019 › Écart à la LFI* | 2019 › Dont sous-budgétisation |
 | --- | --- | --- | --- | --- |
@@ -3709,21 +3454,18 @@ Annexe n° 7 : évolution des sous-budgétisations identifiées, par rapport à 
 | Sport, jeunesse et vie associative | - | - | 17 | 17 |
 | Travail et emploi | 360 | 140 | 126 | 133 |
 | TOTAL | 2 310 | 1 490 | 2 809 | 1 440 |
-<!-- /tableau -->
 
-Source : Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 * Les écarts à la LFI correspondent aux dépassements des crédits votés. Par exception, lorsque le montant de la sous-budgétisation excède l'écart entre la LFI et l'exécution, le premier montant est reporté.
 
 <!-- p. 189 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ANNEXES 189
 
-#### Annexe n° 8 : contournements de la charte de budgétisation identifiés en 2019
-
 <!-- tableau id=p189-t241 pages=189 -->
-Annexe n° 8 : contournements de la charte de budgétisation identifiés en 2019
+- **Titre** : Annexe n° 8 : contournements de la charte de budgétisation identifiés en 2019
 
 | Mesure de contournement identifiées | Montant › (en M€) |
 | --- | --- |
@@ -3737,7 +3479,6 @@ Annexe n° 8 : contournements de la charte de budgétisation identifiés en 2019
 
 <!-- p. 190 -->
 <!-- entete-page: 190 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 #### Annexe n° 9 : les fonds de concours et attributions de produits
 
@@ -3752,7 +3493,6 @@ Le montant annuel des rattachements de crédits via les procédures de FDC et AD
 [^160]: 160 Cour des comptes, Rapport sur le budget de l’État en 2018, mai 2019, disponible sur www.ccomptes.fr.
 
 <!-- p. 191 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ANNEXES 191
 
@@ -3796,12 +3536,9 @@ Les dépenses sur FDC et ADP sont plus dynamiques que celles du budget général
 
 <!-- p. 192 -->
 <!-- entete-page: 192 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
-
-###### Graphique n° 49 : composition de la hausse des dépenses du budget général en 2017, 2018 et 2019 (CP en Md€)
 
 <!-- tableau id=p192-t212 pages=192 -->
-Graphique n° 49 : composition de la hausse des dépenses du budget général en 2017, 2018 et 2019 (CP en Md€)
+- **Titre** : Graphique n° 49 : composition de la hausse des dépenses du budget général en 2017, 2018 et 2019 (CP en Md€)
 
 |  |  |
 | --- | --- |
@@ -3839,7 +3576,6 @@ Cette dynamique, conjuguée à des défauts dans le suivi et l’utilisation des
 [^161]: 161 Les crédits ouverts sont rattachés aux programmes des ministères concernés par un arrêté hebdomadaire et rendus disponibles dans Chorus. À cette occasion, l’identité des parties versantes n’est que rarement renseignée dans le progiciel. Lors de la consommation des crédits, la saisie du numéro de fonds de concours auquel ils se rattachent est possible, mais facultative et, là encore, assez rare.
 
 <!-- p. 193 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ANNEXES 193
 
@@ -3871,12 +3607,9 @@ Proposition n° 8 : Confier la collecte à l’État ou aux Urssaf, sauf si l’
 
 <!-- p. 194 -->
 <!-- entete-page: 194 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
-
-#### Annexe n° 11 : liste des budgets annexes et comptes spéciaux en 2019
 
 <!-- tableau id=p194-t241 pages=194 -->
-Annexe n° 11 : liste des budgets annexes et comptes spéciaux en 2019
+- **Titre** : Annexe n° 11 : liste des budgets annexes et comptes spéciaux en 2019
 
 | En M€ | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
@@ -3905,10 +3638,9 @@ Annexe n° 11 : liste des budgets annexes et comptes spéciaux en 2019
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 <!-- tableau id=p195-t176 pages=195 -->
-ANNEXES 195
+- **Titre** : ANNEXES 195
 
 | En M€ | Recettes | Dépenses | Solde |
 | --- | --- | --- | --- |
@@ -3933,12 +3665,9 @@ ANNEXES 195
 
 <!-- p. 196 -->
 <!-- entete-page: 196 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
-
-#### Annexe n° 12 : suivi des recommandations des RBDE pour 2017 et 2018
 
 <!-- tableau id=p196-t223 pages=196 -->
-Annexe n° 12 : suivi des recommandations des RBDE pour 2017 et 2018
+- **Titre** : Annexe n° 12 : suivi des recommandations des RBDE pour 2017 et 2018
 
 | Numéro 2018 (n°2017) | Recommandation |  | Appréciation › RBDE pour 2018 du degré de mise en |  | Appréciation › RBDE pour 2019 du degré de mise en |
 | --- | --- | --- | --- | --- | --- |
@@ -3954,10 +3683,9 @@ Annexe n° 12 : suivi des recommandations des RBDE pour 2017 et 2018
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 <!-- tableau id=p197-t176 pages=197-198 -->
-ANNEXES 197
+- **Titre** : ANNEXES 197
 
 | Numéro 2018 (n°2017) | Recommandation |  | Appréciation › RBDE pour 2018 du degré de mise en |  | Appréciation › RBDE pour 2019 du degré de mise en |
 | --- | --- | --- | --- | --- | --- |
@@ -3984,17 +3712,13 @@ ANNEXES 197
 
 <!-- p. 198 -->
 <!-- entete-page: 198 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 <!-- p. 199 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ANNEXES 199
 
-#### Annexe n° 13 : suivi des recommandations formulées au sein du référé
-
 <!-- tableau id=p199-t220 pages=199 -->
-Annexe n° 13 : suivi des recommandations formulées au sein du référé
+- **Titre** : Annexe n° 13 : suivi des recommandations formulées au sein du référé
 
 | Mission › Agriculture, alimentation, | Recommandation (formulation au sein de la NEB 2017) › Inscrire en lois de finances initiales les | 1ère publi-cation | N° reco réfé-ré | Degré de mise en œuvre dans la NEB sur 2019 › Totalement mise en | Devenir de la recomman-dation |
 | --- | --- | --- | --- | --- | --- |
@@ -4015,7 +3739,6 @@ Annexe n° 13 : suivi des recommandations formulées au sein du référé
 
 <!-- p. 200 -->
 <!-- entete-page: 200 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 <!-- tableau id=p200-t160 pages=200 -->
 | Mission › Travail et | Recommandation (formulation au sein de la NEB 2017) › Prendre en compte pour le vote de la loi de finances initiale les prévisions les plus récentes de dépenses en matière d’allocations | 1ère publi-cation | N° reco réfé-ré | Degré de mise en œuvre dans la NEB sur 2019 › Refus de | Devenir de la recomman-dation |
@@ -4034,10 +3757,9 @@ Annexe n° 13 : suivi des recommandations formulées au sein du référé
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 <!-- tableau id=p201-t160 pages=201-202 -->
-ANNEXES 201
+- **Titre** : ANNEXES 201
 
 | Mission › Sport, jeunesse | Recommandation (formulation au sein de la NEB 2017) › Mettre fin au recours au CNDS par la voie du fonds de concours ou à défaut le réduire à | 1ère publi-cation | N° reco réfé-ré | Degré de mise en œuvre dans la NEB sur 2019 › Totalement mise en | Devenir de la recomman-dation |
 | --- | --- | --- | --- | --- | --- |
@@ -4065,13 +3787,11 @@ ANNEXES 201
 
 <!-- p. 202 -->
 <!-- entete-page: 202 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 <!-- p. 203 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 <!-- tableau id=p203-t160 pages=203 -->
-ANNEXES 203
+- **Titre** : ANNEXES 203
 
 | Mission › Recherche et | Recommandation (formulation au sein de la NEB 2017) › Assurer la traçabilité de l’utilisation des | 1ère publi-cation | N° reco réfé-ré | Degré de mise en œuvre dans la NEB sur 2019 › Mise en | Devenir de la recomman-dation |
 | --- | --- | --- | --- | --- | --- |
@@ -4091,7 +3811,6 @@ ANNEXES 203
 
 <!-- p. 204 -->
 <!-- entete-page: 204 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 <!-- tableau id=p204-t160 pages=204 -->
 | Mission | Recommandation (formulation au sein de la NEB 2017) › Doter le secrétaire général d’outils de pilotage des effectifs et de la masse salariale | 1ère publi-cation | N° reco réfé-ré | Degré de mise en œuvre dans la NEB sur 2019 › Mise en | Devenir de la recomman-dation |
@@ -4111,10 +3830,9 @@ ANNEXES 203
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 <!-- tableau id=p205-t160 pages=205 -->
-ANNEXES 205
+- **Titre** : ANNEXES 205
 
 | Mission › Égalité des | Recommandation (formulation au sein de la NEB 2017) › Évaluer régulièrement les dépenses fiscales attachées à la mission et supprimer celles | 1ère publi-cation | N° reco réfé-ré | Degré de mise en œuvre dans la NEB sur 2019 › Mise en | Devenir de la recomman-dation |
 | --- | --- | --- | --- | --- | --- |
@@ -4129,14 +3847,12 @@ ANNEXES 205
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 # Réponse du ministre de l’action
 
 # et des comptes publics
 
 <!-- p. 209 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 ###### RÉPONSE DU MINISTRE DE L’ACTION ET DES COMPTES PUBLICS
 
@@ -4152,7 +3868,6 @@ Au final, la dépense de l’État a été inférieure de 1,0 Md€ au plafond f
 
 <!-- p. 210 -->
 <!-- entete-page: 210 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 2019, si les dépenses pilotables ont été supérieures au plafond fixé par la loi de programmation des finances publiques (LPFP) de janvier 2018 pour l’annuité 2019, compte tenu des décisions prises pour répondre à la crise sociale, la progression de dépenses totales de l’État (Odete), qui porte sur un champ plus large, a elle été inférieure au plafond prévu en LPFP. J’attire en outre l’attention de la Cour sur la mise en œuvre de réformes importantes et génératrices d’économies structurelles en 2019, comme celle de l’audiovisuel public ou de la baisse du nombre de contrats aidés.
 
@@ -4161,7 +3876,6 @@ Au sujet du déficit de l’État, qui s’élève à -92,7 Md€, je constate c
 Je partage avec la Cour des comptes la nécessité de rendre les dépenses de l’État plus lisibles et moins complexes dans l’optique de renforcer le contrôle du Parlement et l’appropriation de la dynamique des finances publiques par les citoyens. En ce sens, je partage également les constats de la Cour à propos des comptes spéciaux et des fonds sans personnalité juridique et soutiens leur réintégration au sein du budget de l’État de façon à garantir le respect des principes d’universalité et d’unité du budget de l’État.  Ainsi, en PLF 2021, le CAS « Transition énergétique » sera supprimé et les crédits correspondants réintégrés au sein du budget général. Concernant les taxes affectées qui dérogent également au principe d’universalité budgétaire, mes services œuvrent pour leur limitation et leur rebudgétisation.
 
 <!-- p. 211 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2019 – avril 2020 -->
 
 RÉPONSE DU MINISTRE DE L’ACTION ET DES COMPTES PUBLIC 211
 

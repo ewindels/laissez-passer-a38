@@ -31,7 +31,6 @@ errata: []
 # 2025
 
 <!-- p. 2 -->
-<!-- pied-page: 2 -->
 
 # Table des matières
 
@@ -64,12 +63,10 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 # INTRODUCTION
 
 <!-- p. 4 -->
-<!-- pied-page: 4 -->
 
 #### L’investissement public
 
@@ -100,7 +97,6 @@ et le suivi de la politique d’investissement de l’Etat.
 [^2]: 2 Insee, 2023, Comptes des administrations publiques
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 Depuis 2013, la loi3 contraint les porteurs de projets susceptibles de bénéficier d’un financement de l’Etat (ou d’une de ses structures) supérieurs à 20 millions d’euros à réaliser une évaluation socio-économique du projet (hors investissements militaires). Cette évaluation est destinée à objectiver les coûts et bénéfices pour la collectivité et à éclairer la décision d’investissement. Au même titre, le décret prévoit la réalisation d’une contre-expertise indépendante pour les projets dépassant 100 millions d’euros. Ces seuils ont été établis par le décret n°2013-1211 du 23 décembre 2013. Cette contre-expertise est pilotée par le SGPI, dont le Secrétaire
 
@@ -129,14 +125,12 @@ Cette annexe comprend trois parties :
 [^3]: 3 L’article 17 de la loi n°2012-1558 du 31 décembre 2012 de la programmation des finances publiques pour les années 2012 à 2017 dispose : « Les projets d’investissements civils financés par l’Etat, ses établissements publics, les établissements publics de santé ou les structures de coopération sanitaire font l’objet d’une évaluation socioéconomique préalable. Lorsque le montant total du projet et la part de financement apportée par ces personnes excédent des seuils fixés par décret, cette évaluation est soumise à une contre-expertise indépendante préalable. Le Gouvernement transmet au Parlement les évaluations et les contre-expertises mentionnées au premier alinéa. Les conditions d’application du présent article sont prévues par décret. ».
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 # PREMIÈRE PARTIE :
 
 # Les investissements financés par l’État, ses établissements publics, ses établissements de santé, et les structures de coopération sanitaire.
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 #### 1. Volumétrie de l’investissement public en France
 
@@ -169,7 +163,6 @@ Les comptes nationaux mesurent la « formation brute de capital fixe » (FBCF) d
 en valeur absolue, elle est le pays avec les dépenses les plus élevées de l’UE ; en proportion du PIB, elle se positionne avec 4,3% du PIB alloué aux investissements publics, soit un niveau supérieur à a moyenne de l’UE qui s’élève à 3,5%.
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 ## Figure 2 - Part des investissements publics dans le PIB national en 2023 Eurostat - % du PIB national
 
@@ -252,7 +245,6 @@ La part de l’investissement public dans le PIB national en France a varié par
 (Figure 3). La crise financière de 2008-2009 a engendré une augmentation ponctuelle de la part de l’investissement dans le PIB, plutôt du fait de la contraction du PIB en valeur. L’investissement a alors baissé tendanciellement jusqu’en 2017. Cette diminution de l’investissement public a concerné l’ensemble de la zone euro : la baisse de la France a cependant été moins forte que la moyenne, et elle n’a pas subi la baisse drastique observée en Espagne ou en Italie (Figure 5). Depuis 2019, l’investissement public a connu une forte augmentation en Europe et en France, tendance qui a été accélérée par les mesures de relances en réponse à la crise du covid-19, puis les programmes de soutien européen. Ainsi, dans la zone euro en 2023, la moyenne de l’investissement public en % du PIB a largement dépassé ses niveaux d’avant la crise de 2008-2009.
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 ## Figure 4 - Répartition de la dépense publique par nature entre 1978 et 2023 INSEE - en points de PIB national
 
@@ -299,7 +291,6 @@ Investissement Intérêts Autres
 Allemagne Espagne Pays-Bas UE 27 France Italie
 
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
 
 #### 2. Un portage important par les administrations publiques locales de l’investissement public
 
@@ -348,7 +339,6 @@ Administration publique centrale Administration publique locale Administration p
 [^4]: 4 Turban, S. (s. d.). Autonomie des collectivités territoriales : une comparaison européenne. France Stratégie. https://www.strategie.gouv.fr/publications/autonomie-collectivites-territoriales-une-comparaison-europeenne
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 ## Figure 8 - Répartition des investissements publics par administration entre 1978 et 2023 INSEE
 
@@ -387,7 +377,6 @@ La loi de programmation des finances publiques du 31 décembre 2012 et le décre
 Le décret n°2013-1211 prévoit par ailleurs, dans un souci d’amélioration continue, que l’ensemble des procédures établies par le décret fassent l’objet d’évaluations périodiques. Ainsi, suite à une saisine de la
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
 
 Première ministre en 2023, l’inspection générale des finances (IGF) a réalisé une évaluation des procédures de l’inventaire des projets d’investissements publics à l’étude ainsi que de l’obligation de contre-expertise des évaluations socio-économiques des projets d’investissement dont le financement public dépasse le seuil de 100 M €.
 
@@ -420,7 +409,6 @@ de les suivre jusqu’à la phase de mise en service. L’amélioration de la qu
 [^6]: 6 New Evidence on the Quality of Public Investment Management in the EU. op cit.
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 Le prolongement des travaux méthodologiques socio-économiques animés par le SGPI et France Stratégie a également été recommandé par la mission. Un nouveau Conseil scientifique a ainsi été créé pour mener à bien ces travaux.
 
@@ -443,14 +431,12 @@ Les administrations publiques locales, qui réalisent plus de la moitié des inv
 [^9]: 9 Évaluation des procédures d’évaluation socio-économique des projets d’investissement publics. op cit.
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 # DEUXIÈME PARTIE :
 
 # Inventaire des grands projets d’investissement de l’État
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 #### 1. Les grands projets d’investissement à l’étude recensés dans l’inventaire 2024
 
@@ -543,7 +529,6 @@ Nombre de projets encore à l'étude
 Cumul nombre de projets ayant été répertoriés dans l'inventaire (échelle de droite)
 
 <!-- p. 16 -->
-<!-- pied-page: 16 -->
 
 ### L’inventaire 2024 contient 557 projets à l’étude pour un montant total de près de 145 Md€, à comparer avec l’inventaire 2023 qui comptait 554 projets à l’étude pour un montant total de 183 Md€. Le montant moyen des projets recensés s’élève à 264 M€, en baisse par rapport à 2023 dont la moyenne se situait à 336 M €. La diminution du montant total des projets à l’inventaire ainsi que sa moyenne peuvent s’expliquer par la sortie d’un nombre important de très grands projets de plusieurs dizaines de milliards d’euros. Cette baisse s’explique en outre par une dynamique de renouvellement importante, avec des projets ayant des montants
 
@@ -588,7 +573,6 @@ telle qu’elle est comptabilisée par l’INSEE.
 [^11]: 11 Idem.
 
 <!-- p. 17 -->
-<!-- pied-page: 17 -->
 
 -fédérer les acteurs de la santé dans les territoires au service des usagers.
 
@@ -619,7 +603,6 @@ Le Plan France 2030 vise à transformer l’économie française grâce à l’i
 Le plan se structure autour de 10 objectifs au service de trois enjeux sociétaux : Mieux produire – Faire émerger des réacteurs nucléaires de petite taille (SMR) ; Devenir le leader de l’hydrogène vert ; décarboner notre économie en réduisant les émissions de GES de 35% ; Produire près de 2 millions de véhicules électriques et hybrides d’ici 2030 ; Produire le 1er avion bas carbone. Mieux vivre – Investir dans une alimentation saine, durable et traçable ; Produire 20 bio-médicaments contre les cancers, les maladies chroniques et créer les dispositifs médicaux de demain ; Placer la France en tête de la production de contenus culturels et créatifs. Mieux comprendre – Investir dans la nouvelle aventure spatiale avec notamment la production de mini-lanceurs réutilisables et de micro et mini satellites ; Investir dans le champ des fonds marins pour une meilleure compréhension du vivant.
 
 <!-- p. 18 -->
-<!-- pied-page: 18 -->
 
 Ces objectifs sont accompagnés de 6 leviers stratégiques visant à assurer notre souveraineté des chaines d’approvisionnement et des chaines de production, à permettre le développement de nos territoires et villes de demain, de nos filières de formation, d’enseignement supérieur et de recherche.
 
@@ -640,16 +623,13 @@ L’immobilier de l’État est confronté à de multiples défis : la réductio
 L’inventaire 2024 reflète ces tendances, avec des projets phares, tels que le chantier du centre administratif des Hauts-de-Seine. Ce projet, dont le financement engage l’État pour plus de 100 M €, est représentatif des priorités nationales à travers son double objectif de densification du site et d’amélioration de sa sobriété énergétique.
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
 
 ## Tableau 1. – Nombre de projets immobiliers et leurs secteurs d’usages parmi les projets
 
 ## d’investissement supérieurs à 100M €
 
-### Inventaire 2024 du SGPI
-
 <!-- tableau id=p019-t167 pages=19 -->
-Inventaire 2024 du SGPI
+- **Titre** : Inventaire 2024 du SGPI
 
 |  |  |
 | --- | --- |
@@ -681,7 +661,6 @@ En 2017, le programme immobilier pénitencier « 15 000 places de prisons » a �
 Ce programme se déploie sur 10 ans, sur l’ensemble du territoire national, avec un financement de l’État de 4,5 Md €, avec pour objectif 15 000 places nettes créées d’ici 2027.
 
 <!-- p. 20 -->
-<!-- pied-page: 20 -->
 
 L’inventaire 2024 recense 16 projets relevant du plan 15 000 places, qui représentent 3 Md€, avec 2 nouveaux projets. Ces projets représentent tous des financements publics supérieurs à 100 M €.
 
@@ -693,10 +672,8 @@ Les Ministère du Travail, de la Santé et de la Transition Ecologique concentre
 
 ## Tableau 2 – Nombre de projets d’investissement à l’étude par ministère pilote entre 2013 et 2024
 
-### Inventaire 2024 du SGPI
-
 <!-- tableau id=p020-t300 pages=20 -->
-Inventaire 2024 du SGPI
+- **Titre** : Inventaire 2024 du SGPI
 
 | Ministère pilote | Nombre de fiches de l’inventaire › 2019 | Nombre de fiches de l’inventaire › 2020 | Nombre de fiches de l’inventaire › 2021 | Nombre de fiches de l’inventaire › 2022 | Nombre de fiches de l’inventaire › 2023 | Nombre de fiches de l’inventaire › 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -718,7 +695,6 @@ Inventaire 2024 du SGPI
 Total 536 454 456 589 544 557
 
 <!-- p. 21 -->
-<!-- pied-page: 21 -->
 
 ### 1.3.2 Des projets diversement répartis sur le territoire
 
@@ -729,7 +705,6 @@ La cartographie des projets permet d’observer un poids important de régions c
 ### Inventaire 2024 du SGPI – nombre de projets
 
 <!-- p. 22 -->
-<!-- pied-page: 22 -->
 
 ## Figure 11 b. – Répartition des montants totaux des projets d’investissement à l’étude de l’inventaire
 
@@ -744,14 +719,11 @@ La cartographie des projets permet d’observer un poids important de régions c
 L’inventaire recense 202 projets d’investissement public à l’étude ou en cours dont le financement de l’État est supérieur à 100 M €. Ces grands projets d’investissement représentent un montant total de 137 Md€, avec un montant moyen de 655 M €. La participation de l’État dans ces projets est de 95 Md€, soit 69% de leur montant total, avec une participation moyenne de 378 M€ de l’État. On trouve 39 projets d’investissement en cours de réalisation, mais qui n’ont pas encore été mis en service.
 
 <!-- p. 23 -->
-<!-- pied-page: 23 -->
 
 ## Tableau 3. – Secteur d’usage des projets d’investissement supérieurs à 100M €
 
-### Inventaire 2024 du SGPI
-
 <!-- tableau id=p023-t114 pages=23 -->
-Inventaire 2024 du SGPI
+- **Titre** : Inventaire 2024 du SGPI
 
 | Secteurs d'usage des projets | Nombre de projets |
 | --- | --- |
@@ -785,7 +757,6 @@ L’analyse des calendriers prévisionnels montre que 44% des grands projets d�
 ### s’inscrivent dans le moyen à long-terme, avec 5 à 10 ans entre l’étude / le début de réalisation et la mise en service d’un projet d’investissement.
 
 <!-- p. 24 -->
-<!-- pied-page: 24 -->
 
 ## Figure 12. – Prévision de mise en service des projets d'investissement supérieur à 100M € Inventaire 2024 du SGPI
 
@@ -810,7 +781,6 @@ L’inventaire permet de recenser les évaluations socio-économiques préalable
 Un des objectifs de l’inventaire dans les années à venir sera de disposer pour chacun des projets d’investissement à l’étude ou en cours de réalisation de leur évaluation socio-économique correspondante lorsqu’elles sont disponibles. Ces documents permettront de disposer d’éléments d’analyse socio- économiques plus importants, et d’en intégrer une partie dans le suivi de l’inventaire, notamment sur les risques encourus ou encore le mode de financement envisagé.
 
 <!-- p. 25 -->
-<!-- pied-page: 25 -->
 
 ### Les risques potentiels des grands projets d’investissement
 
@@ -837,14 +807,12 @@ On peut déjà remarquer que les structures de financement tendent à se diversi
 domaines de l’immobilier de l’enseignement supérieur et de la recherche et des transports. Les collectivités territoriales, notamment les régions, sont les principaux co-financeurs.
 
 <!-- p. 26 -->
-<!-- pied-page: 26 -->
 
 # TROISIÈME PARTIE :
 
 # Les contre-expertises des évaluations socio-économiques des grands projets d’investissements
 
 <!-- p. 27 -->
-<!-- pied-page: 27 -->
 
 #### 1. Volumétrie des grands projets d’investissement ayant fait l’objet d’une contre-expertise
 
@@ -894,10 +862,8 @@ le nombre de projets faisant l’objet de la procédure de contre-expertise est 
 
 ## Tableau 4 – Domaines des contre-expertises entre 2013 et 2024
 
-### Registre du SGPI des contre-expertises
-
 <!-- tableau id=p027-t562 pages=27 -->
-Registre du SGPI des contre-expertises
+- **Titre** : Registre du SGPI des contre-expertises
 
 | Domaines des contre-expertises | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | Total par domaine |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -916,7 +882,6 @@ Registre du SGPI des contre-expertises
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- pied-page: 28 -->
 
 Les projets d’investissement public soumis à la contre-expertise indépendante se caractérisent par une
 
@@ -953,7 +918,6 @@ Le soutien direct par l’Etat à des agents économiques privés soulève des d
 Le SGPI a élaboré un premier guide d’évaluation socio-économique à l’intention de ses opérateurs dans le cadre du Plan France 2030.
 
 <!-- p. 29 -->
-<!-- pied-page: 29 -->
 
 ## Tableau 5 – Les contre-expertises réalisées et en cours en 2024
 
@@ -974,12 +938,10 @@ Le SGPI a élaboré un premier guide d’évaluation socio-économique à l’in
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- pied-page: 30 -->
 
 # CONCLUSION
 
 <!-- p. 31 -->
-<!-- pied-page: 31 -->
 
 La pratique de l’évaluation des grands projets d’investissements, notamment au sein du SGPI, s’est considérablement enrichie ces dernières années. Les différents instruments – évaluation socio-économique préalable, inventaire, contre-expertise indépendante – sont de plus en plus systématisés et deviennent des outils de pilotage incontournables de la politique d’investissement de l’Etat et de ses établissements. Les différents seuils d’application des différents outils permettent d’adapter les procédures à chaque nature et ampleur de projet dans le but de garantir la pertinence de la décision publique, sans alourdir anormalement la conduite des opérations.
 
@@ -992,14 +954,11 @@ Enfin la refonte du processus d’inventaire devrait se poursuivre en 2025. En s
 [^12]: 12 Commission européenne, Public Investment Management in the EU : Key Features & Practices, décembre 2021
 
 <!-- p. 32 -->
-<!-- pied-page: 32 -->
 
 Liste des figures et des tableaux
 
-### Liste des Figures
-
 <!-- tableau id=p032-t112 pages=32 -->
-Liste des Figures
+- **Titre** : Liste des Figures
 
 |  |  |
 | --- | --- |
@@ -1019,10 +978,8 @@ Liste des Figures
 | › Figure 13 - Contre-expertises en volume et en valeur (en cumulé 2013-2024) | p. 27 |
 <!-- /tableau -->
 
-### Liste des Tableaux
-
 <!-- tableau id=p032-t509 pages=32 -->
-Liste des Tableaux
+- **Titre** : Liste des Tableaux
 
 |  |  |
 | --- | --- |

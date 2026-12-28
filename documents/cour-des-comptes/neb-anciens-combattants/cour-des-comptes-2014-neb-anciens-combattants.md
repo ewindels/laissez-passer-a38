@@ -37,10 +37,8 @@ errata: []
 
 ### Programme 167 – Liens entre la nation et son armée
 
-### Programme 169 – Reconnaissance et réparation en faveur du monde combattant
-
 <!-- tableau id=p002-t416 pages=2 -->
-Programme 169 – Reconnaissance et réparation en faveur du monde combattant
+- **Titre** : Programme 169 – Reconnaissance et réparation en faveur du monde combattant
 
 |  | LFI | Crédits ouverts | Exécution |
 | --- | --- | --- | --- |
@@ -569,10 +567,8 @@ Les CP consommés en titre 6 en fin d’exercice sont de 2 660,3 M€ soit 97,3 
 
 ###### Les PMIVG
 
-##### Tableau n°1 : Exécution des PMIVG (M€)
-
 <!-- tableau id=p025-t211 pages=25 -->
-Tableau n°1 :  Exécution des PMIVG (M€)
+- **Titre** : Tableau n°1 :  Exécution des PMIVG (M€)
 
 |  | 2013 › Montant | 2013 › Effectif | 2014 › Montant | 2014 › Effectif |
 | --- | --- | --- | --- | --- |
@@ -580,9 +576,9 @@ Tableau n°1 :  Exécution des PMIVG (M€)
 | DPG | 1 494 |  | 1 386 |  |
 | Exécuté | 1 475,13 | 266 293 | 1 374,5 | 254 668 |
 | Différence exécuté/LFI | -15,57 | 970 | -38,2 | 2 075 |
-<!-- /tableau -->
 
-Source : DAF
+- **Source** : DAF
+<!-- /tableau -->
 
 Le résultat de la gestion montre une sous-consommation de 38,2 M€ (15,57 M€ pour 2013) alors même que le nombre de pensionnaires augmente de 2 075.
 
@@ -603,10 +599,8 @@ A ce sujet, la direction du budget signale que la nouvelle méthode a été mise
 
 ###### La retraite du combattant
 
-###### Tableau n°2 : Comparaison de l’exécution de la retraite du combattant 2013-2014 (M€)
-
 <!-- tableau id=p026-t330 pages=26 -->
-Tableau n°2 :  Comparaison de l’exécution de la retraite du combattant 2013-2014 (M€)
+- **Titre** : Tableau n°2 :  Comparaison de l’exécution de la retraite du combattant 2013-2014 (M€)
 
 |  | 2013 › Montant | 2013 › Effectif | 2014 › Montant | 2014 › Effectif |
 | --- | --- | --- | --- | --- |
@@ -614,14 +608,12 @@ Tableau n°2 :  Comparaison de l’exécution de la retraite du combattant 2013-
 | DPG | 831,97 |  | 820 |  |
 | Exécuté | 823,5 | 1 200 185 | 824,9 | 1 157 785 |
 | Différence exécuté/LFI | 2,2 | -703 | 17 | 11 291 |
+
+- **Source** : DAF
 <!-- /tableau -->
 
-Source : DAF
-
-###### Tableau n°3 : Utilisation de l’avoir au CAS « pensions »
-
 <!-- tableau id=p026-t499 pages=26 -->
-Tableau n°3 :  Utilisation de l’avoir au CAS « pensions »
+- **Titre** : Tableau n°3 :  Utilisation de l’avoir au CAS « pensions »
 
 | M€ | Dépenses totales = exécution CAS | Dépenses P169 = total du versement au CAS | Utilisation de l’avoir au CAS « Pensions » |
 | --- | --- | --- | --- |
@@ -629,9 +621,9 @@ Tableau n°3 :  Utilisation de l’avoir au CAS « pensions »
 | PBI (DPG) | 820 | 820 | Sans objet |
 | Réalisé | 813,2 | 824,9 | 11,7 |
 | Réalisé-PBI | -6,8 | 4,9 | 11,7 |
-<!-- /tableau -->
 
-Source : DAF
+- **Source** : DAF
+<!-- /tableau -->
 
 La dotation LFI 2014 s’élève à 807,9 M€. L’exécution a été de 824,9 M€ et le reliquat de dépense du CAS « pensions » a été couvert par 7 Hors utilisation de l’avoir du CAS « pensions » estimé à 17,2 M€ au titre de la retraite du combattant.
 
@@ -679,19 +671,17 @@ Non significatif.
 
 ##### 1 - L’ONAC-VG
 
-###### Tableau n°4 : Effectifs et masse salariale de l’ONAC-VG (ETPE/k€)
-
 <!-- tableau id=p028-t427 pages=28 -->
-Tableau n°4 :  Effectifs et masse salariale de l’ONAC-VG (ETPE/k€)
+- **Titre** : Tableau n°4 :  Effectifs et masse salariale de l’ONAC-VG (ETPE/k€)
 
 |  | LFI 2012 | Exécution 2012 | LFI 2013 | Exécution 2013 | LFI 2014 | Exécution 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Emplois sous plafond | 967 | 921 | 917 | 846 | 892 | 853,5 |
 | Emploi hors plafond | 801 | 774 | 778 | 706 | 778 | 756 |
 | Crédits de fonctionnement | 57 473 | 57 639 | 57 473 | 56 871 | 57 473 | 56 432 |
-<!-- /tableau -->
 
-Source : DAF
+- **Source** : DAF
+<!-- /tableau -->
 
 Conformément aux prévisions, le plafond d’emplois de l’ONAC-VG a été réduit de 25 ETPT en LFI 2014.
 
@@ -699,10 +689,8 @@ Les SCPS sont restées stables en 2012 et 2013. La PBT 2013-2015 prévoyait qu�
 
 ##### 2 - L’INI
 
-##### Tableau n°5 : Effectifs et masse salariale de l’INI (ETPE/k€)
-
 <!-- tableau id=p028-t645 pages=28-29 -->
-Tableau n°5 :  Effectifs et masse salariale de l’INI (ETPE/k€)
+- **Titre** : Tableau n°5 :  Effectifs et masse salariale de l’INI (ETPE/k€)
 
 |  | LFI 2012 | Exécution 2012 | LFI 2013 | Exécution 2013 | LFI 2014 | Exécutio n 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -870,10 +858,8 @@ La LFI 2014 est conforme aux plafonds arrêtés dans le budget triennal 2013-201
 
 La budgétisation 2014 est conforme au plafond de l’annuité 2014 de la programmation budgétaire triennale (PBT) 2013-2015.
 
-###### Tableau n°6 : Comparaison de la budgétisation et l’annuité de la PBT (CP, M€)
-
 <!-- tableau id=p035-t316 pages=35 -->
-Tableau n°6 :  Comparaison de la budgétisation et l’annuité de la PBT (CP, M€)
+- **Titre** : Tableau n°6 :  Comparaison de la budgétisation et l’annuité de la PBT (CP, M€)
 
 | P | PLF 2014 (structure 2013) | Transfert | PLF 2014 (structure 2014) | Autres10 | Amendement en PLF 2014 | Réserve parlementaire | LFI 2014 | Annuité 2014 de la PBT 2013-2015 | Ecart |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -881,9 +867,9 @@ Tableau n°6 :  Comparaison de la budgétisation et l’annuité de la PBT (CP, 
 | 167 | 117,14 | - | 117,14 | -0,04 | - | 0,33 | 117,43 | 116,99 | 0,44 |
 | 169 | 2 742,54 | 17,80 | 2 760,34 | - | -13,59 | 0,52 | 2 747,27 | 2 769,63 | -22,36 |
 | Total | 2 859,68 | 17,80 | 2 877,48 | -0,04 | -13,59 | 0,85 | 2 864,70 | 2 886,62 | -21,92 |
-<!-- /tableau -->
 
-Source : DAF
+- **Source** : DAF
+<!-- /tableau -->
 
 La PBT 2013-2015 a fixé le montant des CP à 2 887 M€ pour les programmes 167 et 169 en structure courante 2014. La dotation prévue en LFI 2014 était de 2 865 M€ soit une différence de -22 M€.
 
@@ -899,7 +885,7 @@ Deux LFR du 8 août 2014 et du 29 décembre 2014 et le décret d’avance du 2 d
 ###### Tableau n°7 : Modification de la ressource des programmes 167 et
 
 <!-- tableau id=p036-t222 pages=36 -->
-169
+- **Titre** : 169
 
 |  | LFI 2014 › AE | LFI 2014 › CP | LFR du 08/08/2014 › AE | LFR du 08/08/2014 › CP | LFR du 29/12/2014 › AE | LFR du 29/12/2014 › CP | DA du 02/12/2014 › AE | DA du 02/12/2014 › CP | Total des modifications › AE | Total des modifications › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -909,9 +895,9 @@ Deux LFR du 8 août 2014 et du 29 décembre 2014 et le décret d’avance du 2 d
 | + |  |  | 20,22 | 20,22 |  |  | 8,38 | 8,60 | 28,60 | 28,82 |
 | Total | 2 860,70 | 2 860,70 | - | - | 0 | 0 | - | - | - | - |
 | + |  |  | 20,21 | 20,21 |  |  | 8,90 | 9,26 | 29,11 | 29,47 |
-<!-- /tableau -->
 
-Source : DAF
+- **Source** : DAF
+<!-- /tableau -->
 
 Aucune réduction faisant suite à des annulations en gestion n’a remis en cause le respect des plafonds en AE et en CP prévu par le PBT.
 

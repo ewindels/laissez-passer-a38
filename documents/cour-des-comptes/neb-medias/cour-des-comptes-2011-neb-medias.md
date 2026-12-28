@@ -133,7 +133,7 @@ Au sein du budget général, la mission Médias, livre et industries culturelles
 L’exécution des crédits de la mission fait apparaître une sous-exécution globale de 90,37 M€ en AE qui masque une disparité importante entre la sous-exécution significative des crédits alloués au GIP France Télé Numérique du programme 313, et une augmentation importante des crédits dépensés au sein du programme 115-Audiovisuel extérieur de la France.
 
 <!-- tableau id=p009-t577 pages=9 -->
-Autorisations d’engagement (AE) en M€
+- **Titre** : Autorisations d’engagement (AE) en M€
 
 | Programmes | + | Aperçu général de l'exécution 2011 - › LFI | Aperçu général de l'exécution 2011 - › Crédits ouverts (a) | Aperçu général de l'exécution 2011 - › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |
@@ -155,7 +155,7 @@ Autorisations d’engagement (AE) en M€
 (a) LFI + solde des mouvements de toutes natures + fonds de concours et attributions de produits (b) Dépenses totales, y compris fonds de concours, nettes des remboursements et
 
 <!-- tableau id=p010-t274 pages=10 -->
-Crédits de paiement (CP) en M€
+- **Titre** : Crédits de paiement (CP) en M€
 
 | Programmes | + | Aperçu général de l'exécution 2011 › LFI | Aperçu général de l'exécution 2011 › Crédits ouverts (a) | Aperçu général de l'exécution 2011 › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- |
@@ -303,10 +303,8 @@ L’exécution des crédits du programme 334 a en effet été marquée par la d�
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
-##### Crédits Cinémathèque et solde de fin de gestion
-
 <!-- tableau id=p018-t234 pages=18 -->
-Crédits Cinémathèque et solde de fin de gestion
+- **Titre** : Crédits Cinémathèque et solde de fin de gestion
 
 | En euros | AE | CP |
 | --- | --- | --- |
@@ -427,9 +425,9 @@ D’une façon générale, il apparaît que la mécanique des contrats d’objec
 | Programme 313 (+ ex programme 312) | Contribution à l'audiovisuel et à la diversité radiophonique | 523 959 999 | - 92 446 733 | 408 239 | 401 096 065 | -23% | -18,5% |
 | Programme 115 | Action audiovisuelle extérieure | 206 504 467 | 44 982 293 |  | 251 486 760 | 22% | 18,1% |
 | Mission |  | 1 454 210 069 | - 60 414 531 | 3 120 620 | 1 350 386 659 | -7% | -3,9% |
-<!-- /tableau -->
 
-Source: India Lolf et PAP
+- **Source** : India Lolf et PAP
+<!-- /tableau -->
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
@@ -618,7 +616,7 @@ La réforme devrait également conduire à renforcer l’évaluation de l’effi
 -Programme 313 – Contribution à l’audiovisuel et à la diversité radiophonique L’évolution des crédits alloués à France Télévisions sur le budget
 
 <!-- tableau id=p033-t661 pages=33 -->
-Evolution de la dotation du programme 313
+- **Titre** : Evolution de la dotation du programme 313
 
 | En M€ | 2007 | 2008 | 2009 | 2010 | 2011 | Variation 2007-2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -635,7 +633,7 @@ général ne peut s’analyser indépendamment des crédits du programme 841 de 
 Les crédits alloués au soutien aux radios locales augmentent légèrement tandis que l’augmentation des ressources propres des ces structures demeure une priorité : le résultat de l’indicateur « Part moyenne des ressources propres des radios locales associatives au sein de leur chiffre d'affaires (%) » pour 2011 n’était pas connu au terme de la phase d’instruction.
 
 <!-- tableau id=p034-t337 pages=34 -->
-Evolution de la dotation globale de France Télévisions
+- **Titre** : Evolution de la dotation globale de France Télévisions
 
 | En M€ | 2007 | 2008 | 2009 | 2010 | 2011 | Variation 2007-2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -659,10 +657,8 @@ En 2011, les dépenses d’intervention du programme 334 se sont élevées à 69
 
 Les dépenses d’intervention du programme 115 ont fortement crû entre 2007 et 2011 alors qu’il n’existe pas aujourd’hui de document formalisant les perspectives budgétaires d’AEF.
 
-##### Evolution des crédits de titre 6 du programme 115
-
 <!-- tableau id=p035-t234 pages=35 -->
-Evolution des crédits de titre 6 du programme 115
+- **Titre** : Evolution des crédits de titre 6 du programme 115
 
 | En M€ | 2007 | 2008 | 2009 | 2010 | 2011 | Variation 2007-2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -691,10 +687,8 @@ Au total, les crédits réservés aux opérateurs de l’Etat s’élevaient à 
 
 ##### Evolution 2010/2011 des subventions pour charge de service
 
-##### public des principaux opérateurs
-
 <!-- tableau id=p036-t203 pages=36 -->
-public des principaux opérateurs
+- **Titre** : public des principaux opérateurs
 
 | (en M€) | Subventions pour charge de service public › AE › 2010 ® | Subventions pour charge de service public › AE › 2011 (LFI) | Subventions pour charge de service public › CP › 2010 ® | Subventions pour charge de service public › CP › 2011 (LFI) | Evolution 2011 / 2010 › AE | Evolution 2011 / 2010 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -705,7 +699,7 @@ public des principaux opérateurs
 | Total avec Cinémathèque | 220,5 | 225,8 | 222,5 | 225,8 | 2,4% | 2% |
 | Total hors Cinémathèque | 210,4 | 216,0 | 212,4 | 216,0 | 2,7% | 2% |
 
-Source: PAP 2011 et 2012 ® Réalisé
+- **Source** : PAP 2011 et 2012 ® Réalisé
 <!-- /tableau -->
 
 a) Bibliothèque Nationale de France
@@ -766,9 +760,9 @@ opérateur)
 | Cinémathèque | 214 | 212 | 218 | -1% |
 | CNL | 46 | 47 | 52 | \+2% |
 | Total | 2 756 | 2 713 | 2 769 | -1,6% |
-<!-- /tableau -->
 
-Source: PAP 2011 et 2012
+- **Source** : PAP 2011 et 2012
+<!-- /tableau -->
 
 ## IV - LES RECOMMANDATIONS DE LA COUR
 
@@ -810,7 +804,7 @@ Recommandation n°5 : Introduire des indicateurs susceptibles de refléter l’e
 <!-- p. 40 -->
 
 <!-- tableau id=p040-t211 pages=40 -->
-V  -  ANNEXES Annexe 1 - Programmation et exécution des crédits en 2011 (en €)
+- **Titre** : V  -  ANNEXES Annexe 1 - Programmation et exécution des crédits en 2011 (en €)
 
 | AE en € | LFI | Reports | LFR | Mvts adm. en gestion | Fonds de concours et attributions de produits | Crédits ouverts | Exécution (y compris fonds de concours) | Crédits non consommés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -28,7 +28,6 @@ errata: []
 # RAPPORT SUR LA PROGRAMMATION DES EMPLOIS DE LA PARTICIPATION DES EMPLOYEURS À L'EFFORT DE CONSTRUCTION
 
 <!-- p. 2 -->
-<!-- pied-page: 2 -->
 
 # NOTICE EXPLICATIVE
 
@@ -43,7 +42,6 @@ Il s’inscrit par ailleurs dans le cadre de l’article L. 313-3 du code de la 
 « Le Parlement est informé des prévisions et de la répartition des ressources de la participation des employeurs à l'effort de construction entre chacune des catégories d'emplois ainsi que de l'état d'exécution de la convention mentionnée au présent article par un document de programmation transmis au Parlement lors du dépôt des projets de loi de finances. Ce document est déposé sur le bureau des assemblées parlementaires et distribué au moins cinq jours francs avant l'examen, par l'Assemblée nationale, en première lecture, de l'article d'équilibre du projet de loi de finances de l'année. »
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 # Table des matières
 
@@ -72,7 +70,6 @@ Il s’inscrit par ailleurs dans le cadre de l’article L. 313-3 du code de la 
 
 <!-- p. 5 -->
 <!-- entete-page: PLF 2023 − Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 5 -->
 
 # I. ORGANISATION D’ACTION LOGEMENT
 
@@ -104,7 +101,6 @@ Un bilan global de la réforme du groupe Action Logement a été effectué par l
 
 <!-- p. 6 -->
 <!-- entete-page: PLF 2023 − Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 6 -->
 
 ## 3. Dispositif renforcé de suivi et de contrôle du groupe
 
@@ -130,7 +126,6 @@ L’État et les partenaires sociaux d’Action Logement ont conduit à partir d
 
 <!-- p. 7 -->
 <!-- entete-page: PLF 2023 − Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 7 -->
 
 ## 5. Négociation de la convention quinquennale 2023-2027
 
@@ -144,7 +139,6 @@ Par ailleurs, la négociation de la prochaine convention quinquennale devra teni
 
 <!-- p. 8 -->
 <!-- entete-page: PLF 2023 − Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 8 -->
 
 # II. RESSOURCES ET EMPLOIS D’ACTION LOGEMENT
 
@@ -172,7 +166,6 @@ La réduction significative et durable des frais de fonctionnement du réseau é
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2023 − Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 9 -->
 
 ## 2. Le plan d’investissement volontaire 2019-2022
 
@@ -202,12 +195,9 @@ Le rapport annuel de l’ANCOLS concernant l’évaluation et l’exécution de 
 
 <!-- p. 10 -->
 <!-- entete-page: PLF 2023 − Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 10 -->
-
-### a. Ressources 2018-2022
 
 <!-- tableau id=p010-t134 pages=10 -->
-a. Ressources 2018-2022
+- **Titre** : a. Ressources 2018-2022
 
 | Ressources PEEC (en M€) |  | 2018 | 2019 | 2020 | 2021 | Cumul 2018-2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -221,12 +211,12 @@ a. Ressources 2018-2022
 | › Retours prêts personnes physiques |  | 661 | 610 | 565 | 562 | 2 398 |
 | Compensation État |  | 0 | 0 | 238 | 0 | 238 |
 | Total Ressources PEEC |  | 2 936 | 2 916 | 2 976 | 2 642 | 11 470 |
+
+- **Source** : ANCOLS (RASF 2020) pour les années 2018 à 2020 et Action Logement (comptes sociaux 2021) pour 2021.
 <!-- /tableau -->
 
-Sources : ANCOLS (RASF 2020) pour les années 2018 à 2020 et Action Logement (comptes sociaux 2021) pour 2021.
-
 <!-- tableau id=p010-t523 pages=10 -->
-Il faut ajouter à ces ressources le recours à l’emprunt obligataire à partir de 2019 via un programme d’émission obligataire Euro MediumTerm Note.
+- **Titre** : Il faut ajouter à ces ressources le recours à l’emprunt obligataire à partir de 2019 via un programme d’émission obligataire Euro MediumTerm Note.
 
 | Emprunts (M€) | 2018 | 2019 | 2020 | 2021 | Cumul 2018-2021 |
 | --- | --- | --- | --- | --- | --- |
@@ -234,19 +224,18 @@ Il faut ajouter à ces ressources le recours à l’emprunt obligataire à parti
 <!-- /tableau -->
 
 <!-- tableau id=p010-t667 pages=10 -->
-Soit un total de ressources de près de 14,5 Md€ contre 17,8 Md€ d’emplois sur la même période, ce qui explique la décroissance de la trésorerie d’ALS de 2018 à 2021.
+- **Titre** : Soit un total de ressources de près de 14,5 Md€ contre 17,8 Md€ d’emplois sur la même période, ce qui explique la décroissance de la trésorerie d’ALS de 2018 à 2021.
 
 | Trésorerie au 31/12 (en Md€) | + | 2017 | 2017 | 2018 | 2018 | 2019 | 2019 | 2020 | 2021 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action Logement Services |  | 3,62 |  | 4,04 |  | 5,9 |  | 4,21 | 2,61 |  |
 |  | Dont Fonds PEEC |  | 2,75 |  | 2,84 |  | 4,54 | 3,03 |  | 1,14 |
-<!-- /tableau -->
 
-Source : Action Logement, comptes consolidés 2021 et 2019.
+- **Source** : Action Logement, comptes consolidés 2021 et 2019.
+<!-- /tableau -->
 
 <!-- p. 11 -->
 <!-- entete-page: PLF 2023 − Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 11 -->
 
 La décroissance de la trésorerie ne recouvre pas exactement la différence emplois-ressources du fait d’un décalage temporel dans l’exécution des emplois qui est parfois de plusieurs années entre l’engagement et le décaissement définitif, et des périmètres mouvants de comptabilité. Ainsi, une partie du déficit de ressources 2018-2022 devra être couvert sur des emprunts réalisés pendant la période 2023-2027.
 
@@ -282,7 +271,6 @@ S’agissant des emplois, le total cumulé des emplois engagés sur la période 
 
 <!-- p. 12 -->
 <!-- entete-page: PLF 2023 − Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 12 -->
 
 <!-- tableau id=p012-t097 pages=12 -->
 | Emplois (en M€) |  | Année | Année | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 | Cumul 2018-2021 | Cumul 2018-2021 | Objectif 2018-2022 | Objectif 2018-2022 |  | Exécution cumulée (%) (objectif indicatif : › 80%) |
@@ -304,9 +292,9 @@ S’agissant des emplois, le total cumulé des emplois engagés sur la période 
 | › |  |  | PIV |  |  |  |  |  |  |  |  | 600 |  | 900 |  | 67% |
 |  |  | FNAP - supplément |  |  |  |  |  |  |  |  | 600 |  | 900 |  | 67% |  |
 |  | Total |  |  | 2471 |  | 2459 |  | 2815 |  | 4038 |  | 17 782 |  | 25 555 |  | 70% |
-<!-- /tableau -->
 
-Source : Action Logement (rapport d’activité 2021). Les données agrègent, pour certaines lignes, des montants en prêts et en subventions.
+- **Source** : Action Logement (rapport d’activité 2021). Les données agrègent, pour certaines lignes, des montants en prêts et en subventions.
+<!-- /tableau -->
 
 Seuls les emplois de la Nouvelle convention quinquennale sont annualisés. Les emplois PIV ont été définis et sont suivis de manière pluriannuelle.
 
@@ -314,7 +302,6 @@ Seuls les emplois de la Nouvelle convention quinquennale sont annualisés. Les e
 
 <!-- p. 13 -->
 <!-- entete-page: PLF 2023 − Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 13 -->
 
 # III. CONTRIBUTION DE LA PEEC AU FINANCEMENT DES POLITIQUES NATIONALES
 
@@ -354,7 +341,6 @@ Concernant le NPNRU, la convention État-AL-ANRU du 11 juillet 2018 relative au 
 
 <!-- p. 14 -->
 <!-- entete-page: PLF 2023 − Rapport sur la programmation des emplois de la participation des employeurs à l’effort de construction -->
-<!-- pied-page: 14 -->
 
 -et de droits de réservation de logements locatifs sociaux dans et hors QPV bénéficiant d’une convention pluriannuelle de renouvellement urbain signée avec l’Agence : ces droits de réservation correspondraient à environ 32 700 logements.
 

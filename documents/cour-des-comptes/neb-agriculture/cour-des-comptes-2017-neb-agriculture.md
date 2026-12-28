@@ -199,10 +199,8 @@ Entre 2016 et 2017, les crédits ouverts en LFI progressent donc fortement, pass
 <!-- p. 13 -->
 <!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 13 -->
 
-###### Tableau n° 1 : Tableau de passage de la LFI 2016 à la LFI 2017
-
 <!-- tableau id=p013-t205 pages=13 -->
-Tableau n° 1 : Tableau de passage de la LFI 2016 à la LFI 2017
+- **Titre** : Tableau n° 1 : Tableau de passage de la LFI 2016 à la LFI 2017
 
 | en M€ | LFI 2016 | Mesures de périmètre et de transfert | Tendanciel | Mesures nouvelles | Amendements | LFI 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -213,9 +211,9 @@ Tableau n° 1 : Tableau de passage de la LFI 2016 à la LFI 2017
 | P206 | 200,3 | 0 | 6,6 | 3,4 | -0,1 | 209,4 |
 | P215 | 88,0 | -6,2 | -8,0 | 6,8 | 0,00 | 80,6 |
 | Total mission hors CAS pensions | 2 717,2 | 449,2 | 110,4 | 83,6 | -14,2 | 3 346,3 |
-<!-- /tableau -->
 
-Source : MAA
+- **Source** : MAA
+<!-- /tableau -->
 
 ##### 1.1.2 Une programmation excessivement optimiste et partiellement insincère
 
@@ -236,10 +234,8 @@ Ces évolutions de LFI 2016 à LFI 2017 ne suffisent toutefois pas à apprécier
 
 D’une part, il convient de rappeler que dans le cadre de la NEB 2016, la programmation 2016 avait été critiquée au regard de sa sincérité et de sa soutenabilité : les crédits ouverts avaient diminué de 12 % par rapport à la LFI 2015 et plusieurs dispositifs n’avaient pas fait l’objet d’ouvertures de crédits pour 638 M€ au moins4. Hors titre 2, les crédits ouverts en LFI 2017 restent ainsi inférieurs aux crédits ouverts en LFI 2015, en dépit des exécutions particulièrement tendues des exercices 2015 et 2016.
 
-###### Tableau n° 2 : Crédits ouverts en LFI pour 2015 à 2017
-
 <!-- tableau id=p014-t334 pages=14 -->
-Tableau n° 2 : Crédits ouverts en LFI pour 2015 à 2017
+- **Titre** : Tableau n° 2 : Crédits ouverts en LFI pour 2015 à 2017
 
 | En M€, HT2 | LFI 2015 | LFI 2016 | LFI 2017 |
 | --- | --- | --- | --- |
@@ -269,10 +265,8 @@ L’exécution 2017 s’établit à 4 616,5 M€ d’AE et à 4 636,4 M€ de CP
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
 
-###### Tableau n° 3 : Synthèse de l’exécution de la mission
-
 <!-- tableau id=p016-t193 pages=16 -->
-Tableau n° 3 : Synthèse de l’exécution de la mission
+- **Titre** : Tableau n° 3 : Synthèse de l’exécution de la mission
 
 | Programme 149 Programme 206 Programme 215 Total mission En M€ (T2 inclus) AE CP AE CP AE CP AE CP | Programme 149 Programme 206 Programme 215 Total mission En M€ (T2 inclus) AE CP AE CP AE CP AE CP | Programme 149 Programme 206 Programme 215 Total mission En M€ (T2 inclus) AE CP AE CP AE CP AE CP | Programme 149 Programme 206 Programme 215 Total mission En M€ (T2 inclus) AE CP AE CP AE CP AE CP | Programme 149 Programme 206 Programme 215 Total mission En M€ (T2 inclus) AE CP AE CP AE CP AE CP |
 | --- | --- | --- | --- | --- |
@@ -284,9 +278,9 @@ Tableau n° 3 : Synthèse de l’exécution de la mission
 | › Réserve en fin de gestion ( e ) = (a) + (b) - (c) - (d) Gel initial ( a ) Surgels (b) Dégels en gestion ( c ) Annulation de crédits gelés ( d ) | 0,0 0,0 154,4 151,7 382,5 281,3 536,9 433,0 0,0 0,0 | -1,7 -1,7 12,3 12,1 6,2 6,8 13,8 13,6 6,4 7,0 | -6,8 -6,8 3,6 3,6 -3,7 -2,8 4,8 4,8 2,0 2,8 | -8,5 -8,5 170,4 167,4 385,0 285,3 555,5 451,4 8,4 9,8 |
 | ›› Crédits disponibles | 3 415,7 3 456,6 | 652,1 652,1 | 668,2 661,1 | 4 736,0 4 769,8 |
 | › Crédits consommés | 3 328,8 3 357,7 | 634,2 625,5 | 653,5 653,1 | 4 616,5 4 636,4 |
-<!-- /tableau -->
 
-Source : MAA
+- **Source** : MAA
+<!-- /tableau -->
 
 Les points de tension concernent en particulier le programme 149, dont la programmation initiale était, comme indiqué supra, insoutenable : les crédits consommés représentent 150 % et 153 % des AE et CP ouverts en LFI (soit + 1 107 M€ d’AE et 1 169,9 M€ de CP). Les principales impasses ont concerné les dispositifs sociaux (TO-DE et exonérations de cotisations maladie) pour 71,5 M€7, le Fonds d’allègement des charges (FAC) pour 132 M€ d’AE et 131 M€ de CP dont 120 M€ au titre des mesures « Influenza aviaire », 27 M€ d’AE et 23,5 M€ de CP au titre du plan en faveur des filières laitières et bovines ainsi que 10,5 M€ au titre des prêts bonifiés et 9,5 M€ au titre du FNGRA.
 
@@ -322,10 +316,8 @@ La réserve de précaution et les redéploiements internes n’ont permis de fai
 
 La mise en réserve a été calculée en appliquant les taux de droit commun. Des exonérations de gel ont été reconduites11 et ont conduit au report du gel correspondant sur d’autres lignes du même programme. Seule une partie résiduelle des crédits mis en réserve sur les programmes 206 et 215 a été annulée. Comme au cours des exercices précédents, l’intégralité de la réserve du programme 149 a été restituée.
 
-###### Tableau n° 4 : Gestion de la réserve de précaution (HT2)
-
 <!-- tableau id=p018-t446 pages=18 -->
-Tableau n° 4 : Gestion de la réserve de précaution (HT2)
+- **Titre** : Tableau n° 4 : Gestion de la réserve de précaution (HT2)
 
 | en M€ (HT2) | Programme 149 › AE | Programme 149 › CP | Programme 206 › AE | Programme 206 › CP | Programme 215 › AE | Programme 215 › CP | Mission › AE | Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -334,9 +326,9 @@ Tableau n° 4 : Gestion de la réserve de précaution (HT2)
 | Crédits annulés | - | - | 6,35 | 7,00 | 2,00 | 2,79 | 8,35 | 9,79 |
 | Crédits restitués | 536,93 | 433,01 | 13,78 | 13,58 | 4,80 | 4,80 | 555,51 | 451,37 |
 | Solde | - | - | - | - | - | - | - | - |
-<!-- /tableau -->
 
-Source : MAA.
+- **Source** : MAA.
+<!-- /tableau -->
 
 Ce dégel intégral n’a pas permis de financer les impasses constatées en cours d’année sur les dispositifs les plus tendus (cf. supra) : celles-ci ont en effet été financées par décret d’avance (121,7 M€ d’AE et 126,2 M€ de CP, dont 24,8 M€ de crédits de titre 2) ainsi, surtout, qu’en LFR de fin d’année (827,9 M€ d’AE et 1 004,3 M€ de CP). Les crédits ouverts en gestion représentent 38 % des AE et 45 % des CP ouverts en LFI.
 
@@ -394,9 +386,9 @@ L’exécution 2017 (4,64 Md€ de CP dont 0,24 Md€ au titre du CAS pension et
 | Contribution de la mission au CAS pensions (e) |  | 0,24 |
 | Exécution 2016 hors fonds de concours et pensions (II = c-d-e) |  | 4,37 |
 | Écart Exécution-LPFP (III=II-I) |  | \+ 1,66 |
-<!-- /tableau -->
 
-Source : MAA
+- **Source** : MAA
+<!-- /tableau -->
 
 ### 1.4 La soutenabilité budgétaire
 
@@ -415,10 +407,8 @@ Après avoir très fortement augmenté entre 2015 et 2016, les restes à payer s
 
 Depuis 2014, les restes à payer sont orientés à la hausse sur l’ensemble de la mission AAFAR (+ 13,1 %), notamment sur le programme 149 (+ 13,7 %) et sur le programme 206 (+ 38,2 %). Ils diminuent de 16,8 % sur le programme support 215.
 
-###### Tableau n° 5 : État des restes à payer au 31/12
-
 <!-- tableau id=p022-t334 pages=22 -->
-Tableau n° 5 : État des restes à payer au 31/12
+- **Titre** : Tableau n° 5 : État des restes à payer au 31/12
 
 | (en M€) | 2014 | 2015 | 2016 | 2017 | Évolution 2014 / 2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -426,9 +416,9 @@ Tableau n° 5 : État des restes à payer au 31/12
 | Prog 206 | 42,7 | 44,5 | 50,3 | 59,0 | \+ 38,20 % |
 | Prog 215 | 64,6 | 57,0 | 54,2 | 53,8 | -16,78 % |
 | Total mission hors CAS | 1 723,8 | 1 819,2 | 1 970,9 | 1 950,3 | \+ 13,14 % |
-<!-- /tableau -->
 
-Source : MAA
+- **Source** : MAA
+<!-- /tableau -->
 
 <!-- p. 23 -->
 <!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 23 -->
@@ -462,9 +452,9 @@ Les autres dépenses de fonctionnement concernent essentiellement les programmes
 | Dépenses de fonctionnement à périmètre constant | 154,3 | 156,4 | 211,5 | 215,8 | 174,6 | 172,8 | 228,1 | 231,8 |
 | Refus d’apurement | 0 | 0 | 357,6 | 357,6 | 0 | 0 | 721,1 | 721,1 |
 | Total | 154,3 | 156,4 | 569,1 | 573,4 | 174,6 | 172,8 | 949,2 | 952,9 |
-<!-- /tableau -->
 
-Source : MAA. Dépenses de fonctionnement hors refus d’apurements. Montant 2016 renseigné en format 2017 (périmètre constant).
+- **Source** : MAA. Dépenses de fonctionnement hors refus d’apurements. Montant 2016 renseigné en format 2017 (périmètre constant).
+<!-- /tableau -->
 
 Les autres dépenses de fonctionnement de l’État s’inscrivent en hausse en LFI 2017 par rapport à 2016 (+ 10 % en AE et + 6 % en CP) et connaissent à nouveau une sur-exécution importante (+ 34 % en CP, après + 37 % lors de l’exercice 2016). Cette évolution s’explique principalement par les dépenses portées par le programme 206 dans le cadre de la gestion des crises sanitaires survenues en 2017 dont les crédits sont en augmentation de 11,4 % en AE et 10,7 % en CP en LFI et connaissent une sur-exécution de 49,7 % en AE et 46,9 en CP.
 
@@ -492,19 +482,17 @@ Par rapport à 2016, les crédits exécutés progressent de 1 197 Md€ (soit + 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-###### Tableau n° 6 : Dépenses d’intervention par catégorie (en M€)
-
 <!-- tableau id=p026-t194 pages=26 -->
-Tableau n° 6 :  Dépenses d’intervention par catégorie (en M€)
+- **Titre** : Tableau n° 6 :  Dépenses d’intervention par catégorie (en M€)
 
 | En M€ | LFI 2016 | Exéc. 2016 | Exéc. 2016 y.c. ICHN | LFI 2017 | Exéc. 2017 | Exéc. 2017 hors ICHN 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses de guichet | 908,2 | 803,7 | 1 059,9 | 1 543,5 | 2 023,8 | 1 767,6 |
 | Dépenses discrétionnaires | 235,9 | 259,8 | 259,8 | 206,1 | 236,7 | 236,7 |
 | Total des dépenses d'intervention | 1 144,1 | 1 063,5 | 1 319,7 | 1 749,6 | 2 260,5 | 2 004,3 |
-<!-- /tableau -->
 
-Source : MAA
+- **Source** : MAA
+<!-- /tableau -->
 
 Le programme 149 supporte 2 134,6 M€ de dépenses d’intervention dont 256,2 M€ au titre de l’ICHN 2016, soit 1 878,4 M€ après retraitement. Ces crédits représentent 56 % des CP du programme et 94 % de l’ensemble des dépenses d’intervention de la mission.
 
@@ -530,17 +518,15 @@ Sur le programme 206, les dépenses d’intervention augmentent sensiblement par
 
 ### 2.4 Les dépenses d’investissement et d’opérations financières
 
-###### Tableau n° 7 : Dépenses d’investissement et d’opérations financières
-
 <!-- tableau id=p028-t242 pages=28 -->
-Tableau n° 7 :  Dépenses d’investissement et d’opérations financières
+- **Titre** : Tableau n° 7 :  Dépenses d’investissement et d’opérations financières
 
 | En M€ | LFI 2016 › AE | LFI 2016 › CP | Exéc. 2016 › AE | Exéc. 2016 › CP | LFI 2017 › AE | LFI 2017 › CP | Exéc. 2017 › AE | Exéc. 2017 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mission AAFAR | 14,4 | 16,8 | 7,2 | 8,9 | 15 | 15,3 | 11,9 | 9 |
-<!-- /tableau -->
 
-Source : MAA - Montants 2016 renseignés en format 2017 (périmètre constant).
+- **Source** : MAA - Montants 2016 renseignés en format 2017 (périmètre constant).
+<!-- /tableau -->
 
 D’un poids réduit au sein de la mission, les dépenses d’investissement sont essentiellement exécutées par les opérations portées par le programme 215 (entretien immobilier en administration centrale et déconcentrée ainsi qu’acquisition de systèmes d’information).
 
@@ -557,17 +543,15 @@ Les 10 opérateurs relevant de la mission AAFAR en sont une composante essentiel
 
 ##### 2.5.1 Une hausse des moyens contenue
 
-###### Tableau n° 8 : Crédits budgétaires des opérateurs de la mission
-
 <!-- tableau id=p029-t233 pages=29 -->
-Tableau n° 8 :  Crédits budgétaires des opérateurs de la mission
+- **Titre** : Tableau n° 8 :  Crédits budgétaires des opérateurs de la mission
 
 | En M€ | Exécution 2015 | LFI 2016 | Exécution 2016 | LFI 2017 | Exécution 2017 |
 | --- | --- | --- | --- | --- | --- |
 | SCSP (dotations en capital incluses) | 543,4 | 523,2 | 507,2 | 516,7 | 509,5 |
-<!-- /tableau -->
 
-Source : MAA
+- **Source** : MAA
+<!-- /tableau -->
 
 Alors que la LFI 2017 prévoyait un montant de crédits budgétaires total de 516,7 M€ (- 1,24 % par rapport à la LFI 2016), le montant finalement versé s’élève à 509,5 M€20, quasiment stable (+ 0,44 % par rapport à l’exécution 2016). La sous-exécution de 7,1 M€ (- 1,5 %) provient, comme en 2016, de l’absence de versement d’une subvention d’équilibre à l’ONF, budgétisée à hauteur de 6,87 M€ en LFI. La mise en réserve initiale a été annulée à 100% et tous les crédits ouverts ont été consommés.
 
@@ -578,17 +562,15 @@ Cette stabilité recouvre des évolutions diverses, et les trois principaux opé
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-###### Tableau n° 9 : Ressources affectées aux opérateurs de la mission
-
 <!-- tableau id=p030-t194 pages=30 -->
-Tableau n° 9 :  Ressources affectées aux opérateurs de la mission
+- **Titre** : Tableau n° 9 :  Ressources affectées aux opérateurs de la mission
 
 | En M€ | Exécution 2015 | Reversement État 2015 | Exécution 2016 | Reversement État 2016 | Prévision d’exécution 2017 |
 | --- | --- | --- | --- | --- | --- |
 | Taxes affectées | 74,1 | 2,5 | 67,5 | 1,7 | 79,3 |
-<!-- /tableau -->
 
-Source : MAA et projets annuels de performance
+- **Source** : MAA et projets annuels de performance
+<!-- /tableau -->
 
 Le périmètre des ressources affectées aux opérateurs de la mission n’enregistre pas de modifications en 2017. Les prévisions d’exécution de l’exercice, marquées par une forte incertitude en l’absence des résultats définitifs, font apparaitre une légère baisse des produits des ressources affectées (- 1 %). Il est prévu une nouvelle baisse du produit de la taxe sur les céréales de 7,2 % (après une diminution de 26,1 % en 2016), tandis que la taxe pour l'évaluation et le contrôle de la mise sur le marché des produits phytopharmaceutiques progresserait à 10 M€ (+ 12,5 %).
 
@@ -607,31 +589,27 @@ Les principaux contributeurs à la baisse du schéma d’emploi sont FAM (- 37 E
 
 Les emplois hors plafond progressent de 5 % à 930 ETPT en LFI 2017, en raison notamment de la hausse des contrats aidés prévus pour l’ONF (+ 50 ETPT)27.
 
-###### Tableau n° 10 : Plafond d’emploi des opérateurs de la mission
-
 <!-- tableau id=p031-t256 pages=31 -->
-Tableau n° 10 :  Plafond d’emploi des opérateurs de la mission
+- **Titre** : Tableau n° 10 :  Plafond d’emploi des opérateurs de la mission
 
 | En M€ | LFI 2016 (ETPT) | Réalisation 2016 (ETPT) | LFI 2017 (ETPT) | Schéma d’emploi 2017 (ETP) |
 | --- | --- | --- | --- | --- |
 | Plafond / schéma d’emploi | 14 456 | 14 502 | 14 439 | - 125 |
-<!-- /tableau -->
 
-Source : MAA et projets annuels de performance
+- **Source** : MAA et projets annuels de performance
+<!-- /tableau -->
 
 La masse salariale des opérateurs diminue de 0,5 % entre le BI 2017 et le BI 2016, pour s’établir à 917,5 M€. Parmi les principaux opérateurs, celle de l’ONF décroit de 1,5 % en LFI28, tandis que celle de l’ASP reste stable. Celle de FAM progresse légèrement à + 0,7 %29. L’Anses connait en revanche une augmentation de 3,45 %, en dépit d’un schéma d’emploi orienté à la baisse (- 7 ETP).
 
-###### Tableau n° 11 : Masse salariale des opérateurs de la mission
-
 <!-- tableau id=p031-t431 pages=31 -->
-Tableau n° 11 :  Masse salariale des opérateurs de la mission
+- **Titre** : Tableau n° 11 :  Masse salariale des opérateurs de la mission
 
 | En M€ | LFI 2016 | Exécution 2016 | LFI 2017 | Exéc. 2017 |
 | --- | --- | --- | --- | --- |
 | Masse salariale totale | 922,3 | 903,5 | 917,5 | 910,4 |
-<!-- /tableau -->
 
-Source : MAA
+- **Source** : MAA
+<!-- /tableau -->
 
 Les dépenses de fonctionnement inscrites aux budgets initiaux des opérateurs connaissent en 2017 une hausse de 2,4 % par rapport à aux BI 2016. Elles connaissent une augmentation plus modeste de 0,8 % rapportée à l’exécution 2016.
 
@@ -646,17 +624,15 @@ Cette hausse s’explique principalement par l’augmentation des dépenses de f
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-###### Tableau n° 12 : Dépenses de fonctionnement des opérateurs
-
 <!-- tableau id=p032-t245 pages=32 -->
-Tableau n° 12 :  Dépenses de fonctionnement des opérateurs
+- **Titre** : Tableau n° 12 :  Dépenses de fonctionnement des opérateurs
 
 | En M€ | LFI 2016 | Exécution 2016 | LFI 2017 | Exéc. 2017 |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement | 470,4 | 477,9 | 481,8 | 463,1 |
-<!-- /tableau -->
 
-Source : MAA, dépenses hors charges non décaissables
+- **Source** : MAA, dépenses hors charges non décaissables
+<!-- /tableau -->
 
 ##### 2.5.3 Les spécificités des opérateurs de la mission nécessitent un pilotage étroit
 
@@ -812,10 +788,8 @@ Recommandation n° 5 : Poursuivre l’évaluation des dépenses fiscales de la m
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
-##### Annexe n° 1 : Changements de périmètre hors allègements de cotisations maladie
-
 <!-- tableau id=p042-t216 pages=42 -->
-Annexe n° 1 :  Changements de périmètre hors allègements de cotisations maladie
+- **Titre** : Annexe n° 1 :  Changements de périmètre hors allègements de cotisations maladie
 
 |  | Nature | Nature | Origine | Origine | Arrivée | Arrivée | Montant › AE | Montant › AE | Montant › CP | Montant › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -870,10 +844,8 @@ En 2015, la décision d’apurement ad hoc 47 du 16 janvier 2015 portant sur 1,1
 
 La tranche 2015 a été payée en LFR pour 2015, ainsi que la majeure partie (300 M€) de la tranche 2016. Un montant de 357,55 M€ (dont la part résiduelle de la tranche 2016 de la décision ad hoc 47) a été réglé en LFR en 2016.
 
-###### Tableau n° 13 : Évolution du montant des refus d’apurement communautaire réglés par la France entre 2009 et 2017 (en M€)
-
 <!-- tableau id=p044-t572 pages=44 -->
-Tableau n° 13 :  Évolution du montant des refus d’apurement communautaire réglés par la France entre 2009 et 2017 (en M€)
+- **Titre** : Tableau n° 13 :  Évolution du montant des refus d’apurement communautaire réglés par la France entre 2009 et 2017 (en M€)
 
 |  | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -885,10 +857,8 @@ Le montant du refus d’apurement communautaire engagé et payé en 2017 est de 
 <!-- p. 45 -->
 <!-- entete-page: MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES 45 -->
 
-###### Tableau n° 14 : Refus d’apurement réglés en 2017
-
 <!-- tableau id=p045-t205 pages=45 -->
-Tableau n° 14 :  Refus d’apurement réglés en 2017
+- **Titre** : Tableau n° 14 :  Refus d’apurement réglés en 2017
 
 | Acte administratif | Décision | JO UE | Montant € |
 | --- | --- | --- | --- |
@@ -900,6 +870,6 @@ Tableau n° 14 :  Refus d’apurement réglés en 2017
 | Apurement comptable |  |  | 318 659 |
 | Frais financiers |  |  | 1 099 924 |
 | TOTAL GENERAL |  |  | 721 101 171 |
-<!-- /tableau -->
 
-Source : MAA
+- **Source** : MAA
+<!-- /tableau -->

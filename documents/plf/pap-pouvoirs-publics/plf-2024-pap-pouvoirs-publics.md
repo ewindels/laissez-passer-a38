@@ -250,10 +250,8 @@ Cela porterait alors la dotation globale pour 2024 à 122,6 M€ (+11 % par ra
 <!-- p. 12 -->
 <!-- entete-page: 12 Pouvoirs publics Mission Présidence de la République PLF 2024 -->
 
-### Présentation du budget 2024
-
 <!-- tableau id=p012-t156 pages=12 -->
-Présentation du budget 2024
+- **Titre** : Présentation du budget 2024
 
 | DÉPENSES (en €) | BUDGET 2023 › AE | BUDGET 2023 › CP | BUDGET 2024 › AE | BUDGET 2024 › CP | Part dans le budget › AE | Part dans le budget › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -302,7 +300,7 @@ Un travail sur l’optimisation des recettes a permis de réaliser des projectio
 ### LES DÉPENSES
 
 <!-- tableau id=p013-t213 pages=13 -->
-Les dépenses sont ventilées en quatre grandes catégories :
+- **Titre** : Les dépenses sont ventilées en quatre grandes catégories :
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -502,10 +500,8 @@ Le tableau ci-après indique les principaux postes du budget et leur évolution 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2024 Assemblée nationale Pouvoirs publics Mission 21 -->
 
-### Budget 2024 de l’Assemblée nationale (synthèse)
-
 <!-- tableau id=p021-t153 pages=21 -->
-Budget 2024 de l’Assemblée nationale (synthèse)
+- **Titre** : Budget 2024 de l’Assemblée nationale (synthèse)
 
 |  |  | Budget 2022 | Réalisé 2022 | Taux exécution | Budget 2023 | Budget 2024 | Var. budget 2024/2023 › Δ absolu | Var. budget 2024/2023 › Δ % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -532,9 +528,9 @@ Budget 2024 de l’Assemblée nationale (synthèse)
 | D - RECETTES BUDGÉTAIRES PROPRES |  | 4 949 000 | 12 058 132 | 243,6 % | 1 918 500 | 1 852 409 | -66 091 | -3,4 % |
 | E - DOTATION DE L’ÉTAT |  | 552 490 000 | 552 490 000 |  | 571 005 584 | 607 647 569 | 36 641 985 | 6,4 % |
 | F - SOLDE BUDGÉTAIRE (D+E-C) |  | -51 289 138 | -39 288 583 |  | -26 705 000 | -10 550 200 | 16 154 800 | -60,5 % |
-<!-- /tableau -->
 
-Source : Assemblée nationale
+- **Source** : Assemblée nationale
+<!-- /tableau -->
 
 Les dépenses de fonctionnement seraient supérieures de 23,1 M€ à celles de l’exécution de 2022 (+4,1 %), à l’inverse des dépenses d’investissement (-17,3 %, soit -6,9 M€).
 
@@ -640,19 +636,17 @@ Compte tenu de la baisse de l’effectif des fonctionnaires (-108) et de la haus
 
 Le coût total des agents contractuels de la présidence est évalué à 1,3 M€ contre 1,5 M€ en 2023, soit une légère diminution de 162 250 €.
 
-### Personnel de droit public employé à l’Assemblée nationale
-
 <!-- tableau id=p025-t274 pages=25 -->
-Personnel de droit public employé à l’Assemblée nationale
+- **Titre** : Personnel de droit public employé à l’Assemblée nationale
 
 | En effectif physique au 31/12 | 2019 | 2020 | 2021 | 2022 | 2023 (est.) | 2024 (prév.) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Agents contractuels (présidence et services) | 239 | 268 | 354 | 402 | 454 | 495 |
 | Fonctionnaires | 983 | 945 | 913 | 864 | 858 | 750 |
 | TOTAL | 1 222 | 1 213 | 1 267 | 1 266 | 1 312 | 1 245 |
-<!-- /tableau -->
 
-Source : Assemblée nationale ; chiffres au 31/12.
+- **Source** : Assemblée nationale ; chiffres au 31/12.
+<!-- /tableau -->
 
 Les charges sociales et diverses, auxquelles se rattachent la subvention et les contributions de l’Assemblée au fonds de sécurité sociale des personnels et à la Caisse de retraites des personnels, diverses prestations directes (allocation décès, arrérages de pension des retraités de l’Union française, etc.), ainsi que les charges de recrutement et de formation professionnelle du personnel, s’établiraient à 68,1 M€, en hausse de 7,3 % par rapport à la prévision pour 2023 (63,4 M€).
 
@@ -718,10 +712,8 @@ Les investissements immobiliers s’établissent à 23,2 M€, en hausse de 2,9
 
 Les crédits pour des opérations « non identifiées » (travaux urgents, travaux complémentaires non prévus à des travaux en cours, travaux dont la réalisation sans délai serait demandée par les autorités politiques) s’établissent à 0,5 M€ contre 0,7 M€ en 2023.
 
-### Programmation pluriannuelle des travaux immobiliers (PPTI) actualisée (arrondis en M€)
-
 <!-- tableau id=p027-t292 pages=27 -->
-Programmation pluriannuelle des travaux immobiliers (PPTI) actualisée (arrondis en M€)
+- **Titre** : Programmation pluriannuelle des travaux immobiliers (PPTI) actualisée (arrondis en M€)
 
 |  | 2022 › PPTI › janv-202 1 | 2022 › PPTI › mars-2022 | 2022 › Estimation 2022 | 2023 › Schéma d’orientations des travaux immobiliers mars-2022 | 2023 › Orientations PPTI* mars-2023 | 2023 › Estimation 2023* | 2024 › Orientations PPTI mars-2023 | 2024 › Budget 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -730,10 +722,10 @@ Programmation pluriannuelle des travaux immobiliers (PPTI) actualisée (arrondis
 | « Réserve programmatique » à affecter | 1,6 | 1,6 | 1,4 | 1,5 | 1,4 | 1,4 | 1,4 | 1,4 |
 | Total | 28,2 | 32,5 | 34,7 | 20,7 | 25,3 | 25,9 | 24,4 | 23,1 |
 
+- **Source** : Assemblée nationale.
+
 *intégrant les reports de crédits des opérations déclarées pluriannuelles au regard de l’article 6 bis du RBCF
 <!-- /tableau -->
-
-Source : Assemblée nationale.
 
 Les investissements relatifs aux systèmes d’information sont évalués à 7,19 M€ en 2024, soit une hausse de 32,8 % par rapport à 2023 (5,42 M€).
 
@@ -779,9 +771,9 @@ La principale ressource budgétaire de l’Assemblée nationale est la dotation 
 | 2023 | 599,6 |  | 571 | 18,5 | 3,3 % |
 | 2024 | 620 |  | 607,6 | 36,6 | 6,4 % |
 |  |  |  | Évolution 2024/2021 | 89,1 | 17,2 % |
-<!-- /tableau -->
 
-Source : Commission commune des crédits – budget de l’Assemblée nationale
+- **Source** : Commission commune des crédits – budget de l’Assemblée nationale
+<!-- /tableau -->
 
 Pour 2024, la dotation sollicitée connaît une hausse de 36 millions d’euros (+6,4 % par rapport à 2023). Cette augmentation est le résultat de la prise en compte de l’inflation prévisionnelle pour 2024 (+14,85 M€), de l’augmentation du point d’indice de la fonction publique (+5,35 M€), de la prise en compte par la dotation des investissements immobiliers incompressibles (+11,5 M€) et de l’opération de restauration de la bibliothèque (+4,95 M€).
 
@@ -846,9 +838,9 @@ Le coût de la restauration de la Bibliothèque est, en revanche, soustrait de l
 | Sous-total investissements immobiliers (c + d) | \+16,45 | \+2,9 % |
 | Total (a + b + c + d) | \+36,64 | \+6,4 % |
 | Dotation 2024 | = 607,65 |  |
-<!-- /tableau -->
 
-Source : Assemblée nationale
+- **Source** : Assemblée nationale
+<!-- /tableau -->
 
 Outre la dotation de l’État, l’Assemblée nationale peut compter sur quelques recettes budgétaires propres. Ces dernières, toujours de faible montant, sont attendues à 1,85 M€ contre 1,92 M€ en 2023, soit une baisse de 66 091 €.
 
@@ -869,17 +861,15 @@ Il convient en outre de rappeler qu’il peut exister des différences significa
 
 Enfin, il est aussi rappelé que la valeur nette des disponibilités de l’Assemblée nationale au sens comptable, au 31 décembre 2022, était de 25,06 M€ (contre 3,57 M€ au 31 décembre 2021). En outre, l’Assemblée dispose de titres placés dans un fonds commun de placement, inscrit au bilan pour leur valeur historique (78,1 M€ fin 2022) et dont la valeur liquidative était de 203,9 M€ au 31 décembre 2022 (contre 277,6 M€ au 31 décembre 2021). Même si l’évolution de ces actifs au 31 décembre 2023 - actifs inégalement mobilisables - est difficile à prévoir, ils permettront, le cas échéant, de couvrir tout ou partie des besoins de trésorerie constatés en fin d’année.
 
-### Valeur liquidative de titres immobilisés détenus par l’Assemblée nationale (au 31/12)
-
 <!-- tableau id=p031-t230 pages=31 -->
-Valeur liquidative de titres immobilisés détenus par l’Assemblée nationale (au 31/12)
+- **Titre** : Valeur liquidative de titres immobilisés détenus par l’Assemblée nationale (au 31/12)
 
 | En M€ | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 (25 mai) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Titres immobilisés | 319,5 | 262,3 | 270,3 | 261,1 | 283,2 | 285,9 | 277,6 | 203,9 | 210,17 |
-<!-- /tableau -->
 
-Source : Assemblée nationale
+- **Source** : Assemblée nationale
+<!-- /tableau -->
 
 ### CONCLUSION
 
@@ -1378,10 +1368,8 @@ Le budget d’investissement, stable par rapport à 2023, s’établit à 530 0
 
 Le tableau suivant récapitule les crédits demandés pour 2024 par l’Assemblée nationale et le Sénat, soit des dotations de l’État en augmentation par rapport à celles de l’exercice 2023 pour l’Assemblée nationale, le Sénat et « La Chaîne parlementaire » de respectivement 36,64 M€, 7,18 M€ et 0,75 M€.
 
-### Les crédits demandés pour 2024 par l’Assemblée nationale et le Sénat (en €)
-
 <!-- tableau id=p050-t375 pages=50 -->
-Les crédits demandés pour 2024 par l’Assemblée nationale et le Sénat (en €)
+- **Titre** : Les crédits demandés pour 2024 par l’Assemblée nationale et le Sénat (en €)
 
 |  | Dotation › 2020 | Dotation › 2021 | Dotation › 2022 | Dotation › 2023 | Dotation › 2024 | Variation 2024/2023 › en valeur absolue | Variation 2024/2023 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1395,9 +1383,9 @@ Les crédits demandés pour 2024 par l’Assemblée nationale et le Sénat (en 
 | Dotation « La Chaîne parlementaire » | 34 289 162 | 34 289 162 | 34 289 162 | 34 495 822 | 35 245 822 | \+750 000 | \+2,2 |
 | › Action « LCP-AN » | 16 641 162 | 16 641 162 | 16 641 162 | 16 847 822 | 17 597 822 | \+750 000 | \+4,5 |
 | › Action « Public Sénat » | 17 648 000 | 17 648 000 | 17 648 000 | 17 648 000 | 17 648 000 | 0 | 0,0 |
-<!-- /tableau -->
 
-Source : Commission commune des crédits de l’Assemblée nationale et du Sénat
+- **Source** : Commission commune des crédits de l’Assemblée nationale et du Sénat
+<!-- /tableau -->
 
 * Dotation versée le 1er juillet 2022, à la suite du renouvellement de l’Assemblée nationale
 
@@ -1428,10 +1416,8 @@ Depuis 2023, les dépenses du Conseil sont réparties selon les quatre « actio
 
 - Administration de l’institution
 
-### Répartition du budget prévisionnel 2024 entre les 4 actions
-
 <!-- tableau id=p052-t522 pages=52 -->
-Répartition du budget prévisionnel 2024 entre les 4 actions
+- **Titre** : Répartition du budget prévisionnel 2024 entre les 4 actions
 
 | Action | Membres | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1464,7 +1450,7 @@ Les dépenses d’investissement correspondent en particulier à des investissem
 Les prévisions budgétaires pour l’année 2024 sont identiques aux sommes allouées pour l’exercice 2023.
 
 <!-- tableau id=p053-t241 pages=53 -->
-La somme demandée est la même que celle sollicitée en 2023 soit 984 000 €.
+- **Titre** : La somme demandée est la même que celle sollicitée en 2023 soit 984 000 €.
 
 | Dotation demandée (en €) | PLF 2023 | PLF 2024 |
 | --- | --- | --- |

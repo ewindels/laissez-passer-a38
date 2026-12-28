@@ -225,10 +225,8 @@ CEC, CAE non marchand et CAE marchand mis en oeuvre par le ministère de l’out
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p016-t255 pages=16 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -237,10 +235,8 @@ CEC, CAE non marchand et CAE marchand mis en oeuvre par le ministère de l’out
 | Totaux |  | 85 890 000 | 28 063 789 | 6 000 000 | 1 042 549 759 | 1 162 503 548 | 3 840 000 |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p016-t406 pages=16 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -254,10 +250,8 @@ CEC, CAE non marchand et CAE marchand mis en oeuvre par le ministère de l’out
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p017-t255 pages=17 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -266,10 +260,8 @@ CEC, CAE non marchand et CAE marchand mis en oeuvre par le ministère de l’out
 | Totaux |  | 97 976 032 | 27 863 789 | 19 000 000 | 1 275 693 232 | 1 420 533 053 | 9 300 000 |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p017-t406 pages=17 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -281,10 +273,8 @@ CEC, CAE non marchand et CAE marchand mis en oeuvre par le ministère de l’out
 <!-- p. 18 -->
 <!-- entete-page: 18 Emploi outre-mer Programme n° 138 CRÉDITS DU PROGRAMME PLF 2007 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p018-t237 pages=18 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -311,10 +301,9 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
-### DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
-
-<!-- tableau id=p019-t254 pages=19 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+<!-- tableau id=p019-t254 pages=19 -->
+- **Titre** : DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+- **Unité** : (En millions d’euros)
 
 | Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
@@ -335,10 +324,8 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p020-t236 pages=20 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -470,10 +457,8 @@ Les mesures mises en œuvre au titre des trois activités précédentes devront 
 
 Objectif concourant à la politique transversale « Outre-mer ». Cet objectif d’efficacité socio-économique traduit la priorité identifiée par le ministère de l’outre-mer de réduire durablement le niveau du chômage dans les départements et collectivités d’outre-mer, en diversifiant l’offre d’emploi, et notamment en renforçant celle qui émane des entreprises, en particulier par des mesures d’abaissement du coût du travail et de stimulation de la création d’entreprise. L’amélioration du dialogue social est susceptible de favoriser la compétitivité des entreprises. L’accompagnement des entreprises en difficulté doit permettre un reclassement le plus rapide possible des salariés menacés dans leur emploi. Les indicateurs définis permettent une approche de la mesure de la contribution des exonérations de cotisations « employeurs » de sécurité sociale à l’évolution de l’emploi salarié dans les DOM. L’indicateur n°1 ne rendant pas compte de l’évolution de l’emploi dans chacun des services des secteurs d’activité concernés, il convient pour une interprétation correcte de le compléter par un examen de cette évolution secteur par secteur. En outre, il est utile de compléter l’information recueillie par une comparaison de la performance du dispositif ultra-marin par rapport aux données métropolitaines de même nature. On constate que dans les secteurs qui ont fait l’objet d’exonérations de charges spécifiques Outre-mer, la métropole a enregistré un taux de croissance négatif (-1,53 %) en 2003 alors que l’Outre-mer enregistrait un taux de croissance positif (+1,23 %) sur la même période.
 
-### INDICATEUR 1.1 : Taux de croissance de l’emploi salarié dans les secteurs exonérés de cotisations sociales au titre d’une année rapporté au taux de croissance de l’emploi salarié outre-mer
-
 <!-- tableau id=p025-t495 pages=25 -->
-INDICATEUR 1.1 : Taux de croissance de l’emploi salarié dans les secteurs exonérés de cotisations sociales au titre d’une année rapporté au taux de croissance de l’emploi salarié outre-mer
+- **Titre** : INDICATEUR 1.1 : Taux de croissance de l’emploi salarié dans les secteurs exonérés de cotisations sociales au titre d’une année rapporté au taux de croissance de l’emploi salarié outre-mer
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -489,10 +474,8 @@ Objectif concourant à la politique transversale « Outre-mer ». Le ministère 
 
 La prévision pour 2007 est établie à partir de données fournies par des études générales sur la durée de vie des entreprises.
 
-### INDICATEUR 2.1 : Taux de pérennisation des entreprises après 3 ans
-
 <!-- tableau id=p026-t192 pages=26 -->
-INDICATEUR 2.1 : Taux de pérennisation des entreprises après 3 ans
+- **Titre** : INDICATEUR 2.1 : Taux de pérennisation des entreprises après 3 ans
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -503,10 +486,8 @@ Précisions méthodologiques : Sources des données : DTEFP OBJECTIF n°3 : Lutt
 
 Objectif concourant à la politique transversale « Outre-mer ». Cet objectif d’efficacité socio-économique traduit la priorité identifiée par le ministère de l’outre-mer de réduire durablement le niveau du chômage dans les départements et collectivités d’outre-mer, à travers la mise en œuvre de mesures adaptées. Il s’inscrit dans le cadre de la politique nationale de l’emploi et de lutte contre l’exclusion. Le ministère suit au travers de l’indicateur n°1 l’insertion des publics les plus éloignés de l’emploi et l’efficacité des mesures déployées. Au travers des indicateurs n°2 et n°3, il s'agit de favoriser la concentration des dispositifs mis en œuvre par le service public de l’emploi local sur les publics prioritaires définis par le ministère.
 
-### INDICATEUR 3.1 : Pourcentage des publics prioritaires qui bénéficient, 6 mois après la sortie de la mesure, d’une solution durable au regard de l’emploi.
-
 <!-- tableau id=p026-t522 pages=26 -->
-INDICATEUR 3.1 : Pourcentage des publics prioritaires qui bénéficient, 6 mois après la sortie de la mesure, d’une solution durable au regard de l’emploi.
+- **Titre** : INDICATEUR 3.1 : Pourcentage des publics prioritaires qui bénéficient, 6 mois après la sortie de la mesure, d’une solution durable au regard de l’emploi.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -515,10 +496,8 @@ INDICATEUR 3.1 : Pourcentage des publics prioritaires qui bénéficient, 6 mois 
 
 Précisions méthodologiques : Source des données : CNASEA, ANPE. Explications sur la construction de l’indicateur : Ce pourcentage ne peut s’estimer qu’au travers d’études de cohortes. La solution durable est un CDD supérieur à 6 mois, un CDI, une action de formation qualifiante.
 
-### INDICATEUR 3.2 : Part des publics prioritaires demandeurs d’emploi de longue durée dans les bénéficiaires des contrats aidés CES, CEC, CAE non marchand et CAE marchand mis en oeuvre par le ministère de l’outre-mer
-
 <!-- tableau id=p026-t694 pages=26 -->
-INDICATEUR 3.2 : Part des publics prioritaires demandeurs d’emploi de longue durée dans les bénéficiaires des contrats aidés CES, CEC, CAE non marchand et CAE marchand mis en oeuvre par le ministère de l’outre-mer
+- **Titre** : INDICATEUR 3.2 : Part des publics prioritaires demandeurs d’emploi de longue durée dans les bénéficiaires des contrats aidés CES, CEC, CAE non marchand et CAE marchand mis en oeuvre par le ministère de l’outre-mer
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -530,10 +509,8 @@ Précisions méthodologiques : Source des données : Syracuse (système d’info
 <!-- p. 27 -->
 <!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 138 Emploi outre-mer 27 -->
 
-### INDICATEUR 3.3 : Part des publics prioritaires allocataires du RMI dans les bénéficiaires des contrats aidés CES, CEC, CAE non marchand et CAE marchand mis en oeuvre par le ministère de l’outre-mer
-
 <!-- tableau id=p027-t166 pages=27 -->
-INDICATEUR 3.3 : Part des publics prioritaires allocataires du RMI dans les bénéficiaires des contrats aidés CES, CEC, CAE non marchand et CAE marchand mis en oeuvre par le ministère de l’outre-mer
+- **Titre** : INDICATEUR 3.3 : Part des publics prioritaires allocataires du RMI dans les bénéficiaires des contrats aidés CES, CEC, CAE non marchand et CAE marchand mis en oeuvre par le ministère de l’outre-mer
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -544,10 +521,8 @@ Précisions méthodologiques : Sources des données : Syracuse (système d’inf
 
 Objectif concourant à la politique transversale « Outre-mer ». Le ministère de l’outre-mer entend privilégier le recours aux mesures aidées à destination du secteur marchand en orientant vers ce secteur les publics cibles bénéficiaires des dispositifs aidés dans le secteur non marchand. Cette orientation est en cohérence avec la loi de programme pour l’outre-mer qui vise à promouvoir un développement économique durable fondé sur une logique d’activité et de responsabilité, et non d’assistanat. Le ministère a défini deux indicateurs qui permettent de rendre compte de la réorientation du nombre de mesures aidées et des moyens budgétaires vers des dispositifs correspondant aux priorités affichées en matière d’emploi dans le secteur marchand. Ces indicateurs s’analysent conjointement afin de prendre en compte des coûts et des durées de mesures qui sont hétérogènes.
 
-### INDICATEUR 4.1 : Part de bénéficiaires de mesures aidées pour le secteur marchand sur le total de bénéficiaires de mesures aidées.
-
 <!-- tableau id=p027-t539 pages=27 -->
-INDICATEUR 4.1 : Part de bénéficiaires de mesures aidées pour le secteur marchand sur le total de bénéficiaires de mesures aidées.
+- **Titre** : INDICATEUR 4.1 : Part de bénéficiaires de mesures aidées pour le secteur marchand sur le total de bénéficiaires de mesures aidées.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -556,10 +531,8 @@ INDICATEUR 4.1 : Part de bénéficiaires de mesures aidées pour le secteur marc
 
 Précisions méthodologiques : Source des données : Source interne : tableaux de suivi physique des mesures et de leur coût en AE et en CP. Explications sur la construction de l’indicateur : L’indicateur rapporte le nombre de personnes ayant bénéficié de mesures aidées dans le secteur marchand au total des personnes ayant bénéficié de mesures aidées.
 
-### INDICATEUR 4.2 : Pourcentage d’évolution du rapport entre les crédits des mesures d’aides à l’emploi du secteur marchand et les mesures d’aides à l’emploi du secteur non marchand
-
 <!-- tableau id=p027-t699 pages=27 -->
-INDICATEUR 4.2 : Pourcentage d’évolution du rapport entre les crédits des mesures d’aides à l’emploi du secteur marchand et les mesures d’aides à l’emploi du secteur non marchand
+- **Titre** : INDICATEUR 4.2 : Pourcentage d’évolution du rapport entre les crédits des mesures d’aides à l’emploi du secteur marchand et les mesures d’aides à l’emploi du secteur non marchand
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -575,10 +548,8 @@ Précisions méthodologiques : Source des données : Source interne : tableau de
 
 Objectif concourant à la politique transversale « Outre-mer ». L'action du SMA se caractérise par l'association d'une formation à caractère éducatif et citoyen, nécessaire à l'acquisition d'un «référentiel de comportement», avec une formation professionnelle aussi concrète que possible, afin de ne pas replacer les jeunes dans un système éducatif où ils ont déjà échoué. Elle est renforcée par l'accompagnement permanent des volontaires, basé en partie sur l'internat et sur un suivi individualisé. Le ministère a défini un indicateur afin de mesurer l’insertion des volontaires du SMA dans chacune des collectivités d’outre-mer où il est présent.
 
-### INDICATEUR 5.1 : Taux d’insertion des volontaires en fin de contrat.
-
 <!-- tableau id=p028-t323 pages=28 -->
-INDICATEUR 5.1 : Taux d’insertion des volontaires en fin de contrat.
+- **Titre** : INDICATEUR 5.1 : Taux d’insertion des volontaires en fin de contrat.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -592,10 +563,8 @@ Précisions méthodologiques : Source des données : Source interne : tableau de
 
 # JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p029-t221 pages=29 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -604,10 +573,8 @@ Précisions méthodologiques : Source des données : Source interne : tableau de
 | Totaux |  | 85 890 000 | 1 076 613 548 | 1 162 503 548 | 85 890 000 | 1 072 443 548 | 1 158 333 548 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p029-t387 pages=29 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -660,10 +627,8 @@ Une enveloppe de 550 000 € est prévue pour financer les mesures catégorielle
 
 - des revalorisations indemnitaires (prime de qualification militaire, indemnités pour charges militaires et indemnités pour services en campagne) pour 280 000 €.
 
-### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p030-t706 pages=30 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -677,10 +642,8 @@ EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Abaissement du coût du travail et dialogue social
-
 <!-- tableau id=p031-t231 pages=31 -->
-ACTION n° 01 : Abaissement du coût du travail et dialogue social
+- **Titre** : ACTION n° 01 : Abaissement du coût du travail et dialogue social
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -690,10 +653,8 @@ ACTION n° 01 : Abaissement du coût du travail et dialogue social
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p031-t369 pages=31 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie |  | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -731,7 +692,7 @@ Dans son volet création d'entreprise, tel qu’il résulte de l’art L.832-6 d
 ### Les primes à la création d’emploi
 
 <!-- tableau id=p032-t558 pages=32 -->
-Elles sont versées à l’employeur dans les DOM et à Saint-Pierre-et-Miquelon (art L.832-7 du code du travail). 4 954 950 € en AE et 1 638 525 € en CP sont prévus pour le financement de cette mesure.
+- **Titre** : Elles sont versées à l’employeur dans les DOM et à Saint-Pierre-et-Miquelon (art L.832-7 du code du travail). 4 954 950 € en AE et 1 638 525 € en CP sont prévus pour le financement de cette mesure.
 
 |  |  |
 | --- | --- |
@@ -788,10 +749,8 @@ Le ministère de l’outre-mer a intensifié en 2006 son action en direction de 
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p034-t171 pages=34 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -824,10 +783,8 @@ Il est prévu de verser une dotation de 8 173 789 € à l’agence nationale po
 
 Rapporté à son budget total, le pourcentage de la subvention de fonctionnement versée par le ministère de l’outre-mer représente 27,45% de ses crédits.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p035-t179 pages=35 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -840,10 +797,8 @@ La politique d’investissement du Service militaire adapté (SMA) en 2006 a pou
 
 - d’une part, 2 102 000 € en AE et 1 141 800 € en CP consacrés au renouvellement et à la mise à niveau des équipements, - et d’autre part, 3 898 000 € en AE et 6 968 200 € en CP (dont 5 394 000 € au titre des restes à payer des AE 2006) destinés aux travaux de mise aux normes et réfection des installations. Pour les 9 formations du Service militaire adapté, l’investissement en équipements porte sur 64 véhicules divers de formation professionnelle (véhicules auto-école, transports en commun , engins de travaux publics) dont l’achat est initié en 2007 et constitue le renouvellement de 12,5 % du parc (800 véhicules et engins divers). Le coût moyen varie de 100 000 € pour un véhicule de transport en commun à 16 000 € pour un véhicule auto-école. Dans le domaine de l’infrastructure, le budget consacré en AE permet d’initier en 2007 environ 25 opérations de mise aux normes et réfection (soit 2 à 3 opérations par formation du Service militaire adapté). 3 opérations seront co-financées avec le FEDER. Le coût des opérations varie de 600 000 € pour la rénovation des logements des volontaires stagiaires (opération co-financée) en Guyane à de multiples opérations à 30 000 € pour des remises aux normes électriques. Les CP 2007 réservés aux opérations des années antérieures couvrent les travaux entrepris en Martinique et en Guadeloupe pour mettre les bâtiments du Service militaire adapté aux normes anti-sismiques (7 000 000 € d’A€ inscrits dans la loi de finances pour 2006).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p035-t634 pages=35 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1062,7 +1017,7 @@ Un plan spécifique à l’outre-mer de consolidation des postes d’emploi jeun
 ### B - Les aides à la qualification professionnelle et à l’adaptation à l’emploi
 
 <!-- tableau id=p041-t169 pages=41 -->
-Elles comprennent le programme « cadres avenir », les actions de formation professionnelle à Mayotte et aux îles Wallis et Futuna, ainsi que les actions d’évaluation nécessaires.
+- **Titre** : Elles comprennent le programme « cadres avenir », les actions de formation professionnelle à Mayotte et aux îles Wallis et Futuna, ainsi que les actions d’évaluation nécessaires.
 
 |  |  |
 | --- | --- |
@@ -1093,10 +1048,8 @@ Le chiffre de la 2ème colonne correspond au montant théorique lié aux opérat
 
 # OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p042-t221 pages=42 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Autorisations d’engagement | Exécution 2005 Crédits de paiement | Autorisations d’engagement | LFI 2006 Crédits de paiement | Autorisations d’engagement | PLF 2007 Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1117,10 +1070,8 @@ L’Agence Nationale pour l’insertion et la promotion des Travailleurs d’out
 <!-- p. 43 -->
 <!-- entete-page: PLF 2007 OPÉRATEURS Programme n° 138 Emploi outre-mer 43 -->
 
-### CONSOLIDATION DES EMPLOIS
-
 <!-- tableau id=p043-t147 pages=43 -->
-CONSOLIDATION DES EMPLOIS
+- **Titre** : CONSOLIDATION DES EMPLOIS
 
 |  | Exécution 2005 | Prévision 2006 | Prévision 2007 |
 | --- | --- | --- | --- |
@@ -1153,10 +1104,8 @@ social
 
 Mesures d’insertion et aides directes à l’emploi
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p044-t605 pages=44 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1242,10 +1191,8 @@ La réflexion et le choix des objectifs et des indicateurs de performance pour l
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p049-t255 pages=49 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1257,10 +1204,8 @@ La réflexion et le choix des objectifs et des indicateurs de performance pour l
 | Totaux |  | 30 490 | 1 000 000 | 458 651 947 | 459 682 437 | 150 000 |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p049-t428 pages=49 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1277,10 +1222,8 @@ La réflexion et le choix des objectifs et des indicateurs de performance pour l
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p050-t255 pages=50 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1292,10 +1235,8 @@ La réflexion et le choix des objectifs et des indicateurs de performance pour l
 | Totaux |  | 100 000 | 3 000 000 | 535 598 636 | 538 698 636 | 150 000 |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p050-t427 pages=50 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1310,10 +1251,8 @@ La réflexion et le choix des objectifs et des indicateurs de performance pour l
 <!-- p. 51 -->
 <!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 123 Conditions de vie outre-mer 51 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p051-t237 pages=51 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1336,10 +1275,9 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉVALUATION DES DÉPENSES FISCALES2
 
-### DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
-
-<!-- tableau id=p052-t254 pages=52 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+<!-- tableau id=p052-t254 pages=52 -->
+- **Titre** : DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+- **Unité** : (En millions d’euros)
 
 | Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
@@ -1355,10 +1293,9 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 | 800401 | Exclusion des DOM du champ d’application de la TIPP | 130 | 125 | 130 |
 <!-- /tableau -->
 
-### DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
-
-<!-- tableau id=p052-t596 pages=52 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+<!-- tableau id=p052-t596 pages=52 -->
+- **Titre** : DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+- **Unité** : (En millions d’euros)
 
 | Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
@@ -1372,10 +1309,8 @@ DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p053-t236 pages=53 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1567,10 +1502,8 @@ Cette activité contribue :
 
 Avec pour finalité de mieux répondre au besoin de logement social, la politique conduite par le ministère de l’outre-mer doit s’inscrire dans le cadre d’un développement urbain maîtrisé. Pour ce faire, des conventions de programmation urbaine seront conclues dans les communes à compter de 2007. Ces conventions pluriannuelles permettront la mise en œuvre de politiques locales d’aménagement urbain dynamiques et incluront, au titre de la participation de l’Etat, les crédits consacrés au logement, à l’aménagement urbain et aux opérations de résorption de l’habitat insalubre. L’indicateur n°1 vise à mesurer l’adhésion des communes à ce nouveau dispositif partenarial. Par ailleurs, l’Etat doit veiller à ce que les populations aux revenus les plus modestes soient les principaux bénéficiaires de son effort en faveur du logement social. Tel est l’objectif de l’indicateur n°2, qui mesure la proportion de locataires du parc locatif social dont les revenus sont inférieurs au plafond de revenu des Logements Locatifs Très Sociaux (LLTS). De la même manière, la production annuelle de nouveaux logements doit permettre le relogement des ménages vivant en situation d’insalubrité. L’indicateur n°3 mesure la proportion des logements sociaux mis en location ou livrés en accession sociale réservée aux ménages concernés par des opérations de résorption de l’habitat insalubre.
 
-### INDICATEUR 1.1 : Pourcentage des crédits de l’action logement engagés dans le cadre d’une convention de programmation urbaine
-
 <!-- tableau id=p061-t459 pages=61 -->
-INDICATEUR 1.1 : Pourcentage des crédits de l’action logement engagés dans le cadre d’une convention de programmation urbaine
+- **Titre** : INDICATEUR 1.1 : Pourcentage des crédits de l’action logement engagés dans le cadre d’une convention de programmation urbaine
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1602,10 +1535,8 @@ Précisions méthodologiques Source de données : Directions départementales de
 
 Explications sur la construction de l’indicateur : L’indicateur rapporte le nombre de ménages logés dans le parc social existant dont les revenus sont inférieurs au plafond de revenu des Logements Locatifs Très Sociaux (LLTS) au nombre total de ménages logés dans le parc social locatif existant.
 
-### INDICATEUR 1.3 : Pourcentage de logements attribués à des ménages vivant en situation d’insalubrité
-
 <!-- tableau id=p062-t192 pages=62 -->
-INDICATEUR 1.3 : Pourcentage de logements attribués à des ménages vivant en situation d’insalubrité
+- **Titre** : INDICATEUR 1.3 : Pourcentage de logements attribués à des ménages vivant en situation d’insalubrité
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1621,10 +1552,8 @@ Précisions méthodologiques Source de données : Directions départementales de
 
 Cet objectif est rattaché à l’action « Continuité territoriale ». Il traduit la priorité identifiée par le ministère de l’outre-mer de contribuer au développement d’une véritable politique de continuité territoriale. Il importe de s’efforcer de couvrir au mieux les besoins prioritaires des publics cibles en matière sociale et éducative au travers du passeport mobilité formation et étudiant. Le marché de transport du CNOUS, qui produit son plein effet depuis 2006, et les accords négociés par l’ANT avec les compagnies aériennes, sont des leviers qui permettent de modérer le coût moyen du passeport mobilité, en dépit de l’évolution très défavorable du prix du pétrole (indicateur n° 1).
 
-### INDICATEUR 2.1 : Coût moyen du passeport mobilité par bénéficiaire corrigé de l’évolution du prix du pétrole
-
 <!-- tableau id=p062-t595 pages=62 -->
-INDICATEUR 2.1 : Coût moyen du passeport mobilité par bénéficiaire corrigé de l’évolution du prix du pétrole
+- **Titre** : INDICATEUR 2.1 : Coût moyen du passeport mobilité par bénéficiaire corrigé de l’évolution du prix du pétrole
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1640,10 +1569,8 @@ Précisions méthodologiques : Source des données : CNOUS, ANT, CNARM et servic
 
 Le ministère de l’outre-mer aide certaines collectivités ou organismes de sécurité sociale d’outre-mer à assurer un niveau satisfaisant de protection sociale aux personnes les  plus démunies (régime de solidarité territorial en Polynésie française ; allocations personnes âgées, allocation d’aide à l’enfance et aide aux personnes handicapées aux îles Wallis et Futuna ; allocation vieillesse à Saint-Pierre-et-Miquelon). L’indicateur n° 1 permet de déterminer l’impact de l’intervention de l’Etat sur la prise en charge de ces personnes par les dispositifs locaux.
 
-### INDICATEUR 3.1 : Taux de couverture de la population éligible par les mesures de protection sociale financées par le ministère de l’outre-mer
-
 <!-- tableau id=p063-t272 pages=63 -->
-INDICATEUR 3.1 : Taux de couverture de la population éligible par les mesures de protection sociale financées par le ministère de l’outre-mer
+- **Titre** : INDICATEUR 3.1 : Taux de couverture de la population éligible par les mesures de protection sociale financées par le ministère de l’outre-mer
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1657,10 +1584,8 @@ Précisions méthodologiques Source de données : Haut-Commissariat de la Répub
 
 # JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p064-t221 pages=64 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1677,10 +1602,8 @@ Précisions méthodologiques Source de données : Haut-Commissariat de la Répub
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Logement
-
 <!-- tableau id=p065-t231 pages=65 -->
-ACTION n° 01 : Logement
+- **Titre** : ACTION n° 01 : Logement
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1690,10 +1613,8 @@ ACTION n° 01 : Logement
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p065-t369 pages=65 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1747,10 +1668,8 @@ Les textes réglementant les dispositifs de RHI sont : les articles L.26 à L.44
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p067-t512 pages=67 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1761,10 +1680,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Le ministère de l’outre-mer, en sa qualité d’autorité de gestion du programme national d’assistance technique (PNAT) objectif 1, gère une enveloppe de 30 490 € qui constitue une part des contreparties publiques nationales des fonds européens alloués à ce programme pour la période 2000-2006. En complément des crédits d’assistance technique gérés par l’Etat au niveau régional, ce programme vise à apporter un appui à la mise en œuvre des programmes européens objectif 1 dans les 4 DOM, par des actions de formation ou l’organisation de séminaires par exemple.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p067-t718 pages=67 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1780,10 +1697,8 @@ Géographiquement, ces crédits sont destinés à la Guyane et à Mayotte.
 
 - En Guyane Il s’agit du financement des infrastructures réalisées sous maîtrise d’ouvrage de l’État, la demande de crédits de paiement effectuée au titre de 2007 est destinée à couvrir les opérations en cours. CP = 700 000 € - A Mayotte Dans le cadre de la mise en œuvre de la convention spécifique de développement signée le 7 juillet 2003 (convention 2003-2007), le ministère de l’outre-mer s’est engagé à participer au financement de l’extension de l’aérogare ; la tranche retenue pour 2007 est de : AE = 1 000 000 € CP = 300 000 €
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p068-t359 pages=68 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1848,7 +1763,7 @@ Cette dotation est destinée à financer des initiatives françaises prises en f
 ### 6) Convention de développement de Mayotte AE = 2 130 000 € CP = 400 000 €
 
 <!-- tableau id=p070-t522 pages=70 -->
-Ces crédits correspondent à la 5ème année de mise en œuvre de la convention (2003-2007). ACTION n° 03 : Continuité territoriale
+- **Titre** : Ces crédits correspondent à la 5ème année de mise en œuvre de la convention (2003-2007). ACTION n° 03 : Continuité territoriale
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1858,10 +1773,8 @@ Ces crédits correspondent à la 5ème année de mise en œuvre de la convention
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p070-t660 pages=70 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1916,7 +1829,7 @@ Issu de la convention de développement 2003-2007 du 20 décembre 2002, ce dispo
 ### 3) Passeport sport en Nouvelle-Calédonie AE=CP 100 000 €
 
 <!-- tableau id=p072-t472 pages=72 -->
-Le dispositif relève des avenants annuels du protocole d’accord État / collectivités (avenant du 22 décembre 2003) et s’adresse à des  associations sportives. ACTION n° 04 : Sanitaire et social
+- **Titre** : Le dispositif relève des avenants annuels du protocole d’accord État / collectivités (avenant du 22 décembre 2003) et s’adresse à des  associations sportives. ACTION n° 04 : Sanitaire et social
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1926,10 +1839,8 @@ Le dispositif relève des avenants annuels du protocole d’accord État / colle
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p072-t610 pages=72 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1985,10 +1896,8 @@ Ces subventions sont attribuées à des associations œuvrant dans le secteur sa
 <!-- p. 74 -->
 <!-- entete-page: 74 Conditions de vie outre-mer Programme n° 123 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-### ACTION n° 05 : Culture, jeunesse et sports
-
 <!-- tableau id=p074-t177 pages=74 -->
-ACTION n° 05 : Culture, jeunesse et sports
+- **Titre** : ACTION n° 05 : Culture, jeunesse et sports
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1998,10 +1907,8 @@ ACTION n° 05 : Culture, jeunesse et sports
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p074-t315 pages=74 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2067,10 +1974,8 @@ Culture, jeunesse et sports
 <!-- p. 77 -->
 <!-- entete-page: PLF 2007 ANALYSE DES COÛTS Programme n° 123 Conditions de vie outre-mer 77 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p077-t171 pages=77 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2170,10 +2075,8 @@ La réflexion et le choix des objectifs et des indicateurs de performance pour l
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p083-t255 pages=83 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2183,10 +2086,8 @@ La réflexion et le choix des objectifs et des indicateurs de performance pour l
 | Totaux |  | 67 640 748 | 22 086 200 | 8 650 000 | 310 656 198 | 409 033 146 | 643 250 |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p083-t403 pages=83 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2201,10 +2102,8 @@ La réflexion et le choix des objectifs et des indicateurs de performance pour l
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p084-t255 pages=84 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2214,10 +2113,8 @@ La réflexion et le choix des objectifs et des indicateurs de performance pour l
 | Totaux |  | 65 232 478 | 17 952 340 | 6 933 750 | 311 228 818 | 401 347 386 | 630 000 |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p084-t402 pages=84 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2230,10 +2127,8 @@ La réflexion et le choix des objectifs et des indicateurs de performance pour l
 <!-- p. 85 -->
 <!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 160 Intégration et valorisation de l’outre-mer 85 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p085-t237 pages=85 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2259,10 +2154,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p086-t236 pages=86 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2393,10 +2286,8 @@ Cet objectif est rattaché à l’action « collectivités territoriales ». Le 
 
 - les crédits versés aux collectivités territoriales ultramarines gérés par le ministère de l’outre-mer ne représentent qu’une partie limitée des dotations et subventions qui leurs sont versées par l’Etat.
 
-### INDICATEUR 1.1 : Délai de notification aux collectivités du montant des dotations prévues au titre de l’année
-
 <!-- tableau id=p091-t387 pages=91 -->
-INDICATEUR 1.1 : Délai de notification aux collectivités du montant des dotations prévues au titre de l’année
+- **Titre** : INDICATEUR 1.1 : Délai de notification aux collectivités du montant des dotations prévues au titre de l’année
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2416,10 +2307,8 @@ Cet objectif est rattaché à l’action « collectivités territoriales ». Cet
 <!-- p. 92 -->
 <!-- entete-page: 92 Intégration et valorisation de l’outre-mer Programme n° 160 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
-### INDICATEUR 2.1 : Pourcentage de dossiers complets parvenus au ministère de l’outre-mer pour l’examen au comité des fonds de secours
-
 <!-- tableau id=p092-t155 pages=92 -->
-INDICATEUR 2.1 : Pourcentage de dossiers complets parvenus au ministère de l’outre-mer pour l’examen au comité des fonds de secours
+- **Titre** : INDICATEUR 2.1 : Pourcentage de dossiers complets parvenus au ministère de l’outre-mer pour l’examen au comité des fonds de secours
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2431,10 +2320,8 @@ Précisions méthodologiques Les éléments constitutifs d’un dossier de deman
 
 Cet objectif est rattaché à l’action « Soutien et état-major ». L’objectif reconnaît le ministère de l’outre-mer dans son rôle stratégique pour définir et adapter le cadre institutionnel et juridique de l'outre-mer et de représentation de l'Etat outre-mer. L’indicateur de performance associé mesure la qualité des prestations du ministère de l’outre-mer et sa réactivité en matière juridique au regard notamment de son positionnement interministériel.
 
-### INDICATEUR 3.1 : Taux de textes d’application des lois publiés dans les délais.
-
 <!-- tableau id=p092-t546 pages=92 -->
-INDICATEUR 3.1 : Taux de textes d’application des lois publiés dans les délais.
+- **Titre** : INDICATEUR 3.1 : Taux de textes d’application des lois publiés dans les délais.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2450,10 +2337,8 @@ Précisions méthodologiques Source des données : Dates de parution au Journal 
 
 Cet objectif est rattaché à l’action « Soutien et état-major ». La gestion des ressources humaines au ministère de l’outre-mer présente la particularité de s’appuyer sur des corps propres  aux effectifs réduits, d’où la difficulté d’offrir aux agents de larges possibilités de mutation. Néanmoins la mobilité  géographique et fonctionnelle des personnels est jugée souhaitable pour l’enrichissement des compétences.
 
-### INDICATEUR 4.1 : Taux de mobilité des agents de l’administration centrale après plus de trois ans au même poste
-
 <!-- tableau id=p093-t286 pages=93 -->
-INDICATEUR 4.1 : Taux de mobilité des agents de l’administration centrale après plus de trois ans au même poste
+- **Titre** : INDICATEUR 4.1 : Taux de mobilité des agents de l’administration centrale après plus de trois ans au même poste
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2464,10 +2349,8 @@ Précisions méthodologiques Source de données : données du bureau des ressour
 
 L’objectif consiste à maintenir, en matière de fonctionnement, le niveau des prestations en maîtrisant le coût par agent malgré l’augmentation des prix en métropole et outre-mer. Les leviers d’action pour y parvenir résident, notamment, dans la rationalisation des processus des achats et du développement de l’utilisation des technologies de l’informatique et des télécommunications.
 
-### INDICATEUR 5.1 : Coût de fonctionnement par équivalent temps plein travaillé du plafond d’emploi ministériel (hors SMA)
-
 <!-- tableau id=p093-t573 pages=93 -->
-INDICATEUR 5.1 : Coût de fonctionnement par équivalent temps plein travaillé du plafond d’emploi ministériel (hors SMA)
+- **Titre** : INDICATEUR 5.1 : Coût de fonctionnement par équivalent temps plein travaillé du plafond d’emploi ministériel (hors SMA)
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2481,10 +2364,8 @@ Précisions méthodologiques Source des données : données budgétaires du Proj
 
 # JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p094-t221 pages=94 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2494,10 +2375,8 @@ Précisions méthodologiques Source des données : données budgétaires du Proj
 | Totaux |  | 67 640 748 | 341 392 398 | 409 033 146 | 67 640 748 | 344 790 398 | 412 431 146 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p094-t383 pages=94 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -2517,10 +2396,8 @@ DÉPENSES DE PERSONNEL
 
 ### ÉLÉMENTS SUR LES EFFETS DE STRUCTURE
 
-### STRUCTURE DES EMPLOIS
-
 <!-- tableau id=p094-t648 pages=94 -->
-STRUCTURE DES EMPLOIS
+- **Titre** : STRUCTURE DES EMPLOIS
 
 | Catégorie | %/total | Coût moyen indiciaire | Coût moyen indemnitaire |
 | --- | --- | --- | --- |
@@ -2576,10 +2453,8 @@ Une enveloppe pour les mesures catégorielles de 280.000 € hors CAS pensions a
 
 Une enveloppe de 200.000€ est prévue pour financer la réforme de l’administration centrale du ministère de l’outre-mer. Cette réforme effectuée à effectif constant, nécessite des requalifications d’emplois et notamment la création d’un poste de secrétaire général, d’un poste de chef de service et d’un poste de sous-directeur. La mise en œuvre de cette mesure de modernisation s’appuie notamment sur les préconisations de la Cour des comptes et vise à adapter l’administration centrale à ses missions.
 
-### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p096-t397 pages=96 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -2598,10 +2473,8 @@ Prestations sociales et aides sociales aux agents défavorisés ou en difficult�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Collectivités territoriales
-
 <!-- tableau id=p097-t231 pages=97 -->
-ACTION n° 01 : Collectivités territoriales
+- **Titre** : ACTION n° 01 : Collectivités territoriales
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2611,10 +2484,8 @@ ACTION n° 01 : Collectivités territoriales
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p097-t369 pages=97 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2689,10 +2560,8 @@ Il s’agit de la dotation globale de développement économique (DGDE) versée 
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p099-t683 pages=99 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2706,10 +2575,8 @@ Ces crédits sont destinés à financer la participation du ministère de l’ou
 <!-- p. 100 -->
 <!-- entete-page: 100 Intégration et valorisation de l’outre-mer Programme n° 160 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p100-t204 pages=100 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2733,10 +2600,8 @@ La loi du 13 décembre 2000 d’orientation pour l’outre-mer a créé quatre f
 
 La totalité des effectifs civils et militaires (hors SMA) a été positionnée sur le programme 3 et l’action 03 : soutien et état-major. La ventilation des personnels dans les actions n’interviendra que pour le contrôle de gestion et la définition du coût des différents programmes  et actions dans le cadre de la comptabilité analytique selon les clés de répartition validées. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p100-t742 pages=100 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2798,10 +2663,8 @@ Il s’agit des :
 
 - dépenses liées à l’organisation de l’arbre de noël du ministère (spectacle, cadeaux et goûter). Bénéficiaires 2005 de ces crédits (en équivalence) Restauration : 163 agents ; Prestations fonction publique : 32 agents ; Prestations sociales ADOSOM : 277 agents ; Arbre de noël : 208 enfants.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p102-t690 pages=102 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2850,10 +2713,8 @@ Soutien et état-major
 
 CONDITIONS DE VIE OUTRE-MER
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p104-t601 pages=104 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

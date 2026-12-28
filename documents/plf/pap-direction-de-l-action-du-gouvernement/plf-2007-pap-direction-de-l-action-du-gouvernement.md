@@ -232,10 +232,8 @@ Les moyens consacrés aux actions d’information et de renseignement administra
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p016-t255 pages=16 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -252,10 +250,8 @@ Les moyens consacrés aux actions d’information et de renseignement administra
 | Totaux |  | 162 503 071 | 143 013 781 | 61 343 400 | 16 836 000 | 383 696 252 | 243 220 |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p016-t515 pages=16 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -277,10 +273,8 @@ Les moyens consacrés aux actions d’information et de renseignement administra
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p017-t255 pages=17 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -298,10 +292,8 @@ Les moyens consacrés aux actions d’information et de renseignement administra
 | Totaux |  | 181 002 499 | 147 356 689 | 51 498 303 | 18 252 453 | 398 109 944 | 279 800 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p017-t527 pages=17 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -322,10 +314,8 @@ Les moyens consacrés aux actions d’information et de renseignement administra
 <!-- p. 18 -->
 <!-- entete-page: 18 Coordination du travail gouvernemental Programme n° 129 CRÉDITS DU PROGRAMME PLF 2007 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p018-t237 pages=18 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -353,10 +343,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p019-t236 pages=19 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -730,10 +718,8 @@ Précisions méthodologiques : Sources des données : enquêtes quantitatives au
 
 En vue d’apprécier l’efficience de la gestion assurée par la DSAF, trois indicateurs visent à mesurer la performance des fonctions transversales assurées par cette direction :
 
-## INDICATEUR 2.1 : Economies réalisées par la globalisation des achats
-
 <!-- tableau id=p029-t747 pages=29 -->
-INDICATEUR 2.1 : Economies réalisées par la globalisation des achats
+- **Titre** : INDICATEUR 2.1 : Economies réalisées par la globalisation des achats
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -759,10 +745,8 @@ Précisions méthodologiques : Cet indicateur vise à mesurer la réduction du c
 
 - téléphonie.
 
-## INDICATEUR 2.2 : Dépenses immobilières par m²
-
 <!-- tableau id=p030-t520 pages=30 -->
-INDICATEUR 2.2 : Dépenses immobilières par m²
+- **Titre** : INDICATEUR 2.2 : Dépenses immobilières par m²
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -788,10 +772,8 @@ L'utilisation exclusive des marchés d'entretien des bâtiments conduit à payer
 
 - la mutualisation des travaux au sein du périmètre des services du Premier ministre dans un souci de rationalisation et d'économies.
 
-## INDICATEUR 2.3 : Effectifs gérés (en nombre d’agents) par gestionnaire de ressources humaines
-
 <!-- tableau id=p031-t232 pages=31 -->
-INDICATEUR 2.3 : Effectifs gérés (en nombre d’agents) par gestionnaire de ressources humaines
+- **Titre** : INDICATEUR 2.3 : Effectifs gérés (en nombre d’agents) par gestionnaire de ressources humaines
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -802,10 +784,8 @@ Précisions méthodologiques : Cet indicateur rapporte l’effectif géré par l
 
 L’accès au droit, la pédagogie du droit, la reconnaissance des droits, l’appel à la notion d’équité et donc à l’écoute, sont des éléments du lien civique et républicain qui favorisent la cohésion sociale. Le Médiateur de la République, par l’accès au droit, vise à mettre à la disposition des citoyens des lieux où ils peuvent obtenir une information générale sur leurs droits et obligations ainsi qu’une assistance et un accompagnement dans leurs relations avec l’administration.
 
-## INDICATEUR 3.1 : Pourcentage de dossiers traités en moins de 130 jours
-
 <!-- tableau id=p031-t679 pages=31 -->
-INDICATEUR 3.1 : Pourcentage de dossiers traités en moins de 130 jours
+- **Titre** : INDICATEUR 3.1 : Pourcentage de dossiers traités en moins de 130 jours
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -821,10 +801,8 @@ Précisions méthodologiques : Données de base : de l’enregistrement du premi
 
 Le décret portant création du Centre d’analyse stratégique confie à cet organisme une mission « d’expertise et d’aide à la décision pour la conduite des politiques publiques ». A cette fin, le Centre d’analyse stratégique élabore, soit à la demande du Premier ministre, soit de sa propre initiative dans le cadre d’un programme de travail annuel, des rapports, recommandations et avis.
 
-## INDICATEUR 4.1 : Taux de publications présentées dans les délais fixés, soit par le Premier ministre, soit par le programme de travail
-
 <!-- tableau id=p032-t294 pages=32 -->
-INDICATEUR 4.1 : Taux de publications présentées dans les délais fixés, soit par le Premier ministre, soit par le programme de travail
+- **Titre** : INDICATEUR 4.1 : Taux de publications présentées dans les délais fixés, soit par le Premier ministre, soit par le programme de travail
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -837,10 +815,8 @@ L’action du Centre d’analyse stratégique s’inscrit d’abord dans l’hor
 
 - L’indicateur est calculé selon les modalités suivantes : le numérateur indique le nombre de publications que le Centre d’analyse stratégique a produites dans les échéances fixées par l’autorité qui l’a saisi ou par son programme de travail. Au dénominateur figure le nombre total des publications produites durant l’exercice.
 
-## INDICATEUR 4.2 : Diffusion électronique des travaux du CAS
-
 <!-- tableau id=p032-t489 pages=32 -->
-INDICATEUR 4.2 : Diffusion électronique des travaux du CAS
+- **Titre** : INDICATEUR 4.2 : Diffusion électronique des travaux du CAS
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -858,10 +834,8 @@ Le SGDN assure la coordination interministérielle de la sécurité et de la dé
 <!-- p. 33 -->
 <!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 33 -->
 
-## INDICATEUR 5.1 : Maturité globale en sécurité des systèmes d’information de l’Etat
-
 <!-- tableau id=p033-t167 pages=33 -->
-INDICATEUR 5.1 : Maturité globale en sécurité des systèmes d’information de l’Etat
+- **Titre** : INDICATEUR 5.1 : Maturité globale en sécurité des systèmes d’information de l’Etat
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -872,10 +846,8 @@ Précisions méthodologiques Source de données : Les données de base sont les 
 
 L’année 2005 a été marquée par le lancement, le 31 mars, de la télévision numérique terrestre (TNT), avec une desserte qui a atteint 50 % de la population métropolitaine dès octobre 2005. Fruit des multiples travaux conduits au cours des années antérieures, notamment par le Conseil supérieur de l’audiovisuel (CSA), ce triplement de l’offre de chaînes gratuites a donné lieu à un vif engouement dans les zones desservies et ce succès a suscité de fortes attentes dans le reste du territoire. Dans ce contexte, l’accès rapide de l’ensemble de nos concitoyens aux programmes de la TNT, dont les conditions ont été identifiées en octobre 2005 dans un rapport établi à la demande du Premier ministre conjointement par le CSA et par la Direction du développement des médias (DDM), constitue un objectif prioritaire du Gouvernement. Même si l’atteinte des cibles fixées dépend désormais pour une large part des coordinations internationales de fréquences conduites sous l’égide du ministère de l’Industrie, cet objectif a été retenu comme objectif transversal pour le programme 129 « coordination du travail gouvernemental », dès lors que sa poursuite continue à mobiliser fortement les effectifs et les crédits du CSA et, au travers notamment de la préparation de la législation et de la réglementation nécessaires, ceux de la DDM.
 
-## INDICATEUR 6.1 : Déploiement de la télévision numérique terrestre (TNT) sur le territoire métropolitain
-
 <!-- tableau id=p033-t644 pages=33 -->
-INDICATEUR 6.1 : Déploiement de la télévision numérique terrestre (TNT) sur le territoire métropolitain
+- **Titre** : INDICATEUR 6.1 : Déploiement de la télévision numérique terrestre (TNT) sur le territoire métropolitain
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -895,10 +867,8 @@ INDICATEUR 6.1 : Déploiement de la télévision numérique terrestre (TNT) sur 
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p035-t221 pages=35 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -915,10 +885,8 @@ INDICATEUR 6.1 : Déploiement de la télévision numérique terrestre (TNT) sur 
 | Totaux |  | 162 503 071 | 221 193 181 | 383 696 252 | 162 503 071 | 195 771 270 | 358 274 341 |
 <!-- /tableau -->
 
-## DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p035-t514 pages=35 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Exécution › 2005 | Emplois exprimés en ETPT | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés › pour | Emplois exprimés en ETPT › Demandés › 2007 |  | Variation › 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -941,7 +909,7 @@ DÉPENSES DE PERSONNEL
 ## ÉLÉMENTS SUR LES EFFETS DE STRUCTURE
 
 <!-- tableau id=p036-t175 pages=36 -->
-Le programme « coordination du travail gouvernemental » comprend 2 531 ETPT dont 1 802 agents titulaires et 729 agents contractuels. Les titulaires sont répartis comme suit :
+- **Titre** : Le programme « coordination du travail gouvernemental » comprend 2 531 ETPT dont 1 802 agents titulaires et 729 agents contractuels. Les titulaires sont répartis comme suit :
 
 | Catégorie | A+ | A | B | C |
 | --- | --- | --- | --- | --- |
@@ -993,10 +961,8 @@ Collaborations à l’acte ou à la tâche : Le tableau suivant, donne à titre 
 | › Action 06 : Instances indépendantes | 698 234 € | CIVS : 568 264 € CNCDH : 39 000 € |
 <!-- /tableau -->
 
-## EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p038-t317 pages=38 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -1042,7 +1008,7 @@ Au sein du programme se distinguent d’une part, l’ensemble des services conc
 <!-- entete-page: 40 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p040-t184 pages=40 -->
-VENTILATION DES EMPLOIS - PLAFOND 2007
+- **Titre** : VENTILATION DES EMPLOIS - PLAFOND 2007
 
 | Mission : Direction de l'action du Gouvernement | Nombre d'ETPT | A+ | A | Catégories B | d'emplois C | Contractuels |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1094,7 +1060,7 @@ VENTILATION DES EMPLOIS - PLAFOND 2007
 ## Prestations sociales
 
 <!-- tableau id=p041-t254 pages=41 -->
-Le montant global des prestations sociales s’élève à 1 910 000 €. Prestations sociales prises en charge par l’Etat (hors famille) : Ces prestations se répartissent comme suit :
+- **Titre** : Le montant global des prestations sociales s’élève à 1 910 000 €. Prestations sociales prises en charge par l’Etat (hors famille) : Ces prestations se répartissent comme suit :
 
 | Nature de la prestation : | Nombre de bénéficiaires : | Coûts : |
 | --- | --- | --- |
@@ -1125,10 +1091,8 @@ Ces prestations sont calculées sur la base de la moyenne observée les années 
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Coordination du travail gouvernemental
-
 <!-- tableau id=p043-t231 pages=43 -->
-ACTION n° 01 : Coordination du travail gouvernemental
+- **Titre** : ACTION n° 01 : Coordination du travail gouvernemental
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1140,10 +1104,8 @@ ACTION n° 01 : Coordination du travail gouvernemental
 
 La ventilation des effectifs est détaillée dans le tableau « VENTILATION DES EMPLOIS - PLAFOND 2007 ». JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p043-t438 pages=43 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1163,10 +1125,8 @@ Elles ne comprennent pas la part des prévisions des dépenses en termes de pers
 
 - Les crédits de fonctionnement du Secrétariat général du Gouvernement et du Secrétariat général de l’administration sont inscrits à l’action n°10 Soutien.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p044-t230 pages=44 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1199,10 +1159,8 @@ Les crédits d’intervention sont destinés aux subventions aux fondations et a
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p045-t171 pages=45 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1245,10 +1203,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Les crédits destinés au financement d’actions liées à la sécurité extérieure et intérieure de l’Etat sont stables par rapport au PLF 2006 (41,69 M€) et concernent principalement (36 M€) la Direction générale de la sécurité extérieure. Les crédits du Groupement interministériel de contrôle (5,19 M€) couvrent à hauteur de 4,59 M€ des dépenses de personnel et de fonctionnement courant de l’organisme, ainsi que la rémunération des prestations fournies par les opérateurs de téléphonie mobile. Seules les dépenses à caractère sensible (0,6 M€) sont financées sur fonds spéciaux.
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p046-t376 pages=46 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1273,10 +1229,8 @@ Secrétariat général de la défense nationale (SGDN) : Le budget d’investiss
 
 300 000 € (CP) correspondent à la participation du SGDN aux travaux de rénovation du restaurant inter-administratif de La Tour-Maubourg. 2 000 000 € (CP) seront consacrés à un programme interministériel. Produits de sécurité. L’année 2007 sera en outre marquée par le lancement d’un programme de développement des produits de sécurité informatique. 35 000 000 € (AE) et 6 000 000 € (CP) serviront à financer ce programme à vocation interministérielle qui profitera à l’ensemble des systèmes d’information gouvernementaux.
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p047-t281 pages=47 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1296,10 +1250,8 @@ Secrétariat général de la défense nationale (SGDN) : 716 000 € (CP) doiven
 
 La ventilation des effectifs est détaillée dans le tableau « VENTILATION DES EMPLOIS - PLAFOND 2007 ». JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p047-t680 pages=47 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1336,7 +1288,7 @@ L'article 5 de la décision 56/2004 du 7 avril 2004 du Secrétariat général du
 ## 4. Dépenses immobilières
 
 <!-- tableau id=p048-t503 pages=48 -->
-Le loyer budgétaire de l’immeuble du 2 boulevard Diderot 75012 PARIS, occupé par le SGAE (3 765 m²), s’élève à 981 180 €. ACTION n° 04 : Coordination sectorielle
+- **Titre** : Le loyer budgétaire de l’immeuble du 2 boulevard Diderot 75012 PARIS, occupé par le SGAE (3 765 m²), s’élève à 981 180 €. ACTION n° 04 : Coordination sectorielle
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1347,7 +1299,7 @@ Le loyer budgétaire de l’immeuble du 2 boulevard Diderot 75012 PARIS, occupé
 ## VENTILATION DES EFFECTIFS
 
 <!-- tableau id=p048-t694 pages=48 -->
-La ventilation des effectifs est détaillée dans le tableau « VENTILATION DES EMPLOIS - PLAFOND 2007 ». ACTION n° 06 : Instances indépendantes
+- **Titre** : La ventilation des effectifs est détaillée dans le tableau « VENTILATION DES EMPLOIS - PLAFOND 2007 ». ACTION n° 06 : Instances indépendantes
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1364,10 +1316,8 @@ La ventilation des effectifs est détaillée dans le tableau « VENTILATION DES 
 
 - Autres commissions et comités La ventilation des effectifs est détaillée dans le tableau « VENTILATION DES EMPLOIS - PLAFOND 2007 ». JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p049-t433 pages=49 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1410,10 +1360,8 @@ Les dépenses de fonctionnement de la CADA (30 000 €) sont consacrées au trai
 
 La ventilation des effectifs est détaillée dans le tableau « VENTILATION DES EMPLOIS - PLAFOND 2007 ». JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p050-t611 pages=50 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1437,10 +1385,8 @@ Les crédits de fonctionnement correspondant à ces dépenses s’élèvent à 1
 
 Les crédits de fonctionnement correspondant à ces dépenses s’élèvent à 1 290 000 €  et recouvrent des dépenses d’achats divers (60 000 €), de services extérieurs (280 000 €) dont 30 000 € pour le congrès européen des Médiateurs de Strasbourg en octobre 2007, et d’autres services extérieurs (950 000 €).
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p051-t268 pages=51 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1461,10 +1407,8 @@ Les crédits d’investissement correspondant à ces dépenses s’élèvent à 
 
 La ventilation des effectifs est détaillée dans le tableau « VENTILATION DES EMPLOIS - PLAFOND 2007 ». JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p051-t670 pages=51 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1526,10 +1470,8 @@ Les crédits du titre 2, d’un montant de 16,71 M€ pour 2007, hors CAS-pensio
 
 - des agents percevant des allocations de retour à l’emploi. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p053-t273 pages=53 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1546,10 +1488,8 @@ Les crédits de fonctionnement demandés pour le CSA dans le projet de loi de fi
 
 - enfin, à hauteur de 2,820 M€ aux dépenses d’études, aux dépenses de traduction des programmes diffusés en langues étrangères relevant de la compétence de la France et aux dépenses de fonctionnement courant (action sociale, affranchissements, documentation, formation, impressions, missions, télécommunications, etc.).
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p053-t580 pages=53 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1572,10 +1512,8 @@ Les crédits d’investissement demandés pour le CSA dans le projet de loi de f
 
 La ventilation des effectifs est détaillée dans le tableau « VENTILATION DES EMPLOIS - PLAFOND 2007 ». JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p054-t292 pages=54 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1604,10 +1542,8 @@ Les services soutenus par la direction des services administratifs et financiers
 <!-- p. 55 -->
 <!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 55 -->
 
-## - le petit investissement
-
 <!-- tableau id=p055-t139 pages=55 -->
-\-  le petit investissement
+- **Titre** : -  le petit investissement
 
 |  | AE 2007 | CP 2007 | Budgétisation |
 | --- | --- | --- | --- |
@@ -1699,10 +1635,8 @@ L’hôtel Matignon, résidence du Premier ministre, ne fait pas l’objet d’u
 
 - les réparations civiles et frais de justice : 300 000 € (AE et CP)
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p057-t358 pages=57 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1726,10 +1660,8 @@ Les crédits d’investissement  sont destinés à couvrir :
 <!-- p. 58 -->
 <!-- entete-page: 58 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p058-t141 pages=58 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1749,10 +1681,8 @@ Les crédits sont destinés aux subventions à quatre associations oeuvrant en m
 
 La ventilation des effectifs est détaillée dans le tableau « VENTILATION DES EMPLOIS - PLAFOND 2007 ». JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p058-t526 pages=58 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1803,10 +1733,8 @@ Les crédits de fonctionnement du Conseil d’orientation des retraites s’él�
 
 Les crédits de fonctionnement du Conseil d’analyse de la société s’élèvent à 0,092 M€ en AE et en CP, dont 0,090 M€ de dépenses de fonctionnement courant, et 0,002 M€ de dépenses informatiques. Les dépenses de fonctionnement courant sont consacrées aux travaux d’impression (0,027 M€), aux études (0,013 M€), aux frais de déplacement (0,010 M€) et aux autres frais de fonctionnement ordinaire (0,040 M€).
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p060-t421 pages=60 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1833,10 +1761,8 @@ Les montants indiqués dans les colonnes 1, 2 et 3 comprennent les engagements d
 
 # OPÉRATEURS
 
-## RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p062-t221 pages=62 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2005 Autorisations d’engagement | Crédits de paiement | Autorisations d’engagement | LFI 2006 Crédits de paiement | Autorisations d’engagement | PLF 2007 Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1846,10 +1772,8 @@ RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 | Totaux |  |  | 6 153 830 | 6 153 830 | 6 294 873 | 6 294 873 |
 <!-- /tableau -->
 
-## CONSOLIDATION DES EMPLOIS
-
 <!-- tableau id=p062-t398 pages=62 -->
-CONSOLIDATION DES EMPLOIS
+- **Titre** : CONSOLIDATION DES EMPLOIS
 
 |  | Exécution 2005 | Prévision 2006 | Prévision 2007 |
 | --- | --- | --- | --- |
@@ -1857,10 +1781,8 @@ CONSOLIDATION DES EMPLOIS
 | Emplois (ETPT) rémunérés par les opérateurs hors plafond d’emplois du ministère |  | 70 | 75 |
 <!-- /tableau -->
 
-## 2005 / EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p062-t613 pages=62 -->
-2005 / EMPLOIS DES OPÉRATEURS
+- **Titre** : 2005 / EMPLOIS DES OPÉRATEURS
 
 |  | ETPT | ETP (à défaut) | Effectifs employés (à défaut) |
 | --- | --- | --- | --- |
@@ -1877,10 +1799,9 @@ CONSOLIDATION DES EMPLOIS
 
 Missions de l’IHEDN : Donner dans des sessions nationales ou régionales, à des responsables de haut niveau de différents secteurs d’activités, une information approfondie sur les grands problèmes qui intéressent la défense ; Soutenir, dans ces domaines, l’activité de ces personnalités devenues anciens auditeurs ; Conduire ou susciter des études ou des recherches concernant la Défense ; Apporter son concours, dans le domaine de la Défense, aux universités et organismes ayant vocation à l’enseignement, à l’information, aux études et aux recherches ; Recevoir les Instituts et Collèges étrangers en vue de les informer sur la politique de Défense de la France.
 
-## FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p063-t370 pages=63 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p063-t370 pages=63 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action intéressée ou nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | PLF 2007 › Autorisations d’engagement | PLF 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1891,10 +1812,8 @@ FINANCEMENT DE L’ÉTAT
 | Total |  |  | 6 153 830 | 6 153 830 | 6 294 873 | 6 294 873 |
 <!-- /tableau -->
 
-## CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p063-t600 pages=63 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Exécution 2005 | Prévision 2006 | Prévision 2007 |
 | --- | --- | --- | --- |
@@ -1960,10 +1879,8 @@ Stratégie et prospective
 <!-- p. 65 -->
 <!-- entete-page: PLF 2007 Coordination du travail gouvernemental ANALYSE DES COÛTS Programme n° 129 65 -->
 
-## PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p065-t184 pages=65 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2144,10 +2061,8 @@ Le ministère de la fonction publique mène d’abord des actions importantes da
 
 ## 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-## 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p074-t255 pages=74 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2156,10 +2071,8 @@ Le ministère de la fonction publique mène d’abord des actions importantes da
 | Totaux |  | 1 200 000 | 160 939 286 | 10 257 041 | 2 703 707 | 175 100 034 | 0 |
 <!-- /tableau -->
 
-## 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p074-t390 pages=74 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2173,10 +2086,8 @@ Le ministère de la fonction publique mène d’abord des actions importantes da
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-## 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p075-t255 pages=75 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2185,10 +2096,8 @@ Le ministère de la fonction publique mène d’abord des actions importantes da
 | Totaux |  | 133 019 327 | 2 000 000 | 2 655 031 | 137 674 358 | 0 |
 <!-- /tableau -->
 
-## 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p075-t390 pages=75 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2200,10 +2109,8 @@ Le ministère de la fonction publique mène d’abord des actions importantes da
 <!-- p. 76 -->
 <!-- entete-page: 76 Fonction publique Programme n° 148 CRÉDITS DU PROGRAMME PLF 2007 -->
 
-## PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p076-t237 pages=76 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2227,10 +2134,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-## PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p077-t236 pages=77 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2302,10 +2207,8 @@ Cet objectif porte sur l’action du ministère de la fonction publique en mati�
 
 - Connaissance de l’emploi public et promotion de la gestion prévisionnelle des emplois, des effectifs et des compétences. La DGAFP a notamment pour mission d’assurer, en liaison avec l’observatoire de l’emploi public, la transparence sur l’emploi public.
 
-## INDICATEUR 1.1 : Transparence de l’emploi public pour les administrations de l’Etat.
-
 <!-- tableau id=p081-t413 pages=81 -->
-INDICATEUR 1.1 : Transparence de l’emploi public pour les administrations de l’Etat.
+- **Titre** : INDICATEUR 1.1 : Transparence de l’emploi public pour les administrations de l’Etat.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2331,10 +2234,8 @@ Précisions méthodologiques : Sources des données : Observatoire de l’emploi
 
 44 directeurs d’administration centrale issus de six ministères ont participé à cette expérimentation qui a été évaluée en avril 2005 par la Mission interministérielle de pilotage de l’encadrement supérieur (MIPES) mise en place auprès du directeur de cabinet du Premier ministre en octobre 2004. Cette expérimentation a été étendue à tous les directeurs d’administration centrale depuis le 1er janvier 2006. Après validation de cette dernière par la MIPES, une extension d’un dispositif équivalent devrait englober les chefs de services déconcentrés, les chefs de service et les sous-directeurs à partir de 2007. Cette extension pourrait, à nouveau, se décliner auprès de ministères expérimentateurs.
 
-## INDICATEUR 1.2 : Nombre de cadres concernés par le dispositif de rémunération à la performance
-
 <!-- tableau id=p082-t201 pages=82 -->
-INDICATEUR 1.2 : Nombre de cadres concernés par le dispositif de rémunération à la performance
+- **Titre** : INDICATEUR 1.2 : Nombre de cadres concernés par le dispositif de rémunération à la performance
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2347,10 +2248,8 @@ Cet objectif porte sur l’action du ministère en matière de maîtrise du coû
 
 - Optimisation de la formation initiale : Dépenses consacrées à la formation initiale dans les IRA et à l’ENA La DGAFP verse une subvention pour charge de service public à l’ENA et aux IRA qui permet notamment à ces établissements publics d’assurer leur mission principale : la formation initiale de l’encadrement supérieur et intermédiaire de l’Etat. La DGAFP souhaite donc suivre l’évolution du coût complet de formation d’un élève.
 
-## INDICATEUR 2.1 : Dépenses consacrées à la formation initiale dans les IRA.
-
 <!-- tableau id=p082-t573 pages=82 -->
-INDICATEUR 2.1 : Dépenses consacrées à la formation initiale dans les IRA.
+- **Titre** : INDICATEUR 2.1 : Dépenses consacrées à la formation initiale dans les IRA.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2362,10 +2261,8 @@ Précisions méthodologiques : La méthode retenue consiste à identifier, à pa
 <!-- p. 83 -->
 <!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 148 Fonction publique 83 -->
 
-## INDICATEUR 2.2 : Dépenses consacrées à la formation initiale à l’ENA
-
 <!-- tableau id=p083-t143 pages=83 -->
-INDICATEUR 2.2 : Dépenses consacrées à la formation initiale à l’ENA
+- **Titre** : INDICATEUR 2.2 : Dépenses consacrées à la formation initiale à l’ENA
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2378,10 +2275,8 @@ Cet objectif porte sur l’amélioration de la qualité du service rendu aux usa
 
 - Rationalisation des coûts de fonctionnement des restaurants inter administratifs Dans le cadre des circulaires « déconcentration » du Premier ministre des 16 juin et 19 octobre 2004 et du 2 janvier 2006, il a été prévu de confier aux préfets de région de nouvelles responsabilités en matière de restauration inter administrative. A ce titre, en vue d’optimiser le fonctionnement des restaurants inter administratifs, de nouvelles structures légères (plates formes) vont être placées auprès des préfets de région, et de nouveaux outils de gestion (guide méthodologique, indicateurs normés… ) et de pilotage (tableau de bord) mis à leur disposition. Ces derniers doivent conduire notamment à la rationalisation des coûts de fonctionnement des restaurants comme le prix de revient d’un repas produit et mis en distribution. Cette nouvelle responsabilisation des préfets de région fait l’objet d’une expérimentation à compter de 2006 dans la région Centre. Ce nouvel objectif se substitue à l’objectif relatif à la déconcentration de l’action sociale inscrit dans le PAP au titre de l’année 2006, en tant que l’expérimentation décrite ci-dessus contribue pour une part à la mise en place des conditions nécessaires et favorables à la poursuite de la déconcentration de l’action sociale.
 
-## INDICATEUR 3.1 : Pourcentage des restaurants inter-administratifs de la région Centre dont le coût de revient d’un repas est ajusté aux normes habituelles de la profession en matière de restauration collective
-
 <!-- tableau id=p083-t672 pages=83 -->
-INDICATEUR 3.1 : Pourcentage des restaurants inter-administratifs de la région Centre dont le coût de revient d’un repas est ajusté aux normes habituelles de la profession en matière de restauration collective
+- **Titre** : INDICATEUR 3.1 : Pourcentage des restaurants inter-administratifs de la région Centre dont le coût de revient d’un repas est ajusté aux normes habituelles de la profession en matière de restauration collective
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2397,10 +2292,8 @@ Ce dispositif fait actuellement l’objet d’une expérimentation en région Ce
 
 - Maîtrise des coûts de gestion des prestations d’action sociale La DGAFP fait appel à des prestataires extérieurs pour gérer certaines prestations d’action sociale interministérielle. Il convient donc de s’assurer que le coût de gestion facturé par ces prestataires à l’administration est maîtrisé.
 
-## INDICATEUR 3.2 : Coût de gestion du prestataire extérieur en charge de la gestion de certaines prestations d’action sociale.
-
 <!-- tableau id=p084-t273 pages=84 -->
-INDICATEUR 3.2 : Coût de gestion du prestataire extérieur en charge de la gestion de certaines prestations d’action sociale.
+- **Titre** : INDICATEUR 3.2 : Coût de gestion du prestataire extérieur en charge de la gestion de certaines prestations d’action sociale.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2426,10 +2319,8 @@ Précisions méthodologiques : Le coût de gestion correspond à la rémunérati
 
 # JUSTIFICATION AU PREMIER EURO
 
-## ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p085-t221 pages=85 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2438,10 +2329,8 @@ Précisions méthodologiques : Le coût de gestion correspond à la rémunérati
 | Totaux |  | 1 200 000 | 173 900 034 | 175 100 034 | 1 200 000 | 172 532 317 | 173 732 317 |
 <!-- /tableau -->
 
-## DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p085-t371 pages=85 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2459,10 +2348,8 @@ Dotation 2007 : 1 200 000 € A compter de 2007, une enveloppe de crédits de ti
 
 ## JUSTIFICATION PAR ACTION
 
-## ACTION n° 01 : Formation des fonctionnaires
-
 <!-- tableau id=p086-t231 pages=86 -->
-ACTION n° 01 : Formation des fonctionnaires
+- **Titre** : ACTION n° 01 : Formation des fonctionnaires
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2472,10 +2359,8 @@ ACTION n° 01 : Formation des fonctionnaires
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p086-t369 pages=86 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2521,10 +2406,8 @@ Dotation 2007 : 1 800 000 € En 2007, les crédits de communication et d’étu
 <!-- p. 88 -->
 <!-- entete-page: 88 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-## DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p088-t240 pages=88 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2557,10 +2440,8 @@ Dotation 2007 : 2 178 207 € L’attribution de subventions aux organisations s
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-## DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p089-t171 pages=89 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2607,10 +2488,8 @@ Dotation 2007 : 1 700 000 €
 
 Des crédits sont délégués chaque année aux vingt-six préfectures de région, afin de financer les projets d’action sociale initiés par les sections régionales interministérielles d’action sociale (SRIAS). Chaque SRIAS peut ainsi mettre en œuvre son propre programme d’action sociale au bénéfice des agents de l’Etat dans la région et répondre plus particulièrement aux besoins identifiés localement. Ces crédits délégués permettent, notamment, de financer des actions en faveur des enfants (ex : séjours d’enfants), en faveur des retraités, des actions d’information et de sensibilisation, ou encore des actions tendant à faciliter l’accès des agents de l’Etat aux pratiques et manifestations culturelles, sportives et de loisirs. La mise en place d’une nouvelle procédure budgétaire pour l’exercice 2007 dans le cadre du dialogue de gestion entre le DGAFP, responsable de budget opérationnel (BOP), et les unités opérationnelles (UO - préfectures de région), ainsi que les mesures d’application du décret relatif à l’action sociale devraient conduire à une amélioration du fonctionnement des SRIAS. De ce fait, les crédits consacrés aux SRIAS devraient être maintenus à leur niveau de la LFI 2006, soit 1,70 M€.
 
-## DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p091-t327 pages=91 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2632,10 +2511,8 @@ Dotation 2007 : 10 257 041 € en AE et 8 889 324 € en CP Dans le cadre du pro
 
 # OPÉRATEURS
 
-## RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p092-t221 pages=92 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Exécution 2005 Autorisations d’engagement | Crédits de paiement | Autorisations d’engagement | LFI 2006 Crédits de paiement | Autorisations d’engagement | PLF 2007 Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2645,10 +2522,8 @@ RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 | Totaux |  |  | 63 420 627 | 63 420 627 | 64 114 821 | 64 114 821 |
 <!-- /tableau -->
 
-## CONSOLIDATION DES EMPLOIS
-
 <!-- tableau id=p092-t398 pages=92 -->
-CONSOLIDATION DES EMPLOIS
+- **Titre** : CONSOLIDATION DES EMPLOIS
 
 |  | Exécution 2005 | Prévision 2006 | Prévision 2007 |
 | --- | --- | --- | --- |
@@ -2656,10 +2531,8 @@ CONSOLIDATION DES EMPLOIS
 | Emplois (ETPT) rémunérés par les opérateurs hors plafond d’emplois du ministère |  | 1 366 | 1 449 |
 <!-- /tableau -->
 
-## 2005 / EMPLOIS DES OPÉRATEURS
-
 <!-- tableau id=p092-t535 pages=92 -->
-2005 / EMPLOIS DES OPÉRATEURS
+- **Titre** : 2005 / EMPLOIS DES OPÉRATEURS
 
 |  | ETPT | ETP (à défaut) | Effectifs employés (à défaut) |
 | --- | --- | --- | --- |
@@ -2708,7 +2581,9 @@ Suite à la communication en conseil des ministres du 22 octobre 2003 qui en a f
 
 L’Ecole contribue à l’objectif 2 « Optimiser la formation des fonctionnaires » du programme « Fonction publique ». L’indicateur associé est le coût par élève de formation initiale. Le tableau présenté ci-dessous détaille la subvention pour 2007, justifiée au premier euro :
 
-<!-- tableau id=p094-t474 pages=94 unite="(En milliers  d’euros)" -->
+<!-- tableau id=p094-t474 pages=94 -->
+- **Unité** : (En milliers d’euros)
+
 |  | Charges de personnel | Dépenses de fonctionnement | Total par destination |
 | --- | --- | --- | --- |
 | Destination n°1 : Formation initiale | 11,7 | 1,9 | 13,6 |
@@ -2727,10 +2602,9 @@ La subvention au CEES sera financée par prélèvement sur le « fonds de roulem
 <!-- p. 95 -->
 <!-- entete-page: PLF 2007 OPÉRATEURS Programme n° 148 Fonction publique 95 -->
 
-## FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p095-t150 pages=95 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p095-t150 pages=95 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action intéressée ou nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | PLF 2007 › Autorisations d’engagement | PLF 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2744,7 +2618,7 @@ FINANCEMENT DE L’ÉTAT
 ## 2006 / BUDGET PRÉVISIONNEL DE L’OPÉRATEUR (BUDGET DE FONCTIONNEMENT)
 
 <!-- tableau id=p095-t377 pages=95 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -2772,10 +2646,8 @@ La différence entre les ressources de l’opérateur et ses dépenses sera couv
 <!-- p. 96 -->
 <!-- entete-page: 96 Fonction publique Programme n° 148 OPÉRATEURS PLF 2007 -->
 
-## CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p096-t147 pages=96 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Exécution 2005 | Prévision 2006 | Prévision 2007 |
 | --- | --- | --- | --- |
@@ -2815,7 +2687,7 @@ Ces enquêtes ont été effectuées auprès de deux instituts en 2004 (IRA de Ba
 <!-- entete-page: 98 Fonction publique Programme n° 148 OPÉRATEURS PLF 2007 -->
 
 <!-- tableau id=p098-t143 pages=98 -->
-Indicateur n° 2 : Enquête annuelle externe auprès des anciens élèves des IRA.
+- **Titre** : Indicateur n° 2 : Enquête annuelle externe auprès des anciens élèves des IRA.
 
 |  | Unités |  | 2004 › Réalisation | 2005 › Prévision | 2005 › Réalisation | 2006 › Prévision | 2007 › Prévision | 2007 › cible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2835,10 +2707,9 @@ Les premières données disponibles délivrées en 2006 traduisent le taux de sa
 
 Précisions méthodologiques : Sources des données : bureau du recrutement et de la formation de la DGAFP (FP5) Le délai est calculé entre la date de lancement des inscriptions et celle du début de la formation. Il faut souligner que ce délai inclut les deux mois de préavis obligatoire permettant aux lauréats de quitter leur employeur.
 
-## FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p098-t541 pages=98 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p098-t541 pages=98 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action intéressée ou nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | PLF 2007 › Autorisations d’engagement | PLF 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2855,7 +2726,7 @@ FINANCEMENT DE L’ÉTAT
 ## 2006 / BUDGET PRÉVISIONNEL DE L’OPÉRATEUR (BUDGET DE FONCTIONNEMENT)
 
 <!-- tableau id=p099-t163 pages=99 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -2865,7 +2736,7 @@ Ressources de l’opérateur (En milliers d’euros)
 L'écart constaté entre le montant LFI et le montant inscrit dans les budgets prévisionnels au titre des subventions de l'Etat résulte des modalités de notifications suivantes : le niveau de l'enveloppe attribuée pour l'année N à chacun des IRA est notifié en deux temps. Une première notification, légèrement inférieure à la demande inscrite au titre du PLF de l'année N, intervient avant l'établissement du budget prévisionnel des instituts en octobre de l'année N-1, et la seconde, correspondante à la totalité de l'enveloppe annuelle attribuée aux IRA au titre de l'année N, avant le vote des deuxièmes décisions budgétaires modificatives en septembre de l'année N. Il convient de relever que la subvention allouée par l’État représente 95 % des ressources des opérateurs que sont les IRA. Leurs ressources propres sont pour l’essentiel issues des prestations de service en matière de formation continue.
 
 <!-- tableau id=p099-t398 pages=99 -->
-Dépenses de l’opérateur (En milliers  d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers  d’euros)
 
 | Destination | Personnel | Fonctionnement | Investissement | Totaux |
 | --- | --- | --- | --- | --- |
@@ -2880,10 +2751,8 @@ La différence entre les ressources des opérateurs et leurs dépenses sera couv
 <!-- p. 100 -->
 <!-- entete-page: 100 Fonction publique Programme n° 148 OPÉRATEURS PLF 2007 -->
 
-## CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p100-t147 pages=100 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Exécution 2005 | Prévision 2006 | Prévision 2007 |
 | --- | --- | --- | --- |
@@ -2932,10 +2801,8 @@ Action sociale interministérielle
 <!-- p. 102 -->
 <!-- entete-page: 102 Fonction publique Programme n° 148 ANALYSE DES COÛTS PLF 2007 -->
 
-## PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p102-t212 pages=102 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2007 après ventilation (y c. fonds de concours) | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- |

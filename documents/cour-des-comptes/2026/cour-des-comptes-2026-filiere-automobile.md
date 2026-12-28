@@ -26,7 +26,6 @@ errata: []
 ###### Avril 2026
 
 <!-- p. 3 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ## Sommaire
 
@@ -63,7 +62,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 <!-- sommaire -->
 - CHAPITRE III DES SOUTIENS PUBLICS QUI NE PARVIENNENT PAS À ENRAYER LE DÉCLIN DE LA FILIÈRE — p. 71
@@ -83,7 +81,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ## Procédures et méthodes
 
@@ -105,7 +102,6 @@ La Cour des comptes a ainsi été saisie par le président de la commission des 
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 Par une lettre de cadrage datée du 12 mai 2025, le Premier président a précisé le périmètre et
 
@@ -124,7 +120,6 @@ Il a été examiné et approuvé, le 24 février 2026, par le comité du rapport
 Les rapports publics de la Cour des comptes sont accessibles en ligne sur le site internet de la Cour et des chambres régionales et territoriales des comptes : www.ccomptes.fr.
 
 <!-- p. 7 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ## Synthèse
 
@@ -150,7 +145,6 @@ La filière française représente un pan important de l’emploi industriel et 
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 L’industrie automobile française a produit 23 Md€ de valeur ajoutée en 2023, soit 11 % de la valeur ajoutée de l’industrie manufacturière. L’ensemble de la filière, qui inclut aussi des segments non industriels comme l’ingénierie, la recherche-développement ou des services de mobilité automobile proposés par les grands constructeurs, a généré 31,2 Md€ de valeur ajoutée en 2023 soit 1,1 % du produit intérieur brut national.
 
@@ -167,7 +161,6 @@ Enfin, en complément des constructeurs et équipementiers, ont émergé de nouv
 La transformation de la filière est d’autant plus complexe que le retard technologique européen sur la batterie, élément essentiel du véhicule électrique, est difficile à résorber. Le coût de production est en effet structurellement plus élevé en Europe (disponibilité des métaux critiques et prix élevés de l’énergie). À ces difficultés du côté de l’offre s’ajoute une demande encore faible pour les véhicules électriques, en raison notamment du prix à l’achat d’autant plus élevé que les constructeurs, en France, se sont positionnés sur des véhicules haut de gamme.
 
 <!-- p. 9 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 SYNTHÈSE
 
@@ -175,7 +168,6 @@ SYNTHÈSE
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ###### Une stratégie de l’État dont les différents objectifs doivent être hiérarchisés
 
@@ -192,7 +184,6 @@ Le risque est en outre aggravé par les relations complexes entre constructeurs 
 Le montant des soutiens accordés à la filière entre 2018 et 2024 est important : 9,4 Md€ de manière indirecte (soutiens à la demande), à travers les dispositifs d’aides orientés vers les consommateurs tels que la prime à la conversion, le bonus écologique et le leasing social, qui bénéficient à la filière en France mais également aux importations de véhicules ; environ 8,2 Md€ de soutiens à l’offre, répartis entre plus de 5 Md€ de subventions et avances remboursables bénéficiant directement aux entreprises, plus de 2,2 Md€ de dépenses fiscales, venant notamment soutenir la recherche à travers le crédit d’impôt recherche (1,8 Md€ sur 2018-2022), et près d’1 Md€ d’aides à l’emploi.
 
 <!-- p. 11 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 SYNTHÈSE
 
@@ -212,7 +203,6 @@ Par ailleurs, le marché de l’occasion, qui constitue 75 % des achats de véhi
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ###### Un retard dans la trajectoire de verdissement des flottes d’entreprises
 
@@ -229,7 +219,6 @@ Les aides budgétaires n’ont cependant pas évité trois écueils. Malgré une
 L'émergence de l'industrie de la batterie, appuyée sur un soutien public massif, est incontestable, même si la phase d’industrialisation est loin d’être achevée. Les financements publics auraient eu, selon le secrétariat général pour l’investissement (SGPI), un effet de levier sur les investissements et soutenu des innovations de rupture, permettant d’accompagner un début de rattrapage technologique. Toutefois, les dispositifs de soutien à l'offre pour la filière automobile « historique » ont des effets difficilement perceptibles sur la production de véhicules
 
 <!-- p. 13 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 SYNTHÈSE
 
@@ -242,7 +231,6 @@ Les dispositifs de soutien à la filière n’ont à ce stade pas permis de comb
 [^3]: 3 Norme européenne qui s’applique depuis le 1er janvier 2021 et impose aux constructeurs automobiles européens un taux maximum de CO2 émis pour les véhicules neufs.
 
 <!-- p. 15 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ## Récapitulatif des recommandations
 
@@ -259,7 +247,6 @@ Les dispositifs de soutien à la filière n’ont à ce stade pas permis de comb
 \6. Dès 2026, augmenter la part des soutiens affectés à la production de véhicules connectés (ministère chargé de l’industrie).
 
 <!-- p. 17 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ## Introduction
 
@@ -281,7 +268,6 @@ Chine affirme sa position de premier producteur, avec une production en croissan
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 À l’échelle de l’Union européenne, comme l’a mis en évidence le rapport Draghi6, l’industrie automobile fait face à des transformations profondes, comme la croissance de nouveaux concurrents ou la modification des chaines de valeur. M. Draghi plaide ainsi pour l’élaboration d’un plan d’action industriel européen pour le secteur automobile.
 
@@ -294,7 +280,6 @@ Ainsi, les interventions publiques, portées par deux ministères distincts8, po
 [^6]: 6 « The future of European competitivness », Mario Draghi, septembre 2024. 7 Elle propose notamment d’abaisser de 100 % à 90 % l’objectif 2035 de réduction des émissions de CO2 à l’échappement des véhicules neufs vendus par rapport à 2021. Les 10 % restants pourraient être compensés soit par des crédits « carburant renouvelables durables », soit par des crédits liés à l’emploi d’acier bas-carbone produit dans l’Union européenne. 8 La DGEC est, depuis 2024, placée sous l’autorité conjointe du ministre chargé de l’industrie et du ministre chargé de la transition écologique. 9 Rapport d’information fait au nom de la commission des affaires économiques du Sénat sur la filière automobile, par M. Alain Cadec, Mme Annick Jacquemet et M. Rémi Cardon, sénateurs et sénatrice, octobre 2025.
 
 <!-- p. 19 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 INTRODUCTION
 
@@ -305,7 +290,6 @@ la demande (ménages, flottes d’entreprises) que des entreprises de la filièr
 Après avoir rappelé l’état de l’industrie et du marché automobile en France en 2025 (chapitre I), ce rapport dresse un panorama des soutiens publics et examine leur cohérence (chapitre II), avant d’en apprécier l’efficacité au regard des objectifs d’accompagnement des mutations de la filière et de la transition écologique (chapitre III).
 
 <!-- p. 21 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 # Chapitre I
 
@@ -323,7 +307,6 @@ La filière automobile française est en difficulté dans un contexte de concurr
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ### I - Un secteur industriel en difficulté dans un contexte concurrentiel
 
@@ -338,7 +321,6 @@ Les véhicules thermiques représentent l’essentiel des véhicules en circulat
 [^11]: 11 Les différentes motorisations : • véhicule thermique : véhicule équipé d’un moteur thermique ; • véhicule hybride non rechargeable : véhicule équipé d’un moteur thermique et d’un moteur électrique qui se recharge en roulant (sur le modèle de la dynamo) et présente une faible autonomie. L’énergie électrique n’est utilisée qu’au démarrage et lorsque le véhicule roule à faible vitesse ; • véhicule hybride rechargeable : véhicule équipé d’un moteur thermique et d’un moteur électrique. Il se distingue du véhicule hybride non rechargeable par sa batterie qui se recharge par branchement sur une source d’électricité externe. L’autonomie de la batterie lui permet de couvrir de plus grandes distances. Une fois la batterie épuisée, le moteur thermique prend le relais ; • véhicule électrique : véhicule qui fonctionne entièrement grâce à l’électricité stockée dans sa batterie. Celle-ci se recharge sur une source d’électricité externe.
 
 <!-- p. 23 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 UNE FILIÈRE DÉJÀ FRAGILE CONFRONTÉE AUX ENJEUX DE DÉCARBONATION
 
@@ -350,7 +332,6 @@ Source : Cour des comptes à partir des données SDES
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 #### A - Un marché marqué par la baisse des immatriculations et la progression lente des véhicules électriques
 
@@ -369,7 +350,6 @@ Source : Cour des comptes d’après SDES répertoire statistique des véhicules
 [^12]: 12 Cf. annexe n° 2
 
 <!-- p. 25 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 UNE FILIÈRE DÉJÀ FRAGILE CONFRONTÉE AUX ENJEUX DE DÉCARBONATION
 
@@ -391,7 +371,6 @@ La production française de véhicules a chuté de 59 % entre 2000 et 2024, pass
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 Depuis la crise sanitaire et la pénurie de semi-conducteurs, la Chine s'affirme comme le premier producteur mondial de voitures particulières (27,5 millions sur 67,7 millions en 2024). En Europe, la production s'est redressée mais reste en baisse de 19 % par rapport à 2019, avec une chute particulièrement marquée en France (- 45 %) comparée à l'Allemagne (- 13 %)13. Le solde commercial français se dégrade depuis 2004, atteignant un déficit de 22,5 Md€ en 2024, contrairement à l'Union européenne qui maintient un solde positif.
 
@@ -408,7 +387,6 @@ Le nombre d'entreprises dans la filière automobile reste stable, mais les effec
 [^13]: 13 cf. annexe n °3. 14 Aux États-Unis, l’Inflation Reduction Act, loi adoptée le 16 août 2022 subventionne des secteurs de l’industrie américaine, dont le secteur automobile, pour un montant estimé à 432 MdUSD sur 10 ans14. Cette loi vise également à restreindre les importations en subordonnant des subventions et crédits d’impôts à l’achat et assemblage des matériaux aux États-Unis. Par ailleurs, depuis le 26 mars 2025, les États-Unis imposent des droits additionnels de 25 % sur certains véhicules. 15 Un rapport de la chambre de commerce des États-Unis estime les soutiens publics chinois à au moins 330 Md de dollars en 2017 (cf. rapport de la commission d’enquête du Sénat sur l’utilisation des aides publiques aux grandes entreprises et à leurs sous-traitants : « Transparence et évaluation des aides publiques aux entreprises : une attente démocratique, un gage d’efficacité économique », 1er juillet 2025). 16 Règlement d’exécution (UE) 2024/2754 de la Commission du 29 octobre 2024 instituant un droit compensateur définitif sur les importations de véhicules électriques à batterie neufs destinés au transport de personnes originaires de la République populaire de Chine.
 
 <!-- p. 27 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 UNE FILIÈRE DÉJÀ FRAGILE CONFRONTÉE AUX ENJEUX DE DÉCARBONATION
 
@@ -422,19 +400,17 @@ UNE FILIÈRE DÉJÀ FRAGILE CONFRONTÉE AUX ENJEUX DE DÉCARBONATION
 
 Après des décennies où la France occupait le troisième rang dans l'industrie automobile, elle a connu un repli de sa production et des délocalisations vers l'Europe de l'Est dans les années 2000. Les constructeurs français, initialement centrés sur le marché national, se sont internationalisés pour rester compétitifs. En 2024, trois groupes (Stellantis, Renault, Toyota) produisent 1,32 million de véhicules légers en France, soit une baisse de 37 % depuis 2019. Ces données de production diffèrent dans leur périmètre des données de ventes mentionnées dans le tableau n° 2, illustrant la démarche de délocalisation des constructeurs.
 
-###### Tableau n° 1 : nombre de véhicules légers produits en France (en milliers)
-
 <!-- tableau id=p027-t425 pages=27 -->
-Tableau n° 1 : nombre de véhicules légers produits en France (en milliers)
+- **Titre** : Tableau n° 1 : nombre de véhicules légers produits en France (en milliers)
 
 | Production de véhicules en milliers | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Renault | 680 | 510 | 480 | 430 | 470 | 480 |
 | Stellantis | 1200 | 590 | 630 | 670 | 730 | 560 |
 | Toyota | 220 | 190 | 200 | 250 | 270 | 280 |
-<!-- /tableau -->
 
-Source : DGE d’après les données des constructeurs
+- **Source** : DGE d’après les données des constructeurs
+<!-- /tableau -->
 
 Les trois constructeurs automobiles produisant en France
 
@@ -446,7 +422,6 @@ Renault remplit plusieurs de ces critères. C’est une entreprise fondée en Fr
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 Stellantis est un groupe largement international dont le siège social est situé aux Pays-Bas. Il
 
@@ -454,10 +429,8 @@ est né de la fusion entre PSA (Peugeot/Citroën) et Fiat Chrysler. Il possède 
 
 Toyota France fait désormais partie des constructeurs présents sur le sol français. Filiale du groupe japonais, l’entreprise possède le site de production d’Onnaing près de Valenciennes dans les Hauts-de-France où il produit près de 300 000 Toyota Yaris.
 
-###### Tableau n° 2 : indicateurs pour les trois constructeurs produisant en France en 2024
-
 <!-- tableau id=p028-t238 pages=28 -->
-Tableau n° 2 : indicateurs pour les trois constructeurs produisant en France en 2024
+- **Titre** : Tableau n° 2 : indicateurs pour les trois constructeurs produisant en France en 2024
 
 | Constructeurs | Chiffre d'affaires | Chiffre d'affaires | Marge opérationnelle | Marge opérationnelle | Emplois | Emplois | Ventes de véhicules | Ventes de véhicules |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -468,9 +441,9 @@ Tableau n° 2 : indicateurs pour les trois constructeurs produisant en France en
 | › Stellantis | 62,6 | 156,9 | 1,1 | 5,5 | 40 000 | 248 243 | 0,57 | 1,98 (hors FCA) |
 | › Renault | 52,5 | 56,2 | 3,8 | 7,6 | 38 730 | 98 000 | 0,54 | 2,26 |
 | › Toyota | 3,6 | 287,2 | 1,1 | 11,8 | 10 000 | 380 000 | 0,28 | 10,82 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données publiques des constructeurs *Il s’agit ici du chiffre d’affaires et des marges opérationnelles des entités françaises des groupes mais qui ne recouvre pas la seule part de leur chiffre d’affaires ou de leur marge découlant de leur seule activité sur le sol français.
+- **Source** : Cour des comptes d’après les données publiques des constructeurs *Il s’agit ici du chiffre d’affaires et des marges opérationnelles des entités françaises des groupes mais qui ne recouvre pas la seule part de leur chiffre d’affaires ou de leur marge découlant de leur seule activité sur le sol français.
+<!-- /tableau -->
 
 La santé économique et financière des constructeurs repose en grande partie sur leur activité internationale : leur chiffre d’affaires découle de leur logique de groupe ; leur marge opérationnelle encore satisfaisante ne résulte pas de leur activité sur le sol français mais de délocalisations destinées à maintenir leur compétitivité face à leurs concurrents asiatiques. La part des salariés en France de Stellantis et Renault est désormais minoritaire.
 
@@ -483,7 +456,6 @@ Renault s’est doté de son plan stratégique « Renaulution » en 2021. L’ob
 Le plan stratégique de Stellantis « Dare Forward 2030 », adopté en mai 2022, ambitionnait d’atteindre la neutralité carbone à l’horizon 2038, avec une baisse de 50 % des émissions de CO₂ d’ici 2030, la vente de 100 % de véhicules électriques en Europe et de 50 % aux États-Unis à cette même échéance. Toutefois,  ce plan stratégique a été révisé en février 2026. Le groupe adapte ses sites pour accueillir des moteurs hybrides, voire thermiques, alors qu’ils étaient initialement prévus pour l’électrique.
 
 <!-- p. 29 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 UNE FILIÈRE DÉJÀ FRAGILE CONFRONTÉE AUX ENJEUX DE DÉCARBONATION
 
@@ -509,7 +481,6 @@ Le paysage concurrentiel de la fabrication d’équipements automobiles en Franc
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 Deux grands équipementiers français, Forvia et Valeo,
 
@@ -530,7 +501,6 @@ Enfin, la diminution de la production de véhicules thermiques au profit de véh
 [^19]: 19 Groupe motopropulseur électrique de pointe.
 
 <!-- p. 31 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 UNE FILIÈRE DÉJÀ FRAGILE CONFRONTÉE AUX ENJEUX DE DÉCARBONATION
 
@@ -550,7 +520,6 @@ Près d’une entreprise sur quatre du secteur (hors constructeur) était défic
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ###### Graphique n° 5 : évolution du chiffre d’affaires des équipementiers en France
 
@@ -563,7 +532,6 @@ Une aggravation de la situation de la filière automobile aurait des effets syst
 [^23]: 23 Voir schéma en annexe n° 7. 42 % des sous-traitants hors équipementiers sont fortement dépendants de la filière avec plus de 50 % de leur chiffre d’affaires dans l’automobile, et 22 % ont même réalisé plus de 90 % de leur chiffre d’affaires dans l’automobile. 24 Dans son rapport sur Dix ans de politiques publiques en faveur de l’industrie, publié en novembre 2024, la Cour des comptes relevait qu’une unité de valeur ajoutée dans le secteur automobile en génère 4,1 à travers les consommations intermédiaires nationales et que ce multiplicateur est le plus élevé parmi les secteurs pris en compte par l’INSEE, après la construction aéronautique et spatiale.
 
 <!-- p. 33 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 UNE FILIÈRE DÉJÀ FRAGILE CONFRONTÉE AUX ENJEUX DE DÉCARBONATION
 
@@ -583,7 +551,6 @@ L’industrie automobile est par ailleurs un utilisateur croissant des métaux e
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ###### 2 - Un investissement massif dans l’industrie de la batterie, largement dominée par les acteurs asiatiques
 
@@ -598,7 +565,6 @@ Les constructeurs automobiles européens ont dû choisir entre investir ou sous-
 Pour l’atteinte de la neutralité carbone d’ici 2050, l’Union européenne impose un cadre contraignant aux constructeurs européens pour faire évoluer leur production vers les véhicules propres. Au niveau national, cet objectif est inscrit dans la loi d’orientation des mobilités (LOM) et est assorti de paliers transitoires. Face aux difficultés de transformation des chaînes de production, une adaptation de cette trajectoire est en discussion et a déjà été opérée en matière de normes d’émissions.
 
 <!-- p. 35 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 UNE FILIÈRE DÉJÀ FRAGILE CONFRONTÉE AUX ENJEUX DE DÉCARBONATION
 
@@ -618,7 +584,6 @@ Au niveau national, plusieurs textes et programmes imposent des objectifs de dé
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 Les infrastructures de recharge des véhicules électriques font également l’objet de mesures spécifiques. L’objectif, fixé par la loi du 17 août 2015 relative à la transition énergétique pour la croissance verte, est de 7 millions de bornes de recharge d’ici 2030, toutes catégories confondues. En 2024, 2,35 millions de bornes ont été installées. La LOM a fixé des objectifs en matière de bornes de recharge pour véhicules électriques, en imposant des obligations d’équipement en bornes aux bâtiments neufs et rénovés, tertiaires et résidentiels, financées principalement par les certificats d’économie d’énergie (CEE).
 
@@ -633,7 +598,6 @@ La filière automobile est encore fortement dépendante de la production de véh
 [^26]: 26 Cf. annexe n °3.
 
 <!-- p. 37 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 UNE FILIÈRE DÉJÀ FRAGILE CONFRONTÉE AUX ENJEUX DE DÉCARBONATION
 
@@ -646,7 +610,6 @@ Les objectifs de décarbonation imposent à une filière déjà fragilisée une 
 Le retard technologique sur la batterie est d’autant plus difficile à résorber que les coûts de l’énergie et des métaux critiques jouent en défaveur des acteurs européens. À ces difficultés s’ajoute une demande faible, en raison notamment des contraintes liées à l’autonomie des batteries, d’une incertitude sur la valeur de revente des véhicules électriques et du prix élevé de ces véhicules électriques, les constructeurs français s’étant positionnés sur des véhicules haut de gamme. Les interventions publiques doivent donc concilier deux objectifs potentiellement contradictoires, celui d’assurer le passage au véhicule électrique et celui de protéger une filière automobile française, mal positionnée sur ce nouveau marché, mais au cœur de l’activité de nombreux autres secteurs industriels (métallurgie, électronique, chimie, électronique, logiciels, etc.).
 
 <!-- p. 39 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 # Chapitre II
 
@@ -660,12 +623,9 @@ La stratégie de l’État vis-à-vis de la filière automobile pâtit d’un ma
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
-
-###### Tableau n° 3 : montant des dispositifs de soutien à la filière automobile sur la période 2018-2024 (en Md€)
 
 <!-- tableau id=p040-t150 pages=40 -->
-Tableau n° 3 : montant des dispositifs de soutien à la filière automobile sur la période 2018-2024 (en Md€)
+- **Titre** : Tableau n° 3 : montant des dispositifs de soutien à la filière automobile sur la période 2018-2024 (en Md€)
 
 | Dispositif | + | Montant |
 | --- | --- | --- |
@@ -678,9 +638,9 @@ Tableau n° 3 : montant des dispositifs de soutien à la filière automobile sur
 | › Aides à l’offre | Dépenses fiscales | 2,19328 |
 |  | Total | 8,225 |
 | › Recettes | Malus | \+ 4,397 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ### I - Une absence de stratégie claire de l’État
 
@@ -693,7 +653,6 @@ Parallèlement, à la suite des états généraux de l’industrie ouverts en 20
 [^27]: 27 Montants d’aides attribués aux entreprises. 28 Ce montant n’inclut le CIR que jusqu’en 2022 (dernières données disponibles).
 
 <!-- p. 41 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 UN EMPILEMENT DE DISPOSITIFS DE SOUTIEN AU PILOTAGE ÉCLATÉ
 
@@ -715,7 +674,6 @@ Les grands objectifs de politique publique (dits « projets structurants ») exp
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 En effet, compte tenu notamment du retard technologique européen et français en matière de batteries, l’objectif de transition énergétique poursuivi par l’État conduit à importer des véhicules électriques produits hors d’Europe, aux États-Unis et principalement en Asie. De ce fait, la filière automobile française, déjà fragilisée, et ne disposant pas du temps nécessaire pour se transformer, voit sa pérennité remise en cause, en contradiction avec l’objectif de renforcement de sa compétitivité inscrit dans le contrat stratégique de filière.
 
@@ -730,7 +688,6 @@ La mise en place du score environnemental fin 2023 pour les aides à la demande,
 L’État devrait donc clarifier sa stratégie et sa gouvernance, en mettant l’accent sur une amélioration de la cohérence des différentes aides et un renforcement de leur pilotage
 
 <!-- p. 43 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 UN EMPILEMENT DE DISPOSITIFS DE SOUTIEN AU PILOTAGE ÉCLATÉ
 
@@ -754,7 +711,6 @@ Depuis 2018, ces mesures ont connu de nombreuses évolutions qui rendent leur ar
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 #### A - La prime à la conversion, un dispositif ambitieux, recentré après 2019 puis arrêté fin 2024
 
@@ -777,7 +733,6 @@ La prime à la conversion est une aide financière versée aux personnes morales
 Le bonus écologique est une aide financière pour l’achat d’un véhicule neuf électrique, modulée en fonction du revenu du bénéficiaire. Les véhicules éligibles doivent afficher un score environnemental minimum depuis 2023.
 
 <!-- p. 45 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 UN EMPILEMENT DE DISPOSITIFS DE SOUTIEN AU PILOTAGE ÉCLATÉ
 
@@ -799,7 +754,6 @@ Un dispositif de malus écologique complète le bonus. Il se compose d’un malu
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 #### C - Le leasing social, un dispositif pour les ménages modestes
 
@@ -820,7 +774,6 @@ La mise en place du leasing social pour l’année 2024 devait réduire les diff
 Lancée en janvier 2024, la première version du leasing social a donné lieu à un afflux de demandes nettement plus élevé qu’anticipé (50 000 demandes pour une enveloppe budgétaire calibrée entre 20 et 25 000 demandes par an), ce qui a conduit à un brusque arrêt du dispositif au bout de six semaines. Depuis le 30 septembre 2025, le programme a été relancé et financé sur une enveloppe fermée par recours aux CEE à l’instar du bonus écologique. Les premières données montrent que le nombre de demandes est à la hauteur de la précédente édition : en une semaine, 32 500 demandes ont été déposées sur une enveloppe annuelle prévue pour 50 000 demandes. La DGEC a indiqué avoir informé les constructeurs en amont de la reprise du dispositif, pour leur permettre de constituer des dossiers en prévision de la réouverture du leasing. Ce mode de gestion suscite des interrogations sur le volume des aides disponibles, qui risquent de bénéficier aux ménages les mieux informés et les plus rapides.
 
 <!-- p. 47 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 UN EMPILEMENT DE DISPOSITIFS DE SOUTIEN AU PILOTAGE ÉCLATÉ
 
@@ -828,10 +781,8 @@ UN EMPILEMENT DE DISPOSITIFS DE SOUTIEN AU PILOTAGE ÉCLATÉ
 
 #### D - Un dérapage des dépenses budgétaires jusqu’au recours aux certificats d’économie d’énergie à partir de 2025, avec un risque d’éviction sur d’autres dispositifs
 
-###### Tableau n° 4 : crédits de paiement votés et exécutés pour le bonus, le leasing social et la prime à la conversion et recettes liées au malus de 2018 à 2024 (M€)
-
 <!-- tableau id=p047-t212 pages=47 -->
-Tableau n° 4 : crédits de paiement votés et exécutés pour le bonus, le leasing social et la prime à la conversion et recettes liées au malus de 2018 à 2024 (M€)
+- **Titre** : Tableau n° 4 : crédits de paiement votés et exécutés pour le bonus, le leasing social et la prime à la conversion et recettes liées au malus de 2018 à 2024 (M€)
 
 | Total 2018-2024 (en M€) | + | LFI | Exécution | Différence |
 | --- | --- | --- | --- | --- |
@@ -840,9 +791,9 @@ Tableau n° 4 : crédits de paiement votés et exécutés pour le bonus, le leas
 |  | Leasing social | 110 | 300 | 190 |
 |  | Total | 6 984 | 9 420 | 2 436 |
 | › Recettes | Malus |  | 4 397 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de la direction du budget et les notes d’exécution budgétaire
+- **Source** : Cour des comptes d’après les données de la direction du budget et les notes d’exécution budgétaire
+<!-- /tableau -->
 
 Les dépenses budgétaires destinées à soutenir la demande des véhicules sont des aides de guichet au volume difficilement maîtrisable. Elles ont donné lieu à des dépassements importants et fréquents par rapport à la prévision budgétaire. Ainsi, entre 2019 et 2024, le dispositif de bonus écologique est systématiquement supérieur en exécution à son montant voté en loi de finances initiale, avec un dépassement de près de 1,6 Md€ par rapport aux 4,5 Md€ initialement prévus. En cumulant le leasing social, la prime à la conversion et le bonus écologique, plus de 2,4 Md€ de dépassements budgétaires sont constatés sur la période. Les aides effectivement versées par l’Agence de service et de paiement (ASP) se montent à 8,5 Md€ entre 2018 et août 2025. En parallèle, le malus écologique a représenté une recette de près de 4,4 Md€.
 
@@ -854,7 +805,6 @@ Dans le cas du leasing social, un mois après son lancement en janvier 2024, l�
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 À ces difficultés s’ajoute une architecture budgétaire qui s’est complexifiée, d’une part, pour tenir compte du déséquilibre des ressources et dépenses du compte d’affectation spéciale (CAS) Aides à l’acquisition de véhicules propres portant initialement le bonus-malus. Les dépenses du bonus et de la prime à la conversion ont alors été rattachées au programme 174 Energie climat et après-mines. D’autre part, une partie de la dépense a été assurée par des crédits du plan France Relance en 2021 et 2022. La Cour des comptes a souligné en 2024 la faible intelligibilité des crédits entre les programmes 174 et 36234.
 
@@ -869,7 +819,6 @@ L’utilisation des CEE pour financer l’acquisition de véhicules électriques
 [^34]: 34 Cf. annexe n° 6. 35 Cour des comptes, Les certificats d’économie d’énergie : un dispositif à réformer car complexe et coûteux pour des résultats incertains, communication à la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale, juillet 2024.
 
 <!-- p. 49 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 UN EMPILEMENT DE DISPOSITIFS DE SOUTIEN AU PILOTAGE ÉCLATÉ
 
@@ -895,7 +844,6 @@ Les flottes des personnes morales recoupent les « flottes réelles » qui dési
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 En 2024, 60 % des véhicules particuliers et des véhicules utilitaires légers sont immatriculés par des personnes morales38. La structure du parc professionnel est différente de celui des particuliers dans la mesure où le renouvellement des véhicules professionnels s’opère à une fréquence comprise entre trois et cinq ans.
 
@@ -912,7 +860,6 @@ Constatant fin 2024 que le verdissement des flottes décrochait fortement de cet
 [^38]: 38 Au sein des données d’immatriculations issues de SDES/RSVERO, les termes « immatriculations par des personnes morales » englobe l’ensemble des immatriculations qui ne sont pas effectuées par des particuliers et ne recouvre pas seulement les immatriculations des grandes flottes privées mais bien toutes les immatriculations professionnelles. 39 Commission du développement durable et de l’aménagement du territoire de l’Assemblée nationale, mission d’information flash sur le verdissement des flottes automobiles, décembre 2024. 40 Les quotas de la taxe sont fixés à 15 % en 2025, 18 % en 2026, 25 % en 2027 pour aller jusqu’en 48 % en 2030.
 
 <!-- p. 51 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 UN EMPILEMENT DE DISPOSITIFS DE SOUTIEN AU PILOTAGE ÉCLATÉ
 
@@ -950,7 +897,6 @@ La filière automobile bénéficie de nombreux dispositifs spécifiques de souti
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 #### A - De nombreux dispositifs mais une absence de vision d’ensemble
 
@@ -963,7 +909,6 @@ Créé en 2009, le Fonds Avenir Automobile 1 (FAA 1), abondé par les constructe
 [^42]: 42 S’agissant de ses interventions en fonds propres, Bpifrance a accompagné depuis 2009 près de 40 sociétés à travers des fonds dédiés aux investissements dans les équipementiers français auxquels Renault, Stellantis, et, plus récemment, l’État, ont souscrit. 43 Prise de participation à hauteur de 50 M€ dans Verkor à travers le fonds SPI géré par Bpifrance pour le compte de l’État dans le cadre de France 2030. 44 Fonds d’investissement dans lequel a investi le FAA 1.
 
 <!-- p. 53 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 UN EMPILEMENT DE DISPOSITIFS DE SOUTIEN AU PILOTAGE ÉCLATÉ
 
@@ -983,14 +928,11 @@ La pluralité des appels à projets, le financement fréquent des projets par pl
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 Les financements accordés dans le cadre des programmes d’investissements d’avenir, principalement orientés vers le soutien à l’innovation, ont conduit, compte tenu de la pluralité des dispositifs et du nombre de projets soutenus, à un émiettement des soutiens.
 
-###### Tableau n° 5 : montant des aides accordées à la filière automobile postérieurement à 2017 dans le cadre des PIA 1 à 3 (en M€)
-
 <!-- tableau id=p054-t203 pages=54 -->
-Tableau n° 5 : montant des aides accordées à la filière automobile postérieurement à 2017 dans le cadre des PIA 1 à 3 (en M€)
+- **Titre** : Tableau n° 5 : montant des aides accordées à la filière automobile postérieurement à 2017 dans le cadre des PIA 1 à 3 (en M€)
 
 | Projets relevant du/des : | Nombre de bénéficiaires | Total des engagements (en M€) | Total des décaissements (en M€) |
 | --- | --- | --- | --- |
@@ -998,23 +940,20 @@ Tableau n° 5 : montant des aides accordées à la filière automobile postérie
 | PIA 2 | 6 | 5,4 | 0,5 |
 | PIA 3 | 87 | 152,2 | 60 |
 | Total | 122 | 203,2 | 104,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données SGPI. Note : Les projets de R&D pré-orientés CORAM 2020  (comité d’orientation pour la recherche automobile et mobilité) et financés par les dispositifs de soutien mentionnés dans le tableau, au nombre de 23, sont inclus ; ils représentent 131,6 M€ de soutiens.
+- **Source** : Cour des comptes d’après données SGPI. Note : Les projets de R&D pré-orientés CORAM 2020 (comité d’orientation pour la recherche automobile et mobilité) et financés par les dispositifs de soutien mentionnés dans le tableau, au nombre de 23, sont inclus ; ils représentent 131,6 M€ de soutiens.
+<!-- /tableau -->
 
 Les dispositifs du plan de relance spécifiques à la filière automobile ont abouti à une progression significative des soutiens. Ils ont permis d’accorder à la filière environ 403 M€ d’aides au 31 décembre 2024, pour environ 440 projets. D’après un récent comité opérationnel de suivi du plan de relance de juillet 2025, l’essentiel des projets de la filière automobile est terminé et 83 % des aides ont été décaissées par rapport aux montants prévus dans l’appel à projets. Le tableau suivant souligne également que plusieurs projets relatifs au véhicule hydrogène ont fait l’objet de montants d’aides significatifs, notamment dans le cadre du PIIEC hydrogène, avant que les perspectives de développement d’une filière de construction de véhicules légers hydrogène ne se dégradent.
 
 <!-- p. 55 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 UN EMPILEMENT DE DISPOSITIFS DE SOUTIEN AU PILOTAGE ÉCLATÉ
 
 55
 
-###### Tableau n° 6 : montant des aides accordées dans le cadre de France relance, dans le cadre du PIA 4, et hors cadre de l’objectif 4 de France 2030 « produire deux millions de véhicules zéro émission d’ici 2030 » (en M€)
-
 <!-- tableau id=p055-t163 pages=55 -->
-Tableau n° 6 : montant des aides accordées dans le cadre de France relance, dans le cadre du PIA 4, et hors cadre de l’objectif 4 de France 2030 « produire deux millions de véhicules zéro émission d’ici 2030 » (en M€)
+- **Titre** : Tableau n° 6 : montant des aides accordées dans le cadre de France relance, dans le cadre du PIA 4, et hors cadre de l’objectif 4 de France 2030 « produire deux millions de véhicules zéro émission d’ici 2030 » (en M€)
 
 | Aides | Nombre de projets retenus au 31/12/24 | Montant d’aides attribuées au 31/12/24 | Montants d'aides versées au 31/12/24 | Opérateur pilote |
 | --- | --- | --- | --- | --- |
@@ -1029,20 +968,17 @@ Tableau n° 6 : montant des aides accordées dans le cadre de France relance, da
 | PIIEC Hydrogène | 2 : Projets de Hyvia et de Faurecia. | 473,3 | 305,9 | ADEME |
 | AAP Hydrogène | 7 | 31,2 | 16,8 | ADEME |
 | Total |  | 1 046,6 | 760,3 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données SGPI, Bpifrance et DGE
+- **Source** : Cour des comptes d’après données SGPI, Bpifrance et DGE
+<!-- /tableau -->
 
 Enfin, le plan France 2030, doté de 54 Md€ déployés sur cinq ans, comporte l’objectif de produire en France, à l’horizon 2030, près de deux millions de véhicules électriques et hybrides, objectif doté d’une enveloppe de 4,8 Md€ au 31 décembre 2023. 4,3 Md€ ont été consacrés au périmètre de l’automobile et de la mobilité routière ; au 31 décembre 2024, 3,8 Md€ ont été engagés (3,9 Md€ en mai 2025, se décomposant entre 3,4 M€ de subventions, et 437 M€ d’avances remboursables), dont environ 2,5 Md€ consacrés à la filière batterie, témoignant de la prépondérance du soutien à cette nouvelle filière et du besoin d’investissements auquel elle est confrontée.
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
-
-###### Tableau n° 7 : montant des soutiens accordés et versés dans le cadre de l’objectif 4 de France 2030 et du soutien à la filière batteries (en M€)
 
 <!-- tableau id=p056-t149 pages=56 -->
-Tableau n° 7 : montant des soutiens accordés et versés dans le cadre de l’objectif 4 de France 2030 et du soutien à la filière batteries (en M€)
+- **Titre** : Tableau n° 7 : montant des soutiens accordés et versés dans le cadre de l’objectif 4 de France 2030 et du soutien à la filière batteries (en M€)
 
 | Dispositifs de soutiens | Nombre de bénéficiaires | Total des engagements (en M€) | Total des décaissements (en M€) |
 | --- | --- | --- | --- |
@@ -1058,9 +994,9 @@ Tableau n° 7 : montant des soutiens accordés et versés dans le cadre de l’o
 | Autres aides consenties aux batteries | 50 | 233,1 | 61,7 |
 | Compétences et métiers d'avenir | 6 | 68,9 | 25,9 |
 | Total | 530 | 3 814,8 | 1258,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données SGPI et Bpifrance
+- **Source** : Cour des comptes, d’après données SGPI et Bpifrance
+<!-- /tableau -->
 
 ###### 3 - Les soutiens à la transformation de la filière automobile
 
@@ -1069,7 +1005,6 @@ Ces nombreux appels à projets ont poursuivi plusieurs objectifs. Plusieurs sout
 D’autres appels à projets ont eu pour objectif de soutenir l’investissement, tel que l’appel à manifestation d’intérêts « programme de soutien aux investissements de modernisation de la filière automobile », dans le cadre du plan de relance. Cet appel à projets visait à recenser des projets d’investissement en vue d’accélérer notamment la modernisation des sites de production, la transformation numérique, et l’amélioration de la performance environnementale des sites de production, dans un contexte de fragilité des chaînes d’approvisionnement. L’appel à projets de 2021/2022 « Soutien aux projets de diversification des sous-traitants de filière automobile" dans
 
 <!-- p. 57 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 UN EMPILEMENT DE DISPOSITIFS DE SOUTIEN AU PILOTAGE ÉCLATÉ
 
@@ -1091,7 +1026,6 @@ Depuis 2020, Renault a bénéficié d’un important soutien public sur 41 proje
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 Stellantis a bénéficié en propre d’aides publiques à l’innovation et à l’investissement octroyées
 
@@ -1108,16 +1042,13 @@ En outre, les collectivités territoriales ont abondé les subventions de l’É
 La DGE prévoit notamment, sur le fondement des plans d’affaire des quatre usines en cours de construction en France, 100 à 120 GWh de capacités installées de cellules de batteries d’ici à 2030, et la création d’environ 10 000 emplois directs à horizon 2030 (près de 15 000 avec le maintien d’emplois existants).
 
 <!-- p. 59 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 UN EMPILEMENT DE DISPOSITIFS DE SOUTIEN AU PILOTAGE ÉCLATÉ
 
 59
 
-###### Tableau n° 8 : synthèse des financements des projets de gigafactories (en M€)
-
 <!-- tableau id=p059-t136 pages=59 -->
-Tableau n° 8 : synthèse des financements des projets de gigafactories (en M€)
+- **Titre** : Tableau n° 8 : synthèse des financements des projets de gigafactories (en M€)
 
 | Entreprises | Subventions région HDF et autres collectivités | Dont versé | État | Total montant investissements annoncés |
 | --- | --- | --- | --- | --- |
@@ -1128,9 +1059,9 @@ Tableau n° 8 : synthèse des financements des projets de gigafactories (en M€
 | ENVISION Phase 1 | 20 | 0 | 48** | 2 000 |
 | Prologium | 12 | 0 | 1375 | 5 200 |
 | Total | 243,5 | 134,6 | 2849 | 14 875 |
-<!-- /tableau -->
 
-Source : Cour des comptes Notes : *649 M de prêts de la BEI ** 450 M de prêts BEI et 73M en fonds propres de la Banque des Territoires
+- **Source** : Cour des comptes Notes : *649 M de prêts de la BEI ** 450 M de prêts BEI et 73M en fonds propres de la Banque des Territoires
+<!-- /tableau -->
 
 L’objectif est de faire émerger une industrie européenne des batteries capable d’alimenter l’ensemble de son industrie automobile. De ce point de vue, l’appui public48 à une industrie naissante répond à un besoin dont la satisfaction par les seuls investisseurs privés aurait été impossible ou incompatible avec l’échéance de 2035. La mise au point des processus industriels de fabrication de batteries, maitrisés par les acteurs asiatiques, demeure extrêmement lente pour des équipementiers européens partis plus tard dans la course. Elle conduit à des surcoûts significatifs qui pèsent sur la compétitivité des batteries fabriquées en Europe. Ainsi, l’enjeu du rattrapage technologique vis-à-vis des producteurs asiatiques est central car il permettra, s’il est atteint, de rendre durablement compétitive l’industrie européenne.
 
@@ -1146,7 +1077,6 @@ Tout d’abord, la multiplicité des appels à projets induit une perte de lisib
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 La longueur des procédures de sélection constitue une deuxième limite. L’allongement des délais d’attribution des aides, en partie lié à la longueur des procédures de sélection, ponctuées de multiples étapes, est en effet susceptible de freiner la transformation de la filière.
 
@@ -1163,23 +1093,20 @@ Dans le cadre du plan de relance, qui a principalement soutenu des PME sous-trai
 [^49]: 49 Cependant, cette appréciation peut être nuancée pour certains appels à projets récurrents dans le secteur.
 
 <!-- p. 61 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 UN EMPILEMENT DE DISPOSITIFS DE SOUTIEN AU PILOTAGE ÉCLATÉ
 
 61
 
-###### Tableau n° 9 : répartition des projets subventionnés par montant de subventions pour l’appel à projets automobile dans le cadre de France relance
-
 <!-- tableau id=p061-t149 pages=61 -->
-Tableau n° 9 : répartition des projets subventionnés par montant de subventions pour l’appel à projets automobile dans le cadre de France relance
+- **Titre** : Tableau n° 9 : répartition des projets subventionnés par montant de subventions pour l’appel à projets automobile dans le cadre de France relance
 
 | Montant des subventions | Moins de 200 000€ | 200 000€ à 500 000€ | 500 000€ à 800 000€ | 800 000€ à 1M€ | 1M€ à 1,8M€ | Plus de 1,8 M€ |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de projets sélectionnés | 5 | 64 | 89 | 185 | 56 | 25 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données du rapport final du comité d’évaluation du plan France Relance. Tome 2 -évaluation des dispositifs.
+- **Source** : Cour des comptes à partir des données du rapport final du comité d’évaluation du plan France Relance. Tome 2 -évaluation des dispositifs.
+<!-- /tableau -->
 
 Dans le cadre de France 2030, le nombre de projets soutenus est important (134 pour Invest Auto, 84 pour l’appel à projets relatif à la diversification des sous-traitants). Par ailleurs, pour les appels à projets de France 2030 relevant de l’objectif de production de véhicules électriques, les grandes entreprises ont bénéficié en mai 2025 de 79 % des aides en montant concernant 288 bénéficiaires50, soit un montant moyen d’aide de 10,6 M€, avec un impact fort de certains gros projets. En revanche, les PME et ETI, ont bénéficié de 16,5 % des aides, concernant 507 bénéficiaires, ce qui aboutit à un montant d’aide moyen assez faible, de l’ordre de 1,3 M€. Par ailleurs, presque 60 % des versements ont concerné des aides inférieures à 1 M€51.
 
@@ -1191,16 +1118,13 @@ Cependant, les éléments objectivés et chiffrés permettant de caractériser l
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ###### Graphique n° 6 : répartition par type et par nombre de bénéficiaires du montant des aides (en €) pour l’objectif de production de véhicules zéro émission de France 2030
 
 Source : Cour des comptes à partir des tableaux de suivi France 2030 à mai 2025
 
-###### Graphique n° 7 : ventilation des bénéficiaires en fonction du montant des soutiens (par tranche) pour l’ensemble des aides relevant de l’objectif de production de véhicules zéro émission de France 2030
-
 <!-- tableau id=p062-t475 pages=62 -->
-Graphique n° 7 : ventilation des bénéficiaires en fonction du montant des soutiens (par tranche) pour l’ensemble des aides relevant de l’objectif de production de véhicules zéro émission de France 2030
+- **Titre** : Graphique n° 7 : ventilation des bénéficiaires en fonction du montant des soutiens (par tranche) pour l’ensemble des aides relevant de l’objectif de production de véhicules zéro émission de France 2030
 
 | Montant des soutiens | Part des bénéficiaires (%) | Part des montants (%) |
 | --- | --- | --- |
@@ -1210,16 +1134,15 @@ Graphique n° 7 : ventilation des bénéficiaires en fonction du montant des sou
 | › 10 à 30 M€ | 4 % | 8 % |
 | › 30 à 100 M€ | 0,1 % | 1 % |
 | › Supérieur à 100 M€ | 0,2 % | 25 % |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des tableaux de suivi France 2030, à mai 2025
+- **Source** : Cour des comptes à partir des tableaux de suivi France 2030, à mai 2025
+<!-- /tableau -->
 
 Aussi, convient-il de renforcer la concentration des moyens et de cibler les soutiens aux investissements sur les maillons de la chaîne de valeur pour lesquels l’impact est susceptible d’être le plus fort.
 
 Une quatrième limite a trait à la doctrine d’utilisation des différents types d’aides, qui demanderait à être précisée et ajustée. Le plan de relance a essentiellement procédé à des soutiens par le biais de subventions, pour des raisons d’impulsion conjoncturelle, France 2030 ayant eu davantage tendance à procéder à une combinaison de subventions et d’avances
 
 <!-- p. 63 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 UN EMPILEMENT DE DISPOSITIFS DE SOUTIEN AU PILOTAGE ÉCLATÉ
 
@@ -1239,7 +1162,6 @@ Ainsi, une grille d’emploi des subventions et avances remboursables pourrait p
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 Par ailleurs, le rapport Barthélémy55 met en exergue le déficit de fonds propres des sous-traitants automobiles français de rang 2, qui ne leur permet pas d’investir dans la transition vers les véhicules électriques, et souligne que les modalités du soutien public apporté à ces sous-traitants, essentiellement des subventions, ne sont pas pleinement efficaces. En effet, les subventions ne sont pas substituables au rôle des fonds propres dans la structuration bilantielle des sous-traitants. Ils ne sont pas en mesure pas de mobiliser leurs actionnaires de référence et les établissements bancaires en vue de réaliser les investissements nécessaires à leur transition. Le rapport relève à cet égard que le FAA 2 piloté par Bpifrance ne peut intervenir qu’en actionnaire minoritaire56 et ne répond pas au besoin d’investissement que refusent de couvrir les actionnaires majoritaires, ou les situations les plus complexes. Il invite à une réflexion sur la doctrine d’intervention publique en fonds propres.
 
@@ -1250,7 +1172,6 @@ Ce n’est que récemment, dans le cahier des charges de l’appel à projets In
 [^55]: 55 Rapport de M. Bertrand Barthélémy, président de la société Flowbird, rédigé à la demande du ministre chargé de l’industrie : Le soutien public aux sous-traitants automobiles : une transformation nécessaire pour réussir la transition vers l’électrique, juillet 2024 56 Le FAA 2 a toutefois investi dans deux fonds d’investissement capables d’investir en actionnaires majoritaires dans des entreprises rencontrant des situations complexes, mais Bpifrance indique, à date, qu’une seule opération aurait été réalisée dans ce cadre dans le secteur automobile. 57 Cette réflexion devrait être approfondie. Tout en préservant une certaine souplesse dans l’exécution des projets, et sans renchérir de manière excessive le coût de gestion des procédures d’appels à projets, les cahiers des charges des appels à projets pourraient néanmoins davantage préciser le cadre de l’éventuelle restitution des aides.
 
 <!-- p. 65 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 UN EMPILEMENT DE DISPOSITIFS DE SOUTIEN AU PILOTAGE ÉCLATÉ
 
@@ -1270,29 +1191,24 @@ L’industrie automobile dans son ensemble est l’un des principaux utilisateur
 
 Sur la période 2018-2022, la filière a donc bénéficié de 1 849 M€ au titre du CIR.
 
-###### Tableau n° 10 : bénéficiaires du CIR par segment au sein du secteur automobile (M€)
-
 <!-- tableau id=p065-t539 pages=65 -->
-Tableau n° 10 : bénéficiaires du CIR par segment au sein du secteur automobile (M€)
+- **Titre** : Tableau n° 10 : bénéficiaires du CIR par segment au sein du secteur automobile (M€)
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
 | Total constructeurs | 24 * | 296 | 254 | * | 238 |
 | Total équipementiers | 143,2 | 135,3 | 127,2 | 129 | 109,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes – Note : les données sont incomplètes ou manquantes en raison du secret statistique (une entreprise bénéficie à elle seule de plus de 85 % du CIR). De ce fait, les données de ce tableau ne sont pas réconciliables avec celles du tableau suivant. La série complète est toutefois cohérente.
+- **Source** : Cour des comptes – Note : les données sont incomplètes ou manquantes en raison du secret statistique (une entreprise bénéficie à elle seule de plus de 85 % du CIR). De ce fait, les données de ce tableau ne sont pas réconciliables avec celles du tableau suivant. La série complète est toutefois cohérente.
+<!-- /tableau -->
 
 [^58]: 58 Les données reprises ici concernent le secteur automobile, et non la filière, au sens des définitions de l’INSEE. 59 L’impact des achats publics de véhicules n’a cependant pas pu être mesuré en l’absence de données disponibles sur le lieu de production des véhicules achetés. En tout état de cause, cet impact resterait marginal puisqu’en 2025, 1 % des immatriculations de voitures particulières neuves et 3,2 % des véhicules utilitaires légers neufs concernaient des véhicules de l’État ou des collectivités territoriales.
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
-
-###### Tableau n° 11 : bénéficiaires du CIR par taille au sein du secteur automobile (M€)
 
 <!-- tableau id=p066-t136 pages=66 -->
-Tableau n° 11 : bénéficiaires du CIR par taille au sein du secteur automobile (M€)
+- **Titre** : Tableau n° 11 : bénéficiaires du CIR par taille au sein du secteur automobile (M€)
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -1300,9 +1216,9 @@ Tableau n° 11 : bénéficiaires du CIR par taille au sein du secteur automobile
 | ETI | 68,6 | 60,7 (11,9 %) | 56,4 (12,9 %) | 58,6 (17,2 %) | 52,8 (13 %) |
 | Grands groupes | 92,4 * | 432,3 (86,3 %) | 366,1 (84,2 %) | 271,3 (79,8 %) |  |
 | Total | 174 | 502,3 | 435,1 | 340,1 | 398,4 |
-<!-- /tableau -->
 
-Source : Cour des comptes Note : les données sont incomplètes ou manquantes en raison du secret statistique (une entreprise bénéficie à elle seule de plus de 85 % du CIR). La série complète est toutefois cohérente.
+- **Source** : Cour des comptes Note : les données sont incomplètes ou manquantes en raison du secret statistique (une entreprise bénéficie à elle seule de plus de 85 % du CIR). La série complète est toutefois cohérente.
+<!-- /tableau -->
 
 ###### 2 - Le crédit d’impôt pour la compétitivité et l’emploi
 
@@ -1317,16 +1233,13 @@ Les bénéficiaires potentiels relèvent de l’amont de la filière des batteri
 À ce stade, la tranche batteries du C3IV est celle qui a bénéficié du soutien le plus important, avec six agréments délivrés par la DGFIP depuis 2024, correspondant à un montant de 845 M€ de crédit d’impôt potentiel pour des projets d’un montant global de 15,1 Md€ (soit 75 % des projets autorisés et 65 % des crédits d’impôt potentiels). Aucun décaissement n’a encore été effectué au titre des six agréments délivrés. Il est donc difficile d’apprécier le coût final pour l’État de ce dispositif pour ce qui concerne l’industrie des batteries.
 
 <!-- p. 67 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 UN EMPILEMENT DE DISPOSITIFS DE SOUTIEN AU PILOTAGE ÉCLATÉ
 
 67
 
-###### Tableau n° 12 : les agréments au C3IV (M€)
-
 <!-- tableau id=p067-t136 pages=67 -->
-Tableau n° 12 : les agréments au C3IV (M€)
+- **Titre** : Tableau n° 12 : les agréments au C3IV (M€)
 
 | Secteur | Agréments demandés | Agréments délivrés | Agréments refusés | Montant des investissements | Montant du crédit d’impôt potentiel |
 | --- | --- | --- | --- | --- | --- |
@@ -1335,9 +1248,9 @@ Tableau n° 12 : les agréments au C3IV (M€)
 | Éolien | 12 | 4 | 1 | 1 415 | 184 |
 | Photovoltaïque | 12 | 2 | 7 | 3 723 | 195 |
 | Total | 88 | 22 | 21 | 20 655 | 1 281 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Pour le secteur automobile comme pour d’autres secteur d’activité, il n’existe pas de vision consolidée des prêts garantis par l’État (PGE) accordés par les établissements bancaires aux entreprises de la filière. La DGE indique que le groupe Renault a bénéficié de 5 Md€ de PGE, et la filière 5,8 Md€ au total. À titre illustratif, Bpifrance a inclus des PGE dans ses outils pour la filière automobile. Au total, 59 entreprises en ont bénéficié, essentiellement des PME sous-traitantes. L’encours total prêté a été de 57 M€, dont 22,4 M€ ont été remboursés au 30 septembre 2025.
 
@@ -1353,7 +1266,6 @@ Le fonds automobile du FNE est un dispositif co-financé par les constructeurs (
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 En complément, au sein du FNE, la filière automobile a bénéficié depuis 2020 de 35,6 M€ au titre du FNE-Formation, pour 50 000 actions de formation financées et 1,7 million d'heures de formation.
 
@@ -1367,20 +1279,17 @@ L’industrie automobile en a été un utilisateur important depuis 2020 et jusq
 
 Qu’il s’agisse de soutiens spécifiques ou de droit commun, la filière automobile aura donc bénéficié sur la période de près d’1 Md€ d’aides à l’emploi. L’effort de reconversion des salariés sur les nouvelles compétences liées au véhicule électrique a été massif et a permis d’anticiper des besoins de recrutement, en particulier en région Hauts-de-France. Les aides liées à la fermeture de sites industriels ont permis d’amortir les conséquences sociales.
 
-###### Tableau n° 13 : aides à l’emploi (2018-2025) en M€
-
 <!-- tableau id=p068-t682 pages=68 -->
-Tableau n° 13 : aides à l’emploi (2018-2025) en M€
+- **Titre** : Tableau n° 13 : aides à l’emploi (2018-2025) en M€
 
 | Dispositif | EDEC | AMI | Fonds auto | Chômage partiel | APLD | FNE formation | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant | 1,7 | 85 | 50 | 508 | 287 | 35,6 | 967,3 |
+
+- **Source** : DGEFP
 <!-- /tableau -->
 
-Source : DGEFP
-
 <!-- p. 69 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 UN EMPILEMENT DE DISPOSITIFS DE SOUTIEN AU PILOTAGE ÉCLATÉ
 
@@ -1405,7 +1314,6 @@ La Cour formule les recommandations suivantes :
 \2. dès 2026, privilégier les avances remboursables pour les projets présentant un risque technologique et s’assurer du respect des conditions fixées au versement des aides (Premier ministre – secrétariat général pour l’investissement ministre chargé de l’industrie).
 
 <!-- p. 71 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 # Chapitre III
 
@@ -1425,7 +1333,6 @@ De même, s’agissant des soutiens à l’offre, leur efficacité n’a pas fai
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 Cependant, plusieurs initiatives récentes devraient permettre à l’avenir de disposer d’éléments d’analyse plus fins. Ainsi, dans les « livrables » du contrat stratégique de filière couvrant la période 2024 2027, à côté d’indicateurs de moyens (montant d’aides investies et leur décomposition, nombre d’entreprises bénéficiant des aides), figurent quelques indicateurs de résultat (montant d’investissements mobilisés, nombre d’implantations de nouvelles entreprises/usines en France, montants investis dans des projets de R&D, nombre de brevets déposés, tonnes de CO2 évitées par exemple). Une première évaluation du contrat stratégique devrait débuter à l’automne 2025.
 
@@ -1440,7 +1347,6 @@ Aussi la Cour recommande-t-elle de recenser en 2026 l’ensemble des programmes 
 [^60]: 60 France stratégie, évaluation du plan France relance, synthèse du rapport final, 2024. 61 Bpifrance utilise une telle grille depuis 2021 et réalise un état des lieux consolidé de l’avancement des projets.
 
 <!-- p. 73 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 DES SOUTIENS PUBLICS QUI NE PARVIENNENT PAS À ENRAYER LE DÉCLIN DE LA FILIÈRE
 
@@ -1454,7 +1360,6 @@ Les dispositifs de soutien à la demande se caractérisent, en plus de leur inst
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 Source : Cour des comptes – données SDES RSVERO
 
@@ -1463,7 +1368,6 @@ Source : Cour des comptes – données SDES RSVERO
 Le bonus écologique est le dispositif qui a été le plus massivement mobilisé par les acheteurs de véhicules, à la fois en nombre de bénéficiaires et en montant. Il est intervenu dans plus de 66 % des cas d’achat de véhicules électriques et le nombre de bénéficiaires a crû sans discontinuer entre 2018 et 2023 pour atteindre le point haut de 334 000 véhicules électriques aidés avant une baisse en 2024. Cette période correspond à la sortie des véhicules d’occasion et des véhicules hybrides du dispositif puis au resserrement sur les ménages modestes en 2024.
 
 <!-- p. 75 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 DES SOUTIENS PUBLICS QUI NE PARVIENNENT PAS À ENRAYER LE DÉCLIN DE LA FILIÈRE
 
@@ -1483,7 +1387,6 @@ La mise en évidence des effets de la prime à la conversion est fragile. Après
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ###### Graphique n° 10 : évolution des immatriculations neufs électriques (VE) et hybrides rechargeables (VH) et des montants et bénéficiaires de la prime à la conversion (PAC)
 
@@ -1494,7 +1397,6 @@ Concernant le leasing social, au regard de l’absence d’études économétriq
 France Stratégie constate un plus fort recours des ménages des cinq premiers déciles au leasing qu’au bonus, mais ces conclusions doivent être nuancées. Elles se vérifient bien en 2023 (24 248 ménages des cinq premiers déciles ont eu recours au bonus en 2023 contre 45 582 pour six semaines d’activation du leasing en 2024). Elles doivent être examinées au regard de la dynamique du bonus sur les cinq premiers déciles de revenus, qui a plus que triplé entre 2023 et 2024 pour atteindre 84 906 bénéficiaires.
 
 <!-- p. 77 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 DES SOUTIENS PUBLICS QUI NE PARVIENNENT PAS À ENRAYER LE DÉCLIN DE LA FILIÈRE
 
@@ -1518,7 +1420,6 @@ Les aides à l’achat des véhicules, recentrées sur les véhicules neufs, ne 
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ###### 2 - Un ciblage des ménages modestes limité par l’arrêt des dispositifs et le maintien d’aides à l’achat sans condition de ressources
 
@@ -1533,7 +1434,6 @@ Toutefois le ciblage des ménages modestes reste inabouti. Le bonus reste largem
 [^62]: 62 c’est-à-dire 50 % des ménages ayant le revenu le plus bas, inférieur ou égal à 16 300 € par an, 63 Le reste des sommes a été versé aux personnes morales.
 
 <!-- p. 79 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 DES SOUTIENS PUBLICS QUI NE PARVIENNENT PAS À ENRAYER LE DÉCLIN DE LA FILIÈRE
 
@@ -1557,7 +1457,6 @@ Source : Cour des comptes à partir des documents DGE-INOVEV Note de lecture : m
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ###### 1 - La part des véhicules assemblés en France dans les véhicules achetés avec les aides
 
@@ -1568,7 +1467,6 @@ Source : Cour des comptes d’après les données ASP, DGE, INONEV et véhicule 
 Alors que le bonus écologique a, sur la période, principalement aidé les véhicules assemblés en France, les résultats sont plus contrastés concernant le leasing social, d’après les données de la DGE retraitées par la Cour. Selon cette analyse, sur la période 2018-août 2025, les véhicules assemblés en France représentaient la plus forte proportion (22,3 %) de véhicules aidés par le bonus. Les autres véhicules provenaient de l’Union européenne à plus de 50 % et à 15,6 % d’Allemagne. Les véhicules assemblés en Chine représentaient 14,6 % des véhicules aidés sur la période, mais cette proportion devra être réévaluée après plusieurs années de fonctionnement de l’écoscore.
 
 <!-- p. 81 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 DES SOUTIENS PUBLICS QUI NE PARVIENNENT PAS À ENRAYER LE DÉCLIN DE LA FILIÈRE
 
@@ -1590,7 +1488,6 @@ Une généralisation de l’écoscore au niveau européen ou une mesure équival
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 #### D - Une trajectoire de verdissement des flottes qui ne prend pas assez en compte l’effet levier pour le marché de l’occasion
 
@@ -1603,7 +1500,6 @@ Toutefois si on constate une baisse des immatriculations de véhicules thermique
 ###### Graphique n° 14 : nombre d’immatriculations de véhicules particuliers et de véhicules utilitaires légers neufs par type d’énergie en 2023, 2024 et 2025 (par période de 4 mois)
 
 <!-- p. 83 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 DES SOUTIENS PUBLICS QUI NE PARVIENNENT PAS À ENRAYER LE DÉCLIN DE LA FILIÈRE
 
@@ -1623,7 +1519,6 @@ Une étude de Transport & Environnement, association non gouvernementale visant 
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ###### Graphique n° 15 : immatriculations de véhicules électriques supplémentaires générées par la LOM
 
@@ -1634,7 +1529,6 @@ Or, à ce stade, l’effet incitatif de la taxe de verdissement des flottes est 
 Les obligations imposées aux entreprises en matière de verdissement ne correspondent pas entièrement aux objectifs assignés aux aides accordées aux ménages pour l’acquisition de véhicules propres. Ces dernières ont été recentrées sur les véhicules électriques alors que la taxe incitative au verdissement n’exclut pas les véhicules hybrides rechargeables de la comptabilisation pour l’atteinte de l’objectif. Si ces différences s’expliquent essentiellement par les enjeux d’autonomie et de facilité de recharge des batteries, elles n’en révèlent pas moins des contradictions dans les objectifs affichés pour soutenir la demande des ménages et celle des entreprises. Il est nécessaire d’harmoniser les critères de soutien à la demande en excluant les véhicules hybrides de la comptabilisation des objectifs de verdissement des flottes d’entreprises. Dans la mesure où le calcul de la taxe repose sur la composition des flottes en
 
 <!-- p. 85 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 DES SOUTIENS PUBLICS QUI NE PARVIENNENT PAS À ENRAYER LE DÉCLIN DE LA FILIÈRE
 
@@ -1664,7 +1558,6 @@ Par ailleurs, la question de la valeur résiduelle des véhicules devrait être 
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ### III - Des soutiens à l’offre pour limiter un retard technologique persistant de l’industrie française, aux effets inégaux
 
@@ -1683,7 +1576,6 @@ Face à cela, les financements inscrits dans un cadre européen (PIIEC) et ceux 
 Cela explique que le cycle d’apprentissage soit aujourd’hui plus long qu’anticipé. Selon le cabinet spécialisé Avicenne Energy, ces difficultés industrielles prises dans leur ensemble pourraient provoquer un taux de réalisation des capacités annoncées d’environ 60 % en 2030. Trois producteurs européens, ACC, Verkor et Powerco ont d’ailleurs rendu public le 4 septembre 2025 une demande faite de soutien public (national ou européen) spécifique pour compenser le surcoût lié à cette phase d’industrialisation, de manière à neutraliser le retard de calendrier par rapport aux producteurs asiatiques.
 
 <!-- p. 87 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 DES SOUTIENS PUBLICS QUI NE PARVIENNENT PAS À ENRAYER LE DÉCLIN DE LA FILIÈRE
 
@@ -1711,7 +1603,6 @@ de la filière qui reste faible
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 S’agissant de France 2030, bien qu’il soit à ce stade impossible d’apprécier de manière globale les investissements effectivement réalisés grâce aux dispositifs de soutien, les aides ont eu un important effet de levier. D’après les éléments fournis par Bpifrance, en juin 2025, pour l’appel à projets Invest Auto, le montant total des investissements retenus pour l’aide s’élevait à 2,7 Md€, pour un montant d’aide de 608 M€, et pour l’appel à projets Diversification des sous-traitants, à 420 M€ pour un montant d’aide de 91 M€. D’après les données fournies par le SGPI, l’effet de levier aurait également été élevé pour l’appel à projets Rebond industriel (4,2), mais aussi pour le CORAM 2022 (1,6). Le graphique ci-après illustre cet effet s’agissant des aides octroyées pour les besoins d’investissements des sous-traitants, dont environ 40 % pour des ETI et PME de la filière, dans le cadre de l’appel à projets Invest Auto de 2023 (environ 316 M€ d’aides accordées à fin 2023). Il rend compte d’un effet de levier plus élevé pour les grandes entreprises, sans qu’il soit possible de déterminer la part de cette dynamique liée à un éventuel effet d’aubaine.
 
@@ -1722,7 +1613,6 @@ Source : Cour des comptes d’après données analyses par la DGE de données Bp
 Selon le SGPI, les soutiens publics auraient été déterminants pour la localisation en France des grands projets d’assemblage de véhicules électriques comme la plateforme Renault Electricity à Douai, celle d’Alpine à Dieppe ou les plateformes innovantes de véhicules
 
 <!-- p. 89 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 DES SOUTIENS PUBLICS QUI NE PARVIENNENT PAS À ENRAYER LE DÉCLIN DE LA FILIÈRE
 
@@ -1744,7 +1634,6 @@ Cependant, si ces soutiens ont pu contribuer à l’émergence de certains proje
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 (19 %) et 2023 (21 %), il reste bien inférieur à celui de l’industrie française (30 %), et cet écart avec le reste de l’industrie s’est creusé de quatre points depuis 2020 (taux d’investissement de 26 % pour l’ensemble de l’industrie en 2020), entraînant une obsolescence des immobilisations d’exploitation. Par ailleurs, ce taux est variable selon la taille des entreprises, avec en 2023 un décalage de huit points entre les grandes entreprises et les PME. L’effort d’investissement est concentré : un quart des entreprises de la filière a investi plus de 16,4 % de leur valeur ajoutée (plus de 15 % pour l’industrie française dans sa globalité).
 
@@ -1765,7 +1654,6 @@ Projets Decore (avec le CEA, Renault et MTB) et Osccar de Faurecia : l’objecti
 Par ailleurs, plusieurs projets ont été construits à l’interface entre la filière automobile et la filière électronique (composants clés de l’électrification, véhicule autonome et connecté). Le projet SAM (sécurité et acceptabilité de la conduite et de la mobilité autonome – programme EVRA, doté de 42 M€) mené par un consortium d'acteurs de la mobilité et coordonné par la PFA a permis de travailler sur des cas d’usage ; le projet ENA (expérimentations de navettes
 
 <!-- p. 91 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 DES SOUTIENS PUBLICS QUI NE PARVIENNENT PAS À ENRAYER LE DÉCLIN DE LA FILIÈRE
 
@@ -1775,19 +1663,17 @@ autonomes) a testé des services de navettes automatisées et de desserte en zon
 
 L’impact des aides issues du CORAM sur le déclenchement des investissements doit cependant être nuancé. En effet, la DGE relève dans un bilan du CORAM que les projets proposés lors de la première édition ont été essentiellement proposés par les grandes entreprises leader de la filière (seulement 3,6 % des aides attribuées à des PME ou ETI). Ces projets préexistaient pour la plupart au dispositif d’aide, qui n’a donc pas joué un rôle déterminant pour la réalisation de l’innovation. Pour la deuxième édition du CORAM, des progrès ont été réalisés sur la participation des PME, qui bénéficient par ailleurs d’une part croissante du CIR71.
 
-###### Tableau n° 14 : dépenses intérieures de R&D, effectif total de R&D et de chercheurs de l’industrie automobile
-
 <!-- tableau id=p091-t319 pages=91 -->
-Tableau n° 14 : dépenses intérieures de R&D, effectif total de R&D et de chercheurs de l’industrie automobile
+- **Titre** : Tableau n° 14 : dépenses intérieures de R&D, effectif total de R&D et de chercheurs de l’industrie automobile
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses intérieures de R&D (en Md€) | 4,5 | 4,6 | 4,5 | 3,9 | 4,2 | 4,3 |
 | Effectif total de R&D (chercheurs et personnel de soutien en milliers d'ETP) | 32,2 | 30,7 | 28,1 | 26,7 | 25,1 | 22,5 |
 | Effectif de chercheurs (en millier d'ETP) | 20,4 | 20,1 | 19,4 | 18,8 | 17,8 | 15,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes, à partir des données du ministère chargé de l’enseignement supérieur et de la recherche. Notes SIES annuelles sur les dépenses de R&D des entreprises. ETP : emploi équivalent temps plein.
+- **Source** : Cour des comptes, à partir des données du ministère chargé de l’enseignement supérieur et de la recherche. Notes SIES annuelles sur les dépenses de R&D des entreprises. ETP : emploi équivalent temps plein.
+<!-- /tableau -->
 
 ###### 2 - Des soutiens publics qui n’ont pas empêché la baisse de la production de véhicules et un retard sur le segment des véhicules connectés
 
@@ -1799,12 +1685,9 @@ Quant à la production de véhicules légers électriques en France, elle progre
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
-
-###### Tableau n° 15 : production de véhicules particuliers et utilitaires légers en France (en milliers)
 
 <!-- tableau id=p092-t150 pages=92 -->
-Tableau n° 15 : production de véhicules particuliers et utilitaires légers en France (en milliers)
+- **Titre** : Tableau n° 15 : production de véhicules particuliers et utilitaires légers en France (en milliers)
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1812,9 +1695,9 @@ Tableau n° 15 : production de véhicules particuliers et utilitaires légers en
 | dont électriques | 80 | 110 | 130 | 160 | 170 | 180 |
 | dont hybrides | 120 | 160 | 260 | 300 | 340 | 300 |
 | dont thermiques | 1 900 | 1 020 | 930 | 900 | 980 | 850 |
-<!-- /tableau -->
 
-Source : données des constructeurs communiquées par la DGE. Il s’agit des véhicules sortant des lignes de production des sites français.
+- **Source** : données des constructeurs communiquées par la DGE. Il s’agit des véhicules sortant des lignes de production des sites français.
+<!-- /tableau -->
 
 Des travaux ont été conduits relatifs au déploiement de la connectivité véhicules-infrastructures, dans le cadre de la stratégie nationale de développement de la mobilité routière automatisée et connectée de février 2023. Le quatrième objectif du contrat stratégique de filière 2024-2027 est consacré à la création d’un écosystème du véhicule connecté et autonome, en vue de développer de nouveaux services de mobilité. Cependant, le nombre d’expérimentations, qui avait crû entre 2015 et 2019, a tendanciellement baissé après la période de la crise sanitaire. Par ailleurs, depuis 2021, les expérimentations ont surtout concerné des transports publics et des navettes autonomes, dans l’objectif de constituer une spécificité française en matière d’exploitation de ces véhicules, et le champ du véhicule particulier (robot taxi) a donc été peu investi. A contrario, les États-Unis et la Chine ont commencé à déployer ces technologies à grande échelle, avec des croissances de l’ordre de 10 % à 20 % par an72.
 
@@ -1827,7 +1710,6 @@ Selon le bilan de la stratégie nationale effectué en 2025 par la Haute représ
 [^72]: 72 Selon le rapport de bilan de la stratégie française de 2025, les marchés mondiaux devraient représenter en 2030 de l’ordre de 1 000 Md€ pour le véhicule automatisé et 200 Md€ pour les services de connectivité.
 
 <!-- p. 93 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 DES SOUTIENS PUBLICS QUI NE PARVIENNENT PAS À ENRAYER LE DÉCLIN DE LA FILIÈRE
 
@@ -1849,7 +1731,6 @@ Cette stabilité risque d’être remise en cause par la diminution progressive 
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 Les politiques d’emploi ont donc accompagné la montée en puissance des nouveaux métiers de l’automobile et limité temporairement l’impact du déclin du véhicule thermique. En revanche, elles doivent aujourd’hui préparer la disparition de celui-ci, en particulier chez les équipementiers.
 
@@ -1866,7 +1747,6 @@ Dans son plan d’action pour stimuler l’innovation, la durabilité et la comp
 [^74]: 74 Note de conjoncture de l’INSEE, mars 2025. 75 Gerpisa. Le réseau international de l’automobile. « Made in Europe, local content policy for the European automotive industry », Tommaso Pardi, Marc Alochet, Bernard Jullien, Alexandre Kuyo, avril 2025. L’étude du Gerpisa relève la fréquence des politiques de contenu local hors Union européenne (5 330 dans 57 pays entre 2009 et 2024, mais seulement 1 % en Europe).
 
 <!-- p. 95 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 DES SOUTIENS PUBLICS QUI NE PARVIENNENT PAS À ENRAYER LE DÉCLIN DE LA FILIÈRE
 
@@ -1886,7 +1766,6 @@ Les autorités françaises indiquent avoir porté en 2025 plusieurs demandes d�
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 2025, la Commission européenne a proposé une révision du règlement CAFE pour revoir l’objectif 2035 de réduction des émissions de CO2 à l’échappement de ces véhicules de 100 % à 90 %77. L’introduction dans la réglementation CAFE d’un « super-crédit » pour les petits véhicules électriques, conditionné au respect d’un critère de fabrication dans l’Union européenne, pourrait permettre de discuter en 2026 les enjeux de contenu européen.
 
@@ -1895,7 +1774,6 @@ La démarche engagée par la France doit donc être poursuivie pour aboutir au n
 [^77]: 77 Les 10 % restants ont vocation à être compensés soit à travers des crédits « carburants renouvelables durables » (jusqu’à 3 % de l’objectif de référence 2021), soit à travers des crédits liés à l’emploi d’acier bas carbone produit dans l’Union européenne (jusqu’à 7 %).
 
 <!-- p. 97 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 DES SOUTIENS PUBLICS QUI NE PARVIENNENT PAS À ENRAYER LE DÉCLIN DE LA FILIÈRE
 
@@ -1918,7 +1796,6 @@ La Cour formule les recommandations suivantes :
 \6. dès 2026, augmenter la part des soutiens dédiés à la production de véhicules connectés (ministère chargé de l’industrie).
 
 <!-- p. 99 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ## Liste des abréviations
 
@@ -1926,12 +1803,10 @@ AAP .................. Appel à projet ACC ................. Automotive Cells Co
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 DGFiP .............. Direction générale des finances publiques DIAMMS ......... Délégation interministérielle aux approvisionnements en minéraux et métaux stratégiques DRIETTS ......... Direction régionale interdépartementale de l’économie, de l’emploi, du travail et des solidarités EBE .................. Excédent brut d’exploitation EBITDA ........... Earnings Before Interest, Taxes, Depreciation and Amortization EDEC ............... Engagement de développement de l’emploi et des compétences ETI  .................. Entreprises de taille intermédiaire ETP ................... Équivalent temps plein FAA .................. Fonds avenir automobile FIEV ................. Fédération des Industries des Équipements pour Véhicules FNE .................. Fonds national de l’emploi GPS .................. Global Positioning System Gwh .................. Gigawattheure INSEE .............. Institut national de la statistique et des études économiques IPP .................... Institut des politiques publiques Kwh .................. Kilowattheure LFI .................... Loi de finances initiale LFP ................... Lithium Fer Phosphate LOM ................. Loi d’orientation des mobilités MESR ............... Ministère de l’enseignement supérieur et de la recherche NMC ................. Nickel Manganèse Cobalt OFREMI ........... Observatoire français des ressources minérales pour les filières industrielles OICA ................ Organisation internationale des constructeurs automobiles PAC .................. Prime à la conversion PFA .................. Plateforme automobile PIA ................... Programme d’investissements d’avenir PIB ................... Produit intérieur brut PIIEC ................ Projet important d’intérêt européen commun PME ................. Petites et moyennes entreprises R&D ................. Recherche et Développement SDES ................ Statistique publique de l’énergie, des transports, du logement et de l’environnement SDV .................. Software Defined Vehicle SGPE ................ Secrétariat général à la planification écologique SGPI ................. Secrétariat général pour l’investissement SMIC ................ Salaire minimum interprofessionnel de croissance SNBC ............... Stratégie nationale bas carbone STLA ................ Small/Medium/Large/Frame VP ..................... Véhicules particuliers VUL ................. Véhicules utilitaires légers ZFE ................... Zone à faible émission
 
 <!-- p. 101 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ## Annexes
 
@@ -1953,12 +1828,10 @@ DGFiP .............. Direction générale des finances publiques DIAMMS ........
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ##### Annexe n° 1 : lettre de cadrage
 
 <!-- p. 103 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ANNEXES
 
@@ -1966,14 +1839,11 @@ ANNEXES
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ##### Annexe n° 2 : le marché des véhicules automobiles
 
-###### Tableau n° 16 : écart de prix entre les différentes motorisations en France (en euros)
-
 <!-- tableau id=p104-t167 pages=104 -->
-Tableau n° 16 : écart de prix entre les différentes motorisations en France (en euros)
+- **Titre** : Tableau n° 16 : écart de prix entre les différentes motorisations en France (en euros)
 
 | Comparaison | Écart de prix |
 | --- | --- |
@@ -1981,18 +1851,16 @@ Tableau n° 16 : écart de prix entre les différentes motorisations en France (
 | Véhicules essence vs. motorisations électriques (BEV) | \+ 14 813 |
 | Véhicules hybrides non rechargeables (HEV) vs. motorisations électriques (BEV) | \+ 6 804 |
 | Véhicules électriques vs. véhicules diesel | \+ 3 882 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Intelligence Auto - la newsletter du marché automobile - AAA DATA
+- **Source** : Cour des comptes d’après Intelligence Auto - la newsletter du marché automobile - AAA DATA
+<!-- /tableau -->
 
 ###### Graphique n° 19 : immatriculations de voitures particulières neuves, en pourcentage
 
 Source : ACEA New car registrations: -0.7 % in July 2025 year-to-date; battery-electric 15.6 % market share - ACEA - European Automobile Manufacturers' Association
 
-###### Tableau n° 17 : parts d’acquisition par type d’acteurs (achats et location de longue durée) de voitures particulières et de véhicules utilitaires légers électriques et hybrides rechargeables dans les immatriculations françaises en 2023
-
 <!-- tableau id=p104-t580 pages=104 -->
-Tableau n° 17 : parts d’acquisition par type d’acteurs (achats et location de longue durée) de voitures particulières et de véhicules utilitaires légers électriques et hybrides rechargeables dans les immatriculations françaises en 2023
+- **Titre** : Tableau n° 17 : parts d’acquisition par type d’acteurs (achats et location de longue durée) de voitures particulières et de véhicules utilitaires légers électriques et hybrides rechargeables dans les immatriculations françaises en 2023
 
 | Pourcentage dans les acquisitions de VP/VUL neufs de chaque acteur en 2023 | Voitures particulière (VP) électriques | Voitures particulière (VP) hybrides rechargeables | Véhicules utilitaires légers (VUL) électriques | Véhicules utilitaires légers (VUL) hybrides rechargeables |
 | --- | --- | --- | --- | --- |
@@ -2001,12 +1869,11 @@ Tableau n° 17 : parts d’acquisition par type d’acteurs (achats et location 
 | › Collectivités territoriales | 33,0 % | 3,0 % | 33,0 % | 3,0 % |
 | › Entreprises | 11,0 % | 13,2 % | 11,0 % | 13,2 % |
 | › Grandes entreprises - parc > 100 véhicules | 9,0 % | 10,0 % | 9,0 % | 10,0 % |
+
+- **Source** : Commission du développement durable et de l’aménagement du territoire de décembre 2024, communication sur la mission flash sur le verdissement des flottes
 <!-- /tableau -->
 
-Source : Commission du développement durable et de l’aménagement du territoire de décembre 2024, communication sur la mission flash sur le verdissement des flottes
-
 <!-- p. 105 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ANNEXES
 
@@ -2018,10 +1885,8 @@ ANNEXES
 
 Source : INSEE, note de conjoncture78
 
-###### Tableau n° 18 : évolution de la production de véhicules, voitures particulières et VUL dans le monde, en unités
-
 <!-- tableau id=p105-t426 pages=105 -->
-Tableau n° 18 :  évolution de la production de véhicules, voitures particulières et VUL dans le monde, en unités
+- **Titre** : Tableau n° 18 :  évolution de la production de véhicules, voitures particulières et VUL dans le monde, en unités
 
 | Production de voitures particulières | 2019 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -2042,22 +1907,20 @@ Tableau n° 18 :  évolution de la production de véhicules, voitures particuli�
 | Chine | 2 002 284 | 2 174 102 | 1 846 256 | 2 298 161 | 2 029 329 |
 | États-Unis | nc | Nc | nc | nc | nc |
 | TOTAL (incluant pour certains pays les minibus) | 20 278 557 | 18 450 203 | 19 745 446 | 21 488 361 | 20 898 694 |
-<!-- /tableau -->
 
-Source : OICA
+- **Source** : OICA
+<!-- /tableau -->
 
 [^78]: 78 Ecl-8_Vehicule Chinois_180325.indd
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ###### Schéma n° 1 : comparaison du contenu moyen par véhicule par domaine, en milliers d’euros par véhicule
 
 Source : PFA- étude Alix partners- rapport d’étude Accompagner la filière automobile dans la transition énergétique, connectée et partagée, 30 novembre 2021
 
 <!-- p. 107 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ANNEXES
 
@@ -2065,10 +1928,8 @@ ANNEXES
 
 ##### Annexe n° 4 : principaux ratios financiers de l’industrie automobile en 2023
 
-###### Tableau n° 19 : ratios de l’industrie automobile par activité79. Données annuelles 2023
-
 <!-- tableau id=p107-t183 pages=107 -->
-Tableau n° 19 : ratios de l’industrie automobile par activité79. Données annuelles 2023
+- **Titre** : Tableau n° 19 : ratios de l’industrie automobile par activité79. Données annuelles 2023
 
 | Secteur d'activité | Valeur ajoutée (en M€) | Taux de valeur ajoutée | Taux de marge¹ | Taux d'exportation | Taux d'investis-sement |
 | --- | --- | --- | --- | --- | --- |
@@ -2076,9 +1937,9 @@ Tableau n° 19 : ratios de l’industrie automobile par activité79. Données an
 | Fabrication de carrosseries et remorques | 1 532 | 26,4 | 19 | 13,9 | 12,5 |
 | Fabrication d'équipements automobiles | 6 831 | 23,2 | 9,3 | 54 | 12,6 |
 | Ensemble | 23 042 | 13,6 | 29,8 | 56,9 | 19,3 |
-<!-- /tableau -->
 
-Source : INSEE-Esane Ratios de l'industrie automobile par activité | INSEE
+- **Source** : INSEE-Esane Ratios de l'industrie automobile par activité | INSEE
+<!-- /tableau -->
 
 - Lecture : en 2023, les entreprises de l’industrie automobile ont un taux de valeur ajoutée de 13,6 % .
 
@@ -2088,14 +1949,11 @@ Source : INSEE-Esane Ratios de l'industrie automobile par activité | INSEE
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ##### Annexe n° 5 : les constructeurs automobiles
 
-###### Tableau n° 20 : classement des pays en fonction de leur part dans la production mondiale de véhicules particuliers
-
 <!-- tableau id=p108-t181 pages=108 -->
-Tableau n° 20 : classement des pays en fonction de leur part dans la production mondiale de véhicules particuliers
+- **Titre** : Tableau n° 20 : classement des pays en fonction de leur part dans la production mondiale de véhicules particuliers
 
 |  | 2019 |  | 2024 |
 | --- | --- | --- | --- |
@@ -2113,12 +1971,11 @@ Tableau n° 20 : classement des pays en fonction de leur part dans la production
 |  |  | 12-Iran |  |
 |  |  | 13-Mexique |  |
 |  |  |  | 14-France |
+
+- **Source** : Cour des comptes d’après les données de l’OICA
 <!-- /tableau -->
 
-Source : Cour des comptes d’après les données de l’OICA
-
 <!-- p. 109 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ANNEXES
 
@@ -2130,10 +1987,8 @@ ANNEXES
 
 Au départ, le compte d’affectation spéciale Aides à l’acquisition de véhicules propres (programmes 797 et 798) finançait le bonus et la prime à la conversion et portait en recettes le malus automobile. En 2019, la prime à la conversion qui a donné lieu à une dépense de 820 M€, contre 374 M€ en 2018 ; a été sortie du CAS pour ne pas compromettre son équilibre80 et rattachée au programme 174. Energie climat et après-mines. La loi de finances pour 2020 est revenue sur le principe de recette affectée. Le CAS a été supprimé et le bonus inclus dans le programme 174. Créé en 2024, le leasing social est également porté par le programme 174. En 2021, à la suite de la mise en œuvre des mesures d’urgence pour faire face à la crise sanitaire, le plan de relance a porté des actions visant à relancer des secteurs stratégiques, notamment en termes de décarbonation et de développement industriel. Dans ce cadre, le programme 362. Écologie, portant des crédits destinés à contribuer à la transition écologique, alimente le bonus écologique et la prime à la conversion, en plus du programme 174. Aides à l’acquisition de véhicules propres.
 
-###### Tableau n° 21 : montants versés (M€) et nombre de bénéficiaires du bonus écologique, du leasing social et de la prime à la conversion
-
 <!-- tableau id=p109-t394 pages=109 -->
-Tableau n° 21 : montants versés (M€) et nombre de bénéficiaires du bonus écologique, du leasing social et de la prime à la conversion
+- **Titre** : Tableau n° 21 : montants versés (M€) et nombre de bénéficiaires du bonus écologique, du leasing social et de la prime à la conversion
 
 | année dispositif | 2018 › bénéficiaires | 2018 › montant | 2019 › bénéficiaires | 2019 › montant | 2020 › bénéficiaires | 2020 › montant | 2021 › bénéficiaires | 2021 › Montant | 2022 › bénéficiaires | 2022 › montant | 2023 › Bénéficiaires | 2023 › montant | 2024 › bénéficiaires | 2024 › montant | 16/06/2025 Bonus au › bénéficiaires | 16/06/2025 Bonus au › montant |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2141,20 +1996,17 @@ Tableau n° 21 : montants versés (M€) et nombre de bénéficiaires du bonus �
 | prime à la conversion |  | 363,5 | 366 500 | 797,6 | 183 484 | 525,9 | 112 155 | 282,1 | 89 310 | 234,3 | 67 987 | 205,1 | 48 892 | 162 | 7 196 | 24,7 |
 | leasing social |  |  |  |  |  |  |  |  |  |  |  |  | 45582 | 265,7 | 1147 | 6,4 |
 | total | 33366 | 541,2 | 410 241 | 1 058,8 | 279 689 | 1 064,2 | 351 223 | 1 298,2 | 359 514 | 1 287,4 | 346 086 | 1 400,5 | 328 870 | 1 612,3 | 59 391 | 251,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de l’ASP. Les montants versés diffèrent des montants budgétairement exécutés en raison des décalages liés temps d’instruction des dossiers pour le versement des aides.
+- **Source** : Cour des comptes d’après les données de l’ASP. Les montants versés diffèrent des montants budgétairement exécutés en raison des décalages liés temps d’instruction des dossiers pour le versement des aides.
+<!-- /tableau -->
 
 [^80]: 80 Cour des comptes, note d’exécution budgétaire 2019, aides à l’acquisition de véhicules propres.
 
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
-
-###### Tableau n° 22 : montants votés et exécutés relatifs aux soutiens à la demande de véhicules (2018-2024)
 
 <!-- tableau id=p110-t149 pages=110 -->
-Tableau n° 22 : montants votés et exécutés relatifs aux soutiens à la demande de véhicules (2018-2024)
+- **Titre** : Tableau n° 22 : montants votés et exécutés relatifs aux soutiens à la demande de véhicules (2018-2024)
 
 | En M€ | LFI2018 | exécution 2018 | LFI2019 | exécution 2019 | LFI 2020 | Exécution 2020 | LFI 2021 | Exécution 2021 | LFI 22 | Exécution 2022 | LFI 2023 | Exécution 2023 | LFI 2024 | Exécution 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2178,9 +2030,9 @@ Tableau n° 22 : montants votés et exécutés relatifs aux soutiens à la deman
 | › Bonus |  |  |  |  |  |  | 395 | 588 | 382 | 317 |  |  |  |  |
 | Total aides véhicules sur 362 | 0,00 | 0,00 | 0 | 0 | 0 | 0 | 667 | 710 | 670 | 449 | 0 | 0 | 0 | 0 |
 | Total dépenses | 266 | 186 | 860 | 1 149 | 797 | 1 400 | 1 173 | 1 273 | 1 176 | 1 427 | 1 300 | 1 720 | 1 290 | 1 900 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de la direction du budget et des notes d’exécution budgétaires.
+- **Source** : Cour des comptes d’après les données de la direction du budget et des notes d’exécution budgétaires.
+<!-- /tableau -->
 
 ###### Le bonus et le malus automobile
 
@@ -2189,7 +2041,6 @@ Le bonus écologique a été mis en place en 2008 pour encourager l’achat de v
 [^81]: 81 loi de finances rectificative n° 2007‑1824 du 25 décembre 2007 et le décret n° 2007‑1873 du 26 décembre 2007. 82 Loi de finances n°2014-1654 du 29 décembre 2014 de finances pour 2015. 83 Décret n° 2020-656 du 30 mai 2020 relatif aux aides à l'acquisition ou à la location des véhicules peu polluants. 84 Décret n° 2024-102 du 12 février 2024 relatif aux aides à l'achat ou à la location de véhicules peu polluants. 85 Décret n° 2024-102 du 12 février 2024 relatif aux aides à l'achat ou à la location de véhicules peu polluants. Pour l’achat d’une voiture particulière, l’aide se monte à 4 000 € pour les cinq plus hauts déciles de revenus (revenu fiscal de référence supérieur ou égal à 15 400 € par part). L’aide est supprimée pour les personnes morales. Concernant les véhicules utilitaires légers, l’aide est conservée à 8 000 € pour les personnes physiques de 5 premiers déciles et abaissée de 6000 € à 5000 € pour les autres personnes physiques. Le montant passe de 4000 € à 3000 € pour les personnes morales. 86 Article 55 de la loi de finances pour 2021, loi du 29 décembre 2020), entré en vigueur le 1ᵉʳ janvier 2022, article L421-30 du code des impositions des biens et services.
 
 <!-- p. 111 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ANNEXES
 
@@ -2201,10 +2052,8 @@ de catégorie M187 dont la masse excède 1 800 kg, au tarif de 10 €/kg sup
 
 Source : Cour des comptes d’après les données de l’ASP
 
-###### Tableau n° 23 : bénéficiaires et montants versés au titre du leasing social automobile
-
 <!-- tableau id=p111-t450 pages=111 -->
-Tableau n° 23 : bénéficiaires et montants versés au titre du leasing social automobile
+- **Titre** : Tableau n° 23 : bénéficiaires et montants versés au titre du leasing social automobile
 
 |  | Bénéficiaires | Montants |
 | --- | --- | --- |
@@ -2217,14 +2066,12 @@ Tableau n° 23 : bénéficiaires et montants versés au titre du leasing social 
 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ###### Graphique n° 22 : bénéficiaires et montants de la prime à la conversion
 
 Source : Cour des comptes d’après les données de l’ASP
 
 <!-- p. 113 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ANNEXES
 
@@ -2252,7 +2099,6 @@ sécurité Approche filière : six domaines d’activité
 
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 Ces acteurs ne réalisent qu’une part variable de leur activité dans l’automobile, nécessitant une estimation des effectifs « dédiés » à la filière pour mesurer sa contribution économique réelle
 
@@ -2273,7 +2119,6 @@ Les données utilisées pour l'instruction sont issues des administrations et de
 Le fichier Fare constitue un élément fondamental du dispositif Esane qui vise à constituer un ensemble cohérent de statistiques sur les entreprises. Il combine des données administratives obtenues à partir des déclarations annuelles de bénéfices des entreprises à l'administration fiscale et des données annuelles sociales sur les salariés, avec les données du périmètre de l'enquête.
 
 <!-- p. 115 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ANNEXES
 
@@ -2303,7 +2148,6 @@ En l’absence de documentation d’une colonne « made in France » la Cour a p
 
 <!-- p. 116 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ##### Annexe n° 8 : les flottes de véhicules d’entreprises
 
@@ -2316,7 +2160,6 @@ Source : SDES, RSVERO pour 2024
 Source :Cour des comptes d’après SDES/RSVERO
 
 <!-- p. 117 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ANNEXES
 
@@ -2328,7 +2171,6 @@ Source: Cour des Comptes d’après les données SDES/RSVERO
 
 <!-- p. 118 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ##### Annexe n° 9 : comparaison avec les soutiens de la filière aéronautique
 
@@ -2355,7 +2197,6 @@ Les principaux dispositifs sont les suivants91 :
 [^91]: 91 Cour des comptes, NEB Mission Recherche et enseignement supérieur, avril 2025.
 
 <!-- p. 119 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ANNEXES
 
@@ -2365,10 +2206,8 @@ Au final, sur la période 2020-2024 a bénéficié de 1,9 Md€ de financement p
 
 Le rapport entre le montant d’aides attribuées et le poids de la filière dans l’économie est dans un étiage assez similaire entre filière aéronautique et filière automobile.
 
-###### Tableau n° 24 : consommation des crédits du plan de soutien à la R&D aéronautique
-
 <!-- tableau id=p119-t209 pages=119 -->
-Tableau n° 24 :  consommation des crédits du plan de soutien à la R&D aéronautique
+- **Titre** : Tableau n° 24 :  consommation des crédits du plan de soutien à la R&D aéronautique
 
 | Financement | 2020 › AE | 2020 › CP | 2021 › AE | 2021 › CP | 2022 › AE | 2022 › CP | 2023 › AE | 2023 › CP | 2024 › AE | 2024 › CP | Exécution totale 2020-2024 › AE | Exécution totale 2020-2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2377,9 +2216,9 @@ Tableau n° 24 :  consommation des crédits du plan de soutien à la R&D aérona
 | P36259 |  |  | 744 | 233 | 186 | 335 |  | 307,2 | - 0,4 | 82,4 | 929,6 | 957,6 |
 | P42460 |  |  |  |  | 300 | 75 | 435 | 95,4 | 230 | 210 | 965 | 380,4 |
 | Total | 300 | 195 | 1 003,2 | 340 | 486 | 520,4 | 433,7 | 514,3 | 53 | 206,1 | 2505,9 | 1985,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après le CGDD et la DGAC. Les retraits d’autorisations d’engagement ne sont pas pris en compte dans le présent tableau.
+- **Source** : Cour des comptes, d’après le CGDD et la DGAC. Les retraits d’autorisations d’engagement ne sont pas pris en compte dans le présent tableau.
+<!-- /tableau -->
 
 ###### Graphique n° 27 : bénéficiaires des crédits du plan de relance aéronautique en 2024 (en AE, par mandataire de projet)
 
@@ -2387,14 +2226,11 @@ Source : Cour des comptes, NEB 2024 Mission Recherche et enseignement supérieur
 
 <!-- p. 120 -->
 <!-- entete-page: 120 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ##### Annexe n° 10 : détail des subventions et avances remboursables versées dans le cadre des PIA et de France 2030
 
-###### Tableau n° 25 : montant des aides accordées à la filière automobile postérieurement à 2017 dans le cadre des PIA 1 à 3
-
 <!-- tableau id=p120-t192 pages=120 -->
-Tableau n° 25 : montant des aides accordées à la filière automobile postérieurement à 2017 dans le cadre des PIA 1 à 3
+- **Titre** : Tableau n° 25 : montant des aides accordées à la filière automobile postérieurement à 2017 dans le cadre des PIA 1 à 3
 
 | Projets | Nombre de bénéficiaires | Total des engagements | Total des décaissements |
 | --- | --- | --- | --- |
@@ -2425,21 +2261,18 @@ Tableau n° 25 : montant des aides accordées à la filière automobile postéri
 | Véhicules du futur | 1 | 120 526 | 96 421 |
 | › EVRA | 1 | 120 526 | 96 421 |
 | Total général | 122 | 203 203 920 | 104 347 773 |
+
+- **Source** : Cour des comptes d’après données SGPI, DGE, Bpifrance
 <!-- /tableau -->
 
-Source : Cour des comptes d’après données SGPI, DGE, Bpifrance
-
 <!-- p. 121 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ANNEXES
 
 121
 
-###### Tableau n° 26 : montant des soutiens accordés et versés dans le cadre de l’objectif 4 de France 2030 et du soutien à la filière batteries
-
 <!-- tableau id=p121-t149 pages=121 -->
-Tableau n° 26 : montant des soutiens accordés et versés dans le cadre de l’objectif 4 de France 2030 et du soutien à la filière batteries
+- **Titre** : Tableau n° 26 : montant des soutiens accordés et versés dans le cadre de l’objectif 4 de France 2030 et du soutien à la filière batteries
 
 |  | Nombre de projets retenus au 31/12/24 | Montant d'aides attribuées au 31/12/24 | Montants d'aides versées au 31/12/24 |
 | --- | --- | --- | --- |
@@ -2462,13 +2295,12 @@ Tableau n° 26 : montant des soutiens accordés et versés dans le cadre de l’
 | AMI Compétences et métiers d'avenir | 6 | 68 885 812 | 25 864 441 |
 | Total |  | 3 814 752 468 | 1 258 550 237 |
 | Projets France 2030 électroniques et numériques ayant un domaine d'application automobile | 56 | 1 034 710 194 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données SGPI, DGE, Bpifrance.
+- **Source** : Cour des comptes d’après données SGPI, DGE, Bpifrance.
+<!-- /tableau -->
 
 <!-- p. 122 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ##### Annexe n° 11 : typologie des projets financés par le plan de relance automobile
 
@@ -2477,7 +2309,6 @@ Source : Cour des comptes d’après données SGPI, DGE, Bpifrance.
 Source : BPI France
 
 <!-- p. 123 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ANNEXES
 
@@ -2491,14 +2322,12 @@ Source : Cour des comptes, d’après INSEE : Indice de chiffre d'affaires corri
 
 <!-- p. 124 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ###### Graphique n° 30 : moyenne annuelle de la production industrielle (base 2021)
 
 Source : Cour des comptes, d’après INSEE : Moyenne annuelle de l'indice de la production industrielle Note de lecture : sur la première ligne l’industrie manufacturière (rouge) est comparée aux divisions NAF 28, 29 et 30 (bleu). Sur la seconde ligne, l’industrie automobile (rouge) est comparée aux classes qui la composent.
 
 <!-- p. 125 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 ANNEXES
 
@@ -2526,7 +2355,6 @@ Enfin, dans le cadre des « projets stratégiques pour la relance et la transfor
 
 <!-- p. 126 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le soutien de l'État à la filière automobile - avril 2026 -->
 
 En Italie, l’industrie automobile, représentant 5,6 % du PIB en 2022, a bénéficié d’aides conjoncturelles dans le contexte de la crise sanitaire : prêts garantis, accordés notamment aux grandes entreprises (FCA – Fiat Chrysler Automobile, ayant par exemple bénéficié d’un prêt de 6,3 Mds€ sur trois ans, garanti à hauteur de 80 %), chômage partiel et fonds issus du plan national de relance et de résilience - PNRR (sans que la part de ces soutiens consacrée à l’industrie automobile ne soit connue).
 

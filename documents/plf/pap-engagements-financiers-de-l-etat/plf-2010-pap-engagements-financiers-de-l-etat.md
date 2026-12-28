@@ -35,7 +35,6 @@ errata: []
 # ENGAGEMENTS FINANCIERS DE L’ÉTAT
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -125,7 +124,9 @@ La charge de la dette devrait s’accroître fortement à partir de 2011 en rais
 
 #### 2010 / PLAFOND DE LA MISSION
 
-<!-- tableau id=p009-t173 pages=9 unite="(en millions d’euros)" -->
+<!-- tableau id=p009-t173 pages=9 -->
+- **Unité** : (en millions d’euros)
+
 |  | PLF 2010 au format LPFP (1) hors CAS Pensions | PLF 2010 (2) hors CAS Pensions | PLF 2010 |
 | --- | --- | --- | --- |
 | Plafond des autorisations d’engagement | 44 188 | 44 188 | 44 188 |
@@ -141,10 +142,8 @@ La charge de la dette devrait s’accroître fortement à partir de 2011 en rais
 
 #### OBJECTIF : Couvrir le programme d’émission en toute sécurité
 
-#### Indicateur 117-1.2 : Taux de couverture moyen des adjudications
-
 <!-- tableau id=p010-t226 pages=10 -->
-Indicateur 117-1.2 : Taux de couverture moyen des adjudications
+- **Titre** : Indicateur 117-1.2 : Taux de couverture moyen des adjudications
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 117) | Unité | Prévision 2010 |
 | --- | --- | --- |
@@ -154,10 +153,8 @@ Indicateur 117-1.2 : Taux de couverture moyen des adjudications
 
 #### OBJECTIF : Favoriser l’investissement dans le logement
 
-#### Indicateur 145-1.1 : Pourcentage des ressources du Fonds d’Epargne employé au financement du logement social
-
 <!-- tableau id=p010-t372 pages=10 -->
-Indicateur 145-1.1 : Pourcentage des ressources du Fonds d’Epargne employé au financement du logement social
+- **Titre** : Indicateur 145-1.1 : Pourcentage des ressources du Fonds d’Epargne employé au financement du logement social
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 145) | Unité | Prévision 2010 |
 | --- | --- | --- |
@@ -294,10 +291,8 @@ La maîtrise des risques oblige à mettre en place et maintenir des procédures 
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p018-t254 pages=18 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 4 Charges de la dette de l’État | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
@@ -307,10 +302,8 @@ La maîtrise des risques oblige à mettre en place et maintenir des procédures 
 | Total |  | 42 480 000 000 |  |
 <!-- /tableau -->
 
-#### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p018-t397 pages=18 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 4 Charges de la dette de l’État | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
@@ -325,10 +318,8 @@ La maîtrise des risques oblige à mettre en place et maintenir des procédures 
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p019-t255 pages=19 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 4 Charges de la dette de l’État | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- |
@@ -338,10 +329,8 @@ La maîtrise des risques oblige à mettre en place et maintenir des procédures 
 | Total |  | 42 979 000 000 |  |
 <!-- /tableau -->
 
-#### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p019-t397 pages=19 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 4 Charges de la dette de l’État | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- |
@@ -354,10 +343,8 @@ La maîtrise des risques oblige à mettre en place et maintenir des procédures 
 <!-- p. 20 -->
 <!-- entete-page: 20 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p020-t237 pages=20 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -372,10 +359,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p021-t236 pages=21 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -507,7 +492,7 @@ sur opérations de pensions livrées et sur instruments financiers à terme, qui
 Le programme d’émission est majoritairement couvert par des adjudications, auxquelles participent les banques spécialistes en valeurs du Trésor (SVT). L’objectif premier de l’AFT est donc que ces opérations assurent la couverture du besoin de financement au long de l’année, avec une marge de sécurité suffisante. En conséquence, l’indicateur n° 1 est défini comme le nombre d’adjudications non couvertes, avec pour objectif 0. Par ailleurs, il est possible de mesurer le coefficient de sécurité des adjudications en comparant le volume des soumissions enregistrées au montant adjugé. Il convient de distinguer les taux de couverture des BTF de ceux des OAT et BTAN (indicateur n° 2). L’AFT a pu couvrir toutes ses adjudications de titres de moyen et long terme en 2008. Le taux de couverture moyen s’établit à 256 %, en retrait par rapport au taux de 306 % atteint en 2007 mais tout à fait comparable au taux de couverture moyen sur la période 2003-2007 (253 %). Le taux de couverture le plus bas, observé début mars 2008, s’établit à 120 %, en retrait par rapport à 2007 où le taux minimal était de 206%. Pour les BTF, le taux de couverture moyen est en très légère baisse à 260 % contre 277 % en 2007. Le taux de couverture le plus bas observé pour une adjudication de BTF en 2008 a été de 136 %, contre 173 % en 2007 ; comme sur les titres à moyen et long terme, ce minimum a été atteint début mars 2008. Une diminution au niveau mondial de la demande pour de nouveaux titres souverains a en effet été constatée au cours de cette période du fait de la liquidation de portefeuilles obligataires de la part de certains gestionnaires (en particulier les portefeuilles détenus par les fonds de gestion alternative) dans un contexte de tensions financières qui allaient conduire la banque Bear Stearns au bord de la faillite. L’ajustement de la stratégie d’émission de l’État, notamment par la réouverture d’anciennes lignes obligataires et l’augmentation du nombre de lignes à chaque adjudication, a permis de préserver la sécurité des adjudications sur le reste de l’année 2008. Les seuils fixés pour les taux de couverture des adjudications correspondent à ceux au-dessus desquels une adjudication est considérée par le marché, en l’état actuel, comme bien couverte. Le comportement de soumission aux adjudications dépend du contexte, notamment de l’appétit des investisseurs finaux et de la concurrence entre intermédiaires, aussi ces seuils peuvent-ils évoluer avec le temps. Par défaut, l’AFT a fixé comme objectif de long terme les niveaux qualifiés de bons par le marché actuel.
 
 <!-- tableau id=p031-t565 pages=31 -->
-INDICATEUR 1.1 : Adjudications non couvertes
+- **Titre** : INDICATEUR 1.1 : Adjudications non couvertes
 
 | (du point de vue du citoyen) | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -569,7 +554,7 @@ A partir de l’été 2007, les turbulences financières sont venues contrarier 
 #### INDICATEUR 2.1 : Indicateur temps
 
 <!-- tableau id=p034-t148 pages=34 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -583,7 +568,7 @@ En partant de l’ensemble des obligations émises au cours d’une année (en r
 #### INDICATEUR 2.2 : Indicateur allocation
 
 <!-- tableau id=p034-t384 pages=34 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -604,7 +589,7 @@ L’AFT a souhaité atteindre cet objectif sans que cela influe sur sa politique
 #### INDICATEUR 3.1 : Durée de vie moyenne de la dette après swap
 
 <!-- tableau id=p035-t432 pages=35 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -629,7 +614,7 @@ La durée de vie moyenne de la dette est calculée à partir de la maturité ré
 | Durée de vie moyenne après swaps | 6,0 | 5,7 | 5,6 | 6,1 | 6,6 | 7,0 | 7,1 | 6,8 |
 | Duration après swaps | 4,5 | 4,4 | 4,3 | 4,8 | 5,3* | 5,4 | 5,3 | 5,3** |
 
-* un nouveau mode de calcul de la duration – lié à l’utilisation d’un nouvel outil informatique – entraîne une modification de cette valeur par rapport à celle présentée dans le PLF 2007 (l’arrondi donnait alors 5,2 ans contre 5,3 ans avec ce nouveau procédé de calcul). ** la duration modifiée reste stable entre 2007 et 2008 alors que la durée de vie moyenne diminue. Ceci est dû à la baisse générale des taux entre 2007 et 2008.
+- **Note** : * un nouveau mode de calcul de la duration – lié à l’utilisation d’un nouvel outil informatique – entraîne une modification de cette valeur par rapport à celle présentée dans le PLF 2007 (l’arrondi donnait alors 5,2 ans contre 5,3 ans avec ce nouveau procédé de calcul). ** la duration modifiée reste stable entre 2007 et 2008 alors que la durée de vie moyenne diminue. Ceci est dû à la baisse générale des taux entre 2007 et 2008.
 <!-- /tableau -->
 
 <!-- p. 36 -->
@@ -642,7 +627,7 @@ En application de l’article 101 du Traité instituant la Communauté européen
 #### INDICATEUR 4.1 : Solde du compte de l’Etat à la Banque de France en fin de journée
 
 <!-- tableau id=p036-t572 pages=36 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -667,7 +652,7 @@ Trésor a retenu comme critère de référence le taux de l’EONIA (European Ov
 #### INDICATEUR 5.1 : Rémunération des opérations de dépôts (prêts de liquidités) réalisées avec les Spécialistes en Valeur du Trésor (SVT)
 
 <!-- tableau id=p037-t726 pages=37 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 | Rémunération des opérations de dépôts | Unité › % | 2007 Réalisation › EONIA + | 2008 Réalisation › EONIA - | 2009 Prévision PAP 2009 › EONIA | 2009 Prévision actualisée › EONIA - 0,1 | 2010 Prévision › EONIA | 2010 Cible › EONIA |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -680,7 +665,7 @@ Trésor a retenu comme critère de référence le taux de l’EONIA (European Ov
 #### INDICATEUR 5.2 : Rémunération des opérations de pensions livrées réalisées avec les Spécialistes en Valeur du Trésor (prêts de liquidités garantis par une mise en pension auprès du Trésor de titres d’Etat d’un montant équivalent).
 
 <!-- tableau id=p038-t172 pages=38 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 | Rémunération des opérations de pensions livrées réalisées avec les Spécialistes en | Unité › % | 2007 Réalisation › SWAP EONIA - | 2008 Réalisation › SWAP EONIA - 0,04 | 2009 Prévision PAP 2009 › SWAP EONIA - 0,02 | 2009 Prévision actualisée › SWAP EONIA - 0,08 | 2010 Prévision › SWAP EONIA - 0,02 | 2010 Cible › SWAP EONIA - 0,02 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -701,7 +686,7 @@ La gestion de la trésorerie de l’État est fortement tributaire de la qualit�
 #### INDICATEUR 6.1 : Taux d’annonce par les collectivités territoriales de leurs opérations financières supérieures à un million d’euros et affectant le compte du Trésor
 
 <!-- tableau id=p039-t600 pages=39 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -718,7 +703,7 @@ L’indicateur est suivi conjointement par la DGFIP et l’AFT. En termes techni
 Considérant qu’une sur-annonce se traduit par une perte d’opportunité en matière de placement, ces dernières sont pénalisées comme les défauts d’annonces, ce qui constitue une évolution méthodologique. Le taux est calculé par moyenne simple pour chaque département et par moyenne pondérée pour la restitution du taux national afin de mieux rendre compte de la perturbation réelle subie en trésorerie.
 
 <!-- tableau id=p040-t173 pages=40 -->
-Taux d’annonce des collectivités locales en 2008, par département
+- **Titre** : Taux d’annonce des collectivités locales en 2008, par département
 
 | Département | Total réalisé 2008 | Taux d'annonce 2008 |
 | --- | --- | --- |
@@ -839,7 +824,7 @@ Taux national 73 797 157 264,05 93%
 #### INDICATEUR 6.2 : Taux d’annonce par les établissements publics de leurs opérations financières supérieures à un million d’euros et affectant le compte du Trésor
 
 <!-- tableau id=p041-t532 pages=41 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -860,7 +845,7 @@ Dans le cadre de l’engagement national de désendettement, une modification se
 #### INDICATEUR 7.1 : Mise en oeuvre de la feuille de route visant à une optimisation de la gestion de la trésorerie
 
 <!-- tableau id=p042-t699 pages=42 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -875,7 +860,7 @@ La performance retracée ci-dessus (79/100) représente la moyenne simple rappor
 <!-- entete-page: PLF 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 Charge de la dette et trésorerie de l’État (crédits évaluatifs) 43 -->
 
 <!-- tableau id=p043-t142 pages=43-44 -->
-L’indicateur porte sur l’avancement des mesures définies par la feuille de route du ministre du 3 mai 2007 dont la mise en œuvre ne dépend pas uniquement de l’action de l’AFT.
+- **Titre** : L’indicateur porte sur l’avancement des mesures définies par la feuille de route du ministre du 3 mai 2007 dont la mise en œuvre ne dépend pas uniquement de l’action de l’AFT.
 
 | N° | Mesures | 2008 | 2008 | cible 2009 | cible 2010 | Commentaires | Référent | Référent |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -972,7 +957,7 @@ L’AFT est dépendante pour la bonne exécution de ses opérations des diligenc
 #### INDICATEUR 8.1 : Qualité du système de contrôle (occurrence des incidents ou infractions)
 
 <!-- tableau id=p047-t664 pages=47 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1001,10 +986,8 @@ L’AFT est dépendante pour la bonne exécution de ses opérations des diligenc
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p049-t221 pages=49 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1076,7 +1059,7 @@ janv.-01 sept.-01 mai-02 janv.-03 sept.-03 mai-04 janv.-05 sept.-05 mai-06 janv.
 Prévisions du « Consensus Forecast »
 
 <!-- tableau id=p050-t445 pages=50 -->
-5 des économistes et anticipations de marché
+- **Titre** : 5 des économistes et anticipations de marché
 
 |  | Fin 2005 Fin 2006 Fin 2007 Fin 2008 | Fin 20096 sept. 20107 juin 20118 juin 20128 |
 | --- | --- | --- |
@@ -1087,7 +1070,7 @@ Prévisions du « Consensus Forecast »
 Les variations de taux du marché influencent le taux moyen de la dette négociable. Le tableau ci-dessous précise, à titre indicatif, le coût de la dette à moyen et long terme émise année après année. Ce taux est calculé en établissant la moyenne, pondérée par les encours, des taux actuariels de tous les titres de dette émis une année donnée9.
 
 <!-- tableau id=p050-t556 pages=50 -->
-Taux moyen à l’émission des titres de dette à moyen et long terme
+- **Titre** : Taux moyen à l’émission des titres de dette à moyen et long terme
 
 | 1999 | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | fin sept. 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1235,10 +1218,8 @@ l’élargissement des écarts des conditions de financement au sein de la zone 
 
 #### 2. INDICATEURS DE CONTEXTE BUDGÉTAIRE
 
-#### 2.1 Évolution du besoin de financement de l’État : tableau de financement prévisionnel pour 2010
-
 <!-- tableau id=p053-t390 pages=53 -->
-2.1 Évolution du besoin de financement de l’État : tableau de financement prévisionnel pour 2010
+- **Titre** : 2.1 Évolution du besoin de financement de l’État : tableau de financement prévisionnel pour 2010
 
 | En Md€ | 2008 LFI | 2008 Exécuté | 2009 LFI | 2009 LFR (20/4/2009) | 2009 Révisé (30/9/2009) | 2010 PLF |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1282,7 +1263,7 @@ Le tableau ci-dessous détaille l’impact sur le besoin de financement pour 201
 #### 2.3 Évolution de l’encours de la dette et structure de la dette de l’État
 
 <!-- tableau id=p054-t444 pages=54 -->
-L’encours de la dette négociable de l’État devrait évoluer de la façon suivante :
+- **Titre** : L’encours de la dette négociable de l’État devrait évoluer de la façon suivante :
 
 | En Md€ | Fin 2006 | Fin 2007 | Fin 2008 | Au 31/8/2009 | Fin 2009 (estimation) | Fin 2010 (projection) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1327,7 +1308,7 @@ Md€
 La référence au pacte européen de stabilité et de croissance (PSC) implique d’ajouter à la dette de l’État celles des organismes divers d’administration centrale, des administrations de sécurité sociale et des collectivités locales. La dette brute consolidée des administrations publiques françaises s’établit à 1 314,1 milliards d’euros fin 2008, l’État en supportant 79 %, les organismes divers d’administration centrale 7 %, les administrations de sécurité sociale 3 % et les administrations publiques locales 11 %. Le ratio dette publique/PIB défini par le PSC atteint 67,4 % fin 2008, soit une augmentation de 3,6 points de PIB par rapport à l’année précédente. Le ratio de dette publique de la France demeure inférieur à celui de la zone euro prise dans son ensemble à la fin 2008 (plus précisément, il est inférieur aux ratios de dette de l’Italie, de la Grèce et de la Belgique).
 
 <!-- tableau id=p055-t280 pages=55 -->
-Dette publique en % du PIB
+- **Titre** : Dette publique en % du PIB
 
 |  | 2004 | 2005 | 2006 | 2007 | 2008 |
 | --- | --- | --- | --- | --- | --- |
@@ -1395,7 +1376,7 @@ L’action n°03 « Trésorerie de l’État », retrace la charge nette liée �
 | Solde budgétaire des opérations de gestion active de la dette (swaps de taux d’intérêt) * | -479 | -519 | -273 | -156 | -50 | -280 |
 | Total charge de la dette nette | 38 402 | 38 423 | 39 277 | 44 308 | 42 929 | 42 200 |
 
-* un nombre négatif signifie un gain pour l’État.
+- **Note** : * un nombre négatif signifie un gain pour l’État.
 <!-- /tableau -->
 
 Les chiffres retracés ci-dessus représentent la charge budgétaire de la dette de l’État et de la trésorerie en 2010. Ils sont établis en comptabilité de caisse et intègrent les effets à la fois de l’évolution prévisible des taux, des paiements d’intérêts sur la dette ancienne et des intérêts liés à la nouvelle dette émise en 2010 (cf. tableau de financement 2010 présenté plus haut). Les recettes en atténuation de charges de la dette correspondent pour leur plus grande part aux produits des placements de trésorerie réalisés par l’Agence France Trésor, aux recettes de coupons courus qui résultent de la technique de l’assimilation appliquée par l’État pour le placement des obligations et bons du Trésor. Le résultat budgétaire des swaps de taux d’intérêt est imputé sur la section 2 du compte de commerce.
@@ -1437,16 +1418,14 @@ Les chiffres retracés ci-dessus représentent la charge budgétaire de la dette
 | Dette financière non négociable | // | 3 | 3 |
 | ENSEMBLE | -3 899 | 46 099 | 42 200 |
 
-* Dépenses – recettes (valeur négative si recettes > dépenses)
+- **Note** : * Dépenses – recettes (valeur négative si recettes > dépenses)
 <!-- /tableau -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 Charge de la dette et trésorerie de l’État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p058-t173 pages=58 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -1462,7 +1441,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 0 |
 | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 0 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 <!-- /tableau -->
 
 <!-- p. 59 -->
@@ -1522,10 +1501,8 @@ MISSION GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES Trésorerie de
 
 #### ÉCONOMIQUE ET FINANCIÈRE
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p059-t611 pages=59 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -1621,10 +1598,8 @@ Assurance crédit : En 2008, la montée des risques a été à l’origine d’u
 <!-- p. 66 -->
 <!-- entete-page: 66 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 PROJET ANNUEL DE PERFORMANCES PLF 2010 -->
 
-#### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p066-t150 pages=66 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -1645,10 +1620,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p067-t254 pages=67 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
@@ -1666,10 +1639,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | Total |  | 247 800 000 |  |
 <!-- /tableau -->
 
-#### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p067-t529 pages=67 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
@@ -1692,10 +1663,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p068-t255 pages=68 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- |
@@ -1713,10 +1682,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | Total |  | 278 800 000 |  |
 <!-- /tableau -->
 
-#### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p068-t530 pages=68 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- |
@@ -1737,10 +1704,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- p. 69 -->
 <!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 69 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p069-t237 pages=69 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -1754,10 +1719,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p070-t236 pages=70 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1931,7 +1894,7 @@ Pour concourir à une gestion équilibrée à moyen terme du risque pris par l�
 #### INDICATEUR 1.1 : Indice moyen pondéré du portefeuille des risques de l’assurance-crédit (risque pays)
 
 <!-- tableau id=p079-t465 pages=79 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1953,7 +1916,7 @@ L’indicateur « nombre d’entreprises bénéficiant d’une garantie de chang
 #### INDICATEUR 2.1 : Position nette réévaluée (valeur du portefeuille risque/couverture au 31/12 de l’année)
 
 <!-- tableau id=p080-t220 pages=80 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1967,7 +1930,7 @@ La position nette réévaluée correspond à la valeur de marché du portefeuill
 #### INDICATEUR 2.2 : Nombre d’entreprises ayant bénéficié d’une garantie de change, dont nombre de PME
 
 <!-- tableau id=p080-t379 pages=80 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1987,7 +1950,7 @@ L’assurance-prospection donne lieu à l’ouverture annuelle de crédits éval
 #### INDICATEUR 3.1 : Effet de levier de l’assurance-prospection
 
 <!-- tableau id=p081-t148 pages=81 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2001,7 +1964,7 @@ Précisions méthodologiques
 #### INDICATEUR 3.2 : Taux de retour en fin de période de garantie
 
 <!-- tableau id=p081-t311 pages=81 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2017,10 +1980,8 @@ Rapport entre la somme des chiffres d’affaires déclarés au cours de la péri
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p082-t221 pages=82 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2047,10 +2008,8 @@ En application de l’article 10 de la loi organique, le programme supporte les 
 <!-- p. 83 -->
 <!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 83 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p083-t173 pages=83 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -2066,7 +2025,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 0 |
 | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 0 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 <!-- /tableau -->
 
 <!-- p. 84 -->
@@ -2074,10 +2033,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Agriculture et environnement
-
 <!-- tableau id=p084-t207 pages=84 -->
-ACTION n° 01 : Agriculture et environnement
+- **Titre** : ACTION n° 01 : Agriculture et environnement
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2087,10 +2044,8 @@ ACTION n° 01 : Agriculture et environnement
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p084-t343 pages=84 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2108,10 +2063,8 @@ La dotation de cette action correspond aux appels en garantie au titre de la pro
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p084-t703 pages=84 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2122,7 +2075,7 @@ DÉPENSES D’INTERVENTION
 <!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 85 -->
 
 <!-- tableau id=p085-t143 pages=85 -->
-Les dépenses de cette action se décomposent comme suit :
+- **Titre** : Les dépenses de cette action se décomposent comme suit :
 
 | Dispositif | Dotation 2010 (AE = CP) |
 | --- | --- |
@@ -2139,10 +2092,8 @@ Les dépenses de cette action se décomposent comme suit :
 <!-- p. 86 -->
 <!-- entete-page: 86 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
-#### ACTION n° 03 : Financement des entreprises et industrie
-
 <!-- tableau id=p086-t147 pages=86 -->
-ACTION n° 03 : Financement des entreprises et industrie
+- **Titre** : ACTION n° 03 : Financement des entreprises et industrie
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2152,10 +2103,8 @@ ACTION n° 03 : Financement des entreprises et industrie
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p086-t286 pages=86 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2163,7 +2112,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p086-t366 pages=86 -->
-Les dépenses de cette action se répartissent comme suit :
+- **Titre** : Les dépenses de cette action se répartissent comme suit :
 
 | Dispositif | Dotation 2010 (AE = CP) |
 | --- | --- |
@@ -2183,10 +2132,8 @@ Les dépenses de cette action se répartissent comme suit :
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p086-t691 pages=86 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2197,7 +2144,7 @@ DÉPENSES D’INTERVENTION
 <!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 114 Appels en garantie de l’État (crédits évaluatifs) 87 -->
 
 <!-- tableau id=p087-t143 pages=87 -->
-Les crédits inscrits sur cette action pour 2010 se répartissent comme suit :
+- **Titre** : Les crédits inscrits sur cette action pour 2010 se répartissent comme suit :
 
 | Dispositif | Dotation 2010 (AE = CP) |
 | --- | --- |
@@ -2219,10 +2166,8 @@ Ils devraient couvrir les appels émis au titre des procédures de garantie à l
 <!-- p. 88 -->
 <!-- entete-page: 88 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
-#### ACTION n° 05 : Autres garanties
-
 <!-- tableau id=p088-t151 pages=88 -->
-ACTION n° 05 : Autres garanties
+- **Titre** : ACTION n° 05 : Autres garanties
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2232,10 +2177,8 @@ ACTION n° 05 : Autres garanties
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p088-t286 pages=88 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2243,7 +2186,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p088-t376 pages=88 -->
-Les crédits inscrits sur cette action pour 2010 se répartissent comme suit :
+- **Titre** : Les crédits inscrits sur cette action pour 2010 se répartissent comme suit :
 
 | Dispositif | Dotation 2010 (AE = CP) |
 | --- | --- |
@@ -2329,10 +2272,8 @@ Autres garanties
 <!-- p. 90 -->
 <!-- entete-page: 90 Appels en garantie de l’État (crédits évaluatifs) Programme n° 114 ANALYSE DES COÛTS PLF 2010 -->
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p090-t171 pages=90 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -2425,10 +2366,8 @@ tel est l’objectif visé par la fiscalité de l’assurance-vie destinée à e
 <!-- p. 95 -->
 <!-- entete-page: PLF 2010 PROJET ANNUEL DE PERFORMANCES Programme n° 145 Épargne 95 -->
 
-#### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p095-t150 pages=95 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -2450,10 +2389,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p096-t254 pages=96 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -2462,10 +2399,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | Total |  | 2 450 000 | 1 251 950 000 | 1 254 400 000 |  |
 <!-- /tableau -->
 
-#### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p096-t392 pages=96 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -2479,10 +2414,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p097-t255 pages=97 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -2491,10 +2424,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | Total |  | 2 800 000 | 1 159 700 000 | 1 162 500 000 |  |
 <!-- /tableau -->
 
-#### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p097-t393 pages=97 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2009 | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -2506,10 +2437,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- p. 98 -->
 <!-- entete-page: 98 Épargne Programme n° 145 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2010 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p098-t237 pages=98 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -2529,10 +2458,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Les chiffrages présentés pour 2010 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2010. L'impact des dispositions fiscales de ce dernier sur les recettes 2010 est, pour sa part, présenté dans les tomes I et II de l'annexe « Évaluation des Voies et Moyens ».
 
-#### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT (29)
-
-<!-- tableau id=p099-t342 pages=99-102 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (29)
+<!-- tableau id=p099-t342 pages=99-102 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (29)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -2700,10 +2628,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (29)
 <!-- p. 103 -->
 <!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 145 Épargne 103 -->
 
-#### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT (1)
-
-<!-- tableau id=p103-t137 pages=103 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
+<!-- tableau id=p103-t137 pages=103 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | + | Chiffrage › pour 2008 | Chiffrage › pour 2009 | Chiffrage › pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -2719,10 +2646,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p104-t236 pages=104 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2770,7 +2695,7 @@ Le programme comprend deux actions :
 #### Données relatives à l’épargne des ménages
 
 <!-- tableau id=p106-t149 pages=106 -->
-Encours des produits d'épargne réglementée à fin décembre 2008
+- **Titre** : Encours des produits d'épargne réglementée à fin décembre 2008
 
 | (Unités : M€) | Encours | dont Intérêts capitalisés |
 | --- | --- | --- |
@@ -2790,7 +2715,7 @@ Intérêts accumulés dans l'année sur CEL et PEL confondus, primes d’État P
 Sources : Direction Générale du Trésor et de la Politique Économique – Banque de France – Caisse des Dépôts et Consignations.
 
 <!-- tableau id=p106-t363 pages=106 -->
-Diffusion des produits d'épargne longue des ménages
+- **Titre** : Diffusion des produits d'épargne longue des ménages
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2821,7 +2746,7 @@ Précisions méthodologiques : Pour les sous-indicateurs 1 à 3, il s'agit pour 
 <!-- entete-page: PLF 2010 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 145 Épargne 107 -->
 
 <!-- tableau id=p107-t131 pages=107 -->
-Évolution de la répartition de l'épargne des ménages
+- **Titre** : Évolution de la répartition de l'épargne des ménages
 
 | Liquidités › Épargne contractuelle › Obligations › Actions et participations | Unité › Md € (%) | 2006 Réalisation › 738 (23,7) › 246 (7,9) › 40 (1,3) › 697 (22,3) | 2007 Réalisation › 794,5 (25) › 230,8 (7,5) › 41,4 (1,3) › 626,6 (19,7) | 2008 Réalisation › 873 (28,3) › 206 (6,7) › 39 (1,3) › 496 (16,1) |
 | --- | --- | --- | --- | --- |
@@ -2905,7 +2830,7 @@ Sources des données : les données sont issues du rapport annuel de la Caisse d
 #### INDICATEUR 1.2 : Marge moyenne des établissements de crédit sur les prêts sur fonds d’épargne
 
 <!-- tableau id=p111-t338 pages=111 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2920,7 +2845,7 @@ Sources des données : la source des données est constituée par les résultats
 #### INDICATEUR 1.3 : Taux de transformation des dépôts d’épargne-logement en prêts
 
 <!-- tableau id=p111-t602 pages=111 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2947,7 +2872,7 @@ Le programme recense tous les produits d’épargne réglementée dont la collec
 #### INDICATEUR 2.1 : Résultat net des fonds d’épargne
 
 <!-- tableau id=p112-t650 pages=112 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2968,7 +2893,7 @@ L’objectif visé par la fiscalité de l’assurance-vie est historiquement de 
 #### INDICATEUR 3.1 : Ratio de l’encours des contrats d’assurance-vie rapporté à l’encours total des placements financiers des ménages
 
 <!-- tableau id=p113-t327 pages=113 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2982,7 +2907,7 @@ Sources des données : Les statistiques sont fournies par la Banque de France. L
 #### INDICATEUR 3.2 : Rapport des placements finançant les entreprises sur le total des placements des compagnies d’assurance dans le cadre des contrats d’assurance-vie gérés.
 
 <!-- tableau id=p113-t500 pages=113 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2007 Réalisation | 2008 Réalisation | 2009 Prévision PAP 2009 | 2009 Prévision actualisée | 2010 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2998,10 +2923,8 @@ Sources des données : Les statistiques sont extraites  du rapport de la Fédér
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p114-t221 pages=114 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3013,10 +2936,8 @@ Sources des données : Les statistiques sont extraites  du rapport de la Fédér
 <!-- p. 115 -->
 <!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 115 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p115-t173 pages=115 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -3032,7 +2953,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 0 |
 | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 0 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les dépenses liées à la mise en œuvre du programme Épargne sont annuelles. Les crédits sont donc programmés en AE = CP. Elles sont réalisées de la manière suivante : S'agissant de l'action n°1, chaque mois, le Crédit Foncier de France (CFF), chargé pour le compte de l'État de la liquidation des primes d’épargne Logement, adresse à la Direction Générale du Trésor et de la Politique Économique sa prévision de dépense pour le mois suivant. Cette prévision est ajustée de l'excédent (ou du déficit) "Provision versée par l'État – Dépense effective du CFF" du mois précédent et des intérêts éventuels. Après vérification, l'État verse en fin de mois au CFF une avance pour le paiement des primes du mois suivant, correspondant au montant prévu et ajusté.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les dépenses liées à la mise en œuvre du programme Épargne sont annuelles. Les crédits sont donc programmés en AE = CP. Elles sont réalisées de la manière suivante : S'agissant de l'action n°1, chaque mois, le Crédit Foncier de France (CFF), chargé pour le compte de l'État de la liquidation des primes d’épargne Logement, adresse à la Direction Générale du Trésor et de la Politique Économique sa prévision de dépense pour le mois suivant. Cette prévision est ajustée de l'excédent (ou du déficit) "Provision versée par l'État – Dépense effective du CFF" du mois précédent et des intérêts éventuels. Après vérification, l'État verse en fin de mois au CFF une avance pour le paiement des primes du mois suivant, correspondant au montant prévu et ajusté.
 <!-- /tableau -->
 
 <!-- p. 116 -->
@@ -3045,10 +2966,8 @@ S'agissant de l'action n°2, les dépenses sont réalisées en compensation exac
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Épargne logement
-
 <!-- tableau id=p117-t207 pages=117 -->
-ACTION n° 01 : Épargne logement
+- **Titre** : ACTION n° 01 : Épargne logement
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3058,10 +2977,8 @@ ACTION n° 01 : Épargne logement
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p117-t343 pages=117 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3078,10 +2995,8 @@ L’article 11 de la convention du 17 décembre 1992 entre l’État et le Créd
 | 330 484,02 | 284 577,39 | 353 792,43 | 576 243,37 | 641 346,19 | 625 991 | 710 497 | 1 000 000 | 750 000 |
 <!-- /tableau -->
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p117-t687 pages=117 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3101,10 +3016,8 @@ Ainsi, la dépense budgétaire est déclenchée par :
 
 - l’utilisation, par les détenteurs d’un CEL, de leurs droits à prêt lors de la souscription d’un prêt. Elle n’est donc pas directement maîtrisable car elle dépend des droits à prêts et des intérêts acquis pendant la phase d’épargne dans les conditions définies à l’ouverture du plan ou du compte, et de la décision de l’épargnant, qui peut être influencée par de nombreux facteurs (évolution du marché immobilier, arbitrage avec d’autres produits d’épargne…).
 
-#### TRANSFERTS AUX MÉNAGES
-
 <!-- tableau id=p118-t275 pages=118 -->
-TRANSFERTS AUX MÉNAGES
+- **Titre** : TRANSFERTS AUX MÉNAGES
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3136,10 +3049,8 @@ Elle livre les résultats suivants : PEL :
 
 -nombre de primes susceptibles d’être payées : 1 378 449 environ - prime moyenne versée : 870 € - dépense budgétaire associée : 1 199 250 000 € CEL : dépense budgétaire retenue : 50 000 000 € Frais de gestion : dépense budgétaire retenue : 750 000 € Le montant total inscrit pour cette action est ainsi égal à 1 250 000 000 €
 
-#### ACTION n° 02 : Instruments de financement du logement
-
 <!-- tableau id=p119-t598 pages=119 -->
-ACTION n° 02 : Instruments de financement du logement
+- **Titre** : ACTION n° 02 : Instruments de financement du logement
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3149,10 +3060,8 @@ ACTION n° 02 : Instruments de financement du logement
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p119-t737 pages=119 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3178,10 +3087,8 @@ Une part de la dépense connaît depuis quelques années une forte baisse, liée
 
 Le crédit foncier de France paie les primes et subventions pour l'amélioration de l'habitat rural sur une avance prévisionnelle de 5,8 M€ octroyée par l'État en 2004. En raison de la faiblesse des dépenses, une partie de cette avance (2,35 M€) a été reversée par le CFF en juin 2007. Au 1er août 2007, le solde résiduel de l’avance s’élevait à environ 29 000 € abondé, depuis, des remboursements de primes dus par les emprunteurs n’ayant pas respecté les conditions d’octroi de ladite prime. Ainsi, au 31 juillet 2009, le solde du compte « prime à l’habitat rural » du CFF s’élève à 61 259 €. Le CFF ne facture donc à l’État que les frais de gestion qu’il supporte pour cette activité, soit une dépense de 4 153 € en 2008. La prévision de dépense se situe à 5 000 € pour les exercices 2009 et 2010.
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p120-t562 pages=120 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3195,10 +3102,8 @@ Prêts spéciaux du crédit foncier de France (à savoir bonifications d’inté
 <!-- p. 121 -->
 <!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 121 -->
 
-#### Synthèse des prévisions pour l’ensemble de l’action 02 en 2010
-
 <!-- tableau id=p121-t147 pages=121 -->
-Synthèse des prévisions pour l’ensemble de l’action 02 en 2010
+- **Titre** : Synthèse des prévisions pour l’ensemble de l’action 02 en 2010
 
 | Dispositif | Dépense 2010 |
 | --- | --- |
@@ -3261,10 +3166,8 @@ Instruments de financement du logement
 
 #### ÉCONOMIQUE ET FINANCIÈRE
 
-#### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p122-t617 pages=122 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
@@ -3352,10 +3255,8 @@ La participation de l’Etat aux majorations légales de rentes viagères est n�
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-#### 2010 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p127-t254 pages=127 -->
-2010 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2010 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
@@ -3363,10 +3264,8 @@ La participation de l’Etat aux majorations légales de rentes viagères est n�
 | Total |  | 205 500 000 |  |
 <!-- /tableau -->
 
-#### 2010 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p127-t380 pages=127 -->
-2010 / CRÉDITS DE PAIEMENT
+- **Titre** : 2010 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
@@ -3379,10 +3278,8 @@ La participation de l’Etat aux majorations légales de rentes viagères est n�
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-#### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p128-t255 pages=128 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- |
@@ -3390,10 +3287,8 @@ La participation de l’Etat aux majorations légales de rentes viagères est n�
 | Total |  | 216 300 000 |  |
 <!-- /tableau -->
 
-#### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p128-t380 pages=128 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions FDC et ADP 2009 |
 | --- | --- | --- | --- |
@@ -3404,10 +3299,8 @@ La participation de l’Etat aux majorations légales de rentes viagères est n�
 <!-- p. 129 -->
 <!-- entete-page: PLF 2010 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 168 Majoration de rentes 129 -->
 
-#### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p129-t237 pages=129 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Demandées pour 2010 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Demandés pour 2010 |
 | --- | --- | --- | --- | --- |
@@ -3422,10 +3315,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-#### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p130-t236 pages=130 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3460,10 +3351,8 @@ L’État rembourse chaque année une partie des majorations légales de rentes 
 
 ## JUSTIFICATION AU PREMIER EURO
 
-#### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p133-t221 pages=133 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3474,10 +3363,8 @@ L’État rembourse chaque année une partie des majorations légales de rentes 
 <!-- p. 134 -->
 <!-- entete-page: 134 Majoration de rentes Programme n° 168 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
-#### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p134-t173 pages=134 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -3493,7 +3380,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2012 sur engagements non couverts au 31/12/2010 | (10) | 0 |
 | Estimation du montant maximal de CP nécessaires après 2012 pour couvrir les engagements non couverts au 31/12/2010** | (11) = (8) - (9) - (10) | 0 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2010 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2009. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 <!-- /tableau -->
 
 <!-- p. 135 -->
@@ -3501,10 +3388,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 #### JUSTIFICATION PAR ACTION
 
-#### ACTION n° 01 : Participation de l’État aux majorations de rentes viagères
-
 <!-- tableau id=p135-t207 pages=135 -->
-ACTION n° 01 : Participation de l’État aux majorations de rentes viagères
+- **Titre** : ACTION n° 01 : Participation de l’État aux majorations de rentes viagères
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3514,10 +3399,8 @@ ACTION n° 01 : Participation de l’État aux majorations de rentes viagères
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-#### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p135-t346 pages=135 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |

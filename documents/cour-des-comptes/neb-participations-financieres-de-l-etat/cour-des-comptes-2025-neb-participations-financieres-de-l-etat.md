@@ -226,10 +226,8 @@ Source : données APE. Solde au 31 décembre pour chaque année
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-###### Tableau n° 1 : évolution du solde comptable en 2025 (Md€)
-
 <!-- tableau id=p014-t134 pages=14 -->
-Tableau n° 1 : évolution du solde comptable en 2025 (Md€)
+- **Titre** : Tableau n° 1 : évolution du solde comptable en 2025 (Md€)
 
 |  | Exécution (Md€) |
 | --- | --- |
@@ -238,9 +236,9 @@ Tableau n° 1 : évolution du solde comptable en 2025 (Md€)
 | Solde budgétaire | - 2,22 |
 | Solde comptable d'entrée | 2,91 |
 | Solde comptable de sortie | 0,69 |
-<!-- /tableau -->
 
-Source : données APE
+- **Source** : données APE
+<!-- /tableau -->
 
 <!-- p. 15 -->
 
@@ -350,9 +348,9 @@ Prévision Exécution Opérations relevant du périmètre de l'APE Budget géné
 | Sous total - Hors budget général | 185,5 | 312 |
 | Total hors périmètre APE | 1 936 | 1 135 |
 | TOTAL Recettes CAS PFE | 4 416 | 1 178 |
-<!-- /tableau -->
 
-Source : programme annuel de performance pour 2024 (colonne « prévision »), APE (colonne « exécution »)
+- **Source** : programme annuel de performance pour 2024 (colonne « prévision »), APE (colonne « exécution »)
+<!-- /tableau -->
 
 ### II - Une amorce de normalisation et une baisse des prévisions de recettes en raison de la suppression du programme 369
 
@@ -564,10 +562,8 @@ L’absence de versement en provenance du programme 367 n’a pas réduit pour a
 
 En effet, après une augmentation à huit programmes en 2024, le nombre de programmes budgétaires alimentant le CAS a retrouvé son niveau de 2023 pour atteindre six programmes en 2025. Pour les opérations d’abondement de fonds et de dotations en capital transitant par le CAS PFE mais ne rentrant pas dans le périmètre de l’APE, les recettes proviennent majoritairement des programmes budgétaires sectoriels concernés, précisés dans le tableau ci-dessous.
 
-###### Tableau n° 3 : programmes abondant le CAS PFE en 2025
-
 <!-- tableau id=p024-t601 pages=24 -->
-Tableau n° 3 : programmes abondant le CAS PFE en 2025
+- **Titre** : Tableau n° 3 : programmes abondant le CAS PFE en 2025
 
 | N° programme | Intitulé programme | Destination dans le CAS |
 | --- | --- | --- |
@@ -589,9 +585,9 @@ UN FINANCEMENT DU CAS TOUJOURS DÉPENDANT DU BUDGET GÉNÉRAL
 |  |  | Abondement PIA 3 Action Fonds national post-maturation - Frontier venture |
 | › P. 423 | Accélération de la modernisation des entreprises | Abondement PIA3 Action Grand défis volet Global Tech |
 | ›› P. 424 | Financement des investissements stratégiques | Abondement Plan France 2030 - Action Grands Défis - Volet French Tech Souveraineté Abondement PIA 4 et Plan France 2030 Action Accélération de la croissance (fonds propres) - Volet Société de projets industriels 2 |
-<!-- /tableau -->
 
-Source : APE
+- **Source** : APE
+<!-- /tableau -->
 
 La multiplicité des versements du budget général, liée à la nature du CAS, unique véhicule de réalisation des opérations patrimoniales de l’État, constitue un facteur de complexité et d’illisibilité en gestion. S’il y a parfois concomitance entre l’exécution sur le programme du budget général et sur le CAS, dans d’autres cas des versements du budget général demeurent dans le solde comptable, alors même que l’engagement de la dépense est quasi-certain (dans le cas par exemple d’un conventionnement de l’État avec le gestionnaire d’un fonds, notamment Bpifrance16). L’APE, unique responsable de programme, estime toutefois distinguer au sein du solde les sommes libres d’emploi ou non (cf infra).
 
@@ -678,10 +674,8 @@ Source : Agence des participations de l’État, traitement Cour des comptes
 
 Au 31 décembre 2025, le solde du compte s’établit à 692,98 M€, en recul de 2,22 Md€ sur l’année, soit une diminution de 76 % (contre une diminution de 1,47 Md€ sur l’année 2024, représentant déjà une baisse de 34 % du solde). Néanmoins, comme l’APE le souligne dans sa réponse aux observations provisoires, seule une partie des ressources du solde sont libres d’emplois, car il est également destiné à financer des dépenses déjà fléchées, au titre, notamment des opérations covid (cf. infra).
 
-###### Tableau n° 4 : Répartition du solde comptable au 31/12/2025 (M€)
-
 <!-- tableau id=p028-t489 pages=28 -->
-Tableau n° 4 :  Répartition du solde comptable au 31/12/2025 (M€)
+- **Titre** : Tableau n° 4 :  Répartition du solde comptable au 31/12/2025 (M€)
 
 | Montant | Montant |
 | --- | --- |
@@ -689,9 +683,9 @@ Tableau n° 4 :  Répartition du solde comptable au 31/12/2025 (M€)
 | covid | 142,68 |
 | Désendettement | 18,38 |
 | Fonds Quartier 2030 | 5,31 |
-<!-- /tableau -->
 
-Source : APE
+- **Source** : APE
+<!-- /tableau -->
 
 <!-- p. 29 -->
 
@@ -775,10 +769,8 @@ Les dépenses exécutées en 2025 sont inférieures aux prévisions initiales po
 
 (300 M€), celles destinées à financer les actions de France 2030 ont été plus faibles que prévues, en raison de la non-exécution de trois actions. Au total, seules 35 % des dépenses prévues pour le PIA 4 et France 2030 ont été exécutées. Pour l’action « Accélération de la croissance" - volet « French Tech Souveraineté », le CAS a versé 100 % des montants prévus à Bpifrance, ce qui toutefois ne signifie pas que cette dernière les a déjà reversés à tous les bénéficiaires finaux.
 
-###### Tableau n° 5 : prévision et exécution des fonds relevant des PIA et France 2030 (en M€)
-
 <!-- tableau id=p032-t228 pages=32 -->
-Tableau n° 5 : prévision et exécution des fonds relevant des PIA et France 2030 (en M€)
+- **Titre** : Tableau n° 5 : prévision et exécution des fonds relevant des PIA et France 2030 (en M€)
 
 | Opérateur | Action | Prévision LFI en Md€ | Exécution en Md€ | Consommation des crédits en % (*) |
 | --- | --- | --- | --- | --- |
@@ -794,9 +786,9 @@ Tableau n° 5 : prévision et exécution des fonds relevant des PIA et France 20
 | › CDC | PIA 3 Action « Démonstrateurs et territoires d'innovation de grande ambition » volet « Territoires d'innovation de grande ambition » | 0,05 | 0,04 | 80 % |
 |  | Sous-total PIA 3 | 0,30 | 0,29 | 96,6 % |
 |  | Total PIA 4 et France 2030 + PIA 3 | 1,30 | 0,64 | 49 % |
-<!-- /tableau -->
 
-Source : SGPI et APE, retraitement Cour des comptes. (*) Une exécution de 100 % de l’action ne signifie pas que les fonds sont arrivés aux bénéficiaires finaux (porteurs de projets), mais correspond à leur versement aux opérateurs chargés de France 2030.
+- **Source** : SGPI et APE, retraitement Cour des comptes. (*) Une exécution de 100 % de l’action ne signifie pas que les fonds sont arrivés aux bénéficiaires finaux (porteurs de projets), mais correspond à leur versement aux opérateurs chargés de France 2030.
+<!-- /tableau -->
 
 <!-- p. 33 -->
 
@@ -812,19 +804,17 @@ En dehors du soutien au PIA 3 et France 2030, le CAS finance également des fond
 
 - le Fonds Definvest, créé en 2017, pour lequel l’intégralité de la première souscription, pour un montant global de 50,00 M€ (10,00 M€ par an jusqu’en 2022), avait déjà été libérée. Une nouvelle souscription à hauteur de 50,00 M€, décidée en 2022, a donné lieu à un premier appel de fonds en 2023 puis en 2024 et un troisième en 2025 tous à hauteur de 10,00 M€.
 
-###### Tableau n° 6 : prévision et exécution des fonds sectoriels du CAS PFE en 2025 (en M€)
-
 <!-- tableau id=p033-t403 pages=33 -->
-Tableau n° 6 :  prévision et exécution des fonds sectoriels du CAS PFE en 2025 (en M€)
+- **Titre** : Tableau n° 6 :  prévision et exécution des fonds sectoriels du CAS PFE en 2025 (en M€)
 
 |  | Programme budgétaire de financement | LFI pour 2025 | Exécution 2025 | Écart |
 | --- | --- | --- | --- | --- |
 | Fonds innovation défense | 144 | 20,00 | 0 | - 20,00 |
 | Definvest | 144 | 10,00 | 10,00 | 0 |
 | Total | - | 30,00 | 10,00 | - 20,00 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après l’APE
+- **Source** : Cour des comptes, d’après l’APE
+<!-- /tableau -->
 
 Par ailleurs, contrairement aux prévisions, le CAS n’a pas financé en 2025, à partir de reliquats du programme 358 - Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire, les fonds sectoriels mis en place en 2020 et en 2021 pour accompagner la sortie de crise des filières industrielles de l’automobile et de l’aéronautique et leur restructuration, ainsi que la relance de la filière nucléaire, en intervenant au capital des PME et ETI sous-traitantes. La LFI pour 2025 ne prévoyait pas de financement des prises de participation de l’État au Fonds Ace Aéro Partenaires ou au Fonds France Nucléaire, qui commencent à produire des recettes (cf. supra). En revanche, si la LFI pour 2025 prévoyait une dépense de 18,00 M€ pour le Fonds Avenir Automobile 2 (FAA2), aucune dépense n’a finalement été exécutée. Ces sous-exécutions persistantes nuisent à la lisibilité du fonctionnement du CAS, qui continue à porter des dépenses liées à des engagements souscrits au titre de la crise sanitaire.
 
@@ -833,10 +823,8 @@ Par ailleurs, contrairement aux prévisions, le CAS n’a pas financé en 2025, 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-###### Tableau n° 7 : financement par le solde du CAS PFE des fonds du programme 358 (en M€)
-
 <!-- tableau id=p034-t147 pages=34 -->
-Tableau n° 7 :  financement par le solde du CAS PFE des fonds du programme 358 (en M€)
+- **Titre** : Tableau n° 7 :  financement par le solde du CAS PFE des fonds du programme 358 (en M€)
 
 | Financements par le programme 358 | Prévision LFI pour 2025 | Exécution 2025 |
 | --- | --- | --- |
@@ -844,9 +832,9 @@ Tableau n° 7 :  financement par le solde du CAS PFE des fonds du programme 358 
 | Fonds Ace Aéro Partenaires (Tikehau Ace Capital) | 0 | 0 |
 | Fonds Avenir Automobile n°2 (FAA 2) | 18,00 | 0 |
 | Total | 18,00 | 0 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après l’APE et le programme annuel de performance du programme 731
+- **Source** : Cour des comptes d’après l’APE et le programme annuel de performance du programme 731
+<!-- /tableau -->
 
 Le CAS PFE a en outre financé le Fonds de soutien aux industries agro-alimentaires, avec un financement prévu et appelé à hauteur de 40,00 M€. Ce fonds vise à renforcer la compétitivité de la filière et de certaines entreprises (PME-TPE) fragilisées par des difficultés conjoncturelles (crises énergétiques, inflation des matières premières, changement climatique) et structurelles marquées par l’insuffisance d’investissements. Le PAP annexé au PLF pour 2025 prévoyait la possibilité de financer ce fonds par la mobilisation des reports du programme 367. La dépense a finalement été portée par le solde du CAS, alors même qu’elle ne relève pas du périmètre de l’APE.
 
@@ -885,10 +873,8 @@ Au-delà des difficultés du fonds FFRER, la multiplication des fonds financés 
 
 Unique véhicule financier des opérations patrimoniales, le CAS PFE retrace également des dépenses récurrentes hors périmètre APE concernant l’AFD et les banques multilatérales de développement.
 
-###### Tableau n° 8 : opérations hors APE, hors PIA, fonds divers et désendettement (en M€)
-
 <!-- tableau id=p036-t228 pages=36 -->
-Tableau n° 8 :  opérations hors APE, hors PIA, fonds divers et désendettement (en M€)
+- **Titre** : Tableau n° 8 :  opérations hors APE, hors PIA, fonds divers et désendettement (en M€)
 
 |  | Opérations | Prévision | Exécution |
 | --- | --- | --- | --- |
@@ -902,9 +888,9 @@ Tableau n° 8 :  opérations hors APE, hors PIA, fonds divers et désendettement
 | Banque de développement des États de l'Afrique centrale (BDEAC) | Libération de capital | 0,19 | 0,19 |
 | Opération concernant l’Agence Française de développement (AFD) | Renforcement fonds propres | 145,00 | 145,00 |
 | Total |  | 353,50 | 349,36 |
-<!-- /tableau -->
 
-Source : APE, traitement Cour des comptes
+- **Source** : APE, traitement Cour des comptes
+<!-- /tableau -->
 
 Comme chaque année depuis 202128, le CAS a financé le renforcement en fonds propres de l’Agence française de développement (AFD). Des opérations similaires avaient déjà eu lieu entre 2015 et 2017. Ces dépenses, qui s’élèvent à 145,00 M€ en 2025, visent à répondre au durcissement en juin 2021 du cadre prudentiel européen appliqué à l’AFD29. Les ressources à conditions spéciales (RCS), des prêts aux conditions très préférentielles octroyés par l’État à l’agence, sont désormais exclues des fonds propres pris en compte pour le calcul des ratios de risques.
 
@@ -933,10 +919,8 @@ Les dépenses du CAS au titre du périmètre APE sont en augmentation en 2025 pa
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
-###### Tableau n° 9 : opérations du périmètre APE en 2025(en M€)
-
 <!-- tableau id=p038-t134 pages=38 -->
-Tableau n° 9 : opérations du périmètre APE en 2025(en M€)
+- **Titre** : Tableau n° 9 : opérations du périmètre APE en 2025(en M€)
 
 |  | Opérations | Exécution |
 | --- | --- | --- |
@@ -954,9 +938,9 @@ Tableau n° 9 : opérations du périmètre APE en 2025(en M€)
 | Eutelsat SA | Augmentation de capital (souscription à une action de préférence) | 0,00 |
 | ROXEL | Achat d'une action ordinaire de la SAS ROXEL France | 0,00 |
 | Total du périmètre APE |  | 2 328,26 |
-<!-- /tableau -->
 
-Source : APE, traitement Cour des comptes.
+- **Source** : APE, traitement Cour des comptes.
+<!-- /tableau -->
 
 Cette augmentation des dépenses ne s’est pas accompagnée d’une amélioration de la prévision et de l’information budgétaires. En 2025, comme les années précédentes, les opérations confidentielles représentent la quasi-totalité des sollicitations de dépenses de la part de l’APE. Au sein du projet annuel de performance (PAP) annexé au PLF pour 2025, la justification au premier euro faisait état de 2,52 Md€ d’opérations confidentielles sur les 2,66 Md€ de dépenses envisagées. Sur le seul périmètre de l’APE, ce sont ainsi 94,7 % d’opérations dites confidentielles qui composaient la prévision de dépenses du CAS pour 2025.
 
@@ -968,19 +952,17 @@ DES DÉPENSES AU TITRE DES OPÉRATIONS CONFIDENTIELLES EN FORTE HAUSSE
 
 39
 
-###### Tableau n° 10 : part des opérations confidentielles dans les crédits du CAS PFE mentionnées au PLF (Md€)
-
 <!-- tableau id=p039-t147 pages=39 -->
-Tableau n° 10 :  part des opérations confidentielles dans les crédits du CAS PFE mentionnées au PLF (Md€)
+- **Titre** : Tableau n° 10 :  part des opérations confidentielles dans les crédits du CAS PFE mentionnées au PLF (Md€)
 
 |  | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Prévision d’opérations du champ APE | 0,38 | 1,80 | 8,03 | 1,88 | 2,67 | 3,37 |
 | dont opérations confidentielles | 0,21 | 1,31 | 7,86 | 1,83 | 2,52 | 2,90 |
 | % d’opérations confidentielles | 55,1 % | 73 % | 97,8 % | 97,4 % | 94,7% | 86,3% |
-<!-- /tableau -->
 
-Source : programmes annuels de performance, traitement Cour des comptes
+- **Source** : programmes annuels de performance, traitement Cour des comptes
+<!-- /tableau -->
 
 Il est normal que l’APE ne puisse ni anticiper ni annoncer la totalité des opérations à venir pour une année dès l’automne précédent, dans le PLF. Plusieurs versements sont notamment intervenus en 2025 au titre d’opérations d’augmentation de capital décidées en cours d’année (cf. infra). Néanmoins, les opérations liées à des engagements antérieurs déjà publics pourraient être mieux intégrés à la rédaction du programme annuel de performance.
 
@@ -1267,7 +1249,7 @@ La première option ne nécessite pas, à la différence des trois autres, de mo
 LES POINTS D’ATTENTION POUR L’AVENIR
 
 <!-- tableau id=p051-t069 pages=51 -->
-51
+- **Titre** : 51
 
 |  |
 | --- |
@@ -1309,10 +1291,8 @@ ANNEXES
 
 55
 
-##### Annexe n° 2 : suivi des recommandations formulées par la NEB 2024
-
 <!-- tableau id=p055-t145 pages=55 -->
-Annexe n° 2 :  suivi des recommandations formulées par la NEB 2024
+- **Titre** : Annexe n° 2 :  suivi des recommandations formulées par la NEB 2024
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 202 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |

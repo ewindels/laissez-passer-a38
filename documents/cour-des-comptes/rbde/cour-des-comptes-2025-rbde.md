@@ -207,7 +207,7 @@ SYNTHÈSE
 Tableau n° 1 : solde des administrations publiques
 
 <!-- tableau id=p013-t207 pages=13 -->
-au sens de Maastricht (Md€ et % du PIB)
+- **Titre** : au sens de Maastricht (Md€ et % du PIB)
 
 |  | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- |
@@ -223,9 +223,9 @@ au sens de Maastricht (Md€ et % du PIB)
 | Organismes divers d’administration centrale | 0,0 | 0,0 | - 0,1 |
 | Administrations publiques locales | - 0,4 | - 0,6 | - 0,1 |
 | Administrations de sécurité sociale | 0,4 | 0,0 | - 0,2 |
-<!-- /tableau -->
 
-Source : INSEE, Comptes nationaux des administrations publiques - premiers résultats – année 2025, 27 mars 2026 Note de lecture : solde établi par l’INSEE, en comptabilité nationale, à partir des comptes nationaux, base 2020.
+- **Source** : INSEE, Comptes nationaux des administrations publiques - premiers résultats – année 2025, 27 mars 2026 Note de lecture : solde établi par l’INSEE, en comptabilité nationale, à partir des comptes nationaux, base 2020.
+<!-- /tableau -->
 
 Le solde en comptabilité générale, quant à lui, s’est dégradé en 2025, passant de - 122,4 Md€ en 2024, après retraitement, à - 129,5 Md€, du fait notamment de recettes fiscales considérées comme encore provisoires alors qu’elles sont déjà enregistrées comme telles en comptabilité budgétaire.
 
@@ -426,7 +426,7 @@ LES RÉSULTATS DE L’EXERCICE 2025
 29
 
 <!-- tableau id=p029-t194 pages=29 -->
-Tableau n° 2 : évolution du solde budgétaire de l’État (Md€)
+- **Titre** : Tableau n° 2 : évolution du solde budgétaire de l’État (Md€)
 
 | En Md€ | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -434,9 +434,9 @@ Tableau n° 2 : évolution du solde budgétaire de l’État (Md€)
 | Solde général* | - 92,7 | - 178,1 | - 170,7 | - 151,4 | - 173,0 | - 155,9 | - 124,2 |
 | Écart du solde du budget général par rapport à l’année précédente | Nd | - 75,8 | \+ 1,2 | \+ 13,3 | - 10 | \+ 14,2 | \+ 31,5 |
 | Écart du solde général par rapport à l’année précédente | Nd | - 85,4 | \+ 7,3 | \+ 19,3 | - 21,5 | \+ 17,0 | \+ 31,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de la direction du budget. L’écart est calculé par rapport à l’année N-1. * Le solde général est inscrit dans l’article d’équilibre des lois de finances et correspond à la somme des soldes du budget général, des budgets annexes et des comptes spéciaux.
+- **Source** : Cour des comptes d’après les données de la direction du budget. L’écart est calculé par rapport à l’année N-1. * Le solde général est inscrit dans l’article d’équilibre des lois de finances et correspond à la somme des soldes du budget général, des budgets annexes et des comptes spéciaux.
+<!-- /tableau -->
 
 Ce résultat positif ne repose cependant que très partiellement sur des économies documentées en loi de finances pour 2025, dont le montant estimé ne dépassait pas 4,9 Md€ (cf. infra, tableau n° 6). Ce sont les recettes qui progressent en un an de 29,2 Md€, principalement sous l’effet des recettes fiscales nettes, en hausse de 30,7 Md€, tirées par des hausses d’impôts. Les recettes expliquent ainsi la quasi-totalité de l’amélioration du solde budgétaire en 2025.
 
@@ -450,7 +450,7 @@ Pour autant, les dépenses nettes totales de l’État20 sont restées contenues
 <!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t194 pages=30 -->
-Tableau n° 3 : solde budgétaire de l’État en 2025 (M€)
+- **Titre** : Tableau n° 3 : solde budgétaire de l’État en 2025 (M€)
 
 | En M€ | Exécution 2024 | LFI 2025 | LFG 2025** | Exécution 2025 | Exécution 2025 /LFI 2025 | Exécution 2025 / exécution 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -473,9 +473,9 @@ Tableau n° 3 : solde budgétaire de l’État en 2025 (M€)
 | Solde des comptes d’opérations monétaires | 82 | 96 | 96 | 69 | - 27 | - 13 |
 | Solde des comptes spéciaux (l) | - 2 350 | - 2 781 | - 4 729 | - 2 255 | 526 | 95 |
 | Solde général (j + k + l) | - 155 930 | - 138 996 | - 131 647 | - 124 206 | 14 791 | 31 725 |
-<!-- /tableau -->
 
-Source : direction du budget et système d’information Chorus * Depuis 2023, conformément à l’article 8 de la loi organique du 28 décembre 2021, les recettes fiscales nettes correspondent à la différence entre les recettes fiscales brutes et les remboursements et dégrèvements d’impôts d’État uniquement, les remboursements et dégrèvements d’impôts locaux étant désormais comptabilisés en dépenses ** La colonne LFG correspond à la prévision, inscrite dans la loi de fin de gestion, de la consommation des crédits telle qu’attendue au 31 décembre 2025 par la direction du budget. Elle diffère de celle retenue à l’article d’équilibre de la LFG.
+- **Source** : direction du budget et système d’information Chorus * Depuis 2023, conformément à l’article 8 de la loi organique du 28 décembre 2021, les recettes fiscales nettes correspondent à la différence entre les recettes fiscales brutes et les remboursements et dégrèvements d’impôts d’État uniquement, les remboursements et dégrèvements d’impôts locaux étant désormais comptabilisés en dépenses ** La colonne LFG correspond à la prévision, inscrite dans la loi de fin de gestion, de la consommation des crédits telle qu’attendue au 31 décembre 2025 par la direction du budget. Elle diffère de celle retenue à l’article d’équilibre de la LFG.
+<!-- /tableau -->
 
 <!-- p. 31 -->
 
@@ -495,7 +495,7 @@ Le solde des comptes spéciaux (hors opérations avec le Fonds monétaire intern
 <!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t206 pages=32 -->
-Tableau n° 4 : solde budgétaire détaillé des budgets annexes, comptes d’affectation spéciale et des comptes de concours financiers (M€)
+- **Titre** : Tableau n° 4 : solde budgétaire détaillé des budgets annexes, comptes d’affectation spéciale et des comptes de concours financiers (M€)
 
 |  | Exécution 2024 | LFI 2025 | Exécution 2025 |
 | --- | --- | --- | --- |
@@ -524,9 +524,9 @@ Tableau n° 4 : solde budgétaire détaillé des budgets annexes, comptes d’af
 | Total comptes de commerce | 411 | - 564 | 175 |
 | Total comptes d’opérations monétaires | 82 | 96 | 69 |
 | Total comptes spéciaux hors FMI | - 2 350 | - 2 781 | - 2 255 |
-<!-- /tableau -->
 
-Source : direction du budget et Chorus
+- **Source** : direction du budget et Chorus
+<!-- /tableau -->
 
 <!-- p. 33 -->
 
@@ -550,7 +550,7 @@ En 2025, les recettes fiscales brutes ont augmenté de 26,0 Md€ et les rembour
 Tableau n° 5 : évolution des recettes fiscales de l’État entre 2024
 
 <!-- tableau id=p034-t206 pages=34 -->
-et 2025 (Md€ sauf mention contraire)
+- **Titre** : et 2025 (Md€ sauf mention contraire)
 
 |  | Exécution 2024 | Exécution 2025 | Écart 2025-2024 | Écart 2025-2024 (en %) |
 | --- | --- | --- | --- | --- |
@@ -562,9 +562,9 @@ et 2025 (Md€ sauf mention contraire)
 | Dont impôt sur les sociétés net | 57,4 | 59,9 | \+ 2,5 | \+ 4,3 |
 | Dont fraction d’accise nette sur les produits énergétiques, hors gaz naturels et charbon (ex-TICPE) (part État) | 16,0 | 16,3 | \+0,3 | \+ 1,9 |
 | Dont autres recettes fiscales nettes | 67,5 | 87,2 | \+ 19,6 | \+ 29,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après direction du budget et direction générale du Trésor Note : arrondis à la centaine de millions près. Les sommes des sous-composantes peuvent être légèrement différentes du total en raison des arrondis.
+- **Source** : Cour des comptes, d’après direction du budget et direction générale du Trésor Note : arrondis à la centaine de millions près. Les sommes des sous-composantes peuvent être légèrement différentes du total en raison des arrondis.
+<!-- /tableau -->
 
 Cette forte progression des recettes fiscales nettes (+ 9,4 % par rapport à 2024), près de cinq fois supérieure à celle du PIB en valeur (+ 2,0 %), s’explique en premier lieu par d’importantes mesures de hausses d’impôts (14,4 Md€). Deux d’entre elles concentrent l’essentiel de ce produit : la contribution exceptionnelle sur les grandes entreprises (7,5 Md€) et la fin du bouclier tarifaire (4,6 Md€25).
 
@@ -594,7 +594,7 @@ Les dépenses totales de l’État, nettes des remboursements et dégrèvements 
 <!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t194 pages=36 -->
-Tableau n° 6 : évolution des dépenses de l’État entre 2024 et 2025 (Md€)
+- **Titre** : Tableau n° 6 : évolution des dépenses de l’État entre 2024 et 2025 (Md€)
 
 |  | LFI 2025 | Exécution 2025 | Écart exécution 2025 / LFI 2025 | LFI 2024 | Exécution 2024 | Écart exécution 2025 / exécution 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -602,9 +602,9 @@ Tableau n° 6 : évolution des dépenses de l’État entre 2024 et 2025 (Md€)
 | Périmètre de dépenses de l’État : norme, hors fonds de concours (FDC) et attributions de produits (ADP)* | 487,8 | 488,2 | 0,4 | 491,9 | 484,7 | 3,5 |
 | Budget général hors remboursements et dégrèvements d’impôts nationaux** | 445,0 | 441,2 | -3,8 | 453,2 | 443,4 | - 2,2 |
 | Budget général hors remboursements et dégrèvements d’impôts nationaux et hors FDC et ADP** | 438,8 | 433,8 | -5,0 | 445,8 | 435,1 | - 1,3 |
-<!-- /tableau -->
 
-Source : Chorus - calculs Cour des comptes * Ce périmètre est défini à l’article 10 de la loi de programmation des finances publiques 2023 à 2027. Il recouvre toutes les dépenses nettes du budget général, les dépenses des budgets annexes et de la plupart des comptes spéciaux, les prélèvements sur recettes, les dépenses du compte d’avance à l’audiovisuel public, le montant plafonné des taxes affectées aux opérateurs de l’État et exclut la charge de la dette de l’État, la charge de la dette de SNCF Réseau reprise par l’État, les dépenses de contribution aux pensions civiles et militaires et les dépenses de certains comptes d’affectation spéciale (Participations financières de l’État). ** Périmètre d’analyse du RBDE.
+- **Source** : Chorus - calculs Cour des comptes * Ce périmètre est défini à l’article 10 de la loi de programmation des finances publiques 2023 à 2027. Il recouvre toutes les dépenses nettes du budget général, les dépenses des budgets annexes et de la plupart des comptes spéciaux, les prélèvements sur recettes, les dépenses du compte d’avance à l’audiovisuel public, le montant plafonné des taxes affectées aux opérateurs de l’État et exclut la charge de la dette de l’État, la charge de la dette de SNCF Réseau reprise par l’État, les dépenses de contribution aux pensions civiles et militaires et les dépenses de certains comptes d’affectation spéciale (Participations financières de l’État). ** Périmètre d’analyse du RBDE.
+<!-- /tableau -->
 
 L’évolution des dépenses de l’État peut être analysée à travers plusieurs agrégats. La loi de programmation des finances publiques 2023-2027 a introduit une nouvelle norme de référence, le « périmètre des dépenses de l’État » (PDE), qui recouvre le « champ des dépenses pour lesquelles le Gouvernement se fixe un objectif de maîtrise et de pilotage ».
 
@@ -671,7 +671,7 @@ Si les services votés, en vigueur au cours des six premières semaines de l’e
 La norme de dépense, hors versements au CAS Pensions et charge de la dette (488,2 Md€), a été légèrement dépassée (+ 0,4 Md€) par rapport à l’objectif de la LFI 2025 en raison de prélèvements sur recettes supérieurs de 0,7 Md€ aux prévisions, au profit des collectivités territoriales.
 
 <!-- tableau id=p040-t412 pages=40 -->
-Tableau n° 7 : détail de la norme de dépense en exécution (Md€)
+- **Titre** : Tableau n° 7 : détail de la norme de dépense en exécution (Md€)
 
 |  | LFI 2025 | Exécution nette 2025* | Écarts / LFI 2025 |
 | --- | --- | --- | --- |
@@ -682,9 +682,9 @@ Tableau n° 7 : détail de la norme de dépense en exécution (Md€)
 | Prélèvements sur recettes | 68,3 | 69,0 | \+ 0,7 |
 | Retraitement des flux internes | - 6,3 | - 6,3 | 0 |
 | Total - Périmètre des dépenses de l’État (PDE) | 487,8 | 488,2 | \+ 0,4 |
-<!-- /tableau -->
 
-Source : direction du budget Note : le périmètre des dépenses de l’État (PDE) recouvre toutes les dépenses nettes du budget général, les dépenses des budgets annexes et de la plupart des comptes spéciaux, les prélèvements sur recettes, les dépenses du compte d’avance à l’audiovisuel public, le montant plafonné des taxes affectées aux opérateurs de l’État et exclut la charge de la dette de l’État, la charge de la dette de SNCF Réseau reprise par l’État, les dépenses de contribution aux pensions civiles et militaires et les dépenses de certains comptes d’affectation spéciale (Participations financières de l’État). L’exécution nette se calcule hors fonds de concours et attributions de produits.
+- **Source** : direction du budget Note : le périmètre des dépenses de l’État (PDE) recouvre toutes les dépenses nettes du budget général, les dépenses des budgets annexes et de la plupart des comptes spéciaux, les prélèvements sur recettes, les dépenses du compte d’avance à l’audiovisuel public, le montant plafonné des taxes affectées aux opérateurs de l’État et exclut la charge de la dette de l’État, la charge de la dette de SNCF Réseau reprise par l’État, les dépenses de contribution aux pensions civiles et militaires et les dépenses de certains comptes d’affectation spéciale (Participations financières de l’État). L’exécution nette se calcule hors fonds de concours et attributions de produits.
+<!-- /tableau -->
 
 Cependant, l’exécution 2025 montre une diminution des dépenses par rapport à l’exécution 2024 (cf. infra graphique 3), hors fonds de concours, de - 1,5 Md€. Cette réduction des dépenses n’a toutefois été obtenue qu’au moyen de mesures de régulation, parfois très tardives.
 
@@ -744,16 +744,16 @@ Au contraire, dans d’autres cas, la comptabilité générale prend en compte d
 Tableau n° 8 : solde et variation du solde de l’État en exécution
 
 <!-- tableau id=p043-t532 pages=43 -->
-en 2024 et 2025 dans les trois référentiels comptables Md€
+- **Titre** : en 2024 et 2025 dans les trois référentiels comptables Md€
 
 |  | Exécution 2024 | Exécution 2025 | Variation |
 | --- | --- | --- | --- |
 | Comptabilité budgétaire | - 155,9 | - 124,2 | \+ 31,7 |
 | Comptabilité nationale40 | - 151,1 | - 128,1 | \+ 23,0 |
 | Comptabilité générale | - 122,441 | - 129,5 | - 7,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes.
+- **Source** : Cour des comptes.
+<!-- /tableau -->
 
 Selon les informations disponibles, le résultat de l’exercice en comptabilité nationale serait ramené à - 128,1 Md€ en 2025, soit - 4,3 points de produit intérieur brut (PIB), alors qu’il était de - 151,1 Md€ en 2024, soit
 
@@ -769,7 +769,7 @@ En comptabilité générale, le résultat de l’exercice s’est à l’inverse
 Tableau n° 9 : principaux écarts d’évolution du solde de l’État
 
 <!-- tableau id=p044-t316 pages=44 -->
-dans les trois référentiels comptables Md€
+- **Titre** : dans les trois référentiels comptables Md€
 
 | Sources d’écart | Écarts de l’exécution 2024 à l’exécution 2025 › Comptabilité › budgétaire | Écarts de l’exécution 2024 à l’exécution 2025 › Comptabilité › générale | Écarts de l’exécution 2024 à l’exécution 2025 › Comptabilité › nationale |
 | --- | --- | --- | --- |
@@ -787,9 +787,9 @@ dans les trois référentiels comptables Md€
 | › Autres effets sur intérêts de la dette** | 0 | - 2,0 | \+ 4,3 |
 | › Autres effets | - 2,4 | - 8,4 | nd |
 | › Solde d’exécution 2025 | - 124,2 | - 129,5 | - 128,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes Note de lecture : en recettes / produits, le signe + signifie des recettes / produits en hausse. En dépenses / charges, le signe + signifie une diminution des dépenses / charges. Certains écarts ne peuvent être calculés en comptabilité nationale au vu des informations disponibles. * En comptabilité générale, en 2024, importante reprise de provision au titre de l’année 2023. ** Les autres effets sur intérêts de la dette portent notamment sur la prise en compte de l’étalement de primes et décotes, qui se traduit par une diminution du déficit en comptabilité nationale à hauteur de 4,7 Md€.
+- **Source** : Cour des comptes Note de lecture : en recettes / produits, le signe + signifie des recettes / produits en hausse. En dépenses / charges, le signe + signifie une diminution des dépenses / charges. Certains écarts ne peuvent être calculés en comptabilité nationale au vu des informations disponibles. * En comptabilité générale, en 2024, importante reprise de provision au titre de l’année 2023. ** Les autres effets sur intérêts de la dette portent notamment sur la prise en compte de l’étalement de primes et décotes, qui se traduit par une diminution du déficit en comptabilité nationale à hauteur de 4,7 Md€.
+<!-- /tableau -->
 
 L’écart de variation du solde entre la comptabilité budgétaire et la comptabilité nationale s’explique en majeure partie par la neutralité, en
 
@@ -854,7 +854,7 @@ Cette amélioration s’explique principalement par la diminution du déficit à
 <!-- entete-page: 48 COUR DES COMPTES -->
 
 <!-- tableau id=p048-t194 pages=48 -->
-Tableau n° 10 : besoin de financement, prévision et exécution(Md€)
+- **Titre** : Tableau n° 10 : besoin de financement, prévision et exécution(Md€)
 
 | Besoin de financement | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | LFI 2025 | Exéc. 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -866,9 +866,9 @@ Tableau n° 10 : besoin de financement, prévision et exécution(Md€)
 | Déficit budgétaire | 92,7 | 178,1 | 170,7 | 151,5 | 173,3 | 155,9 | 139,0 | 124,2 |
 | Autres besoins de trésorerie* | - 2,4 | - 6,9 | - 5,1 | - 20,2 | - 11,3 | - 8,1 | - 4,8 | -2,8 |
 | Total | 220,5 | 309,5 | 285,2 | 280,0 | 314,6 | 305,7 | 303,5 | 290,5 |
-<!-- /tableau -->
 
-Source : Agence France Trésor (AFT) * Les « autres besoins de trésorerie » correspondent au retraitement des dépenses budgétaires non décaissées, sans impact en trésorerie et ne correspondant pas à un besoin de financement sur l’exercice : principalement la provision pour charge des obligations assimilables du Trésor45 indexées, comprise dans le déficit budgétaire mais décaissée seulement au remboursement du principal de chaque titre indexé sur l’inflation. Ces « autres besoins de trésorerie » réduisent le besoin de financement de 2,8 Md€ en exécution 2025, soit de manière sensiblement plus marquée qu’anticipé en LFI (- 4,8 Md€), du fait de décaissements sur les comptes « programmes d’investissement d’avenir » plus élevés (2,5 Md€) que l’hypothèse retenue en LFI (1 Md€).
+- **Source** : Agence France Trésor (AFT) * Les « autres besoins de trésorerie » correspondent au retraitement des dépenses budgétaires non décaissées, sans impact en trésorerie et ne correspondant pas à un besoin de financement sur l’exercice : principalement la provision pour charge des obligations assimilables du Trésor45 indexées, comprise dans le déficit budgétaire mais décaissée seulement au remboursement du principal de chaque titre indexé sur l’inflation. Ces « autres besoins de trésorerie » réduisent le besoin de financement de 2,8 Md€ en exécution 2025, soit de manière sensiblement plus marquée qu’anticipé en LFI (- 4,8 Md€), du fait de décaissements sur les comptes « programmes d’investissement d’avenir » plus élevés (2,5 Md€) que l’hypothèse retenue en LFI (1 Md€).
+<!-- /tableau -->
 
 Davantage encore que les années précédentes, la principale ressource de financement de l’État est constituée des émissions de titres de moyen et long termes, qui ont atteint, en 2025, un nouveau pic à 300 Md€, après 285 Md€ en 2024, soit une augmentation de 100 Md€ par rapport à 2019.
 
@@ -883,7 +883,7 @@ LES RÉSULTATS DE L’EXERCICE 2025
 49
 
 <!-- tableau id=p049-t194 pages=49 -->
-Tableau n° 11 : ressources de financement, prévision et exécution, (Md€)
+- **Titre** : Tableau n° 11 : ressources de financement, prévision et exécution, (Md€)
 
 | Ressources de financement | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | LFI 2025 | Exéc. 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -894,9 +894,9 @@ Tableau n° 11 : ressources de financement, prévision et exécution, (Md€)
 | Variation des disponibilités du Trésor et des placements de trésorerie de l’État* | - 5,7 | - 63,4 | - 4,4 | 35,2 | 47,6 | - 3,4 | 0,0 | 15,2 |
 | Autres ressources de trésorerie** | 20,6 | 30,4 | 17,2 | - 11,4 | - 18,8 | - 8,4 | 3,0 | - 10,9 |
 | Total | 220,5 | 309,5 | 285,2 | 280,0 | 314,6 | 305,7 | 303,5 | 290,5 |
-<!-- /tableau -->
 
-Source : Agence France Trésor (AFT) * Note : en ressources dans la mesure où l’État utilise des disponibilités du compte, ce qui se traduit ensuite par une dégradation du solde du compte. ** Le différentiel de + 3,4 Md€ entre - 14,2 Md€ de décotes et - 10,9 Md€ d’« autres ressources de trésorerie » provient notamment du supplément d’indexation sur les coupons courus des OAT indexées émises dans l’année.
+- **Source** : Agence France Trésor (AFT) * Note : en ressources dans la mesure où l’État utilise des disponibilités du compte, ce qui se traduit ensuite par une dégradation du solde du compte. ** Le différentiel de + 3,4 Md€ entre - 14,2 Md€ de décotes et - 10,9 Md€ d’« autres ressources de trésorerie » provient notamment du supplément d’indexation sur les coupons courus des OAT indexées émises dans l’année.
+<!-- /tableau -->
 
 En 2025, pour faire face à ses besoins de trésorerie de court terme entre deux émissions d’obligations assimilables du Trésor (OAT), l’État a moins recouru qu’en 2023 et 2024 à un endettement de court terme, à travers les bons du Trésor à taux fixe et intérêts précomptés46 (BTF). Les volumes empruntés en BTF se sont réduits de 413 Md€ en 2024 à 398 Md€ en 2025. L’encours de ces titres a légèrement décru, de 201 Md€ fin 2024 à 196 Md€ fin 2025.
 
@@ -920,7 +920,7 @@ Au cours de l’exercice 2025, l’activité courante de l’État (fonctionneme
 Tableau n° 12 : flux de financement de l’État
 
 <!-- tableau id=p050-t341 pages=50 -->
-en comptabilité générale (Md€)
+- **Titre** : en comptabilité générale (Md€)
 
 |  | 2025 |
 | --- | --- |
@@ -947,9 +947,9 @@ en comptabilité générale (Md€)
 | Variation de trésorerie (D) = (A) + (B) + (C) | - 6,7 |
 | Trésorerie nette à l’ouverture | - 120,6 |
 | Trésorerie nette à la clôture | - 127,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données de comptabilité générale de l’État
+- **Source** : Cour des comptes à partir des données de comptabilité générale de l’État
+<!-- /tableau -->
 
 <!-- p. 51 -->
 
@@ -1018,7 +1018,7 @@ LES RÉSULTATS DE L’EXERCICE 2025
 55
 
 <!-- tableau id=p055-t194 pages=55 -->
-Tableau n° 13 : charge de la dette (État et SNCF) et total des intérêts, (M€)
+- **Titre** : Tableau n° 13 : charge de la dette (État et SNCF) et total des intérêts, (M€)
 
 |  | Intérêts des OAT* | Intérêts payés sur BTF** | Provision pour charge d’indexation des OAT indexées | Autres charges*** | Total charge de la dette |
 | --- | --- | --- | --- | --- | --- |
@@ -1030,9 +1030,9 @@ Tableau n° 13 : charge de la dette (État et SNCF) et total des intérêts, (M�
 | 2023 | 32 852 | 5 650 | 15 802 | 1 537 | 54 781 |
 | 2024 | 35 940 | 6 437 | 6 965 | 745 | 50 087 |
 | 2025 | 41 291 | 4 356 | 4 932 | 1 004 | 51 583 |
-<!-- /tableau -->
 
-Source : Agence France Trésor * OAT nominales et indexées, nettes des coupons courus. ** Jusqu’en 2021, les intérêts négatifs des BTF correspondent à une recette à l’émission due aux taux d’émission négatifs. *** La catégorie « Autres » inclut les recettes de trésorerie, les frais et commissions, les intérêts sur instrument de couverture ainsi que les intérêts des dettes reprises.
+- **Source** : Agence France Trésor * OAT nominales et indexées, nettes des coupons courus. ** Jusqu’en 2021, les intérêts négatifs des BTF correspondent à une recette à l’émission due aux taux d’émission négatifs. *** La catégorie « Autres » inclut les recettes de trésorerie, les frais et commissions, les intérêts sur instrument de couverture ainsi que les intérêts des dettes reprises.
+<!-- /tableau -->
 
 La charge d’intérêts sur les titres longs53, qui constitue l’essentiel de la charge de la dette, a fortement augmenté en un an : de 35,9 Md€ en 2024, elle passe à 41,3 Md€ en 2025, soit + 5,3 Md€. Cette hausse résulte principalement des intérêts à payer sur les titres de long terme. En effet, le taux moyen d’émission des OAT (nominales et indexées), en moyenne à 1,70 % en 2022, s’est établi à 3,35 % en 2025.
 
@@ -1078,16 +1078,16 @@ Tableau n° 14 : solde exécuté de l’État hors FMI retraité
 de la provision pour charge d’indexation du capital
 
 <!-- tableau id=p057-t364 pages=57 -->
-des OAT indexées (M€)
+- **Titre** : des OAT indexées (M€)
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Provision pour charge d’indexation | 2 764 | 458 | 3 022 | 15 530 | 15 802 | 6 965 | 4 932 |
 | Solde État (hors FMI) | - 92 686 | - 178 100 | - 170 700 | - 151 400 | - 173 000 | - 155 900 | - 124 206 |
 | Solde État retraité (hors FMI) | - 89 922 | - 177 462 | - 167 678 | - 135 870 | - 157 198 | - 148 935 | - 119 274 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données des lois de finances et annexes
+- **Source** : Cour des comptes d’après données des lois de finances et annexes
+<!-- /tableau -->
 
 Ainsi, en 2025, la baisse du déficit à financer n’a pas empêché la charge de la dette d’augmenter, pour aboutir à une situation préoccupante : un encours qui continue d’augmenter (2 737 Md€), avec un pic historique des émissions à moyen et long termes (300 Md€ en 2025), un niveau élevé des taux d’intérêt à long terme des titres de dette souveraine (3,56 % en fin d’année 2025). Dans ce contexte, la situation nette de l’État, qui résulte de la différence entre ses actifs et ses passifs, s’est à nouveau détériorée de 116,1 Md€ en 2025, pour s’établir à - 2 115,9 Md€ (cf. annexe 2).
 
@@ -1103,7 +1103,7 @@ En comptabilité générale, les charges financières nettes présentent l’eff
 Elles s’établissent à 42,7 Md€ en 2025, soit une hausse de 3,4 Md€ par rapport à 2024 (39,3 Md€).
 
 <!-- tableau id=p058-t327 pages=58 -->
-Tableau n° 15 : charges financières nettes (M€)
+- **Titre** : Tableau n° 15 : charges financières nettes (M€)
 
 |  | 2024 | 2025 | Variation |
 | --- | --- | --- | --- |
@@ -1112,9 +1112,9 @@ Tableau n° 15 : charges financières nettes (M€)
 | Dotations nettes de reprise sur les titres de participation | 1 983 | - 497 | - 2 480 |
 | Autres | - 1 928 | - 1 493 | 435 |
 | Total | 39 308 | 42 709 | 3 401 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de Chorus
+- **Source** : Cour des comptes à partir de Chorus
+<!-- /tableau -->
 
 La principale composante est la charge de la dette qui s’établit à 51,4 Md€ après une augmentation de 7,3 Md€. Cette hausse est en partie compensée par celle des dividendes perçus (+1,9 Md€) avec la contribution exceptionnelle d’EDF de 2 Md€. Par ailleurs, après s’être dégradée en 2024, la valeur des participations non contrôlées s’est améliorée en 2025, ce qui a eu pour effet une variation positive de 2,5 Md€ sur l’exercice : parmi les évolutions significatives figure celle des titres d’Orange, l’appréciation du cours de bourse fin 2025 ayant entraîné la reprise de la dépréciation à hauteur de 1,6 Md€.
 
@@ -1169,7 +1169,7 @@ Les recettes nettes du budget général ont ainsi augmenté de 29,2 Md€ par ra
 <!-- entete-page: 62 COUR DES COMPTES -->
 
 <!-- tableau id=p062-t194 pages=62 -->
-Tableau n° 16 : recettes du budget général de l’État en 2025 (M€)
+- **Titre** : Tableau n° 16 : recettes du budget général de l’État en 2025 (M€)
 
 |  | Exécution 2024 | LFI 2025 | LFG 2025 | Exécution 2025 |
 | --- | --- | --- | --- | --- |
@@ -1182,9 +1182,9 @@ Tableau n° 16 : recettes du budget général de l’État en 2025 (M€)
 | PSR au profit des collectivités territoriales | - 45 457 | - 45 232 | - 46 157 | - 46 074 |
 | Fonds de concours et attributions de produits | 8 309 | 6 150 | 7 128 | 7 353 |
 | Recettes nettes, après PSR et y compris fonds de concours et attributions de produits | 289 467 | 308 397 | 314 456 | 318 707 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données direction du budget
+- **Source** : Cour des comptes d’après données direction du budget
+<!-- /tableau -->
 
 En 2025, 27 prélèvements sur recettes (PSR) ont été versés aux collectivités territoriales, contre 30 en 2024, pour un montant total de 46,1 Md€. En dépit de cette baisse, le nombre de PSR reste élevé, d’autant qu’un nouveau PSR a été créé en 2025 et un autre en 2026. L’exécution des PSR affiche par ailleurs une progression de 0,6 Md€, soit + 1,4 %, en 2025 par rapport à 2024, dépassant ainsi la prévision de la loi de finances initiale de 0,8 Md€. Bien qu’imputable à la dynamique de PSR évaluatifs59 (fonds de compensation pour la taxe sur la valeur ajoutée60 et compensation de la réduction de 50 % des valeurs locatives des locaux industriels assujettis à la taxe foncière sur les propriétés bâties et à la cotisation foncière des entreprises), marqués par une sous-estimation récurrente en LFI, cette évolution rappelle que les PSR pèsent de manière croissante sur le budget de l’État. Dans ce contexte, la Cour recommande de circonscrire les PSR aux seuls prélèvements évaluatifs et de supprimer les PSR portant des crédits limitatifs au profit de dotations budgétaires de mêmes montants,
 
@@ -1220,7 +1220,7 @@ de tiers sans contrepartie équivalente pour ces derniers. D’un montant de 9,5
 Enfin, les produits financiers, qui recouvrent notamment les dividendes et les produits de cession d’actifs financiers, atteignent 12,8 Md€ en 2025, stables sur l’exercice.
 
 <!-- tableau id=p064-t320 pages=64 -->
-Tableau n° 17 : les produits en 2024 et 2025(Md€)
+- **Titre** : Tableau n° 17 : les produits en 2024 et 2025(Md€)
 
 | Type de produit | 2024 | 2025 | Variation |
 | --- | --- | --- | --- |
@@ -1229,9 +1229,9 @@ Tableau n° 17 : les produits en 2024 et 2025(Md€)
 | Produits d’intervention | 15,9 | 9,5 | - 5,8 |
 | Produits financiers | 12,2 | 12,8 | 0,6 |
 | Total produits | 404,4 | 414,2 | \+ 9,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir du compte général de l’État. Dans le compte général de l’État, les produits de fonctionnement, d’intervention et financiers viennent en déduction des charges de même nature, aboutissant aux charges dites « nettes ».
+- **Source** : Cour des comptes à partir du compte général de l’État. Dans le compte général de l’État, les produits de fonctionnement, d’intervention et financiers viennent en déduction des charges de même nature, aboutissant aux charges dites « nettes ».
+<!-- /tableau -->
 
 ## I - Des recettes fiscales tirées par des hausses d’impôts et l’évolution spontanée de l’impôt sur le revenu
 
@@ -1292,7 +1292,7 @@ TVA (C), de l’accise nette sur les produits énergétiques hors gaz naturels e
 Tableau n° 18 : évolution des recettes fiscales de l’État
 
 <!-- tableau id=p068-t279 pages=68 -->
-entre 2024 et 2025 (Md€ et %)
+- **Titre** : entre 2024 et 2025 (Md€ et %)
 
 |  | Exécution 2024 | Exécution 2025 | Écart 2025-2024 | Écart 2025-2024 (en %) |
 | --- | --- | --- | --- | --- |
@@ -1307,9 +1307,9 @@ entre 2024 et 2025 (Md€ et %)
 | Dont impôt sur les sociétés net | 57,4 | 59,9 | \+ 2,5 | \+ 4,3 |
 | Dont fraction d’accise nette sur les produits énergétiques, hors gaz naturels et charbons (ex-TICPE) (part État) | 16,0 | 16,3 | \+0,3 | \+ 1,9 |
 | Dont autres recettes fiscales nettes | 67,5 | 87,2 | \+ 19,6 | \+ 29,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après direction du budget et direction générale du Trésor Note de lecture : arrondis à la centaine de millions près. Les sommes des sous-composantes peuvent être légèrement différentes du total en raison des arrondis.
+- **Source** : Cour des comptes, d’après direction du budget et direction générale du Trésor Note de lecture : arrondis à la centaine de millions près. Les sommes des sous-composantes peuvent être légèrement différentes du total en raison des arrondis.
+<!-- /tableau -->
 
 #### A - Au-delà des grands impôts (IR, IS, TVA, accise sur les carburants), des recettes tirées par de nouvelles impositions et des hausses de taxes
 
@@ -1366,7 +1366,7 @@ Les recettes nettes totales de TVA (211,7 Md€ en 2025) résultent de la diffé
 Tableau n° 19 : évolution de l’ensemble des recettes de TVA
 
 <!-- tableau id=p072-t291 pages=72 -->
-entre 2024 et 2025 (Md€ et %)
+- **Titre** : entre 2024 et 2025 (Md€ et %)
 
 |  | Exécution 2024 | Exécution 2025 | Écart 2025- 2024 | Écart 2025-2024 (en %) |
 | --- | --- | --- | --- | --- |
@@ -1377,9 +1377,9 @@ entre 2024 et 2025 (Md€ et %)
 | Affectation aux collectivités territoriales (e) | 52,1 | 52,880 | \+ 0,7 | \+ 1,3 |
 | Compensation audiovisuel public (f) | 4,0 | 4,0 | 0,0 | - 0,4 |
 | TVA nette État budget général (c-d-e-f) | 96,8 | 98,1 | \+ 1,3 | \+ 1,4 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après direction du budget et direction générale du Trésor. Note : Arrondis à la centaine de millions près. Les sommes des sous-composantes peuvent être légèrement différentes du total en raison des arrondis.
+- **Source** : Cour des comptes, d’après direction du budget et direction générale du Trésor. Note : Arrondis à la centaine de millions près. Les sommes des sous-composantes peuvent être légèrement différentes du total en raison des arrondis.
+<!-- /tableau -->
 
 78 Les collectivités territoriales et leurs groupements perçoivent plusieurs fractions de TVA : les régions pour compenser la suppression de la part régionale de la dotation globale de fonctionnement (depuis 2018) ; les intercommunalités, les départements et la Ville de Paris pour compenser les incidences sur leurs recettes de la suppression de la taxe d’habitation sur les résidences principales (depuis 2021) ; les régions (depuis 2021) et les départements, intercommunalités et communes (depuis 2023) afin de compenser la suppression de la cotisation sur la valeur ajoutée dans leurs recettes. L’article 109 de la loi de finances pour 2025 a stabilisé le montant de la TVA versée aux collectivités et leurs groupements au niveau du montant dû au titre de l’année 2024. 79 En 2024, une fraction de 28,57 % du produit de la TVA était affectée à la sécurité sociale. La LFI 2025 l’a ramenée à 28,42 %, soit une diminution de 0,15 point. Celle-ci est minorée de 3,35 Md€ en 2025 afin de traduire la reprise des excédents de l’UNEDIC, conformément à la trajectoire pluriannuelle fixée par l’arrêté du 27 décembre 2023. 80 La mécanique budgétaire du transfert aux APUL une année N donnée fonctionne sur une base prévisionnelle et donne lieu à une régularisation au début de l’année N+1 pour tenir compte du montant de TVA définitivement constaté en comptabilité budgétaire. En 2024, le transfert de TVA effectivement versé comprend une régularisation négative en début d’année pour régulariser le transfert au titre de 2023. En 2025, le même mécanisme a joué en sens inverse avec une régularisation positive en début d’année. C’est ce mécanisme qui explique un écart en niveau entre les transferts en 2024 et en 2025, malgré la mesure de gel votée en loi de finances initiale pour 2025.
 
@@ -1405,7 +1405,7 @@ Les recettes nettes retirées de la fraction de l’accise perçue en métropole
 Cette augmentation est exclusivement liée à des mesures de hausses d’impôts et de transfert83 et ne devrait pas remettre en question le phénomène d’érosion de long terme des recettes nettes tirées de cette taxe, constaté ces dernières années avec la baisse de consommation de produits pétroliers.
 
 <!-- tableau id=p074-t271 pages=74 -->
-Tableau n° 20 : accise sur les carburants entre 2024 et 2025 (Md€, et %)
+- **Titre** : Tableau n° 20 : accise sur les carburants entre 2024 et 2025 (Md€, et %)
 
 |  | Exécution 2024 | Exécution 2025 ou dernière prévision disponible* | Écart 2025- 2024 | Écart 2025-2024 (en %) |
 | --- | --- | --- | --- | --- |
@@ -1418,9 +1418,9 @@ Tableau n° 20 : accise sur les carburants entre 2024 et 2025 (Md€, et %)
 | Accise brute État sur les carburants (g =a-b-c-d-e-f) | 18,0 | 18,0 | 0,0 | -0,1 |
 | Remboursements et dégrèvements (h) | 2,0 | 1,7 | - 0,3 | - 16,5 |
 | Accise nette État sur les carburants (g-h) | 16,0 | 16,3 | 0,3 | 1,9 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les chiffrages du tome I des Voies et moyens annexés au PLF 2026 Note de lecture : arrondis à la centaine de millions près. Les sommes des sous-composantes peuvent être légèrement différentes du total en raison des arrondis. * Pour l’année 2025, les montants suivis d’un astérisque sont prévisionnels, le reste est en exécuté.
+- **Source** : Cour des comptes, d’après les chiffrages du tome I des Voies et moyens annexés au PLF 2026 Note de lecture : arrondis à la centaine de millions près. Les sommes des sous-composantes peuvent être légèrement différentes du total en raison des arrondis. * Pour l’année 2025, les montants suivis d’un astérisque sont prévisionnels, le reste est en exécuté.
+<!-- /tableau -->
 
 [^83]: 83 D’une part, les transferts de l’accise sur les carburants vers l’Agence de financement des infrastructures de transport de France ont baissé de 0,4 Md€, ce qui explique la stabilisation des recettes brutes de l’État, alors que les recettes brutes totales (avant transferts) ont diminué. D’autre part, le montant des remboursements et dégrèvements sur l’accise sur les carburants recule de 0,3 Md€ entre 2024 et 2025. Cette évolution s’explique notamment par la possibilité ouverte depuis 2025 aux personnes consommant du gazole non routier en vue de réaliser des travaux agricoles ou forestiers de s’approvisionner au tarif d’accise net de remboursement, auprès d’un fournisseur ou d’un distributeur autorisé. Enfin, le tarif normal de l’accise sur les carburants a été révisé pour y intégrer la majeure partie des anciennes majorations régionales. 84 Agence de financement des infrastructures de transport de France. 85 La ligne « autres » correspond au reliquat de l’accise sur les carburants de l’année précédente, reversé au budget général de l’État l’année suivante.
 
@@ -1563,16 +1563,16 @@ LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 Tableau n° 21 : dépenses fiscales de 2024 à 2025 et dépenses fiscales
 
 <!-- tableau id=p083-t206 pages=83 -->
-rapportées aux recettes fiscales nettes et au PIB (Md€)
+- **Titre** : rapportées aux recettes fiscales nettes et au PIB (Md€)
 
 |  | 2024 | 2025* | Écart |
 | --- | --- | --- | --- |
 | Dépenses fiscales (Md€) | 89,40 | 91,83 | \+ 2,43 |
 | Part des recettes fiscales nettes (%) | 25,26 % | 25,76 % | \+ 0,50 |
 | Part de PIB (%) | 3,05 % | 3,07 % | \+ 0,02 point |
-<!-- /tableau -->
 
-Source : INSEE (PIB 2024-2025), PLF (recettes fiscales nettes), retraitements Cour des comptes * Par homogénéité de traitement, les dépenses fiscales et les recettes fiscales nettes sont les valeurs 2026 révisées contenues dans le PLF 2026. Le montant des recettes fiscales nettes définitives pour 2025 est de 356,4 Md€, contre 353,8 Md€ « révisé » dans le PLF 2026.
+- **Source** : INSEE (PIB 2024-2025), PLF (recettes fiscales nettes), retraitements Cour des comptes * Par homogénéité de traitement, les dépenses fiscales et les recettes fiscales nettes sont les valeurs 2026 révisées contenues dans le PLF 2026. Le montant des recettes fiscales nettes définitives pour 2025 est de 356,4 Md€, contre 353,8 Md€ « révisé » dans le PLF 2026.
+<!-- /tableau -->
 
 Au total, les dépenses fiscales représentent désormais plus du quart des recettes fiscales nettes, et peuvent dans certains cas excéder de beaucoup le volume des crédits budgétaires consacrés à la même politique publique : la dépense fiscale prévue en 2025 sur la mission Sport, jeunesse et vie associative est par exemple plus de trois fois supérieure (4,62 Md€) aux dépenses budgétaires de la mission (1,35 Md€).
 
@@ -1592,7 +1592,7 @@ D’autre part, elle laisse se multiplier un nombre important de dispositifs don
 Tableau n° 22 : poids des dépenses fiscales 2025 par rapport
 
 <!-- tableau id=p084-t279 pages=84 -->
-aux recettes nettes fiscales (Md€)
+- **Titre** : aux recettes nettes fiscales (Md€)
 
 | Impôt | Impôt net prévu | Dépense fiscale | En % du rendement |
 | --- | --- | --- | --- |
@@ -1607,9 +1607,9 @@ aux recettes nettes fiscales (Md€)
 | Impôts locaux (taxes foncières, cotisation foncière des entreprises, taxe d’habitation) | 48,3 | 1,5 | 3,1 % |
 | Autres droits et taxes | 15,0 | 2,7 | 18,0 % |
 | Total | 353,8 | 91,8 | 25,9 % |
-<!-- /tableau -->
 
-Source : PLF, DLF, retraitements Cour des comptes. Note de lecture : * De nombreuses dépenses fiscales affectent à la fois l’IR et l’IS, à l’exemple du CIR. ** La quasi-totalité des droits d’enregistrement et timbre revenant à l’État correspondent aux DMTG.
+- **Source** : PLF, DLF, retraitements Cour des comptes. Note de lecture : * De nombreuses dépenses fiscales affectent à la fois l’IR et l’IS, à l’exemple du CIR. ** La quasi-totalité des droits d’enregistrement et timbre revenant à l’État correspondent aux DMTG.
+<!-- /tableau -->
 
 Enfin, les dépenses fiscales sont mal suivies : sur 474 dépenses fiscales recensées en 2025, 13 % n’ont pas de coût connu. Par ailleurs, pour 42 % d’entre elles, le nombre de bénéficiaires est inconnu, ce qui témoigne d’évaluations insuffisantes.
 
@@ -1686,7 +1686,7 @@ Les charges en comptabilité générale
 L’analyse de l’évolution des charges constatées dans la comptabilité générale de l’État complète d’autant plus utilement celle des dépenses enregistrées en comptabilité budgétaire qu’elle rend plus directement compte de l’évolution à venir sur certaines catégories de charges, notamment financières. Ces évolutions sont présentées dans l’annexe n° 2.
 
 <!-- tableau id=p089-t361 pages=89 -->
-Tableau n° 23 : détail des charges nettes, 2019, 2024 et 2025
+- **Titre** : Tableau n° 23 : détail des charges nettes, 2019, 2024 et 2025
 
 | Md€ | 2019 | 2024 | 2025 | Variation 2025- 2024 |
 | --- | --- | --- | --- | --- |
@@ -1695,9 +1695,9 @@ Tableau n° 23 : détail des charges nettes, 2019, 2024 et 2025
 | Charges d'intervention nettes | 163,0 | 170,1 | 185,0 | 14,9 |
 | Charges financières nettes | 22,4 | 39,3 | 42,7 | 3,4 |
 | Total des charges nettes (hors PSR UE) | 379,7 | 446,7 | 470,1 | 23,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir du compte général de l’État et de Chorus
+- **Source** : Cour des comptes à partir du compte général de l’État et de Chorus
+<!-- /tableau -->
 
 #### A - Un contrôle budgétaire strict pendant les services votés, sans effet sur le niveau final de la dépense
 
@@ -1750,7 +1750,7 @@ Le retard d’exécution a toutefois été résorbé dès le mois de juillet par
 Tableau n° 24 : taux de consommation sur total des dépenses
 
 <!-- tableau id=p092-t472 pages=92 -->
-du budget général en 2024 et 2025 (Md€)
+- **Titre** : du budget général en 2024 et 2025 (Md€)
 
 | BG | Type de dépense | Crédits ouverts › AE | Crédits ouverts › CP | Juillet › AE | Juillet › CP | Novembre › AE | Novembre › CP | Exercice clos › AE | Exercice clos › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1760,9 +1760,9 @@ du budget général en 2024 et 2025 (Md€)
 | 2025 | HT2 | 315,0 | 281,8 | 53,4 % | 49,9 % | 74,0 % | 81,3 % | 92,3 % | 98,7 % |
 |  | T2 | 157,0 | 157,0 | 49,8 % | 49,8 % | 82,4 % | 82,4 % | 99,1 % | 99,1 % |
 |  | HT2+T2 | 472,0 | 438,8 | 51,6 % | 49,9 % | 78,2 % | 81,9 % | 95,7 % | 98,9 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données Chorus hors remboursements et dégrèvements d’impôts nationaux et hors fonds de concours et attributions de produits Note de lecture : le « titre 2 » (T2) rassemble, selon la typologie des dépenses par titre posée par la LOLF, les dépenses de personnel. Par opposition, les dépenses « hors titre 2 » (HT2) recouvrent tous les autres titres de dépenses.
+- **Source** : Cour des comptes d’après les données Chorus hors remboursements et dégrèvements d’impôts nationaux et hors fonds de concours et attributions de produits Note de lecture : le « titre 2 » (T2) rassemble, selon la typologie des dépenses par titre posée par la LOLF, les dépenses de personnel. Par opposition, les dépenses « hors titre 2 » (HT2) recouvrent tous les autres titres de dépenses.
+<!-- /tableau -->
 
 En revanche, les services votés ont eu un impact sur le fonctionnement des administrations. Ils ont entraîné une charge administrative additionnelle (multiplication des actes d’engagement
 
@@ -1852,7 +1852,7 @@ Trois programmes qui ont fait l’objet d’annulation de CP en avril ont béné
 Tableau n° 25 : montants annulés et réouverts en 2025
 
 <!-- tableau id=p098-t206 pages=98 -->
-pour trois programmes (€)
+- **Titre** : pour trois programmes (€)
 
 | N° | Programme | Total annulations CP en 2025 | Ouverture CP en LFG 2025 | Crédits non consommés en fin de gestion |
 | --- | --- | --- | --- | --- |
@@ -1860,9 +1860,9 @@ pour trois programmes (€)
 | 425 | Financement structurel des écosystèmes d'innovation | - 5 353 110 | 45 528 234 | 0 |
 | 176 | Police nationale | - 36 541 401 | 13 800 000 | 74 820 000 |
 | Total |  | -51 529 793 | 62 248 234 | 74 910 000 |
-<!-- /tableau -->
 
-Source : calculs Cour des comptes sur données Chorus
+- **Source** : calculs Cour des comptes sur données Chorus
+<!-- /tableau -->
 
 Les mouvements contradictoires de crédits sur le programme 129 – Coordination du travail gouvernemental de la mission Direction de l’action du Gouvernement sont une autre illustration de certaines incohérences en gestion. Ce programme, qui porte le budget du secrétariat général de la défense et de la sécurité nationale (SGDSN), a fait l’objet d’une annulation de crédits pour un montant de 15,7 M€ en AE et 9,4 M€ en CP en avril 2025, puis a bénéficié d’un virement de la dotation pour dépenses accidentelles et imprévisibles en septembre 2025 de 44 M€ en AE et de 12,4 M€ en CP. Cet abondement, justifié par des mesures opérationnelles urgentes en matière de cybersécurité, est contestable car il ne respecte pas la condition d’imprévisibilité pour recourir à cette dotation124.
 
@@ -1877,7 +1877,7 @@ LES DÉPENSES DE L’ÉTAT
 99
 
 <!-- tableau id=p099-t206 pages=99 -->
-Tableau n° 26 : taux d’exécution des missions du budget général par rapport à la LFI (CP, hors FDC)
+- **Titre** : Tableau n° 26 : taux d’exécution des missions du budget général par rapport à la LFI (CP, hors FDC)
 
 | Mission | Exéc. / LFI (%) |
 | --- | --- |
@@ -1913,9 +1913,9 @@ Tableau n° 26 : taux d’exécution des missions du budget général par rappor
 | › Écologie, développement et mobilité durables | 102,9 % |
 | › Santé | 103,7 % |
 | Total général | 98,9 % |
-<!-- /tableau -->
 
-Source : calculs Cour des comptes sur données Chorus
+- **Source** : calculs Cour des comptes sur données Chorus
+<!-- /tableau -->
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
@@ -1929,7 +1929,7 @@ La direction du budget a encouragé une différenciation du taux de mise en rés
 De façon moins importante qu’en 2024, le montant des crédits gelés a progressivement augmenté en cours d’année à la faveur de surgels, pour atteindre un total de 15,6 Md€ (3,6 % des crédits du budget général hors fonds de concours), soit moitié moins que le niveau constaté en 2024 (6,5 %).
 
 <!-- tableau id=p100-t467 pages=100 -->
-Tableau n° 27 : réserve de précaution en 2024 et 2025 (Md€)
+- **Titre** : Tableau n° 27 : réserve de précaution en 2024 et 2025 (Md€)
 
 | 2025 | Crédits de personnel | Crédits hors personnel | Total |
 | --- | --- | --- | --- |
@@ -1939,9 +1939,9 @@ Tableau n° 27 : réserve de précaution en 2024 et 2025 (Md€)
 | Rappel 2024 | 1,0 | 18,2 | 19,2 |
 | Total | 0,8 | 14,8 | 15,6 |
 | Rappel 2024 | 1,8 | 26,4 | 28,2 |
-<!-- /tableau -->
 
-Source : calculs Cour des comptes sur données direction du budget
+- **Source** : calculs Cour des comptes sur données direction du budget
+<!-- /tableau -->
 
 [^125]: 125 Les programmes des missions Crédits non répartis, Pouvoirs publics, Audiovisuel Public et Plan de relance ainsi que les programme 365 - Renforcement des fonds propres de l’agence française de développement, 379 - Reversement à la sécurité sociale des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) et 384 - Fonds de solidarité pour le développement.
 
@@ -2000,7 +2000,7 @@ En neutralisant les mesures de périmètre (+ 2,1 Md€) et les mesures sans inc
 Tableau n° 28 : décomposition de l’évolution des dépenses
 
 <!-- tableau id=p104-t206 pages=104 -->
-du budget général entre 2023 et 2025 (Md€)
+- **Titre** : du budget général entre 2023 et 2025 (Md€)
 
 |  | Réalisé 2023 | Réalisé 2024 | Réalisé 2025 |
 | --- | --- | --- | --- |
@@ -2013,16 +2013,16 @@ du budget général entre 2023 et 2025 (Md€)
 | Évolution tendancielle | \+ 14,5 | \+ 6,1 | \+ 15,2 |
 | dont dépenses non pilotables | \+ 1,5 | - 4,2 | \+ 0,9 |
 | Exécution N | 454,6 | 443,4 | 441,2 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 La baisse des dépenses constatée en 2025 (- 2,2 Md€) recouvre donc de fortes disparités selon les catégories de dépense de la nomenclature budgétaire. La baisse des dépenses de fonctionnement (- 6,7 Md€) et des dépenses d’intervention (-2,7 Md€) est neutralisée par une augmentation de la masse salariale (+ 3,4 Md€), des dépenses d’investissement (+ 2,5 Md€) et de la charge de la dette (+ 1,5 Md€).
 
 Tableau n° 29 : dépenses du budget général par nature en 2024
 
 <!-- tableau id=p104-t521 pages=104 -->
-et en 2025 (Md€)
+- **Titre** : et en 2025 (Md€)
 
 | Nature de dépense | Exéc. 2024 › Md€ | Exéc. 2025 Md€ | 2024-2025 › Md€ | 2024-2025 › % |
 | --- | --- | --- | --- | --- |
@@ -2034,9 +2034,9 @@ et en 2025 (Md€)
 | Titre 6 : Intervention | 141,7 | 139.0 | - 2,7 | - 1,9 % |
 | Titre 7 : Opérations financières | 1,1 | 1,03 | - 0,1 | - 7,6 % |
 | Total | 443,4 | 441,2 | - 2,2 | - 0,4% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après données Chorus, hors remboursements et dégrèvements
+- **Source** : Cour des comptes, d’après données Chorus, hors remboursements et dégrèvements
+<!-- /tableau -->
 
 <!-- p. 105 -->
 
@@ -2123,7 +2123,7 @@ Tableau n° 30 : évolution des effectifs (milliers d’ETPT133,
 hors budgets annexes) et de la masse salariale (Md€)
 
 <!-- tableau id=p109-t220 pages=109 -->
-de l’État depuis 2022
+- **Titre** : de l’État depuis 2022
 
 | Effectifs | 2022 | 2023 | 2024 | 2025 | Évolution 2025- 2024 |
 | --- | --- | --- | --- | --- | --- |
@@ -2133,9 +2133,9 @@ de l’État depuis 2022
 | Dont dépenses de rémunération (Md€) | 94,5 | 99,2 | 105,9 | 107,0 | \+ 1,0 % |
 | Dont contributions au CAS Pensions (en Md€) | 44,4 | 45,6 | 46,9 | 49,2 | \+ 4,9 % |
 | Part des dépenses de titre 2 dans le budget général* | 31,1 % | 32,2 % | 34,5 % | 35,4 % | \+ 0,9 pt |
-<!-- /tableau -->
 
-Source : Cour des comptes. *Le calcul a été effectué par rapport au budget général hors remboursements et dégrèvements d’impôts nationaux.
+- **Source** : Cour des comptes. *Le calcul a été effectué par rapport au budget général hors remboursements et dégrèvements d’impôts nationaux.
+<!-- /tableau -->
 
 Incidemment, il peut être relevé que le pilotage des emplois s’exerce en pratique à travers les schémas d’emplois mis en œuvre dans les ministères, davantage que par l’évolution des plafonds d’emplois votés en LFI. Le plafond global des emplois fixé par cette dernière était à cet égard en augmentation de 1,15 % avec une autorisation à 2 008 200 ETPT, soit un relèvement de 29 677 ETPT dont seule une faible proportion a effectivement donné lieu à des recrutements additionnels.
 
@@ -2212,7 +2212,7 @@ LES DÉPENSES DE L’ÉTAT
 Au total, sur le périmètre du budget de l’État, le schéma d’emplois exécuté en 2025 (+ 2 907 ETP) s’établit ainsi à un niveau inférieur de - 147 ETP à la cible prévue en LFI 2025 et de - 330 ETP par rapport à la cible arbitrée ensuite en gestion.
 
 <!-- tableau id=p113-t317 pages=113 -->
-Tableau n° 31 : évolution du schéma d’emplois des ministères (ETP)
+- **Titre** : Tableau n° 31 : évolution du schéma d’emplois des ministères (ETP)
 
 | Ministères | Exéc. 2024 | Schéma d’emplois LFI 2025 | Schéma d’emplois arbitré en gestion 2025137 | Exéc. 2025 |
 | --- | --- | --- | --- | --- |
@@ -2232,9 +2232,9 @@ Tableau n° 31 : évolution du schéma d’emplois des ministères (ETP)
 | Sport, jeunesse et vie associative | - 1 | 0 | 0 | - 11 |
 | Travail, santé, solidarités et familles | - 78 | - 90 | - 90 | - 49 |
 | Total budget général | \+ 6 719 | \+ 3 054 | \+ 3 237 | \+ 2 907 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les chiffres transmis par les ministères dans le cadre de la préparation des notes d’analyse de l’exécution budgétaire en ETP
+- **Source** : Cour des comptes d’après les chiffres transmis par les ministères dans le cadre de la préparation des notes d’analyse de l’exécution budgétaire en ETP
+<!-- /tableau -->
 
 S’agissant des plafonds d’emplois, le ministère des armées et les ministères économiques et financiers affichent un taux de vacance supérieur à la marge de 1 % fixée par la loi de programmation des finances publiques138 et devraient donc procéder à un ajustement à la baisse (dit « ajustement technique ») pour mettre en cohérence leur plafond au regard de leur consommation effective.
 
@@ -2326,16 +2326,16 @@ LES DÉPENSES DE L’ÉTAT
 119
 
 <!-- tableau id=p119-t206 pages=119 -->
-Tableau n° 32 : écarts entre la LFI et la cible fixée par la loi de programmation des finances publiques 2023 à 2027 (Md€)
+- **Titre** : Tableau n° 32 : écarts entre la LFI et la cible fixée par la loi de programmation des finances publiques 2023 à 2027 (Md€)
 
 | Md€ | 2023 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- |
 | Cible (CP) en LFI prévue dans la LPFP* | 399,2 | 392,8 | 410 | 421,2 |
 | LFI nette hors remboursements et dégrèvements | 445,2 | 441,5 | 434,1 | 448,3 |
 | Écart de la LFI par rapport à la cible LPFP | \+ 46,0 | \+ 48,7 | \+ 24,1 | \+ 27,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes NB.  La LPFP prévoit des cibles hors fonds de concours et attributions de produits pour toutes les missions du budget général sauf pour la mission Remboursements et dégrèvements.
+- **Source** : Cour des comptes NB. La LPFP prévoit des cibles hors fonds de concours et attributions de produits pour toutes les missions du budget général sauf pour la mission Remboursements et dégrèvements.
+<!-- /tableau -->
 
 L’augmentation de 11 % prévue pour la mission Défense (+ 6,5 Md€) représente la plus importante, avec une surmarche de + 3,5 Md€ arbitrée pour 2026 par rapport à la loi de programmation militaire (LPM). Elle est suivie par la mission Engagements financiers de l’État (+ 4,2 Md€), notamment du fait de la charge de la dette et par la mission Enseignement scolaire (+ 0,98 Md€).
 
@@ -2441,7 +2441,7 @@ LES DÉPENSES DE L’ÉTAT
 Tableau n° 33 : échéancier des variations de CP prévus par les lois
 
 <!-- tableau id=p125-t308 pages=125 -->
-de programmation sectorielles entre 2026 et 2030 (Md€)
+- **Titre** : de programmation sectorielles entre 2026 et 2030 (Md€)
 
 |  | 2026 | 2027 | 2028 | 2029 | 2030 | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2450,9 +2450,9 @@ de programmation sectorielles entre 2026 et 2030 (Md€)
 | Variation cumulée de CP prévue par la loi d'orientation et de programmation du ministère de l’intérieur | \+ 0 | \+ 1,05 | \+1,05 | \+1,05 | \+1,05 | \+ 4,22 |
 | Variation cumulée de CP prévue par la loi de programmation du la recherche | \+ 0,19 | \+ 1,02 | \+ 1,62 | \+ 2,22 | \+ 2,82 | \+ 7,87 |
 | Total | \+ 3,59 | \+ 8,92 | \+ 13,02 | \+ 17,12 | \+ 21,22 | \+ 63,88 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données des lois de programmation N.B. La loi n° 2021-1031 de programmation relative au développement solidaire et à la lutte contre les inégalités mondiales ne prévoyant pas de trajectoire budgétaire en valeur au-delà de 2022, elle n’a pas été comptabilisée. Son poids représente 1 % des crédits du budget général.
+- **Source** : Cour des comptes, d’après les données des lois de programmation N.B. La loi n° 2021-1031 de programmation relative au développement solidaire et à la lutte contre les inégalités mondiales ne prévoyant pas de trajectoire budgétaire en valeur au-delà de 2022, elle n’a pas été comptabilisée. Son poids représente 1 % des crédits du budget général.
+<!-- /tableau -->
 
 Par ailleurs, la programmation pluriannuelle de l’énergie a confirmé que les obligations induites par les charges du service public de l’énergie, qui figurent dans les engagements hors bilan de la comptabilité générale, sont estimées entre 59 et 114 Md€, selon les scénarios de prix149, pour les seuls contrats déjà engagés fin 2024.
 
@@ -2524,7 +2524,7 @@ Le suivi des recommandations du rapport annuel de la Cour sur le budget de l’�
 Tableau n° 34 : recommandations du rapport sur le budget de l’État
 
 <!-- tableau id=p130-t248 pages=130 -->
-en 2023
+- **Titre** : en 2023
 
 | N° | Recommandation formulée au sein rapport sur le budget de l’État en 2023 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- |
@@ -2536,7 +2536,7 @@ en 2023
 SUIVI DES RECOMMANDATIONS
 
 <!-- tableau id=p131-t176 pages=131-132 -->
-131
+- **Titre** : 131
 
 | N° | Recommandation formulée au sein rapport sur le budget de l’État en 2023 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- |
@@ -2552,7 +2552,7 @@ SUIVI DES RECOMMANDATIONS
 SUIVI DES RECOMMANDATIONS
 
 <!-- tableau id=p133-t176 pages=133-134 -->
-133
+- **Titre** : 133
 
 | N° | Recommandation formulée au sein rapport sur le budget de l’État en 2023 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- |
@@ -2568,7 +2568,7 @@ SUIVI DES RECOMMANDATIONS
 SUIVI DES RECOMMANDATIONS
 
 <!-- tableau id=p135-t176 pages=135 -->
-135
+- **Titre** : 135
 
 | N° | Recommandation formulée au sein rapport sur le budget de l’État en 2023 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- |
@@ -2613,7 +2613,7 @@ mise en œuvre
 Tableau n° 35 : recommandations du rapport sur le budget de l’État
 
 <!-- tableau id=p136-t391 pages=136 -->
-en 2024
+- **Titre** : en 2024
 
 | N° |  | Recommandation formulée au sein rapport sur le budget de l’État en 2024 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- | --- |
@@ -2625,7 +2625,7 @@ en 2024
 SUIVI DES RECOMMANDATIONS
 
 <!-- tableau id=p137-t176 pages=137-138 -->
-137
+- **Titre** : 137
 
 | N° |  | Recommandation formulée au sein rapport sur le budget de l’État en 2024 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2643,7 +2643,7 @@ SUIVI DES RECOMMANDATIONS
 SUIVI DES RECOMMANDATIONS
 
 <!-- tableau id=p139-t176 pages=139-140 -->
-139
+- **Titre** : 139
 
 | N° |  | Recommandation | Réponse de l’administration | Analyse de la Cour |  | Appréciation |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2667,7 +2667,7 @@ SUIVI DES RECOMMANDATIONS
 SUIVI DES RECOMMANDATIONS
 
 <!-- tableau id=p141-t176 pages=141 -->
-141
+- **Titre** : 141
 
 | N° |  | Recommandation formulée au sein rapport sur le budget de l’État en 2024 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2695,7 +2695,7 @@ SUIVI DES RECOMMANDATIONS
 L’analyse de l’exécution budgétaire de l’exercice 2024 a donné lieu à la formulation de 166 recommandations au sein des 60 NEB, soit presque trois recommandations par NEB. Parmi les recommandations formulées en 2024, 23 font l’objet d’une mise en œuvre totale et 44 d’une mise en œuvre partielle. A contrario, 58 % des recommandations n’ont pas été mises en œuvre. Les recommandations devenues sans objet représentent près de 2 % du total.
 
 <!-- tableau id=p143-t335 pages=143 -->
-Parmi les 166 recommandations formulées sur l’exécution 2024, la Cour a décidé de reconduire ou de reformuler 108 d’entre elles au titre de l’exécution 2025.
+- **Titre** : Parmi les 166 recommandations formulées sur l’exécution 2024, la Cour a décidé de reconduire ou de reformuler 108 d’entre elles au titre de l’exécution 2025.
 
 | Recommandations des NEB | Suivi 2024 | En % |
 | --- | --- | --- |
@@ -2747,7 +2747,7 @@ Les articles L. 2335-2 et D. 2335-3 du code général des collectivités territo
 Tableau n° 36 : collectivités ayant reçu une subvention exceptionnelle
 
 <!-- tableau id=p150-t445 pages=150 -->
-(article L. 2335-2 CGCT, alinéa 1)
+- **Titre** : (article L. 2335-2 CGCT, alinéa 1)
 
 | Collectivité | Département | Montant |
 | --- | --- | --- |
@@ -2771,7 +2771,7 @@ Tableau n° 36 : collectivités ayant reçu une subvention exceptionnelle
 ANNEXES
 
 <!-- tableau id=p151-t176 pages=151-152 -->
-151
+- **Titre** : 151
 
 | Collectivité | Département | Montant |
 | --- | --- | --- |
@@ -2840,7 +2840,7 @@ ANNEXES
 ANNEXES
 
 <!-- tableau id=p153-t176 pages=153-154 -->
-153
+- **Titre** : 153
 
 | Collectivité | Département | Montant |
 | --- | --- | --- |
@@ -2898,7 +2898,7 @@ ANNEXES
 Tableau n° 37 : communes forestières ayant reçu une subvention
 
 <!-- tableau id=p155-t206 pages=155-156 -->
-exceptionnelle (article L. 2335-2 CGCT, alinéa 2)
+- **Titre** : exceptionnelle (article L. 2335-2 CGCT, alinéa 2)
 
 | Collectivité | Département | Montant |
 | --- | --- | --- |
@@ -2966,7 +2966,7 @@ exceptionnelle (article L. 2335-2 CGCT, alinéa 2)
 ANNEXES
 
 <!-- tableau id=p157-t176 pages=157-158 -->
-157
+- **Titre** : 157
 
 | Collectivité | Département | Montant |
 | --- | --- | --- |
@@ -3033,7 +3033,7 @@ ANNEXES
 ANNEXES
 
 <!-- tableau id=p159-t176 pages=159-160 -->
-159
+- **Titre** : 159
 
 | Collectivité | Département | Montant |
 | --- | --- | --- |
@@ -3103,7 +3103,7 @@ ANNEXES
 ANNEXES
 
 <!-- tableau id=p161-t176 pages=161-162 -->
-161
+- **Titre** : 161
 
 | Collectivité | Département | Montant |
 | --- | --- | --- |
@@ -3306,7 +3306,7 @@ ANNEXES
 171
 
 <!-- tableau id=p171-t195 pages=171 -->
-Tableau n° 38 : tableau de flux de trésorerie simplifié de l’État
+- **Titre** : Tableau n° 38 : tableau de flux de trésorerie simplifié de l’État
 
 | En Md€ | 2025 | 2024 |
 | --- | --- | --- |
@@ -3334,9 +3334,9 @@ Tableau n° 38 : tableau de flux de trésorerie simplifié de l’État
 | VARIATION DE TRESORERIE (D) = (A) + (B) + (C) | -6,7 | 9,1 |
 | Trésorerie nette à l'ouverture | -120,6 | -129,7 |
 | Trésorerie nette à la clôture | -127,3 | -120,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes. Note de lecture : le signe « moins » correspond à une sortie de trésorerie pour l’État.
+- **Source** : Cour des comptes. Note de lecture : le signe « moins » correspond à une sortie de trésorerie pour l’État.
+<!-- /tableau -->
 
 <!-- p. 172 -->
 <!-- entete-page: 172 COUR DES COMPTES -->
@@ -3582,7 +3582,7 @@ Les notes d’analyse de l’exécution budgétaire relèvent des cas de non-res
 - en matière d’exécution pour huit missions et deux comptes de concours financiers.
 
 <!-- tableau id=p185-t337 pages=185 -->
-Tableau n° 39 : cas relatifs à l’architecture budgétaire
+- **Titre** : Tableau n° 39 : cas relatifs à l’architecture budgétaire
 
 | Missions concernées (programmes) › Mission Enseignement | Article(s) de la LOLF* | Observation › Non-respect du I de l’art. 7 : « Une mission comprend un ensemble | Commentaire › Le programme 214, intitulé Soutien de la politique de l'éducation nationale ne se restreint pas à l’éducation nationale, mais assume des crédits et emplois qui |
 | --- | --- | --- | --- |
@@ -3605,7 +3605,7 @@ Tableau n° 39 : cas relatifs à l’architecture budgétaire
 ANNEXES
 
 <!-- tableau id=p187-t176 pages=187 -->
-187
+- **Titre** : 187
 
 | Missions concernées (programmes) › Mission Sport, jeunesse | Article(s) de la LOLF* | Observation attendus et faisant l'objet d'une évaluation. » › Non-respect du I de l’art. 7 : « Une mission comprend un ensemble | Commentaire performance du dispositif en matière de sauvegarde ou création d’emplois (uniquement un nombre de ménages bénéficiaires). Surtout, les autres objectifs poursuivis par le dispositif (développement économique du secteur ; création d’emplois de proximité ; amélioration de la qualité de vie des bénéficiaires ; lutte contre le travail dissimulé) sont de nature à justifier un rattachement à un autre programme, le dispositif étant piloté de facto par le ministère chargé de l’économie et non par le responsable du programme 103 ou par tout autre responsable de la mission Travail, emploi et administration des ministères sociaux. › Les crédits de support de la mission Sport, jeunesse et vie associative, dont les dépenses des personnels des services centraux et déconcentrés, sont |
 | --- | --- | --- | --- |
@@ -3633,7 +3633,7 @@ ANNEXES
 ANNEXES
 
 <!-- tableau id=p189-t176 pages=189-190 -->
-189
+- **Titre** : 189
 
 | Missions concernées (programmes) la circulation et du stationnement routiers (programmes 751, 753, 754, 755) › Compte de commerce | Article(s) de la LOLF* | Observation d’affectation spéciale, qui dispose qu’un CAS est abondé par des recettes particulières qui sont, par nature, en lien direct avec les dépenses financées. | Commentaire profit d’actions liées à la sécurité routière, tandis que 39 % abondent le désendettement de l’État par un versement au profit du budget général (programme 755). Ce versement est contraire aux dispositions de l’article 21 de la LOLF : le désendettement de l’État ne présente pas de lien direct avec les amendes de la circulation. La LOLF interdit également tout versement au profit du budget général depuis un CAS, sauf dérogation expresse prévue par une loi de finances. Si cette dérogation est bien prévue chaque année en loi de finances pour le CAS Contrôle de la circulation et du stationnement routiers, son ampleur et son caractère réitéré depuis sa création ne respectent pas l’esprit de l’article 21 de la LOLF. › Les opérations de la subdivision « Gestion |
 | --- | --- | --- | --- |
@@ -3654,7 +3654,7 @@ ANNEXES
 191
 
 <!-- tableau id=p191-t194 pages=191 -->
-Tableau n° 40 : cas relatifs aux règles d’exécution
+- **Titre** : Tableau n° 40 : cas relatifs aux règles d’exécution
 
 | Missions concernées (programmes) › Mission Engagements financiers de l’État (programme 117) › Mission Sécurités | Articles de la LOLF* › 28, 29 | Infraction › Provision budgétaire (absence de décaissement) | Commentaire › Cette provision inscrite sur le programme 117 ne correspond à aucun décaissement et ne devrait donc pas être considérée comme une dépense au sens de la LOLF (cf. recommandation n°1) › Une absence de base juridique, déjà relevée lors de l’examen de l’exécution budgétaire de 2017 à 2024, affecte la dépense fiscale n°120-127 |
 | --- | --- | --- | --- |
@@ -3680,7 +3680,7 @@ Tableau n° 40 : cas relatifs aux règles d’exécution
 ANNEXES
 
 <!-- tableau id=p193-t176 pages=193 -->
-193
+- **Titre** : 193
 
 | Missions concernées (programmes) › Compte de concours financier | Articles de la LOLF* | Infraction › Non-respect de l’obligation de constater que toute échéance qui n’est pas honorée à la date prévue doit | Commentaire › Pour les prêts dont les échéances sont très anciennes, la Cour constate que le traitement des retards |
 | --- | --- | --- | --- |

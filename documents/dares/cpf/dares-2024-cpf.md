@@ -209,7 +209,7 @@ TABLEAU 1 | Les 10 premiers domaines en termes d’entrées
 en formation CPF en 2024
 
 <!-- tableau id=p003-t083 pages=3 -->
-En %
+- **Titre** : En %
 
 |  | Répartition › 2023 | Répartition › 2024 | Évolutions 2023-2024 › Validation avant le 02/05 | Évolutions 2023-2024 › Validation à partir du 02/05 | Évolutions 2023-2024 › Ensemble de l'année |
 | --- | --- | --- | --- | --- | --- |
@@ -236,7 +236,7 @@ En %
 | Autres | 17,1 | 15,5 | 6,2 | -14,9 | -5,6 |
 | Total | 100 | 100 | 37,8 | -18,9 | 4,2 |
 
-* Ces domaines sont retraités pour disposer de catégories homogènes dans le temps. Note : données 2023 révisées depuis la dernière publication « Le Compte personnel de formation en 2023 », Dares. Lecture : 22,3 % de l'ensemble des formations commencées en 2024 sont des permis de conduire de catégorie B, dont le nombre augmente de 1,7 % par rapport à 2023. Le nombre de formations au permis B commencées en 2024 et dont le dossier est validé avant le 2 mai 2024 (date d'entrée en vigueur de la PFO) augmente de 39,0 % par rapport à la même période en 2023. Champ : France ; entrées en formation CPF. Source : SI-CPF, extraction mars 2025 ; traitement Dares.
+- **Note** : * Ces domaines sont retraités pour disposer de catégories homogènes dans le temps. Note : données 2023 révisées depuis la dernière publication « Le Compte personnel de formation en 2023 », Dares. Lecture : 22,3 % de l'ensemble des formations commencées en 2024 sont des permis de conduire de catégorie B, dont le nombre augmente de 1,7 % par rapport à 2023. Le nombre de formations au permis B commencées en 2024 et dont le dossier est validé avant le 2 mai 2024 (date d'entrée en vigueur de la PFO) augmente de 39,0 % par rapport à la même période en 2023. Champ : France ; entrées en formation CPF. Source : SI-CPF, extraction mars 2025 ; traitement Dares.
 <!-- /tableau -->
 
 # La moitié des entrées en formation dans les transports

@@ -306,7 +306,7 @@ Les projets peuvent être réalisés :
 - en maîtrise d’ouvrage publique (MOP), en substitution de plusieurs contrats de partenariat abandonnés en 2013 ; pour les sites bénéficiant d’une dotation non consomptible, le financement est assuré grâce à la souscription d’un emprunt auprès de la Banque européenne d’investissement et de la Caisse des dépôts et consignation.
 
 <!-- tableau id=p011-t276 pages=11 -->
-Tableau 1 : Répartition des CP destinés à l’investissement ouverts en PLF 20191
+- **Titre** : Tableau 1 : Répartition des CP destinés à l’investissement ouverts en PLF 20191
 
 | Mission › Défense Justice Sécurités Culture Autres | CP ouverts en PLF 2019 Proportion des investissements (Md€) du BG › 11,67 77 % 0,68 5 % 0,55 4 % 0,38 3 % 1,83 12 % |
 | --- | --- |
@@ -496,7 +496,7 @@ Figure 9 : Comparaison des inventaires 2017 et 2018 hors programme NPNRU
 Inventaire 2018
 
 <!-- tableau id=p020-t372 pages=20 -->
-(352 projets)
+- **Titre** : (352 projets)
 
 |  | 42 projets qui auraient dû figurer à l’inventaire 2017 car ils étaient déjà à l’étude lors de l’inventaire de l’an dernier |  |
 | --- | --- | --- |
@@ -516,7 +516,7 @@ Inventaire 2017
 Bien qu’encore incomplet puisqu’il ne fait que très peu état de dépenses d’équipement ou de régénération des réseaux et mentionne peu de projets informatiques ou de recherche15, l’inventaire a permis de recenser 352 projets. Plus précisément, 376 fiches ont été reçues et exploitées mais 26 d’entre elles ont été éliminées. Ces fiches n’ont pas été retenues car elles concernaient des projets dont les travaux avaient commencé en 2017 ou parce que le financement apporté par l’État et ses établissements publics se révélait sous le seuil d’inventaire de 20 M€. La répartition par ministère des fiches entrant dans le champ de l’inventaire est la suivante :
 
 <!-- tableau id=p021-t266 pages=21 -->
-Tableau 2 : Nombre de projets d’investissement par ministère
+- **Titre** : Tableau 2 : Nombre de projets d’investissement par ministère
 
 |  | Ministère pilote |  | Nombre de fiches de l’inventaire › 2014 | Nombre de fiches de l’inventaire | Nombre de fiches de l’inventaire › 2015 | Nombre de fiches de l’inventaire | Nombre de fiches de l’inventaire › 2016 | Nombre de fiches de l’inventaire | Nombre de fiches de l’inventaire › 2017 | Nombre de fiches de l’inventaire | Nombre de fiches de l’inventaire › 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -539,9 +539,9 @@ Tableau 2 : Nombre de projets d’investissement par ministère
 | Ministère des Sports |  |  | 0 |  | 0 |  | 0 |  | 0 |  | 3 |
 |  | Total |  | 299 |  | 551 |  | 557 |  | 472 |  | 352 |
 |  | Total hors NPNRU |  | 298 |  | 551 |  | 341 |  | 356 |  | 352 |
-<!-- /tableau -->
 
-Source : Inventaire 2018 du SGPI Le nombre de projets déclarés est quasi-stable. Comme les années précédentes, la quasi-totalité des projets déclarés à l’inventaire fera appel au bâtiment (immobilier de bureaux, d’hôpitaux, d’universités, judiciaire, etc.) ou à des travaux publics (infrastructures de transport, extension du Très Haut Débit (THD)).
+- **Source** : Inventaire 2018 du SGPI Le nombre de projets déclarés est quasi-stable. Comme les années précédentes, la quasi-totalité des projets déclarés à l’inventaire fera appel au bâtiment (immobilier de bureaux, d’hôpitaux, d’universités, judiciaire, etc.) ou à des travaux publics (infrastructures de transport, extension du Très Haut Débit (THD)).
+<!-- /tableau -->
 
 [^15]: 15 Les normes internationales et européennes en matière de comptabilité nationale considèrent en effet depuis 2014 les dépenses de recherche et développement et donc les salaires des chercheurs comme des dépenses d’investissement et non plus des dépenses en consommations intermédiaires, ce qui a pour effet mécanique de relever le PIB. L’Insee a ainsi recalculé et relevé le PIB depuis 1950 pour tenir compte de cette convention dès l’adoption de la base 2010. Si les dépenses de R&D avaient été considérées comme un investissement par les porteurs de projets, certains programmes ou projets de recherche de grande ampleur seraient apparus à l’inventaire.
 
@@ -555,7 +555,7 @@ L’inventaire, sur la base des réponses reçues jusqu’au 12 octobre 2018, pe
 - les projets envisagés qui n’ont pas encore fait l’objet d’une décision de lancement des études, - les projets à l’étude, qui ont fait l’objet d’une décision de lancement des études mais pour lesquels aucune décision d’approbation n’a encore été prise, - les projets approuvés explicitement et encore en attente de leur réalisation (signature d’un ordre de service des travaux ou d’un contrat de type marché public global de performance (CREM) ou de partenariat (anciennement PPP)). Il est à noter que la catégorie des projets approuvés et en attente de réalisation comporte encore une forte diversité : dans le domaine des hôpitaux, les projets sont approuvés en même temps que leur plan de financement ; dans le domaine des transports, la déclaration d’utilité publique a pu être prononcée bien avant d’opter pour un mode de réalisation ou un plan de financement ; dans le domaine de la justice en revanche, les projets font l’objet d’une décision de financement avant même d’être approuvés. Le relativement faible nombre de fiches portant sur des projets qui sont encore en attente de lancement des études ne permet pas à l’inventaire de jouer pleinement son rôle de repérage du portefeuille des projets à l’étude.
 
 <!-- tableau id=p022-t363 pages=22 -->
-Tableau 3 : Nombre de projets d’investissement par degré de maturité au 30 juin 2018 et par ministère
+- **Titre** : Tableau 3 : Nombre de projets d’investissement par degré de maturité au 30 juin 2018 et par ministère
 
 | Nombre de projets Ministère pilote | envisagés | à l’étude | approuvés, encore en attente d’une décision de réalisation au 30 juin 2018 | Décision de réalisation prise au 1er semestre 2018 | Stade indéterminé ou programme avec tranches de maturité diverses |
 | --- | --- | --- | --- | --- | --- |
@@ -574,9 +574,9 @@ Tableau 3 : Nombre de projets d’investissement par degré de maturité au 30 j
 | Ministère de l’Enseignement supérieur, de la Recherche et de l’Innovation | 1 | 19 | 13 |  |  |
 | Ministère des Sports |  | 3 |  |  |  |
 | Total en nombre de projets et coût cumulé (M€) | 8 (1 Md€) | 157 (65 Md€) | 165 (56 Md€) | 17 (2 Md€) | 5 (1 Md€) |
-<!-- /tableau -->
 
-Source : Inventaire 2018 du SGPI Note de lecture : parmi les 13 projets d’investissement relevant du ministère de la Culture, l’un d’entre eux est simplement envisagé, 3 sont en cours d’étude mais pas encore approuvés, 7 ont été approuvés et attendent leur réalisation, 1 a été approuvé et est en cours de réalisation au 30 juin 2018 (il ne sera donc plus déclaré lors de l’inventaire 2019 des projets à l’étude). Enfin, un programme a été déclaré, dont certaines tranches sont achevées et d’autres sont encore à l’étude.
+- **Source** : Inventaire 2018 du SGPI Note de lecture : parmi les 13 projets d’investissement relevant du ministère de la Culture, l’un d’entre eux est simplement envisagé, 3 sont en cours d’étude mais pas encore approuvés, 7 ont été approuvés et attendent leur réalisation, 1 a été approuvé et est en cours de réalisation au 30 juin 2018 (il ne sera donc plus déclaré lors de l’inventaire 2019 des projets à l’étude). Enfin, un programme a été déclaré, dont certaines tranches sont achevées et d’autres sont encore à l’étude.
+<!-- /tableau -->
 
 <!-- p. 23 -->
 <!-- entete-page: PLF 2019 Évaluation des grands projets d’investissements publics INVENTAIRE DES PROJETS D’INVESTISSEMENT 23 -->
@@ -584,7 +584,7 @@ Source : Inventaire 2018 du SGPI Note de lecture : parmi les 13 projets d’inve
 Une précaution doit être prise : le questionnaire demande le montant total TTC du projet toutes dépenses confondues. Malgré la référence systématique au décret « Un projet d'investissement, matériel ou immatériel, constitue un ensemble cohérent et de nature à être mis en service ou exécuté sans adjonction », et le rappel que le coût d'un projet recouvre donc le coût des études, des travaux préparatoires, des travaux, de l'équipement, du foncier, du déménagement, etc., on observe une forte diversité sectorielle des pratiques. Si les hôpitaux déclarent maintenant la totalité des coûts TTC de leur projet (y compris foncier et équipement du nouveau bâtiment), il n’en n’est pas de même pour les transports en commun : les fiches donnent souvent un montant HT de travaux, aux conditions économiques parfois un peu anciennes et négligent parfois les dépenses d’investissement à la charge de l’exploitant futur (matériel roulant, atelier garage, équipements…). Ce manque d’homogénéité entre secteurs du périmètre et des unités utilisées explique que les coûts cumulés proposés doivent être considérés comme de simples ordres de grandeur.
 
 <!-- tableau id=p023-t300 pages=23 -->
-Tableau 4 : Nombre de projets d’investissement par degré de maturité au 30 juin 2018 et par région
+- **Titre** : Tableau 4 : Nombre de projets d’investissement par degré de maturité au 30 juin 2018 et par région
 
 | Nombre de projets Région | envisagés | à l’étude | approuvés, encore en attente d’une décision de réalisation au 30 juin 2018 | Décision de réalisation prise au 1er semestre 2018 | Stade indéterminé ou programme avec tranches de maturité diverses |
 | --- | --- | --- | --- | --- | --- |
@@ -610,9 +610,9 @@ Tableau 4 : Nombre de projets d’investissement par degré de maturité au 30 j
 | France entière | 1 | 10 |  | 1 |  |
 | Autres |  | 1 | 4 |  |  |
 | Total | 8 (1 Md€) | 157 (65 Md€) | 165 (56 Md€) | 17 (2 Md€) | 5 (1 Md€) |
-<!-- /tableau -->
 
-Source : Inventaire 2018 du SGPI
+- **Source** : Inventaire 2018 du SGPI
+<!-- /tableau -->
 
 ### 2.2. Les types d’évaluations réalisées selon le type de projets
 
@@ -624,7 +624,7 @@ L’inventaire permet de repérer les types d’évaluation disponibles en disti
 S’il est légitime que les projets envisagés ne fassent pas encore état de nombreuses évaluations, les informations sur les évaluations sont plus précises pour les projets à l’étude16 et a fortiori pour les projets approuvés17. À l‘exception des projets approuvés avant le 27 décembre 2013, l’application du décret devrait se traduire à terme par 100 % d’évaluations socio-économiques disponibles pour les projets approuvés. Lorsque les évaluations citées dataient de plus de dix ans, elles ont été arbitrairement considérées comme périmées. Les informations recueillies n’ont pas été vérifiées, et les interprétations données aux rubriques de la fiche inventaire sont encore un peu disparates. Aussi les scores des tableaux qui suivent sont-ils à interpréter avec prudence.
 
 <!-- tableau id=p024-t250 pages=24 -->
-Tableau 5 : Nombre et types d’études disponibles ou annoncées pour les projets d’investissement à l’étude ou approuvés
+- **Titre** : Tableau 5 : Nombre et types d’études disponibles ou annoncées pour les projets d’investissement à l’étude ou approuvés
 
 | Nombre d’études sur les projets à l’étude ou approuvés Domaine | Nombre de projets présents dans l’inventaire 2018 | avec une évaluation financière | avec une évaluation socio-économique complète | avec une évaluation des coûts induits | avec une évaluation environnementale |
 | --- | --- | --- | --- | --- | --- |
@@ -638,9 +638,9 @@ Tableau 5 : Nombre et types d’études disponibles ou annoncées pour les proje
 | dont ferroviaire | 39 | 13 | 36 | 34 | 28 |
 | … |  |  |  |  |  |
 | Ensemble des projets | 352 | 217 | 120 | 257 | 126 |
-<!-- /tableau -->
 
-Source : Inventaire 2018 du SGPI En se limitant aux ministères pour lesquels les projets sont les plus nombreux, et donc pour lesquels la « normalisation » du dossier d’évaluation socio-économique est plus urgente, deux profils se distinguent nettement :
+- **Source** : Inventaire 2018 du SGPI En se limitant aux ministères pour lesquels les projets sont les plus nombreux, et donc pour lesquels la « normalisation » du dossier d’évaluation socio-économique est plus urgente, deux profils se distinguent nettement :
+<!-- /tableau -->
 
 - S’agissant des transports, l’évaluation socio-économique et l’évaluation environnementale, généralement obligatoires, sont réalisées, notamment pour les projets de développement. En revanche, les évaluations financières ne sont généralement pas disponibles au moment de l’enquête publique, et le choix du mode de réalisation et de la programmation financière se fait par la suite.
 
@@ -688,7 +688,7 @@ Source : Inventaire 2018 du SGPI
 Tableau 6 : Profils des projets d’investissement déclarés à l’inventaire 2018 par ministère :
 
 <!-- tableau id=p027-t338 pages=27 -->
-mode de réalisation, coût, nombre de co-financeur
+- **Titre** : mode de réalisation, coût, nombre de co-financeur
 
 | Projets de l’inventaire 2018 Ministère pilote | Nombre | Mode de réalisation quand il est connu | Financement public* médian (M€ TTC) | Coût de projet médian (M€ TTC) | Nombre de co-financeurs médian |
 | --- | --- | --- | --- | --- | --- |
@@ -701,9 +701,9 @@ mode de réalisation, coût, nombre de co-financeur
 | Ministère de l’Enseignement supérieur, de la Recherche et de l’Innovation | 36 | 24 MOP 5 PPGP 2 PPP | 43 | 53 | 2 |
 | … |  |  |  |  |  |
 | Ensemble | 352 | 191 MOP 45 CR, CRM, CREM ou MPGP 3 PPP 8 concessions 23 DSP | 50 | 82 | 2 |
-<!-- /tableau -->
 
-Source : Inventaire 2018 du SGPI * par financement public, on entend financement cumulé de l’État, de ses établissements publics, des établissements publics de santé et des structures de coopération sanitaire.
+- **Source** : Inventaire 2018 du SGPI * par financement public, on entend financement cumulé de l’État, de ses établissements publics, des établissements publics de santé et des structures de coopération sanitaire.
+<!-- /tableau -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 Évaluation des grands projets d’investissements publics INVENTAIRE DES PROJETS D’INVESTISSEMENT PLF 2019 -->
@@ -729,7 +729,7 @@ Les infrastructures de transport pourraient sembler le domaine le plus pourvoyeu
 <!-- entete-page: PLF 2019 Évaluation des grands projets d’investissements publics INVENTAIRE DES PROJETS D’INVESTISSEMENT 29 -->
 
 <!-- tableau id=p029-t129 pages=29 -->
-Tableau 7 : Nombre de projets à venir en contre-expertise par ministère
+- **Titre** : Tableau 7 : Nombre de projets à venir en contre-expertise par ministère
 
 | Ministère pilote |  |
 | --- | --- |
@@ -751,9 +751,9 @@ Tableau 7 : Nombre de projets à venir en contre-expertise par ministère
 | Ministère des Outre-mer |  |
 | Ministère des Sports | 2 |
 | Total | 46 |
-<!-- /tableau -->
 
-Source : Inventaire 2018 du SGPI
+- **Source** : Inventaire 2018 du SGPI
+<!-- /tableau -->
 
 ### 2.6. Les échéances des projets
 
@@ -780,7 +780,7 @@ Après avoir rappelé quelques caractéristiques des projets qui ont donné lieu
 En cinq ans, 55 projets ont vu leur dossier d’évaluation socio-économique passer en contre-expertise.
 
 <!-- tableau id=p031-t243 pages=31 -->
-Tableau 8 : Répartition par domaine des contre-expertises réalisées au 30 juin 2018
+- **Titre** : Tableau 8 : Répartition par domaine des contre-expertises réalisées au 30 juin 2018
 
 | Projets contre-expertisés | 2013 (2e semestre) | 2014 | 2015 | 2016 | 2017 | 2018 (1er semestre) | Cumul | Montant médian des projets (M€) | Montant moyen des projets (M€) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -789,11 +789,10 @@ Tableau 8 : Répartition par domaine des contre-expertises réalisées au 30 jui
 | Enseignement supérieur et recherche | 0 | 8 | 2 | 0 | 0 | 0 | 10 | 178 | 368 |
 | Autres | 0 | 1 | 2 | 3 | 4 | 0 | 10 | 311 | 343 |
 | Total | 6 | 13 | 16 | 9 | 9 | 2 | 55 | 288 | 817 |
+
+- **Source** : Inventaire 2018 du SGPI
+- **Lecture** : la moitié des projets d’hôpitaux contre-expertisés présentait un coût inférieur à 193 M€, et la moyenne des coûts des projets d’hôpitaux contre-expertisés s’établit à 261 M€.
 <!-- /tableau -->
-
-Source : Inventaire 2018 du SGPI
-
-Note de lecture : la moitié des projets d’hôpitaux contre-expertisés présentait un coût inférieur à 193 M€, et la moyenne des coûts des projets d’hôpitaux contre-expertisés s’établit à 261 M€.
 
 Figure 14 : Nombre de projets contre-expertisés par domaine et par tranche de financement public envisagé
 
@@ -805,7 +804,7 @@ Source : Inventaire 2018 du SGPI Le tableau suivant caractérise les projets don
 <!-- entete-page: Évaluation des grands projets d’investissements publics : contre-expertises des évaluations des projets − PLF 2019 p. 32 -->
 
 <!-- tableau id=p032-t123 pages=32 -->
-Tableau 9 : Les contre-expertises organisées par le CGI puis SGPI de juillet 2017 à juillet 2018
+- **Titre** : Tableau 9 : Les contre-expertises organisées par le CGI puis SGPI de juillet 2017 à juillet 2018
 
 | Projet | Domaine | Dossier adressé au CGI/SGPI par | Selon le dossier déposé › Mode de réalisation | Selon le dossier déposé › Valeur actuelle nette (HT) | Selon le dossier déposé › Financement public* (M€ TTC) | Selon le dossier déposé › Coût total (M€ TTC) | Après contre-expertise indépendante › Nombre d’experts sollicités et compétences mobilisées | Après contre-expertise indépendante › Date de rendu de la contre-expertise | Après contre-expertise indépendante › Avis du CGI/SGPI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -816,7 +815,7 @@ Tableau 9 : Les contre-expertises organisées par le CGI puis SGPI de juillet 20
 | Projet de Groupement Hospitalier Nord-Essonne | Santé / Hôpitaux | DGOS | Marché global sectoriel | n.d. | 215 | 215 | 3 (offre de soins, immobilier et finance) | 30 janvier 2018 30 avril 2018 | Favorable sous réserve |
 | Projet de modernisation du CHRU de Brest | Santé / Hôpitaux | DGOS | MOP et CRM | n.d. | 192 | 192 | 3 (offre de soins, immobilier et finance) | 11 avril 2018 | Favorable sous réserve |
 
-* par financement public, on entend financement cumulé de l’État, de ses établissements publics, des établissements publics de santé et des structures de coopération sanitaire.
+- **Note** : * par financement public, on entend financement cumulé de l’État, de ses établissements publics, des établissements publics de santé et des structures de coopération sanitaire.
 <!-- /tableau -->
 
 <!-- p. 33 -->
@@ -874,10 +873,8 @@ Deux avancées substantielles ont été apportées cette année.
 | Tableau 9 : Les contre-expertises organisées par le CGI puis SGPI de juillet 2017 à juillet 2018 | 32 |
 <!-- /tableau -->
 
-## Liste des figures
-
 <!-- tableau id=p035-t357 pages=35 -->
-Liste des figures
+- **Titre** : Liste des figures
 
 |  |  |
 | --- | --- |

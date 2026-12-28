@@ -182,7 +182,6 @@ Supprimer ou atténuer certains régimes de faveur non pertinents : Proposition 
 
 <!-- p. 8 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 1 - -->
 
 ### INTRODUCTION
 
@@ -208,7 +207,6 @@ Aussi, par lettre du 28 juin 2025, les ministres chargés des affaires socia
 
 <!-- p. 9 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 2 - -->
 
 La mission intervient dans un contexte où le traitement par les pouvoirs publics de la rupture conventionnelle est sujet à débat. Depuis sa création en 2008, ce mode de rupture s’est fortement développé, suscitant des initiatives pour encadrer, par des prélèvements sociaux spécifiques, le régime social favorable qui lui est attaché, tandis que le traitement fiscal n’a pas évolué depuis sa création. À la date de rédaction du présent rapport, le projet de loi de financement de la sécurité sociale pour 2026 inclut également une mesure augmentant les prélèvements sur les indemnités de rupture de contrat de travail, avec un rendement attendu de 260 M€ de recettes supplémentaires.
 
@@ -238,7 +236,6 @@ La mission souhaite adresser ses remerciements à ses nombreux interlocuteurs qu
 
 <!-- p. 10 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 3 - -->
 
 #### 1. Le régime socio-fiscal des indemnités de rupture de contrat de travail est complexe, peu cohérent et parmi les plus favorables au sein des pays comparables
 
@@ -280,7 +277,6 @@ Par ailleurs, 811 000 ruptures, soit 24 % du total, ont donné lieu au verse
 
 <!-- p. 11 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 4 - -->
 
 Graphique 1 : Nombre et répartition par modalité des ruptures de CDI hors période d’essai
 
@@ -326,7 +322,6 @@ Le régime socio-fiscal dérogatoire est justifié, à l’origine12, par le fai
 
 <!-- p. 12 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 5 - -->
 
 Sept régimes socio-fiscaux13 sur les indemnités de rupture de contrat de travail peuvent être recensés, portant sur quatre types de prélèvements (cf. tableau 1), définis, pour ceux qui présentent un caractère dérogatoire, en référence au plafond annuel de la sécurité sociale (« PASS », égal à 47 100 € en 2025). De façon simplifiée14, les règles qui s’appliquent actuellement aux indemnités de rupture stricto sensu15 sont les suivantes :
 
@@ -355,7 +350,6 @@ Sept régimes socio-fiscaux13 sur les indemnités de rupture de contrat de trava
 
 <!-- p. 13 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 6 - -->
 
 -six PASS (soit 282 600 €) pour la rupture conventionnelle individuelle lorsque le salarié ne peut pas bénéficier d’une pension de retraite ; - cinq PASS (soit 235 500 €) pour la mise à la retraite ;
 
@@ -367,12 +361,11 @@ Sept régimes socio-fiscaux13 sur les indemnités de rupture de contrat de trava
 
 <!-- p. 14 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 7 - -->
 
 Tableau 1 : Synthèse des régimes d’exemptions fiscale et sociales et seuils applicables aux indemnités de rupture du contrat de travail et à la cessation
 
 <!-- tableau id=p014-t124 pages=14 -->
-des fonctions de dirigeant ou mandataire social et conditions d’application de la cotisation spécifique
+- **Titre** : des fonctions de dirigeant ou mandataire social et conditions d’application de la cotisation spécifique
 
 | Personne et situation de rupture | Personne et situation de rupture | Personne et situation de rupture | Exemption fiscale | Exemption fiscale | Exemption de cotisations sociales | Exemption de cotisations sociales | Exemption de CSG et CRDS › Montant | Exemption de CSG et CRDS › Plafond et | Contribution spécifique de 30 % sur l’assiette |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -390,9 +383,9 @@ des fonctions de dirigeant ou mandataire social et conditions d’application de
 | ›› | Démission ou départ à la retraite |  | 0 | - | 0 | - | 0 | - | N |
 | ›› Dirigeant ou mandataire | Cessation forcée |  | 3 PASS | 3 PASS | 2 PASS | 2 PASS > 5 PASS = CPE | 2 PASS | 2 PASS > 5 PASS = CPE | N |
 | ›› | Cessation volontaire |  | 0 | - | 0 | - | 0 | - | N |
-<!-- /tableau -->
 
-Source : mission. Notes de lecture : PASS : plafond annuel de la sécurité sociale ; CPE : contribution au premier euro ; PSE : plan de sauvegarde de l’emploi ; ILC : indemnité légale ou conventionnelle ; RAB : rémunération annuelle brute.  N.B : l’annexe I présente des cas types pour illustrer les régimes applicables.
+- **Source** : mission. Notes de lecture : PASS : plafond annuel de la sécurité sociale ; CPE : contribution au premier euro ; PSE : plan de sauvegarde de l’emploi ; ILC : indemnité légale ou conventionnelle ; RAB : rémunération annuelle brute. N.B : l’annexe I présente des cas types pour illustrer les régimes applicables.
+<!-- /tableau -->
 
 [^18]: 18 Sauf dans le cas où l’ILC dépasse 6 PASS, auquel cas elle est entièrement exemptée.
 
@@ -400,7 +393,6 @@ Source : mission. Notes de lecture : PASS : plafond annuel de la sécurité soci
 
 <!-- p. 15 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 8 - -->
 
 ##### 1.3. Le régime est complexe et comporte plusieurs incohérences
 
@@ -430,7 +422,6 @@ En matière sociale, les règles afférentes aux indemnités de rupture font par
 
 <!-- p. 16 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 9 - -->
 
 En matière fiscale en revanche, peu de contrôles sont réalisés sur les indemnités de rupture de contrat de travail. Si la correcte mise en œuvre du régime est vérifiée dans le cadre des contrôles d’entreprises par la DVNI, elle ne donne lieu qu’à un faible nombre de redressements (73 notifications représentant 13,4 M€ redressés en 2024).
 
@@ -462,7 +453,6 @@ Certaines modalités de rupture qui nécessitent l’accord du salarié et de l�
 
 <!-- p. 17 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 10 - -->
 
 ###### Enfin, plusieurs cas d’exemption totale apparaissent difficiles à justifier au regard des principes, dans la mesure où il n’est pas établi que les indemnités ont intégralement vocation à réparer un préjudice. C’est le cas :
 
@@ -494,7 +484,6 @@ Aussi, le législateur a-t-il instauré puis augmenté des prélèvements sur le
 
 <!-- p. 18 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 11 - -->
 
 Aussi, en 2025, coexistent :
 
@@ -534,7 +523,6 @@ Les définitions d’une dépense fiscale et d’une niche sociale, les données
 
 <!-- p. 19 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 12 - -->
 
 Du point de vue fiscal, seul le régime applicable à la rupture conventionnelle est considéré comme une dépense fiscale. La direction de la législation fiscale (DLF) justifie cette position par le fait que les autres modes de rupture ne constituent pas une exception à la norme fiscale — dont le principe est d’exempter la part des indemnités réparant un préjudice. En revanche, elle considère qu’il n’existe pas de préjudice à la rupture conventionnelle — celle-ci devant être acceptée par le salarié — de sorte que l’exemption partielle constitue une dépense fiscale.
 
@@ -564,7 +552,6 @@ Soumis à différentes limites méthodologiques et calculatoires, ces chiffrages
 
 <!-- p. 20 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 13 - -->
 
 Du point de vue fiscal, l’assiette exemptée n’intègre pas les montants exemptés au titre des mises à la retraite et de la rupture conventionnelle collective. De surcroît, l’application du taux marginal moyen de 10 %, qui est celui de l’ensemble de la population, constitue un minorant car les indemnités de rupture bénéficient plus particulièrement aux cadres et aux salariés avec une grande ancienneté (cf. section 4.1), dont le taux marginal d’imposition sur le revenu est plus élevé. De ce point de vue, la dépense fiscale est sous-estimée.
 
@@ -580,7 +567,6 @@ Source : Mission. N.B : La taille des blocs du graphique est fictive et ne refl�
 
 <!-- p. 21 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 14 - -->
 
 ##### 2.2. L’évaluation redressée de la dépense fiscale et de la niche sociale sur les indemnités de rupture est de 1,9 Md€, soit près de 50 % de plus que l’estimation actuelle
 
@@ -603,7 +589,7 @@ Les dépense fiscale et niche sociale sont estimées à 1 916 M€ par la missio
 Tableau 2 : Chiffrage de la niche sociale et de la dépense fiscale applicable aux ruptures de
 
 <!-- tableau id=p021-t525 pages=21 -->
-contrat de travail en 2024 selon la mission et selon les administrations (en M€)
+- **Titre** : contrat de travail en 2024 selon la mission et selon les administrations (en M€)
 
 | Mode de rupture | Estimations des administrations › Niche sociale | Estimations des administrations › Coût fiscal | Estimations des administrations › Total | Estimations de la mission › Niche sociale | Estimations de la mission › Coût fiscal | Estimations de la mission › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -613,15 +599,14 @@ contrat de travail en 2024 selon la mission et selon les administrations (en M�
 | Mise à la retraite | 10 | N.A. | 10 | 19 | 8 | 27 |
 | Contribution patronale sur la mise à la retraite |  | N.A. |  | -15 | N.A. | -15 |
 | Total | 1 100 | 279 | 1 379 | 1 493 | 423 | 1 916 |
-<!-- /tableau -->
 
-Source : ACOSS, sur la base des données DSN et d’un cahier des charges établi par la mission.
+- **Source** : ACOSS, sur la base des données DSN et d’un cahier des charges établi par la mission.
+<!-- /tableau -->
 
 [^31]: 31 L’absence de prélèvement au premier euro sur les indemnités de licenciement n’est pas considérée comme une dépense fiscale par la DLF car elle répare, au moins pour partie, un préjudice. Les recettes qui pourraient être attendues d’une fiscalisation au premier euro des indemnités de licenciement ont néanmoins été estimées par la mission à 478 M€.
 
 <!-- p. 22 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 15 - -->
 
 Proposition n° 1 [DLF, DSS, ACOSS] : Améliorer le chiffrage de la dépense fiscale et de la niche sociale. À cette fin : 1° inclure dans le coût de la dépense fiscale n° 120138 les ruptures conventionnelles collectives et les mises à la retraite ; 2° affiner le taux d’impôt sur le revenu pris en compte (en exploitant les données individuelles contenues dans la DSN) ; 3° pour le calcul du coût de la niche sociale, tenir compte de l’ensemble des indemnités versées ; 4° afficher, sans contraction des montants, les moindres recettes sur les ruptures conventionnelles et les recettes de la cotisation patronale spécifique.
 
@@ -647,7 +632,6 @@ Cependant, ces données présentent deux types de limites.
 
 <!-- p. 23 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 16 - -->
 
 - leur faible utilisation en raison du manque de fiabilité constaté. Si quelques données sont utilisées à des fins de gestion courante par France Travail34, le réseau des URSSAF ne les exploite pas à des fins de calcul des droits à sécurité sociale ni de contrôles automatisés. Aussi, il est compréhensible qu’aucune administration n’ait consacré de moyens significatifs à la fiabilisation de ces données.
 
@@ -673,7 +657,6 @@ En 2024, le coût de l’exemption des cotisations et contributions sociales rel
 
 <!-- p. 24 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 17 - -->
 
 - pour les mises à la retraite, les cotisations qui auraient dû être perçues nettes d’allègements généraux sont de 19 M€ ; le produit de la contribution est de 15 M€, ce qui conduit à estimer la niche à 4 M€.
 
@@ -707,7 +690,6 @@ Les modes de rupture du contrat de travail ont été diversifiés depuis 2000, n
 
 <!-- p. 25 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 18 - -->
 
 - la barémisation des indemnités légales de licenciement sans cause réelle et sérieuse prévue à l’article L. 1235-3 du code du travail37, qui a consisté à encadrer l’indemnité décidée par le juge entre des montants plancher et plafond exprimés en mois de salaire brut du salarié selon l’ancienneté dans l’entreprise.
 
@@ -761,7 +743,6 @@ L’évaluation de l’effet de la rupture conventionnelle sur le marché du tra
 
 <!-- p. 26 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 19 - -->
 
 - la création de la rupture conventionnelle n’est naturellement pas le seul évènement susceptible d’avoir modifié les mouvements sur le marché du travail dans les années récentes ; on peut citer à titre d’exemple l’instauration d’un barème pour les prud’hommes ou l’accompagnement accru (sous forme d’aides subventionnelles) de l’apprentissage ;
 - les enquêtes auprès des entreprises et des salariés sur la rupture conventionnelle sont rares. La
@@ -786,7 +767,6 @@ Source : Mission. Les articles sur lesquels s’appuie la mission sont cités en
 
 <!-- p. 27 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 20 - -->
 
 ###### 3.1.1. La rupture conventionnelle, notamment parce qu’elle s’est pour partie substituée à des démissions, a un coût pour les finances publiques et ses effets doivent être documentés
 
@@ -852,7 +832,6 @@ La mission n’ignore pas que la production statistique est soumise à des contr
 
 <!-- p. 28 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 21 - -->
 
 Proposition n° 4 [DARES, ACOSS] : Pour la DARES, mener une enquête statistique sur le recours aux ruptures conventionnelles, sur le modèle de celle de 2011. Pour l’ACOSS et la DARES, réaliser des publications régulières sur les modes de rupture de contrat de travail et les indemnités associées à partir des données du bloc 52 de la DSN.
 
@@ -873,7 +852,6 @@ Compte-tenu de la substituabilité des motifs de rupture, les différences de tr
 
 <!-- p. 29 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 22 - -->
 
 Lorsque la rupture présente un caractère fictif et destiné exclusivement à bénéficier de l’avantage fiscal, elle est constitutive d’un abus de droit : elle n’est alors pas opposable à l’administration, qui peut par ailleurs appliquer une pénalité de 80 % à l’occasion du redressement39. Cependant, la charge de la preuve lui incombe et est difficile à apporter en pratique40. De la même façon, lorsque le contribuable oppose à l’administration l’objet réparateur (du préjudice subi au titre de la rupture) des indemnités de rupture transactionnelle qu’il perçoit, il incombe à l’administration d’apporter la preuve que cet objet est inexact41 et l’évolution jurisprudentielle tend à faciliter ce type d’accord.
 
@@ -903,7 +881,6 @@ Ce constat ancien reste consensuel parmi les partenaires sociaux et les professi
 
 <!-- p. 30 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 23 - -->
 
 Pour les employeurs, le régime socio-fiscal de l’indemnité perçue est secondaire par rapport à la réduction de la conflictualité que permet la rupture conventionnelle et qu’illustre la réduction de 38 % du nombre d’affaires introduites aux prud’hommes entre 2008 et 202343. Aussi, l’assujettissement des indemnités de rupture conventionnelle au forfait social de 20 %, puis au prélèvement spécifique de 30 %, n’a pas été corrélé à une diminution du recours aux ruptures conventionnelles. Leur nombre a continué à croître sur la période (tant en valeur absolue qu’en part relative dans le nombre total de ruptures de contrat de travail)44. Selon l’enquête menée par Carry et Schoefer (2024) auprès de 210 directeurs des ressources humaines, 35 % jugeaient que le forfait social appliqué à la rupture conventionnelle avait joué un rôle dans le recours à un licenciement et seulement 10 % un rôle important.
 
@@ -939,7 +916,6 @@ Source : Mission.
 
 <!-- p. 31 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 24 - -->
 
 ##### 3.3. Le bénéfice du régime socio-fiscal est concentré sur des profils spécifiques
 
@@ -961,10 +937,9 @@ Source : Mission.
 
 <!-- p. 32 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 25 - -->
 
 <!-- tableau id=p032-t089 pages=32 -->
-Tableau 3 : Montants moyens des indemnités perçues en 2024 (en €)
+- **Titre** : Tableau 3 : Montants moyens des indemnités perçues en 2024 (en €)
 
 | Indicateur | Licenciement pour motif personnel | Rupture conventionnelle individuelle | Licenciement économique | Rupture conventionnelle collective | Mise à la retraite | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -978,9 +953,9 @@ Tableau 3 : Montants moyens des indemnités perçues en 2024 (en €)
 | Femme | 12 443 | 5 570 | 15 098 | 59 630 | 24 251 | 9 073 |
 | Homme | 20 572 | 7 181 | 18 082 | 80 877 | N.A. 24 251 42 956 34 696 t de la | 23 666 9 073 12 905 11 053 prévision de |
 | Total | 16 595 | 6 393 | 16 640 | 71 572 | 34 696 | 11 053 |
-<!-- /tableau -->
 
-Source : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’ACOSS.
+- **Source** : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’ACOSS.
+<!-- /tableau -->
 
 Du point de vue de l’employeur, la rupture conventionnelle est désormais un mode de rupture commun et il s’accompagne d’indemnités plus faibles. Alors que 61 % des ruptures de contrat de travail donnant lieu à exemption sont des ruptures conventionnelles, elles ne représentent que 35 % des indemnités versées dans ce cadre.
 
@@ -992,7 +967,6 @@ La concentration de la distribution des indemnités versées est très supérieu
 
 <!-- p. 33 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 26 - -->
 
 Graphique 5 : Répartition des indemnités perçues en 2024 selon leur montant
 
@@ -1035,7 +1009,6 @@ En synthèse, les plafonds n’affectent pas 66 % des indemnités versées et 98
 
 <!-- p. 34 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 27 - -->
 
 #### 4. La hausse de la contribution patronale ne présente pas de risque majeur, mais un rendement au moins similaire et mieux ciblé peut être atteint en donnant de la cohérence aux différents prélèvements
 
@@ -1061,7 +1034,6 @@ Proposition n° 5 [DSS, DLF] : Privilégier une mesure d’élargissement de l�
 
 <!-- p. 35 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 28 - -->
 
 ##### 4.2. Une réduction de l’assiette exemptée fiscalement permettrait d’atteindre le même rendement tout en concentrant les effets sur les indemnités les plus élevées et en simplifiant le dispositif
 
@@ -1097,7 +1069,6 @@ Le calcul a été réalisé en tenant compte de l’ensemble des recettes suppl�
 
 <!-- p. 36 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 29 - -->
 
 ###### Il en résulte que les rendements associés aux différents scénarios sont de :
 
@@ -1114,7 +1085,7 @@ Le tableau 4 présente la répartition des montants par scénario entre la Sécu
 Tableau 4 : Recettes supplémentaires pour les administrations publiques selon les scénarios
 
 <!-- tableau id=p036-t250 pages=36 -->
-étudiés (en M€)
+- **Titre** : étudiés (en M€)
 
 | Type de prélèvement | Indemnité conventionnelle | 1 PASS | 2 PASS | Relèvement de la contribution |
 | --- | --- | --- | --- | --- |
@@ -1123,9 +1094,9 @@ Tableau 4 : Recettes supplémentaires pour les administrations publiques selon l
 | ASSO (hors PLFSS) | 88 | 136 | 0 | 0 |
 | Total sphère sociale | 318 | 495 | 0 | 279 |
 | Total | 470 | 684 | 99 | 279 |
-<!-- /tableau -->
 
-Source : Mission ; extractions du bloc 52 de la DSN de l’année 2024 opérée par la direction des statistiques, des études et de la prévision de l’ACOSS. Note : Le chiffrage des prélèvements sociaux inclut les cotisations chômages et retraites complémentaires, qui ne sont pas dans le périmètre du PLFSS. Les chiffrages sont réalisés à comportements inchangés.
+- **Source** : Mission ; extractions du bloc 52 de la DSN de l’année 2024 opérée par la direction des statistiques, des études et de la prévision de l’ACOSS. Note : Le chiffrage des prélèvements sociaux inclut les cotisations chômages et retraites complémentaires, qui ne sont pas dans le périmètre du PLFSS. Les chiffrages sont réalisés à comportements inchangés.
+<!-- /tableau -->
 
 ##### 4.3. Les prélèvements supplémentaires simulés dans les scénarios affectent des catégories différentes de salariés et d’entreprises
 
@@ -1137,12 +1108,11 @@ L’effet des scénarios sur les salariés selon la taille de leur entreprise, l
 
 <!-- p. 37 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 30 - -->
 
 Tableau 5 : Prélèvement supplémentaire pesant sur la catégorie selon le scénario évalué par la
 
 <!-- tableau id=p037-t101 pages=37 -->
-mission, en pourcentage des indemnités brutes reçues en 2024
+- **Titre** : mission, en pourcentage des indemnités brutes reçues en 2024
 
 | Catégorie | Montant des indemnités brutes perçues | Prélèvement supplémentaire pesant sur la catégorie, en pourcentage des indemnités brutes reçues en 2024 › Indemnité conventionnelle | Prélèvement supplémentaire pesant sur la catégorie, en pourcentage des indemnités brutes reçues en 2024 › 1 PASS | Prélèvement supplémentaire pesant sur la catégorie, en pourcentage des indemnités brutes reçues en 2024 › 2 PASS | Prélèvement supplémentaire pesant sur la catégorie, en pourcentage des indemnités brutes reçues en 2024 › Contribution |
 | --- | --- | --- | --- | --- | --- |
@@ -1160,9 +1130,9 @@ mission, en pourcentage des indemnités brutes reçues en 2024
 | Femmes | 3 419 | 5,0 % | 6,7 % | 0,8 % | 3,5 % |
 | Hommes | 5 511 | 5,6 % | 8,6 % | 1,5 % | 2,9 % |
 | Total | 8 955 | 5,4 % | 7,9 % | 1,2 % | 3,1 % |
-<!-- /tableau -->
 
-Source : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’ACOSS.
+- **Source** : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’ACOSS.
+<!-- /tableau -->
 
 Le prélèvement est aussi différemment réparti entre employeur et salarié suivant les scénarios (cf. tableau 6, tableau 7) :
 
@@ -1178,32 +1148,31 @@ Le coût des prélèvements supplémentaires peut néanmoins être effectivement
 
 <!-- p. 38 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 31 - -->
 
 Tableau 6 : Répartition des prélèvements supplémentaires entre salariés et employeurs (en
 
 <!-- tableau id=p038-t101 pages=38 -->
-M€)
+- **Titre** : M€)
 
 | Sujet du prélèvement | Indemnité conventionnelle | 1 PASS | 2 PASS | Contribution patronale |
 | --- | --- | --- | --- | --- |
 | Salarié | 350 | 484 | 99 | 0 |
 | Employeur | 119 | 201 | 0 | 279 |
 | Total | 470 | 684 | 99 | 279 |
+
+- **Source** : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’ACOSS.
 <!-- /tableau -->
 
-Source : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’ACOSS.
-
 <!-- tableau id=p038-t215 pages=38 -->
-Tableau 7 : Répartition des prélèvements supplémentaires entre salariés et employeurs (en %)
+- **Titre** : Tableau 7 : Répartition des prélèvements supplémentaires entre salariés et employeurs (en %)
 
 | Sujet du prélèvement | Indemnité conventionnelle | 1 PASS | 2 PASS | Contribution patronale |
 | --- | --- | --- | --- | --- |
 | Salarié | 75 % | 71 % | 100 % | 0 % |
 | › Employeur | 25 % | 29 % | 0 % | 100 % |
-<!-- /tableau -->
 
-Source : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’ACOSS.
+- **Source** : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’ACOSS.
+<!-- /tableau -->
 
 ##### 4.4. Des pistes complémentaires visent à lutter contre certaines stratégies d’optimisation fiscale et à remettre en cause les avantages spécifiques à certaines formes de rupture
 
@@ -1225,7 +1194,6 @@ Les traitements favorables réservés à ces indemnités n’apparaissent par ai
 
 <!-- p. 39 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 32 - -->
 
 - il pourrait être précisé dans le même article que pour le calcul des exemptions applicables en cas de licenciement, de mise à la retraite ou de rupture conventionnelle, les indemnités versées dans le cadre d’une conciliation, d’une transaction ou d’un arbitrage s’ajoutent aux indemnités de licenciement, mise à la retraite ou rupture conventionnelle stricto sensu. La rédaction retenue gagnerait à prévoir que le fait que la transaction porte sur l’exécution ou la rupture du contrat de travail et le chef de préjudice visé par l’indemnité sont indifférents.
 
@@ -1244,7 +1212,6 @@ Les régimes applicables aux salariés en âge de prendre leur retraite sont hé
 
 <!-- p. 40 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 33 - -->
 
 Proposition n° 7 [DLF, DSS] : Harmoniser le traitement fiscal et social des indemnités de rupture pour les salariés en âge de bénéficier d’une pension de retraite selon que la rupture est une rupture conventionnelle, un départ à la retraite ou une mise à la retraite.
 
@@ -1282,12 +1249,9 @@ Axel Gillot
 
 <!-- p. 41 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: - 34 - -->
-
-### LISTE DES SIGLES ET ACRONYMES
 
 <!-- tableau id=p041-t126 pages=41 -->
-LISTE DES SIGLES ET ACRONYMES
+- **Titre** : LISTE DES SIGLES ET ACRONYMES
 
 | Acronyme ou sigle | Signification |
 | --- | --- |
@@ -1387,7 +1351,6 @@ ANNEXE I : CADRE JURIDIQUE DU RÉGIME D’EXONÉRATION FISCAL ET SOCIAL ANNEXE I
 
 <!-- p. 47 -->
 <!-- entete-page: Annexe I 1 -->
-<!-- pied-page: - 1 - -->
 
 #### 1. Les modalités de rupture du contrat de travail se sont diversifiées, dans un cadre législatif incitatif aux ruptures d’un commun accord
 
@@ -1411,7 +1374,6 @@ Enfin, n’est pas évoquée la situation des mandataires sociaux que la loi (co
 
 <!-- p. 48 -->
 <!-- entete-page: 2 Annexe I -->
-<!-- pied-page: - 2 - -->
 
 ###### 1.1.1. La rupture à l’initiative du salarié demeure la modalité de rupture de CDI la plus fréquente
 
@@ -1441,7 +1403,6 @@ Le licenciement peut être justifié par un motif personnel ou par un motif éco
 
 <!-- p. 49 -->
 <!-- entete-page: Annexe I 3 -->
-<!-- pied-page: - 3 - -->
 
 ###### 1.1.2.1.1. Le licenciement pour motif personnel est la principale forme de licenciement
 
@@ -1467,7 +1428,6 @@ Le licenciement pour motif économique trouve son origine dans la situation de l
 
 <!-- p. 50 -->
 <!-- entete-page: 4 Annexe I -->
-<!-- pied-page: - 4 - -->
 
 Le régime du licenciement, structuré notamment par la loi n° 2013-504 du 14 juin 2013 relative à la sécurisation de l’emploi, comporte des garanties de procédure et de fond dont le contenu varie selon la taille de l’entreprise et le nombre de personnes licenciées.
 
@@ -1495,7 +1455,6 @@ Le licenciement peut être contesté devant le juge.
 
 <!-- p. 51 -->
 <!-- entete-page: Annexe I 5 -->
-<!-- pied-page: - 5 - -->
 
 En l’absence d’une cause réelle et sérieuse, le licenciement est considéré comme abusif. Le juge peut ordonner la réintégration ou, dans le cas où celle-ci est refusée par l’une des deux parties, octroyer une indemnité au salarié. Depuis l’ordonnance n° 2017-1387 du 22 septembre 2017 relative à la prévisibilité et à la sécurisation des relations de travail, le montant de l’indemnité est encadré (plafond et plancher) en fonction de la durée d’emploi du salarié. Elle ne peut en aucun cas dépasser vingt mois de salaire16. Ces limites s’appliquent également en cas de prise d’acte justifiée ou de résiliation judiciaire aux torts de l’employeur (cf. 1.1.1 ci-dessus).
 
@@ -1527,7 +1486,6 @@ Dès lors qu’un salarié a atteint l’âge de 70 ans, l’employeur peut le m
 
 <!-- p. 52 -->
 <!-- entete-page: 6 Annexe I -->
-<!-- pied-page: - 6 - -->
 
 Dans les deux cas, l’employeur est tenu de respecter un préavis et le salarié a droit à une indemnité au moins égale à l’indemnité légale de licenciement.
 
@@ -1559,7 +1517,6 @@ La rupture conventionnelle collective26 a été introduite dans le droit par l�
 
 <!-- p. 53 -->
 <!-- entete-page: Annexe I 7 -->
-<!-- pied-page: - 7 - -->
 
 Elle s’inscrit obligatoirement dans le cadre d’un accord collectif, soumis à validation de l’administration. Sa mise en œuvre passe par la conclusion d’une convention individuelle de rupture avec chacun des salariés concernés, qui emporte rupture d’un commun accord du contrat de travail. Les salariés bénéficient alors d’une indemnité de rupture calculée dans les conditions prévues par l’accord collectif.
 
@@ -1589,7 +1546,6 @@ En cas de litige nés de l’exécution du contrat de travail (rémunération de
 
 <!-- p. 54 -->
 <!-- entete-page: 8 Annexe I -->
-<!-- pied-page: - 8 - -->
 
 La transaction n’est pas une modalité de rupture du contrat de travail, elle intervient nécessairement après la rupture. En pratique, même si une transaction peut être conclue quel que soit le mode de rupture du contrat de travail, la transaction intervient essentiellement après un licenciement, plus rarement après une rupture conventionnelle.
 
@@ -1613,7 +1569,6 @@ Les ruptures conventionnelles sont le troisième type de rupture de contrat de t
 
 <!-- p. 55 -->
 <!-- entete-page: Annexe I 9 -->
-<!-- pied-page: - 9 - -->
 
 Les départs en retraite constituent le quatrième type de rupture de contrat de travail le plus fréquent. Ils sont stables en nombre depuis 2008 (258 000 contre 235 000 en 2024), mais leur part dans le total des ruptures diminue (passant de 10 % en 2008 à 7 % en 2024).
 
@@ -1646,7 +1601,7 @@ Départs en retraite après un CDI Sorties pour autre motif de CDI
 Source : DARES, base « mouvements de main-d’œuvre », consultée le 25 juillet 2025.
 
 <!-- tableau id=p055-t460 pages=55 -->
-Tableau 1 : Évolution des sorties d’emplois à durée indéterminée dans le secteur privé
+- **Titre** : Tableau 1 : Évolution des sorties d’emplois à durée indéterminée dans le secteur privé
 
 | Année | Démissions de CDI | Ruptures conventionnelles de CDI | Licenciements économiques de CDI | Licenciements non économiques de CDI | Départs en retraite après un CDI | Sorties pour autre motif de CDI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1668,13 +1623,12 @@ Tableau 1 : Évolution des sorties d’emplois à durée indéterminée dans le 
 | 2022 | 1 925 185 | 503 465 | 94 833 | 625 665 | 251 216 | 119 776 |
 | 2023 | 1 968 564 | 514 854 | 81 921 | 517 779 | 238 547 | 138 074 |
 | 2024 | 1 851 333 | 514 627 | 75 893 | 507 011 | 235 170 | 148 618 |
-<!-- /tableau -->
 
-Source : DARES, base « mouvements de main-d’œuvre », consultée le 25 juillet 2025.
+- **Source** : DARES, base « mouvements de main-d’œuvre », consultée le 25 juillet 2025.
+<!-- /tableau -->
 
 <!-- p. 56 -->
 <!-- entete-page: 10 Tableau 2 : Part des types de rupture de contrat de travail dans le secteur privé dans le total des sorties d’emplois à durée indéterminée Annexe I -->
-<!-- pied-page: - 10 - -->
 
 <!-- tableau id=p056-t101 pages=56 -->
 | Année | Démissions de CDI | Ruptures conventionnelles de CDI | Licenciements économiques de CDI | Licenciements non économiques de CDI | Départs en retraite après un CDI | Sorties pour autre motif de CDI |
@@ -1697,9 +1651,9 @@ Source : DARES, base « mouvements de main-d’œuvre », consultée le 25 j
 | 2022 | 55 % | 14 % | 3 % | 18 % | 7 % | 3 % |
 | 2023 | 57 % | 15 % | 2 % | 15 % | 7 % | 4 % |
 | 2024 | 56 % | 15 % | 2 % | 15 % | 7 % | 4 % |
-<!-- /tableau -->
 
-Source : DARES, base « mouvements de main-d’œuvre », consultée le 25 juillet 2025.
+- **Source** : DARES, base « mouvements de main-d’œuvre », consultée le 25 juillet 2025.
+<!-- /tableau -->
 
 ###### 1.2.2. Les procédures collectives, en baisse jusqu’ à une période récente, incluent dans un peu plus d’un tiers des cas des dispositifs de départs négociés
 
@@ -1711,7 +1665,6 @@ Le dispositif de rupture conventionnelle collective (RCC) ne concerne pour sa pa
 
 <!-- p. 57 -->
 <!-- entete-page: Graphique 2 : Évolution du nombre des PSE et du nombre des suppressions d’emplois prévues Annexe I par les PSE 11 -->
-<!-- pied-page: - 11 - -->
 
 900
 
@@ -1762,7 +1715,7 @@ Tableau 3 : Nombre de suppressions d’emplois prévues dans le cadre d’un PSE
 prévoit uniquement des licenciements, uniquement des départs volontaires ou les deux
 
 <!-- tableau id=p057-t408 pages=57 -->
-modalités
+- **Titre** : modalités
 
 | Nature du plan | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- |
@@ -1770,13 +1723,12 @@ modalités
 | Départs volontaires uniquement | 4 345 | 1 335 | 1 317 | 1 626 |
 | Mixte | 36 513 | 6 672 | 11 551 | 18 067 |
 | Total | 63 311 | 23 104 | 36 574 | 55 084 |
-<!-- /tableau -->
 
-Source : DARES/ DGEFP - SI RUPCO. Les données ne sont pas disponibles avant 2021.
+- **Source** : DARES/ DGEFP - SI RUPCO. Les données ne sont pas disponibles avant 2021.
+<!-- /tableau -->
 
 <!-- p. 58 -->
 <!-- entete-page: 12 Annexe I -->
-<!-- pied-page: - 12 - -->
 
 Graphique 3 : Évolution du nombre des RCC et du nombre des suppressions d’emplois prévues
 
@@ -1838,7 +1790,6 @@ Source : DARES, « dispositifs publics d’accompagnement des restructurations �
 
 <!-- p. 59 -->
 <!-- entete-page: Annexe I 13 -->
-<!-- pied-page: - 13 - -->
 
 ###### Les indemnités peuvent être versées selon plusieurs temporalités :
 
@@ -1868,7 +1819,6 @@ Cette première catégorie de motivations inclut donc la réparation des préjud
 
 <!-- p. 60 -->
 <!-- entete-page: 14 Annexe I -->
-<!-- pied-page: - 14 - -->
 
 2° D’autre part, les indemnités peuvent avoir pour objet de compenser un préjudice extrapatrimonial33 subi par le salarié ou mandataire. Ce préjudice peut être consubstantiel à la rupture du contrat : angoisse consécutive à la perte d’emploi, perte de chance et incertitude quant au fait de disposer à nouveau d’une rémunération à l’avenir34, perte de statut social qu’entraîne le chômage, etc. Il peut également être lié aux conditions mêmes de la rupture : tel est le cas par exemple des indemnités versées en cas de non-respect des procédures de licenciement, en cas de licenciement sans cause réelle ni sérieuse, etc.
 
@@ -1892,7 +1842,6 @@ Les principes généraux d’assujettissement à l’impôt sur le revenu, aux c
 
 <!-- p. 61 -->
 <!-- entete-page: Annexe I 15 -->
-<!-- pied-page: - 15 - -->
 
 En matière fiscale, selon la jurisprudence constante du Conseil d’État, « toute somme perçue d’un employeur à l’occasion de la rupture du contrat de travail constitu[ait] une rémunération imposable, à l’exception de la partie de l’indemnité versée pour réparer des préjudices autres que la perte de salaire36 ». Étaient donc assujettis aux différentes catégories de prélèvements obligatoires l’ensemble des versements constituant un élément de la rémunération ou la compensation d’une perte de rémunération ou de droits. En revanche, les indemnités réparant un préjudice extrapatrimonial n’étaient pas assujetties.
 
@@ -1924,7 +1873,6 @@ En revanche, la jurisprudence de la Cour de cassation en matière de cotisations
 
 <!-- p. 62 -->
 <!-- entete-page: 16 Annexe I -->
-<!-- pied-page: - 16 - -->
 
 ##### 2.2. Depuis 2000, la loi fixe des règles de détermination des assiettes fiscales et sociales, qui dépendent de la qualification de l’indemnité et du mode de rupture
 
@@ -1946,7 +1894,6 @@ En matière d’impôt sur le revenu et de cotisations sociales (art. 80 duodeci
 
 <!-- p. 63 -->
 <!-- entete-page: Annexe I 17 -->
-<!-- pied-page: - 17 - -->
 
 À cette occasion, les régimes d’exemption d’impôt sur le revenu et de cotisations sociales prévus en fonction du mode de rupture ont ainsi été fixés :
 
@@ -1975,7 +1922,6 @@ En matière de CSG et de CRDS (art. L. 136-2 du code de la sécurité sociale 
 
 <!-- p. 64 -->
 <!-- entete-page: 18 Annexe I -->
-<!-- pied-page: - 18 - -->
 
 Conformément à l’article 83 du CGI, les cotisations sociales salariales acquittées au titre des indemnités de rupture sont déductibles des revenus pour le calcul de l’impôt sur le revenu, en sus des exemptions précédemment décrites. Il en va de même, conformément à l’article 154 quinquies du CGI, d’une fraction de la CSG.
 
@@ -2009,7 +1955,6 @@ Sous ces réserves, le législateur est souverain pour établir ces règles. À 
 
 <!-- p. 65 -->
 <!-- entete-page: Annexe I 19 -->
-<!-- pied-page: - 19 - -->
 
 Ainsi, saisi des règles d’assujettissement des indemnités de rupture du contrat de travail établies par le législateur en 2000, le Conseil constitutionnel a explicitement jugé « qu’aucun principe ou règle de valeur constitutionnelle n’interdit de façon générale et absolue l’imposition de sommes versées à titre d’indemnités ; qu’il était loisible au législateur de prévoir l’imposition des indemnités versées à l’occasion de la cessation de fonctions, à condition de prendre en compte les capacités contributives des intéressés50 ». Au cours des délibérations, le rapporteur, M. Georges Abadie, exposait en particulier qu’« il est […] loisible au législateur — et il existe à cet égard de nombreux précédents — de prévoir l’imposition d’indemnités, dès lors que, ce faisant, il ne crée pas de rupture caractérisée de l’égalité devant les charges publiques, ne méconnaît pas le principe d’égalité devant l’impôt et se fonde sur des critères objectifs et rationnels ». D’autres dispositions conduisent d’ailleurs à fiscaliser des produits perçus par des ménages ayant le caractère de dommages-intérêts : tel est le cas des dommages-intérêts servis sous forme de rente (art. 79 du CGI) ou des dommages-intérêts servis en capital, fixés par décision de justice et dont le montant excède 1 M€ (art. 80 du CGI).
 
@@ -2039,7 +1984,6 @@ Les principes décrits précédemment n’ont pas été modifiés depuis 2000. E
 
 <!-- p. 66 -->
 <!-- entete-page: 20 Annexe I -->
-<!-- pied-page: - 20 - -->
 
 - l’indemnité prononcée en cas de nullité de la procédure de licenciement économique (art. L. 1235-11), de non-respect des procédures de consultation des représentants du personnel ou d’information de l’autorité administrative (art. L. 1235-12) ou des priorités de réembauche (art. L. 1235-13) ;
 - l’indemnité versée à la suite de l’annulation d’une décision d’homologation ou de validation de l’accord collectif conclu dans le cadre d’un licenciement collectif (art. L. 1235-16) ;
@@ -2067,7 +2011,6 @@ En outre, pour contraindre les indemnités de rupture les plus élevées (« par
 
 <!-- p. 67 -->
 <!-- entete-page: Annexe I 21 -->
-<!-- pied-page: - 21 - -->
 
 Dans les deux cas, plafond et seuil sont appréciés en faisant masse des indemnités perçues à l’occasion de la rupture du contrat de travail, y compris celles dont la finalité est d’indemniser un préjudice extrapatrimonial, et ce quelle que soit la temporalité du versement.
 
@@ -2091,7 +2034,6 @@ Depuis la loi de financement de la Sécurité sociale rectificative pour 2023, l
 
 <!-- p. 68 -->
 <!-- entete-page: 22 Annexe I -->
-<!-- pied-page: - 22 - -->
 
 Cet alignement persiste en matière fiscale, mais a connu des aménagements en matière sociale. Ainsi, en 2013, le forfait social au taux de 20 % (art. L. 137-15 du CSS) a ainsi été appliqué à la partie exemptée de cotisations sociales des indemnités versées à l’occasion de la rupture conventionnelle56. Cet assujettissement était motivé par des objectifs de rendement et justifié par le caractère amiable de la rupture, ne justifiant pas un traitement socio-fiscal aussi favorable que le licenciement57.
 
@@ -2103,12 +2045,11 @@ Par ailleurs, l’extension par la loi du cadre de la rupture conventionnelle à
 
 <!-- p. 69 -->
 <!-- entete-page: Annexe I 23 -->
-<!-- pied-page: - 23 - -->
 
 Tableau 4 : Synthèse des régimes d’exemption et seuils applicables aux indemnités de rupture du contrat de travail et à la cessation forcée des fonctions
 
 <!-- tableau id=p069-t107 pages=69 -->
-de dirigeant ou mandataire social et conditions d’application de la cotisation spécifique
+- **Titre** : de dirigeant ou mandataire social et conditions d’application de la cotisation spécifique
 
 | Personne et situation de rupture | Personne et situation de rupture | Personne et situation de rupture | Exemption fiscale | Exemption fiscale | Exemption de cotisations sociales › Montant | Exemption de cotisations sociales | Exemption de CSG et CRDS › Montant | Exemption de CSG et CRDS › Plafond et seuil de CPE | Contribution spécifique de 30 % sur l’assiette |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2125,9 +2066,9 @@ de dirigeant ou mandataire social et conditions d’application de la cotisation
 | ›› | Démission |  | 0 | - | 0 | - | 0 | - | N |
 | ›› Dirigeant ou mandataire | Cessation forcée |  | 3 PASS | 3 PASS | 2 PASS | 2 PASS > 5 PASS = CPE | 2 PASS | 2 PASS > 5 PASS = CPE | N |
 | ›› | Cessation volontaire |  | 0 | - | 0 | - | 0 | - | N |
-<!-- /tableau -->
 
-Source : mission. Notes de lecture : PASS : plafond annuel de la sécurité sociale ; CPE : contribution au premier euro ; PSE : plan de sauvegarde de l’emploi ; ILC : indemnité légale ou conventionnelle.
+- **Source** : mission. Notes de lecture : PASS : plafond annuel de la sécurité sociale ; CPE : contribution au premier euro ; PSE : plan de sauvegarde de l’emploi ; ILC : indemnité légale ou conventionnelle.
+<!-- /tableau -->
 
 [^58]: 58 Sauf dans le cas où l’ILC dépasse 6 PASS, auquel cas elle est entièrement exemptée.
 
@@ -2135,7 +2076,6 @@ Source : mission. Notes de lecture : PASS : plafond annuel de la sécurité soci
 
 <!-- p. 70 -->
 <!-- entete-page: 24 Annexe I -->
-<!-- pied-page: - 24 - -->
 
 ##### 2.3. Le dispositif résultant de ces évolutions conduit à des divergences des assiettes fiscale et sociale et à des différences de traitement en fonction du mode de rupture
 
@@ -2167,7 +2107,6 @@ Par exception, sont exemptées les indemnités suivantes :
 
 <!-- p. 71 -->
 <!-- entete-page: Annexe I 25 -->
-<!-- pied-page: - 25 - -->
 
 Les montants imposables correspondants sont déclarés dans la cédule des traitements et salaires en vue de leur inclusion dans le revenu net global (RNG) après déduction des frais professionnels. Ce revenu net global est imposé au barème de l’impôt sur le revenu et des prélèvements associés au taux de 0 à 49 % selon le revenu par part du foyer fiscal. Il peut bénéficier du système de quotient prévu pour les revenus exceptionnels par l’article 163-0 A du CGI.
 
@@ -2195,7 +2134,6 @@ L’assiette assujettie aux cotisations sociales est prise en compte pour le cal
 
 <!-- p. 72 -->
 <!-- entete-page: 26 Annexe I -->
-<!-- pied-page: - 26 - -->
 
 Sont en principe assujetties à CSG et CRDS l’ensemble des indemnités de rupture du contrat de travail ou du mandat social, aux taux respectifs de 9,2 % et 0,5 %. Toutefois, la fraction des indemnités qui sont prévues par la loi, par un accord national professionnel ou interprofessionnel ou par une convention collective et qui sont exemptées fiscalement est exclue de l’assiette dans la limite de 2 PASS (94 200 € en 2025). Autrement dit, sont exemptées dans la limite de 2 PASS :
 
@@ -2231,7 +2169,6 @@ M. A quitte son entreprise dans le cadre d’un plan de départ volontaire négo
 
 <!-- p. 73 -->
 <!-- entete-page: Annexe I 27 -->
-<!-- pied-page: - 27 - -->
 
 En matière d’IR : l’assiette assujettie brute est de 4 000 € (indemnités compensatrices de prévis et indemnités compensatrices de congés payés). Les 11 000 € d’indemnités de départ volontaire sont intégralement exemptées. De cette assiette brute seront encore déduites les cotisations sociales à la charge du salarié et une fraction de la CSG acquittés sur les revenus imposables. En matière de cotisations sociales : de la même façon, l’assiette assujettie est de 4 000 € (indemnités compensatrices de prévis et indemnités compensatrices de congés payés). Les cotisations payées sur cette assiette sont créatrices de droits à l’assurance retraite et à la retraite complémentaire selon les mêmes règles que celles applicables à la rémunération principale. Elles ne sont pas créatrices de droits au chômage. Les 11 000€ d’indemnités de départ volontaire, étant sous le seuil de 2 PASS, sont intégralement exemptées. En matière de CSG et CRDS : seule est exemptée la fraction exemptée de l’assiette de l’IR qui ne dépasse pas le montant prévu par la loi et la convention collective. Sont donc assujettis, outre les 4 000 € d’indemnités compensatrices de préavis et congés payés, les 3 000 € d’indemnités supraconventionnelles, soit une assiette de 7 000 €.
 
@@ -2251,7 +2188,6 @@ Mme B négocie avec son employeur une rupture conventionnelle individuelle. Pré
 
 <!-- p. 74 -->
 <!-- entete-page: 28 Encadré 3 : Licenciement avec écrêtement fiscal et assujettissement au premier euro Annexe I -->
-<!-- pied-page: - 28 - -->
 
 Mme C est licenciée pour motif personnel. Précédemment à son licenciement, elle percevait une rémunération annuelle brute de 300 000 €. Elle perçoit au moment de son départ, outre son dernier mois de salaire, 550 000 € ainsi décomposés:
 
@@ -2276,7 +2212,6 @@ Encadré 4 : Mise à la retraite suivie d’un contentieux
 
 <!-- p. 75 -->
 <!-- entete-page: Annexe I 29 -->
-<!-- pied-page: - 29 - -->
 
 En matière de cotisations sociales : les 5 000 € assujettis à l’IR sont également assujettis aux cotisations sociales. Parmi les 170 000 € exemptés d’IR :
 
@@ -2301,7 +2236,6 @@ Les administrations fiscale et social expliquent aujourd’hui le régime d’ex
 
 <!-- p. 76 -->
 <!-- entete-page: 30 Annexe I -->
-<!-- pied-page: - 30 - -->
 
 Toutefois, de la lecture des travaux préparatoires des lois ayant conduit aux rédactions en vigueur et des entretiens conduits avec d’autres administrations, il ressort que le régime et ses évolutions poursuivent un grand nombre d’objectifs secondaires, qui ne sont pas tous convergents. Parmi eux, peuvent être cités les objectifs consistant à :
 
@@ -2335,7 +2269,6 @@ Encadré 6 : Dépenses fiscales et niches sociales
 
 <!-- p. 77 -->
 <!-- entete-page: Annexe I 31 -->
-<!-- pied-page: - 31 - -->
 
 En pratique, les définitions des dépenses fiscales et niches sociales comme des écarts à une norme de référence conduisent le plus souvent à ce que les mesures de fiscalité incitative relevant d’autres politiques publiques soient retenues dans le périmètre. Le choix de rattacher, en matière fiscale, les mesures à différents programmes budgétaires, illustre le fait que ces dépenses fiscales sont alors pensées comme un substitut aux dépenses budgétaires pour atteindre les objectifs des politiques publiques concernées, en veillant à en minimiser les coûts. En revanche, l’inclusion des mesures poursuivant d’autres motifs n’est pas systématique, celles-ci étant usuellement considérées comme la norme en elle-même. Toutefois, l’obligation d’évaluation ne poursuit pas les mêmes objectifs dans le champ fiscal et dans le champ social, de sorte que la direction de la législation fiscale (DLF) et la direction de la sécurité sociale (DSS) retiennent des approches distinctes. Dans le champ social, les différences de traitement entre catégories de revenus, moins nombreuses que dans le champ fiscal, sont recensées et chiffrées de façon relativement large. Les travaux de recensement et d’évaluation des dépenses fiscales ne couvrent en revanche qu’une partie limitée des différences de traitement.
 
@@ -2355,7 +2288,6 @@ Par ailleurs, la mission a constaté (cf. annexe IV) que cette complexité entra
 
 <!-- p. 78 -->
 <!-- entete-page: 32 Annexe I -->
-<!-- pied-page: - 32 - -->
 
 Cette complexité était déjà signalée dans un référé la Cour des comptes en 201675 et dans un rapport particulier adressé au Conseil des prélèvements obligatoires en 202476. Ces travaux proposaient en conséquence, de façon convergente, de rapprocher les régimes prévus en matière fiscale et sociale. Ces propositions n’ont toutefois pas été suivies d’effets.
 
@@ -2384,7 +2316,6 @@ Cette complexité était déjà signalée dans un référé la Cour des comptes 
 
 <!-- p. 79 -->
 <!-- entete-page: Annexe I 33 -->
-<!-- pied-page: - 33 - -->
 
 Ces différences de traitement répondent à d’autres objectifs de politique publique, qui entrent donc en contradiction avec l’objectif premier du régime. Elles ne sont pourtant pas documentées comme des dépenses fiscales78 ni des niches sociales79 ; l’objectif précis sous-tendant chacune de ces différences de traitement n’est pas explicité ; leur coût n’est pas estimé.
 
@@ -2414,7 +2345,6 @@ dans le cas du versement d’indemnités transactionnelles
 
 <!-- p. 80 -->
 <!-- entete-page: 34 Annexe I -->
-<!-- pied-page: - 34 - -->
 
 Si le litige se rapporte à la rupture du contrat de travail (par exemple, parce que le salarié estime avoir fait l’objet d’un licenciement abusif), alors l’article 80 duodecies du CGI trouve à s’appliquer. Pour sa mise en œuvre, le Conseil constitutionnel a dit pour droit « que ces dispositions ne sauraient, sans instituer une différence de traitement sans rapport avec l’objet de la loi, conduire à ce que le bénéfice de ces exonérations varie selon que l’indemnité a été allouée en vertu d’un jugement, d’une sentence arbitrale ou d’une transaction ; qu’en particulier, en cas de transaction, il appartient à l’administration et, lorsqu’il est saisi, au juge de l’impôt de rechercher la qualification à donner aux sommes objet de la transaction » (Cons. const., n° 2013-340 QPC du 20 septembre 2013, M. Alain G. [Assujettissement à l’impôt sur le revenu des indemnités de licenciement ou de mise à la retraite]). Ainsi, l’administration doit qualifier, sous le contrôle du juge de l’impôt, la rupture pour en déduire le régime fiscal applicable. Si la qualification retenue est celle d’un licenciement sans cause réelle ni sérieuse, alors l’indemnité versée est une indemnité de licenciement abusif qui doit être exemptée ; s’il s’agit d’un licenciement avec cause réelle et sérieuse, alors l’indemnité est partiellement exonérée dans les limites précédemment citées ; s’il s’agit d’une démission, alors l’indemnité est assujettie (v. p. ex., CÉ, 30 janvier 2019, n° 414136 ; CÉ, 24 janvier 2024, Jarnoux, n° 352,949 ; CÉ, 5 juillet 2018, n° 401157). La qualification des indemnités retenues par la transaction importe peu : l’administration n’est pas liée par le fait que l’indemnité soit présentée comme indemnisant un préjudice moral, de sorte que celle-ci peut être partiellement imposée lorsque le licenciement a une cause réelle et sérieuse (CÉ, 3 avril 2020, n° 428262). Si le litige se rapporte à l’exécution du contrat de travail (par exemple, parce que le salarié estime avoir été harcelé moralement), alors l’article 80 duodecies n’est pas applicable. Le régime fiscal se définit par l’application des principes généraux applicables en matière d’impôt sur le revenu. Il appartient au contribuable d’apporter la preuve qu’une partie des indemnités ont pour vocation de compenser un préjudice extrapatrimonial pour pouvoir bénéficier d’une exemption d’impôt sur celle-ci (CÉ, 18 juillet 2023, n° 468125).
 
@@ -2428,7 +2358,6 @@ CSS dans le cas du versement d’indemnités transactionnelles
 
 <!-- p. 81 -->
 <!-- entete-page: Encadré 9 : Exemple d’application de la jurisprudence de la Cour de cassation sur les indemnités transactionnelles Annexe I 35 -->
-<!-- pied-page: - 35 - -->
 
 La société X souhaite se séparer de son salarié M. F. La loi, la convention collective et le contrat de M. F conduiraient celui-ci à percevoir une indemnité d’au minimum 100 000 €, dont 80 000 € d’indemnités légales et conventionnelles et 20 000 € d’indemnités supraconventionnelles. Par ailleurs, la société X reconnaît avoir causé à M. F divers préjudices au cours de l’exécution du contrat de travail ; elle est prête, pour éviter un procès, à transiger sur le versement de 50 000 €, ce qu’accepte M. F. Le total des indemnités de rupture versées à M. F s’élèverait à 150 000 €. L’on fait l’hypothèse que la rémunération annuelle brute de M. F était de 50 000 € et que le plafond annuel de la sécurité sociale s’élève à 50 000 € également. Si la société X versait à M. F une indemnité de licenciement de 150 000 €, alors en application du régime prévu par les articles 80 duodecies du code général des impôts et L. 242-1 et L. 136-1-1 du CSS (cf. annexe I), alors l’assiette assujettie serait de :
 
@@ -2465,7 +2394,6 @@ CSG et la CRDS), qui visent en principe à représenter forfaitairement la par
 
 <!-- p. 84 -->
 <!-- entete-page: 1 Annexe II -->
-<!-- pied-page: - 1 - -->
 
 #### 1. Les conditions de déclaration et de fiabilisation des indemnités de rupture ne permettent pas d’assurer la qualité des données permettant le pilotage du régime socio-fiscal
 
@@ -2491,7 +2419,6 @@ Les indemnités de rupture de contrat de travail sont déclarées dans une parti
 
 <!-- p. 85 -->
 <!-- entete-page: Annexe II 2 -->
-<!-- pied-page: - 2 - -->
 
 Au sein du bloc 52, les primes, gratifications et indemnités sont ventilées selon une nomenclature de 67 codes-types dont 25 relèvent spécifiquement des indemnités de rupture4. Parmi ces dernières, 14 donnent lieu à un traitement socio-fiscal spécifique (voir tableau 1 ci-dessous), lié à la compensation du préjudice subi à l’occasion d’une fin de contrat (voir annexe I). Les autres relèvent du traitement socio-fiscal de droit commun de l’activité (par exemple : indemnités compensatrices de congés payés, de compte-épargne temps ou de clause de non-concurrence).
 
@@ -2500,7 +2427,7 @@ Par ailleurs, ces données sont liées à celles relatives au motif de fin de co
 Tableau 1 : Codes-types en DSN des indemnités de rupture donnant lieu à un traitement socio-
 
 <!-- tableau id=p085-t286 pages=85-86 -->
-fiscal spécifique motivé par la réparation d’un préjudice
+- **Titre** : fiscal spécifique motivé par la réparation d’un préjudice
 
 | Code type | Nom de l’indemnité | Interprétation précisée par le GIP MDS |
 | --- | --- | --- |
@@ -2549,11 +2476,9 @@ fiscal spécifique motivé par la réparation d’un préjudice
 
 <!-- p. 86 -->
 <!-- entete-page: 3 Annexe II -->
-<!-- pied-page: - 3 - -->
 
 <!-- p. 85 -->
 <!-- entete-page: Annexe II 2 -->
-<!-- pied-page: - 2 - -->
 
 [^4]: 4 Voir guide d’aide au remplissage « indemnités », https://www.net-entreprises.fr/media/documentation/grille-aide-remplissage-indemnites.pdf.
 
@@ -2561,7 +2486,6 @@ fiscal spécifique motivé par la réparation d’un préjudice
 
 <!-- p. 86 -->
 <!-- entete-page: 3 Annexe II -->
-<!-- pied-page: - 3 - -->
 
 Source : cahier des charges techniques de la déclaration sociale nominative dans sa version du 22 juillet 2025 et mission. Les commentaires sont issus d’entretiens avec le groupement d’intérêt public sur la modernisation des données sociales (GIP MDS).
 
@@ -2583,7 +2507,6 @@ La compréhension de la nomenclature n’est pas homogène entre les administrat
 
 <!-- p. 87 -->
 <!-- entete-page: Annexe II 4 -->
-<!-- pied-page: - 4 - -->
 
 Par ailleurs, le remplissage du bloc s’éloigne pour partie de la logique de la paye. Certaines indemnités qui peuvent ne constituer qu’une seule ligne en paye, si tout est exonéré, peuvent être distinguées en quatre codes-types en DSN — à l’instar notamment des indemnités de licenciement. La réalisation de la paie nécessite que soit identifiés les montants soumis à cotisation et ceux exemptés, mais elle n’oblige pas nécessairement à distinguer indemnités par nature6. Si, en principe, le logiciel de paye doit être en mesure de réaliser cette ventilation, l’hétérogénéité des pratiques de paie comme celle du paramétrage des logiciels selon les besoins des entreprises7 rend la ventilation particulièrement fragile. La conception du bloc 52 s’éloigne donc de la philosophie générale de la DSN qui est que celle-ci devrait pouvoir être réalisée automatiquement à partir des données disponibles en paye.
 
@@ -2622,7 +2545,6 @@ En conséquence, les indemnités doivent être déclarées comme suit en DSN :
 
 <!-- p. 88 -->
 <!-- entete-page: 5 Annexe II -->
-<!-- pied-page: - 5 - -->
 
 Toutefois, le tableau n’a pas été mis à jour depuis 2017 au moins9. Il mentionne ainsi le montant d’indemnité légale de licenciement en vigueur avant le décret du 25 septembre 2017 qui l’a majoré. Surtout, le caractère succinct des consignes peut être source de difficultés pour les entreprises. À titre d’exemple, le cahier technique de la DSN doit être combiné avec les consignes de remplissage pour comprendre qu’il convient de ventiler l’indemnité de licenciement entre sa part légale, sa part conventionnelle et sa part transactionnelle dans trois codes types pour déclarer une même indemnité.
 
@@ -2648,7 +2570,6 @@ Seule France Travail exploite les informations issues du bloc 52 au titre de s
 
 <!-- p. 89 -->
 <!-- entete-page: Annexe II 6 -->
-<!-- pied-page: - 6 - -->
 
 Enfin, la direction générale des finances publiques (DGFiP) ne reçoit pas les données du bloc 52 relatives aux indemnités de rupture11. La déclaration de revenus nécessaire à l’établissement de l’assiette de l’impôt sur le revenu et des impôts associés (formulaire CERFA 2042) ne prévoit pas que figurent les montants d’indemnités de rupture exemptés d’impôt. Seul le montant assujetti à l’impôt doit être déclaré12. En vue de préremplir la déclaration de revenus, elle s’appuie sur les informations issues dans un autre bloc (bloc 50), parmi lesquelles figure le revenu imposable. Contrairement aux URSSAF, la DGFiP ne peut pas utiliser les données du bloc 52 à des fins de contrôle13, n’ayant pas demandé l’accès à ces données pour cette finalité.
 
@@ -2674,7 +2595,6 @@ Par ailleurs, les spécifications techniques de la DSN prévoient des règles de
 
 <!-- p. 90 -->
 <!-- entete-page: 7 Annexe II -->
-<!-- pied-page: - 7 - -->
 
 Le cahier des charges techniques DSN et les contrôles automatiques réalisés sur sa base ne sont en tout état de cause pas exhaustifs : par exemple, aucune règle du cahier des charges n’interdit de déclarer une indemnité de licenciement dans le cadre d’un motif de rupture conventionnelle. Les données statistiques communiquées à la mission par l’ACOSS sur la base des DSN font ainsi état, en 2024, de 4 109 ruptures de contrat pour le motif rupture conventionnelle au titre desquelles des indemnités de licenciement ont été déclarées.
 
@@ -2700,7 +2620,6 @@ Pour limiter les retards dans les signalements de fins de contrat et pour davant
 
 <!-- p. 91 -->
 <!-- entete-page: Annexe II 8 -->
-<!-- pied-page: - 8 - -->
 
 ##### 1.4. Sur le fondement d’un échantillon de ruptures conventionnelles, la mission a établi des écarts entre DSN et déclarations aux DREETS sans toutefois pouvoir conclure à des anomalies significatives
 
@@ -2724,7 +2643,6 @@ Si cette analyse ne permet pas d’estimer une marge d’erreur sur les chiffrag
 
 <!-- p. 92 -->
 <!-- entete-page: 9 Tableau 2 : Détail des anomalies identifiées, hors montants nuls en DSN Annexe II -->
-<!-- pied-page: - 9 - -->
 
 <!-- tableau id=p092-t089 pages=92 -->
 | N° | Données disponibles dans le SIRC SIRC | Données disponibles en DSN | Nature et ampleur de l’écart |
@@ -2732,9 +2650,9 @@ Si cette analyse ne permet pas d’estimer une marge d’erreur sur les chiffrag
 | 1 | 400 € d’indemnités légales, aucune autre indemnité | 500 € d’indemnités légales et conventionnelles, aucune autre indemnité | 20 % d’écart entre les deux déclarations, sans explication |
 | 2 | 3 000 € d’indemnités légales, aucune autre indemnité | 3 000 € d’indemnités supraconventionnelles | Le montant total de l’indemnité est correct, mais celle-ci est déclarée comme supraconventionnelle alors qu’elle est légale |
 | 3 | 5 000 € d’indemnités légales, aucune autre indemnité | 5 000 € d’indemnités légales, 25 000 € d’indemnités supraconventionnelles | Une indemnité supraconventionnelle est déclarée en DSN alors qu’elle n’est pas mentionnée dans la convention de rupture. |
-<!-- /tableau -->
 
-Source : Mission. Note de lecture : pour ne pas permettre l’identification des cas étudiés, tous les montants ont été arrondis à un seul chiffre significatif.
+- **Source** : Mission. Note de lecture : pour ne pas permettre l’identification des cas étudiés, tous les montants ont été arrondis à un seul chiffre significatif.
+<!-- /tableau -->
 
 ##### 1.5. Le maître d’ouvrage de la DSN propose une refonte du bloc 52 à l’horizon 2028 pour faciliter les déclarations, mais les incitations à la qualité déclarative resteront faibles pour les entreprises
 
@@ -2760,7 +2678,6 @@ L’objectif poursuivi à travers ce projet de refonte est de réduire le nombre
 
 <!-- p. 93 -->
 <!-- entete-page: Annexe II 10 -->
-<!-- pied-page: - 10 - -->
 
 - indemnités ni légales ni conventionnelles ;
 - indemnités ni légales ni conventionnelles exonérées fiscalement ;
@@ -2792,7 +2709,6 @@ S’agissant des URSSAF et plus encore des services fiscaux, le contrôle de la 
 
 <!-- p. 94 -->
 <!-- entete-page: 11 Annexe II -->
-<!-- pied-page: - 11 - -->
 
 ##### 2.1. Les URSSAF contrôlent la bonne application des règles à l’occasion du contrôle de la situation des entreprises, mais le montant des redressements est faible
 
@@ -2816,7 +2732,6 @@ Les montants régularisés donnent lieu à saisine dans le système d’informat
 
 <!-- p. 95 -->
 <!-- entete-page: Tableau 3 : Codes et typologies des agrégats relatifs aux régularisations Annexe II 12 -->
-<!-- pied-page: - 12 - -->
 
 <!-- tableau id=p095-t089 pages=95 -->
 | Code | Nature des indemnités soumis à régularisation |
@@ -2825,15 +2740,14 @@ Les montants régularisés donnent lieu à saisine dans le système d’informat
 | 446 | Indemnités de rupture forcée avec limites d’exonération (indemnité de licenciement, mise à la retraite d’office, etc.) |
 | 448 | Indemnités de rupture non forcée (rupture conventionnelle, rupture conventionnelle collective) |
 | 449 | Cas particuliers (mise à la retraite, rupture dans le cadre d’un accord de gestion prévisionnelle des emplois et compétences, etc.) |
-<!-- /tableau -->
 
-Source : ACOSS.
+- **Source** : ACOSS.
+<!-- /tableau -->
 
 Les montants régularisés dans le cadre de ces contrôles sont modestes. Pour l’essentiel, il s’agit de régularisations à la charge des entreprises : sur la période de 2019 à 2024, 8 158 régularisations débitrices ont été notifiées, pour un montant de 113,55 M€ (cf. tableau 3). De façon marginale, les régularisations peuvent être opérées au bénéfice des entreprises en cas de trop versé : sur la même période, 620 régularisations créditrices ont été notifiées, pour un montant de 6,26 M€.
 
 <!-- p. 96 -->
 <!-- entete-page: 13 Tableau 4 : Nombre et montant des régularisations débitrices Annexe II -->
-<!-- pied-page: - 13 - -->
 
 <!-- tableau id=p096-t089 pages=96 -->
 | Année et code relatif aux indemnités concernées | Nombre de régularisations | Montants des régularisations |
@@ -2869,9 +2783,9 @@ Les montants régularisés dans le cadre de ces contrôles sont modestes. Pour l
 | Dont 448 | 896 | 11,74 M€ |
 | Dont 449 | 3 | 0,05 M€ |
 | Ensemble | 8 158 | 113,56 M€ |
-<!-- /tableau -->
 
-Source : ACOSS.
+- **Source** : ACOSS.
+<!-- /tableau -->
 
 Le nombre des régularisations est à rapprocher du nombre des contrôles opérés chaque année21 : en 2023, 1 276 régularisations au titre des indemnités de rupture pour 53 000 contrôles ; en 2024, 1 636 régularisations pour 46 000 contrôles.
 
@@ -2885,7 +2799,6 @@ L’action des URSSAF est en tout état de cause enserrée dans les délais de p
 
 <!-- p. 97 -->
 <!-- entete-page: Annexe II 14 -->
-<!-- pied-page: - 14 - -->
 
 ###### 2.1.3. Au contentieux, l’évolution de la jurisprudence de la Cour de cassation limite les moyens pour les URSSAF de s’opposer à des protocoles transactionnels visant à éviter le paiement de cotisations sociales
 
@@ -2914,7 +2827,6 @@ CSG et la CRDS), qui visent en principe à représenter forfaitairement la par
 
 <!-- p. 98 -->
 <!-- entete-page: 15 Annexe II -->
-<!-- pied-page: - 15 - -->
 
 Cette interprétation du code de la sécurité sociale par la juridiction faîtière contredit la position du réseau des URSSAF24 selon laquelle seule la qualification de dommages-intérêts, qui ne peut être que le fait d’une juridiction, permet à des indemnités versées à l’occasion de la rupture d’un contrat de travail d’être exemptées de cotisations sociales.
 
@@ -2942,22 +2854,21 @@ La mission a échangé avec la direction des vérifications nationales et intern
 
 <!-- p. 99 -->
 <!-- entete-page: Annexe II 16 -->
-<!-- pied-page: - 16 - -->
 
 Le montant des redressements est toutefois très limité. La recherche effectuée à la demande de la mission par la DVNI (en partie par consultation des pièces de procédure, du fait de l’impossibilité d’identifier les redressements au titre de l’article 80 duodecies dans les systèmes d’information de la DGFiP), fait état, entre 2019 et 2024, de 73 redressements notifiés, pour un montant de 13,4 M€. Ce montant est par ailleurs nettement majoré, au titre des exercices 2021 à 2023, par les redressements sanctionnant une application incorrecte, au titre des revenus 2018, du dispositif du crédit d’impôt modernisation du recouvrement (CIMR) mis en place pour le passage au prélèvement à la source28. Si l’on considère les exercices 2019 et 2024, plus représentatifs du flux de redressement, le montant des redressements est en réalité anecdotique, rapporté au montant des redressements opérés chaque année par la DVNI (3,5Mds€).
 
 La DVNI a indiqué à la mission que la règlementation applicable aux indemnités de rupture n’était pas considérée comme un point d’attention prioritaire, comparé à d’autres champs de contrôle, tel l’octroi d’actions gratuites.
 
 <!-- tableau id=p099-t288 pages=99 -->
-Tableau 5 : Nombre et montants des recouvrements réalisés suite à contrôle de la DVNI
+- **Titre** : Tableau 5 : Nombre et montants des recouvrements réalisés suite à contrôle de la DVNI
 
 |  | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- |
 | Nombre de dossiers | 6 | 26 | 23 | 14 | 4 |
 | Montant redressés | 1 87 M€ | 3,63 M€ | 3,99 M€ | 3,55 M€ | 0,41 M€ |
-<!-- /tableau -->
 
-Source : DVNI.
+- **Source** : DVNI.
+<!-- /tableau -->
 
 Le service de la sécurité juridique et du contrôle fiscal (SJCF) de la DGFiP a pour sa part fait état d’un nombre très faible des contentieux (moins de cinq par an).
 
@@ -2971,7 +2882,6 @@ Les rehaussements de l’imposition correspondent en particulier à des situatio
 
 <!-- p. 100 -->
 <!-- entete-page: 17 Annexe II -->
-<!-- pied-page: - 17 - -->
 
 Les indemnités de départ volontaire en retraite sont ainsi imposées dans des conditions de droit commun, alors que les indemnités de licenciement donnent lieu à un régime d’exemption permettant d’exclure de l’assiette de l’imposition des indemnités jusqu’à 300 000 € environ (cf. annexe I). Des licenciements fictifs ont dès lors pu être mis en évidence29, qui avaient pour but de faire échapper les indemnités versées à l’imposition sur le revenu. Ces situations sont caractéristiques d’un abus de droit et donnent lieu de surcroît à pénalité à hauteur de 80 %30. Néanmoins, la preuve de l’abus est à la charge de l’administration fiscale et peut être difficile à apporter, alors même que le montage est notoire et sa mise en œuvre relativement simple31.
 
@@ -3028,7 +2938,6 @@ Les indemnités de départ volontaire en retraite sont ainsi imposées dans des 
 
 <!-- p. 104 -->
 <!-- entete-page: Annexe III 1 -->
-<!-- pied-page: - 1 - -->
 
 La mission a souhaité apprécier les effets du régime socio-fiscal des indemnités de rupture sur le marché du travail. Pour ce faire, la présente annexe cherche d’abord à évaluer l’effet des différents modes de rupture sur la fluidité du marché du travail. Elle considère plus spécifiquement les effets de la rupture conventionnelle, dont l’introduction a été motivée par des objectifs de fluidification du marché du travail et de pacification des relations de travail. À partir de la littérature existante, elle apprécie également le rôle du traitement socio fiscal sur le comportement des acteurs, notamment par rapport aux conditions d’assurance chômage. De plus, elle essaie d’approcher le profil des bénéficiaires du régime, les cadres en particulier. Enfin, la mission a souhaité caractériser ses constats dans des cas-types qui convergent avec les analyses macroéconomiques mises en évidence.
 
@@ -3062,7 +2971,6 @@ L’augmentation du coût des licenciements est ainsi associée à une réductio
 
 <!-- p. 105 -->
 <!-- entete-page: 2 Annexe III -->
-<!-- pied-page: - 2 - -->
 
 Toutefois, les travaux empiriques, assez rares sur le sujet, sont plus ambivalents. Ils soulignent d’une part la nécessité d’introduire d’autres variables dans l’analyse comme le poids de la négociation collective (qui doit être forte pour contrebalancer la flexibilité), le taux de remplacement des indemnités de chômage ou encore des politiques actives d’accompagnement des chômeurs. À cet égard, l’OCDE distingue le modèle danois (dit de flexicurité) au titre du dynamisme de son marché du travail. Ce dernier conjugue une faible protection de l’emploi, un système d’indemnisation chômage généreux et une forte activation des politiques d’accompagnement à la recherche d’emploi. Ainsi, pour être pleinement efficace, une flexibilité accrue doit être associée à des protections renforcées en cas de choc externe et d’incitations à la formation7.
 
@@ -3078,7 +2986,6 @@ Plus spécifiquement, les indemnités de fin de contrat à durée indéterminée
 
 <!-- p. 106 -->
 <!-- entete-page: Encadré 1 : Réforme de l’indemnisation des ruptures de contrat de travail en 2003 en Autriche Annexe III 3 -->
-<!-- pied-page: - 3 - -->
 
 Avant la réforme du 1er janvier 2003, l’Autriche disposait d’une indemnisation des fins de contrat à durée indéterminée similaire à celle de la France. Elle exigeait des entreprises le paiement d’une indemnité à un salarié licencié, indemnité qui dépendait de l’ancienneté du salarié dans l’entreprise. À partir du 1er janvier 2003, l’employeur doit transférer 1,53 % du salaire actuel du salarié sur un compte de pension, qui appartient au salarié et sur lequel il perçoit des intérêts. Lorsque l’emploi prenait fin, que ce soit par un licenciement ou une démission, le salarié reste propriétaire de son compte de pension. Bien que les droits ne soient jamais perdus, l’accès aux fonds du compte de pension est réglementé. Le retrait des fonds n’est possible qu’après trois ans d’ancienneté, après un licenciement, lorsque l’entreprise et le salarié conviennent mutuellement de mettre fin au contrat de travail, ou à la fin d’un contrat temporaire. En revanche, lorsque le salarié démissionne de son entreprise (ou est licencié pour faute), il n’a aucun droit de retirer les fonds du compte de pension. Il en résulte que l’indemnité de licenciement du salarié ne dépend plus de l’ancienneté dans l’entreprise, mais de la durée de cotisation totale.
 
@@ -3096,7 +3003,6 @@ Les évaluations des dispositifs et mesures de protection de l’emploi, réalis
 
 <!-- p. 107 -->
 <!-- entete-page: 4 Annexe III -->
-<!-- pied-page: - 4 - -->
 
 Au-delà des coûts directs liés aux indemnités de licenciement, plutôt modestes, les procédures étaient jugées complexes et longues11. Le droit rendait nécessaire la justification du licenciement, soit pour faute réelle ou sérieuse dans le cas des motifs personnels, soit pour attester la nécessité de transformer ou de supprimer des emplois dans le cas d’un licenciement économique. Les délais des contentieux étaient longs, en particulier pour les procédures collectives, en comparaison de la moyenne internationale. Les voies de contestation, nombreuses, rallongeaient les procédures (environ 200 000 nouveaux cas de saisies prudhommales par an au début des années 2000 pour les licenciements individuels selon Blanchard et Tirole, avec des issues le plus souvent en faveur des salariés au niveau des appels).
 
@@ -3118,7 +3024,6 @@ En conséquence, le rapport Cahuc et Karmaz faisait le constat d’un contournem
 
 <!-- p. 108 -->
 <!-- entete-page: Annexe III 5 -->
-<!-- pied-page: - 5 - -->
 
 Ce contournement du droit se traduisait par une conflictualité de la rupture plus importante, ce que confirme les études de l’époque14. En 2004, un peu plus d’un quart des salariés qui avait fait l’objet d’un licenciement pour motif personnel avait ensuite saisi le conseil des prud’hommes (contre 2,5 % soit dix fois moins pour les licenciés économiques). Cette tendance était observée dans un contexte où les licenciements économiques avaient chuté (de 61 % des licenciements en 1993 à 24 % en 2004). Pour ces derniers, qui concentraient la majorité des litiges, la contestation du motif de licenciement était devenue un objet fréquent de contestation, quatre fois plus fréquents que ceux portant sur les conséquences de la rupture. La contestation du motif de licenciement représentait plus des deux-tiers du contentieux prud’hommal. « Devant les conseils de prud’hommes, la demande-type est celle d’un salarié ordinaire dont le contrat de travail a été rompu pour motif personnel et qui en conteste le bien-fondé (65,4 % de l’ensemble du contentieux prud’homal, 74,6 % au fond)15 ». Dans plus de deux tiers des cas, les demandes introduites par les salariés obtenaient une issue favorable. Entre 1990 et 2004, les affaires instruites par les prud’hommes avaient augmenté de 11 % (passant de 193 777 à 214 614).
 
@@ -3136,7 +3041,6 @@ Dans un chapitre dédié aux nouvelles sécurités, le rapport de la « Commissi
 
 <!-- p. 109 -->
 <!-- entete-page: 6 Annexe III -->
-<!-- pied-page: - 6 - -->
 
 L’accord national interprofessionnel (ANI) du 11 janvier 2008 relatif à la modernisation du marché du travail, signé par les trois organisations patronales (MEDEF, CGPME, UPA) et quatre des cinq syndicats représentatifs (CFDT, FO, CFTC, CFE-CGC, mais pas CGT) des salariés, souhaite « privilégier les solutions négociées à l’occasion des ruptures du contrat de travail ». Avec la rupture conventionnelle17, il s’agit de favoriser le recrutement côté employeurs, tout en sécurisant les droits des salariés. La minimisation des sources de contentieux figurait également au titre des objectifs retenus, de même que le principe d’une exonération de l’indemnité dans les mêmes conditions que celles du licenciement, sauf pour les salariés en âge de bénéficier d’une pension de retraite. La loi n° 2008-596 du 25 juin 2008 portant modernisation du marché du travail transpose l’ANI. Neuf ans plus tard, en 201718, ce cadre a été élargi aux décisions collectives, avec l’instauration de la rupture conventionnelle collective (cf. annexe 1).
 
@@ -3156,23 +3060,22 @@ Empiriquement, l’étude de Batut et Maurin19, a cherché à en apprécier les 
 
 <!-- p. 110 -->
 <!-- entete-page: Annexe III 7 -->
-<!-- pied-page: - 7 - -->
 
 Par ailleurs, depuis l’introduction de la rupture conventionnelle, le nombre d’actions introduites devant les conseils de prud’hommes a fortement baissé. Alors que de l’ordre de 200 000 actions étaient annuellement introduites devant les prudhommes avant 2007, leur nombre chute après cette date20. En 2023, ce nombre21 s’établit à 124 800, soit une baisse de plus de 38% par rapport à 200822, à mettre en regard de l’augmentation du nombre de ruptures de CDI sur la même période (+46%). Il est intéressant de noter que l’essentiel de la baisse se produit sur la première décennie postérieure à la rupture conventionnelle entre 2008 et 2017 (-37%), comparativement à celle qui a suivi la barémisation des indemnités prud’hommales introduites plus tard par les ordonnances Travail de 2017. L’effet de la rupture conventionnelle apparait ainsi majeur dans l’évolution constatée du nombre d’affaires introduites devant ces instances.
 
 Tableau 1 : Évolution du nombre d’affaires introduites aux conseils de prud’hommes et évolution
 
 <!-- tableau id=p110-t242 pages=110 -->
-du nombre de ruptures de CDI entre 2008 et 2023
+- **Titre** : du nombre de ruptures de CDI entre 2008 et 2023
 
 | Indicateur | Nombre par année › 2008 | Nombre par année › 2017 | Nombre par année › 2023 | Taux d’évolution › 2008-2017 | Taux d’évolution › 2017-2023 | Taux d’évolution › 2008-2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de ruptures de CDI* | 3 011 317 | 3 162 492 | 4 396 012 | 5 % | 39 % | 46 % |
 | Nombre d’affaires introduites aux conseils des prud’hommes** | 202 103 | 127 387 | 124 800 | -37 % | -2 % | -38 % |
 | Nombre de ruptures conventionnelles* | 40 363 | 395 151 | 514 854 | 879 % | 30 % | 1 176 % |
-<!-- /tableau -->
 
-Source : *Données DARES, mouvements de main d’œuvre ; ** Données du ministère de la justice.
+- **Source** : *Données DARES, mouvements de main d’œuvre ; ** Données du ministère de la justice.
+<!-- /tableau -->
 
 ###### 1.2.2. L’effet de la facilitation des ruptures sur les créations d’emploi ou le taux d’emploi reste incertain
 
@@ -3188,7 +3091,6 @@ De la même manière, concernant l’augmentation du taux d’emploi, aucune ana
 
 <!-- p. 111 -->
 <!-- entete-page: 8 Annexe III -->
-<!-- pied-page: - 8 - -->
 
 L’étude de ces facteurs est en effet rendue difficile, entre autres, par la concomitance de la réforme de la rupture conventionnelle avec la crise économique et financière de 2008, qui ne permet pas d’isoler l’effet de la réforme sur l’emploi. Plus globalement, en l’absence d’expérience naturelle ou de dispositif expérimental (du type de ceux prévus aux articles 37-123 et 7224 de la Constitution), l’évaluation des effets de telles réformes est malaisée.
 
@@ -3230,7 +3132,6 @@ Cette évolution tient dans une large mesure à la hausse du taux d’emploi des
 
 <!-- p. 112 -->
 <!-- entete-page: Annexe III 9 -->
-<!-- pied-page: - 9 - -->
 
 ###### 1.2.3. Un effet horizon a été mis en avant pour expliquer la moindre participation des séniors au marché du travail français
 
@@ -3280,7 +3181,6 @@ Source : DARES.
 
 <!-- p. 113 -->
 <!-- entete-page: 10 Annexe III -->
-<!-- pied-page: - 10 - -->
 
 L’Unédic29 relativise l’ampleur de l’effet horizon. Le rebond constaté des entrées à l’assurance chômage entre 58 et 60 ans, concernerait entre 6 et 10 000 personnes par an, pour un coût pour le régime, estimé à 6% des dépenses d’assurance chômage des 55 ans ou plus (1% tous âges confondus).
 
@@ -3304,7 +3204,6 @@ Toutes choses égales par ailleurs, le salarié a un intérêt systématique à 
 
 <!-- p. 114 -->
 <!-- entete-page: Annexe III 11 -->
-<!-- pied-page: - 11 - -->
 
 De plus, les indemnités de rupture de contrat de travail et leur régime socio-fiscal sont, du point de vue du salarié, identiques pour la rupture conventionnelle et le licenciement (hors licenciement pour faute grave et faute lourde)31. De la même façon, la rupture conventionnelle et le licenciement ouvrent les mêmes droits à l’allocation de retour à l’emploi.
 
@@ -3330,7 +3229,6 @@ En revanche, les ruptures conventionnelles sont plus sécurisées que les licenc
 
 <!-- p. 115 -->
 <!-- entete-page: 12 Annexe III -->
-<!-- pied-page: - 12 - -->
 
 - elles sont généralement mieux vécues qu’un licenciement subi, en particulier en ce qui concerne la confiance du salarié dans sa capacité à retrouver un emploi. L’effet signal d’un licenciement subi sur un potentiel recruteur peut être négatif34. La rupture conventionnelle offrirait donc à l’entreprise et au salarié un cadre de rupture mieux partagé et plus attractif.
 
@@ -3352,7 +3250,6 @@ Du point de vue des finances publiques, la démission est moins coûteuse que la
 
 <!-- p. 116 -->
 <!-- entete-page: Graphique 5 : Caractéristiques des trois catégories de rupture de contrat de travail pour un salarié ne pouvant pas liquider ses droits à la retraite du point de vue des finances publiques Annexe III 13 -->
-<!-- pied-page: - 13 - -->
 
 Source : Mission. Note de lecture : la couleur verte signale un élément qui présente un coût immédiat pour les finances publiques associé au type de rupture étudié tandis que la couleur rouge est associée à un élément qui présente des recettes ou une absence de dépense.
 
@@ -3384,7 +3281,6 @@ La DARES (2018) a également mené une étude économétrique reposant sur les s
 
 <!-- p. 117 -->
 <!-- entete-page: 14 Annexe III -->
-<!-- pied-page: - 14 - -->
 
 La rupture conventionnelle n’aurait donc pas eu d’effet sensible sur le recours au licenciement pour motif personnel.
 
@@ -3424,7 +3320,6 @@ Source : Pauline Carry, Benjamin Schoefer (2024). « Conflict in Dismissals ». 
 
 <!-- p. 118 -->
 <!-- entete-page: Annexe III 15 -->
-<!-- pied-page: - 15 - -->
 
 Contrairement aux articles cités ci-dessus, Cyprien Batut et Eric Maurin39, en comparant le recours aux différents motifs de rupture de contrat de travail entre les entreprises qui ont adopté rapidement les ruptures conventionnelles et les autres sur la période de 2008 et 2014, n’estiment pas que les ruptures conventionnelles se sont substituées à des démissions. L’introduction des ruptures conventionnelles a en revanche conduit à une diminution de 8 % du taux de licenciements pour motifs personnels et à une hausse du taux de rupture de contrat de travail de 18 %. Il en résulterait que les ruptures conventionnelles se sont substituées à hauteur de :
 
@@ -3492,7 +3387,6 @@ a ∈൤ 582 904 582 904 + 128 239 −1 ; 582 904 582 904 + 69 948 −1൨𝑖�
 
 <!-- p. 119 -->
 <!-- entete-page: 16 Annexe III -->
-<!-- pied-page: - 16 - -->
 
 Les autres ruptures conventionnelles (les quatre-cinquièmes) se substituent soit à des démissions, soit à des ruptures qui n’auraient pas eu lieu en l’absence du dispositif.
 
@@ -3522,7 +3416,6 @@ L’augmentation des licenciements est donc modérée, en particulier en compara
 
 <!-- p. 120 -->
 <!-- entete-page: Graphique 7 : Décomposition de la hausse du nombre de démissions, ruptures conventionnelles (RC) et licenciements entre 2014 et 2024 Annexe III 17 -->
-<!-- pied-page: - 17 - -->
 
 Source : DARES.
 
@@ -3542,7 +3435,6 @@ En 2011, pour les salariés, d’après l’enquête de la DARES (op cit.), l’
 
 <!-- p. 121 -->
 <!-- entete-page: 18 Annexe III -->
-<!-- pied-page: - 18 - -->
 
 Les raisons qui ont conduit le salarié à choisir la rupture conventionnelle plutôt qu’un autre mode de rupture sont en effet, par ordre décroissant d’importance (cf. graphique 8) :
 
@@ -3572,14 +3464,13 @@ Concernant la connaissance que les salariés ont des indemnités de départ et d
 
 <!-- p. 122 -->
 <!-- entete-page: Annexe III 19 -->
-<!-- pied-page: - 19 - -->
 
 Parmi les 4 502 salariés interrogés, 70 % avaient indiqué s’être renseignés sur les garanties offertes en matière de droit aux allocations chômage contre 44 % pour les indemnités de départ, soit 26 points de pourcentage de plus (cf. tableau 2). Les cadres s’informent davantage sur les garanties offertes par la rupture conventionnelle de façon générale et en particulier pour les indemnités de départ : 75 % s’informent sur les garanties offertes en matière de droit au chômage et 57 % sur les indemnités de départ, soit 18 points de pourcentage de plus, contre respectivement 62 % et 34 % parmi les ouvriers, soit 28 points de pourcentage de plus. Néanmoins, il est observé que même les cadres s’informent davantage sur les garanties offertes en matière d’allocations chômage que sur celles relatives aux indemnités de départ.
 
 Tableau 2 : Part de salariés signant une rupture conventionnelle s’étant renseignés sur les
 
 <!-- tableau id=p122-t229 pages=122 -->
-garanties offertes d’après les 4 502 salariés interrogés par la Dares en 2011
+- **Titre** : garanties offertes d’après les 4 502 salariés interrogés par la Dares en 2011
 
 | Catégorie socioprofessionnelle | Droit aux allocations chômage | Délai de validation | Délai de rétractation | Droit de se faire assister | Indemnité de départ | Recours juridiques |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3588,9 +3479,9 @@ garanties offertes d’après les 4 502 salariés interrogés par la Dares en 20
 | › Technicien | 74 % | 65 % | 57 % | 53 % | 52 % | 39 % |
 | › Cadre | 75 % | 68 % | 59 % | 50 % | 57 % | 43 % |
 | › Ensemble | 70 % | 60 % | 54 % | 47 % | 44 % | 35 % |
-<!-- /tableau -->
 
-Source : Raphaël Dalmasso, Bernard Gomel, Évelyne Serverin (2015). « Le consentement du salarié à la rupture conventionnelle entre initiative, adhésion et résignation : enquête DARES auprès de 4 502 salariés signataires d’une rupture conventionnelle homologuée en 2011 ». Rapport de recherche du Centre d’études de l’emploi n° 95.
+- **Source** : Raphaël Dalmasso, Bernard Gomel, Évelyne Serverin (2015). « Le consentement du salarié à la rupture conventionnelle entre initiative, adhésion et résignation : enquête DARES auprès de 4 502 salariés signataires d’une rupture conventionnelle homologuée en 2011 ». Rapport de recherche du Centre d’études de l’emploi n° 95.
+<!-- /tableau -->
 
 ###### 2.1.4. Même si le traitement socio-fiscal est encore plus complexe à l’approche de la retraite, son rôle dans le comportement des acteurs est inconnu
 
@@ -3601,7 +3492,7 @@ Tableau 3 : Comparaison du régime socio-fiscal des départs à la retraite, des
 ruptures conventionnelles pour un salarié pouvant bénéficier d’une pension et du licenciement
 
 <!-- tableau id=p122-t500 pages=122 -->
-pour motif personnel
+- **Titre** : pour motif personnel
 
 | Prélèvement › Impôt sur le revenu › Cotisations et contribution | Départ à la retraite › Contribution au premier euro | Mise à la retraite › Exemption partielle | Rupture conventionnelle pour un salarié pouvant bénéficier d’une pension › Contribution au premier euro › Exemption partielle | Licenciement pour motif personnel › Exemption partielle |
 | --- | --- | --- | --- | --- |
@@ -3618,7 +3509,6 @@ Source : Mission.
 
 <!-- p. 123 -->
 <!-- entete-page: 20 Annexe III -->
-<!-- pied-page: - 20 - -->
 
 - une pénalité sur les mises à la retraite (contribution spécifique), qui n’existe pas pour les licenciements et qui peut conduire à une rupture précoce du contrat de travail plutôt qu’à une mise en retraite ;
 
@@ -3644,7 +3534,6 @@ Enfin, 63 % des conventions collectives analysées, soit 36 conventions sur 57, 
 
 <!-- p. 124 -->
 <!-- entete-page: Tableau 4 : Conventions collectives plus favorables que le minimum légal pour l’ensemble des Annexe III salariés 21 -->
-<!-- pied-page: - 21 - -->
 
 <!-- tableau id=p124-t101 pages=124 -->
 | Convention collective | Nombre de salariés | Part des salariés parmi les 57 conventions collectives analysées |
@@ -3657,9 +3546,9 @@ Enfin, 63 % des conventions collectives analysées, soit 36 conventions sur 57, 
 | Télécommunications | 105 403 | 0,9 % |
 | Transports aériens personnel au sol | 83 612 | 0,7 % |
 | Total | 844 298 | 7,5 % |
-<!-- /tableau -->
 
-Source : Direction générale du travail ; Légifrance ; calculs mission.
+- **Source** : Direction générale du travail ; Légifrance ; calculs mission.
+<!-- /tableau -->
 
 Graphique 9 : Conventions collectives plus favorables que le minimum légal pour l’ensemble des
 
@@ -3693,7 +3582,6 @@ Source : Direction générale du travail ; Légifrance ; calculs mission. Note d
 
 <!-- p. 125 -->
 <!-- entete-page: 22 Tableau 5 : Conventions collectives plus favorables que le minimum légal pour les cadres uniquement Annexe III -->
-<!-- pied-page: - 22 - -->
 
 <!-- tableau id=p125-t101 pages=125 -->
 | Convention collective | Nombre de salariés | Part des salariés parmi les 57 conventions collectives analysées |
@@ -3706,9 +3594,9 @@ Source : Direction générale du travail ; Légifrance ; calculs mission. Note d
 | Publicité | 76 971 | 0,7 % |
 | Transports Routiers (marchandises) | 76 971 857 256 352 021 | 7,6 % |
 | Total | 3 352 021 | 29,7 % |
-<!-- /tableau -->
 
-Source : Direction générale du travail ; Légifrance ; calculs mission.
+- **Source** : Direction générale du travail ; Légifrance ; calculs mission.
+<!-- /tableau -->
 
 Graphique 10 : Conventions collectives plus favorables que le minimum légal pour les cadres
 
@@ -3772,7 +3660,6 @@ Source : Direction générale du travail ; Légifrance ; calculs mission.
 
 <!-- p. 126 -->
 <!-- entete-page: Tableau 6 : Conventions collectives qui ne sont pas plus favorables que le minimum légal Annexe III 23 -->
-<!-- pied-page: - 23 - -->
 
 <!-- tableau id=p126-t089 pages=126 -->
 | Convention collective | salariés Nombre de | Part des salariés parmi les 57 conventions collectives analysées |
@@ -3816,13 +3703,12 @@ Source : Direction générale du travail ; Légifrance ; calculs mission.
 | Tracteurs Matériel Agricole Bât. Rep. | 96 449 | 0,9 % |
 | Transports Publics Urbains | 60 484 | 0,5 % |
 | Total | 6 520 843 | 57,9 % |
-<!-- /tableau -->
 
-Source : Direction générale du travail ; Légifrance ; calculs mission.
+- **Source** : Direction générale du travail ; Légifrance ; calculs mission.
+<!-- /tableau -->
 
 <!-- p. 127 -->
 <!-- entete-page: 24 Graphique 11 : Effectifs salariés couverts par des indemnités de rupture supérieures ou égales au montant des indemnités légales Annexe III -->
-<!-- pied-page: - 24 - -->
 
 6 520 843
 
@@ -3860,7 +3746,6 @@ Parmi les cadres, les écarts sont importants puisqu’après deux ans d’ancie
 
 <!-- p. 128 -->
 <!-- entete-page: Graphique 12 : Indemnité de rupture conventionnelle par catégorie socioprofessionnelle et ancienneté dans l’entreprise (médiane et troisième quartile) en 2021 Annexe III 25 -->
-<!-- pied-page: - 25 - -->
 
 0,65
 
@@ -3912,7 +3797,6 @@ Les différences de traitement prévues par le régime socio-fiscal laissent la 
 
 <!-- p. 129 -->
 <!-- entete-page: 26 Annexe III -->
-<!-- pied-page: - 26 - -->
 
 - le versement d’indemnités transactionnelles destinées à éteindre un litige, selon la qualification retenue par la convention de transaction, permet de bénéficier d’exemptions qui se cumulent avec celles appliquées aux indemnités de licenciement lorsque la convention établit que l’indemnité vise en toute ou partie à réparer un préjudice.
 
@@ -3946,7 +3830,6 @@ La mission a réalisé des cas-types pour apprécier dans quelle mesure :
 
 <!-- p. 130 -->
 <!-- entete-page: Annexe III 27 -->
-<!-- pied-page: - 27 - -->
 
 - un cadre au salaire moyen des cadres dans le secteur privé (6 905 € brut mensuel en 2023) et qui bénéficie d’une indemnité en mois de salaire par année d’ancienneté médiane parmi les cadres ;
 
@@ -3955,7 +3838,7 @@ La mission a réalisé des cas-types pour apprécier dans quelle mesure :
 Le tableau 6 présente les indemnités perçues par chacun suivant les années d’ancienneté dans l’emploi.
 
 <!-- tableau id=p130-t213 pages=130 -->
-Tableau 7 : Montant de l’indemnité perçue pour quatre cas-types
+- **Titre** : Tableau 7 : Montant de l’indemnité perçue pour quatre cas-types
 
 | Ancienneté (années) | Montant de l’indemnité perçue (médiane) › Employé au salaire | Montant de l’indemnité perçue (médiane) › Salarié au salaire | Montant de l’indemnité perçue (médiane) › Cadre au salaire | Montant de l’indemnité perçue (troisième quartile) › Cadre |
 | --- | --- | --- | --- | --- |
@@ -3971,9 +3854,9 @@ Tableau 7 : Montant de l’indemnité perçue pour quatre cas-types
 | › 15 | 10 529 € | 14 686 € | 38 012 € | 78 575 € |
 | › 20 | 14 673 € | 20 740 € | 57 127 € | 115 633 € |
 | 30 | 22 949 € | 36 064 € | 92 113 € | 184 962 € |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 Est exonéré de l’impôt sur le revenu (cf. annexe I) le montant maximal parmi les trois suivants :
 
@@ -4009,12 +3892,11 @@ Pour les quatre cas-types susmentionnés, seul le cadre rémunéré 10 000 € b
 
 <!-- p. 131 -->
 <!-- entete-page: 28 Annexe III -->
-<!-- pied-page: - 28 - -->
 
 - 30 ans d’ancienneté (90 762 € assujettis pour 94 200 € exonérés).
 
 <!-- tableau id=p131-t114 pages=131 -->
-Tableau 8 : Montant de l’assiette assujettie aux cotisations sociales pour quatre cas-types
+- **Titre** : Tableau 8 : Montant de l’assiette assujettie aux cotisations sociales pour quatre cas-types
 
 | Ancienneté (années) | Assiette assujettie aux cotisations sociales › Employé au salaire moyen › 2 504 € brut mensuel | Assiette assujettie aux cotisations sociales › Salarié au salaire moyen › 3 476 € brut mensuel | Assiette assujettie aux cotisations sociales › Cadre au salaire moyen › 6 905 € brut mensuel | Assiette assujettie aux cotisations sociales › Cadre 10 000 € brut mensuel |
 | --- | --- | --- | --- | --- |
@@ -4025,9 +3907,9 @@ Tableau 8 : Montant de l’assiette assujettie aux cotisations sociales pour qua
 | 15 | 0 € | 0 € | 0 € | 0 € |
 | 20 | 0 € | 0 € | 0 € | 21 433 € |
 | 30 | 0 € | 0 € | 0 € | 90 762 € |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 Ces calculs confirment que le régime socio-fiscal spécifique des indemnités bénéficie davantage aux salariés dont les salaires et les indemnités sont élevés.
 
@@ -4059,7 +3941,6 @@ Pour un cadre de trois ans d’ancienneté, les allocations chômage perçues d�
 
 <!-- p. 132 -->
 <!-- entete-page: contrat de travail pour des cadres de trois et dix ans d’ancienneté rémunérés 6 905 € brut mensuel Graphique 13 : Montants perçus d’allocations chômage et d’indemnités légales de rupture de Annexe III 29 -->
-<!-- pied-page: - 29 - -->
 
 Source : Mission.
 
@@ -4077,7 +3958,6 @@ Pour un employé de trois ans d’ancienneté, les allocations chômage perçues
 
 <!-- p. 133 -->
 <!-- entete-page: 30 contrat de travail pour des employés de trois et dix ans d’ancienneté rémunérés 2 504 € brut Graphique 14 : Montants perçus d’allocations chômage et d’indemnités légales de rupture de Annexe III -->
-<!-- pied-page: - 30 - -->
 
 <!-- sommaire -->
 - mensuel Source : Mission. Cas-type d’un salarié au salaire net mensuel de 2 730 €51 et 3 476 € brut mensuel selon son niveau L’indemnité légale de rupture de contrat de travail est croissante avec l’ancienneté tandis que le d’ancienneté montant mensuel de l’allocation chômage suivant l’ancienneté n’en dépend pas. Il en résulte que le nombre de mois au chômage avant que le montant perçu d’allocation chômage ne dépasse l’indemnité légale de rupture est croissant avec l’ancienneté dans l’emploi. Toutefois, avec une ancienneté de seize ans, l’allocation chômage perçue dépasse l’indemnité légale de rupture en huit mois, ce qui est inférieur à la durée moyenne d’indemnisation (cf. tableau 7). Tableau 9 : Comparaison des montants perçus d’indemnité légale de rupture de contrat de travail et d’allocation chômage selon l’ancienneté d’un salarié au salaire mensuel moyen dans le secteur privé en 2023 (soit 2 730 € net mensuel) Montant mensuel de Nombre de mois au Montant de l’indemnité Nombre d’années l’allocation chômage chômage avant que le légale de rupture en € d’ancienneté en € montant de A dépasse 2 (A) 1 738 0 (B) le montant de B 4 3 476 — p. 1
@@ -4093,7 +3973,6 @@ Source : Mission. 51 Ce qui correspond au salaire mensuel net moyen en équivale
 
 <!-- p. 134 -->
 <!-- entete-page: Annexe III 31 -->
-<!-- pied-page: - 31 - -->
 
 En 2023, la durée moyenne d’indemnisation est proche quel que soit le mode de rupture de contrat de travail (cf. graphique 15) :
 
@@ -4150,7 +4029,6 @@ Ces calculs corroborent la présomption que les choix des salariés en matière 
 
 <!-- p. 137 -->
 <!-- entete-page: 1 Annexe IV -->
-<!-- pied-page: - 1 - -->
 
 #### 1. Les méthodes retenues par les administrations pour évaluer la niche fiscale et les niches sociales divergent et soulèvent des difficultés
 
@@ -4178,7 +4056,6 @@ Du point de vue fiscal, pour la direction de la législation fiscale (DLF), l’
 
 <!-- p. 138 -->
 <!-- entete-page: Annexe IV 2 -->
-<!-- pied-page: - 2 - -->
 
 À la suite du rapport « Guillaume », la Cour des comptes a, dans un référé de 20164, estimé que cette méthodologie était trop restrictive et invitait la DLF à reconnaitre le caractère de dépense fiscale à l’ensemble des indemnités de rupture de contrat de travail ouvrant le droit à un traitement favorable, indépendamment de la réparation du préjudice. Elle dessinait deux scénarios pour retenir une norme de référence. Le premier était celui d’un chiffrage à partir d’une imposition au premier euro, tendant à considérer que l’indemnité de rupture était un prolongement du salaire, par nature imposable. Le second était celui d’un chiffrage à partir d’une imposition alignée sur le niveau de l’indemnité légale ou conventionnelle, tendant à considérer que ce plancher exclusivement était constitutif de la réparation du préjudice, le reste constituant un prolongement du salaire. Ces recommandations n’ont pas été suivies par la DLF.
 
@@ -4187,7 +4064,7 @@ Du point de vue social, la direction de la sécurité sociale (DSS) a une approc
 Tableau 1 : Périmètre des dépense fiscale et niche sociale associées aux indemnités de rupture
 
 <!-- tableau id=p138-t351 pages=138 -->
-de contrat de travail
+- **Titre** : de contrat de travail
 
 | Indemnité | Mode de rupture | Dépense fiscale (O/N) | Niche sociale (O/N) |
 | --- | --- | --- | --- |
@@ -4196,9 +4073,9 @@ de contrat de travail
 | ›› Mise à la retraite |  | N | O |
 | ››› Licenciement | Collectif | N | O |
 | ›› Rupture conventionnelle |  | O | O |
-<!-- /tableau -->
 
-Source : Annexes aux PLF et PLFSS pour 2024.
+- **Source** : Annexes aux PLF et PLFSS pour 2024.
+<!-- /tableau -->
 
 La loi organique relative aux lois de financement de la sécurité sociale (LOLFSS) du 14 mars 2022 a introduit les lois annuelles d’approbation des comptes de la sécurité sociale (LACSS) afin de mieux informer le Parlement de la situation des comptes sociaux5. Une annexe spécifique aux mesures de réduction et d’exonération de cotisation et contribution lui est associée qui évalue le montant des niches sociales et leur pertinence. En son sein, une fiche est dédiée à la fin du contrat de travail et du mandat social. Dès sa première édition, en 2023, celle-ci conclut à l’inefficacité du dispositif d’exemption de l’ensemble des indemnités de rupture en reprenant à son compte les évaluations du rapport « Guillaume »6.
 
@@ -4210,7 +4087,6 @@ La loi organique relative aux lois de financement de la sécurité sociale (LOLF
 
 <!-- p. 139 -->
 <!-- entete-page: 3 Annexe IV -->
-<!-- pied-page: - 3 - -->
 
 ##### 1.2. Les chiffrages des dépense fiscale et niche sociale établis par la DLF et la DSS reposent sur des assiettes différentes et sont de 0,3 Md€ pour la dépense fiscale et 1,0 Md€ pour la niche sociale, soit un total de 1,3 Md€
 
@@ -4234,7 +4110,6 @@ Le coût de la dépense fiscale indiqué en 2011 et 2012 et le nombre de bénéf
 
 <!-- p. 140 -->
 <!-- entete-page: Tableau 2 : Chiffrage de la dépense fiscale relative à la rupture conventionnelle dans les voies et Annexe IV moyens 4 -->
-<!-- pied-page: - 4 - -->
 
 <!-- tableau id=p140-t101 pages=140 -->
 | Projet de loi de finances | Nombre de bénéficiaires | Coût de la dépense fiscale (en M€) | Évolution du nombre de bénéficiaire par rapport à l'année précédente | Évolution du coût par rapport à l'année précédente |
@@ -4253,9 +4128,9 @@ Le coût de la dépense fiscale indiqué en 2011 et 2012 et le nombre de bénéf
 | 2022 | 426 200 | 295 | -2 % | -8 % |
 | › 2023 | 452 700 | 254 | 6 % | -14 % |
 | 2024 | 517 302 | 279 | 14 % | 10 % |
-<!-- /tableau -->
 
-Source : Tome II des voies et moyens annexé aux projets de loi de finances des années 2011 et 2024.
+- **Source** : Tome II des voies et moyens annexé aux projets de loi de finances des années 2011 et 2024.
+<!-- /tableau -->
 
 Pour les niches sociales, contrairement à la DLF, la DSS s’appuie sur des données individuelles datant de l’année N-2 de l’ACOSS issues de la DSN (voir annexe II) pour chiffrer le montant des niches sociales associées aux indemnités de rupture. Cette source est la seule existante pour approcher l’ensemble des indemnités, de rupture conventionnelle, de licenciement mais également de mise à la retraite. Les étapes de calcul des niches sociales associées sont les suivantes :
 
@@ -4281,12 +4156,11 @@ Le résultat de ce calcul est inscrit dans le PLFSS comme dans le PLACSS.
 
 <!-- p. 141 -->
 <!-- entete-page: 5 Annexe IV -->
-<!-- pied-page: - 5 - -->
 
 Pour les indemnités de rupture conventionnelle et de mise à la retraite, les montants des niches sociales indiqués dans le PLFSS et le PLACSS sont nets de la contribution patronale spécifique. dont le rendement est pourtant élevé. Avant déduction de cette cotisation, ils s’élèvent, après allègements généraux, à respectivement 798 M€ et 26 M€. Le montant prévisionnel de contribution était estimé au moment de l’élaboration du PLACSS à 661M€, montant révisé ensuite à la hausse (814M€ - rapport de la commission des comptes de la sécurité sociale – mai 2025).
 
 <!-- tableau id=p141-t191 pages=141 -->
-Tableau 3 : Chiffrage des exemptions sociales de cotisations et contributions en 2024 (en M€)
+- **Titre** : Tableau 3 : Chiffrage des exemptions sociales de cotisations et contributions en 2024 (en M€)
 
 | Indicateur | Indemnités de licenciement | Indemnités de rupture conventionnelle | Indemnités de mise à la retraite |
 | --- | --- | --- | --- |
@@ -4316,7 +4190,6 @@ Pour la sphère fiscale, deux problèmes sont identifiés par la mission :
 
 <!-- p. 142 -->
 <!-- entete-page: Annexe IV 6 -->
-<!-- pied-page: - 6 - -->
 
 - le taux marginal moyen de 10 % appliqué à l’assiette exemptée est sous-estimé, les indemnités de rupture de contrat de travail bénéficiant davantage aux plus hauts revenus9.
 
@@ -4358,7 +4231,6 @@ Il en résulte qu’en 2024, les indemnités prises en compte par la DSS dans le
 
 <!-- p. 143 -->
 <!-- entete-page: 7 Tableau 4 : Exploitation des codes types indemnités dans le chiffrage des niches sociales Annexe IV -->
-<!-- pied-page: - 7 - -->
 
 <!-- tableau id=p143-t089 pages=143 -->
 | Indemnités déclarées au titre d’une rupture de contrat de travail dans la DSN | Code type de l’indemnité | L’indemnité est incluse dans le chiffrage des niches sociales (O/N) | L’indemnité devrait être incluse dans le chiffrage des niches sociales (O/N) | Montant en 2024 (M€) |
@@ -4377,13 +4249,12 @@ Il en résulte qu’en 2024, les indemnités prises en compte par la DSS dans le
 | Indemnité transactionnelle | 022 | N | O | 2 464 |
 | Indemnité forfaitaire de conciliation prud’homale | 033 | N | O | 353 |
 | Indemnité transactionnelle exonérée fiscalement | 055 | N | O | 6 |
-<!-- /tableau -->
 
-Source : Mission ; liste des codes types DSN, GIP MDS ; DSS.
+- **Source** : Mission ; liste des codes types DSN, GIP MDS ; DSS.
+<!-- /tableau -->
 
 <!-- p. 144 -->
 <!-- entete-page: indemnités de rupture et part des indemnités prises en compte par la DSS dans le chiffrage des Graphique 1 : Déclaration des indemnités de rupture en DSN, régime socio-fiscal associé à ces Annexe IV 8 -->
-<!-- pied-page: - 8 - -->
 
 dépenses sociales
 
@@ -4403,7 +4274,6 @@ Le montant effectivement exempté de cotisations sociales et de CSG-CRDS peut do
 
 <!-- p. 145 -->
 <!-- entete-page: 9 Annexe IV -->
-<!-- pied-page: - 9 - -->
 
 #### 2. Sans remettre en cause les définitions des dépense fiscale et niche sociale retenues par les administrations, la mission estime la dépense fiscale à 0,4 Md€ et la niche sociale à 1,5 Md€, soit un total de 1,9 Md€ soit 50 % de plus
 
@@ -4430,7 +4300,7 @@ D’autre part, il convient de mieux estimer le taux marginal moyen d’impositi
 - 5,1 % pour les ouvriers.
 
 <!-- tableau id=p145-t530 pages=145 -->
-Tableau 5 : Moyenne des taux d’imposition par catégorie socioprofessionnelle en 2022
+- **Titre** : Tableau 5 : Moyenne des taux d’imposition par catégorie socioprofessionnelle en 2022
 
 | Catégorie socioprofessionnelle | Taux moyen d’imposition | Taux marginal moyen d’imposition |
 | --- | --- | --- |
@@ -4439,9 +4309,9 @@ Tableau 5 : Moyenne des taux d’imposition par catégorie socioprofessionnelle 
 | › Employés | 1,7 % | 5,6 % |
 | › Ouvriers | 1,4 % | 5,1 % |
 | Total | 3,5 % | 9,7 % |
-<!-- /tableau -->
 
-Source : ERFS 2022 ; calculs : pôle Science des données de l’IGF.
+- **Source** : ERFS 2022 ; calculs : pôle Science des données de l’IGF.
+<!-- /tableau -->
 
 Encadré 2 : Enquête sur les revenus fiscaux et sociaux (ERFS)
 
@@ -4449,7 +4319,6 @@ L’ERFS mesure ce dont les ménages ont disposé au cours d’une année pour c
 
 <!-- p. 146 -->
 <!-- entete-page: Annexe IV 10 -->
-<!-- pied-page: - 10 - -->
 
 Le champ couvert par l’enquête est celui des ménages dits « ordinaires » résidants en France hexagonale, représentatifs de 97 % de la population française hors DOM-COM. Les personnes vivant en collectivité, en logement précaire ou sans-domicile en sont exclues. L’unité statistique de l’enquête est le ménage (et pas le foyer fiscal ou l’individu), c’est-à-dire l’ensemble des occupants d’un même logement. Cependant une pondération est également disponible au niveau individu, ce qui permet de calculer des agrégats avec ce niveau de granularité.
 
@@ -4464,7 +4333,7 @@ Source : Insee.
 - 15,9 % pour les mises à la retraite.
 
 <!-- tableau id=p146-t305 pages=146 -->
-Tableau 6 : Part des indemnités reçues en 2024 par catégorie socioprofessionnelle
+- **Titre** : Tableau 6 : Part des indemnités reçues en 2024 par catégorie socioprofessionnelle
 
 | Catégorie socioprofessionnelle | Part des montants alloués à la catégorie socioprofessionnelle › Licenciements | Part des montants alloués à la catégorie socioprofessionnelle › Ruptures conventionnelles | Part des montants alloués à la catégorie socioprofessionnelle › Mises à la retraite | Taux marginal moyen d’imposition |
 | --- | --- | --- | --- | --- |
@@ -4474,19 +4343,19 @@ Tableau 6 : Part des indemnités reçues en 2024 par catégorie socioprofessionn
 | ›› Non salariés11 | 1,9 % | 1,1 % | 2,8 % | 19,8 % |
 | ›› Non disponible | 3,0 % | 4,0 % | 1,6 % | 9,7 % |
 | Total | 28,8 % | 21,2 % | 16,4 % | N.A. |
+
+- **Source** : Mission, y compris pôle Science des données de l’IGF ; ERFS 2022 ; extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
 <!-- /tableau -->
 
-Source : Mission, y compris pôle Science des données de l’IGF ; ERFS 2022 ; extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
-
 <!-- tableau id=p146-t496 pages=146 -->
-Tableau 7 : Taux marginaux moyens d’imposition calculés par la mission
+- **Titre** : Tableau 7 : Taux marginaux moyens d’imposition calculés par la mission
 
 | Composante | Licenciements | Ruptures conventionnelles | Mises à la retraite |
 | --- | --- | --- | --- |
 | Taux marginal moyen | 13,9 % | 14,8 % | 15,9 % |
-<!-- /tableau -->
 
-Source : Mission, y compris pôle Science des données de l’IGF ; ERFS 2022 ; extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+- **Source** : Mission, y compris pôle Science des données de l’IGF ; ERFS 2022 ; extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+<!-- /tableau -->
 
 Il en résulte que (cf. tableau 8) la dépense fiscale associée à la rupture conventionnelle, estimée à 279 M€ par la DLF, est estimée à 423 M€ par la mission.
 
@@ -4494,7 +4363,6 @@ Il en résulte que (cf. tableau 8) la dépense fiscale associée à la rupture c
 
 <!-- p. 147 -->
 <!-- entete-page: 11 Tableau 8 : Comparaison de l’estimation des dépenses fiscales associées à la rupture du contrat de travail réalisée par la DLF et la mission Annexe IV -->
-<!-- pied-page: - 11 - -->
 
 <!-- tableau id=p147-t101 pages=147 -->
 | Mode de rupture | Chiffrage DLF | Chiffrage mission |
@@ -4505,9 +4373,9 @@ Il en résulte que (cf. tableau 8) la dépense fiscale associée à la rupture c
 | Total dépenses fiscales | 279 | 423 |
 | Licenciement | N.A. | 478 |
 | Coût par rapport à une contribution au premier euro | N.A. | 902 |
-<!-- /tableau -->
 
-Source : DLF ; mission.
+- **Source** : DLF ; mission.
+<!-- /tableau -->
 
 2.1.2. Sur un périmètre élargi à l’ensemble des indemnités de rupture, la mission considère qu’une information du Parlement relative au manque à gagner, pour l’État, lié au régime d’exemptions, toutes indemnités de rupture confondues, est nécessaire
 
@@ -4522,7 +4390,7 @@ Il résulte de ce chiffrage supplémentaire un coût de 478 M€ pour les licenc
 Tableau 9 : Coût global de l’ensemble des mesures fiscales relatives à la rupture
 
 <!-- tableau id=p147-t525 pages=147 -->
-conventionnelle, la mise à la retraite et aux licenciements (en M€)
+- **Titre** : conventionnelle, la mise à la retraite et aux licenciements (en M€)
 
 | Mode de rupture | Chiffrage DLF | Chiffrage mission |
 | --- | --- | --- |
@@ -4532,13 +4400,12 @@ conventionnelle, la mise à la retraite et aux licenciements (en M€)
 | Total dépenses fiscales (A) | 279 | 423 |
 | Licenciement (B) | N.A. | 478 |
 | Total élargi C = A+B | N.A. | 902 |
-<!-- /tableau -->
 
-Source : DLF ; mission.
+- **Source** : DLF ; mission.
+<!-- /tableau -->
 
 <!-- p. 148 -->
 <!-- entete-page: Annexe IV 12 -->
-<!-- pied-page: - 12 - -->
 
 ##### 2.2. Pour les niches sociales, la mission retient une méthodologie qui fait masse de l’ensemble des indemnités perçues et élargit de facto l’assiette exemptée
 
@@ -4560,7 +4427,6 @@ Celle-ci peut également être améliorée en :
 
 <!-- p. 149 -->
 <!-- entete-page: 13 Annexe IV -->
-<!-- pied-page: - 13 - -->
 
 Il en résulte que le coût des niches sociales associées aux indemnités de rupture de contrat de travail est, après allègements généraux (cf. tableau 10, tableau 11), de 1 493 M€ d’après la mission contre 1 061 M€ d’après la DSS. Ce coût se décompose comme suit :
 
@@ -4575,7 +4441,7 @@ Concernant le produit de la contribution spécifique, le chiffrage établi par l
 Tableau 10 : Chiffrage des exemptions sociales de cotisations et contributions en 2024 (en M€)
 
 <!-- tableau id=p149-t272 pages=149 -->
-d’après les calculs de la mission
+- **Titre** : d’après les calculs de la mission
 
 | Indicateur | Indemnités de licenciement | Indemnités de rupture conventionnelle | Indemnités de mise à la retraite |
 | --- | --- | --- | --- |
@@ -4589,13 +4455,12 @@ d’après les calculs de la mission
 | Montant de la contribution patronale spécifique (H) | N.A. | -821 | -15 |
 | Perte de cotisations avant allègements généraux (I = E+H) nette de la contribution patronale | 1 503 | 410 | 5 |
 | Perte de cotisations après allègements généraux nette de la contribution patronale (J = G+H) | 1 324 | 164 | 4 |
-<!-- /tableau -->
 
-Source : Mission ; document de calcul de la DSS ; extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+- **Source** : Mission ; document de calcul de la DSS ; extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+<!-- /tableau -->
 
 <!-- p. 150 -->
 <!-- entete-page: Tableau 11 : Comparaison de l’estimation des niches sociales après allègements généraux associées aux ruptures de contrat de travail de la DSS et de la mission (en M€) Annexe IV 14 -->
-<!-- pied-page: - 14 - -->
 
 <!-- tableau id=p150-t101 pages=150 -->
 | Mode de rupture | Chiffrage DSS | Chiffrage mission |
@@ -4619,16 +4484,16 @@ Source : DSS ; mission.
 Tableau 12 : Taux de cotisation avant et après allègements généraux utilisés par la mission,
 
 <!-- tableau id=p150-t472 pages=150 -->
-comparés à ceux utilisés par la DSS
+- **Titre** : comparés à ceux utilisés par la DSS
 
 | Mode de rupture | Avant allègements généraux › Taux de cotisation › retenu par la DSS | Avant allègements généraux › Taux de cotisation › retenu par la mission | Après allègements généraux › Taux de cotisation › retenu par la DSS | Après allègements généraux › Taux de cotisation › retenu par la mission |
 | --- | --- | --- | --- | --- |
 | Licenciement | 42 % | 52 % | 37 % | 46 % |
 | › Rupture conventionnelle | 45 % | 60 % | 36 % | 48 % |
 | › Mise à la retraite | 40 % | 60 % | 39 % | 58 % |
-<!-- /tableau -->
 
-Source : Mission ; document de calcul de la DSS ; extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss. Note : Les taux retenus sont issus du rapprochement des cotisations perçues avec l’assiette assujettie calculés par l’Acoss.
+- **Source** : Mission ; document de calcul de la DSS ; extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss. Note : Les taux retenus sont issus du rapprochement des cotisations perçues avec l’assiette assujettie calculés par l’Acoss.
+<!-- /tableau -->
 
 Il en résulte une perte de recettes pour les administrations de sécurité sociale (sur le champ plus large que le PLFSS), après allègements généraux, de 2 068 M€, dont (cf. tableau 13) :
 
@@ -4642,7 +4507,6 @@ Il en résulte une perte de recettes pour les administrations de sécurité soci
 
 <!-- p. 151 -->
 <!-- entete-page: 15 Tableau 13 : Chiffrage des pertes de recettes sur un périmètre toutes administrations sociales Annexe IV -->
-<!-- pied-page: - 15 - -->
 
 <!-- tableau id=p151-t089 pages=151 -->
 | Indicateur | Indemnités de licenciement | Indemnités de rupture conventionnelle | Indemnités de mise à la retraite | Total |
@@ -4653,9 +4517,9 @@ Il en résulte une perte de recettes pour les administrations de sécurité soci
 | Perte de cotisations après allègements généraux nette de la contribution patronale (J = | 1 647 | 492 | 13 |  |
 | + |  |  |  | 2 151 |
 | G+H) |  |  |  |  |
-<!-- /tableau -->
 
-Source : Mission ; document de calcul de la DSS ; extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+- **Source** : Mission ; document de calcul de la DSS ; extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+<!-- /tableau -->
 
 ##### 2.3. Le coût du régime socio-fiscal spécifique toutes administrations publiques par rapport à une contribution au premier euro est de 3,1 Md€
 
@@ -4681,12 +4545,11 @@ Ce forfait social n’est créateur d’aucun droit. Il est donc singulier qu’
 
 <!-- p. 152 -->
 <!-- entete-page: Annexe IV 16 -->
-<!-- pied-page: - 16 - -->
 
 Tableau 14 : Application de la contribution spécifique à 40 % sur les indemnités de rupture
 
 <!-- tableau id=p152-t107 pages=152 -->
-conventionnelle et de mise à la retraite sur le périmètre du PLFSS 2024
+- **Titre** : conventionnelle et de mise à la retraite sur le périmètre du PLFSS 2024
 
 | Indicateur | Contribution à 30% › Calculs DSS › Rupture conv. | Contribution à 30% › Calculs DSS › Mise à la retraite | Contribution à 30% › Calculs Mission › Rupture conv. | Contribution à 30% › Calculs Mission › Mise à la retraite | Contribution à 40% › Calculs Mission › Rupture conv. | Contribution à 40% › Calculs Mission › Mise à la retraite |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4695,9 +4558,9 @@ conventionnelle et de mise à la retraite sur le périmètre du PLFSS 2024
 | Cotisations qui auraient dû être prélevées, nettes après allègements généraux (G = C*F) | 798 | 26 | 985 | 19 | 985 | 19 |
 | Montant de la contribution patronale spécifique (H) | -661 | -20 | -821 | 15 | -1 095 | -20 |
 | Perte cotisations après allègements généraux nette de la contribution patronale (J = G+H) | 137 | 6 | 164 | 4,5 | -109 | -1 |
-<!-- /tableau -->
 
-Source : Document de calcul de la DSS pour l’annexe du PLACSS.
+- **Source** : Document de calcul de la DSS pour l’annexe du PLACSS.
+<!-- /tableau -->
 
 <!-- p. 153 -->
 
@@ -4730,7 +4593,6 @@ Source : Document de calcul de la DSS pour l’annexe du PLACSS.
 
 <!-- p. 155 -->
 <!-- entete-page: Annexe V -->
-<!-- pied-page: - 1 - -->
 
 #### 1. Les indemnités de rupture sont plus inégalement réparties que les revenus
 
@@ -4764,7 +4626,6 @@ La concentration de la distribution des indemnités versées est ainsi très sup
 
 <!-- p. 156 -->
 <!-- entete-page: Annexe V -->
-<!-- pied-page: - 2 - -->
 
 Graphique 1 : Répartition des indemnités versées par montant (1 plafond annuel de la Sécurité
 
@@ -4844,7 +4705,6 @@ Source : Extractions du bloc 52 de la DSN opérée par la direction des statisti
 
 <!-- p. 157 -->
 <!-- entete-page: Annexe V -->
-<!-- pied-page: - 3 - -->
 
 Graphique 3 : Part du montant des indemnités et du nombre d’indemnités selon leur montant
 
@@ -4888,12 +4748,11 @@ Ces indemnités sont en hausse de 3 % en euros courants par rapport à 2019 (cf.
 
 <!-- p. 158 -->
 <!-- entete-page: Annexe V -->
-<!-- pied-page: - 4 - -->
 
 Tableau 1 : Évolution des montants d’indemnité de rupture de contrat entre 2019 et 2024 par
 
 <!-- tableau id=p158-t101 pages=158 -->
-mode de rupture (en M€)
+- **Titre** : mode de rupture (en M€)
 
 | Indicateur | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | Évolution |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4903,14 +4762,14 @@ mode de rupture (en M€)
 | Rupture conventionnelle collective | 385 | 463 | 881 | 668 | 664 | 662 | 72 % |
 | Mise à la retraite | 75 | 67 | 71 | 69 | 63 | 64 | -14 % |
 | Total | 8 733 | 8 349 | 9 350 | 9 027 | 8 417 | 8 955 | 3 % |
-<!-- /tableau -->
 
-Source : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+- **Source** : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+<!-- /tableau -->
 
 Tableau 2 : Évolution de la part de chaque mode de rupture de contrat dans le total des indemnités
 
 <!-- tableau id=p158-t311 pages=158 -->
-de rupture de contrat de travail entre 2019 et 2024 (en % et points de pourcentage)
+- **Titre** : de rupture de contrat de travail entre 2019 et 2024 (en % et points de pourcentage)
 
 | Indicateur | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | Évolution |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4920,9 +4779,9 @@ de rupture de contrat de travail entre 2019 et 2024 (en % et points de pourcenta
 | ›› Rupture conventionnelle collective | 4 % | 6 % | 9 % | 7 % | 8 % | 7 % | 3 p% |
 | ›› Mise à la retraite | 1 % | 1 % | 1 % | 1 % | 1 % | 1 % | 0 p% |
 | Total | 100 % | 100 % | 100 % | 100 % | 100 % | 100 % | 0 p% |
-<!-- /tableau -->
 
-Source : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+- **Source** : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+<!-- /tableau -->
 
 La stabilité du montant des indemnités de rupture de contrat de travail versées aux salariés faisant l’objet d’un traitement socio-fiscal spécifique (+ 3 % entre 2019 et 2024) peut néanmoins être mise en regard de l’évolution divergente du nombre de ruptures et du montant moyen des indemnités de rupture versées (cf. graphique 4) :
 
@@ -4934,7 +4793,6 @@ Dès lors, la stabilité du montant total des indemnités versées sur la pério
 
 <!-- p. 159 -->
 <!-- entete-page: Annexe V -->
-<!-- pied-page: - 5 - -->
 
 Graphique 4 : Évolution comparée du montant des indemnités de rupture de contrat de travail versées, du nombre de ruptures de contrat de travail et du montant moyen des indemnités versées
 
@@ -4988,7 +4846,6 @@ Le montant moyen de l’indemnité de rupture de contrat de travail est ainsi de
 
 <!-- p. 160 -->
 <!-- entete-page: Annexe V -->
-<!-- pied-page: - 6 - -->
 
 Les indemnités de rupture conventionnelle individuelle, en particulier, diminuent de 22 % sur la période, passant de 8 177 € à 6 393 €. Cette évolution ne s’explique pas par la hausse de 10 points de la contribution patronale spécifique sur la fraction d’indemnité exemptée de cotisations sociales le 1er septembre 2023, la baisse la plus importante ayant eu lieu entre 2019 et 2022 (cf. graphique 6). Elle ne s’explique pas non plus par l’âge des bénéficiaires, la pyramide des âges des bénéficiaires étant identique en 2019 et en 2024. Elle pourrait en revanche s’expliquer par :
 
@@ -4999,7 +4856,7 @@ Les indemnités de rupture conventionnelle individuelle, en particulier, diminue
 Tableau 3 : Évolution du montant moyen d’indemnité perçu à la suite de la rupture d’un contrat de
 
 <!-- tableau id=p160-t264 pages=160 -->
-travail entre 2019 et 2024 par mode de rupture (en €)
+- **Titre** : travail entre 2019 et 2024 par mode de rupture (en €)
 
 | Indicateur | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | Évolution |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5009,9 +4866,9 @@ travail entre 2019 et 2024 par mode de rupture (en €)
 | Rupture conventionnelle collective | 70 958 | 52 915 | 64 328 | 58 638 | 65 756 | 71 572 | 1 % |
 | Mise à la retraite | 30 052 | 25 938 | 27 094 | 27 595 | 33 756 | 34 696 | 15 % |
 | Total | 13 251 | 12 812 | 13 077 | 11 803 | 10 820 | 11 053 | -17 % |
-<!-- /tableau -->
 
-Source : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss. Nota bene : Les résultats correspondent à la moyenne des indemnités perçues pour les ruptures de contrat de travail dont le montant est non nul. Pour les Démission ou départ en retraites et les licenciements pour motif personnel, le montant moyen n’inclut donc pas les ruptures de contrats de travail qui ne bénéficient pas d’une indemnité de rupture (ce qui est le cas général pour les Démission ou départ en retraites et pour les licenciements pour faute grave ou lourde).
+- **Source** : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss. Nota bene : Les résultats correspondent à la moyenne des indemnités perçues pour les ruptures de contrat de travail dont le montant est non nul. Pour les Démission ou départ en retraites et les licenciements pour motif personnel, le montant moyen n’inclut donc pas les ruptures de contrats de travail qui ne bénéficient pas d’une indemnité de rupture (ce qui est le cas général pour les Démission ou départ en retraites et pour les licenciements pour faute grave ou lourde).
+<!-- /tableau -->
 
 Graphique 5 : Montant moyen d’indemnité perçu à la suite de la rupture d’un contrat de travail par
 
@@ -5053,7 +4910,6 @@ Source : Extractions du bloc 52 de la DSN opérée par la direction des statisti
 
 <!-- p. 161 -->
 <!-- entete-page: Annexe V -->
-<!-- pied-page: - 7 - -->
 
 Graphique 6 : Évolution du montant moyen de l’indemnité de rupture conventionnelle entre 2019
 
@@ -5075,7 +4931,6 @@ Concernant les ruptures conventionnelles collectives et les mises à la retraite
 
 <!-- p. 162 -->
 <!-- entete-page: Annexe V -->
-<!-- pied-page: - 8 - -->
 
 Les salariés concernés par une rupture conventionnelle collective ont plus de dix ans d’ancienneté dans 46 % des cas, ceux concernés par une mise à la retraite dans 69 % des cas, contre seulement 27 % pour les licenciements pour motif personnel.
 
@@ -5084,7 +4939,7 @@ De même, les cadres bénéficient de 77 % des indemnités versées pour rupture
 Tableau 4 : Nombre de salariés concernés par une rupture selon l’ancienneté du contrat de travail,
 
 <!-- tableau id=p162-t196 pages=162 -->
-par motif de rupture, en 2024
+- **Titre** : par motif de rupture, en 2024
 
 | Ancienneté du contrat | Licenciement pour motif personnel | Rupture conventionnelle individuelle | Licenciement économique | Rupture conventionnelle collective | Mise à la retraite | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5095,14 +4950,14 @@ par motif de rupture, en 2024
 | 20 à 29 ans | 15 308 | 7 699 | 6 191 | 1 313 | 339 | 30 850 |
 | 30 et plus | 7 207 | 2 453 | 2 826 | 1 082 | 432 | 14 000 |
 | Total | 208 080 | 493 692 | 97 313 | 9 255 | 1 854 | 810 194 |
-<!-- /tableau -->
 
-Source : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+- **Source** : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+<!-- /tableau -->
 
 Tableau 5 : Part des ruptures selon l’ancienneté du contrat de travail, par motif de rupture,
 
 <!-- tableau id=p162-t371 pages=162 -->
-en 2024
+- **Titre** : en 2024
 
 | Ancienneté du contrat | Licenciement pour motif personnel | Rupture conventionnelle individuelle | Licenciement économique | Rupture conventionnelle collective | Mise à la retraite | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5113,14 +4968,14 @@ en 2024
 | ›› 20 à 29 ans | 7 % | 2 % | 6 % | 14 % | 18 % | 4 % |
 | ›› 30 et plus | 3 % | 0 % | 3 % | 12 % | 23 % | 2 % |
 | Total | 100 % | 100 % | 100 % | 100 % | 100 % | 100 % |
-<!-- /tableau -->
 
-Source : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+- **Source** : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+<!-- /tableau -->
 
 Tableau 6 : Montant des indemnités versées selon l’ancienneté du contrat de travail, par motif de
 
 <!-- tableau id=p162-t547 pages=162 -->
-rupture (en M€)
+- **Titre** : rupture (en M€)
 
 | Ancienneté du contrat | Licenciement pour motif personnel | Rupture conventionnelle individuelle | Licenciement économique | Rupture conventionnelle collective | Mise à la retraite | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5131,18 +4986,17 @@ rupture (en M€)
 | 20 à 29 ans | 662 | 350 | 324 | 164 | 14 | 1 514 |
 | 30 et plus | 411 | 161 | 193 | 140 | 29 | 934 |
 | Total | 3 453 | 3 156 | 1 619 | 662 | 64 | 8 955 |
-<!-- /tableau -->
 
-Source : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+- **Source** : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+<!-- /tableau -->
 
 <!-- p. 163 -->
 <!-- entete-page: Annexe V -->
-<!-- pied-page: - 9 - -->
 
 Tableau 7 : Part des indemnités versées selon l’ancienneté du contrat de travail, par motif de
 
 <!-- tableau id=p163-t101 pages=163 -->
-rupture (en %)
+- **Titre** : rupture (en %)
 
 | Ancienneté du contrat | Licenciement pour motif personnel | Rupture conventionnelle individuelle | Licenciement économique | Rupture conventionnelle collective | Mise à la retraite | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5153,14 +5007,14 @@ rupture (en %)
 | › 20 à 29 ans | 19 % | 11 % | 20 % | 25 % | 22 % | 17 % |
 | › 30 et plus | 12 % | 5 % | 12 % | 21 % | 45 % | 10 % |
 | Total | 100 % | 100 % | 100 % | 100 % | 100 % | 100 % |
-<!-- /tableau -->
 
-Source : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+- **Source** : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+<!-- /tableau -->
 
 Tableau 8 : Montant moyen des indemnités versées selon l’ancienneté du contrat de travail, par
 
 <!-- tableau id=p163-t276 pages=163 -->
-motif de rupture (en €)
+- **Titre** : motif de rupture (en €)
 
 | Ancienneté du contrat | Licenciement pour motif personnel | Rupture conv. individuelle | Licenciement économique | Rupture conv. collective | Mise à la retraite | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5171,14 +5025,14 @@ motif de rupture (en €)
 | 20 à 29 ans | 43 273 | 45 482 | 52 291 | 124 791 | 40 923 | 49 078 |
 | 30 et plus | 57 052 | 65 711 | 68 316 | 128 998 | 66 548 | 66 696 |
 | Total | 16 595 | 6 393 | 16 640 | 71 572 | 34 696 | 11 053 |
-<!-- /tableau -->
 
-Source : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+- **Source** : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+<!-- /tableau -->
 
 Tableau 9 : Différence entre les montants moyens d’indemnités pour licenciement pour motif
 
 <!-- tableau id=p163-t452 pages=163 -->
-personnel et rupture conventionnelle individuelle
+- **Titre** : personnel et rupture conventionnelle individuelle
 
 | Ancienneté du contrat | Licenciement pour motif personnel (A) | Rupture conventionnelle individuelle (B) | Différence (B/A-1) |
 | --- | --- | --- | --- |
@@ -5189,13 +5043,12 @@ personnel et rupture conventionnelle individuelle
 | 20 à 29 ans | 43 273 | 45 482 | 5 % |
 | 30 et plus | 57 052 | 65 711 | 15 % |
 | Total | 16 595 | 6 393 | -61 % |
-<!-- /tableau -->
 
-Source : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+- **Source** : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+<!-- /tableau -->
 
 <!-- p. 164 -->
 <!-- entete-page: Annexe V -->
-<!-- pied-page: - 10 - -->
 
 ##### 1.3. Les PME font un usage plus important des ruptures conventionnelles, qui portent sur des salariés moins anciens et ouvrant droit à des indemnités plus faibles
 
@@ -5211,12 +5064,11 @@ Le recours aux modes de rupture du contrat de travail varie suivant la taille de
 
 <!-- p. 165 -->
 <!-- entete-page: Annexe V -->
-<!-- pied-page: - 11 - -->
 
 Tableau 10 : Montant total des ruptures de contrat de travail en 2024 par catégorie d’entreprise et
 
 <!-- tableau id=p165-t101 pages=165 -->
-type de rupture (en M€)
+- **Titre** : type de rupture (en M€)
 
 | Taille des entreprises | Licenc. pour motif personnel | Rupture convent. individ. | Licenc. éco. | Rupture convent. Collective | Mise à la retraite | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5224,14 +5076,14 @@ type de rupture (en M€)
 | Entre 10 et 249 salariés / PME | 1 253 | 1 431 | 716 | 51 | 19 | 3 470 |
 | Plus de 250 salariés / ETI et grandes entreprises | 1 924 | 1 130 | 596 | 607 | 35 | 4 293 |
 | Total | 3 453 | 3 156 | 1 619 | 662 | 64 | 8 955 |
-<!-- /tableau -->
 
-Source : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+- **Source** : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+<!-- /tableau -->
 
 Tableau 11 : Part des différents modes de rupture de contrat de travail dans le nombre de ruptures
 
 <!-- tableau id=p165-t286 pages=165 -->
-en 2024
+- **Titre** : en 2024
 
 | Taille des entreprises | Licenc. pour motif personnel | Rupture convent. individ. | Licenc. éco. | Rupture convent. Collective | Mise à la retraite | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5239,14 +5091,14 @@ en 2024
 | › Entre 10 et 249 salariés / PME | 26 % | 62 % | 11 % | 1 % | 0 % | 100 % |
 | › Plus de 250 salariés / ETI et grandes entreprises | 48 % | 37 % | 11 % | 4 % | 0 % | 100 % |
 | Total | 25 % | 62 % | 12 % | 1 % | 0 % | 100 % |
-<!-- /tableau -->
 
-Source : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+- **Source** : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+<!-- /tableau -->
 
 Tableau 12 : Part (en %) des différents modes de rupture de contrat de travail dans les indemnités
 
 <!-- tableau id=p165-t476 pages=165 -->
-versées aux salariés par catégorie d’entreprise en 2024
+- **Titre** : versées aux salariés par catégorie d’entreprise en 2024
 
 | Taille des entreprises | Licenc. pour motif personnel | Rupture convent. individ. | Licenc. éco. | Rupture convent. Collective | Mise à la retraite | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5254,9 +5106,9 @@ versées aux salariés par catégorie d’entreprise en 2024
 | › Entre 10 et 249 salariés / PME | 36 % | 41 % | 21 % | 1 % | 1 % | 100 % |
 | › Plus de 250 salariés / ETI et grandes entreprises | 45 % | 26 % | 14 % | 14 % | 1 % | 100 % |
 | Total | 39 % | 35 % | 18 % | 7 % | 1 % | 100 % |
-<!-- /tableau -->
 
-Source : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+- **Source** : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+<!-- /tableau -->
 
 Rapporté à la part de chaque catégorie d’entreprises dans la répartition de l’emploi salarié (cf. tableau 13) :
 
@@ -5266,14 +5118,13 @@ Rapporté à la part de chaque catégorie d’entreprises dans la répartition d
 
 <!-- p. 166 -->
 <!-- entete-page: Annexe V -->
-<!-- pied-page: - 12 - -->
 
 - les entreprises de taille intermédiaire (ETI) et grandes entreprises versent autant d’indemnité de départ (48 %) que ce que leur part dans l’emploi salarié supposerait (54 %), ce alors que les indemnités moyennes de départ versées sont plus élevées (cf. infra). Ceci s’explique par le fait qu’elles connaissent moins de ruptures (elles représentent 19 % des ruptures alors qu’elles représentent 54 % de l’emploi salarié).
 
 Tableau 13 : Part (en %) des indemnités de rupture de contrats de travail versées en 2024 par catégorie d’entreprise comparée à la part de l’emploi salarié dans chaque catégorie d’entreprise
 
 <!-- tableau id=p166-t189 pages=166 -->
-(agrégé)
+- **Titre** : (agrégé)
 
 | Indicateur | Licenc. pour motif perso. | Rupture convent. individ. | Licenc. Éco. | Rupture convent. Col. | Mise à la retraite | Total | Part dans l’emploi salarié |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5281,9 +5132,9 @@ Tableau 13 : Part (en %) des indemnités de rupture de contrats de travail vers�
 | › Entre 10 et 249 salariés / PME | 36 % | 45 % | 44 % | 8 % | 30 % | 39 % | 29 % |
 | › Plus de 250 salariés / ETI et grandes entreprises | 56 % | 36 % | 37 % | 92 % | 54 % | 48 % | 54 % |
 | Total | 100 % | 100 % | 100 % | 100 % | 100 % | 100 % | 100 % |
-<!-- /tableau -->
 
-Source : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss ; INSEE (2023). « Les entreprises en France : édition 2023 ». INSEE Références.
+- **Source** : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss ; INSEE (2023). « Les entreprises en France : édition 2023 ». INSEE Références.
+<!-- /tableau -->
 
 ###### L’augmentation de 3 % des indemnités versées entre 2019 et 2024 est la résultante d’évolution très différenciée entre les catégories d’entreprises (cf. tableau 14) :
 
@@ -5294,7 +5145,7 @@ Source : Extractions du bloc 52 de la DSN opérée par la direction des statisti
 Tableau 14 : Évolution du montant des indemnités de rupture de contrat de travail versées
 
 <!-- tableau id=p166-t510 pages=166 -->
-entre 2019 et 2024 par catégorie d’entreprise (en M€)
+- **Titre** : entre 2019 et 2024 par catégorie d’entreprise (en M€)
 
 | Montant total (M€) | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | Évol. 2019-2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5315,7 +5166,6 @@ Source : Extractions du bloc 52 de la DSN opérée par la direction des statisti
 
 <!-- p. 167 -->
 <!-- entete-page: Annexe V -->
-<!-- pied-page: - 13 - -->
 
 Graphique 7 : Évolution entre 2019 et 2024 de la sous-représentation ou de la surreprésentation
 
@@ -5363,12 +5213,11 @@ Cette évolution différenciée entre 2019 et 2024 par catégorie d’entreprise
 
 <!-- p. 168 -->
 <!-- entete-page: Annexe V -->
-<!-- pied-page: - 14 - -->
 
 Tableau 15 : Évolution des montants d’indemnité de rupture de contrat de travail associés à la
 
 <!-- tableau id=p168-t101 pages=168 -->
-rupture conventionnelle individuelle entre 2019 et 2024 (en M€)
+- **Titre** : rupture conventionnelle individuelle entre 2019 et 2024 (en M€)
 
 | Indicateur | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | Évol. 2019-2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5381,9 +5230,9 @@ rupture conventionnelle individuelle entre 2019 et 2024 (en M€)
 | Entre 500 et 1 999 salariés | 489 | 464 | 483 | 453 | 441 | 468 | -4 % |
 | 2 000 salariés ou plus | 731 | 381 | 445 | 395 | 412 | 364 | -50 % |
 | Total | 3 222 | 2 900 | 3 152 | 3 165 | 3 119 | 3 156 | -2 % |
-<!-- /tableau -->
 
-Source : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+- **Source** : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+<!-- /tableau -->
 
 ###### 1.3.2. Le montant moyen des indemnités versées est croissant avec la taille de l’entreprise
 
@@ -5392,7 +5241,7 @@ Le montant moyen des indemnités versées (cf. tableau 16) est croissant avec la
 Tableau 16 : Montants moyens des indemnités de rupture de contrat de travail par mode de
 
 <!-- tableau id=p168-t400 pages=168 -->
-rupture et catégorie d’entreprise en 2024 (en €)
+- **Titre** : rupture et catégorie d’entreprise en 2024 (en €)
 
 | Montant moyen d’IR par rupture (€) | Licenc. pour motif personnel | Rupture convent. individ. | Licenc. éco. | Rupture convent. Collective | Mise à la retraite | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5405,9 +5254,9 @@ rupture et catégorie d’entreprise en 2024 (en €)
 | Entre 500 et 1 999 salariés | 23 585 | 15 638 | 50 925 | 99 797 | 41 060 | 24 035 |
 | 2 000 salariés ou plus | 21 219 | 15 415 | 19 294 | 110 934 | 45 797 | 23 299 |
 | Total | 16 595 | 6 393 | 16 640 | 71 572 | 34 696 | 11 053 |
-<!-- /tableau -->
 
-Source : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+- **Source** : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+<!-- /tableau -->
 
 Le montant moyen des indemnités versées est, par rapport à la moyenne des indemnités :
 
@@ -5419,7 +5268,6 @@ Le montant moyen des indemnités versées est, par rapport à la moyenne des ind
 
 <!-- p. 169 -->
 <!-- entete-page: Annexe V -->
-<!-- pied-page: - 15 - -->
 
 Graphique 8 : Montants moyens des indemnités de rupture de contrat de travail versées par catégorie d’entreprise rapportés à la moyenne des indemnités de rupture de contrat de travail
 
@@ -5484,7 +5332,7 @@ Source : Extractions du bloc 52 de la DSN opérée par la direction des statisti
 Tableau 17 : Comparaison des montants moyens des indemnités de rupture de contrat de travail par mode de rupture et catégorie d’entreprise en 2024 avec les montants moyens des indemnités
 
 <!-- tableau id=p169-t523 pages=169 -->
-par mode de rupture (en %)
+- **Titre** : par mode de rupture (en %)
 
 | Indicateur | Licenc. pour motif personnel | Rupture convent. individ. | Licenc. éco. | Rupture convent. Collective | Mise à la retraite | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5496,13 +5344,12 @@ par mode de rupture (en %)
 | ›› Entre 250 et 499 salariés | 22 % | 117 % | 176 % | -24 % | -1 % | 78 % |
 | ›› Entre 500 et 1 999 salariés | 42 % | 145 % | 206 % | 39 % | 18 % | 117 % |
 | › 2 000 salariés ou plus | 28 % | 141 % | 16 % | 55 % | 32 % | 111 % |
-<!-- /tableau -->
 
-Source : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss. Note de lecture : En 2024, le montant moyen des indemnités versées en cas de licenciement pour motif personnel dans les entreprises de moins de 10 salariés est inférieur de 44 % au montant moyen des indemnités pour licenciement pour motif personnel versées dans l’ensemble des entreprises.
+- **Source** : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss. Note de lecture : En 2024, le montant moyen des indemnités versées en cas de licenciement pour motif personnel dans les entreprises de moins de 10 salariés est inférieur de 44 % au montant moyen des indemnités pour licenciement pour motif personnel versées dans l’ensemble des entreprises.
+<!-- /tableau -->
 
 <!-- p. 170 -->
 <!-- entete-page: Annexe V -->
-<!-- pied-page: - 16 - -->
 
 Graphique 9 : Montants moyens des indemnités de rupture de contrat de travail versées par catégorie d’entreprise comparés à la moyenne des indemnités de rupture de contrat de travail par
 
@@ -5556,12 +5403,11 @@ En 2024, les modes de rupture du contrat de travail sont peu différenciés selo
 
 <!-- p. 171 -->
 <!-- entete-page: Annexe V -->
-<!-- pied-page: - 17 - -->
 
 Tableau 18 : Part de chaque mode de rupture dans le total des ruptures par catégorie
 
 <!-- tableau id=p171-t101 pages=171 -->
-socioprofessionnelle en 2024
+- **Titre** : socioprofessionnelle en 2024
 
 | Catégorie | Licenciement pour motif personnel | Rupture conventionnelle individuelle | Licenciement économique | Rupture conventionnelle collective | Mise à la retraite | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5569,16 +5415,16 @@ socioprofessionnelle en 2024
 | › Professions intermédiaires | 24 % | 63 % | 12 % | 1 % | 0 % | 100 % |
 | › Cadres | 21 % | 64 % | 13 % | 3 % | 0 % | 100 % |
 | Total | 26 % | 61 % | 12 % | 1 % | 0 % | 100 % |
-<!-- /tableau -->
 
-Source : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+- **Source** : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+<!-- /tableau -->
 
 En 2024, 57 % des indemnités de rupture de contrat de travail sont perçues par des cadres, soit 4 888 M€ sur 8 505 M€ (cf. tableau 19, tableau 20), alors que ceux-ci représentent 25 % des salariés et 40 % de la masse salariale nationale, soit une surreprésentation parmi les indemnités de rupture versées de 17 points de pourcentage, qui se constate pour l’ensemble des modes de rupture.
 
 Tableau 19 : Montant des indemnités de rupture de contrat de travail versées en 2024 par
 
 <!-- tableau id=p171-t341 pages=171 -->
-catégorie socioprofessionnelle et type de rupture (en M€)
+- **Titre** : catégorie socioprofessionnelle et type de rupture (en M€)
 
 | Catégorie | Licenc. pour motif personnel | Rupture convent. individ. | Licenc. Éco. | Rupture convent. Collective | Mise à la retraite | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5589,27 +5435,26 @@ catégorie socioprofessionnelle et type de rupture (en M€)
 | Chefs d’entreprises, non salariés | 89 | 41 | 10 | 0 | 2 | 141 |
 | Non disponible | 77 | 142 | 74 | 12 | 1 | 306 |
 | Total | 3 453 | 3 156 | 1 619 | 662 | 64 | 8 955 |
-<!-- /tableau -->
 
-Source : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+- **Source** : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+<!-- /tableau -->
 
 Tableau 20 : Part des indemnités de rupture de contrats de travail versées en 2024 par catégorie
 
 <!-- tableau id=p171-t588 pages=171 -->
-socioprofessionnelle, pour chaque motif de rupture de contrat de travail
+- **Titre** : socioprofessionnelle, pour chaque motif de rupture de contrat de travail
 
 | Catégorie | Licenc. Pour motif perso. | Rupture convent. individ. | Licenc. Éco. | Rupture convent. Collective | Mise à la retraite | Total | Part parmi la masse salariale nationale |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Employés ou ouvriers | 30 % | 25 % | 30 % | 9 % | 17 % | 27 % | 40 % |
 | › Professions intermédiaires | 13 % | 16 % | 20 % | 15 % | 14 % | 16 % | 20 % |
 | › Cadres | 56 % | 58 % | 50 % | 77 % | 68 % | 57 % | 40 % |
-<!-- /tableau -->
 
-Source : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss ; INSEE, enquête Emploi de 2024. Nota bene : Le calcul de la part respective de chaque catégorie socioprofessionnelle a été calculée hors artisans, commerçants, chefs d’entreprise et agriculteurs.
+- **Source** : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss ; INSEE, enquête Emploi de 2024. Nota bene : Le calcul de la part respective de chaque catégorie socioprofessionnelle a été calculée hors artisans, commerçants, chefs d’entreprise et agriculteurs.
+<!-- /tableau -->
 
 <!-- p. 172 -->
 <!-- entete-page: Annexe V -->
-<!-- pied-page: - 18 - -->
 
 ###### 1.4.2. Alors que les cadres perçoivent en moyenne un salaire brut 2,4 fois plus élevé que celui des ouvriers et employés, ils perçoivent en moyenne des indemnités 6,2 fois supérieures
 
@@ -5628,7 +5473,7 @@ Les différences de montant moyen d’indemnités de rupture de contrat de trava
 Tableau 21 : Montants moyens des indemnités de rupture de contrat de travail par mode de
 
 <!-- tableau id=p172-t355 pages=172 -->
-rupture et catégorie socioprofessionnelle en 2024 (en €)
+- **Titre** : rupture et catégorie socioprofessionnelle en 2024 (en €)
 
 | Catégorie | Licenc. pour motif personnel | Rupture convent. individ. | Licenc. éco. | Rupture convent. Collective | Mise à la retraite | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5636,9 +5481,9 @@ rupture et catégorie socioprofessionnelle en 2024 (en €)
 | Professions intermédiaires | 13 649 | 5 817 | 19 378 | 52 388 | 26 371 | 9 971 |
 | Cadres | 55 982 | 16 969 | 38 750 | 124 794 | 73 182 | 30 650 |
 | Total | 16 595 | 6 393 | 16 640 | 71 572 | 34 696 | 11 053 |
-<!-- /tableau -->
 
-Source : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+- **Source** : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+<!-- /tableau -->
 
 Graphique 10 : Comparaison du montant moyen des indemnités de rupture de contrat de travail et
 
@@ -5682,10 +5527,9 @@ Source : Extractions du bloc 52 de la DSN opérée par la direction des statisti
 
 <!-- p. 173 -->
 <!-- entete-page: Annexe V -->
-<!-- pied-page: - 19 - -->
 
 <!-- tableau id=p173-t089 pages=173 -->
-Tableau 22 :  Salaire brut annuel moyen en 2022 par catégorie socioprofessionnelle
+- **Titre** : Tableau 22 :  Salaire brut annuel moyen en 2022 par catégorie socioprofessionnelle
 
 | Catégorie | Salaire brut annuel moyen (en €) | Écart à la moyenne pour l’ensemble des salariés |
 | --- | --- | --- |
@@ -5693,9 +5537,9 @@ Tableau 22 :  Salaire brut annuel moyen en 2022 par catégorie socioprofessionne
 | Professions intermédiaires | 40 807 | -2 % |
 | Cadres | 72 031 | 73 % |
 | Ensemble | 41 594 | 0 % |
-<!-- /tableau -->
 
-Source : Insee.
+- **Source** : Insee.
+<!-- /tableau -->
 
 Graphique 11 : Rapport entre le salaire brut moyen et les indemnités moyennes de rupture de
 
@@ -5736,7 +5580,7 @@ Ces écarts sont constatés quel que soit le mode de rupture (cf. graphique 12).
 Tableau 23 : Montant des indemnités de rupture de contrat de travail versées en 2024 pour les
 
 <!-- tableau id=p173-t619 pages=173 -->
-femmes et les hommes, par mode de rupture (en M€)
+- **Titre** : femmes et les hommes, par mode de rupture (en M€)
 
 | Catégorie | Licenc. pour motif personnel | Rupture convent. individ. | Licenc. éco. | Rupture convent. collective | Mise à la retraite | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5744,26 +5588,25 @@ femmes et les hommes, par mode de rupture (en M€)
 | Hommes | 2 207 | 1 865 | 971 | 423 | 45 | 5 511 |
 | Non disponible | 9 | 9 | 4 | 1 | 0 | 25 |
 | Total | 3 453 | 3 156 | 1 619 | 662 | 64 | 8 955 |
-<!-- /tableau -->
 
-Source : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+- **Source** : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+<!-- /tableau -->
 
 <!-- p. 174 -->
 <!-- entete-page: Annexe V -->
-<!-- pied-page: - 20 - -->
 
 Tableau 24 : Part des indemnités de rupture de contrat de travail perçues par les femmes et les
 
 <!-- tableau id=p174-t101 pages=174 -->
-hommes en 2024, par mode de rupture
+- **Titre** : hommes en 2024, par mode de rupture
 
 | Catégorie | Licenc. pour motif perso. | Rupture convent. individ. | Licenc. éco. | Rupture convent. collective | Mise à la retraite | Total | Part dans la masse salariale nationale |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Femmes | 36 % | 41 % | 40 % | 36 % | 30 % | 38 % | 39 % |
 | › Hommes | 64 % | 59 % | 60 % | 64 % | 70 % | 62 % | 61 % |
-<!-- /tableau -->
 
-Source : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+- **Source** : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+<!-- /tableau -->
 
 Graphique 12 : Comparaison de la part des femmes parmi les indemnités de rupture de contrat de
 
@@ -5825,19 +5668,18 @@ Les femmes perçoivent dès lors des indemnités inférieures de 30 % aux indemn
 
 <!-- p. 175 -->
 <!-- entete-page: Annexe V -->
-<!-- pied-page: - 21 - -->
 
 <!-- tableau id=p175-t089 pages=175 -->
-Tableau 25 : Montants moyens des indemnités perçues par les femmes et les hommes en 2024
+- **Titre** : Tableau 25 : Montants moyens des indemnités perçues par les femmes et les hommes en 2024
 
 | Catégorie | Licenc. pour motif perso. | Rupture convent. individ. | Licenc. éco. | Rupture convent. collective | Mise à la retraite | Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | Femmes | 12 443 | 5 570 | 15 098 | 59 630 | 24 251 | 9 073 |
 | Hommes | 20 572 | 7 181 | 18 082 | 80 877 | 42 956 | 12 905 |
 | Total | 16 595 | 6 393 | 16 640 | 71 572 | 34 696 | 11 053 |
-<!-- /tableau -->
 
-Source : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+- **Source** : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+<!-- /tableau -->
 
 Graphique 13 : Rapport entre les rémunérations brutes et indemnités de rupture perçues par les
 
@@ -5885,12 +5727,11 @@ Le seul mode de rupture pour lequel ce constat est modéré est la rupture conve
 
 <!-- p. 176 -->
 <!-- entete-page: Annexe V -->
-<!-- pied-page: - 22 - -->
 
 Tableau 26 : Montant des indemnités de rupture de contrat de travail versées en 2024 par âge, par
 
 <!-- tableau id=p176-t101 pages=176 -->
-mode de rupture (en M€)
+- **Titre** : mode de rupture (en M€)
 
 | Âge | Licenciement pour motif personnel | Rupture conventionnelle individuelle | Licenciement économique | Rupture conventionnelle collective | Mise à la retraite | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5898,14 +5739,14 @@ mode de rupture (en M€)
 | 30 à 49 ans | 1 058 | 1 586 | 625 | 257 | 0 | 3 527 |
 | 50 ans et plus | 2 316 | 1 293 | 930 | 391 | 64 | 4 994 |
 | Total | 3 453 | 3 156 | 1 619 | 662 | 64 | 8 955 |
-<!-- /tableau -->
 
-Source : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+- **Source** : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+<!-- /tableau -->
 
 Tableau 27 : Part des indemnités de rupture de contrat de travail perçues par âge en 2024, par
 
 <!-- tableau id=p176-t275 pages=176 -->
-mode de rupture
+- **Titre** : mode de rupture
 
 | Âge | Licenciem ent pour motif personnel | Rupture conventio nnelle individuel le | Licenciem ent économiq ue | Rupture conventio nnelle collective | Mise à la retraite | Total | Part dans l’emploi salarié |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5913,9 +5754,9 @@ mode de rupture
 | › 30 à 49 ans | 31 % | 50 % | 39 % | 39 % | 0 % | 39 % | 55 % |
 | › 50 ans et plus | 67 % | 41 % | 57 % | 59 % | 100 % | 56 % | 29 % |
 | Total | 100 % | 100 % | 100 % | 100 % | 100 % | 100 % | 100 % |
-<!-- /tableau -->
 
-Source : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss ; Insee.
+- **Source** : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss ; Insee.
+<!-- /tableau -->
 
 Graphique 14 : Comparaison de la part de chaque catégorie d’âge parmi les indemnités de rupture
 
@@ -5983,14 +5824,13 @@ Le montant moyen des indemnités versées varie fortement selon l’âge (cf. ta
 
 <!-- p. 177 -->
 <!-- entete-page: Annexe V -->
-<!-- pied-page: - 23 - -->
 
 - pour les 30 à 49 ans, il atteint 8 685 €, soit 21 % de moins que la moyenne ;
 
 - pour les 50 ans et plus, le montant moyen est de 23 894 €, soit 116 % de plus que la moyenne des indemnités perçues indépendamment de l’âge.
 
 <!-- tableau id=p177-t143 pages=177 -->
-Tableau 28 : Montants moyens des indemnités perçues par âge en 2024 (en €)
+- **Titre** : Tableau 28 : Montants moyens des indemnités perçues par âge en 2024 (en €)
 
 | Âge | Licenciement pour motif personnel | Rupture conventionnelle individuelle | Licenciement économique | Rupture conventionnelle collective | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -5998,9 +5838,9 @@ Tableau 28 : Montants moyens des indemnités perçues par âge en 2024 (en €)
 | 30 à 49 ans | 11 087 | 6 087 | 13 714 | 57 731 | 8 685 |
 | 50 à 64 ans | 28 080 | 15 058 | 26 280 | 112 812 | 23 894 |
 | Total | 16 595 | 6 393 | 16 640 | 71 572 | 11 053 |
-<!-- /tableau -->
 
-Source : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+- **Source** : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+<!-- /tableau -->
 
 Graphique 15 : Montants moyens des indemnités perçues par âge par rapport à la moyenne des
 
@@ -6068,7 +5908,6 @@ La mission a envisagé quatre scénarios d’évolution des plafonds d’exempti
 
 <!-- p. 178 -->
 <!-- entete-page: Annexe V -->
-<!-- pied-page: - 24 - -->
 
 - le scénario 2 consiste à exempter les indemnités perçues dans la limite d’un plafond de la sécurité sociale (PASS), soit 47 100 € au 1er janvier 2025, aussi bien pour le calcul de l’impôt sur le revenu que pour les cotisations sociales et la CSG-CRDS ;
 
@@ -6094,10 +5933,9 @@ Ces scénarios ont été définis avec les objectifs suivants :
 
 <!-- p. 179 -->
 <!-- entete-page: Annexe V -->
-<!-- pied-page: - 25 - -->
 
 <!-- tableau id=p179-t112 pages=179 -->
-Tableau 29 : Scénarios d’évolution des plafonds d’exonération et de la contribution patronale spécifique envisagés par la mission et simulés par l’Acoss
+- **Titre** : Tableau 29 : Scénarios d’évolution des plafonds d’exonération et de la contribution patronale spécifique envisagés par la mission et simulés par l’Acoss
 
 |  | Droit actuel | Scénario 1 (alignement à | Scénario 2 | Scénario 3 | Scénario 4 (hausse de 10 |
 | --- | --- | --- | --- | --- | --- |
@@ -6107,13 +5945,12 @@ Tableau 29 : Scénarios d’évolution des plafonds d’exonération et de la co
 | ››› Licenciement pour motif économique (hors PSE) |  |  |  |  |  |
 | ›››› Rupture conventionnelle individuelle (hors personne pouvant bénéficier d’une pension) | - Fiscal : 6 PASS<br>- Cotisations : 2 PASS<br>- CSG-CRDS : 2 PASS<br>- Contribution patronale de 30 % sur la partie exonérée de cotisations sociales | - Fiscal : indemnité légale ou conventionnelle<br>- Cotisations : indemnité légale ou conventionnelle<br>- CSG-CRDS : indemnité légale ou conventionnelle<br>- Contribution patronale de 30 % sur la partie exonérée de cotisations sociales | - Fiscal : 1 PASS<br>- Cotisations : 1 PASS<br>- CSG-CRDS : 1 PASS<br>- Contribution patronale de 30 % sur la partie exonérée de cotisations sociales | - Fiscal : 2 PASS<br>- Cotisations : 2 PASS<br>- CSG-CRDS : 2 PASS<br>- Contribution patronale de 30 % sur la partie exonérée de cotisations sociales | - Fiscal : 6 PASS<br>- Cotisations : 2 PASS<br>- CSG-CRDS : 2 PASS<br>- Contribution patronale de 40 % sur la partie exonérée de cotisations sociales |
 | ››››› Mise à la retraite | - Fiscal : 5 PASS<br>- Cotisations : 2 PASS<br>- CSG-CRDS : 2 PASS<br>- Contribution patronale de 30 % sur la partie exonérée de cotisations sociales |  |  |  | - Fiscal : 5 PASS<br>- Cotisations : 2 PASS<br>- CSG-CRDS : 2 PASS<br>- Contribution patronale de 40 % sur la partie exonérée de cotisations sociales |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 <!-- p. 180 -->
 <!-- entete-page: Annexe V 26 -->
-<!-- pied-page: - 26 - -->
 
 ##### 2.2. Les scénarios simulés conduisent à des recettes supplémentaires de 99 M€ à 684 M€
 
@@ -6130,7 +5967,7 @@ Les quatre scénarios conduisent à des recettes supplémentaires différentes p
 Tableau 30 : Effet net des scénarios simulés sur les recettes des administrations publiques, par
 
 <!-- tableau id=p180-t444 pages=180 -->
-prélèvement (en M€)
+- **Titre** : prélèvement (en M€)
 
 | Type de prélèvement | Indemnité conventionnelle Scénario 1 | 1 PASS Scénario 2 | 2 PASS Scénario 3 | Contribution patronale Scénario 4 |
 | --- | --- | --- | --- | --- |
@@ -6139,13 +5976,12 @@ prélèvement (en M€)
 | CSG-CRDS | 0 | 72 | 0 | 0 |
 | Contribution patronale spécifique | -141 | -92 | 0 | 279 |
 | Total | 470 | 684 | 99 | 279 |
-<!-- /tableau -->
 
-Source : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+- **Source** : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+<!-- /tableau -->
 
 <!-- p. 181 -->
 <!-- entete-page: 27 Tableau 31 : Effet net des scénarios simulés sur les recettes des administrations publiques, par administration publique (en M€) Annexe V -->
-<!-- pied-page: - 27 - -->
 
 <!-- tableau id=p181-t101 pages=181 -->
 | Administration publique | Indemnité conventionnelle Scénario 1 | 1 PASS Scénario 2 | 2 PASS Scénario 3 | Contribution patronale Scénario 4 |
@@ -6155,9 +5991,9 @@ Source : Extractions du bloc 52 de la DSN opérée par la direction des statisti
 | ASSO (hors PLFSS) | 88 | 136 | 0 | 0 |
 | Total sphère sociale | 318 | 495 | 0 | 279 |
 | Total | 470 | 684 | 99 | 279 |
-<!-- /tableau -->
 
-Source : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+- **Source** : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+<!-- /tableau -->
 
 ##### 2.3. Les scénarios ont des effets différenciés selon les caractéristiques des salariés et des employeurs
 
@@ -6172,7 +6008,7 @@ Selon le motif de rupture, la répartition de l’effet net des scénarios simul
 Tableau 32 : Effet net des scénarios simulés sur les recettes des administrations publiques, par
 
 <!-- tableau id=p181-t454 pages=181 -->
-mode de rupture (en M€)
+- **Titre** : mode de rupture (en M€)
 
 | Mode de rupture | Indemnité conventionnelle Scénario 1 | 1 PASS Scénario 2 | 2 PASS Scénario 3 | Contribution patronale Scénario 4 |
 | --- | --- | --- | --- | --- |
@@ -6183,13 +6019,12 @@ mode de rupture (en M€)
 | Mise à la retraite | 1 | 6 | 2 | 5 |
 | Motif inconnu | 28 | 56 | 0 | 0 |
 | Total | 470 | 684 | 99 | 279 |
-<!-- /tableau -->
 
-Source : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+- **Source** : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+<!-- /tableau -->
 
 <!-- p. 182 -->
 <!-- entete-page: Tableau 33 : Effet net des scénarios simulés sur les recettes des administrations publiques, par mode de rupture (en %) Annexe V 28 -->
-<!-- pied-page: - 28 - -->
 
 <!-- tableau id=p182-t101 pages=182 -->
 | Mode de rupture | Indemnité conventionnelle Scénario 1 | 1 PASS Scénario 2 | 2 PASS Scénario 3 | Contribution patronale Scénario 4 |
@@ -6214,7 +6049,7 @@ Source : Extractions du bloc 52 de la DSN opérée par la direction des statisti
 Tableau 34 : Prélèvement supplémentaire pesant sur la catégorie selon le scénario évalué par
 
 <!-- tableau id=p182-t446 pages=182 -->
-la mission, en pourcentage des indemnités brutes reçues en 2024
+- **Titre** : la mission, en pourcentage des indemnités brutes reçues en 2024
 
 | Catégorie | Montant des indemnités brutes perçues | Prélèvement supplémentaire pesant sur la catégorie, en pourcentage des indemnités brutes reçues en 2024 › Indemnité | Prélèvement supplémentaire pesant sur la catégorie, en pourcentage des indemnités brutes reçues en 2024 › 1 PASS | Prélèvement supplémentaire pesant sur la catégorie, en pourcentage des indemnités brutes reçues en 2024 › 2 PASS | Prélèvement supplémentaire pesant sur la catégorie, en pourcentage des indemnités brutes reçues en 2024 › Contribution patronale |
 | --- | --- | --- | --- | --- | --- |
@@ -6232,13 +6067,12 @@ la mission, en pourcentage des indemnités brutes reçues en 2024
 | Femmes | 3 419 | 5,0 % | 6,7 % | 0,8 % | 3,5 % |
 | Hommes | 5 511 | 5,6 % | 8,6 % | 1,5 % | 2,9 % |
 | Total | 8 955 | 5,4 % | 7,9 % | 1,2 % | 3,1 % |
-<!-- /tableau -->
 
-Source : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+- **Source** : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+<!-- /tableau -->
 
 <!-- p. 183 -->
 <!-- entete-page: 29 Tableau 35 : Prélèvement supplémentaire pesant sur la catégorie selon le scénario évalué par la mission, en pourcentage des indemnités brutes reçues en 2024 Annexe V -->
-<!-- pied-page: - 29 - -->
 
 <!-- tableau id=p183-t101 pages=183 -->
 | Catégorie | Part des indemnités brutes perçues | Prélèvement supplémentaire pesant sur la catégorie, en pourcentage des indemnités brutes reçues en 2024 › Indemnité | Prélèvement supplémentaire pesant sur la catégorie, en pourcentage des indemnités brutes reçues en 2024 › 1 PASS | Prélèvement supplémentaire pesant sur la catégorie, en pourcentage des indemnités brutes reçues en 2024 › 2 PASS | Prélèvement supplémentaire pesant sur la catégorie, en pourcentage des indemnités brutes reçues en 2024 › Contribution |
@@ -6274,7 +6108,6 @@ Le coût des prélèvements supplémentaires peut néanmoins être effectivement
 
 <!-- p. 184 -->
 <!-- entete-page: Tableau 36 : Répartition des prélèvements supplémentaires entre salariés et employeurs Annexe V (en M€) 30 -->
-<!-- pied-page: - 30 - -->
 
 <!-- tableau id=p184-t101 pages=184 -->
 | Sujet du prélèvement | Indemnité conventionnelle | 1 PASS | 2 PASS | Contribution patronale |
@@ -6282,20 +6115,21 @@ Le coût des prélèvements supplémentaires peut néanmoins être effectivement
 | Salarié | 350 | 484 | 99 | 0 |
 | Employeur | 119 | 201 | 0 | 279 |
 | Total | 470 | 684 | 99 | 279 |
+
+- **Source** : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
 <!-- /tableau -->
 
-Source : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
-
-<!-- tableau id=p184-t216 pages=184 unite="(en %)" -->
-Tableau 37 : Répartition des prélèvements supplémentaires entre salariés et employeurs
+<!-- tableau id=p184-t216 pages=184 -->
+- **Titre** : Tableau 37 : Répartition des prélèvements supplémentaires entre salariés et employeurs
+- **Unité** : (en %)
 
 | Sujet du prélèvement | Indemnité conventionnelle | 1 PASS | 2 PASS | Contribution patronale |
 | --- | --- | --- | --- | --- |
 | Salarié | 75 % | 71 % | 100 % | 0 % |
 | › Employeur | 25 % | 29 % | 0 % | 100 % |
-<!-- /tableau -->
 
-Source : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+- **Source** : Extractions du bloc 52 de la DSN opérée par la direction des statistiques, des études et de la prévision de l’Acoss.
+<!-- /tableau -->
 
 <!-- p. 185 -->
 
@@ -6340,7 +6174,6 @@ Source : Extractions du bloc 52 de la DSN opérée par la direction des statisti
 
 <!-- p. 188 -->
 <!-- entete-page: Pièce jointe n° 1 1 -->
-<!-- pied-page: - 1 - -->
 
 #### 1. Cabinets ministériels
 
@@ -6388,7 +6221,6 @@ Source : Extractions du bloc 52 de la DSN opérée par la direction des statisti
 
 <!-- p. 189 -->
 <!-- entete-page: 2 Pièce jointe n° 1 -->
-<!-- pied-page: - 2 - -->
 
 ###### 2.1.3. Direction de la sécurité sociale
 
@@ -6448,7 +6280,6 @@ Source : Extractions du bloc 52 de la DSN opérée par la direction des statisti
 
 <!-- p. 190 -->
 <!-- entete-page: Pièce jointe n° 1 3 -->
-<!-- pied-page: - 3 - -->
 
 - Mme Anne-Laure Zennou, responsable du département des statistiques et de l’animation du réseau
 
@@ -6508,7 +6339,6 @@ Source : Extractions du bloc 52 de la DSN opérée par la direction des statisti
 
 <!-- p. 191 -->
 <!-- entete-page: 4 Pièce jointe n° 1 -->
-<!-- pied-page: - 4 - -->
 
 ###### 4.1.2. Confédération générale du travail (CGT)
 
@@ -6566,7 +6396,6 @@ Source : Extractions du bloc 52 de la DSN opérée par la direction des statisti
 
 <!-- p. 192 -->
 <!-- entete-page: Pièce jointe n° 1 5 -->
-<!-- pied-page: - 5 - -->
 
 #### 5. Entreprises
 

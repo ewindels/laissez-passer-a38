@@ -53,7 +53,6 @@ Sauf indication contraire, les montants de crédits figurant dans les tableaux d
 L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le site Internet du ministère de l’économie, des finances et de l’industrie : http://www.minefi.gouv.fr
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 ## Table des matières
 
@@ -74,18 +73,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 <!-- p. 5 -->
 <!-- entete-page: PLF 2006 Mission : Provisions -->
-<!-- pied-page: 5 -->
 
 # Récapitulations des crédits de la mission
 
 <!-- p. 6 -->
 <!-- entete-page: PLF 2006 Mission : Provisions -->
-<!-- pied-page: 6 -->
-
-### Crédits ouverts par dotation
 
 <!-- tableau id=p006-t163 pages=6 -->
-Crédits ouverts par dotation
+- **Titre** : Crédits ouverts par dotation
 
 | Dotation | + | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -97,12 +92,9 @@ Crédits ouverts par dotation
 
 <!-- p. 7 -->
 <!-- entete-page: PLF 2006 Mission : Provisions -->
-<!-- pied-page: 7 -->
-
-### Récapitulation des crédits par dotation et action
 
 <!-- tableau id=p007-t163 pages=7 -->
-Récapitulation des crédits par dotation et action
+- **Titre** : Récapitulation des crédits par dotation et action
 
 | Numéro et intitulé de la dotation et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -116,12 +108,9 @@ Récapitulation des crédits par dotation et action
 
 <!-- p. 8 -->
 <!-- entete-page: PLF 2006 Mission : Provisions -->
-<!-- pied-page: 8 -->
-
-### Présentation des crédits par dotation et titre
 
 <!-- tableau id=p008-t154 pages=8 -->
-Présentation des crédits par dotation et titre
+- **Titre** : Présentation des crédits par dotation et titre
 
 | Numéro et intitulé de la dotation et du titre | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -139,7 +128,6 @@ Présentation des crédits par dotation et titre
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2006 Programme 551 : Provision relative aux rémunérations publiques -->
-<!-- pied-page: 9 -->
 
 # Programme 551 :
 
@@ -147,16 +135,13 @@ Présentation des crédits par dotation et titre
 
 <!-- p. 10 -->
 <!-- entete-page: PLF 2006 Programme 551 : Provision relative aux rémunérations publiques -->
-<!-- pied-page: 10 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p010-t244 pages=10 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 |  |  | Titre 2 › Dépenses de personnel | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
@@ -165,10 +150,8 @@ Autorisations d’engagement
 | Totaux |  | 0 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p010-t361 pages=10 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 |  |  | Titre 2 › Dépenses de personnel | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
@@ -179,14 +162,11 @@ Crédits de paiement
 
 <!-- p. 11 -->
 <!-- entete-page: PLF 2006 Programme 551 : Provision relative aux rémunérations publiques -->
-<!-- pied-page: 11 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p011-t174 pages=11 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 |  | Titre 2 Dépenses de personnel | Prévisions de fonds de concours 2005 |
 | --- | --- | --- |
@@ -194,10 +174,8 @@ Autorisations d’engagement
 | Totaux | 0 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p011-t291 pages=11 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 |  | Titre 2 Dépenses de personnel | Prévisions de fonds de concours 2005 |
 | --- | --- | --- |
@@ -207,12 +185,9 @@ Crédits de paiement
 
 <!-- p. 12 -->
 <!-- entete-page: PLF 2006 Programme 551 : Provision relative aux rémunérations publiques -->
-<!-- pied-page: 12 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p012-t131 pages=12 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2004 | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Consommés en 2004 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -225,14 +200,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 13 -->
 <!-- entete-page: PLF 2006 Programme 551 : Provision relative aux rémunérations publiques -->
-<!-- pied-page: 13 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p013-t222 pages=13 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -248,16 +220,13 @@ répartition par programme ne peut être déterminée avec précision au moment 
 
 <!-- p. 14 -->
 <!-- entete-page: PLF 2006 Programme 551 : Provision relative aux rémunérations publiques -->
-<!-- pied-page: 14 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p014-t240 pages=14 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -267,7 +236,6 @@ répartition par programme ne peut être déterminée avec précision au moment 
 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2006 Programme 552 : Dépenses accidentelles et imprévisibles -->
-<!-- pied-page: 15 -->
 
 # Programme 552 :
 
@@ -275,16 +243,13 @@ répartition par programme ne peut être déterminée avec précision au moment 
 
 <!-- p. 16 -->
 <!-- entete-page: PLF 2006 Programme 552 : Dépenses accidentelles et imprévisibles -->
-<!-- pied-page: 16 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p016-t244 pages=16 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 |  |  | Titre 3 › Dépenses de fonctionnement | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
@@ -293,10 +258,8 @@ Autorisations d’engagement
 | Totaux |  | 487.000.000 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p016-t361 pages=16 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 |  |  | Titre 3 › Dépenses de fonctionnement | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
@@ -307,14 +270,11 @@ Crédits de paiement
 
 <!-- p. 17 -->
 <!-- entete-page: PLF 2006 Programme 552 : Dépenses accidentelles et imprévisibles -->
-<!-- pied-page: 17 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p017-t174 pages=17 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 |  | Titre 3 Dépenses de fonctionnement | Prévisions de fonds de concours 2005 |
 | --- | --- | --- |
@@ -322,10 +282,8 @@ Autorisations d’engagement
 | Totaux | 81.160.000 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p017-t291 pages=17 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 |  | Titre 3 Dépenses de fonctionnement | Prévisions de fonds de concours 2005 |
 | --- | --- | --- |
@@ -335,12 +293,9 @@ Crédits de paiement
 
 <!-- p. 18 -->
 <!-- entete-page: PLF 2006 Programme 552 : Dépenses accidentelles et imprévisibles -->
-<!-- pied-page: 18 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p018-t131 pages=18 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2004 | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Consommés en 2004 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -351,14 +306,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 19 -->
 <!-- entete-page: PLF 2006 Programme 552 : Dépenses accidentelles et imprévisibles -->
-<!-- pied-page: 19 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p019-t222 pages=19 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -374,16 +326,13 @@ par programme ne peut être déterminée avec précision au moment du vote des c
 
 <!-- p. 20 -->
 <!-- entete-page: PLF 2006 Programme 552 : Dépenses accidentelles et imprévisibles -->
-<!-- pied-page: 20 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p020-t240 pages=20 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

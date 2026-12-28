@@ -46,9 +46,9 @@ Conformément à l'article 34 de la loi n° 2018-32 du 22 janvier 2018 de progra
 | 120146 | Impôt sur le revenu | Exonération de l’impôt sur le revenu dans une limite annuelle égale à 5 000 € des rémunérations versées à raison des heures supplémentaires et complémentaires réalisées à compter du 1er janvier 2019 | 1 879 | 2 091 | 1 667 | nd | Chiffrage réalisé en ordre de grandeur à partir de données autres que fiscales. La ventilation par décile de revenu n'est donc pas réalisable. |
 | 110201 | Impôt sur le revenu | Réduction d'impôt au titre des dons | 1 536 | 1 600 | 1 600 | 4 993 058 | Distribution par décile de revenu jointe. |
 | 110261 | Impôt sur le revenu | Réductions d'impôt sur le revenu en faveur de l'investissement locatif intermédiaire (dispositifs Duflot et Pinel) | 966 | 1 195 | 1 383 | 257 000 | Distribution par décile de revenu jointe. |
-<!-- /tableau -->
 
-Source : Tome II de l'annexe Voies et moyens au PLF pour 2022
+- **Source** : Tome II de l'annexe Voies et moyens au PLF pour 2022
+<!-- /tableau -->
 
 nc : non chiffrable
 
@@ -59,7 +59,7 @@ nd : non déterminé
 Dépense fiscale n° 110246
 
 <!-- tableau id=p002-t003 feuille="DF 110246" plage=A3:D14 -->
-Répartition par revenu fiscal de référence des foyers fiscaux dans le champ du crédit d'impôt au titre de l'emploi d'un salarié à domicile au titre des revenus 2017 (incidence budgétaire 2018)
+- **Titre** : Répartition par revenu fiscal de référence des foyers fiscaux dans le champ du crédit d'impôt au titre de l'emploi d'un salarié à domicile au titre des revenus 2017 (incidence budgétaire 2018)
 
 | Borne inférieure de RFR (en €) | Borne supérieure de RFR (en €) | Nombre de foyers concernés | Répartition du coût (en M€) |
 | --- | --- | --- | --- |
@@ -74,12 +74,12 @@ Répartition par revenu fiscal de référence des foyers fiscaux dans le champ d
 | 74 217 | 106 401 | 409 408 | 645 |
 | 106 401 |  | 409 403 | 1 031 |
 | TOTAL |  | 4 094 075 | 4 725 |
+
+- **Source** : ORISON, fichier des revenus 2017
 <!-- /tableau -->
 
-Source : ORISON, fichier des revenus 2017
-
 <!-- tableau id=p002-t018 feuille="DF 110246" plage=A18:D29 -->
-Répartition par revenu fiscal de référence des foyers fiscaux dans le champ du crédit d'impôt au titre de l'emploi d'un salarié à domicile au titre des revenus 2018 (incidence budgétaire 2019)
+- **Titre** : Répartition par revenu fiscal de référence des foyers fiscaux dans le champ du crédit d'impôt au titre de l'emploi d'un salarié à domicile au titre des revenus 2018 (incidence budgétaire 2019)
 
 | Borne inférieure de RFR (en €) | Borne supérieure de RFR (en €) | Nombre de foyers concernés | Répartition du coût (en M€) |
 | --- | --- | --- | --- |
@@ -94,12 +94,12 @@ Répartition par revenu fiscal de référence des foyers fiscaux dans le champ d
 | 74 948 | 108 510 | 419 925 | 652 |
 | 108 510 |  | 419 924 | 1 046 |
 | TOTAL |  | 4 199 249 | 4 845 |
+
+- **Source** : ORISON, fichier des revenus 2018
 <!-- /tableau -->
 
-Source : ORISON, fichier des revenus 2018
-
 <!-- tableau id=p002-t033 feuille="DF 110246" plage=A33:D44 -->
-Répartition par revenu fiscal de référence des foyers fiscaux dans le champ du crédit d'impôt au titre de l'emploi d'un salarié à domicile au titre des revenus 2019 (incidence budgétaire 2020)
+- **Titre** : Répartition par revenu fiscal de référence des foyers fiscaux dans le champ du crédit d'impôt au titre de l'emploi d'un salarié à domicile au titre des revenus 2019 (incidence budgétaire 2020)
 
 | Borne inférieure de RFR (en €) | Borne supérieure de RFR (en €) | Nombre de foyers concernés | Répartition du coût (en M€) |
 | --- | --- | --- | --- |
@@ -114,9 +114,9 @@ Répartition par revenu fiscal de référence des foyers fiscaux dans le champ d
 | 75 528 | 109 156 | 422 926 | 653 |
 | 109 156 |  | 422 924 | 1 053 |
 | TOTAL |  | 4 229 258 | 4 958 |
-<!-- /tableau -->
 
-Source : ORISON, fichier des revenus 2019
+- **Source** : ORISON, fichier des revenus 2019
+<!-- /tableau -->
 
 # DF 120401
 
@@ -138,9 +138,9 @@ Répartition par revenu fiscal de référence des foyers fiscaux dans le champ d
 | 37 048 | 50 322 | 1 449 778 | 842 |
 | 50 322 |  | 1 449 778 | 1 191 |
 | TOTAL |  | 14 497 779 | 4 376 |
-<!-- /tableau -->
 
-Source : ORISON, fichier des revenus 2017
+- **Source** : ORISON, fichier des revenus 2017
+<!-- /tableau -->
 
 Répartition par revenu fiscal de référence des foyers fiscaux dans le champ de l'abattement de 10 % sur le montant des pensions (y compris les pensions alimentaires) et des retraites au titre des revenus 2018 (incidence budgétaire 2019)
 
@@ -158,9 +158,9 @@ Répartition par revenu fiscal de référence des foyers fiscaux dans le champ d
 | 37 342 | 50 653 | 1 450 677 | 856 |
 | 50 653 |  | 1 450 677 | 1 168 |
 | TOTAL |  | 14 506 769 | 4 357 |
-<!-- /tableau -->
 
-Source : ORISON, fichier des revenus 2018
+- **Source** : ORISON, fichier des revenus 2018
+<!-- /tableau -->
 
 Répartition par revenu fiscal de référence des foyers fiscaux dans le champ de l'abattement de 10 % sur le montant des pensions (y compris les pensions alimentaires) et des retraites au titre des revenus 2019 (incidence budgétaire 2020)
 
@@ -178,9 +178,9 @@ Répartition par revenu fiscal de référence des foyers fiscaux dans le champ d
 | 40 670 | 53 964 | 1 462 770 | 927 |
 | 53 964 |  | 1 462 770 | 1 203 |
 | TOTAL |  | 14 627 700 | 4 560 |
-<!-- /tableau -->
 
-Source : ORISON, fichier des revenus 2019
+- **Source** : ORISON, fichier des revenus 2019
+<!-- /tableau -->
 
 # DF 130201
 
@@ -202,9 +202,9 @@ Répartition par revenu fiscal de référence des foyers fiscaux dans le champ d
 | 93 148 | 131 756 | 179,7 | 235 |
 | 131 756 |  | 179,7 | 523 |
 | TOTAL |  | 1 797 | 1 840 |
-<!-- /tableau -->
 
-Source : Fichier des revenus 2017
+- **Source** : Fichier des revenus 2017
+<!-- /tableau -->
 
 Répartition par revenu fiscal de référence des foyers fiscaux dans le champ de la déduction des revenus fonciers des dépenses de réparations et d'amélioration au titre des revenus 2018 (incidence budgétaire 2019)
 
@@ -222,9 +222,9 @@ Répartition par revenu fiscal de référence des foyers fiscaux dans le champ d
 | 96 819 | 138 573 | 175 | 210 |
 | 138 573 |  | 175 | 475 |
 | TOTAL |  | 1 750 | 1 650 |
-<!-- /tableau -->
 
-Source :  Fichier des revenus 2018
+- **Source** : Fichier des revenus 2018
+<!-- /tableau -->
 
 Répartition par revenu fiscal de référence des foyers fiscaux dans le champ de la déduction des revenus fonciers des dépenses de réparations et d'amélioration au titre des revenus 2019 (incidence budgétaire 2020)
 
@@ -242,16 +242,16 @@ Répartition par revenu fiscal de référence des foyers fiscaux dans le champ d
 | 97 000 | 139 000 | 160 | 217 |
 | 139 000 |  | 160 | 477 |
 | TOTAL |  | 1 600 | 1 700 |
-<!-- /tableau -->
 
-Source :  Fichier des revenus 2019
+- **Source** : Fichier des revenus 2019
+<!-- /tableau -->
 
 # DF 110201
 
 Dépense fiscale n° 110201
 
 <!-- tableau id=p005-t006 feuille="DF 110201" plage=A6:D17 -->
-Répartition par revenu fiscal de référence des foyers fiscaux dans le champ de la réduction d'impôt au titre des dons au titre des revenus 2017 (incidence budgétaire 2018)
+- **Titre** : Répartition par revenu fiscal de référence des foyers fiscaux dans le champ de la réduction d'impôt au titre des dons au titre des revenus 2017 (incidence budgétaire 2018)
 
 | Borne inférieure de RFR (en €) | Borne supérieure de RFR (en €) | Nombre de foyers concernés | Répartition du coût (en M€) |
 | --- | --- | --- | --- |
@@ -266,12 +266,12 @@ Répartition par revenu fiscal de référence des foyers fiscaux dans le champ d
 | 62 923 | 85 453 | 546 621 | 230 |
 | 85 453 |  | 546 621 | 473 |
 | TOTAL |  | 5 466 211 | 1 518 |
+
+- **Source** : ORISON, fichier des revenus 2017
 <!-- /tableau -->
 
-Source : ORISON, fichier des revenus 2017
-
 <!-- tableau id=p005-t021 feuille="DF 110201" plage=A21:D32 -->
-Répartition par revenu fiscal de référence des foyers fiscaux dans le champ de la réduction d'impôt au titre des dons au titre des revenus 2018 (incidence budgétaire 2019)
+- **Titre** : Répartition par revenu fiscal de référence des foyers fiscaux dans le champ de la réduction d'impôt au titre des dons au titre des revenus 2018 (incidence budgétaire 2019)
 
 | Borne inférieure de RFR (en €) | Borne supérieure de RFR (en €) | Nombre de foyers concernés | Répartition du coût (en M€) |
 | --- | --- | --- | --- |
@@ -286,12 +286,12 @@ Répartition par revenu fiscal de référence des foyers fiscaux dans le champ d
 | 64 450 | 88 002 | 523 306 | 221 |
 | 88 002 |  | 523 301 | 431 |
 | TOTAL |  | 5 233 055 | 1 455 |
+
+- **Source** : ORISON, fichier des revenus 2018
 <!-- /tableau -->
 
-Source : ORISON, fichier des revenus 2018
-
 <!-- tableau id=p005-t036 feuille="DF 110201" plage=A36:D47 -->
-Répartition par revenu fiscal de référence des foyers fiscaux dans le champ de la réduction d'impôt au titre des dons au titre des revenus 2019 (incidence budgétaire 2020)
+- **Titre** : Répartition par revenu fiscal de référence des foyers fiscaux dans le champ de la réduction d'impôt au titre des dons au titre des revenus 2019 (incidence budgétaire 2020)
 
 | Borne inférieure de RFR (en €) | Borne supérieure de RFR (en €) | Nombre de foyers concernés | Répartition du coût (en M€) |
 | --- | --- | --- | --- |
@@ -306,16 +306,16 @@ Répartition par revenu fiscal de référence des foyers fiscaux dans le champ d
 | 66 555 | 90 800 | 499 306 | 228 |
 | 90 800 | 283 075 805 | 499 304 | 454 |
 | TOTAL |  | 4 993 058 | 1 536 |
-<!-- /tableau -->
 
-Source : ORISON, fichier des revenus 2019
+- **Source** : ORISON, fichier des revenus 2019
+<!-- /tableau -->
 
 # DF 110261
 
 Dépense fiscale n° 110261
 
 <!-- tableau id=p006-t004 feuille="DF 110261" plage=A4:D15 -->
-Répartition par revenu fiscal de référence des foyers fiscaux dans le champ de la réduction d'impôt Pinel au titre des revenus 2017 (incidence budgétaire 2018)
+- **Titre** : Répartition par revenu fiscal de référence des foyers fiscaux dans le champ de la réduction d'impôt Pinel au titre des revenus 2017 (incidence budgétaire 2018)
 
 | Borne inférieure de RFR (en €) | Borne supérieure de RFR (en €) | Nombre de foyers concernés (en milliers) | Répartition du coût (en M€) |
 | --- | --- | --- | --- |
@@ -330,12 +330,12 @@ Répartition par revenu fiscal de référence des foyers fiscaux dans le champ d
 | 103 300 | 135 400 | 15,7 | 71 |
 | 135 400 |  | 15,7 | 73 |
 | TOTAL |  | 157 | 555 |
+
+- **Source** : fichier des déclarations des revenus 2017 à la 6ème émission
 <!-- /tableau -->
 
-Source : fichier des déclarations des revenus 2017 à la 6ème émission
-
 <!-- tableau id=p006-t019 feuille="DF 110261" plage=A19:D30 -->
-Répartition par revenu fiscal de référence des foyers fiscaux dans le champ de la réduction d'impôt Pinel au titre des revenus 2018 (incidence budgétaire 2019)
+- **Titre** : Répartition par revenu fiscal de référence des foyers fiscaux dans le champ de la réduction d'impôt Pinel au titre des revenus 2018 (incidence budgétaire 2019)
 
 | Borne inférieure de RFR (en €) | Borne supérieure de RFR (en €) | Nombre de foyers concernés (en milliers) | Répartition du coût (en M€) |
 | --- | --- | --- | --- |
@@ -350,12 +350,12 @@ Répartition par revenu fiscal de référence des foyers fiscaux dans le champ d
 | 107 500 | 142 200 | 20 | 95 |
 | 142 200 |  | 20 | 97 |
 | TOTAL |  | 200 | 745 |
+
+- **Source** : fichier des déclarations des revenus 2018 à la 6ème émission
 <!-- /tableau -->
 
-Source : fichier des déclarations des revenus 2018 à la 6ème émission
-
 <!-- tableau id=p006-t034 feuille="DF 110261" plage=A34:D45 -->
-Répartition par revenu fiscal de référence des foyers fiscaux dans le champ de la réduction d'impôt Pinel au titre des revenus 2019 (incidence budgétaire 2020)
+- **Titre** : Répartition par revenu fiscal de référence des foyers fiscaux dans le champ de la réduction d'impôt Pinel au titre des revenus 2019 (incidence budgétaire 2020)
 
 | Borne inférieure de RFR (en k€) | Borne supérieure de RFR (en k€) | Nombre de foyers concernés (en milliers) | Répartition du coût (en M€) |
 | --- | --- | --- | --- |
@@ -370,6 +370,6 @@ Répartition par revenu fiscal de référence des foyers fiscaux dans le champ d
 | 110 500 | 144 200 | 25,7 | 122 |
 | 144 200 |  | 25,7 | 122 |
 | TOTAL |  | 257 | 966 |
-<!-- /tableau -->
 
-Source : fichier des déclarations des revenus 2019 à la 6ème émission
+- **Source** : fichier des déclarations des revenus 2019 à la 6ème émission
+<!-- /tableau -->

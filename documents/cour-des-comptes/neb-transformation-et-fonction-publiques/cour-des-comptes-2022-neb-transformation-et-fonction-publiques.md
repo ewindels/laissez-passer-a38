@@ -159,10 +159,8 @@ Le programme 352 – Innovation et transformation numériques est placé sous la
 
 Le programme 368 – Conduite et pilotage de la transformation et de la fonction publiques, intégré au sein de la mission en 2022, regroupe les crédits de personnel de la DGAFP, du CISIRH et de la DITP, correspondant à 433 ETPT11 en 2022. Il relève de la responsabilité de la secrétaire générale des ministères économiques et financiers (MEF).
 
-###### Tableau n° 1 : crédits ouverts en LFI pour 2022
-
 <!-- tableau id=p012-t362 pages=12 -->
-Tableau n° 1 :  crédits ouverts en LFI pour 2022
+- **Titre** : Tableau n° 1 :  crédits ouverts en LFI pour 2022
 
 | En M€ | AE | Évolution LFI 2021/2022 | CP | Évolution LFI 2021/2022 |
 | --- | --- | --- | --- | --- |
@@ -173,9 +171,9 @@ Tableau n° 1 :  crédits ouverts en LFI pour 2022
 | Programme 36813 | 38,5 | \+38,5 | 38,5 | \+38,5 |
 | Mission (périmètre TFP 2022) | 447,6 | \+124,2 | 795,0 | \+103,5 |
 | Mission (périmètre TFP 202114) | 373,9 | \+50,5 | 721,3 | \+29,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après lois de finances
+- **Source** : Cour des comptes d’après lois de finances
+<!-- /tableau -->
 
 [^10]: 10 Ces crédits étaient précédemment portés par le programme 218 Conduite et pilotage des politiques économiques et financières de la mission Gestion des finances publiques. 11 ETPT : équivalent temps plein travaillé. 12 Le programme 351 portant les crédits du FAIRH a été supprimé en 2022, les crédits du FAIRH ont été transférés sur le programme 148. 13 Programme crée par la LFI 2022. 14 C’est-à-dire hors programme 368, hors action n°2 Accompagnement du changement de l’action publique du programme 349 transférée du programme 218 au programme 349 et hors crédits de fonctionnement du CISIRH intégrés au programme 148.
 
@@ -625,10 +623,8 @@ Au sein de la mission, le financement des opérateurs est concentré sur le prog
 
 Les dépenses exécutées à ce titre en 2022 ont été de 78,4 M€, dont 37,9 M€ pour l’INSP et 40,5 M€ pour les IRA. Elles augmentent de 7 M€ par rapport à 2021, et de 6,2 M€ pour la seule INSP.
 
-###### Tableau n° 2 : financement des écoles de formation des fonctionnaires (CP en exécution)
-
 <!-- tableau id=p031-t296 pages=31 -->
-Tableau n° 2 :  financement des écoles de formation des fonctionnaires (CP en exécution)
+- **Titre** : Tableau n° 2 :  financement des écoles de formation des fonctionnaires (CP en exécution)
 
 |  | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- |
@@ -645,9 +641,9 @@ Tableau n° 2 :  financement des écoles de formation des fonctionnaires (CP en 
 | Total |  |  |  |  |
 | › ETPT sous plafond | 1 120 | 1 042 | 1 032 | 1 056 |
 | › Subventions (en M€) | 75,4 | 70,1 | 71,4 | 78,4 |
-<!-- /tableau -->
 
-Source : DGAFP
+- **Source** : DGAFP
+<!-- /tableau -->
 
 En effet, alors que les moyens de l’ENA étaient globalement en baisse depuis 2018, l’INSP, qui s’est substitué à l’ENA au 1er janvier 2022, a vu ses ressources croître fortement. La LFI pour 2022 a en effet adopté un amendement du Gouvernement prévoyant 5,75 M€ supplémentaires de dotation à l’INSP, dont 1,75 M€ pour financer 20 emplois supplémentaires (10 pour un corps professoral permanent, 10 pour accompagner le développement de l’offre de formation continue), 2 M€ pour financer des actions de formation continue, 1 M€ pour la recherche et 1 M€ pour le renforcement des actions internationales. Cette hausse de la subvention pour charges de service public de l’INSP correspond à un surcroît de moyens budgétaires de 20 % par rapport à l’ENA, à effectif d’élèves constant.
 
@@ -1008,10 +1004,8 @@ ANNEXES
 
 57
 
-##### Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2022
-
 <!-- tableau id=p057-t156 pages=57 -->
-Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2022
+- **Titre** : Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2022
 
 | N° |  | Recommandation formulée au sein de la note d’analyse de l’exécution | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |

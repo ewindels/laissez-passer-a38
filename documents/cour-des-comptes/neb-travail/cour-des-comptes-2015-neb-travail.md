@@ -295,10 +295,8 @@ L’exercice 2015 est marqué par une très forte tension sur l’exécution bud
 
 #### 1.1 L’exécution des crédits de la mission en 2015 : une surconsommation importante
 
-###### Tableau n° 1 : Exécution des crédits en 2015
-
 <!-- tableau id=p012-t344 pages=12 -->
-Tableau n° 1 :  Exécution des crédits en 2015
+- **Titre** : Tableau n° 1 :  Exécution des crédits en 2015
 
 | En M€ | AE | Programme 102 › AE | Programme 102 › CP | AE | Programme 103 | Programme 103 › CP | AE | Programme 111 | Programme 111 › CP | AE | Programme 155 | Programme 155 › CP | AE | Mission Travail et emploi | Mission Travail et emploi › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -317,19 +315,17 @@ Tableau n° 1 :  Exécution des crédits en 2015
 | Taux de consommation des crédits ouverts |  | 99,19 % | 99,73 % |  | 90,42 % | 98,94 % |  | 89,93 % | 85,37 % |  | 97,25 % | 97,15 % |  | 96,89 % | 99,29 % |
 | Ecart LFI- crédits consommés |  | - 1 148,81 | - 840,57 |  | 285,05 | 62,96 |  | - 4,55 | 10,16 |  | 32,28 | 29,72 |  | - 836,02 | - 737,73 |
 | Taux d’exécution par rapport à la LFI |  | 114,47 % | 111,00 % |  | 90,84 % | 97,81 % |  | 103,41 % | 87,56 % |  | 95,78 % | 96,14 % |  | 107,00 % | 106,49 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après DFAS et données Farandole (extraites au 1er mars 2016)
+- **Source** : Cour des comptes d’après DFAS et données Farandole (extraites au 1er mars 2016)
+<!-- /tableau -->
 
 <!-- p. 13 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 13 -->
 
 ###### 1.1.1 Des dépenses en forte hausse en exécution
 
-###### Tableau n° 2 : Evolution des crédits ouverts en LFI et consommés par rapport à 2014
-
 <!-- tableau id=p013-t235 pages=13 -->
-Tableau n° 2 :  Evolution des crédits ouverts en LFI et consommés par rapport à 2014
+- **Titre** : Tableau n° 2 :  Evolution des crédits ouverts en LFI et consommés par rapport à 2014
 
 | En M€ | LFI 2014 › AE | LFI 2014 › CP | Exécution 2014 › AE | Exécution 2014 › CP | LFI 2015 › AE | LFI 2015 › CP | Exécution 2015 › AE | Exécution 2015 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -339,9 +335,9 @@ Tableau n° 2 :  Evolution des crédits ouverts en LFI et consommés par rapport
 | p. 155 | 776,07 | 786,14 | 736,52 | 741,38 | 764,22 | 770,17 | 731,94 | 740,45 |
 | p. 412 | 150,00 | 150,00 | 126,00 | 126,00 |  |  |  |  |
 | Mission | 12 271,14 | 11 125,36 | 11 648,66 | 10 673,97 | 11 949,65 | 11 367,57 | 12 785,67 | 12 105,30 |
-<!-- /tableau -->
 
-Source : données Farandole au 1er mars 2016
+- **Source** : données Farandole au 1er mars 2016
+<!-- /tableau -->
 
 Les crédits votés en LFI s’inscrivent dans la tendance à la baisse pour les autorisations d’engagement. Ce n’est en revanche pas le cas pour les crédits de paiement, dont le montant voté en LFI est plus élevé en 2015 malgré la non reconduction du programme 412 support du PIA 2. La hausse des crédits en programmation initiale est portée par le programme 102 qui finance les interventions en faveur de l’emploi.
 
@@ -439,10 +435,8 @@ Les contributions nouvelles mises à la charge de l’AGEFIPH et du FIPHFP ne se
 <!-- p. 19 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 19 -->
 
-###### Tableau n° 3 : Situation financière de l’AGEFIPH et du FIPHFP
-
 <!-- tableau id=p019-t233 pages=19 -->
-Tableau n° 3 :  Situation financière de l’AGEFIPH et du FIPHFP
+- **Titre** : Tableau n° 3 :  Situation financière de l’AGEFIPH et du FIPHFP
 
 | En M€ | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- |
@@ -460,9 +454,9 @@ Tableau n° 3 :  Situation financière de l’AGEFIPH et du FIPHFP
 | Produits | 530,0 | 458,2 | 452,4 | 445,7 |
 | Résultat | 71 ;8 | - 24,7 | - 59,8 | - 24,9 |
 | Trésorerie fin d’année | 460,1 | 453,7 | 375,5 | 349,7. |
-<!-- /tableau -->
 
-Source : direction du Budget
+- **Source** : direction du Budget
+<!-- /tableau -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
@@ -561,35 +555,31 @@ Or, au fur et à mesure de l’envolée du coût de la mesure (entre 2012 et 201
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-###### Tableau n° 4 : Contributions prévisionnelles au financement de la R2F
-
 <!-- tableau id=p024-t245 pages=24 -->
-Tableau n° 4 :  Contributions prévisionnelles au financement de la R2F
+- **Titre** : Tableau n° 4 :  Contributions prévisionnelles au financement de la R2F
 
 | En M€ (hors frais de gestion) | 2012 › PLF | 2012 › Annexe financière | 2013 › PLF | 2013 › Annexe financière | 2014 › PLF | 2014 › Annexe financière | 2015 › PLF | 2015 › Annexe financière |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Contribution Etat | 38 |  | 51 |  | 70,59 |  | 80 | 100 |
 | Contribution FPSPP | 38 | 9 | 85 | 118,5 | 84,11 | 113 | 132 | 100 |
 | Coût total prévisionnel | 76 |  | 136 |  | 154,7 |  | 212 | 200 |
-<!-- /tableau -->
 
-Source : DGEFP
+- **Source** : DGEFP
+<!-- /tableau -->
 
 En 2015, le coût réel a été finalement moindre qu’anticipé, mais l’Etat a dû prendre à sa charge 16,6 M€ M€ qu’il comptait initialement imputer au FPSPP :
 
-###### Tableau n° 5 : Crédits prévus et consommés pour le financement de la R2F
-
 <!-- tableau id=p024-t471 pages=24 -->
-Tableau n° 5 :  Crédits prévus et consommés pour le financement de la R2F
+- **Titre** : Tableau n° 5 :  Crédits prévus et consommés pour le financement de la R2F
 
 | En M€ | 2012 › PLF | 2012 › Réalisé | 2013 › PLF | 2013 › Réalisé | 2014 › PLF | 2014 › Réalisé | 2015 › PLF | 2015 › Prévision d’exécution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépense Etat | 38 | 54,23 | 51 | 54,77 | 70,59 | 102,73 | 80 | 96,56 |
 | Dépense FPSPP | 38 | 44,17 | 85 | 118,23 | 84,11 | 113,3 | 132 | 100 |
 | Dépense totale | 76 | 98,4 | 136 | 173,00 | 154,7 | 216,03 | 212 | 196,56 |
-<!-- /tableau -->
 
-Source : DGEFP
+- **Source** : DGEFP
+<!-- /tableau -->
 
 Sauf en 2013, année au cours de laquelle le FPSPP a pris à sa charge 68 % du coût total, les prévisions inscrites dans le PLF pour la contribution de l’Etat sont inférieures de 15 à 30 M€ à la dépense réelle à la charge de l’Etat. Depuis la création de la R2F en 2011, l’Etat a financé 44,7 % du coût cumulé de la mesure (320 M€ pour un coût total de 717 M€).
 
@@ -704,10 +694,8 @@ Le périmètre est stable depuis 2013, à l’exception de deux nouveaux fonds d
 <!-- p. 29 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 29 -->
 
-###### Tableau n° 6 : Fonds de concours rattachés à la mission Travail et emploi en 2015
-
 <!-- tableau id=p029-t206 pages=29 -->
-Tableau n° 6 :  Fonds de concours rattachés à la mission Travail et emploi en 2015
+- **Titre** : Tableau n° 6 :  Fonds de concours rattachés à la mission Travail et emploi en 2015
 
 | Programme de rattachement | Origine des crédits › FSE | Objet › Insertion par l’activité économique |
 | --- | --- | --- |
@@ -724,7 +712,7 @@ Tableau n° 6 :  Fonds de concours rattachés à la mission Travail et emploi en
 | 155 | FSE | Assistance technique |
 |  | Bénéficiaires | Remboursement de sommes indûment perçues au titre du FSE |
 
-* Fonds européen d’ajustement à la mondialisation
+- **Note** : * Fonds européen d’ajustement à la mondialisation
 <!-- /tableau -->
 
 Les fonds de concours les plus importants sont :
@@ -744,10 +732,8 @@ Commission européenne des dossiers de demandes de subventions ne permettent pas
 
 En outre, le remboursement effectif des sommes avancées est subordonné à un contrôle effectué a posteriori par la Commission européenne. La direction du budget indique ne pas tenir compte de ces remboursements en LFI par prudence.
 
-###### Tableau n° 7 : Crédits rattachés à la mission par voie de fonds de concours et d’attribution de produits
-
 <!-- tableau id=p030-t322 pages=30 -->
-Tableau n° 7 :  Crédits rattachés à la mission par voie de fonds de concours et d’attribution de produits
+- **Titre** : Tableau n° 7 :  Crédits rattachés à la mission par voie de fonds de concours et d’attribution de produits
 
 | En AE et en CP (en M€) | LFI 2014 | Exécution 2014 | LFI 2015 | Exécution 2015 | LFI 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -773,10 +759,8 @@ L’Unédic a suspendu le versement de sa contribution au financement de l’act
 
 Les travaux réalisés à la demande de l’Unédic pont débouché en 2015 au recouvrement simultané des dettes de l’Etat et du versement au fonds de concours17 permettant le cofinancement de l’activité partielle, pour un montant identique :
 
-###### Tableau n° 8 : Apurement des dettes entre l’Etat et l’Unédic
-
 <!-- tableau id=p031-t327 pages=31 -->
-Tableau n° 8 :  Apurement des dettes entre l’Etat et l’Unédic
+- **Titre** : Tableau n° 8 :  Apurement des dettes entre l’Etat et l’Unédic
 
 | Etat | Etat › M€ | Unédic | Unédic › M€ |
 | --- | --- | --- | --- |
@@ -785,9 +769,9 @@ Tableau n° 8 :  Apurement des dettes entre l’Etat et l’Unédic
 | Allocation d’insertion | 18,70 |  |  |
 | Exonération de cotisations au titre des contrats d’apprentissage | 72,82 |  |  |
 | Total | 108,75 | Total | 108,75 |
-<!-- /tableau -->
 
-Source : DGEFP et Direction du Budget
+- **Source** : DGEFP et Direction du Budget
+<!-- /tableau -->
 
 Au final, l’apurement a été réalisé à hauteur de 108,75 M€ sur le programme 103.
 
@@ -800,10 +784,8 @@ La suppression programmée de ce fonds de concours et le versement direct de la 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-###### Tableau n° 9 : Financement de l’activité partielle18 (en M€)
-
 <!-- tableau id=p032-t194 pages=32 -->
-Tableau n° 9 :  Financement de l’activité partielle18 (en M€)
+- **Titre** : Tableau n° 9 :  Financement de l’activité partielle18 (en M€)
 
 |  | Au titre de l’exercice… |  | 2012 |  | 2013 |  | 2014 |  | 2015 |  | 2012-2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -815,7 +797,7 @@ Tableau n° 9 :  Financement de l’activité partielle18 (en M€)
 |  | 2015 |  | - |  | - |  | - |  | 177,91 |  |  |
 | Versements effectués par l’Unédic en : 2012 2013 2014 2015 |  | 32,28 25,83 6,45 - - |  | 94,03 - 50,50 - 43,53 |  | 64,61 - - - 64,61 |  | 0,60 - - - 0,60 |  | Total Unédic : 190,92 (38 %) |  |
 
-* Il s’agit de la somme de la quote-part due par l’Etat et de l’avance faite à l’ASP pour le compte de l’Unédic.
+- **Note** : * Il s’agit de la somme de la quote-part due par l’Etat et de l’avance faite à l’ASP pour le compte de l’Unédic.
 <!-- /tableau -->
 
 ###### Les crédits européens
@@ -833,17 +815,15 @@ La principale difficulté de gestion de ces crédits réside dans le décalage e
 
 Les reliquats sur les exercices antérieurs sont importants, comme le montre le tableau suivant :
 
-###### Tableau n° 10 : Contribution du FSE à l’assistance technique
-
 <!-- tableau id=p033-t327 pages=33 -->
-Tableau n° 10 :  Contribution du FSE à l’assistance technique
+- **Titre** : Tableau n° 10 :  Contribution du FSE à l’assistance technique
 
 | En M€ | Crédits ouverts 2014 (AE / CP) | Crédits ouverts 2015 (AE / CP) | AE | Reliquats sur exercices antérieurs en 2015 | Reliquats sur exercices antérieurs en 2015 › CP |
 | --- | --- | --- | --- | --- | --- |
 | FSE-AT | 16,84 | 6,45 |  | 15,71 | 27,76 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 Le CBCM note que des AE demeurent sans emploi, ce qui laisse supposer que les crédits appelés seraient excessifs.
 
@@ -973,17 +953,15 @@ Le plafond d’emplois prévu en LFI, en diminution par rapport à l’année pr
 
 L’exécution 2015 s’est avérée très inférieure au plafond d’emplois en 2015 (9 663 ETPT en moyenne pour un plafond fixé à 9 750 ETPT par la LFI), atteignant même 9 610 ETPT en décembre 2015 :
 
-###### Tableau n° 11 : Le respect du plafond d’emplois (en ETPT)
-
 <!-- tableau id=p039-t443 pages=39 -->
-Tableau n° 11 :  Le respect du plafond d’emplois (en ETPT)
+- **Titre** : Tableau n° 11 :  Le respect du plafond d’emplois (en ETPT)
 
 | LFI 2014 | Exécution 2014 | LFI 2015 | Transfert en gestion | Exécution 2015 | Solde 2015 | Evolution 2015/2014 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 9 900 | 9 846 | 9 750 | 9 | 9 663 | 96 | - 183 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 Cette situation s’explique principalement par :
 
@@ -1000,10 +978,8 @@ La réserve de précaution constituée en début d’année sur les crédits de 
 
 La situation des services centraux (11,7 % des ETPT) et des services déconcentrés (87,4 % des ETPT) est contrastée au regard du respect du plafond d’emplois :
 
-###### Tableau n° 12 : Répartition de la consommation des ETPT selon les services
-
 <!-- tableau id=p040-t245 pages=40 -->
-Tableau n° 12 :  Répartition de la consommation des ETPT selon les services
+- **Titre** : Tableau n° 12 :  Répartition de la consommation des ETPT selon les services
 
 | ETPT (en moyenne annuelle) | PAP 2015 | Exécution |
 | --- | --- | --- |
@@ -1013,17 +989,15 @@ Tableau n° 12 :  Répartition de la consommation des ETPT selon les services
 | Autres* | 104 | 80 |
 | Total | 9 750 | 9 663 |
 
-* élèves inspecteurs du travail en formation à l’INTEFP Source : DFAS
+- **Note** : * élèves inspecteurs du travail en formation à l’INTEFP Source : DFAS
 <!-- /tableau -->
 
 Alors que le schéma d’emplois prévoyait une diminution de 150 ETP, les départs ont été plus nombreux que prévu (625 au lieu de 556) et les entrées également (452 au lieu de 406), mais insuffisamment pour compenser le surcroît de départ.
 
 Les départs en retraite, en augmentation, représentent 55,5 % des sorties :
 
-###### Tableau n° 13 : Schéma d’emplois 2013-2015 de la mission Travail et emploi
-
 <!-- tableau id=p040-t505 pages=40 -->
-Tableau n° 13 :  Schéma d’emplois 2013-2015 de la mission Travail et emploi
+- **Titre** : Tableau n° 13 :  Schéma d’emplois 2013-2015 de la mission Travail et emploi
 
 | En ETP | Exécution 2013 | Exécution 2014 | LFI 2015 | Exécution 2015 |
 | --- | --- | --- | --- | --- |
@@ -1031,9 +1005,9 @@ Tableau n° 13 :  Schéma d’emplois 2013-2015 de la mission Travail et emploi
 | dont sorties pour retraite | 291 | 310 | 356 | 347 |
 | Entrées | 425 | 484 | 406 | 452 |
 | Variation des ETP | - 178 | - 128 | - 150 | - 173 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 Sur la période 2013-2015, le plafond d’emplois prévoyait une diminution de 322 ETPT, pour réduire les effectifs de 10 072 ETPT à 9 750 ETPT, dans le cadre de la maîtrise des effectifs de l’Etat.
 
@@ -1062,19 +1036,17 @@ FSE, formation professionnelle),
 
 La mission Travail et emploi a respecté l’enveloppe de crédits votés en LFI pour les dépenses de personnel (titre 2) :
 
-###### Tableau n° 14 : Consommation des crédits de titre 2
-
 <!-- tableau id=p041-t456 pages=41 -->
-Tableau n° 14 :   Consommation des crédits de titre 2
+- **Titre** : Tableau n° 14 :   Consommation des crédits de titre 2
 
 | CP en M€ | Exécution 2014 | LFI 2015 | Transferts en gestion | LFR* 2015 | Exécution 2015 | Ecart 2015/2014 à périmètre constant |
 | --- | --- | --- | --- | --- | --- | --- |
 | Crédits de titre 2 | 630,35 | 628,49 | 0,56 | - 0,71 | 624,09 | - 5,54 |
 | dont crédits hors CAS Pensions | 443,76 | 436,85 |  | - 0,60 | 436,85 | - 6,31 |
 | dont crédits CAS Pensions | 186,59 | 187,24 |  | - 0,12 | 187,24 | 0,77 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 Les crédits affectés au CAS Pensions ont augmenté en 2015 sous l’effet de la titularisation d’agents contractuels lauréats des concours d’intégration organisés en 2013 et 2014.
 
@@ -1102,10 +1074,8 @@ Au final, la réduction des effectifs a permis une économie de 6,1 M€ en 2014
 <!-- p. 43 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 43 -->
 
-###### Tableau n° 15 : Décomposition de la masse salariale en 2015 (en M€)
-
 <!-- tableau id=p043-t194 pages=43 -->
-Tableau n° 15 :  Décomposition de la masse salariale en 2015 (en M€)
+- **Titre** : Tableau n° 15 :  Décomposition de la masse salariale en 2015 (en M€)
 
 |  | En M€ |
 | --- | --- |
@@ -1117,9 +1087,9 @@ Tableau n° 15 :  Décomposition de la masse salariale en 2015 (en M€)
 | GVT positif (mesures individuelles) | 6,5 |
 | Mesures diverses | 6,2 |
 | Exécution 2015 | 436,9 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 #### 2.2 Les autres dépenses de fonctionnement
 
@@ -1136,35 +1106,31 @@ Les dépenses de fonctionnement hors personnel (catégorie 31) sont en augmentat
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
 
-###### Tableau n° 16 : Evolution des dépenses de fonctionnement hors personnel
-
 <!-- tableau id=p044-t194 pages=44 -->
-Tableau n° 16 :  Evolution des dépenses de fonctionnement hors personnel
+- **Titre** : Tableau n° 16 :  Evolution des dépenses de fonctionnement hors personnel
 
 | En M€ (en CP) | 2012 exécution | 2013 exécution | 2014 exécution | 2015 › LFI | 2015 › exécution |
 | --- | --- | --- | --- | --- | --- |
 | A périmètre courant | 139,09 | 131,66 | 88,71 | 121,97 | 93,30 |
 | A périmètre constant | 139,09 | 131,66 | 129,78 | 121,97 | 131,58 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 A compter de l’exercice 2014, un transfert de crédits est opéré en gestion du programme 155 vers le programme 124 : l’exécution tient compte de ce transfert par rapport à la LFI.
 
 Pour mesurer les efforts de réduction des dépenses, il convient de neutraliser les dépenses liées à l’assistance technique du FSE (financées par des crédits rattachés par voie de fonds de concours) :
 
-###### Tableau n° 17 : Evolution des dépenses de fonctionnement (hors personnel et hors FSE)
-
 <!-- tableau id=p044-t426 pages=44 -->
-Tableau n° 17 :  Evolution des dépenses de fonctionnement (hors personnel et hors FSE)
+- **Titre** : Tableau n° 17 :  Evolution des dépenses de fonctionnement (hors personnel et hors FSE)
 
 | En M€ (en CP) | 2012 exécution | 2013 exécution | 2014 exécution | 2015 exécution |
 | --- | --- | --- | --- | --- |
 | A périmètre courant | 129,70 | 119,87 | 76,18 | 74,28 |
 | A périmètre constant | 129,70 | 119,87 | 117,24 | 112,56 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 Le tableau ci-dessus fait apparaître en 2015 une diminution de 4,7 M€ à périmètre constant (2 M€ à périmètre courant), soit une diminution de 4 %.
 
@@ -1175,18 +1141,16 @@ Les dépenses relatives aux systèmes d’information portées par le programme 
 <!-- p. 45 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 45 -->
 
-###### Tableau n° 18 : Evolution des dépenses informatiques depuis 2012
-
 <!-- tableau id=p045-t194 pages=45 -->
-Tableau n° 18 :  Evolution des dépenses informatiques depuis 2012
+- **Titre** : Tableau n° 18 :  Evolution des dépenses informatiques depuis 2012
 
 | En M€ | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- |
 | AE | 34,81 | 26,73 | 17,60 | 15,90 |
 | CP | 31,79 | 28,94 | 15,72 | 15,60 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 ###### Les projets informatiques en cours
 
@@ -1209,10 +1173,8 @@ Les moyens identifiés rattachés à la démarche d’évaluation au sein des cr
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
 
-###### Tableau n° 19 : Dépenses dédiées à l’évaluation des dispositifs mis en œuvre dans le champ du travail et de l’emploi
-
 <!-- tableau id=p046-t206 pages=46 -->
-Tableau n° 19 :  Dépenses dédiées à l’évaluation des dispositifs mis en œuvre dans le champ du travail et de l’emploi
+- **Titre** : Tableau n° 19 :  Dépenses dédiées à l’évaluation des dispositifs mis en œuvre dans le champ du travail et de l’emploi
 
 | En M€ (CP) | prévu | 2012 | 2012 › réalisé | prévu | 2013 | 2013 › réalisé | prévu | 2014 › prévu | 2014 › réalisé | prévu | 2015 › prévu | 2015 › réalisé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1220,7 +1182,7 @@ Tableau n° 19 :  Dépenses dédiées à l’évaluation des dispositifs mis en 
 | dont appels à projets DARES |  |  |  |  |  | 0,22 |  |  | 0,14 |  |  | 0,12 |
 | Marchés DGEFP* |  |  | 0,66 |  |  | 0,63 |  |  | 0,91 |  |  | 0,19 |
 
-* Evaluations commandées par la DGEFP à des prestataires externes, dans le cadre d’un marché  public, et financées par les crédits du FSE (assistance technique) au titre des obligations d’évaluation des actions cofinancées par les crédits européens. Source : DFAS
+- **Note** : * Evaluations commandées par la DGEFP à des prestataires externes, dans le cadre d’un marché public, et financées par les crédits du FSE (assistance technique) au titre des obligations d’évaluation des actions cofinancées par les crédits européens. Source : DFAS
 <!-- /tableau -->
 
 L’évaluation emprunte principalement deux directions dans le champ de l’emploi :
@@ -1242,10 +1204,8 @@ L’ASP réalise pour le compte du ministère chargé de l’emploi des enquête
 
 Les développements suivants présentent la situation en 2015 des principaux dispositifs financés par les programmes 102, 103 et 111, dont l’essentiel des dépenses est constitué de dépenses d’intervention :
 
-###### Tableau n° 20 : Poids des dépenses d’intervention dans les programmes de la mission Travail et emploi en LFI pour 2015 (hors fonds de concours)
-
 <!-- tableau id=p047-t282 pages=47 -->
-Tableau n° 20 :  Poids des dépenses d’intervention dans les programmes de la mission Travail et emploi en LFI pour 2015 (hors fonds de concours)
+- **Titre** : Tableau n° 20 :  Poids des dépenses d’intervention dans les programmes de la mission Travail et emploi en LFI pour 2015 (hors fonds de concours)
 
 | En M€ | p. 102 | p. 103 | p. 111 | p. 155 | Mission |
 | --- | --- | --- | --- | --- | --- |
@@ -1255,7 +1215,7 @@ Tableau n° 20 :  Poids des dépenses d’intervention dans les programmes de la
 | Dépenses d’intervention | 6 330,85 | 3 090,85 | 99,92 | 0,32 | 9 521,95 |
 | Poids des dépenses d’intervention | 79,5 % | 99,3 % | 74,8 % | n.s. | 79,7 % |
 
-* 4 M€ en exécution
+- **Note** : * 4 M€ en exécution
 <!-- /tableau -->
 
 Les dépenses du programme 103 sont presque exclusivement des dépenses d’intervention. Les dépenses de fonctionnement rattachées au programme 102 correspondent très majoritairement à la contribution pour charges de service public versée aux opérateurs rattachés au programme, au premier rang desquels Pôle emploi (1,5 Md€).
@@ -1269,10 +1229,8 @@ En 2015, les dépenses d’intervention ont progressé de 19,5 % (+ 1,576 Md€)
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
 
-###### Tableau n° 21 : Evolution des dépenses d’intervention par type de dépenses
-
 <!-- tableau id=p048-t194 pages=48 -->
-Tableau n° 21 :  Evolution des dépenses d’intervention par type de dépenses
+- **Titre** : Tableau n° 21 :  Evolution des dépenses d’intervention par type de dépenses
 
 | En M€ | 2012 exécution | 2013 exécution | 2014 exécution | 2015 › LFI | 2015 › exécution |
 | --- | --- | --- | --- | --- | --- |
@@ -1280,7 +1238,7 @@ Tableau n° 21 :  Evolution des dépenses d’intervention par type de dépenses
 | Dépenses discrétionnaires | 3 257,64 | 3 147,44 | 4 374,06 | 4 582,35 | 5 220,82 |
 | Total des dépenses d’intervention* | 7 856,44 | 8 040,70 | 8 071,25 | 8 876,75 | 9 647,99 |
 
-* hors dépenses réglementées du programme 111,pour un montant de 45,96 M€ Source : DFAS
+- **Note** : * hors dépenses réglementées du programme 111,pour un montant de 45,96 M€ Source : DFAS
 <!-- /tableau -->
 
 Alors que les exercices précédents étaient marqués par une hausse modérée des dépenses d’intervention, l’exercice 2015 marque une rupture, avec des crédits consommés en hausse de 19,5 %, soit une hausse de plus d’1,6 Md€. Le dépassement des crédits votés en LFI est également très élevé en 2015 (contrairement à l’exercice précédent) : + 770 M€ environ, soit un écart de 8,7 %.
@@ -1292,10 +1250,8 @@ L’augmentation des dépenses de guichet en exécution est proportionnellement 
 <!-- p. 49 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 49 -->
 
-###### Tableau n° 22 : Dépenses d’intervention exécutées en 2015
-
 <!-- tableau id=p049-t192 pages=49 -->
-Tableau n° 22 :  Dépenses d’intervention exécutées en 2015
+- **Titre** : Tableau n° 22 :  Dépenses d’intervention exécutées en 2015
 
 | Type de dépense | Dépenses › Subvention d’équilibre versée au Fonds de Solidarité › Allocations financées directement (AER, AFDEF, R2F, ATS) | Crédits consommés (CP en M€) › 1 767 ,15 › 152, 85 |
 | --- | --- | --- |
@@ -1331,9 +1287,9 @@ Tableau n° 22 :  Dépenses d’intervention exécutées en 2015
 | › Dépenses réglementées | Autres mesures | 11,96 |
 | Total |  | 45,96 |
 | Total pour la mission Travail et emploi |  | 9 697,47 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après DFAS
+- **Source** : Cour des comptes, d’après DFAS
+<!-- /tableau -->
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
@@ -1363,10 +1319,8 @@ Au total, 464 628 contrats aidés de toute nature ont été conclus en 2015.
 <!-- p. 51 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 51 -->
 
-###### Tableau n° 23 : Programmation des contrats aidés et emplois d’avenir23 en métropole et dans les DOM
-
 <!-- tableau id=p051-t206 pages=51 -->
-Tableau n° 23 :  Programmation des contrats aidés et emplois d’avenir23 en métropole et dans les DOM
+- **Titre** : Tableau n° 23 :  Programmation des contrats aidés et emplois d’avenir23 en métropole et dans les DOM
 
 | Type de contrat | LFI (après débasage) › Flux total | LFI (après débasage) › S1 | LFI (après débasage) › S2 | Circulaire 1er semestre (29 janvier) › Cohorte semestrielle | Circulaire 1er semestre (29 janvier) › AE | Circulaire 1er semestre (29 janvier) › CP | Circulaire 2e semestre (19 juin) › Cohorte semestrielle | Circulaire 2e semestre (19 juin) › AE | Circulaire 2e semestre (19 juin) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1389,10 +1343,8 @@ Le tableau ci-dessous présente les principaux paramètres déterminant le coût
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
 
-###### Tableau n° 24 : Evolution et caractéristiques des contrats et emplois aidés prévus et réalisés de 2012 à 2015
-
 <!-- tableau id=p052-t206 pages=52-53 -->
-Tableau n° 24 : Evolution et caractéristiques des contrats et emplois aidés prévus et réalisés de 2012 à 2015
+- **Titre** : Tableau n° 24 : Evolution et caractéristiques des contrats et emplois aidés prévus et réalisés de 2012 à 2015
 
 |  | 2012 › prévu | 2012 › réalisé | 2013 › prévu | 2013 › réalisé | 2014 › prévu | 2014 › réalisé | 2015 › prévu | 2015 › réalisé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1513,10 +1465,8 @@ Le tableau ci-dessous met en évidence la progression des crédits alloués aux 
 <!-- p. 55 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 55 -->
 
-###### Tableau n° 25 : Evolution des crédits alloués aux principaux acteurs du service public de l’emploi
-
 <!-- tableau id=p055-t206 pages=55 -->
-Tableau n° 25 : Evolution des crédits alloués aux principaux acteurs du service public de l’emploi
+- **Titre** : Tableau n° 25 : Evolution des crédits alloués aux principaux acteurs du service public de l’emploi
 
 | En CP (M€) › Pôle emploi : - contribution pour charges de service public - frais de gestion spécifiques - dispositifs : dépenses de transfert du P102 et du P103 → Total | 2012 › prévu › 1 360,00 57,78 324,78 1 742,57 | 2012 › réalisé › 1 412,20 40,00 796,75 2 248,95 | 2013 › prévu › 1 467,00 51,83 396,60 1 915,43 | 2013 › réalisé › 1 487,00 48,88 609,44 2 145,32 | 2014 › prévu › 1 519,00 54,63 626,00 2 199,63 | 2014 › réalisé › 1 489,00 26,8129 604,22 2 120,03 | 2015 › prévu › 1 519,00 38,10 579,70 2 136,80 | 2015 › réalisé › 1 507,00 36,70 584,18 2 127,88 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1538,9 +1488,9 @@ Tableau n° 25 : Evolution des crédits alloués aux principaux acteurs du servi
 | › - subvention Travail et emploi | 24,00 | 12,57 | 24,00 | 18,69 | 24,00 | 18,14 | 24,00 | 18,53 |
 | › - subvention Ville | 2,70 | 2,46 | 2,54 | 2,40 | 3,22 | 3,11 | 3,22 | 3,74 |
 | › → Total | 26,70 | 15,03 | 26,54 | 21,09 | 27,22 | 21,26 | 27,22 | 22,27 |
-<!-- /tableau -->
 
-Source : DGEFP
+- **Source** : DGEFP
+<!-- /tableau -->
 
 Après avoir vu ses moyens de fonctionnement progresser pour financer le relèvement du plafond d’emplois en 2012 et 2013, Pôle emploi est entré en 2014 dans une nouvelle phase combinant stabilité de la contribution de l’Etat prévue par la convention tripartite, imposition d’une mise en réserve de crédits avant versement par l’Etat de la subvention et cofinancement (pour partie sur des ressources propres) de plans conjoncturels en faveur de la formation des demandeurs d’emploi.
 
@@ -1610,10 +1560,8 @@ Le programme 102 finance des actions en faveur de l’insertion professionnelle 
 <!-- p. 59 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 59 -->
 
-###### Tableau n° 26 : Concours financiers aux entreprises adaptées financés par les crédits de la mission Travail et emploi
-
 <!-- tableau id=p059-t206 pages=59 -->
-Tableau n° 26 :  Concours financiers aux entreprises adaptées financés par les crédits de la mission Travail et emploi
+- **Titre** : Tableau n° 26 :  Concours financiers aux entreprises adaptées financés par les crédits de la mission Travail et emploi
 
 | CP › (en M€) | 2012 › LFI | 2012 › exécution | 2013 › LFI | 2013 › exécution | 2014 › LFI | 2014 › exécution | 2015 › LFI | 2015 › exécution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1633,10 +1581,8 @@ Les aides au poste ne sont pas modulées. L’effectif de référence est notifi
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
 
-###### Tableau n° 27 : Nombre de personnes bénéficiant des aides au poste en entreprise adaptée
-
 <!-- tableau id=p060-t206 pages=60 -->
-Tableau n° 27 :  Nombre de personnes bénéficiant des aides au poste en entreprise adaptée
+- **Titre** : Tableau n° 27 :  Nombre de personnes bénéficiant des aides au poste en entreprise adaptée
 
 |  | 2012 | 2013 | 2014 |
 | --- | --- | --- | --- |
@@ -1648,9 +1594,9 @@ Tableau n° 27 :  Nombre de personnes bénéficiant des aides au poste en entrep
 | Nombre de personnes physiques handicapées (bénéficiaires ou non de l’aide au poste) | 30 291 | 31 043 | 31 547 |
 | Nombre de personnes handicapées en EQTP bénéficiaire de l'aide au poste | 20 067 | 20 852 | 21 351 |
 | Nombre moyen de personnes physiques handicapées par EA | 43,9 | 44,2 | 43,9 |
-<!-- /tableau -->
 
-Source : DGEFP
+- **Source** : DGEFP
+<!-- /tableau -->
 
 Le montant de la subvention spécifique, gérée par les DIRECCTE, pour prendre en compte le fait que les entreprises adaptées emploient en majorité du personnel en situation de handicap, est stable à 40 M€. Elle vise à développer les structures, ainsi que le suivi social, l’accompagnement et la formation spécifique des salariés en situation de handicap. Elle se compose d’une partie forfaitaire, d’une partie attribuée sur critères et d’une partie variable attachée aux projets de formation.
 
@@ -1696,10 +1642,8 @@ Outre l’impact de cette prise en compte après le vote de la LFI (+ 534 M€ e
 
 Depuis 2012 et hors réforme du financement, les montants alloués aux SIAE sont en augmentation :
 
-###### Tableau n° 28 : Evolution des montants alloués aux structures d’insertion par l’activité économique (SIAE) depuis 2012
-
 <!-- tableau id=p062-t310 pages=62 -->
-Tableau n° 28 :  Evolution des montants alloués aux structures d’insertion par l’activité économique (SIAE) depuis 2012
+- **Titre** : Tableau n° 28 :  Evolution des montants alloués aux structures d’insertion par l’activité économique (SIAE) depuis 2012
 
 | CP (en M€) | 2012 › LFI | 2012 › Exécution | 2013 › LFI | 2013 › Exécution | 2014 › LFI | 2014 › Exécution | 2015 › LFI | 2015 › Exécution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1709,19 +1653,17 @@ Tableau n° 28 :  Evolution des montants alloués aux structures d’insertion p
 | Aides au poste - AI | - | - | - | - | 12,70 | 17,38 | 26,40 | 27,40 |
 | Subventions - AI | 12,70 | 11,62 | 12,70 | 12,76 | - | - | - |  |
 | Fonds départemental d’insertion | 20,84 | 15,75 | 20,84 | 15,48 | 20,84 | 16,61 | 20,84 |  |
-<!-- /tableau -->
 
-Source : DGEFP
+- **Source** : DGEFP
+<!-- /tableau -->
 
 <!-- p. 63 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 63 -->
 
 Compte tenu de la diversité des profils de demandeurs d’emploi, les taux d’insertion dans l’emploi des personnes accueillies dans les structures d’insertion par l’activité économique sont variables d’un type de structure à l’autre :
 
-###### Tableau n° 29 : Insertion professionnelle des personnes accompagnées par les SIAE
-
 <!-- tableau id=p063-t258 pages=63 -->
-Tableau n° 29 :  Insertion professionnelle des personnes accompagnées par les SIAE
+- **Titre** : Tableau n° 29 :  Insertion professionnelle des personnes accompagnées par les SIAE
 
 |  | 2012 | 2013 | 2014 | 2015* |
 | --- | --- | --- | --- | --- |
@@ -1742,7 +1684,7 @@ Tableau n° 29 :  Insertion professionnelle des personnes accompagnées par les 
 | › Nombre de personnes en accompagnement en fin d’année | 23 036 | 21 466 | 19 260 | 17 561 |
 | Taux d’insertion dans l’emploi à la sortie d’un ETTI | 33 % | 38 % | 43 % | 38 % |
 
-* données provisoires Source : DGEFP
+- **Note** : * données provisoires Source : DGEFP
 <!-- /tableau -->
 
 ###### 2.3.3 Le programme 103
@@ -1760,10 +1702,8 @@ Le programme 103 supporte des aides en faveur des contrats en alternance (contra
 
 Le tableau ci-dessous met en évidence la stagnation du nombre de contrats de professionnalisation et la diminution des flux d’entrées en apprentissage et sa conséquence, la diminution du nombre total d’apprentis en fin d’exercice. La part croissante des formations en apprentissage de l’enseignement supérieur, qui s’adresse à des jeunes plus âgés, renchérit le coût unitaire moyen de ces exonérations38 :
 
-###### Tableau n° 30 : Evolution et caractéristiques des contrats en alternance de 2012 à 2015
-
 <!-- tableau id=p064-t364 pages=64 -->
-Tableau n° 30 :  Evolution et caractéristiques des contrats en alternance de 2012 à 2015
+- **Titre** : Tableau n° 30 :  Evolution et caractéristiques des contrats en alternance de 2012 à 2015
 
 |  | 2012 › prévu | 2012 › réalisé | 2013 › prévu | 2013 › réalisé | 2014 › prévu | 2014 › réalisé | 2015 › prévu | 2015 › réalisé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1789,16 +1729,14 @@ Les exercices 2014 et 2015 ont été marqués à la fois par la réforme des ind
 
 Les contrats d’apprentissage bénéficient d’une exonération totale de cotisations salariales et patronales (à l’exception des cotisations dues au titre des accidents du travail et des maladies professionnelles) pour les entreprises de moins de 11 salariés et pour les artisans. L’exonération est partielle pour les autres employeurs.
 
-###### Tableau n° 31 : Exonérations de cotisations sociales au titre des contrats d’apprentissage compensées aux organismes sociaux par des crédits budgétaires
-
 <!-- tableau id=p065-t343 pages=65 -->
-Tableau n° 31 :  Exonérations de cotisations sociales au titre des contrats d’apprentissage compensées aux organismes sociaux par des crédits budgétaires
+- **Titre** : Tableau n° 31 :  Exonérations de cotisations sociales au titre des contrats d’apprentissage compensées aux organismes sociaux par des crédits budgétaires
 
 | En M€ | 2014 › LFI | 2014 › exécution | 2015 › LFI | 2015 › exécution | 2016 › LFI |
 | --- | --- | --- | --- | --- | --- |
 | Exonérations compensées | 1 337,00 | 1 100,25 | 1 275,56 | 1 291,36* | 1 248,65 |
 
-* 1 235 M€ hors apurement des dettes antérieures vis-à-vis de l’Unédic. Source : DGEFP
+- **Note** : * 1 235 M€ hors apurement des dettes antérieures vis-à-vis de l’Unédic. Source : DGEFP
 <!-- /tableau -->
 
 L’exécution 2015 dépasse la prévision initiale en raison de l’apurement de la dette vis-à-vis de l’Unédic, mais le coût a tendance à diminuer, comme le nombre d’apprentis (l’exécution 2014 tient compte de l’apurement de créances sur l’ACOSS au titre d’un recalcul plus favorable à l’Etat de la compensation due sur les exercices antérieurs).
@@ -1877,10 +1815,8 @@ Elles sont en forte baisse sur les dernières années en raison :
 <!-- p. 69 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 69 -->
 
-###### Tableau n° 32 : Dépenses de formation professionnelle continue stricto sensu
-
 <!-- tableau id=p069-t194 pages=69 -->
-Tableau n° 32 :  Dépenses de formation professionnelle continue stricto sensu
+- **Titre** : Tableau n° 32 :  Dépenses de formation professionnelle continue stricto sensu
 
 | En M€ | LFI | 2014 | 2014 › exécution | LFI | LFI 2015 | LFI 2015 › exécution |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1906,9 +1842,9 @@ Tableau n° 32 :  Dépenses de formation professionnelle continue stricto sensu
 | - compte personnel de formation |  | - | 0,05 |  | 3,00 | 5,05 |
 | - GIP 2E2F46 |  | 0,36 | 0,34 |  | 0,36 | 0,43 |
 | Total |  | 544,54 | 510,42 |  | 302,76 | 340,87 |
-<!-- /tableau -->
 
-Source : périmètre Cour des comptes et données DGEFP.
+- **Source** : périmètre Cour des comptes et données DGEFP.
+<!-- /tableau -->
 
 Les principales dépenses sont les suivantes :
 
@@ -1925,19 +1861,17 @@ Les autres dépenses de rémunération des stagiaires de la formation profession
 
 En revanche, le programme 103 ne porte pas de contributions spécifiques de l’Etat au financement des plans conjoncturels en faveur de la formation des demandeurs d’emploi déployés depuis 2013. Le coût est majoritairement pris en charge par les crédits du FPSPP ; une partie l’est également par Pôle emploi sans majoration de la subvention de l’Etat ; une autre partie l’est par le biais d’une subvention versée à Pôle emploi en complément. En 2015, l’Etat n’a pas contribué au financement des deux plans mis en place :
 
-###### Tableau n° 33 : Plans conjoncturels en faveur de la formation professionnelle des demandeurs d’emploi (2013-2015)
-
 <!-- tableau id=p070-t412 pages=70 -->
-Tableau n° 33 :  Plans conjoncturels en faveur de la formation professionnelle des demandeurs d’emploi (2013-2015)
+- **Titre** : Tableau n° 33 :  Plans conjoncturels en faveur de la formation professionnelle des demandeurs d’emploi (2013-2015)
 
 |  |  | 2013 |  | 2014 |  | 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Objet du plan | 30 000 formations prioritaires sur les secteurs qui recrutent |  | 100 000 formations prioritaires sur les secteurs qui recrutent |  | 40 000 formations supplémentaires dans le cadre du plan « Tout pour l’emploi dans les TPE » | Abondement du compte personnel de formation de 60 000 demandeurs d’emploi à hauteur de 100 heures |
 | › Résultats | 38 922 inscriptions enregistrées fin 2013 36 745 entrées effectives en formation |  | 112 3016 inscriptions à fin 2014 101 152 entrées effectives en formation |  |  |  |
 | › Moyens mobilisés | - FPSPP : 100 M€ - Etat : 50 M€ - Régions : 50 M€ - AGEFIPH : 15 M€ |  | - FPSPP : 100 M€ + financements engagés par les OPCA - Etat : 50 M€ - Pôle emploi (autofinancement) : 50 M€ |  | - FPSPP : 31,7 M€ mobilisables par Pôle emploi + 41,5 M€ - OPCA : 13,8 M€ - Pôle emploi : 35 M€ | - FPSPP : 78 M€ maximum refinancés à Pôle emploi et aux régions |
-<!-- /tableau -->
 
-Source : DGEFP
+- **Source** : DGEFP
+<!-- /tableau -->
 
 <!-- p. 71 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 71 -->
@@ -1965,10 +1899,8 @@ En 2015, le PLF prévoyait une dotation de 23,50 M€ pour le même objet, mais 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
 
-###### Tableau n° 34 : L’extinction de la dotation générale de décentralisation en matière de formation professionnelle
-
 <!-- tableau id=p072-t206 pages=72 -->
-Tableau n° 34 : L’extinction de la dotation générale de décentralisation en matière de formation professionnelle
+- **Titre** : Tableau n° 34 : L’extinction de la dotation générale de décentralisation en matière de formation professionnelle
 
 | En M€ (crédits consommés) | Exéc. | 2012 › Exéc. | Exéc. | 2013 › Exéc. | Exéc. | 2014 › Exéc. | LFI | 2015 › LFI |  | 2015 › Exéc. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1986,9 +1918,9 @@ Tableau n° 34 : L’extinction de la dotation générale de décentralisation e
 | TICPE transférée au titre du financement des primes à l’apprentissage |  | - |  | - |  | 148,70 |  | 255,60 |  | 280,00 |
 | Coût total de la compensation aux régions des primes à l’apprentissage |  | 801,43 |  | 551,42 |  | 462,34 |  | 279,1 |  | 280,00 |
 | Impact prévisionnel de la reconfiguration du crédit d’impôt |  | - |  | - |  | 120 |  |  |  | 200 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après DGEFP et direction du Budget
+- **Source** : Cour des comptes, d’après DGEFP et direction du Budget
+<!-- /tableau -->
 
 ###### Le financement de l’AFPA
 
@@ -2014,10 +1946,8 @@ Au titre de la mission Travail et emploi, l’AFPA a reçu les fonds suivants de
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
 
-###### Tableau n° 35 : Crédits consommés sur le budget de la mission Travail et emploi en faveur de l’AFPA depuis 2010
-
 <!-- tableau id=p074-t206 pages=74 -->
-Tableau n° 35 : Crédits consommés sur le budget de la mission Travail et emploi en faveur de l’AFPA depuis 2010
+- **Titre** : Tableau n° 35 : Crédits consommés sur le budget de la mission Travail et emploi en faveur de l’AFPA depuis 2010
 
 | En M€ | + | AE | 2010 › AE | 2010 › CP | AE | 2011 › AE | 2011 › CP | AE | 2012 | 2012 › CP | AE | 2013 | 2013 › CP | AE | 2014 | 2014 › CP | AE | 2015 | 2015 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2030,9 +1960,9 @@ Tableau n° 35 : Crédits consommés sur le budget de la mission Travail et empl
 | › Rémunération des stagiaires |  |  | 91,07 | 97,72 |  | 50,06 | 50,05 |  | 1,26 | 1,26 |  | 8,62 | 8,62 |  | 2,18 | 2,18 |  | 0,68 | 0,68 |
 | › Appui aux mutations économiques |  |  | - | - |  | - | - |  | - | - |  | 3,68 | 0,65 |  | 5,15 | 3,50 |  | 13,3 | 3,87 |
 |  | Total |  | 306,85 | 292,73 |  | 361,23 | 264,28 |  | 111,66 | 130,31 |  | 59,51 | 61,17 |  | 105,87 | 118,06 |  | 109,22 | 128,74 |
-<!-- /tableau -->
 
-NB : En 2012 et 2013, la ponction de trésorerie opérée sur le FPSPP a financé une partie importante des dépenses de l’AFPA à la charge de l’Etat (débudgétisation temporaire). Source : DGEFP
+- **Note** : En 2012 et 2013, la ponction de trésorerie opérée sur le FPSPP a financé une partie importante des dépenses de l’AFPA à la charge de l’Etat (débudgétisation temporaire). Source : DGEFP
+<!-- /tableau -->
 
 En 2015, les dépenses financées par les programmes 102 et 103 en faveur de l’AFPA ont augmenté de 10 M€ en CP pour atteindre 128,74 M€ (y compris les restes à payer sur les marchés transférés aux régions concernant la formation des détenus et celle des Français de l’étranger et au ministère chargé de l’outre-mer pour la formation des publics ultra-marins).
 
@@ -2130,18 +2060,16 @@ L’Etat et la CNAMTS (branche accidents du travail et maladie professionnelle) 
 
 Les dépenses d’investissement représentent chaque année une très faible part des crédits de la mission Travail et emploi (quelques millions d’euros). Elles n’ont fait l’objet d’aucune prévision en LFI.
 
-###### Tableau n° 36 : Evolution des dépenses d’investissement
-
 <!-- tableau id=p078-t592 pages=78 -->
-Tableau n° 36 :  Evolution des dépenses d’investissement
+- **Titre** : Tableau n° 36 :  Evolution des dépenses d’investissement
 
 | En Md€ | 2013 exécution | 2014 exécution | 2015 › LFI | 2015 › exécution |
 | --- | --- | --- | --- | --- |
 | AE | 0,005 | 0,004 | 0,000 | 0,003 |
 | CP | 0,005 | 0,004 | 0,000 | 0,004 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 <!-- p. 79 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 79 -->
@@ -2161,10 +2089,8 @@ Les trois principaux opérateurs rattachés à la mission sont Pôle emploi, le 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
 
-###### Tableau n° 37 : Opérateurs bénéficiaires de crédits de la mission Travail et emploi (LFI 2015)
-
 <!-- tableau id=p080-t206 pages=80 -->
-Tableau n° 37 : Opérateurs bénéficiaires de crédits de la mission Travail et emploi (LFI 2015)
+- **Titre** : Tableau n° 37 : Opérateurs bénéficiaires de crédits de la mission Travail et emploi (LFI 2015)
 
 | CP en M€ |  | Programme de rattachement | Subventions de fonctionnement | Subventions de fonctionnement | Transferts |  | Observations |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2183,7 +2109,7 @@ Tableau n° 37 : Opérateurs bénéficiaires de crédits de la mission Travail e
 | CEREQ |  | 155 |  |  |  |  | de l’éducation nationale |
 | INTEFP |  | 155 |  | 15,48 |  |  |  |
 
-* La tutelle principale de l’agence de services et de paiement (ASP) est exercée par le ministère chargé de l’agriculture ; les fonds versés par le ministère chargé de l’emploi sont cependant bien plus élevés, notamment en raison de la gestion par l’ASP des aides à l’employeur attachées aux contrats aidés et aux emplois d’avenir (3,7 Md€ contre 0,7 Md€).
+- **Note** : * La tutelle principale de l’agence de services et de paiement (ASP) est exercée par le ministère chargé de l’agriculture ; les fonds versés par le ministère chargé de l’emploi sont cependant bien plus élevés, notamment en raison de la gestion par l’ASP des aides à l’employeur attachées aux contrats aidés et aux emplois d’avenir (3,7 Md€ contre 0,7 Md€).
 <!-- /tableau -->
 
 Certains autres acteurs interviennent également de manière très active dans le champ du travail, de l’emploi et de la formation professionnelle :
@@ -2207,10 +2133,8 @@ Le plafond d’emplois autorisés aux opérateurs représente presque cinq fois 
 
 Le plafond d’emplois des opérateurs est en légère diminution en 2015 (-13 ETPT), mais les effectifs sont en augmentation (+ 118 ETP), en très léger dépassement du plafond, alors que les effectifs des services de l’Etat dans le champ du travail et de l’emploi continuent à baisser.
 
-###### Tableau n° 38 : Evolution du plafond d’emplois des opérateurs rattachés à la mission Travail et emploi
-
 <!-- tableau id=p081-t568 pages=81 -->
-Tableau n° 38 :  Evolution du plafond d’emplois des opérateurs rattachés à la mission Travail et emploi
+- **Titre** : Tableau n° 38 :  Evolution du plafond d’emplois des opérateurs rattachés à la mission Travail et emploi
 
 | en ETPT | 2014 | 2015* | Evolution 2015/2014 |
 | --- | --- | --- | --- |
@@ -2218,7 +2142,7 @@ Tableau n° 38 :  Evolution du plafond d’emplois des opérateurs rattachés à
 | exécution du plafond d'emplois opérateurs | 47 651 | 47 769 | 118 |
 | écart | -129 | 2 |  |
 
-* données provisoires Source : DFAS
+- **Note** : * données provisoires Source : DFAS
 <!-- /tableau -->
 
 <!-- p. 82 -->
@@ -2230,10 +2154,8 @@ Certains opérateurs ont vu leur effectif autorisé augmenter pour faire face à
 
 Le financement des opérateurs rattachés à la mission Travail et emploi a progressé en 2015 grâce aux crédits budgétaires, qui ont plus que compensé la diminution du produit des taxes qui leur a été affecté :
 
-###### Tableau n° 39 : Financement des opérateurs rattachés à la mission Travail et emploi
-
 <!-- tableau id=p082-t340 pages=82 -->
-Tableau n° 39 :  Financement des opérateurs rattachés à la mission Travail et emploi
+- **Titre** : Tableau n° 39 :  Financement des opérateurs rattachés à la mission Travail et emploi
 
 | En M€ | Exécution 2014 | LFI 2015 | Exécution 2015 |
 | --- | --- | --- | --- |
@@ -2250,7 +2172,7 @@ Tableau n° 39 :  Financement des opérateurs rattachés à la mission Travail e
 | › Opérateurs du prog. 111* Subventions | 20,03 | 19,63 | 19,78 |
 | › Opérateurs du prog. 155** Subventions | 19,28 | 21,48 | 19,92 |
 
-* ANACT et ANSES ** INTEFP, CEE et CEREQ (tutelle secondaire seulement) NB : il s’agit des subventions de fonctionnement allouées aux opérateurs, à l’exclusion du financement des transferts à destination des entreprises et des ménages. Source : DGEFP
+- **Note** : * ANACT et ANSES ** INTEFP, CEE et CEREQ (tutelle secondaire seulement) NB : il s’agit des subventions de fonctionnement allouées aux opérateurs, à l’exclusion du financement des transferts à destination des entreprises et des ménages. Source : DGEFP
 <!-- /tableau -->
 
 <!-- p. 83 -->
@@ -2266,10 +2188,8 @@ Les subventions pour charges de service public versées aux deux opérateurs rat
 
 Après un relèvement des plafonds d’emploi autorisés en 2012 et 2013 pour faire face à l’augmentation du chômage et déployer la nouvelle offre de services, les effectifs de Pôle emploi ont été stabilisés et ont même légèrement décru en 2015 principalement en raison d’une diminution des effectifs sous plafond :
 
-###### Tableau n° 40 : Evolution des effectifs de Pôle emploi
-
 <!-- tableau id=p083-t390 pages=83 -->
-Tableau n° 40 :  Evolution des effectifs de Pôle emploi
+- **Titre** : Tableau n° 40 :  Evolution des effectifs de Pôle emploi
 
 | En ETPT | Réalisé 2014 | Prévision d’atterrissage 2015 |
 | --- | --- | --- |
@@ -2316,19 +2236,17 @@ L’ASP est rattachée, à titre principal, au programme 154 Economie et dévelo
 
 Les coûts supplémentaires engendrés par deux nouveaux dispositifs dont la gestion a été confiée à l’ASP (l’aide TPE – jeunes apprentis et l’aide TPE – 1ère embauche) ont nécessité la levée de la réserve de précaution. En revanche, les effectifs ont évolué à la baisse, notamment les effectifs sous plafond :
 
-###### Tableau n° 41 : Evolution des effectifs de l’ASP
-
 <!-- tableau id=p085-t447 pages=85 -->
-Tableau n° 41 :  Evolution des effectifs de l’ASP
+- **Titre** : Tableau n° 41 :  Evolution des effectifs de l’ASP
 
 | En ETPT | Réalisé 2014 | Prévision d’atterrissage 2015 |
 | --- | --- | --- |
 | Effectifs sous plafond | 1 825 | 1 757 |
 | Effectifs hors plafond | 333 | 344 |
 | Total | 2 158 | 2 101 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 ###### 2.5.4 Le Fonds de solidarité
 
@@ -2339,10 +2257,8 @@ Dans une insertion publiée dans son rapport annuel de février 2016, la Cour de
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
 
-###### Tableau n° 42 : Evolution des modalités de financement du Fonds de solidarité depuis 2012
-
 <!-- tableau id=p086-t206 pages=86 -->
-Tableau n° 42 :  Evolution des modalités de financement du Fonds de solidarité depuis 2012
+- **Titre** : Tableau n° 42 :  Evolution des modalités de financement du Fonds de solidarité depuis 2012
 
 | En M€ | 2012 | PAP | PAP › 2013 | PAP › 2014 | PAP › 2015 | PAP › 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2352,13 +2268,11 @@ Tableau n° 42 :  Evolution des modalités de financement du Fonds de solidarit�
 | Subvention d’équilibre de l’Etat |  | 905,99 | 834,20 | 1 116,70 | 1 694,87 | 1 601,30 |
 | Total |  | 2 381,07 | 2 368,80 | 2 657,90 | 2 818,27 | 2 749,00 |
 
-* montant net de la fraction de 15,20 % versée au FNSA - Source : DGEFP
+- **Note** : * montant net de la fraction de 15,20 % versée au FNSA - Source : DGEFP
 <!-- /tableau -->
 
-###### Tableau n° 43 : Evolution des dispositifs financés par le Fonds de solidarité depuis 2012
-
 <!-- tableau id=p086-t385 pages=86 -->
-Tableau n° 43 :  Evolution des dispositifs financés par le Fonds de solidarité depuis 2012
+- **Titre** : Tableau n° 43 :  Evolution des dispositifs financés par le Fonds de solidarité depuis 2012
 
 | En M€ | 2012 › LFI | 2012 › Exécution | 2013 › LFI | 2013 › Exécution | 2014 › LFI | 2014 › Exécution | 2015 › LFI | 2016 › PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2385,17 +2299,15 @@ Compte tenu d’une exécution supérieure aux prévisions initiales, la réserv
 
 L’EPIDe a engagé en 2014 un effort de maîtrise des charges de fonctionnement de ses centres, que le contrat d’objectifs et de performances signé pour la période 2015-2017 conforte, notamment par la poursuite de la réduction du taux d’encadrement des jeunes. Pour autant, l’extension du nombre de places annoncé en 2015 (+ 570 places pour accueillir 1 000 jeunes supplémentaires) a conduit à relever le plafond d’emplois autorisés de 924  à 1 076 ETP :
 
-###### Tableau n° 44 : Evolution des effectifs de l’EPIDe
-
 <!-- tableau id=p087-t356 pages=87 -->
-Tableau n° 44 :  Evolution des effectifs de l’EPIDe
+- **Titre** : Tableau n° 44 :  Evolution des effectifs de l’EPIDe
 
 | ETP | 2014 | 2015 |
 | --- | --- | --- |
 | Effectifs sous plafond prévus | 938 | 1 076 |
 | Effectifs sous plafond réalisés | 926 | 1 038* |
 
-* données provisoires Source : DFAS
+- **Note** : * données provisoires Source : DFAS
 <!-- /tableau -->
 
 L’extension annoncée des capacités d’accueil en 2015 (+ 570 M€) a nécessité :
@@ -2425,17 +2337,15 @@ L’association créée en 1976 pour développer l’information sur la formatio
 
 L’objectif de réduction des effectifs porté par le budget triennal 2015-2017 a été respecté :
 
-###### Tableau n° 45 : Evolution des moyens de Centre Inffo
-
 <!-- tableau id=p088-t468 pages=88 -->
-Tableau n° 45 :  Evolution des moyens de Centre Inffo
+- **Titre** : Tableau n° 45 :  Evolution des moyens de Centre Inffo
 
 |  | 2014 | 2015 |
 | --- | --- | --- |
 | Effectifs sous plafond* (en ETPT) | 87 | 86 |
 | Dépenses de fonctionnement (en M€) | 4,06 | 2,80 |
 
-* Centre Inffo n’emploie pas de personnels hors plafond d’emplois. Source : DFAS
+- **Note** : * Centre Inffo n’emploie pas de personnels hors plafond d’emplois. Source : DFAS
 <!-- /tableau -->
 
 ###### 2.5.8 L’Agence Nationale pour l’Amélioration des Conditions de Travail (ANACT)
@@ -2478,10 +2388,8 @@ Le plafond d’emplois du CEREQ a été fixé à 115 ETP en 2015 (pour une exéc
 
 25 dépenses fiscales étaient rattachées à la mission Travail et emploi en 2015, comme en 2014. Leur coût global estimé à continuer à baisser (- 1,9 Md€ entre 2013 et 2015) :
 
-###### Tableau n° 46 : Principales dépenses fiscales rattachées à la mission Travail et emploi en 2015
-
 <!-- tableau id=p090-t307 pages=90 -->
-Tableau n° 46 :  Principales dépenses fiscales rattachées à la mission Travail et emploi en 2015
+- **Titre** : Tableau n° 46 :  Principales dépenses fiscales rattachées à la mission Travail et emploi en 2015
 
 | En M€ | 2013 › nombre | 2013 › coût estimé | 2014 › nombre | 2014 › coût estimé | 2015 › nombre | 2015 › coût estimé |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2490,19 +2398,17 @@ Tableau n° 46 :  Principales dépenses fiscales rattachées à la mission Trava
 | Programme 111 | 7 | 1 433 | 7 | 1 398 | 7 | 1 420 |
 | Programme 155 | 0 | - | 0 | - | 0 | - |
 | Mission Travail et emploi | 26 | 10 731 | 25 | 9 136 | 25 | 8 869 |
-<!-- /tableau -->
 
-Sources : annexes au PLF pour 2015 (estimations relatives à l’exercice 2013) et 2016
+- **Source** : annexes au PLF pour 2015 (estimations relatives à l’exercice 2013) et 2016
+<!-- /tableau -->
 
 La moitié des 25 dépenses fiscales rattachées à la mission ont un coût supérieur ou égal à 100 M€ :
 
 <!-- p. 91 -->
 <!-- entete-page: MISSION TRAVAIL ET EMPLOI 91 -->
 
-###### Tableau n° 47 : Coût des principales dépenses fiscales rattachées à la mission Travail et emploi en 2015
-
 <!-- tableau id=p091-t206 pages=91 -->
-Tableau n° 47 :  Coût des principales dépenses fiscales rattachées à la mission Travail et emploi en 2015
+- **Titre** : Tableau n° 47 :  Coût des principales dépenses fiscales rattachées à la mission Travail et emploi en 2015
 
 |  | En M€ | Estimation 2014 | Estimation 2015 |  | Estimation 2016 |  | Nombre de bénéficiaires en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2595,10 +2501,8 @@ La régularité de l’exécution budgétaire n’appelle pas d’autres remarqu
 
 Les restes à payer, habituellement élevés en raison de la gestion différenciée en AE et en CP de plusieurs dispositifs à forts enjeux budgétaires, ont progressé de 15 % en 2015, notamment avec l’augmentation du nombre de contrats et emplois aidés en cours :
 
-###### Tableau n° 48 : Restes à payer sur la mission Travail et emploi en fin d’exercice (en M€)
-
 <!-- tableau id=p095-t473 pages=95 -->
-Tableau n° 48 :  Restes à payer sur la mission Travail et emploi en fin d’exercice (en M€)
+- **Titre** : Tableau n° 48 :  Restes à payer sur la mission Travail et emploi en fin d’exercice (en M€)
 
 | 2014 |  | 2015 |
 | --- | --- | --- |
@@ -2710,10 +2614,8 @@ Avec les enveloppes autorisées en LFI, le nombre de bénéficiaires aurait dimi
 
 Selon la DARES, les réalisations 2015 auraient finalement permis d’embaucher en contrats aidés 62 000 personnes de plus qu’en 2014, permettant la création nette de 18 000 emplois supplémentaires.
 
-###### Tableau n° 49 : Impact attendu sur l’emploi des enveloppes de contrats aidés et emplois d’avenir prévus et réalisés en 2015
-
 <!-- tableau id=p100-t458 pages=100 -->
-Tableau n° 49 :  Impact attendu sur l’emploi des enveloppes de contrats aidés et emplois d’avenir prévus et réalisés en 2015
+- **Titre** : Tableau n° 49 :  Impact attendu sur l’emploi des enveloppes de contrats aidés et emplois d’avenir prévus et réalisés en 2015
 
 | France entière Milliers de bénéficiaires | 2014 | Enveloppes de contrats aidés LFI | 2015 LFI augmentée * | réalisé | 2014 | Stock en fin de période LFI | 2015 LFI augmentée * | réalisé | Variation de stock 2014 | LFI | 2015 LFI augmentée * | réalisé | Effet emploi LFI | 2015 LFI augmentée * | réalisé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2725,9 +2627,8 @@ Tableau n° 49 :  Impact attendu sur l’emploi des enveloppes de contrats aidé
 | › EA professeur | 8 | 10 | 10 | 4 | 7 | 9 | 9 | 4 | 1 | 2 | 2 | -3 | 2 | 2 | -3 |
 | Ensemble des contrats a | 412 | 345 | 442 | 459 | 376 | 335 | 423 | 437 | 65 | -41 | 47 | 62 | -41 | 16 | 18 |
 
-* En juin 2015, deux adaptations des enveloppes de la LFI ont été adoptées. D'une part, il a été autorisé de transformer 3 393 contrats CUI-CAE en contrats de l'insertion par l'activité économique ; d'autre part, l'enveloppe de CUI-CAE a été relevée de 70 000, et celle des emplois d'avenir de 30 000. ** Depuis juillet 2014, les ateliers et chantiers d'insertion (ACI) n'ont plus eu l'autorisation de recruter en CUI-CAE. Les contrats ont été transformés en CDDI. Fin 2014, il restait 6 000 personnes en CUI-CAE travaillant dans un atelier ou chantier d'insertion. Lecture : la LFI autorisait le recrutement de 200 000 personnes en CUI-CAE en 2015 ; sous cette hypothèse, le nombre de bénéficiaires en fin d'année 2015 aurait été de 163 000 personnes, en baisse de 60 000 sur un an. Ces évolutions auraient entrainé la suppression de 42 000 emplois. Source : ASP, traitements et prévisions Dares.
-
-Champ : France entière.
+- **Note** : * En juin 2015, deux adaptations des enveloppes de la LFI ont été adoptées. D'une part, il a été autorisé de transformer 3 393 contrats CUI-CAE en contrats de l'insertion par l'activité économique ; d'autre part, l'enveloppe de CUI-CAE a été relevée de 70 000, et celle des emplois d'avenir de 30 000. ** Depuis juillet 2014, les ateliers et chantiers d'insertion (ACI) n'ont plus eu l'autorisation de recruter en CUI-CAE. Les contrats ont été transformés en CDDI. Fin 2014, il restait 6 000 personnes en CUI-CAE travaillant dans un atelier ou chantier d'insertion. Lecture : la LFI autorisait le recrutement de 200 000 personnes en CUI-CAE en 2015 ; sous cette hypothèse, le nombre de bénéficiaires en fin d'année 2015 aurait été de 163 000 personnes, en baisse de 60 000 sur un an. Ces évolutions auraient entrainé la suppression de 42 000 emplois. Source : ASP, traitements et prévisions Dares.
+- **Champ** : France entière.
 <!-- /tableau -->
 
 [^57]: 57 L’effet sur le chômage est plus réduit, car les emplois créés ne bénéficient pas tous à des demandeurs d’emploi et la création d’emplois aidés attire sur le marché du travail des personnes qui s’en étaient retirées.

@@ -311,10 +311,8 @@ L’année 2024 a confirmé la diminution du montant des crédits autorisés en 
 
 Le besoin d’ouvertures nouvelles de CP a été d’autant plus faible que la sous-consommation importante des crédits disponibles observée en 2023 a contribué à gonfler le volume de crédits disponibles en fin de gestion, lesquels ont été intégralement reportés (cf. ci-dessous).
 
-###### Tableau n° 1 : évolution des ouvertures de crédits en LFI, entre 2021 et 2024 (en M€)
-
 <!-- tableau id=p017-t335 pages=17 -->
-Tableau n° 1 :  évolution des ouvertures de crédits en LFI, entre 2021 et 2024 (en M€)
+- **Titre** : Tableau n° 1 :  évolution des ouvertures de crédits en LFI, entre 2021 et 2024 (en M€)
 
 |  | 2021 › AE | 2021 › CP | 2022 › AE | 2022 › CP | 2023 › AE | 2023 › CP | 2024 › AE | 2024 › CP | 2021-2024 › AE | 2021-2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -322,9 +320,9 @@ Tableau n° 1 :  évolution des ouvertures de crédits en LFI, entre 2021 et 202
 | 363 | 5 917,6 | 3 909,7 | 547,2 | 2 762,7 | 0,0 | 380,4 | 0 | 66,0 | 6 464,8 | 7 118,4 |
 | 364 | 11 953,2 | 11 366,3 | 825,0 | 4 546,4 | 0,0 | 460,7 | 0 | 178,9 | 12 778,2 | 16 552,6 |
 | Mission | 36 186,8 | 21 840,0 | 1 511,3 | 13 006,0 | 0,0 | 4 397,5 | 0 | 1 414,0 | 37 698,1 | 40 657,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données des lois de finances initiales
+- **Source** : Cour des comptes, d’après les données des lois de finances initiales
+<!-- /tableau -->
 
 Comme en 2023, plus de 80 % des 1 414 M€ de nouveaux crédits de paiement sont portés par le programme 362 ‑ Écologie. Ces ouvertures sont cependant inférieures des deux tiers à leur niveau de 2023. L’évolution la plus significative en valeur relative concerne le programme 363 – Compétitivité- pour lequel les CP nouveaux sont près de six fois moindres qu’en LFI pour 2023.
 
@@ -341,10 +339,8 @@ L’analyse des ouvertures de crédits en loi de finances initiale ne donne qu�
 
 Deux arrêtés ministériels du 25 janvier 2024 et du 12 mars 2024 ont procédé au report de 484,2 M€ en AE et de 5 694,36 M€ en CP, soit 92,1 % des AE disponibles en fin de gestion 2023 (526 M€) et la totalité des CP disponibles. Les reports ont formé la totalité des AE disponibles en 2023 et ont représenté plus de 80 % des CP de la mission disponibles en début de gestion et presque la totalité de ceux du programme 363.
 
-###### Tableau n° 2 : part des reports de crédits non exécutés en 2023 dans les crédits disponibles en début d’exercice 2024
-
 <!-- tableau id=p018-t276 pages=18 -->
-Tableau n° 2 :  part des reports de crédits non exécutés en 2023 dans les crédits disponibles en début d’exercice 2024
+- **Titre** : Tableau n° 2 :  part des reports de crédits non exécutés en 2023 dans les crédits disponibles en début d’exercice 2024
 
 |  | Crédits 2023 reportés en 2024 (en M€) › AE | Crédits 2023 reportés en 2024 (en M€) › CP | Crédits disponibles en début de gestion 2024 (LFI + reports, en M€) › AE | Crédits disponibles en début de gestion 2024 (LFI + reports, en M€) › CP | Part des reports dans les CP disponibles › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -352,16 +348,14 @@ Tableau n° 2 :  part des reports de crédits non exécutés en 2023 dans les cr
 | 363 | 227,8 | 1 490,1 | 227,8 | 1 556,1 | 95,8 % |
 | 364 | 214,9 | 868,8 | 214,9 | 1 047,7 | 82,9 % |
 | Mission | 484,2 | 5 694,0 | 484,2 | 7 108,0 | 80,1 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 La mission Plan de relance bénéficie depuis sa création d’une dérogation législative6 aux limites habituelles de report de crédits, justifiée par la volonté de préserver l’enveloppe budgétaire initiale affectée au plan de relance.
 
-###### Tableau n° 3 : évolution du montant des volumes de crédits reportés
-
 <!-- tableau id=p018-t494 pages=18 -->
-Tableau n° 3 :  évolution du montant des volumes de crédits reportés
+- **Titre** : Tableau n° 3 :  évolution du montant des volumes de crédits reportés
 
 |  | Crédits 2021 reportés en 2022 › AE | Crédits 2021 reportés en 2022 › CP | Crédits 2022 reportés en 2023 › AE | Crédits 2022 reportés en 2023 › CP | Crédits 2023 reportés en 2024 › AE | Crédits 2023 reportés en 2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -369,9 +363,9 @@ Tableau n° 3 :  évolution du montant des volumes de crédits reportés
 | 363 | 1 582,10 | 1 394,92 | 331,93 | 1 758,82 | 227,8 | 1 490,10 |
 | 364 | 2 101,34 | 1 994,05 | 132,82 | 1 210,06 | 214,9 | 868,81 |
 | Mission | 7 187,44 | 6 249,47 | 602,8 | 6 010,89 | 484,2 | 5 694,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 [^6]: 6 S’agissant des règles dérogatoires applicables aux reports de crédits 2023 non consommés sur 2024, l’article 176 de la loi de finances initiale pour 2024 prévoyait la possibilité, pour les trois programmes de la mission, que les reports de CP disponibles fin 2023 sur l’exercice 2024 puissent l’être au-delà de la limite globale de 3 % de l’ensemble des crédits initiaux inscrits sur les mêmes titres du programme.
 
@@ -475,10 +469,8 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
 23
 
-###### Tableau n° 4 : consommation des crédits budgétaires en 2024 (en M€)
-
 <!-- tableau id=p023-t134 pages=23 -->
-Tableau n° 4 :  consommation des crédits budgétaires en 2024 (en M€)
+- **Titre** : Tableau n° 4 :  consommation des crédits budgétaires en 2024 (en M€)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -490,16 +482,14 @@ Tableau n° 4 :  consommation des crédits budgétaires en 2024 (en M€)
 | y inclus les transferts nets de crédits | -995 | 254 |
 | Mission | -1 273 | 2 236 |
 | y inclus les transferts nets de crédits | - 1 273 | 2 617 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données Chorus extraites au 14 février 2024
+- **Source** : Cour des comptes d’après les données Chorus extraites au 14 février 2024
+<!-- /tableau -->
 
 Compte-tenu du très haut niveau de sous-consommation, un peu plus de la moitié des crédits disponibles de la mission, après transferts, n’ont fait l’objet d’aucune délégation au niveau des BOP et sont restés positionnés au niveau des RPROG.
 
-###### Tableau n° 5 : part des crédits disponibles des programmes transférés aux RBOP (en M€)
-
 <!-- tableau id=p023-t414 pages=23 -->
-Tableau n° 5 :  part des crédits disponibles des programmes transférés aux RBOP (en M€)
+- **Titre** : Tableau n° 5 :  part des crédits disponibles des programmes transférés aux RBOP (en M€)
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -508,9 +498,9 @@ Tableau n° 5 :  part des crédits disponibles des programmes transférés aux R
 | Crédits restés à l’échelle du programme en % des crédits disponibles | 2 335 | 1 076 | 696 |
 |  | 54 % | 69 % | 79,5 % |
 | Crédits délégués aux RBOP | 1 961 | 480 | 80 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de la direction du budget
+- **Source** : Cour des comptes d’après les données de la direction du budget
+<!-- /tableau -->
 
 Reflétant les dynamiques d’exécution propres aux différents dispositifs, près de 80 % des CP consommés (hors transferts) l’ont été sur le programme 362. Le programme 363 représente 17 % des crédits consommés et le programme 364 moins de 4 %.
 
@@ -519,10 +509,8 @@ Au regard des crédits disponibles (hors transferts), tous les programmes affich
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-###### Tableau n° 6 : niveau d’exécution des crédits selon les programmes
-
 <!-- tableau id=p024-t134 pages=24 -->
-Tableau n° 6 :  niveau d’exécution des crédits selon les programmes
+- **Titre** : Tableau n° 6 :  niveau d’exécution des crédits selon les programmes
 
 |  | AE › 2023 | AE › 2024 | CP › 2023 | CP › 2024 |
 | --- | --- | --- | --- | --- |
@@ -530,9 +518,9 @@ Tableau n° 6 :  niveau d’exécution des crédits selon les programmes
 | › 363 | 30 % | NS | 31 % | 25 % |
 | ›› 364 | NS | NS | 42 % | 9 % |
 | ››› Mission | 3 % | NS | 42 % | 33 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données de la direction du budget, hors crédits transférés.
+- **Source** : Cour des comptes d’après les données de la direction du budget, hors crédits transférés.
+<!-- /tableau -->
 
 Au total, 1 757 M€ d’AE et 4 343 M€ de CP restaient disponibles fin 2024 à l’échelle de la mission, soit une baisse de 23 % des CP disponibles en fin d’exercice. 58,3 % des CP non consommés l’étaient sur le programme 362 (2 530 M€), 26,9 % sur le programme 363 (1 169 M€) et 14,8 % sur le programme 364 (644 M€). Les crédits de paiement encore disponibles fin 2024 représentaient près de deux fois les crédits exécutés.
 
@@ -548,10 +536,8 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
 25
 
-###### Tableau n° 7 : opérations de retraits d’AE les plus significatives opérées en 2024
-
 <!-- tableau id=p025-t134 pages=25 -->
-Tableau n° 7 :  opérations de retraits d’AE les plus significatives opérées en 2024
+- **Titre** : Tableau n° 7 :  opérations de retraits d’AE les plus significatives opérées en 2024
 
 | Programme | BOP | Dispositif concerné |  | Montant en M€ |
 | --- | --- | --- | --- | --- |
@@ -562,9 +548,9 @@ Tableau n° 7 :  opérations de retraits d’AE les plus significatives opérée
 | 364 | 0364-MTEI | Aides exceptionnelles à l’emploi | Retrait d’engagement | 810 |
 | 364 | 0364-MTEI | Trop-versé à l’ASP | Rétablissement de crédits | 82,7 |
 | 364 | 0364-DGPR | Aide au tourisme durable | Retrait d’engagement | 5 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Sur ce volume de retraits, seuls 45,7 M€ ont fait l’objet d’un recyclage, dont l’essentiel (44,82 M€) sur le programme 362, pour des raisons techniques : 30,3 M€ afin de traiter un changement de comptable assignataire du dispositif « pêche », 8 M€ pour couvrir des engagements juridiques finalisés par erreur sur le BOP 0362-TECO, le reste pour des motifs techniques.
 
@@ -591,10 +577,8 @@ La préparation de la clôture du programme 364 et l’impulsion donnée à la m
 
 Entre 2021 et 2024, l’État a mobilisé sur la mission 45,29 Md€ d’AE et de 41,39 Md€ de CP (y compris les crédits transférés à partir des programmes de la mission). De ce total doivent toutefois être déduits 3,74 Md€ en AE et CP de crédits d’activité partielle d’urgence, irrégulièrement imputés, en 2021, sur le programme 36410. L’effort global à fin 2024 s’établit donc à 41,55 Md€ en AE et 37,65 Md€ en CP.
 
-###### Tableau n° 8 : crédits budgétaires mobilisés par l’État au titre de la mission Plan de relance, entre 2021 et 2024 (en Md€)
-
 <!-- tableau id=p026-t558 pages=26 -->
-Tableau n° 8 :  crédits budgétaires mobilisés par l’État au titre de la mission Plan de relance, entre 2021 et 2024 (en Md€)
+- **Titre** : Tableau n° 8 :  crédits budgétaires mobilisés par l’État au titre de la mission Plan de relance, entre 2021 et 2024 (en Md€)
 
 |  | 2023 › AE | 2023 › CP | 2024 › AE | 2024 › CP | 2021-2024 › AE | 2021-2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -620,9 +604,9 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 | (pour information) | 0,06 | 0,59 |  | 0,38 | 4 | 4,58 |
 | Crédits exécutés bruts – mission | 0,08 | 4,72 | -1,27 | 2,62 | 45,29 | 41,39 |
 | › Crédits exécutés au titre de la mission Plan de relance (déduction faite des 3,74 Md€ imputés sur le P.364 en 2021) | 0,08 | 4,72 | -1,27 | 2,24 | 41,55 | 37,65 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Le montant des AE engagées est supérieur au cadrage budgétaire initial de 36 Md€. Cet écart s’explique notamment par la dynamique des aides exceptionnelles à l’emploi portées par le programme 364, et plus particulièrement par les aides exceptionnelles à l’alternance, dont le financement par le programme 364 a été prolongé jusqu’au 30 juin 2022, avant d’être basculé sur la mission Travail et emploi.
 
@@ -639,10 +623,8 @@ Au printemps 2024, la DB a créé une base de données recensant l’ensemble de
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-###### Tableau n° 9 : subventions de titre 6 de la mission Plan de relance aux opérateurs entre 2020 et fin 2024 (en M€)
-
 <!-- tableau id=p028-t147 pages=28 -->
-Tableau n° 9 :  subventions de titre 6 de la mission Plan de relance aux opérateurs entre 2020 et fin 2024 (en M€)
+- **Titre** : Tableau n° 9 :  subventions de titre 6 de la mission Plan de relance aux opérateurs entre 2020 et fin 2024 (en M€)
 
 |  | Subventions sur titre 6 aux opérateurs › AE | Subventions sur titre 6 aux opérateurs › CP | Restes à consommer théoriques à partir de janvier 2025 › CP |
 | --- | --- | --- | --- |
@@ -650,9 +632,9 @@ Tableau n° 9 :  subventions de titre 6 de la mission Plan de relance aux opéra
 | Programme 363 | 3 681,31 | 3 246,86 | 434,45 |
 | Programme 364 | 16 245,58 | 16 099,95 | 145,63 |
 | Mission Plan de relance | 31 683,87 | 27 967,31 | 3 716,56 |
-<!-- /tableau -->
 
-Source : direction du budget. Données en cours de fiabilisation en lien avec les responsables de BOP.
+- **Source** : direction du budget. Données en cours de fiabilisation en lien avec les responsables de BOP.
+<!-- /tableau -->
 
 À l’été 2024, la DB indique avoir saisi les ministères et services des CBCM d’une demande portant d’abord sur la fiabilisation des données de la base développée au printemps et d’intégration des crédits transférés de la mission à un programme de droit commun, avant d’être confiés à un opérateur. La demande visait également à demander aux ministères de mettre en regard des versements effectués les données relatives aux décaissements finaux.
 
@@ -686,18 +668,16 @@ Le PNRR articule des mesures financées par le budget de l’État avec des mesu
 
 Début 2025, la France avait reçu de l’Union européenne 30,9 Md€ au titre du PNRR, soit 76 % des versements totaux escomptés. Selon les données communiquées par la direction générale du Trésor, ce taux est le plus élevé des États-membres. Le versement d’une nouvelle tranche de 3,3 Md€ a été sollicité en janvier 2025.
 
-###### Tableau n° 10 : état des versements par l’Union européenne, au titre du PNRR (en M€)
-
 <!-- tableau id=p029-t561 pages=29 -->
-Tableau n° 10 :  état des versements par l’Union européenne, au titre du PNRR (en M€)
+- **Titre** : Tableau n° 10 :  état des versements par l’Union européenne, au titre du PNRR (en M€)
 
 | Année de versement | Versements déjà opérés par l’UE › Préfinancement › 2021 | Versements déjà opérés par l’UE › 1ère demande de paiement › 2022 | Versements déjà opérés par l’UE › Préfinancement du chapitre REPowerEU › 2023 | Versements déjà opérés par l’UE › 2ème demande de paiement › 2023 | Versements déjà opérés par l’UE › 3ème demande de paiement › 2024 | Versements attendus de l’UE › 4ème demande de paiement › 2025 | Versements attendus de l’UE › 5ème demande de paiement › 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant versé par l’Union européenne | 5 118 | 7 400 | 564 | 10 303 | 7 483 | 3 262 | 6 140 |
 | Total | 40 270 |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : direction générale du trésor, données au 20 février 2024
+- **Source** : direction générale du trésor, données au 20 février 2024
+<!-- /tableau -->
 
 [^11]: 11 Ce montant tient compte de l’ajout, en 2023, du chapitre REPower-EU.
 
@@ -706,10 +686,8 @@ Source : direction générale du trésor, données au 20 février 2024
 
 La direction générale du Trésor publie sur son site internet la liste des 100 premiers bénéficiaires des aides de l’Union européenne obtenues au titre du PNRR. Alors que les années précédentes, les quinze premiers bénéficiaires de cette liste étaient des opérateurs de l’État mandatés par les ministères pour gérer les dispositifs du plan de relance (l’ASP étant de loin la première bénéficiaire), la restitution des données établie par la direction générale du Trésor à fin 2024 est plus fine, et permet une meilleure granularité dans l’appréhension des bénéficiaires. Une difficulté persiste cependant s’agissant des dispositifs gérés par Bpifrance, qui demeurent globalisés à l’échelle de l’opérateur.
 
-###### Tableau n° 11 : liste des quinze premiers bénéficiaires du PNRR en décembre 2024
-
 <!-- tableau id=p030-t256 pages=30 -->
-Tableau n° 11 :  liste des quinze premiers bénéficiaires du PNRR en décembre 2024
+- **Titre** : Tableau n° 11 :  liste des quinze premiers bénéficiaires du PNRR en décembre 2024
 
 | Bénéficiaire | Montant reçu en M€ |
 | --- | --- |
@@ -727,9 +705,9 @@ Tableau n° 11 :  liste des quinze premiers bénéficiaires du PNRR en décembre
 | Etablissement public du château, du musée et du domaine de Versailles | 89,90 |
 | NACRE | 77,20 |
 | Syndicat mixte ouvert Mégalis Bretagne | 72,72 |
-<!-- /tableau -->
 
-Source : direction générale du trésor – données arrêtées à fin décembre 2024.
+- **Source** : direction générale du trésor – données arrêtées à fin décembre 2024.
+<!-- /tableau -->
 
 ### IV - L’incidence des dépenses de la mission sur l’environnement
 
@@ -761,19 +739,17 @@ Le programme n’a connu aucune nouvelle ouverture d’autorisation d’engageme
 
 En CP, sur les 4,5 Md€ de crédits disponibles, plus des trois quarts, soit 3,33 Md€, sont constitués de reports 2023, complété par des ouvertures en LFI 2024 à hauteur de 1,17 Md€ abondant 17 des 45 briques du programme (contre 38 en 2023). La totalité des crédits reportables à fin 2023 a été reportée sur 2024. Par ailleurs, à fin 2024, seules trois briques sont purgées, sans évolution par rapport à 2023 : « Projet LIDAR », « Aide à la réhabilitation des logements privés (MaPrimRénov’) » « Soutien à la demande en véhicules propres - Prime à la conversion, bonus électrique et innovation mobilité électrique et solidaire ».
 
-###### Tableau n° 12 : évolution des ouvertures de crédits et des reports sur le programme 362
-
 <!-- tableau id=p033-t542 pages=33 -->
-Tableau n° 12 :  évolution des ouvertures de crédits et des reports sur le programme 362
+- **Titre** : Tableau n° 12 :  évolution des ouvertures de crédits et des reports sur le programme 362
 
 | En M€ | AE › 2021 | AE › 2022 | AE › 2023 | AE › 2024 | CP › 2021 | CP › 2022 | CP › 2023 | CP › 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Crédits ouverts en LFI | 18 316,0 | 139,0 | 0 | 0 | 6 564,0 | 5 696,9 | 3 556,4 | 1 169,1 |
 | Reports entrants | 156,6 | 3 504,0 | 138,1 | 41,5 | 166,5 | 2 860,5 | 3 015,0 | 3 335,4 |
 | Crédits ouverts en LFR | 50,0 | 298,5 | 0 | S.O | 260,0 | 0 | 0 | S.O |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après lois de finances initiales et rectificatives, arrêtés de reports
+- **Source** : Cour des comptes d’après lois de finances initiales et rectificatives, arrêtés de reports
+<!-- /tableau -->
 
 Le graphique ci-dessous met en lumière le niveau important de reports au sein de la ressource totale du programme, ainsi que la sous-exécution en CP, toujours marquée.
 
@@ -841,10 +817,8 @@ Rapportés aux seuls crédits mis à disposition des responsables de BOP par le 
 <!-- p. 37 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION PAR PROGRAMME 37 -->
 
-###### Tableau n° 13 : taux d’exécution par BOP du P. 362
-
 <!-- tableau id=p037-t134 pages=37 -->
-Tableau n° 13 :  taux d’exécution par BOP du P. 362
+- **Titre** : Tableau n° 13 :  taux d’exécution par BOP du P. 362
 
 |  | (A) CP disponibles | (B) CP mis à disposition des BOP | (C) CP consommés | (C/B) Taux d'exécution / CP MàD | (C/A) Taux d'exécution / CP disponibles hors transferts |
 | --- | --- | --- | --- | --- | --- |
@@ -859,9 +833,9 @@ Tableau n° 13 :  taux d’exécution par BOP du P. 362
 | TECO | 605,72 | 331,87 | 290,23 | 87,45% | 44,83% |
 | TMER | 521,17 | 354,54 | 353,24 | 99,64% | 67,78% |
 | TOTAL hors transferts | 4 135,09 | 1 961,01 | 1 766,24 | 90,07% | 42,71% |
-<!-- /tableau -->
 
-Source : Cour des Comptes, d’après Chorus et réponses RPROG et RBOP * CDIE = Direction de l’immobilier de l’État ; CINT = ministère de l’intérieur ; CJUS = ministère de la justice ; CMAA =ministère de l’agriculture et de la souveraineté alimentaire ; ENER/TECO/TMER = Ministères de l’aménagement du territoire et de la transition écologique (DGEC) ; MCTR = ministère de l’intérieur (DGCL) ; MEFR = Ministère de l'économie, des finances et de la souveraineté industrielle et numérique ; MENJ = ministère de l’éducation nationale et de la jeunesse.
+- **Source** : Cour des Comptes, d’après Chorus et réponses RPROG et RBOP * CDIE = Direction de l’immobilier de l’État ; CINT = ministère de l’intérieur ; CJUS = ministère de la justice ; CMAA =ministère de l’agriculture et de la souveraineté alimentaire ; ENER/TECO/TMER = Ministères de l’aménagement du territoire et de la transition écologique (DGEC) ; MCTR = ministère de l’intérieur (DGCL) ; MEFR = Ministère de l'économie, des finances et de la souveraineté industrielle et numérique ; MENJ = ministère de l’éducation nationale et de la jeunesse.
+<!-- /tableau -->
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
@@ -932,10 +906,8 @@ En dépit de cette surévaluation des besoins de crédits au stade de l’élabo
 
 La sécurisation de la trajectoire d’exécution du programme se manifeste également par la diminution du montant des CP reportables de 2024 sur 2025 par rapport aux années précédentes (2,5 Md€, contre 3,3 Md€ de reports 2023 sur 2024 et 3 Md€ de reports 2022 sur 2023) et la fiabilisation du montant des restes à payer hors transferts au 31 décembre 2024 (4,1 Md€, prévus à 4,2 Md€ dans le PAP 2025, en baisse de 30% par rapport aux restes à payer au 31 décembre 2023). Hors transferts, les restes à payer au 31 décembre 2024 représentent un cinquième de l’enveloppe totale du programme depuis 2020, contre un tiers en 2023. Ils concernent toujours en majorité les BOP MEFR, notamment les mesures de décarbonation de l’industrie et stratégie hydrogène, et TMER pour les mobilités du quotidien.
 
-###### Tableau n° 14 : évolution des restes à payer du P. 362
-
 <!-- tableau id=p040-t439 pages=40 -->
-Tableau n° 14 :  évolution des restes à payer du P. 362
+- **Titre** : Tableau n° 14 :  évolution des restes à payer du P. 362
 
 |  | RAP au 31/12/23 (en M€) | RAP au 31/12/24 (en M€) | Evolution 2023-2024 | Enveloppe du BOP (en M€) | RAP 2024 rapporté à l'enveloppe du BOP |
 | --- | --- | --- | --- | --- | --- |
@@ -950,9 +922,9 @@ Tableau n° 14 :  évolution des restes à payer du P. 362
 | TECO | 973,60 | 631,18 | -35,17% | 2 590,10 | 24,37% |
 | TMER | 1 459,60 | 1 106,30 | -24,21% | 2 940,00 | 37,63% |
 | TOTAL | 5 956,80 | 4 099,25 | -31,18% | 18 496,70 | 22,16% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après direction du Budget. * Enveloppe du BOP calculée hors transferts vers des programmes de droit commun.
+- **Source** : Cour des comptes d’après direction du Budget. * Enveloppe du BOP calculée hors transferts vers des programmes de droit commun.
+<!-- /tableau -->
 
 L’échéancier des CP à ouvrir présenté dans le PAP 2025 prévoit des décaissements jusqu’en 2027, à hauteur de 100 M€ par an pendant trois ans. Ces montants semblent cohérents au regard de l’objectif de clôture de la mission mais cette hypothèse reste fondée sur des montants de reports importants, bien qu’en décroissance18.
 
@@ -1054,10 +1026,8 @@ Les crédits transférés au programme 149 au titre du pacte de biosécurité �
 
 Les crédits transférés aux programmes 135 et 123 pour la rénovation énergétique et réhabilitation lourde des logements sociaux, soit 499,5 M€ en AE et 353,09 M€ en CP sur 2021-2024 ont été consommés à hauteur de 95,5 % en AE et 81.4 % en CP (cf. Tableau n° 15 :ci-dessous). Ces transferts de crédits masquent ainsi une exécution partielle, bien qu’en progression par rapport à 2023, des crédits alloués à la relance sur ces projets. Les permis de construire non-délivrés, des contentieux ou le non-respect par les porteurs de projet de la convention signée avec l’Etat ont conduit à l’annulation de certaines opérations, donnant lieu à 1,8 M€ de retraits d’engagement en 2024. Ces éléments peuvent ainsi expliquer l’exécution partielle des crédits transférés. Pour autant, avec l’achèvement des projets engagés devant intervenir entre 2024 et 2025 et des demandes de solde sous un délai de cinq ans, les niveaux d’exécution devraient croître.
 
-###### Tableau n° 15 : exécution des crédits transférés vers le P. 135 et le P.123
-
 <!-- tableau id=p045-t372 pages=45 -->
-Tableau n° 15 :  exécution des crédits transférés vers le P. 135 et le P.123
+- **Titre** : Tableau n° 15 :  exécution des crédits transférés vers le P. 135 et le P.123
 
 | En M€ | AE › Transféré depuis le P362 | AE › Exécuté sur le P135 | CP › Transféré depuis le P362 | CP › Exécuté sur le P135 |
 | --- | --- | --- | --- | --- |
@@ -1066,9 +1036,9 @@ Tableau n° 15 :  exécution des crédits transférés vers le P. 135 et le P.12
 | 2023 | 0 | -4,26 | 9,37 | 92,66 |
 | 2024 | 0 | -1,78 | 106,22 | 101,18 |
 | Total | 499,5 | 475,31 | 353,09 | 287,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes. *  Ce montant se décompose ainsi : 415 M€ transférées au P135 et 15 M€ transférés au P123 ; **Ce montant se décompose ainsi : 65 M€ transférées au P135 et 7,5 M€ transférés au P123 ; *** Ce montant se décompose ainsi : 157,5 M€ transférées au P135 et 7,5 M€ transférés au P123
+- **Source** : Cour des comptes. * Ce montant se décompose ainsi : 415 M€ transférées au P135 et 15 M€ transférés au P123 ; **Ce montant se décompose ainsi : 65 M€ transférées au P135 et 7,5 M€ transférés au P123 ; *** Ce montant se décompose ainsi : 157,5 M€ transférées au P135 et 7,5 M€ transférés au P123
+<!-- /tableau -->
 
 ### II - Programme n° 363 ‑ Compétitivité
 
@@ -1134,10 +1104,8 @@ Source : Cour des comptes
 
 Le niveau de consommation des crédits du programme est inférieur au niveau constaté en 2023, qui marquait déjà un ralentissement net de la dynamique d’exécution du programme.
 
-###### Tableau n° 16 : évolution de la consommation des crédits budgétaires sur le programme 363 (en M€)
-
 <!-- tableau id=p047-t632 pages=47-48 -->
-Tableau n° 16 :  évolution de la consommation des crédits budgétaires sur le programme 363 (en M€)
+- **Titre** : Tableau n° 16 :  évolution de la consommation des crédits budgétaires sur le programme 363 (en M€)
 
 |  | 2023 › AE | 2023 › CP | 2024 › AE | 2024 › CP | Total 2021-2024 › AE | Total 2021-2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1166,25 +1134,21 @@ Dans ces circonstances, rien ne justifie le maintien dans la trésorerie de l’
 
 En CP, l’exécution s’établit à 25 % des crédits disponibles (31 % en 2023). Elle s’est principalement concentrée sur le BOP MEFR (76,3 % des CP exécutés), au titre des dispositifs « Industrie du futur » et de relocalisations dans le cadre de la sécurisation des approvisionnements critiques et des projets industriels territoriaux. Les niveaux d’exécution ont été inférieurs aux prévisions, à hauteur de -24 M€ s’agissant d’Industrie du futur et de -29 M€ s’agissant du soutien aux relocalisations.
 
-###### Tableau n° 17 : exécution consolidée du programme Industrie du futur entre 2021 et 2024 (en M€)
-
 <!-- tableau id=p049-t386 pages=49 -->
-Tableau n° 17 :  exécution consolidée du programme Industrie du futur entre 2021 et 2024 (en M€)
+- **Titre** : Tableau n° 17 :  exécution consolidée du programme Industrie du futur entre 2021 et 2024 (en M€)
 
 |  | Ressources disponibles en AE | AE exécutées sur le programme 363 | Engagements pris par l’ASP | Ressources disponibles en CP | CP exécutés Versements sur le effectués par programme l’ASP 363 | CP exécutés Versements sur le effectués par programme l’ASP 363 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Exécution budgétaire | 652,29 | 652,29 | NC | NC | 568,72 | 555,73 |
 | Source | Chorus | Chorus |  |  | Chorus | ASP |
-<!-- /tableau -->
 
-Source : DGE. Données non communiquées s’agissant des AE communiquées par l’ASP et des ressources disponibles en CP.
+- **Source** : DGE. Données non communiquées s’agissant des AE communiquées par l’ASP et des ressources disponibles en CP.
+<!-- /tableau -->
 
 Il en a été de même s’agissant des dispositifs de soutien aux relocalisations, à hauteur de -29 M€ sur le programme. En revanche, le niveau d’exécution par Bpifrance a progressé de façon plus dynamique qu’au niveau du programme, entre 2023 et 2024.
 
-###### Tableau n° 18 : exécution consolidée des dispositifs de soutien aux relocalisations entre 2021 et 2024 (en M€)
-
 <!-- tableau id=p049-t603 pages=49-50 -->
-Tableau n° 18 :  exécution consolidée des dispositifs de soutien aux relocalisations entre 2021 et 2024 (en M€)
+- **Titre** : Tableau n° 18 :  exécution consolidée des dispositifs de soutien aux relocalisations entre 2021 et 2024 (en M€)
 
 |  |  | 2023 | Crédits exécutés sur le programme › 2023 | Crédits exécutés sur le programme › 2024 | 2023 | Versements effectués par Bpifrance28 › 2023 | Versements effectués par Bpifrance28 › 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1209,10 +1173,8 @@ Source : DGE
 
 Compte-tenu de ce moindre niveau d’exécution, seule une part des CP disponibles (1 556 M€) a été déléguée au niveau des RBOP (480 M€ en CP, contre 963 M€ CP en 2023), seuls trois d’entre eux connaissant des mouvements de crédits significatifs.
 
-###### Tableau n° 19 : niveau d’exécution des BOP du programme 363 (en M€)
-
 <!-- tableau id=p050-t293 pages=50 -->
-Tableau n° 19 :  niveau d’exécution des BOP du programme 363 (en M€)
+- **Titre** : Tableau n° 19 :  niveau d’exécution des BOP du programme 363 (en M€)
 
 |  | AE | Taux de consommation des crédits délégués disponibles | CP | Taux de consommation des crédits délégués disponibles |
 | --- | --- | --- | --- | --- |
@@ -1229,9 +1191,9 @@ Tableau n° 19 :  niveau d’exécution des BOP du programme 363 (en M€)
 | BOP MEFR | -180 | - | 306 | 84 % |
 | BOP MENJ | -5 | - | 8 | 59 % |
 | BOP SGDN | 0 | - | 17 | 86 % |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 #### C - Une soutenabilité garantie par les crédits reportables
 
@@ -1242,10 +1204,8 @@ Fin 2024, les restes à payer du programme s’établissent à 598,78 M€. Ils 
 <!-- p. 51 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION PAR PROGRAMME 51 -->
 
-###### Tableau n° 20 : restes à payer pour les BOP du programme 363 au 31 décembre 2024 (en M€)
-
 <!-- tableau id=p051-t147 pages=51 -->
-Tableau n° 20 :  restes à payer pour les BOP du programme 363 au 31 décembre 2024 (en M€)
+- **Titre** : Tableau n° 20 :  restes à payer pour les BOP du programme 363 au 31 décembre 2024 (en M€)
 
 |  | Restes à payer |
 | --- | --- |
@@ -1261,9 +1221,9 @@ Tableau n° 20 :  restes à payer pour les BOP du programme 363 au 31 décembre 
 | BOP MENJ | 1,96 |
 | BOP SGDN | 2,84 |
 | Total | 598,78 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Le niveau des CP non consommés à la même date s’élevait à 1 169,00 M€. Selon les décisions prises au titre de la campagne de reports et non encore connues au moment de la rédaction du présent rapport, ils permettront de couvrir les restes-à-payer connus à date. Au demeurant, le niveau de ces derniers sera probablement revu à la baisse dans le cadre de la fiabilisation des engagements pris par l’État.
 
@@ -1292,10 +1252,8 @@ Il constitue en effet une étape nécessaire avant de procéder aux opérations 
 
 Le programme 364 n’a bénéficié que d’ouvertures marginales de CP nouveaux en LFI 2024, à hauteur de 178,90 M€ de CP, soit 17 % des crédits disponibles après reports et avant transferts. L’utilité même de ces ouvertures n’était pas avérée au regard des prévisions d’exécution disponibles durant la discussion parlementaire.
 
-###### Tableau n° 21 : crédits disponibles sur le programme 364 en début de gestion (en M€)
-
 <!-- tableau id=p052-t578 pages=52 -->
-Tableau n° 21 :  crédits disponibles sur le programme 364 en début de gestion (en M€)
+- **Titre** : Tableau n° 21 :  crédits disponibles sur le programme 364 en début de gestion (en M€)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -1303,9 +1261,9 @@ Tableau n° 21 :  crédits disponibles sur le programme 364 en début de gestion
 | Reports 2023 | 214,9 | 868,81 |
 | Total des crédits LFI + reports et avant transfert ou virement | 214,9 | 1 047,71 |
 | Total des crédits LFI + reports et après transferts | 136,8 | 876,44 |
-<!-- /tableau -->
 
-Source : Cour des Comptes
+- **Source** : Cour des Comptes
+<!-- /tableau -->
 
 <!-- p. 53 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION PAR PROGRAMME 53 -->
@@ -1343,10 +1301,8 @@ Source : Cour des comptes
 
 Les exécutions de CP les plus importantes sont intervenues sur le BOP 0364-MCTR qui finance les engagements pris par l’Etat au titre du soutien aux infrastructures routières nationale et locales et ouvrages d’art des collectivités (65 M€ en CP), sur le BOP MEFR (41 M€), notamment au titre du soutien de l’Etat aux réseaux de fibre optique d’initiative publique dans le cadre du plan France Très haut débit et sur le BOP MCTR (37 M€ en CP) au titre de l’inclusion numérique et des ouvrages d’art. Comme en 2023, le rythme de consommation n’a pas atteint le niveau escompté, s’agissant notamment des crédits du plan France Très haut débit.
 
-###### Tableau n° 22 : niveaux de consommation des crédits, par BOP (CP, en M€)
-
 <!-- tableau id=p054-t639 pages=54-55 -->
-Tableau n° 22 :  niveaux de consommation des crédits, par BOP (CP, en M€)
+- **Titre** : Tableau n° 22 :  niveaux de consommation des crédits, par BOP (CP, en M€)
 
 | Dispositifs et total par BOP | AE | Crédits disponibles au niveau des BOP › AE | Crédits disponibles au niveau des BOP › CP | AE | Crédits exécutés › AE | Crédits exécutés › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1372,10 +1328,8 @@ En revanche, le BOP MTEI, jadis prédominant, n’a donné lieu à aucune consom
 
 Des transferts sortants ont bénéficié au programme 102 - Accès et retour à l’emploi à hauteur de 125,57 M€, pour assurer la couverture des restes à payer au titre des plans régionaux d’investissement dans les compétences et des dispositifs conventionnés au titre du FNE formation. Trois autres transferts de moindre ampleur ont visé à couvrir les restes à payer dans le cadre de contrats de projet Etat-régions (18,18 M€ sur le programme 112), à contribuer au financement de l’humanisation des centres d’hébergement et des aires d’accueil de gens du voyage (2,41 M€ vers le programme 135) et à soutenir le déploiement du plan de transformation et d’investissement pour la Corse (11,38 M€ sur le programme 162).
 
-###### Tableau n° 23 : transferts sortants du programme 364 (en M€)
-
 <!-- tableau id=p055-t529 pages=55 -->
-Tableau n° 23 :  transferts sortants du programme 364 (en M€)
+- **Titre** : Tableau n° 23 :  transferts sortants du programme 364 (en M€)
 
 |  | Programme | En M€ |
 | --- | --- | --- |
@@ -1384,9 +1338,9 @@ Tableau n° 23 :  transferts sortants du programme 364 (en M€)
 | P. 135 Urbanisme, territoires et amélioration de l'habitat |  | 2,41 |
 | P. 162 Interventions territoriales de l’Etat |  | 11,38 |
 | Total transferts |  | 157,54 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ###### 3 - Des retraits d’AE concentrés sur le BOP MTEI
 
@@ -1414,10 +1368,8 @@ Les démarches n’ont pas non plus encore été conduites s’agissant des cont
 
 Dans le cadre de la préparation de la clôture du programme, un état des lieux de la trésorerie des différents dispositifs du plan de relance gérés par l’ASP a été établi, faisant apparaître, sur certains, des excédents de trésorerie et, sur d’autres, un déficit.
 
-###### Tableau n° 24 : état prévisionnel de la trésorerie de l’ASP sur les dispositifs relance établi au 31 octobre 2024 (en M€)
-
 <!-- tableau id=p057-t242 pages=57 -->
-Tableau n° 24 :  état prévisionnel de la trésorerie de l’ASP sur les dispositifs relance établi au 31 octobre 2024 (en M€)
+- **Titre** : Tableau n° 24 :  état prévisionnel de la trésorerie de l’ASP sur les dispositifs relance établi au 31 octobre 2024 (en M€)
 
 |  | Solde prévisionnel de trésorerie à l’ASP |
 | --- | --- |
@@ -1428,9 +1380,9 @@ Tableau n° 24 :  état prévisionnel de la trésorerie de l’ASP sur les dispo
 | Aide à l’embauche des jeunes de moins de 26 ans | 67,07 |
 | Aide à la mobilisation des employeurs pour l'embauche des travailleurs handicapés | -1,36 |
 | Ensemble des dispositifs relance du programme 364 gérés par l’ASP | 123,70 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Dans le double but de combler les déficits de trésorerie et de ramener la trésorerie excédentaire au strict nécessaire, la direction du budget et la DGEFP ont procédé à un rétablissement de crédits à hauteur de 224,35 M€ à partir des lignes excédentaires puis à une redescente de crédits vers les dispositifs déficitaires à hauteur de 141,64 M€, soit un rétablissement net de crédits de 82,7 M€.
 
@@ -1443,10 +1395,8 @@ Entre 2021 et 2024, le programme 364 a financé les dispositifs relevant de son 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
 
-###### Tableau n° 25 : exécution consolidée du programme 364 entre 2021 et 2024 (en Md€)
-
 <!-- tableau id=p058-t134 pages=58 -->
-Tableau n° 25 :  exécution consolidée du programme 364 entre 2021 et 2024 (en Md€)
+- **Titre** : Tableau n° 25 :  exécution consolidée du programme 364 entre 2021 et 2024 (en Md€)
 
 |  | AE | 2021 › AE | 2021 › CP | AE | 2022 | 2022 › CP | AE | 2023 › AE | 2023 › CP | AE | 2024 › AE | 2024 › CP | AE | 2021-2024 | 2021-2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1454,16 +1404,14 @@ Tableau n° 25 :  exécution consolidée du programme 364 entre 2021 et 2024 (en
 | › Crédits transférés sortants |  | 2,11 | 1,46 |  | 2,61 | 0,69 |  | 0,00 | 0,17 |  | 0 | 0,16 |  | 4,72 | 2,48 |
 | Crédits exécutés au titre de la mission (y inclus transferts sortants) |  | 18,06 | 13,56 |  | 5,56 | 5,33 |  | -0,08 | 0,80 |  | -1,00 | 1,04 |  | 22,54 | 20,73 |
 | Crédits exécutés au titre de la mission Plan de relance (hors crédits d’activité partielle de crise) |  | 14,32 | 9,82 |  | 5,56 | 5,33 |  | -0,08 | 0,80 |  | -1,00 | 1,04 |  | 18,80 | 16,99 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Le BOP 0364-MTEI géré par la DGEFP a connu une évolution singulièrement différente de sa trajectoire prévisionnelle. Porté par la dynamique des aides exceptionnelles à l’emploi, au premier rang desquelles l’aide exceptionnelle à l’apprentissage (AECA), plusieurs fois prolongée, il a excédé de 2 898 M€ le niveau de ses crédits initialement envisagé. L’AECA à elle seule a pesé à hauteur de 56,5 % (8,19 Md€) dans le total des dépenses portées par le BOP.
 
-###### Tableau n° 26 : comparaison entre la trajectoire initiale du BOP MTEI et les crédits exécutés au 31 décembre 2024 (en M€)
-
 <!-- tableau id=p058-t478 pages=58-59 -->
-Tableau n° 26 :  comparaison entre la trajectoire initiale du BOP MTEI et les crédits exécutés au 31 décembre 2024 (en M€)
+- **Titre** : Tableau n° 26 :  comparaison entre la trajectoire initiale du BOP MTEI et les crédits exécutés au 31 décembre 2024 (en M€)
 
 |  | Trajectoire initiale AE | Trajectoire initiale CP | Exécution AE | Exécution CP | Ecart en AE | Ecart en CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1497,10 +1445,8 @@ Source : DGEFP
 
 Les opérations de bascule ont conduit à la création de 10 activités budgétaires nouvelles, réparties sur six programmes de droit commun, afin d’accueillir huit dispositifs relance portés par le programme 364 et non encore clos.
 
-###### Tableau n° 27 : opérations de bascule des dispositifs du programme 364 Cohésion encore actifs
-
 <!-- tableau id=p059-t562 pages=59-60 -->
-Tableau n° 27 :  opérations de bascule des dispositifs du programme 364 Cohésion encore actifs
+- **Titre** : Tableau n° 27 :  opérations de bascule des dispositifs du programme 364 Cohésion encore actifs
 
 | Brique | Dispositifs relance du programme 364 | Programme d’accueil |
 | --- | --- | --- |
@@ -1539,10 +1485,8 @@ La Cour a signalé, dans son analyse de l’exécution budgétaire de la mission
 
 Au 31 décembre 2024, les restes à payer de la mission29 s’élevaient à 5 072,87 M€, en baisse de près de 41 % par rapport à 2023 (8 581,74 M€), portés à un peu plus de 80 % par le programme 362 (11,8 % sur le programme 363 et 7,4 % sur le programme 364). La baisse atteint 74 % s’agissant du programme 364, du fait de l’important travail de nettoyage des engagements juridiques et de fiabilisation du niveau des restes à payer, notamment sur le BOP MTEI (les RAP constatés sur ce dernier ont diminué de 86 %).
 
-###### Tableau n° 28 : restes à payer en fin d’exercice (en M€)
-
 <!-- tableau id=p061-t680 pages=61-62 -->
-Tableau n° 28 :  restes à payer en fin d’exercice (en M€)
+- **Titre** : Tableau n° 28 :  restes à payer en fin d’exercice (en M€)
 
 | Programme | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- |
@@ -1670,10 +1614,8 @@ ANNEXES
 
 67
 
-##### Annexe n° 2 : exécution consolidée de la mission, depuis sa création en 2021
-
 <!-- tableau id=p067-t161 pages=67 -->
-Annexe n° 2 :  exécution consolidée de la mission, depuis sa création en 2021
+- **Titre** : Annexe n° 2 :  exécution consolidée de la mission, depuis sa création en 2021
 
 |  |  | AE | 2021 › AE | 2021 › CP | AE | 2022 › AE | 2022 › CP | AE | 2023 | 2023 › CP | AE | 2024 › AE | 2024 › CP | AE | 2021-2024 › AE | 2021-2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1684,9 +1626,9 @@ Annexe n° 2 :  exécution consolidée de la mission, depuis sa création en 202
 | Crédits exécutés – total mission |  |  | 34,96 | 18,85 |  | 7,58 | 11,59 |  | 0,02 | 4,13 |  | -1,27 | 2,24 |  | 41,29 | 36,81 |
 | Crédits transférés - total mission (pour information) |  |  | 3,64 | 1,96 |  | 0,3 | 1,65 |  | 0,06 | 0,59 |  | 0 | 0,38 |  | 4 | 4,58 |
 | Crédits exécutés au titre de la mission Plan de relance (déduction faite des 3,74 Md€ imputés sur le P.364 en 2021) |  |  | 31,22 | 15,11 |  | 7,58 | 11,59 |  | 0,02 | 4,13 |  | -1,27 | 2,24 |  | 37,55 | 33,07 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
@@ -1709,10 +1651,8 @@ ANNEXES
 
 69
 
-##### Annexe n° 4 : suivi des recommandations formulées au titre de l’exécution budgétaire 2023
-
 <!-- tableau id=p069-t161 pages=69 -->
-Annexe n° 4 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2023
+- **Titre** : Annexe n° 4 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2023
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2023 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |

@@ -218,10 +218,8 @@ Outre ces trois nouvelles sous-actions, deux sous-actions existantes (12-02 « R
 
 Entre 2018, année précédant la mise en place du PAS et 2020 première année en nouveau régime de croisière, le changement de périmètre sur l’IR brut d’une part et sur les remboursements et dégrèvements d’autre part introduit par le prélèvement à la source peut être évalué à environ 13 M€.
 
-###### Tableau n° 1 : Remboursements et dégrèvements d’impôt sur le revenu (M€)
-
 <!-- tableau id=p013-t412 pages=13 -->
-Tableau n° 1 : Remboursements et dégrèvements d’impôt sur le revenu (M€)
+- **Titre** : Tableau n° 1 : Remboursements et dégrèvements d’impôt sur le revenu (M€)
 
 |  | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- |
@@ -233,9 +231,9 @@ Tableau n° 1 : Remboursements et dégrèvements d’impôt sur le revenu (M€)
 | Total remb. et dégrèvements | 6205 | 16210 | 19051 |
 | IR brut | 79215 | 87954 | 94550 |
 | Part des dégrèvements | 7,8% | 18,4% | 20,1% |
-<!-- /tableau -->
 
-Source : documents budgétaires
+- **Source** : documents budgétaires
+<!-- /tableau -->
 
 Après la réforme, les remboursements et dégrèvements représenteront environ 20 % de l’impôt contre environ 8 % auparavant. Cette forte croissance provient de la mise en place d’acomptes et de solde ainsi que de la non prise en compte des réductions et crédits d’impôt dans le calcul des acomptes ce qui conduit généralement à leur restitution.
 
@@ -246,10 +244,8 @@ Après la réforme, les remboursements et dégrèvements représenteront environ
 
 Les crédits consommés par la mission ont atteint 140,1 Md€ en 2019 soit 4,2 Md€ de plus que les crédits ouverts en LFI mais en deçà des crédits ouverts en LFR (143,0 Md€) qui avaient très sensiblement revu la prévision de la LFI. L’écart provient principalement des remboursements de crédits de TVA qui ont excédé la prévision de la LFI de 3,5 Md€.
 
-###### Tableau n° 2 : Crédits de la mission remboursements et dégrèvements (en Md€)
-
 <!-- tableau id=p014-t322 pages=14 -->
-Tableau n° 2 : Crédits de la mission remboursements et dégrèvements (en Md€)
+- **Titre** : Tableau n° 2 : Crédits de la mission remboursements et dégrèvements (en Md€)
 
 |  | P. 200 | P. 201 | Mission |
 | --- | --- | --- | --- |
@@ -259,9 +255,9 @@ Tableau n° 2 : Crédits de la mission remboursements et dégrèvements (en Md�
 | Crédits consommés (4) | 121,2 | 18,9 | 140,1 |
 | Écart exécution - LFI = (4) - (1) | 5,2 | -1,0 | 4,2 |
 | Écart exécution - crédits disponibles = (4) - (3) | -2,6 | -0,4 | -2,9 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 #### 1.2.1 Les dépenses du programme 200 ont excédé de plus de 5 Md€ le niveau voté en LFI
 
@@ -270,10 +266,8 @@ Attendues à 115,9 Md€ en LFI pour 2019, les remboursements et dégrèvements 
 <!-- p. 15 -->
 <!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 15 -->
 
-###### Tableau n° 3 : Remboursements et dégrèvements d’impôts d’État (Md€)
-
 <!-- tableau id=p015-t206 pages=15 -->
-Tableau n° 3 : Remboursements et dégrèvements d’impôts d’État (Md€)
+- **Titre** : Tableau n° 3 : Remboursements et dégrèvements d’impôts d’État (Md€)
 
 | Action | Intitulé | LFI 2019 | LFR 2019 | Exécution 2019 | Écart à la LFI › (en › Md€) | Écart à la LFI › (en %) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -281,16 +275,14 @@ Tableau n° 3 : Remboursements et dégrèvements d’impôts d’État (Md€)
 | 200-12 | Politiques publiques | 33,4 | 32,0 | 32,7 | -0,7 | -2,2% |
 | 200-13 | Gestion des produits de l'Etat | 12,4 | 16,5 | 13,9 | 1,5 | 12,1% |
 | Total P. 200 | R&D impôts d'Etat | 116,0 | 123,8 | 121,2 | 5,2 | 4,4% |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 La sur-exécution de l’action « mécanique de l’impôt » s’explique par le niveau plus élevé qu’attendu aussi bien des restitutions d’excédents d’IS (+ 0,9 Md€) que des remboursements de crédit de TVA (+ 3,5 Md€). Les inscriptions de la loi de finances rectificative (en hausse de 5 Md€ par rapport à la LFI) avaient anticipé ce dépassement.
 
-###### Tableau n° 4 : Remboursements et dégrèvements liés à la mécanique de l’impôt (en Md€)
-
 <!-- tableau id=p015-t520 pages=15 -->
-Tableau n° 4 : Remboursements et dégrèvements liés à la mécanique de l’impôt (en Md€)
+- **Titre** : Tableau n° 4 : Remboursements et dégrèvements liés à la mécanique de l’impôt (en Md€)
 
 | Sous-action | Intitulé | LFI 2019 | LFR 2019 | Exéc. 2019 | Écart à la LFI (en › Md€) | Écart à la LFI (en › %) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -298,9 +290,9 @@ Tableau n° 4 : Remboursements et dégrèvements liés à la mécanique de l’i
 | 11-02 | TVA | 53,5 | 56,9 | 57,1 | 3,5 | 6,6% |
 | 11-03 à 05 | Autres | 0,3 | 0,3 | 0,3 | 0,0 | -7,6% |
 | 200-11 | Total | 70,3 | 75,3 | 74,7 | 4,4 | 6,2% |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Le niveau élevé des remboursements de crédit de TVA émane aussi bien du volume important de dossiers traités (en hausse de 2,6 % par rapport à 2018) que du montant moyen de remboursement par dossier.
 
@@ -373,10 +365,8 @@ Attendus en LFI à 19,9 Md€ les remboursements et dégrèvements d’impôts l
 
 Cette forte révision s’explique principalement par une surestimation des crédits de remboursements et dégrèvements de taxe d’habitation (10,6 Md€ exécutés contre une inscription en LFI de 11,5 Md€).
 
-###### Tableau n° 5 : Remboursements et dégrèvements d’impôts locaux (en Md€)
-
 <!-- tableau id=p018-t435 pages=18 -->
-Tableau n° 5 : Remboursements et dégrèvements d’impôts locaux (en Md€)
+- **Titre** : Tableau n° 5 : Remboursements et dégrèvements d’impôts locaux (en Md€)
 
 | Action | Intitulé | LFI 2019 | LFR 2019 | Exécution 2019 | Écart à la LFI | Écart à la LFI › (en › Md€) | Écart à la LFI › (en › %) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -385,9 +375,9 @@ Tableau n° 5 : Remboursements et dégrèvements d’impôts locaux (en Md€)
 | 201-03 | TH | 11,5 | 10,9 | 10,6 |  | -0,9 | -7,8% |
 | 201-04 | ANV | 0,5 | 0,5 | 0,5 |  | 0,0 | -5,7% |
 | Total P. 201 | R&D impôts locaux | 19,9 | 19,3 | 18,9 |  | -1,0 | -4,9% |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Le coût de la suppression progressive de la taxe d’habitation pour 80 % des foyers a ainsi été fortement surestimé en LFI (0,5 Md€ soit 7,3 %).
 
@@ -396,10 +386,8 @@ Le coût de la suppression progressive de la taxe d’habitation pour 80 % des f
 
 Le dégrèvement en faveur des personnes bénéficiant de la « sortie en sifflet » de l’exonération de taxe d’habitation3 attendu à 0,4 Md€ en LFI a été finalement nul en 2019. En effet, le dégrèvement dont devaient bénéficier ces ménages a été transformé en exonération par la LFI pour 2020 si bien que son coût n’apparaît plus dans ce programme mais apparaîtra en 20204 au sein du prélèvement sur recettes à destination des collectivités locales qui comptabilise la compensation des exonérations de fiscalité locale versée par l’État.
 
-###### Tableau n° 6 : Remboursements et dégrèvements de taxe d’habitation
-
 <!-- tableau id=p019-t318 pages=19 -->
-Tableau n° 6 : Remboursements et dégrèvements de taxe d’habitation
+- **Titre** : Tableau n° 6 : Remboursements et dégrèvements de taxe d’habitation
 
 |  | LFI › 2019 | LFR › 2019 | Exéc. › 2019 | Écart à la LFI › (en Md€) | Écart à la LFI › (en %) |
 | --- | --- | --- | --- | --- | --- |
@@ -409,9 +397,9 @@ Tableau n° 6 : Remboursements et dégrèvements de taxe d’habitation
 | Contentieux et gracieux | 0,5 | 0,6 | 0,6 | 0,1 | 18,4% |
 | Autres | 0,1 | 0,1 | 0,1 | 0,0 | 8,2% |
 | Total | 11,5 | 10,9 | 10,6 | -0,9 | -7,8% |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 ### 1.3 Les dépenses de la mission ont fortement (+ 14,4 Md€) progressé en 2019
 
@@ -422,28 +410,24 @@ Les dépenses de la mission ont fortement (+11,5 %) progressé en 2019 pour atte
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
 
-###### Tableau n° 7 : Croissance des crédits exécutés (en Md€)
-
 <!-- tableau id=p020-t194 pages=20 -->
-Tableau n° 7 : Croissance des crédits exécutés (en Md€)
+- **Titre** : Tableau n° 7 : Croissance des crédits exécutés (en Md€)
 
 |  | Exécution › 2018 | Exécution › 2019 | Évolution 2018 - 2019 › (en Md€) | Évolution 2018 - 2019 › (en %) |
 | --- | --- | --- | --- | --- |
 | P. 200 | 110,0 | 121,2 | 11,2 | 10,2% |
 | P. 201 | 15,7 | 18,9 | 3,2 | 20,4% |
 | Mission | 125,7 | 140,1 | 14,4 | 11,5% |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 #### 1.3.1 La mise en place du prélèvement à la source explique largement la progression des dépenses du programme 200 en 2019
 
 Les dépenses du programme 200 se sont établies à 121,2 Md€ en 2019 soit 11,2 Md€ de plus que le niveau atteint en 2018.
 
-###### Tableau n° 8 : Remboursements et dégrèvements évoluant le plus entre 2018 et 2019
-
 <!-- tableau id=p020-t417 pages=20 -->
-Tableau n° 8 : Remboursements et dégrèvements évoluant le plus entre 2018 et 2019
+- **Titre** : Tableau n° 8 : Remboursements et dégrèvements évoluant le plus entre 2018 et 2019
 
 |  | Exécution 2018 | Exécution 2019 | Évolution 2018 - 2019 | Évolution 2018 - 2019 › (en Md€) | Évolution 2018 - 2019 › (en %) |
 | --- | --- | --- | --- | --- | --- |
@@ -458,9 +442,9 @@ Tableau n° 8 : Remboursements et dégrèvements évoluant le plus entre 2018 et
 | Int. moratoires | 1,1 | 0,6 |  | -0,5 | -48,4% |
 | Autres | 5,9 | 6,1 |  | 0,2 | 3,0% |
 | Total | 110,0 | 121,2 |  | 11,2 | 10,2% |
-<!-- /tableau -->
 
-Source : DGFiP REIS : remboursements d’excédents d’IS, RCTVA : remboursements de crédits de TVA, CI : crédits d’impôt, AID : autres impôts directs, ENR : enregistrement, timbre, autres contributions et taxes indirectes.
+- **Source** : DGFiP REIS : remboursements d’excédents d’IS, RCTVA : remboursements de crédits de TVA, CI : crédits d’impôt, AID : autres impôts directs, ENR : enregistrement, timbre, autres contributions et taxes indirectes.
+<!-- /tableau -->
 
 <!-- p. 21 -->
 <!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 21 -->
@@ -469,10 +453,8 @@ Majorant les dépenses de 10,0 Md€, les changements induits par le passage au 
 
 De manière plus modeste, la hausse des tarifs de TICPE en 2018 a tiré les remboursements de TICPE en 2019 (+ 0,4 Md€ par rapport à 2018) aux différents professionnels (transporteurs routiers et de voyageurs, artisans taxis, exploitants agricoles) se faisant rembourser l’écart entre le niveau de la TICPE qu’ils payent à la pompe et celui qu’ils doivent finalement acquitter. La croissance des remboursements de crédits d’impôt à l’IS a aussi majoré les remboursements en 2019 par rapport à 2018 (+ 0,3 Md€).
 
-###### Tableau n° 9 : Crédits d’impôts à l’IS restitués
-
 <!-- tableau id=p021-t370 pages=21 -->
-Tableau n° 9 : Crédits d’impôts à l’IS restitués
+- **Titre** : Tableau n° 9 : Crédits d’impôts à l’IS restitués
 
 |  | 2018 | 2019 |
 | --- | --- | --- |
@@ -487,9 +469,9 @@ Tableau n° 9 : Crédits d’impôts à l’IS restitués
 | Crédit d'impôt pour la prospection commerciale | 21 | 10 |
 | Autres | 632 | 517 |
 | Total | 15910 | 16224 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Enfin, la correction des déclarations erronées en matière de fiscalité douanière (cf. supra) a majoré artificiellement (1,1Md€) la croissance des remboursements et dégrèvements.
 
@@ -498,19 +480,17 @@ Enfin, la correction des déclarations erronées en matière de fiscalité douan
 
 À l’inverse, le fort repli (- 3,7 Md€) des montants remboursés de la taxe de 3 % sur les dividendes5 explique aussi bien le recul des remboursements sur les autres impôts directs (-3,5 Md€) que celui du versement des intérêts moratoires (- 0,5 Md€).
 
-###### Tableau n° 10 : Décaissements dans le contentieux de la taxe à 3 % sur les dividendes
-
 <!-- tableau id=p022-t269 pages=22 -->
-Tableau n° 10 : Décaissements dans le contentieux de la taxe à 3 % sur les dividendes
+- **Titre** : Tableau n° 10 : Décaissements dans le contentieux de la taxe à 3 % sur les dividendes
 
 |  | 2017 | 2018 | 2019 | Total |
 | --- | --- | --- | --- | --- |
 | Principal | 4,72 | 3,74 | 0,03 | 8,49 |
 | Intérêts moratoires | 0,54 | 0,45 | 0,00 | 0,99 |
 | Total | 5,26 | 4,19 | 0,03 | 9,48 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Enfin, après avoir continument progressé durant les dernières années, les remboursements émanant de contentieux à l’IS ont sensiblement reculé en 2019 (2,0 Md€ après 3,2 Md€). Ils auraient pu de nouveau progresser si un remboursement exceptionnel de 1,9 Md€ attendu initialement à la fin de l’année 2019 (et inscrit dans la prévision de la LFR pour 2019) n’avait pas été reporté à 2020. Ce dernier, assorti d’intérêts moratoires de 0,7 Md€, fait peser un risque budgétaire sur l’année 2020.
 
@@ -589,10 +569,8 @@ En 2019, les remboursements et dégrèvements d’impôts locaux ont progressé 
 <!-- p. 25 -->
 <!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 25 -->
 
-###### Tableau n° 11 : Remboursements et dégrèvements d’impôts locaux (en Md€)
-
 <!-- tableau id=p025-t206 pages=25 -->
-Tableau n° 11 : Remboursements et dégrèvements d’impôts locaux (en Md€)
+- **Titre** : Tableau n° 11 : Remboursements et dégrèvements d’impôts locaux (en Md€)
 
 | Action | Intitulé | Exécution 2018 | Exécution 2019 | Évolution 2018 - 2019 | Évolution 2018 - 2019 › (en › Md€) | Évolution 2018 - 2019 › (en %) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -601,43 +579,39 @@ Tableau n° 11 : Remboursements et dégrèvements d’impôts locaux (en Md€)
 | 201-03 | TH | 6,7 | 10,6 |  | 3,9 | 57,4% |
 | 201-04 | ANV | 0,5 | 0,5 |  | -0,1 | -10,0% |
 | Total P. 201 | R&D impôts locaux | 15,7 | 18,9 |  | 3,2 | 20,2% |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 En effet, dans le cadre de la suppression progressive de la taxe d’habitation sur les résidences principales, un allégement de taxe d’habitation a été institué en 2018 au profit de 80 % des ménages. Il consiste en un dégrèvement croissant de 30 % l’impôt en 2018, 65 % en 2019 et 100 % en 2020. Les deux déciles de ménages les plus aisés bénéficieront ensuite d’un allégement progressif de l’impôt de 30 % en 2021 puis 65 % en 2022 avant une suppression totale de l’impôt en 2023.
 
-###### Tableau n° 12 : Allégement de la taxe d’habitation sur les résidences principales
-
 <!-- tableau id=p025-t530 pages=25 -->
-Tableau n° 12 : Allégement de la taxe d’habitation sur les résidences principales
+- **Titre** : Tableau n° 12 : Allégement de la taxe d’habitation sur les résidences principales
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Déciles 1 à 8 | 30% | 65% | 100% | 100% | 100% | 100% |
 | › Déciles 9 et 10 | - | - | - | 30% | 65% | 100% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Cette réforme fera peser une charge très élevée (18 Md€ en 2023) sur le budget de l’État qui assure aux collectivités territoriales la compensation des recettes perdues.
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-###### Tableau n° 13 : Coût budgétaire associé à la suppression de la taxe d’habitation sur les résidences principales (Md€)
-
 <!-- tableau id=p026-t206 pages=26 -->
-Tableau n° 13 : Coût budgétaire associé à la suppression de la taxe d’habitation sur les résidences principales (Md€)
+- **Titre** : Tableau n° 13 : Coût budgétaire associé à la suppression de la taxe d’habitation sur les résidences principales (Md€)
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Déciles 1 à 8 | 2,9 | 6,5 | 10,2 | 10,2 | 10,2 | 10,2 |
 | Déciles 9 et 10 | - | - | - | 2,3 | 5,1 | 7,8 |
 | Total | 2,9 | 6,5 | 10,2 | 12,5 | 15,3 | 18,0 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les dégrèvements de remboursements de contribution économique territoriale ont, en revanche, reculé sous l’effet de la baisse du dégrèvement barémique6 de CVAE passé de 4,9 Md€ en 2018 à 4,5 Md€ en 2019. Celui-ci s’explique par l’obligation faite à partir de 20187 aux entreprises respectant les conditions pour constituer un groupe fiscalement intégré de consolider leur chiffre d’affaires ce qui aboutit à un taux d’imposition effectif de CVAE plus élevé8 et par conséquent un dégrèvement barémique, calculé sur la CVAE de l’année précédente, plus faible en 2019.
 
@@ -678,17 +652,15 @@ Source : Cour des comptes
 
 Cette croissance s’explique notamment par la hausse des dégrèvements au titre du contentieux d’attribution (envoi de l’avis d’imposition à un contribuable erroné) qui a légèrement reflué en 2019 (490 M€) après avoir atteint 538 M€ en 2018.
 
-###### Tableau n° 14 : Contentieux d’attribution à la taxe foncière (M€)
-
 <!-- tableau id=p027-t501 pages=27 -->
-Tableau n° 14 : Contentieux d’attribution à la taxe foncière (M€)
+- **Titre** : Tableau n° 14 : Contentieux d’attribution à la taxe foncière (M€)
 
 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- |
 | 154 | 247 | 386 | 538 | 490 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Cette situation s’explique par la mise à jour tardive du fichier immobilier après une mutation. En 2018, le délai moyen de mise à jour du fichier atteint en effet 123 jours (soit plus de quatre mois). Si le dynamisme du marché immobilier a accru le nombre de mutations à prendre en compte dans le fichier, des réorganisations déjà recommandées par la Cour9 permettraient d’accroître la productivité des services fiscaux.
 
@@ -940,19 +912,17 @@ La consommation de crédits de cette mission ne devrait que peu varier en 2020. 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-###### Tableau n° 15 : Prévisions budgétaires pour la mission en 2020
-
 <!-- tableau id=p034-t194 pages=34 -->
-Tableau n° 15 : Prévisions budgétaires pour la mission en 2020
+- **Titre** : Tableau n° 15 : Prévisions budgétaires pour la mission en 2020
 
 |  | Exéc. 2019 | LFI 2020 | Évolution 2019 - 2020 › (en Md€) | Évolution 2019 - 2020 › (en %) |
 | --- | --- | --- | --- | --- |
 | Programme 200 | 121,2 | 117,7 | -3,5 | -2,9% |
 | Programme 201 | 18,9 | 23,2 | 4,3 | 22,8% |
 | Total | 140,1 | 140,8 | 0,7 | 0,5% |
-<!-- /tableau -->
 
-Source : DGFiP.
+- **Source** : DGFiP.
+<!-- /tableau -->
 
 À moyen terme, l’extinction progressive des créances de CICE devrait de nouveau baisser les crédits de la mission tout comme la transformation du dégrèvement de la taxe d’habitation en exonération dès 2021 aussi bien pour les ménages ne payant plus de taxe d’habitation dès 2020 que pour les ménages plus aisés qui bénéficieront d’une exonération progressive.
 
@@ -969,17 +939,15 @@ La mission comporte quatre indicateurs, trois concernant le programme 200 et un 
 
 L’indicateur 1.1 du programme 200 « Part des demandes de remboursement de crédit de TVA et des restitutions de trop versé d’IS, ayant reçu une suite favorable ou partiellement favorable, traitées dans un délai égal ou inférieur à 30 jours » recule légèrement (88,1 % après 88,3 % en 2018) sous l’effet de la dégradation de la part des restitution d’IS traitées dans un délai inférieur à 30 jours (83,9 % après 85,3 % en 2018). Ce phénomène s’explique par une hausse des demandes de restitution (328 000 demandes en 2019 après 317 000 demandes en 2018 et 260 000 en 2017) et par d’importantes évolutions applicatives des outils utilisés par les services gestionnaires qui ont nécessité une période d’appropriation.
 
-###### Tableau n° 16 : Objectifs et réalisations de l’indicateur 1.1 du programme 200
-
 <!-- tableau id=p035-t450 pages=35 -->
-Tableau n° 16 : Objectifs et réalisations de l’indicateur 1.1 du programme 200
+- **Titre** : Tableau n° 16 : Objectifs et réalisations de l’indicateur 1.1 du programme 200
 
 | Exécuté › 2017 | Exécuté › 2018 | Exécuté › 2019 | Cible › 2019 | Cible › 2020 |
 | --- | --- | --- | --- | --- |
 | 89,9 | 88,3 | 88,1 | 80,0 | 80,0 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 La réalisation de l’indicateur reste toutefois sensiblement au-delà de l’objectif fixé à 80 %. Du point de vue de la démarche de performance, l’existence d’un écart important depuis plusieurs années entre la cible et la réalisation doit amener à s’interroger sur la pertinence du niveau de l’objectif et la pratique des services.
 
@@ -990,50 +958,44 @@ Par ailleurs, il serait souhaitable, après la mise en place du prélèvement à
 
 L’indicateur 1.2 « Ancienneté des demandes de remboursement de crédit de TVA non imputable qui ont fait l’objet d’un remboursement (partiel ou total) dans un délai strictement supérieur à 30 jours » est resté au-dessus de la cible de 60 jours et a même progressé de deux jours et demi pour atteindre 63,9 jours.
 
-###### Tableau n° 17 : Objectifs et réalisations de l’indicateur 1.2 du programme 200
-
 <!-- tableau id=p036-t281 pages=36 -->
-Tableau n° 17 : Objectifs et réalisations de l’indicateur 1.2 du programme 200
+- **Titre** : Tableau n° 17 : Objectifs et réalisations de l’indicateur 1.2 du programme 200
 
 | Exécuté › 2017 | Exécuté › 2018 | Exécuté › 2019 | Cible › 2019 | Cible › 2020 |
 | --- | --- | --- | --- | --- |
 | 62,0 | 61,3 | 63,9 | 60,0 | 60,0 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 Ce résultat reflète la baisse de la part, parmi les dossiers traités en plus de 30 jours, de ceux traités en moins de 50 jours (55,9 % après 58,7 % en 2018) et la hausse de ceux traités dans des délais particulièrement longs (11 % traités en plus de 100 jours contre 9,7 % en 2018).
 
 L’indicateur 1.3 « Taux de réclamations contentieuses en matière d’IR et de contribution à l’audiovisuel public des particuliers traitées dans un délai de 30 jours par les services locaux » a certes reculé (95,6 % après 96,3 % en 2018) mais est resté un peu supérieur à la valeur de la cible fixée (94,6 %).
 
-###### Tableau n° 18 : Objectifs et réalisations de l’indicateur 1.3 du programme 200
-
 <!-- tableau id=p036-t514 pages=36 -->
-Tableau n° 18 : Objectifs et réalisations de l’indicateur 1.3 du programme 200
+- **Titre** : Tableau n° 18 : Objectifs et réalisations de l’indicateur 1.3 du programme 200
 
 | Exécuté › 2017 | Exécuté › 2018 | Exécuté › 2019 | Cible › 2019 | Cible › 2020 |
 | --- | --- | --- | --- | --- |
 | 97,3 | 96,3 | 95,6 | 94,6 | 94,6 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 De même, le seul indicateur du programme 201, le « Taux net de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai de 30 jours par les services locaux », s’est dégradé (95,8 % après 97,1 %) mais est resté un peu supérieur à la cible (95,5 %).
 
 <!-- p. 37 -->
 <!-- entete-page: MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 37 -->
 
-###### Tableau n° 19 : Objectifs et réalisations de l’indicateur du programme 201
-
 <!-- tableau id=p037-t206 pages=37 -->
-Tableau n° 19 : Objectifs et réalisations de l’indicateur du programme 201
+- **Titre** : Tableau n° 19 : Objectifs et réalisations de l’indicateur du programme 201
 
 | Exécuté › 2017 | Exécuté › 2018 | Exécuté › 2019 | Cible › 2019 | Cible › 2020 |
 | --- | --- | --- | --- | --- |
 | 98,2 | 97,1 | 95,8 | 95,5 | 95,5 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
@@ -1165,10 +1127,8 @@ Cour des comptes, Note d’analyse de l’exécution budgétaire 2018 Remboursem
 
 46 COUR DES COMPTES
 
-#### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
-
 <!-- tableau id=p046-t203 pages=46 -->
-Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
+- **Titre** : Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
 
 | N° 2018 | Recommandation formulée au sein de la note d’exécution budgétaire 2018 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -1180,7 +1140,7 @@ Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution b
 <!-- p. 47 -->
 
 <!-- tableau id=p047-t177 pages=47 -->
-MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 47
+- **Titre** : MISSION REMBOURSEMENTS ET DÉGRÈVEMENTS 47
 
 |  | deux programmes (recommandation reconduite). |  |  |
 | --- | --- | --- | --- |

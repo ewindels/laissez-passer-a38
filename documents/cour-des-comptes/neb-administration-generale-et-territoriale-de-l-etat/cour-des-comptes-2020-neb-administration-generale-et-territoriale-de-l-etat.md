@@ -244,10 +244,8 @@ Source : Cour des comptes
 
 ### 1.2.1 L’exécution des crédits de la mission
 
-##### Tableau n° 1 : Exécution des crédits de la mission en 2020
-
 <!-- tableau id=p020-t210 pages=20 -->
-Tableau n° 1 : Exécution des crédits de la mission en 2020
+- **Titre** : Tableau n° 1 : Exécution des crédits de la mission en 2020
 
 | En M€ | AE | Total mission AGTE CP |
 | --- | --- | --- |
@@ -266,9 +264,9 @@ Tableau n° 1 : Exécution des crédits de la mission en 2020
 | Annulation de crédits gelés | 35,21 | 32,39 |
 | Crédits disponibles | 4 115,77 | 3 973,83 |
 | Crédits consommés | 3 824,27 | 3 873,49 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les crédits non consommés de 100,3 M€ par rapport aux crédits disponibles se répartissent en CP de la façon suivante 11,55 M€ pour le programme 216 – CPPI, 44,64 M€ pour le programme 232 – VPCA et 44,15 M€ pour le programme 354 – ATE.
 
@@ -327,17 +325,15 @@ Le responsable du programme n’est donc pas en mesure d’estimer le surcoût o
 
 Pour ce programme, la gestion budgétaire 2020 a été fortement marquée par la crise sanitaire du covid-19. Les différents exercices de reprogrammation réalisés en cours de gestion 2020 ont mis en avant des surcoûts nets évalués à 33,63 M€ en CP. Les dépenses supplémentaires tous titres confondus induites par la crise sanitaire de la Covid-19 (55,03 M€) ont été partiellement atténués par des économies constatées (21,4 M€).
 
-##### Tableau n° 2 : Impacts budgétaires de la crise sanitaire pour le programme 354 – Administration territoriale de l’État
-
 <!-- tableau id=p023-t394 pages=23 -->
-Tableau n° 2 : Impacts budgétaires de la crise sanitaire pour le programme 354 – Administration territoriale de l’État
+- **Titre** : Tableau n° 2 : Impacts budgétaires de la crise sanitaire pour le programme 354 – Administration territoriale de l’État
 
 | Dépenses supplémentaires ou moindres recettes › 55,03 M€ dont : - 13,8 M€ d’équipements sanitaires - 24 M€ achats informatiques pour télétravail - 2,5 M€ surcoût prise en charge des repas - 2,62 M€ de prime COVID - 6,4 M€ surcoût immobilier (entretien, gardiennage) - 5,6 M€ plan 200 vacataires - 0,07 M€ animation du réseau | Moindres dépenses › 21,4 M€ dont : - 11,3 M€ de sous-consommation constatée sur les frais de fonctionnement - 6,94 M€ de sous-consommations constatées en immobilier - 3,16 M€ de renoncements à des recrutements |
 | --- | --- |
 | Solde | 33,63 M€ |
-<!-- /tableau -->
 
-Source : Responsable de programme
+- **Source** : Responsable de programme
+<!-- /tableau -->
 
 Ces surcoûts concernent essentiellement le fonctionnement courant pour un surcoût net de 28,9 M€ en AE et de 29 M€ en CP. Il s’agit d’abord de l’acquisition de matériel de protection individuelle (gel hydro-alcoolique, masques, plexiglas…) pour un montant de 13,8 M€. Il s’agit ensuite des investissements centraux pour répondre à l’accélération des besoins en matière de travail à distance révélés par la crise sanitaire. Cela a concerné, d’une part, l’acquisition de 18 000 PC portables pour favoriser le télétravail (20 M€) et, d’autre part, l’acquisition de 370 terminaux de visioconférence pour faciliter les échanges à distance dans les DDI (4 M€). S’y ajoutent les surcoûts informatiques supportés par les BOP déconcentrés qui ont pu prendre sous plafond un certain nombre d’acquisitions de postes informatiques notamment. Il s’agit enfin de la prise en charge des frais de restauration forfaitaires au bénéfice des agents travaillant sur site en l’absence de dispositif de restauration collective pour la période de confinement conformément au décret du 7 avril 2020. Celui-ci prévoit une prise en charge à hauteur de 17,5 € par jour et par agent éligible. Le coût de cette prise en charge s’élève à 2,5 M€ en AE et en CP.
 
@@ -367,17 +363,15 @@ Le programme 216 – CPPI regroupant les crédits d’administration centrale n�
 
 Les surcoûts constatés ont trait aux achats informatiques (achats de postes pour le travail à distance, de systèmes de visio-conférence) mais également aux achats d’équipements de protection individuelle y compris au profit d’autres administrations. Enfin, les dépenses d’entretien ménager ont augmenté du fait des exigences supplémentaires de désinfection et les agents ont bénéficié de la mesure nationale de prime COVID.
 
-##### Tableau n° 3 : Impacts budgétaires de la crise sanitaire pour le programme 216 – Conduite et pilotage des politiques de l’intérieur
-
 <!-- tableau id=p025-t514 pages=25 -->
-Tableau n° 3 : Impacts budgétaires de la crise sanitaire pour le programme 216 – Conduite et pilotage des politiques de l’intérieur
+- **Titre** : Tableau n° 3 : Impacts budgétaires de la crise sanitaire pour le programme 216 – Conduite et pilotage des politiques de l’intérieur
 
 | Dépenses supplémentaires ou moindres recettes › 14,54 M€ dont : - 7,48 M€ d’achats informatiques - 0,55 M€ dépenses de nettoyage et entretien - 5,70 M€ d’achats d’équipements sanitaires - 0,81 M€ de prime COVID | Moindres dépenses › Aucune |
 | --- | --- |
 | Solde | \+ 14,54 M€ |
-<!-- /tableau -->
 
-Source : Responsable du programme
+- **Source** : Responsable du programme
+<!-- /tableau -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
@@ -435,10 +429,8 @@ Source : Cour des comptes – données Chorus
 
 La comparaison entre l’exécution 2020 et la loi de programmation des finances publiques (LPFP) pour 2018 – 2022 a été retraitée par les responsables de programme pour prendre en compte l’évolution des périmètres de ceux-ci sauf pour le programme 216 – CPPI ce qui explique l’écart constaté beaucoup plus important que l’année précédente (+ 34,67 M€). Le programme 354 – ATE sous-exécute la norme essentiellement sur les dépenses de personnel, tandis que le programme 232 – VPCA sous exécute également du fait du décalage des remboursements des dépenses électorales. Comme évoqué, le programme 216 – CPPI sur exécute de 193 M€ la norme LPFP.
 
-##### Tableau n° 4 : Comparaison LPFP – exécution 2020 – Mission AGTE
-
 <!-- tableau id=p029-t358 pages=29 -->
-Tableau n° 4 : Comparaison LPFP – exécution 2020 – Mission AGTE
+- **Titre** : Tableau n° 4 : Comparaison LPFP – exécution 2020 – Mission AGTE
 
 | En CP (Md€) | 2020 |
 | --- | --- |
@@ -448,9 +440,9 @@ Tableau n° 4 : Comparaison LPFP – exécution 2020 – Mission AGTE
 | Contribution de la mission au CAS pensions (d) | 701,03 |
 | Exécution 2020 hors fonds de concours et pensions (II = b - c - d) | 3 097,08 |
 | Écart Exécution-LPFP (III=I-II) | -166,35 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
@@ -496,10 +488,8 @@ Le programme 216 – CPPI réalise quant à lui le schéma prévu à la baisse d
 <!-- p. 33 -->
 <!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 33 -->
 
-##### Graphique n° 8 : Schéma d’emplois de la mission de 2017 à 2020 (en ETP)
-
 <!-- tableau id=p033-t199 pages=33 -->
-Graphique n° 8 : Schéma d’emplois de la mission de 2017 à 2020 (en ETP)
+- **Titre** : Graphique n° 8 : Schéma d’emplois de la mission de 2017 à 2020 (en ETP)
 
 |  | Exécution 2017 | Exécution 2018 | Exécution 2019 | LFI 2020 | Exécution 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -507,9 +497,9 @@ Graphique n° 8 : Schéma d’emplois de la mission de 2017 à 2020 (en ETP)
 | › Programme 307 - AT devenu 354 - ATE | -595 | -436 | -371 | -471 | -436 |
 | › Programme 232 - VPCA | 0 | 0 | 0 | 0 | 0 |
 | › Programme 216 - CPPI | -65 | -35 | -35 | -82 | -82 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 ### 1.3.3.2 La masse salariale et la gestion des crédits de titre 2
 
@@ -519,10 +509,8 @@ Par ailleurs, le programme 216 – Conduite et pilotage des politiques de l’in
 
 ### 1.3.4 Les dépenses de fonctionnement
 
-##### Tableau n° 5 : Dépenses de fonctionnement de la mission par programme 2019 – 2020
-
 <!-- tableau id=p033-t608 pages=33 -->
-Tableau n° 5 : Dépenses de fonctionnement de la mission par programme 2019 – 2020
+- **Titre** : Tableau n° 5 : Dépenses de fonctionnement de la mission par programme 2019 – 2020
 
 | En M€ | LFI 2019 | Exéc. 2019 | LFI 2020 | Exéc. 2020 |
 | --- | --- | --- | --- | --- |
@@ -530,9 +518,9 @@ Tableau n° 5 : Dépenses de fonctionnement de la mission par programme 2019 –
 | P354 | 481,16 | 516,63 | 483,04 | 507,62 |
 | P232 | 107,5 | 100 | 132,8 | 130,95 |
 | Mission AGTE | 888,06 | 962,63 | 1 072,88 | 1 201,69 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
@@ -550,10 +538,8 @@ Au 30 juin 2020, le ministère affiche 51,5 M€ d’économies budgétaires. Le
 <!-- p. 35 -->
 <!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 35 -->
 
-##### Tableau n° 6 : Économies budgétaires liées à la mise en œuvre du SAILMI au 30 juin 2020
-
 <!-- tableau id=p035-t200 pages=35 -->
-Tableau n° 6 : Économies budgétaires liées à la mise en œuvre du SAILMI au 30 juin 2020
+- **Titre** : Tableau n° 6 : Économies budgétaires liées à la mise en œuvre du SAILMI au 30 juin 2020
 
 |  | Fournitures et Automobile Immobilier Te l’c inh fn oo rl mog ai te ios nde gp ér ne és rta alt e io s n es t Sécurité TOTAL intellectuelles |
 | --- | --- |
@@ -568,9 +554,9 @@ Tableau n° 6 : Économies budgétaires liées à la mise en œuvre du SAILMI au
 | › 354 – administrat ion territoriale de l’État | 0,0 0,0 0,1 0,3 0,5 |
 | ›› 751 – structures et disposit ifs de sécurité rout ière | 0,0 7,0 7,0 |
 | TOTAL | 3,1 2,0 18,7 23,0 4,8 51,5 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 Au-delà des économies liées à la démarche d’optimisation des achats, d’autres marges de manœuvre sont recherchées par les responsables de programme à l’image de la dématérialisation de la propagande électorale au sein du programme 232 – VPCA.
 
@@ -593,18 +579,16 @@ d’atteindre efficacement un public plus large par des moyens modernes, notamme
 
 ### 1.3.5 Les dépenses d’investissement
 
-##### Tableau n° 7 : Dépenses d’investissement de la mission 2018 – 2019
-
 <!-- tableau id=p036-t309 pages=36 -->
-Tableau n° 7 : Dépenses d’investissement de la mission 2018 – 2019
+- **Titre** : Tableau n° 7 : Dépenses d’investissement de la mission 2018 – 2019
 
 | En M€ | LFI 2019 | Exéc. 2019 | LFI 2020 | Exéc. 2020 |
 | --- | --- | --- | --- | --- |
 | AE | 134,66 | 76,95 | 170,39 | 103,17 |
 | CP | 149,79 | 80,75 | 189,92 | 109,59 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 L'écart entre LFI 2019 et LFI 2020 est principalement dû aux changements de périmètre déjà évoqués qui ont eu des conséquences en investissement par la fusion des programmes 307 - ATE et 333 - MMAD mais également par la création de la DNUM et le rattachement de projets informatiques au programme 216 - CPPI. Ces rattachements ont d’ailleurs des conséquences sur les restes à payer qui sont abordés au 1.4.2.
 
@@ -617,19 +601,17 @@ Une attention particulière doit être attachée à l’exécution des crédits 
 
 ### 1.3.6 Les dépenses d’intervention
 
-##### Tableau n° 8 : Dépenses d’intervention de la mission 2019 – 2020
-
 <!-- tableau id=p037-t216 pages=37 -->
-Tableau n° 8 : Dépenses d’intervention de la mission 2019 – 2020
+- **Titre** : Tableau n° 8 : Dépenses d’intervention de la mission 2019 – 2020
 
 | En M€ | LFI 2019 | Exéc. 2019 | LFI 2020 | Exéc. 2020 |
 | --- | --- | --- | --- | --- |
 | Dépenses de guichet | 79,0 | 76,3 | 81,7 | 78,4 |
 | Dépenses discrétionnaires | 70,2 | 59,7 | 69,1 | 65,1 |
 | Total des dépenses d'intervention | 149 | 136 | 151 | 144 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 Les dépenses d’intervention relèvent des programmes 232 –Vie politique, culturelle et associative pour les dépenses de guichet et du programme 216 –Conduite et pilotage des politiques de l’intérieur pour les dépenses discrétionnaires. Les dépenses du programme 232 - VPCA concernent le remboursement des candidats aux élections et remplissant les conditions fixées par la loi. Les dépenses du programme 216 - CPPI sont relatives au fonds interministériel de prévention de la délinquance (FIPD). L’écart entre le tableau n° 8 et le graphique n° 5 est le produit de la redevance d’acheminement perçue à l’occasion de la délivrance des certificats d’immatriculation et qui transite par le programme 354 - Administration territoriale de l’État avant d’être reversé à l’ANTS via une attribution de produits. Cette ressource n’est pas libre d’emploi pour le programme 354 – ATE et est reversée intégralement à l’ANTS. Ce versement étant assimilé à celui d’une subvention, il est imputé en dépenses de titre 6 (intervention) sur le programme 354 - Administration territoriale de l’État.
 
@@ -962,17 +944,15 @@ Cependant, les sommes perçues au titre de la redevance destinée à couvrir en 
 <!-- p. 59 -->
 <!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 59 -->
 
-##### Tableau n° 9 : Évolution des dépenses de l’ANTS (2016 – 2020)
-
 <!-- tableau id=p059-t187 pages=59 -->
-Tableau n° 9 : Évolution des dépenses de l’ANTS (2016 – 2020)
+- **Titre** : Tableau n° 9 : Évolution des dépenses de l’ANTS (2016 – 2020)
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- |
 | Dépenses | 219,7 | 236,2 | 238,3 | 246,63 | 266,5 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 Le budget initial, en hausse par rapport aux années précédentes, a fait l’objet d’un budget rectificatif. Comme chaque année, les flux, nombreux entre le budget de l’État et le budget de l’ANTS, sont reportés en annexe.
 
@@ -984,17 +964,15 @@ L’année 2020 est ainsi la traduction en année pleine de la transformation de
 
 Le tableau ci-dessous retrace l’évolution des emplois entre 2019 et 2020 :
 
-##### Tableau n° 10 : Évolution des emplois de l’ANTS 2019 à 2020
-
 <!-- tableau id=p059-t589 pages=59 -->
-Tableau n° 10 :  Évolution des emplois de l’ANTS 2019 à 2020
+- **Titre** : Tableau n° 10 :  Évolution des emplois de l’ANTS 2019 à 2020
 
 | 2019 › Cat A en ETPT | 2019 › Cat B en ETPT | 2019 › Cat C en ETPT | 2020 › Cat A en ETPT | 2020 › Cat B en ETPT | 2020 › Cat C en ETPT |
 | --- | --- | --- | --- | --- | --- |
 | 41,86 | 42,93 | 52,06 | 45,85 | 44,15 | 44 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
@@ -1039,10 +1017,8 @@ L’objectif « Optimiser les conditions de délivrance de titres fiables et l�
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
 
-##### Tableau n° 11 : Résultats 2020 des indicateurs PAP/RAP du programme 354 - ATE
-
 <!-- tableau id=p062-t193 pages=62 -->
-Tableau n° 11 : Résultats 2020 des indicateurs PAP/RAP du programme 354 - ATE
+- **Titre** : Tableau n° 11 : Résultats 2020 des indicateurs PAP/RAP du programme 354 - ATE
 
 | Indicateur PAP 2020 |  |  | Cible |  | Résultats |  | Résultats |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1058,9 +1034,9 @@ Tableau n° 11 : Résultats 2020 des indicateurs PAP/RAP du programme 354 - ATE
 | › | Taux de contrôle des actes budgétaires des collectivités locales et établissements publics | 62% |  | 59% |  | 56.6% |  |
 | Taux d’actes transmis via le système d’information @ctes |  |  | 62% |  | 66% |  | 68,7% |
 | › | Taux de préfectures certifiées ou labellisées sur le nouveau référentiel | 20% |  | 11% |  | 22% |  |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur /* résultats sur les trois premiers trimestres.
+- **Source** : ministère de l’intérieur /* résultats sur les trois premiers trimestres.
+<!-- /tableau -->
 
 Pour les titres d’identité, en dépit d’un début d’année rendu difficile par une nouvelle augmentation de la demande, et ce pour la troisième année consécutive, les prévisions actualisées 2020 ont été maintenues au même niveau, soit un délai d’instruction de 9 jours pour les passeports et 10 jours pour les CNI. Les CERT CNI et passeports ont pu retrouver des délais conformes à la cible et les améliorer grâce à leur mobilisation pendant le premier confinement, conjuguée au quasi- tarissement du flux d’entrée du fait de l’interruption du recueil des demandes en mairie.
 
@@ -1071,19 +1047,17 @@ Pour les titres d’identité, en dépit d’un début d’année rendu difficil
 
 Certains indicateurs non présentés dans la maquette des PAP et RAP sont également intéressants pour apprécier la performance d’ensemble des services, notamment s’agissant de la délivrance des titres.
 
-##### Tableau n° 12 : Résultats 2020 des indicateurs de délivrance de titres absents des PAP/RAP
-
 <!-- tableau id=p063-t281 pages=63 -->
-Tableau n° 12 : Résultats 2020 des indicateurs de délivrance de titres absents des PAP/RAP
+- **Titre** : Tableau n° 12 : Résultats 2020 des indicateurs de délivrance de titres absents des PAP/RAP
 
 | Indicateur | Cible | Résultat 2019 | Résultat 2020 |
 | --- | --- | --- | --- |
 | Délai d’instruction en CERT des certificats d’immatriculation (en jours)30 | 17 | 19 | 23 |
 | Délai moyen de délivrance des premières demandes d’admission au séjour (en jours) | 90 | 97,6 | 14.5 |
 | Délai moyen des demandes de renouvellements de titres de séjour (en jours) | 30 | 57,8 | 63.4 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 Avec la mise en œuvre du plan préfectures nouvelle génération, les demandes relatives aux certificats d’immatriculation sont transmises par télé-procédures (TP) ou réalisées directement par des professionnels dans le système d’immatriculation des véhicules (SIV) représentent 92 % des opérations et ne passent donc pas en CERT. Au final, 8 % seulement des opérations, représentant les cas les plus sensibles ou complexes, sont instruites par télé-procédures en CERT.
 
@@ -1122,10 +1096,8 @@ S’agissant de l’indicateur spécifique au programme et relatif à l’activi
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
 
-##### Tableau n° 13 : Résultats de certains indicateurs PAP du programme 216 - CPPI
-
 <!-- tableau id=p066-t193 pages=66 -->
-Tableau n° 13 : Résultats de certains indicateurs PAP du programme 216 - CPPI
+- **Titre** : Tableau n° 13 : Résultats de certains indicateurs PAP du programme 216 - CPPI
 
 | Indicateurs |  |  | Résultat › 2018 |  | Résultat › 2019 |  | Cible › 2020 |  | Cible actualisée |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1138,9 +1110,9 @@ Tableau n° 13 : Résultats de certains indicateurs PAP du programme 216 - CPPI
 | Taux de couverture des besoins de formation à la prise de poste |  |  | 85,5 |  | 86,7 |  | 90 |  | 82 |
 |  | Nombre d’heures d’indisponibilité des applications informatiques | 26h51 |  | 10h15 |  | 35h |  | 35h |  |
 | Gains relatifs aux actions achat |  |  | 75 |  | 66 |  |  |  |  |
-<!-- /tableau -->
 
-Source : PAP et RAP 2018
+- **Source** : PAP et RAP 2018
+<!-- /tableau -->
 
 Les prévisions pour 2020 et 2021 sont en baisse par rapport à 2019 s’agissant du coût moyen de la protection auto-assurancielle qui apparaît maîtrisé grâce à une stabilisation globale de la dépense. Afin de poursuivre cet effort de maîtrise, la DLPAJ pilote la création d’un service à compétence nationale dédié au traitement des dossiers d’accidents de la circulation qui a été mis en place à compter du 1er septembre 2020 et qui devra permettre une gestion uniformisée et optimisée de ces dossiers.
 
@@ -1189,10 +1161,8 @@ https://www.ccomptes.fr/fr/publications/la-regulation-des-jeux-dargent-et-de-has
 <!-- p. 69 -->
 <!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 69 -->
 
-#### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
-
 <!-- tableau id=p069-t212 pages=69 -->
-Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
+- **Titre** : Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
 
 | N° 2019 | Recommandation formulée au sein de la note d’exécution budgétaire 2019 | Réponse de l’administration | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- |
@@ -1258,10 +1228,8 @@ Annexe n° 3 :  Transferts prévus en LFI 2020 concernant le programme 216 – C
 <!-- p. 71 -->
 <!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ÉTAT 71 -->
 
-#### Annexe n° 4 : Évolution des flux croisés entre l’ANTS et la mission AGTE (2019 – 2020)
-
 <!-- tableau id=p071-t209 pages=71 -->
-Annexe n° 4 : Évolution des flux croisés entre l’ANTS et la mission AGTE (2019 – 2020)
+- **Titre** : Annexe n° 4 : Évolution des flux croisés entre l’ANTS et la mission AGTE (2019 – 2020)
 
 | Montants versés par le programme 307 – AT à l’ANTS | Montants versés par le programme 307 – AT à l’ANTS | Montants versés par le programme 307 – AT à l’ANTS |
 | --- | --- | --- |
@@ -1276,17 +1244,15 @@ Annexe n° 4 : Évolution des flux croisés entre l’ANTS et la mission AGTE (2
 | › 2019 | Remboursement des dépenses liées à l’exploitation et l’hébergement de l’application SIV | 3,89 M€ (AE/CP) |
 | ›› 2020 | Remboursement des dépenses liées à l’exploitation et l’hébergement de l’application SIV | 4,24 M€ (AE/CP) |
 | ›› 2020 | Remboursement des dépenses liées à l’exploitation et l’hébergement de l’application Alicem | 0,157 M€ (AE/CP) |
-<!-- /tableau -->
 
-Source : Ministère de l’intérieur
+- **Source** : Ministère de l’intérieur
+<!-- /tableau -->
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
 
-#### Annexe n° 5 : Évolution des plafonds et produits des taxes affectées à l’ANTS
-
 <!-- tableau id=p072-t189 pages=72 -->
-Annexe n° 5 :  Évolution des plafonds et produits des taxes affectées à l’ANTS
+- **Titre** : Annexe n° 5 :  Évolution des plafonds et produits des taxes affectées à l’ANTS
 
 | en M€ | 2015 › Produit | 2015 › Plafond | 2016 › Produit | 2016 › Plafond | 2017 › Produit | 2017 › Plafond | 2018 › Produit | 2018 › Plafond | 2019 › Produit | 2019 › Plafond | 2020 | 2020 › Plafond |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -297,10 +297,8 @@ Source : Cour des comptes
 
 Les crédits consommés de la mission s’élèvent à 625,89 M€ en AE et 702,65 M€ en CP, soit un niveau inférieur de 6 % aux crédits ouverts en LFI. Le niveau d’exécution des programmes 112 et 147 se situe, en AE comme en CP, en deçà des crédits budgétés en LFI – celui du programme 162 est légèrement supérieur.
 
-###### Tableau n° 1 : crédits initiaux, mouvements de crédits et crédits consommés
-
 <!-- tableau id=p013-t393 pages=13 -->
-Tableau n° 1 : crédits initiaux, mouvements de crédits et crédits consommés
+- **Titre** : Tableau n° 1 : crédits initiaux, mouvements de crédits et crédits consommés
 
 | en M€ | P112 › AE | P112 › CP | P147 › AE | P147 › CP | P162 › AE | P162 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -315,9 +313,9 @@ Tableau n° 1 : crédits initiaux, mouvements de crédits et crédits consommés
 | Fonds de concours | 1,10 | 1,10 | 0,00 | 0,00 | 25,00 | 17,57 | 26,10 | 18,67 |
 | Crédits disponibles | 206,87 | 253,17 | 411,19 | 412,61 | 55,40 | 65,46 | 673,47 | 731,23 |
 | Crédits consommés | 197,92 | 249,44 | 409,02 | 409,34 | 45,96 | 43,87 | 652,89 | 702,65 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus, CGET et ministère de l’intérieur. Les AE restituées par Chorus pour les programmes 112 et 162 ont été majorées des retraits d’AE non recyclées, et les AE et CP du programme 162 ont également été majorés d’un rétablissement de crédit, d’après données transmises par les responsables de programme.
+- **Source** : Cour des comptes d’après Chorus, CGET et ministère de l’intérieur. Les AE restituées par Chorus pour les programmes 112 et 162 ont été majorées des retraits d’AE non recyclées, et les AE et CP du programme 162 ont également été majorés d’un rétablissement de crédit, d’après données transmises par les responsables de programme.
+<!-- /tableau -->
 
 L’écart entre les crédits ouverts en LFI et les crédits effectivement disponibles s’explique principalement : d’une part, par des reports importants sur les programmes 112 et 162 et des ouvertures de fonds de concours sur le programme 162 (représentant au total environ 7 % des crédits ouverts en AE/CP sur le programme 112 et la totalité des crédits ouverts sur le programme 162), et, d’autre part, par des annulations représentant environ 7 % des AE/CP ouvertes sur l’ensemble de la mission et un transfert sortant issu du programme 147, portant sur des dépenses de titre 2.
 
@@ -326,10 +324,8 @@ L’écart entre les crédits ouverts en LFI et les crédits effectivement dispo
 
 Les crédits consommés de la mission sont en diminution de 7 % en AE et 6 % en CP par rapport à 2014 – soit la poursuite de la baisse observée entre 2013 et 2014. Cette diminution est toutefois inférieure à celle des crédits ouverts en LFI (- 15 % en AE et - 8 % en CP), ceci s’expliquant par une baisse moins marquée des crédits disponibles, qui ont été consommés, à l’échelle de la mission, à hauteur d’environ 96 %.
 
-###### Tableau n° 2 : évolution des crédits ouverts, disponibles et consommés
-
 <!-- tableau id=p014-t359 pages=14 -->
-Tableau n° 2 : évolution des crédits ouverts, disponibles et consommés
+- **Titre** : Tableau n° 2 : évolution des crédits ouverts, disponibles et consommés
 
 |  |  |  | AE | AE › 2013 | AE › 2014 | AE › 2015 | CP | CP › 2013 | CP › 2014 | CP › 2015 | 2014-2015 | Évolution › 2014-2015 › AE | Évolution › 2014-2015 › CP | 2013-2015 | Évolution › 2013-2015 › AE | Évolution › 2013-2015 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -345,9 +341,9 @@ Tableau n° 2 : évolution des crédits ouverts, disponibles et consommés
 | ››› Mission | Crédits ouverts |  | 807 812 694 830 726 673 |  |  |  | 825 815 746 838 784 731 |  |  |  | -14,6% -8,5% -7,3% -6,7% |  |  | -14,0% -9,5% -18,9% -12,8% |  |  |
 | › | Crédits disponibles |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | ›› |  | Crédits consommés |  | 812 | 705 | 653 |  | 773 | 745 | 703 |  | -7,4% | -5,7% |  | -19,6% | -9,1% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après RAP et Chorus retraité des retraits d’AE non recyclées et du rétablissement de crédit.
+- **Source** : Cour des comptes d’après RAP et Chorus retraité des retraits d’AE non recyclées et du rétablissement de crédit.
+<!-- /tableau -->
 
 Ces crédits budgétaires sont complétés de dépenses fiscales d’un montant supérieur aux CP ouverts et consommés (822 M€ prévus pour 2015), dont le coût évolue peu.
 
@@ -411,19 +407,17 @@ La réserve de précaution initiale, de 17,50 M€ AE et 21,62 M€ CP, conforme
 
 Les annulations par décrets d’avance, décret d’annulation et loi de finances rectificative (LFR) ont toutefois excédé le montant de cette réserve : les crédits annulés se sont élevés à 28,04 M€ en AE et 33,78 M€ en CP, soit plus de 11 % des crédits ouverts en LFI.
 
-###### Tableau n° 3 : crédits annulés par décret d’annulation, décrets d’avance et LFR
-
 <!-- tableau id=p018-t527 pages=18 -->
-Tableau n° 3 : crédits annulés par décret d’annulation, décrets d’avance et LFR
+- **Titre** : Tableau n° 3 : crédits annulés par décret d’annulation, décrets d’avance et LFR
 
 |  | Prog. 112 › AE | Prog. 112 › CP | Prog. 162 › AE | Prog. 162 › CP |
 | --- | --- | --- | --- | --- |
 | Crédits (en M€) | 24,63 | 30,09 | 3,41 | 3,69 |
 | en % des crédits ouverts LFI | 11,5% | 11,4% | 11,5% | 11,1% |
 | en % de la réserve de précaution initiale | 163% | 159% | 144% | 139% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Réalisées dès le premier semestre (annulations par décret d’avance d’avril et décret d’annulation de juin), ces annulations ont porté, pour le programme 112, sur des dispositifs dont l’exécution était inférieure aux prévisions (CPER et PAT notamment) et sur des crédits de titre 2, et, sur le programme 162, ont été répartis au prorata du poids de chaque action. Dans les deux cas, elles n’ont pas posé de difficulté significative dans l’exécution (même si elles ont pu conduire à des réallocations au sein du programme 112), traduisant autant des constats de sous-exécution que des mesures de restriction budgétaire.
 
@@ -445,10 +439,8 @@ Les reports sur le programme 112 avaient pour objet de financer, en AE, le dispo
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
 
-###### Tableau n° 4 : évolution des reports des programmes 112 et 162
-
 <!-- tableau id=p020-t194 pages=20 -->
-Tableau n° 4 : évolution des reports des programmes 112 et 162
+- **Titre** : Tableau n° 4 : évolution des reports des programmes 112 et 162
 
 | en M€ | AE | 2013 sur 2014 | 2013 sur 2014 › CP | AE | 2014 sur 2015 › AE | 2014 sur 2015 › CP | AE | Reports en 2015 en % crédits ouverts en LFI | Reports en 2015 en % crédits ouverts en LFI › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -456,9 +448,9 @@ Tableau n° 4 : évolution des reports des programmes 112 et 162
 | Programme 162 |  | 5,92 | 38,91 |  | 1,98 | 16,24 |  |  |  |
 |  |  |  |  |  |  |  |  | 6,7% | 49,1% |
 | dont fonds de concours |  | 0,12 | 33,14 |  | 1,62 | 9,07 |  |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après arrêtés de report et ministère de l’intérieur2
+- **Source** : Cour des comptes d’après arrêtés de report et ministère de l’intérieur2
+<!-- /tableau -->
 
 Les reports du programme 162 concernent quasi exclusivement l’action PEI Corse. Quoique d’un niveau toujours élevé, les crédits de fonds de concours reportés en CP sont en diminution, en raison de l’absence de rattachement en 2014 qui a permis de réduire le « stock ».
 
@@ -490,19 +482,17 @@ Par ailleurs, les programmes 112 et 162 demeurent marqués par des erreurs d’i
 
 Les dépenses de la mission demeurent en 2015 principalement des dépenses d’intervention (titre 6)4.
 
-###### Tableau n° 5 : décomposition de la dépense par titre en 2015 (CP)
-
 <!-- tableau id=p022-t263 pages=22 -->
-Tableau n° 5 : décomposition de la dépense par titre en 2015 (CP)
+- **Titre** : Tableau n° 5 : décomposition de la dépense par titre en 2015 (CP)
 
 | en M€ | Programme 112 | Programme 112 | Programme 162 | Programme 162 | Programme 147 | Programme 147 | Mission | Mission |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Titre 2 | 20,76 | 8% | 0,00 | - | 1,50 | 0% | 22,25 | 3% |
 | Titre 3 | 20,39 | 8% | 2,18 | 5% | 28,73 | 7% | 51,30 | 7% |
 | Titre 6 | 208,08 | 83% | 37,83 | 94% | 379,11 | 93% | 625,02 | 89% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus. Hors dépenses de titre 5.
+- **Source** : Cour des comptes d’après Chorus. Hors dépenses de titre 5.
+<!-- /tableau -->
 
 #### 2.1 La masse salariale et la gestion des emplois : une sous-exécution en 2015
 
@@ -510,10 +500,8 @@ Seuls les programmes 112 et 147 comportent des emplois et des dépenses de titre
 
 ###### 2.1.1 Une sous-exécution du plafond d’emploi et des dépenses de titre 2 du CGET
 
-###### Tableau n° 6 : évolution et exécution du plafond d’emploi – programme 112
-
 <!-- tableau id=p022-t523 pages=22 -->
-Tableau n° 6 : évolution et exécution du plafond d’emploi – programme 112
+- **Titre** : Tableau n° 6 : évolution et exécution du plafond d’emploi – programme 112
 
 | en ETPT | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- |
@@ -521,9 +509,9 @@ Tableau n° 6 : évolution et exécution du plafond d’emploi – programme 112
 | Transferts prévus en gestion | 0 | -24 | 0 |
 | Exécution | 132 | 205 | 289 |
 | Écart entre plafond et exécution | -2 | -13 | -5 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après RAP et CGET
+- **Source** : Cour des comptes d’après RAP et CGET
+<!-- /tableau -->
 
 Le plafond d’emploi du programme 112 demandé en PLF 2015 avait été construit en ajoutant au plafond d’emploi 2014 (242 ETPT) les emplois restant à transférer de l’ACSé (69 ETPT), ainsi qu’en retranchant
 
@@ -536,10 +524,8 @@ Le plafond d’emploi du programme 112 demandé en PLF 2015 avait été construi
 
 Ce plafond n’a pas été atteint (comme en 2012, 2013 et 2014), alors même que la programmation initiale prévoyait sa quasi-saturation (à 293,02 ETPT). Par ailleurs, la réalisation du schéma d’emploi en ETP a été obtenue avec des flux beaucoup plus importants que prévus (y compris sur les sorties pour retraites). Ces flux concernent notamment le recrutement et la fin de contrats de CDD occasionnels.
 
-###### Tableau n° 7 : exécution du schéma d’emploi (programme 112)
-
 <!-- tableau id=p023-t349 pages=23 -->
-Tableau n° 7 : exécution du schéma d’emploi (programme 112)
+- **Titre** : Tableau n° 7 : exécution du schéma d’emploi (programme 112)
 
 | en ETP | 2013 | 2014 | LFI 2015 | 2015 |
 | --- | --- | --- | --- | --- |
@@ -547,23 +533,21 @@ Tableau n° 7 : exécution du schéma d’emploi (programme 112)
 | Dont sorties pour retraite | 4 | 1 | 3 | 10 |
 | Entrées | 25 | 47 | 9 | 56 |
 | Variation des ETP (entrées moins sorties totales) | 0 | -4 | -4 | -4 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après RAP et CGET
+- **Source** : Cour des comptes d’après RAP et CGET
+<!-- /tableau -->
 
 En ce qui concerne la masse salariale, les crédits demandés en PLF correspondaient aux crédits ouverts en LFI 2014 majorés de la masse salariale des agents de l’ACSé intégrés en 2015 – ce montant a été réduit de la masse salariale restituée au programme 147 par amendement.
 
-###### Tableau n° 8 : dépense de titre 2 (programme 112)
-
 <!-- tableau id=p023-t532 pages=23 -->
-Tableau n° 8 : dépense de titre 2 (programme 112)
+- **Titre** : Tableau n° 8 : dépense de titre 2 (programme 112)
 
 | Exécution 2013 | Exécution 2014 | LFI 2015 | Crédits disponibles | Exécution 2015 |
 | --- | --- | --- | --- | --- |
 | 9,44 | 14,74 | 23,33 | 22,62 | 20,76 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après RAP et Chorus.
+- **Source** : Cour des comptes d’après RAP et Chorus.
+<!-- /tableau -->
 
 La consommation est inférieure aux crédits disponibles, qui ont été annulés, par décret d’annulation de juin, de 0,75 M€ puis, par décret d’avance de novembre, de 0,11 M€ (soit la quasi-totalité de la réserve), ainsi qu’à la programmation de début d’année (qui s’élevait à 22,80 M€). Les incohérences des documents prévisionnels compliquent l’analyse de cette sous-exécution. Le CGET continue à bénéficier de nombreuses mises à disposition gratuites, comme relevé auparavant par la Cour : elles s’élevaient, fin 2015, à 27 ETP, représentant 10 % de l’effectif rémunéré.
 
@@ -591,19 +575,17 @@ Le plafond d’emploi ouvert en LFI sur le programme 147 était de 325 ETPT. L�
 
 Les dépenses de fonctionnement de la mission se sont élevées, 2015, à 51,30 M€. Les dépenses de fonctionnement « courant » (catégorie 31), sont concentrées sur le programme 112 qui porte le fonctionnement du CGET : leur forte augmentation traduit ainsi l’évolution du périmètre du programme. La diminution des subventions pour charges de service public (catégorie 32), portées notamment par le programme 147, traduit à l’inverse, l’intégration de l’Acsé dans le champ du CGET.
 
-###### Tableau n° 9 : dépenses de fonctionnement (mission périmètre 2015)
-
 <!-- tableau id=p025-t332 pages=25 -->
-Tableau n° 9 : dépenses de fonctionnement (mission périmètre 2015)
+- **Titre** : Tableau n° 9 : dépenses de fonctionnement (mission périmètre 2015)
 
 |  | 2013 | 2014 | LFI 2015 | 2015 |
 | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement autres que celles de personnel (catégorie 31) | 14,03 | 14,90 | 19,47 | 17,36 |
 | Subventions pour charges de service public (catégorie 32) | 42,39 | 37,12 | 29,40 | 33,94 |
 | Total | 56,42 | 52,03 | 48,87 | 51,30 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus
+- **Source** : Cour des comptes d’après Chorus
+<!-- /tableau -->
 
 Les dépenses de fonctionnement courant (catégorie 31) du programme 112 sont en hausse de 36,3 % entre 2014 et 2015. Cette augmentation résulte de l’intégration en année pleine des dépenses de fonctionnement du SGCIV et de celles de l’ACSé (financées auparavant par le programme 124 et par le programme 147). À périmètre constant, les dépenses sont en revanche en baisse de 7,4 %.
 
@@ -618,10 +600,8 @@ Il s’agit d’une part des dépenses de fonctionnement du CGET et, à titre pl
 
 Les autres dépenses de fonctionnement sont les dépenses d’expertise, études et assistance technique, qui sont en augmentation par rapport à 2014 (ce qui s’expliquerait en partie par la forte baisse des études en 2014, dans le contexte de la fusion).
 
-###### Tableau n° 10 : dépenses de fonctionnement du programme 112 – détail et périmètre courant/constant
-
 <!-- tableau id=p026-t296 pages=26 -->
-Tableau n° 10 : dépenses de fonctionnement du programme 112 – détail et périmètre courant/constant
+- **Titre** : Tableau n° 10 : dépenses de fonctionnement du programme 112 – détail et périmètre courant/constant
 
 | en M€ | 2013 | 2014 | LFI 2015 | 2015 | 2015/2014 |
 | --- | --- | --- | --- | --- | --- |
@@ -631,9 +611,9 @@ Tableau n° 10 : dépenses de fonctionnement du programme 112 – détail et pé
 | Autres dépenses | 3,39 | 3,17 | 5,20 | 4,76 | 50% |
 | Dont expertises, études, assistance technique | 3,00 | 3,13 | 3,44 | 4,04 | 29% |
 | Périmètre constant (2015) | 13,39 | 13,67 | 13,73 | 12,65 | -7% |
-<!-- /tableau -->
 
-Source : RAP 2013 et 2014, Chorus. Périmètre constant : pour 2014 = dépenses catégorie 31 du P112 + « dépenses rétrotransférées » au P124 (fonctionnement SGCIV) + dépenses transférées en LFI 2015 s’agissant de l’ACSé ; pour 2013 = dépenses catégorie 31 du P112 + coût dépenses de fonctionnement du SGCIV estimé pour 2013 + dépenses transférées en LFI 2015 s’agissant de l’ACSé.
+- **Source** : RAP 2013 et 2014, Chorus. Périmètre constant : pour 2014 = dépenses catégorie 31 du P112 + « dépenses rétrotransférées » au P124 (fonctionnement SGCIV) + dépenses transférées en LFI 2015 s’agissant de l’ACSé ; pour 2013 = dépenses catégorie 31 du P112 + coût dépenses de fonctionnement du SGCIV estimé pour 2013 + dépenses transférées en LFI 2015 s’agissant de l’ACSé.
+<!-- /tableau -->
 
 L’essentiel des dépenses de titre 3 du programme 147 est composé de la subvention pour charges de service public versée à l’EPIDe, opérateur rattaché à titre principal au programme 102 – Accès et retour à l’emploi de la mission Travail et emploi : en 2015, son exécution (23,69 M€) a dépassé la dotation prévue en LFI (22,15) en raison du financement de nouvelles places d’accueil validé par le CIEC du mois de mars 2015.
 
@@ -646,10 +626,8 @@ Les crédits de titre 6 représentent la part prépondérante des crédits de la
 <!-- p. 27 -->
 <!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 27 -->
 
-###### Tableau n° 11 : répartition des dépenses par catégorie
-
 <!-- tableau id=p027-t233 pages=27 -->
-Tableau n° 11 : répartition des dépenses par catégorie
+- **Titre** : Tableau n° 11 : répartition des dépenses par catégorie
 
 | en M€ | CP 2015 |
 | --- | --- |
@@ -663,9 +641,9 @@ Tableau n° 11 : répartition des dépenses par catégorie
 | Dotations réglementées | 59,2 |
 | › Adultes relais - P147 | 59,2 |
 | Total des dépenses d'intervention | 631,55 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les dépenses d’intervention portées par les programmes 112 et 162 sont exclusivement des dépenses discrétionnaires, même si certaines d’entre elles s’inscrivent dans un engagement contractuel : c’est notamment le cas des dépenses prévues dans le cadre des CPER et de celles du PEI Corse. Il s’agit en majorité d’engagements pluriannuels, caractérisés par une faible couverture des AE de l’année n par des paiements la même année et des restes à payer structurellement importants.
 
@@ -680,10 +658,8 @@ Les dépenses d’intervention de la mission sont en baisse en 2015, de manière
 
 ###### Tableau n° 12 : évolution des dépenses d’intervention (CP, titre 6)
 
-###### (mission périmètre 2015)
-
 <!-- tableau id=p028-t206 pages=28 -->
-(mission périmètre 2015)
+- **Titre** : (mission périmètre 2015)
 
 | en M€ | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- |
@@ -691,9 +667,9 @@ Les dépenses d’intervention de la mission sont en baisse en 2015, de manière
 | Dépenses discrétionnaires | 526,4 | 514,6 | 503,3 |
 | Dotations réglementées | 72,2 | 70,6 | 59,2 |
 | Total | 707,86 | 677,61 | 631,55 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les dépenses d’intervention du programme 147 représentent 379,1 M€ en 2015, soit une baisse de 6 % par rapport à 2014 et de 12 % par rapport à 2013.
 
@@ -729,7 +705,7 @@ Contrairement à 2014, année pendant laquelle seuls les engagements avaient rec
 ###### Tableau n° 14 : évolution des dépenses d’intervention du programme
 
 <!-- tableau id=p029-t431 pages=29 -->
-112
+- **Titre** : 112
 
 | en M€ | 2013 › AE | 2013 › CP | 2014 › AE | 2014 › CP | Programmation initiale 2015 › AE | Programmation initiale 2015 › CP | Exécution 2015 › AE | Exécution 2015 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -740,9 +716,9 @@ Contrairement à 2014, année pendant laquelle seuls les engagements avaient rec
 | Autres dispositifs d'intervention | 38,6 | 56,1 | 35,4 | 53,1 | 40,8 | 45,7 | 29,5 | 46,6 |
 | Subventions réseau et partenaires CGET, évaluations, études et assistance technique | 9,1 | 9,1 | 6,8 | 6,2 | 8,2 | 8,2 | 13,0 | 12,0 |
 | Total | 261,1 | 218,8 | 195,4 | 221,4 | 167,9 | 219,8 | 157,8 | 210,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après CGET et Chorus
+- **Source** : Cour des comptes d’après CGET et Chorus
+<!-- /tableau -->
 
 La baisse des AE et CP finançant la PAT, par rapport à 2013 et 2014, et par rapport à la programmation initiale, s’explique également partiellement par une situation de transition. L’évolution des conditions d’éligibilité à la PAT à la suite d’un décret de septembre 2014 a en effet conduit à une baisse transitoire des demandes. Elle ne se traduira en revanche pas nécessairement par une baisse plus pérenne de la dépense, cette subvention étant octroyée sous enveloppe. D’autres dispositifs, en premier lieu celui des pôles d’excellence rurale, ont vocation à s’éteindre et ne génèrent plus de nouveaux engagements.
 
@@ -753,19 +729,17 @@ La baisse des AE et CP finançant la PAT, par rapport à 2013 et 2014, et par ra
 
 Le programme 162 a vu la poursuite des quatre actions de 2014. Les CP sont en baisse par rapport à 2014 en CP de 20 %, et 25 % par rapport à 2013, les AE sont en revanche en hausse. Ces évolutions s’expliquent avant tout par celles du PEI Corse, qui représente environ les trois quarts des crédits. L’année 2014 s’était caractérisée par l’absence de rattachement de fonds de concours, qui avait limité les engagements, dont la consommation a repris mais à un niveau inférieur à celui de 2013 (même en tenant compte du recyclage d’AE qui les majore de 11,45 M€). S’agissant des autres actions, l’augmentation des AE / CP de l’action plan chlordécone, en raison de la montée en puissance du troisième plan qui a été acté en juillet 2014 (en partie financée par transfert), est compensée par une diminution de la consommation sur les deux autres actions, entravée par des difficultés de conventionnement avec l’ASP.
 
-###### Tableau n° 15 : évolution des dépenses d’intervention du PITE
-
 <!-- tableau id=p030-t542 pages=30 -->
-Tableau n° 15 :  évolution des dépenses d’intervention du PITE
+- **Titre** : Tableau n° 15 :  évolution des dépenses d’intervention du PITE
 
 | en M€ | 2013 › AE | 2013 › CP | 2014 › AE | 2014 › CP | 2015 › AE | 2015 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | PEI Corse | 50,7 | 45,2 | 20,7 | 39,0 | 35,4 | 33,3 |
 | Autres actions | 10,7 | 11,7 | 12,2 | 13,6 | 7,8 | 8,4 |
 | Total | 61,4 | 57,0 | 32,9 | 52,6 | 43,2 | 41,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus et ministère de l’intérieur. L’action PEI Corse a bénéficié de recyclages d’AE issues de fonds de concours à hauteur de 11,45 M€, qui ont pour effet de majorer la ressource disponible et la consommation, et qui ne sont pas pris en compte dans le tableau.
+- **Source** : Cour des comptes d’après Chorus et ministère de l’intérieur. L’action PEI Corse a bénéficié de recyclages d’AE issues de fonds de concours à hauteur de 11,45 M€, qui ont pour effet de majorer la ressource disponible et la consommation, et qui ne sont pas pris en compte dans le tableau.
+<!-- /tableau -->
 
 <!-- p. 31 -->
 <!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 31 -->
@@ -823,19 +797,17 @@ Les subventions pour charges de service public versées à l’opérateur en pro
 
 -une subvention d’un montant de 1 M€ en AE et 338 000 € en CP pour la participation à la campagne de communication « Creative France » menée par Business France.
 
-###### Tableau n° 16 : subvention pour charges de service public versées à l’AFII puis à Business France à partir du programme 112
-
 <!-- tableau id=p034-t444 pages=34 -->
-Tableau n° 16 : subvention pour charges de service public versées à l’AFII puis à Business France à partir du programme 112
+- **Titre** : Tableau n° 16 : subvention pour charges de service public versées à l’AFII puis à Business France à partir du programme 112
 
 | en M€ | 2011 | 2012 | 2013 | 2014 | LFI 2015 | 2015 | LFI 2016 | 2015/ 2014 | 2015/ 2014* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AE |  |  |  |  |  | 7,27 |  |  |  |
 |  | 7,17 | 6,79 | 6,50 | 6,41 | 6,47 |  | 6,33 | 13,4% | -2,2% |
 | CP |  |  |  |  |  | 6,61 |  | 3,1% | -2,2% |
-<!-- /tableau -->
 
-Source : NEB 2014, RAP 2014 et CGET. * Hors financement de la campagne Creative France.
+- **Source** : NEB 2014, RAP 2014 et CGET. * Hors financement de la campagne Creative France.
+<!-- /tableau -->
 
 La question du maintien d’une subvention pour charges de service public en provenance du programme 112 peut être posée, son montant représentant une fraction désormais limitée des ressources de l’opérateur et n’étant pas fixé en fonction de ses besoins, mais en appliquant une diminution chaque année. L’ensemble des crédits pourraient utilement être regroupés sur le programme 134, pour une unité de programmation et de suivi.
 
@@ -846,19 +818,17 @@ La question du maintien d’une subvention pour charges de service public en pro
 
 Les dépenses fiscales de la mission sont rattachées aux programmes 112 et 147. À l’échelle de la mission, elles représentent en 2015 davantage que les crédits LFI ouverts.
 
-###### Tableau n° 17 : évolution des dépenses fiscales rattachées à la mission (périmètre 2015)
-
 <!-- tableau id=p035-t298 pages=35 -->
-Tableau n° 17 : évolution des dépenses fiscales rattachées à la mission (périmètre 2015)
+- **Titre** : Tableau n° 17 : évolution des dépenses fiscales rattachées à la mission (périmètre 2015)
 
 | en M€ | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- |
 | Programme 112 | 445 | 411 | 426 |
 | Programme 147 | 412 | 394 | 396 |
 | Total | 857 | 805 | 822 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après PAP 2015 et 2016
+- **Source** : Cour des comptes d’après PAP 2015 et 2016
+<!-- /tableau -->
 
 ###### 2.5.1 Les dépenses fiscales rattachées au programme 147
 
@@ -898,10 +868,8 @@ Les 22 dépenses fiscales du programme 112 sont constituées de mesures dérogat
 <!-- p. 37 -->
 <!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 37 -->
 
-###### Tableau n° 19 : répartition des dépenses fiscales rattachées au programme 112 par objet
-
 <!-- tableau id=p037-t206 pages=37 -->
-Tableau n° 19 :  répartition des dépenses fiscales rattachées au programme 112 par objet
+- **Titre** : Tableau n° 19 :  répartition des dépenses fiscales rattachées au programme 112 par objet
 
 |  | Coût (en M€) | En % du coût des dépenses fiscales du programme |
 | --- | --- | --- |
@@ -909,9 +877,9 @@ Tableau n° 19 :  répartition des dépenses fiscales rattachées au programme 1
 | dont taux particulier de TVA | 195 | 46% |
 | Zones de revitalisation rurale et aménagement du territoire | 154 | 36% |
 | dont exonération du bénéfice des entreprises nouvelles en ZRR et en zone d’aide à finalité régionale | 133 | 31% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après PAP 2016
+- **Source** : Cour des comptes d’après PAP 2016
+<!-- /tableau -->
 
 La diminution du coût total des dépenses fiscales rattachées au programme observée entre 2013 et 2014 (constatée dans le PAP 2016) est le résultat de la baisse du coût de l’application du taux particulier de TVA en Corse. D’après la direction de la législation fiscale, cette baisse provient pour l’essentiel d’une mesure d’assiette avec une forte diminution du chiffre d’affaires du secteur immobilier – qui n’avait pas été anticipée. Le crédit d’impôt pour investissement en Corse, d’un coût de 45 M€ par an, a lui été prorogé de 2016 à 2020 par amendement à la LFR 2014. Le CGET ne suit pas ces dispositifs.
 
@@ -934,10 +902,8 @@ Aucune irrégularité significative n’a été relevée.
 
 Les restes à payer de la mission demeurent élevés fin 2015, mais sont à nouveau en diminution (baisse de 14 % sur un an et de 26 % sur deux ans, malgré l’intégration du programme 147).
 
-###### Tableau n° 20 : évolution des restes à payer
-
 <!-- tableau id=p038-t421 pages=38 -->
-Tableau n° 20 :  évolution des restes à payer
+- **Titre** : Tableau n° 20 :  évolution des restes à payer
 
 | En M€ | 2011 | 2012 | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- | --- | --- |
@@ -945,9 +911,9 @@ Tableau n° 20 :  évolution des restes à payer
 | Programme 162 | 240,8 | 261,1 | 259 | 235,9 | 209,1 |
 | Programme 147 |  |  |  |  | 5,8 |
 | Mission | 891,5 | 850,6 | 850,6 | 785,7 | 676,4 |
-<!-- /tableau -->
 
-Source : RAP 2011-2014 et Chorus
+- **Source** : RAP 2011-2014 et Chorus
+<!-- /tableau -->
 
 Les restes à payer se concentrent sur les programmes 112 et 162 (fin 2015, ils représentaient respectivement 1,7 fois et plus de 6 fois les crédits ouverts en LFI 2015), et s’expliquent par la nature des dispositifs financés (engagements longs). Leur diminution résulte pour plus de moitié des retraits d’AE antérieures à 2015 (66 M€), et, pour près d’un tiers, des paiements sur le dispositif des PER qui ne donne pas lieu à des engagements nouveaux. S’agissant du PEI Corse, 142 M€ devraient être payés par l’AFITF (source : ministère de l’intérieur).
 
@@ -956,10 +922,8 @@ Les restes à payer sur le programme 147 représentent au 31 décembre 2015 5,81
 <!-- p. 39 -->
 <!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 39 -->
 
-###### Tableau n° 21 : évolution des restes à payer sur les principaux dispositifs concernés
-
 <!-- tableau id=p039-t206 pages=39 -->
-Tableau n° 21 : évolution des restes à payer sur les principaux dispositifs concernés
+- **Titre** : Tableau n° 21 : évolution des restes à payer sur les principaux dispositifs concernés
 
 | en M€ | au 31/12/2014 | au 31/12/2015 |
 | --- | --- | --- |
@@ -967,9 +931,9 @@ Tableau n° 21 : évolution des restes à payer sur les principaux dispositifs c
 | PEI Corse – P162 | 217 | 201 |
 | PAT – P112 | 126 | 116 |
 | PER – P112 | 84 | 50 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus
+- **Source** : Cour des comptes d’après Chorus
+<!-- /tableau -->
 
 ###### 3.2.2 L’évolution tendancielle
 

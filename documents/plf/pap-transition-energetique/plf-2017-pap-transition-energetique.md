@@ -280,10 +280,8 @@ Enfin, ils peuvent permettre des économies d’énergie, qui se traduisent par 
 
 La loi relative à la transition énergétique pour la croissance verte a introduit un nouveau cadre de soutien aux effacements de consommation. Ainsi, l’article L.271-4 du code de l’énergie, dans sa rédaction résultant de l’article 168 de la loi précitée, prévoit que « Lorsque les capacités d’effacement ne répondent pas aux objectifs de la programmation pluriannuelle de l’énergie mentionnée à l’article L. 141-1 ou lorsque leur développement est insuffisant au vu des besoins mis en évidence dans le bilan prévisionnel pluriannuel mentionné à l’article L. 141-8, l’autorité administrative peut recourir à la procédure d’appel d’offres, en distinguant, le cas échéant, les différentes catégories d’effacements, en particulier ceux ayant pour effet une économie d’énergie en application du deuxième alinéa de l’article L. 271-1. »
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p017-t454 pages=17 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -309,7 +307,7 @@ Les indicateurs du programme 764 restent inchangés mais les cibles ont été aj
 ### INDICATEUR 1.1 Part des ENR dans la production d'électricité (%)
 
 <!-- tableau id=p018-t354 pages=18 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -336,7 +334,7 @@ L’objectif défini par la loi relative à la transition énergétique pour la 
 ### INDICATEUR 2.1 Volume de bio-méthane injecté
 
 <!-- tableau id=p019-t171 pages=19 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -358,10 +356,8 @@ L’injection de biométhane est une filière récente, connaissant une forte cr
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p020-t260 pages=20 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 6 Dépenses d’intervention | FDC et ADP attendus |
 | --- | --- | --- |
@@ -371,10 +367,8 @@ L’injection de biométhane est une filière récente, connaissant une forte cr
 | Total | 5 680 200 000 |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p020-t421 pages=20 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 6 Dépenses d’intervention | FDC et ADP attendus |
 | --- | --- | --- |
@@ -389,10 +383,8 @@ L’injection de biométhane est une filière récente, connaissant une forte cr
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p021-t259 pages=21 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 6 Dépenses d’intervention | FDC et ADP prévus |
 | --- | --- | --- |
@@ -402,10 +394,8 @@ L’injection de biométhane est une filière récente, connaissant une forte cr
 | Total | 3 650 000 000 |  |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p021-t420 pages=21 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 6 Dépenses d’intervention | FDC et ADP prévus |
 | --- | --- | --- |
@@ -418,10 +408,8 @@ L’injection de biométhane est une filière récente, connaissant une forte cr
 <!-- p. 22 -->
 <!-- entete-page: 22 Soutien à la transition énergétique Programme n° 764 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p022-t237 pages=22 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Demandées pour 2017 | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Demandés pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -435,10 +423,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p023-t224 pages=23 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -453,20 +439,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2016
-
 <!-- tableau id=p024-t191 pages=24 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2016
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2016
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 (RAP 2015) | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 y.c. travaux de fin de gestion postérieurs au RAP 2015 | AE LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | CP LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | Évaluation des engagements non couverts par des paiements au 31/12/2016 |
 | --- | --- | --- | --- | --- |
 |  |  | 3 650 000 000 | 3 650 000 000 |  |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p024-t322 pages=24 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2016 | CP 2017 › CP demandés sur AE antérieures à 2017 › CP PLF / CP FDC et ADP | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2017 | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2017 | CP au-delà de 2019 › Estimation des CP au-delà de 2019 sur AE antérieures à 2017 |
 | --- | --- | --- | --- | --- |
@@ -477,10 +459,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2016
 | Totaux | 5 680 200 000 |  |  |  |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
-
 <!-- tableau id=p024-t542 pages=24 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
 
 | CP 2017 demandés sur AE nouvelles en 2017 / AE 2017 | CP 2018 sur AE nouvelles en 2017 / AE 2017 | CP 2019 sur AE nouvelles en 2017 / AE 2017 | CP au-delà de 2019 sur AE nouvelles en 2017 / AE 2017 |
 | --- | --- | --- | --- |
@@ -494,10 +474,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
 
 ACTION N° 01 99,1 %
 
-### Soutien aux énergies renouvelables électriques
-
 <!-- tableau id=p025-t222 pages=25 -->
-Soutien aux énergies renouvelables électriques
+- **Titre** : Soutien aux énergies renouvelables électriques
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -516,7 +494,7 @@ Les fournisseurs historiques sont tenus de conclure des contrats d’achat de l�
 Dans sa délibération du 13 juillet 2016, la Commission de régulation de l’énergie prévoit que la production d’électricité renouvelable soutenue en 2017 par les mécanismes précités s’élève à environ 48 TWh, soit environ 9 % de la production d’électricité en France, pour un surcoût de 5 629,3 M€.
 
 <!-- tableau id=p025-t548 pages=25 -->
-Cette prévision est détaillée par filière dans le tableau suivant :
+- **Titre** : Cette prévision est détaillée par filière dans le tableau suivant :
 
 | Filière | Production bénéficiant d’un dispositif de soutien (TWh) | Surcoût (M€) |
 | --- | --- | --- |
@@ -554,10 +532,8 @@ L’identification de zones propices au développement des EnR en amont d’une 
 
 - Étude des enjeux environnementaux (environ 0,3 M€)
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p026-t500 pages=26 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -575,10 +551,8 @@ Cette action correspond au financement des appels d’offres prévus par l’art
 <!-- p. 27 -->
 <!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Soutien à la transition énergétique Programme n° 764 27 -->
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p027-t156 pages=27 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -589,10 +563,8 @@ Cette action correspond au financement des appels d’offres prévus par l’art
 
 ACTION N° 03 0,9 %
 
-### Soutien à l'injection de bio-méthane
-
 <!-- tableau id=p027-t300 pages=27 -->
-Soutien à l'injection de bio-méthane
+- **Titre** : Soutien à l'injection de bio-méthane
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -606,10 +578,8 @@ Afin de favoriser l’injection de biométhane dans les réseaux de transport et
 
 Dans sa délibération du 13 juillet 2016, la Commission de régulation de l’énergie prévoit que la production de biométhane soutenue en 2017 par le mécanisme précité s’élève à 0,6 TWh, soit 0,1 % de la consommation de gaz naturel en France, pour un surcoût de 49,9 M€.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p027-t600 pages=27 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -648,7 +618,7 @@ Les charges de service public de l’électricité financées par la CSPE (contr
 Entre 2009 et 2015, les recettes de CSPE n’ont pas couvert les charges et il en résulte un déficit de compensation, supporté uniquement par EDF, les entreprises locales de distribution et Électricité de Mayotte ayant été compensées pour l’intégralité des charges qu’elles ont supportées. L’arrêté du 13 mai 2016, pris en application de l’article R 121-31 du code de l’énergie définit l’échéancier de remboursement de la dette de CSPE à EDF avec une échéance à fin 2020 (NOR :DEVR1607987A). Suite à la délibération du 13 juillet 2016 de la Commission de régulation de l’énergie, l’arrêté doit être amendé afin de prendre en compte le montant exact du déficit de compensation à fin 2015 et ainsi modifier légèrement l’annuité 2020 de remboursement du principal.
 
 <!-- tableau id=p030-t411 pages=30 -->
-Dans sa rédaction actuelle, l’échéancier de remboursement est le suivant :
+- **Titre** : Dans sa rédaction actuelle, l’échéancier de remboursement est le suivant :
 
 | En M€ | DÉFICIT DE COMPENSATION restant dû au 31 décembre de l'année n hors intérêts 2015 | REMBOURSEMENT EN PRINCIPAL du déficit précité par le compte d'affectation spéciale « Transition énergétique » | PAIEMENT DES INTÉRÊTS FUTURS associés au déficit précité |
 | --- | --- | --- | --- |
@@ -691,7 +661,7 @@ Afin de respecter l’engagement des ministres de rembourser le déficit de comp
 ### INDICATEUR 1.1 Réduction du déficit de compensation de la CSPE
 
 <!-- tableau id=p031-t368 pages=31 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2014 Réalisation | 2015 Réalisation | 2016 Prévision PAP 2016 | 2016 Prévision actualisée | 2017 Prévision | 2017 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -713,10 +683,8 @@ La cible correspond à la prise en compte de l’échéancier défini par arrêt
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2017 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p032-t260 pages=32 -->
-2017 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2017 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 6 Dépenses d’intervention | FDC et ADP attendus |
 | --- | --- | --- |
@@ -726,10 +694,8 @@ La cible correspond à la prise en compte de l’échéancier défini par arrêt
 | Total | 1 303 000 000 |  |
 <!-- /tableau -->
 
-### 2017 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p032-t461 pages=32 -->
-2017 / CRÉDITS DE PAIEMENT
+- **Titre** : 2017 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 6 Dépenses d’intervention | FDC et ADP attendus |
 | --- | --- | --- |
@@ -744,10 +710,8 @@ La cible correspond à la prise en compte de l’échéancier défini par arrêt
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2016 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p033-t259 pages=33 -->
-2016 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2016 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action | Titre 6 Dépenses d’intervention | FDC et ADP prévus |
 | --- | --- | --- |
@@ -757,10 +721,8 @@ La cible correspond à la prise en compte de l’échéancier défini par arrêt
 | Total | 724 000 000 |  |
 <!-- /tableau -->
 
-### 2016 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p033-t461 pages=33 -->
-2016 / CRÉDITS DE PAIEMENT
+- **Titre** : 2016 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action | Titre 6 Dépenses d’intervention | FDC et ADP prévus |
 | --- | --- | --- |
@@ -773,10 +735,8 @@ La cible correspond à la prise en compte de l’échéancier défini par arrêt
 <!-- p. 34 -->
 <!-- entete-page: 34 Engagements financiers liés à la transition énergétique Programme n° 765 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p034-t237 pages=34 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Ouvertes en LFI pour 2016 | Autorisations d’engagement › Demandées pour 2017 | Crédits de paiement › Ouverts en LFI pour 2016 | Crédits de paiement › Demandés pour 2017 |
 | --- | --- | --- | --- | --- |
@@ -790,10 +750,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p035-t224 pages=35 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -808,20 +766,16 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2016
-
 <!-- tableau id=p036-t191 pages=36 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2016
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2016
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 (RAP 2015) | Engagements sur années antérieures non couverts par des paiements au 31/12/2015 y.c. travaux de fin de gestion postérieurs au RAP 2015 | AE LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | CP LFI 2016 + reports 2015 vers 2016 + prévision de FDC et ADP + décret n°2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d’avance | Évaluation des engagements non couverts par des paiements au 31/12/2016 |
 | --- | --- | --- | --- | --- |
 |  |  | 724 000 000 | 724 000 000 |  |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p036-t322 pages=36 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2016 | CP 2017 › CP demandés sur AE antérieures à 2017 › CP PLF / CP FDC et ADP | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2017 | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2017 | CP au-delà de 2019 › Estimation des CP au-delà de 2019 sur AE antérieures à 2017 |
 | --- | --- | --- | --- | --- |
@@ -832,10 +786,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2016
 | Totaux | 1 303 000 000 |  |  |  |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
-
 <!-- tableau id=p036-t542 pages=36 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
 
 | CP 2017 demandés sur AE nouvelles en 2017 / AE 2017 | CP 2018 sur AE nouvelles en 2017 / AE 2017 | CP 2019 sur AE nouvelles en 2017 / AE 2017 | CP au-delà de 2019 sur AE nouvelles en 2017 / AE 2017 |
 | --- | --- | --- | --- |
@@ -849,10 +801,8 @@ CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2017
 
 ACTION N° 01 94,2 %
 
-### Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité
-
 <!-- tableau id=p037-t222 pages=37 -->
-Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité
+- **Titre** : Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -864,10 +814,8 @@ Cette dépense vise à rembourser la dette qui s’est constituée auprès d’E
 
 Conformément à l’échéancier défini par l’arrêté du 13 mai 2016, le remboursement du principal du déficit de compensation s’élève à 1 228 M€ en 2017.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p037-t422 pages=37 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -882,10 +830,8 @@ Conformément à l’échéancier défini par l’arrêté du 13 mai 2016, le re
 
 Cette dépense vise à compenser au budget général de l’État le montant des éventuels remboursements et dégrèvements de TICFE. En effet, ces remboursements et dégrèvements sont intégralement imputés sur la mission « Remboursements et dégrèvements » du budget général de l’État ; or les trop perçus de TICFE seront mécaniquement imputés au présent compte d’affectation spéciale. Ces trop perçus, s’ils aboutissent à dépasser la prévision de recettes inscrites au CAS, pourront donner lieu à une majoration des crédits de la présente action en cours de gestion afin de permettre les compensations au budget général
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p037-t734 pages=37 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -899,10 +845,8 @@ Cette dépense vise à compenser au budget général de l’État le montant des
 
 ACTION N° 03 5,8 %
 
-### Versements au profit de la CDC correspondant à des remboursements partiels de CSPE
-
 <!-- tableau id=p038-t195 pages=38 -->
-Versements au profit de la CDC correspondant à des remboursements partiels de CSPE
+- **Titre** : Versements au profit de la CDC correspondant à des remboursements partiels de CSPE
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -912,10 +856,8 @@ Versements au profit de la CDC correspondant à des remboursements partiels de C
 
 L’ancienne CSPE prévoit des plafonnements (par site et par entreprise) qui peuvent donner lieu à des remboursements de CSPE aux bénéficiaires jusqu’à 3 ans après l’exercice concerné. Sur la base des historiques de remboursements transmis par la CRE, les demandes de remboursements sont évaluées pour 2017 à un montant de 75 M€ au titre des années 2015 et antérieures.
 
-### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p038-t383 pages=38 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |

@@ -463,8 +463,9 @@ Le PLF 2026 ne reconduit pas la subvention pour charges de service public de l�
 
 <!-- p. 28 -->
 
-<!-- tableau id=p028-t122 pages=28 unite="(En M€)" -->
-Tableau de crédits Etat pour la formation professionnelle (dont dépenses fiscales)
+<!-- tableau id=p028-t122 pages=28 -->
+- **Titre** : Tableau de crédits Etat pour la formation professionnelle (dont dépenses fiscales)
+- **Unité** : (En M€)
 
 |  | Exécution 2024 › AE | Exécution 2024 › CP | LFI 2025 › AE | LFI 2025 › CP | PLF 2026 › AE | PLF 2026 › CP | Variation 2026/2025 › AE | Variation 2026/2025 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -539,7 +540,7 @@ Enfin, les financements alloués à la formation (hors formation des agents publ
 <!-- p. 32 -->
 
 <!-- tableau id=p032-t114 pages=32 -->
-Tableau 1. Dépense nationale pour la formation professionnelle continue et l’apprentissage par financeur final en 2023 et 2024
+- **Titre** : Tableau 1. Dépense nationale pour la formation professionnelle continue et l’apprentissage par financeur final en 2023 et 2024
 
 |  | Dépenses › 2023 (en M€) | Dépenses › 2023 (en M€) | Dépenses › 2024 (p) (en M€) | Dépenses › 2024 (p) (en M€) | Dépenses | Dépenses › Évolution › 2023 / 2024 › (en %) | Structure de la dépense en 2024 (en %) | Structure de la dépense en 2024 (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -571,7 +572,7 @@ Ce sont les dépenses en formations sanitaires et sociales qui enregistrent la p
 Enfin, les dépenses en faveur des personnes en recherche d’emploi baissent (-8,8 %) plus rapidement que l’année précédente (-2,3 % en 2023).
 
 <!-- tableau id=p033-t302 pages=33 -->
-Tableau 2. Dépense nationale par public bénéficiaire en 2023 et 2024
+- **Titre** : Tableau 2. Dépense nationale par public bénéficiaire en 2023 et 2024
 
 |  | Dépenses › 2023 (en M€) | Dépenses › 2023 (en M€) | Dépenses › 2024 (p) (en M€) | Dépenses › 2024 (p) (en M€) | Dépenses › Évolution › 2023 / 2024 › (en %) | Structure de la dépense en 2024 (en %) | Structure de la dépense en 2024 (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -596,7 +597,7 @@ Tableau 2. Dépense nationale par public bénéficiaire en 2023 et 2024
 Tableau 3. Dépense nationale par public bénéficiaire et financeur final en 2024 (p) (en
 
 <!-- tableau id=p035-t114 pages=35 -->
-Md€)
+- **Titre** : Md€)
 
 |  | Apprenti s | Jeunes (hors apprentis) | Personnes en recherche d'emploi | Actifs occupés du privé | Formation s sanitaires et sociales * | Ensemble hors fonctions publiques | Agents des Fonction s publique s | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -653,7 +654,7 @@ Ainsi, la dépense intermédiée des entreprises représente 43,1 % de la dépen
 <!-- p. 38 -->
 
 <!-- tableau id=p038-t114 pages=38 -->
-Tableau 4. Dépense des entreprises, directe et intermédiée par les opérateurs de compétences, par public bénéficiaire en 2023 et 2024
+- **Titre** : Tableau 4. Dépense des entreprises, directe et intermédiée par les opérateurs de compétences, par public bénéficiaire en 2023 et 2024
 
 |  | Dépenses › 2023 (en M€) | Dépenses › 2023 (en M€) | Dépenses › 2024 (p) (en M€) | Dépenses › 2024 (p) (en M€) | Dépenses | Dépenses › Évolution › 2023 / 2024 › (en %) | Structure de la dépense en 2024 (en %) | Structure de la dépense en 2024 (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -696,7 +697,7 @@ Source : contributeurs multiples (voir encadré Sources) ; traitement Dares.
 En 2024, les régions contribuent à hauteur de 4,0 Md€ aux dépenses de formation professionnelle continue et d’apprentissage (tableau 5). Cette dépense est en baisse par rapport à 2023 (-4,5 %), après une stabilité entre 2022 et 2023 (+ 0,3 %).
 
 <!-- tableau id=p039-t202 pages=39 -->
-Tableau 5. Dépenses des régions en tant que financeur final par public bénéficiaire en 2023 et 2024
+- **Titre** : Tableau 5. Dépenses des régions en tant que financeur final par public bénéficiaire en 2023 et 2024
 
 |  | Dépenses › 2023 (en M€) | Dépenses › 2023 (en M€) | Dépenses › 2024 (p) (en M€) | Dépenses › 2024 (p) (en M€) | Dépenses | Dépenses › Évolution › 2023/ 2024 › (en %) | Structure de la dépense en 2024 (en %) | Structure de la dépense en 2024 (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -761,7 +762,7 @@ Enfin, la dépense de l’État pour la formation de ses propres agents est de 2
 Tableau 6. Dépenses de l’État en tant que financeur final, par public bénéficiaire en
 
 <!-- tableau id=p042-t114 pages=42 -->
-2023 et 2024
+- **Titre** : 2023 et 2024
 
 |  | Dépenses › 2023 (en M€) | Dépenses › 2023 (en M€) | Dépenses › 2024 (p) (en M€) | Dépenses › 2024 (p) (en M€) | Dépenses | Dépenses › Évolution › 2023 / 2024 › (en %) |  | Structure de la dépense en 2024 › (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -802,7 +803,7 @@ Source : contributeurs multiples (voir encadré Sources) ; traitement Dares.
 En 2024, les dépenses de formation des organismes exerçant une mission de service public, qui regroupent notamment France Travail, l’Agefiph ainsi que la Caisse des dépôts et consignations (CDC) et l’ANFH (Association Nationale pour la Formation permanente du personnel Hospitalier), s’élèvent à 6,9 Md€. Hors dépenses de formation des agents de la fonction publique hospitalière, cette dépense s’élève à 5,7 Md€, soit 6 % de moins qu’en 2023 (tableau 7). La dépense de formation de ces organismes est majoritairement orientée vers les personnes en recherche d’emploi (61,2 %) et, dans une moindre mesure, vers les actifs occupés (18,7 %).
 
 <!-- tableau id=p043-t322 pages=43 -->
-Tableau 7. Dépenses des organismes exerçant une mission de service public* par public bénéficiaire en 2023 et 2024
+- **Titre** : Tableau 7. Dépenses des organismes exerçant une mission de service public* par public bénéficiaire en 2023 et 2024
 
 |  | Dépenses › 2023 (en M€) | Dépenses › 2023 (en M€) | Dépenses › 2024 (p) (en M€) | Dépenses › Évolution › 2023 / 2024 › (en %) | Structure de la dépense en 2024 (en %) | Structure de la dépense en 2024 (en %) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -856,7 +857,7 @@ Les dépenses pédagogiques en faveur des agents hospitaliers représentent 0,5 
 <!-- p. 45 -->
 
 <!-- tableau id=p045-t098 pages=45 -->
-Tableau 8. Dépenses de la fonction publique pour ses propres agents en 2023 et 2024
+- **Titre** : Tableau 8. Dépenses de la fonction publique pour ses propres agents en 2023 et 2024
 
 |  | 2023 (en M€) | 2023 (en M€) | 2024 (p) (en M€) | 2024 (p) (en M€) |  | Évolution 2023 › / 2024 › (en %) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -924,25 +925,21 @@ Les entreprises sont tenues de verser aux Urssaf une contribution unique à la f
 
 Chaque année, France compétences détermine les financements par grand type de dispositif au sein de fourchettes fixées par la loi et procède à leur transfert vers les financeurs finaux (Opco pour l’alternance et le plan de développement des compétences, Caisse des dépôts et consignation pour le CPF, Associations Transitions Pro pour les projets de transition professionnelle, opérateurs du Conseil en évolution professionnelle, Régions pour les subventions aux CFA, ainsi qu’une dotation à l’État pour la formation des personnes en recherche d’emploi). France Compétences a également la charge de la péréquation (redistribution des ressources disponibles entre les Opco) dans le cadre de l’apprentissage.
 
-## Tableau A : Taux de contribution des entreprises au titre de la Cufpa en 2024 (en % de la masse salariale redevable)
-
 <!-- tableau id=p047-t655 pages=47 -->
-Tableau A : Taux de contribution des entreprises au titre de la Cufpa en 2024 (en % de la masse salariale redevable)
+- **Titre** : Tableau A : Taux de contribution des entreprises au titre de la Cufpa en 2024 (en % de la masse salariale redevable)
 
 |  | Entreprises de moins de 11 salariés | Entreprises de 11 salariés et plus |
 | --- | --- | --- |
 | Contribution à la formation professionnelle | 0,55 % | 1,00 % |
 | › Taxe d’apprentissage* | 0,68 % |  |
 
-* En Alsace-Moselle, le taux applicable est de 0,44 %.
+- **Note** : * En Alsace-Moselle, le taux applicable est de 0,44 %.
 <!-- /tableau -->
 
 <!-- p. 48 -->
 
-## Tableau B : Transferts entre financeurs en 2024 (en M€)
-
 <!-- tableau id=p048-t124 pages=48 -->
-Tableau B : Transferts entre financeurs en 2024 (en M€)
+- **Titre** : Tableau B : Transferts entre financeurs en 2024 (en M€)
 
 | Vers De | État | Régions | Entreprises | Opérateurs de compétences / France Compétences | Autres publics (France Travail, CDC, associations, …) |
 | --- | --- | --- | --- | --- | --- |
@@ -953,7 +950,7 @@ Tableau B : Transferts entre financeurs en 2024 (en M€)
 | France Travail |  |  |  |  | 44 |
 | Ménages |  |  |  |  | 84 |
 
-* Dont Cufpa. ** Le FSE transfère par ailleurs des fonds directement aux régions. Ces données n’ont pu être intégrées à cette édition. Lecture : en 2024, l'État a transféré 757 millions d'euros aux régions au titre de la formation professionnelle continue et de l'apprentissage. Sources : budget exécuté et rapport annuel de performance (RAP) de la mission « Travail et emploi », comptes des régions, états statistiques et financiers des opérateurs de compétences, annexe au projet de loi de finances « Formation professionnelle », DGEFP, Direction générale des collectivités locales. Champ : France.
+- **Note** : * Dont Cufpa. ** Le FSE transfère par ailleurs des fonds directement aux régions. Ces données n’ont pu être intégrées à cette édition. Lecture : en 2024, l'État a transféré 757 millions d'euros aux régions au titre de la formation professionnelle continue et de l'apprentissage. Sources : budget exécuté et rapport annuel de performance (RAP) de la mission « Travail et emploi », comptes des régions, états statistiques et financiers des opérateurs de compétences, annexe au projet de loi de finances « Formation professionnelle », DGEFP, Direction générale des collectivités locales. Champ : France.
 <!-- /tableau -->
 
 ## Encadré 2. Les dépenses pour la formation professionnelle continue et l’apprentissage, et les publics bénéficiaires
@@ -1093,7 +1090,7 @@ Les dépenses intermédiées correspondent aux paiements effectués par les empl
 D’après l’Enquête Formation Employeur – annuelle (EFE-a) (Encadré 1), en 2024, les dépenses brutes au titre de la formation des entreprises et associations du secteur privé s’élèvent à 29,3 Md€12 (données provisoires). Les dépenses directes atteignent 16,4 Md€ (Tableau 1), soit 56 % de l’ensemble des dépenses déclarées par les entreprises, et les dépenses intermédiées, 12,9 Mds€, soit 44 % du total.
 
 <!-- tableau id=p055-t293 pages=55 -->
-\1. Dépenses au titre de la formation professionnelle des entreprises et associations du secteur privé en 2023 et 2024
+- **Titre** : 1. Dépenses au titre de la formation professionnelle des entreprises et associations du secteur privé en 2023 et 2024
 
 | En Md€ (% pour le taux de remboursement) | 2023 (p) | 2024 (p) |
 | --- | --- | --- |
@@ -1118,7 +1115,7 @@ Par ailleurs, en 2024, les entreprises et associations ont reçu 1,2 Md€ de re
 \2. Dépenses au titre de la formation professionnelle selon la taille de la structure en
 
 <!-- tableau id=p056-t306 pages=56 -->
-2024 (p)
+- **Titre** : 2024 (p)
 
 | En Md€ (% pour le taux de remboursement) | Moins de 50 salariés | De 50 à 249 salariés | De 250 à 999 salariés | 1000 salariés ou plus | Ensemble |
 | --- | --- | --- | --- | --- | --- |
@@ -1143,7 +1140,7 @@ Par rapport à 2023, les dépenses brutes des entreprises et associations ont l�
 Le taux de participation financière des entreprises et associations à la formation professionnelle rapporte les dépenses nettes au titre de la formation à la masse salariale brute. Il s’élève à 3,8 % en 2024 (Tableau 3), comme en 2023.
 
 <!-- tableau id=p057-t234 pages=57 -->
-\3. Dépenses au titre de la formation professionnelle rapportées à la masse salariale en 2023 et 2024 (p)
+- **Titre** : 3. Dépenses au titre de la formation professionnelle rapportées à la masse salariale en 2023 et 2024 (p)
 
 |  | 2023 (p) | 2024 (p) |
 | --- | --- | --- |
@@ -1158,7 +1155,7 @@ Le taux de participation financière des entreprises et associations à la forma
 (p) données provisoires. Source : Céreq-Dares-France compétences, Enquête Formation Employeur – annuelle (EFE-a) 2023 et 2024 ; traitements Dares. Champ : entreprises et associations du secteur privé, France métropolitaine et DROM. Lecture : en 2024, le taux de participation financière à la formation professionnelle des entreprises et associations s’élève à 3,8 % de leur masse salariale. Le taux de participation financière des employeurs par rapport à la masse salariale de l’entreprise est croissant avec la taille de la structure, allant de 2,5 % pour les structures de moins de 50 salariés à 5,2 % pour celles de 1 000 salariés ou plus. Cette différence entre les taux de participation s’explique par le fait que les dépenses directes sont croissantes avec la taille de la structure, en lien avec le taux d’accès à la formation. Il est élevé pour les structures de 1 000 salariés ou plus, avec sept salariés sur dix formés dans l’année, contre deux sur dix pour les structures de moins de 50 salariés. Le taux de participation intermédié est également plus faible pour les entreprises de moins de 50 salariés, les contributions légales à la formation professionnelle dépendant de la taille de la structure.
 
 <!-- tableau id=p057-t721 pages=57-58 -->
-\4. Taux de participation financière à la formation professionnelle selon la taille de l’employeur en 2024 (p)
+- **Titre** : 4. Taux de participation financière à la formation professionnelle selon la taille de l’employeur en 2024 (p)
 
 | En % de la masse salariale | Dépenses directes (1) | Dépenses | Remboursements et aides publiques (3) | Taux de participation financière (1) + (2) - (3) |
 | --- | --- | --- | --- | --- |
@@ -1176,7 +1173,7 @@ Le taux de participation financière des entreprises et associations à la forma
 (p) données provisoires. Source : Céreq-Dares-France compétences, Enquête Formation Employeur – annuelle (EFE-a) 2024 ; traitements Dares. Données provisoires. Champ : entreprises et associations du secteur privé, France métropolitaine et DROM. Lecture : en 2024, le taux de participation financière à la formation professionnelle atteint 2,5 % de la masse salariale dans les entreprises et associations de moins de 50 salariés. Le taux de participation financière varie également selon le secteur d’activité (Tableau 5), traduisant des différences sectorielles dans le profil des structures et dans celui des salariés. En effet, le secteur des transports et de l’entreposage ainsi que l’industrie, caractérisés par la prépondérance de grandes structures, présentent un taux de participation financière supérieur à la moyenne nationale (4,8 % et 4,6 % respectivement). À l'inverse, les secteurs de l’hébergement-restauration et de l’agriculture, très atomisés, enregistrent les taux de participation financière les plus faibles (respectivement 2,2 % et 2,3 %). Les activités financières et d’assurance, caractérisées par une forte proportion d’emplois qualifiés, enregistrent également un taux de participation financière aussi supérieur à la moyenne nationale (4,8 %).
 
 <!-- tableau id=p058-t499 pages=58-59 -->
-\5. Taux de participation financière à la formation professionnelle selon le secteur d’activité en 2024 (en %)
+- **Titre** : 5. Taux de participation financière à la formation professionnelle selon le secteur d’activité en 2024 (en %)
 
 | En % de la masse salariale | Dépenses directes (1) | Dépenses intermédiées (2) | Remboursements et aides publiques (3) | Taux de participation financière (1) + (2) - (3) |
 | --- | --- | --- | --- | --- |
@@ -1313,7 +1310,7 @@ La nouvelle COP entre l’État et l’opérateur devrait être signée pour la 
 \3. LE BUDGET DE FRANCE COMPETENCES
 
 <!-- tableau id=p065-t110 pages=65 -->
-en millions d'euros
+- **Titre** : en millions d'euros
 
 |  | 2022 › Comptes clos | 2023 › Comptes clos | 2024 › Comptes clos | 2025 › Budget initial |
 | --- | --- | --- | --- | --- |
@@ -1398,7 +1395,7 @@ De nouvelles mesures de régulation et d’économie ont été prises en 2025,
 Le budget de fonctionnement et d’investissement de l’établissement s’établit de la façon suivante :
 
 <!-- tableau id=p068-t211 pages=68 -->
-2023 2024 2025 (BI)
+- **Titre** : 2023 2024 2025 (BI)
 
 |  |  |
 | --- | --- |
@@ -1488,10 +1485,8 @@ regroupant les activités du sanitaire, médico-social et social privé. L’OPC
 
 professionnelles composent cet OPCO.
 
-### 1. Nombre de salariés des entreprises adhérentes et fonds gérés par OPCO
-
 <!-- tableau id=p071-t346 pages=71 -->
-\1. Nombre de salariés des entreprises adhérentes et fonds gérés par OPCO
+- **Titre** : 1. Nombre de salariés des entreprises adhérentes et fonds gérés par OPCO
 
 | Opérateur de compétences | Nombres de salariés des entreprises adhérentes › 2023 | Nombres de salariés des entreprises adhérentes › 2024 | Nombres de salariés des entreprises adhérentes › Evolution 2023 / 2024 | Fonds gérés › 2023 (M€) | Fonds gérés › 2024 (M€) | Fonds gérés › Evolution 2023 / 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1556,10 +1551,8 @@ Les opérateurs de compétences ont pris en charge financièrement les contrats 
 
 - pour tenir compte des spécificités territoriales et sociales dans les départements et régions d’Outre-mer. Concrètement, la prise en charge financière est conditionnée au contrôle d’éligibilité du contrat. Elle est opérée selon un modèle d’avances versées aux CFA, sur la base des factures transmises à l’OPCO. 3. L’activité des OPCO au titre du PDC des entreprises de moins de 50 salaries
 
-### En M€
-
 <!-- tableau id=p074-t287 pages=74 -->
-En M€
+- **Titre** : En M€
 
 |  | Opérateur de compétences | Produits › 2023 | Produits › 2024 | Produits › % | Charges › 2023 | Charges › 2024 | Charges › % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1591,10 +1584,8 @@ Ce décalage entre produits et charges s’explique en partie par le recours à 
 
 Les opérations de gestion des contributions fixées par accords de branche, dites contributions conventionnelles, sont comptabilisées par les OPCO dans une section financière spécifique. Seules les actions de formation liées au plan de développement des compétences des entreprises peuvent être financées en charge de formation sur cette section. En 2024, les OPCO ont comptabilisé 850,4 M€ de produits sur cette section, en hausse de 4 % par rapport à 2023. Les charges de formation associées s’élèvent à 761 M€, soit +8 % par rapport à l’an passé. Les OPCO ont comptabilisé sur cette section financière, en plus des contributions des entreprises, des aides de l’Etat ou des collectivités locales. Les montants des contributions des entreprises comprennent également des régularisations au titre d’exercices antérieurs.
 
-### En millions d’euros
-
 <!-- tableau id=p075-t647 pages=75-76 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 | Opérateur de compétences | Produits › 2023 | Produits › 2024 | Produits › % | Charges › 2023 | Charges › 2024 | Charges › % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1623,7 +1614,7 @@ En millions d’euros
 ## Source : états statistiques et financiers des OPCO pour 2024 (comptes des OPCO)
 
 <!-- tableau id=p076-t295 pages=76 -->
-Collecte des contributions conventionnelles par les OPCO
+- **Titre** : Collecte des contributions conventionnelles par les OPCO
 
 | Opérateur de compétences | Montant collecté en 2024 (en M€) | Montant collecté en 2023 (en M€) | % des fonds gérés en 2024 |
 | --- | --- | --- | --- |
@@ -1658,7 +1649,7 @@ En 2024, l’activité conventionnelle des branches professionnelles en matière
 \5. L’activité des OPCO agréés au titre des contributions volontaires
 
 <!-- tableau id=p077-t619 pages=77-78 -->
-En M€
+- **Titre** : En M€
 
 | Opérateur de compétences | Produits › 2023 | Produits › 2024 | Produits › % | Dont aides de l'Etat17 › 2023 | Dont aides de l'Etat17 › 2024 | Dont aides de l'Etat17 › % | Charges de formation › 2023 | Charges de formation › 2024 | Charges de formation › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1746,10 +1737,8 @@ Les ressources dont disposent les AT Pro pour l’accomplissement de leurs missi
 
 <!-- p. 82 -->
 
-### En M€
-
 <!-- tableau id=p082-t088 pages=82 -->
-En M€
+- **Titre** : En M€
 
 | CPIR | Produits de formation | Dotation 2024 | Evolution de la dotation 2023 / 2024 | Frais de gestion | Taux de frais de gestion sur dotation | ETP en N |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1772,9 +1761,9 @@ En M€
 | Mayotte | nc | nc | nc | nc | nc | nc |
 | Réunion | nc | nc | nc | nc | nc | nc |
 | TOTAL | 475,4 | 426,1 | -19,6% | 46,1 | 10,8% | 450 |
-<!-- /tableau -->
 
-Source : états statistiques et financiers 2024 des AT Pro. A noter que les données peuvent différer des chiffres présentés dans les comptes de France compétences en raison de méthodes de comptabilisation et des modalités de versement.
+- **Source** : états statistiques et financiers 2024 des AT Pro. A noter que les données peuvent différer des chiffres présentés dans les comptes de France compétences en raison de méthodes de comptabilisation et des modalités de versement.
+<!-- /tableau -->
 
 <!-- p. 83 -->
 
@@ -1807,7 +1796,7 @@ L’organisation de ces FAF repose sur le principe d’un FAF unique pour l’en
 ### Caractéristiques des FAF
 
 <!-- tableau id=p084-t485 pages=84 -->
-En M€
+- **Titre** : En M€
 
 | Fonds › AFDAS* › AGEFICE › FAFCEA › FAF PM | Professions principales › Artistes auteurs 10,9 10,7 14,6 0,9 › Commerçants et dirigeants 71,2 71,2 56,9 6,2 non-salariés du commerce, de l'industrie et des services › Artisans et chefs d'entreprise 82,4 80,9 84 6,3 › Professions médicales 12,5 12,5 10,9 1 | Produits de formation › Artistes auteurs 10,9 10,7 14,6 0,9 › Commerçants et dirigeants 71,2 71,2 56,9 6,2 non-salariés du commerce, de l'industrie et des services › Artisans et chefs d'entreprise 82,4 80,9 84 6,3 › Professions médicales 12,5 12,5 10,9 1 | Artistes auteurs 10,9 10,7 14,6 0,9 › Commerçants et dirigeants 71,2 71,2 56,9 6,2 non-salariés du commerce, de l'industrie et des services › Artisans et chefs d'entreprise 82,4 80,9 84 6,3 › Professions médicales 12,5 12,5 10,9 1 | Dont contribution comptabilisée › Artistes auteurs 10,9 10,7 14,6 0,9 › Commerçants et dirigeants 71,2 71,2 56,9 6,2 non-salariés du commerce, de l'industrie et des services › Artisans et chefs d'entreprise 82,4 80,9 84 6,3 › Professions médicales 12,5 12,5 10,9 1 | Artistes auteurs 10,9 10,7 14,6 0,9 › Commerçants et dirigeants 71,2 71,2 56,9 6,2 non-salariés du commerce, de l'industrie et des services › Artisans et chefs d'entreprise 82,4 80,9 84 6,3 › Professions médicales 12,5 12,5 10,9 1 | Charges de formation › Artistes auteurs 10,9 10,7 14,6 0,9 › Commerçants et dirigeants 71,2 71,2 56,9 6,2 non-salariés du commerce, de l'industrie et des services › Artisans et chefs d'entreprise 82,4 80,9 84 6,3 › Professions médicales 12,5 12,5 10,9 1 | Artistes auteurs 10,9 10,7 14,6 0,9 › Commerçants et dirigeants 71,2 71,2 56,9 6,2 non-salariés du commerce, de l'industrie et des services › Artisans et chefs d'entreprise 82,4 80,9 84 6,3 › Professions médicales 12,5 12,5 10,9 1 | Frais de gestion › Artistes auteurs 10,9 10,7 14,6 0,9 › Commerçants et dirigeants 71,2 71,2 56,9 6,2 non-salariés du commerce, de l'industrie et des services › Artisans et chefs d'entreprise 82,4 80,9 84 6,3 › Professions médicales 12,5 12,5 10,9 1 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1852,7 +1841,7 @@ En termes de structure, les formations se concentrent sur quelques domaines. Ain
 Depuis l’ouverture du dispositif, France compétences a versé 8 876,98 M€, dont 1 840 M€ en 2024.
 
 <!-- tableau id=p088-t309 pages=88 -->
-En M€
+- **Titre** : En M€
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 (T1) | 2024 (T2) | 2024 (T3) | 2024 (T4) | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1860,10 +1849,8 @@ En M€
 | compétences |  | 45 |  |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
-### Bilan de trésorerie au 31 décembre 2024
-
 <!-- tableau id=p088-t443 pages=88 -->
-Bilan de trésorerie au 31 décembre 2024
+- **Titre** : Bilan de trésorerie au 31 décembre 2024
 
 |  | RESSOURCES | En cumulé au 31/12/2024 |
 | --- | --- | --- |
@@ -1880,7 +1867,7 @@ Bilan de trésorerie au 31 décembre 2024
 | Ressources prévisionnelles-prévisions d'engagement, ressources disponibles-décaissements |  |  |
 | › Ressources disponibles-décaissements |  | 109 178 810 € |
 
-** Données nettes des annulations au 02/01/2025 Compte tenu des paiements effectués, le solde en trésorerie était, au 31 décembre 2024, de 109,18 M€. Ce solde positif devait permettre de payer les premières factures du mois de janvier 2025 dans l’attente du versement du prochain appel de fonds par France compétences.
+- **Note** : ** Données nettes des annulations au 02/01/2025 Compte tenu des paiements effectués, le solde en trésorerie était, au 31 décembre 2024, de 109,18 M€. Ce solde positif devait permettre de payer les premières factures du mois de janvier 2025 dans l’attente du versement du prochain appel de fonds par France compétences.
 <!-- /tableau -->
 
 <!-- p. 89 -->
@@ -1891,10 +1878,8 @@ France travail a été le premier partenaire financeur tiers sur Mon Compte Form
 
 <!-- p. 90 -->
 
-### Répartition des formations validées par France Travail 20
-
 <!-- tableau id=p090-t119 pages=90 -->
-Répartition des formations validées par France Travail 20
+- **Titre** : Répartition des formations validées par France Travail 20
 
 | Index | Libellé Formacode | Nombre dformationss | Cout pédagogique moyen | CPF moyen | Montant abondement FT engagé moyen |
 | --- | --- | --- | --- | --- | --- |
@@ -2007,10 +1992,8 @@ Cette modélisation est actualisée mensuellement pour tenir compte des évoluti
 
 Au 4 mars 2025, sur la base des dépenses observées à fin février 2025 et avec une incertitude quant à l’impact effectif de la suppression du financement des actions de formation à la création et reprise d'entreprise (ACRE)27 intervenue en février 2025, la prévision de dépenses s’élèverait entre 1,850 Md€ et 1,900 Md€ en 2025 en fonction du taux de report vers des certifications similaires.
 
-## Dépenses annuelles CPF en Md€
-
 <!-- tableau id=p097-t511 pages=97 -->
-Dépenses annuelles CPF en Md€
+- **Titre** : Dépenses annuelles CPF en Md€
 
 | Réalisé › 2020 | Réalisé › 2021 | Réalisé › 2022 | Réalisé › 2023 | Réalisé › 2024 | Prévision › 2025 › Hypothèse basse | Prévision › 2025 › Hypothèse haute |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2049,10 +2032,8 @@ Les dépenses d’apprentissage des régions baissent de 13,0 % par rapport à l
 
 Enfin, les dépenses consacrées aux formations sanitaires et sociales, qui couvrent à la fois des formations initiales et continues29, s’élèvent en 2024 à 1,5 Md€, soit 35,0 % des dépenses des régions pour la formation professionnelle et l’apprentissage. Elles progressent de 6,7 %, une croissance légèrement supérieure à celle de 2023.
 
-### TABLEAU 1. DEPENSES DE L’ENSEMBLE DES REGIONS POUR LA FORMATION PROFESSIONNELLE ET L’APPRENTISSAGE EN 2023 (d) ET 2024 (p)
-
 <!-- tableau id=p099-t342 pages=99 -->
-TABLEAU 1. DEPENSES DE L’ENSEMBLE DES REGIONS POUR LA FORMATION PROFESSIONNELLE ET L’APPRENTISSAGE EN 2023 (d) ET 2024 (p)
+- **Titre** : TABLEAU 1. DEPENSES DE L’ENSEMBLE DES REGIONS POUR LA FORMATION PROFESSIONNELLE ET L’APPRENTISSAGE EN 2023 (d) ET 2024 (p)
 
 |  | 2023 (d) | 2023 (d) › Montant › (en M€) | 2023 (d) › Structure › (en %) | 2024 (p) | 2024 (p) › Montant › (en M€) | 2024 (p) › Structure › (en %) | Évolution entre 2023 et 2024 (en%) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2062,9 +2043,9 @@ TABLEAU 1. DEPENSES DE L’ENSEMBLE DES REGIONS POUR LA FORMATION PROFESSIONNELL
 | Formations sanitaires et sociales |  | 1407,0 | 30,6 |  | 1 501,8 | 35,0 | 6,7 |
 | Dépenses non ventilables |  | 56,3 | 1,2 |  | 63,4 | 1,5 | 12,6 |
 | Ensemble |  | 4 591,3 | 100,0 |  | 4 291,2 | 100,0 | -6,5 |
-<!-- /tableau -->
 
-Note : Les règles de répartition des dépenses entre les catégories peuvent différer selon les régions. * frais pédagogiques et de gestion, achats de biens non durables. ** personnes en recherche d’emploi. (d) : données définitives. (p) : données provisoires, susceptibles d’être révisées l’année prochaine. Source : Comptes administratifs des régions ; traitement Dares. Champ : France hors Mayotte. La structure des dépenses consacrées à la formation professionnelle continue et à l’apprentissage diffère d’une région à l’autre (tableaux 2 et 3). Malgré tout, les dépenses relevant de la formation professionnelle continue sont le premier poste de dépense dans l’ensemble des régions, sauf en Auvergne-Rhône-Alpes, en Provence-Alpes-Côte d’Azur, et en Guyane, où l’effort budgétaire est principalement orienté vers les formations sanitaires sociales.
+- **Note** : Les règles de répartition des dépenses entre les catégories peuvent différer selon les régions. * frais pédagogiques et de gestion, achats de biens non durables. ** personnes en recherche d’emploi. (d) : données définitives. (p) : données provisoires, susceptibles d’être révisées l’année prochaine. Source : Comptes administratifs des régions ; traitement Dares. Champ : France hors Mayotte. La structure des dépenses consacrées à la formation professionnelle continue et à l’apprentissage diffère d’une région à l’autre (tableaux 2 et 3). Malgré tout, les dépenses relevant de la formation professionnelle continue sont le premier poste de dépense dans l’ensemble des régions, sauf en Auvergne-Rhône-Alpes, en Provence-Alpes-Côte d’Azur, et en Guyane, où l’effort budgétaire est principalement orienté vers les formations sanitaires sociales.
+<!-- /tableau -->
 
 [^29]: 29 La sous-rubrique « Formation sanitaire et sociale » de la nomenclature M71 regroupe « les dépenses relatives aux écoles de formation sanitaire et sociale ainsi que les bourses sanitaires et sociales versées par les régions ». Les écoles de formation sanitaire et sociale s’adressent à des jeunes en formation initiale comme à des personnes en reprise d’études (qu’ils soient demandeurs d’emploi ou non).
 
@@ -2095,18 +2076,16 @@ Les dépenses des conseils régionaux pour la formation professionnelle continue
 | La Réunion | 84,1 | 28,1 | 3,4 | 25,7 | 0,6 | 113,8 | 2,7 |
 | Martinique | 20,8 | 18,4 | 0,2 | 2,9 | 0 | 23,9 | 0,6 |
 | Ensemble | 2 462,40 | 1 443,60 | 263,5 | 1 501,80 | 63,4 | 4 291,20 | 100,00 |
-<!-- /tableau -->
 
-Note : les données 2024 sont provisoires. Les règles de répartition des dépenses entre catégories peuvent différer selon les régions. * frais pédagogiques, frais de gestion, achats de biens non durables. ** personnes en recherche d’emploi. Source : Comptes administratifs des régions ; traitement Dares.
+- **Note** : les données 2024 sont provisoires. Les règles de répartition des dépenses entre catégories peuvent différer selon les régions. * frais pédagogiques, frais de gestion, achats de biens non durables. ** personnes en recherche d’emploi. Source : Comptes administratifs des régions ; traitement Dares.
+<!-- /tableau -->
 
 <!-- p. 101 -->
 
 ## Champ : France hors Mayotte.
 
-### TABLEAU 3. STRUCTURE DES DEPENSES DE CHAQUE REGION POUR LA FORMATION PROFESSIONNELLE ET L’APPRENTISSAGE EN 2024 (EN %)
-
 <!-- tableau id=p101-t135 pages=101 -->
-TABLEAU 3. STRUCTURE DES DEPENSES DE CHAQUE REGION POUR LA FORMATION PROFESSIONNELLE ET L’APPRENTISSAGE EN 2024 (EN %)
+- **Titre** : TABLEAU 3. STRUCTURE DES DEPENSES DE CHAQUE REGION POUR LA FORMATION PROFESSIONNELLE ET L’APPRENTISSAGE EN 2024 (EN %)
 
 | Région | Formation profession-nelle continue | Dont Dépenses de fonction-nement* en faveur des PRE** | Apprentis-sage | Formation s sanitaires et sociales | Dépenses non ventilables | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2131,18 +2110,16 @@ TABLEAU 3. STRUCTURE DES DEPENSES DE CHAQUE REGION POUR LA FORMATION PROFESSIONN
 | La Réunion | 73,9 | 24,7 | 3,0 | 22,6 | 0,5 | 100,0 |
 | Martinique | 87,1 | 77,0 | 0,8 | 12,1 | 0,0 | 100,0 |
 | Ensemble | 57,4 | 33,6 | 6,1 | 35,0 | 1,5 | 100,0 |
-<!-- /tableau -->
 
-Note : les données 2024 sont provisoires. Les règles de répartition des dépenses entre catégories peuvent différer selon les régions. * frais pédagogiques, frais de gestion, achats de biens non durables. ** personnes en recherche d’emploi. Source : Comptes administratifs des régions ; traitement Dares. Champ : France hors Mayotte.
+- **Note** : les données 2024 sont provisoires. Les règles de répartition des dépenses entre catégories peuvent différer selon les régions. * frais pédagogiques, frais de gestion, achats de biens non durables. ** personnes en recherche d’emploi. Source : Comptes administratifs des régions ; traitement Dares. Champ : France hors Mayotte.
+<!-- /tableau -->
 
 <!-- p. 102 -->
 
 ### TABLEAU 3.BIS. EVOLUTION DES DEPENSES DE CHAQUE REGION POUR LA
 
-### FORMATION PROFESSIONNELLE ET L’APPRENTISSAGE EN 2024 (EN % OU EN POINTS DE % POUR LES STRUCTURES)
-
 <!-- tableau id=p102-t127 pages=102 -->
-FORMATION PROFESSIONNELLE ET L’APPRENTISSAGE EN 2024 (EN % OU EN POINTS DE % POUR LES STRUCTURES)
+- **Titre** : FORMATION PROFESSIONNELLE ET L’APPRENTISSAGE EN 2024 (EN % OU EN POINTS DE % POUR LES STRUCTURES)
 
 | Région | Formatio n professio n-nelle continue | Dont Dépenses de fonction-nement* en faveur des PRE** | Apprenti s-sage | Formatio ns sanitaires et sociales | Dépense s non ventilabl es | Ensembl e | Structure |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2169,9 +2146,9 @@ FORMATION PROFESSIONNELLE ET L’APPRENTISSAGE EN 2024 (EN % OU EN POINTS DE % P
 | La Réunion | 40,2% | -8% | 10% | 20% | -14% | 34% | 0,8 |
 | Martinique | -4,6% | -2% | -50% | 71% |  | 0% | 0,1 |
 | Ensemble | -12,8% | -16,6% | -13,0% | 6,7% | 12,6% | -6,5% |  |
-<!-- /tableau -->
 
-Note : les données 2024 sont provisoires. Les règles de répartition des dépenses entre catégories peuvent différer selon les régions. * frais pédagogiques, frais de gestion, achats de biens non durables. ** personnes en recherche d’emploi. Source : Comptes administratifs des régions ; traitement Dares. Champ : France hors Mayotte.
+- **Note** : les données 2024 sont provisoires. Les règles de répartition des dépenses entre catégories peuvent différer selon les régions. * frais pédagogiques, frais de gestion, achats de biens non durables. ** personnes en recherche d’emploi. Source : Comptes administratifs des régions ; traitement Dares. Champ : France hors Mayotte.
+<!-- /tableau -->
 
 ## 2. Les dépenses des régions pour la formation professionnelle continue
 
@@ -2185,10 +2162,8 @@ Les dépenses allouées à la formation professionnelle continue se décomposent
 
 16 % et les dépenses de rémunération baissent de 6 % entre 2023 et 2024. Les dépenses d’investissement augmentent quant à elles de 54 %.
 
-### TABLEAU 4. DEPENSES DES REGIONS EN FAVEUR DE LA FORMATION PROFESSIONNELLE CONTINUE EN 2024 (EN M€)
-
 <!-- tableau id=p103-t170 pages=103 -->
-TABLEAU 4. DEPENSES DES REGIONS EN FAVEUR DE LA FORMATION PROFESSIONNELLE CONTINUE EN 2024 (EN M€)
+- **Titre** : TABLEAU 4. DEPENSES DES REGIONS EN FAVEUR DE LA FORMATION PROFESSIONNELLE CONTINUE EN 2024 (EN M€)
 
 | Région | Dépenses de fonctionnement* › Total | Dépenses de fonctionnement* › Total | Dépenses de fonctionnement* › En faveur des PRE** | Dépenses de fonctionnement* › En faveur des PRE** | Dépenses de fonctionnement* | Dépenses de fonctionnement* › En faveur des actifs | Dépenses de fonctionnement* › Autres dépens es*** | Dépenses de fonctionnement* › Autres dépens es*** | Dépenses de rémunérati on des stagiaires | Dépenses de rémunérati on des stagiaires | Dépenses d'investisse ment**** | Dépenses d'investisse ment**** | Ensembl e | Ensembl e |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2216,9 +2191,9 @@ TABLEAU 4. DEPENSES DES REGIONS EN FAVEUR DE LA FORMATION PROFESSIONNELLE CONTIN
 | Structure (en %) |  | 66,3 |  | 58,6 |  | 0,7 |  | 7,0 |  | 32,7 |  | 1,0 |  | 100,0 |
 | Evolution de l’ensemble entre | -16,3% |  | -16,6% |  | -17,9% |  | -14,0% |  | -6,2% |  | 54,2% |  | -12,8% |  |
 | 2023 et 2024 (en %) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Note : les données 2024 sont provisoires. Les règles de répartition des dépenses entre catégories peuvent différer selon les régions. * frais pédagogiques, frais de gestion, achats de biens non durables. ** personnes en recherche d’emploi. *** Comprend les dépenses d'orientation et d’accompagnement des jeunes non diplômés ainsi que les dépenses de formation professionnelle non ventilées par type de public. **** achats de biens durables et immobiliers, rénovations importantes. Source : Comptes administratifs des régions ; traitement Dares. Champ : France hors Mayotte.
+- **Note** : les données 2024 sont provisoires. Les règles de répartition des dépenses entre catégories peuvent différer selon les régions. * frais pédagogiques, frais de gestion, achats de biens non durables. ** personnes en recherche d’emploi. *** Comprend les dépenses d'orientation et d’accompagnement des jeunes non diplômés ainsi que les dépenses de formation professionnelle non ventilées par type de public. **** achats de biens durables et immobiliers, rénovations importantes. Source : Comptes administratifs des régions ; traitement Dares. Champ : France hors Mayotte.
+<!-- /tableau -->
 
 moins 150 heures, agréé par la région ou par l’État et ouvrant droit à rémunération, relèvent de ce régime de rémunération.
 
@@ -2232,10 +2207,8 @@ Les dépenses de fonctionnement en faveur des actifs occupés représentent une 
 
 Enfin, les autres dépenses de fonctionnement (173 M€), qui couvrent les dépenses d’orientation et d’accompagnement des jeunes non diplômés ainsi que les dépenses non ventilées par type de public, pèsent pour 7,0 % du total des dépenses, soit 10,6 % du total des dépenses de fonctionnement.
 
-### TABLEAU 5. REPARTITION PAR TYPE DE FORMATION DES DEPENSES DE FONCTIONNEMENT POUR LA FORMATION PROFESSIONNELLE CONTINUE DES PERSONNES EN RECHERCHE D’EMPLOI EN 2024
-
 <!-- tableau id=p104-t382 pages=104 -->
-TABLEAU 5. REPARTITION PAR TYPE DE FORMATION DES DEPENSES DE FONCTIONNEMENT POUR LA FORMATION PROFESSIONNELLE CONTINUE DES PERSONNES EN RECHERCHE D’EMPLOI EN 2024
+- **Titre** : TABLEAU 5. REPARTITION PAR TYPE DE FORMATION DES DEPENSES DE FONCTIONNEMENT POUR LA FORMATION PROFESSIONNELLE CONTINUE DES PERSONNES EN RECHERCHE D’EMPLOI EN 2024
 
 | Région | + | Montant (en M€) | Montant (en M€) |  | Répartition par type de formation (en %) › Formations d'insertion sociale et professionnelle | Répartition par type de formation (en %) › Formations professionnalisa ntes | Répartition par type de formation (en %) › Formations professionnalisa ntes | Répartition par type de formation (en %) | Répartition par type de formation (en %) › Formation s certifiante s | Répartition par type de formation (en %) › Ensembl e | Répartition par type de formation (en %) › Ensembl e |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2284,7 +2257,7 @@ En 2024, les dépenses des conseils régionaux en faveur de l’apprentissage36 
 ### TABLEAU 6. DEPENSES DES REGIONS EN FAVEUR DE L’APPRENTISSAGE EN 2024 (EN
 
 <!-- tableau id=p106-t112 pages=106 -->
-M€)
+- **Titre** : M€)
 
 | Région | Dépenses de Fonctionnement | Dépenses d'Investissement | Ensemble |
 | --- | --- | --- | --- |
@@ -2308,18 +2281,16 @@ M€)
 | Ensemble | 96,5 | 167,0 | 263,5 |
 | Structure (en %) | 36,6 | 63,4 | 100,0 |
 | Evolution de l’ensemble entre 2023 et 2024 (en %) | -14,1% | -12,4% | -13,0% |
-<!-- /tableau -->
 
-Note : les données 2024 sont provisoires. Source : Comptes administratifs des régions ; traitement Dares. Champ : France hors Mayotte. 4. Les dépenses des régions pour les formations sanitaires et sociales
+- **Note** : les données 2024 sont provisoires. Source : Comptes administratifs des régions ; traitement Dares. Champ : France hors Mayotte. 4. Les dépenses des régions pour les formations sanitaires et sociales
+<!-- /tableau -->
 
 En 2024, les dépenses des régions en faveur des formations sanitaires et sociales (qui comprennent de la formation initiale et de la formation continue) progressent de 6,7 % par rapport à l’année précédente et s’élèvent à 1,5 Md€ (tableau 7). Elles sont majoritairement constituées de dépenses de fonctionnement (1,2 Md€, soit 79,1 % du total sur l’ensemble des régions), et ce, pour toutes les régions à l’exception de la Martinique. Les dépenses de rémunération, qui comprennent notamment les bourses, représentent 0,2 Md€, soit 15,7 % du total. Cette part est variable selon les Régions (moins de 10 % dans les Pays de la Loire, contre 20 % ou plus dans les Hauts-de-France et en Martinique). Enfin, l’investissement représente, pour l’ensemble des régions, une part modeste des dépenses consacrées aux formations sanitaires et sociales (77,4 M€, soit 5,2 %), mais cette proportion progresse par rapport à l’année précédente (+1,4 point de pourcentage par rapport à 2023).
 
 <!-- p. 107 -->
 
-### TABLEAU 7. DEPENSES DES REGIONS EN FAVEUR DES FORMATIONS SANITAIRES ET SOCIALES EN 2024 (EN M€)
-
 <!-- tableau id=p107-t117 pages=107 -->
-TABLEAU 7. DEPENSES DES REGIONS EN FAVEUR DES FORMATIONS SANITAIRES ET SOCIALES EN 2024 (EN M€)
+- **Titre** : TABLEAU 7. DEPENSES DES REGIONS EN FAVEUR DES FORMATIONS SANITAIRES ET SOCIALES EN 2024 (EN M€)
 
 | Région | Dépenses de Fonctionnement | Dépenses de rémunération (dont bourses) | Dépenses d'Investissement | Ensemble |
 | --- | --- | --- | --- | --- |
@@ -2344,9 +2315,9 @@ TABLEAU 7. DEPENSES DES REGIONS EN FAVEUR DES FORMATIONS SANITAIRES ET SOCIALES 
 | Ensemble | 1188,1 | 236,4 | 77,4 | 1501,8 |
 | Structure (en %) | 79,1 | 15,7 | 5,2 | 100,0 |
 | Evolution de l’ensemble entre 2023 et 2024 (en %) | 4,9% | 6,8% | 46,0% | 6,7% |
-<!-- /tableau -->
 
-Note : les données 2024 sont provisoires. Les règles de classification des dépenses dans la catégorie « formations sanitaires et sociale » peuvent différer selon les régions. Source : Comptes administratifs des régions ; traitement Dares. Champ : France hors Mayotte.
+- **Note** : les données 2024 sont provisoires. Les règles de classification des dépenses dans la catégorie « formations sanitaires et sociale » peuvent différer selon les régions. Source : Comptes administratifs des régions ; traitement Dares. Champ : France hors Mayotte.
+<!-- /tableau -->
 
 <!-- p. 108 -->
 
@@ -2371,7 +2342,7 @@ La formation professionnelle non statutaire regroupe la formation continue et l�
 <!-- p. 109 -->
 
 <!-- tableau id=p109-t095 pages=109 -->
-Dépenses de formation professionnelle et évolution depuis 2017
+- **Titre** : Dépenses de formation professionnelle et évolution depuis 2017
 
 |  | Dépenses (en Md€) › Formation statutaire | Dépenses (en Md€) › Formation non statutaire | Dépenses (en Md€) › Ensemble | Evolution par rapport à l'année précédente (en %) › Formation statutaire | Evolution par rapport à l'année précédente (en %) › Formation non statutaire | Evolution par rapport à l'année précédente (en %) › Ensemble |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2382,13 +2353,11 @@ Dépenses de formation professionnelle et évolution depuis 2017
 | 2021 | 1,18 | 1,81 | 2,98 | \+11 | \+33 | \+23 |
 | 2022 | 1,24 | 2,24 | 3,48 | \+5 | \+24 | \+16 |
 | 2023 | 1,51 | 2,50 | 4,01 | \+22 | \+12 | \+15 |
+
+- **Source** : Enquêtes annuelles Formation, estimation depuis 2018, DGAFP - SDessi.
+- **Champ** : Personnels civils des ministères (hors EPA sous tutelle). Pour les ministères de la Culture et la Justice, certains EPA sont intégrés tels que le musée du Louvre et l'École nationale de la magistrature.
+- **Note** : les chiffres de l'année 2022 ont été revus en 2023
 <!-- /tableau -->
-
-Source : Enquêtes annuelles Formation, estimation depuis 2018, DGAFP - SDessi.
-
-Champ : Personnels civils des ministères (hors EPA sous tutelle). Pour les ministères de la Culture et la Justice, certains EPA sont intégrés tels que le musée du Louvre et l'École nationale de la magistrature.
-
-Note : les chiffres de l'année 2022 ont été revus en 2023
 
 La formation continue est destinée à maintenir ou à parfaire les compétences des agents en vue d’assurer leur adaptation immédiate au poste de travail, leur adaptation à l’évolution prévisible des métiers et le développement de leurs qualifications ou l’acquisition de nouvelles qualifications.
 
@@ -2425,19 +2394,17 @@ Les dépenses de formation comprennent les dépenses de fonctionnement, les dép
 Dépenses totales de formation professionnelle des ministères et évolution annuelle depuis 2017
 
 <!-- tableau id=p110-t140 pages=110 -->
-En Md€
+- **Titre** : En Md€
 
 |  | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ensemble des dépenses | 3,30 | 3,52 | 3,44 | 2,42 | 2,98 | 3,48 | 4,01 |
 | Evolution par rapport à l'année précédente |  | \+7% | -2% | -30% | \+23% | \+16% | \+15% |
+
+- **Source** : Enquêtes annuelles Formation, estimation depuis 2018, DGAFP - SDessi.
+- **Champ** : Personnels civils des ministères (hors EPA sous tutelle). Pour les ministères de la Culture et de la Justice, certains EPA sont intégrés tels que le musée du Louvre et l'École nationale de la magistrature.
+- **Note** : les chiffres de l'année 2022 ont été revus en 2023
 <!-- /tableau -->
-
-Source : Enquêtes annuelles Formation, estimation depuis 2018, DGAFP - SDessi.
-
-Champ : Personnels civils des ministères (hors EPA sous tutelle). Pour les ministères de la Culture et de la Justice, certains EPA sont intégrés tels que le musée du Louvre et l'École nationale de la magistrature.
-
-Note : les chiffres de l'année 2022 ont été revus en 2023
 
 ## 2. LE CENTRE NATIONAL DE LA FONCTION PUBLIQUE TERRITORIALE (CNFPT)
 
@@ -2466,7 +2433,7 @@ Pour la formation professionnelle de leurs agents publics, les collectivités te
 Depuis 2017, les employeurs territoriaux cotisent également pour leurs emplois aidés, à hauteur de 0,5 %. Toutefois, ne sont assujettis à cette cotisation que les collectivités territoriales et leurs établissements publics ayant au moins un emploi à temps complet inscrit au tableau des effectifs. Le CNFPT mutualise la cotisation formation au profit de tous les agents de la fonction publique territoriale dans la mesure où il les forme tous, quelle que soit la contribution de leur collectivité.
 
 <!-- tableau id=p112-t303 pages=112 -->
-L’évolution de la cotisation formation s’établit comme suit :
+- **Titre** : L’évolution de la cotisation formation s’établit comme suit :
 
 | Budget général – Données retraitées pour 2023 et 2024 | 2019 | 2020 |  | 2021 |  | 2022 |  | 2023 |  | 2024 |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2541,7 +2508,7 @@ Par ailleurs, l'action internationale s'est structurée autour d'une nouvelle st
 Les dépenses pédagogiques en faveur des agents hospitaliers représentent 0,5 Md€ et augmentent de 8,4 % sur un an. Une fois ajoutées les dépenses de rémunération, la dépense de formation de la fonction publique hospitalière pour ses propres agents atteint 1,1 Md€ et progresse de 5,8 % par rapport à 2022.
 
 <!-- tableau id=p115-t342 pages=115 -->
-Tableau 8. Dépenses de la fonction publique pour ses propres agents en 2022 et 2023
+- **Titre** : Tableau 8. Dépenses de la fonction publique pour ses propres agents en 2022 et 2023
 
 |  | 2022 (en M€) | 2023 (p) (en M€) | Évolution 2022 / 2023 (en %) |
 | --- | --- | --- | --- |
@@ -2688,7 +2655,7 @@ Compétences) dans les Régions et au niveau national en garantissant efficience
 2023
 
 <!-- tableau id=p121-t088 pages=121 -->
-Valeur % Valeur % Valeur % Valeur % Valeur % Valeur % Valeur % Valeur % Valeur %
+- **Titre** : Valeur % Valeur % Valeur % Valeur % Valeur % Valeur % Valeur % Valeur % Valeur %
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2998,7 +2965,7 @@ En 2024, 47 % des entrées en contrats de professionnalisation s’exercent dans
 Le nombre de contrats de professionnalisation effectués en CDD (y compris intérim) est en baisse nettement plus forte que celui pour les CDI (respectivement -26 % et -18 %) : la part de ces derniers reste minoritaire mais atteint 23 %.
 
 <!-- tableau id=p135-t685 pages=135 -->
-Tableau 2. Caractéristiques des bénéficiaires, des contrats et des employeurs pour les contrats de professionnalisation commencés dans l'année
+- **Titre** : Tableau 2. Caractéristiques des bénéficiaires, des contrats et des employeurs pour les contrats de professionnalisation commencés dans l'année
 
 | (En % sauf pour l’âge moyen) | Evolution 2022-2023 | Evolution 2023-2024 | Structure en 2023 | Structure en 2024 |
 | --- | --- | --- | --- | --- |
@@ -3133,7 +3100,7 @@ Les analyses présentées dans la suite de cette sous-partie portent sur les act
 L’enquête EFE-permet d’estimer à un peu plus de 9 millions, le nombre de salariés des entreprises et associations du secteur privé qui ont suivi au moins un cours ou stage de formation professionnelle continue dans l’année 2024, soit 44 % des salariés du privé (Tableau 1). Sur l’année, la durée moyenne de formation en cours et stages s’élève à 32 heures par salarié formé.
 
 <!-- tableau id=p139-t658 pages=139 -->
-Tableau 1. Accès des salariés à la formation professionnelle en 2023 et 2024
+- **Titre** : Tableau 1. Accès des salariés à la formation professionnelle en 2023 et 2024
 
 |  | 2023 (p) | 2024 (p) |
 | --- | --- | --- |
@@ -3148,7 +3115,7 @@ Tableau 1. Accès des salariés à la formation professionnelle en 2023 et 2024
 L’accès des salariés à la formation est toutefois fortement lié à la taille de l’entreprise (Tableau 2) : en 2024, seuls 22 % des effectifs des entreprises de moins 50 salariés ont effectué une formation dans l’année, contre 71 % dans les entreprises de 1 000 salariés ou plus. Cette hiérarchie se vérifie aussi par le passé.
 
 <!-- tableau id=p140-t415 pages=140 -->
-Tableau 2. Accès des salariés à la formation professionnelle selon la taille de l’entreprise en 2024 (p)
+- **Titre** : Tableau 2. Accès des salariés à la formation professionnelle selon la taille de l’entreprise en 2024 (p)
 
 | Répartition par taille des entreprises | Taux d'accès annuel à la formation (en %) |
 | --- | --- |
@@ -3168,7 +3135,7 @@ La proportion de salariés formés varie nettement selon le secteur d’activit�
 (21 %), caractérisée par une prépondérance de petites entreprises, ainsi que par une part plus importante de salariés peu qualifiés, ayant traditionnellement moins accès à la formation professionnelle. Inversement, l’industrie connaît un taux d’accès à la formation professionnelle important, plus de la moitié de ses effectifs bénéficient d’une formation. Le secteur tertiaire forme quant à lui 43 % de ses salariés, mais ce taux varie nettement selon les activités exercées, passant de 20 % dans l’hébergement et la restauration, secteur avec des nombreuses petites entreprises, à 75 % dans les activités financières et d’assurance, caractérisées par une forte part de cadres.
 
 <!-- tableau id=p141-t246 pages=141 -->
-Tableau 3. Accès des salariés à la formation professionnelle selon le secteur d’activité en 2024 (p)
+- **Titre** : Tableau 3. Accès des salariés à la formation professionnelle selon le secteur d’activité en 2024 (p)
 
 | Répartition par secteur d’activité | Taux d'accès annuel à la formation (en %) | Nombre moyen d'heures de formation dans l’année par salarié formé (en heures / an) |
 | --- | --- | --- |
@@ -3234,29 +3201,25 @@ En 2024, le nombre de prises en charge d’actions de formation par les OPCO dan
 
 <!-- p. 145 -->
 
-### 1. Répartition des stagiaires par catégorie professionnelle
-
 <!-- tableau id=p145-t105 pages=145 -->
-\1. Répartition des stagiaires par catégorie professionnelle
+- **Titre** : 1. Répartition des stagiaires par catégorie professionnelle
 
 |  | Ouvriers | Employés | Agents de maîtrise, techniciens et professions intermédiaires | Ingénieurs et cadres | Non répartis | Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | Part des stagiaires | 25% | 30% | 12% | 16% | 17% | 100% |
+
+- **Source** : états statistiques et financiers 2024 des OPCO Les employés (30 %) et les ouvriers (25 %) demeurent les principaux bénéficiaires, suivis par les agents de maîtrise et professions intermédiaires (12 %) et les cadres (16 %). La part non répartie (17 %) reste élevée, traduisant une couverture statistique encore incomplète. Par rapport à 2023, on observe une légère progression de la part des cadres (+1 point) et un recul de celle des employés (-11 points).
 <!-- /tableau -->
 
-Source : états statistiques et financiers 2024 des OPCO Les employés (30 %) et les ouvriers (25 %) demeurent les principaux bénéficiaires, suivis par les agents de maîtrise et professions intermédiaires (12 %) et les cadres (16 %). La part non répartie (17 %) reste élevée, traduisant une couverture statistique encore incomplète. Par rapport à 2023, on observe une légère progression de la part des cadres (+1 point) et un recul de celle des employés (-11 points).
-
-### 2. Répartition des stagiaires par âge
-
 <!-- tableau id=p145-t361 pages=145 -->
-\2. Répartition des stagiaires par âge
+- **Titre** : 2. Répartition des stagiaires par âge
 
 |  | Moins de 25 ans | De 25 à 34 ans | De 35 à 44 ans | De 45 à 50 ans | 51 et plus | Non repartis | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des stagiaires | 11% | 28% | 28% | 13% | 20% | 0% | 100% |
-<!-- /tableau -->
 
-Source : états statistiques et financiers 2024 des OPCO La structure par âge reste équilibrée : les 25-34 ans (28 %) et les 35-44 ans (28 %) constituent les principales tranches d’âge bénéficiaires. Les stagiaires de 51 ans et plus représentent 20 %, contre 18 % en 2023, confirmant une mobilisation croissante de la formation continue en seconde partie de carrière. L’intervention des OPCO au titre des contributions conventionnelles et volontaires
+- **Source** : états statistiques et financiers 2024 des OPCO La structure par âge reste équilibrée : les 25-34 ans (28 %) et les 35-44 ans (28 %) constituent les principales tranches d’âge bénéficiaires. Les stagiaires de 51 ans et plus représentent 20 %, contre 18 % en 2023, confirmant une mobilisation croissante de la formation continue en seconde partie de carrière. L’intervention des OPCO au titre des contributions conventionnelles et volontaires
+<!-- /tableau -->
 
 ## L’intervention des OPCO au titre des contributions conventionnelles
 
@@ -3309,7 +3272,7 @@ Dans le cadre du plan de relance, 280 M€ ont par ailleurs été affectés au f
 Depuis le début de la mise en œuvre du dispositif, la Délégation générale à l’Emploi et à la Formation professionnelle (DGEFP) a été destinataire de 243 textes. Sur ces 243 textes, 232 ont été étendus et un accord a fait l’objet d’u refus d’extension. En 2024, la DGEFP a reçu 29 accords de branche ou avenants ; parmi ces accords, 25 ont été analysés et étendus, les 4 restants sont en cours de traitement.
 
 <!-- tableau id=p148-t386 pages=148 -->
-Répartition des Pro-A par année
+- **Titre** : Répartition des Pro-A par année
 
 |  | Pro-A relance | Pro-A de droit commun | Nombre total de Pro-A | Montant |
 | --- | --- | --- | --- | --- |
@@ -3323,7 +3286,7 @@ Répartition des Pro-A par année
 La faible mobilisation du dispositif en 2020 était notamment liée à un retard de mise en œuvre dû à la publication tardive de textes relatifs à la Pro-A. Les secteurs de la santé, de la cohésion sociale et du commerce sont les secteurs les plus dynamiques en matière de Pro-A.
 
 <!-- tableau id=p148-t648 pages=148-149 -->
-La répartition du nombre de dossier Pro-A par opérateur de compétences est détaillée ci-après pour les années 2021 à 2023.
+- **Titre** : La répartition du nombre de dossier Pro-A par opérateur de compétences est détaillée ci-après pour les années 2021 à 2023.
 
 | OPCO | 2021 › Hors plan de relance Nombre de dossiers | 2021 › Plan de relance Nombre de dossiers | 2022 › Hors plan de relance Nombre de dossiers | 2022 › Plan de relance Nombre de dossiers | 2023 › Hors plan de relance Nombre de dossiers | 2023 › Plan de relance Nombre de dossiers |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3388,7 +3351,7 @@ La loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir p
 Pour accompagner la montée en charge du dispositif, plusieurs mesures visant la régulation des usages de la plateforme et l’amélioration de la qualité de l’offre de formation sur Mon Compte Formation ont été mises en place en 2024, en continuité avec celles initiées en 2022 et 2023. Par ailleurs, au cours de l’année 2024, la Caisse des Dépôts a poursuivi ses efforts pour doter Mon Compte Formation de nouveaux services et fonctionnalités qui sont notamment venus faciliter la co-construction des parcours de formation entre les employeurs et leurs salariés et enrichir les Passeports de compétences et de prévention. Le niveau global de dossiers CPF en 2024 apparait relativement stable par rapport à l’année 2023. Jusqu’alors, le nombre de dossiers avait tendance à diminuer au fil des ans notamment sous l’effet de différentes mesures de régulation : 2 millions de dossiers en 2021, 1,8 million en 2022 et 1,3 million en 2023. Deux formations sur trois ont été réalisées par des actifs occupés (salariés, travailleurs indépendants, etc.) et une formation sur trois par un demandeur d’emploi. L’augmentation globale du nombre de dossiers est soutenue par les demandeurs d’emploi dont le volume de dossiers a progressé de 15 % en 2024 quand celui des actifs occupés a diminué de 1 %, sous l’effet combiné de la mise en place de la participation forfaitaire obligatoire et de la part structurante des permis également pour les demandeurs d’emploi.
 
 <!-- tableau id=p153-t428 pages=153 -->
-Volume de dossiers CPF souscrits en 2024 selon le type de bénéficiaires
+- **Titre** : Volume de dossiers CPF souscrits en 2024 selon le type de bénéficiaires
 
 |  | 2024 |
 | --- | --- |
@@ -3404,7 +3367,7 @@ En réalité, le niveau global de la consommation 2024 cache des évolutions tr�
 (PFO)45.
 
 <!-- tableau id=p154-t112 pages=154 -->
-Principales caractéristiques des bénéficiaires du CPF en 2024
+- **Titre** : Principales caractéristiques des bénéficiaires du CPF en 2024
 
 | 2024 | Ensemble | Demandeurs d’emploi | Actifs occupés |
 | --- | --- | --- | --- |
@@ -3423,9 +3386,9 @@ Principales caractéristiques des bénéficiaires du CPF en 2024
 | › Bac ou brevet pro. | 22,7 % | 23,5 % | 22,2 % |
 | › Bac + 2 ou supérieur | 40,4 % | 33,0 % | 44,2 % |
 | › Non renseigné | 1,4 % | 1,7 % | 1,3 % |
-<!-- /tableau -->
 
-Source :  Caisse des dépôts et consignations rapport MCF 2024 Parmi les personnes ayant suivi une formation, les demandeurs d’emploi représentent un utilisateur sur trois et sont en moyenne plus jeunes et moins diplômés que les actifs occupés. En 2024, 54 % des bénéficiaires du CPF sont des hommes, chiffre en progression de 3 points par rapport à 2023, du fait notamment de la proportion significative de 80 % d’hommes parmi les acheteurs du permis moto (A2) (81 %). L’âge moyen des bénéficiaires du CPF est de 38,8 ans, soit une donnée relativement stable par rapport à 2023. Parmi les utilisateurs, 60 % sont âgés de moins de 40 ans dont près de la moitié entre 25 et 39 ans. Le nombre d’entrants en formation de plus de 50 ans représente quant à lui 18 %. Les demandeurs d’emploi, qui représentent un utilisateur sur trois, sont en moyenne plus jeunes et moins diplômés que les actifs occupés. En 2024, le coût moyen des formations souscrites était de 1 590 € pour 66 heures de formation en moyenne, ce qui représente une augmentation de 2 % du coût et de 5 heures de la durée par rapport à 2023. Ces évolutions découlent principalement de l’effet de l’exonération de la participation forfaitaire obligatoire des demandeurs d’emploi, dont la part relative augmente. En effet, les formations suivies par les demandeurs d’emploi sont en moyenne plus longues que celles suivies par les actifs occupés (92 heures contre 53 heures).  En outre, le coût moyen des formations suivies par les demandeurs d’emploi a augmenté de 100 € entre 2023 et 2024. Bien que le coût des formations suivies par les demandeurs d’emploi soit moins élevé que celui des formations suivies par les actifs occupés (1 530 € contre 1 620 €), cela contribue à faire progresser le coût moyen de l’ensemble des formations.
+- **Source** : Caisse des dépôts et consignations rapport MCF 2024 Parmi les personnes ayant suivi une formation, les demandeurs d’emploi représentent un utilisateur sur trois et sont en moyenne plus jeunes et moins diplômés que les actifs occupés. En 2024, 54 % des bénéficiaires du CPF sont des hommes, chiffre en progression de 3 points par rapport à 2023, du fait notamment de la proportion significative de 80 % d’hommes parmi les acheteurs du permis moto (A2) (81 %). L’âge moyen des bénéficiaires du CPF est de 38,8 ans, soit une donnée relativement stable par rapport à 2023. Parmi les utilisateurs, 60 % sont âgés de moins de 40 ans dont près de la moitié entre 25 et 39 ans. Le nombre d’entrants en formation de plus de 50 ans représente quant à lui 18 %. Les demandeurs d’emploi, qui représentent un utilisateur sur trois, sont en moyenne plus jeunes et moins diplômés que les actifs occupés. En 2024, le coût moyen des formations souscrites était de 1 590 € pour 66 heures de formation en moyenne, ce qui représente une augmentation de 2 % du coût et de 5 heures de la durée par rapport à 2023. Ces évolutions découlent principalement de l’effet de l’exonération de la participation forfaitaire obligatoire des demandeurs d’emploi, dont la part relative augmente. En effet, les formations suivies par les demandeurs d’emploi sont en moyenne plus longues que celles suivies par les actifs occupés (92 heures contre 53 heures). En outre, le coût moyen des formations suivies par les demandeurs d’emploi a augmenté de 100 € entre 2023 et 2024. Bien que le coût des formations suivies par les demandeurs d’emploi soit moins élevé que celui des formations suivies par les actifs occupés (1 530 € contre 1 620 €), cela contribue à faire progresser le coût moyen de l’ensemble des formations.
+<!-- /tableau -->
 
 [^45]: 45 Le décret n° 2024-394 du 29 avril 2024 fixe de nouvelles obligations pour l’utilisation du CPF à compter du 2 mai 2024 avec la mise en place d’une participation financière obligatoire de 100 €10 à chaque souscription d’une formation financée par le CPF. La participation est revalorisée chaque année sur l’inflation hors tabac. Certaines exceptions existent, notamment pour les demandeurs d'emploi et les formations financées par l'employeur.
 
@@ -3515,10 +3478,8 @@ Pour autant, plusieurs actions ont été engagées pour faciliter son déploieme
 
 En 2025, le positionnement du dispositif pourrait évoluer dans le cadre d’une réflexion plus large sur l’accompagnement des transitions professionnelles, en lien avec les travaux autour de la convention État-France compétences et de la réforme de la reconversion.
 
-### SYNTHESE DE LA MISE EN ŒUVRE DES TRANSITIONS COLLECTIVES EN 2024
-
 <!-- tableau id=p161-t631 pages=161-162 -->
-SYNTHESE DE LA MISE EN ŒUVRE DES TRANSITIONS COLLECTIVES EN 2024
+- **Titre** : SYNTHESE DE LA MISE EN ŒUVRE DES TRANSITIONS COLLECTIVES EN 2024
 
 | CPIR - TRANSCO | Dossiers déposés | Dossiers pris en charge | Proportion des dossiers pris en charge | Montant engagés après annulations (€) | Coût moyen |
 | --- | --- | --- | --- | --- | --- |
@@ -3575,9 +3536,9 @@ En 2024, l’enveloppe dédiée par France compétences au financement des PTP s
 | Mayotte | nc | nc | nc | nc | nc |
 | Réunion | nc | nc | nc | nc | nc |
 | TOTAL | 27 608 | 15 529 | 56% | 464 203 116 € | 29 892 € |
-<!-- /tableau -->
 
-Source : états statistiques et financiers 2024 des AT Pro L’essentiel des dépenses demeure lié à la rémunération des bénéficiaires, qui représente environ 72 % des dépenses totales, la durée des parcours de formation étant le principal facteur d’augmentation de la rémunération prise en charge. Dans le cadre des PTP, la rémunération est totalement maintenue jusqu’à deux SMIC, et maintenue à 90 % au-delà.
+- **Source** : états statistiques et financiers 2024 des AT Pro L’essentiel des dépenses demeure lié à la rémunération des bénéficiaires, qui représente environ 72 % des dépenses totales, la durée des parcours de formation étant le principal facteur d’augmentation de la rémunération prise en charge. Dans le cadre des PTP, la rémunération est totalement maintenue jusqu’à deux SMIC, et maintenue à 90 % au-delà.
+<!-- /tableau -->
 
 <!-- p. 164 -->
 
@@ -3644,7 +3605,7 @@ En 2024, hors MESR, environ 59 000 candidats ont été jugés recevables pour l�
 En 2024, comme par le passé, les principaux ministères pourvoyeurs de diplômes grâce à la VAE sont le ministère chargé de l’éducation nationale et le ministère chargé de la santé et des affaires sociales (Tableau 1). En effet, 89 % des candidats recevables et 88 % des candidats présentés visent une formation délivrée par l’un des deux ministères (respectivement 48 % et 49 % pour celui de l’éducation nationale, 41 % et 39 % pour celui de la santé et des affaires sociales). Cela s’explique par la spécificité des titres délivrés par ces deux ministères (diplôme d’aide-soignant, d’éducateur spécialisé, d’éducateur de jeunes enfants etc.), rattachés à des métiers bien définis et donc plus susceptibles de pouvoir rentrer dans une démarche de VAE.
 
 <!-- tableau id=p167-t601 pages=167-168 -->
-\1. Nombre de candidats à la VAE recevables, présentés et reçus selon le ministère certificateur de 2022 à 2024 (hors MESR)
+- **Titre** : 1. Nombre de candidats à la VAE recevables, présentés et reçus selon le ministère certificateur de 2022 à 2024 (hors MESR)
 
 |  | Nombre de candidats recevables › 2022 | Nombre de candidats recevables › 2023 | Nombre de candidats recevables › 2024 | Nombre de candidats présentés › 2022 | Nombre de candidats présentés › 2023 | Nombre de candidats présentés › 2024 | Nombre de candidats reçus (validation totale) › 2022 | Nombre de candidats reçus (validation totale) › 2023 | Nombre de candidats reçus (validation totale) › 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3658,7 +3619,7 @@ En 2024, comme par le passé, les principaux ministères pourvoyeurs de diplôme
 | Ecologie | 68 | 59 | 70 | 125* | 110* | 132* | 28 | 18 | 26 |
 | Ensemble des ministères certificateurs | 43 872 | 47 509 | 58 952 | 30 055 | 29 502 | 32 868 | 18 171 | 17 804 | 18 986 |
 
-* Des candidats présentés une année donnée peuvent avoir été recevables une année antérieure. Pour cette raison, les nombres de candidats présentés sont supérieurs aux nombres de candidats recevables en 2022, 2023 et 2024 pour le ministère de l’écologie, où le nombre de candidats recevables a fortement varié au cours du temps.
+- **Note** : * Des candidats présentés une année donnée peuvent avoir été recevables une année antérieure. Pour cette raison, les nombres de candidats présentés sont supérieurs aux nombres de candidats recevables en 2022, 2023 et 2024 pour le ministère de l’écologie, où le nombre de candidats recevables a fortement varié au cours du temps.
 <!-- /tableau -->
 
 <!-- p. 168 -->
@@ -3690,7 +3651,7 @@ Comme par le passé, quatre régions concentrent un peu plus de la moitié des c
 <!-- p. 170 -->
 
 <!-- tableau id=p170-t098 pages=170 -->
-\2. Nombre de candidats présentés et reçus à la VAE selon la région (hors MESR)
+- **Titre** : 2. Nombre de candidats présentés et reçus à la VAE selon la région (hors MESR)
 
 | Région | Présentés › 2022 | Présentés › 2023 | Présentés › 2024 | Reçus › 2022 | Reçus › 2023 | Reçus › 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3876,7 +3837,7 @@ L’exigence de qualité voulue par la loi du 5 septembre 2018 pour la liberté 
 Après une année 2019 marquée par une appropriation des nouveaux critères d’enregistrement, les années suivantes ont ainsi permis de constater une amélioration continue de la qualité des demandes d’enregistrement dans le RNCP avec une meilleure adéquation aux besoins en compétences du marché du travail.
 
 <!-- tableau id=p181-t589 pages=181-182 -->
-NOMBRE DE CERTIFICATIONS PROFESSIONNELLES ACTIVES ENREGISTREES DANS LE RNCP (AU 1ER JUILLET 2025)
+- **Titre** : NOMBRE DE CERTIFICATIONS PROFESSIONNELLES ACTIVES ENREGISTREES DANS LE RNCP (AU 1ER JUILLET 2025)
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -3952,10 +3913,8 @@ Chaque agent a suivi en moyenne 4,8 jours de formation durant l’année 2023, s
 
 ## Figure 1 : Effectifs en formation et nombre de jours de formation par ministère en
 
-## 2023
-
 <!-- tableau id=p185-t328 pages=185-186 -->
-2023
+- **Titre** : 2023
 
 | Ministère | Formation statutaire › Effectifs en formation | Formation statutaire › Nombre de jours | Formation statutaire › Nombre moyen de jours par agent(1) | Formation non statutaire › Effectifs en formation | Formation non statutaire › Nombre de jours | Formation non statutaire › Nombre moyen de jours par agent(1) | Ensemble › Effectifs en formation | Ensemble › Nombre de jours | Ensemble › Nombre moyen de jours par agent(1) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4049,10 +4008,8 @@ Le nombre moyen de jours passés en formation statutaire s’élève en 2023 à 
 
 <!-- p. 188 -->
 
-## Lecture : En 2023, les hommes de catégorie B ont suivi en moyenne 9,8 jours de formation professionnelle, dont 5,9 jours pour de la formation statutaire et 3,9 jours pour la formation non statutaire.
-
 <!-- tableau id=p188-t159 pages=188 -->
-Lecture : En 2023, les hommes de catégorie B ont suivi en moyenne 9,8 jours de formation professionnelle, dont 5,9 jours pour de la formation statutaire et 3,9 jours pour la formation non statutaire.
+- **Titre** : Lecture : En 2023, les hommes de catégorie B ont suivi en moyenne 9,8 jours de formation professionnelle, dont 5,9 jours pour de la formation statutaire et 3,9 jours pour la formation non statutaire.
 
 |  |  | Formation statutaire › Nombre de jours | Formation statutaire › Nombre moyen de jours par agent | Formation non statutaire › Nombre de jours | Formation non statutaire › Nombre moyen de jours par agent | Ensemble › Nombre de jours | Ensemble › Nombre moyen de jours par agent |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4081,7 +4038,7 @@ Il existe plusieurs dispositifs de formation non statutaire. La formation contin
 ## Figure 3 : Nombre moyen de jours de formation non statutaire par agent selon le dispositif et la catégorie hiérarchique en 2023
 
 <!-- tableau id=p189-t131 pages=189 -->
-En nombre de jours
+- **Titre** : En nombre de jours
 
 |  | Catégorie A | Catégorie B | Catégorie C et ouvriers d’État | Ensemble des personnels | Répartition par dispositif |
 | --- | --- | --- | --- | --- | --- |
@@ -4167,10 +4124,8 @@ Le compte personnel de formation (CPF)52 est entré en vigueur au 1er janvier 20
 
 En 2023, hors ministères de l’Enseignement supérieur et de la Recherche, de l’Europe et des Affaires étrangères, de l’Agriculture et de la Souveraineté alimentaire, 6 150 stagiaires ont bénéficié de ce dispositif pour près de 52 000 jours de formation.
 
-## Figure 5 : Effectifs en formation et nombre de jours suivis dans le cadre du compte personnel de formation par ministère en 2023
-
 <!-- tableau id=p190-t660 pages=190-191 -->
-Figure 5 : Effectifs en formation et nombre de jours suivis dans le cadre du compte personnel de formation par ministère en 2023
+- **Titre** : Figure 5 : Effectifs en formation et nombre de jours suivis dans le cadre du compte personnel de formation par ministère en 2023
 
 | Ministère | Effectifs en formation | Nombre de jours en formation |
 | --- | --- | --- |
@@ -4419,14 +4374,14 @@ DONNÉES STATISTIQUES COMPLÉMENTAIRES
 | Emplois aidés | 32 508 | 23 725 | 23 131 | 0,92% |  |
 | Autres | 66 764 | 59 828 | 40 620 | 1,62% |  |
 | Total | 2 124 005 | 2 556 593 | 2 514 140 | 100,00% |  |
-<!-- /tableau -->
 
-Source : rapport d’activité du CNFPT, INSEE, données SIASP au 31 décembre 2017 (retraitement CNFPT), Observatoire de l'emploi, des métiers et des compétences de la FPT du CNFPT. Autres : titulaires sans filière, contractuels, emplois aidés, inconnus Les filières des agents ne sont pas systématiquement renseignées par les collectivités dans le système d’inscription en ligne des formations du CNFPT. Pour 27% des titulaires il n’est pas possible de connaitre la filière avec précision, c’est pourquoi la part des filières en JFS semble en dessous de la part des filières dans les effectifs territoriaux. Répartition de l’activité en JFS par catégorie d’agents (source : Rapport d’activité 2024) :
+- **Source** : rapport d’activité du CNFPT, INSEE, données SIASP au 31 décembre 2017 (retraitement CNFPT), Observatoire de l'emploi, des métiers et des compétences de la FPT du CNFPT. Autres : titulaires sans filière, contractuels, emplois aidés, inconnus Les filières des agents ne sont pas systématiquement renseignées par les collectivités dans le système d’inscription en ligne des formations du CNFPT. Pour 27% des titulaires il n’est pas possible de connaitre la filière avec précision, c’est pourquoi la part des filières en JFS semble en dessous de la part des filières dans les effectifs territoriaux. Répartition de l’activité en JFS par catégorie d’agents (source : Rapport d’activité 2024) :
+<!-- /tableau -->
 
 <!-- p. 203 -->
 
 <!-- tableau id=p203-t380 pages=203 -->
-Répartition de l’activité de formation 2024 par type de collectivité (source : rapport d’activité 2024)
+- **Titre** : Répartition de l’activité de formation 2024 par type de collectivité (source : rapport d’activité 2024)
 
 |  | Conseils régionaux | Conseils Départementaux | Communes | EPCI | SDIS | Autres FPT | Hors FPT total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4512,10 +4467,8 @@ Les études promotionnelles permettent d’accéder à 31 diplômes et certifica
 
 En 2023, 22 891 études promotionnelles sont financées par l’ANFH pour un total de 573 M€ tous fonds confondus (incluant les EP financées sur des fonds mutualisés pour des agents de l’AP-HP). Le nombre de nouveaux dossiers reste stable en 2023 s’établissant à 9 817. En outre, des EP sont financées sur des fonds propres de l’AP-HP.
 
-### Contribution de chaque fonds au financement des études promotionnelles (EP) :
-
 <!-- tableau id=p208-t210 pages=208 -->
-Contribution de chaque fonds au financement des études promotionnelles (EP) :
+- **Titre** : Contribution de chaque fonds au financement des études promotionnelles (EP) :
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -4648,7 +4601,7 @@ autres que les Régions. (5) Le Conseil régional de Martinique délègue la qua
 <!-- p. 215 -->
 
 <!-- tableau id=p215-t126 pages=215 -->
-Tableau 2 : Caractéristiques des personnes et des formations pour les entrées en formation (hors CPF non cofinancé par France travail) en 2023 et 2024
+- **Titre** : Tableau 2 : Caractéristiques des personnes et des formations pour les entrées en formation (hors CPF non cofinancé par France travail) en 2023 et 2024
 
 |  | 2023 | 2024 |
 | --- | --- | --- |
@@ -4671,9 +4624,9 @@ Tableau 2 : Caractéristiques des personnes et des formations pour les entrées 
 | › 6 mois et plus | 24% | 25% |
 | › en moyenne (en mois) | 4,3 | 4,4 |
 | Ensemble | 100% | 100% |
-<!-- /tableau -->
 
-Champ : entrées en formation des personnes en recherche d’emploi ayant débuté une formation en 2023 ou 2024, hors formations CPF non cofinancées par France Travail. France métropolitaine + DROM. Sources : Dares, Brest. En 2024, les caractéristiques des personnes en recherche d’emploi entrées en formation professionnelle sont très proches de celles observées depuis 2021 : près d’un quart des entrées sont le fait de personnes âgées de 45 ans ou plus, un peu plus de la moitié des stagiaires n’ont pas le baccalauréat. Pour la première fois depuis 2019, la répartition femmes-hommes s’équilibre alors qu’elle était précédemment en faveur des femmes.
+- **Champ** : entrées en formation des personnes en recherche d’emploi ayant débuté une formation en 2023 ou 2024, hors formations CPF non cofinancées par France Travail. France métropolitaine + DROM. Sources : Dares, Brest. En 2024, les caractéristiques des personnes en recherche d’emploi entrées en formation professionnelle sont très proches de celles observées depuis 2021 : près d’un quart des entrées sont le fait de personnes âgées de 45 ans ou plus, un peu plus de la moitié des stagiaires n’ont pas le baccalauréat. Pour la première fois depuis 2019, la répartition femmes-hommes s’équilibre alors qu’elle était précédemment en faveur des femmes.
+<!-- /tableau -->
 
 ## Sources et méthodes
 
@@ -4750,7 +4703,7 @@ En 2024, en France, les Conseils régionaux ont commandité 321 400 stages de fo
 Des différences entre régions existent, avec notamment un poids des jeunes dans les entrées en formation commanditées par les régions plus élevé à Mayotte (50 %), à la Réunion (48 %), ou en Provence-Alpes-Côte d’Azur (45 %).
 
 <!-- tableau id=p219-t413 pages=219 -->
-Tableau : Entrées en formation, ensemble des stagiaires et jeunes de moins de 26 ans, commandées par les Conseils régionaux en 2024
+- **Titre** : Tableau : Entrées en formation, ensemble des stagiaires et jeunes de moins de 26 ans, commandées par les Conseils régionaux en 2024
 
 |  | Ensemble des entrées (1) | Entrées de personnes de moins de 26 ans (2) | Part des moins de 26 ans dans les entrées (3) = (2)/(1) |
 | --- | --- | --- | --- |
@@ -4977,10 +4930,8 @@ En prévoyant une dotation financière spécifique pour la mise en œuvre du CEP
 
 <!-- p. 229 -->
 
-## France compétences organise et finance le CEP à destination des actifs occupés
-
 <!-- tableau id=p229-t104 pages=229 -->
-France compétences organise et finance le CEP à destination des actifs occupés
+- **Titre** : France compétences organise et finance le CEP à destination des actifs occupés
 
 | Année | Montants engagés | Nombre d’entrées en CEP |
 | --- | --- | --- |
@@ -4989,18 +4940,16 @@ France compétences organise et finance le CEP à destination des actifs occupé
 | 2022 | 68,07 M€ | 155 709 |
 | 2023 | 72,99 M€ | 176 288 |
 | 2024 | 90,96 M€ | 190 488 |
-<!-- /tableau -->
 
-Source : France compétences, comptes annuels (montants engagés), EVOL (entrées en CEP)
+- **Source** : France compétences, comptes annuels (montants engagés), EVOL (entrées en CEP)
+<!-- /tableau -->
 
 ## 1.2. En 2024, 3,37 millions d’entrées en CEP, en hausse de 4% par rapport à 2023
 
 Le suivi de la mise en œuvre du CEP tous opérateurs est assuré par France compétences au niveau national et par chaque association Transitions Pro au niveau régional. Ces dernières produisent chaque année un rapport qui fait l’objet d’une présentation devant le Comité régional de l'emploi, de la formation et de l'orientation professionnelles (CREFOP) de leur région. Pour assurer le suivi national, France compétences exploite les données partagées par les organismes chargés du conseil en évolution professionnelle dans les conditions prévues à l'article L. 6353-10 du code du travail62.
 
-## Nouvelles entrées en CEP au cours de l’année 2024
-
 <!-- tableau id=p229-t449 pages=229-230 -->
-Nouvelles entrées en CEP au cours de l’année 2024
+- **Titre** : Nouvelles entrées en CEP au cours de l’année 2024
 
 | Région | Nombre d’entrées en CEP en 2024 |
 | --- | --- |
@@ -5038,10 +4987,8 @@ Source : AGORA (extraction au 27/05/2024 pour 2023, au 01/04/2025 pour 2024), I-
 
 La situation des publics à l’égard du marché du travail a également une incidence sur l’opérateur chargé de leur prise en charge dans le cadre d’un conseil en évolution professionnelle. Ainsi, au sein du Service public de l’emploi (France travail, réseau des Cap emploi et réseau des Missions locales), le CEP est essentiellement délivré à des personnes en recherche d’emploi, tandis que tous les publics accueillis par un opérateur Avenir Actifs mandaté par France compétences sont en activité à l’entrée en CEP.
 
-## Situation des publics au regard du marché du travail déclarée à l’entrée en CEP en 2024
-
 <!-- tableau id=p230-t455 pages=230 -->
-Situation des publics au regard du marché du travail déclarée à l’entrée en CEP en 2024
+- **Titre** : Situation des publics au regard du marché du travail déclarée à l’entrée en CEP en 2024
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -5210,7 +5157,7 @@ Elles assurent également un accompagnement vers la formation initiale et concou
 <!-- p. 239 -->
 
 <!-- tableau id=p239-t096 pages=239 -->
-416 933 jeunes ont été accueillis pour la première fois par les missions locales en 2024
+- **Titre** : 416 933 jeunes ont été accueillis pour la première fois par les missions locales en 2024
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5249,10 +5196,8 @@ Un jeune accompagné dans ce cadre peut se voir accorder, en fonction de sa situ
 
 Entre le 1er janvier 2017, date d’entrée en vigueur du PACEA et le 15 juillet 2025, 2 187 405 jeunes sont entrés en PACEA (dont 242 508 en 2024). En 2025, 64 % des jeunes en PACEA ont un niveau inférieur ou égal au niveau 3 (CAP), 17 % des jeunes sont issus des QPV et 13 % des ZRR.
 
-## Tableau 2 : nombre de jeunes en PACEA entre 2018 et 2023
-
 <!-- tableau id=p240-t516 pages=240 -->
-Tableau 2 : nombre de jeunes en PACEA entre 2018 et 2023
+- **Titre** : Tableau 2 : nombre de jeunes en PACEA entre 2018 et 2023
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5322,10 +5267,8 @@ L’intervention financière de l’Etat, qui représente en moyenne 28%66 du bu
 
 De 2018 à 2022, en application de l’instruction relative au développement des écoles de la deuxième chance dans le cadre du plan d’investissement dans les compétences (PIC), des crédits ont été spécifiquement mobilisés pour le développement des E2C. En 2023, ce soutien aux projets de développement s’est prolongé – hors PIC - afin de poursuivre les extensions de capacités d’accueil ainsi que l’ouverture de nouveaux sites Ces financements ont permis l’ouverture de 4 nouvelles E2C et l’ouverture de 17 nouveaux sites en 2024. Avec l’objectif de maintenir les parcours existants, 31,5 M€ sont inscrits en PLF 2026 sur le programme 102 en autorisations d’engagement et en crédits de paiement.
 
-## Tableau 4 : Bilan d’activité et des résultats
-
 <!-- tableau id=p243-t270 pages=243 -->
-Tableau 4 : Bilan d’activité et des résultats
+- **Titre** : Tableau 4 : Bilan d’activité et des résultats
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5373,10 +5316,8 @@ Ces résultats se traduisent également par la délivrance de 7 373 certificatio
 
 ## Tableau 5 - Evolution des indicateurs de performance du COP (résultats des années
 
-## 2018 à 2024)
-
 <!-- tableau id=p245-t114 pages=245 -->
-2018 à 2024)
+- **Titre** : 2018 à 2024)
 
 | Orientations stratégiques | Indicateurs de performance | Résultats 2018 | Résultats 2019 | Résultats 2020 | Résultats 2021 | Résultats 2022 | Résultats 2023 | Résultats 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5463,7 +5404,7 @@ Le chiffre d’affaires global des organismes de formation stagne par rapport à
 Opco au titre de l’apprentissage qui portent cette hausse (+0,4 Md€, soit + 4 % sur un an). Ces derniers représentent 29 % du chiffre d’affaires total des organismes de formation en 2024, une part assez proche de celle observée en 2023 (Graphique 1b).
 
 <!-- tableau id=p250-t560 pages=250-251 -->
-Tableau 1 : Effectif et chiffre d’affaires des organismes de formation en 2023 et 2024
+- **Titre** : Tableau 1 : Effectif et chiffre d’affaires des organismes de formation en 2023 et 2024
 
 |  | Effectif › 2023 | Effectif › 2024 ** (p) | Chiffre d'Affaires (en M€) › 2023 | Chiffre d'Affaires (en M€) › 2024 (p) |
 | --- | --- | --- | --- | --- |
@@ -5602,7 +5543,7 @@ Plus généralement, sur l’ensemble des organismes de formation, plus de la mo
 La taille de l’organisme de formation semble être un facteur important : les organismes ayant plus d’un salarié ou d’un formateur interne jouent moins souvent le rôle de sous- traitant et sont plus souvent donneurs d’ordres que les organismes avec au plus un salarié ou un formateur.
 
 <!-- tableau id=p254-t558 pages=254-255 -->
-Tableau 3 : Recours et activité de sous-traitance des organismes de formation (en %)
+- **Titre** : Tableau 3 : Recours et activité de sous-traitance des organismes de formation (en %)
 
 |  | Part des organismes sous-traitant une partie de leur activité de formation › 2023 | Part des organismes sous-traitant une partie de leur activité de formation › 2024 **(p) | Part des organismes ayant été sous-traitants › 2023 | Part des organismes ayant été sous-traitants › 2024 ** (p) | Répartition des organismes sous-traitants selon leur statut juridique › 2023 | Répartition des organismes sous-traitants selon leur statut juridique › 2024 ** (p) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5712,7 +5653,7 @@ Graphique 2 : Nombre d’entrées en formations entre 1999 et 2024, hors apprent
 <!-- p. 257 -->
 
 <!-- tableau id=p257-t116 pages=257 -->
-Tableau 5 : Les entrées en formation certifiantes selon la certification préparée en 2024*, y compris apprentissage
+- **Titre** : Tableau 5 : Les entrées en formation certifiantes selon la certification préparée en 2024*, y compris apprentissage
 
 | Formations visant… | Formations dispensées par un organisme de formation (en milliers) › Individuels › Au plus un salarié et/ou un formateur | Formations dispensées par un organisme de formation (en milliers) › Individuels › Plus d'un salarié ou un formateur | Formations dispensées par un organisme de formation (en milliers) › Individuels › Ensemble | Formations dispensées par un organisme de formation (en milliers) › Privé à but lucratif › Au plus un salarié et/ou un formateur | Formations dispensées par un organisme de formation (en milliers) › Privé à but lucratif › Plus d'un salarié ou un formateur | Formations dispensées par un organisme de formation (en milliers) › Privé à but lucratif › Ensemble | Formations dispensées par un organisme de formation (en milliers) › Privé à but non lucratif | Formations dispensées par un organisme de formation (en milliers) › Public et parapublic | Formations dispensées par un organisme de formation (en milliers) › Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6325,7 +6266,7 @@ Formation professionnelle
 ### Contribution par catégorie d’effectifs d’entreprises
 
 <!-- tableau id=p285-t221 pages=285 -->
-En M€
+- **Titre** : En M€
 
 |  | moins | de 11 | de 20 | de 50 à | de 200 à | de 250 | de 500 à | 2 000 et | Non |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6336,9 +6277,9 @@ En M€
 | Part de chaque catégorie en % | 13% | 6% | 12% | 18% | 3% | 9% | 16% | 22% | 1% | 100% |
 | Contribution au financement du CPF des CDD | 66 | 22 | 40 | 57 | 8 | 25 | 46 | 39 | 3 | 306 |
 | CSA |  |  |  |  |  | 52,1 | 59,2 | 42,8 | 1,2 | 155,3 |
-<!-- /tableau -->
 
-Source : France compétences, montants collectés par les caisses de la MSA et montants dus aux Urssaf déduction faite d’un taux de non-recouvrement de 0, 8 % et avant frais de recouvrement URSSAF. Depuis le 1er janvier 2022, les URSSAF et Caisses de la Mutualité sociale agricole recouvrent les contributions légales de formation professionnelle et de l’alternance. La contribution unique de formation professionnelle et de l’alternance – CUFPA - (10,6 Md€) : La CUFPA est composée de la contribution de formation professionnelle et de la part principale de la taxe d’apprentissage. Le montant total de la CUFPA (contribution de formation professionnelle + part principale de la taxe d’apprentissage) s’est élevé à 10,66 Md€ en 2024, en progression de +4,5 % par rapport à 2023 (10,2 Md€).
+- **Source** : France compétences, montants collectés par les caisses de la MSA et montants dus aux Urssaf déduction faite d’un taux de non-recouvrement de 0, 8 % et avant frais de recouvrement URSSAF. Depuis le 1er janvier 2022, les URSSAF et Caisses de la Mutualité sociale agricole recouvrent les contributions légales de formation professionnelle et de l’alternance. La contribution unique de formation professionnelle et de l’alternance – CUFPA - (10,6 Md€) : La CUFPA est composée de la contribution de formation professionnelle et de la part principale de la taxe d’apprentissage. Le montant total de la CUFPA (contribution de formation professionnelle + part principale de la taxe d’apprentissage) s’est élevé à 10,66 Md€ en 2024, en progression de +4,5 % par rapport à 2023 (10,2 Md€).
+<!-- /tableau -->
 
 - Contribution à la formation professionnelle (CFP) : La CFP atteint 6,8 Md€, contre 6,5 Md€ en 2023, soit une hausse de +4,6 %. Elle repose sur un taux de 0,55 % pour les entreprises de moins de 11 salariés et 1 % pour celles de 11 salariés et plus.
 

@@ -70,10 +70,8 @@ La divulgation prématurée, par quelque personne que ce soit, des présentes ob
 
 ## Synthèse
 
-###### Données synthétiques de la mission en 2018
-
 <!-- tableau id=p004-t241 pages=4 -->
-Données synthétiques de la mission en 2018
+- **Titre** : Données synthétiques de la mission en 2018
 
 | Crédits de paiement en LFI : 27,7 Md€ | 15 dépenses fiscales à titre principal : 7Md€ dont 6 Md€ pour le crédit d’impôt en faveur de la recherche | PIA : 1,1 Md€ |
 | --- | --- | --- |
@@ -142,10 +140,8 @@ Les principales critiques effectuées par la Cour sur la démarche de performanc
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
 
-## SUIVI DES RECOMMANDATIONS FORMULEES AU TITRE DE L’EXERCICE 2017
-
 <!-- tableau id=p008-t258 pages=8-10 -->
-SUIVI DES RECOMMANDATIONS FORMULEES AU TITRE DE L’EXERCICE 2017
+- **Titre** : SUIVI DES RECOMMANDATIONS FORMULEES AU TITRE DE L’EXERCICE 2017
 
 | N° 2017 | Recommandation formulée au sein de la note d’exécution budgétaire 2017 | Réponse de l’administration/Observations de la Cour | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- |
@@ -259,17 +255,15 @@ Introduction ...................................................................
 
 La mission interministérielle Recherche et enseignement supérieur (MIRES) comprend en 2018 neuf programmes rattachés à six ministères, Quatre programmes relèvent du ministère de l’enseignement supérieur, de la recherche et de l’innovation (MESRI) : le programme 150- Formations supérieures et recherche universitaire, le programme 231- Vie étudiante, le programme 172-.Recherches scientifiques et technologiques pluridisciplinaires, et le programme 193- Recherche spatiale. Le programme 142- Enseignement supérieur et recherche agricoles est rattaché au ministère de l’agriculture et de l’alimentation, le programme 186- Recherche culturelle et scientifique est rattaché au ministère de la culture, le programme 190- Recherche dans les domaines de l’énergie, du développement et de la mobilité durables au ministère de la transition écologique et solidaire, le programme 191- Recherche duale (civile et militaire) au ministère des armées et le programme 192- Recherche et enseignement supérieur en matière économique et industrielle au ministère de l’économie et des finances.
 
-###### Graphique n° 2 : Répartition des crédits au sein des programmes de la MIRES (LFI 2018)
-
 <!-- tableau id=p018-t460 pages=18 -->
-Graphique n° 2 :  Répartition des crédits au sein des programmes de la MIRES (LFI 2018)
+- **Titre** : Graphique n° 2 :  Répartition des crédits au sein des programmes de la MIRES (LFI 2018)
 
 |  |
 | --- |
 | P150 P231 P172 P193 P190 P192 P191 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Son architecture budgétaire est simplifiée, depuis 2014, par la fusion du programme 187 - Recherche dans les domaines de l’énergie, du développement et de l’aménagement durable, et du programme 172 - Recherches scientifiques et technologiques pluridisciplinaires. Elle n’a pas été modifiée par rapport à 2017.
 
@@ -552,18 +546,16 @@ En loi de finances rectificative, les seules ouvertures de crédits sont les sui
 
 ###### 1.2.2.1 Sur les programmes 150 et 231
 
-###### Tableau n° 1 : Données d’exécution des programmes 150 et 231 (données indicatives)
-
 <!-- tableau id=p033-t429 pages=33 -->
-Tableau n° 1 : Données d’exécution des programmes 150 et 231 (données indicatives)
+- **Titre** : Tableau n° 1 : Données d’exécution des programmes 150 et 231 (données indicatives)
 
 |  | masse des crédits | réserve | dégels | annulations | ouvertures en LFR | exécution totale | réserve fin de gestion |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | P 150 | 13 435 178 856 € | 65 228 323 € | 17 026 250 € | 45 636 311 € | 20 120 101 € | 13 404 384 946 € | 9 032 543 € |
 | › P 231 | 2 698 860 888 € | 76 685 639 € | 20 302 876 € | 56 382 763 € |  | 2 650 574 099 € |  |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de données du Rprog et de Chorus. Note : certains mouvements (reports, transferts) ne sont pas ici indiqués.
+- **Source** : Cour des comptes à partir de données du Rprog et de Chorus. Note : certains mouvements (reports, transferts) ne sont pas ici indiqués.
+<!-- /tableau -->
 
 Les modalités de constitution de la réserve de précaution pour les programmes sous responsabilité du MESRI, s’inscrivent dans la continuité des années précédentes, avec des modalités dérogatoires aux règles de droit commun 8.
 
@@ -620,20 +612,17 @@ Concernant le programme 231, la loi de finances rectificatives a annulé 56,38 M
 
 ###### 1.2.2.2 Programmes 172 et 193
 
-###### Tableau n° 2 : Données d’exécution des programmes 172 et 193 (données indicatives)
-
 <!-- tableau id=p036-t471 pages=36 -->
-Tableau n° 2 : Données d’exécution des programmes 172 et 193 (données indicatives)
+- **Titre** : Tableau n° 2 : Données d’exécution des programmes 172 et 193 (données indicatives)
 
 | Programme | Crédits (CP) | Réserve taux normé | \+Ouvertures/ reports/tra | Dégels | Annulations | Redéploiements | Exécution |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | P172 | 6 766 603 666 | -97 812 480 | 21 000 000 | 3 000 000 | 93 612 480 | 59 758 488 | 6 696 858 583 |
 | P193 | 1 618 103 753 | -46 049 298 |  | 26 810 124 | 20 439 174 | 3 632 639 | 1 597 664 579 |
+
+- **Source** : Cour des comptes à partir de données du Rprog et de Chorus. Note : certains mouvements (reports, transferts) ne sont pas ici indiqués.
+- **Note** : La loi de finances rectificative pour 2018 a opéré une contraction entre les annulations du programme 172 et l’ouverture de 21 M€ qui correspond à un redéploiement de crédit concernant l’action PIA Microcarb. Il en résulte une annulation nette en LFR de 72 612 480€ (CP).
 <!-- /tableau -->
-
-Source : Cour des comptes à partir de données du Rprog et de Chorus. Note : certains mouvements (reports, transferts) ne sont pas ici indiqués.
-
-NB : La loi de finances rectificative pour 2018 a opéré une contraction entre les annulations du programme 172 et l’ouverture de 21 M€ qui correspond à un redéploiement de crédit concernant l’action PIA Microcarb. Il en résulte une annulation nette en LFR de 72 612 480€ (CP).
 
 ###### La constitution d’une « marge de gestion » en majorité à partir des crédits de l’ANR
 
@@ -672,17 +661,15 @@ Le reste de la « marge de gestion » a principalement bénéficié aux EPST (CN
 
 Le tableau ci-après présente synthétiquement l’exécution des CP du programme.
 
-###### Tableau n° 3 : Principaux mouvements de crédits du programme 190 (CP en M€)
-
 <!-- tableau id=p039-t263 pages=39 -->
-Tableau n° 3 : Principaux mouvements de crédits du programme 190 (CP en M€)
+- **Titre** : Tableau n° 3 : Principaux mouvements de crédits du programme 190 (CP en M€)
 
 | Crédits votés en M€ (CP) | Réserve taux normé | Ouvertures en gestion | Dégels | Annulations | Redéploiements | Exécution |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 734,15 | 36,46 | 0,00 | 22,20 | 14,26 |  | 1 717,52 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de données du Rprog et de Chorus. Note : certains mouvements (reports, transferts) ne sont pas ici indiqués.
+- **Source** : Cour des comptes à partir de données du Rprog et de Chorus. Note : certains mouvements (reports, transferts) ne sont pas ici indiqués.
+<!-- /tableau -->
 
 Les principaux mouvements de crédits effectués par voie législative et réglementaire sur le programme, sont présentés en annexe.
 
@@ -701,17 +688,15 @@ Le schéma de fin de gestion s’est traduit en LFR de décembre 2018, uniquemen
 
 Le tableau ci-après présente synthétiquement l’exécution des CP du programme.
 
-###### Tableau n° 4 : Principaux mouvements de crédits du programme (CP en M€)
-
 <!-- tableau id=p040-t348 pages=40 -->
-Tableau n° 4 : Principaux mouvements de crédits du programme (CP en M€)
+- **Titre** : Tableau n° 4 : Principaux mouvements de crédits du programme (CP en M€)
 
 | Crédits votés en M€ (CP) | Réserve taux normé | Ouvertures en gestion | Dégels | Annulations | Redéploiements / fongibilité | Exécution |
 | --- | --- | --- | --- | --- | --- | --- |
 | 111,88 | 1,97 | 0,00 | 0,00 | 1,97 | 2,2(*) | 110,89 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de données du Rprog et de Chorus.  Note : certains mouvements (reports, transferts) ne sont pas ici indiqués. (*) Le montant indiqué en « redéploiements » correspond à la reventilation d’une partie du moindre gel de la SCSP d’Universience (T3) vers ses dotations en fonds propres (T7) par fongibilité.
+- **Source** : Cour des comptes à partir de données du Rprog et de Chorus. Note : certains mouvements (reports, transferts) ne sont pas ici indiqués. (*) Le montant indiqué en « redéploiements » correspond à la reventilation d’une partie du moindre gel de la SCSP d’Universience (T3) vers ses dotations en fonds propres (T7) par fongibilité.
+<!-- /tableau -->
 
 La description des principaux mouvements de crédits figure en annexe. On note que le reliquat de réserve du programme 186 a servi à gager les annulations opérées en LFR à hauteur de 2 M€ en AE et CP. Le montant des reports de la gestion 2017 vers la gestion 2018 pour le programme 186, qui est de 1,37 M€ en AE et 1,27 M€ en CP, concerne en majorité des crédits de fonds de concours (FDC). Les reports sur l’exercice 2019 sont estimés à 1,95 M€ en AE et 1,93 M€ en CP, principalement au titre de FDC, en continuité avec l’année précédente.
 
@@ -795,7 +780,7 @@ Concernant le programme 150, un plan de « création de 5000 postes dans l’ens
 Le ministère a procédé, sur la période 2013-2017, à une enquête adressée à l’ensemble des établissements bénéficiaires (pour un taux de participation de 75 %, soit un périmètre de 3 858 emplois notifiés). Au regard des résultats de l’enquête, 74% des emplois notifiés aux établissements ont été déclarés mis au recrutement la première année, soit 2 851 ETP. Le ministère procède par extrapolation pour estimer que 3 600 emplois auraient pu être créés sur la période 2013-2017 mais n’est pas en mesure de fournir un bilan précis du nombre de recrutements effectués. Les établissements ont en effet pu utiliser une partie des fonds alloués pour financer d’autres postes, notamment les évolutions automatiques de masse salariale, sans procéder à de nouveaux recrutements en fonction de leurs enjeux propres de pilotage de leur masse salariale.
 
 <!-- tableau id=p045-t420 pages=45 -->
-Tableau - Plan 5 000 emplois : fonds alloués par le ministère
+- **Titre** : Tableau - Plan 5 000 emplois : fonds alloués par le ministère
 
 |  | allocation théorique d'emplois | estimation masse salariale supplémentaire | allocation théorique cumulée | cumul estimé de masse salariale |
 | --- | --- | --- | --- | --- |
@@ -804,9 +789,9 @@ Tableau - Plan 5 000 emplois : fonds alloués par le ministère
 | › 2015 | 968 | 57 818 640 € | 2894 | 169 713 840 € |
 | › 2016 | 948 | 56 624 040 € | 3842 | 226 337 880 € |
 | 2017 | 973 | 58 786 714 € | 4815 | 285 124 594 € |
-<!-- /tableau -->
 
-Source : MESRI en réponse à la Cour
+- **Source** : MESRI en réponse à la Cour
+<!-- /tableau -->
 
 La Cour relève qu’un tel plan de création d’emplois ne peut être qu’un dispositif incitatif au regard de l’autonomie des établissements.
 
@@ -847,10 +832,8 @@ La cartographie des aides directes de ce programme a sensiblement évolué depui
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
 
-###### Tableau n° 5 : Principaux dispositifs d’intervention du programme 231
-
 <!-- tableau id=p048-t194 pages=48 -->
-Tableau n° 5 :  Principaux dispositifs d’intervention du programme 231
+- **Titre** : Tableau n° 5 :  Principaux dispositifs d’intervention du programme 231
 
 | (en M €) | Evolution | LFI 2017 | Dépenses constatées | Écart | LFI 2018 | Exécution | Écart |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -859,9 +842,9 @@ Tableau n° 5 :  Principaux dispositifs d’intervention du programme 231
 | Aides à la recherche du premier emploi ARPE | Créé par la loi du 8 août 2016 et mise en place à compter de la rentrée 2016. | 58 | 33,66 | -24,34 | 43 | 21,01 | -21,99 |
 | Aides à la mobilité master | Mise en œuvre à la rentrée 2017. | 0 | 6 | 6 | 2,05 | 7 | 4,95 |
 | Grande école du numérique | Mise en œuvre à la rentrée 2017. S’adresse, sous conditions de ressources, aux étudiants poursuivant une formation labellisée GEN et non financés par ailleurs. | 0 | 1,5 | 1,5 | 2 | 2,4 | 0,4 |
-<!-- /tableau -->
 
-Source : Cour des comptes et données 2018 MESRI – hors aides à la mobilité, aides spécifiques, fonds de garantie.
+- **Source** : Cour des comptes et données 2018 MESRI – hors aides à la mobilité, aides spécifiques, fonds de garantie.
+<!-- /tableau -->
 
 Comme en 2017, les crédits inscrits en LFI ont couvert les dépenses d’aides directes. Les dépenses exécutées sont en effet inférieures de 2 % aux crédits inscrits en LFI (soit 44 M €). A l’instar de l’année précédente, l’écart positif repose :
 
@@ -1005,10 +988,8 @@ Pour l’ENSCI et le LNE, la diminution a été amortie par le fait que leurs do
 
 Les charges à payer sont, pour les programmes MESRI, légèrement inférieure au niveau de 2017. Les restes à payer suivent la même tendance à l’exception de ceux du programme 150, qui progressent. Ils concernent principalement les partenariats public-privé (728,165 M€) et les opérations de construction (maîtrise d'ouvrage de l’État ou opérateurs) des rectorats au titre des CPER (372,897 M€). Les autorisations d’engagement affectées non engagées (AENE) sont portées par les programmes 150 et 231, pour des opérations de constructions ou de réhabilitation, CPER et hors CPER.
 
-###### Tableau n° 6 : Écart entre l’exécution et la LPFP
-
 <!-- tableau id=p056-t405 pages=56 -->
-Tableau n° 6 : Écart entre l’exécution et la LPFP
+- **Titre** : Tableau n° 6 : Écart entre l’exécution et la LPFP
 
 | En CP (€) | Total |
 | --- | --- |
@@ -1020,9 +1001,9 @@ Tableau n° 6 : Écart entre l’exécution et la LPFP
 | Contribution de la mission au CAS pensions (e) | 263 219 715 |
 | Exécution 2018 hors fonds de concours et pensions (II = c-d-e) | 26 936 910 162 |
 | Écart LPFP-Exécution (III=I-II) | 357 368 905 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données des ministères, hors programmes 191 et 186.
+- **Source** : Cour des comptes d’après les données des ministères, hors programmes 191 et 186.
+<!-- /tableau -->
 
 La norme de dépense est respectée en exécution pour les programmes étudiés, l’exécution étant inférieure de 357 M€ à la norme.
 
@@ -1165,10 +1146,8 @@ En LFI, la mise en œuvre du plan étudiant dans le cadre de la loi ORE bénéfi
 
 En mars 2018, la ministre de l'enseignement supérieur, de la Recherche et de l'Innovation a annoncé une enveloppe supplémentaire de 10 M€ (8 M€ pour le recrutement ou le paiement d’heures complémentaires pour les équipes pédagogiques chargées des parcours personnalisés, des modules d'accompagnement pédagogiques et de l’accueil des étudiants ayant reçu une réponse "oui si"; 2 M€ pour l'indemnisation des enseignants-chercheurs et des personnels mobilisés).
 
-###### Tableau n° 7 : Mesures du Plan ORE (LFI et exécution 2018)
-
 <!-- tableau id=p065-t322 pages=65 -->
-Tableau n° 7 :  Mesures du Plan ORE (LFI et exécution 2018)
+- **Titre** : Tableau n° 7 :  Mesures du Plan ORE (LFI et exécution 2018)
 
 | en M€ | en LFI 2018 | exécution 2018 | coûts ponctuels | coûts ponctuels | masse salariale pérenne | modalités de répartition |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1505,19 +1484,17 @@ Le montant du crédit d'impôt recherche demeure difficile à anticiper : la dé
 
 La part des entreprises bénéficiaires du droit au remboursement immédiat et en demandant l'application peut en effet fluctuer selon les exercices et expliquer les variations de la dépense fiscale constatées en exécution. Ainsi, la créance fiscale a systématiquement été sous-évaluée entre 2010 et 2012, puis plus récemment, entre 2017 et 2018 alors qu’elle demeure très dynamique.
 
-###### Tableau n° 8 : Crédit d’impôt recherche (2015-2019)
-
 <!-- tableau id=p084-t419 pages=84 -->
-Tableau n° 8 : Crédit d’impôt recherche (2015-2019)
+- **Titre** : Tableau n° 8 : Crédit d’impôt recherche (2015-2019)
 
 | Année | 2015 | 2016 | 2017 | 2018 (prévisionnel) | 2019 (prévisionnel) |
 | --- | --- | --- | --- | --- | --- |
 | Créance fiscale (en M€) | 5900 | 6100 | 6300 | 6400 | 6600 |
 | Dépense fiscale (en M€) | 5094 | 5555 | 6100 | 6000 | 6200 |
 | Nombre de déclarants | 23 194 | 22 194 | 22 993 | nd | nd |
-<!-- /tableau -->
 
-Source : Réponse de la Direction de la Législation Fiscale au questionnaire de la Cour
+- **Source** : Réponse de la Direction de la Législation Fiscale au questionnaire de la Cour
+<!-- /tableau -->
 
 L’étude de l’efficacité du CIR au regard de son objectif principal : l’augmentation de la dépense intérieure de recherche et développement des entreprises (DIRDE) reste difficile à établir.
 
@@ -2134,7 +2111,7 @@ Les publications récentes de la Cour des comptes en lien avec les politiques pu
 - Cour des comptes, Rapport sur l'office national d’études et de recherches aérospatiales (ONERA), 7 septembre 2015 disponible sur www.ccomptes.fr
 
 <!-- tableau id=p115-t414 pages=115 -->
-➢ Cour des comptes, Référé l’allocation des moyens de l’État aux
+- **Titre** : ➢ Cour des comptes, Référé l’allocation des moyens de l’État aux
 
 | universités, 27 janvier 2015, disponible sur www.ccomptes.fr |
 | --- |
@@ -2148,10 +2125,9 @@ Les publications récentes de la Cour des comptes en lien avec les politiques pu
 <!-- p. 116 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
 
-#### Annexe n° 2 : Synthèse de l’exécution des crédits en 2018
-
-<!-- tableau id=p116-t219 pages=116 unite="(en M€)" -->
-Annexe n° 2 :  Synthèse de l’exécution des crédits en 2018
+<!-- tableau id=p116-t219 pages=116 -->
+- **Titre** : Annexe n° 2 :  Synthèse de l’exécution des crédits en 2018
+- **Unité** : (en M€)
 
 | Autorisations d'engagement (en M€) | P. 150 | P. 231 | P. 172 | P. 193 | P. 190 | P. 192 | P. 191 | P. 186 | P. 142Total | mission |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2182,9 +2158,9 @@ Annexe n° 2 :  Synthèse de l’exécution des crédits en 2018
 | › Fonds de concours et att | 21,13 | 6,82 | 1,52 |  |  | 32,00 |  | 1,67 |  | 63,14 |
 | › Crédits disponibles ( = LFI + LFR + mouv. de crédits + fonds de concours) | 13 446,74 | 2 660,10 | 6 697,26 | 1 597,66 | 1 720,02 | 920,07 | 174,68 | 112,85 | 341,14 | 27 670,53 |
 | › Crédits consommés | 13 404,38 | 2 650,57 | 6 696,86 | 1 597,66 | 1 717,52 | 886,21 | 174,68 | 110,89 | 339,85 | 27 578,63 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après des restitutions chorus et les données des ministères
+- **Source** : Cour des comptes d’après des restitutions chorus et les données des ministères
+<!-- /tableau -->
 
 <!-- p. 117 -->
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 117 -->
@@ -2278,10 +2254,8 @@ Le programme 172 hors titre 2 bénéficie d’un abondement de 691 826 € desti
 
 Le programme 142 bénéficie d’un solde positif au titre des transferts (+ 1,17 M €), notamment au titre du schéma d’emploi des établissements d’enseignement supérieur agricole (+ 1,2 M€).
 
-###### Tableau n° 9 : Amendements au PLF 2018 pour les programmes MIRES
-
 <!-- tableau id=p120-t421 pages=120 -->
-Tableau n° 9 : Amendements au PLF 2018 pour les programmes MIRES
+- **Titre** : Tableau n° 9 : Amendements au PLF 2018 pour les programmes MIRES
 
 |  | total | Assemblée nationale › II‐21 CSG /PPCR rabot | Assemblée nationale › II‐1138 plan étudiants | Sénat › II‐427 ens sup privé | Assemblée nationale ‐ nouvelle lecture › rabot | Assemblée nationale ‐ nouvelle lecture › II 315 CSG / PPCR | Assemblée nationale ‐ nouvelle lecture › ens sup privé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2298,9 +2272,9 @@ Tableau n° 9 : Amendements au PLF 2018 pour les programmes MIRES
 | ›› P 142 | ‐ 246 905 € | ‐ 246 905 € |  |  |  |  |  |
 | ›› hors MESRI | ‐ 3 568 775 € | ‐ 3 568 775 € |  |  |  |  |  |
 | total MIRES | ‐ 11 220 428 € | ‐ 11 220 428 € |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : MESRI, complété par Cour des Comptes.
+- **Source** : MESRI, complété par Cour des Comptes.
+<!-- /tableau -->
 
 <!-- p. 121 -->
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 121 -->
@@ -2540,10 +2514,8 @@ Certaines TGIR, dites « internationales »85 (ESRF, ILL, ESS, CTA et IRAM86), d
 <!-- p. 132 -->
 <!-- entete-page: 132 COUR DES COMPTES -->
 
-###### Tableau n° 10 : L’évolution des imputations budgétaires principales des TGIR
-
 <!-- tableau id=p132-t211 pages=132 -->
-Tableau n° 10 : L’évolution des imputations budgétaires principales des TGIR
+- **Titre** : Tableau n° 10 : L’évolution des imputations budgétaires principales des TGIR
 
 | STRUCTURE | IMPUTATION BUDGETAIRE INITIALE › Programme | IMPUTATION BUDGETAIRE INITIALE › Action | IMPUTATION BUDGETAIRE INITIALE › Période concernée | Modalités de versement | IMPUTATION BUDGETAIRE › Programme | IMPUTATION BUDGETAIRE › Action | IMPUTATION BUDGETAIRE › Période concernée | Modalités de versement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2571,7 +2543,7 @@ Tableau n° 10 : L’évolution des imputations budgétaires principales des TGI
 | TGIR internationale ESRF | 172 | 13 | 2008‐2015 | SCSP (t3) | 172 | 17 et 13 | depuis 2016 | SCSP (t3) et subvention flêchée (t6) |
 | TGIR internationale ESS | 172 | 13 | 2014‐2016 | SCSP (t3) | 172 | 17 | depuis 2016 | subvention flêchée (t6) |
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
 Plusieurs autres programmes de la MIRES (15087, 19088, 21489, 23190) ainsi que le programme 12991 de la mission « Direction de l’Action du Gouvernement » contribuaient au financement des TGIR sans que cela soit toujours mentionné dans les documents budgétaires.
@@ -2589,10 +2561,8 @@ Les dépenses supportées par les opérateurs au titre des TGIR peuvent être su
 
 Le tableau ci-après détaille pour la période 2012-2017 l’écart constaté entre les méthodologies de comptage.
 
-###### Tableau n° 11 : L’écart constaté entre les méthodologies de comptage
-
 <!-- tableau id=p133-t421 pages=133 -->
-Tableau n° 11 : L’écart constaté entre les méthodologies de comptage
+- **Titre** : Tableau n° 11 : L’écart constaté entre les méthodologies de comptage
 
 | en M€ | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2600,7 +2570,7 @@ Tableau n° 11 : L’écart constaté entre les méthodologies de comptage
 | Montants inscrits dans le RAP (CP) ‐ Crédits TGIR des programme 172 et 187 | 327,972 | 307,120 | 303,147 | 306,768 | 298,409 | 303,637 |
 | Montants déclarés par les opérateurs | 313,386 | 298,728 | 292,455 | 287,342 | 290,550 | 293,432 |
 
-Source: Cour des comptes d'après les RAP du programme 172 et les réponses des opérateurs au questionnaire Cour
+- **Source** : Cour des comptes d'après les RAP du programme 172 et les réponses des opérateurs au questionnaire Cour
 <!-- /tableau -->
 
 [^92]: 92 Il sera précisé dans les développements ultérieurs la SCSP perçue ou versée. 93 C’est également le cas pour la TGIR Concordia, pour laquelle l’IPEV a augmenté les montants prévus à l’action 13 du programme 172 par une partie de sa SCSP perçue au titre de l’action 9. On retrouve le même mouvement avec la Flotte pour l’Ifremer en 2016 qui a notamment consacré des crédits reçus au titre de l’action 14 du programme 172. 94 C’est le cas par exemple de la TGIR IRAM. Au PLF 2017 le montant inscrit était de 6,682 M€ mais le CNRS a versé à cette TGIR un montant de 7,605 M€.
@@ -2621,10 +2591,8 @@ Ces constatations vont dans le sens des conclusions du rapport d’information d
 <!-- p. 135 -->
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 135 -->
 
-#### Annexe n° 5 : Détail de l’évolution des crédits des programmes MESRI (P 172, 193, 231, 150)
-
 <!-- tableau id=p135-t216 pages=135 -->
-Annexe n° 5 :  Détail de l’évolution des crédits des programmes MESRI (P 172, 193, 231, 150)
+- **Titre** : Annexe n° 5 :  Détail de l’évolution des crédits des programmes MESRI (P 172, 193, 231, 150)
 
 | Programme 172 | LFI 17 (source avis dpg) | Exécution 17 | LFI 18 (source avis | Exécution |
 | --- | --- | --- | --- | --- |
@@ -2671,14 +2639,12 @@ Annexe n° 5 :  Détail de l’évolution des crédits des programmes MESRI (P 1
 | sous-total organisations internationales | 891 576 000 | 909 310 105 | 1 048 328 827 | 1 043 689 086 |
 | Total 193 | 1 466 584 | 1 453 437 | 1 618 103 | 1 597 664 |
 |  | 352 | 999 | 753 | 579 |
+
+- **Source** : Cour des comptes à partir des données de l’avis du CBCM sur le DPG
 <!-- /tableau -->
 
-Source : Cour des comptes à partir des données de l’avis du CBCM sur le DPG
-
-###### Programme 231
-
 <!-- tableau id=p136-t450 pages=136 -->
-Programme 231
+- **Titre** : Programme 231
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -2705,10 +2671,8 @@ Programme 231
 <!-- p. 137 -->
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 137 -->
 
-###### Programme 150
-
 <!-- tableau id=p137-t211 pages=137 -->
-Programme 150
+- **Titre** : Programme 150
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -2741,9 +2705,9 @@ Programme 150
 | › | CP | 3 411 454 | 5 573 832 | 3 411 450 | 9 527 317 |
 | › total 150 AE total 150 CP |  | 12 758 064 553 | 12 637 761 132 | 12 924 646 325 | 12 896 829 943 |
 | + |  | 12 719 484 393 | 12 623 924 220 | 12 922 026 492 | 12 880 473 272 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données de l’avis du CBCM sur le DPG
+- **Source** : Cour des comptes à partir des données de l’avis du CBCM sur le DPG
+<!-- /tableau -->
 
 <!-- p. 138 -->
 <!-- entete-page: 138 COUR DES COMPTES -->
@@ -2754,10 +2718,8 @@ Source : Cour des comptes à partir des données de l’avis du CBCM sur le DPG
 
 Des transferts entrants en AE/CP issus du programme 148 ont été mis en œuvre au cours de la gestion afin de financer le développement de l’apprentissage dans la fonction publique, pour 6 programmes MIRES.
 
-###### Tableau n° 12 : Transferts entrants au titre du développement de l’apprentissage dans la fonction publique 2018 / PLF 2019
-
 <!-- tableau id=p138-t294 pages=138 -->
-Tableau n° 12 : Transferts entrants au titre du développement de l’apprentissage dans la fonction publique 2018 / PLF 2019
+- **Titre** : Tableau n° 12 : Transferts entrants au titre du développement de l’apprentissage dans la fonction publique 2018 / PLF 2019
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -2768,9 +2730,9 @@ Tableau n° 12 : Transferts entrants au titre du développement de l’apprentis
 | Recherche dans les domaines de l'énergie, du développement et de la mobilité durables | 190 | 125 166 € | 125 166 € |
 | Recherche et enseignement supérieur en matière économique et industrielle | 192 | 109 703 € | 109 703 € |
 | Enseignement supérieur et recherche agricoles | 142 | 29 167 € | 29 167 € |
-<!-- /tableau -->
 
-Source : annexe du décret n° 2018-663 du 26 juillet 2018 portant transfert de crédits.
+- **Source** : annexe du décret n° 2018-663 du 26 juillet 2018 portant transfert de crédits.
+<!-- /tableau -->
 
 ###### Programmes 150 et 231
 
@@ -2799,10 +2761,8 @@ Pour le programme 150, une mesure de périmètre est intervenue en cours de gest
 
 La Cour note le transfert irrégulier de 1,957 M €, réalisé par décret 2018 -1111 du 10 décembre 2018 sur le programme 150, pour alimenter le fonds international pour la protection du patrimoine dans les zones en conflits (contribution française de 30 M $ sur deux ans), sans que le lien avec la mission enseignement soit clairement établi.
 
-###### Tableau n° 13 : Transferts et mesure de périmètre P 150
-
 <!-- tableau id=p139-t552 pages=139 -->
-Tableau n° 13 : Transferts et mesure de périmètre P 150
+- **Titre** : Tableau n° 13 : Transferts et mesure de périmètre P 150
 
 |  | Transfert effectué au titre des établissements ayant accédé aux RCE en 2018 (COMUE Université Côte d'Azur et COMUE Université fédérale de Toulouse Midi‐Pyrénées) et de la dissolution de la | En année pleine › ETPT › ‐83 | En année pleine › M€ › ‐5,51 |
 | --- | --- | --- | --- |
@@ -2810,17 +2770,15 @@ Tableau n° 13 : Transferts et mesure de périmètre P 150
 | › | Transfert au bénéfice de l'établissement AGROSUP Dijon (du T3 vers le T2) | 3 | 0,27 |
 | Transfert entre missions consolidé par le PLF 2019 | Transfert permettant de rémunérer 3 enseignants en langue et culture corses mis à la disposition par l'académie de Corse auprès de l'Université de Corse (du P141 vers le P150) | 3 | 0,21 |
 | Mesure de périmètre prévue par le PLF 2019 liée à la gestion 2018 | SCN PARCOURSUP | 15 | 0,70 |
-<!-- /tableau -->
 
-Source : MESRI
+- **Source** : MESRI
+<!-- /tableau -->
 
 <!-- p. 140 -->
 <!-- entete-page: 140 COUR DES COMPTES -->
 
-###### Programmes 172 et 193 :
-
 <!-- tableau id=p140-t194 pages=140 -->
-Programmes 172 et 193 :
+- **Titre** : Programmes 172 et 193 :
 
 |  |
 | --- |
@@ -2890,10 +2848,8 @@ S’agissant du programme 192, quatre décrets de transferts entrants ont opér�
 
 ###### Programme 186
 
-###### Tableau n° 14 : Description synthétique des mouvements de crédits opérés en cours d'année 2018
-
 <!-- tableau id=p142-t416 pages=142 lignes=2018|LFI -->
-Tableau n° 14 : Description synthétique des mouvements de crédits opérés en cours d'année 2018
+- **Titre** : Tableau n° 14 : Description synthétique des mouvements de crédits opérés en cours d'année 2018
 
 | GESTION |  | HT2 › AE | HT2 › CP | f › Justiication |
 | --- | --- | --- | --- | --- |
@@ -2908,17 +2864,15 @@ Tableau n° 14 : Description synthétique des mouvements de crédits opérés en
 | + | LFI | ‐ 1 968 125 € | ‐ 1 965 699 € | Annulation de la réserve de précaution |
 | LFR du 10 décembre 2018 |  |  |  |  |
 | TOTAL CREDITS OUVERTS |  | 1 029 627 € | 927 494 € |  |
-<!-- /tableau -->
 
-Source : MCC
+- **Source** : MCC
+<!-- /tableau -->
 
 <!-- p. 143 -->
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 143 -->
 
-###### Tableau n° 15 : Ouvertures de crédits au titre des reports et fonds de concours en gestion 2018
-
 <!-- tableau id=p143-t207 pages=143 -->
-Tableau n° 15 :  Ouvertures de crédits au titre des reports et fonds de concours en gestion 2018
+- **Titre** : Tableau n° 15 :  Ouvertures de crédits au titre des reports et fonds de concours en gestion 2018
 
 | Date de publication au JO | Montant ouvert (€) › AE | Montant ouvert (€) › CP | Commentaires |
 | --- | --- | --- | --- |
@@ -2972,10 +2926,8 @@ Source : Extrait du courrier du directeur général de la recherche et de l’in
 <!-- p. 145 -->
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 145 -->
 
-###### Tableau n° 16 : Origine et destination de la « marge de gestion » sur les programmes 172 et 193
-
 <!-- tableau id=p145-t206 pages=145 -->
-Tableau n° 16 :  Origine et destination de la « marge de gestion » sur les programmes 172 et 193
+- **Titre** : Tableau n° 16 :  Origine et destination de la « marge de gestion » sur les programmes 172 et 193
 
 | Marge de Gestion 2018 › P172 | Impact calcul RP à -0,5% et -3% › AE | Impact calcul RP à -0,5% et -3% › CP | Impact minoration RP › AE | Impact minoration RP › CP |
 | --- | --- | --- | --- | --- |
@@ -3039,10 +2991,8 @@ Le reste des crédits (20 M €) est réparti comme il suit :
 
 ###### Tableau n° 17 : Utilisation d’une partie de la « marge de gestion »
 
-###### dégagée en 2018 au profit des laboratoires
-
 <!-- tableau id=p146-t288 pages=146 -->
-dégagée en 2018 au profit des laboratoires
+- **Titre** : dégagée en 2018 au profit des laboratoires
 
 |  |  |  |
 | --- | --- | --- |
@@ -3070,9 +3020,9 @@ dégagée en 2018 au profit des laboratoires
 | IHEST |  |  |
 | › | Autres opérateurs | 302 500 € |
 |  | TOTAL | 20 000 000 € |
-<!-- /tableau -->
 
-Source : DGRI
+- **Source** : DGRI
+<!-- /tableau -->
 
 <!-- p. 147 -->
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 147 -->
@@ -3083,10 +3033,8 @@ Source : DGRI
 
 Les charges à payer au 31/12/2018 sur le périmètre des programmes ministériels de la MIRES figurent dans le tableau ci-après.
 
-###### Tableau n° 18 : Évolution des charges à payer entre 2017 et 2018
-
 <!-- tableau id=p147-t293 pages=147 -->
-Tableau n° 18 :  Évolution des charges à payer entre 2017 et 2018
+- **Titre** : Tableau n° 18 :  Évolution des charges à payer entre 2017 et 2018
 
 | Programme | Charges à payer au 31/12/2017 (€) | Charges à payer au 31/12/2018 (€) |
 | --- | --- | --- |
@@ -3095,9 +3043,9 @@ Tableau n° 18 :  Évolution des charges à payer entre 2017 et 2018
 | › 172 | 704 904 319 € | 649 167 167 € |
 | › 193 | 0 € | 0 € |
 | Total | 1 547 063 026 € | 1 456 557 626 € |
-<!-- /tableau -->
 
-Source : MESRI, Chorus.
+- **Source** : MESRI, Chorus.
+<!-- /tableau -->
 
 Il s'agit pour l'essentiel de subventions (T3) ou de dotations (T7) à des opérateurs de l'enseignement supérieur et de la recherche engagées, dont le service est réputé fait à hauteur de l'engagement (flux 2) et qui n'ont pas intégralement donné lieu à décaissement en 2018. Il peut s'agir de soldes restant à verser sur 2019 comme de versements obéissant à des échéanciers plus longs.
 
@@ -3122,10 +3070,8 @@ Pour le programme 231, le report des charges 2018 sur 2019 est estimé à 16,9 M
 
 Les restes à payer96 en fin d'exercice 2018 sur le périmètre des programmes ministériels de la MIRES figurent dans le tableau ci-après.
 
-###### Tableau n° 19 : Restes à payer de 2017 et 2018 des programmes MIRES relevant du MESRI
-
 <!-- tableau id=p148-t420 pages=148 -->
-Tableau n° 19 :  Restes à payer de 2017 et 2018 des programmes MIRES relevant du MESRI
+- **Titre** : Tableau n° 19 :  Restes à payer de 2017 et 2018 des programmes MIRES relevant du MESRI
 
 | Programme | Restes à payer au 31/12/2017 (€) | Restes à payer au 31/12/2018 (€) |
 | --- | --- | --- |
@@ -3134,9 +3080,9 @@ Tableau n° 19 :  Restes à payer de 2017 et 2018 des programmes MIRES relevant 
 | 172 | 726 736 122 | 679 010 732 |
 | 193 | 0 | 0 |
 | Total | 1 873 313 841 | 1 839 637 122 |
-<!-- /tableau -->
 
-Source : MESRI, Chorus
+- **Source** : MESRI, Chorus
+<!-- /tableau -->
 
 Entre 2017 et 2018, le rythme des paiements a été supérieur à celui des engagements, ce qui induit une baisse du niveau des restes à payer (- 0,676 M€) pour l’ensemble des programmes ministériels de la MIRES.
 
@@ -3174,10 +3120,8 @@ Enfin, un arrêté du 22 février 2019 reporte de 2018 à 2019 13,5 millions d�
 
 Les opérations d’investissement sont portées par les BOP locaux pour le programme 150 (BOP académiques en charge de la politique immobilière, cf. tableau ci-dessous).
 
-###### Tableau n° 20 : Crédits exécutés sur les BOP locaux du programme 150 (en millions d’euros)
-
 <!-- tableau id=p150-t296 pages=150 -->
-Tableau n° 20 :  Crédits exécutés sur les BOP locaux du programme 150 (en millions d’euros)
+- **Titre** : Tableau n° 20 :  Crédits exécutés sur les BOP locaux du programme 150 (en millions d’euros)
 
 | Imputation | Opérations | exécution 2017 › AE | exécution 2017 › CP | exécution 2018 › AE | exécution 2018 › CP |
 | --- | --- | --- | --- | --- | --- |
@@ -3185,9 +3129,9 @@ Tableau n° 20 :  Crédits exécutés sur les BOP locaux du programme 150 (en mi
 | Titre 5 dépenses d’investissement | Opérations immobilières réalisées sous maîtrise d’ouvrage Etat | 18,78 | 19,17 | 62,5 | 27,4 |
 | Titre 6 dépenses d’intervention | Opérations immobilières réalisées sous maîtrise d’ouvrage confiées à des collectivités locales | 7,86 | 1,02 | 4,3 | 2,6 |
 | Titre 7 Dotations en fonds propres | Opérations immobilières réalisées sous maîtrise d’ouvrage confiée (établissements ou collectivités locales) | 137,83 | 111,57 | 118,2 | 123,1 |
-<!-- /tableau -->
 
-Source : MESRI – Chorus 5 janvier 2019
+- **Source** : MESRI – Chorus 5 janvier 2019
+<!-- /tableau -->
 
 On constate qu’une grande majorité des opérations immobilières CPER et hors CPER sont réalisées dorénavant avec des maitrises d’ouvrage confiées et plus particulièrement aux établissements d’enseignement supérieur (les dotations en fonds propres représentent plus de 60 % des AE consommées et plus de 75 % des CP).
 
@@ -3206,18 +3150,16 @@ Comme l’a souligné la Cour dans le rapport public annuel 2018, les opération
 
 Au 31 décembre 2018 les versements effectués au titre du Plan Campus sont détaillés dans le tableau ci-dessous.
 
-###### Tableau n° 21 : État des versements opérés au titre du plan Campus au titre du programme 150 action 14
-
 <!-- tableau id=p151-t360 pages=151 -->
-Tableau n° 21 :  État des versements opérés au titre du plan Campus au titre du programme 150 action 14
+- **Titre** : Tableau n° 21 :  État des versements opérés au titre du plan Campus au titre du programme 150 action 14
 
 | En M€ › Projets | LFI 2017 › AE | LFI 2017 › CP | Exécution 2017 › AE | Exécution 2017 › CP | LFI 2018 › AE | LFI 2018 › CP | Exécution 2018 › AE | Exécution 2018 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | TOTAL | 20,08 | 51,47 | 30,54 | 59,75 | 50,26 | 65,78 | 18,7 | 44,71 |
 | dont réalisés en PPP | 17 | 26,51 | 26,63 | 41,3 | 16,35 | 26,68 | 15,15 | 25,48 |
-<!-- /tableau -->
 
-Source : MESRI
+- **Source** : MESRI
+<!-- /tableau -->
 
 Les écarts constatés entre la prévision de dépenses et l’exécution pour les opérations réalisées concernent principalement les opérations en MOP et relèvent d’imprévus techniques (fondations à consolider à Nice, modification de la zone constructible liée à la présence d’un réseau d’hydrocarbures à Cergy).
 
@@ -3240,10 +3182,8 @@ Pour la génération de CPER 2015-2020, 520 opérations sont programmées pour u
 
 L’exécution des CPER 2015-2020 est détaillée dans le tableau ci-dessous qui montre une progression significative du taux d’exécution.
 
-###### Tableau n° 22 : Exécution des dépenses des CPER 2015-2020
-
 <!-- tableau id=p152-t385 pages=152 -->
-Tableau n° 22 :  Exécution des dépenses des CPER 2015-2020
+- **Titre** : Tableau n° 22 :  Exécution des dépenses des CPER 2015-2020
 
 | Exécution en AE | P150 | P231 | TOTAL | Taux d’exécution cumulé |
 | --- | --- | --- | --- | --- |
@@ -3254,9 +3194,9 @@ Tableau n° 22 :  Exécution des dépenses des CPER 2015-2020
 | Exécution 2017 | 176,55 | 17,67 | 194,22 | 45,50% |
 | exécution 2018 | 137,67 | 15,13 | 152,80 | 60,27% |
 | prévision exécution 2019 | 128,77 | 13,96 | 142,73 | 74,09% |
-<!-- /tableau -->
 
-Source : MESRI en réponse à la Cour.
+- **Source** : MESRI en réponse à la Cour.
+<!-- /tableau -->
 
 ###### Les enjeux en matière d’investissement
 
@@ -3535,10 +3475,8 @@ Le tableau ci-après présente l’évolution des enveloppes de crédits des PIA
 <!-- p. 167 -->
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 167 -->
 
-###### Tableau n° 23 : Évolution des enveloppes de crédits issus des PIA (périmètre MIRES, en M€)
-
 <!-- tableau id=p167-t206 pages=167 -->
-Tableau n° 23 : Évolution des enveloppes de crédits issus des PIA (périmètre MIRES, en M€)
+- **Titre** : Tableau n° 23 : Évolution des enveloppes de crédits issus des PIA (périmètre MIRES, en M€)
 
 | Programme support de l'ouverture des crédits | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3552,9 +3490,9 @@ Tableau n° 23 : Évolution des enveloppes de crédits issus des PIA (périmètr
 | Programme 410 - Recherche dans le domaine de l'aéronautique | - | - | - | - | 1009 | 1009 | 1 009 | 1 009 | 1 009 |
 | Sous-total PIA 2 | - | - | - | - | 4984 | 5185 | 5 250 | 5 250 | 5 300 |
 | Total PIA | 21 900 | 21 900 | 22 227 | 22 190 | 27 359 | 27 560 | 27 728 | 27 728 | 27 778 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après le rapport annexé au PLF 2019 (« jaune ») relatif à la mise en œuvre des investissements d’avenir. Note : les programmes mentionnés dans ce tableau n’existent plus. Le PIA est en effet géré par des opérateurs, en dehors du budget général. Les programmes indiqués sont ceux qui ont permis de réaliser les versements initiaux aux opérateurs lors du lancement des PIA 1 et 2, respectivement en 2010 et en 2014.
+- **Source** : Cour des comptes, d’après le rapport annexé au PLF 2019 (« jaune ») relatif à la mise en œuvre des investissements d’avenir. Note : les programmes mentionnés dans ce tableau n’existent plus. Le PIA est en effet géré par des opérateurs, en dehors du budget général. Les programmes indiqués sont ceux qui ont permis de réaliser les versements initiaux aux opérateurs lors du lancement des PIA 1 et 2, respectivement en 2010 et en 2014.
+<!-- /tableau -->
 
 ###### 2. Les redéploiements et rétablissements de crédits
 
@@ -3573,10 +3511,8 @@ Le tableau ci-après fournit les données d’exécution disponibles au 31/12/20
 
 La ressource mobilisable est constituée des dotations consommables (DC) et intérêts de dotations non consomptibles (DNC), calculés sur toute la durée de vie des programmes selon des taux fixés à l’entrée en vigueur de chaque PIA. Le taux de conventionnement, rapporté à la ressource mobilisable correspond aux conventions passées par les opérateurs (principalement l'ANR) avec les porteurs et partenaires. Les décaissements, dont le taux est rapporté à la ressource mobilisable, sont présentés hors transferts de DNC.
 
-###### Tableau n° 24 : suivi financier des PIA 1&2 (MIRES, en M€)
-
 <!-- tableau id=p168-t364 pages=168 -->
-Tableau n° 24 : suivi financier des PIA 1&2 (MIRES, en M€)
+- **Titre** : Tableau n° 24 : suivi financier des PIA 1&2 (MIRES, en M€)
 
 |  | Ressource DC + iDNC | Conventionné DC + iDNC | Total Décaissements hors DNC | % Décaissements / Ressource |
 | --- | --- | --- | --- | --- |
@@ -3591,19 +3527,17 @@ Tableau n° 24 : suivi financier des PIA 1&2 (MIRES, en M€)
 | Total PIA MIRES hors MESRI | 5 402,34 | 6 042,88 | 5 007,63 | 93% |
 | Total PIA MIRES | 16 388,54 | 15 145,53 | 11 973,66 | 73% |
 | Campus PFE | 1 493,83 | 702,70 | 1 081,14 | 72% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après des données du MESRI. Note : Données au 31 décembre 2018, sauf actions « Espace » au sein des programmes « Projets thématiques » et « Ecosystèmes d’excellence » (30/11/18), « Nucléaire de demain » et « Recherche dans le domaine aéronautique » (données pour l’essentiel au 30/09/2018).
+- **Source** : Cour des comptes d’après des données du MESRI. Note : Données au 31 décembre 2018, sauf actions « Espace » au sein des programmes « Projets thématiques » et « Ecosystèmes d’excellence » (30/11/18), « Nucléaire de demain » et « Recherche dans le domaine aéronautique » (données pour l’essentiel au 30/09/2018).
+<!-- /tableau -->
 
 Sur la période 2010-2018, hors Campus PFE, la moyenne des décaissements sur ressource mobilisable des actions PIA 1 et 2 relevant de la MIRES tous ministères confondus, s’élève à environ 1,1 Md€, étant précisé que cette moyenne recouvre de fortes variations annuelles liées au rythme particulier de montée en charge des différents projets financés. Sur la période 2015-2018, cette moyenne peut être estimée à environ 1,5 Md€.
 
 <!-- p. 169 -->
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPERIEUR 169 -->
 
-#### Annexe n° 16 : Objectifs et indicateurs de performance de la mission
-
 <!-- tableau id=p169-t216 pages=169 -->
-Annexe n° 16 : Objectifs et indicateurs de performance de la mission
+- **Titre** : Annexe n° 16 : Objectifs et indicateurs de performance de la mission
 
 |  | Nb objectifs de performance | nb indicateurs de performance |
 | --- | --- | --- |
@@ -3617,6 +3551,6 @@ Annexe n° 16 : Objectifs et indicateurs de performance de la mission
 | 193 – Recherche spatiale | 5 | 7 |
 | 231 – Vie étudiante | 3 | 8 |
 | Total | 33 | 61 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après projet annuel de performance, annexe au projet de loi de finances de 2019.
+- **Source** : Cour des comptes d’après projet annuel de performance, annexe au projet de loi de finances de 2019.
+<!-- /tableau -->

@@ -121,8 +121,9 @@ L’investissement a également fortement progressé (+ 2,8 % après + 1,0 % en 
 
 ### 3. ÉLÉMENTS DE SYNTHÈSE SUR LES FINANCES PUBLIQUES
 
-<!-- tableau id=p009-t138 pages=9 unite="(En milliards €)" -->
-LA COUVERTURE DES DÉPENSES PAR LES RECETTES (1)
+<!-- tableau id=p009-t138 pages=9 -->
+- **Titre** : LA COUVERTURE DES DÉPENSES PAR LES RECETTES (1)
+- **Unité** : (En milliards €)
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- |
@@ -135,16 +136,18 @@ LA COUVERTURE DES DÉPENSES PAR LES RECETTES (1)
 
 (2) Hors remboursements et dégrèvements d’impôts et y compris fonds de concours
 
-<!-- tableau id=p009-t295 pages=9 unite="(En milliards €)" -->
-L’ÉVOLUTION DU SOLDE DES LOIS DE RÈGLEMENT (HORS FMI)
+<!-- tableau id=p009-t295 pages=9 -->
+- **Titre** : L’ÉVOLUTION DU SOLDE DES LOIS DE RÈGLEMENT (HORS FMI)
+- **Unité** : (En milliards €)
 
 | Solde d'exécution des lois de finances | 2012 | 2013 | 2014 |  | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | - 87,2 | - 74,9 | - 85,6 | - 70,5 |  | - 69,1 |
 <!-- /tableau -->
 
-<!-- tableau id=p009-t382 pages=9 unite="(En milliards €)" -->
-L’ÉVOLUTION DU RÉSULTAT PATRIMONIAL (1)
+<!-- tableau id=p009-t382 pages=9 -->
+- **Titre** : L’ÉVOLUTION DU RÉSULTAT PATRIMONIAL (1)
+- **Unité** : (En milliards €)
 
 | Résultat patrimonial | 2012 | 2013 | 2014 |  | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -153,27 +156,29 @@ L’ÉVOLUTION DU RÉSULTAT PATRIMONIAL (1)
 
 (1) Les données sont retraitées des changements comptables en application de la norme 14 du référentiel des normes comptables de l’État
 
-<!-- tableau id=p009-t492 pages=9 unite="(En milliards €)" -->
-L’ÉVOLUTION DU DÉFICIT DES AMINISTRATIONS PUBLIQUES
+<!-- tableau id=p009-t492 pages=9 -->
+- **Titre** : L’ÉVOLUTION DU DÉFICIT DES AMINISTRATIONS PUBLIQUES
+- **Unité** : (En milliards €)
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- |
 | Déficit des administrations publiques | 100,4 | 85,4 | 84,4 | 78,7 | 75,9 |
 | Déficit public en pourcentage du PIB total | 4,8 | 4,0 | 3,9 | 3,6 | 3,4 |
+
+- **Source** : Insee, notification du 24 mars 2017 mise à jour des révisions des comptes nationaux intégrées le 16 mai 2017 selon les principes du système européen des comptes 2010.
 <!-- /tableau -->
 
-Source : Insee, notification du 24 mars 2017 mise à jour des révisions des comptes nationaux intégrées le 16 mai 2017 selon les principes du système européen des comptes 2010.
-
-<!-- tableau id=p009-t629 pages=9 unite="(En milliards €)" -->
-L’ÉVOLUTION DE LA DETTE DES AMINISTRATIONS PUBLIQUES
+<!-- tableau id=p009-t629 pages=9 -->
+- **Titre** : L’ÉVOLUTION DE LA DETTE DES AMINISTRATIONS PUBLIQUES
+- **Unité** : (En milliards €)
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- |
 | Dette des administrations publiques | 1 868,3 | 1 952,7 | 2 037,8 | 2 098,0 | 2 147,2 |
 | Dette en pourcentage du PIB total | 89,5 | 92,3 | 94,9 | 95,6 | 96,3 |
-<!-- /tableau -->
 
-Source : Insee, Comptes Nationaux publiés le 16 mai 2017 selon les principes du système européen des comptes 2010.
+- **Source** : Insee, Comptes Nationaux publiés le 16 mai 2017 selon les principes du système européen des comptes 2010.
+<!-- /tableau -->
 
 <!-- p. 10 -->
 <!-- entete-page: 10 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 EXPOSÉ GÉNÉRAL DES MOTIFS -->
@@ -217,7 +222,9 @@ L’amélioration de 0,2 point du déficit public résulte principalement d’un
 
 En 2016, le déficit budgétaire de l’État s’établit en comptabilité budgétaire à 69,1 milliards € (hors opérations avec le FMI), en baisse de 1,5 milliard € par rapport à 2015. Le déficit budgétaire est moins élevé que celui prévu par la loi de finances initiale pour 2016 (72,3 milliards €) et que celui de la loi de finances rectificative présentée en novembre 2016 (69,9 milliards €). Par rapport à la loi de finances initiale pour 2016, cette amélioration résulte de deux évolutions de sens contraire : un solde du budget de l’Etat inférieur de 2,2 Md€ à la prévision d’une part, et un solde des comptes spéciaux supérieur de 5,4 Md€, d’autre part. S’agissant des dépenses du budget général, les dépenses nettes du budget général sont en hausse de 1,1 Md€ entre la LFI et l’exécution. Les prélèvements sur recettes (moindres recettes mais conventionnellement considérées comme des dépenses et intégrées à ce titre dans le champ de la norme de dépense) reculent quant à eux de 2 Md€, soit au total une amélioration de 1 Md€ sur le champ des dépenses sous norme en valeur comprises dans le budget de l’Etat. En 2016, l’exécution des dépenses de l’État sous norme, hors charge de la dette et pensions, est conforme aux objectifs. L’exécution de la norme de dépenses hors charge de la dette et pensions s’élève à 294,8 milliards €, soit 0,4 milliard € en dessous de l’objectif fixé par le Parlement dans la LFI pour 2016, et 2,7 Md€ en dessous des dépenses de l’Etat sur le même champ en 2015.
 
-<!-- tableau id=p011-t378 pages=11 unite="(En milliards €)" -->
+<!-- tableau id=p011-t378 pages=11 -->
+- **Unité** : (En milliards €)
+
 |  | Exécution 2015 | Mesures de transferts et périmètre | Exécution 2015 format 2016 | Exécution 2016 format courant |
 | --- | --- | --- | --- | --- |
 | Dépenses du BG, hors dette et pensions, y.c TA | 213,7 | 13,5 | 227,2 | 229,3 |
@@ -233,7 +240,7 @@ En 2016, le déficit budgétaire de l’État s’établit en comptabilité budg
 | \+ Dépenses exceptionnelles | 0,0 | 0,0 | 0,0 | 2,4 |
 | Dépenses nettes BG hors FdC | 296,5 | 10,0 | 306,4 | 310,7 |
 
-* Hors dépenses exceptionnelles (en 2016 : recapitalisation de l'Agence Française de Développement pour 2,4 milliards €) S’agissant des recettes du budget général (nettes des remboursements et dégrèvements et hors fonds de concours), elles s’établissent à 300,3 milliards € et sont inférieures de 3,2 milliards € au niveau prévu en loi de finances initiale. Les encaissements de recettes fiscales nettes sont inférieurs au niveau prévu par la loi de finances initiale de 3,8 milliards € (principalement en raison d’un moindre dynamisme que prévu de l’impôt sur les sociétés) et de 1,2 milliard € par rapport aux prévisions de la loi de finances rectificative de décembre 2016. A l’inverse, les recettes non fiscales s’établissent à 16,2 milliards €, contre 14,4 milliards € en 2015 et sont supérieures de 0,6 milliard € au niveau inscrit dans la loi de finances initiale. Le solde des comptes spéciaux hors FMI s’améliore de 5,4 Md€ par rapport à la prévision initiale. Il s’établit à + 6,8 milliards €, pour une prévision de 5,8 milliards € inscrite en loi de finances rectificative et de 1,4 milliard € en loi de finances initiale. Cette amélioration concerne :  pour + 2,1 milliards €, les comptes d’affectation spéciale qui présentent un solde d’exécution de +  2,9 milliards €, contre + 0,8 milliard € prévu en LFI ;  pour + 3,2 milliards €, les comptes de concours financiers qui présentent un solde de 3,6 milliards €, contre 0,4 milliard € prévu en LFI ;
+- **Note** : * Hors dépenses exceptionnelles (en 2016 : recapitalisation de l'Agence Française de Développement pour 2,4 milliards €) S’agissant des recettes du budget général (nettes des remboursements et dégrèvements et hors fonds de concours), elles s’établissent à 300,3 milliards € et sont inférieures de 3,2 milliards € au niveau prévu en loi de finances initiale. Les encaissements de recettes fiscales nettes sont inférieurs au niveau prévu par la loi de finances initiale de 3,8 milliards € (principalement en raison d’un moindre dynamisme que prévu de l’impôt sur les sociétés) et de 1,2 milliard € par rapport aux prévisions de la loi de finances rectificative de décembre 2016. A l’inverse, les recettes non fiscales s’établissent à 16,2 milliards €, contre 14,4 milliards € en 2015 et sont supérieures de 0,6 milliard € au niveau inscrit dans la loi de finances initiale. Le solde des comptes spéciaux hors FMI s’améliore de 5,4 Md€ par rapport à la prévision initiale. Il s’établit à + 6,8 milliards €, pour une prévision de 5,8 milliards € inscrite en loi de finances rectificative et de 1,4 milliard € en loi de finances initiale. Cette amélioration concerne : pour + 2,1 milliards €, les comptes d’affectation spéciale qui présentent un solde d’exécution de + 2,9 milliards €, contre + 0,8 milliard € prévu en LFI ; pour + 3,2 milliards €, les comptes de concours financiers qui présentent un solde de 3,6 milliards €, contre 0,4 milliard € prévu en LFI ;
 <!-- /tableau -->
 
 <!-- p. 12 -->
@@ -241,8 +248,9 @@ En 2016, le déficit budgétaire de l’État s’établit en comptabilité budg
 
  enfin, les comptes de commerce et les comptes d’opérations monétaires (hors FMI) présentent un solde conforme aux prévisions (+ 0,1 milliard €).
 
-<!-- tableau id=p012-t160 pages=12 unite="(En millions €)" -->
-SYNTHÈSE DE LA PRÉVISION À L’EXÉCUTION
+<!-- tableau id=p012-t160 pages=12 -->
+- **Titre** : SYNTHÈSE DE LA PRÉVISION À L’EXÉCUTION
+- **Unité** : (En millions €)
 
 |  | Loi de finances initiale (I) | Loi de finances rectificative (II) | Total des prévisions [I+II] (III) | Exécution Projet de loi de règlement (IV) | Ecart exécution - prévisions LFI [IV-I] (V) | Ecart exécution - prévisions LFR [IV-III] (VI) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -291,8 +299,9 @@ La loi de finances rectificative du 29 décembre 2016 a réajusté à la hausse 
 <!-- p. 14 -->
 <!-- entete-page: 14 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
-<!-- tableau id=p014-t100 pages=14 unite="(En millions €)" -->
-Au total, les prévisions de recettes rectifiées au 31 décembre 2016 ont évolué comme suit :
+<!-- tableau id=p014-t100 pages=14 -->
+- **Titre** : Au total, les prévisions de recettes rectifiées au 31 décembre 2016 ont évolué comme suit :
+- **Unité** : (En millions €)
 
 | Désignation des recettes | Loi de finances initiale n° 2015-1785 du 29 décembre 2015 | Loi de finances rectificative n° 2016-1918 du 29 décembre 2016 | Total des prévisions au 31 décembre 2016 |
 | --- | --- | --- | --- |
@@ -336,10 +345,9 @@ Au total, les prévisions de recettes rectifiées au 31 décembre 2016 ont évol
 <!-- p. 15 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 EXPOSÉ GÉNÉRAL DES MOTIFS 15 -->
 
-#### 2. ÉVOLUTION DES CRÉDITS
-
-<!-- tableau id=p015-t106 pages=15 unite="(En millions €)" -->
-\2. ÉVOLUTION DES CRÉDITS
+<!-- tableau id=p015-t106 pages=15 -->
+- **Titre** : 2. ÉVOLUTION DES CRÉDITS
+- **Unité** : (En millions €)
 
 |  | Lo i de finances initiale n° 2015-1785 du 29 décembre 2015 | Lo i de finances rectificative n° 2016-1918 du 29 décembre 2016 › Ouvertures | Lo i de finances rectificative n° 2016-1918 du 29 décembre 2016 › A nnulatio ns | Lo i de finances rectificative n° 2016-1918 du 29 décembre 2016 › T o tal net | D écrets d'avance › Ouvertures | D écrets d'avance › A nnulations | D écrets d'avance › T o tal net | T otal des prévisio ns po ur 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -391,10 +399,9 @@ Le décret n° 2016-732 du 2 juin 2016 a ouvert 1 450 millions € en AE et 988 
 <!-- p. 17 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 EXPOSÉ GÉNÉRAL DES MOTIFS 17 -->
 
-#### 3. ÉVOLUTION DES SOLDES
-
-<!-- tableau id=p017-t121 pages=17 unite="(En m illions €)" -->
-\3. ÉVOLUTION DES SOLDES
+<!-- tableau id=p017-t121 pages=17 -->
+- **Titre** : 3. ÉVOLUTION DES SOLDES
+- **Unité** : (En m illions €)
 
 |  | Loi de finances initiale n ° 2 0 15 - 17 8 5 d u 2 9 d é c e mb re 2 0 15 (I) | Loi de finances re c tific a tive n ° 2 0 16 - 19 18 d u 2 9 d é c e mb re 2 0 16 (II) | Total des prévisions a u 3 1 d é c e mb re 2 0 16 III = I+ II |
 | --- | --- | --- | --- |
@@ -446,7 +453,7 @@ Le tableau qui suit récapitule les modifications apportées aux lois de finance
 MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE ET RECTIFICATIVE PAR LES
 
 <!-- tableau id=p020-t143 pages=20 -->
-MESURES RÉGLEMENTAIRES ET LA LOI DE RÈGLEMENT (1)
+- **Titre** : MESURES RÉGLEMENTAIRES ET LA LOI DE RÈGLEMENT (1)
 
 |  | Prévisions des lois de finances initiale et rectificative | Reports de la gestion précédente | Virements › Ouvertures | Virements › Annulations | Transferts › Ouvertures | Transferts › Annulations |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -483,8 +490,9 @@ MESURES RÉGLEMENTAIRES ET LA LOI DE RÈGLEMENT (1)
 <!-- p. 21 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 EXPOSÉ GÉNÉRAL DES MOTIFS 21 -->
 
-<!-- tableau id=p021-t167 pages=21 unite="(En millions €)" -->
-MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE ET RECTIFICATIVE PAR LES MESURES RÉGLEMENTAIRES ET LA LOI DE RÈGLEMENT (2)
+<!-- tableau id=p021-t167 pages=21 -->
+- **Titre** : MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE ET RECTIFICATIVE PAR LES MESURES RÉGLEMENTAIRES ET LA LOI DE RÈGLEMENT (2)
+- **Unité** : (En millions €)
 
 | Répartitions › Ouvertures | Répartitions › Annulations | Fonds de concours et attributions de produits | M odifications de crédits liées à des plus-values de recettes | Crédits ouverts | Reports à la gestion suivante | Situation avant l'intervention du projet de loi de règlement | Projet de loi de règlement › Consommation | Projet de loi de règlement › Ajustements de crédits › Ouvertures | Projet de loi de règlement › Ajustements de crédits › Annulations |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -514,7 +522,7 @@ MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE ET RECTIFICATIVE PAR LES 
 En 2016, le déficit budgétaire de l’État s’établit à 69,1 milliards €, en baisse de 1,5 milliard € par rapport à 2015 (70,5 milliards €). Le déficit budgétaire est moins élevé que celui prévu par la loi de finances initiale pour 2016 (72,3 milliards €) et que celui de la loi de finances rectificative présentée en novembre 2016 (69,9 milliards €). Le solde de l’État de - 69,1 milliards € en comptabilité budgétaire correspond à un solde de - 74,1 milliards € au sens de la comptabilité nationale du fait du traitement différent de certaines opérations dans les deux comptabilités :
 
 <!-- tableau id=p022-t281 pages=22 -->
-Passage du solde budgétaire au solde de l’État en comptabilité nationale, en milliards € :
+- **Titre** : Passage du solde budgétaire au solde de l’État en comptabilité nationale, en milliards € :
 
 |  |  |
 | --- | --- |
@@ -631,10 +639,8 @@ En 2016, le budget de l’État compte deux budgets annexes : « Contrôle et ex
 <!-- p. 27 -->
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 EXPOSÉ GÉNÉRAL DES MOTIFS 27 -->
 
-#### E - LES EFFECTIFS
-
 <!-- tableau id=p027-t116 pages=27 -->
-E - LES EFFECTIFS
+- **Titre** : E - LES EFFECTIFS
 
 | Ministères | Transfert en gestion 2015 (ETPT) (viii) | Consommation des emplois 2015 (ETPT) (i) | Plafond d'autorisation d'emplois 2016 (LFI + LFR) (ETPT ) (ii) | Transferts en gestion 2016 (ETPT) (iii) | Consommation des emplois 2016 (ETPT) (iv) | Ecarts au plafond d'emplois 2016 (v) = (iv) - (iii) - (ii) | Variation des emplois 2016 / 2015 (vi) = (iv) - (i) | Effet des mesures de périmètre, des transferts et des corrections techniques (vii) | Mesures de transfert | Mesures de périmètre | Corrections techniques | Impact des schémas d'emplois en 2015 en ETPT (ix) = [(iv-(iii)] - [(i) - (viii)] - (vii) | EAP du schéma d’emplois 2015 sur 2016 en ETPT | Impact du schéma d’emplois 2016 sur 2016 en ETPT | Schémas d'emplois réalisés en 2015 (ETP ) | Schémas d'emplois prévus en LFI 2016 (ETP) | Schémas d'emplois réalisés en 2016 (ETP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -717,8 +723,9 @@ Le financement de la prime d’activité par le budget général et l’augmenta
 
 Le bilan présente le patrimoine de l’État. Son actif net s’élève à 978 milliards € à fin 2016. Il comprend notamment des immobilisations incorporelles et corporelles pour 490,3 milliards € et des immobilisations financières pour 340 milliards €. Le passif, évalué à 2 180,9 milliards €, est constitué principalement des dettes financières de l’État pour 1 646,8 milliards €.
 
-<!-- tableau id=p030-t229 pages=30 unite="(En millions €)" -->
-BILAN 2016
+<!-- tableau id=p030-t229 pages=30 -->
+- **Titre** : BILAN 2016
+- **Unité** : (En millions €)
 
 | ACTIF | 2016 | 2015 retraité |
 | --- | --- | --- |
@@ -748,8 +755,9 @@ L’actif de l’État est en augmentation de 4,9 milliards € sur l’exercice
 
 Le compte de résultat rend compte de l’activité de l’État au cours de l’année 2016. Le résultat patrimonial (ou solde des opérations de l’exercice) 2016 s’établit à - 75,6 milliards €, contre - 83,1 milliards €, en hausse de 7,5 milliards € par rapport à l’exercice 2015.
 
-<!-- tableau id=p031-t212 pages=31 unite="(En millions €)" -->
-COMPTE DE RÉSULTAT 2016
+<!-- tableau id=p031-t212 pages=31 -->
+- **Titre** : COMPTE DE RÉSULTAT 2016
+- **Unité** : (En millions €)
 
 | CHARGES | CHARGES › 2016 | CHARGES › 2015 retraité | PRODUITS | PRODUITS › 2016 | PRODUITS › 2015 retraité |
 | --- | --- | --- | --- | --- | --- |
@@ -831,8 +839,9 @@ Le Premier Ministre, SUR le rapport du ministre de l’action et des comptes pub
 
 Le solde structurel et le solde effectif de l’ensemble des administrations publiques résultant de l’exécution de l’année 2016 s’établissent comme suit :
 
-<!-- tableau id=p041-t204 pages=41 unite="(en points de produit intérieur brut - PIB)" -->
-1
+<!-- tableau id=p041-t204 pages=41 -->
+- **Titre** : 1
+- **Unité** : (en points de produit intérieur brut - PIB)
 
 |  | Exécution 2016 (*) (**) | LFI 2016 Soldes prévus Écart (*) (*) | LPFP 2014-2019 Soldes prévus Écart (**) (**) |
 | --- | --- | --- | --- |
@@ -862,7 +871,9 @@ I – Le résultat budgétaire de l’État en 2016, hors opérations avec le Fo
 
 2
 
-<!-- tableau id=p043-t231 pages=43 unite="(en euros)" -->
+<!-- tableau id=p043-t231 pages=43 -->
+- **Unité** : (en euros)
+
 |  | Dépenses | Recettes | Soldes |
 | --- | --- | --- | --- |
 | B udget général |  |  |  |
@@ -962,7 +973,7 @@ I. – Le compte de résultat de l’exercice 2016 est approuvé tel que présen
 1
 
 <!-- tableau id=p047-t210 pages=47 -->
-2
+- **Titre** : 2
 
 | En millions € › Charges de personnel Achats, variations de stocks et prestations externes Dotations aux amortissements, aux provisions et aux dépréciations NETTES Autres charges de fonctionnement Total des charges de fonctionnement direct (I) FONCTIONNEMENT Subventions pour charges de service public Dotations aux provisions Autres charges de fonctionnement indirect Total des charges de fonctionnement indirect (II) Total des charges de fonctionnement (III = I + II) DE Ventes de produits et prestations de service CHARGES Production stockée et immobilisée Reprises sur provisions et sur dépréciations Autres produits de fonctionnement Total des produits de fonctionnement (IV) | + | 2016 › 139 747 21 515 54 767 8 039 224 068 28 428 0 2 916 31 343 |
 | --- | --- | --- |
@@ -999,7 +1010,7 @@ I. – Le compte de résultat de l’exercice 2016 est approuvé tel que présen
 <!-- entete-page: 48 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES -->
 
 <!-- tableau id=p048-t133 pages=48 -->
-Tableau des produits régaliens nets
+- **Titre** : Tableau des produits régaliens nets
 
 | En millions € | 2016 |
 | --- | --- |
@@ -1019,7 +1030,7 @@ Tableau des produits régaliens nets
 <!-- /tableau -->
 
 <!-- tableau id=p048-t412 pages=48 -->
-Tableau de détermination du solde des opérations de l’exercice
+- **Titre** : Tableau de détermination du solde des opérations de l’exercice
 
 | En millions € | 2016 |
 | --- | --- |
@@ -1318,7 +1329,7 @@ I. Le montant des autorisations d’engagement consommées sur le budget génér
 II. Le montant des dépenses relatives au budget général au titre de l’année 2016 est arrêté par mission et programme aux sommes mentionnées dans le tableau ci-après. Les crédits de paiement ouverts sont modifiés comme indiqué dans ce tableau.
 
 <!-- tableau id=p055-t130 pages=55 -->
-3
+- **Titre** : 3
 
 | Désignatio n des m issio ns et des pro gram mes › A c t io n e xt é rie ure de l'Ét a t | Dépenses (en euro s) › 3 2 5 8 7 3 0 6 0 3 ,8 9 | A justem ents de la lo i de règlem ent (en euro s) › Ouvertures de crédits co m plém entaires | A justem ents de la lo i de règlem ent (en euro s) › A nnulatio ns de crédits no n co nso m més et no n repo rtés › 8 9 10 6 5 8 ,2 8 |
 | --- | --- | --- | --- |
@@ -1512,7 +1523,7 @@ Exposé des motifs : Les mouvements de crédits afférents à la fongibilité as
 I. Le montant des autorisations d’engagement consommées sur les budgets annexes au titre de l’année 2016 est arrêté par mission et programme aux sommes mentionnées dans le tableau ci-après. Les autorisations d’engagement ouvertes sont modifiées comme indiqué dans ce tableau.
 
 <!-- tableau id=p059-t192 pages=59 -->
-1
+- **Titre** : 1
 
 | D ésignatio n des budgets annexes › C o nt rô le e t e xplo it a t io n a é rie ns | A uto risatio ns d'engagem ent co nso m m ées (en euro s) › 2 15 0 6 2 2 8 9 7 ,9 7 | A justem ents de la lo i de règlem ent (en euro s) › Ouvertures d'auto risatio ns d'engagem ent co m plém entaires | A justem ents de la lo i de règlem ent (en euro s) › A nnulatio ns d'auto risatio ns d'engagem ent no n engagées et no n repo rtées › 9 9 4 5 9 7 2 ,0 0 |
 | --- | --- | --- | --- |
@@ -1572,7 +1583,7 @@ Les ouvertures et annulations de crédits complémentaires liées à la fongibil
 I. Le montant des autorisations d’engagement consommées sur les comptes spéciaux est arrêté, au 31 décembre 2016, par mission et programme aux sommes mentionnées dans le tableau ci-après. Les autorisations d’engagement ouvertes sont modifiées comme indiqué dans ce tableau.
 
 <!-- tableau id=p061-t222 pages=61 -->
-1
+- **Titre** : 1
 
 | Désignatio n des co m ptes spéciaux | A uto risatio ns d'engagem ent co nso m m ées (en euro s) | A justem ents de la lo i de règlem ent (en euro s) › Ouvertures d'auto risatio ns d'engagem ent co m plém entaires | A justem ents de la lo i de règlem ent (en euro s) › A nnulatio ns d'auto risatio ns d'engagem ent no n co nso mm ées et no n repo rtées |
 | --- | --- | --- | --- |
@@ -1659,7 +1670,7 @@ I. Le montant des autorisations d’engagement consommées sur les comptes spéc
 II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2016, par mission et programme aux sommes mentionnées dans les tableaux ci-après. Les crédits de paiement ouverts et les découverts autorisés sont modifiés comme indiqué dans ces tableaux.
 
 <!-- tableau id=p063-t144 pages=63 -->
-3
+- **Titre** : 3
 
 | Désignatio n des co m ptes spéciaux | Opératio ns de l'année (en euro s) › Dépenses | Opératio ns de l'année (en euro s) › Recettes | A justem ents de la lo i de règlem ent (en euro s) › Ouvertures de crédits co m plém entaires | A justem ents de la lo i de règlem ent (en euro s) › A nnulatio ns de crédits no n co nso m m és et no n repo rtés |
 | --- | --- | --- | --- | --- |
@@ -1768,7 +1779,7 @@ II. Les résultats des comptes spéciaux sont arrêtés, au 31 décembre 2016, p
 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES III. Les soldes des comptes spéciaux dont les opérations se poursuivent en 2017 sont arrêtés, à la date du 31 décembre 2016, aux sommes ci-après :
 
 <!-- tableau id=p066-t130 pages=66 -->
-5
+- **Titre** : 5
 
 | Désignatio n des co m ptes spéciaux | So ldes au 31 décem bre 2016 (en euro s) | So ldes au 31 décem bre 2016 (en euro s) |
 | --- | --- | --- |
@@ -1791,7 +1802,7 @@ IV. Les soldes arrêtés au III sont reportés à la gestion 2017 à l’excepti
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2016 67 -->
 
 <!-- tableau id=p067-t150 pages=67 -->
-ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES Exposé des motifs : Le découvert complémentaire demandé est détaillé comme suit :
+- **Titre** : ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLES Exposé des motifs : Le découvert complémentaire demandé est détaillé comme suit :
 
 | N° des comptes | Comptes spéciaux | Découverts complémentaires demandés | Explications |
 | --- | --- | --- | --- |

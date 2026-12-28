@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: 1 -->
 
 # ETUDE D’IMPACT
 
@@ -31,7 +30,6 @@ NOR : ESRX1730554L/Bleue-1
 16 novembre 2017
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 # SOMMAIRE
 
@@ -69,7 +67,6 @@ NOR : ESRX1730554L/Bleue-1
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 # INTRODUCTION GENERALE
 
@@ -78,7 +75,6 @@ Si l’objectif de porter 80% d’une classe au niveau du baccalauréat a été 
 [^1]: 1 « Admission post-bac et accès à l’enseignement supérieur – un dispositif contesté à réformer », rapport public thématique, octobre 2017 2 Décision n°2017-053 du 30 août 2017
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 # Tableau synoptique des consultations obligatoires
 
@@ -93,12 +89,9 @@ Si l’objectif de porter 80% d’une classe au niveau du baccalauréat a été 
 Le Conseil national de l’enseignement supérieur et de la recherche agricole, agroalimentaire et vétérinaire, dont les compétences sont précisées à l’article L. 814-3 du code rural et de la pêche maritime, a également été consulté sans que cette consultation ne revête toutefois un caractère obligatoire.
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
-
-# Tableau récapitulatif des textes d’application
 
 <!-- tableau id=p008-t101 pages=8 -->
-Tableau récapitulatif des textes d’application
+- **Titre** : Tableau récapitulatif des textes d’application
 
 | Articles | Objet du texte d’application | Nature du texte d’application | Administration compétente |
 | --- | --- | --- | --- |
@@ -109,7 +102,6 @@ Tableau récapitulatif des textes d’application
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 # Articles 1er et 2 Les modalités d’accès au premier cycle des études supérieures 1. État des lieux et diagnostic
 
@@ -128,7 +120,6 @@ Dans la majorité des formations non sélectives (première année de licence et
 [^3]: 3 http://www.education.gouv.fr/pid285/bulletin_officiel.html?cid_bo=115792
 
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
 
 Néanmoins, même si ces taux sont élevés et en progression depuis la mise en place de la plateforme de préinscription, ils ne reflètent pas totalement la satisfaction des vœux prioritairement exprimés par les candidats. Ainsi, en 2017, le nombre de candidats ayant obtenu une proposition d’admission correspondant à leur vœu n°1 est de 53,4% pour l’ensemble des candidats, de 62,6% pour les candidats ayant réussi les épreuves du baccalauréat général, de 49,6% pour les lauréats du baccalauréat technologique et de 40% pour les titulaires du baccalauréat professionnel.
 
@@ -143,7 +134,6 @@ Parallèlement, la satisfaction des vœux des candidats n’est pas corrélée �
 L’application des critères retenus par l’article L. 612-3 du code de l’éducation, lorsque les capacités d’accueil d’une formation non sélective sont insuffisantes au regard du nombre de candidatures, conduit à ce que les candidats dont le profil semble, ne serait-ce que de manière purement statistique, leur permettre d’obtenir le diplôme sur lequel ils se portent candidats peuvent ne pas recevoir de proposition d’admission, alors que des candidats dont le profil est moins en adéquation avec les caractéristiques de la formation le peuvent, générant dans la plupart des cas l’insatisfaction des premiers et l’échec des seconds.
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 Pour départager les candidats répondant aux mêmes critères énoncés à l’article L. 612-3 du code de l’éducation, un tirage au sort est effectué, puisqu’aucun autre critère ne peut être retenu. Si cette modalité garantit une égalité absolue, c’est au prix d’une absence de prise en considération de la singularité des parcours des candidats. Elle est aujourd’hui critiquée par l’ensemble de la communauté universitaire tout comme par les lycéens et leur famille.
 
@@ -162,12 +152,10 @@ A titre d’exemple, la répartition des candidats qui ont accepté une proposit
 -bac général : 55,4% ; - bac technologique : 21,7% ; - bac professionnel : 8%. Toujours à titre d’exemple, en 2017, pour la licence de STAPS de l’université d’Aix-Marseille (site de Marseille), le tirage au sort n’a pas été favorable à de nombreux candidats titulaires d’un bac général, alors que d’autres profils ont été admis : les bacheliers généraux représentaient 69,1% des candidats bacheliers, mais seulement 67,3% des candidats admis, tandis que les bacheliers professionnels représentaient 6,8% des candidats bacheliers, mais 9,4% des admis. Pourtant, l’université délivrait le message suivant à tous les candidats qui se portaient candidat à cette formation : « le caractère scientifique des enseignements dispensés détermine fortement le taux de réussite des étudiants en fonction du baccalauréat d'origine, les étudiants issus des séries S puis ES obtenant des meilleurs résultats que les étudiants issus des filières technologiques (entre 5 et 10% de reçus). Les bacheliers professionnels échouent massivement (1 à 2% de réussite) et ne devraient donc pas choisir cette licence pour laquelle leur formation est inadaptée. » 1.3 Par ailleurs, l’article L. 612-3 du code de l’éducation dispose que le recteur d’académie, chancelier des universités, fixe, pour l’accès aux sections de techniciens supérieurs et aux instituts universitaires de technologie, respectivement un pourcentage minimal de bacheliers professionnels et un pourcentage minimal de bacheliers technologiques, ainsi que des critères appropriés de vérification de leurs aptitudes. Mise en œuvre dans le cadre de la loi n° 2013-660 du 22 juillet 2013 relative à l'enseignement supérieur et à la recherche, cette disposition a permis d’augmenter les taux d’accès des bacheliers technologiques et professionnels dans les filières d’enseignement supérieur où leur chance de réussite sont les meilleures. Les données de la session 2017 du portail Admission Post-Bac confirment les tendances repérées depuis deux ans et sont révélatrices des actions positives déployées dans les académies avec l’ensemble des acteurs impliqués : alors que le nombre de candidats de terminale professionnelle demandant en premier vœu une formation de B.T.S ou de BTSA diminue très légèrement (80 346 en 2017 contre 80 725 en 2016), le nombre de propositions des lycées à S.T.S. faites à ces candidats progresse : 56 842 en 2017 contre 50 557 en 2016. De plus, le nombre de candidats de terminale technologique demandant en premier vœu un D.U.T. croît très légèrement depuis plusieurs années (25 542 en 2017 contre 25 189 en 2016) et l’on constate une légère progression du nombre de propositions faites par les I.U.T. à ces candidats : 16 733 en 2017 contre 16 047 en 2016. 1.4 Enfin, l’article L. 612.3-1 du code de l’éducation, dont les dispositions ont également été introduites par la loi relative à l’enseignement supérieur et la recherche de juillet 2013, crée un droit d’accès dans une filière sélective publique aux jeunes bacheliers de l’année ayant eu les meilleurs résultats au baccalauréat, dans la limite d’un pourcentage défini annuellement par décret. Depuis la promulgation de la loi, le pourcentage de 10 % a été reconduit. L’année 2017 a permis de consolider le dispositif initié en 2014 et renforcé en 2015 et 2016, en élargissant le périmètre des filières sélectives publiques concernées par la mesure et en privilégiant les candidats n’ayant pas obtenu de proposition d’admission sur ce type de formation lors des deux premières phases d’admission de la procédure Admission Post-Bac. En 2017, sur les 10 262 candidats éligibles, seuls 3 155 ont souhaité participer au dispositif. Parmi ces 3 155 candidats :
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
 
 -1 060 candidats ont eu une proposition d’admission sur une formation sélective publique, soit 572 filles et 488 garçons, mais ils ne sont que 984 à avoir accepté cette proposition. - 395 ont obtenu une mention très bien au baccalauréat, 516 une mention bien, 147 une mention assez-bien, 2 ont obtenu leur baccalauréat sans mention. - 245 sont boursiers de l’enseignement secondaire.
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 Les principaux bénéficiaires sont les bacheliers professionnels (394) qui obtiennent majoritairement une formation de BTS (pour 368 d’entre eux), puis les bacheliers généraux des séries Economique et Sociale (216), Scientifique (170) et Littéraire (48) qui obtiennent surtout une CPGE (pour 310 d’entre eux), et enfin les bacheliers technologiques (156) qui reçoivent principalement des propositions d’admission en S.T.S. (86) ou en I.U.T. (47). 2. Objectifs poursuivis
 
@@ -184,7 +172,6 @@ Afin de favoriser la réussite des étudiants, l’article 1er du projet de loi 
 Il revient au candidat d’accepter cette proposition de parcours personnalisé, afin de rejoindre la formation s’il le souhaite. Ce dialogue autour de la proposition de parcours constitue le socle du contrat de réussite pédagogique souhaité par le Président de la République.
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 Par ailleurs, l’article 1er instaure un nouveau dispositif relatif à l’inscription dans les formations, notamment celles dont les capacités d’accueil sont inférieures au nombre de candidatures reçues. Si le principe général demeure bien l’admission de tous les bacheliers au sein des formations non sélectives, les capacités d’accueil sont contraintes et imposent une borne maximale au nombre d’étudiants pouvant suivre dans des conditions de sécurité et d’encadrement satisfaisantes un cursus. Il appartiendra désormais à l’autorité académique de fixer ces capacités, comme d’ailleurs pour l’ensemble des autres formations, après proposition de l’établissement, en tenant compte des contraintes objectives (disponibilité des locaux et des équipements, taux d’encadrement compatible avec des normes de sécurité, notamment pour les travaux pratiques, ainsi qu’avec des garanties de qualité pédagogique). Le Gouvernement a par ailleurs indiqué souhaiter dégager 500 millions d’euros afin de développer l’offre de formation dans les filières en tension et minimiser ainsi les situations où le nombre de candidats serait supérieur au nombre de places disponibles.
 
@@ -207,7 +194,6 @@ A titre d’exemple, la conférence des doyens et directeurs de structures de sc
 Ces compétences peuvent notamment être attestées par la filière de bac choisie et les notes obtenues dans les matières scientifiques en première et terminale (5 trimestres). 2) Disposer de compétences en matière d'expression écrite afin de pouvoir argumenter un raisonnement Ces compétences peuvent notamment être attestées par les notes obtenues au bac français, ainsi que dans les matières littéraires durant les années de lycée (français, philosophie, histoire, sciences économiques et sociales...).
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 ## 3) Disposer de compétences sportives
 
@@ -226,12 +212,10 @@ A l’issue de la phase de saisie des vœux au cours de laquelle chaque candidat
 Si la formation est sélective, l’avis est soit favorable avec, le cas échéant, l’inscription sur une liste d’attente, soit défavorable, comme avant la réforme.
 
 <!-- p. 16 -->
-<!-- pied-page: 16 -->
 
 Si la formation est non sélective et dispose d’une capacité d’accueil suffisante pour satisfaire l’ensemble des candidatures, l’avis est nécessairement favorable mais peut être assorti, le cas échéant, de conditions d’accompagnement pédagogique ou de parcours spécifique. Aucune réponse négative ne peut être opposée au candidat. Si la formation est non sélective, mais dispose d’une capacité d’accueil insuffisante pour satisfaire l’ensemble des candidatures, l’avis est favorable mais peut être assorti, le cas échéant, de conditions d’accompagnement pédagogique ou de parcours spécifique. Compte tenu des capacités d’accueil, un candidat qui bénéficie d’un avis favorable avec ou sans dispositif d’accompagnement pédagogique peut être placé sur une liste d’attente. Aucune réponse négative ne peut, en tout état de cause, lui être opposée à l’issue de l’examen de son dossier Si, à l’issue de l’examen des candidatures, le candidat reçoit plusieurs avis favorables sans placement sur liste d'attente, il choisit, dans un délai d’une semaine, dans laquelle de ces formations il souhaite être inscrit. Il renonce alors aux demandes d’inscription pour lesquelles il a reçu un avis favorable. Il ne renonce pas pour autant aux formations qui ne lui ont pas répondu ou l'ont placé sur liste d'attente. Les places ainsi libérées sont proposées, dès le lendemain, aux candidats placés sur liste d’attente. Ainsi, chaque jour, en validant une des propositions d’admission qui leur est faites, les candidats libèrent des places pour ceux inscrits sur liste d’attente. Ce processus se déroulera dès la fin du mois de mai. En 2017, 8 millions de candidatures ont été faites dans le cadre de la procédure Admission Post Bac. Elles se ventilent ainsi : 2,5 millions dans des filières non sélectives ; 5,5 millions dans les filières sélectives. Afin d’anticiper les effets de la réforme, l’hypothèse a été faite que le nombre moyen de vœux par candidat en Licence serait de 5, ce qui correspond à l’ordre de grandeur actuel. 235 000 inscriptions en première année de Licence sont par ailleurs attendues, ce qui correspondrait à près de 1,2 million de candidatures, auquel s’ajouteraient les vœux formulés par les candidats visant principalement une filière sélective et formulant cependant au moins une candidature en Licence. Le Gouvernement estime que le nombre de dossiers à analyser dans les formations de Licence oscillera donc entre 2 et 2,5 millions, comme c’est le cas aujourd’hui. Ce chiffre doit être rapporté aux 5,5 millions de candidatures qui sont, à l’heure actuelle, examinée par les filières sélectives. En moyenne, il y aura donc 1 000 dossiers à analyser par formation de Licence. Ce nombre est significatif, mais peut être pris en charge par des équipes pédagogiques qui sont par hypothèse dimensionnées à la taille de la formation. Comme dans le processus en vigueur, une phase complémentaire est mise en place à partir de la fin du mois de juin, à l’issue des épreuves écrites du baccalauréat. Elle donne la possibilité aux candidats qui n’auraient reçu aucune proposition d’admission ou n’en auraient accepté aucune de formuler de nouveaux vœux sur des formations disposant encore de places vacantes. Lors de cette procédure complémentaire, les réponses aux candidatures se font au fil du traitement de celles-ci par les établissements formateurs.
 
 <!-- p. 17 -->
-<!-- pied-page: 17 -->
 
 A l’issue de la procédure nationale de préinscription, dès lors qu’un candidat se retrouve sans aucune proposition, l’autorité académique, après accord du candidat, prononcera son inscription dans une formation en tenant compte de son projet d’études, de ses acquis et compétences et des caractéristiques des formations offertes dans la région académique dont le candidat relève.
 
@@ -242,7 +226,6 @@ L’ensemble de la procédure s’achève à la fin du mois septembre. 2.2 L’a
 La modification des modalités d’accès en premier cycle de l’enseignement supérieur, qui sont prévues aux articles L. 612-3 et L. 612-3-1 du code de l’éducation, nécessite un vecteur législatif. Le législateur est par ailleurs seul compétent, en application de l’article 34 de la Constitution de 1958, pour déterminer les principes fondamentaux de l’enseignement dont relèvent les modalités d’accès à l’enseignement supérieur.
 
 <!-- p. 18 -->
-<!-- pied-page: 18 -->
 
 \4. Analyse des impacts des dispositions envisagées 4.1 La présente disposition du projet de loi entraîne principalement des impacts juridiques. L’évolution des modalités d’accès en premier cycle de l’enseignement supérieur implique une modification significative de l’article L. 612-3 du code de l’éducation. L’article L. 612-3-1 est également réécrit afin de permettre l’extension du dispositif dit « des meilleurs bacheliers ». 4.2 Pour rappel, l’Etat a consacré 30,1 milliards d'euros à l'enseignement supérieur en 2015. C'est 2,6 fois plus qu'en 1980 (en euros constants). L'État y participe pour 67,9 %. En 2015, la dépense moyenne par étudiant s'élève à 11 680 euros, soit 40 % de plus qu'en 1980 (en euros constants). 74% de cette dépense concernent les charges liées aux personnels enseignants et non enseignants. La mise en œuvre des articles 1er et 2 du projet de loi s’accompagnera d’un effort budgétaire mobilisant deux leviers :
 
@@ -263,7 +246,6 @@ Des mesures d’application viendront préciser les conditions de mise en œuvre
 Le pourcentage des meilleurs bacheliers susceptibles de bénéficier, en application de l’article L. 612-3-1, d’un accès prioritaire aux formations de premier cycle publiques sera fixé par décret. Le projet de loi est expressément applicable en Nouvelle-Calédonie, en Polynésie française, dans les îles Wallis et Futuna.
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
 
 # Article 3 La suppression du régime de sécurité sociale applicable aux étudiants 1. État des lieux
 
@@ -272,7 +254,6 @@ Le pourcentage des meilleurs bacheliers susceptibles de bénéficier, en applica
 La couverture maladie des étudiants, qui conduit au versement de près de 800 M€ de prestations à 1,8 million de bénéficiaires en 2016, est actuellement assurée par des mutuelles étudiantes qui gèrent la part obligatoire par délégation du régime général. Ce mode de gestion – quasiment unique en Europe – rencontre d’importantes difficultés caractérisées, à la fois, par une qualité de service insuffisante et des coûts de gestion élevés. La qualité de service est hétérogène, mais souvent inférieure à celle du régime général sur de nombreux volets (taux de décroché téléphonique, délai moyen d’attente en accueil physique, volume de réclamations, taux de dématérialisation des flux de prestations en nature). Il en est de même des délais d’obtention d’une carte Vitale qui sont souvent très élevés pour les étudiants. Le régime général verse des remises de gestion aux mutuelles délégataires (54 M€ en 2016 pour les mutuelles d’étudiants, dont 47,6 M€ aux 10 mutuelles régionales du réseau des SMER (sociétés mutualistes étudiantes régionales) et 6,3 M€ à la LMDE (la mutuelle des étudiants) suite à la reprise d’une grande partie des activités de cette dernière par la CNAMTS en octobre 2015). Ces sommes représentent près du quart du montant global des cotisations acquittées par les étudiants pour leur couverture obligatoire. Or, ainsi que l’ont justement souligné les différents rapports et études réalisés sur ce sujet, notamment par le Parlement, la Cour des comptes et les inspections générales de l’Etat,  les difficultés que rencontrent les mutuelles étudiantes sont de nature structurelle et tiennent, en premier lieu, à la spécificité même du régime étudiant, qui est un régime transitoire générant un nombre de mutations significativement plus élevé que dans tous les autres régimes maladie. Il implique notamment la mutation obligatoire du régime des parents – généralement le régime général – vers le régime étudiant lors de la première inscription universitaire et, inversement, une mutation du régime étudiant vers le nouveau régime – souvent là-aussi le régime général – à l’issue des études. Ce phénomène est aggravé par la forte rotation des étudiants (336 000 nouveaux entrants dans l’enseignement supérieur en 2016-2017) ainsi que par les changements de mutuelle gestionnaire que peuvent demander les étudiants d’une année sur l’autre – il y a en effet réaffiliation chaque année – ou les allers et retours entre régimes en cas d’apprentissage ou d’activités salariées pendant les périodes d’études. Cette instabilité est source de complications pour l’ensemble des régimes qui doivent sans arrêt procéder à des radiations puis à des réinscriptions mais surtout aux jeunes assurés, a fortiori lorsqu’ils travaillent également. Cette situation s’avère de fait préjudiciable à la bonne couverture des frais de santé des étudiants.
 
 <!-- p. 20 -->
-<!-- pied-page: 20 -->
 
 # 1.2 Éléments de droit comparé
 
@@ -297,7 +278,6 @@ La mesure proposée vise à supprimer au niveau législatif le dispositif de ges
 [^4]: 4 Cf. Rapport d’information du 12 décembre 2012 de M. Ronan KERDRAON et Mme Catherine PROCACCIA au nom de la commission des affaires sociales du Sénat
 
 <!-- p. 21 -->
-<!-- pied-page: 21 -->
 
 A compter du 1er septembre 2018, les jeunes qui débutent des études supérieures et deviennent étudiants resteront rattachés pour le remboursement de la part de base de leurs frais de santé auprès des organismes qui géraient auparavant leur couverture maladie. Les autres étudiants, qui étaient précédemment rattachés à une mutuelle d’étudiants pour leur couverture de base, resteront rattachés à la même mutuelle pendant l’année universitaire 2018-2019. Au plus tard au 1er septembre 2019, s’ils sont toujours étudiants, ils seront rattachés aux caisses du régime général. 4. Analyse des impacts des dispositions envisagées
 
@@ -318,7 +298,6 @@ La suppression de la cotisation forfaitaire aura un impact à hauteur de 200 M�
 Dans la mesure où leurs effectifs consacrés à la gestion de l’assurance maladie obligatoire seront repris par le régime général, les mutuelles pourront poursuivre leur activité, au titre de la couverture complémentaire, dans des conditions de gestion non déséquilibrée. La loi prévoit la possibilité d’une indemnisation du préjudice éventuellement subi par les mutuelles d’étudiants « du fait de la responsabilité des lois », notamment en lien avec des investissements non amortis ou des baux ou contrats en cours. Cette indemnisation sera appréciée au regard des principes posés par la jurisprudence administrative et son montant sera déterminé par décret dans le cadre d’un constat établi à la suite d’une procédure contradictoire.
 
 <!-- p. 22 -->
-<!-- pied-page: 22 -->
 
 # 4.2.3 Impacts budgétaires
 
@@ -343,7 +322,6 @@ Cette mesure de simplification et de suppression de la cotisation ciblera en pri
 a) La mesure introduira une simplification forte au profit des étudiants qui seront affiliés, à compter de la rentrée universitaire 2018-2019, selon les règles suivantes :
 
 <!-- p. 23 -->
-<!-- pied-page: 23 -->
 
 - s’agissant des nouveaux étudiants (« flux ») : ils resteront affiliés au sein du régime et auprès de l’organisme qui assuraient auparavant leur couverture, comme assuré à titre personnel ; il en résultera une simplification forte pour l’étudiant qui n’aura plus à gérer de changement de situation administrative lors de son entrée dans l’enseignement supérieur puisqu’il conservera le même organisme gestionnaire et la même carte Vitale,
 
@@ -352,7 +330,6 @@ a) La mesure introduira une simplification forte au profit des étudiants qui se
 b) La cotisation forfaitaire maladie sera supprimée, dès la rentrée 2018, pour l’ensemble des étudiants : Actuellement, les étudiants de l’enseignement supérieur âgés de 20 à 28 ans sont redevables d’une cotisation forfaitaire, fixée à 217 € pour l’année universitaire 2017-2018 (arrêté du 27 juillet 2017 fixant la cotisation forfaitaire d'assurance maladie due par les étudiants pour l'année universitaire 2017-2018) en contrepartie de leur couverture de base à l’assurance maladie. La revalorisation de cette cotisation est indexée sur le taux d’inflation des douze derniers mois publiés par l’INSEE. Cette cotisation forfaitaire annuelle, qui contribue au financement de la prise en charge des frais de santé, est versée auprès de l’établissement d’enseignement supérieur en même temps que les frais d’inscription. La mise en œuvre de la protection maladie universelle (PUMA) en 2016, qui a supprimé la notion d’ayant-droit majeur et qui a maintenu les délégations de gestion des mutuelles étudiantes, n’a pas remis en question le paiement de cette cotisation, versée par plus de 850 000 étudiants en 2015, pour un rendement de 205 M€. Ce montant couvrait toutefois seulement 28% des dépenses de santé de cette population en 2015, dépense totale qui s’élevait à 741 M€, en augmentation de 3% par rapport à l’année 2014. Le rendement de la cotisation a par ailleurs diminué en 2016, pour s’établir à 185 M€, et devrait atteindre 190 M€ en 2017. Dans la logique de la PUMA, et dans un souci de simplification pour les régimes et pour les assurés eux-mêmes, la présente mesure supprime pour l’ensemble des étudiants (stock et flux) le paiement de cette cotisation forfaitaire maladie. La suppression de la cotisation étudiante fait ainsi entrer les étudiants dans le droit commun de la PUMA ; ces derniers contribueront au financement de la sécurité sociale en fonction de leur situation et de leurs ressources.
 
 <!-- p. 24 -->
-<!-- pied-page: 24 -->
 
 Ainsi, si l’étudiant travaille, il cotisera sur ses revenus d’activité et ses droits à prestation maladie seront ouverts à ce titre. Les étudiants inactifs ou dont les revenus d’activité sont trop faibles pour que leurs cotisations sur ces revenus puissent être considérées comme suffisantes au regard de l’octroi des droits à l’assurance maladie (salaire inférieur à 3860 euros par an), seront susceptibles d’être redevables de la cotisation annuelle prévue à l’article L. 380-2 du code de la sécurité sociale. Cette cotisation est assise sur les revenus du capital supérieurs à 25 % du plafond annuel de la sécurité sociale (soit 9 963 € en 2017). Les personnes qui sont en dessous de ce seuil (ce qui sera en pratique le cas de la très grande majorité des étudiants) n’acquitteront donc pas cette cotisation. Pour les étudiants boursiers, le montant des bourses n’est pas imposable et, en tout état de cause, inférieur au seuil de la cotisation mentionnée à l’article L. 380-25. Ils seront donc dispensés du paiement de cette cotisation. Cette disposition, qui entrera en vigueur le 1er septembre 2018, constitue une mesure de soutien en faveur des étudiants et de leur famille.
 
@@ -361,7 +338,6 @@ c) Le principe d’actions de prévention et d’accompagnement en santé au pro
 [^5]: 5 Pour un boursier qui serait éligible à l’échelon le plus élevé de la bourse sur critères sociaux, qui aurait droit au maintien de la bourse pendant les grandes vacances universitaires et bénéficierait de toutes les majorations possibles (aide au mérite au titre de l’obtention d’une mention très bien au baccalauréat et aide internationale pour suivre une formation supérieure à l'étranger dans le cadre d'un programme d'échanges ou effectuer un stage international), le montant maximal perçu serait de 7961 euros par an (6661+900+400= 7961) (cf arrêté du 21 juillet 2017 portant sur les taux des bourses d'enseignement supérieur du ministère de l'enseignement supérieur, de la recherche et de l'innovation pour l'année universitaire 2017-2018).
 
 <!-- p. 25 -->
-<!-- pied-page: 25 -->
 
 # 4.4.2 Impacts sur les particuliers
 
@@ -378,7 +354,7 @@ La mesure s’appliquera au 1er septembre 2018 avec une distinction entre les je
 # 5.2.2 Application dans l’espace
 
 <!-- tableau id=p025-t413 pages=25 -->
-Application de la mesure envisagée dans les collectivités d’outre-mer :
+- **Titre** : Application de la mesure envisagée dans les collectivités d’outre-mer :
 
 | Collectivités d'Outre-mer | Collectivités d'Outre-mer |
 | --- | --- |
@@ -394,14 +370,12 @@ Application de la mesure envisagée dans les collectivités d’outre-mer :
 - Décret modifiant le code de la sécurité sociale - partie réglementaire - Décrets en Conseil d’Etat (notamment, modification des articles R. 160-25 à R. 160-29 et D. 160-14 et abrogation de la section 3 du chapitre 1er du titre 8 du livre 3). Ce décret adaptera notamment les dispositions qui fixent l’âge auquel les jeunes rattachés, pour leur couverture maladie, du fait de la situation dans laquelle ils se trouvaient en tant qu’ayants droits, dans un régime autre que le régime général, sont amenés à rejoindre ce dernier régime. Jusqu’à présent ces dispositions ne jouaient que pour les jeunes sans activité professionnelle et non inscrits dans un établissement d’enseignement supérieur et l’âge correspondant était fixé à 20 ans. Dans la mesure où ces dispositions porteront désormais sur l’ensemble des jeunes, cet âge sera fixé au-delà, autour de 24-25 ans (seuls 10% des jeunes poursuivent en effet des études plus tard).
 
 <!-- p. 26 -->
-<!-- pied-page: 26 -->
 
 - Décret fixant les conditions et les modalités de l’indemnisation prévue au dernier alinéa du VI de l’article 3 du projet de loi dans l’hypothèse où un préjudice présentant un caractère anormal et spécial, pour les mutuelles étudiantes résulterait de la suppression de leur délégation de gestion.
 
 - Arrêté fixant les catégories d’établissements d’enseignement supérieur dans lesquels les périodes d’étude peuvent donner lieu à validation pour la retraite. Cet arrêté viendra de fait remplacer l’arrêté du 28 juillet 1989 fixant les conditions d'application du régime de sécurité sociale des étudiants sera modifié.
 
 <!-- p. 27 -->
-<!-- pied-page: 27 -->
 
 # Article 4 La création d’une contribution destinée à favoriser l’accompagnement social, sanitaire, culturel et sportif
 
@@ -412,7 +386,6 @@ Application de la mesure envisagée dans les collectivités d’outre-mer :
 6https://cache.media.enseignementsup-recherche.gouv.fr/file/2015/56/7/MAP_Tome_5_2013-093_vie_de_campus_449567.pdf 7 http://www.ove-national.education.fr/enquete/2016 et notamment sur les données socio-démographiques http://www.ove-national.education.fr/medias/Fiche_sociodemo_CdV_2016.pdf
 
 <!-- p. 28 -->
-<!-- pied-page: 28 -->
 
 1.2 Le financement de la vie de campus relève de l’autonomie des établissements et des partenariats qu’ils nouent le cas échéant avec le réseau des œuvres universitaires et scolaires et les collectivités territoriales. Toutefois, trois sources de financement spécifique peuvent être mobilisées pour financer les actions dans ce domaine :
 
@@ -427,7 +400,6 @@ La mise en place d’une contribution destinée à favoriser l’accompagnement 
 -en permettant par exemple aux services de santé universitaires de pratiquer des consultations pour la maîtrise de la fécondité (consultations, prescriptions de la contraception régulière, dépistages des IST…) ;
 
 <!-- p. 29 -->
-<!-- pied-page: 29 -->
 
 -en favorisant le déploiement du dispositif des étudiants relais santé dans les établissements d’enseignement supérieur, gage d’un accompagnement de pairs à pairs ; - en développant des nouveaux centres de santé universitaires pour lutter contre le renoncement aux soins, notamment pour raison financière, et faciliter l’accès aux soins sur les lieux d’études ; - en autorisant l’ensemble des services de santé universitaires à orienter les étudiants dans le parcours de soins coordonné et de réaliser des prescriptions sans pénalité pour les étudiants ; - en développant les consultations de psychologues et de psychiatres au sein de leurs établissements, dans le cadre du plan d’action interministériel en faveur du bien-être et de la santé des jeunes. 2.2 Cette contribution permettra également de développer la pratique sportive des étudiants, dans le but de permettre au plus grand nombre d’entre eux de se former et de s’épanouir par la pratique des activités sportives et favoriser le rayonnement du sport. Cela se traduira par exemple par :
 
@@ -438,7 +410,6 @@ La mise en place d’une contribution destinée à favoriser l’accompagnement 
 L'article 34 de la Constitution dispose que « la loi fixe […] les règles concernant l'assiette, le taux et les modalités de recouvrement des impositions de toutes natures ». La suppression du droit annuel représentant la participation des étudiants aux dépenses de la médecine préventive de l'enseignement supérieur, actuellement prévu par l’article L. 831-3 du code de l’éducation, nécessite un vecteur législatif.
 
 <!-- p. 30 -->
-<!-- pied-page: 30 -->
 
 # 4. Analyse des impacts des dispositions envisagées
 
@@ -451,7 +422,6 @@ Le second alinéa de l’article L. 831-3, qui servait de fondement au versement
 4.2. Impacts économiques et sociaux 4.2.1 En tenant compte des prévisions des effectifs de l’année universitaire 2017-2018, du montant annuel de la contribution par cycle d’études prévu par le projet de loi et sachant que les élèves et étudiants boursiers de l’enseignement supérieur sont exonérés de son versement, la création de cette contribution générerait une recette brute d’environ 113 millions d’euros par an. Cependant, le droit annuel représentant la participation des étudiants aux dépenses de la médecine préventive de l'enseignement supérieur est supprimé, ce qui constitue une perte de 7,8 millions d’euros, sur la base de 5,10 euros par étudiant. De même, la part minimale des droits de scolarité des établissements publics d'enseignement supérieur relevant du ministre chargé de l'enseignement supérieur réservée au fonds de solidarité et de développement des initiatives étudiantes, qui s’élève en 2017 à 16 euros, ne sera pas maintenue, ce qui correspond à une perte de 15,3 millions d’euros pour l’année, les étudiants boursiers en étant exonérés. Enfin, en estimant que 20% des étudiants paient actuellement des droits spécifiques pour pratiquer au sein de leur établissement une pratique sportive ou culturelle en dehors de leur cursus d’études pour un montant moyen de 20 euros, et que ces droits sont supprimés au profit de la nouvelle contribution introduite par le projet de loi, une perte de 8,5 millions d’euros par an est à prévoir. Ainsi, la mise en œuvre de l’article 4 du projet de loi génèrera une recette nette de l’ordre de 81,4 millions d’euros par an. Le montant de la contribution sera indexé sur l’indice des prix à la consommation hors tabac 4.2.2 Afin d’assurer un suivi des modalités d’utilisation des fonds alimentés par cette contribution au sein des établissements, une commission réunissant les différents acteurs et notamment les représentants des étudiants sera créée dans chaque établissement afin de proposer une répartition du montant global de la contribution étudiante entre les différents services impliqués dans la vie de campus. La commission veillera à une répartition équilibrée du « fonds » entre les différents services concernés en tenant compte de la politique menée par l’établissement dans les différents domaines de la vie de campus. La répartition sera transmise au conseil d’administration pour adoption après avis de la commission de la formation et de la vie universitaire pour les universités et pour les autres établissements par l’instance compétente qui en tient lieu.
 
 <!-- p. 31 -->
-<!-- pied-page: 31 -->
 
 # 4.3. Impacts en termes d'égalité réelle entre les femmes et les hommes et en termes d’handicap
 
@@ -466,7 +436,6 @@ Le Conseil national de l’enseignement supérieur et de la recherche et le Cons
 La contribution créée par la présente disposition du projet de loi sera acquittée par les étudiants dès la prochaine rentrée universitaire. Un décret sera adopté avant cette date pour fixer la part reversée par les CROUS aux différentes catégories d’établissements. Cette part sera en fonction des effectifs et du nombre de sites d’implantation de ces établissements.
 
 <!-- p. 32 -->
-<!-- pied-page: 32 -->
 
 # Article 5 L’année de césure
 
@@ -481,7 +450,6 @@ L’étudiant qui souhaite temporairement interrompre ses études dans ce cadre,
 [^8]: 8 Circulaire n°2015-122 du 22 juillet 2015 9 En 2013-2014, 102 écoles (ingénieur, management et autres spécialités) de la CGE sur 213 ont déclaré des étudiants en césure.
 
 <!-- p. 33 -->
-<!-- pied-page: 33 -->
 
 1.4 Dans les autres pays européens, les phases de transition entre emploi, études et autres expériences sont mieux tolérées. Le principe des périodes de césure, notamment, y est mieux accepté. Celles-ci sont considérées comme un temps de construction personnelle qui est aussi formateur que les études. 2. Objectifs poursuivis
 
@@ -496,7 +464,6 @@ La consécration au niveau législatif du dispositif de la césure implique la c
 Le Conseil national de l’enseignement supérieur et de la recherche et le Conseil national de l’enseignement supérieur et de la recherche agricole, agroalimentaire et vétérinaire ont été consultés.
 
 <!-- p. 34 -->
-<!-- pied-page: 34 -->
 
 # 6. Modalités d’application
 

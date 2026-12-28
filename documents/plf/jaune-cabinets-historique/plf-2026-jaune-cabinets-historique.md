@@ -23,8 +23,9 @@ errata: []
 
 # 2007
 
-<!-- tableau id=p001-t003 feuille=2007 plage=B3:I71 unite="en euros" -->
-Cabinets ministériels au 1er septembre 2007
+<!-- tableau id=p001-t003 feuille=2007 plage=B3:I71 -->
+- **Titre** : Cabinets ministériels au 1er septembre 2007
+- **Unité** : en euros
 
 | MINISTERES › Affaires étrangères et européennes | + | 2007 Membres en effectifs physiques › 51 | 2007 Fonctions support en effectifs physiques › 255 | 2007 Dotation annuelle ISP en euros › 2 108 760 |
 | --- | --- | --- | --- | --- |
@@ -81,8 +82,9 @@ Cabinets ministériels au 1er septembre 2007
 
 # 2008
 
-<!-- tableau id=p002-t003 feuille=2008 plage=B3:I76 unite="en euros" -->
-Cabinets ministériels au 1er juillet 2008
+<!-- tableau id=p002-t003 feuille=2008 plage=B3:I76 -->
+- **Titre** : Cabinets ministériels au 1er juillet 2008
+- **Unité** : en euros
 
 | MINISTERES › Affaires étrangères et européennes | + | 2008 Membres en effectifs physiques › 56 | 2008 Fonctions support en effectifs physiques › 270 | 2008 Dotation annuelle ISP en euros › 2 193 560 |
 | --- | --- | --- | --- | --- |
@@ -144,8 +146,9 @@ Cabinets ministériels au 1er juillet 2008
 
 # 2009
 
-<!-- tableau id=p003-t003 feuille=2009 plage=B3:I80 unite="en euros" -->
-Cabinets ministériels au 1er août 2009
+<!-- tableau id=p003-t003 feuille=2009 plage=B3:I80 -->
+- **Titre** : Cabinets ministériels au 1er août 2009
+- **Unité** : en euros
 
 | MINISTERES › Affaires étrangères et européennes | + | 2009 Membres en effectifs physiques › 42 | 2009 Fonctions support en effectifs physiques › 249 | 2009 Dotation annuelle ISP en euros › 2 108 040 |
 | --- | --- | --- | --- | --- |
@@ -210,8 +213,9 @@ Cabinets ministériels au 1er août 2009
 
 # 2010
 
-<!-- tableau id=p004-t003 feuille=2010 plage=B3:I78 unite="en euros" -->
-Cabinets ministériels au 1er juillet 2010
+<!-- tableau id=p004-t003 feuille=2010 plage=B3:I78 -->
+- **Titre** : Cabinets ministériels au 1er juillet 2010
+- **Unité** : en euros
 
 | MINISTERES › Affaires étrangères et européennes | + | 2010 Membres en effectifs physiques › 40 | 2010 Fonctions support en effectifs physiques › 232 | 2010 Dotation annuelle ISP en euros › 2 108 040 |
 | --- | --- | --- | --- | --- |
@@ -281,8 +285,9 @@ Cabinets ministériels au 1er juillet 2010
 
 # 2011
 
-<!-- tableau id=p005-t003 feuille=2011 plage=B3:I74 unite="en euros" -->
-Cabinets ministériels au 1er août 2011
+<!-- tableau id=p005-t003 feuille=2011 plage=B3:I74 -->
+- **Titre** : Cabinets ministériels au 1er août 2011
+- **Unité** : en euros
 
 | MINISTERES › Affaires étrangères et européennes | + | 2011 Membres en effectifs physiques › 45 | 2011 Fonctions support en effectifs physiques › 190 | 2011 Dotation annuelle ISP en euros › 2 360 000 |
 | --- | --- | --- | --- | --- |
@@ -341,8 +346,9 @@ Cabinets ministériels au 1er août 2011
 
 # 2012
 
-<!-- tableau id=p006-t003 feuille=2012 plage=B3:I89 unite="en euros" -->
-Cabinets ministériels au 1er août  2012
+<!-- tableau id=p006-t003 feuille=2012 plage=B3:I89 -->
+- **Titre** : Cabinets ministériels au 1er août  2012
+- **Unité** : en euros
 
 | MINISTERES › Affaires étrangères | + | 2012 Membres de cabinet en effectifs physiques › 52 | 2012 Fonctions support en effectifs physiques › 199 | 2012 Dotation annuelle ISP en euros › 2 253 193 |
 | --- | --- | --- | --- | --- |
@@ -412,8 +418,9 @@ Cabinets ministériels au 1er août  2012
 
 # 2013
 
-<!-- tableau id=p007-t002 feuille=2013 plage=B2:I86 unite="en euros" -->
-Cabinets ministériels au 1er août 2013
+<!-- tableau id=p007-t002 feuille=2013 plage=B2:I86 -->
+- **Titre** : Cabinets ministériels au 1er août 2013
+- **Unité** : en euros
 
 | MINISTERES › Affaires étrangères | + | 2013 Membres de cabinet en effectifs physiques › 51 | 2013 Fonctions support en effectifs physiques › 214 | 2013 Dotation annuelle ISP en euros › 2 397 898 |
 | --- | --- | --- | --- | --- |
@@ -482,8 +489,9 @@ Cabinets ministériels au 1er août 2013
 
 # 2014
 
-<!-- tableau id=p008-t002 feuille=2014 plage=B2:I71 unite="en euros" -->
-Cabinets ministériels au 1er août 2014
+<!-- tableau id=p008-t002 feuille=2014 plage=B2:I71 -->
+- **Titre** : Cabinets ministériels au 1er août 2014
+- **Unité** : en euros
 
 | MINISTERES › Affaires étrangères et développement international | + | 2014 Membres de cabinet en effectifs physiques › 45 | 2014 Fonctions support en effectifs physiques › 199 | 2014 Dotation annuelle ISP en euros › 2 090 000 |
 | --- | --- | --- | --- | --- |
@@ -545,10 +553,9 @@ Cabinets ministériels au 1er août 2014
 | Total général | 461 | 2 306 | 24 217 000 |
 <!-- /tableau -->
 
-# 2015
-
-<!-- tableau id=p009-t001 feuille=2015 plage=A1:I75 unite="en euros" -->
-2015
+<!-- tableau id=p009-t001 feuille=2015 plage=A1:I75 -->
+- **Titre** : 2015
+- **Unité** : en euros
 
 |  | Cabinets ministériels au 1er août 2015 › MINISTERES › Affaires étrangères et développement international | Cabinets ministériels au 1er août 2015 › MINISTERES › Affaires étrangères et développement international | Cabinets ministériels au 1er août 2015 | Cabinets ministériels au 1er août 2015 › 2015 Membres de cabinet en effectifs physiques › 45 | Cabinets ministériels au 1er août 2015 | Cabinets ministériels au 1er août 2015 › 2015 Fonctions support en effectifs physiques › 199 | Cabinets ministériels au 1er août 2015 | Cabinets ministériels au 1er août 2015 › 2015 Dotation annuelle ISP en euros › 2 177 000 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -607,10 +614,9 @@ Cabinets ministériels au 1er août 2014
 |  |  | Total général |  | 495 |  | 2 334 |  | 25 104 104 |
 <!-- /tableau -->
 
-# 2016
-
-<!-- tableau id=p010-t001 feuille=2016 plage=A1:J82 unite="en euros" -->
-2016
+<!-- tableau id=p010-t001 feuille=2016 plage=A1:J82 -->
+- **Titre** : 2016
+- **Unité** : en euros
 
 |  |  | Cabinets ministériels au 1er août 2016 › MINISTERES › Affaires étrangères et développement international | Cabinets ministériels au 1er août 2016 › MINISTERES › Affaires étrangères et développement international | Cabinets ministériels au 1er août 2016 | Cabinets ministériels au 1er août 2016 › 2016 Membres de cabinet en effectifs physiques › 44 | Cabinets ministériels au 1er août 2016 | Cabinets ministériels au 1er août 2016 › 2016 Fonctions support en effectifs physiques › 197 | Cabinets ministériels au 1er août 2016 | Cabinets ministériels au 1er août 2016 › 2016 Dotation annuelle ISP en euros › 2 183 000 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -684,8 +690,9 @@ MINISTERES
 
 2017 Fonctions support
 
-<!-- tableau id=p011-t003 feuille=2017 plage=A3:I72 unite="en euros" -->
-2017 Dotation annuelle ISP
+<!-- tableau id=p011-t003 feuille=2017 plage=A3:I72 -->
+- **Titre** : 2017 Dotation annuelle ISP
+- **Unité** : en euros
 
 | 14 › 13 | Action et comptes publics › Agriculture et alimentation › Armées | Action et comptes publics › Ministre de l'action et des comptes publics › Agriculture et alimentation › Ministre de l'agriculture et de l'alimentation › Armées | en effectifs physiques › 10 › 13 | en effectifs physiques › 60 › 91 › 217 | en euros › 570 840 › 329 438 › 1 309 000 |
 | --- | --- | --- | --- | --- | --- |
@@ -736,10 +743,9 @@ MINISTERES
 |  |  |  | 300 | 2 040 | 21 068 615 |
 <!-- /tableau -->
 
-# 2018
-
-<!-- tableau id=p012-t001 feuille=2018 plage=A1:K71 unite="en euros" -->
-2018
+<!-- tableau id=p012-t001 feuille=2018 plage=A1:K71 -->
+- **Titre** : 2018
+- **Unité** : en euros
 
 |  | Cabinets ministériels au 1er août 2018 › MINISTERES | Cabinets ministériels au 1er août 2018 › MINISTERES | Cabinets ministériels au 1er août 2018 | Cabinets ministériels au 1er août 2018 › Total en effectifs physiques | Cabinets ministériels au 1er août 2018 | Cabinets ministériels au 1er août 2018 › 2018 Membres de cabinet en effectifs physiques | Cabinets ministériels au 1er août 2018 | Cabinets ministériels au 1er août 2018 › 2018 Fonctions support en effectifs physiques | 2018 Dotation annuelle ISP en euros |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -795,10 +801,9 @@ MINISTERES
 |  |  | Total général |  | 2 377 |  | 311 |  | 2 066 | 21 532 310 |
 <!-- /tableau -->
 
-# 2019
-
-<!-- tableau id=p013-t001 feuille=2019 plage=A1:K76 unite="en euros" -->
-2019
+<!-- tableau id=p013-t001 feuille=2019 plage=A1:K76 -->
+- **Titre** : 2019
+- **Unité** : en euros
 
 |  | Cabinets ministériels au 1er août 2019 › MINISTERES | Cabinets ministériels au 1er août 2019 › MINISTERES | Cabinets ministériels au 1er août 2019 | Cabinets ministériels au 1er août 2019 › Total en effectifs physiques | Cabinets ministériels au 1er août 2019 | Cabinets ministériels au 1er août 2019 › 2019 Membres de cabinet en effectifs physiques | Cabinets ministériels au 1er août 2019 | Cabinets ministériels au 1er août 2019 › 2019 Fonctions support en effectifs physiques | 2019 Dotation annuelle ISP en euros |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -859,10 +864,9 @@ MINISTERES
 |  |  | Total général |  | 2 416 |  | 324 |  | 2 092 | 22 322 001 |
 <!-- /tableau -->
 
-# 2020
-
-<!-- tableau id=p014-t001 feuille=2020 plage=A1:K84 unite="en euros" -->
-2020
+<!-- tableau id=p014-t001 feuille=2020 plage=A1:K84 -->
+- **Titre** : 2020
+- **Unité** : en euros
 
 |  | Cabinets ministériels au 1er août 2020 › MINISTERES | Cabinets ministériels au 1er août 2020 › MINISTERES | Cabinets ministériels au 1er août 2020 | Cabinets ministériels au 1er août 2020 › Total en effectifs physiques | Cabinets ministériels au 1er août 2020 | Cabinets ministériels au 1er août 2020 › 2020 Membres de cabinet en effectifs physiques | Cabinets ministériels au 1er août 2020 | Cabinets ministériels au 1er août 2020 › 2020 Fonctions support en effectifs physiques | 2020 Dotation annuelle ISP en euros |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -931,10 +935,9 @@ MINISTERES
 |  |  | Total général |  | 2 433 |  | 373 |  | 2 060 | 26 358 025 |
 <!-- /tableau -->
 
-# 2021
-
-<!-- tableau id=p015-t001 feuille=2021 plage=B1:K84 unite="en euros" -->
-2021
+<!-- tableau id=p015-t001 feuille=2021 plage=B1:K84 -->
+- **Titre** : 2021
+- **Unité** : en euros
 
 | Cabinets ministériels au 1er août 2021 › MINISTERES | + | Cabinets ministériels au 1er août 2021 | Cabinets ministériels au 1er août 2021 › Total en effectifs physiques | Cabinets ministériels au 1er août 2021 | Cabinets ministériels au 1er août 2021 › 2021 Membres de cabinet en effectifs physiques | Cabinets ministériels au 1er août 2021 | Cabinets ministériels au 1er août 2021 › 2021 Fonctions support en effectifs physiques | 2021 Dotation annuelle ISP en euros |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1003,10 +1006,9 @@ MINISTERES
 |  | Total général |  | 2 872 |  | 570 |  | 2 302 | 27 700 651 |
 <!-- /tableau -->
 
-# 2022
-
-<!-- tableau id=p016-t001 feuille=2022 plage=B1:K79 unite="en euros" -->
-2022
+<!-- tableau id=p016-t001 feuille=2022 plage=B1:K79 -->
+- **Titre** : 2022
+- **Unité** : en euros
 
 | Cabinets ministériels au 1er août 2022 › MINISTERES | + | Cabinets ministériels au 1er août 2022 | Cabinets ministériels au 1er août 2022 › Total en effectifs physiques | Cabinets ministériels au 1er août 2022 | Cabinets ministériels au 1er août 2022 › 2022 Membres de cabinet en effectifs physiques | Cabinets ministériels au 1er août 2022 | Cabinets ministériels au 1er août 2022 › 2022 Fonctions support en effectifs physiques | 2022 Dotation annuelle ISP en euros |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1072,10 +1074,9 @@ MINISTERES
 |  | Total général |  | 2 629 |  | 514 |  | 2 115 | 26 717 858 |
 <!-- /tableau -->
 
-# 2023
-
-<!-- tableau id=p017-t001 feuille=2023 plage=B1:K76 unite="en euros" -->
-2023
+<!-- tableau id=p017-t001 feuille=2023 plage=B1:K76 -->
+- **Titre** : 2023
+- **Unité** : en euros
 
 | Cabinets ministériels au 1er août 2023 › MINISTERES | + | Cabinets ministériels au 1er août 2023 | Cabinets ministériels au 1er août 2023 › Total en effectifs physiques | Cabinets ministériels au 1er août 2023 | Cabinets ministériels au 1er août 2023 › 2023 Membres de cabinet en effectifs physiques | Cabinets ministériels au 1er août 2023 | Cabinets ministériels au 1er août 2023 › 2023 Fonctions support en effectifs physiques | 2023 Dotation annuelle ISP en euros |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1138,10 +1139,9 @@ MINISTERES
 |  | Total général |  | 2 726 |  | 488 |  | 2 238 | 25 719 592 |
 <!-- /tableau -->
 
-# 2024
-
-<!-- tableau id=p018-t001 feuille=2024 plage=B1:K64 unite="en euros" -->
-2024
+<!-- tableau id=p018-t001 feuille=2024 plage=B1:K64 -->
+- **Titre** : 2024
+- **Unité** : en euros
 
 | Cabinets ministériels au 1er juillet 2024 › MINISTERES | + | Cabinets ministériels au 1er juillet 2024 | Cabinets ministériels au 1er juillet 2024 › Total en effectifs physiques | Cabinets ministériels au 1er juillet 2024 | Cabinets ministériels au 1er juillet 2024 › 2024 Membres de cabinet en effectifs physiques | Cabinets ministériels au 1er juillet 2024 | Cabinets ministériels au 1er juillet 2024 › 2024 Fonctions support en effectifs physiques | 2024 Dotation annuelle ISP en euros |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1202,10 +1202,9 @@ MINISTERES
 | Total général | 2 692 | 482 | 2 210 | 25 890 862 |
 <!-- /tableau -->
 
-# 2025
-
-<!-- tableau id=p019-t001 feuille=2025 plage=B1:K55 unite="en euros" -->
-2025
+<!-- tableau id=p019-t001 feuille=2025 plage=B1:K55 -->
+- **Titre** : 2025
+- **Unité** : en euros
 
 | Cabinets ministériels au 1er juillet 2025 › MINISTERES | + | Cabinets ministériels au 1er juillet 2025 | Cabinets ministériels au 1er juillet 2025 › Total en effectifs physiques | Cabinets ministériels au 1er juillet 2025 | Cabinets ministériels au 1er juillet 2025 › 2025 Membres de cabinet en effectifs physiques | Cabinets ministériels au 1er juillet 2025 | Cabinets ministériels au 1er juillet 2025 › 2025 Fonctions support en effectifs physiques | 2025 Dotation annuelle ISP en euros |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

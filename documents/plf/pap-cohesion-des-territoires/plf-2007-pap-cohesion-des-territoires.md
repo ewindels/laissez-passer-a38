@@ -242,10 +242,8 @@ La mission «Ville et Logement» vise, au travers de ses programmes «Rénovatio
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p016-t255 pages=16 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
@@ -254,10 +252,8 @@ La mission «Ville et Logement» vise, au travers de ses programmes «Rénovatio
 | Totaux 400 000 000 |  |  |  |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p016-t406 pages=16 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
@@ -271,10 +267,8 @@ La mission «Ville et Logement» vise, au travers de ses programmes «Rénovatio
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p017-t255 pages=17 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
@@ -283,10 +277,8 @@ La mission «Ville et Logement» vise, au travers de ses programmes «Rénovatio
 | Totaux 305 044 500 |  |  |  |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p017-t406 pages=17 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
@@ -298,10 +290,8 @@ La mission «Ville et Logement» vise, au travers de ses programmes «Rénovatio
 <!-- p. 18 -->
 <!-- entete-page: 18 Rénovation urbaine Programme n° 202 CRÉDITS DU PROGRAMME PLF 2007 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p018-t237 pages=18 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -317,10 +307,9 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
-### DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
-
-<!-- tableau id=p019-t254 pages=19 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+<!-- tableau id=p019-t254 pages=19 -->
+- **Titre** : DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+- **Unité** : (En millions d’euros)
 
 | Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
@@ -334,10 +323,8 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p020-t236 pages=20 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -428,10 +415,8 @@ Objectif concourant aux politiques transversales suivantes :
 <!-- p. 26 -->
 <!-- entete-page: 26 Rénovation urbaine Programme n° 202 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
-### INDICATEUR 1.1 : taux de couverture des démolitions par des reconstructions
-
 <!-- tableau id=p026-t143 pages=26 -->
-INDICATEUR 1.1 : taux de couverture des démolitions par des reconstructions
+- **Titre** : INDICATEUR 1.1 : taux de couverture des démolitions par des reconstructions
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -443,10 +428,8 @@ Précisions méthodologiques : Sources des données : délégation interministé
 
 - A la fin 2005, ont été engagés, d’un point de vue comptable, les dossiers relatifs à la démolition d’environ 22.000 logements et à la construction d’environ 11.800 logements ; le taux de couverture des démolitions par des reconstructions est donc de 53,6% - La valeur cible est de 100 : l’offre locative doit être reconstituée dans son intégralité.
 
-### INDICATEUR 1.2 : différentiel entre le taux de vacance des logements sociaux en ZUS et celui observé dans les unités urbaines correspondantes
-
 <!-- tableau id=p026-t387 pages=26 -->
-INDICATEUR 1.2 : différentiel entre le taux de vacance des logements sociaux en ZUS et celui observé dans les unités urbaines correspondantes
+- **Titre** : INDICATEUR 1.2 : différentiel entre le taux de vacance des logements sociaux en ZUS et celui observé dans les unités urbaines correspondantes
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -470,10 +453,8 @@ La finalité est de rendre, aux yeux des habitants, l’environnement aussi agr�
 
 - de la performance des dessertes et de la richesse en équipements du quartier dans lequel il se trouve.
 
-### INDICATEUR 2.1 : différentiel entre l’indice de satisfaction des habitants des ZUS quant à la qualité de l’environnement de leur logement et celui constaté dans les unités urbaines correspondantes
-
 <!-- tableau id=p027-t240 pages=27 -->
-INDICATEUR 2.1 : différentiel entre l’indice de satisfaction des habitants des ZUS quant à la qualité de l’environnement de leur logement et celui constaté dans les unités urbaines correspondantes
+- **Titre** : INDICATEUR 2.1 : différentiel entre l’indice de satisfaction des habitants des ZUS quant à la qualité de l’environnement de leur logement et celui constaté dans les unités urbaines correspondantes
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -501,10 +482,8 @@ Objectif concourant aux politiques transversales suivantes :
 <!-- p. 28 -->
 <!-- entete-page: 28 Rénovation urbaine Programme n° 202 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
-### INDICATEUR 3.1 : part des crédits mobilisés pour la rénovation urbaine selon le niveau de priorité des zones à rénover
-
 <!-- tableau id=p028-t155 pages=28 -->
-INDICATEUR 3.1 : part des crédits mobilisés pour la rénovation urbaine selon le niveau de priorité des zones à rénover
+- **Titre** : INDICATEUR 3.1 : part des crédits mobilisés pour la rénovation urbaine selon le niveau de priorité des zones à rénover
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -523,10 +502,8 @@ Précisions méthodologiques : Sources des données : délégation interministé
 
 La loi du 1er août 2003 d’orientation et de programmation pour la ville et la rénovation urbaine, modifiée dans le cadre du plan de cohésion sociale et de la loi portant engagement national pour le logement, précise que les crédits consacrés par l’État à la mise en œuvre du programme national de rénovation urbaine, ouverts par les lois de finances entre 2004 et 2013, sont fixés à 5 Md€, aucune dotation annuelle au cours de cette période ne pouvant être inférieure à 465 M€. L’ensemble des projets de rénovation urbaine sur les quartiers prioritaires devrait être validé d’ici la fin 2006. Le coût global du programme, toutes sources de financement confondues (ANRU, Union européenne, collectivités locales) sera alors définitivement connu et devrait être de l’ordre de 30 milliards d’euros, chaque projet décliné en opérations se voyant réserver une enveloppe référentielle de crédits. L’objectif sera de mener à bien l’ensemble des projets validés sans dépassement de délais ni de coûts.
 
-### INDICATEUR 4.1 : évolution du coût moyen des opérations d’investissement financées dans le cadre du programme national de rénovation urbaine
-
 <!-- tableau id=p028-t629 pages=28 -->
-INDICATEUR 4.1 : évolution du coût moyen des opérations d’investissement financées dans le cadre du programme national de rénovation urbaine
+- **Titre** : INDICATEUR 4.1 : évolution du coût moyen des opérations d’investissement financées dans le cadre du programme national de rénovation urbaine
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -549,10 +526,8 @@ Précisions méthodologiques : Sources des données : délégation interministé
 
 - chaque année, l’indicateur sera calculé en évolution cumulée depuis l’année de base (indice base 100 en 2004) et comparé à l’évolution de l’ICC sur la même base (l’indice base 100 est égal à la moyenne de l’ICC sur les 4 trimestres 2004, soit 1258,25). L’indicateur est donné en écart par rapport à l’évolution de l’ICC : la valeur de l’ICC de référence est la suivante : 2004 : 100 (base) 2005 : 104,8 2006 : 108,3 - l’objectif est de s’assurer que les coûts des opérations principales du PNRU (constructions, démolitions, réhabilitations) évoluent au maximum, sur la durée du programme, au rythme de l’ICC. Lecture : en prévision 2006, le coût des opérations de construction de logement social a connu une évolution cumulée supérieure à celle de l’ICC de 0,4 points. A l’inverse, les opérations de démolition de logements sociaux ont connu une évolution cumulée inférieure de 4,8 points à celle de l’ICC.
 
-### INDICATEUR 4.2 : pourcentage de dépassement des délais et des coûts prévus pour tous les projets de construction, démolition, réhabilitation et résidentalisation achevés dans l’année
-
 <!-- tableau id=p029-t350 pages=29 -->
-INDICATEUR 4.2 : pourcentage de dépassement des délais et des coûts prévus pour tous les projets de construction, démolition, réhabilitation et résidentalisation achevés dans l’année
+- **Titre** : INDICATEUR 4.2 : pourcentage de dépassement des délais et des coûts prévus pour tous les projets de construction, démolition, réhabilitation et résidentalisation achevés dans l’année
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2013 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -573,10 +548,8 @@ Précisions méthodologiques : Sources des données : délégation interministé
 
 # JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p030-t221 pages=30 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -590,10 +563,8 @@ Précisions méthodologiques : Sources des données : délégation interministé
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 03 : Programme national de rénovation urbaine
-
 <!-- tableau id=p031-t231 pages=31 -->
-ACTION n° 03 : Programme national de rénovation urbaine
+- **Titre** : ACTION n° 03 : Programme national de rénovation urbaine
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -603,10 +574,8 @@ ACTION n° 03 : Programme national de rénovation urbaine
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p031-t369 pages=31 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -663,10 +632,8 @@ L’analyse des coûts des projets fait ressortir que 42% des financements de l�
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p033-t362 pages=33 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -695,10 +662,8 @@ Il est à noter que les versements à l’ANRU effectués par l’Etat à partir
 
 # OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p035-t221 pages=35 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense Subventions pour charges de service public (titre 3-2) | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | PLF 2007 › Autorisations d’engagement | PLF 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -716,10 +681,8 @@ RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 L'ANRU est un établissement public à caractère industriel et commercial (EPIC) (décret n°2004-123 du 9 février 2004), créé dans le but de simplifier l'ensemble des procédures et des financements du secteur de la rénovation urbaine. L’ANRU est chargée de la mise en œuvre du programme « rénovation urbaine » de la mission « ville et logement ». Elle a donc été pleinement associée à la définition du projet annuel de performances de ce programme (définition des objectifs, sélection des indicateurs, justification des crédits au premier euro). L’agence globalise et pérennise les financements de l'État et des partenaires publics et privés engagés dans le programme énoncé par la loi du 1er août 2003. Elle apporte son soutien aux collectivités, aux établissements publics et organismes privés ou publics conduisant des opérations de rénovation urbaine, tant en matière de construction ou réhabilitation de logements sociaux que d’aménagement des quartiers prioritaires de la politique de la ville. Elle met en œuvre un plan global de rénovation urbaine et permet d'agir efficacement dans la durée. L'ANRU participe également dans le cadre de sa mission à l'évaluation du programme de rénovation urbaine, qui doit faire l'objet d'un débat par les collectivités locales concernées mais aussi devant la représentation nationale. Les règles appliquées par l’ANRU pour déterminer le montant de sa participation au financement des projets sont précisées dans son règlement général approuvé par son conseil d’administration le 15 septembre 2004. L’agence est sous la tutelle du ministre chargé de la politique de la ville. Un contrat d’objectifs et de moyens a été conclu entre la délégation interministérielle à la ville et l’ANRU pour préciser les modalités techniques de cette tutelle.
 
-### FINANCEMENT DE L’ÉTAT
-
 <!-- tableau id=p036-t519 pages=36 -->
-FINANCEMENT DE L’ÉTAT
+- **Titre** : FINANCEMENT DE L’ÉTAT
 
 | Action intéressée ou nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | PLF 2007 › Autorisations d’engagement | PLF 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -743,32 +706,26 @@ En 2004, l’ANRU a perçu un versement de 50 M€ de CP en provenance du FRU. E
 
 ### 2006 / BUDGET PRÉVISIONNEL DE L’OPÉRATEUR (BUDGET DE FONCTIONNEMENT)
 
-### Ressources de l’opérateur
-
 <!-- tableau id=p037-t403 pages=37 -->
-Ressources de l’opérateur
+- **Titre** : Ressources de l’opérateur
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
 | 332 166.103 | 543 000 000 | 0 | 0 | 875 166.103 |
 <!-- /tableau -->
 
-### Dépenses de l’opérateur
-
 <!-- tableau id=p037-t515 pages=37 -->
-Dépenses de l’opérateur
+- **Titre** : Dépenses de l’opérateur
 
 | Personnel | Fonctionnement* | Investissement | Total |
 | --- | --- | --- | --- |
 | 5 036 879 | 774 593 697 | 828 505 | 780 459 081 |
 
-* dont interventions
+- **Note** : * dont interventions
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p037-t614 pages=37 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Exécution 2005 | Prévision 2006 | Prévision 2007 |
 | --- | --- | --- | --- |
@@ -841,10 +798,8 @@ D’EQUIPEMENT
 <!-- p. 39 -->
 <!-- entete-page: PLF 2007 ANALYSE DES COÛTS Programme n° 202 Rénovation urbaine 39 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p039-t184 pages=39 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -991,10 +946,8 @@ un processus d’adaptation et de dimensionnement de l’offre de services aux b
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p046-t255 pages=46 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1004,10 +957,8 @@ un processus d’adaptation et de dimensionnement de l’offre de services aux b
 | Totaux |  | 8 600 000 | 358 000 | 747 025 000 | 755 983 000 |  |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p046-t419 pages=46 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1022,10 +973,8 @@ un processus d’adaptation et de dimensionnement de l’offre de services aux b
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p047-t255 pages=47 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1035,10 +984,8 @@ un processus d’adaptation et de dimensionnement de l’offre de services aux b
 | Totaux |  | 7 600 000 | 400 000 | 759 985 980 | 767 985 980 | 71 500 |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p047-t418 pages=47 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1051,10 +998,8 @@ un processus d’adaptation et de dimensionnement de l’offre de services aux b
 <!-- p. 48 -->
 <!-- entete-page: 48 Équité sociale et territoriale et soutien Programme n° 147 CRÉDITS DU PROGRAMME PLF 2007 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p048-t237 pages=48 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1079,10 +1024,9 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉVALUATION DES DÉPENSES FISCALES2
 
-### DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
-
-<!-- tableau id=p049-t254 pages=49 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+<!-- tableau id=p049-t254 pages=49 -->
+- **Titre** : DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+- **Unité** : (En millions d’euros)
 
 | Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
@@ -1091,10 +1035,9 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 | 340104 | Exonération de l’imposition forfaitaire annuelle des sociétés exonérées d’impôt sur les sociétés qui exercent la totalité de leur activité dans les zones franches urbaines ou en Corse | 5 | 5 | 5 |
 <!-- /tableau -->
 
-### DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
-
-<!-- tableau id=p049-t427 pages=49 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+<!-- tableau id=p049-t427 pages=49 -->
+- **Titre** : DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+- **Unité** : (En millions d’euros)
 
 | Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
@@ -1111,10 +1054,8 @@ DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p050-t236 pages=50 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1249,10 +1190,8 @@ Objectif concourant aux politiques transversales suivantes :
 
 - prorogation des zones franches urbaines (ZFU) existantes jusque fin 2011 : le régime d’exonération, qui devait s’éteindre en 2007, est prorogé de 4 ans. Par ailleurs, la Commission Européenne a également autorisé la prochaine extension du périmètre de vingt-neuf zones franches existantes, décidée lors du Comité Interministériel des Villes du 9 mars 2006. Il s’agit de ZFU dont l’offre foncière pour accueillir de nouvelles activités est actuellement saturée.
 
-### INDICATEUR 1.1 : écart entre la densité d’établissements exerçant une activité d’industrie, de commerce ou de services dans les ZFU et celle constatée dans les unités urbaines correspondantes
-
 <!-- tableau id=p057-t649 pages=57 -->
-INDICATEUR 1.1 : écart entre la densité d’établissements exerçant une activité d’industrie, de commerce ou de services dans les ZFU et celle constatée dans les unités urbaines correspondantes
+- **Titre** : INDICATEUR 1.1 : écart entre la densité d’établissements exerçant une activité d’industrie, de commerce ou de services dans les ZFU et celle constatée dans les unités urbaines correspondantes
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1273,10 +1212,8 @@ Précisions méthodologiques : Sources des données : Fichiers SIRENE, INSEE et 
 
 - le nombre d’établissements dans les quartiers classés en ZFU est obtenu à partir d’un comptage dans le répertoire SIRENE des établissements. Les établissements ont été localisés en fonction de leur adresse. Certains établissements n’ont pas pu être localisés avec précision au sein de la commune aussi un redressement statistique a été effectué pour prendre en compte ces cas de non-localisation.
 
-### INDICATEUR 1.2 : écart entre l’évolution du nombre d’emplois salariés existants dans les ZFU et celui constaté dans les unités urbaines correspondantes
-
 <!-- tableau id=p058-t320 pages=58 -->
-INDICATEUR 1.2 : écart entre l’évolution du nombre d’emplois salariés existants dans les ZFU et celui constaté dans les unités urbaines correspondantes
+- **Titre** : INDICATEUR 1.2 : écart entre l’évolution du nombre d’emplois salariés existants dans les ZFU et celui constaté dans les unités urbaines correspondantes
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1291,10 +1228,8 @@ Précisions méthodologiques : Sources des données : fichiers SIRENE, INSEE. Es
 
 - cible : l’écart devrait être de 15 entre les progressions cumulées sur 7 ans (2004-20011) de l’emploi salarié dans les ZFU, d’une part, et dans les unités urbaines correspondantes, d’autre part. Explications sur la construction de l’indicateur : le nombre d’emplois salariés est obtenu à partir d’un comptage dans le répertoire SIRENE des établissements exerçant leur activité dans les quartiers classés en ZFU. Les établissements ont été localisés en fonction de leur adresse. Certains établissements n’ont pas pu être localisés avec précision au sein de la commune ; aussi, un redressement statistique a été effectué pour prendre en compte ces cas de non-localisation. Seules les entreprises ne comptant qu’un seul établissement ont pu être prises en compte (soit 87% des établissements implantés dans les ZFU). L’indicateur est présenté en évolution cumulée depuis le 1er janvier 2002 (indice base 100 en 2002)
 
-### INDICATEUR 1.3 : pérennité à 5 ans des entreprises implantées en ZFU
-
 <!-- tableau id=p058-t636 pages=58 -->
-INDICATEUR 1.3 : pérennité à 5 ans des entreprises implantées en ZFU
+- **Titre** : INDICATEUR 1.3 : pérennité à 5 ans des entreprises implantées en ZFU
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1320,10 +1255,8 @@ Objectif concourant aux politiques transversales suivantes :
 
 - conduire, le cas échéant, une action spécifique en direction des mineurs isolés.
 
-### INDICATEUR 2.1 : évolution des chances de "réussite scolaire" des élèves des ZUS
-
 <!-- tableau id=p059-t434 pages=59 -->
-INDICATEUR 2.1 : évolution des chances de "réussite scolaire" des élèves des ZUS
+- **Titre** : INDICATEUR 2.1 : évolution des chances de "réussite scolaire" des élèves des ZUS
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1368,10 +1301,8 @@ Objectif concourant à la politique transversale « Ville ». La délégation in
 
 - les travailleurs sociaux dans les commissariats. D’autres mesures sont également expérimentées, en application du CIV du 9 mars 2006, avec le ministère de la justice dans le domaine de la prévention de la délinquance et de l’accès au droit. Par ailleurs, tout en approfondissant ses actions d’animation et de communication, la DIV s’appuie, depuis 2002, sur les nouvelles technologies de l’information. Le site internet de la DIV (www.ville.gouv.fr) est centré sur l’actualité de la politique de la ville et inclut la base de données « i-ville ». Ce site permet de diffuser une lettre électronique d’information à plus de 8.300 destinataires (données décembre 2004) et de télécharger les principales publications de la DIV.
 
-### INDICATEUR 3.1 : évolution du nombre de documents téléchargés à partir des sites internet de la DIV et du nombre d’abonnés à la lettre électronique de la DIV
-
 <!-- tableau id=p060-t730 pages=60-61 -->
-INDICATEUR 3.1 : évolution du nombre de documents téléchargés à partir des sites internet de la DIV et du nombre d’abonnés à la lettre électronique de la DIV
+- **Titre** : INDICATEUR 3.1 : évolution du nombre de documents téléchargés à partir des sites internet de la DIV et du nombre d’abonnés à la lettre électronique de la DIV
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1390,10 +1321,8 @@ Précisions méthodologiques : Source des données : Délégation interministér
 
 - nombre d’abonnés à la lettre électronique : la cible est d’augmenter de 140% le nombre d’abonnés entre 2003 et 2009 pour atteindre celui de 15.000 à terme.
 
-### INDICATEUR 3.2 : indice de satisfaction relatif aux interventions des adultes relais-médiateurs de ville
-
 <!-- tableau id=p061-t345 pages=61 -->
-INDICATEUR 3.2 : indice de satisfaction relatif aux interventions des adultes relais-médiateurs de ville
+- **Titre** : INDICATEUR 3.2 : indice de satisfaction relatif aux interventions des adultes relais-médiateurs de ville
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1413,10 +1342,8 @@ Dans le cadre du programme « équité sociale et territoriale », sont considé
 
 - inscrire les publics les plus éloignés de l’emploi dans un parcours d’insertion professionnelle.
 
-### INDICATEUR 4.1 : part des crédits consacrés au financement des quatre priorités du programme (hors compensation des exonérations de charges sociales)
-
 <!-- tableau id=p061-t744 pages=61 -->
-INDICATEUR 4.1 : part des crédits consacrés au financement des quatre priorités du programme (hors compensation des exonérations de charges sociales)
+- **Titre** : INDICATEUR 4.1 : part des crédits consacrés au financement des quatre priorités du programme (hors compensation des exonérations de charges sociales)
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1428,10 +1355,8 @@ INDICATEUR 4.1 : part des crédits consacrés au financement des quatre priorit�
 
 Précisions méthodologiques : Sources des données : délégation interministérielle à la ville – agence centrale comptable du trésor (ACCT) Explications sur la construction de l’indicateur : sont comptabilisées les dépenses directement liées à la mise en œuvre d’un dispositif relatif à l’une des ces priorités du programme (travailleurs sociaux dans les commissariats, équipes de réussite éducative, ateliers santé ville, équipes emploi insertion, référents CIVIS…) mais également toutes les dépenses ayant vocation à favoriser le lien social dans les quartiers défavorisés dans la mesure où celles-ci contribuent également à prévenir la délinquance ou à favoriser la réussite scolaire. La mesure de l’indicateur pour la réalisation 2005 prend en compte le montant des mandatements effectifs au 31 décembre 2005. Hormis ceux destinés aux dépenses de soutien du programme (fonctionnement des services, financement des structures support de la politique de la ville telles les centres de ressources…) et aux dépenses d’évaluation, les autres crédits du programme sont consacrés à l’habitat et à l’amélioration du cadre de vie, au développement de l’accès à la culture ainsi qu’au sport et aux loisirs de manière générale.
 
-### INDICATEUR 4.2 : part des crédits consacrés aux communes prioritaires (hors compensation des allègements de charges sociales
-
 <!-- tableau id=p062-t291 pages=62 -->
-INDICATEUR 4.2 : part des crédits consacrés aux communes prioritaires (hors compensation des allègements de charges sociales
+- **Titre** : INDICATEUR 4.2 : part des crédits consacrés aux communes prioritaires (hors compensation des allègements de charges sociales
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1442,10 +1367,8 @@ INDICATEUR 4.2 : part des crédits consacrés aux communes prioritaires (hors co
 
 Précisions méthodologiques : Source de données : délégation interministérielle à la ville – agence nationale de cohésion sociale Explications sur la construction de l’indicateur : sont comptabilisés les crédits qui concourent aux objectifs définis dans chacun des contrats urbains de cohésion sociale, selon les orientations prioritaires fixées lors du comité interministériel à la ville du 9 mars 2006 que sont l’habitat et le cadre de vie, l’accès à l’emploi et le développement économique, la réussite éducative, la santé ainsi que la citoyenneté et la prévention de la délinquance. Sont également comptabilisés les crédits consacrés aux actions transversales menées matière d’intégration, de lutte contre les discriminations et d’égalité des chances. Les communes de catégorie 1 sont les communes ayant des quartiers dans lesquels une intervention massive et coordonnée de l’ensemble des moyens disponibles est absolument indispensable. Les communes de catégorie 2 sont celles qui présentent des quartiers dans lesquels les difficultés sociales et économiques sont moindres mais pour lesquels la mobilisation des moyens spécifiques au-delà des moyens de droit commun est néanmoins nécessaire. Quant aux communes de catégories 3, ce sont celles qui ont des quartiers où les actions à mettre en œuvre relèvent davantage de la prévention ou de la coordination des moyens de droit commun. Lecture : cette nouvelle géographie prioritaire est en cours de définition avec l’ensemble des acteurs (délégation interministérielle à la ville, préfectures de région et de département, collectivités territoriales…). Par conséquent, les premières données, relatives à l’année 2007, seront disponibles dans le projet annuel de performance annexé au projet de loi de finances 2008.
 
-### INDICATEUR 4.3 : part des associations subventionnées bénéficiant d’une subvention significative
-
 <!-- tableau id=p062-t595 pages=62 -->
-INDICATEUR 4.3 : part des associations subventionnées bénéficiant d’une subvention significative
+- **Titre** : INDICATEUR 4.3 : part des associations subventionnées bénéficiant d’une subvention significative
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1459,10 +1382,8 @@ Précisions méthodologiques : Source de données : délégation interministéri
 
 # JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p063-t221 pages=63 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1501,10 +1422,8 @@ Les crédits gérés par la DIV seront consacrés au financement des mesures exp
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Prévention et développement social
-
 <!-- tableau id=p065-t231 pages=65 -->
-ACTION n° 01 : Prévention et développement social
+- **Titre** : ACTION n° 01 : Prévention et développement social
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1514,10 +1433,8 @@ ACTION n° 01 : Prévention et développement social
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p065-t369 pages=65 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1591,10 +1508,8 @@ Les crédits relevant de cette action se décomposent de la manière suivante : 
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p068-t388 pages=68 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1617,10 +1532,8 @@ Le montant de la dépense est estimé à 333 M€ pour 2007. 3 - Financement de 
 <!-- p. 70 -->
 <!-- entete-page: 70 Équité sociale et territoriale et soutien Programme n° 147 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-### ACTION n° 03 : Stratégie, ressources et évaluation
-
 <!-- tableau id=p070-t151 pages=70 -->
-ACTION n° 03 : Stratégie, ressources et évaluation
+- **Titre** : ACTION n° 03 : Stratégie, ressources et évaluation
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1630,10 +1543,8 @@ ACTION n° 03 : Stratégie, ressources et évaluation
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p070-t289 pages=70 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1676,10 +1587,8 @@ Dont :
 
 Cette dotation est destinée à couvrir une partie des dépenses de fonctionnement (personnel et fonctionnement courant) de l’agence nationale pour la cohésion sociale et l’égalité des chances.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p071-t367 pages=71 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1689,10 +1598,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Le montant des crédits consacrés aux investissements de la DIV au titre du renouvellement du parc automobile, de l’exploitation des applications « métiers » et de gestion, du réseau de télécommunications, ainsi qu’à l’acquisition de matériels informatiques et logiciels est estimé à 358.000 € en autorisations d’engagement et en crédits de paiement. En outre, une convention de mandat de maîtrise d’ouvrage a été signée, en 2006, entre le ministère de la culture, le ministère de l’intérieur, celui de l’éducation nationale et celui de l’emploi et la cohésion sociale, représenté par la délégation interministérielle à la ville et l’établissement public de maîtrise d’ouvrage des travaux culturels pour les travaux d’aménagement de la Cité nationale de l’histoire de l’immigration. La contribution totale de la DIV s’élève à 2,5 M€. En 2007, la délégation ministérielle à la ville devra verser le solde de son engagement financier, soit 1 M€ en crédits paiement uniquement.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p071-t612 pages=71 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1720,10 +1627,8 @@ Ces crédits d’intervention sont destinés : 1- Au financement du volet « Str
 <!-- p. 73 -->
 <!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 147 Équité sociale et territoriale et soutien 73 -->
 
-### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p073-t147 pages=73 -->
-ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
+- **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
 
 | Autorisations d’engagement › Affectées non engagées au 31/12/2005 | Autorisations d’engagement › Engagements sur années antérieures non couverts par des paiements au 31/12/2005 | Autorisations d’engagement › LFI 2006 + reports | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › LFI 2006 + reports | Crédits de paiement › Demandés sur autorisations d’engagement antérieures | Crédits de paiement › Demandés sur autorisations d’engagement nouvelles | Différence |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1737,10 +1642,8 @@ Incidence des autorisations d’engagement demandées pour 2007 : 5 M€ sur les
 
 # OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p074-t221 pages=74 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Autorisations d’engagement | Exécution 2005 Crédits de paiement | Autorisations d’engagement | LFI 2006 Crédits de paiement | Autorisations d’engagement | PLF 2007 Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1770,10 +1673,8 @@ L'ANCSEC est placée sous la tutelle conjointe du ministre chargé de la cohési
 <!-- p. 76 -->
 <!-- entete-page: 76 Équité sociale et territoriale et soutien Programme n° 147 OPÉRATEURS PLF 2007 -->
 
-### FINANCEMENTS DE L’ÉTAT
-
 <!-- tableau id=p076-t150 pages=76 -->
-FINANCEMENTS DE L’ÉTAT
+- **Titre** : FINANCEMENTS DE L’ÉTAT
 
 | Action intéressée ou nature de la dépense | Exécution 2005 (1) › Autorisations d’engagement | Exécution 2005 (1) › Crédits de paiement | LFI 2006 (1) › Autorisations d’engagement | LFI 2006 (1) › Crédits de paiement | PLF 2007 (2) › Autorisations d’engagement | PLF 2007 (2) › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1798,10 +1699,8 @@ FINANCEMENTS DE L’ÉTAT
 
 En 2006, le budget de l’opérateur (FASILD puis ANCSEC) ne comprend pas les crédits relatifs à la politique de la ville.
 
-### Ressources de l’opérateur
-
 <!-- tableau id=p076-t647 pages=76 -->
-Ressources de l’opérateur
+- **Titre** : Ressources de l’opérateur
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -1813,10 +1712,8 @@ Ressources de l’opérateur
 <!-- p. 77 -->
 <!-- entete-page: PLF 2007 Équité sociale et territoriale et soutien OPÉRATEURS Programme n° 147 77 -->
 
-### Dépenses de l’opérateur
-
 <!-- tableau id=p077-t133 pages=77 -->
-Dépenses de l’opérateur
+- **Titre** : Dépenses de l’opérateur
 
 | Personnel | Fonctionnement | Interventions | Investissement | Total |
 | --- | --- | --- | --- | --- |
@@ -1825,16 +1722,14 @@ Dépenses de l’opérateur
 
 Les dépenses sont réparties entre “ personnel ”, “fonctionnement” et “investissements”. Elles ne tiennent compte que des dépenses décaissables et n’incluent donc pas, notamment, les dotations aux amortissements et dépréciations d’actif.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p077-t288 pages=77 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 | Emplois rémunérés par l’opérateur (unité de décompte à préciser) | Exécution 2005 › 290 (1) | Prévision 2006 › 306* | Prévision 2007 › 311* |
 | --- | --- | --- | --- |
 | Autres emplois en fonction dans l’opérateur (unité de décompte à préciser) | -0 | 0- | ND |
 
-* Pour un effectif budgétaire autorisé 2005 de 292 emplois, l'effectif ETPT est de 290 ; l'effectif budgétaire autorisé 2006 à 294 emplois permet donc d'extrapoler un effectif de 291 ETPT avant modifications de l'effectif théorique liées à la création de l'ANCSEC. 15 ETPT supplémentaires sont nécessaires, d’ici la fin de l’année 2006, afin de constituer l’équipe de direction de l’agence et de mettre en œuvre le service civil volontaire ; 5 ETPT supplémentaires sont par ailleurs prévus pour 2007, liés aux nouvelles missions qui seront assurées par l’agence. Sur ces 20 ETPT supplémentaires, 12 proviendront d’un transfert en gestion à partir des emplois actuels de la DIV.
+- **Note** : * Pour un effectif budgétaire autorisé 2005 de 292 emplois, l'effectif ETPT est de 290 ; l'effectif budgétaire autorisé 2006 à 294 emplois permet donc d'extrapoler un effectif de 291 ETPT avant modifications de l'effectif théorique liées à la création de l'ANCSEC. 15 ETPT supplémentaires sont nécessaires, d’ici la fin de l’année 2006, afin de constituer l’équipe de direction de l’agence et de mettre en œuvre le service civil volontaire ; 5 ETPT supplémentaires sont par ailleurs prévus pour 2007, liés aux nouvelles missions qui seront assurées par l’agence. Sur ces 20 ETPT supplémentaires, 12 proviendront d’un transfert en gestion à partir des emplois actuels de la DIV.
 <!-- /tableau -->
 
 <!-- p. 78 -->
@@ -1907,10 +1802,8 @@ D’EQUIPEMENT
 <!-- p. 79 -->
 <!-- entete-page: PLF 2007 Équité sociale et territoriale et soutien ANALYSE DES COÛTS Programme n° 147 79 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p079-t184 pages=79 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2052,10 +1945,8 @@ Traditionnellement les aides au logement sont déterminées en deux grandes cat�
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p085-t255 pages=85 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
@@ -2064,10 +1955,8 @@ Traditionnellement les aides au logement sont déterminées en deux grandes cat�
 | Totaux 4 918 990 000 |  |  |  |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p085-t398 pages=85 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- |
@@ -2081,10 +1970,8 @@ Traditionnellement les aides au logement sont déterminées en deux grandes cat�
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p086-t255 pages=86 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
@@ -2093,10 +1980,8 @@ Traditionnellement les aides au logement sont déterminées en deux grandes cat�
 | Totaux 5 114 676 000 |  |  |  |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p086-t398 pages=86 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 6 Dépenses d’intervention | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- |
@@ -2108,10 +1993,8 @@ Traditionnellement les aides au logement sont déterminées en deux grandes cat�
 <!-- p. 87 -->
 <!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 109 Aide à l’accès au logement 87 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p087-t237 pages=87 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2126,10 +2009,9 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
-### DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
-
-<!-- tableau id=p088-t254 pages=88 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+<!-- tableau id=p088-t254 pages=88 -->
+- **Titre** : DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+- **Unité** : (En millions d’euros)
 
 | Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
@@ -2146,10 +2028,8 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p089-t236 pages=89 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -2202,7 +2082,7 @@ Plus de 6 millions de ménages bénéficient aujourd’hui d’une aide personne
 <!-- entete-page: 92 Aide à l’accès au logement Programme n° 109 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 <!-- tableau id=p092-t155 pages=92 -->
-Tableau 1 : financement des aides personnelles au logement en 2005 (comptes financiers du FNAL et du FNH arrêtés au 31/12/2005)
+- **Titre** : Tableau 1 : financement des aides personnelles au logement en 2005 (comptes financiers du FNAL et du FNH arrêtés au 31/12/2005)
 
 |  |  | En M€ | En % |
 | --- | --- | --- | --- |
@@ -2233,7 +2113,7 @@ Au 1er janvier 2006, le fonds national de l’habitation (FNH) et le fonds natio
 <!-- /tableau -->
 
 <!-- tableau id=p092-t547 pages=92 -->
-Tableau 3 : montants moyens mensuels des aides versées en 2005 (chiffres provisoires)
+- **Titre** : Tableau 3 : montants moyens mensuels des aides versées en 2005 (chiffres provisoires)
 
 |  | Montant moyen en locatif (en euros) | Montant moyen en accession (en euros) |
 | --- | --- | --- |
@@ -2264,10 +2144,8 @@ Objectif concourant aux politiques transversales suivantes :
 
 - Ville - Inclusion sociale Les aides personnelles au logement ont pour finalité de diminuer les dépenses de logement (loyers + charges locatives ou mensualités d’emprunt) des ménages disposant de revenus modestes. Il importe donc de pouvoir en mesurer l’impact, notamment par la comparaison des taux d’effort supportés par leurs bénéficiaires avant versement des aides (taux d’effort brut) et après versement des aides (taux d’effort net). Les aides personnelles au logement sont conçues de façon à être distribuées de la façon la plus équitable possible ; elles tiennent compte au mieux des revenus et de la situation particulière de chaque catégorie de bénéficiaires. En 2005, la part des crédits d'aides personnelles au logement affectée aux bénéficiaires de minima sociaux s'est élevée à 33%, pour les salariés à 29% et pour les étudiants à 9% (dont 6% pour les non boursiers et 3% pour les boursiers). La moyenne des taux d’effort bruts de ces catégories de bénéficiaires (avant versement des aides personnelles) est passée de 56,95 % en 2004 à 58,83 % en 2005, notamment en raison de l’augmentation sensible, au cours de cette période, de l’indice de la construction (ICC) utilisé pour l’actualisation des loyers. Les mesures de revalorisation des aides personnelles au logement ont permis de limiter l’impact de cette variation sur le taux d’effort net (après versement des aides personnelles) des bénéficiaires. Le taux d’effort net en 2005 s’établit ainsi à 27,4 % pour les salariés, à 25,8 % pour les étudiants non boursiers et demeure inférieur à 20% pour les titulaires de minima sociaux. Les effets de la revalorisation des barèmes des aides personnelles au logement sont amplifiés par une politique de modération des loyers. Un nouvel indice de révision des loyers est, ainsi, entré en vigueur à compter du 1er janvier 2006. Il est calculé à partir de l’évolution des prix à la consommation, du coût des travaux d’entretien et d’amélioration des logements à la charge des bailleurs et de l’indice du coût de la construction. La pondération des trois indices retenus dans le nouvel indice est de 60% pour l’indice des prix à la consommation, de 20% pour l’indice des prix d’entretien et d’amélioration et de 20% pour l’indice du coût de la construction. Le nouvel indice est ainsi plus équilibré et tient mieux compte de l’évolution de la capacité financière des locataires. Ces variations sont, en outre, beaucoup mieux lissées que celles de l’ICC, qui pouvait présenter des fluctuations importantes sur de courtes périodes, comme celles qui ont été observées récemment.
 
-### INDICATEUR 1.1 : taux d’effort net moyen des ménages en locatif (avec charges)sur trois catégories de ménages : bénéficiaires de minima sociaux, salariés et étudiants (dont boursiers et non boursiers)
-
 <!-- tableau id=p094-t764 pages=94-95 -->
-INDICATEUR 1.1 : taux d’effort net moyen des ménages en locatif (avec charges)sur trois catégories de ménages : bénéficiaires de minima sociaux, salariés et étudiants (dont boursiers et non boursiers)
+- **Titre** : INDICATEUR 1.1 : taux d’effort net moyen des ménages en locatif (avec charges)sur trois catégories de ménages : bénéficiaires de minima sociaux, salariés et étudiants (dont boursiers et non boursiers)
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2292,10 +2170,8 @@ Précisions méthodologiques : Source des données : ministère de l’emploi, d
 
 Objectif concourant à la politique transversale « Inclusion sociale ». L’État est un acteur majeur du droit au logement aux côtés des collectivités territoriales. Parmi les domaines dans lesquels s’exercent ses responsabilités, la prévention des expulsions constitue une priorité. Cet objectif suppose l’action d’acteurs multiples : services de l’État (préfectures et tribunaux civils), bailleurs sociaux ou représentants des bailleurs privés, huissiers, services sociaux départementaux ou communaux, associations… dont les services de l’État assurent la coordination, notamment dans le cadre des chartes de prévention des expulsions. Ces démarches, lorsqu’elles sont mises en œuvre, doivent avoir pour effet de diminuer le nombre de jugements d’expulsion. L’État doit également veiller à ce que les populations en grande difficulté, qui cumulent à la fois difficultés financières et situation de logements précaires, puissent accéder dans les conditions de droit commun à un logement autonome.
 
-### INDICATEUR 2.1 : pourcentage d’assignations en justice conduisant à une décision de justice prononçant l’expulsion
-
 <!-- tableau id=p095-t655 pages=95 -->
-INDICATEUR 2.1 : pourcentage d’assignations en justice conduisant à une décision de justice prononçant l’expulsion
+- **Titre** : INDICATEUR 2.1 : pourcentage d’assignations en justice conduisant à une décision de justice prononçant l’expulsion
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2309,10 +2185,8 @@ Précisions méthodologiques : Source des données : ministère de la justice. M
 
 Outre les leviers indirects tels que le maintien et, selon les territoires, le développement d’une offre de logements à coût (loyers et charges) « soutenable » ou accessible, compte tenu des aides existantes, pour les ménages de revenus faibles et très faibles, quatre leviers d’action peuvent être utilisés : 1/ les chartes de prévention des expulsions qui doivent permettre de mettre en place, dans chaque département, un partenariat actif entre tous les acteurs concernés par la prévention des expulsions ; 2/ l’enquête sociale que le préfet doit faire réaliser dans le délai de deux mois qui suit l’assignation. L’objet de cette enquête est d’analyser très finement la situation du ménage et de transmettre au juge les éléments actualisés destinés à lui permettre de prendre sa décision en toute connaissance de cause ; 3/ les protocoles conclus entre le bailleur et le locataire de bonne foi lorsque le jugement d’expulsion est rendu ; L’objectif est de maintenir le ménage dans le logement en suspendant l’effet du jugement d’expulsion sous réserve que le ménage respecte son engagement de résorber sa dette dans le cadre du plan d’apurement de celle-ci approuvé et suivi par la CDAPL. 4/ A compter de 2007 pourra se rajouter un quatrième levier d’action prévu par la loi portant engagement national pour le logement (décret d’application nécessaire). Il s’agit d’une commission pouvant être créée à l’initiative du comité responsable du PDALPD afin de mieux coordonner l’instruction des différentes aides susceptibles d’être mobilisées par l’Etat et le conseil général : principalement aides personnelles au logement et aides du fonds de solidarité pour le logement (aides aux personnes et accompagnement social).
 
-### INDICATEUR 2.2 : pourcentage des personnes sortant des centres d’hébergement et de réinsertion sociale (CHRS) ayant accédé à un logement social
-
 <!-- tableau id=p096-t357 pages=96 -->
-INDICATEUR 2.2 : pourcentage des personnes sortant des centres d’hébergement et de réinsertion sociale (CHRS) ayant accédé à un logement social
+- **Titre** : INDICATEUR 2.2 : pourcentage des personnes sortant des centres d’hébergement et de réinsertion sociale (CHRS) ayant accédé à un logement social
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2332,10 +2206,8 @@ Le réseau des 68 associations départementales d’information sur le logement 
 
 La participation financière de l’Etat est essentielle pour le fonctionnement des ADIL, en partenariat avec le Conseil général. Cette démarche conjointe Etat / Conseil général a un effet d’entraînement auprès des institutions qui, au plan local, jouent un rôle dans le domaine du logement (communes ou groupements de communes, établissements publics de coopération intercommunale, caisse d’allocations familiales, organismes HLM, représentants d'organismes bancaires ou des usagers...).
 
-### INDICATEUR 3.1 : taux de satisfaction des usagers ayant consulté une association départementale pour l’information sur le logement (ADIL)
-
 <!-- tableau id=p097-t240 pages=97 -->
-INDICATEUR 3.1 : taux de satisfaction des usagers ayant consulté une association départementale pour l’information sur le logement (ADIL)
+- **Titre** : INDICATEUR 3.1 : taux de satisfaction des usagers ayant consulté une association départementale pour l’information sur le logement (ADIL)
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2349,10 +2221,8 @@ Précisions méthodologiques : Sources des données : agence nationale pour l’
 
 # JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p098-t221 pages=98 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2372,10 +2242,8 @@ Les emplois oeuvrant pour le programme « Aide à l’accès au logement » s’
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Aides personnelles
-
 <!-- tableau id=p099-t231 pages=99 -->
-ACTION n° 01 : Aides personnelles
+- **Titre** : ACTION n° 01 : Aides personnelles
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2385,10 +2253,8 @@ ACTION n° 01 : Aides personnelles
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p099-t366 pages=99 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2462,10 +2328,8 @@ L’évolution des recettes du FNAL tient compte :
 <!-- p. 101 -->
 <!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 109 Aide à l’accès au logement 101 -->
 
-### ACTION n° 02 : Accompagnement des publics en difficulté
-
 <!-- tableau id=p101-t151 pages=101 -->
-ACTION n° 02 : Accompagnement des publics en difficulté
+- **Titre** : ACTION n° 02 : Accompagnement des publics en difficulté
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2475,10 +2339,8 @@ ACTION n° 02 : Accompagnement des publics en difficulté
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p101-t289 pages=101 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2509,10 +2371,8 @@ Le ministère chargé du logement attribue, chaque année, des subventions de fo
 <!-- p. 102 -->
 <!-- entete-page: 102 Aide à l’accès au logement Programme n° 109 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p102-t160 pages=102 -->
-ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
+- **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
 
 | Autorisations d’engagement › Affectées non engagées au 31/12/2005 | Autorisations d’engagement › Engagements sur années antérieures non couverts par des paiements au 31/12/2005 | Autorisations d’engagement › LFI 2006 + reports | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › LFI 2006 + reports | Crédits de paiement › Demandés sur autorisations d’engagement antérieures | Crédits de paiement › Demandés sur autorisations d’engagement nouvelles | Différence |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2579,10 +2439,8 @@ D’ÉQUIPEMENT
 <!-- p. 104 -->
 <!-- entete-page: 104 Aide à l’accès au logement Programme n° 109 ANALYSE DES COÛTS PLF 2007 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p104-t171 pages=104 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2687,10 +2545,8 @@ Outre l’action directe que peut avoir l’administration vis-à-vis de son op�
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p111-t255 pages=111 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2702,10 +2558,8 @@ Outre l’action directe que peut avoir l’administration vis-à-vis de son op�
 | Totaux |  | 149 447 000 | 18 885 000 | 1 063 100 000 | 1 231 432 000 | 150 000 |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p111-t452 pages=111 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2722,10 +2576,8 @@ Outre l’action directe que peut avoir l’administration vis-à-vis de son op�
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p112-t255 pages=112 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2737,10 +2589,8 @@ Outre l’action directe que peut avoir l’administration vis-à-vis de son op�
 | Totaux |  | 148 164 200 | 14 540 000 | 1 032 243 395 | 1 194 947 595 | 226 000 |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p112-t451 pages=112 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2755,10 +2605,8 @@ Outre l’action directe que peut avoir l’administration vis-à-vis de son op�
 <!-- p. 113 -->
 <!-- entete-page: PLF 2007 Développement et amélioration de l’offre de logement CRÉDITS DU PROGRAMME Programme n° 135 113 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p113-t237 pages=113 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2783,10 +2631,9 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 ### ÉVALUATION DES DÉPENSES FISCALES4
 
-### DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
-
-<!-- tableau id=p114-t254 pages=114-115 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+<!-- tableau id=p114-t254 pages=114-115 -->
+- **Titre** : DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+- **Unité** : (En millions d’euros)
 
 | Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
@@ -2841,10 +2688,9 @@ DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 <!-- p. 115 -->
 <!-- entete-page: PLF 2007 Développement et amélioration de l’offre de logement CRÉDITS DU PROGRAMME Programme n° 135 115 -->
 
-### DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
-
-<!-- tableau id=p115-t714 pages=115 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+<!-- tableau id=p115-t714 pages=115 -->
+- **Titre** : DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
+- **Unité** : (En millions d’euros)
 
 | Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
@@ -2855,10 +2701,9 @@ DÉPENSES FISCALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT, DONT L’
 <!-- p. 116 -->
 <!-- entete-page: 116 Développement et amélioration de l’offre de logement Programme n° 135 CRÉDITS DU PROGRAMME PLF 2007 -->
 
-### DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
-
-<!-- tableau id=p116-t144 pages=116 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
+<!-- tableau id=p116-t144 pages=116 -->
+- **Titre** : DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPAL
+- **Unité** : (En millions d’euros)
 
 | Numéro et intitulé de la mesure | + | Résultat estimé pour 2005 | Évaluation pour 2006 | Évaluation pour 2007 |
 | --- | --- | --- | --- | --- |
@@ -2870,10 +2715,8 @@ DÉPENSES FISCALES CONTRIBUANT AU PROGRAMME SANS QUE CE SOIT LEUR OBJET PRINCIPA
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p117-t236 pages=117 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -3081,10 +2924,8 @@ Précisions méthodologiques : Les données permettant de renseigner cet indicat
 <!-- p. 127 -->
 <!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 135 Développement et amélioration de l’offre de logement 127 -->
 
-### INDICATEUR 1.2 : pourcentage de logements locatifs sociaux financés (en PLUS et PLAI) et agréés (PLS) en zone tendue, moyennement tendue et détendue
-
 <!-- tableau id=p127-t155 pages=127 -->
-INDICATEUR 1.2 : pourcentage de logements locatifs sociaux financés (en PLUS et PLAI) et agréés (PLS) en zone tendue, moyennement tendue et détendue
+- **Titre** : INDICATEUR 1.2 : pourcentage de logements locatifs sociaux financés (en PLUS et PLAI) et agréés (PLS) en zone tendue, moyennement tendue et détendue
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3107,10 +2948,8 @@ Précisions méthodologiques : Les zones tendues, moyennement tendues et détend
 
 Précisions méthodologiques : Les zones tendues, moyennement tendues et détendues auxquelles l’indicateur fait référence correspondent respectivement aux zones A, B et C du dispositif dit « amortissement Robien » institué par la loi du 2 juillet 2003 urbanisme et habitat. Les logements aidés correspondent aux décisions de subvention accordées dans l’année. Source des données : Agence nationale de l’habitat (ANAH). Mode de calcul : Répartition par zones des logements privés à loyers maîtrisés aidés par l’ANAH.
 
-### INDICATEUR 1.4 : pourcentage de logements conventionnés sans travaux par zone
-
 <!-- tableau id=p127-t556 pages=127 -->
-INDICATEUR 1.4 : pourcentage de logements conventionnés sans travaux par zone
+- **Titre** : INDICATEUR 1.4 : pourcentage de logements conventionnés sans travaux par zone
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3130,10 +2969,8 @@ Objectif concourant aux politiques transversales suivantes :
 
 - Ville - Inclusion sociale L’article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (SRU) vise à promouvoir la mixité sociale au sein des agglomérations. C’est pourquoi elle fait obligation aux communes des agglomérations de plus de 50 000 habitants d’atteindre, sur 20 ans, le seuil minimal de 20% de logements locatifs sociaux. L’application progressive de cette disposition doit permettre, non seulement d’augmenter l’offre locative sociale, mais surtout d’en rééquilibrer la répartition entre les communes. Cet objectif doit, en toute logique, conduire l’État - et, depuis la loi du 13 août 2004 relative aux libertés et responsabilités locales, les collectivités locales à qui la compétence logement a été déléguée - à mieux cibler les financements apportés et ainsi donner, dans l’exercice de programmation des aides au logement social, priorité aux opérations situées dans les communes « déficitaires ».
 
-### INDICATEUR 2.1 : pourcentage de logements locatifs sociaux financés dans les communes soumises à l’article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbain (loi SRU) par rapport à leur objectif annuel moyen sur la période triennale par tranches
-
 <!-- tableau id=p128-t444 pages=128 -->
-INDICATEUR 2.1 : pourcentage de logements locatifs sociaux financés dans les communes soumises à l’article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbain (loi SRU) par rapport à leur objectif annuel moyen sur la période triennale par tranches
+- **Titre** : INDICATEUR 2.1 : pourcentage de logements locatifs sociaux financés dans les communes soumises à l’article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbain (loi SRU) par rapport à leur objectif annuel moyen sur la période triennale par tranches
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3152,10 +2989,8 @@ Objectif concourant aux politiques transversales suivantes :
 <!-- p. 129 -->
 <!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 135 Développement et amélioration de l’offre de logement 129 -->
 
-### INDICATEUR 3.1 : pourcentage des subventions accordées par l’ANAH pour sortir d’une situation d’indignité par rapport au total des subventions accordées par l’ANAH
-
 <!-- tableau id=p129-t266 pages=129 -->
-INDICATEUR 3.1 : pourcentage des subventions accordées par l’ANAH pour sortir d’une situation d’indignité par rapport au total des subventions accordées par l’ANAH
+- **Titre** : INDICATEUR 3.1 : pourcentage des subventions accordées par l’ANAH pour sortir d’une situation d’indignité par rapport au total des subventions accordées par l’ANAH
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3166,10 +3001,8 @@ Précisions méthodologiques : La notion de logement indigne recouvre ici les lo
 
 La population française vieillit et cette évolution nécessite de procéder à des adaptations dans la conception des logements. De la même façon, pour permettre aux personnes handicapées d’accéder à un logement autonome, il est indispensable que ce logement présente des caractéristiques telles qu’il réponde aux besoins spécifiques de leurs occupants : localisation, normes, équipements… Les problématiques liées au vieillissement et au handicap sont encore insuffisamment prises en compte dans l’habitat. Les pouvoirs publics doivent donc inciter les constructeurs à produire des logements mieux adaptés aux besoins des personnes concernées. Les efforts en vue de l’adaptation du parc existant doivent également être poursuivis ; dans ce cadre, les aides de l’ANAH constituent un véritable levier, les interventions développées en faveur du logement des personnes âgées et des personnes handicapées faisant partie des toutes premières priorités de cet établissement. Il convient de souligner que la loi du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées, dont les textes d’application doivent être publiés avant la fin de l’année 2006, favorisera l’accessibilité des logements des personnes handicapées.
 
-### INDICATEUR 4.1 : taux de logements aidés par l’ANAH en vue d’une adaptation aux besoins des personnes âgées ou handicapées
-
 <!-- tableau id=p129-t707 pages=129 -->
-INDICATEUR 4.1 : taux de logements aidés par l’ANAH en vue d’une adaptation aux besoins des personnes âgées ou handicapées
+- **Titre** : INDICATEUR 4.1 : taux de logements aidés par l’ANAH en vue d’une adaptation aux besoins des personnes âgées ou handicapées
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3185,10 +3018,8 @@ Précisions méthodologiques : Cet indicateur est renseigné à partir des donn�
 
 Cet objectif vise à rendre compte de la politique menée en matière d’accession à la propriété. Si l’objectif global est d’augmenter le nombre de ménages propriétaires de leur logement, l’action de l’État est cependant ciblée sur les catégories de ménages les plus modestes. Elle passe ainsi, pour l’essentiel, par la mise en place d’outils juridiques et/ou financiers propres à lever les obstacles qui gênent ou empêchent les ménages à revenus modestes, et plus particulièrement les primo-accédants, d’acquérir leur résidence principale : prêts à caractère social, avantages fiscaux, systèmes de garantie… De ce point de vue, le nouveau prêt à 0% (NPTZ), entré en vigueur le 1er février 2005, a donné un nouvel élan à la politique conduite par l’État en faveur de l’accession sociale à la propriété, en l’ouvrant notamment aux acquisitions de logements anciens sans obligation de travaux. Près de 202 000 PTZ (contre environ 80 000 en 2004) ont été déclarés émis en France métropolitaine en 2005 (dont 195 500 NPTZ), pour un montant global prêté de 3,1 milliards d’euros et un coût total d’opérations financées de 25,4 milliards d’euros. Plus récemment, la loi du 13 juillet 2006 portant engagement national pour le logement a prévu une majoration du NPTZ de 15 000 euros pour les ménages dont les ressources ne dépassent pas les plafonds du logement locatif social (PLUS).
 
-### INDICATEUR 5.1 : part des ménages primo-accédants sur le total des accédants
-
 <!-- tableau id=p130-t464 pages=130 -->
-INDICATEUR 5.1 : part des ménages primo-accédants sur le total des accédants
+- **Titre** : INDICATEUR 5.1 : part des ménages primo-accédants sur le total des accédants
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3197,10 +3028,8 @@ INDICATEUR 5.1 : part des ménages primo-accédants sur le total des accédants
 
 Précisions méthodologiques Cet indicateur est renseigné sur la base des données collectées chaque année dans le cadre de l’observatoire du financement du logement (OFL). Les données relatives au réalisé 2005 seront disponibles en fin d’année 2006. Sources des données : ministère de l’emploi, de la cohésion sociale et du logement.
 
-### INDICATEUR 5.2 : part des bénéficiaires du PTZ selon leur niveau de revenu
-
 <!-- tableau id=p130-t612 pages=130 -->
-INDICATEUR 5.2 : part des bénéficiaires du PTZ selon leur niveau de revenu
+- **Titre** : INDICATEUR 5.2 : part des bénéficiaires du PTZ selon leur niveau de revenu
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3220,10 +3049,8 @@ Promouvoir le développement durable devient aujourd’hui un objectif majeur, �
 
 - l'augmentation importante des usages spécifiques de l'électricité depuis plusieurs années, augmentation due à l'accroissement des appareils domestiques de tous types (ordinateurs, DVD, home cinema, etc.). Produite par la Direction générale de l’urbanisme, de l’habitat et de la construction (DGUHC), la réglementation thermique applicable lors de la construction ou lors de travaux sur les bâtiments existants est un des moyens utilisés pour diminuer cette consommation. La réglementation technique 2005 est applicable aux bâtiments neufs dont le permis de construire sera déposé à partir du 1er septembre 2006 et une réglementation, éléments par éléments, lors du remplacement de fenêtres ou de chaudières, par exemple, est prévue en 2006.
 
-### INDICATEUR 6.1 : consommation énergétique globale des logements, corrigée des variations climatiques, dont consommation d’énergie pour le chauffage
-
 <!-- tableau id=p131-t534 pages=131 -->
-INDICATEUR 6.1 : consommation énergétique globale des logements, corrigée des variations climatiques, dont consommation d’énergie pour le chauffage
+- **Titre** : INDICATEUR 6.1 : consommation énergétique globale des logements, corrigée des variations climatiques, dont consommation d’énergie pour le chauffage
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3233,10 +3060,8 @@ INDICATEUR 6.1 : consommation énergétique globale des logements, corrigée des
 
 Précisions méthodologiques : Les données correspondant au réalisé 2005 seront disponibles en juin 2007. Source des données : observatoire national de l’énergie – ministère de l’économie, des finances et de l’industrie.
 
-### INDICATEUR 6.2 : consommation énergétique globale tous usages confondus (chauffage, eau chaude sanitaire et usages spécifiques), des bâtiments d’habitation et tertiaires, corrigée des variations climatiques
-
 <!-- tableau id=p131-t724 pages=131 -->
-INDICATEUR 6.2 : consommation énergétique globale tous usages confondus (chauffage, eau chaude sanitaire et usages spécifiques), des bâtiments d’habitation et tertiaires, corrigée des variations climatiques
+- **Titre** : INDICATEUR 6.2 : consommation énergétique globale tous usages confondus (chauffage, eau chaude sanitaire et usages spécifiques), des bâtiments d’habitation et tertiaires, corrigée des variations climatiques
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3253,10 +3078,8 @@ Précisions méthodologiques : Unité de mesure : consommation d’énergie en T
 
 # JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p133-t221 pages=133 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3268,10 +3091,8 @@ Précisions méthodologiques : Unité de mesure : consommation d’énergie en T
 | Totaux |  | 149 447 000 | 1 081 985 000 | 1 231 432 000 | 149 447 000 | 908 685 000 | 1 058 132 000 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p133-t443 pages=133 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Exécution › 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés › pour | Emplois exprimés en ETPT › Demandés › 2007 |  | Variation › 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3330,10 +3151,8 @@ Le PLF 2007 a été construit avec l’hypothèse d’une valeur de point foncti
 
 A été prévue au programme une enveloppe pour les mesures catégorielles comprenant d’une part 0,4 M€ (cout en année pleine hors contribution au CAS pensions) au titre des mesures du protocole d’accord sur l’amélioration des carrières conclu dans la fonction publique le 25 janvier 2006, et d’autre part 0,56 M€, hors contribution au CAS pensions, au titre de mesures ministérielles propres. Celles-ci correspondent aux mesures portées par la Direction générale du personnel et de l’administration pour le compte de l’ensemble des services du ministère des transports, de l’équipement, du tourisme et de la mer, et appliquées uniformément à l’ensemble des agents, des corps et catégories de personnel concernés. Les principales mesures statutaires et indemnitaires envisagées sont décrites au programme « Soutien et pilotage des politiques de l’équipement » de la mission Transports.
 
-### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p135-t295 pages=135 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -3350,10 +3169,8 @@ EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Construction locative et amélioration du parc
-
 <!-- tableau id=p136-t231 pages=136 -->
-ACTION n° 01 : Construction locative et amélioration du parc
+- **Titre** : ACTION n° 01 : Construction locative et amélioration du parc
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3363,10 +3180,8 @@ ACTION n° 01 : Construction locative et amélioration du parc
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p136-t369 pages=136 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3377,10 +3192,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 L’agence nationale de l’habitat (ANAH), établissement public administratif, est chargée de verser des aides aux propriétaires bailleurs qui réalisent des travaux d'amélioration ; depuis 2002, elle attribue également aux propriétaires occupants des primes à l'amélioration de l'habitat (PAH). Pour ce faire, elle perçoit chaque année de la part de l'Etat des subventions : l'une destinée au financement de ses charges de fonctionnement, l'autre destinée à financer ses interventions en direction des propriétaires (voir action « construction locative et amélioration du parc » - titre 6 : interventions). En 2007, une subvention pour charges de service public, d’un montant de 5,86 M€ en AE=CP, lui sera attribuée. Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p136-t599 pages=136 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3474,7 +3287,7 @@ Pour 2007, la dotation consacrée à l'accueil des gens du voyage s'élève à 4
 <!-- entete-page: PLF 2007 Développement et amélioration de l’offre de logement JUSTIFICATION AU PREMIER EURO Programme n° 135 139 -->
 
 <!-- tableau id=p139-t139 pages=139 -->
-Ces prévisions sont élaborées sur la base des subventions unitaires telles qu’estimées dans le tableau ci-dessous :
+- **Titre** : Ces prévisions sont élaborées sur la base des subventions unitaires telles qu’estimées dans le tableau ci-dessous :
 
 |  | Objectifs quantitatifs | Subventions unitaires (en €) | Coût total (en M€) |
 | --- | --- | --- | --- |
@@ -3497,10 +3310,8 @@ Sur les 40 M€ de CP inscrits au PLF 2007, 12 M€ (soit 30 %) devraient s'appl
 | Crédits de paiement à ouvrir après 2007 | 28 000 000 |
 <!-- /tableau -->
 
-### ACTION n° 02 : Soutien à l’accession à la propriété
-
 <!-- tableau id=p139-t438 pages=139 -->
-ACTION n° 02 : Soutien à l’accession à la propriété
+- **Titre** : ACTION n° 02 : Soutien à l’accession à la propriété
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3510,10 +3321,8 @@ ACTION n° 02 : Soutien à l’accession à la propriété
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p139-t577 pages=139 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3540,10 +3349,8 @@ Depuis la suppression du fonds de garantie de l’accession sociale à la propri
 | Crédits de paiement à ouvrir après 2007 |  |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p140-t378 pages=140 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3563,10 +3370,8 @@ Depuis le lancement  du nouveau prêt à 0% (NPTZ), l’Etat n’a plus à compe
 | Crédits de paiement à ouvrir après 2007 | 1 500 000 |
 <!-- /tableau -->
 
-### ACTION n° 03 : Lutte contre l’habitat indigne
-
 <!-- tableau id=p140-t732 pages=140 -->
-ACTION n° 03 : Lutte contre l’habitat indigne
+- **Titre** : ACTION n° 03 : Lutte contre l’habitat indigne
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3579,10 +3384,8 @@ ACTION n° 03 : Lutte contre l’habitat indigne
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p141-t184 pages=141 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3638,7 +3441,7 @@ Pour traiter l'insalubrité irrémédiable, l'Etat peut accorder des subventions
 <!-- /tableau -->
 
 <!-- tableau id=p142-t299 pages=142 -->
-En CP, la dotation prévue s'élève à 14 M€. Elle permettra de couvrir, à hauteur d'environ 20 %, les engagements 2007 ; le reste sera consacré à la couverture des engagements antérieurs.
+- **Titre** : En CP, la dotation prévue s'élève à 14 M€. Elle permettra de couvrir, à hauteur d'environ 20 %, les engagements 2007 ; le reste sera consacré à la couverture des engagements antérieurs.
 
 | Lutte contre le logement indigne | Titre 6 – catégorie 61 | Titre 6 – catégorie 63 | Total |
 | --- | --- | --- | --- |
@@ -3648,10 +3451,8 @@ En CP, la dotation prévue s'élève à 14 M€. Elle permettra de couvrir, à h
 | Crédits de paiement à ouvrir après 2007 | 6 000 000 | 8 800 000 | 14 800 000 |
 <!-- /tableau -->
 
-### ACTION n° 04 : Réglementation de l’habitat, politique technique et qualité de la construction
-
 <!-- tableau id=p142-t448 pages=142 -->
-ACTION n° 04 : Réglementation de l’habitat, politique technique et qualité de la construction
+- **Titre** : ACTION n° 04 : Réglementation de l’habitat, politique technique et qualité de la construction
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3661,10 +3462,8 @@ ACTION n° 04 : Réglementation de l’habitat, politique technique et qualité 
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p142-t586 pages=142 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3678,10 +3477,8 @@ Les crédits de fonctionnement de l’action « réglementation de l’habitat, 
 <!-- p. 143 -->
 <!-- entete-page: PLF 2007 Développement et amélioration de l’offre de logement JUSTIFICATION AU PREMIER EURO Programme n° 135 143 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p143-t141 pages=143 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3709,10 +3506,8 @@ La définition, la mise en œuvre et l'évaluation de la politique technique de 
 | Crédits de paiement à ouvrir après 2007 | 5 840 000 |
 <!-- /tableau -->
 
-### ACTION n° 05 : Soutien
-
 <!-- tableau id=p143-t631 pages=143 -->
-ACTION n° 05 : Soutien
+- **Titre** : ACTION n° 05 : Soutien
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -3746,10 +3541,8 @@ L’action « soutien » du programme « Développement et amélioration de l’
 
 ### JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p145-t171 pages=145 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -3802,10 +3595,8 @@ Le total des AE qui seront engagées ou affectées et non soldées au 31 décemb
 
 # OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
-
 <!-- tableau id=p148-t221 pages=148 -->
-RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Titre** : RÉCAPITULATION DES CRÉDITS DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 
 | Nature de la dépense | Autorisations d’engagement | Exécution 2005 Crédits de paiement | Autorisations d’engagement | LFI 2006 Crédits de paiement | Autorisations d’engagement | PLF 2007 Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3829,10 +3620,9 @@ L’agence nationale de l’habitat (ANAH) est un établissement public administ
 <!-- p. 150 -->
 <!-- entete-page: 150 Développement et amélioration de l’offre de logement Programme n° 135 OPÉRATEURS PLF 2007 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p150-t200 pages=150 unite="(En milliers  d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p150-t200 pages=150 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (En milliers d’euros)
 
 | Action intéressée ou nature de la dépense | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | PLF 2007 › Autorisations d’engagement | PLF 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3845,7 +3635,7 @@ FINANCEMENT DE L’ÉTAT
 ### 2006 / BUDGET PRÉVISIONNEL DE L’OPÉRATEUR (BUDGET DE FONCTIONNEMENT)
 
 <!-- tableau id=p150-t406 pages=150 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -3853,7 +3643,7 @@ Ressources de l’opérateur (En milliers d’euros)
 <!-- /tableau -->
 
 <!-- tableau id=p150-t505 pages=150 -->
-Dépenses de l’opérateur (En milliers  d’euros)
+- **Titre** : Dépenses de l’opérateur (En milliers  d’euros)
 
 | Personnel | Fonctionnement* | Investissement | Total |
 | --- | --- | --- | --- |
@@ -3862,10 +3652,8 @@ Dépenses de l’opérateur (En milliers  d’euros)
 *y compris les dépenses d’intervention.
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p150-t633 pages=150 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Exécution 2005 | Prévision 2006 | Prévision 2007 |
 | --- | --- | --- | --- |
@@ -3904,7 +3692,7 @@ La caisse de garantie du logement locatif social (CGLLS) a été créée par la 
 ### 2006 / BUDGET PRÉVISIONNEL DE L’OPÉRATEUR (BUDGET DE FONCTIONNEMENT)
 
 <!-- tableau id=p152-t163 pages=152 -->
-Ressources de l’opérateur (En milliers d’euros)
+- **Titre** : Ressources de l’opérateur (En milliers d’euros)
 
 | Subventions de l’État | Autres subventions et dotations | Ressources fiscales | Ressources propres et autres | Total |
 | --- | --- | --- | --- | --- |
@@ -3913,10 +3701,8 @@ Ressources de l’opérateur (En milliers d’euros)
 | 2 448 | 128 962 | 22 970 | 154 380 |  |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p152-t354 pages=152 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Exécution 2005 | Prévision 2006 | Prévision 2007 |
 | --- | --- | --- | --- |
@@ -4006,10 +3792,8 @@ D’ÉQUIPEMENT
 <!-- p. 154 -->
 <!-- entete-page: 154 Développement et amélioration de l’offre de logement Programme n° 135 ANALYSE DES COÛTS PLF 2007 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p154-t171 pages=154 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

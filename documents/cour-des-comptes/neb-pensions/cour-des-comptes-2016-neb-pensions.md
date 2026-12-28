@@ -167,10 +167,8 @@ La section 3 – « Pensions militaires d’invalidité et des victimes de guerr
 
 ### 1.1 Le résultat de l’exercice 2016
 
-###### Tableau n° 1 : Équilibre du CAS Pensions
-
 <!-- tableau id=p012-t262 pages=12 -->
-Tableau n° 1 : Équilibre du CAS Pensions
+- **Titre** : Tableau n° 1 : Équilibre du CAS Pensions
 
 | en M€ | 2016 › Recettes › LFI | 2016 › Recettes › Exécution | 2016 › Dépenses › LFI | 2016 › Dépenses › Exécution | 2016 › Solde prévisionnel | 2016 › Solde d'exécution |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -178,9 +176,9 @@ Tableau n° 1 : Équilibre du CAS Pensions
 | P.742 | 1 872,80 | 1 896,58 | 1 916,19 | 1 897,63 | -43,39 | -1,06 |
 | P.743 | 1 991,16 | 1 984,50 | 1 991,16 | 1 972,60 | 0,00 | 11,90 |
 | TOTAL | 57 874,66 | 57 789,23 | 57 204,65 | 57 026,76 | 670,01 | 762,47 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 L’exécution 2016 s’est achevée pour le CAS Pensions avec un solde positif de 762 M€, à comparer à la prévision initiale d’un excédent de 670 M€. Ce léger écart s’explique par deux séries de facteurs :
 
@@ -216,17 +214,15 @@ Leur programmation repose essentiellement sur les taux retenus et l’évaluatio
 
 Les taux de contribution employeur (civils, militaires, allocations temporaire d’invalidité) sont déterminés chaque année en fonction de la prévision de dépenses du CAS, des autres recettes dont les cotisations des salariés et de la prévision d’évolution de l’assiette contributive2. Les contributions employeurs, évaluées en LFI à 47 040 M€, sont acquittées par les différents organismes employant des fonctionnaires civils ou militaires affiliés au régime du CPCMR : État, établissements publics, ou sociétés commerciales employant des fonctionnaires3 (Orange S.A., La Poste). Le taux de contribution retenu appliqué au traitement indiciaire a été en 2016 de 74,28 % pour les pensions de retraite des agents civils, de 0,32 % au titre des ATI et de 126,07 % pour les militaires, sans changement par rapport à 2015.
 
-###### Graphique n° 2 : Évolution du taux de contribution employeurs au CAS Pensions pour les agents civils
-
 <!-- tableau id=p014-t439 pages=14 -->
-Graphique n° 2 : Évolution du taux de contribution employeurs au CAS Pensions pour les agents civils
+- **Titre** : Graphique n° 2 : Évolution du taux de contribution employeurs au CAS Pensions pour les agents civils
 
 |  |
 | --- |
 | 71,78* 74,28 74,28 74,28 68,59 65,39 62,14 58,47 55,71 2008 2009 2010 2011 2012 2013 2014 2015 2016 |
-<!-- /tableau -->
 
-Source : Cour des comptes * 71,78 % correspond au taux moyen annuel appliqué en 2013, soit 74,28 % sur 11 mois et 40,28 % pour le mois de décembre.
+- **Source** : Cour des comptes * 71,78 % correspond au taux moyen annuel appliqué en 2013, soit 74,28 % sur 11 mois et 40,28 % pour le mois de décembre.
+<!-- /tableau -->
 
 En principe, les contributions à la charge des employeurs sont calculées chaque année de façon à ajuster les recettes du compte au besoin 2 L’assiette contributive correspond à la partie de la masse salariale des agents publics dite « indiciée ». Elle comprend la masse des traitements et soldes, les bonifications indiciaires ainsi que certaines indemnités prises en compte pour le calcul de la pension de retraite, telles que les indemnités de sujétion spéciale de police ou de gendarmerie, la prime mensuelle de technicité versée aux agents relevant des administrations financières, etc… 3 Dont les corps de fonctionnaires ont été mis, par ailleurs, en extinction.
 
@@ -254,10 +250,8 @@ Il est à noter que l’estimation des assiettes est plus difficile pour les ét
 
 Les recettes de la section 1 ont été inférieures de 102 M€ aux prévisions faites en LFI 2016, ce qui représente un très faible écart de 0,16 %. Cet écart est moindre qu’en 2015 (- 181 M€, soit 0,33 %), mais il aurait été plus élevé en l’absence de la revalorisation du point d’indice de + 0,6 % au 1er juillet, qui n’était pas prévue en LFI.
 
-###### Tableau n° 2 : Recettes de la section 1
-
 <!-- tableau id=p016-t402 pages=16 -->
-Tableau n° 2 : Recettes de la section 1
+- **Titre** : Tableau n° 2 : Recettes de la section 1
 
 | en M€ | Exécution 2015 | LFI 2016 | Exécution 2016 | Ecart |
 | --- | --- | --- | --- | --- |
@@ -285,9 +279,9 @@ Tableau n° 2 : Recettes de la section 1
 | CNRACL | 573 | 555 | 580 | 25 |
 | Autres | 7 | 6 | 6 | 0 |
 | Total recettes P.741 | 53 301 | 54 011 | 53 908 | -102 |
-<!-- /tableau -->
 
-Source : Cour des comptes et direction du budget
+- **Source** : Cour des comptes et direction du budget
+<!-- /tableau -->
 
 L’écart en recettes provient essentiellement des contributions employeurs (- 154 M€).
 
@@ -305,17 +299,15 @@ Une autre source d’écart notable à la prévision provient des contributions 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
-###### Tableau n° 3 : Taux de contribution employeur appliqués à Orange S.A.
-
 <!-- tableau id=p018-t207 pages=18 -->
-Tableau n° 3 : Taux de contribution employeur appliqués à Orange S.A.
+- **Titre** : Tableau n° 3 : Taux de contribution employeur appliqués à Orange S.A.
 
 | Année | 2013 | 2014 | 2015 | 2016 (prévision) | 2016 (réalisation) |
 | --- | --- | --- | --- | --- | --- |
 | Taux de cotisation (%) | 45,49 | 48,45 | 50,4 | 50,4 | 50,05 |
-<!-- /tableau -->
 
-Source : Cour des comptes avec données de la direction du budget
+- **Source** : Cour des comptes avec données de la direction du budget
+<!-- /tableau -->
 
 À la différence d’Orange S.A., les recettes en provenance de La Poste avaient été correctement évaluées en LFI 2016. Il faut enfin noter que le niveau des recettes de la section 1 n’a été altéré en 2016 ni par des modifications du taux de contribution de l’État au CAS en cours d’année – à la différence de 2009 et de 2013 – ni par des versements du budget général au CAS en provenance de la mission Régimes sociaux et de retraite – à la différence des exercices 2011 et 20125.
 
@@ -323,10 +315,8 @@ Source : Cour des comptes avec données de la direction du budget
 
 ###### 1.2.2.1 La programmation des recettes de la section 2
 
-###### Tableau n° 4 : Les prévisions de recettes de la section 2
-
 <!-- tableau id=p018-t463 pages=18 -->
-Tableau n° 4 : Les prévisions de recettes de la section 2
+- **Titre** : Tableau n° 4 : Les prévisions de recettes de la section 2
 
 |  | LFI 2016 | en % |
 | --- | --- | --- |
@@ -336,9 +326,9 @@ Tableau n° 4 : Les prévisions de recettes de la section 2
 | Recettes diverses | 1,3 | 0,1% |
 | Autres financements : FSV6, FSI, cotisations rétroactives | 1,0 | 0,1% |
 | Total des recettes | 1 872,8 | 100,0% |
-<!-- /tableau -->
 
-Source : Loi de finances initiale
+- **Source** : Loi de finances initiale
+<!-- /tableau -->
 
 Les recettes de la section 2 « Ouvriers des établissements industriels de l’État » ont deux sources principales : les cotisations sociales et les contributions d’équilibre de l’État.
 
@@ -368,10 +358,8 @@ Au-delà des cotisations et des contributions d’équilibre de l’État, les a
 
 ###### 1.2.2.2 L’exécution des recettes de la section 2
 
-###### Tableau n° 5 : Les recettes de la section 2 en exécution
-
 <!-- tableau id=p020-t300 pages=20 -->
-Tableau n° 5 : Les recettes de la section 2 en exécution
+- **Titre** : Tableau n° 5 : Les recettes de la section 2 en exécution
 
 |  |  | Exéc. | 2015 › Exéc. | Prév. LFI 2016 | 2016 | 2016 › Exéc. | 2016 › Écart à la LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -381,9 +369,9 @@ Tableau n° 5 : Les recettes de la section 2 en exécution
 | Recettes diverses |  |  | 1,8 |  | 1,3 | 1,5 | 0,2 |
 | Autres financements : FSV, FSI, cotisations rétroactives |  |  | 0,5 |  | 1,0 | 0,3 | -0,8 |
 |  | Total des recettes |  | 1 957,6 |  | 1 872,8 | 1 896,6 | 23,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 L’écart le plus important avec la prévision initiale des recettes se situe au niveau des cotisations du FSPOEIE : l’exécution est supérieure de 14,9 M€ à la prévision (+ 3,5 %). L’écart résulte d’un niveau des effectifs plus élevé que prévu : 30 898 fin 2015 (contre une prévision initiale de 30 662) et 28 151 fin 2016 (contre 26 963).
 
@@ -396,10 +384,8 @@ L’écart au niveau des contributions de l’État (+ 3,3 M€) porte intégral
 
 ###### 1.2.3.1 La programmation des recettes de la section 3
 
-###### Tableau n° 6 : Les prévisions de recettes de la section 3 (M€)
-
 <!-- tableau id=p021-t275 pages=21 -->
-Tableau n° 6 : Les prévisions de recettes de la section 3 (M€)
+- **Titre** : Tableau n° 6 : Les prévisions de recettes de la section 3 (M€)
 
 |  | En M€ | En % |
 | --- | --- | --- |
@@ -413,9 +399,9 @@ Tableau n° 6 : Les prévisions de recettes de la section 3 (M€)
 | Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accidents | 12,4 | 0,6% |
 | Pensions de l'ex-ORTF | 0,3 | 0,0% |
 | Total des recettes | 1 991,2 | 100,0% |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 La prévision de recettes de la section 3 résulte directement de la prévision de dépenses : en fonction des prévisions relatives à chacune des prestations financées par le programme 743 (infra), des recettes d’un même montant sont inscrites afin d’assurer l’équilibre de la section en prévision. Ces recettes sont financées par des versements de différents programmes du budget général.
 
@@ -424,10 +410,8 @@ La prévision de recettes de la section 3 résulte directement de la prévision 
 
 ###### 1.2.3.2 L’exécution des recettes de la section 3
 
-###### Tableau n° 7 : Les recettes de la section 3 en exécution (M€)
-
 <!-- tableau id=p022-t222 pages=22 -->
-Tableau n° 7 : Les recettes de la section 3 en exécution (M€)
+- **Titre** : Tableau n° 7 : Les recettes de la section 3 en exécution (M€)
 
 |  | 2015 › Exéc. | 2016 › Prév. LFI 2016 | 2016 › Exéc. | 2016 › Écart à la LFI |
 | --- | --- | --- | --- | --- |
@@ -441,9 +425,9 @@ Tableau n° 7 : Les recettes de la section 3 en exécution (M€)
 | Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accidents | 12,8 | 12,4 | 12,1 | -0,3 |
 | Pensions de l'ex-ORTF | 0,3 | 0,3 | 0,3 | 0,0 |
 | Total des recettes | 2 054,5 | 1 991,2 | 1 984,5 | -6,7 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 En exécution, les recettes de la section 3 (1 984,5 M€) ont été inférieures de 6,7 M€ au montant prévu dans la LFI. L’écart entre la prévision et l’exécution concerne principalement deux catégories d’allocations : les recettes permettant de financer les retraites du combattant ont été inférieures de 14,3 M€ à la LFI (les dépenses d’allocations étant elles-mêmes inférieures de 19,4 M€ à la prévision) ; à l’inverse, les recettes finançant les pensions militaires d’invalidité ont été supérieures de 9,4 M€ à la LFI (pour des allocations supérieures de 2,1 M€ à la prévision). En cours d’année, les recettes (versements du budget général) sont ajustées en fonction des dépenses constatées : les écarts de prévisions sur les dépenses (cf. infra) se retrouvent donc sur les recettes.
 
@@ -481,10 +465,8 @@ Compte tenu de la prévision du nombre de sorties du régime (52 300 parmi les c
 
 Avec 53 156 M€ de dépenses, le programme 741 a connu une sous-exécution de l’ordre de 141 M€ sur l’exercice 2016, soit un écart de -0,31 % par rapport à la prévision initiale.
 
-###### Tableau n° 8 : Les dépenses du programme 741
-
 <!-- tableau id=p024-t342 pages=24 -->
-Tableau n° 8 : Les dépenses du programme 741
+- **Titre** : Tableau n° 8 : Les dépenses du programme 741
 
 | Dépenses P. 741 (en M€) | Exécution 2014 | Exécution 2015 | LFI 2016 | Exécution 2016 | Écart à la LFI | Écart à la LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -500,9 +482,9 @@ Tableau n° 8 : Les dépenses du programme 741
 | Dont autres dépenses | 0 | 0 | 1 | 0 | -1 | -100,0% |
 | Action 3 (charges liées aux ATI) | 143 | 141 | 143 | 139 | -4 | -2,8% |
 | Total programme 741 | 51 336 | 52 537 | 53 297 | 53 156 | -141 | -0,3% |
-<!-- /tableau -->
 
-Source : Cour des Comptes avec données de la direction du budget
+- **Source** : Cour des Comptes avec données de la direction du budget
+<!-- /tableau -->
 
 La principale source d’écart provient des dépenses de pensions civiles et militaires qui sont inférieures de 94 M€ aux crédits de la LFI 2016, soit un écart de 0,33 %. Cette sous-exécution concerne en priorité les dépenses de pensions civiles (- 79 M€) et, dans une moindre mesure, les pensions militaires (- 15 M€).
 
@@ -525,10 +507,8 @@ La sous-exécution des dépenses des pensions militaires en 2016 provient princi
 
 Le tableau suivant synthétise les écarts entre l’exécution et la prévision des dépenses de pensions civiles et militaires en 2016.
 
-###### Tableau n° 9 : Écarts entre les principales hypothèses de budgétisation et la réalisation du programme 741
-
 <!-- tableau id=p025-t390 pages=25 -->
-Tableau n° 9 : Écarts entre les principales hypothèses de budgétisation et la réalisation du programme 741
+- **Titre** : Tableau n° 9 : Écarts entre les principales hypothèses de budgétisation et la réalisation du programme 741
 
 | Taux de revalorisation des pensions de retraite (art. L. 161-23-1 du CSS) › Taux de revalorisation des pensions d’invalidité (art. L 341-6 du CSS) | Prévision en LFI 2016 › \+ 0,6% au 1er octobre 2016 › \+0,2% au 1er avril 2016 | Exécution › 0,0% au 1er octobre 2016 › \+0,1% au 1er avril 2016 | Impact sur la dépense › -63 M € |
 | --- | --- | --- | --- |
@@ -549,9 +529,9 @@ Tableau n° 9 : Écarts entre les principales hypothèses de budgétisation et l
 | Sorties pensions militaires |  |  |  |
 | › dont sorties en 2015 | 19 000 | 19 100 | -10 M€ |
 | › dont sorties en 2016 | 18 800 | 18 600 | -5 M€ |
-<!-- /tableau -->
 
-Source : Cour des comptes avec données du SRE
+- **Source** : Cour des comptes avec données du SRE
+<!-- /tableau -->
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
@@ -577,10 +557,8 @@ Enfin, d’autres dépenses (remboursements de trop-perçus, intérêts moratoir
 
 ##### 1.3.2 Les dépenses du programme 742
 
-###### Tableau n° 10 : Les dépenses du programme 742 en 2016 (M€)
-
 <!-- tableau id=p027-t340 pages=27 -->
-Tableau n° 10 : Les dépenses du programme 742 en 2016 (M€)
+- **Titre** : Tableau n° 10 : Les dépenses du programme 742 en 2016 (M€)
 
 |  |  | Prévision › LFI 2016 | Exécution | Écart à la LFI |
 | --- | --- | --- | --- | --- |
@@ -589,9 +567,9 @@ Tableau n° 10 : Les dépenses du programme 742 en 2016 (M€)
 | Action 4 : Gestion du régime |  | 7,9 | 6,5 | -1,4 |
 | Action 5 : RATOCEM |  | 56,1 | 59,3 | 3,2 |
 |  | Total des dépenses | 1 916,2 | 1 897,6 | -18,6 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 ###### 1.3.2.1 La programmation des dépenses du programme 742
 
@@ -631,10 +609,8 @@ En sens inverse, les dépenses du fonds RATOCEM sont supérieures de 3,2 M€ à
 
 ##### 1.3.3 Les dépenses du programme 743
 
-###### Tableau n° 11 : Les dépenses du programme 743 en 2016 (M€)
-
 <!-- tableau id=p029-t351 pages=29 -->
-Tableau n° 11 : Les dépenses du programme 743 en 2016 (M€)
+- **Titre** : Tableau n° 11 : Les dépenses du programme 743 en 2016 (M€)
 
 |  | Prévision LFI 2016 | Exécution | Écart à la LFI |
 | --- | --- | --- | --- |
@@ -646,9 +622,9 @@ Tableau n° 11 : Les dépenses du programme 743 en 2016 (M€)
 | Action 6 Pensions des sapeurs-pompiers et des anciens agents de la défense passive victimes d'accidents | 12,4 | 12,5 | 0,1 |
 | Action 7 Pensions de l'ex-ORTF | 0,3 | 0,3 | 0,0 |
 | Total des dépenses | 1 991,2 | 1 972,6 | -18,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes avec les données de la direction du budget
+- **Source** : Cour des comptes avec les données de la direction du budget
+<!-- /tableau -->
 
 ###### 1.3.3.1 La programmation des crédits du programme 743
 
@@ -684,10 +660,8 @@ S’agissant du respect du plafond de dépenses prévu en loi de finances initia
 <!-- p. 31 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 31 -->
 
-###### Tableau n° 12 : Crédits disponibles et crédits consommés en 2016 (CP, Md€)
-
 <!-- tableau id=p031-t305 pages=31 -->
-Tableau n° 12 :  Crédits disponibles et crédits consommés en 2016 (CP, Md€)
+- **Titre** : Tableau n° 12 :  Crédits disponibles et crédits consommés en 2016 (CP, Md€)
 
 |  | LFI 2016 | Reports | Crédits disponi-bles | Crédits consom-més | Écart à la LFI | Écart aux crédits disponibles |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -695,9 +669,9 @@ Tableau n° 12 :  Crédits disponibles et crédits consommés en 2016 (CP, Md€
 | › P. 741 | 53,30 | 1,16 | 54,46 | 53,16 | -0,14 | -1,30 |
 | › P. 742 | 1,92 | 0,05 | 1,97 | 1,90 | -0,02 | -0,07 |
 | › P. 743 | 1,99 | 0,06 | 2,05 | 1,97 | -0,02 | -0,08 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 S’agissant de l’obligation prévue par l’article 21 de la LOLF selon laquelle « En cours d’année, le total des dépenses engagées ou ordonnancées au titre d’un compte d’affectation spéciale ne peut excéder le total des recettes constatées, sauf pendant les trois mois suivant sa création », le CAS Pensions ne présente pas de risque à court terme. La succession d’exercices excédentaires depuis 2013 a conduit le solde cumulé à atteindre 3,2 Md€ fin 2016. D’après le PAP 2017 du CAS Pensions, le solde du CAS repassera en négatif à compter de 2020, en l’état actuel des dernières prévisions, à taux de contribution employeurs inchangé. Ces déficits pourront dans un premier temps être absorbés par le solde cumulé du compte. Au-delà il pourra être nécessaire d’augmenter le taux de contribution employeur pour assurer l’équilibre du CAS.
 
@@ -710,18 +684,16 @@ Source : Cour des comptes – direction du budget, PAP 2017
 
 Enfin le protocole PPCR16, qui entraîne une augmentation des dépenses de rémunérations des agents de la fonction publique, devrait se traduire à court terme pour les régimes de pensions par une augmentation des recettes supérieure à celles des dépenses. L’impact sur les pensions connaitra en effet une montée en charge très progressive, à mesure que les générations ayant bénéficié du protocole partiront en retraite.
 
-###### Tableau n° 13 : Prévision d’impact du protocole PPCR sur l’ensemble de la fonction publique (M€)17
-
 <!-- tableau id=p032-t520 pages=32 -->
-Tableau n° 13 : Prévision d’impact du protocole PPCR sur l’ensemble de la fonction publique (M€)17
+- **Titre** : Tableau n° 13 : Prévision d’impact du protocole PPCR sur l’ensemble de la fonction publique (M€)17
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- |
 | Évolution des cotisations (salariales et patronales) | 80 | 677 | 1 007 | 1 266 | 1 277 |
 | Évolution des dépenses de pensions | 4 | 25 | 73 | 137 | 210 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 [^16]: 16 Parcours Professionnels, Carrières et Rémunérations. 17 La ventilation des recettes entre les trois versants de la fonction publiques n’est pas disponible.
 
@@ -784,18 +756,16 @@ Dans la continuité des exercices précédents, le coût de gestion des pensions
 <!-- p. 35 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 35 -->
 
-###### Tableau n° 14 : Coût de gestion d’un ressortissant du régime des pensions civiles et militaire de retraite (CPCMR)
-
 <!-- tableau id=p035-t206 pages=35 -->
-Tableau n° 14 : Coût de gestion d’un ressortissant du régime des pensions civiles et militaire de retraite (CPCMR)
+- **Titre** : Tableau n° 14 : Coût de gestion d’un ressortissant du régime des pensions civiles et militaire de retraite (CPCMR)
 
 | En € | 2014 | 2015 | 2016 (Prév. PAP 2016) | 2016 (réalisation) | Cible 2017 |
 | --- | --- | --- | --- | --- | --- |
 | Coût de gestion d'un ressortissant du régime des pensions civiles et militaires de retraite | 14,8 | 14,25 | 14,8 | 14 | 14 |
 | Coût de gestion global (y compris les coûts des ministères employeurs) d'un ressortissant du régime des pensions civiles et militaires de retraite | 27,2 | 24,26 | 24,9 | 22,5 | 22,5 |
-<!-- /tableau -->
 
-Source : direction du budget et service des retraites de l’État À terme, le coût de gestion global devrait tendanciellement se rapprocher du coût de gestion imputable aux seuls services de la DGFiP avec la mise en place de comptes individuels de retraite (CIR) et le transfert progressif de la gestion des pensions des ministères employeurs vers le service des retraites de l’État. Toutefois, la montée en charge de ce transfert demeure très progressive puisqu’au 1er janvier 2016, une minorité des administrations (40 %) avait transféré au SRE la réception de la demande de pension du fonctionnaire et une partie de la relation à l’usager. L’accélération de la mise en œuvre de cette réforme permettrait d’obtenir l’ensemble des gains de qualité et d’efficience attendus afin de réduire le coût de gestion des pensions. La Cour s’est déjà exprimée à plusieurs reprises sur ce sujet. Dans son rapport public annuel de février 2012, elle rappelait que la logique de la réforme de la gestion des pensions, décidée dans le cadre de la révision générale des politiques publiques en décembre 200720, exigeait que les tâches des services de pensions ministériels soient intégralement transférées au service des retraites de l’État. Dans son rapport public thématique sur les pensions des fonctionnaires publié en octobre 201621, constatant que la réforme avait pris un retard important, la Cour avait formulé une recommandation invitant à confirmer l’objectif de transfert intégral des mission au SRE et à accélérer le calendrier de sa mise en œuvre. Compte tenu des enjeux en termes budgétaires, la recommandation est reprise ci-après dans la partie recommandations.
+- **Source** : direction du budget et service des retraites de l’État À terme, le coût de gestion global devrait tendanciellement se rapprocher du coût de gestion imputable aux seuls services de la DGFiP avec la mise en place de comptes individuels de retraite (CIR) et le transfert progressif de la gestion des pensions des ministères employeurs vers le service des retraites de l’État. Toutefois, la montée en charge de ce transfert demeure très progressive puisqu’au 1er janvier 2016, une minorité des administrations (40 %) avait transféré au SRE la réception de la demande de pension du fonctionnaire et une partie de la relation à l’usager. L’accélération de la mise en œuvre de cette réforme permettrait d’obtenir l’ensemble des gains de qualité et d’efficience attendus afin de réduire le coût de gestion des pensions. La Cour s’est déjà exprimée à plusieurs reprises sur ce sujet. Dans son rapport public annuel de février 2012, elle rappelait que la logique de la réforme de la gestion des pensions, décidée dans le cadre de la révision générale des politiques publiques en décembre 200720, exigeait que les tâches des services de pensions ministériels soient intégralement transférées au service des retraites de l’État. Dans son rapport public thématique sur les pensions des fonctionnaires publié en octobre 201621, constatant que la réforme avait pris un retard important, la Cour avait formulé une recommandation invitant à confirmer l’objectif de transfert intégral des mission au SRE et à accélérer le calendrier de sa mise en œuvre. Compte tenu des enjeux en termes budgétaires, la recommandation est reprise ci-après dans la partie recommandations.
+<!-- /tableau -->
 
 [^20]: 20 Le Conseil de modernisation des politiques publiques du 12 décembre 2007 avait décidé que la suppression progressive des services ministériels devait intervenir en 2010-2011. 21 Cour des Comptes, Rapport public thématique : Les pensions de retraite des fonctionnaires : des évolutions à poursuivre. La Documentation française, octobre 2016, 197 p., disponible sur www.ccomptes.fr.
 
@@ -806,18 +776,16 @@ Source : direction du budget et service des retraites de l’État À terme, le 
 
 Le deuxième indicateur du programme 741 mesurant l’efficience de la gestion, intitulé « Coût de gestion des pensions civiles et militaires de retraite pour 100 € de pensions versés », a été introduit dans le PLF 2015. Il rapporte le coût global de gestion des pensions civiles et militaires de retraite au montant des pensions.
 
-###### Tableau n° 15 : Coût de gestion d’un ressortissant du régime des pensions civiles et militaire de retraite pour 100 € de pensions versées
-
 <!-- tableau id=p036-t312 pages=36 -->
-Tableau n° 15 : Coût de gestion d’un ressortissant du régime des pensions civiles et militaire de retraite pour 100 € de pensions versées
+- **Titre** : Tableau n° 15 : Coût de gestion d’un ressortissant du régime des pensions civiles et militaire de retraite pour 100 € de pensions versées
 
 | En € | 2014 | 2015 | 2016 (Prév. PAP 2016) | 2016 (réalisation) | 2017 (Prév. PAP 2017) | Cible 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Coût de gestion des pensions civiles et militaires de retraite pour 100€ de pensins versées | 0,13 | 0,12 | 0,12 | 0,12 | 0,12 | 0,12 |
 | Coût de gestion global (y compris les coûts des ministères employeurs) des pensions civiles et militaires de retraite pour 100€ de pensions versées | 0,23 | 0,21 | 0,21 | 0,19 | 0,19 | 0,2 |
-<!-- /tableau -->
 
-Source : direction du budget et service des retraites de l’État
+- **Source** : direction du budget et service des retraites de l’État
+<!-- /tableau -->
 
 Tout comme l’indicateur précédent, celui-ci dessine une tendance légèrement baissière du coût de gestion des pensions de retraite civiles et militaires. Il est également à noter que cet indicateur, tout comme le précédent, retient un taux de contribution au CAS Pensions figé à 41,1 %. Si ce « taux Lépine » facilite les comparaisons entre exercices, il ne permet pas d’approcher le coût de gestion réel des pensions, ni d’établir des comparaisons avec les autres régimes, comme cela avait été noté dans les NEB des exercices précédents22. Conformément aux recommandations de la Cour, les coûts de gestion des pensions civiles et militaires de retraite calculés au taux en vigueur sont désormais renseignés dans le fascicule « Jaune » Pensions annexé au projet de loi de finances.
 
@@ -832,19 +800,17 @@ Le troisième indicateur rapporte à la dépense prévue l’écart en valeur ab
 
 En 2016, les prévisions de dépense en LFI ont été correctement évaluées puisque l’écart entre la prévision et l’exécution s’est établi à 0,12 %, contre 0,33 % en 2015. L’écart résulte principalement de la faiblesse de l’inflation qui a débouché sur une revalorisation des pensions de retraite plus limitée que celle initialement envisagée. Ainsi, hors effets de revalorisations et des changements de comportements de départ, l’écart entre la prévision et l’exécution s’est établi à 0,02 %, contre 0,18 % en 2015.
 
-###### Tableau n° 16 : Écarts entre la prévision de dépense et l’exécution
-
 <!-- tableau id=p037-t341 pages=37 -->
-Tableau n° 16 : Écarts entre la prévision de dépense et l’exécution
+- **Titre** : Tableau n° 16 : Écarts entre la prévision de dépense et l’exécution
 
 | En % | 2014 | 2015 | 2016 (Prév. PAP 2016) | 2016 (réalisation) | 2017 (Prév. PAP 2017) |
 | --- | --- | --- | --- | --- | --- |
 | Dépenses de pensions civiles et miltaires de retraites et allocations temporaires d'invalidité : écart entre la prévision et l'exécution | 0,38 | 0,33 | 0,8 | 0,19 | 0,8 |
 | Dépenses de pensions civiles et miltaires de retraites et allocations temporaires d'invalidité : écart entre la prévision et l'exécution hors effet de revalorisation | 0,12 | 0,16 | 0,8 | 0,06 | 0,8 |
 | Dépenses de pensions civiles et miltaires de retraites et allocations temporaires d'invalidité : écart entre la prévision et l'exécution hors effets de revalorisation et des changements de comportements de départ | 0,16 | 0,18 | 0,3 | 0,02 | 0,3 |
-<!-- /tableau -->
 
-Source :  direction du budget et service des retraites de l’État
+- **Source** : direction du budget et service des retraites de l’État
+<!-- /tableau -->
 
 ##### 2.2.2 Les indicateurs du programme 742 : une augmentation du coût unitaire de contrôle des liquidations
 
@@ -859,10 +825,8 @@ Le premier objectif du programme 742 consiste à maîtriser les coûts de la ges
 
 Sur le programme 742, le fait marquant est la baisse sensible du nombre de contrôles de liquidations de pensions effectués par la CDC. Ainsi, seuls 3 480 contrôles ont été effectués en 2016, contre 4 693 en 2015, soit une baisse de 25,8 %. Lors de l’instruction, le ministère des finances a attribué ce résultat à la baisse sensible du nombre de dossiers transmis par le ministère de la défense. Les frais de gestion facturés par la CDC n’ayant pas été ajustés dans les mêmes proportions (1,2 M€, en baisse de 22,4 % par rapport à 2015), le coût unitaire d’un contrôle a augmenté, passant de 319 € à 332 €.
 
-###### Tableau n° 17 : Indicateurs 1 et 2 du programme 742
-
 <!-- tableau id=p038-t450 pages=38 -->
-Tableau n° 17 : Indicateurs 1 et 2 du programme 742
+- **Titre** : Tableau n° 17 : Indicateurs 1 et 2 du programme 742
 
 | INDICATEURS |  | Unité | 2014 | 2015 | 2016 (Prév. PAP 2016) | 2016 (réalisation) | 2017 (Prév. PAP 2017) | Cible 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -875,9 +839,9 @@ Tableau n° 17 : Indicateurs 1 et 2 du programme 742
 | › Indicateur 2 - Dépenses de gestion pour 100€ de | tire de sa gestion |  |  |  |  |  |  |  |
 | ›› pensions | Masse des prestations servies | M€ | 1841 | 1836,3 | 1851 | 1831 | 1821 | 1868 |
 | › | Ratio | % | 0,433 | 0,414 | 0,427 | 0,369 | 0,421 | 0,428 |
-<!-- /tableau -->
 
-Source : Cour des Comptes et données de la direction du budget
+- **Source** : Cour des Comptes et données de la direction du budget
+<!-- /tableau -->
 
 Selon la direction du budget, cette évolution est liée à la présence de coûts fixes, notamment informatiques, qui, à la différence des moyens humains, n’ont pu être directement ajustés à la diminution de l’activité. Comme il a déjà été mentionné supra, le ministère des finances a annoncé la programmation en 2017 d’une revue de dépenses sur « La gestion des dépenses de guichet et d'intervention par des tiers », dont les résultats devraient permettre d’appréhender de façon plus fine les coûts de gestion.
 
@@ -888,26 +852,22 @@ Selon la direction du budget, cette évolution est liée à la présence de coû
 
 Le second objectif du programme 742 vise à optimiser le taux de recouvrement et est assorti d’un indicateur mesurant le taux de récupération des indus et des trop-versés. Ce taux s’établit en 2016 à 85,7 %, en net recul par rapport à l’année précédente (98,5 %). Corollairement, le montant de 409 000 € recouvré en 2016 est en diminution (452 000 € en 2015). De même, le montant des créances abandonnées a connu une nette augmentation à 68 100 €, contre 6 500 € en 2015.
 
-###### Tableau n° 18 : Taux de récupération des indus et trop-versés
-
 <!-- tableau id=p039-t342 pages=39 -->
-Tableau n° 18 : Taux de récupération des indus et trop-versés
+- **Titre** : Tableau n° 18 : Taux de récupération des indus et trop-versés
 
 | En % | 2014 | 2015 | 2016 (Prév. PAP 2016) | 2016 (réalisation) | 2017 (Prév. PAP 2017) | Cible 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
 | FSPOEIE : taux de récupération des indus et des trop-versés | 98,3 | 98,5 | 90 | 85,7 | 90 | 90 |
-<!-- /tableau -->
 
-Source : Cour des Comptes et données de la direction du budget
+- **Source** : Cour des Comptes et données de la direction du budget
+<!-- /tableau -->
 
 ###### 2.2.2.3 Écart entre la prévision et l’exécution des dépenses
 
 Le troisième objectif du programme 742 consiste à optimiser la prévision de dépenses et recettes des pensions. Il est assorti d’un indicateur constatant l’écart entre les prévisions de dépenses et leur exécution. L’exécution des dépenses, inférieure de 19,3 M€ à la prévision, est en adéquation avec les prévisions faites en LFI, puisque l’écart est légèrement inférieur à 1 %. Plus de la moitié de l’écart (10,5 M€) s’explique par un écart sur les effectifs puisqu’il y a eu, en moyenne sur l’année, près de 900 pensionnés de moins que prévu.
 
-###### Tableau n° 19 : Écart entre la prévision et l’exécution des dépenses, programme 742
-
 <!-- tableau id=p039-t572 pages=39 -->
-Tableau n° 19 : Écart entre la prévision et l’exécution des dépenses, programme 742
+- **Titre** : Tableau n° 19 : Écart entre la prévision et l’exécution des dépenses, programme 742
 
 |  | Dépenses de pensions des ouvriers des | Unité | 2014 | 2015 | 2016 (Prév. PAP 2016) | 2016 (réalisation) | 2017 (Prév. PAP 2017) | Cible 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -915,9 +875,9 @@ Tableau n° 19 : Écart entre la prévision et l’exécution des dépenses, pro
 | ouvriers des établissements industriels de l'Etat : écart entre la prévision et | de l'Etat : écart entre la prévision et l'exécution |  |  |  |  |  |  |  |
 | l'exécution | Prestations servies PAP N | M€ | 1836,5 | 1860,1 | 1850,9 | 1850,9 | 1821 | 1821 |
 |  | Prestations servies RAP N | M€ | 1842,8 | 1837,2 | SO | 1831,6 | SO | SO |
-<!-- /tableau -->
 
-Source : Cour des Comptes et données de la direction du budget
+- **Source** : Cour des Comptes et données de la direction du budget
+<!-- /tableau -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->

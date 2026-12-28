@@ -478,7 +478,7 @@ Les mesures suivantes ont donc été adoptées :
 ### INDICATEUR P147-20034-17064
 
 <!-- tableau id=p021-t285 pages=21 -->
-Suivi de la reconstitution de l'offre de logements locatifs sociaux NPNRU (du point de vue du citoyen)
+- **Titre** : Suivi de la reconstitution de l'offre de logements locatifs sociaux NPNRU (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -691,7 +691,7 @@ La transformation du CITE en prime unique « MaPrimeRénov’ » engagée en 202
 ### INDICATEUR P135-1009-14837
 
 <!-- tableau id=p026-t620 pages=26 -->
-Performance des dispositifs de l'ANAH traitant des principaux enjeux de l'habitat privé (du point de vue de l'usager)
+- **Titre** : Performance des dispositifs de l'ANAH traitant des principaux enjeux de l'habitat privé (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -831,7 +831,7 @@ Les régimes spécifiques d’exonérations fiscales et sociales applicables dan
 ### INDICATEUR DPT-143-3147
 
 <!-- tableau id=p031-t234 pages=31 -->
-DPT-Taux de retour à l’emploi des personnes résidant en ZUS/QPV (du point de vue du citoyen)
+- **Titre** : DPT-Taux de retour à l’emploi des personnes résidant en ZUS/QPV (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -954,7 +954,7 @@ La mesure de l’évolution du nombre de victimes de violences physiques non cra
 ### INDICATEUR DPT-146-5236
 
 <!-- tableau id=p035-t325 pages=35 -->
-DPT-Evolution du nombre de crimes et délits en matière d’atteintes aux biens (AAB) constatés en zone gendarmerie dans les communes comptant au moins un QPV (du point de vue du citoyen)
+- **Titre** : DPT-Evolution du nombre de crimes et délits en matière d’atteintes aux biens (AAB) constatés en zone gendarmerie dans les communes comptant au moins un QPV (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1032,7 +1032,7 @@ Afin d’orienter à la baisse les AAB et particulièrement les cambriolages, la
 ### INDICATEUR DPT-146-8892
 
 <!-- tableau id=p036-t535 pages=36 -->
-DPT-Évolution du nombre de crimes et délits en matière d'atteintes aux biens (AAB) constatés en zone police dans les communes comptant au moins un QPV (du point de vue du citoyen)
+- **Titre** : DPT-Évolution du nombre de crimes et délits en matière d'atteintes aux biens (AAB) constatés en zone police dans les communes comptant au moins un QPV (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1141,7 +1141,7 @@ Les multi-victimations, caractérisées à partir des déclarations des collégi
 ### INDICATEUR P230-11408-347
 
 <!-- tableau id=p039-t158 pages=39 -->
-Proportion d'actes de violence grave signalés (du point de vue du citoyen)
+- **Titre** : Proportion d'actes de violence grave signalés (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1319,7 +1319,7 @@ Les collèges des réseaux de l’éducation prioritaire (REP+ et REP) bénéfic
 ### Écart de taux de réussite au diplôme national du brevet (DNB) entre éducation prioritaire (EP) et hors EP
 
 <!-- tableau id=p045-t186 pages=45 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | Cible 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1369,7 +1369,7 @@ La prévision pour 2020 est maintenue : elle traduit une réduction attendue de
 ### INDICATEUR P147-992-3123
 
 <!-- tableau id=p046-t310 pages=46 -->
-Évolution des chances de réussite scolaire des élèves scolarisés dans un quartier prioritaire de la politique de la ville (QPV) (du point de vue du citoyen)
+- **Titre** : Évolution des chances de réussite scolaire des élèves scolarisés dans un quartier prioritaire de la politique de la ville (QPV) (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1410,7 +1410,7 @@ Un des objectifs de la loi Refondation pour l’école est de réduire à moins 
 ### INDICATEUR P141-325-329
 
 <!-- tableau id=p047-t251 pages=47 -->
-Écart de taux de réussite au diplôme national du brevet (DNB) entre éducation prioritaire (EP) et hors EP (du point de vue du citoyen)
+- **Titre** : Écart de taux de réussite au diplôme national du brevet (DNB) entre éducation prioritaire (EP) et hors EP (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1470,7 +1470,7 @@ Les indicateurs mesurant les écarts de taux d’encadrement à l’école prima
 ### INDICATEUR P141-345-330
 
 <!-- tableau id=p048-t614 pages=48 -->
-Écart de taux d'encadrement au collège entre éducation prioritaire (EP) et hors EP et proportion des enseignants avec 5 ans d'ancienneté et plus en EP (du point de vue du citoyen)
+- **Titre** : Écart de taux d'encadrement au collège entre éducation prioritaire (EP) et hors EP et proportion des enseignants avec 5 ans d'ancienneté et plus en EP (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1518,7 +1518,7 @@ Aux niveaux national et académique, des actions ont été engagées depuis la r
 ### INDICATEUR P140-314-309
 
 <!-- tableau id=p049-t670 pages=49-50 -->
-Écarts de taux d'encadrement à l'école primaire entre éducation prioritaire (EP) et hors EP et proportion d'enseignants avec 5 ans et plus d'ancienneté en EP (du point de vue du citoyen)
+- **Titre** : Écarts de taux d'encadrement à l'école primaire entre éducation prioritaire (EP) et hors EP et proportion d'enseignants avec 5 ans et plus d'ancienneté en EP (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1595,7 +1595,7 @@ En revanche, pour 2020, avec la généralisation des Projets Sportifs Fédéraux
 ### INDICATEUR DPT-165-8653
 
 <!-- tableau id=p052-t170 pages=52 -->
-DPT-Proportion des crédits de la part territoriale de l'ANS affectée aux quartiers prioritaires de la politique de la ville (QPV) (du point de vue du citoyen)
+- **Titre** : DPT-Proportion des crédits de la part territoriale de l'ANS affectée aux quartiers prioritaires de la politique de la ville (QPV) (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1605,7 +1605,7 @@ DPT-Proportion des crédits de la part territoriale de l'ANS affectée aux quart
 ### INDICATEUR DPT-165-8654
 
 <!-- tableau id=p052-t307 pages=52 -->
-DPT-Pratique sportive des publics prioritaires (du point de vue du citoyen)
+- **Titre** : DPT-Pratique sportive des publics prioritaires (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1624,7 +1624,7 @@ Au-delà de la politique de l'éducation artistique et culturelle (EAC) qui vise
 ### INDICATEUR P361-155-159
 
 <!-- tableau id=p052-t634 pages=52 -->
-Mesure de l'effort en faveur des territoires prioritaires (% des crédits) (du point de vue de l'usager)
+- **Titre** : Mesure de l'effort en faveur des territoires prioritaires (% des crédits) (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1675,7 +1675,7 @@ Le sous-indicateur 14.1 permet de vérifier que la part des jeunes résidant dan
 ### INDICATEUR P163-2289-12357
 
 <!-- tableau id=p053-t605 pages=53 -->
-Part des jeunes considérés comme éloignés parmi les jeunes engagés dans une mission de service civique (du point de vue du citoyen)
+- **Titre** : Part des jeunes considérés comme éloignés parmi les jeunes engagés dans une mission de service civique (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2022 Prévision | 2023 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1817,10 +1817,8 @@ Là encore la prévision 2021 est limitée à hauteur de la réalisation 2019 so
 
 ### PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
-### P147 POLITIQUE DE LA VILLE
-
 <!-- tableau id=p058-t269 pages=58 -->
-P147 POLITIQUE DE LA VILLE
+- **Titre** : P147 POLITIQUE DE LA VILLE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1939,10 +1937,8 @@ Les préfets, représentants de l’État, sont également les délégués terri
 <!-- p. 62 -->
 <!-- entete-page: 62 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
-### P135 URBANISME, TERRITOIRES ET AMÉLIORATION DE L'HABITAT
-
 <!-- tableau id=p062-t172 pages=62 -->
-P135 URBANISME, TERRITOIRES ET AMÉLIORATION DE L'HABITAT
+- **Titre** : P135 URBANISME, TERRITOIRES ET AMÉLIORATION DE L'HABITAT
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2206,10 +2202,8 @@ Les mesures suivantes ont donc été adoptées :
 
 - renforcement de la procédure de carence pour en améliorer la sécurité juridique alors que l’ANAH est autorisée à financer les opérations de résorption d'une copropriété dont l'état de carence a été déclaré.
 
-### P203 INFRASTRUCTURES ET SERVICES DE TRANSPORTS
-
 <!-- tableau id=p071-t391 pages=71 -->
-P203 INFRASTRUCTURES ET SERVICES DE TRANSPORTS
+- **Titre** : P203 INFRASTRUCTURES ET SERVICES DE TRANSPORTS
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2286,10 +2280,8 @@ Les services de l’État ainsi que ses opérateurs participant dans le domaine 
 
 - la SNCF (engagements auprès d’associations environnementales et sociétales, fondation SNCF, insertion par l’emploi).
 
-### P123 CONDITIONS DE VIE OUTRE-MER
-
 <!-- tableau id=p073-t515 pages=73 -->
-P123 CONDITIONS DE VIE OUTRE-MER
+- **Titre** : P123 CONDITIONS DE VIE OUTRE-MER
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2395,10 +2387,8 @@ Par leur caractère géographique les contrats englobent l’ensemble des axes d
 
 Les remontées d’informations viennent essentiellement des DEAL, pour l'action 1 et des préfectures pour les contrats, qui relèvent de l’action 2.
 
-### P102 ACCÈS ET RETOUR À L'EMPLOI
-
 <!-- tableau id=p076-t436 pages=76 -->
-P102 ACCÈS ET RETOUR À L'EMPLOI
+- **Titre** : P102 ACCÈS ET RETOUR À L'EMPLOI
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2520,10 +2510,8 @@ En matière d’insertion des jeunes dans l’emploi, l’année 2022 s’inscri
 
 - dans le cadre de la stratégie nationale de prévention et de lutte contre la pauvreté, une obligation de formation pour les jeunes de 16 à 18 ans a été instaurée en septembre 2020. Cette mesure prévoit que tous les jeunes de cette tranche d’âge puissent se trouver soit dans un parcours de formation (scolaire ou en apprentissage), soit en emploi, en service civique, en parcours d’accompagnement ou d’insertion sociale et professionnelle. Les missions locales participent à la mise en œuvre de cette obligation de formation et assurent le contrôle de son respect par les mineurs. Un montant de 20 M€ est prévu à ce titre au sein de la dotation globalisée des missions locales. Il est également prévu en 2022, dans la continuité des exercices précédents, une augmentation de l’allocation PACEA, destinée à soutenir l’amplification des solutions d’accompagnement de tous les jeunes notamment par la levée de certains freins périphériques (mobilité, santé, etc…), en cohérence avec la stratégie nationale de prévention et de lutte contre la pauvreté. L’allocation peut en effet être versée aux jeunes s’engageant dans un PACEA, en fonction de l’appréciation au cas par cas de leurs besoins et objectifs, dans une logique d’individualisation maximale des parcours en Missions locales.
 
-### P103 ACCOMPAGNEMENT DES MUTATIONS ÉCONOMIQUES ET DÉVELOPPEMENT DE L'EMPLOI
-
 <!-- tableau id=p081-t489 pages=81 -->
-P103 ACCOMPAGNEMENT DES MUTATIONS ÉCONOMIQUES ET DÉVELOPPEMENT DE L'EMPLOI
+- **Titre** : P103 ACCOMPAGNEMENT DES MUTATIONS ÉCONOMIQUES ET DÉVELOPPEMENT DE L'EMPLOI
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2620,10 +2608,8 @@ Les résultats exceptionnels constatés en matière d’apprentissage doivent s�
 
 Aussi, des travaux ont été lancés par le Gouvernement et France compétences, et notamment l’analyse de la comptabilité analytique des CFA, dont la transmission annuelle à l’opérateur est désormais obligatoire. Les résultats obtenus viendront éclairer les pouvoirs publics sur le niveau de prise en charge pertinent par les branches, et ainsi renforcer le pouvoir de recommandation détenu par France compétences dans cet exercice de positionnement, qui vise à assurer la convergence interbranches, garantie de l’harmonisation et de la soutenabilité du modèle de financement.
 
-### P134 DÉVELOPPEMENT DES ENTREPRISES ET RÉGULATIONS
-
 <!-- tableau id=p085-t247 pages=85 -->
-P134 DÉVELOPPEMENT DES ENTREPRISES ET RÉGULATIONS
+- **Titre** : P134 DÉVELOPPEMENT DES ENTREPRISES ET RÉGULATIONS
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2655,10 +2641,8 @@ La loi de finances pour 2019 a acté la mise en « gestion extinctive » du disp
 
 Des dispositifs ont pris le relais du FISAC, notamment développés par les régions, financeurs de premier niveau des entreprises.
 
-### P101 ACCÈS AU DROIT ET À LA JUSTICE
-
 <!-- tableau id=p086-t211 pages=86 -->
-P101 ACCÈS AU DROIT ET À LA JUSTICE
+- **Titre** : P101 ACCÈS AU DROIT ET À LA JUSTICE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2752,10 +2736,8 @@ Cours d’appel
 
 Conseils départementaux de l’accès au doit
 
-### P182 PROTECTION JUDICIAIRE DE LA JEUNESSE
-
 <!-- tableau id=p088-t677 pages=88 -->
-P182 PROTECTION JUDICIAIRE DE LA JEUNESSE
+- **Titre** : P182 PROTECTION JUDICIAIRE DE LA JEUNESSE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2922,10 +2904,8 @@ Ce partenariat a pour objectif de sensibiliser les PPSMJ de la tranche d’âge 
 
 Par ailleurs, la DPJJ œuvre au côté de la mission du service national universel (SNU) en qualité de membre du comité de pilotage interservices SNU. Particulièrement sollicitée sur le module citoyenneté, elle a mis à disposition, durant la phase expérimentale, un outil d’éducation à la citoyenneté qui favorise la connaissance des institutions, des droits et des devoirs des citoyens. « Exposition 13-18 - Ado et Citoyen ». Face au succès de cet outil très apprécié des jeunes et des professionnels encadrants et grâce à sa version numérique nouvellement produite, son déploiement massif sur l’ensemble des centres départementaux dans le cadre des séjours de cohésion est envisagé.
 
-### P107 ADMINISTRATION PÉNITENTIAIRE
-
 <!-- tableau id=p095-t503 pages=95 -->
-P107 ADMINISTRATION PÉNITENTIAIRE
+- **Titre** : P107 ADMINISTRATION PÉNITENTIAIRE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3040,10 +3020,8 @@ D’autre part, le tableau ci-dessous détaille les dépenses de fonctionnement 
 
 [1] Certains de ces programmes, de ces actions collectives pouvant valider des heures de TIG (communément appelés « TIG collectifs »)
 
-### P176 POLICE NATIONALE
-
 <!-- tableau id=p098-t379 pages=98 -->
-P176 POLICE NATIONALE
+- **Titre** : P176 POLICE NATIONALE
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3136,10 +3114,8 @@ Les crédits inscrits au programme compétitivité (P363) du plan de relance per
 <!-- p. 102 -->
 <!-- entete-page: 102 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
-### P152 GENDARMERIE NATIONALE
-
 <!-- tableau id=p102-t152 pages=102 -->
-P152 GENDARMERIE NATIONALE
+- **Titre** : P152 GENDARMERIE NATIONALE
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3208,10 +3184,8 @@ Concomitamment, l'accueil du public et l'assistance aux victimes sont évaluées
 
 Au-delà du dispositif des intervenants sociaux dans les unités, la gendarmerie accueille aussi les permanences d'associations d'aide aux victimes, généralistes ou spécialisées dans la lutte contre les violences faites aux femmes, afin d'offrir aux victimes une écoute et une prise en charge dès le début de la procédure judiciaire. Pour ce faire, la gendarmerie nationale s’appuie sur une approche partenariale forte, entretenant des liens étroits avec des réseaux nationaux d’associations d’aide aux victimes (France Victimes – Fédération Nationale Solidarité Femmes /3919 – Fédération Nationale des Centre d’Information Droits des Femmes et des Familles – Enfance). Dans cette optique, une convention a été récemment signée avec la Fédération Nationale des Sourds de France afin de développer une expertise croisée et promouvoir le développement d’outils et de supports facilitant l’accès aux forces de sécurité aux personnes sourdes ou malentendantes. Il s’agit ainsi de garantir le meilleur accompagnement possible aux victimes, également à l’issue de leur dépôt de plainte, par l’orientation vers des structures adaptées et spécialisées.
 
-### Crédits contribuant à la politique transversale (mode de calcul et d’évaluation adoptés pour rendre compte de la contribution du programme à la politique de la ville) :
-
 <!-- tableau id=p104-t321 pages=104 -->
-Crédits contribuant à la politique transversale (mode de calcul et d’évaluation adoptés pour rendre compte de la contribution du programme à la politique de la ville) :
+- **Titre** : Crédits contribuant à la politique transversale (mode de calcul et d’évaluation adoptés pour rendre compte de la contribution du programme à la politique de la ville) :
 
 | Droit commun de base › Exécution 2020 › Autorisation d’engagement | Crédits de paiement | LFI 2021 › Autorisation d’engagement | Crédits de paiement | PLF 2022 › Autorisation d’engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
@@ -3230,10 +3204,8 @@ Ils sont obtenus à partir des dépenses de personnels, auxquels sont ajoutés s
 
 La valorisation financière « droit commun de base » est calculée au prorata de la population résidente en zone urbaine sensible (ZUS) située en zone de compétence de la gendarmerie, en métropole et outremer.
 
-### P361 TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
-
 <!-- tableau id=p104-t622 pages=104 -->
-P361 TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
+- **Titre** : P361 TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3336,10 +3308,8 @@ S’agissant des opérateurs et services ministériels participant à la politiq
 <!-- p. 108 -->
 <!-- entete-page: 108 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
-### P178 PRÉPARATION ET EMPLOI DES FORCES
-
 <!-- tableau id=p108-t152 pages=108 -->
-P178 PRÉPARATION ET EMPLOI DES FORCES
+- **Titre** : P178 PRÉPARATION ET EMPLOI DES FORCES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3386,10 +3356,8 @@ Les actions décrites ci-après illustrent l’importance et la diversité des c
 
 Par ailleurs, une attention particulière est portée au reclassement des militaires dans le secteur civil, une reconversion réussie étant notamment liée à l’égalité des chances, notamment concernant les militaires du rang. Ces derniers, contractuels destinés à des carrières courtes, sont ainsi accompagnés vers l’emploi civil au moment de leur départ des forces armées et bénéficient d’un congé de reconversion.
 
-### P212 SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
-
 <!-- tableau id=p109-t447 pages=109 -->
-P212 SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
+- **Titre** : P212 SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3498,10 +3466,8 @@ A noter que le soutien apporté aux élèves des lycées de la défense est assu
 
 - La journée défense et citoyenneté (JDC) Ce dispositif est développé au programme 167.
 
-### P140 ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ
-
 <!-- tableau id=p111-t696 pages=111 -->
-P140 ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ
+- **Titre** : P140 ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3577,10 +3543,8 @@ Les modalités de calcul de la contribution de l’éducation nationale à la po
 
 - d’une prime REP+, constituée d’une part fixe et d’une part modulable visant à reconnaître l'engagement professionnel collectif des équipes en établissement et en école.
 
-### P141 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
-
 <!-- tableau id=p114-t215 pages=114 -->
-P141 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
+- **Titre** : P141 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3636,10 +3600,8 @@ Les modalités de calcul de la contribution du MENJS à la politique de la ville
 
 - de dépenses pédagogiques et éducatives plus importantes.
 
-### P139 ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS
-
 <!-- tableau id=p115-t598 pages=115 -->
-P139 ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS
+- **Titre** : P139 ENSEIGNEMENT PRIVÉ DU PREMIER ET DU SECOND DEGRÉS
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3667,10 +3629,8 @@ Depuis 2011, l’enseignement privé a été en partie associé à la politique 
 
 Depuis la rentrée 2021, l’enseignement privé sous contrat est associé à l’expérimentation des contrats locaux d’accompagnement (CLA) mise en place dans la perspective d’une évolution de la carte de l’éducation prioritaire. La création de ces contrats répond à la double ambition de mieux tenir compte des contextes locaux et d'apporter une réponse aux difficultés sociales et territoriales mais aussi de répondre à la problématique des écoles orphelines et de certains lycées professionnels. Mise en œuvre dans trois académies, Aix-Marseille, Lille et Nantes comme dans l’enseignement public, l’expérimentation doit se limiter dans l’enseignement privé sous contrat à deux établissements dans chacune de ces trois académies.
 
-### P230 VIE DE L'ÉLÈVE
-
 <!-- tableau id=p116-t660 pages=116 -->
-P230 VIE DE L'ÉLÈVE
+- **Titre** : P230 VIE DE L'ÉLÈVE
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3736,10 +3696,8 @@ Les modalités de calcul de la contribution de l'éducation nationale à la poli
 <!-- p. 119 -->
 <!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Ville 119 DPT -->
 
-### P214 SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE
-
 <!-- tableau id=p119-t172 pages=119 -->
-P214 SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE
+- **Titre** : P214 SOUTIEN DE LA POLITIQUE DE L'ÉDUCATION NATIONALE
 
 |  | Exécution 2020 | Exécution 2020 | LFI + LFRs 2021 | LFI + LFRs 2021 | PLF 2022 | PLF 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3784,10 +3742,8 @@ Dans le cadre du déploiement du dispositif « devoirs faits », le CNED a dé
 <!-- p. 120 -->
 <!-- entete-page: 120 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
-### P231 VIE ÉTUDIANTE
-
 <!-- tableau id=p120-t152 pages=120 -->
-P231 VIE ÉTUDIANTE
+- **Titre** : P231 VIE ÉTUDIANTE
 
 |  | Exécution 2020 | Exécution 2020 | LFI + LFRs 2021 | LFI + LFRs 2021 | PLF 2022 | PLF 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3944,10 +3900,8 @@ Deux remarques pour conclure sur ce volet :
 
 En conclusion, soulignons que les mesures évoquées ci-dessous s’inscrivent pleinement dans le cadre fixé par le Président de la République dans son discours des Mureaux d’octobre 2020 se référant à la promesse républicaine  : « nous aimons la République quand elle tient ses promesses d’émancipation. »
 
-### P150 FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
-
 <!-- tableau id=p125-t287 pages=125 -->
-P150 FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
+- **Titre** : P150 FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
 
 |  | Exécution 2020 | Exécution 2020 | LFI + LFRs 2021 | LFI + LFRs 2021 | PLF 2022 | PLF 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4204,10 +4158,8 @@ Enfin, est favorisée la montée en puissance des formations en alternance qui, 
 
 La redéfinition de deux filières de formation (design et métiers d’art et du travail social) participe enfin à une meilleure insertion professionnelle des étudiants par l’élévation au niveau 6 (licence) et la reconnaissance au grade de licence des nouveaux diplômes de ces filières, assurant à leurs titulaires une meilleure mobilité nationale et internationale et une meilleure reconnaissance de leurs compétences dans les conventions collectives des branches professionnelles.
 
-### P148 FONCTION PUBLIQUE
-
 <!-- tableau id=p132-t659 pages=132 -->
-P148 FONCTION PUBLIQUE
+- **Titre** : P148 FONCTION PUBLIQUE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4342,10 +4294,8 @@ Le dispositif complet Prépas Talents / Bourses Talents correspond en AE à un m
 
 En outre, 500 000 euros sont alloués au soutien à la préparation aux concours assurée par les IPAG et CPAG, dans le cadre de la formation interministérielle, en particulier pour accompagner les fonctionnaires dans leur démarche dans les concours internes. Le partenariat avec les IPAG/CPAG revêt une importance croissante au regard des efforts entrepris en faveur du renforcement de l’attractivité des métiers de la fonction publique, et de la diversification de cette dernière, d’autant plus que le réseau des Prépas Talents s’appuie en grande partie sur ces instituts et centres.
 
-### P175 PATRIMOINES
-
 <!-- tableau id=p136-t672 pages=136 -->
-P175 PATRIMOINES
+- **Titre** : P175 PATRIMOINES
 
 |  | Exécution 2020 | Exécution 2020 | LFI + LFRs 2021 | LFI + LFRs 2021 | PLF 2022 | PLF 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4488,10 +4438,8 @@ Le ministère chargé de la culture poursuit une politique active dans ce domain
 
 - un encouragement au développement de dispositifs de médiation à destination des familles dans les établissements patrimoniaux. Afin d’encourager la visite des patrimoines des familles éloignées de la culture, un projet d’action culturelle d’incitation et de médiation pour la visite familiale des lieux patrimoniaux est à l’étude avec différents partenaires (CAF, Comités d’entreprise, Centres sociaux, foyers ruraux, etc.).
 
-### P219 SPORT
-
 <!-- tableau id=p141-t333 pages=141 -->
-P219 SPORT
+- **Titre** : P219 SPORT
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4573,10 +4521,8 @@ Pour 2020, avec la généralisation des projets sportifs fédéraux à l’ensem
 <!-- p. 144 -->
 <!-- entete-page: 144 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
-### P163 JEUNESSE ET VIE ASSOCIATIVE
-
 <!-- tableau id=p144-t175 pages=144 -->
-P163 JEUNESSE ET VIE ASSOCIATIVE
+- **Titre** : P163 JEUNESSE ET VIE ASSOCIATIVE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4653,10 +4599,8 @@ Compte tenu de la crise sanitaire, aucun séjour de cohésion, à l’exception 
 
 La participation à la politique de la ville du programme 163 « Jeunesse et vie associative » s’élève en LFI 2021 à 80,4 M€, soit 11,6 % du total du programme.
 
-### P177 HÉBERGEMENT, PARCOURS VERS LE LOGEMENT ET INSERTION DES PERSONNES VULNÉRABLES
-
 <!-- tableau id=p146-t341 pages=146 -->
-P177 HÉBERGEMENT, PARCOURS VERS LE LOGEMENT ET INSERTION DES PERSONNES VULNÉRABLES
+- **Titre** : P177 HÉBERGEMENT, PARCOURS VERS LE LOGEMENT ET INSERTION DES PERSONNES VULNÉRABLES
 
 |  | Exécution 2020 | Exécution 2020 | LFI + LFRs 2021 | LFI + LFRs 2021 | PLF 2022 | PLF 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4700,10 +4644,8 @@ Si les quartiers de la politique de la ville comptent parmi leurs habitants un n
 <!-- p. 148 -->
 <!-- entete-page: 148 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
-### P304 INCLUSION SOCIALE ET PROTECTION DES PERSONNES
-
 <!-- tableau id=p148-t152 pages=148 -->
-P304 INCLUSION SOCIALE ET PROTECTION DES PERSONNES
+- **Titre** : P304 INCLUSION SOCIALE ET PROTECTION DES PERSONNES
 
 |  | Exécution 2020 | Exécution 2020 | LFI + LFRs 2021 | LFI + LFRs 2021 | PLF 2022 | PLF 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4762,10 +4704,8 @@ La Stratégie pauvreté s’est construite autour de l’ambition d’aider les 
 
 Il n’est pas possible de retracer la part de ces actions qui concernent spécifiquement les quartiers prioritaires de la politique de la ville.
 
-### P157 HANDICAP ET DÉPENDANCE
-
 <!-- tableau id=p149-t457 pages=149 -->
-P157 HANDICAP ET DÉPENDANCE
+- **Titre** : P157 HANDICAP ET DÉPENDANCE
 
 |  | Exécution 2020 | Exécution 2020 | LFI + LFRs 2021 | LFI + LFRs 2021 | PLF 2022 | PLF 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4866,10 +4806,8 @@ Les crédits pour la lutte contre la maltraitance sont de 1,9 M€ en CP en LFI 
 
 Si les quartiers prioritaires de la politique de la ville comptent parmi leurs habitants des personnes âgées et des personnes en situation de handicap, il n’est pas possible de retracer au sein du programme 157 la part des actions portant spécifiquement sur ces quartiers.
 
-### P137 ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
-
 <!-- tableau id=p152-t389 pages=152 -->
-P137 ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
+- **Titre** : P137 ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
 
 |  | Exécution 2020 | Exécution 2020 | LFI + LFRs 2021 | LFI + LFRs 2021 | PLF 2022 | PLF 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5022,10 +4960,8 @@ En outre, le portefeuille du ministère en charge de l’égalité entre les fem
 
 2017 : plan mixité dans le secteur du numérique
 
-### P204 PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
-
 <!-- tableau id=p157-t317 pages=157 -->
-P204 PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
+- **Titre** : P204 PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS
 
 |  | Exécution 2020 | Exécution 2020 | LFI + LFRs 2021 | LFI + LFRs 2021 | PLF 2022 | PLF 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5081,10 +5017,8 @@ Parmi les QPV classés dans les zonages les plus carencés (402 en ZIP), 324 QPV
 
 L’évolution du nombre de centres et maisons de santé implantés dans et à proximité des QPV fait l’objet d’un suivi annuel dans le cadre de la feuille de route « Mobilisation nationale pour les habitants des quartiers ». Au 30 juin 2021, 233 MSP et 167 centres de santé pluri-professionnels  sont situés dans et à proximité d’un QPV (sur un total national de 1889 MSP et 455 centres de santé pluriprofessionnels). En outre, dans le cadre du plan « Ma Santé 2022» du 18 septembre 2018, la mesure « 400 médecins dans les territoires prioritaires » a lancé le recrutement de médecins généralistes dans les territoires sous-denses, y compris en quartiers prioritaires. 130 recrutements effectifs avaient eu lieu au mois de janvier 2021 contre 110 au mois de décembre 2020. En additionnant les recrutements effectués et les recrutements prévus ou pressentis, on estime qu’au moins 164 postes devraient être pourvus dans les mois à venir.
 
-### P124 CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES ET SOCIALES
-
 <!-- tableau id=p159-t351 pages=159 -->
-P124 CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES ET SOCIALES
+- **Titre** : P124 CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES ET SOCIALES
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5126,10 +5060,8 @@ LFI 2021 et PLF 2022 : En 2021, les moyens ont été calculés grâce à une enq
 
 Le responsable du programme 124 est Francis LE GALLOU, directeur des finances, des achats et des services (DFAS) au secrétariat général des ministères sociaux.
 
-### P129 COORDINATION DU TRAVAIL GOUVERNEMENTAL
-
 <!-- tableau id=p160-t528 pages=160 -->
-P129 COORDINATION DU TRAVAIL GOUVERNEMENTAL
+- **Titre** : P129 COORDINATION DU TRAVAIL GOUVERNEMENTAL
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5170,10 +5102,8 @@ La MILDECA et l’Agence nationale de cohésion des territoires (ANCT) poursuive
 <!-- p. 162 -->
 <!-- entete-page: 162 Ville DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
-### P112 IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
-
 <!-- tableau id=p162-t172 pages=162 -->
-P112 IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
+- **Titre** : P112 IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5225,10 +5155,8 @@ Le programme 112 participe à la politique interministérielle de l’État en f
 
 Par ailleurs, l’Agence nationale de la cohésion des territoires (ANCT), opérateur placé sous la tutelle du ministère de la cohésion des territoires et des relations avec les collectivités territoriales, participe également, notamment à travers la direction générale déléguée à la politique de la Ville à la mise en place et au suivi des dispositifs spécifiques de cette politique publique.
 
-### P216 CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
-
 <!-- tableau id=p163-t573 pages=163 -->
-P216 CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
+- **Titre** : P216 CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
 
 | Numéro et intitulé de l'action et total pour le programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5304,10 +5232,8 @@ En 2021, 934 636 € AE et CP ont été positionnés sur cette activité.
 
 Concernant, le PLF 2022, en plus des 934 636€ en AE/CP initialement prévus pour l’activité Dialogue Police-Population serait à ajouter 10M€ AE/CP placés sur le plan de relance obtenus lors du comité interministériel des villes.
 
-### P354 ADMINISTRATION TERRITORIALE DE L'ÉTAT
-
 <!-- tableau id=p165-t554 pages=165 -->
-P354 ADMINISTRATION TERRITORIALE DE L'ÉTAT
+- **Titre** : P354 ADMINISTRATION TERRITORIALE DE L'ÉTAT
 
 | Numéro et intitulé du programme | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | LFI + LFRs 2021 › Autorisations d'engagement | LFI + LFRs 2021 › Crédits de paiement | PLF 2022 › Autorisations d'engagement | PLF 2022 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5364,10 +5290,8 @@ L'ensemble des dépenses de hors titre 2 afférentes à ces agents sont intégr�
 
 La contribution du P354 est à la hausse en 2021 et croît en 2022 conformément à l’évolution du tendanciel glissement-vieillesse-technicité du programme 354.
 
-### P169 RECONNAISSANCE ET RÉPARATION EN FAVEUR DU MONDE COMBATTANT, MÉMOIRE ET LIENS AVEC LA NATION
-
 <!-- tableau id=p167-t273 pages=167 -->
-P169 RECONNAISSANCE ET RÉPARATION EN FAVEUR DU MONDE COMBATTANT, MÉMOIRE ET LIENS AVEC LA NATION
+- **Titre** : P169 RECONNAISSANCE ET RÉPARATION EN FAVEUR DU MONDE COMBATTANT, MÉMOIRE ET LIENS AVEC LA NATION
 
 |  | Exécution 2020 | Exécution 2020 | LFI + LFRs 2021 | LFI + LFRs 2021 | PLF 2022 | PLF 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5556,10 +5480,8 @@ Pour établir le coût pour l’État des exonérations dont bénéficient les e
 <!-- p. 175 -->
 <!-- entete-page: PLF 2022 ANNEXES Ville 175 DPT -->
 
-### Régime des différentes aides ainsi que les montants estimés des exonérations
-
 <!-- tableau id=p175-t140 pages=175 -->
-Régime des différentes aides ainsi que les montants estimés des exonérations
+- **Titre** : Régime des différentes aides ainsi que les montants estimés des exonérations
 
 |  |  |
 | --- | --- |
@@ -5571,9 +5493,9 @@ Régime des différentes aides ainsi que les montants estimés des exonérations
 | ›› | - sont concernées les entreprises employant au plus 50 salariés, créées ou implantées dans une ZFU-TE (article 44 octies A du CGI) ;<br>- dans la limite d’un plafond de bénéfices exonérés fixé à 100 000 € (pour les activités créées en ZFU-TE jusqu'au 31 décembre 2014) ou 50 000 € (pour les activités créées en ZFU-TE à partir du 1er janvier 2015) par contribuable et par période de 12 mois, majorés de 5 000 € par nouveau salarié embauché à compter du 1er janvier 2006 domicilié dans une zone urbaine sensible (ZUS), un QPV ou une ZFU-TE (employé à temps plein pendant une durée d’au moins six mois), hors revenus financiers ou exceptionnels. |
 | › | Coût estimé pour l’État |
 | › | Exonération d’impôt sur les bénéfices :<br>- 44 octies : 6 M€ en 2020, sans incidence à compter de 2021.<br>- 44 octies A : 163 M€ en 2020, 145 M€ en 2021 et 154 M€ en 2022. |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 ### RÉPARTITION DES IMPÔTS EXONÉRÉS PAR SECTEUR D’ACTIVITÉ
 
@@ -5638,7 +5560,7 @@ Source : DGFIP
 - Pour l’article 44 octies du CGI (DFI n°220101)2
 
 <!-- tableau id=p176-t702 pages=176-177 -->
-Montants en millions d'euros
+- **Titre** : Montants en millions d'euros
 
 | Secteurs d'activité A10 | Nombre d'entreprises bénéficiaires | Déduction ZFU pour les entreprises bénéficiaires | Coût IS - IR (BIC-BNC) | Effectif total de personnel |
 | --- | --- | --- | --- | --- |
@@ -5661,7 +5583,7 @@ Montants en millions d'euros
 - Pour l’article 44 octies A du CGI (DFI n° 220102)2 :
 
 <!-- tableau id=p177-t276 pages=177 -->
-Montants en millions d'euros
+- **Titre** : Montants en millions d'euros
 
 | Secteurs d'activité A10 | Nombre d'entreprises bénéficiaires | Déduction ZFU pour les entreprises bénéficiaires | Coût IS - IR (BIC-BNC) | Effectif total de personnel |
 | --- | --- | --- | --- | --- |
@@ -5805,7 +5727,7 @@ La Banque des Territoires apporte son expertise et des moyens d’ingénierie co
 - des projets de collectivités locales engagées dans le traitement de l’habitat privé dégradé afin de faciliter leur rénovation et qui sont soutenus par l’ANAH, notamment dans le cadre des programmes Action Cœur de Ville (ACV) et Petites villes de demain (PVD), du Plan Initiative Copropriétés (PIC)
 
 <!-- tableau id=p180-t677 pages=180 -->
-•
+- **Titre** : •
 
 |  | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- |
@@ -5959,7 +5881,7 @@ Le montant moyen par habitant perçu par les communes éligibles en 2021 à la D
 Parmi les 695 communes éligibles, 11 sont nouvellement éligibles à la DSU en 2021 pour un montant total de 2 678 750€. En revanche, six communes perdent cette année leur éligibilité à la DSU contre cinq en 2020. Le montant des garanties de sortie attribuées à ces cinq communes s’élève à 482 184€.
 
 <!-- tableau id=p184-t576 pages=184 -->
-La composition de l’indice de la première et de la dernière commune éligible à la DSU comparée à l’ensemble des communes de plus de 10 000 habitants est la suivante :
+- **Titre** : La composition de l’indice de la première et de la dernière commune éligible à la DSU comparée à l’ensemble des communes de plus de 10 000 habitants est la suivante :
 
 | DONNEES 2021 | Potentiel financier par habitant | Part des logements sociaux dans les logements TH | Part des bénéficiaires d'allocations logements dans les logements TH | Revenu par habitant | Valeur de l’indice synthétique |
 | --- | --- | --- | --- | --- | --- |
@@ -5988,7 +5910,7 @@ Parmi les 125 communes éligibles, quatre sont nouvellement éligibles à la DSU
 En revanche, sept communes perdent cette année leur éligibilité à la DSU. Parmi elles, deux communes perdent leur éligibilité du fait du passage de la strate des plus de 10 000 habitants à la strate inférieure, trois communes du fait de la variation de leurs indicateurs de ressources et de charges et deux communes du fait du passage à la strate démographique des moins de 5 000 habitants. S’agissant de ces dernières, elles bénéficient d’une garantie de sortie pour une somme totale de 562 609 €.
 
 <!-- tableau id=p185-t488 pages=185 -->
-La composition de l’indice de la première et de la dernière commune éligible à la DSU comparée à l’ensemble des communes de 5 000 à 9 999 habitants est la suivante :
+- **Titre** : La composition de l’indice de la première et de la dernière commune éligible à la DSU comparée à l’ensemble des communes de 5 000 à 9 999 habitants est la suivante :
 
 | DONNEES 2021 | Potentiel financier par habitant | Part des logements sociaux dans les logements TH | Part des bénéficiaires d'allocations logements dans les logements TH | Revenu par habitant | Valeur de l’indice synthétique |
 | --- | --- | --- | --- | --- | --- |
@@ -6006,10 +5928,8 @@ Enfin, l’augmentation des montants répartis en faveur des 30 premières commu
 <!-- p. 186 -->
 <!-- entete-page: 186 Ville DPT ANNEXES PLF 2022 -->
 
-### LA DOTATION POLITIQUE DE LA VILLE (DPV) EN 2021
-
 <!-- tableau id=p186-t136 pages=186 -->
-LA DOTATION POLITIQUE DE LA VILLE (DPV) EN 2021
+- **Titre** : LA DOTATION POLITIQUE DE LA VILLE (DPV) EN 2021
 
 |  | Execution 2020 › AE | Execution 2020 › CP | LFI + LFRs 2021 › AE | LFI + LFRs 2021 › CP | PLF 2022 › AE | PLF 2022 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6286,10 +6206,8 @@ Au 31 mars 2021, le taux de programmation s’élève à 74 % en coût UE (cf. t
 <!-- p. 195 -->
 <!-- entete-page: PLF 2022 ANNEXES Ville 195 DPT -->
 
-### État d’avancement de la programmation par programme opérationnel au 31 mars 2021
-
 <!-- tableau id=p195-t140 pages=195 -->
-État d’avancement de la programmation par programme opérationnel au 31 mars 2021
+- **Titre** : État d’avancement de la programmation par programme opérationnel au 31 mars 2021
 
 | Région | Programme opérationnel | Montants UE maquettés | Montants UE programmés | Taux de programmation en montant UE | Nombre de projets |
 | --- | --- | --- | --- | --- | --- |

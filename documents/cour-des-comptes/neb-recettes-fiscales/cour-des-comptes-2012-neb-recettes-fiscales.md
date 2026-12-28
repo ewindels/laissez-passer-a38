@@ -88,10 +88,8 @@ errata: []
 
 # Synthèse
 
-##### Les recettes de l’Etat en 2012
-
 <!-- tableau id=p004-t242 pages=4 -->
-Les recettes de l’Etat en 2012
+- **Titre** : Les recettes de l’Etat en 2012
 
 | Md€ | Exécution 2011 | LFI 2012 | LFR3 2012 | Exécution 2012 |
 | --- | --- | --- | --- | --- |
@@ -184,10 +182,8 @@ Les recettes fiscales nettes se calculent par différence entre les recettes bru
 
 ## I - De la LFI 2012 aux recettes exécutées
 
-##### Recettes fiscales nettes prévues et exécutées en 2012 (Md€)
-
 <!-- tableau id=p010-t445 pages=10 -->
-Recettes fiscales nettes prévues et exécutées en 2012 (Md€)
+- **Titre** : Recettes fiscales nettes prévues et exécutées en 2012 (Md€)
 
 |  | LFI 2012 | LFR1 2012 | LFR2 2012 | LFR3 2012 | Exéc. 2012 | Ecart exéc. - LFI | Ecart exéc. - LFR3 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -197,9 +193,9 @@ Recettes fiscales nettes prévues et exécutées en 2012 (Md€)
 | TVA | 137,8 | 137,1 | 135,7 | 135,6 | 132,2 | -5,7 | -3,5 |
 | Autres recettes fiscales | 18,6 | 19,1 | 22,0 | 21,4 | 22,0 | 3,4 | 0,6 |
 | Recettes fiscales nettes | 274,9 | 273,3 | 272,5 | 270,1 | 268,4 | -6,5 | -1,6 |
-<!-- /tableau -->
 
-Note : ces montants sont corrigés des changements comptables intervenus en cours d’exercice et présentés en annexe – les corrections modifient la ventilation des recettes entre les lignes mais ne changent pas le montant total
+- **Note** : ces montants sont corrigés des changements comptables intervenus en cours d’exercice et présentés en annexe – les corrections modifient la ventilation des recettes entre les lignes mais ne changent pas le montant total
+<!-- /tableau -->
 
 Trois facteurs expliquent l’évolution des recettes fiscales nettes : leur évolution spontanée, ou « à législation constante », qui dépend largement des évolutions de l’activité économique, les mesures nouvelles de hausse ou de baisse des impôts (parmi lesquelles sont parfois distinguées les mesures antérieures à la LFI considérée et les mesures nouvelles au sens strict), enfin les mesures de périmètre (souvent des changements de modalités d’enregistrement comptable) et de transfert de ressources entre administrations.
 
@@ -237,10 +233,8 @@ Cette hypothèse de croissance a été abaissée une première fois au cours du 
 
 #### 1 - Un schéma initial en PLF avec peu de mesures nouvelles
 
-##### Prévisions des recettes fiscales nettes 2012 en PLF
-
 <!-- tableau id=p012-t355 pages=12 -->
-Prévisions des recettes fiscales nettes 2012 en PLF
+- **Titre** : Prévisions des recettes fiscales nettes 2012 en PLF
 
 | 2011 | évolution spontanée | mesures antérieures | mesures nouvelles | mesures de périmètre | 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -346,10 +340,8 @@ b) Le PLF comportait trois mesures nouvelles d’un rendement total de
 
 #### 2 - D’importantes mesures nouvelles décidées en cours de débat à la suite de la révision des hypothèses économiques
 
-##### Prévisions des recettes fiscales nettes 2012 en PLF et en LFI (Md€)
-
 <!-- tableau id=p015-t477 pages=15 -->
-Prévisions des recettes fiscales nettes 2012 en PLF et en LFI (Md€)
+- **Titre** : Prévisions des recettes fiscales nettes 2012 en PLF et en LFI (Md€)
 
 | 2011 | évolution spontanée | mesures antérieures | mesures nouvelles | mesures de périmètre | 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -469,10 +461,8 @@ La prévision de recettes fiscales nettes a été revue à la baisse de 2,3 Md�
 
 Les recettes fiscales effectivement constatées pour 2012 sont de 268,4 Md€, soit 6,5 Md€ de mois que dans la LFI, et 1,6 Md€ de moins que dans la LFR3.
 
-##### Prévisions et exécution des recettes fiscales nettes en 2012 (Md€)
-
 <!-- tableau id=p019-t550 pages=19 -->
-Prévisions et exécution des recettes fiscales nettes en 2012 (Md€)
+- **Titre** : Prévisions et exécution des recettes fiscales nettes en 2012 (Md€)
 
 | LFI2012 | LFR3 2012 | Exécution 2012 | Ecart exécution - LFI | Ecart exécution – LFR3 |
 | --- | --- | --- | --- | --- |
@@ -486,20 +476,17 @@ La baisse de 6,5 Md€ par rapport à la LFI (cf. tableau ci-dessous) s’expliq
 
 LFI, soit une perte de 10,6 Md€ par rapport au schéma initial, partiellement compensée par une base 2011 meilleure que prévu de 1,5 Md€. Le rendement des mesures antérieures à la LFI a été sensiblement moins élevé qu’attendu, 2,7 Md€ au lieu de 4,9 Md€ (-2,2 Md€). Les mesures intégrées à la LFI et celles qui ont été prises en cours d’exercice ont permis d’augmenter les recettes de 11,1 Md€ : 6,2 Md€ pour les mesures de la LFI (très proche du rendement attendu de 6,3 Md€), et 4,8 Md€ provenant des mesures prises en cours d’exercice (pour un rendement prévu de 5,2 Md€).
 
-##### Décomposition de l’évolution des recettes en LFI 2012 et en exécution (Md€)
-
 <!-- tableau id=p020-t318 pages=20 -->
-Décomposition de l’évolution des recettes en LFI 2012 et en exécution (Md€)
+- **Titre** : Décomposition de l’évolution des recettes en LFI 2012 et en exécution (Md€)
 
 | 2011 | évolution spontanée | mesures antérieures | mesures nouvelles | mesures de périmètre | 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 253,5 (LFR4 2011) | 10,1 | 4,9 | 6,3 | 0,2 | 274,9 (LFI 2012) |
 | 255,0 (exécution) | -0,5 | 2,7 | 11,1* | 0,2 | 268,4 (exécution) |
 
-* dont 6,2 Md€ de mesures LFI et 4,9 Md€ de mesures postérieures à la LFI
+- **Note** : * dont 6,2 Md€ de mesures LFI et 4,9 Md€ de mesures postérieures à la LFI
+- **Source** : direction du Budget
 <!-- /tableau -->
-
-Source : direction du Budget
 
 #### 1 - Une chute sensible de l’évolution spontanée
 
@@ -510,10 +497,8 @@ La prévision initiale (LFI) a été construite avec une élasticité de 1,5. A 
 <!-- p. 21 -->
 <!-- entete-page: LES RECETTES FISCALES ET NON FISCALES 21 -->
 
-##### Evolution spontanée des recettes fiscales nettes en 2012
-
 <!-- tableau id=p021-t191 pages=21 -->
-Evolution spontanée des recettes fiscales nettes en 2012
+- **Titre** : Evolution spontanée des recettes fiscales nettes en 2012
 
 |  | LFI | Exécution |
 | --- | --- | --- |
@@ -525,19 +510,17 @@ Evolution spontanée des recettes fiscales nettes en 2012
 
 Depuis 2004, et à l’exception de l’année 2009 de forte décroissance du PIB, l’élasticité a été comprise entre 1,2 et 1,9. L’hypothèse de 1,5 était donc d’un ordre de grandeur comparable. Mais l’élasticité finalement constatée en 2012, de -0,1, est voisine de celles observées en 2002 et 2003, de -0,1 et 0,1. Au cours de ces deux années, la croissance du PIB en volume a été faible, de 0,9 %, après 1,8 % en 2001 et avant 2,5 % en 2004. Une analyse de l’élasticité sur plus longue période 13 montre qu’elle a fortement varié au cours des années 90 et jusqu’au début des années 2000, avec des valeurs nettement inférieures à 1 pendant toute la première moitié de la décennie 90 (dont l’année 1993 de récession). Les années de faible croissance économique se caractérisent généralement par des élasticités peu élevées. L’année 2012 semble confirmer cette observation puisque le ralentissement de l’économie s’est accompagné d’une baisse de l’élasticité des recettes fiscales. Les valeurs élevées de l’élasticité observées en 2010 et 2011 pouvaient résulter d’une économie en phase de reprise après la récession de 2008-2009.
 
-##### Croissance du PIB en valeur et élasticité des recettes sur la période 2002-2012
-
 <!-- tableau id=p021-t508 pages=21 -->
-Croissance du PIB en valeur et élasticité des recettes sur la période 2002-2012
+- **Titre** : Croissance du PIB en valeur et élasticité des recettes sur la période 2002-2012
 
 |  | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | croissance du PIB en volume (%) | 1,8 | 0,9 | 0,9 | 2,5 | 1,8 | 2,5 | 2,3 | -0,1 | -3,1 | 1,7 | 2,0 | 0,0 |
 | croissance du PIB en valeur (%) | 3,9 | 3,2 | 2,9 | 4,3 | 3,8 | 4,7 | 4,9 | 2,5 | -2,5 | 2,7 | 3,3 | 1,5 |
 | élasticité | 1,7 | -0,1 | 0,1 | 1,7 | 1,2 | 1,9 | 1,2 | 1,2 | 3,9 | 1,4 | 1,5 | -0,1 |
-<!-- /tableau -->
 
-Sources : INSEE (comptes annuels) ; RESF annexés aux PLF, direction du budget ; l’élasticité de 3,9 constatée en 2009 a une signification très particulière : le PIB en valeur a diminué et les recettes fiscales nettes ont encore plus baissé à législation constante.
+- **Source** : INSEE (comptes annuels) ; RESF annexés aux PLF, direction du budget ; l’élasticité de 3,9 constatée en 2009 a une signification très particulière : le PIB en valeur a diminué et les recettes fiscales nettes ont encore plus baissé à législation constante.
+<!-- /tableau -->
 
 [^13]: 13 PLF 2013 - Rapport économique, social et financier - Tome 1
 
@@ -586,10 +569,8 @@ Sur le champ des recettes fiscales nettes des seuls R et D d’impôts d’Etat,
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-##### Prévision et exécution des recettes fiscales nettes des seuls R et D d’impôts d’Etat en 2012 (Md€)
-
 <!-- tableau id=p024-t203 pages=24 -->
-Prévision et exécution des recettes fiscales nettes des seuls R et D d’impôts d’Etat en 2012 (Md€)
+- **Titre** : Prévision et exécution des recettes fiscales nettes des seuls R et D d’impôts d’Etat en 2012 (Md€)
 
 |  | LFI 2012 | LFR3 2012 | Exécution 2012 | Ecart exécution - LFI | Ecart exécution – LFR3 |
 | --- | --- | --- | --- | --- | --- |
@@ -743,20 +724,16 @@ L’évolution spontanée de l’impôt, assis sur les revenus de l’année 201
 
 Par ailleurs, le rendement des mesures nouvelles a été légèrement inférieur à la prévision en LFI, mais l’exécution 2011 supérieure à la prévision compense cet écart.
 
-##### Recettes nettes d’impôt sur le revenu en prévision et exécution en 2012 (Md€)
-
 <!-- tableau id=p029-t333 pages=29 -->
-Recettes nettes d’impôt sur le revenu en prévision et exécution en 2012 (Md€)
+- **Titre** : Recettes nettes d’impôt sur le revenu en prévision et exécution en 2012 (Md€)
 
 | LFI | LFR1 | LFR2 | LFR3 | Exécution | Ecart exécution - LFI | Ecart exécution – LFR3 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 59,7 | 60,0 | 60,0 | 59,0 | 59,5 | -0,2 | 0,5 |
 <!-- /tableau -->
 
-##### Décomposition de l’évolution de l’impôt sur le revenu
-
 <!-- tableau id=p029-t420 pages=29 -->
-Décomposition de l’évolution de l’impôt sur le revenu
+- **Titre** : Décomposition de l’évolution de l’impôt sur le revenu
 
 |  | LFI 2012 | Exécution | Ecarts |
 | --- | --- | --- | --- |
@@ -773,10 +750,8 @@ Le tableau ci-dessous présente les principales mesures affectant le rendement d
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-##### Rendement des principales mesures concernant l’impôt sur le revenu en 2012 (Md€)
-
 <!-- tableau id=p030-t203 pages=30 -->
-Rendement des principales mesures concernant l’impôt sur le revenu en 2012 (Md€)
+- **Titre** : Rendement des principales mesures concernant l’impôt sur le revenu en 2012 (Md€)
 
 |  | Evaluation initiale | Exécution | Ecart |
 | --- | --- | --- | --- |
@@ -801,10 +776,8 @@ La progression de l’impôt sur le revenu en 2012 a été importante en compara
 <!-- p. 31 -->
 <!-- entete-page: LES RECETTES FISCALES ET NON FISCALES 31 -->
 
-##### Recettes nettes d’impôt sur le revenu sur la période 2007-2012
-
 <!-- tableau id=p031-t191 pages=31 -->
-Recettes nettes d’impôt sur le revenu sur la période 2007-2012
+- **Titre** : Recettes nettes d’impôt sur le revenu sur la période 2007-2012
 
 |  | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -815,20 +788,16 @@ Recettes nettes d’impôt sur le revenu sur la période 2007-2012
 
 Le rendement net de l’impôt sur les sociétés a été de 41,3 Md€ en 2012, soit 3,6 Md€ de moins que la prévision de la LFI. La base 2011 et l’évolution spontanée de l’IS étaient surestimées dans la LFI, et ont été révisées dans les lois de finances rectificatives. En sens inverse, le rendement des mesures nouvelles a été supérieur à la prévision (+1,8 Md€), à la fois parce que les mesures antérieures et prévues dans la LFI ont eu un meilleur rendement que prévu (+0,6 Md€), et parce que les LFR ont ajouté d’autres mesures (1,2 Md€). La prévision, dès la LFR2, s’est avérée proche du résultat constaté en fin d’année.
 
-##### Recettes nettes d’impôt sur les sociétés en 2012 (Md€)
-
 <!-- tableau id=p031-t397 pages=31 -->
-Recettes nettes d’impôt sur les sociétés en 2012 (Md€)
+- **Titre** : Recettes nettes d’impôt sur les sociétés en 2012 (Md€)
 
 | LFI2012 | LFR1 2012 | LFR2 2012 | LFR3 2012 | Exécution 2012 | Ecart exécution - LFI | Ecart exécution - LFRIII |
 | --- | --- | --- | --- | --- | --- | --- |
 | 44,9 | 43,1 | 40,7 | 40,7 | 41,3 | -3,6 | 0,6 |
 <!-- /tableau -->
 
-##### Décomposition de l’évolution en 2012 des recettes nettes d’impôt sur les sociétés
-
 <!-- tableau id=p031-t494 pages=31 -->
-Décomposition de l’évolution en 2012 des recettes nettes d’impôt sur les sociétés
+- **Titre** : Décomposition de l’évolution en 2012 des recettes nettes d’impôt sur les sociétés
 
 |  | LFI 2012 | Exécution | Ecarts |
 | --- | --- | --- | --- |
@@ -843,10 +812,8 @@ Parmi les mesures dont le rendement a été supérieur à la prévision, on peut
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-##### Rendement des principales mesures nouvelles concernant l’IS en 2012 (Md€)
-
 <!-- tableau id=p032-t203 pages=32 -->
-Rendement des principales mesures nouvelles concernant l’IS en 2012 (Md€)
+- **Titre** : Rendement des principales mesures nouvelles concernant l’IS en 2012 (Md€)
 
 |  | Evaluation initiale | Exécution | Ecart |
 | --- | --- | --- | --- |
@@ -867,10 +834,8 @@ Rendement des principales mesures nouvelles concernant l’IS en 2012 (Md€)
 
 Les recettes nettes d’impôt sur les sociétés ont légèrement augmenté en 2012 par rapport à 2011, mais elles n’ont toujours pas retrouvé le niveau d’avant la crise de 2008.
 
-##### Recettes nettes d’impôt sur les sociétés de 2007 à 2012 (Md€)
-
 <!-- tableau id=p032-t580 pages=32 -->
-Recettes nettes d’impôt sur les sociétés de 2007 à 2012 (Md€)
+- **Titre** : Recettes nettes d’impôt sur les sociétés de 2007 à 2012 (Md€)
 
 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- |
@@ -884,10 +849,8 @@ Le rendement de la TVA en 2012 a été sensiblement inférieur à ce qui était 
 <!-- p. 33 -->
 <!-- entete-page: LES RECETTES FISCALES ET NON FISCALES 33 -->
 
-##### Décomposition de l’évolution de la TVA en 2012
-
 <!-- tableau id=p033-t246 pages=33 -->
-Décomposition de l’évolution de la TVA en 2012
+- **Titre** : Décomposition de l’évolution de la TVA en 2012
 
 |  | LFI 2012 | Exécution | Ecarts |
 | --- | --- | --- | --- |
@@ -897,10 +860,8 @@ Décomposition de l’évolution de la TVA en 2012
 | Montant 2012 | 137,8 | 132,2 | -5,6 |
 <!-- /tableau -->
 
-##### Recettes nettes de TVA en prévision et en exécution en 2012 (Md€)
-
 <!-- tableau id=p033-t407 pages=33 -->
-Recettes nettes de TVA en prévision et en exécution en 2012 (Md€)
+- **Titre** : Recettes nettes de TVA en prévision et en exécution en 2012 (Md€)
 
 | LFI2012 | LFR1 2012 | LFR2 2012 | LFR3 2012 | Exécutio n 2012 | Ecart exécutio n - LFI | Ecart exécutio n - LFRIII |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -964,10 +925,8 @@ Un transfert de 140 M€ est intervenu en cours d’année au profit des région
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
 
-##### Décomposition de l’évolution de la TICPE en 2012
-
 <!-- tableau id=p036-t191 pages=36 -->
-Décomposition de l’évolution de la TICPE en 2012
+- **Titre** : Décomposition de l’évolution de la TICPE en 2012
 
 |  | LFI 2012 | Exécution | Ecarts |
 | --- | --- | --- | --- |
@@ -978,7 +937,7 @@ Décomposition de l’évolution de la TICPE en 2012
 <!-- /tableau -->
 
 <!-- tableau id=p036-t311 pages=36 -->
-Recettes nettes de TICPE en 2012 (Md€)
+- **Titre** : Recettes nettes de TICPE en 2012 (Md€)
 
 | LFI2012 | LFR1 2012 | LFR2 2012 | LFR3 2012 | Exécution 2012 | Ecart exécution - LFI | Ecart exécution - LFRIII |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -991,10 +950,8 @@ Les autres recettes fiscales rassemblent un grand nombre de recettes de nature d
 
 La prévision initiale comportait des mesures nouvelles qui représentaient 2,9 Md€, soit presque 20 % des recettes prévues pour 2011 (16,2 Md€). Le rendement final de ces mesures est d’environ 0,2 Md€, ce qui s’explique notamment par l’absence de contrecoup positif de 0,9 Md€ au titre du contentieux précompte (aucune dépense n’ayant été réalisée en 2011), la stabilité des R et D d’impôts locaux alors qu’une baisse de 1,2 Md€ était attendue, une économie réduite de 0,3 Md€ sur le bouclier fiscal. L’ajout de 4,3 Md€ de mesures dans les LFR, exécutées à hauteur de 4,1 Md€, permet d’atteindre un rendement des mesures nouvelles de 4,4 Md€ sur l’année, soit 1,5 Md€ de plus que le montant prévu en LFI.
 
-##### Autres recettes fiscales nettes en 2012 (Md€)
-
 <!-- tableau id=p036-t588 pages=36 -->
-Autres recettes fiscales nettes en 2012 (Md€)
+- **Titre** : Autres recettes fiscales nettes en 2012 (Md€)
 
 | LFI2012 | LFR1 2012 | LFR2 2012 | LFR3 2012 | Exécution 2012 | Ecart exécution - LFI | Ecart exécution - LFRIII |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1004,10 +961,8 @@ Autres recettes fiscales nettes en 2012 (Md€)
 <!-- p. 37 -->
 <!-- entete-page: LES RECETTES FISCALES ET NON FISCALES 37 -->
 
-##### Evolution des autres recettes fiscales en 2012 (Md€)
-
 <!-- tableau id=p037-t191 pages=37 -->
-Evolution des autres recettes fiscales en 2012 (Md€)
+- **Titre** : Evolution des autres recettes fiscales en 2012 (Md€)
 
 |  | LFI 2012 | Exécution | Ecarts |
 | --- | --- | --- | --- |
@@ -1019,10 +974,8 @@ Evolution des autres recettes fiscales en 2012 (Md€)
 
 A noter que le moindre rendement des mesures prises en cours d’année provient essentiellement de la taxe sur les transactions financières, dont le rendement a été de 0,2 Md€ au lieu des 0,6 Md€ attendus. En année pleine, le rendement ne serait que de 0,8 Md€ au lieu de 1,6 Md€ prévu. Les autres mesures prises en cours d’année ont eu le rendement prévu : 2,3 Md€ pour la contribution exceptionnelle sur la fortune, 0,6 Md€ pour la contribution sur le secteur pétrolier, 0,5 Md€ pour le doublement de la taxe de risque systémique à la charge des établissements financiers. Dans le détail, le principal écart à la LFI concerne les « Autres impôts directs et taxes assimilés », qui bénéficient d’importantes mesures nouvelles, notamment la contribution exceptionnelle sur les hauts revenus (2,3 Md€)
 
-##### Détail des autres recettes fiscales (Md€)
-
 <!-- tableau id=p037-t445 pages=37 -->
-Détail des autres recettes fiscales (Md€)
+- **Titre** : Détail des autres recettes fiscales (Md€)
 
 | Autres recettes fiscales | 2011 | LFI 2012 | Réalisé 2012 | Ecart à la LFI | Evolution 2012/ 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -1040,10 +993,8 @@ Détail des autres recettes fiscales (Md€)
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
-##### Rendement des principales mesures concernant les autres recettes fiscales nettes en 2012 (Md€)
-
 <!-- tableau id=p038-t221 pages=38 -->
-Rendement des principales mesures concernant les autres recettes fiscales nettes en 2012 (Md€)
+- **Titre** : Rendement des principales mesures concernant les autres recettes fiscales nettes en 2012 (Md€)
 
 |  | Evaluation initiale | Exécution | Ecart |
 | --- | --- | --- | --- |
@@ -1106,10 +1057,8 @@ Comparée à l’exécution 2011, les recettes non fiscales sont en recul de - 2
 
 ##### Tableau n° 1 :
 
-##### Les recettes non fiscales entre 2010 et 2012 (périmètre courant)
-
 <!-- tableau id=p041-t351 pages=41 -->
-Les recettes non fiscales entre 2010 et 2012  (périmètre courant)
+- **Titre** : Les recettes non fiscales entre 2010 et 2012  (périmètre courant)
 
 | En millions d'euros | Exécution 2010 | Exécution 2011 | LFI 2012 | Exécution 2012 | Ecart à la LFI › en M€ | Ecart à la LFI › en % | Variation 2012/2011 › en M€ | Variation 2012/2011 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1121,9 +1070,9 @@ Les recettes non fiscales entre 2010 et 2012  (périmètre courant)
 | Divers | 4 378 | 3 421 | 2 847 | 3 155 | 308 | 11% | -266 | -8% |
 | Total (y compris loyers budgétaires) | 18 156 | 16 378 | 15 857 | 14 110 | -1 747 | -11% | -2 268 | -14% |
 | Total (hors loyers budgétaires) | 17 061 | 15 293 | 14 723 | 13 020 | -1 703 | -12% | -2 273 | -15% |
-<!-- /tableau -->
 
-Source : Cour des comptes et direction du budget
+- **Source** : Cour des comptes et direction du budget
+<!-- /tableau -->
 
 fiscales. Ces requalifications sont la conséquence d’une décision du Conseil constitutionnel relative à la loi de règlement pour 2008 (n°2009-585 DC). 20 Les mesures de périmètre en 2011 ont eu pour effet de réduire la masse des recettes non fiscales de 0,3 Md€.
 
@@ -1144,18 +1093,16 @@ Cette baisse anticipée pour 2012 s’expliquait principalement par :
 
 L’exercice 2012 a amplifié  cette tendance à la baisse : avec une exécution à 14,1 Md€, il se situe en effet à - 1,8 Md€ en retrait par rapport à la LFI (15,9 Md€). C’est donc cet écart (entre l’exécution et la LFI) qui explique  en grande partie, à hauteur de 80 %,  la baisse relevée plus haut (- 2,3 Md€) entre les exécutions de 2011 et 2012.
 
-##### Evolution des prévisions de recettes non fiscales
-
 <!-- tableau id=p042-t504 pages=42 -->
-Evolution des prévisions de recettes non fiscales
+- **Titre** : Evolution des prévisions de recettes non fiscales
 
 | en M€ d'euros | 2012 › LFI 2012 | 2012 › LFR1 | 2012 › LFR2 | 2012 › LFR3 | 2012 › Exécution 2012 |
 | --- | --- | --- | --- | --- | --- |
 | Total | 15 857 | 15 917 | 15 421 | 14 050 | 14 110 |
 | Total hors loyers budgétaires | 14 723 | 14 783 | 14 287 | 12 916 | 13 020 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les recettes non fiscales ont été revues à la baisse dans la deuxième loi de finances rectificative (LFR d’août 2012). La révision la plus significative a eu lieu lors de la dernière LFR afin de prendre en compte la baisse du dividende des entreprises non financières.
 
@@ -1218,10 +1165,8 @@ La loi de finances pour 2013 prévoit une quasi-stabilité des recettes non fisc
 <!-- p. 45 -->
 <!-- entete-page: LES RECETTES FISCALES ET NON FISCALES 45 -->
 
-##### Tableau n° 2 : Estimation des recettes non fiscales pour 2013
-
 <!-- tableau id=p045-t209 pages=45 -->
-Tableau n° 2 : Estimation des recettes non fiscales pour 2013
+- **Titre** : Tableau n° 2 : Estimation des recettes non fiscales pour 2013
 
 | En Md€ | LFI 2013 | Programme de stabilité |
 | --- | --- | --- |
@@ -1233,9 +1178,9 @@ Tableau n° 2 : Estimation des recettes non fiscales pour 2013
 | › Remboursements et intérêts des prêts, avances et autres immobilisations financières | -0,1 | -0,1 |
 | › Amendes, sanctions, pénalités et frais de poursuites | \+ 0,2 | \+ 0,2 |
 | Total (1+2) | 14,2 | 13,9 |
-<!-- /tableau -->
 
-Source : PLF 2013, Voies et Moyens, I
+- **Source** : PLF 2013, Voies et Moyens, I
+<!-- /tableau -->
 
 La disparition de recettes exceptionnelles perçues en 2012 (cession des bandes de fréquence 4 G pour 1,3 Md€, « culot d’émission » de vieux billets libellés en francs pour 0,5 Md€22, etc…) entraîne une baisse mécanique des recettes à hauteur de – 1,8 Md€. S’y ajoute l’impact négatif (- 0,6 Md€) d’une mesure de périmètre, consistant dans la suppression du prélèvement sur salaires des conservateurs des hypothèques, compensée par la création, en tant qu’imposition fiscale, de la contribution de sécurité immobilière.
 
@@ -1256,17 +1201,15 @@ En outre, la LFI 2013 prévoyait une progression sensible des prélèvements sur
 
 Le rapport annexé au projet de loi de programmation des finances publiques (LPFP) pour les années 2012-2017 du 31 décembre 2012 anticipe de son côté une reprise de la croissance des recettes non fiscales après 2013 avec une moyenne de + 3,7 % par an.
 
-##### Tableau n°3 : Prévision pluriannuelle des recettes non fiscales (loi de programmation des finances publiques 2012-2017)
-
 <!-- tableau id=p046-t528 pages=46 -->
-Tableau n°3 : Prévision pluriannuelle des recettes non fiscales (loi de programmation des finances publiques 2012-2017)
+- **Titre** : Tableau n°3 : Prévision pluriannuelle des recettes non fiscales (loi de programmation des finances publiques 2012-2017)
 
 | En Md€ - périmètre courant | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- |
 | Prévisions Rapport sur la programmation pluriannuelle des finances publiques 2011-2014 | 14,2 | 14,7 | 15,3 | 15,9 | 16,6 |
-<!-- /tableau -->
 
-Source : LPFP 2012-2017
+- **Source** : LPFP 2012-2017
+<!-- /tableau -->
 
 Cette prévision se situe très en-deçà de celle qui prévalait dans la précédente LPFP 2011-2014, laquelle reposait sur l’hypothèse d’une croissance moyenne des recettes non fiscales de + 12 % par an entre 2012 et 201425.
 
@@ -1279,10 +1222,8 @@ Cette prévision se situe très en-deçà de celle qui prévalait dans la préc�
 
 Comme indiqué plus haut, l’exercice 2012 a été marqué par une forte baisse du produit en numéraire des dividendes. Ce repli, anticipé dès le stade de la LFI, s’est amplifié en cours d’exercice. Il a concerné aussi bien les entreprises non financières que financières.
 
-##### Tableau n°4 : Dividendes et recettes assimilées
-
 <!-- tableau id=p047-t338 pages=47 -->
-Tableau n°4 : Dividendes et recettes assimilées
+- **Titre** : Tableau n°4 : Dividendes et recettes assimilées
 
 |  | en M€ d'euros | 2010 exécution 2010 | 2011 › LFI 2011 | 2011 › Exécution 2011 | 2012 › LFI 2012 | 2012 › Exécution 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1292,9 +1233,9 @@ Tableau n°4 : Dividendes et recettes assimilées
 |  |  |  |  |  |  | 328 |
 |  |  |  |  |  |  | 3 200 |
 |  |  |  |  |  |  | 0 |
-<!-- /tableau -->
 
-Source : Cour des comptes et direction du budget
+- **Source** : Cour des comptes et direction du budget
+<!-- /tableau -->
 
 [^25]: 25 Pour 2011, la LPFP prévoyait 16,9 Md€, puis 19,4 Md€ en 2012 (+ 15 %), 22,5 Md€ en 2013 (+ 16 %) et 23,6 Md€ en 2014 (+ 5 %). 26 Cette ligne comprend notamment les dividendes versés par la Caisse des dépôts et consignations.
 
@@ -1303,10 +1244,8 @@ Source : Cour des comptes et direction du budget
 
 ### A - Les entreprises financières : des baisses importantes pour la Caisse des dépôts et la Banque de France
 
-##### Tableau n°5 : Produits des participations dans les entreprises financières
-
 <!-- tableau id=p048-t260 pages=48 -->
-Tableau n°5 : Produits des participations dans les entreprises financières
+- **Titre** : Tableau n°5 : Produits des participations dans les entreprises financières
 
 | en M€ | Exécution 2010 | Exécution 2011 | LFI 2012 | Exécution 2012 |
 | --- | --- | --- | --- | --- |
@@ -1317,9 +1256,9 @@ Tableau n°5 : Produits des participations dans les entreprises financières
 | Caisse centrale de réassurance | 55 | 0 | 45 | 75 |
 | Autres | 10 | 14 | 8 | 4 |
 | Total | 3 284 | 2 808 | 1 496 | 1 114 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Le produit des participations dans les entreprises financières (1 114 M€) a été en retrait de - 1 694 M€ par rapport à l’exécution 2011 (- 60 %) et de - 383 M€ par rapport à la LFI 2012 (- 26 %).
 
@@ -1382,10 +1321,8 @@ Si l’on intègre le prélèvement sur le Fonds d’épargne au titre de la ré
 <!-- p. 51 -->
 <!-- entete-page: LES RECETTES FISCALES ET NON FISCALES 51 -->
 
-##### Tableau n°6 : Versements effectués par la CDC (2009-2012)
-
 <!-- tableau id=p051-t210 pages=51 -->
-Tableau n°6 : Versements effectués par la CDC (2009-2012)
+- **Titre** : Tableau n°6 : Versements effectués par la CDC (2009-2012)
 
 | En M€ | 2009 | 2010 | 2011 | LFI 2012 | Exécution 2012 | Ecart à la LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1393,9 +1330,9 @@ Tableau n°6 : Versements effectués par la CDC (2009-2012)
 | CRIS | 59 | 511 | 545 | 375 | 328 | -47 |
 | Prélèvement sur le Fonds d'épargne | 0 | 742 | 965 | 200 | 0 | -200 |
 | Total | 59 | 1 913 | 2 679 | 1 115 | 431 | -684 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Dans le détail, les trois composantes du versement de la CDC ont évolué diversement :
 
@@ -1422,10 +1359,8 @@ Cette situation résulte du déficit en fonds propres qui affecte le fonds d’�
 
 Par rapport à la LFI 2012, le dividende en numéraire (3 208 M€) provenant des entreprises non financières accuse une baisse de l’ordre de 29 %.
 
-##### Tableau n° 7 : Recettes issues des entreprises non financières
-
 <!-- tableau id=p052-t312 pages=52 -->
-Tableau n° 7 : Recettes issues des entreprises non financières
+- **Titre** : Tableau n° 7 : Recettes issues des entreprises non financières
 
 | En M€ | 2011 | LFI 2012 | Exec. 2012 (numéraire) | Exec. 2012 (titres) | Exec. 2012 (total) |
 | --- | --- | --- | --- | --- | --- |
@@ -1443,9 +1378,9 @@ Tableau n° 7 : Recettes issues des entreprises non financières
 | Renault | 13 | 44 | 51 |  | 51 |
 | Autres | 518 | 399 | 351 | 152 | 503 |
 | TOTAL | 4 416 | 4 496 | 3 208 | 1 396 | 4 604 |
-<!-- /tableau -->
 
-Source : Cour des comptes et direction du budget
+- **Source** : Cour des comptes et direction du budget
+<!-- /tableau -->
 
 ##### 1. Des dividendes versés sous forme d’actions pour GDF-Suez et le FSI
 
@@ -1477,10 +1412,8 @@ En dehors des dividendes et recettes assimilées (4,6 Md€ en exécution), les 
 
 ### A - Les produits du domaine de l’Etat : une recette exceptionnelle liée à l’attribution de la bande « 4 G »
 
-##### Tableau n°9 : Produits du domaine de l’Etat
-
 <!-- tableau id=p054-t417 pages=54 -->
-Tableau n°9 : Produits du domaine de l’Etat
+- **Titre** : Tableau n°9 : Produits du domaine de l’Etat
 
 |  | en M€ d'euros | 2010 exécution 2010 | 2011 › LFI 2011 | 2011 › Exécution 2011 | 2012 › LFI 2012 | 2012 › Exécution 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1493,9 +1426,9 @@ Tableau n°9 : Produits du domaine de l’Etat
 |  |  |  |  |  |  | 59 |
 |  |  |  |  |  |  | 0 |
 |  |  |  |  |  |  | 17 |
-<!-- /tableau -->
 
-Source : Cour des comptes et direction du budget.
+- **Source** : Cour des comptes et direction du budget.
+<!-- /tableau -->
 
 [^31]: 31 Cette recette correspond au reversement (depuis le programme 721 – Contribution au désendettement de l’Etat) au profit du budget général de l’Etat, à hauteur de 20 % en 2012, des produits de cessions d’éléments du patrimoine immobilier de l’Etat.
 
@@ -1544,10 +1477,8 @@ La recommandation de la Cour, qui vise à appréhender la réalité des recettes
 
 ### B - Les biens et services : une recette conforme à la prévision de la LFI
 
-##### Tableau n°10 : Produit de la vente de biens et services
-
 <!-- tableau id=p057-t234 pages=57 -->
-Tableau n°10 : Produit de la vente de biens et services
+- **Titre** : Tableau n°10 : Produit de la vente de biens et services
 
 |  | en M€ d'euros | 2010 exécution 2010 | 2011 › LFI 2011 | 2011 › Exécution 2011 | 2012 › LFI 2012 | 2012 › Exécution 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1560,9 +1491,9 @@ Tableau n°10 : Produit de la vente de biens et services
 |  |  |  |  |  |  | 0 |
 |  |  |  |  |  |  | 77 |
 |  |  |  |  |  |  | 10 |
-<!-- /tableau -->
 
-Source : Cour des comptes et direction du budget
+- **Source** : Cour des comptes et direction du budget
+<!-- /tableau -->
 
 Les produits de la vente de biens et services (1 155 M€) ont été inférieurs de 84 M€ (soit – 7 %) à la LFI 2012 et de 36 M€ à l’exécution de 2011.
 
@@ -1575,10 +1506,8 @@ Le montant porté sur cette ligne au stade de la LFI découlait directement des 
 
 ### C - Les remboursements et intérêts des prêts : un produit divisé par deux
 
-##### Tableau n°11 : Remboursement et intérêts des prêts, avances et autres immobilisations financières
-
 <!-- tableau id=p058-t246 pages=58 -->
-Tableau n°11 : Remboursement et intérêts des prêts, avances et autres immobilisations financières
+- **Titre** : Tableau n°11 : Remboursement et intérêts des prêts, avances et autres immobilisations financières
 
 |  | en M€ d'euros | 2010 exécution 2010 | 2011 › LFI 2011 | 2011 › Exécution 2011 | 2012 › LFI 2012 | 2012 › Exécution 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1593,9 +1522,9 @@ Tableau n°11 : Remboursement et intérêts des prêts, avances et autres immobi
 |  |  |  |  |  |  | 7 |
 |  |  |  |  |  |  | 22 |
 |  |  |  |  |  |  | 20 |
-<!-- /tableau -->
 
-Source : Cour des comptes et direction du budget
+- **Source** : Cour des comptes et direction du budget
+<!-- /tableau -->
 
 Ces recettes, qui se sont élevées en 2012 à 663 M€ sont inférieures de moitié  à la prévision de la LFI et au montant de l’exécution de 2011.
 
@@ -1618,10 +1547,8 @@ En second lieu, diverses mesures intervenues en cours d’année concernant des 
 
 Les recettes provenant des amendes, sanctions, pénalités et frais de poursuites se sont élevées à 1 292 M€, soit un niveau globalement conforme à la LFI 2012  (+ 67 M€) et supérieur à celui constaté  en 2011 M€ (+ 239 M€).
 
-##### Tableau n°12 : Amendes, sanctions, pénalités et frais de poursuites
-
 <!-- tableau id=p059-t439 pages=59 -->
-Tableau n°12 : Amendes, sanctions, pénalités et frais de poursuites
+- **Titre** : Tableau n°12 : Amendes, sanctions, pénalités et frais de poursuites
 
 |  | en M€ d'euros | 2010 exécution 2010 | 2011 › LFI 2011 | 2011 › Exécution 2011 | 2012 › LFI 2012 | 2012 › Exécution 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1637,9 +1564,9 @@ Tableau n°12 : Amendes, sanctions, pénalités et frais de poursuites
 |  |  |  |  |  |  | 0 |
 |  |  |  |  |  |  | 1 |
 |  |  |  |  |  |  | 1 |
-<!-- /tableau -->
 
-Source : Cour des comptes et direction du budget
+- **Source** : Cour des comptes et direction du budget
+<!-- /tableau -->
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
@@ -1656,10 +1583,8 @@ Les principaux écarts ont porté sur les lignes suivantes :
 
 Les recettes classées en catégorie « Divers » ont été supérieures (3 154 M€) à la prévision (2 847 M€), soit un écart de + 367 M€ (+  11 %). L’exécution 2012 s’est toutefois située à un niveau inférieur à celui de 2011 (- 267 M€, soit – 8 %) à la suite en particulier de la baisse, très largement anticipée, des prélèvements sur les fonds d’épargne gérés par la Caisse des dépôts.
 
-##### Tableau n°13 : « Divers »
-
 <!-- tableau id=p060-t487 pages=60-61 -->
-Tableau n°13 : « Divers »
+- **Titre** : Tableau n°13 : « Divers »
 
 |  | en M€ d'euros | 2010 exécution 2010 | 2011 › LFI 2011 | 2011 › Exécution 2011 | 2012 › LFI 2012 | 2012 › Exécution 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1715,17 +1640,15 @@ La prévision a été maintenue de façon prudente au même niveau que l’éval
 
 Par rapport à l’évolution enregistrée depuis 2010, les versements de la COFACE montrent une légère hausse en 2012, mais qui ne devrait pas se poursuivre en 2013, la prévision en LFI s’établissant pour cette année à un niveau inférieur, à 400 M€.
 
-##### Tableau n°14 : Prélèvements effectués par l’Etat sur la COFACE (en Md€)
-
 <!-- tableau id=p062-t428 pages=62 -->
-Tableau n°14 : Prélèvements effectués par l’Etat sur la COFACE (en Md€)
+- **Titre** : Tableau n°14 : Prélèvements effectués par l’Etat sur la COFACE (en Md€)
 
 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2,5 | 2,9 | 2,5 | 1,0 | 0,9 | 0,5 | 0,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 b) Une rémunération de la garantie de l’Etat supérieure à la prévision
 
@@ -1754,10 +1677,8 @@ La ligne principalement touchée par ce mouvement reste cependant celle correspo
 
 ## IV - Des fonds de concours et attributions de produits moins importants qu’en 2011
 
-##### Tableau n°15 : Fonds de concours et attributions de produits en 2012
-
 <!-- tableau id=p063-t422 pages=63-64 -->
-Tableau n°15 : Fonds de concours et attributions de produits en 2012
+- **Titre** : Tableau n°15 : Fonds de concours et attributions de produits en 2012
 
 | Missions | LFI 2012 › AE | LFI 2012 › CP | Crédits ouverts › AE | Crédits ouverts › CP |
 | --- | --- | --- | --- | --- |
@@ -1861,10 +1782,8 @@ En ce qui concerne la TVA, les ANV ont été ajoutées en recettes brutes sur la
 
 Dans les tableaux présentés dans le texte, ces corrections comptables ont été neutralisées afin de disposer pour chaque impôt de montants comparables dans les lois de finances et en exécution.
 
-##### Montants des corrections comptables intervenues en 2012 et intégrées à la prévision à partir de la LFR3
-
 <!-- tableau id=p068-t276 pages=68 -->
-Montants des corrections comptables intervenues en 2012 et intégrées à la prévision à partir de la LFR3
+- **Titre** : Montants des corrections comptables intervenues en 2012 et intégrées à la prévision à partir de la LFR3
 
 |  | LFR3 | Exécution |
 | --- | --- | --- |
@@ -1904,10 +1823,8 @@ Montants des corrections comptables intervenues en 2012 et intégrées à la pr�
 <!-- p. 69 -->
 <!-- entete-page: LES RECETTES FISCALES ET NON FISCALES 69 -->
 
-##### Annexe 2 : les mesures de transferts et de périmètre
-
 <!-- tableau id=p069-t205 pages=69 -->
-Annexe 2 : les mesures de transferts et de périmètre
+- **Titre** : Annexe 2 : les mesures de transferts et de périmètre
 
 | MESURES DE TRANSFERT | LFI 2012 | Exec 2012 |
 | --- | --- | --- |
@@ -1923,7 +1840,7 @@ Annexe 2 : les mesures de transferts et de périmètre
 <!-- /tableau -->
 
 <!-- tableau id=p069-t391 pages=69 -->
-Source : direction du budget
+- **Titre** : Source : direction du budget
 
 | DETAIL MESURES DE PERIMETRE (TOTAL) | LFI 2012 | Exec 2012 |
 | --- | --- | --- |
@@ -1938,6 +1855,6 @@ Source : direction du budget
 | › Assujettissement à la TVA des loyers du Conseil d'État | 0,001 | 0,001 |
 | Autres recettes fiscales nettes (TOTAL) | -0,002 | -0,002 |
 | › Augmentation de la quotité de taxe de l'aviation civiel affectée au budget annexe "Contrôle et exploitations aériens" dans le cadre de la constitution du SNIA | -0,002 | -0,002 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->

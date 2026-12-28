@@ -229,7 +229,7 @@ Personnel 110 000
 ### CHARGES
 
 <!-- tableau id=p013-t494 pages=13 -->
-Les charges sont ventilées en quatre grandes catégories :
+- **Titre** : Les charges sont ventilées en quatre grandes catégories :
 
 |  |  |
 | --- | --- |
@@ -420,10 +420,8 @@ De manière plus précise, les tendances suivantes se dégagent :
 
 Le tableau suivant détaille l’évolution des prévisions de charges et de ressources d’une année sur l’autre :
 
-### Budget de l’Assemblée nationale
-
 <!-- tableau id=p021-t160 pages=21 -->
-Budget de l’Assemblée nationale
+- **Titre** : Budget de l’Assemblée nationale
 
 |  | Budget 2015 | Réalisé 2015 | Taux d’exécution | Budget 2016 | Budget 2017 | Variations 2017 / 2016 › en valeur absolue | Variations 2017 / 2016 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -447,16 +445,14 @@ Budget de l’Assemblée nationale
 |  | 4 237 000 | 4 795 259 | 113,18 % | 3 871 000 | 4 087 250 | 216 250 | 5,59 % |
 |  | 14 824 980 | 2 498 822 |  | 14 957 918 | 62 785 148 | 47 827 230 | 319,75 % |
 |  | 517 890 000 | 517 890 000 |  | 517 890 000 | 517 890 000 | 0 | 0,00 % |
-<!-- /tableau -->
 
-Source : Assemblée nationale
+- **Source** : Assemblée nationale
+<!-- /tableau -->
 
 Pour mémoire, s’agissant des charges, l’exécution du budget entre les exercices 2013 et 2015 est la suivante :
 
-### Évolution des charges de l’Assemblée nationale
-
 <!-- tableau id=p021-t568 pages=21 -->
-Évolution des charges de l’Assemblée nationale
+- **Titre** : Évolution des charges de l’Assemblée nationale
 
 | (en M€) | 2013 | 2014 | 2015 |
 | --- | --- | --- | --- |
@@ -723,10 +719,8 @@ En regard, le maintien au même niveau de la dotation de l’État conduit le S�
 
 Dans ce contexte, la dotation de l’État pour 2017, maintenue au niveau des années antérieures ne couvrirait que 89,1 % des dépenses prévisionnelles de l’exercice  contre 97,3 % durant l’exercice précédent. Cet apport permettrait au Sénat de couvrir la totalité de ses dépenses de fonctionnement hors renouvellement (ou 98,5 % des dépenses de fonctionnement renouvellement inclus) et  1,21 % du coût des investissements.
 
-### Crédits et exécution du budget (ensemble des trois actions), 2015-2017
-
 <!-- tableau id=p029-t412 pages=29 -->
-Crédits et exécution du budget (ensemble des trois actions), 2015-2017
+- **Titre** : Crédits et exécution du budget (ensemble des trois actions), 2015-2017
 
 |  | Budget 2015 | Exécuté 2015 | Taux d’exécution | Budget 2016 | Budget 2017 | Variation 2017/2016 › en valeur | Variation 2017/2016 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -745,9 +739,9 @@ Crédits et exécution du budget (ensemble des trois actions), 2015-2017
 | Produits | 5 027 600 | 5 489 450 | 109,19 % | 5 045 200 | 10 320 600 | 5 275 400 | 104,56 % |
 | Prélèvement sur les disponibilités | 11 600 340 | 4 370 945 | 37,68 % | 3 895 110 | 29 299 464 | 25 404 354 | 652,21 % |
 | Dotation du budget de l’État | 323 584 600 | 323 584 600 | 100,00 % | 323 584 600 | 323 584 600 | 0 | 0,00 % |
-<!-- /tableau -->
 
-Source : Sénat
+- **Source** : Sénat
+<!-- /tableau -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2017 -->
@@ -755,7 +749,7 @@ Source : Sénat
 ### Les évolutions des trois actions
 
 <!-- tableau id=p030-t158 pages=30 -->
-La répartition prévue dans le budget 2017 entre les trois actions est la suivante :
+- **Titre** : La répartition prévue dans le budget 2017 entre les trois actions est la suivante :
 
 |  | Ensemble de la mission | Sénat | Jardin | Musée |
 | --- | --- | --- | --- | --- |
@@ -767,9 +761,9 @@ La répartition prévue dans le budget 2017 entre les trois actions est la suiva
 | › Dotation de l’État | 323 584 600 | 311 627 700 | 11 956 900 |  |
 | › Prélèvement sur disponibilités | 29 299 464 | 29 437 864 | 23 000 | - 161 400 |
 | Total en recettes et en dépenses | 363 204 664 | 350 904 164 | 12 211 900 | 88 600 |
-<!-- /tableau -->
 
-Source : Sénat, rapport sur le budget du Sénat pour 2017
+- **Source** : Sénat, rapport sur le budget du Sénat pour 2017
+<!-- /tableau -->
 
 L’action n° 1 représente 96,6 % des dépenses et recettes de la mission, très légèrement plus que pour le précédent exercice (96,1 %).
 
@@ -780,10 +774,8 @@ L’action n° 1 représente 96,6 % des dépenses et recettes de la mission, tr�
 
 La dotation de l’État qui est versée au Sénat au titre de sa mission institutionnelle est fixée en 2017 à 311 627 700 €. Avec un prélèvement sur les disponibilités prévu à 29 437 864 € et des produits de 9 838 600 € les crédits dont disposera le Sénat pour ses missions institutionnelles s’élèveront en 2017 à 350 904 164 €, hors reports de crédits.
 
-### Crédits et exécution du budget de l’action « Sénat », 2015-2017
-
 <!-- tableau id=p031-t240 pages=31 -->
-Crédits et exécution du budget de l’action « Sénat », 2015-2017
+- **Titre** : Crédits et exécution du budget de l’action « Sénat », 2015-2017
 
 |  | Budget 2015 | Exécuté 2015 | Taux d’exécution | Budget 2016 | Budget 2017 | Variation 2017 / 2016 › en valeur | Variation 2017 / 2016 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -810,9 +802,9 @@ Crédits et exécution du budget de l’action « Sénat », 2015-2017
 | Produits | 4 576 600 | 4 963 712 | 108,46 % | 4 568 200 | 9 838 600 | 5 270 400 | 115,37 % |
 | Prélèvement sur les disponibilités | 10 967 140 | 4 402 132 | 40,14 % | 3 407 410 | 29 437 864 | 26 030 454 | 763,94 % |
 | Dotation du budget de l’État | 311 627 700 | 311 627 700 | 100,00 % | 311 627 700 | 311 627 700 | 0 | 0,00 % |
-<!-- /tableau -->
 
-Source : Sénat
+- **Source** : Sénat
+<!-- /tableau -->
 
 ### LES DÉPENSES
 
@@ -918,10 +910,8 @@ Pour 2017, le projet de budget, malgré la recette exceptionnelle de plus de 5 M
 
 Le Jardin du Luxembourg fait partie du domaine immobilier géré par le Sénat ouvert au public.
 
-### Crédits et exécution du budget de l’action « Jardin du Luxembourg », 2015-2017
-
 <!-- tableau id=p035-t210 pages=35 -->
-Crédits et exécution du budget de l’action « Jardin du Luxembourg », 2015-2017
+- **Titre** : Crédits et exécution du budget de l’action « Jardin du Luxembourg », 2015-2017
 
 |  | Budget 2015 | Exécuté 2015 | Taux d’exécution | Budget 2016 | Budget 2017 | Variation 2017 / 2016 › en valeur | Variation 2017 / 2016 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -942,9 +932,9 @@ Crédits et exécution du budget de l’action « Jardin du Luxembourg », 2015-
 | Produits | 202 000 | 252 463 | 124,98 % | 227 000 | 232 000 | 5 000 | 2,20 % |
 | Prélèvement sur les disponibilités | 729 200 | 151 484 | 20,77 % | 617 700 | 23 000 | -594 700 | -96,28 % |
 | Dotation du budget de l’État | 11 956 900 | 11 956 900 | 100,00 % | 11 956 900 | 11 956 900 | 0 | 0,00 % |
-<!-- /tableau -->
 
-Source : Sénat
+- **Source** : Sénat
+<!-- /tableau -->
 
 Le budget 2017 fixé à 12 211 900 € est en baisse de 4,61 % par rapport au budget réparti 2016. Cette baisse est le fruit d’une stabilisation (-0,6 %) des dépenses de fonctionnement grâce à une baisse de la masse indiciaire et d’une forte réduction (-43,15 %) des investissements,
 
@@ -963,10 +953,8 @@ Les produits attendus sont de 232 000 € ; une partie (200 000 €) est quasime
 
 ### ACTION n° 03 : Musée du Luxembourg
 
-### Tableau n°7 : Crédits et exécution du budget de l’action « Musée du Luxembourg », 2015-2017
-
 <!-- tableau id=p036-t184 pages=36 -->
-Tableau n°7 : Crédits et exécution du budget de l’action « Musée du Luxembourg », 2015-2017
+- **Titre** : Tableau n°7 : Crédits et exécution du budget de l’action « Musée du Luxembourg », 2015-2017
 
 |  | Budget 2015 | Exécuté 2015 | Taux d’exécution | Budget 2016 | Budget 2017 | Variation 2017 / 2016 › en valeur | Variation 2017 / 2016 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -980,9 +968,9 @@ Tableau n°7 : Crédits et exécution du budget de l’action « Musée du Luxem
 | Produits | 249 000 | 273 275 | 109,75 % | 250 000 | 250 000 | 0 | 0,00 % |
 | Prélèvement sur les disponibilités | -96 000 | -182 671 | 190,28 % | -130 000 | -161 400 | -31 400 | 24,15 % |
 | Dotation du budget de l’État |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Sénat
+- **Source** : Sénat
+<!-- /tableau -->
 
 La gestion du Musée du Luxembourg a été confiée en 2010 à la Réunion des musées nationaux dans le cadre d’une délégation de service public.
 
@@ -1018,7 +1006,7 @@ Dans ce cadre, les projections sont les suivantes :
 ### Projections budgétaires triennales 2017-2019
 
 <!-- tableau id=p037-t418 pages=37 -->
-en M€
+- **Titre** : en M€
 
 |  | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- |
@@ -1028,9 +1016,9 @@ en M€
 | Produits | 10,3 | 6,3 | 6,5 |
 | Prélèvement sur disponibilités | 29,3 | 15 | 15,3 |
 | Total (en dépenses et en recettes) | 363,2 | 344,9 | 345,3 |
-<!-- /tableau -->
 
-Source : Sénat
+- **Source** : Sénat
+<!-- /tableau -->
 
 Le Sénat ne pourra donc en tout état de cause financer les investissements prévus sans mobiliser fortement ses disponibilités.
 
@@ -1073,7 +1061,7 @@ Comme en 2016, la réalisation des prévisions budgétaires repose en partie sur
 ### ENSEMBLE DES BUDGETS DES ASSEMBLÉES PARLEMENTAIRES
 
 <!-- tableau id=p039-t562 pages=39 -->
-Le tableau suivant récapitule les crédits demandés pour 2017 par l’Assemblée nationale et le Sénat :
+- **Titre** : Le tableau suivant récapitule les crédits demandés pour 2017 par l’Assemblée nationale et le Sénat :
 
 | (en €) | Réalisation 2015 | Dotation 2016 | Dotation 2017 | Variation 2017 / 2016 › en valeur absolue | Variation 2017 / 2016 › en % |
 | --- | --- | --- | --- | --- | --- |
@@ -1116,10 +1104,8 @@ Les dépenses d’investissement, en augmentation, correspondent en particulier 
 
 Un budget annexe prévoit les dépenses pour l’élection présidentielle. Ce budget annexe actualise les dépenses constatées en 2012 et tient compte des charges nouvelles qui pèsent sur le Conseil. Il s’élève à un montant de 1,978 M€.
 
-### RÉPARTITION DU BUDGET PRÉVISIONNEL 2017 ENTRE LES CINQ ACTIONS
-
 <!-- tableau id=p042-t542 pages=42 -->
-RÉPARTITION DU BUDGET PRÉVISIONNEL 2017 ENTRE LES CINQ ACTIONS
+- **Titre** : RÉPARTITION DU BUDGET PRÉVISIONNEL 2017 ENTRE LES CINQ ACTIONS
 
 | Action | Membres | Personnel | Fonctionnement | Investissement | Budget annexe | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1140,10 +1126,8 @@ RÉPARTITION DU BUDGET PRÉVISIONNEL 2017 ENTRE LES CINQ ACTIONS
 <!-- p. 44 -->
 <!-- entete-page: 44 Cour de justice de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2017 -->
 
-### Prévisions budgétaires pour l’année 2017 : frais de fonctionnement et frais de justice
-
 <!-- tableau id=p044-t148 pages=44 -->
-Prévisions budgétaires pour l’année 2017 : frais de fonctionnement et frais de justice
+- **Titre** : Prévisions budgétaires pour l’année 2017 : frais de fonctionnement et frais de justice
 
 |  | Prévisions |
 | --- | --- |

@@ -137,10 +137,8 @@ La troisième section, correspondant au programme 743 – Pensions militaires d�
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
 
-###### crédits ouverts en LFI pour 2023 par programme, en M€
-
 <!-- tableau id=p010-t226 pages=10 -->
-crédits ouverts en LFI pour 2023 par programme, en M€
+- **Titre** : crédits ouverts en LFI pour 2023 par programme, en M€
 
 |  | AE / CP | Évolution LFI 2023/LFI 2022 |
 | --- | --- | --- |
@@ -148,9 +146,9 @@ crédits ouverts en LFI pour 2023 par programme, en M€
 | Programme 742 | 2 028,6 | \+ 4,8 % |
 | Programme 743 | 1 331,3 | - 10,1 % |
 | Compte d’affectation spéciale « Pensions » | 64 359,6 | \+ 5,3 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ###### Compte d’affectation spéciale Pensions
 
@@ -160,10 +158,8 @@ Programme 742 – Ouvriers des établissements industriels de l’État
 
 Programme 743 – Pensions militaires d’invalidité et des victimes de guerre et autres pensions
 
-###### Graphique n° 1 : les dépenses du CAS par programme - exécution 2023 (CP, en M€)
-
 <!-- tableau id=p010-t521 pages=10 -->
-Graphique n° 1 : les dépenses du CAS par programme - exécution 2023 (CP, en M€)
+- **Titre** : Graphique n° 1 : les dépenses du CAS par programme - exécution 2023 (CP, en M€)
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -297,10 +293,8 @@ Source : Cour des comptes
 
 L’exécution 2023 du CAS Pensions s’est soldée par un déficit de 1 143 M€, supérieur de 323 M€ à celui prévu par la loi de finances initiale (821 M€). C’est la deuxième année consécutive que le CAS affiche un solde annuel négatif sur la période récente (cf. chapitre II).
 
-###### exécution 2023 du CAS Pensions, en M€
-
 <!-- tableau id=p013-t441 pages=13 -->
-exécution 2023 du CAS Pensions, en M€
+- **Titre** : exécution 2023 du CAS Pensions, en M€
 
 |  | Recettes › LFI | Recettes › Exécution | Dépenses › LFI | Dépenses › Exécution | Solde › LFI | Solde › Exécution |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -308,9 +302,9 @@ exécution 2023 du CAS Pensions, en M€
 | P. 742 | 1 998 | 2 029 | 2 029 | 2 003 | - 30 | \+ 26 |
 | P. 743 | 1 331 | 1 352 | 1 331 | 1 363 | 0 | - 11 |
 | Total CAS | 63 540 | 63 161 | 64 360 | 64 304 | - 820 | - 1 143 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Les dépenses réalisées sur l’exercice 2023 ont été de 56 M€ inférieures à la prévision en LFI, soit une sous-exécution de 0,1 %. Elles ont augmenté de 3,2 % par rapport à 2022, une croissance proche de celle de l’année précédente (3,1 %) mais en nette accélération (+ 1,5 % par an en moyenne sur la période 2018-2022).
 
@@ -373,10 +367,8 @@ La quasi-totalité des dépenses du CAS correspondent à des dépenses « de gui
 
 L’évolution des dépenses et des recettes du CAS depuis 2021 illustre leur dépendance à l’inflation, même si elles progressent moins vite que celle-ci.
 
-###### évolution des recettes et des dépenses du CAS en tenant compte de l’inflation, base 100 en 2021
-
 <!-- tableau id=p014-t575 pages=14 -->
-évolution des recettes et des dépenses du CAS en tenant compte de l’inflation, base 100 en 2021
+- **Titre** : évolution des recettes et des dépenses du CAS en tenant compte de l’inflation, base 100 en 2021
 
 |  |  | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- |
@@ -384,9 +376,9 @@ L’évolution des dépenses et des recettes du CAS depuis 2021 illustre leur d�
 | › Dépenses | Valeur en euros constants | 100 | 97,99 | 96,49 |
 |  | Valeur nominale | 100 | 101,59 | 103,94 |
 | › Recettes | Valeur en euros constants | 100 | 96,55 | 94,18 |
-<!-- /tableau -->
 
-Lecture : entre 2021 et 2023, les dépenses du CAS ont augmenté de 6,48 % en valeur nominale mais ont diminué de 3,51 % en euros constants. Source : direction du budget / SRE
+- **Lecture** : entre 2021 et 2023, les dépenses du CAS ont augmenté de 6,48 % en valeur nominale mais ont diminué de 3,51 % en euros constants. Source : direction du budget / SRE
+<!-- /tableau -->
 
 Le décalage observé sur les dépenses s’explique principalement par le mécanisme de revalorisation des pensions, réalisée le 1er janvier sur la base de l’inflation de l’année écoulée. De manière plus marginale, il résulte aussi du calcul du taux de revalorisation sur l’indice des prix hors tabac, dont la progression est légèrement plus faible que l’indice des prix de l’ensemble des produits.
 
@@ -401,10 +393,8 @@ En conséquence, le ralentissement par rapport à l’inflation est plus marqué
 
 Trois mesures gouvernementales de soutien au pouvoir d’achat ont eu des incidences sur les dépenses et les recettes du CAS en 2023. Au total, elles ont conduit à des recettes supplémentaires de l’ordre de 440 M€ et à une augmentation d’environ 78 M€ des dépenses. Ces mesures ont par conséquent amélioré le solde de l’exercice d’environ 362 M€.
 
-###### incidence financière des principales mesures de soutien au pouvoir d’achat, en M€
-
 <!-- tableau id=p015-t451 pages=15 -->
-incidence financière des principales mesures de soutien au pouvoir d’achat, en M€
+- **Titre** : incidence financière des principales mesures de soutien au pouvoir d’achat, en M€
 
 | Mesure | Recettes supplémentaires | Dépenses supplémentaires | Solde |
 | --- | --- | --- | --- |
@@ -412,9 +402,9 @@ incidence financière des principales mesures de soutien au pouvoir d’achat, e
 | Augmentations du point de pension militaire d’invalidité de décembre 2022 et mars 2023 | 0 | 38 | - 38 |
 | Augmentation de 1,5 % de la valeur du point d’indice de la fonction publique de juillet 2023 | 440 | 18 | \+ 422 |
 | Total | 440 | 78 | \+ 362 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 ###### 1 - La revalorisation anticipée des pensions de retraite et d’invalidité de juillet 2022
 
@@ -614,10 +604,8 @@ Au titre de ses autres recettes, le programme a bénéficié d’une compensatio
 
 Enfin, les recettes liées à la validation des services auxiliaires ont été de 7 M€ supérieures à la prévision (+ 47 %) en raison de l’apurement des stocks de dossiers correspondants par les ministères, tandis que les transferts de la CNRACL vers l’État ont été supérieurs de 9 M€ (+ 2 %) à l’inscription en LFI.
 
-###### recettes du programme 741, en M€
-
 <!-- tableau id=p021-t294 pages=21 -->
-recettes du programme 741, en M€
+- **Titre** : recettes du programme 741, en M€
 
 |  | Exécution 2022 | LFI 2023 | Exécution 2023 | Écart LFI / exécution |
 | --- | --- | --- | --- | --- |
@@ -644,9 +632,9 @@ recettes du programme 741, en M€
 | CNRACL | 464 | 428 | 437 | 9 |
 | Autres | 9 | 14 | 9 | -5 |
 | Total des recettes du P. 741 | 58 315 | 60 210 | 59 780 | - 431 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
@@ -731,10 +719,8 @@ Ces prévisions de recettes n’ont pas été modifiées en cours d’année.
 
 Les recettes réalisées sur le programme 742 ont été de 2 029 M€, soit 31 M€ (1,6 %) de plus que la prévision de la LFI.
 
-###### recettes du programme 742, en M€
-
 <!-- tableau id=p023-t398 pages=23 -->
-recettes du programme 742, en M€
+- **Titre** : recettes du programme 742, en M€
 
 |  | Exécution 2022 | LFI 2023 | Exécution 2023 | Écart LFI / exécution |
 | --- | --- | --- | --- | --- |
@@ -744,9 +730,9 @@ recettes du programme 742, en M€
 | Recettes diverses | 0,8 | 0 | 10 | 10 |
 | Autres financements (FSV, FSI, cotisations rétroactives) | 0,1 | 0,2 | 0,1 | - 0,1 |
 | Total des recettes du P 742 | 1 938 | 1 998 | 2 029 | 31 |
-<!-- /tableau -->
 
-Source : direction du budget / SRE
+- **Source** : direction du budget / SRE
+<!-- /tableau -->
 
 L’écart porte en particulier sur les cotisations salariales et employeurs et s’explique principalement par la revalorisation du point d’indice de la fonction publique intervenue au 1er juillet 2023, sur lequel sont indexés les salaires des ouvriers d’État. Cette revalorisation s’est traduite par des recettes de cotisations salariales et des contributions employeurs supérieures respectivement de 5 M€ et 20 M€ aux prévisions de la LFI.
 
@@ -767,10 +753,8 @@ Ces prévisions ont été modifiées à l’occasion de la loi de finances de fi
 
 Les recettes réalisées sur le programme 743 ont été de 1 352 M€, soit 21 M€ (2 %) de plus que la prévision de la LFI.
 
-###### recettes du programme 743, en M€
-
 <!-- tableau id=p024-t440 pages=24 -->
-recettes du programme 743, en M€
+- **Titre** : recettes du programme 743, en M€
 
 |  | Exécution 2022 | LFI 2023 | LFG 2023 | Exécution 2023 | Écart LFI / exécution |
 | --- | --- | --- | --- | --- | --- |
@@ -782,9 +766,9 @@ recettes du programme 743, en M€
 | Sapeurs-pompiers et anciens agents de la défense passive | 11 | 12 |  | 12 | 0 |
 | ORTF | 0 | 0 |  | 0 | 0 |
 | Total des recettes du P. 743 | 1 477 | 1 331 | 14 | 1 352 | 21 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 [^9]: 9 Loi n° 2023-1114 du 30 novembre 2023 de finances de fin de gestion 2023.
 
@@ -820,10 +804,8 @@ Les crédits ouverts en LFI ont été abondés en cours d’exercice par le repo
 
 Les dépenses exécutées au cours de l’exercice ont été de 60,94 Md€, soit une sous-exécution de 62 M€ par rapport aux crédits prévus en LFI et de 1 188 M€ par rapport au total des crédits disponibles. Les dépenses du programme augmentent de 3,6 % par rapport à 2022, une hausse comparable à celle observée l’année précédente (+ 3,4 %).
 
-###### les dépenses du programme 741, crédits de paiement, en M€
-
 <!-- tableau id=p026-t238 pages=26 -->
-les dépenses du programme 741, crédits de paiement, en M€
+- **Titre** : les dépenses du programme 741, crédits de paiement, en M€
 
 |  | Exécution 2022 | LFI 2023 | Reports* | Exécution 2023 |
 | --- | --- | --- | --- | --- |
@@ -841,7 +823,7 @@ les dépenses du programme 741, crédits de paiement, en M€
 | Total action 3 – ATI | 136 | 138 |  | 138 |
 | Total des dépenses du P.741 | 58 838 | 61 000 | 1 126 | 60 938 |
 
-* Les reports sont affectés à un programme mais non à une action. Source : direction du budget
+- **Note** : * Les reports sont affectés à un programme mais non à une action. Source : direction du budget
 <!-- /tableau -->
 
 Ces écarts s’expliquent, d'une part, par des départs à la retraite de fonctionnaires civils moins dynamiques qu’anticipé en LFI (environ 3 100 entrées de droits directs de moins, soit – 5%). La mise en œuvre progressive de la réforme des retraites à partir du 1er septembre 2023 peut avoir contribué, de manière très marginale, à ce recul des entrées en pension.
@@ -863,10 +845,8 @@ Dans un second temps, le maintien en emploi plus longtemps induira une hausse du
 
 En 2023, les entrées comme les sorties de pension ont été supérieures à la prévision : de 2,8 % pour les entrées (2 700 personnes) et de 2,0 % (1 600 personnes) pour les sorties. Cela aboutit à un solde positif (17 400 pensionnés supplémentaires) supérieur à la prévision et, par conséquent, à une dépense plus importante que prévu.
 
-###### entrées et sorties de pensions en 2023
-
 <!-- tableau id=p027-t407 pages=27 -->
-entrées et sorties de pensions en 2023
+- **Titre** : entrées et sorties de pensions en 2023
 
 |  | Civils › LFI | Civils › Réalisation | Militaires › LFI | Militaires › Réalisation | Total › LFI | Total › Réalisation |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -937,10 +917,8 @@ L’exécution 2023 affiche une réalisation de 2 003 M€ de dépenses, soit 26
 
 Les dépenses du programme sont en retrait de 121 M€ (5,7 %) par rapport au total des crédits disponibles (LFI et reports).
 
-###### les dépenses du programme 742, crédits de paiement, en M€
-
 <!-- tableau id=p029-t303 pages=29 -->
-les dépenses du programme 742, crédits de paiement, en M€
+- **Titre** : les dépenses du programme 742, crédits de paiement, en M€
 
 |  | Exécution 2022 | LFI 2023 | Reports* | Exécution 2023 |
 | --- | --- | --- | --- | --- |
@@ -950,7 +928,7 @@ les dépenses du programme 742, crédits de paiement, en M€
 | Fonds RATOCEM | 53 | 58 |  | 54 |
 | Total des dépenses du P. 742 | 1 967 | 2 029 | 95 | 2 003 |
 
-* Les reports sont affectés au programme et non à une action. Source : direction du budget
+- **Note** : * Les reports sont affectés au programme et non à une action. Source : direction du budget
 <!-- /tableau -->
 
 L’écart entre la prévision et l’exécution s’explique, d’une part, par une revalorisation des pensions d’invalidité légèrement inférieure à la prévision (+1,6 % au 1er avril 2023 contre +1,7 % prévu en LFI). D’autre part, l’effectif moyen des pensionnés sur l’année ainsi que le montant moyen des pensions avaient été surestimés en raison d’une prévision basée sur les chiffres 2021, les données 2022 n’étant alors pas disponibles.
@@ -978,10 +956,8 @@ Le total des crédits disponibles était par conséquent de 1 433 M€.
 
 En exécution, les dépenses du programme ont atteint 1 363 M€, soit un montant supérieur de 32 M€ (2,4%) à la prévision de la LFI, qui reste toutefois inférieure de 70 M€ (4,9 %) au total des crédits disponibles.
 
-###### les dépenses du programme 743, crédits de paiement, en M€
-
 <!-- tableau id=p030-t453 pages=30 -->
-les dépenses du programme 743, crédits de paiement, en M€
+- **Titre** : les dépenses du programme 743, crédits de paiement, en M€
 
 |  | Exécution 2022 | LFI 2023 | Reports* | LFG | Exécution 2023 |
 | --- | --- | --- | --- | --- | --- |
@@ -994,7 +970,7 @@ les dépenses du programme 743, crédits de paiement, en M€
 | Pensions de l'ORTF | 0 | 0 |  | 0 | 0 |
 | Total des dépenses du P. 743 | 1 475 | 1 331 | 87 | 14 | 1 363 |
 
-* Les reports sont affectés au programme et non à une action. Source : direction du budget
+- **Note** : * Les reports sont affectés au programme et non à une action. Source : direction du budget
 <!-- /tableau -->
 
 Une partie importante de la sur-exécution par rapport à la LFI est liée à la revalorisation de 3,85 % du point de pension militaire d’invalidité. Les reports de crédits non consommés en 2022 (87 M€) auraient été suffisants pour couvrir l’augmentation de dépenses afférente
@@ -1287,10 +1263,8 @@ La Cour formule la recommandation suivante :
 
 Les dépenses exécutées en 2023 ont été inférieures aux crédits disponibles. La dépense totale au titre de l’exercice 2023 est de 64,30 Md€, soit une sous-consommation de 1 379 M€ par rapport au total des crédits disponibles (65 683 M€). Cette sous-consommation est supérieure de 70 M€ à celle constatée en 2022 (1 309 M€ non-consommés).
 
-###### exécution des dépenses du CAS en 2023, crédits de paiement, en M€
-
 <!-- tableau id=p039-t449 pages=39 -->
-exécution des dépenses du CAS en 2023, crédits de paiement, en M€
+- **Titre** : exécution des dépenses du CAS en 2023, crédits de paiement, en M€
 
 |  | P. 741 | P. 742 | P. 743 | Total CAS |
 | --- | --- | --- | --- | --- |
@@ -1301,19 +1275,17 @@ exécution des dépenses du CAS en 2023, crédits de paiement, en M€
 | Exécution | 60 938 | 2 003 | 1 363 | 64 304 |
 | Écart à la LFI | - 62 | 26 | 32 | - 56 |
 | Écart aux crédits disponibles | - 1 188 | - 121 | - 70 | - 1 379 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Chaque année, les crédits non consommés sont intégralement reportés sur l’exercice suivant en application de l’article 21 de la Lolf qui prévoit que, pour les comptes d’affectation spéciale, « les autorisations d'engagement et les crédits de paiement disponibles en fin d'année sont reportés sur l'année suivante » dans la limite du solde cumulé du compte.
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
 
-###### crédits non consommés et reportés sur l’exercice suivant, en M€
-
 <!-- tableau id=p040-t138 pages=40 -->
-crédits non consommés et reportés sur l’exercice suivant, en M€
+- **Titre** : crédits non consommés et reportés sur l’exercice suivant, en M€
 
 |  | P. 741 | P. 742 | P. 743 | Total CAS |
 | --- | --- | --- | --- | --- |
@@ -1324,9 +1296,9 @@ crédits non consommés et reportés sur l’exercice suivant, en M€
 | 2021 | 1 044 | 83 | 81 | 1 207 |
 | 2022 | 1 126 | 95 | 87 | 1 309 |
 | 2023 | 1 188 | 121 | 70 | 1 379 |
-<!-- /tableau -->
 
-Note : pour 2023, il s’agit des crédits non consommés dont la direction du budget a demandé le report sur 2024 Source : Cour des comptes d’après des données direction du budget
+- **Note** : pour 2023, il s’agit des crédits non consommés dont la direction du budget a demandé le report sur 2024 Source : Cour des comptes d’après des données direction du budget
+<!-- /tableau -->
 
 Les crédits non consommés représentaient 2,1 % des crédits disponibles en 2023. Le taux de non-consommation des crédits disponibles est relativement stable sur la période récente pour les programmes 741 et 743. S’agissant du programme 742, il a plus que doublé entre 2017 et 2023, passant de 2,4 % à 5,7 %.
 
@@ -1397,18 +1369,16 @@ Le coût global de gestion d’un ressortissant était de 21,02 € en 2023, don
 
 Le coût de gestion par ressortissant du régime est en hausse par rapport aux résultats des années antérieures en dépit des bénéfices tirés de la réforme de la gestion des pensions, de la concentration du réseau de paiement et des efforts réguliers de simplification des procédures. Cette augmentation s’explique principalement par la mise en œuvre d’un projet de mutualisation des SI engagé par le SRE avec la Caisse des dépôts et consignations22.
 
-###### coût de gestion d’un ressortissant, avec et sans les coûts supportés par les employeurs, en €
-
 <!-- tableau id=p042-t406 pages=42 -->
-coût de gestion d’un ressortissant, avec et sans les coûts supportés par les employeurs, en €
+- **Titre** : coût de gestion d’un ressortissant, avec et sans les coûts supportés par les employeurs, en €
 
 |  | 2021 | 2022 | Cible 2023 | Prévision 2023 | Cible 2024 |
 | --- | --- | --- | --- | --- | --- |
 | Coût de gestion d’un ressortissant du régime PCMR | 18,29 | 20,19 | 17,63 | 20,59 | 20,85 |
 | Coût de gestion d’un ressortissant incluant les coûts des employeurs | 19,35 | 20,84 | 18,05 | 21,02 | 21,26 |
-<!-- /tableau -->
 
-Source : direction du budget, SRE
+- **Source** : direction du budget, SRE
+<!-- /tableau -->
 
 Le deuxième indicateur, portant sur le coût de gestion pour 100 € de pensions versé, affiche une légère amélioration entre 2022 et 2023 en raison notamment de l’augmentation au dénominateur du montant total des prestations servies (+ 2 180 M€ entre 2022 et 2023).
 
@@ -1420,18 +1390,16 @@ LA QUALITÉ DE LA GESTION ET LA DÉMARCHE DE PERFORMANCE
 
 43
 
-###### coût de gestion d’un ressortissant du régime des pensions civiles et militaires de retraite pour 100 € de pensions versés
-
 <!-- tableau id=p043-t151 pages=43 -->
-coût de gestion d’un ressortissant du régime des pensions civiles et militaires de retraite pour 100 € de pensions versés
+- **Titre** : coût de gestion d’un ressortissant du régime des pensions civiles et militaires de retraite pour 100 € de pensions versés
 
 |  | 2021 | 2022 | Cible 2023 | Prévision 2023 | Cible 2024 |
 | --- | --- | --- | --- | --- | --- |
 | Coût de gestion pour 100 € de pensions versés | 0,142 | 0,15 | 0,129 | 0,148 | 0,142 |
 | Coût de gestion incluant les coûts des employeurs pour 100 € de pensions versés | 0,150 | 0,155 | 0,132 | 0,151 | 0,145 |
-<!-- /tableau -->
 
-Source : direction du budget, SRE / DGFiP
+- **Source** : direction du budget, SRE / DGFiP
+<!-- /tableau -->
 
 Comme la Cour l’a constaté à l’occasion de son contrôle du SRE23, ces indicateurs présentent une limite importante dans la mesure où le calcul du coût employeur ne prend en compte que les effectifs déclarés pour les activités relatives à la validation des services auxiliaires et au rachat d’années d’études, à l’exclusion de toutes les activités liées aux retraites et réalisées par les employeurs (alimentation des comptes individuels retraite, radiation des cadres, information de premier niveau…).
 
@@ -1458,19 +1426,17 @@ Le troisième indicateur du programme 741 mesure l’écart relatif entre la pr�
 
 - l’écart hors effet de revalorisation des pensions et des changements de comportement de départ à la retraite.
 
-###### écart entre la prévision et l’exécution des dépenses de pensions, en %
-
 <!-- tableau id=p044-t268 pages=44 -->
-écart entre la prévision et l’exécution des dépenses de pensions, en %
+- **Titre** : écart entre la prévision et l’exécution des dépenses de pensions, en %
 
 |  | 2020 | 2021 | 2022 | Cible 2023 | Cible 2024 |
 | --- | --- | --- | --- | --- | --- |
 | Écart entre la prévision et l’exécution | 0,18 | 0,03 | 2,19 | 0,80 | 0,80 |
 | Écart entre la prévision et l’exécution hors effet de revalorisation des pensions | 0,14 | 0,03 | 0,26 | 0,80 | 0,80 |
 | Écart entre la prévision et l’exécution hors effet de revalorisation des pensions et des changements de comportements de départs à la retraite | 0,14 | 0,23 | 0 | 0,30 | 0,30 |
-<!-- /tableau -->
 
-Source : direction du budget, SRE
+- **Source** : direction du budget, SRE
+<!-- /tableau -->
 
 L’indicateur a connu une nette dégradation en 2022 en raison des mesures prises en faveur du pouvoir d’achat des retraités du programme, qui ne se limitaient pas à des revalorisations. Les données pour 2023 ne sont pas encore définitives.
 
@@ -1490,37 +1456,33 @@ LA QUALITÉ DE LA GESTION ET LA DÉMARCHE DE PERFORMANCE
 
 45
 
-###### indicateur de coût du processus de contrôle d’une liquidation
-
 <!-- tableau id=p045-t137 pages=45 -->
-indicateur de coût du processus de contrôle d’une liquidation
+- **Titre** : indicateur de coût du processus de contrôle d’une liquidation
 
 |  | 2021 | 2022 | Cible PAP 2023 | Prévision actualisée 2023 | Cible PAP 2024 |
 | --- | --- | --- | --- | --- | --- |
 | Coût du processus de contrôle de liquidation (en k€) | 1 361 | 1 473 | 1 366 | 1 600 | 1 661 |
 | Nombre de contrôles de liquidations | 3 652 | 3 320 | 3 570 | 3 191 | 3 258 |
 | Coût unitaire d’un contrôle (en €) | 373 | 444 | 383 | 501 | 509 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Le nombre de contrôles est en baisse constante depuis 2019 malgré des cibles prévoyant leur augmentation, la prévision actualisée pour 2023 est ainsi inférieure à la cible. Le coût total du processus étant en progression, il en résulte un coût unitaire en augmentation de 13 % entre 2022 et 2023. L’administration attribue cette hausse à des recrutements supplémentaires pour remplacer les départs en retraite, l’augmentation du prix standard des ETP et la mise en place en 2019 de nouvelles modalités de facturation des dépenses informatiques.
 
 Le second indicateur mesure la dépense de gestion pour 100 € de pensions versés au titre du FSPOEIE. Il renseigne par ailleurs sur la rémunération de la CDC pour la gestion de ce fonds ainsi que sur le montant des prestations servies.
 
-###### dépenses de gestion pour 100 € de pensions versés
-
 <!-- tableau id=p045-t432 pages=45 -->
-dépenses de gestion pour 100 € de pensions versés
+- **Titre** : dépenses de gestion pour 100 € de pensions versés
 
 |  | 2021 | 2022 | Cible 2023 | Prévision actualisée 2023 | Cible 2024 |
 | --- | --- | --- | --- | --- | --- |
 | Rémunération de la CDC au titre de sa gestion du FSPOEIE (en M€) | 5,9 | 6,4 | 6,1 | 6,1 | 6,2 |
 | Montant des prestations servies (en M€) | 1 862 | 1 905 | 1 963 | 1 942 | 1 987 |
 | Dépense pour 100 € de pensions versés (en €) | 0,323 | 0,335 | 0,310 | 0,314 | 0,312 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 La rémunération de la CDC étant stable, la dépense de gestion pour 100 € de pensions versés en 2023 est en amélioration par rapport à 2022 du fait d’une augmentation du montant total des prestations servies.
 
@@ -1531,17 +1493,15 @@ Le programme est assorti d’un indicateur portant sur le taux de recouvrement p
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
 
-###### taux de récupération des indus et trop-versés
-
 <!-- tableau id=p046-t138 pages=46 -->
-taux de récupération des indus et trop-versés
+- **Titre** : taux de récupération des indus et trop-versés
 
 |  | 2021 | 2022 | Cible 2023 | Prévision actualisée 2023 | Cible 2024 |
 | --- | --- | --- | --- | --- | --- |
 | Taux de récupération des indus et trop-versés au titre du FSPOEIE | 99 % | 68 % | 95 % | 96 % | 95 % |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 La prévision actualisée pour 2023 tient compte de l’existence de certaines créances dont le recouvrement est incertain voire compromis en raison de l’insolvabilité des pensionnés ou de jugements défavorables au Fonds.
 
@@ -1549,19 +1509,17 @@ La prévision actualisée pour 2023 tient compte de l’existence de certaines c
 
 Comme le programme 741, le programme 742 comprend un indicateur mesurant l’écart entre la prévision et l’exécution des dépenses de pensions des ouvriers des établissements industriels de l’État.
 
-###### écart entre la prévision et l’exécution des dépenses de pensions
-
 <!-- tableau id=p046-t391 pages=46 -->
-écart entre la prévision et l’exécution des dépenses de pensions
+- **Titre** : écart entre la prévision et l’exécution des dépenses de pensions
 
 |  | 2021 | 2022 | Cible 2023 | 2023 | Cible 2024 |
 | --- | --- | --- | --- | --- | --- |
 | Écart entre la prévision et l’exécution des dépenses de pensions des ouvriers des établissements industriels de l’État | 0,59 % | 1,63 % | ≤ 1 % | 1,08 % | ≤ 1 % |
 | Dépense prévue | 1 873 | 1 875 | 1 963 | 1 963 | 1 987 |
 | Dépense exécutée | 1 862 | 1 905 |  | 1 942 |  |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 L’exercice 2023 affiche un faible écart entre la prévision en LFI et l’exécution des dépenses, de 1,08 %, en amélioration par rapport à l’année précédente.
 
@@ -1594,10 +1552,8 @@ La Cour formule la recommandation suivante :
 
 ANNEXES 51
 
-##### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2022
-
 <!-- tableau id=p051-t143 pages=51-52 -->
-Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2022
+- **Titre** : Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2022
 
 | N° | Recommandation | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- |

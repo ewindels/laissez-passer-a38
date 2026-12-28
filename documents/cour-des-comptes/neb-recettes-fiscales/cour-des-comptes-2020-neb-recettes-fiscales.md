@@ -34,10 +34,8 @@ errata: []
 
 ## Recettes fiscales de l’État
 
-##### Tableau n° 1 : prévision et exécution des recettes fiscales nettes de l’État en 2020 (Md€)
-
 <!-- tableau id=p003-t252 pages=3 -->
-Tableau n° 1 :  prévision et exécution des recettes fiscales nettes de l’État en 2020 (Md€)
+- **Titre** : Tableau n° 1 :  prévision et exécution des recettes fiscales nettes de l’État en 2020 (Md€)
 
 |  | 2019 › Exéc. | 2020 › LFI | 2020 › Exéc. |
 | --- | --- | --- | --- |
@@ -47,9 +45,9 @@ Tableau n° 1 :  prévision et exécution des recettes fiscales nettes de l’É
 | Taxe sur la valeur ajoutée | 129,0 | 126,0 | 113,8 |
 | Autres recettes fiscales nettes | 35,8 | 30,8 | 25,0 |
 | Recettes fiscales nettes | 281,3 | 293,0 | 256,0 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 ##### ventilation des recettes fiscales nettes de l’État en 2020 (en %)
 
@@ -185,10 +183,8 @@ Les ajustements successifs de prévision de recette d’impôt sur les société
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
 
-##### Tableau n° 2 : évaluations successives des recettes fiscales nettes (Md€)
-
 <!-- tableau id=p012-t267 pages=12 -->
-Tableau n° 2 :  évaluations successives des recettes fiscales nettes (Md€)
+- **Titre** : Tableau n° 2 :  évaluations successives des recettes fiscales nettes (Md€)
 
 |  | LFI | LFR 3 | Exéc. |
 | --- | --- | --- | --- |
@@ -198,9 +194,9 @@ Tableau n° 2 :  évaluations successives des recettes fiscales nettes (Md€)
 | Taxe sur la valeur ajoutée | 126,0 | 106,2 | 113,8 |
 | Autres recettes fiscales | 30,8 | 25,1 | 25,0 |
 | Total | 293,0 | 227,2 | 256,0 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 Les prévisions de la LFR 3 des produits de l’impôt sur le revenu (finalement supérieur de 5,5 Md€ au montant estimé en juillet) et de la TVA (en plus-value de 7,6 Md€ entre la LFR 3 et l’exécution) apparaissent également sous-évaluées.
 
@@ -365,10 +361,8 @@ L’évolution des recettes fiscales nettes au cours d’une année se décompos
 
 Si les recettes fiscales nettes ont reculé de 25,3 Md€, une petite fraction de cette baisse (2,4 Md€) est due aux mesures nouvelles et de transfert qui ont pesé sur les recettes. Environ 90 % de la baisse des recettes fiscales est dû à la crise, le solde découlant de mesures nouvelles.
 
-##### Tableau n° 3 : mesures nouvelles et de transfert dans le champ des recettes fiscales nettes en 2020 (Md€)
-
 <!-- tableau id=p016-t308 pages=16 -->
-Tableau n° 3 :  mesures nouvelles et de transfert dans le champ des recettes fiscales nettes en 2020 (Md€)
+- **Titre** : Tableau n° 3 :  mesures nouvelles et de transfert dans le champ des recettes fiscales nettes en 2020 (Md€)
 
 |  | Impôt | Mesure nouvelle | Montant |
 | --- | --- | --- | --- |
@@ -392,9 +386,9 @@ Tableau n° 3 :  mesures nouvelles et de transfert dans le champ des recettes fi
 |  | Divers | Contentieux de série | -3,2 |
 |  | Autres |  | 0,0 |
 |  | Total |  | -2,4 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 À l’exception notable de l’effet de la suppression du CICE (11,1 Md€) et de l’élargissement de l’assiette de l’IS et de l’IR (majorant leur produit de 5,9 Md€) faisant suite au renforcement des allégements généraux accordés en substitution du CICE, la grande majorité des mesures nouvelles a pesé sur les recettes de 2020.
 
@@ -436,10 +430,8 @@ Source : ministère de l’économie, des finances et de la relance, calculs Cou
 
 L’IS (-27,9 %) et la TICPE (- 18,2 %) sont les deux impôts qui reculent spontanément le plus.
 
-##### Tableau n° 4 : croissance des principaux impôts en 2020 (en Md€ sauf indication contraire)
-
 <!-- tableau id=p018-t243 pages=18 -->
-Tableau n° 4 :  croissance des principaux impôts en 2020 (en Md€ sauf indication contraire)
+- **Titre** : Tableau n° 4 :  croissance des principaux impôts en 2020 (en Md€ sauf indication contraire)
 
 |  | Exec. 2019 | Évolution spontanée › Md€ | Évolution spontanée › % | Mesures nouvelles | Exec 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -449,9 +441,9 @@ Tableau n° 4 :  croissance des principaux impôts en 2020 (en Md€ sauf indica
 | TVA | 129,0 | -8,4 | -6,5% | -6,8 | 113,8 |
 | Autres RFN | 35,8 | -4,2 | -11,8% | -6,6 | 25,0 |
 | Total | 281,3 | -23,0 | -8,2% | -2,4 | 256,0 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 La dégradation de l’IS en raison de la conjoncture a ainsi été plus forte en 2009 qu’en 2020 (recul spontané de la recette de 37,8 % en 2009 contre - 27,9 % en 2020) en dépit d’un recul du PIB plus faible en 2009.
 
@@ -495,10 +487,8 @@ Première recette fiscale de l’État, la TVA a reculé en lien avec la contrac
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
 
-##### Tableau n° 5 : partage des recettes de TVA nette
-
 <!-- tableau id=p020-t265 pages=20 -->
-Tableau n° 5 :  partage des recettes de TVA nette
+- **Titre** : Tableau n° 5 :  partage des recettes de TVA nette
 
 |  | Montant (Md€) | Part (%) |
 | --- | --- | --- |
@@ -506,9 +496,9 @@ Tableau n° 5 :  partage des recettes de TVA nette
 | Régions | 4,0 | 2,5% |
 | Sécurité sociale | 45,4 | 27,8% |
 | Total | 163,2 | 100,0% |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 Celle-ci compense d’une part (2,5 Md€) le manque à gagner pour les comptes sociaux des mesures mises en œuvre, principalement l’effet en année pleine de l’extension des allégements généraux au 1er octobre 2019 et le transfert du financement de deux agences sanitaires10 de l’État à la sécurité sociale. D’autre part, le transfert comprend l’effet (4,2 Md€) sur les encaissements du mois de janvier 2020 de la hausse substantielle du taux de TVA affectée à la sécurité sociale pour compenser les allégements de cotisations accordés en 2019 en compensation du CICE11.
 
@@ -519,10 +509,8 @@ En neutralisant les mesures nouvelles et de transfert de TVA, le repli spontané
 <!-- p. 21 -->
 <!-- entete-page: RECETTES FISCALES DE L’ÉTAT 21 -->
 
-##### Tableau n° 6 : mesures nouvelles et de transfert relatives à la TVA en 2020 (Md€)
-
 <!-- tableau id=p021-t204 pages=21 -->
-Tableau n° 6 :  mesures nouvelles et de transfert relatives à la TVA en 2020 (Md€)
+- **Titre** : Tableau n° 6 :  mesures nouvelles et de transfert relatives à la TVA en 2020 (Md€)
 
 |  | Mesure | Montant |
 | --- | --- | --- |
@@ -530,9 +518,9 @@ Tableau n° 6 :  mesures nouvelles et de transfert relatives à la TVA en 2020 (
 | Mesures sur les bailleurs sociaux |  | -0,3 |
 | Autres |  | 0,1 |
 | Total |  | -6,8 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 La baisse du produit net de TVA provient de la conjugaison de la baisse du produit de TVA brute collectée (- 3,5 %) et de la hausse des remboursements et dégrèvements de (+ 5,6 %).
 
@@ -616,10 +604,8 @@ Alors qu’il s’établissait à 11,3 Md€ en 2019, le produit de la TICPE aff
 <!-- p. 23 -->
 <!-- entete-page: RECETTES FISCALES DE L’ÉTAT 23 -->
 
-##### Tableau n° 7 : mesures nouvelles et de transfert de TICPE en 2020 (Md€)
-
 <!-- tableau id=p023-t204 pages=23 -->
-Tableau n° 7 :  mesures nouvelles et de transfert de TICPE en 2020 (Md€)
+- **Titre** : Tableau n° 7 :  mesures nouvelles et de transfert de TICPE en 2020 (Md€)
 
 |  | Mesure | Montant |
 | --- | --- | --- |
@@ -629,9 +615,9 @@ Tableau n° 7 :  mesures nouvelles et de transfert de TICPE en 2020 (Md€)
 | › Mesures nouvelles | Avancement de remboursements pour les transporteurs routiers | -0,3 |
 |  | Autres | 0,1 |
 |  | Total | -2,4 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 Une fois les mesures nouvelles et de transfert neutralisées, le repli spontané est de 1,8 Md€ (- 18,2 %), soit un recul bien supérieur à celui du PIB (- 6,1 %).
 
@@ -699,10 +685,8 @@ L’IS a progressé de 2,8 M€ en 2020 pour s’établir à 36,3 Md€, mais ce
 <!-- p. 25 -->
 <!-- entete-page: RECETTES FISCALES DE L’ÉTAT 25 -->
 
-##### Tableau n° 8 : mesures nouvelles à l’impôt sur les sociétés (Md€)
-
 <!-- tableau id=p025-t192 pages=25 -->
-Tableau n° 8 :  mesures nouvelles à l’impôt sur les sociétés (Md€)
+- **Titre** : Tableau n° 8 :  mesures nouvelles à l’impôt sur les sociétés (Md€)
 
 |  | Mesure nouvelle | Montant |
 | --- | --- | --- |
@@ -713,9 +697,9 @@ Tableau n° 8 :  mesures nouvelles à l’impôt sur les sociétés (Md€)
 | Remboursement immédiat des reports en arrière de déficits |  | -0,115 |
 | Autres |  | 0,2 |
 | Total |  | 12,2 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 En effet, la suppression en 2019 du CICE a majoré les recettes nettes d’IS de 10,5 Md€ tandis que le renforcement des allégements de cotisations sociales en 2019 a élargi l’assiette de l’IS et en a majoré le produit de 5,6 Md€. À l’inverse, la poursuite de la trajectoire de baisse du taux d’imposition a amputé les recettes de 2,5 Md€ et l’élargissement du cinquième acompte en 2019 (1,5 Md€) a réduit, à due concurrence, le solde versé 2020.
 
@@ -824,10 +808,8 @@ D’autres impôts, de rendement plus modeste, que l’IS, la TVA et la TICPE on
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-##### Tableau n° 9 : impôts dont le produit brut a été touché par la crise sanitaire (en Md€ sauf indication contraire)
-
 <!-- tableau id=p028-t214 pages=28 -->
-Tableau n° 9 :  impôts dont le produit brut a été touché par la crise sanitaire (en Md€ sauf indication contraire)
+- **Titre** : Tableau n° 9 :  impôts dont le produit brut a été touché par la crise sanitaire (en Md€ sauf indication contraire)
 
 | Libellé | 2019 | 2020 | Évolution › En Md€ | Évolution › En % |
 | --- | --- | --- | --- | --- |
@@ -838,9 +820,9 @@ Tableau n° 9 :  impôts dont le produit brut a été touché par la crise sanit
 | Produits des jeux exploités par La Française des jeux (hors paris sportifs) | 2,6 | 2,1 | -0,5 | -19,0% |
 | Prélèvements sur le produit des jeux dans les casinos | 0,8 | 0,5 | -0,3 | -40,3% |
 | Total | 19,3 | 16,1 | -3,2 | -16,8% |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 Les retenues à la source brutes sur les revenus distribués à des non-résidents et à des résidents sur des produits de source étrangère ont reculé en 2020 en raison de la chute, entre 2019 et 2020, des dividendes versés. Les recettes brutes des taxes intérieures sur les consommations finales d’électricité et de gaz naturel ainsi que celles assises sur le produit des jeux ont diminué en raison de la baisse de l’activité due à la pandémie.
 
@@ -855,10 +837,8 @@ La forte progression, entre 2019 et 2020, des remboursements dans le cadre des c
 
 Au total, les autres recettes fiscales nettes19 ont reculé de 10,8 Md€.
 
-##### Tableau n° 10 : autres recettes fiscales nettes (en Md€ sauf indication contraire)
-
 <!-- tableau id=p029-t297 pages=29 -->
-Tableau n° 10 :  autres recettes fiscales nettes (en Md€ sauf indication contraire)
+- **Titre** : Tableau n° 10 :  autres recettes fiscales nettes (en Md€ sauf indication contraire)
 
 |  | 2019 | 2020 | Évolution › Md€ | Évolution › % |
 | --- | --- | --- | --- | --- |
@@ -866,9 +846,9 @@ Tableau n° 10 :  autres recettes fiscales nettes (en Md€ sauf indication cont
 | Remboursements et dégrèvement des autres impôts d'État (2) | 7,7 | 10,0 | 2,3 | 29,6% |
 | Remboursements et dégrèvement d'impôts locaux (3) | 18,9 | 22,9 | 4,0 | 21,4% |
 | Autres recettes fiscales nettes = (1) - (2) - (3) | 35,8 | 25,0 | -10,8 | -30,2% |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 Note bene : les remboursements et dégrèvements d’impôts d’État excluent les remboursements et dégrèvements sur la TVA, l’IR, l’IS et la TICPE.
 
@@ -883,10 +863,8 @@ Le produit de l’impôt sur le revenu a progressé de 2,3 Md€ par rapport à 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-##### Tableau n° 11 : mesures nouvelles relatives à l’IR net en 2020 (Md€)
-
 <!-- tableau id=p030-t192 pages=30 -->
-Tableau n° 11 :  mesures nouvelles relatives à l’IR net en 2020 (Md€)
+- **Titre** : Tableau n° 11 :  mesures nouvelles relatives à l’IR net en 2020 (Md€)
 
 |  | Mesures | Montant |
 | --- | --- | --- |
@@ -899,9 +877,9 @@ Tableau n° 11 :  mesures nouvelles relatives à l’IR net en 2020 (Md€)
 | Imposition des revenus au PFU |  | -0,1 |
 | Autres |  | -0,3 |
 | Total |  | 1,3 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 Les deux principales mesures nouvelles se compensent. D’une part, l’enregistrement de onze mois de recettes en 2019 dû à l’entrée en vigueur du prélèvement à la source en 2019 a augmenté les recettes de 5,1 Md€ en 2020 par rapport à 2019. D’autre part, l’abaissement du taux de la première tranche du barème de 14 % à 11 %20 a contracté les recettes en 2020 d’un montant équivalent.
 
@@ -922,10 +900,8 @@ Le maintien d’une croissance spontanée de l’IR en dépit de la crise s’ex
 
 S’ils n’ont pas nécessairement été stables en 2020, d’autres impôts, assis sur le capital n’ont pas été affectés par la crise sanitaire.
 
-##### Tableau n° 12 : produit des impôts non affectés par la crise sanitaire (en Md€ sauf indication contraire)
-
 <!-- tableau id=p031-t262 pages=31 -->
-Tableau n° 12 :  produit des impôts non affectés par la crise sanitaire (en Md€ sauf indication contraire)
+- **Titre** : Tableau n° 12 :  produit des impôts non affectés par la crise sanitaire (en Md€ sauf indication contraire)
 
 |  | 2019 | 2020 | Évolution | Évolution › Md€ | Évolution › % |
 | --- | --- | --- | --- | --- | --- |
@@ -933,9 +909,9 @@ Tableau n° 12 :  produit des impôts non affectés par la crise sanitaire (en M
 | Prélèvement de solidarité | 10,6 | 10,8 |  | 0,1 | 1,2% |
 | Droits de donation | 3,0 | 2,5 |  | -0,5 | -17,0% |
 | Droits de succession | 12,3 | 12,6 |  | 0,3 | 2,5% |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 L’impôt sur la fortune immobilière, assis sur la valeur des biens immobiliers des assujettis au 1er janvier 2020 n’a, ainsi, que peu varié tandis que les droits de mutation à titre gratuit (donations et successions) assis sur la valeur du capital transmis ont varié mais pour des raisons indépendantes de la crise. La croissance des droits de succession (0,3 Md€) a été freinée par la réforme des crédits de paiement accordés par l’État (- 0,3 Md€) mais soutenue par la surmortalité observée en 2020 en raison de la pandémie de Covid 19. Le prélèvement de solidarité assis sur les revenus et plus-values du capital a, pour sa part, légèrement progressé.
 
@@ -975,15 +951,13 @@ Cour des comptes, Note d’analyse de l’exécution budgétaire 2019 Recettes f
 
 34 COUR DES COMPTES
 
-#### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2019
-
 <!-- tableau id=p034-t200 pages=34 -->
-Annexe n° 2 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2019
+- **Titre** : Annexe n° 2 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2019
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2019 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
 | 1 | (DB, DGFiP, DG Trésor) : Présenter, dans un document budgétaire (projet de loi de règlement, annexe Voies et moyens du projet de loi de finances), l’évolution du produit des impôts de l’année révolue en la décomposant entre évolution spontanée et mesures nouvelles en précisant l’impact de chacune des mesures (recommandation reformulée). | Recommandation mise en œuvre (tableau présenté dans l’exposé général des motifs du PLR 2019) | Le tableau de l’exposé général du PLR 2019 décompose certes la croissance des recettes fiscales entre croissance spontanée et mesures nouvelles, de périmètre et de transfert mais il ne détaille pas l’effet de chaque mesure. | Mise en œuvre incomplète |
 | 2 | (DB) : Faire apparaître le montant de TICPE net des remboursements et dégrèvements dans le tableau des recettes fiscales nettes (nouvelle recommandation). | Recommandation mise en œuvre | La recommandation a été mise en œuvre | Totalement mise en œuvre |
 
-* Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
+- **Note** : * Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
 <!-- /tableau -->

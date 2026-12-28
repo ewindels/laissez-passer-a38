@@ -119,10 +119,8 @@ Les dépenses de la mission outre-mer sont, pour la plupart, de titre 6 : 99,8 %
 
 La mission Outre-mer représente 12,7 % en AE et 11,9 % en CP de l’ensemble des dépenses de l’Etat consacré à l’outre-mer prévues dans le projet de loi de finances (PLF) pour 2011, y compris les dépenses fiscales.
 
-##### Part de la mission outre-mer dans les dépenses de l’Etat (en M€)
-
 <!-- tableau id=p009-t590 pages=9 -->
-Part de la mission outre-mer dans les dépenses de l’Etat (en M€)
+- **Titre** : Part de la mission outre-mer dans les dépenses de l’Etat (en M€)
 
 |  | Exécution 2010 › AE | Exécution 2010 › CP | LFI 2011 › AE | LFI 2011 › CP | PLF 2012 › AE | PLF 2012 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -138,9 +136,9 @@ Part de la mission outre-mer dans les dépenses de l’Etat (en M€)
 |  | Exécution 2010 › AE CP | LFI 2011 › AE CP | PLF 2012 › AE CP |
 | --- | --- | --- | --- |
 | dont dépenses fiscales | 3 194 | 3 339 | 2 958 |
-<!-- /tableau -->
 
-Sources : document de politique transversale (DPT) 2011 et 2012
+- **Source** : document de politique transversale (DPT) 2011 et 2012
+<!-- /tableau -->
 
 Pour le PLF 2012, les crédits de la mission Outre-mer représentent 15,8 % des AE et 15,2 % des CP des dépenses budgétaires pour l’outre-mer, ce qui la place au 2ème rang des missions contributrices, après la mission Enseignement scolaire. Pour les seuls crédits d’intervention, la mission Outre-mer représente 36 % des AE et 34 % du total des CP prévus, ce qui ce qui en fait la première mission contributrice.
 
@@ -154,10 +152,8 @@ La politique transversale de l’Etat outre-mer est portée par 89 programmes re
 
 ### CREDITS DE LA MISSION EN 2011
 
-##### Exécution des crédits en 2011 (en M€, en AE et CP)
-
 <!-- tableau id=p010-t548 pages=10 -->
-Exécution des crédits en 2011 (en M€, en AE et CP)
+- **Titre** : Exécution des crédits en 2011 (en M€, en AE et CP)
 
 | Programmes | + | LFI | Autorisations d'engagement (AE) | Autorisations d'engagement (AE) | Autorisations d'engagement (AE) › Crédits disponibles (a) | Autorisations d'engagement (AE) | Autorisations d'engagement (AE) › Dépenses nettes (b) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -273,10 +269,8 @@ Sur le programme 138 Emploi outre-mer, fin 2011, restent non consommés 39,55 M�
 
 ### C - LES DEPENSES DE L’EXERCICE
 
-##### Dépenses par titre sur le programme 123 (en M€)
-
 <!-- tableau id=p014-t577 pages=14-15 -->
-Dépenses par titre sur le programme 123 (en M€)
+- **Titre** : Dépenses par titre sur le programme 123 (en M€)
 
 |  |  | Exécution 2010 | Prévision 2011 (LFI) | Exécution 2011 |
 | --- | --- | --- | --- | --- |
@@ -298,10 +292,8 @@ Source: DEPAFI au 6 février 2012
 
 La baisse des dépenses sur le programme 123, entre 2010 et 2011, porte sur les crédits du titre 6 et du titre 5. La forte augmentation des dépenses de titre 3 (+137 M€ en AE et +47 M€ en CP) serait due à des erreurs d’imputation de dépenses d'aides au logement social.
 
-##### Dépenses par titre sur le programme 138 (en M€)
-
 <!-- tableau id=p015-t318 pages=15 -->
-Dépenses par titre sur le programme 138  (en M€)
+- **Titre** : Dépenses par titre sur le programme 138  (en M€)
 
 |  |  | Exécution 2010 | Prévision 2011 (LFI) | Exécution 2011 |
 | --- | --- | --- | --- | --- |
@@ -317,9 +309,9 @@ Dépenses par titre sur le programme 138  (en M€)
 |  | CP | 1 131,1 | 1 220,1 | 1 180,3 |
 |  | AE | 1 229,7 | 1 350,8 | 1 314,4 |
 | Total | CP | 1 222,2 | 1 330,5 | 1 283,7 |
-<!-- /tableau -->
 
-Source : DEPAFI au 6 février 2012
+- **Source** : DEPAFI au 6 février 2012
+<!-- /tableau -->
 
 L’augmentation des dépenses sur le programme 138 entre 2010 et 2011 est particulièrement nette pout celles de titre 5 : elle résulte des investissements importants réalisés en 2011 pour mettre en œuvre le plan SMA 6000, après une hausse déjà significative en 2010.
 
@@ -392,10 +384,8 @@ Le doublement des effectifs du service militaire adapté (passage en trois ans d
 
 ##### Effectifs en volontaires stagiaires et volontaires techniciens (en
 
-##### ETPT)
-
 <!-- tableau id=p018-t641 pages=18-19 -->
-ETPT)
+- **Titre** : ETPT)
 
 |  | Volontaires stagiaires | Volontaires techniciens | Total |
 | --- | --- | --- | --- |
@@ -412,7 +402,7 @@ Source : MIOMCTI
 L’augmentation des moyens, pour accompagner cet objectif « SMA 6000 » (+40,5 % en AE et +37,1 % en CP entre 2010 et 2011), s’opère sur les titres 2 et 5.
 
 <!-- tableau id=p019-t311 pages=19 -->
-b) L’opérateur LADOM Emplois de LADOM (en ETPT)
+- **Titre** : b) L’opérateur LADOM Emplois de LADOM (en ETPT)
 
 |  | LFI 2009 en ETP | LFI 2010 en ETP | LFI 2011 en ETP | PLF 2012 en ETP |
 | --- | --- | --- | --- | --- |
@@ -420,9 +410,9 @@ b) L’opérateur LADOM Emplois de LADOM (en ETPT)
 | Emplois hors plafond | 0 | 0 | 30 | 0 |
 | dont contrats aidés | 0 | 0 | 0 | 0 |
 | Total emplois | 126 | 124 | 152 | 150 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 Les emplois hors plafond prévus en 2011, considérés comme temporaires dans l’attente des GIP prévus par la réforme de la continuité territoriale, ont été consolidés dans le plafond d’emplois de l’opérateur car les fonctions assurées sont pérennes et que les GIP n’ont pas été créés, ce qui conduit LADOM a assurer directement les prestations auprès des publics concernées.
 
@@ -479,10 +469,8 @@ La Cour constate donc qu’un objectif, parmi les trois de la mission, demeure o
 
 #### 2 - L’analyse globale des résultats
 
-##### Résultats pour les objectifs de mission
-
 <!-- tableau id=p022-t216 pages=22 -->
-Résultats pour les objectifs de mission
+- **Titre** : Résultats pour les objectifs de mission
 
 | objectif | indicateur | Cible initiale › 2009 | Cible initiale › 2010 | Cible initiale › 2011 | 2009 | résultats | résultats › 2010 | résultats › 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -495,9 +483,9 @@ Résultats pour les objectifs de mission
 |  |  |  |  | > 90 |  | 91 | 90 | 89 |
 |  |  |  |  | >50 |  |  |  | 46,6 |
 |  |  |  |  |  |  | 38 | 42,5 |  |
-<!-- /tableau -->
 
-Source : DéGéOM
+- **Source** : DéGéOM
+<!-- /tableau -->
 
 Concernant le sous-indicateur 1 de l’indicateur 138-1.1., il est négatif depuis 2009. Ces mauvais résultats sont à relier aux difficultés particulières rencontrées par les départements d’outre-mer cette même année. Toutefois, la situation s’est améliorée en 2010 et 2011, le résultat passant de -2,06 à -1,3 point de pourcentage. Cela recouvre deux réalités différentes. En 2010, le chiffre est négatif car l’emploi salarié outre-mer diminue plus vite dans les secteurs aidés (-2.48 %) que dans l’ensemble des secteurs (-0.42 %). La réalisation 2011 est toujours négative, mais cette fois ci, parce que l’emploi salarié dans les secteurs aidés progresse (+0,7 %), mais moins vite que dans l’ensemble des secteurs (+2 %).
 
@@ -531,10 +519,8 @@ Les résultats de 2010 ont, selon le ministère, été pris en considération da
 
 #### 1 - L’exécution 2011 au regard du triennal 2009-2011
 
-##### Montants ouverts et exécutés en 2009, 2010, 2011 (Md€)
-
 <!-- tableau id=p024-t331 pages=24 -->
-Montants ouverts et exécutés en 2009, 2010, 2011 (Md€)
+- **Titre** : Montants ouverts et exécutés en 2009, 2010, 2011 (Md€)
 
 | Mission Outre-mer | Autorisations d'engagement (AE) › 2009 | Autorisations d'engagement (AE) › 2010 | Autorisations d'engagement (AE) › 2011 |
 | --- | --- | --- | --- |
@@ -553,9 +539,9 @@ Montants ouverts et exécutés en 2009, 2010, 2011 (Md€)
 | Ecart cumulé 2009-2011 |  |  | 0.988 |
 | Dépenses de la mission | 2,532 | 2,062 | 1,937 |
 | Ecart cumulé 2009-2011 - dépenses |  |  | 0,800 |
-<!-- /tableau -->
 
-Source: DéGéOM, données au 5 avril 2012
+- **Source** : DéGéOM, données au 5 avril 2012
+<!-- /tableau -->
 
 Les écarts non négligeables par rapport à la programmation pluriannuelle s’expliquent tant par les décisions du CIOM que par le plan de relance.
 
@@ -605,10 +591,8 @@ La mission Outre-mer est essentiellement composée de crédits d’intervention,
 
 #### 1 - Périmètre et nature du titre 6
 
-##### Montants (en M€) des crédits en titre 6
-
 <!-- tableau id=p026-t650 pages=26-27 -->
-Montants (en M€) des crédits en titre 6
+- **Titre** : Montants (en M€) des crédits en titre 6
 
 | Titre 6 | Prévision › AE | Prévision › CP | Exécution › AE | Exécution › CP |
 | --- | --- | --- | --- | --- |
@@ -672,7 +656,7 @@ Fonds exceptionnel d’investissement (6,4 M€ en 2011 - programme 123).
 − Les subventions aux associations et aux organismes de
 
 <!-- tableau id=p028-t593 pages=28-29 -->
-recherche (programme 123). Principaux dispositifs (dépenses supérieures à 20 M€) financés :
+- **Titre** : recherche (programme 123). Principaux dispositifs (dépenses supérieures à 20 M€) financés :
 
 | Programmes | Dispositifs | Bénéficiaires | Dépenses en 2011, en AE (M€) | Indicateur de rigidité (source ministère) |
 | --- | --- | --- | --- | --- |

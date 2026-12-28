@@ -275,7 +275,7 @@ La fréquentation des lieux culturels publics du spectacle vivant et des arts vi
 ##### Indicateur 1.1 : Fréquentation des lieux subventionnés
 
 <!-- tableau id=p012-t157 pages=12 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -328,7 +328,7 @@ La diffusion et la transmission du savoir relatif aux œuvres patrimoniales cons
 ##### Indicateur 2.1 : Fréquentation des institutions patrimoniales et architecturales (P175)
 
 <!-- tableau id=p013-t157 pages=13 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -375,7 +375,7 @@ Les actions d’EAC soutenues par le ministère bénéficient à un nombre crois
 ##### Indicateur 3.1 : Part des enfants scolarisés en école ou collège se voyant proposer une action EAC en temps scolaire (P361)
 
 <!-- tableau id=p014-t442 pages=14 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -694,7 +694,7 @@ Pour assurer la mission de protection du patrimoine, le ministère de la Culture
 #### 1.1 – Part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques
 
 <!-- tableau id=p027-t404 pages=27 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -727,7 +727,7 @@ L’indicateur 1.1 « Part des crédits de conservation préventive par rapport 
 #### 1.2 – Archéologie préventive : Proportion des dossiers d'aménagement reçus faisant l'objet d'un arrêté de prescription de diagnostic et/ou d'un arrêté de prescription de fouilles préventives
 
 <!-- tableau id=p028-t244 pages=28 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -769,7 +769,7 @@ L’indicateur 1.2 relatif à l’archéologie préventive permet de suivre les 
 #### 1.3 – Qualité de la maîtrise d'ouvrage État
 
 <!-- tableau id=p029-t178 pages=29 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -803,7 +803,7 @@ La diffusion et la transmission du savoir relatif aux œuvres patrimoniales cons
 #### 2.1 – Accessibilité des collections au public
 
 <!-- tableau id=p029-t713 pages=29 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -855,7 +855,7 @@ Le ministère de la Culture s’engage à accroître l’accessibilité du patri
 #### 2.2 – Taux de satisfaction du public des institutions et des sites patrimoniaux
 
 <!-- tableau id=p030-t725 pages=30 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -896,7 +896,7 @@ Le ministère de la Culture réaffirme sa volonté d’élargir les sources d’
 #### 3.1 – Effet de levier de la participation financière de l’État dans les travaux de restauration des monuments historiques qui ne lui appartiennent pas
 
 <!-- tableau id=p031-t626 pages=31 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -929,7 +929,7 @@ S’agissant des travaux de restauration des monuments historiques, il convient 
 #### 3.2 – Taux de ressources propres des institutions patrimoniales et architecturales
 
 <!-- tableau id=p032-t366 pages=32 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -994,10 +994,8 @@ Le ministère s’engage également à encourager le développement des ressourc
 
 ##### PRESENTATION DES CREDITS PAR ACTION ET TITRE POUR 2026 ET 2027
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p034-t267 pages=34 lignes="LFI 2026|PLF 2027" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1017,10 +1015,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 578 021 688 | 272 083 960 | 236 593 812 | 2 608 621 | 1 089 308 081 | 21 700 000 |
 <!-- /tableau -->
 
-##### CREDITS DE PAIEMENTS
-
 <!-- tableau id=p034-t508 pages=34 lignes="LFI 2026|PLF 2027" -->
-CREDITS DE PAIEMENTS
+- **Titre** : CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1043,10 +1039,8 @@ CREDITS DE PAIEMENTS
 <!-- p. 35 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 35 -->
 
-##### PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
-
 <!-- tableau id=p035-t236 pages=35 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1072,10 +1066,8 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 | + | Prévision indicative 2029 | 1 297 177 961 |  | 1 307 188 774 |  |
 <!-- /tableau -->
 
-##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
-
 <!-- tableau id=p035-t625 pages=35-36 lignes="LFI 2026|PLF 2027" -->
-PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -1111,10 +1103,8 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
 <!-- p. 37 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 37 -->
 
-##### RESSOURCES AFFECTEES NON PLAFONNEES
-
 <!-- tableau id=p037-t236 pages=37 -->
-RESSOURCES AFFECTEES NON PLAFONNEES
+- **Titre** : RESSOURCES AFFECTEES NON PLAFONNEES
 
 | Taxe | Bénéficiaire | Prévision de rendement 2026 | Prévision de rendement 2027 |
 | --- | --- | --- | --- |
@@ -1144,10 +1134,9 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 
 Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc ») en 2027, le montant pris en compte dans le total 2027 correspond au dernier chiffrage connu (montant 2026 ou 2025) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-##### DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (12)
-
-<!-- tableau id=p038-t427 pages=38-39 unite="(en millions d'euros)" -->
-DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (12)
+<!-- tableau id=p038-t427 pages=38-39 -->
+- **Titre** : DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (12)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
@@ -1176,10 +1165,8 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (12)
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p040-t254 pages=40 -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1194,10 +1181,8 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (12)
 
 ##### ÉVOLUTION DU PERIMETRE DU PROGRAMME
 
-##### TRANSFERTS EN CREDITS
-
 <!-- tableau id=p040-t535 pages=40 -->
-TRANSFERTS EN CREDITS
+- **Titre** : TRANSFERTS EN CREDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1217,10 +1202,8 @@ TRANSFERTS EN CREDITS
 <!-- p. 41 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
-##### TRANSFERTS EN ETPT
-
 <!-- tableau id=p041-t136 pages=41 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -1250,7 +1233,7 @@ Dans le cadre de la réouverture du Palais de la Découverte en 2027, un transfe
 ##### CONTRATS DE PROJETS ÉTAT-REGION (CPER)
 
 <!-- tableau id=p042-t246 pages=42 -->
-Génération 2015-2020
+- **Titre** : Génération 2015-2020
 
 | Action / Opérateur | Rappel du montant contractualisé | Autorisations d'engagement réalisées en 2015-2020 | Crédits de paiement réalisés au 31/12/2026 | Crédits de paiement demandés pour 2027 | CP sur engagements à couvrir après 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -1263,7 +1246,7 @@ Génération 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p042-t463 pages=42 -->
-Génération 2021-2027
+- **Titre** : Génération 2021-2027
 
 | Action / Opérateur | Rappel du montant contractualisé | Autorisations d'engagement engagées au 31/12/2026 | Crédits de paiement réalisés au 31/12/2026 | Autorisations d'engagement demandées pour 2027 | Crédits de paiement demandés pour 2027 | CP sur engagements à couvrir après 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1274,7 +1257,7 @@ Génération 2021-2027
 <!-- /tableau -->
 
 <!-- tableau id=p042-t621 pages=42 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | Génération | CP demandés pour 2027 | CP sur engagements à couvrir après 2027 |
 | --- | --- | --- |
@@ -1288,20 +1271,16 @@ Total des crédits de paiement pour ce programme
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES A PAYER AU 31/12/2026
-
 <!-- tableau id=p043-t198 pages=43 -->
-ESTIMATION DES RESTES A PAYER AU 31/12/2026
+- **Titre** : ESTIMATION DES RESTES A PAYER AU 31/12/2026
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 (RAP 2025) | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 y.c. travaux de fin de gestion postérieurs au RAP 2025 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2026 |
 | --- | --- | --- | --- | --- |
 | 1 019 269 314 | 0 | 1 133 620 532 | 1 169 565 380 | 983 324 466 |
 <!-- /tableau -->
 
-##### ÉCHEANCIER DES CP A OUVRIR
-
 <!-- tableau id=p043-t314 pages=43 -->
-ÉCHEANCIER DES CP A OUVRIR
+- **Titre** : ÉCHEANCIER DES CP A OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au | CP 2027 › CP demandés sur AE antérieures à 2027 › CP PLF › CP FdC et AdP |  | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2027 | CP 2029 › Estimation des CP 2029 sur AE antérieures à 2027 | CP au-delà de 2029 › Estimation des CP au-delà de 2029 sur AE antérieures à 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -1324,10 +1303,8 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2026
 
 #### ACTION (39,4 %)
 
-#### 01 – Monuments Historiques et patrimoine monumental
-
 <!-- tableau id=p044-t213 pages=44 -->
-01 – Monuments Historiques et patrimoine monumental
+- **Titre** : 01 – Monuments Historiques et patrimoine monumental
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1483,10 +1460,8 @@ Ces dépenses de dotation en fonds propres destinées aux dépenses d’investis
 
 #### ACTION (4,0 %)
 
-#### 02 – Architecture et sites patrimoniaux
-
 <!-- tableau id=p049-t172 pages=49 -->
-02 – Architecture et sites patrimoniaux
+- **Titre** : 02 – Architecture et sites patrimoniaux
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1589,10 +1564,8 @@ Les crédits d’intervention de l’État sont également complétés par la mi
 
 #### ACTION (37,1 %)
 
-#### 03 – Patrimoine des musées de France
-
 <!-- tableau id=p053-t172 pages=53 -->
-03 – Patrimoine des musées de France
+- **Titre** : 03 – Patrimoine des musées de France
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1754,10 +1727,8 @@ Par ailleurs, ces subventions permettent également de soutenir les musées terr
 
 #### ACTION (3,3 %)
 
-#### 04 – Patrimoine archivistique
-
 <!-- tableau id=p058-t604 pages=58 -->
-04 – Patrimoine archivistique
+- **Titre** : 04 – Patrimoine archivistique
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1863,10 +1834,8 @@ Les dépenses d’intervention s’élèvent à 8,2 M€ en AE et CP.
 
 #### ACTION (0,9 %)
 
-#### 08 – Acquisition et enrichissement des collections publiques
-
 <!-- tableau id=p062-t172 pages=62 -->
-08 – Acquisition et enrichissement des collections publiques
+- **Titre** : 08 – Acquisition et enrichissement des collections publiques
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -1951,10 +1920,8 @@ Les dépenses d’intervention s’élèvent à 4,5 M€ en AE et CP et permette
 
 #### ACTION (15,3 %)
 
-#### 09 – Patrimoine archéologique
-
 <!-- tableau id=p065-t172 pages=65 -->
-09 – Patrimoine archéologique
+- **Titre** : 09 – Patrimoine archéologique
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -2044,10 +2011,8 @@ Ces crédits permettent également à la sous-direction de l’archéologie de s
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
-
 <!-- tableau id=p068-t199 pages=68-69 -->
-RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
+- **Titre** : RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
 | Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2116,10 +2081,8 @@ RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
-
 <!-- tableau id=p069-t504 pages=69-70 -->
-EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes (1) | LFI 2026 › ETPT rémunérés par ce programme (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes (1) | PLF 2027 › ETPT rémunérés par ce programme (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2027 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2149,10 +2112,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
-##### SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
-
 <!-- tableau id=p070-t400 pages=70 -->
-SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
+- **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -2214,10 +2175,9 @@ La stratégie de diversification des publics reposera également sur le dévelop
 
 L’année 2027 devrait par ailleurs être marquée par la mise en œuvre de la refonte du parcours permanent de la Cité, qui constitue l’un des principaux projets structurants de l’établissement. Cette transformation, appuyée par des dispositifs de réalité augmentée issus de l’appel à projets du programme d’investissements d’avenir (PIA4), devrait constituer un héritage durable. En outre, l’établissement poursuivra le développement de l’itinérance de ses expositions afin de contribuer à la diffusion de la culture architecturale sur l’ensemble du territoire national. Dans le cadre de la mise en œuvre de la stratégie nationale pour l’architecture, il organisera une grande consultation citoyenne autour de l’architecture. Une attention particulière continuera d’être portée aux territoires ruraux à travers la conclusion de nouveaux partenariats, l’organisation de résidences d’architectes et la tenue de conférences dédiées aux enjeux de transformation des territoires. Les programmes à destination des étudiants et des jeunes professionnels seront également consolidés. Enfin, l’année 2027 sera consacrée à la poursuite des efforts de modernisation de l’établissement et à l’amélioration de sa performance de gestion, sur les plans financier, juridique, social et opérationnel. Plusieurs opérations majeures inscrites au PPI devraient être engagées ou menées à leur terme.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p072-t641 pages=72-73 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p072-t641 pages=72-73 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2242,7 +2202,9 @@ La subvention pour charges d’investissement est de 5 835 k€ en AE et 2 030 k
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p073-t368 pages=73 unite="(en ETPT)" -->
+<!-- tableau id=p073-t368 pages=73 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 135 | 137 |
@@ -2292,10 +2254,9 @@ En 2027, des opérations de grande ampleur vont être poursuivies et lancées, n
 <!-- p. 75 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 75 -->
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p075-t151 pages=75 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p075-t151 pages=75 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2323,7 +2284,9 @@ La subvention pour charges d’investissement (SCI) s’élève à 34 159 k€ e
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p075-t619 pages=75 unite="(en ETPT)" -->
+<!-- tableau id=p075-t619 pages=75 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 1 553 | 1 517 |
@@ -2382,10 +2345,9 @@ Outre le volet technique des travaux, le projet Pompidou 2030 comprend égalemen
 
 Parallèlement, les travaux du projet du nouveau pôle d’accueil des réserves du Centre Pompidou à Massy sont en voie de finalisation. Le « Centre Pompidou Francilien – Fabrique de l’Art » accueillera fin 2026, au sein d’un bâtiment de 25 000 m², les réserves mutualisées du musée national d’art moderne et du musée national Picasso-Paris ainsi qu’un espace culturel de 2 500 m².
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p077-t616 pages=77 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p077-t616 pages=77 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2410,7 +2372,9 @@ La subvention pour charges d’investissement (SCI) s’élève à 6 790 k€ en
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p078-t292 pages=78 unite="(en ETPT)" -->
+<!-- tableau id=p078-t292 pages=78 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 945 | 932 |
@@ -2455,10 +2419,9 @@ Enfin, dans la continuité de la restitution à la République du Bénin fin 202
 <!-- p. 80 -->
 <!-- entete-page: 80 PLF – PAP – Budget général / Budget annexe -->
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p080-t151 pages=80 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p080-t151 pages=80 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2485,7 +2448,9 @@ La subvention pour charges d’investissement en PLF 207 du P175 est en reconduc
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p080-t572 pages=80 unite="(en ETPT)" -->
+<!-- tableau id=p080-t572 pages=80 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 246 | 245 |
@@ -2522,10 +2487,9 @@ En lien avec une des recommandations de la Cour des Comptes, le Premier ministre
 <!-- p. 82 -->
 <!-- entete-page: 82 PLF – PAP – Budget général / Budget annexe -->
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p082-t204 pages=82 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p082-t204 pages=82 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2545,7 +2509,9 @@ Une dotation de 1 000 k€ du ministère de la culture et de 1 000 k€ du minis
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p082-t542 pages=82 unite="(en ETPT)" -->
+<!-- tableau id=p082-t542 pages=82 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 19 | 16 |
@@ -2594,10 +2560,9 @@ Cette nouvelle saison sera aussi l’occasion de redynamiser un agenda d’évè
 
 Un audit patrimonial et un plan pluriannuel d’investissement (PPI) ont été présentés par l’architecte en chef des monuments historiques en 2022 à l’établissement et à ses tutelles ministérielles. Ce PPI prévoit un ensemble de travaux sur 25 ans, dont les plus immédiats ont été confiés à l’OPPIC. Après une phase d’études préalables, l’établissement a lancé en 2025 la remise en état des couvertures du Palais, les travaux doivent se poursuivre jusqu’en novembre 2026. Les prochains travaux urgents et immédiats concernent les espaces techniques de l’Aquarium tropical prévus à partir de 2027 pour une durée de 33 mois. Les études de maîtrise d’œuvre ont été initiées en janvier 2026 pour une durée de 11 mois. Enfin, l’attribution des crédits du fonds de sûreté permettra à l’établissement d’accélérer la mise en œuvre de son schéma directeur sécurité-sûreté en 2026.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p084-t331 pages=84 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p084-t331 pages=84 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2629,7 +2594,9 @@ La subvention pour charges d’investissement (SCI) s’élève à 5 333 k€ en
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p085-t172 pages=85 unite="(en ETPT)" -->
+<!-- tableau id=p085-t172 pages=85 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 79 | 75 |
@@ -2681,10 +2648,9 @@ Enfin, la cathédrale et ses environs fédérant de nombreux acteurs (notamment 
 <!-- p. 87 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 87 -->
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p087-t178 pages=87 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p087-t178 pages=87 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2704,7 +2670,9 @@ Pour le PLF 2027, la subvention pour charges de service public est en légère a
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p087-t490 pages=87 unite="(en ETPT)" -->
+<!-- tableau id=p087-t490 pages=87 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 34 | 30 |
@@ -2769,10 +2737,9 @@ Le schéma directeur de rénovation du château de Versailles, entré en novembr
 <!-- p. 90 -->
 <!-- entete-page: 90 PLF – PAP – Budget général / Budget annexe -->
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p090-t151 pages=90 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p090-t151 pages=90 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2794,7 +2761,9 @@ La subvention pour charges d’investissement augmente de 7 675 k€ en AE et de
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p090-t528 pages=90 unite="(en ETPT)" -->
+<!-- tableau id=p090-t528 pages=90 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 1 029 | 945 |
@@ -2837,10 +2806,9 @@ Le château de Fontainebleau déploiera en 2027 une programmation culturelle ric
 <!-- p. 92 -->
 <!-- entete-page: 92 PLF – PAP – Budget général / Budget annexe -->
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p092-t151 pages=92 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p092-t151 pages=92 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2862,7 +2830,9 @@ La subvention d’investissement spécifique au schéma directeur s’éteint en
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p092-t515 pages=92 unite="(en ETPT)" -->
+<!-- tableau id=p092-t515 pages=92 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 12 | 8 |
@@ -2908,10 +2878,9 @@ Les enjeux de l’année 2027 s’articuleront en particulier autour des enjeux 
 <!-- p. 94 -->
 <!-- entete-page: 94 PLF – PAP – Budget général / Budget annexe -->
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p094-t151 pages=94 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p094-t151 pages=94 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -2936,7 +2905,9 @@ Pour le PLF 2027, les subventions pour charges de service public et pour charges
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p094-t533 pages=94 unite="(en ETPT)" -->
+<!-- tableau id=p094-t533 pages=94 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 2 043 | 2 037 |
@@ -2981,10 +2952,9 @@ En 2025, l’établissement a accueilli près de 1,4 millions de visiteurs (cont
 
 Le musée présentera en 2026-2027 notamment les expositions « Manger les images » et « Paysans », en continuant à programmer de grands évènements récurrents invitant le public à réfléchir et à débattre autour de grands sujets contemporains. Le Mucem poursuivra sa politique d’acquisitions, permettant de compléter les collections nationales notamment dans leur volet méditerranéen.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p096-t229 pages=96 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p096-t229 pages=96 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3006,7 +2976,9 @@ La subvention pour charges d’investissement pour le PLF 2027 est en reconducti
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p096-t568 pages=96 unite="(en ETPT)" -->
+<!-- tableau id=p096-t568 pages=96 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 83 | 63 |
@@ -3052,10 +3024,9 @@ L’EPMO-VGE poursuivra en 2027 les travaux d’aménagement du centre de ressou
 
 L’EPMO-VGE continuera en outre de se montrer proactif en matière de responsabilité sociétale en poursuivant les efforts entrepris en termes de développement durable et de sobriété énergétique ou pour la promotion de l’égalité, la lutte contre toutes les formes de discrimination, et les actions en faveur de l’inclusion.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p098-t256 pages=98 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p098-t256 pages=98 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3077,7 +3048,9 @@ L’établissement participe aux efforts de maîtrise des dépenses publiques pa
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p098-t634 pages=98 unite="(en ETPT)" -->
+<!-- tableau id=p098-t634 pages=98 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 697 | 672 |
@@ -3127,10 +3100,9 @@ Les travaux réalisés dans le cadre du fonds de sûreté seront en partie mené
 
 Enfin, l’association maintiendra sa démarche de renforcement des ressources propres et de maîtrise des charges de fonctionnement.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p100-t256 pages=100 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p100-t256 pages=100 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3150,7 +3122,9 @@ Pour le PLF 2027, la subvention pour charges de service public et la subvention 
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p100-t568 pages=100 unite="(en ETPT)" -->
+<!-- tableau id=p100-t568 pages=100 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 262 | 261 |
@@ -3191,10 +3165,9 @@ Le musée du Louvre poursuivra les actions engagées pour renforcer la sûreté 
 <!-- p. 102 -->
 <!-- entete-page: 102 PLF – PAP – Budget général / Budget annexe -->
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p102-t151 pages=102 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p102-t151 pages=102 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3216,7 +3189,9 @@ La subvention pour charges d’investissement dédiée au schéma directeur de l
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p102-t540 pages=102 unite="(en ETPT)" -->
+<!-- tableau id=p102-t540 pages=102 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 2 020 | 1 970 |
@@ -3255,10 +3230,9 @@ En termes d’investissement, l’année 2027 sera marquée par la poursuite des
 <!-- p. 104 -->
 <!-- entete-page: 104 PLF – PAP – Budget général / Budget annexe -->
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p104-t217 pages=104 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p104-t217 pages=104 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3280,7 +3254,9 @@ La subvention d’investissement spécifique du plan pluriannuel d’investissem
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p104-t594 pages=104 unite="(en ETPT)" -->
+<!-- tableau id=p104-t594 pages=104 -->
+- **Unité** : (en ETPT)
+
 | Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | LFI 2026 (1) › 50 50 | PLF 2027 › 56 56 |
 | --- | --- | --- |
 | Autres emplois en fonction dans l’opérateur : | 116 | 115 |
@@ -3314,10 +3290,9 @@ En matière immobilière, la préparation des opérations nécessaires au retour
 
 Enfin, le renforcement du pilotage de l’établissement et de ses fonctions supports se poursuit. L’établissement public prépare l’actualisation de son schéma pluriannuel de stratégie immobilière et l’élaboration de son contrat d’objectifs et de performance.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p105-t727 pages=105-106 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p105-t727 pages=105-106 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3342,7 +3317,9 @@ La subvention pour charges d’investissement est en reconduction par rapport à
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p106-t467 pages=106 unite="(en ETPT)" -->
+<!-- tableau id=p106-t467 pages=106 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 9 | 7 |
@@ -3386,10 +3363,9 @@ La programmation culturelle envisagée pour 2027 poursuit le travail de récepti
 <!-- p. 108 -->
 <!-- entete-page: 108 PLF – PAP – Budget général / Budget annexe -->
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p108-t151 pages=108 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p108-t151 pages=108 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3411,7 +3387,9 @@ La subvention pour charges d’investissement pour le PLF 2027 est en reconducti
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p108-t490 pages=108 unite="(en ETPT)" -->
+<!-- tableau id=p108-t490 pages=108 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 67 | 54 |
@@ -3485,10 +3463,9 @@ Par ailleurs, sous l’impulsion de son président, le Grand Palais propose une 
 
 Le GPRmn poursuivra par ailleurs la programmation d’expositions au musée du Luxembourg grâce au prolongement de la concession jusqu’en 2028. Outre ses missions de services publics, l’établissement s’emploie à renforcer le modèle de ses activités commerciales (exploitation de la nef du Grand Palais rénové, développement des librairies-boutiques, etc.) et poursuivra en 2027 sa politique de maîtrise des dépenses.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p110-t477 pages=110 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p110-t477 pages=110 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -3515,7 +3492,9 @@ Un transfert de crédits en gestion est réalisé d’Universcience (P361) vers 
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p111-t187 pages=111 unite="(en ETPT)" -->
+<!-- tableau id=p111-t187 pages=111 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 1 008 | 892 |
@@ -3633,7 +3612,7 @@ Le ministère de la Culture favorise la création et la production de nouvelles 
 #### 1.1 – Place de la création dans la programmation des structures de production subventionnées
 
 <!-- tableau id=p117-t417 pages=117 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3672,7 +3651,7 @@ Les indicateurs présentés mesurent l’équilibre financier des principaux op�
 #### 2.1 – Équilibre financier des structures
 
 <!-- tableau id=p118-t296 pages=118 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3712,7 +3691,7 @@ La cible retenue pour la part des fonctions support (<55 %) reste stable pour la
 #### 2.2 – Promotion de l'emploi artistique
 
 <!-- tableau id=p119-t178 pages=119 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3756,7 +3735,7 @@ La France est aujourd’hui bien équipée en lieux de diffusion. En partenariat
 #### 3.1 – Effort d'irrigation territoriale
 
 <!-- tableau id=p120-t191 pages=120 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3799,7 +3778,7 @@ Pour les FRAC, la réduction de la part « hors les murs » s’explique par l�
 #### 3.2 – Allongement de la diffusion des spectacles
 
 <!-- tableau id=p120-t745 pages=120 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3834,10 +3813,8 @@ La progression plus modérée mais constante des cibles (de >3,2 à >3,6 représ
 
 ##### PRESENTATION DES CREDITS PAR ACTION ET TITRE POUR 2026 ET 2027
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p122-t267 pages=122 lignes="LFI 2026|PLF 2027" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3851,10 +3828,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 344 137 862 | 109 407 690 | 565 686 092 | 1 019 231 644 | 0 |
 <!-- /tableau -->
 
-##### CREDITS DE PAIEMENTS
-
 <!-- tableau id=p122-t441 pages=122 lignes="LFI 2026|PLF 2027" -->
-CREDITS DE PAIEMENTS
+- **Titre** : CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3871,10 +3846,8 @@ CREDITS DE PAIEMENTS
 <!-- p. 123 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 123 -->
 
-##### PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
-
 <!-- tableau id=p123-t236 pages=123 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -3896,10 +3869,8 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 | + | Prévision indicative 2029 | 1 076 661 441 |  | 1 037 674 079 |  |
 <!-- /tableau -->
 
-##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
-
 <!-- tableau id=p123-t587 pages=123-124 lignes="LFI 2026|PLF 2027" -->
-PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -3930,10 +3901,8 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
 <!-- p. 124 -->
 <!-- entete-page: 124 PLF – PAP – Budget général / Budget annexe -->
 
-##### TAXES AFFECTEES PLAFONNEES
-
 <!-- tableau id=p124-t361 pages=124 -->
-TAXES AFFECTEES PLAFONNEES
+- **Titre** : TAXES AFFECTEES PLAFONNEES
 
 | Taxe | Bénéficiaire | Plafond 2026 | Plafond 2027 |
 | --- | --- | --- | --- |
@@ -3961,10 +3930,9 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 
 Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc ») en 2027, le montant pris en compte dans le total 2027 correspond au dernier chiffrage connu (montant 2026 ou 2025) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-##### DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (12)
-
-<!-- tableau id=p125-t427 pages=125-126 unite="(en millions d'euros)" -->
-DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (12)
+<!-- tableau id=p125-t427 pages=125-126 -->
+- **Titre** : DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (12)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
@@ -3986,10 +3954,9 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (12)
 <!-- p. 126 -->
 <!-- entete-page: 126 PLF – PAP – Budget général / Budget annexe -->
 
-##### DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (4)
-
-<!-- tableau id=p126-t673 pages=126-127 unite="(en millions d'euros)" -->
-DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (4)
+<!-- tableau id=p126-t673 pages=126-127 -->
+- **Titre** : DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (4)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | + | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- | --- |
@@ -4010,10 +3977,8 @@ DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (4)
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p128-t254 pages=128 -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4025,10 +3990,8 @@ DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (4)
 
 ##### ÉVOLUTION DU PERIMETRE DU PROGRAMME
 
-##### TRANSFERTS EN CREDITS
-
 <!-- tableau id=p128-t502 pages=128 -->
-TRANSFERTS EN CREDITS
+- **Titre** : TRANSFERTS EN CREDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4057,7 +4020,7 @@ Le solde des transferts concernant le programme 131 « Création » s’élève 
 ##### CONTRATS DE PROJETS ÉTAT-REGION (CPER)
 
 <!-- tableau id=p129-t246 pages=129 -->
-Génération 2015-2020
+- **Titre** : Génération 2015-2020
 
 | Action / Opérateur | Rappel du montant contractualisé | Autorisations d'engagement réalisées en 2015-2020 | Crédits de paiement réalisés au 31/12/2026 | Crédits de paiement demandés pour 2027 | CP sur engagements à couvrir après 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -4067,7 +4030,7 @@ Génération 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p129-t425 pages=129 -->
-Génération 2021-2027
+- **Titre** : Génération 2021-2027
 
 | Action / Opérateur | Rappel du montant contractualisé | Autorisations d'engagement engagées au 31/12/2026 | Crédits de paiement réalisés au 31/12/2026 | Autorisations d'engagement demandées pour 2027 | Crédits de paiement demandés pour 2027 | CP sur engagements à couvrir après 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4077,7 +4040,7 @@ Génération 2021-2027
 <!-- /tableau -->
 
 <!-- tableau id=p129-t585 pages=129 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | Génération | CP demandés pour 2027 | CP sur engagements à couvrir après 2027 |
 | --- | --- | --- |
@@ -4100,7 +4063,7 @@ Sur l’action 02 : 1,46 M€ en AE et 0,58 M€ en CP financeront la réhabilit
 ##### CONTRAT DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
 <!-- tableau id=p130-t264 pages=130 -->
-Contrat de convergence et de transformation 2019-2022
+- **Titre** : Contrat de convergence et de transformation 2019-2022
 
 | Action / Opérateur | Rappel du montant contractualisé | Consommation au 31/12/2026 › Autorisations d'engagement | Consommation au 31/12/2026 › Crédits de paiement | Prévision 2027 › Autorisations d'engagement | Prévision 2027 › Crédits de paiement | 2028 et après › CP sur engagements à couvrir |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4113,7 +4076,7 @@ Contrat de convergence et de transformation 2019-2022
 <!-- /tableau -->
 
 <!-- tableau id=p130-t475 pages=130 -->
-Contrat de convergence et de transformation 2024-2027
+- **Titre** : Contrat de convergence et de transformation 2024-2027
 
 | Action / Opérateur | Rappel du montant contractualisé | Consommation au 31/12/2026 › Autorisations d'engagement | Consommation au 31/12/2026 › Crédits de paiement | Prévision 2027 › Autorisations d'engagement | Prévision 2027 › Crédits de paiement | 2028 et après › CP sur engagements à couvrir |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4140,20 +4103,16 @@ Des CP sont à prévoir pour la Guadeloupe s’agissant des travaux du Centre r�
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES A PAYER AU 31/12/2026
-
 <!-- tableau id=p131-t275 pages=131 -->
-ESTIMATION DES RESTES A PAYER AU 31/12/2026
+- **Titre** : ESTIMATION DES RESTES A PAYER AU 31/12/2026
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 (RAP 2025) | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 y.c. travaux de fin de gestion postérieurs au RAP 2025 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2026 |
 | --- | --- | --- | --- | --- |
 | 139 504 141 | 0 | 1 051 671 853 | 983 614 006 | 157 959 191 |
 <!-- /tableau -->
 
-##### ÉCHEANCIER DES CP A OUVRIR
-
 <!-- tableau id=p131-t391 pages=131 -->
-ÉCHEANCIER DES CP A OUVRIR
+- **Titre** : ÉCHEANCIER DES CP A OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2026 | CP 2027 › CP demandés sur AE antérieures à 2027 CP PLF CP FdC et AdP | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2027 | CP 2029 › Estimation des CP 2029 sur AE antérieures à 2027 | CP au-delà de 2029 › Estimation des CP au-delà de 2029 sur AE antérieures à 2027 |
 | --- | --- | --- | --- | --- |
@@ -4165,10 +4124,8 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2026
 | Totaux | 962 958 529 | 87 815 182 | 68 650 310 | 57 766 814 |
 <!-- /tableau -->
 
-##### CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2027
-
 <!-- tableau id=p131-t622 pages=131 -->
-CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2027
+- **Titre** : CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2027
 
 | CP 2027 demandés sur AE nouvelles en 2027 / AE 2027 | CP 2028 sur AE nouvelles en 2027 / AE 2027 | CP 2029 sur AE nouvelles en 2027 / AE 2027 | CP au-delà de 2029 sur AE nouvelles en 2027 / AE 2027 |
 | --- | --- | --- | --- |
@@ -4182,10 +4139,8 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2027
 
 #### ACTION (78,2 %)
 
-#### 01 – Soutien à la création, à la production et à la diffusion du spectacle vivant
-
 <!-- tableau id=p132-t213 pages=132 -->
-01 – Soutien à la création, à la production et à la diffusion du spectacle vivant
+- **Titre** : 01 – Soutien à la création, à la production et à la diffusion du spectacle vivant
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -4229,7 +4184,7 @@ Les dépenses d’investissement s’élèvent à 85 M€ en AE et 27 M€ en CP
 ###### Dépenses pour immobilisations corporelles de l’État
 
 <!-- tableau id=p133-t460 pages=133 -->
-Les dépenses d’investissement spécifique s’élèvent à 71,39 M€ en AE et 13,4 M€ en CP. Ces crédits sont destinés à financer les opérations suivantes :
+- **Titre** : Les dépenses d’investissement spécifique s’élèvent à 71,39 M€ en AE et 13,4 M€ en CP. Ces crédits sont destinés à financer les opérations suivantes :
 
 | Projets | AE | CP |
 | --- | --- | --- |
@@ -4262,10 +4217,8 @@ Les dépenses d’investissement courant s’élèvent à 13,63 M€ en AE et en
 
 Ces crédits ont pour objectif de renforcer les moyens des équipes artistiques sous la forme d’aides aux projets et de conventionnements pluriannuels. Ils permettent également de soutenir les structures de création, de production et de diffusion situées sur l’ensemble du territoire hexagonal et ultramarin, qu’elles soient dédiées au théâtre, au cirque, aux arts de la rue, à la marionnette, à la musique, à la danse ou qu’elles pratiquent une programmation pluridisciplinaire. En 2027, les crédits s’établissent à 435,76 M€ en AE et 433,90 M€ en CP.
 
-##### A/ catégorie de crédits
-
 <!-- tableau id=p134-t320 pages=134 -->
-A/ catégorie de crédits
+- **Titre** : A/ catégorie de crédits
 
 | Catégorie | AE | CP |
 | --- | --- | --- |
@@ -4294,10 +4247,8 @@ Ils sont versés aux collectivités territoriales ou à des structures exploité
 
 Les transferts aux autres collectivités concernent principalement le soutien apporté aux structures à statut associatif. Elles représentent la grande majorité des dépenses d’intervention de l’action 1, à travers les subventions versées aux équipes artistiques et aux institutions culturelles relevant de ce statut juridique.
 
-##### B/ Présentation par administration concernée et nature de crédits
-
 <!-- tableau id=p134-t762 pages=134-135 -->
-B/ Présentation par administration concernée et nature de crédits
+- **Titre** : B/ Présentation par administration concernée et nature de crédits
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -4318,7 +4269,7 @@ Le programme 131 poursuit la déconcentration de ses crédits, 1,45 M€ en AE e
 ##### 1) Crédits centraux – intervention – fonctionnement : 53,12 M€ en AE et en CP
 
 <!-- tableau id=p135-t289 pages=135 -->
-Les différents dispositifs de soutien au spectacle vivant du ministère, soutenus sur crédits centraux d’intervention sont les suivants :
+- **Titre** : Les différents dispositifs de soutien au spectacle vivant du ministère, soutenus sur crédits centraux d’intervention sont les suivants :
 
 |  | AE=CP |
 | --- | --- |
@@ -4372,7 +4323,7 @@ Restent principalement financés en administration centrale les festivals d’en
 ##### 2) Crédits centraux – intervention – investissement : 4,52 M€ en AE et en CP
 
 <!-- tableau id=p136-t478 pages=136 -->
-Les prévisions de dépenses d’intervention sur crédits centraux dédiées aux opérations d’investissement se répartissent de la façon suivante :
+- **Titre** : Les prévisions de dépenses d’intervention sur crédits centraux dédiées aux opérations d’investissement se répartissent de la façon suivante :
 
 | Projets | AE | CP |
 | --- | --- | --- |
@@ -4441,10 +4392,8 @@ Ces crédits permettront de financer des opérations telles que l’acquisition 
 
 #### ACTION (14,9 %)
 
-#### 02 – Soutien à la création, à la production et à la diffusion des arts visuels
-
 <!-- tableau id=p139-t408 pages=139 -->
-02 – Soutien à la création, à la production et à la diffusion des arts visuels
+- **Titre** : 02 – Soutien à la création, à la production et à la diffusion des arts visuels
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -4495,7 +4444,7 @@ Les dépenses d’investissement s’élèvent à 24,4 M€ en AE et 29,9 M€ e
 ###### Dépenses pour immobilisations corporelles de l’État
 
 <!-- tableau id=p141-t166 pages=141 -->
-Les dépenses d’investissement spécifique s’élèvent à 17,68 M€ en AE et 23,16 M€ en CP. Ces crédits sont destinés au financement des projets suivants :
+- **Titre** : Les dépenses d’investissement spécifique s’élèvent à 17,68 M€ en AE et 23,16 M€ en CP. Ces crédits sont destinés au financement des projets suivants :
 
 | Projets | AE | CP |
 | --- | --- | --- |
@@ -4520,10 +4469,8 @@ Subventions pour charges d’investissement Les dépenses d’investissement cou
 
 Les dépenses d’intervention de l’action 2 s’élèvent à 60,21 M€ en AE et 58,31 M€ en CP.
 
-##### A/ Présentation par catégorie de crédits
-
 <!-- tableau id=p141-t577 pages=141 -->
-A/ Présentation par catégorie de crédits
+- **Titre** : A/ Présentation par catégorie de crédits
 
 | Catégorie | AE | CP |
 | --- | --- | --- |
@@ -4547,10 +4494,8 @@ Les transferts aux collectivités territoriales concernent la participation des 
 
 Transferts aux autres collectivités : 39,88 M€ en AE et 40,31 M€ en CP Les transferts aux autres collectivités sont dédiés aux structures à statut associatif (FRAC et CACIN qui sont majoritairement des associations), ainsi qu’aux crédits d’acquisition d’œuvres d’art et de charges de gestion des collections des FRAC.
 
-##### B/ Présentation par administration concernée et nature de crédit
-
 <!-- tableau id=p142-t271 pages=142 -->
-B/ Présentation par administration concernée et nature de crédit
+- **Titre** : B/ Présentation par administration concernée et nature de crédit
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -4563,10 +4508,8 @@ B/ Présentation par administration concernée et nature de crédit
 | Total des dépenses d’intervention - Action 2 | 60 206 642 | 58 306 642 |
 <!-- /tableau -->
 
-##### 1) Crédits centraux – intervention – fonctionnement : 18,84 M€ en AE et en CP
-
 <!-- tableau id=p142-t410 pages=142 -->
-1) Crédits centraux – intervention – fonctionnement : 18,84 M€ en AE et en CP
+- **Titre** : 1) Crédits centraux – intervention – fonctionnement : 18,84 M€ en AE et en CP
 
 | AE=CP | AE=CP |
 | --- | --- |
@@ -4591,10 +4534,8 @@ Le Palais de Tokyo est un centre de création contemporaine et un espace d’exp
 
 Le ministère de la Culture et le ministère en charge des Petites et Moyennes Entreprises, du Commerce et de l’Artisanat ont engagés une Stratégie Nationale en faveur des Métiers d’Art (SNMA) de 2023 à 2025. Cette stratégie s’est déployée pour valoriser les métiers d’art auprès de la jeunesse, former et transmettre les savoir-faire d’excellence et développer l’ancrage territorial des acteurs. Elle visait aussi à soutenir la recherche, l’innovation et la création ainsi qu’à développer le rayonnement international des savoir-faire et des artisans du territoire. Depuis 2026, elle se poursuit sur les budgets propres des structures (Manufactures nationales, Institut des savoir-faire français) et du ministère. Le design et la mode représentent des enjeux culturels et économiques forts. Ils constituent des secteurs stratégiques pour la France et son rayonnement international. Le ministère poursuit son action de soutien aux créateurs et à leurs réseaux professionnels dans ses deux secteurs, en contribuant au financement d’organismes favorisant la diffusion, d’évènements de valorisation, de bourses de recherche et de prix.
 
-##### 2) Crédits centraux – intervention – investissement : 1,40 M€ en en AE et en CP
-
 <!-- tableau id=p143-t346 pages=143 -->
-2) Crédits centraux – intervention – investissement : 1,40 M€ en en AE et en CP
+- **Titre** : 2) Crédits centraux – intervention – investissement : 1,40 M€ en en AE et en CP
 
 | Projets | AE | CP |
 | --- | --- | --- |
@@ -4658,10 +4599,8 @@ b) Opérations inscrites hors CPER et hors CCT : 6,66 M€ en AE et 5,59 M€ en
 
 #### ACTION (6,8 %)
 
-#### 06 – Soutien à l'emploi et structurations des professions
-
 <!-- tableau id=p146-t172 pages=146 -->
-06 – Soutien à l'emploi et structurations des professions
+- **Titre** : 06 – Soutien à l'emploi et structurations des professions
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -4711,10 +4650,8 @@ Les transferts aux entreprises comprennent notamment les versements à l’ACOSS
 
 Les transferts aux collectivités bénéficient aux organismes professionnels et syndicaux ainsi qu’aux structures participant au programme de travail artistes-auteurs.
 
-##### B/ Présentation par administration concernée et nature de crédit
-
 <!-- tableau id=p147-t441 pages=147 -->
-B/ Présentation par administration concernée et nature de crédit
+- **Titre** : B/ Présentation par administration concernée et nature de crédit
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -4821,10 +4758,8 @@ Cette prise en charge constitue une réponse pérenne du ministère de la Cultur
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
-
 <!-- tableau id=p151-t199 pages=151-152 -->
-RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
+- **Titre** : RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
 | Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4879,10 +4814,8 @@ RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
-
 <!-- tableau id=p152-t305 pages=152 -->
-EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes (1) | LFI 2026 › ETPT rémunérés par ce programme (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes (1) | PLF 2027 › ETPT rémunérés par ce programme (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4909,10 +4842,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 <!-- p. 153 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 153 -->
 
-##### SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
-
 <!-- tableau id=p153-t151 pages=153 -->
-SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
+- **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -4947,10 +4878,9 @@ Sam Stourdzé a été nommé directeur de l’AFR par décret du Président de l
 
 Marie-Cécile Zinsou a quant à elle été renouvelée en tant que présidente du conseil d’administration le 31 octobre 2024 pour un second mandat de 3 ans.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p154-t627 pages=154-155 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p154-t627 pages=154-155 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -4984,7 +4914,9 @@ Sur le programme 175 « Patrimoines », la subvention pour charges d’investiss
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p155-t497 pages=155 unite="(en ETPT)" -->
+<!-- tableau id=p155-t497 pages=155 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 47 | 47 |
@@ -5012,10 +4944,9 @@ Le chorégraphe Rachid Ouramdane a été placé à la tête de l’établissemen
 
 Une nouvelle lettre de mission est en cours de rédaction pour accompagner ce second mandat, qui coïncidera avec la réouverture de la salle Jean Vilar fin 2027.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p156-t516 pages=156 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p156-t516 pages=156 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5040,7 +4971,9 @@ La subvention pour charges d’investissement s’établit quant à elle à 658 
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p157-t172 pages=157 unite="(en ETPT)" -->
+<!-- tableau id=p157-t172 pages=157 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 136 | 135 |
@@ -5072,10 +5005,9 @@ Le conseil d’administration du Cnap a été renouvelé par arrêté du ministr
 <!-- p. 158 -->
 <!-- entete-page: 158 PLF – PAP – Budget général / Budget annexe -->
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p158-t151 pages=158 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p158-t151 pages=158 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5099,7 +5031,9 @@ La subvention pour charges de service public du programme 131 « Création » s�
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p158-t530 pages=158 unite="(en ETPT)" -->
+<!-- tableau id=p158-t530 pages=158 -->
+- **Unité** : (en ETPT)
+
 | Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | LFI 2026 (1) › 21 21 | PLF 2027 › 21 21 |
 | --- | --- | --- |
 | Autres emplois en fonction dans l’opérateur : | 57 | 57 |
@@ -5137,10 +5071,9 @@ Catherine Tsékénis a pris ses fonctions de directrice générale en juillet 20
 
 Depuis le 27 juin 2024, l’établissement est placé sous la présidence d’Anne Tallineau.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p159-t532 pages=159 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p159-t532 pages=159 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5165,7 +5098,9 @@ La subvention pour charges d’investissement s’établit quant à elle à 481 
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p160-t187 pages=160 unite="(en ETPT)" -->
+<!-- tableau id=p160-t187 pages=160 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 98 | 97 |
@@ -5195,10 +5130,9 @@ Clément Hervieu-Léger, sociétaire de la Comédie-Française depuis 2018, est 
 <!-- p. 161 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 161 -->
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p161-t178 pages=161 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p161-t178 pages=161 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5220,7 +5154,9 @@ La subvention pour charges d’investissement s’établit quant à elle à 641 
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p161-t530 pages=161 unite="(en ETPT)" -->
+<!-- tableau id=p161-t530 pages=161 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 397 | 395 |
@@ -5256,10 +5192,9 @@ Créé en 1976 par Pierre Boulez, l’Ensemble intercontemporain (EIC) est un en
 
 Patrick Hahn a été nommé directeur général de l’EIC en mars 2025. Au 31 décembre 2025 l’association portant l’Ensemble intercontemporain a été dissoute afin de permettre l’intégration de l’orchestre au sein de la Cité de la musique – Philharmonie de Paris le 1er janvier 2026.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p162-t483 pages=162 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p162-t483 pages=162 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5282,7 +5217,9 @@ La subvention pour charges de service public du programme 131 « Création » n�
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p163-t172 pages=163 unite="(en ETPT)" -->
+<!-- tableau id=p163-t172 pages=163 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 46 |  |
@@ -5308,10 +5245,9 @@ Par décret du président de la République en date du 27 octobre 2021, Olivier 
 <!-- p. 164 -->
 <!-- entete-page: 164 PLF – PAP – Budget général / Budget annexe -->
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p164-t151 pages=164 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p164-t151 pages=164 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5335,7 +5271,9 @@ La subvention pour charges de service public du programme 131 « Création » s�
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p164-t530 pages=164 unite="(en ETPT)" -->
+<!-- tableau id=p164-t530 pages=164 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 496 | 540 |
@@ -5365,10 +5303,9 @@ Il gère et exploite un parc de 55 hectares, en relation avec les autres institu
 
 Le 20 janvier 2026, le conseil d’administration de l’EPPGHV a désigné Claire Landais comme présidente de l’établissement. Son action est encadrée par une lettre de mission en date du 27 avril 2026, laquelle pose les bases du prochain contrat d’objectifs et de performance.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p165-t476 pages=165 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p165-t476 pages=165 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5400,7 +5337,9 @@ Enfin, sur le programme 361 « Transmission des savoirs et démocratisation de l
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p166-t292 pages=166 unite="(en ETPT)" -->
+<!-- tableau id=p166-t292 pages=166 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 215 | 228 |
@@ -5438,10 +5377,9 @@ Institué par le décret n° 2024-1219 du 27 décembre 2024, l’établissement 
 
 L’établissement est placé sous la présidence d’Hervé Lemoine, nommé à ces fonctions par décret du président de la République en date du 2 avril 2025.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p167-t218 pages=167 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p167-t218 pages=167 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5469,7 +5407,9 @@ La subvention pour charges d’investissement s’établit quant à elle à 3 88
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p167-t622 pages=167 unite="(en ETPT)" -->
+<!-- tableau id=p167-t622 pages=167 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 591 | 594 |
@@ -5509,10 +5449,9 @@ Louis Langrée a été nommé directeur général par décret du président de l
 
 Stéphane Richard a, quant à lui, été nommé président de l’établissement public par décret du 5 juillet 2024.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p168-t572 pages=168 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p168-t572 pages=168 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5537,7 +5476,9 @@ La subvention pour charges d’investissement s’établit quant à elle à 454 
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p169-t227 pages=169 unite="(en ETPT)" -->
+<!-- tableau id=p169-t227 pages=169 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 93 | 92 |
@@ -5573,10 +5514,9 @@ Alexander Neef a été nommé directeur général par décret présidentiel du 1
 
 Le conseil d’administration est présidé par Jean-Pierre Clamadieu depuis 2018.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p170-t192 pages=170 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p170-t192 pages=170 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5598,7 +5538,9 @@ La subvention pour charges d’investissement s’établit quant à elle à 4 53
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p170-t531 pages=170 unite="(en ETPT)" -->
+<!-- tableau id=p170-t531 pages=170 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 1 544 | 1 472 |
@@ -5628,10 +5570,9 @@ Le 9 mars 2026, Julie Deliquet a succédé à Wajdi Mouawad qui assurait la dire
 
 Le théâtre dispose d’un contrat d’objectifs et de performance qui couvre la période 2024-2026 et est amené à être amendé par la nouvelle direction.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p171-t492 pages=171 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p171-t492 pages=171 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5654,7 +5595,9 @@ La subvention pour charges de service public du programme 131 « Création » s�
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p172-t172 pages=172 unite="(en ETPT)" -->
+<!-- tableau id=p172-t172 pages=172 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 95 | 94 |
@@ -5684,10 +5627,9 @@ Par un décret du 27 juin 2024, Julien Gosselin a été nommé directeur du thé
 <!-- p. 173 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 173 -->
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p173-t151 pages=173 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p173-t151 pages=173 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5709,7 +5651,9 @@ La subvention pour charges d’investissement s’établit quant à elle à 495 
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p173-t490 pages=173 unite="(en ETPT)" -->
+<!-- tableau id=p173-t490 pages=173 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 130 | 129 |
@@ -5739,10 +5683,9 @@ Le théâtre abrite en effet en son sein l’École supérieure d’art dramatiq
 
 Caroline Guiela Nguyen est directrice du théâtre depuis le 1er septembre 2023. Elle dispose d’une lettre de mission en date du 5 avril 2024. Cette dernière fixe les orientations principales du contrat de performance 2026-2029 en cours de finalisation.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p174-t517 pages=174 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p174-t517 pages=174 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5765,7 +5708,9 @@ La subvention pour charges de service public du programme 131 « Création » s�
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p175-t172 pages=175 unite="(en ETPT)" -->
+<!-- tableau id=p175-t172 pages=175 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 98 | 97 |
@@ -5893,7 +5838,7 @@ En complément de cette enquête annuelle à 3 ans, une enquête portant sur l�
 #### 1.1 – Taux d'insertion professionnelle des diplômés de l'enseignement supérieur Culture
 
 <!-- tableau id=p181-t675 pages=181 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5935,7 +5880,7 @@ Les actions d’EAC soutenues par le ministère bénéficient à un nombre crois
 #### 2.1 – Efforts en faveur de la mobilisation et de la diversification des pratiques culturelles des jeunes via le pass Culture
 
 <!-- tableau id=p182-t707 pages=182 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5965,7 +5910,7 @@ En 2027, la population cible de l’indicateur de diversité des pratiques aura 
 #### 2.2 – Mesure de l'effort en faveur des territoires prioritaires (% des crédits)
 
 <!-- tableau id=p183-t533 pages=183 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6012,7 +5957,7 @@ Universcience accueille, sur ses deux sites, une part très importante de jeune 
 #### 3.1 – Évolution du nombre annuel de visiteurs physiques d'Universcience, opérateur de la culture scientifique et technique
 
 <!-- tableau id=p184-t550 pages=184 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6037,7 +5982,7 @@ L’année 2025 a connu une amélioration de la fréquentation par rapport à l�
 #### 3.2 – Taux de satisfaction des visiteurs d'Universcience
 
 <!-- tableau id=p185-t178 pages=185 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6063,7 +6008,7 @@ Le ministère de la Culture encourage ses opérateurs à améliorer le taux de l
 #### 4.1 – Part des ressources propres d'Universcience, opérateur de la culture scientifique et technique
 
 <!-- tableau id=p185-t673 pages=185 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 | 2025 | 2026 (Cible PAP 2026) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6096,10 +6041,8 @@ En 2025, la part des ressources propres est inférieure à l’année précéden
 
 ##### PRESENTATION DES CREDITS PAR ACTION ET TITRE POUR 2026 ET 2027
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p187-t267 pages=187 lignes="LFI 2026|PLF 2027" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6115,10 +6058,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 303 453 972 | 47 426 793 | 371 052 500 | 721 933 265 | 3 100 000 |
 <!-- /tableau -->
 
-##### CREDITS DE PAIEMENTS
-
 <!-- tableau id=p187-t463 pages=187 lignes="LFI 2026|PLF 2027" -->
-CREDITS DE PAIEMENTS
+- **Titre** : CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6137,10 +6078,8 @@ CREDITS DE PAIEMENTS
 <!-- p. 188 -->
 <!-- entete-page: 188 PLF – PAP – Budget général / Budget annexe -->
 
-##### PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
-
 <!-- tableau id=p188-t236 pages=188 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -6162,10 +6101,8 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 | + | Prévision indicative 2029 | 737 018 493 |  | 732 701 136 |  |
 <!-- /tableau -->
 
-##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
-
 <!-- tableau id=p188-t587 pages=188-189 lignes="LFI 2026|PLF 2027" -->
-PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -6207,10 +6144,8 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p190-t254 pages=190 -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6223,10 +6158,8 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
 
 ##### ÉVOLUTION DU PERIMETRE DU PROGRAMME
 
-##### TRANSFERTS EN CREDITS
-
 <!-- tableau id=p190-t523 pages=190 -->
-TRANSFERTS EN CREDITS
+- **Titre** : TRANSFERTS EN CREDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6242,10 +6175,8 @@ TRANSFERTS EN CREDITS
 <!-- p. 191 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 191 -->
 
-##### TRANSFERTS EN ETPT
-
 <!-- tableau id=p191-t136 pages=191 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -6284,7 +6215,7 @@ Le solde des transferts en ETPT du programme 361 « Transmission des savoirs et 
 ##### CONTRATS DE PROJETS ÉTAT-REGION (CPER)
 
 <!-- tableau id=p192-t246 pages=192 -->
-Génération 2015-2020
+- **Titre** : Génération 2015-2020
 
 | Action / Opérateur | Rappel du montant contractualisé | Autorisations d'engagement réalisées en 2015-2020 | Crédits de paiement réalisés au 31/12/2026 | Crédits de paiement demandés pour 2027 | CP sur engagements à couvrir après 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -6295,7 +6226,7 @@ Génération 2015-2020
 <!-- /tableau -->
 
 <!-- tableau id=p192-t443 pages=192 -->
-Génération 2021-2027
+- **Titre** : Génération 2021-2027
 
 | Action / Opérateur | Rappel du montant contractualisé | Autorisations d'engagement engagées au 31/12/2026 | Crédits de paiement réalisés au 31/12/2026 | Autorisations d'engagement demandées pour 2027 | Crédits de paiement demandés pour 2027 | CP sur engagements à couvrir après 2027 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6305,7 +6236,7 @@ Génération 2021-2027
 <!-- /tableau -->
 
 <!-- tableau id=p192-t595 pages=192 -->
-Total des crédits de paiement pour ce programme
+- **Titre** : Total des crédits de paiement pour ce programme
 
 | Génération | CP demandés pour 2027 | CP sur engagements à couvrir après 2027 |
 | --- | --- | --- |
@@ -6319,7 +6250,7 @@ Total des crédits de paiement pour ce programme
 ##### CONTRAT DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
 <!-- tableau id=p193-t168 pages=193 -->
-Contrat de convergence et de transformation 2019-2022
+- **Titre** : Contrat de convergence et de transformation 2019-2022
 
 | Action / Opérateur | Rappel du montant contractualisé | Consommation au 31/12/2026 › Autorisations d'engagement | Consommation au 31/12/2026 › Crédits de paiement | Prévision 2027 › Autorisations d'engagement | Prévision 2027 › Crédits de paiement | 2028 et après › CP sur engagements à couvrir |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6331,7 +6262,7 @@ Contrat de convergence et de transformation 2019-2022
 <!-- /tableau -->
 
 <!-- tableau id=p193-t366 pages=193 -->
-Contrat de convergence et de transformation 2024-2027
+- **Titre** : Contrat de convergence et de transformation 2024-2027
 
 | Action / Opérateur | Rappel du montant contractualisé | Consommation au 31/12/2026 › Autorisations d'engagement | Consommation au 31/12/2026 › Crédits de paiement | Prévision 2027 › Autorisations d'engagement | Prévision 2027 › Crédits de paiement | 2028 et après › CP sur engagements à couvrir |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6346,20 +6277,16 @@ Contrat de convergence et de transformation 2024-2027
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES A PAYER AU 31/12/2026
-
 <!-- tableau id=p194-t198 pages=194 -->
-ESTIMATION DES RESTES A PAYER AU 31/12/2026
+- **Titre** : ESTIMATION DES RESTES A PAYER AU 31/12/2026
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 (RAP 2025) | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 y.c. travaux de fin de gestion postérieurs au RAP 2025 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2026 |
 | --- | --- | --- | --- | --- |
 | 74 413 332 | 0 | 741 434 606 | 730 758 487 | 70 719 571 |
 <!-- /tableau -->
 
-##### ÉCHEANCIER DES CP A OUVRIR
-
 <!-- tableau id=p194-t314 pages=194 -->
-ÉCHEANCIER DES CP A OUVRIR
+- **Titre** : ÉCHEANCIER DES CP A OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au | CP 2027 › CP demandés sur AE antérieures à 2027 › CP PLF › CP FdC et AdP | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2027 | CP 2029 › Estimation des CP 2029 sur AE antérieures à 2027 | CP au-delà de 2029 › Estimation des CP au-delà de 2029 sur AE antérieures à 2027 |
 | --- | --- | --- | --- | --- |
@@ -6382,10 +6309,8 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2026
 
 #### ACTION (43,2 %)
 
-#### 01 – Soutien aux établissements d'enseignement supérieur et insertion professionnelle
-
 <!-- tableau id=p195-t213 pages=195 -->
-01 – Soutien aux établissements d'enseignement supérieur et insertion professionnelle
+- **Titre** : 01 – Soutien aux établissements d'enseignement supérieur et insertion professionnelle
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -6660,10 +6585,8 @@ Peuvent être cités des projets comme celui du Pôle d’enseignement musique e
 
 #### ACTION (38,5 %)
 
-#### 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle
-
 <!-- tableau id=p204-t549 pages=204 -->
-02 – Soutien à la démocratisation et à l'éducation artistique et culturelle
+- **Titre** : 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -6888,10 +6811,8 @@ Plusieurs actions structurantes, dont le développement d’un modèle économiq
 
 #### ACTION (0,6 %)
 
-#### 03 – Langue française et langues de France
-
 <!-- tableau id=p213-t496 pages=213 -->
-03 – Langue française et langues de France
+- **Titre** : 03 – Langue française et langues de France
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -6942,10 +6863,8 @@ S’agissant du plurilinguisme, les actions mises en œuvre par la DGLFLF visent
 
 #### ACTION (17,8 %)
 
-#### 04 – Recherche culturelle et culture scientifique et technique
-
 <!-- tableau id=p215-t224 pages=215 -->
-04 – Recherche culturelle et culture scientifique et technique
+- **Titre** : 04 – Recherche culturelle et culture scientifique et technique
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -7102,10 +7021,8 @@ Ces crédits permettront de soutenir, d’une part, des projets transversaux s�
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
-
 <!-- tableau id=p222-t199 pages=222-223 -->
-RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
+- **Titre** : RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
 | Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -7169,10 +7086,8 @@ La part de SCSP inscrite au programme et non ventilée à ce stade vers des opé
 
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
-
 <!-- tableau id=p223-t483 pages=223-224 -->
-EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes (1) | LFI 2026 › ETPT rémunérés par ce programme (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes (1) | PLF 2027 › ETPT rémunérés par ce programme (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2027 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7198,10 +7113,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
-##### SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
-
 <!-- tableau id=p224-t302 pages=224 -->
-SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
+- **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -7238,10 +7151,9 @@ Peggy Donck est nommée directrice depuis le 1er janvier 2022. Elle a été emba
 
 Après avoir célébré ses 40 ans en 2026, le CNAC travaillera à l’élaboration d’un nouveau COP et à la mise en œuvre de son SPSI. L’établissement prévoit des travaux de réaménagement, ainsi que de rénovation énergétique. Il mettra également à disposition à titre gratuit une partie de ses locaux de la Marnaise au bénéfice d’une école de loisirs portée par la ville de Châlons-en-Champagne lors de l’année scolaire 2026-2027.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p225-t576 pages=225 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p225-t576 pages=225 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -7264,7 +7176,9 @@ Pour le PLF 2027, la SCSP est en augmentation de 1,65 k€ au titre de la compen
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p226-t268 pages=226 unite="(en ETPT)" -->
+<!-- tableau id=p226-t268 pages=226 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 37 | 37 |
@@ -7294,10 +7208,9 @@ Sandy Ouvrier a été nommée directrice de l’établissement à compter du 1er
 
 Après l’ouverture en 2026 d’un site complémentaire à Romainville, le CNSAD conduit actuellement, en lien avec l’OPPIC, un projet de restructuration et de rénovation énergétique de son site historique parisien. Le scénario de travaux privilégié, qui devra faire l’objet d’une validation en conférence nationale de l’immobilier public, comprend un programme de réaménagement, de mise en accessibilité et de rénovation énergétique ainsi qu’un projet de surélévation d’une partie du bâtiment visant à l’implantation de bureaux et à l’aménagement de salles de cours polyvalentes de grande hauteur. Selon le calendrier envisagé, les études démarreraient en 2027 pour une livraison du projet en 2030.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p227-t280 pages=227 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p227-t280 pages=227 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -7324,7 +7237,9 @@ Pour le PLF 2027, la subvention pour charge de service public est en augmentatio
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p228-t172 pages=228 unite="(en ETPT)" -->
+<!-- tableau id=p228-t172 pages=228 -->
+- **Unité** : (en ETPT)
+
 | Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | LFI 2026 (1) › 41 41 | PLF 2027 › 41 41 |
 | --- | --- | --- |
 | Autres emplois en fonction dans l’opérateur : | 18 | 18 |
@@ -7358,10 +7273,9 @@ Le CNSMDL engagera en septembre 2027 les travaux relatifs à la première phase 
 
 Par ailleurs, le CNSMDL contribue avec le CNSMDP aux travaux d’élaboration du cadre de gestion du personnel pédagogique des deux conservatoires conduits par la tutelle. Après la parution de l’arrêté du 22 juillet 2025 fixant les fonctions et modes de recrutement du personnel pédagogique, un décret fixant le temps de travail de ce personnel est en cours d’élaboration et viendra compléter ce cadre de gestion.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p229-t229 pages=229 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p229-t229 pages=229 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -7387,7 +7301,9 @@ Au PLF 2027, la subvention pour charge de service public est en augmentation de 
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p229-t604 pages=229 unite="(en ETPT)" -->
+<!-- tableau id=p229-t604 pages=229 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 206 | 205 |
@@ -7421,10 +7337,9 @@ Le CNSMDP a engagé au printemps 2026 les travaux relatifs à la construction d�
 
 Par ailleurs, le CNSMDP contribue avec le CNSMDL aux travaux d’élaboration du cadre de gestion du personnel pédagogique des deux conservatoires conduits par la tutelle. Après la parution de l’arrêté du 22 juillet 2025 fixant les fonctions et modes de recrutement du personnel pédagogique, un décret fixant le temps de travail de ce personnel est en cours d’élaboration et viendra compléter ce cadre de gestion.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p230-t645 pages=230-231 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p230-t645 pages=230-231 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -7455,7 +7370,9 @@ La subvention pour charge d’investissement quant à elle est en baisse de -1,8
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p231-t396 pages=231 unite="(en ETPT)" -->
+<!-- tableau id=p231-t396 pages=231 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 349 | 348 |
@@ -7503,10 +7420,9 @@ L’année 2027 sera l’occasion de poursuivre la politique de recherche partic
 
 L’année 2027 sera également consacrée au déploiement d’un nouvel outil informatique interne (le « SI Scolarité » devant permettre l’amélioration des processus et une meilleure efficacité de l’environnement numérique de travail des élèves mais aussi des auditeurs, sur lequel l’École, pilote pour la mise en place de ce dispositif, travaille depuis déjà plusieurs années.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p233-t243 pages=233 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p233-t243 pages=233 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -7528,7 +7444,9 @@ La subvention pour charge d’investissement quant à elle est en baisse de -128
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p233-t590 pages=233 unite="(en ETPT)" -->
+<!-- tableau id=p233-t590 pages=233 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 41 | 41 |
@@ -7599,10 +7517,9 @@ S’agissant de la politique immobilière, les principaux projets en cours conce
 <!-- p. 236 -->
 <!-- entete-page: 236 PLF – PAP – Budget général / Budget annexe -->
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p236-t151 pages=236 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p236-t151 pages=236 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -7643,7 +7560,9 @@ Les subventions pour charge d’investissement sont quant à elles en baisse de 
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p237-t172 pages=237 unite="(en ETPT)" -->
+<!-- tableau id=p237-t172 pages=237 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 789 | 762 |
@@ -7698,10 +7617,9 @@ Les questions immobilières et bâtimentaires sont prégnantes concernant les é
 
 A la suite de la cession du bâtiment à l’État, l’ENSAD Nancy va engager une série de travaux préalables. Enfin, L’ENSA-PC emménagera à la rentrée scolaire 2026/2027 dans un tout nouvel équipement de 6 200 m² au cœur du campus de Cergy-Pontoise.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p238-t586 pages=238 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p238-t586 pages=238 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -7734,7 +7652,9 @@ Les SCI quant à elles sont en baisse de -2,75 M€.
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p239-t281 pages=239 unite="(en ETPT)" -->
+<!-- tableau id=p239-t281 pages=239 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 105 | 124 |
@@ -7771,10 +7691,9 @@ Le conseil d’administration de l’établissement est placé sous la présiden
 
 L’extension immobilière « Vissol », construite dans l’espace libre de l’ENSAD rue d’Ulm, devrait être livrée au deuxième trimestre 2027.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p240-t245 pages=240 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p240-t245 pages=240 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -7800,7 +7719,9 @@ La SCI est quant à elle en augmentation de 82 k€ au titre de la mise en œuvr
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p240-t606 pages=240 unite="(en ETPT)" -->
+<!-- tableau id=p240-t606 pages=240 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 152 | 151 |
@@ -7841,10 +7762,9 @@ Laurent Dumas a été nommé président du conseil d’administration par décre
 
 La première phase des travaux dans les cours devrait débuter à l’été 2027, avec une intervention prioritaire dans la cour des Loges, afin de permettre l’accueil des étudiants à la rentrée 2027.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p241-t634 pages=241-242 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p241-t634 pages=241-242 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -7873,7 +7793,9 @@ La SCI quant à elle est en baisse de 92 k€.
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p242-t370 pages=242 unite="(en ETPT)" -->
+<!-- tableau id=p242-t370 pages=242 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 111 | 110 |
@@ -7912,10 +7834,9 @@ Un nouveau directeur ou une nouvelle directrice devrait prendre ses fonctions d�
 
 L’ENSCI déploiera le programme « Design et conception pour les transitions » (DCT) France 2030 coordonné par l’ENSCI, doté de 9 millions d’euros et d’une durée de 40 mois
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p243-t363 pages=243 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p243-t363 pages=243 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -7945,7 +7866,9 @@ La SCI quant à elle est en baisse de -246 k€.
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p244-t172 pages=244 unite="(en ETPT)" -->
+<!-- tableau id=p244-t172 pages=244 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 68 | 68 |
@@ -7992,10 +7915,9 @@ Enfin, la gouvernance et la gestion poursuivront leur modernisation afin de cons
 <!-- p. 246 -->
 <!-- entete-page: 246 PLF – PAP – Budget général / Budget annexe -->
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p246-t151 pages=246 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p246-t151 pages=246 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -8015,7 +7937,9 @@ L’ENSMIS est financée par le Centre national du cinéma et de l’image anim�
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p246-t472 pages=246 unite="(en ETPT)" -->
+<!-- tableau id=p246-t472 pages=246 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 69 | 69 |
@@ -8058,10 +7982,9 @@ Les coopérations internationales se poursuivront dans le cadre de la stratégie
 
 En matière de recherche, l’Inp s’appuiera en particulier sur ses partenaires de l’enseignement supérieur (École universitaire de recherche Humanités création patrimoines, CY Alliance, Fondation des sciences du patrimoine, Agence nationale de la recherche) afin de renforcer l’identification de l’Inp comme acteur reconnu de la recherche en matière de patrimoine.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p248-t371 pages=248 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p248-t371 pages=248 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -8086,7 +8009,9 @@ La subvention pour charge d’investissement est en baisse de -51 k€ par rappo
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p249-t172 pages=249 unite="(en ETPT)" -->
+<!-- tableau id=p249-t172 pages=249 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 77 | 77 |
@@ -8128,10 +8053,9 @@ Le pilotage stratégique est défini au sein d’un comité stratégique, prési
 
 Le pass Culture poursuit ses objectifs de soutien à la découverte et la diversification des pratiques culturelles des jeunes, et s’engage dans une démarche de généralisation de la connaissance de l’offre culturelle de proximité pour tous les habitants (le pass Culture pour tous). Le pass Culture développe également un important travail d’observation et de partage de données sur les pratiques culturelles de la jeunesse. Dans le cadre de sa feuille de route à horizon 2030, il enclenchera le chantier de développement et de diversification de ressources propres afin de consolider son modèle économique.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p250-t530 pages=250 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p250-t530 pages=250 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -8165,7 +8089,9 @@ En 2027, la SCSP est en baisse de 224 k€ et les dépenses d’intervention de 
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p251-t343 pages=251 unite="(en ETPT)" -->
+<!-- tableau id=p251-t343 pages=251 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 176 | 173 |
@@ -8208,10 +8134,9 @@ Après la contre-expertise rendue par les services du secrétariat général pou
 <!-- p. 253 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 253 -->
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p253-t204 pages=253 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p253-t204 pages=253 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -8247,7 +8172,9 @@ Un transfert de 0,9 M€ sera opéré en gestion 2027 au titre de la contributio
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p254-t172 pages=254 unite="(en ETPT)" -->
+<!-- tableau id=p254-t172 pages=254 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 1 014 | 994 |
@@ -8451,7 +8378,7 @@ Précisions méthodologiques
 A noter : le score obtenu à l’égalité professionnelle en 2025 est de 95.
 
 <!-- tableau id=p260-t708 pages=260-261 -->
-A l’article 1er du décret n° 2023-1136 du 5 décembre 2023, les indicateurs composant l’index de l’égalité professionnelle sont fixés et définis comme suit :
+- **Titre** : A l’article 1er du décret n° 2023-1136 du 5 décembre 2023, les indicateurs composant l’index de l’égalité professionnelle sont fixés et définis comme suit :
 
 | Ministère de la Culture | Score maximum | Score du ministère |
 | --- | --- | --- |
@@ -8478,10 +8405,8 @@ Le score obtenu par le ministère de la Culture en 2025 est supérieur au score 
 
 ##### PRESENTATION DES CREDITS PAR ACTION ET TITRE POUR 2026 ET 2027
 
-##### AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p262-t267 pages=262 lignes="LFI 2026|PLF 2027" -->
-AUTORISATIONS D'ENGAGEMENT
+- **Titre** : AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8493,10 +8418,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 755 501 772 | 79 725 411 | 11 808 445 | 12 034 068 | 859 069 696 | 1 500 000 |
 <!-- /tableau -->
 
-##### CREDITS DE PAIEMENTS
-
 <!-- tableau id=p262-t420 pages=262 lignes="LFI 2026|PLF 2027" -->
-CREDITS DE PAIEMENTS
+- **Titre** : CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8511,10 +8434,8 @@ CREDITS DE PAIEMENTS
 <!-- p. 263 -->
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 263 -->
 
-##### PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
-
 <!-- tableau id=p263-t236 pages=263 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 | Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -8540,10 +8461,8 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 | + | Prévision indicative 2029 | 876 660 467 |  | 874 770 642 |  |
 <!-- /tableau -->
 
-##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
-
 <!-- tableau id=p263-t625 pages=263-264 lignes="LFI 2026|PLF 2027" -->
-PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
+- **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
 
 | Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
@@ -8585,10 +8504,8 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p265-t254 pages=265 -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Action / Sous-action | Autorisations d'engagement › Titre 2 Dépenses de personnel | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8599,10 +8516,8 @@ PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
 
 ##### ÉVOLUTION DU PERIMETRE DU PROGRAMME
 
-##### TRANSFERTS EN CREDITS
-
 <!-- tableau id=p265-t464 pages=265-266 -->
-TRANSFERTS EN CREDITS
+- **Titre** : TRANSFERTS EN CREDITS
 
 |  | Prog Source / Cible | T2 Hors Cas pensions | T2 CAS pensions | Total T2 | AE Hors T2 | CP Hors T2 | Total AE | Total CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8632,10 +8547,8 @@ TRANSFERTS EN CREDITS
 <!-- p. 266 -->
 <!-- entete-page: 266 PLF – PAP – Budget général / Budget annexe -->
 
-##### TRANSFERTS EN ETPT
-
 <!-- tableau id=p266-t247 pages=266 -->
-TRANSFERTS EN ETPT
+- **Titre** : TRANSFERTS EN ETPT
 
 |  | Prog Source / Cible | ETPT ministériels | ETPT hors État |
 | --- | --- | --- | --- |
@@ -8702,10 +8615,9 @@ Le solde des transferts concernant le programme 224 « Soutien aux politiques du
 
 ##### EMPLOIS ET DEPENSES DE PERSONNEL
 
-##### EMPLOIS REMUNERES PAR LE PROGRAMME
-
-<!-- tableau id=p267-t596 pages=267 unite="(en ETPT)" -->
-EMPLOIS REMUNERES PAR LE PROGRAMME
+<!-- tableau id=p267-t596 pages=267 -->
+- **Titre** : EMPLOIS REMUNERES PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Plafond autorisé pour 2026 (1) | Effet des mesures de périmètre pour 2027 (2) | Effet des mesures de transfert pour 2027 (3) | Effet des corrections techniques pour 2027 (4) | Impact des schémas d’emplois pour 2027 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2026 sur 2027 | dont impact des schémas d'emplois 2027 sur 2027 | Plafond demandé pour 2027 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8729,10 +8641,9 @@ Le plafond d’emploi du ministère s’établit pour 2027 à 8 867 ETPT, en bai
 
 - le solde des transferts entrants et sortants à hauteur de -44 ETPT. Le détail des transferts en ETPT est renseigné dans la partie « ÉVOLUTION DU PERIMETRE DU PROGRAMME » de la présente annexe.
 
-##### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p268-t311 pages=268 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p268-t311 pages=268 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d'emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8770,10 +8681,9 @@ Le ministère de la culture prévoit une réalisation moyenne des entrées au mo
 
 ##### EFFECTIFS ET ACTIVITES DES SERVICES
 
-##### REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p269-t193 pages=269 unite="(en ETPT)" -->
-REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p269-t193 pages=269 -->
+- **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | LFI 2026 | PLF 2027 | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2027 | dont extension en année pleine du schéma d'emplois 2026 sur 2027 | dont impact du schéma d'emplois 2027 sur 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8784,7 +8694,9 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 8 925,55 | 8 866,81 | -44,00 | 0,00 | 0,00 | -14,75 | -17,74 | \+2,99 |
 <!-- /tableau -->
 
-<!-- tableau id=p269-t340 pages=269 unite="(en ETP)" -->
+<!-- tableau id=p269-t340 pages=269 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois | ETP au 31/12/2027 |
 | --- | --- | --- |
 | Administration centrale | -5,00 | 1 445,79 |
@@ -8796,10 +8708,8 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
 La rubrique « autres » regroupe les services à compétence nationale, les archives départementales, les bibliothèques municipales classées et les élèves fonctionnaires.
 
-##### REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p269-t547 pages=269 -->
-REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Action / Sous-action | ETPT |
 | --- | --- |
@@ -8808,10 +8718,8 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 | Total | 8 866,81 |
 <!-- /tableau -->
 
-##### RECENSEMENT DU NOMBRE D'APPRENTIS
-
 <!-- tableau id=p269-t666 pages=269 -->
-RECENSEMENT DU NOMBRE D'APPRENTIS
+- **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
 
 | Nombre d’apprentis pour l’année scolaire 2026-2027 | Dépenses de titre 2 Coût total chargé (en M€) | Dépenses hors titre 2 Coût total (en M€) |
 | --- | --- | --- |
@@ -8823,10 +8731,8 @@ La méthode de calcul des dépenses (du titre 2 et du hors titre 2) a été rév
 <!-- p. 270 -->
 <!-- entete-page: 270 PLF – PAP – Budget général / Budget annexe -->
 
-##### PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p270-t151 pages=270 -->
-PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | LFI 2026 | PLF 2027 |
 | --- | --- | --- |
@@ -8857,10 +8763,9 @@ A périmètre constant, sans tenir compte du solde des transferts, ce montant es
 
 - l’augmentation des crédits du CAS Pensions de +2 M€.
 
-##### ÉLEMENTS SALARIAUX
-
-<!-- tableau id=p270-t624 pages=270-271 unite="(en millions d'euros)" -->
-ÉLEMENTS SALARIAUX
+<!-- tableau id=p270-t624 pages=270-271 -->
+- **Titre** : ÉLEMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
@@ -8914,10 +8819,8 @@ Le glissement vieillesse technicité (GVT) solde s’élève à 2 946 858 € ho
 
 La ligne « Rebasage des dépenses atypiques-hors GIPA » reprend les rubriques du socle d’exécution 2026 en se fondant sur des hypothèses de stabilité des dépenses (hors rétablissements de crédits). Elle concerne les dépenses au titre du rachat de jours de compte épargne temps (3 110 003 €). La ligne « Autres » (-291 290 €) correspond aux indemnités de ruptures conventionnelles et aux indemnités de fin de contrat (708 710 €) ainsi qu’aux rétablissements de crédits (notamment le remboursement des mises à disposition), soit -1 000 000 €.
 
-##### COUTS ENTREE-SORTIE
-
 <!-- tableau id=p271-t746 pages=271-272 -->
-COUTS ENTREE-SORTIE
+- **Titre** : COUTS ENTREE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8930,10 +8833,8 @@ COUTS ENTREE-SORTIE
 <!-- p. 272 -->
 <!-- entete-page: 272 PLF – PAP – Budget général / Budget annexe -->
 
-##### MESURES CATEGORIELLES
-
 <!-- tableau id=p272-t252 pages=272 -->
-MESURES CATEGORIELLES
+- **Titre** : MESURES CATEGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2027 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8979,20 +8880,16 @@ Les dépenses hors titre 2 de l’action sociale sont détaillées dans la justi
 
 ##### ÉCHEANCIER DES CREDITS DE PAIEMENT (HORS TITRE 2)
 
-##### ESTIMATION DES RESTES A PAYER AU 31/12/2026
-
 <!-- tableau id=p274-t296 pages=274 -->
-ESTIMATION DES RESTES A PAYER AU 31/12/2026
+- **Titre** : ESTIMATION DES RESTES A PAYER AU 31/12/2026
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 (RAP 2025) | Engagements sur années antérieures non couverts par des paiements au 31/12/2025 y.c. travaux de fin de gestion postérieurs au RAP 2025 | AE (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | CP (LFI + LFR + Décret d’avance + Décret d'annulation) 2026 + Reports 2025 vers 2026 + Prévision de FdC et AdP | Évaluation des engagements non couverts par des paiements au 31/12/2026 |
 | --- | --- | --- | --- | --- |
 | 37 816 958 | 0 | 105 359 260 | 104 093 026 | 34 480 686 |
 <!-- /tableau -->
 
-##### ÉCHEANCIER DES CP A OUVRIR
-
 <!-- tableau id=p274-t413 pages=274 -->
-ÉCHEANCIER DES CP A OUVRIR
+- **Titre** : ÉCHEANCIER DES CP A OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2026 | CP 2027 › CP demandés sur AE antérieures à 2027 CP PLF CP FdC et AdP | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2027 | CP 2029 › Estimation des CP 2029 sur AE antérieures à 2027 | CP au-delà de 2029 › Estimation des CP au-delà de 2029 sur AE antérieures à 2027 |
 | --- | --- | --- | --- | --- |
@@ -9004,10 +8901,8 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2026
 | Totaux | 103 928 099 | 27 714 629 | 7 905 882 | 0 |
 <!-- /tableau -->
 
-##### CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2027
-
 <!-- tableau id=p274-t640 pages=274 -->
-CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2027
+- **Titre** : CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2027
 
 | CP 2027 demandés sur AE nouvelles en 2027 / AE 2027 | CP 2028 sur AE nouvelles en 2027 / AE 2027 | CP 2029 sur AE nouvelles en 2027 / AE 2027 | CP au-delà de 2029 sur AE nouvelles en 2027 / AE 2027 |
 | --- | --- | --- | --- |
@@ -9021,10 +8916,8 @@ CLES D'OUVERTURE DES CREDITS DE PAIEMENT SUR AE 2027
 
 #### ACTION (1,4 %)
 
-#### 06 – Action culturelle internationale
-
 <!-- tableau id=p275-t208 pages=275 -->
-06 – Action culturelle internationale
+- **Titre** : 06 – Action culturelle internationale
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -9062,10 +8955,8 @@ Le ministère, en étroite collaboration avec le ministère de l’Europe et des
 
 #### ACTION (98,6 %)
 
-#### 07 – Fonctions de soutien du ministère
-
 <!-- tableau id=p276-t406 pages=276 -->
-07 – Fonctions de soutien du ministère
+- **Titre** : 07 – Fonctions de soutien du ministère
 
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement | FdC et Adp attendus (AE) | FdC et Adp attendus (CP) |
 | --- | --- | --- | --- | --- |
@@ -9190,10 +9081,8 @@ En parallèle, un plan de transition écologique initié en 2025 soutient la ré
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
-
 <!-- tableau id=p282-t199 pages=282 -->
-RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
+- **Titre** : RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -9205,10 +9094,8 @@ RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
-
 <!-- tableau id=p282-t428 pages=282 -->
-EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
 | Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes (1) | LFI 2026 › ETPT rémunérés par ce programme (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes (1) | PLF 2027 › ETPT rémunérés par ce programme (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9218,10 +9105,8 @@ EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
-##### SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
-
 <!-- tableau id=p282-t611 pages=282 -->
-SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
+- **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
 
 |  | ETPT |
 | --- | --- |
@@ -9284,10 +9169,9 @@ L’OPPIC poursuivra en 2027 la conduite de grandes opérations immobilières qu
 
 Enfin, l’OPPIC établira son nouveau SPSI intégrant les effets de son installation définitive dans ses nouveaux locaux avenue du Maine. Ce document devrait être présenté à son conseil d’administration en juillet 2027.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p284-t567 pages=284 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p284-t567 pages=284 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -9310,7 +9194,9 @@ En PLF 2027, le niveau de subvention pour charges de service public est inchang�
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-<!-- tableau id=p285-t187 pages=285 unite="(en ETPT)" -->
+<!-- tableau id=p285-t187 pages=285 -->
+- **Unité** : (en ETPT)
+
 |  | LFI 2026 (1) | PLF 2027 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 136 | 135 |

@@ -367,10 +367,8 @@ Hors du périmètre de l’APE, l’exécution n’est pas non plus en ligne ave
 <!-- p. 23 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 23 -->
 
-###### Tableau n° 1 : Exécution des recettes du CAS PFE (en M€)
-
 <!-- tableau id=p023-t220 pages=23 -->
-Tableau n° 1 : Exécution des recettes du CAS PFE (en M€)
+- **Titre** : Tableau n° 1 : Exécution des recettes du CAS PFE (en M€)
 
 | Opérations relevant du périmètre de l'APE | Opérations relevant du périmètre de l'APE | Opérations relevant du périmètre de l'APE |
 | --- | --- | --- |
@@ -402,7 +400,7 @@ Tableau n° 1 : Exécution des recettes du CAS PFE (en M€)
 | TOTAL Recettes CAS PFE |  | 4766,5 |
 | Prévisions Recettes CAS PFE en LFI 2021 |  | 14 005 |
 
-Source : APE
+- **Source** : APE
 <!-- /tableau -->
 
 b) 48 % des crédits disponibles effectivement consommés
@@ -427,10 +425,8 @@ L’exécution est finalement résumée, par type d’opération et périmètre 
 <!-- p. 25 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 25 -->
 
-###### Tableau n° 2 : Dépenses du CAS PFE (en M€)
-
 <!-- tableau id=p025-t181 pages=25 -->
-Tableau n° 2 : Dépenses du CAS PFE (en M€)
+- **Titre** : Tableau n° 2 : Dépenses du CAS PFE (en M€)
 
 | Opérations relevant du périmètre de l'APE | Opérations relevant du périmètre de l'APE | Opérations relevant du périmètre de l'APE |
 | --- | --- | --- |
@@ -881,10 +877,8 @@ De 2018 à 2021, le FII a bénéficié de 845,9 M€ de revenus programmables. S
 
 Par ailleurs, les dépenses engagées relèvent en fait principalement de programmes financés par ailleurs par des crédits budgétaires, comme le montre le tableau suivant. Le FII est sensé financer une innovation de rupture, alors que certaines dépenses qu’il effectue lui préexistaient.
 
-###### Tableau n° 4 : Engagements et décaissements du FII
-
 <!-- tableau id=p051-t363 pages=51 -->
-Tableau n° 4 : Engagements et décaissements du FII
+- **Titre** : Tableau n° 4 : Engagements et décaissements du FII
 
 | Programmes | + |  | Engagement › 2021 |  | Décaissement › 2021 |  | Engagements › 2018-2021 |  | Décaissements › 2018-2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -894,9 +888,9 @@ Tableau n° 4 : Engagements et décaissements du FII
 | Plan batteries |  |  | 67,6 |  | 0 |  | 380 |  | 75 |
 |  | Aide à l’innovation | 58,8 |  | 58,8 |  | 58 ,8 |  | 58,8 |  |
 | TOTAL |  |  | 181,4 |  | 109 |  | 800,8 |  | 433,3 |
-<!-- /tableau -->
 
-Source : Ministère de l’économie, des finances et de la relance
+- **Source** : Ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 Au vu de ces constats de complexité de construction, de ressources peu sécurisées et de dépenses partiellement effectuées, la Cour réitère sa recommandation de supprimer du FII et de réintégrer les dépenses correspondantes dans des programmes du budget général. Le FII ne présente pas d’avantages tels qu’il puisse justifier une absence d’intervention parlementaire sans limite de durée une fois donnée l’autorisation initiale de 2018.
 
@@ -1019,10 +1013,8 @@ Il pourrait également prendre part à une revue approfondie du portefeuille pas
 
 COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 59
 
-### Annexe n° 3 : : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
-
 <!-- tableau id=p059-t211 pages=59 -->
-Annexe n° 3 :  : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
+- **Titre** : Annexe n° 3 :  : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2020 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |

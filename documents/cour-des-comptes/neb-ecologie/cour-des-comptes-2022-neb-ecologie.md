@@ -250,10 +250,8 @@ Pour les gestions 2021 et 2022, il convient de souligner les interactions entre 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
 
-###### Tableau n° 1 : évolution des crédits initiaux à périmètre courant et à périmètre constant entre 2021 et 2022 (en M€)
-
 <!-- tableau id=p014-t150 pages=14 -->
-Tableau n° 1 : évolution des crédits initiaux à périmètre courant et à périmètre constant entre 2021 et 2022 (en M€)
+- **Titre** : Tableau n° 1 : évolution des crédits initiaux à périmètre courant et à périmètre constant entre 2021 et 2022 (en M€)
 
 | (en M€) | Autorisations d’engagements › LFI 2021 | Autorisations d’engagements › LFI 2022 | Autorisations d’engagements › Evol périmètre courant | Autorisations d’engagements › Evol périmètre constant | Crédits de paiement › LFI 2021 | Crédits de paiement › LFI 2022 | Crédits de paiement › Evol périmètre courant | Crédits de paiement › Evol périmètre constant |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -273,9 +271,9 @@ Tableau n° 1 : évolution des crédits initiaux à périmètre courant et à p�
 | Total Mission | 21 264,57 | 21 577,01 | 1,47% | id | 20 729,40 | 21 248,92 | 2,51% | id |
 | dont HT2 | 18569,15 | 18838,56 | 1,45% | id | 18 033,99 | 18 510,47 | 2,64% | id |
 | dont T2 | 2695,42 | 2738,45 | 1,60% | id | 2 695,42 | 2 738,45 | 1,60% | id |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Le programme 113 – Paysages, eau et biodiversité connaît une nouvelle hausse de 6,47 % en AE et en CP, après une hausse importante en 2021 de 17,06 % en AE et 13,5 % en CP. En l’absence de mesures de périmètre, elle résulte notamment de mesures nouvelles pour la gestion du trait de côte (+2 M€), de la politique de gestion durable des ressources minérales (+3,5 M€), des subventions à l’ONF (+2,3 M€) et de 5 M€ au titre de la stratégie nationale biodiversité.
 
@@ -351,10 +349,8 @@ Rapporté à l’ensemble des crédits ouverts en LFI 2021 (P.355 inclus), le mo
 
 ###### Tableau n° 2 : montant et taux de mise en réserve initiale et de « surgel »
 
-###### par rapport aux crédits de LFI (2013-2022)
-
 <!-- tableau id=p018-t151 pages=18 -->
-par rapport aux crédits de LFI (2013-2022)
+- **Titre** : par rapport aux crédits de LFI (2013-2022)
 
 |  | AE hors titre 2 | CP hors titre 2 | Titre 2 (AE-CP) |
 | --- | --- | --- | --- |
@@ -369,9 +365,9 @@ par rapport aux crédits de LFI (2013-2022)
 | 2015 | 7,77 % | 7,74 % | 0,72 % |
 | 2014 | 7,70 % | 7,52 % | 0,86 % |
 | 2013 | 9,52 % | 9,17 % | 0,96 % |
-<!-- /tableau -->
 
-Source : Cour des comptes. A compter de 2021, le P.355 est intégré à l’assiette de calcul
+- **Source** : Cour des comptes. A compter de 2021, le P.355 est intégré à l’assiette de calcul
+<!-- /tableau -->
 
 En début de gestion, une partie des crédits de réserve a fait l’objet d’une annulation dans le cadre du décret d’avance du 7 avril 2022. La LFR 1 2022 a rouvert, à l’euro près, les crédits de réserve qui avaient été annulés.
 
@@ -410,10 +406,8 @@ Les reports de fonds de concours de 2022 sur 2023 resteront élevés mais devrai
 
 #### C - Des ouvertures de crédits significatives pour faire face aux conséquences de la crise énergétique
 
-###### Tableau n° 3 : annulations et ouvertures par programme en LFR (1 et 2)
-
 <!-- tableau id=p020-t182 pages=20 -->
-Tableau n° 3 : annulations et ouvertures par programme en LFR (1 et 2)
+- **Titre** : Tableau n° 3 : annulations et ouvertures par programme en LFR (1 et 2)
 
 | En M€ et | Annulation ou ouverture (HT2) | Annulation ou ouverture (HT2) | Taux d'annulation ou d'ouverture/LFI | Taux d'annulation ou d'ouverture/LFI | Taux d’annulation ou d’ouverture /crédits disponibles | Taux d’annulation ou d’ouverture /crédits disponibles |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -432,9 +426,9 @@ Tableau n° 3 : annulations et ouvertures par programme en LFR (1 et 2)
 | ››››› Total 2022 | 10 252,53 M€ | 7 988,41 M€ | 54,42% | 43,16% | 25,10% | 22,35% |
 | Dont ouverture en LFR |  |  |  |  |  |  |
 | › | 10 286,86 M€ | 8 030,95 M€ | 54,61% | 43,39% | 25,18% | 22,47% |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Au total, le solde des ouvertures et des annulations en LFR1 et LFR2 s’élève à 10 252,5 M€ en AE et 7 988,4 M€ en CP hors titre 2, soit respectivement plus de 25 % et 22 % des crédits disponibles. Ce niveau d’ouverture exceptionnellement élevé est lié aux mesures prises en cours d’année face aux conséquences de la guerre en Ukraine. L’essentiel des ouvertures concernent les programmes P.174, P.203 (en AE principalement) et P.345 (cf. infra).
 
@@ -537,10 +531,8 @@ Les dépenses en CP destinées aux entreprises représentent, en 2022, 23,61 Md�
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-###### Tableau n° 4 : répartition des dépenses d’intervention 2022 de la mission par catégorie
-
 <!-- tableau id=p026-t136 pages=26 -->
-Tableau n° 4 : répartition des dépenses d’intervention 2022 de la mission par catégorie
+- **Titre** : Tableau n° 4 : répartition des dépenses d’intervention 2022 de la mission par catégorie
 
 |  | AE › En M€ | AE › En % | CP › En M€ | CP › En % |
 | --- | --- | --- | --- | --- |
@@ -553,9 +545,9 @@ Tableau n° 4 : répartition des dépenses d’intervention 2022 de la mission p
 | Transferts aux collectivités territoriales | 491,80 | 2% | 372,22 | 1% |
 | Transferts aux autres collectivités | 598,15 | 2% | 456,72 | 2% |
 | Total | 32 726,75 | 100% | 28 597,02 | 100% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après Chorus
+- **Source** : Cour des comptes, d’après Chorus
+<!-- /tableau -->
 
 Comme en 2021, la part des transferts aux ménages représente 14 % des dépenses d’intervention de la mission (contre un quart en 2020). Ils sont portés quasi-exclusivement par le programme 174 – Énergie, climat et après mines au profit principal de cinq dispositifs : le bonus automobile (627,58 M€), la prime à la conversion (149,78 M€15), MaPrimeRénov’ (1 283,73 M€), le chèque énergie et les chèques exceptionnels16 (1 790,02 M€) et les prestations aux anciens mineurs et à leurs ayants-droit versées par l’ANGDM (240,49 M€).
 
@@ -573,18 +565,16 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
 27
 
-###### Tableau n° 5 : évolution 2020-2022 des crédits de personnel et des emplois de la mission
-
 <!-- tableau id=p027-t149 pages=27 -->
-Tableau n° 5 : évolution 2020-2022 des crédits de personnel et des emplois de la mission
+- **Titre** : Tableau n° 5 : évolution 2020-2022 des crédits de personnel et des emplois de la mission
 
 |  | Exécution 2020 | Exécution 2021 | LFI+ LF R 2022 transferts inclus | Exécuti on 2022 | % Évol. 2021-2022 | % réalisation LFI-LFR |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titre 2 (en M€) | 2 773,99 | 2 688,90 | 2 827,50 | 2 802,52 | 4,23 % | 99,1 % |
 | Emplois (en ETPT) | 38 350 | 36 289 | 35 681 | 35 332 | -2,64 % | 99,02 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après Chorus et données MTE. Le montant de T2 tient compte des mouvements de fongibilité asymétrique
+- **Source** : Cour des comptes d’après Chorus et données MTE. Le montant de T2 tient compte des mouvements de fongibilité asymétrique
+<!-- /tableau -->
 
 Le plafond d’emplois qui s’établit à 35 681 ETPT a été exécuté à un niveau légèrement plus faible qu’en 2021 (99,0 % contre 99,6 % en 2021 au périmètre de gestion) et s’établit à 35 332 ETPT. L’écart entre le plafond d’emplois et son exécution représente moins de 1 % des emplois exécutés. Les crédits de masse salariale ont été totalement consommés.
 
@@ -637,10 +627,8 @@ Le plafond d’emplois du pôle ministériel a connu une diminution de 15 % depu
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
 
-###### Tableau n° 6 : évolution du plafond d’emplois entre 2017 et 2022
-
 <!-- tableau id=p028-t136 pages=28 -->
-Tableau n° 6 : évolution du plafond d’emplois entre 2017 et 2022
+- **Titre** : Tableau n° 6 : évolution du plafond d’emplois entre 2017 et 2022
 
 | en ETPT | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | Évoluti on 2021/20 22 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -648,9 +636,9 @@ Tableau n° 6 : évolution du plafond d’emplois entre 2017 et 2022
 | Transferts prévus en gestion | 667 | 242 | 30 | 1 146 | 235 | 32 | -203 |
 | Exécution du plafond d'emplois | 41 088 | 40 250 | 38 865 | 38 350 | 36 289 | 35 332 | -957 |
 | Écart entre plafond et exécution | -970 | -320 | -538 | -151 | -149 | -349 |  |
-<!-- /tableau -->
 
-Source : Ministère. NB : Le tableau est présenté au format de gestion (soit P181+ P217+ P337 en 2017, et P181+ P217 en 2018 à 2022). Les plafonds d’emplois résultent des LFI 2017, des LFR 2018, 2019, 2020, 2021 et 2022
+- **Source** : Ministère. NB : Le tableau est présenté au format de gestion (soit P181+ P217+ P337 en 2017, et P181+ P217 en 2018 à 2022). Les plafonds d’emplois résultent des LFI 2017, des LFR 2018, 2019, 2020, 2021 et 2022
+<!-- /tableau -->
 
 En gestion, le plafond d’emploi est affecté par un solde de transfert de 32 ETPT, intégrant notamment un transfert entrant de 12 ETPT au titre de la création de la direction générale des affaires maritimes, de la pêche et de l'aquaculture (DGAMPA) ; et par un amendement en LFR de - 20 ETPT au profit de l’ADEME.
 
@@ -666,10 +654,8 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
 29
 
-###### Tableau n° 7 : évolution du schéma d’emploi entre 2017 et 2022
-
 <!-- tableau id=p029-t136 pages=29 -->
-Tableau n° 7 : évolution du schéma d’emploi entre 2017 et 2022
+- **Titre** : Tableau n° 7 : évolution du schéma d’emploi entre 2017 et 2022
 
 | Schéma d'emploi en ETP | Exécu-tion 2017 | Exécu-tion 2018 | Exécu-tion 2019 | Exécu-tion 2020 | Exécu-tion 2021 | LFI 2022 | Exécu-tion 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -677,9 +663,9 @@ Tableau n° 7 : évolution du schéma d’emploi entre 2017 et 2022
 | dont sorties pour retraite | 1 671 | 1 524 | 1 417 | 1 328 | 1387 | 1 308 | 1 284 |
 | Entrées | 2 631 | 2 437 | 2 377 | 2 339 | 2740 | 2 867 | 3 208 |
 | Variation des ETP (entrées moins sorties totales) | -722 | -801 | -811 | -775 | -744 | -224 | -307 |
-<!-- /tableau -->
 
-Source : Ministère
+- **Source** : Ministère
+<!-- /tableau -->
 
 Depuis 2013, le ministère a toujours systématiquement respecté (voire sur-exécuté certaines années), les objectifs qui lui étaient assignés en matière de réduction d’effectifs.
 
@@ -687,10 +673,8 @@ La gestion 2022 marque une inflexion du « dépyramidage »
 
 La déqualification de la structure des emplois (ou « dépyramidage », correspondant à un moindre recrutement d’agents de catégorie A que prévu et à des recrutements d’agents de catégorie B et C excédentaires), particulièrement marquée en 2020 et 2021, s’est infléchie en 2022, conformément au schéma d’emploi. Des ajustements en gestion ont notamment permis un renforcement de 11 ETP en A par rapport au schéma d’emploi initial, au titre de la « task-force résilience » pour la DGEC.
 
-###### Tableau n° 8 : réalisation du schéma d’emploi par catégorie d’emplois en 2022 (en ETP)
-
 <!-- tableau id=p029-t455 pages=29 -->
-Tableau n° 8 : réalisation du schéma d’emploi par catégorie d’emplois en 2022 (en ETP)
+- **Titre** : Tableau n° 8 : réalisation du schéma d’emploi par catégorie d’emplois en 2022 (en ETP)
 
 | Catégories | Schéma d’emploi initial | Schéma d’emploi ajusté en gestion | Exécution du schéma | Différence schéma exécuté/ initial |
 | --- | --- | --- | --- | --- |
@@ -698,26 +682,24 @@ Tableau n° 8 : réalisation du schéma d’emploi par catégorie d’emplois en
 | B | - 71 | -71 | -122 | -51 |
 | C | - 131 | -131 | -185 | -54 |
 | TOTAL en ETP | - 224 | -204 | - 307 | -83 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère
+- **Source** : Cour des comptes, d’après ministère
+<!-- /tableau -->
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-###### Tableau n° 9 : écart entre schéma d’emploi initial et exécuté par catégorie d’emplois en ETP (2014-2022)
-
 <!-- tableau id=p030-t163 pages=30 -->
-Tableau n° 9 : écart entre schéma d’emploi initial et exécuté par catégorie d’emplois en ETP (2014-2022)
+- **Titre** : Tableau n° 9 : écart entre schéma d’emploi initial et exécuté par catégorie d’emplois en ETP (2014-2022)
 
 | Catégories | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | Total 2014-2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A | - 200 | -20 | - 30 | -127 | - 144 | 29 | - 117 | - 72 | 22 | - 659 |
 | B | - 128 | - 108 | - 25 | -37 | 71 | -59 | - 14 | - 44 | - 51 | - 395 |
 | C | 312 | 125 | 155 | 163 | 118 | 25 | 118 | 151 | - 54 | 1 113 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après ministère
+- **Source** : Cour des comptes, d’après ministère
+<!-- /tableau -->
 
 Sur moyenne période, le ministère a eu tendance à « détruire » des emplois de catégorie A au-delà des cibles tandis qu’il « créait » plus d’emplois de catégorie C, en contradiction avec les besoins exprimés par le ministère en personnels qualifiés. L’année 2022 marque non seulement une création d’emplois de catégorie A supérieure à la cible, comme cela avait également été le cas en 2019, mais également une sur-exécution du schéma d’emploi pour les emplois de catégorie C, marquant une rupture avec les années 2014-2021, pendant lesquelles ont été créés 1 167 emplois de catégorie C au-delà des cibles.
 
@@ -788,10 +770,8 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
 33
 
-###### Tableau n° 10 : montant total des charges à payer automatiques, complémentaires et supplémentaires 2020-2022
-
 <!-- tableau id=p033-t149 pages=33 -->
-Tableau n° 10 : montant total des charges à payer automatiques, complémentaires et supplémentaires 2020-2022
+- **Titre** : Tableau n° 10 : montant total des charges à payer automatiques, complémentaires et supplémentaires 2020-2022
 
 | En M€ | CAP auto. | 2020 CAP compl. +suppl. | Total CAP | CAP auto. | 2021 CAP compl. +suppl. | Total CAP | CAP auto. | 2022 CAP compl. +suppl. | Total CAP | Évolution 2022/2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -805,18 +785,16 @@ Tableau n° 10 : montant total des charges à payer automatiques, complémentair
 | P 345 | 0 | 486,7. | 486,7 | 0 | 0 | 0 | 0 | 0 | 0 | s.o. |
 | P355 | s.o. | s.o. | s.o. | 0 | 0 | 0 | 0 | 0 | 0 | s.o. |
 | Total | 102,5 | 540,1 | 642,6 | 94 | 21,69 | 115,69 | 79,6 | 48,2 | 127,8 | 10% |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après MTE
+- **Source** : Cour des comptes, d’après MTE
+<!-- /tableau -->
 
 ###### 2 - Des restes à payer en forte augmentation
 
 Fin 2022, les restes à payer (RAP) atteignent 11,74 Md€, contre 7,12 Md€ en 2021, soit une hausse de 4,63 Md€ en estimation (+ 65 %).
 
-###### Tableau n° 11 : Évolution du montant des restes à payer (en M€)
-
 <!-- tableau id=p033-t480 pages=33 -->
-Tableau n° 11 : Évolution du montant des restes à payer (en M€)
+- **Titre** : Tableau n° 11 : Évolution du montant des restes à payer (en M€)
 
 | En M€ | 2021 | Évolution 2021 (est.) | 2022 (est.) | Évol. 2021-2022 en % | % de la mission | % de la LFI HT2 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -830,9 +808,9 @@ Tableau n° 11 : Évolution du montant des restes à payer (en M€)
 | P 345 | - | 0,6 | 0,6 | - | 0,01% | 0% |
 | P 355 | - | - | - | - | 0,00% | 0% |
 | Total | 7 115,2 | 4 629,8 | 11 186,6 | 57,22% | 100,00% | 60% |
-<!-- /tableau -->
 
-Source : MTE
+- **Source** : MTE
+<!-- /tableau -->
 
 Le programme 174 connaît une très forte hausse (+246 %) avec des restes à payer à fin 2022 de 2,6 Md€. Ce montant est en grande partie constitué des restes à payer des différents dispositifs du chèque énergie (classique, exceptionnel, fioul, bois) qui s’élèvent à 1,6 Md€ et des restes à payer de la prime de transition énergétique MaPrimeRénov’ pour 0,9 Md€. Le montant des restes à payer réparti est de 2,0 Md€, compte tenu de l’application d’un taux de chute pour les différentes campagnes du chèque énergie 2021 et 2022 (classique, exceptionnel, fioul, bois), réduisant le montant des engagements non couverts de 0,6 Md€.
 
@@ -929,10 +907,8 @@ La Cour encourage le ministère à approfondir la démarche de budgétisation «
 
 L’exécution 2022 de la mission ÉDMD a été marquée par les dispositifs de soutien nombreux, ouverts en cours de gestion, destinés à amortir les conséquences de l’augmentation des prix de l’énergie en direction des consommateurs. Inscrits dans le cadre des « boucliers tarifaires » gaz, électricité et carburant (cf. Annexe n° 4 :), ces dispositifs ont principalement été portés par les programmes 174 – Énergie, climat et après-mines et 345 – Service public de l’énergie, pour un total de 10,55 Md€.
 
-###### Tableau n° 12 : ouvertures de crédits sur les programmes 174 et 345 au titre des dispositifs de soutien aux ménages et entreprises dans le cadre des boucliers tarifaires (en AE, en Md€)
-
 <!-- tableau id=p039-t546 pages=39 -->
-Tableau n° 12 : ouvertures de crédits sur les programmes 174 et 345 au titre des dispositifs de soutien aux ménages et entreprises dans le cadre des boucliers tarifaires (en AE, en Md€)
+- **Titre** : Tableau n° 12 : ouvertures de crédits sur les programmes 174 et 345 au titre des dispositifs de soutien aux ménages et entreprises dans le cadre des boucliers tarifaires (en AE, en Md€)
 
 |  | Véhicule juridique | Mesure de soutien | Mesure de soutien | P. 174 | P. 174 | P. 345 | P. 345 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -943,9 +919,9 @@ Tableau n° 12 : ouvertures de crédits sur les programmes 174 et 345 au titre d
 | › LFR 2 |  |  | Chèque énergie exceptionnel |  | 1,8 |  |  |
 | › |  | Chèque bois |  | 0,23 |  |  |  |
 |  |  |  | TOTAL |  | 6,86 |  | 3,69 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
@@ -958,10 +934,8 @@ Si la Cour avait relevé dans la précédente NEB la plus grande lisibilité des
 
 Aux ouvertures exceptionnelles de crédits, il faut ajouter les dépenses liées à la crise énergétique mais payées sur des crédits prévus en loi de finances initiale. Au titre des différents boucliers tarifaires, hors ouvertures en cours de gestion, les dépenses portées par le programme 345 sont ainsi de 1,63 Md€.
 
-###### Tableau n° 13 : dépenses liées à la crise énergétique hors ouvertures au programme 345 (en Md€)
-
 <!-- tableau id=p040-t515 pages=40 -->
-Tableau n° 13 : dépenses liées à la crise énergétique hors ouvertures au programme 345 (en Md€)
+- **Titre** : Tableau n° 13 : dépenses liées à la crise énergétique hors ouvertures au programme 345 (en Md€)
 
 |  | Dépenses hors ouvertures |
 | --- | --- |
@@ -969,9 +943,9 @@ Tableau n° 13 : dépenses liées à la crise énergétique hors ouvertures au p
 | Bouclier gaz | 1,3 |
 | Remise carburants | 0,2 |
 | Total | 1,63 |
-<!-- /tableau -->
 
-Source : Cour des comptes Ces dépenses ont été financées sans ouverture de crédit, à partir des financements destinés au paiement des charges de service public de l’énergie et au prix d’un report de charge important sur 2023, et d’une suspension provisoire des paiements des montants dus à EDF durant un trimestre, selon des modalités détaillées en Annexe n° 7 :.
+- **Source** : Cour des comptes Ces dépenses ont été financées sans ouverture de crédit, à partir des financements destinés au paiement des charges de service public de l’énergie et au prix d’un report de charge important sur 2023, et d’une suspension provisoire des paiements des montants dus à EDF durant un trimestre, selon des modalités détaillées en Annexe n° 7 :.
+<!-- /tableau -->
 
 [^28]: 28 Article 89 de la loi n°2019-1479 du 28 décembre 2019 de finances pour 2020 supprimant le CAS TE et inscrivant toutes les charges de service public au sein d’un programme budgétaire dédié du budget général.
 
@@ -1012,19 +986,17 @@ Sur ce total de 2,5 Md€ de CP ouverts, 2,1 Md€ ont été consommés, soit un
 
 ###### Tableau n° 14 : crédits du budget général de l’État consacrés à « MaPrimeRénov’ »
 
-###### (2021-2022)
-
 <!-- tableau id=p042-t589 pages=42 -->
-(2021-2022)
+- **Titre** : (2021-2022)
 
 | En M€ de CP | Ouvertures 2022 | Exécuté 2022 | Taux d’exécution | Exécuté 2021 | Variation 2022/2021 |
 | --- | --- | --- | --- | --- | --- |
 | Montant | 2 511 | 2 102 | 83,7 % | 1 298 | \+61 % |
 | Dont 174 | 1 419 | 1 284 | 90,4 % | 709 | \+81 % |
 | Dont 362 | 1 092 | 870 | 79,7 % | 589 | \+48 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 [^32]: 32 Décret n°2020-26 et arrêté du 14 janvier 2020.
 
@@ -1055,10 +1027,8 @@ Le taux d’usage global est estimé à 87,5 % en 2022, dont 76,3 % consommés e
 
 À ces ouvertures initiales, se sont ajoutés les crédits ouverts par les deux lois de finances rectificatives pour le chèque énergie exceptionnel (pour 12 millions de ménages), la mesure « fioul » (pour 1,6 million de bénéficiaires) et le chèque « bois » (pour 2,6 millions de ménages).
 
-###### Tableau n° 15 : crédits (AE et CP) ouverts aux différents dispositifs de chèque énergie en 2022 (M€)
-
 <!-- tableau id=p044-t215 pages=44 -->
-Tableau n° 15 : crédits (AE et CP) ouverts aux différents dispositifs de chèque énergie en 2022 (M€)
+- **Titre** : Tableau n° 15 : crédits (AE et CP) ouverts aux différents dispositifs de chèque énergie en 2022 (M€)
 
 |  | Ouvertures 2022 › AE | Ouvertures 2022 › CP | Exécuté 2022 › AE | Exécuté 2022 › CP | Taux d’exécution › AE | Taux d’exécution › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1067,9 +1037,9 @@ Tableau n° 15 : crédits (AE et CP) ouverts aux différents dispositifs de chè
 | Mesure fioul | 230 | 230 | 230 | 51,9 | 100 % | 22,5 % |
 | Chèque bois | 230 | 230 | 230 | 50 | 100 % | 21,7 % |
 | Total | 3 180,7 | 2 740,1 | 3 026,3 | 1 881,2 | 97,8 % | 68,3 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Au total, 3,18 Md€ en AE et 2,74 Md€ en CP ont été ouverts en 2022 pour les différentes mesures de soutien aux ménages sur ces dispositifs. Si la consommation est de 97,8 % en AE, elle est toutefois très inférieure en CP, de 68,3 %. Le déploiement des chèques exceptionnels a ainsi pu s’appuyer sur l’ingénierie existante, mais le faible taux d’exécution pour les différentes mesures génère d’importants restes à payer sur la gestion 2023. Ce faible taux d’exécution ne peut pas simplement s’expliquer par l’ouverture tardive en gestion des crédits, la mesure « fioul » ayant par exemple été prévue dès l’été. Bien que ces différents dispositifs aient été ouverts pendant la crise, il existe un enjeu fort de calibrage des crédits ouverts au regard de prévisions plus serrées de leur consommation, pour assurer la pleine portée de l’autorisation parlementaire, en particulier le respect du principe d’annualité budgétaire, et d’assurer plus de lisibilité dans le suivi de ces mesures.
 
@@ -1563,10 +1533,8 @@ Parmi ces cinq dépenses fiscales, seule la DF 800201 relative au gazole non rou
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
 
-###### Tableau n° 16 : les cinq principales dépenses fiscales de la mission EDMD
-
 <!-- tableau id=p070-t134 pages=70 -->
-Tableau n° 16 : les cinq principales dépenses fiscales de la mission EDMD
+- **Titre** : Tableau n° 16 : les cinq principales dépenses fiscales de la mission EDMD
 
 | Prog | N°DF | Intitulé dans PLF 2023 | PLF 2022 | PLF 2022 › prévision › 2021 | PLF 2022 | PLF 2022 › prévision › 2022 | PLF 2023 | PLF 2023 › montant › 2021 | PLF 2023 | PLF 2023 › prévision › 2022 | PLF 2023 | PLF 2023 › prévision › 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1583,9 +1551,9 @@ Tableau n° 16 : les cinq principales dépenses fiscales de la mission EDMD
 | 174 | 830201 | Tarif réduit pour les gaz | 467 |  | 470 |  | 432 |  | 432 |  | 432 |  |
 |  |  | naturels consommés comme combustible dans les installations grandes consommatrices d’énergie et soumises au régime des quotas d’émission de gaz à effet de serre du dispositif ETS (niveau d'intensité énergétique au moins égal à 3 % en valeur de |  |  |  |  |  |  |  |  |  |  |
 |  |  | production ou 0,5 % en valeur ajoutée) |  |  |  |  |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : Voies et Moyens tome 2, annexé aux PLF 2022 et 2023
+- **Source** : Voies et Moyens tome 2, annexé aux PLF 2022 et 2023
+<!-- /tableau -->
 
 Un dispositif de performance aveugle sur les dépenses fiscales les plus onéreuses
 
@@ -1812,10 +1780,8 @@ Au regard du nombre, du coût ou de l’absence d’évaluation des dépenses fi
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
 
-##### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2021
-
 <!-- tableau id=p082-t161 pages=82 -->
-Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2021
+- **Titre** : Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2021
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2021 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |
@@ -1951,10 +1917,8 @@ Dans le même temps, les dépenses non liées au règlement des charges de servi
 
 Les actions provenant du CAS TE ont été réparties comme suit entre le programme 345 et le programme 174 :
 
-###### Tableau n° 17 : répartition des dépenses auparavant portées par le CAS TE entre les programmes 174 et 345
-
 <!-- tableau id=p091-t389 pages=91 -->
-Tableau n° 17 : répartition des dépenses auparavant portées par le CAS TE entre les programmes 174 et 345
+- **Titre** : Tableau n° 17 : répartition des dépenses auparavant portées par le CAS TE entre les programmes 174 et 345
 
 |  | P. 174 | P. 345 |
 | --- | --- | --- |
@@ -1965,9 +1929,9 @@ Tableau n° 17 : répartition des dépenses auparavant portées par le CAS TE en
 | › Frais d’intermédiation compte TE |  | X |
 | ›› Développement des interconnexions | X |  |
 | ›› Études techniques, financières et juridiques préalables aux appels d’offres d’éoliennes en mer | X |  |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
@@ -1978,10 +1942,8 @@ La gestion du programme 345 a été marquée par la création des boucliers tari
 
 Crédité d’un montant d’AE et de CP de 8,449 Md€ en LFI pour 2022 (contre 9,1 Md€ en LFI 2021), le programme 345 a été abondé de 2,990 Md€ (AE et CP) par décret n° 2022-512 du 7 avril 2022 portant ouverture et annulation de crédits à titre d’avance afin de financer la mesure de remise carburant et de 700 M€ par la loi n°2022-1157 du 16 août 2022 de finances rectificative pour 2022 afin de financer un nouveau dispositif destiné à sécuriser les approvisionnements en gaz. Avec ces ouvertures de crédits en cours d’exercice, le montant total des AE et CP s’est élevé à 12,139 Md€. La totalité des crédits a été consommée au cours de l’exercice 2022.
 
-###### Tableau n° 18 : ouverture de crédits sur le programme 345 en 2022
-
 <!-- tableau id=p092-t362 pages=92 -->
-Tableau n° 18 : ouverture de crédits sur le programme 345 en 2022
+- **Titre** : Tableau n° 18 : ouverture de crédits sur le programme 345 en 2022
 
 | En M€ | AE | CP |
 | --- | --- | --- |
@@ -1989,9 +1951,9 @@ Tableau n° 18 : ouverture de crédits sur le programme 345 en 2022
 | Décret d’avance | 2 990 | 2 990 |
 | LFR | 700 | 700 |
 | Total | 12 139,31 | 12 139,31 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Sur un montant de 12,1 Md€ de crédits consommés sur le programme 345 en 2022 en AE et en CP, un montant de 4,6 Md€ a été consacré au financement des mesures exceptionnelles de soutien aux consommateurs en lien avec la crise énergétique soit 38 % du montant total des crédits du programme 345. Regroupés dans une nouvelle action du programme101, ces crédits ont permis de financer la mesure de remise carburants pour 3,1 Md€, le bouclier gaz pour 1,3 Md€ et le bouclier électricité pour 0,13 Md€.
 
@@ -2002,10 +1964,8 @@ L’enveloppe restante (7,5 Md€) a financé les charges de service public qui 
 <!-- p. 93 -->
 <!-- entete-page: ANNEXES 93 -->
 
-###### Tableau n° 19 : consommation des crédits du programme 345 exercice 2022
-
 <!-- tableau id=p093-t138 pages=93 -->
-Tableau n° 19 : consommation des crédits du programme 345 exercice 2022
+- **Titre** : Tableau n° 19 : consommation des crédits du programme 345 exercice 2022
 
 | Actions | 2021 › AE | 2021 › CP | 2022 › AE | 2022 › CP |
 | --- | --- | --- | --- | --- |
@@ -2018,9 +1978,9 @@ Tableau n° 19 : consommation des crédits du programme 345 exercice 2022
 | 15. Frais divers | 72 419 229 | 72 419 229 | 60 943 670 | 60 512 710 |
 | 17. Mesures exceptionnelles de soutien aux consommateurs (remise carburants, boucliers électricité et gaz) |  |  | 4 620 782 042 | 4 620 653 093 |
 | TOTAL | 9 149 375 430 | 9 149 375 430 | 12 139 312 976 | 12 138 753 067 |
-<!-- /tableau -->
 
-Source : Cour des comptes (à partir de Chorus)
+- **Source** : Cour des comptes (à partir de Chorus)
+<!-- /tableau -->
 
 Le programme 345 a été sollicité pour financer des dispositifs de bouclier tarifaire qui se sont empilés tout au long de l’exécution budgétaire. Le bouclier tarifaire sur le gaz a été adopté en automne 2021 afin de geler le prix du gaz à son niveau d’octobre 2021. Le bouclier tarifaire sur l’électricité a été effectif en février 2022 et a consisté à limiter la hausse du prix de l’électricité à 4 %TTC pour les tarifs réglementés de vente. Initialement prévus jusqu’à la fin du premier semestre, les boucliers gaz et électricité ont été étendus jusqu’à la fin de l’année 2022 et ont été exécutés en AE et en CP à hauteur de 131,2 M€ pour le bouclier électricité et de 576,9 M€ pour le bouclier gaz. Ces montants représentent le paiement en 2022 de dispositifs d’avances de charges de service public, les boucliers donnant lieu à des charges qui seront versées durant l’année 2023104.
 
@@ -2035,10 +1995,8 @@ De plus, une remise sur les carburants, a été mise en œuvre du 27 mars au 31 
 
 Enfin, un dispositif de sécurisation du stockage gaz a été mis en place au second semestre, par la LFR1 d’août 2022 ; il a fait l’objet d’une ouverture de crédits de 700 M€ qui ont été consommés pour payer les sommes dues à EDF (cf. infra).
 
-###### Tableau n° 20 : soutien aux consommateurs (carburants, boucliers tarifaires électricité et gaz) financés par le programme 345 (exercice 2022)
-
 <!-- tableau id=p094-t294 pages=94 -->
-Tableau n° 20 : soutien aux consommateurs (carburants, boucliers tarifaires électricité et gaz) financés par le programme 345 (exercice 2022)
+- **Titre** : Tableau n° 20 : soutien aux consommateurs (carburants, boucliers tarifaires électricité et gaz) financés par le programme 345 (exercice 2022)
 
 | En € | AE | CP |
 | --- | --- | --- |
@@ -2046,9 +2004,9 @@ Tableau n° 20 : soutien aux consommateurs (carburants, boucliers tarifaires él
 | 17.2 Bouclier GAZ | 1 300 322 916 | 1 300 193 967 |
 | 17.3 Remise CARBURANTS | 3 189 200 000 | 3 189 200 000 |
 |  | 4 620 782 042 | 4 620 653 093 |
-<!-- /tableau -->
 
-Source : Cour des comptes (à partir de Chorus)
+- **Source** : Cour des comptes (à partir de Chorus)
+<!-- /tableau -->
 
 Seule la mesure carburant a fait l’objet d’une prise en charge par le programme 345 à partir des crédits ouverts par le décret d’avance d’avril 2022 (2,99 Md€). Cette mesure a fait l’objet d’une consommation de crédits du programme 345 de 3,189 Md€ dont un montant de 95 M€ constitue un trop perçu pour lequel le ministère a pris deux titres exécutoires de 90 M€105. L’ouverture de crédit de 2,990 Md€ intervenue avec le décret d’avance du 7 avril 2022 a permis de couvrir la quasi intégralité du besoin pour le premier semestre, le montant restant de 199,2 M€ a été financé par une diminution du versement des charges de service public de l’énergie.
 
@@ -2181,10 +2139,8 @@ De ce rapport, il ressort les éléments présentés ci-après.
 <!-- p. 101 -->
 <!-- entete-page: ANNEXES 101 -->
 
-###### Tableau n° 21 : évaluation de l’impact financier des engagements existants à fin 2021
-
 <!-- tableau id=p101-t152 pages=101 -->
-Tableau n° 21 : évaluation de l’impact financier des engagements existants à fin 2021
+- **Titre** : Tableau n° 21 : évaluation de l’impact financier des engagements existants à fin 2021
 
 | M€ (euros courants) | Paiements passés à fin 2021 | Reste à payer | Scénario haut › Reste à payer | Reste à payer | Scénario › PPE 56 haut › Reste à payer | Reste à payer | Scénario › PPE 56 › Reste à payer | Reste à payer | Scénario › PPE 42 › Reste à payer |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2199,9 +2155,9 @@ Tableau n° 21 : évaluation de l’impact financier des engagements existants �
 | TOTAL EnR électriques et cogénération | 48 447 | 56 680 |  | 86 263 |  | 106 646 |  | 125 267 |  |
 | Biométhane injecté | 650 | 12 386 |  | 12 763 |  | 13 209 |  | 14 754 |  |
 | TOTAL toutes filières | 49 097 | 69 603 |  | 99 730 |  | 122 620 |  | 142 904 |  |
-<!-- /tableau -->
 
-Source : Rapport  du Comité de gestion des charges de service public de l’énergie (février 2023)- Base de données CRE et MTE/DGEC)
+- **Source** : Rapport du Comité de gestion des charges de service public de l’énergie (février 2023)- Base de données CRE et MTE/DGEC)
+<!-- /tableau -->
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
@@ -2235,10 +2191,8 @@ Le reste à payer total des engagements pris avant fin 2021 dans le scénario ha
 <!-- p. 105 -->
 <!-- entete-page: ANNEXES 105 -->
 
-##### Annexe n° 9 : état des lieux des contrats d’objectifs et de performance des opérateurs
-
 <!-- tableau id=p105-t161 pages=105 -->
-Annexe n° 9 : état des lieux des contrats d’objectifs et de performance des opérateurs
+- **Titre** : Annexe n° 9 : état des lieux des contrats d’objectifs et de performance des opérateurs
 
 | Programmes P 217 P 203 P 159 P 113 | Opérateurs Ecole nationale des Ponts et Chaussées (ENPC) Ecole nationale des travaux publics de l’Etat (ENTPE) Agence de financement des infrastructures de transport de France (AFITF ) Voies navigables de France (VNF) Etablissement public de sécurité ferroviaire (EPSF) Société du Grand Paris (SGP) Institut national de l'information géographique et forestière (IGN) Météo-France Centre d'études et d'expertise sur les risques, l'environnement, la mobilité et l'aménagement (CEREMA) Agences de l'Eau (6 établissements) Parcs nationaux de France (11 établissements)- En 2020, création du parc national des forêts Office français de la biodiversité (OFB)- créé en 2020, issu de la fusion de l'AFB et de l'ONCFS Conservatoire de l’espace littoral et des rivages lacustres (CELRL) Établissement public du Marais Poitevin (EPMP) | Statut de l'établissement EPSCP EPSCP EPA EPIC EPA EPIC EPA EPA EPA EPA EPA EPA EPA EPA | Existence d'un COP oui oui oui oui oui non oui oui oui oui 10 COP signés sur 11 oui oui oui | Signé en 2020 X X X | Signé en 2021 X X X X | Signé en 2022 X X X X | Commentaires COP 2022-2026 COP 2021-2025 COP 2019-2023 COP 2020-2029 COP 2023-2025 Pas de COP envisagé. COP 2020-2024 COP 2019-2022 COP 2021-2024 adopté par le CA de septembre 2021. COP 2019-2024 Les COP 2019-2023 de dix Parcs nationaux ont été signés. Le COP du Parc national de Forêts, créé en 2019, sera élaboré lors du renouvellement des contrats des autres parcs. L'ensemble des COP sera donc signé en 2024. Le COP 2021-2025, signé en janvier 2022 COP 2021-2025 Prolongation du COP sur la période 2023-2025 moyennant des mises à jour sur une version amendée | Financement Taxe affectée SCSP taxe affectée taxe affectée Contribution de l'OFB contributions des agences de l'eau + SCSP taxe affectée |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2279,10 +2233,8 @@ Les données de Chorus ne permettent pas directement d’identifier l’ensemble
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
 
-###### Tableau n° 22 : consommation de crédits de paiements sur fonds de concours pour le programme 203 (en M€)
-
 <!-- tableau id=p108-t151 pages=108 -->
-Tableau n° 22 : consommation de crédits de paiements sur fonds de concours pour le programme 203 (en M€)
+- **Titre** : Tableau n° 22 : consommation de crédits de paiements sur fonds de concours pour le programme 203 (en M€)
 
 | Domaine fonctionnel | Libellé domaine fonctionnel | Titre 3 | Titre 5 | Titre 6 | Total général |
 | --- | --- | --- | --- | --- | --- |
@@ -2298,9 +2250,9 @@ Tableau n° 22 : consommation de crédits de paiements sur fonds de concours pou
 | 0203-50-01 | Aires de contrôle routier | 0,3 | 0,8 | 0,4 | 1,5 |
 | 0203-51-01 | infrastructur sécu ferrov | 0,8 | 0,3 | 19,3 | 20,3 |
 | Total général |  | 271,7 | 1 106,8 | 2 996,5 | 4 375,1 |
-<!-- /tableau -->
 
-Source : MTECT/DGITM
+- **Source** : MTECT/DGITM
+<!-- /tableau -->
 
 En comparant aux crédits consommés totaux du programme 203, il apparaît que les domaines fonctionnels, mentionnés dans le tableau n°24, financés sur fonds de concours, le sont à 100 %.
 
@@ -2326,24 +2278,20 @@ Les crédits portés par ce programme (tableau ci-dessous) visent à enregistrer
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
 
-###### Tableau n° 23 : évaluation de l’impact financier des engagements existants à fin 2021
-
 <!-- tableau id=p110-t154 pages=110 -->
-Tableau n° 23 : évaluation de l’impact financier des engagements existants à fin 2021
+- **Titre** : Tableau n° 23 : évaluation de l’impact financier des engagements existants à fin 2021
 
 | En € | Autorisations d'engagement › Consommées en 2020 | Autorisations d'engagement › Consommées en 2021 | Autorisations d'engagement › Demandées pour 2022 | Crédits de paiement › Consommés en 2020 | Crédits de paiement › Consommés en 2021 | Crédits de paiement › Demandés pour 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Charges de la dette de l’État | 399 967 320 | 688 788 739 | 836 000 100 | 399 967 320 | 688 788 739 | 836 000 100 |
-<!-- /tableau -->
 
-Source : Ministère de la transition écologique et de la cohésion des territoires
+- **Source** : Ministère de la transition écologique et de la cohésion des territoires
+<!-- /tableau -->
 
 Après amortissement de 1,7 Md€ de principal en 2020 et de 1,3 Md€ en 2021, la structure des engagements en cours début 2022 est présentée ci-après par type d'emprunt (tableau ci-dessous). Le taux d'intérêt moyen début 2022 est de 3,22 % pour les emprunts à taux fixe et de 1,95 % pour les emprunts indexés sur l'inflation.
 
-###### Tableau n° 24 : structure des engagements en cours concernant la dette de SNCF réseau reprise par l’État
-
 <!-- tableau id=p110-t400 pages=110 -->
-Tableau n° 24 : structure des engagements en cours concernant la dette de SNCF réseau reprise par l’État
+- **Titre** : Tableau n° 24 : structure des engagements en cours concernant la dette de SNCF réseau reprise par l’État
 
 |  | 1ère reprise (en Md€) | 2ème reprise (en Md€) | Total (en Md€) | Total en % |
 | --- | --- | --- | --- | --- |
@@ -2351,9 +2299,9 @@ Tableau n° 24 : structure des engagements en cours concernant la dette de SNCF 
 | Emprunts à taux variables | 0,7 | 0,3 | 0,9 | 3,0% |
 | Emprunts indexés sur l'inflation | 1,0 | 0,5 | 1,4 | 4,5% |
 | Total | 22,0 | 10,0 | 32 |  |
-<!-- /tableau -->
 
-Source : Ministère de la transition écologique et de la cohésion des territoires
+- **Source** : Ministère de la transition écologique et de la cohésion des territoires
+<!-- /tableau -->
 
 <!-- p. 111 -->
 <!-- entete-page: ANNEXES 111 -->
@@ -2362,10 +2310,8 @@ Source : Ministère de la transition écologique et de la cohésion des territoi
 
 ###### A – Les effectifs sous plafond des opérateurs
 
-###### Tableau n° 25 : plafonds d’effectifs des opérateurs de la mission 2017-2022 (LFI+LFR)
-
 <!-- tableau id=p111-t202 pages=111 -->
-Tableau n° 25 : plafonds d’effectifs des opérateurs de la mission 2017-2022 (LFI+LFR)
+- **Titre** : Tableau n° 25 : plafonds d’effectifs des opérateurs de la mission 2017-2022 (LFI+LFR)
 
 |  | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | Évolution 2017-2022 | Évolution 2017-2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2399,9 +2345,9 @@ Tableau n° 25 : plafonds d’effectifs des opérateurs de la mission 2017-2022 
 | › ENPC | 317 | 315 | 313 | 310 | 307 | 307 | -10 | -3% |
 | › ENTPE | 165 | 164 | 163 | 160 | 158 | 158 | -7 | -4% |
 | TOTAL Opérateurs EDMD | 20 237 | 19 791 | 19 578 | 19 312 | 19 266 | 19 374 | -863 | -4% |
-<!-- /tableau -->
 
-Source : Documents budgétaires. L’AFITF et GEODERIS (GIP) ne sont pas mentionnés dans le tableau, ne bénéficiant pas d’autorisation d’emploi sous plafond.
+- **Source** : Documents budgétaires. L’AFITF et GEODERIS (GIP) ne sont pas mentionnés dans le tableau, ne bénéficiant pas d’autorisation d’emploi sous plafond.
+<!-- /tableau -->
 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->

@@ -28,7 +28,6 @@ errata: []
 # Résultats et gestion
 
 <!-- p. 3 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 # Sommaire
 
@@ -62,7 +61,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 <!-- sommaire -->
   - B - Des dépenses fiscales qui augmentent nettement en 2022 dans un contexte de tensions inflationnistes — p. 94
@@ -98,7 +96,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 <!-- sommaire -->
   - SOMMAIRE — p. 5
@@ -119,7 +116,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 # Procédures et méthodes
 
@@ -139,7 +135,6 @@ Ces travaux et leurs suites sont réalisés par les six chambres thématiques qu
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 Trois principes fondamentaux gouvernent l’organisation et l’activité
 
@@ -156,7 +151,6 @@ La collégialité intervient pour conclure les principales étapes des procédur
 Le projet de rapport soumis à la chambre du conseil a été préparé par une formation interchambres présidée par M. Charpy, président de chambre, puis par Mme Camby, présidente de chambre, et composée de MM. Guibert, Viola, Glimet, Mme Périn, M. Rolland, Mme Soussia, MM. Giannesini, Bouvard, Oseredczuk, Boullanger, Mme Lignot-Leloup, M. Fourrier, conseillers maîtres. Mme Bossière, avocat général, représentait le Procureur général.
 
 <!-- p. 9 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 PROCÉDURES ET MÉTHODES
 
@@ -181,7 +175,6 @@ Le rapport de la Cour des comptes sur le budget de l’État est accessible en l
 Il est également diffusé par La Documentation française.
 
 <!-- p. 11 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 # Délibéré
 
@@ -195,7 +188,6 @@ Ont participé au délibéré : M. Moscovici, Premier président, Mme Podeur, M.
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 Ont été entendus :
 
@@ -212,7 +204,6 @@ Mme Wirgin, secrétaire générale, assurait le secrétariat de la chambre du co
 Fait à la Cour, le 4 avril 2023
 
 <!-- p. 13 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 # Synthèse
 
@@ -232,7 +223,6 @@ Le troisième élément préoccupant est le retournement marqué de la charge de
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 Enfin, la quatrième caractéristique de la gestion 2022 prolonge ce qui avait été observé en 2020 et 2021 : une tendance marquée à la budgétisation d’enveloppes importantes qui apparaissent sous-consommées en cours d’année, reportées sur l’exercice suivant et parfois en partie redéployées. Cette tendance porte atteinte au principe d’annualité ; elle pose aussi question au regard du principe de spécialité. De surcroît, elle nuit à la lisibilité de l’autorisation parlementaire.
 
@@ -255,7 +245,6 @@ Dans un contexte de forte inflation, particulièrement marquée sur les produits
 [^1]: 1 Les dépenses sont nettes des remboursements et dégrèvements d’impôts.
 
 <!-- p. 15 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 SYNTHÈSE
 
@@ -279,7 +268,6 @@ La stratégie de réponse budgétaire au choc inflationniste et aux conséquence
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 - la charge d’intérêt de la dette, sur laquelle l’État ne dispose pas de levier, a excédé de 13,2 Md€ celle de 2021 notamment en raison de la hausse de la charge liée aux emprunts indexés sur l’inflation.
 
@@ -300,7 +288,6 @@ Enfin, le niveau des engagements n’ayant pas encore donné lieu à paiement ri
 En 2022, le total des recettes nettes du budget général (y compris fonds de concours et attributions de produits) s’est élevé à 287,5 Md€ après déduction des prélèvements sur recettes, de 43,0 Md€ pour les collectivités territoriales et de 24,2 Md€ pour l’Union européenne. Ce montant est en
 
 <!-- p. 17 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 SYNTHÈSE
 
@@ -320,7 +307,6 @@ Les recettes non fiscales perçues par l’État, soit 23,9 Md€, ont été sup
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 Enfin, le coût des dépenses fiscales connaît une augmentation de 4,6 Md€ en 2022, pour atteindre un total de 94,2 Md€, principalement sous l’effet de la forte hausse du coût du régime de taxation forfaitaire au tonnage des entreprises de transport maritime. La Cour constate à nouveau le caractère inopérant des mécanismes destinés à stabiliser le nombre et le coût de ces dépenses fiscales et la non-réalisation du programme d’évaluation de leur efficacité qui était prévu en LFI 2020, seules trois d’entre elles ayant été menées à bien en trois ans.
 
@@ -339,7 +325,6 @@ Le gain total de 43,0 Md€ en recettes est plus que compensé par une exécutio
 Le niveau du déficit se révèle également éloigné des prévisions de la dernière loi de finances rectificative de l’année (décembre 2022), qui l’estimait à 171,0 Md€. C’est la troisième année consécutive que le solde budgétaire est significativement moins dégradé que ne le prévoyait la dernière loi de finances rectificative.
 
 <!-- p. 19 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 SYNTHÈSE
 
@@ -359,7 +344,6 @@ La tendance à la constitution d’enveloppes budgétaires globales mobilisables
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 De plus, comme en 2020 et 2021, plusieurs interrogations existent sur le respect du principe de spécialité budgétaire. En effet, les redéploiements massifs permis par ces reports, ces enveloppes globales et le décret d’avance précité bénéficient finalement à d’autres politiques publiques que celles qui avaient justifié leur autorisation initiale.
 
@@ -382,7 +366,6 @@ Les relations financières entre l’État et les collectivités territoriales e
 Selon les documents budgétaires, les transferts de l’État aux collectivités territoriales ont atteint 107,7 Md€ en 2022, soit une augmentation de 2,5 Md€ (+ 2,4 %) par rapport à 2021, mais une baisse de 7,0 Md€ (- 5,8 %) par rapport à 2020. Ce montant, présenté en annexe à la
 
 <!-- p. 21 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 SYNTHÈSE
 
@@ -404,7 +387,6 @@ Certains circuits financiers entre l’État et les administrations de sécurit�
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 Le budget de l’Union européenne, enfin, a atteint 175,5 Md€ en crédits d’engagement (CE) et 163,5 Md€ en crédits de paiement (CP) au terme de de cinq budgets rectificatifs du fait notamment de la guerre en Ukraine, qui a entraîné des dépenses exceptionnelles. En 2022, le prélèvement sur recettes en faveur de l’UE, qui constitue l’essentiel de la contribution de la France au budget européen, s’est élevé à 24,23 Md€, soit une baisse conjoncturelle de 8 % (- 2,1 Md€) par rapport à l’exécution 2021.
 
@@ -415,7 +397,6 @@ Cette diminution inattendue du PSR-UE en 2022 ne modifie pas pour les années à
 Compte tenu de ces constats, la Cour formule plusieurs recommandations destinées à améliorer la gestion budgétaire de l’État dès 2023.
 
 <!-- p. 23 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 # Récapitulatif des recommandations
 
@@ -432,7 +413,6 @@ Compte tenu de ces constats, la Cour formule plusieurs recommandations destinée
 \6. Préciser, dans le projet annuel de performance du compte d’affectation spéciale Pensions, les hypothèses sous-jacentes à la prévision triennale d’évolution des dépenses, des recettes et du solde du CAS et présenter une trajectoire d’évolution à plus long terme (recommandation nouvelle, figurant dans les observations définitives de la Cour des comptes relatives au service des retraites de l’État).
 
 <!-- p. 25 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 # Introduction
 
@@ -456,7 +436,6 @@ Il convient enfin de noter que la gouvernance des finances publiques a été mar
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 ###### Les conséquences du rejet du projet de loi de règlement et d’approbation des comptes de 2021
 
@@ -485,7 +464,6 @@ Enfin, l’article 41 de la Lolf dispose : « Le projet de loi de finances de l'
 [^3]: 3 Compte de concours financiers Prêts à des États étrangers, compte de commerce Opérations commerciales des domaines, comptes d’opérations monétaires Émission des monnaies métalliques et Pertes et bénéfices de change.
 
 <!-- p. 27 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 # Chapitre I
 
@@ -501,12 +479,9 @@ L’examen de la gestion budgétaire conduit enfin à constater, cette année en
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
-
-###### Tableau n° 1 : formation du solde budgétaire 2022 (en M€)
 
 <!-- tableau id=p028-t198 pages=28 -->
-Tableau n° 1 : formation du solde budgétaire 2022 (en M€)
+- **Titre** : Tableau n° 1 : formation du solde budgétaire 2022 (en M€)
 
 | En M€ | Exécution 2021 | LFI 2022 | LFR1 2022 | LFR2 2022 | Exécution 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -530,12 +505,11 @@ Tableau n° 1 : formation du solde budgétaire 2022 (en M€)
 | Solde comptes d'opérations monétaires | 94 | 87 | 87 | 87 | 15 |
 | Solde comptes spéciaux (l) | 786 | -85 | 394 | 3 021 | 6 726 |
 | Solde général (j + k + l) | - 170 732 | - 153 828 | - 178 426 | - 170 977 | - 151 442 |
+
+- **Source** : Cour des comptes – données direction du budget. Dans ce tableau, comme dans le reste du rapport, une totalisation peut légèrement différer de l’addition de ses composantes, du fait d’arrondis
 <!-- /tableau -->
 
-Source : Cour des comptes – données direction du budget. Dans ce tableau, comme dans le reste du rapport, une totalisation peut légèrement différer de l’addition de ses composantes, du fait d’arrondis
-
 <!-- p. 29 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -561,7 +535,6 @@ Le décret d’avance du 7 avril 2022 a permis de financer une partie des mesure
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 Les ouvertures de crédits devaient, de plus, financer des aides aux entreprises grandes consommatrices d’énergie (1,5 Md€) et des concours aux secteurs particulièrement affectés par la crise (agriculture, transport, travaux publics, pêche – pour 1,1 Md€ au total). Enfin, une ouverture de crédits de 0,4 Md€ a été prévue pour l’accueil des réfugiés ukrainiens.
 
@@ -580,7 +553,6 @@ Elle a également prévu 52,0 Md€5 (+ 13,1 %) de dépenses supplémentaires (d
 [^4]: 4 Cour des comptes, Rapport sur les crédits ouverts par décret d’avance, juillet 2022. 5 Y compris les prévisions de consommation de crédits de 2021 reportés sur 2022.
 
 <!-- p. 31 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -604,7 +576,6 @@ Les dépenses nouvelles, d’un montant de 4,4 Md€ sur le budget général, fi
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 Au titre des annulations de crédits, le texte prévoyait notamment une baisse de 2,0 Md€ des provisions sur les prêts garantis par l’État (PGE), et une diminution du même montant (2,0 Md€) sur le compte d’affectation spéciale Participations financières de l’État.
 
@@ -625,7 +596,6 @@ Source : lois de règlement pour 2008 à 2020, projet de loi de règlement pour 
 Le maintien du déficit à un niveau élevé, malgré un rebond des recettes, résulte d’une nouvelle augmentation marquée des dépenses, après les fortes augmentations enregistrées en 2020 et 2021.
 
 <!-- p. 33 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -641,7 +611,6 @@ La dépense de l’État en 2022 est ainsi supérieure de 109,6 Md€ (+ 31,9 %6
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 b) Un solde budgétaire en définitive proche de la prévision de la loi de finances initiale, mais éloigné des révisions en cours d’année
 
@@ -649,10 +618,8 @@ En s’établissant à ‑ 151,4 Md€ en exécution, le solde budgétaire de l�
 
 Il est en revanche moins dégradé que ce que prévoyaient les deux lois de finances rectificatives : il est ainsi inférieur de 27,0 Md€ à la prévision de la première LFR publiée le 16 août 2022 et de 19,6 Md€ à la prévision de la seconde LFR publiée le 1er décembre 2022.
 
-###### Tableau n° 2 : solde budgétaire de l’État en 2022 dans les lois de finances et en exécution (Md€)
-
 <!-- tableau id=p034-t358 pages=34 -->
-Tableau n° 2 : solde budgétaire de l’État en 2022 dans les lois de finances et en exécution (Md€)
+- **Titre** : Tableau n° 2 : solde budgétaire de l’État en 2022 dans les lois de finances et en exécution (Md€)
 
 |  | LFI 2022 | LFR 1 2022 | LFR 2 2022 | Exéc. 2022 | Écart exéc. - LFI | Écart exéc. - LFR 2 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -667,14 +634,13 @@ Tableau n° 2 : solde budgétaire de l’État en 2022 dans les lois de finances
 | Solde des budgets annexes | 0,0 | 0,0 | 0,3 | 0,0 | 0,0 | - 0,3 |
 | Solde comptes spéciaux | -0,1 | 0,4 | 3,0 | 6,7 | 6,8 | 3,7 |
 | Solde général | - 153,8 | - 178,4 | - 171,0 | - 151,4 | 2,4 | 19,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes – données direction du budget PSR : prélèvements sur recettes
+- **Source** : Cour des comptes – données direction du budget PSR : prélèvements sur recettes
+<!-- /tableau -->
 
 Le faible écart à la loi de finances initiale recouvre deux écarts de prévision importants, qui se compensent. Les recettes fiscales sont en effet très supérieures (+ 35,7 Md€) à la prévision initiale. Cet écart est principalement lié à une évolution spontanée bien meilleure que prévu, à laquelle s’ajoute notamment un gain sur les recettes non fiscales (+ 3,8 Md€), ainsi qu’un solde positif des comptes spéciaux (+ 6,8 Md€ au total), dont + 5,0 Md€ sur le compte d’affectation spéciale Participations financières de l’État et + 2,2 Md€ sur le compte de concours financiers Avances aux collectivités territoriales, d’autres comptes spéciaux affichant une solde déficitaire.
 
 <!-- p. 35 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -694,25 +660,22 @@ Enfin, l’amélioration du solde par rapport à la seconde loi de finances rect
 
 Les deux premiers effets se manifestent pour la troisième année consécutive, même si les écarts constatés en 2022 sont inférieurs aux deux années précédentes.
 
-###### Tableau n° 3 : écart entre l’exécution et les prévisions de la dernière loi de finances rectificative, en Md€
-
 <!-- tableau id=p035-t510 pages=35 -->
-Tableau n° 3 :  écart entre l’exécution et les prévisions de la dernière loi de finances rectificative, en Md€
+- **Titre** : Tableau n° 3 :  écart entre l’exécution et les prévisions de la dernière loi de finances rectificative, en Md€
 
 |  | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- |
 | Recettes du budget général | \+ 2,2 | \+ 10,9 | \+ 19,7 | \+ 8,6 |
 | Dépenses du budget général | - 0,5 | - 29,7 | - 8,7 | - 7,5 |
 | Solde du budget général | \+ 2,7 | \+ 40,6 | \+ 28,4 | \+ 16,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes – données direction du budget
+- **Source** : Cour des comptes – données direction du budget
+<!-- /tableau -->
 
 Les incertitudes liées à la situation économique peuvent en partie expliquer ces écarts. Mais, le fait qu’ils se soient produits trois ans de suite dans le même sens dans des contextes économiques très différents souligne la nécessité d’améliorer la qualité des prévisions de la dernière loi de finances rectificative, surtout lorsqu’elle est publiée début décembre.
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 ##### 3 - Le résultat de l’État en comptabilité nationale et en comptabilité générale
 
@@ -729,7 +692,6 @@ D’autres différences ont trait à l’application du principe des droits cons
 [^7]: 7 La comptabilité en droits constatés prend en compte une opération lorsqu’intervient son fait générateur, indépendamment du moment où interviennent les encaissements ou les décaissements.
 
 <!-- p. 37 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -751,7 +713,6 @@ En second lieu, certaines opérations ont un fait générateur différent dans l
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 Enfin, d’autres opérations (pour compte de tiers, trésorerie, etc.) ont un effet plus limité et dégradent le solde en comptabilité générale de 0,8 Md€ supplémentaires.
 
@@ -759,10 +720,8 @@ Enfin, d’autres opérations (pour compte de tiers, trésorerie, etc.) ont un e
 
 En 2022, les recettes nettes du budget général (y compris fonds de concours et attributions de produits) se sont élevées à 287,5 Md€, en augmentation de 32,3 Md€ par rapport à 2021 et de 43,0 Md€ par rapport à la prévision de la loi de finances initiale.
 
-###### Tableau n° 4 : les recettes du budget général en 2022
-
 <!-- tableau id=p038-t441 pages=38 -->
-Tableau n° 4 : les recettes du budget général en 2022
+- **Titre** : Tableau n° 4 : les recettes du budget général en 2022
 
 |  | Exéc. 2020 | Exéc. 2021 | LFI 2022 | Exéc. 2022 | Écart exéc. 2022-2021 | Écart exéc. - LFI 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -773,12 +732,11 @@ Tableau n° 4 : les recettes du budget général en 2022
 | PSR au profit des collectivités territoriales | - 42,0 | - 43,4 | - 43,2 | - 43,0 | 0,3 | 0,2 |
 | Fonds de concours et att. de produits | 12,0 | 8,0 | 6,3 | 7,5 | -0,5 | 1,2 |
 | Recettes nettes, après PSR et y compris fonds de concours et attributions de produits | 217,0 | 255,2 | 244,4 | 287,5 | 32,3 | 43,0 |
+
+- **Source** : Cour des comptes – données direction du budget PSR : prélèvements sur recettes
 <!-- /tableau -->
 
-Source : Cour des comptes – données direction du budget PSR : prélèvements sur recettes
-
 <!-- p. 39 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -794,7 +752,6 @@ L’évolution spontanée des recettes fiscales a été très partiellement cont
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 La prévision des recettes fiscales, encore très dynamique en 2022 après une année exceptionnelle en 2021, a fait l’objet de révisions à la hausse tout au long de l’année, à l’occasion des lois de finances successives. Elle est ainsi passée de 287,6 Md€ en LFI à 311,6 Md€ en LFR 1, puis 315,8 Md€ en LFR 2. Ces révisions, bien que significatives, se sont toutefois à nouveau révélées insuffisantes, puisque l’exécution des recettes fiscales, à 323,3 Md€, a largement dépassé (de 7,5 Md€) les prévisions de la dernière LFR et se situe 35,7 Md€ au-dessus de la prévision de la LFI. Ces écarts sont plus faibles que ceux, exceptionnels, qui avaient été constatés en 2021 (+ 18,2 Md€ par rapport à la dernière loi de finances rectificative et 37,9 Md€ au-dessus de la prévision de la loi de finances initiale) mais demeurent bien supérieurs à la moyenne historique. Une grande part de ces deux écarts (respectivement 42 % par rapport à la LFR 2 et 62 % par rapport à la LFI) concerne l’impôt sur les sociétés.
 
@@ -807,7 +764,6 @@ Source : lois de finances, direction du budget
 Après s’être maintenues à un niveau relativement stable depuis 2013, les recettes non fiscales ont connu une forte augmentation en 2021 (+ 43,2 %), qui s’est poursuivie en 2022 (+ 2,7 Md€, soit + 12,7 %).
 
 <!-- p. 41 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -835,7 +791,6 @@ Les dépenses de la mission Plan de relance se sont également réduites (- 7,3 
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 ##### 2 - D’importants dispositifs de soutien pour faire face à la hausse du prix de l’énergie
 
@@ -849,10 +804,8 @@ Dans un contexte de forte inflation, plus particulièrement sur les produits én
 
 - du chèque énergie exceptionnel, d’un montant de 0,9 Md€.
 
-###### Tableau n° 5 : mesures de soutien pour faire face à la hausse des prix (Md€)
-
 <!-- tableau id=p042-t499 pages=42 -->
-Tableau n° 5 : mesures de soutien pour faire face à la hausse des prix (Md€)
+- **Titre** : Tableau n° 5 : mesures de soutien pour faire face à la hausse des prix (Md€)
 
 |  | 2021 | 2022 |
 | --- | --- | --- |
@@ -868,12 +821,11 @@ Tableau n° 5 : mesures de soutien pour faire face à la hausse des prix (Md€)
 | Aide pour les entreprises des travaux publics | 0,0 | < 0,1 |
 | Aide aux pêcheurs | 0,0 | < 0,1 |
 | Total | 0,5 | 11,1 |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
 <!-- p. 43 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -907,7 +859,6 @@ La croissance des autres dépenses (31,0 Md€) traduit une progression forte de
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 ###### Graphique n° 4 : décomposition de l’évolution des dépenses du budget général de l’État entre 2021 et 2022
 
@@ -920,16 +871,13 @@ En trois ans (2019-2022), la progression des dépenses de l’État a atteint pr
 En 2022, le solde des comptes spéciaux (hors opérations avec le Fonds monétaire international - FMI) s’est établi à + 6,7 Md€, en amélioration de 6,8 Md€ par rapport à la prévision de loi de finances initiale, et de 5,9 Md€ par rapport à 2021.
 
 <!-- p. 45 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
 45
 
-###### Tableau n° 6 : solde des budgets annexes et des comptes spéciaux (M€)
-
 <!-- tableau id=p045-t198 pages=45 -->
-Tableau n° 6 : solde des budgets annexes et des comptes spéciaux (M€)
+- **Titre** : Tableau n° 6 : solde des budgets annexes et des comptes spéciaux (M€)
 
 | Exéc. 2021 | LFI 2022 | LFR 1 2022 | LFR 2 2022 | Exéc. 2022 | Écart exéc. - LFI 2022 | Écart exéc 2022 - 2021 |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -939,9 +887,9 @@ Tableau n° 6 : solde des budgets annexes et des comptes spéciaux (M€)
 | Comptes de commerce | 407 | 76 | 76 | 76 | 110 | 34 | - 297 |
 | Comptes d'opérations monétaires | 94 | 87 | 87 | 87 | 15 | - 72 | - 79 |
 | Comptes spéciaux | 786 | - 85 | 394 | 3 021 | 6 726 | 6 811 | 5 940 |
-<!-- /tableau -->
 
-Source : Cour des comptes – données direction du budget (hors FMI)
+- **Source** : Cour des comptes – données direction du budget (hors FMI)
+<!-- /tableau -->
 
 L’écart fortement positif de 6,8 Md€ du solde des comptes spéciaux par rapport à la prévision de la loi de finances initiale est la résultante de plusieurs mouvements, dont deux relativement importants. Ainsi, le solde du CAS Participations financières de l’État est positif de 5,0 Md€, sous l’effet notamment du report des opérations de nationalisation complète d’EDF, qui devraient s’achever en 2023. 11,5 Md€ ont été versés du budget général14 sur le CAS pour financer cette renationalisation et d’autres opérations.
 
@@ -957,7 +905,6 @@ Annoncée quelques semaines plus tard, l’offre publique d’achat simplifiée 
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 De plus, le solde du compte de concours financiers Avances aux collectivités territoriales s’est amélioré de 2,2 Md€, principalement en raison d’une hausse des recettes de cotisation sur la valeur ajoutée des entreprises (CVAE), due à l’amélioration de leur situation en 2021.
 
@@ -967,10 +914,8 @@ Le solde en exécution (+ 6,7 Md€) est en définitive nettement supérieur à 
 
 Le solde des seuls comptes d’affectation spéciale s’établit à 4,5 Md€ en 2022.
 
-###### Tableau n° 7 : solde des comptes d’affectation spéciale en exécution (en M€)
-
 <!-- tableau id=p046-t417 pages=46 -->
-Tableau n° 7 : solde des comptes d’affectation spéciale en exécution (en M€)
+- **Titre** : Tableau n° 7 : solde des comptes d’affectation spéciale en exécution (en M€)
 
 | en M€ | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- |
@@ -986,12 +931,11 @@ Tableau n° 7 : solde des comptes d’affectation spéciale en exécution (en M�
 | Services nationaux de transport conventionnés de voyageurs | 20 | 37 | 0 | 0 |
 | Transition énergétique | 19 | 25 | 0 | 0 |
 | Total comptes d'affectation spéciale | 3 437 | 118 | - 363 | 4 459 |
+
+- **Source** : direction du budget
 <!-- /tableau -->
 
-Source : direction du budget
-
 <!-- p. 47 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -1011,7 +955,6 @@ En 2022, le besoin de financement s’est élevé à 280,0 Md€, en baisse de 5
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 ###### Graphique n° 5 : besoin de financement de l’État (Md€)
 
@@ -1024,7 +967,6 @@ Ces variations liées à celles du déficit à financer sont également liées a
 [^15]: 15 Cette charge est de 15,5 Md€ en exécution, cf. infra, contre 4,9 Md€ prévus. La baisse de ces autres besoins en trésorerie constatée en exécution vient de décaissements moindres qu’attendus sur les Programmes d’investissements d’avenir (PIA).
 
 <!-- p. 49 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -1034,10 +976,8 @@ l’enregistrement de l’incidence de l’inflation sur l’ensemble du portefe
 
 Enfin, apparaît dans le tableau de financement une ligne destinée à retracer budgétairement le remboursement du surcroît de dette lié à la crise sanitaire (ligne Ressources affectées à la CDP, voir encadré infra).
 
-###### Tableau n° 8 : tableau de financement, prévision et exécution (Md€)
-
 <!-- tableau id=p049-t271 pages=49 -->
-Tableau n° 8 :  tableau de financement, prévision et exécution (Md€)
+- **Titre** : Tableau n° 8 :  tableau de financement, prévision et exécution (Md€)
 
 |  | Exéc. 2021 | LFI 2022 | LFR 1 2022 | LFR 2 2022 | Exéc. 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -1055,15 +995,14 @@ Tableau n° 8 :  tableau de financement, prévision et exécution (Md€)
 | Variation des disponibilités du trésor à la Banque de France et placement de trésorerie de l’État | - 4,4 | 32,2 | 52,2 | 50,5 | 35,2 |
 | Autres ressources de trésorerie | 17,2 | 3,5 | - 2,3 | - 11,0 | - 11,3 |
 | TOTAL | 285,3 | 297,6 | 311,8 | 304,4 | 280,0 |
-<!-- /tableau -->
 
-Source : AFT, données au 28 mars 2023. Dans ce tableau, une totalisation peut légèrement différer de l’addition de ses composantes, du fait d’arrondis.
+- **Source** : AFT, données au 28 mars 2023. Dans ce tableau, une totalisation peut légèrement différer de l’addition de ses composantes, du fait d’arrondis.
+<!-- /tableau -->
 
 [^16]: 16 Lors de l’arrivée à maturité d’un titre indexé, le montant remboursé est calculé en multipliant le nominal du titre par un coefficient dépendant de l’évolution de l’inflation sur la période de vie du titre. Une provision pour « charge d’indexation » est enregistrée annuellement, entre deux dates de tombées de coupon (voir infra), pour évaluer la charge budgétaire potentielle sur la totalité de l’encours de titres indexés, quand bien même il n’y a pas de décaissement effectif. Cette provision est prise conformément aux dispositions de l’article 125 de la loi n° 99-1172 du 30 décembre 1999 (LFI 2000) qui dispose que « la charge budgétaire correspondant au coût représentatif de l'indexation des obligations et bons du Trésor, telle qu'autorisée par l'article 19 de la loi n° 98-546 du 2 juillet 1998 […] et constatée à la date de détachement du coupon, est inscrite chaque année en loi de finances au titre premier des dépenses ordinaires des services civils du budget général ».
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 En exécution sur 2022, le déficit à financer représente 54 % du besoin de financement. Le déficit  tient une part prépondérant dans le besoin de financement, devant l’amortissement des titres venus à échéance, depuis le début de la crise sanitaire : en 2019, le déficit à financer ne représentait que 42 % du besoin de financement. Cette évolution est liée à la persistance de déficits budgétaires élevés au cours des trois dernières années.
 
@@ -1080,7 +1019,6 @@ La création de ce programme 369 a une portée réelle réduite et nuit à la li
 [^17]: 17 Ce chiffre de 5,9 % est issu d’un calcul analytique qui permet, avec les hypothèses de trajectoire de croissance définies lors du PLF 2022 d’amortir 165 Md€ de principal de dette entre 2022 et 2042.
 
 <!-- p. 51 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -1102,7 +1040,6 @@ L’agence France Trésor cherche à sécuriser son programme d’émissions et 
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 ###### Graphique n° 6 : achats mensuels et cumulés (Md€)
 
@@ -1113,16 +1050,13 @@ Source : AFT
 En tenant compte du volume de titres arrivés à maturité en 2022, l’encours de dette négociable de l’État a continué sa progression, passant de 1 822,9 Md€ fin 2019 à 2 001,0 Md€ fin 2020, puis 2 145,1 Md€ fin 2021 et 2 277,8 Md€ fin 2022, soit une augmentation en volume de 24 % en trois ans. La dette négociable de l’État représentait 74,7 % du PIB en 2019, 86,6 % en 2020, 85,8 % en 2021 et 86,3 % en 2022 ; la progression est donc de plus de 11,5 points de pourcentage en trois ans.
 
 <!-- p. 53 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
 53
 
-###### Tableau n° 9 : encours de dette de 2019 à 2022 (Md€)
-
 <!-- tableau id=p053-t198 pages=53 -->
-Tableau n° 9 : encours de dette de 2019 à 2022 (Md€)
+- **Titre** : Tableau n° 9 : encours de dette de 2019 à 2022 (Md€)
 
 | Md€ | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- |
@@ -1130,9 +1064,9 @@ Tableau n° 9 : encours de dette de 2019 à 2022 (Md€)
 | Dont titres de moyen et long termes | 1 715,9 | 1 839,4 | 1 989,7 | 2 129,3 |
 | Incluant les titres indexés | 226,4 | 220,1 | 236,4 | 262,2 |
 | Dont titres de court terme | 106,9 | 161,6 | 155,4 | 148,5 |
-<!-- /tableau -->
 
-Source : AFT
+- **Source** : AFT
+<!-- /tableau -->
 
 Une partie importante de la dette actuelle arrivera à maturité dans les prochaines années : environ 50 % de la dette de moyen et long termes de l’État doit avoir été remboursée avant 2028, plus de 74 % avant 2032 (échéance de 10 ans) et près de 81 % avant 2037 (échéance de 15 ans).
 
@@ -1144,7 +1078,6 @@ Cet échéancier a pour conséquence un volume de nouvelles émissions très imp
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 #### B - Des politiques monétaires qui exposent davantage l’État à un risque d’accroissement de la charge de la dette
 
@@ -1163,7 +1096,6 @@ En conséquence, les émissions ont été réalisées par l’Agence France Tré
 [^19]: 19 Ayant augmenté encore de 50 points de base à 3 % début février 2023. 20 Le principal des titres arrivant à maturité et achetés au titre du PEPP sont toutefois réinvestis au moins jusqu’en fin 2024 pour permettre une sortie progressive et éviter un effet de « falaise ».
 
 <!-- p. 55 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -1183,7 +1115,6 @@ Alors que la charge de la dette était en baisse tendancielle depuis une dizaine
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 ###### Graphique n° 9 : charge de la dette de l’État, Md€
 
@@ -1202,7 +1133,6 @@ Cette hausse peut se décomposer analytiquement en la conjugaison de trois effet
 [^22]: 22 En incluant la variation de la charge liée aux opérations de trésorerie (- 0,3 Md€), la variation de la charge de la dette est de 12,9 Md€. 23 Les BTF sont à « intérêts précomptés », les intérêts sont donc payés par l’acheteur à l’émission du titre et directement intégrés à la comptabilité budgétaire. Le taux d’émission des BTF était en moyenne de - 0,67 % en 2021 ; il est de 0,19 % en 2022.
 
 <!-- p. 57 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -1222,7 +1152,6 @@ Le montant de cette dernière, de 15,5 Md€ en 2022, est bien supérieur à cel
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 ##### 3 - Le poids spécifique des titres indexés : un pilotage à affiner
 
@@ -1235,7 +1164,6 @@ Selon l’AFT, ces titres, en plus d’être demandés par les investisseurs, pe
 [^25]: 25 Dans le projet de loi de finances rectificative pour 2022 (LFR 1), le supplément d’indexation versé à l’échéance (titres indexés) a abouti à augmenter le besoin de financement de 5,0 Md€. 26 En effet, la comptabilité budgétaire prend en compte les références d’inflation relatives aux coupons des titres indexés (l’inflation environ deux mois avant les dates de paiement des coupons situées) qui tombent soit en mars soit en juillet selon le titre. L’inflation observée entre ces dates et la fin de l’exercice est prise dans l’exercice budgétaire suivant. La comptabilité générale prend en compte le mouvement sur l’ensemble de l’exercice ; il existe donc un décalage entre comptabilité budgétaire et comptabilité générale sur ce point. En 2021, la charge d’indexation était de 3 Md€ en comptabilité budgétaire et 8 Md€ en comptabilité générale, le décalage de prise en compte expliquant cet écart. 27 Cour des comptes, La gestion de la dette publique et l’efficience du financement de l’État par l’Agence France Trésor , février 2022. 28 Les obligations indexées sur l’inflation européenne représentent environ 80 % des volumes de titres indexés émis en 2022.
 
 <!-- p. 59 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -1255,7 +1183,6 @@ La hausse des taux a aussi des conséquences sur d’autres caractéristiques de
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 a) Une maturité à l’émission qui baisse, sans effet encore
 
@@ -1276,7 +1203,6 @@ Après des primes nettes pouvant atteinte près de 31,0 Md€ en 2020 puis 16,9 
 [^32]: 32 Si le coupon du titre est supérieur au taux de marché, les coupons versés cumulés seront supérieurs à ceux qui l’auraient été dans le cadre d’une émission à taux de marché. Ce surplus de versements à venir pour l’investisseur doit être compensé par un surplus de prix initial versé par ce dernier. Il paie donc une « prime à l’émission ». Inversement, lorsque le coupon du titre est inférieur au taux de marché, l’investisseur se prépare à recevoir moins que ce qu’il aurait reçu pour une émission au taux de marché. Cette différence est compensée par le fait que l’investisseur va payer moins cher le titre à l’émission, ce dernier est donc émis avec une décote.
 
 <!-- p. 61 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -1296,7 +1222,6 @@ Dans le contexte de reprise de l’inflation, il apparaît nécessaire d’actua
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 ## III - De nouvelles atteintes au principe d’annualité budgétaire, des interrogations sur le respect du principe de spécialité
 
@@ -1311,7 +1236,6 @@ Ces dispositions constituent le fondement organique du principe de l’annualit�
 [^34]: 34 L’article 15 de la Lolf autorise le report de crédits non consommés en fin d’année sur l’année suivante dans la limite de 3 % des crédits initiaux du programme concerné (sauf dérogation dûment motivée en loi de finances) avec la condition que le total des reports n’excède pas 5% des crédits ouverts par la loi de finances de l’année. Il peut être dérogé à ce second plafond par une disposition en loi de finances en cas de nécessité impérieuse d’intérêt national.
 
 <!-- p. 63 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -1337,7 +1261,6 @@ Le même procédé avait été utilisé l’année suivante, puisque 23,2 Md€ 
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 Le choix de reporter les crédits non consommés et de limiter les ouvertures dans la LFI 2022 a eu pour conséquence de présenter dans les tableaux d’équilibre des lois des finances des montants de dépenses et de soldes en décalage avec les prévisions réelles du Gouvernement. En effet, les montants de dépenses figurant dans ces tableaux correspondent aux seuls crédits ouverts dans les lois de finances37 qui, en temps normal, peuvent être considérés comme des prévisions de consommations de l’année eu égard au montant négligeable en proportion des reports38.
 
@@ -1356,7 +1279,6 @@ En premier lieu, les boucliers tarifaires sur le gaz et l’électricité ont é
 [^37]: 37 Dans les lois de finances rectificatives, les tableaux d’équilibre présentent les variations par rapport à la précédente loi de finances. 38 Ce qui revient implicitement à supposer que les consommations de reports de crédits de l’année antérieure seront compensées par des sous-consommations de crédits de l’année.
 
 <!-- p. 65 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -1390,7 +1312,6 @@ La Lolf dispose (article 5) que « les charges budgétaires de l'État sont regr
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 Cette nomenclature dite « par nature » présente pour l’essentiel un caractère indicatif dans la loi de finances initiale, les crédits étant fongibles au sein du même programme, à l’exception des dépenses de personnel, qui ne peuvent être abondées par des crédits en provenance d’autres titres.
 
@@ -1405,7 +1326,6 @@ Toutefois, cette nomenclature doit être respectée en exécution, les dépenses
 - enfin, l’imputation des subventions d’équilibre versées à France compétences a varié ces deux dernières années, une partie d’entre elles (0,75 Md€) ayant été imputée au titre 6 (transferts aux autres collectivités) en LFI 2021, et le reste (pour un cumul de 7,6 Md€ en 2022 et en LFI 2023) étant imputé au titre 3, au titre des subventions pour charge de service public.
 
 <!-- p. 67 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -1427,7 +1347,6 @@ En 2022, le besoin de financement s’est élevé à 280,0 Md€, en baisse de 5
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 La charge de la dette a été fortement supérieure au montant prévu : selon la LFI 2022, elle devait atteindre 38,7 Md€ en 2022. Elle est finalement de 50,7 Md€ en exécution. Elle a augmenté de 13,2 Md€ entre 2021 et 2022, après avoir augmenté de 2,0 Md€ entre 2020 et 2021. Cette forte hausse résulte principalement de la charge concernant les OAT indexées sur l’inflation et devrait se poursuivre sur 2023.
 
@@ -1446,7 +1365,6 @@ De plus, ces enveloppes ne sont désormais plus identifiées au sein de missions
 [^39]: 39 Sur de nombreux programmes, les reports dépassent le plafond de droit commun de 3 % des crédits initiaux. En application de la Lolf, ce dépassement a été autorisé par une disposition spécifique dans la loi de finances initiale pour 2021 (article 102). Une disposition comparable figure en LFI pour 2022 (article 65) et en LFI pour 2023 (article 140). 40 Dans les lois de finances rectificatives, les tableaux d’équilibre présentent les variations par rapport à la précédente loi de finances.
 
 <!-- p. 69 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RÉSULTATS DE L’ANNÉE
 
@@ -1467,7 +1385,6 @@ Au titre du respect du respect du principe d’annualité, la Cour formule les r
 \4. apurer les autorisations d’engagement affectées à des opérations d’investissement devenues sans objet (recommandation nouvelle).
 
 <!-- p. 71 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 # Chapitre II
 
@@ -1475,10 +1392,8 @@ Au titre du respect du respect du principe d’annualité, la Cour formule les r
 
 En 2022, les recettes nettes du budget général de l’État se sont élevées à 287,5 Md€. Elles sont constituées des recettes fiscales, nettes des remboursements et dégrèvements (323,3 Md€) auxquelles s’ajoutent les recettes non fiscales (23,9 Md€). Enfin, les fonds de concours et attributions de produits sont rattachés en cours d’année aux recettes de l’État (7,5 Md€). Sont déduits de ce montant les prélèvements sur recettes au profit de l’Union européenne (24,2 Md€) et au profit des collectivités territoriales (43,0 Md€).
 
-###### Tableau n° 10 : recettes du budget général de l’État en 2022 (Md€)
-
 <!-- tableau id=p071-t491 pages=71 -->
-Tableau n° 10 : recettes du budget général de l’État en 2022 (Md€)
+- **Titre** : Tableau n° 10 : recettes du budget général de l’État en 2022 (Md€)
 
 |  | Exéc. 2021 | LFI 2022 | LFR1 2022 | LFR2 2022 | Exéc. 2022 |
 | --- | --- | --- | --- | --- | --- |
@@ -1489,13 +1404,12 @@ Tableau n° 10 : recettes du budget général de l’État en 2022 (Md€)
 | PSR au profit des collectivités territoriales | - 43,4 | - 43,2 | - 43,8 | - 43,6 | - 43,0 |
 | Fonds de concours et attributions de produits | 8,0 | 6,3 | 6,3 | 6,3 | 7,5 |
 | Recettes nettes, après PSR et y compris fonds de concours et attributions de produits | 255,2 | 244,4 | 271,4 | 278,9 | 287,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes – données direction du budget
+- **Source** : Cour des comptes – données direction du budget
+<!-- /tableau -->
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 Les recettes du budget général de l’État ont augmenté en 2022 de 32,3 Md€ par rapport à 2021, année au cours de laquelle elles avaient déjà augmenté de 38,2 Md€.
 
@@ -1508,7 +1422,6 @@ Source : Cour des comptes – données direction du budget
 Les relations financières entre l’État et l’Union européenne d’une part, et l’État et les collectivités territoriales d’autre part, sont examinées plus précisément au chapitre IV du présent rapport.
 
 <!-- p. 73 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1528,7 +1441,6 @@ Source : ministère de l’économie, des finances et de la relance. Nota bene :
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 La quasi-totalité des lignes de recettes augmente en 2022, à l’exception de la taxe intérieure sur la consommation de produits énergétiques (TICPE), qui pâtit de la contraction de la consommation des carburants consécutive à la hausse de leurs prix, et de certains impôts patrimoniaux pour lesquels un phénomène de rattrapage avait été observé en 2021 et s’est tassé en 2022.
 
@@ -1541,7 +1453,6 @@ Deux grands impôts, TVA et TICPE, sont donc désormais partagés, avec les coll
 [^42]: 42 Conseil des prélèvements obligatoires, La taxe sur la valeur ajoutée, un impôt à recentrer sur son objectif de rendement pour les finances publiques, février 2023.
 
 <!-- p. 75 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1559,7 +1470,6 @@ L’année 2022 a été marquée par de grandes incertitudes au plan internation
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 #### A - Des écarts encore importants entre prévisions et exécution
 
@@ -1574,7 +1484,6 @@ Les prévisions de recettes fiscales ont fait l’objet de révisions significat
 Source : ministère de l’économie, des finances et de la relance
 
 <!-- p. 77 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1594,7 +1503,6 @@ Les recettes d’impôt sur le revenu sont également bien supérieures aux mont
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 ##### 2 - Un écart entre prévision et exécution principalement lié au rebond de l’impôt sur les sociétés
 
@@ -1615,7 +1523,6 @@ L’effet des mesures nouvelles en exécution est conforme à celui prévu par l
 Outre ces deux effets, l’écart entre les prévisions initiales et l’exécution est principalement imputable à une évolution spontanée particulièrement dynamique. Estimée à + 6,0 % dans le PLF 2022 (soit + 16,7 Md€), elle a été relevée à + 6,7% (soit + 18,6 Md€) en LFI 2022 pour tenir compte d’un scénario macroéconomique meilleur qu’initialement envisagé. Elle a été de nouveau relevée en LFR 1 2022 (+ 10,2 % soit + 30,2 Md€) notamment sous l’effet du relèvement de la prévision d’IS, puis de nouveau en LFR 2 à + 11,0 % (soit + 32,5 Md€) afin de tenir compte du maintien de l’activité économique malgré les incertitudes au plan international. À compter de la LFR 1, le Gouvernement avait donc anticipé une élasticité sous-jacente un peu supérieure à 2, très supérieure à sa valeur de long terme (1).
 
 <!-- p. 79 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1635,7 +1542,6 @@ Même si la LFR 2 a été publiée au début du mois de décembre 2022, la prév
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 Plusieurs évènements postérieurs sont susceptibles d’être à l’origine de l’écart de + 7,5 Md€ constaté entre l’exécution et la LFR 2.
 
@@ -1650,7 +1556,6 @@ Après un recul très marqué en 2020 (- 25,3 Md€, soit - 9,0 % par rapport à
 [^43]: 43 Les recettes de prélèvement à la source sont donc très dynamiques en 2022 mais la revalorisation de 5,4 % du barème de l’IR prévue par la LFI 2023 permettra de rendre cohérent le barème avec la dynamique des salaires en 2022 et pourrait conduire, lors de la liquidation du solde d’IR sur revenus 2022 à l’été 2023, à des restitutions sur d’éventuels trop-perçus de prélèvement à la source en 2022.
 
 <!-- p. 81 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1670,12 +1575,9 @@ Les effets des autres mesures sont plus contenus et se compensent globalement. L
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
-
-###### Tableau n° 11 : mesures nouvelles et de transfert dans le champ des recettes fiscales nettes en 2022 (Md€)
 
 <!-- tableau id=p082-t267 pages=82 -->
-Tableau n° 11 : mesures nouvelles et de transfert dans le champ des recettes fiscales nettes en 2022 (Md€)
+- **Titre** : Tableau n° 11 : mesures nouvelles et de transfert dans le champ des recettes fiscales nettes en 2022 (Md€)
 
 |  | Impôt | Mesure nouvelle | Montant |
 | --- | --- | --- | --- |
@@ -1698,14 +1600,13 @@ Tableau n° 11 : mesures nouvelles et de transfert dans le champ des recettes fi
 | › | Autres | Baisse du coût des contentieux | 1,0 |
 | › | Autres | Baisse des impôts de production : baisse du plafonnement de la CET | 0,4 |
 | Total |  |  | - 8,6 |
-<!-- /tableau -->
 
-Source : ministère de l’économie, des finances et de la relance
+- **Source** : ministère de l’économie, des finances et de la relance
+<!-- /tableau -->
 
 [^45]: 45 L’effet du bouclier tarifaire sur la TVA est négatif car le bouclier implique une baisse de la part assise sur l’accise. 46 La baisse de la TICFE constitue une diminution des charges pesant sur les entreprises.
 
 <!-- p. 83 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1719,7 +1620,6 @@ Note de lecture : l’élasticité très élevée en 2009 et en 2020 ne traduit 
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 #### C - Des recettes fiscales peu affectées par la crise énergétique
 
@@ -1742,7 +1642,6 @@ Après un repli spontané de 6,5 % en 2020, puis un rebond de 14,4 % en 2021, l�
 [^47]: 47 Insee, Consommation de carburant : effets des prix à court terme à long terme par type de population ; OEST, « Élasticités prix de la consommation de carburants ».
 
 <!-- p. 85 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1764,7 +1663,6 @@ Le dynamisme de l’impôt s’explique aussi par un taux de recouvrement en hau
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 Enfin, en contrepartie, le coût des crédits d’impôt a beaucoup augmenté entre 2021 et 2022 (+ 1,9 Md€, essentiellement imputés sur l’IR brut), sous l’effet principalement de la hausse des remboursements de prélèvement forfaitaire obligatoire, dont le rendement avait été élevé en 2021, porté par des dividendes très dynamiques.
 
@@ -1789,7 +1687,6 @@ Les produits sur les jeux sont également en hausse, notamment le produit des je
 [^50]: 50 Les entreprises qui anticipent une baisse de leurs résultats peuvent réduire leurs versements d’IS en fin d’année.
 
 <!-- p. 87 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1809,7 +1706,6 @@ Enfin, la procédure des attributions de produits correspond aux recettes tirée
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 #### A - Des recettes non fiscales en augmentation
 
@@ -1824,16 +1720,13 @@ Les recettes non fiscales perçues par l’État, soit 23,9 Md€, ont été sup
 Pour toutes les catégories de recettes non fiscales, les prévisions ont évolué à la hausse en cours d’année, ainsi que le détaille le tableau suivant.
 
 <!-- p. 89 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
 89
 
-###### Tableau n° 12 : comparaison des prévisions de recettes non fiscales des différentes lois de finances et de l’exécution pour 2022
-
 <!-- tableau id=p089-t210 pages=89 -->
-Tableau n° 12 : comparaison des prévisions de recettes non fiscales des différentes lois de finances et de l’exécution pour 2022
+- **Titre** : Tableau n° 12 : comparaison des prévisions de recettes non fiscales des différentes lois de finances et de l’exécution pour 2022
 
 | En Md€ | LFI 2022 | LFR 1 (août 2022) | LFR 2 (décembre 2022) | Exécution 2022 |
 | --- | --- | --- | --- | --- |
@@ -1844,9 +1737,9 @@ Tableau n° 12 : comparaison des prévisions de recettes non fiscales des diffé
 | Remboursements et intérêts des prêts, avances et autres immobilisations financières | 0,4 | 0,4 | 0,8 | 0,6 |
 | Amendes, sanctions, pénalités et frais de poursuite | 2,3 | 2,9 | 2,9 | 2,8 |
 | Divers | 10,0 | 11,3 | 10,8 | 10,6 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 L’écart constaté entre l’exécution et la prévision initiale, soit + 3,7 Md€ (18 %), tient principalement aux dividendes et recettes assimilées. Cette prévision a été corrigée en LFR 1 (+ 1,2 Md€), puis en LFR 2 (+ 0,6 Md€), en lien avec le dynamisme du dividende versé par la Caisse des dépôts et consignations (CDC) et le montant de l’excédent de la caisse des retraites des agents de la Banque de France versé à l’État.
 
@@ -1854,7 +1747,6 @@ Après s’être maintenues à un niveau relativement stable depuis 2013, les re
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 ###### Graphique n° 21 : évolution des recettes non fiscales depuis 2013
 
@@ -1875,7 +1767,6 @@ L’évolution des recettes diverses (+ 1,1 Md€) résulte de plusieurs variati
 - et la diminution des recettes encaissées au titre des commissions des prêts garantis par l’État (PGE) par l’État (- 1,2 Md€).
 
 <!-- p. 91 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1899,7 +1790,6 @@ Cet écart s’explique par des recettes supplémentaires rattachées aux progra
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 ###### Graphique n° 22 : exécution des fonds de concours et attributions de produits (Md€)
 
@@ -1918,7 +1808,6 @@ Cette opération a suivi le circuit budgétaire suivant :
 [^51]: 51 Cour des comptes, Le budget de l’État en 2020, avril 2021.
 
 <!-- p. 93 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1944,21 +1833,18 @@ Selon le PLF 2023, le coût des dépenses fiscales a augmenté de 4,6 Md€ entr
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
-
-###### Tableau n° 13 : coût des dépenses fiscales depuis 2013
 
 <!-- tableau id=p094-t198 pages=94 -->
-Tableau n° 13 :  coût des dépenses fiscales depuis 2013
+- **Titre** : Tableau n° 13 :  coût des dépenses fiscales depuis 2013
 
 | Année | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coût (Md€) | 72,1 | 78,3 | 85,1 | 87,6 | 93,4 | 99,0 | 99,9 | 92,7 | 89,6 | 94,2 |
 | Coût ( % PIB) | 3,4 | 3,6 | 3,9 | 3,9 | 4,1 | 4,2 | 4,1 | 4,0 | 3,6 | 3,6 |
 | Coût ( % RFN) | 25,4 | 28,6 | 30,4 | 30,8 | 31,6 | 33,5 | 35,5 | 36,2 | 30,3 | 29,1 |
-<!-- /tableau -->
 
-Source : PIB courant, PLF pour 2014 à 2023 * estimation PLF pour 2023 – RFN : Recettes fiscales nettes
+- **Source** : PIB courant, PLF pour 2014 à 2023 * estimation PLF pour 2023 – RFN : Recettes fiscales nettes
+<!-- /tableau -->
 
 L’extinction progressive du CICE se poursuit, à un rythme toutefois plus modéré qu’en 2021, son coût diminuant de 0,7 Md€ pour s’établir à 6,2 Md€ en 2022. L’essentiel des créances non consommées de CICE devait être remboursé en 2022 et le contrecoup serait important en 2023, avec un coût du CICE ramené à 1,0 Md€ selon le PLF pour 2023.
 
@@ -1969,7 +1855,6 @@ Hors CICE, les dépenses fiscales progressent de 5,4 Md€ en 2022. Après une r
 [^53]: 53 Cette variation ne tient pas compte des absences de chiffrage ou des éventuels effets de périmètre.
 
 <!-- p. 95 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -1979,17 +1864,15 @@ LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
 Source : PLF 2014 à 2023, retraitement Cour des comptes, en Md€ courants * estimations PLF pour 2023
 
-###### Tableau n° 14 : évolution du coût des dépenses fiscales depuis 2014
-
 <!-- tableau id=p095-t490 pages=95 -->
-Tableau n° 14 :  évolution du coût des dépenses fiscales depuis 2014
+- **Titre** : Tableau n° 14 :  évolution du coût des dépenses fiscales depuis 2014
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de croissance annuel du coût des dépenses fiscales hors CICE | - 0,3 % | 1,1 % | 2,8 % | 4,0 % | 2,4 % | 1,4 % | 4,2 % | - 1,7 % | 6,5 % |
-<!-- /tableau -->
 
-Source : PLF 2014 à 2023, retraitement Cour des comptes * estimation PLF pour 2023
+- **Source** : PLF 2014 à 2023, retraitement Cour des comptes * estimation PLF pour 2023
+<!-- /tableau -->
 
 La hausse globale de 5,4 Md€ du coût des dépenses fiscales hors CICE entre 2021 et 2022 s’explique par un ensemble de mouvements à la baisse (pour 4,0 Md€) et à la hausse (pour 9,4 Md€). Le PLF pour 2022 estimait à 91,4 Md€ le coût total des dépenses fiscales cette année-là. Dans le PLF pour 2023, ce coût pour 2022 est réévalué à 94,2 Md€, soit une hausse de 2,8 Md€. Cette révision à la hausse résulte de trois facteurs54 :
 
@@ -1997,7 +1880,6 @@ La hausse globale de 5,4 Md€ du coût des dépenses fiscales hors CICE entre 2
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 - des écarts de prévisions à hauteur de + 4,8 Md€, dont + 3,4 Md€ du fait de la très forte hausse du coût du régime de taxation forfaitaire au tonnage des entreprises de transport maritime ;
 
@@ -2014,7 +1896,6 @@ La hausse globale de 5,4 Md€ du coût des dépenses fiscales hors CICE entre 2
 Source : PLF pour 2022 et 2023 et DLF, retraitement Cour des comptes
 
 <!-- p. 97 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RECETTES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2026,19 +1907,17 @@ La LPFP pour 2014-2019 prévoyait un double plafonnement indicatif, en montants,
 
 La LPFP 2018-2022 rompt avec cette logique : son article 20 fixe aussi un plafond annuel, mais exprimé en pourcentage, défini comme le rapport entre le coût annuel des dépenses fiscales et la somme des recettes fiscales du budget général nettes des remboursements et dégrèvements et des dépenses fiscales. Ce rapport ne peut excéder 28 % pour les années 2018 et 2019, 27 % pour 2020, 26 % pour 2021 et 25 % pour 2022.
 
-###### Tableau n° 15 : évolution des dépenses fiscales au regard des plafonds inscrits dans la LPFP 2018-2022 (en %)
-
 <!-- tableau id=p097-t396 pages=97 -->
-Tableau n° 15 :  évolution des dépenses fiscales au regard des plafonds inscrits dans la LPFP 2018-2022 (en %)
+- **Titre** : Tableau n° 15 :  évolution des dépenses fiscales au regard des plafonds inscrits dans la LPFP 2018-2022 (en %)
 
 | Année | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
 | Plafond ( %) | 28 % | 28 % | 27 % | 26 % | 25 % |
 | Coût ( %) | 25,1 % | 26,2 % | 26,6 % | 23,2 % | 22,6 % |
 | Coût (Md€) | 99 | 99,9 | 92,7 | 89,6 | 94,2 |
-<!-- /tableau -->
 
-Source : PLF 2018 à 2023, retraitement Cour des comptes
+- **Source** : PLF 2018 à 2023, retraitement Cour des comptes
+<!-- /tableau -->
 
 Au titre de l’année 2022, le rapport entre les dépenses fiscales dont le coût global est évalué à 94,2 Md€ et la somme des recettes fiscales nettes et des dépenses fiscales établie à 417,5 Md€ est de 22,6 %, ce qui respecte le plafond fixé dans la LPFP comme les années précédentes depuis 2018. Toutefois, cet indicateur est quasi inopérant pour un pilotage des dépenses fiscales. En effet, son calcul fait intervenir le montant des dépenses fiscales à la fois au numérateur et au dénominateur, ce qui introduit un mécanisme de frein au ratio utilisé comme plafond.
 
@@ -2046,7 +1925,6 @@ En l’absence de nouvelle LPFP pour la période 2023-2027, dont le projet actue
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 ###### ____________CONCLUSION ET RECOMMANDATIONS__________
 
@@ -2065,7 +1943,6 @@ Au regard de l’importance des écarts de recettes constatés en 2022 entre pr�
 \5. Présenter, à l’occasion des projets de lois de finances rectificatives, les éléments justifiant pour chacun des principaux impôts les nouvelles estimations de recettes fiscales et l’origine des écarts avec les prévisions en loi de finances initiale (recommandation reformulée, liée à celle figurant dans la note d’analyse de l’exécution des recettes fiscales).
 
 <!-- p. 99 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 # Chapitre III
 
@@ -2081,7 +1958,6 @@ Après avoir atteint 426,7 Md€ en 2021, les dépenses nettes55 du budget gén�
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 ###### Graphique n° 25 : dépenses nettes de l’État (Md€ courants)
 
@@ -2096,7 +1972,6 @@ La dépense a été marquée en 2022 par le fort recul des aides de soutien et d
 [^56]: 56 Dépenses du budget général incluant les dépenses financées par fonds de concours et minorées des remboursements et dégrèvements d’impôts d’État et d’impôts locaux.
 
 <!-- p. 101 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2116,12 +1991,9 @@ Les dépenses de la mission Plan de relance se sont également réduites (- 7,3 
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
-
-###### Tableau n° 16 : dépenses de la mission Plan de relance (Md€)
 
 <!-- tableau id=p102-t198 pages=102 -->
-Tableau n° 16 :  dépenses de la mission Plan de relance (Md€)
+- **Titre** : Tableau n° 16 :  dépenses de la mission Plan de relance (Md€)
 
 |  | 2021 | 2022 | Évolution (Md€) | Évolution ( %) |
 | --- | --- | --- | --- | --- |
@@ -2129,9 +2001,9 @@ Tableau n° 16 :  dépenses de la mission Plan de relance (Md€)
 | 363 – Compétitivité | 2,9 | 1,9 | -1,0 | -33,9 % |
 | 364 – Cohésion | 12,1 | 4,6 | -7,5 | -61,7 % |
 | Total | 18,8 | 11,6 | -7,3 | -38,5 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données Chorus
+- **Source** : Cour des comptes d’après données Chorus
+<!-- /tableau -->
 
 Le recul des dépenses portées par le programme 364 – Cohésion (- 7,5 Md€) s’explique principalement par la fin de l’imputation sur le programme du financement de l’activité partielle de crise57 (3,7 Md€ en 2021) et de dotations exceptionnelles à France compétences (0,75 Md€ en 2021) et Pôle emploi (0,25 Md€ en 2021) ainsi que par la baisse des aides relatives à l’emploi des jeunes (- 2,1 Md€).
 
@@ -2146,7 +2018,6 @@ L’ensemble des crédits non consommés en 2021 (6,0 Md€) et 2022 (6,0 Md€ 
 [^57]: 57 En 2021, un volume important (3,7 Md€) de dépenses d’activité partielle de crise avait été porté par le programme 364 – Cohésion en lieu et place du programme 356 Prise en charge du chômage partiel et financement des aides d’urgence aux employeurs et aux actifs précaires à la suite de la crise sanitaire, qui n’a financé en 2021 que 1,1 Md€ de dépenses d’activité partielle de crise par manque de ressources. En 2022, ces dépenses, en fort repli, ont, à juste titre, été rattachées dans leur ensemble au programme 356.
 
 <!-- p. 103 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2162,10 +2033,8 @@ Enfin, la dépense budgétaire de la mission ne renseigne pas sur le rythme de d
 
 Dans un contexte de forte hausse des prix des produits énergétiques, le Gouvernement a fait le choix de soutenir le pouvoir d’achat des ménages et les entreprises dont les coûts de production avaient fortement augmenté, pour un coût budgétaire de 11,1 Md€ en 2022.
 
-###### Tableau n° 17 : mesures de soutien pour faire face à la hausse des prix de l’énergie (Md€)
-
 <!-- tableau id=p103-t445 pages=103 -->
-Tableau n° 17 :  mesures de soutien pour faire face à la hausse des prix de l’énergie (Md€)
+- **Titre** : Tableau n° 17 :  mesures de soutien pour faire face à la hausse des prix de l’énergie (Md€)
 
 |  | 2021 | 2022 |
 | --- | --- | --- |
@@ -2181,13 +2050,12 @@ Tableau n° 17 :  mesures de soutien pour faire face à la hausse des prix de l�
 | Aide pour les entreprises des travaux publics | 0,0 | < 0,1 |
 | Aide aux pêcheurs | 0,0 | < 0,1 |
 | Total | 0,5 | 11,1 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 Ainsi, le Gouvernement a décidé une remise du prix des carburants de 0,18 €58 par litre à partir du 1er avril, puis l’a augmentée à partir du 1er septembre (0,3 €) avant de la réduire à 0,1 € à partir du 16 novembre. Sur l’ensemble de l’année, cette aide aura pesé à hauteur de 7,7 Md€ sur le budget de l’État. Cette mesure a été remplacée en 2023 par une aide ciblée de 100 € attribuée aux 10 millions de travailleurs les plus modestes qui utilisent leur véhicule pour aller travailler.
 
@@ -2202,7 +2070,6 @@ Le coût des boucliers tarifaires est toutefois sensiblement plus élevé en com
 [^58]: 58 Toutes taxes comprises en métropole.
 
 <!-- p. 105 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2220,12 +2087,9 @@ En complément des aides visant à compenser le surcoût des produits énergéti
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
-
-###### Tableau n° 18 : mesures de soutien des ménages face à la hausse générale des prix
 
 <!-- tableau id=p106-t210 pages=106 -->
-Tableau n° 18 :  mesures de soutien des ménages face à la hausse générale des prix
+- **Titre** : Tableau n° 18 :  mesures de soutien des ménages face à la hausse générale des prix
 
 |  | 2021 | 2022 |
 | --- | --- | --- |
@@ -2234,9 +2098,9 @@ Tableau n° 18 :  mesures de soutien des ménages face à la hausse générale d
 | Hausse du point fonction publique | 0 | 2,2 |
 | Revalorisation des prestations sociales | 0 | 0,9 |
 | Total | 3,3 | 4,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Annoncée en octobre 2021 et destinée aux personnes percevant moins de 2 000 € nets par mois, l’indemnité inflation a pesé à hauteur 3,3 Md€ sur le budget de l’État en 2021 et de manière plus résiduelle en 2022 (0,5 Md€).
 
@@ -2247,7 +2111,6 @@ Afin de préserver le pouvoir d’achat des agents publics et bénéficiaires de
 [^59]: 59 La revalorisation des aides personnelles au logement a été fixée à 3,5 %.
 
 <!-- p. 107 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2265,7 +2128,6 @@ La dépense de 2022 a été freinée par le recul des mesures de soutien et de r
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 La charge d’intérêts, dépense non pilotable, a excédé de 12,9 Md€60 celle de 2021 notamment en raison de la hausse de la charge d’indexation.
 
@@ -2288,7 +2150,6 @@ Jusqu’en 2022, les dépenses de l’État ont été suivies selon deux périm�
 [^60]: 60 Ce chiffre représente la variation de la charge des opérations de dette (13,2 Md€) et de trésorerie (- 0,3 Md€).
 
 <!-- p. 109 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2300,18 +2161,16 @@ d’évaluer l’orientation de la politique budgétaire à travers un agrégat 
 
 En ajoutant les révisions par rapport à la LFI des dépenses exclues de la norme de dépenses pilotables et notamment celles sur la charge de la dette (+ 12,1 Md€) et des dépenses de financement du CAS Participations financières de l’État (+ 10,7 Md€), l’écart, par rapport à la LFI, dans le champ des dépenses totales atteint 45,2 Md€.
 
-###### Tableau n° 19 : dépenses de l’État dans le champ des normes pilotable et totale (en Md€ hors fonds de concours et attributions de produits)
-
 <!-- tableau id=p109-t382 pages=109 -->
-Tableau n° 19 :  dépenses de l’État dans le champ des normes pilotable et totale (en Md€ hors fonds de concours et attributions de produits)
+- **Titre** : Tableau n° 19 :  dépenses de l’État dans le champ des normes pilotable et totale (en Md€ hors fonds de concours et attributions de produits)
 
 |  | 2021 exécuté | 2022 LFI | 2022 exécuté |
 | --- | --- | --- | --- |
 | Norme de dépenses pilotable | 293,3 | 304,6 | 321,7 |
 | Norme de dépenses totales | 529,1 | 497,5 | 542,7 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Le champ de la norme de dépenses totales est considérablement plus large, si bien qu’il excède de 221,0 Md€ celui de la norme de dépenses pilotables. De nombreuses dépenses sont ainsi comptabilisées dans le champ de la norme élargie sans figurer dans celui de la norme de dépenses pilotables. Il s’agit notamment des prélèvements sur recettes, des dépenses de pensions, des intérêts de la dette mais aussi, de manière moins explicable, de dépenses discrétionnaires comme, par exemple, des dépenses de relance (11,6 Md€), d’investissement du plan France 2030 (6,9 Md€) ou d’un versement à SNCF Réseau (1,8 Md€).
 
@@ -2323,7 +2182,6 @@ Le nouvel agrégat, nommé « Périmètre des dépenses de l’État », est plu
 
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 Pour que ce nouvel outil soit pleinement efficace et joue tout son rôle dans le pilotage de la politique budgétaire, il conviendra de ne pas en exclure à l’avenir de nouvelles dépenses, de nature plus ou moins exceptionnelle, comme cela a pu être le cas par le passé63.
 
@@ -2336,7 +2194,6 @@ La dépense pilotable s’était peu éloignée de l’objectif défini en LPFP 
 [^62]: 62 La différence avec les 450 Md€ de dépenses budgétaires votées avec la LFI 2023, évoqués supra correspond pour l’essentiel à la charge d’intérêt (qui n’y figure pas) et aux prélèvements sur recettes (qui y figurent). 63 À l’image des dépenses d’investissements d’avenir qui n’étaient pas comptabilisées dans le champ de la norme de dépenses pilotables mais qui ne peuvent plus être qualifiées d’exceptionnelles. 64 Loi n° 2018-32 du 22 janvier 2018 de programmation des finances publiques pour les années 2018 à 2022.
 
 <!-- p. 111 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2354,16 +2211,13 @@ La France doit disposer d’un pilotage pluriannuel serré des dépenses de l’
 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 ## II - Outre la charge d’intérêts de la dette, une progression tirée par les dépenses de fonctionnement
 
 La progression des dépenses en 2022 est principalement due à une charge d’intérêt alourdie (+ 13,0 Md€65), exposée au chapitre I, et à une augmentation des dépenses de fonctionnement, y compris de masse salariale (+ 15,5 Md€), qui n’ont été qu’en partie compensées par un recul des dépenses d’intervention (- 15,0 Md€).
 
-###### Tableau n° 20 : dépenses du budget général par nature
-
 <!-- tableau id=p112-t336 pages=112 -->
-Tableau n° 20 :  dépenses du budget général par nature
+- **Titre** : Tableau n° 20 :  dépenses du budget général par nature
 
 | En Md€ | Exéc. › 2021 | 2021 format › 2022 | Exéc. › 2022 | 2021-2022 › en Md€ | 2021-2022 › en % |
 | --- | --- | --- | --- | --- | --- |
@@ -2375,9 +2229,9 @@ Tableau n° 20 :  dépenses du budget général par nature
 | Titre 6 : Intervention | 168,6 | 169,1 | 154,1 | - 15,0 | - 8,9 % |
 | Titre 7 : Opérations financières | 3,0 | 3,0 | 2,7 | - 0,3 | - 10,0 % |
 | Total | 426,7 | 427,1 | 445,7 | 18,6 | 4,4 % |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 #### A - Des dépenses de fonctionnement en hausse
 
@@ -2386,16 +2240,13 @@ Les dépenses de fonctionnement sont celles qui ont le plus progressé entre 202
 [^65]: 65 Par différence avec le chiffre cité plus haut (12,9 Md€), cette valeur prend en compte les dépenses de la charge de la dette de SNCF Réseau reprise par l’État (programme 355 de la mission Écologie, développement et mobilité durables).
 
 <!-- p. 113 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
 113
 
-###### Tableau n° 21 : missions dont les dépenses de fonctionnement ont le plus varié entre 2021 et 2022 (en Md€)
-
 <!-- tableau id=p113-t210 pages=113 -->
-Tableau n° 21 :  missions dont les dépenses de fonctionnement ont le plus varié entre 2021 et 2022 (en Md€)
+- **Titre** : Tableau n° 21 :  missions dont les dépenses de fonctionnement ont le plus varié entre 2021 et 2022 (en Md€)
 
 |  | 2021 | 2022 | Évolution (Md€) | Évolution ( %) |
 | --- | --- | --- | --- | --- |
@@ -2411,9 +2262,9 @@ Tableau n° 21 :  missions dont les dépenses de fonctionnement ont le plus vari
 | Aide publique au développement | 1,5 | 0,2 | - 1,2 | - 84,7 % |
 | Autres | 15,2 | 15,8 | 0,7 | 4,4 % |
 | Total | 64,8 | 80,4 | 15,6 | 24,1 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données Chorus
+- **Source** : Cour des comptes d’après données Chorus
+<!-- /tableau -->
 
 Le versement d’une subvention exceptionnelle de 4,0 Md€ à France compétences pour compenser son sous-financement structurel explique la progression des dépenses de fonctionnement de la mission Travail et emploi (2,0 Md€). Par ailleurs, le mécanisme destiné à retracer, à partir de 2022, l’amortissement de 165 Md€ de dette de l’État correspondant au surcroît de dette issu de la crise en 2020 et 2021 a accru de 1,9 Md€ les dépenses de la mission Engagements financiers de l’État. Atteignant 17,2 Md€ en 2022, les dépenses de fonctionnement de la mission Défense (+ 1,8 Md€) ont été tirées par les dépenses de maintien en condition opérationnelle des matériels.
 
@@ -2421,7 +2272,6 @@ La hausse des dépenses de fonctionnement de la mission Recherche et enseignemen
 
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 À l’inverse, le repli des dépenses d’urgence (- 0,8 Md€) et de relance (- 0,8 Md€) a freiné la progression des dépenses de fonctionnement entre 2021 et 2022. De même, le renforcement des fonds propres de l’Agence française de développement (AFD), bien moindre en 2022 (0,2 Md€) qu’en 2021 (1,4 Md€), a également contribué à compenser la hausse des dépenses de fonctionnement des autres missions.
 
@@ -2438,7 +2288,6 @@ L’exercice 2022 est marqué par une diminution des effectifs plus forte qu’e
 [^66]: 66 ETPT : équivalent temps plein travaillé, soit une personne qui travaille à temps plein toute l’année.
 
 <!-- p. 115 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2454,7 +2303,6 @@ Source : Cour des comptes, données direction du budget et ministère
 
 <!-- p. 116 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 En exécution, les effectifs ont diminué de 5 765 ETP en 2022 (- 0,3 %). Ces diminutions se concentrent essentiellement sur le ministère de l’éducation nationale (- 4 424 ETP, alors que la LFI prévoyait la création de 50 emplois), le ministère de l’économie (- 1 624 ETP) et le ministère des armées (où les effectifs ont diminué de - 1 018 ETP alors que 492 créations de postes étaient prévues, en intégrant le service industriel des armées). À l’inverse et comme en 2021, le ministère de la justice connaît une hausse de ses effectifs, non prévue en LFI (cf. infra).
 
@@ -2469,7 +2317,6 @@ L’exécution 2022 traduit un phénomène de sorties importantes et imprévues 
 [^67]: 67 Pour la seule mission Sécurités.
 
 <!-- p. 117 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2485,7 +2332,6 @@ Hors CAS Pensions, la progression de la masse salariale sur le périmètre de l�
 
 <!-- p. 118 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 ###### Graphique n° 30 : évolution de la masse salariale de l’État hors CAS Pensions à périmètre courant et constant (Md€)69
 
@@ -2496,7 +2342,6 @@ L’évolution de la masse salariale résulte de plusieurs facteurs, les princip
 [^69]: 69 L’écart entre les périmètres courant et constant s’explique par des mesures de transfert et de périmètre. Il s’est essentiellement creusé entre 2007 et 2011, du fait des transferts de personnels en lien avec la mise en œuvre de la loi sur l’autonomie des universités (2009 à 2011) et des mesures de décentralisation, qui correspondent pour l’essentiel à la décentralisation des personnels techniciens, ouvriers et de service (TOS) vers les collectivités territoriales (2008 et 2009).
 
 <!-- p. 119 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2510,7 +2355,6 @@ Près de la moitié (46,3 %) de la hausse de la masse salariale en 2022 s’expl
 
 <!-- p. 120 -->
 <!-- entete-page: 120 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 ###### La revalorisation du point d’indice en juillet 2022
 
@@ -2527,7 +2371,6 @@ Le glissement vieillesse technicité (GVT) « solde » traduit l’évolution de
 [^70]: 70 Le calcul du GVT négatif suppose un remplacement systématique des départs en retraite, là où le nombre des départs et celui des recrutements est mesuré par l’effet sur la masse salariale induits par la réalisation des schémas d’emplois.
 
 <!-- p. 121 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2547,7 +2390,6 @@ Les principales disparités entre ministères s’expliquent par des évolutions
 
 <!-- p. 122 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 ###### Graphique n° 32 : évolution de la masse salariale par ministère entre 2012 et 2022 (en Md€)
 
@@ -2560,7 +2402,6 @@ En 2022, les effectifs du ministère de l’éducation nationale (hors jeunesse,
 L’année 2022 se caractérise surtout par un nombre de sorties très supérieur aux prévisions initiales. Avec 7 690 départs définitifs supplémentaires, ce nombre a atteint un niveau record de 59 264 en 2022. Parmi ces départs, les sorties pour retraite progressent (22 346, + 7,4 % par rapport à 2021), toutefois moins fortement que les autres sorties (36 918, + 9,3 % par rapport à 2021). Ces autres sorties sont également très éloignées de la prévision en LFI pour 2022 (30 233, soit 6 685 autres sorties imprévues), occasionnant un fort roulement des effectifs.
 
 <!-- p. 123 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2574,7 +2415,6 @@ La masse salariale des ministères de l’éducation nationale, des sports et de
 
 <!-- p. 124 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 ###### Graphique n° 33 : schémas d’emplois de l’éducation nationale73
 
@@ -2589,7 +2429,6 @@ Entre 2015 et 2021, les dépenses de personnel du ministère des armées ont cr�
 [^73]: 73 La mission Enseignement scolaire comprend quatre programmes portant les dépenses de personnel du ministère de l’éducation nationale, et un programme portant les dépenses de personnel de l’enseignement technique agricole, rattaché au ministère de l’agriculture et de la souveraineté alimentaire.
 
 <!-- p. 125 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2611,7 +2450,6 @@ Au ministère de la justice, les créations nettes d’emplois représentaient l
 
 <!-- p. 126 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 Les recrutements demeurent importants en 2022 et dépassent de 614 ETP le schéma d’emplois voté en LFI, en raison de deux arbitrages ayant conduit notamment à la pérennisation de 605 agents contractuels, 500 au titre de la justice de proximité et 105 dans le cadre de la lutte contre les violences intrafamiliales77. Les créations nettes d’emplois ont atteint 1 314 ETP, soit 614 emplois de plus que prévu. L’équivalent de 239 emplois ont toutefois pu être redéployés, en raison de la moindre attractivité du concours de surveillant pénitentiaire. 217 emplois ont également été redéployés au titre des économies induites par la dématérialisation des procédures et la simplification des procédures civiles réglementaires. L’annonce du recrutement de 10 000 fonctionnaires de justice, dont 1 500 magistrats et 1 500 greffiers, à horizon 2027, devrait se traduire par la poursuite de la tendance haussière du schéma d’emplois.
 
@@ -2622,7 +2460,6 @@ Source : Cour des comptes, données direction du budget. Note : la mission Justi
 [^77]: 77 En LFR 2 pour 2022, le plafond d’emplois du ministère a été relevé de 691 ETPT.
 
 <!-- p. 127 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2636,7 +2473,6 @@ Source : Cour des comptes, données direction du budget et ministère d) Minist�
 
 <!-- p. 128 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 Pour la première fois depuis 2017, les dépenses de personnel hors CAS Pensions des ministères économiques et financiers78 ont augmenté (+ 0,8 %) en 2022, après plusieurs années de diminution (- 1,0 % en 2021, - 0,9 % en 2020). Cette hausse s’explique notamment par les mesures générales (+ 105 M€) et individuelles (+ 98 M€), alors que la réduction des effectifs est insuffisante pour réduire la dépense (- 109 M€).
 
@@ -2653,7 +2489,6 @@ En dépit des suppressions nettes d’emploi, les dépenses de personnel ont for
 [^78]: 78 Entendu comme le ministère de l’économie, des finances, de la souveraineté industrielle numérique et celui de la transformation et de la fonction publique.
 
 <!-- p. 129 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2673,7 +2508,6 @@ En 2022, pour la première fois depuis 2013, le solde annuel du CAS Pensions a c
 
 <!-- p. 130 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 ###### Graphique n° 36 : évolution du solde cumulé du CAS Pensions
 
@@ -2686,16 +2520,13 @@ Alors que les trajectoires présentées par la direction du budget font état d�
 Le repli des dépenses d’intervention résulte essentiellement du recul des dépenses de soutien face à la crise sanitaire (- 30,3 Md€) et notamment du fonds de solidarité (- 25,0 Md€) et, à un degré moindre, des dépenses de relance (- 7,0 Md€) portées par la mission Plan de relance.
 
 <!-- p. 131 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
 131
 
-###### Tableau n° 22 : missions dont les dépenses d’intervention ont le plus varié entre 2021 et 2022 (en Md€)
-
 <!-- tableau id=p131-t216 pages=131 -->
-Tableau n° 22 :  missions dont les dépenses d’intervention ont le plus varié entre 2021 et 2022 (en Md€)
+- **Titre** : Tableau n° 22 :  missions dont les dépenses d’intervention ont le plus varié entre 2021 et 2022 (en Md€)
 
 |  | 2021 | 2022 | Évolution (Md€) | Évolution ( %) |
 | --- | --- | --- | --- | --- |
@@ -2710,9 +2541,9 @@ Tableau n° 22 :  missions dont les dépenses d’intervention ont le plus vari�
 | Plan d'urgence face à la crise sanitaire | 33,4 | 3,1 | - 30,3 | - 90,7 % |
 | Autres | 80,6 | 84,2 | 3,6 | 4,4 % |
 | Total | 168,6 | 154,1 | - 14,5 | - 8,6 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données Chorus
+- **Source** : Cour des comptes d’après données Chorus
+<!-- /tableau -->
 
 À l’inverse, les dépenses du plan de résilience ont dopé les dépenses d’intervention de la mission Écologie, développement et mobilité durables (+ 10,6 Md€). La montée en charge du quatrième programme d’investissements d’avenir (PIA 4) ainsi que le lancement du plan France 2030 expliquent la forte expansion de la consommation de crédits d’intervention de la mission Investir pour la France de 2030 (+ 2,5 Md€).
 
@@ -2724,7 +2555,6 @@ Les dépenses d’intervention versées par la mission Économie ont plus que do
 
 <!-- p. 132 -->
 <!-- entete-page: 132 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 La hausse de la sinistralité liée aux appels en garantie sur les prêts garantis par l’État (PGE) a conduit à une forte augmentation des dépenses d’intervention de la mission Engagements financiers de l’État (+ 1,1 Md€). Enfin, la prise en charge des aides exceptionnelles versées aux employeurs d’alternants à partir du 1er juillet 202281 par le programme 103 – Accompagnement des mutations économiques et développement de l’emploi (1,2 Md€) explique la hausse des dépenses d’intervention de la mission Travail et emploi (+ 1,1 Md€).
 
@@ -2739,7 +2569,6 @@ La mission Écologie, développement et mobilité durables elle-même présente 
 [^81]: 81 Auparavant, ces dépenses étaient portées par le programme 364 – Cohésion de la mission Plan de relance.
 
 <!-- p. 133 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2757,7 +2586,6 @@ Dans le même temps, les investissements militaires n’ont que peu varié en 20
 
 <!-- p. 134 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 #### E - Le « budget vert », une démarche inaboutie
 
@@ -2767,19 +2595,17 @@ La démarche consiste à attribuer une cotation (favorable, défavorable, neutre
 
 La répartition des cotations pour le PLF 2023 est indiquée dans le tableau ci-dessous.
 
-###### Tableau n° 23 : impact des dépenses de l’État sur l’environnement (montants inscrits au PLF 2023)
-
 <!-- tableau id=p134-t440 pages=134 -->
-Tableau n° 23 : impact des dépenses de l’État sur l’environnement (montants inscrits au PLF 2023)
+- **Titre** : Tableau n° 23 : impact des dépenses de l’État sur l’environnement (montants inscrits au PLF 2023)
 
 | Md€ | Favorable | Mixte | Défavorable | Neutre | Non coté | Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | Crédits budgétaires et taxes affectées plafonnées | 33,8 | 1,7 | 12,5 | 338,4 | 93,9 | 480,3 |
 | Dépenses fiscales83 | 3,7 | 0,6 | 7,1 | 77,7 | 0,0 | 89,1 |
 | Total | 37,5 | 2,3 | 19,6 | 416,1 | 93,9 | 569,4 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir du « Rapport sur l’impact environnemental du budget de l’État » annexé au PLF 2023
+- **Source** : Cour des comptes à partir du « Rapport sur l’impact environnemental du budget de l’État » annexé au PLF 2023
+<!-- /tableau -->
 
 Les dépenses et taxes affectées cotées comme favorables à l’environnement concernent notamment :
 
@@ -2792,7 +2618,6 @@ Les dépenses et taxes affectées cotées comme favorables à l’environnement 
 [^82]: 82 Sur le « périmètre de l’État » au sens de la définition contenue dans le projet de loi de programmation des finances publiques pour 2023-2027, soit 480,3 Md€ pour 2023. 83 Celle ligne est davantage détaillée dans la partie du présent rapport relative aux dépenses fiscales.
 
 <!-- p. 135 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2818,7 +2643,6 @@ Le rapport sur le Green Budgeting publié le 25 septembre 2019 par la mission IG
 
 <!-- p. 136 -->
 <!-- entete-page: 136 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 Ces constats sont réitérés dans l’annexe au PLF 2023 intitulée Rapport
 
@@ -2841,7 +2665,6 @@ Sa principale faiblesse a trait à ses résultats modestes en matière de cotati
 [^88]: 88 OCDE, Green Budgeting in OECD countries, 2020. 89 Hors mission Plan de relance et mesures de soutien liées à l’inflation, cette part demeure stable depuis le premier exercice.
 
 <!-- p. 137 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2865,7 +2688,6 @@ Quelques fonds ont été supprimés en 2022 conformément aux recommandations de
 
 <!-- p. 138 -->
 <!-- entete-page: 138 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 - le fonds pour l’innovation et l’industrie (FII), dont la Cour avait souligné depuis 201891 le caractère inadapté, est mis en extinction à compter de 2023 ; sa dotation en numéraire (3,5 Md€) et ses dotations en actions d’EDF et de Thalès seront transférées au CAS PFE, et ses engagements (262,5 M€) seront intégrés au sein de la mission Investir pour la France de 2030 ;
 
@@ -2884,7 +2706,6 @@ De même, le fonds « Outre-mer » présente une forte sous-consommation de ses 
 [^91]: 91 Cour des comptes, Le budget de l’État en 2018, résultats et gestion, mai 2019, p 160 et Cour des comptes, Le budget de l’État en 2019, résultats et gestion, avril 2020, p 160. 92 Il s’agit des fonds « écotechnologies 2 », le « fonds national de venture industriel » et le fonds « Multicap croissance n° 3 ». 93 Fonds French Tech accélération 2, French tech seed et French tech bridge, fonds national d'amorçage n° 2 et fonds « multicap croissance n°2 » rattachés au programme 422 – Valorisation de la recherche de la mission Investir dans la France de 2030. 94 Cour des comptes, Note d’analyse de l’exécution budgétaire de la mission Investir pour la France de 2030 en 2022, avril 2023. 95 Cour des comptes, Note d’analyse de l’exécution budgétaire de la mission Outre-mer en 2022, avril 2023.
 
 <!-- p. 139 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2904,7 +2725,6 @@ La clôture de plusieurs fonds doit être mise en œuvre ou étudiée à brève 
 
 <!-- p. 140 -->
 <!-- entete-page: 140 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 Ainsi, la faiblesse des décaissements du fonds « Outre-mer », son cumul avec d’autres dispositifs102 et sa faible appropriation par les principaux concernés plaident pour sa suppression. Le Fiso 2 étant pour sa part inactif, il convient de le clore et de restituer au budget de l’État l’abondement réalisé en 2019 (1 M€).
 
@@ -2923,7 +2743,6 @@ Les crédits ouverts sur le budget général de l’État ont atteint 470,3 Md�
 [^102]: 102 Tels que les dispositifs de l’agence nationale de la cohésion des territoires et du centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement. 103 Art. 3 de la loi organique n° 2021-1836 du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques. 104 Cour des comptes, Note d’analyse de l’exécution budgétaire de la mission Cohésion des territoires, avril 2023.
 
 <!-- p. 141 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2941,7 +2760,6 @@ Sans atteindre le pic atteint en 2021 (36,7 Md€), les reports de crédits ont 
 
 <!-- p. 142 -->
 <!-- entete-page: 142 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 ##### 2 - Des ouvertures considérables en lois de finances rectificatives
 
@@ -2954,7 +2772,6 @@ Source : Cour des comptes
 En LFR 1, ont ainsi été ouverts 15,1 Md€ sur la mission Économie pour financer des opérations patrimoniales (12,7 Md€) ainsi que des aides aux entreprises pour faire face à la hausse des prix de l’énergie (1,4 Md€). La mission Écologie, développement et mobilités durables a bénéficié de 6,1 Md€ de crédits supplémentaires notamment pour financer la prolongation de la remise à la pompe (4,6 Md€), la sécurisation du stockage du gaz (0,7 Md€), la mise en place d’un chèque pour les ménages se chauffant au fioul (0,2 Md€) et la majoration du bonus automobile (0,4 Md€). En raison de l’inflation et des taux d’intérêt, 11,9 Md€ ont dû être ouverts sur la mission Engagements financiers de l’État.
 
 <!-- p. 143 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2972,7 +2789,6 @@ Le Gouvernement a ouvert, par décret d’avance du 7 avril 2022, un montant imp
 
 <!-- p. 144 -->
 <!-- entete-page: 144 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 ###### Graphique n° 40 : ouvertures par décret d’avance
 
@@ -2985,7 +2801,6 @@ Une part importante de ces annulations transverses a donné lieu à des réouver
 Une partie significative de l’annulation de crédits à laquelle le décret d’avance a procédé répond ainsi au besoin formel d’équilibre de ce décret. Comme la Cour l’a déjà indiqué dans son rapport sur le décret d’avance, certains ministères avaient d’ailleurs reçu l’assurance que les réserves ponctionnées seraient reconstituées.
 
 <!-- p. 145 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -2995,10 +2810,8 @@ LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
 Après deux années de sous-consommations massives de crédits (37,5 Md€ en 2020 et 24,6 Md€ en 2021) qui pouvaient s’expliquer par la forte incertitude prévalant dans le contexte de crise sanitaire, l’exécution 2022 s’est conclue par une sous exécution au même niveau que celle de 2021 (24,6 Md€). Ce niveau élevé ne peut plus désormais s’expliquer par le caractère exceptionnel du contexte épidémique et il excède très sensiblement le niveau qui prévalait avant la crise sanitaire (sous-consommation de 2 à 3 Md€ selon les années).
 
-###### Tableau n° 24 : principales sous-consommations de crédits par mission en 2022
-
 <!-- tableau id=p145-t353 pages=145 -->
-Tableau n° 24 : principales sous-consommations de crédits par mission en 2022
+- **Titre** : Tableau n° 24 : principales sous-consommations de crédits par mission en 2022
 
 |  | Crédits disponibles | Crédits consommés | Sous consommation (Md€) | Sous consommation ( %) |
 | --- | --- | --- | --- | --- |
@@ -3013,15 +2826,14 @@ Tableau n° 24 : principales sous-consommations de crédits par mission en 2022
 | Relations avec les collectivités territoriales | 4,6 | 4,3 | 0,3 | 7,5 % |
 | Autres | 308,1 | 305,8 | 2,3 | 0,8 % |
 | Total | 470,3 | 445,7 | 24,6 | 5,2 % |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données Chorus
+- **Source** : Cour des comptes d’après données Chorus
+<!-- /tableau -->
 
 La sous-consommation de crédits de la mission Économie (7,4 Md€) s’explique, à hauteur de 3,2 Md€, par celle du programme 134 – Développement des entreprises et régulations provenant de la très faible utilisation de l’aide au profit des entreprises électro intensives. Par ailleurs, 4,1 Md€ ouverts sur le programme 367106 finançant les opérations patrimoniales de l’État n’ont pas été versés au compte d’affectation spéciale Participations financières de l’État.
 
 <!-- p. 146 -->
 <!-- entete-page: 146 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 Pour la deuxième année consécutive, la sous-consommation a été forte sur la mission Plan de relance (6,0 Md€, soit 34,1 % des crédits ouverts après 24,9 % en 2021), particulièrement sur le programme 363 – Compétitivité (47,8 %) en raison d’une chronique de besoins des entreprises et d’un rythme de décaissement optimistes. Les délais nécessaires à l’organisation pratique, technique et budgétaires des projets apparaissent ainsi sous-estimés.
 
@@ -3034,7 +2846,6 @@ La sous-consommation récurrente des crédits de fonds de concours versés par l
 [^106]: 106 Financement des opérations patrimoniales envisagées en 2021 et 2022 sur le compte d’affectation spéciale Participations financières de l’État .
 
 <!-- p. 147 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -3044,19 +2855,17 @@ LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
 La mise en œuvre du dispositif de réserve de précaution prévu par la Lolf a conduit à mettre en réserve 5,7 Md€ de crédits de paiement (dont 5,5 Md€ résultant du gel initial et 0,2 Md€ de surgels). Le taux de mise en réserve a été fixé à 4 % hors crédits de personnel (titre 2) ; un taux réduit de 0,5 % a été appliqué aux crédits de masse salariale107 et aux programmes portant majoritairement des dépenses de prestations sociales108. Certains programmes ont, par ailleurs, été exonérés de mises en réserve (programmes portant des crédits finançant la charge de la dette, programmes des missions Crédits non répartis, Pouvoirs publics, Plan d’urgence face à la crise sanitaire, Plan de relance et Investir pour la France de 2030). La dispense de mise en réserve de crédits sur les missions Plan d’urgence face à la crise sanitaire et Plan de relance apparaît paradoxale dans la mesure où ces missions ont été dotées d’enveloppes larges comportant une dimension prudentielle, comme en témoignent les sous-consommations importantes observées depuis leur création.
 
-###### Tableau n° 25 : mises en réserve de crédits (Md€)
-
 <!-- tableau id=p147-t426 pages=147 -->
-Tableau n° 25 :  mises en réserve de crédits (Md€)
+- **Titre** : Tableau n° 25 :  mises en réserve de crédits (Md€)
 
 |  | Crédits de personnel (T2) | Crédits Hors T2 | Total |
 | --- | --- | --- | --- |
 | Gel initial | 0,7 | 4,8 | 5,5 |
 | Surgels | 0,0 | 0,2 | 0,2 |
 | Total | 0,7 | 5,0 | 5,7 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Près des trois quarts (71,7 %) des crédits mis en réserve ont été dégelés (4,1 Md€), le solde (1,6 Md€) étant annulé.
 
@@ -3064,7 +2873,6 @@ Près des trois quarts (71,7 %) des crédits mis en réserve ont été dégelés
 
 <!-- p. 148 -->
 <!-- entete-page: 148 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 ###### Graphique n° 41 : utilisation de la réserve de précaution
 
@@ -3079,7 +2887,6 @@ Bénéficiant d’une ouverture de crédits de 0,4 Md€ en LFI, la dotation pou
 La dotation pour dépenses accidentelles et imprévisibles faiblement dotée en LFI (0,1 Md€) a fait l’objet d’une ouverture complémentaire lors de la première loi de finances rectificatives (1,0 Md€). Cette réserve étant inutilisée, une annulation partielle, à hauteur de 0,5 Md€, l’a réduite en fin
 
 <!-- p. 149 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -3101,7 +2908,6 @@ Source : Cour des comptes, direction du budget
 
 <!-- p. 150 -->
 <!-- entete-page: 150 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 Au cours des deux exercices précédents, les reports étaient très largement concentrés sur deux misions créées à la suite de la crise sanitaire (missions Plan d’urgence face à la crise sanitaire et mission Plan de relance). Les reports de crédits non consommés de 2022 vers l’exercice 2023 sur les autres missions du budget général sont particulièrement importants (8,3 Md€ hors fonds de concours et attributions de produits contre 1 Md€ à 2 Md€ sur la décennie 2010). En particulier, 5,2 Md€ de crédits non consommés sur la mission Économie ont été reportés en lien avec la sous-consommation forte sur cette mission.
 
@@ -3109,10 +2915,8 @@ Ces reports élevés ont été autorisés par l’article 140 de la LFI pour 202
 
 Le même article 140 prévoit toutefois que, pour ces 40 programmes, les reports ne peuvent excéder le montant des crédits ouverts en LFI pour 2022. Cette condition n’a pas été respectée puisque les reports généraux (hors fonds de concours) sur quatre programmes particulièrement abondés en cours d’exercice ont excédé les crédits ouverts en LFI pour 2022.
 
-###### Tableau n° 26 : programmes dont les reports en 2023 excèdent le plafond défini par l’article 140 de la LFI pour 2023
-
 <!-- tableau id=p150-t506 pages=150 -->
-Tableau n° 26 : programmes dont les reports en 2023 excèdent le plafond défini par l’article 140 de la LFI pour 2023
+- **Titre** : Tableau n° 26 : programmes dont les reports en 2023 excèdent le plafond défini par l’article 140 de la LFI pour 2023
 
 | Programme | Reports de crédits 2022 vers 2023 (en €) | Crédits LFI 2022 (en €) |
 | --- | --- | --- |
@@ -3120,12 +2924,11 @@ Tableau n° 26 : programmes dont les reports en 2023 excèdent le plafond défin
 | 367 - Financement des opérations patrimoniales envisagées en 2021 et 2022 sur le compte d'affectation spéciale "Participations financières de l'État" | 2 000 000 000 | 748 000 000 |
 | 862 - Prêts pour le développement économique et social | 483 133 552 | 75 000 000 |
 | 877 - Avances remboursables et prêts bonifiés aux entreprises touchées par la crise de la Covid-19 | 138 486 798 | 0 |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
 <!-- p. 151 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -3147,7 +2950,6 @@ Source : direction du budget
 
 <!-- p. 152 -->
 <!-- entete-page: 152 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 L’essentiel de la hausse est porté par la mission Investir pour la France de 2030 dont les restes à payer ont augmenté de près de 20 Md€. Cela provient de la consommation d’autorisations d’engagement au titre de France 2030 (26,6 Md€) qui a fortement excédé celle des crédits de paiement (6,9 Md€). Les crédits de ces projets d’investissement sont engagés en début de période alors que les décaissements doivent s’étaler dans le temps.
 
@@ -3162,7 +2964,6 @@ Le rattachement, au 1er juillet 2022, des aides exceptionnelles pour les alterna
 Ces restes à payer exerceront une forte pression sur la dépense de l’֤État dans les années à venir. Ils contraindront les prochaines lois de finances et réduiront les marges budgétaires dans le cadre d’une trajectoire pluriannuelle exigeante de dépenses de l’État. Ils constituent un point de préoccupation important et appellent à la plus grande vigilance.
 
 <!-- p. 153 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -3174,10 +2975,8 @@ Des lois de programmation sectorielles actuellement en vigueur, sur l’aide au 
 
 En 2022, les dépenses sur le champ des lois de programmation en vigueur ont atteint 70,3 Md€, soit près de 16 % des dépenses du budget général.
 
-###### Tableau n° 27 : dépenses exécutées en 2022 dans le champ des lois de programmations sectorielles (Md€)
-
 <!-- tableau id=p153-t351 pages=153 -->
-Tableau n° 27 : dépenses exécutées en 2022 dans le champ des lois de programmations sectorielles (Md€)
+- **Titre** : Tableau n° 27 : dépenses exécutées en 2022 dans le champ des lois de programmations sectorielles (Md€)
 
 | Loi de programmation | Exécution 2022 (Md€) |
 | --- | --- |
@@ -3186,9 +2985,9 @@ Tableau n° 27 : dépenses exécutées en 2022 dans le champ des lois de program
 | Recherche | 13,6 |
 | Aide publique au développement | 4,9 |
 | Total | 70,3 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 La promulgation, en janvier 2023, de la loi d’orientation et de programmation du ministère de l’intérieur augmente encore le montant des dépenses de l’État dans le champ des lois de programmation sectorielles d’environ 22 Md€ (soit 5 % des dépenses du budget général). À partir de 2023, plus de 20 % des dépenses du budget général sont couvertes par une loi de programmation sectorielle.
 
@@ -3198,7 +2997,6 @@ Le projet de loi de programmation militaire pour les années 2024 à 2030 prése
 
 <!-- p. 154 -->
 <!-- entete-page: 154 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 Pour la première fois, selon la disposition introduite par la loi organique du 28 décembre 2021 relative à la modernisation des finances publiques, le Haut Conseil des finances publiques a émis un avis sur ce projet de loi.
 
@@ -3215,7 +3013,6 @@ Le développement d’instruments permettant une vision pluriannuelle des dépen
 [^115]: 115 Article L100‑1A du code de l’énergie : « Avant le 1er juillet 2023, puis tous les cinq ans, une loi détermine les objectifs et fixe les priorités d’action de la politique énergétique nationale pour répondre à l'urgence écologique et climatique ».
 
 <!-- p. 155 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES DÉPENSES DU BUDGET GÉNÉRAL DE L’ÉTAT
 
@@ -3241,14 +3038,12 @@ La forte progression des restes à payer conduira à de futures dépenses qui r�
 
 <!-- p. 156 -->
 <!-- entete-page: 156 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 En raison des perspectives financières du CAS Pensions, la Cour formule la recommandation suivante :
 
 \6. préciser, dans le projet annuel de performance du CAS Pensions, les hypothèses sous-jacentes à la prévision triennale d’évolution des dépenses, des recettes et du solde du CAS et présenter une trajectoire d’évolution à plus long terme (recommandation nouvelle, figurant dans les observations définitives de 2023 de la Cour relatives au service des retraites de l’État).
 
 <!-- p. 157 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 # Chapitre IV
 
@@ -3264,7 +3059,6 @@ Les relations entre l’État et les collectivités territoriales se caractéris
 
 <!-- p. 158 -->
 <!-- entete-page: 158 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 ## I - Les relations financières entre l’État et les collectivités territoriales
 
@@ -3283,7 +3077,6 @@ Les instruments de ces concours sont également variés :
 [^116]: 116 Prévus à l’article 6 de la loi organique relative aux lois de finances, les prélèvements sur recettes (PSR) sont une technique budgétaire dérogatoire permettant de présenter certaines opérations comme de moindres recettes de l’État, et non comme des dépenses. À la différence de la fiscalité transférée et des affectations d’impositions, les prélèvements sur recettes portent sur la masse des recettes, et non sur une recette particulière de l’État.
 
 <!-- p. 159 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RELATIONS FINANCIÈRES ENTRE L’ÉTAT, LES AUTRES ADMINISTRATIONS PUBLIQUES ET L’UNION EUROPÉENNE
 
@@ -3307,7 +3100,6 @@ La loi organique du 28 décembre 2021 relative à la modernisation de la gestion
 
 <!-- p. 160 -->
 <!-- entete-page: 160 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 Dans le rapport sur la situation des finances publiques locales présenté à l’appui du PLF 2023, les transferts de l’État sont estimés à 107,7 Md€ en 2022, soit une augmentation de 2,5 Md€ (+ 2,4 %) par rapport à 2021, mais une baisse de 7 Md€ (-5.8 %) par rapport à 2020.
 
@@ -3318,7 +3110,6 @@ Cette présentation soulève plusieurs difficultés. Selon la modalité qu’ils
 Afin de remédier à ces biais de présentation, le graphique ci-après présente l’évolution de la totalité des transferts financiers de l’État aux collectivités territoriales, y compris l’ensemble des fractions de TVA qui leur sont affectées. Cette présentation fait apparaître une sensible progression des concours de l’État en 2021 (+ 22,1 %) et dans une moindre mesure en 2022 (+ 2,4 %). Cette forte progression n’a pas pour corollaire une progression de même niveau des recettes des collectivités territoriales, la TVA transférée depuis 2021 ayant pour principal objet de compenser des suppressions d’impôts locaux.
 
 <!-- p. 161 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RELATIONS FINANCIÈRES ENTRE L’ÉTAT, LES AUTRES ADMINISTRATIONS PUBLIQUES ET L’UNION EUROPÉENNE
 
@@ -3336,7 +3127,6 @@ Dans l’ensemble des concours de l’État, les dépenses du budget général, 
 
 <!-- p. 162 -->
 <!-- entete-page: 162 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 En 2022, la mission Relations avec les collectivités territoriales a poursuivi sa progression, avec 4,26 Md€ exécutés (soit + 72 M€ ou + 2 %), après des années 2020 (+ 180 M€) et 2021 (+ 570 M€) marquées par l’instauration de mesures de soutien et de relance, faisant suite à la crise sanitaire, ainsi que par l’incidence des réformes de la fiscalité locale et des impôts de production. Les subventions des ministères se sont élevées à 5 Md€ en 2022, soit + 1,7 Md€ (+ 47 %) par rapport à 2019.
 
@@ -3349,7 +3139,6 @@ En 2022, les PSR ont baissé pour la première fois depuis 2018 (à hauteur de 3
 [^118]: 118 Pour 2022, le montant de référence correspond au total des transferts y compris TVA du graphique 40.
 
 <!-- p. 163 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RELATIONS FINANCIÈRES ENTRE L’ÉTAT, LES AUTRES ADMINISTRATIONS PUBLIQUES ET L’UNION EUROPÉENNE
 
@@ -3367,7 +3156,6 @@ Trois facteurs expliquent l’évolution des PSR en 2022. Tout d’abord, la dot
 
 <!-- p. 164 -->
 <!-- entete-page: 164 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 PSR visant à soutenir financièrement les collectivités face aux conséquences de l’inflation (voir infra) n’atténue qu’en partie120 cette diminution. Le montant agrégé de l’ensemble des PSR de soutien exceptionnel a diminué (- 151 M€).
 
@@ -3388,7 +3176,6 @@ En outre, la loi de finances pour 2021 a engagé la suppression de la taxe d’h
 [^120]: 120 Sur 568 M€ de crédits ouverts par la LFR2, 232 M€ ont été consommés en 2022. 121 Telle que décrite supra au A.1, c’est-à-dire hors fractions de TVA.
 
 <!-- p. 165 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RELATIONS FINANCIÈRES ENTRE L’ÉTAT, LES AUTRES ADMINISTRATIONS PUBLIQUES ET L’UNION EUROPÉENNE
 
@@ -3414,7 +3201,6 @@ En neutralisant les effets de périmètre positifs (11 PSR exceptionnels créés
 
 <!-- p. 166 -->
 <!-- entete-page: 166 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 Le projet de loi de programmation des finances publiques 2023-2027 reconduit un encadrement des dépenses de l’État aux collectivités. La norme de dépenses proposée intègre logiquement la TVA des régions, cette affectation ayant remplacé un PSR (la DGF). À périmètre constant, le plafond de dépenses doit augmenter légèrement entre 2023 (46,45 Md€) et 2027 (47,17 Md€). Ce montant représente moins de la moitié du total des transferts de l’État. En effet, il n’intègre ni les subventions des ministères, pourtant dépenses du budget général de l’État, ni la fiscalité transférée ou les fractions de TVA, ces ressources, qui compensent des transferts de compétences ou des suppressions d’impôts locaux, étant considérées comme acquises pour les collectivités.
 
@@ -3427,7 +3213,6 @@ En application de l’article 72-2 de la Constitution, « tout transfert de comp
 Le financement des transferts de compétences postérieurs aux premières lois de décentralisation par des transferts de fiscalité repose sur un mécanisme de garantie favorable aux collectivités : lorsque le produit des impôts transférés ne permet pas de couvrir le montant du droit à compensation garanti par la Constitution, l’État doit verser une part supplémentaire du produit de TICPE qui lui revient, ce qui s’est produit en 2020 et 2021 dans le contexte de crise sanitaire ; les collectivités conservent en revanche le bénéfice des dépassements. Les aléas de la ressource fiscale sont ainsi uniquement supportés par l’État.
 
 <!-- p. 167 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RELATIONS FINANCIÈRES ENTRE L’ÉTAT, LES AUTRES ADMINISTRATIONS PUBLIQUES ET L’UNION EUROPÉENNE
 
@@ -3445,7 +3230,6 @@ Dans son rapport public annuel de 2023 consacré à la décentralisation, la Cou
 
 <!-- p. 168 -->
 <!-- entete-page: 168 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 ## II - Les relations financières entre l’État et les administrations de sécurité sociale
 
@@ -3460,7 +3244,6 @@ Source : Cour des comptes d’après documents budgétaires et analyse de l’ex
 [^122]: 122 Règlement (CE) n° 2223/96 du Conseil du 25 juin 1996, et article 50 de la Lolf. 123 Les comptes consolidés de la protection sociale entendue dans le sens le plus large sont publiés par la Drees. Les comptes 2021 ont été publiés le 15 décembre 2022.
 
 <!-- p. 169 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RELATIONS FINANCIÈRES ENTRE L’ÉTAT, LES AUTRES ADMINISTRATIONS PUBLIQUES ET L’UNION EUROPÉENNE
 
@@ -3486,7 +3269,6 @@ En 2022, les impôts et taxes affectés à la protection sociale ont atteint 95,
 
 <!-- p. 170 -->
 <!-- entete-page: 170 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 La TVA procure à la protection sociale une ressource dynamique, dont l’assiette s’étend aux biens et services importés. De 2018 à 2022, les recettes de TVA, affectées par la crise sanitaire puis soutenues par la reprise de l’activité économique et l’inflation, ont crû de 20 %. Dans le même temps, la masse salariale assujettie aux cotisations sociales a connu une moindre progression (+ 15 %).
 
@@ -3499,7 +3281,6 @@ La compensation des exonérations ciblées de cotisations patronales en faveur d
 [^126]: 126 Entré en vigueur en 2013, le crédit d’impôt compétitivité emploi (CICE) avait un coût de 20 Md€ en 2018. Le crédit d’impôt de taxe sur les salaires (CITS, 0,5 Md€) bénéficiait à partir de 2017 aux associations et organismes sans but lucratif. 127 Soit un peu plus de 8 Md€. 128 Taxe sur les véhicules de société, prélèvements sur les jeux et paris en ligne hors CSG, redevances sur les licences. 129 Cour des comptes, « Le financement de la sécurité sociale : des règles à clarifier et à stabiliser », Rapport sur l’application des lois de financement de la sécurité sociale, octobre 2022. 130 Le montant brut des pertes non compensées de recettes sociales liées à des exonérations ciblées a atteint 2,5 Md€ en 2022.
 
 <!-- p. 171 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RELATIONS FINANCIÈRES ENTRE L’ÉTAT, LES AUTRES ADMINISTRATIONS PUBLIQUES ET L’UNION EUROPÉENNE
 
@@ -3521,7 +3302,6 @@ Le montant de ces dépenses est globalement stable depuis 2018. La fermeture du 
 
 <!-- p. 172 -->
 <!-- entete-page: 172 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 #### B - Des organismes de protection sociale opérateurs des prestations de solidarité pour le compte de l’État
 
@@ -3540,7 +3320,6 @@ Les dépenses relatives au revenu de solidarité active (RSA), soit 1,5 Md€ en
 [^133]: 133 Ainsi que les autres dispositifs subventionnés par le programme 109 Aide à l’accès au logement au Fonds national d’aide au logement (Fnal).
 
 <!-- p. 173 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RELATIONS FINANCIÈRES ENTRE L’ÉTAT, LES AUTRES ADMINISTRATIONS PUBLIQUES ET L’UNION EUROPÉENNE
 
@@ -3558,7 +3337,6 @@ En 2021 et 2022, le budget de l’État a supporté une dépense cumulée de 3,8
 
 <!-- p. 174 -->
 <!-- entete-page: 174 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 #### C - Une clarification nécessaire de certains circuits de financement entre l’État et la sécurité sociale
 
@@ -3577,7 +3355,6 @@ La LFR 2 pour 2022 a créé au sein de la mission Santé un programme 379 – Co
 [^134]: 134 HAS, CNG, ARS (fonds d’intervention régional), ATIH, ABM, EHESP, ANSM et, en dernier lieu, Santé publique France en 2020.
 
 <!-- p. 175 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RELATIONS FINANCIÈRES ENTRE L’ÉTAT, LES AUTRES ADMINISTRATIONS PUBLIQUES ET L’UNION EUROPÉENNE
 
@@ -3599,7 +3376,6 @@ En revanche, en 2022, le programme 360 a surcompensé à hauteur de 0,6 Md€ le
 
 <!-- p. 176 -->
 <!-- entete-page: 176 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 En application de la réforme organique des lois de financement de la sécurité sociale du 14 mars 2022, la situation nette des créances de la sécurité sociale au 31 décembre 2022 ne fera plus en 2023 l’objet de deux états semestriels, mais d’un seul état annuel. Ce dernier sera transmis au Parlement avant le 1er juin, concomitamment au projet de loi d’approbation des comptes de la sécurité sociale au titre du dernier exercice clos.
 
@@ -3616,7 +3392,6 @@ En 2022, le prélèvement sur recettes en faveur de l’Union européenne s’es
 [^137]: 137 Additionné aux droits de douane collectés en France, dont le montant est estimé à 1,7 Md€, le PSR-UE constitue la contribution totale de la France au budget de l’UE.
 
 <!-- p. 177 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RELATIONS FINANCIÈRES ENTRE L’ÉTAT, LES AUTRES ADMINISTRATIONS PUBLIQUES ET L’UNION EUROPÉENNE
 
@@ -3634,7 +3409,6 @@ Le montant des dépenses de la Commission européenne réalisées vers la France
 
 <!-- p. 178 -->
 <!-- entete-page: 178 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 ###### Les modes de gestion des fonds européens
 
@@ -3657,7 +3431,6 @@ L’État a une responsabilité importante dans l’élaboration et la mise en �
 À titre d’exemple, selon les données du ministère de l’enseignement supérieur, de la recherche et de l’innovation, alors que le poids de la France dans la recherche publique et privée en Europe s’est établi en moyenne entre 2014 et 2017 à 16,4 %, la France bénéficie de 11,2 % des financements obtenus, en légère progression depuis 2015 et en troisième position derrière l’Allemagne (14,8 %) et le Royaume-Uni (11,8 %). La France se situe nettement derrière l’Espagne, l’Allemagne et l’Italie pour le nombre de dossiers déposés et de projets collaboratifs retenus.
 
 <!-- p. 179 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RELATIONS FINANCIÈRES ENTRE L’ÉTAT, LES AUTRES ADMINISTRATIONS PUBLIQUES ET L’UNION EUROPÉENNE
 
@@ -3677,16 +3450,13 @@ La guerre en Ukraine a par ailleurs entraîné des dépenses exceptionnelles qui
 
 <!-- p. 180 -->
 <!-- entete-page: 180 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 Au total, l’aide de l’UE en faveur de l’Ukraine est estimée à 11,6 Md€ en CE et 10,4 Md€ de CP en 2022139. S’agissant des crédits de paiement, les dépenses se sont réparties entre une assistance sous la forme de prêts au gouvernement ukrainien à hauteur de 7,2 Md€, qui correspond à des redéploiements de prêts initialement prévus pour le plan de relance européen Next Generation EU, des garanties apportées à des prêts de la Banque européenne d’investissement (BEI) et de la Banque européenne pour la reconstruction et le développement (BERD) pour 1,8 Md€ et un soutien via divers programmes financés sur le budget européen pour 1,48 Md€. Ces derniers crédits inscrits au budget de l’UE ont principalement permis d’aider les États membres pour l’accueil des réfugiés. Ils ont été financés par un redéploiement de la programmation 2014-2020, par des virements entre les rubriques du budget 2022 et pour 314,6 M€ seulement par des crédits additionnels au budget européen en 2022. Des instruments hors budget européen ont également été mobilisés (la Facilité européenne pour la paix140 a ainsi été utilisée pour un montant de 3,1 Md€).
 
 Le montant prévisionnel des recettes attendu pour 2022 est proche de la prévision initiale (169,1 Md€ contre 170,5 Md€ soit - 1,4 Md€), mais les écarts par rapport à la prévision sont élevés pour plusieurs ressources.
 
-###### Tableau n° 28 : écart entre prévision et exécution prévisionnelle des recettes européennes en 2022 (Md€)
-
 <!-- tableau id=p180-t458 pages=180 -->
-Tableau n° 28 :  écart entre prévision et exécution prévisionnelle des recettes européennes en 2022 (Md€)
+- **Titre** : Tableau n° 28 :  écart entre prévision et exécution prévisionnelle des recettes européennes en 2022 (Md€)
 
 |  | Budget initial 2022 | Exécution prévisionnelle 2022 | Écart |
 | --- | --- | --- | --- |
@@ -3696,14 +3466,13 @@ Tableau n° 28 :  écart entre prévision et exécution prévisionnelle des rece
 | Ressource plastique | 6 | 6,3 | \+ 0,3 |
 | Recettes diverses | 12,9 | 16,1 | \+ 3,2 |
 | Total | 170,5 | 169,1 | - 1,4 |
-<!-- /tableau -->
 
-Source : Direction du budget
+- **Source** : Direction du budget
+<!-- /tableau -->
 
 [^139]: 139 Le montant des dépenses en faveur de l’Ukraine pour l’année 2022 reste difficile à estimer avec précision dans la mesure, notamment, où le montant effectif des dépenses de cohésion réorientées pour l’accueil des réfugiés dans les États membres n’est pas connu. 140 La facilité européenne pour la paix (FEP) est un instrument financé par des contributions directes des États membres, en l’occurrence via le budget du ministère de la défense pour la France. Elle n’est pas comptabilisée dans le budget européen.
 
 <!-- p. 181 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RELATIONS FINANCIÈRES ENTRE L’ÉTAT, LES AUTRES ADMINISTRATIONS PUBLIQUES ET L’UNION EUROPÉENNE
 
@@ -3723,7 +3492,6 @@ L’évolution précise du PSR-UE dans les prochaines années sera dépendante d
 
 <!-- p. 182 -->
 <!-- entete-page: 182 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 ###### Graphique n° 48 : engagements restant à liquider à la fin de 2021, par année d’origine
 
@@ -3738,7 +3506,6 @@ Par ailleurs, plusieurs incertitudes pèsent actuellement sur l’équilibre du 
 Par ailleurs, en vertu des décisions du Conseil européen de juin 2020, l’Union doit se doter de ressources propres nouvelles pour financer l’amortissement des emprunts du plan de relance européen NextGenerationEU et pour financer le fonds social pour le climat. La somme de ces deux fonds représente un total de 425 Md€ financés par des emprunts dont les remboursements commenceront en 2028. Un premier paquet de recettes a été proposé par la Commission au Conseil, dont le
 
 <!-- p. 183 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RELATIONS FINANCIÈRES ENTRE L’ÉTAT, LES AUTRES ADMINISTRATIONS PUBLIQUES ET L’UNION EUROPÉENNE
 
@@ -3757,7 +3524,6 @@ Suite à l’évaluation positive par la Commission européenne de l’atteinte 
 Une seconde demande de paiement d’un montant de 12,7 Md€ est en cours de préparation. Elle concerne la réalisation de 65 cibles et jalons et devrait être déposée auprès de la Commission européenne courant 2023.
 
 <!-- p. 185 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -3775,7 +3541,6 @@ Le financement des administrations de sécurité sociale est historiquement fond
 
 <!-- p. 186 -->
 <!-- entete-page: 186 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 En 2022, les impôts et taxes affectés à la protection sociale ont atteint 95,0 Md€, dont 60 % pour la TVA. Cette dernière procure à la protection sociale une ressource dynamique, dont l’assiette s’étend aux biens et services importés. De 2018 à 2022, les recettes de TVA, affectées par la crise sanitaire puis soutenues par la reprise de l’activité économique et l’inflation, ont crû de 20,7 %. Dans le même temps, la masse salariale assujettie aux cotisations sociales a connu une moindre progression (+ 14,7 %).
 
@@ -3790,7 +3555,6 @@ En 2022, le prélèvement sur recettes en faveur de l’Union européenne s’es
 En cours d’exécution, le budget 2022 de l’UE a été modifié par cinq budgets rectificatifs, qui ont abouti à ouvrir un total de 163,5 Md€ en crédits de paiement sous plafond, soit un montant inférieur de 7,1 Md€ en CP au budget initialement voté. La guerre en Ukraine a par ailleurs entraîné des dépenses exceptionnelles qui n’étaient pas intégrées dans le budget initial et ont majoritairement été financées par des redéploiements.
 
 <!-- p. 187 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RELATIONS FINANCIÈRES ENTRE L’ÉTAT, LES AUTRES ADMINISTRATIONS PUBLIQUES ET L’UNION EUROPÉENNE
 
@@ -3802,7 +3566,6 @@ Cette hausse de la contribution française est le résultat de la progression pr
 
 <!-- p. 188 -->
 <!-- entete-page: 188 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 # Suivi des recommandations
 
@@ -3813,7 +3576,7 @@ Le suivi des recommandations du rapport annuel de la Cour sur le budget de l’�
 \1. Les recommandations du rapport sur le budget de l’État en 2020
 
 <!-- tableau id=p188-t386 pages=188 -->
-Dans le rapport sur le budget de l’État en 2020, cinq recommandations avaient été formulées. Deux ont été totalement mises en œuvre.
+- **Titre** : Dans le rapport sur le budget de l’État en 2020, cinq recommandations avaient été formulées. Deux ont été totalement mises en œuvre.
 
 | Numéro | Recommandation du rapport sur le budget de l’État en 2020 | Appréciation du degré de mise en œuvre |
 | --- | --- | --- |
@@ -3825,7 +3588,6 @@ Dans le rapport sur le budget de l’État en 2020, cinq recommandations avaient
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RELATIONS FINANCIÈRES ENTRE L’ÉTAT, LES AUTRES ADMINISTRATIONS PUBLIQUES ET L’UNION EUROPÉENNE
 
@@ -3843,7 +3605,6 @@ S’agissant de la définition d’une nouvelle norme de dépenses pilotables su
 
 <!-- p. 190 -->
 <!-- entete-page: 190 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 Enfin, s’agissant du programme d’évaluation des dépenses fiscales (recommandation n° 4), que la Cour appelle de ses vœux depuis plusieurs années, la direction du budget indique que le projet de loi de finances pour 2023 comporte une liste de six dépenses fiscales qui devraient être évaluées dans l’année. Cette disposition est toutefois insuffisante, à ce stade, pour répondre à la recommandation de la Cour, qui vise à inscrire cette démarche annuelle dans une programmation pluriannuelle des évaluations fixée par la loi de programmation des finances publiques, et surtout à la réalisation effective de ces évaluations dans le calendrier imparti.
 
@@ -3857,7 +3618,6 @@ Enfin, s’agissant du programme d’évaluation des dépenses fiscales (recomma
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 LES RELATIONS FINANCIÈRES ENTRE L’ÉTAT, LES AUTRES ADMINISTRATIONS PUBLIQUES ET L’UNION EUROPÉENNE
 
@@ -3869,10 +3629,8 @@ Lors de l’analyse de l’exécution budgétaire de l’exercice 2021, 165 reco
 
 Parmi les 165 recommandations formulées sur l’exécution 2021, la Cour a décidé de reconduire ou de reformuler 119 d’entre elles au titre de l’exécution en 2022.
 
-###### Tableau n° 29 : suivi des recommandations des NEB pour 2021
-
 <!-- tableau id=p191-t374 pages=191 -->
-Tableau n° 29 :  suivi des recommandations des NEB pour 2021
+- **Titre** : Tableau n° 29 :  suivi des recommandations des NEB pour 2021
 
 | Recommandations des NEB | Suivi 2022 | (en %) |
 | --- | --- | --- |
@@ -3881,12 +3639,11 @@ Tableau n° 29 :  suivi des recommandations des NEB pour 2021
 | Non mises en œuvre | 57 | 34,5 |
 | Devenues sans objet | 6 | 3,7 |
 | Total | 165 | 100 % |
+
+- **Source** : Cour des comptes
 <!-- /tableau -->
 
-Source : Cour des comptes
-
 <!-- p. 193 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 # Liste des abréviations
 
@@ -3894,12 +3651,10 @@ AE ....................... Autorisation d'engagement AFD ..................... A
 
 <!-- p. 194 -->
 <!-- entete-page: 194 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 IR......................... Impôt sur le revenu IS ......................... Impôt sur les sociétés LFI....................... Loi de finances initiale LFR ..................... Loi de finances rectificative LFSS ................... Loi de financement de la sécurité sociale Lolf ...................... Loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances LPFP ................... Loi de programmation des finances publiques NEB ..................... Note d’exécution budgétaire OAT .................... Obligations assimilables du Trésor Odete ................... Objectif de dépenses totales de l’État Ondam ................. Objectif national de dépenses d’assurance maladie OPAS .................. Offre publique d’achat simplifiée PAP ..................... Projet annuel de performances PGE ..................... Prêt garanti par l’État PIA ...................... Programme d’investissements d’avenir PIB ...................... Produit intérieur brut PLF ...................... Projet de loi de finances PLFSS ................. Projet de loi de financement de la sécurité sociale PLPFP ................. projet de loi de programmation des finances publiques PSR ..................... Prélèvements sur recettes Ralfss ................... Rapport annuel de la Cour des comptes sur l’application des lois de financement de la sécurité sociale RAP ..................... Rapport annuel de performance RBDE ..................... Rapport annuel de la Cour des comptes sur le budget de l’État prévu par le 4° de l’article 58 de la Lolf (présent rapport) RNB .................... Revenu national brut RSPFP ................. Rapport annuel de la Cour des comptes sur la situation et les perspectives des finances publiques, prévu par le 3° de l’article 58 de la Lolf T2 ........................ Titre 2 (dépenses de personnel) TICPE ................. Taxe intérieure de consommation sur les produits énergétiques TICFE ................. Taxe intérieure sur la consommation finale d’électricité UE ....................... Union européenne TVA .................... Taxe sur la valeur ajoutée
 
 <!-- p. 195 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 # Annexes
 
@@ -3907,7 +3662,6 @@ Annexe n° 1 : les subventions exceptionnelles accordées aux communes .........
 
 <!-- p. 196 -->
 <!-- entete-page: 196 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 ### Annexe n° 1 : les subventions exceptionnelles accordées aux communes
 
@@ -3915,10 +3669,8 @@ En application de l’article L. 132-2 du code des juridictions financières, «
 
 Les articles L. 2335-2 et D. 2335-3 du code général des collectivités territoriales (CGCT) prévoient que des subventions exceptionnelles de fonctionnement peuvent être attribuées, par arrêté conjoint des ministres de l’intérieur et de l’économie et des finances, aux communes « dans lesquelles des circonstances anormales entraînent des difficultés particulières ». En 2022, 12 collectivités ont bénéficié d’une subvention exceptionnelle, dont 10 communes et deux établissements publics de coopération intercommunale (une communauté de communes et un syndicat intercommunal). L’article L. 2335-2 du CGCT est en effet applicable aux EPCI par renvoi à l’article L. 5211-36.
 
-###### Tableau n° 30 : collectivités ayant reçu une subvention exceptionnelle (article L. 2335-2 CGCT, alinéa 1)
-
 <!-- tableau id=p196-t489 pages=196 -->
-Tableau n° 30 :  collectivités ayant reçu une subvention exceptionnelle (article L. 2335-2 CGCT, alinéa 1)
+- **Titre** : Tableau n° 30 :  collectivités ayant reçu une subvention exceptionnelle (article L. 2335-2 CGCT, alinéa 1)
 
 | Collectivité | Département | Montant de la subvention exceptionnelle |
 | --- | --- | --- |
@@ -3935,28 +3687,25 @@ Tableau n° 30 :  collectivités ayant reçu une subvention exceptionnelle (arti
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 ANNEXES
 
 <!-- tableau id=p197-t176 pages=197 -->
-197
+- **Titre** : 197
 
 | Collectivité | Département | Montant de la subvention exceptionnelle |
 | --- | --- | --- |
 | Sainte-Marie | La Réunion | 200 000 € |
 | › Pamandzi | Mayotte | 190 000 € |
 | Total |  | 2 000 000 € |
-<!-- /tableau -->
 
-Source : Direction générale des collectivités locales
+- **Source** : Direction générale des collectivités locales
+<!-- /tableau -->
 
 Le champ des subventions exceptionnelles a été étendu aux communes forestières, pour lesquelles des circonstances anormales affectent les conditions de gestion des forêts, entraînent des difficultés financières particulières142. En 2022, les aides concernaient les communes frappées par l’invasion du scolyte.
 
-###### Tableau n° 31 : communes forestières ayant reçu une subvention exceptionnelle (article L. 2335-2 CGCT, alinéa 2)
-
 <!-- tableau id=p197-t398 pages=197-198 -->
-Tableau n° 31 :  communes forestières ayant reçu une subvention exceptionnelle (article L. 2335-2 CGCT, alinéa 2)
+- **Titre** : Tableau n° 31 :  communes forestières ayant reçu une subvention exceptionnelle (article L. 2335-2 CGCT, alinéa 2)
 
 | Commune | Département | Montant de la subvention |
 | --- | --- | --- |
@@ -4011,20 +3760,17 @@ Tableau n° 31 :  communes forestières ayant reçu une subvention exceptionnell
 
 <!-- p. 198 -->
 <!-- entete-page: 198 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 <!-- p. 197 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 [^142]: 142 Loi n° 2021-1900 du 30 décembre 2021 - art. 194 (V).
 
 <!-- p. 199 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 ANNEXES
 
 <!-- tableau id=p199-t176 pages=199-200 -->
-199
+- **Titre** : 199
 
 | Commune | Département | Montant de la subvention |
 | --- | --- | --- |
@@ -4095,15 +3841,13 @@ ANNEXES
 
 <!-- p. 200 -->
 <!-- entete-page: 200 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 <!-- p. 201 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
 
 ANNEXES
 
 <!-- tableau id=p201-t176 pages=201 -->
-201
+- **Titre** : 201
 
 | Commune | Département | Montant de la subvention |
 | --- | --- | --- |
@@ -4126,25 +3870,22 @@ ANNEXES
 | ›› Bainville-aux-Saules | Vosges | 4 158 € |
 | ›› Madonne-et-Lamerey | Vosges | 4 048 € |
 | Total |  | 1 000 000 € |
-<!-- /tableau -->
 
-Source : Direction générale des collectivités locales
+- **Source** : Direction générale des collectivités locales
+<!-- /tableau -->
 
 En application de l’article L. 2335-2-1 du code général des collectivités territoriales (CGCT), un fonds de soutien aux communes touchées par le redéploiement territorial des armées (FSCT) a été institué. Destiné aux communes, le fonds constitue l’une des mesures complémentaires du dispositif d’accompagnement économique et territorial des restructurations de défense prévues par la circulaire du Premier ministre du 25 juillet 2008. Sont concernées de plein droit, les communes situées dans le périmètre d’un contrat de redynamisation de site de défense (CRSD). La circulaire prévoit que l’aide est ponctuelle et que le lien de causalité avec la restructuration militaire doit être démontré.
 
 <!-- p. 202 -->
 <!-- entete-page: 202 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes Le budget de l'État en 2022 – avril 2023 -->
-
-###### Tableau n° 32 : communes ayant reçu une subvention exceptionnelle (article L. 2335-2-1 CGCT)
 
 <!-- tableau id=p202-t210 pages=202 -->
-Tableau n° 32 :  communes ayant reçu une subvention exceptionnelle (article L. 2335-2-1 CGCT)
+- **Titre** : Tableau n° 32 :  communes ayant reçu une subvention exceptionnelle (article L. 2335-2-1 CGCT)
 
 | Commune | Département | Montant de la subvention |
 | --- | --- | --- |
 | Marboué | Eure-et-Loir | 30 000 € |
 | › Drachenbronn-Birlenbach | Bas-Rhin | 40 000 € |
-<!-- /tableau -->
 
-Source : Direction générale des collectivités locales
+- **Source** : Direction générale des collectivités locales
+<!-- /tableau -->

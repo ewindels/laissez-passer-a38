@@ -24,10 +24,8 @@ errata: []
 <!-- p. 1 -->
 <!-- entete-page: P.L.F. 2008 Voies et Moyens II 1 -->
 
-# Table des matières
-
 <!-- tableau id=p001-t155 pages=1 -->
-Table des matières
+- **Titre** : Table des matières
 
 |  |  |
 | --- | --- |
@@ -944,10 +942,8 @@ Chaque mesure est codifiée à l'aide d'un numéro à six chiffres. Les quatre p
 <!-- p. 29 -->
 <!-- entete-page: P.L.F 2008 Voies et Moyens II 29 -->
 
-### Classement des dépenses fiscales par nature d'impôt
-
 <!-- tableau id=p029-t139 pages=29 -->
-Classement des dépenses fiscales par nature d'impôt
+- **Titre** : Classement des dépenses fiscales par nature d'impôt
 
 | Codes | Catégories d'impôt |
 | --- | --- |
@@ -986,10 +982,8 @@ Classement des dépenses fiscales par nature d'impôt
 <!-- p. 30 -->
 <!-- entete-page: P.L.F 30 2008 -->
 
-### Classement des dépenses fiscales par nature d'impôt
-
 <!-- tableau id=p030-t139 pages=30 -->
-Classement des dépenses fiscales par nature d'impôt
+- **Titre** : Classement des dépenses fiscales par nature d'impôt
 
 | Codes | Catégories d'impôt |
 | --- | --- |
@@ -1035,62 +1029,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 10 01 01 Déduction des versements effectués en vue de la retraite mutualiste du combattant
 
-<!-- tableau id=p031-t218 pages=31 unite="millions d'euros" -->
+<!-- tableau id=p031-t218 pages=31 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 80 | 60 | 70 |
 <!-- /tableau -->
 
 <!-- champs id=p031-c01 -->
-- **Mission et programme :** Anciens combattants, mémoire et liens avec la nation / Mémoire, reconnaissance et réparation en faveur du monde combattant
-- **Réf. CGI :** 156-II-5°
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1941
-- **Année de dernière modification substantielle de la dépense :** 2001
+- **Mission et programme** : Anciens combattants, mémoire et liens avec la nation / Mémoire, reconnaissance et réparation en faveur du monde combattant
+- **Réf. CGI** : 156-II-5°
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1941
+- **Année de dernière modification substantielle de la dépense** : 2001
 <!-- /champs -->
 
 ##### 10 01 02 Déduction des charges foncières afférentes aux monuments historiques
 
-<!-- tableau id=p031-t408 pages=31 unite="millions d'euros" -->
+<!-- tableau id=p031-t408 pages=31 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p031-c02 -->
-- **Mission et programme :** Culture / Patrimoines
-- **Réf. CGI :** 156-II-1° ter
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1964
-- **Année de dernière modification substantielle de la dépense :** 2002
+- **Mission et programme** : Culture / Patrimoines
+- **Réf. CGI** : 156-II-1° ter
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1964
+- **Année de dernière modification substantielle de la dépense** : 2002
 <!-- /champs -->
 
 ##### 10 01 05 Déduction des avantages en nature consentis en l'absence d'obligation alimentaire à des personnes âgées de plus de 75 ans, de condition modeste, qui vivent sous le toit du contribuable
 
-<!-- tableau id=p031-t570 pages=31 unite="millions d'euros" -->
+<!-- tableau id=p031-t570 pages=31 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p031-c03 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance
-- **Réf. CGI :** 156-II-2° ter
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 2.700
-- **Chiffrage :** Simulation
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1984
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance
+- **Réf. CGI** : 156-II-2° ter
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 2.700
+- **Chiffrage** : Simulation
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1984
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 <!-- p. 32 -->
@@ -1100,63 +1100,69 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 10 01 06 Déduction des souscriptions en numéraire au capital de sociétés anonymes agréées ayant pour seule activité le financement d'oeuvres cinématographiques ou audiovisuelles
 
-<!-- tableau id=p032-t182 pages=32 unite="millions d'euros" -->
+<!-- tableau id=p032-t182 pages=32 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 20 | _ | _ |
 <!-- /tableau -->
 
 <!-- champs id=p032-c01 -->
-- **Mission et programme :** Cinéma, audiovisuel et expression radiophonique locale / Industries cinématographiques
-- **Missions / programmes à titre subsidiaire :** Culture / Création; Cinéma, audiovisuel et expression radiophonique locale / Industries audiovisuelles
-- **Réf. CGI :** 163 septdecies
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 4.450
-- **Chiffrage :** Simulation
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1985
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Cinéma, audiovisuel et expression radiophonique locale / Industries cinématographiques
+- **Missions / programmes à titre subsidiaire** : Culture / Création; Cinéma, audiovisuel et expression radiophonique locale / Industries audiovisuelles
+- **Réf. CGI** : 163 septdecies
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 4.450
+- **Chiffrage** : Simulation
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1985
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 10 01 08 Déduction des pertes en capital subies par les créateurs d'entreprises
 
-<!-- tableau id=p032-t382 pages=32 unite="millions d'euros" -->
+<!-- tableau id=p032-t382 pages=32 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 5 | 4 | _ |
 <!-- /tableau -->
 
 <!-- champs id=p032-c02 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 163 octodecies A
-- **Bénéficiaires :** Entreprises, Ménages
-- **Nombre de bénéficiaires :** 1.900
-- **Chiffrage :** Simulation
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1994
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 163 octodecies A
+- **Bénéficiaires** : Entreprises, Ménages
+- **Nombre de bénéficiaires** : 1.900
+- **Chiffrage** : Simulation
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1994
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 10 01 10 Déduction des souscriptions en numéraire au capital de sociétés agréées ayant pour objet le financement de la pêche artisanale (SOFIPECHE)
 
-<!-- tableau id=p032-t552 pages=32 unite="millions d'euros" -->
+<!-- tableau id=p032-t552 pages=32 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 5 | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p032-c03 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
-- **Réf. CGI :** 163 duovicies, 238 bis HO, 238 bis HP
-- **Bénéficiaires :** Entreprises, Ménages
-- **Nombre de bénéficiaires :** 630
-- **Chiffrage :** Simulation
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1997
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
+- **Réf. CGI** : 163 duovicies, 238 bis HO, 238 bis HP
+- **Bénéficiaires** : Entreprises, Ménages
+- **Nombre de bénéficiaires** : 630
+- **Chiffrage** : Simulation
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1997
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 33 -->
@@ -1166,62 +1172,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 10 01 11 Déduction des investissements productifs réalisés dans les départements, territoires et collectivités territoriales d'outre-mer
 
-<!-- tableau id=p033-t182 pages=33 unite="millions d'euros" -->
+<!-- tableau id=p033-t182 pages=33 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | _ | _ |
 <!-- /tableau -->
 
 <!-- champs id=p033-c01 -->
-- **Mission et programme :** Outre-mer / Conditions de vie outre-mer
-- **Réf. CGI :** 163 tervicies
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 170
-- **Chiffrage :** Simulation
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1998
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Outre-mer / Conditions de vie outre-mer
+- **Réf. CGI** : 163 tervicies
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 170
+- **Chiffrage** : Simulation
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1998
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 ##### 10 01 12 Déduction des cotisations versées au titre de l'épargne individuelle et facultative : PERP et produits assimilés (PREFON, COREM et CGOS)
 
-<!-- tableau id=p033-t344 pages=33 unite="millions d'euros" -->
+<!-- tableau id=p033-t344 pages=33 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 490 | 380 | 400 |
 <!-- /tableau -->
 
 <!-- champs id=p033-c02 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne
-- **Réf. CGI :** 163 quatervicies
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 1,18 Millions
-- **Chiffrage :** Simulation
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 2003
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Engagements financiers de l’État / Épargne
+- **Réf. CGI** : 163 quatervicies
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 1,18 Millions
+- **Chiffrage** : Simulation
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 2003
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 10 01 13 Déduction plafonnée des sommes versées annuellement sur un compte épargne codéveloppement
 
-<!-- tableau id=p033-t506 pages=33 unite="millions d'euros" -->
+<!-- tableau id=p033-t506 pages=33 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | _ | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p033-c03 -->
-- **Mission et programme :** Aide publique au développement / Codéveloppement
-- **Réf. CGI :** 163 quinvicies
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Aide publique au développement / Codéveloppement
+- **Réf. CGI** : 163 quinvicies
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 <!-- p. 34 -->
@@ -1233,42 +1245,46 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 10 02 01 Abattement en faveur des personnes âgées ou invalides de condition modeste
 
-<!-- tableau id=p034-t199 pages=34 unite="millions d'euros" -->
+<!-- tableau id=p034-t199 pages=34 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 240 | 240 | 260 |
 <!-- /tableau -->
 
 <!-- champs id=p034-c01 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance
-- **Réf. CGI :** 157 bis
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 5,4 Millions
-- **Chiffrage :** Simulation
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1972
-- **Année de dernière modification substantielle de la dépense :** 2001
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance
+- **Réf. CGI** : 157 bis
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 5,4 Millions
+- **Chiffrage** : Simulation
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1972
+- **Année de dernière modification substantielle de la dépense** : 2001
 <!-- /champs -->
 
 ##### 10 02 02 Abattement en faveur des contribuables ayant des enfants mariés à charge du fait de leur rattachement au foyer fiscal
 
-<!-- tableau id=p034-t361 pages=34 unite="millions d'euros" -->
+<!-- tableau id=p034-t361 pages=34 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p034-c02 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables
-- **Réf. CGI :** 196 B
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 4.250
-- **Chiffrage :** Simulation
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1974
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables
+- **Réf. CGI** : 196 B
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 4.250
+- **Chiffrage** : Simulation
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1974
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 35 -->
@@ -1282,62 +1298,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 11 01 02 Demi-part supplémentaire pour les contribuables vivant effectivement seuls ayant eu un ou plusieurs enfants à charge (avantage plafonné)
 
-<!-- tableau id=p035-t218 pages=35 unite="millions d'euros" -->
+<!-- tableau id=p035-t218 pages=35 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1560 | 1500 | 1640 |
 <!-- /tableau -->
 
 <!-- champs id=p035-c01 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables
-- **Réf. CGI :** 195-1-a,b,e, 197-I-2
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 4,28 Millions
-- **Chiffrage :** Simulation
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1945
-- **Année de dernière modification substantielle de la dépense :** 2003
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables
+- **Réf. CGI** : 195-1-a,b,e, 197-I-2
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 4,28 Millions
+- **Chiffrage** : Simulation
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1945
+- **Année de dernière modification substantielle de la dépense** : 2003
 <!-- /champs -->
 
 ##### 11 01 03 Demi-part supplémentaire pour les contribuables (et leurs veuves) de plus de 75 ans titulaires de la carte du combattant
 
-<!-- tableau id=p035-t389 pages=35 unite="millions d'euros" -->
+<!-- tableau id=p035-t389 pages=35 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 180 | 180 | 200 |
 <!-- /tableau -->
 
 <!-- champs id=p035-c02 -->
-- **Mission et programme :** Anciens combattants, mémoire et liens avec la nation / Mémoire, reconnaissance et réparation en faveur du monde combattant
-- **Réf. CGI :** 195-1-c, 195-1-f, 195-6
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 413.000
-- **Chiffrage :** Simulation
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1945
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Anciens combattants, mémoire et liens avec la nation / Mémoire, reconnaissance et réparation en faveur du monde combattant
+- **Réf. CGI** : 195-1-c, 195-1-f, 195-6
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 413.000
+- **Chiffrage** : Simulation
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1945
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 ##### 11 01 04 Demi-part supplémentaire pour les contribuables invalides
 
-<!-- tableau id=p035-t570 pages=35 unite="millions d'euros" -->
+<!-- tableau id=p035-t570 pages=35 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 340 | 340 | 380 |
 <!-- /tableau -->
 
 <!-- champs id=p035-c03 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance
-- **Réf. CGI :** 195-1-c,d,d bis, 195-3 à 5
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 1,38 Millions
-- **Chiffrage :** Simulation
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1945
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance
+- **Réf. CGI** : 195-1-c,d,d bis, 195-3 à 5
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 1,38 Millions
+- **Chiffrage** : Simulation
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1945
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 <!-- p. 36 -->
@@ -1347,63 +1369,69 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 11 01 07 Maintien du quotient conjugal pour les contribuables veufs ayant des enfants à charge
 
-<!-- tableau id=p036-t182 pages=36 unite="millions d'euros" -->
+<!-- tableau id=p036-t182 pages=36 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 60 | 60 | 65 |
 <!-- /tableau -->
 
 <!-- champs id=p036-c01 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables
-- **Réf. CGI :** 194
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 135.000
-- **Chiffrage :** Simulation
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1929
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables
+- **Réf. CGI** : 194
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 135.000
+- **Chiffrage** : Simulation
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1929
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 ##### 11 01 09 Demi-part supplémentaire ou quart de part supplémentaire en cas de résidence alternée, par enfant à charge titulaire de la carte d'invalidité ou part supplémentaire par personne rattachée au foyer fiscal titulaire de la carte d'invalidité
 
-<!-- tableau id=p036-t353 pages=36 unite="millions d'euros" -->
+<!-- tableau id=p036-t353 pages=36 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 90 | 90 | 100 |
 <!-- /tableau -->
 
 <!-- champs id=p036-c02 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance
-- **Missions / programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables
-- **Réf. CGI :** 195-2, 196 A bis
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 258.000
-- **Chiffrage :** Simulation
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1963
-- **Année de dernière modification substantielle de la dépense :** 2002
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance
+- **Missions / programmes à titre subsidiaire** : Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables
+- **Réf. CGI** : 195-2, 196 A bis
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 258.000
+- **Chiffrage** : Simulation
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1963
+- **Année de dernière modification substantielle de la dépense** : 2002
 <!-- /champs -->
 
 ##### 11 01 10 Demi-part supplémentaire, ou quart de part supplémentaire en cas de résidence alternée des enfants à charge, accordée aux parents isolés
 
-<!-- tableau id=p036-t563 pages=36 unite="millions d'euros" -->
+<!-- tableau id=p036-t563 pages=36 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 370 | 365 | 390 |
 <!-- /tableau -->
 
 <!-- champs id=p036-c03 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables
-- **Réf. CGI :** 194-II
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 1,36 Millions
-- **Chiffrage :** Simulation
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1995
-- **Année de dernière modification substantielle de la dépense :** 2001
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables
+- **Réf. CGI** : 194-II
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 1,36 Millions
+- **Chiffrage** : Simulation
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1995
+- **Année de dernière modification substantielle de la dépense** : 2001
 <!-- /champs -->
 
 <!-- p. 37 -->
@@ -1415,64 +1443,70 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 11 02 01 Réduction d'impôt au titre des dons
 
-<!-- tableau id=p037-t199 pages=37 unite="millions d'euros" -->
+<!-- tableau id=p037-t199 pages=37 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 820 | 880 | 820 |
 <!-- /tableau -->
 
 <!-- champs id=p037-c01 -->
-- **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
-- **Missions / programmes à titre subsidiaire :** Recherche et enseignement supérieur / Formations supérieures et recherche universitaire; Recherche et enseignement supérieur / Recherches scientifiques et technologiques pluridisciplinaires; Solidarité, insertion et égalité des chances / Prévention de l'exclusion et insertion des personnes vulnérables
-- **Réf. CGI :** 200
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 6,31 Millions
-- **Chiffrage :** Simulation
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1948
-- **Année de dernière modification substantielle de la dépense :** 2007
+- **Mission et programme** : Sport, jeunesse et vie associative / Jeunesse et vie associative
+- **Missions / programmes à titre subsidiaire** : Recherche et enseignement supérieur / Formations supérieures et recherche universitaire; Recherche et enseignement supérieur / Recherches scientifiques et technologiques pluridisciplinaires; Solidarité, insertion et égalité des chances / Prévention de l'exclusion et insertion des personnes vulnérables
+- **Réf. CGI** : 200
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 6,31 Millions
+- **Chiffrage** : Simulation
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1948
+- **Année de dernière modification substantielle de la dépense** : 2007
 <!-- /champs -->
 
 ##### 11 02 02 Réduction d'impôt au titre des cotisations versées aux organisations syndicales représentatives de salariés
 
-<!-- tableau id=p037-t418 pages=37 unite="millions d'euros" -->
+<!-- tableau id=p037-t418 pages=37 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 115 | 120 | 125 |
 <!-- /tableau -->
 
 <!-- champs id=p037-c02 -->
-- **Mission et programme :** Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail
-- **Réf. CGI :** 199 quater C
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 1,56 Millions
-- **Chiffrage :** Simulation
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1988
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail
+- **Réf. CGI** : 199 quater C
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 1,56 Millions
+- **Chiffrage** : Simulation
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1988
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 ##### 11 02 03 Crédit d'impôt pour frais de garde des enfants âgés de moins de 6 ans
 
-<!-- tableau id=p037-t589 pages=37 unite="millions d'euros" -->
+<!-- tableau id=p037-t589 pages=37 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 350 | 800 | 800 |
 <!-- /tableau -->
 
 <!-- champs id=p037-c03 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables
-- **Missions / programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Égalité entre les hommes et les femmes
-- **Réf. CGI :** 200 quater B
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 1,38 Millions
-- **Chiffrage :** Simulation
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2004
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables
+- **Missions / programmes à titre subsidiaire** : Solidarité, insertion et égalité des chances / Égalité entre les hommes et les femmes
+- **Réf. CGI** : 200 quater B
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 1,38 Millions
+- **Chiffrage** : Simulation
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2004
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 38 -->
@@ -1482,63 +1516,69 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 11 02 05 Réduction d'impôt au titre des primes des contrats de rente survie et des contrats d'épargne handicap
 
-<!-- tableau id=p038-t182 pages=38 unite="millions d'euros" -->
+<!-- tableau id=p038-t182 pages=38 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p038-c01 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne
-- **Réf. CGI :** 199 septies
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 53.000
-- **Chiffrage :** Simulation
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1941
-- **Année de dernière modification substantielle de la dépense :** 2003
+- **Mission et programme** : Engagements financiers de l’État / Épargne
+- **Réf. CGI** : 199 septies
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 53.000
+- **Chiffrage** : Simulation
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1941
+- **Année de dernière modification substantielle de la dépense** : 2003
 <!-- /champs -->
 
 ##### 11 02 10 Réduction d'impôt au titre des investissements locatifs et de la réhabilitation de logements situés dans les D.O.M., à Saint-Pierre-et-Miquelon, à Mayotte, en Nouvelle-Calédonie, en Polynésie française, dans les îles Wallis et Futuna et les Terres australes et antarctiques françaises
 
-<!-- tableau id=p038-t344 pages=38 unite="millions d'euros" -->
+<!-- tableau id=p038-t344 pages=38 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 200 | 220 | 230 |
 <!-- /tableau -->
 
 <!-- champs id=p038-c02 -->
-- **Mission et programme :** Outre-mer / Conditions de vie outre-mer
-- **Missions / programmes à titre subsidiaire :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 199 undecies A
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 29.000
-- **Chiffrage :** Simulation
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2000
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Outre-mer / Conditions de vie outre-mer
+- **Missions / programmes à titre subsidiaire** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 199 undecies A
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 29.000
+- **Chiffrage** : Simulation
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2000
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 ##### 11 02 11 Réduction d'impôt pour frais de comptabilité et d'adhésion à un centre de gestion ou une association agréés
 
-<!-- tableau id=p038-t544 pages=38 unite="millions d'euros" -->
+<!-- tableau id=p038-t544 pages=38 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 30 | 30 | 30 |
 <!-- /tableau -->
 
 <!-- champs id=p038-c03 -->
-- **Mission et programme :** Gestion des finances publiques et des ressources humaines / Gestion fiscale et financière de l'État et du secteur public local
-- **Réf. CGI :** 199 quater B
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 65.000
-- **Chiffrage :** Simulation
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1982
-- **Année de dernière modification substantielle de la dépense :** 2002
+- **Mission et programme** : Gestion des finances publiques et des ressources humaines / Gestion fiscale et financière de l'État et du secteur public local
+- **Réf. CGI** : 199 quater B
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 65.000
+- **Chiffrage** : Simulation
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1982
+- **Année de dernière modification substantielle de la dépense** : 2002
 <!-- /champs -->
 
 <!-- p. 39 -->
@@ -1548,64 +1588,70 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 11 02 13 Réduction d'impôt au titre des frais de dépendance et d'hébergement pour les personnes dépendantes accueillies en établissement spécialisé
 
-<!-- tableau id=p039-t182 pages=39 unite="millions d'euros" -->
+<!-- tableau id=p039-t182 pages=39 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 50 | 120 | 120 |
 <!-- /tableau -->
 
 <!-- champs id=p039-c01 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance
-- **Réf. CGI :** 199 quindecies
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 223.000
-- **Chiffrage :** Simulation
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1988
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance
+- **Réf. CGI** : 199 quindecies
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 223.000
+- **Chiffrage** : Simulation
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1988
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 11 02 14 Réduction d'impôt au titre de l'emploi, par les particuliers, d'un salarié à domicile sans condition particulière jusqu'aux revenus 2006 et, à compter des revenus 2007, pour les seuls contribuables n'exerçant pas une activité professionnelle ou demandeurs d'emploi depuis moins de trois mois
 
-<!-- tableau id=p039-t353 pages=39 unite="millions d'euros" -->
+<!-- tableau id=p039-t353 pages=39 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2060 | 2100 | 1040 |
 <!-- /tableau -->
 
 <!-- champs id=p039-c02 -->
-- **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
-- **Missions / programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables; Solidarité, insertion et égalité des chances / Égalité entre les hommes et les femmes; Solidarité, insertion et égalité des chances / Handicap et dépendance
-- **Réf. CGI :** 199 sexdecies-1 à 3 et 5
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 2,73 Millions
-- **Chiffrage :** Simulation
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1991
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
+- **Missions / programmes à titre subsidiaire** : Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables; Solidarité, insertion et égalité des chances / Égalité entre les hommes et les femmes; Solidarité, insertion et égalité des chances / Handicap et dépendance
+- **Réf. CGI** : 199 sexdecies-1 à 3 et 5
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 2,73 Millions
+- **Chiffrage** : Simulation
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1991
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 11 02 15 Réduction d'impôt pour frais de scolarité dans l'enseignement secondaire
 
-<!-- tableau id=p039-t591 pages=39 unite="millions d'euros" -->
+<!-- tableau id=p039-t591 pages=39 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 220 | 235 | 235 |
 <!-- /tableau -->
 
 <!-- champs id=p039-c03 -->
-- **Mission et programme :** Enseignement scolaire / Vie de l’élève
-- **Missions / programmes à titre subsidiaire :** Enseignement scolaire / Enseignement technique agricole
-- **Réf. CGI :** 199 quater F
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 2,25 Millions
-- **Chiffrage :** Simulation
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1992
-- **Année de dernière modification substantielle de la dépense :** 2003
+- **Mission et programme** : Enseignement scolaire / Vie de l’élève
+- **Missions / programmes à titre subsidiaire** : Enseignement scolaire / Enseignement technique agricole
+- **Réf. CGI** : 199 quater F
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 2,25 Millions
+- **Chiffrage** : Simulation
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1992
+- **Année de dernière modification substantielle de la dépense** : 2003
 <!-- /champs -->
 
 <!-- p. 40 -->
@@ -1615,62 +1661,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 11 02 16 Réduction d'impôt au titre de l'ensemble des souscriptions en numéraire au capital initial ou aux augmentations de capital de sociétés
 
-<!-- tableau id=p040-t182 pages=40 unite="millions d'euros" -->
+<!-- tableau id=p040-t182 pages=40 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 150 | 160 | 140 |
 <!-- /tableau -->
 
 <!-- champs id=p040-c01 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 199 terdecies-0 A
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 95.000
-- **Chiffrage :** Simulation
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1994
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 199 terdecies-0 A
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 95.000
+- **Chiffrage** : Simulation
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1994
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 ##### 11 02 18 Réduction d'impôt au titre de la souscription de parts de fonds communs de placement dans l'innovation
 
-<!-- tableau id=p040-t362 pages=40 unite="millions d'euros" -->
+<!-- tableau id=p040-t362 pages=40 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 110 | 140 | 140 |
 <!-- /tableau -->
 
 <!-- champs id=p040-c02 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Recherche industrielle
-- **Réf. CGI :** 199 terdecies-0 A-VI
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 67.900
-- **Chiffrage :** Simulation
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1996
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Recherche et enseignement supérieur / Recherche industrielle
+- **Réf. CGI** : 199 terdecies-0 A-VI
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 67.900
+- **Chiffrage** : Simulation
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1996
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 11 02 21 Réduction d'impôt au titre des investissements dans le secteur du tourisme
 
-<!-- tableau id=p040-t534 pages=40 unite="millions d'euros" -->
+<!-- tableau id=p040-t534 pages=40 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 30 | 40 | 40 |
 <!-- /tableau -->
 
 <!-- champs id=p040-c03 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 199 decies E, 199 decies EA, 199 decies F, 199 decies G
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 9.900
-- **Chiffrage :** Simulation
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1998
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 199 decies E, 199 decies EA, 199 decies F, 199 decies G
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 9.900
+- **Chiffrage** : Simulation
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1998
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 <!-- p. 41 -->
@@ -1680,63 +1732,69 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 11 02 22 Crédit d'impôt pour dépenses d'équipements de l'habitation principale en faveur des économies d'énergie et du développement durable
 
-<!-- tableau id=p041-t182 pages=41 unite="millions d'euros" -->
+<!-- tableau id=p041-t182 pages=41 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 990 | 1900 | 2400 |
 <!-- /tableau -->
 
 <!-- champs id=p041-c01 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Conduite et pilotage des politiques de l’écologie, du développement et de l'aménagement durables
-- **Missions / programmes à titre subsidiaire :** Écologie, développement et aménagement durables / Énergie et matières premières; Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 200 quater
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 990.000
-- **Chiffrage :** Simulation
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1999
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Écologie, développement et aménagement durables / Conduite et pilotage des politiques de l’écologie, du développement et de l'aménagement durables
+- **Missions / programmes à titre subsidiaire** : Écologie, développement et aménagement durables / Énergie et matières premières; Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 200 quater
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 990.000
+- **Chiffrage** : Simulation
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1999
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 11 02 23 Réduction d'impôt au titre de la prestation compensatoire versée sous forme d'argent ou d'attributions de biens ou de droits ou sous forme de capital se substituant à des rentes
 
-<!-- tableau id=p041-t391 pages=41 unite="millions d'euros" -->
+<!-- tableau id=p041-t391 pages=41 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 35 | 35 | 35 |
 <!-- /tableau -->
 
 <!-- champs id=p041-c02 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables
-- **Réf. CGI :** 199 octodecies
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 15.700
-- **Chiffrage :** Simulation
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 2000
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables
+- **Réf. CGI** : 199 octodecies
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 15.700
+- **Chiffrage** : Simulation
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 2000
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 ##### 11 02 24 Réduction d'impôt sur le revenu à raison des investissements productifs réalisés dans les départements, territoires et collectivités territoriales d'outre-mer, avant le 31 décembre 2017
 
-<!-- tableau id=p041-t572 pages=41 unite="millions d'euros" -->
+<!-- tableau id=p041-t572 pages=41 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 450 | 500 | 550 |
 <!-- /tableau -->
 
 <!-- champs id=p041-c03 -->
-- **Mission et programme :** Outre-mer / Conditions de vie outre-mer
-- **Réf. CGI :** 199 undecies B
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 9.870
-- **Chiffrage :** Simulation
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2000
-- **Année de dernière modification substantielle de la dépense :** 2003
+- **Mission et programme** : Outre-mer / Conditions de vie outre-mer
+- **Réf. CGI** : 199 undecies B
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 9.870
+- **Chiffrage** : Simulation
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2000
+- **Année de dernière modification substantielle de la dépense** : 2003
 <!-- /champs -->
 
 <!-- p. 42 -->
@@ -1746,62 +1804,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 11 02 25 Crédit d'impôt pour dépenses d'acquisition d'un véhicule fonctionnant au moyen du gaz de pétrole liquéfié (GPL) ou de gaz naturel véhicule (GNV) ou de l'énergie électrique, ou pour dépenses de transformation d'un véhicule de moins de trois ans destinées à permettre son fonctionnement au moyen du GPL
 
-<!-- tableau id=p042-t182 pages=42 unite="millions d'euros" -->
+<!-- tableau id=p042-t182 pages=42 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 15 | 20 | 20 |
 <!-- /tableau -->
 
 <!-- champs id=p042-c01 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Protection de l'environnement et prévention des risques
-- **Réf. CGI :** 200 quinquies
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 8.800
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2000
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Écologie, développement et aménagement durables / Protection de l'environnement et prévention des risques
+- **Réf. CGI** : 200 quinquies
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 8.800
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2000
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 11 02 26 Réduction d'impôt sur le revenu pour investissements et travaux forestiers
 
-<!-- tableau id=p042-t382 pages=42 unite="millions d'euros" -->
+<!-- tableau id=p042-t382 pages=42 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
 <!-- champs id=p042-c02 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Forêt
-- **Réf. CGI :** 199 decies H
-- **Bénéficiaires :** Entreprises, Ménages
-- **Nombre de bénéficiaires :** 1.700
-- **Chiffrage :** Simulation
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2001
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Forêt
+- **Réf. CGI** : 199 decies H
+- **Bénéficiaires** : Entreprises, Ménages
+- **Nombre de bénéficiaires** : 1.700
+- **Chiffrage** : Simulation
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2001
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 11 02 27 Prime pour l'emploi en faveur des contribuables modestes déclarant des revenus d'activité
 
-<!-- tableau id=p042-t534 pages=42 unite="millions d'euros" -->
+<!-- tableau id=p042-t534 pages=42 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 3240 | 4230 | 4230 |
 <!-- /tableau -->
 
 <!-- champs id=p042-c03 -->
-- **Mission et programme :** Travail et emploi / Accès et retour à l'emploi
-- **Réf. CGI :** 200 sexies
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 8,59 Millions
-- **Chiffrage :** Simulation
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2001
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Travail et emploi / Accès et retour à l'emploi
+- **Réf. CGI** : 200 sexies
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 8,59 Millions
+- **Chiffrage** : Simulation
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2001
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 <!-- p. 43 -->
@@ -1811,62 +1875,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 11 02 28 Réduction d'impôt au titre de la souscription de parts de fonds d'investissement de proximité (FIP)
 
-<!-- tableau id=p043-t182 pages=43 unite="millions d'euros" -->
+<!-- tableau id=p043-t182 pages=43 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 30 | 50 | 50 |
 <!-- /tableau -->
 
 <!-- champs id=p043-c01 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 199 terdecies-0 A VI bis
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 16.800
-- **Chiffrage :** Simulation
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2003
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 199 terdecies-0 A VI bis
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 16.800
+- **Chiffrage** : Simulation
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2003
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 ##### 11 02 29 Réduction d'impôt au titre des intérêts d'emprunts souscrits par une personne physique en vue de financer la reprise d'une entreprise exploitée sous forme de société soumise à l'impôt sur les sociétés
 
-<!-- tableau id=p043-t362 pages=43 unite="millions d'euros" -->
+<!-- tableau id=p043-t362 pages=43 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p043-c02 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 199 terdecies-0 B
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 1.580
-- **Chiffrage :** Simulation
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2003
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 199 terdecies-0 B
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 1.580
+- **Chiffrage** : Simulation
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2003
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 11 02 30 Réduction d'impôt pour télédéclaration et paiement par prélèvement ou par voie électronique
 
-<!-- tableau id=p043-t553 pages=43 unite="millions d'euros" -->
+<!-- tableau id=p043-t553 pages=43 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 75 | 100 | _ |
 <!-- /tableau -->
 
 <!-- champs id=p043-c03 -->
-- **Mission et programme :** Gestion des finances publiques et des ressources humaines / Gestion fiscale et financière de l'État et du secteur public local
-- **Réf. CGI :** 199 novodecies
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 4,65 Millions
-- **Chiffrage :** Simulation
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2003
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Gestion des finances publiques et des ressources humaines / Gestion fiscale et financière de l'État et du secteur public local
+- **Réf. CGI** : 199 novodecies
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 4,65 Millions
+- **Chiffrage** : Simulation
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2003
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 <!-- p. 44 -->
@@ -1876,63 +1946,69 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 11 02 31 Réduction d'impôt au titre des intérêts payés en 2004 et 2005 au titre de prêts à la consommation conclus entre le 1er mai 2004 et le 31 mai 2005
 
-<!-- tableau id=p044-t182 pages=44 unite="millions d'euros" -->
+<!-- tableau id=p044-t182 pages=44 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 190 | _ | _ |
 <!-- /tableau -->
 
 <!-- champs id=p044-c01 -->
-- **Mission et programme :** Pilotage de l'économie française / Politique économique et de l'emploi
-- **Réf. CGI :** 199 vicies
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 3,2 Millions
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2004
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Pilotage de l'économie française / Politique économique et de l'emploi
+- **Réf. CGI** : 199 vicies
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 3,2 Millions
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2004
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 ##### 11 02 32 Crédit d'impôt sur certains revenus distribués de sociétés françaises ou étrangères
 
-<!-- tableau id=p044-t353 pages=44 unite="millions d'euros" -->
+<!-- tableau id=p044-t353 pages=44 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 440 | 520 | 520 |
 <!-- /tableau -->
 
 <!-- champs id=p044-c02 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 200 septies
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 5,74 Millions
-- **Chiffrage :** Simulation
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2003
-- **Année de dernière modification substantielle de la dépense :** 2003
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 200 septies
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 5,74 Millions
+- **Chiffrage** : Simulation
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2003
+- **Année de dernière modification substantielle de la dépense** : 2003
 <!-- /champs -->
 
 ##### 11 02 33 Réduction d'impôt pour les tuteurs de chômeurs qui créent ou reprennent une entreprise
 
-<!-- tableau id=p044-t533 pages=44 unite="millions d'euros" -->
+<!-- tableau id=p044-t533 pages=44 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p044-c03 -->
-- **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
-- **Missions / programmes à titre subsidiaire :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 200 octies
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
+- **Missions / programmes à titre subsidiaire** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 200 octies
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 45 -->
@@ -1942,63 +2018,69 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 11 02 34 Crédit d'impôt prime d'assurance contre les impayés de loyers
 
-<!-- tableau id=p045-t182 pages=45 unite="millions d'euros" -->
+<!-- tableau id=p045-t182 pages=45 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 3 | 5 | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p045-c01 -->
-- **Mission et programme :** Ville et logement / Aide à l’accès au logement
-- **Réf. CGI :** 200 nonies
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 26.000
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Ville et logement / Aide à l’accès au logement
+- **Réf. CGI** : 200 nonies
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 26.000
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 ##### 11 02 35 Crédit d'impôt en faveur des jeunes de moins de vingt-six ans s'orientant vers un emploi qui connaît des difficultés de recrutement
 
-<!-- tableau id=p045-t334 pages=45 unite="millions d'euros" -->
+<!-- tableau id=p045-t334 pages=45 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 15 | 20 | 20 |
 <!-- /tableau -->
 
 <!-- champs id=p045-c02 -->
-- **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
-- **Réf. CGI :** 200 decies
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 18.000
-- **Chiffrage :** Simulation
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
+- **Réf. CGI** : 200 decies
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 18.000
+- **Chiffrage** : Simulation
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 11 02 36 Crédit d'impôt pour dépenses d'équipements de l'habitation principale en faveur de l'aide aux personnes
 
-<!-- tableau id=p045-t506 pages=45 unite="millions d'euros" -->
+<!-- tableau id=p045-t506 pages=45 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 30 | 30 | 30 |
 <!-- /tableau -->
 
 <!-- champs id=p045-c03 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Missions / programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Handicap et dépendance
-- **Réf. CGI :** 200 quater A
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 50.000
-- **Chiffrage :** Simulation
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Missions / programmes à titre subsidiaire** : Solidarité, insertion et égalité des chances / Handicap et dépendance
+- **Réf. CGI** : 200 quater A
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 50.000
+- **Chiffrage** : Simulation
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 46 -->
@@ -2008,62 +2090,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 11 02 37 Crédit d'impôt en cas de déménagement pour reprise d'une activité salariée
 
-<!-- tableau id=p046-t182 pages=46 unite="millions d'euros" -->
+<!-- tableau id=p046-t182 pages=46 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 60 | 70 | 70 |
 <!-- /tableau -->
 
 <!-- champs id=p046-c01 -->
-- **Mission et programme :** Travail et emploi / Accès et retour à l'emploi
-- **Réf. CGI :** 200 duodecies
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 41.000
-- **Chiffrage :** Simulation
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Travail et emploi / Accès et retour à l'emploi
+- **Réf. CGI** : 200 duodecies
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 41.000
+- **Chiffrage** : Simulation
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 11 02 38 Crédit d'impôt à raison des intérêts des prêts souscrits entre le 1er septembre 2005 et le 31 décembre 2008 en vue du financement de leurs études par les personnes âgées de vingt-cinq ans au plus
 
-<!-- tableau id=p046-t334 pages=46 unite="millions d'euros" -->
+<!-- tableau id=p046-t334 pages=46 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p046-c02 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Vie étudiante
-- **Réf. CGI :** 200 terdecies
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 17.000
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Recherche et enseignement supérieur / Vie étudiante
+- **Réf. CGI** : 200 terdecies
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 17.000
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 ##### 11 02 39 Réduction d'impôt sur le revenu à raison des intérêts perçus au titre du différé de paiement accordé à des exploitants agricoles
 
-<!-- tableau id=p046-t505 pages=46 unite="millions d'euros" -->
+<!-- tableau id=p046-t505 pages=46 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p046-c03 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
-- **Réf. CGI :** 199 vicies A
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 2
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
+- **Réf. CGI** : 199 vicies A
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 2
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 <!-- p. 47 -->
@@ -2073,63 +2161,69 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 11 02 40 Crédit d'impôt au titre des dépenses engagées par les exploitants agricoles pour assurer leur remplacement
 
-<!-- tableau id=p047-t182 pages=47 unite="millions d'euros" -->
+<!-- tableau id=p047-t182 pages=47 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | 5 | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p047-c01 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
-- **Réf. CGI :** 200 undecies
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 2
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
+- **Réf. CGI** : 200 undecies
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 2
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 11 02 41 Réduction d'impôt au titre des cotisations versées aux associations syndicales autorisées ayant pour objet la réalisation de travaux de prévention en vue de la défense des forêts contre les incendies sur des terrains inclus dans les bois classés
 
-<!-- tableau id=p047-t362 pages=47 unite="millions d'euros" -->
+<!-- tableau id=p047-t362 pages=47 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p047-c02 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Forêt
-- **Réf. CGI :** 200 decies A
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Forêt
+- **Réf. CGI** : 200 decies A
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 11 02 42 Réduction d'impôt pour frais de scolarité dans l'enseignement supérieur
 
-<!-- tableau id=p047-t544 pages=47 unite="millions d'euros" -->
+<!-- tableau id=p047-t544 pages=47 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 165 | 175 | 175 |
 <!-- /tableau -->
 
 <!-- champs id=p047-c03 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Vie étudiante
-- **Missions / programmes à titre subsidiaire :** Recherche et enseignement supérieur / Enseignement supérieur et recherche agricoles
-- **Réf. CGI :** 199 quater F
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 989.000
-- **Chiffrage :** Simulation
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1992
-- **Année de dernière modification substantielle de la dépense :** 2002
+- **Mission et programme** : Recherche et enseignement supérieur / Vie étudiante
+- **Missions / programmes à titre subsidiaire** : Recherche et enseignement supérieur / Enseignement supérieur et recherche agricoles
+- **Réf. CGI** : 199 quater F
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 989.000
+- **Chiffrage** : Simulation
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1992
+- **Année de dernière modification substantielle de la dépense** : 2002
 <!-- /champs -->
 
 <!-- p. 48 -->
@@ -2139,65 +2233,71 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 11 02 43 Réduction d'impôt sur le revenu au titre des investissements dans les résidences hôtelières à vocation sociale
 
-<!-- tableau id=p048-t182 pages=48 unite="millions d'euros" -->
+<!-- tableau id=p048-t182 pages=48 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | _ | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p048-c01 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Missions / programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Prévention de l'exclusion et insertion des personnes vulnérables
-- **Réf. CGI :** 199 decies I
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Missions / programmes à titre subsidiaire** : Solidarité, insertion et égalité des chances / Prévention de l'exclusion et insertion des personnes vulnérables
+- **Réf. CGI** : 199 decies I
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 11 02 44 Réduction d'impôt au titre des souscriptions en numéraire, réalisées entre le 1er janvier 2006 et le 31 décembre 2008, au capital de sociétés anonymes agréées ayant pour seule activité le financement d'œuvres cinématographiques ou audiovisuelles
 
-<!-- tableau id=p048-t382 pages=48 unite="millions d'euros" -->
+<!-- tableau id=p048-t382 pages=48 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | 30 | 30 |
 <!-- /tableau -->
 
 <!-- champs id=p048-c02 -->
-- **Mission et programme :** Cinéma, audiovisuel et expression radiophonique locale / Industries cinématographiques
-- **Missions / programmes à titre subsidiaire :** Culture / Création; Cinéma, audiovisuel et expression radiophonique locale / Industries audiovisuelles
-- **Réf. CGI :** 199 unvicies
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 4.450
-- **Chiffrage :** Simulation
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Cinéma, audiovisuel et expression radiophonique locale / Industries cinématographiques
+- **Missions / programmes à titre subsidiaire** : Culture / Création; Cinéma, audiovisuel et expression radiophonique locale / Industries audiovisuelles
+- **Réf. CGI** : 199 unvicies
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 4.450
+- **Chiffrage** : Simulation
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 11 02 45 Réduction d'impôt au titre de la souscription de parts de fonds d'investissement de proximité (FIP) investis dans les entreprises corses
 
-<!-- tableau id=p048-t591 pages=48 unite="millions d'euros" -->
+<!-- tableau id=p048-t591 pages=48 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | _ | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p048-c03 -->
-- **Mission et programme :** Politique des territoires / Aménagement du territoire
-- **Missions / programmes à titre subsidiaire :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 199 terdecies-0 A-VI ter
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Politique des territoires / Aménagement du territoire
+- **Missions / programmes à titre subsidiaire** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 199 terdecies-0 A-VI ter
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 <!-- p. 49 -->
@@ -2207,64 +2307,70 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 11 02 46 Crédit d'impôt au titre de l'emploi d'un salarié à domicile pour les contribuables exerçant une activité professionnelle ou demandeurs d'emploi depuis au moins trois mois
 
-<!-- tableau id=p049-t182 pages=49 unite="millions d'euros" -->
+<!-- tableau id=p049-t182 pages=49 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | _ | 1260 |
 <!-- /tableau -->
 
 <!-- champs id=p049-c01 -->
-- **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
-- **Missions / programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables; Solidarité, insertion et égalité des chances / Égalité entre les hommes et les femmes
-- **Réf. CGI :** 199 sexdecies-1 à 4
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 970.000
-- **Chiffrage :** Simulation
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2007
+- **Mission et programme** : Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
+- **Missions / programmes à titre subsidiaire** : Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables; Solidarité, insertion et égalité des chances / Égalité entre les hommes et les femmes
+- **Réf. CGI** : 199 sexdecies-1 à 4
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 970.000
+- **Chiffrage** : Simulation
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2007
 <!-- /champs -->
 
 ##### 11 02 47 Crédit d'impôt sur le revenu au titre des intérêts d'emprunts supportés à raison de l'acquisition ou de la construction de l'habitation principale
 
-<!-- tableau id=p049-t400 pages=49 unite="millions d'euros" -->
+<!-- tableau id=p049-t400 pages=49 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | _ | 220 |
 <!-- /tableau -->
 
 <!-- champs id=p049-c02 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 200 quaterdecies
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 480.000
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2007
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 200 quaterdecies
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 480.000
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2007
 <!-- /champs -->
 
 #### Dispositions diverses
 
 ##### 11 03 02 Réduction, dans la limite d'un certain montant, pour les contribuables des D.O.M. de la cotisation résultant du barème (30 % en Guadeloupe, Martinique et Réunion, et 40 % en Guyane)
 
-<!-- tableau id=p049-t580 pages=49 unite="millions d'euros" -->
+<!-- tableau id=p049-t580 pages=49 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 250 | 250 | 270 |
 <!-- /tableau -->
 
 <!-- champs id=p049-c03 -->
-- **Mission et programme :** Outre-mer / Conditions de vie outre-mer
-- **Réf. CGI :** 197-I-3
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 284.000
-- **Chiffrage :** Simulation
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1960
-- **Année de dernière modification substantielle de la dépense :** 1993
+- **Mission et programme** : Outre-mer / Conditions de vie outre-mer
+- **Réf. CGI** : 197-I-3
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 284.000
+- **Chiffrage** : Simulation
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1960
+- **Année de dernière modification substantielle de la dépense** : 1993
 <!-- /champs -->
 
 <!-- p. 50 -->
@@ -2274,20 +2380,22 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 11 03 07 Imposition des salaires ou des bénéfices des écrivains, des artistes et des sportifs selon une moyenne triennale ou quinquennale
 
-<!-- tableau id=p050-t182 pages=50 unite="millions d'euros" -->
+<!-- tableau id=p050-t182 pages=50 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p050-c01 -->
-- **Mission et programme :** Culture / Création
-- **Réf. CGI :** 84 A, 100 bis
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1953
-- **Année de dernière modification substantielle de la dépense :** 1994
+- **Mission et programme** : Culture / Création
+- **Réf. CGI** : 84 A, 100 bis
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1953
+- **Année de dernière modification substantielle de la dépense** : 1994
 <!-- /champs -->
 
 <!-- p. 51 -->
@@ -2301,62 +2409,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 12 01 01 Exonération du salaire différé de l'héritier d'un exploitant agricole
 
-<!-- tableau id=p051-t218 pages=51 unite="millions d'euros" -->
+<!-- tableau id=p051-t218 pages=51 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p051-c01 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
-- **Réf. CGI :** 81-3°
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1939
-- **Année de dernière modification substantielle de la dépense :** 1993
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
+- **Réf. CGI** : 81-3°
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1939
+- **Année de dernière modification substantielle de la dépense** : 1993
 <!-- /champs -->
 
 ##### 12 01 04 Exonération du traitement attaché à la légion d'honneur et à la médaille militaire
 
-<!-- tableau id=p051-t397 pages=51 unite="millions d'euros" -->
+<!-- tableau id=p051-t397 pages=51 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p051-c02 -->
-- **Mission et programme :** Direction de l’action du Gouvernement / Coordination du travail gouvernemental
-- **Réf. CGI :** 81-7°
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1939
-- **Année de dernière modification substantielle de la dépense :** 1941
+- **Mission et programme** : Direction de l’action du Gouvernement / Coordination du travail gouvernemental
+- **Réf. CGI** : 81-7°
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1939
+- **Année de dernière modification substantielle de la dépense** : 1941
 <!-- /champs -->
 
 ##### 12 01 08 Exonération des sommes versées au titre de la participation, de l'intéressement et de l'abondement aux plans d'épargne salariale
 
-<!-- tableau id=p051-t579 pages=51 unite="millions d'euros" -->
+<!-- tableau id=p051-t579 pages=51 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 900 | 900 | 900 |
 <!-- /tableau -->
 
 <!-- champs id=p051-c03 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne
-- **Réf. CGI :** 81-17° bis à 81-18° bis, 81 ter, 157-16° bis, 157-17°, 163 bis AA, 163 bis B
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1973
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Engagements financiers de l’État / Épargne
+- **Réf. CGI** : 81-17° bis à 81-18° bis, 81 ter, 157-16° bis, 157-17°, 163 bis AA, 163 bis B
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1973
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 <!-- p. 52 -->
@@ -2366,64 +2480,70 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 12 01 09 Exonération du salaire des apprentis
 
-<!-- tableau id=p052-t182 pages=52 unite="millions d'euros" -->
+<!-- tableau id=p052-t182 pages=52 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 200 | 220 | 250 |
 <!-- /tableau -->
 
 <!-- champs id=p052-c01 -->
-- **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
-- **Missions / programmes à titre subsidiaire :** Enseignement scolaire / Enseignement scolaire public du second degré; Recherche et enseignement supérieur / Vie étudiante
-- **Réf. CGI :** 81 bis
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1977
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
+- **Missions / programmes à titre subsidiaire** : Enseignement scolaire / Enseignement scolaire public du second degré; Recherche et enseignement supérieur / Vie étudiante
+- **Réf. CGI** : 81 bis
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1977
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 ##### 12 01 10 Exonération des indemnités de stage en entreprise versées aux élèves et étudiants
 
-<!-- tableau id=p052-t381 pages=52 unite="millions d'euros" -->
+<!-- tableau id=p052-t381 pages=52 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 30 | 35 | 45 |
 <!-- /tableau -->
 
 <!-- champs id=p052-c02 -->
-- **Mission et programme :** Enseignement scolaire / Enseignement scolaire public du second degré
-- **Missions / programmes à titre subsidiaire :** Recherche et enseignement supérieur / Vie étudiante
-- **Réf. CGI :** DA
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 1,2 Millions
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1958
-- **Année de dernière modification substantielle de la dépense :** 1958
+- **Mission et programme** : Enseignement scolaire / Enseignement scolaire public du second degré
+- **Missions / programmes à titre subsidiaire** : Recherche et enseignement supérieur / Vie étudiante
+- **Réf. CGI** : DA
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 1,2 Millions
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1958
+- **Année de dernière modification substantielle de la dépense** : 1958
 <!-- /champs -->
 
 ##### 12 01 11 Exonération de la participation des employeurs au financement des titres-restaurant
 
-<!-- tableau id=p052-t581 pages=52 unite="millions d'euros" -->
+<!-- tableau id=p052-t581 pages=52 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 200 | 210 | 220 |
 <!-- /tableau -->
 
 <!-- champs id=p052-c03 -->
-- **Mission et programme :** Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail
-- **Réf. CGI :** 81-19°
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 2,5 Millions
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1967
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail
+- **Réf. CGI** : 81-19°
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 2,5 Millions
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1967
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 53 -->
@@ -2433,63 +2553,69 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 12 01 12 Exonération de la contribution patronale au financement des chèques vacances
 
-<!-- tableau id=p053-t182 pages=53 unite="millions d'euros" -->
+<!-- tableau id=p053-t182 pages=53 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
 <!-- champs id=p053-c01 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 81-19° bis
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 2,2 Millions
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1982
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 81-19° bis
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 2,2 Millions
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1982
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 ##### 12 01 13 Exonération partielle de la prise en charge par l'employeur des frais de transport entre le domicile et le lieu de travail
 
-<!-- tableau id=p053-t372 pages=53 unite="millions d'euros" -->
+<!-- tableau id=p053-t372 pages=53 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 60 | 60 | 60 |
 <!-- /tableau -->
 
 <!-- champs id=p053-c02 -->
-- **Mission et programme :** Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail
-- **Missions / programmes à titre subsidiaire :** Écologie, développement et aménagement durables / Transports terrestres et maritimes
-- **Réf. CGI :** 81-19° ter a, DA : DB5F1131
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 1,6 Millions
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1948
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail
+- **Missions / programmes à titre subsidiaire** : Écologie, développement et aménagement durables / Transports terrestres et maritimes
+- **Réf. CGI** : 81-19° ter a, DA : DB5F1131
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 1,6 Millions
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1948
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 12 01 14 Exonération des majorations de retraite ou de pension des personnes ayant eu ou élevé au moins trois enfants
 
-<!-- tableau id=p053-t572 pages=53 unite="millions d'euros" -->
+<!-- tableau id=p053-t572 pages=53 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 520 | 520 | 570 |
 <!-- /tableau -->
 
 <!-- champs id=p053-c03 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables
-- **Réf. CGI :** 81-2° ter
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1941
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables
+- **Réf. CGI** : 81-2° ter
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1941
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 <!-- p. 54 -->
@@ -2499,62 +2625,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 12 01 15 Exonération des indemnités de départ en retraite ou en préretraite
 
-<!-- tableau id=p054-t182 pages=54 unite="millions d'euros" -->
+<!-- tableau id=p054-t182 pages=54 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 25 | 30 | 30 |
 <!-- /tableau -->
 
 <!-- champs id=p054-c01 -->
-- **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
-- **Réf. CGI :** 81-22°
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1987
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
+- **Réf. CGI** : 81-22°
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1987
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 12 01 16 Exonération des gratifications allouées à l'occasion de la remise de la médaille d'honneur du travail
 
-<!-- tableau id=p054-t353 pages=54 unite="millions d'euros" -->
+<!-- tableau id=p054-t353 pages=54 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p054-c02 -->
-- **Mission et programme :** Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail
-- **Réf. CGI :** 157-6°
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 400.000
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1948
-- **Année de dernière modification substantielle de la dépense :** 1948
+- **Mission et programme** : Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail
+- **Réf. CGI** : 157-6°
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 400.000
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1948
+- **Année de dernière modification substantielle de la dépense** : 1948
 <!-- /champs -->
 
 ##### 12 01 17 Exonération des indemnités et prestations servies aux victimes d'accidents du travail et de maladies professionnelles
 
-<!-- tableau id=p054-t534 pages=54 unite="millions d'euros" -->
+<!-- tableau id=p054-t534 pages=54 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 900 | 800 | 850 |
 <!-- /tableau -->
 
 <!-- champs id=p054-c03 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Protection maladie
-- **Réf. CGI :** 81-8°
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 1927
-- **Année de dernière modification substantielle de la dépense :** 1941
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Protection maladie
+- **Réf. CGI** : 81-8°
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 1927
+- **Année de dernière modification substantielle de la dépense** : 1941
 <!-- /champs -->
 
 <!-- p. 55 -->
@@ -2564,62 +2696,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 12 01 21 Exonération des primes et indemnités versées par l'Etat aux agents publics et aux salariés dans le cadre de la délocalisation
 
-<!-- tableau id=p055-t181 pages=55 unite="millions d'euros" -->
+<!-- tableau id=p055-t181 pages=55 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p055-c01 -->
-- **Mission et programme :** Politique des territoires / Aménagement du territoire
-- **Réf. CGI :** 81-24°
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1995
-- **Année de dernière modification substantielle de la dépense :** 1995
+- **Mission et programme** : Politique des territoires / Aménagement du territoire
+- **Réf. CGI** : 81-24°
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1995
+- **Année de dernière modification substantielle de la dépense** : 1995
 <!-- /champs -->
 
 ##### 12 01 23 Exonération des vacations horaires et des avantages retraite servis aux sapeurs-pompiers volontaires
 
-<!-- tableau id=p055-t353 pages=55 unite="millions d'euros" -->
+<!-- tableau id=p055-t353 pages=55 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
 <!-- champs id=p055-c02 -->
-- **Mission et programme :** Sécurité civile / Coordination des moyens de secours
-- **Réf. CGI :** 81-29°
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1996
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Sécurité civile / Coordination des moyens de secours
+- **Réf. CGI** : 81-29°
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1996
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 ##### 12 01 24 Exonération totale ou partielle des sommes versées aux salariés détachés à l'étranger
 
-<!-- tableau id=p055-t524 pages=55 unite="millions d'euros" -->
+<!-- tableau id=p055-t524 pages=55 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 110 | 110 | 110 |
 <!-- /tableau -->
 
 <!-- champs id=p055-c03 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 81 A
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 93.000
-- **Chiffrage :** Simulation
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1976
-- **Année de dernière modification substantielle de la dépense :** 1976
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 81 A
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 93.000
+- **Chiffrage** : Simulation
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1976
+- **Année de dernière modification substantielle de la dépense** : 1976
 <!-- /champs -->
 
 <!-- p. 56 -->
@@ -2629,63 +2767,69 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 12 01 26 Exonération de la retraite du combattant, des pensions militaires d'invalidité, des retraites mutuelles servies aux anciens combattants et aux victimes de guerre et de l'allocation de reconnaissance servie aux anciens membres des formations supplétives de l'armée française en Algérie (harkis) et à leurs veuves
 
-<!-- tableau id=p056-t182 pages=56 unite="millions d'euros" -->
+<!-- tableau id=p056-t182 pages=56 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 250 | 250 | 270 |
 <!-- /tableau -->
 
 <!-- champs id=p056-c01 -->
-- **Mission et programme :** Anciens combattants, mémoire et liens avec la nation / Mémoire, reconnaissance et réparation en faveur du monde combattant
-- **Réf. CGI :** 81-4° (a et b), 81-12°
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 2,25 Millions
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1934
-- **Année de dernière modification substantielle de la dépense :** 2002
+- **Mission et programme** : Anciens combattants, mémoire et liens avec la nation / Mémoire, reconnaissance et réparation en faveur du monde combattant
+- **Réf. CGI** : 81-4° (a et b), 81-12°
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 2,25 Millions
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1934
+- **Année de dernière modification substantielle de la dépense** : 2002
 <!-- /champs -->
 
 ##### 12 01 27 Exonération des indemnités versées aux réservistes en période d'instruction, aux volontaires civils et aux personnes accomplissant un volontariat de solidarité internationale ou un volontariat associatif
 
-<!-- tableau id=p056-t400 pages=56 unite="millions d'euros" -->
+<!-- tableau id=p056-t400 pages=56 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
 <!-- champs id=p056-c02 -->
-- **Mission et programme :** Défense / Préparation et emploi des forces
-- **Missions / programmes à titre subsidiaire :** Sécurité / Gendarmerie nationale
-- **Réf. CGI :** 81-17°, DM, art. 7 de la loi n°2005-159 du 23 février 2005
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2000
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Défense / Préparation et emploi des forces
+- **Missions / programmes à titre subsidiaire** : Sécurité / Gendarmerie nationale
+- **Réf. CGI** : 81-17°, DM, art. 7 de la loi n°2005-159 du 23 février 2005
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2000
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 12 01 28 Exonération de la rente viagère lorsqu'un PEA ou un PEP se dénoue après 8 ans
 
-<!-- tableau id=p056-t607 pages=56 unite="millions d'euros" -->
+<!-- tableau id=p056-t607 pages=56 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p056-c03 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne
-- **Réf. CGI :** 157-5° ter, 157-22°
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1992
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Engagements financiers de l’État / Épargne
+- **Réf. CGI** : 157-5° ter, 157-22°
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1992
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 <!-- p. 57 -->
@@ -2695,63 +2839,69 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 12 01 29 Exonération de l'aide financière versée par l'Etat aux créateurs ou repreneurs d'entreprises (prime EDEN)
 
-<!-- tableau id=p057-t181 pages=57 unite="millions d'euros" -->
+<!-- tableau id=p057-t181 pages=57 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p057-c01 -->
-- **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
-- **Missions / programmes à titre subsidiaire :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 81-35°
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2003
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
+- **Missions / programmes à titre subsidiaire** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 81-35°
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2003
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 ##### 12 01 30 Exonération du revenu minimum d'activité (RMA)
 
-<!-- tableau id=p057-t390 pages=57 unite="millions d'euros" -->
+<!-- tableau id=p057-t390 pages=57 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | _ | _ |
 <!-- /tableau -->
 
 <!-- champs id=p057-c02 -->
-- **Mission et programme :** Travail et emploi / Accès et retour à l'emploi
-- **Réf. CGI :** 81-34°
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2003
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Travail et emploi / Accès et retour à l'emploi
+- **Réf. CGI** : 81-34°
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2003
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 ##### 12 01 31 Exonération des suppléments de rémunération versés aux salariés et mandataires sociaux au titre de l'exercice temporaire d'une activité professionnelle en France (primes d'impatriation) et, sur option, de la fraction de leur rémunération correspondant à l'activité exercée à l'étranger
 
-<!-- tableau id=p057-t553 pages=57 unite="millions d'euros" -->
+<!-- tableau id=p057-t553 pages=57 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 50 | 50 | 50 |
 <!-- /tableau -->
 
 <!-- champs id=p057-c03 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 81 B
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 2003
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 81 B
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 2003
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 58 -->
@@ -2761,63 +2911,69 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 12 01 32 Exonération des salaires perçus par les jeunes exerçant une activité pendant leurs congés scolaires ou universitaires
 
-<!-- tableau id=p058-t182 pages=58 unite="millions d'euros" -->
+<!-- tableau id=p058-t182 pages=58 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 10 | 10 | 50 |
 <!-- /tableau -->
 
 <!-- champs id=p058-c01 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Vie étudiante
-- **Missions / programmes à titre subsidiaire :** Enseignement scolaire / Enseignement scolaire public du second degré
-- **Réf. CGI :** 81-36°
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 2004
-- **Année de dernière modification substantielle de la dépense :** 2007
+- **Mission et programme** : Recherche et enseignement supérieur / Vie étudiante
+- **Missions / programmes à titre subsidiaire** : Enseignement scolaire / Enseignement scolaire public du second degré
+- **Réf. CGI** : 81-36°
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 2004
+- **Année de dernière modification substantielle de la dépense** : 2007
 <!-- /champs -->
 
 ##### 12 01 33 Exonération des indemnités versées aux victimes de l'amiante
 
-<!-- tableau id=p058-t363 pages=58 unite="millions d'euros" -->
+<!-- tableau id=p058-t363 pages=58 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p058-c02 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Protection maladie
-- **Réf. CGI :** 81-33° bis
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 15.000
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2004
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Protection maladie
+- **Réf. CGI** : 81-33° bis
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 15.000
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2004
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 ##### 12 01 34 Exonération de l'aide financière versée par l'employeur ou par le comité d'entreprise en faveur des salariés afin de financer des services à la personne
 
-<!-- tableau id=p058-t533 pages=58 unite="millions d'euros" -->
+<!-- tableau id=p058-t533 pages=58 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | 5 | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p058-c03 -->
-- **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
-- **Réf. CGI :** 81-37°
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
+- **Réf. CGI** : 81-37°
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 <!-- p. 59 -->
@@ -2827,63 +2983,69 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 12 01 35 Exonération des indemnités de départ volontaire versées aux salariés dans le cadre d’un accord de gestion prévisionnelle des emplois et des compétences (GPEC)
 
-<!-- tableau id=p059-t182 pages=59 unite="millions d'euros" -->
+<!-- tableau id=p059-t182 pages=59 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | _ | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p059-c01 -->
-- **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
-- **Réf. CGI :** 80 duodecies-1-5°
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
+- **Réf. CGI** : 80 duodecies-1-5°
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 12 01 36 Exonération en matière d'impôt sur le revenu des heures supplémentaires, des heures complémentaires et des IHTS
 
-<!-- tableau id=p059-t372 pages=59 unite="millions d'euros" -->
+<!-- tableau id=p059-t372 pages=59 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | _ | 400 |
 <!-- /tableau -->
 
 <!-- champs id=p059-c02 -->
-- **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
-- **Réf. CGI :** 81 quater
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2007
+- **Mission et programme** : Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
+- **Réf. CGI** : 81 quater
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2007
 <!-- /champs -->
 
 #### Exonérations des prestations familiales et sociales
 
 ##### 12 02 01 Exonération de l'allocation logement et de l'aide personnalisée au logement
 
-<!-- tableau id=p059-t552 pages=59 unite="millions d'euros" -->
+<!-- tableau id=p059-t552 pages=59 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 30 | 30 | 30 |
 <!-- /tableau -->
 
 <!-- champs id=p059-c03 -->
-- **Mission et programme :** Ville et logement / Aide à l’accès au logement
-- **Réf. CGI :** 81-2° bis
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 4,82 Millions
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1971
-- **Année de dernière modification substantielle de la dépense :** 1988
+- **Mission et programme** : Ville et logement / Aide à l’accès au logement
+- **Réf. CGI** : 81-2° bis
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 4,82 Millions
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1971
+- **Année de dernière modification substantielle de la dépense** : 1988
 <!-- /champs -->
 
 <!-- p. 60 -->
@@ -2893,63 +3055,69 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 12 02 02 Exonération des prestations familiales, de l'allocation aux adultes handicapés ou des pensions d'orphelin, de l'aide à la famille pour l'emploi d'une assistante maternelle agréée, de l'allocation de garde d'enfant à domicile, et, depuis le 1er janvier 2004, la prestation d'accueil du jeune enfant
 
-<!-- tableau id=p060-t182 pages=60 unite="millions d'euros" -->
+<!-- tableau id=p060-t182 pages=60 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1600 | 1600 | 1700 |
 <!-- /tableau -->
 
 <!-- champs id=p060-c01 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables
-- **Missions / programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Égalité entre les hommes et les femmes; Solidarité, insertion et égalité des chances / Handicap et dépendance; Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
-- **Réf. CGI :** 81-2°, 81-14° et 81-14° bis
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1926
-- **Année de dernière modification substantielle de la dépense :** 2003
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables
+- **Missions / programmes à titre subsidiaire** : Solidarité, insertion et égalité des chances / Égalité entre les hommes et les femmes; Solidarité, insertion et égalité des chances / Handicap et dépendance; Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
+- **Réf. CGI** : 81-2°, 81-14° et 81-14° bis
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1926
+- **Année de dernière modification substantielle de la dépense** : 2003
 <!-- /champs -->
 
 ##### 12 02 03 Exonération des allocations, indemnités et prestations d'assistance et d'assurance
 
-<!-- tableau id=p060-t429 pages=60 unite="millions d'euros" -->
+<!-- tableau id=p060-t429 pages=60 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
 <!-- champs id=p060-c02 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Prévention de l'exclusion et insertion des personnes vulnérables
-- **Réf. CGI :** 81-9°
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1939
-- **Année de dernière modification substantielle de la dépense :** 1979
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Prévention de l'exclusion et insertion des personnes vulnérables
+- **Réf. CGI** : 81-9°
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1939
+- **Année de dernière modification substantielle de la dépense** : 1979
 <!-- /champs -->
 
 ##### 12 02 04 Exonération des indemnités journalières de sécurité sociale servies au titre des maladies "longues et coûteuses"
 
-<!-- tableau id=p060-t610 pages=60 unite="millions d'euros" -->
+<!-- tableau id=p060-t610 pages=60 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 250 | 210 | 210 |
 <!-- /tableau -->
 
 <!-- champs id=p060-c03 -->
-- **Mission et programme :** Santé / Santé publique et prévention
-- **Réf. CGI :** 80 quinquies
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 1978
-- **Année de dernière modification substantielle de la dépense :** 1996
+- **Mission et programme** : Santé / Santé publique et prévention
+- **Réf. CGI** : 80 quinquies
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 1978
+- **Année de dernière modification substantielle de la dépense** : 1996
 <!-- /champs -->
 
 <!-- p. 61 -->
@@ -2959,62 +3127,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 12 02 05 Exonération de l'allocation personnalisée d'autonomie (APA)
 
-<!-- tableau id=p061-t182 pages=61 unite="millions d'euros" -->
+<!-- tableau id=p061-t182 pages=61 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 210 | 220 | 250 |
 <!-- /tableau -->
 
 <!-- champs id=p061-c01 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance
-- **Réf. CGI :** 81-2° in fine
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 938.000
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1986
-- **Année de dernière modification substantielle de la dépense :** 2003
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance
+- **Réf. CGI** : 81-2° in fine
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 938.000
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1986
+- **Année de dernière modification substantielle de la dépense** : 2003
 <!-- /champs -->
 
 ##### 12 02 06 Exonération de la prestation de compensation servie aux personnes handicapées en application de l'article L. 245-1 du code de l'action sociale et des familles
 
-<!-- tableau id=p061-t353 pages=61 unite="millions d'euros" -->
+<!-- tableau id=p061-t353 pages=61 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 10 | 10 | 25 |
 <!-- /tableau -->
 
 <!-- champs id=p061-c02 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance
-- **Réf. CGI :** 81-9° ter
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance
+- **Réf. CGI** : 81-9° ter
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 ##### 12 02 07 Exonération des primes d'intéressement à la reprise d'un emploi des titulaires de minima sociaux
 
-<!-- tableau id=p061-t543 pages=61 unite="millions d'euros" -->
+<!-- tableau id=p061-t543 pages=61 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | 10 | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p061-c03 -->
-- **Mission et programme :** Travail et emploi / Accès et retour à l'emploi
-- **Réf. CGI :** 81-9° quater et quinquies
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Travail et emploi / Accès et retour à l'emploi
+- **Réf. CGI** : 81-9° quater et quinquies
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 <!-- p. 62 -->
@@ -3024,64 +3198,70 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 12 02 08 Exonération d'impôt sur le revenu de l'aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d'origine
 
-<!-- tableau id=p062-t181 pages=62 unite="millions d'euros" -->
+<!-- tableau id=p062-t181 pages=62 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | _ | ε |
 <!-- /tableau -->
 
 <!-- champs id=p062-c01 -->
-- **Mission et programme :** Immigration, asile et intégration / Intégration et accès à la nationalité française
-- **Réf. CGI :** Non codifié par le législateur
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 37.000
-- **Chiffrage :** Simulation
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2007
-- **Année de dernière modification substantielle de la dépense :** 2007
+- **Mission et programme** : Immigration, asile et intégration / Intégration et accès à la nationalité française
+- **Réf. CGI** : Non codifié par le législateur
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 37.000
+- **Chiffrage** : Simulation
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2007
+- **Année de dernière modification substantielle de la dépense** : 2007
 <!-- /champs -->
 
 #### Déductions
 
 ##### 12 03 01 Déduction des intérêts d'emprunt contractés par les salariés et les gérants de sociétés pour souscrire au capital d'une société nouvelle qui les emploie
 
-<!-- tableau id=p062-t371 pages=62 unite="millions d'euros" -->
+<!-- tableau id=p062-t371 pages=62 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p062-c02 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 62, 83-2° quater, 83-2° quinquies
-- **Bénéficiaires :** Entreprises, Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1977
-- **Année de dernière modification substantielle de la dépense :** 2001
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 62, 83-2° quater, 83-2° quinquies
+- **Bénéficiaires** : Entreprises, Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1977
+- **Année de dernière modification substantielle de la dépense** : 2001
 <!-- /champs -->
 
 ##### 12 03 06 Déduction forfaitaire minimale pour frais professionnels prévue pour les demandeurs d'emploi depuis plus d'un an
 
-<!-- tableau id=p062-t561 pages=62 unite="millions d'euros" -->
+<!-- tableau id=p062-t561 pages=62 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
 <!-- champs id=p062-c03 -->
-- **Mission et programme :** Travail et emploi / Accès et retour à l'emploi
-- **Réf. CGI :** 83-3° 5ème et 6ème alinéas
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 650.000
-- **Chiffrage :** Simulation
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1978
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Travail et emploi / Accès et retour à l'emploi
+- **Réf. CGI** : 83-3° 5ème et 6ème alinéas
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 650.000
+- **Chiffrage** : Simulation
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1978
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 <!-- p. 63 -->
@@ -3091,66 +3271,72 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 12 03 07 Déduction des intérêts d'emprunt contractés par les salariés dans le cadre du rachat de leur entreprise
 
-<!-- tableau id=p063-t181 pages=63 unite="millions d'euros" -->
+<!-- tableau id=p063-t181 pages=63 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p063-c01 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 83 bis, 83 ter
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1984
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 83 bis, 83 ter
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1984
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 #### Abattements
 
 ##### 12 04 01 Abattement de 10 % sur le montant des pensions (y compris les pensions alimentaires) et des retraites
 
-<!-- tableau id=p063-t390 pages=63 unite="millions d'euros" -->
+<!-- tableau id=p063-t390 pages=63 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2350 | 2330 | 2550 |
 <!-- /tableau -->
 
 <!-- champs id=p063-c02 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance
-- **Réf. CGI :** 158-5-a
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 12,56 Millions
-- **Chiffrage :** Simulation
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1977
-- **Année de dernière modification substantielle de la dépense :** 1998
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance
+- **Réf. CGI** : 158-5-a
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 12,56 Millions
+- **Chiffrage** : Simulation
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1977
+- **Année de dernière modification substantielle de la dépense** : 1998
 <!-- /champs -->
 
 #### Régimes spéciaux d'imposition
 
 ##### 12 05 01 Régime spécial d'imposition des assistants maternels et des assistants familiaux régis par les articles L. 421-1 et suivants du code de l'action sociale et des familles et par les articles L. 773-1 et suivants du code du travail
 
-<!-- tableau id=p063-t579 pages=63 unite="millions d'euros" -->
+<!-- tableau id=p063-t579 pages=63 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 140 | 140 | 140 |
 <!-- /tableau -->
 
 <!-- champs id=p063-c03 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables
-- **Réf. CGI :** 80 sexies
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1979
-- **Année de dernière modification substantielle de la dépense :** 1981
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables
+- **Réf. CGI** : 80 sexies
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1979
+- **Année de dernière modification substantielle de la dépense** : 1981
 <!-- /champs -->
 
 <!-- p. 64 -->
@@ -3160,60 +3346,66 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 12 05 03 Application du régime fiscal des plus-values de cession de valeurs mobilières aux gains sur options de souscription ou d'achat d'actions levées depuis le 1er janvier 1990
 
-<!-- tableau id=p064-t182 pages=64 unite="millions d'euros" -->
+<!-- tableau id=p064-t182 pages=64 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 130 | 90 | 100 |
 <!-- /tableau -->
 
 <!-- champs id=p064-c01 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne
-- **Réf. CGI :** 80 bis, 150-0 A-II-1, 150-0 D-8, 163 bis C, 200 A-6
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 9.000
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 1989
-- **Année de dernière modification substantielle de la dépense :** 2007
+- **Mission et programme** : Engagements financiers de l’État / Épargne
+- **Réf. CGI** : 80 bis, 150-0 A-II-1, 150-0 D-8, 163 bis C, 200 A-6
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 9.000
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 1989
+- **Année de dernière modification substantielle de la dépense** : 2007
 <!-- /champs -->
 
 ##### 12 05 04 Régime fiscal des plus-values mobilières pour les profits correspondant aux cessions des titres attachés aux bons de souscriptions de parts de créateurs d'entreprises
 
-<!-- tableau id=p064-t353 pages=64 unite="millions d'euros" -->
+<!-- tableau id=p064-t353 pages=64 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p064-c02 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 163 bis G
-- **Bénéficiaires :** Entreprises, Ménages
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1997
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 163 bis G
+- **Bénéficiaires** : Entreprises, Ménages
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1997
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 12 05 05 Imposition selon un quotient spécifique des sommes versées au titre de la reconstitution de carrière de certains fonctionnaires ayant servi en Afrique du Nord et des sommes versées aux anciens sociétaires du régime de retraite complémentaire institué par la mutuelle retraite de la fonction publique (CREF/Force Plus)
 
-<!-- tableau id=p064-t524 pages=64 unite="millions d'euros" -->
+<!-- tableau id=p064-t524 pages=64 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p064-c03 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance
-- **Réf. CGI :** 163-0 A bis, deuxième et troisième alinéas
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 50
-- **Chiffrage :** Simulation
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1992
-- **Année de dernière modification substantielle de la dépense :** 2002
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance
+- **Réf. CGI** : 163-0 A bis, deuxième et troisième alinéas
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 50
+- **Chiffrage** : Simulation
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1992
+- **Année de dernière modification substantielle de la dépense** : 2002
 <!-- /champs -->
 
 <!-- p. 65 -->
@@ -3223,61 +3415,67 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 12 05 06 Imposition au taux forfaitaire de 30 % de l'avantage (« gain d'acquisition ») résultant de l'attribution d'actions gratuites : Dispositif BALLADUR
 
-<!-- tableau id=p065-t182 pages=65 unite="millions d'euros" -->
+<!-- tableau id=p065-t182 pages=65 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | _ | nc |
 <!-- /tableau -->
 
 <!-- champs id=p065-c01 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne
-- **Réf. CGI :** 80 quaterdecies, 200 A-6 bis
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2004
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Engagements financiers de l’État / Épargne
+- **Réf. CGI** : 80 quaterdecies, 200 A-6 bis
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2004
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 12 05 07 Étalement sur quatre ans de l'imposition du montant des droits transférés d'un compte épargne-temps vers un plan d'épargne pour la retraite collectif (PERCO) ou d'un plan d'épargne entreprise investi en titres de l'entreprise ou assimilés et de la fraction imposable des indemnités de départ volontaire en retraite ou de mise à la retraite
 
-<!-- tableau id=p065-t324 pages=65 unite="millions d'euros" -->
+<!-- tableau id=p065-t324 pages=65 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p065-c02 -->
-- **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
-- **Réf. CGI :** 163 A
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1988
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
+- **Réf. CGI** : 163 A
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1988
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 12 05 08 Etalement sur 5 ans de l’imposition du versement en capital issu d’un plan d’épargne retraite populaire (PERP) au titre de la primo-accession à la propriété de la résidence principale lors de la retraite
 
-<!-- tableau id=p065-t533 pages=65 unite="millions d'euros" -->
+<!-- tableau id=p065-t533 pages=65 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p065-c03 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Missions / programmes à titre subsidiaire :** Engagements financiers de l’État / Épargne
-- **Réf. CGI :** 163 bis
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Missions / programmes à titre subsidiaire** : Engagements financiers de l’État / Épargne
+- **Réf. CGI** : 163 bis
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 <!-- p. 66 -->
@@ -3291,63 +3489,69 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 13 02 01 Déduction des dépenses de grosses réparations et d'amélioration
 
-<!-- tableau id=p066-t218 pages=66 unite="millions d'euros" -->
+<!-- tableau id=p066-t218 pages=66 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1270 | 1100 | 1100 |
 <!-- /tableau -->
 
 <!-- champs id=p066-c01 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Missions / programmes à titre subsidiaire :** Écologie, développement et aménagement durables / Protection de l'environnement et prévention des risques
-- **Réf. CGI :** 31-I-1°-a, b, b bis et 31-I-2°-a
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 2,43 Millions
-- **Chiffrage :** Simulation
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 1989
-- **Année de dernière modification substantielle de la dépense :** 2001
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Missions / programmes à titre subsidiaire** : Écologie, développement et aménagement durables / Protection de l'environnement et prévention des risques
+- **Réf. CGI** : 31-I-1°-a, b, b bis et 31-I-2°-a
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 2,43 Millions
+- **Chiffrage** : Simulation
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 1989
+- **Année de dernière modification substantielle de la dépense** : 2001
 <!-- /champs -->
 
 ##### 13 02 02 Déduction forfaitaire sur les revenus des propriétés rurales
 
-<!-- tableau id=p066-t398 pages=66 unite="millions d'euros" -->
+<!-- tableau id=p066-t398 pages=66 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 10 | _ | _ |
 <!-- /tableau -->
 
 <!-- champs id=p066-c02 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
-- **Réf. CGI :** 31-I-2°-d
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 61.000
-- **Chiffrage :** Simulation
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 1959
-- **Année de dernière modification substantielle de la dépense :** 1996
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
+- **Réf. CGI** : 31-I-2°-d
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 61.000
+- **Chiffrage** : Simulation
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 1959
+- **Année de dernière modification substantielle de la dépense** : 1996
 <!-- /champs -->
 
 ##### 13 02 03 Déduction spécifique sur les revenus des logements loués sous conditions de loyer et de ressources du locataire : Dispositif BESSON ancien
 
-<!-- tableau id=p066-t570 pages=66 unite="millions d'euros" -->
+<!-- tableau id=p066-t570 pages=66 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p066-c03 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 31-I-1°-e
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 20.000
-- **Chiffrage :** Simulation
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 1986
-- **Année de dernière modification substantielle de la dépense :** 1998
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 31-I-1°-e
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 20.000
+- **Chiffrage** : Simulation
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 1986
+- **Année de dernière modification substantielle de la dépense** : 1998
 <!-- /champs -->
 
 <!-- p. 67 -->
@@ -3357,62 +3561,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 13 02 04 Déduction dégressive sur les revenus des logements neufs loués à usage d'habitation principale (sous conditions de loyer et de ressources du locataire à compter du 01/01/1999) : Dispositif PERISSOL
 
-<!-- tableau id=p067-t182 pages=67 unite="millions d'euros" -->
+<!-- tableau id=p067-t182 pages=67 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 90 | 80 | 80 |
 <!-- /tableau -->
 
 <!-- champs id=p067-c01 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 31-I-1°-f
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Simulation
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 1996
-- **Année de dernière modification substantielle de la dépense :** 2002
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 31-I-1°-f
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Simulation
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 1996
+- **Année de dernière modification substantielle de la dépense** : 2002
 <!-- /champs -->
 
 ##### 13 02 05 Déduction des dépenses de démolition et de reconstitution de toitures ou des murs extérieurs effectuées dans les zones franches urbaines
 
-<!-- tableau id=p067-t363 pages=67 unite="millions d'euros" -->
+<!-- tableau id=p067-t363 pages=67 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | _ | _ |
 <!-- /tableau -->
 
 <!-- champs id=p067-c02 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 31-I-1°-b quater
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1996
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 31-I-1°-b quater
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1996
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 13 02 06 Déduction spécifique majorée sur les revenus des logements loués à des personnes modestes : Dispositif LIENEMANN
 
-<!-- tableau id=p067-t534 pages=67 unite="millions d'euros" -->
+<!-- tableau id=p067-t534 pages=67 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 5 | 5 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p067-c03 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 31-I-1°-e
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 2001
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 31-I-1°-e
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 2001
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 68 -->
@@ -3422,62 +3632,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 13 02 07 Déduction des dépenses spécifiques exposées dans les secteurs sauvegardés et les zones de protection du patrimoine architectural, urbain et paysager, et imputation sur le revenu global sans limitation de montant du déficit foncier résultant de l'ensemble des charges, à l'exclusion des intérêts d'emprunt : Dispositif MALRAUX
 
-<!-- tableau id=p068-t182 pages=68 unite="millions d'euros" -->
+<!-- tableau id=p068-t182 pages=68 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 55 | 50 | 50 |
 <!-- /tableau -->
 
 <!-- champs id=p068-c01 -->
-- **Mission et programme :** Culture / Patrimoines
-- **Réf. CGI :** 31-I-1°-b ter, 156-I-3° 3ème alinéa et s
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 3.500
-- **Chiffrage :** Simulation
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1994
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Culture / Patrimoines
+- **Réf. CGI** : 31-I-1°-b ter, 156-I-3° 3ème alinéa et s
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 3.500
+- **Chiffrage** : Simulation
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1994
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 ##### 13 02 08 Déduction dégressive sur les revenus des logements loués à usage d'habitation principale pour les investissements réalisés à compter du 3 avril 2003 : Dispositifs ROBIEN classique et ROBIEN recentré
 
-<!-- tableau id=p068-t372 pages=68 unite="millions d'euros" -->
+<!-- tableau id=p068-t372 pages=68 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 200 | 300 | 400 |
 <!-- /tableau -->
 
 <!-- champs id=p068-c02 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 31-I-1°-h et 31 bis
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 120.000
-- **Chiffrage :** Simulation
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 2003
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 31-I-1°-h et 31 bis
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 120.000
+- **Chiffrage** : Simulation
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 2003
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 13 02 09 Déduction dégressive sur les revenus des logements neufs loués à usage d'habitation principale (sous conditions de loyer et de ressources du locataire à compter du 01/01/1999) pour les investissements réalisés jusqu'au 3 avril 2003 : Dispositif BESSON neuf
 
-<!-- tableau id=p068-t554 pages=68 unite="millions d'euros" -->
+<!-- tableau id=p068-t554 pages=68 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 120 | 90 | 90 |
 <!-- /tableau -->
 
 <!-- champs id=p068-c03 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 31-I-1°-g
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 65.000
-- **Chiffrage :** Simulation
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 1998
-- **Année de dernière modification substantielle de la dépense :** 2002
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 31-I-1°-g
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 65.000
+- **Chiffrage** : Simulation
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 1998
+- **Année de dernière modification substantielle de la dépense** : 2002
 <!-- /champs -->
 
 <!-- p. 69 -->
@@ -3487,60 +3703,66 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 13 02 11 Déduction sur les revenus des logements loués à usage d'habitation principale dans les zones de revitalisation rurale : Dispositif ROBIEN ZRR
 
-<!-- tableau id=p069-t182 pages=69 unite="millions d'euros" -->
+<!-- tableau id=p069-t182 pages=69 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 5 | 10 | 15 |
 <!-- /tableau -->
 
 <!-- champs id=p069-c01 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 31-I-1°-k
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 7.000
-- **Chiffrage :** Simulation
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 31-I-1°-k
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 7.000
+- **Chiffrage** : Simulation
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 ##### 13 02 12 Déduction supplémentaire égale à 10% des revenus tirés de la location de l'ancienne habitation principale en cas de mobilité professionnelle
 
-<!-- tableau id=p069-t352 pages=69 unite="millions d'euros" -->
+<!-- tableau id=p069-t352 pages=69 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | 5 | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p069-c02 -->
-- **Mission et programme :** Travail et emploi / Accès et retour à l'emploi
-- **Réf. CGI :** 31-I-1°-i
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Travail et emploi / Accès et retour à l'emploi
+- **Réf. CGI** : 31-I-1°-i
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 ##### 13 02 13 Déduction des dépenses d'amélioration afférentes aux propriétés non bâties
 
-<!-- tableau id=p069-t515 pages=69 unite="millions d'euros" -->
+<!-- tableau id=p069-t515 pages=69 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | 0 | nc |
 <!-- /tableau -->
 
 <!-- champs id=p069-c03 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Protection de l'environnement et prévention des risques
-- **Réf. CGI :** 31-I-2°-c quater et c quinquies
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Écologie, développement et aménagement durables / Protection de l'environnement et prévention des risques
+- **Réf. CGI** : 31-I-2°-c quater et c quinquies
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 70 -->
@@ -3550,62 +3772,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 13 02 14 Déduction spécifique sur les revenus des logements neufs à usage d'habitation principale (sous conditions de loyer et de ressources du locataire) : Dispositif BORLOO populaire
 
-<!-- tableau id=p070-t182 pages=70 unite="millions d'euros" -->
+<!-- tableau id=p070-t182 pages=70 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | 10 | 50 |
 <!-- /tableau -->
 
 <!-- champs id=p070-c01 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 31-I-1°-l
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 31-I-1°-l
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 13 02 15 Déduction spécifique sur les revenus des logements donnés en location dans le cadre d'une convention ANAH : Dispositif BORLOO ancien
 
-<!-- tableau id=p070-t372 pages=70 unite="millions d'euros" -->
+<!-- tableau id=p070-t372 pages=70 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | 5 | 30 |
 <!-- /tableau -->
 
 <!-- champs id=p070-c02 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 31-I-1°-m
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2007
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 31-I-1°-m
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2007
 <!-- /champs -->
 
 ##### 13 02 16 Déduction spécifique sur les revenus des logements ayant donné lieu au paiement de la taxe sur les logements vacants l'année qui précède celle de la conclusion du bail (bail conclu entre le 01/01/2006 et le 31/12/2007)
 
-<!-- tableau id=p070-t552 pages=70 unite="millions d'euros" -->
+<!-- tableau id=p070-t552 pages=70 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | ε | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p070-c03 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 31-I-1°-n
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 31-I-1°-n
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 <!-- p. 71 -->
@@ -3617,40 +3845,44 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 13 03 01 Imputation sur le revenu global sans limitation de montant des déficits fonciers supportés par les propriétaires d'espaces naturels remarquables au titre des travaux de restauration (immeubles non-bâtis)
 
-<!-- tableau id=p071-t199 pages=71 unite="millions d'euros" -->
+<!-- tableau id=p071-t199 pages=71 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | _ | nc |
 <!-- /tableau -->
 
 <!-- champs id=p071-c01 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Protection de l'environnement et prévention des risques
-- **Réf. CGI :** 156-I-3° 2ème alinéa
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Écologie, développement et aménagement durables / Protection de l'environnement et prévention des risques
+- **Réf. CGI** : 156-I-3° 2ème alinéa
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 13 03 02 Imputation sur le revenu global sans limitation de montant des déficits fonciers supportés par les propriétaires de monuments historiques classés, inscrits ou assimilés (immeubles bâtis)
 
-<!-- tableau id=p071-t361 pages=71 unite="millions d'euros" -->
+<!-- tableau id=p071-t361 pages=71 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
 <!-- champs id=p071-c02 -->
-- **Mission et programme :** Culture / Patrimoines
-- **Réf. CGI :** 156-I-3° 1er alinéa
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1976
-- **Année de dernière modification substantielle de la dépense :** 2002
+- **Mission et programme** : Culture / Patrimoines
+- **Réf. CGI** : 156-I-3° 1er alinéa
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1976
+- **Année de dernière modification substantielle de la dépense** : 2002
 <!-- /champs -->
 
 <!-- p. 72 -->
@@ -3664,62 +3896,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 14 01 01 Exonération des intérêts et primes versés dans le cadre de l'épargne logement
 
-<!-- tableau id=p072-t218 pages=72 unite="millions d'euros" -->
+<!-- tableau id=p072-t218 pages=72 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1500 | 1000 | 900 |
 <!-- /tableau -->
 
 <!-- champs id=p072-c01 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 157-9° bis
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1978
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 157-9° bis
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1978
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 ##### 14 01 02 Exonération des intérêts des livrets A
 
-<!-- tableau id=p072-t389 pages=72 unite="millions d'euros" -->
+<!-- tableau id=p072-t389 pages=72 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 240 | 220 | 280 |
 <!-- /tableau -->
 
 <!-- champs id=p072-c02 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne
-- **Réf. CGI :** 157-7°
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1952
-- **Année de dernière modification substantielle de la dépense :** 1965
+- **Mission et programme** : Engagements financiers de l’État / Épargne
+- **Réf. CGI** : 157-7°
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1952
+- **Année de dernière modification substantielle de la dépense** : 1965
 <!-- /champs -->
 
 ##### 14 01 03 Exonération partielle des intérêts des livrets bleus
 
-<!-- tableau id=p072-t550 pages=72 unite="millions d'euros" -->
+<!-- tableau id=p072-t550 pages=72 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 20 | 15 | 15 |
 <!-- /tableau -->
 
 <!-- champs id=p072-c03 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne
-- **Réf. CGI :** 125 A-II bis
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1975
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Engagements financiers de l’État / Épargne
+- **Réf. CGI** : 125 A-II bis
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1975
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 <!-- p. 73 -->
@@ -3729,63 +3967,69 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 14 01 04 Exonération des intérêts des CODEVI puis des livrets de développement durable
 
-<!-- tableau id=p073-t182 pages=73 unite="millions d'euros" -->
+<!-- tableau id=p073-t182 pages=73 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 100 | 100 | 140 |
 <!-- /tableau -->
 
 <!-- champs id=p073-c01 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Missions / programmes à titre subsidiaire :** Écologie, développement et aménagement durables / Conduite et pilotage des politiques de l’écologie, du développement et de l'aménagement durables
-- **Réf. CGI :** 157-9° quater
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1983
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Missions / programmes à titre subsidiaire** : Écologie, développement et aménagement durables / Conduite et pilotage des politiques de l’écologie, du développement et de l'aménagement durables
+- **Réf. CGI** : 157-9° quater
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1983
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 14 01 05 Exonération des intérêts des livrets d'épargne populaire
 
-<!-- tableau id=p073-t400 pages=73 unite="millions d'euros" -->
+<!-- tableau id=p073-t400 pages=73 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 90 | 70 | 80 |
 <!-- /tableau -->
 
 <!-- champs id=p073-c02 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne
-- **Réf. CGI :** 157-7° ter
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1982
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Engagements financiers de l’État / Épargne
+- **Réf. CGI** : 157-7° ter
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1982
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 ##### 14 01 06 Exonération des intérêts du livret jeune
 
-<!-- tableau id=p073-t562 pages=73 unite="millions d'euros" -->
+<!-- tableau id=p073-t562 pages=73 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 30 | 30 | 30 |
 <!-- /tableau -->
 
 <!-- champs id=p073-c03 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne
-- **Réf. CGI :** 157-7° quater
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1996
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Engagements financiers de l’État / Épargne
+- **Réf. CGI** : 157-7° quater
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1996
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 <!-- p. 74 -->
@@ -3795,60 +4039,66 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 14 01 07 Exonération des lots d'obligations et primes de remboursement attachées à des emprunts négociables émis avant le 1er janvier 1992
 
-<!-- tableau id=p074-t182 pages=74 unite="millions d'euros" -->
+<!-- tableau id=p074-t182 pages=74 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p074-c01 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne
-- **Réf. CGI :** 157-3°, 135
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1959
-- **Année de dernière modification substantielle de la dépense :** 1991
+- **Mission et programme** : Engagements financiers de l’État / Épargne
+- **Réf. CGI** : 157-3°, 135
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1959
+- **Année de dernière modification substantielle de la dépense** : 1991
 <!-- /champs -->
 
 ##### 14 01 09 Exonération des revenus provenant de l'épargne salariale (participation et plan d'épargne salariale)
 
-<!-- tableau id=p074-t324 pages=74 unite="millions d'euros" -->
+<!-- tableau id=p074-t324 pages=74 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 300 | 250 | 300 |
 <!-- /tableau -->
 
 <!-- champs id=p074-c02 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne
-- **Réf. CGI :** 163 bis AA, 163 bis B
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1986
-- **Année de dernière modification substantielle de la dépense :** 2003
+- **Mission et programme** : Engagements financiers de l’État / Épargne
+- **Réf. CGI** : 163 bis AA, 163 bis B
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1986
+- **Année de dernière modification substantielle de la dépense** : 2003
 <!-- /champs -->
 
 ##### 14 01 10 Exonération des intérêts des livrets d'épargne entreprise
 
-<!-- tableau id=p074-t495 pages=74 unite="millions d'euros" -->
+<!-- tableau id=p074-t495 pages=74 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p074-c03 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne
-- **Réf. CGI :** 157-9° quinquies
-- **Bénéficiaires :** Entreprises, Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1984
-- **Année de dernière modification substantielle de la dépense :** 2003
+- **Mission et programme** : Engagements financiers de l’État / Épargne
+- **Réf. CGI** : 157-9° quinquies
+- **Bénéficiaires** : Entreprises, Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1984
+- **Année de dernière modification substantielle de la dépense** : 2003
 <!-- /champs -->
 
 <!-- p. 75 -->
@@ -3858,62 +4108,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 14 01 13 Exonération de retenue à la source pour les dividendes et autres produits distribués par les sociétés immobilières d'investissement et par les sociétés immobilières de gestion
 
-<!-- tableau id=p075-t181 pages=75 unite="millions d'euros" -->
+<!-- tableau id=p075-t181 pages=75 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p075-c01 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 139 ter
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1963
-- **Année de dernière modification substantielle de la dépense :** 1963
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 139 ter
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1963
+- **Année de dernière modification substantielle de la dépense** : 1963
 <!-- /champs -->
 
 ##### 14 01 17 Exonération des dividendes capitalisés sur un plan d'épargne en actions
 
-<!-- tableau id=p075-t363 pages=75 unite="millions d'euros" -->
+<!-- tableau id=p075-t363 pages=75 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 250 | 250 | 250 |
 <!-- /tableau -->
 
 <!-- champs id=p075-c02 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 157-5° bis, 150-0 A-II-2
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1992
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 157-5° bis, 150-0 A-II-2
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1992
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 ##### 14 01 19 Exonération ou imposition réduite des produits attachés aux bons ou contrats de capitalisation et d'assurance-vie
 
-<!-- tableau id=p075-t543 pages=75 unite="millions d'euros" -->
+<!-- tableau id=p075-t543 pages=75 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 3600 | 2800 | 3200 |
 <!-- /tableau -->
 
 <!-- champs id=p075-c03 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne
-- **Réf. CGI :** 125-0 A
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1982
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Engagements financiers de l’État / Épargne
+- **Réf. CGI** : 125-0 A
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1982
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 <!-- p. 76 -->
@@ -3923,58 +4179,64 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 14 01 20 Exonération des produits attachés à certains contrats d'assurance investis en actions
 
-<!-- tableau id=p076-t182 pages=76 unite="millions d'euros" -->
+<!-- tableau id=p076-t182 pages=76 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p076-c01 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne
-- **Réf. CGI :** 125-0 A-I quater et I quinquies
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1998
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Engagements financiers de l’État / Épargne
+- **Réf. CGI** : 125-0 A-I quater et I quinquies
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1998
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 ##### 14 01 21 Exonération du prélèvement libératoire pour les produits des emprunts contractés hors de France et pour les intérêts des obligations et des titres de créances négociables souscrits par un non-résident
 
-<!-- tableau id=p076-t324 pages=76 unite="millions d'euros" -->
+<!-- tableau id=p076-t324 pages=76 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p076-c02 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne
-- **Réf. CGI :** 125 A-III, 131 quater
-- **Bénéficiaires :** Entreprises, Ménages
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1973
-- **Année de dernière modification substantielle de la dépense :** 1993
+- **Mission et programme** : Engagements financiers de l’État / Épargne
+- **Réf. CGI** : 125 A-III, 131 quater
+- **Bénéficiaires** : Entreprises, Ménages
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1973
+- **Année de dernière modification substantielle de la dépense** : 1993
 <!-- /champs -->
 
 ##### 14 01 22 Exonération, sous certaines conditions, des revenus des parts de fonds communs de placement à risques (FCPR) et des produits distribués des sociétés de capital risque (SCR)
 
-<!-- tableau id=p076-t476 pages=76 unite="millions d'euros" -->
+<!-- tableau id=p076-t476 pages=76 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p076-c03 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 163 quinquies B, 163 quinquies C
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1984
-- **Année de dernière modification substantielle de la dépense :** 2001
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 163 quinquies B, 163 quinquies C
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1984
+- **Année de dernière modification substantielle de la dépense** : 2001
 <!-- /champs -->
 
 <!-- p. 77 -->
@@ -3984,62 +4246,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 14 01 23 Exonération des produits des plans d'épargne populaire
 
-<!-- tableau id=p077-t182 pages=77 unite="millions d'euros" -->
+<!-- tableau id=p077-t182 pages=77 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 550 | 400 | 400 |
 <!-- /tableau -->
 
 <!-- champs id=p077-c01 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne
-- **Réf. CGI :** 157-22°
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1992
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Engagements financiers de l’État / Épargne
+- **Réf. CGI** : 157-22°
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1992
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 ##### 14 01 24 Exonération des dividendes perçus par l'associé unique d'une société unipersonnelle d'investissement à risque (SUIR)
 
-<!-- tableau id=p077-t343 pages=77 unite="millions d'euros" -->
+<!-- tableau id=p077-t343 pages=77 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p077-c02 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Recherche industrielle
-- **Réf. CGI :** 163 quinquies C bis
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2003
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Recherche et enseignement supérieur / Recherche industrielle
+- **Réf. CGI** : 163 quinquies C bis
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2003
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 ##### 14 01 25 Exonération des intérêts des prêts familiaux
 
-<!-- tableau id=p077-t524 pages=77 unite="millions d'euros" -->
+<!-- tableau id=p077-t524 pages=77 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | 3 | 8 |
 <!-- /tableau -->
 
 <!-- champs id=p077-c03 -->
-- **Mission et programme :** Pilotage de l'économie française / Politique économique et de l'emploi
-- **Réf. CGI :** 157-9° sexies
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Pilotage de l'économie française / Politique économique et de l'emploi
+- **Réf. CGI** : 157-9° sexies
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 78 -->
@@ -4051,62 +4319,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 14 02 01 Abattement sur certains revenus de capitaux mobiliers
 
-<!-- tableau id=p078-t199 pages=78 unite="millions d'euros" -->
+<!-- tableau id=p078-t199 pages=78 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 290 | 290 | 300 |
 <!-- /tableau -->
 
 <!-- champs id=p078-c01 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 158-3-5°
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 4,9 Millions
-- **Chiffrage :** Simulation
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1965
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 158-3-5°
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 4,9 Millions
+- **Chiffrage** : Simulation
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1965
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 ##### 14 02 02 Abattement et crédit d'impôt en cas de reliquat d'abattement sur les produits imposables attachés aux bons ou contrats de capitalisation et d'assurance-vie d'une durée au moins égale à 8 ans
 
-<!-- tableau id=p078-t370 pages=78 unite="millions d'euros" -->
+<!-- tableau id=p078-t370 pages=78 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 40 | 35 | 35 |
 <!-- /tableau -->
 
 <!-- champs id=p078-c02 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne
-- **Réf. CGI :** 125-0 A
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 240.000
-- **Chiffrage :** Simulation
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1982
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Engagements financiers de l’État / Épargne
+- **Réf. CGI** : 125-0 A
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 240.000
+- **Chiffrage** : Simulation
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1982
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 ##### 14 02 03 Abattement de 50% puis de 40% à compter des revenus 2006 sur certains revenus distribués de sociétés françaises ou étrangères
 
-<!-- tableau id=p078-t542 pages=78 unite="millions d'euros" -->
+<!-- tableau id=p078-t542 pages=78 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2470 | 1690 | 1790 |
 <!-- /tableau -->
 
 <!-- champs id=p078-c03 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 158-3-2°
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 4,9 Millions
-- **Chiffrage :** Simulation
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2004
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 158-3-2°
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 4,9 Millions
+- **Chiffrage** : Simulation
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2004
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 79 -->
@@ -4118,61 +4392,67 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 14 03 02 Prélèvement libératoire sur les produits de placements à revenu fixe
 
-<!-- tableau id=p079-t199 pages=79 unite="millions d'euros" -->
+<!-- tableau id=p079-t199 pages=79 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 400 | 100 | 200 |
 <!-- /tableau -->
 
 <!-- champs id=p079-c01 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne
-- **Réf. CGI :** 125 A, 125 D
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 1965
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Engagements financiers de l’État / Épargne
+- **Réf. CGI** : 125 A, 125 D
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 1965
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 ##### 14 03 05 En cas d'absorption d'un fonds commun de placement (FCP) par un autre OPCVM, report de l'imposition des sommes non distribuées jusqu'à la date de distribution par l'OPCVM absorbant
 
-<!-- tableau id=p079-t352 pages=79 unite="millions d'euros" -->
+<!-- tableau id=p079-t352 pages=79 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p079-c02 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne
-- **Réf. CGI :** 137 bis-I
-- **Bénéficiaires :** Entreprises, Ménages
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1979
-- **Année de dernière modification substantielle de la dépense :** 1990
+- **Mission et programme** : Engagements financiers de l’État / Épargne
+- **Réf. CGI** : 137 bis-I
+- **Bénéficiaires** : Entreprises, Ménages
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1979
+- **Année de dernière modification substantielle de la dépense** : 1990
 <!-- /champs -->
 
 ##### 14 03 06 Taxation réduite des distributions prélevées par les sociétés de capital risque sur les plus-values provenant du portefeuille
 
-<!-- tableau id=p079-t515 pages=79 unite="millions d'euros" -->
+<!-- tableau id=p079-t515 pages=79 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p079-c03 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 163 quinquies C
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 870
-- **Chiffrage :** Simulation
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1995
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 163 quinquies C
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 870
+- **Chiffrage** : Simulation
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1995
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 <!-- p. 80 -->
@@ -4186,62 +4466,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 15 01 14 Exonération des plus-values immobilières relatives aux deux premières cessions de l'habitation en France des personnes physiques, non résidentes en France, ressortissantes d'un Etat membre de la Communauté européenne
 
-<!-- tableau id=p080-t218 pages=80 unite="millions d'euros" -->
+<!-- tableau id=p080-t218 pages=80 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
 <!-- champs id=p080-c01 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 150 U-II-2°
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2003
-- **Année de dernière modification substantielle de la dépense :** 2003
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 150 U-II-2°
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2003
+- **Année de dernière modification substantielle de la dépense** : 2003
 <!-- /champs -->
 
 ##### 15 01 17 Exonération des plus-values de cession réalisées par les titulaires de pensions de vieillesse ou de la carte d'invalidité dont les revenus n'excèdent pas certaines limites
 
-<!-- tableau id=p080-t408 pages=80 unite="millions d'euros" -->
+<!-- tableau id=p080-t408 pages=80 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
 <!-- champs id=p080-c02 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance
-- **Réf. CGI :** 150 U-III
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2003
-- **Année de dernière modification substantielle de la dépense :** 2003
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance
+- **Réf. CGI** : 150 U-III
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2003
+- **Année de dernière modification substantielle de la dépense** : 2003
 <!-- /champs -->
 
 ##### 15 01 18 Exonération des plus-values immobilières réalisées à l'occasion des cessions d'immeubles au profit des organismes concourant au logement social
 
-<!-- tableau id=p080-t589 pages=80 unite="millions d'euros" -->
+<!-- tableau id=p080-t589 pages=80 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p080-c03 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 150 U-II-7°
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2003
-- **Année de dernière modification substantielle de la dépense :** 2003
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 150 U-II-7°
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2003
+- **Année de dernière modification substantielle de la dépense** : 2003
 <!-- /champs -->
 
 <!-- p. 81 -->
@@ -4251,64 +4537,70 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 15 01 19 Exonération des plus-values immobilières réalisées à l'occasion des cessions d'immeubles au profit des collectivités territoriales en vue de leur cession par celles-ci à des organismes de logements sociaux
 
-<!-- tableau id=p081-t181 pages=81 unite="millions d'euros" -->
+<!-- tableau id=p081-t181 pages=81 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | _ |
 <!-- /tableau -->
 
 <!-- champs id=p081-c01 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 150 U-II-8°
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 150 U-II-8°
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 #### Plus-values réalisées lors de la cession de biens meubles : Exonérations
 
 ##### 15 04 03 Exonération de la taxe forfaitaire sur les bijoux, objets d'art, de collection et d'antiquité en cas de vente aux musées bénéficiaires de l'appellation "musée de France" ou aux services d'archives et bibliothèques de l'Etat, d'une collectivité territoriale ou d'une autre personne publique
 
-<!-- tableau id=p081-t380 pages=81 unite="millions d'euros" -->
+<!-- tableau id=p081-t380 pages=81 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p081-c02 -->
-- **Mission et programme :** Culture / Patrimoines
-- **Réf. CGI :** 150 VJ-1°, 2° et 3°
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1976
-- **Année de dernière modification substantielle de la dépense :** 2003
+- **Mission et programme** : Culture / Patrimoines
+- **Réf. CGI** : 150 VJ-1°, 2° et 3°
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1976
+- **Année de dernière modification substantielle de la dépense** : 2003
 <!-- /champs -->
 
 ##### 15 04 05 Exonération de la taxe forfaitaire sur les bijoux, objets d'art, de collection et d'antiquité lors des cessions et des exportations réalisées par des non-résidents
 
-<!-- tableau id=p081-t562 pages=81 unite="millions d'euros" -->
+<!-- tableau id=p081-t562 pages=81 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p081-c03 -->
-- **Mission et programme :** Culture / Patrimoines
-- **Réf. CGI :** 150 VJ-5° et 6°
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Culture / Patrimoines
+- **Réf. CGI** : 150 VJ-5° et 6°
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 82 -->
@@ -4320,63 +4612,69 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 15 05 06 Report d'imposition des plus-values de cessions de droits sociaux et de valeurs mobilières en cas de remploi dans les PME nouvelles
 
-<!-- tableau id=p082-t210 pages=82 unite="millions d'euros" -->
+<!-- tableau id=p082-t210 pages=82 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 0 | _ | _ |
 <!-- /tableau -->
 
 <!-- champs id=p082-c01 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 150-0 C
-- **Bénéficiaires :** Entreprises, Ménages
-- **Nombre de bénéficiaires :** 0
-- **Observations :** Mesure de trésorerie
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1997
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 150-0 C
+- **Bénéficiaires** : Entreprises, Ménages
+- **Nombre de bénéficiaires** : 0
+- **Observations** : Mesure de trésorerie
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1997
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 ##### 15 05 12 Réduction de l'imposition forfaitaire au taux de 16% des plus-values réalisées dans les DOM-TOM par certains associés à l'occasion de la cession de droits sociaux
 
-<!-- tableau id=p082-t402 pages=82 unite="millions d'euros" -->
+<!-- tableau id=p082-t402 pages=82 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 4 | 4 | 4 |
 <!-- /tableau -->
 
 <!-- champs id=p082-c02 -->
-- **Mission et programme :** Outre-mer / Conditions de vie outre-mer
-- **Réf. CGI :** 150-0 A, 164 B-I-f, 200 A-7
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 120
-- **Chiffrage :** Simulation
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1999
-- **Année de dernière modification substantielle de la dépense :** 2003
+- **Mission et programme** : Outre-mer / Conditions de vie outre-mer
+- **Réf. CGI** : 150-0 A, 164 B-I-f, 200 A-7
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 120
+- **Chiffrage** : Simulation
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1999
+- **Année de dernière modification substantielle de la dépense** : 2003
 <!-- /champs -->
 
 ##### 15 05 14 Abattement spécial sur les plus-values réalisées lors de la cession d'un cheval de course ou de sport
 
-<!-- tableau id=p082-t573 pages=82 unite="millions d'euros" -->
+<!-- tableau id=p082-t573 pages=82 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
 <!-- champs id=p082-c03 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
-- **Réf. CGI :** 150 VC-II
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2003
-- **Année de dernière modification substantielle de la dépense :** 2003
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
+- **Réf. CGI** : 150 VC-II
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2003
+- **Année de dernière modification substantielle de la dépense** : 2003
 <!-- /champs -->
 
 <!-- p. 83 -->
@@ -4386,63 +4684,69 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 15 05 15 Abattement pour durée de détention applicable aux cessions de titres ou droits par les dirigeants de PME partant à la retraite
 
-<!-- tableau id=p083-t182 pages=83 unite="millions d'euros" -->
+<!-- tableau id=p083-t182 pages=83 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | 10 | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p083-c01 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 150-0 D ter
-- **Bénéficiaires :** Entreprises, Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 150-0 D ter
+- **Bénéficiaires** : Entreprises, Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 15 05 16 Report d'imposition du gain retiré de l'apport d'une créance de complément de prix
 
-<!-- tableau id=p083-t372 pages=83 unite="millions d'euros" -->
+<!-- tableau id=p083-t372 pages=83 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | _ | nc |
 <!-- /tableau -->
 
 <!-- champs id=p083-c02 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 150-0 B bis
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 150-0 B bis
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 #### Gains de cessions de valeurs mobilières : Exonérations
 
 ##### 15 07 01 Exonération des gains réalisés lors des cessions à titre onéreux de titres acquis dans le cadre des dispositifs d'épargne salariale (participation aux résultats de l'entreprise, plan d'épargne d'entreprise, actionnariat salarié régi par la loi du 27 décembre 1973)
 
-<!-- tableau id=p083-t562 pages=83 unite="millions d'euros" -->
+<!-- tableau id=p083-t562 pages=83 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 500 | 500 | 500 |
 <!-- /tableau -->
 
 <!-- champs id=p083-c03 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne
-- **Réf. CGI :** 150-0 A-III-4
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1978
-- **Année de dernière modification substantielle de la dépense :** 1986
+- **Mission et programme** : Engagements financiers de l’État / Épargne
+- **Réf. CGI** : 150-0 A-III-4
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1978
+- **Année de dernière modification substantielle de la dépense** : 1986
 <!-- /champs -->
 
 <!-- p. 84 -->
@@ -4452,76 +4756,84 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 15 07 02 Exonération des gains réalisés lorsque le montant annuel des cessions ne dépasse pas un certain montant
 
-<!-- tableau id=p084-t182 pages=84 unite="millions d'euros" -->
+<!-- tableau id=p084-t182 pages=84 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 100 | 100 | 120 |
 <!-- /tableau -->
 
 <!-- champs id=p084-c01 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne
-- **Réf. CGI :** 150-0 A
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 2,3 Millions
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1999
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Engagements financiers de l’État / Épargne
+- **Réf. CGI** : 150-0 A
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 2,3 Millions
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1999
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 15 07 04 Exonération des gains retirés d'opérations de bourse effectuées par les clubs d'investissement durant leur existence. Création d'un régime simplifié d'imposition
 
-<!-- tableau id=p084-t344 pages=84 unite="millions d'euros" -->
+<!-- tableau id=p084-t344 pages=84 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p084-c02 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne
-- **Réf. CGI :** DA
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1978
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Engagements financiers de l’État / Épargne
+- **Réf. CGI** : DA
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1978
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 ##### 15 07 05 Exonération conditionnelle des gains réalisés par les fonds communs de placement dans le cadre de leur gestion
 
-<!-- tableau id=p084-t496 pages=84 unite="millions d'euros" -->
+<!-- tableau id=p084-t496 pages=84 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p084-c03 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne
-- **Réf. CGI :** 150-0 A-III-2 et 3
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1999
-- **Année de dernière modification substantielle de la dépense :** 2001
+- **Mission et programme** : Engagements financiers de l’État / Épargne
+- **Réf. CGI** : 150-0 A-III-2 et 3
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1999
+- **Année de dernière modification substantielle de la dépense** : 2001
 <!-- /champs -->
 
 ##### 15 07 06 Exonération des plus-values réalisées à l'occasion de la cession ou du rachat de parts de fonds communs de placement à risques sous certaines conditions
 
-<!-- tableau id=p084-t638 pages=84 unite="millions d'euros" -->
+<!-- tableau id=p084-t638 pages=84 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p084-c04 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne
-- **Réf. CGI :** 150-0 A-III-1
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1999
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Engagements financiers de l’État / Épargne
+- **Réf. CGI** : 150-0 A-III-1
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1999
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 <!-- p. 85 -->
@@ -4531,58 +4843,64 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 15 07 07 Exonération des gains de cessions de valeurs mobilières et des profits réalisés par les non-résidents sur les marchés à terme et d'options négociables, sur les bons d'option et sur les parts de fonds communs d'intervention sur les marchés à terme
 
-<!-- tableau id=p085-t182 pages=85 unite="millions d'euros" -->
+<!-- tableau id=p085-t182 pages=85 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p085-c01 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne
-- **Réf. CGI :** 150 ter, 150 octies, 150 nonies, 150 decies, 150 undecies, 244 bis C
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1987
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Engagements financiers de l’État / Épargne
+- **Réf. CGI** : 150 ter, 150 octies, 150 nonies, 150 decies, 150 undecies, 244 bis C
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1987
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 ##### 15 07 08 Exonération des gains de cessions de valeurs mobilières réalisés dans le cadre d'un plan d'épargne en actions
 
-<!-- tableau id=p085-t350 pages=85 unite="millions d'euros" -->
+<!-- tableau id=p085-t350 pages=85 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1000 | 1000 | 1000 |
 <!-- /tableau -->
 
 <!-- champs id=p085-c02 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 157-5° bis
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1992
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 157-5° bis
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1992
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 ##### 15 07 09 Exonération des plus-values réalisées à l'occasion de la cession de droits sociaux à l'intérieur d'un groupe familial
 
-<!-- tableau id=p085-t540 pages=85 unite="millions d'euros" -->
+<!-- tableau id=p085-t540 pages=85 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p085-c03 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 150-0 A-I-3
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1999
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 150-0 A-I-3
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1999
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 86 -->
@@ -4592,40 +4910,44 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 15 07 10 Exonération, sous certaines conditions, des gains nets réalisés lors des cessions à titre onéreux de titres de sociétés de capital-risque (SCR)
 
-<!-- tableau id=p086-t182 pages=86 unite="millions d'euros" -->
+<!-- tableau id=p086-t182 pages=86 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p086-c01 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 150-0 A-III-1 bis
-- **Bénéficiaires :** Entreprises, Ménages
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2000
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 150-0 A-III-1 bis
+- **Bénéficiaires** : Entreprises, Ménages
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2000
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 ##### 15 07 11 Exonération des plus-values de cession de titres de jeunes entreprises innovantes
 
-<!-- tableau id=p086-t342 pages=86 unite="millions d'euros" -->
+<!-- tableau id=p086-t342 pages=86 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | _ | ε |
 <!-- /tableau -->
 
 <!-- champs id=p086-c02 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Recherche industrielle
-- **Réf. CGI :** 150-0 A-III-7
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Recherche et enseignement supérieur / Recherche industrielle
+- **Réf. CGI** : 150-0 A-III-7
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 <!-- p. 87 -->
@@ -4639,57 +4961,63 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 16 01 02 Abattement de 30 % sur les produits de cession de licences autres que ceux taxés au taux forfaitaire de 16 %
 
-<!-- tableau id=p087-t218 pages=87 unite="millions d'euros" -->
+<!-- tableau id=p087-t218 pages=87 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p087-c01 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Recherche industrielle
-- **Réf. CGI :** 93-2
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1948
-- **Année de dernière modification substantielle de la dépense :** 1948
+- **Mission et programme** : Recherche et enseignement supérieur / Recherche industrielle
+- **Réf. CGI** : 93-2
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1948
+- **Année de dernière modification substantielle de la dépense** : 1948
 <!-- /champs -->
 
 ##### 16 01 03 Imputation sur le revenu global du déficit provenant des frais de prise de brevet et de maintenance
 
-<!-- tableau id=p087-t369 pages=87 unite="millions d'euros" -->
+<!-- tableau id=p087-t369 pages=87 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p087-c02 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Recherche industrielle
-- **Réf. CGI :** 156-I bis
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1979
-- **Année de dernière modification substantielle de la dépense :** 1979
+- **Mission et programme** : Recherche et enseignement supérieur / Recherche industrielle
+- **Réf. CGI** : 156-I bis
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1979
+- **Année de dernière modification substantielle de la dépense** : 1979
 <!-- /champs -->
 
 ##### 16 01 04 Report d'imposition de la plus-value réalisée lors de l'apport, par un inventeur personne physique, d'un brevet, d'une invention brevetable ou d'un procédé de fabrication industriel à une société chargée de l'exploiter
 
-<!-- tableau id=p087-t521 pages=87 unite="millions d'euros" -->
+<!-- tableau id=p087-t521 pages=87 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p087-c03 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Recherche industrielle
-- **Réf. CGI :** 93 quater-I ter
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1996
-- **Année de dernière modification substantielle de la dépense :** 1999
+- **Mission et programme** : Recherche et enseignement supérieur / Recherche industrielle
+- **Réf. CGI** : 93 quater-I ter
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1996
+- **Année de dernière modification substantielle de la dépense** : 1999
 <!-- /champs -->
 
 <!-- p. 88 -->
@@ -4701,60 +5029,66 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 16 02 01 Exonération des prix littéraires, artistiques et scientifiques
 
-<!-- tableau id=p088-t199 pages=88 unite="millions d'euros" -->
+<!-- tableau id=p088-t199 pages=88 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p088-c01 -->
-- **Mission et programme :** Culture / Création
-- **Réf. CGI :** DA
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1986
-- **Année de dernière modification substantielle de la dépense :** 1986
+- **Mission et programme** : Culture / Création
+- **Réf. CGI** : DA
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1986
+- **Année de dernière modification substantielle de la dépense** : 1986
 <!-- /champs -->
 
 ##### 16 02 03 Exonération dans la limite de 1 550 € des rémunérations perçues par l'ancien chef d'entreprise individuelle pour la formation du repreneur
 
-<!-- tableau id=p088-t332 pages=88 unite="millions d'euros" -->
+<!-- tableau id=p088-t332 pages=88 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p088-c02 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 93-7
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1991
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 93-7
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1991
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 ##### 16 02 04 Exonération d'impôt sur le revenu, à hauteur de 60 jours par an, de la rémunération perçue au titre de la permanence des soins par les médecins ou leurs remplaçants installés dans certaines zones rurales ou urbaines
 
-<!-- tableau id=p088-t522 pages=88 unite="millions d'euros" -->
+<!-- tableau id=p088-t522 pages=88 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
 <!-- champs id=p088-c03 -->
-- **Mission et programme :** Santé / Offre de soins et qualité du système de soins
-- **Réf. CGI :** 151 ter
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 1.600
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Santé / Offre de soins et qualité du système de soins
+- **Réf. CGI** : 151 ter
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 1.600
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 89 -->
@@ -4764,64 +5098,70 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 16 02 05 Exonération, dans la limite de 14,5% d'un plafond révisable chaque année, des sommes perçues par les arbitres et juges sportifs
 
-<!-- tableau id=p089-t182 pages=89 unite="millions d'euros" -->
+<!-- tableau id=p089-t182 pages=89 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | _ | 15 |
 <!-- /tableau -->
 
 <!-- champs id=p089-c01 -->
-- **Mission et programme :** Sport, jeunesse et vie associative / Sport
-- **Réf. CGI :** 93-10
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 100.000
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Sport, jeunesse et vie associative / Sport
+- **Réf. CGI** : 93-10
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 100.000
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 #### Déductions
 
 ##### 16 03 01 Déduction forfaitaire au titre du groupe III, pour les médecins conventionnés
 
-<!-- tableau id=p089-t371 pages=89 unite="millions d'euros" -->
+<!-- tableau id=p089-t371 pages=89 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
 <!-- champs id=p089-c02 -->
-- **Mission et programme :** Santé / Offre de soins et qualité du système de soins
-- **Réf. CGI :** DA
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1963
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Santé / Offre de soins et qualité du système de soins
+- **Réf. CGI** : DA
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1963
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 ##### 16 03 02 Déduction forfaitaire de 3 % pour la détermination du résultat de l'année d'adhésion à une association agréée
 
-<!-- tableau id=p089-t533 pages=89 unite="millions d'euros" -->
+<!-- tableau id=p089-t533 pages=89 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p089-c03 -->
-- **Mission et programme :** Gestion des finances publiques et des ressources humaines / Gestion fiscale et financière de l'État et du secteur public local
-- **Réf. CGI :** DM
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1972
-- **Année de dernière modification substantielle de la dépense :** 1972
+- **Mission et programme** : Gestion des finances publiques et des ressources humaines / Gestion fiscale et financière de l'État et du secteur public local
+- **Réf. CGI** : DM
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1972
+- **Année de dernière modification substantielle de la dépense** : 1972
 <!-- /champs -->
 
 <!-- p. 90 -->
@@ -4831,59 +5171,65 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 16 03 03 Déduction des dépenses exposées par les sportifs en vue de l'obtention d'un diplôme ou d'une qualification pour leur insertion ou conversion professionnelle
 
-<!-- tableau id=p090-t182 pages=90 unite="millions d'euros" -->
+<!-- tableau id=p090-t182 pages=90 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p090-c01 -->
-- **Mission et programme :** Sport, jeunesse et vie associative / Sport
-- **Réf. CGI :** 93
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1948
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Sport, jeunesse et vie associative / Sport
+- **Réf. CGI** : 93
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1948
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 #### Dispositions diverses
 
 ##### 16 04 03 Report d'imposition de la plus-value réalisée lors de la levée d'option d'un immeuble pris en crédit-bail et donné en sous-location à un tiers
 
-<!-- tableau id=p090-t351 pages=90 unite="millions d'euros" -->
+<!-- tableau id=p090-t351 pages=90 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p090-c02 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 93 quater-IV
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1994
-- **Année de dernière modification substantielle de la dépense :** 1994
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 93 quater-IV
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1994
+- **Année de dernière modification substantielle de la dépense** : 1994
 <!-- /champs -->
 
 ##### 16 04 05 Paiement fractionné de l'impôt correspondant aux créances acquises des contribuables qui deviennent associés d'une société
 
-<!-- tableau id=p090-t514 pages=90 unite="millions d'euros" -->
+<!-- tableau id=p090-t514 pages=90 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p090-c03 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 1663 bis
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1994
-- **Année de dernière modification substantielle de la dépense :** 1997
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 1663 bis
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1994
+- **Année de dernière modification substantielle de la dépense** : 1997
 <!-- /champs -->
 
 <!-- p. 91 -->
@@ -4893,22 +5239,24 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 16 04 06 Abattement de 50% sur le bénéfice imposable des jeunes artistes de la création plastique
 
-<!-- tableau id=p091-t182 pages=91 unite="millions d'euros" -->
+<!-- tableau id=p091-t182 pages=91 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | 2 | 3 |
 <!-- /tableau -->
 
 <!-- champs id=p091-c01 -->
-- **Mission et programme :** Culture / Création
-- **Réf. CGI :** 93-9
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Culture / Création
+- **Réf. CGI** : 93-9
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 92 -->
@@ -4922,65 +5270,71 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 17 01 03 Déduction spécifique à l'investissement
 
-<!-- tableau id=p092-t218 pages=92 unite="millions d'euros" -->
+<!-- tableau id=p092-t218 pages=92 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 190 | 140 | 140 |
 <!-- /tableau -->
 
 <!-- champs id=p092-c01 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
-- **Réf. CGI :** 72 D
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Chiffrage :** Simulation
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1986
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
+- **Réf. CGI** : 72 D
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Chiffrage** : Simulation
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1986
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 ##### 17 01 04 Déduction immédiate des charges correspondant aux stocks agricoles à rotation lente
 
-<!-- tableau id=p092-t400 pages=92 unite="millions d'euros" -->
+<!-- tableau id=p092-t400 pages=92 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 35 | _ | _ |
 <!-- /tableau -->
 
 <!-- champs id=p092-c02 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
-- **Réf. CGI :** 72 B, 72 B bis
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1983
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
+- **Réf. CGI** : 72 B, 72 B bis
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1983
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 ##### 17 01 05 Déduction pour aléas
 
-<!-- tableau id=p092-t582 pages=92 unite="millions d'euros" -->
+<!-- tableau id=p092-t582 pages=92 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p092-c03 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
-- **Réf. CGI :** 72 D bis
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Chiffrage :** Simulation
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2001
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
+- **Réf. CGI** : 72 D bis
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Chiffrage** : Simulation
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2001
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 <!-- p. 93 -->
@@ -4992,64 +5346,70 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 17 02 01 Abattement sur les bénéfices réalisés par les jeunes agriculteurs
 
-<!-- tableau id=p093-t199 pages=93 unite="millions d'euros" -->
+<!-- tableau id=p093-t199 pages=93 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 30 | 35 | 35 |
 <!-- /tableau -->
 
 <!-- champs id=p093-c01 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
-- **Réf. CGI :** 73 B
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 16.000
-- **Chiffrage :** Simulation
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 1992
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
+- **Réf. CGI** : 73 B
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 16.000
+- **Chiffrage** : Simulation
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 1992
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 #### Régimes spéciaux d'imposition
 
 ##### 17 03 06 Rattachement du revenu exceptionnel d'un exploitant agricole soumis à un régime réel d'imposition par fractions égales, aux résultats de l'exercice de sa réalisation et des six exercices suivants
 
-<!-- tableau id=p093-t388 pages=93 unite="millions d'euros" -->
+<!-- tableau id=p093-t388 pages=93 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | 60 | 180 |
 <!-- /tableau -->
 
 <!-- champs id=p093-c02 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
-- **Réf. CGI :** 75-0 A
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
+- **Réf. CGI** : 75-0 A
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 #### Dispositions diverses
 
 ##### 17 04 01 Neutralisation des conséquences fiscales pour l'exploitant de l'entreposage chez un tiers de produits agricoles
 
-<!-- tableau id=p093-t597 pages=93 unite="millions d'euros" -->
+<!-- tableau id=p093-t597 pages=93 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p093-c03 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
-- **Réf. CGI :** 38 quinquies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
+- **Réf. CGI** : 38 quinquies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 94 -->
@@ -5061,22 +5421,24 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 17 05 01 Exonération des bénéfices forfaitaires issus de la culture d'arbres truffiers pendant quinze ans à compter de la plantation
 
-<!-- tableau id=p094-t199 pages=94 unite="millions d'euros" -->
+<!-- tableau id=p094-t199 pages=94 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p094-c01 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
-- **Réf. CGI :** 64
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
+- **Réf. CGI** : 64
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 95 -->
@@ -5090,58 +5452,64 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 18 01 01 Exonération de l'aide spéciale compensatrice (ou pécule de départ), allouée aux commerçants et artisans âgés, de condition modeste, au moment de la cessation de leur activité
 
-<!-- tableau id=p095-t218 pages=95 unite="millions d'euros" -->
+<!-- tableau id=p095-t218 pages=95 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p095-c01 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance
-- **Réf. CGI :** 157-19°
-- **Bénéficiaires :** Entreprises, Ménages
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1972
-- **Année de dernière modification substantielle de la dépense :** 1981
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance
+- **Réf. CGI** : 157-19°
+- **Bénéficiaires** : Entreprises, Ménages
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1972
+- **Année de dernière modification substantielle de la dépense** : 1981
 <!-- /champs -->
 
 ##### 18 01 02 Exonération accordée sous certaines conditions, aux personnes louant ou sous-louant en meublé, une partie de leur habitation principale
 
-<!-- tableau id=p095-t379 pages=95 unite="millions d'euros" -->
+<!-- tableau id=p095-t379 pages=95 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p095-c02 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 35 bis-I et II
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1952
-- **Année de dernière modification substantielle de la dépense :** 2001
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 35 bis-I et II
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1952
+- **Année de dernière modification substantielle de la dépense** : 2001
 <!-- /champs -->
 
 ##### 18 01 04 Exonération de la prime de transmission versée aux adhérents des caisses d'assurance vieillesse des travailleurs non salariés des professions artisanales et des professions industrielles et commerciales
 
-<!-- tableau id=p095-t531 pages=95 unite="millions d'euros" -->
+<!-- tableau id=p095-t531 pages=95 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | _ | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p095-c03 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 157-19° bis
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 157-19° bis
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 96 -->
@@ -5153,64 +5521,70 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 18 03 04 Abattement de 50 % sur le bénéfice imposable des jeunes pêcheurs qui s'installent entre le 01/01/1997 et le 31/12/2010
 
-<!-- tableau id=p096-t199 pages=96 unite="millions d'euros" -->
+<!-- tableau id=p096-t199 pages=96 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p096-c01 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
-- **Réf. CGI :** 44 nonies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 150
-- **Chiffrage :** Simulation
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1997
-- **Année de dernière modification substantielle de la dépense :** 2003
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
+- **Réf. CGI** : 44 nonies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 150
+- **Chiffrage** : Simulation
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1997
+- **Année de dernière modification substantielle de la dépense** : 2003
 <!-- /champs -->
 
 ##### 18 03 05 Imputation sur le revenu global, sur agrément, des déficits industriels et commerciaux non professionnels provenant de la location d'un hôtel, d'une résidence de tourisme ou d'un village de vacances classé, situé dans les DOM, et ayant fait l'objet de travaux de rénovation ou de réhabilitation
 
-<!-- tableau id=p096-t380 pages=96 unite="millions d'euros" -->
+<!-- tableau id=p096-t380 pages=96 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 3 | 3 |
 <!-- /tableau -->
 
 <!-- champs id=p096-c02 -->
-- **Mission et programme :** Outre-mer / Emploi outre-mer
-- **Missions / programmes à titre subsidiaire :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 199 undecies B-I bis
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2003
-- **Année de dernière modification substantielle de la dépense :** 2003
+- **Mission et programme** : Outre-mer / Emploi outre-mer
+- **Missions / programmes à titre subsidiaire** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 199 undecies B-I bis
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2003
+- **Année de dernière modification substantielle de la dépense** : 2003
 <!-- /champs -->
 
 ##### 18 03 06 Provision pour investissement
 
-<!-- tableau id=p096-t589 pages=96 unite="millions d'euros" -->
+<!-- tableau id=p096-t589 pages=96 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p096-c03 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 39 octies E
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Chiffrage :** Simulation
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 39 octies E
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Chiffrage** : Simulation
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 97 -->
@@ -5220,44 +5594,48 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 18 03 07 Provision pour dépenses de mise en conformité en matière de sécurité alimentaire et pour mise aux normes dans les hôtels, cafés et restaurants
 
-<!-- tableau id=p097-t182 pages=97 unite="millions d'euros" -->
+<!-- tableau id=p097-t182 pages=97 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
 <!-- champs id=p097-c01 -->
-- **Mission et programme :** Sécurité sanitaire / Sécurité et qualité sanitaires de l’alimentation
-- **Missions / programmes à titre subsidiaire :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 39 octies F
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Sécurité sanitaire / Sécurité et qualité sanitaires de l’alimentation
+- **Missions / programmes à titre subsidiaire** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 39 octies F
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 18 03 08 Report d'imposition et abattement de 10% par an en cas de cession d'actifs immobiliers professionnels par une entreprise du secteur des hôtels, cafés et restaurants à une société d'investissements immobiliers cotée
 
-<!-- tableau id=p097-t392 pages=97 unite="millions d'euros" -->
+<!-- tableau id=p097-t392 pages=97 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | _ | ε |
 <!-- /tableau -->
 
 <!-- champs id=p097-c02 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 151 septies C
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Simulation
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 151 septies C
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Simulation
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 <!-- p. 98 -->
@@ -5271,45 +5649,49 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 19 01 01 Déduction du revenu imposable des cotisations de retraite ou de prévoyance complémentaire versées à titre facultatif par les non-salariés et leurs conjoints collaborateurs
 
-<!-- tableau id=p098-t228 pages=98 unite="millions d'euros" -->
+<!-- tableau id=p098-t228 pages=98 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 500 | 500 | 500 |
 <!-- /tableau -->
 
 <!-- champs id=p098-c01 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Protection maladie
-- **Missions / programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Handicap et dépendance
-- **Réf. CGI :** 62, 154 bis, 154 bis-0 A
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1994
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Protection maladie
+- **Missions / programmes à titre subsidiaire** : Solidarité, insertion et égalité des chances / Handicap et dépendance
+- **Réf. CGI** : 62, 154 bis, 154 bis-0 A
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1994
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 #### Plus-values
 
 ##### 19 02 03 Report d'imposition des plus-values constatées à l'occasion de la transmission à titre gratuit d'une entreprise soumise à l'impôt sur le revenu. Exonération définitive des plus-values en report en cas de poursuite de l'activité par le nouvel exploitant
 
-<!-- tableau id=p098-t456 pages=98 unite="millions d'euros" -->
+<!-- tableau id=p098-t456 pages=98 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p098-c02 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 41
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1942
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 41
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1942
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 99 -->
@@ -5319,60 +5701,66 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 19 02 04 Exonération totale ou partielle des plus-values réalisées par les entreprises dont les recettes n'excèdent pas 350 000 € s'il s'agit d'entreprises d'achat-revente, de restauration et fourniture de logement, ou d'entreprises agricoles, et 126 000 € s'il s'agit d'autres entreprises ou de titulaires de bénéfices non commerciaux
 
-<!-- tableau id=p099-t182 pages=99 unite="millions d'euros" -->
+<!-- tableau id=p099-t182 pages=99 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 200 | 200 | 200 |
 <!-- /tableau -->
 
 <!-- champs id=p099-c01 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 151 septies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 1976
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 151 septies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 1976
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 ##### 19 02 05 Report d'imposition des plus-values d'apport réalisées par une société civile professionnelle à l'occasion d'une fusion et d'opérations assimilées, et régime spécial d'imposition des plus-values constatées lors de l'apport d'une entreprise individuelle
 
-<!-- tableau id=p099-t391 pages=99 unite="millions d'euros" -->
+<!-- tableau id=p099-t391 pages=99 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p099-c02 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 151 octies, 151 octies A
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1980
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 151 octies, 151 octies A
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1980
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 ##### 19 02 06 Exonération définitive des plus-values professionnelles sur cessions de titres de sociétés de personnes lorsque l'activité est poursuivie pendant au moins cinq ans à compter de la date de transmission à titre gratuit
 
-<!-- tableau id=p099-t572 pages=99 unite="millions d'euros" -->
+<!-- tableau id=p099-t572 pages=99 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
 <!-- champs id=p099-c03 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 151 nonies II-1
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1979
-- **Année de dernière modification substantielle de la dépense :** 2003
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 151 nonies II-1
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1979
+- **Année de dernière modification substantielle de la dépense** : 2003
 <!-- /champs -->
 
 <!-- p. 100 -->
@@ -5382,63 +5770,69 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 19 02 07 Taxation réduite des plus-values professionnelles à long terme et de certains produits de la propriété industrielle
 
-<!-- tableau id=p100-t182 pages=100 unite="millions d'euros" -->
+<!-- tableau id=p100-t182 pages=100 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 600 | 600 | 600 |
 <!-- /tableau -->
 
 <!-- champs id=p100-c01 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Recherche industrielle
-- **Missions / programmes à titre subsidiaire :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 39 terdecies-1, 39 quindecies-I-1, 63, 93 quater-I, 238 bis G
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 20.000
-- **Chiffrage :** Simulation
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1965
-- **Année de dernière modification substantielle de la dépense :** 1991
+- **Mission et programme** : Recherche et enseignement supérieur / Recherche industrielle
+- **Missions / programmes à titre subsidiaire** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 39 terdecies-1, 39 quindecies-I-1, 63, 93 quater-I, 238 bis G
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 20.000
+- **Chiffrage** : Simulation
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1965
+- **Année de dernière modification substantielle de la dépense** : 1991
 <!-- /champs -->
 
 ##### 19 02 08 Exonération des plus-values professionnelles en cas de cession à titre onéreux d'une entreprise individuelle dans le cadre du départ à la retraite du cédant
 
-<!-- tableau id=p100-t388 pages=100 unite="millions d'euros" -->
+<!-- tableau id=p100-t388 pages=100 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 40 | 40 | 40 |
 <!-- /tableau -->
 
 <!-- champs id=p100-c02 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 151 septies A
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 151 septies A
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 19 02 09 Abattement par durée de détention sur les plus-values immobilières professionnelles à long terme réalisées par les entreprises relevant de l'impôt sur le revenu
 
-<!-- tableau id=p100-t578 pages=100 unite="millions d'euros" -->
+<!-- tableau id=p100-t578 pages=100 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | 10 | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p100-c03 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 151 septies B
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 151 septies B
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 101 -->
@@ -5453,61 +5847,67 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 20 01 02 Provision pour risques afférents aux opérations de crédit à moyen et long terme ainsi qu'aux crédits à moyen terme résultant de ventes ou de travaux effectués à l'étranger
 
-<!-- tableau id=p101-t228 pages=101 unite="millions d'euros" -->
+<!-- tableau id=p101-t228 pages=101 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p101-c01 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 39-1-5° (15° alinéa)
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1934
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 39-1-5° (15° alinéa)
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1934
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 #### Amortissements exceptionnels
 
 ##### 20 02 01 Amortissement exceptionnel des matériels destinés à économiser l'énergie et des équipements de production d'énergies renouvelables
 
-<!-- tableau id=p101-t428 pages=101 unite="millions d'euros" -->
+<!-- tableau id=p101-t428 pages=101 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p101-c02 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Conduite et pilotage des politiques de l’écologie, du développement et de l'aménagement durables
-- **Réf. CGI :** 39 AB
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1990
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Écologie, développement et aménagement durables / Conduite et pilotage des politiques de l’écologie, du développement et de l'aménagement durables
+- **Réf. CGI** : 39 AB
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1990
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 20 02 05 Amortissement exceptionnel des matériels spécifiquement destinés à l'approvisionnement en GPL et GNV et à la charge des véhicules électriques
 
-<!-- tableau id=p101-t601 pages=101 unite="millions d'euros" -->
+<!-- tableau id=p101-t601 pages=101 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p101-c03 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Protection de l'environnement et prévention des risques
-- **Réf. CGI :** 39 AE
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1996
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Écologie, développement et aménagement durables / Protection de l'environnement et prévention des risques
+- **Réf. CGI** : 39 AE
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1996
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 <!-- p. 102 -->
@@ -5517,63 +5917,69 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 20 02 06 Amortissement exceptionnel des immeubles à usage industriel ou commercial construits dans les zones de revitalisation rurale ou de redynamisation urbaine, ainsi que des travaux de rénovation réalisés dans ces immeubles
 
-<!-- tableau id=p102-t182 pages=102 unite="millions d'euros" -->
+<!-- tableau id=p102-t182 pages=102 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p102-c01 -->
-- **Mission et programme :** Politique des territoires / Aménagement du territoire
-- **Réf. CGI :** 39 quinquies D
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Chiffrage :** Simulation
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1995
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Politique des territoires / Aménagement du territoire
+- **Réf. CGI** : 39 quinquies D
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Chiffrage** : Simulation
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1995
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 20 02 07 Amortissement exceptionnel des matériels destinés à réduire le bruit
 
-<!-- tableau id=p102-t364 pages=102 unite="millions d'euros" -->
+<!-- tableau id=p102-t364 pages=102 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p102-c02 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Protection de l'environnement et prévention des risques
-- **Réf. CGI :** 39 quinquies DA
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1991
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Écologie, développement et aménagement durables / Protection de l'environnement et prévention des risques
+- **Réf. CGI** : 39 quinquies DA
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1991
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 ##### 20 02 12 Amortissement exceptionnel des véhicules fonctionnant exclusivement ou non au moyen de l'électricité, de gaz de pétrole liquéfié (GPL), de gaz naturel (GNV) ou de superéthanol E85, ainsi que des batteries et des équipements spécifiques
 
-<!-- tableau id=p102-t518 pages=102 unite="millions d'euros" -->
+<!-- tableau id=p102-t518 pages=102 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 0 | 0 | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p102-c03 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Protection de l'environnement et prévention des risques
-- **Réf. CGI :** 39 AC, 39 AD
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1996
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Écologie, développement et aménagement durables / Protection de l'environnement et prévention des risques
+- **Réf. CGI** : 39 AC, 39 AD
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1996
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 <!-- p. 103 -->
@@ -5583,64 +5989,70 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 20 02 13 Amortissement exceptionnel des immeubles et des investissements destinés à l'épuration des eaux industrielles et à la lutte contre la pollution atmosphérique
 
-<!-- tableau id=p103-t182 pages=103 unite="millions d'euros" -->
+<!-- tableau id=p103-t182 pages=103 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p103-c01 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Protection de l'environnement et prévention des risques
-- **Réf. CGI :** 39 quinquies E, 39 quinquies F, 39 quinquies FC
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1965
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Écologie, développement et aménagement durables / Protection de l'environnement et prévention des risques
+- **Réf. CGI** : 39 quinquies E, 39 quinquies F, 39 quinquies FC
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1965
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 20 02 14 Majoration de l'amortissement dégressif pour certains matériels des entreprises de première transformation du bois
 
-<!-- tableau id=p103-t345 pages=103 unite="millions d'euros" -->
+<!-- tableau id=p103-t345 pages=103 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 3 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- champs id=p103-c02 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Forêt
-- **Réf. CGI :** 39 AA quater
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2001
-- **Année de dernière modification substantielle de la dépense :** 2002
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Forêt
+- **Réf. CGI** : 39 AA quater
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2001
+- **Année de dernière modification substantielle de la dépense** : 2002
 <!-- /champs -->
 
 ##### 20 02 15 Amortissement exceptionnel sur douze mois des dépenses d'amélioration exposées dans les immeubles achevés depuis deux ans en vue de l'hébergement des salariés agricoles et des apprentis
 
-<!-- tableau id=p103-t518 pages=103 unite="millions d'euros" -->
+<!-- tableau id=p103-t518 pages=103 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
 <!-- champs id=p103-c03 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
-- **Missions / programmes à titre subsidiaire :** Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
-- **Réf. CGI :** 39 quinquies FD
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
+- **Missions / programmes à titre subsidiaire** : Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
+- **Réf. CGI** : 39 quinquies FD
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 104 -->
@@ -5652,60 +6064,66 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 20 03 01 Etalement de l'imposition du profit résultant de l'encaissement de certaines indemnités d'assurances
 
-<!-- tableau id=p104-t199 pages=104 unite="millions d'euros" -->
+<!-- tableau id=p104-t199 pages=104 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p104-c01 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 38 quater
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1987
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 38 quater
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1987
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 ##### 20 03 02 Crédit d'impôt en faveur de la recherche
 
-<!-- tableau id=p104-t372 pages=104 unite="millions d'euros" -->
+<!-- tableau id=p104-t372 pages=104 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 800 | 1000 | 1390 |
 <!-- /tableau -->
 
 <!-- champs id=p104-c02 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Recherches scientifiques et technologiques pluridisciplinaires
-- **Réf. CGI :** 244 quater B, 199 ter B, 220 B, 223 O-1-b
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1982
-- **Année de dernière modification substantielle de la dépense :** 2007
+- **Mission et programme** : Recherche et enseignement supérieur / Recherches scientifiques et technologiques pluridisciplinaires
+- **Réf. CGI** : 244 quater B, 199 ter B, 220 B, 223 O-1-b
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1982
+- **Année de dernière modification substantielle de la dépense** : 2007
 <!-- /champs -->
 
 ##### 20 03 03 Report d'imposition des plus-values réalisées à l'occasion d'échanges d'actions ou de titres issus du démembrement d'actions effectués dans le cadre d'une offre publique d'échange (OPE)
 
-<!-- tableau id=p104-t534 pages=104 unite="millions d'euros" -->
+<!-- tableau id=p104-t534 pages=104 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p104-c03 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 38-7
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1987
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 38-7
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1987
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 105 -->
@@ -5715,58 +6133,64 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 20 03 04 Exonération plafonnée à 61 000 € de bénéfice pour les entreprises qui exercent des activités en Corse
 
-<!-- tableau id=p105-t182 pages=105 unite="millions d'euros" -->
+<!-- tableau id=p105-t182 pages=105 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 15 | 3 | 0 |
 <!-- /tableau -->
 
 <!-- champs id=p105-c01 -->
-- **Mission et programme :** Politique des territoires / Aménagement du territoire
-- **Réf. CGI :** 44 decies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 4.000
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1996
-- **Année de dernière modification substantielle de la dépense :** 2003
+- **Mission et programme** : Politique des territoires / Aménagement du territoire
+- **Réf. CGI** : 44 decies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 4.000
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1996
+- **Année de dernière modification substantielle de la dépense** : 2003
 <!-- /champs -->
 
 ##### 20 03 05 Exonération des plus-values résultant de la cession des actions ou parts de sociétés conventionnées, sous condition de réemploi et d'affectation à l'amortissement de nouvelles participations
 
-<!-- tableau id=p105-t344 pages=105 unite="millions d'euros" -->
+<!-- tableau id=p105-t344 pages=105 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p105-c02 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 40 quinquies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1959
-- **Année de dernière modification substantielle de la dépense :** 2002
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 40 quinquies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1959
+- **Année de dernière modification substantielle de la dépense** : 2002
 <!-- /champs -->
 
 ##### 20 03 06 Option des SARL de famille pour le régime fiscal des sociétés de personnes
 
-<!-- tableau id=p105-t514 pages=105 unite="millions d'euros" -->
+<!-- tableau id=p105-t514 pages=105 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p105-c03 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 239 bis AA
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1980
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 239 bis AA
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1980
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 <!-- p. 106 -->
@@ -5776,62 +6200,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 20 03 07 Application du taux réduit d'imposition aux répartitionsd'actifs effectuées pour certains fonds communs de placement à risques (FCPR)
 
-<!-- tableau id=p106-t182 pages=106 unite="millions d'euros" -->
+<!-- tableau id=p106-t182 pages=106 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p106-c01 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 38-5
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1986
-- **Année de dernière modification substantielle de la dépense :** 1986
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 38-5
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1986
+- **Année de dernière modification substantielle de la dépense** : 1986
 <!-- /champs -->
 
 ##### 20 03 08 Exonération totale ou partielle des bénéfices réalisés par les entreprises participant à un projet de recherche et de développement et implantées dans une zone de recherche et de développement
 
-<!-- tableau id=p106-t342 pages=106 unite="millions d'euros" -->
+<!-- tableau id=p106-t342 pages=106 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | 50 | 50 |
 <!-- /tableau -->
 
 <!-- champs id=p106-c02 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Recherche industrielle
-- **Missions / programmes à titre subsidiaire :** Recherche et enseignement supérieur / Recherches scientifiques et technologiques pluridisciplinaires
-- **Réf. CGI :** 44 undecies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2004
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Recherche et enseignement supérieur / Recherche industrielle
+- **Missions / programmes à titre subsidiaire** : Recherche et enseignement supérieur / Recherches scientifiques et technologiques pluridisciplinaires
+- **Réf. CGI** : 44 undecies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2004
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 ##### 20 03 09 Exonération des entreprises qui exercent une activité dans les bassins d'emploi à redynamiser
 
-<!-- tableau id=p106-t552 pages=106 unite="millions d'euros" -->
+<!-- tableau id=p106-t552 pages=106 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | _ | ε |
 <!-- /tableau -->
 
 <!-- champs id=p106-c03 -->
-- **Mission et programme :** Politique des territoires / Aménagement du territoire
-- **Missions / programmes à titre subsidiaire :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 44 duodecies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Politique des territoires / Aménagement du territoire
+- **Missions / programmes à titre subsidiaire** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 44 duodecies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 <!-- p. 107 -->
@@ -5845,61 +6275,67 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 21 01 02 Amortissement exceptionnel des logiciels acquis par les entreprises
 
-<!-- tableau id=p107-t239 pages=107 unite="millions d'euros" -->
+<!-- tableau id=p107-t239 pages=107 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p107-c01 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 236-II
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1984
-- **Année de dernière modification substantielle de la dépense :** 2003
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 236-II
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1984
+- **Année de dernière modification substantielle de la dépense** : 2003
 <!-- /champs -->
 
 ##### 21 01 03 Majoration d'un demi-point des coefficients de l'amortissement dégressif pour les matériels destinés à économiser l'énergie et les équipements de production d'énergies renouvelables acquis ou fabriqués entre le 1er janvier 2001 et le 1er janvier 2003
 
-<!-- tableau id=p107-t402 pages=107 unite="millions d'euros" -->
+<!-- tableau id=p107-t402 pages=107 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p107-c02 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Conduite et pilotage des politiques de l’écologie, du développement et de l'aménagement durables
-- **Réf. CGI :** 39 AA
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1976
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Écologie, développement et aménagement durables / Conduite et pilotage des politiques de l’écologie, du développement et de l'aménagement durables
+- **Réf. CGI** : 39 AA
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1976
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 ##### 21 01 08 Amortissement dégressif majoré pour les investissements de recherche scientifique et technique acquis ou fabriqués à compter du 1er janvier 2004
 
-<!-- tableau id=p107-t594 pages=107 unite="millions d'euros" -->
+<!-- tableau id=p107-t594 pages=107 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 10 | 5 | 0 |
 <!-- /tableau -->
 
 <!-- champs id=p107-c03 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Recherche industrielle
-- **Réf. CGI :** 39 AA quinquies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2003
-- **Année de dernière modification substantielle de la dépense :** 2003
+- **Mission et programme** : Recherche et enseignement supérieur / Recherche industrielle
+- **Réf. CGI** : 39 AA quinquies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2003
+- **Année de dernière modification substantielle de la dépense** : 2003
 <!-- /champs -->
 
 <!-- p. 108 -->
@@ -5909,65 +6345,71 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 21 01 09 Amortissement exceptionnel des terminaux permettant l'accès à l'internet haut débit par satellite acquis entre le 1er janvier 2004 et le 31 décembre 2006
 
-<!-- tableau id=p108-t181 pages=108 unite="millions d'euros" -->
+<!-- tableau id=p108-t181 pages=108 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | 0 | 0 |
 <!-- /tableau -->
 
 <!-- champs id=p108-c01 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 39 AJ
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2003
-- **Année de dernière modification substantielle de la dépense :** 2003
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 39 AJ
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2003
+- **Année de dernière modification substantielle de la dépense** : 2003
 <!-- /champs -->
 
 #### Déductions
 
 ##### 21 02 03 Déduction sur cinq ans du prix d'acquisition des oeuvres originales d'artistes vivants
 
-<!-- tableau id=p108-t401 pages=108 unite="millions d'euros" -->
+<!-- tableau id=p108-t401 pages=108 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p108-c02 -->
-- **Mission et programme :** Culture / Création
-- **Réf. CGI :** 238 bis AB
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1987
-- **Année de dernière modification substantielle de la dépense :** 2003
+- **Mission et programme** : Culture / Création
+- **Réf. CGI** : 238 bis AB
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1987
+- **Année de dernière modification substantielle de la dépense** : 2003
 <!-- /champs -->
 
 #### Dispositions diverses
 
 ##### 21 03 02 Report de taxation des plus-values nettes à long terme et étalement des plus-values nettes à court terme réalisées à la suite de la perception d'indemnités d'assurances ou de l'expropriation d'immeubles
 
-<!-- tableau id=p108-t581 pages=108 unite="millions d'euros" -->
+<!-- tableau id=p108-t581 pages=108 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p108-c03 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 39 quaterdecies-1 ter, 39 quindecies-I-1 (4° alinéa)
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1968
-- **Année de dernière modification substantielle de la dépense :** 1994
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 39 quaterdecies-1 ter, 39 quindecies-I-1 (4° alinéa)
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1968
+- **Année de dernière modification substantielle de la dépense** : 1994
 <!-- /champs -->
 
 <!-- p. 109 -->
@@ -5977,61 +6419,67 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 21 03 03 Crédit d'impôt en faveur de la formation
 
-<!-- tableau id=p109-t182 pages=109 unite="millions d'euros" -->
+<!-- tableau id=p109-t182 pages=109 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 3 | _ | _ |
 <!-- /tableau -->
 
 <!-- champs id=p109-c01 -->
-- **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
-- **Réf. CGI :** 244 quater C
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 3.300
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1987
-- **Année de dernière modification substantielle de la dépense :** 2001
+- **Mission et programme** : Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
+- **Réf. CGI** : 244 quater C
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 3.300
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1987
+- **Année de dernière modification substantielle de la dépense** : 2001
 <!-- /champs -->
 
 ##### 21 03 04 Etalement de l'imposition des subventions d'équipement versées par l'Etat ou les collectivités publiques
 
-<!-- tableau id=p109-t343 pages=109 unite="millions d'euros" -->
+<!-- tableau id=p109-t343 pages=109 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p109-c02 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 42 septies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1959
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 42 septies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1959
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 ##### 21 03 05 Crédit d'impôt pour investissement en Corse
 
-<!-- tableau id=p109-t516 pages=109 unite="millions d'euros" -->
+<!-- tableau id=p109-t516 pages=109 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 39 | 40 | 40 |
 <!-- /tableau -->
 
 <!-- champs id=p109-c03 -->
-- **Mission et programme :** Politique des territoires / Aménagement du territoire
-- **Réf. CGI :** 244 quater E , 199 ter D , 220 D , 223 O-1-d
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2002
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Politique des territoires / Aménagement du territoire
+- **Réf. CGI** : 244 quater E , 199 ter D , 220 D , 223 O-1-d
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2002
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 <!-- p. 110 -->
@@ -6041,61 +6489,67 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 21 03 06 Réduction de l'impôt au titre des sommes consacrées par les entreprises à l'achat d'un trésor national
 
-<!-- tableau id=p110-t181 pages=110 unite="millions d'euros" -->
+<!-- tableau id=p110-t181 pages=110 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p110-c01 -->
-- **Mission et programme :** Culture / Patrimoines
-- **Réf. CGI :** 238 bis-0 AB
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2002
-- **Année de dernière modification substantielle de la dépense :** 2002
+- **Mission et programme** : Culture / Patrimoines
+- **Réf. CGI** : 238 bis-0 AB
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2002
+- **Année de dernière modification substantielle de la dépense** : 2002
 <!-- /champs -->
 
 ##### 21 03 07 Exonération des dons reçus par une entreprise ayant subi un sinistre survenu à la suite d'une catastrophe naturelle ou d'un événement ayant des conséquences dommageables
 
-<!-- tableau id=p110-t344 pages=110 unite="millions d'euros" -->
+<!-- tableau id=p110-t344 pages=110 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p110-c02 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 237 quater
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2002
-- **Année de dernière modification substantielle de la dépense :** 2002
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 237 quater
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2002
+- **Année de dernière modification substantielle de la dépense** : 2002
 <!-- /champs -->
 
 ##### 21 03 08 Crédit d'impôt famille
 
-<!-- tableau id=p110-t514 pages=110 unite="millions d'euros" -->
+<!-- tableau id=p110-t514 pages=110 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 40 | 55 | 55 |
 <!-- /tableau -->
 
 <!-- champs id=p110-c03 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables
-- **Missions / programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Égalité entre les hommes et les femmes
-- **Réf. CGI :** 244 quater F, 199 ter E, 220 G, 223 O-1-f
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 1.600
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2003
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables
+- **Missions / programmes à titre subsidiaire** : Solidarité, insertion et égalité des chances / Égalité entre les hommes et les femmes
+- **Réf. CGI** : 244 quater F, 199 ter E, 220 G, 223 O-1-f
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 1.600
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2003
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 <!-- p. 111 -->
@@ -6105,63 +6559,69 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 21 03 09 Réduction d'impôt au titre des dons faits par les entreprises à des œuvres ou organismes d'intérêt général
 
-<!-- tableau id=p111-t182 pages=111 unite="millions d'euros" -->
+<!-- tableau id=p111-t182 pages=111 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 170 | 235 | 250 |
 <!-- /tableau -->
 
 <!-- champs id=p111-c01 -->
-- **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
-- **Missions / programmes à titre subsidiaire :** Recherche et enseignement supérieur / Formations supérieures et recherche universitaire; Recherche et enseignement supérieur / Recherches scientifiques et technologiques pluridisciplinaires; Solidarité, insertion et égalité des chances / Prévention de l'exclusion et insertion des personnes vulnérables
-- **Réf. CGI :** 238 bis-1 et 4
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 7.400
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2003
-- **Année de dernière modification substantielle de la dépense :** 2007
+- **Mission et programme** : Sport, jeunesse et vie associative / Jeunesse et vie associative
+- **Missions / programmes à titre subsidiaire** : Recherche et enseignement supérieur / Formations supérieures et recherche universitaire; Recherche et enseignement supérieur / Recherches scientifiques et technologiques pluridisciplinaires; Solidarité, insertion et égalité des chances / Prévention de l'exclusion et insertion des personnes vulnérables
+- **Réf. CGI** : 238 bis-1 et 4
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 7.400
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2003
+- **Année de dernière modification substantielle de la dépense** : 2007
 <!-- /champs -->
 
 ##### 21 03 11 Crédit d'impôt en faveur de l'apprentissage
 
-<!-- tableau id=p111-t410 pages=111 unite="millions d'euros" -->
+<!-- tableau id=p111-t410 pages=111 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 270 | 300 | 300 |
 <!-- /tableau -->
 
 <!-- champs id=p111-c02 -->
-- **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
-- **Réf. CGI :** 244 quater G, 199 ter F, 220 H, 223 O-1-h
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 120.000
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
+- **Réf. CGI** : 244 quater G, 199 ter F, 220 H, 223 O-1-h
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 120.000
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 21 03 12 Crédit d'impôt pour dépenses de prospection commerciale
 
-<!-- tableau id=p111-t571 pages=111 unite="millions d'euros" -->
+<!-- tableau id=p111-t571 pages=111 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p111-c03 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 244 quater H, 199 ter G, 220 I, 223 O-1-i
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2004
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 244 quater H, 199 ter G, 220 I, 223 O-1-i
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2004
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 112 -->
@@ -6171,62 +6631,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 21 03 13 Crédit d'impôt au titre d'une avance remboursable ne portant pas intérêt
 
-<!-- tableau id=p112-t182 pages=112 unite="millions d'euros" -->
+<!-- tableau id=p112-t182 pages=112 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 120 | 300 | 500 |
 <!-- /tableau -->
 
 <!-- champs id=p112-c01 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 244 quater J, 199 ter I, 220 K, 223 O-1-k
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 195.000
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 2004
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 244 quater J, 199 ter I, 220 K, 223 O-1-k
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 195.000
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 2004
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 21 03 14 Crédit d'impôt pour investissement dans les technologies de l'information
 
-<!-- tableau id=p112-t353 pages=112 unite="millions d'euros" -->
+<!-- tableau id=p112-t353 pages=112 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
 <!-- champs id=p112-c02 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 244 quater K, 199 ter J, 220 L, 223 O-1-l
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 1.100
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2004
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 244 quater K, 199 ter J, 220 L, 223 O-1-l
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 1.100
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2004
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 ##### 21 03 15 Crédit d'impôt au titre des dépenses engagées pour la formation du chef d'entreprise
 
-<!-- tableau id=p112-t523 pages=112 unite="millions d'euros" -->
+<!-- tableau id=p112-t523 pages=112 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | 10 | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p112-c03 -->
-- **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
-- **Réf. CGI :** 244 quater M, 199 ter L, 220 N, 223 O-1-m
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
+- **Réf. CGI** : 244 quater M, 199 ter L, 220 N, 223 O-1-m
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 113 -->
@@ -6236,62 +6702,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 21 03 16 Crédit d'impôt en faveur des entreprises agricoles utilisant le mode de production biologique
 
-<!-- tableau id=p113-t182 pages=113 unite="millions d'euros" -->
+<!-- tableau id=p113-t182 pages=113 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p113-c01 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
-- **Réf. CGI :** 244 quater L, 199 ter K, 220 M, 223 O-1-n
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 4.300
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
+- **Réf. CGI** : 244 quater L, 199 ter K, 220 M, 223 O-1-n
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 4.300
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 21 03 17 Crédit d'impôt en faveur des employeurs du secteur privé favorisant l'activité des réservistes
 
-<!-- tableau id=p113-t362 pages=113 unite="millions d'euros" -->
+<!-- tableau id=p113-t362 pages=113 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p113-c02 -->
-- **Mission et programme :** Défense / Préparation et emploi des forces
-- **Réf. CGI :** 244 quater N, 199 ter M, 220 O, 223 O-1-o
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Défense / Préparation et emploi des forces
+- **Réf. CGI** : 244 quater N, 199 ter M, 220 O, 223 O-1-o
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 ##### 21 03 18 Crédit d'impôt pour dépenses de conception de nouveaux produits exposés par les entreprises exerçant les métiers de l'art
 
-<!-- tableau id=p113-t534 pages=113 unite="millions d'euros" -->
+<!-- tableau id=p113-t534 pages=113 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | 5 | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p113-c03 -->
-- **Mission et programme :** Culture / Création
-- **Réf. CGI :** 244 quater O, 199 ter N, 220 P, 223 O-1-p
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Culture / Création
+- **Réf. CGI** : 244 quater O, 199 ter N, 220 P, 223 O-1-p
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 114 -->
@@ -6301,22 +6773,24 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 21 03 19 Exonération des plus-values professionnelles réalisées à l'occasion de la transmission d'une entreprise individuelle ou d'une branche complète d'activité
 
-<!-- tableau id=p114-t182 pages=114 unite="millions d'euros" -->
+<!-- tableau id=p114-t182 pages=114 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 10 | 300 | 300 |
 <!-- /tableau -->
 
 <!-- champs id=p114-c01 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 238 quindecies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 238 quindecies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 115 -->
@@ -6330,43 +6804,47 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 22 01 01 Exonération plafonnée à 61 000 € de bénéfice pour les entreprises qui exercent une activité en zone franche urbaine
 
-<!-- tableau id=p115-t239 pages=115 unite="millions d'euros" -->
+<!-- tableau id=p115-t239 pages=115 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 100 | 100 | 100 |
 <!-- /tableau -->
 
 <!-- champs id=p115-c01 -->
-- **Mission et programme :** Ville et logement / Équité sociale et territoriale et soutien
-- **Missions / programmes à titre subsidiaire :** Politique des territoires / Aménagement du territoire
-- **Réf. CGI :** 44 octies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 15.000
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1996
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Ville et logement / Équité sociale et territoriale et soutien
+- **Missions / programmes à titre subsidiaire** : Politique des territoires / Aménagement du territoire
+- **Réf. CGI** : 44 octies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 15.000
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1996
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 22 01 02 Exonération plafonnée à 100 000 € du bénéfice réalisé par les entreprises qui exercent une activité dans une ZFU de troisième génération ou qui créent une activité dans une ZFU entre le 1er janvier 2006 et le 31 décembre 2011
 
-<!-- tableau id=p115-t420 pages=115 unite="millions d'euros" -->
+<!-- tableau id=p115-t420 pages=115 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | 30 | 40 |
 <!-- /tableau -->
 
 <!-- champs id=p115-c02 -->
-- **Mission et programme :** Ville et logement / Équité sociale et territoriale et soutien
-- **Réf. CGI :** 44 octies A
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2007
+- **Mission et programme** : Ville et logement / Équité sociale et territoriale et soutien
+- **Réf. CGI** : 44 octies A
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2007
 <!-- /champs -->
 
 <!-- p. 116 -->
@@ -6378,45 +6856,49 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 22 02 01 Exonération des plus-values professionnelles réalisées entre le 16 juin 2004 et le 31 décembre 2005 à l'occasion de la cession d'une branche complète d'activité dont la valeur taxable aux droits d'enregistrement n'excède pas 300 000 €
 
-<!-- tableau id=p116-t199 pages=116 unite="millions d'euros" -->
+<!-- tableau id=p116-t199 pages=116 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 300 | _ | _ |
 <!-- /tableau -->
 
 <!-- champs id=p116-c01 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Missions / programmes à titre subsidiaire :** Politique des territoires / Aménagement du territoire
-- **Réf. CGI :** 238 quaterdecies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 2004
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Missions / programmes à titre subsidiaire** : Politique des territoires / Aménagement du territoire
+- **Réf. CGI** : 238 quaterdecies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 2004
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 #### Crédits d'impôt
 
 ##### 22 03 01 Crédit d'impôt pour la formation des salariés à l'épargne salariale et à l'actionnariat salarié
 
-<!-- tableau id=p116-t436 pages=116 unite="millions d'euros" -->
+<!-- tableau id=p116-t436 pages=116 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | _ | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p116-c02 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne
-- **Réf. CGI :** 244 quater P, 199 ter O, 220 T, 223 O-1-t
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Engagements financiers de l’État / Épargne
+- **Réf. CGI** : 244 quater P, 199 ter O, 220 T, 223 O-1-t
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 <!-- p. 117 -->
@@ -6430,62 +6912,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 23 01 01 Déduction des versements à fonds perdus effectués en faveur de certains organismes de construction
 
-<!-- tableau id=p117-t228 pages=117 unite="millions d'euros" -->
+<!-- tableau id=p117-t228 pages=117 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p117-c01 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 39 quinquies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1953
-- **Année de dernière modification substantielle de la dépense :** 1959
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 39 quinquies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1953
+- **Année de dernière modification substantielle de la dépense** : 1959
 <!-- /champs -->
 
 ##### 23 01 02 Déduction des dépenses d'aménagement en cas de reconversion des débits de boissons
 
-<!-- tableau id=p117-t380 pages=117 unite="millions d'euros" -->
+<!-- tableau id=p117-t380 pages=117 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- champs id=p117-c02 -->
-- **Mission et programme :** Santé / Santé publique et prévention
-- **Réf. CGI :** 39 nonies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1955
-- **Année de dernière modification substantielle de la dépense :** 1975
+- **Mission et programme** : Santé / Santé publique et prévention
+- **Réf. CGI** : 39 nonies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1955
+- **Année de dernière modification substantielle de la dépense** : 1975
 <!-- /champs -->
 
 #### Crédits d'impôt
 
 ##### 23 02 02 Crédit d'impôt pour adhésion à un groupement de prévention agréé
 
-<!-- tableau id=p117-t569 pages=117 unite="millions d'euros" -->
+<!-- tableau id=p117-t569 pages=117 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p117-c03 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 244 quater D
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1989
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 244 quater D
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1989
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 <!-- p. 118 -->
@@ -6495,65 +6983,71 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 23 02 03 Crédit d'impôt en faveur des maîtres-restaurateurs
 
-<!-- tableau id=p118-t182 pages=118 unite="millions d'euros" -->
+<!-- tableau id=p118-t182 pages=118 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | _ | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p118-c01 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 244 quater Q, 199 ter P, 220 U, 223 O-1-u
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 244 quater Q, 199 ter P, 220 U, 223 O-1-u
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 23 02 04 Crédit d'impôt en faveur des débitants de tabac
 
-<!-- tableau id=p118-t362 pages=118 unite="millions d'euros" -->
+<!-- tableau id=p118-t362 pages=118 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | _ | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p118-c02 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 244 quater R, 199 ter Q, 220 V, 223 O-1-v
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 244 quater R, 199 ter Q, 220 V, 223 O-1-v
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 #### Amortissements
 
 ##### 23 03 03 Majoration de la base de calcul des amortissements des immobilisations acquises au moyen de primes de développement régional, de développement artisanal ou d'aménagement du territoire
 
-<!-- tableau id=p118-t560 pages=118 unite="millions d'euros" -->
+<!-- tableau id=p118-t560 pages=118 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p118-c03 -->
-- **Mission et programme :** Politique des territoires / Aménagement du territoire
-- **Réf. CGI :** 39 quinquies FA
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 1.000
-- **Observations :** Mesure de trésorerie
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1979
-- **Année de dernière modification substantielle de la dépense :** 2002
+- **Mission et programme** : Politique des territoires / Aménagement du territoire
+- **Réf. CGI** : 39 quinquies FA
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 1.000
+- **Observations** : Mesure de trésorerie
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1979
+- **Année de dernière modification substantielle de la dépense** : 2002
 <!-- /champs -->
 
 <!-- p. 119 -->
@@ -6563,69 +7057,75 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 23 03 04 Amortissement exceptionnel pour dépenses de mise aux normes dans les hôtels, cafés et restaurants
 
-<!-- tableau id=p119-t181 pages=119 unite="millions d'euros" -->
+<!-- tableau id=p119-t181 pages=119 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | ε | 15 |
 <!-- /tableau -->
 
 <!-- champs id=p119-c01 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Missions / programmes à titre subsidiaire :** Santé / Santé publique et prévention; Solidarité, insertion et égalité des chances / Handicap et dépendance
-- **Réf. CGI :** 39 AK
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Missions / programmes à titre subsidiaire** : Santé / Santé publique et prévention; Solidarité, insertion et égalité des chances / Handicap et dépendance
+- **Réf. CGI** : 39 AK
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 #### Provisions
 
 ##### 23 04 03 Déduction spéciale prévue en faveur des entreprises de presse
 
-<!-- tableau id=p119-t429 pages=119 unite="millions d'euros" -->
+<!-- tableau id=p119-t429 pages=119 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p119-c02 -->
-- **Mission et programme :** Médias / Presse
-- **Réf. CGI :** 39 bis, 39 bis A
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Chiffrage :** Simulation
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1959
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Médias / Presse
+- **Réf. CGI** : 39 bis, 39 bis A
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Chiffrage** : Simulation
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1959
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 23 04 04 Provision pour reconstitution des gisements d'hydrocarbures
 
-<!-- tableau id=p119-t593 pages=119 unite="millions d'euros" -->
+<!-- tableau id=p119-t593 pages=119 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 5 | 15 | nc |
 <!-- /tableau -->
 
 <!-- champs id=p119-c03 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Recherche dans le domaine de l'énergie
-- **Missions / programmes à titre subsidiaire :** Écologie, développement et aménagement durables / Énergie et matières premières
-- **Réf. CGI :** 39 ter
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1953
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Recherche et enseignement supérieur / Recherche dans le domaine de l'énergie
+- **Missions / programmes à titre subsidiaire** : Écologie, développement et aménagement durables / Énergie et matières premières
+- **Réf. CGI** : 39 ter
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1953
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 <!-- p. 120 -->
@@ -6635,65 +7135,71 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 23 04 05 Provision pour reconstitution des gisements de substances minérales solides
 
-<!-- tableau id=p120-t181 pages=120 unite="millions d'euros" -->
+<!-- tableau id=p120-t181 pages=120 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p120-c01 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Énergie et matières premières
-- **Réf. CGI :** 39 ter B
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 7
-- **Observations :** Mesure de trésorerie
-- **Chiffrage :** Simulation
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1971
-- **Année de dernière modification substantielle de la dépense :** 2001
+- **Mission et programme** : Écologie, développement et aménagement durables / Énergie et matières premières
+- **Réf. CGI** : 39 ter B
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 7
+- **Observations** : Mesure de trésorerie
+- **Chiffrage** : Simulation
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1971
+- **Année de dernière modification substantielle de la dépense** : 2001
 <!-- /champs -->
 
 ##### 23 04 08 Provision pour aides à l'installation consenties par les entreprises à leurs salariés sous forme de prêts ou de souscription au capital de l'entreprise créée
 
-<!-- tableau id=p120-t354 pages=120 unite="millions d'euros" -->
+<!-- tableau id=p120-t354 pages=120 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p120-c02 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 39 quinquies H
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Chiffrage :** Simulation
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1977
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 39 quinquies H
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Chiffrage** : Simulation
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1977
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 ##### 23 04 09 Provision pour investissement des sommes excédant l'obligation légale de la participation et portées à la réserve spéciale de participation
 
-<!-- tableau id=p120-t547 pages=120 unite="millions d'euros" -->
+<!-- tableau id=p120-t547 pages=120 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 130 | 140 | 140 |
 <!-- /tableau -->
 
 <!-- champs id=p120-c03 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 237 bis A-II et III
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 2.000
-- **Observations :** Mesure de trésorerie
-- **Chiffrage :** Simulation
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1986
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 237 bis A-II et III
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 2.000
+- **Observations** : Mesure de trésorerie
+- **Chiffrage** : Simulation
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1986
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 <!-- p. 121 -->
@@ -6703,63 +7209,69 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 23 04 10 Provision pour charges exceptionnelles ou pour risques afférents aux opérations d'assurance crédit des entreprises d'assurance et de réassurance
 
-<!-- tableau id=p121-t182 pages=121 unite="millions d'euros" -->
+<!-- tableau id=p121-t182 pages=121 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p121-c01 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 39 quinquies G, 39 quinquies GA, 39 quinquies GB, 39 quinquies GC
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1974
-- **Année de dernière modification substantielle de la dépense :** 2001
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 39 quinquies G, 39 quinquies GA, 39 quinquies GB, 39 quinquies GC
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1974
+- **Année de dernière modification substantielle de la dépense** : 2001
 <!-- /champs -->
 
 ##### 23 04 11 Provision et réserve spéciale pour charges exceptionnelles pour certaines opérations de prévoyance professionnelle des organismes d'assurance
 
-<!-- tableau id=p121-t360 pages=121 unite="millions d'euros" -->
+<!-- tableau id=p121-t360 pages=121 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | _ | ε |
 <!-- /tableau -->
 
 <!-- champs id=p121-c02 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 39 quinquies GD
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 39 quinquies GD
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 #### Plus-values
 
 ##### 23 05 01 Report d'imposition des plus-values réalisées à l'occasion de l'échange de titres consécutif à la fusion de SICAV et FCP
 
-<!-- tableau id=p121-t580 pages=121 unite="millions d'euros" -->
+<!-- tableau id=p121-t580 pages=121 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p121-c03 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 38-5 bis
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1991
-- **Année de dernière modification substantielle de la dépense :** 1995
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 38-5 bis
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1991
+- **Année de dernière modification substantielle de la dépense** : 1995
 <!-- /champs -->
 
 <!-- p. 122 -->
@@ -6769,59 +7281,65 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 23 05 03 Etalement sur 10 ans des plus-values à court terme réalisées à l'occasion d'opérations de reconversion
 
-<!-- tableau id=p122-t182 pages=122 unite="millions d'euros" -->
+<!-- tableau id=p122-t182 pages=122 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p122-c01 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 39 quaterdecies-1 bis
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1967
-- **Année de dernière modification substantielle de la dépense :** 1975
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 39 quaterdecies-1 bis
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1967
+- **Année de dernière modification substantielle de la dépense** : 1975
 <!-- /champs -->
 
 ##### 23 05 04 Exonération des plus-values de cession : - d'actions ou de parts de sociétés agréées pour la recherche scientifique ou technique ; - de titres de sociétés financières d'innovation conventionnées
 
-<!-- tableau id=p122-t354 pages=122 unite="millions d'euros" -->
+<!-- tableau id=p122-t354 pages=122 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p122-c02 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Recherche industrielle
-- **Réf. CGI :** 40 sexies (2° et 3° alinéas)
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1960
-- **Année de dernière modification substantielle de la dépense :** 1972
+- **Mission et programme** : Recherche et enseignement supérieur / Recherche industrielle
+- **Réf. CGI** : 40 sexies (2° et 3° alinéas)
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1960
+- **Année de dernière modification substantielle de la dépense** : 1972
 <!-- /champs -->
 
 ##### 23 05 06 Exonération des plus-values réalisées à l'occasion de la reconversion des débits de boissons
 
-<!-- tableau id=p122-t525 pages=122 unite="millions d'euros" -->
+<!-- tableau id=p122-t525 pages=122 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p122-c03 -->
-- **Mission et programme :** Santé / Santé publique et prévention
-- **Réf. CGI :** 41 bis
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 150
-- **Chiffrage :** Simulation
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1955
-- **Année de dernière modification substantielle de la dépense :** 1993
+- **Mission et programme** : Santé / Santé publique et prévention
+- **Réf. CGI** : 41 bis
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 150
+- **Chiffrage** : Simulation
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1955
+- **Année de dernière modification substantielle de la dépense** : 1993
 <!-- /champs -->
 
 <!-- p. 123 -->
@@ -6831,64 +7349,70 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 23 05 07 Taxation au taux réduit de 6 % libératoire de l'impôt sur le revenu, ou de 8 % libératoire de l'impôt sur les sociétés, des plus-values réalisées à l'occasion d'apports à un groupement forestier
 
-<!-- tableau id=p123-t181 pages=123 unite="millions d'euros" -->
+<!-- tableau id=p123-t181 pages=123 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p123-c01 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Forêt
-- **Réf. CGI :** 238 quater
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1963
-- **Année de dernière modification substantielle de la dépense :** 1992
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Forêt
+- **Réf. CGI** : 238 quater
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1963
+- **Année de dernière modification substantielle de la dépense** : 1992
 <!-- /champs -->
 
 ##### 23 05 09 Etalement des plus-values à court terme réalisées par les entreprises de pêche maritime lors de la cession de navires de pêche ou de parts de copropriété de tels navires avant le 31 décembre 2010
 
-<!-- tableau id=p123-t353 pages=123 unite="millions d'euros" -->
+<!-- tableau id=p123-t353 pages=123 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p123-c02 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
-- **Réf. CGI :** 39 quaterdecies-1 quater
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1997
-- **Année de dernière modification substantielle de la dépense :** 2003
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
+- **Réf. CGI** : 39 quaterdecies-1 quater
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1997
+- **Année de dernière modification substantielle de la dépense** : 2003
 <!-- /champs -->
 
 #### Régimes spéciaux d'imposition
 
 ##### 23 06 01 Imposition des produits distribués aux actionnaires de sociétés de capital risque au taux de 16%
 
-<!-- tableau id=p123-t561 pages=123 unite="millions d'euros" -->
+<!-- tableau id=p123-t561 pages=123 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p123-c03 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 39 terdecies-5
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1990
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 39 terdecies-5
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1990
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 <!-- p. 124 -->
@@ -6898,61 +7422,67 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 23 06 02 Exonération totale ou partielle des bénéfices réalisés par les entreprises nouvelles qui se créent entre le 1er janvier 1995 et le 31 décembre 2009 dans les zones prioritaires d'aménagement du territoire
 
-<!-- tableau id=p124-t182 pages=124 unite="millions d'euros" -->
+<!-- tableau id=p124-t182 pages=124 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 40 | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p124-c01 -->
-- **Mission et programme :** Politique des territoires / Aménagement du territoire
-- **Réf. CGI :** 44 sexies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1988
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Politique des territoires / Aménagement du territoire
+- **Réf. CGI** : 44 sexies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1988
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 23 06 03 Etalement de l'imposition de certaines subventions afférentes à des dépenses de recherche immobilisées
 
-<!-- tableau id=p124-t353 pages=124 unite="millions d'euros" -->
+<!-- tableau id=p124-t353 pages=124 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p124-c02 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Recherche industrielle
-- **Réf. CGI :** 236-I bis
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1990
-- **Année de dernière modification substantielle de la dépense :** 1990
+- **Mission et programme** : Recherche et enseignement supérieur / Recherche industrielle
+- **Réf. CGI** : 236-I bis
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1990
+- **Année de dernière modification substantielle de la dépense** : 1990
 <!-- /champs -->
 
 ##### 23 06 04 Exonération totale ou partielle des bénéfices réalisés par les jeunes entreprises innovantes existantes au 1er janvier 2004 ou créées entre le 1er janvier 2004 et le 31 décembre 2013
 
-<!-- tableau id=p124-t516 pages=124 unite="millions d'euros" -->
+<!-- tableau id=p124-t516 pages=124 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p124-c03 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Recherche industrielle
-- **Réf. CGI :** 44 sexies A
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 1.600
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 2003
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Recherche et enseignement supérieur / Recherche industrielle
+- **Réf. CGI** : 44 sexies A
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 1.600
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 2003
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 125 -->
@@ -6964,22 +7494,24 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 24 01 01 Exonération de contribution sur les revenus locatifs pour les loyers inférieurs à un certain plafond
 
-<!-- tableau id=p125-t216 pages=125 unite="millions d'euros" -->
+<!-- tableau id=p125-t216 pages=125 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 10 | _ | _ |
 <!-- /tableau -->
 
 <!-- champs id=p125-c01 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 234 nonies-III-1°
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1998
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 234 nonies-III-1°
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1998
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 126 -->
@@ -6994,58 +7526,64 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 30 01 01 Exonération sous certaines conditions : - des coopératives agricoles et de leurs unions ; - des coopératives artisanales et de leurs unions ; - des coopératives d'entreprises de transport ; - des coopératives artisanales de transport fluvial ; - des coopératives maritimes et de leurs unions
 
-<!-- tableau id=p126-t218 pages=126 unite="millions d'euros" -->
+<!-- tableau id=p126-t218 pages=126 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p126-c01 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
-- **Réf. CGI :** 207-1-2°, 3° et 3° bis
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1948
-- **Année de dernière modification substantielle de la dépense :** 1983
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
+- **Réf. CGI** : 207-1-2°, 3° et 3° bis
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1948
+- **Année de dernière modification substantielle de la dépense** : 1983
 <!-- /champs -->
 
 ##### 30 01 02 Exonération des organismes d'HLM et des offices publics d'aménagement et de construction (OPAC)
 
-<!-- tableau id=p126-t408 pages=126 unite="millions d'euros" -->
+<!-- tableau id=p126-t408 pages=126 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 370 | 370 | 370 |
 <!-- /tableau -->
 
 <!-- champs id=p126-c02 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 207-1-4°, 221 bis
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2003
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 207-1-4°, 221 bis
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2003
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 ##### 30 01 04 Exonération des chambres de commerce maritime
 
-<!-- tableau id=p126-t589 pages=126 unite="millions d'euros" -->
+<!-- tableau id=p126-t589 pages=126 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p126-c03 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Transports terrestres et maritimes
-- **Réf. CGI :** DM
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1942
-- **Année de dernière modification substantielle de la dépense :** 1942
+- **Mission et programme** : Écologie, développement et aménagement durables / Transports terrestres et maritimes
+- **Réf. CGI** : DM
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1942
+- **Année de dernière modification substantielle de la dépense** : 1942
 <!-- /champs -->
 
 <!-- p. 127 -->
@@ -7055,60 +7593,66 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 30 01 05 Exonération des sociétés de développement régional pour la partie des bénéfices provenant des produits nets de leur portefeuille ou des plus-values qu'elles réalisent sur la vente des titres ou parts sociales faisant partie de ce portefeuille
 
-<!-- tableau id=p127-t182 pages=127 unite="millions d'euros" -->
+<!-- tableau id=p127-t182 pages=127 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 20 | 5 | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p127-c01 -->
-- **Mission et programme :** Politique des territoires / Aménagement du territoire
-- **Réf. CGI :** 208-1° ter
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1955
-- **Année de dernière modification substantielle de la dépense :** 1994
+- **Mission et programme** : Politique des territoires / Aménagement du territoire
+- **Réf. CGI** : 208-1° ter
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1955
+- **Année de dernière modification substantielle de la dépense** : 1994
 <!-- /champs -->
 
 ##### 30 01 06 Exonération des sociétés immobilières pour le commerce et l'industrie, des sociétés agréées pour le financement des télécommunications, des sociétés agréées pour le financement des installations ou matériels destinés à économiser l'énergie
 
-<!-- tableau id=p127-t363 pages=127 unite="millions d'euros" -->
+<!-- tableau id=p127-t363 pages=127 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p127-c02 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Énergie et matières premières
-- **Réf. CGI :** 208-3° quater, quinquies et sexies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1969
-- **Année de dernière modification substantielle de la dépense :** 1999
+- **Mission et programme** : Écologie, développement et aménagement durables / Énergie et matières premières
+- **Réf. CGI** : 208-3° quater, quinquies et sexies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1969
+- **Année de dernière modification substantielle de la dépense** : 1999
 <!-- /champs -->
 
 ##### 30 01 09 Exonération des syndicats professionnels et de leurs unions pour leurs activités portant sur l'étude et la défense des droits et des intérêts collectifs matériels ou moraux de leurs membres ou des personnes qu'ils représentent
 
-<!-- tableau id=p127-t533 pages=127 unite="millions d'euros" -->
+<!-- tableau id=p127-t533 pages=127 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p127-c03 -->
-- **Mission et programme :** Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail
-- **Réf. CGI :** 207-1-1° bis
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2001
-- **Année de dernière modification substantielle de la dépense :** 2002
+- **Mission et programme** : Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail
+- **Réf. CGI** : 207-1-1° bis
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2001
+- **Année de dernière modification substantielle de la dépense** : 2002
 <!-- /champs -->
 
 <!-- p. 128 -->
@@ -7118,62 +7662,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 30 01 10 Exonération des unions d'économie sociale
 
-<!-- tableau id=p128-t181 pages=128 unite="millions d'euros" -->
+<!-- tableau id=p128-t181 pages=128 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p128-c01 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 207-1-4° quater
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 20
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 207-1-4° quater
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 20
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 ##### 30 01 11 Exonération des bénéfices réalisés, au cours des 24 mois suivant leur création, par les sociétés créées pour reprendre une entreprise ou des établissements industriels en difficulté ou des branches complètes et autonomes
 
-<!-- tableau id=p128-t343 pages=128 unite="millions d'euros" -->
+<!-- tableau id=p128-t343 pages=128 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 10 | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p128-c02 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 44 septies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Simulation
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2004
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 44 septies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Simulation
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2004
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 #### Exonérations de produits
 
 ##### 30 02 01 Exonération des revenus patrimoniaux des établissements publics scientifiques, d'enseignement et d'assistance pour leurs revenus fonciers agricoles et mobiliers
 
-<!-- tableau id=p128-t561 pages=128 unite="millions d'euros" -->
+<!-- tableau id=p128-t561 pages=128 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p128-c03 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Enseignement supérieur et recherche agricoles
-- **Réf. CGI :** 206-5
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1948
-- **Année de dernière modification substantielle de la dépense :** 2002
+- **Mission et programme** : Recherche et enseignement supérieur / Enseignement supérieur et recherche agricoles
+- **Réf. CGI** : 206-5
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1948
+- **Année de dernière modification substantielle de la dépense** : 2002
 <!-- /champs -->
 
 <!-- p. 129 -->
@@ -7183,58 +7733,64 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 30 02 02 Exonération des produits retirés par les sociétés immobilières d'investissement de leurs participations dans des sociétés civiles constituées en vue de la construction et de la gestion d'immeubles affectés à l'habitation
 
-<!-- tableau id=p129-t182 pages=129 unite="millions d'euros" -->
+<!-- tableau id=p129-t182 pages=129 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p129-c01 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 208 B
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1963
-- **Année de dernière modification substantielle de la dépense :** 1984
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 208 B
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1963
+- **Année de dernière modification substantielle de la dépense** : 1984
 <!-- /champs -->
 
 ##### 30 02 03 Exonération des sociétés de capital-risque (SCR)
 
-<!-- tableau id=p129-t343 pages=129 unite="millions d'euros" -->
+<!-- tableau id=p129-t343 pages=129 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 5 | 15 | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p129-c02 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 208-3° septies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1985
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 208-3° septies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1985
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 30 02 04 Exonération d'impôt sur les sociétés de la valeur nette de l'avantage en nature consenti par les personnes morales qui ont pour objet de transférer gratuitement à leurs membres la jouissance d'un bien meuble ou immeuble
 
-<!-- tableau id=p129-t514 pages=129 unite="millions d'euros" -->
+<!-- tableau id=p129-t514 pages=129 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p129-c03 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 239 octies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1975
-- **Année de dernière modification substantielle de la dépense :** 1975
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 239 octies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1975
+- **Année de dernière modification substantielle de la dépense** : 1975
 <!-- /champs -->
 
 <!-- p. 130 -->
@@ -7244,60 +7800,66 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 30 02 05 Exonération des établissements publics et des sociétés d'économie mixte chargés de l'aménagement par une convention contractée, en application du deuxième alinéa de l'article L. 300-4 du code de l'urbanisme ainsi que des sociétés d'habitations à loyer modéré régies par l'article L. 411-2 du code de la construction et de l'habitation, pour les résultats provenant des opérations réalisées dans le cadre d'une zone d'aménagement concerté
 
-<!-- tableau id=p130-t182 pages=130 unite="millions d'euros" -->
+<!-- tableau id=p130-t182 pages=130 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p130-c01 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Aménagement, urbanisme et ingénierie publique
-- **Réf. CGI :** 207-1-6° bis
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1985
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Écologie, développement et aménagement durables / Aménagement, urbanisme et ingénierie publique
+- **Réf. CGI** : 207-1-6° bis
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1985
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 ##### 30 02 06 Exonérations des produits retirés par les sociétés d'investissements immobiliers cotées et provenant de la location d'immeubles, de la sous-location des immeubles pris en crédit bail, de certains droits réels immobiliers et de certaines plus-values de cession
 
-<!-- tableau id=p130-t372 pages=130 unite="millions d'euros" -->
+<!-- tableau id=p130-t372 pages=130 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 0 | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p130-c02 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 208 C
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 50
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2002
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 208 C
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 50
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2002
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 30 02 07 Exonération des sociétés unipersonnelles d'investissement à risque (SUIR)
 
-<!-- tableau id=p130-t571 pages=130 unite="millions d'euros" -->
+<!-- tableau id=p130-t571 pages=130 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p130-c03 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Recherche industrielle
-- **Réf. CGI :** 208 D
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2003
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Recherche et enseignement supérieur / Recherche industrielle
+- **Réf. CGI** : 208 D
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2003
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 131 -->
@@ -7307,64 +7869,70 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 30 02 08 Exonération des établissements publics de recherche, des établissements publics d'enseignement supérieur, des personnes morales créées pour la gestion d'un pôle de recherche et d'enseignement supérieur et des fondations d'utilité publique du secteur de la recherche pour leurs revenus tirés d'activités relevant d'une mission de service public
 
-<!-- tableau id=p131-t182 pages=131 unite="millions d'euros" -->
+<!-- tableau id=p131-t182 pages=131 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | 5 | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p131-c01 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Recherches scientifiques et technologiques pluridisciplinaires
-- **Réf. CGI :** 207-1-9°, 10° et 11°
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Recherche et enseignement supérieur / Recherches scientifiques et technologiques pluridisciplinaires
+- **Réf. CGI** : 207-1-9°, 10° et 11°
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 30 02 09 Exonération des droits d'adhésion perçus par les sociétés d'assurance mutuelles
 
-<!-- tableau id=p131-t391 pages=131 unite="millions d'euros" -->
+<!-- tableau id=p131-t391 pages=131 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 30 | 30 | 30 |
 <!-- /tableau -->
 
 <!-- champs id=p131-c02 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne
-- **Réf. CGI :** 209-IV
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1948
-- **Année de dernière modification substantielle de la dépense :** 1998
+- **Mission et programme** : Engagements financiers de l’État / Épargne
+- **Réf. CGI** : 209-IV
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1948
+- **Année de dernière modification substantielle de la dépense** : 1998
 <!-- /champs -->
 
 #### Exonérations géographiques
 
 ##### 30 03 02 Exonération, sur agrément, des bénéfices en cas de création d'activité nouvelle dans les départements d'outre-mer
 
-<!-- tableau id=p131-t580 pages=131 unite="millions d'euros" -->
+<!-- tableau id=p131-t580 pages=131 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 0 | ε | 0 |
 <!-- /tableau -->
 
 <!-- champs id=p131-c03 -->
-- **Mission et programme :** Outre-mer / Emploi outre-mer
-- **Réf. CGI :** 208 quater
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1960
-- **Année de dernière modification substantielle de la dépense :** 1996
+- **Mission et programme** : Outre-mer / Emploi outre-mer
+- **Réf. CGI** : 208 quater
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1960
+- **Année de dernière modification substantielle de la dépense** : 1996
 <!-- /champs -->
 
 <!-- p. 132 -->
@@ -7374,22 +7942,24 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 30 03 03 Exonération, sur agrément, des bénéfices réinvestis dans l'entreprise pour les sociétés de recherche et d'exploitation minière dans les départements d'outre-mer
 
-<!-- tableau id=p132-t181 pages=132 unite="millions d'euros" -->
+<!-- tableau id=p132-t181 pages=132 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p132-c01 -->
-- **Mission et programme :** Outre-mer / Emploi outre-mer
-- **Réf. CGI :** 1655 bis
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1960
-- **Année de dernière modification substantielle de la dépense :** 1996
+- **Mission et programme** : Outre-mer / Emploi outre-mer
+- **Réf. CGI** : 1655 bis
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1960
+- **Année de dernière modification substantielle de la dépense** : 1996
 <!-- /champs -->
 
 <!-- p. 133 -->
@@ -7403,47 +7973,51 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 31 01 01 Provision pour implantation à l'étranger réalisée sous la forme d'un établissement ou d'une filiale
 
-<!-- tableau id=p133-t218 pages=133 unite="millions d'euros" -->
+<!-- tableau id=p133-t218 pages=133 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 0 | 0 | nc |
 <!-- /tableau -->
 
 <!-- champs id=p133-c01 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 39 octies A-II, 39 octies D-I et IV
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1972
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 39 octies A-II, 39 octies D-I et IV
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1972
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 #### Amortissements
 
 ##### 31 02 01 Amortissement exceptionnel égal à 50 % du montant des sommes versées pour la souscription de titres de sociétés anonymes dont l'activité exclusive est le financement en capital de certaines oeuvres cinématographiques ou audiovisuelles
 
-<!-- tableau id=p133-t427 pages=133 unite="millions d'euros" -->
+<!-- tableau id=p133-t427 pages=133 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | 7 | nc |
 <!-- /tableau -->
 
 <!-- champs id=p133-c02 -->
-- **Mission et programme :** Cinéma, audiovisuel et expression radiophonique locale / Industries cinématographiques
-- **Missions / programmes à titre subsidiaire :** Culture / Création; Cinéma, audiovisuel et expression radiophonique locale / Industries audiovisuelles
-- **Réf. CGI :** 217 septies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1985
-- **Année de dernière modification substantielle de la dépense :** 1985
+- **Mission et programme** : Cinéma, audiovisuel et expression radiophonique locale / Industries cinématographiques
+- **Missions / programmes à titre subsidiaire** : Culture / Création; Cinéma, audiovisuel et expression radiophonique locale / Industries audiovisuelles
+- **Réf. CGI** : 217 septies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1985
+- **Année de dernière modification substantielle de la dépense** : 1985
 <!-- /champs -->
 
 <!-- p. 134 -->
@@ -7453,65 +8027,71 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 31 02 02 Amortissement exceptionnel égal à 50 % du montant des sommes versées pour la souscription au capital des sociétés agréées pour le financement de la pêche artisanale (SOFIPECHE)
 
-<!-- tableau id=p134-t181 pages=134 unite="millions d'euros" -->
+<!-- tableau id=p134-t181 pages=134 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | 0 | 0 |
 <!-- /tableau -->
 
 <!-- champs id=p134-c01 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
-- **Réf. CGI :** 217 decies, 238 bis HP, 238 bis HO
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1998
-- **Année de dernière modification substantielle de la dépense :** 1998
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
+- **Réf. CGI** : 217 decies, 238 bis HP, 238 bis HO
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1998
+- **Année de dernière modification substantielle de la dépense** : 1998
 <!-- /champs -->
 
 ##### 31 02 03 Amortissement dégressif, accordé sur agrément aux biens loués ou mis à disposition par une société, une copropriété ou un groupement non soumis à l'impôt sur les sociétés
 
-<!-- tableau id=p134-t383 pages=134 unite="millions d'euros" -->
+<!-- tableau id=p134-t383 pages=134 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 165 | 205 | 105 |
 <!-- /tableau -->
 
 <!-- champs id=p134-c02 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 39 CA
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1998
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 39 CA
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1998
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 31 02 04 Amortissement exceptionnel égal à 50 % du montant des sommes versées pour la souscription de parts de sociétés d'épargne forestière
 
-<!-- tableau id=p134-t584 pages=134 unite="millions d'euros" -->
+<!-- tableau id=p134-t584 pages=134 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p134-c03 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Forêt
-- **Réf. CGI :** 217 terdecies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2001
-- **Année de dernière modification substantielle de la dépense :** 2001
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Forêt
+- **Réf. CGI** : 217 terdecies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2001
+- **Année de dernière modification substantielle de la dépense** : 2001
 <!-- /champs -->
 
 <!-- p. 135 -->
@@ -7521,23 +8101,25 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 31 02 05 Amortissement exceptionnel égal à 25 % du montant des sommes versées pour la souscription au capital des sociétés d'investissement régional et des sociétés d'investissement pour le développement rural
 
-<!-- tableau id=p135-t181 pages=135 unite="millions d'euros" -->
+<!-- tableau id=p135-t181 pages=135 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 0 | ε | nc |
 <!-- /tableau -->
 
 <!-- champs id=p135-c01 -->
-- **Mission et programme :** Politique des territoires / Aménagement du territoire
-- **Réf. CGI :** 217 quaterdecies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 0
-- **Observations :** Mesure de trésorerie
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2001
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Politique des territoires / Aménagement du territoire
+- **Réf. CGI** : 217 quaterdecies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 0
+- **Observations** : Mesure de trésorerie
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2001
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 136 -->
@@ -7549,64 +8131,70 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 32 01 02 Prise en compte sur une base réduite des résultats provenant d'exploitations situées dans les départements d'outre-mer. Dispositions applicables jusqu'au 31 décembre 2017
 
-<!-- tableau id=p136-t205 pages=136 unite="millions d'euros" -->
+<!-- tableau id=p136-t205 pages=136 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 80 | 85 | 90 |
 <!-- /tableau -->
 
 <!-- champs id=p136-c01 -->
-- **Mission et programme :** Outre-mer / Emploi outre-mer
-- **Réf. CGI :** 217 bis
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2003
-- **Année de dernière modification substantielle de la dépense :** 2003
+- **Mission et programme** : Outre-mer / Emploi outre-mer
+- **Réf. CGI** : 217 bis
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2003
+- **Année de dernière modification substantielle de la dépense** : 2003
 <!-- /champs -->
 
 ##### 32 01 03 Taxation au taux réduit des plus-values à long terme provenant de cession de titres de participation et de certaines parts de FCPR et de SCR, ainsi que, sous certaines conditions, de leurs distributions, et des produits de concession de brevets
 
-<!-- tableau id=p136-t377 pages=136 unite="millions d'euros" -->
+<!-- tableau id=p136-t377 pages=136 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2600 | 3200 | 4000 |
 <!-- /tableau -->
 
 <!-- champs id=p136-c02 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Missions / programmes à titre subsidiaire :** Recherche et enseignement supérieur / Recherche industrielle
-- **Réf. CGI :** 39 terdecies-1, 219-I-a à 219-I-a sexies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 8.600
-- **Chiffrage :** Simulation
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1991
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Missions / programmes à titre subsidiaire** : Recherche et enseignement supérieur / Recherche industrielle
+- **Réf. CGI** : 39 terdecies-1, 219-I-a à 219-I-a sexies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 8.600
+- **Chiffrage** : Simulation
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1991
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 32 01 05 Taxation à un taux réduit des produits de titres de créances négociables sur un marché réglementé, perçus par des organismes sans but lucratif
 
-<!-- tableau id=p136-t596 pages=136 unite="millions d'euros" -->
+<!-- tableau id=p136-t596 pages=136 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p136-c03 -->
-- **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
-- **Missions / programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Prévention de l'exclusion et insertion des personnes vulnérables
-- **Réf. CGI :** 219 bis
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1951
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Sport, jeunesse et vie associative / Jeunesse et vie associative
+- **Missions / programmes à titre subsidiaire** : Solidarité, insertion et égalité des chances / Prévention de l'exclusion et insertion des personnes vulnérables
+- **Réf. CGI** : 219 bis
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1951
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 <!-- p. 137 -->
@@ -7616,63 +8204,69 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 32 01 06 Franchise et décote applicables à l'impôt dû par les organismes sans but lucratif
 
-<!-- tableau id=p137-t181 pages=137 unite="millions d'euros" -->
+<!-- tableau id=p137-t181 pages=137 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p137-c01 -->
-- **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
-- **Missions / programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Prévention de l'exclusion et insertion des personnes vulnérables
-- **Réf. CGI :** 219 bis-II
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1965
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Sport, jeunesse et vie associative / Jeunesse et vie associative
+- **Missions / programmes à titre subsidiaire** : Solidarité, insertion et égalité des chances / Prévention de l'exclusion et insertion des personnes vulnérables
+- **Réf. CGI** : 219 bis-II
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1965
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 ##### 32 01 07 Exonération en matière d'impôt sur les sociétés des revenus patrimoniaux perçus par les fondations reconnues d'utilité publique au titre des activités non lucratives
 
-<!-- tableau id=p137-t382 pages=137 unite="millions d'euros" -->
+<!-- tableau id=p137-t382 pages=137 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 30 | 30 | 30 |
 <!-- /tableau -->
 
 <!-- champs id=p137-c02 -->
-- **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
-- **Réf. CGI :** 219 bis-III
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 1987
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Sport, jeunesse et vie associative / Jeunesse et vie associative
+- **Réf. CGI** : 219 bis-III
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 1987
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 ##### 32 01 08 Taxation à un taux réduit de certains revenus de capitaux mobiliers perçus par les caisses de retraite et de prévoyance
 
-<!-- tableau id=p137-t572 pages=137 unite="millions d'euros" -->
+<!-- tableau id=p137-t572 pages=137 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 2 | 3 |
 <!-- /tableau -->
 
 <!-- champs id=p137-c03 -->
-- **Mission et programme :** Pilotage de l'économie française / Politique économique et de l'emploi
-- **Réf. CGI :** 219 quater
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1968
-- **Année de dernière modification substantielle de la dépense :** 2002
+- **Mission et programme** : Pilotage de l'économie française / Politique économique et de l'emploi
+- **Réf. CGI** : 219 quater
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1968
+- **Année de dernière modification substantielle de la dépense** : 2002
 <!-- /champs -->
 
 <!-- p. 138 -->
@@ -7682,62 +8276,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 32 01 09 Crédit d'impôt à la société créée par les membres du personnel d'une entreprise soumise à l'impôt sur les sociétés, pour reprendre le capital de cette dernière afin d'en assurer la direction. Ces dispositions s'appliquent aux rachats effectués avant le 31 décembre 1991
 
-<!-- tableau id=p138-t181 pages=138 unite="millions d'euros" -->
+<!-- tableau id=p138-t181 pages=138 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p138-c01 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 220 quater, 220 quater A
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 40
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1984
-- **Année de dernière modification substantielle de la dépense :** 1987
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 220 quater, 220 quater A
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 40
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1984
+- **Année de dernière modification substantielle de la dépense** : 1987
 <!-- /champs -->
 
 ##### 32 01 11 Crédit d'impôt pour l'investissement en faveur des sociétés créées dans certaines zones
 
-<!-- tableau id=p138-t390 pages=138 unite="millions d'euros" -->
+<!-- tableau id=p138-t390 pages=138 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | _ |
 <!-- /tableau -->
 
 <!-- champs id=p138-c02 -->
-- **Mission et programme :** Politique des territoires / Aménagement du territoire
-- **Réf. CGI :** 220 septies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 30
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1992
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Politique des territoires / Aménagement du territoire
+- **Réf. CGI** : 220 septies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 30
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1992
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 ##### 32 01 13 Déduction des investissements productifs réalisés dans les départements, territoires et collectivités territoriales d'outre-mer et des souscriptions au capital de sociétés qui réalisent de tels investissements - dispositif applicable jusqu'au 31 décembre 2017
 
-<!-- tableau id=p138-t553 pages=138 unite="millions d'euros" -->
+<!-- tableau id=p138-t553 pages=138 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 140 | 160 | 180 |
 <!-- /tableau -->
 
 <!-- champs id=p138-c03 -->
-- **Mission et programme :** Outre-mer / Conditions de vie outre-mer
-- **Réf. CGI :** 217 undecies, 217 duodecies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1985
-- **Année de dernière modification substantielle de la dépense :** 2003
+- **Mission et programme** : Outre-mer / Conditions de vie outre-mer
+- **Réf. CGI** : 217 undecies, 217 duodecies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1985
+- **Année de dernière modification substantielle de la dépense** : 2003
 <!-- /champs -->
 
 <!-- p. 139 -->
@@ -7747,62 +8347,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 32 01 15 Non-assujetissement à l'impôt sur les sociétés des résultats des activités des associations conventionnées (art L 322-4-16-3 du code du travail) et des associations agréées de services aux personnes (art L 129-1 du code du travail) et taxation au taux réduit des revenus de leur patrimoine foncier, agricole et mobilier
 
-<!-- tableau id=p139-t182 pages=139 unite="millions d'euros" -->
+<!-- tableau id=p139-t182 pages=139 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p139-c01 -->
-- **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
-- **Missions / programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables; Solidarité, insertion et égalité des chances / Handicap et dépendance; Travail et emploi / Accès et retour à l'emploi
-- **Réf. CGI :** 206-5 bis
-- **Bénéficiaires :** Entreprises, Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1987
-- **Année de dernière modification substantielle de la dépense :** 1998
+- **Mission et programme** : Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
+- **Missions / programmes à titre subsidiaire** : Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables; Solidarité, insertion et égalité des chances / Handicap et dépendance; Travail et emploi / Accès et retour à l'emploi
+- **Réf. CGI** : 206-5 bis
+- **Bénéficiaires** : Entreprises, Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1987
+- **Année de dernière modification substantielle de la dépense** : 1998
 <!-- /champs -->
 
 ##### 32 01 16 Franchise d'IS pour les activités lucratives accessoires des associations sans but lucratif lorsque les recettes correspondantes n'excèdent pas 60 000 €
 
-<!-- tableau id=p139-t429 pages=139 unite="millions d'euros" -->
+<!-- tableau id=p139-t429 pages=139 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p139-c02 -->
-- **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
-- **Missions / programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Prévention de l'exclusion et insertion des personnes vulnérables
-- **Réf. CGI :** 206-1 bis
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1948
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Sport, jeunesse et vie associative / Jeunesse et vie associative
+- **Missions / programmes à titre subsidiaire** : Solidarité, insertion et égalité des chances / Prévention de l'exclusion et insertion des personnes vulnérables
+- **Réf. CGI** : 206-1 bis
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1948
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 ##### 32 01 18 Réduction d'impôt sur les sociétés pour les entreprises ayant effectué des versements en faveur de l'achat de Trésors Nationaux et autres biens culturels spécifiques
 
-<!-- tableau id=p139-t600 pages=139 unite="millions d'euros" -->
+<!-- tableau id=p139-t600 pages=139 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 20 | 10 | 20 |
 <!-- /tableau -->
 
 <!-- champs id=p139-c03 -->
-- **Mission et programme :** Culture / Patrimoines
-- **Réf. CGI :** 238 bis-0 A
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 6
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2002
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Culture / Patrimoines
+- **Réf. CGI** : 238 bis-0 A
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 6
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2002
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 <!-- p. 140 -->
@@ -7812,63 +8418,69 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 32 01 19 Détermination du résultat imposable des entreprises de transport maritime en fonction du tonnage de leurs navires
 
-<!-- tableau id=p140-t182 pages=140 unite="millions d'euros" -->
+<!-- tableau id=p140-t182 pages=140 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 160 | 30 | nc |
 <!-- /tableau -->
 
 <!-- champs id=p140-c01 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Sécurité et affaires maritimes
-- **Réf. CGI :** 209-0 B
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2002
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Écologie, développement et aménagement durables / Sécurité et affaires maritimes
+- **Réf. CGI** : 209-0 B
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2002
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 32 01 20 Imposition au taux réduit de 16,5 % de la plus-value nette afférente à la réévaluation des immeubles et des titres de sociétés à prépondérance immobilière, réalisée du 1er janvier 2004 au 31 décembre 2007
 
-<!-- tableau id=p140-t353 pages=140 unite="millions d'euros" -->
+<!-- tableau id=p140-t353 pages=140 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 150 | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p140-c02 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 238 bis JA
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 2003
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 238 bis JA
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 2003
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 ##### 32 01 21 Crédit d'impôt pour dépenses de production d'œuvres cinématographiques
 
-<!-- tableau id=p140-t543 pages=140 unite="millions d'euros" -->
+<!-- tableau id=p140-t543 pages=140 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 40 | 50 | 50 |
 <!-- /tableau -->
 
 <!-- champs id=p140-c03 -->
-- **Mission et programme :** Cinéma, audiovisuel et expression radiophonique locale / Industries cinématographiques
-- **Missions / programmes à titre subsidiaire :** Culture / Création
-- **Réf. CGI :** 220 sexies, 220 F
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Simulation
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2003
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Cinéma, audiovisuel et expression radiophonique locale / Industries cinématographiques
+- **Missions / programmes à titre subsidiaire** : Culture / Création
+- **Réf. CGI** : 220 sexies, 220 F
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Simulation
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2003
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 141 -->
@@ -7878,62 +8490,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 32 01 22 Déduction pour les groupements d'employeurs des sommes inscrites à un compte d'affectation spéciale et destinées à couvrir leur responsabilité solidaire pour le paiement des dettes salariales
 
-<!-- tableau id=p141-t181 pages=141 unite="millions d'euros" -->
+<!-- tableau id=p141-t181 pages=141 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p141-c01 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
-- **Réf. CGI :** 214-1-8°
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Simulation
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
+- **Réf. CGI** : 214-1-8°
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Simulation
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 ##### 32 01 23 Imposition temporaire au taux de 16,5 % de certaines plus-values sur cessions d'immeubles
 
-<!-- tableau id=p141-t372 pages=141 unite="millions d'euros" -->
+<!-- tableau id=p141-t372 pages=141 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 150 | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p141-c02 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 210 E-I et II
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 2004
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 210 E-I et II
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 2004
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 32 01 24 Réduction d'impôt au titre des versements faits au profit d'établissements, d'organismes sans but lucratif de recherche et de petites et moyennes entreprises innovantes
 
-<!-- tableau id=p141-t553 pages=141 unite="millions d'euros" -->
+<!-- tableau id=p141-t553 pages=141 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 10 | _ | _ |
 <!-- /tableau -->
 
 <!-- champs id=p141-c03 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Recherche industrielle
-- **Réf. CGI :** Non codifié par le législateur
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Recherche et enseignement supérieur / Recherche industrielle
+- **Réf. CGI** : Non codifié par le législateur
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 142 -->
@@ -7943,62 +8561,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 32 01 25 Imposition au taux réduit de 16,5 % de la plus-value réalisée lors de la cession de biens immobiliers bâtis ou non bâtis à des bailleurs sociaux réalisée avant le 31 décembre 2008
 
-<!-- tableau id=p142-t182 pages=142 unite="millions d'euros" -->
+<!-- tableau id=p142-t182 pages=142 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 5 | 10 | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p142-c01 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 210 E-III
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2007
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 210 E-III
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2007
 <!-- /champs -->
 
 ##### 32 01 26 Amortissement exceptionnel égal à 50 % de la souscription au capital de société d'approvisionnement en électricité
 
-<!-- tableau id=p142-t362 pages=142 unite="millions d'euros" -->
+<!-- tableau id=p142-t362 pages=142 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p142-c02 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Énergie et matières premières
-- **Réf. CGI :** 217 quindecies, 238 bis HV à HZ
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Écologie, développement et aménagement durables / Énergie et matières premières
+- **Réf. CGI** : 217 quindecies, 238 bis HV à HZ
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 32 01 27 Déduction d'une partie des versements effectués entre le 1er janvier 2006 et le 31 décembre 2007 dans le cadre de souscriptions en numéraire au capital des petites et moyennes entreprises situées dans les ZFU
 
-<!-- tableau id=p142-t543 pages=142 unite="millions d'euros" -->
+<!-- tableau id=p142-t543 pages=142 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | 5 | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p142-c03 -->
-- **Mission et programme :** Ville et logement / Équité sociale et territoriale et soutien
-- **Réf. CGI :** 217 sexdecies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Ville et logement / Équité sociale et territoriale et soutien
+- **Réf. CGI** : 217 sexdecies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 <!-- p. 143 -->
@@ -8008,63 +8632,69 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 32 01 28 Crédit d'impôt pour la production phonographique
 
-<!-- tableau id=p143-t181 pages=143 unite="millions d'euros" -->
+<!-- tableau id=p143-t181 pages=143 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | 2 | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p143-c01 -->
-- **Mission et programme :** Culture / Création
-- **Réf. CGI :** 220 octies, 220 Q, 223 O-1-q
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 10
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Culture / Création
+- **Réf. CGI** : 220 octies, 220 Q, 223 O-1-q
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 10
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 32 01 29 Crédit d'impôt pour dépenses de production d'œuvres audiovisuelles
 
-<!-- tableau id=p143-t334 pages=143 unite="millions d'euros" -->
+<!-- tableau id=p143-t334 pages=143 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 40 | 40 | 40 |
 <!-- /tableau -->
 
 <!-- champs id=p143-c02 -->
-- **Mission et programme :** Cinéma, audiovisuel et expression radiophonique locale / Industries audiovisuelles
-- **Missions / programmes à titre subsidiaire :** Culture / Création
-- **Réf. CGI :** 220 F, 220 sexies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Simulation
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2004
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Cinéma, audiovisuel et expression radiophonique locale / Industries audiovisuelles
+- **Missions / programmes à titre subsidiaire** : Culture / Création
+- **Réf. CGI** : 220 F, 220 sexies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Simulation
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2004
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 ##### 32 01 30 Réduction d'impôt en faveur des PME de croissance
 
-<!-- tableau id=p143-t515 pages=143 unite="millions d'euros" -->
+<!-- tableau id=p143-t515 pages=143 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | 25 | 30 |
 <!-- /tableau -->
 
 <!-- champs id=p143-c03 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 220 decies, 220 S, 223 O-1-s
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 350
-- **Chiffrage :** Simulation
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 220 decies, 220 S, 223 O-1-s
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 350
+- **Chiffrage** : Simulation
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 <!-- p. 144 -->
@@ -8074,63 +8704,69 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 32 01 31 Réduction d'impôt en faveur des sociétés de presse
 
-<!-- tableau id=p144-t181 pages=144 unite="millions d'euros" -->
+<!-- tableau id=p144-t181 pages=144 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | ε | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p144-c01 -->
-- **Mission et programme :** Médias / Presse
-- **Réf. CGI :** 220 undecies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Médias / Presse
+- **Réf. CGI** : 220 undecies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 32 01 32 Réserve spéciale de solvabilité constituée par les mutuelles et unions régies par le Code de la mutualité et les institutions de prévoyance régies par les dispositions du Code de la sécurité sociale ou du Code rural à hauteur d'une fraction dégressive de leur résultat imposable des exercices ouverts entre 2008 et 2013
 
-<!-- tableau id=p144-t334 pages=144 unite="millions d'euros" -->
+<!-- tableau id=p144-t334 pages=144 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | _ | ε |
 <!-- /tableau -->
 
 <!-- champs id=p144-c02 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Protection maladie
-- **Réf. CGI :** 217 septdecies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Observations :** Mesure de trésorerie
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Protection maladie
+- **Réf. CGI** : 217 septdecies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Observations** : Mesure de trésorerie
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 32 01 33 Crédit d'impôt en faveur des distributeurs audiovisuels
 
-<!-- tableau id=p144-t555 pages=144 unite="millions d'euros" -->
+<!-- tableau id=p144-t555 pages=144 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p144-c03 -->
-- **Mission et programme :** Cinéma, audiovisuel et expression radiophonique locale / Industries audiovisuelles
-- **Réf. CGI :** 220 duodecies, 220 W
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Cinéma, audiovisuel et expression radiophonique locale / Industries audiovisuelles
+- **Réf. CGI** : 220 duodecies, 220 W
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 <!-- p. 145 -->
@@ -8140,63 +8776,69 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 32 01 34 Crédit d'impôt pour le rachat des entreprises par les salariés
 
-<!-- tableau id=p145-t181 pages=145 unite="millions d'euros" -->
+<!-- tableau id=p145-t181 pages=145 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | ε | 2 |
 <!-- /tableau -->
 
 <!-- champs id=p145-c01 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 220 nonies, 220 R, 223 O-1-r
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 220 nonies, 220 R, 223 O-1-r
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 32 01 35 Crédit d'impôt pour les entreprises de création de jeux vidéos
 
-<!-- tableau id=p145-t352 pages=145 unite="millions d'euros" -->
+<!-- tableau id=p145-t352 pages=145 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | ε | 15 |
 <!-- /tableau -->
 
 <!-- champs id=p145-c02 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Missions / programmes à titre subsidiaire :** Culture / Création
-- **Réf. CGI :** 244 quater S, 220 X, 223 O-1-w
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 10
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2007
-- **Année de dernière modification substantielle de la dépense :** 2007
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Missions / programmes à titre subsidiaire** : Culture / Création
+- **Réf. CGI** : 244 quater S, 220 X, 223 O-1-w
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 10
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2007
+- **Année de dernière modification substantielle de la dépense** : 2007
 <!-- /champs -->
 
 ##### 32 01 37 Imposition au taux réduit de 16,5% des plus-values déclarées par les SEM lors de la cession d'immeubles réalisée avant le 31 décembre 2010 si les sommes sont employées dans un délai de 3 ans dans des logements locatifs sociaux (construction, acquisition, réhabilitation)
 
-<!-- tableau id=p145-t552 pages=145 unite="millions d'euros" -->
+<!-- tableau id=p145-t552 pages=145 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | 5 | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p145-c03 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 210 E-IV et V
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Simulation
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 210 E-IV et V
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Simulation
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 <!-- p. 146 -->
@@ -8208,22 +8850,24 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 33 01 03 Régime du bénéfice mondial ou consolidé. Application sur agrément, de l'impôt sur les sociétés de l'ensemble des résultats des exploitations françaises et étrangères sous déduction des prélèvements étrangers
 
-<!-- tableau id=p146-t205 pages=146 unite="millions d'euros" -->
+<!-- tableau id=p146-t205 pages=146 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 620 | 620 | 620 |
 <!-- /tableau -->
 
 <!-- champs id=p146-c01 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 209 quinquies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 7
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1965
-- **Année de dernière modification substantielle de la dépense :** 1965
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 209 quinquies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 7
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1965
+- **Année de dernière modification substantielle de la dépense** : 1965
 <!-- /champs -->
 
 <!-- p. 147 -->
@@ -8235,22 +8879,24 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 35 01 01 Exonération de contribution sur les revenus locatifs pour les loyers inférieurs à un certain plafond
 
-<!-- tableau id=p147-t205 pages=147 unite="millions d'euros" -->
+<!-- tableau id=p147-t205 pages=147 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | 5 | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p147-c01 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 234 nonies-III
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 234 nonies-III
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 148 -->
@@ -8265,60 +8911,66 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 40 01 01 Exonération des biens professionnels
 
-<!-- tableau id=p148-t218 pages=148 unite="millions d'euros" -->
+<!-- tableau id=p148-t218 pages=148 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p148-c01 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 885 A, 885 N à 885 R
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1981
-- **Année de dernière modification substantielle de la dépense :** 1999
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 885 A, 885 N à 885 R
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1981
+- **Année de dernière modification substantielle de la dépense** : 1999
 <!-- /champs -->
 
 ##### 40 01 07 Exonération des placements financiers des personnes physiques qui n'ont pas en France de domicile fiscal
 
-<!-- tableau id=p148-t369 pages=148 unite="millions d'euros" -->
+<!-- tableau id=p148-t369 pages=148 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 80 | 80 | 80 |
 <!-- /tableau -->
 
 <!-- champs id=p148-c02 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne
-- **Réf. CGI :** 885 L
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 5.220
-- **Chiffrage :** Simulation
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1981
-- **Année de dernière modification substantielle de la dépense :** 1998
+- **Mission et programme** : Engagements financiers de l’État / Épargne
+- **Réf. CGI** : 885 L
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 5.220
+- **Chiffrage** : Simulation
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1981
+- **Année de dernière modification substantielle de la dépense** : 1998
 <!-- /champs -->
 
 ##### 40 01 08 Exonération partielle des bois et forêts et des parts d'intérêts détenues dans un groupement forestier, des biens ruraux loués par bail à long terme et des parts de GFA
 
-<!-- tableau id=p148-t531 pages=148 unite="millions d'euros" -->
+<!-- tableau id=p148-t531 pages=148 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 40 | 40 | 35 |
 <!-- /tableau -->
 
 <!-- champs id=p148-c03 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Forêt
-- **Réf. CGI :** 885 D, 885 H
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 55.700
-- **Chiffrage :** Simulation
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1981
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Forêt
+- **Réf. CGI** : 885 D, 885 H
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 55.700
+- **Chiffrage** : Simulation
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1981
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 <!-- p. 149 -->
@@ -8328,60 +8980,66 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 40 01 09 Exonération des objets d'antiquité, d'art ou de collection, des droits de propriété littéraire et artistique et des droits de propriété industrielle pour leur inventeur
 
-<!-- tableau id=p149-t182 pages=149 unite="millions d'euros" -->
+<!-- tableau id=p149-t182 pages=149 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p149-c01 -->
-- **Mission et programme :** Culture / Patrimoines
-- **Réf. CGI :** 885 I
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1981
-- **Année de dernière modification substantielle de la dépense :** 1999
+- **Mission et programme** : Culture / Patrimoines
+- **Réf. CGI** : 885 I
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1981
+- **Année de dernière modification substantielle de la dépense** : 1999
 <!-- /champs -->
 
 ##### 40 01 10 Exonération des titres reçus en contrepartie de la souscription au capital de certaines petites et moyennes entreprises
 
-<!-- tableau id=p149-t334 pages=149 unite="millions d'euros" -->
+<!-- tableau id=p149-t334 pages=149 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
 <!-- champs id=p149-c02 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 885 I ter
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 1.860
-- **Chiffrage :** Simulation
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2003
-- **Année de dernière modification substantielle de la dépense :** 2007
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 885 I ter
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 1.860
+- **Chiffrage** : Simulation
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2003
+- **Année de dernière modification substantielle de la dépense** : 2007
 <!-- /champs -->
 
 ##### 40 01 11 Exonération partielle des parts ou actions de sociétés objets d'un engagement collectif de conservation
 
-<!-- tableau id=p149-t514 pages=149 unite="millions d'euros" -->
+<!-- tableau id=p149-t514 pages=149 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 80 | 75 | 75 |
 <!-- /tableau -->
 
 <!-- champs id=p149-c03 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 885 I bis
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 8.700
-- **Chiffrage :** Simulation
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2003
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 885 I bis
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 8.700
+- **Chiffrage** : Simulation
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2003
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 <!-- p. 150 -->
@@ -8391,63 +9049,69 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 40 01 12 Exonération partielle des titres détenus par les salariés et mandataires sociaux
 
-<!-- tableau id=p150-t182 pages=150 unite="millions d'euros" -->
+<!-- tableau id=p150-t182 pages=150 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 25 | 25 | 25 |
 <!-- /tableau -->
 
 <!-- champs id=p150-c01 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 885 I quater
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 8.200
-- **Chiffrage :** Simulation
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 885 I quater
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 8.200
+- **Chiffrage** : Simulation
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 #### Réductions des droits
 
 ##### 40 02 01 Réduction de droits en raison du nombre d'enfants du déclarant
 
-<!-- tableau id=p150-t370 pages=150 unite="millions d'euros" -->
+<!-- tableau id=p150-t370 pages=150 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
 <!-- champs id=p150-c02 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables
-- **Réf. CGI :** 885 V
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 77.000
-- **Chiffrage :** Simulation
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1988
-- **Année de dernière modification substantielle de la dépense :** 2002
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables
+- **Réf. CGI** : 885 V
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 77.000
+- **Chiffrage** : Simulation
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1988
+- **Année de dernière modification substantielle de la dépense** : 2002
 <!-- /champs -->
 
 ##### 40 02 02 Réduction d'impôt au titre des investissements au capital des PME
 
-<!-- tableau id=p150-t532 pages=150 unite="millions d'euros" -->
+<!-- tableau id=p150-t532 pages=150 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | _ | 380 |
 <!-- /tableau -->
 
 <!-- champs id=p150-c03 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 885-0 V bis-I, II et IV
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :**
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 885-0 V bis-I, II et IV
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** :
 <!-- /champs -->
 
 <!-- p. 151 -->
@@ -8457,44 +9121,48 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 40 02 03 Réduction d'impôt au titre de certains dons
 
-<!-- tableau id=p151-t182 pages=151 unite="millions d'euros" -->
+<!-- tableau id=p151-t182 pages=151 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | _ | 160 |
 <!-- /tableau -->
 
 <!-- champs id=p151-c01 -->
-- **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
-- **Missions / programmes à titre subsidiaire :** Recherche et enseignement supérieur / Formations supérieures et recherche universitaire; Recherche et enseignement supérieur / Recherches scientifiques et technologiques pluridisciplinaires; Solidarité, insertion et égalité des chances / Handicap et dépendance; Travail et emploi / Accès et retour à l'emploi
-- **Réf. CGI :** 885-0 V bis A-I, II, IV et V
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2007
+- **Mission et programme** : Sport, jeunesse et vie associative / Jeunesse et vie associative
+- **Missions / programmes à titre subsidiaire** : Recherche et enseignement supérieur / Formations supérieures et recherche universitaire; Recherche et enseignement supérieur / Recherches scientifiques et technologiques pluridisciplinaires; Solidarité, insertion et égalité des chances / Handicap et dépendance; Travail et emploi / Accès et retour à l'emploi
+- **Réf. CGI** : 885-0 V bis A-I, II, IV et V
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2007
 <!-- /champs -->
 
 #### Dispositions diverses
 
 ##### 40 03 01 Prise en compte des stocks de vins et d'alcools pour leur valeur comptable
 
-<!-- tableau id=p151-t408 pages=151 unite="millions d'euros" -->
+<!-- tableau id=p151-t408 pages=151 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p151-c02 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
-- **Réf. CGI :** 885 T
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1981
-- **Année de dernière modification substantielle de la dépense :** 1988
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
+- **Réf. CGI** : 885 T
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1981
+- **Année de dernière modification substantielle de la dépense** : 1988
 <!-- /champs -->
 
 <!-- p. 152 -->
@@ -8508,44 +9176,48 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 41 01 01 Exonération sous conditions des rémunérations versées par les particuliers aux salariés à domicile et aux assistantes maternelles
 
-<!-- tableau id=p152-t218 pages=152 unite="millions d'euros" -->
+<!-- tableau id=p152-t218 pages=152 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 25 | 25 | 25 |
 <!-- /tableau -->
 
 <!-- champs id=p152-c01 -->
-- **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
-- **Missions / programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables; Solidarité, insertion et égalité des chances / Égalité entre les hommes et les femmes; Solidarité, insertion et égalité des chances / Handicap et dépendance
-- **Réf. CGI :** 231 bis P
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1994
-- **Année de dernière modification substantielle de la dépense :** 1994
+- **Mission et programme** : Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
+- **Missions / programmes à titre subsidiaire** : Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables; Solidarité, insertion et égalité des chances / Égalité entre les hommes et les femmes; Solidarité, insertion et égalité des chances / Handicap et dépendance
+- **Réf. CGI** : 231 bis P
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1994
+- **Année de dernière modification substantielle de la dépense** : 1994
 <!-- /champs -->
 
 ##### 41 01 02 Exonération de la taxe sur les salaires afférente au personnel des cantines
 
-<!-- tableau id=p152-t446 pages=152 unite="millions d'euros" -->
+<!-- tableau id=p152-t446 pages=152 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p152-c02 -->
-- **Mission et programme :** Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail
-- **Missions / programmes à titre subsidiaire :** Enseignement scolaire / Vie de l’élève; Recherche et enseignement supérieur / Vie étudiante
-- **Réf. CGI :** DA
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 20.000
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1969
-- **Année de dernière modification substantielle de la dépense :** 2001
+- **Mission et programme** : Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail
+- **Missions / programmes à titre subsidiaire** : Enseignement scolaire / Vie de l’élève; Recherche et enseignement supérieur / Vie étudiante
+- **Réf. CGI** : DA
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 20.000
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1969
+- **Année de dernière modification substantielle de la dépense** : 2001
 <!-- /champs -->
 
 <!-- p. 153 -->
@@ -8555,63 +9227,69 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 41 01 03 Exonération de certains employeurs agricoles
 
-<!-- tableau id=p153-t182 pages=153 unite="millions d'euros" -->
+<!-- tableau id=p153-t182 pages=153 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
 <!-- champs id=p153-c01 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
-- **Réf. CGI :** 231-3-a
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1948
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
+- **Réf. CGI** : 231-3-a
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1948
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 ##### 41 01 04 Exonération des sommes versées aux salariés au titre de la participation, de l'intéressement et de l'abondement aux plans d'épargne salariale
 
-<!-- tableau id=p153-t353 pages=153 unite="millions d'euros" -->
+<!-- tableau id=p153-t353 pages=153 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p153-c02 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne
-- **Réf. CGI :** 231-1
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1978
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Engagements financiers de l’État / Épargne
+- **Réf. CGI** : 231-1
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1978
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 ##### 41 01 05 Exonération des rémunérations versées au personnel recruté pour les manifestations annuelles de bienfaisance exonérées de TVA
 
-<!-- tableau id=p153-t524 pages=153 unite="millions d'euros" -->
+<!-- tableau id=p153-t524 pages=153 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p153-c03 -->
-- **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
-- **Missions / programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Prévention de l'exclusion et insertion des personnes vulnérables
-- **Réf. CGI :** 231 bis L
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1982
-- **Année de dernière modification substantielle de la dépense :** 1982
+- **Mission et programme** : Sport, jeunesse et vie associative / Jeunesse et vie associative
+- **Missions / programmes à titre subsidiaire** : Solidarité, insertion et égalité des chances / Prévention de l'exclusion et insertion des personnes vulnérables
+- **Réf. CGI** : 231 bis L
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1982
+- **Année de dernière modification substantielle de la dépense** : 1982
 <!-- /champs -->
 
 <!-- p. 154 -->
@@ -8621,62 +9299,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 41 01 08 Exonération de taxe sur les salaires de l'aide versée, soit par le comité d'entreprise soit directement par l'entreprise à défaut de celui-ci, pour les emplois de service aux particuliers
 
-<!-- tableau id=p154-t181 pages=154 unite="millions d'euros" -->
+<!-- tableau id=p154-t181 pages=154 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p154-c01 -->
-- **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
-- **Réf. CGI :** 231-1
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1952
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
+- **Réf. CGI** : 231-1
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1952
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 ##### 41 01 09 Exonération de la participation des employeurs au financement des titres-restaurant
 
-<!-- tableau id=p154-t363 pages=154 unite="millions d'euros" -->
+<!-- tableau id=p154-t363 pages=154 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p154-c02 -->
-- **Mission et programme :** Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail
-- **Réf. CGI :** 231-1
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1948
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail
+- **Réf. CGI** : 231-1
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1948
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 ##### 41 01 10 Exonération de la contribution patronale au financement des chèques-vacances
 
-<!-- tableau id=p154-t543 pages=154 unite="millions d'euros" -->
+<!-- tableau id=p154-t543 pages=154 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p154-c03 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 231-1
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 22.000
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1978
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 231-1
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 22.000
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1978
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 <!-- p. 155 -->
@@ -8686,60 +9370,66 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 41 01 11 Exonération partielle de la prise en charge par l'employeur des frais de transport entre le domicile et le lieu de travail
 
-<!-- tableau id=p155-t182 pages=155 unite="millions d'euros" -->
+<!-- tableau id=p155-t182 pages=155 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p155-c01 -->
-- **Mission et programme :** Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail
-- **Réf. CGI :** 231-1, DA : DB5L1321
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1948
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail
+- **Réf. CGI** : 231-1, DA : DB5L1321
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1948
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 41 01 12 Exonération des rémunérations versées dans le cadre des contrats emploi-solidarité, emploi-consolidé, emploi-jeune, des contrats d'avenir, d'accompagnement dans l'emploi et de celles versées dans le cadre des contrats d'insertion par l'activité conclu avec les personnes titulaires dans les départements d'Outre-mer du revenu minimum d'insertion
 
-<!-- tableau id=p155-t362 pages=155 unite="millions d'euros" -->
+<!-- tableau id=p155-t362 pages=155 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p155-c02 -->
-- **Mission et programme :** Outre-mer / Emploi outre-mer
-- **Réf. CGI :** 231 bis N
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1997
-- **Année de dernière modification substantielle de la dépense :** 2002
+- **Mission et programme** : Outre-mer / Emploi outre-mer
+- **Réf. CGI** : 231 bis N
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1997
+- **Année de dernière modification substantielle de la dépense** : 2002
 <!-- /champs -->
 
 ##### 41 01 13 Exonération des rémunérations des enseignants des centres de formation des apprentis
 
-<!-- tableau id=p155-t534 pages=155 unite="millions d'euros" -->
+<!-- tableau id=p155-t534 pages=155 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 3 | 3 | 3 |
 <!-- /tableau -->
 
 <!-- champs id=p155-c03 -->
-- **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
-- **Réf. CGI :** 231 bis R
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
+- **Réf. CGI** : 231 bis R
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 156 -->
@@ -8749,45 +9439,49 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 41 01 14 Exonération des établissements d'enseignement supérieurs visés au livre VII du code de l'éducation qui organisent des formations conduisant à la délivrance au nom de l'Etat d'un diplôme sanctionnant cinq années d'étude après le baccalauréat
 
-<!-- tableau id=p156-t182 pages=156 unite="millions d'euros" -->
+<!-- tableau id=p156-t182 pages=156 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | _ | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p156-c01 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Formations supérieures et recherche universitaire
-- **Missions / programmes à titre subsidiaire :** Recherche et enseignement supérieur / Recherche industrielle
-- **Réf. CGI :** 231-1
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 500
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Recherche et enseignement supérieur / Formations supérieures et recherche universitaire
+- **Missions / programmes à titre subsidiaire** : Recherche et enseignement supérieur / Recherche industrielle
+- **Réf. CGI** : 231-1
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 500
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 #### Dispositions diverses
 
 ##### 41 02 02 Abattement sur la taxe sur les salaires due par les associations, les syndicats et les mutuelles régies par le code de la mutualité qui emploient moins de 30 salariés
 
-<!-- tableau id=p156-t409 pages=156 unite="millions d'euros" -->
+<!-- tableau id=p156-t409 pages=156 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 15 | 15 | 15 |
 <!-- /tableau -->
 
 <!-- champs id=p156-c02 -->
-- **Mission et programme :** Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail
-- **Réf. CGI :** 1679-A
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1982
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail
+- **Réf. CGI** : 1679-A
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1982
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 <!-- p. 157 -->
@@ -8799,62 +9493,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 42 01 05 Exonération de l'imposition forfaitaire annuelle des associations qui participent à l'animation de la vie sociale locale, des centres de gestion et associations agréés et des groupements d'employeurs
 
-<!-- tableau id=p157-t205 pages=157 unite="millions d'euros" -->
+<!-- tableau id=p157-t205 pages=157 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p157-c01 -->
-- **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
-- **Missions / programmes à titre subsidiaire :** Gestion des finances publiques et des ressources humaines / Gestion fiscale et financière de l'État et du secteur public local; Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
-- **Réf. CGI :** 223 octies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1980
-- **Année de dernière modification substantielle de la dépense :** 1996
+- **Mission et programme** : Sport, jeunesse et vie associative / Jeunesse et vie associative
+- **Missions / programmes à titre subsidiaire** : Gestion des finances publiques et des ressources humaines / Gestion fiscale et financière de l'État et du secteur public local; Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
+- **Réf. CGI** : 223 octies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1980
+- **Année de dernière modification substantielle de la dépense** : 1996
 <!-- /champs -->
 
 ##### 42 01 06 Exonération de l'imposition forfaitaire annuelle des sociétés exonérées d'impôt sur les sociétés qui exercent la totalité de leur activité dans les zones franches urbaines ou en Corse
 
-<!-- tableau id=p157-t414 pages=157 unite="millions d'euros" -->
+<!-- tableau id=p157-t414 pages=157 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p157-c02 -->
-- **Mission et programme :** Ville et logement / Équité sociale et territoriale et soutien
-- **Missions / programmes à titre subsidiaire :** Politique des territoires / Aménagement du territoire
-- **Réf. CGI :** 223 nonies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1983
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Ville et logement / Équité sociale et territoriale et soutien
+- **Missions / programmes à titre subsidiaire** : Politique des territoires / Aménagement du territoire
+- **Réf. CGI** : 223 nonies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1983
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 ##### 42 01 07 Exonération de l'imposition forfaitaire annuelle pour les entreprises nouvelles exonérées d'impôt sur les sociétés, certaines sociétés pour leurs trois premières années d'activité et les sociétés en liquidation judiciaire
 
-<!-- tableau id=p157-t605 pages=157 unite="millions d'euros" -->
+<!-- tableau id=p157-t605 pages=157 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 100 | 100 | 100 |
 <!-- /tableau -->
 
 <!-- champs id=p157-c03 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 223 nonies, 223 septies avant dernier et dernier alinéas
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1985
-- **Année de dernière modification substantielle de la dépense :** 2003
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 223 nonies, 223 septies avant dernier et dernier alinéas
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1985
+- **Année de dernière modification substantielle de la dépense** : 2003
 <!-- /champs -->
 
 <!-- p. 158 -->
@@ -8866,22 +9566,24 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 43 01 01 Crédit d'impôt attaché aux dividendes de source française transféré aux non-résidents
 
-<!-- tableau id=p158-t205 pages=158 unite="millions d'euros" -->
+<!-- tableau id=p158-t205 pages=158 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 3 | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p158-c01 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** conventions internationales
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2003
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : conventions internationales
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2003
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 <!-- p. 159 -->
@@ -8894,42 +9596,46 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 50 01 01 Exonération de droits d'enregistrement et de timbre des sociétés coopératives agricoles de céréales, d'insémination artificielle et d'utilisation de matériel agricole
 
-<!-- tableau id=p159-t205 pages=159 unite="millions d'euros" -->
+<!-- tableau id=p159-t205 pages=159 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p159-c01 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
-- **Réf. CGI :** 1030, 1031
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 280
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1936
-- **Année de dernière modification substantielle de la dépense :** 1982
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
+- **Réf. CGI** : 1030, 1031
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 280
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1936
+- **Année de dernière modification substantielle de la dépense** : 1982
 <!-- /champs -->
 
 ##### 50 01 02 Réduction de 50% des tarifs des droits d'enregistrement et de timbre en Guyane
 
-<!-- tableau id=p159-t386 pages=159 unite="millions d'euros" -->
+<!-- tableau id=p159-t386 pages=159 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
 <!-- champs id=p159-c02 -->
-- **Mission et programme :** Outre-mer / Conditions de vie outre-mer
-- **Réf. CGI :** 1043 A
-- **Bénéficiaires :** Entreprises, Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1998
-- **Année de dernière modification substantielle de la dépense :** 1999
+- **Mission et programme** : Outre-mer / Conditions de vie outre-mer
+- **Réf. CGI** : 1043 A
+- **Bénéficiaires** : Entreprises, Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1998
+- **Année de dernière modification substantielle de la dépense** : 1999
 <!-- /champs -->
 
 <!-- p. 160 -->
@@ -8941,22 +9647,24 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 51 01 01 Exonération des mutations à titre gratuit ou onéreux portant sur des oeuvres d'art, livres, objets de collection ou documents de haute valeur artistique ou historique et agréés, dont le nouveau propriétaire fait don à l'Etat
 
-<!-- tableau id=p160-t205 pages=160 unite="millions d'euros" -->
+<!-- tableau id=p160-t205 pages=160 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 0 | 0 | 0 |
 <!-- /tableau -->
 
 <!-- champs id=p160-c01 -->
-- **Mission et programme :** Culture / Patrimoines
-- **Réf. CGI :** 1131
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 0
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1968
-- **Année de dernière modification substantielle de la dépense :** 1968
+- **Mission et programme** : Culture / Patrimoines
+- **Réf. CGI** : 1131
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 0
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1968
+- **Année de dernière modification substantielle de la dépense** : 1968
 <!-- /champs -->
 
 <!-- p. 161 -->
@@ -8970,59 +9678,65 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 52 01 04 Exonération des mutations en faveur de certaines collectivités locales, de certains organismes ou établissements publics ou d'utilité publique
 
-<!-- tableau id=p161-t218 pages=161 unite="millions d'euros" -->
+<!-- tableau id=p161-t218 pages=161 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p161-c01 -->
-- **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
-- **Missions / programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Prévention de l'exclusion et insertion des personnes vulnérables
-- **Réf. CGI :** 794, 795-2°, 4°, 5° et 11°
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1923
-- **Année de dernière modification substantielle de la dépense :** 2003
+- **Mission et programme** : Sport, jeunesse et vie associative / Jeunesse et vie associative
+- **Missions / programmes à titre subsidiaire** : Solidarité, insertion et égalité des chances / Prévention de l'exclusion et insertion des personnes vulnérables
+- **Réf. CGI** : 794, 795-2°, 4°, 5° et 11°
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1923
+- **Année de dernière modification substantielle de la dépense** : 2003
 <!-- /champs -->
 
 ##### 52 01 05 Exonération des monuments historiques classés ou inscrits et des parts de SCI familiales détenant des biens de cette nature
 
-<!-- tableau id=p161-t388 pages=161 unite="millions d'euros" -->
+<!-- tableau id=p161-t388 pages=161 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 0 | ε | nc |
 <!-- /tableau -->
 
 <!-- champs id=p161-c02 -->
-- **Mission et programme :** Culture / Patrimoines
-- **Réf. CGI :** 795 A
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 0
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1988
-- **Année de dernière modification substantielle de la dépense :** 2002
+- **Mission et programme** : Culture / Patrimoines
+- **Réf. CGI** : 795 A
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 0
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1988
+- **Année de dernière modification substantielle de la dépense** : 2002
 <!-- /champs -->
 
 ##### 52 01 07 Exonération sous certaines conditions et dans certaines limites des immeubles neufs acquis entre le 1er juin 1993 et le 31 décembre 1994 ou entre le 1er août et le 31 décembre 1995, et des immeubles anciens acquis entre le 1er août 1995 et le 31 décembre 1996
 
-<!-- tableau id=p161-t550 pages=161 unite="millions d'euros" -->
+<!-- tableau id=p161-t550 pages=161 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p161-c03 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 793-2-4° à 6°, 793 ter
-- **Bénéficiaires :** Entreprises, Ménages
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1993
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 793-2-4° à 6°, 793 ter
+- **Bénéficiaires** : Entreprises, Ménages
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1993
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 <!-- p. 162 -->
@@ -9032,60 +9746,66 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 52 01 08 Exonération de droits de mutation pour les successions des victimes d'opérations militaires ou d'actes de terrorisme
 
-<!-- tableau id=p162-t182 pages=162 unite="millions d'euros" -->
+<!-- tableau id=p162-t182 pages=162 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p162-c01 -->
-- **Mission et programme :** Anciens combattants, mémoire et liens avec la nation / Mémoire, reconnaissance et réparation en faveur du monde combattant
-- **Réf. CGI :** 796-I-1° à 7°
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1939
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Anciens combattants, mémoire et liens avec la nation / Mémoire, reconnaissance et réparation en faveur du monde combattant
+- **Réf. CGI** : 796-I-1° à 7°
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1939
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 ##### 52 01 09 Exonération partielle de droits de mutation des bois et forêts, des parts d'intérêts détenues dans un groupement forestier, des biens ruraux loués par bail à long terme, des parts de GFA et de la fraction des parts de groupements forestiers ruraux représentative de biens de nature forestière et celle représentative de biens de nature agricole
 
-<!-- tableau id=p162-t343 pages=162 unite="millions d'euros" -->
+<!-- tableau id=p162-t343 pages=162 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 30 | 30 | 30 |
 <!-- /tableau -->
 
 <!-- champs id=p162-c02 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Forêt
-- **Réf. CGI :** 793-1-3° et 4°, 793-2-2° et 3°, 848 bis
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Simulation
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 1963
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Forêt
+- **Réf. CGI** : 793-1-3° et 4°, 793-2-2° et 3°, 848 bis
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Simulation
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 1963
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 52 01 10 Exonération partielle, sous certaines conditions, de droits de mutation à titre gratuit lors de la transmission d'entreprises exploitées sous la forme individuelle ou détenues sous forme sociale
 
-<!-- tableau id=p162-t534 pages=162 unite="millions d'euros" -->
+<!-- tableau id=p162-t534 pages=162 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 20 | 20 | 20 |
 <!-- /tableau -->
 
 <!-- champs id=p162-c03 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 787 B, 787 C
-- **Bénéficiaires :** Entreprises, Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1999
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 787 B, 787 C
+- **Bénéficiaires** : Entreprises, Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1999
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 <!-- p. 163 -->
@@ -9095,63 +9815,69 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 52 01 11 Exonération des dons et legs consentis à des associations d'utilité publique de protection de l'environnement et de la défense des animaux
 
-<!-- tableau id=p163-t181 pages=163 unite="millions d'euros" -->
+<!-- tableau id=p163-t181 pages=163 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p163-c01 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Protection de l'environnement et prévention des risques
-- **Réf. CGI :** 795
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1923
-- **Année de dernière modification substantielle de la dépense :** 1999
+- **Mission et programme** : Écologie, développement et aménagement durables / Protection de l'environnement et prévention des risques
+- **Réf. CGI** : 795
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1923
+- **Année de dernière modification substantielle de la dépense** : 1999
 <!-- /champs -->
 
 ##### 52 01 12 Exonération temporaire des mutations par décès portant sur des immeubles et des droits immobiliers situés en Corse
 
-<!-- tableau id=p163-t353 pages=163 unite="millions d'euros" -->
+<!-- tableau id=p163-t353 pages=163 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
 <!-- champs id=p163-c02 -->
-- **Mission et programme :** Politique des territoires / Aménagement du territoire
-- **Réf. CGI :** 1135 bis
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2002
-- **Année de dernière modification substantielle de la dépense :** 2002
+- **Mission et programme** : Politique des territoires / Aménagement du territoire
+- **Réf. CGI** : 1135 bis
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2002
+- **Année de dernière modification substantielle de la dépense** : 2002
 <!-- /champs -->
 
 ##### 52 01 14 Abattement sur la part nette de l'héritier à concurrence du montant des dons effectués au profit de fondations, de certaines associations, de certains organismes reconnus d'utilité publique, des organismes mentionnés à l'article 794 du C.G.I., de l'Etat et de ses établissements publics
 
-<!-- tableau id=p163-t515 pages=163 unite="millions d'euros" -->
+<!-- tableau id=p163-t515 pages=163 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p163-c03 -->
-- **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
-- **Missions / programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Prévention de l'exclusion et insertion des personnes vulnérables
-- **Réf. CGI :** 788-III
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1959
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Sport, jeunesse et vie associative / Jeunesse et vie associative
+- **Missions / programmes à titre subsidiaire** : Solidarité, insertion et égalité des chances / Prévention de l'exclusion et insertion des personnes vulnérables
+- **Réf. CGI** : 788-III
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1959
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 <!-- p. 164 -->
@@ -9161,62 +9887,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 52 01 15 Exonération totale des dons de sommes d'argent dans la limite de 30 000 € consentis au profit d'un enfant ou d'un petit enfant entre le 1er juin 2004 et le 31 décembre 2005
 
-<!-- tableau id=p164-t182 pages=164 unite="millions d'euros" -->
+<!-- tableau id=p164-t182 pages=164 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 50 | _ | _ |
 <!-- /tableau -->
 
 <!-- champs id=p164-c01 -->
-- **Mission et programme :** Pilotage de l'économie française / Politique économique et de l'emploi
-- **Réf. CGI :** Non codifié par le législateur
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 160.000
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2004
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Pilotage de l'économie française / Politique économique et de l'emploi
+- **Réf. CGI** : Non codifié par le législateur
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 160.000
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2004
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 ##### 52 01 16 Exonération de droits de mutation des successions des sapeurs-pompiers décédés en opération de secours
 
-<!-- tableau id=p164-t362 pages=164 unite="millions d'euros" -->
+<!-- tableau id=p164-t362 pages=164 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p164-c02 -->
-- **Mission et programme :** Sécurité civile / Intervention des services opérationnels
-- **Réf. CGI :** 796-I-8°
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2004
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Sécurité civile / Intervention des services opérationnels
+- **Réf. CGI** : 796-I-8°
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2004
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 ##### 52 01 17 Exonération totale dans la limite de 30 000 € des dons de sommes d'argent consentis entre le 1er janvier 2006 et le 31 décembre 2010 au profit d'un membre de la famille pour la création ou la reprise d'une entreprise
 
-<!-- tableau id=p164-t524 pages=164 unite="millions d'euros" -->
+<!-- tableau id=p164-t524 pages=164 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p164-c03 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 790 A bis
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 300
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 790 A bis
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 300
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 165 -->
@@ -9226,60 +9958,66 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 52 01 18 Exonération, sous certaines conditions, de droits de mutation à titre gratuit, à concurrence des trois quarts de leur montant, en faveur des successions et donations intéressant les propriétés non bâties qui ne sont pas de nature de bois et forêts et situées dans les sites NATURA 2000, les zones centrales des parcs nationaux, les réserves naturelles, les sites classés et les espaces naturels remarquables du littoral
 
-<!-- tableau id=p165-t182 pages=165 unite="millions d'euros" -->
+<!-- tableau id=p165-t182 pages=165 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
 <!-- champs id=p165-c01 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Protection de l'environnement et prévention des risques
-- **Réf. CGI :** 793-2-7°
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Écologie, développement et aménagement durables / Protection de l'environnement et prévention des risques
+- **Réf. CGI** : 793-2-7°
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 52 01 19 Exonération permanente des dons en numéraire effectués par des personnes de moins de 65 ans dans la limite de 30 000 euros
 
-<!-- tableau id=p165-t401 pages=165 unite="millions d'euros" -->
+<!-- tableau id=p165-t401 pages=165 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | 3 | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p165-c02 -->
-- **Mission et programme :** Pilotage de l'économie française / Politique économique et de l'emploi
-- **Réf. CGI :** 790 G
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2007
+- **Mission et programme** : Pilotage de l'économie française / Politique économique et de l'emploi
+- **Réf. CGI** : 790 G
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2007
 <!-- /champs -->
 
 ##### 52 01 20 Exonération de droit de succession pour les frères et sœurs du défunt lorsque le successible est célibataire, veuf ou divorcé, âgé de plus de cinquante ans ou infirme et a été domicilié avec le défunt dans les cinq ans qui précédent le décès
 
-<!-- tableau id=p165-t553 pages=165 unite="millions d'euros" -->
+<!-- tableau id=p165-t553 pages=165 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | 5 | 60 |
 <!-- /tableau -->
 
 <!-- champs id=p165-c03 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance
-- **Réf. CGI :** 796-0 ter
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Simulation
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2007
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance
+- **Réf. CGI** : 796-0 ter
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Simulation
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2007
 <!-- /champs -->
 
 <!-- p. 166 -->
@@ -9289,64 +10027,70 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 52 01 21 Exonération au bénéfice du donataire des dons ouvrant droit, pour le donateur, de la réduction d'impôt de solidarité sur la fortune
 
-<!-- tableau id=p166-t182 pages=166 unite="millions d'euros" -->
+<!-- tableau id=p166-t182 pages=166 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | 5 | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p166-c01 -->
-- **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
-- **Missions / programmes à titre subsidiaire :** Recherche et enseignement supérieur / Formations supérieures et recherche universitaire; Recherche et enseignement supérieur / Recherches scientifiques et technologiques pluridisciplinaires; Solidarité, insertion et égalité des chances / Handicap et dépendance; Travail et emploi / Accès et retour à l'emploi
-- **Réf. CGI :** 757 C
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2007
+- **Mission et programme** : Sport, jeunesse et vie associative / Jeunesse et vie associative
+- **Missions / programmes à titre subsidiaire** : Recherche et enseignement supérieur / Formations supérieures et recherche universitaire; Recherche et enseignement supérieur / Recherches scientifiques et technologiques pluridisciplinaires; Solidarité, insertion et égalité des chances / Handicap et dépendance; Travail et emploi / Accès et retour à l'emploi
+- **Réf. CGI** : 757 C
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2007
 <!-- /champs -->
 
 #### Abattements
 
 ##### 52 02 01 Abattement effectué sur l'actif taxable aux droits de mutation revenant à tout héritier, légataire ou donataire handicapé physique ou mental
 
-<!-- tableau id=p166-t408 pages=166 unite="millions d'euros" -->
+<!-- tableau id=p166-t408 pages=166 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 40 | 40 | 60 |
 <!-- /tableau -->
 
 <!-- champs id=p166-c02 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance
-- **Réf. CGI :** 779-II
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Simulation
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1999
-- **Année de dernière modification substantielle de la dépense :** 2007
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance
+- **Réf. CGI** : 779-II
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Simulation
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1999
+- **Année de dernière modification substantielle de la dépense** : 2007
 <!-- /champs -->
 
 ##### 52 02 02 Exonération des droits de mutation à titre gratuit de donation d'entreprises aux salariés si la valeur des actifs est inférieure à 300 000 €
 
-<!-- tableau id=p166-t580 pages=166 unite="millions d'euros" -->
+<!-- tableau id=p166-t580 pages=166 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p166-c03 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 790 A
-- **Bénéficiaires :** Entreprises, Ménages
-- **Nombre de bénéficiaires :** 210
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2003
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 790 A
+- **Bénéficiaires** : Entreprises, Ménages
+- **Nombre de bénéficiaires** : 210
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2003
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 <!-- p. 167 -->
@@ -9356,62 +10100,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 52 02 03 Abattement sur les donations consenties au profit des petits-enfants
 
-<!-- tableau id=p167-t182 pages=167 unite="millions d'euros" -->
+<!-- tableau id=p167-t182 pages=167 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 150 | 130 | 130 |
 <!-- /tableau -->
 
 <!-- champs id=p167-c01 -->
-- **Mission et programme :** Pilotage de l'économie française / Politique économique et de l'emploi
-- **Réf. CGI :** 790 B
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 69.000
-- **Chiffrage :** Simulation
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 1996
-- **Année de dernière modification substantielle de la dépense :** 2002
+- **Mission et programme** : Pilotage de l'économie française / Politique économique et de l'emploi
+- **Réf. CGI** : 790 B
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 69.000
+- **Chiffrage** : Simulation
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 1996
+- **Année de dernière modification substantielle de la dépense** : 2002
 <!-- /champs -->
 
 ##### 52 02 06 Abattement applicable aux donations consenties au profit de neveux ou nièces
 
-<!-- tableau id=p167-t343 pages=167 unite="millions d'euros" -->
+<!-- tableau id=p167-t343 pages=167 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p167-c02 -->
-- **Mission et programme :** Pilotage de l'économie française / Politique économique et de l'emploi
-- **Réf. CGI :** 790 C
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 1.900
-- **Chiffrage :** Simulation
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Pilotage de l'économie française / Politique économique et de l'emploi
+- **Réf. CGI** : 790 C
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 1.900
+- **Chiffrage** : Simulation
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 ##### 52 02 07 Abattement applicable aux donations réalisées en faveur des arrières petits enfants
 
-<!-- tableau id=p167-t505 pages=167 unite="millions d'euros" -->
+<!-- tableau id=p167-t505 pages=167 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p167-c03 -->
-- **Mission et programme :** Pilotage de l'économie française / Politique économique et de l'emploi
-- **Réf. CGI :** 790 D
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Pilotage de l'économie française / Politique économique et de l'emploi
+- **Réf. CGI** : 790 D
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 168 -->
@@ -9421,65 +10171,71 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 52 02 08 Application d’un abattement à certaines successions entre frères et sœurs lorsque le successible est célibataire, veuf ou divorcé, âgé de plus de cinquante ans ou infirme et a été domicilié avec le défunt dans les cinq ans qui précédent le décès.
 
-<!-- tableau id=p168-t182 pages=168 unite="millions d'euros" -->
+<!-- tableau id=p168-t182 pages=168 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 40 | 40 | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p168-c01 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance
-- **Réf. CGI :** 788-II
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 2.800
-- **Chiffrage :** Simulation
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2004
-- **Année de dernière modification substantielle de la dépense :** 2007
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance
+- **Réf. CGI** : 788-II
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 2.800
+- **Chiffrage** : Simulation
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2004
+- **Année de dernière modification substantielle de la dépense** : 2007
 <!-- /champs -->
 
 #### Réductions de droits
 
 ##### 52 03 01 Réduction de droits en raison du nombre d'enfants du donataire ou de l'héritier
 
-<!-- tableau id=p168-t390 pages=168 unite="millions d'euros" -->
+<!-- tableau id=p168-t390 pages=168 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 40 | 40 | 40 |
 <!-- /tableau -->
 
 <!-- champs id=p168-c02 -->
-- **Mission et programme :** Pilotage de l'économie française / Politique économique et de l'emploi
-- **Réf. CGI :** 780, 781, 783
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 55.000
-- **Chiffrage :** Simulation
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1942
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Pilotage de l'économie française / Politique économique et de l'emploi
+- **Réf. CGI** : 780, 781, 783
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 55.000
+- **Chiffrage** : Simulation
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1942
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 ##### 52 03 02 Réduction de droits en raison de la qualité du donataire ou de l'héritier (mutilé, etc.)
 
-<!-- tableau id=p168-t551 pages=168 unite="millions d'euros" -->
+<!-- tableau id=p168-t551 pages=168 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p168-c03 -->
-- **Mission et programme :** Anciens combattants, mémoire et liens avec la nation / Mémoire, reconnaissance et réparation en faveur du monde combattant
-- **Missions / programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Handicap et dépendance
-- **Réf. CGI :** 777 (2e al.), 778, 782
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1959
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Anciens combattants, mémoire et liens avec la nation / Mémoire, reconnaissance et réparation en faveur du monde combattant
+- **Missions / programmes à titre subsidiaire** : Solidarité, insertion et égalité des chances / Handicap et dépendance
+- **Réf. CGI** : 777 (2e al.), 778, 782
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1959
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 <!-- p. 169 -->
@@ -9489,42 +10245,46 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 52 03 05 Réduction de droits pour les donations
 
-<!-- tableau id=p169-t182 pages=169 unite="millions d'euros" -->
+<!-- tableau id=p169-t182 pages=169 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 700 | 600 | 600 |
 <!-- /tableau -->
 
 <!-- champs id=p169-c01 -->
-- **Mission et programme :** Pilotage de l'économie française / Politique économique et de l'emploi
-- **Réf. CGI :** 790
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 86.000
-- **Chiffrage :** Simulation
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 2003
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Pilotage de l'économie française / Politique économique et de l'emploi
+- **Réf. CGI** : 790
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 86.000
+- **Chiffrage** : Simulation
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 2003
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 #### Déductions de l'actif
 
 ##### 52 04 01 Déduction de l'actif successoral des rentes ou indemnités versées ou dues en réparation de dommages corporels liés à un accident ou une maladie
 
-<!-- tableau id=p169-t361 pages=169 unite="millions d'euros" -->
+<!-- tableau id=p169-t361 pages=169 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p169-c02 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Protection maladie
-- **Réf. CGI :** 775 bis
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Protection maladie
+- **Réf. CGI** : 775 bis
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 <!-- p. 170 -->
@@ -9538,61 +10298,67 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 53 01 01 Exonération des transferts de biens de toute nature opérés entre organismes HLM et sociétés de crédit immobilier ou leurs unions en matière de droit proportionnel
 
-<!-- tableau id=p170-t218 pages=170 unite="millions d'euros" -->
+<!-- tableau id=p170-t218 pages=170 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p170-c01 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 1051-1°
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1955
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 1051-1°
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1955
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 ##### 53 01 02 Application d'un droit fixe au lieu de la taxe de publicité foncière sur la transmission de biens appartenant à un organisme d'intérêt public au profit d'un établissement reconnu d'utilité publique effectuée dans un but d'intérêt général ou de bonne administration
 
-<!-- tableau id=p170-t379 pages=170 unite="millions d'euros" -->
+<!-- tableau id=p170-t379 pages=170 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p170-c02 -->
-- **Mission et programme :** Pilotage de l'économie française / Politique économique et de l'emploi
-- **Missions / programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Prévention de l'exclusion et insertion des personnes vulnérables
-- **Réf. CGI :** 1020
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1982
-- **Année de dernière modification substantielle de la dépense :** 1996
+- **Mission et programme** : Pilotage de l'économie française / Politique économique et de l'emploi
+- **Missions / programmes à titre subsidiaire** : Solidarité, insertion et égalité des chances / Prévention de l'exclusion et insertion des personnes vulnérables
+- **Réf. CGI** : 1020
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1982
+- **Année de dernière modification substantielle de la dépense** : 1996
 <!-- /champs -->
 
 #### Mutations de biens meubles
 
 ##### 53 02 02 Exonération des acquisitions d'actions de sociétés d'économie mixte par les collectivités locales
 
-<!-- tableau id=p170-t587 pages=170 unite="millions d'euros" -->
+<!-- tableau id=p170-t587 pages=170 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p170-c03 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Aménagement, urbanisme et ingénierie publique
-- **Réf. CGI :** 1042-II
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 7.700
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1982
-- **Année de dernière modification substantielle de la dépense :** 1996
+- **Mission et programme** : Écologie, développement et aménagement durables / Aménagement, urbanisme et ingénierie publique
+- **Réf. CGI** : 1042-II
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 7.700
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1982
+- **Année de dernière modification substantielle de la dépense** : 1996
 <!-- /champs -->
 
 <!-- p. 171 -->
@@ -9602,62 +10368,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 53 02 03 Exonération des cessions de parts de fonds communs de placement à risques
 
-<!-- tableau id=p171-t182 pages=171 unite="millions d'euros" -->
+<!-- tableau id=p171-t182 pages=171 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p171-c01 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 730 quater
-- **Bénéficiaires :** Entreprises, Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1983
-- **Année de dernière modification substantielle de la dépense :** 1983
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 730 quater
+- **Bénéficiaires** : Entreprises, Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1983
+- **Année de dernière modification substantielle de la dépense** : 1983
 <!-- /champs -->
 
 ##### 53 02 04 Réduction du droit de mutation pour les acquisitions de fonds de commerce en faveur de l'aménagement du territoire
 
-<!-- tableau id=p171-t362 pages=171 unite="millions d'euros" -->
+<!-- tableau id=p171-t362 pages=171 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p171-c02 -->
-- **Mission et programme :** Politique des territoires / Aménagement du territoire
-- **Réf. CGI :** 721
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 90
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1963
-- **Année de dernière modification substantielle de la dépense :** 1989
+- **Mission et programme** : Politique des territoires / Aménagement du territoire
+- **Réf. CGI** : 721
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 90
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1963
+- **Année de dernière modification substantielle de la dépense** : 1989
 <!-- /champs -->
 
 ##### 53 02 05 Réduction de taux pour les mutations à titre onéreux de débits de boissons de 3e ou 4e catégorie qui se transforment en 1re ou 2e catégorie
 
-<!-- tableau id=p171-t524 pages=171 unite="millions d'euros" -->
+<!-- tableau id=p171-t524 pages=171 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p171-c03 -->
-- **Mission et programme :** Santé / Santé publique et prévention
-- **Réf. CGI :** 722
-- **Bénéficiaires :** Entreprises, Ménages
-- **Nombre de bénéficiaires :** 260
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1958
-- **Année de dernière modification substantielle de la dépense :** 2002
+- **Mission et programme** : Santé / Santé publique et prévention
+- **Réf. CGI** : 722
+- **Bénéficiaires** : Entreprises, Ménages
+- **Nombre de bénéficiaires** : 260
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1958
+- **Année de dernière modification substantielle de la dépense** : 2002
 <!-- /champs -->
 
 <!-- p. 172 -->
@@ -9667,62 +10439,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 53 02 06 Exonération du droit budgétaire de 4 % de mutation pour les acquisitions de fonds de commerce dans certaines zones prioritaires d'aménagement du territoire
 
-<!-- tableau id=p172-t182 pages=172 unite="millions d'euros" -->
+<!-- tableau id=p172-t182 pages=172 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 35 | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p172-c01 -->
-- **Mission et programme :** Politique des territoires / Aménagement du territoire
-- **Réf. CGI :** 722 bis
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 17.400
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 1995
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Politique des territoires / Aménagement du territoire
+- **Réf. CGI** : 722 bis
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 17.400
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 1995
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 53 02 07 Application du droit réduit de 1% sur les cessions d'actions de sociétés d'économie mixte exerçant une activité de construction ou de gestion de logements sociaux et d'organismes d'HLM
 
-<!-- tableau id=p172-t353 pages=172 unite="millions d'euros" -->
+<!-- tableau id=p172-t353 pages=172 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p172-c02 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 726-I-2°
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1948
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 726-I-2°
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1948
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 ##### 53 02 08 Exonération des cessions réalisées par les SAFER
 
-<!-- tableau id=p172-t534 pages=172 unite="millions d'euros" -->
+<!-- tableau id=p172-t534 pages=172 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p172-c03 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
-- **Réf. CGI :** 1028 ter
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 20
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1998
-- **Année de dernière modification substantielle de la dépense :** 1999
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
+- **Réf. CGI** : 1028 ter
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 20
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1998
+- **Année de dernière modification substantielle de la dépense** : 1999
 <!-- /champs -->
 
 <!-- p. 173 -->
@@ -9732,44 +10510,48 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 53 02 09 Exonération du droit d'enregistrement de 1,10% pour les ventes publiques d'objet d'art, d'antiquité ou de collection réalisées au profit de certains organismes d'intérêt général ayant une vocation humanitaire d'assistance ou de bienfaisance
 
-<!-- tableau id=p173-t181 pages=173 unite="millions d'euros" -->
+<!-- tableau id=p173-t181 pages=173 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p173-c01 -->
-- **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
-- **Missions / programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Prévention de l'exclusion et insertion des personnes vulnérables
-- **Réf. CGI :** 733-2°
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1963
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Sport, jeunesse et vie associative / Jeunesse et vie associative
+- **Missions / programmes à titre subsidiaire** : Solidarité, insertion et égalité des chances / Prévention de l'exclusion et insertion des personnes vulnérables
+- **Réf. CGI** : 733-2°
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1963
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 ##### 53 02 10 Exonération des droits de mutation à titre onéreux sur les cessions de branches complètes d'activité, réalisées entre le 16 juin 2004 et le 31 décembre 2005 pour une valeur taxable inférieure à 300 000 €
 
-<!-- tableau id=p173-t391 pages=173 unite="millions d'euros" -->
+<!-- tableau id=p173-t391 pages=173 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 10 | _ | _ |
 <!-- /tableau -->
 
 <!-- champs id=p173-c02 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Missions / programmes à titre subsidiaire :** Politique des territoires / Aménagement du territoire
-- **Réf. CGI :** 724 bis
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 3.400
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2004
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Missions / programmes à titre subsidiaire** : Politique des territoires / Aménagement du territoire
+- **Réf. CGI** : 724 bis
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 3.400
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2004
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 <!-- p. 174 -->
@@ -9781,22 +10563,24 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 54 01 01 Exonération des procurations et attestations notariées établies en vue du règlement d'une indivision successorale de biens immobiliers situés en Corse
 
-<!-- tableau id=p174-t216 pages=174 unite="millions d'euros" -->
+<!-- tableau id=p174-t216 pages=174 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p174-c01 -->
-- **Mission et programme :** Politique des territoires / Aménagement du territoire
-- **Réf. CGI :** 1135
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1985
-- **Année de dernière modification substantielle de la dépense :** 2002
+- **Mission et programme** : Politique des territoires / Aménagement du territoire
+- **Réf. CGI** : 1135
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1985
+- **Année de dernière modification substantielle de la dépense** : 2002
 <!-- /champs -->
 
 <!-- p. 175 -->
@@ -9808,62 +10592,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 55 01 01 Exonération du droit de 1 % des actes de partage de succession et des licitations de biens héréditaires à hauteur de la valeur des immeubles situés en Corse
 
-<!-- tableau id=p175-t205 pages=175 unite="millions d'euros" -->
+<!-- tableau id=p175-t205 pages=175 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p175-c01 -->
-- **Mission et programme :** Politique des territoires / Aménagement du territoire
-- **Réf. CGI :** 750 bis A
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1985
-- **Année de dernière modification substantielle de la dépense :** 2002
+- **Mission et programme** : Politique des territoires / Aménagement du territoire
+- **Réf. CGI** : 750 bis A
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1985
+- **Année de dernière modification substantielle de la dépense** : 2002
 <!-- /champs -->
 
 ##### 55 01 02 Exonération du droit de 1 % sur les actes de partage des copropriétés
 
-<!-- tableau id=p175-t386 pages=175 unite="millions d'euros" -->
+<!-- tableau id=p175-t386 pages=175 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p175-c02 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 749 A
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1996
-- **Année de dernière modification substantielle de la dépense :** 2001
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 749 A
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1996
+- **Année de dernière modification substantielle de la dépense** : 2001
 <!-- /champs -->
 
 ##### 55 01 03 Exonération des droits d'enregistrement pour les actes portant changement de régime matrimonial
 
-<!-- tableau id=p175-t558 pages=175 unite="millions d'euros" -->
+<!-- tableau id=p175-t558 pages=175 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p175-c03 -->
-- **Mission et programme :** Pilotage de l'économie française / Politique économique et de l'emploi
-- **Réf. CGI :** 1133 bis
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Pilotage de l'économie française / Politique économique et de l'emploi
+- **Réf. CGI** : 1133 bis
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 176 -->
@@ -9875,40 +10665,44 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 56 01 03 Exonérations prévues en faveur de certains organismes et de certains contrats
 
-<!-- tableau id=p176-t205 pages=176 unite="millions d'euros" -->
+<!-- tableau id=p176-t205 pages=176 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p176-c01 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Protection maladie
-- **Réf. CGI :** 995 à 1000
-- **Bénéficiaires :** Entreprises, Ménages
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1944
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Protection maladie
+- **Réf. CGI** : 995 à 1000
+- **Bénéficiaires** : Entreprises, Ménages
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1944
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 ##### 56 01 04 Exonération en faveur de certains contrats d'assurance maladie complémentaire
 
-<!-- tableau id=p176-t348 pages=176 unite="millions d'euros" -->
+<!-- tableau id=p176-t348 pages=176 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1600 | 1700 | 1700 |
 <!-- /tableau -->
 
 <!-- champs id=p176-c02 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Protection maladie
-- **Réf. CGI :** 995-2°, 15° et 16°, 999
-- **Bénéficiaires :** Entreprises, Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1955
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Protection maladie
+- **Réf. CGI** : 995-2°, 15° et 16°, 999
+- **Bénéficiaires** : Entreprises, Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1955
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 177 -->
@@ -9922,58 +10716,64 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 57 01 01 Exonération, sous certaines conditions, du droit proportionnel ou progressif dû : - pour les apports purs et simples faits à une personne morale passible de l'impôt sur les sociétés par une personne non passible de cet impôt ; - lorsqu'une personne morale non passible de l'impôt sur les sociétés devient passible de cet impôt
 
-<!-- tableau id=p177-t218 pages=177 unite="millions d'euros" -->
+<!-- tableau id=p177-t218 pages=177 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p177-c01 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 809-I-3°, 810-III
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1965
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 809-I-3°, 810-III
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1965
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 ##### 57 01 02 Exonération du droit proportionnel ou progressif de mutation sur les apports à titre onéreux d'entreprises individuelles faits à des sociétés passibles de l'impôt sur les sociétés
 
-<!-- tableau id=p177-t417 pages=177 unite="millions d'euros" -->
+<!-- tableau id=p177-t417 pages=177 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p177-c02 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 809-I bis
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1980
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 809-I bis
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1980
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 #### Dispositions diverses
 
 ##### 57 02 02 Droit fixe pour les personnes morales suivantes : - sociétés transparentes ; - sociétés civiles visées à l'article L. 322-12 du Code de l'urbanisme
 
-<!-- tableau id=p177-t606 pages=177 unite="millions d'euros" -->
+<!-- tableau id=p177-t606 pages=177 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p177-c03 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 828-I-2° et 3°
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1963
-- **Année de dernière modification substantielle de la dépense :** 1991
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 828-I-2° et 3°
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1963
+- **Année de dernière modification substantielle de la dépense** : 1991
 <!-- /champs -->
 
 <!-- p. 178 -->
@@ -9983,20 +10783,22 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 57 02 04 Enregistrement gratis des constitutions et dissolutions : - de sociétés de bains-douches et organismes de jardins familiaux ; - de sociétés coopératives artisanales ; - de sociétés mutualistes
 
-<!-- tableau id=p178-t182 pages=178 unite="millions d'euros" -->
+<!-- tableau id=p178-t182 pages=178 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p178-c01 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 1052-II-1° et 2°, 1087 (1er alinéa)
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1922
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 1052-II-1° et 2°, 1087 (1er alinéa)
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1922
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 <!-- p. 179 -->
@@ -10008,22 +10810,24 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 58 01 02 Suppression du prélèvement de 20% sur les capitaux décès lorsque le bénéficiaire est exonéré de droits de mutation à titre gratuit en cas de dons aux associations culturelles
 
-<!-- tableau id=p179-t205 pages=179 unite="millions d'euros" -->
+<!-- tableau id=p179-t205 pages=179 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p179-c01 -->
-- **Mission et programme :** Culture / Patrimoines
-- **Réf. CGI :** 795, 990 I-I
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Culture / Patrimoines
+- **Réf. CGI** : 795, 990 I-I
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 180 -->
@@ -10035,20 +10839,22 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 59 01 01 Exonérations diverses
 
-<!-- tableau id=p180-t205 pages=180 unite="millions d'euros" -->
+<!-- tableau id=p180-t205 pages=180 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p180-c01 -->
-- **Mission et programme :** Engagements financiers de l’État / Épargne
-- **Réf. CGI :** 980, 980 bis
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1964
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Engagements financiers de l’État / Épargne
+- **Réf. CGI** : 980, 980 bis
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1964
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 <!-- p. 181 -->
@@ -10061,40 +10867,44 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 70 01 01 Régime de la suspension de taxe pour les opérations effectuées sur le plateau continental
 
-<!-- tableau id=p181-t205 pages=181 unite="millions d'euros" -->
+<!-- tableau id=p181-t205 pages=181 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p181-c01 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 242 A de l'annexe II
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1971
-- **Année de dernière modification substantielle de la dépense :** 1971
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 242 A de l'annexe II
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1971
+- **Année de dernière modification substantielle de la dépense** : 1971
 <!-- /champs -->
 
 ##### 70 01 02 Exonération de TVA sur les objets d'art, de collection et d'antiquité, importés par les établissements agréés par le ministre chargé des affaires culturelles
 
-<!-- tableau id=p181-t367 pages=181 unite="millions d'euros" -->
+<!-- tableau id=p181-t367 pages=181 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p181-c02 -->
-- **Mission et programme :** Culture / Patrimoines
-- **Réf. CGI :** 291-II-8°
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1978
-- **Année de dernière modification substantielle de la dépense :** 1991
+- **Mission et programme** : Culture / Patrimoines
+- **Réf. CGI** : 291-II-8°
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1978
+- **Année de dernière modification substantielle de la dépense** : 1991
 <!-- /champs -->
 
 <!-- p. 182 -->
@@ -10106,61 +10916,67 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 71 01 01 Exonération de TVA des transports maritimes de personnes et de marchandises dans la limite de chacun des départements de la Guadeloupe, de la Martinique et de la Réunion
 
-<!-- tableau id=p182-t205 pages=182 unite="millions d'euros" -->
+<!-- tableau id=p182-t205 pages=182 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p182-c01 -->
-- **Mission et programme :** Outre-mer / Conditions de vie outre-mer
-- **Réf. CGI :** 295-1-1°
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1961
-- **Année de dernière modification substantielle de la dépense :** 1961
+- **Mission et programme** : Outre-mer / Conditions de vie outre-mer
+- **Réf. CGI** : 295-1-1°
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1961
+- **Année de dernière modification substantielle de la dépense** : 1961
 <!-- /champs -->
 
 ##### 71 01 02 Exonération de TVA de certains produits et matières premières ainsi que des produits pétroliers dans les départements de la Guadeloupe, de la Martinique et de la Réunion
 
-<!-- tableau id=p182-t357 pages=182 unite="millions d'euros" -->
+<!-- tableau id=p182-t357 pages=182 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 80 | 80 | 80 |
 <!-- /tableau -->
 
 <!-- champs id=p182-c02 -->
-- **Mission et programme :** Outre-mer / Emploi outre-mer
-- **Missions / programmes à titre subsidiaire :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 295-1-5° et 6°
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 1951
-- **Année de dernière modification substantielle de la dépense :** 1969
+- **Mission et programme** : Outre-mer / Emploi outre-mer
+- **Missions / programmes à titre subsidiaire** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 295-1-5° et 6°
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 1951
+- **Année de dernière modification substantielle de la dépense** : 1969
 <!-- /champs -->
 
 ##### 71 01 03 Régime des départements de la Guadeloupe, de la Martinique et de la Réunion ; fixation des taux de TVA à : - 8,5 % pour le taux normal ; - 2,1 % pour le taux réduit
 
-<!-- tableau id=p182-t567 pages=182 unite="millions d'euros" -->
+<!-- tableau id=p182-t567 pages=182 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1010 | 1040 | 1070 |
 <!-- /tableau -->
 
 <!-- champs id=p182-c03 -->
-- **Mission et programme :** Outre-mer / Conditions de vie outre-mer
-- **Réf. CGI :** 296
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 60.000
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1966
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Outre-mer / Conditions de vie outre-mer
+- **Réf. CGI** : 296
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 60.000
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1966
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 <!-- p. 183 -->
@@ -10170,22 +10986,24 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 71 01 04 Régime particulier des départements d'outre-mer. Déductibilité de la TVA afférente à certains produits exonérés
 
-<!-- tableau id=p183-t182 pages=183 unite="millions d'euros" -->
+<!-- tableau id=p183-t182 pages=183 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 200 | 200 | 200 |
 <!-- /tableau -->
 
 <!-- champs id=p183-c01 -->
-- **Mission et programme :** Outre-mer / Emploi outre-mer
-- **Réf. CGI :** DM
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1953
-- **Année de dernière modification substantielle de la dépense :** 1953
+- **Mission et programme** : Outre-mer / Emploi outre-mer
+- **Réf. CGI** : DM
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1953
+- **Année de dernière modification substantielle de la dépense** : 1953
 <!-- /champs -->
 
 <!-- p. 184 -->
@@ -10199,61 +11017,67 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 72 01 01 Exonération des cessions de terrains par les collectivités locales aux offices publics d'HLM
 
-<!-- tableau id=p184-t217 pages=184 unite="millions d'euros" -->
+<!-- tableau id=p184-t217 pages=184 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p184-c01 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 261-5-2°
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Simulation
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1963
-- **Année de dernière modification substantielle de la dépense :** 1971
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 261-5-2°
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Simulation
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1963
+- **Année de dernière modification substantielle de la dépense** : 1971
 <!-- /champs -->
 
 ##### 72 01 02 Exonération des opérations immobilières non destinées à la construction : - opérations de lotissement effectuées par les départements, communes et établissements publics ; - opérations de lotissement effectuées par les sociétés coopératives de construction, par les sociétés d'économie mixte de construction immobilière, par les groupements de castors
 
-<!-- tableau id=p184-t389 pages=184 unite="millions d'euros" -->
+<!-- tableau id=p184-t389 pages=184 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p184-c02 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Aménagement, urbanisme et ingénierie publique
-- **Réf. CGI :** 261-5-1°
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1954
-- **Année de dernière modification substantielle de la dépense :** 1999
+- **Mission et programme** : Écologie, développement et aménagement durables / Aménagement, urbanisme et ingénierie publique
+- **Réf. CGI** : 261-5-1°
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1954
+- **Année de dernière modification substantielle de la dépense** : 1999
 <!-- /champs -->
 
 ##### 72 01 06 Exonération des associations intermédiaires conventionnées, visées à l'article L. 322-4-16-3 du code du travail dont la gestion est désintéressée
 
-<!-- tableau id=p184-t579 pages=184 unite="millions d'euros" -->
+<!-- tableau id=p184-t579 pages=184 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 70 | 70 | 70 |
 <!-- /tableau -->
 
 <!-- champs id=p184-c03 -->
-- **Mission et programme :** Travail et emploi / Accès et retour à l'emploi
-- **Missions / programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Prévention de l'exclusion et insertion des personnes vulnérables
-- **Réf. CGI :** 261-7-1° bis
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 830
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 1987
-- **Année de dernière modification substantielle de la dépense :** 1998
+- **Mission et programme** : Travail et emploi / Accès et retour à l'emploi
+- **Missions / programmes à titre subsidiaire** : Solidarité, insertion et égalité des chances / Prévention de l'exclusion et insertion des personnes vulnérables
+- **Réf. CGI** : 261-7-1° bis
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 830
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 1987
+- **Année de dernière modification substantielle de la dépense** : 1998
 <!-- /champs -->
 
 <!-- p. 185 -->
@@ -10263,44 +11087,48 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 72 01 07 Exonération des services rendus aux personnes physiques par les associations agréées en application de l'article L. 129-1 du code du travail
 
-<!-- tableau id=p185-t182 pages=185 unite="millions d'euros" -->
+<!-- tableau id=p185-t182 pages=185 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 450 | 500 | 550 |
 <!-- /tableau -->
 
 <!-- champs id=p185-c01 -->
-- **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
-- **Missions / programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables; Solidarité, insertion et égalité des chances / Handicap et dépendance
-- **Réf. CGI :** 261-7-1° ter
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1991
-- **Année de dernière modification substantielle de la dépense :** 1991
+- **Mission et programme** : Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
+- **Missions / programmes à titre subsidiaire** : Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables; Solidarité, insertion et égalité des chances / Handicap et dépendance
+- **Réf. CGI** : 261-7-1° ter
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1991
+- **Année de dernière modification substantielle de la dépense** : 1991
 <!-- /champs -->
 
 ##### 72 01 08 Exonération des prestations de services et des livraisons de biens qui leur sont étroitement liées, effectuées dans le cadre de la garde d'enfants par les établissements visés aux deux premiers alinéas de l'article L. 2324-1 du code de la santé publique et assurant l'accueil des enfants de moins de trois ans
 
-<!-- tableau id=p185-t391 pages=185 unite="millions d'euros" -->
+<!-- tableau id=p185-t391 pages=185 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p185-c02 -->
-- **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
-- **Missions / programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables; Solidarité, insertion et égalité des chances / Égalité entre les hommes et les femmes
-- **Réf. CGI :** 261-4-8 bis
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2007
-- **Année de dernière modification substantielle de la dépense :** 2007
+- **Mission et programme** : Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
+- **Missions / programmes à titre subsidiaire** : Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables; Solidarité, insertion et égalité des chances / Égalité entre les hommes et les femmes
+- **Réf. CGI** : 261-4-8 bis
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2007
+- **Année de dernière modification substantielle de la dépense** : 2007
 <!-- /champs -->
 
 <!-- p. 186 -->
@@ -10312,63 +11140,69 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 72 02 01 Exonération de la partie du trajet effectué à l'intérieur de l'espace maritime national pour les transports aériens ou maritimes de personnes et de marchandises en provenance ou à destination de la Corse
 
-<!-- tableau id=p186-t199 pages=186 unite="millions d'euros" -->
+<!-- tableau id=p186-t199 pages=186 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p186-c01 -->
-- **Mission et programme :** Politique des territoires / Aménagement du territoire
-- **Réf. CGI :** 262-II-11°
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1978
-- **Année de dernière modification substantielle de la dépense :** 1995
+- **Mission et programme** : Politique des territoires / Aménagement du territoire
+- **Réf. CGI** : 262-II-11°
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1978
+- **Année de dernière modification substantielle de la dépense** : 1995
 <!-- /champs -->
 
 ##### 72 02 02 Exonération de la fourniture d'eau dans les communes ou groupements de communes de moins de 3000 habitants, avec faculté de renoncer à l'exonération
 
-<!-- tableau id=p186-t380 pages=186 unite="millions d'euros" -->
+<!-- tableau id=p186-t380 pages=186 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p186-c02 -->
-- **Mission et programme :** Politique des territoires / Aménagement du territoire
-- **Réf. CGI :** 256 B, 260 A
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1976
-- **Année de dernière modification substantielle de la dépense :** 1996
+- **Mission et programme** : Politique des territoires / Aménagement du territoire
+- **Réf. CGI** : 256 B, 260 A
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1976
+- **Année de dernière modification substantielle de la dépense** : 1996
 <!-- /champs -->
 
 ##### 72 02 03 Exonération des publications des collectivités publiques et des organismes à but non lucratif
 
-<!-- tableau id=p186-t561 pages=186 unite="millions d'euros" -->
+<!-- tableau id=p186-t561 pages=186 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
 <!-- champs id=p186-c03 -->
-- **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
-- **Missions / programmes à titre subsidiaire :** Médias / Presse
-- **Réf. CGI :** 298 duodecies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1976
-- **Année de dernière modification substantielle de la dépense :** 1976
+- **Mission et programme** : Sport, jeunesse et vie associative / Jeunesse et vie associative
+- **Missions / programmes à titre subsidiaire** : Médias / Presse
+- **Réf. CGI** : 298 duodecies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1976
+- **Année de dernière modification substantielle de la dépense** : 1976
 <!-- /champs -->
 
 <!-- p. 187 -->
@@ -10378,22 +11212,24 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 72 02 06 Exonération des produits de leur pêche vendus par les marins-pêcheurs et armateurs à la pêche en mer
 
-<!-- tableau id=p187-t182 pages=187 unite="millions d'euros" -->
+<!-- tableau id=p187-t182 pages=187 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 50 | 50 | 50 |
 <!-- /tableau -->
 
 <!-- champs id=p187-c01 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
-- **Réf. CGI :** 261-2-4°
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1934
-- **Année de dernière modification substantielle de la dépense :** 1993
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
+- **Réf. CGI** : 261-2-4°
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1934
+- **Année de dernière modification substantielle de la dépense** : 1993
 <!-- /champs -->
 
 <!-- p. 188 -->
@@ -10407,62 +11243,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 73 02 03 Taux de 5,5 % pour les ventes portant sur certains appareillages, ascenseurs et équipements spéciaux pour les handicapés
 
-<!-- tableau id=p188-t218 pages=188 unite="millions d'euros" -->
+<!-- tableau id=p188-t218 pages=188 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 330 | 350 | 360 |
 <!-- /tableau -->
 
 <!-- champs id=p188-c01 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance
-- **Réf. CGI :** 278 quinquies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1987
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance
+- **Réf. CGI** : 278 quinquies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1987
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 ##### 73 02 04 Taux de 5,5 % applicable aux terrains à bâtir achetés par des organismes d'HLM ou des personnes bénéficiaires de prêts spécifiques pour la construction de logements sociaux à usage locatif
 
-<!-- tableau id=p188-t398 pages=188 unite="millions d'euros" -->
+<!-- tableau id=p188-t398 pages=188 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 55 | 60 | 60 |
 <!-- /tableau -->
 
 <!-- champs id=p188-c02 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 278 sexies-I-1
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1991
-- **Année de dernière modification substantielle de la dépense :** 1998
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 278 sexies-I-1
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1991
+- **Année de dernière modification substantielle de la dépense** : 1998
 <!-- /champs -->
 
 ##### 73 02 05 Taux de 5,5 % pour la fourniture de logements dans les hôtels
 
-<!-- tableau id=p188-t589 pages=188 unite="millions d'euros" -->
+<!-- tableau id=p188-t589 pages=188 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1650 | 1700 | 1750 |
 <!-- /tableau -->
 
 <!-- champs id=p188-c03 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 279-a (1er alinéa)
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 37.000
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1995
-- **Année de dernière modification substantielle de la dépense :** 1995
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 279-a (1er alinéa)
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 37.000
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1995
+- **Année de dernière modification substantielle de la dépense** : 1995
 <!-- /champs -->
 
 <!-- p. 189 -->
@@ -10472,63 +11314,69 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 73 02 06 Taux de 5,5 % applicable à la fourniture de logement dans les terrains de camping classés
 
-<!-- tableau id=p189-t182 pages=189 unite="millions d'euros" -->
+<!-- tableau id=p189-t182 pages=189 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 150 | 150 | 150 |
 <!-- /tableau -->
 
 <!-- champs id=p189-c01 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 279-a (3ème alinéa)
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 4.600
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 1966
-- **Année de dernière modification substantielle de la dépense :** 2003
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 279-a (3ème alinéa)
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 4.600
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 1966
+- **Année de dernière modification substantielle de la dépense** : 2003
 <!-- /champs -->
 
 ##### 73 02 07 Taux de 5,5 % pour les recettes provenant de la fourniture des repas par les cantines d'entreprises ou d'administrations, ainsi que pour les repas livrés par des fournisseurs extérieurs aux cantines, scolaires et universitaires notamment, qui restent exonérées de TVA
 
-<!-- tableau id=p189-t362 pages=189 unite="millions d'euros" -->
+<!-- tableau id=p189-t362 pages=189 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 740 | 760 | 790 |
 <!-- /tableau -->
 
 <!-- champs id=p189-c02 -->
-- **Mission et programme :** Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail
-- **Missions / programmes à titre subsidiaire :** Enseignement scolaire / Vie de l’élève; Recherche et enseignement supérieur / Vie étudiante
-- **Réf. CGI :** 279-a bis
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1968
-- **Année de dernière modification substantielle de la dépense :** 1969
+- **Mission et programme** : Travail et emploi / Amélioration de la qualité de l'emploi et des relations du travail
+- **Missions / programmes à titre subsidiaire** : Enseignement scolaire / Vie de l’élève; Recherche et enseignement supérieur / Vie étudiante
+- **Réf. CGI** : 279-a bis
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1968
+- **Année de dernière modification substantielle de la dépense** : 1969
 <!-- /champs -->
 
 ##### 73 02 08 Taux de 5,5 % pour les prestations de soins dispensées par les établissements thermaux autorisés
 
-<!-- tableau id=p189-t572 pages=189 unite="millions d'euros" -->
+<!-- tableau id=p189-t572 pages=189 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 50 | 50 | 50 |
 <!-- /tableau -->
 
 <!-- champs id=p189-c03 -->
-- **Mission et programme :** Santé / Offre de soins et qualité du système de soins
-- **Réf. CGI :** 279-a quinquies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1990
-- **Année de dernière modification substantielle de la dépense :** 1990
+- **Mission et programme** : Santé / Offre de soins et qualité du système de soins
+- **Réf. CGI** : 279-a quinquies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1990
+- **Année de dernière modification substantielle de la dépense** : 1990
 <!-- /champs -->
 
 <!-- p. 190 -->
@@ -10538,62 +11386,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 73 02 09 Taux de 5,5 % applicable aux prestations réalisées par les avocats et les avoués dans le cadre de l'aide juridictionnelle
 
-<!-- tableau id=p190-t182 pages=190 unite="millions d'euros" -->
+<!-- tableau id=p190-t182 pages=190 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 40 | 45 | 50 |
 <!-- /tableau -->
 
 <!-- champs id=p190-c01 -->
-- **Mission et programme :** Justice / Accès au droit et à la justice
-- **Réf. CGI :** 279-f
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1990
-- **Année de dernière modification substantielle de la dépense :** 1991
+- **Mission et programme** : Justice / Accès au droit et à la justice
+- **Réf. CGI** : 279-f
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1990
+- **Année de dernière modification substantielle de la dépense** : 1991
 <!-- /champs -->
 
 ##### 73 02 10 Taux de 5,5 % pour les livraisons à soi-même d'opérations de construction de logements sociaux à usage locatif ou destinés à la location-accession ; pour les livraisons à soi-même de travaux d'amélioration, de transformation, d'aménagement et d'entretien de logements sociaux à usage locatif ; pour la vente de logements sociaux neufs à usage locatif ou destinés à la location-accession, les apports des immeubles sociaux neufs aux sociétés civiles immobilières d'accession progressive à la propriété
 
-<!-- tableau id=p190-t353 pages=190 unite="millions d'euros" -->
+<!-- tableau id=p190-t353 pages=190 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 790 | 910 | 1040 |
 <!-- /tableau -->
 
 <!-- champs id=p190-c02 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 278 sexies-I-2, 3, 3 bis, 3 ter, 4, 5 et 7
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 1998
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 278 sexies-I-2, 3, 3 bis, 3 ter, 4, 5 et 7
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 1998
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 73 02 12 Taux de 5,5 % applicable aux éléments constitutifs des aliments pour le bétail et à certains produits et engrais à usage agricole
 
-<!-- tableau id=p190-t582 pages=190 unite="millions d'euros" -->
+<!-- tableau id=p190-t582 pages=190 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 50 | 50 | 50 |
 <!-- /tableau -->
 
 <!-- champs id=p190-c03 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
-- **Réf. CGI :** 278 bis-4° et 5°
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1966
-- **Année de dernière modification substantielle de la dépense :** 1966
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
+- **Réf. CGI** : 278 bis-4° et 5°
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1966
+- **Année de dernière modification substantielle de la dépense** : 1966
 <!-- /champs -->
 
 <!-- p. 191 -->
@@ -10603,63 +11457,69 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 73 02 13 Taux de 5,5 % pour les travaux d'amélioration, de transformation, d'aménagement et d'entretien portant sur des logements achevés depuis plus de deux ans
 
-<!-- tableau id=p191-t182 pages=191 unite="millions d'euros" -->
+<!-- tableau id=p191-t182 pages=191 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 4700 | 5050 | 5400 |
 <!-- /tableau -->
 
 <!-- champs id=p191-c01 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 279-0 bis
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 300.000
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 1999
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 279-0 bis
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 300.000
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 1999
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 ##### 73 02 14 Taux de 5,5 % pour les services d'aide à la personne fournis par les entreprises agréées en application de l'article L. 129-1 du code du travail
 
-<!-- tableau id=p191-t363 pages=191 unite="millions d'euros" -->
+<!-- tableau id=p191-t363 pages=191 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 30 | 50 | 80 |
 <!-- /tableau -->
 
 <!-- champs id=p191-c02 -->
-- **Mission et programme :** Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
-- **Missions / programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables; Solidarité, insertion et égalité des chances / Handicap et dépendance
-- **Réf. CGI :** 279-i
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 2.130
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1999
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Travail et emploi / Accompagnement des mutations économiques et développement de l'emploi
+- **Missions / programmes à titre subsidiaire** : Solidarité, insertion et égalité des chances / Actions en faveur des familles vulnérables; Solidarité, insertion et égalité des chances / Handicap et dépendance
+- **Réf. CGI** : 279-i
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 2.130
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1999
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 73 02 15 Taux de 5,5 % pour les travaux sylvicoles et d'exploitation forestière réalisés au profit d'exploitants agricoles
 
-<!-- tableau id=p191-t572 pages=191 unite="millions d'euros" -->
+<!-- tableau id=p191-t572 pages=191 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
 <!-- champs id=p191-c03 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Forêt
-- **Réf. CGI :** 279-b septies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2000
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Forêt
+- **Réf. CGI** : 279-b septies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2000
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 <!-- p. 192 -->
@@ -10669,64 +11529,70 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 73 02 16 Taux de 5,5 % applicable aux logements en accession sociale à la propriété dans les quartiers en rénovation urbaine
 
-<!-- tableau id=p192-t182 pages=192 unite="millions d'euros" -->
+<!-- tableau id=p192-t182 pages=192 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 50 | 100 | 150 |
 <!-- /tableau -->
 
 <!-- champs id=p192-c01 -->
-- **Mission et programme :** Ville et logement / Rénovation urbaine
-- **Réf. CGI :** 278 sexies-I-6
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Ville et logement / Rénovation urbaine
+- **Réf. CGI** : 278 sexies-I-6
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 73 02 18 Application du taux réduit de la TVA à la fourniture par réseaux d'énergie d'origine renouvelable et aux abonnements
 
-<!-- tableau id=p192-t353 pages=192 unite="millions d'euros" -->
+<!-- tableau id=p192-t353 pages=192 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 5 | 10 | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p192-c02 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Conduite et pilotage des politiques de l’écologie, du développement et de l'aménagement durables
-- **Réf. CGI :** 279-b decies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Écologie, développement et aménagement durables / Conduite et pilotage des politiques de l’écologie, du développement et de l'aménagement durables
+- **Réf. CGI** : 279-b decies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 #### Taux particuliers
 
 ##### 73 03 01 Taux de 2,10 % applicable aux droits d'entrée des 140 premières représentations de certains spectacles
 
-<!-- tableau id=p192-t561 pages=192 unite="millions d'euros" -->
+<!-- tableau id=p192-t561 pages=192 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 45 | 45 | 50 |
 <!-- /tableau -->
 
 <!-- champs id=p192-c03 -->
-- **Mission et programme :** Culture / Création
-- **Réf. CGI :** 281 quater, 89 ter de l'annexe III
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 1.500
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1970
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Culture / Création
+- **Réf. CGI** : 281 quater, 89 ter de l'annexe III
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 1.500
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1970
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 <!-- p. 193 -->
@@ -10736,62 +11602,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 73 03 02 Taux de 2,10 % applicable aux ventes d'animaux de boucherie et de charcuterie à des personnes non assujetties à la TVA
 
-<!-- tableau id=p193-t182 pages=193 unite="millions d'euros" -->
+<!-- tableau id=p193-t182 pages=193 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p193-c01 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
-- **Réf. CGI :** 281 sexies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 3.000
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1970
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
+- **Réf. CGI** : 281 sexies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 3.000
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1970
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 ##### 73 03 03 Taux de 2,10 % applicable aux médicaments remboursables ou soumis à autorisation temporaire d'utilisation et aux produits sanguins
 
-<!-- tableau id=p193-t353 pages=193 unite="millions d'euros" -->
+<!-- tableau id=p193-t353 pages=193 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1050 | 1070 | 1090 |
 <!-- /tableau -->
 
 <!-- champs id=p193-c02 -->
-- **Mission et programme :** Santé / Offre de soins et qualité du système de soins
-- **Réf. CGI :** 281 octies 1er et 2ème alinéas
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 24.700
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1989
-- **Année de dernière modification substantielle de la dépense :** 2002
+- **Mission et programme** : Santé / Offre de soins et qualité du système de soins
+- **Réf. CGI** : 281 octies 1er et 2ème alinéas
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 24.700
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1989
+- **Année de dernière modification substantielle de la dépense** : 2002
 <!-- /champs -->
 
 ##### 73 03 05 Taux de 2,10 % applicable aux publications de presse
 
-<!-- tableau id=p193-t515 pages=193 unite="millions d'euros" -->
+<!-- tableau id=p193-t515 pages=193 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 200 | 205 | 210 |
 <!-- /tableau -->
 
 <!-- champs id=p193-c03 -->
-- **Mission et programme :** Médias / Presse
-- **Réf. CGI :** 298 septies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 2.320
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1976
-- **Année de dernière modification substantielle de la dépense :** 1987
+- **Mission et programme** : Médias / Presse
+- **Réf. CGI** : 298 septies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 2.320
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1976
+- **Année de dernière modification substantielle de la dépense** : 1987
 <!-- /champs -->
 
 <!-- p. 194 -->
@@ -10801,22 +11673,24 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 73 03 06 Taux particuliers applicables à divers produits et services consommés ou utilisés en Corse
 
-<!-- tableau id=p194-t182 pages=194 unite="millions d'euros" -->
+<!-- tableau id=p194-t182 pages=194 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 155 | 160 | 165 |
 <!-- /tableau -->
 
 <!-- champs id=p194-c01 -->
-- **Mission et programme :** Politique des territoires / Aménagement du territoire
-- **Réf. CGI :** 297
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 24.000
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1967
-- **Année de dernière modification substantielle de la dépense :** 1992
+- **Mission et programme** : Politique des territoires / Aménagement du territoire
+- **Réf. CGI** : 297
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 24.000
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1967
+- **Année de dernière modification substantielle de la dépense** : 1992
 <!-- /champs -->
 
 <!-- p. 195 -->
@@ -10828,61 +11702,67 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 74 01 02 Franchise en base pour les avocats et les avoués dont le chiffre d'affaires n'excède pas 37 400 €
 
-<!-- tableau id=p195-t205 pages=195 unite="millions d'euros" -->
+<!-- tableau id=p195-t205 pages=195 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 10 | 10 | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p195-c01 -->
-- **Mission et programme :** Justice / Accès au droit et à la justice
-- **Réf. CGI :** 293 B-III-1°
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 10.000
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1990
-- **Année de dernière modification substantielle de la dépense :** 1992
+- **Mission et programme** : Justice / Accès au droit et à la justice
+- **Réf. CGI** : 293 B-III-1°
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 10.000
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1990
+- **Année de dernière modification substantielle de la dépense** : 1992
 <!-- /champs -->
 
 ##### 74 01 03 Franchise en base pour les auteurs et les interprètes des œuvres de l'esprit dont le chiffre d'affaires n'excède pas 37 400 €
 
-<!-- tableau id=p195-t367 pages=195 unite="millions d'euros" -->
+<!-- tableau id=p195-t367 pages=195 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 5 | 5 | 5 |
 <!-- /tableau -->
 
 <!-- champs id=p195-c02 -->
-- **Mission et programme :** Culture / Création
-- **Réf. CGI :** 293 B-III-2°
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 6.000
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1992
-- **Année de dernière modification substantielle de la dépense :** 1992
+- **Mission et programme** : Culture / Création
+- **Réf. CGI** : 293 B-III-2°
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 6.000
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1992
+- **Année de dernière modification substantielle de la dépense** : 1992
 <!-- /champs -->
 
 ##### 74 01 05 Franchise en base pour les activités lucratives accessoires des associations sans but lucratif lorsque les recettes correspondantes n'excèdent pas 60 000 €
 
-<!-- tableau id=p195-t530 pages=195 unite="millions d'euros" -->
+<!-- tableau id=p195-t530 pages=195 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p195-c03 -->
-- **Mission et programme :** Sport, jeunesse et vie associative / Jeunesse et vie associative
-- **Missions / programmes à titre subsidiaire :** Solidarité, insertion et égalité des chances / Prévention de l'exclusion et insertion des personnes vulnérables
-- **Réf. CGI :** 261-7-1°
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1975
-- **Année de dernière modification substantielle de la dépense :** 2002
+- **Mission et programme** : Sport, jeunesse et vie associative / Jeunesse et vie associative
+- **Missions / programmes à titre subsidiaire** : Solidarité, insertion et égalité des chances / Prévention de l'exclusion et insertion des personnes vulnérables
+- **Réf. CGI** : 261-7-1°
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1975
+- **Année de dernière modification substantielle de la dépense** : 2002
 <!-- /champs -->
 
 <!-- p. 196 -->
@@ -10892,23 +11772,25 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 74 01 06 Déduction intégrale de la TVA par les organismes du service public de la communication audiovisuelle consécutive à la soumission de la redevance au taux de TVA de 2,10%
 
-<!-- tableau id=p196-t182 pages=196 unite="millions d'euros" -->
+<!-- tableau id=p196-t182 pages=196 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 200 | 200 | 210 |
 <!-- /tableau -->
 
 <!-- champs id=p196-c01 -->
-- **Mission et programme :** Avances à l'audiovisuel public / France Télévisions
-- **Missions / programmes à titre subsidiaire :** Avances à l'audiovisuel public / ARTE-France; Avances à l'audiovisuel public / Radio France; Avances à l'audiovisuel public / Radio France Internationale; Avances à l'audiovisuel public / Institut national de l'audiovisuel
-- **Réf. CGI :** 281 nonies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 9
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 1990
-- **Année de dernière modification substantielle de la dépense :** 2003
+- **Mission et programme** : Avances à l'audiovisuel public / France Télévisions
+- **Missions / programmes à titre subsidiaire** : Avances à l'audiovisuel public / ARTE-France; Avances à l'audiovisuel public / Radio France; Avances à l'audiovisuel public / Radio France Internationale; Avances à l'audiovisuel public / Institut national de l'audiovisuel
+- **Réf. CGI** : 281 nonies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 9
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 1990
+- **Année de dernière modification substantielle de la dépense** : 2003
 <!-- /champs -->
 
 <!-- p. 197 -->
@@ -10921,63 +11803,69 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 80 01 01 Exonération de TIPP pour les produits pétroliers utilisés par certains bateaux
 
-<!-- tableau id=p197-t205 pages=197 unite="millions d'euros" -->
+<!-- tableau id=p197-t205 pages=197 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 142 | 135 | 140 |
 <!-- /tableau -->
 
 <!-- champs id=p197-c01 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
-- **Code des Douanes :** 190
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1928
-- **Année de dernière modification substantielle de la dépense :** 1978
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
+- **Code des Douanes** : 190
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1928
+- **Année de dernière modification substantielle de la dépense** : 1978
 <!-- /champs -->
 
 ##### 80 01 02 Exonération pour auto-consommation des produits pétroliers dans les raffineries
 
-<!-- tableau id=p197-t386 pages=197 unite="millions d'euros" -->
+<!-- tableau id=p197-t386 pages=197 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 98 | 100 | 100 |
 <!-- /tableau -->
 
 <!-- champs id=p197-c02 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Énergie et matières premières
-- **Code des Douanes :** 165 B-2
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 5
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1956
-- **Année de dernière modification substantielle de la dépense :** 1966
+- **Mission et programme** : Écologie, développement et aménagement durables / Énergie et matières premières
+- **Code des Douanes** : 165 B-2
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 5
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1956
+- **Année de dernière modification substantielle de la dépense** : 1966
 <!-- /champs -->
 
 ##### 80 01 03 Exonération de TIPP pour les carburants utilisés par les chauffeurs de taxi dans la limite d'un contingent annuel
 
-<!-- tableau id=p197-t566 pages=197 unite="millions d'euros" -->
+<!-- tableau id=p197-t566 pages=197 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 82 | 85 | 30 |
 <!-- /tableau -->
 
 <!-- champs id=p197-c03 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Transports terrestres et maritimes
-- **Missions / programmes à titre subsidiaire :** Écologie, développement et aménagement durables / Énergie et matières premières
-- **Code des Douanes :** 265 sexies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 28.000
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1982
-- **Année de dernière modification substantielle de la dépense :** 2001
+- **Mission et programme** : Écologie, développement et aménagement durables / Transports terrestres et maritimes
+- **Missions / programmes à titre subsidiaire** : Écologie, développement et aménagement durables / Énergie et matières premières
+- **Code des Douanes** : 265 sexies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 28.000
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1982
+- **Année de dernière modification substantielle de la dépense** : 2001
 <!-- /champs -->
 
 <!-- p. 198 -->
@@ -10987,62 +11875,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 80 01 04 Exonération de TIPP pour les carburants utilisés par certains commerçants sédentaires qui effectuent des ventes ambulantes, dans la limite de 1500 litres par an
 
-<!-- tableau id=p198-t182 pages=198 unite="millions d'euros" -->
+<!-- tableau id=p198-t182 pages=198 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 4 | _ | _ |
 <!-- /tableau -->
 
 <!-- champs id=p198-c01 -->
-- **Mission et programme :** Politique des territoires / Aménagement du territoire
-- **Code des Douanes :** 265 sexies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 5.400
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1989
-- **Année de dernière modification substantielle de la dépense :** 2001
+- **Mission et programme** : Politique des territoires / Aménagement du territoire
+- **Code des Douanes** : 265 sexies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 5.400
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1989
+- **Année de dernière modification substantielle de la dépense** : 2001
 <!-- /champs -->
 
 ##### 80 01 07 Exonération plafonnée de TIPP pour les esters méthyliques d'huiles végétales, les esters méthyliques d'huile animale, les biogazoles de synthèse, les esters éthyliques d'huile végétale incorporés au gazole ou au fioul domestique, le contenu en alcool des dérivés de l'alcool éthylique et l'alcool éthylique d'origine agricole incorporé directement aux supercarburants ou au superéthanol E85
 
-<!-- tableau id=p198-t363 pages=198 unite="millions d'euros" -->
+<!-- tableau id=p198-t363 pages=198 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 259 | 610 | 1090 |
 <!-- /tableau -->
 
 <!-- champs id=p198-c02 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
-- **Code des Douanes :** 265 bis A
-- **Bénéficiaires :** Entreprises, Ménages
-- **Nombre de bénéficiaires :** 60
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1995
-- **Année de dernière modification substantielle de la dépense :** 1997
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
+- **Code des Douanes** : 265 bis A
+- **Bénéficiaires** : Entreprises, Ménages
+- **Nombre de bénéficiaires** : 60
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1995
+- **Année de dernière modification substantielle de la dépense** : 1997
 <!-- /champs -->
 
 ##### 80 01 08 Exonération de TIPP pendant 5 ans pour les huiles minérales consommées aux fins de cogénération
 
-<!-- tableau id=p198-t581 pages=198 unite="millions d'euros" -->
+<!-- tableau id=p198-t581 pages=198 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p198-c03 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Protection de l'environnement et prévention des risques
-- **Code des Douanes :** 266 quinquies A
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 2
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1992
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Écologie, développement et aménagement durables / Protection de l'environnement et prévention des risques
+- **Code des Douanes** : 266 quinquies A
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 2
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1992
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 199 -->
@@ -11052,60 +11946,66 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 80 01 09 Exonération de TIPP pour les carburéacteurs utilisés à bord des aéronefs
 
-<!-- tableau id=p199-t182 pages=199 unite="millions d'euros" -->
+<!-- tableau id=p199-t182 pages=199 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1395 | 1430 | _ |
 <!-- /tableau -->
 
 <!-- champs id=p199-c01 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Transports aériens
-- **Code des Douanes :** 265 bis-1-b
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 400
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1928
-- **Année de dernière modification substantielle de la dépense :** 2001
+- **Mission et programme** : Écologie, développement et aménagement durables / Transports aériens
+- **Code des Douanes** : 265 bis-1-b
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 400
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1928
+- **Année de dernière modification substantielle de la dépense** : 2001
 <!-- /champs -->
 
 ##### 80 01 11 Exonération de taxe intérieure de consommation sur les produits pétroliers pour les huiles végétales pures utilisées comme carburant agricole ou pour l'avitaillement des navires de pêche professionnelle
 
-<!-- tableau id=p199-t353 pages=199 unite="millions d'euros" -->
+<!-- tableau id=p199-t353 pages=199 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p199-c02 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
-- **Code des Douanes :** 265 ter
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
+- **Code des Douanes** : 265 ter
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 80 01 12 Exonération de TIPP pour le ministère de la défense
 
-<!-- tableau id=p199-t514 pages=199 unite="millions d'euros" -->
+<!-- tableau id=p199-t514 pages=199 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 36 | 37 | 38 |
 <!-- /tableau -->
 
 <!-- champs id=p199-c03 -->
-- **Mission et programme :** Défense / Préparation et emploi des forces
-- **Code des Douanes :** 265 bis-1-d
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 1
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Défense / Préparation et emploi des forces
+- **Code des Douanes** : 265 bis-1-d
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 1
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 <!-- p. 200 -->
@@ -11117,62 +12017,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 80 02 01 Taux réduit de TIPP applicable au fioul domestique utilisé comme carburant diesel
 
-<!-- tableau id=p200-t199 pages=200 unite="millions d'euros" -->
+<!-- tableau id=p200-t199 pages=200 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1470 | 1400 | 1470 |
 <!-- /tableau -->
 
 <!-- champs id=p200-c01 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
-- **Code des Douanes :** 265 (tableau B)
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 2004
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
+- **Code des Douanes** : 265 (tableau B)
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 2004
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 ##### 80 02 03 Taux réduit de TIPP pour les butanes et propanes utilisés comme carburant sous condition d'emploi
 
-<!-- tableau id=p200-t380 pages=200 unite="millions d'euros" -->
+<!-- tableau id=p200-t380 pages=200 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 6 | 6 | 6 |
 <!-- /tableau -->
 
 <!-- champs id=p200-c02 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Conduite et pilotage des politiques de l’écologie, du développement et de l'aménagement durables
-- **Code des Douanes :** 265 (tableau B)
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1993
-- **Année de dernière modification substantielle de la dépense :** 1993
+- **Mission et programme** : Écologie, développement et aménagement durables / Conduite et pilotage des politiques de l’écologie, du développement et de l'aménagement durables
+- **Code des Douanes** : 265 (tableau B)
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1993
+- **Année de dernière modification substantielle de la dépense** : 1993
 <!-- /champs -->
 
 ##### 80 02 04 Taux réduit de TIPP applicable aux carburéacteurs utilisés sous condition d'emploi
 
-<!-- tableau id=p200-t570 pages=200 unite="millions d'euros" -->
+<!-- tableau id=p200-t570 pages=200 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p200-c03 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Transports aériens
-- **Code des Douanes :** 265 (tableau B)
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1966
-- **Année de dernière modification substantielle de la dépense :** 1966
+- **Mission et programme** : Écologie, développement et aménagement durables / Transports aériens
+- **Code des Douanes** : 265 (tableau B)
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1966
+- **Année de dernière modification substantielle de la dépense** : 1966
 <!-- /champs -->
 
 <!-- p. 201 -->
@@ -11182,66 +12088,72 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 80 02 06 Taux réduit de TIPP applicable aux émulsions d'eau dans du gazole utilisé sous conditions d'emploi
 
-<!-- tableau id=p201-t181 pages=201 unite="millions d'euros" -->
+<!-- tableau id=p201-t181 pages=201 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 0 | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p201-c01 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Conduite et pilotage des politiques de l’écologie, du développement et de l'aménagement durables
-- **Code des Douanes :** 265 (tableau B)
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1999
-- **Année de dernière modification substantielle de la dépense :** 1999
+- **Mission et programme** : Écologie, développement et aménagement durables / Conduite et pilotage des politiques de l’écologie, du développement et de l'aménagement durables
+- **Code des Douanes** : 265 (tableau B)
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1999
+- **Année de dernière modification substantielle de la dépense** : 1999
 <!-- /champs -->
 
 #### Détaxe
 
 ##### 80 03 02 Détaxe applicable aux supercarburants et essences consommés en Corse
 
-<!-- tableau id=p201-t390 pages=201 unite="millions d'euros" -->
+<!-- tableau id=p201-t390 pages=201 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p201-c02 -->
-- **Mission et programme :** Politique des territoires / Aménagement du territoire
-- **Code des Douanes :** 265 quinquies
-- **Bénéficiaires :** Entreprises, Ménages
-- **Nombre de bénéficiaires :** 150.000
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2000
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Politique des territoires / Aménagement du territoire
+- **Code des Douanes** : 265 quinquies
+- **Bénéficiaires** : Entreprises, Ménages
+- **Nombre de bénéficiaires** : 150.000
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2000
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 #### Dispositions diverses
 
 ##### 80 04 01 Exclusion des DOM du champ d'application de la TIPP
 
-<!-- tableau id=p201-t569 pages=201 unite="millions d'euros" -->
+<!-- tableau id=p201-t569 pages=201 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 120 | 130 | 130 |
 <!-- /tableau -->
 
 <!-- champs id=p201-c03 -->
-- **Mission et programme :** Outre-mer / Conditions de vie outre-mer
-- **Code des Douanes :** 267
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2001
-- **Année de dernière modification substantielle de la dépense :** 2001
+- **Mission et programme** : Outre-mer / Conditions de vie outre-mer
+- **Code des Douanes** : 267
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2001
+- **Année de dernière modification substantielle de la dépense** : 2001
 <!-- /champs -->
 
 <!-- p. 202 -->
@@ -11251,62 +12163,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 80 04 02 Remboursement de la taxe intérieure de consommation sur le gaz naturel et sur le gaz de pétrole liquéfié carburant aux exploitants de transport public et de bennes de ramassage des déchets ménagers dans la limite d'un contingent annuel
 
-<!-- tableau id=p202-t182 pages=202 unite="millions d'euros" -->
+<!-- tableau id=p202-t182 pages=202 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
 <!-- champs id=p202-c01 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Protection de l'environnement et prévention des risques
-- **Code des Douanes :** 265 sexies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1997
-- **Année de dernière modification substantielle de la dépense :** 2001
+- **Mission et programme** : Écologie, développement et aménagement durables / Protection de l'environnement et prévention des risques
+- **Code des Douanes** : 265 sexies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1997
+- **Année de dernière modification substantielle de la dépense** : 2001
 <!-- /champs -->
 
 ##### 80 04 03 Remboursement d'une fraction de TIPP sur le gazole utilisé par certains véhicules routiers
 
-<!-- tableau id=p202-t382 pages=202 unite="millions d'euros" -->
+<!-- tableau id=p202-t382 pages=202 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 196 | 240 | 280 |
 <!-- /tableau -->
 
 <!-- champs id=p202-c02 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Transports terrestres et maritimes
-- **Code des Douanes :** 265 septies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 25.000
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1999
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Écologie, développement et aménagement durables / Transports terrestres et maritimes
+- **Code des Douanes** : 265 septies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 25.000
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1999
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 ##### 80 04 04 Remboursement d'une fraction de TIPP sur le gazole utilisé par les exploitants de transport public routier en commun de voyageurs
 
-<!-- tableau id=p202-t562 pages=202 unite="millions d'euros" -->
+<!-- tableau id=p202-t562 pages=202 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 21 | 25 | 30 |
 <!-- /tableau -->
 
 <!-- champs id=p202-c03 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Transports terrestres et maritimes
-- **Code des Douanes :** 265 octies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 15.000
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2001
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Écologie, développement et aménagement durables / Transports terrestres et maritimes
+- **Code des Douanes** : 265 octies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 15.000
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2001
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 203 -->
@@ -11316,42 +12234,46 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 80 04 05 Remboursement partiel de la TIPP et de la TICGN en faveur des agriculteurs
 
-<!-- tableau id=p203-t182 pages=203 unite="millions d'euros" -->
+<!-- tableau id=p203-t182 pages=203 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 143 | 76 | _ |
 <!-- /tableau -->
 
 <!-- champs id=p203-c01 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
-- **Réf. CGI :** Non codifié par le législateur
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2004
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
+- **Réf. CGI** : Non codifié par le législateur
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2004
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 80 04 06 Autorisation à titre expérimental de l'usage des huiles végétales pures (HVP) comme carburant pour les flottes captives des collectivités locales ou de leurs groupements ayant signé avec l'Etat un protocole permettant d'encadrer cet usage et soumission à la TICGN de ces HVP au tarif applicable au gazole
 
-<!-- tableau id=p203-t352 pages=203 unite="millions d'euros" -->
+<!-- tableau id=p203-t352 pages=203 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p203-c02 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
-- **Réf. CGI :** 265 ter-3
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
+- **Réf. CGI** : 265 ter-3
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 <!-- p. 204 -->
@@ -11364,21 +12286,23 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 92 01 01 Exonération de taxe sur les messages passés pour le compte d'oeuvres d'utilité publique à l'occasion de grandes campagnes nationales
 
-<!-- tableau id=p204-t205 pages=204 unite="millions d'euros" -->
+<!-- tableau id=p204-t205 pages=204 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p204-c01 -->
-- **Mission et programme :** Santé / Santé publique et prévention
-- **Missions / programmes à titre subsidiaire :** Sport, jeunesse et vie associative / Jeunesse et vie associative
-- **Réf. CGI :** 302 bis KA
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1981
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Santé / Santé publique et prévention
+- **Missions / programmes à titre subsidiaire** : Sport, jeunesse et vie associative / Jeunesse et vie associative
+- **Réf. CGI** : 302 bis KA
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1981
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 <!-- p. 205 -->
@@ -11390,40 +12314,44 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 94 01 01 Exonération en faveur de certaines catégories de navires de plaisance
 
-<!-- tableau id=p205-t205 pages=205 unite="millions d'euros" -->
+<!-- tableau id=p205-t205 pages=205 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 | _ | _ |
 <!-- /tableau -->
 
 <!-- champs id=p205-c01 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Code des Douanes :** 223, 224
-- **Bénéficiaires :** Entreprises, Ménages
-- **Nombre de bénéficiaires :** 63.000
-- **Chiffrage :** Reconstitution de base taxable à partir de données extérieures à la DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1967
-- **Année de dernière modification substantielle de la dépense :** 1983
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Code des Douanes** : 223, 224
+- **Bénéficiaires** : Entreprises, Ménages
+- **Nombre de bénéficiaires** : 63.000
+- **Chiffrage** : Reconstitution de base taxable à partir de données extérieures à la DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1967
+- **Année de dernière modification substantielle de la dépense** : 1983
 <!-- /champs -->
 
 ##### 94 01 02 Exonération pour les navires de pêche et de commerce de tout tonnage
 
-<!-- tableau id=p205-t386 pages=205 unite="millions d'euros" -->
+<!-- tableau id=p205-t386 pages=205 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p205-c02 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
-- **Code des Douanes :** 223
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1984
-- **Année de dernière modification substantielle de la dépense :** 1984
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
+- **Code des Douanes** : 223
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1984
+- **Année de dernière modification substantielle de la dépense** : 1984
 <!-- /champs -->
 
 <!-- p. 206 -->
@@ -11438,62 +12366,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 05 01 01 Exonération en faveur des personnes âgées ou de condition modeste
 
-<!-- tableau id=p206-t218 pages=206 unite="millions d'euros" -->
+<!-- tableau id=p206-t218 pages=206 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 265 | 278 | 291 |
 <!-- /tableau -->
 
 <!-- champs id=p206-c01 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance
-- **Réf. CGI :** 1390, 1391
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 1,1 Millions
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1965
-- **Année de dernière modification substantielle de la dépense :** 1996
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance
+- **Réf. CGI** : 1390, 1391
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 1,1 Millions
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1965
+- **Année de dernière modification substantielle de la dépense** : 1996
 <!-- /champs -->
 
 ##### 05 01 02 Exonération en faveur des immeubles à caractère social
 
-<!-- tableau id=p206-t379 pages=206 unite="millions d'euros" -->
+<!-- tableau id=p206-t379 pages=206 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 5 | 5 | 4 |
 <!-- /tableau -->
 
 <!-- champs id=p206-c02 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 1384, 1384 A à D
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 1,2 Millions
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1936
-- **Année de dernière modification substantielle de la dépense :** 2007
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 1384, 1384 A à D
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 1,2 Millions
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1936
+- **Année de dernière modification substantielle de la dépense** : 2007
 <!-- /champs -->
 
 ##### 05 01 03 Exonération en faveur des immeubles situés dans les ZFU créées en 1996
 
-<!-- tableau id=p206-t541 pages=206 unite="millions d'euros" -->
+<!-- tableau id=p206-t541 pages=206 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 5 | 3 | 3 |
 <!-- /tableau -->
 
 <!-- champs id=p206-c03 -->
-- **Mission et programme :** Ville et logement / Équité sociale et territoriale et soutien
-- **Réf. CGI :** 1383 B
-- **Bénéficiaires :** Entreprises, Ménages
-- **Nombre de bénéficiaires :** 2.800
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1996
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Ville et logement / Équité sociale et territoriale et soutien
+- **Réf. CGI** : 1383 B
+- **Bénéficiaires** : Entreprises, Ménages
+- **Nombre de bénéficiaires** : 2.800
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1996
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 <!-- p. 207 -->
@@ -11503,62 +12437,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 05 01 04 Exonération en faveur des immeubles situés dans les ZFU créées en 2003
 
-<!-- tableau id=p207-t182 pages=207 unite="millions d'euros" -->
+<!-- tableau id=p207-t182 pages=207 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 6 | 7 | 7 |
 <!-- /tableau -->
 
 <!-- champs id=p207-c01 -->
-- **Mission et programme :** Ville et logement / Équité sociale et territoriale et soutien
-- **Réf. CGI :** 1383 C
-- **Bénéficiaires :** Entreprises, Ménages
-- **Nombre de bénéficiaires :** 3.000
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2003
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Ville et logement / Équité sociale et territoriale et soutien
+- **Réf. CGI** : 1383 C
+- **Bénéficiaires** : Entreprises, Ménages
+- **Nombre de bénéficiaires** : 3.000
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2003
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 05 01 05 Exonération en faveur des bâtiments liés à certaines activités équestres
 
-<!-- tableau id=p207-t334 pages=207 unite="millions d'euros" -->
+<!-- tableau id=p207-t334 pages=207 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 | 1 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p207-c02 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
-- **Réf. CGI :** 1382-6°-a
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1890
-- **Année de dernière modification substantielle de la dépense :** 1992
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
+- **Réf. CGI** : 1382-6°-a
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1890
+- **Année de dernière modification substantielle de la dépense** : 1992
 <!-- /champs -->
 
 ##### 05 01 06 Abattement en faveur des immeubles en ZUS
 
-<!-- tableau id=p207-t505 pages=207 unite="millions d'euros" -->
+<!-- tableau id=p207-t505 pages=207 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 95 | 95 | 96 |
 <!-- /tableau -->
 
 <!-- champs id=p207-c03 -->
-- **Mission et programme :** Politique des territoires / Aménagement du territoire
-- **Réf. CGI :** 1388 bis
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 1,2 Millions
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2000
-- **Année de dernière modification substantielle de la dépense :** 2007
+- **Mission et programme** : Politique des territoires / Aménagement du territoire
+- **Réf. CGI** : 1388 bis
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 1,2 Millions
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2000
+- **Année de dernière modification substantielle de la dépense** : 2007
 <!-- /champs -->
 
 <!-- p. 208 -->
@@ -11568,64 +12508,70 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 05 01 07 Abattement en faveur des immeubles anti-sismiques DOM
 
-<!-- tableau id=p208-t181 pages=208 unite="millions d'euros" -->
+<!-- tableau id=p208-t181 pages=208 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p208-c01 -->
-- **Mission et programme :** Outre-mer / Conditions de vie outre-mer
-- **Réf. CGI :** 1388 ter
-- **Bénéficiaires :** Entreprises, Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2003
-- **Année de dernière modification substantielle de la dépense :** 2003
+- **Mission et programme** : Outre-mer / Conditions de vie outre-mer
+- **Réf. CGI** : 1388 ter
+- **Bénéficiaires** : Entreprises, Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2003
+- **Année de dernière modification substantielle de la dépense** : 2003
 <!-- /champs -->
 
 ##### 05 01 08 Exonération en faveur des établissements existants ou créés entre le 1er janvier 2006 et le 31 décembre 2011 dans la première ou la deuxième ou la troisième génération de ZFU
 
-<!-- tableau id=p208-t334 pages=208 unite="millions d'euros" -->
+<!-- tableau id=p208-t334 pages=208 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p208-c02 -->
-- **Mission et programme :** Ville et logement / Équité sociale et territoriale et soutien
-- **Réf. CGI :** 1383 C bis
-- **Bénéficiaires :** Entreprises, Ménages
-- **Nombre de bénéficiaires :** 2.000
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Ville et logement / Équité sociale et territoriale et soutien
+- **Réf. CGI** : 1383 C bis
+- **Bénéficiaires** : Entreprises, Ménages
+- **Nombre de bénéficiaires** : 2.000
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 #### Dégrèvements à la charge de l'Etat
 
 ##### 05 02 01 Dégrèvement d'office en faveur des personnes de condition modeste 65-75 ans
 
-<!-- tableau id=p208-t524 pages=208 unite="millions d'euros" -->
+<!-- tableau id=p208-t524 pages=208 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 52 | 55 | 57 |
 <!-- /tableau -->
 
 <!-- champs id=p208-c03 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance
-- **Réf. CGI :** 1391 B
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 531.300
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2000
-- **Année de dernière modification substantielle de la dépense :** 2001
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance
+- **Réf. CGI** : 1391 B
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 531.300
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2000
+- **Année de dernière modification substantielle de la dépense** : 2001
 <!-- /champs -->
 
 <!-- p. 209 -->
@@ -11635,56 +12581,62 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 05 02 02 Dépenses pour faciliter l'accessibilité pour personnes handicapées
 
-<!-- tableau id=p209-t182 pages=209 unite="millions d'euros" -->
+<!-- tableau id=p209-t182 pages=209 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p209-c01 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance
-- **Réf. CGI :** 1391 C
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2001
-- **Année de dernière modification substantielle de la dépense :** 2001
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance
+- **Réf. CGI** : 1391 C
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2001
+- **Année de dernière modification substantielle de la dépense** : 2001
 <!-- /champs -->
 
 ##### 05 02 03 Dépenses engagées à raison de travaux dans le cadre de la prévention des risques technologiques
 
-<!-- tableau id=p209-t324 pages=209 unite="millions d'euros" -->
+<!-- tableau id=p209-t324 pages=209 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p209-c02 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Protection de l'environnement et prévention des risques
-- **Réf. CGI :** 1391 D
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2003
-- **Année de dernière modification substantielle de la dépense :** 2003
+- **Mission et programme** : Écologie, développement et aménagement durables / Protection de l'environnement et prévention des risques
+- **Réf. CGI** : 1391 D
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2003
+- **Année de dernière modification substantielle de la dépense** : 2003
 <!-- /champs -->
 
 ##### 05 02 04 Dégrèvement égal au quart des dépenses à raison des travaux d'économie d'énergie, sur la cotisation de taxe foncière sur les propriétés bâties pour les organismes HLM et les SEM
 
-<!-- tableau id=p209-t476 pages=209 unite="millions d'euros" -->
+<!-- tableau id=p209-t476 pages=209 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p209-c03 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Conduite et pilotage des politiques de l’écologie, du développement et de l'aménagement durables
-- **Réf. CGI :** 1391 E
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Écologie, développement et aménagement durables / Conduite et pilotage des politiques de l’écologie, du développement et de l'aménagement durables
+- **Réf. CGI** : 1391 E
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 210 -->
@@ -11698,62 +12650,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 06 01 01 Exonération des parts départementales et régionales en faveur des terres agricoles
 
-<!-- tableau id=p210-t218 pages=210 unite="millions d'euros" -->
+<!-- tableau id=p210-t218 pages=210 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 322 | 315 | 319 |
 <!-- /tableau -->
 
 <!-- champs id=p210-c01 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
-- **Réf. CGI :** 1586 D, 1599 ter D
-- **Bénéficiaires :** Entreprises, Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1992
-- **Année de dernière modification substantielle de la dépense :** 1993
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
+- **Réf. CGI** : 1586 D, 1599 ter D
+- **Bénéficiaires** : Entreprises, Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1992
+- **Année de dernière modification substantielle de la dépense** : 1993
 <!-- /champs -->
 
 ##### 06 01 02 Exonération de la part communale et intercommunale en faveur des terres agricoles à concurrence de 20%
 
-<!-- tableau id=p210-t398 pages=210 unite="millions d'euros" -->
+<!-- tableau id=p210-t398 pages=210 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 163 | 166 | 170 |
 <!-- /tableau -->
 
 <!-- champs id=p210-c02 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
-- **Réf. CGI :** 1394 B bis
-- **Bénéficiaires :** Entreprises, Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
+- **Réf. CGI** : 1394 B bis
+- **Bénéficiaires** : Entreprises, Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 ##### 06 01 03 Exonération en faveur des terrains plantés en bois
 
-<!-- tableau id=p210-t579 pages=210 unite="millions d'euros" -->
+<!-- tableau id=p210-t579 pages=210 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 6 | 7 | 7 |
 <!-- /tableau -->
 
 <!-- champs id=p210-c03 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Forêt
-- **Réf. CGI :** 1395
-- **Bénéficiaires :** Entreprises, Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1941
-- **Année de dernière modification substantielle de la dépense :** 2001
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Forêt
+- **Réf. CGI** : 1395
+- **Bénéficiaires** : Entreprises, Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1941
+- **Année de dernière modification substantielle de la dépense** : 2001
 <!-- /champs -->
 
 <!-- p. 211 -->
@@ -11763,62 +12721,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 06 01 04 Exonération totale en faveur des terres agricoles situées en Corse
 
-<!-- tableau id=p211-t182 pages=211 unite="millions d'euros" -->
+<!-- tableau id=p211-t182 pages=211 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 | 2 | 2 |
 <!-- /tableau -->
 
 <!-- champs id=p211-c01 -->
-- **Mission et programme :** Politique des territoires / Aménagement du territoire
-- **Réf. CGI :** 1394 B
-- **Bénéficiaires :** Entreprises, Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1994
-- **Année de dernière modification substantielle de la dépense :** 1994
+- **Mission et programme** : Politique des territoires / Aménagement du territoire
+- **Réf. CGI** : 1394 B
+- **Bénéficiaires** : Entreprises, Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1994
+- **Année de dernière modification substantielle de la dépense** : 1994
 <!-- /champs -->
 
 ##### 06 01 05 Exonération en faveur des zones humides
 
-<!-- tableau id=p211-t334 pages=211 unite="millions d'euros" -->
+<!-- tableau id=p211-t334 pages=211 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 0 | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p211-c02 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Protection de l'environnement et prévention des risques
-- **Réf. CGI :** 1395 D
-- **Bénéficiaires :** Entreprises, Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Écologie, développement et aménagement durables / Protection de l'environnement et prévention des risques
+- **Réf. CGI** : 1395 D
+- **Bénéficiaires** : Entreprises, Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 ##### 06 01 06 Exonération en faveur des parcelles NATURA 2000
 
-<!-- tableau id=p211-t495 pages=211 unite="millions d'euros" -->
+<!-- tableau id=p211-t495 pages=211 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p211-c03 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Protection de l'environnement et prévention des risques
-- **Réf. CGI :** 1395 E
-- **Bénéficiaires :** Entreprises, Ménages
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2005
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Écologie, développement et aménagement durables / Protection de l'environnement et prévention des risques
+- **Réf. CGI** : 1395 E
+- **Bénéficiaires** : Entreprises, Ménages
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2005
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 212 -->
@@ -11828,60 +12792,66 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 06 01 07 Exonération en faveur de certains terrains situés dans le coeur d'un parc national sis dans un DOM
 
-<!-- tableau id=p212-t182 pages=212 unite="millions d'euros" -->
+<!-- tableau id=p212-t182 pages=212 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | _ | nc |
 <!-- /tableau -->
 
 <!-- champs id=p212-c01 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Protection de l'environnement et prévention des risques
-- **Réf. CGI :** 1395 F
-- **Bénéficiaires :** Entreprises, Ménages
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Écologie, développement et aménagement durables / Protection de l'environnement et prévention des risques
+- **Réf. CGI** : 1395 F
+- **Bénéficiaires** : Entreprises, Ménages
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 #### Dégrèvements à la charge de l'Etat
 
 ##### 06 02 01 Pertes de récoltes ou de bétail
 
-<!-- tableau id=p212-t351 pages=212 unite="millions d'euros" -->
+<!-- tableau id=p212-t351 pages=212 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 72 | 72 | 72 |
 <!-- /tableau -->
 
 <!-- champs id=p212-c02 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
-- **Réf. CGI :** 1398
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 960.000
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 1807
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
+- **Réf. CGI** : 1398
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 960.000
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 1807
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 ##### 06 02 02 Association foncière pastorale
 
-<!-- tableau id=p212-t522 pages=212 unite="millions d'euros" -->
+<!-- tableau id=p212-t522 pages=212 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | nc | nc | nc |
 <!-- /tableau -->
 
 <!-- champs id=p212-c03 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
-- **Réf. CGI :** 1398 A
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1995
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Valorisation des produits, orientation et régulation des marchés
+- **Réf. CGI** : 1398 A
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1995
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 <!-- p. 213 -->
@@ -11891,22 +12861,24 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 06 02 03 Dégrèvement d'office jeunes agriculteurs
 
-<!-- tableau id=p213-t182 pages=213 unite="millions d'euros" -->
+<!-- tableau id=p213-t182 pages=213 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 11 | 11 | 11 |
 <!-- /tableau -->
 
 <!-- champs id=p213-c01 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
-- **Réf. CGI :** 1647-00 bis
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 80.000
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1991
-- **Année de dernière modification substantielle de la dépense :** 2001
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
+- **Réf. CGI** : 1647-00 bis
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 80.000
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1991
+- **Année de dernière modification substantielle de la dépense** : 2001
 <!-- /champs -->
 
 <!-- p. 214 -->
@@ -11920,64 +12892,70 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 07 01 01 Exonération en faveur des personnes âgées, handicapées ou de condition modeste
 
-<!-- tableau id=p214-t218 pages=214 unite="millions d'euros" -->
+<!-- tableau id=p214-t218 pages=214 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 1190 | 1207 | 1227 |
 <!-- /tableau -->
 
 <!-- champs id=p214-c01 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Handicap et dépendance
-- **Réf. CGI :** 1414-I
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 3,5 Millions
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1967
-- **Année de dernière modification substantielle de la dépense :** 2002
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Handicap et dépendance
+- **Réf. CGI** : 1414-I
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 3,5 Millions
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1967
+- **Année de dernière modification substantielle de la dépense** : 2002
 <!-- /champs -->
 
 #### Dégrèvements à la charge de l'Etat
 
 ##### 07 02 01 Dégrèvement d'office gestionnaire de foyers et OSBL agréés pour les logements loués à des personnes défavorisées
 
-<!-- tableau id=p214-t407 pages=214 unite="millions d'euros" -->
+<!-- tableau id=p214-t407 pages=214 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 13 | 14 | 14 |
 <!-- /tableau -->
 
 <!-- champs id=p214-c02 -->
-- **Mission et programme :** Ville et logement / Développement et amélioration de l’offre de logement
-- **Réf. CGI :** 1414-II
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 9.200
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1998
-- **Année de dernière modification substantielle de la dépense :** 2002
+- **Mission et programme** : Ville et logement / Développement et amélioration de l’offre de logement
+- **Réf. CGI** : 1414-II
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 9.200
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1998
+- **Année de dernière modification substantielle de la dépense** : 2002
 <!-- /champs -->
 
 ##### 07 02 02 Dégrèvement d'office en faveur des bénéficiaires du RMI
 
-<!-- tableau id=p214-t578 pages=214 unite="millions d'euros" -->
+<!-- tableau id=p214-t578 pages=214 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 326 | 350 | 372 |
 <!-- /tableau -->
 
 <!-- champs id=p214-c03 -->
-- **Mission et programme :** Solidarité, insertion et égalité des chances / Prévention de l'exclusion et insertion des personnes vulnérables
-- **Réf. CGI :** 1414-III
-- **Bénéficiaires :** Ménages
-- **Nombre de bénéficiaires :** 889.000
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1991
-- **Année de dernière modification substantielle de la dépense :** 1999
+- **Mission et programme** : Solidarité, insertion et égalité des chances / Prévention de l'exclusion et insertion des personnes vulnérables
+- **Réf. CGI** : 1414-III
+- **Bénéficiaires** : Ménages
+- **Nombre de bénéficiaires** : 889.000
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1991
+- **Année de dernière modification substantielle de la dépense** : 1999
 <!-- /champs -->
 
 <!-- p. 215 -->
@@ -11991,62 +12969,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 08 01 01 Exonération au titre de certaines activités équestres
 
-<!-- tableau id=p215-t218 pages=215 unite="millions d'euros" -->
+<!-- tableau id=p215-t218 pages=215 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 | 2 | 1 |
 <!-- /tableau -->
 
 <!-- champs id=p215-c01 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
-- **Réf. CGI :** 1450
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1880
-- **Année de dernière modification substantielle de la dépense :** 2000
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
+- **Réf. CGI** : 1450
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1880
+- **Année de dernière modification substantielle de la dépense** : 2000
 <!-- /champs -->
 
 ##### 08 01 02 Exonération en faveur de certaines opérations réalisées dans les ZRR
 
-<!-- tableau id=p215-t389 pages=215 unite="millions d'euros" -->
+<!-- tableau id=p215-t389 pages=215 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 12 | 16 | 16 |
 <!-- /tableau -->
 
 <!-- champs id=p215-c02 -->
-- **Mission et programme :** Politique des territoires / Aménagement du territoire
-- **Réf. CGI :** 1465 A
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 3.100
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1995
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Politique des territoires / Aménagement du territoire
+- **Réf. CGI** : 1465 A
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 3.100
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1995
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 08 01 03 Exonération en faveur des établissements existants ou créés dans les ZRU
 
-<!-- tableau id=p215-t541 pages=215 unite="millions d'euros" -->
+<!-- tableau id=p215-t541 pages=215 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 13 | 11 | 10 |
 <!-- /tableau -->
 
 <!-- champs id=p215-c03 -->
-- **Mission et programme :** Politique des territoires / Aménagement du territoire
-- **Réf. CGI :** 1466 A-I ter
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 8.300
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1996
-- **Année de dernière modification substantielle de la dépense :** 2003
+- **Mission et programme** : Politique des territoires / Aménagement du territoire
+- **Réf. CGI** : 1466 A-I ter
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 8.300
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1996
+- **Année de dernière modification substantielle de la dépense** : 2003
 <!-- /champs -->
 
 <!-- p. 216 -->
@@ -12056,62 +13040,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 08 01 05 Exonération en faveur des établissements dans la Zone Franche Corse
 
-<!-- tableau id=p216-t181 pages=216 unite="millions d'euros" -->
+<!-- tableau id=p216-t181 pages=216 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | _ | _ |
 <!-- /tableau -->
 
 <!-- champs id=p216-c01 -->
-- **Mission et programme :** Politique des territoires / Aménagement du territoire
-- **Réf. CGI :** 1466 B
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 1.100
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1996
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Politique des territoires / Aménagement du territoire
+- **Réf. CGI** : 1466 B
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 1.100
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1996
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 08 01 06 Exonération en faveur des investissements PME en Corse
 
-<!-- tableau id=p216-t334 pages=216 unite="millions d'euros" -->
+<!-- tableau id=p216-t334 pages=216 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 2 | 3 | 3 |
 <!-- /tableau -->
 
 <!-- champs id=p216-c02 -->
-- **Mission et programme :** Politique des territoires / Aménagement du territoire
-- **Réf. CGI :** 1466 C
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 1.700
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2002
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Politique des territoires / Aménagement du territoire
+- **Réf. CGI** : 1466 C
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 1.700
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2002
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 08 01 07 Réduction de 25% des bases imposées en Corse au profit des communes et des EPCI. Suppression des parts départementales et régionales
 
-<!-- tableau id=p216-t487 pages=216 unite="millions d'euros" -->
+<!-- tableau id=p216-t487 pages=216 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 63 | 64 | 66 |
 <!-- /tableau -->
 
 <!-- champs id=p216-c03 -->
-- **Mission et programme :** Politique des territoires / Aménagement du territoire
-- **Réf. CGI :** 1472 A ter, 1586 bis, 1599 bis
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 21.800
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** très bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1994
-- **Année de dernière modification substantielle de la dépense :** 1994
+- **Mission et programme** : Politique des territoires / Aménagement du territoire
+- **Réf. CGI** : 1472 A ter, 1586 bis, 1599 bis
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 21.800
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : très bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1994
+- **Année de dernière modification substantielle de la dépense** : 1994
 <!-- /champs -->
 
 <!-- p. 217 -->
@@ -12121,62 +13111,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 08 01 08 Abattement dégressif en faveur des établissements situés dans la Zone Franche Corse et ayant préalablement fait l’objet d’une exonération totale
 
-<!-- tableau id=p217-t181 pages=217 unite="millions d'euros" -->
+<!-- tableau id=p217-t181 pages=217 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | ε | ε | ε |
 <!-- /tableau -->
 
 <!-- champs id=p217-c01 -->
-- **Mission et programme :** Politique des territoires / Aménagement du territoire
-- **Missions / programmes à titre subsidiaire :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 1466 B bis
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2002
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Politique des territoires / Aménagement du territoire
+- **Missions / programmes à titre subsidiaire** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 1466 B bis
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2002
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 08 01 09 Exonération en faveur des établissements existants ou créés dans les ZFU créées en 1996
 
-<!-- tableau id=p217-t362 pages=217 unite="millions d'euros" -->
+<!-- tableau id=p217-t362 pages=217 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 45 | 36 | 31 |
 <!-- /tableau -->
 
 <!-- champs id=p217-c02 -->
-- **Mission et programme :** Ville et logement / Équité sociale et territoriale et soutien
-- **Réf. CGI :** 1466 A-I quater
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 20.400
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1996
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Ville et logement / Équité sociale et territoriale et soutien
+- **Réf. CGI** : 1466 A-I quater
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 20.400
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1996
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 ##### 08 01 10 Exonération en faveur des établissements existants ou créés dans les ZFU créées en 2003
 
-<!-- tableau id=p217-t524 pages=217 unite="millions d'euros" -->
+<!-- tableau id=p217-t524 pages=217 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 17 | 19 | 19 |
 <!-- /tableau -->
 
 <!-- champs id=p217-c03 -->
-- **Mission et programme :** Ville et logement / Équité sociale et territoriale et soutien
-- **Réf. CGI :** 1466 A-I quinquies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 6.000
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2003
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Ville et logement / Équité sociale et territoriale et soutien
+- **Réf. CGI** : 1466 A-I quinquies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 6.000
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2003
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 <!-- p. 218 -->
@@ -12186,64 +13182,70 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 08 01 11 Exonération en faveur des établissements existants ou créés entre le 1er janvier 2006 et le 31 décembre 2011 dans la première ou la deuxième ou la troisième génération de ZFU
 
-<!-- tableau id=p218-t182 pages=218 unite="millions d'euros" -->
+<!-- tableau id=p218-t182 pages=218 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | 6 | 6 |
 <!-- /tableau -->
 
 <!-- champs id=p218-c01 -->
-- **Mission et programme :** Ville et logement / Équité sociale et territoriale et soutien
-- **Réf. CGI :** 1466 A-I sexies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** nd
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2006
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Ville et logement / Équité sociale et territoriale et soutien
+- **Réf. CGI** : 1466 A-I sexies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : nd
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2006
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 #### Dégrèvements à la charge de l'Etat
 
 ##### 08 02 01 Dégrèvement en faveur des entreprises disposant de véhicules routiers ou de bateaux
 
-<!-- tableau id=p218-t371 pages=218 unite="millions d'euros" -->
+<!-- tableau id=p218-t371 pages=218 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 238 | 248 | 258 |
 <!-- /tableau -->
 
 <!-- champs id=p218-c02 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Transports terrestres et maritimes
-- **Réf. CGI :** 1647 C
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 43.600
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1997
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Écologie, développement et aménagement durables / Transports terrestres et maritimes
+- **Réf. CGI** : 1647 C
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 43.600
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1997
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 ##### 08 02 02 Dégrèvement en faveur des entreprises de transport sanitaire
 
-<!-- tableau id=p218-t542 pages=218 unite="millions d'euros" -->
+<!-- tableau id=p218-t542 pages=218 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 23 | 18 | 19 |
 <!-- /tableau -->
 
 <!-- champs id=p218-c03 -->
-- **Mission et programme :** Santé / Offre de soins et qualité du système de soins
-- **Réf. CGI :** 1647 C bis
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 4.400
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2000
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Santé / Offre de soins et qualité du système de soins
+- **Réf. CGI** : 1647 C bis
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 4.400
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2000
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 <!-- p. 219 -->
@@ -12253,62 +13255,68 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 08 02 03 Dégrèvement en faveur des entreprises d'armement au commerce
 
-<!-- tableau id=p219-t182 pages=219 unite="millions d'euros" -->
+<!-- tableau id=p219-t182 pages=219 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 30 | 32 | 33 |
 <!-- /tableau -->
 
 <!-- champs id=p219-c01 -->
-- **Mission et programme :** Écologie, développement et aménagement durables / Sécurité et affaires maritimes
-- **Réf. CGI :** 1647 C ter
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 370
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2002
-- **Année de dernière modification substantielle de la dépense :** 2002
+- **Mission et programme** : Écologie, développement et aménagement durables / Sécurité et affaires maritimes
+- **Réf. CGI** : 1647 C ter
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 370
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2002
+- **Année de dernière modification substantielle de la dépense** : 2002
 <!-- /champs -->
 
 ##### 08 02 04 Dégrèvement afférent aux immobilisations affectées à la recherche
 
-<!-- tableau id=p219-t343 pages=219 unite="millions d'euros" -->
+<!-- tableau id=p219-t343 pages=219 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 19 | 22 | 23 |
 <!-- /tableau -->
 
 <!-- champs id=p219-c02 -->
-- **Mission et programme :** Recherche et enseignement supérieur / Recherches scientifiques et technologiques pluridisciplinaires
-- **Réf. CGI :** 1647 C quater
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 1.500
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2002
-- **Année de dernière modification substantielle de la dépense :** 2002
+- **Mission et programme** : Recherche et enseignement supérieur / Recherches scientifiques et technologiques pluridisciplinaires
+- **Réf. CGI** : 1647 C quater
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 1.500
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2002
+- **Année de dernière modification substantielle de la dépense** : 2002
 <!-- /champs -->
 
 ##### 08 02 05 Dégrèvement pour investissements nouveaux (DIN)
 
-<!-- tableau id=p219-t505 pages=219 unite="millions d'euros" -->
+<!-- tableau id=p219-t505 pages=219 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 321 | 646 | 517 |
 <!-- /tableau -->
 
 <!-- champs id=p219-c03 -->
-- **Mission et programme :** Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
-- **Réf. CGI :** 1647 C quinquies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 185.000
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** ordre de grandeur
-- **Changement de méthode de chiffrage :** Oui
-- **Année de création de la dépense :** 2004
-- **Année de dernière modification substantielle de la dépense :** 2006
+- **Mission et programme** : Développement et régulation économiques / Développement des entreprises, des services et de l'activité touristique
+- **Réf. CGI** : 1647 C quinquies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 185.000
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : ordre de grandeur
+- **Changement de méthode de chiffrage** : Oui
+- **Année de création de la dépense** : 2004
+- **Année de dernière modification substantielle de la dépense** : 2006
 <!-- /champs -->
 
 <!-- p. 220 -->
@@ -12318,42 +13326,46 @@ Classement des dépenses fiscales par nature d'impôt
 
 ##### 08 02 06 Crédit d'impôt "anti-délocalisation" pour les entreprises implantées dans des zones d'emploi en grande difficulté
 
-<!-- tableau id=p220-t182 pages=220 unite="millions d'euros" -->
+<!-- tableau id=p220-t182 pages=220 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | 300 | 250 | 200 |
 <!-- /tableau -->
 
 <!-- champs id=p220-c01 -->
-- **Mission et programme :** Politique des territoires / Aménagement du territoire
-- **Réf. CGI :** 1647 C sexies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 5.900
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 2004
-- **Année de dernière modification substantielle de la dépense :** 2004
+- **Mission et programme** : Politique des territoires / Aménagement du territoire
+- **Réf. CGI** : 1647 C sexies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 5.900
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 2004
+- **Année de dernière modification substantielle de la dépense** : 2004
 <!-- /champs -->
 
 ##### 08 02 07 Taux du plafonnement en fonction de la valeur ajoutée fixé à 1,5 % pour les entreprises de travaux agricoles ruraux et forestiers
 
-<!-- tableau id=p220-t343 pages=220 unite="millions d'euros" -->
+<!-- tableau id=p220-t343 pages=220 -->
+- **Unité** : millions d'euros
+
 |  |  |  |
 | --- | --- | --- |
 | _ | _ | ε |
 <!-- /tableau -->
 
 <!-- champs id=p220-c02 -->
-- **Mission et programme :** Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
-- **Réf. CGI :** 1647 B sexies
-- **Bénéficiaires :** Entreprises
-- **Nombre de bénéficiaires :** 0
-- **Chiffrage :** Reconstitution de base taxable à partir de données DGI
-- **Fiabilité :** bon
-- **Changement de méthode de chiffrage :** Non
-- **Année de création de la dépense :** 1980
-- **Année de dernière modification substantielle de la dépense :** 2005
+- **Mission et programme** : Agriculture, pêche, forêt et affaires rurales / Gestion durable de l’agriculture, de la pêche et développement rural
+- **Réf. CGI** : 1647 B sexies
+- **Bénéficiaires** : Entreprises
+- **Nombre de bénéficiaires** : 0
+- **Chiffrage** : Reconstitution de base taxable à partir de données DGI
+- **Fiabilité** : bon
+- **Changement de méthode de chiffrage** : Non
+- **Année de création de la dépense** : 1980
+- **Année de dernière modification substantielle de la dépense** : 2005
 <!-- /champs -->
 
 <!-- p. 221 -->
@@ -12364,10 +13376,8 @@ Classement des dépenses fiscales par nature d'impôt
 <!-- p. 223 -->
 <!-- entete-page: P.L.F 2008 Voies et Moyens II 223 -->
 
-### Mesures par missions et programmes concernés
-
 <!-- tableau id=p223-t140 pages=223 -->
-Mesures par missions et programmes concernés
+- **Titre** : Mesures par missions et programmes concernés
 
 | Numéro de la | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -12404,10 +13414,8 @@ Mesures par missions et programmes concernés
 <!-- p. 224 -->
 <!-- entete-page: P.L.F 224 2008 -->
 
-### Mesures par missions et programmes concernés
-
 <!-- tableau id=p224-t137 pages=224 -->
-Mesures par missions et programmes concernés
+- **Titre** : Mesures par missions et programmes concernés
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -12439,10 +13447,8 @@ Mesures par missions et programmes concernés
 <!-- p. 225 -->
 <!-- entete-page: P.L.F 2008 Voies et Moyens II 225 -->
 
-### Mesures par missions et programmes concernés
-
 <!-- tableau id=p225-t140 pages=225 -->
-Mesures par missions et programmes concernés
+- **Titre** : Mesures par missions et programmes concernés
 
 | Numéro de la | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -12459,10 +13465,8 @@ Mesures par missions et programmes concernés
 
 Déduction plafonnée des sommes versées annuellement sur un compte épargne codéveloppement (Impôt sur le revenu) : 10 millions € 100113
 
-#### Anciens combattants, mémoire et liens avec la nation Mémoire, reconnaissance et réparation en faveur du monde combattant
-
 <!-- tableau id=p225-t408 pages=225 -->
-Anciens combattants, mémoire et liens avec la nation Mémoire, reconnaissance et réparation en faveur du monde combattant
+- **Titre** : Anciens combattants, mémoire et liens avec la nation Mémoire, reconnaissance et réparation en faveur du monde combattant
 
 |  |  |
 | --- | --- |
@@ -12473,10 +13477,8 @@ Anciens combattants, mémoire et liens avec la nation Mémoire, reconnaissance e
 | 520302 | Réduction de droits en raison de la qualité du donataire ou de l'héritier (mutilé, etc.) (Droits d'enregistrement et de timbre) : Non significatif |
 <!-- /tableau -->
 
-#### Culture Patrimoines
-
 <!-- tableau id=p225-t562 pages=225 -->
-Culture Patrimoines
+- **Titre** : Culture Patrimoines
 
 |  |  |
 | --- | --- |
@@ -12493,10 +13495,8 @@ Culture Patrimoines
 <!-- p. 226 -->
 <!-- entete-page: P.L.F 226 2008 -->
 
-### Mesures par missions et programmes concernés
-
 <!-- tableau id=p226-t137 pages=226 -->
-Mesures par missions et programmes concernés
+- **Titre** : Mesures par missions et programmes concernés
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -12534,10 +13534,8 @@ Mesures par missions et programmes concernés
 <!-- p. 227 -->
 <!-- entete-page: P.L.F 2008 Voies et Moyens II 227 -->
 
-### Mesures par missions et programmes concernés
-
 <!-- tableau id=p227-t137 pages=227 -->
-Mesures par missions et programmes concernés
+- **Titre** : Mesures par missions et programmes concernés
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -12570,10 +13568,8 @@ Mesures par missions et programmes concernés
 <!-- p. 228 -->
 <!-- entete-page: P.L.F 228 2008 -->
 
-### Mesures par missions et programmes concernés
-
 <!-- tableau id=p228-t137 pages=228 -->
-Mesures par missions et programmes concernés
+- **Titre** : Mesures par missions et programmes concernés
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -12605,10 +13601,8 @@ Mesures par missions et programmes concernés
 <!-- p. 229 -->
 <!-- entete-page: P.L.F 2008 Voies et Moyens II 229 -->
 
-### Mesures par missions et programmes concernés
-
 <!-- tableau id=p229-t137 pages=229 -->
-Mesures par missions et programmes concernés
+- **Titre** : Mesures par missions et programmes concernés
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -12640,10 +13634,8 @@ Mesures par missions et programmes concernés
 <!-- p. 230 -->
 <!-- entete-page: P.L.F 230 2008 -->
 
-### Mesures par missions et programmes concernés
-
 <!-- tableau id=p230-t137 pages=230 -->
-Mesures par missions et programmes concernés
+- **Titre** : Mesures par missions et programmes concernés
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -12677,10 +13669,8 @@ Mesures par missions et programmes concernés
 <!-- p. 231 -->
 <!-- entete-page: P.L.F 2008 Voies et Moyens II 231 -->
 
-### Mesures par missions et programmes concernés
-
 <!-- tableau id=p231-t137 pages=231 -->
-Mesures par missions et programmes concernés
+- **Titre** : Mesures par missions et programmes concernés
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -12714,10 +13704,8 @@ Mesures par missions et programmes concernés
 <!-- p. 232 -->
 <!-- entete-page: P.L.F 232 2008 -->
 
-### Mesures par missions et programmes concernés
-
 <!-- tableau id=p232-t137 pages=232 -->
-Mesures par missions et programmes concernés
+- **Titre** : Mesures par missions et programmes concernés
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -12751,10 +13739,8 @@ Mesures par missions et programmes concernés
 <!-- p. 233 -->
 <!-- entete-page: P.L.F 2008 Voies et Moyens II 233 -->
 
-### Mesures par missions et programmes concernés
-
 <!-- tableau id=p233-t137 pages=233 -->
-Mesures par missions et programmes concernés
+- **Titre** : Mesures par missions et programmes concernés
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -12792,10 +13778,8 @@ Mesures par missions et programmes concernés
 <!-- p. 234 -->
 <!-- entete-page: P.L.F 234 2008 -->
 
-### Mesures par missions et programmes concernés
-
 <!-- tableau id=p234-t140 pages=234 -->
-Mesures par missions et programmes concernés
+- **Titre** : Mesures par missions et programmes concernés
 
 | Numéro de la | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -12810,10 +13794,8 @@ Mesures par missions et programmes concernés
 | › 120208 | Exonération d'impôt sur le revenu de l'aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d'origine (Impôt sur le revenu) : Non significatif |
 <!-- /tableau -->
 
-#### Justice
-
 <!-- tableau id=p234-t339 pages=234 -->
-Justice
+- **Titre** : Justice
 
 |  | Accès au droit et à la justice |
 | --- | --- |
@@ -12841,10 +13823,8 @@ Justice
 <!-- p. 235 -->
 <!-- entete-page: P.L.F 2008 Voies et Moyens II 235 -->
 
-### Mesures par missions et programmes concernés
-
 <!-- tableau id=p235-t137 pages=235 -->
-Mesures par missions et programmes concernés
+- **Titre** : Mesures par missions et programmes concernés
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -12879,10 +13859,8 @@ Mesures par missions et programmes concernés
 <!-- p. 236 -->
 <!-- entete-page: P.L.F 236 2008 -->
 
-### Mesures par missions et programmes concernés
-
 <!-- tableau id=p236-t137 pages=236 -->
-Mesures par missions et programmes concernés
+- **Titre** : Mesures par missions et programmes concernés
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -12915,10 +13893,8 @@ Mesures par missions et programmes concernés
 <!-- p. 237 -->
 <!-- entete-page: P.L.F 2008 Voies et Moyens II 237 -->
 
-### Mesures par missions et programmes concernés
-
 <!-- tableau id=p237-t137 pages=237 -->
-Mesures par missions et programmes concernés
+- **Titre** : Mesures par missions et programmes concernés
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -12954,10 +13930,8 @@ Mesures par missions et programmes concernés
 <!-- p. 238 -->
 <!-- entete-page: P.L.F 238 2008 -->
 
-### Mesures par missions et programmes concernés
-
 <!-- tableau id=p238-t137 pages=238 -->
-Mesures par missions et programmes concernés
+- **Titre** : Mesures par missions et programmes concernés
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -12995,10 +13969,8 @@ Mesures par missions et programmes concernés
 <!-- p. 239 -->
 <!-- entete-page: P.L.F 2008 Voies et Moyens II 239 -->
 
-### Mesures par missions et programmes concernés
-
 <!-- tableau id=p239-t140 pages=239 -->
-Mesures par missions et programmes concernés
+- **Titre** : Mesures par missions et programmes concernés
 
 | Numéro de la | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -13037,10 +14009,8 @@ Mesures par missions et programmes concernés
 <!-- p. 240 -->
 <!-- entete-page: P.L.F 240 2008 -->
 
-### Mesures par missions et programmes concernés
-
 <!-- tableau id=p240-t137 pages=240 -->
-Mesures par missions et programmes concernés
+- **Titre** : Mesures par missions et programmes concernés
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -13074,10 +14044,8 @@ Mesures par missions et programmes concernés
 <!-- p. 241 -->
 <!-- entete-page: P.L.F 2008 Voies et Moyens II 241 -->
 
-### Mesures par missions et programmes concernés
-
 <!-- tableau id=p241-t140 pages=241 -->
-Mesures par missions et programmes concernés
+- **Titre** : Mesures par missions et programmes concernés
 
 | Numéro de la | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -13117,10 +14085,8 @@ Mesures par missions et programmes concernés
 <!-- p. 242 -->
 <!-- entete-page: P.L.F 242 2008 -->
 
-### Mesures par missions et programmes concernés
-
 <!-- tableau id=p242-t137 pages=242 -->
-Mesures par missions et programmes concernés
+- **Titre** : Mesures par missions et programmes concernés
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -13153,10 +14119,8 @@ Mesures par missions et programmes concernés
 <!-- p. 243 -->
 <!-- entete-page: P.L.F 2008 Voies et Moyens II 243 -->
 
-### Mesures par missions et programmes concernés
-
 <!-- tableau id=p243-t137 pages=243 -->
-Mesures par missions et programmes concernés
+- **Titre** : Mesures par missions et programmes concernés
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -13192,10 +14156,8 @@ Mesures par missions et programmes concernés
 <!-- p. 244 -->
 <!-- entete-page: P.L.F 244 2008 -->
 
-### Mesures par missions et programmes concernés
-
 <!-- tableau id=p244-t137 pages=244 -->
-Mesures par missions et programmes concernés
+- **Titre** : Mesures par missions et programmes concernés
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -13227,10 +14189,8 @@ Mesures par missions et programmes concernés
 <!-- p. 245 -->
 <!-- entete-page: P.L.F 2008 Voies et Moyens II 245 -->
 
-### Mesures par missions et programmes concernés
-
 <!-- tableau id=p245-t137 pages=245 -->
-Mesures par missions et programmes concernés
+- **Titre** : Mesures par missions et programmes concernés
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -13268,10 +14228,8 @@ Mesures par missions et programmes concernés
 <!-- p. 249 -->
 <!-- entete-page: P.L.F 2008 Voies et Moyens II 249 -->
 
-## Bénéficiaires : Entreprises
-
 <!-- tableau id=p249-t138 pages=249 -->
-Bénéficiaires : Entreprises
+- **Titre** : Bénéficiaires : Entreprises
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -13305,10 +14263,8 @@ Bénéficiaires : Entreprises
 <!-- p. 250 -->
 <!-- entete-page: P.L.F 2008 250 -->
 
-## Bénéficiaires : Entreprises
-
 <!-- tableau id=p250-t138 pages=250 -->
-Bénéficiaires : Entreprises
+- **Titre** : Bénéficiaires : Entreprises
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -13339,10 +14295,8 @@ Bénéficiaires : Entreprises
 <!-- p. 251 -->
 <!-- entete-page: P.L.F 2008 Voies et Moyens II 251 -->
 
-## Bénéficiaires : Entreprises
-
 <!-- tableau id=p251-t138 pages=251 -->
-Bénéficiaires : Entreprises
+- **Titre** : Bénéficiaires : Entreprises
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -13370,10 +14324,8 @@ Bénéficiaires : Entreprises
 <!-- p. 252 -->
 <!-- entete-page: P.L.F 2008 252 -->
 
-## Bénéficiaires : Entreprises
-
 <!-- tableau id=p252-t138 pages=252 -->
-Bénéficiaires : Entreprises
+- **Titre** : Bénéficiaires : Entreprises
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -13403,10 +14355,8 @@ Bénéficiaires : Entreprises
 <!-- p. 253 -->
 <!-- entete-page: P.L.F 2008 Voies et Moyens II 253 -->
 
-## Bénéficiaires : Entreprises
-
 <!-- tableau id=p253-t138 pages=253 -->
-Bénéficiaires : Entreprises
+- **Titre** : Bénéficiaires : Entreprises
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -13437,10 +14387,8 @@ Bénéficiaires : Entreprises
 <!-- p. 254 -->
 <!-- entete-page: P.L.F 2008 254 -->
 
-## Bénéficiaires : Entreprises
-
 <!-- tableau id=p254-t138 pages=254 -->
-Bénéficiaires : Entreprises
+- **Titre** : Bénéficiaires : Entreprises
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -13468,10 +14416,8 @@ Bénéficiaires : Entreprises
 <!-- p. 255 -->
 <!-- entete-page: P.L.F 2008 Voies et Moyens II 255 -->
 
-## Bénéficiaires : Entreprises
-
 <!-- tableau id=p255-t138 pages=255 -->
-Bénéficiaires : Entreprises
+- **Titre** : Bénéficiaires : Entreprises
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -13499,10 +14445,8 @@ Bénéficiaires : Entreprises
 <!-- p. 256 -->
 <!-- entete-page: P.L.F 2008 256 -->
 
-## Bénéficiaires : Entreprises
-
 <!-- tableau id=p256-t138 pages=256 -->
-Bénéficiaires : Entreprises
+- **Titre** : Bénéficiaires : Entreprises
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -13532,10 +14476,8 @@ Bénéficiaires : Entreprises
 <!-- p. 257 -->
 <!-- entete-page: P.L.F 2008 Voies et Moyens II 257 -->
 
-## Bénéficiaires : Entreprises
-
 <!-- tableau id=p257-t138 pages=257 -->
-Bénéficiaires : Entreprises
+- **Titre** : Bénéficiaires : Entreprises
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -13566,10 +14508,8 @@ Bénéficiaires : Entreprises
 <!-- p. 258 -->
 <!-- entete-page: P.L.F 2008 258 -->
 
-## Bénéficiaires : Entreprises
-
 <!-- tableau id=p258-t138 pages=258 -->
-Bénéficiaires : Entreprises
+- **Titre** : Bénéficiaires : Entreprises
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -13596,10 +14536,8 @@ Bénéficiaires : Entreprises
 <!-- p. 259 -->
 <!-- entete-page: P.L.F 2008 Voies et Moyens II 259 -->
 
-## Bénéficiaires : Entreprises
-
 <!-- tableau id=p259-t138 pages=259 -->
-Bénéficiaires : Entreprises
+- **Titre** : Bénéficiaires : Entreprises
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -13628,10 +14566,8 @@ Bénéficiaires : Entreprises
 <!-- p. 260 -->
 <!-- entete-page: P.L.F 2008 260 -->
 
-## Bénéficiaires : Entreprises
-
 <!-- tableau id=p260-t138 pages=260 -->
-Bénéficiaires : Entreprises
+- **Titre** : Bénéficiaires : Entreprises
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -13661,10 +14597,8 @@ Bénéficiaires : Entreprises
 <!-- p. 261 -->
 <!-- entete-page: P.L.F 2008 Voies et Moyens II 261 -->
 
-## Bénéficiaires : Entreprises
-
 <!-- tableau id=p261-t138 pages=261 -->
-Bénéficiaires : Entreprises
+- **Titre** : Bénéficiaires : Entreprises
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -13692,10 +14626,8 @@ Bénéficiaires : Entreprises
 <!-- p. 262 -->
 <!-- entete-page: P.L.F 2008 262 -->
 
-## Bénéficiaires : Entreprises, Ménages
-
 <!-- tableau id=p262-t138 pages=262 -->
-Bénéficiaires : Entreprises, Ménages
+- **Titre** : Bénéficiaires : Entreprises, Ménages
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -13727,10 +14659,8 @@ Bénéficiaires : Entreprises, Ménages
 <!-- p. 263 -->
 <!-- entete-page: P.L.F 2008 Voies et Moyens II 263 -->
 
-## Bénéficiaires : Entreprises, Ménages
-
 <!-- tableau id=p263-t138 pages=263 -->
-Bénéficiaires : Entreprises, Ménages
+- **Titre** : Bénéficiaires : Entreprises, Ménages
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -13751,10 +14681,8 @@ Bénéficiaires : Entreprises, Ménages
 <!-- p. 264 -->
 <!-- entete-page: P.L.F 2008 264 -->
 
-## Bénéficiaires : Ménages
-
 <!-- tableau id=p264-t138 pages=264 -->
-Bénéficiaires : Ménages
+- **Titre** : Bénéficiaires : Ménages
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -13787,10 +14715,8 @@ Bénéficiaires : Ménages
 <!-- p. 265 -->
 <!-- entete-page: P.L.F 2008 Voies et Moyens II 265 -->
 
-## Bénéficiaires : Ménages
-
 <!-- tableau id=p265-t138 pages=265 -->
-Bénéficiaires : Ménages
+- **Titre** : Bénéficiaires : Ménages
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -13821,10 +14747,8 @@ Bénéficiaires : Ménages
 <!-- p. 266 -->
 <!-- entete-page: P.L.F 2008 266 -->
 
-## Bénéficiaires : Ménages
-
 <!-- tableau id=p266-t138 pages=266 -->
-Bénéficiaires : Ménages
+- **Titre** : Bénéficiaires : Ménages
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -13856,10 +14780,8 @@ Bénéficiaires : Ménages
 <!-- p. 267 -->
 <!-- entete-page: P.L.F 2008 Voies et Moyens II 267 -->
 
-## Bénéficiaires : Ménages
-
 <!-- tableau id=p267-t138 pages=267 -->
-Bénéficiaires : Ménages
+- **Titre** : Bénéficiaires : Ménages
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -13890,10 +14812,8 @@ Bénéficiaires : Ménages
 <!-- p. 268 -->
 <!-- entete-page: P.L.F 2008 268 -->
 
-## Bénéficiaires : Ménages
-
 <!-- tableau id=p268-t138 pages=268 -->
-Bénéficiaires : Ménages
+- **Titre** : Bénéficiaires : Ménages
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -13922,10 +14842,8 @@ Bénéficiaires : Ménages
 <!-- p. 269 -->
 <!-- entete-page: P.L.F 2008 Voies et Moyens II 269 -->
 
-## Bénéficiaires : Ménages
-
 <!-- tableau id=p269-t138 pages=269 -->
-Bénéficiaires : Ménages
+- **Titre** : Bénéficiaires : Ménages
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -13958,10 +14876,8 @@ Bénéficiaires : Ménages
 <!-- p. 270 -->
 <!-- entete-page: P.L.F 2008 270 -->
 
-## Bénéficiaires : Ménages
-
 <!-- tableau id=p270-t138 pages=270 -->
-Bénéficiaires : Ménages
+- **Titre** : Bénéficiaires : Ménages
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -13991,10 +14907,8 @@ Bénéficiaires : Ménages
 <!-- p. 271 -->
 <!-- entete-page: P.L.F 2008 Voies et Moyens II 271 -->
 
-## Bénéficiaires : Ménages
-
 <!-- tableau id=p271-t138 pages=271 -->
-Bénéficiaires : Ménages
+- **Titre** : Bénéficiaires : Ménages
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -14025,10 +14939,8 @@ Bénéficiaires : Ménages
 <!-- p. 272 -->
 <!-- entete-page: P.L.F 2008 272 -->
 
-## Bénéficiaires : Ménages
-
 <!-- tableau id=p272-t138 pages=272 -->
-Bénéficiaires : Ménages
+- **Titre** : Bénéficiaires : Ménages
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -14056,10 +14968,8 @@ Bénéficiaires : Ménages
 <!-- p. 273 -->
 <!-- entete-page: P.L.F 2008 Voies et Moyens II 273 -->
 
-## Bénéficiaires : Ménages
-
 <!-- tableau id=p273-t138 pages=273 -->
-Bénéficiaires : Ménages
+- **Titre** : Bénéficiaires : Ménages
 
 | Numéro de la mesure | Mesure et évaluation pour 2008 |
 | --- | --- |
@@ -14100,7 +15010,7 @@ Le tableau ci-après fait apparaître les résultats obtenus en matière de cont
 #### 1. Résultats du contrôle fiscal en droits nets
 
 <!-- tableau id=p277-t212 pages=277 -->
-(Nombres en unités et montants en millions d'euros)
+- **Titre** : (Nombres en unités et montants en millions d'euros)
 
 |  | 2002 | 2003 | 2004 | 2005 | 2006 | % Evolution 2006/2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14197,7 +15107,7 @@ entreprises (chiffre d'affaires supérieur à 152,4 millions d'euros). C'est ce 
 La part des directions nationales, qui contrôlent les grandes entreprises et les contribuables disposant de revenus et/ou d’un patrimoine importants, et des DIRCOFI, qui contrôlent les entreprises de taille intermédiaire, est prépondérante dans les résultats. Ainsi, en 2006, ces directions réalisaient 35 % des opérations de contrôle, pour 74 % des droits nets rappelés.
 
 <!-- tableau id=p279-t220 pages=279 -->
-Le tableau suivant présente la répartition des rappels d’impôts de 2006  en fonction de l’importance du rappel et de la direction de contrôle (montants en milliers d’euros) :
+- **Titre** : Le tableau suivant présente la répartition des rappels d’impôts de 2006  en fonction de l’importance du rappel et de la direction de contrôle (montants en milliers d’euros) :
 
 | Par tranche de rappels (droits nets) | Directions des services fiscaux › nombre | Directions des services fiscaux › Montant | DIRCOFI › nombre | DIRCOFI › Montant | Directions nationales › nombre | Directions nationales › montant | Total › nombre | Total › montant |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14289,7 +15199,7 @@ Les droits rappelés sont en légère augmentation (+ 1 %) grâce à l’amélio
 Le contrôle fiscal externe est organisé depuis 2000 par interrégions, dans lesquelles les contrôles sont assurés par les Directions des services fiscaux et les DIRCOFI (directions interrégionales de contrôle fiscal), dans le cadre des plans interrégionaux de contrôle fiscal. Les tableaux ci-après présentent les résultats par interrégion.
 
 <!-- tableau id=p282-t152 pages=282 -->
-(Nombres en unités et montants en millions d'euros)
+- **Titre** : (Nombres en unités et montants en millions d'euros)
 
 | INTERRÉGION | SUD OUEST | NORD | RHÔNE-ALPES BOURGOGNE | SUD EST RÉUNION | EST |
 | --- | --- | --- | --- | --- | --- |
@@ -14322,7 +15232,7 @@ Le contrôle fiscal externe est organisé depuis 2000 par interrégions, dans le
 <!-- /tableau -->
 
 <!-- tableau id=p282-t407 pages=282 -->
-(Nombres en unités et montants en millions d'euros)
+- **Titre** : (Nombres en unités et montants en millions d'euros)
 
 | INTERRÉGION | CENTRE ANTILLES GUYANE | ÎLE DE FRANCE | OUEST | SUD PYRÉNÉES | BRIG. VERIF. NATIONALES |
 | --- | --- | --- | --- | --- | --- |
@@ -14359,10 +15269,8 @@ Le contrôle fiscal externe est organisé depuis 2000 par interrégions, dans le
 <!-- p. 283 -->
 <!-- entete-page: P.L.F. 2008 Voies et Moyens II 283 -->
 
-#### 5. Résultats du contrôle fiscal par compétence départementale des services fiscaux (départements de plus de 1 million d'habitants)
-
 <!-- tableau id=p283-t137 pages=283 -->
-\5. Résultats du contrôle fiscal par compétence départementale des services fiscaux (départements de plus de 1 million d'habitants)
+- **Titre** : 5. Résultats du contrôle fiscal par compétence départementale des services fiscaux (départements de plus de 1 million d'habitants)
 
 | Département | Nombre d'opérations (V.G. et E.S.F.P) | Total des droits nets (en millions d'euros) | Total des pénalités (en millions d'euros) |
 | --- | --- | --- | --- |
@@ -14399,7 +15307,9 @@ Sont présentées les situations du recouvrement sur contrôle fiscal sur place 
 
 1 recouvrés par les deux directions au titre du contrôle sur place (droits et pénalités d’assiette).
 
-<!-- tableau id=p284-t221 pages=284 unite="(Montants en millions €)" -->
+<!-- tableau id=p284-t221 pages=284 -->
+- **Unité** : (Montants en millions €)
+
 | Année de prise en charge | Sommes prises en charge IR, IS, TVA/autres impôts DGI | Recouvrement effectif IR, IS, TVA/autres impôts DGI | Taux commun de recouvrement (col. 3 / col. 2) x 100 |
 | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 |
@@ -14415,10 +15325,8 @@ Sont présentées les situations du recouvrement sur contrôle fiscal sur place 
 
 ### B. Impôts directs dont le recouvrement incombe à la Direction générale de la comptabilité publique
 
-#### Ensemble des émissions effectuées au cours des années antérieures (2002-2004) Evolution 2005-2006.
-
 <!-- tableau id=p285-t132 pages=285 -->
-Ensemble des émissions effectuées au cours des années antérieures (2002-2004) Evolution 2005-2006.
+- **Titre** : Ensemble des émissions effectuées au cours des années antérieures (2002-2004) Evolution 2005-2006.
 
 |  | Impôt sur le revenu › Situation au 31/12/05 | Impôt sur le revenu › Situation au 31/12/06 | Impôt sur les sociétés › Situation au 31/12/05 | Impôt sur les sociétés › Situation au 31/12/06 | Total › Situation au 31/12/05 | Total › Situation au 31/12/06 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14458,10 +15366,8 @@ La fraction des émissions en suspension légale de poursuites représente envir
 - 26 % des prises en charge pour l'impôt sur le revenu ;
 - 15 % pour l'impôt sur les sociétés. Ces impositions pour lesquelles le recouvrement est légalement suspendu s’élèvent à 1 909 M€ et représentent près de 75 % du total des restes à recouvrer.
 
-#### Situation des restes à recouvrer sur les émissions de 2002 à 2004 au 31 décembre 2006 :
-
 <!-- tableau id=p286-t185 pages=286 -->
-Situation des restes à recouvrer sur les émissions de 2002 à 2004 au 31 décembre 2006 :
+- **Titre** : Situation des restes à recouvrer sur les émissions de 2002 à 2004 au 31 décembre 2006 :
 
 |  | Impôt sur le revenu › % articles | Impôt sur le revenu › % montant | Impôt sur les sociétés › % articles | Impôt sur les sociétés › % montant | Total › % articles | Total › % montant |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14486,10 +15392,8 @@ Le poids des restes à recouvrer dans les émissions est plus important en monta
 
 #### Les émissions effectuées au cours des années 2005 et 2006.
 
-####  Les émissions de 2005
-
 <!-- tableau id=p287-t124 pages=287 -->
- Les émissions de 2005
+- **Titre** :  Les émissions de 2005
 
 |  | Impôt sur le revenu › Situation au 31/12/05 | Impôt sur le revenu › Situation au 31/12/06 | Autres impôts d'Etat * › Situation au 31/12/05 | Autres impôts d'Etat * › Situation au 31/12/06 | Total › Situation au 31/12/05 | Total › Situation au 31/12/06 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -14510,16 +15414,14 @@ Le poids des restes à recouvrer dans les émissions est plus important en monta
 | E. Taux de recouvrement effectif C1/(A-C2) (rapport entre les paiements effectifs et les prises en charge nettes des dégrèvements) [%] | 14,55 | 25,16 | 59,86 | 88,88 | 18,77 | 30,76 |
 | F. Taux de recouvrement net des prises en charge dont le recouvrement n'est pas légalement suspendu C/(A-B) [%] | 23,16 | 75,83 | 69,44 | 99,01 | 28,30 | 78,89 |
 
-* y compris des émissions résiduelles d'impôt sur les sociétés, les matrices 1552 (droits et amendes divers) mais hors taxe sur les locaux à usage de bureau. Le taux brut, apprécié au 31/12/N+1, a globalement augmenté de 32,21 points par rapport au 31/12/N : + 32,54 points pour l’impôt sur le revenu et + 28,75 points pour les autres impôts d'Etat. Le taux de recouvrement effectif a globalement augmenté de 12 points entre le 31/12/N et le 31/12/N+1 : + 10,61 points pour l’impôt sur le revenu et + 29,02 points les autres impôts d'Etat. Le taux net des suspensions légales de poursuite, apprécié au 31/12/N+1, a globalement augmenté de 50,58 points par rapport au 31/12/N : + 52,67 points pour l’impôt sur le revenu et + 29,57 points pour les autres impôts d'Etat. La proportion du montant des suspensions légales de poursuites représente 30,6 % des prises en charge globales, soit 33,1 % des émissions d’impôt sur le revenu et 7,4 % des émissions d'autres impôts d'Etat.
+- **Note** : * y compris des émissions résiduelles d'impôt sur les sociétés, les matrices 1552 (droits et amendes divers) mais hors taxe sur les locaux à usage de bureau. Le taux brut, apprécié au 31/12/N+1, a globalement augmenté de 32,21 points par rapport au 31/12/N : + 32,54 points pour l’impôt sur le revenu et + 28,75 points pour les autres impôts d'Etat. Le taux de recouvrement effectif a globalement augmenté de 12 points entre le 31/12/N et le 31/12/N+1 : + 10,61 points pour l’impôt sur le revenu et + 29,02 points les autres impôts d'Etat. Le taux net des suspensions légales de poursuite, apprécié au 31/12/N+1, a globalement augmenté de 50,58 points par rapport au 31/12/N : + 52,67 points pour l’impôt sur le revenu et + 29,57 points pour les autres impôts d'Etat. La proportion du montant des suspensions légales de poursuites représente 30,6 % des prises en charge globales, soit 33,1 % des émissions d’impôt sur le revenu et 7,4 % des émissions d'autres impôts d'Etat.
 <!-- /tableau -->
 
 <!-- p. 288 -->
 <!-- entete-page: P.L.F. 2008 288 -->
 
-####  Les émissions de 2006.
-
 <!-- tableau id=p288-t093 pages=288 -->
- Les émissions de 2006.
+- **Titre** :  Les émissions de 2006.
 
 |  | Situation au 31/12/06 › Impôt sur le revenu * | Situation au 31/12/06 › Autres impôts d'Etat ** | Total › Montant | Total › En % |
 | --- | --- | --- | --- | --- |
@@ -14540,7 +15442,7 @@ Le poids des restes à recouvrer dans les émissions est plus important en monta
 | E. Taux de recouvrement effectif C1/(A-C2) (rapport entre les paiements effectif et les prises en charge nettes des dégrèvements) [%] | 12,59 s | 61,16 |  | 17,02 |
 | F. Taux de recouvrement net des prises en charge dont le recouvrement n'est pas légalement suspendu C/(A-B) [%] | 21,40 | 66,78 |  | 26,01 |
 
-* y compris les contributions sociales. ** y compris les matrices 1552 (droits et amendes divers) mais hors taxe sur les locaux à usage de bureau Les prises en charge d’impôt sur le revenu, en 2006, ont diminué par rapport à celles de 2005 : 1 265 M€ contre 1 391 M€, soit une baisse de 9 % environ. Les taux de recouvrement ont diminué pour l’impôt sur le revenu : - 0,60 point pour le taux brut, - 1,76 point pour le taux net des suspensions légales de poursuites et - 1,96 point pour le taux de recouvrement effectif. Le recouvrement de l'impôt sur les sociétés, des taxes afférentes et de la taxe sur les salaires a été transféré à la DGI au cours de l'année 2005. Les données portent donc sur d'autres impôts d'Etat (droits et amendes divers). Le taux de recouvrement brut a baissé de 0,69 point par rapport à 2005, ainsi que le taux net des suspensions légales de poursuites qui décroît de 2,66 points. En revanche, le taux de recouvrement effectif a augmenté de 1,30 point.
+- **Note** : * y compris les contributions sociales. ** y compris les matrices 1552 (droits et amendes divers) mais hors taxe sur les locaux à usage de bureau Les prises en charge d’impôt sur le revenu, en 2006, ont diminué par rapport à celles de 2005 : 1 265 M€ contre 1 391 M€, soit une baisse de 9 % environ. Les taux de recouvrement ont diminué pour l’impôt sur le revenu : - 0,60 point pour le taux brut, - 1,76 point pour le taux net des suspensions légales de poursuites et - 1,96 point pour le taux de recouvrement effectif. Le recouvrement de l'impôt sur les sociétés, des taxes afférentes et de la taxe sur les salaires a été transféré à la DGI au cours de l'année 2005. Les données portent donc sur d'autres impôts d'Etat (droits et amendes divers). Le taux de recouvrement brut a baissé de 0,69 point par rapport à 2005, ainsi que le taux net des suspensions légales de poursuites qui décroît de 2,66 points. En revanche, le taux de recouvrement effectif a augmenté de 1,30 point.
 <!-- /tableau -->
 
 <!-- p. 289 -->
@@ -14557,7 +15459,7 @@ Taux bruts de recouvrement obtenus sur les émissions de contrôle fiscal :
 - pour l’ensemble des émissions
 
 <!-- tableau id=p289-t184 pages=289 -->
-EMISSION
+- **Titre** : EMISSION
 
 | Recouvrement | 2002 | 2003 | 2004 | 2005 | 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -14593,7 +15495,7 @@ Proportion en nombre des impositions entièrement soldées (en % des articles é
 - par catégorie d’impôt (impôt sur le revenu, impôt sur les sociétés).
 
 <!-- tableau id=p290-t170 pages=290 -->
-EMISSION
+- **Titre** : EMISSION
 
 | Recouvrement | 2002 | 2003 | 2004 | 2005 | 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -14620,7 +15522,9 @@ EMISSION
 
 Le tableau suivant retrace par année le recouvrement des rappels pris en charge de 2003 à 2006. Afin d'harmoniser avec la DGCP la présentation des résultats en matière de mise en recouvrement des créances issues du contrôle fiscal, les pénalités sont ajoutées aux droits simples. Les créances concernées sont globales (brutes), elles comprennent les créances faisant l’objet de procédures collectives (redressement ou liquidation judiciaires) et contestées.
 
-<!-- tableau id=p291-t217 pages=291 unite="(Montants en millions €)" -->
+<!-- tableau id=p291-t217 pages=291 -->
+- **Unité** : (Montants en millions €)
+
 | Année de mise en recouvre-ment | Sommes mises en recouvre-ment | Dégrève-ments | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2003 | Apurement a) encaissements b) admissions en non-valeurs › 2004 | Apurement a) encaissements b) admissions en non-valeurs › 2005 | Apurement a) encaissements b) admissions en non-valeurs › 2006 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif (col. 9a / col. 4) x100 | Solde non recouvré (col. 4 - col. 9a - col. 9b) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
@@ -14659,7 +15563,7 @@ La commission des infractions fiscales a examiné, au cours de l'année 2006, 99
 #### 2. Répartition par nature d'infractions
 
 <!-- tableau id=p292-t279 pages=292 -->
-Suivant leur nature, les infractions ayant motivé en 2006 l'engagement de poursuites correctionnelles se répartissent comme suit :
+- **Titre** : Suivant leur nature, les infractions ayant motivé en 2006 l'engagement de poursuites correctionnelles se répartissent comme suit :
 
 | Nature des infractions | Nombre | Pourcentage |
 | --- | --- | --- |
@@ -14672,8 +15576,9 @@ Suivant leur nature, les infractions ayant motivé en 2006 l'engagement de pours
 
 #### 3. Répartition par catégorie socioprofessionnelle
 
-<!-- tableau id=p292-t414 pages=292 unite="(Montants en millions €)" -->
-Les 917 plaintes autorisées par la Commission des infractions fiscales en 2006 sont réparties de la manière suivante :
+<!-- tableau id=p292-t414 pages=292 -->
+- **Titre** : Les 917 plaintes autorisées par la Commission des infractions fiscales en 2006 sont réparties de la manière suivante :
+- **Unité** : (Montants en millions €)
 
 | Catégorie socioprofessionnelle | Nombre de plaintes | Pourcentage | Droits fraudés › Montants | Droits fraudés › Montants moyens |
 | --- | --- | --- | --- | --- |
@@ -14693,7 +15598,7 @@ Les 917 plaintes autorisées par la Commission des infractions fiscales en 2006 
 ### B. Décisions de justice rendues depuis 2000
 
 <!-- tableau id=p293-t110 pages=293 -->
-La répartition des décisions de justice est présentée dans le tableau ci-dessous :
+- **Titre** : La répartition des décisions de justice est présentée dans le tableau ci-dessous :
 
 | Nature des décisions | 2000 | 2001 | 2002 | 2003 | 2004 | 2005 | 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -14718,8 +15623,9 @@ La répartition des décisions de justice est présentée dans le tableau ci-des
 
 ### A. Plaintes déposées
 
-<!-- tableau id=p294-t165 pages=294 unite="(Montants en millions €)" -->
-Le nombre de plaintes pour escroquerie fiscale déposées depuis 2003 et le total des montants des droits en jeu sont présentés dans le tableau ci-dessous :
+<!-- tableau id=p294-t165 pages=294 -->
+- **Titre** : Le nombre de plaintes pour escroquerie fiscale déposées depuis 2003 et le total des montants des droits en jeu sont présentés dans le tableau ci-dessous :
+- **Unité** : (Montants en millions €)
 
 |  | 2003 | 2004 | 2005 | 2006 |
 | --- | --- | --- | --- | --- |
@@ -14731,7 +15637,7 @@ Le nombre de plaintes pour escroquerie fiscale déposées depuis 2003 et le tota
 ### B. Décisions de justice rendues depuis 2003
 
 <!-- tableau id=p294-t307 pages=294 -->
-La répartition des décisions de justice est présentée dans le tableau ci-dessous :
+- **Titre** : La répartition des décisions de justice est présentée dans le tableau ci-dessous :
 
 | Nature des décisions | 2003 | 2004 | 2005 | 2006 |
 | --- | --- | --- | --- | --- |
@@ -14748,7 +15654,7 @@ La répartition des décisions de justice est présentée dans le tableau ci-des
 ### C. Dommages-intérêts accordés à l'État
 
 <!-- tableau id=p294-t493 pages=294 -->
-Les montants des dommages et intérêts accordés à l'État depuis 2003 sont présentés dans le tableau ci-dessous :
+- **Titre** : Les montants des dommages et intérêts accordés à l'État depuis 2003 sont présentés dans le tableau ci-dessous :
 
 |  | Montants en millions € › 2003 | Montants en millions € › 2004 | Montants en millions € › 2005 | Montants en millions € › 2006 |
 | --- | --- | --- | --- | --- |
@@ -14756,10 +15662,8 @@ Les montants des dommages et intérêts accordés à l'État depuis 2003 sont pr
 | dont définitivement | 25,2 | 27,2 | 1,7 | 5,3 |
 <!-- /tableau -->
 
-## V. Procédures d’opposition à fonction (1).
-
 <!-- tableau id=p294-t669 pages=294 -->
-V. Procédures d’opposition à fonction (1).
+- **Titre** : V. Procédures d’opposition à fonction (1).
 
 |  | 2004 | 2005 | 2006 |
 | --- | --- | --- | --- |

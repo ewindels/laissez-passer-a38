@@ -28,7 +28,6 @@ errata: []
 ##### Juin 2022
 
 <!-- p. 3 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 # Sommaire
 
@@ -62,7 +61,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 <!-- sommaire -->
 - III - Des dépenses d’apprentissage qui excèdent largement les recettes disponibles — p. 72
@@ -90,7 +88,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 # Procédures et méthodes
 
@@ -110,7 +107,6 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 La présente enquête, qui s’est déroulée de février à novembre 2021,
 
@@ -127,7 +123,6 @@ Les juridictions financières ont principalement utilisé les données produites
 [^2]: 2 Direction régionale de l’économie, de l’emploi, du travail et des solidarités.
 
 <!-- p. 7 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 PROCÉDURES ET MÉTHODES
 
@@ -144,7 +139,6 @@ Les rapports publics de la Cour des comptes sont accessibles en ligne sur le sit
 Ils sont diffusés par La Documentation Française.
 
 <!-- p. 9 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 # Synthèse
 
@@ -162,7 +156,6 @@ Entre 2016 et 2021, le nombre d’entrées de jeunes en alternance est passé de
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 Les facteurs de cette forte croissance sont doubles :
 
@@ -179,7 +172,6 @@ Cependant, cette recomposition ne correspond pas aux objectifs historiquement as
 Le développement actuel de l’apprentissage dans les niveaux postbac répond ainsi à de nouveaux enjeux, en représentant un levier d’évolution de l’enseignement supérieur, qu’il contribue à démocratiser, professionnaliser et financer, dans un contexte où de plus en plus de jeunes poursuivent des études supérieures.
 
 <!-- p. 11 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 SYNTHÈSE
 
@@ -201,7 +193,6 @@ Le financement de l’investissement est désormais une préoccupation majeure d
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 ##### Un déséquilibre financier de France compétences préoccupant qui appelle à définir une stratégie nationale de développement et de financement de l’alternance
 
@@ -216,7 +207,6 @@ Cette profonde dégradation financière impose de prendre des mesures fortes d�
 En matière de dépenses, les aides aux employeurs pourraient être modulées en fonction des objectifs de développement de l’apprentissage. En matière de recettes, plusieurs pistes sont envisageables, comme la suppression des exonérations de taxe d’apprentissage, le recours à des contributions conventionnelles définies par accord collectif de branche, le développement de restes à charge pour certains employeurs. Une augmentation de la contribution des entreprises comme la création d’une subvention annuelle de l’État à France compétences pourraient également être envisagées, si l’objectif consiste à poursuivre le développement de l’apprentissage.
 
 <!-- p. 13 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 SYNTHÈSE
 
@@ -236,7 +226,6 @@ En outre, l’accès à l’apprentissage reste difficile pour les jeunes décro
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 ##### De nouveaux risques concernant l’adéquation de l’offre de formation aux besoins des entreprises et des territoires
 
@@ -249,7 +238,6 @@ Il existe un risque que la réforme fragilise les formations peu attractives, po
 Dans un contexte de libéralisation de l’offre, le contrôle de la qualité des formations devient d’autant plus sensible. La réforme de 2018 en a tenu compte en créant une obligation de certification qualité des CFA (à  compter de 2022), comme pour tous les autres organismes de formation, et en faisant évoluer la structure chargée du contrôle pédagogique des formations par apprentissage. Or, la mise en place de ces missions de contrôle a pris du retard et les moyens affectés conduisent à s’interroger sur leur capacité à contrôler une offre de formation si importante.
 
 <!-- p. 15 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 # Récapitulatif des recommandations
 
@@ -273,7 +261,6 @@ et proportionner le financement effectif des CFA à la durée de la formation et
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 ##### Développement de l’entrée en apprentissage des populations cibles
 
@@ -298,7 +285,6 @@ et proportionner le financement effectif des CFA à la durée de la formation et
 \10. Prévoir dans toutes les conventions liant l’État aux opérateurs de compétences des stipulations visant à uniformiser les procédures de gestion administrative et financière des contrats d’apprentissage, et à permettre l’interopérabilité avec les systèmes d’information des CFA (ministère du travail, de l'emploi et de l'insertion, Opco).
 
 <!-- p. 17 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 # Introduction
 
@@ -314,7 +300,6 @@ La réforme a supprimé au 1er janvier 2019 l’autorisation d’ouverture de ce
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 29 ans révolus, ne font plus l’objet d’un enregistrement par les chambres consulaires, mais par les nouveaux opérateurs de compétences, créés à compter du 1er avril 2019, qui deviennent également les premiers financeurs de l’apprentissage.
 
@@ -325,7 +310,6 @@ L’État reprend à sa charge, en lieu et place des régions, et simplifie les 
 Enfin, la collecte des contributions des entreprises, effectuée par les opérateurs de compétences pendant une période transitoire, est transférée aux Urssaf et à la Mutualité sociale agricole (MSA) à compter du 1er janvier 2022 pour le compte de France compétences. À cette date, les CFA devront avoir obtenu, comme les autres organismes de formation, la certification « Qualiopi » pour continuer à bénéficier de financements publics au titre de l’apprentissage.
 
 <!-- p. 19 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 INTRODUCTION
 
@@ -344,7 +328,6 @@ Le présent rapport examine successivement les objectifs de la politique de form
 [^5]: 5 Sur les difficultés financières de France compétences, voir le référé adressé à la ministre du travail, de l’emploi et de l’insertion et au ministre de l’économie, des finances et de la relance – publication à venir.
 
 <!-- p. 21 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 # Chapitre I
 
@@ -362,7 +345,6 @@ L’apprentissage, de tradition ancienne, s’est d’abord développé aux nive
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 Le contrat de professionnalisation, créé par la loi du 4 mai 20046, est le
 
@@ -379,7 +361,6 @@ De longue date, le développement de l’apprentissage visait une amélioration 
 [^6]: 6 Loi n° 2004-391 du 4 mai 2004 relative à la formation tout au long de la vie et au dialogue social.
 
 <!-- p. 23 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 UNE HAUSSE GLOBALE DES EFFECTIFS EN ALTERNANCE QUI MASQUE DES SITUATIONS TRÈS CONTRASTÉES
 
@@ -401,7 +382,6 @@ La direction de l’évaluation, de la prospective et de la performance (Depp) a
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 Ce dispositif de suivi a été profondément revu à la suite de la loi du
 
@@ -414,7 +394,6 @@ Depuis 2021, elles ont été remplacées par un suivi de l’insertion professio
 Échelle de gauche : taux d’emploi en %. Échelle de droite : PIB au 1er trimestre en Md€. Source : juridictions financières ; Depp, enquêtes IVA 2011 à 2019 pour les taux d’emploi.
 
 <!-- p. 25 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 UNE HAUSSE GLOBALE DES EFFECTIFS EN ALTERNANCE QUI MASQUE DES SITUATIONS TRÈS CONTRASTÉES
 
@@ -436,7 +415,6 @@ La plus-value de l’apprentissage se maintient dans le temps. Pour les titulair
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 L’apprentissage ne constitue cependant pas en soi une garantie d’emploi. En cas de retournement de la conjoncture, la situation des apprentis devient moins favorable. Indépendamment même du contexte économique, pour les niveaux infrabac, « quand les perspectives d’embauche par l’entreprise formatrice ou dans le métier ciblé par la formation se réduisent, la formation par apprentissage perd de son avantage »13. Dans un contexte de croissance forte des effectifs en apprentissage et d’évolution de l’offre de formation, il importe de veiller à préserver ces facteurs favorables à l’insertion professionnelle en renforçant la relation avec le monde économique pour élargir le vivier des entreprises d’accueil et ainsi favoriser l’accès à des entreprises susceptibles de garder leur apprenti après l’obtention du diplôme. La qualité de l’orientation est essentielle pour favoriser une bonne adéquation entre qualification et emploi.
 
@@ -445,7 +423,6 @@ Enfin, cette réussite en matière d’insertion professionnelle présente une d
 [^11]: 11 Eric Kulanthaivelu, Les trajectoires professionnelles des sortants d’apprentissage et lycée professionnel en CAP/BEP : une analyse comparative, Dares, Document d’étude n° 241, 2020. 12 Benoit Cart, Alexandre Léné, Marie-Hélène Toutin-Trelcat, op. cit. 13 Thomas Couppié et Céline Gasquet, op. cit. Voir également Pierre Cahuc et Jeremy Hervelin, Apprenticeship and Youth Unemployment, IZA Discussion Papers n° 13154, Institute of Labor Economics, 2020. 14 Parmi les sortants 2018-2019, les apprentis non diplômés issus d’un CAP ont un taux d’emploi à six mois de 41 % (contre 27,4 % pour les lycéens diplômés) ; pour le BTS, ce taux est de 63 % (contre 55,8 %).
 
 <!-- p. 27 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 UNE HAUSSE GLOBALE DES EFFECTIFS EN ALTERNANCE QUI MASQUE DES SITUATIONS TRÈS CONTRASTÉES
 
@@ -467,7 +444,6 @@ L’insertion professionnelle de jeunes en contrat de professionnalisation, moin
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 ##### 3 - Différents modèles d’alternance en Europe pour favoriser l’insertion professionnelle des jeunes
 
@@ -484,7 +460,6 @@ La période récente est marquée par plusieurs évolutions. Les pays aux effect
 [^18]: 18 Cedefop, Apprenticeship schemes in European countries, Publications Office, Luxembourg, 2018, pp. 43 et suivantes.
 
 <!-- p. 29 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 UNE HAUSSE GLOBALE DES EFFECTIFS EN ALTERNANCE QUI MASQUE DES SITUATIONS TRÈS CONTRASTÉES
 
@@ -506,7 +481,6 @@ Il ne s’agit cependant pas d’offrir un tremplin à la réintégration de dé
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 L’apprentissage permet également des parcours de montée en qualification pour les apprentis – minoritaires – déjà diplômés poursuivant leurs études, même s’il existe peu de travaux statistiques à l’appui de cette assertion. Une étude du service statistique de la Dreets Grand Est sur les diplômes préparés entre 2016 et 2019 (voir annexe n° 2) illustre deux phénomènes :
 
@@ -519,7 +493,6 @@ Les possibilités de poursuite d’études par l’apprentissage se font selon d
 [^20]: 20 Ibid. 21 Alexie Robert, Reprises d’études en début de vie active : acquérir un diplôme reste le Graal, Céreq Bref n° 396, 2020. 22 Les origines scolaires des apprentis en CAP ou en seconde professionnelle sont différentes, avec une surreprésentation des élèves issus de Segpa (sections d’enseignement général et professionnel accueillant au collège des élèves présentant des difficultés scolaires graves).
 
 <!-- p. 31 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 UNE HAUSSE GLOBALE DES EFFECTIFS EN ALTERNANCE QUI MASQUE DES SITUATIONS TRÈS CONTRASTÉES
 
@@ -537,14 +510,12 @@ Les apprentis sont surreprésentés dans les secteurs de l’artisanat et de la 
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 ###### Graphique n° 2 : répartition sectorielle de l’emploi salarié et des entrées en apprentissage à fin 2020
 
 Sources : juridictions financières d’après Insee, estimations d'emploi ; estimations trimestrielles Acoss-Urssaf, Dares, Insee ; Dares, système d’information sur l’apprentissage.
 
 <!-- p. 33 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 UNE HAUSSE GLOBALE DES EFFECTIFS EN ALTERNANCE QUI MASQUE DES SITUATIONS TRÈS CONTRASTÉES
 
@@ -564,7 +535,6 @@ L’apprentissage apparaît aujourd’hui comme un moyen d’accès à l’ensei
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 ###### La transformation des DUT en BUT constitue-t-elle un frein à l’apprentissage ?
 
@@ -577,7 +547,6 @@ Si ces formations sont historiquement très présentes dans les écoles de comme
 [^27]: 27 CEE, « L’apprentissage dans l’enseignement supérieur ou l’art d’une relation à trois », Le 4 pages du Centre d’études pour l’emploi n° 119, mars 2015. 28 Par la loi n° 2007-1199 relative aux libertés et responsabilités des universités (LRU) du 10 août 2007.
 
 <!-- p. 35 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 UNE HAUSSE GLOBALE DES EFFECTIFS EN ALTERNANCE QUI MASQUE DES SITUATIONS TRÈS CONTRASTÉES
 
@@ -591,7 +560,6 @@ Enfin, dans un contexte de raréfaction des moyens issus de la subvention pour c
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 ## II - Une croissance des effectifs sans précédent associée à une évolution du profil des apprentis
 
@@ -610,16 +578,13 @@ Entre 2016 et 2021, le nombre d’entrées de jeunes en alternance est passé de
 La répartition des jeunes alternants entre apprentissage et contrat de professionnalisation s’en est trouvée très fortement modifiée : les contrats de professionnalisation représentaient un tiers des entrées en alternance en 2016, ils n’en représentent plus que 8 % en 2021.
 
 <!-- p. 37 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 UNE HAUSSE GLOBALE DES EFFECTIFS EN ALTERNANCE QUI MASQUE DES SITUATIONS TRÈS CONTRASTÉES
 
 37
 
-###### Tableau n° 1 : évolution du nombre d’entrées de jeunes en alternance entre 2016 et 2021
-
 <!-- tableau id=p037-t210 pages=37 -->
-Tableau n° 1 :  évolution du nombre d’entrées de jeunes en alternance entre 2016 et 2021
+- **Titre** : Tableau n° 1 :  évolution du nombre d’entrées de jeunes en alternance entre 2016 et 2021
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -627,14 +592,13 @@ Tableau n° 1 :  évolution du nombre d’entrées de jeunes en alternance entre
 | Entrées de jeunes en contrat de profession-nalisation | 148 311 | 157 762 | 173 439 | 156 552 | 70 388 | 66 855 |
 | Total des entrées de jeunes en alternance | 437 789 | 463 033 | 494 477 | 525 520 | 596 806 | 798 640 |
 
-* dont 710 297 dans le secteur privé Source : Dares
+- **Note** : * dont 710 297 dans le secteur privé Source : Dares
 <!-- /tableau -->
 
 Le nombre d’apprentis en formation au 31 décembre avait baissé entre 2012 et 2015 jusqu’à atteindre un minimum de 405 000. Depuis 2016, il est en augmentation continue, avec une très forte accélération en 2020 pour atteindre le niveau inédit de 630 000 apprentis. Si la hausse des effectifs en apprentissage est sensible pour tous les niveaux de diplôme, elle est beaucoup plus forte dans les niveaux supérieurs au baccalauréat : l’effectif d’apprentis préparant un diplôme de niveau bac+2 a augmenté de 78 %, tandis que le nombre d’apprentis préparant un diplôme de niveau bac+5 et au-delà a été multiplié par plus de 2 et celui des apprentis préparant un diplôme de niveau bac+3 par presque 3. En revanche, les effectifs préparant des diplômes de niveaux CAP ou baccalauréat sont restés presque constants entre 2014 et 2019 ; l’essor marqué de 2020 (+ 15 % entre 2018 et 2020, soit près de 40 000 apprentis en plus) leur permet seulement de retrouver leur niveau d’il y a dix ans.
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 ###### Graphique n° 3 : évolution entre 2010 et 2020 du nombre d’apprentis présents en CFA au 31 décembre par niveau de diplôme30 préparé
 
@@ -647,7 +611,6 @@ Concernant les contrats de professionnalisation, l’analyse de la répartition 
 [^30]: 30 Les diplômes sont classés par niveau selon la nomenclature suivante : niveau 3 (CAP, BEP), niveau 4 (baccalauréat), niveau 5 (BTS, DUT), niveau 6 (licence, master 1), niveau 7 (master 2, diplôme d’ingénieur), niveau 8 (doctorat). 31 Les régions, qui étaient chargées de la régulation de l’offre en apprentissage jusqu’en 2018, privilégiaient les formations de niveau inférieur ou égal au baccalauréat.
 
 <!-- p. 39 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 UNE HAUSSE GLOBALE DES EFFECTIFS EN ALTERNANCE QUI MASQUE DES SITUATIONS TRÈS CONTRASTÉES
 
@@ -671,20 +634,17 @@ Les hommes restent majoritaires (56,4 % en 2021) dans les entrées en apprentiss
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
-
-###### Tableau n° 2 : évolution de la répartition des entrées en apprentissage par genre de 2016 à 2021
 
 <!-- tableau id=p040-t210 pages=40 -->
-Tableau n° 2 :  évolution de la répartition des entrées en apprentissage par genre de 2016 à 2021
+- **Titre** : Tableau n° 2 :  évolution de la répartition des entrées en apprentissage par genre de 2016 à 2021
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Hommes | 65,8 % | 65,9 % | 66,4 % | 64,5 % | 59,4 % | 56,4 % |
 | › Femmes | 34,2 % | 34,1 % | 33,6 % | 35,5 % | 40,6 % | 43,6 % |
-<!-- /tableau -->
 
-Source : Dares
+- **Source** : Dares
+<!-- /tableau -->
 
 Défi de long terme, faire évoluer la répartition entre les hommes et les femmes revient à modifier la représentation des métiers, au travers des politiques d’orientation et d’attractivité des métiers. Ces représentations jouent sur les aspirations des élèves (et de leurs familles), mais aussi sur les pratiques de recrutement des entreprises.
 
@@ -701,7 +661,6 @@ La progression sensible de la part des apprentis âgés de 26 ans et plus (pass�
 [^32]: 32 Les jeunes reconnus travailleurs handicapés avaient déjà la possibilité d’être embauchés en contrat d’apprentissage au-delà de 25 ans révolus avant le 1er janvier 2019 et certaines régions avaient expérimenté depuis 2016 le relèvement de l’âge limite.
 
 <!-- p. 41 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 UNE HAUSSE GLOBALE DES EFFECTIFS EN ALTERNANCE QUI MASQUE DES SITUATIONS TRÈS CONTRASTÉES
 
@@ -721,7 +680,6 @@ L’un des objectifs de la réforme de 2018 est d’accroître l’accueil de ce
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 #### B - Un développement facilité par la réforme et accéléré par les aides exceptionnelles aux employeurs d’alternants
 
@@ -740,7 +698,6 @@ Le développement massif des effectifs en apprentissage en 2020 et 2021 correspo
 En effet, s’appuyant sur une large concertation, les pouvoirs publics ont cherché à rendre l’apprentissage plus attractif pour les jeunes et pour les entreprises et à faciliter l’ouverture de formations en apprentissage sur tout le territoire et dans un plus grand nombre de disciplines. La loi a réformé en profondeur la gouvernance et le financement du système et libéralisé l’offre de formation. Élément-clé de la réforme, cette disposition a produit des effets dès 2019, la création de CFA et de places en leur sein ayant cessé de faire l’objet d’une autorisation préalable et donc d’un contingentement par les conseils régionaux, qui s’exerçaient par le biais d’une carte des formations en apprentissage et d’un conventionnement obligatoire avec les organismes gestionnaires des CFA. Chaque année, après accord du recteur et avis du comité régional de l'emploi, de la formation et de l'orientation professionnelles (Crefop), la région arrêtait une carte des formations professionnelles initiales, comprenant une répartition des places en apprentissage, en fonction des stipulations des conventions et des éventuelles nouvelles décisions d’ouverture ou de fermeture intervenues depuis.
 
 <!-- p. 43 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 UNE HAUSSE GLOBALE DES EFFECTIFS EN ALTERNANCE QUI MASQUE DES SITUATIONS TRÈS CONTRASTÉES
 
@@ -756,7 +713,6 @@ La réforme de 2018 a également cherché à développer l’appétence des entr
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 Enfin, la réforme a élargi le vivier des jeunes potentiellement candidats à un contrat d’apprentissage en relevant l’âge limite d’entrée en apprentissage de 26 à 29 ans révolus, avec un effet encore limité comme on l’a vu ci-avant. Ce relèvement de l’âge, conjugué au principe d’entrées et sorties permanentes et grâce aux marges importantes d’adaptation des parcours de formation pour les apprentis déjà titulaires de qualifications, devait permettre de rapprocher fortement l’apprentissage des modalités de formation professionnelle continue.
 
@@ -777,7 +733,6 @@ Pour tous les jeunes entrant en formation en CFA entre le 1er août 2020 et le 3
 [^36]: 36 Le calendrier d’inscription en candidat libre a été, en revanche, bien étendu, de novembre à janvier. 37 Cour des comptes, « Le plan #1jeune1solution en faveur de l’emploi des jeunes », rapport public annuel, février 2022.
 
 <!-- p. 45 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 UNE HAUSSE GLOBALE DES EFFECTIFS EN ALTERNANCE QUI MASQUE DES SITUATIONS TRÈS CONTRASTÉES
 
@@ -803,7 +758,6 @@ Dans le cadre de son activité de médiation, la CCI Alsace a identifié des pra
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 b) Les aides exceptionnelles à l’embauche de jeunes en contrat d’apprentissage et en contrat de professionnalisation
 
@@ -818,7 +772,6 @@ Les effets des aides ont été massifs, pour deux raisons :
 [^38]: 38 Le terme de ces aides, initialement fixé à février 2021, a été repoussé à mars 2021, décembre 2021, puis juin 2022. Le ministre du travail, du plein-emploi et de l’insertion a annoncé en mai la prolongation de ces aides au-delà du 30 juin 2022. 39 Les employeurs bénéficiaires sont à 95 % des entreprises de moins de 250 salariés, salariant en moyenne 1,6 apprenti – données au 26 avril 2021.
 
 <!-- p. 47 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 UNE HAUSSE GLOBALE DES EFFECTIFS EN ALTERNANCE QUI MASQUE DES SITUATIONS TRÈS CONTRASTÉES
 
@@ -840,7 +793,6 @@ Si l’effet de la suppression des aides à l’été 2022 reste incertain, on p
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 ###### ______________________ CONCLUSION ______________________
 
@@ -853,7 +805,6 @@ Il est difficile d’identifier la part respective de ces deux facteurs dans la 
 Cette hausse d’effectifs a entraîné une recomposition significative du paysage de l’apprentissage : les apprentis de l’enseignement supérieur sont désormais majoritaires. Mais l’amélioration de l’insertion dans l’emploi est surtout marquée pour les apprentis jusqu’au niveau du baccalauréat avec un accès plus rapide et plus durable à l’emploi ; les effets de l’apprentissage dans l’enseignement supérieur sont différents : cette voie de formation permet aux étudiants de financer leur poursuite d’études et améliore plutôt la qualité du premier emploi. Le développement actuel de l’apprentissage est désormais vu comme un levier d’évolution de l’enseignement supérieur, par la démocratisation de l’accès aux études, l’amélioration des relations avec le monde professionnel, la réforme de la pédagogie et l’amélioration de la qualité de l’insertion professionnelle. Ces nouveaux enjeux n’avaient pas été présentés comme des objectifs de la réforme.
 
 <!-- p. 49 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 # Chapitre II
 
@@ -873,7 +824,6 @@ Dans toute l’Union européenne, le financement de l’apprentissage relève d�
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 - un modèle de financement partagé dans lequel les coûts de la formation hors temps de travail sont essentiellement pris en charge par l'État et les coûts sur le lieu de travail par les employeurs d’apprentis (Allemagne, Autriche, Pologne) ;
 
@@ -890,7 +840,6 @@ Les CFA sont désormais financés à l’activité par les opérateurs de compé
 Le coût total de la politique d’apprentissage est constitué de trois postes principaux : le financement des CFA, les aides publiques versées aux employeurs d’apprentis et celles versées aux apprentis eux-mêmes. La réforme de l’apprentissage de 2018 et les mesures prises pour faire face à la crise sanitaire ont profondément modifié le schéma de financement de l’apprentissage sur ces trois points. En revanche, les modalités de financement des contrats de professionnalisation n’ont pas évolué au cours des dernières années.
 
 <!-- p. 51 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 UN FINANCEMENT INADAPTÉ À LA DYNAMIQUE DE L’ALTERNANCE
 
@@ -912,25 +861,22 @@ Le produit total de la contribution, estimé à environ 9,6 Md€ en 2022, est a
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 Depuis 2009, les CFA bénéficient également du financement issu de la contribution supplémentaire à l’apprentissage (CSA)47.
 
 Entre 2016 et 2019, le montant des collectes de taxe d’apprentissage et de CSA a régulièrement augmenté (comme la masse salariale sur laquelle elles sont assises), passant de 3,2 Md€ en 2016 à 3,6 Md€ en 2019. Il s’est élevé à 2,9 Md€ en 2020. Une fois neutralisées les nouvelles modalités de versement du solde de 13 %, la baisse réelle de collecte de taxe d’apprentissage entre 2019 et 2020 est de 5,7 %, ce qui correspond à la diminution de la masse salariale due aux conséquences de la crise sanitaire.
 
-###### Tableau n° 3 : produits de la taxe d’apprentissage et de la contribution supplémentaire à l’apprentissage de 2016 à 2020
-
 <!-- tableau id=p052-t387 pages=52 -->
-Tableau n° 3 :  produits de la taxe d’apprentissage et de la contribution supplémentaire à l’apprentissage de 2016 à 2020
+- **Titre** : Tableau n° 3 :  produits de la taxe d’apprentissage et de la contribution supplémentaire à l’apprentissage de 2016 à 2020
 
 | En M€ | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- |
 | Taxe d'apprentissage | 2 972 | 3 098 | 3 226 | 3 339 | 2 739 |
 | CSA | 267 | 262 | 257 | 246 | 185 |
 | Total | 3 239 | 3 360 | 3 483 | 3 585 | 2 923 |
-<!-- /tableau -->
 
-Source : annexe « Formation professionnelle » aux projets de loi de finances 2018 à 2022
+- **Source** : annexe « Formation professionnelle » aux projets de loi de finances 2018 à 2022
+<!-- /tableau -->
 
 #### B - Un financement des centres de formation des apprentis à l’activité
 
@@ -939,16 +885,13 @@ La réforme de l’apprentissage a transformé les modalités de financement des
 [^47]: 47 Les entreprises de plus de 250 salariés ne respectant pas un seuil de 5 % d’alternants au sein de leur effectif sont assujetties à cette contribution assise sur les rémunérations retenues pour l’assiette de la taxe d’apprentissage. 48 Notamment les chambres consulaires.
 
 <!-- p. 53 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 UN FINANCEMENT INADAPTÉ À LA DYNAMIQUE DE L’ALTERNANCE
 
 53
 
-###### Tableau n° 4 : ressources comptables des CFA de 2016 à 2018
-
 <!-- tableau id=p053-t194 pages=53 -->
-Tableau n° 4 :  ressources comptables des CFA de 2016 à 2018
+- **Titre** : Tableau n° 4 :  ressources comptables des CFA de 2016 à 2018
 
 | En M€ | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- |
@@ -960,38 +903,34 @@ Tableau n° 4 :  ressources comptables des CFA de 2016 à 2018
 | État | 17 | 24 | 21 |
 | Autres | 493 | 541 | 550 |
 | Total ressources comptables des CFA | 3 206 | 3 511 | 3 593 |
-<!-- /tableau -->
 
-Source : rapports annuels sur le financement et les effectifs de l’apprentissage 2016 (Cnefop), 2017 (France compétences), 2018 (France compétences).
+- **Source** : rapports annuels sur le financement et les effectifs de l’apprentissage 2016 (Cnefop), 2017 (France compétences), 2018 (France compétences).
+<!-- /tableau -->
 
 Pour le financement de leur politique d’apprentissage, les régions étaient financées, via le compte d’affectation spéciale Financement national du développement et de la modernisation de l’apprentissage (CAS FNDMA), par 51 % du produit de la taxe d’apprentissage et par une fraction du produit de la taxe intérieure sur la consommation des produits énergétiques (TICPE), qui constituaient la ressource régionale pour l’apprentissage. Entre 2016 et 2019, celle-ci a régulièrement augmenté, passant de 1,7 Md€ à 1,9 Md€ (+ 10,6 %) avant d’être supprimée.
 
-###### Tableau n° 5 : ressource régionale pour l’apprentissage de 2016 à 2019
-
 <!-- tableau id=p053-t486 pages=53 -->
-Tableau n° 5 :  ressource régionale pour l’apprentissage de 2016 à 2019
+- **Titre** : Tableau n° 5 :  ressource régionale pour l’apprentissage de 2016 à 2019
 
 | En M€ | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- |
 | Ressource régionale pour l'apprentissage - CAS FNDMA | 1 542 | 1 635 | 1 704 | 1 710 |
 | Ressource régionale pour l'apprentissage - part TICPE | 149 | 150 | 154 | 160 |
 | Total ressource régionale pour l'apprentissage | 1 691 | 1 785 | 1 858 | 1 870 |
-<!-- /tableau -->
 
-Source : annexe « Formation professionnelle » aux projets de loi de finances 2018 à 2021.
+- **Source** : annexe « Formation professionnelle » aux projets de loi de finances 2018 à 2021.
+<!-- /tableau -->
 
 La loi a profondément réformé le système de financement des CFA en retirant aux régions, à compter du 1er janvier 2020, la charge principale du financement des CFA au profit des opérateurs de compétences et en instituant un financement à l’activité (cf. schémas ci-après). Les CFA reçoivent désormais un financement pour chaque apprenti selon le niveau de prise en charge du diplôme préparé ; ce niveau de financement est défini par la branche professionnelle dont relève l’entreprise accueillant l’apprenti ou, par défaut, par l’État sur proposition de France compétences.
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 ###### Schéma n° 1 : évolution du financement des CFA
 
 Source : Cour des comptes NB : depuis le 1er janvier 2022, la Cufpa est recouvrée par les Urssaf et la MSA.
 
 <!-- p. 55 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 UN FINANCEMENT INADAPTÉ À LA DYNAMIQUE DE L’ALTERNANCE
 
@@ -1013,12 +952,9 @@ Dans le cadre des mesures prises pour soutenir la formation en alternance pendan
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
-
-###### Tableau n° 6 : les aides aux employeurs d’apprentis de 2016 à 2021
 
 <!-- tableau id=p056-t198 pages=56 -->
-Tableau n° 6 :  les aides aux employeurs d’apprentis de 2016 à 2021
+- **Titre** : Tableau n° 6 :  les aides aux employeurs d’apprentis de 2016 à 2021
 
 | En M€ | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1030,9 +966,9 @@ Tableau n° 6 :  les aides aux employeurs d’apprentis de 2016 à 2021
 | Aide unique pour les employeurs d'apprentis | - | - | - | 221 | 662 | 214 |
 | Aide exceptionnelle aux employeurs d’apprentis | - | - | - | - | 630 | 4 012 |
 | Coût total des aides aux employeurs d’apprentis | 1 901 | 1 915 | 1 942 | 1 338 | 1 966 | 5 186 |
-<!-- /tableau -->
 
-Sources : annexe « Formation professionnelle » aux projets de loi de finances 2018 à 2022 et rapports annuels sur le financement et les effectifs de l’apprentissage 2016 (Cnefop), 2017 (France compétences), 2018 (France compétences) et données France compétences et DGEFP
+- **Source** : annexe « Formation professionnelle » aux projets de loi de finances 2018 à 2022 et rapports annuels sur le financement et les effectifs de l’apprentissage 2016 (Cnefop), 2017 (France compétences), 2018 (France compétences) et données France compétences et DGEFP
+<!-- /tableau -->
 
 ##### 2 - Le maintien de l’exonération d’impôt sur le revenu au bénéfice des apprentis
 
@@ -1043,7 +979,6 @@ Depuis 2020, les aides individuelles sont financées par les opérateurs de comp
 [^49]: 49 Le « bonus alternants », consistant en une déduction fiscale applicable à une fraction de la taxe d’apprentissage, bénéficiait aux entreprises de 250 salariés et plus comptant plus de 5 % de contrats favorisant l’insertion professionnelle et l’alternance dans leurs effectifs.
 
 <!-- p. 57 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 UN FINANCEMENT INADAPTÉ À LA DYNAMIQUE DE L’ALTERNANCE
 
@@ -1051,10 +986,8 @@ UN FINANCEMENT INADAPTÉ À LA DYNAMIQUE DE L’ALTERNANCE
 
 premier équipement et de mobilité internationale. Elles sont gérées par les CFA et ne sont plus versées directement aux apprentis. Par ailleurs, depuis 2019, une aide à l’obtention du permis de conduire est financée par France compétences et versée aux apprentis par l’Agence de services et de paiement (ASP).
 
-###### Tableau n° 7 : les aides aux apprentis de 2016 à 2021
-
 <!-- tableau id=p057-t279 pages=57 -->
-Tableau n° 7 :  les aides aux apprentis de 2016 à 2021
+- **Titre** : Tableau n° 7 :  les aides aux apprentis de 2016 à 2021
 
 | En M€ | 2016 | 2017 | 2018 | 2019 | 2020 | 2021* |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1076,7 +1009,6 @@ En 2018, pour 448 00 apprentis présents au 31 décembre, le coût total de l’
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 Le bouleversement de l’organisation du financement ne permet pas d’obtenir des données consolidées pour 2019. En 2020, pour 629 635 apprentis en fin d’année, le coût total n’était que de 5,4 Md€. Pour l’État, il était évalué à 2,6 Md€ d’aides, dont 2,1 Md€ au titre des aides aux employeurs et 540 M€ au titre des aides aux apprentis. En outre, les CFA ont reçu 2,5 Md€ de financement des Opco. France compétences a versé également 0,3 Md€ aux régions au titre de leurs compétences résiduelles de financement des CFA : une enveloppe de 138 M€ leur permet de majorer le niveau de prise en charge des contrats d’apprentissage pour certains établissements dans une perspective d’aménagement du territoire ou de soutien à certaines filières économiques et une autre de 180 M€ est destinée au financement des investissements des CFA.
 
@@ -1085,16 +1017,13 @@ Cette baisse en trompe-l’œil entre 2018 et 2020 est due à des retards de pri
 En revanche, la hausse du coût de l’apprentissage est très forte en 2021, sous l’effet conjugué des aides exceptionnelles, de la mise en œuvre de la réforme et de la poursuite de la hausse des entrées en apprentissage. Selon les premières estimations, le coût total s’élèverait à 11,3 Md€ : 5,7 Md€ au titre des aides aux apprentis et aux employeurs, 0,3 Md€ au titre des enveloppes régionales, 5,3 Md€ au titre du financement des CFA par les Opco.
 
 <!-- p. 59 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 UN FINANCEMENT INADAPTÉ À LA DYNAMIQUE DE L’ALTERNANCE
 
 59
 
-###### Tableau n° 8 : le financement de l’apprentissage par l’État et France compétences de 2016 à 2021
-
 <!-- tableau id=p059-t210 pages=59 -->
-Tableau n° 8 :  le financement de l’apprentissage par l’État et France compétences de 2016 à 2021
+- **Titre** : Tableau n° 8 :  le financement de l’apprentissage par l’État et France compétences de 2016 à 2021
 
 | En M€ | Bénéficiaires | 2016 | 2017 | 2018 | 2019 | 2020 | 2021* |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1127,7 +1056,6 @@ Tableau n° 8 :  le financement de l’apprentissage par l’État et France com
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 #### E - Un coût des contrats de professionnalisation en baisse sur 2020 par rapport à 2019
 
@@ -1144,7 +1072,6 @@ La réforme de 2018 a profondément modifié le mode de régulation de l’appre
 [^50]: 50 Selon l’annexe « Formation professionnelle » au projet de loi de finances pour 2021. 51 Pour l’ensemble des contrats de professionnalisation (jeunes et demandeurs d’emploi).
 
 <!-- p. 61 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 UN FINANCEMENT INADAPTÉ À LA DYNAMIQUE DE L’ALTERNANCE
 
@@ -1170,7 +1097,6 @@ Les CFA présentaient des modèles économiques très différents selon leur sta
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 - CFA parapublics (portés par les chambres consulaires) : si ces CFA bénéficiaient à la marge de contributions de leurs organismes gestionnaires (les chambres elles-mêmes au niveau départemental ou régional), ils étaient avant tout marqués par la faiblesse des contributions obligatoires des entreprises. Interprofessionnelles, les chambres de métiers et de l’artisanat et les chambres de commerce et d’industrie offrent des formations destinées à des apprentis dont les employeurs sont souvent des TPE53 ; ce sont des entreprises agricoles en ce qui concerne les chambres d’agriculture ;
 
@@ -1185,7 +1111,6 @@ Un des objectifs de la loi pour la liberté de choisir son avenir professionnel 
 [^53]: 53 Près de 50 % des entreprises employant des apprentis des CFA des chambres des métiers et de l’artisanat n’étaient pas assujetties à la taxe d’apprentissage en 2019.
 
 <!-- p. 63 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 UN FINANCEMENT INADAPTÉ À LA DYNAMIQUE DE L’ALTERNANCE
 
@@ -1205,7 +1130,6 @@ La détermination des niveaux de prise en charge des contrats d’apprentissage 
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 Les travaux ont été lancés très rapidement après la promulgation de la loi du 5 septembre 2018. Les CPNE devaient transmettre leurs propositions afin que France compétences définisse ses recommandations avant le 15 mars 2019. Les branches ont ensuite disposé d’un mois pour modifier si nécessaire leurs propositions. Finalement, le premier référentiel national des niveaux de prise en charge a été publié en septembre 2019. Il comprend les valeurs définies par les CPNE et les valeurs de carence déterminées par France compétences, qui s’appliquent lorsque la CPNE n’a pas proposé de valeur ou qu’elle n’a pas respecté les recommandations de France compétences.
 
@@ -1222,7 +1146,6 @@ Globalement, 81 % des branches, couvrant environ 98 % des contrats d’apprentis
 - certaines branches professionnelles ne sont intervenues que sur moins d’une dizaine de diplômes jugés « cœur de métiers » (CPNE des
 
 <!-- p. 65 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 UN FINANCEMENT INADAPTÉ À LA DYNAMIQUE DE L’ALTERNANCE
 
@@ -1242,16 +1165,13 @@ L’analyse réalisée par France compétences n’a pas permis de fiabiliser le
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 ##### 2 - Une augmentation du coût des formations due à la réforme
 
 L’analyse des ressources des CFA55 au cours des années 2016 à 2018 révèle que, avant la réforme, la ressource moyenne de fonctionnement par apprenti se situait chaque année autour de 7 000 €.
 
-###### Tableau n° 9 : ressources des CFA consacrées au fonctionnement pour les années 2016 à 2018 en € (France métropolitaine)
-
 <!-- tableau id=p066-t291 pages=66 -->
-Tableau n° 9 :  ressources des CFA consacrées au fonctionnement pour les années 2016 à 2018 en € (France métropolitaine)
+- **Titre** : Tableau n° 9 :  ressources des CFA consacrées au fonctionnement pour les années 2016 à 2018 en € (France métropolitaine)
 
 | En € | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- |
@@ -1271,16 +1191,15 @@ Tableau n° 9 :  ressources des CFA consacrées au fonctionnement pour les anné
 | Total | 2 805 902 598 | 2 936 687 216 | 3 067 901 541 |
 | Effectifs pondérés | 404 618 | 415 785 | 433 631 |
 | Moyenne par apprenti | 6 935 | 7 063 | 7 075 |
-<!-- /tableau -->
 
-Source : juridictions financières d’après rapports annuels sur le financement et les effectifs de l’apprentissage Cnefop (données 2016) et France compétences (données 2017 et 2018)
+- **Source** : juridictions financières d’après rapports annuels sur le financement et les effectifs de l’apprentissage Cnefop (données 2016) et France compétences (données 2017 et 2018)
+<!-- /tableau -->
 
 Après la réforme, selon les éléments transmis par la DGEFP définis sur la base d’un appariement des contrats d’apprentissage signés en 2019 avec les niveaux de prise en charge de chaque contrat, le niveau moyen de
 
 [^55]: 55 Celles-ci tiennent compte d’inscriptions comptables (quote-part des subventions d’investissement virée au résultat, reprises sur amortissements) qui constituent des ressources comptables mais ne correspondent pas à des versements effectifs de financement.
 
 <!-- p. 67 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 UN FINANCEMENT INADAPTÉ À LA DYNAMIQUE DE L’ALTERNANCE
 
@@ -1290,10 +1209,8 @@ prise en charge des contrats d’apprentissage serait de l’ordre de 8 070 € 
 
 La déformation de la répartition des effectifs en apprentissage à la rentrée 2020 vers la préparation de diplômes de niveau de qualification plus élevé entraîne une augmentation à la hausse du coût moyen d’un contrat d’apprentissage. En effet, en appliquant à la nouvelle répartition des effectifs en apprentissage par niveau, le niveau de prise en charge (NPEC) moyen par niveau56 défini à partir des entrées en 2019, le coût moyen par contrat se situerait à 8 269 € pour les contrats signés en 2020.
 
-###### Tableau n° 10 : évaluation du niveau de prise en charge annuel moyen d’un contrat d’apprentissage selon le niveau de diplôme préparé et la répartition des effectifs en 2019 et en 2020
-
 <!-- tableau id=p067-t381 pages=67 -->
-Tableau n° 10 :  évaluation du niveau de prise en charge annuel moyen d’un contrat d’apprentissage selon le niveau de diplôme préparé et la répartition des effectifs en 2019 et en 2020
+- **Titre** : Tableau n° 10 :  évaluation du niveau de prise en charge annuel moyen d’un contrat d’apprentissage selon le niveau de diplôme préparé et la répartition des effectifs en 2019 et en 2020
 
 | Niveau de diplôme préparé | NPEC (en €) | Répartition des entrées en 2019 | Répartition des entrées en 2020 |
 | --- | --- | --- | --- |
@@ -1304,9 +1221,9 @@ Tableau n° 10 :  évaluation du niveau de prise en charge annuel moyen d’un c
 | Niveau 3 | 7 129 | 38 % | 25,5 % |
 | Mentions complémentaires | - | - | 1,7 % |
 | NPEC moyen | 8 070 | 8 070 | 8 269 |
-<!-- /tableau -->
 
-Source : juridictions financières d’après données DGEFP (NPEC moyen par niveau) et Dares (répartition des entrées 2020).
+- **Source** : juridictions financières d’après données DGEFP (NPEC moyen par niveau) et Dares (répartition des entrées 2020).
+<!-- /tableau -->
 
 Même si la méthode présente quelques limites, la comparaison entre la ressource de fonctionnement par apprenti avant la réforme (7 000 €) et le niveau de prise en charge effectif moyen après la réforme (8 269 €) permet d’approcher le surcoût dû aux nouvelles modalités de financement et à la déformation de la structure des contrats par niveau de diplôme : le surcoût par contrat d’apprentissage peut être évalué à au moins 1 200 € entre 2018 et 2020, soit 17 %.
 
@@ -1314,7 +1231,6 @@ Même si la méthode présente quelques limites, la comparaison entre la ressour
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 Selon l’analyse réalisée en 2021 par France compétences des données de la comptabilité analytique des CFA, les niveaux de prise en charge des contrats d’apprentissage seraient surévalués d’environ 20 % par rapport au coût estimé des formations57. Ces premières conclusions confirment que la définition des niveaux de prise en charge réalisée en 2019 a entraîné une hausse du coût unitaire de l’apprentissage, qui s’est combinée à un effet volume massif.
 
@@ -1331,7 +1247,6 @@ Désormais, les CFA envisagent d’annuler les formations qui ne seraient pas su
 [^57]: 57 Par comparaison entre le montant des charges moyennes associées au diplôme (hors frais annexes et hors dotation aux amortissements de plus de trois ans), majorées de 10 %, et la valeur moyenne théorique des valeurs de carence des niveaux de prise en charge.
 
 <!-- p. 69 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 UN FINANCEMENT INADAPTÉ À LA DYNAMIQUE DE L’ALTERNANCE
 
@@ -1355,7 +1270,6 @@ Le deuxième point concerne le financement reçu par les établissements publics
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 #### D - La nécessité de clarifier le financement de l’investissement des CFA
 
@@ -1374,7 +1288,6 @@ CFA, immobilier et équipement (art. L. 6211-3 du code du travail) ;
 Les règles de détermination du montant des enveloppes régionales affectées à l’investissement, fixées par la loi sur la liberté de choisir son avenir professionnel, ont été modifiées par la loi de finances pour 2020. Celle-ci fixe le montant des enveloppes en fonction des dépenses d’investissement effectuées par chaque région au cours des années 2017 et 2018, excluant ainsi l’année 2019 prévue initialement. Plusieurs régions ont regretté le changement de règle, considérant que celui-ci minorait le montant de l’enveloppe qui aurait dû leur être attribuée.
 
 <!-- p. 71 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 UN FINANCEMENT INADAPTÉ À LA DYNAMIQUE DE L’ALTERNANCE
 
@@ -1396,7 +1309,6 @@ En conséquence, contrairement au système mis en place par la loi du 5 septembr
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 Le ministère du travail n’envisage pas à ce stade d’évolution des enveloppes régionales, considérant que les CFA doivent être en mesure de rechercher d’autres ressources. Compte tenu de la difficulté à obtenir celles-ci, il semble au contraire nécessaire d’envisager à moyen terme une évolution des enveloppes régionales en cohérence avec les objectifs de développement de l’apprentissage et en tenant compte d’un objectif de rattrapage de certaines régions si les pouvoirs publics font le choix de continuer à soutenir un développement aussi massif de l’apprentissage.
 
@@ -1413,7 +1325,6 @@ D’une part, l’augmentation des effectifs d’apprentis en 2019 (+ 15 %), en 
 D’autre part, selon les prévisions de la direction générale du Trésor de septembre 2021, le manque à gagner sur les recettes de Cufpa serait de 818 M€ pour 2020, 530 M€ pour 2021 et 157 M€ en 2022, soit une
 
 <!-- p. 73 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 UN FINANCEMENT INADAPTÉ À LA DYNAMIQUE DE L’ALTERNANCE
 
@@ -1433,7 +1344,6 @@ Le pilotage financier du système d’alternance est complexe et le financement 
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 ##### 1 - Un déficit comptable préoccupant de France compétences dès la mise en œuvre de la réforme
 
@@ -1448,7 +1358,6 @@ Enfin, alors que la péréquation représente une charge très importante dans l
 [^62]: 62 L’article R. 6123-31 du code du travail dispose qu’une dotation complémentaire pour le financement de l'alternance est accordée par France compétences aux opérateurs de compétences lorsque les fonds affectés à la section financière « alternance » sont insuffisants pour prendre en charge les dépenses mentionnées au I de l'article L. 6332-14 (dépenses dites « éligibles » relatives à l’alternance).
 
 <!-- p. 75 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 UN FINANCEMENT INADAPTÉ À LA DYNAMIQUE DE L’ALTERNANCE
 
@@ -1470,7 +1379,6 @@ Les différentes hypothèses présentées en conseil d’administration de Franc
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 ##### 2 - Une situation aggravée en 2021
 
@@ -1479,7 +1387,6 @@ En 2021, la poursuite, bien au-delà des prévisions, de la dynamique de finance
 [^63]: 63 Il existe un écart important entre la charge comptable de la péréquation inscrite dans les comptes de l’établissement et les conséquences en termes de trésorerie de l’année : en 2020, seul 1,4 Md€ a été effectivement versé aux opérateurs de compétences au titre de la péréquation 2020 ; un versement de 2,1 Md€ a été réalisé en 2021. 64 Outre les versements faits aux Opco pour le financement des CFA et des contrats de professionnalisation, ce montant comprend les versements aux régions pour soutenir le fonctionnement et l’investissement des CFA et les versements à l’ASP au titre de l’aide au permis de conduire.
 
 <!-- p. 77 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 UN FINANCEMENT INADAPTÉ À LA DYNAMIQUE DE L’ALTERNANCE
 
@@ -1499,7 +1406,6 @@ Une deuxième subvention exceptionnelle65 de 2 Md€ a été votée en loi de fi
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 Ce déficit de grande ampleur pour 2021, qui apparaît alors que l’effet dû à la mise en œuvre de réforme de l’apprentissage a disparu et que l’établissement a bénéficié d’importantes subventions exceptionnelles, révèle l’ampleur du déséquilibre du système de financement de la formation professionnelle et de l’alternance, dû notamment à la forte dynamique des dépenses de l’apprentissage et du compte personnel de formation.
 
@@ -1507,10 +1413,8 @@ Ce déficit de grande ampleur pour 2021, qui apparaît alors que l’effet dû �
 
 Le tableau suivant présente le montant des engagements des Opco et des versements effectués par les Opco aux CFA au titre du financement des contrats d’apprentissage.
 
-###### Tableau n° 11 : prévisions de financement des contrats d’apprentissage
-
 <!-- tableau id=p078-t406 pages=78 -->
-Tableau n° 11 :  prévisions de financement des contrats d’apprentissage
+- **Titre** : Tableau n° 11 :  prévisions de financement des contrats d’apprentissage
 
 | En M€ | Engagements › 2020 | Engagements › 2021 | Engagements › 2022 | Paiements › 2020 | Paiements › 2021 | Paiements › 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1519,16 +1423,15 @@ Tableau n° 11 :  prévisions de financement des contrats d’apprentissage
 | Contrats d'apprentissage signés en 2021 |  | 7 601 |  |  | 1 477 | 4 431 |
 | Contrats d'apprentissage signés en 2022 |  |  | 8 210 |  |  | 1 560 |
 | Total général | 8 167 | 7 601 | 8 210 | 2 517 | 5 288 | 7 830 |
-<!-- /tableau -->
 
-Source : juridictions financières d’après données France compétences (engagements et décaissements pour contrats 2020 et antérieurs, engagements 2021 et 2022). Estimation du rythme de décaissement pour 2021 et 2022 de 19 % l’année de l’engagement et de 58 % la deuxième année.
+- **Source** : juridictions financières d’après données France compétences (engagements et décaissements pour contrats 2020 et antérieurs, engagements 2021 et 2022). Estimation du rythme de décaissement pour 2021 et 2022 de 19 % l’année de l’engagement et de 58 % la deuxième année.
+<!-- /tableau -->
 
 Il repose sur une hypothèse d’environ 700 000 contrats signés en 2021 et en 2022, et de reports d’engagements de contrats de 2020 sur 2021 et de 2021 sur 2022, compte tenu des retards d’enregistrement rencontrés.
 
 Il met en lumière les retards de paiement des opérateurs de compétences au titre de l’année 2020 : les versements n’auraient atteint que 2,5 Md€ au total. Ces retards sont dus aux grandes difficultés qui ont été rencontrées pour la reprise des contrats signés avant le 1er janvier 2020 et
 
 <!-- p. 79 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 UN FINANCEMENT INADAPTÉ À LA DYNAMIQUE DE L’ALTERNANCE
 
@@ -1550,12 +1453,9 @@ Sous réserve que le coût d’engagement moyen reste constant68 et si l’on in
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
-
-###### Tableau n° 12 : estimation de la soutenabilité des entrées en apprentissage (secteur privé) en 2022 dans les conditions actuelles de financement en fonction du nombre d’entrées
 
 <!-- tableau id=p080-t267 pages=80 -->
-Tableau n° 12 :  estimation de la soutenabilité des entrées en apprentissage (secteur privé) en 2022 dans les conditions actuelles de financement en fonction du nombre d’entrées
+- **Titre** : Tableau n° 12 :  estimation de la soutenabilité des entrées en apprentissage (secteur privé) en 2022 dans les conditions actuelles de financement en fonction du nombre d’entrées
 
 | En M€ (sauf nombre d’entrées) | Nb entrées 2019 | Nb entrées 2020 | Nb entrées 2021 |
 | --- | --- | --- | --- |
@@ -1564,9 +1464,9 @@ Tableau n° 12 :  estimation de la soutenabilité des entrées en apprentissage 
 | Montant d'engagement - 20 % (ruptures) | 3 761 | 5 423 | 7 538 |
 | Ressource maximale | 4 672 | 4 672 | 4 672 |
 | Ressource maximale - coût d'engagement | 911 | - 751 | - 2 866 |
-<!-- /tableau -->
 
-Source : juridictions financières – données Dares pour nombre d’entrées
+- **Source** : juridictions financières – données Dares pour nombre d’entrées
+<!-- /tableau -->
 
 La complexité des principes de gestion financière entre France compétences et les opérateurs de compétences, sur la base d’un budget d’engagement et le manque de précisions sur les conséquences en termes de trésorerie, rendent le système peu transparent, ce qui est particulièrement préoccupant au regard de l’importance des montants en jeu, de la situation financière de France compétences et du sous-financement du système.
 
@@ -1577,7 +1477,6 @@ L’écart très important entre les ressources et les dépenses de l’actuel s
 Les leviers d’action présentés ci-après ont pour objectif de réduire l’écart entre les ressources et les dépenses de l’apprentissage mais ne constituent pas un scénario de bouclage du financement, qui devra être ajusté, d’une part, aux conclusions de l’analyse du coût de revient des
 
 <!-- p. 81 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 UN FINANCEMENT INADAPTÉ À LA DYNAMIQUE DE L’ALTERNANCE
 
@@ -1603,7 +1502,6 @@ Sur la base d’une hypothèse de 700 000 entrées en 2022, une baisse globale d
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 Toutefois, la régulation ne viserait pas une réduction uniforme des niveaux actuels de prise en charge, mais une redéfinition approfondie de de ceux-ci. Contrairement à ce qui s’est produit en 2019, France compétences pourrait s’appuyer sur la base des données de comptabilité analytique transmises par les CFA à l’été 2021 et une comparaison avec les coûts moyens des diplômes de même niveau dans le même domaine de spécialité. L’opérateur définirait ainsi le coût de revient de chaque diplôme et proposerait aux branches de fixer sur cette base le niveau de prise en charge. Les valeurs de carence retenues doivent être cohérentes en matière de coût selon le niveau et le secteur du diplôme, afin notamment de tenir compte d’une différence de coût de l’infrastructure et des équipements.
 
@@ -1616,7 +1514,6 @@ L’analyse des coûts de revient des diplômes devra néanmoins être poursuivi
 La loi prévoit la possibilité d’instaurer une modulation des niveaux de prise en charge lorsqu’il existe d’autres sources de financement public, mais le décret de mise en œuvre de cette minoration n’a toujours pas été publié. La mise en œuvre de cette mesure pour les établissements relevant de l’éducation nationale, de l’enseignement agricole et pour les établissements d’enseignement supérieur publics apparaît tout à fait cohérente, compte tenu du fait qu’une partie de leurs charges est financée par ailleurs (infrastructure, salaire des enseignants). La minoration doit être particulièrement forte dans le cas d’apprentis accueillis au sein de classes mixtes (un décret est en préparation à cet effet). L’économie serait cependant assez marginale si la minoration se limite aux classes mixtes.
 
 <!-- p. 83 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 UN FINANCEMENT INADAPTÉ À LA DYNAMIQUE DE L’ALTERNANCE
 
@@ -1640,7 +1537,6 @@ Une option écartée lors du débat parlementaire sur le projet de loi pour la l
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 En particulier, les exonérations en vigueur dans les départements du Haut-Rhin, du Bas-Rhin et de la Moselle, issues historiquement du droit local, apparaissent désormais difficiles à justifier.
 
@@ -1655,7 +1551,6 @@ La possibilité pour les CFA de facturer un reste à charge aux employeurs d’a
 Le soutien à un développement massif de l’apprentissage pourrait aussi requérir d’augmenter de manière pérenne les ressources issues de la Cufpa en augmentant le taux de la taxe d’apprentissage et de prévoir le versement d’une subvention annuelle de l’État à France compétences (si une réduction très significative, voire une suppression, de la dotation versée par France compétences au budget de l’État au titre de la formation des demandeurs d’emploi ne suffisait pas).
 
 <!-- p. 85 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 UN FINANCEMENT INADAPTÉ À LA DYNAMIQUE DE L’ALTERNANCE
 
@@ -1675,7 +1570,6 @@ En matière de dépenses, les aides aux employeurs pourraient être modulées en
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 Compte tenu de la situation globale des finances publiques, il est particulièrement important que la stratégie nationale de l’alternance veille à l’efficience de la dépense publique en priorisant les situations où l’apprentissage apporte une réelle plus-value et en évitant les effets d’aubaine.
 
@@ -1698,7 +1592,6 @@ et proportionner le financement effectif des CFA à la durée de la formation et
 \4. Mettre fin aux aides exceptionnelles versées aux employeurs d’alternants d’alternants (ministère du travail, de l'emploi et de l'insertion, ministère chargé des comptes publics) .
 
 <!-- p. 87 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 # Chapitre III
 
@@ -1716,16 +1609,13 @@ C’est pour les jeunes diplômés des niveaux CAP et baccalauréat professionne
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 #### A - Des difficultés spécifiques pour l’accès à l’apprentissage des jeunes d’âge scolaire
 
 Le phénomène principal constaté depuis quinze ans est la diminution de l’apprentissage dans la classe d’âge 16-18 ans : 9,1 % des jeunes de 16 ans et 9,6 % des jeunes de 17 ans étaient apprentis pendant l’année scolaire 2005-2006 ; pour les classes d’âge équivalentes, en 2019-2020, ils ne sont plus que respectivement 5,6 % et 6,7 %.
 
-###### Tableau n° 13 : part des apprentis dans la population totale des classes d’âge
-
 <!-- tableau id=p088-t333 pages=88 -->
-Tableau n° 13 :  part des apprentis dans la population totale des classes d’âge
+- **Titre** : Tableau n° 13 :  part des apprentis dans la population totale des classes d’âge
 
 | âge* | 2005-2006 | 2009-2010 | 2018-2019 | 2019-2020 |
 | --- | --- | --- | --- | --- |
@@ -1735,7 +1625,7 @@ Tableau n° 13 :  part des apprentis dans la population totale des classes d’�
 | 18 ans | 8,0 % | 6,3 % | 7,6 % | 8,2 % |
 | 19 ans | 6,5 % | 7,1 % | 7,3 % | 7,7 % |
 
-* Il s’agit de l’âge au début de l’année civile. Sont ainsi classés « 16 ans » pour l’année scolaire 2019-2020 tous les jeunes nés en 2003, qui ont donc en moyenne un peu plus de 16 ans au début de l’année scolaire et 17 ans à la fin de celle-ci. Source : ministère de l’éducation nationale, de la jeunesse et des sports
+- **Note** : * Il s’agit de l’âge au début de l’année civile. Sont ainsi classés « 16 ans » pour l’année scolaire 2019-2020 tous les jeunes nés en 2003, qui ont donc en moyenne un peu plus de 16 ans au début de l’année scolaire et 17 ans à la fin de celle-ci. Source : ministère de l’éducation nationale, de la jeunesse et des sports
 <!-- /tableau -->
 
 Comme on l’a vu au premier chapitre, les jeunes mineurs, qui représentaient encore un tiers des entrées en apprentissage en 2019, n’en représentent plus que 18,8 % en 2021, alors que la part des jeunes de 18 à 20 ans est en constante augmentation et représente 36,5 % des entrées en 2021. L’écart entre les mineurs et les catégories d’âge supérieures a très fortement augmenté ces dernières années.
@@ -1745,7 +1635,6 @@ En matière d’apprentissage, il existe donc une spécificité forte pour les j
 chiffres du ministère chargé de l’éducation nationale. La hausse du nombre d’apprentis en niveau 4 (baccalauréat professionnel et brevet professionnel principalement) pendant la même période, passant de 69 000 à 101 000, ne compense pas la baisse du niveau 3. Cette baisse globale de 50 000 (soit 15 %) ne s’explique que partiellement par une baisse démographique ou une relative désaffection de la voie professionnelle puisque les effectifs de la voie scolaire professionnelle n’ont baissé dans le même temps que de 60 000 sur 705 000, soit 9 %.
 
 <!-- p. 89 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 DES LIMITES PERSISTANTES ET DE NOUVEAUX RISQUES
 
@@ -1765,7 +1654,6 @@ Cette évolution, qui n’est pas toujours suffisamment prise en compte dans les
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 ##### 2 - Une attractivité de l’apprentissage moins forte pour les apprentis les plus jeunes et leurs employeurs
 
@@ -1788,7 +1676,6 @@ En effet, le choix de l’apprentissage est perçu comme exigeant. Les trois mot
 [^74]: 74 Il est intéressant de constater que la forte augmentation récente de l’apprentissage se fait principalement dans l’enseignement supérieur, où les contrats dans le secteur des services sont majoritaires, alors que pour le secondaire, où le secteur de la production offre près de 70 % des contrats, il n’augmente que très peu.
 
 <!-- p. 91 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 DES LIMITES PERSISTANTES ET DE NOUVEAUX RISQUES
 
@@ -1810,7 +1697,6 @@ Cette différenciation sociale a au moins deux effets majeurs sur l’orientatio
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 Parmi les objectifs de la politique de la ville figure le doublement du nombre d’apprentis issus des quartiers prioritaires de la politique de la ville pour le porter à 35 000 en 202275. Pour ce faire, l’ouverture de nouveaux CFA et le développement des préparations à l’apprentissage sont recherchés.
 
@@ -1829,7 +1715,6 @@ L’orientation des jeunes en âge scolaire est très dépendante de l’image d
 [^75]: 75 Parmi les entrants en contrat d’apprentissage, la part des jeunes résidant dans un quartier prioritaire de la politique de la ville est en augmentation : elle est passée de 5,9 % en 2016 à 7,4 % en 2021.
 
 <!-- p. 93 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 DES LIMITES PERSISTANTES ET DE NOUVEAUX RISQUES
 
@@ -1853,7 +1738,6 @@ Malgré tout, les études consultées et les avis d’apprentis recueillis au co
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 c) Une multiplicité d’intervenants au détriment
 
@@ -1870,7 +1754,6 @@ Ces analyses ont été corroborées par les enquêtes réalisées par les juridi
 [^77]: 77 Ceser Nouvelle-Aquitaine, L’orientation tout au long de la vie en Nouvelle-Aquitaine, juin 2020. 78 IGESR, L’orientation, de la 4ème au master, octobre 2021. 79 Centres d’information et d’orientation, qui sont des services publics gratuits de l’éducation nationale où des psychologues de l’éducation nationale (PsyEN) reçoivent toute personne souhaitant s’informer ou s’entretenir sur leur orientation scolaire et professionnelle. Les PsyEN suivent en particulier les établissements scolaires avec potentiellement un nombre très élevé d’élèves pouvant s’adresser à eux (par exemple, environ 1 500 pour chacun des six PsyEN du CIO du Sud-Gironde).
 
 <!-- p. 95 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 DES LIMITES PERSISTANTES ET DE NOUVEAUX RISQUES
 
@@ -1898,7 +1781,6 @@ Une des difficultés traditionnelles de l’orientation des élèves en fin de t
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 En ce sens, non seulement le discours officiel a récemment changé et la décision finale d’orientation est de plus en plus prise en cohérence avec les préférences exprimées par les familles83, mais l’indicateur du pourcentage d’élèves orientés vers la voie générale et technologique a aussi été retiré des critères d’évaluation des principaux de collège et des proviseurs.
 
@@ -1909,7 +1791,6 @@ Enfin, dans le cadre de la récente réforme de la voie professionnelle de 2018,
 81 Si le choix des jeunes et des familles est de plus en plus suivi pour l’affectation, une « hiérarchie implicite » demeure entre les voies de formation, tendant à valoriser la voie générale (cf. rapport d’activité 2020 IGESR). 82 La situation est par nature très différente dans l’enseignement technique agricole au sein duquel, même s’il existe des filières de la voie générale et technologique, la voie professionnelle accueille plus de la moitié des élèves en voie scolaire et l’apprentissage est promu. 83 Cf. Cour des comptes, L’orientation à la fin du collège : la diversité des destins selon les académies, communication à l’Assemblée nationale, décembre 2012. La Cour avait recommandé de donner aux familles le droit de décision finale sur la voie d’orientation, l’affectation dans un établissement public restant de la compétence de l’administration. Cette recommandation a été réitérée dans les observations définitives en appui du référé sur le lycée professionnel de mars 2020. 84 Depuis 2018, l’ensemble de l’offre de formation proposée par les CFA a été recensée dans l’application Affelnet-lycée par chaque académie. Lors de la campagne 2020, à la suite du travail de la mission Houzel présentée infra, cette offre a été publiée sur le téléservice affectation accessible à tout public. Ceci a permis une égale visibilité de l’offre en apprentissage et sous statut scolaire et provoqué une forte hausse des vœux formulés pour l’apprentissage, qui sont passés de 51 000 en 2016 à 94 000 en 2020.
 
 <!-- p. 97 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 DES LIMITES PERSISTANTES ET DE NOUVEAUX RISQUES
 
@@ -1933,7 +1814,6 @@ La loi pour la liberté de choisir son avenir professionnel du 5 septembre 2018 
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 Par ailleurs, en ce qui concerne spécifiquement les jeunes d’âge scolaire, on peut noter que la mission d’orientation, antérieurement du ressort de l’État, a été confiée aux régions alors que les interlocuteurs naturels de la majorité de ces jeunes dépendent de l’État (enseignants, conseillers d’éducation, proviseurs, etc.) et que les principales structures d’orientation dépendent aussi de l’État (CIO avec les PsyEN pour les conseils personnalisés, Onisep pour l’information plus générale, etc.). Cette situation pourrait présenter certains risques :
 
@@ -1952,7 +1832,6 @@ Le choix de l’apprentissage est un choix exigeant pour les très jeunes. Pour 
 Le principe des passerelles entre les voies de formation scolaire et en leur sein a été formalisé au début des années 2010. Sa mise en œuvre reste relativement limitée, en particulier de l’apprentissage vers la voie
 
 <!-- p. 99 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 DES LIMITES PERSISTANTES ET DE NOUVEAUX RISQUES
 
@@ -1970,7 +1849,6 @@ Malgré les efforts consacrés par l’éducation nationale aux passerelles et a
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 ##### 3 - Des efforts à amplifier pour faciliter l’accès des jeunes décrocheurs à l’apprentissage
 
@@ -1993,7 +1871,6 @@ L’entrée en alternance est une opportunité pour améliorer la qualification 
 [^88]: 88 L’allocation Garantie jeunes, pouvant aller jusqu’à près de 500 € par mois, est en effet très supérieure au salaire minimum d’un apprenti mineur en première année de contrat (27 % du Smic, soit environ 325 €) et proche de celui d’un apprenti âgé de 18 ans à 20 ans (environ 515 €).
 
 <!-- p. 101 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 DES LIMITES PERSISTANTES ET DE NOUVEAUX RISQUES
 
@@ -2019,7 +1896,6 @@ Aucune évaluation globale n’a été pour l’heure menée sur ce nouveau disp
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 2 900 jeunes en Provence-Alpes-Côte d’Azur, 2 400 en Nouvelle-Aquitaine, 2 100 en Pays de la Loire, 1 370 en Normandie et 1 100 en Grand Est.
 
@@ -2034,7 +1910,6 @@ Les apprentis d’âge scolaire, comme les élèves de la voie professionnelle a
 [^90]: 90 Au niveau national, selon le ministère chargé du travail, les résidents dans un quartier prioritaire de la politique de la ville représentent 17,6 % des entrées et les résidents en zone de revitalisation rurale 9,6 %. Un des objectifs prioritaires des prochaines années est d’augmenter significativement le nombre de ces jeunes en prépa-apprentissage. 91 À la rentrée 2019, selon le ministère chargé de l’éducation nationale, les jeunes issus d’un pré-apprentissage ne formaient que 2,2 % des apprentis de première année d’un diplôme de niveau 3 (CAP) et 0,1 % de ceux d’un diplôme de niveau 4 (baccalauréat). Au total de ces deux filières, ils étaient environ 2 000. Même si ces chiffres sont appelés à croître avec le développement des prépa-apprentissage, celles-ci ne pourront que très peu contribuer à l’augmentation du nombre d’apprentis en France.
 
 <!-- p. 103 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 DES LIMITES PERSISTANTES ET DE NOUVEAUX RISQUES
 
@@ -2056,7 +1931,6 @@ Introduit progressivement dans les grilles horaires de lycée puis de collège d
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 Dans les CFA, « l’accompagnement personnalisé » tel que dispensé dans les lycées n’existe pas sous forme normée et obligatoire. Selon leurs moyens, les CFA prévoient des heures de remédiation ou ont développé des outils d’accompagnement individualisé dans le cadre des 14 missions qui leur ont été assignées par la loi du 5 septembre 2018. Trois de ces missions concernent en effet l’aide à la recherche d’une entreprise, cinq l’accompagnement pédagogique et trois l’accompagnement social et éducatif. Leur mise en œuvre est contrôlée en particulier lors des audits de certification qualité, mais on peut se demander, au vu du niveau anormalement élevé des taux de rupture de contrat, si ce dispositif est suffisant pour les plus jeunes.
 
@@ -2069,7 +1943,6 @@ Les causes peuvent être multiples : mauvaise orientation au départ, choix d’
 [^92]: 92 Cour des comptes, Le suivi individualisé des élèves : une ambition à concilier avec l’organisation du système éducatif, rapport public thématique, mars 2015.
 
 <!-- p. 105 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 DES LIMITES PERSISTANTES ET DE NOUVEAUX RISQUES
 
@@ -2091,7 +1964,6 @@ Les régions avaient mis en place des dispositifs d’aide financière aux famil
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 - selon les CFA, certains apprentis ont pu perdre l’accès à l’aide à la restauration et à l’hébergement, faute que ces frais soient supportés par le CFA (ou que ce dernier arrive à produire les titres) ;
 
@@ -2112,7 +1984,6 @@ Néanmoins, plusieurs types de mesures pourraient être prises pour rapprocher c
 [^96]: 96 En particulier, la suppression de l’aide au transport en partie remplacée par une aide à l’obtention du permis de conduire, qui ne concerne pas les apprentis ou aspirants apprentis mineurs.
 
 <!-- p. 107 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 DES LIMITES PERSISTANTES ET DE NOUVEAUX RISQUES
 
@@ -2134,7 +2005,6 @@ La réforme de 2018 se fonde sur une politique de l’offre pour développer les
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 #### A - La nécessité de maintenir une concertation sur l’offre de formation
 
@@ -2149,7 +2019,6 @@ Contrairement à certaines idées reçues, ce modèle n’a pas conduit à un ge
 La plupart des régions avaient comme priorité le maintien, voire l’accroissement, des places aux niveaux infrabac, ainsi que le développement du niveau 5, notamment les BTS. Ainsi, en Nouvelle-Aquitaine, sur la période 2016-2019, les ouvertures ont concerné à 77 % des formations de niveau 3, 4 et 5 avec une forte dynamique des domaines échanges et gestion, d’une part, et services aux personnes, d’autre part, qui concentrent à eux seuls 43 % des ouvertures, suivis des domaines industriels et agricoles. En Pays de la Loire, sur la même période, l’ouverture de formations a été dynamique tant pour les niveaux supérieurs
 
 <!-- p. 109 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 DES LIMITES PERSISTANTES ET DE NOUVEAUX RISQUES
 
@@ -2167,7 +2036,6 @@ En revanche, les secteurs traditionnels de l’apprentissage n’ont pas bénéf
 
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 Définir une offre de formation pouvant occasionner des orientations subies des jeunes conduisant à des échecs n’est bien sûr pas souhaitable, mais il est nécessaire de veiller à l’équilibre de l’offre au regard des besoins des entreprises et des territoires, et non uniquement des souhaits des candidats à l’apprentissage. Sinon, il existe un risque que la réforme entraîne une évolution de l’offre principalement tirée par la demande des jeunes et l’intérêt économique des CFA. De ce point de vue, on s’éloignerait de l’esprit de la réforme de 2018 qui a confié le pilotage de l’apprentissage aux branches professionnelles pour mieux répondre aux besoins du monde économique.
 
@@ -2186,7 +2054,6 @@ En effet, le cadre de financement actuel fragilise le maintien de certaines form
 [^97]: 97 Article L. 6211-3 du code du travail.
 
 <!-- p. 111 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 DES LIMITES PERSISTANTES ET DE NOUVEAUX RISQUES
 
@@ -2206,7 +2073,6 @@ La mise en place d’une concertation régionale et le fléchage des fonds de l�
 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 #### B - La reconfiguration de l’offre publique de formation en apprentissage
 
@@ -2219,16 +2085,13 @@ Les effectifs d’apprentis en lycées publics ont crû significativement entre 
 [^99]: 99 Igen-IGAENR, Le développement de l’apprentissage dans les établissements publics locaux d’enseignement, juillet 2016 (synthèse). Rapport commandé à la suite du plan de relance de l'apprentissage présenté en juillet 2014 : « il s’agit bien de définir des perspectives de développement s’appuyant sur les spécificités (et donc les points forts) de l’éducation nationale dans un contexte concurrentiel ». 100 Il existe des exemples de concertation visant à piloter le développement de l’offre d’apprentissage dans certaines régions. À titre d’exemple, une convention sur l’apprentissage a été signée en novembre 2019 entre l’académie de Strasbourg, l’UIMM et le CFAI Alsace avec pour objectif de construire une offre de formation concertée et complémentaire.
 
 <!-- p. 113 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 DES LIMITES PERSISTANTES ET DE NOUVEAUX RISQUES
 
 113
 
-###### Tableau n° 14 : évolution des effectifs d’apprentis en lycée public et effectifs en classe mixte
-
 <!-- tableau id=p113-t210 pages=113 -->
-Tableau n° 14 :  évolution des effectifs d’apprentis en lycée public et effectifs en classe mixte
+- **Titre** : Tableau n° 14 :  évolution des effectifs d’apprentis en lycée public et effectifs en classe mixte
 
 | Niveau | Effectifs 2019 | Effectifs 2019 | Effectifs 2020 | Effectifs 2020 | Évolution 2019/2020 | Évolution 2019/2020 tous CFA | …dont apprentis dans une section mixte | % de mixité 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2254,7 +2117,6 @@ Au-delà de l’organisation du pilotage, les rectorats ont été conduits à re
 
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 Le rapport de l’Igen-IGAENR de juillet 2016 cité supra recense les nombreux freins au développement de la mixité des publics. Trois aspects ont encore été particulièrement soulignés lors de l’enquête des juridictions financières en région :
 
@@ -2269,7 +2131,6 @@ Le rapport de l’Igen-IGAENR de juillet 2016 cité supra recense les nombreux f
 Le développement de l’apprentissage dans l’enseignement supérieur nécessite un investissement conséquent : une ingénierie de formation spécifique, une rénovation des maquettes et l’organisation de services de gestion administrative. La création ou la bascule d’une formation en apprentissage ou en format mixte (c’est-à-dire à la fois en formation initiale et en apprentissage) suppose de convaincre les porteurs de diplôme de recourir à ce choix, qui nécessite un suivi plus étroit et des connexions solides avec les secteurs professionnels concernés. Si elle est répandue dans les secteurs technologiques, la culture de l’apprentissage est plus étrangère à d’autres, tels que les sciences humaines et sociales, qui peinent
 
 <!-- p. 115 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 DES LIMITES PERSISTANTES ET DE NOUVEAUX RISQUES
 
@@ -2289,7 +2150,6 @@ Le choix de la structure du CFA entraîne des conséquences financières signifi
 
 <!-- p. 116 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 Depuis 2018, le mouvement d’appropriation, en particulier par les universités, de la politique d’apprentissage s’est accéléré104. À l’instar de l’université de Cergy, certains établissements mettent un terme aux conventionnements, parfois historiques, existant avec des CFA extérieurs, pour reprendre l’activité directement en régie105 ; d’autres ont simplement renouvelé leur convention pour des périodes plus courtes. Cette entreprise s’accompagne généralement d’une mutualisation au sein des services, à divers degrés. Des « pôles de la formation continue et de l’apprentissage » sont créés, permettant de mettre en commun les moyens de ces deux services ayant des objectifs voisins, et nécessitant des compétences proches. Certaines universités ont créé des CFA inter-universitaires à mi-chemin entre internalisation et externalisation, à l’instar du CFA Ensup-LR, qui regroupe l’ensemble des établissements du Languedoc-Roussillon. Un CFA commun à l’échelle d’un site offre souvent des garanties satisfaisantes : il est un moyen de communication entre les établissements, il permet d’avoir une vision globale et de rationnaliser l’offre de formation et il crée normalement des économies d’échelle.
 
@@ -2298,7 +2158,6 @@ Cette amorce de recomposition demeure fragile. Paradoxalement, les difficultés 
 [^103]: 103 Les CFA de branche interviennent généralement à propos d’une formation spécifique et offrent des compétences spécialisées pour assurer les enseignements. 104 Selon la CPU, la moitié des universités ont pris la compétence CFA depuis 2018 (cf. « Poursuivre le soutien de l’apprentissage dans l’enseignement supérieur », 8 juin 2021). 105 Le service créé par l’université de Cergy s’occupe de la VAE, de la formation continue, de la collecte de la taxe d’apprentissage et des formations en apprentissage.
 
 <!-- p. 117 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 DES LIMITES PERSISTANTES ET DE NOUVEAUX RISQUES
 
@@ -2320,7 +2179,6 @@ Dans les années précédant la réforme, les régions avaient développé une p
 
 <!-- p. 118 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 Les régions travaillaient avec les services académiques d’inspection de l’apprentissage (Saia) des différentes académies dont les missions principales étaient l’inspection pédagogique des CFA, dans une logique d’animation et d’accompagnement, et le contrôle des apprentis en entreprise, cette deuxième mission était moins mise en œuvre. Les Saia consacraient une part importante de leurs ressources à l’instruction des nombreuses autorisations ou demandes d’avis du recteur prévues par les codes du travail et de l’éducation et aux habilitations au contrôle en cours de formation.
 
@@ -2333,7 +2191,6 @@ La loi du 5 septembre 2018 a calqué le régime de création des CFA sur celui d
 [^107]: 107 Depuis 2015, la région Provence-Alpes-Côte d’Azur a promu un label administré en commun avec d’autres financeurs centrés sur la formation continue (Pôle emploi, Fongecif devenu Association Transitions Pro et Agefiph), le label Qualité « Performance vers l'emploi », attribués à 11 CFA consulaires ou académiques. 108 Ainsi, Eduform est le label qualité du ministère chargé de l’éducation nationale. Son obtention entraîne automatiquement la délivrance de la certification « Qualiopi ».
 
 <!-- p. 119 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 DES LIMITES PERSISTANTES ET DE NOUVEAUX RISQUES
 
@@ -2355,7 +2212,6 @@ D’autres contrôles ne relevant pas de la sphère pédagogique existent :
 
 <!-- p. 120 -->
 <!-- entete-page: 120 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 S’agissant, enfin, de la transparence sur les résultats des formations, son effectivité est incertaine. Elle passe par la mise à disposition sur une plateforme nationale des indicateurs de l’appariement InserJeunes, réalisé par la Dares et la Depp, pour chaque formation du CFA, comme prévu à l’article L. 6111-8 du code du travail. Ce travail de grande ampleur demeure concurrencé par les baromètres « maison » que les CFA continuent de réaliser, de manière plus ou moins proactive selon leur démarche commerciale. Il conviendra donc d’évaluer l’accès des familles et des jeunes à la plateforme nationale et la bonne compréhension des indicateurs. Ces dispositifs de qualité sont centrés sur les niveaux infrabac et bac+2. En effet, les indicateurs de résultat ne sont pas déclinés au-delà. En outre, une partie significative des centres intervenant sur les niveaux postbac échappent à la certification « Qualiopi » et la MCPA n’est pas compétentes pour les diplômes ne relevant pas de l’éducation nationale.
 
@@ -2364,7 +2220,6 @@ Un autre point aveugle du contrôle qualité concerne le recours à la sous-trai
 L’enjeu principal de court terme concerne la coordination entre les différents intervenants très nombreux à pouvoir effectuer des contrôles : les opérateurs de compétences, les organismes certificateurs, les MCPA, les Dreets. L’ensemble de ces intervenants n’en sont qu’au début de la prise en main de leurs missions. Il est essentiel d’assurer un dialogue entre eux pour faciliter la mise en œuvre de leurs compétences respectives, éviter des contradictions et assurer un partage d’informations efficace et le bon usage de moyens réduits, notamment ceux de la MCPA mais aussi des SRC. S’agissant des contrôles de la qualité pédagogique que seule la MCPA peut effectuer, celle-ci est désarmée pour leur donner de réelles suites : celles-ci dépendent in fine des opérateurs de compétences et des Dreets.
 
 <!-- p. 121 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 DES LIMITES PERSISTANTES ET DE NOUVEAUX RISQUES
 
@@ -2384,7 +2239,6 @@ Les Carif-Oref, cofinancés par l’État et les régions, continuent également
 
 <!-- p. 122 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 Toutefois, la bonne connaissance des besoins et des enjeux de la formation en alternance par les régions pourrait s’étioler avec le temps, faute d’une coordination réellement institutionnalisée entre les différents acteurs et de systèmes d’information suffisamment interconnectés, alors que du fait des enveloppes déléguées de France compétences, elles doivent conserver une expertise en la matière pour faire les meilleurs arbitrages. D’ores et déjà, leurs services admettent une connaissance trop limitée de la nouvelle offre.
 
@@ -2399,7 +2253,6 @@ La DGEFP s’appuie sur un réseau de référents apprentissage au sein des Dree
 Au-delà de l’enregistrement et du contrôle, assurés par l’État, la mise en œuvre concrète de la politique d’alternance, c’est-à-dire l’ouverture et la gestion des formations, est à la main des organismes de formation et des entreprises dans la mesure où elles peuvent ouvrir des CFA. Dans ce nouveau système largement libéralisé, l’État n’intervient pas directement. Il contrôle l’efficience de l’action des principaux acteurs par
 
 <!-- p. 123 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 DES LIMITES PERSISTANTES ET DE NOUVEAUX RISQUES
 
@@ -2419,7 +2272,6 @@ La gouvernance politique du système lui échappe largement - les choix stratég
 
 <!-- p. 124 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 Il reste à conforter le lien entre les travaux réalisés dans les commissions de France compétences, les sujets débattus au sein de son conseil d’administration et le niveau politique d’élaboration de la politique nationale d’alternance, pour que celle-ci se nourrisse davantage des éléments clés du pilotage, au-delà du seul volet financier : politique de certification ; identification des filières de formation et adéquation avec les compétences recherchées ; études et évaluation, y compris au niveau territorial.
 
@@ -2436,7 +2288,6 @@ Les Dreets n’ont eu accès aux données du tableau de bord du ministère qu’
 En parallèle, la direction de l’évaluation, de la prospective et de la performance (Depp) du ministère de l’éducation nationale publie également des données sur les apprentis sur la base de différentes enquêtes sur les effectifs et l’insertion professionnelle. Le suivi statistique de l’apprentissage par la Depp a été compliqué depuis la réforme par des difficultés méthodologiques pour réaliser l’enquête sur les effectifs, en particulier pour identifier l’ensemble des sites de formation des apprentis : compte tenu de la libéralisation du secteur et de la création de nombreux nouveaux CFA, il existe un risque de ne pas repérer les campus de formation d’apprentis situés dans d’autres régions que celles où le CFA est enregistré.
 
 <!-- p. 125 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 DES LIMITES PERSISTANTES ET DE NOUVEAUX RISQUES
 
@@ -2454,7 +2305,6 @@ Ainsi, dans un objectif d’homogénéité et de mesure de la performance de la 
 
 <!-- p. 126 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 ## IV - Une complexité administrative pour les principaux acteurs
 
@@ -2467,7 +2317,6 @@ Comme la relation avec un opérateur de compétences ne dépend pas de la nature
 [^111]: 111 Les employeurs des très petites entreprises rencontrent des difficultés manifestes pour le remplissage du formulaire Cerfa, s’agissant de certains codes demandés (UAI, code RNCP, etc.) mais surtout de la rémunération car il existe de nombreuses configurations de majoration de salaire. Les chambres consulaires assuraient avant la réforme l’enregistrement des contrats et conseillaient les entreprises pour assurer la conformité du contrat. Désormais, la plupart ont développé des offres de service payantes qu’elles proposent aux employeurs pour les aider à gérer la partie administrative de l’alternance.
 
 <!-- p. 127 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 DES LIMITES PERSISTANTES ET DE NOUVEAUX RISQUES
 
@@ -2495,7 +2344,6 @@ Toutefois, si, au cours de l’enquête, presque tous les CFA sollicités ont ci
 
 <!-- p. 128 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 L’enjeu est désormais d’accompagner l’harmonisation et l’uniformisation des procédures. À cette fin, les opérateurs de compétences ont développé avec l’appui du ministère des groupes de travail avec les têtes de réseaux des CFA créés au fil de l’eau, en fonction des problématiques rencontrées.
 
@@ -2504,7 +2352,6 @@ Des progrès significatifs sont encore attendus en 2022 en matière d’interop�
 [^113]: 113 Application Programming Interface.
 
 <!-- p. 129 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 DES LIMITES PERSISTANTES ET DE NOUVEAUX RISQUES
 
@@ -2524,7 +2371,6 @@ Enfin, l’adaptation des systèmes statistiques à la suite de la réforme entr
 
 <!-- p. 130 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 Les juridictions financières formulent en conséquence les recommandations suivantes :
 
@@ -2545,7 +2391,6 @@ Les juridictions financières formulent en conséquence les recommandations suiv
 \10. Prévoir dans toutes les conventions liant l’État aux opérateurs de compétences des stipulations visant à uniformiser les procédures de gestion administrative et financière des contrats d’apprentissage, et à permettre l’interopérabilité avec les systèmes d’information des CFA (ministère du travail, de l’emploi et de l’insertion, Opco).
 
 <!-- p. 131 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 # Conclusion générale
 
@@ -2557,12 +2402,10 @@ Malgré le faible recul sur la mise en œuvre de la réforme, il apparaît aussi
 
 <!-- p. 132 -->
 <!-- entete-page: 132 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 En outre, avec un développement très marqué vers l’enseignement supérieur, en particulier dans le secteur tertiaire, et en développant peu les secteurs à fort besoin de main d’œuvre (BTP, industrie), l’apprentissage s’éloigne de plus en plus de son objectif initial d’amélioration de l’insertion professionnelle des jeunes les moins qualifiés et de réponse aux besoins de qualification des secteurs en ayant fait la principale voie d’accès à leurs métiers. Seul le suivi de l’évolution de la situation aux cours des prochaines années permettra de constater les effets de la réforme sur l’offre de formation, notamment pour les formations a priori peu rentables, sur le développement économique par sa capacité à répondre aux besoins de qualification des entreprises et sur l’insertion professionnelle des nombreux jeunes qui ont intégré l’apprentissage pendant la crise sanitaire.
 
 <!-- p. 133 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 # Liste des abréviations
 
@@ -2570,12 +2413,10 @@ Affelnet ........ Procédure d'affectation des élèves par le NET API .........
 
 <!-- p. 134 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 Dima  ............ Dispositif d'initiation aux métiers en alternance Direccte  ....... Directions régionales des entreprises, de la concurrence, de la consommation, du travail et de l'emploi Dreets ........... Directions régionales de l’économie, de l’emploi, du travail et des solidarités DUT ............. Diplôme universitaire de technologie EPLE  ........... Établissement public local d'enseignement Erasmus Pro  European Action Scheme for the Mobility of University Students - formation professionnelle GIP ............... Groupement d’intérêt public Greta ............. Groupement d’établissements InserJeunes ...  Enquête insertion professionnelle des jeunes IPA ............... Enquête Insertion professionnelle des apprentis IUT ............... Institut universitaire de technologie IVA .............. Enquête Insertion dans la vie active Onisep .......... Office national d’information sur les enseignements et les professions Opca  ............ Organisme paritaire collecteur agréé Opco ............. Opérateur de compétences Oref .............. Observatoire régional emploi formation PIA  .............. Programme d'investissements d'avenir PME ............. Petites et moyennes entreprises RNCP  .......... Répertoire national des certifications professionnelles Saio  ............. Service académique de l’information et de l’orientation Sies ............... Systèmes d’information et études statistiques SPRO  ........... Service public régional de l’orientation TICPE .......... Taxe intérieure sur la consommation des produits énergétiques TPE .............. Très petites entreprises UIMM .......... Union des industries et métiers de la métallurgie
 
 <!-- p. 135 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 # Annexes
 
@@ -2596,14 +2437,11 @@ Dima  ............ Dispositif d'initiation aux métiers en alternance Direccte  
 
 <!-- p. 136 -->
 <!-- entete-page: 136 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 ### Annexe n° 1 : les caractéristiques des contrats d’alternance
 
-###### Tableau n° 15 : caractéristiques des contrats d’apprentissage et de professionnalisation conclus en 2021
-
 <!-- tableau id=p136-t262 pages=136 -->
-Tableau n° 15 :  caractéristiques des contrats d’apprentissage et de professionnalisation conclus en 2021
+- **Titre** : Tableau n° 15 :  caractéristiques des contrats d’apprentissage et de professionnalisation conclus en 2021
 
 |  | Contrat d'apprentissage | Contrat de professionnalisation |
 | --- | --- | --- |
@@ -2613,14 +2451,13 @@ Tableau n° 15 :  caractéristiques des contrats d’apprentissage et de profess
 | ›› Durée de la formation | Au minimum 25 % de la durée totale du contrat | 150 heures minimum et comprise entre 15 % et 25 % de la durée totale du contrat |
 | ›› Rémunération | Entre 27 % et 100 % du Smic suivant l'âge et le niveau d'études, ou le salaire minimum conventionnel si plus favorable | Entre 55 % et 100 % du Smic suivant l'âge et le niveau d'études, ou 85 % de la rémunération minimale prévue par la convention collective ou l'accord de branche si plus favorable |
 | ›› Tutorat | Maître d’apprentissage (2 apprentis maximum, selon la branche, ou à défaut, expérience d’un an et titulaire de la qualification) | Tuteur (3 alternants maximum, expérience de 2 ans) |
-<!-- /tableau -->
 
-Source : juridictions financières.
+- **Source** : juridictions financières.
+<!-- /tableau -->
 
 [^114]: 114 Extension au-delà de 25 ans révolus depuis la réforme de 2014 sous forme d’expérimentation dans plusieurs régions et généralisée depuis la réforme de 2018.
 
 <!-- p. 137 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 ANNEXES
 
@@ -2634,7 +2471,6 @@ Lecture : les 18 % d’apprentis avec un niveau bac+2 à l’entrée préparent 
 
 <!-- p. 138 -->
 <!-- entete-page: 138 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 ### Annexe n° 3 : indicateurs des évolutions de l’alternance de 2016 à 2020
 
@@ -2643,7 +2479,6 @@ Lecture : les 18 % d’apprentis avec un niveau bac+2 à l’entrée préparent 
 Source : Dares – (y compris les reconductions)
 
 <!-- p. 139 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 ANNEXES
 
@@ -2659,12 +2494,9 @@ Sources : Depp-MENJS-MESRI, enquête SIFA ; Insee, traitement Depp  pour les eff
 
 <!-- p. 140 -->
 <!-- entete-page: 140 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
-
-###### Tableau n° 16 : répartition des entrées en contrat de professionnalisation selon le mode de reconnaissance de la qualification entre 2016 et 2020
 
 <!-- tableau id=p140-t222 pages=140 -->
-Tableau n° 16 :  répartition des entrées en contrat de professionnalisation selon le mode de reconnaissance de la qualification entre 2016 et 2020
+- **Titre** : Tableau n° 16 :  répartition des entrées en contrat de professionnalisation selon le mode de reconnaissance de la qualification entre 2016 et 2020
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -2678,21 +2510,18 @@ Tableau n° 16 :  répartition des entrées en contrat de professionnalisation s
 | Qualification reconnue dans les classifications d'une convention collective nationale, non inscrite au RNCP | 12,4 % | 12,4 % | 11,8 % | 13,0 % | 19,5 % |
 | Autre |  | 1,0 % | 1,1 % | 0,6 % | 2,3 % |
 | Total | 100 % | 100 % | 100 % | 100 % | 100 % |
+
+- **Source** : Dares
 <!-- /tableau -->
 
-Source : Dares
-
 <!-- p. 141 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 ANNEXES
 
 141
 
-###### Tableau n° 17 : évolution des entrées en apprentissage par secteur d’activité entre 2016 et 2020
-
 <!-- tableau id=p141-t210 pages=141 -->
-Tableau n° 17 :  évolution des entrées en apprentissage par secteur d’activité entre 2016 et 2020
+- **Titre** : Tableau n° 17 :  évolution des entrées en apprentissage par secteur d’activité entre 2016 et 2020
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 | 2020-2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2705,18 +2534,15 @@ Tableau n° 17 :  évolution des entrées en apprentissage par secteur d’activ
 | ›› Coiffure, soins de beauté | 5,3 % | 5,3 % | 5,0 % | 4,6 % | 3,6 % | - 1,7 point |
 | › Agriculture, sylviculture, pêche | 3,5 % | 3,6 % | 3,6 % | 3,2 % | 2,9 % | - 0,6 point |
 | Total | 100,0 % | 100,0 % | 100,0 % | 100,0 % | 100,0 % |  |
-<!-- /tableau -->
 
-Source : Dares
+- **Source** : Dares
+<!-- /tableau -->
 
 <!-- p. 142 -->
 <!-- entete-page: 142 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
-
-###### Tableau n° 18 : répartition des entrées en contrat de professionnalisation par secteur d’activité entre 2016 et 2020
 
 <!-- tableau id=p142-t210 pages=142 -->
-Tableau n° 18 :  répartition des entrées en contrat de professionnalisation par secteur d’activité entre 2016 et 2020
+- **Titre** : Tableau n° 18 :  répartition des entrées en contrat de professionnalisation par secteur d’activité entre 2016 et 2020
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 | 2020-2016 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2734,25 +2560,22 @@ Tableau n° 18 :  répartition des entrées en contrat de professionnalisation p
 | ›› Coiffure, soins de beauté | 1,9 % | 1,7 % | 1,5 % | 1,6 % | 1,1 % | - 0,8 point |
 | › Agriculture, sylviculture, pêche | 0,6 % | 0,5 % | 0,5 % | 0,5 % | 0,7 % | \+ 0,1 point |
 | Total | 100,0 % | 100,0 % | 100,0 % | 100,0 % | 100,0 % |  |
+
+- **Source** : Dares
 <!-- /tableau -->
 
-Source : Dares
-
-###### Tableau n° 19 : évolution de la répartition des entrées en contrat de professionnalisation par genre de 2016 à 2020
-
 <!-- tableau id=p142-t553 pages=142 -->
-Tableau n° 19 :  évolution de la répartition des entrées en contrat de professionnalisation par genre de 2016 à 2020
+- **Titre** : Tableau n° 19 :  évolution de la répartition des entrées en contrat de professionnalisation par genre de 2016 à 2020
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Hommes | 50,7 % | 50,5 % | 50,5 % | 49,7 % | 52,7 % | 54,2 % |
 | › Femmes | 49,3 % | 49,5 % | 49,5 % | 50,3 % | 47,3 % | 45,8 % |
+
+- **Source** : Dares
 <!-- /tableau -->
 
-Source : Dares
-
 <!-- p. 143 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 ANNEXES
 
@@ -2760,10 +2583,8 @@ ANNEXES
 
 ### Annexe n° 4 : la situation des alternants avant la signature d’un contrat d’apprentissage ou de professionnalisation
 
-###### Tableau n° 20 : répartition des entrées en contrat de professionnalisation selon l’âge de 2016 à 2020 (jeunes âgés de moins de 26 ans)
-
 <!-- tableau id=p143-t291 pages=143 -->
-Tableau n° 20 :  répartition des entrées en contrat de professionnalisation selon l’âge de 2016 à 2020 (jeunes âgés de moins de 26 ans)
+- **Titre** : Tableau n° 20 :  répartition des entrées en contrat de professionnalisation selon l’âge de 2016 à 2020 (jeunes âgés de moins de 26 ans)
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -2776,14 +2597,12 @@ Tableau n° 20 :  répartition des entrées en contrat de professionnalisation s
 | 23 ans | 13,6 % | 13,5 % | 13,4 % | 14,0 % | 15,1 % |
 | 24 ans | 10,3 % | 9,9 % | 9,6 % | 9,8 % | 11,2 % |
 | 25 ans | 7,3 % | 7,1 % | 6,7 % | 6,7 % | 7,8 % |
+
+- **Source** : Dares
 <!-- /tableau -->
 
-Source : Dares
-
-###### Tableau n° 21 : situation des jeunes entrant en apprentissage de 2016 à 2021
-
 <!-- tableau id=p143-t513 pages=143-144 -->
-Tableau n° 21 :  situation des jeunes entrant en apprentissage de 2016 à 2021
+- **Titre** : Tableau n° 21 :  situation des jeunes entrant en apprentissage de 2016 à 2021
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2804,14 +2623,11 @@ Tableau n° 21 :  situation des jeunes entrant en apprentissage de 2016 à 2021
 
 <!-- p. 144 -->
 <!-- entete-page: 144 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 Source : Dares
 
-###### Tableau n° 22 : situation des jeunes entrant en contrat de professionnalisation de 2016 à 2021 (jeunes âgés de moins de 26 ans)
-
 <!-- tableau id=p144-t320 pages=144 -->
-Tableau n° 22 :  situation des jeunes entrant en contrat de professionnalisation de 2016 à 2021 (jeunes âgés de moins de 26 ans)
+- **Titre** : Tableau n° 22 :  situation des jeunes entrant en contrat de professionnalisation de 2016 à 2021 (jeunes âgés de moins de 26 ans)
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2828,12 +2644,11 @@ Tableau n° 22 :  situation des jeunes entrant en contrat de professionnalisatio
 | › Salarié | 12,7 % | 12,5 % | 12,5 % | 12,6 % | 13,2 % | 13,8 % |
 | › Demandeur d'emploi | 20,1 % | 20,3 % | 18,4 % | 19,3 % | 26,5 % | 29,2 % |
 | › Inactif | 3,6 % | 4,3 % | 4,3 % | 4,2 % | 4,2 % | 4,0 % |
+
+- **Source** : Dares
 <!-- /tableau -->
 
-Source : Dares
-
 <!-- p. 145 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 ANNEXES
 
@@ -2841,10 +2656,8 @@ ANNEXES
 
 ### Annexe n° 5 : l’effet des aides exceptionnelles sur les coûts supportés par les employeurs
 
-###### Tableau n° 23 : effets des aides exceptionnelles sur les coûts supportés par les employeurs dans les entreprises de moins de 250 salariés115
-
 <!-- tableau id=p145-t275 pages=145 -->
-Tableau n° 23 :  effets des aides exceptionnelles sur les coûts supportés par les employeurs dans les entreprises de moins de 250 salariés115
+- **Titre** : Tableau n° 23 :  effets des aides exceptionnelles sur les coûts supportés par les employeurs dans les entreprises de moins de 250 salariés115
 
 | Niveau | Âge | Contrat d’apprentissage › Taille de l'entreprise › 1-10 salariés › Avant116 | Contrat d’apprentissage › Taille de l'entreprise › 1-10 salariés › Après | Contrat d’apprentissage › Taille de l'entreprise › 1-10 salariés › Évolution | Contrat d’apprentissage › Taille de l'entreprise › 20-249 salariés › Avant117 | Contrat d’apprentissage › Taille de l'entreprise › 20-249 salariés › Après | Contrat d’apprentissage › Taille de l'entreprise › 20-249 salariés › Évolution |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2862,7 +2675,6 @@ Tableau n° 23 :  effets des aides exceptionnelles sur les coûts supportés par
 
 <!-- p. 146 -->
 <!-- entete-page: 146 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 <!-- tableau id=p146-t194 pages=146 -->
 | Niveau | Âge | Contrat de professionnalisation › Taille de l'entreprise › 1-10 salariés › Avant | Contrat de professionnalisation › Taille de l'entreprise › 1-10 salariés › Après | Contrat de professionnalisation › Taille de l'entreprise › 1-10 salariés › Évolution | Contrat de professionnalisation › Taille de l'entreprise › 20-249 salariés › Avant | Contrat de professionnalisation › Taille de l'entreprise › 20-249 salariés › Après | Contrat de professionnalisation › Taille de l'entreprise › 20-249 salariés › Évolution |
@@ -2875,12 +2687,11 @@ Tableau n° 23 :  effets des aides exceptionnelles sur les coûts supportés par
 | ›› | 18-20 ans | 12 395 € | 4 395 € | - 65 % | 12 803 € | 4 803 € | - 62 % |
 | ›› | 21-25 ans | 15 255 € | 7 255 € | - 52 % | 15 758 € | 7 758 € | - 51 % |
 | ›› | 26-29 ans | 17 069 € | 9 069 € | - 47 % | 17 697 € | 9 697 € | - 45 % |
+
+- **Source** : Comité d’évaluation du plan France Relance (données Dares).
 <!-- /tableau -->
 
-Source : Comité d’évaluation du plan France Relance (données Dares).
-
 <!-- p. 147 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 ANNEXES
 
@@ -2892,10 +2703,8 @@ En Grand Est, les coûts publiés sur les listes préfectorales étaient établi
 
 En Pays de la Loire, la région avait fait le choix de transmettre au préfet des coûts par formation régionaux et non par CFA, recalculés chaque année. Chaque année, les CFA devaient également transmettre des coûts analytiques de formation par apprenti et par diplôme. La région déterminait des coûts de référence moyens par formation, en excluant des valeurs extrêmes et en lissant dans le temps en cas de grandes variations annuelles.
 
-###### Tableau n° 24 : coûts préfectoraux du diplôme « baccalauréat professionnel technicien d’usinage » en Grand Est et en Pays de la Loire (2018)
-
 <!-- tableau id=p147-t469 pages=147 -->
-Tableau n° 24 :  coûts préfectoraux du diplôme « baccalauréat professionnel technicien d’usinage » en Grand Est et en Pays de la Loire (2018)
+- **Titre** : Tableau n° 24 :  coûts préfectoraux du diplôme « baccalauréat professionnel technicien d’usinage » en Grand Est et en Pays de la Loire (2018)
 
 | CFA | Site | Coût du diplôme (en €) |
 | --- | --- | --- |
@@ -2910,13 +2719,12 @@ Tableau n° 24 :  coûts préfectoraux du diplôme « baccalauréat professionne
 | CFA du LEGT Jean Mermoz | Saint-Louis | 3 000 |
 | CFA du LPI Jules Verne | Saverne | 5 458 |
 | Tous les CFA de la région Pays de la Loire |  | 11 350 |
-<!-- /tableau -->
 
-Source : juridictions financières d’après données France compétences
+- **Source** : juridictions financières d’après données France compétences
+<!-- /tableau -->
 
 <!-- p. 148 -->
 <!-- entete-page: 148 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 ### Annexe n° 7 : la réforme de la taxe d’apprentissage
 
@@ -2939,7 +2747,6 @@ Au titre de la taxe d’apprentissage, les entreprises pouvaient ainsi affecter 
 [^118]: 118 À défaut d’affectation par l’entreprise, cette affectation était effectuée par l’organisme collecteur de la taxe d’apprentissage selon une procédure particulière pour les fonds libres du « quota » associant comités régionaux de l'emploi, de la formation et de l'orientation professionnelles et Conseils régionaux.
 
 <!-- p. 149 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 ANNEXES
 
@@ -2963,7 +2770,6 @@ Jusqu’à fin 2021, les opérateurs de compétences étaient chargés de la col
 
 <!-- p. 150 -->
 <!-- entete-page: 150 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 La déclaration devient mensuelle pour la part principale de la taxe
 
@@ -2976,7 +2782,6 @@ Le produit total de la contribution, estimé à environ 9,6 Md€ en 2022, est a
 Source : Centre Inffo
 
 <!-- p. 151 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 ANNEXES
 
@@ -2988,10 +2793,8 @@ Pour les années 2016 à 2018, le financement régional représentait en moyenne
 
 Ces éléments financiers, issus des comptes des CFA, ne retracent pas l’ensemble des dépenses des régions au profit de l’investissement des CFA. En effet, les dépenses des opérations en maîtrise d’ouvrage directe des régions, les travaux dans les lycées professionnels ou les opérations immobilières gérées directement par les organismes gestionnaires des CFA ou des structures juridiques distinctes (société civile immobilière, foyer, etc.) n’apparaissent pas dans les comptes des CFA.
 
-###### Tableau n° 25 : ressources des CFA consacrées à l’investissement pour les années 2016 à 2018 (France métropolitaine)
-
 <!-- tableau id=p151-t452 pages=151 -->
-Tableau n° 25 :  ressources des CFA consacrées à l’investissement pour les années 2016 à 2018 (France métropolitaine)
+- **Titre** : Tableau n° 25 :  ressources des CFA consacrées à l’investissement pour les années 2016 à 2018 (France métropolitaine)
 
 | En € | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- |
@@ -3004,20 +2807,17 @@ Tableau n° 25 :  ressources des CFA consacrées à l’investissement pour les 
 | Autres ressources | 37 502 504 | 52 381 494 | 31 314 447 |
 | Total | 265 540 010 | 441 067 615 | 392 082 281 |
 | Ressource par jeune | 656 | 1 061 | 904 |
-<!-- /tableau -->
 
-Source : Comptes financiers des CFA consolidés par les régions - Rapport annuel sur le financement et les effectifs de l’apprentissage 2016 (Cnefop), 2017 (France compétences), 2018 (France compétences)
+- **Source** : Comptes financiers des CFA consolidés par les régions - Rapport annuel sur le financement et les effectifs de l’apprentissage 2016 (Cnefop), 2017 (France compétences), 2018 (France compétences)
+<!-- /tableau -->
 
 <!-- p. 152 -->
 <!-- entete-page: 152 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 Le tableau suivant présente la répartition des enveloppes affectées à l’investissement par région120. Certains territoires ont bénéficié de moyens complémentaires, le ministère du travail ayant estimé que la méthode de détermination des enveloppes au moment du transfert de compétences avait conduit à des montants « inférieurs aux besoins réels en la matière ». Des crédits supplémentaires ont été ainsi inscrits au contrat de plan État-région de Corse, ainsi qu’aux mandats de révision des contrats de convergence et de transformation (CCT) guyanais, martiniquais et mahorais, afin de porter les crédits annuels disponibles pour chacun de ces territoires à 500 000 €121.
 
-###### Tableau n° 26 : enveloppes régionales affectées à l’investissement après réforme
-
 <!-- tableau id=p152-t339 pages=152 -->
-Tableau n° 26 :  enveloppes régionales affectées à l’investissement après réforme
+- **Titre** : Tableau n° 26 :  enveloppes régionales affectées à l’investissement après réforme
 
 |  | Enveloppes régionales (en €) | Effectif apprentis au 31/12/2018 | Effectifs apprentis au 31/12/2020 | Montant par apprenti au 31/12/2018 (en €) | Montant par apprenti au 31/12/2020 (en €) |
 | --- | --- | --- | --- | --- | --- |
@@ -3040,12 +2840,11 @@ Tableau n° 26 :  enveloppes régionales affectées à l’investissement après
 [^120]: 120 Arrêté du 2 décembre 2020 fixant le montant et la répartition de l'enveloppe d’investissement prévue à l'article L. 6211-3 du code du travail aux régions et à la collectivité de Corse. 121 282 500 € annuels pour le CPER Corse, 475 000 € annuels pour le CCT mahorais, 89 200 € annuels pour le CCT martiniquais, 365 900 € annuels pour le CCT guyanais.
 
 <!-- p. 153 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 ANNEXES
 
 <!-- tableau id=p153-t176 pages=153 -->
-153
+- **Titre** : 153
 
 |  | Enveloppes régionales (en €) | Effectif apprentis au 31/12/2018 | Effectifs apprentis au 31/12/2020 | Montant par apprenti au 31/12/2018 (en €) | Montant par apprenti au 31/12/2020 (en €) |
 | --- | --- | --- | --- | --- | --- |
@@ -3058,15 +2857,14 @@ ANNEXES
 | Saint-Martin | 25 000 |  |  |  |  |
 | Saint-Barthélemy | 25 000 |  |  |  |  |
 | Total France entière | 180 097 500 | 448 127 | 629 635 | 402 | 286 |
-<!-- /tableau -->
 
-Source : juridictions financières d’après arrêté du 2 décembre 2020 et données Depp (effectifs)
+- **Source** : juridictions financières d’après arrêté du 2 décembre 2020 et données Depp (effectifs)
+<!-- /tableau -->
 
 À la demande des régions, le décret n° 2021-1850 du 28 décembre 2021 prévoit de manière encadrée que la région peut affecter une fraction des ressources qui lui sont allouées au titre du fonctionnement des CFA aux dépenses d’investissement des CFA.
 
 <!-- p. 154 -->
 <!-- entete-page: 154 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 ### Annexe n° 9 : analyse du référentiel des niveaux de prise en charge
 
@@ -3085,7 +2883,6 @@ Dans le cadre de cette enquête, les juridictions financières ont analysé le r
 Ce référentiel présente les niveaux de prise en charge pour 4 466 certifications et 228 CPNE, donc 1 018 248 valeurs. Sur l’ensemble des valeurs publiées, 97,4 % correspondent à la valeur pivot pour la certification donnée (soit fixée par France compétences en cas de carence, soit choisie par la CPNE), 1,4 % se situent au-dessus de cette valeur et 1,2 % se situent en-dessous.
 
 <!-- p. 155 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 ANNEXES
 
@@ -3095,10 +2892,8 @@ ANNEXES
 
 Le tableau ci-après présente le niveau moyen théorique122 de prise en charge des contrats d’apprentissage par niveau de diplôme préparé. Le niveau moyen de prise en charge n’est pas corrélé avec le niveau de diplôme : le niveau moyen le plus élevé correspond au niveau 5 (bac +2) avec un NPEC moyen de 8 871 €, suivi par le niveau 4 (baccalauréat professionnel) à 8 849 € puis par le niveau 7 (bac +5) à 8 757 €. Le NPEC moyen global se situe à 8 491 €.
 
-###### Tableau n° 27 : niveau de prise en charge moyen des contrats d’apprentissage par niveau de diplôme préparé
-
 <!-- tableau id=p155-t321 pages=155 -->
-Tableau n° 27 :  niveau de prise en charge moyen des contrats d’apprentissage par niveau de diplôme préparé
+- **Titre** : Tableau n° 27 :  niveau de prise en charge moyen des contrats d’apprentissage par niveau de diplôme préparé
 
 | Niveaux des diplômes préparés | Nb de diplômes | % des diplômes | Moyenne des NPEC (en €) |
 | --- | --- | --- | --- |
@@ -3109,9 +2904,9 @@ Tableau n° 27 :  niveau de prise en charge moyen des contrats d’apprentissage
 | Niveau 3 : CAP, BEP | 343 | 7,7 % | 7 669 |
 | Non référencé éducation nationale | 108 | 2,4 % | 8 078 |
 | Titre professionnel de niveau non connu | 155 | 3,5 % | 8 254 |
-<!-- /tableau -->
 
-Source : juridictions financières d’après référentiel des niveaux de prise en charge des contrats d’apprentissage de France compétences (septième version – mars 2021).
+- **Source** : juridictions financières d’après référentiel des niveaux de prise en charge des contrats d’apprentissage de France compétences (septième version – mars 2021).
+<!-- /tableau -->
 
 ###### Des niveaux de prise en charge de carence hors norme
 
@@ -3123,14 +2918,11 @@ Le niveau de prise en charge du diplôme national supérieur professionnel d’a
 
 <!-- p. 156 -->
 <!-- entete-page: 156 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 La majorité des certifications présentées dans le tableau correspond à une situation où très peu de branches se sont positionnées, ce qui a conduit à accepter directement les valeurs proposées par les branches.
 
-###### Tableau n° 28 : montant des 10 niveaux de prise en charge de carence les plus élevés (en €)
-
 <!-- tableau id=p156-t260 pages=156 -->
-Tableau n° 28 :  montant des 10 niveaux de prise en charge de carence les plus élevés (en €)
+- **Titre** : Tableau n° 28 :  montant des 10 niveaux de prise en charge de carence les plus élevés (en €)
 
 | Certification | NPEC de carence | NPEC min. | NPEC max. | Niveau de diplôme | NPEC moyen du niveau |
 | --- | --- | --- | --- | --- | --- |
@@ -3144,25 +2936,22 @@ Tableau n° 28 :  montant des 10 niveaux de prise en charge de carence les plus 
 | Titre – Conducteur de train fret (Gestion des techniques d’ingénierie et de formation – GTIF) | 19 750 | 19 750 | 19 750 |  |  |
 | Titre – Régisseur général (Centre formation prof techniciens spect) | 19 000 | 6 000 | 19 000 | 6 | 8 312 |
 | Manager en hôtellerie internationale (Groupe ESSEC) | 18 794 | 12 500 | 19 358 | 7 | 8 757 |
-<!-- /tableau -->
 
-Source : référentiel des niveaux de prise en charge des contrats d’apprentissage (septième version – mars 2021).
+- **Source** : référentiel des niveaux de prise en charge des contrats d’apprentissage (septième version – mars 2021).
+<!-- /tableau -->
 
 ###### Des écarts très importants entre les valeurs minimale et maximale des niveaux de prise en charge des contrats d’apprentissage
 
 L’objectif de France compétences est de faire converger les niveaux de prise en charge pour un même diplôme, pour l’ensemble des branches concernées. Dans la version de mars 2021 du référentiel, on constate cependant pour un certain nombre de diplômes des écarts très importants entre la valeur minimale et la valeur maximale du niveau de prise en charge, qui vont du simple au double, voire au triple pour certains.
 
 <!-- p. 157 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 ANNEXES
 
 157
 
-###### Tableau n° 29 : les écarts les plus importants entre les valeurs minimum et maximum des niveaux de prise en charge des contrats d’apprentissage (en €)
-
 <!-- tableau id=p157-t222 pages=157 -->
-Tableau n° 29 :  les écarts les plus importants entre les valeurs minimum et maximum des niveaux de prise en charge des contrats d’apprentissage (en €)
+- **Titre** : Tableau n° 29 :  les écarts les plus importants entre les valeurs minimum et maximum des niveaux de prise en charge des contrats d’apprentissage (en €)
 
 | Libellé | NPEC min | NPEC max) | Écart | Écart en coeff. multiplicateur |
 | --- | --- | --- | --- | --- |
@@ -3176,9 +2965,9 @@ Tableau n° 29 :  les écarts les plus importants entre les valeurs minimum et m
 | Conducteur-opérateur de scierie (CAP) | 6 000 | 20 000 | 14 000 | 3,33 |
 | Qualité dans les industries alimentaires et les bio-industries (BTS) | 7 500 | 21 259 | 13 759 | 2,83 |
 | Métiers de l’audiovisuel – option métiers du son (BTS) | 7 500 | 21 052 | 13 552 | 2,81 |
-<!-- /tableau -->
 
-Source : référentiel des niveaux de prise en charge des contrats d’apprentissage (septième version – mars 2021).
+- **Source** : référentiel des niveaux de prise en charge des contrats d’apprentissage (septième version – mars 2021).
+<!-- /tableau -->
 
 De façon plus générale, l’examen des 4 466 diplômes révèle que :
 
@@ -3190,7 +2979,6 @@ Les niveaux de prises en charge pour une même certification restent encore trè
 
 <!-- p. 158 -->
 <!-- entete-page: 158 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 ###### Des différences injustifiées pour un même diplôme
 
@@ -3198,10 +2986,8 @@ L’exercice de détermination des niveaux de prise en charge des diplômes a é
 
 ###### Tableau n° 30 : niveaux de prise en charge des contrats d’apprentissage en licence professionnelle « Aménagement paysager :
 
-###### conception, gestion, entretien » selon les établissements (en €)
-
 <!-- tableau id=p158-t417 pages=158 -->
-conception, gestion, entretien » selon les établissements (en €)
+- **Titre** : conception, gestion, entretien » selon les établissements (en €)
 
 | Établissement délivrant le diplôme | NPEC de carence | NPEC minimum | NPEC maximum |
 | --- | --- | --- | --- |
@@ -3215,14 +3001,13 @@ conception, gestion, entretien » selon les établissements (en €)
 | Université de Dijon | 11 056 | 11 056 | 11 056 |
 | Université de Rennes 2 | 4 549 | 4 265 | 4 905 |
 | Université de Limoges | 6 402 | 4 305 | 8 499 |
-<!-- /tableau -->
 
-Source : référentiel des niveaux de prise en charge des contrats d’apprentissage (7ème version – mars 2021).
+- **Source** : référentiel des niveaux de prise en charge des contrats d’apprentissage (7ème version – mars 2021).
+<!-- /tableau -->
 
 La réforme en cours prévoit la transformation des licences professionnelles et des masters en diplômes nationaux, ce qui va conduire à uniformiser le financement de ces certifications en apprentissage par la définition d’un niveau de prise en charge au niveau national.
 
 <!-- p. 159 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 ANNEXES
 
@@ -3250,7 +3035,6 @@ CPNEFP commerces de détail de papeterie, fournitures de bureau, de bureautique 
 
 <!-- p. 160 -->
 <!-- entete-page: 160 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 - 6 000 € : CPNE de la métallurgie, CPNE du commerce de détail et de gros à prédominance alimentaire ;
 
@@ -3271,7 +3055,6 @@ CPNEFP commerces de détail de papeterie, fournitures de bureau, de bureautique 
 Ces exemples démontrent l’absence de fiabilité des processus qui ont conduit à définir les niveaux de prise en charge des contrats d’apprentissage, en particulier du niveau de carence. On remarque cependant que les deux branches les plus concernées par le diplôme ont fixé des niveaux de prise en charge presque identiques pour ces deux certifications.
 
 <!-- p. 161 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 ANNEXES
 
@@ -3295,14 +3078,11 @@ Pour les entrants en apprentissage, d’après leurs déclarations, 40 % ont pri
 
 <!-- p. 162 -->
 <!-- entete-page: 162 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 La recherche d’entreprise a paru difficile à une majorité des jeunes, la difficulté principale étant pour la moitié d’entre eux une trop faible offre de contrats en apprentissage : ils déclarent qu’il y avait peu ou pas d’entreprises près de chez eux dans leurs domaines d’intérêt. Viennent ensuite des difficultés liées à leur profil (sentiment d’être trop jeunes, d’avoir un niveau scolaire insuffisant ou un niveau de diplôme trop faible) et des difficultés d’approche des employeurs (savoir comment se comporter et par quels moyens les contacter). Les difficultés avec la langue française et les ressentis de discrimination sont plus rares mais non négligeables.
 
-###### Tableau n° 31 : difficultés perçues dans le cadre de la recherche d’un employeur en apprentissage
-
 <!-- tableau id=p162-t339 pages=162 -->
-Tableau n° 31 :  difficultés perçues dans le cadre de la recherche d’un employeur en apprentissage
+- **Titre** : Tableau n° 31 :  difficultés perçues dans le cadre de la recherche d’un employeur en apprentissage
 
 |  | Ensemble | Candidats n’ayant pas signé de contrat | Candidats ayant signés un contrat |
 | --- | --- | --- | --- |
@@ -3320,12 +3100,11 @@ Tableau n° 31 :  difficultés perçues dans le cadre de la recherche d’un emp
 | › Sentiment d’avoir subi des discriminations liées au genre | 5 | 4 | 6 |
 | › Sentiment d’avoir subi des discriminations liées aux origines | 3 | 3 | 3 |
 | › Autres raisons | 28 | 24 | 31 |
+
+- **Source** : Enquête Oripa, Dares-Depp-Sies sur l’année scolaire 2018
 <!-- /tableau -->
 
-Source : Enquête Oripa, Dares-Depp-Sies sur l’année scolaire 2018
-
 <!-- p. 163 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 ANNEXES
 
@@ -3335,10 +3114,8 @@ ANNEXES
 
 Les enveloppes allouées aux régions sont définies proportionnellement à la moyenne des dépenses constatées pour chaque région pour le fonctionnement des CFA au titre des exercices 2016, 2017 et 2018125.
 
-###### Tableau n° 32 : montants et montants moyens par apprenti des enveloppes régionales de fonctionnement
-
 <!-- tableau id=p163-t314 pages=163 -->
-Tableau n° 32 :  montants et montants moyens par apprenti des enveloppes régionales de fonctionnement
+- **Titre** : Tableau n° 32 :  montants et montants moyens par apprenti des enveloppes régionales de fonctionnement
 
 |  | Montant (en €) | Effectifs | Montant moyen (en €) |
 | --- | --- | --- | --- |
@@ -3356,9 +3133,9 @@ Tableau n° 32 :  montants et montants moyens par apprenti des enveloppes régio
 | Provence-Alpes-Côte d'Azur | 7 698 100 | 44 481 | 173 |
 | Île-de-France | 20 571 500 | 126 986 | 162 |
 | Moyenne France métropolitaine |  |  | 239 |
-<!-- /tableau -->
 
-Source : juridictions financières
+- **Source** : juridictions financières
+<!-- /tableau -->
 
 Si l’enveloppe a pu servir en 2020 à financer des restes à charge au titre des aides aux employeurs ou aux apprentis, les régions ont lancé des appels à candidature pour l’accès à ce fonds régional en 2020 et 2021. La région Grand Est a concentré les subventions sur les niveaux 3 et 4, les métiers en tension et les formations en déséquilibre financier, avec une majoration pour les sites en territoire rural. L’appel à projets intitulé « fonds de soutien » en 2020 a été largement sous-utilisé par les CFA, de manière générale en bonne santé financière et peu informés du dispositif.
 
@@ -3366,14 +3143,12 @@ Si l’enveloppe a pu servir en 2020 à financer des restes à charge au titre d
 
 <!-- p. 164 -->
 <!-- entete-page: 164 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 En Nouvelle-Aquitaine, seuls les CFA labellisés par la région peuvent y prétendre ; les critères d’attribution sont très convergents avec l’esprit de la loi : offre de formation de proximité, formations stratégiques pour l’économie régionale, nouvelles formations pour accompagner la transformation de l’économie régionale. 86 % des dossiers déposés concernent des formations de niveau bac ou infrabac, majoritairement situées dans des établissements en situation de vulnérabilité financière.
 
 En Pays de la Loire, les critères alternatifs étaient les suivants : établissements situés en zone rurale, de niveau CAP et baccalauréat, accueil de publics en difficulté ; formations à petits effectifs pour des métiers rares, émergents ou en tension ou du fait de l’enclavement du CFA, sous réserve que les établissements assurent un haut niveau de réussite aux examens et d’insertion professionnelle (65 % du financement). Il était en outre prévu d’abonder le fonds social apprenti, des aides à la mobilité nationale ou internationale et des aides pour les contrats signés avec les collectivités territoriales avant le 1er janvier 2020. Ont également été subventionnés des CFA dont les formations étaient déficitaires, pour cause de niveaux de prise en charge inadaptés ou de variation significative d’effectifs.
 
 <!-- p. 165 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 ANNEXES
 
@@ -3391,19 +3166,16 @@ Passés les premiers temps du confinement, les CFA semblent avoir été résilie
 
 <!-- p. 166 -->
 <!-- entete-page: 166 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 L’année 2020-2021 : les confinements suivants ont été plus faiblement ressentis par les CFA, à l’exception de l’annonce tardive des règles à appliquer, dès lors qu’ils pouvaient « accueillir les stagiaires pour les besoins de la formation professionnelle, lorsqu'elle ne peut être effectuée à distance », le ministère donnant une interprétation très large à la disposition. Ainsi, les élèves ont pu, sous réserve du respect des jauges et par priorité (des plus jeunes ou moins qualifiés aux plus âgés), continuer à se rendre en atelier, tandis que les fermetures administratives étaient plus limitées. Ainsi, le délai de six mois pour signer un contrat d’apprentissage comme la garantie de formation de la région ont été finalement peu mobilisés à l’échelle du nombre d’entrées (moins de 10 % des apprenants).
 
 Coïncidant avec la pleine mise en œuvre de la réforme et une rentrée exceptionnelle en termes d’effectifs en 2020 qui les a sécurisés financièrement, ce second temps de gestion de crise a conforté les CFA dans l’évolution de leurs pratiques pédagogiques et de leurs maquettes d’enseignement dans une triple logique d’hybridation, de digitalisation et de modularisation, pour faciliter aussi à terme la mixité des publics accueillis.
 
 <!-- p. 167 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 # Réponses des administrations et organismes concernés
 
 <!-- p. 169 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 ### Sommaire
 
@@ -3420,7 +3192,6 @@ Coïncidant avec la pleine mise en œuvre de la réforme et une rentrée excepti
 Destinataires n’ayant pas d’observation Monsieur le président de l’opérateur de compétences AKTO Monsieur le président de l’opérateur de compétences Uniformation Monsieur le président du conseil régional de Nouvelle-Aquitaine Destinataires n’ayant pas répondu Monsieur le Premier ministre Madame la présidente de l’Association des régions de France (ARF) Monsieur le président de l’opérateur de compétences OPCO 2i Madame la présidente de l’opérateur de compétences AFDAS Monsieur le président de l’opérateur de compétences Constructys Monsieur le président de l’opérateur de compétences OPCO Mobilités Monsieur le président de l’opérateur de compétences OPCO Santé Monsieur le président du conseil régional de Normandie Monsieur le président du conseil régional de Provence-Alpes-Côte d’Azur
 
 <!-- p. 171 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 ###### RÉPONSE DU DIRECTEUR GÉNÉRAL DE FRANCE COMPETENCES
 
@@ -3444,7 +3215,6 @@ La Cour souligne  que « France compétences a mis en œuvre un processus qui a 
 
 <!-- p. 172 -->
 <!-- entete-page: 172 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 Il est exact que, afin de mettre pleinement en œuvre dans les meilleurs délais, avec les résultats positifs constatés par la Cour en termes de développement massif de l’apprentissage, France compétences a mené la procédure de détermination des niveaux de prise en charge des contrats d’apprentissage dans un temps record.
 
@@ -3461,7 +3231,6 @@ En effet, pour analyser les valeurs proposées par les branches professionnelles
 Lors du premier exercice de détermination des niveaux de prise en charge (NPEC) en 2019, la mission confiée à France compétence par la loi consistait uniquement à « émettre des recommandations sur le niveau et les règles de prise en charge du financement de l'alternance afin de favoriser leur convergence. » La mission visant à « concourir à l'objectif d'équilibre financier du système de la formation professionnelle continue et de l'apprentissage » n’a été introduite qu’ultérieurement dans la loi. Comme le souligne la Cour le souligne d’ailleurs quelques pages plus tôt  : « L’objectif d’équilibre financier n’a pas été inscrit dans les missions de
 
 <!-- p. 173 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -3485,7 +3254,6 @@ Les branches professionnelles devront s’appuyer sur l’observation et expliqu
 
 <!-- p. 174 -->
 <!-- entete-page: 174 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 - (...) Une note précisant les règles ou méthodes de calcul utilisées en application de l’article D. 6332-78 par la commission paritaire pour fixer les NPEC devra être annexée à la délibération.
 
@@ -3496,7 +3264,6 @@ Il faut également mentionner, au regard des critiques apportées par le rapport
 Enfin, l’importance que France compétences attache désormais à la prise en compte de l’observation des coûts réels, par les branches professionnelles qui déterminent les NPEC, est illustrée par la décision prise au Conseil d’administration du 21 avril dernier. Ayant constaté (à la suite de l’analyse des éléments transmis par les commissions paritaires et des travaux menés par la Commission Recommandations de France compétences lors des séances du 24 mars, du 31 mars et du 6 avril 2022) que l’observation des coûts a été faiblement prise en compte par les commission paritaires, contrairement aux éléments méthodologiques et chiffrés communiqués par France compétences lors du lancement de la procédure en décembre et que cela ne permet donc pas à France compétences de concourir à l’objectif d’équilibre financier du système,
 
 <!-- p. 175 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -3516,7 +3283,6 @@ Il sera nécessaire de définir une stratégie nationale en matière de dévelop
 
 <!-- p. 176 -->
 <!-- entete-page: 176 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 <!-- tableau id=p176-t154 pages=176 -->
 |  |
@@ -3536,7 +3302,6 @@ Les besoins de recrutement sur des postes correspondant à des formations du sup
 Il nous semble bien au contraire que si cette offre nouvelle a trouvé son public, c’est parce qu’elle correspond aux attentes des jeunes, mais également des entreprises en termes de recrutement en lien avec leurs besoins. En cela le développement notable de l’apprentissage sur des niveaux de qualification plus élevés relève de la prise en compte des besoins en compétences des entreprises françaises, en correspondance avec l’élévation globale du niveau de formation de la population.
 
 <!-- p. 177 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -3556,7 +3321,6 @@ S’il apparait souhaitable de réduire les écarts éventuels entre prise en ch
 
 <!-- p. 178 -->
 <!-- entete-page: 178 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 Enfin le rapport développe une analyse qui semble assez systématiquement plus favorable à l’approche précédemment développée par les Régions quand elles disposaient de la compétences Apprentissage, et critique sur le traitement par les Opco sur la base de cette nouvelle compétence (frais annexes, appui aux CFA…).
 
@@ -3567,7 +3331,6 @@ Il nous semble plus pertinent de retenir la nécessaire amélioration de la comp
 De même l’OPCO Atlas s’inscrit par ailleurs pleinement dans la recommandation n° 5 concernant l’investissement dans les CFA. Ainsi l’OPCO Atlas a-t-il proposé en 2021 un budget de 6 M€. Plus encore, il prolonge cette démarche en 2022 avec un budget prévisionnel porté à 15 M€, signe d’une volonté forte de soutien à l’appareil de formation en
 
 <!-- p. 179 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -3587,7 +3350,6 @@ Nous avons pris connaissance du rapport public « La formation en alternance : u
 
 <!-- p. 180 -->
 <!-- entete-page: 180 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 Par courrier en date du 9 février 2022, nous vous avions fait part de nos remarques sur le Relevé d’observations provisoires sur les formations en alternance à destination des jeunes. Or, dans le Rapport que vous nous avez communiqué, nous ne retrouvons pas mention des points que nous avions soulevés dans notre courrier précité et que nous nous permettons de vous rappeler ci-après :
 
@@ -3596,7 +3358,6 @@ Par courrier en date du 9 février 2022, nous vous avions fait part de nos remar
 Le fait que l’apprentissage se développe plus vite dans le supérieur que dans l’infra-bac n’est pas une réalité dans tous les secteurs. À titre d’illustration, pour le périmètre de l’Opcommerce (20 branches professionnelles du commerce – 90 000 entreprises – 1,7 million de salariés), voici la répartition des contrats en alternance par niveau de formation pour les années 2020 et 2021, sur la base des 82 000 contrats d’apprentissage et 18 000 contrats de professionnalisation que nous avons pris en charge en 2021 :
 
 <!-- p. 181 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -3614,7 +3375,6 @@ Effectivement, le succès de ce volet de la loi de 2018 a surpris à plusieurs t
 
 <!-- p. 182 -->
 <!-- entete-page: 182 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 Nous avons lu avec attention tous les constats et les pistes que vous dégagez.
 
@@ -3627,7 +3387,6 @@ Nous entendons parfaitement les enjeux d’un équilibre financier de l’écono
 -En matière d’Orientation, l’éducation nationale et ses acteurs qui côtoient les jeunes au quotidien constituent un maillon essentiel de l’information des élèves (et des parents) sur les métiers et de la promotion de l’apprentissage. Sans les détourner de leur rôle premier d’enseignant, leur articulation et synergie avec le monde de l’orientation sont encore à améliorer. - Côté conseils régionaux, l’Opcommerce a signé des conventions de partenariat avec six d’entre eux à ce jour. Comme vous le pointez, le nouveau rôle de coordonnateur
 
 <!-- p. 183 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -3645,7 +3404,6 @@ Nous souscrivons globalement au constat dressé par la Cour et à l’ensemble d
 
 <!-- p. 184 -->
 <!-- entete-page: 184 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 L’Opco EP souhaite saluer, à travers sa contribution, la qualité des échanges avec la Cour des comptes tout au long de ses travaux. En effet, au cours des échanges contradictoires avec la Cour des comptes, l’Opco EP a pu valablement faire valoir ses observations dont la Cour a tenu compte en partie.
 
@@ -3658,7 +3416,6 @@ Concernant les investissements dans les CFA, la Cour souligne la singularité de
 Enfin, si nous partageons dans les grandes lignes les recommandations de la Cour, nous souhaiterions y apporter deux nuances. D’une part, la capacité d’adaptation des OPCO dans le cadre de la refonte de la formation professionnelle aurait pu être encore davantage soulignée. D’autre part, il nous semble que la volonté forte de recherche d’économies pourrait induire des effets secondaires a priori non immédiatement visibles, mais qui impacteraient l’efficience du modèle de formation, le modèle économique du système, ainsi que l’ensemble des acteurs et pourrait réduire les moyens d’actions des OPCO au service des branches.
 
 <!-- p. 185 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -3680,7 +3437,6 @@ S’agissant du pilotage de l’apprentissage et de la gestion des CFA, il convi
 
 <!-- p. 186 -->
 <!-- entete-page: 186 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 <!-- tableau id=p186-t154 pages=186 -->
 |  |
@@ -3706,7 +3462,6 @@ Les régions ayant un rôle dans le développement de l’aménagement de leur t
 - La recommandation n°3 est de redéfinir pour la rentrée 2022 les niveaux de prise en charge des contrats d’apprentissage en modulant à la baisse les niveaux de prise en charge correspondant à la formation d’apprentis accueillis au sein d’établissements bénéficiant de financements publics.
 
 <!-- p. 187 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 
@@ -3732,7 +3487,6 @@ La région tient à citer à nouveau la remarque qu'elle avait formulée au mome
 
 <!-- p. 188 -->
 <!-- entete-page: 188 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 le rapport conclut ceci au sujet du contrat d'objectifs instauré par la Région pour le pilotage et l'évaluation des CFA : « Dans un cadre financier contraint, il n'est cependant pas aisé de déterminer le degré de prise en compte des résultats des centres dans l'allocation des moyens, au regard, par exemple, des critères dominants que sont les effectifs et les ouvertures ou fermetures de formations. »
 
@@ -3747,7 +3501,6 @@ Le cahier régional conclut ceci au sujet de la bourse des contrats d'apprentiss
 La région tient à citer à nouveau les précisions données au moment des observations provisoires. Sans prétendre recouvrir tous les modes de mise en relation apprenti/employeur sur notre territoire, la bourse des contrats a répondu de façon concrète à un besoin de mise en visibilité des offres, notamment pour les secteurs en tension. Son arrêt, au moment de la réforme, a d'ailleurs donné lieu à des demandes de réouverture, auxquelles la région a donné suite en créant choisirmonapprentissage-paysdelaloire.fr.
 
 <!-- p. 189 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation en alternance - juin 2022 -->
 
 RÉPONSES DES ADMINISTRATIONS ET DES ORGANISMES CONCERNÉS
 

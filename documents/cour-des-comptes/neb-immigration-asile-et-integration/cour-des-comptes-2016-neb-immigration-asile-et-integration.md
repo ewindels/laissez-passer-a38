@@ -281,10 +281,8 @@ Ces crédits ont notamment permis à l’Office français de l’immigration et 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
-###### Tableau n° 1 : Programmation et exécution des crédits en 2016 Autorisations d’engagements
-
 <!-- tableau id=p018-t206 pages=18 -->
-Tableau n° 1 : Programmation et exécution des crédits en 2016 Autorisations d’engagements
+- **Titre** : Tableau n° 1 : Programmation et exécution des crédits en 2016 Autorisations d’engagements
 
 | Autorisations d'engagements (en M€) | Programme 104 | Programme 303 | Mission IAI |
 | --- | --- | --- | --- |
@@ -303,10 +301,8 @@ Tableau n° 1 : Programmation et exécution des crédits en 2016 Autorisations d
 | Crédits consommés | 87 447 435 | 920 752 963 | 1 008 200 398 |
 <!-- /tableau -->
 
-###### Tableau n° 2 : Programmation et exécution des crédits en 2016 Crédits de paiement
-
 <!-- tableau id=p018-t444 pages=18 -->
-Tableau n° 2 : Programmation et exécution des crédits en 2016 Crédits de paiement
+- **Titre** : Tableau n° 2 : Programmation et exécution des crédits en 2016 Crédits de paiement
 
 | Crédits de paiement (en M€) | Programme 104 | Programme 303 | Mission IAI |
 | --- | --- | --- | --- |
@@ -323,9 +319,9 @@ Tableau n° 2 : Programmation et exécution des crédits en 2016 Crédits de pai
 | › Fonds de concours | 23 141 890 | 30 397 958 | 53 539 847 |
 | Total des crédits disponibles | 93 785 038 | 938 453 372 | 1 032 238 409 |
 | Crédits consommés | 87 472 744 | 912 903 260 | 1 000 376 003 |
-<!-- /tableau -->
 
-Source : Cour des Comptes/Chorus, février 2017.
+- **Source** : Cour des Comptes/Chorus, février 2017.
+<!-- /tableau -->
 
 Les tableaux ci-dessus retracent, en exécution, les différents mouvements de crédits au cours de l’exercice 2016.
 
@@ -444,18 +440,16 @@ La France fait face à une augmentation quasiment constante de la demande d’as
 <!-- p. 23 -->
 <!-- entete-page: MISSION IMMIGRATION, ASILE ET INTÉGRATION 23 -->
 
-###### Tableau n° 1 : L’augmentation de la demande d’asile enregistrée à l’OFPRA (y inclus premières demandes et réexamens)
-
 <!-- tableau id=p023-t206 pages=23 -->
-Tableau n° 1 :  L’augmentation de la demande d’asile enregistrée à l’OFPRA (y inclus premières demandes et réexamens)
+- **Titre** : Tableau n° 1 :  L’augmentation de la demande d’asile enregistrée à l’OFPRA (y inclus premières demandes et réexamens)
 
 |  | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de demandes d’asile | 42 599 | 47 686 | 52 762 | 57 337 | 61 468 | 66 251 | 64 811 | 80 075 | 85 726 |
 | % par rapport à l’année précédente | 19,9% | 11,9% | 10,6% | 8,7% | 7,2% | 7,8% | -2,2% | 22 % | 7,1 % |
-<!-- /tableau -->
 
-Sources : DGEF, février 2017, OFPRA  Rapport d’activité 2016 publié le 3 avril 2017
+- **Source** : DGEF, février 2017, OFPRA Rapport d’activité 2016 publié le 3 avril 2017
+<!-- /tableau -->
 
 L’augmentation de près de 100 % de la demande d’asile entre 2008 et 2016, a eu des conséquences sur les dispositifs de prise en charge des demandeurs d’asile, et plus particulièrement sur le coût de l’allocation perçue par les demandeurs et le financement des structures d’hébergement.
 
@@ -487,17 +481,15 @@ Cette hausse est plus modérée qu’en 2015, année au cours de laquelle ces de
 <!-- p. 25 -->
 <!-- entete-page: MISSION IMMIGRATION, ASILE ET INTÉGRATION 25 -->
 
-###### Tableau n° 2 : Les demandes d’asile enregistrées à l’OFPRA
-
 <!-- tableau id=p025-t194 pages=25 -->
-Tableau n° 2 :  Les demandes d’asile enregistrées à l’OFPRA
+- **Titre** : Tableau n° 2 :  Les demandes d’asile enregistrées à l’OFPRA
 
 |  | 2015 | 2016 | Evolution 2016-2015 |
 | --- | --- | --- | --- |
 | Premières demandes Demandes mineurs accompagnants Total des premières demandes Réexamens Total des demandes | 59 335 15 133 74 468 5 607 80 075 | 63 935 14 436 78 371 7 325 85 72612 | 7,8% -4,6 5,2% 30,6% 7 ,1% |
-<!-- /tableau -->
 
-Sources : DGEF, OFPRA, février 2017, OFPRA  Rapport d’activité 2016 publié le 3 avril 2017
+- **Source** : DGEF, OFPRA, février 2017, OFPRA Rapport d’activité 2016 publié le 3 avril 2017
+<!-- /tableau -->
 
 ###### 1.4.2.2 Les demandes déposées dans les guichets uniques
 
@@ -510,24 +502,20 @@ En l’occurrence, le nombre de demandes déposées dans les guichets uniques de
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-###### Tableau n° 3 : Les demandes enregistrées en préfecture via l’application de gestion des ressortissants étrangers en France (hors mineurs accompagnants)
-
 <!-- tableau id=p026-t224 pages=26 -->
-Tableau n° 3 :  Les demandes enregistrées en préfecture via l’application de gestion des ressortissants étrangers en France (hors mineurs accompagnants)
+- **Titre** : Tableau n° 3 :  Les demandes enregistrées en préfecture via l’application de gestion des ressortissants étrangers en France (hors mineurs accompagnants)
 
 |  | Janvier à novembre 2015 | Janvier à novembre 2016 | Evolution 2016-2015 |
 | --- | --- | --- | --- |
 | Premières demandes d’asile en préfecture | 67 239 | 81 224 | \+ 20,8 % |
-<!-- /tableau -->
 
-Source : Application de gestion des dossiers des ressortissants étrangers en France
+- **Source** : Application de gestion des dossiers des ressortissants étrangers en France
+<!-- /tableau -->
 
 Au total pour 2016, le système informatique asile, crée par la loi du 29 juillet 201,5 indique les données suivantes :
 
-###### Tableau n° 4 : Demandes enregistrées dans le SI asile (hors réexamens)
-
 <!-- tableau id=p026-t382 pages=26 -->
-Tableau n° 4 :  Demandes enregistrées dans le SI asile (hors réexamens)
+- **Titre** : Tableau n° 4 :  Demandes enregistrées dans le SI asile (hors réexamens)
 
 | Type de procédure | Premières demandes (non compris mineurs) | Estimation du nombre de mineurs | Premières demandes (mineurs + majeurs) |
 | --- | --- | --- | --- |
@@ -535,9 +523,9 @@ Tableau n° 4 :  Demandes enregistrées dans le SI asile (hors réexamens)
 | Accélérée | 18 700 | 5 200 | 23 900 |
 | Dublin | 17 900 | 4 600 | 22 500 |
 | Total demandes | 77 400 | 19 900 | 97 300 |
-<!-- /tableau -->
 
-Source : SI Asile, France entière, tous pays; Estimations DSED, février 2017
+- **Source** : SI Asile, France entière, tous pays; Estimations DSED, février 2017
+<!-- /tableau -->
 
 Selon le ministère de l’intérieur, le suivi des demandeurs relevant du règlement « Dublin III » a été renforcé par un appui apporté aux préfectures. Le nombre de saisines adressées par celles-ci aux différents Etat membres s’élève en 2016 à 25 943, le double par rapport à 2015. Les deux principaux pays requis sont l’Italie (33 %) et l’Allemagne (21 %) pour lesquels les requêtes ont été multipliées par 4 entre 2015 et 2016. Le nombre de transferts réalisés a augmenté de façon significative en passant de 525 en 2015 à 1294 en 2016.
 
@@ -579,17 +567,15 @@ Cette réforme s’est notamment traduite par une augmentation du nombre de pres
 
 Le tableau ci-après retrace les dotations en loi de finances initiale de 2011 à 2016, au titre de l’allocation temporaire d’attente et de l’allocation pour les demandeurs d’asile.
 
-###### Tableau n° 5 : Les dotations initiales inscrites en LFI pour l’ATA/ADA
-
 <!-- tableau id=p028-t584 pages=28 -->
-Tableau n° 5 :  Les dotations initiales inscrites en LFI pour l’ATA/ADA
+- **Titre** : Tableau n° 5 :  Les dotations initiales inscrites en LFI pour l’ATA/ADA
 
 | En M€ | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | Ecart 2016/2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ATA/ADA | 54,0 | 89,7 | 140,0 | 135,0 | 93,3 | 148,76 | 175 % |
-<!-- /tableau -->
 
-Source : Dépafi et DGEF, février 2017
+- **Source** : Dépafi et DGEF, février 2017
+<!-- /tableau -->
 
 [^15]: 15 Conseil d’Etat, 23 décembre 2016, req. n ° 394819, mentionné aux tables du recueil Lebon.
 
@@ -621,18 +607,16 @@ La programmation et la gestion de la mission avaient connu, en 2013, des évolut
 
 ##### 2.1.1 Le plafond d’emploi des opérateurs
 
-###### Tableau n° 6 : Les plafonds d’emploi prévus et exécutés pour les deux opérateurs
-
 <!-- tableau id=p030-t426 pages=30 -->
-Tableau n° 6 : Les plafonds d’emploi prévus et exécutés pour les deux opérateurs
+- **Titre** : Tableau n° 6 : Les plafonds d’emploi prévus et exécutés pour les deux opérateurs
 
 | OFII en ETPT | 2014 | 2015 | 2016 | OFPRA en ETPT | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Plafond d'emplois opérateurs (LFI) | 801 | 822 | 936 | Plafond d'emplois opérateurs (LFI) | 470 | 525 | 640 |
 | Exécution du plafond d'emplois opérateurs | 801 | 799 | 919 | Exécution du plafond d'emplois opérateurs | 463 | 518 | 665 |
-<!-- /tableau -->
 
-Sources : Dépafi et DGEF, février 2017, RAP 2016
+- **Source** : Dépafi et DGEF, février 2017, RAP 2016
+<!-- /tableau -->
 
 ##### 2.1.2 L’Office français de protection des réfugiés et apatrides
 
@@ -655,10 +639,8 @@ Le plafond d’emplois au 1er janvier 2017 est de 780 ETPT, auquel s’ajoutent 
 
 Sur la période 2012-2017, les renforts de personnel ont majoritairement bénéficié à l’instruction de la demande d’asile, dont la part est passée de 50 % des effectifs en 2012 à 57 % en 2016, et à la protection (état civil), dont la part a progressé de 12 % à 14 %. Dans le même temps, la part des effectifs des services d’appui et de support est passée de 38 % en 2012 à 29 % aujourd’hui.
 
-###### Tableau n° 7 : Répartition des emplois créés
-
 <!-- tableau id=p031-t506 pages=31 -->
-Tableau n° 7 :  Répartition des emplois créés
+- **Titre** : Tableau n° 7 :  Répartition des emplois créés
 
 |  | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- |
@@ -666,9 +648,9 @@ Tableau n° 7 :  Répartition des emplois créés
 | Etat civil |  |  | 5 | 32 | 2 |
 | Appui et support |  |  | 11 | 32 | 2 |
 | Total | 10 | 10 | 75 | 195 | 40 |
-<!-- /tableau -->
 
-Source : OFPRA février 2017
+- **Source** : OFPRA février 2017
+<!-- /tableau -->
 
 [^18]: 18 Centre d’accueil et d’identification de l’Union européenne : structure mise en place pour identifier, enregistrer, informer et orienter les migrants.
 
@@ -700,19 +682,17 @@ Comme le montre le tableau ci-après, des dépenses de fonctionnement (catégori
 <!-- p. 33 -->
 <!-- entete-page: MISSION IMMIGRATION, ASILE ET INTÉGRATION 33 -->
 
-###### Tableau n° 8 : Les dépenses de fonctionnement (catégorie 31)
-
 <!-- tableau id=p033-t211 pages=33 -->
-Tableau n° 8 : Les dépenses de fonctionnement (catégorie 31)
+- **Titre** : Tableau n° 8 : Les dépenses de fonctionnement (catégorie 31)
 
 | Dépenses à périmètre constant | Exec. 2012 › AE | Exec. 2012 › CP | Exec. 2013 › AE | Exec. 2013 › CP | Exec. 2014 › AE | Exec. 2014 › CP | Exec. 2015 › AE | Exec. 2015 › CP | Exec 2016 › AE | Exec 2016 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 303 | 84,59 | 88,12 | 74,68 | 81,09 | 88,51 | 86,92 | 87,52 | 94,7 | 86,74 | 79,42 |
 | Programme 104 | 1,95 | 2,03 | 6,31 | 1,93 | 1,14 | 1,64 | 1,13 | 1,67 | 1,09 | 0,89 |
 | Total | 86,54 | 90,15 | 80,99 | 83,02 | 89,65 | 88,56 | 88,65 | 96,37 | 87,83 | 80,31 |
-<!-- /tableau -->
 
-Sources : Dépafi et  DGEF, février 2017
+- **Source** : Dépafi et DGEF, février 2017
+<!-- /tableau -->
 
 Les dépenses de fonctionnement qui ont évolué à la baisse sont les suivantes :
 
@@ -737,19 +717,17 @@ Le programme 104 présente une diminution constante des dépenses de fonctionnem
 
 Le tableau ci-après récapitule les montants des subventions pour charges de service public reçues par les deux opérateurs, en exécution, depuis 2013.
 
-###### Tableau n° 9 : Les subventions pour charges de service public
-
 <!-- tableau id=p034-t382 pages=34 -->
-Tableau n° 9 :   Les subventions pour charges de service public
+- **Titre** : Tableau n° 9 :   Les subventions pour charges de service public
 
 |  | LFI 2013 | Exec. 2013 | LFI 2014 | Exec. 2014 | LFI 2015 | Exec. 2015 | LFI 2016 | Exec. 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | SCSP de l’OFII – P104 | 11,6 | 7,7 | 10,5 | 0,0 | 10,4 | 4,4 | 18,1 | 17,6 |
 | SCSP de l’OFPRA – P303 | 38,9 | 37,1 | 39,3 | 39,3 | 46,0 | 46,9 | 53,6 | 56,2 |
 | SCSP totales | 50,5 | 44,8 | 49,8 | 39,3 | 56,4 | 51,4 | 71,7 | 73,8 |
-<!-- /tableau -->
 
-Source : Dépafi et DGEF, février 2017
+- **Source** : Dépafi et DGEF, février 2017
+<!-- /tableau -->
 
 La hausse des subventions pour charges de service public versées à l’OFPRA et à l’OFII entre les LFI 2015 et 2016 reflète les moyens complémentaires accordés pour faire face à la crise migratoire.
 
@@ -829,19 +807,17 @@ Ces dernières sont quasiment équivalentes en AE et CP en 2016. Il s’agit pri
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
-###### Tableau n° 10 : Dépenses d’investissement
-
 <!-- tableau id=p038-t194 pages=38 -->
-Tableau n° 10 :  Dépenses d’investissement
+- **Titre** : Tableau n° 10 :  Dépenses d’investissement
 
 | En M€ › P | Excec 2013 › AE | Excec 2013 › CP | LFI 2014 › AE | LFI 2014 › CP | Excec 2014 › AE | Excec 2014 › CP | LFI 2015 › AE | LFI 2015 › CP | Excec 2015 › AE | Excec 2015 › CP | LFI 2016 › AE | LFI 2016 › CP | Exec 2016 › AE | Exec 2016 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 104 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 00 | 00 | 00 | 00 |
 | 303 | 2,61 | 4,09 | 4,21 | 14,21 | 0,70 | 17,21 | 2,98 | 13,1 | 1,04 | 10,11 | 3,0 | 3,5 | 1,88 | 1,94 |
 | Total | 2,61 | 4,09 | 4,21 | 14,21 | 0,70 | 17,21 | 2,98 | 13,2 | 1,04 | 10,11 | 3,0 | 3.5 | 1,88 | 1,94 |
-<!-- /tableau -->
 
-Source : Dépafi et DGEF, mars 2017
+- **Source** : Dépafi et DGEF, mars 2017
+<!-- /tableau -->
 
 Le faible engagement des crédits et des paiements s’explique par le retard de la présentation à la DEPAFI des opérations souhaitées par le secrétariat général du ministère de l’intérieur et les services administratifs et techniques de la police nationale ; les principales opérations n’ont pu être lancées avant la fin de l’année (décalage dans le temps des travaux prévus pour l’extension/réhabilitation du CRA de Coquelles, travaux d’accessibilité pour les personnes à mobilité réduite à la ZAPI (zone d'attente pour personnes en instance) de Roissy effectués).
 
@@ -872,28 +848,24 @@ La subvention pour charges de service public versée par le ministère de l’in
 
 L'essentiel des ressources de l’OFII provient de taxes affectées qui contribuent de façon importante à l’alimentation de son budget.
 
-###### Tableau n° 11 : Recettes de l’OFII
-
 <!-- tableau id=p039-t428 pages=39 -->
-Tableau n° 11 :  Recettes de l’OFII
+- **Titre** : Tableau n° 11 :  Recettes de l’OFII
 
 |  | Exécution 2012 | LFI 2013 | Exécution 2013 | LFI 2014 | Exécution 2014 | LFI 2015 | Exécution 2015 | LFI 2016 | Exécution 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | SCSP de l’OFII | 10,4 | 11,6 | 7,77 | 11,0 | 0 | 10,4 | 4,4 | 18,1 | 17,6 |
 | Taxes affectées de l’OFII | 148,52 | 147,8 | 144,5 | 140,8 | 143,3 | 140,68 | 145,92 | 140,68 | 149,74 |
-<!-- /tableau -->
 
-Source : Dépafi et DGEF, mars 2017
+- **Source** : Dépafi et DGEF, mars 2017
+<!-- /tableau -->
 
 En 2016, le montant accordé à l’OFII a augmenté de 7,7 M€ en LFI. Le montant des taxes affectées reste fixé en LFI à 140 M€.
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
 
-###### Tableau n° 12 : Détail des taxes affectées alimentant le budget de l’OFII dans le budget initial de l’opérateur
-
 <!-- tableau id=p040-t206 pages=40 -->
-Tableau n° 12 : Détail des taxes affectées alimentant le budget de l’OFII dans le budget initial de l’opérateur
+- **Titre** : Tableau n° 12 : Détail des taxes affectées alimentant le budget de l’OFII dans le budget initial de l’opérateur
 
 | (en M€) | 2016 |
 | --- | --- |
@@ -903,9 +875,9 @@ Tableau n° 12 : Détail des taxes affectées alimentant le budget de l’OFII d
 | Total taxes plafonnées | 139,9 |
 | Redevance famille | 0,78 |
 | Total taxes plafonnées | 140,68 |
-<!-- /tableau -->
 
-Source : Dépafi et DGEF, mars 2017
+- **Source** : Dépafi et DGEF, mars 2017
+<!-- /tableau -->
 
 ###### 2.5.3.1 Le transfert au budget général des taxes affectées à l’OFII
 
@@ -1184,10 +1156,8 @@ Recommandation n°3 : Apurer l’ensemble des impayés des prestations ATA vis-�
 <!-- p. 55 -->
 <!-- entete-page: MISSION IMMIGRATION, ASILE ET INTÉGRATION 55 -->
 
-##### Annexe n° 1 : Comparaison entre la LFI 2016 et l’annuité 2016 du budget triennal
-
 <!-- tableau id=p055-t236 pages=55 -->
-Annexe n° 1 :  Comparaison entre la LFI 2016 et l’annuité 2016 du budget triennal
+- **Titre** : Annexe n° 1 :  Comparaison entre la LFI 2016 et l’annuité 2016 du budget triennal
 
 | M€ | LPFP 2015-2017 › Annuité 2016 retraitée › AE | LPFP 2015-2017 › Annuité 2016 retraitée › CP | LFI 2016 › AE | LFI 2016 › CP | exécution 2016 hors FdC › AE | exécution 2016 hors FdC › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1200,17 +1170,15 @@ Annexe n° 1 :  Comparaison entre la LFI 2016 et l’annuité 2016 du budget tri
 | M€ | LPFP 2015-2017 › Annuité 2016 retraitée › AE | LPFP 2015-2017 › Annuité 2016 retraitée › CP | LFI 2016 › AE | LFI 2016 › CP | exécution 2016 hors FdC › AE | exécution 2016 hors FdC › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | P104 hors FdC | 61,81 | 61,17 | 95,61 | 95,46 | 68,36 | 68,01 |
-<!-- /tableau -->
 
-Source : Dépafi et DGEF, février 2017
+- **Source** : Dépafi et DGEF, février 2017
+<!-- /tableau -->
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
 
-##### Annexe n° 2 : Comparaison entre la LFI 2016 et l’annuité 2016 du budget triennal par action
-
 <!-- tableau id=p056-t234 pages=56 -->
-Annexe n° 2 :  Comparaison entre la LFI 2016 et l’annuité 2016 du budget triennal par action
+- **Titre** : Annexe n° 2 :  Comparaison entre la LFI 2016 et l’annuité 2016 du budget triennal par action
 
 | en M€ › PG | en M€ › Action | LPFP 2015-2017 › Annuité 2016 retraitée › AE | LPFP 2015-2017 › Annuité 2016 retraitée › CP | Exécution 2016 › AE | Exécution 2016 › CP | écart (exécution / LPFP) 2016 › AE | écart (exécution / LPFP) 2016 › CP | écart (exécution / LPFP) 2016 › AE | écart (exécution / LPFP) 2016 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1222,9 +1190,9 @@ Annexe n° 2 :  Comparaison entre la LFI 2016 et l’annuité 2016 du budget tri
 |  | Total P303 avec FDC |  |  | 920,75 | 912,90 |  |  |  |  |
 |  | TOTAL FONDS DE CONCOURS |  |  | 15,08 | 13,32 |  |  |  |  |
 |  | TOTAL P303 HORS FDC | 604,93 | 604,27 | 905,67 | 899,58 | 300,74 | 295,31 | 49,72% | 48,87% |
-<!-- /tableau -->
 
-Source : Dépafi et DGEF, février 2017
+- **Source** : Dépafi et DGEF, février 2017
+<!-- /tableau -->
 
 <!-- p. 57 -->
 <!-- entete-page: MISSION IMMIGRATION, ASILE ET INTÉGRATION 57 -->
@@ -1255,17 +1223,15 @@ Source : Dépafi et DGEF, février 2017
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | TOTAL Mission IAI avec FDC |  |  |  |  |  | 1 008,20 | 1 000,38 |  |  |  |  |
 | TOTAL Mission IAI hors FDC |  |  | 666,74 | 665,44 |  | 974,03 | 967,60 | 307,29 | 302,16 | 46,09 % | 45,41% |
-<!-- /tableau -->
 
-Source : Dépafi et DGEF, février 2017
+- **Source** : Dépafi et DGEF, février 2017
+<!-- /tableau -->
 
 <!-- p. 59 -->
 <!-- entete-page: MISSION IMMIGRATION, ASILE ET INTÉGRATION 59 -->
 
-##### Annexe n° 3 : Comparaison entre la LFI 2016 et la LFI 2015
-
 <!-- tableau id=p059-t236 pages=59 -->
-Annexe n° 3 :  Comparaison entre la LFI 2016 et la LFI 2015
+- **Titre** : Annexe n° 3 :  Comparaison entre la LFI 2016 et la LFI 2015
 
 | LFI 2015 › M€ | LFI 2015 › AE | LFI 2015 › CP | LPFP 2015-2017 › LFI 2016 › AE | LPFP 2015-2017 › LFI 2016 › CP | LPFP 2015-2017 › Annuité 2016 retraitée › AE | LPFP 2015-2017 › Annuité 2016 retraitée › CP | LPFP 2015-2017 › Annuité 2015 retraitée › AE | LPFP 2015-2017 › Annuité 2015 retraitée › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1285,9 +1251,9 @@ Annexe n° 3 :  Comparaison entre la LFI 2016 et la LFI 2015
 | action 14 | 1,1 | 1,71 | 1,20 | 1,06 | 1,06 | 1,06 | 1,0 | 1,6 |
 | action 15 | 15,48 | 15,48 | 20,23 | 20,23 | 15,79 | 15,15 | 14,3 | 14,3 |
 | action 16 | - | - | 8,99 | 8,99 | 9,50 | 9,50 | 10,1 | 10,1 |
-<!-- /tableau -->
 
-Source : Dépafi et DGEF, février 2017
+- **Source** : Dépafi et DGEF, février 2017
+<!-- /tableau -->
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
@@ -1295,7 +1261,7 @@ Source : Dépafi et DGEF, février 2017
 ##### Annexe n° 4 : Les dépenses d’hébergement et de prise en charge financière des demandeurs d’asile
 
 <!-- tableau id=p060-t265 pages=60 -->
-Source : DEPAFI, DGEF février 2017
+- **Titre** : Source : DEPAFI, DGEF février 2017
 
 | en M€ › Année | HU › LFI | HU › Exécution | CADA › LFI | CADA › Exécution | ATA › LFI | ATA › Exécution | ADA › LFI | ADA › Exécution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1315,7 +1281,7 @@ Source : DEPAFI, DGEF février 2017
 ##### Annexe n° 5 : Dépenses d’intervention par catégories
 
 <!-- tableau id=p061-t238 pages=61 -->
-Dépenses d'intervention par catégories
+- **Titre** : Dépenses d'intervention par catégories
 
 | Catégorie | Liste | RAP 2013 › CP | RAP › 2014 › CP | LFI 2015 › CP | Excec 2015 › CP | LFI 2016 › CP | Excec 2016 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1337,9 +1303,9 @@ Dépenses d'intervention par catégories
 | dépense 2 | Centres provisoires d'hébergement | 11 699 431 | 11 279 738 | 11 680 128 | 11 365 213 | 15 955 400 | 14 409 224 |
 | Total |  | 209 210 921 | 224 886 192 | 232 380 128 | 234 023 068 | 280 969 400 | 252 042 026 |
 | Total dépenses intervention |  | 558 906 733 | 584 190 128 | 508 748 735 | 498 585 222 | 591 894 900 | 785 686 633 |
-<!-- /tableau -->
 
-Source : Dépafi et DGEF, février 2017
+- **Source** : Dépafi et DGEF, février 2017
+<!-- /tableau -->
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->

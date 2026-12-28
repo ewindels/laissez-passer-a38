@@ -77,7 +77,6 @@ Les prévisions de fonds de concours pour 2005, rattachées en exécution selon 
 L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le site Internet du ministère de l’économie, des finances et de l’industrie : http://www.minefi.gouv.fr
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 ## Table des matières
 
@@ -101,18 +100,14 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 <!-- p. 5 -->
 <!-- entete-page: PLF 2006 Mission : Sécurité -->
-<!-- pied-page: 5 -->
 
 # Récapitulations des crédits et des emplois de la mission
 
 <!-- p. 6 -->
 <!-- entete-page: PLF 2006 Mission : Sécurité -->
-<!-- pied-page: 6 -->
-
-### Récapitulation des crédits et des emplois par programme
 
 <!-- tableau id=p006-t163 pages=6 -->
-Récapitulation des crédits et des emplois par programme
+- **Titre** : Récapitulation des crédits et des emplois par programme
 
 | Programme | + | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -123,12 +118,9 @@ Récapitulation des crédits et des emplois par programme
 
 <!-- p. 7 -->
 <!-- entete-page: PLF 2006 Mission : Sécurité -->
-<!-- pied-page: 7 -->
-
-### Récapitulation des crédits par programme et action
 
 <!-- tableau id=p007-t153 pages=7 -->
-Récapitulation des crédits par programme et action
+- **Titre** : Récapitulation des crédits par programme et action
 
 | Numéro et intitulé du programme et de l’action | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -149,12 +141,9 @@ Récapitulation des crédits par programme et action
 
 <!-- p. 8 -->
 <!-- entete-page: PLF 2006 Mission : Sécurité -->
-<!-- pied-page: 8 -->
-
-### Présentation des crédits par programme et titre
 
 <!-- tableau id=p008-t154 pages=8 -->
-Présentation des crédits par programme et titre
+- **Titre** : Présentation des crédits par programme et titre
 
 | Numéro et intitulé du programme et du titre | + | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -180,7 +169,6 @@ Présentation des crédits par programme et titre
 
 <!-- p. 9 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 9 -->
 
 # Programme 176 :
 
@@ -188,16 +176,13 @@ Présentation des crédits par programme et titre
 
 <!-- p. 10 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 10 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p010-t244 pages=10 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -210,10 +195,8 @@ Autorisations d’engagement
 | Totaux |  | 6.889.010.478 | 900.713.124 | 795.211.886 | 26.995.059 | 8.611.930.547 | 15.403.650 |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p010-t442 pages=10 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -228,14 +211,11 @@ Crédits de paiement
 
 <!-- p. 11 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 11 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p011-t174 pages=11 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -248,10 +228,8 @@ Autorisations d’engagement
 | Totaux | 6.854.901.352 | 750.833.121 | 276.713.844 | 59.006.872 | 7.941.455.189 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p011-t372 pages=11 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -266,12 +244,9 @@ Crédits de paiement
 
 <!-- p. 12 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 12 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p012-t131 pages=12 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -297,14 +272,11 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 13 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 13 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p013-t222 pages=13 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -333,7 +305,6 @@ Action n°06 (22,72%)
 
 <!-- p. 14 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 14 -->
 
 ### Présentation du programme
 
@@ -387,7 +358,6 @@ La police nationale est également associée à la politique transversale “ Ac
 
 <!-- p. 15 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 15 -->
 
 ##### Objectifs et indicateurs du programme
 
@@ -407,10 +377,8 @@ La baisse de la délinquance, sous toutes ses formes, est le premier objectif de
 
 Les deux indicateurs retenus (évolution du nombre de crimes et délits et taux global d’élucidation) mesurent précisément la contribution globale des services de la police nationale à cet objectif stratégique de la politique de sécurité. Le premier rend compte de la mobilisation des policiers et de l’adaptation constante de leurs interventions aux évolutions de la délinquance. Le second indicateur reflète l’accent mis sur le travail judiciaire, l’identification des délinquants ainsi que sur les développements de la police technique et scientifique, pour laquelle d’importants investissements humains et matériels ont été réalisés.
 
-###### Indicateur n° 1 : Nombre de crimes et délits constatés en zone Police
-
 <!-- tableau id=p015-t593 pages=15 -->
-Indicateur n° 1 : Nombre de crimes et délits constatés en zone Police
+- **Titre** : Indicateur n° 1 : Nombre de crimes et délits constatés en zone Police
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -422,12 +390,9 @@ Source des données : Etat 4001 établi par la DCPJ. Sur la période 2002-2004, 
 
 <!-- p. 16 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 16 -->
-
-###### Indicateur n° 2 : Taux global d’élucidation en zone Police
 
 <!-- tableau id=p016-t097 pages=16 -->
-Indicateur n° 2 : Taux global d’élucidation en zone Police
+- **Titre** : Indicateur n° 2 : Taux global d’élucidation en zone Police
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -440,10 +405,8 @@ Source de données : Etat 4001 établi par la DCPJ. Le taux d’élucidation de 
 
 La délinquance de voie publique regroupe des infractions diverses (en particulier cambriolages, vols d’automobiles, vols à la roulotte, destructions et dégradations de biens) qui ont pour caractéristique  commune d’importuner fortement les citoyens dans leur vie quotidienne et de nourrir le sentiment d’insécurité. La diminution de cette délinquance reflète donc très directement la mobilisation des services de police pour garantir à nos concitoyens une meilleure sécurité dans leur cadre de vie familier.
 
-###### Indicateur n° 1 : Nombre de crimes et délits constatés en délinquance de voie publique (DVP) en zone Police
-
 <!-- tableau id=p016-t316 pages=16 -->
-Indicateur n° 1 : Nombre de crimes et délits constatés en délinquance de voie publique (DVP) en zone Police
+- **Titre** : Indicateur n° 1 : Nombre de crimes et délits constatés en délinquance de voie publique (DVP) en zone Police
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -459,12 +422,9 @@ L’évolution globale de l’insécurité routière est mesurée par l’indica
 
 <!-- p. 17 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 17 -->
-
-###### Indicateur n° 1 : Nombre des accidents, des tués et des blessés (ATB) en zone Police
 
 <!-- tableau id=p017-t097 pages=17 -->
-Indicateur n° 1 : Nombre des accidents, des tués et des blessés (ATB) en zone Police
+- **Titre** : Indicateur n° 1 : Nombre des accidents, des tués et des blessés (ATB) en zone Police
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -508,7 +468,6 @@ L’action mobilise essentiellement les effectifs de la direction centrale de s�
 
 <!-- p. 18 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 18 -->
 
 ###### Maintien de l'ordre et service d'ordre
 
@@ -542,12 +501,9 @@ Ce seuil minimum correspond aux 3/5 de ses effectifs totaux. Pour garantir une c
 
 <!-- p. 19 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 19 -->
-
-###### Indicateur n° 1 : Taux d’emploi des CRS en ordre public
 
 <!-- tableau id=p019-t097 pages=19 -->
-Indicateur n° 1 : Taux d’emploi des CRS en ordre public
+- **Titre** : Indicateur n° 1 : Taux d’emploi des CRS en ordre public
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -560,10 +516,8 @@ Les compagnies républicaines de sécurité regroupent des compagnies dites de s
 
 ###### Source des données : DCCRS
 
-###### Indicateur n° 2 : Taux d’emploi des CRS en sécurité générale
-
 <!-- tableau id=p019-t322 pages=19 -->
-Indicateur n° 2 : Taux d’emploi des CRS en sécurité générale
+- **Titre** : Indicateur n° 2 : Taux d’emploi des CRS en sécurité générale
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -574,10 +528,8 @@ Indicateur n° 2 : Taux d’emploi des CRS en sécurité générale
 
 - Sources des données : Direction Centrale des CRS
 
-###### Indicateur n° 3 : Indice de disponibilité des forces de maintien de l’ordre
-
 <!-- tableau id=p019-t452 pages=19 -->
-Indicateur n° 3 : Indice de disponibilité des forces de maintien de l’ordre
+- **Titre** : Indicateur n° 3 : Indice de disponibilité des forces de maintien de l’ordre
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -607,7 +559,6 @@ Finalité recherchée : Prévenir les accidents et réagir avec célérité et e
 
 <!-- p. 20 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 20 -->
 
 ###### Sécurité générale et prévention
 
@@ -637,10 +588,8 @@ L’indicateur Évolution de l’efficacité de la surveillance générale sur l
 
 L’indicateur Taux de criminalité de voie publique rapporte les faits constatés de délinquance de voie publique à la population du territoire considéré (par tranche de 1 000 habitants). Cet indicateur traduit l’évolution, d’une année sur l’autre, du niveau d’insécurité constaté en zone police nationale. Mis en relation avec d’autres indicateurs, il permet d’évaluer la qualité du service de la police nationale en matière de lutte contre l’insécurité et de procéder à des comparaisons géographiques.
 
-###### Indicateur n° 1 : Evolution de l’efficacité de la surveillance générale sur la délinquance de voie publique.
-
 <!-- tableau id=p020-t632 pages=20 -->
-Indicateur n° 1 : Evolution de l’efficacité de la surveillance générale sur la délinquance de voie publique.
+- **Titre** : Indicateur n° 1 : Evolution de l’efficacité de la surveillance générale sur la délinquance de voie publique.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -655,16 +604,13 @@ Ce nouvel indicateur sera disponible en 2006. Le calcul de la part d’activité
 
 <!-- p. 21 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 21 -->
 
 surveillance générale de l’année n-1/nombre d’heures d’activité totale de l’année n-1)) / (nombre de faits de délinquance de voie publique constatés en année n / nombre de faits de délinquance de voie publique constatés en année n-1).
 
 Sources des données : DCSP. L’indicateur  est renseigné à partir de l’état 4001 (index de l’agrégat de délinquance de voie publique) et de la MCI (main courante informatisée - ETP consacrés à la surveillance générale).
 
-###### Indicateur n° 2 : Taux de criminalité de voie publique
-
 <!-- tableau id=p021-t176 pages=21 -->
-Indicateur n° 2 : Taux de criminalité de voie publique
+- **Titre** : Indicateur n° 2 : Taux de criminalité de voie publique
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -683,10 +629,8 @@ L’indicateur Taux d’interventions réalisées dans un délai supérieur à d
 
 L’indicateur Part de l’activité réalisée à l’extérieur des locaux de service rapporte l’ensemble des activités réalisées hors des locaux à l’activité totale. Les activités réalisées à l’extérieur des locaux augmentent l’effet dissuasif de la présence policière sur le terrain et peuvent contribuer à l’amélioration des délais d’intervention. Il convient néanmoins de préciser que la constatation des infractions, réalisée lors des opérations de surveillance à l’extérieur des locaux de service, s’accompagne d’une augmentation du travail procédural réalisé à l’intérieur des locaux.
 
-###### Indicateur n° 1 : Taux d’interventions réalisées dans un délai supérieur à deux fois le délai moyen
-
 <!-- tableau id=p021-t489 pages=21 -->
-Indicateur n° 1 : Taux d’interventions réalisées dans un délai supérieur à deux fois le délai moyen
+- **Titre** : Indicateur n° 1 : Taux d’interventions réalisées dans un délai supérieur à deux fois le délai moyen
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -699,10 +643,8 @@ La nouvelle version, en cours de développement, de la main courante informatis�
 
 ###### Sources des données : DCSP
 
-###### Indicateur n° 2 : Part de l’activité réalisée à l’extérieur des locaux de service
-
 <!-- tableau id=p021-t642 pages=21 -->
-Indicateur n° 2 : Part de l’activité réalisée à l’extérieur des locaux de service
+- **Titre** : Indicateur n° 2 : Part de l’activité réalisée à l’extérieur des locaux de service
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -717,7 +659,6 @@ Estimation 2005 faite sur la base des données recueillies au 1er trimestre de l
 
 <!-- p. 22 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 22 -->
 
 ##### Action n° 03 : Sécurité routière
 
@@ -757,12 +698,9 @@ La vitesse représente la cause principale des accidents de la circulation. Mêm
 
 <!-- p. 23 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 23 -->
-
-###### Indicateur n° 1 : Taux de dépistage positif d’alcoolémie
 
 <!-- tableau id=p023-t174 pages=23 -->
-Indicateur n° 1 : Taux de dépistage positif d’alcoolémie
+- **Titre** : Indicateur n° 1 : Taux de dépistage positif d’alcoolémie
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -775,10 +713,8 @@ Les données comprennent les dépistages d’alcoolémie réalisés à l’occas
 
 ###### Sources des données : DCSP, DCCRS et PP
 
-###### Indicateur n° 2 : Taux de dépistage positif de produits stupéfiants
-
 <!-- tableau id=p023-t342 pages=23 -->
-Indicateur n° 2 : Taux de dépistage positif de produits stupéfiants
+- **Titre** : Indicateur n° 2 : Taux de dépistage positif de produits stupéfiants
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -791,10 +727,8 @@ Des kits salivaires en cours d’expérimentation au ministère de l’intérieu
 
 ###### Sources des données : DCSP, DCCRS, PP
 
-###### Indicateur n° 3 : Nombre d’infractions vitesse par heure de fonctionnement des systèmes embarqués de contrôle automatisé
-
 <!-- tableau id=p023-t505 pages=23 -->
-Indicateur n° 3 : Nombre d’infractions vitesse par heure de fonctionnement des systèmes embarqués de contrôle automatisé
+- **Titre** : Indicateur n° 3 : Nombre d’infractions vitesse par heure de fonctionnement des systèmes embarqués de contrôle automatisé
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -807,10 +741,8 @@ Cet indicateur met en évidence le ciblage des contrôles sur les zones d’acci
 
 Sources des données : DCSP, DCCRS, Préfecture de Police et CACIR de Rennes.
 
-###### Indicateur n° 4 : Nombre d’infractions vitesse relevées hors contrôle automatisé embarqué par heure personnel de contrôle
-
 <!-- tableau id=p023-t692 pages=23 -->
-Indicateur n° 4 : Nombre d’infractions vitesse relevées hors contrôle automatisé embarqué par heure personnel de contrôle
+- **Titre** : Indicateur n° 4 : Nombre d’infractions vitesse relevées hors contrôle automatisé embarqué par heure personnel de contrôle
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -819,7 +751,6 @@ Indicateur n° 4 : Nombre d’infractions vitesse relevées hors contrôle autom
 
 <!-- p. 24 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 24 -->
 
 ###### Précisions méthodologiques :
 
@@ -863,12 +794,9 @@ L’indicateur sur le taux de remise en liberté, pour vice de procédure imputa
 
 <!-- p. 25 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 25 -->
-
-###### Indicateur n° 1 : Coût moyen d’une rétention en CRA POLICE
 
 <!-- tableau id=p025-t097 pages=25 -->
-Indicateur n° 1 : Coût moyen d’une rétention en CRA POLICE
+- **Titre** : Indicateur n° 1 : Coût moyen d’une rétention en CRA POLICE
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -883,10 +811,8 @@ L’indicateur sur le coût moyen d’un éloignement police qui regroupait par 
 
 La généralisation de la main courante informatisée (MCI) à l’ensemble des services concernés permettra de calculer l’indicateur en déterminant avec précision le nombre d’heures fonctionnaires affectées à cette mission. La mise en œuvre de la comptabilité analytique permettra de synthétiser l’ensemble des coûts. L’indicateur est en cours de construction et les premières données seront disponibles dans le PAP annexé au PLF 2007.
 
-###### Indicateur n° 2 : Nombre d’éloignements effectifs.
-
 <!-- tableau id=p025-t333 pages=25 -->
-Indicateur n° 2 : Nombre d’éloignements effectifs.
+- **Titre** : Indicateur n° 2 : Nombre d’éloignements effectifs.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -903,10 +829,8 @@ Sont comptabilisés les étrangers effectivement éloignés du territoire nation
 
 La collecte des données se fait à l’aide de deux bases statistiques informatisées de la DCPAF : l’application informatique (base GESTEL) du bureau de l’éloignement (BUREL), qui enregistre les demandes écrites des préfectures métropolitaines pour la prise en charge de l’éloignement et la réservation des titres de transports, et le programme d’analyse des flux et des indicateurs statistiques d’activité (base PAFISA 2), renseignée directement par les services territoriaux (département) et centraux.
 
-###### Indicateur n° 3 : Taux de remise en liberté de personnes placées en rétention administrative par le juge des libertés et de la détention (JLD) pour vice de procédure imputable aux services de police
-
 <!-- tableau id=p025-t561 pages=25 -->
-Indicateur n° 3 : Taux de remise en liberté de personnes placées en rétention administrative par le juge des libertés et de la détention (JLD) pour vice de procédure imputable aux services de police
+- **Titre** : Indicateur n° 3 : Taux de remise en liberté de personnes placées en rétention administrative par le juge des libertés et de la détention (JLD) pour vice de procédure imputable aux services de police
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -923,7 +847,6 @@ Les données ne sont pas recensées statistiquement à l’heure actuelle. L’i
 
 <!-- p. 26 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 26 -->
 
 ###### Objectif n° 9 (du point de vue du citoyen) : Améliorer la lutte contre l’immigration irrégulière organisée.
 
@@ -931,10 +854,8 @@ La lutte contre les filières d’immigration clandestine est une priorité de l
 
 L’indicateur relatif aux aidants (au sens de l’article L 622-1 du CESEDA : en particulier passeurs, employeurs, logeurs, fournisseurs de faux documents), malgré les apparences d’un indicateur d’activité, mesure une réelle performance, compte tenu de l’expertise et du travail en profondeur que nécessite le démantèlement des filières. La détection et le démantèlement de ces filières permettent seules de mettre un terme, sur la durée, à l’immigration irrégulière. Cette mission implique la mise en place d’une véritable police de l’immigration. Tel est précisément l’objectif de la circulaire ministérielle du 23 août 2005 qui renforce l’organisation opérationnelle de lutte contre l’immigration irrégulière, accentue la coordination entre les services territoriaux et les services spécialisés et prévoit, au sein de la DCPAF, la création de 8 nouvelles antennes de brigades mobiles de recherches zonales spécialisées dans des missions de recherche et d’investigation.
 
-###### Indicateur n° 1 : Nombre d’interpellations d’"aidants".
-
 <!-- tableau id=p026-t322 pages=26 -->
-Indicateur n° 1 : Nombre d’interpellations d’"aidants".
+- **Titre** : Indicateur n° 1 : Nombre d’interpellations d’"aidants".
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -971,7 +892,6 @@ Finalité recherchée : Apporter une meilleure contribution à l'élucidation de
 
 <!-- p. 27 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 27 -->
 
 ###### Coopération internationale opérationnelle en police judiciaire
 
@@ -1002,10 +922,8 @@ L’accent mis sur l’utilisation des techniques de police scientifique dans le
 
 Le taux d’élucidation est présenté globalement et, pour tenir compte de sa variabilité selon la nature de l’infraction, détaillé pour chacune des quatre grandes catégories de l’état 4001. Il convient de préciser qu’un nouvel indicateur “ de la violence contre les personnes ” (IVP) a été mis en place en 2004 (les données ont été reconstituées pour les années antérieures) pour mieux prendre en compte les violences physiques exercées contre les personnes (violences physiques non crapuleuses, violences physiques crapuleuses, violences sexuelles) et les menaces de violences.
 
-###### Indicateur n° 1 : Taux d’élucidation des grandes catégories de la délinquance et de l’indicateur de la violence contre les personnes
-
 <!-- tableau id=p027-t521 pages=27 -->
-Indicateur n° 1 : Taux d’élucidation des grandes catégories de la délinquance et de l’indicateur de la violence contre les personnes
+- **Titre** : Indicateur n° 1 : Taux d’élucidation des grandes catégories de la délinquance et de l’indicateur de la violence contre les personnes
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1025,14 +943,11 @@ Les prévisions des taux d’élucidation des 4 grandes catégories d’infracti
 
 <!-- p. 28 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 28 -->
 
 annuelle. Le taux d’élucidation en zone police s’établissait en 2002 globalement à 23,91% et, détaillé par catégories de la délinquance, à 10,38% pour les vols, 39,80% pour les infractions économiques et financières, 63,76% pour les crimes et délits contre les personnes et 38,04% pour les autres infractions dont les stupéfiants. Pour l’indicateur de la violence contre les personnes, le taux d’élucidation en 2002 était de 46,18%. Le taux d’élucidation de la délinquance de voie publique reste faible (7,71% en 2002, autour de 13 % sur les premiers mois de 2005).
 
-###### Indicateur n° 2 : Taux d’élucidation de la délinquance de voie publique
-
 <!-- tableau id=p028-t180 pages=28 -->
-Indicateur n° 2 : Taux d’élucidation de la délinquance de voie publique
+- **Titre** : Indicateur n° 2 : Taux d’élucidation de la délinquance de voie publique
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1079,7 +994,6 @@ Activités concernées : gestion des budgets de fonctionnement et d’investisse
 
 <!-- p. 29 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 29 -->
 
 Finalité recherchée : Programmer et mettre à disposition les moyens nécessaires aux missions des forces de police.
 
@@ -1110,10 +1024,8 @@ L’amélioration de la disponibilité des véhicules est recherchée à travers
 
 L’indicateur Pourcentage du montant de l’action 6 par rapport au montant total du programme est un indicateur de tendance. L’objectif recherché dans un premier temps est de répartir dans les autres actions l’ensemble des moyens qui s’y rattachent et de ne conserver dans l’action soutien que les activités transversales. La stabilisation du périmètre de l’action 6 permettra, par la suite, d’axer l’indicateur sur l’efficience de gestion de l’action.
 
-###### Indicateur n° 1 : Taux de réalisation des formations institutionnelles prioritaires
-
 <!-- tableau id=p029-t675 pages=29 -->
-Indicateur n° 1 : Taux de réalisation des formations institutionnelles prioritaires
+- **Titre** : Indicateur n° 1 : Taux de réalisation des formations institutionnelles prioritaires
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1126,16 +1038,13 @@ Indicateur n° 1 : Taux de réalisation des formations institutionnelles priorit
 
 <!-- p. 30 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 30 -->
 
 programmées en début d’année par la DFPN. L’élaboration de l’indicateur passe par la constitution du panel des formations institutionnelles prioritaires, le calcul de la durée prévue des formations, exprimée en jours fonctionnaires, et le calcul de la durée effective des formations réalisées. L’indicateur mesure la performance de la DFPN dans la préparation et l’organisation des formations prioritaires (formation des formateurs, élaboration du calendrier des formations) mais repose également sur la capacité des directions d’emploi à suivre le plan de formation de leurs personnels et à s’assurer de leur participation effective aux stages.
 
 ###### Source des données : DFPN
 
-###### Indicateur n° 2 : Pourcentage de policiers affectés en zone couverte par ACROPOL
-
 <!-- tableau id=p030-t207 pages=30 -->
-Indicateur n° 2 : Pourcentage de policiers affectés en zone couverte par ACROPOL
+- **Titre** : Indicateur n° 2 : Pourcentage de policiers affectés en zone couverte par ACROPOL
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1148,10 +1057,8 @@ Le déploiement du réseau ACROPOL, pour lequel le ministère de l’intérieur 
 
 Sources des données : DAPN/STSI et DSIC (SG).
 
-###### Indicateur n° 3 : Taux d’indisponibilité des véhicules de la Police Nationale.
-
 <!-- tableau id=p030-t364 pages=30 -->
-Indicateur n° 3 : Taux d’indisponibilité des véhicules de la Police Nationale.
+- **Titre** : Indicateur n° 3 : Taux d’indisponibilité des véhicules de la Police Nationale.
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1165,10 +1072,8 @@ Ces deux sous-indicateurs sont nationaux et font l’objet d’une synthèse tri
 
 ###### Sources des données : DAPN/SDL
 
-###### Indicateur n° 4 : Pourcentage du montant de l’action 6 par rapport au montant total du programme.
-
 <!-- tableau id=p030-t550 pages=30 -->
-Indicateur n° 4 : Pourcentage du montant de l’action 6 par rapport au montant total du programme.
+- **Titre** : Indicateur n° 4 : Pourcentage du montant de l’action 6 par rapport au montant total du programme.
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1183,16 +1088,13 @@ Les versements effectués au titre des retraites ne sont pas pris en compte. L�
 
 <!-- p. 31 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 31 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p031-t240 pages=31 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1209,10 +1111,8 @@ Les versements effectués au titre des retraites ne sont pas pris en compte. L�
 
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
-#### Emplois exprimés en ETPT et répartis par catégorie
-
 <!-- tableau id=p031-t511 pages=31 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -1225,7 +1125,7 @@ Emplois exprimés en ETPT et répartis par catégorie
 | Adjoints de sécurité (police nationale) |  | 10.764 | 10.444 | -320 | 284.123.185 |
 | Total |  | 147.028 | 147.588 | \+560 | 6.889.010.478 |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
 
 ##### Éléments sur les effets de structure
@@ -1234,7 +1134,6 @@ Remarque méthodologique : la ventilation des crédits par catégorie d’emploi
 
 <!-- p. 32 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 32 -->
 
 Le programme comprend 147 588 ETPT, répartis dans sept catégories par métier et/ou par statut :
 
@@ -1284,7 +1183,6 @@ Le tableau qui suit retrace les départs en retraite effectifs constatés en 200
 
 <!-- p. 33 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 33 -->
 
 Les prévisions portant sur la période 2005-2012 prennent en compte les possibilités de départs anticipés en retraite dont bénéficient les fonctionnaires de ces corps (départs à partir de 50 ans dans certaines conditions).
 
@@ -1344,7 +1242,6 @@ Les prévisions d'entrées par catégorie pour le programme “ Police nationale
 
 <!-- p. 34 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 34 -->
 
 ##### Éléments salariaux
 
@@ -1398,7 +1295,6 @@ Le solde de ces effets GVT est donc de + 0,2 M€ (+0,06 %).
 
 <!-- p. 35 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 35 -->
 
 PYRAMIDE DES AGES DES FONCTIONNAIRES ACTIFS DE LA POLICE NATIONALE (au 1er janvier 2005)
 
@@ -1492,10 +1388,8 @@ Fonctionnaires des corps actifs de la Police nationale
 
 61
 
-##### Effectifs et activité des services
-
 <!-- tableau id=p035-t587 pages=35 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 |  | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action |
 | --- | --- | --- |
@@ -1514,7 +1408,6 @@ La prévision 2006 prolonge les tendances constatées au cours du 1er semestre 2
 
 <!-- p. 36 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 36 -->
 
 \1. la progression de l’action 4 “ Police des étrangers et sûreté des transports internationaux ” traduit la mobilisation des forces de police autour de la priorité gouvernementale en matière de police de l’immigration et en particulier de lutte contre l’immigration irrégulière.
 
@@ -1550,7 +1443,6 @@ Afin de définir les conditions d’accueil des SDIS sur l’infrastructure part
 
 <!-- p. 37 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 37 -->
 
 Le projet ACROPOL est porté par l’action 6 “ Commandement, ressources humaines et soutien ”. Il est doté en 2006 de 440 180 800 € en AE et de 117 896 00 € en CP. L’importance du montant des AE s’explique par la nécessité, étant donnée la nature pluriannuelle de l’engagement de l’Etat, d’ouvrir l’intégralité des AE du projet : le marché ayant été conclu en 2004 pour une durée de neuf ans, six annuités de redevances dues au prestataire doivent être inscrites au PLF 2006 en plus de l’annuité 2006, pour un montant de 330 258 000 €.
 
@@ -1599,7 +1491,6 @@ Opérationnel depuis fin 2001, le FNAEG centralise et compare les profils géné
 
 <!-- p. 38 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 38 -->
 
 Ces génotypes sont issus des analyses d’identification par empreintes génétiques réalisées par l’institut national de police scientifique (INPS), par la gendarmerie nationale et d’autres laboratoires publics (hôpitaux,…) ou privés.
 
@@ -1625,10 +1516,8 @@ Développé par la DAPN, le projet figure à l’action 6 “ Commandement, ress
 
 ##### Action n° 01 : Ordre public et protection de la souveraineté
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p038-t511 pages=38 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1650,7 +1539,6 @@ Les effectifs CRS, sécurité publique et préfecture de police figurent à titr
 
 <!-- p. 39 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 39 -->
 
 La fonction “ renseignement ” repose par convention sur la totalité des effectifs de la direction de la surveillance du territoire (DST), de la direction centrale des renseignements généraux (DCRG). A Paris et dans les départements de la Petite Couronne, la fonction “ renseignement ” est assurée par une partie des effectifs de la direction des renseignements généraux de la préfecture de police.
 
@@ -1708,7 +1596,6 @@ Ont été ajoutées à ce périmètre, qui correspond aux budgets globaux des se
 
 <!-- p. 40 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 40 -->
 
 ###### Fonction “ renseignement ”
 
@@ -1730,10 +1617,8 @@ Cette action fait l’objet de crédits d’investissement spécifiques pour le 
 
 ##### Action n° 02 : Sécurité et paix publiques
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p040-t471 pages=40 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1755,7 +1640,6 @@ Cette répartition indicative des effectifs est issue des données restituées p
 
 <!-- p. 41 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 41 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -1803,10 +1687,8 @@ La différence entre le coût moyen total par agent et les éléments de coûts 
 
 ##### Action n° 03 : Sécurité routière
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p041-t704 pages=41 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1816,7 +1698,6 @@ Crédits demandés pour 2006
 
 <!-- p. 42 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 42 -->
 
 ##### Ventilation des effectifs
 
@@ -1844,10 +1725,8 @@ Les ratios moyens de fonctionnement par agent sont ceux qui sont retracés dans 
 
 ##### Action n° 04 : Police des étrangers et sûreté des transports internationaux
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p042-t519 pages=42 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1865,7 +1744,6 @@ Cette répartition indicative des effectifs est issue des données restituées p
 
 <!-- p. 43 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 43 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -1925,7 +1803,6 @@ Dans le cadre du plan gouvernemental de mai 2005 et suite à la mise en place en
 
 <!-- p. 44 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 44 -->
 
 Au titre de la présente action 4, la dotation supplémentaire de 22,7 M€ est affectée :
 
@@ -1941,10 +1818,8 @@ Au titre de la présente action 4, la dotation supplémentaire de 22,7 M€ est 
 
 ##### Action n° 05 : Police judiciaire et concours à la justice
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p044-t252 pages=44 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -1976,7 +1851,6 @@ La fonction" investigation, enquêtes et recherches" a comme inducteur de coût 
 
 <!-- p. 45 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 45 -->
 
 Les coûts moyens retenus en 2006 pour les services de police judiciaire y compris la préfecture de police sur les principales lignes de dépenses sont de 6 112 € par agent.
 
@@ -2006,10 +1880,8 @@ La différence entre le coût moyen par agent et les éléments de coûts supra 
 
 ##### Action n° 06 : Commandement, ressources humaines et logistique
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p045-t430 pages=45 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -2041,7 +1913,6 @@ Par convention, figurent enfin les personnels placés dans une position statutai
 
 <!-- p. 46 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 46 -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -2085,7 +1956,6 @@ La fonction "soutien administratif et logistique" d'un montant de 175 798 291 �
 
 <!-- p. 47 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 47 -->
 
 - les dépenses de logistique hors programmes d'équipement LOPSI pour 25,22 M€ d’AE et de CP (masse d’habillement, équipement des élèves, renouvellement de l’ancienne tenue, logistique opérationnelle des grands événements, réserve nationale automobile, véhicules des BAC, transport des matériels,…) ;
 
@@ -2121,7 +1991,6 @@ Cette fonction est dotée en 2006 de 21 300 000 € d’AE et de CP.
 
 <!-- p. 48 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 48 -->
 
 L'inducteur de coût est le nombre de réservations opérées, soit 512, valorisé au coût unitaire moyen en 2005 qui s’établit à 41 601€.
 
@@ -2169,14 +2038,13 @@ Les crédits prévus en 2006 vont permettre de renforcer le système d'informati
 
 <!-- p. 49 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 49 -->
 
 ##### DÉPENSES D’IMMOBILIER
 
 La fonction "investissement immobilier" est dotée de 328 234 000 €  en AE et de 136 950 000 € en CP.
 
 <!-- tableau id=p049-t150 pages=49 -->
-La ventilation de ces crédits par finalité et retracée dans le tableau ci-dessous :
+- **Titre** : La ventilation de ces crédits par finalité et retracée dans le tableau ci-dessous :
 
 | En M€ | AE | CP | AE | CP |
 | --- | --- | --- | --- | --- |
@@ -2215,7 +2083,6 @@ La ligne des "subventions" est dotée de 23 945 059 € en AE et en CP.
 
 <!-- p. 50 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 50 -->
 
 Elle comprend les subventions réglementaires aux organisations syndicales de la police nationale pour un montant de 1 524 490 € et la contribution de l'État au budget spécial de la préfecture de police.
 
@@ -2229,10 +2096,8 @@ La contribution au budget spécial de la préfecture de police s'élève globale
 
 - 15 968 156 € au titre du forfait SGAP correspondant au remboursement des salaires des agents de la ville de Paris effectuant des missions au profit de la préfecture de police.
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p050-t257 pages=50 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
@@ -2240,21 +2105,18 @@ La contribution au budget spécial de la préfecture de police s'élève globale
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 342.920.000 |  | 157.275.000 | 185.645.000 |
 |  | Total pour le programme | 8.954.850.547 |  | 7.999.453.278 | 955.397.269 |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
 <!-- /tableau -->
 
 <!-- p. 51 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 51 -->
 
 ## Projet annuel de performances :
 
 ## Opérateurs
 
-#### Récapitulation des crédits destinés aux opérateurs de l’État
-
 <!-- tableau id=p051-t241 pages=51 -->
-Récapitulation des crédits destinés aux opérateurs de l’État
+- **Titre** : Récapitulation des crédits destinés aux opérateurs de l’État
 
 | Nature de la dépense | + | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2263,10 +2125,8 @@ Récapitulation des crédits destinés aux opérateurs de l’État
 |  | Totaux pour le programme |  |  | 1.824.339 | 1.824.339 | 7.407.662 | 7.407.662 |
 <!-- /tableau -->
 
-### Consolidation des emplois
-
 <!-- tableau id=p051-t419 pages=51 -->
-Consolidation des emplois
+- **Titre** : Consolidation des emplois
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -2297,16 +2157,13 @@ Elle peut également :
 
 <!-- p. 52 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 52 -->
 
 -exercer une mission d'information et de conseil juridiques auprès des services de police de sa compétence.
 
 L’ENSP fait partie de la mission “ sécurité ” et est rattachée à l’action “commandement, ressources humaines et logistique" du programme police nationale.
 
-#### Financements de l’État
-
 <!-- tableau id=p052-t165 pages=52 -->
-Financements de l’État
+- **Titre** : Financements de l’État
 
 | Action intéressée / nature de la dépense › Action n° 06 : | Exécution 2004 › Autorisations d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2333,7 +2190,7 @@ Budget prévisionnel 2005
 Les ressources propres de l'établissement progressent grâce au développement et l'organisation de formations payantes au profit d'organismes publics (La Poste, la SNCF), de collectivités territoriales pour la formation des élus, d'organismes internationaux comme Interpol, Europol, le Collège européen de police et l'Union Européenne.
 
 <!-- tableau id=p052-t514 pages=52 -->
-Dépenses de l’opérateur
+- **Titre** : Dépenses de l’opérateur
 
 | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- |
@@ -2342,10 +2199,8 @@ Dépenses de l’opérateur
 
 Les dépenses générales de fonctionnement ont été réduites ou contenues pour permettre la modernisation et la professionnalisation de la formation initiale, l'intégration du parcours obligatoire de formation continue, la rénovation et l'entretien du domaine immobilier, ainsi que le développement des investissements consacrés au réseau d'information et de communication.
 
-#### Consolidation des emplois de l’opérateur
-
 <!-- tableau id=p052-t646 pages=52 -->
-Consolidation des emplois de l’opérateur
+- **Titre** : Consolidation des emplois de l’opérateur
 
 |  | Exécution 2004 | Prévision 2005 | Prévision 2006 |
 | --- | --- | --- | --- |
@@ -2358,7 +2213,6 @@ Ce total, qui ne comprend pas les élèves commissaires, prend en compte les for
 
 <!-- p. 53 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 53 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -2454,12 +2308,9 @@ CONCOURS SPÉCIFIQUES ET ADMINISTRATION
 
 <!-- p. 54 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 54 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p054-t106 pages=54 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -2506,7 +2357,6 @@ Finalité recherchée : Optimiser l'emploi des ressources au bénéfice des miss
 
 <!-- p. 55 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 55 -->
 
 Activités concernées : gestion des ressources humaines, contacts avec les organisations syndicales, formation initiale et continue,
 
@@ -2580,7 +2430,6 @@ Sauf crédits spécifiques, les crédits du programme spécifique de soutien « 
 
 <!-- p. 56 -->
 <!-- entete-page: PLF 2006 Programme 176 : Police nationale -->
-<!-- pied-page: 56 -->
 
 Ces crédits de soutien sont répartis entre les cinq premières actions du programme Police nationale au prorata des effectifs relatifs de chacune de ces actions.
 
@@ -2590,7 +2439,6 @@ Après application du schéma et des règles de déversement analytique du progr
 
 <!-- p. 57 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
-<!-- pied-page: 57 -->
 
 # Programme 152 :
 
@@ -2598,16 +2446,13 @@ Après application du schéma et des règles de déversement analytique du progr
 
 <!-- p. 58 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
-<!-- pied-page: 58 -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
 #### Présentation par action et titre des crédits demandés pour 2006
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p058-t244 pages=58 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2619,10 +2464,8 @@ Autorisations d’engagement
 | Totaux |  | 5.847.368.061 | 553.394.106 | 359.806.000 | 6.760.568.167 | 4.083.581 |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p058-t413 pages=58 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2636,14 +2479,11 @@ Crédits de paiement
 
 <!-- p. 59 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
-<!-- pied-page: 59 -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
-#### Autorisations d’engagement
-
 <!-- tableau id=p059-t174 pages=59 -->
-Autorisations d’engagement
+- **Titre** : Autorisations d’engagement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -2655,10 +2495,8 @@ Autorisations d’engagement
 | Totaux | 5.487.048.320 | 549.797.579 | 166.888.025 | 6.203.733.924 |  |
 <!-- /tableau -->
 
-#### Crédits de paiement
-
 <!-- tableau id=p059-t343 pages=59 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 | Numéro et intitulé de l’action / sous-action | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
@@ -2672,12 +2510,9 @@ Crédits de paiement
 
 <!-- p. 60 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
-<!-- pied-page: 60 -->
-
-#### Présentation des crédits par titre et catégorie
 
 <!-- tableau id=p060-t131 pages=60 -->
-Présentation des crédits par titre et catégorie
+- **Titre** : Présentation des crédits par titre et catégorie
 
 |  | Autorisations d’engagement › Consommées | Autorisations d’engagement › Ouvertes en LFI | Autorisations d’engagement › Demandées | Crédits de paiement › Consommés | Crédits de paiement › Ouverts en LFI | Crédits de paiement › Demandés |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2698,14 +2533,12 @@ Présentation des crédits par titre et catégorie
 
 <!-- p. 61 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
-<!-- pied-page: 61 -->
 
 #### Évaluation des dépenses fiscales1
 
-#### Dépenses fiscales contribuant au programme sans que ce soit leur objet principal
-
-<!-- tableau id=p061-t180 pages=61 unite="(en millions d’euros)" -->
-Dépenses fiscales contribuant au programme sans que ce soit leur objet principal
+<!-- tableau id=p061-t180 pages=61 -->
+- **Titre** : Dépenses fiscales contribuant au programme sans que ce soit leur objet principal
+- **Unité** : (en millions d’euros)
 
 | Numéro et intitulé de la mesure | Résultat estimé pour 2004 | Évaluation pour 2005 | Évaluation pour 2006 |
 | --- | --- | --- | --- |
@@ -2717,14 +2550,11 @@ Dépenses fiscales contribuant au programme sans que ce soit leur objet principa
 
 <!-- p. 62 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
-<!-- pied-page: 62 -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
-#### Présentation par action des crédits demandés pour 2006
-
 <!-- tableau id=p062-t222 pages=62 -->
-Présentation par action des crédits demandés pour 2006
+- **Titre** : Présentation par action des crédits demandés pour 2006
 
 | Numéro et intitulé de l’action | Autorisations d'engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2750,7 +2580,6 @@ Action n°05 (1,80%)
 
 <!-- p. 63 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
-<!-- pied-page: 63 -->
 
 ### Présentation du programme
 
@@ -2786,7 +2615,6 @@ Ce programme est axé sur le cœur du métier de la gendarmerie à savoir « Vei
 
 <!-- p. 64 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
-<!-- pied-page: 64 -->
 
 programmation pour la sécurité intérieure du 29 août 2002 (LOPSI).
 
@@ -2798,10 +2626,8 @@ programmation pour la sécurité intérieure du 29 août 2002 (LOPSI).
 
 Le premier objectif OS1 est de réduire la délinquance globale.
 
-###### Indicateur n° 1 : Nombre de crimes et délits constatés
-
 <!-- tableau id=p064-t284 pages=64 -->
-Indicateur n° 1 : Nombre de crimes et délits constatés
+- **Titre** : Indicateur n° 1 : Nombre de crimes et délits constatés
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2813,10 +2639,8 @@ Indicateur associé : IS 11 = Nombre de crimes et délits constatés :
 
 L’indicateur permet de mesurer l’évolution du niveau de la délinquance globale constaté par la gendarmerie. Il traduit une des priorités gouvernementales en matière de lutte contre l’insécurité, le Ministère de l’intérieur et de l’aménagement du territoire (MIAT) ayant fixé une baisse de 20% de la délinquance sur la période 2002 à 2006. Il doit évoluer à la baisse.
 
-###### Indicateur n° 2 : Taux d’élucidation global
-
 <!-- tableau id=p064-t481 pages=64 -->
-Indicateur n° 2 : Taux d’élucidation global
+- **Titre** : Indicateur n° 2 : Taux d’élucidation global
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2831,10 +2655,8 @@ L’indicateur mesure l’évolution du niveau global d’élucidation de la gen
 
 Le deuxième objectif OS2 est de réduire la délinquance de voie publique .
 
-###### Indicateur n° 1 : Nombre de crimes et délits constatés en DVP
-
 <!-- tableau id=p064-t669 pages=64 -->
-Indicateur n° 1 : Nombre de crimes et délits constatés en DVP
+- **Titre** : Indicateur n° 1 : Nombre de crimes et délits constatés en DVP
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2844,7 +2666,6 @@ Indicateur n° 1 : Nombre de crimes et délits constatés en DVP
 
 <!-- p. 65 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
-<!-- pied-page: 65 -->
 
 Indicateur associé : IS2 = Nombre de crimes et délits constatés en DVP :
 
@@ -2856,10 +2677,8 @@ Depuis 2002, la lutte contre la délinquance de voie publique a permis de faire 
 
 Le troisième objectif OS3 est de réduire les Accidents-tués-blessés (ATB).
 
-###### Indicateur n° 1 : Nombre des accidents, des tués et des blessés (ATB)
-
 <!-- tableau id=p065-t254 pages=65 -->
-Indicateur n° 1 : Nombre des accidents, des tués et des blessés (ATB)
+- **Titre** : Indicateur n° 1 : Nombre des accidents, des tués et des blessés (ATB)
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2889,7 +2708,6 @@ L'action 1 correspond au pôle général « Ordre et sécurité publics » inté
 
 <!-- p. 66 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
-<!-- pied-page: 66 -->
 
 Elle est décomposée en deux axes et trois objectifs qui orientent l’organisation de la gendarmerie sur le plan territorial et dans certains milieux spécialisés. Elle correspond principalement à l’action de la gendarmerie mobile (GM, y compris la Garde républicaine) (1er objectif) et à celle de la gendarmerie départementale (GD) en matière de sécurité publique (2ème et 3ème objectifs).
 
@@ -2925,12 +2743,9 @@ Choix des indicateurs : traduire l’efficacité de l’activité de la gendarme
 
 <!-- p. 67 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
-<!-- pied-page: 67 -->
-
-###### Indicateur n° 1 : Evolution de l’efficacité de la surveillance générale sur la délinquance de voie publique (DVP)
 
 <!-- tableau id=p067-t097 pages=67 -->
-Indicateur n° 1 : Evolution de l’efficacité de la surveillance générale sur la délinquance de voie publique (DVP)
+- **Titre** : Indicateur n° 1 : Evolution de l’efficacité de la surveillance générale sur la délinquance de voie publique (DVP)
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision entre 1,02 | 2006 › Cible entre 1,02 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2953,10 +2768,8 @@ L’indicateur est supérieur à un pour que l’action de la surveillance gén�
 
 * Dénominateur : rapport du nombre de faits constatés annuels des index de l'agrégat "délinquance de voie publique" (DVP) de l'année A sur celui de l'année A – 1.
 
-###### Indicateur n° 2 : Taux de criminalité de voie publique
-
 <!-- tableau id=p067-t440 pages=67 -->
-Indicateur n° 2 : Taux de criminalité de voie publique
+- **Titre** : Indicateur n° 2 : Taux de criminalité de voie publique
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision entre 16,76 | 2006 › Cible entre 16,76 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2979,12 +2792,9 @@ Choix des indicateurs : mesurer la réponse apportée par la gendarmerie sur le 
 
 <!-- p. 68 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
-<!-- pied-page: 68 -->
-
-###### Indicateur n° 1 : Taux d’interventions réalisées dans un délai supérieur à 2 fois le délai moyen
 
 <!-- tableau id=p068-t097 pages=68 -->
-Indicateur n° 1 : Taux d’interventions réalisées dans un délai supérieur à 2 fois le délai moyen
+- **Titre** : Indicateur n° 1 : Taux d’interventions réalisées dans un délai supérieur à 2 fois le délai moyen
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3000,10 +2810,8 @@ Cet indicateur mesure le temps d’intervention moyen entre le moment où les se
 
 -mode de calcul : cet indicateur s’obtient par le calcul du pourcentage des interventions effectuées dans un délai supérieur à 30 minutes (par rapport à la totalité des interventions).
 
-###### Indicateur n° 2 : Part de l’activité réalisée à l’extérieur des locaux de l’unité
-
 <!-- tableau id=p068-t330 pages=68 -->
-Indicateur n° 2 : Part de l’activité réalisée à l’extérieur des locaux de l’unité
+- **Titre** : Indicateur n° 2 : Part de l’activité réalisée à l’extérieur des locaux de l’unité
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision entre 63,50 | 2006 › Cible entre 63,50 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3026,10 +2834,8 @@ Choix de l’objectif : cet objectif rend compte de l’action de la gendarmerie
 
 Choix des indicateurs : retracer l’activité de la gendarmerie mobile dans sa mission première de maintien de l’ordre d’une part, et de sécurité générale en complément de l’activité des unités territoriales d’autre part.
 
-###### Indicateur n° 1 : Nombre moyen annuel de jours de déplacement par escadron de gendarmerie mobile (EGM)
-
 <!-- tableau id=p068-t686 pages=68 -->
-Indicateur n° 1 : Nombre moyen annuel de jours de déplacement par escadron de gendarmerie mobile (EGM)
+- **Titre** : Indicateur n° 1 : Nombre moyen annuel de jours de déplacement par escadron de gendarmerie mobile (EGM)
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3040,7 +2846,6 @@ Cet indicateur permet de mesurer l’évolution dans le temps de la charge des e
 
 <!-- p. 69 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
-<!-- pied-page: 69 -->
 
 Cet indicateur est maintenu pour le PAP 2006 mais un indicateur de disponibilité, analogue à celui de la police, pourrait être calculable pour le PAP 2007.
 
@@ -3052,10 +2857,8 @@ Cet indicateur est maintenu pour le PAP 2006 mais un indicateur de disponibilit�
 
 - les prévisions relatives à cet indicateur sont délicates en raison du caractère généralement imprévisible de l’activité de la gendarmerie mobile.
 
-###### Indicateur n° 2 : Taux d’emploi des EGM en ordre public
-
 <!-- tableau id=p069-t235 pages=69 -->
-Indicateur n° 2 : Taux d’emploi des EGM en ordre public
+- **Titre** : Indicateur n° 2 : Taux d’emploi des EGM en ordre public
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3072,10 +2875,8 @@ Cet indicateur permet de mesurer le taux d’emploi des escadrons de gendarmerie
 
 - les prévisions relatives à cet indicateur sont délicates en raison du caractère généralement imprévisible de l’activité de la gendarmerie mobile.
 
-###### Indicateur n° 3 : Taux d’emploi des EGM en sécurité générale
-
 <!-- tableau id=p069-t472 pages=69 -->
-Indicateur n° 3 : Taux d’emploi des EGM en sécurité générale
+- **Titre** : Indicateur n° 3 : Taux d’emploi des EGM en sécurité générale
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3094,7 +2895,6 @@ Ces deux indicateurs sont à lire conjointement. L’objectif est de renforcer l
 
 <!-- p. 70 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
-<!-- pied-page: 70 -->
 
 ##### Action n° 02 : Sécurité routière
 
@@ -3136,10 +2936,8 @@ Il s’agit de traduire la priorité donnée par le Gouvernement à la lutte con
 
 Choix des indicateurs : mesure l’efficacité des politiques de prévention et de répression.
 
-###### Indicateur n° 1 : Taux de dépistage positif d’alcoolémie
-
 <!-- tableau id=p070-t694 pages=70 -->
-Indicateur n° 1 : Taux de dépistage positif d’alcoolémie
+- **Titre** : Indicateur n° 1 : Taux de dépistage positif d’alcoolémie
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3150,7 +2948,6 @@ Cet indicateur permet de mesurer la part des contrôles positifs, c’est-à-dir
 
 <!-- p. 71 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
-<!-- pied-page: 71 -->
 
 Dans un premier temps, l’indicateur devra évoluer à la hausse afin de rendre compte de l’efficience des ciblages. Ultérieurement, la diminution du nombre des infractions constatées reflètera, à travers l’évolution du comportement des usagers, l’efficacité de la politique suivie.
 
@@ -3162,10 +2959,8 @@ Dans un premier temps, l’indicateur devra évoluer à la hausse afin de rendre
 
 Cette valeur doit être mise en perspective avec l’importance du réseau routier couvert par la gendarmerie (environ 95% du réseau routier national).
 
-###### Indicateur n° 2 : Taux de dépistage positif de produits stupéfiants
-
 <!-- tableau id=p071-t251 pages=71 -->
-Indicateur n° 2 : Taux de dépistage positif de produits stupéfiants
+- **Titre** : Indicateur n° 2 : Taux de dépistage positif de produits stupéfiants
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3180,10 +2975,8 @@ Cet indicateur permet de mesurer la part des contrôles positifs, c’est-à-dir
 
 - mode de calcul : cet indicateur s’obtient en divisant le nombre de contrôles positifs de stupéfiants par le nombre de contrôle total.
 
-###### Indicateur n° 3 : Nombre d’infractions vitesse par heure de fonctionnement des systèmes embarqués de contrôle automatisé
-
 <!-- tableau id=p071-t466 pages=71 -->
-Indicateur n° 3 : Nombre d’infractions vitesse par heure de fonctionnement des systèmes embarqués de contrôle automatisé
+- **Titre** : Indicateur n° 3 : Nombre d’infractions vitesse par heure de fonctionnement des systèmes embarqués de contrôle automatisé
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3198,10 +2991,8 @@ Cet indicateur permet de mesurer, sur une année donnée et en tendance sur plus
 
 - mode de calcul : cet indicateur s’obtient en divisant le nombre d’infractions vitesse relevées par les radars embarqués du système de contrôle automatisé par le nombre d’heures de fonctionnement de ces mêmes radars.
 
-###### Indicateur n° 4 : Nombre d’infractions vitesse relevées hors contrôle automatisé par heure-personnel de contrôle
-
 <!-- tableau id=p071-t686 pages=71 -->
-Indicateur n° 4 : Nombre d’infractions vitesse relevées hors contrôle automatisé par heure-personnel de contrôle
+- **Titre** : Indicateur n° 4 : Nombre d’infractions vitesse relevées hors contrôle automatisé par heure-personnel de contrôle
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3212,7 +3003,6 @@ Indicateur n° 4 : Nombre d’infractions vitesse relevées hors contrôle autom
 
 <!-- p. 72 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
-<!-- pied-page: 72 -->
 
 notion d'heures gendarmes rend compte de la réalité de l'engagement de la gendarmerie en matière de sécurité routière. Il doit évoluer à la hausse dans un premier temps.
 
@@ -3256,7 +3046,6 @@ Elle permet donc d’avoir une bonne connaissance de la criminalité constatée 
 
 <!-- p. 73 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
-<!-- pied-page: 73 -->
 
 <!-- tableau id=p073-t078 pages=73 -->
 |  |
@@ -3267,10 +3056,8 @@ Elle permet donc d’avoir une bonne connaissance de la criminalité constatée 
 
 Choix des indicateurs : évaluation de la performance en matière d’élucidation.
 
-###### Indicateur n° 1 : Taux d’élucidation détaillé pour chacune des 4 grandes catégories de la délinquance
-
 <!-- tableau id=p073-t257 pages=73 -->
-Indicateur n° 1 : Taux d’élucidation détaillé pour chacune des 4 grandes catégories de la délinquance
+- **Titre** : Indicateur n° 1 : Taux d’élucidation détaillé pour chacune des 4 grandes catégories de la délinquance
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3296,10 +3083,8 @@ Les autres infractions c’est-à-dire celles à la législation sur les stupéf
 
 - mode de calcul : cet indicateur s’obtient en divisant le nombre de faits élucidés par le nombre de faits constatés x 100.
 
-###### Indicateur n° 2 : Taux d’élucidation de la délinquance de voie publique
-
 <!-- tableau id=p073-t609 pages=73 -->
-Indicateur n° 2 : Taux d’élucidation de la délinquance de voie publique
+- **Titre** : Indicateur n° 2 : Taux d’élucidation de la délinquance de voie publique
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3316,7 +3101,6 @@ Cet indicateur mesure le taux d’élucidation des crimes et délits constatés 
 
 <!-- p. 74 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
-<!-- pied-page: 74 -->
 
 ##### Action n° 04 : Commandement, ressources humaines et logistique
 
@@ -3346,12 +3130,9 @@ Choix des indicateurs : Ces indicateurs visent à mesurer l’atteinte des objec
 
 <!-- p. 75 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
-<!-- pied-page: 75 -->
-
-###### Indicateur n° 1 : Pourcentage de réalisation des objectifs de formation collective fixés par la LPM
 
 <!-- tableau id=p075-t097 pages=75 -->
-Indicateur n° 1 : Pourcentage de réalisation des objectifs de formation collective fixés par la LPM
+- **Titre** : Indicateur n° 1 : Pourcentage de réalisation des objectifs de formation collective fixés par la LPM
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3367,10 +3148,8 @@ Cet indicateur traduit le niveau de préparation des unités au regard des objec
 
 - mode de calcul : cet indicateur s’obtient, pour chaque subdivision d’arme, en divisant le nombre de jour de formation réellement effectué par le nombre de jours fixé comme objectif par la LPM, et en multipliant le résultat obtenu par 100.
 
-###### Indicateur n° 2 : Taux de disponibilité des véhicules
-
 <!-- tableau id=p075-t330 pages=75 -->
-Indicateur n° 2 : Taux de disponibilité des véhicules
+- **Titre** : Indicateur n° 2 : Taux de disponibilité des véhicules
 
 |  | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3403,7 +3182,6 @@ L’action de la gendarmerie dans les opérations de maintien de la paix s’ins
 
 <!-- p. 76 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
-<!-- pied-page: 76 -->
 
 S’agissant de l’exercice des missions de police, la gendarmerie est en mesure de mettre en œuvre prioritairement des capacités de substitution des polices locales dans des domaines aussi variés que la sécurité générale, le maintien de l’ordre public, la lutte contre la criminalité organisée et le contre-terrorisme notamment. En outre, la mise en œuvre de missions de contrôle, de conseil, d’inspection et de formation de forces de police en état de reconstruction est activement favorisée. L’ensemble de ces missions est conduit selon les standards ONU, repris par l’UE ou l’OSCE. La Force de gendarmerie européenne (FGE) va développer, par ses capacités de réactivité et d’adaptation au théâtre, l’ensemble des missions de police quelle que soit la chaîne de commandement désignée.
 
@@ -3417,10 +3195,8 @@ Les objectifs permettent de marquer la spécificité de la gendarmerie nationale
 
 Choix de l’objectif : rend compte de la protection par la gendarmerie des intérêts français. Elle participe à ce titre à la mise en oeuvre de la fonction dissuasion au sens de l’une des quatre fonctions stratégiques définies par le Livre blanc de 1994.
 
-###### Indicateur n° 1 : Part de l’activité consacrée aux missions militaires de protection et de contrôle
-
 <!-- tableau id=p076-t428 pages=76 -->
-Indicateur n° 1 : Part de l’activité consacrée  aux missions militaires de protection et de contrôle
+- **Titre** : Indicateur n° 1 : Part de l’activité consacrée  aux missions militaires de protection et de contrôle
 
 | Unités › Heures- | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision › < ou = 203 | 2006 › Prévision › < ou = 203 | 2006 › Cible › < ou = 203 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3453,16 +3229,13 @@ Cet indicateur concerne la part d’activité (en heures-gendarme) consacrée à
 
 <!-- p. 77 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
-<!-- pied-page: 77 -->
 
 ###### Objectif n° 11 (du point de vue du citoyen) : Contribuer à l’action civile et militaire de la France à l’étranger.
 
 Choix de l’objectif : calculer la contribution de la gendarmerie aux missions hors du territoire métropolitain.
 
-###### Indicateur n° 1 : Nombre de jours-gendarmes projetés en Opex (dont Force de gendarmerie européenne et Force de police européenne)
-
 <!-- tableau id=p077-t181 pages=77 -->
-Indicateur n° 1 : Nombre de jours-gendarmes projetés en Opex (dont Force de gendarmerie européenne et Force de police européenne)
+- **Titre** : Indicateur n° 1 : Nombre de jours-gendarmes projetés en Opex (dont Force de gendarmerie européenne et Force de police européenne)
 
 | Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2006 › Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3481,16 +3254,13 @@ Cet indicateur permet un suivi des moyens humains de la gendarmerie participant 
 
 <!-- p. 78 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
-<!-- pied-page: 78 -->
 
 ## Projet annuel de performances :
 
 ## Justification des crédits
 
-### Éléments transversaux au programme
-
 <!-- tableau id=p078-t240 pages=78 -->
-Éléments transversaux au programme
+- **Titre** : Éléments transversaux au programme
 
 |  | N° et intitulé de l’action / sous-action | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3506,10 +3276,8 @@ Cet indicateur permet un suivi des moyens humains de la gendarmerie participant 
 
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
-#### Emplois exprimés en ETPT et répartis par catégorie
-
 <!-- tableau id=p078-t483 pages=78 -->
-Emplois exprimés en ETPT et répartis par catégorie
+- **Titre** : Emplois exprimés en ETPT et répartis par catégorie
 
 | Catégorie d’emplois | + | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 |  | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3522,12 +3290,11 @@ Emplois exprimés en ETPT et répartis par catégorie
 | Volontaires |  |  | 14.784 | 14.650 |  | -134 |  | 342.871.725 |
 |  | Total |  | 100.025 | 100.691 |  | \+666 |  | 5.748.497.047 |
 
-* L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
+- **Note** : * L'année 2006 constituant la première année de décompte des emplois en ETPT par programme, la colonne 2005 retrace l'incidence sur la gestion 2006 des agents présents en 2005 avant impact des mesures propres à l'année 2006.
 <!-- /tableau -->
 
 <!-- p. 79 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
-<!-- pied-page: 79 -->
 
 ##### Éléments sur les effets de structure
 
@@ -3575,7 +3342,6 @@ Les prévisions de sorties comprennent à la fois les départs définitifs (retr
 
 <!-- p. 80 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
-<!-- pied-page: 80 -->
 
 ###### 3. Glissement vieillesse technicité (GVT)
 
@@ -3633,7 +3399,6 @@ TMD : Technicien du ministère de la défense TSEF : Technicien supérieur d'ét
 
 <!-- p. 81 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
-<!-- pied-page: 81 -->
 
 ###### Répartition des emplois par catégorie
 
@@ -3659,14 +3424,13 @@ Pour ce programme, les flux d'entrées civils et militaires sont évalués à 9 
 
 <!-- p. 82 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
-<!-- pied-page: 82 -->
 
 ##### Éléments salariaux
 
 ###### Détail des mesures générales
 
 <!-- tableau id=p082-t148 pages=82 -->
-Les principales mesures générales affectant le programme se décomposent comme suit :
+- **Titre** : Les principales mesures générales affectant le programme se décomposent comme suit :
 
 | Mesures générales | Montant › (en millions d'euros ) |
 | --- | --- |
@@ -3687,7 +3451,7 @@ Les principales mesures générales affectant le programme se décomposent comme
 ###### Principales mesures catégorielles
 
 <!-- tableau id=p082-t551 pages=82 -->
--Les mesures statutaires Les principales mesures catégorielles relatives aux statuts qui affectent le programme se décomposent comme suit :
+- **Titre** : -Les mesures statutaires Les principales mesures catégorielles relatives aux statuts qui affectent le programme se décomposent comme suit :
 
 | Mesures catégorielles relatives au statut | Montant (en milliers euros) |
 | --- | --- |
@@ -3696,10 +3460,9 @@ Les principales mesures générales affectant le programme se décomposent comme
 
 <!-- p. 83 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
-<!-- pied-page: 83 -->
 
 <!-- tableau id=p083-t119 pages=83 -->
--Les mesures indemnitaires Les principales mesures catégorielles relatives au régime indemnitaire qui affectent le programme se décomposent comme suit  :
+- **Titre** : -Les mesures indemnitaires Les principales mesures catégorielles relatives au régime indemnitaire qui affectent le programme se décomposent comme suit  :
 
 | Mesures catégorielles relatives aux régimes indemnitaires › Personnel civil dont Revalorisation de l'indemnité forfaitaire pour travaux supplémentaires (IFTS) et de la prime de rendement des agents de catégorie A et B d'administration centrale Revalorisation de l'indemnité forfaitaire pour travaux supplémentaires (IFTS) des services déconcentrés Revalorisation de l'indemnité d'administration et de technicité (IAT) d'administration centrale Personnel militaire dont Revalorisation de l'ICM au taux non logé Deuxième tranche mesures défense associées (PAGRE) Prime de résultats D’autres mesures catégorielles pourront être mises en œuvre en 2006 en fonction des disponibilités budgétaires | Montant (en milliers d' euros) › 104 5 251 |  | Montant (en milliers d' euros) › 104 5 251 |
 | --- | --- | --- | --- |
@@ -3708,10 +3471,8 @@ Les principales mesures générales affectant le programme se décomposent comme
 
 Total des mesures 21 014
 
-##### Effectifs et activité des services
-
 <!-- tableau id=p083-t431 pages=83 -->
-Effectifs et activité des services
+- **Titre** : Effectifs et activité des services
 
 |  | Répartition des emplois par action / sous-action | Répartition des emplois par action / sous-action |
 | --- | --- | --- |
@@ -3733,7 +3494,6 @@ L'action n° 04 "commandement, ressources humaines et logistique" retrace la fon
 
 <!-- p. 84 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
-<!-- pied-page: 84 -->
 
 L'action n° 05 "exercice des missions militaires" concerne les activités des officiers et sous-officiers de gendarmerie exercées pour le renforcement de la sécurité de certaines représentations diplomatiques ou, plus largement, par la participation à des opérations de gestion de crise sous commandement militaire ou dans le cadre de missions de police civile.
 
@@ -3765,7 +3525,7 @@ Ce programme comprend les crédits suivants ouverts au titre de la loi de progra
 <!-- /tableau -->
 
 <!-- tableau id=p084-t482 pages=84 -->
-Crédits de paiement
+- **Titre** : Crédits de paiement
 
 |  | Titre 2 | Titre 3 | Titre 5 | Titre 6 | TOTAL |
 | --- | --- | --- | --- | --- | --- |
@@ -3777,10 +3537,8 @@ Crédits de paiement
 
 ##### Action n° 01 : Ordre et sécurité publics
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p084-t675 pages=84 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3790,14 +3548,11 @@ Crédits demandés pour 2006
 
 <!-- p. 85 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
-<!-- pied-page: 85 -->
 
 ##### Action n° 02 : Sécurité routière
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p085-t147 pages=85 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3807,10 +3562,8 @@ Crédits demandés pour 2006
 
 ##### Action n° 03 : Police judiciaire et concours à la justice
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p085-t268 pages=85 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3820,10 +3573,8 @@ Crédits demandés pour 2006
 
 ##### Action n° 04 : Commandement, ressources humaines et logistique
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p085-t389 pages=85 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -3859,7 +3610,6 @@ Le parc immobilier de la gendarmerie se distingue de celui des autres administra
 
 <!-- p. 86 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
-<!-- pied-page: 86 -->
 
 - et de la dispersion de ses unités sur le territoire (principe d'une brigade par canton).
 
@@ -3905,7 +3655,6 @@ En 2004, environ 15 700 mutations ont été réalisées. La DGGN cherche à réa
 
 <!-- p. 87 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
-<!-- pied-page: 87 -->
 
 ###### 3. Dépenses liées à l'activité
 
@@ -3957,7 +3706,6 @@ Outres les besoins courants, la part prépondérante des fournitures est liée a
 
 <!-- p. 88 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
-<!-- pied-page: 88 -->
 
 ###### Les frais de correspondance :
 
@@ -4007,7 +3755,6 @@ La LOPSI permet la poursuite des programmes d'amélioration capacitaire par l'ac
 
 <!-- p. 89 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
-<!-- pied-page: 89 -->
 
 ###### L'informatique opérationnelle
 
@@ -4043,10 +3790,8 @@ L'opération prévue par la LOPSI consiste à remplacer progressivement les 155 
 
 Les montants d’AE et de CP 2006 ne tiennent pas compte des reports d’AP et de CP 2005, qui interviendront en début de gestion 2006.
 
-##### Coûts synthétiques
-
 <!-- tableau id=p089-t573 pages=89-90 -->
-Coûts synthétiques
+- **Titre** : Coûts synthétiques
 
 | Type de prestation | Prévisions 2006 | Coût unitaire |
 | --- | --- | --- |
@@ -4065,7 +3810,6 @@ Coûts synthétiques
 
 <!-- p. 90 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
-<!-- pied-page: 90 -->
 
 <!-- tableau id=p090-t403 pages=90-91 -->
 | Type de dépense | Prévisions 2006 | Coût unitaire |
@@ -4088,14 +3832,11 @@ Coûts synthétiques
 
 <!-- p. 91 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
-<!-- pied-page: 91 -->
 
 ##### Action n° 05 : Exercice des missions militaires
 
-###### Crédits demandés pour 2006
-
 <!-- tableau id=p091-t214 pages=91 -->
-Crédits demandés pour 2006
+- **Titre** : Crédits demandés pour 2006
 
 |  | Hors titre 2 | Total |
 | --- | --- | --- |
@@ -4103,10 +3844,8 @@ Crédits demandés pour 2006
 | Crédits de paiement | 0 | 121.394.876 |
 <!-- /tableau -->
 
-### Échéancier des crédits de paiement associés aux autorisations d’engagement
-
 <!-- tableau id=p091-t336 pages=91 -->
-Échéancier des crédits de paiement associés aux autorisations d’engagement
+- **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
 
 |  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4114,14 +3853,12 @@ Crédits demandés pour 2006
 | › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | n.d.** n.d.** |  |  |
 |  | Total pour le programme |  | n.d.** |  | 6.669.009.167 | n.d.** |
 
-* Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
-
-** Estimation non déterminée au moment de la mise sous presse de cette annexe.
+- **Note** : * Estimation réalisée sur la base de la nomenclature de l’ordonnance organique de 1959.
+- **Note** : ** Estimation non déterminée au moment de la mise sous presse de cette annexe.
 <!-- /tableau -->
 
 <!-- p. 92 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
-<!-- pied-page: 92 -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -4153,12 +3890,9 @@ Exercice des missions militaires
 
 <!-- p. 93 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
-<!-- pied-page: 93 -->
-
-##### Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 <!-- tableau id=p093-t136 pages=93 -->
-Présentation des crédits de paiement concourant à la mise en œuvre de la politique
+- **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
 | Intitulé de l’action | + | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- |
@@ -4227,7 +3961,6 @@ La ventilation sur les autres actions du programme a été faite au prorata des 
 
 <!-- p. 94 -->
 <!-- entete-page: PLF 2006 Programme 152 : Gendarmerie nationale -->
-<!-- pied-page: 94 -->
 
 o reçues du programme de soutien.
 

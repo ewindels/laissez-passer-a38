@@ -32,7 +32,6 @@ errata: []
 ##### Juin 2025
 
 <!-- p. 3 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Sommaire
 
@@ -66,7 +65,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- sommaire -->
 - II - Un contrôle de l’État limité, une surveillance exercée pour l’essentiel par des organismes de certification — p. 57
@@ -81,7 +79,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Procédures et méthodes
 
@@ -101,7 +98,6 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le présent rapport est issu d’une enquête conduite sur le fondement de l’article L.143 6 du code des juridictions financières qui permet à la Cour de mener des enquêtes thématiques.
 
@@ -116,7 +112,6 @@ Des professionnels de l’immobilier et du bâtiment comme le conseil supérieur
 Des associations et des experts ont été auditionnés comme l’Institut national de la consommation (INC), l’association UFC – Que choisir, la fédération solidaire pour l’habitat (Soliha), l’association Consommation, logement et cadre de vie (CLCV), LSN Assurance ainsi que d’autres acteurs publics (direction générale des entreprises, service du traitement du renseignement et de l’action contre les circuits financiers clandestins, centre scientifique et technique du bâtiment). Ces nombreux échanges ont dans certains cas été complétés par l’envoi de questionnaires.
 
 <!-- p. 7 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 PROCÉDURES ET MÉTHODES
 
@@ -131,7 +126,6 @@ Les rapports publics de la Cour des comptes sont accessibles en ligne sur le sit
 Ils sont diffusés également par La Documentation française.
 
 <!-- p. 9 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Synthèse
 
@@ -149,7 +143,6 @@ Outre des clarifications nécessaires, voire quelques ajustements à apporter po
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Des efforts de fiabilisation du diagnostic de performance
 
@@ -164,7 +157,6 @@ Les conditions dans lesquelles ces mesures ou observations sont faites peuvent t
 En réponse à ces difficultés, l’État a mis en œuvre plusieurs actions de fiabilisation du DPE, dont, depuis le 1er juillet 2024, un renforcement significatif des exigences de compétences des diagnostiqueurs, passant par une augmentation du volume des formations et du niveau requis aux examens. Un travail d’harmonisation des pratiques professionnelles est également en cours et devrait aboutir en 2026. S’il est trop tôt pour évaluer l’impact de ces mesures, elles devraient permettre de renforcer la confiance des particuliers dans le dispositif, ainsi que celle des assureurs de la filière. Une réflexion est par ailleurs en cours sur la mise en place de parcours de formation supérieure adaptés à ces nouveaux métiers et sanctionnés par des diplômes d’État.
 
 <!-- p. 11 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SYNTHÈSE
 
@@ -186,7 +178,6 @@ Ce système de certification, dont la philosophie repose sur une logique d’am�
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### La nécessité de garantir l’impartialité des professionnels
 
@@ -201,7 +192,6 @@ Une régulation accrue de la part de l’État devrait être envisagée favorabl
 Le plan d’action annoncé le 19 mars 2025 par la ministre chargée du logement s’inscrit à cet égard dans la continuité des constats et des recommandations formulées par la Cour sur le besoin de renforcement de la prévention des risques d’irrégularités.
 
 <!-- p. 13 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Récapitulatif des recommandations
 
@@ -218,7 +208,6 @@ Le plan d’action annoncé le 19 mars 2025 par la ministre chargée du logement
 \6. Garantir une stricte séparation de l’exercice des missions de formation initiale et de certification avant fin 2026 (ministère de la transition écologique de la biodiversité, de la forêt, de la mer et de la pêche).
 
 <!-- p. 15 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Introduction
 
@@ -232,7 +221,6 @@ Le DPE a ainsi connu une massification rapide ces dernières années, passant de
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Cette expansion s’inscrit dans un contexte où la capacité du DPE à prendre en compte les spécificités de certains logements (comme les petites surfaces ou les bâtis anciens) a fait l’objet de critiques, et où des interrogations ont été émises, relayées par la sphère médiatique, sur la qualité hétérogène des prestations réalisées par les professionnels. Le calendrier ambitieux de rénovation impliqué par l’interdiction de location des « passoires énergétiques » (logements classés F et G) soulève également des inquiétudes quant à ses conséquences sur le marché immobilier, alors que la rénovation énergétique des logements stagne voire recule sur la période récente.
 
@@ -243,7 +231,6 @@ Le contrôle porte sur les exercices 2021 (année d’entrée en vigueur de la n
 Après avoir rappelé les réformes récentes du DPE et le manque d’anticipation de certaines de ses conséquences (chapitre I), le rapport présente les efforts de fiabilisation menés (chapitre II) et relève les insuffisances persistantes en matière de contrôle (chapitre III).
 
 <!-- p. 17 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 INTRODUCTION
 
@@ -254,7 +241,6 @@ INTRODUCTION
 Source : Cour des comptes d’après les données de la Direction de l'habitat, de l'urbanisme et des paysages (DHUP), de l’Ademe, du service des données et études statistiques (SDES) au CGDD et de l’Observatoire des entreprises de diagnostic immobilier (IDEAL Conseils). Sont inclus tous les types de logements (résidences principales, secondaires et logements vacants).
 
 <!-- p. 19 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre I
 
@@ -270,7 +256,6 @@ Le DPE a été renforcé en 2021, devenant pleinement opposable et adossé à un
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Un socle normatif en évolution constante3
 
@@ -285,7 +270,6 @@ Le champ règlementaire du DPE n’a quant à lui cessé de s’enrichir depuis 
 [^3]: 3 Cf. Annexe n° 1.
 
 <!-- p. 21 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE DPE, UN OUTIL RENFORCÉ EN 2021, DES DIFFICULTÉS DE MISE EN ŒUVRE INSUFFISAMMENT ANTICIPÉES
 
@@ -311,7 +295,6 @@ Aujourd’hui, le DPE est un document synthétique d'information qui comprend le
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Que signifie le classement d’un logement en G, F ou E ?
 
@@ -336,7 +319,6 @@ Conformément à l’article L. 271-4 du CCH, le DPE est obligatoire pour toute 
 [^5]: 5 Le CCH précise que c’est au plus tard annexé à l’acte définitif de vente mais la pratique notariale ainsi que les règles de droit commun du droit de la consommation préconisent une bonne information sur la « chose » en amont, c’est-à-dire après la première visite du bien.
 
 <!-- p. 23 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE DPE, UN OUTIL RENFORCÉ EN 2021, DES DIFFICULTÉS DE MISE EN ŒUVRE INSUFFISAMMENT ANTICIPÉES
 
@@ -366,7 +348,6 @@ Enfin, sur le fondement de la notion de « logement décent » devant respecter 
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - L’interdiction de mise en location : il ne s’agit pas d’une impossibilité administrative de louer assortie d’un mode de sanction spécifique qui entrainerait la rupture mécanique du lien juridique avec le locataire ou la nullité automatique du bail. Pour autant, si la validité du contrat de location en cours n’est pas remise en cause, sauf en cas de non-décence du logement, le bailleur s’expose non seulement, le cas échéant, à la conservation par l’organisme payeur de l’allocation de logement mais il peut aussi être contraint par le juge, sur initiative du locataire, à la réalisation des travaux de rénovation, et/ou à la réduction ou suspension du loyer et à l’indemnisation du préjudice du locataire.
 
@@ -385,7 +366,6 @@ La DHUP, qui a conçu le dispositif, a souhaité mettre en place un outil à voc
 [^7]: 7 Loi du 6 juillet 1989 précitée.
 
 <!-- p. 25 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE DPE, UN OUTIL RENFORCÉ EN 2021, DES DIFFICULTÉS DE MISE EN ŒUVRE INSUFFISAMMENT ANTICIPÉES
 
@@ -403,7 +383,6 @@ D’un simple objet réglementaire technique à vocation informative, le DPE s�
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## II - Des difficultés de mise en œuvre du DPE par les particuliers insuffisamment anticipées
 
@@ -422,7 +401,6 @@ Les différentes échéances liées à la décence énergétique ont suscité de
 [^10]: 10 https://www.ecologie.gouv.fr/politiques-publiques/interdiction-location-gel-loyers-passoires-energetiques
 
 <!-- p. 27 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE DPE, UN OUTIL RENFORCÉ EN 2021, DES DIFFICULTÉS DE MISE EN ŒUVRE INSUFFISAMMENT ANTICIPÉES
 
@@ -442,7 +420,6 @@ Par ailleurs, l’arrêté du 25 mars 2024 modifiant les seuils des étiquettes 
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### B - Une articulation avec d’autres réglementations
 
@@ -457,7 +434,6 @@ Plusieurs professionnels de l’immobilier auditionnés préconisent, dans ces c
 [^13]: 13 À titre d’illustration, un logement de dernier étage peu performant en termes d’isolation de plafond, ne pourra procéder par geste individuel mais par une isolation de la toiture collective de l’immeuble ou/et de façade. 14 L’Anil a réalisé une étude sur les freins à la rénovation énergétique en mettant en évidence les contraintes rencontrées par les bailleurs pour réaliser les travaux de rénovation, à travers l’administration d’un questionnaire auprès de 3 700 ménages. Les deux-tiers des copropriétaires sondés déclarent qu’aucune action n’a été réellement enclenchée. Seuls 8 % précisent avoir atteint le stade du vote de réalisation des travaux (mai à juillet 2023). 15 Une proposition de loi n° 546 de l’Assemblée nationale, dite « transpartisane » avait été déposée dans ce sens en novembre 2024 par les députés B. Marchive, I. Echaniz et B. Vallaud, visant « à prévenir les litiges relatifs aux obligations de décence énergétique et à sécuriser leur application en copropriété », préconisant d’alléger le dispositif de 2021, notamment dans les copropriétés. Elle a été retirée par les rapporteurs en raison du rejet de l’article principal sur l’assouplissement de l’interdiction de mise en location des biens notés G au DPE.
 
 <!-- p. 29 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE DPE, UN OUTIL RENFORCÉ EN 2021, DES DIFFICULTÉS DE MISE EN ŒUVRE INSUFFISAMMENT ANTICIPÉES
 
@@ -479,7 +455,6 @@ Les syndics ou gestionnaires d’immeubles parisiens et lyonnais auditionnés da
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## III - Des enjeux connexes non encore
 
@@ -498,7 +473,6 @@ Les propositions de travaux de rénovation énergétique, qui peuvent figurer da
 Bien que s’appuyant sur la même méthode de calcul, le DPE se distingue de l’audit énergétique, document de préconisation de travaux de rénovation énergétique qui comprend, outre le bilan détaillé des consommations énergétiques et des sources de gaspillage basé sur une analyse du bâti et des installations, plusieurs scénarios de travaux permettant de réduire la consommation d’énergie du logement et de gagner en confort thermique, avec pour chaque scénario la description de travaux, les économies estimées sur la facture énergétique, l’étiquette énergétique avant/après travaux, et enfin les aides financières disponibles. Cet audit énergétique est obligatoire pour toute vente de logements classés F ou G (à partir du 25 août 2022), pour toute vente de bâtiment ou partie de bâtiment en monopropriété (maison individuelle ou immeuble) à partir du 1er avril 2023, ainsi que pour toute demande d’aide à la rénovation globale au titre du dispositif « MaPrimeRénov ».
 
 <!-- p. 31 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE DPE, UN OUTIL RENFORCÉ EN 2021, DES DIFFICULTÉS DE MISE EN ŒUVRE INSUFFISAMMENT ANTICIPÉES
 
@@ -514,14 +488,11 @@ Or le rythme de rénovation des logements apparaît à ce stade insuffisant au r
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Tableau n° 1 : état du niveau de performance énergétique
 
-###### du parc de logements en France
-
 <!-- tableau id=p032-t208 pages=32 -->
-du parc de logements en France
+- **Titre** : du parc de logements en France
 
 | Étiquette | Échéance de la loi › Climat | Nombre de logements › en 2022 › Parc total | Nombre de logements › en 2022 › Dont locatif privé | Nombre de logements › en 2024 › Parc total | Nombre de logements › en 2024 › Dont locatif privé | Évolution 2022-2024 › Parc total | Évolution 2022-2024 › Dont locatif privé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -535,9 +506,9 @@ du parc de logements en France
 | A-B-C-D |  | 21 226 000 | 4 529 000 | 23 203 000 | 5 079 000 | \+ 1 977 000 | \+ 549 000 |
 |  |  |  |  |  |  | (+ 9,3 %) | (+12,1 %) |
 | Total |  | 36 666 000 | 7 960 000 | 37 189 000 | 8 185 000 | 523 000 | 225 000 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après le service des données et des études statistiques du Commissariat général au développement durable. France métropolitaine uniquement.
+- **Source** : Cour des comptes d’après le service des données et des études statistiques du Commissariat général au développement durable. France métropolitaine uniquement.
+<!-- /tableau -->
 
 Ce suivi imprécis des aspects « post DPE » traduit une approche des services de l’État centrée sur les aspects techniques du DPE alors qu’elle aurait utilement pu intégrer la dynamique de réalisation effective de travaux au service de l’objectif de réduction du nombre de « passoires thermiques ».
 
@@ -550,7 +521,6 @@ Aucune étude d’impact globale préalable n’a été réalisée par l’admin
 [^18]: 18 Rapport du groupe de travail filière DPE/audits énergétiques-octobre 2023.
 
 <!-- p. 33 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LE DPE, UN OUTIL RENFORCÉ EN 2021, DES DIFFICULTÉS DE MISE EN ŒUVRE INSUFFISAMMENT ANTICIPÉES
 
@@ -562,7 +532,6 @@ Outre un effet sur les prix, le DPE semble se répercuter également sur l’off
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -577,7 +546,6 @@ La Cour formule les recommandations suivantes :
 \2. renforcer avant la fin de l’année 2025 le dispositif d’information à l’attention du public notamment sur les différents types de DPE et les voies de recours possibles (ministère de la transition écologique, de la biodiversité, de la forêt, de la mer et de la pêche).
 
 <!-- p. 35 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre II
 
@@ -591,7 +559,6 @@ Le recours à une méthode unique et standardisée au niveau national fournit un
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## I - Une méthode de calcul standardisée
 
@@ -612,7 +579,6 @@ Dans un premier temps, la consommation d’énergie finale22 annuelle d’un log
 [^19]: 19 La méthode de « Calcul de la consommation conventionnelle des logements » (3CL) est l’objet de l’annexe n°1 de l’arrêté du 31 mars 2021 relatif aux méthodes et procédures applicables au diagnostic de performance énergétique et aux logiciels l'établissant. Elle a été développée par le bureau d’études Tribu Energie. 20 La procédure d’évaluation des logiciels a été confiée au Centre scientifique et technique du bâtiment (CSTB). Elle vise notamment à valider l’exactitude du calcul (vérification que pour différents cas-tests le logiciel produise les bons résultats), la conformité du rapport DPE établi (charte graphique, mentions réglementaires, etc.) et l’ergonomie de l’interface. 21 Un certain nombre d’hypothèses conventionnelles sont ainsi formulées : chauffage déclenché dès que la température extérieure est inférieure à la cible de 19°C, inoccupation du logement d’une durée d’une semaine en décembre (pas de chauffage ni de production d’eau chaude sanitaire pendant cette période), refroidissement dès que la température extérieure dépasse la cible de 28°C, etc. Par ailleurs, huit zones représentatives des différents climats de la France métropolitaine sont distinguées. 22 La consommation finale d’énergie représente le total de l’énergie consommée par les utilisateurs finaux, en l’occurrence les ménages, pour tous leurs usages énergétiques.
 
 <!-- p. 37 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES AVANCÉES DANS LA FIABILISATION DES DIAGNOSTICS DE PERFORMANCE ÉNERGÉTIQUE
 
@@ -636,7 +602,6 @@ Cette consommation énergétique finale est ensuite convertie, d’une part en �
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Antérieurement, la méthode 3CL-DPE-2021 coexistait avec une autre méthode, dite « sur factures ».
 
@@ -653,7 +618,6 @@ La méthode 3CL permet d’évaluer de manière plus précise la performance én
 [^25]: 25 En l’absence de factures, avant la réforme, on pouvait ainsi voir édités des DPE « vierges », c’est-à-dire sans étiquette de performance énergétique.
 
 <!-- p. 39 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES AVANCÉES DANS LA FIABILISATION DES DIAGNOSTICS DE PERFORMANCE ÉNERGÉTIQUE
 
@@ -671,7 +635,6 @@ Enfin, des propositions de remplacement de la méthode 3CL se font entendre, au 
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## II - Des incertitudes engendrées par les conditions d’application de la méthode
 
@@ -682,7 +645,6 @@ Les données disponibles sur les DPE représentées sur le graphique n°1 montre
 [^29]: 29 60 millions de consommateurs, Nouveau DPE, des erreurs en pagaille, mai 2022. UFC Que Choisir, Diagnostics de performance énergétique, du grand n’importe quoi, encore et toujours, septembre 2022. 30 CAE (2024), Les effets des réformes du diagnostic de performance énergétique sur sa fiabilité.
 
 <!-- p. 41 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES AVANCÉES DANS LA FIABILISATION DES DIAGNOSTICS DE PERFORMANCE ÉNERGÉTIQUE
 
@@ -702,7 +664,6 @@ Tout d’abord, et prioritairement, le diagnostiqueur doit effectuer des relevé
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 À défaut de relevé, le diagnostiqueur peut s’appuyer sur des documents justificatifs fournis par le client : factures d’anciens travaux, permis de construire, notices techniques du système de chauffage installé, etc.
 
@@ -719,7 +680,6 @@ Afin de sensibiliser les acteurs à l’importance des pièces justificatives, l
 [^31]: 31 À noter que ces estimations sont considérées comme des « preuves indirectes » et doivent être expliquées dans le commentaire figurant en dernière page du document remis au client. 32 Ces valeurs forfaitaires étant pénalisantes, l’étiquette en résultant constitue plutôt un minorant du DPE « réel ».
 
 <!-- p. 43 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES AVANCÉES DANS LA FIABILISATION DES DIAGNOSTICS DE PERFORMANCE ÉNERGÉTIQUE
 
@@ -737,7 +697,6 @@ Il convient enfin de rappeler que la réalisation d’un diagnostic correspond �
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## III - Des efforts de fiabilisation à poursuivre
 
@@ -752,7 +711,6 @@ Actuellement, les règles de calcul du DPE sont encadrées par voie réglementai
 [^34]: 34 Exemple tiré d’une contre-expertise réalisée par la start-up KRNO, dont le fondateur a été auditionné. 35 https://rt-re-batiment.developpement-durable.gouv.fr/IMG/pdf/v3_guidedpe.pdf
 
 <!-- p. 45 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES AVANCÉES DANS LA FIABILISATION DES DIAGNOSTICS DE PERFORMANCE ÉNERGÉTIQUE
 
@@ -774,7 +732,6 @@ La prise en compte par l’État du risque qu’un niveau insuffisant de formati
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Comment devient-on diagnostiqueur immobilier
 
@@ -789,7 +746,6 @@ Il convient de souligner que la très grande majorité des diagnostiqueurs immob
 Source : Cour des comptes
 
 <!-- p. 47 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES AVANCÉES DANS LA FIABILISATION DES DIAGNOSTICS DE PERFORMANCE ÉNERGÉTIQUE
 
@@ -815,7 +771,6 @@ La certification est renouvelée à l’échéance du cycle dès lors que les fo
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La réforme de 2023 a, en premier lieu, davantage encadré les conditions de formation. Outre le fait que le nombre de jours prévus pour la formation initiale au DPE passe de trois à huit pour la certification « sans mention », et de cinq à onze pour la certification « avec mention », la qualité de la formation est améliorée avec un temps minimum requis en présentiel et une part plus large de pratique sur le terrain en situation réelle. La professionnalisation des diagnostiqueurs est par ailleurs accentuée avec la mise en place d’un tutorat pour les primo-certifiés et le renforcement de la formation continue.
 
@@ -828,7 +783,6 @@ S’il est trop pour juger de l’impact de la réforme sur la fiabilité des DP
 [^39]: 39 Ce seuil de réussite est de 75 % de bonnes réponses au QCM. Auparavant les règles variaient selon les organismes de certification. Certains pouvaient exiger une note minimale de 10/20, ou de 12/20, voire des taux minimaux de bonnes réponses par point de compétence.
 
 <!-- p. 49 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES AVANCÉES DANS LA FIABILISATION DES DIAGNOSTICS DE PERFORMANCE ÉNERGÉTIQUE
 
@@ -848,7 +802,6 @@ Au préalable, tout diagnostiqueur nouvellement certifié doit créer un compte 
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le « récapitulatif standardisé » envoyé à l’Ademe est un fichier
 
@@ -867,7 +820,6 @@ Des efforts sont déjà réalisés en ce sens, avec le développement par l’Ad
 Pour aller plus loin, des modèles pourraient être entraînés à l’aide de méthodes d’intelligence artificielle afin d’apprendre à détecter la présence de valeurs suspectes, notamment au regard des connaissances sur
 
 <!-- p. 51 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES AVANCÉES DANS LA FIABILISATION DES DIAGNOSTICS DE PERFORMANCE ÉNERGÉTIQUE
 
@@ -881,7 +833,6 @@ En raison du caractère probabiliste et donc non certain de ces modèles, il ne 
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### ___________ CONCLUSION ET RECOMMANDATION __________
 
@@ -894,7 +845,6 @@ La Cour formule la recommandation suivante :
 \3. Mettre en œuvre dès 2025 des contrôles statistiques approfondis de la cohérence des diagnostics de performance énergétique effectués par l’Ademe afin de renforcer leur fiabilité (ministère de la transition écologique, de la biodiversité, de la forêt, de la mer et de la pêche).
 
 <!-- p. 53 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre III
 
@@ -914,7 +864,6 @@ Quelques sociétés rassemblent toutefois un certain nombre de ces TPE sous une 
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Au 1er janvier 2024, selon la DHUP, la France comptait 13 475 diagnostiqueurs immobiliers pour un total de plus de 72 541 certifications, soit en moyenne cinq certifications sectorielles par professionnel. L’amiante et le DPE sont, de loin, les certifications les plus répandues.
 
@@ -929,7 +878,6 @@ Pour autant, le secteur étant très concurrentiel, le prix des prestations rest
 [^44]: 44 Selon une étude de Xerfi Precepta, Le marché du diagnostic immobilier face à la réforme du DPE (2023). 45 Les prix dépendent de la complexité du diagnostic à réaliser (surface du bien notamment) et de sa localisation. Cette fourchette est indicative d’après les acteurs interrogés et le rapport du Conseil national de l’habitat publié en octobre 2023 sur la filière « DPE/Audits énergétiques ». 46 Selon la fiche d’impact de l’arrêté du 20 juillet 2023 de la DHUP, un surcoût est escompté de l’ordre de 5 € par DPE en certification initiale, et de 3 € par DPE en renouvellement soit un surcoût de 2 à 3 %.
 
 <!-- p. 55 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES LACUNES DANS LE CONTRÔLE DE LA FILIÈRE
 
@@ -955,7 +903,6 @@ Cette conduite de projet participative a en outre abouti à la réforme de 2023 
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Cet accompagnement appuyé des services de l’État leur a permis de tisser des liens de travail étroits avec les parties prenantes, créant un climat de confiance propice à la co-construction de réponses.
 
@@ -968,7 +915,6 @@ Pour autant, les diagnostiqueurs ne bénéficient ni d’une carte professionnel
 [^50]: 50 La CDI était en cours de détachement de la Fnaim en novembre 2024. Cette séparation s’inscrirait dans un mouvement de reconfiguration de l’organisation syndicale de la filière. 51 Le CSCEE donne un avis consultatif obligatoire sur tous les projets de texte de loi ou règlement qui concernent la filière. 52 Via la structure intersyndicale du « Groupement des Professionnels Fédérés du Diagnostic Immobilier » (GPFDI).
 
 <!-- p. 57 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES LACUNES DANS LE CONTRÔLE DE LA FILIÈRE
 
@@ -992,7 +938,6 @@ L’action de la direction générale de la concurrence, de la consommation et d
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La DGCCRF veille en outre aux garanties et conditions prévues par la loi pour la bonne réalisation des diagnostics (souscription d’une assurance, détention de matériel adapté, exigences d’indépendance et d’impartialité, etc.)53.
 
@@ -1009,7 +954,6 @@ S’agissant du respect des exigences entourant la réalisation des diagnostics 
 [^53]: 53 Il s’agit des obligations prévues par l’article L. 271-6 du code de la construction et de l’habitation. L’habilitation des enquêteurs CCRF à en contrôler le respect découle du 8° de l’article L. 511-7 du code de la consommation. Il est à noter que la DGCCRF n’est pas habilitée à contrôler les obligations relatives à l’audit énergétique, lorsque celui-ci n’est pas réalisé par d’autres professionnels que des diagnostiqueurs immobiliers (architectes, bureaux d’études, etc.). 54 La fraude désigne une action délibérée visant à tromper autrui pour obtenir un avantage illégitime ou causer un préjudice. Elle repose généralement sur la manipulation, la falsification ou la dissimulation d'informations. 55 D’après l’Observatoire des entreprises de diagnostic immobilier, tenu par la société IDEAL Conseils. 56 Le recul affiché par rapport à 2022 est notamment lié au fait qu’une partie des contrôles relevait d’un suivi des suites données l’année précédente.
 
 <!-- p. 59 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES LACUNES DANS LE CONTRÔLE DE LA FILIÈRE
 
@@ -1029,7 +973,6 @@ L’action de contrôle de l’État se situe donc plutôt en lisière d’une o
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Schéma n° 3 : un schéma pyramidal d’organisation
 
@@ -1044,7 +987,6 @@ Les OCDI sont eux-mêmes accrédités par le Comité français d’accréditatio
 [^59]: 59 Notamment les compétences listées dans l’annexe 3 de l’arrêté du 20 juillet 2023 définissant les critères de certification des diagnostiqueurs intervenant dans le domaine du diagnostic de performance énergétique, de leurs organismes de formation et les exigences applicables aux organismes de certification et modifiant l'arrêté du 24 décembre 2021 définissant les critères de certification des opérateurs de diagnostic technique et des organismes de formation et d'accréditation des organismes de certification.
 
 <!-- p. 61 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES LACUNES DANS LE CONTRÔLE DE LA FILIÈRE
 
@@ -1066,7 +1008,6 @@ La certification est un maillon inférieur dans la chaîne d’évaluation de la
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 compétences du diagnostic immobilier, etc. Autrement dit, si l’accréditation s’applique à des entités dans leur ensemble (notamment les entreprises réalisant ces prestations de certification), la certification porte sur un objet de contrôle plus restreint.
 
@@ -1085,7 +1026,6 @@ La surveillance exercée par les OCDI tout au long de la durée de validité de 
 - d’autre part, des contrôles sur ouvrage sont prévus, soit en cours de réalisation d’un DPE (première année du cycle), soit postérieurement à la réalisation d’un DPE par le diagnostiqueur (troisième et cinquième année du cycle). La mise en œuvre de ces contrôles a posteriori peut poser des difficultés, puisqu’il faut que les anciens
 
 <!-- p. 63 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES LACUNES DANS LE CONTRÔLE DE LA FILIÈRE
 
@@ -1103,14 +1043,11 @@ En 2023, les manquements constatés à la suite des opérations de surveillance 
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Tableau n° 2 : surveillance et sanctions prononcées à l’encontre
 
-###### des diagnostiqueurs certifiés par les OCDI en 2023
-
 <!-- tableau id=p064-t210 pages=64 -->
-des diagnostiqueurs certifiés par les OCDI en 2023
+- **Titre** : des diagnostiqueurs certifiés par les OCDI en 2023
 
 | Opérations de surveillance › Surveillance documentaire | Opérations de surveillance › Contrôle sur ouvrage | Suspensions de certification › Suite à une opération de surveillance | Suspensions de certification › Non réalisation des contrôles et/ou formations | Suspensions de certification › Cessation d’activité | Retraits de certification › Usage frauduleux de la certification | Retraits de certification › Suite à une sanction | Retraits de certification › Cessation d’activité |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1119,9 +1056,9 @@ des diagnostiqueurs certifiés par les OCDI en 2023
 | › 21 % | 7 % |  |  |  |  |  |  |
 | › Nombre total de contrôles | 3819 | Nombre total de suspensions |  | 1049 | Nombre total de retraits |  | 692 |
 | › |  | En % du nombre de certifications |  | 11 % |  |  | 7 % |
-<!-- /tableau -->
 
-Source : rapports d’activité des OCDI Note : les suspensions de certification pour non réalisation des contrôles ou des formations peuvent être dues à une trop faible activité du diagnostiqueur, ne permettant pas de programmer des opérations de contrôle, ou à un défaut d’anticipation de sa part empêchant de réaliser les contrôles dans les délais réglementaires. Elles peuvent être également interprétées comme une cessation de l’activité qui n’aurait pas été communiquée à l’organisme de certification.
+- **Source** : rapports d’activité des OCDI Note : les suspensions de certification pour non réalisation des contrôles ou des formations peuvent être dues à une trop faible activité du diagnostiqueur, ne permettant pas de programmer des opérations de contrôle, ou à un défaut d’anticipation de sa part empêchant de réaliser les contrôles dans les délais réglementaires. Elles peuvent être également interprétées comme une cessation de l’activité qui n’aurait pas été communiquée à l’organisme de certification.
+<!-- /tableau -->
 
 Ces actions de surveillance présentent des limites en termes de volume.
 
@@ -1134,7 +1071,6 @@ La capacité des organismes de certification à cibler leurs contrôles sur les 
 Le contrôle des organismes de certification des diagnostiqueurs est principalement exercé par le Cofrac. La DHUP exerce un suivi à titre secondaire à travers l’organisation de comités réguliers avec les OCDI et l’analyse de leurs rapports annuels d’activité.
 
 <!-- p. 65 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES LACUNES DANS LE CONTRÔLE DE LA FILIÈRE
 
@@ -1152,7 +1088,6 @@ Les OCOF valident la compétence et les moyens à disposition des organismes de 
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La recevabilité d’un organisme de formation à la certification est jugée sur une base documentaire (contenu pédagogique des programmes, supports de formation, compétences des formateurs) et sur la base d’un audit sur site, avec observation d’une session de formation en temps réel (en « fond de salle »). L’agrément est valable pour une durée de cinq ans et un seul contrôle est prévu en cours de cycle. En cas d’écarts constatés lors de ce contrôle, l’organisme est appelé à les corriger, voire à mettre en place des mesures préventives pour éviter qu’ils ne se reproduisent. Il est à noter que les OCOF ne sont pas habilités à évaluer la compétence pédagogique d’un organisme de formation au regard des résultats que les apprenants auraient obtenu aux examens de certification, puisque ces derniers relèvent d’un autre référentiel normatif contrôlé par les OCDI.
 
@@ -1173,7 +1108,6 @@ Les voies d’action des particuliers sont limitées, qu’elles soient amiables
 [^64]: 64 Il s’agit de la norme NF EN ISO/IEC 17065 (Certification de produits, procédés et services).
 
 <!-- p. 67 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES LACUNES DANS LE CONTRÔLE DE LA FILIÈRE
 
@@ -1193,7 +1127,6 @@ S’agissant des actions contentieuses, le DPE ne peut, tel un permis de constru
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le nombre de décisions du juge judiciaire relatives au DPE est croissant66, même si les contentieux pendants concernent surtout les DPE d’avant 2021. On constate, au travers des décisions les plus récentes, que toute la chaîne de l’immobilier peut être appelée à devoir se justifier (diagnostiqueurs, vendeurs, bailleurs, notaire, agence immobilière) et que le juge s’appuie plus fréquemment sur les conclusions d’experts judiciaires qu’il désigne pour éclairer les débats67.
 
@@ -1208,7 +1141,6 @@ Une évolution de la jurisprudence est probable selon la doctrine, avec l’appa
 [^65]: 65 Voir G. Durand-Pasquier DPE et responsabilité des acteurs Revue de droit immobilier, mai 2023. 66 Source requêtage Dalloz et échanges avec avocat et professionnels de la filière. 67 Tribunal judiciaire de Valenciennes-3 septembre 2024-Référés-affaire en cours.
 
 <!-- p. 69 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES LACUNES DANS LE CONTRÔLE DE LA FILIÈRE
 
@@ -1234,7 +1166,6 @@ De nombreux acteurs rencontrés ont reconnu qu’une certaine proximité caract�
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - le diagnostiqueur paie (ou son entreprise selon les cas) une prestation auprès d’un des organismes de formation pour sa formation initiale et continue, puis auprès d’un des organismes de certification pour obtenir sa certification et les contrôles en vue de son maintien durant le cycle de sept ans ;
 
@@ -1261,7 +1192,6 @@ Il ressort de témoignages concordants recueillis pendant l’instruction qu’e
 La DGGCRF, dans son bilan d’enquête annuel de 2019 sur les pratiques des diagnostiqueurs immobiliers, évoque ce problème : « les diagnostiqueurs dénoncent une situation dans laquelle l’indépendance
 
 <!-- p. 71 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES LACUNES DANS LE CONTRÔLE DE LA FILIÈRE
 
@@ -1281,7 +1211,6 @@ Enfin, contrairement à d’autres professions règlementées, la filière des d
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### C - Des risques assurantiels non anticipés
 
@@ -1296,7 +1225,6 @@ Les réclamations adressées ou les recours juridictionnels introduits déclench
 Face au risque de défaut d’offre de couverture assurantielle pour la filière, une réflexion pourrait s’engager autour d’une mutualisation des risques. En effet, en négociant un contrat global à l’instar d’autres professionnels tels que les notaires, les diagnostiqueurs pourraient optimiser et sécuriser leurs risques professionnels, évolution qui suppose cependant une meilleure organisation de leurs instances représentatives.
 
 <!-- p. 73 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 DES LACUNES DANS LE CONTRÔLE DE LA FILIÈRE
 
@@ -1319,7 +1247,6 @@ La Cour formule les recommandations suivantes :
 \6. garantir une stricte séparation de l’exercice des missions de formation initiale et de certification avant fin 2026 (ministère de la transition écologique, de la biodiversité, de la forêt, de la mer et de la pêche).
 
 <!-- p. 75 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Liste des abréviations
 
@@ -1334,7 +1261,6 @@ et de la répression des fraudes DHUP ........... Direction de l’habitat, de l
 et de la numérisation de l’existant
 
 <!-- p. 77 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Annexes
 
@@ -1350,7 +1276,6 @@ et de la numérisation de l’existant
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### Annexe n° 1 : le socle réglementaire du DPE
 
@@ -1373,7 +1298,6 @@ Source : Agence parisienne d’urbanisme70
 [^70]: 70 APUR, Les DPE des logements du Grand Paris après l’arrêté du 24 mars 2024, Juin 2024.
 
 <!-- p. 79 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -1407,7 +1331,6 @@ Cet arrêté a modifié l’arrêté du 31 mars 2021 afin d’améliorer la fiab
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - Arrêté du 24 décembre 2021 définissant les critères de certification des opérateurs de diagnostic technique et des organismes de formation et d’accréditation des organismes de certification
 
@@ -1422,7 +1345,6 @@ Cet arrêté a modifié l’arrêté du 31 mars 2021 afin d’améliorer la fiab
 [^71]: 71 - Remplacement de la « surface habitable » par la « surface de référence », qui inclut la surface habitable, les surfaces des vérandas chauffées, ainsi que les surfaces des locaux chauffés pour l'usage principal d'occupation humaine, d'une hauteur sous plafond d'au moins 1,80 mètres ; - Adaptation des seuils pour les étiquettes « F » et « E » selon que le bien est situé à une altitude supérieure ou inférieure à 800 mètres en France hexagonale.
 
 <!-- p. 81 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -1438,7 +1360,6 @@ Source : Cour des comptes d’après l’observatoire de l’Ademe Nombre mensue
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 3 : évolution du nombre de DPE réalisés par an
 
@@ -1453,7 +1374,6 @@ les plus performants dans les DPE
 Les diagnostics de performance énergétique tendent à être réalisés lorsqu’ils sont obligatoires, autrement dit lors d’une transaction (vente d’un logement existant ou d’un logement neuf) ou à l’occasion d’une mise en location. Ceci explique que les appartements soient surreprésentés dans la base de données des DPE collectés, puisque s’ils pèsent pour 46 % de l’ensemble des résidences principales en 2024, ils constituent 75 % de celles qui sont louées. Les constructions neuves biaisent également les données sur les DPE réalisés dans le sens surreprésentation des étiquettes A, B ou C, car elles tendent à être moins énergivores que les logements plus anciens. On comptabilisait 9 % de DPE réalisés sur des logements neufs entre juillet 2021 et octobre 2024.
 
 <!-- p. 83 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -1467,7 +1387,6 @@ Source : Cour des comptes, d’après l’observatoire de l’Ademe et le SDES N
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Un essor des DPE sur l’ensemble du territoire
 
@@ -1478,7 +1397,6 @@ Un essor des DPE sur l’ensemble du territoire
 Source : Cour des comptes d’après l’observatoire de l’Ademe et le SDES Champ : ensemble des DPE logements réalisés entre juillet 2021 et mi-novembre 2024 ; nombre de résidences principales en France métropolitaine en 2023.
 
 <!-- p. 85 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -1498,7 +1416,6 @@ Au total, 4,2 millions de passoires thermiques sont des résidences principales,
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 6 : part de passoires énergétiques
 
@@ -1507,7 +1424,6 @@ Au total, 4,2 millions de passoires thermiques sont des résidences principales,
 Source : Cour des Comptes d’après le SDES Champ : France métropolitaine au 1er janvier 2024 Note : les résidences principales incluent le parc locatif privé et social, ainsi que les logements occupés par leurs propriétaires. La somme des résidences principales, secondaires et des logements vacants constitue le parc de logements total.
 
 <!-- p. 87 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -1517,10 +1433,8 @@ La part de passoires thermiques dans le parc total de logements recule entre 202
 
 ###### Tableau n° 3 : répartition des étiquettes DPE
 
-###### de l’ensemble du parc de logements
-
 <!-- tableau id=p087-t254 pages=87 -->
-de l’ensemble du parc de logements
+- **Titre** : de l’ensemble du parc de logements
 
 |  | 2022 › En milliers de logements | 2022 › En % | 2023 › En milliers de logements | 2023 › En % | 2024 › En milliers de logements | 2024 › En % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1532,13 +1446,12 @@ de l’ensemble du parc de logements
 | F | 4 169 | 11,4 % | 3 803 | 10,3 % | 3 272 | 8,8 % |
 | G | 2 989 | 8,2 % | 2 767 | 7,5 % | 2 547 | 6,8 % |
 | Total | 36 666 |  | 36 953 |  | 37 189 |  |
-<!-- /tableau -->
 
-Source : Cour des Comptes d’après le SDES Champ : France métropolitaine au 1er janvier de l’année considérée.
+- **Source** : Cour des Comptes d’après le SDES Champ : France métropolitaine au 1er janvier de l’année considérée.
+<!-- /tableau -->
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### Annexe n° 3 : les impacts du DPE
 
@@ -1553,7 +1466,6 @@ La valeur verte est cependant sensiblement plus faible dans les zones tendues. E
 L’impact des DPE se lit également dans les dynamiques de vente sur le marché immobilier. On observe ainsi une augmentation de la part des passoires énergétiques (étiquettes F et G) dans les ventes de logements anciens, passée de 11 à 18 % (+ 7 pts) entre le deuxième trimestre 2021 et le deuxième trimestre 2023. Cette tendance est particulièrement marquée dans certains territoires : en région parisienne, cette part a augmenté de 14 pts sur la période ; en Lozère et en Creuse, elle a plus que doublé [1]. Une mauvaise performance énergétique augmenterait aussi le pouvoir de négociation des acquéreurs : d’après SeLoger [3], à date de fin mars 2023, les prix de vente des biens étiquetés G étaient inférieurs de près de 6 % au
 
 <!-- p. 89 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -1571,7 +1483,6 @@ L’attrition globale de l’offre locative observée actuellement serait plus f
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### Annexe n° 4 : analyses statistiques
 
@@ -1588,7 +1499,6 @@ Les représentations de la distribution des DPE réalisés sur les logements exi
 Source : Cour des Comptes d’après l’observatoire DPE-Audit de l’Ademe Ensemble des DPE réalisés sur des logements existants entre juillet 2021 et octobre 2024 (soit 9 852 729 DPE). Les données ont été discrétisées (arrondi à l’unité des consommations en kWh/m²) et les valeurs aberrantes (consommations inférieures à 10 et supérieures à 1500) n’ont pas été représentées. La distribution contrefactuelle de la répartition des notes du DPE n’est pas exactement connue, mais il est possible de la déduire par des méthodes économétriques. Abdelouadoud Y. dans son article sur l’« estimation de la performance énergétique du parc résidentiel », paru en 2022 sur le blog Alternatives énergétiques, traite la question. Dans le cas d’espèce, on a représenté une estimation lissée de la densité des consommations annuelles d’énergie primaire grâce à une méthode de Kernel Density Estimation (KDE). Cette technique non paramétrique permet de visualiser la répartition des données sous forme d’une courbe continue, en lissant les variations observées dans l’histogramme. Elle offre une vision simplifiée mais fidèle des tendances globales de la distribution sous-jacente.
 
 <!-- p. 91 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -1604,14 +1514,11 @@ Les résultats de l’étude indiquent également que la réforme visant à fiab
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### Annexe n° 5 : description des modifications des critères de certification des diagnostiqueurs
 
-### apportées par l’arrêté du 20 juillet 2023
-
 <!-- tableau id=p092-t239 pages=92 -->
-apportées par l’arrêté du 20 juillet 2023
+- **Titre** : apportées par l’arrêté du 20 juillet 2023
 
 | Dispositions antérieures | Dispositions nouvelles |
 | --- | --- |
@@ -1625,12 +1532,11 @@ apportées par l’arrêté du 20 juillet 2023
 [^73]: 73 Ces modalités, introduites par l’arrêté du 20 juillet 2023, n’entreront en vigueur qu’à partir du 1er janvier 2026. Ce délai a été justifié par les difficultés logistiques posées par leur mise en œuvre. Dans l’intervalle, l’examen pratique est dispensé sous la forme d’une mise en situation sur la base d'informations fournies par le biais de descriptifs, de documents justificatifs, de photographies, d’un dispositif de simulation d'un bâtiment ou de tout autre moyen permettant d’avoir accès aux caractéristiques du logement.
 
 <!-- p. 93 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
 <!-- tableau id=p093-t176 pages=93 -->
-93
+- **Titre** : 93
 
 | Dispositions antérieures | Dispositions nouvelles |
 | --- | --- |
@@ -1642,7 +1548,6 @@ ANNEXES
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### Annexe n° 6 : bilan des enquêtes nationales
 
@@ -1650,10 +1555,8 @@ ANNEXES
 
 ###### Tableau n° 4 : résultats des contrôles effectués par la DGCCRF
 
-###### sur les pratiques des diagnostiqueurs immobiliers
-
 <!-- tableau id=p094-t278 pages=94 -->
-sur les pratiques des diagnostiqueurs immobiliers
+- **Titre** : sur les pratiques des diagnostiqueurs immobiliers
 
 | Année d’enquête | 2011 | 2013 | 2015 | 2019 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1666,12 +1569,11 @@ sur les pratiques des diagnostiqueurs immobiliers
 | Dont procès-verbaux pénaux |  |  |  | 15 | 15 | 30 |
 | Dont procès-verbaux administratifs |  |  |  | 0 | 3 | 22 |
 | Taux de suites par établissements visités | 60,1 % | 47, 0% | 55,0 % | 73,1 % | 81,1 % | 97,2 % |
+
+- **Source** : Cour des comptes d’après DGCCRF Les suites données par la DGCCRF lors d’enquêtes peuvent être de nature pédagogique (avertissement), correctives (injonctions à une mise en conformité), ou répressives, ce qui inclut des sanctions civiles (amendes), ainsi que la transmission au parquet (procès-verbal pénal) ou à l’administration (procès-verbal administratif).
 <!-- /tableau -->
 
-Source : Cour des comptes d’après DGCCRF Les suites données par la DGCCRF lors d’enquêtes peuvent être de nature pédagogique (avertissement), correctives (injonctions à une mise en conformité), ou répressives, ce qui inclut des sanctions civiles (amendes), ainsi que la transmission au parquet (procès-verbal pénal) ou à l’administration (procès-verbal administratif).
-
 <!-- p. 95 -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES 95
 
@@ -1685,14 +1587,11 @@ La très grande majorité des anomalies constatées en 2023 par la DGCCRF relèv
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: La mise en œuvre du diagnostic de performance énergétique - juin 2025 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ### Annexe n° 7 : les coûts de formation et de certification par strate de la filière en 2024
 
-###### Tableau n° 5 : coût des formations et certifications (HT, en €) en 2024
-
 <!-- tableau id=p096-t250 pages=96 -->
-Tableau n° 5 : coût des formations et certifications (HT, en €) en 2024
+- **Titre** : Tableau n° 5 : coût des formations et certifications (HT, en €) en 2024
 
 |  | Diagnostiqueur immobilier › Sans mention | Diagnostiqueur immobilier › Avec mention |
 | --- | --- | --- |
@@ -1709,6 +1608,6 @@ Tableau n° 5 : coût des formations et certifications (HT, en €) en 2024
 | Organisme de certification |  |  |
 | › Coût annuel d’un cycle de certification | 12 800 |  |
 | › Redevance* annuelle au Cofrac | 3 500 |  |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après la DHUP, les organismes de certification et le Cofrac * Les redevances annuelles dépendent du nombre de diagnostiqueurs certifiés auprès de l’organisme ; la valeur indiquée correspond au montant moyen observé sur l’ensemble des OCDI pour le DPE en 2024.
+- **Source** : Cour des comptes d’après la DHUP, les organismes de certification et le Cofrac * Les redevances annuelles dépendent du nombre de diagnostiqueurs certifiés auprès de l’organisme ; la valeur indiquée correspond au montant moyen observé sur l’ensemble des OCDI pour le DPE en 2024.
+<!-- /tableau -->

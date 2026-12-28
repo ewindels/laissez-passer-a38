@@ -230,10 +230,8 @@ En ce qui concerne le pilotage du CAS, il avait été constaté lors des exercic
 
 Le tableau ci-dessous indique que l’exécution en recettes s’est élevée, à périmètre courant en 2011 à 52 570 M€ (soit + 166 M€ par rapport à la LFI), et, pour les dépenses à 52 811 M€ (soit + 207 M€ par rapport à la LFI). Le déficit est de – 241 M€, légèrement supérieur par conséquent aux prévisions de la LFI (- 200 M€, soit un écart de moins de 0,1 %).
 
-#### Tableau d’équilibre du CAS Pensions (courant)
-
 <!-- tableau id=p017-t405 pages=17 -->
-Tableau d’équilibre du CAS Pensions (courant)
+- **Titre** : Tableau d’équilibre du CAS Pensions (courant)
 
 | En M€ | 2011 › Recettes › LFI | 2011 › Recettes › Exec | 2011 › dépenses › LFI | 2011 › dépenses › exec | 2011 › solde |
 | --- | --- | --- | --- | --- | --- |
@@ -241,9 +239,9 @@ Tableau d’équilibre du CAS Pensions (courant)
 | P. 742 | 1 835,9 | 1 833,4 | 1 835,9 | 1 843,0 | -9,7 |
 | P. 743 | 2 545,8 | 2 535,4 | 2 545,8 | 2 527,0 | 8,3 |
 | TOTAL courant | 52 403,7 | 52 569,7 | 52 603,7 | 52 811,0 | -241,2 |
-<!-- /tableau -->
 
-Source : DB et SRE
+- **Source** : DB et SRE
+<!-- /tableau -->
 
 Cette lecture est toutefois trompeuse et doit intégrer deux paramètres : une modification du traitement des flux budgétaires entre l’Etat et la CNRACL intervenue en cours d’année, et des recettes moins importantes que prévu qui ont nécessité un abondement exceptionnel par la voie d’une LFR et d’un décret de transfert entre plusieurs programmes du budget général.
 
@@ -256,27 +254,23 @@ Ainsi présentées, la LFI et l’exécution ne se situent pas sur le même pér
 
 L’acompte pour 2011 dû à la CNRACL par le CAS au titre de l’Etat (soit une dépense brute de 169 M€ pour le CAS) n’avait en effet pas été budgété en dépenses dans la LFI car celle-ci contractait en un solde les transferts financiers entre l’Etat et la CNRACL : 627 M€ dus par la CNRACL à l’Etat, 169 M€ dus par l’Etat à la CNRACL. La LFI n’avait inscrit, en conséquence, que 458 M€ en recettes du CAS. A la suite d’une observation de la Cour faite dans la NEB de l’an passé et dans le cadre des travaux de certification, ces transferts ont été « décontractés » dans la quatrième loi de finances rectificative de décembre 2011. Celle-ci a, en conséquence, ouvert 169 M€ en dépenses et autant en recettes.
 
-#### Mouvements Etats / CNRACL
-
 <!-- tableau id=p018-t318 pages=18 -->
-Mouvements Etats / CNRACL
+- **Titre** : Mouvements Etats / CNRACL
 
 | En M€ | Recettes | Dépenses | solde |
 | --- | --- | --- | --- |
 | LFI | 458 | 0 | 458 |
 | 4e LFR | 627 | 169 | 458 |
-<!-- /tableau -->
 
-Source : Cour des Comptes
+- **Source** : Cour des Comptes
+<!-- /tableau -->
 
 Ce mouvement budgétaire peut être assimilé à une « mesure de périmètre » car il n’affecte pas le solde du CAS mais modifie la présentation des dépenses et des recettes du programme 741 pour les rendre conformes au principe budgétaire d’universalité.
 
 Il doit cependant être neutralisé pour qu’une comparaison puisse être faite sur des bases homogènes entre le niveau de recettes et de dépenses prévues en LFI et leur exécution.
 
-#### Tableau d’équilibre du CAS Pensions (constant)
-
 <!-- tableau id=p018-t493 pages=18 -->
-Tableau d’équilibre du CAS Pensions (constant)
+- **Titre** : Tableau d’équilibre du CAS Pensions (constant)
 
 |  | En M€ | 2011 › Recettes › LFI | 2011 › Recettes › Exec | 2011 › dépenses › LFI | 2011 › dépenses › exec | 2011 › solde |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -284,9 +278,9 @@ Tableau d’équilibre du CAS Pensions (constant)
 | 742 | Ouvriers des établissements industriels de l'Etat | 1 836 | 1 833 | 1 836 | 1 843 | -10 |
 | 743 | Pensions militaires d'invalidité et des victimes de guerre et autres pensions | 2 546 | 2 535 | 2 546 | 2 527 | 8 |
 |  | TOTAL | 52 573 | 52 570 | 52 773 | 52 811 | -241 |
-<!-- /tableau -->
 
-Source : SRE et DB
+- **Source** : SRE et DB
+<!-- /tableau -->
 
 <!-- p. 19 -->
 <!-- entete-page: CAS PENSIONS 19 -->
@@ -408,7 +402,7 @@ En résumé, des progrès ont été enregistrés dans la prévision des départs
 Le solde d’exécution s’établit à –240 M€ (dépenses à 48 441 M€ et recettes à 48 201 M€), relativement proche de celui prévu en LFI (déficit de 200 M€).
 
 <!-- tableau id=p025-t333 pages=25 -->
-a) Des dépenses conformes aux prévisions (+0,1 % à la LFI)
+- **Titre** : a) Des dépenses conformes aux prévisions (+0,1 % à la LFI)
 
 | Dépenses programme 741 (en M€) | Exécution 2009 | Exécution 2010 | LFI 2011 | Exécution 2011 | Ecart à la LFI | Ecart à la LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -455,7 +449,7 @@ Au total, pour les pensions (46,9 Md€ en exécution), l’écart à la prévis
 Les dépenses relatives aux compensations inter-régimes sont globalement conformes à la prévision (1 144 M€ en LFI et 1 147 M€ en exécution, soit + 3 M€).
 
 <!-- tableau id=p027-t246 pages=27 -->
-b) Une érosion des assiettes de contributions et de cotisations
+- **Titre** : b) Une érosion des assiettes de contributions et de cotisations
 
 | en M€ | LFI 2010 | Exécuti on 2010 | LFI 2011 | Exécution 2011 | Ecart | % écart LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -483,9 +477,9 @@ b) Une érosion des assiettes de contributions et de cotisations
 | Indus | 13 | 17 | 13 | 16 | 3 | 22% |
 | Autres (dont | 434 | 438 | 627 | 858 | 231 | 37% |
 | Total recettes P.741 | 46 682 | 46 713 | 48 191 | 48 201 | 10 | 0% |
-<!-- /tableau -->
 
-Source : SRE et DB
+- **Source** : SRE et DB
+<!-- /tableau -->
 
 Comme rappelé plus haut, l’exercice 2011 a principalement été caractérisé par des contributions employeur et des cotisations salariales inférieures à la prévision (respectivement – 288 M€ et – 38 M€). L’écart à la prévision, exprimé en pourcentage, est plus important encore pour les établissements publics et les collectivités locales que pour l’Etat. Ce constat peut s’interpréter, au moins en partie, comme la preuve des difficultés rencontrées pour estimer une assiette répartie entre de nombreux contributeurs d’importance inégale, dont une partie se situe hors des systèmes d’information et du dialogue budgétaire.
 
@@ -514,7 +508,7 @@ Les deux principales sources d’écart entre la LFI et l’exécution concernen
 supérieures de 3,1 M€ à la LFI (+ 5,4% par rapport à la prévision). Les prestations versées par ce fonds sont en partie constituées de rentes versées en capital, dont les montants et le nombre sont difficilement prévisibles à l’avance, ce qui peut expliquer le surcroît de dépenses constaté11.
 
 <!-- tableau id=p029-t270 pages=29 -->
-b) Un abondement depuis le budget général  pour 23 M€
+- **Titre** : b) Un abondement depuis le budget général  pour 23 M€
 
 | En M€ | LFI 2010 | Exécution 2010 | LFI 2011 | Exécution 2011 | Écart exéc 2011 à la LFI | % Écart à la LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -524,9 +518,9 @@ b) Un abondement depuis le budget général  pour 23 M€
 | Recettes diverses | 16,2 | 4,7 | 8,6 | 29,4 | \+ 20,8 | 240,8% |
 | Autres financement : FSV, FSI et cotisations rétroactives | 0,6 | 0,5 | 0,5 | 0,4 | -0,2 | -35,1% |
 | Total Recettes P. 742 | 1810,8 | 1781,7 | 1835,9 | 1833,4 | -2,5 | -0,14% |
-<!-- /tableau -->
 
-Source : SRE et DB
+- **Source** : SRE et DB
+<!-- /tableau -->
 
 Certaines évolutions déjà constatées l’an passé se confirment en 2011.
 
@@ -581,10 +575,8 @@ Les reports devraient se situer au même ordre de grandeur en 2012 car les créd
 
 COMPTE D’AFFECTATION SPECIALE PENSIONS 33
 
-#### Mouvements de crédits en gestion 2011
-
 <!-- tableau id=p033-t176 pages=33 -->
-Mouvements de crédits en gestion 2011
+- **Titre** : Mouvements de crédits en gestion 2011
 
 | En M€ | LFI › AE CP | Reports › AE CP | Reports › AE CP | LFR › AE CP | Mvts réglementaires › AE | Mvts réglementaires › CP | Crédits ouverts › AE CP | Dépenses nettes › AE CP | Dépenses nettes › AE CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -599,9 +591,9 @@ Mouvements de crédits en gestion 2011
 | dont Fonctionnement | 0,0 | 0,0 | 0,0 | 0,0 0,0 | 0,0 | 0,0 | 0,0 0,0 | 0,4 | 0,4 |
 | dont Interventions | 2 530,0 2 530,0 | 48,6 | 48,7 | 0,0 0,0 | 0,0 | 0,0 | 2 578,6 2 578,7 | 2 511,3 | 2 511,6 |
 | Total Mission | 52 603,7 52 603,7 | 989,6 | 976,1 | 169,0 169,0 | 0,0 | 0,0 | 53 762,3 53 748,8 | 52 810,7 | 52 811,0 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 <!-- p. 34 -->
 
@@ -686,10 +678,8 @@ En dépit de ces nombreuses initiatives, il est peu probable que le solde cumul�
 <!-- p. 37 -->
 <!-- entete-page: CAS PENSIONS 37 -->
 
-#### Evolution du solde cumulé
-
 <!-- tableau id=p037-t191 pages=37 -->
-Evolution du solde cumulé
+- **Titre** : Evolution du solde cumulé
 
 | en M€ | solde comptable au 31/12/2006 | solde comptable cumulé au 31/12/2007 | solde comptable cumulé au 31/12/2008 | solde comptable cumulé au 31/12/2009 | solde comptable cumulé au 31/12/2010 | solde comptable cumulé au 31/12/2011 (PLF 2012) | solde comptable cumulé au 31/12/2012 (estimation) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -697,9 +687,9 @@ Evolution du solde cumulé
 | 742 | 65 | 40 | 20 | 38 | 16 | 7 | 7 |
 | 743 | 12 | 40 | 36 | 33 | 52 | 60 | 60 |
 | Total | 1231 | 426 | 801 | 1146 | 1253 | 1012 | 586 |
-<!-- /tableau -->
 
-Source : PLF, DB
+- **Source** : PLF, DB
+<!-- /tableau -->
 
 Ces tensions infra-annuelles à prévoir sont la contrepartie du choix fait en LFI de budgéter un CAS fortement déséquilibré en 2011 et 2012 (déficits en construction de respectivement – 200 M€ et – 426 M€). Le solde cumulé a de ce fait subi une ponction de plus de 600 M€ qui aboutit à rendre plus problématique le pilotage du CAS dans le respect de l’article 21-II de la LOLF en 2011 et, a fortiori, en 2012. Il paraît dans ces conditions inévitable qu’un réajustement du solde soit décidé en LFI 2013 par le vote d’un excédent du CAS, avec un solde cumulé calibré pour osciller autour d’un milliard d’euros.
 
@@ -759,7 +749,7 @@ Comme le montre le tableau ci-dessous, les contributions effectives du budget g�
 #### Contributions au CAS Pensions (LPFP, LFI et exécution) : Ecart avec
 
 <!-- tableau id=p040-t521 pages=40-41 -->
-l'exécution du budget triennal 2009-2011
+- **Titre** : l'exécution du budget triennal 2009-2011
 
 | Mission "Pensions" › En Md€ | Contributions au CAS Pensions › 2009 | Contributions au CAS Pensions › 2010 | Contributions au CAS Pensions › 2011 |
 | --- | --- | --- | --- |
@@ -807,10 +797,8 @@ Plus structurellement, la réforme des retraites du 9 novembre 2010 a de son cô
 
 Les prévisions révisées de la direction du budget décrivent une montée en charge du dispositif qui s’accélère après 2014 et qui devrait se traduire par un impact de 4,6 Md€ sur le CAS Pensions en 2020 par rapport à 2010 (1,6 Md€ de recettes supplémentaires et 3 Md€ de moindres dépenses).
 
-#### Les conséquences de la réforme de 2010 sur le CAS Pensions
-
 <!-- tableau id=p042-t572 pages=42 -->
-Les conséquences de la réforme de 2010 sur le CAS Pensions
+- **Titre** : Les conséquences de la réforme de 2010 sur le CAS Pensions
 
 |  | Projections actualisées | Projections actualisées | Projections actualisées | Projections actualisées | Rapport Sénat | Rapport Sénat |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -834,11 +822,10 @@ Les conséquences de la réforme de 2010 sur le CAS Pensions
 | public/ privé |  |  |  |  |  |  |
 | Impacts en recette |  |  |  |  |  |  |
 | › Alignement taux de cotisation | 0,16 | 0,3 | 0,5 | 0,6 | 1,2 | 1,6 |
+
+- **Source** : DB, à partir de l’actualisation du régime de retraite de la FPE jusqu’en 2014 ; rapport de la commission des finances du Sénat (septembre 2010) pour 2018 et 2020.
+- **Champ** : hors traitement continué, qui se traduit par un coût pour les pensions mais une économie pour l’ensemble du budget de l’Etat.
 <!-- /tableau -->
-
-Source : DB, à partir de l’actualisation du régime de retraite de la FPE jusqu’en 2014 ; rapport de la commission des finances du Sénat (septembre 2010) pour 2018 et 2020.
-
-Champ : hors traitement continué, qui se traduit par un coût pour les pensions mais une économie pour l’ensemble du budget de l’Etat.
 
 La montée en puissance de la réforme (entrée en vigueur seulement depuis le 1er juillet 2011) est cependant moins rapide que prévu en 2010, du fait notamment de l’impact transitoire de l’extinction du dispositif de départ anticipé des parents de trois enfants, qui s’est traduit par des dépenses supérieures à la prévision en 201119. L’impact véritable de la réforme constituera en tout état de cause un élément essentiel dans la détermination de la trajectoire budgétaire du CAS.
 
@@ -855,10 +842,8 @@ Les crédits d’intervention de la mission Pensions sont concentrés sur le pro
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
 
-#### Evolution des dépenses (2007-2011)
-
 <!-- tableau id=p044-t282 pages=44 -->
-Evolution des dépenses (2007-2011)
+- **Titre** : Evolution des dépenses (2007-2011)
 
 | En M€ | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -870,9 +855,9 @@ Evolution des dépenses (2007-2011)
 | var. % |  | -6,3% | -2,5% | -2,5% | -3,4% |
 | Total | 46 475,5 | 47 852,6 | 49 403,8 | 51 022,0 | 52 811,0 |
 | var. % |  | 3,0% | 3,2% | 3,3% | 3,5% |
-<!-- /tableau -->
 
-Source : RAP, données DB et SRE
+- **Source** : RAP, données DB et SRE
+<!-- /tableau -->
 
 ### C - DES DEPENSES D’INTERVENTION STRUCTURELLEMENT EN BAISSE SUR LE
 
@@ -893,10 +878,8 @@ Le troisième dispositif à signaler, budgétairement moins important (de l’or
 
 ### 2 - Une tendance qui s’amplifie
 
-#### Les dépenses du programme 743
-
 <!-- tableau id=p045-t391 pages=45 -->
-Les dépenses du programme 743
+- **Titre** : Les dépenses du programme 743
 
 | En M€ | LFI 2011 | Exécution 2011 | Ecart éxec-LFI | Ecart à la LFI (%) |
 | --- | --- | --- | --- | --- |
@@ -908,9 +891,9 @@ Les dépenses du programme 743
 | action 6 pensions des sapeurs pompiers volontaires et anciens agents de la défense passive victimes d’accident | 13,5 | 12,5 | -0,9 | -7% |
 | action 7 pensions de l’ORTF | 0,5 | 0,5 | 0,0 | -4% |
 | Total programme 743 | 2 545,8 | 2 527,0 | -18,8 | -1% |
-<!-- /tableau -->
 
-Source : DB et SRE
+- **Source** : DB et SRE
+<!-- /tableau -->
 
 Le solde se situe pour le programme 743 à un niveau comparable à celui constaté pour 2010 (il était alors de –15,8 M€).
 

@@ -152,10 +152,8 @@ Le programme 743 – Pensions militaires d’invalidité et des victimes de guer
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
 
-###### Tableau n° 1 : crédits ouverts en LFI et disponibles en 2025 (M€)
-
 <!-- tableau id=p012-t136 pages=12 -->
-Tableau n° 1 : crédits ouverts en LFI et disponibles en 2025 (M€)
+- **Titre** : Tableau n° 1 : crédits ouverts en LFI et disponibles en 2025 (M€)
 
 |  | AE = CP | Évolution LFI 2025 / LFI 2024 | Crédits disponibles (yc reports, hors LFG) |
 | --- | --- | --- | --- |
@@ -163,9 +161,9 @@ Tableau n° 1 : crédits ouverts en LFI et disponibles en 2025 (M€)
 | Programme 742 | 2 110 | \+2,8 % | 2 200 |
 | Programme 743 | 1250 | -3,6 % | 1 275 |
 | Compte d’affectation spéciale Pensions | 69 340 | \+2,6 % | 70 417 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ###### Compte d’affectation spéciale Pensions
 
@@ -204,9 +202,9 @@ INTRODUCTION 13
 |  |  | 62 281 | 64 304 | 67 885 | 69 337 |
 | 59 549 | 60 394 |  |  |  |  |
 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ###### Graphique n° 3 : évolution des recettes du compte (M€)
 
@@ -217,9 +215,9 @@ Source : Cour des comptes
 | --- | --- | --- | --- | --- | --- |
 | 60 812 | 60 764 | 61 729 | 63 161 | 64 688 | 67 338 |
 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 ###### Graphique n° 4 : variation annuelle du solde (M€)
 
@@ -240,9 +238,9 @@ Source : Cour des comptes
 |  |  |  |  | 4 599 |  |
 |  |  |  |  |  | 2 600 |
 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 <!-- p. 15 -->
 
@@ -254,10 +252,8 @@ Source : Cour des comptes
 
 L’exécution 2025 du CAS Pensions s’est soldée par un déficit de -2 Md€, supérieur de 73 M€ (3,8 %) au solde prévu en loi de finances initiale. Il s’agit de la quatrième année consécutive de solde annuel négatif.
 
-###### Tableau n° 2 : exécution 2025 du CAS Pensions (M€)
-
 <!-- tableau id=p015-t376 pages=15 -->
-Tableau n° 2 : exécution 2025 du CAS Pensions (M€)
+- **Titre** : Tableau n° 2 : exécution 2025 du CAS Pensions (M€)
 
 |  |  | P741 | P742 | P743 | Total CAS |
 | --- | --- | --- | --- | --- | --- |
@@ -273,9 +269,9 @@ Tableau n° 2 : exécution 2025 du CAS Pensions (M€)
 | › Solde | Virements de crédits | 9 | 0 | -9 | 0 |
 |  | LFG | -501 | -8 | 14 | -495 |
 |  | Exécution | -2 019 | 19 | 1 | -1 999 |
-<!-- /tableau -->
 
-Source : direction du budget, SRE
+- **Source** : direction du budget, SRE
+<!-- /tableau -->
 
 Ce déficit s’explique par des recettes inférieures de 76 M€ à l’estimation, les dépenses réalisées étant quasi conformes aux crédits votés (3 M€ d’écart). Proportionnellement, les écarts restent toutefois particulièrement contenus au regard de la masse financière que représente le CAS Pensions : 0,1 % en recettes et 0,004 % en dépenses.
 
@@ -448,10 +444,8 @@ Les contributions employeurs sont calculées sur la base du traitement indiciair
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
 
-###### Tableau n° 3 : principaux taux de contribution employeur pour les fonctionnaires d’État
-
 <!-- tableau id=p020-t136 pages=20 -->
-Tableau n° 3 : principaux taux de contribution employeur pour les fonctionnaires d’État
+- **Titre** : Tableau n° 3 : principaux taux de contribution employeur pour les fonctionnaires d’État
 
 |  | Nature d’emploi |  | Employeur | Taux 2024 | Taux 2025 | Taux 2026 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -465,9 +459,9 @@ Tableau n° 3 : principaux taux de contribution employeur pour les fonctionnaire
 | › | Civil |  | Orange | 51,50 % | communiqué à la Cour | communiqué à la Cour |
 | › |  |  |  |  | non | non |
 | › | Civil |  | La Poste | 18,05 % | communiqué à la Cour | communiqué à la Cour |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les cotisations salariales étaient anticipées en LFI à hauteur de 7,50 Md€, dont 6,21 Md€ pour les fonctionnaires civils, 1,10 Md€ pour les militaires, 132 M€ pour les fonctionnaires encore employés par La Poste et 51 M€ pour ceux encore employés par Orange. Comme pour les contributions employeurs, l’assiette de cotisation est le traitement indiciaire. Le taux de cotisation salariale est inchangé depuis 2020 et s’élève à 11,10 %, niveau désormais proche de celui en vigueur pour les salariés du secteur privé, bien que l’assiette présente d’importantes différences8. Cette prévision de recette était stable par rapport à la LFI 2024, les crédits étant revus à la baisse de 37 M€ (-0,5 %).
 
@@ -488,10 +482,8 @@ Ces prévisions ont fait l’objet d’un ajustement en LFG qui est développé 
 
 Les recettes pour l’année 2025 ont été de 64 Md€, en sous-exécution de 84 M€ (0,1 %) par rapport à la LFI. Les ajustements réalisés en LFG conduisent à une perception des recettes supérieure de 417 M€ (0,7 %) aux recettes prévues sur l’exercice.
 
-###### Tableau n° 4 : recettes du programme 741 (M€)
-
 <!-- tableau id=p021-t295 pages=21 -->
-Tableau n° 4 : recettes du programme 741 (M€)
+- **Titre** : Tableau n° 4 : recettes du programme 741 (M€)
 
 |  | Exécution 2024 | LFI 2025 | LFG 2025 | Exécution 2025 | Ecart LFI / exécution |
 | --- | --- | --- | --- | --- | --- |
@@ -513,9 +505,9 @@ Tableau n° 4 : recettes du programme 741 (M€)
 | Transferts et compensations inter régimes | 1 062 | 1 223 | -4 | 1 301 | 78 |
 | Autres recettes | 66 | 54 | 3 | 53 | 0 |
 | Total des recettes P.741 | 61 227 | 64 037 | -501 | 63 952 | -84 |
-<!-- /tableau -->
 
-Source : direction du budget, SRE
+- **Source** : direction du budget, SRE
+<!-- /tableau -->
 
 La fiabilité de la prévision en LFI est de grande qualité et appelle peu de remarques : malgré les assiettes importantes, les quelques pourcents d’écart sur certains postes entre la LFI et les recettes perçues ne se traduisent pas par des écarts financiers importants.
 
@@ -535,10 +527,8 @@ Surtout, alors que les contributions des employeurs publics hors La Poste auraie
 <!-- p. 23 -->
 <!-- entete-page: LES RÉSULTATS DE L’EXERCICE 2025 23 -->
 
-###### Tableau n° 5 : recettes du programme 741 (M€)
-
 <!-- tableau id=p023-t136 pages=23 -->
-Tableau n° 5 : recettes du programme 741 (M€)
+- **Titre** : Tableau n° 5 : recettes du programme 741 (M€)
 
 |  | LFI 2025 | Ajustement en LFG | Recettes attendues LFI + LFG | Exécution | Ecart exécution / LFI | Ecart exécution / LFI + LFG |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -547,9 +537,9 @@ Tableau n° 5 : recettes du programme 741 (M€)
 | dont civils (établissements publics - collectivités locales) | 6 679 | 140 | 6 820 | 6 785 | 106 | -35 |
 | dont militaires (État) | 11 252 | -145 | 11 107 | 11 323 | 72 | 216 |
 | dont La Poste | 225 | -212 | 13 | 13 | -212 | 0 |
-<!-- /tableau -->
 
-Source : Cour des Comptes, d’après direction du budget et SRE
+- **Source** : Cour des Comptes, d’après direction du budget et SRE
+<!-- /tableau -->
 
 ###### 4 - Un arrêt de la contribution de La Poste validé a posteriori et qui reste à confirmer
 
@@ -596,10 +586,8 @@ Cette conformité quasi-parfaite de l’exécution par rapport aux crédits vot�
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
 
-###### Tableau n° 6 : dépenses du programme 741 (M€)
-
 <!-- tableau id=p026-t136 pages=26 -->
-Tableau n° 6 : dépenses du programme 741 (M€)
+- **Titre** : Tableau n° 6 : dépenses du programme 741 (M€)
 
 |  | Exécution 2024 | LFI 2025 | Reports | Exécution 2025 | Ecart LFI / exécution |
 | --- | --- | --- | --- | --- | --- |
@@ -616,9 +604,9 @@ Tableau n° 6 : dépenses du programme 741 (M€)
 | › Autres dépenses | 0 | 0 |  | 1 | 0 |
 | Total action 3 – ATI | 142 | 143 |  | 141 | -2 |
 | Total dépenses P.741 | 64 451 | 65 980 | 972 | 65 972 | -8 |
-<!-- /tableau -->
 
-Source : direction du budget, SRE
+- **Source** : direction du budget, SRE
+<!-- /tableau -->
 
 Les effets financiers des entrées (liquidation de la retraite) et sorties (décès) de pensions se compensent presque intégralement. Le solde légèrement négatif (1 000 pensionnés de moins en 2025 par rapport à 2024) se traduit par une hausse des dépenses de 211 M€. Ce sont les revalorisations des pensions qui expliquent l’essentiel de la progression des dépenses (+ 1 295 M€).
 
@@ -633,10 +621,8 @@ Concernant les effets volume (solde des entrées et sortie de pensions), les éc
 
 L’âge moyen de départ en retraite a progressé sous l’effet des réformes successives. Entre 2015 et 2024, il a augmenté d’un an et sept mois pour l’ensemble des fonctionnaires civils (62 ans et 9 mois en 2025), et d’un an et quatre mois pour les fonctionnaires exerçant un emploi de catégorie sédentaire (64 ans et 4 mois en 2025). A titre de comparaison, l’âge moyen de liquidation des retraites de droit direct au régime général était de 63 ans et 4 mois en 2024, soit un écart de sept mois.
 
-###### Tableau n° 7 : part et âge moyen du départ en retraite en fonction du motif en 2025
-
 <!-- tableau id=p027-t361 pages=27 -->
-Tableau n° 7 : part et âge moyen du départ en retraite en fonction du motif en 2025
+- **Titre** : Tableau n° 7 : part et âge moyen du départ en retraite en fonction du motif en 2025
 
 |  | Motif de départ en retraite |  | Part dans les départs |  | Age moyen de départ |
 | --- | --- | --- | --- | --- | --- |
@@ -649,9 +635,9 @@ Tableau n° 7 : part et âge moyen du départ en retraite en fonction du motif e
 | ›› Militaires | Vieillesse | 18 % |  | 49 ans et 2 mois |  |
 | › | Invalidité | 2 % |  | 31 ans et 11 mois |  |
 | Total militaires |  |  | 20 % | 45 ans et 11 mois |  |
-<!-- /tableau -->
 
-Source : SRE
+- **Source** : SRE
+<!-- /tableau -->
 
 Par rapport à l’année 2024, l’âge moyen de départ en retraite progresse d’un mois pour les fonctionnaires civils et de deux mois pour les militaires. Si l’âge moyen des départs en retraite pour chacun des motifs de départ évolue peu, il faut cependant noter la forte augmentation de l’âge moyen de départ en retraite pour motif familial9 (plus un an), qui est associée à une forte progression du volume des départs pour ce motif (+56 % par rapport à 2024). Cette légère progression de l’âge moyen des nouveaux retraités accroît l’écart avec le stock des fonctionnaires retraités : ainsi l’âge de départ à la retraite des fonctionnaires en 2025 est supérieur de trois ans et demi à l’âge auquel sont partis l’ensemble des fonctionnaires d’État actuellement à la retraite.
 
@@ -824,10 +810,8 @@ Enfin, le régime bénéficie d’une recette au titre de la compensation inter-
 
 Les recettes réalisées sur le programme 742 ont été de 2,12 Md€, inférieure de 3,8 M€ (0,2 %) aux prévisions de la LFI. Les prévisions de recettes sont de grande qualité. Alors même que pour certains postes les recettes exécutées en 2025 ont été très différentes de celles pour 2024 (hausse de 8 % de la contribution de l'État au FSPOEIE et au RATOCEM, de 14 % des recettes diverses, mais baisse de 5 % des cotisations sociales et patronales), l’écart entre l’exécution et les recettes votées en loi de finances initiale a toujours été inférieur à 0,5 % sur les principales recettes.
 
-###### Tableau n° 8 : recettes du programme 742 (M€)
-
 <!-- tableau id=p032-t377 pages=32 -->
-Tableau n° 8 : recettes du programme 742 (M€)
+- **Titre** : Tableau n° 8 : recettes du programme 742 (M€)
 
 |  | Exécution 2024 | LFI 2025 | Exécution 2025 | Ecart LFI / exécution |
 | --- | --- | --- | --- | --- |
@@ -837,9 +821,9 @@ Tableau n° 8 : recettes du programme 742 (M€)
 | Recettes diverses | 19,4 | 13,7 | 13,6 | -0,1 |
 | Autres financements : FSV, FSI, cotisations rétroactives | 0,1 | 0 | 0,1 | 0,1 |
 | Total des recettes P.742 | 2 112,1 | 2 127,3 | 2 123,5 | -3,8 |
-<!-- /tableau -->
 
-Source : direction du budget, SRE
+- **Source** : direction du budget, SRE
+<!-- /tableau -->
 
 La contribution de l’État au RATOCEM est inférieure de 2,9 M€ à ce qui était anticipé en LFI. Cet écart s’explique par le niveau de dépenses de l’action 5 RATOCEM du même programme, inférieur aux crédits votés en LFI (cf. infra), qui détermine directement la subvention de l’État au RATOCEM.
 
@@ -866,10 +850,8 @@ Le programme 742 a bénéficié d’un report de crédits non consommés à haut
 
 Les dépenses exécutées en 2025 s’élèvent à 2 104 M€, soit une sous exécution minime de 5,9 M€ (0,3 %) par rapport aux prévisions en LFI. Les dépenses progressent de 20,8 M€ (+1 %) par rapport à l’exécution 2024.
 
-###### Tableau n° 9 : dépenses du programme 742 (crédits de paiement, M€)
-
 <!-- tableau id=p033-t456 pages=33 -->
-Tableau n° 9 : dépenses du programme 742 (crédits de paiement, M€)
+- **Titre** : Tableau n° 9 : dépenses du programme 742 (crédits de paiement, M€)
 
 |  | Exécution 2024 | LFI 2025 | Reports* | Exécution 2025 | Ecart LFI / exécution |
 | --- | --- | --- | --- | --- | --- |
@@ -879,7 +861,7 @@ Tableau n° 9 : dépenses du programme 742 (crédits de paiement, M€)
 | Action 5 RATOCEM | 54,5 | 56,7 |  | 53,6 | -3,1 |
 | Total des dépenses P.742 | 2 083,2 | 2 109,9 | 90,0 | 2 104,0 | -5,9 |
 
-* les reports sont affectés au programme dans son ensemble Source : direction du budget, SRE
+- **Note** : * les reports sont affectés au programme dans son ensemble Source : direction du budget, SRE
 <!-- /tableau -->
 
 Les principaux écarts entre la réalisation et la prévision concernent les prestations vieillesse et invalidité (-3,6 M€) et la dépense sur le fonds RATOCEM (-3,1 M€).
@@ -910,10 +892,8 @@ Afin de couvrir des dépenses un peu plus élevées que prévues en LFI (cf. inf
 <!-- p. 35 -->
 <!-- entete-page: LES RÉSULTATS DE L’EXERCICE 2025 35 -->
 
-###### Tableau n° 10 : recettes du programme 743 (M€)
-
 <!-- tableau id=p035-t136 pages=35 -->
-Tableau n° 10 : recettes du programme 743 (M€)
+- **Titre** : Tableau n° 10 : recettes du programme 743 (M€)
 
 |  | Exécution 2024 | LFI 2025 | LFG 2025 | Exécution 2025 | Ecart LFI / exécution |
 | --- | --- | --- | --- | --- | --- |
@@ -926,9 +906,9 @@ Tableau n° 10 : recettes du programme 743 (M€)
 | Sapeurs-pompiers et anciens agents de la défense passive victimes d’accident | 11,9 | 12,2 | - | 12,2 | 0,0 |
 | ORTF | 0,1 | 0,1 | - | 0,1 | 0,0 |
 | Total des recettes P.743 | 1 349,3 | 1 250,0 | 13,9 | 1 262,0 | 12,1 |
-<!-- /tableau -->
 
-Source : direction du budget, SRE
+- **Source** : direction du budget, SRE
+<!-- /tableau -->
 
 #### B - Les dépenses du programme 743
 
@@ -945,10 +925,8 @@ Les dépenses du programme sont en légère sur-exécution (11,5 M€, soit 1 %)
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
 
-###### Tableau n° 11 : dépenses du programme 743 (crédits de paiement, M€)
-
 <!-- tableau id=p036-t136 pages=36 -->
-Tableau n° 11 : dépenses du programme 743 (crédits de paiement, M€)
+- **Titre** : Tableau n° 11 : dépenses du programme 743 (crédits de paiement, M€)
 
 |  | Exécution 2024 | LFI 2025 | Reports* | Virements de crédits | Exécution 2025 | Ecart LFI / exécution |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -961,7 +939,7 @@ Tableau n° 11 : dépenses du programme 743 (crédits de paiement, M€)
 | Pensions de l'ORTF | 0 | 0 |  |  | 0 | 0 |
 | Total des dépenses P.743 | 1 351 | 1 250 | 16 | 9 | 1 261 | 11 |
 
-* les reports sont affectés au programme dans son ensemble Source : direction du budget, SRE
+- **Note** : * les reports sont affectés au programme dans son ensemble Source : direction du budget, SRE
 <!-- /tableau -->
 
 Les principaux écarts en exécution par rapport à la LFI proviennent d’actions liées au programme 169 - Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation. Ainsi, la revalorisation du point d’indice, plus importante qu’anticipé en LFI, a conduit à une exécution plus importante à hauteur de 14 M€ pour l’action réparation. Par ailleurs, la sous-exécution de 6,2 M€ sur l’action reconnaissance de la Nation s’explique par une épidémie de grippe plus sévère qu’anticipé. Enfin, la sur-exécution de 3,4 M€ concernant la reconnaissance des anciens supplétifs s’explique par des nouveaux recours à la rente viagère de l’allocation de reconnaissance mise en place depuis le 1er janvier 2024, en complément du capital versé à certains bénéficiaires. L’administration indique que le recours à ce dispositif nouveau est particulièrement compliqué à anticiper.
@@ -1106,10 +1084,8 @@ Tenant compte de ces différents travaux, le Gouvernement a fait évoluer la doc
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
 
-###### Tableau n° 12 : taux de contribution employeur et subventions implicites
-
 <!-- tableau id=p044-t136 pages=44 -->
-Tableau n° 12 :  taux de contribution employeur et subventions implicites
+- **Titre** : Tableau n° 12 :  taux de contribution employeur et subventions implicites
 
 | Source | Exercice concerné | Taux de contribution employeur | Subventions d’équilibre (Md€) | Principales révisions des dépenses proposées |
 | --- | --- | --- | --- | --- |
@@ -1122,9 +1098,9 @@ Tableau n° 12 :  taux de contribution employeur et subventions implicites
 | de Courson | 2023 | 41,8 % | anticipés, pensions de réversion et autres bonifications) : 5,5 Md€ . Invalidité : 1,7 Md€ . Majoration pour enfants : 1,2 Md€ . Compensation démographique : 0,6 Md€ . Hausse du taux de contractuels depuis 2012 : 0,6 Md€ | non réalisé |
 | Cour des comptes | 2023 | ND | 10,9 Md€ (compensation démographique uniquement) | sans objet |
 | Jaune PLF 2026 | 2024 | 16,58 % | 41,5 Md€ | non réalisé |
-<!-- /tableau -->
 
-Source : Cour des comptes * Les chiffres produits s’appuient sur le rapport des comptes de la sécurité sociale et non sur le CAS Pensions
+- **Source** : Cour des comptes * Les chiffres produits s’appuient sur le rapport des comptes de la sécurité sociale et non sur le CAS Pensions
+<!-- /tableau -->
 
 La Cour a été saisie par la commission des finances de l’Assemblée nationale pour faire suite à ces travaux. Elle remettra en juillet 2026 un rapport examinant les modalités de financement du régime de retraite des fonctionnaires de l’État à travers le CAS Pensions et clarifiant les différences de financement avec les régimes des salariés du secteur privé.
 
@@ -1148,10 +1124,8 @@ Le CAS est assorti de plusieurs objectifs et indicateurs de performance figurant
 
 Les dépenses exécutées en 2025 ont été conformes à la LFI, l’écart de 3 M€ étant négligeable par rapport aux masses financières en jeu. La dépense totale de 69,3 Md€ est inférieure de 1,1 Md€ par rapport aux crédits disponibles. Cet écart correspond au report des crédits non consommés en 2024.
 
-###### Tableau n° 13 : exécution des dépenses du CAS Pensions (M€)
-
 <!-- tableau id=p045-t487 pages=45 -->
-Tableau n° 13 : exécution des dépenses du CAS Pensions (M€)
+- **Titre** : Tableau n° 13 : exécution des dépenses du CAS Pensions (M€)
 
 |  | P741 | P742 | P743 | Total |
 | --- | --- | --- | --- | --- |
@@ -1162,9 +1136,9 @@ Tableau n° 13 : exécution des dépenses du CAS Pensions (M€)
 | Exécution | 65 972 | 2 104 | 1 261 | 69 337 |
 | Écart à la LFI | -8 | -6 | 11 | -3 |
 | Écart aux crédits disponibles | -970 | -96 | -14 | -1 080 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Chaque année, les crédits non consommés sont intégralement reportés sur l’exercice suivant en application de l’article 21 de la LOLF qui prévoit que, pour les comptes d’affectation spéciale, « les autorisations d’engagement et les crédits de paiement disponibles en fin d’année sont reportés sur l’année suivante » dans la limite du solde cumulé du compte.
 
@@ -1233,18 +1207,16 @@ Le coût global de gestion d’un ressortissant était de 21,72 € en 2024, don
 
 Après une hausse en 2023 que le SRE expliquait principalement par la mise en œuvre d’un projet de mutualisation des SI engagé avec la Caisse des dépôts et consignations23, le coût de gestion par ressortissant est en baisse de 1 % en 2024 sans pour autant atteindre la cible fixée pour 2024.
 
-###### Tableau n° 15 : coût de gestion d’un ressortissant, avec et sans les coûts supportés par les employeurs, en €
-
 <!-- tableau id=p047-t422 pages=47 -->
-Tableau n° 15 : coût de gestion d’un ressortissant, avec et sans les coûts supportés par les employeurs, en €
+- **Titre** : Tableau n° 15 : coût de gestion d’un ressortissant, avec et sans les coûts supportés par les employeurs, en €
 
 |  | 2021 | 2022 | 2023 | Cible 2024 (PAP) | 2024 | Cible 2025 (PAP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Coût de gestion d’un ressortissant du régime par la DGFIP | 18,29 | 20,19 | 21,59 | 20,85 | 21,34 | 22,29 |
 | Coût de gestion d’un ressortissant incluant les coûts des employeurs | 19,35 | 20,84 | 21,99 | 21,26 | 21,72 | 22,56 |
-<!-- /tableau -->
 
-Source : direction du budget, DGFIP/SRE
+- **Source** : direction du budget, DGFIP/SRE
+<!-- /tableau -->
 
 Le deuxième indicateur, portant sur le coût de gestion pour 100 € de pensions versées, s’améliore : il diminue de 5 % entre 2023 et 2024. Les données pour 2025 n’étaient pas disponibles au moment de la rédaction du présent rapport.
 
@@ -1253,18 +1225,16 @@ Le deuxième indicateur, portant sur le coût de gestion pour 100 € de pension
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
 
-###### Tableau n° 16 : coût de gestion d’un ressortissant du régime des pensions civiles et militaires de retraite pour 100 € de pensions versées
-
 <!-- tableau id=p048-t149 pages=48 -->
-Tableau n° 16 : coût de gestion d’un ressortissant du régime des pensions civiles et militaires de retraite pour 100 € de pensions versées
+- **Titre** : Tableau n° 16 : coût de gestion d’un ressortissant du régime des pensions civiles et militaires de retraite pour 100 € de pensions versées
 
 |  | 2021 | 2022 | 2023 | Cible 2024 (PAP) | 2024 | Cible 2025 (PAP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Coût de gestion pour 100 € de pensions versés | 0,142 | 0,150 | 0,154 | 0,142 | 0,146 | 0,153 |
 | Coût de gestion incluant les coûts des employeurs pour 100 € de pensions versés | 0,150 | 0,155 | 0,157 | 0,145 | 0,149 | 0,155 |
-<!-- /tableau -->
 
-Source : direction du budget, DGFIP/SRE
+- **Source** : direction du budget, DGFIP/SRE
+<!-- /tableau -->
 
 Depuis 2021, le coût de gestion du régime connaît des évolutions contrastées, la baisse observée en 2024 étant consécutive à trois hausses.
 
@@ -1335,19 +1305,17 @@ Le troisième indicateur du programme 741 mesure l’écart relatif entre la pr�
 
 - l’écart hors effet de revalorisation des pensions et des changements de comportement de départ à la retraite.
 
-###### Tableau n° 17 : écart entre la prévision et l’exécution des dépenses de pensions, en %
-
 <!-- tableau id=p050-t252 pages=50 -->
-Tableau n° 17 : écart entre la prévision et l’exécution des dépenses de pensions, en %
+- **Titre** : Tableau n° 17 : écart entre la prévision et l’exécution des dépenses de pensions, en %
 
 |  | 2021 | 2022 | 2023 | 2024 | Cible 2025 (PAP) | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Écart entre la prévision et l’exécution | 0,03 | 2,19 | 0,18 | 0,13 | 0,80 | 0 |
 | Écart entre la prévision et l’exécution hors effet de revalorisation des pensions | 0,03 | 0,26 | 0,16 | 0,12 | 0,80 | 0,01 |
 | Écart entre la prévision et l’exécution hors effet de revalorisation des pensions et des changements de comportements de départs à la retraite | 0,23 | 0,00 | 0,18 | 0,10 | 0,30 | 0,01 |
-<!-- /tableau -->
 
-Source : direction du budget, DGFIP/SRE
+- **Source** : direction du budget, DGFIP/SRE
+<!-- /tableau -->
 
 L’indicateur global avait connu des résultats dégradés en 2022 en raison des mesures prises en faveur du pouvoir d’achat des retraités du programme dans le cadre de la crise inflationniste, qui ne se limitaient pas à des revalorisations. Comme développé supra, en 2025 les prévisions en dépenses ont été très bonnes avec un écart d’environ 0,01 %.
 
@@ -1367,10 +1335,8 @@ LA QUALITÉ DE LA GESTION ET LA DÉMARCHE DE PERFORMANCE 51
 
 erreurs d’arrondis près – à partir du coût global du processus de contrôle et du coût unitaire pour reconstituer une série longue.
 
-###### Tableau n° 18 : indicateur de coût du processus de contrôle d’une liquidation
-
 <!-- tableau id=p051-t183 pages=51 -->
-Tableau n° 18 : indicateur de coût du processus de contrôle d’une liquidation
+- **Titre** : Tableau n° 18 : indicateur de coût du processus de contrôle d’une liquidation
 
 |  | 2021 | 2022 | 2023 | Cible 2024 (PAP) | 2024 | Cible 2025 (PAP) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1378,27 +1344,25 @@ Tableau n° 18 : indicateur de coût du processus de contrôle d’une liquidati
 | Taux de liquidation dans les délais | ND | ND | ND | ND | ND | 90 |
 | Coût unitaire d’un contrôle (en €) | 373 | 444 | 521 | 509 | 530 | 530 |
 | Nombre de contrôles de liquidations | 3 652 | 3 378 | 3 191 | 3 258 | 3 168 | sans objet (3 698) |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Le nombre de contrôles est en baisse constante depuis 2019 malgré des cibles prévoyant leur augmentation. La réalisation de 2024 est inférieure de 2 % à la cible. Une forte augmentation des contrôles est visée en 2025 (+17 %). Le coût total du processus de contrôle est en augmentation de 23 % entre 2021 et 2024, ce que l’administration justifie par le coût de développements informatiques. Associée à la baisse du nombre de contrôles, il en résulte une hausse du coût unitaire des contrôles de 42 % sur la même période, très supérieure à l’inflation.
 
 Le second indicateur mesure la dépense de gestion pour 100 € de pensions versées au titre du FSPOEIE. Il renseigne par ailleurs sur la rémunération de la CDC pour la gestion de ce fonds ainsi que sur le montant des prestations servies.
 
-###### Tableau n° 19 : dépenses de gestion pour 100 € de pensions versées
-
 <!-- tableau id=p051-t496 pages=51 -->
-Tableau n° 19 : dépenses de gestion pour 100 € de pensions versées
+- **Titre** : Tableau n° 19 : dépenses de gestion pour 100 € de pensions versées
 
 |  | 2021 | 2022 | 2023 | Cible 2024 (PAP) | 2024 | Cible 2025 (PAP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Rémunération de la Caisse des dépôts et consignations au titre de sa gestion du FSPOEIE (en M€) | 5,9 | 6,1 | 5,9 | 6,2 | 6,1 | 6 |
 | Montant des prestations servies (en M€) | 1 862 | 1 905 | 1 942 | 1 987 | 2 022 | 2 022 |
 | Dépense pour 100 € de pensions versés (en €) | 0,323 | 0,320 | 0,304 | 0,312 | 0,302 | 0,297 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 Le coût de gestion pour 100 € de pensions versées en 2024 est stable par rapport à 2023 malgré la progression du montant total des prestations servies. La Caisse des dépôts et consignations explique cette baisse par une optimisation du coût des systèmes d’information.
 
@@ -1409,35 +1373,31 @@ Le programme est assorti d’un indicateur portant sur le taux de recouvrement p
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
 
-###### Tableau n° 20 : taux de récupération des indus et trop-versés
-
 <!-- tableau id=p052-t136 pages=52 -->
-Tableau n° 20 : taux de récupération des indus et trop-versés
+- **Titre** : Tableau n° 20 : taux de récupération des indus et trop-versés
 
 |  | 2021 | 2022 | 2023 | 2024 | Cible 2025 (PAP) | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Taux de récupération des indus et trop-versés au titre du FSPOEIE | 99 % | 68 % | 96 % | 97 % | 95 % | 95 % |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 ###### 3 - La qualité de la prévision de dépenses
 
 Comme le programme 741, le programme 742 comprend un indicateur mesurant l’écart entre la prévision et l’exécution des dépenses de pensions des ouvriers des établissements industriels de l’État.
 
-###### Tableau n° 21 : écart entre la prévision et l’exécution des dépenses de pensions
-
 <!-- tableau id=p052-t323 pages=52 -->
-Tableau n° 21 : écart entre la prévision et l’exécution des dépenses de pensions
+- **Titre** : Tableau n° 21 : écart entre la prévision et l’exécution des dépenses de pensions
 
 |  | 2022 | 2023 | 2024 | Cible 2025 (PAP) | 2025 |
 | --- | --- | --- | --- | --- | --- |
 | Écart entre la prévision et l’exécution des dépenses de pensions des ouvriers des établissements industriels de l’État | 1,9 % | 1,1 % | 1,8 % | ≤= 1 % | 1,2 % |
 | Dépense prévue (en M€) | 1 875 | 1 963 | 2 022 | 2 022 | 2 046 |
 | Dépense exécutée (en M€) | 1 905 | 1 942 | 2 022 | sans objet | 2 043 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 En 2025, les dépenses exécutées s’élevaient à 2 043 M€, soit un écart de 24 M€ (1,2 %) avec les dépenses prévues en PLF, ne permettant pas d’atteindre l’objectif d’un écart inférieur ou égal à 12 %. Cela étant, l’écart entre les crédits votés en loi de finances initiale et l’exécution de la dépense ne représentait que 3,6 M€, soit 0,2 %. Les écarts en exécution s’expliquent notamment par une sur-estimation du montant moyen des pensions que l’administration et au fait que les projections réalisées en LFI ne peuvent que s’appuyer sur la réalisation de l’année n-2, l’année n-1 n’était pas close au moment de la préparation du projet de loi de finances.
 
@@ -1464,10 +1424,8 @@ Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien a
 
 ANNEXES 55
 
-##### Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2024
-
 <!-- tableau id=p055-t161 pages=55-56 -->
-Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2024
+- **Titre** : Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2024
 
 | N° | Recommandation | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- |

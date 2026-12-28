@@ -272,17 +272,15 @@ Il convient néanmoins de souligner qu’au regard des montants débloqués ult�
 <!-- p. 17 -->
 <!-- entete-page: MISSION SANTÉ 17 -->
 
-###### Tableau n° 1 : Montants de CP ouverts pour le programme 183 par les LFR (en M€)
-
 <!-- tableau id=p017-t206 pages=17 -->
-Tableau n° 1 : Montants de CP ouverts pour le programme 183 par les LFR (en M€)
+- **Titre** : Tableau n° 1 : Montants de CP ouverts pour le programme 183 par les LFR (en M€)
 
 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- |
 | 156 | 155,1 | 87,6 | 85,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Dans son avis du 3 février 2016 relatif au programme 204, le CBCM souligne que les observations formulées dans son avis au titre de l’exercice 2015 sur le classement des dépenses du programme dans la catégorie des dépenses inéluctables ont été prises en compte. Il identifie également deux risques d'insoutenabilité budgétaire tenant  à la sous-programmation, à hauteur de 13,2 M€, des frais de justice de la DGS et de la DGOS2, et au besoin de financements supplémentaires, qui pourraient être compris dans une fourchette de 3,2 M à 3,7 M €, de l'agence de Wallis-et- Futuna34. Ces deux points figuraient déjà parmi les risques d’insoutenabilité identifiés dans les avis au titre des exercices 2014 et 2015.
 
@@ -330,10 +328,8 @@ Le montant de la réserve initiale du programme 204 a été fixé à 28 032 354 
 
 - application d’un taux de 8% au reste des dépenses du programme.
 
-###### Tableau n° 2 : Calcul de la réserve de précaution initiale du programme 204
-
 <!-- tableau id=p019-t539 pages=19 -->
-Tableau n° 2 :   Calcul de la réserve de précaution initiale du programme 204
+- **Titre** : Tableau n° 2 :   Calcul de la réserve de précaution initiale du programme 204
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -341,19 +337,17 @@ Tableau n° 2 :   Calcul de la réserve de précaution initiale du programme 204
 | Réduction au titre des dépenses de personnel des opérateurs | - 10 477 144 | - 10 477 144 |
 | Application dérogatoire de la réduction au titre des dépenses de personnel pour l’agence de Wallis et Futuna | -1 110 941 | - 1 214 941 |
 | Mise en réserve 2016 initiale | 28 032 354 | 28 032 354 |
-<!-- /tableau -->
 
-Source : DRICE
+- **Source** : DRICE
+<!-- /tableau -->
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
 
 L’évolution de la réserve en cours de gestion est résumée dans le tableau ci-après :
 
-###### Tableau n° 3 : Gestion de la réserve du programme 204
-
 <!-- tableau id=p020-t233 pages=20 -->
-Tableau n° 3 :   Gestion de la réserve du programme 204
+- **Titre** : Tableau n° 3 :   Gestion de la réserve du programme 204
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -363,9 +357,9 @@ Tableau n° 3 :   Gestion de la réserve du programme 204
 | Crédits annulés par le décret du 3 octobre 2016 | -6 000 000 | - 6 000 000 |
 | Crédits annulés par le décret du 2 décembre 2016 | -9 556 525 | - 8 857 167 |
 | État de la réserve en fin de gestion | 0 | 0 |
-<!-- /tableau -->
 
-Source : Cour des Comptes à partir de données DFAS
+- **Source** : Cour des Comptes à partir de données DFAS
+<!-- /tableau -->
 
 ###### Programme 183
 
@@ -378,10 +372,8 @@ S'agissant de la ventilation de la réserve de précaution, l'AME « soins urgen
 <!-- p. 21 -->
 <!-- entete-page: MISSION SANTÉ 21 -->
 
-###### Tableau n° 4 : Gestion de la réserve du programme 183
-
 <!-- tableau id=p021-t194 pages=21 -->
-Tableau n° 4 :  Gestion de la réserve du programme 183
+- **Titre** : Tableau n° 4 :  Gestion de la réserve du programme 183
 
 | En € | Montant (AE = CP) |
 | --- | --- |
@@ -389,9 +381,9 @@ Tableau n° 4 :  Gestion de la réserve du programme 183
 | Décret d’annulation du 2 juin 2016 | - 240 000 |
 | Dégel en fin de gestion | 59 954 402 |
 | État de la réserve en fin de gestion | 0 |
-<!-- /tableau -->
 
-Source : Cour, d’après les informations de la DFAS
+- **Source** : Cour, d’après les informations de la DFAS
+<!-- /tableau -->
 
 ##### 1.2.2 De nombreux mouvements de crédits
 
@@ -416,10 +408,8 @@ Le programme 204 a fait l’objet de nombreux mouvements de crédits au cours de
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
 
-###### Tableau n° 5 : Mouvements de crédits du programme 204
-
 <!-- tableau id=p022-t194 pages=22 -->
-Tableau n° 5 : Mouvements de crédits du programme 204
+- **Titre** : Tableau n° 5 : Mouvements de crédits du programme 204
 
 | En euros | AE | CP |
 | --- | --- | --- |
@@ -442,10 +432,8 @@ Source Cour, d’après les informations de la DFAS
 
 Pour le programme 183, les projections actualisées ont conduit à solliciter une ouverture de crédits en LFR à hauteur de 85,7 M€ afin de compléter la dotation relative à l’AME de droit commun, qui s’est élevée au total à 783 M€ (sur 837 M€ de crédits ouverts pour l’ensemble du programme).  Une annulation de crédits, d’un montant de 0,37 M€, dans le cadre du décret du 2 juin 2016, a porté sur les crédits alloués aux autres dispositifs d’AME.
 
-###### Tableau n° 6 : Mouvements de crédits du programme 183
-
 <!-- tableau id=p022-t587 pages=22 -->
-Tableau n° 6 : Mouvements de crédits du programme 183
+- **Titre** : Tableau n° 6 : Mouvements de crédits du programme 183
 
 | En euros | AE | CP |
 | --- | --- | --- |
@@ -490,10 +478,8 @@ L’exécution 2016 de la mission Santé s’écarte de près de 90 M€ de la t
 <!-- p. 25 -->
 <!-- entete-page: MISSION SANTÉ 25 -->
 
-###### Tableau n° 7 : Comparaison de l’exécution aux plafonds prévus par la LPFP 2014-2019
-
 <!-- tableau id=p025-t206 pages=25 -->
-Tableau n° 7 : Comparaison de l’exécution aux plafonds prévus par la LPFP 2014-2019
+- **Titre** : Tableau n° 7 : Comparaison de l’exécution aux plafonds prévus par la LPFP 2014-2019
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -506,9 +492,9 @@ Tableau n° 7 : Comparaison de l’exécution aux plafonds prévus par la LPFP 2
 | Contribution de la mission au CAS pensions (e) | 0,000 | 0,000 | 0,000 |
 | Exécution 2016 hors fonds de concours et pensions (II = c-d-e) | 0,458 | 0,838 | 1,296 |
 | Ecart Exécution-LPFP (III=I-II) | 0,04 | -0,13 | -0,090 |
-<!-- /tableau -->
 
-Source : Ministère
+- **Source** : Ministère
+<!-- /tableau -->
 
 ##### 1.3.2 Des économies qui ont pesé uniquement sur le programme 204
 
@@ -554,17 +540,15 @@ Les crédits demandés pour le programme 204 en PFL 2017 atteignent 433 079 516 
 
 Le PLF prévoit néanmoins le transfert à l’assurance maladie du financement des dépenses de prévention, de promotion de la santé, de veille et de sécurité sanitaires engagées par les ARS dans le cadre du FIR, ce qui minore les dépenses portées par le programme 204 de près de 114 M€ (montant pour 2015 et 2016). Dans le sens inverse, est transféré au programme 204 le financement intégral de la nouvelle Agence nationale de santé publique (ANSP), qui était auparavant cofinancée par l’assurance maladie, pour un montant de 65 M€ supplémentaires. À périmètre constant, les dépenses du programme 204 diminuent de 3%.
 
-###### Tableau n° 8 : Évolution du montant des CP du programme 204 (en M€)
-
 <!-- tableau id=p027-t509 pages=27 -->
-Tableau n° 8 : Évolution du montant des CP du programme 204 (en M€)
+- **Titre** : Tableau n° 8 : Évolution du montant des CP du programme 204 (en M€)
 
 | CP en 2016 | CP en 2016 minorés des crédits FIR 2016 et majorés des crédits ANSP 2017 | CP en 2017 |
 | --- | --- | --- |
 | 496 | 447 | 433 |
-<!-- /tableau -->
 
-Source : Cour des Comptes
+- **Source** : Cour des Comptes
+<!-- /tableau -->
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
@@ -575,25 +559,21 @@ Source : Cour des Comptes
 
 Aucun report d’AE n’a été opéré entre l’exercice 2016 et l’exercice 2017.
 
-###### Tableau n° 9 : Évolution des reports d’AE en 2015 et 2016
-
 <!-- tableau id=p028-t320 pages=28 -->
-Tableau n° 9 : Évolution des reports d’AE en 2015 et 2016
+- **Titre** : Tableau n° 9 : Évolution des reports d’AE en 2015 et 2016
 
 | En € | Reports de AE 2015 sur 2016 | Reports d’AE 2016 sur 2017 |
 | --- | --- | --- |
 | 204 | 1 156 525 | 0 |
 | 183 | 0 | 0 |
-<!-- /tableau -->
 
-Source : Cour des Comptes à partir des réponses aux questionnaires
+- **Source** : Cour des Comptes à partir des réponses aux questionnaires
+<!-- /tableau -->
 
 Seul le programme 204 présente des restes à payer, relativement stables d’une année à l’autre. Outre les crédits nécessaires à la couverture du prêt contracté par l’agence de santé de Wallis-et-Futuna, qui représentent plus de 90% des restes à payer du programme, ceux-ci correspondent à des subventions auprès d’associations et à des conventions n’ayant pas donné lieu à des paiements en 2016.
 
-###### Tableau n° 10 : Évolution des restes à payer en 2015 et 2016
-
 <!-- tableau id=p028-t506 pages=28 -->
-Tableau n° 10 : Évolution des restes à payer en 2015 et 2016
+- **Titre** : Tableau n° 10 : Évolution des restes à payer en 2015 et 2016
 
 | En € | 2015 | 2016 |
 | --- | --- | --- |
@@ -601,9 +581,9 @@ Tableau n° 10 : Évolution des restes à payer en 2015 et 2016
 | Dont apurement dette Wallis et Futuna | 26 676 834 | 25 240 507 |
 | Autres | 3 510 900 | 3 245 788 |
 | 183 | 0 | 0 |
-<!-- /tableau -->
 
-Source : Cour des Comptes à partir des réponses aux questionnaires
+- **Source** : Cour des Comptes à partir des réponses aux questionnaires
+<!-- /tableau -->
 
 ###### 1.4.2.2 Les risques liés à l’indemnisation de la Dépakine
 
@@ -635,10 +615,8 @@ La dépense annuelle au titre du dispositif Dépakine est donc estimée en anné
 
 Les dépenses de personnel de la mission étant supportées par le programme 124, les moyens au service de la politique de santé relèvent exclusivement du titre 6 (dépenses d’intervention, catégories 61 à 64) et, au sein du titre 3, des subventions pour charges de service public (catégorie 32) et des autres dépenses de fonctionnement (31).
 
-###### Tableau n° 11 : Répartition des crédits disponibles 2016 par titre et catégorie (en CP)
-
 <!-- tableau id=p030-t330 pages=30 -->
-Tableau n° 11 :  Répartition des crédits disponibles 2016 par titre et catégorie (en CP)
+- **Titre** : Tableau n° 11 :  Répartition des crédits disponibles 2016 par titre et catégorie (en CP)
 
 | En M€ | Programme 204 | Programme 183 | Total |
 | --- | --- | --- | --- |
@@ -649,9 +627,9 @@ Tableau n° 11 :  Répartition des crédits disponibles 2016 par titre et catég
 | Dont transfert aux familles (61) | 5,20 | 837,74 | 842,94 |
 | Dont transferts aux autres collectivités (64) | 200,54 | 0 | 200,54 |
 | Total | 476,76 | 837,74 | 1 314,49 |
-<!-- /tableau -->
 
-Source : Cour des Comptes à partir des réponses aux questionnaires DFAS et CBCM
+- **Source** : Cour des Comptes à partir des réponses aux questionnaires DFAS et CBCM
+<!-- /tableau -->
 
 En 2016, le titre 6 a ainsi représenté ainsi 79 % des crédits disponibles en CP. Si l’on y ajoute les subventions pour charges de service public versées aux opérateurs, on constate que les « transferts » représentent la quasi-totalité (99%) de la mission Santé.
 
@@ -720,10 +698,8 @@ La nouvelle agence est réinscrite dans le cadre du PLF 2017 dans une trajectoir
 
 Les moyens en personnels de la mission Santé étant - comme ceux des ARS - imputés sur le programme 124, la seule gestion des emplois qui concerne la mission est, indirectement, celle des emplois des opérateurs.
 
-###### Tableau n° 12 : Évolution des emplois sous plafond des opérateurs (en ETPT)7
-
 <!-- tableau id=p033-t296 pages=33 -->
-Tableau n° 12 :  Évolution des emplois sous plafond des opérateurs (en ETPT)7
+- **Titre** : Tableau n° 12 :  Évolution des emplois sous plafond des opérateurs (en ETPT)7
 
 |  | LFI 2015 › ETPT | Exécution 2015 › ETPT | LFI 2016 › ETPT | Exécution 2016 › ETPT |
 | --- | --- | --- | --- | --- |
@@ -736,9 +712,9 @@ Tableau n° 12 :  Évolution des emplois sous plafond des opérateurs (en ETPT)7
 | INPES | 127 | 126 | 127 |  |
 | InVS | 392 | 386 | 411 |  |
 | Total | 2299 | 2294 | 2295 | 2234 |
-<!-- /tableau -->
 
-Source : Ministère
+- **Source** : Ministère
+<!-- /tableau -->
 
 La dotation initiale des opérateurs de la mission en emplois sous plafond a résulté, d’une part, d’une réduction globale de 23 ETPT, répartie au prorata du plafond d’emplois 2015 entre les opérateurs non concernés par la création de l’ANSP (soit l’ABM, l’ANSM, l’EHESP et l’INCA), et d’autre part du transfert vers le programme 204 de 19 ETPT au titre des cellules de l’InVS en région, soit une diminution nette de 4 ETPT. La nouvelle agence a été exonérée de l’application du schéma d’emplois pour 2016.
 
@@ -751,10 +727,8 @@ La diminution apparaît plus marquée en exécution (- 61 ETPT par rapport à l�
 
 A contrario, si la dotation initiale des opérateurs en emplois hors plafond est restée stable entre la LFI 2015 et la LFI 2016, le nombre d’emplois exécutés a augmenté de 1%.
 
-###### Tableau n° 13 : Évolution des emplois hors plafond des opérateurs (en ETPT)
-
 <!-- tableau id=p034-t257 pages=34 -->
-Tableau n° 13 : Évolution des emplois hors plafond des opérateurs (en ETPT)
+- **Titre** : Tableau n° 13 : Évolution des emplois hors plafond des opérateurs (en ETPT)
 
 |  | Exécution LFI 2015 2015 | Exécution LFI 2015 2015 | Exécution LFI 2016 2016 | Exécution LFI 2016 2016 |
 | --- | --- | --- | --- | --- |
@@ -767,9 +741,9 @@ Tableau n° 13 : Évolution des emplois hors plafond des opérateurs (en ETPT)
 | INPES | 5 | 5 | 5 |  |
 | InVS | 9 | 9 | 9 | 15 |
 | Total | 119 | 73 | 119 | 84 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 ##### 2.1.3 Des subventions pour charges de service public (SCSP) en baisse
 
@@ -780,26 +754,22 @@ Les SCSP allouées aux opérateurs du programme ont été amputées de près de 
 <!-- p. 35 -->
 <!-- entete-page: MISSION SANTÉ 35 -->
 
-###### Tableau n° 14 : Montant des SCSP versées aux opérateurs en 2015 et 2016
-
 <!-- tableau id=p035-t206 pages=35 -->
-Tableau n° 14 : Montant des SCSP versées aux opérateurs en 2015 et 2016
+- **Titre** : Tableau n° 14 : Montant des SCSP versées aux opérateurs en 2015 et 2016
 
 | AE en M€ | LFI 2015 | Exécution 2015 | LFI 2016 | Exécution 2016 |
 | --- | --- | --- | --- | --- |
 | SCSP | 300,99 | 269,82 | 285,46 | 258,98 |
-<!-- /tableau -->
 
-Source : ministère
+- **Source** : ministère
+<!-- /tableau -->
 
 Comme le montre le tableau ci-après, l’ensemble des opérateurs a vu sa dotation diminuer entre l’exécution 2015 et l’exécution 2016.
 
 ###### Tableau n° 15 : Répartition des SCSP (hors réserve de précaution)
 
-###### entre opérateurs
-
 <!-- tableau id=p035-t352 pages=35 -->
-entre opérateurs
+- **Titre** : entre opérateurs
 
 | Opérateurs de la mission | LFI 2016 | Exécution 2015 | Exécution 2016 |
 | --- | --- | --- | --- |
@@ -827,10 +797,8 @@ Le calcul de la réserve de précaution applique la répartition définie par la
 
 Les crédits de titre 3 affectés à la mission santé relèvent essentiellement des subventions pour charges de service public (catégorie 32) versées aux opérateurs du programme 204. La part des dépenses de fonctionnement (catégorie 31), égale à 15,5 M€ en LFI 2016 et 12,5 M€ en exécution, apparaît en comparaison très réduite. Elle concerne le seul programme 204, aucun frais de gestion n’ayant été imputé au programme 183, et couvre essentiellement les actions juridiques et contentieuses (12,22 M€). Si les dépenses dédiées aux frais de justice connaissent une importante augmentation d’un exercice à l’autre (+42%), la part des autres dépenses est presque réduite à néant (de 41% en exécution 2015 à 2% en exécution 2016).
 
-###### Tableau n° 16 : Évolution des dépenses de catégorie 31 (en AE)
-
 <!-- tableau id=p036-t399 pages=36 -->
-Tableau n° 16 : Évolution des dépenses de catégorie 31 (en AE)
+- **Titre** : Tableau n° 16 : Évolution des dépenses de catégorie 31 (en AE)
 
 |  | Exécution 2015 | LFI 2016 | Exécution 2016 |
 | --- | --- | --- | --- |
@@ -852,10 +820,8 @@ Les dépenses du programme 183 ont évolué de la façon suivante :
 <!-- p. 37 -->
 <!-- entete-page: MISSION SANTÉ 37 -->
 
-###### Tableau n° 17 : Évolution des dépenses du programme 183
-
 <!-- tableau id=p037-t194 pages=37 -->
-Tableau n° 17 :  Évolution des dépenses du programme 183
+- **Titre** : Tableau n° 17 :  Évolution des dépenses du programme 183
 
 | Catégorie | PLF 2015 | Exec. 2015 | LFI 2016 | Exec. 2016 |
 | --- | --- | --- | --- | --- |
@@ -868,9 +834,9 @@ Tableau n° 17 :  Évolution des dépenses du programme 183
 | FIVA | 10,0 | 9,2 | 13,4 | 12,3 |
 | Total | 14,9 | 11,9 | 16,4 | 14 |
 | Total des dépenses d’intervention | 687,5 | 773,9 | 752,4 | 837,7 |
-<!-- /tableau -->
 
-Source : DFAS
+- **Source** : DFAS
+<!-- /tableau -->
 
 ###### Les facteurs d’évolution de la dépense
 
@@ -881,17 +847,15 @@ L’évolution de la dépense d’AME de droit commun est tributaire en premier 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
-###### Tableau n° 18 : Évolution du nombre de bénéficiaires et de consommants d’AME de droit commun
-
 <!-- tableau id=p038-t206 pages=38 -->
-Tableau n° 18 :  Évolution du nombre de bénéficiaires et de consommants d’AME de droit commun
+- **Titre** : Tableau n° 18 :  Évolution du nombre de bénéficiaires et de consommants d’AME de droit commun
 
 |  | 2014 | 2015 | 2015/201 4 | 2016 8 | 2016/201 5 |
 | --- | --- | --- | --- | --- | --- |
 | Effectif consommant moyen | 215 12 2 | 226 870 | \+5,4% | 236 197 | \+4,1% |
-<!-- /tableau -->
 
-Source : DSS
+- **Source** : DSS
+<!-- /tableau -->
 
 L’augmentation de la dépense a néanmoins été contenue, par rapport au tendanciel, par l’impact résiduel (estimé à 6 M€ par la DSS) des mesures d’économies mises en œuvre en 2015 :
 
@@ -914,19 +878,17 @@ Si la dette accumulée au titre des exercices antérieurs à 2015 a fait l’obj
 
 TVA, l’exécution des exercices 2015 et 2016 a donné lieu à la reconstitution d’une dette de 11,5 M€.
 
-###### Tableau n° 19 : Évolution de la dette de l’État vis-à-vis de la CNAMTS
-
 <!-- tableau id=p039-t240 pages=39 -->
-Tableau n° 19 :  Évolution de la dette de l’État vis-à-vis de la CNAMTS
+- **Titre** : Tableau n° 19 :  Évolution de la dette de l’État vis-à-vis de la CNAMTS
 
 | Sommes dues par l'Etat à la CNAMTS au titre de l'AME (en M€) | 2012 | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- | --- |
 | Insuffisance annuelle | 32,5 | 12,9 | 5,7 | 12,5 | -1 |
 | Opération d'apurement |  |  |  | -57,3 |  |
 | Dette cumulée au 31/12 | 38,7 | 51,7 | 57,3 | 12,5 | 11,5 |
-<!-- /tableau -->
 
-Source : Cour, à partir des NEB précédentes
+- **Source** : Cour, à partir des NEB précédentes
+<!-- /tableau -->
 
 Il faut de surcroît noter que seule l’AME de droit commun donne lieu à la comptabilisation d’une dette ; les soins urgents, pour lesquels l’État s’acquitte d’un forfait de 40 M€ quel que soit le niveau des dépenses engagées par la CNAMTS, ne fait pas l’objet d’un système équivalent. L’évolution d’une dotation forfaitaire à une dotation calibrée aux dépenses réellement encourues par l’assurance maladie, sur le modèle du mécanisme retenu pour l’AME de droit commun, mérite à cet égard d’être étudiée.
 
@@ -939,10 +901,8 @@ Outre les crédits alloués aux ARS au titre du FIR, qui représentent 55% du to
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
 
-###### Tableau n° 20 : Répartition des dépenses d’intervention du programme 204
-
 <!-- tableau id=p040-t206 pages=40 -->
-Tableau n° 20 :  Répartition des dépenses d’intervention du programme 204
+- **Titre** : Tableau n° 20 :  Répartition des dépenses d’intervention du programme 204
 
 | Catégorie | Exéc. 2016 (en AE) | Exéc. 2016 (en CP) |
 | --- | --- | --- |
@@ -987,10 +947,8 @@ S’agissant de l’évaluation de leur efficience et de leur efficacité prévu
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
-###### Tableau n° 21 : Évolution des dépenses fiscales de la mission Santé
-
 <!-- tableau id=p042-t194 pages=42 -->
-Tableau n° 21 :  Évolution des dépenses fiscales de la mission Santé
+- **Titre** : Tableau n° 21 :  Évolution des dépenses fiscales de la mission Santé
 
 | Programme | Mesure | Impôt concerné | 2014 (PAP 2015) | 2015 (PAP 2017) | 2016 (PAP 2017) | 2017 (PAP 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1007,9 +965,9 @@ Tableau n° 21 :  Évolution des dépenses fiscales de la mission Santé
 |  | Déduction de l'actif successoral des indemnitésliées à un accident ou à une maladie | Droits timbre | nc | nc | nc | nc |
 | Total 183 |  |  | 380 | 385 | 390 | 396 |
 | Total mission |  |  | 3263 | 3288 | 3268 | 3271 |
-<!-- /tableau -->
 
-Source : Cour, à partir des PAP 2015 et 2016
+- **Source** : Cour, à partir des PAP 2015 et 2016
+<!-- /tableau -->
 
 <!-- p. 43 -->
 <!-- entete-page: MISSION SANTÉ 43 -->
@@ -1064,10 +1022,8 @@ Le maintien de certains des indicateurs du programme 183 est discutable. Ainsi, 
 
 La maquette de performance du programme 204 ne comprend qu’un seul indicateur de qualité de service, l’indicateur 2.3 relatif au délai de traitement des autorisations de mise sur le marché (AMM). En cohérence avec les efforts de rationalisation des processus de traitement mis en œuvre par l’ANSM, les prévisions et réalisations liées à cet indicateur ont été orientées à la baisse au cours des derniers exercices.
 
-###### Tableau n° 22 : Évolution du délai de traitement des AMM par l’ANSM de 2014 à 2017
-
 <!-- tableau id=p045-t357 pages=45 -->
-Tableau n° 22 : Évolution du délai de traitement des AMM par l’ANSM de 2014 à 2017
+- **Titre** : Tableau n° 22 : Évolution du délai de traitement des AMM par l’ANSM de 2014 à 2017
 
 |  |  | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- |
@@ -1075,9 +1031,9 @@ Tableau n° 22 : Évolution du délai de traitement des AMM par l’ANSM de 2014
 | › | Réalisation | 152 | ND | ND |
 | › AMM décentralisée | Prévision | 370 | 300 | 200 |
 | › | Réalisation | 330 | ND | ND |
-<!-- /tableau -->
 
-Source : PAP 2017
+- **Source** : PAP 2017
+<!-- /tableau -->
 
 Les six indicateurs du programme 183 peuvent être assimilés à des indicateurs de qualité de service, en tant qu’ils portent sur les délais de traitement et de paiement des dossiers AME et FIVA et sur le contrôle des ressources déclarées des bénéficiaires de l’AME.
 
@@ -1086,10 +1042,8 @@ L’évolution des résultats au cours des exercices 2015 et 2016 apparaît conf
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
 
-###### Tableau n° 23 : Évolution des cibles et résultats des indicateurs du programme 183
-
 <!-- tableau id=p046-t206 pages=46 -->
-Tableau n° 23 :  Évolution des cibles et résultats des indicateurs du programme 183
+- **Titre** : Tableau n° 23 :  Évolution des cibles et résultats des indicateurs du programme 183
 
 | Objectif | Indicateur › N° | Indicateur › Intitulé | Cibles › 2012 | Cibles › 2013 | Cibles › 2014 | Cibles › 2015 | Cibles › 2016 | Résultats › 2012 | Résultats › 2013 | Résultats › 2014 | Résultats › 2015 | Résultats › 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1099,9 +1053,9 @@ Tableau n° 23 :  Évolution des cibles et résultats des indicateurs du program
 | › FIVA | 2.1 | Pourcentage des offres présentées aux victimes de pathologies graves dans le délai légal de 6 mois |  | 90 | 90 | 90 | 90 |  | 64 | 76 | 76 | 80 |
 | › | 2.2 | Pourcentage des offres payées aux victimes de pathologies graves dans le délai réglementaire de deux mois |  | 95 | 95 | 95 | 95 |  | 81 | 97 | 94 | 96 |
 | › | 2.2 | Pourcentage des offres payées aux victimes de pathologies bénignes dans le délai réglementaire de deux mois |  | 95 | 95 | 95 | 95 |  | 90 | 97 | 96 | 96 |
-<!-- /tableau -->
 
-Source : Ministère
+- **Source** : Ministère
+<!-- /tableau -->
 
 <!-- p. 47 -->
 <!-- entete-page: MISSION SANTÉ 47 -->
@@ -1138,10 +1092,8 @@ Il ne semble pas, néanmoins, que ces modifications de la répartition des comp�
 <!-- p. 49 -->
 <!-- entete-page: MISSION SANTÉ 49 -->
 
-###### Tableau n° 24 : Les mesures de transferts entre l’Etat et l’assurance maladie entre 2014 et 2017
-
 <!-- tableau id=p049-t206 pages=49 -->
-Tableau n° 24 : Les mesures de transferts entre l’Etat et l’assurance maladie entre 2014 et 2017
+- **Titre** : Tableau n° 24 : Les mesures de transferts entre l’Etat et l’assurance maladie entre 2014 et 2017
 
 |  | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- |

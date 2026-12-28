@@ -245,10 +245,8 @@ Dans le détail, l’évolution des crédits ouverts d’une année sur l’autr
 <!-- p. 17 -->
 <!-- entete-page: NOTE D’ANALYSE DE L’EXECUTION BUDGETAIRE 17 -->
 
-###### Tableau n° 1 : La programmation initiale des crédits (CP en M€)
-
 <!-- tableau id=p017-t184 pages=17 -->
-Tableau n° 1 : La programmation initiale des crédits (CP en M€)
+- **Titre** : Tableau n° 1 : La programmation initiale des crédits (CP en M€)
 
 | en M€ | LFI 2019 | Mesures de périmètre et de transfert | Détail | Tendanciel | Détail | Mesures nouvelles | Détail | LFI 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -279,9 +277,9 @@ Tableau n° 1 : La programmation initiale des crédits (CP en M€)
 | › programme 155 (hors titre 2) | 74,19 | -4,89 |  | -0,24 |  |  |  | 69,06 |
 | Total mission | 12 450,92 | 70,72 |  | 579,54 |  | -116,66 |  | 12 984,52 |
 | Total mission hors CAS | 12 267,98 | 70,72 |  | 585,62 |  | -116,66 |  | 12 807,66 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données budgétaires
+- **Source** : Cour des comptes d’après données budgétaires
+<!-- /tableau -->
 
 ###### 1.1.1.1 Les mesures de périmètre
 
@@ -386,10 +384,8 @@ C’est également le cas s’agissant du programme 155 : le recrutement de vaca
 
 Les crédits de paiement finalement exécutés s’établissent à 14 736 M€ en CP sur l’ensemble de la mission, soit respectivement 93 % des crédits ouverts et 94 % des crédits disponibles.
 
-###### Tableau n° 2 : Des crédits initiaux aux crédits consommés (en M€)
-
 <!-- tableau id=p022-t305 pages=22 -->
-Tableau n° 2 : Des crédits initiaux aux crédits consommés (en M€)
+- **Titre** : Tableau n° 2 : Des crédits initiaux aux crédits consommés (en M€)
 
 | En M€ | Programme 102 › AE | Programme 102 › CP | Programme 103 › AE | Programme 103 › CP | Programme 111 › AE | Programme 111 › CP | Programme 155 › AE | Programme 155 › CP | Total Mission › AE | Total Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -414,9 +410,9 @@ Tableau n° 2 : Des crédits initiaux aux crédits consommés (en M€)
 | › Annulations ( d ) | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 | Crédits disponibles | 6 875,68 | 6 364,72 | 10 751,20 | 8 442,07 | 66,02 | 96,44 | 698,64 | 705,77 | 18 391,54 | 15 609,00 |
 | Crédits consommés | 6 312,22 | 6 313,52 | 5 879,02 | 7 662,87 | 54,42 | 82,76 | 683,42 | 676,90 | 12 929,08 | 14 736,04 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les documents budgétaires et les réponses aux questionnaires adressés aux administrations.
+- **Source** : Cour des comptes d’après les documents budgétaires et les réponses aux questionnaires adressés aux administrations.
+<!-- /tableau -->
 
 <!-- p. 23 -->
 <!-- entete-page: NOTE D’ANALYSE DE L’EXECUTION BUDGETAIRE 23 -->
@@ -520,9 +516,9 @@ Il est à noter que pour le programme 102, des crédits ont été ouverts (330 M
 | Réserve initiale |  |
 | › | Dégels en gestion |
 | › Réserve | Utilisation de la réserve |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les réponses au questionnaire adressé à l’administration
+- **Source** : Cour des comptes, d’après les réponses au questionnaire adressé à l’administration
+<!-- /tableau -->
 
 Sur le programme 103, tous les crédits mis en réserve (257 M€ en AE et 242 M€ en CP) ont été dégelés et mobilisés pour faire face aux besoins de financement complémentaires.
 
@@ -858,10 +854,8 @@ Les dépenses d’intervention sont en majorité des dépenses de guichet, pour 
 <!-- p. 41 -->
 <!-- entete-page: NOTE D’ANALYSE DE L’EXECUTION BUDGETAIRE 41 -->
 
-###### Tableau n° 3 : Principaux dispositifs d’intervention
-
 <!-- tableau id=p041-t222 pages=41 -->
-Tableau n° 3 : Principaux dispositifs d’intervention
+- **Titre** : Tableau n° 3 : Principaux dispositifs d’intervention
 
 | En CP en M€ | Exéc. 2018 | Exéc. 2019 | LFI 2020 | Exéc. 2020 |
 | --- | --- | --- | --- | --- |
@@ -906,9 +900,9 @@ Tableau n° 3 : Principaux dispositifs d’intervention
 | Programme 111 (études, FACT et soutien négo collective) | 7,4 | 5,7 | 9,8 | 8,4 |
 | Dépenses réglementées (programme 111 - paritarisme) | 34,0 | 33,0 | 34,6 | 34,7 |
 | Total des dépenses d'intervention | 12 382 | 11 713 |  | 12 176 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données budgétaires
+- **Source** : Cour des comptes d’après données budgétaires
+<!-- /tableau -->
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
@@ -974,10 +968,8 @@ PEC en quartier prioritaire de la politique de la ville et en zone de revitalisa
 
 Finalement, les crédits exécutés s’établissent à 324 M€ en AE et 300 M€ en CP, soit une sous-exécution de 73 M€ (- 23 %) en AE et 65 M€ (- 18 %) en CP par rapport aux montants inscrits en LFI.
 
-###### Tableau n° 4 : Évolution 2012-2020 des contrats aidés
-
 <!-- tableau id=p045-t479 pages=45 -->
-Tableau n° 4 : Évolution 2012-2020 des contrats aidés
+- **Titre** : Tableau n° 4 : Évolution 2012-2020 des contrats aidés
 
 |  | 2015 réalisé | 2016 réalisé | 2017 réalisé | 2018 réalisé | 2019 réalisé | 2020 › LFI | 2020 › réalisé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -997,9 +989,9 @@ Tableau n° 4 : Évolution 2012-2020 des contrats aidés
 | taux moyen de prise en charge du SMIC | 53,3% | 66,6% | 68,9% | 72,2% | 73,0% |  | 75,0% |
 | durée hebdomadaire en heures | 33,8 | 33,6 | 33,6 | 33,1 | 34,1 |  | 35,0 |
 | Total | 461 612 | 456 316 | 291 377 | 131 272 | 82 992 | 100 000 | 77 733 |
-<!-- /tableau -->
 
-Source : DGEFP
+- **Source** : DGEFP
+<!-- /tableau -->
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
@@ -1113,10 +1105,8 @@ Le nombre d’entrées en PACEA a atteint 349 886 ; le montant des allocations P
 
 Enfin, on note une sous-consommation de 28 M€ (- 7,5 %) de l’enveloppe de financement des missions locales. Celle-ci provient de la mise en réserve des crédits et de l’utilisation des 20 M€ prévus en LFI pour financer les associations régionales des missions locales, l’obligation de formation des jeunes âgés de 16 à 18 ans (transfert vers le programme 216 pour des développements informatiques) et l’expérimentation du service public de l’insertion.
 
-###### Tableau n° 6 : Évolution 2014-2020 des financements de l’État alloués aux missions locales
-
 <!-- tableau id=p051-t360 pages=51 -->
-Tableau n° 6 : Évolution 2014-2020 des financements de l’État alloués aux missions locales
+- **Titre** : Tableau n° 6 : Évolution 2014-2020 des financements de l’État alloués aux missions locales
 
 | En CP (M€) | 2014 réalisé | 2015 réalisé | 2016 réalisé | 2017 réalisé | 2018 réalisé | 2019 réalisé | 2020 › LFI | 2020 › réalisé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1134,9 +1124,9 @@ Tableau n° 6 : Évolution 2014-2020 des financements de l’État alloués aux 
 | Fonds d'insertion professionnelle des jeunes (FIPJ) | 9,8 | 8,0 | 3,8 | 1,3 | 0,4 |  | 0,0 | 0,0 |
 | Actions de parrainage | 3,0 | 4,4 | 4,0 | 4,8 | 4,6 | 5,2 | 5,0 | 4,7 |
 | TOTAL | 1 322,5 | 1 689,6 | 1 733,3 | 1 513,2 | 1 134,8 | 990,0 | 848,3 | 837,6 |
-<!-- /tableau -->
 
-Sources : DGEFP et Direction du budget
+- **Source** : DGEFP et Direction du budget
+<!-- /tableau -->
 
 ###### 2.1.1.7 L’aide aux employeurs de salariés en contrat de professionnalisation
 
@@ -1271,10 +1261,8 @@ Contrairement à 2019 où ces dispositifs avaient nécessité des besoins compl�
 <!-- p. 57 -->
 <!-- entete-page: NOTE D’ANALYSE DE L’EXECUTION BUDGETAIRE 57 -->
 
-###### Tableau n° 8 : Écarts LFI-Exécution sur les compensations d’exonération de cotisations sociales – hors alternance (CP, en M€)
-
 <!-- tableau id=p057-t234 pages=57 -->
-Tableau n° 8 : Écarts LFI-Exécution sur les compensations d’exonération de cotisations sociales – hors alternance (CP, en M€)
+- **Titre** : Tableau n° 8 : Écarts LFI-Exécution sur les compensations d’exonération de cotisations sociales – hors alternance (CP, en M€)
 
 | Dispositif | 2019 › LFI | 2019 › Exé | 2019 › Ecart | 2019 › en % | 2020 › LFI | 2020 › Exé | 2020 › Ecart | 2020 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1284,9 +1272,9 @@ Tableau n° 8 : Écarts LFI-Exécution sur les compensations d’exonération de
 | Déduction forfaitaire services à la personne | 388 | 410 | 22 | 6% | 406 | 390 | -16 | -4% |
 | Exonérations territoriales | 117 | 143 | 26 | 22% | 119 | 114 | -5 | -4% |
 | Total | 3 416 | 3 752 | 336 | 10% | 3 828 | 3 625 | -203 | -5% |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 La Cour a déjà eu l’occasion d’alerter sur les difficultés de pilotage des compensations d’exonérations de cotisations sociales. L’estimation de leur montant est communiquée trimestriellement par l’Agence centrale des organismes de sécurité sociale (Acoss) à la DGEFP et à la direction du budget.
 
@@ -1458,10 +1446,8 @@ La direction générale du travail estime nécessaire, compte tenu du rôle et d
 
 La mission Travail et emploi a respecté le plafond d’emplois défini en LFR (8 683 ETPT) avec 8 643 ETPT exécutés. L’effort de maîtrise des effectifs de l’État s’est poursuivi, avec une nouvelle diminution du plafond d’emplois à hauteur de 253 ETPT en LFI et de 169 ETPT en LFR.
 
-###### Tableau n° 10 : Plafond et schéma d’emplois 2016-2020
-
 <!-- tableau id=p065-t485 pages=65 -->
-Tableau n° 10 : Plafond et schéma d’emplois 2016-2020
+- **Titre** : Tableau n° 10 : Plafond et schéma d’emplois 2016-2020
 
 | en ETPT | 2016 | 2017 | 2018 | 2019 | 2020 | Evolution 2020/2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2039,10 +2025,8 @@ L’engagement des régions est sensiblement supérieur aux plans exceptionnels 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
 
-###### Tableau n° 11 : Pactes régionaux d’investissement dans les compétences (PRIC 2019-2022)
-
 <!-- tableau id=p092-t193 pages=92 -->
-Tableau n° 11 : Pactes régionaux d’investissement dans les compétences (PRIC 2019-2022)
+- **Titre** : Tableau n° 11 : Pactes régionaux d’investissement dans les compétences (PRIC 2019-2022)
 
 | Régions | Date de signature du PRIC 2019 | Consommation AE (en €) › 2019 | Consommation AE (en €) › REJB 2019 | Consommation AE (en €) › 2020 | Consommation CP (en €) › 2019 | Consommation CP (en €) › 2020 | Consommation CP (en €) › Restes à mandater |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2078,9 +2062,9 @@ Tableau n° 11 : Pactes régionaux d’investissement dans les compétences (PRI
 | MEDEF - Martinique |  |  |  | 140 000 |  | 84 000 | 56 000 |
 | Total Autres |  | 62 150 | 0 | 574 750 | 18 645 | 301 375 | 316 880 |
 | Total |  | 1 251 749 578 | -37 095 987 | 1 591 843 346 | 596 565 437 | 1 027 687 134 | 860 129 460 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les réponses au questionnaire envoyé à l’administration
+- **Source** : Cour des comptes d’après les réponses au questionnaire envoyé à l’administration
+<!-- /tableau -->
 
 ###### Programmes d’actions nationales et appels à projets
 
@@ -2107,10 +2091,8 @@ Les dépenses de fonctionnement du PIC portées par le programme 155 se sont él
 
 - 5,5 M€ en AE et 4,6 M€ en CP au titre des systèmes d’information.
 
-###### Tableau n° 12 : Consommation des crédits PIC sur le P155
-
 <!-- tableau id=p093-t351 pages=93 -->
-Tableau n° 12 : Consommation des crédits PIC sur le P155
+- **Titre** : Tableau n° 12 : Consommation des crédits PIC sur le P155
 
 | Systèmes d'information Communication Etudes et évaluations Personnel Sous-total Sour | Consommation AE (en €) 2018 2019 2020 Total | Consommation AE (en €) 2018 2019 2020 Total | Consommation AE (en €) 2018 2019 2020 Total | Consommation AE (en €) 2018 2019 2020 Total | Consommation CP (en €) 2018 2019 2020 Total | Consommation CP (en €) 2018 2019 2020 Total | Consommation CP (en €) 2018 2019 2020 Total | Consommation CP (en €) 2018 2019 2020 Total | Restes à payer CP (en €) Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2217,10 +2199,8 @@ Le fonds de solidarité : un opérateur de l’État à supprimer, rapport publi
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
 
-##### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
-
 <!-- tableau id=p098-t194 pages=98 -->
-Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
+- **Titre** : Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2019 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |
@@ -2269,10 +2249,8 @@ Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution b
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
 
-##### Annexe n° 3 : Évolution 2015-2020 de l’insertion par l’activité économique
-
 <!-- tableau id=p104-t194 pages=104 -->
-Annexe n° 3 : Évolution 2015-2020 de l’insertion par l’activité économique
+- **Titre** : Annexe n° 3 : Évolution 2015-2020 de l’insertion par l’activité économique
 
 |  | 2015 réalisé | 2016 réalisé | 2017 réalisé | 2018 2019 réalisé réalisé | 2018 2019 réalisé réalisé | 2020 › LFI | 2020 › réalisé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2311,10 +2289,9 @@ Annexe n° 3 : Évolution 2015-2020 de l’insertion par l’activité économiq
 | › Coût budgétaire pour l'Etat (CP en M€) | 815,7 | 765,7 | 1 018,8 | 1 113,5 | 1 547,0 | 1 002,3 | 1 054,8 |
 | › Nombre d'ETP conventionnés (hors EITI) | 67 106 | 68 626 | 69 672 | 70 626 | 88 627 | 81 548 | 61 940 |
 
-* Le coût budgétaire diffère compte-tenu de la modulation des aides aux postes (de +0% à +10% du socle) et des modalités de versement à l'ASP.
+- **Note** : * Le coût budgétaire diffère compte-tenu de la modulation des aides aux postes (de +0% à +10% du socle) et des modalités de versement à l'ASP.
+- **Source** : DGEFP
 <!-- /tableau -->
-
-Source : DGEFP
 
 <!-- p. 105 -->
 <!-- entete-page: NOTE D’ANALYSE DE L’EXECUTION BUDGETAIRE 105 -->
@@ -2334,10 +2311,8 @@ Source : DGEFP
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
 
-##### Annexe n° 7 : Les dépenses fiscales de la mission Travail et emploi
-
 <!-- tableau id=p108-t194 pages=108-109 -->
-Annexe n° 7 : Les dépenses fiscales de la mission Travail et emploi
+- **Titre** : Annexe n° 7 : Les dépenses fiscales de la mission Travail et emploi
 
 |  |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

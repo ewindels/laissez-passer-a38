@@ -148,10 +148,8 @@ Le montant de la dotation sollicitée dans le cadre de l’annexe au projet de l
 <!-- p. 11 -->
 <!-- entete-page: PLF 2021 PRÉSIDENCE DE LA RÉPUBLIQUE Pouvoirs publics Mission 11 -->
 
-## PRÉSENTATION DU BUDGET 2021
-
 <!-- tableau id=p011-t190 pages=11 -->
-PRÉSENTATION DU BUDGET 2021
+- **Titre** : PRÉSENTATION DU BUDGET 2021
 
 | DEPENSES (en €) | BUDGET 2020 › AE | BUDGET 2020 › CP | BUDGET 2021 › AE | BUDGET 2021 › CP | Part dans le budget 2021 › AE | Part dans le budget 2021 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -198,7 +196,7 @@ PRÉSENTATION DU BUDGET 2021
 ## LES DÉPENSES
 
 <!-- tableau id=p012-t192 pages=12 -->
-Les dépenses sont ventilées en quatre grandes catégories :
+- **Titre** : Les dépenses sont ventilées en quatre grandes catégories :
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -283,7 +281,7 @@ Afin de maintenir les capacités opérationnelles des systèmes informatiques et
 ## La gestion immobilière (3,850 M€ en AE, 2,129 M€ en CP)
 
 <!-- tableau id=p014-t428 pages=14 -->
-Dans le domaine de la gestion immobilière, la poursuite de la mise en œuvre du schéma directeur se traduira en 2021 par les projets les plus importants suivants :
+- **Titre** : Dans le domaine de la gestion immobilière, la poursuite de la mise en œuvre du schéma directeur se traduira en 2021 par les projets les plus importants suivants :
 
 | Description succincte des projets ciblés | Montant (€) |
 | --- | --- |
@@ -302,7 +300,7 @@ Afin de respecter la recommandation de la Cour des comptes de préserver et d’
 Les crédits d’investissement affectés à la sécurité visent à conforter ou à renforcer les moyens de protection mis à la disposition du personnel de la direction de la sécurité de la présidence de la République (DSPR) et à améliorer la sûreté des différentes infrastructures de la présidence.
 
 <!-- tableau id=p014-t711 pages=14 -->
-Les investissements les plus significatifs sont les suivants :
+- **Titre** : Les investissements les plus significatifs sont les suivants :
 
 | Description succincte des projets ciblés | Montant (€) |
 | --- | --- |
@@ -316,7 +314,7 @@ Les investissements les plus significatifs sont les suivants :
 ## La communication numérique (0,497 M€ en AE et 0,497 M€ en CP)
 
 <!-- tableau id=p015-t168 pages=15 -->
-Les investissements les plus importants dans ce domaine sont les suivants :
+- **Titre** : Les investissements les plus importants dans ce domaine sont les suivants :
 
 | Description succincte des projets ciblés | Montant (€) |
 | --- | --- |
@@ -465,10 +463,8 @@ Alors que le budget pour 2020 présentait une inflexion notable par rapport au b
 
 Le tableau ci-après donne les principaux postes du budget et leur évolution depuis 20197.
 
-## Tableau n° 1 : Budget 2021 de l’Assemblée nationale (synthèse)
-
 <!-- tableau id=p020-t282 pages=20 -->
-Tableau n° 1 : Budget 2021 de l’Assemblée nationale (synthèse)
+- **Titre** : Tableau n° 1 : Budget 2021 de l’Assemblée nationale (synthèse)
 
 |  |  | Budget 2019 | Réalisé 2019 | Taux exécution | Budget 2020 | Budget 2021 | Var. budget 2021/2020 › Δ absolu | Var. budget 2021/2020 › Δ % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -496,9 +492,9 @@ Tableau n° 1 : Budget 2021 de l’Assemblée nationale (synthèse)
 | D - RECETTES BUDGÉTAIRES PROPRES |  | 3 179 800 | 6 234007 | 192,46% | 1 416 000 | 1 835 500 | 419 500 | 29,63% |
 | E - DOTATION DE L'ÉTAT |  | 517 890 000 | 517 890 000 |  | 517 890 000 | 517 890 000 | 0 | 0,00% |
 | E - SOLDE BUDGÉTAIRE (D+E-C) |  | -47 066 279 | -22 780 144 |  | -49 070 306 | -42 897 616 | 6 172 690 | -12,58% |
-<!-- /tableau -->
 
-Source : Assemblée nationale
+- **Source** : Assemblée nationale
+<!-- /tableau -->
 
 Malgré leur baisse de budget à budget, les dépenses de fonctionnement resteraient toutefois supérieures aux dépenses réelles de 2019 (+ 1,68 %), les dépenses d’investissement apparaissant quant à elles en très forte hausse (+30 %) par rapport au réalisé 2019.
 
@@ -513,19 +509,17 @@ Compte tenu de ressources budgétaire propres s’élevant à 1,83 M€, en hau
 
 L’Assemblée nationale réfléchit à l’établissement d’une programmation budgétaire pluriannuelle, qui n’existe pas encore. Le tableau et le graphique ci-après présentent l’évolution pluriannuelle des dépenses depuis 2012.
 
-## Tableau n° 2 : Dépenses budgétaires de 2013 à 2021
-
 <!-- tableau id=p021-t222 pages=21 -->
-Tableau n° 2 : Dépenses budgétaires de 2013 à 2021
+- **Titre** : Tableau n° 2 : Dépenses budgétaires de 2013 à 2021
 
 | Arrondis en M€ | 2012 réalisé | 2013 réalisé | 2014 réalisé | 2015 réalisé | 2016 réalisé | 2017 réalisé | 2018 réalisé | 2019 réalisé | 2020 budget initial | 2021 budget initial |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses de la section de fonctionnement | 520,1 | 518,3 | 505,3 | 508,0 | 506,2 | 544,1 | 523,2 | 524,0 | 535,7 | 532,7 |
 | Dépenses de la section d’investissement | 21,6 | 12,3 | 14,1 | 17,2 | 18,0 | 32,2 | 19,9 | 22,9 | 32,7 | 29,9 |
 | Total des dépenses budgétaires | 541,7 | 530,6 | 519,4 | 525,2 | 524,3 | 576,3 | 543,1 | 546,9 | 568,4 | 562,6 |
-<!-- /tableau -->
 
-Source : Commission commune des crédits de l’Assemblée nationale et du Sénat
+- **Source** : Commission commune des crédits de l’Assemblée nationale et du Sénat
+<!-- /tableau -->
 
 ## Graphique n° 2 : Évolution des dépenses de l’Assemblée nationale depuis 2012
 
@@ -680,10 +674,8 @@ Les dépenses d’investissement passent de 32,68 M€ dans le budget pour 2020 
 
 - la rénovation de deux des trois ascenseurs de la zone « Ministres », à hauteur de 0,17 M€ en 2021.
 
-## Tableau n° 3 : Programmation pluriannuelle des travaux immobiliers actualisée
-
 <!-- tableau id=p026-t578 pages=26 -->
-Tableau n° 3 : Programmation pluriannuelle des travaux immobiliers actualisée
+- **Titre** : Tableau n° 3 : Programmation pluriannuelle des travaux immobiliers actualisée
 
 | Arrondis en M€ | 2019 › PPTI 2018 | 2019 › Révision 2019 | 2019 › Réalisé | 2020 › PPTI 2018 | 2020 › Révision 2019 | 2020 › Estimation Exécution 2020 | 2021 › PPTI 2018 | 2021 › Révision 2019 | 2021 › Budget 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -691,9 +683,9 @@ Tableau n° 3 : Programmation pluriannuelle des travaux immobiliers actualisée
 | Investissements hors opérations identifiées | 1,5 | 1,5 | 1,5 | 1,5 | 1,5 | 2 | 1,5 | 1,5 |  |
 | « Réserve programmatique » à affecter | 1,4 | - |  | 0,4 | 0,7 |  | 1,7 | 2,7 | 1 |
 | Total | 18,0 | 18,2 | 17,5 | 18,0 | 24,8 | 16 | 18,0 | 18,0 | 21,8 |
-<!-- /tableau -->
 
-Source : Assemblée nationale. PPTI : Programmation pluriannuelle des travaux immobiliers
+- **Source** : Assemblée nationale. PPTI : Programmation pluriannuelle des travaux immobiliers
+<!-- /tableau -->
 
 Il est à noter que la programmation ne fait pas actuellement de distinction entre les travaux liés à l’entretien du patrimoine historique et ceux liés aux besoins fonctionnels de l’Assemblée.
 
@@ -735,10 +727,8 @@ Ainsi, le solde budgétaire de 2019 (- 22,8 M€) est différent du résultat co
 <!-- p. 28 -->
 <!-- entete-page: 28 Pouvoirs publics Mission ASSEMBLÉE NATIONALE PLF 2021 -->
 
-## Tableau n° 4 : Passage des données budgétaires au résultat comptable (2017-2019)
-
 <!-- tableau id=p028-t140 pages=28 -->
-Tableau n° 4 : Passage des données budgétaires au résultat comptable (2017-2019)
+- **Titre** : Tableau n° 4 : Passage des données budgétaires au résultat comptable (2017-2019)
 
 | Arrondis en M€ | Comptes 2017 | Comptes 2018 | Comptes 2019 |
 | --- | --- | --- | --- |
@@ -753,25 +743,23 @@ Tableau n° 4 : Passage des données budgétaires au résultat comptable (2017
 | Produits extrabudgétaires (E) | 20,6 | 19,9 | 19,8 |
 | Charges extrabudgétaires (F) | 30,0 | 30,3 | 30 |
 | Résultat comptable (C+D+E-F) | - 26,9 | - 8,1 | - 10,1 |
-<!-- /tableau -->
 
-Source : Commission commune des crédits de l’Assemblée nationale et du Sénat
+- **Source** : Commission commune des crédits de l’Assemblée nationale et du Sénat
+<!-- /tableau -->
 
 Par ailleurs, il existe des différences significatives entre le résultat budgétaire prévu et le résultat budgétaire constaté. Ainsi le résultat effectif pour 2019 s’est établi à - 22,8 M€ pour un résultat anticipé à -47,1 M€, soit une amélioration de 24,3 M€ due principalement à une surévaluation des charges parlementaires et des dépenses d’investissement 24. Une telle surestimation des dépenses budgétaires a été fréquente dans la période récente et n’est pas à écarter pour le budget prévu pour 202125.
 
 Il est par ailleurs rappelé que la valeur nette des disponibilités de l’Assemblée nationale au sens comptable, au 31 décembre 2019, était de 0,5 M€ (contre 8,1 M€ au 31 décembre 2018) 26. En outre, l’Assemblée disposait également à cette date de valeurs mobilières déplacement d’une valeur de 21,1 M€ (contre 20,6 M€, fin 2018) et de titres placés dans un fonds commun de placement, inscrit au bilan pour sa valeur historique (104,60 M€), mais dont la valeur liquidative était de 283,2 M€ au 31 décembre 2019 (contre 261,10 M€ au 31 décembre 2018). Même si l’évolution de ces actifs au 31 décembre 2021 - actifs inégalement mobilisables - est difficile à prévoir (les marchés financiers étant particulièrement volatiles dans la période actuelle27) ils permettront de financer les besoins de trésorerie liés au déficit comptable et aux investissements.
 
-## Tableau n° 5 : Valeur liquidative de titres immobilisés détenus par l'Assemblée nationale (au 31/12)
-
 <!-- tableau id=p028-t544 pages=28 -->
-Tableau n° 5 : Valeur liquidative de titres immobilisés détenus par l'Assemblée nationale (au 31/12)
+- **Titre** : Tableau n° 5 : Valeur liquidative de titres immobilisés détenus par l'Assemblée nationale (au 31/12)
 
 | En M€ | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Titres immobilisés | 281,2 | 310,8 | 319,5 | 262,3 | 270,3 | 261,1 | 283,2 |
-<!-- /tableau -->
 
-Source : rapport de certification des comptes de l’Assemblée nationale
+- **Source** : rapport de certification des comptes de l’Assemblée nationale
+<!-- /tableau -->
 
 L’Assemblée nationale est engagée dans une réflexion sur la manière de faciliter la compréhension du passage du solde budgétaire (le prélèvement sur disponibilités) au résultat comptable. La mise en place d’une comptabilité d’analyse des coûts compléterait le dispositif d’amélioration du suivi des dépenses.
 
@@ -836,19 +824,17 @@ Les dépenses d’investissement s’inscrivent dans un cycle exceptionnel de tr
 
 1Bâtiment qui jouxte le bâtiment RB (36 rue de Vaugirard), relié au bâtiment RA (26 rue de Vaugirard) par la passerelle qui enjambe la rue Garancière. Il abrite au RDC et au sous-sol notamment les cuisines du restaurant libre-service, et en étage des bureaux de Sénateurs et administratifs
 
-## Tableau n° 1 : Évolution des dépenses constatées du Sénat
-
 <!-- tableau id=p031-t425 pages=31 -->
-Tableau n° 1 :  Évolution des dépenses constatées du Sénat
+- **Titre** : Tableau n° 1 :  Évolution des dépenses constatées du Sénat
 
 | (en M€) | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 4,2 | 5,7 | 11,2 | 17,0 | 7,9 | 24,4 | 19,6 | 18,4 |
 | Fonctionnement | 326,4 | 321,7 | 320,8 | 316,4 | 317,0 | 320,7 | 308,2 | 315,2 |
 | Total des dépenses | 330,6 | 327,4 | 332,1 | 333,4 | 324,9 | 345,1 | 327,8 | 333,6 |
-<!-- /tableau -->
 
-Source : Sénat
+- **Source** : Sénat
+<!-- /tableau -->
 
 L’écart entre budget et exécution  est de 5,7 % en 2019 (20,4 M€ de sous-exécution par rapport au budget réparti). Cette moindre consommation des crédits budgétés est comparable à 2018 (- 6,6 %) et à 2017 (- 5,1 %) soit un retour à la moyenne des écarts constatée jusqu’en 2014, en rupture avec les années 2015 et 2016 au cours desquelles l’écart avait été ramené à seulement 2 %. Cette reprise de la sous-exécution depuis 2017 tient notamment à l’imprévisibilité des décalages d’exécution du programme complexe de travaux d’investissement.
 
@@ -948,10 +934,8 @@ Outre les indemnités versées aux sénateurs, ces dépenses au titre des 348 s�
 <!-- p. 37 -->
 <!-- entete-page: PLF 2021 SÉNAT Pouvoirs publics Mission 37 -->
 
-## Tableau n° 5 : dépenses liées au mandat parlementaire
-
 <!-- tableau id=p037-t178 pages=37 -->
-Tableau n° 5 : dépenses liées au mandat parlementaire
+- **Titre** : Tableau n° 5 : dépenses liées au mandat parlementaire
 
 | En M€ | Budget exécuté 2018 | Budget exécuté 2019 | Budget réparti 2020 | Projet de budget 2021 |
 | --- | --- | --- | --- | --- |
@@ -959,9 +943,9 @@ Tableau n° 5 : dépenses liées au mandat parlementaire
 | Charges de sécurité sociale, de prévoyance, de pensions et les accessoires de pensions | 14,3 | 14,3 | 14,5 | 14,9 |
 | Aides à l’exercice du mandat parlementaire | 93 | 101,1 | 108,6 | 102,7 |
 | Total | 138,9 | 147 | 154,8 | 149,7 |
-<!-- /tableau -->
 
-Source : Sénat, Commission commune des crédits de l’Assemblée nationale et du Sénat
+- **Source** : Sénat, Commission commune des crédits de l’Assemblée nationale et du Sénat
+<!-- /tableau -->
 
 - Les indemnités des sénateurs
 
@@ -1056,10 +1040,8 @@ Après ce cycle de mise aux normes des bâtiments, un nouveau cycle d’investis
 
 Le Sénat couvre ses missions institutionnelles grâce à ses trois ressources : la dotation de l’État stable depuis 10 ans, les produits divers également stables et inférieurs à 5 M€ et les prélèvements sur disponibilités qui constituent la part la plus variable de ces ressources.
 
-## Tableau n° 6 : les ressources de l'action n° 1 Sénat inscrites en budget initial
-
 <!-- tableau id=p040-t282 pages=40 -->
-Tableau n° 6 : les ressources de l'action n° 1 Sénat inscrites en budget initial
+- **Titre** : Tableau n° 6 : les ressources de l'action n° 1 Sénat inscrites en budget initial
 
 | Ressources pour missions institutionnelles (en €) | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- |
@@ -1067,9 +1049,9 @@ Tableau n° 6 : les ressources de l'action n° 1 Sénat inscrites en budget init
 | Produits divers | 4 891 180 | 4 885 224 | 4 866 974 | 4 714 959 |
 | Prélèvement sur disponibilités | 22 265 239 | 25 031 394 | 29 248 524 | 20 008 992 |
 | Ressources totales | 339 384 119 | 342 144 318 | 346 343 198 | 336 951 651 |
-<!-- /tableau -->
 
-Source : Commission commune des crédits de l’Assemblée nationale et du Sénat à partir des données du Sénat
+- **Source** : Commission commune des crédits de l’Assemblée nationale et du Sénat à partir des données du Sénat
+<!-- /tableau -->
 
 La dotation de l’État versée au Sénat au titre de sa mission institutionnelle est fixée pour 2021 à 312,2 M€, montant identique à celui retenu en 2020. Compte tenu d’un prélèvement sur les disponibilités, prévu à 20 M€ et de produits divers de 4,7 M €, les crédits dont disposera le Sénat pour ses missions institutionnelles s’élèveront en 2021 à 336,9 M€ (contre 346,3 M€ inscrits en 2020, compte non tenu en exécution de l’impact à la baisse de la crise sanitaire).
 
@@ -1109,10 +1091,8 @@ Le montant des produits attendus est en forte progression de 50,83 % par rapport
 
 ## ACTION N° 03 : MUSÉE DU LUXEMBOURG
 
-## Tableau n° 8 : Crédits et exécution du budget de l’action « Musée du Luxembourg » 2019-2021
-
 <!-- tableau id=p042-t215 pages=42 -->
-Tableau n° 8 : Crédits et exécution du budget de l’action « Musée du Luxembourg » 2019-2021
+- **Titre** : Tableau n° 8 : Crédits et exécution du budget de l’action « Musée du Luxembourg » 2019-2021
 
 |  | Budget 2019 | Exécuté 2019 | Taux d’exécution | Budget 2020 | Budget 2021 | Variation 2021/2020 › En valeur | Variation 2021/2020 › En % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1122,9 +1102,9 @@ Tableau n° 8 : Crédits et exécution du budget de l’action « Musée du Luxe
 | Produits | 235000 | 257900 | 109,74% | 182000 | 150000 | -32000 | -17,58% |
 | Prélèvements sur disponibilités | -67300 | -118612 | 176,24% | -14300 | 18200 | 32500 | -227,27% |
 | Dotation du budget de l’Etat | 0 | 0 | NS | 0 | 0 | 0 | NS |
-<!-- /tableau -->
 
-Source : Sénat, présentation Commission commune des crédits de l’Assemblée nationale et du Sénat
+- **Source** : Sénat, présentation Commission commune des crédits de l’Assemblée nationale et du Sénat
+<!-- /tableau -->
 
 ## LES DÉPENSES
 
@@ -1151,10 +1131,8 @@ Il convient de rappeler que la définition du résultat budgétaire utilisée pa
 
 Ainsi, le résultat budgétaire réalisé de 2019 (- 1 M€), sur lequel l’impact des investissements est très important (près de 20 M€ par exercice), est différent du résultat comptable pour ce même exercice (+ 9,87 M€) et il est très probable qu’il en sera de même en 2020, 2021 et 2022. Cette information ne permet nullement de considérer si le Sénat dispose des moyens durables de financer l’entretien de son patrimoine institutionnel.
 
-## Tableau n° 9 : Passage des données budgétaires au résultat comptable (2018-2019)
-
 <!-- tableau id=p043-t256 pages=43 -->
-Tableau n° 9 : Passage des données budgétaires au résultat comptable (2018-2019)
+- **Titre** : Tableau n° 9 : Passage des données budgétaires au résultat comptable (2018-2019)
 
 | Arrondis en M€ | Comptes 2018 | Comptes 2019 |
 | --- | --- | --- |
@@ -1169,26 +1147,24 @@ Tableau n° 9 : Passage des données budgétaires au résultat comptable (2018-2
 | Produits extrabudgétaires (E) | 991 546 | 2 144 839 |
 | Charges extrabudgétaires (F) | 9 153 821 | 9 630 989 |
 | Résultat comptable (C+D+E-F) | 14 888 317 | 9 873 448 |
-<!-- /tableau -->
 
-Source : Commission commune des crédits de l’Assemblée nationale et du Sénat
+- **Source** : Commission commune des crédits de l’Assemblée nationale et du Sénat
+<!-- /tableau -->
 
 Par ailleurs, il existe des différences significatives entre le résultat budgétaire prévu et le résultat budgétaire constaté. Ainsi le résultat effectif pour 2018 a été un excédent et pour 2019 un faible déficit mais il a pour contrepartie de très importants reports automatiques d’opérations pluriannuelles (19,5 M€ en 2018, 12,4 M€ en 2019) pour des raisons opérationnelles et qui s’ajoutent au dépenses des années suivantes.
 
 Les disponibilités du Sénat sont inscrites à l’actif du bilan du Sénat « stricto sensu » sous forme d’immobilisations financières, et sont rassemblées dans un compte qui porte le nom de Réserve spéciale d’intervention. Ces disponibilités permettent en tant que de besoin d’assurer l’équilibre emploi-ressources du budget annuel, principalement pour couvrir sa section d’investissement. Le prélèvement sur disponibilité peut différer entre son montant inscrit au budget et son montant constaté en exécution compte tenu des conditions d’exécution dudit budget (reports dans l’exécution des investissements, économies réalisées sur le budget de fonctionnement).
 
-## Tableau n° 10 : Prélèvement sur disponibilités inscrit et exécuté 2016-2019
-
 <!-- tableau id=p043-t631 pages=43 -->
-Tableau n° 10 : Prélèvement sur disponibilités inscrit et exécuté 2016-2019
+- **Titre** : Tableau n° 10 : Prélèvement sur disponibilités inscrit et exécuté 2016-2019
 
 | Prélèvement sur disponibilité | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- |
 | Inscrit au budget | 3 407 410,00 € | 29 299 464,00 € | 22 239 064,00 € | 24 975 594,00 € |
 | › Exécuté | -4 860 558,00 € | 8 450 764,00 € | -3 451 331,00 € | 992 375,00 € |
-<!-- /tableau -->
 
-Source : Commission commune des crédits de l’Assemblée nationale et du Sénat
+- **Source** : Commission commune des crédits de l’Assemblée nationale et du Sénat
+<!-- /tableau -->
 
 La valeur nette des disponibilités du Sénat en valeur de marché s’élève à 133 M€. Le Sénat ne dispose pas d’autres disponibilités. À la clôture 2019, en valeur comptable, les actifs mobilisables s’élèvent à 146,39 M€ (immobilisations financières nettes ou RSI, créances diverses et autres disponibilités) desquels il faut déduire les dettes à court terme (notamment factures non parvenues à la clôture) pour 21,8 M€.
 
@@ -1344,10 +1320,8 @@ Le budget d’investissement s’établit à un total de 1 062 898 € (dont 530
 
 Le tableau suivant récapitule les crédits demandés pour 2021 par l’Assemblée nationale et le Sénat. Les évolutions présentées ci-dessous conduisent à prévoir des dotations de l’État inchangées par rapport à celles de l’exercice 2020 pour l’Assemblée nationale, le Sénat, et « La Chaîne parlementaire ».
 
-## Tableau 2 : Les crédits demandés pour 2021 par l’Assemblée nationale et le Sénat
-
 <!-- tableau id=p049-t613 pages=49 -->
-Tableau 2 : Les crédits demandés pour 2021 par l’Assemblée nationale et le Sénat
+- **Titre** : Tableau 2 : Les crédits demandés pour 2021 par l’Assemblée nationale et le Sénat
 
 | (en €) | Dotation 2018 | Dotation 2019 | Dotation 2020 | Dotation 2021 | Variation 2020/2021 › en valeur absolue | Variation 2020/2021 › en % |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1359,9 +1333,9 @@ Tableau 2 : Les crédits demandés pour 2021 par l’Assemblée nationale et le 
 | Dotation « La Chaîne parlementaire » | 34 687 162 | 34 289 162 | 34 289 162 | 34 289 162 | 0 | 0,00 % |
 | › Action « LCP-AN » | 16 641 162 | 16 641 162 | 16 641 162 | 16 641 162 | 0 | 0,00 % |
 | › Action « Public Sénat » | 18 046 000 | 17 648 000 | 17 648 000 | 17 648 000 | 0 | 0,00 % |
-<!-- /tableau -->
 
-Source : Commission commune des crédits de l’Assemblée nationale et du Sénat
+- **Source** : Commission commune des crédits de l’Assemblée nationale et du Sénat
+<!-- /tableau -->
 
 <!-- p. 51 -->
 <!-- entete-page: PLF 2021 CONSEIL CONSTITUTIONNEL Pouvoirs publics Mission 51 -->
@@ -1382,10 +1356,8 @@ Au bénéfice notamment d’économies espérées dans le cadre d’un plan d’
 
 Les dépenses d’investissement correspondent en particulier à des investissements au titre de la transformation numérique et la sécurité informatique pour un montant de 1,892 M€
 
-## RÉPARTITION DU BUDGET PRÉVISIONNEL 2020 ENTRE LES ACTIONS
-
 <!-- tableau id=p051-t460 pages=51 -->
-RÉPARTITION DU BUDGET PRÉVISIONNEL 2020 ENTRE LES ACTIONS
+- **Titre** : RÉPARTITION DU BUDGET PRÉVISIONNEL 2020 ENTRE LES ACTIONS
 
 | Actions | Membres | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -1405,7 +1377,7 @@ RÉPARTITION DU BUDGET PRÉVISIONNEL 2020 ENTRE LES ACTIONS
 Les prévisions budgétaires pour l’année 2021 sont identiques aux sommes allouées pour l’exercice 2020.
 
 <!-- tableau id=p052-t238 pages=52 -->
-La somme demandée est identique à celle de l’année 2020 soit 871 500€.
+- **Titre** : La somme demandée est identique à celle de l’année 2020 soit 871 500€.
 
 | Dotation demandée (en €) | PLF 2020 | PLF 2021 |
 | --- | --- | --- |

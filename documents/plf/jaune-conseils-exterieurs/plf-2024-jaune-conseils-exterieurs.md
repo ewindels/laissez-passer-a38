@@ -279,10 +279,8 @@ La capitalisation est assurée par deux vecteurs :
 
 Au 30 juin 2023, 9 bons de commande ont été passés par l’État sur ce nouvel accord-cadre, pour un montant cumulé de 2 028 936 €.
 
-#### Montants commandés TTC (détail par ministère)
-
 <!-- tableau id=p012-t578 pages=12 -->
-Montants commandés TTC (détail par ministère)
+- **Titre** : Montants commandés TTC (détail par ministère)
 
 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
@@ -374,7 +372,7 @@ Dans ses processus internes, la DITP est dotée d’un comité d’engagement po
 ### Consommation des crédits
 
 <!-- tableau id=p014-t204 pages=14 -->
-Tableau présentant les consommations AE/CP en 2021, en 2022 et au premier semestre 2023.
+- **Titre** : Tableau présentant les consommations AE/CP en 2021, en 2022 et au premier semestre 2023.
 
 | Consommation | AE 2021 | CP 2021 | AE 2022 | CP 2022 | AE S1 2023 | CP S1 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -389,10 +387,8 @@ Le niveau des engagements au 30 juin 2023 atteint 35,5 M€, soit 20 % des plafo
 
 Afin de répondre aux obligations législatives et de tenir compte de l’objectif de réduction fixé pour 2022, les dépenses 2022 par rapport à 2021, au format LFI 2022 sont présentées dans un premier tableau. Dans un second tableau sont présentées les dépenses du premier semestre 2023 par rapport à 2022 au format LFI 2023.
 
-##### Tableau présentant les engagements réalisés par ministères, au sens des ministères auxquels les crédits sont mis à disposition en LFI pour les années 2021 et 2022
-
 <!-- tableau id=p014-t506 pages=14-15 -->
-Tableau présentant les engagements réalisés par ministères, au sens des ministères auxquels les crédits sont mis à disposition en LFI pour les années 2021 et 2022
+- **Titre** : Tableau présentant les engagements réalisés par ministères, au sens des ministères auxquels les crédits sont mis à disposition en LFI pour les années 2021 et 2022
 
 | Ministères | 2021 | 2022 | Évolution |
 | --- | --- | --- | --- |
@@ -420,10 +416,8 @@ Tableau présentant les engagements réalisés par ministères, au sens des mini
 <!-- p. 15 -->
 <!-- entete-page: PLF 2024 Recours aux conseils extérieurs 15 -->
 
-##### Tableau comparant les engagements réalisés par ministères, au sens des ministères auxquels les crédits sont mis à disposition en LFI entre le premier semestre 2022 et le premier semestre 2023
-
 <!-- tableau id=p015-t329 pages=15-16 -->
-Tableau comparant les engagements réalisés par ministères, au sens des ministères auxquels les crédits sont mis à disposition en LFI entre le premier semestre 2022 et le premier semestre 2023
+- **Titre** : Tableau comparant les engagements réalisés par ministères, au sens des ministères auxquels les crédits sont mis à disposition en LFI entre le premier semestre 2022 et le premier semestre 2023
 
 | Ministères (format LFI 2022) | S1 2022 | Ministères (format LFI 2023) | S1 2023 |
 | --- | --- | --- | --- |
@@ -457,10 +451,8 @@ Tableau comparant les engagements réalisés par ministères, au sens des minist
 <!-- p. 16 -->
 <!-- entete-page: 16 Recours aux conseils extérieurs PLF 2024 -->
 
-### Répartition des engagements par mission du budget de l’État
-
 <!-- tableau id=p016-t307 pages=16-17 -->
-Répartition des engagements par mission du budget de l’État
+- **Titre** : Répartition des engagements par mission du budget de l’État
 
 | Mission | AE 2021 | AE 2022 | AE S1 2023 | Nombre d’engage-ments 2021 | Nombre d’engage-ments 2022 | Nombre d’engage-ments 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -509,10 +501,8 @@ Comme en 2021, la mission Écologie, développement et mobilité durables est la
 <!-- p. 18 -->
 <!-- entete-page: 18 Recours aux conseils extérieurs PLF 2024 -->
 
-### Part des dépenses dans le total des crédits alloués à la mission
-
 <!-- tableau id=p018-t161 pages=18-20 -->
-Part des dépenses dans le total des crédits alloués à la mission
+- **Titre** : Part des dépenses dans le total des crédits alloués à la mission
 
 | Mission | AE consommées 2021 | AE totales ouvertes en LFI 2021 | Part 2021 | AE consommées 2022 | AE totales ouvertes en LFI 2022 | Part 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -628,7 +618,7 @@ Les cinq prestataires suivants constituent les principaux fournisseurs sur la p�
 <!-- entete-page: 22 Recours aux conseils extérieurs PLF 2024 -->
 
 <!-- tableau id=p022-t163 pages=22 -->
-Le tableau ci-dessous apporte des précisions sur les prestataires intervenus sur 14 commandes les plus importantes passées auprès de l’UGAP :
+- **Titre** : Le tableau ci-dessous apporte des précisions sur les prestataires intervenus sur 14 commandes les plus importantes passées auprès de l’UGAP :
 
 | Montant et date Devis UGAP 21/12/2021 1 758 723,37 € 20/07/2022 1 191 734,53 € 05/07/2022 688 728,43 € 19/08/2022 380 194,02 € | Montant et date Devis UGAP 21/12/2021 1 758 723,37 € 20/07/2022 1 191 734,53 € 05/07/2022 688 728,43 € 19/08/2022 380 194,02 € | Bénéficiaire Ministère de l'Interieur - DSR ATR/BSISecurité Routière Ministère de l'intérieur Ministère du travail - DGEFP Ministère de l'Education nationale et de la Jeunesse - SAAM | Marché UGAP utilisé Assistance à Maîtrise Ouvrage informatique (N°6 Assistance à Maîtrise Ouvrage informatique (N°6 Conseil en Organisation (N° 615187) Conseil en Immobilier (N°615188) | Titulaire marché 1 CAPGEMINI TECHNOLOGY SERVICES 1 CAPGEMINI TECHNOLOGY SERVICES EUROGROUP CONSULTING COLLIERS | SIREN 479766842 479766842 323912998 344443296 |
 | --- | --- | --- | --- | --- | --- |
@@ -749,10 +739,8 @@ La représentation par le vice-Président du Conseil Général de l'Alimentation
 
 ### 2.1.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-### Consommation des crédits
-
 <!-- tableau id=p025-t706 pages=25 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Exercices | AE Brutes | Retraitements | AE Nettes |
 | --- | --- | --- | --- |
@@ -775,10 +763,8 @@ Le recours à des conseils externes en 2022 a été moindre en l’absence de r�
 
 Le faible montant à mi-exercice 2023 s’explique par la typologie des accompagnements de conduite de projet concernant exclusivement des services déconcentrés du ministère et sur un process ciblé.
 
-### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p026-t337 pages=26 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Programmes | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
@@ -792,10 +778,8 @@ Détail des AE consommées par programme budgétaire
 
 Le montant des engagements en 2022 a diminué de 59 % par rapport à 2021. La quasi-totalité des dépenses du ministère en 2022 est concentrée sur les programmes 149 et 215.
 
-### Détail des AE consommées par nature d’achat
-
 <!-- tableau id=p026-t523 pages=26 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d’achat | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
@@ -815,10 +799,8 @@ Détail des AE consommées par nature d’achat
 <!-- p. 27 -->
 <!-- entete-page: PLF 2024 Recours aux conseils extérieurs 27 -->
 
-### Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère
-
 <!-- tableau id=p027-t170 pages=27 -->
-Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère
+- **Titre** : Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère
 
 | CAPGEMINI CONSULTING SIREN n° 479766800 Montant 395 400 € | CAPGEMINI CONSULTING SIREN n° 479766800 Montant 395 400 € |
 | --- | --- |
@@ -920,10 +902,8 @@ Cette approche globale, conduite au plus près des métiers du Ministère et sur
 
 ### 2.2.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-### Consommation des crédits
-
 <!-- tableau id=p030-t330 pages=30 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Exercices | AE Brutes | Retraitements | AE Nettes |
 | --- | --- | --- | --- |
@@ -935,10 +915,8 @@ Le ministère des armées a maîtrisé ses dépenses en 2022 grâce aux disposit
 
 À mi-gestion 2023, la consommation du ministère est conforme à sa trajectoire initiale. Le plafond de dépenses fixé en 2023 sera respecté, avec notamment la reconduction des outils de datavisualisation évoqués supra.
 
-### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p030-t549 pages=30 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Programmes | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
@@ -958,10 +936,8 @@ Le montant des engagements en 2022 a diminué de 32 % par rapport à 2021.
 <!-- p. 31 -->
 <!-- entete-page: PLF 2024 Recours aux conseils extérieurs 31 -->
 
-### Détail des AE consommées par nature d’achat
-
 <!-- tableau id=p031-t143 pages=31 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d’achat | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
@@ -978,10 +954,8 @@ Détail des AE consommées par nature d’achat
 
 75 % des dépenses du ministère en 2022 sont concentrées sur les natures d’achat « conseil en stratégie et organisation » (GM 40.01.02) et « prestation de conseil métier » (GM 40.01.06). La part du « prestation de conseil métier » (GM 40.01.06) dans les dépenses prises en compte est plus importante au 1er semestre 2023.
 
-### Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère
-
 <!-- tableau id=p031-t426 pages=31 -->
-Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère
+- **Titre** : Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère
 
 |  | INTERNATIONAL DRUG DEVELOPMENT SIREN n° 445038508 |
 | --- | --- |
@@ -1069,10 +1043,8 @@ Le ministère de la Culture réfléchit actuellement à la mise en place d’une
 
 ### 2.3.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-### Consommation des crédits
-
 <!-- tableau id=p033-t349 pages=33 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Exercices | AE Brutes | Retraitements | AE Nettes |
 | --- | --- | --- | --- |
@@ -1084,10 +1056,8 @@ L’effort du ministère de la Culture a notamment porté sur les prestations in
 
 Le ministère de la Culture constate parallèlement que la mise en place d’un dispositif ministériel d’engagement est l’occasion pour les directions et services de s’interroger plus avant sur l’opportunité de recourir à des prestations intellectuelles réalisées par des consultants extérieurs sur la perspective d’une mutualisation des supports, ou sur les possibilités d’internaliser la prestation. Il présente en ce sens au premier semestre 2023 une diminution du nombre de commandes sur les groupes de marchandises cibles par rapport au premier semestre 2022 (-8%), ainsi qu’une nette diminution des autorisations d’engagement (-42%). Cette tendance reste toutefois à relativiser au regard des engagements réalisés au cours du second semestre 2023, et notamment lors de la fin de gestion.
 
-### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p033-t585 pages=33 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Programmes | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
@@ -1104,10 +1074,8 @@ Le montant des engagements en 2022 a diminué de 21 % par rapport à 2021. 92 % 
 <!-- p. 34 -->
 <!-- entete-page: 34 Recours aux conseils extérieurs PLF 2024 -->
 
-### Détail des AE consommées par nature d’achat
-
 <!-- tableau id=p034-t143 pages=34 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d’achat | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
@@ -1124,10 +1092,8 @@ Détail des AE consommées par nature d’achat
 
 81 % des dépenses du ministère en 2022 sont concentrées sur les natures d’achat « conseil en stratégie et organisation » et « prestation de conseil métier ». La même tendance de consommation est constatée sur le 1er semestre 2023.
 
-### Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère
-
 <!-- tableau id=p034-t408 pages=34 -->
-Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère
+- **Titre** : Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère
 
 | INOP'S SIREN n°513082503 Montant 363 808 € | INOP'S SIREN n°513082503 Montant 363 808 € |
 | --- | --- |
@@ -1260,10 +1226,8 @@ Enfin, une cartographie des compétences et expertises au sein des MEF est actue
 
 ### 2.4.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-### Consommation des crédits
-
 <!-- tableau id=p038-t577 pages=38 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Exercices | AE Brutes | AE Brutes | Retraitements | AE Nettes |
 | --- | --- | --- | --- | --- |
@@ -1280,10 +1244,8 @@ Les effets du dispositif d’encadrement se sont renforcés sur le premier semes
 <!-- p. 39 -->
 <!-- entete-page: PLF 2024 Recours aux conseils extérieurs 39 -->
 
-### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p039-t162 pages=39 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | MEFSIN : programmes | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
@@ -1300,7 +1262,7 @@ Détail des AE consommées par programme budgétaire
 Le montant des engagements en 2022 a diminué de 22 % par rapport à 2021.
 
 <!-- tableau id=p039-t378 pages=39 -->
-69 % des dépenses du ministère en 2022 sont concentrées sur le programme 305. Au 1 er semestre 2023, 59 % des dépenses concernent le programme 218.
+- **Titre** : 69 % des dépenses du ministère en 2022 sont concentrées sur le programme 305. Au 1 er semestre 2023, 59 % des dépenses concernent le programme 218.
 
 | MTFP : programmes | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
@@ -1311,10 +1273,8 @@ Le montant des engagements en 2022 a diminué de 22 % par rapport à 2021.
 
 Le montant des engagements en 2022 a diminué de 48 % par rapport à 2021.
 
-### Détail des AE consommées par nature d’achat
-
 <!-- tableau id=p039-t532 pages=39 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | MEFSIN : natures d’achat | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
@@ -1350,10 +1310,8 @@ Détail des AE consommées par nature d’achat
 
 75 % des dépenses du ministère en 2022 sont imputées sur la nature d’achat « conseil en stratégie et organisation ».
 
-### Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère
-
 <!-- tableau id=p040-t375 pages=40 -->
-Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère
+- **Titre** : Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère
 
 |  | CLEARY GOTTLIEB STEEN & HAMILTO SIREN n° 775758766 |
 | --- | --- |
@@ -1437,10 +1395,8 @@ Par ailleurs, concernant les ressources internes permettant de limiter le recour
 
 ### 2.5.4) Détail des dépenses de conseil extérieur réalisées par le ministère :
 
-### Consommation des crédits
-
 <!-- tableau id=p042-t498 pages=42 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Exercices | AE Brutes | AE Brutes | Retraitements | AE Nettes |
 | --- | --- | --- | --- | --- |
@@ -1458,10 +1414,8 @@ Le MESR a connu une hausse de 15 % de ses engagements entre 2021 et 2022, expliq
 <!-- p. 43 -->
 <!-- entete-page: PLF 2024 Recours aux conseils extérieurs 43 -->
 
-### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p043-t143 pages=43 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Programmes MENJ et MSJOP | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
@@ -1482,10 +1436,8 @@ Détail des AE consommées par programme budgétaire
 | TOTAL |  | 607 024 € | 135 667 € |
 <!-- /tableau -->
 
-### Détail des AE consommées par nature d’achat
-
 <!-- tableau id=p043-t414 pages=43 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | MENJ et MSJOP : natures d’achat | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
@@ -1517,10 +1469,8 @@ Détail des AE consommées par nature d’achat
 <!-- p. 44 -->
 <!-- entete-page: 44 Recours aux conseils extérieurs PLF 2024 -->
 
-### Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère
-
 <!-- tableau id=p044-t143 pages=44 -->
-Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère
+- **Titre** : Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère
 
 | CGI FRANCE SIREN n° 702042755 Montant 684 382 € | CGI FRANCE SIREN n° 702042755 Montant 684 382 € |
 | --- | --- |
@@ -1590,10 +1540,8 @@ Le recours par le MEAE aux cabinets de conseil est strictement limité aux prest
 
 ### 2.6.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-### Consommation des crédits
-
 <!-- tableau id=p045-t532 pages=45 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Exercices | AE Brutes | Retraitements | AE Nettes |
 | --- | --- | --- | --- |
@@ -1601,10 +1549,8 @@ Consommation des crédits
 | › 1er semestre 2023 | 825 266 € | 762 017 € € | 63 249 e |
 <!-- /tableau -->
 
-### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p045-t650 pages=45 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Programmes | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
@@ -1616,10 +1562,8 @@ Détail des AE consommées par programme budgétaire
 <!-- p. 46 -->
 <!-- entete-page: 46 Recours aux conseils extérieurs PLF 2024 -->
 
-### Détail des AE consommées par nature d’achat
-
 <!-- tableau id=p046-t143 pages=46 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d’achat | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
@@ -1634,10 +1578,8 @@ Détail des AE consommées par nature d’achat
 | TOTAL |  | 237 119 € | 63 249 € |
 <!-- /tableau -->
 
-### Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère :
-
 <!-- tableau id=p046-t363 pages=46 -->
-Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère :
+- **Titre** : Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère :
 
 | PREMIUM CONSULTING SIREN n° 441226271 Montant 59 400 € | PREMIUM CONSULTING SIREN n° 441226271 Montant 59 400 € |
 | --- | --- |
@@ -1732,10 +1674,8 @@ A titre d’exemple, lors de la saisine du comité d’engagement ministériel p
 
 ### 2.7.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-### Consommation des crédits
-
 <!-- tableau id=p048-t480 pages=48 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Exercices | AE Brutes | AE Brutes | Retraitements | AE Nettes |
 | --- | --- | --- | --- | --- |
@@ -1751,10 +1691,8 @@ Pour le ministère de l’Intérieur, les principaux retraitements 2022 sont li�
 <!-- p. 49 -->
 <!-- entete-page: PLF 2024 Recours aux conseils extérieurs 49 -->
 
-### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p049-t143 pages=49 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Programmes | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
@@ -1773,10 +1711,8 @@ Détail des AE consommées par programme budgétaire
 | TOTAL |  | 11 597 237 € | 2 409 882 € |
 <!-- /tableau -->
 
-### Détail des AE consommées par nature d’achat
-
 <!-- tableau id=p049-t415 pages=49 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d’achat | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
@@ -1791,10 +1727,8 @@ Détail des AE consommées par nature d’achat
 | TOTAL |  | 11 597 237 € | 2 409 882 € |
 <!-- /tableau -->
 
-### Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère :
-
 <!-- tableau id=p049-t635 pages=49 -->
-Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère :
+- **Titre** : Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère :
 
 | CAPGEMINI CONSULTING SIREN n° 479766800 Montant 2 945 898 € | CAPGEMINI CONSULTING SIREN n° 479766800 Montant 2 945 898 € |
 | --- | --- |
@@ -1888,10 +1822,8 @@ Pour faire suite à la dernière réunion du CME qui s’est tenue fin août 202
 
 ### 2.8.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-### Consommation des crédits
-
 <!-- tableau id=p052-t188 pages=52 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Exercices | AE Brutes | Retraitements | AE Nettes |
 | --- | --- | --- | --- |
@@ -1903,10 +1835,8 @@ En 2022, l’ensemble des directions ont été fortement mobilisées afin de pri
 
 De plus, dans le cadre du contrôle interne financier, la cartographie des risques pour 2023 et le plan d’action ministériel (PAM), un pilotage centralisé des prestations intellectuelles permet une maîtrise des dépenses.
 
-### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p052-t369 pages=52 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Programmes | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
@@ -1918,10 +1848,8 @@ Détail des AE consommées par programme budgétaire
 | TOTAL |  | 4 178 013 € | 1 370 643 € |
 <!-- /tableau -->
 
-### Détail des AE consommées par nature d’achat
-
 <!-- tableau id=p052-t537 pages=52 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d’achat | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
@@ -1939,10 +1867,8 @@ Détail des AE consommées par nature d’achat
 <!-- p. 53 -->
 <!-- entete-page: PLF 2024 Recours aux conseils extérieurs 53 -->
 
-### Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère
-
 <!-- tableau id=p053-t143 pages=53 -->
-Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère
+- **Titre** : Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère
 
 | DE GAULLE FLEURANCE & ASSOCIES SIREN n° 439534835 Montant 984 540 € | DE GAULLE FLEURANCE & ASSOCIES SIREN n° 439534835 Montant 984 540 € |
 | --- | --- |
@@ -2060,10 +1986,8 @@ Enfin, la création d’emplois est demandée dans le cadre du PLF 2024 pour pro
 
 ### 2.9.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-### Consommation des crédits
-
 <!-- tableau id=p056-t338 pages=56 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Exercices | AE Brutes | Retraitements | AE Nettes |
 | --- | --- | --- | --- |
@@ -2071,10 +1995,8 @@ Consommation des crédits
 | › 1er semestre 2023 | 1 750 063 € | 737 721 € | 1 012 342 € |
 <!-- /tableau -->
 
-### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p056-t482 pages=56 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Programmes | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
@@ -2097,10 +2019,8 @@ Détail des AE consommées par programme budgétaire
 <!-- p. 57 -->
 <!-- entete-page: PLF 2024 Recours aux conseils extérieurs 57 -->
 
-### Détail des AE consommées par nature d’achat
-
 <!-- tableau id=p057-t143 pages=57 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d’achat | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
@@ -2115,10 +2035,8 @@ Détail des AE consommées par nature d’achat
 | TOTAL |  | 4 300 402 € | 1 012 342 € |
 <!-- /tableau -->
 
-### Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère
-
 <!-- tableau id=p057-t360 pages=57 -->
-Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère
+- **Titre** : Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère
 
 | HOPSCOTCH GROUPE SIREN n° 602063323 Montant 633 627 € | HOPSCOTCH GROUPE SIREN n° 602063323 Montant 633 627 € |
 | --- | --- |
@@ -2218,10 +2136,8 @@ L’inspection générale des affaires sociales (IGAS) est interrogée par le se
 
 ### 2.10.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-### Consommation des crédits
-
 <!-- tableau id=p060-t348 pages=60 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Exercices | AE Brutes | AE Brutes | Retraitements | AE Nettes |
 | --- | --- | --- | --- | --- |
@@ -2234,10 +2150,8 @@ Consommation des crédits
 
 Le point d’attention sur la gestion 2022 porte sur la mission « Travail et emploi » et est lié à des engagements en services déconcentrés portant sur des prestations de déploiement du dispositif Transitions Collectives pour près de 5,3M€ en AE en 2022. Le recours à des prestataires faisait partie intégrante de la décision prise dans le cadre du lancement du plan de réduction des métiers en tension annoncé par le Premier ministre le 27 septembre 2021.
 
-### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p060-t566 pages=60 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Programmes Travail, Plein Emploi et insertion | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
@@ -2260,10 +2174,8 @@ Détail des AE consommées par programme budgétaire
 <!-- p. 61 -->
 <!-- entete-page: PLF 2024 Recours aux conseils extérieurs 61 -->
 
-### Détail des AE consommées par nature d’achat
-
 <!-- tableau id=p061-t143 pages=61 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d’achat | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
@@ -2278,10 +2190,8 @@ Détail des AE consommées par nature d’achat
 | TOTAL |  | 24 194 480 € | 2 206 601 € |
 <!-- /tableau -->
 
-### Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère
-
 <!-- tableau id=p061-t344 pages=61 -->
-Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère
+- **Titre** : Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère
 
 | INOP’S SIREN n°513082503 Montant 4 487 532 € | INOP’S SIREN n°513082503 Montant 4 487 532 € |
 | --- | --- |
@@ -2331,7 +2241,7 @@ Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le m
 | Date de notification | Accord-cadre DITP sur la transformation de l’action publique notifié en juin 2018 |
 | Date d’exécution | Bons de commande exécutés en 2022 |
 
-* Les prestations ont été réalisées par ACCENTURE dans le cadre du groupement avec MC KINSEY
+- **Note** : * Les prestations ont été réalisées par ACCENTURE dans le cadre du groupement avec MC KINSEY
 <!-- /tableau -->
 
 ## 2.11. Ministère de la Transition écologique et de la Cohésion des territoires et Ministère de la Transition énergétique
@@ -2373,10 +2283,8 @@ Les directions générales doivent également mettre en place une capitalisation
 
 ### 2.11.4) Détail des dépenses de conseil extérieur réalisées par le ministère
 
-### Consommation des crédits
-
 <!-- tableau id=p063-t669 pages=63 -->
-Consommation des crédits
+- **Titre** : Consommation des crédits
 
 | Exercices | AE Brutes | AE Brutes | Retraitements | AE Nettes |
 | --- | --- | --- | --- | --- |
@@ -2396,10 +2304,8 @@ Le dispositif mis en place a permis une diminution importante des nouveaux engag
 
 Les directions du ministère ont établi une programmation 2023 du recours aux prestations intellectuelles qui comportait un certain nombre d’enveloppes prévisionnelles ne correspondant pas nécessairement à des projets identifiés. Le niveau actuel de consommation permet d’envisager une consommation 2023 inférieure à la cible arrêtée pour 2023.
 
-### Détail des AE consommées par programme budgétaire
-
 <!-- tableau id=p064-t334 pages=64 -->
-Détail des AE consommées par programme budgétaire
+- **Titre** : Détail des AE consommées par programme budgétaire
 
 | Programmes | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
@@ -2419,10 +2325,8 @@ Détail des AE consommées par programme budgétaire
 | TOTAL |  | 25 356 483 € | 9 304 116 € |
 <!-- /tableau -->
 
-### Détail des AE consommées par nature d’achat
-
 <!-- tableau id=p064-t632 pages=64 -->
-Détail des AE consommées par nature d’achat
+- **Titre** : Détail des AE consommées par nature d’achat
 
 | Natures d’achat | + | AE 2022 | AE S1 2023 |
 | --- | --- | --- | --- |
@@ -2440,10 +2344,8 @@ Détail des AE consommées par nature d’achat
 <!-- p. 65 -->
 <!-- entete-page: PLF 2024 Recours aux conseils extérieurs 65 -->
 
-### Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère
-
 <!-- tableau id=p065-t161 pages=65 -->
-Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère
+- **Titre** : Liste de prestations réalisées auprès des 5 principaux fournisseurs pour le ministère
 
 | CLIFFORD CHANCE EUROPE LLP SIREN n° 483773131 Montant 2 444 400 € | CLIFFORD CHANCE EUROPE LLP SIREN n° 483773131 Montant 2 444 400 € |
 | --- | --- |

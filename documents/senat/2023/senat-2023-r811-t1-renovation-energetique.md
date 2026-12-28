@@ -687,10 +687,8 @@ Alors que deux notes (consommation énergétique du logement, émission de gaz �
 
 Les logements chauffés au fioul sont pour une forte part considérés comme des passoires énergétiques (44 %), tandis que la proportion des passoires thermiques parmi les logements consommant un autre type d’énergie se situe aux alentours de 12-15 %. Une part minime de logements chauffés au gaz ou au fioul (moins de 1 %) est considérée comme « très performants » (classe A ou B).
 
-## Répartition des classes d’énergie DPE des résidences principales en fonction de leur énergie de chauffage
-
 <!-- tableau id=p026-t507 pages=26 -->
-Répartition des classes d’énergie DPE des résidences principales en fonction de leur énergie de chauffage
+- **Titre** : Répartition des classes d’énergie DPE des résidences principales en fonction de leur énergie de chauffage
 
 |  | A | B | C | D | E | F | G |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -792,10 +790,8 @@ Les logements construits entre 2013 et 2021 sont à 38 % des logements très per
 <!-- p. 32 -->
 <!-- entete-page: - 32 - -->
 
-## Répartition des classes d’énergie DPE des résidences principales en fonction de leur année de construction
-
 <!-- tableau id=p032-t134 pages=32 -->
-Répartition des classes d’énergie DPE des résidences principales en fonction de leur année de construction
+- **Titre** : Répartition des classes d’énergie DPE des résidences principales en fonction de leur année de construction
 
 |  | A | B | C | D | E | F | G |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -806,9 +802,9 @@ Répartition des classes d’énergie DPE des résidences principales en fonctio
 | › De 2001 à 2005 | 0,5 % | 3,4 % | 47,2 % | 40,2 % | 7,7 % | 0,7 % | 0,3 % |
 | › De 2006 à 2012 | 1,2 % | 7,3 % | 54,9 % | 32,1 % | 4,0 % | 0,3 % | 0,1 % |
 | › De 2013 à 2021 | 17,4 % | 20,6 % | 47,6 % | 11,5 % | 2,4 % | 0,4 % | 0,1 % |
-<!-- /tableau -->
 
-Source : Commission d’enquête, d’après les données de l’ONRE
+- **Source** : Commission d’enquête, d’après les données de l’ONRE
+<!-- /tableau -->
 
 ## Part des passoires thermiques (classe F ou G) dans le parc résidentiel selon l’année de construction du logement
 
@@ -867,10 +863,8 @@ Les objectifs nationaux, aussi bien généraux que sectoriels, devront être pro
 
 Au niveau du secteur du bâtiment, le secrétariat général à la planification écologique (SGPE) a ainsi annoncé le 12 juin 20232 les orientations du nouveau budget carbone qui serait retenu dans la prochaine révision de la SNBC, prévue en 2024. La cible d’émission propre au secteur du bâtiment évoluera : en 2030, le secteur du bâtiment devra réduire ses émissions à 30 millions de tonnes eqCO2, contre 45 millions de tonnes dans la SNBC actuelle. La mise à jour des orientations environnementales de la France impose donc un rehaussement ambitieux des objectifs spécifiques au secteur du bâtiment.
 
-## Récapitulatif des objectifs climatiques de la France
-
 <!-- tableau id=p035-t346 pages=35 -->
-Récapitulatif des objectifs climatiques de la France
+- **Titre** : Récapitulatif des objectifs climatiques de la France
 
 | Niveau d’objectif | 2030 | 2050 |
 | --- | --- | --- |
@@ -1164,10 +1158,8 @@ L’offre de formation nécessaire à la qualification « reconnu garant de l’
 
 La qualification « reconnu garant de l’État » (RGE) est délivrée par les certificateurs agréés par le Comité français d’accréditation (Cofrac). Plusieurs types de formations - transversales, sectorielles - sont proposées par les organismes, donnant lieu à une certification RGE.
 
-## Organismes délivrant la qualification RGE1
-
 <!-- tableau id=p052-t345 pages=52 -->
-Organismes délivrant la qualification RGE1
+- **Titre** : Organismes délivrant la qualification RGE1
 
 | Organismes | Prestations concernées |
 | --- | --- |
@@ -1266,21 +1258,18 @@ Ce dispositif est parfois appelé « MaPrimeRénov’ nationale » par l’Anah,
 
 Tous les ménages propriétaires ont accès à MaPrimeRénov’, quel que soit leur niveau de ressources. Cependant, les travaux éligibles ainsi que le niveau des aides dépendent à la fois du revenu des ménages et du nombre de personnes composant le ménage. Les types de ménage sont déclinés en quatre catégories, représentées par quatre couleurs (bleu, jaune, violet et rose) pour faciliter l’identification des aides et éviter un vocabulaire stigmatisant. Les catégories sont également distinguées selon que le ménage vit en Île-de-France ou dans une autre région.
 
-## Catégories de revenus utilisées dans le cadre du programme « MaPrimeRénov’ »
-
 <!-- tableau id=p058-t376 pages=58 -->
-Catégories de revenus utilisées dans le cadre du programme « MaPrimeRénov’ »
+- **Titre** : Catégories de revenus utilisées dans le cadre du programme « MaPrimeRénov’ »
 
 | Composition du foyer › Une personne › Deux personnes › Trois personnes › Quatre personnes | Ménages aux revenus très modestes (bleu) › 16 229 22 461 › 23 734 32 967 › 28 545 39 591 › 33 346 46 226 | Ménages aux revenus modestes (jaune) › 20 805 27 343 › 30 427 40 130 › 36 591 48 197 › 42 748 56 277 | Ménages aux revenus intermédiaires (violet) › 29 148 38 184 › 42 848 56 130 › 51 592 67 585 › 60 336 79 041 | Ménages aux revenus supérieurs (rose) › > 29 148 > 38 184 › > 42 848 > 56 130 › > 51 592 > 67 585 › > 60 336 > 79 041 |
 | --- | --- | --- | --- | --- |
 | Cinq personnes | 38 169 52 886 | 48 930 64 380 | 69 081 90 469 | > 69 081 > 90 469 |
 | Personne | \+ 4 813 | \+ 6 165 | \+ 8 744 | > + 8 744 |
 | supplémentaire | \+ 6 650 | \+ 8 097 | \+ 11 555 | > + 11 555 |
+
+- **Note** : les nombres en italiques sont les catégories de revenus applicables en Île-de-France. Les catégories de revenus présentées sont également applicables pour les forfaits ainsi que pour MaPrimeRénov’ Sérénité.
+- **Source** : Commission d’enquête, d’après le ministère de la transition écologique
 <!-- /tableau -->
-
-Note : les nombres en italiques sont les catégories de revenus applicables en Île-de-France. Les catégories de revenus présentées sont également applicables pour les forfaits ainsi que pour MaPrimeRénov’ Sérénité.
-
-Source : Commission d’enquête, d’après le ministère de la transition écologique
 
 et de la cohésion des territoires
 
@@ -1289,19 +1278,16 @@ et de la cohésion des territoires
 
 Les plafonds diffèrent également selon les types de travaux réalisés : pour les ménages les plus modestes, l’installation d’un poêle à granulés peut être financée au maximum à 3 000 euros, tandis que pour les mêmes ménages, l’installation d’une pompe à chaleur géothermique peut être financée à hauteur de 10 000 euros. Le tableau suivant donne les aides auxquelles ont droit différentes catégories pour la réalisation d’un geste de rénovation courant.
 
-## Plafonds de MaPrimeRénov’ selon les revenus d’un ménage pour l’installation d’une chaudière à granulés
-
 <!-- tableau id=p059-t287 pages=59 -->
-Plafonds de MaPrimeRénov’ selon les revenus d’un ménage pour l’installation d’une chaudière à granulés
+- **Titre** : Plafonds de MaPrimeRénov’ selon les revenus d’un ménage pour l’installation d’une chaudière à granulés
 
 | Une personne › Jusqu’à 15 262 euros › Jusqu’à 19 565 euros › Jusqu’à 29 148 euros | Deux personnes › Jusqu’à 22 320 euros › Jusqu’à 28 614 euros › Jusqu’à 42 411 euros | Plafond de l’aide › 10 000 euros › 8 000 euros › 4 000 euros |
 | --- | --- | --- |
 | Au-dessus de 29 148 euros | Au-dessus de 42 411 euros | - |
+
+- **Note** : l’installation d’une chaudière à granulés est l’un des types de travaux qui ouvrent droit aux aides les plus importantes, avec l’installation d’une pompe à chaleur géothermique ou solarothermique.
+- **Source** : Commission des finances
 <!-- /tableau -->
-
-Note : l’installation d’une chaudière à granulés est l’un des types de travaux qui ouvrent droit aux aides les plus importantes, avec l’installation d’une pompe à chaleur géothermique ou solarothermique.
-
-Source : Commission des finances
 
 Il faut relever que les ménages aux revenus les plus élevés n’ont droit à des aides que pour les travaux d’isolation. Ils peuvent également bénéficier du forfait « rénovation globale » et des bonus qui seront détaillés infra.
 
@@ -1524,10 +1510,8 @@ Les solutions complémentaires de prêt à la rénovation ne sont pas nécessair
 <!-- p. 72 -->
 <!-- entete-page: - 72 - -->
 
-## Reste à charge pour la rénovation BBC d’une maison individuelle, estimée à 42 000 € de travaux
-
 <!-- tableau id=p072-t134 pages=72 -->
-Reste à charge pour la rénovation BBC d’une maison individuelle, estimée à 42 000 € de travaux
+- **Titre** : Reste à charge pour la rénovation BBC d’une maison individuelle, estimée à 42 000 € de travaux
 
 |  |  | Très modestes | Modestes |
 | --- | --- | --- | --- |
@@ -1536,11 +1520,10 @@ Reste à charge pour la rénovation BBC d’une maison individuelle, estimée à
 | du revenu fiscal Part minimale de référence | 1 personne | 95,7 % | 101 % |
 | Île-de-France) (hors pour un | 2 personnes | 65,5 % | 69 % |
 | composé de ménage | 4 personnes | 46,6 % | 49,1 % |
+
+- **Source** : Rapport Sichel, Anah, commission d’enquête
+- **Lecture** : Pour un ménage composé de quatre personnes aux revenus très modestes, le reste à charge nécessaire pour effectuer une rénovation BBC estimée à 42 000 € représente au minimum 46,6 % de son revenu fiscal de référence.
 <!-- /tableau -->
-
-Source : Rapport Sichel, Anah, commission d’enquête
-
-Lecture : Pour un ménage composé de quatre personnes aux revenus très modestes, le reste à charge nécessaire pour effectuer une rénovation BBC estimée à 42 000 € représente au minimum 46,6 % de son revenu fiscal de référence.
 
 b) Des perspectives de retour sur investissement trop lointaines
 
@@ -1587,10 +1570,8 @@ Par ailleurs, contrairement au CITE, le dispositif touche principalement les mé
 <!-- p. 75 -->
 <!-- entete-page: - 75 - -->
 
-## Nombre de demandes, de dossiers engagés et de dossiers soldés pour les trois volets du programme « MaPrimeRénov’ » entre 2020 et 2022
-
 <!-- tableau id=p075-t134 pages=75 -->
-Nombre de demandes, de dossiers engagés et de dossiers soldés pour les trois volets du programme « MaPrimeRénov’ » entre 2020 et 2022
+- **Titre** : Nombre de demandes, de dossiers engagés et de dossiers soldés pour les trois volets du programme « MaPrimeRénov’ » entre 2020 et 2022
 
 |  | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- |
@@ -1609,9 +1590,9 @@ Nombre de demandes, de dossiers engagés et de dossiers soldés pour les trois v
 | MaPrimeRénov’ Sérénité | 7 623 | 27 162 | 31 394 |
 | MaPrimeRénov’ Copropriétés | - | 2 | 72 |
 | Total | 60 587 | 393 533 | 561 987 |
-<!-- /tableau -->
 
-Source : Commission d’enquête, d’après les réponses de l’Anah
+- **Source** : Commission d’enquête, d’après les réponses de l’Anah
+<!-- /tableau -->
 
 au questionnaire du rapporteur
 
@@ -1628,19 +1609,18 @@ Les crédits consacrés à MaPrimeRénov’ connaissent une forte augmentation d
 
 En revanche, le dispositif semble connaître un tassement entre 2022 et 2023 (diminution de 8,4 % des crédits de paiement), en gardant à l’esprit qu’il est possible que la loi de finances rectificative de fin de gestion de 2023 complète les crédits de la prime, comme ce fut le cas lors des exercices budgétaires précédents.
 
-## Crédits consacrés à MaPrimeRénov’ (chiffrage de la Cour des comptes)
-
-<!-- tableau id=p076-t366 pages=76 unite="(en millions d’euros)" -->
-Crédits consacrés à MaPrimeRénov’ (chiffrage de la Cour des comptes)
+<!-- tableau id=p076-t366 pages=76 -->
+- **Titre** : Crédits consacrés à MaPrimeRénov’ (chiffrage de la Cour des comptes)
+- **Unité** : (en millions d’euros)
 
 |  | Budget 2020 › AE | Budget 2020 › CP | Budget 2021 › AE | Budget 2021 › CP | Budget 2022 › AE | Budget 2022 › CP | Budget 2023 › AE | Budget 2023 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 174 | 575 | 575 | 740 | 740 | 2 100 | 1 419 | 2 450 | 2 300 |
 | Programme 362 | - | - | 2 000 | 1 115 | 260 | 1 092 | 0 | 0 |
 | Total | 575 | 575 | 2 740 | 1 855 | 2 360 | 2 511 | 2 450 | 2 300 |
-<!-- /tableau -->
 
-Source : Commission d’enquête sur la rénovation énergétique des bâtiments,
+- **Source** : Commission d’enquête sur la rénovation énergétique des bâtiments,
+<!-- /tableau -->
 
 d’après le projet de loi de finances et les données de la Cour des comptes, présentées notamment dans les notes d’exécution budgétaire de la mission « Écologie, développement et mobilité durables » des exercices 2020, 2021 et 2022
 
@@ -1655,19 +1635,18 @@ L’augmentation des crédits destinés à MaPrimeRénov’ pourrait être nuanc
 
 Il faut toutefois remarquer que le CITE était moins ciblé que MaPrimeRénov’. Pour cette raison, le deuxième rapport du comité d’évaluation de France Relance indique qu’en 2021 « MaPrimeRénov’ a […] permis en moyenne 40 % d’économies supplémentaires par logement par rapport au CITE » (tout en soulignant qu’il s’agit de gains théoriques), et Thierry Repentin que « la moyenne d’économies finales par logement et par an est passée de 3,9 mégawattheures (MWh) avec le CITE à 5,6 MWh avec MaPrimeRénov’, soit un gain de 44 %1. » Ensuite, l’augmentation des dépenses n’en reste pas moins réelle, surtout entre 2021 et 2022, comme le montre le tableau suivant.
 
-## Exécution des crédits de MaPrimeRénov’ et coût du CITE entre 2020 et 2022
-
-<!-- tableau id=p077-t330 pages=77 unite="(en millions d’euros)" -->
-Exécution des crédits de MaPrimeRénov’ et coût du CITE entre 2020 et 2022
+<!-- tableau id=p077-t330 pages=77 -->
+- **Titre** : Exécution des crédits de MaPrimeRénov’ et coût du CITE entre 2020 et 2022
+- **Unité** : (en millions d’euros)
 
 |  | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- |
 | MaPrimeRénov’ | 455 | 1 298 | 2 102 |
 | CITE | 1 084 | 300 | 100 |
 | Total | 1 598 | 1 539 | 2 200 |
-<!-- /tableau -->
 
-Source : Commission d’enquête sur la rénovation énergétique des bâtiments,
+- **Source** : Commission d’enquête sur la rénovation énergétique des bâtiments,
+<!-- /tableau -->
 
 d’après le projet de loi de finances et les données de la Cour des comptes, présentées notamment dans les notes d’exécution budgétaire de la mission « Écologie, développement et mobilité durables » des exercices 2020, 2021 et 2022
 
@@ -1678,20 +1657,18 @@ MaPrimeRénov’ Sérénité et MaPrimeRénov’ Copropriétés ont connu une mo
 <!-- p. 78 -->
 <!-- entete-page: - 78 - -->
 
-## Crédits consacrés à MaPrimeRénov’ Sérénité et MaPrimeRénov’ Copropriétés
-
-<!-- tableau id=p078-t149 pages=78 unite="(en millions d’euros)" -->
-Crédits consacrés à MaPrimeRénov’ Sérénité et MaPrimeRénov’ Copropriétés
+<!-- tableau id=p078-t149 pages=78 -->
+- **Titre** : Crédits consacrés à MaPrimeRénov’ Sérénité et MaPrimeRénov’ Copropriétés
+- **Unité** : (en millions d’euros)
 
 |  | Budget 2020 › AE | Budget 2020 › CP | Budget 2021 › AE | Budget 2021 › CP | Budget 2022 › AE | Budget 2022 › CP | Budget 2023 › AE | Budget 2023 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | MaPrimeRénov’ Sérénité | 378,9 | 102,73 | 515,4 | 315 | 510,2 | 418 | 596 | 468 |
 | MaPrimeRénov’ Copropriétés | - | - | 90,7 | 7 | 138,7 | 28 | 252,1 | 123 |
+
+- **Note** : MaPrimeRénov’ Sérénité correspond au programme « Habiter Mieux » jusqu’à la fin de l’année 2021. D’après l’Anah, les données relatives aux crédits de paiement concernant MaPrimeRénov’ ne prennent pas en compte les CP au titre des engagements des exercices antérieurs à 2020.
+- **Source** : Commission d’enquête sur la rénovation énergétique des bâtiments,
 <!-- /tableau -->
-
-Note : MaPrimeRénov’ Sérénité correspond au programme « Habiter Mieux » jusqu’à la fin de l’année 2021. D’après l’Anah, les données relatives aux crédits de paiement concernant MaPrimeRénov’ ne prennent pas en compte les CP au titre des engagements des exercices antérieurs à 2020.
-
-Source : Commission d’enquête sur la rénovation énergétique des bâtiments,
 
 d’après les données transmises par l’Anah
 
@@ -1756,21 +1733,18 @@ b) Des gains énergétiques significatifs, mais imparfaitement mesurés
 
 En termes de gains énergétiques, les chiffres présentés par l’Anah montrent une nette augmentation entre 2020 et 2021 pour MaPrimeRénov’, avec de nouveau un tassement entre 2021 et 2022.
 
-## Économies d’énergies théoriques permises par les rénovations financées par le programme « MaPrimeRénov’ »
-
 <!-- tableau id=p081-t553 pages=81 -->
-Économies d’énergies théoriques permises par les rénovations financées par le programme « MaPrimeRénov’ »
+- **Titre** : Économies d’énergies théoriques permises par les rénovations financées par le programme « MaPrimeRénov’ »
 
 |  | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- |
 | MaPrimeRénov’ | 973,92 GWh/an 9,38 MWh/an | 4328,30 GWh/an 6,57 MWh/an | 4197,12 GWh/an 6,68 MWh/an |
 | › MaPrimeRénov’ Sérénité | 647,86 GWh/an 15,71 MWh/an | 779,98 GWh/an 18,92 MWh/an | 666,52 GWh/an 19,53 MWh/an |
 | ›› MaPrimeRénov’ Copropriétés | 60,25 GWh/an 8,47 MWh/an | 104,62 GWh/an 8,80 MWh/an | 232,40 GWh/an 9,96 MWh/an |
+
+- **Note** : les nombres en gras indiquent la réduction d’énergie au total sur l’année, tandis que les nombres en italiques indiquent la réduction moyenne de la consommation d’énergie par logement.
+- **Source** : Chiffrage de l’Anah
 <!-- /tableau -->
-
-Note : les nombres en gras indiquent la réduction d’énergie au total sur l’année, tandis que les nombres en italiques indiquent la réduction moyenne de la consommation d’énergie par logement.
-
-Source : Chiffrage de l’Anah
 
 [^1]: 1 Réponses de l’Anah au questionnaire du rapporteur de la commission d’enquête. 2 Référé S2022-1527 de la Cour des comptes sur la rénovation énergétique des bâtiments, 28 juillet 2022, page 5.
 
@@ -1779,18 +1753,16 @@ Source : Chiffrage de l’Anah
 
 Les chiffrages proposés par l’Anah sont supérieurs au chiffrage réalisé par plusieurs autres sources. Le rapport Cœuré estime que le gain théorique des dossiers validés en 2021 serait de 3,7 TWh sur un an : « Les dossiers validés en 2021 dans le cadre de MaPrimeRénov’ permettraient au total d’obtenir un gain énergétique théorique égal à 3,7 TWh/an (soit 0,8 % de la consommation énergétique des résidences principales en France en 2020) ». L’ONRE en revanche considère que seuls 2,0 TWh auraient été économisés sur l’année 2021.
 
-## Comparaison entre les chiffrages des gains théoriques d’énergie
-
 <!-- tableau id=p082-t266 pages=82 -->
-Comparaison entre les chiffrages des gains théoriques d’énergie
+- **Titre** : Comparaison entre les chiffrages des gains théoriques d’énergie
 
 |  | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- |
 | ONRE | 300 GWh/an | 2 000 GWh/an | 3 000 GWh/an |
 | › Anah | 973,92 GWh/an | 4 328,30 GWh/an | 4 197,12 GWh/an |
-<!-- /tableau -->
 
-Source : Chiffrage de l’Anah et chiffrage de l’ONRE
+- **Source** : Chiffrage de l’Anah et chiffrage de l’ONRE
+<!-- /tableau -->
 
 L’Anah explique ces écarts par une différence sur le périmètre retenu : l’Agence calcule les économies d’énergie à partir des dossiers engagés, tandis que l’ONRE prend comme référence les dossiers soldés.
 
@@ -1811,10 +1783,8 @@ La moyenne d’économies d’énergie réalisées par logement rénové est plu
 
 Toutefois, lorsque l’on compare les gains énergétiques des deux dispositifs au regard des crédits de paiement utilisés, MaPrimeRénov’ « nationale » présente une plus grande efficacité en termes de gains énergétiques que MaPrimeRénov’ Sérénité.
 
-## Rapport entre les gains théoriques d’énergie et les autorisations d’engagement ouvertes
-
 <!-- tableau id=p083-t286 pages=83 -->
-Rapport entre les gains théoriques d’énergie et les autorisations d’engagement ouvertes
+- **Titre** : Rapport entre les gains théoriques d’énergie et les autorisations d’engagement ouvertes
 
 |  | Gains théoriques d’énergie – dossiers engagés (en GWh/an) | Autorisations d’engagement (en millions d’euros) | Ratio gains d’énergie / autorisations d’engagement (en KWh/euro dépensé) |
 | --- | --- | --- | --- |
@@ -1824,9 +1794,9 @@ Rapport entre les gains théoriques d’énergie et les autorisations d’engage
 | 2022 |  |  |  |
 | › MaPrimeRénov’ | 4197,12 | 2338,5 | 1794,8 |
 | › MaPrimeRénov’ Sérénité | 666,52 | 510,2 | 1306,4 |
-<!-- /tableau -->
 
-Source : Commission d’enquête, d’après les données de l’Anah
+- **Source** : Commission d’enquête, d’après les données de l’Anah
+<!-- /tableau -->
 
 La consommation énergétique du secteur résidentiel dans un scénario « Rénovation ABC » proposé par le ministère de la transition écologique, c’est-à-dire un scénario avec 64 % des logements relevant des classes A ou B, et 33 % des logements relevant de la classe C, reviendrait à 182 TWh/an. Sachant que la consommation en 2021 du parc résidentiel était d’environ 492,4 TWh/an, l’effort de réduction des consommations représenterait un effort de réduction de 310,4 TWh, soit une économie de l’ordre de 10,7 TWh par an.
 
@@ -1866,18 +1836,16 @@ En raison de la nature du dispositif, qui n’est pas une aide de l’État au m
 
 On constate une forte augmentation des CEE distribués en 2019 et en 2020, qui, d’après l’ONRE, correspond à « un contexte de forte augmentation des objectifs quantitatifs qui encadrent ce dispositif entre les 3e et 4e périodes des CEE2. » Les gains en termes d’économie d’énergie ont également fortement augmenté, passant de 3,1 TWh à 6,2 TWh.
 
-## Nombre de logements aidés et gains d’énergie théoriques permis par les CEE
-
 <!-- tableau id=p085-t563 pages=85 -->
-Nombre de logements aidés et gains d’énergie théoriques permis par les CEE
+- **Titre** : Nombre de logements aidés et gains d’énergie théoriques permis par les CEE
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- |
 | Nombre de logements aidés (en milliers) | 720 | 928 | 1 072 | 1 798 | 1 776 |
 | Économies d’énergie théoriques (en TWh) | 2,2 | 2,7 | 3,1 | 5,7 | 6,2 |
-<!-- /tableau -->
 
-Source : Observatoire national de la rénovation énergétique
+- **Source** : Observatoire national de la rénovation énergétique
+<!-- /tableau -->
 
 [^1]: 1 « Les rénovations énergétiques aidées du secteur résidentiel entre 2016 et 2020 » - résultats provisoires, Observatoire national de la rénovation énergétique, page 4. 2 « Les rénovations énergétiques aidées du secteur résidentiel entre 2016 et 2020 » - résultats provisoires, Observatoire national de la rénovation énergétique, page 6.
 
@@ -1939,10 +1907,8 @@ Pour d’autres instruments de la loi, il est bien évidemment trop tôt pour en
 <!-- p. 89 -->
 <!-- entete-page: - 89 - -->
 
-## Échéancier d’entrée en vigueur des principales mesures relatives à la rénovation énergétique de la loi du 22 août 2021 dite « Climat et résilience »
-
 <!-- tableau id=p089-t149 pages=89 -->
-Échéancier d’entrée en vigueur des principales mesures relatives à la rénovation énergétique de la loi du 22 août 2021 dite « Climat et résilience »
+- **Titre** : Échéancier d’entrée en vigueur des principales mesures relatives à la rénovation énergétique de la loi du 22 août 2021 dite « Climat et résilience »
 
 | Mesure | Article | Date d’entrée en vigueur |
 | --- | --- | --- |
@@ -2772,10 +2738,8 @@ Or, le reste à charge reste un frein majeur à la réalisation de travaux de r�
 
 De plus, ce reste à charge est d’autant plus pesant que les travaux sont ambitieux, et donc plus efficaces d’un point de vue énergétique : « Le reste à charge augmente aussi avec le montant des travaux : pour les ménages très modestes bénéficiant uniquement de MaPrimeRénov’, les travaux avec un coût inférieur à 2 500 euros ont un reste à charge moyen de 14,6 %. Il sera de 45 % lorsque les travaux coûtent entre 2 500 et 4 999 euros2. »
 
-## Reste à charge des ménages en 2021 et au premier semestre 2022 en pourcentage
-
 <!-- tableau id=p132-t410 pages=132 -->
-Reste à charge des ménages en 2021 et au premier semestre 2022 en pourcentage
+- **Titre** : Reste à charge des ménages en 2021 et au premier semestre 2022 en pourcentage
 
 | Catégorie de revenu | MaPrimeRénov’ | MaPrimeRénov’ + CEE | MaPrimeRénov’ + CEE + aides diverses |
 | --- | --- | --- | --- |
@@ -2789,11 +2753,10 @@ Reste à charge des ménages en 2021 et au premier semestre 2022 en pourcentage
 | › Modeste | 64,8 | 55,3 | 55,0 |
 | › Intermédiaire | 80,2 | 73,8 | 73,5 |
 | › Supérieure | 91,6 | 83,7 | 83,3 |
+
+- **Note** : les « aides diverses » comprennent notamment Action Logement et les aides des collectivités territoriales.
+- **Source** : Commission d’enquête, d’après le deuxième rapport du Comité d’évaluation du plan France Relance, Inspection générale des finances et France Stratégie, décembre 2022, page 199 b) L’effort budgétaire pour MaPrimeRénov’ doit être porté à 4,5 milliards d’euros dès 2024
 <!-- /tableau -->
-
-Note : les « aides diverses » comprennent notamment Action Logement et les aides des collectivités territoriales.
-
-Source : Commission d’enquête, d’après le deuxième rapport du Comité d’évaluation du plan France Relance, Inspection générale des finances et France Stratégie, décembre 2022, page 199 b) L’effort budgétaire pour MaPrimeRénov’ doit être porté à 4,5 milliards d’euros dès 2024
 
 [^1]: 1 Jean Pisani-Ferry et Selma Mahfouz, Les incidences économiques de l’action pour le climat, Inspection générale des finances, France Stratégie, mai 2023, page 22. 2 Deuxième rapport du Comité d’évaluation du plan France Relance, Inspection générale des finances et France Stratégie, décembre 2022, page 199.
 
@@ -2859,10 +2822,8 @@ MaPrimeRénov’, du moins pour le dispositif hors MaPrimeRénov’ Sérénité 
 
 Aujourd’hui, un forfait « rénovation globale » existe déjà pour les ménages aux catégories de revenus intermédiaires et supérieures (les ménages modestes et très modestes pouvant bénéficier de MaPrimeRénov’ Sérénité), ainsi qu’un bonus « bâtiment basse consommation » pour les logements ayant atteint une classe A ou B.
 
-## Aides aux travaux de rénovation globale
-
 <!-- tableau id=p136-t236 pages=136 -->
-Aides aux travaux de rénovation globale
+- **Titre** : Aides aux travaux de rénovation globale
 
 |  | Forfait rénovation globale |
 | --- | --- |
@@ -2871,9 +2832,9 @@ Aides aux travaux de rénovation globale
 |  | MaPrimeRénov’ Sérénité |
 | › Modestes | Travaux pris en charge à hauteur de 35 % dans la limite de 12 250 euros |
 | › Très modestes | Travaux pris en charge à hauteur de 55 % dans la limite de 17 500 euros |
-<!-- /tableau -->
 
-Source : Commission d’enquête
+- **Source** : Commission d’enquête
+<!-- /tableau -->
 
 Il est probable que le projet de réforme de MaPrimeRénov’ en deux piliers, un pilier « efficacité » et un pilier « performance », conduira à intégrer au sein du second pilier, dans un dispositif unique, l’ensemble des aides, forfaits et bonus précités. En prenant acte de ce projet, il est possible de recommander un rehaussement général des plafonds d’aide à la rénovation globale pour les ménages, selon les catégories de revenus.
 
@@ -2937,9 +2898,9 @@ Les prêts sont contrôlés par la société de gestion des financements et de l
 | › Lot de deux travaux | 25 000 euros |
 | › Lot de trois travaux ou plus | 30 000 euros |
 | › Rénovation globale | 50 000 euros |
-<!-- /tableau -->
 
-Source : Commission d’enquête sur la rénovation énergétique
+- **Source** : Commission d’enquête sur la rénovation énergétique
+<!-- /tableau -->
 
 <!-- p. 140 -->
 <!-- entete-page: - 140 - -->
@@ -2948,17 +2909,15 @@ L’article 184 de la loi n° 2018-1317 de finances pour 2019 a autorisé l’é
 
 Il est probable que l’augmentation des taux d’intérêt, qui s’est accélérée depuis 2022, ait rendu l’éco-PTZ encore plus attractif qu’il ne l’était. Il faut cependant souligner que cela renchérit mécaniquement le coût du prêt pour les finances publiques. Néanmoins, le coût de l’éco-PTZ reste encore largement absorbable (moins de 50 millions d’euros par an sur les dernières années) en comparaison des dispositifs d’aides directes comme MaPrimeRénov’.
 
-## Nombre d’émissions d’éco-PTZ
-
 <!-- tableau id=p140-t391 pages=140 -->
-Nombre d’émissions d’éco-PTZ
+- **Titre** : Nombre d’émissions d’éco-PTZ
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’éco-prêts émis | 23 227 | 22 818 | 24 294 | 18 755 | 35 574 | 42 107 | 61 034 | 82 049 |
-<!-- /tableau -->
 
-Source : Commission d’enquête, d’après les données de la Société de gestion des financements
+- **Source** : Commission d’enquête, d’après les données de la Société de gestion des financements
+<!-- /tableau -->
 
 et de la garantie de l’accession sociale à la propriété
 
@@ -3015,19 +2974,17 @@ Enfin, les dispositifs de couplage entre les aides directes de l’État et les 
 
 Au regard de l’évolution modérée du coût de l’éco-PTZ pour les finances publiques sur les dernières années, et la faible part des rénovations performantes financées à travers le dispositif à l’heure actuelle, le coût de cette proposition est évalué par la commission d’enquête à, au plus, 20 millions d’euros. Ce chiffre est néanmoins susceptible d’augmenter dans l’hypothèse d’une nouvelle hausse des taux d’intérêt, et au cas où le nombre d’éco-PTZ distribués connaîtrait une forte augmentation.
 
-## Coût de l’éco-PTZ pour les finances publiques
-
-<!-- tableau id=p143-t480 pages=143 unite="(en millions d’euros)" -->
-Coût de l’éco-PTZ pour les finances publiques
+<!-- tableau id=p143-t480 pages=143 -->
+- **Titre** : Coût de l’éco-PTZ pour les finances publiques
+- **Unité** : (en millions d’euros)
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépense fiscale | 108 | 74 | 56 | 46 | 39 | 32 | 30 | 34 | 42 |
+
+- **Note** : les chiffres pour 2022 et 2023 sont prévisionnels
+- **Source** : Commission d’enquête, d’après le « jaune budgétaire » relatif aux dépenses fiscales en
 <!-- /tableau -->
-
-Note : les chiffres pour 2022 et 2023 sont prévisionnels
-
-Source : Commission d’enquête, d’après le « jaune budgétaire » relatif aux dépenses fiscales en
 
 faveur du logement, annexé au projet de loi de finances pour l’année 2023
 
@@ -3055,9 +3012,9 @@ Le prêt avance rénovation est un prêt hypothécaire : il est garanti par une 
 | 4 | 52 925 | 40 201 |
 | 5 | 60 546 | 46 015 |
 | Pour une personne supplémentaire | \+ 7 613 | \+ 5 797 |
-<!-- /tableau -->
 
-Source : Commission d’enquête
+- **Source** : Commission d’enquête
+<!-- /tableau -->
 
 [^1]: 1 Compte rendu des auditions de la commission d’enquête du 23 mai 2023.
 
@@ -3218,18 +3175,16 @@ Cependant, les CEE sont loin d’être demandés par l’ensemble des ménages q
 <!-- p. 153 -->
 <!-- entete-page: - 153 - -->
 
-## Nombre de dossiers « MaPrimeRénov’ » soldés et nombre de bénéficiaires des certificats d’économie d’énergie
-
 <!-- tableau id=p153-t134 pages=153 -->
-Nombre de dossiers « MaPrimeRénov’ » soldés et nombre de bénéficiaires des certificats d’économie d’énergie
+- **Titre** : Nombre de dossiers « MaPrimeRénov’ » soldés et nombre de bénéficiaires des certificats d’économie d’énergie
 
 |  | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- |
 | MaPrimeRénov’ (nombre de dossiers soldés) | 52 964 | 366 369 | 530 521 |
 | Nombre de bénéficiaires des CEE (nombre de logements) | 25 100 | 34 411 | 41 094 |
-<!-- /tableau -->
 
-Source : Commission d’enquête, d’après les données de l’Anah
+- **Source** : Commission d’enquête, d’après les données de l’Anah
+<!-- /tableau -->
 
 Il n’est pas question de fusionner les deux aides, car elles reposent sur des logiques différentes : le programme « MaPrimeRénov’ » est une aide de l’État, tandis que les CEE sont issus de contributions obligatoires par les entreprises de l’énergie. Il n’en reste pas moins que l’articulation entre les CEE et MaPrimeRénov’ peut être améliorée. Le ministre du logement, Olivier Klein, reconnaissait ainsi que : « nous avons des marges de progrès importantes pour améliorer leur articulation, rapprocher les critères d’éligibilité, faciliter leur compréhension et leur mobilisation par les ménages. », et il précise également que : « le Gouvernement étudie, par exemple, la manière dont on peut rapprocher les critères d’éligibilité entre les différentes aides à la rénovation énergétique : MaPrimeRénov’, certificats d’économie d’énergie (CEE) 1 ».
 
@@ -3240,10 +3195,8 @@ Les enjeux du rapprochement entre MaPrimeRénov’ et les CEE se situent moins a
 <!-- p. 154 -->
 <!-- entete-page: - 154 - -->
 
-## Comparaison de certaines des conditions techniques pour bénéficier d’une subvention à l’installation d’une chaudière fonctionnant au bois
-
 <!-- tableau id=p154-t134 pages=154 -->
-Comparaison de certaines des conditions techniques pour bénéficier d’une subvention à l’installation d’une chaudière fonctionnant au bois
+- **Titre** : Comparaison de certaines des conditions techniques pour bénéficier d’une subvention à l’installation d’une chaudière fonctionnant au bois
 
 |  | MaPrimeRénov’ | Certificats d’économie d’énergie |
 | --- | --- | --- |
@@ -3251,9 +3204,9 @@ Comparaison de certaines des conditions techniques pour bénéficier d’une sub
 | › Puissance thermique | Inférieure à 300 kW | Critère non mentionné |
 | ›› Émissions de particules | Inférieures à 40 mg/Nm3 pour les chaudières manuelles et inférieures à 30 mg/Nm3 pour les chaudières automatiques | Inférieures ou égales à 20 mg/Nm3 pour le chauffage aux granulés, et supérieure à 40 mgC/Nm3 pour le chauffage au bois sous une autre forme |
 | ›› Émissions de monoxyde de carbone | Inférieures à 600 mg/Nm3 pour les chaudières manuelles et inférieures à 400 mg/Nm3 pour les chaudières automatiques | Inférieures ou égales à 300 mg/Nm3 pour les chaudières à granulés, et à 1500 mg/Nm3 pour le chauffage au bois sous une autre forme |
-<!-- /tableau -->
 
-Source : guide des aides financières 2023 de l’Agence nationale de l’habitat pour MaPrimeRénov’, et la fiche pour l’opération n° BAR-TH-112 pour les certificats d’économie d’énergie
+- **Source** : guide des aides financières 2023 de l’Agence nationale de l’habitat pour MaPrimeRénov’, et la fiche pour l’opération n° BAR-TH-112 pour les certificats d’économie d’énergie
+<!-- /tableau -->
 
 S’il est bien évidemment nécessaire que les installations répondent à des normes de qualité, il est difficilement concevable que l’ensemble des distinctions de critères entre MaPrimeRénov’ et les certificats d’économie d’énergie, qui sont d’ailleurs parfois de faible ampleur, soient absolument requises. Dès lors, la commission propose de travailler au rapprochement de ces critères entre MaPrimeRénov’ et les CEE, pour les opérations qui sont financées par les deux dispositifs. Cela concerne notamment les chaudières gaz haute performance, les installations de chauffage au bois, les pompes à chaleur air-eau, les VMC double flux et l’isolation des murs et de la toiture.
 
@@ -3620,7 +3573,7 @@ La responsabilité élargie des producteurs dans le secteur du bâtiment et de l
 Les objectifs de collecte et de valorisation des produits et matériaux de construction du secteur du bâtiment (PMCB) sont fixés par arrêté du 10 juin 20221.
 
 <!-- tableau id=p174-t192 pages=174 -->
-Objectifs de collecte des matériaux de construction à des fins de valorisation :
+- **Titre** : Objectifs de collecte des matériaux de construction à des fins de valorisation :
 
 | Année concernée | 2024 | 2027 |
 | --- | --- | --- |

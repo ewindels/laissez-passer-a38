@@ -233,10 +233,8 @@ Conseil d’Etat.
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p016-t255 pages=16 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -249,10 +247,8 @@ Conseil d’Etat.
 | Totaux |  | 205 496 405 | 35 821 518 | 11 559 521 | 1 000 | 252 878 444 | 442 867 |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p016-t488 pages=16 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -270,10 +266,8 @@ Conseil d’Etat.
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p017-t255 pages=17 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -286,10 +280,8 @@ Conseil d’Etat.
 | Totaux |  | 194 410 000 | 36 365 358 | 15 275 000 | 1 000 | 246 051 358 | 572 867 |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p017-t488 pages=17 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -305,10 +297,8 @@ Conseil d’Etat.
 <!-- p. 18 -->
 <!-- entete-page: 18 Conseil d’État et autres juridictions administratives Programme n° 165 CRÉDITS DU PROGRAMME PLF 2007 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p018-t237 pages=18 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -334,10 +324,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p019-t236 pages=19 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -483,10 +471,8 @@ La maîtrise des délais de jugement constitue la préoccupation majeure de la j
 
 - Explications : L’indicateur du Conseil d’Etat exclut les requêtes d’appel relatives aux reconduites à la frontière pour tenir compte du transfert de ce contentieux aux cours administratives d’appel à compter du 1er janvier 2005. La dégradation constatée en 2004 provient de l’incidence de la réforme de l’appel des jugements des tribunaux administratifs introduite par le décret du 24 juin 2003 qui a prévu, pour certains litiges, que les tribunaux administratifs statueraient en première et dernière instance et que ces jugements ne pourraient être contestés que par la voie d’un pourvoi en cassation devant le Conseil d’Etat. Cette réforme entraîne un nombre d’affaires enregistrées supplémentaires important devant le Conseil d’Etat. Devant les cours administratives d’appel, la réduction des délais devrait se poursuivre grâce à l’action d’envergure menée dans le cadre de contrats d’objectifs et de moyens depuis le début de la loi d’orientation et de programmation pour la justice, les cours ayant bénéficié de la plus grande partie des emplois créés durant les premières années d’application de la loi. Devant les tribunaux administratifs, l’importance de l’augmentation du contentieux enregistrée depuis 2003 (+ 14 % en 2003, + 16 % en 2004 et + 5 % en 2005 en données nettes des séries) ne permet pas de réduire de façon significative le délai prévisible moyen de jugement. Toutefois, l’effort de productivité très soutenu permet d’envisager des prévisions meilleures que la cible fixée lors de la préparation du projet de loi de finances pour 2006.
 
-### INDICATEUR 1.2 : Proportion d’affaires en stock enregistrées depuis plus de 2 ans.
-
 <!-- tableau id=p024-t706 pages=24 -->
-INDICATEUR 1.2 : Proportion d’affaires en stock enregistrées depuis plus de 2 ans.
+- **Titre** : INDICATEUR 1.2 : Proportion d’affaires en stock enregistrées depuis plus de 2 ans.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -504,10 +490,8 @@ INDICATEUR 1.2 : Proportion d’affaires en stock enregistrées depuis plus de 2
 
 - Explications : Cet indicateur est destiné à prendre la mesure de l’ancienneté du stock, l’objectif, à terme, étant qu’aucune affaire ne soit jugée dans un délai supérieur à 2 ans sauf quand ce délai ne peut être respecté pour des raisons indépendantes des juridictions (question préjudicielle posée à une autre juridiction pour la résolution du litige, mesure d’expertise délicate, allongement anormal du délai d’instruction lié à l’attitude des parties).
 
-### INDICATEUR 1.3 : Délai moyen de l’instance pour les affaires en cassation devant le Conseil d’Etat.
-
 <!-- tableau id=p025-t222 pages=25 -->
-INDICATEUR 1.3 : Délai moyen de l’instance pour les affaires en cassation devant le Conseil d’Etat.
+- **Titre** : INDICATEUR 1.3 : Délai moyen de l’instance pour les affaires en cassation devant le Conseil d’Etat.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -520,10 +504,8 @@ INDICATEUR 1.3 : Délai moyen de l’instance pour les affaires en cassation dev
 
 - Explications : Cet indicateur permet de mesurer l’efficacité dans le traitement des affaires de cassation, l’objectif étant d’examiner les pourvois en cassation dans un délai moyen inférieur à 12 mois.
 
-### INDICATEUR 1.4 : Nombre de juridictions pour lesquelles le délai prévisible moyen de jugement des affaires en stock est supérieur à 2 ans.
-
 <!-- tableau id=p025-t420 pages=25 -->
-INDICATEUR 1.4 : Nombre de juridictions pour lesquelles le délai prévisible moyen de jugement des affaires en stock est supérieur à 2 ans.
+- **Titre** : INDICATEUR 1.4 : Nombre de juridictions pour lesquelles le délai prévisible moyen de jugement des affaires en stock est supérieur à 2 ans.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -539,10 +521,8 @@ INDICATEUR 1.4 : Nombre de juridictions pour lesquelles le délai prévisible mo
 
 L'effort de productivité demandé à la juridiction administrative ne doit pas se traduire par des décisions juridictionnelles de moindre qualité. Le respect de cet objectif sera mesuré, pour chaque niveau de juridiction, grâce au suivi d'indicateurs de taux d'annulation des décisions juridictionnelles. Le but fixé est de maintenir ce taux à un niveau assez faible.
 
-### INDICATEUR 2.1 : Taux d’annulation par les cours administratives d’appel des jugements des tribunaux administratifs.
-
 <!-- tableau id=p025-t746 pages=25 -->
-INDICATEUR 2.1 : Taux d’annulation par les cours administratives d’appel des jugements des tribunaux administratifs.
+- **Titre** : INDICATEUR 2.1 : Taux d’annulation par les cours administratives d’appel des jugements des tribunaux administratifs.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -556,10 +536,8 @@ INDICATEUR 2.1 : Taux d’annulation par les cours administratives d’appel des
 
 - Mode de calcul : Part des décisions des cours administratives d’appel, rendues sur des recours contre les décisions des tribunaux administratifs, donnant une satisfaction partielle ou totale au requérant.
 
-### INDICATEUR 2.2 : Taux d’annulation par le Conseil d’Etat des arrêts des cours administratives d’appel.
-
 <!-- tableau id=p026-t193 pages=26 -->
-INDICATEUR 2.2 : Taux d’annulation par le Conseil d’Etat des arrêts des cours administratives d’appel.
+- **Titre** : INDICATEUR 2.2 : Taux d’annulation par le Conseil d’Etat des arrêts des cours administratives d’appel.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -570,10 +548,8 @@ INDICATEUR 2.2 : Taux d’annulation par le Conseil d’Etat des arrêts des cou
 
 - Mode de calcul : Part des décisions du Conseil d’Etat, rendues sur des pourvois en cassation dirigés contre les arrêts et ordonnances des cours administratives d’appel, donnant une satisfaction partielle ou totale au requérant .
 
-### INDICATEUR 2.3 : Taux d’annulation par le Conseil d’Etat des jugements des tribunaux administratifs.
-
 <!-- tableau id=p026-t330 pages=26 -->
-INDICATEUR 2.3 : Taux d’annulation par le Conseil d’Etat des jugements des tribunaux administratifs.
+- **Titre** : INDICATEUR 2.3 : Taux d’annulation par le Conseil d’Etat des jugements des tribunaux administratifs.
 
 | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -586,10 +562,8 @@ INDICATEUR 2.3 : Taux d’annulation par le Conseil d’Etat des jugements des t
 
 Afin de mesurer les efforts des membres du Conseil d’Etat et des magistrats des cours administratives d’appel et des tribunaux administratifs, ainsi que ceux des agents de greffe, un indicateur de productivité est mis en place pour chaque degré de juridiction. La valeur cible est adaptée aux spécificités de chacun de ces niveaux de juridiction.
 
-### INDICATEUR 3.1 : Nombre d’affaires réglées par membre du Conseil d’Etat ou par magistrat des tribunaux administratifs et des cours administratives d’appel.
-
 <!-- tableau id=p026-t585 pages=26 -->
-INDICATEUR 3.1 : Nombre d’affaires réglées par membre du Conseil d’Etat ou par magistrat des tribunaux administratifs et des cours administratives d’appel.
+- **Titre** : INDICATEUR 3.1 : Nombre d’affaires réglées par membre du Conseil d’Etat ou par magistrat des tribunaux administratifs et des cours administratives d’appel.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -607,10 +581,8 @@ INDICATEUR 3.1 : Nombre d’affaires réglées par membre du Conseil d’Etat ou
 <!-- p. 27 -->
 <!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 165 Conseil d’État et autres juridictions administratives 27 -->
 
-### INDICATEUR 3.2 : Nombre d’affaires réglées par agent de greffe.
-
 <!-- tableau id=p027-t164 pages=27 -->
-INDICATEUR 3.2 : Nombre d’affaires réglées par agent de greffe.
+- **Titre** : INDICATEUR 3.2 : Nombre d’affaires réglées par agent de greffe.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -627,10 +599,8 @@ INDICATEUR 3.2 : Nombre d’affaires réglées par agent de greffe.
 
 La maîtrise des délais d’examen des textes soumis aux sections administratives constitue une préoccupation constante du Conseil d’Etat et du Gouvernement. Le Conseil d’Etat doit bénéficier d’un délai suffisant pour apporter une réelle expertise juridique sur les textes qui lui sont soumis. Dans le même temps, l’intervention du Conseil d’Etat ne doit pas ralentir de manière excessive le processus d’élaboration des textes législatifs et réglementaires. Il apparaît ainsi nécessaire que l’examen des textes par le Conseil d’Etat intervienne dans un délai maximal de deux mois. Ce délai ne devrait être dépassé que pour les textes qui présentent des difficultés particulières, comme par exemple les codes ou certains projets de loi présentant des difficultés juridiques importantes. La réalisation de cet objectif sera mesurée grâce au suivi de l’évolution d’un indicateur sur la proportion des textes examinés en moins de 2 mois. Elle est dépendante du nombre de textes soumis au Conseil d’Etat, qui connaît une augmentation importante depuis plusieurs années.
 
-### INDICATEUR 4.1 : Proportion des textes examinés en moins de deux mois par les sections administratives du Conseil d’Etat.
-
 <!-- tableau id=p027-t636 pages=27 -->
-INDICATEUR 4.1 : Proportion des textes examinés en moins de deux mois par les sections administratives du Conseil d’Etat.
+- **Titre** : INDICATEUR 4.1 : Proportion des textes examinés en moins de deux mois par les sections administratives du Conseil d’Etat.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2007 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -645,10 +615,8 @@ Précisions méthodologiques Source de données : les données sont issues des a
 
 # JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p028-t221 pages=28 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -661,10 +629,8 @@ Précisions méthodologiques Source de données : les données sont issues des a
 | Totaux |  | 205 496 405 | 47 382 039 | 252 878 444 | 205 496 405 | 45 237 894 | 250 734 299 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p028-t469 pages=28 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -706,7 +672,7 @@ Les hypothèses de sorties par catégorie de personnel sont exprimées en ETP tr
 ### HYPOTHÈSES D’ENTRÉES
 
 <!-- tableau id=p029-t296 pages=29 -->
-Les hypothèses d’entrées par catégorie de personnel sont exprimées en ETP travaillés :
+- **Titre** : Les hypothèses d’entrées par catégorie de personnel sont exprimées en ETP travaillés :
 
 | Catégories de personnels | Niveau moyen de rémunération indiciaire et indemnitaire (en €) | ETPT |
 | --- | --- | --- |
@@ -744,10 +710,8 @@ Les principales mesures catégorielles représentent 1,59 M€, dont notamment :
 
 - une enveloppe de 0,32 M€ au titre du protocole d’accord sur l’amélioration des carrières conclu dans la fonction publique le 25 janvier 2006.
 
-### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p030-t261 pages=30 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action ETPT | Numéro et intitulé de l’action / sous-action ETPT | Numéro et intitulé de l’action / sous-action ETPT |
 | --- | --- | --- |
@@ -763,7 +727,7 @@ EFFECTIFS ET ACTIVITÉS DES SERVICES
 ### LA RÉPARTITION DES EFFECTIFS
 
 <!-- tableau id=p030-t500 pages=30 -->
-Le programme comprend 2 898 ETP travaillé. L’ensemble des personnels est réparti de façon analytique sur les six actions du programme.
+- **Titre** : Le programme comprend 2 898 ETP travaillé. L’ensemble des personnels est réparti de façon analytique sur les six actions du programme.
 
 | Actions du programme | % d’ETP T |
 | --- | --- |
@@ -815,10 +779,8 @@ Le montant total des prestations sociales et allocations diverses prises en char
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Fonction juridictionnelle : Conseil d’État
-
 <!-- tableau id=p033-t227 pages=33 -->
-ACTION n° 01 : Fonction juridictionnelle : Conseil d’État
+- **Titre** : ACTION n° 01 : Fonction juridictionnelle : Conseil d’État
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -841,10 +803,8 @@ En 2007, 202 ETP travaillé seront affectés à cette fonction, soit 83 agents e
 
 En 2007, 544 ETP travaillé seront affectés à cette fonction. Ces ETP sont constitués de 4 ETP travaillé de membres du Conseil d’Etat exerçant les fonctions de président de cour, de 252 ETP travaillé de magistrats et de 288 ETP travaillé d’agents de greffe. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p033-t663 pages=33 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -865,7 +825,7 @@ DÉPENSES DE FONCTIONNEMENT
 ### DÉPENSES DE FONCTIONNEMENT COURANT
 
 <!-- tableau id=p034-t311 pages=34 -->
-L’ensemble des dépenses de fonctionnement courant des cours administratives d’appel est affecté à leur fonction juridictionnelle.
+- **Titre** : L’ensemble des dépenses de fonctionnement courant des cours administratives d’appel est affecté à leur fonction juridictionnelle.
 
 | Dépenses de fonctionnement courant | AE 2007 | CP 2007 | Effectifs | Unité | Coût/ unité |
 | --- | --- | --- | --- | --- | --- |
@@ -878,7 +838,7 @@ L’ensemble des dépenses de fonctionnement courant des cours administratives d
 ### DÉPENSES LIEES A L’IMMOBILIER
 
 <!-- tableau id=p034-t494 pages=34 -->
-L’ensemble des dépenses immobilières des cours administratives d’appel est affecté à leur fonction juridictionnelle.
+- **Titre** : L’ensemble des dépenses immobilières des cours administratives d’appel est affecté à leur fonction juridictionnelle.
 
 | Dépenses immobilières des CAA | AE 2007 | CP 2007 | Surface utile | Unité | Coût/ unité |
 | --- | --- | --- | --- | --- | --- |
@@ -887,10 +847,8 @@ L’ensemble des dépenses immobilières des cours administratives d’appel est
 | Total | 3 102 900 | 2 700 000 |  |  |  |
 <!-- /tableau -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p034-t601 pages=34 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -911,10 +869,8 @@ Les dépenses d’investissement affectées à la fonction juridictionnelle des 
 <!-- p. 35 -->
 <!-- entete-page: PLF 2007 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 35 -->
 
-### ACTION n° 03 : Fonction juridictionnelle : tribunaux administratifs
-
 <!-- tableau id=p035-t177 pages=35 -->
-ACTION n° 03 : Fonction juridictionnelle : tribunaux administratifs
+- **Titre** : ACTION n° 03 : Fonction juridictionnelle : tribunaux administratifs
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -926,10 +882,8 @@ ACTION n° 03 : Fonction juridictionnelle : tribunaux administratifs
 
 En 2007, 1 384 ETP travaillé seront affectés à la fonction juridictionnelle des tribunaux administratifs. Ces ETP sont composés de 675 ETP travaillé de magistrats et de 709 ETP travaillé d’agents de greffe. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p035-t397 pages=35 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -939,7 +893,7 @@ DÉPENSES DE FONCTIONNEMENT
 ### DÉPENSES DE FONCTIONNEMENT COURANT
 
 <!-- tableau id=p035-t524 pages=35 -->
-L’ensemble des dépenses de fonctionnement courant des tribunaux administratifs est affecté à cette fonction juridictionnelle des tribunaux administratifs.
+- **Titre** : L’ensemble des dépenses de fonctionnement courant des tribunaux administratifs est affecté à cette fonction juridictionnelle des tribunaux administratifs.
 
 | Dépenses de fonctionnement courant | AE 2007 | CP 2007 | Effectifs | Unité | Coût / unité |
 | --- | --- | --- | --- | --- | --- |
@@ -952,7 +906,7 @@ L’ensemble des dépenses de fonctionnement courant des tribunaux administratif
 ### DÉPENSES LIEES A L’IMMOBILIER
 
 <!-- tableau id=p035-t694 pages=35 -->
-L’ensemble des dépenses immobilières des tribunaux administratifs est affecté à cette fonction juridictionnelle des tribunaux administratifs.
+- **Titre** : L’ensemble des dépenses immobilières des tribunaux administratifs est affecté à cette fonction juridictionnelle des tribunaux administratifs.
 
 | Dépenses immobilières des TA | AE 2007 | CP 2007 | Surface utile | Unité | Coût / unité |
 | --- | --- | --- | --- | --- | --- |
@@ -964,10 +918,8 @@ L’ensemble des dépenses immobilières des tribunaux administratifs est affect
 <!-- p. 36 -->
 <!-- entete-page: 36 Conseil d’État et autres juridictions administratives Programme n° 165 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p036-t141 pages=36 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -985,10 +937,8 @@ Les dépenses d’investissement affectées à la fonction juridictionnelle des 
 | Crédits de paiement à ouvrir après 2007 | 8 068 145 |
 <!-- /tableau -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p036-t365 pages=36 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1011,10 +961,8 @@ En 2007, 79 ETP travaillé seront affectés à cette fonction, soit 24 agents et
 <!-- p. 37 -->
 <!-- entete-page: PLF 2007 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 37 -->
 
-### ACTION n° 05 : Fonction études, expertise et services rendus aux administrations de l’État et des collectivités
-
 <!-- tableau id=p037-t159 pages=37 -->
-ACTION n° 05 : Fonction études, expertise et services rendus aux administrations de l’État et des collectivités
+- **Titre** : ACTION n° 05 : Fonction études, expertise et services rendus aux administrations de l’État et des collectivités
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1054,10 +1002,8 @@ En 2007, 564 ETP travaillé seront affectés à cette action, soit 236 agents et
 
 - Dans chaque tribunal, le greffier en chef et le secrétaire du président du tribunal administratif d’appel sont affectés à la fonction soutien à hauteur de ½ ETP travaillé chacun. Les agents chargés du budget, les correspondants informatiques, les documentalistes, les personnels d’accueil, les agents chargés de la maintenance et les chauffeurs participent à l’action soutien à hauteur d’un peu plus de 5 ETP travaillés d’agents de greffe par tribunal administratif en moyenne. Au total, ce sont 231 ETP travaillé d’agents de greffe qui seront affectés à l’action soutien en 2006. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p038-t612 pages=38 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1082,7 +1028,7 @@ Les dépenses de frais de justice en matière administrative sont essentiellemen
 <!-- /tableau -->
 
 <!-- tableau id=p039-t241 pages=39 -->
-Ces frais de justice se répartissent sur les trois niveaux de juridiction de la manière suivante :
+- **Titre** : Ces frais de justice se répartissent sur les trois niveaux de juridiction de la manière suivante :
 
 | Nature de la dépense | Niveau de juridiction | AE=CP 2007 |
 | --- | --- | --- |
@@ -1125,10 +1071,8 @@ Les dépenses immobilières du Conseil d’Etat sont affectées à la fonction s
 
 Les dépenses d’informatique (4,87 M€) sont entièrement affectées à l’action soutien du programme « Conseil d’Etat et autres juridictions administratives » et feront l’objet d’une reventilation ex-post. Les dépenses communes à l’ensemble des actions seront reventilées en fonction des ETP affectés à chaque niveau de juridiction ; les autres dépenses seront réparties en fonction des bénéficiaires des projets. Maintien de l’existant : 2,77 M€ dont fourniture et maintenance de progiciels et logiciels : 0,59 M€ dont coût des réseaux : 0,63M€. Projets : 2,10 M€
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p040-t392 pages=40 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -1161,10 +1105,8 @@ Les dépenses d’investissement affectées à l’action soutien regroupent les
 <!-- p. 41 -->
 <!-- entete-page: PLF 2007 Conseil d’État et autres juridictions administratives JUSTIFICATION AU PREMIER EURO Programme n° 165 41 -->
 
-### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p041-t147 pages=41 -->
-ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
+- **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
 
 | Autorisations d’engagement › Affectées non engagées au 31/12/2005 | Autorisations d’engagement › Engagements sur années antérieures non couverts par des paiements au 31/12/2005 | Autorisations d’engagement › LFI 2006 + reports | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › LFI 2006 + reports | Crédits de paiement › Demandés sur autorisations d’engagement antérieures | Crédits de paiement › Demandés sur autorisations d’engagement nouvelles | Différence |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1205,10 +1147,8 @@ Soutien
 <!-- p. 43 -->
 <!-- entete-page: PLF 2007 Conseil d’État et autres juridictions administratives ANALYSE DES COÛTS Programme n° 165 43 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p043-t184 pages=43 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1295,10 +1235,8 @@ La fonction consultative du Conseil économique et social est fixée par l’art
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p049-t255 pages=49 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1306,10 +1244,8 @@ La fonction consultative du Conseil économique et social est fixée par l’art
 | Totaux |  | 31 130 881 | 3 725 164 | 1 000 000 | 35 856 045 |  |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p049-t378 pages=49 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1322,10 +1258,8 @@ La fonction consultative du Conseil économique et social est fixée par l’art
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p050-t255 pages=50 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1333,10 +1267,8 @@ La fonction consultative du Conseil économique et social est fixée par l’art
 | Totaux |  | 30 775 699 | 3 850 058 | 1 000 000 | 35 625 757 |  |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p050-t377 pages=50 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1347,10 +1279,8 @@ La fonction consultative du Conseil économique et social est fixée par l’art
 <!-- p. 51 -->
 <!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 126 Conseil économique et social 51 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p051-t237 pages=51 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1370,10 +1300,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p052-t236 pages=52 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1401,10 +1329,8 @@ L’association des principales organisations de la société civile est appréh
 
 - rendre des avis au gouvernement, - être un lieu d’échange, - être une source d’information et de référence, Ce faisant, le Conseil économique et social contribue à l’élaboration de la politique économique et sociale de la Nation
 
-### INDICATEUR 1.1 : Avis rendus au gouvernement
-
 <!-- tableau id=p054-t365 pages=54 -->
-INDICATEUR 1.1 : Avis rendus au gouvernement
+- **Titre** : INDICATEUR 1.1 : Avis rendus au gouvernement
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1415,10 +1341,8 @@ INDICATEUR 1.1 : Avis rendus au gouvernement
 
 Précisions méthodologiques : Sources des données :  CES. Les données 2004 ont été rectifiées
 
-### INDICATEUR 1.2 : Etre un lieu d’échange et de dialogue
-
 <!-- tableau id=p054-t543 pages=54 -->
-INDICATEUR 1.2 : Etre un lieu d’échange et de dialogue
+- **Titre** : INDICATEUR 1.2 : Etre un lieu d’échange et de dialogue
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1431,10 +1355,8 @@ INDICATEUR 1.2 : Etre un lieu d’échange et de dialogue
 
 Précisions méthodologiques : Sources des données : CES 2004 est une année de renouvellement de mandature.
 
-### INDICATEUR 1.3 : Diffusion des avis du Conseil économique et social et nombre d’abonnés au site
-
 <!-- tableau id=p054-t763 pages=54-55 -->
-INDICATEUR 1.3 : Diffusion des avis du Conseil économique et social et nombre d’abonnés au site
+- **Titre** : INDICATEUR 1.3 : Diffusion des avis du Conseil économique et social et nombre d’abonnés au site
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1449,10 +1371,8 @@ Précisions méthodologiques : Sources des données : hébergeur du site interne
 
 Il s’agit tout à la fois de répondre dans les délais aux demandes d’avis du gouvernement, de veiller à la participation des conseillers aux travaux du Conseil et d’échanger l’expérience acquise avec les institutions étrangères similaires. Les délais d’émission sont calculés de la date de la première réunion de travail de la section, jusqu’à la date d’adoption de l’avis en plénière. Le délai d’émission des avis sur auto-saisine est par nature plus long que celui sur saisine gouvernementale, dans la mesure où les saisines gouvernementales sont traitées en priorité, où la réflexion sur auto-saisine implique une analyse à moyen terme et où le document édité comprend, en général, un rapport faisant le point sur le sujet traité. Pour ce qui concerne la participation des membres aux travaux de l’assemblée, tant en section qu’en plénière, il convient de rappeler que les membres sont désignés par les groupes composant le Conseil économique et social et qu’ils ont pour la plupart une autre activité, chefs d’entreprises, syndicalistes, responsables d’associations,….
 
-### INDICATEUR 2.1 : Délai d’émission des avis
-
 <!-- tableau id=p055-t476 pages=55 -->
-INDICATEUR 2.1 : Délai d’émission des avis
+- **Titre** : INDICATEUR 2.1 : Délai d’émission des avis
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1462,10 +1382,8 @@ INDICATEUR 2.1 : Délai d’émission des avis
 
 Précisions méthodologiques : Sources des données : CES. La fin de mandature explique pour partie le délai constaté en 2004, à savoir des avis dont la préparation a été lancée en 2002 et 2003.
 
-### INDICATEUR 2.2 : Assiduité aux réunions
-
 <!-- tableau id=p055-t650 pages=55 -->
-INDICATEUR 2.2 : Assiduité aux réunions
+- **Titre** : INDICATEUR 2.2 : Assiduité aux réunions
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1478,10 +1396,8 @@ Précisions méthodologiques : Sources des données : CES. Les données indiqué
 <!-- p. 56 -->
 <!-- entete-page: 56 Conseil économique et social Programme n° 126 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
-### INDICATEUR 2.3 : Echanges d’expériences avec les institutions étrangères
-
 <!-- tableau id=p056-t143 pages=56 -->
-INDICATEUR 2.3 : Echanges d’expériences avec les institutions étrangères
+- **Titre** : INDICATEUR 2.3 : Echanges d’expériences avec les institutions étrangères
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1495,10 +1411,8 @@ Précisions méthodologiques : Sources des données : CES. Les données 2004 ont
 
 # JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p057-t221 pages=57 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1506,10 +1420,8 @@ Précisions méthodologiques : Sources des données : CES. Les données 2004 ont
 | Totaux |  | 31 130 881 | 4 725 16 | 4 35 856 045 | 31 130 881 | 4 725 164 | 35 856 045 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p057-t360 pages=57 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Exécution › 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés › pour | Emplois exprimés en ETPT › Demandés › 2007 |  | Variation › 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1543,10 +1455,8 @@ DÉPENSES DE PERSONNEL
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Conseil économique et social
-
 <!-- tableau id=p059-t231 pages=59 -->
-ACTION n° 01 : Conseil économique et social
+- **Titre** : ACTION n° 01 : Conseil économique et social
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -1554,20 +1464,16 @@ ACTION n° 01 : Conseil économique et social
 | Crédits de paiement | 31 130 881 | 4 725 164 | 35 856 045 |
 <!-- /tableau -->
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p059-t323 pages=59 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie › Dépenses de fonctionnement autres que celles de personnel DÉPENSES D’INVESTISSEMENT Catégorie | Autorisations d’engagement › 3 725 164 Autorisations d’engagement | Crédits de paiement › 3 725 164 Crédits de paiement |
 | --- | --- | --- |
 | Dépenses pour immobilisations corporelles de l’Etat | 1 000 000 | 1 000 000 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p059-t517 pages=59 -->
-ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
+- **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
 
 | Autorisations d’engagement › Affectées non engagées au 31/12/2005 | Autorisations d’engagement › Engagements sur années antérieures non couverts par des paiements au 31/12/2005 | Autorisations d’engagement › LFI 2006 + reports | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › LFI 2006 + reports | Crédits de paiement › Demandés sur autorisations d’engagement antérieures | Crédits de paiement › Demandés sur autorisations d’engagement nouvelles | Différence |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1634,10 +1540,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 ### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS DEMANDÉS
 
-### 2007 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p063-t255 pages=63 -->
-2007 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2007 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1648,10 +1552,8 @@ DÉPENSES DE FONCTIONNEMENT
 | Totaux |  | 156 900 000 | 21 810 000 | 3 000 000 | 181 710 000 | 2 790 000 |
 <!-- /tableau -->
 
-### 2007 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p063-t447 pages=63 -->
-2007 / CRÉDITS DE PAIEMENT
+- **Titre** : 2007 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2007 | Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1667,10 +1569,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
-### 2006 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p064-t255 pages=64 -->
-2006 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2006 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1681,10 +1581,8 @@ DÉPENSES DE FONCTIONNEMENT
 | Totaux |  | 149 871 268 | 20 106 454 | 1 700 000 | 171 677 722 | 2 000 000 |
 <!-- /tableau -->
 
-### 2006 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p064-t447 pages=64 -->
-2006 / CRÉDITS DE PAIEMENT
+- **Titre** : 2006 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action / sous-action | + | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total pour 2006 | Prévisions de fonds de concours 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1698,10 +1596,8 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- p. 65 -->
 <!-- entete-page: PLF 2007 Cour des comptes et autres juridictions financières CRÉDITS DU PROGRAMME Programme n° 164 65 -->
 
-### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
-
 <!-- tableau id=p065-t237 pages=65 -->
-PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1724,10 +1620,8 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p066-t236 pages=66 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action / sous-action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1817,17 +1711,15 @@ Cette action regroupe les activités d’état major assurées par le Premier pr
 
 Le contrôle de la régularité est essentiel pour garantir la qualité du service comptable rendu par l’Etat et « l’image fidèle » que les comptes publics doivent donner de la gestion publique. Cet objectif doit couvrir tant l’activité de la Cour que celle des chambres régionales des comptes. Pour améliorer le taux de couverture annuel de son champ de compétence, la Cour utilisera deux leviers : -une programmation pluriannuelle ciblée de ses travaux, en s'efforçant de réduire la durée moyenne de ses contrôles ; -la recherche de transferts d'emploi des fonctions soutien vers les fonctions de contrôle (cf. objectif 4). L’appréciation de la performance des juridictions financières au regard de cet objectif - contribuer au respect de la régularité en veillant à l’amélioration de la fiabilité des comptes et opérations comptables ainsi qu’à l’amélioration de la fiabilité des comptes et des systèmes comptables - pourrait être affinée. Dans cette perspective, l’élaboration de taux de contrôle différenciés de manière plus fine que dans l’indicateur actuel est à l’étude.
 
-### INDICATEUR 1.1 : Proportion de la masse financière jugée, certifiée ou fiabilisée.
-
 <!-- tableau id=p071-t413 pages=71 -->
-INDICATEUR 1.1 : Proportion de la masse financière jugée, certifiée ou fiabilisée.
+- **Titre** : INDICATEUR 1.1 : Proportion de la masse financière jugée, certifiée ou fiabilisée.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Etat* | % | ND | ND | ND | 15 | 18 | 15 à 25 |
 | Collectivités Locales | % | ND | ND | 22 | 24 | 21 | 15 à 25 |
 
-* hors certification 100 % Précisions méthodologiques Pour le secteur local : Ce ratio doit permettre de mesurer le respect de l’obligation, d’une part de juger dans des délais inférieurs à six ans, d’autre part de sécuriser le contrôle des comptes à proportion des enjeux financiers. Ces objectifs impliquent des résultats annuels se situant dans une fourchette de  15 à 25 %. Le taux est constitué par le rapport entre le total des produits de fonctionnement du dernier exercice des organismes ayant fait l’objet d’un jugement et le total des produits de fonctionnement du dernier compte produit des organismes dotés d’un comptable public. Des variations peuvent intervenir d’une année sur l’autre dans l’hypothèse où le jugement des comptes est intégré à l’examen de la gestion d’une collectivité présentant, pour la juridiction concernée, des enjeux financiers forts. En outre, dans certaines régions, la programmation des plus grands comptes au cours d’un même exercice pourrait créer un biais en gonflant de manière ponctuelle le numérateur. Les données ne concernent que les budgets principaux et excluent les opérations d’investissement. Pour la Cour : s’agissant des grands comptes, la Cour s’efforcera de maintenir un jugement quinquennal des comptes. Source des données : Cour des Comptes. OBJECTIF n°2 : Contribuer à la performance de la gestion publique (du point de vue du citoyen et du contribuable)
+- **Note** : * hors certification 100 % Précisions méthodologiques Pour le secteur local : Ce ratio doit permettre de mesurer le respect de l’obligation, d’une part de juger dans des délais inférieurs à six ans, d’autre part de sécuriser le contrôle des comptes à proportion des enjeux financiers. Ces objectifs impliquent des résultats annuels se situant dans une fourchette de 15 à 25 %. Le taux est constitué par le rapport entre le total des produits de fonctionnement du dernier exercice des organismes ayant fait l’objet d’un jugement et le total des produits de fonctionnement du dernier compte produit des organismes dotés d’un comptable public. Des variations peuvent intervenir d’une année sur l’autre dans l’hypothèse où le jugement des comptes est intégré à l’examen de la gestion d’une collectivité présentant, pour la juridiction concernée, des enjeux financiers forts. En outre, dans certaines régions, la programmation des plus grands comptes au cours d’un même exercice pourrait créer un biais en gonflant de manière ponctuelle le numérateur. Les données ne concernent que les budgets principaux et excluent les opérations d’investissement. Pour la Cour : s’agissant des grands comptes, la Cour s’efforcera de maintenir un jugement quinquennal des comptes. Source des données : Cour des Comptes. OBJECTIF n°2 : Contribuer à la performance de la gestion publique (du point de vue du citoyen et du contribuable)
 <!-- /tableau -->
 
 Contribuer à la performance de la gestion publique se traduit par le contrôle de la qualité de la gestion publique et par l’examen des gestions. Le champ de compétence (hors compétence facultative des juridictions financières) inclut un nombre considérable d’entités publiques ou privées qui oblige les juridictions financières à fixer un premier objectif général consistant à couvrir de manière adéquate et crédible leur domaine de compétence. L’objectif de couverture du champ de compétence appelle des critères et des indicateurs souples. Doit être prise en compte, dans l’examen ou le contrôle de la gestion, une dimension cyclique pour un certain nombre de contrôles qui ont un caractère incontournable, comme les grands comptes dans les CRTC. La Cour est quant à elle soumise dans certains domaines à l’obligation de publier de manière périodique les résultats d’un certain nombre de ses travaux (rapports publics). En outre, la Cour et les CRTC peuvent moduler leur intervention, entre contrôles simplifiés et contrôles approfondis. Un objectif en termes de pourcentage devrait dès lors être adossé à une norme de contrôle. Le champ et la nature des contrôles concernés par cet objectif sont distincts de celui des contrôles concernés par l'objectif 1. S’agissant du contrôle de la qualité de la gestion, il recouvre des contrôles de régularité, mais inclut aussi principalement une appréciation de la performance, en termes d’efficience et d’efficacité. Par ailleurs, la mesure de l’appréciation de la qualité de la gestion publique passe aussi par des travaux communs des juridictions financières à la mesure des résultats de grandes politiques publiques qui sont de plus en plus interministérielles et partenariales (Etat-Collectivités territoriales).
@@ -1835,10 +1727,8 @@ Contribuer à la performance de la gestion publique se traduit par le contrôle 
 <!-- p. 72 -->
 <!-- entete-page: 72 Cour des comptes et autres juridictions financières Programme n° 164 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
-### INDICATEUR 2.1 : Proportion des entités contrôlées dans l’année par rapport à l’ensemble du champ de contrôle des juridictions financières.
-
 <!-- tableau id=p072-t291 pages=72 -->
-INDICATEUR 2.1 : Proportion des entités contrôlées dans l’année par rapport à l’ensemble du champ de contrôle des juridictions financières.
+- **Titre** : INDICATEUR 2.1 : Proportion des entités contrôlées dans l’année par rapport à l’ensemble du champ de contrôle des juridictions financières.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1856,10 +1746,8 @@ Précisions méthodologiques pour les CRTC : Source des données : Cour des Comp
 
 - 4) un volant restreint de comptes moins importants mais « signalés » ou faisant partie de l’échantillon d’une enquête nationale. Il faut entendre par "première communication" la notification d'un rapport d'observations provisoires à l'ordonnateur ou de la lettre de clôture de la procédure du contrôle.
 
-### INDICATEUR 2.2 : Masses financières contrôlées par rapport au nombre de jours travaillés.
-
 <!-- tableau id=p072-t543 pages=72 -->
-INDICATEUR 2.2 : Masses financières contrôlées par rapport au nombre de jours travaillés.
+- **Titre** : INDICATEUR 2.2 : Masses financières contrôlées par rapport au nombre de jours travaillés.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1876,10 +1764,8 @@ Précisions méthodologiques : L’indicateur est constitué du rapport : additi
 
 Les activités qui entrent dans le champ de l’action 3, ont comme objectif d’informer les responsables nationaux et locaux ainsi que les citoyens. Ce sont des activités d’études, d’expertise et de contrôle demandées par des tiers, réalisées pour eux et, à ce titre, ne relevant pas d’une programmation à l’initiative des juridictions financières. Les collaborations apportées à divers organismes (enquêtes à la demande du Parlement, mais aussi travaux menés au sein de la commission de contrôle des sociétés de perception et de répartition des droits, du conseil des prélèvements obligatoires, du comité d’enquête sur le coût et le rendement des services publics,…), la participation au contrôle budgétaire des organismes du secteur public local ainsi que le conseil sur les conventions de marchés publics et de délégations de service public, l’action européenne et internationale, le commissariat aux comptes d’organisations internationales, relèvent du domaine des activités d’expertise des juridictions financières. L’objectif de performance qui en découle est double. Il s’agit d’une part, d’apporter un concours utile aux autorités « commanditaires » et d’autre part, de maintenir un niveau qualitatif et quantitatif d’activités d’expertise suffisant pour entretenir un savoir-faire et fertiliser les méthodes et les outils de contrôle des juridictions financières mis en œuvre pour l’accomplissement de leurs propres missions. La Cour veille à ce que ces tâches n'obèrent pas les tâches de contrôle confiées aux juridictions financières.
 
-### INDICATEUR 3.1 : Activité consacrée aux missions de conseil et d’expertise.
-
 <!-- tableau id=p073-t382 pages=73 -->
-INDICATEUR 3.1 : Activité consacrée aux missions de conseil et d’expertise.
+- **Titre** : INDICATEUR 3.1 : Activité consacrée aux missions de conseil et d’expertise.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1893,10 +1779,8 @@ Précisions méthodologiques : Il s’agit du nombre de jours de contrôle en é
 
 - Pour la Cour : nombre de jours de contrôle en équivalent temps plein consacrés aux travaux d’assistance au Parlement dans le cadre de l’article 58-2 (et L. 131 pour la sécurité sociale) ainsi qu’aux travaux de la Mission d’évaluation et de contrôle (MEC) et de la Mission d’évaluation et de contrôle des lois de financement de la sécurité sociale (MECSS), participation à des commissions administratives, aux missions internationales, aux commissariats aux comptes et aux organismes associés (CDBF, Conseil des prélèvements obligatoires, comité d’enquête).
 
-### INDICATEUR 3.2 : Réalisation des travaux dans les délais.
-
 <!-- tableau id=p073-t604 pages=73 -->
-INDICATEUR 3.2 : Réalisation des travaux dans les délais.
+- **Titre** : INDICATEUR 3.2 : Réalisation des travaux dans les délais.
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1913,10 +1797,8 @@ Précisions méthodologiques : Source des données : Cour des Comptes. Pour les 
 
 L’objectif assigné aux fonctions de soutien est tout d’abord de garantir une sécurité juridique sur tous les actes de gestion. Qu’il s’agisse de la gestion des ressources humaines ou des actes relatifs à la dépense publique, l’objectif de sécurisation est au centre des préoccupations des agents chargés du soutien aux politiques de contrôle. Par ailleurs, des guides de procédure ont été élaborés. Une stratégie de diminution des coûts a été enclenchée pour tout ce qui relève du soutien. Les délais de paiement ont été réduits. La fonction paie est en cours d’évolution avec l’introduction d’un nouveau logiciel de traitement des informations de paie, ce qui réduira les rejets de la Paierie générale du Trésor. Enfin des outils de comptabilité analytique et de pilotage de la masse salariale se mettent en place.
 
-### INDICATEUR 4.1 : Poids de la masse salariale de la fonction soutien par rapport à la masse salariale globale des juridictions financières
-
 <!-- tableau id=p074-t337 pages=74 -->
-INDICATEUR 4.1 : Poids de la masse salariale de la fonction soutien par rapport à la masse salariale globale des juridictions financières
+- **Titre** : INDICATEUR 4.1 : Poids de la masse salariale de la fonction soutien par rapport à la masse salariale globale des juridictions financières
 
 |  | Unité | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision | 2008 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1932,10 +1814,8 @@ Précisions méthodologiques : Source des données : Cour des Comptes. Le poids 
 
 # JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p075-t221 pages=75 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action › / sous-action | + | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1946,10 +1826,8 @@ Précisions méthodologiques : Source des données : Cour des Comptes. Le poids 
 | Totaux |  | 156 900 000 | 24 810 000 | 181 710 000 | 156 900 000 | 24 810 000 | 181 710 000 |
 <!-- /tableau -->
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p075-t430 pages=75 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Exécution › 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés › pour | Emplois exprimés en ETPT › Demandés › 2007 |  | Variation › 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2001,10 +1879,8 @@ La contribution employeur au compte d’affectation spéciale des pensions est d
 
 Globalement le GVT positif des personnels des juridictions financières s’élève à 3,20%. Le GVT positif des personnels administratifs et techniques des juridictions financières est de 2% en moyenne. Pour les magistrats de la Cour des Comptes, le GVT positif de 5% est élevé en raison d’une carrière relativement courte, d’une progression indiciaire effectuée principalement en hors échelle lettre et  d’un déroulement de carrière quasi linéaire. La situation des magistrats des chambres régionales et territoriales des comptes est assez similaire mais les indices sont légèrement inférieurs et la promotion notamment au grade de président de section est soumise à des quotas plus stricts, le GVT positif dépasse 4%.
 
-### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p077-t439 pages=77 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action ETPT | Numéro et intitulé de l’action / sous-action ETPT | Numéro et intitulé de l’action / sous-action ETPT |
 | --- | --- | --- |
@@ -2086,10 +1962,8 @@ Le montant des crédits de fonctionnement (hors personnel) a été arrêté à 2
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Contrôle externe et indépendant des comptes publics
-
 <!-- tableau id=p080-t227 pages=80 -->
-ACTION n° 01 : Contrôle externe et indépendant des comptes publics
+- **Titre** : ACTION n° 01 : Contrôle externe et indépendant des comptes publics
 
 |  | Titre 2 | Hors titre 2 | Total |
 | --- | --- | --- | --- |
@@ -2166,10 +2040,8 @@ Les crédits d’investissement du programme étant uniquement consacrés à la 
 
 L’action « soutien aux activités des juridictions financières » concerne 418 ETPT dont : 7 agents de catégorie A+ 120 agents de catégorie A 91 agents de catégorie B 200 agents de catégorie C Les dépenses des personnels d’Etat-major et des personnels affectés à la gestion des moyens des juridictions financières représentent 20,67 M€ (pensions civiles incluses) pour un effectif de 418 ETPT. 2 postes de catégorie C ont été redéployés pour financer les postes créés au titre de la certification des comptes de la sécurité sociale. Le coût moyen annuel s’élève à  49 450 € par ETPT et représente 34 771 € hors charges patronales. JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p082-t754 pages=82 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2181,10 +2053,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 Toutes les dépenses de fonctionnement  indivises de la Cour des comptes et des autres juridictions financières  sont affectées à cette action. Il s’agit uniquement des moyens de fonctionnement de l’administration (moyens généraux, communication, documentation, informatique). Le budget alloué au fonctionnement des services de la Cour et des chambres régionales et territoriales des comptes s’élève à 21,8 M€. Parmi ces dépenses, la révision du schéma directeur informatique et la poursuite de l’informatisation des services nécessitent  2,5 M€. La rénovation de la Tour des Archives du Palais Cambon nécessite de reloger plus de 150 personnes à compter du 1er juin 2007, cette opération majore de 1,2 M€ les loyers des juridictions financières. Dans le cadre de la certification des comptes de l’Etat et de la sécurité sociale, les crédits d’expertise sont renouvelés à hauteur de 1,6 M€. Dans le cadre de son autonomie de gestion, la Cour reprend dès le 1er janvier 2007, la gestion directe du parc automobile, jusqu’alors mis à disposition par le ministère de l’économie, des finances et de l’industrie, et elle devra dorénavant payer à l’Institut de la gestion publique et du développement économique (IGPDE) les formations de ses agents. Pour ces deux postes de dépenses, 0,81 M€ proviennent d’un transfert de crédits. Enfin, 0,4 M€ seront consacrés à la politique de communication de la Cour des comptes en 2007, année de célébration du bicentenaire de la Cour des comptes et du vingt-cinquième anniversaire de la création des chambres régionales des comptes. De nombreuses manifestations seront organisées tout au long de l’année à l’occasion de ces anniversaires, elles bénéficieront du soutien de mécènes et un fonds de concours a été ouvert à cet effet.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p083-t402 pages=83 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -2229,10 +2099,8 @@ Soutien aux activités des juridictions financières
 <!-- p. 85 -->
 <!-- entete-page: PLF 2007 Cour des comptes et autres juridictions financières ANALYSE DES COÛTS Programme n° 164 85 -->
 
-### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
-
 <!-- tableau id=p085-t184 pages=85 -->
-PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
+- **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 | Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

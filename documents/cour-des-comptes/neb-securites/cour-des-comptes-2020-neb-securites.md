@@ -234,10 +234,8 @@ Les crédits de masse salariale ouverts en LFI 2020 pour le programme 176-  Poli
 
 La sécurité routière voit également ses crédits ouverts en LFI 2020 augmenter de 6, 3% en AE et de 6,7 % en CP par rapport à 2019. Les autorisations d’engagement ouvertes au profit du programme 161- Sécurité civile, augmentent de 14,6 % en AE pour les crédits hors titre 2.
 
-##### Tableau n° 1 : crédits ouverts par programme en loi de finances initiale
-
 <!-- tableau id=p015-t381 pages=15 -->
-Tableau n° 1 :  crédits ouverts par programme en loi de finances initiale
+- **Titre** : Tableau n° 1 :  crédits ouverts par programme en loi de finances initiale
 
 | En Md€ | 2019 › AE | 2019 › CP | 2019 format 2020 › AE | 2019 format 2020 › CP | 2020 › AE | 2020 › CP | Évolution 2019 – 2020 à périmètre courant › AE | Évolution 2019 – 2020 à périmètre courant › CP | Évolution 2019 - 2020 à périmètre constant › AE | Évolution 2019 - 2020 à périmètre constant › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -255,9 +253,9 @@ Tableau n° 1 :  crédits ouverts par programme en loi de finances initiale
 | Mission | 20,96 | 20,13 | 20,54 | 19,73 | 21,36 | 20,48 | 1,89 % | 1,71 % | 3,85 % | 3,69 % |
 | › Titre 2 | 17,28 | 17,28 | 17,05 | 17,05 | 17,82 | 17,82 | 3,02 % | 3,02 % | 4,34 % | 4,34 % |
 | › Hors titre 2 | 3,68 | 2,85 | 3,50 | 2,68 | 3,55 | 2,67 | -3,78 % | -7,02 % | 1,44 % | -0,63 % |
-<!-- /tableau -->
 
-Sources : LFI pour 2020
+- **Source** : LFI pour 2020
+<!-- /tableau -->
 
 <!-- p. 16 -->
 <!-- entete-page: COUR DES COMPTES 16 -->
@@ -268,10 +266,8 @@ Ces nouvelles mesures pérennes concernent principalement les crédits de rémun
 
 En crédits hors titre 2, ces mesures sont constituées des dépenses consacrées au renforcement des équipements des forces mobiles (10 M€), au développement de la procédure pénale numérique (5,49 M€) et 5 M€ pour le financement du plan « stupéfiants » (5M€) pour le programme 176– Police nationale (20,49 M€). Pour les autres programmes, l’impact négatif vise des économies structurelles qui restent à vérifier.
 
-##### Tableau n° 2 : incidence des mesures nouvelles en loi de finances initiale pour 2020
-
 <!-- tableau id=p016-t470 pages=16-17 -->
-Tableau n° 2 :  incidence des mesures nouvelles en loi de finances initiale pour 2020
+- **Titre** : Tableau n° 2 :  incidence des mesures nouvelles en loi de finances initiale pour 2020
 
 | En M€ et en CP | LFI 2019 | Mesures de transfert10 | Évolution tendancielle | Mesures nouvelles11 | LFI 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -315,10 +311,8 @@ Pour la police, pour le titre 2, la valorisation d’économies structurelles, �
 
 Pour le programme 161– Sécurité civile, les économies présentées en hors titre 2 concernent les subventions aux acteurs du secours dans le cadre de la dotation de soutien aux investissements structurants (DSIS)14 (3 M€), le projet Système d'alerte et d'informations aux populations (SAIP) (3,4 M€) et les travaux immobiliers (2, 9 M€).
 
-##### Tableau n° 3 : passage de la LFI pour 2019 à la LFI pour 2020
-
 <!-- tableau id=p018-t267 pages=18 -->
-Tableau n° 3 :  passage de la LFI pour 2019 à la LFI pour 2020
+- **Titre** : Tableau n° 3 :  passage de la LFI pour 2019 à la LFI pour 2020
 
 | En M€ en CP | P152 › HT2 | P152 › T2* | P176 › HT2 | P176 › T2* | P161 › HT2 | P161 › T2* | P207 › HT2 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -331,9 +325,9 @@ Tableau n° 3 :  passage de la LFI pour 2019 à la LFI pour 2020
 | -Économies non reconductibles | -2,5 | / |  |  | / | -2,52 | / |
 | -Économies structurelles | -21,2 | 0 | -33,89 | -5,8 | -9,33 | / | / |
 | = crédits LFI pour 2020 (en CP) | 1 282,1 | 7 677,8 | 1 009,74 | 9 954,44 | 331,87 | 186,18 | 42,59 |
-<!-- /tableau -->
 
-Sources : responsables de programme * Contributions au CAS- Pensions comprises
+- **Source** : responsables de programme * Contributions au CAS- Pensions comprises
+<!-- /tableau -->
 
 [^14]: 14 La dotation de soutien aux investissements structurants finance le projet de système d’information et de commandement unifié des services d’incendie et de secours et de la sécurité civile (NexSIS 18-112) porté par l’Agence du numérique de la sécurité civile.
 
@@ -421,10 +415,8 @@ programmes très contraints à 0,5 %, compensée sur des programmes dont les dé
 <!-- p. 24 -->
 <!-- entete-page: COUR DES COMPTES 24 -->
 
-##### Tableau n° 4 : évolution 2019 de la réserve de précaution de la mission Sécurités (T2 et HT2)
-
 <!-- tableau id=p024-t204 pages=24 -->
-Tableau n° 4 :  évolution 2019 de la réserve de précaution de la mission Sécurités (T2 et HT2)
+- **Titre** : Tableau n° 4 :  évolution 2019 de la réserve de précaution de la mission Sécurités (T2 et HT2)
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -438,9 +430,9 @@ Tableau n° 4 :  évolution 2019 de la réserve de précaution de la mission Sé
 | Solde | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 | % d’annulation | 58,01% | 42,93% | 83,83% | 55,95% | 10,25% | 9,31% | 100% | 100 % | 66,70% | 47,44% |
 | % de restitution | 41,99% | 57,07% | 16,17% | 44,05% | 89,75% | 90,69% | 0,00% | 0,00% | 33,30% | 52,56% |
-<!-- /tableau -->
 
-Sources : Cour des comptes d’après responsables de programme et CBCM ministère de l’intérieur * Ces données n’intègrent que la réserve de précaution et pas la réserve ministérielle.
+- **Source** : Cour des comptes d’après responsables de programme et CBCM ministère de l’intérieur * Ces données n’intègrent que la réserve de précaution et pas la réserve ministérielle.
+<!-- /tableau -->
 
 À l’échelle de la mission, les taux de restitution sont de 33,3 % en AE et de 52,5 % en CP, contre respectivement 51,9 % et 66,6 % en 2019. Ces taux de restitution, en augmentation, témoignent toutefois de mouvements variés puisque le dégel de la réserve de précaution n’a concerné en 2020 que le hors T2 alors qu’il s’expliquait en 2019 par le dépassement des dépenses de personnel.
 
@@ -500,10 +492,8 @@ Les décrets de virement ou de transfert intervenus en 2020 ont eu une faible in
 <!-- p. 29 -->
 <!-- entete-page: 29 MISSION SECURITES -->
 
-##### Tableau n° 5 : mouvements 2020 des crédits de la mission
-
 <!-- tableau id=p029-t214 pages=29 -->
-Tableau n° 5 :  mouvements 2020 des crédits de la mission
+- **Titre** : Tableau n° 5 :  mouvements 2020 des crédits de la mission
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -523,9 +513,9 @@ Tableau n° 5 :  mouvements 2020 des crédits de la mission
 | Rappel des crédits disponibles 2019 à périmètre constant |  |  |  |  |  |  |  |  | 20 787,09 | 19 912,22 |
 | Crédits consommés | 10 895,19 | 10 915,89 | 9 517,47 | 9 100,34 | 474,26 | 555,36 | 41,83 | 41,39 | 20 928,76 | 20 612,98 |
 | Solde | 228,93 | 24,00 | 548,47 | 12,65 | 143,87 | 14,04 | 2,67 | 1,25 | 924,09 | 52,10 |
-<!-- /tableau -->
 
-Source : CHORUS et CBCM ;
+- **Source** : CHORUS et CBCM ;
+<!-- /tableau -->
 
 *Les annulations portant sur la réserve de précaution, seules les ouvertures en LFR sont présentées.
 
@@ -551,10 +541,8 @@ Ainsi, les ouvertures en loi de finances rectificative (328,5 M€ d’AE et 150
 <!-- p. 31 -->
 <!-- entete-page: 31 MISSION SECURITES -->
 
-##### Tableau n° 6 : ouvertures et annulations de crédits de la mission Sécurités
-
 <!-- tableau id=p031-t268 pages=31 -->
-Tableau n° 6 :  ouvertures et annulations de crédits de la mission Sécurités
+- **Titre** : Tableau n° 6 :  ouvertures et annulations de crédits de la mission Sécurités
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -570,9 +558,9 @@ Tableau n° 6 :  ouvertures et annulations de crédits de la mission Sécurités
 | dont titre 2 | -38,39 | -38,39 | -49,7 | -49,7 | -1,08 | -1,08 |  |  | -89,24 | -89,24 |
 | Solde LFR3 + LFR4 | 167,14 | 32,26 | -40,36 | -19,67 | 52,12 | 48,92 | -1,72 | -1,70 | 177,18 | 59,81 |
 | dont titre 2 | -38,39 | -38,39 | -49,77 | -49,77 | -1,08 | -1,08 |  |  | -89,24 | -89,24 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après LFR n° 3 et n° 4
+- **Source** : Cour des comptes d’après LFR n° 3 et n° 4
+<!-- /tableau -->
 
 #### 1.2.3 Un recours important à la fongibilité asymétrique vers le hors titre 2 pour la police nationale
 
@@ -587,10 +575,8 @@ Au total, la fongibilité asymétrique s’est élevée à 62,8 M€ HCAS, dont 
 
 Le taux d’exécution des crédits disponibles reste élevé : 95,8 % des autorisations d’engagement et de 99,7 % des crédits de paiement. Le solde d’autorisations d’engagement en fin d’année a été toutefois multiplié par 2,3 (698 M€ contre 293,6 M€ en 2019). Il est imputable au solde du programme 152, du fait des programmes de renouvellement des véhicules blindés à roue et de maintien de l’ordre (200 M€) et au faible taux de consommation du programme 161 – Sécurité civile (76,5 %) du fait des projets pluriannuels dédiés aux moyens aériens. Les AE seront reportées.
 
-##### Tableau n° 7 : consommation des crédits de la mission Sécurités
-
 <!-- tableau id=p032-t471 pages=32 -->
-Tableau n° 7 :  consommation des crédits de la mission Sécurités
+- **Titre** : Tableau n° 7 :  consommation des crédits de la mission Sécurités
 
 |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -602,9 +588,9 @@ Tableau n° 7 :  consommation des crédits de la mission Sécurités
 | Crédits consommés | 10 895,2 | 10 915,9 | 9 517,5 | 9 100,3 | 474,3 | 555,4 | 41,8 | 41,4 | 20 928,8 | 20 613,0 |
 | Solde | 1,0 | 24,0 | 548,5 | 12,7 | 145,8 | 14,0 | 2,7 | 1,2 | 698 | 51,9 |
 | Taux de consommation | 98,58 % | 98,58 % | 94,55 % | 99,86 % | 76,49 % | 97,53 % | 94,00 % | 97,07 % | 95,76 % | 99,75 % |
-<!-- /tableau -->
 
-Source : CHORUS
+- **Source** : CHORUS
+<!-- /tableau -->
 
 <!-- p. 33 -->
 <!-- entete-page: 33 MISSION SECURITES -->
@@ -650,10 +636,8 @@ Les dépenses de rémunération augmentent de 2 % à périmètre constant par ra
 
 Le schéma d’emplois de la mission était en loi de finances initiale de 1 900 ETP, en baisse par rapport à 2019 (2 388 ETP), en s’établissant à des niveaux de 2018 (1 870 ETP). Les crédits de rémunération ouverts pour le financer en loi de finance pour 2020 progressaient de 4,34 %, dans une proportion supérieure à l’évolution du plafond d’emplois, fixé à 250 305, stable par rapport à 2019 à périmètre constant (- 4270 ETPT de transferts27).
 
-##### Tableau n° 8 : structure de la variation des dépenses de personnel (hors CAS- Pensions) en 2020
-
 <!-- tableau id=p036-t304 pages=36 -->
-Tableau n° 8 :  structure de la variation des dépenses de personnel (hors CAS- Pensions) en 2020
+- **Titre** : Tableau n° 8 :  structure de la variation des dépenses de personnel (hors CAS- Pensions) en 2020
 
 | En M€ | P152 | P176 | P161 | Mission |
 | --- | --- | --- | --- | --- |
@@ -672,9 +656,9 @@ Tableau n° 8 :  structure de la variation des dépenses de personnel (hors CAS-
 | Rebasage de dépenses atypiques | 56,5 | 54 | 5,65 | 116,2 |
 | \+/- Mesures diverses | - 27,9 | -17 | -0,71 | -45,6 |
 | Total : Montant exécuté 2020 | 4 251 | 6 632 | 130,89 | 11 013,9 |
-<!-- /tableau -->
 
-Source : responsables de programme (en attente de confirmation pour le programme 176)
+- **Source** : responsables de programme (en attente de confirmation pour le programme 176)
+<!-- /tableau -->
 
 ###### 1.3.1.1 Une réalisation du schéma d’emplois décalée par la crise
 
@@ -685,17 +669,15 @@ Le schéma d’emplois réalisé en 2020 par la mission Sécurités (1 914 ETP) 
 
 finances initiale (1 900 ETP). Malgré une baisse de 19 % par rapport à 2019, le schéma d’emplois exécuté en 2020 traduit le dynamisme des emplois de la mission Sécurités. En dépit de la crise et de ses conséquences directes sur le recrutement et la formation, ce schéma d’emplois a bien été réalisé, mais tardivement, reportant l’impact financier à 2021 en année pleine.
 
-##### Tableau n° 9 : évolution 2014-2019 de l’exécution des schémas d’emplois de la mission Sécurités
-
 <!-- tableau id=p037-t292 pages=37 -->
-Tableau n° 9 :  évolution 2014-2019 de l’exécution des schémas d’emplois de la mission Sécurités
+- **Titre** : Tableau n° 9 :  évolution 2014-2019 de l’exécution des schémas d’emplois de la mission Sécurités
 
 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- |
 | 773 ETP | 4 730 ETP | 2 299 ETP | 1 750 ETP | 2 362 ETP | 1 914 ETP |
-<!-- /tableau -->
 
-Source : RAP 2015 à 2019 et responsables de programme
+- **Source** : RAP 2015 à 2019 et responsables de programme
+<!-- /tableau -->
 
 La réalisation du schéma d’emplois est imputable à 73 % au programme 176- Police nationale (1 398 ETP) et à 26 % au programme 152 – Gendarmerie nationale (516 ETP).
 
@@ -708,10 +690,8 @@ La sécurité civile n’a pas pu réaliser son schéma d’emploi qui portait s
 <!-- p. 38 -->
 <!-- entete-page: COUR DES COMPTES 38 -->
 
-##### Tableau n° 10 : réalisation du schéma d’emplois de la mission
-
 <!-- tableau id=p038-t192 pages=38 -->
-Tableau n° 10 :  réalisation du schéma d’emplois de la mission
+- **Titre** : Tableau n° 10 :  réalisation du schéma d’emplois de la mission
 
 |  | P 161 › LFI | P 161 › Exécution | P 152 › LFI | P 152 › Exécution | P 176 › LFI | P 176 › Exécution | Mission › Exécution |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -719,9 +699,9 @@ Tableau n° 10 :  réalisation du schéma d’emplois de la mission
 | dont retraites | 45 | 48 | 3 127 | 3 289 | 2 173 | 2 296 | 5 767 |
 | Entrées | 441 | 427 | 11 643 | 11755 | 8 724 | 9 787 | 21 984 |
 | Schéma d’emplois | 12 | 0 | 490 | 516 | 1 398 | 1 398 | 1 914 |
-<!-- /tableau -->
 
-Source : Responsables de programme.
+- **Source** : Responsables de programme.
+<!-- /tableau -->
 
 Le dynamisme du schéma d’emplois de la mission relève du plan de création de 10 000 emplois sur la période 2018-2022 de 1 473 ETP pour la police et de 527 ETP pour la gendarmerie. Pour l’année 2021, le schéma d’emplois de la police est révisé à la baisse (+ 1 145 ETP) pour tenir compte du schéma d’emplois sur les préfectures, abaissant le volume de créations de - 261 ETP, et d’un débasage de 37 ETP dans le cadre de la lutte contre le cyberdjihadisme. Le schéma d’emplois de la gendarmerie sera de + 317 ETP.
 
@@ -747,10 +727,8 @@ En 2020, à périmètre constant, retraité des transferts d’effectifs en LFI,
 
 Le plafond d’emplois exécuté, représentant 247 629 ETPT, est inférieur de 2 676 ETPT à celui fixé en loi de finances initiale. Si l’écart entre le plafond d’emplois fixé en loi de finances initiale et l’exécution a diminué de 35 % par rapport à 2019, cette réduction correspond à une consommation de la marge sous le plafond prévisionnel, qui n’a pas été revu à la baisse à périmètre constant.
 
-##### Tableau n° 11 : évolution du plafond d’emplois
-
 <!-- tableau id=p040-t339 pages=40 -->
-Tableau n° 11 :  évolution du plafond d’emplois
+- **Titre** : Tableau n° 11 :  évolution du plafond d’emplois
 
 | En ETPT | + | 2017 | 2018 | 2019 | 2019 format 2020* | 2020 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -763,9 +741,9 @@ Tableau n° 11 :  évolution du plafond d’emplois
 |  | P 161 | 2 411 | 2 444 | 2 454 | 2 453 | 2 454 |
 |  | Mission | 249 451 | 249 258 | 250 436 | 246 166 | 247 629 |
 | Écart entre le plafond et l’exécution |  | - 2 270 | - 4 701 | - 4 071 | -4 071 | -2 676 |
-<!-- /tableau -->
 
-Source : RAP 2017 et 2019 et documents annexés à la LFI 2020 *Retraité des transferts d’effectifs en LFI 2020
+- **Source** : RAP 2017 et 2019 et documents annexés à la LFI 2020 *Retraité des transferts d’effectifs en LFI 2020
+<!-- /tableau -->
 
 L’écart par rapport au plafond d’emplois voté, après transferts de gestion, est de - 1 054 ETPT dans la police et de - 1 221 ETPT dans la gendarmerie. Non seulement ces écarts se réduisent par rapport à 2019 mais surtout la sous-consommation des emplois dans la police et la gendarmerie nationales est principalement imputable au décalage des incorporations.
 
@@ -833,18 +811,16 @@ Ainsi, l’exécution des crédits de masse salariale des programmes 152 – Gen
 
 En 2020, 5 160 fonctionnaires et militaires étaient mis à la disposition d’organismes tiers. La plupart de ces mises à disposition donnent lieu à remboursement, comme le prévoit la réglementation, à l’exception de 179 d’entre elles qui se font à titre gratuit. Le nombre total de ces mises à disposition gracieuses a augmenté de 5 ETP en 2020, en raison notamment de décisions d’affectation de policiers dans ce cadre (+ 10 ETP pour le programme 176- Police Nationale).
 
-##### Tableau n° 12 : effectifs de la mission mis à disposition
-
 <!-- tableau id=p044-t357 pages=44 -->
-Tableau n° 12 :  effectifs de la mission mis à disposition
+- **Titre** : Tableau n° 12 :  effectifs de la mission mis à disposition
 
 |  | P161 › Payantes | P161 › Gratuites | P152 › Payantes | P152 › Gratuites | P176 › Payantes | P176 › Gratuites | Mission › Payantes | Mission › Gratuites |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2019 | 0 | 3 | 4 471 | 55 | 154 | 116 | 4 992 | 174 |
 | 2020 | 0 | 3 | 4 88235 | 50 | 99 | 126 | 4 981 | 179 |
-<!-- /tableau -->
 
-Source : responsables de programme
+- **Source** : responsables de programme
+<!-- /tableau -->
 
 Dans la gendarmerie, le nombre de mises à disposition gratuites a diminué de 5 ETP et 99 % des mises à disposition sont payantes. Toutefois, les mises à disposition au profit d’associations d’élus, d’organismes sociaux de la gendarmerie et d’une fondation, qui n’entrent pas dans le cadre des dérogations possibles au principe de rémunération, perdurent.
 
@@ -876,10 +852,8 @@ La différence entre les autorisations d’engagement et les crédits de paiemen
 
 En exécution, les crédits de paiement consommés s’élèvent à 2 238,53 M€, soit 213,9 M€ de plus que le montant des crédits initiaux fléchés sur ce titre de dépenses. Le financement de cette sur-exécution a été différent selon les programmes (cf. infra).
 
-##### Tableau n° 13 : exécution des crédits de fonctionnement de la mission Sécurités
-
 <!-- tableau id=p046-t268 pages=46 -->
-Tableau n° 13 :  exécution des crédits de fonctionnement de la mission Sécurités
+- **Titre** : Tableau n° 13 :  exécution des crédits de fonctionnement de la mission Sécurités
 
 | En CP et en M€ | P 152 | P176 | P 161 | P 207 | Mission |
 | --- | --- | --- | --- | --- | --- |
@@ -888,9 +862,9 @@ Tableau n° 13 :  exécution des crédits de fonctionnement de la mission Sécur
 | LFI 2020 | 1 103,97 | 770,44 | 122,73 | 27,49 | 2 024,63 |
 | Exécution 2020 | 1 215,32 | 862,93 | 129,09 | 31,20 | 2 238,53 |
 | Variation de l’exécution à périmètre constant | 6,46% | 6,08% | 0,98% | 6,92% | 5,99 |
-<!-- /tableau -->
 
-Sources : CHORUS, documents annexés à la LFI 2020 et responsables de programme pour le retraitement des dépenses 2019 à périmètre constant.
+- **Source** : CHORUS, documents annexés à la LFI 2020 et responsables de programme pour le retraitement des dépenses 2019 à périmètre constant.
+<!-- /tableau -->
 
 À périmètre constant, les dépenses de fonctionnement du programme 176- Police nationale progressent de 6 %. La différence entre les crédits programmés en loi de finances initiale (770,44 M€) et ceux exécutés (862,93 M€) a été compensée par le dégel partiel de la réserve de précaution, notamment pour financer les dépenses non programmées liées à la crise sanitaire ; dépenses qui ont entraîné, en début de gestion, un effet d’éviction sur les autres dépenses d’équipement du programme. En effet, 29 M€ ont été nécessaires à l’acquisition de masques, gants, visières, etc. ainsi qu’à la désinfection et au nettoyage des bureaux et véhicules. Par ailleurs, en 2020, la police nationale ayant pu recourir, pour la première fois depuis 2011, à la fongibilité asymétrique, 62,77 M€ d’autorisations d’engagement et de crédits de paiement dégagés du titre 2 ont notamment permis le financement d’équipements (pistolets à impulsion électrique et munitions) et de besoins en systèmes d’information et de communication (système radio des véhicules, acquisition de poste de travail NOEMI38).
 
@@ -940,10 +914,8 @@ Les retards de facturation du service des essences des armées et l’effet prix
 <!-- p. 50 -->
 <!-- entete-page: COUR DES COMPTES 50 -->
 
-##### Tableau n° 14 : évolution de certaines dépenses de fonctionnement
-
 <!-- tableau id=p050-t192 pages=50 -->
-Tableau n° 14 :  évolution de certaines dépenses de fonctionnement
+- **Titre** : Tableau n° 14 :  évolution de certaines dépenses de fonctionnement
 
 | En CP et en M€ | Nature | Montant 2019 | Montant 2020 | Variation |  |
 | --- | --- | --- | --- | --- | --- |
@@ -964,9 +936,9 @@ Tableau n° 14 :  évolution de certaines dépenses de fonctionnement
 | ›› | Retardant | 5 | 2,6 | -48,00% | ↘  |
 | ›› | MCO Hélicoptères | 19 | 22,4 | 17,89% | ↗  |
 | ›› | Carburant aéronefs | 11,9 | 6,6 | -44,54% | ↘  |
-<!-- /tableau -->
 
-Source : CHORUS
+- **Source** : CHORUS
+<!-- /tableau -->
 
 Concernant le programme 207- Sécurité et éducation routières, les crédits exécutés (31,2 M€) sont en hausse par rapport à 2019 (6,9 %). Cette progression est essentiellement due à des dépenses supplémentaires induites par la crise sanitaire qui sont supérieures aux économies réalisées en raison d’annulation de manifestations ou de moindre activité dans les auto-écoles. Les dépenses de communication sont ainsi en hausse de 31 % (11,4 M€ pour 8,7 M€ en 2019), notamment du fait de campagnes supplémentaires déployées lors du déconfinement de la fin du printemps. L’acquisition d’équipements et de solutions de protection (masques, gel hydroalcoolique) représente un surcoût de 0,3 M€ pour le programme.
 
@@ -983,10 +955,8 @@ Les taux d’exécution, pour la mission, sont supérieurs à la programmation d
 
 La différence entre les crédits programmés et exécutés a été compensée par l’ouverture de crédits supplémentaires en loi de finances rectificative n° 3 pour les programmes 152- Gendarmerie nationale, 176- Police nationale et 161- Sécurité civile pour acquérir des véhicules.
 
-##### Tableau n° 15 : éxécution des crédits d’investissement
-
 <!-- tableau id=p051-t533 pages=51 -->
-Tableau n° 15 :  éxécution des crédits d’investissement
+- **Titre** : Tableau n° 15 :  éxécution des crédits d’investissement
 
 | En M€ | Exécution 2019 › AE | Exécution 2019 › CP | Exécution 2019 Format 2020 › AE | Exécution 2019 Format 2020 › CP | LFI pour 2020 › AE | LFI pour 2020 › CP | Exécution 2020 › AE | Exécution 2020 › CP | Taux d’exécution des CP ouverts en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -995,9 +965,9 @@ Tableau n° 15 :  éxécution des crédits d’investissement
 | P 161 | 25,81 | 98,41 | 22,25 | 94,43 | 35,08 | 90,81 | 42,47 | 95,61 | 105,29% |
 | P 207 | 3,08 | 2,55 | 2,60 | 2,11 | 3,56 | 3,56 | 1,85 | 2,80 | 78,75% |
 | Mission | 432,65 | 468,80 | 389,36 | 431,41 | 395,28 | 458,98 | 400,09 | 487,25 | 106,16% |
-<!-- /tableau -->
 
-Sources : CHORUS, documents annexés à la LFI 2020 ; responsables de programmes pour le retraitement des données 2019.
+- **Source** : CHORUS, documents annexés à la LFI 2020 ; responsables de programmes pour le retraitement des données 2019.
+<!-- /tableau -->
 
 <!-- p. 52 -->
 <!-- entete-page: COUR DES COMPTES 52 -->
@@ -1017,10 +987,8 @@ Les projets immobiliers d’Amiens, d’Annecy et Vélizy, déjà soumis à l’
 
 Deuxième poste d’investissement, les acquisitions de véhicules sont en nette progression en 2020 (+ 21 % par rapport à 2019, soit 11,6 M€ de crédits de paiement de plus), ce qui signale la volonté de poursuivre le renouvellement de la flotte automobile engagée dès 2015 et qui avait connu un sévère ralentissement en 201950. Cette décision a bénéficié d’une ouverture de crédits supplémentaires en loi de finances rectificative n° 3 (37,65 M€ en autorisations d’engagement et 30,1 M€ en crédits de paiement). Dans le cadre du plan de relance de l’économie, ces crédits ont permis l’achat de 627 véhicules Zoé, 627 véhicules 5008 et 750 vélos électriques. Ce renouvellement s’accompagne ainsi d’un verdissement du parc et les économies de carburant attendues sont estimées à 3,6 M€. En n’annulant pas les crédits de paiement de la réserve de précaution, la loi de finances rectificative n° 4 a permis le paiement des véhicules en 2020.
 
-##### Tableau n° 16 : principaux investissements de la police nationale (en CP et en M€)
-
 <!-- tableau id=p053-t406 pages=53 -->
-Tableau n° 16 :  principaux investissements de la police nationale (en CP et en M€)
+- **Titre** : Tableau n° 16 :  principaux investissements de la police nationale (en CP et en M€)
 
 | Nature | Exécution 2019 | Exécution 2020 | En % des crédits d’investissement exécutés |
 | --- | --- | --- | --- |
@@ -1028,9 +996,9 @@ Tableau n° 16 :  principaux investissements de la police nationale (en CP et en
 | Véhicules | 55,3 | 66,9 | 31% |
 | Systèmes d’information | 29,4 | 5,7 | 3% |
 | Dépenses d'équipement (mobilier et matériel) | 6 | 5,7 | 3% |
-<!-- /tableau -->
 
-Source : CHORUS
+- **Source** : CHORUS
+<!-- /tableau -->
 
 Pour le programme 152- Gendarmerie nationale, les crédits engagés et exécutés, sont supérieurs à ceux ouverts en loi de finances initiale pour 2020 (de plus de 21 % pour les AE et de près de 4 % pour les CP). Ils sont en progression par rapport à 201951. En montant et à périmètre constant, les AE progressent de 24 % et les CP de 16 %.
 
@@ -1045,19 +1013,18 @@ Les opérations immobilières représentent le deuxième poste d’investissemen
 
 Les investissements en moyens blindés et en hélicoptères restent stables. Cependant, dans le cadre du plan de soutien à l’aéronautique, la gendarmerie nationale a bénéficié d’une ouverture de crédits en loi de finances rectificative 3 afin d’acquérir 10 hélicoptères H160 (200 M€ en autorisations d’engagement et 20 M€ en crédits de paiement). Pour faire suite à un décalage dans la notification du marché, conclu en lien avec la direction générale de l’armement auprès d’Airbus, la gendarmerie a demandé le report de ces crédits sur l’année 2021. Affectés sur tranche fonctionnelle, ils seront transférés sur le programme 363- Compétitivité.
 
-##### Tableau n° 17 : principaux investissements de la gendarmerie nationale
-
-<!-- tableau id=p054-t542 pages=54 unite="(en CP et en M€)" -->
-Tableau n° 17 :  principaux investissements de la gendarmerie nationale
+<!-- tableau id=p054-t542 pages=54 -->
+- **Titre** : Tableau n° 17 :  principaux investissements de la gendarmerie nationale
+- **Unité** : (en CP et en M€)
 
 | Nature | Exécution 2019 | Exécution 2020 | En % des crédits d’investissement exécutés |
 | --- | --- | --- | --- |
 | Immobilier | 85,4 | 79,17 | 46 % |
 | Véhicules | 46,8 | 82,4 | 48 % |
 | Moyens blindés et aéromobilité | 1,2 | 1,3 | 1 % |
-<!-- /tableau -->
 
-Source : CHORUS
+- **Source** : CHORUS
+<!-- /tableau -->
 
 [^52]: 52 En 2020, 4,9 M€ de crédits de paiement ont été consommés et 1,1 M€ d’autorisations d’engagement reportées ont été engagées. Cette opération s’échelonnera jusqu’en 2025.
 
@@ -1084,7 +1051,7 @@ Enfin, le programme de rénovation des hélicoptère EC145, indispensable au mai
 ##### Tableau n° 18 : principaux investissements de la sécurité civile (en CP et en
 
 <!-- tableau id=p056-t254 pages=56 -->
-M€)
+- **Titre** : M€)
 
 | Nature | Exécution 2019 | Exécution 2020 | En % des crédits d’investissement exécutés |
 | --- | --- | --- | --- |
@@ -1094,9 +1061,9 @@ M€)
 | Immobilier | 6,1 | 2,9 | 3 % |
 | Projet SAIP | 3,4 | 1,9 | 2 % |
 | Modernisation des hélicoptères | 2,5 | 2,3 | 2 % |
-<!-- /tableau -->
 
-Source : CHORUS
+- **Source** : CHORUS
+<!-- /tableau -->
 
 Les crédits d’investissement du programme 207- Sécurité et éducation routières, ont été engagés et exécutés à hauteur, respectivement, de 1,8 M€, soit 52 % des autorisations d’engagement ouvertes en loi de finances initiale, et de 2,8 M€ pour les crédits de paiement, soit 78,8 % de ceux votés, en baisse pour les autorisation d’engagement par rapport à 2019, mais en nette progression pour les crédits de paiement58. Le faible taux d’engagement s’explique par la nature des opérations d’investissement qui concernent essentiellement des constructions de nouveaux centres d’examen, leur mise en sécurité ou leur rénovation. Réalisés sur plusieurs exercices budgétaires, ces projets sont par ailleurs sujets à des glissements calendaires. Ainsi, la reconstruction du centre d’examen du permis de conduire de Carentan-Saint-Hilaire-Petitville, initialement prévue en 2020, pour un montant de 270 103 € a dû être reportée suite à un abandon de l’architecte initial.
 
@@ -1111,10 +1078,8 @@ En exécution, ces dépenses représentent un peu moins de 7 %, contre 5 % en 20
 
 majoritairement assurées par le programme 161- Sécurité civile (à hauteur de 142,05 M€ en crédits de paiement). En hausse de 13 % par rapport à 2020, les crédits exécutés sont supérieurs à la programmation de 16 %, essentiellement du fait de la pandémie (cf. infra).
 
-##### Tableau n° 19 : éxécution des crédits d’intervention de la mission
-
 <!-- tableau id=p057-t256 pages=57 -->
-Tableau n° 19 :  éxécution des crédits d’intervention de la mission
+- **Titre** : Tableau n° 19 :  éxécution des crédits d’intervention de la mission
 
 | En CP en M€ | Exécution 2019 | LFI pour 2020 | Exécution 2020 |
 | --- | --- | --- | --- |
@@ -1123,9 +1088,9 @@ Tableau n° 19 :  éxécution des crédits d’intervention de la mission
 | P 161 | 116,93 | 112,28 | 142,05 |
 | P 207 | 8,47 | 11,54 | 7,39 |
 | Mission | 175,22 | 171,86 | 198,50 |
-<!-- /tableau -->
 
-Source : CHORUS et documents annexés à la LFI pour 2020.
+- **Source** : CHORUS et documents annexés à la LFI pour 2020.
+<!-- /tableau -->
 
 Pour le programme 176- Police nationale, les dépenses d’intervention exécutées (36,4 M€) sont supérieures de 2,8 M€ aux crédits ouverts en LFI. Cet écart s’explique par l’exécution en dépenses d’intervention de subventions initialement prévues en dépenses de fonctionnement.
 
@@ -1168,10 +1133,8 @@ La loi de programmation des finances publiques pour les années 2018 à 202267 f
 
 En 2019, la mission Sécurités était déjà au-dessus de l’objectif normé, d’environ 146 M€. Depuis 2019, le dynamisme du schéma d’emploi et l’importance des mesures de revalorisation salariale, ont conduit à un dépassement du plafond de dépenses prévu par la programmation pluriannuelle des finances publiques.
 
-##### Tableau n° 20 : comparaison de l’exécution 2020 avec l’objectif de dépenses fixé par la LPFP 2018-2022 (en CP)
-
 <!-- tableau id=p060-t277 pages=60 -->
-Tableau n° 20 :  comparaison de l’exécution 2020 avec l’objectif de dépenses fixé par la LPFP 2018-2022 (en CP)
+- **Titre** : Tableau n° 20 :  comparaison de l’exécution 2020 avec l’objectif de dépenses fixé par la LPFP 2018-2022 (en CP)
 
 |  |  |
 | --- | --- |
@@ -1182,16 +1145,14 @@ Tableau n° 20 :  comparaison de l’exécution 2020 avec l’objectif de dépen
 | ›› Mesures de transfert hors CAS (d)* | 316,77 M€ |
 | › Exécution 2018 hors fonds de concours et contributions au CAS- Pensions (II = a-b-c + d) | 14 058,77 M€ |
 | › Écart entre l’exécution et le plafond de dépenses fixé par la LPFP (III= II-I) | 328,7 M€ |
-<!-- /tableau -->
 
-Sources : LPFP pour 2018-2022, CHORUS et responsables de programmes *Le retraitement permet de comparer l’exécution à la LPFP à périmètre constant
+- **Source** : LPFP pour 2018-2022, CHORUS et responsables de programmes *Le retraitement permet de comparer l’exécution à la LPFP à périmètre constant
+<!-- /tableau -->
 
 La progression des dépenses entre 2019 et 2020, hors CAS, est de 3,56 %, contre 3,1 % entre 2018 et 2019. La mission Sécurités contribue ainsi à l’accélération des dépenses du budget général de l’État.
 
-##### Tableau n° 21 : évolution 2018 – 2019 des dépenses de la mission Sécurités
-
 <!-- tableau id=p060-t503 pages=60 -->
-Tableau n° 21 :  évolution 2018 – 2019 des dépenses de la mission Sécurités
+- **Titre** : Tableau n° 21 :  évolution 2018 – 2019 des dépenses de la mission Sécurités
 
 | En CP en M€ | Exécution CAS compris › 2019 | Exécution CAS compris › 2019 format 2020* | Exécution CAS compris › 2020 | Exécution CAS compris › Évolution | Exécution hors CAS › 2019 | Exécution hors CAS › 2019 format 2020* | Exécution hors CAS › 2020 | Exécution hors CAS › Évolution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1200,9 +1161,9 @@ Tableau n° 21 :  évolution 2018 – 2019 des dépenses de la mission Sécurit�
 | P 152 | 8 977,38 | 8 922, 47 | 9 100,39 | 1,99% | 5 549, 96 | 5 499, 25 | 5 649, 76 | 2,74 % |
 | P 176 | 10 902,96 | 10 537, 49 | 10 915,89 | 3,59% | 7 754,85 | 7 453, 59 | 7 758, 65 | 4,09 % |
 | Mission | 20 469,15 | 20 031, 85 | 20 612,98 | 2,90% | 13 842,4 | 13 473, 55 | 13 953, 34 | 3,56 % |
-<!-- /tableau -->
 
-Source : CHORUS ; *retraité des mesures de transfert en LFI 2020
+- **Source** : CHORUS ; *retraité des mesures de transfert en LFI 2020
+<!-- /tableau -->
 
 <!-- p. 61 -->
 <!-- entete-page: 61 MISSION SECURITES -->
@@ -1213,35 +1174,31 @@ Selon les données fournies par le CBCM, les charges à payer à la augmentent d
 
 Le montant des charges à payer du programme 176 – Police nationale augmente de 8,2 M€ entre 2019 et 2020. Les charges concernées recouvrent des retards liés à la prise en charge en paie des promotions de grade et d’échelon, aux recrutements de fin d’année, au paiement des indemnités et aux rattrapages liés au contentieux de l’avantage spécifique d’ancienneté (ASA). Le programme 152- Gendarmerie nationale contribue aux charges à payer à hauteur de 143,1 M€, en augmentation de 15,6 %, essentiellement au titre des loyers (57,5 M€) et des dépenses d’équipement (23,6 M€).
 
-##### Tableau n° 22 : charges à payer à la clôture de l’exercice
-
 <!-- tableau id=p061-t375 pages=61 -->
-Tableau n° 22 :  charges à payer à la clôture de l’exercice
+- **Titre** : Tableau n° 22 :  charges à payer à la clôture de l’exercice
 
 | En M€ | P 152 | P 176 | P161 | P 207 | Mission |
 | --- | --- | --- | --- | --- | --- |
 | 2019 | 123,8 | 173,8 | 23,0 | 0,9 | 321,5 |
 | › 2020 | 143,1 | 182 | 11,1 | 1,2 | 337,4 |
 | › Progression 2019 - 2020 |  |  |  |  | 5 % |
-<!-- /tableau -->
 
-Sources : CBCM
+- **Source** : CBCM
+<!-- /tableau -->
 
 Les engagements à moyen terme de la mission baissent de 10 %. Les autorisations d’engagement non engagées (AENE) dont le report est demandé sur l’exercice suivant s’élèvent ainsi à 156,6 M€. Pour la sécurité civile, les AENE concernent l’immobilier (9,8 M€), les moyens aériens (54,6 M€) dont le marché avions multi-rôles bombardier d’eau, les transports (45 M€) et un projet relatif au système d’alerte et d’information des populations – SAIP (15,6 M€). Dans la police, les AENE, stables, concernent des projets immobiliers (75,3 M€).
 
-##### Tableau n° 23 : montant des AENE en fin d’exercice
-
 <!-- tableau id=p061-t578 pages=61 -->
-Tableau n° 23 :  montant des AENE en fin d’exercice
+- **Titre** : Tableau n° 23 :  montant des AENE en fin d’exercice
 
 | En M€ | P 152 | P 176 | P161 | P 207 | Mission |
 | --- | --- | --- | --- | --- | --- |
 | 2019 | 14,42 | 81,72 | 75,42 | 1,53 | 173,10 |
 | › 2020 | 14,16 | 67,80 | 72,29 | 2,32 | 156,57 |
 | › Progression 2019 - 2020 |  |  |  |  | -10% |
-<!-- /tableau -->
 
-Sources : CBCM
+- **Source** : CBCM
+<!-- /tableau -->
 
 Les restes à payer augmentent, quant à eux, de 4 % à la clôture de l’exercice (3,5 Md€). Ce montant rentre en contradiction avec le principe général établi par la loi de programmation des finances publiques pour les années 2018 à 202268 de ne pas excéder le niveau de 2017 (2,2 Md€).
 
@@ -1250,19 +1207,17 @@ Les restes à payer augmentent, quant à eux, de 4 % à la clôture de l’exerc
 
 Le montant des restes à payer est supérieur au niveau atteint en 2017 de près d’un milliard d’euros. Pour la sécurité civile, le dépassement du montant de 2017 s’explique par le marché d’acquisition des avions multi-rôles, dont l'engagement (322,06 M€) est intervenu en début de marché.
 
-##### Tableau n° 24 : montant des restes à payer (hors charges à payer) en fin d’exercice
-
 <!-- tableau id=p062-t288 pages=62 -->
-Tableau n° 24 :  montant des restes à payer (hors charges à payer) en fin d’exercice
+- **Titre** : Tableau n° 24 :  montant des restes à payer (hors charges à payer) en fin d’exercice
 
 | En M€ | P 152 | P 176 | P161 | P 207 | Mission |
 | --- | --- | --- | --- | --- | --- |
 | 2019 | 1 798,6 | 1 198,3 | 427,3 | 8 | 3 432,2 |
 | › 2020 | 2 192,96 | 1 041,78 | 328,34 | 8,42 | 3 571,5 |
 | › Progression 2019 - 2020 |  |  |  |  | 4 % |
-<!-- /tableau -->
 
-Source : CBCM
+- **Source** : CBCM
+<!-- /tableau -->
 
 La DGPN et la DGGN expliquent la forte augmentation des restes à payer depuis 2017 par une modification ultérieure des règles de comptabilisation des engagements pluriannuels. Pour la DGGN, les restes à payer sont majoritairement dus aux loyers (1 250 M€). Pour la DGPN, cette évolution a eu un impact à hauteur de 254,8 M€ sur des marchés, notamment l’habillement (57,8 M€), l’énergie et la téléphonie (106,6 M€), les loyers (179,14 M€), les frais de fourrières (26 M€), la contribution de la France à Interpol (3,7 M€). À cela s’ajoute l’opération de l’îlot Perrée, (fusion des commissariats des quatre arrondissements centraux), qui a pris la forme d’un partenariat public privé engagé en 2019 (30M€). Cependant, ces changements de comptabilisation et l’opération de l’îlot Perrée n’expliquent que 284,8 M€, soit un quart des restes à payer en fin d’année.
 
@@ -1293,10 +1248,8 @@ Selon les protocoles conclus en 2016, les policiers et les gendarmes bénéficie
 <!-- p. 65 -->
 <!-- entete-page: 65 MISSION SECURITES -->
 
-##### Tableau n° 25 : coûts annuels supplémentaires liés aux protocoles de 2016 (hors contributions au CAS- Pensions)
-
 <!-- tableau id=p065-t204 pages=65 -->
-Tableau n° 25 :  coûts annuels supplémentaires liés aux protocoles de 2016 (hors contributions au CAS- Pensions)
+- **Titre** : Tableau n° 25 :  coûts annuels supplémentaires liés aux protocoles de 2016 (hors contributions au CAS- Pensions)
 
 | En M€ | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | Coût cumulé en 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1307,9 +1260,9 @@ Tableau n° 25 :  coûts annuels supplémentaires liés aux protocoles de 2016 (
 | Dont coûts hors PPCR | 1,4 | 12,5 | 28,1 | 24 | 24,3 | 13,6 | 8,7 | 112,6 |
 | Dont coûts PPCR | 1,4 | 58,4 | / | 36,3 | 55,6 | 5,1 | / | 156,7 |
 | Total | 6,3 | 135 | 55,3 | 111,6 | 133,4 | 22,1 | 10,1 | 475,3 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après responsables de programme
+- **Source** : Cour des comptes d’après responsables de programme
+<!-- /tableau -->
 
 En 2020, le coût supplémentaire des protocoles de 2016 est de 54,9 M€ pour la gendarmerie et de 79,9 M€ pour la police. Ce surcoût a baissé de 17,2 M€ par rapport à l'estimation fournie l'an dernier par la police nationale, en raison du décalage de l’entrée en vigueur de certaines mesures à 2021, dont l’avancement semi-automatique des sous-officiers au grade de brigadier après 25 ans de service, la prime des officiers de police judiciaire et les reclassements au sein de la police technique et scientifique (PTS). Ce report, induisant une charge supplémentaire estimée à 13▪M€ au titre de 2021, se justifie par une réforme plus globale visant à la simplification des voies d'avancement du corps d’encadrement et d’application (CEA) et à la revalorisation de la filière d'investigation.
 
@@ -1326,10 +1279,8 @@ En outre, de nouvelles mesures de revalorisation indemnitaire72 en faveur de la 
 
 En 2020, le coût du protocole de 2018 atteint 60,7 M€ pour la police et 37▪M€ pour la gendarmerie. Au total, le coût du protocole de 2018 atteindra alors, pour les deux programmes, un coût annuel cumulé de 238,5▪M€ en 2021, hors contribution au CAS - Pensions.
 
-##### Tableau n° 26 : coûts annuels supplémentaires liés aux protocoles de 2018 (hors contributions au CAS- Pensions)
-
 <!-- tableau id=p066-t329 pages=66 -->
-Tableau n° 26 :  coûts annuels supplémentaires liés aux protocoles de 2018 (hors contributions au CAS- Pensions)
+- **Titre** : Tableau n° 26 :  coûts annuels supplémentaires liés aux protocoles de 2018 (hors contributions au CAS- Pensions)
 
 | En M€ | 2019 | 2020 | 2021 | Coût cumulé en 2021 |
 | --- | --- | --- | --- | --- |
@@ -1340,9 +1291,9 @@ Tableau n° 26 :  coûts annuels supplémentaires liés aux protocoles de 2018 (
 | › Revalorisation AMJ73 | 45,0 | 37 | / | 82,0 |
 | › Revalorisation ISSP | 9,2 | / | / | 9,2 |
 | Total | 138,2 | 97,7 | 2,6 | 238,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les responsables de programmes
+- **Source** : Cour des comptes d’après les responsables de programmes
+<!-- /tableau -->
 
 Ainsi, en exécution 2020, l’impact financier de ces deux protocoles est de 170,4▪M€ pour le programme 176- Police Nationale, soit 22▪M€ de moins que le prévisionnel initial, du fait du report de certaines mesures, et de 92,6 M€ pour le programme 152- Gendarmerie Nationale.
 
@@ -1446,19 +1397,17 @@ L’année 2020 marque une véritable rupture avec cette tendance puisque les d�
 
 Sources : Responsables de programme
 
-##### Tableau n° 27 : évolution des dépenses d’équipement de la police et de la gendarmerie nationales
-
 <!-- tableau id=p072-t470 pages=72 -->
-Tableau n° 27 :  évolution des dépenses d’équipement de la police et de la gendarmerie nationales
+- **Titre** : Tableau n° 27 :  évolution des dépenses d’équipement de la police et de la gendarmerie nationales
 
 | En CP et en M€ |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | Variation 2012/2020 | Variation 2019/2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total des | P152 | 63,9* | 85,1 | 92,7 | 128,0 | 184,7 | 178,2 | 148,1 | 136,4 | 183,5 | 187 % | 34,5 % |
 | dépenses | P176 | 68,5* | 85,2 | 108,3 | 121,9 | 192,6 | 195,2 | 191,6 | 196,0 | 217,02 | 217 % | 10,7 % |
 | d’équipement | Total | 132,4 | 170,3 | 201,0 | 249,9 | 377,3 | 373,4 | 339,7 | 332,4 | 400,5 | 203 % | 20,5 % |
-<!-- /tableau -->
 
-Sources : Responsables de programme * Données du rapport sur l’équipement des forces de l’ordre en l’absence de données transmises par les responsables de programme.
+- **Source** : Responsables de programme * Données du rapport sur l’équipement des forces de l’ordre en l’absence de données transmises par les responsables de programme.
+<!-- /tableau -->
 
 En 2020, les dépenses d’équipement ont représenté 2,8 % des dépenses totales (hors CAS Pensions) des programmes 152- Gendarmerie nationale et 176- Police nationale, contre 3 % en 2017, mais seulement 2,5 % en 2019.
 
@@ -1469,10 +1418,8 @@ En 2020, les dépenses d’équipement ont représenté 2,8 % des dépenses tota
 
 Sources : Cour des comptes d’après RAP 2012 à 2018 et responsables de programmes
 
-##### Tableau n° 28 : part respective des dépenses d’équipement dans les crédits de la police et de la gendarmerie (hors CAS Pensions)
-
 <!-- tableau id=p073-t451 pages=73 -->
-Tableau n° 28 :  part respective des dépenses d’équipement dans les crédits de la police et de la gendarmerie (hors CAS Pensions)
+- **Titre** : Tableau n° 28 :  part respective des dépenses d’équipement dans les crédits de la police et de la gendarmerie (hors CAS Pensions)
 
 | En CP et en M€ |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1481,9 +1428,9 @@ Tableau n° 28 :  part respective des dépenses d’équipement dans les crédit
 |  | Crédits du P176 (hors CAS Pensions) | 6 626,9 | 6 632,8 | 6 644,5 | 6 838,6 | 7 045,8 | 7 281,8 | 7 511,5 | 7 754,9 | 7 758,7 |
 | › P 176 | Ratio dépenses d’équipement/crédits police | 1,0 % | 1,3 % | 1,6 % | 1,8 % | 2,7 % | 2,7 % | 2,6 % | 2,5 % | 2,8 % |
 |  | Moyenne | 1,2 % | 1,5 % | 1,8 % | 2,2 % | 3,2 % | 3,0 % | 2,6 % | 2,5 % | 3 % |
-<!-- /tableau -->
 
-Sources : Cour des comptes d’après RAP 2012 à 2018 et responsables de programmes
+- **Source** : Cour des comptes d’après RAP 2012 à 2018 et responsables de programmes
+<!-- /tableau -->
 
 Très prononcé entre 2012 et 2016, l’effort d’équipement de la gendarmerie nationale s’est infléchi jusqu’à atteindre 2,5 % des crédits du programme en 2019, avant d’enregistrer une hausse en 2020 (3,2 % des crédits). Moins prononcée que pour la gendarmerie, la régression de la part d’équipement de la police entre 2016 et 2019 (entre 2,7 et 2,5 %) marque également un coup d’arrêt en 2020 pour s’établir à 2,8 %.
 
@@ -1505,10 +1452,8 @@ Au sein de la police, le ralentissement de l’effort d’équipement à partir 
 <!-- p. 75 -->
 <!-- entete-page: 75 MISSION SECURITES -->
 
-##### Tableau n° 29 : structure des dépenses d’équipement de la police et de la gendarmerie nationales89
-
 <!-- tableau id=p075-t204 pages=75 -->
-Tableau n° 29 :  structure des dépenses d’équipement de la police et de la gendarmerie nationales89
+- **Titre** : Tableau n° 29 :  structure des dépenses d’équipement de la police et de la gendarmerie nationales89
 
 | En CP et en M€ |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | Variation 2012/2020 | Variation 2019/2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1524,9 +1469,9 @@ Tableau n° 29 :  structure des dépenses d’équipement de la police et de la 
 |  | P152 | 30,3 | 46,6 | 51,9 | 72,9 | 103,1 | 92,9 | 82,4 | 71,4 | 113,3 | 274 % | 58,7 % |
 | › Véhicules | P176 | 35,0* | 36,1* | 76,2 | 77,8 | 86,1 | 79,1 | 117,0 | 108,0 | 114,4 | 175 % | 5,9 % |
 |  | Total | 65,3 | 82,7 | 128,1 | 150,7 | 189,2 | 172,0 | 199,4 | 179,4 | 227,7 | 249 % | 26,9 % |
-<!-- /tableau -->
 
-Sources : Responsables de programme * Données du rapport sur l’équipement des forces de l’ordre en l’absence de données transmises par les responsables de programme.
+- **Source** : Responsables de programme * Données du rapport sur l’équipement des forces de l’ordre en l’absence de données transmises par les responsables de programme.
+<!-- /tableau -->
 
 Les véhicules représentent le premier poste de dépenses d’équipement des deux forces de sécurité intérieure, à hauteur de 62 % pour la police comme pour la gendarmerie, en nette hausse par rapport à 2019 (50 % pour la police et 52 % pour la gendarmerie). Au 31 décembre 2019, malgré les acquisitions de l’année 2020, le parc de la gendarmerie est toujours en régression (30 340 contre 30 350 en 2019), de même que le taux de disponibilité des véhicules (91,3 % contre 92,9 % en 2019). L’âge moyen du parc augmente légèrement pour les quatre roues (7,3 ans contre 7 ans en 2019) mais diminue pour les deux-roues (6,2 ans contre 6,8 ans en 2019). Le responsable de programme explique cet état par la différence qui existe entre les crédits engagés et la « photo » du parc et de l’âge moyen au 31 décembre. Selon les données du SAILMI, 73,3 % des véhicules commandés en 2020 dans le cadre du plan de relance seront livrés en 2021, de même que 75,9 % des véhicules commandés dans le cadre du plan de remplacement annuel. Toutes ces acquisitions ne sont pas encore recensées au sein du parc, et la photographie devrait s’améliorer en 2021.
 
@@ -1567,10 +1512,8 @@ L’exonération d’impôt sur les revenus de l’indemnité journalière d’a
 <!-- p. 78 -->
 <!-- entete-page: COUR DES COMPTES 78 -->
 
-##### Tableau n° 30 : évolution des dépenses fiscales de la mission
-
 <!-- tableau id=p078-t192 pages=78 -->
-Tableau n° 30 :  évolution des dépenses fiscales de la mission
+- **Titre** : Tableau n° 30 :  évolution des dépenses fiscales de la mission
 
 |  | Nature |  | N° de dépense | Fondement | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1582,9 +1525,9 @@ Tableau n° 30 :  évolution des dépenses fiscales de la mission
 | P152 et 161 | Exonération de droits de mutation des dons en numéraire reçus par les victimes d’actes terroristes ou, en cas de décès, par leurs proches et des dons numéraires reçus par les militaires, policiers, gendarmes, sapeurs-pompiers ou agents des douanes blessés en opération ou, en cas de décès, par leurs proches* | 520127 |  | CGI 796 bis | nc92 | nc | nc | nc | nc |
 | Part de la dépense totale de la mission (CP) |  |  |  |  | 0,59 | 0,65 | 0,66 | 0,79 | 0,82 |
 | Total (en M€) |  |  |  |  | 110 | 128 | 139 | 161 | 168 |
-<!-- /tableau -->
 
-Sources : projet annuel de performance 2021 ; * Dépense fiscale qualifiée de subsidiaire pour le programme.
+- **Source** : projet annuel de performance 2021 ; * Dépense fiscale qualifiée de subsidiaire pour le programme.
+<!-- /tableau -->
 
 [^91]: 91 Non significatif. 92 Non chiffrable.
 
@@ -1624,26 +1567,22 @@ Parmi ces organismes, l’ENSP, l’ENSOSP et l’ANSC sont soumis à un plafond
 <!-- p. 81 -->
 <!-- entete-page: 81 MISSION SECURITES -->
 
-##### Graphique n° 13 : éxécution des plafonds d’emplois (ETPT)
-
 <!-- tableau id=p081-t192 pages=81 -->
-Graphique n° 13 :  éxécution des plafonds d’emplois (ETPT)
+- **Titre** : Graphique n° 13 :  éxécution des plafonds d’emplois (ETPT)
 
 | En ETPT | Exécution 2019 | Plafond 2020 | Exécution 2020 |
 | --- | --- | --- | --- |
 | ENSP | 252 | 281 | 265 |
 | ENSOSP | 202 | 205 | 201 |
 | ANSC | 9 | 12 | 10 |
-<!-- /tableau -->
 
-Sources : responsables de programmes
+- **Source** : responsables de programmes
+<!-- /tableau -->
 
 Au total, le budget alloué à ces organismes progresse de 4 % par rapport à 2019, de 39,3 M€ à 40,8 M€.
 
-##### Graphique n° 14 : subventions attribuées102
-
 <!-- tableau id=p081-t336 pages=81 -->
-Graphique n° 14 :  subventions attribuées102
+- **Titre** : Graphique n° 14 :  subventions attribuées102
 
 | En M€ | Exécution 2019 | Prévision 2020103 | Exécution 2020 |
 | --- | --- | --- | --- |
@@ -1651,9 +1590,9 @@ Graphique n° 14 :  subventions attribuées102
 | INPS | 8,4 | 8,5 | 8 |
 | ENSOSP | 3,8 | 3,5 | 4 |
 | › ANSC | 3,1 | 3,1 | 3,1 |
-<!-- /tableau -->
 
-Sources : responsables de programme
+- **Source** : responsables de programme
+<!-- /tableau -->
 
 Grâce au déploiement d’un plan de continuité de l’activité, l’ENSP a développé le télétravail et permis aux personnels et élèves de poursuivre leurs actions et leur apprentissage dans les meilleures conditions en dépit de la crise sanitaire. Le montant de la subvention pour charges de service public (SCSP) attribuée à l’ENSP (25,6 M€) était en progression de 7 % par rapport à 2019104. À cette subvention, s’est ajoutée, comme en 2019, une dotation exceptionnelle destinée à engager les travaux nécessaires à l’aménagement des résidences des élèves officiers (0,7 M€). Lors du budget rectificatif, une seconde dotation exceptionnelle de 0,9 M€ a été attribuée afin de financer, en sus de fonds propres, diverses opérations de travaux de fonctionnement (sécurisation, raccordement électrique) ou d’investissement (mobiliers, sanitaires, etc.). Les opérations n’ayant pu être réalisées en 2020 en raison de la crise sanitaire restent programmées et seront effectuées en 2021.
 
@@ -1748,10 +1687,8 @@ Le dynamisme des dépenses consacrées à la sécurité est porté par les dépe
 
 COUR DES COMPTES 88
 
-#### Annexe n° 1 : évolution 2018-2020 de l’exécution de la mission Sécurités par programme et par titre
-
 <!-- tableau id=p088-t143 pages=88 -->
-Annexe n° 1 :  évolution 2018-2020 de l’exécution de la mission Sécurités par programme et par titre
+- **Titre** : Annexe n° 1 :  évolution 2018-2020 de l’exécution de la mission Sécurités par programme et par titre
 
 |  |  | Exécution 2018 AE CP | Exécution 2018 AE CP | Exécution 2019 AE CP | Exécution 2019 AE CP | Exécution 2020 › AE | Exécution 2020 › CP | Montants ouverts en LFI AE CP | Montants ouverts en LFI AE CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1830,10 +1767,8 @@ L’équipement des forces de l’ordre, un effort de mutualisation et de ration
 
 91 MISSION SECURITES
 
-#### Annexe n° 3 : suivi des recommandations formulées au titre de l’exécution budgétaire 2019
-
 <!-- tableau id=p091-t201 pages=91 -->
-Annexe n° 3 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2019
+- **Titre** : Annexe n° 3 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2019
 
 | N°2019 | Recommandation formulée au sein de la note d’exécution budgétaire 2019 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -1844,7 +1779,7 @@ Annexe n° 3 :  suivi des recommandations formulées au titre de l’exécution 
 <!-- p. 92 -->
 
 <!-- tableau id=p092-t175 pages=92 -->
-COUR DES COMPTES 92
+- **Titre** : COUR DES COMPTES 92
 
 |  | de l’article 11 de la loi de programmation des finances publiques pour les années 2018 à 2022. |  | reformulant pour prendre en compte les démarches entreprises par les responsables de programme mais aussi l’existence d’une marge nécessaire au titre de la vacance frictionnelle |  |
 | --- | --- | --- | --- | --- |
@@ -1855,7 +1790,7 @@ COUR DES COMPTES 92
 <!-- p. 93 -->
 
 <!-- tableau id=p093-t175 pages=93 -->
-93 MISSION SECURITES
+- **Titre** : 93 MISSION SECURITES
 
 |  |  | La DGPN explique l’augmentation de ses restes à payer en fin d’année par l’évolution des règles de comptabilisation des engagements. La DGSCGC estime que le dépassement du seuil de 2017 provient exclusivement du marché d’acquisition des avions multi-rôles (Dash) dont l'engagement (322,06 M€) est intervenu en tout début de marché et dont les paiements se font au fur et à mesure de l'avancée de leur construction jusqu’en 2022. La DGSCGC considère que le marché fausse la comparaison et qu’à périmètre constant, le programme respecte l’article 17, et ce même en prenant en compte le passage en marchés pluriannuels des dépenses de fluides. |  |  |
 | --- | --- | --- | --- | --- |
@@ -1871,7 +1806,7 @@ Pour cette raison, le responsable de programme a entamé une réflexion sur le r
 <!-- p. 95 -->
 
 <!-- tableau id=p095-t175 pages=95 -->
-95 MISSION SECURITES
+- **Titre** : 95 MISSION SECURITES
 
 |  |  | La convergence des indicateurs PN/GN tant dans leur libellé que dans leur assiette et mode de calcul, est une démarche constante de la Direction du budget relayée par la DEPAFI, mais qui nécessite l'assentiment de chaque RPROG. La PN doit encore valider la substitution de ces deux indicateurs. |  |  |
 | --- | --- | --- | --- | --- |

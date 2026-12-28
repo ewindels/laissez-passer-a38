@@ -137,7 +137,7 @@ La direction de l’information légale et administrative (DILA) poursuit active
 (*) Le selfcare est la pratique par laquelle on donne la possibilité au client d’effectuer des actions de gestion de son compte ou d’avoir recours à des informations de support en toute autonomie en passant notamment par un site web ou une application mobile (exemple : les FAQ).
 
 <!-- tableau id=p009-t436 pages=9 -->
-Indicateur MXJ.1.1 : Accès aux informations et aux démarches administratives (du point de vue de l'usager)
+- **Titre** : Indicateur MXJ.1.1 : Accès aux informations et aux démarches administratives (du point de vue de l'usager)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -185,7 +185,7 @@ En résumé, les quatre axes de développement identifiés sont :
 La personnalisation et «l’engagement» vers les publics passent également par une présence renforcée sur les réseaux sociaux. La DILA a ainsi développé l’activité de Service Public sur les réseaux sociaux avec la création d’un compte Facebook afin de renforcer l’interaction usager. Développer et améliorer en continu l’offre de démarches et le référencement sont aussi d’autres leviers d’action mobilisés. L’enquête de satisfaction permet aussi de faire remonter les attentes des usagers (citoyens, entreprises, associations) et des administrations et de faire évoluer l’ergonomie et les contenus du site afin d’améliorer la mise en relation entre l’administration et l’usager.
 
 <!-- tableau id=p010-t618 pages=10 -->
-Indicateur MXJ.1.2 : Diffusion de la norme juridique (du point de vue de l'usager)
+- **Titre** : Indicateur MXJ.1.2 : Diffusion de la norme juridique (du point de vue de l'usager)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -261,10 +261,8 @@ L’objectif relatif au nombre d’abonnés au sommaire a été revu car un trav
 
 ## ÉVALUATION DES RECETTES
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p013-t207 pages=13 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Numéro des lignes et désignation des recettes | 2017 | 2018 | Différence entre 2017 et 2018 |
 | --- | --- | --- | --- |
@@ -278,10 +276,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total recettes courantes | 192 300 000 | 185 800 000 | -6 500 000 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p013-t377 pages=13 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Numéro des lignes et désignation des recettes | 2017 | 2018 | Différence entre 2017 et 2018 |
 | --- | --- | --- | --- |
@@ -373,10 +369,8 @@ Enfin, les autres activités concernent notamment les recettes nouvelles liées 
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION ET PROGRAMME
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p016-t262 pages=16 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -386,10 +380,8 @@ SECTION DES OPÉRATIONS COURANTES
 
 Total hors résultat d’exploitation 170 025 856 160 082 856
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p016-t422 pages=16 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -403,10 +395,8 @@ Total hors variation du fonds de roulement 13 267 000 13 205 000
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p017-t261 pages=17 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Numéro et intitulé du programme ou de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Demandées pour 2018 | Autorisations d’engagement › FDC et ADP attendus en 2018 | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Demandés pour 2018 | Crédits de paiement › FDC et ADP attendus en 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -420,10 +410,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d’exploitation | 175 026 000 | 170 025 856 |  | 163 428 000 | 160 082 856 |  |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p017-t485 pages=17 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Numéro et intitulé du programme ou de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Demandées pour 2018 | Autorisations d’engagement › FDC et ADP attendus en 2018 | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Demandés pour 2018 | Crédits de paiement › FDC et ADP attendus en 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -437,10 +425,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### RÉCAPITULATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p018-t262 pages=18 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Demandées pour 2018 | Autorisations d’engagement › FDC et ADP attendus en 2018 | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Demandés pour 2018 | Crédits de paiement › FDC et ADP attendus en 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -453,10 +439,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d'exploitation | 175 026 000 | 170 025 856 |  | 163 428 000 | 160 082 856 |  |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p018-t448 pages=18 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Demandées pour 2018 | Autorisations d’engagement › FDC et ADP attendus en 2018 | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Demandés pour 2018 | Crédits de paiement › FDC et ADP attendus en 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -491,7 +475,9 @@ Le programme 623 bénéficie quant à lui des déversements du programme 624 et 
 
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-<!-- tableau id=p020-t288 pages=20 unite="(en milliers d’euros)" -->
+<!-- tableau id=p020-t288 pages=20 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé du programme et de l’action | PLF 2018 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2018 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P623 – Édition et diffusion | 52 835 | 0 | \+87 620 | 140 455 | \+165,8 % |
@@ -606,7 +592,7 @@ Une autre orientation stratégique de la DILA consiste à renforcer l’offre nu
 ### INDICATEUR 1.1 Contribution au développement de l'accès des PME à la commande publique
 
 <!-- tableau id=p025-t171 pages=25 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -636,7 +622,7 @@ Par ailleurs, le site a bénéficié d’une montée de version du moteur de rec
 ### INDICATEUR 1.2 Optimiser et sécuriser la production du Journal officiel (JO)
 
 <!-- tableau id=p025-t686 pages=25 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -663,7 +649,7 @@ La mise en place de nouveaux processus dans STILA contribue activement à l’é
 ### INDICATEUR 1.3 Ouverture des données publiques de la DILA
 
 <!-- tableau id=p026-t428 pages=26 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -690,7 +676,7 @@ La DILA favorise les échanges et partenariats et soutient les initiatives en ma
 ### INDICATEUR 1.4 Développer l'édition numérique des publications de la DILA
 
 <!-- tableau id=p027-t378 pages=27 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -720,10 +706,8 @@ Par ailleurs, même si la mise à disposition numérique des publications sous l
 
 ### 2018 / PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p028-t255 pages=28 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -732,10 +716,8 @@ Par ailleurs, même si la mise à disposition numérique des publications sous l
 | Total hors résultat d’exploitation et variation du fonds de roulement | 49 273 000 | 13 267 000 | 62 540 000 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p028-t376 pages=28 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -751,10 +733,8 @@ Par ailleurs, même si la mise à disposition numérique des publications sous l
 
 ### ACTION n° 01 : Diffusion légale
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p029-t294 pages=29 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Intitulé du compte | LFI 2017 › Autorisations d’engagement | LFI 2017 › Crédits de paiement | PLF 2018 › Autorisations d’engagement | PLF 2018 › Crédits e paiement |
 | --- | --- | --- | --- | --- |
@@ -769,10 +749,8 @@ SECTION DES OPÉRATIONS COURANTES
 
 ### ACTION n° 02 : Information administrative, édition publique et promotion
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p030-t294 pages=30 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Intitulé du compte | LFI 2017 › Autorisations d’engagement | LFI 2017 › Crédits de paiement | PLF 2018 › Autorisations d’engagement | PLF 2018 › Crédits e paiement |
 | --- | --- | --- | --- | --- |
@@ -785,10 +763,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d’exploitation, y.c. FDC et ADP | 46 881 000 | 34 156 000 | 42 573 000 | 32 930 000 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p030-t469 pages=30 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Intitulé du compte | LFI 2017 › Autorisations d’engagement | LFI 2017 › Crédits de paiement | PLF 2018 › Autorisations d’engagement | PLF 2018 › Crédits e paiement |
 | --- | --- | --- | --- | --- |
@@ -804,10 +780,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p031-t245 pages=31 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Demandées pour 2018 | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Demandés pour 2018 |
 | --- | --- | --- | --- | --- |
@@ -820,10 +794,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d’exploitation, y.c. FDC et ADP | 53 581 000 | 49 273 000 | 40 856 000 | 39 630 000 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p031-t433 pages=31 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Demandées pour 2018 | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Demandés pour 2018 |
 | --- | --- | --- | --- | --- |
@@ -839,10 +811,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p032-t224 pages=32 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -856,20 +826,16 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2017
-
 <!-- tableau id=p033-t191 pages=33 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2017
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2017
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 (RAP 2016) | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 y.c. travaux de fin de gestion postérieurs au RAP 2016 | AE LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | CP LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2017 |
 | --- | --- | --- | --- | --- |
 | 33 537 737 |  | 70 016 983 | 56 485 001 | 36 306 070 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p033-t311 pages=33 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 |  | AE |  | CP 2018 |  | CP 2019 |  | CP 2020 |  | CP au-delà de 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -879,10 +845,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2017
 
 Totaux 52 835 000 24 800 696 12 220 160 8 990 214
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
-
 <!-- tableau id=p033-t535 pages=33 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
 
 | CP 2018 demandés sur AE nouvelles en 2018 / AE 2018 | CP 2019 sur AE nouvelles en 2018 / AE 2018 | CP 2020 sur AE nouvelles en 2018 / AE 2018 | CP au-delà de 2020 sur AE nouvelles en 2018 / AE 2018 |
 | --- | --- | --- | --- |
@@ -922,10 +886,8 @@ L’action 1 « Diffusion légale » concentre les crédits liés aux dépenses 
 
 ACTION N° 02 89,3 %
 
-### Information administrative, édition publique et promotion
-
 <!-- tableau id=p034-t600 pages=34 -->
-Information administrative, édition publique et promotion
+- **Titre** : Information administrative, édition publique et promotion
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1091,7 +1053,7 @@ L’acquisition d’un système d’épreuvage électronique (60 000 €), d’u
 <!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 39 -->
 
 <!-- tableau id=p039-t139 pages=39 -->
-Le tableau ci-après présente la totalité des projets d’investissement programmés sur 2018 :
+- **Titre** : Le tableau ci-après présente la totalité des projets d’investissement programmés sur 2018 :
 
 | PROJET 2018 | AE | CP |
 | --- | --- | --- |
@@ -1207,7 +1169,7 @@ De même, la DILA assure elle-même avec un logiciel spécifique, la gestion, la
 Le troisième indicateur interministériel d’emploi de travailleurs handicapés a été adopté en 2012 à la demande de la direction du budget compte tenu de l’autonomie de recrutement de la DILA (recrutement distinct de celui opéré par la DSAF des services du Premier ministre).
 
 <!-- tableau id=p043-t510 pages=43 -->
-INDICATEUR 1.1 transversal Ratio d'efficience bureautique
+- **Titre** : INDICATEUR 1.1 transversal Ratio d'efficience bureautique
 
 | (du point de vue du contribuable) | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1236,7 +1198,7 @@ L’augmentation des prévisions du ratio d’efficience bureautique est multifa
 ### INDICATEUR 1.2 transversal Ratio d'efficience de la gestion des ressources humaines
 
 <!-- tableau id=p044-t308 pages=44 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1258,7 +1220,7 @@ Commentaires : il est tenu compte de la moyenne du nombre de fiches de paie éta
 La baisse globale des effectifs amorcée dans le cadre du dispositif de cessation anticipée volontaire d’activité (CAVA) et les départs en retraite touche à la fois les effectifs gérés et gérants sur les trois prochaines années, mais dans des proportions différentes. En effet, en 2017 la diminution de l’effectif gérant en pourcentage (5,15 %) par rapport à 2016 est proche de celle de l’effectif géré (4,65 %), donnant ainsi une prévision du ratio d’efficience 2017 actualisée, proche du ratio réalisé en 2016. À partir de 2018, le ratio entamera une baisse progressive jusqu’en 2020 grâce à une diminution de l’effectif gérant beaucoup plus importante en pourcentage que celle de l’effectif géré. En 2020, le ratio devrait se stabiliser du fait d’un ralentissement du nombre de départs à la fois au niveau des effectifs gérés, mais plus particulièrement au niveau de l’effectif gérant.
 
 <!-- tableau id=p044-t648 pages=44 -->
-INDICATEUR 1.3 transversal Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
+- **Titre** : INDICATEUR 1.3 transversal Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 | (du point de vue du citoyen) | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1312,7 +1274,7 @@ La maîtrise des dépenses immobilières est encore un enjeu important pour la D
 ### INDICATEUR 2.1 transversal Efficience de la gestion immobilière
 
 <!-- tableau id=p046-t171 pages=46 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2015 Réalisation | 2016 Réalisation | 2017 Prévision PAP 2017 | 2017 Prévision actualisée | 2018 Prévision | 2020 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1348,10 +1310,8 @@ Les prévisions 2017, 2018 ainsi que la cible 2020 du ratio « entretien courant
 
 ### 2018 / PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-### 2018 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p047-t255 pages=47 -->
-2018 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2018 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -1361,10 +1321,8 @@ Les prévisions 2017, 2018 ainsi que la cible 2020 du ratio « entretien courant
 | Total hors résultat d’exploitation et variation du fonds de roulement | 120 752 856 |  | 120 752 856 |  |
 <!-- /tableau -->
 
-### 2018 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p047-t396 pages=47 -->
-2018 / CRÉDITS DE PAIEMENT
+- **Titre** : 2018 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -1381,10 +1339,8 @@ Les prévisions 2017, 2018 ainsi que la cible 2020 du ratio « entretien courant
 
 ### ACTION n° 01 : Pilotage, modernisation et activités numériques
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p048-t294 pages=48 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Intitulé du compte | LFI 2017 › Autorisations d’engagement | LFI 2017 › Crédits de paiement | PLF 2018 › Autorisations d’engagement | PLF 2018 › Crédits e paiement |
 | --- | --- | --- | --- | --- |
@@ -1399,10 +1355,8 @@ SECTION DES OPÉRATIONS COURANTES
 
 ### ACTION n° 02 : Promotion et distribution des publications
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p048-t596 pages=48 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 |  | LFI 2017 | LFI 2017 | PLF 2018 | PLF 2018 |
 | --- | --- | --- | --- | --- |
@@ -1417,10 +1371,8 @@ SECTION DES OPÉRATIONS COURANTES
 
 ### ACTION n° 03 : Dépenses de personnel
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p049-t294 pages=49 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Intitulé du compte | LFI 2017 › Autorisations d’engagement | LFI 2017 › Crédits de paiement | PLF 2018 › Autorisations d’engagement | PLF 2018 › Crédits e paiement |
 | --- | --- | --- | --- | --- |
@@ -1432,10 +1384,8 @@ SECTION DES OPÉRATIONS COURANTES
 
 ### ACTION n° 04 : Convention Etat - Société anonyme de composition et d'impression des journaux officiels
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p049-t571 pages=49 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Intitulé du compte | LFI 2017 › Autorisations d’engagement | LFI 2017 › Crédits de paiement | PLF 2018 › Autorisations d’engagement | PLF 2018 › Crédits e paiement |
 | --- | --- | --- | --- | --- |
@@ -1450,10 +1400,8 @@ SECTION DES OPÉRATIONS COURANTES
 
 ### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p050-t245 pages=50 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en LFI pour 2017 | Autorisations d’engagement › Demandées pour 2018 | Crédits de paiement › Ouverts en LFI pour 2017 | Crédits de paiement › Demandés pour 2018 |
 | --- | --- | --- | --- | --- |
@@ -1467,10 +1415,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d’exploitation, y.c. FDC et ADP | 121 445 000 | 120 752 856 | 122 572 000 | 120 452 856 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p050-t445 pages=50 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 |  | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1485,10 +1431,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p051-t224 pages=51 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1501,10 +1445,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
-### MESURES DE TRANSFERTS
-
 <!-- tableau id=p051-t460 pages=51 -->
-MESURES DE TRANSFERTS
+- **Titre** : MESURES DE TRANSFERTS
 
 |  | Crédits › T2 hors CAS Pensions | Crédits › T2 CAS Pensions | Crédits › Total T2 | Crédits › Hors T2 AE | Crédits › Hors T2 CP | Crédits › Total AE | Crédits › Total CP | Emplois › ETPT ministériels | Emplois › ETPT Hors État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1515,10 +1457,8 @@ MESURES DE TRANSFERTS
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
-### EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
-
 <!-- tableau id=p051-t628 pages=51 -->
-EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
+- **Titre** : EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 
 | Catégorie d’emplois | Plafond autorisé pour 2017 (1) | Effet des mesures de périmètre pour 2018 (2) | Effet des mesures de transfert pour 2018 (3) | Effet des corrections techniques pour 2018 (4) | Impact des schémas d’emplois pour 2018 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois 2017 sur 2018 (7) | dont impact des schémas d'emplois 2018 sur 2018 (8) | Plafond demandé pour 2018 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1543,10 +1483,9 @@ Le plafond d’emplois pour 2018 de la direction de l’information légale et a
 
 La mesure de transfert de 25 ETPT citée ci-dessus, s’effectue dans le cadre de la mutualisation des fonctions supports (commande publique, finances, logistique et documentation) à la direction des services administratifs et financiers (DSAF), elle s’accompagne d’un transfert de la masse salariale correspondante, à savoir 1,7 M€, dont 0,225 M€ au titre du financement du CAS Pension,
 
-### ÉVOLUTION DES EMPLOIS
-
-<!-- tableau id=p052-t293 pages=52 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS
+<!-- tableau id=p052-t293 pages=52 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1567,10 +1506,8 @@ Si aucun départ d’agent de droit privé ne sera remplacé, 9 primo-recrutemen
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
-
 <!-- tableau id=p052-t658 pages=52 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 
 | Service | LFI 2017 ETPT | PLF 2018 ETPT |
 | --- | --- | --- |
@@ -1586,10 +1523,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR SERVICE
 <!-- p. 53 -->
 <!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 53 -->
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p053-t136 pages=53 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | ETPT |
 | --- | --- |
@@ -1597,10 +1532,9 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Total | 704 |
 <!-- /tableau -->
 
-### ÉLÉMENTS SALARIAUX
-
-<!-- tableau id=p053-t240 pages=53 unite="(en millions d’euros)" -->
-ÉLÉMENTS SALARIAUX
+<!-- tableau id=p053-t240 pages=53 -->
+- **Titre** : ÉLÉMENTS SALARIAUX
+- **Unité** : (en millions d’euros)
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
@@ -1674,10 +1608,8 @@ b) La ligne « dont Prestations sociales et allocations diverses – catégorie 
 
 Dans un contexte marqué par la mise en œuvre de plans de réduction des effectifs se traduisant par des économies importantes au titre su schéma d'emplois, le GVT positif a une incidence limitée sur l'évolution de la masse salariale (0,2 M€). Ce dernier est même largement compensé par le GVT négatif, qui génère une économie de 0,3 M€, soit un GVT solde de 0,1 M€.
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p054-t458 pages=54 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emploi | Coût moyen chargé HCAS › Coût d’entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d’entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1690,10 +1622,8 @@ COÛTS ENTRÉE-SORTIE
 
 Des coûts de sortie inférieurs aux coûts globaux sont constatés pour les catégories A+ et C. Ces écarts s’expliquent par le fait que des agents quittant la DILA sont remplacés par des profils plus spécifiques et dont la rémunération est plus élevée.
 
-### COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p054-t650 pages=54 -->
-COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
+- **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 
 |  | LFI 2017 | PLF 2018 |
 | --- | --- | --- |
@@ -1704,10 +1634,8 @@ COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 <!-- p. 55 -->
 <!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 55 -->
 
-### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p055-t150 pages=55 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Prévision Titre 3 | Prévision Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -1739,20 +1667,16 @@ Pour 2018, la participation de la DILA aux frais de restauration des agents en p
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
-### ESTIMATION DES RESTES À PAYER AU 31/12/2017
-
 <!-- tableau id=p056-t191 pages=56 -->
-ESTIMATION DES RESTES À PAYER AU 31/12/2017
+- **Titre** : ESTIMATION DES RESTES À PAYER AU 31/12/2017
 
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 (RAP 2016) | Engagements sur années antérieures non couverts par des paiements au 31/12/2016 y.c. travaux de fin de gestion postérieurs au RAP 2016 | AE LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | CP LFI 2017 + reports 2016 vers 2017 + DAV et DANN du 20/07/2017 + prévision de FDC et ADP | Évaluation des engagements non couverts par des paiements au 31/12/2017 |
 | --- | --- | --- | --- | --- |
 | 2 978 284 |  | 47 545 000 | 50 122 107 | 1 851 283 |
 <!-- /tableau -->
 
-### ÉCHÉANCIER DES CP À OUVRIR
-
 <!-- tableau id=p056-t315 pages=56 -->
-ÉCHÉANCIER DES CP À OUVRIR
+- **Titre** : ÉCHÉANCIER DES CP À OUVRIR
 
 | AE › Évaluation des engagements non couverts par des paiements au 31/12/2017 | CP 2018 › CP demandés sur AE antérieures à 2018 › CP PLF / CP FDC et ADP | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2018 | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2018 | CP au-delà de 2020 › Estimation des CP au-delà de 2020 sur AE antérieures à 2018 |
 | --- | --- | --- | --- | --- |
@@ -1763,10 +1687,8 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2017
 | Totaux | 50 758 000 | 1 252 324 | 598 959 | 300 000 |
 <!-- /tableau -->
 
-### CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
-
 <!-- tableau id=p056-t535 pages=56 -->
-CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
+- **Titre** : CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2018
 
 | CP 2018 demandés sur AE nouvelles en 2018 / AE 2018 | CP 2019 sur AE nouvelles en 2018 / AE 2018 | CP 2020 sur AE nouvelles en 2018 / AE 2018 | CP au-delà de 2020 sur AE nouvelles en 2018 / AE 2018 |
 | --- | --- | --- | --- |
@@ -1784,10 +1706,8 @@ Par ailleurs, les CP 2018 demandés pour couvrir des AE antérieures à 2018 ser
 
 ACTION N° 01 6,6 %
 
-### Pilotage, modernisation et activités numériques
-
 <!-- tableau id=p057-t222 pages=57 -->
-Pilotage, modernisation et activités numériques
+- **Titre** : Pilotage, modernisation et activités numériques
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1863,10 +1783,8 @@ Il s’agit du coût relatif aux pertes de change pour 200 € en AE et CP.
 
 ACTION N° 03 57,7 %
 
-### Dépenses de personnel
-
 <!-- tableau id=p059-t324 pages=59 -->
-Dépenses de personnel
+- **Titre** : Dépenses de personnel
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |
@@ -1876,10 +1794,8 @@ Dépenses de personnel
 
 ACTION N° 04 35,7 %
 
-### Convention Etat - Société anonyme de composition et d'impression des journaux officiels
-
 <!-- tableau id=p059-t457 pages=59 -->
-Convention Etat - Société anonyme de composition et d'impression des journaux officiels
+- **Titre** : Convention Etat - Société anonyme de composition et d'impression des journaux officiels
 
 |  | Titre 2 | Hors titre 2 | Total | FDC et ADP attendus |
 | --- | --- | --- | --- | --- |

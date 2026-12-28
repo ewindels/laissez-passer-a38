@@ -202,7 +202,7 @@ Le ministère a continué à décliner sa stratégie immobilière pour l’admin
 ##### Indicateur 1.1 : Nombre d'exercices territoriaux de gestion de crise réalisés avec activation du COD (P354)
 
 <!-- tableau id=p009-t636 pages=9 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -215,7 +215,7 @@ Le ministère a continué à décliner sa stratégie immobilière pour l’admin
 ##### Indicateur 1.2 : Taux d'exercices PPI réalisés dans les délais réglementaires (P354)
 
 <!-- tableau id=p010-t148 pages=10 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -225,7 +225,7 @@ Le ministère a continué à décliner sa stratégie immobilière pour l’admin
 ##### Indicateur 1.3 : Taux de contrôle des armureries (P354)
 
 <!-- tableau id=p010-t283 pages=10 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -237,7 +237,7 @@ Le ministère a continué à décliner sa stratégie immobilière pour l’admin
 ##### Indicateur 2.1 : Délais moyens d'instruction des titres (P354)
 
 <!-- tableau id=p010-t448 pages=10 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -249,7 +249,7 @@ Le ministère a continué à décliner sa stratégie immobilière pour l’admin
 ##### Indicateur 2.2 : Taux d'actes transmis via le système d'information @CTES (P354)
 
 <!-- tableau id=p010-t626 pages=10 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -262,7 +262,7 @@ Le ministère a continué à décliner sa stratégie immobilière pour l’admin
 ##### Indicateur 2.3 : Taux de contrôle des actes des collectivités locales et établissements publics (P354)
 
 <!-- tableau id=p011-t148 pages=11 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -275,7 +275,7 @@ Le ministère a continué à décliner sa stratégie immobilière pour l’admin
 ##### Indicateur 3.1 : Délai moyen de traitement des demandes de renouvellement de titre séjour (P354)
 
 <!-- tableau id=p011-t355 pages=11 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -286,7 +286,7 @@ Le ministère a continué à décliner sa stratégie immobilière pour l’admin
 ##### Indicateur 3.2 : Délai de traitement des demandes de passeports talents (P354)
 
 <!-- tableau id=p011-t512 pages=11 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -298,7 +298,7 @@ Le ministère a continué à décliner sa stratégie immobilière pour l’admin
 ##### (P354)
 
 <!-- tableau id=p011-t659 pages=11 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -313,7 +313,7 @@ Le ministère a continué à décliner sa stratégie immobilière pour l’admin
 ##### Indicateur 4.1 : Taux de réussite de l'État (SGAMI et préfectures) devant les juridictions administratives et judiciaires (P216)
 
 <!-- tableau id=p012-t198 pages=12 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -323,10 +323,8 @@ Le ministère a continué à décliner sa stratégie immobilière pour l’admin
 
 ##### OBJECTIF 5 : Améliorer l'efficience de l'administration territoriale de l'État (P354)
 
-##### Indicateur 5.1 : Optimisation de l'occupation de l'immobilier de bureau (P354)
-
 <!-- tableau id=p012-t397 pages=12 -->
-Indicateur 5.1 : Optimisation de l'occupation de l'immobilier de bureau (P354)
+- **Titre** : Indicateur 5.1 : Optimisation de l'occupation de l'immobilier de bureau (P354)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -334,20 +332,16 @@ Indicateur 5.1 : Optimisation de l'occupation de l'immobilier de bureau (P354)
 | Ratio entretien courant / SUB | €/m² | 15,22 | 15,57 | 11,96 | 25,87 | cible atteinte | 12,72 |
 <!-- /tableau -->
 
-##### Indicateur 5.2 : Taux de sites en multi-occupation sur le périmètre de l'ATE (P354)
-
 <!-- tableau id=p012-t533 pages=12 -->
-Indicateur 5.2 : Taux de sites en multi-occupation sur le périmètre de l'ATE (P354)
+- **Titre** : Indicateur 5.2 : Taux de sites en multi-occupation sur le périmètre de l'ATE (P354)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de sites en multi-occupation | % | 38 | 39 | 39 | 39 | cible atteinte | 40 |
 <!-- /tableau -->
 
-##### Indicateur 5.3 : Taux de véhicules mutualisés entre au moins deux services de l'État sur le périmètre de l'ATE (P354)
-
 <!-- tableau id=p012-t659 pages=12 -->
-Indicateur 5.3 : Taux de véhicules mutualisés entre au moins deux services de l'État sur le périmètre de l'ATE (P354)
+- **Titre** : Indicateur 5.3 : Taux de véhicules mutualisés entre au moins deux services de l'État sur le périmètre de l'ATE (P354)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -362,7 +356,7 @@ Indicateur 5.3 : Taux de véhicules mutualisés entre au moins deux services de 
 ##### Indicateur 6.1 : Taux de connexions au site internet départemental de l'État (P354)
 
 <!-- tableau id=p013-t186 pages=13 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -374,7 +368,7 @@ Indicateur 5.3 : Taux de véhicules mutualisés entre au moins deux services de 
 ##### (P354)
 
 <!-- tableau id=p013-t333 pages=13 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -383,10 +377,8 @@ Indicateur 5.3 : Taux de véhicules mutualisés entre au moins deux services de 
 
 ##### OBJECTIF 7 : Assurer la parité des emplois de la filière préfectorale et territoriale de l'État (P354)
 
-##### Indicateur 7.1 : Taux de féminisation dans les primo-nominations (P354)
-
 <!-- tableau id=p013-t494 pages=13 -->
-Indicateur 7.1 : Taux de féminisation dans les primo-nominations (P354)
+- **Titre** : Indicateur 7.1 : Taux de féminisation dans les primo-nominations (P354)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -431,7 +423,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | Total Prévision | 4 864 041 459 | 4 850 779 573 | 40 437 |
 | Total Exécution | 4 477 254 074 | 4 778 113 637 | 40 301 |
 
-* Répartition indicative par programme du plafond ministériel d’emplois
+- **Note** : * Répartition indicative par programme du plafond ministériel d’emplois
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -684,7 +676,7 @@ L’année 2025 a ainsi permis de poursuivre l’effort indispensable de « réa
 #### 1.1 – Nombre et pourcentage de postes non pourvus au niveau national
 
 <!-- tableau id=p023-t353 pages=23 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -717,7 +709,7 @@ Les données relatives à cet indicateur sont en cours de consolidation.
 #### 1.2 – Nombre de préfectures dont le nombre de postes non pourvus est supérieur à 3%
 
 <!-- tableau id=p023-t733 pages=23 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -752,7 +744,7 @@ Les données relatives à cet indicateur sont en cours de consolidation.
 #### 2.1 – Nombre d'exercices territoriaux de gestion de crise réalisés avec activation du COD
 
 <!-- tableau id=p024-t470 pages=24 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -783,7 +775,7 @@ Ainsi, pour 2025, la circulaire du 3 février 2025 portant orientations ministé
 #### 2.2 – Taux d'exercices PPI réalisés dans les délais réglementaires
 
 <!-- tableau id=p025-t268 pages=25 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -828,7 +820,7 @@ Si les résultats enregistrés en 2025 apparaissent en retrait en comparaison de
 #### 2.3 – Taux de respect de la périodicité des visites de contrôle obligatoires par la commission de sécurité des établissements recevant du public et d'immeubles de grande hauteur
 
 <!-- tableau id=p026-t358 pages=26 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -863,7 +855,7 @@ Après l’année des JO, qui avaient fortement pesé sur le résultat de cet in
 #### 2.4 – Taux de contrôle des armureries
 
 <!-- tableau id=p027-t178 pages=27 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -902,7 +894,7 @@ Au regard du turn-over important de l’encadrement et des référents armes, ce
 #### 3.1 – Délais moyens d'instruction des titres
 
 <!-- tableau id=p028-t251 pages=28 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -941,7 +933,7 @@ Concernant les permis de conduire, le flux de demandes entrantes s’est stabili
 #### 3.2 – Délai moyen de mise à disposition des cartes nationales d'identité et passeports
 
 <!-- tableau id=p029-t178 pages=29 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -963,7 +955,7 @@ Le délai de mise à disposition comprend l’instruction, la production et l’
 #### 3.3 – Taux de dossiers de fraude documentaire et à l'identité détectés par les centres d'expertise et de ressources titres (CERT) pour la CNI, le passeport, le permis de conduire et le certificat d'immatriculation d'une part et les préfectures pour les titres de séjour d'autre part
 
 <!-- tableau id=p029-t559 pages=29 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -994,7 +986,7 @@ Le taux de dossiers de fraude documentaire et à l’identité est de 1,36 %. Il
 #### 3.4 – Taux d'actes transmis via le système d'information @CTES
 
 <!-- tableau id=p030-t318 pages=30 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1033,7 +1025,7 @@ Pour les années 2024 et 2025, les fortes augmentations des taux d’actes tél�
 #### 3.5 – Taux de contrôle des actes des collectivités locales et établissements publics
 
 <!-- tableau id=p031-t332 pages=31 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1091,7 +1083,7 @@ Les efforts engagés par les préfectures, notamment par l’actualisation de le
 #### 4.1 – Délai moyen de traitement des premières demandes d'admission au séjour
 
 <!-- tableau id=p032-t674 pages=32 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1129,7 +1121,7 @@ D’importants efforts sont actuellement mobilisés pour relever le défi de la 
 #### 4.2 – Délai moyen de traitement des demandes de renouvellement de titre séjour
 
 <!-- tableau id=p033-t647 pages=33 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1171,7 +1163,7 @@ D’importants efforts sont actuellement mobilisés pour relever le défi de la 
 #### 4.3 – Délai de traitement des demandes de passeports talents
 
 <!-- tableau id=p034-t612 pages=34 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1204,7 +1196,7 @@ En 2025, le délai de traitement réalisé est éloigné de la cible fixée à 2
 #### 4.4 – Délai d'enregistrement des demandes d'asile au guichet unique des demandeurs d'asile (GUDA)
 
 <!-- tableau id=p035-t318 pages=35 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1251,7 +1243,7 @@ Il paraît en outre nécessaire de souligner que ce délai moyen ne rend pas com
 #### 4.5 – Délai moyen de traitement des demandes de renouvellement de séjour à compter de la prise de rendez-vous jusqu'à la délivrance du titre de séjour au demandeur
 
 <!-- tableau id=p036-t435 pages=36 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1280,7 +1272,7 @@ Les données relatives à cet indicateur sont en cours de consolidation.
 #### 5.1 – Optimisation de l'occupation de l'immobilier de bureau
 
 <!-- tableau id=p037-t251 pages=37 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1332,7 +1324,7 @@ Le sous-indicateur 5.1.2 Entretien courant/surface brute est en forte augmentati
 #### 5.2 – Taux de sites en multi-occupation sur le périmètre de l'ATE
 
 <!-- tableau id=p038-t178 pages=38 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1366,7 +1358,7 @@ Cet indicateur étant considéré comme peu pertinent, il sera remplacé à comp
 #### 5.3 – Taux de véhicules mutualisés entre au moins deux services de l'État sur le périmètre de l'ATE
 
 <!-- tableau id=p038-t634 pages=38 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1407,7 +1399,7 @@ Cet indicateur pourrait évoluer pour prendre en compte l’objectif de verdisse
 #### 6.1 – Taux de connexions au site internet départemental de l'État
 
 <!-- tableau id=p039-t622 pages=39 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1436,7 +1428,7 @@ A la suite de la fiabilisation, en 2023, de l’outil statistique mesurant la fr
 #### 6.2 – Taux de sites labellisés sur le référentiel qualité de l'administration territoriale de l’État (ATE)
 
 <!-- tableau id=p040-t342 pages=40 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1467,7 +1459,7 @@ Déployé le 12 février 2024, l’objectif était l’atteinte de 100 % de labe
 #### 7.1 – Taux de féminisation dans les primo-nominations
 
 <!-- tableau id=p041-t251 pages=41 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1503,10 +1495,8 @@ Ces résultats sont le fruit d’une politique volontariste du ministère de l�
 
 ##### 2025 / PRESENTATION PAR ACTION ET TITRE DES CREDITS OUVERTS ET DES CREDITS CONSOMMES
 
-##### 2025 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p042-t244 pages=42 lignes="Prévision LFI 2025|Consommation 2025" -->
-2025 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2025 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 1 Dotations des pouvoirs publics | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1529,10 +1519,8 @@ Ces résultats sont le fruit d’une politique volontariste du ministère de l�
 | Total des AE consommées 4 2 052 636 587 537 200 811 61 875 625 29 814 637 |  |  |  |  |  |  | 2 681 527 664 |  |
 <!-- /tableau -->
 
-##### 2025 / CREDITS DE PAIEMENT
-
 <!-- tableau id=p042-t570 pages=42-43 lignes="Prévision LFI 2025|Consommation 2025" -->
-2025 / CREDITS DE PAIEMENT
+- **Titre** : 2025 / CREDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 1 Dotations des pouvoirs publics | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1560,10 +1548,8 @@ Ces résultats sont le fruit d’une politique volontariste du ministère de l�
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
-##### 2024 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p043-t363 pages=43 lignes="Prévision LFI 2024|Consommation 2024" -->
-2024 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2024 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1583,10 +1569,8 @@ Ces résultats sont le fruit d’une politique volontariste du ministère de l�
 | Total des AE consommées 2 024 766 514 460 144 316 33 819 310 26 875 540 2 |  |  |  |  |  |  |  | 2 545 605 681 |
 <!-- /tableau -->
 
-##### 2024 / CREDITS DE PAIEMENT
-
 <!-- tableau id=p043-t632 pages=43-44 lignes="Prévision LFI 2024|Consommation 2024" -->
-2024 / CREDITS DE PAIEMENT
+- **Titre** : 2024 / CREDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1609,10 +1593,8 @@ Ces résultats sont le fruit d’une politique volontariste du ministère de l�
 <!-- p. 44 -->
 <!-- entete-page: 44 PLRG – RAP – Budget général / Budget annexe -->
 
-##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
-
 <!-- tableau id=p044-t343 pages=44 -->
-PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
+- **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2024 | Autorisations d'engagement › Ouvertes en 2025 | Autorisations d'engagement › Consommées* en 2025 | Crédits de paiement › Consommés* en 2024 | Crédits de paiement › Ouverts en 2025 | Crédits de paiement › Consommés* en 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1641,16 +1623,14 @@ PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 | Ouvertures et annulations* hors titre 2 |  | \+25 697 443 |  |  | \+11 951 673 |  |
 | Total* | 2 545 605 681 | 2 765 350 484 | 2 681 527 664 | 2 593 977 039 | 2 671 031 207 | 2 642 744 726 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 45 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 45 -->
 
-##### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p045-t157 pages=45 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d'engagement › Ouvertes en 2024 | Autorisations d'engagement › Prévues en LFI pour 2025 | Autorisations d'engagement › Ouvertes en 2025 | Crédits de paiement › Ouverts en 2024 | Crédits de paiement › Prévus en LFI pour 2025 | Crédits de paiement › Ouverts en 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1661,10 +1641,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS (HORS DECRET DE SERVICES VOTES)
 
-##### ARRETES DE RATTACHEMENT DE ADP
-
 <!-- tableau id=p045-t407 pages=45 -->
-ARRETES DE RATTACHEMENT DE ADP
+- **Titre** : ARRETES DE RATTACHEMENT DE ADP
 
 | Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1683,10 +1661,8 @@ ARRETES DE RATTACHEMENT DE ADP
 | Total |  | 36 215 144 |  | 36 215 144 |  |  |  |  |
 <!-- /tableau -->
 
-##### ARRETES DE RATTACHEMENT DE FDC
-
 <!-- tableau id=p045-t686 pages=45-46 -->
-ARRETES DE RATTACHEMENT DE FDC
+- **Titre** : ARRETES DE RATTACHEMENT DE FDC
 
 | Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1705,10 +1681,8 @@ ARRETES DE RATTACHEMENT DE FDC
 <!-- p. 46 -->
 <!-- entete-page: 46 PLRG – RAP – Budget général / Budget annexe -->
 
-##### ARRETES DE REPORT D'AENE
-
 <!-- tableau id=p046-t283 pages=46 -->
-ARRETES DE REPORT D'AENE
+- **Titre** : ARRETES DE REPORT D'AENE
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1716,10 +1690,8 @@ ARRETES DE REPORT D'AENE
 | Total |  | 10 996 405 |  |  |  |  |  |  |
 <!-- /tableau -->
 
-##### ARRETES DE REPORT DE FDC
-
 <!-- tableau id=p046-t412 pages=46 -->
-ARRETES DE REPORT DE FDC
+- **Titre** : ARRETES DE REPORT DE FDC
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1727,10 +1699,8 @@ ARRETES DE REPORT DE FDC
 | Total |  | 3 294 288 |  | 3 300 984 |  |  |  |  |
 <!-- /tableau -->
 
-##### DECRETS D'ANNULATION
-
 <!-- tableau id=p046-t540 pages=46 -->
-DECRETS D'ANNULATION
+- **Titre** : DECRETS D'ANNULATION
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1738,10 +1708,8 @@ DECRETS D'ANNULATION
 | Total |  |  |  |  |  | 22 000 000 |  | 22 000 000 |
 <!-- /tableau -->
 
-##### DECRETS D'ANNULATION DE FDC OU DE ADP
-
 <!-- tableau id=p046-t669 pages=46 -->
-DECRETS D'ANNULATION DE FDC OU DE ADP
+- **Titre** : DECRETS D'ANNULATION DE FDC OU DE ADP
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1753,10 +1721,8 @@ DECRETS D'ANNULATION DE FDC OU DE ADP
 <!-- p. 47 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 47 -->
 
-##### DECRETS DE TRANSFERT
-
 <!-- tableau id=p047-t136 pages=47 -->
-DECRETS DE TRANSFERT
+- **Titre** : DECRETS DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1766,10 +1732,8 @@ DECRETS DE TRANSFERT
 | Total | 10 014 679 |  | 10 014 679 |  |  | 6 195 535 |  | 7 383 140 |
 <!-- /tableau -->
 
-##### DECRETS DE VIREMENT
-
 <!-- tableau id=p047-t292 pages=47 -->
-DECRETS DE VIREMENT
+- **Titre** : DECRETS DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1780,10 +1744,8 @@ DECRETS DE VIREMENT
 | Total | 4 079 522 | 480 104 | 4 079 522 | 480 104 | 13 715 216 |  | 13 715 216 |  |
 <!-- /tableau -->
 
-##### LOI DE FINANCES DE FIN DE GESTION
-
 <!-- tableau id=p047-t462 pages=47 -->
-LOI DE FINANCES DE FIN DE GESTION
+- **Titre** : LOI DE FINANCES DE FIN DE GESTION
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1791,10 +1753,8 @@ LOI DE FINANCES DE FIN DE GESTION
 | Total |  |  |  |  |  | 4 468 220 |  | 6 036 676 |
 <!-- /tableau -->
 
-##### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p047-t590 pages=47 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1808,10 +1768,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p048-t254 pages=48 lignes="Prévision LFI|Consommation" -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1833,13 +1791,11 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | Total des crédits consommés |  | 2 052 636 587 | 628 891 078 | 2 681 527 664 | 2 052 636 587 | 590 108 139 | 2 642 744 726 |
 | Crédits ouverts - crédits consommés |  | \+23 457 413 | \+60 365 408 | \+83 822 820 | \+23 457 413 | \+4 829 068 | \+28 286 481 |
 
-* hors FdC et AdP pour les montants de la LFI Total des autorisations de fongibilité asymétrique délivrées au programme : 4 164 915 €.
+- **Note** : * hors FdC et AdP pour les montants de la LFI Total des autorisations de fongibilité asymétrique délivrées au programme : 4 164 915 €.
 <!-- /tableau -->
 
-##### PASSAGE DU PLF A LA LFI
-
 <!-- tableau id=p048-t624 pages=48 -->
-PASSAGE DU PLF A LA LFI
+- **Titre** : PASSAGE DU PLF A LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2037,10 +1993,8 @@ Le programme 354 _HT2 a bénéficié des rattachements au titre des fonds de con
 <!-- p. 53 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 53 -->
 
-##### RESERVE DE PRECAUTION ET FONGIBILITE
-
 <!-- tableau id=p053-t151 pages=53 -->
-RESERVE DE PRECAUTION ET FONGIBILITE
+- **Titre** : RESERVE DE PRECAUTION ET FONGIBILITE
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2066,10 +2020,9 @@ A cela, d’autres mouvements se sont ajoutés :
 
 ##### EMPLOIS ET DEPENSES DE PERSONNEL
 
-##### EMPLOIS REMUNERES PAR LE PROGRAMME
-
-<!-- tableau id=p053-t636 pages=53 unite="(en ETPT)" -->
-EMPLOIS REMUNERES PAR LE PROGRAMME
+<!-- tableau id=p053-t636 pages=53 -->
+- **Titre** : EMPLOIS REMUNERES PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Transferts de gestion 2024 (1) | Réalisation 2024 (2) | LFI + LFR 2025 (3) | Transferts de gestion 2025 (4) | Réalisation 2025 (5) | Écart à LFI + LFR 2025 (après transferts de gestion) (5 - (3 + 4)) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2084,7 +2037,9 @@ EMPLOIS REMUNERES PAR LE PROGRAMME
 <!-- p. 54 -->
 <!-- entete-page: 54 PLRG – RAP – Budget général / Budget annexe -->
 
-<!-- tableau id=p054-t127 pages=54 unite="(en ETPT)" -->
+<!-- tableau id=p054-t127 pages=54 -->
+- **Unité** : (en ETPT)
+
 | Catégorie d'emplois | Mesures de périmètre en LFI (6) | Mesures de transfert en LFI (7) | Corrections techniques (8) | Impact des schémas d'emplois pour 2025 (5-4)-(2-1)-(6+7+8) | dont extension en année pleine du schéma d'emplois 2024 sur 2025 | dont impact du schéma d'emplois 2025 sur 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1160 – Hauts fonctionnaires | 0,00 | 0,00 | -43,56 | \+28,79 | \+52,21 | -23,42 |
@@ -2140,10 +2095,9 @@ La consommation 2025 du plafond d’emplois atteint 29 212,69 ETPT. Le programme
 
 Cette vacance s’explique par plusieurs facteurs, notamment un démarrage de l’exercice budgétaire marqué par la période des services votés, ainsi que par des difficultés d’attractivité auxquelles le programme est confronté.
 
-##### ÉVOLUTION DES EMPLOIS A PERIMETRE CONSTANT
-
-<!-- tableau id=p055-t323 pages=55 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS A PERIMETRE CONSTANT
+<!-- tableau id=p055-t323 pages=55 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS A PERIMETRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d'emploi | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois Réalisation | Schéma d'emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2168,10 +2122,9 @@ En cohérence avec la méthodologie présentée depuis le Rapport annuel de perf
 
 ##### EFFECTIFS ET ACTIVITES DES SERVICES
 
-##### REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p056-t192 pages=56 unite="(en ETPT)" -->
-REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p056-t192 pages=56 -->
+- **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | Prévision LFI | Réalisation | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2025 | dont extension en année pleine du schéma d'emplois 2024 sur 2025 | dont impact du schéma d'emplois 2025 sur 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2181,7 +2134,9 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 29 278,75 | 29 212,69 | 0,00 | 0,00 | -164,32 | \+145,23 | \+493,21 | -347,98 |
 <!-- /tableau -->
 
-<!-- tableau id=p056-t324 pages=56 unite="(en ETP)" -->
+<!-- tableau id=p056-t324 pages=56 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois Prévision PAP | ETP au 31/12/2025 Réalisation |
 | --- | --- | --- |
 | Administration centrale | \+7,00 | 40,00 |
@@ -2213,10 +2168,8 @@ Les services régionaux représentent 3,66 % des effectifs du programme et regro
 <!-- p. 57 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 57 -->
 
-##### REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p057-t136 pages=57 -->
-REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action ou de la sous-action | Prévision LFI ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -2244,10 +2197,8 @@ L’action 5 regroupe l’ensemble des fonctions supports dont la composante pri
 <!-- p. 58 -->
 <!-- entete-page: 58 PLRG – RAP – Budget général / Budget annexe -->
 
-##### RECENSEMENT DU NOMBRE D'APPRENTIS
-
 <!-- tableau id=p058-t151 pages=58 -->
-RECENSEMENT DU NOMBRE D'APPRENTIS
+- **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
 
 | Nombre d’apprentis pour l’année scolaire 2024-2025 | Dépenses de titre 2 Coût total chargé (en M€) | Dépenses hors titre 2 Coût total (en M€) |
 | --- | --- | --- |
@@ -2256,10 +2207,8 @@ RECENSEMENT DU NOMBRE D'APPRENTIS
 
 Le nombre d’apprentis a diminué par rapport à l’année 2024 (-71), en raison principalement du coût élevé de crédits hors-titre 2 pour le recrutement d’un apprenti.
 
-##### PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p058-t327 pages=58 -->
-PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | Exécution 2024 | Prévision LFI 2025 | Exécution 2025 |
 | --- | --- | --- | --- |
@@ -2284,7 +2233,9 @@ Le montant de l’allocation pour le retour à l’emploi exécuté au titre de 
 
 (en millions d'euros)
 
-<!-- tableau id=p059-t119 pages=58-59 unite="(en millions d'euros)" -->
+<!-- tableau id=p059-t119 pages=58-59 -->
+- **Unité** : (en millions d'euros)
+
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |
 | --- | --- |
 | Socle d'exécution 2024 retraitée | 1 464,08 |
@@ -2364,10 +2315,8 @@ Les autres variations (-28,5 M€) des dépenses de personnels résultent du sol
 
 - La variation négative de mesures catégorielles (-3,56 M€) : avantages spécifiques d’ancienneté (ASA), la NBI SGCD (10 748 points, arrêté du 21 décembre 2023), la transposition de la nouvelle grille des B aux techniciens SIC, la prime de fidélisation territoriale dans la FPR (dite « prime 93 ») ;
 
-##### COUTS ENTREE-SORTIE
-
 <!-- tableau id=p060-t412 pages=60 -->
-COUTS ENTREE-SORTIE
+- **Titre** : COUTS ENTREE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2380,10 +2329,8 @@ COUTS ENTREE-SORTIE
 
 Les coûts moyens d’entrée et de sortie, ainsi que le coût moyen global, correspondent aux coûts constatés en 2025 sur le programme 354, retraités des contractuels pour les personnels administratifs et techniques. Les coûts moyens d’entrée et de sortie suivent dans l’ensemble une trajectoire haussière en cohérence avec l’adoption de mesures catégorielles (en particulier pour les catégories B et C). Pour les personnels techniques, les coûts d’entrée résultent de recrutements de profils « experts ».
 
-##### MESURES CATEGORIELLES
-
 <!-- tableau id=p060-t683 pages=60-61 -->
-MESURES CATEGORIELLES
+- **Titre** : MESURES CATEGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2025 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2431,10 +2378,8 @@ Cela concerne également 8 mesures indemnitaires dont :
 
 - la revalorisation de l’IFSE et du CIA des assistants sociaux (0,09 M€) issue des « rencontres de l’ATE ».
 
-##### ACTION SOCIALE - HORS TITRE 2
-
 <!-- tableau id=p061-t679 pages=61 -->
-ACTION SOCIALE - HORS TITRE 2
+- **Titre** : ACTION SOCIALE - HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Réalisation Titre 3 | Réalisation Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -2509,7 +2454,7 @@ L’initiative de l’État a d’ores et déjà rencontré un succès notable, 
 ##### COUT ET DUREE DU PROJET
 
 <!-- tableau id=p064-t348 pages=64 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2022 et années précédentes › AE | 2022 et années précédentes › CP | 2023 Exécution › AE | 2023 Exécution › CP | 2024 Exécution › AE | 2024 Exécution › CP | 2025 Prévision › AE | 2025 Prévision › CP | 2025 Exécution › AE | 2025 Exécution › CP | 2026 Prévision PAP 2026 › AE | 2026 Prévision PAP 2026 › CP | 2027 et années suivantes › AE | 2027 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2519,7 +2464,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p064-t484 pages=64 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -2574,7 +2519,7 @@ Le SIV a vocation à répondre aux objectifs poursuivis par l’État :
 ##### COUT ET DUREE DU PROJET
 
 <!-- tableau id=p065-t548 pages=65 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2022 et années précédentes › AE | 2022 et années précédentes › CP | 2023 Exécution › AE | 2023 Exécution › CP | 2024 Exécution › AE | 2024 Exécution › CP | 2025 Prévision › AE | 2025 Prévision › CP | 2025 Exécution › AE | 2025 Exécution › CP | 2026 Prévision PAP 2026 › AE | 2026 Prévision PAP 2026 › CP | 2027 et années suivantes › AE | 2027 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2584,7 +2529,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- /tableau -->
 
 <!-- tableau id=p065-t684 pages=65 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -2608,10 +2553,8 @@ Cela étant, l’augmentation du nombre d’interrogations du SIV et l’augment
 <!-- p. 67 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 67 -->
 
-##### SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p067-t171 pages=67 -->
-SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2025 |  | CP 2025 |
 | --- | --- | --- | --- |
@@ -2621,10 +2564,8 @@ SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENG
 | › AE non affectées non engagées au 31/12/2025 (E4 = E1 – E2 – E3) | 48 899 446 | dont CP consommés en 2025 sur engagements 2025 (P4) | 221 390 000 |
 <!-- /tableau -->
 
-##### RESTES A PAYER
-
 <!-- tableau id=p067-t405 pages=67 -->
-RESTES A PAYER
+- **Titre** : RESTES A PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2667,10 +2608,8 @@ Les dépenses d’« immobilier de l’occupant » représentent, quant à elles
 
 ### Justification par action
 
-#### ACTION 01 – Coordination de la sécurité des personnes et des biens
-
 <!-- tableau id=p069-t208 pages=69 -->
-ACTION 01 – Coordination de la sécurité des personnes et des biens
+- **Titre** : ACTION 01 – Coordination de la sécurité des personnes et des biens
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2684,10 +2623,8 @@ La consommation constatée de cette action en emplois est de 2 929,78 ETPT. Elle
 
 L’action 01 ne porte aucun crédit hors titre 2. Le montant indiqué correspond à une erreur d’imputation devant relever de l’action 05 - Fonctionnement courant de l’administration territoriale.
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p069-t598 pages=69 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2699,10 +2636,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- p. 70 -->
 <!-- entete-page: 70 PLRG – RAP – Budget général / Budget annexe -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p070-t157 pages=70 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2727,10 +2662,8 @@ Les dépenses de titre 2 se décomposent de la manière suivante :
 
 - la consommation des dépenses sur les prestations sociales et allocations diverses s’élève à 2,19 M€, soit +0,5 M€ (+29,6 %) par rapport à la prévision en LFI, avec des montants conformes à l’exécuté 2024.
 
-#### ACTION 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres
-
 <!-- tableau id=p070-t559 pages=70 -->
-ACTION 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres
+- **Titre** : ACTION 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2759,10 +2692,8 @@ En fin d’année, les crédits relatifs à la redevance SIV (29,2 M€) ont ét
 
 La consommation des crédits HT2 de l’action 02 s’établit à 34,6 M€ en AE en CP.
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p071-t457 pages=71 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2771,10 +2702,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p071-t622 pages=71-72 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2815,10 +2744,8 @@ Les crédits de fonctionnement de l’action 02 votés en LFI s’élèvent à 3
 
 - 29,2 M€ AE/CP au titre de l’ADP n° 2-2-632 relative à la redevance SIV.
 
-#### ACTION 03 – Contrôle de légalité et conseil aux collectivités territoriales
-
 <!-- tableau id=p072-t578 pages=72 -->
-ACTION 03 – Contrôle de légalité et conseil aux collectivités territoriales
+- **Titre** : ACTION 03 – Contrôle de légalité et conseil aux collectivités territoriales
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2839,10 +2766,8 @@ La masse salariale consommée de cette action est de 142,98 M€. Par rapport à
 
 L’action 03 ne porte aucun crédit hors titre 2. Le montant indiqué correspond à une erreur d’imputation.
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p073-t263 pages=73 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2851,10 +2776,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p073-t428 pages=73 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2880,10 +2803,8 @@ Les éléments de dépenses en masse salariale par nature de l’action 3 se dé
 <!-- p. 74 -->
 <!-- entete-page: 74 PLRG – RAP – Budget général / Budget annexe -->
 
-#### ACTION 04 – Pilotage territorial des politiques gouvernementales
-
 <!-- tableau id=p074-t167 pages=74 -->
-ACTION 04 – Pilotage territorial des politiques gouvernementales
+- **Titre** : ACTION 04 – Pilotage territorial des politiques gouvernementales
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2901,10 +2822,8 @@ La masse salariale consommée de cette action est de 797,84 M€. Il s’agit de
 
 L’action 04 ne porte aucun crédit hors titre 2. Les montants indiqués en crédits d’engagement et en crédits de paiement correspondent à des erreurs d’imputation devant relever de l’action 05 - Fonctionnement courant de l’administration territoriale pour 98 254 € en AE et 103 960 € en CP, ainsi que de l’action 06 - Dépenses immobilières de l’administration territoriale pour 135 571 € en AE et 100 220 € en CP.
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p074-t595 pages=74 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2916,10 +2835,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- p. 75 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 75 -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p075-t157 pages=75 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2944,10 +2861,8 @@ Les éléments de la dépense par nature sur l’action 04 du titre 2 se décomp
 
 - les prestations sociales et allocations diverses pour un montant de 7,19 M€ (+2,72 M€ par rapport à la LFI).
 
-#### ACTION 05 – Fonctionnement courant de l'administration territoriale
-
 <!-- tableau id=p075-t549 pages=75 -->
-ACTION 05 – Fonctionnement courant de l'administration territoriale
+- **Titre** : ACTION 05 – Fonctionnement courant de l'administration territoriale
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3035,10 +2950,8 @@ Virements sortants : 38,8 k€ en AE et CP, dont :
 
 La consommation des crédits de l’action 05 s’établit à 226,6 M€ en AE et 234,20 M€ en CP.
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p077-t432 pages=77 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -3047,10 +2960,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p077-t597 pages=77-78 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -3100,10 +3011,8 @@ Les dépenses d’acquisition de véhicules sont également supérieures à la p
 <!-- p. 79 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 79 -->
 
-#### ACTION 06 – Dépenses immobilières de l'administration territoriale
-
 <!-- tableau id=p079-t167 pages=79 -->
-ACTION 06 – Dépenses immobilières de l'administration territoriale
+- **Titre** : ACTION 06 – Dépenses immobilières de l'administration territoriale
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3154,10 +3063,8 @@ En effet, l’écart (près de 4 M€ en AE et CP) s’explique par des erreurs 
 <!-- p. 80 -->
 <!-- entete-page: 80 PLRG – RAP – Budget général / Budget annexe -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p080-t170 pages=80 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -3166,10 +3073,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p080-t335 pages=80 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -3257,10 +3162,8 @@ La consommation en CP est également supérieure à celle observée en 2024 (+15
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
-
 <!-- tableau id=p083-t199 pages=83 -->
-RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
+- **Titre** : RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
 | Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3274,18 +3177,16 @@ RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 | Total des subventions pour charges de service public | 131 761 | 131 761 |  |  |  |  |
 | Total des transferts | 25 057 838 | 25 057 838 | 30 500 000 | 30 500 000 | 29 241 727 | 29 241 727 |
 | Total des subventions d'investissement |  |  |  |  | 3 000 000 | 3 000 000 |
-<!-- /tableau -->
 
-Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025, leur réalisation 2024 est sans objet. Les ressources de l’agence sont principalement constituées de taxes affectées plafonnées par la LFI et de ressources propres. Conformément au décret n° 2008-850 du 26 août 2008 qui institue une redevance d’acheminement destinée à couvrir les frais d’acheminement des certificats d’immatriculation des véhicules, le produit de cette redevance doit revenir intégralement à l’agence. Il ne lui est pas versé directement. Ces sommes transitent par une attribution de produits au programme 354, conformément au décret n° 2008-1535 du 22 décembre 2008, puis sont reversées à l’ANTS. Le montant du produit de la redevance d’acheminement pour 2025 s’élève à 29,2 M€.
+- **Note** : les subventions d'investissement sont introduites par la LOLF au PAP 2025, leur réalisation 2024 est sans objet. Les ressources de l’agence sont principalement constituées de taxes affectées plafonnées par la LFI et de ressources propres. Conformément au décret n° 2008-850 du 26 août 2008 qui institue une redevance d’acheminement destinée à couvrir les frais d’acheminement des certificats d’immatriculation des véhicules, le produit de cette redevance doit revenir intégralement à l’agence. Il ne lui est pas versé directement. Ces sommes transitent par une attribution de produits au programme 354, conformément au décret n° 2008-1535 du 22 décembre 2008, puis sont reversées à l’ANTS. Le montant du produit de la redevance d’acheminement pour 2025 s’élève à 29,2 M€.
+<!-- /tableau -->
 
 Aussi, une subvention pour charge d’investissement de 3 M€ a été versée à l’opérateur au titre du projet de refonte du SIV.
 
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
-
 <!-- tableau id=p083-t640 pages=83 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
-EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
 | Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3296,7 +3197,7 @@ EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 | + | Prévision 2025 | 0 | 163 | 8 | 0 | 8 | 0 |
 | + | Réalisation 2025 | 0 | 161 | 5 | 0 | 5 | 0 |
 
-* Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025
+- **Note** : * Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025
 <!-- /tableau -->
 
 <!-- p. 84 -->
@@ -3306,10 +3207,8 @@ L’ensemble des missions dévolues à France Titres - ANTS s’appuie sur un pl
 
 Les emplois hors plafond correspondent aux contrats d’apprentissage.
 
-##### SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
-
 <!-- tableau id=p084-t207 pages=84 -->
-SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
+- **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
 
 |  | Prévision ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -3322,10 +3221,8 @@ SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'É
 | Schéma d'emplois 2025 en ETP | 0 | 0 |
 <!-- /tableau -->
 
-##### FISCALITE AFFECTEE AUX OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
-
 <!-- tableau id=p084-t402 pages=84 -->
-FISCALITE AFFECTEE AUX OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
+- **Titre** : FISCALITE AFFECTEE AUX OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
 | Intitulé de l’opérateur | Compte financier 2024 | Budget initial 2025 | Compte financier 2025 |
 | --- | --- | --- | --- |
@@ -3377,10 +3274,9 @@ L’ANTS contribue à la réalisation de l’objectif du programme 354 « Admini
 
 - de la qualité comptable
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p086-t297 pages=86 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p086-t297 pages=86 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3397,9 +3293,9 @@ FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 | P352 – Innovation et transformation numériques (fermé en 2024) | 1 000 | 1 000 |  |  |  |  |
 | › Subventions pour charges de service public | 1 000 | 1 000 |  |  |  |  |
 | Total | 28 608 | 28 608 | 30 500 | 30 500 | 41 759 | 41 709 |
-<!-- /tableau -->
 
-Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet. En plus des financements « habituels » perçus par l’agence comme les taxes affectées plafonnées à 286,73 M€ en 2025 et le produit de la redevance d’acheminement du SIV de 29,2 M€, d’autres parties prenantes ont procédé à des versements au profit de l’agence :
+- **Note** : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet. En plus des financements « habituels » perçus par l’agence comme les taxes affectées plafonnées à 286,73 M€ en 2025 et le produit de la redevance d’acheminement du SIV de 29,2 M€, d’autres parties prenantes ont procédé à des versements au profit de l’agence :
+<!-- /tableau -->
 
 - 9,3 M€ en AE/CP de la DGEF au titre des frais engagés pour le support externalisé des usagers de l’ANEF;
 
@@ -3414,10 +3310,9 @@ Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025
 
 Avertissement Le compte financier de l’opérateur n’a pas pu être voté par son Conseil d’Administration avant la date de rédaction du présent RAP. Les données sont donc provisoires. Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-##### COMPTE DE RESULTAT
-
-<!-- tableau id=p087-t229 pages=87 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p087-t229 pages=87 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2025 | Compte financier 2025 * | Produits | Budget initial 2025 | Compte financier 2025 * |
 | --- | --- | --- | --- | --- | --- |
@@ -3433,13 +3328,12 @@ COMPTE DE RESULTAT
 | Résultat : bénéfice | 20 678 | 69 872 | Résultat : perte |  |  |
 | Total : équilibre du CR | 340 344 | 355 934 | Total : équilibre du CR | 340 344 | 355 934 |
 
-* Soumis à l'approbation du conseil d'administration
+- **Note** : * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p087-t514 pages=87 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p087-t514 pages=87 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2025 | Compte financier 2025 * | Ressources | Budget initial 2025 | Compte financier 2025 * |
 | --- | --- | --- | --- | --- | --- |
@@ -3451,13 +3345,12 @@ COMPTE DE RESULTAT
 | Total des emplois | 40 677 | 36 799 | Total des ressources Diminution du fonds de roulement | 40 678 | 69 872 |
 | Augmentation du fonds de roulement | 1 | 33 073 |  |  |  |
 
-* Soumis à l'approbation du conseil d'administration
+- **Note** : * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
 
-##### TRESORERIE
-
-<!-- tableau id=p087-t744 pages=87 unite="(en milliers d'euros)" -->
-TRESORERIE
+<!-- tableau id=p087-t744 pages=87 -->
+- **Titre** : TRESORERIE
+- **Unité** : (en milliers d'euros)
 
 | Compte financier 2024 | Budget initial 2025 | Compte financier 2025 |
 | --- | --- | --- |
@@ -3473,10 +3366,9 @@ Cette amélioration permet de repasser au-dessus du seuil prudentiel et couvre 2
 
 Cette sous-consommation des dépenses en CP s’explique, d’une part, par l’impact des services votés en début de gestion dont le retard accumulé n’a été rattrapé que partiellement, d’autre part, par la publication très tardive du décret relatif à l’état civil générant un report en début de gestion 2026 du paiement des aides aux communes alimentant l’application COMEDEC.
 
-##### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p088-t334 pages=88 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p088-t334 pages=88 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2025 › AE | Budget initial 2025 › CP | Compte financier 2025 * › AE | Compte financier 2025 * › CP |
 | --- | --- | --- | --- | --- |
@@ -3487,10 +3379,12 @@ AUTORISATIONS BUDGETAIRES
 | Total des dépenses AE (A) CP (B) | 328 544 | 340 343 | 329 137 | 322 861 |
 | dont contributions employeur au CAS pensions | 970 | 970 | 673 | 673 |
 
-* Soumis à l'approbation du conseil d'administration
+- **Note** : * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
 
-<!-- tableau id=p088-t496 pages=88 unite="(en milliers d'euros)" -->
+<!-- tableau id=p088-t496 pages=88 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial › 2025 | Compte financier › 2025 * |
 | --- | --- | --- |
 | Recettes globalisées | 339 813 | 352 618 |
@@ -3509,16 +3403,15 @@ AUTORISATIONS BUDGETAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 1 | 33 073 |
 | Solde budgétaire (déficit) (D2 = B – C) | 0 | 0 |
 
-* Soumis à l'approbation du conseil d'administration
+- **Note** : * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
 
 <!-- p. 89 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 89 -->
 
-##### DEPENSES PAR DESTINATION
-
-<!-- tableau id=p089-t151 pages=89 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DEPENSES PAR DESTINATION
+<!-- tableau id=p089-t151 pages=89 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DEPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3551,13 +3444,12 @@ DEPENSES PAR DESTINATION
 | Total | Budget initial | 10 950 | 279 533 | 284 836 | 3 880 | 3 880 | 34 181 | 40 677 | 328 544 | 340 343 |
 | + | Compte financier * | 11 875 | 281 199 | 274 008 | 329 | 179 | 35 735 | 36 799 | 329 137 | 322 861 |
 
-* Soumis à l'approbation du conseil d'administration
+- **Note** : * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p089-t583 pages=89 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p089-t583 pages=89 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2025 | Compte financier 2025 * |
 | --- | --- | --- |
@@ -3571,13 +3463,15 @@ DEPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 1 | 33 278 |
 | Total des besoins | 1 | 33 177 |
 
-* Soumis à l'approbation du conseil d'administration
+- **Note** : * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
 
 <!-- p. 90 -->
 <!-- entete-page: 90 PLRG – RAP – Budget général / Budget annexe -->
 
-<!-- tableau id=p090-t127 pages=90 unite="(en milliers d'euros)" -->
+<!-- tableau id=p090-t127 pages=90 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2025 | Compte financier 2025 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 1 | 33 073 |
@@ -3590,13 +3484,11 @@ DEPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 0 | 0 |
 | Total des financements | 1 | 33 177 |
 
-* Soumis à l'approbation du conseil d'administration Le compte financier présente une exécution de 100,18 % en AE et de 95 % en CP par rapport au budget initial pour les dépenses, ainsi qu’une exécution de 104,58 % des recettes prévues en budget initial.
+- **Note** : * Soumis à l'approbation du conseil d'administration Le compte financier présente une exécution de 100,18 % en AE et de 95 % en CP par rapport au budget initial pour les dépenses, ainsi qu’une exécution de 104,58 % des recettes prévues en budget initial.
 <!-- /tableau -->
 
-##### CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
-
 <!-- tableau id=p090-t395 pages=90 -->
-CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
 
 |  | Réalisation 2024 (1) | Prévision 2025 (2) | Réalisation 2025 |
 | --- | --- | --- | --- |
@@ -3674,7 +3566,7 @@ L’indicateur retenu est le coût moyen de l’élection par électeur inscrit 
 #### 1.1 – Coût moyen de l'élection par électeur inscrit sur les listes électorales
 
 <!-- tableau id=p094-t191 pages=94 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3754,7 +3646,7 @@ L’objectif d’améliorer l’information des citoyens a été formalisé dans
 #### 2.1 – Amélioration de l'acheminement de la propagande à l'électeur à la bonne adresse
 
 <!-- tableau id=p096-t294 pages=96 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3835,7 +3727,7 @@ L’indicateur « délai moyen du remboursement de la propagande électorale » 
 #### 3.1 – Délai moyen du remboursement de la propagande électorale
 
 <!-- tableau id=p098-t322 pages=98 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 | 3.1.1. - Municipales - Délai moyen du remboursement de la propagande électorale › 3.1.2. - Départementales - Délai moyen du remboursement de la propagande électorale | Unité jours | 2023 Réalisation › Sans objet | 2024 Réalisation › Sans objet | 2025 Cible › Sans objet | 2025 Réalisation › Sans objet | Atteinte de la cible donnée non renseignée | 2026 Cible › Non déterminé › Sans objet |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3899,7 +3791,7 @@ Le délai de 80,86 jours constitue donc une moyenne haute.
 #### 3.2 – Délai moyen du remboursement forfaitaire des dépenses de campagne
 
 <!-- tableau id=p100-t178 pages=100 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 | 3.2.1. - Municipales - Délai moyen du remboursement forfaitaire des dépenses de campagne › 3.2.2. - Départementales - Délai moyen du remboursement forfaitaire des dépenses de campagne | Unité jours | 2023 Réalisation › Sans objet | 2024 Réalisation › Sans objet | 2025 Cible › Sans objet | 2025 Réalisation › Sans objet | Atteinte de la cible donnée non retenue | 2026 Cible › Non déterminé › Sans objet |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3956,10 +3848,8 @@ Le délai de 165,90 jours constitue donc une moyenne haute.
 
 ##### 2025 / PRESENTATION PAR ACTION ET TITRE DES CREDITS OUVERTS ET DES CREDITS CONSOMMES
 
-##### 2025 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p102-t244 pages=102 lignes="Prévision LFI 2025|Consommation 2025" -->
-2025 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2025 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3976,10 +3866,8 @@ Le délai de 165,90 jours constitue donc une moyenne haute.
 | Total des AE consommées 6 707 666 37 694 575 2 589 371 65 148 109 |  |  |  |  |  | 112 139 720 |  |
 <!-- /tableau -->
 
-##### 2025 / CREDITS DE PAIEMENT
-
 <!-- tableau id=p102-t489 pages=102 lignes="Prévision LFI 2025|Consommation 2025" -->
-2025 / CREDITS DE PAIEMENT
+- **Titre** : 2025 / CREDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4001,10 +3889,8 @@ Le délai de 165,90 jours constitue donc une moyenne haute.
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
-##### 2024 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p103-t175 pages=103 lignes="Prévision LFI 2024|Consommation 2024" -->
-2024 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2024 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4018,10 +3904,8 @@ Le délai de 165,90 jours constitue donc une moyenne haute.
 | Total des AE consommées 24 823 198 239 256 599 4 211 844 89 739 617 |  |  |  |  |  |  | 358 031 258 |
 <!-- /tableau -->
 
-##### 2024 / CREDITS DE PAIEMENT
-
 <!-- tableau id=p103-t370 pages=103 lignes="Prévision LFI 2024|Consommation 2024" -->
-2024 / CREDITS DE PAIEMENT
+- **Titre** : 2024 / CREDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4035,10 +3919,8 @@ Le délai de 165,90 jours constitue donc une moyenne haute.
 | Total des CP consommés 24 823 198 236 369 032 4 073 860 89 859 792 |  |  |  |  |  |  | 355 125 882 |
 <!-- /tableau -->
 
-##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
-
 <!-- tableau id=p103-t651 pages=103-104 -->
-PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
+- **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2024 | Autorisations d'engagement › Ouvertes en 2025 | Autorisations d'engagement › Consommées* en 2025 | Crédits de paiement › Consommés* en 2024 | Crédits de paiement › Ouverts en 2025 | Crédits de paiement › Consommés* en 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4060,7 +3942,7 @@ PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 | Ouvertures et annulations* hors titre 2 |  | \+18 249 080 |  |  | \+20 236 598 |  |
 | Total* | 358 031 258 | 118 300 059 | 112 139 720 | 355 125 882 | 122 207 269 | 109 039 080 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 104 -->
@@ -4068,10 +3950,8 @@ PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS (HORS DECRET DE SERVICES VOTES)
 
-##### ARRETES DE REPARTITION POUR MESURES GENERALES
-
 <!-- tableau id=p104-t508 pages=104 -->
-ARRETES DE REPARTITION POUR MESURES GENERALES
+- **Titre** : ARRETES DE REPARTITION POUR MESURES GENERALES
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4080,10 +3960,8 @@ ARRETES DE REPARTITION POUR MESURES GENERALES
 | Total | 1 676 934 |  | 1 676 934 |  |  |  |  |  |
 <!-- /tableau -->
 
-##### ARRETES DE REPORT GENERAL HORS FDC HORS AENE
-
 <!-- tableau id=p104-t650 pages=104 -->
-ARRETES DE REPORT GENERAL HORS FDC HORS AENE
+- **Titre** : ARRETES DE REPORT GENERAL HORS FDC HORS AENE
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4094,10 +3972,8 @@ ARRETES DE REPORT GENERAL HORS FDC HORS AENE
 <!-- p. 105 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 105 -->
 
-##### DECRETS D'ANNULATION
-
 <!-- tableau id=p105-t136 pages=105 -->
-DECRETS D'ANNULATION
+- **Titre** : DECRETS D'ANNULATION
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4105,10 +3981,8 @@ DECRETS D'ANNULATION
 | Total |  |  |  |  |  | 5 113 876 |  | 5 219 459 |
 <!-- /tableau -->
 
-##### DECRETS DE TRANSFERT
-
 <!-- tableau id=p105-t264 pages=105 -->
-DECRETS DE TRANSFERT
+- **Titre** : DECRETS DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4117,10 +3991,8 @@ DECRETS DE TRANSFERT
 | Total |  | 601 594 |  | 601 594 | 11 893 | 899 041 | 11 893 | 899 041 |
 <!-- /tableau -->
 
-##### DECRETS DE VIREMENT
-
 <!-- tableau id=p105-t407 pages=105 -->
-DECRETS DE VIREMENT
+- **Titre** : DECRETS DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4128,10 +4000,8 @@ DECRETS DE VIREMENT
 | Total | 63 210 |  | 63 210 |  |  |  |  |  |
 <!-- /tableau -->
 
-##### LOI DE FINANCES DE FIN DE GESTION
-
 <!-- tableau id=p105-t536 pages=105 -->
-LOI DE FINANCES DE FIN DE GESTION
+- **Titre** : LOI DE FINANCES DE FIN DE GESTION
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4139,10 +4009,8 @@ LOI DE FINANCES DE FIN DE GESTION
 | Total |  |  |  |  |  | 6 401 044 |  | 4 095 609 |
 <!-- /tableau -->
 
-##### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p105-t664 pages=105 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4156,10 +4024,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p106-t254 pages=106 lignes="Prévision LFI|Consommation" -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4175,13 +4041,11 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | Total des crédits consommés |  | 6 707 666 | 105 432 054 | 112 139 720 | 6 707 666 | 102 331 414 | 109 039 080 |
 | Crédits ouverts - crédits consommés |  | \+363 757 | \+5 796 582 | \+6 160 339 | \+363 757 | \+12 804 432 | \+13 168 189 |
 
-* hors FdC et AdP pour les montants de la LFI Le programme 232 n’a procédé à aucune fongibilité asymétrique en 2025.
+- **Note** : * hors FdC et AdP pour les montants de la LFI Le programme 232 n’a procédé à aucune fongibilité asymétrique en 2025.
 <!-- /tableau -->
 
-##### PASSAGE DU PLF A LA LFI
-
 <!-- tableau id=p106-t546 pages=106 -->
-PASSAGE DU PLF A LA LFI
+- **Titre** : PASSAGE DU PLF A LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4223,10 +4087,8 @@ Le décret n° 2025-1157 du 3 décembre 2025 a porté virement de crédits d’u
 
 La loi n° 2025-1173 du 8 décembre 2025 de finances de fin de gestion pour 2025 a annulé 6 401 044 € en AE et 4 095 609 € en CP en hors titre 2 sur le programme « Vie politique », correspondant au solde de crédits résultant des prévisions au CRG2.
 
-##### RESERVE DE PRECAUTION ET FONGIBILITE
-
 <!-- tableau id=p107-t670 pages=107 -->
-RESERVE DE PRECAUTION ET FONGIBILITE
+- **Titre** : RESERVE DE PRECAUTION ET FONGIBILITE
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4241,10 +4103,9 @@ RESERVE DE PRECAUTION ET FONGIBILITE
 
 ##### EMPLOIS ET DEPENSES DE PERSONNEL
 
-##### EMPLOIS REMUNERES PAR LE PROGRAMME
-
-<!-- tableau id=p108-t194 pages=108 unite="(en ETPT)" -->
-EMPLOIS REMUNERES PAR LE PROGRAMME
+<!-- tableau id=p108-t194 pages=108 -->
+- **Titre** : EMPLOIS REMUNERES PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Transferts de gestion 2024 (1) | Réalisation 2024 (2) | LFI + LFR 2025 (3) | Transferts de gestion 2025 (4) | Réalisation 2025 (5) | Écart à LFI + LFR 2025 (après transferts de gestion) (5 - (3 + 4)) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4255,7 +4116,9 @@ EMPLOIS REMUNERES PAR LE PROGRAMME
 | Total | 0,00 | 54,17 | 54,00 | 0,00 | 51,25 | -2,75 |
 <!-- /tableau -->
 
-<!-- tableau id=p108-t354 pages=108 unite="(en ETPT)" -->
+<!-- tableau id=p108-t354 pages=108 -->
+- **Unité** : (en ETPT)
+
 | Catégorie d'emplois | Mesures de périmètre en LFI (6) | Mesures de transfert en LFI (7) | Corrections techniques (8) | Impact des schémas d'emplois pour 2025 (5-4)-(2-1)-(6+7+8) | dont extension en année pleine du schéma d'emplois 2024 sur 2025 | dont impact du schéma d'emplois 2025 sur 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1160 – Hauts fonctionnaires | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
@@ -4274,10 +4137,9 @@ Pour les autres actions du programme, les personnels sont rattachés aux program
 
 ##### EFFECTIFS ET ACTIVITES DES SERVICES
 
-##### REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p109-t177 pages=109 unite="(en ETPT)" -->
-REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p109-t177 pages=109 -->
+- **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | Prévision › LFI | Réalisation | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2025 | dont extension en année pleine du schéma d'emplois › 2024 sur 2025 | dont impact du schéma d'emplois › 2025 sur 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4285,7 +4147,9 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 | Total | 54,00 | 51,25 | 0,00 | 0,00 | -2,92 | 0,00 | 0,00 | 0,00 |
 <!-- /tableau -->
 
-<!-- tableau id=p109-t282 pages=109 unite="(en ETP)" -->
+<!-- tableau id=p109-t282 pages=109 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois Prévision PAP | ETP au 31/12/2025 Réalisation |
 | --- | --- | --- |
 | Autres | 0,00 | 51,25 |
@@ -4294,10 +4158,8 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
 Le secrétariat général de la CNCCFP compte, au 31 décembre 2025, un socle de 47 emplois permanents. Pour mener à bien sa mission de contrôle des comptes des élections législatives de 2024, la Commission a fait appel à des renforts affectés temporairement aux missions de contrôle, logistique et d’anonymisation des données, portant le nombre global d’ETPT consommés à 51,25 au 31/12/2025. Le programme ne fait pas l’objet d’une notification de schéma d’emplois, mais procède au suivi des flux de ses personnels pérennes d’une part et des renforts temporaires découlant de l’activité électorale, d’autre part.
 
-##### REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p109-t499 pages=109 -->
-REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action ou de la sous-action | Prévision LFI ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -4315,10 +4177,8 @@ Sur le périmètre des emplois permanents, le secrétariat général comptait un
 <!-- p. 110 -->
 <!-- entete-page: 110 PLRG – RAP – Budget général / Budget annexe -->
 
-##### PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p110-t151 pages=110 -->
-PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | Exécution 2024 | Prévision LFI 2025 | Exécution 2025 |
 | --- | --- | --- | --- |
@@ -4341,7 +4201,9 @@ Le montant de l’allocation pour le retour à l’emploi (ARE) exécuté au tit
 
 ##### ÉLEMENTS SALARIAUX
 
-<!-- tableau id=p111-t132 pages=110-111 unite="(en millions d'euros)" -->
+<!-- tableau id=p111-t132 pages=110-111 -->
+- **Unité** : (en millions d'euros)
+
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions Autres variations 2,12 |  |
 | --- | --- |
 | Socle d'exécution 2024 retraitée | 4,04 |
@@ -4388,10 +4250,8 @@ En 2025, le programme « Vie politique » comportait les crédits de personnel s
 
 - 98 713 € au titre des allocations d’aide au retour à l’emploi. Le montant versé au titre de la participation de l’employeur à la protection sociale complémentaire (PSC) des agents de la Commission s’est élevé à 6 060 € en 2025. L’indemnité télétravail a représenté un coût total de 3 912 €.
 
-##### ACTION SOCIALE - HORS TITRE 2
-
 <!-- tableau id=p111-t622 pages=111 -->
-ACTION SOCIALE - HORS TITRE 2
+- **Titre** : ACTION SOCIALE - HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Réalisation Titre 3 | Réalisation Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -4418,10 +4278,8 @@ La CNCCFP ayant été rattachée au ministère de l’Intérieur au 1er janvier 
 
 ### Dépenses pluriannuelles
 
-##### SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p113-t200 pages=113 -->
-SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2025 |  | CP 2025 |
 | --- | --- | --- | --- |
@@ -4431,10 +4289,8 @@ SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENG
 | › AE non affectées non engagées au 31/12/2025 (E4 = E1 – E2 – E3) | 5 796 582 | dont CP consommés en 2025 sur engagements 2025 (P4) | 98 187 206 |
 <!-- /tableau -->
 
-##### RESTES A PAYER
-
 <!-- tableau id=p113-t434 pages=113 -->
-RESTES A PAYER
+- **Titre** : RESTES A PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4471,10 +4327,8 @@ En outre, dans le contexte des élections municipales au mois de mars 2026, une 
 
 ### Justification par action
 
-#### ACTION 01 – Financement des partis
-
 <!-- tableau id=p115-t208 pages=115 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 01 – Financement des partis
+- **Titre** : ACTION 01 – Financement des partis
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4482,10 +4336,8 @@ ACTION 01 – Financement des partis
 | + | Réalisation |  | 64 210 439 | 64 210 439 |  | 64 203 439 | 64 203 439 |
 <!-- /tableau -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p115-t363 pages=115 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -4494,10 +4346,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p115-t528 pages=115 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -4513,10 +4363,8 @@ Le montant de l’aide publique attribuée en 2025 s’élève à 64 146 631 €
 <!-- p. 116 -->
 <!-- entete-page: 116 PLRG – RAP – Budget général / Budget annexe -->
 
-#### ACTION 02 – Organisation des élections
-
 <!-- tableau id=p116-t167 pages=116 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 02 – Organisation des élections
+- **Titre** : ACTION 02 – Organisation des élections
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4524,10 +4372,8 @@ ACTION 02 – Organisation des élections
 | + | Réalisation | 1 820 457 | 39 203 293 | 41 023 750 | 1 820 457 | 34 782 426 | 36 602 883 |
 <!-- /tableau -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p116-t322 pages=116 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -4536,10 +4382,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p116-t487 pages=116 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -4588,10 +4432,8 @@ Les paiements réalisés sur la gestion 2025, en l’absence de scrutin généra
 
 - le règlement de la mission des Nations-Unies pour la révision annuelle des listes électorales spéciales en Nouvelle-Calédonie (0,66 M€ en AE/CP).
 
-#### ACTION 03 – Commission nationale des comptes de campagne et des financements politiques
-
 <!-- tableau id=p117-t585 pages=117 -->
-ACTION 03 – Commission nationale des comptes de campagne et des financements politiques
+- **Titre** : ACTION 03 – Commission nationale des comptes de campagne et des financements politiques
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4602,10 +4444,8 @@ ACTION 03 – Commission nationale des comptes de campagne et des financements p
 <!-- p. 118 -->
 <!-- entete-page: 118 PLRG – RAP – Budget général / Budget annexe -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p118-t157 pages=118 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -4614,10 +4454,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p118-t322 pages=118 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -4779,7 +4617,7 @@ En 2025, les travaux ont été conduits conformément à la stratégie immobili�
 #### 1.1 – Taux de réussite de l'État (SGAMI et préfectures) devant les juridictions administratives et judiciaires
 
 <!-- tableau id=p125-t366 pages=125 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4821,7 +4659,7 @@ Sept pôles d’appui juridique (PAJ) ont été créés en 2017, spécialisés e
 #### 1.2 – Coût moyen de la fonction juridique du ministère de l'Intérieur
 
 <!-- tableau id=p126-t398 pages=126 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4914,7 +4752,7 @@ Le coût moyen du refus de concours de la force publique (RCFP) diminue de 3 064
 #### 2.1 – Efficience de la gestion des ressources humaines
 
 <!-- tableau id=p128-t546 pages=128 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4960,7 +4798,7 @@ La cible initialement prévue de 90 % pour 2025 a donc été atteinte. Il convie
 #### 2.2 – Efficience immobilière
 
 <!-- tableau id=p129-t539 pages=129 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5036,7 +4874,7 @@ Ratio entretien courant / SUB Comme pour l’entretien lourd, la stratégie mini
 #### 2.3 – Efficience de la fonction achat
 
 <!-- tableau id=p131-t191 pages=131 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5060,7 +4898,7 @@ Les économies d’achat 2025 consolidées s’élèvent à 59,7 M€. Le résul
 #### 3.1 – Efficience numérique
 
 <!-- tableau id=p131-t618 pages=131 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2023 Réalisation | 2024 Réalisation | 2025 Cible | 2025 Réalisation | Atteinte de la cible | 2026 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5131,10 +4969,8 @@ Le périmètre de l’indicateur a de nouveau évolué en 2025 : il porte unique
 
 ##### 2025 / PRESENTATION PAR ACTION ET TITRE DES CREDITS OUVERTS ET DES CREDITS CONSOMMES
 
-##### 2025 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p133-t244 pages=133 lignes="Prévision LFI 2025|Consommation 2025" -->
-2025 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2025 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5165,10 +5001,8 @@ Le périmètre de l’indicateur a de nouveau évolué en 2025 : il porte unique
 | Total des AE consommées 860 591 150 563 395 869 192 156 966 68 742 705 -1 300 000 |  |  |  |  |  |  | 1 683 586 690 |  |
 <!-- /tableau -->
 
-##### 2025 / CREDITS DE PAIEMENT
-
 <!-- tableau id=p133-t666 pages=133-134 lignes="Prévision LFI 2025|Consommation 2025" -->
-2025 / CREDITS DE PAIEMENT
+- **Titre** : 2025 / CREDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5204,10 +5038,8 @@ Le périmètre de l’indicateur a de nouveau évolué en 2025 : il porte unique
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
-##### 2024 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p134-t555 pages=134-135 lignes="Prévision LFI 2024|Consommation 2024" -->
-2024 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2024 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5238,10 +5070,8 @@ Le périmètre de l’indicateur a de nouveau évolué en 2025 : il porte unique
 <!-- p. 135 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 135 -->
 
-##### 2024 / CREDITS DE PAIEMENT
-
 <!-- tableau id=p135-t282 pages=135 lignes="Prévision LFI 2024|Consommation 2024" -->
-2024 / CREDITS DE PAIEMENT
+- **Titre** : 2024 / CREDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5272,10 +5102,8 @@ Le périmètre de l’indicateur a de nouveau évolué en 2025 : il porte unique
 <!-- p. 136 -->
 <!-- entete-page: 136 PLRG – RAP – Budget général / Budget annexe -->
 
-##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
-
 <!-- tableau id=p136-t152 pages=136 -->
-PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
+- **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2024 | Autorisations d'engagement › Ouvertes en 2025 | Autorisations d'engagement › Consommées* en 2025 | Crédits de paiement › Consommés* en 2024 | Crédits de paiement › Ouverts en 2025 | Crédits de paiement › Consommés* en 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5303,13 +5131,11 @@ PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 | Ouvertures et annulations* hors titre 2 |  | \+119 306 520 |  |  | -133 885 144 |  |
 | Total* | 2 393 479 799 | 1 980 390 915 | 1 683 586 690 | 1 712 902 724 | 2 057 541 098 | 2 026 329 832 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
-##### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p136-t609 pages=136 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d'engagement › Ouvertes en 2024 | Autorisations d'engagement › Prévues en LFI pour 2025 | Autorisations d'engagement › Ouvertes en 2025 | Crédits de paiement › Ouverts en 2024 | Crédits de paiement › Prévus en LFI pour 2025 | Crédits de paiement › Ouverts en 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5323,10 +5149,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS (HORS DECRET DE SERVICES VOTES)
 
-##### ARRETES DE RATTACHEMENT DE ADP
-
 <!-- tableau id=p137-t175 pages=137 -->
-ARRETES DE RATTACHEMENT DE ADP
+- **Titre** : ARRETES DE RATTACHEMENT DE ADP
 
 | Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5346,10 +5170,8 @@ ARRETES DE RATTACHEMENT DE ADP
 | Total | 949 696 | 9 241 271 | 949 696 | 9 241 271 |  |  |  |  |
 <!-- /tableau -->
 
-##### ARRETES DE RATTACHEMENT DE FDC
-
 <!-- tableau id=p137-t468 pages=137 -->
-ARRETES DE RATTACHEMENT DE FDC
+- **Titre** : ARRETES DE RATTACHEMENT DE FDC
 
 | Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5363,10 +5185,8 @@ ARRETES DE RATTACHEMENT DE FDC
 | Total | 527 490 | 24 978 919 | 527 490 | 24 978 919 |  |  |  |  |
 <!-- /tableau -->
 
-##### ARRETES DE REPORT D'AENE
-
 <!-- tableau id=p137-t679 pages=137 -->
-ARRETES DE REPORT D'AENE
+- **Titre** : ARRETES DE REPORT D'AENE
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5377,10 +5197,8 @@ ARRETES DE REPORT D'AENE
 <!-- p. 138 -->
 <!-- entete-page: 138 PLRG – RAP – Budget général / Budget annexe -->
 
-##### ARRETES DE REPORT DE FDC
-
 <!-- tableau id=p138-t136 pages=138 -->
-ARRETES DE REPORT DE FDC
+- **Titre** : ARRETES DE REPORT DE FDC
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5388,10 +5206,8 @@ ARRETES DE REPORT DE FDC
 | Total | 154 806 | 4 793 978 | 154 806 | 6 905 987 |  |  |  |  |
 <!-- /tableau -->
 
-##### DECRETS D'ANNULATION
-
 <!-- tableau id=p138-t264 pages=138 -->
-DECRETS D'ANNULATION
+- **Titre** : DECRETS D'ANNULATION
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5399,10 +5215,8 @@ DECRETS D'ANNULATION
 | Total |  |  |  |  |  | 49 784 592 |  | 67 926 152 |
 <!-- /tableau -->
 
-##### DECRETS D'ANNULATION DE FDC OU DE ADP
-
 <!-- tableau id=p138-t393 pages=138 -->
-DECRETS D'ANNULATION DE FDC OU DE ADP
+- **Titre** : DECRETS D'ANNULATION DE FDC OU DE ADP
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5411,10 +5225,8 @@ DECRETS D'ANNULATION DE FDC OU DE ADP
 | Total |  |  |  |  |  | 19 854 764 |  | 19 854 764 |
 <!-- /tableau -->
 
-##### DECRETS DE TRANSFERT
-
 <!-- tableau id=p138-t536 pages=138 -->
-DECRETS DE TRANSFERT
+- **Titre** : DECRETS DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5424,10 +5236,8 @@ DECRETS DE TRANSFERT
 | Total | 197 240 | 2 269 412 | 197 240 | 2 269 412 |  | 2 570 673 |  | 6 201 412 |
 <!-- /tableau -->
 
-##### DECRETS DE VIREMENT
-
 <!-- tableau id=p138-t691 pages=138 -->
-DECRETS DE VIREMENT
+- **Titre** : DECRETS DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5440,10 +5250,8 @@ DECRETS DE VIREMENT
 <!-- p. 139 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 139 -->
 
-##### LOI DE FINANCES DE FIN DE GESTION
-
 <!-- tableau id=p139-t136 pages=139 -->
-LOI DE FINANCES DE FIN DE GESTION
+- **Titre** : LOI DE FINANCES DE FIN DE GESTION
 
 | Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5451,10 +5259,8 @@ LOI DE FINANCES DE FIN DE GESTION
 | Total |  |  |  |  |  | 136 749 505 |  | 90 994 993 |
 <!-- /tableau -->
 
-##### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p139-t264 pages=139 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5468,10 +5274,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### Éléments transversaux au programme
 
-##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
-
 <!-- tableau id=p140-t254 pages=140 lignes="Prévision LFI|Consommation" -->
-ÉLEMENTS DE SYNTHESE DU PROGRAMME
+- **Titre** : ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5501,13 +5305,11 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | Total des crédits consommés |  | 860 591 150 | 822 995 539 | 1 683 586 690 | 860 591 150 | 1 165 738 681 | 2 026 329 832 |
 | Crédits ouverts - crédits consommés |  | \+18 918 577 | \+277 885 648 | \+296 804 226 | \+18 918 577 | \+12 292 689 | \+31 211 266 |
 
-* hors FdC et AdP pour les montants de la LFI Total des autorisations de fongibilité asymétrique délivrées au programme : 5 000 000 €.
+- **Note** : * hors FdC et AdP pour les montants de la LFI Total des autorisations de fongibilité asymétrique délivrées au programme : 5 000 000 €.
 <!-- /tableau -->
 
-##### PASSAGE DU PLF A LA LFI
-
 <!-- tableau id=p140-t720 pages=140 -->
-PASSAGE DU PLF A LA LFI
+- **Titre** : PASSAGE DU PLF A LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5807,10 +5609,8 @@ Le montant des crédits ouverts s’élève à 14 365 426 € en AE et en CP (ou
 
 - Produit des redevances domaniales versées par des tiers occupant des immeubles du ministère de l’intérieur : 9 376 € en AE et en CP.
 
-##### RESERVE DE PRECAUTION ET FONGIBILITE
-
 <!-- tableau id=p147-t624 pages=147 -->
-RESERVE DE PRECAUTION ET FONGIBILITE
+- **Titre** : RESERVE DE PRECAUTION ET FONGIBILITE
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5853,10 +5653,9 @@ Les crédits du programme 216 ont fait l’objet d’une mise en réserve régle
 
 ##### EMPLOIS ET DEPENSES DE PERSONNEL
 
-##### EMPLOIS REMUNERES PAR LE PROGRAMME
-
-<!-- tableau id=p148-t563 pages=148-149 unite="(en ETPT)" -->
-EMPLOIS REMUNERES PAR LE PROGRAMME
+<!-- tableau id=p148-t563 pages=148-149 -->
+- **Titre** : EMPLOIS REMUNERES PAR LE PROGRAMME
+- **Unité** : (en ETPT)
 
 | Catégorie d'emplois | Transferts de gestion 2024 (1) | Réalisation 2024 (2) | LFI + LFR 2025 (3) | Transferts de gestion 2025 (4) | Réalisation 2025 (5) | Écart à LFI + LFR 2025 (après transferts de gestion) (5 - (3 + 4)) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5881,7 +5680,9 @@ EMPLOIS REMUNERES PAR LE PROGRAMME
 <!-- p. 149 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 149 -->
 
-<!-- tableau id=p149-t312 pages=149 unite="(en ETPT)" -->
+<!-- tableau id=p149-t312 pages=149 -->
+- **Unité** : (en ETPT)
+
 | Catégorie d'emplois | Mesures de périmètre en LFI (6) | Mesures de transfert en LFI (7) | Corrections techniques (8) | Impact des schémas d'emplois pour 2025 (5-4)-(2-1)-(6+7+8) | dont extension en année pleine du schéma d'emplois 2024 sur 2025 | dont impact du schéma d'emplois 2025 sur 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1160 – Hauts fonctionnaires | 0,00 | \+3,00 | -5,59 | -3,36 | -7,95 | \+4,59 |
@@ -5907,10 +5708,9 @@ La consommation du plafond d’emplois est de 11 036,58 ETPT contre 11 149,49 ET
 <!-- p. 150 -->
 <!-- entete-page: 150 PLRG – RAP – Budget général / Budget annexe -->
 
-##### ÉVOLUTION DES EMPLOIS A PERIMETRE CONSTANT
-
-<!-- tableau id=p150-t165 pages=150 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS A PERIMETRE CONSTANT
+<!-- tableau id=p150-t165 pages=150 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS A PERIMETRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d'emploi | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | Mois moyen des entrées | Schéma d'emplois Réalisation | Schéma d'emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5935,10 +5735,9 @@ Les primo-recrutements comprennent les recrutements par voie de concours ainsi q
 
 ##### EFFECTIFS ET ACTIVITES DES SERVICES
 
-##### REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
-
-<!-- tableau id=p150-t636 pages=150 unite="(en ETPT)" -->
-REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+<!-- tableau id=p150-t636 pages=150 -->
+- **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
+- **Unité** : (en ETPT)
 
 | Service | Prévision LFI | Réalisation | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2025 | dont extension en année pleine du schéma d'emplois 2024 sur 2025 | dont impact du schéma d'emplois 2025 sur 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5953,7 +5752,9 @@ REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 <!-- p. 151 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 151 -->
 
-<!-- tableau id=p151-t127 pages=151 unite="(en ETP)" -->
+<!-- tableau id=p151-t127 pages=151 -->
+- **Unité** : (en ETP)
+
 | Service | Schéma d’emplois Prévision PAP | ETP au 31/12/2025 Réalisation |
 | --- | --- | --- |
 | Administration centrale | 0,00 | 4 360,94 |
@@ -5980,10 +5781,8 @@ La différence entre l’ETP au 31/12/2024 et au 31/12/2025 est de -6 ETP. Elle 
 
 Par ailleurs le programme 216 bénéficie d’emplois suivis hors schéma d’emplois au titre du fonds Sandhurst : 5 emplois supplémentaires ont été accordés en cours d’année à la DGEF par les Britanniques et un emploi au SGAMI Nord, en cours d’année, portant le volume total pour 2025 à 15 emplois pour une consommation de 9,59 ETPT. La ligne « autres » correspond aux personnels des Cultes.
 
-##### REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
-
 <!-- tableau id=p151-t507 pages=151 -->
-REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
+- **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action ou de la sous-action | Prévision LFI ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -6001,10 +5800,8 @@ La réalisation du plafond d’emplois pour les actions 09 « Sécurité et édu
 <!-- p. 152 -->
 <!-- entete-page: 152 PLRG – RAP – Budget général / Budget annexe -->
 
-##### RECENSEMENT DU NOMBRE D'APPRENTIS
-
 <!-- tableau id=p152-t151 pages=152 -->
-RECENSEMENT DU NOMBRE D'APPRENTIS
+- **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
 
 | Nombre d’apprentis pour l’année scolaire 2024-2025 | Dépenses de titre 2 Coût total chargé (en M€) | Dépenses hors titre 2 Coût total (en M€) |
 | --- | --- | --- |
@@ -6013,10 +5810,8 @@ RECENSEMENT DU NOMBRE D'APPRENTIS
 
 Pour l’année scolaire 2024-2025, le programme 216 a recruté 382 apprentis. En 2025, les apprentis ont représenté en moyenne 358 ETPT sur le programme 216.
 
-##### PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
-
 <!-- tableau id=p152-t340 pages=152 -->
-PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
+- **Titre** : PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
 
 | Catégorie | Exécution 2024 | Prévision LFI 2025 | Exécution 2025 |
 | --- | --- | --- | --- |
@@ -6042,10 +5837,9 @@ L’allocation de retour à l’emploi (ARE) a bénéficié à 312 personnes pou
 <!-- p. 153 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 153 -->
 
-##### ÉLEMENTS SALARIAUX
-
-<!-- tableau id=p153-t165 pages=153 unite="(en millions d'euros)" -->
-ÉLEMENTS SALARIAUX
+<!-- tableau id=p153-t165 pages=153 -->
+- **Titre** : ÉLEMENTS SALARIAUX
+- **Unité** : (en millions d'euros)
 
 | Principaux facteurs d'évolution de la masse salariale hors CAS Pensions |  |
 | --- | --- |
@@ -6135,10 +5929,8 @@ La ligne « Autres variations des dépenses de personnel » (8,52 M€) comptabi
 
 - la variation des autres prestations sociales (+0.19 M€).
 
-##### COUTS ENTREE-SORTIE
-
 <!-- tableau id=p154-t598 pages=154-155 -->
-COUTS ENTREE-SORTIE
+- **Titre** : COUTS ENTREE-SORTIE
 
 | Catégorie d'emplois | Coût moyen chargé HCAS › Coût d'entrée | Coût moyen chargé HCAS › Coût global | Coût moyen chargé HCAS › Coût de sortie | dont rémunérations d’activité › Coût d'entrée | dont rémunérations d’activité › Coût global | dont rémunérations d’activité › Coût de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6165,10 +5957,8 @@ Les coûts sont calculés sur la base des entrées et des sorties constatées su
 
 Les coûts d’entrée constatés sont en moyenne inférieurs aux coûts de sortie en raison de l’arrivée sur le programme de personnels de grade et d’ancienneté inférieurs à celui des personnels sortants.
 
-##### MESURES CATEGORIELLES
-
 <!-- tableau id=p155-t327 pages=155 -->
-MESURES CATEGORIELLES
+- **Titre** : MESURES CATEGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2025 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6198,10 +5988,8 @@ Dans le contexte de l’allongement des délais de passage à l’examen du perm
 
 Conformément aux engagements pris par le Ministre lors des rencontres de l’Administration territoriale de l’État (ATE), plusieurs mesures catégorielles ont été mises en œuvre fin 2025. Seule la revalorisation du CIA des assistantes de service social a pu être mise en paie en 2025 pour un montant de 1 090 €.
 
-##### ACTION SOCIALE - HORS TITRE 2
-
 <!-- tableau id=p156-t255 pages=156 -->
-ACTION SOCIALE - HORS TITRE 2
+- **Titre** : ACTION SOCIALE - HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Réalisation Titre 3 | Réalisation Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -6255,7 +6043,7 @@ La construction du RRF a été lancée en octobre 2022 et s’est achevée en d�
 ##### COUT ET DUREE DU PROJET
 
 <!-- tableau id=p158-t677 pages=158 -->
-Coût détaillé par nature (en millions d'euros)
+- **Titre** : Coût détaillé par nature (en millions d'euros)
 
 |  | 2022 et années précédentes › AE | 2022 et années précédentes › CP | 2023 Exécution › AE | 2023 Exécution › CP | 2024 Exécution › AE | 2024 Exécution › CP | 2025 Prévision › AE | 2025 Prévision › CP | 2025 Exécution › AE | 2025 Exécution › CP | 2026 Prévision PAP 2026 › AE | 2026 Prévision PAP 2026 › CP | 2027 et années suivantes › AE | 2027 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6268,7 +6056,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 159 -->
 
 <!-- tableau id=p159-t130 pages=159 -->
-Évolution du coût et de la durée
+- **Titre** : Évolution du coût et de la durée
 
 |  | Au lancement | Actualisation | Écart en % |
 | --- | --- | --- | --- |
@@ -6299,10 +6087,8 @@ Ainsi, les gains portent essentiellement sur :
 <!-- p. 160 -->
 <!-- entete-page: 160 PLRG – RAP – Budget général / Budget annexe -->
 
-##### SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p160-t171 pages=160 -->
-SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2025 |  | CP 2025 |
 | --- | --- | --- | --- |
@@ -6312,10 +6098,8 @@ SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENG
 | › AE non affectées non engagées au 31/12/2025 (E4 = E1 – E2 – E3) | 29 521 546 | dont CP consommés en 2025 sur engagements 2025 (P4) | 567 036 089 |
 <!-- /tableau -->
 
-##### RESTES A PAYER
-
 <!-- tableau id=p160-t405 pages=160 -->
-RESTES A PAYER
+- **Titre** : RESTES A PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6346,10 +6130,8 @@ Ils portent pour l’essentiel sur l’activité numérique pour 166,4 M€ et s
 
 ### Justification par action
 
-#### ACTION 01 – État-major et services centraux
-
 <!-- tableau id=p162-t208 pages=162 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 01 – État-major et services centraux
+- **Titre** : ACTION 01 – État-major et services centraux
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6359,10 +6141,8 @@ ACTION 01 – État-major et services centraux
 
 Les dépenses de titre 2 sur l’action 01 « État-major et services centraux » regroupent l’ensemble des dépenses de personnels portés par le programme 216, à l’exception des effectifs de la direction générale des étrangers en France (DGEF), imputés sur l’action 08 et ceux de la délégation à la sécurité routière (DSR), sur l’action 09.
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p162-t401 pages=162 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -6371,10 +6151,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p162-t566 pages=162-163 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -6424,10 +6202,8 @@ Le montant des dépenses d’intervention relevant du titre 6 s’élève à 0,5
 
 Les dépenses de l’action 1 sont inférieures de 1,86 M€ en AE et 3,25 M€ en CP par rapport à la LFI. Cet écart s’explique notamment par le décret d’annulation du 25 avril 2025 et la nécessité de redéployer des crédits sur d’autres dépenses en tension sur le programme.
 
-#### ACTION 03 – Numérique
-
 <!-- tableau id=p163-t680 pages=163 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 03 – Numérique
+- **Titre** : ACTION 03 – Numérique
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6440,10 +6216,8 @@ Les crédits inscrits à l’action 03 du programme « Conduite et pilotage des 
 <!-- p. 164 -->
 <!-- entete-page: 164 PLRG – RAP – Budget général / Budget annexe -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p164-t274 pages=164 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -6452,10 +6226,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p164-t439 pages=164 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -6494,10 +6266,8 @@ Les autres postes de dépenses significatives ont été les suivants :
 
 - l’innovation, soutien et pilotage : 28,2 M€ en AE et 22,5 M€ en CP. Ces crédits ont notamment permis de financer le développement d’outils d’intelligence artificielle, dont le projet MirAI (6,8 M€ en AE et 4,6 M€ en CP).
 
-#### ACTION 04 – Action sociale et formation
-
 <!-- tableau id=p165-t643 pages=165 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 04 – Action sociale et formation
+- **Titre** : ACTION 04 – Action sociale et formation
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6508,10 +6278,8 @@ ACTION 04 – Action sociale et formation
 <!-- p. 166 -->
 <!-- entete-page: 166 PLRG – RAP – Budget général / Budget annexe -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p166-t157 pages=166 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -6520,10 +6288,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p166-t322 pages=166 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -6547,10 +6313,8 @@ Les dépenses de l’action 4 « Action sociale et formation », soit 94,92 M€
 <!-- p. 167 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 167 -->
 
-##### Dépenses de formation, concours et promotion professionnelle (6,4 M€ en AE et 6,7 M€ en CP)
-
 <!-- tableau id=p167-t154 pages=167 -->
-Dépenses de formation, concours et promotion professionnelle (6,4 M€ en AE et 6,7 M€ en CP)
+- **Titre** : Dépenses de formation, concours et promotion professionnelle (6,4 M€ en AE et 6,7 M€ en CP)
 
 |  | Inducteur de coût | Nombre (1) | Coût unitaire (2) | Observations | Montant (en CP en €) (3) = (1) x (2) |
 | --- | --- | --- | --- | --- | --- |
@@ -6631,10 +6395,8 @@ En ce qui concerne les missions transversales, notamment la communication et les
 <!-- p. 170 -->
 <!-- entete-page: 170 PLRG – RAP – Budget général / Budget annexe -->
 
-#### ACTION 05 – Affaires immobilières
-
 <!-- tableau id=p170-t167 pages=170 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 05 – Affaires immobilières
+- **Titre** : ACTION 05 – Affaires immobilières
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6642,10 +6404,8 @@ ACTION 05 – Affaires immobilières
 | + | Réalisation |  | 167 933 158 | 167 933 158 |  | 548 373 850 | 548 373 850 |
 <!-- /tableau -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p170-t322 pages=170 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -6654,10 +6414,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p170-t487 pages=170 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -6699,10 +6457,8 @@ L’écart entre la LFI 2025 et les crédits exécutés s’explique principalem
 
 - les dépenses d’investissements immobiliers et principalement du site unique de la DGSI qui s’est exécuté en 2025 à hauteur de 12,9 M€ en AE et 68,3 M€ en CP. Au regard des prévisions inscrites au PAP 2025 (soit 49,3 M€ d’AE et 139,4 M€ en CP), ces montants correspondent à une sous-consommation de -36,4 M€ en AE et -71,07 M€ en CP. Les prévisions financières initiales du groupement titulaire du MPGS, à l’origine des 139,4 M€ au PLF 2025, se sont en effet avérées non alignées avec le calendrier effectif des travaux. Ces sous-consommations des dépenses immobilières ont permis d’assurer à la fois le financement du décret d’annulation en 2025 et des annulations en LFG 2025.
 
-#### ACTION 06 – Affaires juridiques et contentieuses
-
 <!-- tableau id=p171-t611 pages=171 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 06 – Affaires juridiques et contentieuses
+- **Titre** : ACTION 06 – Affaires juridiques et contentieuses
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6713,10 +6469,8 @@ ACTION 06 – Affaires juridiques et contentieuses
 <!-- p. 172 -->
 <!-- entete-page: 172 PLRG – RAP – Budget général / Budget annexe -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p172-t157 pages=172 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -6725,10 +6479,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p172-t322 pages=172 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -6790,10 +6542,8 @@ Les dépenses exécutées en 2025 au titre de la protection fonctionnelle s’é
 
 Depuis le 1er janvier 2025, la compétence d’attribution de la protection fonctionnelle à l’ensemble des agents de la police nationale, qui relevait de la direction des libertés publiques et des affaires juridiques (DLPAJ), a été transférée à la direction générale de la police nationale (DGPN), avec les crédits correspondants, y compris ceux nécessaires au remboursement du fonds de garantie des victimes des actes de terrorisme et d’autres infractions (FGTI) subrogé dans les droits des agents indemnisés. La direction générale de la gendarmerie nationale (DGGN) assurant déjà la protection fonctionnelle de ses personnels, les crédits afférents lui ont également été rattachés en LFI 2025. L’action 6 du programme 216 conserve toutefois le financement de la protection fonctionnelle des personnels qui ne relèvent pas de la compétence de la DGPN et de la DGGN, principalement les personnels administratifs et techniques relevant du secrétariat général.
 
-#### ACTION 07 – Cultes et laïcité
-
 <!-- tableau id=p174-t530 pages=174 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 07 – Cultes et laïcité
+- **Titre** : ACTION 07 – Cultes et laïcité
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6801,10 +6551,8 @@ ACTION 07 – Cultes et laïcité
 | + | Réalisation |  | 1 916 218 | 1 916 218 |  | 1 937 659 | 1 937 659 |
 <!-- /tableau -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p174-t684 pages=174 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -6816,10 +6564,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- p. 175 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 175 -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p175-t157 pages=175 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -6840,10 +6586,8 @@ La sous-exécution constatée s’explique essentiellement par le moratoire sur 
 
 S’agissant des actions en faveur de la laïcité, 427,1 k€ ont été consommés en AE et 430,9 k€ en CP. Ces crédits ont notamment permis de financer des diplômes universitaires, des actions de promotion de la laïcité, en particulier dans le cadre du 120e anniversaire de la loi du 9 décembre 1905, la reconduction de travaux d’études relatifs à la laïcité ainsi que la formation de référents laïcité. Le financement du prix de la laïcité de la République a été reporté sur l’exercice 2026.
 
-#### ACTION 08 – Immigration, asile et intégration
-
 <!-- tableau id=p175-t712 pages=175 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 08 – Immigration, asile et intégration
+- **Titre** : ACTION 08 – Immigration, asile et intégration
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6856,10 +6600,8 @@ ACTION 08 – Immigration, asile et intégration
 
 L’action 08 « Immigration, asile et intégration » regroupe les effectifs et la masse salariale de la direction générale des étrangers en France (DGEF).
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p176-t210 pages=176 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -6868,10 +6610,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p176-t375 pages=176 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -6882,10 +6622,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Total | 45 104 411 | 40 866 832 | 45 104 411 | 40 866 832 |
 <!-- /tableau -->
 
-#### ACTION 09 – Sécurité et éducation routières
-
 <!-- tableau id=p176-t602 pages=176 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 09 – Sécurité et éducation routières
+- **Titre** : ACTION 09 – Sécurité et éducation routières
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6898,10 +6636,8 @@ L’action 09 « Sécurité et éducation routières » regroupe notamment les e
 <!-- p. 177 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 177 -->
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p177-t157 pages=177 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -6910,10 +6646,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p177-t322 pages=177 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -6924,10 +6658,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Total | 131 987 750 | 138 029 513 | 131 987 750 | 138 029 513 |
 <!-- /tableau -->
 
-#### ACTION 10 – Fonds interministériel de prévention de la délinquance
-
 <!-- tableau id=p177-t549 pages=177 -->
-ACTION 10 – Fonds interministériel de prévention de la délinquance
+- **Titre** : ACTION 10 – Fonds interministériel de prévention de la délinquance
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6950,10 +6682,8 @@ Plusieurs éléments permettent d’expliquer le niveau de consommation des cré
 
 - la période de gestion en services votés début 2025 et la publication tardive de la circulaire FIPD a conduit les services déconcentrés à adopter une gestion très prudente de leurs crédits, arrêtant le plus tôt possible leur programmation et privilégiant le paiement et la fiabilisation de leurs restes à payer.
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p178-t300 pages=178 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -6962,10 +6692,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p178-t466 pages=178 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -7009,10 +6737,8 @@ Parmi ces dépenses d’intervention relatives à la prévention de la radicalis
 
 3,7 M€ en AE et 4,9 M€ en CP ont été exécutés sur ce programme pour 4,6 M€ en AE et CP de crédits ouverts en LFI 2025.
 
-#### ACTION 11 – Equipements de vidéo-protection et de surveillance électronique du ministère de l'intérieur, des collectivités et des acteurs privés
-
 <!-- tableau id=p179-t718 pages=179 -->
-ACTION 11 – Equipements de vidéo-protection et de surveillance électronique du ministère de l'intérieur, des collectivités et des acteurs privés
+- **Titre** : ACTION 11 – Equipements de vidéo-protection et de surveillance électronique du ministère de l'intérieur, des collectivités et des acteurs privés
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7033,10 +6759,8 @@ Les crédits de paiement ont également été abondés à deux reprises pour cou
 
 Au final, l’exécution des crédits de l’action 11 s’est élevée à 22,5 M€ en AE et 22,57 M€ en CP.
 
-##### CONTRIBUTION AU PLAN DE RELANCE
-
 <!-- tableau id=p180-t471 pages=180 -->
-CONTRIBUTION AU PLAN DE RELANCE
+- **Titre** : CONTRIBUTION AU PLAN DE RELANCE
 
 | Volets du plan de relance | Autorisations d'engagement › Prévision | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -7045,10 +6769,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 | Cohésion sociale et territoriale | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-##### ÉLEMENTS DE LA DEPENSE PAR NATURE
-
 <!-- tableau id=p180-t636 pages=180 -->
-ÉLEMENTS DE LA DEPENSE PAR NATURE
+- **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -7079,10 +6801,8 @@ CONTRIBUTION AU PLAN DE RELANCE
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
-
 <!-- tableau id=p182-t199 pages=182 -->
-RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
+- **Titre** : RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
 | Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7119,9 +6839,9 @@ RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 | Total des subventions pour charges de service public | 37 039 879 | 36 984 610 | 33 888 521 | 33 888 521 | 35 942 209 | 35 918 662 |
 | Total des transferts | 125 413 | 119 363 |  |  | 91 700 | 114 613 |
 | Total des subventions d'investissement | 38 507 252 | 37 207 252 | 49 787 597 | 49 787 597 | 41 701 279 | 43 001 279 |
-<!-- /tableau -->
 
-Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025, leur réalisation 2024 est sans objet. 1/ Le CNAPS bénéficie d’une subvention pour charges de service public (SCSP) de 18 016 777 € et d’une subvention pour charges d’investissement (SCI) d’un montant de 300 000 €. Ces subventions sont versées par le programme 216. En 2025, compte tenu des taux de mise en réserve appliqués aux crédits de personnel (0,5 %) et de fonctionnement (5,5 %), la réserve de précaution s’est élevée à 310 502 € soit une dotation nette pour charges de service public de 17 706 275 €. S’agissant de la SCI, et compte tenu du taux de mise en réserve applicable (5,5 %), la réserve de précaution s’est élevée à 16 500 €, soit une dotation nette de 283 500 €.
+- **Note** : les subventions d'investissement sont introduites par la LOLF au PAP 2025, leur réalisation 2024 est sans objet. 1/ Le CNAPS bénéficie d’une subvention pour charges de service public (SCSP) de 18 016 777 € et d’une subvention pour charges d’investissement (SCI) d’un montant de 300 000 €. Ces subventions sont versées par le programme 216. En 2025, compte tenu des taux de mise en réserve appliqués aux crédits de personnel (0,5 %) et de fonctionnement (5,5 %), la réserve de précaution s’est élevée à 310 502 € soit une dotation nette pour charges de service public de 17 706 275 €. S’agissant de la SCI, et compte tenu du taux de mise en réserve applicable (5,5 %), la réserve de précaution s’est élevée à 16 500 €, soit une dotation nette de 283 500 €.
+<!-- /tableau -->
 
 <!-- p. 183 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 183 -->
@@ -7151,10 +6871,8 @@ Au final, l’ACMOSS a reçu du P216 un montant de subvention de 55 818 791 € 
 
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
-
 <!-- tableau id=p184-t180 pages=184 lignes="Réalisation 2024|Prévision 2025|Réalisation 2025" -->
-EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
 | Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7168,15 +6886,13 @@ EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 | + | Prévision 2025 | 0 | 293 | 5 | 0 | 5 | 0 |
 | + | Réalisation 2025 | 0 | 264 | 3 | 0 | 3 | 0 |
 
-* Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025 En 2025, le plafond d’emplois du CNAPS est ramené à 217 ETPT contre 226 en 2024. L’établissement a restitué 5 ETPT qui lui avaient été alloués pour anticiper le surcroit d’activité lié aux grands évènements sportifs et notamment les Jeux olympiques et paralympiques de 2024.
+- **Note** : * Les emplois sous plafond 2025 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2025 ou, le cas échéant, en lois de finances rectificatives 2025 En 2025, le plafond d’emplois du CNAPS est ramené à 217 ETPT contre 226 en 2024. L’établissement a restitué 5 ETPT qui lui avaient été alloués pour anticiper le surcroit d’activité lié aux grands évènements sportifs et notamment les Jeux olympiques et paralympiques de 2024.
 <!-- /tableau -->
 
 L’exécution du plafond d’emplois du CNAPS pour 2025 est de 213 ETPT. Le plafond n’a pu être saturé en raison de la vacance de postes au sein du CNAPS, de la période de services votés qui a induit un allongement des délais de recrutement ainsi que des conditions de rémunération peu attractives et de l’ expérimentation avec le SNEAS. En ce qui concerne l’ACMOSS, son plafond d’emplois est de 76 ETPT en LFI 2025 pour une exécution de 51 ETPT, traduisant les difficultés à recruter pour l’agence, qui d’une part est récente et donc manque de visibilité sur le marché, et d’autre part recherche des compétences dans le domaine numérique (ingénieurs télécoms notamment) particulièrement recherchées dans un segment du marché de l’emploi très concurrentiel et affichant des niveaux de rémunération sur lequel le secteur public peine à se positionner.
 
-##### SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
-
 <!-- tableau id=p184-t550 pages=184 -->
-SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
+- **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
 
 |  | Prévision ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -7239,10 +6955,9 @@ La composition de la commission d’expertise (CE) a aussi été renouvelée pui
 
 La liste des membres du conseil de discipline a également fait l’objet d’un arrêté. Enfin, le contrat d’objectifs et de performance (COP) pour la période 2023-2026 s’articule autour des grandes missions de l’établissement et fixe des indicateurs destinés à apprécier la performance de celui-ci.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p186-t611 pages=186 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p186-t611 pages=186 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7250,9 +6965,9 @@ FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 | › Subventions pour charges de service public | 17 245 | 17 245 | 18 017 | 18 017 | 18 158 | 18 158 |
 | › Subventions d'investissement | 2 384 | 2 384 | 300 | 300 | 984 | 984 |
 | Total | 19 629 | 19 629 | 18 317 | 18 317 | 19 142 | 19 142 |
-<!-- /tableau -->
 
-Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet. Le CNAPS bénéficie d’une subvention pour charges de service public (SCSP) de 18 M€ et d’une subvention pour charges d’investissement (SCI) d’un montant de 0,3 M€. Ces subventions sont versées par le programme 216. En 2025, compte tenu des taux de mise en réserve appliqués aux crédits de personnel (0,5 %) et de fonctionnement (5,5 %), la réserve de précaution s’est élevée à 310 502 € soit une dotation nette pour charges de service public de
+- **Note** : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet. Le CNAPS bénéficie d’une subvention pour charges de service public (SCSP) de 18 M€ et d’une subvention pour charges d’investissement (SCI) d’un montant de 0,3 M€. Ces subventions sont versées par le programme 216. En 2025, compte tenu des taux de mise en réserve appliqués aux crédits de personnel (0,5 %) et de fonctionnement (5,5 %), la réserve de précaution s’est élevée à 310 502 € soit une dotation nette pour charges de service public de
+<!-- /tableau -->
 
 <!-- p. 187 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 187 -->
@@ -7278,10 +6993,9 @@ Au total, le CNAPS a donc perçu en 2025 une SCSP de 18 158 275 € et une SCI d
 
 Avertissement Le compte financier de l’opérateur n’a pas pu être voté par son Conseil d’Administration avant la date de rédaction du présent RAP. Les données sont donc provisoires. Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-##### COMPTE DE RESULTAT
-
-<!-- tableau id=p188-t229 pages=188 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p188-t229 pages=188 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2025 | Compte financier 2025 * | Produits | Budget initial 2025 | Compte financier 2025 * |
 | --- | --- | --- | --- | --- | --- |
@@ -7298,13 +7012,12 @@ COMPTE DE RESULTAT
 | Résultat : bénéfice |  | 250 | Résultat : perte | 1 858 |  |
 | Total : équilibre du CR | 19 656 | 18 795 | Total : équilibre du CR | 19 656 | 18 795 |
 
-* Soumis à l'approbation du conseil d'administration
+- **Note** : * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p188-t514 pages=188 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p188-t514 pages=188 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2025 | Compte financier 2025 * | Ressources | Budget initial 2025 | Compte financier 2025 * |
 | --- | --- | --- | --- | --- | --- |
@@ -7316,16 +7029,15 @@ COMPTE DE RESULTAT
 | Total des emplois Augmentation du fonds de roulement | 3 949 | 1 981 | Total des ressources | 282 | 1 653 |
 |  |  |  | Diminution du fonds de roulement | 3 667 | 328 |
 
-* Soumis à l'approbation du conseil d'administration Le fonds de roulement s’établit à 7,33 M€ en 2025 en raison du versement d’une subvention complémentaire en gestion pour couvrir les dépenses liées à la refonte du système d’information du CNAPS et du décalage de certaines dépenses de fonctionnement.
+- **Note** : * Soumis à l'approbation du conseil d'administration Le fonds de roulement s’établit à 7,33 M€ en 2025 en raison du versement d’une subvention complémentaire en gestion pour couvrir les dépenses liées à la refonte du système d’information du CNAPS et du décalage de certaines dépenses de fonctionnement.
 <!-- /tableau -->
 
 <!-- p. 189 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 189 -->
 
-##### TRESORERIE
-
-<!-- tableau id=p189-t151 pages=189 unite="(en milliers d'euros)" -->
-TRESORERIE
+<!-- tableau id=p189-t151 pages=189 -->
+- **Titre** : TRESORERIE
+- **Unité** : (en milliers d'euros)
 
 | Compte financier 2024 | Budget initial 2025 | Compte financier 2025 |
 | --- | --- | --- |
@@ -7334,10 +7046,9 @@ TRESORERIE
 
 Le niveau de trésorerie du CNAPS au 31 décembre 2025 résulte principalement de l’attribution en gestion d’une subvention complémentaire : 1 152 000 € destinés à la refonte du système d’information de l’établissement sur l’exercice 2026. Par conséquent, le BI 2026 prévoit un retour du montant de trésorerie du CNAPS au 31 décembre 2026 à 4 262 837 €, correspondant à 82 jours de fonctionnement.
 
-##### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p189-t322 pages=189 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p189-t322 pages=189 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2025 › AE | Budget initial 2025 › CP | Compte financier 2025 * › AE | Compte financier 2025 * › CP |
 | --- | --- | --- | --- | --- |
@@ -7348,10 +7059,12 @@ AUTORISATIONS BUDGETAIRES
 | Total des dépenses AE (A) CP (B) | 20 474 | 21 747 | 18 417 | 19 185 |
 | dont contributions employeur au CAS pensions | 1 800 | 1 800 | 1 549 | 1 549 |
 
-* Soumis à l'approbation du conseil d'administration
+- **Note** : * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
 
-<!-- tableau id=p189-t483 pages=189 unite="(en milliers d'euros)" -->
+<!-- tableau id=p189-t483 pages=189 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial › 2025 | Compte financier › 2025 * |
 | --- | --- | --- |
 | Recettes globalisées | 18 080 | 19 209 |
@@ -7370,16 +7083,15 @@ AUTORISATIONS BUDGETAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 0 | 24 |
 | Solde budgétaire (déficit) (D2 = B – C) | 3 667 | 0 |
 
-* Soumis à l'approbation du conseil d'administration
+- **Note** : * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
 
 <!-- p. 190 -->
 <!-- entete-page: 190 PLRG – RAP – Budget général / Budget annexe -->
 
-##### DEPENSES PAR DESTINATION
-
-<!-- tableau id=p190-t151 pages=190 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DEPENSES PAR DESTINATION
+<!-- tableau id=p190-t151 pages=190 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DEPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7394,13 +7106,12 @@ DEPENSES PAR DESTINATION
 | Total | Budget initial | 14 200 | 3 900 | 4 600 | 0 | 0 | 2 374 | 2 947 | 20 474 | 21 747 |
 | + | Compte financier * | 13 449 | 3 050 | 3 756 | 0 | 0 | 1 919 | 1 981 | 18 417 | 19 185 |
 
-* Soumis à l'approbation du conseil d'administration
+- **Note** : * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p190-t387 pages=190 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p190-t387 pages=190 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2025 | Compte financier 2025 * |
 | --- | --- | --- |
@@ -7414,10 +7125,12 @@ DEPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 0 | 23 |
 | Total des besoins | 3 667 | 35 |
 
-* Soumis à l'approbation du conseil d'administration
+- **Note** : * Soumis à l'approbation du conseil d'administration
 <!-- /tableau -->
 
-<!-- tableau id=p190-t580 pages=190 unite="(en milliers d'euros)" -->
+<!-- tableau id=p190-t580 pages=190 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2025 | Compte financier 2025 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 24 |
@@ -7430,7 +7143,7 @@ DEPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 3 667 | 0 |
 | Total des financements | 3 667 | 35 |
 
-* Soumis à l'approbation du conseil d'administration Le compte financier 2025 présente un solde budgétaire excédentaire de 24 186 € avec un budget exécuté en dépenses à 96 % des prévisions en AE et en CP.
+- **Note** : * Soumis à l'approbation du conseil d'administration Le compte financier 2025 présente un solde budgétaire excédentaire de 24 186 € avec un budget exécuté en dépenses à 96 % des prévisions en AE et en CP.
 <!-- /tableau -->
 
 <!-- p. 191 -->
@@ -7440,10 +7153,8 @@ Les dépenses de personnel sont inférieures à ce qui avait été anticipé au 
 
 Enfin, en investissement, la baisse des AE s’explique essentiellement par une révision à la baisse du besoin de financement de DRACAR Ultimate. La sous-consommation en CP résulte du décalage de certaines dépenses informatiques (DRACAR et logiciel RH).
 
-##### CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
-
 <!-- tableau id=p191-t446 pages=191 -->
-CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
 
 |  | Réalisation 2024 (1) | Prévision 2025 (2) | Réalisation 2025 |
 | --- | --- | --- | --- |
@@ -7521,10 +7232,9 @@ En 2025, l’activité de l’ACMOSS s’est focalisée prioritairement sur la m
 
 - l’adoption de la stratégie pluriannuelle de l’agence à travers le vote par le conseil d’administration du contrat d’objectifs et de performance 2026-2030.
 
-##### FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p193-t452 pages=193 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p193-t452 pages=193 -->
+- **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7532,9 +7242,9 @@ FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 | › Subventions pour charges de service public | 18 923 | 18 923 | 15 872 | 15 872 | 15 098 | 15 098 |
 | › Subventions d'investissement | 32 824 | 32 824 | 49 488 | 49 488 | 40 718 | 40 718 |
 | Total | 51 747 | 51 747 | 65 359 | 65 359 | 55 816 | 55 816 |
-<!-- /tableau -->
 
-Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet. L’ACMOSS bénéficie depuis sa création le 31 mars 2023 d’un financement du ministère de l’intérieur (programme 216, BOP numérique). Il a vocation à se maintenir durant la phase de développement du programme RRF et jusqu’à l’atteinte de la cible d’abonnés assurant un financement de l’agence uniquement par les utilisateurs du service.
+- **Note** : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet. L’ACMOSS bénéficie depuis sa création le 31 mars 2023 d’un financement du ministère de l’intérieur (programme 216, BOP numérique). Il a vocation à se maintenir durant la phase de développement du programme RRF et jusqu’à l’atteinte de la cible d’abonnés assurant un financement de l’agence uniquement par les utilisateurs du service.
+<!-- /tableau -->
 
 L’ACMOSS bénéficie d’une subvention pour charges de service public (SCSP) de 15 871 744 € et d’une subvention pour charges d’investissement (SCI) d’un montant de 49 487 597 €. Ces subventions sont versées par le programme 216. En 2025, compte tenu des taux de mise en réserve appliqués aux crédits de personnel (0,5 %) et de fonctionnement (5,5 %), la réserve de précaution s’est élevée à 773 732 € soit une dotation nette pour charges de service public de 15 098 012 €. S’agissant de la SCI, et compte tenu du taux de mise en réserve applicable (5,5 %), la réserve de précaution s’est élevée à 2 721 818 €, soit une dotation nette de 46 765 779 €.
 
@@ -7555,10 +7265,9 @@ En 2025, les montants de SCSP et SCI ont été moindres que prévus. En LFI, l�
 
 Avertissement Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-##### COMPTE DE RESULTAT
-
-<!-- tableau id=p194-t360 pages=194 unite="(en milliers d'euros)" -->
-COMPTE DE RESULTAT
+<!-- tableau id=p194-t360 pages=194 -->
+- **Titre** : COMPTE DE RESULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2025 | Compte financier 2025 * | Produits | Budget initial 2025 | Compte financier 2025 * |
 | --- | --- | --- | --- | --- | --- |
@@ -7574,16 +7283,15 @@ COMPTE DE RESULTAT
 | Résultat : bénéfice |  |  | Résultat : perte | 12 233 | 20 727 |
 | Total : équilibre du CR | 58 588 | 36 206 | Total : équilibre du CR | 58 588 | 36 206 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 195 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 195 -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p195-t141 pages=195 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p195-t141 pages=195 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2025 | Compte financier 2025 * | Ressources | Budget initial 2025 | Compte financier 2025 * |
 | --- | --- | --- | --- | --- | --- |
@@ -7595,13 +7303,12 @@ COMPTE DE RESULTAT
 | Total des emplois Augmentation du fonds de roulement | 64 669 | 61 211 | Total des ressources | 46 518 | 40 718 |
 |  |  |  | Diminution du fonds de roulement | 18 151 | 20 493 |
 
-* Voté L’exécution du budget 2025, fait apparaître un résultat déficitaire de 20 726 885 €. Ce résultat a généré une insuffisance d’autofinancement (CAF) qui s’élève à -16 369 723 € après comptabilisation des dotations et reprises sur amortissements, et des provisions. Par conséquent, la diminution du fond roulement s’élève à – 20 492 973 €.
+- **Note** : * Voté L’exécution du budget 2025, fait apparaître un résultat déficitaire de 20 726 885 €. Ce résultat a généré une insuffisance d’autofinancement (CAF) qui s’élève à -16 369 723 € après comptabilisation des dotations et reprises sur amortissements, et des provisions. Par conséquent, la diminution du fond roulement s’élève à – 20 492 973 €.
 <!-- /tableau -->
 
-##### TRESORERIE
-
-<!-- tableau id=p195-t410 pages=195 unite="(en milliers d'euros)" -->
-TRESORERIE
+<!-- tableau id=p195-t410 pages=195 -->
+- **Titre** : TRESORERIE
+- **Unité** : (en milliers d'euros)
 
 | Compte financier 2024 | Budget initial 2025 | Compte financier 2025 |
 | --- | --- | --- |
@@ -7617,10 +7324,9 @@ Le niveau de trésorerie observé résulte ainsi du décalage temporel des paiem
 <!-- p. 196 -->
 <!-- entete-page: 196 PLRG – RAP – Budget général / Budget annexe -->
 
-##### AUTORISATIONS BUDGETAIRES
-
-<!-- tableau id=p196-t154 pages=196 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGETAIRES
+<!-- tableau id=p196-t154 pages=196 -->
+- **Titre** : AUTORISATIONS BUDGETAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2025 › AE | Budget initial 2025 › CP | Compte financier 2025 * › AE | Compte financier 2025 * › CP |
 | --- | --- | --- | --- | --- |
@@ -7631,10 +7337,12 @@ AUTORISATIONS BUDGETAIRES
 | Total des dépenses AE (A) CP (B) | 98 750 | 111 024 | 80 698 | 74 523 |
 | dont contributions employeur au CAS pensions | 718 | 718 | 456 | 456 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p196-t315 pages=196 unite="(en milliers d'euros)" -->
+<!-- tableau id=p196-t315 pages=196 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial › 2025 | Compte financier › 2025 * |
 | --- | --- | --- |
 | Recettes globalisées | 92 873 | 64 118 |
@@ -7653,13 +7361,12 @@ AUTORISATIONS BUDGETAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 0 | 0 |
 | Solde budgétaire (déficit) (D2 = B – C) | 18 151 | 10 404 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-##### DEPENSES PAR DESTINATION
-
-<!-- tableau id=p196-t595 pages=196 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DEPENSES PAR DESTINATION
+<!-- tableau id=p196-t595 pages=196 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DEPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7676,16 +7383,15 @@ DEPENSES PAR DESTINATION
 | Total | Budget initial | 7 325 | 63 822 | 51 263 | 0 | 0 | 27 603 | 52 436 | 98 750 | 111 024 |
 | + | Compte financier * | 4 895 | 49 504 | 27 138 | 0 | 0 | 26 299 | 42 490 | 80 698 | 74 523 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 197 -->
 <!-- entete-page: PLRG – RAP – Budget général / Budget annexe 197 -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p197-t151 pages=197 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p197-t151 pages=197 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2025 | Compte financier 2025 * |
 | --- | --- | --- |
@@ -7699,10 +7405,12 @@ DEPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 0 | 0 |
 | Total des besoins | 18 151 | 10 822 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p197-t344 pages=197 unite="(en milliers d'euros)" -->
+<!-- tableau id=p197-t344 pages=197 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2025 | Compte financier 2025 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 0 |
@@ -7715,7 +7423,7 @@ DEPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 18 151 | 10 427 |
 | Total des financements | 18 151 | 10 822 |
 
-* Voté Le compte financier 2025 comprend une exécution de 80,7 M€ en AE et 74,5 M€ en CP. Ces niveaux sont très inférieurs à ceux du budget initial mais trouvent leur justification dans le décalage du calendrier opérationnel du programme RRF. Alors que les hypothèses initiales reposaient sur un déploiement auprès de plus de 100 000 abonnés sur l’année 2025, le calendrier de validation du bon fonctionnement du service, prérequis indispensable au lancement du déploiement, s’est prolongé afin que les titulaires respectent leurs engagements contractuels. Il en résulte de moindres dépenses pour équiper les utilisateurs en matériels et licences et de manière corrélative moins de recettes propres puisque seuls 3 400 abonnés étaient raccordés au service en décembre 2025. Ces abonnés ont représenté près de 300 k€ de recettes propres, l’essentiel de celles-ci provenant d’avances de recettes contractualisées avec des services éligibles au mécanisme des « subventions d’équipements ».
+- **Note** : * Voté Le compte financier 2025 comprend une exécution de 80,7 M€ en AE et 74,5 M€ en CP. Ces niveaux sont très inférieurs à ceux du budget initial mais trouvent leur justification dans le décalage du calendrier opérationnel du programme RRF. Alors que les hypothèses initiales reposaient sur un déploiement auprès de plus de 100 000 abonnés sur l’année 2025, le calendrier de validation du bon fonctionnement du service, prérequis indispensable au lancement du déploiement, s’est prolongé afin que les titulaires respectent leurs engagements contractuels. Il en résulte de moindres dépenses pour équiper les utilisateurs en matériels et licences et de manière corrélative moins de recettes propres puisque seuls 3 400 abonnés étaient raccordés au service en décembre 2025. Ces abonnés ont représenté près de 300 k€ de recettes propres, l’essentiel de celles-ci provenant d’avances de recettes contractualisées avec des services éligibles au mécanisme des « subventions d’équipements ».
 <!-- /tableau -->
 
 Cette révision d’hypothèses avait toutefois été incluse dans un budget rectificatif de fin d’année.
@@ -7727,10 +7435,8 @@ Ce déficit est couvert par un prélèvement de la trésorerie, sans incidence s
 <!-- p. 198 -->
 <!-- entete-page: 198 PLRG – RAP – Budget général / Budget annexe -->
 
-##### CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
-
 <!-- tableau id=p198-t151 pages=198 -->
-CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
 
 |  | Réalisation 2024 (1) | Prévision 2025 (2) | Réalisation 2025 |
 | --- | --- | --- | --- |

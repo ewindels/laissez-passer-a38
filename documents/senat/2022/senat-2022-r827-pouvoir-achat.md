@@ -244,10 +244,8 @@ En pratique, cette prime concerne environ 5 millions d’employés chaque année
 
 ### Distribution des primes exceptionnelles de pouvoir d’achat
 
-### entre 2019 et 2022
-
 <!-- tableau id=p011-t384 pages=11 -->
-entre 2019 et 2022
+- **Titre** : entre 2019 et 2022
 
 | Année | Montant de PEPA versé | Nombre d’établissements ayant versé une PEPA | Nombre de bénéficiaires d’une PEPA | Montant moyen de PEPA par bénéficiaire |
 | --- | --- | --- | --- | --- |
@@ -255,9 +253,9 @@ entre 2019 et 2022
 | 2020 | 3,21 Mds euros | 585 806 | 5 214 619 | 616 euros |
 | 2021 / 2022 | 2,83 Mds euros | 577 527 | 5 184 752 | 545 euros |
 | Total | 8,30 Mds euros | - | - | 542 euros |
-<!-- /tableau -->
 
-Source : Étude d’impact
+- **Source** : Étude d’impact
+<!-- /tableau -->
 
 L’article 1er propose de créer une nouvelle prime, dans la lignée des précédentes PEPA mais renommée « prime de partage de la valeur », avec trois principales innovations :
 
@@ -494,7 +492,7 @@ Depuis leur création en 2019, les différentes primes exceptionnelles de pouvoi
 <!-- entete-page: - 24 - -->
 
 <!-- tableau id=p024-t119 pages=24 -->
-Distribution des primes exceptionnelles de pouvoir d’achat entre 2019 et 2022
+- **Titre** : Distribution des primes exceptionnelles de pouvoir d’achat entre 2019 et 2022
 
 | Année | Montant de PEPA versé | Nombre d’établissements ayant versé une PEPA | Nombre de bénéficiaires d’une PEPA | Montant moyen de PEPA par bénéficiaire |
 | --- | --- | --- | --- | --- |
@@ -502,9 +500,9 @@ Distribution des primes exceptionnelles de pouvoir d’achat entre 2019 et 2022
 | 2020 | 3,21 Mds euros | 585 806 | 5 214 619 | 616 euros |
 | 2021 / 2022 | 2,83 Mds euros | 577 527 | 5 184 752 | 545 euros |
 | Total | 8,30 Mds euros | - | - | 542 euros |
-<!-- /tableau -->
 
-Source : étude d’impact du présent projet de loi
+- **Source** : étude d’impact du présent projet de loi
+<!-- /tableau -->
 
 Malgré quelques évolutions, on relève une relative régularité du dispositif, qui concerne chaque année quelque 5 millions de bénéficiaires, soit environ une personne en emploi sur cinq. Il s’agit donc d’un coup de pouce significatif mais dont il faut être conscient qu’il ne concerne qu’une minorité des employés.
 
@@ -516,7 +514,7 @@ Selon les données relatives aux secteurs d’activité transmises au rapporteur
 <!-- entete-page: - 25 - -->
 
 <!-- tableau id=p025-t138 pages=25 -->
-Le tableau suivant montre la répartition de la prime en fonction de la taille des entreprises distributrices.
+- **Titre** : Le tableau suivant montre la répartition de la prime en fonction de la taille des entreprises distributrices.
 
 | Tranche taille | Montant Nombre Montant prime issu des établissement (en M€) DI (1) verseurs (en M€) (en milliers) | Nombre bénéficiaires (2) › (en milliers) | Montant Total Part des moyen par établissements établissements indiv actifs verseurs (3) = (1) / (2) (en milliers) |
 | --- | --- | --- | --- |
@@ -529,16 +527,16 @@ Le tableau suivant montre la répartition de la prime en fonction de la taille d
 | 500 à 1999 | 188 176 12 | 375 | 469 65 19% |
 | 2000 et plus | 283 270 24 | 803 | 336 82 29% |
 | Total | 1 930 1 838 365 | 3 375 | 545 2 090 17% |
-<!-- /tableau -->
 
-Source : URSSAF Caisse nationale
+- **Source** : URSSAF Caisse nationale
+<!-- /tableau -->
 
 L’utilisation de la prime concerne donc toutes les catégories d’entreprises et devient très significatif dès le seuil de dix employés. L’utilisation de la prime par 16 % des employeurs comptant moins de dix salariés montre néanmoins les mérites de la simplicité de cet outil.
 
 ### 2. Un plafond de prime très peu distribué
 
 <!-- tableau id=p025-t427 pages=25 -->
-Selon les informations obtenues par le rapporteur, la répartition des primes autour des plafonds de 1 000 et 2 000 euros définis par la loi de finances rectificative pour 2021 est la suivante
+- **Titre** : Selon les informations obtenues par le rapporteur, la répartition des primes autour des plafonds de 1 000 et 2 000 euros définis par la loi de finances rectificative pour 2021 est la suivante
 
 |  | Montant PEPA 2021 (en M€) | Nb bénéficiaires (en milliers) | Montant moyen | Part du montant | Part du nombre de bénéficiaires |
 | --- | --- | --- | --- | --- | --- |
@@ -548,9 +546,9 @@ Selon les informations obtenues par le rapporteur, la répartition des primes au
 | dont bb individus bénéficiaires PEPA avec montant > 1000 euros | 490 | 278 | 1 760 | 27% | 8% |
 | Nombre de bénéficiaires avec montant = 2000 euros | 311 | 156 | 2 000 | 17% | 5% |
 | Total bénéficiaires | 1 838 | 3 375 | 545 | 100% | 100% |
-<!-- /tableau -->
 
-Source : URSSAF Caisse nationale
+- **Source** : URSSAF Caisse nationale
+<!-- /tableau -->
 
 Ces informations ne permettent pas de distinguer les établissements concernés par les plafonds de 1 000 ou 2 000 euros.
 
@@ -942,7 +940,7 @@ Ainsi, au niveau du SMIC, le taux effectif global de cotisation s’établit à 
 <!-- entete-page: - 44 - -->
 
 <!-- tableau id=p044-t119 pages=44 -->
-Taux de cotisation des artisans et commerçants pour un revenu égal au SMIC
+- **Titre** : Taux de cotisation des artisans et commerçants pour un revenu égal au SMIC
 
 | Risque | Taux réglementaires (en %) | Taux effectifs après exonérations (en %) | Montants (en €) |
 | --- | --- | --- | --- |
@@ -953,12 +951,12 @@ Taux de cotisation des artisans et commerçants pour un revenu égal au SMIC
 | Invalidité-décès | 1,30 | 1,30 | 203 |
 | Famille | 3,10 | 0,00 | 0 |
 | Total cotisations | 36,35 | 30,11 | 4 707 |
+
+- **Source** : Étude d’impact du projet de loi
 <!-- /tableau -->
 
-Source : Étude d’impact du projet de loi
-
 <!-- tableau id=p044-t386 pages=44 -->
-Taux de cotisation des professions libérales pour un revenu égal au SMIC
+- **Titre** : Taux de cotisation des professions libérales pour un revenu égal au SMIC
 
 | Risque | Taux réglementaires (en %) | Taux effectifs après exonérations (en %) | Montants (en €) |
 | --- | --- | --- | --- |
@@ -970,15 +968,15 @@ Taux de cotisation des professions libérales pour un revenu égal au SMIC
 | Invalidité-décès | Selon la section professionnelle |  |  |
 | Famille | 3,10 | 0,00 | 0 |
 | Total cotisations (hors retraite complémentaire et invalidité-décès) | 20,00 | 13,63 | 2 132 |
-<!-- /tableau -->
 
-Source : Étude d’impact du projet de loi
+- **Source** : Étude d’impact du projet de loi
+<!-- /tableau -->
 
 <!-- p. 45 -->
 <!-- entete-page: - 45 - -->
 
 <!-- tableau id=p045-t119 pages=45 -->
-Taux de cotisation des exploitants agricoles pour un revenu égal au SMIC
+- **Titre** : Taux de cotisation des exploitants agricoles pour un revenu égal au SMIC
 
 | Risque | Taux réglementaires (en %) | Taux effectifs après exonérations (en %) | Montants (en €) |
 | --- | --- | --- | --- |
@@ -991,35 +989,35 @@ Taux de cotisation des exploitants agricoles pour un revenu égal au SMIC
 | Famille | 3,10 | 0,00 | 0 |
 | AT-MP (cotisation pivot) | Forfaitaire modulable | 3,02 | 472 |
 | Total cotisations |  | 30,53 | 4 771 |
-<!-- /tableau -->
 
-Source : Étude d’impact du projet de loi
+- **Source** : Étude d’impact du projet de loi
+<!-- /tableau -->
 
 Rappelons qu’à ce niveau de revenu, un salarié n’est redevable que de cotisations d’assurance vieillesse et de retraite complémentaire.
 
 <!-- tableau id=p045-t456 pages=45 -->
-Taux des cotisations d’assurance vieillesse au régime général en 2022
+- **Titre** : Taux des cotisations d’assurance vieillesse au régime général en 2022
 
 | Répartition | Assurance vieillesse plafonnée (jusqu’à 1 PASS) | Assurance vieillesse déplafonnée (sur la totalité du salaire brut) |
 | --- | --- | --- |
 | Part salarié | 6,90 % | 0,40 % |
 | › Part employeur | 8,55 % | 1,90 % |
-<!-- /tableau -->
 
-Source : Commission des affaires sociales du Sénat
+- **Source** : Commission des affaires sociales du Sénat
+<!-- /tableau -->
 
 Taux des cotisations au régime de retraite complémentaire
 
 <!-- tableau id=p045-t612 pages=45 -->
-des salariés du secteur privé en 2022
+- **Titre** : des salariés du secteur privé en 2022
 
 | Répartition | Tranche 1 (jusqu’à 1 PASS) | Tranche 2 (entre 1 et 8 PASS) |
 | --- | --- | --- |
 | Part salarié | 3,15 %1 | 8,64 %2 |
 | › Part employeur | 4,72 %3 | 12,95 %4 |
-<!-- /tableau -->
 
-Source : Commission des affaires sociales du Sénat
+- **Source** : Commission des affaires sociales du Sénat
+<!-- /tableau -->
 
 [^1]: 1 Le taux de calcul des points s’élève à 2,48 %. La différence avec le taux d’appel (0,67 point) n’ouvre pas de droits, mais permet d’équilibrer le régime. 2 Le taux de calcul des points s’élève à 6,80 %. 3 Le taux de calcul des points s’élève à 3,72 %. 4 Le taux de calcul des points s’élève à 10,20 %.
 
@@ -1067,7 +1065,7 @@ Source : HCFiPS, Rapport sur la protection sociale des travailleurs indépendant
 Après avoir écarté une diminution du taux des cotisations d’assurance vieillesse, en raison de leur caractère contributif, le Gouvernement propose donc au Parlement de revoir le barème des cotisations maladie-maternité des indépendants, en exonérant de cotisation les travailleurs dont les revenus sont inférieurs à 40 % du PASS et en abaissant les taux forfaitaires de cotisation des micro-entrepreneurs, fixés de façon à garantir une équivalence avec le taux effectif supporté par les autres travailleurs indépendants1.
 
 <!-- tableau id=p048-t256 pages=48 -->
-Évolution des taux forfaitaires de cotisation des micro-entrepreneurs depuis 2013
+- **Titre** : Évolution des taux forfaitaires de cotisation des micro-entrepreneurs depuis 2013
 
 | Année | Vente de marchandises | Prestations de services artisanales et commerciales | Professions libérales non réglementées | Professions libérales non réglementées |
 | --- | --- | --- | --- | --- |
@@ -1078,9 +1076,9 @@ Après avoir écarté une diminution du taux des cotisations d’assurance vieil
 | 2017 | 13,10 % | 22,70 % | / | 22,50 % |
 | 2018-2021 | 12,80 % | 22 % | 22 % | 22 % |
 | 2022 | 12,80 % | 22 % | 22 % | 22,20 % |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale
+- **Source** : Direction de la sécurité sociale
+<!-- /tableau -->
 
 Le régime micro-social
 
@@ -1184,16 +1182,16 @@ Dans l’hypothèse où le PASS augmenterait de 7,5 %, la mesure de réduction r
 Au total, 48 % des travailleurs indépendants, dont 61 % des artisans, commerçants et professons libérales non réglementées, 19 % des professions libérales réglementées et 68 % des travailleurs non salariés agricoles, dégagent des revenus inférieurs à 60 % du PASS et bénéficieraient donc de ce nouvel allègement.
 
 <!-- tableau id=p053-t342 pages=53 -->
-Répartition des travailleurs indépendants selon le niveau de revenu en 2019
+- **Titre** : Répartition des travailleurs indépendants selon le niveau de revenu en 2019
 
 | Revenus 2019 (en % du PASS) | < à 40 % du PASS › Nombre | < à 40 % du PASS › % | 40 % < 60 % du PASS › Nombre | 40 % < 60 % du PASS › % | 60 % < 110 % du PASS › Nombre | 60 % < 110 % du PASS › % | > 110 % du PASS › Nombre | > 110 % du PASS › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Artisans, commerçants et professions libérales non réglementées | 509 514 | 47 % | 156 481 | 14 % | 239 839 | 22 % | 183 350 | 17 % |
 | Professions libérales réglementées | 65 463 | 10 % | 63 717 | 9 % | 183 237 | 27 % | 364 873 | 54 % |
 | Travailleurs non salariés agricoles | 160 685 | 52 % | 48 928 | 16 % | 64 472 | 21 % | 37 148 | 12 % |
-<!-- /tableau -->
 
-Source : Direction de la sécurité sociale
+- **Source** : Direction de la sécurité sociale
+<!-- /tableau -->
 
 [^1]: 1 Fixé annuellement en tenant compte de l’évolution du salaire moyen par tête (SMPT), le PASS n’a augmenté ni en 2021, ni en 2022, pour la première fois depuis sa création, compte tenu des effets de la crise sanitaire sur la masse salariale.
 
@@ -1381,7 +1379,7 @@ Malgré ces réformes récentes, l’intéressement en entreprise est relativeme
 Caractéristiques de l’intéressement dans les entreprises
 
 <!-- tableau id=p062-t409 pages=62 -->
-de 10 salariés ou plus (2016-2020)
+- **Titre** : de 10 salariés ou plus (2016-2020)
 
 |  | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- |
@@ -1389,9 +1387,9 @@ de 10 salariés ou plus (2016-2020)
 | Nombre de bénéficiaires (en milliers) | 4 797 | 5 001 | 4 826 | 5 141 | 4 434 |
 | Montant moyen par bénéficiaire de l’intéressement (en euros) | 1 734 | 1 828 | 1 888 | 1 909 | 1 850 |
 | Part dans la masse salariale des bénéficiaires (en %) | 4,5 | 4,6 | 4,6 | 4,7 | 4,6 |
-<!-- /tableau -->
 
-Source : Commission des affaires sociales d’après les données de la Dares
+- **Source** : Commission des affaires sociales d’après les données de la Dares
+<!-- /tableau -->
 
 Surtout, malgré les mesures prises très récemment qui visaient à développer l’intéressement dans les petites et moyennes entreprises, la part des salariés qui en bénéficient dans ces entreprises demeure encore très faible, même si le nombre d’entreprises de moins de 11 salariés couvertes par un accord d’intéressement a progressé de 7,5 % entre 2020 et 2021 et le nombre de salariés concernés au sein de ces entreprises a augmenté de 5,8 % sur cette période3.
 
@@ -1403,7 +1401,7 @@ Surtout, malgré les mesures prises très récemment qui visaient à développer
 Part des salariés ayant accès à un dispositif d’intéressement
 
 <!-- tableau id=p063-t132 pages=63 -->
-selon la taille de l’entreprise
+- **Titre** : selon la taille de l’entreprise
 
 | Taille d’entreprise | 2019 | 2020 |
 | --- | --- | --- |
@@ -1415,9 +1413,9 @@ selon la taille de l’entreprise
 | › 500 à 999 salariés | 56,3 % | 54,1 % |
 | › 1 000 salariés ou plus | 69,0 % | 69,2 % |
 | › Ensemble | 34,5 % | 34,4 % |
-<!-- /tableau -->
 
-Source : commission des affaires sociales d’après les données de la Dares
+- **Source** : commission des affaires sociales d’après les données de la Dares
+<!-- /tableau -->
 
 ### B. Des évolutions paramétriques pour faciliter le développement de l’intéressement
 
@@ -1635,7 +1633,7 @@ Sous l’effet de l’accélération de l’inflation, une revalorisation automa
 À titre de comparaison, l’indice des prix à la consommation pour les 20 % de ménages les plus modestes4 a augmenté de 6,3 % entre juin 2021 et juin 20225.
 
 <!-- tableau id=p072-t363 pages=72 -->
-Les revalorisations du SMIC en 2021 et 2022
+- **Titre** : Les revalorisations du SMIC en 2021 et 2022
 
 | Date | Taux de la revalorisation | SMIC brut horaire | SMIC brut mensuel |
 | --- | --- | --- | --- |
@@ -2732,7 +2730,7 @@ Selon les informations transmises par Gazel Énergie au rapporteur, 56 salariés
 Salariés ou anciens salariés de Gazel Énergie qui accepteraient de venir travailler
 
 <!-- tableau id=p126-t132 pages=126 -->
-sur le site de Saint-Avold dans le cadre de la reprise temporaire d’activité
+- **Titre** : sur le site de Saint-Avold dans le cadre de la reprise temporaire d’activité
 
 |  | Statut |  | Nombre de salariés |
 | --- | --- | --- | --- |
@@ -2744,9 +2742,9 @@ sur le site de Saint-Avold dans le cadre de la reprise temporaire d’activité
 | Salariés venant d’autres sites de Gazel Énergie |  |  | 3 |
 | Retraités de la centrale de Saint-Avold |  | au moins 2 |  |
 | Total |  |  | 56 |
-<!-- /tableau -->
 
-Source : Gazel Énergie.
+- **Source** : Gazel Énergie.
+<!-- /tableau -->
 
 L’entreprise envisage également de procéder au recrutement de personnel extérieur à l’entreprise en cas de besoin et de recourir à des prestataires.
 
@@ -3978,10 +3976,8 @@ Le projet de loi est adopté dans la rédaction issue des travaux de la commissi
 <!-- p. 173 -->
 <!-- entete-page: - 173 - -->
 
-### TABLEAU DES SORTS
-
 <!-- tableau id=p173-t141 pages=173-178 -->
-TABLEAU DES SORTS
+- **Titre** : TABLEAU DES SORTS
 
 | Auteur | N° | Objet | Sort de l’amendement |
 | --- | --- | --- | --- |
@@ -4109,7 +4105,7 @@ TABLEAU DES SORTS
 <!-- entete-page: - 178 - -->
 
 <!-- tableau id=p178-t464 pages=178 -->
-Article 6 Règles d’indexation des loyers et des bases de calculdes aides personnelles au logement (APL)
+- **Titre** : Article 6 Règles d’indexation des loyers et des bases de calculdes aides personnelles au logement (APL)
 
 |  |  |  |  |
 | --- | --- | --- | --- |

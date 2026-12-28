@@ -60,10 +60,8 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 
 ### Récapitulation des crédits
 
-### Présidence de la République
-
 <!-- tableau id=p005-t224 pages=5 -->
-Présidence de la République
+- **Titre** : Présidence de la République
 
 | Assemblées parlementaires |  |
 | --- | --- |

@@ -238,10 +238,8 @@ Le volume des crédits de la mission AGTE afférents à ces mesures, inscrits da
 
 Les prévisions de transferts d’ETPT ont également fortement diminué en 2022 en comparaison de celles de l’année 2021, mais le volume des transferts prévus en 2023 est de nouveau orienté à la hausse.
 
-###### Tableau n° 1 : prévisions de transferts d’ETPT
-
 <!-- tableau id=p013-t592 pages=13 -->
-Tableau n° 1 : prévisions de transferts d’ETPT
+- **Titre** : Tableau n° 1 : prévisions de transferts d’ETPT
 
 |  | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -251,9 +249,9 @@ Tableau n° 1 : prévisions de transferts d’ETPT
 | Évolution par rapport à n-1 |  | -94% | 83% |
 | Valeur absolue (A+\|B\|) | 1 217 | 122 | 294 |
 | Évolution par rapport à n-1 |  | -90% | 141% |
-<!-- /tableau -->
 
-Source : PAP
+- **Source** : PAP
+<!-- /tableau -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
@@ -262,10 +260,8 @@ Les mesures de transfert et de périmètre intègrent notamment dans le PLF 2022
 
 Le programme 216 enregistre de nombreuses mesures de transfert accompagnant les évolutions organisationnelles du ministère, en particulier la création des secrétariats généraux communs départementaux (0,113 M€ en AE et CP de T2 en provenance du programme 155 Conception, gestion et évaluation des politiques de l'emploi et du travail de la mission Travail et emploi) et le transfert du pôle interrégional d’appui au contrôle de légalité (1,6 M€ en AE et CP de T2 et 20 ETPT en provenance du P354).
 
-###### Tableau n° 2 : prévisions de transferts de crédits (M€) et d’ETPT
-
 <!-- tableau id=p014-t384 pages=14 -->
-Tableau n° 2 : prévisions de transferts de crédits (M€) et d’ETPT
+- **Titre** : Tableau n° 2 : prévisions de transferts de crédits (M€) et d’ETPT
 
 |  | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -293,9 +289,9 @@ Tableau n° 2 : prévisions de transferts de crédits (M€) et d’ETPT
 | › AGTE - Solde des transferts d'ETPT (P) | 939 | 60 | 110 |
 | AGTE - Crédits (O/M) | 1,38% | -0,02% | 0,20% |
 | AGTE - ETPT (P/N) | 2,31% | 0,14% | 0,27% |
-<!-- /tableau -->
 
-Source : PAP
+- **Source** : PAP
+<!-- /tableau -->
 
 Les prévisions de transferts de crédits inscrites dans le PLF 2023 confirment dans l’ensemble l’évolution à la baisse amorcée en 2022.
 
@@ -310,10 +306,8 @@ En réponse à la Cour, le SG fait savoir que certains transferts ont été rend
 
 Ce constat pose la question de la fiabilité des prévisions et de la robustesse des sous-jacents de la programmation.
 
-###### Tableau n° 3 : transferts externes prévus et réalisés (M€)
-
 <!-- tableau id=p015-t396 pages=15 -->
-Tableau n° 3 : transferts externes prévus et réalisés (M€)
+- **Titre** : Tableau n° 3 : transferts externes prévus et réalisés (M€)
 
 |  | 2021 | 2022 |
 | --- | --- | --- |
@@ -341,19 +335,17 @@ Tableau n° 3 : transferts externes prévus et réalisés (M€)
 | AGTE - Transferts D'ETPT PLF (O) | 939 | 60 |
 | AGTE - Transferts D'ETPT réalisés (P) | -264 | 213 |
 | AGTE - ETPT (P/O) | -28,08% | 354,58% |
-<!-- /tableau -->
 
-Source : PAP et réponses SG à D11
+- **Source** : PAP et réponses SG à D11
+<!-- /tableau -->
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
 
 La sous-évaluation des prévisions dans les PLF pose également la question de la cohérence du périmètre des politiques publiques à l’aune des transferts internes et externes à la mission, lorsque ces derniers sont majoritaires, comme cela a été le cas en 2021 et en 2022.
 
-###### Tableau n° 4 : transferts internes et externes à la mission (PLF)
-
 <!-- tableau id=p016-t199 pages=16 -->
-Tableau n° 4 : transferts internes et externes à la mission (PLF)
+- **Titre** : Tableau n° 4 : transferts internes et externes à la mission (PLF)
 
 |  | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- |
@@ -366,9 +358,9 @@ Tableau n° 4 : transferts internes et externes à la mission (PLF)
 | AGTE - Cumulé interne (A) | 7 029 276 | 50 280 512 | 28 904 240 |
 | AGTE - Cumulé externe (B) | 185 177 781 | 56 807 160 | 21 936 742 |
 | B/(A+B) | 96% | 53% | 43% |
-<!-- /tableau -->
 
-Source : PAP
+- **Source** : PAP
+<!-- /tableau -->
 
 ###### 2 - Les modifications de nomenclatures budgétaires et comptables
 
@@ -379,10 +371,8 @@ Toutefois, le programme 216 Conduite et pilotage des politiques de l’intérieu
 <!-- p. 17 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
-###### Tableau n° 5 : BOP et UO
-
 <!-- tableau id=p017-t138 pages=17 -->
-Tableau n° 5 :  BOP et UO
+- **Titre** : Tableau n° 5 :  BOP et UO
 
 | Programmes | BOP et UO | 2021 | 2022 | 2023 | Évolution 2021 à 2022 | Évolution 2022 à 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -398,9 +388,9 @@ Tableau n° 5 :  BOP et UO
 |  | BOP | 107 | 100 | 100 | -6,5% | 0,0% |
 | Total général | UO | 488 | 473 | 447 | -3,1% | -5,5% |
 |  | UO/BOP | 4,6 | 4,7 | 4,5 | 3,7% | -5,5% |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 La nomenclature par activité rend compte de l’ensemble des tâches opérationnelles, à caractère permanent ou ponctuel, mises en œuvre par les services. Elle correspond au niveau de programmation et d’allocation des ressources budgétaires des BOP et des UO. Chaque activité doit en principe correspondre à un seul titre de la nomenclature par nature et à une seule action de la nomenclature par destination6.
 
@@ -411,10 +401,8 @@ La nomenclature par activité rend compte de l’ensemble des tâches opération
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
 
-###### Tableau n° 6 : activités regroupant plus d’un titre et plus d’une action
-
 <!-- tableau id=p018-t138 pages=18 -->
-Tableau n° 6 :  activités regroupant plus d’un titre et plus d’une action
+- **Titre** : Tableau n° 6 :  activités regroupant plus d’un titre et plus d’une action
 
 | Program mes | Ratios par titre | 2021 | 2022 | 2023 | Évolution 2021 à 2022 | Évolution 2022 à 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -431,9 +419,9 @@ Tableau n° 6 :  activités regroupant plus d’un titre et plus d’une action
 |  | Part de leurs montants sur le total HT2 | 64,7% | 58,3% | 19,5% | -9,9% | -66,5% |
 | › 354 | Part des activités regroupant plus d'une action | 84,7% | 76,4% | 65,3% | -9,8% | -14,5% |
 |  | Part de leurs montants sur le total HT2 | 97,6% | 94,8% | 93,9% | -2,9% | -0,9% |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 <!-- p. 19 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
@@ -459,10 +447,8 @@ Régies par l’arrêté du 17 décembre 2019 portant expérimentation relatives
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
 
-###### Tableau n° 7 : exécution des crédits de la mission en 2022
-
 <!-- tableau id=p020-t138 pages=20 -->
-Tableau n° 7 : exécution des crédits de la mission en 2022
+- **Titre** : Tableau n° 7 : exécution des crédits de la mission en 2022
 
 | En M€ | AGTE 2021 › AE | AGTE 2021 › CP | AGTE 2022 › AE | AGTE 2022 › CP |
 | --- | --- | --- | --- | --- |
@@ -830,10 +816,8 @@ Source : Cour des comptes
 
 Le plafond d’emplois des opérateurs et son exécution sont stables entre 2018 et 2020. Depuis 2021, le plafond d’emplois est fixé à 361 ETPT soit +6 par rapport à 2020. En 2022, le plafond d’emplois des opérateurs est inférieur de 9 ETPT en exécution à celui de la LFI, l’écart étant moins important que les années précédentes (- 10 en 2020 et -12 en 2021).
 
-###### Tableau n° 8 : schéma d’emplois de la mission de 2020 à 2022 (en ETP)
-
 <!-- tableau id=p031-t563 pages=31 -->
-Tableau n° 8 : schéma d’emplois de la mission de 2020 à 2022 (en ETP)
+- **Titre** : Tableau n° 8 : schéma d’emplois de la mission de 2020 à 2022 (en ETP)
 
 |  | Exécution 2020 | Exécution 2021 | LFI 2022 | Exécution 2022 |
 | --- | --- | --- | --- | --- |
@@ -841,9 +825,9 @@ Tableau n° 8 : schéma d’emplois de la mission de 2020 à 2022 (en ETP)
 | Programme 354 | -436 | 23 | 0 | 11 |
 | Programme 232 | 0 | 0 | 0 | 0 |
 | Programme 216 | -82 | -111 | -99 | -99 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 Depuis 2010, le schéma d’emplois était exigeant pour l’ensemble de la mission et plus particulièrement, en 2020, pour le programme 354. Au total, entre 2017 et 2020, 1571 ETPT de l’administration territoriale à périmètre constant ont été supprimés.
 
@@ -856,10 +840,8 @@ La crise des réfugiés ukrainiens et la hausse des demandes de titres d’ident
 
 ###### 2 - Les dépenses de personnels et la gestion des crédits de titre 2
 
-###### Tableau n° 9 : dépenses de personnels par programme de la mission (2021-2022)
-
 <!-- tableau id=p032-t320 pages=32 -->
-Tableau n° 9 : dépenses de personnels par programme de la mission (2021-2022)
+- **Titre** : Tableau n° 9 : dépenses de personnels par programme de la mission (2021-2022)
 
 | En M€ | LFI 2021 | Exéc. 2021 | LFI 2022 | Exéc. 2022 | Taux exéc. 22 | Variation Exé. 21/22 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -867,9 +849,9 @@ Tableau n° 9 : dépenses de personnels par programme de la mission (2021-2022)
 | P354 | 1825,46 | 1791,06 | 1878,62 | 1917,99 | 102,1% | 7,1% |
 | P232 | 41,22 | 12,56 | 77,97 | 38,8 | 49,8% | 208% |
 | Mission AGTE | 2 619,81 | 2 561,32 | 2720,73 | 2730,91 | 100,4% | 6,6% |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 Les dépenses de personnels de la mission augmentent en LFI (+3,9 %) et en exécution (+ 6,6 %) par rapport à 2021. Il n’y a eu aucun mouvement au sein du titre 2 entre crédits du CAS Pensions et crédits hors CAS Pensions.
 
@@ -907,10 +889,8 @@ Source : RAP 2022
 
 #### C - Des dépenses de fonctionnement en progression constante
 
-###### Tableau n° 10 : dépenses de fonctionnement de la mission par programme 2021 – 2022 en CP, en M€)
-
 <!-- tableau id=p034-t563 pages=34 -->
-Tableau n° 10 : dépenses de fonctionnement de la mission par programme 2021 – 2022 en CP, en M€)
+- **Titre** : Tableau n° 10 : dépenses de fonctionnement de la mission par programme 2021 – 2022 en CP, en M€)
 
 | En M€ | LFI 2021 | Exéc. 2021 | LFI 2022 | Exéc. 2022 | Taux exéc. | Variatio n Exé. 21/22 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -919,9 +899,9 @@ Tableau n° 10 : dépenses de fonctionnement de la mission par programme 2021 �
 | P354 | 469,65 | 522 | 464,98 | 501 | 107,7% | 4% |
 | P232 | 293,4 | 249,07 | 307,57 | 351,26 | 114,2% | 41% |
 | Mission AGTE | 1 258,88 | 1358,78 | 1325,24 | 1541,04 | 116,2% | 13,41% |
-<!-- /tableau -->
 
-Source : Chorus
+- **Source** : Chorus
+<!-- /tableau -->
 
 <!-- p. 35 -->
 <!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 -->
@@ -958,18 +938,16 @@ Pour le programme 232, le contexte de crise du marché du routage et d’augment
 
 Les dépenses d’investissement représentent toujours une très faible part des crédits de la mission (2,8 %), soit 128,16 M€ en CP.
 
-###### Tableau n° 11 : Dépenses d’investissement de la mission 2020 - 2022
-
 <!-- tableau id=p037-t231 pages=37 -->
-Tableau n° 11 : Dépenses d’investissement de la mission 2020 - 2022
+- **Titre** : Tableau n° 11 : Dépenses d’investissement de la mission 2020 - 2022
 
 | En M€ | LFI 2020 | Exéc. 2020 | LFI 2021 | Exéc. 2021 | LFI 2022 | Exéc. 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
 | AE | 170,39 | 103,74 | 129,2 | 397,88 | 144,25 | 167 |
 | CP | 189,92 | 109,5 | 160,8 | 147,02 | 169,25 | 128,16 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 Les crédits d’investissement ouverts dans la LFI 2022 augmentent de 11,6 % en AE et 5,3 % en CP par rapport à la LFI 2021.
 
@@ -988,19 +966,17 @@ La Cour déplore cette sous-exécution des dépenses d’investissement récurre
 
 Les dépenses d’intervention représentent une faible part des crédits de la mission, 4,7 % soit 176,1 M€ en 2022 et sont stables par rapport à 2021 (+0,7 % d’augmentation).
 
-###### Tableau n° 12 : dépenses d’intervention de la mission 2020-2022
-
 <!-- tableau id=p038-t214 pages=38 -->
-Tableau n° 12 : dépenses d’intervention de la mission 2020-2022
+- **Titre** : Tableau n° 12 : dépenses d’intervention de la mission 2020-2022
 
 | En M€, en CP | LFI 2020 | Exéc. 2020 | LFI 2021 | Exéc. 2021 | LFI 2022 | Exéc. 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses de guichet | 81,7 | 78,4 | 100,2 | 103,6 | 102,4 | 98,4 |
 | Dépenses discrétionnaires | 69,1 | 65,1 | 69,1 | 71,3 | 71,2 | 77,67 |
 | Total des dépenses d'intervention | 151 | 144 | 169,3 | 174,9 | 173,7 | 176,1 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 Les dépenses d’intervention relèvent des programmes 232 – Vie politique pour les dépenses de guichet et du programme 216 – Conduite et pilotage des politiques de l’intérieur pour les dépenses discrétionnaires.
 
@@ -1151,10 +1127,8 @@ La mission compte deux opérateurs : l’agence nationale des titres sécurisés
 
 Le financement de ces deux opérateurs est très différent. Le CNAPS bénéficie d’une subvention pour charge de service public de 17,5 M€ en 2022, stable par rapport aux années précédentes (17,5 M€ en 2021 et 2020), représentant la quasi-totalité des ressources de l’établissement. L’ANTS est entièrement financée par des taxes ou redevances affectées et des ressources propres. Les dépenses programmées de l’opérateur s’élèvent à 329,1 M€, en hausse de 31,6 M€ par rapport au budget initial de 2021 en raison de la montée en puissance des projets stratégiques de l’agence (CNIE, SIGN et SIV).
 
-###### Tableau n° 13 : dépenses d’intervention de la mission 2021-2022
-
 <!-- tableau id=p047-t552 pages=47 -->
-Tableau n° 13 : dépenses d’intervention de la mission 2021-2022
+- **Titre** : Tableau n° 13 : dépenses d’intervention de la mission 2021-2022
 
 | En CP, en M€ | LFI 2021 | Exéc. 2021 | LFI 2022 | Exéc. 2022 |
 | --- | --- | --- | --- | --- |
@@ -1166,9 +1140,9 @@ Tableau n° 13 : dépenses d’intervention de la mission 2021-2022
 | Dépenses | 311 867 501 | 302 780 284 | 339 025 773 | 337 199 172 |
 | dont personnels (titre 2) | 21 907 250 | 21 524 842 | 14 245 130 | 22 151 000 |
 | dont autres (hors titre 2) | 289 960 251 | 281 255 442 | 324 780 643 | 315 048 172 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données du ministère
+- **Source** : Cour des comptes, d’après les données du ministère
+<!-- /tableau -->
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
@@ -1201,17 +1175,15 @@ L’agence nationale des titres sécurisés (ANTS) est un établissement public 
 
 Cependant, les sommes perçues au titre de la redevance destinée à couvrir en partie les frais d’acheminement des certificats d’immatriculation des véhicules (décret n° 2008-850 du 26 août 2008) ne lui sont pas versées directement. Elles transitent par une attribution de produits (décret n° 2008-1535 du 22 décembre 2008) et sont reversées, depuis le programme 354, à l’ANTS.
 
-###### Tableau n° 14 : évolution des dépenses de l’ANTS (2018 – 2022)
-
 <!-- tableau id=p049-t385 pages=49 -->
-Tableau n° 14 : évolution des dépenses de l’ANTS (2018 – 2022)
+- **Titre** : Tableau n° 14 : évolution des dépenses de l’ANTS (2018 – 2022)
 
 |  | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
 | Dépenses | 238,3 | 246,63 | 239,05 | 285,86 | 319,55 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 Le budget initial, en hausse par rapport aux années précédentes, a fait l’objet de deux budgets rectificatifs. Comme chaque année, les flux, nombreux entre le budget de l’État et le budget de l’ANTS, sont reportés en annexe. Les dépenses de l’opérateur s’élèvent à 319,55 M€ au BR2 dont 270,7 M€ de fonctionnement.
 
@@ -1264,10 +1236,8 @@ Les maquettes de performance des programmes de la mission n’ont pas été modi
 
 #### A - Programme 354 – Administration territoriale de l’État
 
-###### Tableau n° 15 : résultats 2022 des indicateurs PAP/RAP du programme 354
-
 <!-- tableau id=p051-t472 pages=51-52 -->
-Tableau n° 15 : résultats 2022 des indicateurs PAP/RAP du programme 354
+- **Titre** : Tableau n° 15 : résultats 2022 des indicateurs PAP/RAP du programme 354
 
 | Indicateur PAP 2020 | Cible 202230 | Résultats 2021 | Résultats 202231 |
 | --- | --- | --- | --- |
@@ -1309,19 +1279,17 @@ MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE LA MISSION ET ANALYSE DE LA P
 
 53
 
-###### Tableau n° 16 : résultats 2022 des indicateurs de délivrance de titres absents des PAP/RAP
-
 <!-- tableau id=p053-t152 pages=53 -->
-Tableau n° 16 : résultats 2022 des indicateurs de délivrance de titres absents des PAP/RAP
+- **Titre** : Tableau n° 16 : résultats 2022 des indicateurs de délivrance de titres absents des PAP/RAP
 
 | Indicateur | Cible 2022 | Résultat 2021 | Résultat 2022 |
 | --- | --- | --- | --- |
 | Délai d’instruction en CERT des certificats d’immatriculation (en jours)34 | 17 | 13 | 13 |
 | Délai moyen de délivrance des premières demandes d’admission au séjour (en jours) | 90 | 100 | 123 |
 | Délai moyen des demandes de renouvellement de titres de séjour (en jours) | 30 | 64 | 74 |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->
 
 Avec la mise en œuvre du plan préfectures nouvelle génération, les demandes relatives aux certificats d’immatriculation sont transmises par télé-procédures (TP) ou réalisées directement par des professionnels dans le système d’immatriculation des véhicules (SIV). Ces dernières, qui représentent 85 % des opérations, ne passent donc pas en CERT. Au final, 15 % seulement des opérations, représentant les cas les plus sensibles ou complexes, sont instruites par télé-procédures en CERT.
 
@@ -1344,10 +1312,8 @@ Le programme 216 compte deux indicateurs spécifiques au programme., visant à m
 
 S’agissant de l’indicateur relatif à l’activité contentieuse du ministère, « taux de réussite de l’État (SGAMI et préfectures) devant les juridictions administratives et judiciaires », ses résultats ne permettent pas de faire le lien avec l’enjeu de maîtrise des dépenses de contentieux. La DLPAJ y a ajouté de nouveaux indicateurs de suivi à partir de l’exercice 2019. Elle poursuit la mise en œuvre d’une démarche de performance qui s’appuie sur le déploiement de l’outil de suivi informatique des affaires juridiques SIAJ. Celui-ci permet un recensement des contentieux et du risque financier afférent. Le déploiement d’une nouvelle génération de l’application (SIAJ-NG) contenant un module de gestion des dossiers de protection fonctionnelle et des accidents de la circulation est actuellement en cours.
 
-###### Tableau n° 17 : résultats de certains indicateurs PAP du programme 216
-
 <!-- tableau id=p054-t344 pages=54 -->
-Tableau n° 17 : résultats de certains indicateurs PAP du programme 216
+- **Titre** : Tableau n° 17 : résultats de certains indicateurs PAP du programme 216
 
 | Indicateurs | Résultat 2020 | Résultats 2021 | Cible 2022 | Résultats 2022 |
 | --- | --- | --- | --- | --- |
@@ -1360,9 +1326,9 @@ Tableau n° 17 : résultats de certains indicateurs PAP du programme 216
 | Taux de couverture des besoins de formation à la prise de poste Unité : % | 69 | 82,1 | 85 | 91 |
 | Nombre d’heures d’indisponibilité des applications informatiques | 08h01 | 17h28 | 20h | 9h14 |
 | Gains relatifs aux actions achat Unité : M€ | Non déterminé | 7,3 | Non déterminé | 30,9 |
-<!-- /tableau -->
 
-Source : RAP 2022
+- **Source** : RAP 2022
+<!-- /tableau -->
 
 S’agissant du deuxième indicateur de la mission relatif au coût moyen de la fonction juridique du ministère de l’intérieur et des outre-mer, les prévisions pour 2022 sont stables par rapport à 2021. Afin de poursuivre cet effort de maîtrise, la DLPAJ pilote la création du service d’assurance automobile du ministère de l’Intérieur (SAAMI), service à compétence nationale, dédié au traitement des dossiers d’accidents matériels et corporels de la circulation, qui a été
 
@@ -1399,18 +1365,16 @@ La démarche de performance du programme 232 est centrée sur le coût des élec
 
 La prévision du coût par électeur des élections présidentielle et législatives 2022 s’appuie sur une budgétisation construite à partir du coût des élections de 2017.
 
-###### Tableau n° 18 : coût moyen de l’élection par électeur inscrit sur les listes électorales
-
 <!-- tableau id=p056-t289 pages=56 -->
-Tableau n° 18 : coût moyen de l’élection par électeur inscrit sur les listes électorales
+- **Titre** : Tableau n° 18 : coût moyen de l’élection par électeur inscrit sur les listes électorales
 
 |  | 2017 | Réalisation 2017 | Prévisions 2022 |
 | --- | --- | --- | --- |
 | Présidentielle | 2,43 | 4,22 | 4,72 |
 | Législatives | 2,85 | 3,52 | 3,97 |
-<!-- /tableau -->
 
-Source : PAP 2017,2020 et 2022
+- **Source** : PAP 2017,2020 et 2022
+<!-- /tableau -->
 
 S’il n’est pas possible, à ce stade de l’exécution 2022, de comparer les coûts avec les élections de 2017, un renchérissement sur certains postes de dépenses peut néanmoins être anticipé en raison de la réinternalisation des opérations de mise sous pli et de l’inflation. Cette hausse attendue pourrait cependant être compensée par une baisse du nombre de candidats par rapport aux prévisions
 
@@ -1449,10 +1413,8 @@ ANNEXES
 
 59
 
-##### Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
-
 <!-- tableau id=p059-t158 pages=59-60 -->
-Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
+- **Titre** : Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
 
 |  | Recommandation formulée au sein de la note d’exécution budgétaire 2021 | Réponse de l’administration | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- |
@@ -1471,10 +1433,8 @@ ANNEXES
 
 61
 
-##### Annexe n° 3. exécution des crédits de la mission AGTE par programme et par titre 2019-2022
-
 <!-- tableau id=p061-t158 pages=61 -->
-Annexe n° 3. exécution des crédits de la mission AGTE par programme et par titre 2019-2022
+- **Titre** : Annexe n° 3. exécution des crédits de la mission AGTE par programme et par titre 2019-2022
 
 |  |  |  |
 | --- | --- | --- |
@@ -1487,7 +1447,7 @@ Annexe n° 3. exécution des crédits de la mission AGTE par programme et par ti
 | TOTAL P 216 882 069 520 938 991 915 1 379 622 246 1 427 150 350 | 1 707 496 404 1 514 003 500 1 813 726 596 1 615 518 724 | 1 956 181 063 1 870 244 783 |
 | TOTAL MISSION AGTE 2 771 509 148 2 825 666 623 3 824 266 904 3 873 492 070 | 4 412 494 608 4 242 537 335 4 787 811 154 4 602 010 870 | 4 887 598 566 4 596 766 349 |
 
-Source : Cour des comptes d’après Chorus
+- **Source** : Cour des comptes d’après Chorus
 <!-- /tableau -->
 
 <!-- p. 62 -->
@@ -1496,7 +1456,7 @@ Source : Cour des comptes d’après Chorus
 ##### Annexe n° 4. évolution des flux croisés entre l’ANTS et la mission AGTE
 
 <!-- tableau id=p062-t158 pages=62 -->
-2021-2022
+- **Titre** : 2021-2022
 
 | Montants versés par le programme 354– ATE à l’ANTS |  | Montants versés par le programme 354– ATE à l’ANTS › redevance pour services rendus au titre de | Montants versés par le programme 354– ATE à l’ANTS |
 | --- | --- | --- | --- |
@@ -1530,11 +1490,11 @@ ANNEXES
 ##### Annexe n° 5. évolution des plafonds et produit des taxes affectés à l’ANTS
 
 <!-- tableau id=p063-t158 pages=63 -->
-2017-2022
+- **Titre** : 2017-2022
 
 |  | 2017 produit plafond 372,2 195 276,1 126,06 47,2 36,2 19,3 14,49 19,8 11,25 9,8 7 177,2 | 2018 produit plafond 386,2 195 295,43 126,06 45,93 36,2 15,36 14,49 22,1 11,25 7,38 7 191,2 | 2019 produit plafond 407,21 195 308,66 126,06 48,51 36,2 18,08 14,49 22,36 11,25 9,6 7 212,21 | 2020 produit plafond 275,55 206 187 137,06 43,86 36,2 16,15 14,49 18,59 11,25 9,95 7 69,55 | 2021 produit plafond 282,41 206 188,65 137,06 48 36,2 20,06 14,49 18,5 11,25 7,2 7 76,41 | 2022 produit plafond 480,43 241 385,77 172,06 42 36,2 19,96 14,49 23,92 11,25 8,78 7 239,43 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Total en M € Passeport Certificat d'immatriculation Titres de séjour et de voyage Carte national d'identité Permis de conduire montant reversé au BG |  |  |  |  |  |  |
-<!-- /tableau -->
 
-Source : ministère de l’intérieur
+- **Source** : ministère de l’intérieur
+<!-- /tableau -->

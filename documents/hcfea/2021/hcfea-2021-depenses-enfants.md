@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: 1 -->
 
 # Conseil de la famille
 
@@ -39,7 +38,6 @@ errata: []
 ## le 30 mars 2021
 
 <!-- p. 2 -->
-<!-- pied-page: 2 -->
 
 ### SOMMAIRE
 
@@ -69,7 +67,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 3 -->
-<!-- pied-page: 3 -->
 
 <!-- sommaire -->
 - II. Les évolutions de la branche famille à travers ses recettes et son solde — p. 67
@@ -91,7 +88,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- pied-page: 4 -->
 
 #### III. Les réformes des prestations familiales : changements des barèmes et des conditions
 
@@ -110,7 +106,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: 5 -->
 
 <!-- sommaire -->
 - II. Les dépenses d’aide et d’action sociales des collectivités territoriales en direction des familles — p. 193
@@ -133,7 +128,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- pied-page: 6 -->
 
 #### Partie VI : Les effets des réformes des dépenses sociales et fiscales consacrées aux
 
@@ -156,14 +150,12 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- pied-page: 7 -->
 
 # PARTIE I
 
 # CADRAGE
 
 <!-- p. 8 -->
-<!-- pied-page: 8 -->
 
 ## Introduction
 
@@ -172,7 +164,6 @@ Ce rapport s’intéresse aux dépenses sociales et fiscales consacrées aux enf
 Les dépenses sociales et fiscales consacrées aux enfants à charge au titre de la politique familiale ont fait l’objet de réformes importantes au cours des vingt dernières années, et plus particulièrement depuis 2013. Ces réformes ont concerné en particulier les prestations familiales, l’accueil du jeune enfant, l’action sociale, le quotient familial, le financement de la branche famille. Ce rapport a pour objectif de dresser un bilan de ces réformes au cours de ces dernières années. Quel impact sur le montant même de ces dépenses ? Quels effets sur la compensation financière de la charge d’enfant pour les parents ? Quel impact sur le niveau de vie des familles avec enfants à charge, en particulier des plus modestes d’entre elles ? Quels effets redistributifs ?
 
 <!-- p. 9 -->
-<!-- pied-page: 9 -->
 
 ## I. Quel regard les Français portent-ils sur les politiques en direction des familles ?
 
@@ -227,7 +218,6 @@ Le classement des objectifs prioritaires de la politique familiale est globaleme
 [^1]: 1 Il s’agit plus précisément des personnes de 18 ans ou plus résidant en France, quelle que soit leur nationalité. 2 http://www.data.drees.sante.gouv.fr/ReportFolders/reportFolders.aspx
 
 <!-- p. 10 -->
-<!-- pied-page: 10 -->
 
 2000 : en 2006, 36 % des répondants mettaient en tête cet objectif, contre seulement 21 % en 2000. Entre 2006 et 2013, cet objectif est même le premier cité, devant la meilleure conciliation entre vie familiale et vie professionnelle. Une autre évolution notable concerne le soutien à la natalité : la proportion de personnes pour lesquelles il s’agit de l’objectif prioritaire de la politique familiale a été divisée par deux depuis 2000, passant de 13 % en 2000 à 6 % en 2018. De fait, en 2018, les deux objectifs traditionnels de la politique familiale (soutenir la natalité et rapprocher les niveaux de vie des familles avec enfants et des personnes sans enfant) arrivent en derniers parmi les objectifs cités.
 
@@ -246,7 +236,6 @@ Le pourcentage de personnes mettant en avant le soutien à la natalité ne varie
 À l’inverse, les personnes qui mettent en avant le soutien à l’autonomie des jeunes de plus de 20 ans ont un profil particulier. Les jeunes (18-24 ans) et les bénéficiaires d’une bourse d’étude sont surreprésentés parmi ces personnes. Ainsi, pour 22 % des 18-24 ans et 24 % des bénéficiaires d’une bourse d’études, l’objectif prioritaire de la politique familiale est de favoriser l’autonomie des jeunes adultes. Le pourcentage tombe à 13 % dans la tranche d’âge 25-34 ans et ne varie pas ensuite avec l’âge.
 
 <!-- p. 11 -->
-<!-- pied-page: 11 -->
 
 ### B. LES AIDES AUX FAMILLES SONT-ELLES SUFFISANTES ?
 
@@ -263,7 +252,6 @@ Note : la question posée est « Les familles qui ont des enfants touchent des p
 [^3]: 3 La question porte sur les prestations familiales, pas sur les aides à la conciliation vie professionnelle-vie familiale ou à la parentalité ou à l’accueil du jeune enfant. 4 Berhuet S., Croutte P., Hoibian S., Lautie S., 2018, Prestations sociales et familiales, congé parental, aides au logement, aides aux grands enfants – Rapport d’étude réalisé pour la Cnaf, Collection des rapports n° 339, Crédoc, novembre. 5 Papuchon A., 2018, Un recul du sentiment selon lequel la protection sociale représente une charge excessive, La protection sociale en France et en Europe en 2016, Drees. 6 Grislain-Letrémy, C., Papuchon, A., 2017, La diminution du soutien aux transferts universels en France : les conceptions du système de protection sociale ébranlées par la crise de 2008 ?, Revue française des affaires sociales.
 
 <!-- p. 12 -->
-<!-- pied-page: 12 -->
 
 L’opinion que l’aide apportée par les prestations familiales est suffisante est très majoritaire chez les plus âgés (75 % chez les 70 ans ou plus), les retraités (73 %) ou les personnes sans enfant à charge (66 %) : ces personnes n’étant pas concernées par les prestations familiales, elles peuvent être réticentes à l’idée de payer pour des transferts dont elles ne profiteront pas. Elle est aussi très majoritaire chez les plus aisés (75 % des hauts revenus7) et les cadres (70 %) : ils ne perçoivent pas les prestations familiales sous condition de ressources et peuvent être touchés par la modulation des AF, les prestations familiales représentent une faible part de leur revenu disponible, ce qui peut les rendre réticents à payer pour des transferts dont ils profitent moins que d’autres.
 
@@ -298,7 +286,6 @@ Note : la question posée est « quel type d’aide faudrait-il selon vous privi
 [^7]: 7 Les enquêtes du Crédoc répartissent les familles en quatre catégories : bas revenus (revenus inférieurs à 70 % de la médiane) ; classes moyennes inférieures (entre 70 % et la médiane) ; classes moyennes supérieures (entre la médiane et 150 %) ; hauts revenus (revenus supérieurs à 150 % de la médiane).
 
 <!-- p. 13 -->
-<!-- pied-page: 13 -->
 
 Les prestations en nature arrivent largement en tête depuis une vingtaine d’année, choisies par environ 4 personnes interrogées sur 10. Les prestations en espèces sont, quant à elles, de moins en moins citées ces dernières années. Alors que de 1999 à 2010, plus de 2 personnes sur 10 les citaient comme le type d’aide à privilégier, seules 15 % font ce choix en 2018. À l’inverse, le pourcentage de Français choisissant les aides sous forme de soutien et de conseils progresse ces dernières années : il atteint 16 % en 2018 contre environ 10 % entre 1999 et 2016. En 2018, pour la première fois, les aides sous forme de soutien et de conseils sont au même niveau que les prestations en espèces.
 
@@ -319,7 +306,6 @@ Le principe d’universalité des aides est de plus en plus questionné. Interro
 [^8]: 8 Les enquêtes du Crédoc répartissent les familles en quatre catégories : bas revenus (revenus inférieurs à 70 % de la médiane) ; classes moyennes inférieures (entre 70 % et la médiane) ; classes moyennes supérieures (entre la médiane et 150 %) ; hauts revenus (revenus supérieurs à 150 % de la médiane). 9 Mais même pour les parents de famille nombreuse, c’est la réponse qui arrive en premier.
 
 <!-- p. 14 -->
-<!-- pied-page: 14 -->
 
 #### Graphique 4 : Les opinions émises sur le système des prestations familiales
 
@@ -336,7 +322,6 @@ Cette idée est majoritaire quel que soit le sexe, le niveau de revenu, le nivea
 [^10]: 10 Une autre source, le Baromètre d’opinion de la Drees, donne des résultats qui vont dans le même sens. En 2018, seuls 15 % des Français souhaitent donner autant d’allocations à toutes les familles. 33 % souhaitent donner des allocations familiales à toutes les familles mais davantage si leur revenu est inférieur à 6 000 € et 43 % souhaitent réserver les allocations familiales aux familles dont le revenu total est inférieur à 6 000 €.
 
 <!-- p. 15 -->
-<!-- pied-page: 15 -->
 
 Enfin, une très large majorité des Français (82 %) sont d’accord avec l’idée que les plus défavorisés par les prestations familiales sont les catégories moyennes. Cette opinion était déjà majoritaire au début des années 1990 (75 %) et a un peu progressé depuis (+ 7 points). Cette opinion est largement partagée quel que soit le niveau de revenu, la catégorie socioprofessionnelle, le niveau d’éducation ou la tranche d’âge. Elle progresse avec l’âge (73 % des 18-24 ans contre 87 % des ans ou plus). Elle ne dépend pas du sexe, ni du nombre d’enfants, ni du diplôme. Si les personnes à bas revenus (76 %) sont moins convaincues que les classes moyennes (83 %), ce sont les personnes à hauts revenus qui partagent le plus cette opinion (87 %).
 
@@ -351,7 +336,6 @@ Les familles aux revenus modestes arrivent en tête, et de très loin, depuis 20
 [^11]: 11 62 % des personnes avec 1 enfant à charge, 64 % de celles avec 2 enfants à charge et 68 % de celles avec 3 enfants à charge partagent cette opinion contre 54 % de celles qui n’ont pas d’enfant à charge. 12 Les réponses sur les prestations accordées aux plus démunis et celles sur les familles à aider en priorité viennent de deux enquêtes différentes : d’un côté l’enquête Conditions de vie et aspirations du Credoc, de l’autre le Baromètre d’opinion de la Drees. Il est possible aussi que les manières de formuler les questions induisent des réponses différentes alors que les deux questions sont proches. 13 Castell L., 2019, Pour un Français sur deux, la politique familiale devrait soutenir en priorité les familles modestes, Études et Résultats, n° 1126, Drees, octobre.
 
 <!-- p. 16 -->
-<!-- pied-page: 16 -->
 
 #### Graphique 5 : Opinions des Français sur les familles à aider en priorité
 
@@ -400,7 +384,6 @@ Les personnes avec un niveau de vie modeste sont davantage enclines que les pers
 Que les personnes aient un enfant à charge ou pas, la réponse qui arrive en tête est l’aide aux familles les plus modestes (44 % des premières contre 49 % des secondes) devant l’aide aux familles monoparentales (respectivement 21 % et 20 %). L’ordre est le même quel que soit le nombre d’enfants à charge ou l’âge des enfants. Cependant, sans surprise, les parents d’enfants de moins de 3 ans sont un peu plus nombreux (20 %) que la moyenne des Français (11 %) à penser qu’il faut aider en priorité les familles dont les deux parents travaillent et qui ont de jeunes enfants, et les parents avec trois enfants à charge un peu plus nombreux (16 %) que la moyenne (6 %) à penser qu’il faut aider en priorité les familles nombreuses.
 
 <!-- p. 17 -->
-<!-- pied-page: 17 -->
 
 ### F. EGALITE DE TRAITEMENT QUEL QUE SOIT LE RANG DE L’ENFANT ?
 
@@ -417,7 +400,6 @@ Les crèches et autres accueils collectifs arrivaient déjà largement en tête 
 [^14]: 14 Les réponses à cette question ne sont disponibles que depuis 2014 dans le Baromètre d’opinions de la Drees, ce qui empêche une analyse des évolutions sur longue période.
 
 <!-- p. 18 -->
-<!-- pied-page: 18 -->
 
 #### Graphique 6 : Opinions des Français sur le mode de garde ou d'accueil le plus bénéfique pour un enfant en bas âge
 
@@ -470,7 +452,6 @@ L’enquête Conditions de vie et aspirations du Crédoc est un dispositif d’e
 Depuis 2015, l’enquête d’hiver a changé de mode de collecte, passant d’une enquête en face à face à une enquête en ligne. Depuis le passage en ligne, l’enquête repose sur un échantillon de 3 000 personnes représentatives de la population âgée de 15 ans ou plus résidant en France, sélectionnées selon la méthode des quotas sur des critères de région de résidence, taille d’unité urbaine, âge, sexe, catégorie socioprofessionnelle et type d’habitat (logement individuel ou collectif). En face à face, le recueil s’effectuait auprès d’un échantillon de 2 000 personnes de 18 ans ou plus, en France métropolitaine.
 
 <!-- p. 19 -->
-<!-- pied-page: 19 -->
 
 ## II. Objectifs affichés et objectifs de fait des dépenses sociales et fiscales consacrées aux enfants au titre de la politique familiale
 
@@ -487,7 +468,6 @@ Plus fondamentalement, au-delà d’approches mettant plutôt en avant la prése
 [^15]: 15 Programmes qualité et efficience (PQE) jusqu’en 2020.
 
 <!-- p. 20 -->
-<!-- pied-page: 20 -->
 
 ## III. Quelles dépenses publiques prendre en compte et pour quels enfants ?
 
@@ -504,7 +484,6 @@ Ainsi, pour ouvrir droit aux prestations familiales, un enfant doit être à la 
 [^16]: 16 Jacques Commaille, Pierre Strobel, Michel Villac, La politique de la famille, La Découverte, Collection Repères, 2002. 17 Les enfants de 20 à 21 ans peuvent également ouvrir droit à une allocation forfaitaire d’allocation familiale lorsqu’ils sont l’aîné d’une famille de trois enfants ou plus.
 
 <!-- p. 21 -->
-<!-- pied-page: 21 -->
 
 Compte tenu de cette multiplicité d’âges limites, nous proposons de ne pas retenir de limite d’âge a priori, mais de se caler, dans chaque cas, sur la définition des enfants à charge retenue, puisque c’est elle qui définit les droits éventuels liés à la présence d’enfants18.
 
@@ -521,7 +500,6 @@ Une autre approche complémentaire, par exemple suivie par une récente publicat
 [^18]: 18 Cela n’interdit pas d’estimer, à partir d’une évaluation macro-comptable, un montant moyen de dépenses par enfant, en prenant pour dénominateur le nombre d’enfants de moins de 20 ou 21 ans par exemple. Voir Math A., 2014, Les dépenses consacrées par la société pour les enfants. Une évaluation du « coût des enfants, rapport pour le HCF ; Drees, 2015, « Au titre de la politique familiale, la Nation a consacré 4 % du PIB aux enfants en 2013 », in La protection sociale en France et en Europe en 2013, édition 2015, Drees. 19 Article R.112-2 CASF (précision provenant de l’article 1 de la loi n°94-629 du 25 juillet 1994 relative à la famille). 20 Le principe d’un rapport annuel au parlement a été introduit par l’article 42 de la loi n°94-629 du 25 juillet 1994 relative à la famille. 21 Cet article reprend un article qui figurait depuis 1956 dans le code de la famille et de l’aide sociale. 22 Pilorge C., Glotain M., Omalek L., 2020, « Au titre de la politique familiale, les dépenses sociales et fiscales liées aux enfants atteignent 4,7 % du PIB en 2017 – Compte de l’enfance », Les dossiers de la Drees, n° 50, Drees, février.
 
 <!-- p. 22 -->
-<!-- pied-page: 22 -->
 
 Circonscrire ces dépenses publiques consacrées aux enfants conduit d’abord à ne pas retenir les dépenses au titre de la conjugalité (principalement le quotient conjugal et les pensions de réversion).
 
@@ -536,7 +514,6 @@ In fine, le périmètre retenu par le Conseil de la famille comprend quatre cat�
 [^23]: 23 Le regroupement de prestations familiales opéré par la Commission des comptes de la Sécurité sociale diffère par exemple de celui retenu dans les travaux de la Drees sur le « compte de l’enfance ».
 
 <!-- p. 23 -->
-<!-- pied-page: 23 -->
 
 - Certains dispositifs fiscaux prennent en compte la présence et le nombre d’enfants dans le calcul de l’impôt. La mesure la plus importante est le mécanisme du quotient familial qui réduit l’impôt sur le revenu pour les familles avec enfants à charge (dans la limite d’un plafond). D’autres avantages fiscaux sont accordés aux familles avec enfants et doivent être inclus dans le champ d’étude : les divers crédits d’impôts pour la garde des enfants (garde d’enfants de moins de 6 ans hors du domicile de la famille, garde d'enfant à domicile, crédit d'impôt famille) et la réduction d’impôt au titre des frais de scolarité dans le secondaire. Il faudrait aussi en toute logique tenir compte de l’abattement de taxe d’habitation pour charge de famille ainsi que des exemptions et taux réduits qui diminuent les frais de succession sur les héritages et les donations24. La prise en compte de ces différentes dépenses fiscales présente une difficulté car elles ne sont pas retracées dans la comptabilité nationale. Il s’agit en effet de flux ou transferts fictifs : des « non revenus », « pertes de recettes », niches fiscales ou sociales et autres manques à gagner pour les budgets publics, ou inversement des non impôts/non prélèvements pour les ménages. Pour estimer leur montant et évaluer leurs effets redistributifs, il faut disposer d’outils de microsimulation. Ces outils permettent de simuler le quotient familial et les crédits d’impôts25. Les abattements de taxe d’habitation pour charge d’enfants sont en revanche très difficiles à évaluer avec ces outils. Il en est de même pour les taxes sur les héritages et les donations.
 
@@ -549,7 +526,6 @@ Ces différents champs sont intégrés en général dans les approches comptable
 [^24]: 24 En revanche, la non-imposition des prestations familiales, des minima sociaux ou des aides au logement n’est pas considérée comme une dépense en faveur des enfants. 25 Voir Pilorge C., Glotain M., Omalek L., 2020, « Au titre de la politique familiale, les dépenses sociales et fiscales liées aux enfants atteignent 4,7 % du PIB en 2017 – Compte de l’enfance », Les dossiers de la Drees, n° 50, Drees, février. 26 C’est le cas dans les travaux du Haut Conseil de la famille (2010, 2014) et dans le compte de l’enfance de la Drees (2020).
 
 <!-- p. 24 -->
-<!-- pied-page: 24 -->
 
 - De même, la prise en charge des frais de santé des enfants par les administrations publiques (prestations en nature de l’assurance maladie, complémentaire santé solidaire, aide médicale d’État…) est retracée dans un compte satellite de la protection sociale, le compte de la santé, sans que ce dernier cependant n’examine les dépenses consacrées spécifiquement aux enfants.
 
@@ -562,7 +538,6 @@ En dehors des dépenses d’éducation et de santé prenant la forme de transfer
 [^27]: 27 Math A., 2014, Coût des enfants et politiques publiques - Quelques enseignements d’une évaluation des dépenses consacrées par la société aux enfants, La revue de l’Ires, n° 83. 28 Dans le cadre de l’analyse des dépenses et recettes de la branche famille, nous examinons l’évolution des transferts vers d’autres branches mis à la charge de la branche famille, en particulier le transfert de la majoration pour trois enfants.
 
 <!-- p. 25 -->
-<!-- pied-page: 25 -->
 
 ### C. UNE ESTIMATION DES DEPENSES SOCIALES ET FISCALES EN FAVEUR DES ENFANTS
 
@@ -577,17 +552,15 @@ Le tableau 1 présente la répartition de ces dépenses :
 [^29]: 29 Haut conseil de la famille (2010), L’investissement de la nation en direction des familles, note adoptée par le HCF lors de sa séance du 9 septembre 2010. 30 « Au titre de la politique familiale, la Nation a consacré 4 % du PIB aux enfants en 2013 », in La protection sociale en France et en Europe en 2013 - édition 2015, Drees. « Effort social de la Nation en faveur des parents », in Couples et familles, édition 2015, coll. Insee Références. 31 Pilorge C., Glotain M., Omalek L., 2020, « Au titre de la politique familiale, les dépenses sociales et fiscales liées aux enfants atteignent 4,7 % du PIB en 2017 – Compte de l’enfance », Les dossiers de la Drees, n° 50, Drees, février. 32 Ibid. 33 85 Md€ pour 16,3 millions d’enfants de moins de 20 ans.
 
 <!-- p. 26 -->
-<!-- pied-page: 26 -->
 
 [^34]: 34 Ce qui explique de fortes variations du niveau des estimations selon les travaux, et surtout une difficulté à pouvoir en suivre les évolutions dans le temps. 35 Le Haut conseil de la famille (HCF), dans une précédente estimation, avait retenu 80 % des coûts de gestion de la branche famille (HCF, 2009, Présentation générale des dispositifs en faveur des familles, octobre). Cette hypothèse a ensuite été reprise pour une estimation pour l’année 2012 des dépenses consacrées aux enfants (Math A., 2014, Les dépenses consacrées par la société pour les enfants. Une évaluation du « coût des enfants », rapport pour le HCF).
 
 <!-- p. 27 -->
-<!-- pied-page: 27 -->
 
 #### Tableau 1 : Dépenses sociales et fiscales en faveur des enfants en 2017 sur le périmètre retenu par le HCFEA
 
 <!-- tableau id=p027-t126 pages=27 -->
-en milliards d’euros
+- **Titre** : en milliards d’euros
 
 |  |  |  |
 | --- | --- | --- |
@@ -624,30 +597,26 @@ Conformément aux hypothèses, ne sont pas pris en compte dans le périmètre ce
 -les prestations d’employeurs, prises en compte dans les travaux de la Drees, à hauteur de 360 millions d’euros, qui relèvent de la rémunération et des libéralités des employeurs, et non de dépenses publiques ou d’obligations légales ; - les aides sociales et fiscales différées qui complètent le revenu disponible de personnes âgées ayant élevé des enfants qui ne sont plus à leur charge, et plus précisément les droits familiaux de retraite (majoration de pension, majoration de durée d’assurance, AVPF). Ces droits familiaux de retraite, intégrés dans le périmètre étendu de la Drees, sont évalués à 20,7 Md€ en 2016, soit environ un point de PIB. La branche famille de la Sécurité sociale contribue aux droits familiaux de retraite à travers des transferts aux caisses de retraite, avec notamment une forte croissance durant les deux dernières décennies. Les droits familiaux et leurs évolutions sont présentés dans la partie II ; - les dépenses d’éducation. La dépense intérieure d’éducation (DIE) des administrations publiques s’élève à 123,5 Md€ en 2017 (sur un total de DIE de 154,2 Md€ en 2017), soit 5,4 % du PIB. Toutes ces dépenses publiques ne visent toutefois pas que des enfants. Si l’on exclut les dépenses de l’enseignement supérieur ou de type extrascolaire (formation professionnelle continue notamment), le total des dépenses publiques d’éducation pour les enfants s’élève à environ 96,0 Md€ en 2017, soit environ 4,2 % du PIB36 ; - la prise en charge des frais de santé des enfants37. Les dépenses publiques de santé pour la prise en charge des frais de santé des enfants par la Sécurité sociale ou l’État (prestations en nature de l’assurance maladie, complémentaire santé solidaire, CMU-C, ACS, AME) peuvent être estimées grossièrement à environ 20 Md€ ou un point de PIB38 ; - les autres politiques publiques bénéficiant, au moins en partie et indirectement aux enfants au travers des dépenses de fonctionnement des administrations publiques, dépenses non individualisables dans la comptabilité nationale. Si on retenait l’ensemble des dépenses de consommation finale collective des administrations publiques (environ 194 Md€ en 2019, soit 8 points de PIB) au prorata de la part des enfants dans la population (un quart environ), ce serait de l’ordre d’une bonne quarantaine de milliards d’euros, environ 2 points de PIB, qui pourraient ainsi être pris en compte dans une vision alors très extensive de la politique familiale. À titre d’exception et de façon résiduelle, il a été décidé de retenir une toute petite partie de ces dépenses avec les charges de gestion de la branche famille qui sont indispensables au versement des prestations.
 
 <!-- p. 28 -->
-<!-- pied-page: 28 -->
 
 [^36]: 36 Pour l’année 2012, une même approche aboutissait à un total de 92,5 Md€. Pour estimer les dépenses publiques pour les enfants de moins de 20 ans, une partie des dépenses de l’enseignement supérieur (au prorata des étudiants de moins de 20 ans dans le total des étudiants) avait été prises en compte pour aboutir à un total de 98,9 Md€, et même 100,2 Md€ en y ajoutant les bourses, soit 4,8 % du PIB (Math A., 2014, Les dépenses consacrées par la société pour les enfants. Une évaluation du « coût des enfants », rapport pour le HCF). 37 Les revenus de remplacements ou prestations en espèces (indemnités journalières) de l’assurance maternité ou pour les congés paternité sont prises en compte. Les indemnités journalières maladie sont exclues car elles ne visent pas des enfants. 38 Les enfants de moins de 20 ans, soit un quart de la population environ en 2012, représentaient 12,8 % du total de la consommation de services et biens médicaux (CSBM) financée par les administrations publiques, d’après une estimation. Voir Math A., 2014, « Coût des enfants et politiques publiques - Quelques enseignements d’une évaluation des dépenses consacrées par la société aux enfants », La revue de l’Ires, n° 83.
 
 <!-- p. 29 -->
-<!-- pied-page: 29 -->
 
 #### Tableau 2 : Autres dépenses figurant dans le compte enfance de la Drees et non prises en compte en 2017
 
 <!-- tableau id=p029-t126 pages=29 -->
-en milliards d’euros
+- **Titre** : en milliards d’euros
 
 |  |  |
 | --- | --- |
 | Prestations d’employeurs | 0,4 |
 | Droits familiaux de retraite (pour mémoire : transferts de la branche famille au titre des droits familiaux de retraite) | 20,7 (10,2) |
+
+- **Source** : HCFEA (compte de l’enfance de la Drees, 2020).
 <!-- /tableau -->
 
-Sources : HCFEA (compte de l’enfance de la Drees, 2020).
-
-#### Tableau 3 : Autres dépenses publiques liées aux enfants et non prises en compte en 2017
-
 <!-- tableau id=p029-t226 pages=29 -->
-Tableau 3 : Autres dépenses publiques liées aux enfants et non prises en compte en 2017
+- **Titre** : Tableau 3 : Autres dépenses publiques liées aux enfants et non prises en compte en 2017
 
 | Dépenses d’éducation | Une centaine de milliards d’euros (*) |
 | --- | --- |
@@ -664,7 +633,6 @@ Le champ d’analyse retenu dans ce rapport recouvre les prestations familiales 
 Ces dépenses sociales et fiscales consacrées aux enfants au titre de la politique familiale sont évaluées à 85,0 Md€ en 2017, ce qui représente environ 3,7 % du PIB ou 5 200 € par an par enfant de moins de 20 ans.
 
 <!-- p. 30 -->
-<!-- pied-page: 30 -->
 
 # PARTIE II
 
@@ -673,7 +641,6 @@ Ces dépenses sociales et fiscales consacrées aux enfants au titre de la politi
 # DE LA BRANCHE FAMILLE
 
 <!-- p. 31 -->
-<!-- pied-page: 31 -->
 
 ## I. Les évolutions de la branche famille à travers ses dépenses
 
@@ -698,7 +665,6 @@ Seules les prestations légales nettes sont prises en compte. Sont exclues de ce
 [^39]: 39 La majeure partie des transferts sert à financer des droits familiaux de retraite. 40 Voir aussi l’annexe 1 « 2006-2020 : une chronique des évolutions des dépenses de la branche famille à partir des rapports de la CCSS ». 41 Les comptes de la Cnaf avant 2002. Le passage des comptes de la Cnaf au compte de la branche famille à partir de 2002 a eu très peu d’impact sur les montants.
 
 <!-- p. 32 -->
-<!-- pied-page: 32 -->
 
 L’ALF, prestation familiale qui ne relève plus de la branche famille depuis 2016, est déduite des prestations légales nettes de la branche pour la période antérieure (1948-2015), toujours dans l’objectif de rendre les séries comparables dans le temps. Une solution alternative est de prendre les prestations légales nettes incluant l’ALF pour l’ensemble de la période 1948 à 2019, donc y compris, et de façon artificielle, pour la période 2016-2019. Cette option consistant à suivre les dépenses de prestations familiales en incluant l’ALF sur l’ensemble de la période est également présentée dans les graphiques (en pointillés) mais, comme cela ne change pas les conclusions, seules les évolutions des dépenses nettes de prestations familiales hors logement (de fait hors ALF) sont commentées ici.
 
@@ -707,7 +673,6 @@ Les autres changements de champ qu’a connu la branche famille, plutôt dans le
 [^42]: 42 Ou l’allocation aux handicapés adultes, prestation qui a précédé l’AAH, formellement créée en 1975. 43 Les deux régimes agricoles couvrent, d'une part, les salariés agricoles pour lesquels la compensation par le régime général a été instaurée à compter du 1er janvier 1963 et, d'autre part, les exploitants agricoles. Les recettes et les dépenses du régime des exploitants agricoles sont retracées dans les comptes de la Cnaf depuis le 1er janvier 1983. Cette intégration des exploitants agricoles dans les comptes de la Cnaf s’est faite moyennant une subvention de l’État (le Bapsa - budget annexe des prestations sociales agricoles des non-salariés) pour combler l’insuffisance de cotisations de ce régime pour couvrir les dépenses. Mais cette subvention sera supprimée en 1994, conjointement au Bapsa. 44 Jusqu’en 2014, les dépenses de prestations hors FNPF des régimes agricoles (c’est-à-dire les dépenses d’action sociale et de gestion) n’étaient pas retracées dans les comptes de la Cnaf. 45 Les collectivités locales de métropole en 1979-1980 ; les agents relevant des offices et établissements publics de l'État en 1991 ; la Banque de France, le Commissariat à l’énergie atomique, l’Institut national de la recherche agronomique, l’Agence nationale pour l’indemnisation des Français d’outre-mer en 1994 ; La poste au 1er juillet 2004 ; France Télécom et les fonctionnaires de l’État hors Éducation nationale au 1er janvier 2005 ; l’Éducation nationale au 1er juillet 2005 ; les agents de l’État en poste à l’étranger au 1er janvier 2010 ; les allocataires de la SNCF et de la RATP en 2012, d’EDF-GDF en 2013. Les industries électriques et gazières (IEG) ont été rattachées au régime général en 2013 ce qui a conduit à faire passer leur taux de cotisation aux allocations familiales de 5,2 % à 5,4 % (le taux de régime général applicable à ce moment) et leur taux maladie de 10,1 % à 11,1 %. Les dépenses des Caf en ont été majorées de 0,23 point en 2013.
 
 <!-- p. 33 -->
-<!-- pied-page: 33 -->
 
 #### L’évolution des dépenses de prestations familiales légales nettes en euros constants
 
@@ -726,7 +691,6 @@ Un deuxième ralentissement durable intervient entre 2007 et 2014. Le taux de cr
 [^46]: 46 La période 1946-1963 comporte cependant une période de baisse de 1956 à 1959. Le taux de croissance annuel moyen est de 9,9 % entre 1946 et 1956, passe à – 1,3 % entre 1956 et 1959, avant de repartir ensuite à la hausse, avec + 5,6 % entre 1959 et 1963. 47 Réforme de la Paje en 2014 impliquant un gel du montant de la prime de naissance et de l’allocation de base, des modifications portant sur les plafonds de ressource et une très forte baisse du montant du CLCA pour les familles au-dessus du plafond de l’allocation de base ; modulation des allocations familiales en 2015 se traduisant par une baisse du montant perçu pour 10 % des allocataires ; nouvelle réforme du CLCA (transformation en Prepare) en 2015 générant d’importantes économies notamment de 2016 à 2018 ; sous revalorisation de la Bmaf et des plafonds en 2012 et 2019 (avec des effets plafonds négatifs importants durant toutes ces années liés à des revalorisations plus faibles que les revenus des allocataires).
 
 <!-- p. 34 -->
-<!-- pied-page: 34 -->
 
 #### Graphique 1 : Évolution des dépenses de prestations familiales
 
@@ -787,7 +751,6 @@ Note : la courbe en trait continu représente les prestations légales nettes (h
 Plusieurs scénarios sont examinés. Ainsi, si la croissance des dépenses avait été nulle entre 2014 et 2019, leur montant serait supérieur de 2,7 Md€ en 2019 par rapport au montant effectivement observé (33,7 Md€ au lieu de 31,1 Md€). Si les dépenses avaient continué de croître au rythme annuel pourtant déjà ralenti de 0,5 % constaté entre 2007 et 2014, leur montant serait supérieur de 3,5 milliards en 2019 (34,6 Md€ au lieu de 31,1 Md€ ; voir graphique 2, courbe noire en trait pointillé). Enfin, si elles avaient augmenté au rythme modéré de 1,2 % (celui constaté sur la période 1990-2014), leur montant serait supérieur de 4,7 Md€ en 2019 (35,8 Md€ au lieu de 31,1 Md€), soit 15 % de plus (graphique 2, courbe rouge en trait pointillé).
 
 <!-- p. 35 -->
-<!-- pied-page: 35 -->
 
 #### Graphique 2 : Dépenses de prestations familiales nettes observées entre 1997 et 2019 et simulées sous les hypothèses d’une croissance des dépenses de respectivement 0,5 % et 1,2 % par an à partir de 2014
 
@@ -826,14 +789,13 @@ Sur la période 2012-2019, les économies résultant des mesures sont croissante
 [^48]: 48 Cour des comptes, 2017, Les réformes récentes des prestations familiales et de la fiscalité des familles : des transferts massifs, des questions en suspens, rapport, septembre. 49 HCFEA, 2019, Voies de réformes des congés parentaux dans une stratégie globale d’accueil de la petite enfance, rapport adopté le 13 février 2019. 50 Ne sont pas estimées les économies imputables aux sous revalorisations des seuils des prestations modulées selon les ressources ou des plafonds des prestations sous conditions de ressources.
 
 <!-- p. 36 -->
-<!-- pied-page: 36 -->
 
 Si on limite l’analyse aux effets des seules décisions prises à compter de 2014, donc en excluant celles déjà prises avant 2014 même si elles ont eu des effets durables (augmentation de l’ARS décidée en 2012, augmentations de l’ASF et du CF décidées en 2013, sous revalorisation de la Bmaf en 2012), alors les économies nettes se montent à environ 2,6 Md€ en 2019 par rapport à 2014 (ce qui représente 8,2 % des prestations familiales en 2019).
 
 #### Tableau 1 : Estimation de l'impact en cumul des réformes de prestations familiales sur les soldes annuels de la branche famille de 2012 à 2020
 
 <!-- tableau id=p036-t273 pages=36 -->
-en euros courants cumulés
+- **Titre** : en euros courants cumulés
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -860,7 +822,6 @@ en euros courants cumulés
 (*) estimation HCFEA (baisse des dépenses constatées en termes réels diminuées de la tendance à la baisse déjà à l’œuvre auparavant, de 3 % par an de 2008 à 2013, et non imputable à la réforme). (**) estimation HCFEA. Source : tableau n° 80 « Estimation de l'impact en cumul des réformes sur les soldes annuels de la branche famille et des administrations publiques de 2012 à 2020 » in Cour des comptes, Les réformes récentes des prestations familiales et de la fiscalité des familles : des transferts massifs, des questions en suspens, rapport septembre 2017 (la Cour des comptes se base elle-même sur des estimations de la DSS et de la Cnaf) ; calculs du SG du HCFEA.
 
 <!-- p. 37 -->
-<!-- pied-page: 37 -->
 
 #### L’évolution des dépenses de prestations familiales légales nettes en pourcentage du PIB
 
@@ -933,7 +894,6 @@ Prestations familiales (hors ALF)
 2018 b. entre 2000 et 2019
 
 <!-- p. 38 -->
-<!-- pied-page: 38 -->
 
 1,80%
 
@@ -960,7 +920,6 @@ Prestations familiales (hors ALF)
 Note : la courbe en trait continu représente les prestations légales nettes (hors prestations remboursées par l’État) de la branche famille (hors dépenses d’ALF avant 2016 ; hors AAH sur 1973-2010 ; hors API sur 1976-2009). La courbe en pointillés représente les prestations légales nettes y compris les dépenses d’ALF (dont les dépenses sont ajoutées pour la période 2016-2019). Les lignes verticales délimitent des périodes mises en avant dans le texte. Les données sont chahutées entre 1995 et 1997 en raison du passage en droits constatés en 1996. Source : calculs HCFEA à partir des données de la Cnaf (1946-2009) et de la commission des comptes de la Sécurité sociale (2010-2020).
 
 <!-- p. 39 -->
-<!-- pied-page: 39 -->
 
 ### B. L’EVOLUTION DES DEPENSES D’ACTION SOCIALE
 
@@ -981,7 +940,6 @@ L’évolution des dépenses d’action sociale en euros constants sur la pério
 [^51]: 51 Les données, disponibles sur la période 1978-2019, proviennent des rapports de la Commission des comptes de la Sécurité sociale depuis 2005 et de la Cnaf pour les données antérieures à 2005. Ces données sont comparables dans le temps. Au moins deux modifications ont néanmoins conduit à un élargissement quelque peu significatif du champ, ce qui tend à surestimer un peu l’augmentation réelle des dépenses d’action sociale : le passage en 2002 de données du compte Cnaf à des données du compte de la branche famille et l’intégration en 2014 des dépenses d’action sociale de la branche agricole (elles se montaient à 120 M€ en 2012). 52 Brochure « prestations familiales », Cnaf, 2014. Les données disponibles portent sur la période 1992-2018. 53 Hors dépenses d’allocations logement à caractère familial (ALF) exclues pour rendre la série homogène et comparable avant et après 2016 (année à partir de laquelle l’ALF a été transférée à l’État). 54 Voir « La redistribution entre ménages au travers des prestations versées par les Caf. Un changement important des priorités entre 1950 et 2018 » en annexe 3. 55 Les deux courbes sont quasiment confondues jusqu’en 2001, puis la courbe des dépenses fonctionnelles devient légèrement supérieure, de l’ordre de 200 M€, de 2002 à 2008. À partir de 2009 l’écart devient très important, atteignant 600 à 800 M€ courants selon les années, avec un maximum en 2012. Cet écart croissant pourrait traduire les efforts en matière d’investissement en EAJE, puisque les opérations en capital ne sont pas retracées dans les comptes de la Sécurité sociale et donc dans ceux de la branche famille.
 
 <!-- p. 40 -->
-<!-- pied-page: 40 -->
 
 #### Graphique 4 : Évolution des dépenses d’action sociale de 1997 à 2019
 
@@ -1020,12 +978,9 @@ La hausse des dépenses d’action sociale a été particulièrement forte sur l
 [^56]: 56 HCFEA, avril 2018, L’accueil des enfants de moins de 3 ans.
 
 <!-- p. 41 -->
-<!-- pied-page: 41 -->
-
-#### Tableau 2 : Taux de croissance annuel moyen des dépenses d’action sociale en euros constants de 1997 à 2019
 
 <!-- tableau id=p041-t117 pages=41 -->
-Tableau 2 : Taux de croissance annuel moyen des dépenses d’action sociale en euros constants de 1997 à 2019
+- **Titre** : Tableau 2 : Taux de croissance annuel moyen des dépenses d’action sociale en euros constants de 1997 à 2019
 
 |  | Dépenses de prestations extralégales nettes d’action sociale | Dépenses fonctionnelles d’action sociale |
 | --- | --- | --- |
@@ -1038,9 +993,9 @@ Tableau 2 : Taux de croissance annuel moyen des dépenses d’action sociale en 
 | 2012-2017 | 4,7 % | 3,5 % |
 | 2017-2018 | – 1,7 % | – 3,0 % |
 | 2017-2019 | 0,2 % |  |
-<!-- /tableau -->
 
-Source : calculs HCFEA à partir de données sur les dépenses des prestations extralégales nettes d’action sociale (commission des comptes de la Sécurité sociale 2005-2019 ; Cnaf 1978-2004) et sur les dépenses fonctionnelles d’action sociale (Cnaf 1992-2018).
+- **Source** : calculs HCFEA à partir de données sur les dépenses des prestations extralégales nettes d’action sociale (commission des comptes de la Sécurité sociale 2005-2019 ; Cnaf 1978-2004) et sur les dépenses fonctionnelles d’action sociale (Cnaf 1992-2018).
+<!-- /tableau -->
 
 #### L’évolution des dépenses d’action sociale au regard du PIB
 
@@ -1053,12 +1008,9 @@ La période 1997-2019 recouvre cependant différentes sous-périodes. La part de
 [^57]: 57 Pour un EAJE par exemple, les trois quarts des coûts de fonctionnement sont des charges de personnel. Cf. Cnaf, 2016, Les coûts de fonctionnement des crèches, l’E-ssentiel, n° 163.
 
 <!-- p. 42 -->
-<!-- pied-page: 42 -->
-
-#### Graphique 5 : La part des dépenses d’action sociale dans le PIB entre 1997 et 2019
 
 <!-- tableau id=p042-t113 pages=42 -->
-Graphique 5 : La part des dépenses d’action sociale dans le PIB entre 1997 et 2019
+- **Titre** : Graphique 5 : La part des dépenses d’action sociale dans le PIB entre 1997 et 2019
 
 |  |
 | --- |
@@ -1068,9 +1020,9 @@ Graphique 5 : La part des dépenses d’action sociale dans le PIB entre 1997 et
 | 0,19 0,19 0,18 0,18 0,18 0,17 0,18 |
 | 0,17 |
 | 0,15 0,15 0,15 0,15 0,14 0,14 0,14 |
-<!-- /tableau -->
 
-Source : calculs HCFEA à partir de données sur les dépenses des prestations extralégales nettes d’action sociale (commission des comptes de la Sécurité sociale 2005-2019 ; Cnaf 1978-2004).
+- **Source** : calculs HCFEA à partir de données sur les dépenses des prestations extralégales nettes d’action sociale (commission des comptes de la Sécurité sociale 2005-2019 ; Cnaf 1978-2004).
+<!-- /tableau -->
 
 #### Encadré 2 – L’évolution des dépenses d’action sociale avant 1997 :
 
@@ -1087,12 +1039,11 @@ Dans les années 1990, le freinage des années 1980 s’interrompt avec une augm
 | --- | --- | --- | --- | --- |
 | 1978-1992 | 31,9 % | 2,0 % | – 0,6 % | 0 % |
 | 1992-1997 | 17,7 % | 3,2 % | 11,9 % | 2,3 % |
+
+- **Source** : calculs HCFEA à partir de données de dépenses des prestations extralégales nettes d’action sociale).
 <!-- /tableau -->
 
-Source : calculs HCFEA à partir de données de dépenses des prestations extralégales nettes d’action sociale).
-
 <!-- p. 43 -->
-<!-- pied-page: 43 -->
 
 ### C. L’EVOLUTION DES DEPENSES DE TRANSFERTS DE LA BRANCHE FAMILLE
 
@@ -1109,7 +1060,6 @@ L’évolution des dépenses de transferts de la branche famille de 1978 à 2019
 [^58]: 58 Pour des montants relativement marginaux figurent en produits du compte de la branche famille des transferts provenant en sens inverse d’autres organismes. Aujourd’hui il s’agit : de transferts de la Caisse nationale de solidarité pour l'autonomie (CNSA) pour la prise en charge de la majoration spécifique de l’AEEH (allocation d'éducation de l'enfant handicapé) accordée aux personnes isolées (majoration créée en 2006) et les cotisations AVPF destinées aux bénéficiaires d’un congé de soutien familial depuis 2007 (devenu congé de proche aidant) ; des transferts du Fnal pour frais de gestion au titre du versement par les Caf de l’ALS et de l’APL pour le compte de l’État ; des transferts pour frais de gestion au titre du RSA. Jusqu’en 2005, il existait des transferts en provenance de la Cnam au titre de l’action sanitaire et sociale de travailleuses familiales des Caf ; lors de l’intégration du régime des exploitants agricoles à la branche famille en 1983, il existait aussi des transferts du Bapsa (budget annexe des prestations sociales agricoles des non-salariés) vers la Cnaf pour combler l’insuffisance de cotisations de ce régime au regard de ses dépenses (ces transferts seront supprimées en 1994 en même temps que la suppression du Bapsa). 59 Voir l’annexe 2 « Les droits familiaux de retraite et leurs évolutions ».
 
 <!-- p. 44 -->
-<!-- pied-page: 44 -->
 
 Encadré 3 Les transferts de la Cnaf vers d’autres organismes ne doivent pas être confondus avec :
 
@@ -1126,7 +1076,6 @@ Les dépenses de l’ensemble des transferts de la Cnaf ont augmenté de 1973 (1
 [^60]: 60 L’évolution des transferts au Fnal jusque 2014 est présentée plus loin. Ces transferts ont été supprimés en 2015 en guise de compensation de la baisse des taux de cotisations famille dans le cadre du « pacte de responsabilité » (2014-2016). 61 Il existe une légère rupture de série à compter de 2010. Avant 2010, les « autres transferts » vers d’autres organismes (102 M€ en 2018, variant entre 70 et 135 M€ durant les années 2010-2018) ne sont pas comptabilisés dans cette rubrique, mais intégrés (sans qu’on puisse les distinguer) dans une rubrique « autres charges nettes » du compte de la branche famille (compte de la Cnaf avant 2002). Les données avant 2010 sur les dépenses de transfert sont donc très légèrement sous-estimées. Par ailleurs, ne sont pas repris dans cette analyse des transferts aux montants très faibles : le versement ou transfert à l’Unaf, ainsi que, jusqu’en 2000, celui au fonds d’action sociale des travailleurs immigrés et de leur famille (Fastif puis Fas), qui trouvait son fondement dans le non versement des prestations familiales, ou à des taux bien plus faibles, d’abord aux Algériens (de l’Algérie coloniale), et plus généralement ensuite à tous les travailleurs immigrés dont les enfants résidaient dans le pays d’origine. Voir Math A., 1998, « Les allocations familiales et l'Algérie coloniale. À l'origine du FAS et de son financement par les régimes de prestations familiales », Recherche et Prévisions (Revue des politiques sociales et familiales), n° 53 pp. 35-44.
 
 <!-- p. 45 -->
-<!-- pied-page: 45 -->
 
 2001, l’augmentation va provenir des décisions de faire peser sur la branche famille de nouveaux transferts pour les majorations de pension, en deux temps : un premier bond supplémentaire d’environ 3 Md€ entre 2000 et 2003, un second d’environ 2 Md€ entre 2008 et 2011, année à partir de laquelle l’intégralité des majorations de pension du régime général et des régimes alignés est prise en charge par la branche famille. Ensuite, les dépenses (hors transferts au Fnal) augmentent progressivement de 9,9 Md€ en 2011 jusqu’à 10,6 Md€ en 2016 (en euros 2019), sous l’effet principalement de la hausse des cotisations AVPF. Et c’est leur tassement – en partie explicable par la baisse du nombre de bénéficiaires de l’AB et du CLCA/Prepare (qui constituent environ les 2/3 des bénéficiaires des cotisations AVPF), ainsi que de faibles revalorisations des retraites (qui ont un impact sur les majorations de pensions) – qui expliquent ensuite la baisse jusqu’à 10,3 Md€ en 2019.
 
@@ -1168,7 +1117,6 @@ Transferts majoration pension
 Source : CCSS (2010-2019) ; Cnaf (1978-2009). L’ensemble des transferts (hors Fnal) représente un peu plus d’un cinquième de la totalité des dépenses de la branche famille depuis 2011. Il en représentait 10,3 % en 1985, 11,3 % en 2000 et 16,5 % en 2007 (graphique 7). Les sommes consacrées à ces transferts représentent en 2019 l’équivalent du tiers des prestations familiales, contre 15 % environ au début des années 2000.
 
 <!-- p. 46 -->
-<!-- pied-page: 46 -->
 
 #### Graphique 7 : Dépenses de transferts (hors Fnal) : cotisations AVPF (Cnav) et autres transferts (caisses de retraite, FSV, assurance maladie) en pourcentage des dépenses nettes de la branche famille et en pourcentage des prestations familiales (hors AL) de 1978 à 2019
 
@@ -1229,7 +1177,6 @@ Assurance personnelle Cotisations maladie parent isolé Total
 Source : Cnaf.
 
 <!-- p. 47 -->
-<!-- pied-page: 47 -->
 
 #### Les transferts au Fonds national d’aide au logement (Fnal) de l’État jusqu’en 2014 au titre du remboursement de l’« allocation logement virtuelle »
 
@@ -1242,7 +1189,6 @@ Auparavant, ces transferts ont augmenté régulièrement jusqu’en 1995 pour at
 [^62]: 62 Le FNH, fonds national de l’habitat, a été fusionné avec le Fnal en 2006. Le Fnal a été créé en 1971 pour centraliser les recettes et les dépenses de l'allocation logement social (ALS), puis, à partir de 1993, également de l’aide aux associations logeant à titre transitoire des personnes défavorisées (ALT). 63 L’estimation de ce montant pouvait faire l’objet de discussions, l’État ayant été soupçonné de vouloir faire supporter une part toujours plus grande des APL à la branche famille par rapport à ce qu’aurait dû verser cette dernière. 64 Nous revenons sur ces aspects dans l’analyse de l’évolution des recettes de la branche famille.
 
 <!-- p. 48 -->
-<!-- pied-page: 48 -->
 
 #### Graphique 9 : Transferts au Fnal – allocation de logement virtuelle de 1978 à 2014
 
@@ -1283,7 +1229,6 @@ La durée du congé paternité n’ayant pas varié de 2002 à 2019 (11 jours), 
 [^65]: 65 Depuis 2013, le congé de paternité est devenu « congé de paternité et d’accueil de l’enfant » notamment pour tenir compte des situations où les deux parents sont des femmes. À partir de juillet 2021, ce congé est allongé et une partie est rendue obligatoire. 66 Article L.223-1 6° à 8° CSS. 67 Qui au passage aurait pu être rebaptisé congé de naissance ou congé d’accueil de l’enfant. 68 Avec un certain tassement depuis le début des années 2010, traduisant un effritement de l’effectivité de ce droit pour certains salariés (précaires et/ou ouvriers et employés), ce qui peut être considéré comme préoccupant (voir Gosselin H. et Lepine C., 2018, Évaluation du congé de paternité, rapport Igas, n°2018-022R, juin ; HCFEA,2019, Voies de réforme des congés parentaux dans une stratégie globale d’accueil de la petite enfance, rapport adopté par le Conseil de la famille le 13 février 2019).
 
 <!-- p. 49 -->
-<!-- pied-page: 49 -->
 
 #### Graphique 10 : Transfert pour les congés de paternité
 
@@ -1318,7 +1263,6 @@ La première est de percevoir l’une des prestations caractérisant la charge f
 [^69]: 69 Pour davantage d’informations, on peut utilement se reporter au rapport Fragonard (2015), en particulier l’annexe 7 sur l’AVPF, ou encore à l’éclairage « L’assurance vieillesse des parents au foyer » figurant dans le rapport de la CCSS de juin 2015. 70 La présentation faite ici des règles de l’AVPF est simplifiée. On trouvera des informations plus précises sur l’acquisition des cotisations AVPF sur le site caf.fr.
 
 <!-- p. 50 -->
-<!-- pied-page: 50 -->
 
 La deuxième condition porte sur les ressources du foyer qui ne doivent pas dépasser un certain plafond, sauf lorsque l’AVPF est attribuée au titre du bénéfice de l’AJPP ou au titre d’une personne handicapée (enfant ou adulte). Cette condition est automatiquement remplie quand le ménage bénéficie de certaines prestations sous condition de ressources comme l’AB ou le CF.
 
@@ -1335,7 +1279,6 @@ Les cotisations de l’AVPF sont financées par la Cnaf sous la forme d’un tra
 [^71]: 71 L’AVPF ne procure pas de points dans les régimes complémentaires, mais peut, dans certains cas, contribuer à améliorer le montant de la retraite complémentaire via la réduction du coefficient d’anticipation appliqué à l’Agirc-Arcco, qui dépend de la durée d’assurance acquise au régime général. 72 On trouvera des informations plus précises sur le site réglementaire de la Cnav (https://www.legislation. cnav.fr/Pages/texte.aspx?ID=57182) 73 Bac C.et Bridenne I., 2012, L’AVPF : un dispositif de politique familiale essentiel pour la retraite des femmes, cadr@ge, Cnav, n° 20. 74 Thibault F., 2013, Congé de paternité et droits familiaux de retraite : 10,3 millions de bénéficiaires des prestations indirectes financées par la branche Famille, L’e-ssentiel n° 133, Cnaf, mars.
 
 <!-- p. 51 -->
-<!-- pied-page: 51 -->
 
 #### Graphique 11 : Prise en charge des cotisations par la Cnaf et dépenses de pensions au titre de l’AVPF
 
@@ -1346,7 +1289,6 @@ Source: Drees, Cnav, Cnaf, DSS/6A (graphique tiré du rapport de la commission d
 [^75]: 75 En 2013, la moitié des nouvelles retraitées ont bénéficié du dispositif (une proportion en croissance, elles étaient 36,5 % en 2005). Les projections montrent que la proportion devrait se stabiliser autour de la moitié. Pour 15 % des nouvelles retraitées qui bénéficient du dispositif , l’AVPF est sans effet : elle ne permet d’améliorer ni le taux de liquidation, ni le coefficient de proratisation, ni le salaire annuel moyen (SAM) des 25 meilleures années, ou bien l’amélioration via l’augmentation du taux de liquidation et/ou du coefficient de proratisation est annulée par des effets négatifs provenant du SAM (13 % des nouvelles retraitées bénéficiaires de l’AVPF voient leur SAM diminuer à cause du dispositif AVPF, dont beaucoup d’assurées dont le SAM comprend moins de 25 salaires annuels avec une partie d’entre eux supérieurs au salaire reporté au compte au titre de l’AVPF). Le montant de la pension diminue même pour 1 % des nouvelles retraitées (CCSS, juin 2015). 76 À ce décalage s’ajoute également un décalage de calendrier entre la comptabilisation des cotisations AVPF et faisant l’objet d’un transfert de la Cnaf vers la Cnav, et les années, parfois bien antérieures, qu’elles viennent valider. 77 Ce qui les rapproche d’autres prises en charge de cotisations par la Cnaf qui existaient jusque 1999, cotisations d’assurance personnelle ou cotisations maladies pour des parents isolés.
 
 <!-- p. 52 -->
-<!-- pied-page: 52 -->
 
 Les cotisations AVPF sont également des prestations attribuées en temps réel, qui prennent la forme pour les personnes d’une affiliation à l’assurance vieillesse et la comptabilisation immédiate des cotisations versées (et des revenus correspondant) sur leur relevé de carrière. Certes, ces cotisations pourront (ou non d’ailleurs) se traduire en supplément de pension de retraite, généralement des décennies plus tard, mais ces validations de cotisations sont bien immédiatement enregistrées et acquises pour les personnes à travers l’attribution et le financement des cotisations AVPF par la Cnaf78. Si ces cotisations AVPF sont parfois légitimées par l’objectif d’améliorer ultérieurement la pension de retraite, et à ce titre il pourrait être défendu que ce devrait être au « système » de retraite de les prendre en charge, elles visent – c’est très fréquemment rappelé dans tous les rapports – à compenser sur les droits à retraite les effets négatifs de la présence d’enfants sur la carrière professionnelle (baisse des cotisations validées en raison d’interruptions de carrière), ce qui est clairement un objectif et une prérogative de la branche famille.
 
@@ -1361,7 +1303,6 @@ L’évolution des dépenses d’AVPF pour la branche famille sous la forme de t
 [^78]: 78 Ce qui là aussi les distinguent des remboursements par la Cnaf au FSV des majorations pour enfant des régimes de Sécurité sociale, droits gérés et décidés par les seules caisses de retraite, et sur lesquels la Cnaf n’intervient pas.
 
 <!-- p. 53 -->
-<!-- pied-page: 53 -->
 
 #### Encadré 4 – Principales évolutions de la législation de l’AVPF79
 
@@ -1384,7 +1325,6 @@ Jusqu’en octobre 2011, pour pouvoir bénéficier de l’AVPF au titre de la ch
 [^79]: 79 Liste probablement non exhaustive des évolutions de l’AVPF. Pour une description précise de l’évolution de la législation et une mise en contexte, on pourra notamment se reporter à l’article de Catherine Bac, 2011, Articulation entre les branches famille et retraite : une illustration avec l'AVPF, Retraite et société 2011/2, n° 61.
 
 <!-- p. 54 -->
-<!-- pied-page: 54 -->
 
 À compter de février 2014, la condition de ressources est supprimée lorsque l’AVPF est accordée au titre du bénéfice de l’allocation journalière de présence parentale et au titre de la charge d’une personne handicapée, enfant ou adulte.
 
@@ -1405,7 +1345,6 @@ Le montant atteint en 2019 est à peine supérieur à celui de 2009 (environ 5 M
 [^80]: 80 Brochure « prestations familiales », Cnaf, 2014.
 
 <!-- p. 55 -->
-<!-- pied-page: 55 -->
 
 5 Md€ 2019). Sur la période, le taux de cotisation augmente de 6,6 % (de 16,65 % en 2009 à 17,75 %), donc la faible augmentation des dépenses entre 2009 et 2018 s’explique par un mélange de faible augmentation du pouvoir d’achat du Smic temps plein et de baisse du nombre de bénéficiaires.
 
@@ -1476,7 +1415,6 @@ Dépenses nettes branche famille
 Source : calculs HCFEA (à partir de données CCSS et Cnaf - données lissées pour les années 1995-1998).
 
 <!-- p. 56 -->
-<!-- pied-page: 56 -->
 
 #### Les transferts aux régimes de retraite de la Sécurité sociale (ou au FSV avant 2016) au titre des majorations de pensions
 
@@ -1491,7 +1429,6 @@ Les montants des transferts ont mécaniquement augmenté au fur et à mesure de 
 [^81]: 81 Article L.223-1 5° CSS. 82 Ces majorations des autres régimes représentent des montants presque aussi élevés que les majorations des régimes de Sécurité sociale : 4,5 et 4,7 Md€ respectivement en 2016. À côté de ces majorations de pension (et des cotisations AVPF), figurent parmi les droits familiaux de retraite également les majorations de durée d’assurance (7 Md€ en 2016) et le coût des départs anticipés pour motifs familiaux (1,3 Md€ en 2016). Voir l’annexe 2 « Les droits familiaux de retraite et leurs évolutions ».
 
 <!-- p. 57 -->
-<!-- pied-page: 57 -->
 
 #### Graphique 14 : Transferts au titre des majorations pour enfants (FSV ou régimes de retraite de Sécurité sociale)
 
@@ -1526,7 +1463,6 @@ Sans ce basculement, la tendance de la branche famille à générer des excéden
 [^83]: 83 Depuis 1950, les montants des recettes – cotisations, remboursements d’allègements de cotisations et CSG – évoluent plutôt comme les salaires tandis que les prestations évoluent plutôt comme les prix, ce qui tend à générer un excédent structurel.
 
 <!-- p. 58 -->
-<!-- pied-page: 58 -->
 
 #### Graphique 15 : Solde de la branche avec et sans transferts au titre des majorations de pension
 
@@ -1569,7 +1505,6 @@ En se restreignant aux décisions prises à compter de 2009 et visant à augment
 [^84]: 84 Forte sous revalorisation de la Bmaf en 2012 ainsi que des plafonds (avec des effets plafonds négatifs importants durant toutes ces années liés à des revalorisations plus faibles que les revenus des allocataires) ; réforme de la Paje en 2014 impliquant un gel du montant de la prime de naissance et de l’allocation de base, des modifications portant sur les plafonds de ressource et une très forte baisse du montant du CLCA pour les familles au-dessus du plafond de l’allocation de base ; une modulation des allocations familiales en 2015 se traduisant par une baisse pour 10 % des allocataires ; une nouvelle réforme du CLCA (transformation en Prepare) en 2015 générant d’importantes économies notamment de 2016 à 2018. Voir la partie III « Les réformes des prestations familiales légales depuis 1998 ».
 
 <!-- p. 59 -->
-<!-- pied-page: 59 -->
 
 #### Graphique 16 : Solde de la branche avec et sans les suppléments de transferts au titre des majorations de pension à partir de 2009
 
@@ -1626,12 +1561,11 @@ Alors que les prestations légales représentaient environ 90 % des dépenses ne
 [^85]: 85 Les graphiques portent sur la période 1946-2019, mais les commentaires sont centrés sur les deux dernières décennies. Sur les évolutions sur longue période, on peut se reporter à l’annexe 3 « La redistribution entre ménages au travers des prestations versées par les Caf. Un changement important des priorités entre 1950 et 2018 ».
 
 <!-- p. 60 -->
-<!-- pied-page: 60 -->
 
 #### Tableau 3 : Répartition des dépenses nettes de la branche famille
 
 <!-- tableau id=p060-t113 pages=60 -->
-en %
+- **Titre** : en %
 
 |  | 2019 | 2015 | 2010 | 2005 | 2000 | 1995 | 1990 | 1985 | 1980 | 1978 | 1973 | 1972 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1640,9 +1574,9 @@ en %
 | Prestations extralégales nettes d’action sociale | 11,3 | 9,1 | 6,7 | 7,4 | 6,3 | 5,3 | 4,9 | 4,6 | 4,7 | 4,8 | 4,8 | 4,8 |
 | Transferts nets (y c. transferts Fnal jusqu’en 2014) | 20,6 | 18,7 | 23,2 | 21,6 | 18,5 | 19,3 | 18,2 | 13,7 | 7,0 | 4,0 | 3,3 | 0,0 |
 | Frais de gestion et autres charges nettes | 5,8 | 5,3 | 5,1 | 4,6 | 3,8 | 3,7 | 3,8 | 4,2 | 4,3 | 4,4 | 4,4 | 4,4 |
-<!-- /tableau -->
 
-Note : les données avant 1978 sont reconstituées avec les données de dépenses de prestations légales et de transferts qui sont connues et sous l’hypothèse que les dépenses d’action sociale représentent 4,8 % du total (soit la part de 1978 et la part moyenne pour 1978-1982) et que les frais de gestion et autres charges nettes représentent 4,4 % du total (soit la proportion de 1978 et la proportion moyenne des années 1978-1981). Le champ de la branche famille a été fortement modifié entre 2014 et 2016 ce qui peut avoir un effet aussi sur cette ventilation des dépenses. Ainsi, l’ALF, dont la charge a été transférée à l’État, ne figure plus dans les dépenses de prestations légales à compter de 2016 et le transfert au Fnal pour les APL aux familles ne figure plus dans les dépenses de transferts à compter de 2015. Source : calculs HCFEA à partir des données CCSS (2008-2020) et Cnaf (1946-2010).
+- **Note** : les données avant 1978 sont reconstituées avec les données de dépenses de prestations légales et de transferts qui sont connues et sous l’hypothèse que les dépenses d’action sociale représentent 4,8 % du total (soit la part de 1978 et la part moyenne pour 1978-1982) et que les frais de gestion et autres charges nettes représentent 4,4 % du total (soit la proportion de 1978 et la proportion moyenne des années 1978-1981). Le champ de la branche famille a été fortement modifié entre 2014 et 2016 ce qui peut avoir un effet aussi sur cette ventilation des dépenses. Ainsi, l’ALF, dont la charge a été transférée à l’État, ne figure plus dans les dépenses de prestations légales à compter de 2016 et le transfert au Fnal pour les APL aux familles ne figure plus dans les dépenses de transferts à compter de 2015. Source : calculs HCFEA à partir des données CCSS (2008-2020) et Cnaf (1946-2010).
+<!-- /tableau -->
 
 #### L’évolution des dépenses de la branche famille
 
@@ -1657,7 +1591,6 @@ Pour pouvoir analyser les évolutions, les dépenses hors logement sont égaleme
 [^86]: 86 D’autres changements du champ de la branche famille sont intervenus dans le passé mais ont eu des effets beaucoup plus marginaux s’agissant des dépenses nettes de la branche famille. Par exemple, le transfert à l’État de l’AAH et de l’API en 2009 n’a pas eu d’impact sur les dépenses nettes de la branche car les dépenses correspondantes étaient déjà remboursées par l’État, depuis 1983 pour l’AAH et depuis 1999 pour l’API, et donc elles étaient déjà non comptabilisées dans les dépenses nettes de la branche.
 
 <!-- p. 61 -->
-<!-- pied-page: 61 -->
 
 Une autre alternative pour raisonner à champ constant consiste à reconstituer une série pour la période commençant en 2015 en faisant l’hypothèse que ces transferts de charges vers l’État à partir de 2015 n’ont pas eu lieu. Sont donc ajoutées d’une part les dépenses d’ALF à la charge de l’État depuis 2016 et d’autre part la partie des dépenses d’APL pour les familles (allocation logement virtuelle correspondant aux transferts vers le Fnal jusqu’en 2014) depuis 201587. Cette alternative est représentée par la courbe rouge en trait pointillé.
 
@@ -1676,7 +1609,6 @@ La baisse des dépenses nettes (hors logement) en euros constants atteint 4,1 % 
 [^87]: 87 Elles sont estimées en prenant 57,5 % des dépenses totales d’APL de 2015 à 2019, 57,5 % étant la proportion moyenne constatée sur la période 2007-2014 pour les transferts au Fnal (57,65 % en 2014). 88 Les évolutions annuelles moyennes pour dépenses nettes hors logement et hors transferts pour majorations de pensions progressivement mises à la charge de la branche famille entre 2001 et 2011 (courbe noire pointillé) sont de 2 % pour 2002-2007, 0,7 % pour 2007-2012, 0,3 % pour 2012-2017 et – 1,7 % pour 2017-2019.
 
 <!-- p. 62 -->
-<!-- pied-page: 62 -->
 
 -une augmentation des dépenses d’action sociale (11,3 % du total des dépenses en 2019) en euros constants de 15,8 % au total entre 2014 et 2019, l’essentiel de cette hausse étant intervenu entre 2014 et 2017, avant une stagnation entre 2017 et 2019 (voir I.B « L’évolution des dépenses d’action sociale ») ; - une baisse des dépenses de transferts (20,6 % des dépenses en 2019) en euros constants de 1,1%89 et une baisse des frais de gestions et autres charges nettes (2 % des dépenses en 2019), de 4,2 %.
 
@@ -1757,7 +1689,6 @@ Dépenses nettes + APL familles après 2014 et ALF après 2015 b. de 1999 à 201
 [^89]: 89 Une hausse de 2 % entre 2014 et 2016 puis une baisse de 3 % de 2016 à 2019 (voir I.C. « L’évolution des dépenses de transferts de la branche »).
 
 <!-- p. 63 -->
-<!-- pied-page: 63 -->
 
 65000
 
@@ -1794,7 +1725,6 @@ De 2007 à 2012, la part des DNHL dans le PIB augmente en moyenne de 1,7 % par a
 De 2012 à 2014, la part des deux indicateurs dans le PIB continue d’augmenter, de 0,8 % en moyenne par an.
 
 <!-- p. 64 -->
-<!-- pied-page: 64 -->
 
 2014 constitue une rupture avec une baisse de 2,2 % par an entre 2014 et 2017, baisse qui s’accentue, au rythme de 2,7 % par an de 2017 à 2019 (la baisse est identique pour les deux indicateurs examinés), soit une baisse de 2,4 % par an en moyenne de 2014 à 2019.
 
@@ -1893,7 +1823,6 @@ Dépenses nettes + ALF et APL familles après 2015 dépenses nettes Dépenses ne
 Note : de légères ruptures de séries ont lieu entre 2007 et 2009, en 1995 et en1996 (notamment en raison du passage en droits constatés et la revalorisation rétroactive de la Bmaf). Les données sur les prestations familiales et les transferts sont connues. Les données avant 1978 sont reconstituées pour les dépenses d’action sociale et les frais de gestion et autres charges nettes, sous l’hypothèse que les premières représentent 4,8 % du total (soit leur niveau de 1978, dernière année connue, et leur niveau moyen des années 1978-1982) et que les secondes représentent 4,4 % du total (soit leur niveau de 1978 et leur niveau moyen des années 1978-1981). Source : calculs HCFEA à partir des données CCSS (2008-2020) et Cnaf (1946-2010).
 
 <!-- p. 65 -->
-<!-- pied-page: 65 -->
 
 #### d. La rupture des dépenses de la branche famille intervenue à partir de
 
@@ -1912,7 +1841,6 @@ Il convient de souligner que ces évaluations sont des ordres de grandeur et ne 
 [^90]: 90 En fait sont pris en compte des réformes déjà prises mais ayant des effets à venir. 91 + 5,3 % à comparer à – 4,1 % et – 5,1 %, soit une différence de l’ordre de 9 à 10 %. 92 + 9 % à comparer à – 4,1 % et – 5,1 %, soit une différence de l’ordre de 13 à 14 %.
 
 <!-- p. 66 -->
-<!-- pied-page: 66 -->
 
 #### Graphique 19 : Dépenses nettes de la branche famille de 1999 à 2019
 
@@ -1951,7 +1879,6 @@ Dépenses nettes hors logement + prévisions PLFSS 2014
 Source : calculs HCFEA à partir des données (CCSS 2008-2020) et Cnaf (1999-2010). Les lignes en pointillés représentent l’évolution projetée à l’échéance 2017 dans le PLFSS pour 2014 présenté à l’automne 2013.
 
 <!-- p. 67 -->
-<!-- pied-page: 67 -->
 
 ## II. Les évolutions de la branche famille à travers ses recettes et son solde
 
@@ -1970,7 +1897,6 @@ Cette particularité permet de relire les évolutions de la branche famille en t
 -1950-1974, période durant laquelle les marges de manœuvre dégagées par le différentiel entre les recettes et les dépenses ont surtout permis de baisser le taux des cotisations affectées à la branche famille et par là même de limiter la dynamique des recettes et éviter la formation ou l’accroissement des excédents (B) ; - 1974-2014, longue période durant laquelle la branche s’est vue garantir de façon remarquablement stable des ressources évoluant au même rythme que la croissance, y compris après la forte modification de la composition de ses ressources à partir du début des années 1990 (CSG, compensation des allègements de cotisations). La question est alors de savoir la façon dont les marges de manœuvres générées par des recettes dynamiques ont été utilisées, et donc à quelles dépenses les moyens supplémentaires ont été affectés. Durant cette période, on peut distinguer une sous période commencée en 2011, des changements portant sur les recettes affectées (CSG, ITAF) ayant créé un cadre plus instable et incertain pour les recettes (C) ; - 2014-2019 est une période difficile à analyser en raison de fortes modifications du champ de la branche famille dans le cadre du pacte de responsabilité. Il est cependant possible de montrer que cette période marque une rupture, avec pour la première fois depuis quatre décennies un décrochage des recettes (même après correction du changement de champ) qui ont cessé de suivre l’évolution des revenus (D).
 
 <!-- p. 68 -->
-<!-- pied-page: 68 -->
 
 ### A. L’IMPORTANCE D’ANALYSER CONJOINTEMENT LES EVOLUTIONS DES RECETTES ET DES
 
@@ -1987,7 +1913,6 @@ La Cour des comptes rappelle ce constat ainsi :
 « Les cotisations sociales et de CSG sur les revenus d’activité affectées à la branche famille, qui constituent une part prépondérante de ses recettes, évoluent comme la masse salariale qui, sauf exception, augmente chaque année en termes réels sous l’effet de créations d’emplois et d’augmentations salariales plus rapides que l’évolution des prix à la consommation. En revanche, (…), les prestations versées par la branche famille sont indexées sur les prix, et non sur les salaires. Un autre facteur de décalage structurel de l’évolution des dépenses par rapport à celle des recettes tient à l’incidence de l’indexation sur les prix ou, certaines années, le gel des plafonds de ressources des prestations sur l’éligibilité des ménages à ces dernières. Sous l’effet d’une augmentation de leurs revenus plus rapide que celle des prix à la consommation, un nombre tendanciellement croissant d’allocataires cessent d’en bénéficier ou continuent à en bénéficier dans des conditions moins favorables. (…) Ainsi, à moins de mesures nouvelles en dépenses (revalorisation de prestations existantes, hausse des prestations collectives d’action sociale) ou de mesures de périmètre (redéploiement de recettes à son détriment, transfert de dépenses provenant d’autres entités), la branche famille serait appelée à dégager un excédent croissant »93.
 
 <!-- p. 69 -->
-<!-- pied-page: 69 -->
 
 L’évolution du solde de la branche (graphique 20) résulte donc certes de facteurs structurels (évolutions sociodémographiques notamment) et conjoncturels (croissance ou au contraire ralentissement économique) qui agissent sur les dépenses et les recettes, mais elle est aussi le résultat des décisions politiques ou réformes affectant les dépenses ou les recettes. Le solde est en ce sens largement construit et son évolution ne peut être lue et comprise seulement à partir des seules données liées à la conjoncture économique ou aux évolutions structurelles de la société.
 
@@ -2088,7 +2013,6 @@ Sources : 2020-2024, prévisions PLFSS pour 2021.
 [^93]: 93 Cour des comptes, 2017, Rapport sur l’application des lois de financement de la Sécurité sociale, septembre.
 
 <!-- p. 70 -->
-<!-- pied-page: 70 -->
 
 ### B. 1950-1974 : LA TENDANCE A GENERER UN EXCEDENT STRUCTUREL A PERMIS UN
 
@@ -2137,7 +2061,6 @@ CSG sur salaire brut (sur 95 % du salaire jusque 2004, puis 97 % jusque 2011, pu
 Comme la période est marquée par une forte croissance des salaires réels à partir de 1960, cette baisse des taux de cotisations (et le transfert de fait vers les risques maladie et vieillesse) a quand même permis une augmentation des recettes suffisantes pour répondre à la croissance du nombre de familles bénéficiaires et même d’augmenter quelque peu le pouvoir d’achat des prestations familiales durant la période. Le pouvoir d’achat de la Bmaf augmente ainsi de 20 points environ de 1950 à 1974, dont 16 points entre 1960 et 1974. Cependant, cette légère augmentation du pouvoir d’achat des prestations familiales n’empêche pas une forte paupérisation des prestations relativement aux salaires ou aux revenus. Par exemple, pour les couples avec deux ou trois enfants, le montant des prestations familiales rapporté au niveau de vie (revenu disponible brut par unité de consommation) est divisé par 3 environ ; et par 3,5 environ par rapport au salaire moyen par tête94. De fait, la place des prestations familiales a fortement diminué dans le budget des familles durant cette période
 
 <!-- p. 71 -->
-<!-- pied-page: 71 -->
 
 L’excédent généré structurellement par le décalage entre l’évolution des dépenses indexées sur les prix et celles des recettes indexées sur les salaires a donc été principalement utilisé jusqu’en 1974 pour réduire le taux des cotisations famille employeur, et plus secondairement pour améliorer le pouvoir d’achat des prestations. Les dépenses de prestations familiales augmentent modérément d’environ 1 % en moyenne en termes réels à partir de 1960, une croissance qui sert durant la période à augmenter un peu le pouvoir d’achat et à absorber la croissance du nombre de bénéficiaires. Durant cette période, l’architecture des prestations familiales reste la même : allocations familiales, allocation de salaire unique, allocations prénatales et de maternité (devenues postnatales en 1975), allocations logement (famille). Leurs règles d’attribution ne connaissent en outre pas de modifications majeures95.
 
@@ -2152,12 +2075,11 @@ La période entre 1974 et 2014 est marquée par un très fort changement de la s
 [^94]: 94 Voir l’annexe 4 « L’évolution de la base mensuelle des allocations familiales (Bmaf) et du montant de quelques prestations familiales sur longue période (1940-2019) ». 95 On peut noter notamment : une légère hausse du taux de la Bmaf pour les AF 2 enfants en 1954, et pour les AF 3 enfants en 1954, 1969 et 1970 ; des reculs des limites d’âge des enfants pour les AF ; une augmentation des majorations pour âge des AF ; une lente baisse du taux effectif de l’allocation de salaire unique (en % de la Bmaf) de 1955 à 1977, ainsi qu’un durcissement de ses conditions d’attribution (âge maximal des enfants ; mise sous condition de ressources en 1972). 96 Le déplafonnement des cotisations en 1989 et 1990 n’avait rien changé quant à la structure des recettes de la branche. 97 Il s’agit de recettes nettes, dont nettes des éventuels remboursements par l’État de prestations versées pour le compte de l’État.
 
 <!-- p. 72 -->
-<!-- pied-page: 72 -->
 
 #### Graphique 22 : Évolution de la composition des recettes nettes de la branche famille de 1980 à 2019
 
 <!-- tableau id=p072-t133 pages=72 -->
-en %
+- **Titre** : en %
 
 | Cotisations | Cotisations |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2204,14 +2126,13 @@ en %
 Le très fort changement intervenu dans la composition des recettes à partir du début des années 1990 n’a pas eu d’effet significatif sur l’évolution des ressources sur lesquelles la branche peut compter. En effet, les nouvelles recettes (CSG, remboursement intégral des allègements de cotisations) évoluent elles-mêmes peu ou prou au même rythme que les cotisations auxquelles elles se sont substituées, et dans tous les cas bien plus rapidement que les prix.
 
 <!-- p. 73 -->
-<!-- pied-page: 73 -->
 
 À la différence de la période antérieure au milieu des années 1970 durant laquelle, la part des recettes nettes de la branche famille dans le PIB avait beaucoup diminué, d’environ un tiers entre 1950 et le milieu des années 197098, cette part est ensuite restée remarquablement stable : 2,68 % en 1978, 2,62 % en 2014 (graphique 23)99. Exprimée en pourcentage des revenus du travail bruts, elle a même légèrement augmenté, la différence avec l’évolution en pourcentage du PIB reflétant un partage de la valeur ajoutée un peu plus défavorable pour les revenus du travail. La principale conclusion est que les recettes de la branche famille ont globalement évolué au même rythme que le PIB et les revenus du travail jusqu’en 2014. Au moins jusqu’à cette date, l’explication des évolutions du solde de la branche, et en particulier des périodes de déficit (par exemple 2008-2017), n’est donc pas à chercher du côté de décisions qui auraient affecté les ressources, mais du côté des facteurs conjoncturels (ralentissement économique) et des décisions portant sur les dépenses, en particulier les transferts de nouvelles charges sur la branche (cf. I.C).
 
 #### Graphique 23 : Recettes nettes de la branche famille en pourcentage des revenus du travail bruts et du PIB
 
 <!-- tableau id=p073-t319 pages=73 -->
-en %
+- **Titre** : en %
 
 |  |
 | --- |
@@ -2233,7 +2154,6 @@ Note : recettes nettes (de remboursements de prestations par l'État) – champ 
 [^98]: 98 De 4,1 % du PIB en moyenne dans les années 1950 selon nos calculs à 2,68 % en 1978. 99 Des petites inflexions sont néanmoins perceptibles (hausse de 1978 à 1984 puis légère baisse jusqu’au milieu des années 1990)
 
 <!-- p. 74 -->
-<!-- pied-page: 74 -->
 
 En 1991 le remplacement des cotisations familles dont le taux baisse de 7 % à 5,4 % par 1,1 point de CSG est également neutre ou quasiment pour la branche102.
 
@@ -2242,7 +2162,6 @@ Les exonérations de cotisations familles sont également compensées. Même si 
 100 Les déplafonnements opérés entre 1967 et 1991 dans l’ensemble des branches de la Sécurité sociale ont été un moyen de dégager des recettes nouvelles tout en diminuant le caractère régressif des cotisations (ces dernières deviennent quasiment proportionnelles aux revenus d’activité). 101 Pour compenser le déplafonnement, le taux de cotisation aurait dû être de 7,34 % et non de 7 % (Béthouart B. et Steck P., 2012, « Prestations familiales : une histoire française », Cahier d'histoire de la Sécurité sociale, n° 6, Paris, Comité d'Histoire de la Sécurité sociale). L’État a certes compensé la perte en 1990 par l’affectation d’une taxe sur les tabacs mais cette dernière n’a pas été reconduite ensuite, ce qui est une illustration du caractère peu sûr de compensations par des Itaf, décidées annuellement lors du collectif budgétaire, en comparaison de recettes affectées durablement, comme les cotisations. 102 L’opération visait également à permettre une hausse de la cotisation patronale vieillesse de 1,6 point sans augmenter le coût du travail. La CSG n’a pas trop entamé non plus le pouvoir d’achat des salariés car elle s’est substituée à des prélèvements (non affectés à la branche famille) sur les revenus qui avaient été créés à partir de 1983 (le prélèvement dit « Delors » de 1 % sur tous les revenus, remplacé lui-même par un autre prélèvement à partir de 1985). 103 Loi n°94-637 du 25 juillet 1994, art. L.131-7 CSS et LO 111-3 CSS. 104 Les circuits pour compenser les exonérations pour la branche famille ont changé plusieurs fois au cours du temps : des transferts de l’État jusqu’en 1999, puis de 2000 à 2003 des transferts d’un fonds de l’État, le Fonds de financement de la réforme des cotisations patronales de Sécurité sociale (Forec) lui-même financé par des Itaf, puis de nouveau des transferts budgétaires en 2004 et 2005, puis à partir de 2006 une ribambelle d’Itaf affectés directement à la branche famille et modifiés d’une année à l’autre, avec ajustement pour une compensation intégrale à l’euro près jusqu’en 2010, et à partir de 2011, des Itaf affectées ex ante mais pour solde de tout compte. 105 Article 34 de la loi n°94-629 du 25 juillet 1994 relative à la famille. 106 L’argument a ainsi été souvent évoqué selon lequel la dualisation du financement, entamée dans les années 1990 avec des recettes fiscales (CSG et Itaf), portait en germe le danger d’une dualisation des prestations servies. La crainte était qu’une telle dualisation puisse conduire à une séparation entre un système contributif dit d’assurance et un système non contributif dit, par antiphrase, de solidarité ou d’assistance, avec appauvrissement de ce dernier une fois la déconnection opérée. Le risque chômage dans les années 1980 et le risque vieillesse avec la création du Fonds de solidarité vieillesse en 1993 ont connu des réformes en ce sens. Mais la branche famille constitue un contre-exemple puisqu’une telle déconnection n’a pas eu lieu. Plusieurs sources se combinent pour financer des prestations à des familles, que ces dernières aient ou non cotisé, l’organisme est toujours le même pour tous, et tous bénéficient d’au moins une partie des prestations, un constat qui plaide d’ailleurs pour le maintien d’un socle suffisant de prestations en espèces et en nature qui restent attribuées sans condition de ressources.
 
 <!-- p. 75 -->
-<!-- pied-page: 75 -->
 
 #### Les marges de manœuvre de la branche famille ou l’utilisation des excédents structurels de 1974 à 2014
 
@@ -2261,7 +2180,6 @@ Dans les années 1970 et 1980, malgré un contexte économique beaucoup plus dif
 [^107]: 107 Au petit bémol près de l’annulation en 1994 des créances de la branche Maladie sur les autres branches, avec la reprise de la dette de la Sécurité sociale par l’État et la création de la Cades (voir plus loin). 108 Ce constat est évidemment à nuancer. Des mesures d’économies ont été prises dans les moments les plus difficiles. Par exemple la mise sous condition de ressources en 1996 de l’allocation pour jeune enfant (APJE) dite longue (qui deviendra allocation de base de la Paje) servie jusqu’aux 3 ans du benjamin ; la réduction du délai de prescription (rétroactivité) de certaines prestations en 1996, comme les aides au logement (de 2 ans à 3 mois) ; l’épisode de la mise sous condition de ressources des allocations familiales en 1997-1998. 109 Voir l’annexe 3 « La redistribution entre ménages au travers des prestations versées par les Caf. Un changement important des priorités entre 1950 et 2018 ».
 
 <!-- p. 76 -->
-<!-- pied-page: 76 -->
 
 Au début des années 1990, toujours en raison de recettes évoluant au même rythme que les revenus du travail, donc plus rapidement que des prestations dont le pouvoir d’achat n’est même pas toujours maintenu (gel en 1996), et en raison également des évolutions démographiques (le nombre des naissances n’a jamais été aussi bas avec un minimum d’environ 740 000 en 1993 et 1994), la branche famille a pu finalement, malgré le ralentissement économique de 1993 à 1997, disposer de quelques marges de manœuvre pour améliorer la palette de ses interventions. Les mesures, en matière de prestations familiales et d’action sociale, vont surtout relever de la politique de conciliation travail-famille ou de garde des jeunes enfants.
 
@@ -2270,7 +2188,6 @@ Des prestations familiales sont améliorées, d’autres sont créées : l’aid
 110 Allocation d’orphelin en 1970, étendue et améliorée en 1975 et 1978 (ancêtre de l’actuelle allocation de soutien familial) ; allocation aux mineurs handicapés en 1971 (deviendra allocation d’éducation spéciale en 1975 puis allocation d’éducation de l’enfant handicapé en 2006) ; allocation de frais de garde en 1972 (ancêtre des actuels compléments de mode de garde de la Paje) ; prêts d’installation aux jeunes ménages à revenus modestes en 1972, améliorés en 1975 ; allocation vieillesse des mères de famille en 1972 qui sera étendue aux pères au foyer en 1978 et deviendra allocation vieillesse des parents au foyer (AVPF) ; allocation de rentrée scolaire en 1974 ; allocation postnatale en 1975 (ancêtre de l’allocation de base de la Paje), allocation de parent isolé en 1976 (qui deviendra RSA majoré en 2009), complément familial en 1978 (à la place de l’allocation de salaire unique). Dans la même veine, notons, hors prestations familiales, la création de l’allocation de logement à caractère social en 1971 et l’aide personnalisée au logement (APL) en 1977, plus généreuse que l’allocation de logement familial et a priori financé par un fond dédié (Fnal), mais dont la partie majoritaire concernant des familles va être mise à la charge de la branche famille. 111 Le taux de la Bmaf pour AF aux familles de deux enfants est fortement augmenté en 1981 et 1982, celui pour les AF aux familles de trois enfants est fortement augmenté en 1978, 1979, 1980 et 1981 (il le sera encore mais marginalement en 1982 et en 1986). La création du complément familial en 1978 (en remplacement de l’ASU) pour les familles disposant de faibles ressources ayant au moins trois enfants ou un enfant de moins de 3 ans se traduit par une augmentation des montants attribués. Les allocations postnatales sont majorées pour la troisième naissance en 1980 (elle sera diminuée de moitié en 1983, puis intégrée en 1985 avec les allocations prénatales et le CF pour les familles ayant un enfant de moins de 3 ans dans la nouvelle allocation jeune enfant, devenue allocation pour jeune enfant en 1987) ; un supplément de revenu familial est créé en 1980, destiné à garantir un revenu minimum aux familles de trois enfants et plus (il disparaîtra avec la création du RMI en 1988). 112 Elle se substitue à la prestation spéciale assistante maternelle créée en 1980 versée par les Caf sur leur fonds action sociale, qui avait fortement augmentée en 1987 mais qui, peu connue, fonctionnait mal.
 
 <!-- p. 77 -->
-<!-- pied-page: 77 -->
 
 (APJE, APE, Afeama, Aged), va enfin conduire à une hausse sensible des dépenses pendant plusieurs années. Enfin, la création de place dans les modes d’accueil collectif des jeunes enfants est également fortement soutenue avec une nette augmentation des dépenses d’action sociale de la branche à partir du début des années 2000 (voir I.B).
 
@@ -2287,7 +2204,6 @@ Si, contrairement à la période 1950-1974, il n’y a pas eu transfert des ress
 [^113]: 113 Le taux de chômage maximum jamais atteint depuis l’après-guerre l’a été au 2e trimestre 1997, avec 10,9 %, après un précédent pic en 1994, de 10,8 % aux 1er et 2e trimestres. 114 9,9 Md€ 2019 et 19,4 % des charges de la branche en 2011, 10,3 Md€ et 20,6 % en 2019 (hors transferts au Fnal, supprimés en 2015).
 
 <!-- p. 78 -->
-<!-- pied-page: 78 -->
 
 L’accumulation de nouvelles charges, et en particulier les nouveaux transferts à partir de 2001 pour la prise en charge des majorations de pension pour enfants, mesures qui étaient auparavant à la charge des caisses de retraite et qui s’élèvent à environ 5 Md€ depuis 2011, ont conduit, conjointement à d’autres facteurs115, à détériorer le solde de la branche. En deux temps : le nouveau transfert d’environ 3 Md€ de 2001 à 2003 va peser sur le solde de la branche dans la première moitié des années 2000 (avec la réforme de la Paje en 2004) ; le transfert de près de 2 Mds d’euros supplémentaires de 2009 à 2011 va accroître le déficit, débuté en 2009 avec la crise, et surtout il va le prolonger durant les années 2010.
 
@@ -2306,7 +2222,6 @@ La loi de financement de la Sécurité sociale (LFSS) pour 2011 met fin à ce m�
 [^115]: 115 Facteurs démographiques (hausse des bénéficiaires avec la remontée durable de la natalité à partir de 2000, au-dessus de 800 000 naissances par an) et facteurs économiques (croissance réduite du début des années 2000, récession en 2008-2009, politiques budgétaires récessives et croissance réduite à partir de 2010). 116 Ce qui n’a pas empêché, en même temps, d’autres dépenses nouvelles : création de la Paje en 2004 (avec une montée en charge des nouvelles dépenses s’étalant sur plusieurs années) ; forte augmentation du montant de l’ARS en 2012 ; revalorisation, dans le cadre du plan de lutte contre la pauvreté décidé en 2013, du CSF et de l’ASF (augmentation de 50 % du montant étalée de 2014 à 2018). 117 Déjà abaissée de 24 à 3 mois en 1996.
 
 <!-- p. 79 -->
-<!-- pied-page: 79 -->
 
 « solde de tout compte ». En 2011, il s’agit d’une fraction des droits sur les tabacs118 et de la taxe sur les salaires119. Il n’existe alors plus de garantie que les recettes affectées pour une année correspondent exactement au coût des exonérations de cotisations de la même année. Il s’agit d’un premier accroc au principe, en vigueur depuis 1994, de compensation intégrale des pertes de recettes pour la Sécurité sociale120.
 
@@ -2323,7 +2238,6 @@ Les recettes de CSG ont logiquement évolué à chaque modification des taux. Al
 [^118]: 118 Les taxes sur le tabac regroupent les droits de consommation sur les tabacs, qui en constituent l’essentiel (97 %), et les droits de licence sur la rémunération des débitants de tabac. À partir de 2017, elles incluent également la taxe sur les fournisseurs de tabac. 119 La taxe sur les salaires (TS) est due par les employeurs domiciliés en France qui ne sont pas soumis à la TVA sur la totalité de leur chiffre d'affaires. Elle concerne principalement les secteurs sanitaires et médico-sociaux, les banques et les assurances, certaines professions libérales et le secteur associatif. Elle est calculée selon un barème progressif en fonction des rémunérations brutes et elle est affectée aux organismes de Sécurité sociale. 120 Loi n°94-637 du 25 juillet 1994, art. L.131-7 CSS et LO 111-3 CSS. Initialement destiné aux allègements bas salaires, la loi n°2004-810 du 13 août 2004 a par la suite étendu le principe de « compensation intégrale » aux mesures de réductions de cotisations sociales, aux mesures d’exonération ou de réduction de contributions sociales, ainsi qu’aux réductions et abattements d’assiette et qu’à tout transfert de charge entre l’État et la Sécurité sociale, à compter de l’entrée en vigueur de la loi. 121 Diminution minime de 1,1 à 1,08 de 2006 à 2007, puis ré-augmentation à 1,1 à partir de 2008 pour les revenus, à l’exception des salaires (maintien à 1,08 sur les salaires).
 
 <!-- p. 80 -->
-<!-- pied-page: 80 -->
 
 #### Graphique 24 : Recettes de CSG affectées à la branche famille
 
@@ -2360,7 +2274,6 @@ L’assiette a eu tendance à un peu s’élargir à de nouveaux revenus au cour
 [^122]: 122 De nombreux changements d’assiette ont eu lieu. Par exemple, elle s’est élargie de 95 % à 97 % du salaire brut en 2005 et à 98,25 % en 2012. En 2011, elle s’est élargie aux intérêts et primes des comptes et des plans d’épargne logement (PEL) ouverts depuis plus de dix ans. Inversement, la CSG affectée à la branche prélevée sur les revenus du capital est supprimée à compter de 2016 (taux nul). 123 Les revenus du capital et les revenus de remplacement (retraite, chômage) augmentent plus vite que les salaires durant la première moitié des années 1990.
 
 <!-- p. 81 -->
-<!-- pied-page: 81 -->
 
 Les recettes dépendent aussi du niveau des taux. Le taux de la CSG est en effet différent selon les différentes catégories de revenu (salaires, revenus d’activité des non-salariés, retraites, chômage, indemnités journalières, revenus du capital, jeux et paris…) et, pour certains revenus (retraites, chômage), il peut être différent selon le niveau de ces revenus ou du revenu imposable du ménage. En outre, le taux spécifiquement affecté à la branche famille peut aussi être différent selon les catégories de revenus et chacun des taux appliqués aux différentes catégories de revenu affectées à la branche a varié au cours du temps. Cette diversité des taux entre catégories de revenus affectés à la branche famille, et leurs évolutions différenciées, rendent difficilement lisibles les fréquentes décisions prises à partir de 2011 sur les taux affectés à la branche.
 
@@ -2381,7 +2294,6 @@ La crainte portait sur les années ultérieures, les recettes ayant remplacé la
 [^124]: 124 0,28 point de CSG sont transférés de la branche famille à la Cades. 125 Initialement, il était toutefois prévu que l’impact net devait même être positif pour la branche, en partie pour limiter le déficit induit par la forte augmentation des charges liées à la décision d’accroitre les transferts au titre des majorations de pensions de 2009 et 2011.
 
 <!-- p. 82 -->
-<!-- pied-page: 82 -->
 
 En 2012, plusieurs nouvelles recettes sont trouvées : l’assiette de la CSG est d’une part élargie de 97 % à 98,25 % du salaire brut127 et d’autre part élargie aux revenus de plus-values de cessions immobilières. Enfin, la taxe sur les contrats d’assurance maladie (dont une partie était affectée à la branche famille) est augmentée128.
 
@@ -2396,12 +2308,9 @@ D’ailleurs, la baisse des recettes de CSG entre 2011 et 2014 a semble-t-il con
 [^126]: 126 Selon la CCSS de 2011, le montant devait baisser continûment de 1,6 M€ en 2011 à 1 M€ en 2014 puis 0 en 2020. 127 Le seuil d’abattement sur les revenus d’activité est abaissé de 3 % à 1,75 %. 128 En 2012, en compensation de la hausse de 25 % du montant de l’allocation de rentrée scolaire, la branche s’est aussi vu affecter une fraction du prélèvement social sur les revenus du capital, dont le taux d’assujettissement a été relevé de deux points. 129 La baisse du taux de cotisation a aussi eu pour conséquence de réviser à la baisse les allègements généraux à la charge de la branche et donc de diminuer les compensations nécessaires de ces allégements par des Itaf affectés. 130 Leur part dans le PIB ou les revenus du travail bruts a même légèrement augmenté sur la période 2011-2014, ce qui n’a pas empêché une faible croissance des recettes, non imputables aux mesures, mais à la mauvaise conjoncture économique (croissance économique très réduite durant cette période).
 
 <!-- p. 83 -->
-<!-- pied-page: 83 -->
-
-#### Graphique 25 : Recettes nettes de la branche famille en pourcentage du PIB (courbe en bleu) et des revenus du travail bruts (courbe en noir)
 
 <!-- tableau id=p083-t130 pages=83 -->
-Graphique 25 : Recettes nettes de la branche famille en pourcentage du PIB (courbe en bleu) et des revenus du travail bruts (courbe en noir)
+- **Titre** : Graphique 25 : Recettes nettes de la branche famille en pourcentage du PIB (courbe en bleu) et des revenus du travail bruts (courbe en noir)
 
 |  |
 | --- |
@@ -2425,7 +2334,6 @@ Ce rétablissement est d’autant plus remarquable qu’intervient à partir de 
 [^131]: 131 Récemment, il est passé d’un déficit de 3,2 Md€ en 2013 à un excédent à partir de 2018 de 0,5 Md€ (1,5 Md€ en 2019).
 
 <!-- p. 84 -->
-<!-- pied-page: 84 -->
 
 ### D. 2014-2019 : REMISE EN CAUSE DE LA DYNAMIQUE D’EVOLUTION DES RECETTES ET
 
@@ -2442,7 +2350,6 @@ Jusqu’en 2014, les compensations – notamment celles compensant les allègeme
 [^132]: 132 De 1994 à 2006, les compensations aussi bien des allègements généraux de cotisations employeurs sur les bas salaires que des exonérations ciblées de cotisations sociales prenaient la forme de transferts de l’État.
 
 <!-- p. 85 -->
-<!-- pied-page: 85 -->
 
 Il est possible de tenter de relever – à partir des LFSS et des rapports de la CCSS – les multiples décisions de réaffectations d’Itaf prises année après année. Cependant, il est hors de portée dans le cadre de ce rapport d’en évaluer les effets précis, et de savoir dans quelle mesure ces réaffectations ont permis de compenser telle ou telle baisse de CSG ou de cotisations affectées à la Cnaf.
 
@@ -2463,7 +2370,6 @@ Les 46 Md€ de dépenses publiques supplémentaires à échéance 2017 se déco
 - 41 Md€ pour les entreprises (la « responsabilité »), eux-mêmes répartis en 11 Md€ de baisse de la fiscalité des entreprises (suppression de la contribution sociale de solidarité des entreprises dite C3S et baisse de l’impôt sur les sociétés et d’autres taxes) et surtout 30 Md€ de baisse du coût du travail. Cette baisse du coût du travail de 30 Md€ comprenait : le CICE (20 Md€ à partir de 2015) ;
 
 <!-- p. 86 -->
-<!-- pied-page: 86 -->
 
 l’annulation des charges au niveau du Smic avec un nouvel allègement jusqu’à 1,6 Smic (la loi de finances rectificative de l’été 2014 prévoyait à terme à la suppression de toutes les cotisations patronales de la branche pour les salaires inférieurs à 1,6 Smic et un abattement de la cotisation acquittée par les travailleurs indépendants) ; et des baisses de cotisations familles (salariés et indépendants) jusqu’à 3,5 Smic à partir de 2016.
 
@@ -2476,7 +2382,6 @@ Pour la branche famille, le pacte de responsabilité va finalement prendre la fo
 Pour apprécier le résultat global quant à l’évolution des ressources disponibles, deux méthodes sont présentées ci-après. La première repart des lois budgétaires et des rapports de la CCSS, et tente de décrire les changements intervenus. Du fait de la multiplicité des changements chaque année, il est difficile de dégager une conclusion mais il semble, au vu d’évaluations faites par la CCSS et la Cour de comptes, que les ressources disponibles pour les prestations ou l’action sociale aient décliné. La deuxième méthode consiste, comme nous l’avons fait précédemment, à examiner dans quelle mesure le ratio des recettes sur les revenus (PIB, revenus du travail bruts) a évolué. Il en ressort que ce ratio qui avait été stable durant les quatre précédentes décennies a connu une forte inflexion.
 
 <!-- p. 87 -->
-<!-- pied-page: 87 -->
 
 #### Graphique 26 : Impact de la mise en œuvre des principales mesures du pacte de responsabilité sur les charges et les produits de la Cnaf (Md€)
 
@@ -2491,7 +2396,6 @@ En 2016, seconde année de mise en œuvre du pacte de responsabilité, la baisse
 [^133]: 133 Au-delà de 110 % du plafond, le taux augmente ensuite linéairement pour atteindre 5,25 % lorsque les revenus sont équivalents à 140 % du plafond. 134 En 2015, baisse pour la taxe sur les véhicules de société, pour le « préciput assurance-vie » et pour les taxes sur les stock-options et prélèvements sur les jeux ; hausse pour la taxe spéciale sur les conventions d’assurance (TSCA), la taxe sur les primes d’assurance automobile et la taxe sur les tabacs.
 
 <!-- p. 88 -->
-<!-- pied-page: 88 -->
 
 3,5 Smic. À cette perte de ressources se sont ajoutés le début du tarissement de la recette des caisses de congés payés et les pertes relatives aux attributions gratuites d’actions, induites par la loi pour la croissance, l'activité et l'égalité des chances économiques. La compensation prévue a pris la forme d’un transfert vers l’État de dépenses sorties du périmètre de la branche : les dépenses d’allocation logement à caractère familial (ALF), des dépenses afférentes à la protection juridique des majeurs135 ainsi qu’une fraction de l’aide au logement temporaire136. Des réaffections d’Itaf internes à la Sécurité sociale ont aussi été prévus dans le but d’assurer une neutralité de tous ces changements pour la branche : diminution de la CSG assise sur les revenus d’activité, revenus de remplacement et les jeux (de 0,87 à 0,85) et suppression de celle assise sur les revenus du capital ; rétrocession par la branche de tous les prélèvements assis sur les revenus du capital137. D’autres modifications destinées à compenser les allègements de cotisation sur les bas salaires ont également porté sur les Itaf138.
 
@@ -2500,7 +2404,6 @@ En 2017, année caractérisée par l’effet en année pleine de l’extension d
 [^135]: 135 Frais de tutelle des majeurs d’un montant de l’ordre de 0,4 Md€. 136 Pour un montant de 0,04 Md€. 137 Notamment le prélèvement au fil de l’eau sur les contrats d’assurance vie. 138 En prévision de baisses de rendement pour la taxe spéciale sur les contrats d’assurance et sur les primes d’assurance automobile et la taxe sur les véhicules de société, la fraction de taxe sur les salaires allouée à la Cnaf a été augmentée. 139 Il s’agit d’exonérations ciblées de cotisations dont la majorité (mais pas toutes) font l’objet d’une compensation intégrale par l’État. 140 La taxe de solidarité additionnelle (TSA), affectée précédemment exclusivement au Fonds CMU, a été fusionnée à partir de 2016 avec l’ancienne taxe spéciale sur les contrats d’assurance maladie (TSCA maladie), qui était affectée au régime général. Son assiette correspond aux primes d’assurance versées aux complémentaires santé. Par ailleurs, l’ancienne TSCA automobile et la contribution sur les véhicules terrestres à moteur ont également été fusionnées dans une nouvelle TSCA automobile, dont le rendement est partagé entre les départements et la Cnaf. Son assiette concerne les primes versées dans le cadre de l’assurance obligatoire sur les véhicules.
 
 <!-- p. 89 -->
-<!-- pied-page: 89 -->
 
 En 2018, les cotisations famille sur les revenus des actifs non salariés baissent fortement, de 2,15 points (en contrepartie de la hausse de 1,7 point du taux de CSG), entraînant une nouvelle baisse de recettes pour la branche. Cette baisse est partiellement compensée à travers des réaffections de taxes entre branches, notamment une hausse de la fraction de la taxe sur les salaires affectée à la Cnaf et, de façon assez marginale quant à leurs conséquences financières, d’autres modifications : changement sur la taxe sur les véhicules de société (« verdissement » du barème) ; hausse du taux de contribution patronale sur les attributions gratuites d’actions instaurée par la loi de finances pour 2017 ; amplification du rendement des prélèvements sur les stock-options en raison du décalage du fait générateur instauré par la loi pour la croissance, l'activité et l'égalité des chances économiques ; suppression de la quatrième tranche de la taxe sur les salaires.
 
@@ -2511,7 +2414,6 @@ Un changement majeur intervient en 2019. La LFSS pour 2019 permet de déroger au
 [^141]: 141 La quote-part de taxe sur les salaires affectée à la Cnaf est ramenée de 48,9 % à 35,2 %. 142 Les cotisations payées par l’État à la branche famille s’élèvent à environ 0,85 Md€ en 2018 et 0,7 Md€ en 2019. Elles concernent les allègements en faveur de certaines catégories de salariés, les allègements en faveur de certaines zones géographiques, les allègements en faveur de l'emploi à domicile, les exonérations de cotisations patronales sur les heures supplémentaires, ou encore d’autres exonérations représentant chacune isolément des montants plus marginaux comme l’aide aux chômeurs créateurs d’entreprise (Accre), l’exonération de cotisations d’allocations familiales pour les entreprises maritimes, l’exonération patronale pour l’emploi de travailleurs occasionnels et demandeurs d’emploi agricoles (Tode) et les exonérations concernant les jeunes entreprises innovantes. 143 L'exonération de cotisations sociales sur les indemnités de rupture conventionnelle dans la fonction publique et celles relatives au taux intermédiaire de contribution sociale généralisée et au forfait social au titre de l'intéressement et de la participation.
 
 <!-- p. 90 -->
-<!-- pied-page: 90 -->
 
 Des informations contenues dans les rapports de la CCSS et de la Cour des comptes permettent de se faire une idée des effets des mesures prises sur la période 2014-2019.
 
@@ -2528,7 +2430,6 @@ Ces évaluations partielles, celle sur le pacte de responsabilité de la CCSS po
 Entre 2014 et 2019, les recettes nettes de la branche famille ont diminué de 12,4 % en € constants (graphique 27, courbe rouge en trait plein). Leur part dans le PIB a diminué de 18,9 % (leur part dans les revenus du travail brut a diminué de 18,3 %). Cependant, cette diminution est trompeuse. Elle reflète avant tout les baisses des taux de cotisations décidées dans le cadre du pacte de responsabilité et ne traduisent pas l’évolution des moyens dont dispose la branche pour les familles en raison de la forte modification du champ de la branche famille entre 2014 et 2016. Concomitamment à la baisse des recettes, la branche a été délestée, en compensation, de certaines charges : la part des APL aux familles qui relevait auparavant de la branche (transferts vers le Fnal) en 2015, l’ALF en 2016. Les dépenses nettes de la branche famille ont donc également chuté (courbe noire en trait plein). Les recettes, réellement dédiées aux familles, n’ont donc pas forcément diminué (les aides au logement – désormais prises en charge par l’État – ont continué à être servies aux familles). La comparaison directe des recettes nettes de la branche famille (comme des dépenses nettes) entre 2014 et 2016 ne permet donc pas de conclure sur l’évolution des moyens consacrés à la branche pour les familles.
 
 <!-- p. 91 -->
-<!-- pied-page: 91 -->
 
 #### Graphique 27 : Dépenses et recettes nettes de la branche famille
 
@@ -2565,7 +2466,6 @@ Pour neutraliser l’effet du changement de champ et évaluer les variations de 
 [^144]: 144 Il nécessiterait, en effet, de disposer de toutes ces informations en 2014 pour toutes les recettes et en particulier les multiples ITAF affectées à la branche (dont certaines peuvent avoir complètement disparu) et d’appliquer les règles concernant les taux et définition des assiettes qui prévalaient en 2014 pour ces multiples prélèvements, et donc aux multiples assiettes fiscales concernées.
 
 <!-- p. 92 -->
-<!-- pied-page: 92 -->
 
 Une autre façon de procéder est de considérer que, comme les recettes évoluant au total et depuis plusieurs décennies de façon stable en proportion du PIB et des revenus bruts du travail (toutes les recettes étant de fait plus ou moins indexées sur ces grandeurs), elles auraient dû continuer à évoluer au même rythme sans les changements. Les écarts à cette norme d’évolution peuvent être imputés au changement ayant affecté les recettes dans leur ensemble (graphique 28).
 
@@ -2614,7 +2514,6 @@ Si l’on compare les recettes 2014 avec les recettes 2019 augmentées des charg
 [^145]: 145 L’équivalent des transferts Fnal (APL familles) avant 2015 est recalculé pour les années 2015 à 2019, en faisant l’hypothèse qu’ils représentent 57,5 % des dépenses totales d’APL de 2015 à 2019, 57,5 % étant la proportion moyenne sur la période 2007-2014 pour les transferts au Fnal (57,65 % en 2014). 146 Avec cette correction, les recettes ont augmenté de 2 % en euros constants, contre une baisse de 12,4 % avant correction.
 
 <!-- p. 93 -->
-<!-- pied-page: 93 -->
 
 Une autre façon de tenter de neutraliser l’effet du changement de champ est de comparer les recettes 2014 diminuées des charges de logement (ALF et transferts Fnal) avec les recettes 2019 (51,4 Md€). La baisse des recettes exprimées en pourcentage du PIB est cette fois de – 3,4 % (respectivement – 2,6 % lorsque les recettes sont exprimées en pourcentage des revenus du travail)147. Avec cette estimation, les recettes nettes de la branche famille auraient dû être supérieures de 1,8 Md€ (respectivement 1,4 Md€) en 2019.
 
@@ -2627,7 +2526,6 @@ La perte de recettes entre 2014 et 2019 n’a pourtant pas empêché la branche 
 [^147]: 147 La baisse est plus faible que dans l’autre méthode car les dépenses d’ALF et d’APL ont davantage diminué que les autres dépenses de la branche entre 2014 et 2019. Avec cette correction, les recettes ont augmenté de 4,4 % en euros constants, contre une baisse de 12,4 % des recettes en euros constants avant correction. 148 « Le bilan à l’issue de l’année 2015 (…) est légèrement négatif pour la Cnaf (– 0,2 Md€) », Rapport de la Commission des comptes de la Sécurité sociale, juin 2016, p. 29. 149 Elles ont même diminué d’environ 10 % en euros constants entre 2014 et 2019 : – 1,3 Md€ 2019 pour l’ensemble APL-ALF dont 0,9 Md€ que la branche aurait eu à charge si le champ de la branche n’avait pas été modifié. Les aides personnelles au logement devraient diminuer encore de l’ordre de 10 % de plus avec la mise en œuvre de la réforme de « contemporanéisation » des aides personnelles au logement, réforme reportée plusieurs fois et qui doit finalement entrer en vigueur le 1er janvier 2021.
 
 <!-- p. 94 -->
-<!-- pied-page: 94 -->
 
 ## III. Conclusion sur les évolutions des dépenses et recettes de la branche famille
 
@@ -2648,7 +2546,6 @@ Une rupture intervient sur les recettes également à partir de 2014, en raison 
 [^150]: 150 Une hausse de 2 % entre 2014 et 2016 puis une baisse de 3 % de 2016 à 2019 (voir I.C).
 
 <!-- p. 95 -->
-<!-- pied-page: 95 -->
 
 La capacité de la branche famille à aider les familles avec charge d’enfants a été amoindrie : dans un premier temps par les transferts pour les majorations de pension mis à la charge de la branche d’abord entre 2000 et 2003 (3 Md€ 2019) puis entre 2008 et 2011 (2 Md€ 2019), qui ont préempté les ressources disponibles pour les familles avec charge d’enfants (prestations familiales et interventions d’action sociale) et qui ont beaucoup contribué à la détérioration financière de la branche ; ensuite par des mesures d’économies sur les prestations familiales à partir de 2013-2014 ; enfin avec les modifications opérées sur les recettes affectées à la branche à partir de 2014.
 
@@ -2661,7 +2558,6 @@ L’hypothèse que les ressources futures de la branche soient limitées – dé
 [^151]: 151 En raison de la « dégradation des hypothèses macro-économiques consécutive à la mise en place du second confinement qui a conduit à revoir à la baisse la prévision d’évolution du PIB pour 2020 (– 11% contre – 10% en texte initial) et à dégrader d’un point la masse salariale privée, désormais évaluée à – 8,9 % » (amendement du gouvernement du 9 novembre 2020), la prévision finalement retenue par la loi n° 2020-1576 du 14 décembre 2020 de financement de la Sécurité sociale pour 2021 est un déficit de 3,5 Md€ en 2020 (au lieu de 3,3 dans le PLFSS) puis un excédent de 0,3 Md€ en 2021 (au lieu de 1,1). 152 Il est prévu une forte reprise de la croissance et donc des recettes de la branche, de 7 % en 2021, tandis qu’à champ constant, les dépenses de la branche famille diminueraient : de 0,4 % en termes réels entre 2019 et 2024, et même de 1,1 % hors effet de l’allongement du congé de paternité (qui devrait entraîner un surcoût pour la branche de 400 M€ en année pleine).
 
 <!-- p. 96 -->
-<!-- pied-page: 96 -->
 
 L’autre possibilité, celle consistant à accroître les dépenses, pas ou peu à travers des aides aux familles ayant des enfants à charge mais sous la forme de transferts vers d’autres branches n’est, quant à elle, plus une hypothèse d’école, d’autant plus que les autres branches de la Sécurité sociale vont présenter des déficits durables153. Le PLFSS pour 2021 prévoit déjà en effet que « compte tenu (…) de la situation financière de la branche famille [prévisions d’excédents croissants à compter de 2021], la CNSA [en charge de la nouvelle branche autonomie] bénéficie d’un transfert supplémentaire de recettes de la branche famille à compter de 2022 »154. Il est ainsi envisagé pour financer la nouvelle « PCH parentalité »155 un transfert de la branche famille à compter de 2022156.
 
@@ -2670,7 +2566,6 @@ En limitant la croissance des recettes, en basculant certaines d’entre elles v
 153 En particulier les deux principales, l’assurance maladie et l’assurance vieillesse. Selon le dernier rapport annuel du Conseil d’orientation des retraites (Évolutions et perspectives des retraites en France, novembre 2020), la crise sanitaire devrait faire passer le système de retraite (dont l’assurance vieillesse représente la plus grande part) d’un quasi équilibre en 2019 (– 1,1 Md€) à une très forte détérioration en 2020 (déficit de 23,5 Md€, soit 1,1 % du PIB) puis, même dans l’hypothèse d’un rebond de l’activité en 2021, le solde s’améliorerait mais resterait fortement déficitaire jusqu’en 2024 (entre – 0,6 % et – 0,2 % du PIB selon les hypothèses). 154 Le texte finalement adopté dans la loi n° 2020-1576 du 14 décembre 2020 de financement de la Sécurité sociale pour 2021 est « Compte tenu du lien avec la politique familiale et de la situation financière de la branche Famille, la CNSA bénéficie d'un transfert supplémentaire de recettes de la branche Famille à compter de 2022 ». 155 Prestation de compensation du handicap pour un enfant handicapé, de la compétence des départements : aide financière modulée selon les ressources et destinée à prendre en charge (rembourser) les dépenses correspondant à des aides (à domicile ou en établissement) pour un enfant de moins de 20 ans en situation de handicap (percevant l’AEEH). 156 Le transfert de l’allocation d’éducation de l’enfant handicapé (AEEH), une prestation familiale, à la nouvelle branche autonomie prévu dans le PLFSS pour 2021 va modifier le champ de la branche famille mais ne devrait rien changer pour les familles (qui continueront de recevoir la prestation des Caf) et devrait être neutre sur le solde financier à condition que la baisse des recettes prévue en compensation ne soit pas supérieure à la baisse des dépenses d’AEEH. En 2021, il est annoncé que ce sera le cas avec le transfert de l’AEEH à la nouvelle branche autonomie qui réduira le périmètre des dépenses de 1,2 Md€, tandis que les recettes seront diminuées d’autant (réduction de la taxe sur les salaires qui lui est affectée au profit de la Cnam, laquelle affecte une part équivalente de CSG à la CNSA). 157 Croissance du PIB de 8 % en 2021 et de 3,5 % en 2022 pour une croissance annuelle moyenne de 0,9 % de 2019 à 2025.
 
 <!-- p. 97 -->
-<!-- pied-page: 97 -->
 
 # PARTIE III
 
@@ -2679,7 +2574,6 @@ En limitant la croissance des recettes, en basculant certaines d’entre elles v
 # DEPUIS 1998
 
 <!-- p. 98 -->
-<!-- pied-page: 98 -->
 
 ## Introduction
 
@@ -2702,7 +2596,6 @@ Article L551-1 CSS Le montant des prestations familiales est déterminé d'aprè
 [^158]: 158 Avant 2016, plafonds et Bmaf étaient revalorisés selon l’inflation prévue (et non constatée). Avant 1997, ils l’étaient selon le salaire moyen ou le Smic selon les prestations. Source : Cnaf, 2014, Prestations familiales et sociales 2012. Statistiques nationales.
 
 <!-- p. 99 -->
-<!-- pied-page: 99 -->
 
 #### Plafonds de ressources
 
@@ -2717,14 +2610,12 @@ RSA – Article L262-3 CASF Le montant forfaitaire mentionné à l'article L. 26
 Article L823-4 CCH (…) Le barème est révisé chaque année au 1er octobre. Sont indexés sur l'évolution de l'indice de référence des loyers défini à l'article 17-1 de la loi n° 89-462 du 6 juillet 1989 tendant à améliorer les rapports locatifs et portant modification de la loi n° 86-1290 du 23 décembre 1986 : 1° Les plafonds de loyers. 2° Le montant forfaitaire des charges. 3° Les plafonds des charges de remboursement des contrats de prêts dont la signature est postérieure à la date de révision du barème. 4° Les équivalences de loyer et de charges locatives. 5° Le terme constant de la participation personnelle du ménage.
 
 <!-- p. 100 -->
-<!-- pied-page: 100 -->
 
 Article D.823-17 CCH (…) l’abattement forfaitaire appliqué aux ressources du ménage [est] fixé par arrêté en fonction de la composition familiale et revalorisé au 1er janvier de chaque année, en fonction de l'évolution de l'indice des prix à la consommation des ménages hors tabac. Cette évolution est appréciée entre le 1er octobre de l'avant-dernière année précédant la revalorisation et le 1er octobre de l'année précédant la revalorisation.
 
 L’évolution des plafonds et seuils de ressources depuis une vingtaine d’années est étudiée dans un premier temps, dans le but de mettre en évidence « l’effet plafond ». Celui-ci évalue l’incidence budgétaire de l’évolution du montant des plafonds, liée notamment à l’éviction d’un certain nombre de bénéficiaires, ou la réduction du montant des prestations qui leur sont versées, car leurs ressources évoluent plus vite que les plafonds et seuils des prestations. Dans un deuxième temps, est présentée l’évolution de la Bmaf depuis vingt ans, telle qu’elle résulte des revalorisations annuelles légales. Les prestations familiales étant exprimées en pourcentage de la Bmaf, elles évoluent comme cette dernière, sauf si des réformes sont mises en œuvre. Or toutes les prestations familiales ont connu des changements depuis 1998, dans l’objectif affiché d’un ciblage vers les familles les plus modestes, mais aussi celui de réaliser des économies pour parvenir à l’équilibre budgétaire de la branche famille. Ces réformes des barèmes et des conditions de versement sont étudiées dans un troisième temps.
 
 <!-- p. 101 -->
-<!-- pied-page: 101 -->
 
 ## I. L’évolution des plafonds et seuils de ressources des prestations familiales depuis 1998
 
@@ -2739,12 +2630,9 @@ La sélectivité évolue d’une année sur l’autre en fonction :
 -de la revalorisation annuelle, uniforme, de ces plafonds et seuils de ressources, selon les règles prévues dans le code de la Sécurité sociale ; - de l’évolution des ressources des allocataires : lors de la revalorisation annuelle des plafonds et seuils de ressources, les ressources des allocataires sont confrontées aux nouveaux plafonds. Si ceux-ci évoluent moins vite que les ressources des allocataires, alors un certain nombre d’entre eux sont exclus mécaniquement du bénéfice des prestations. De même, si les seuils de ressources au-delà desquels la modulation s’applique évoluent moins vite que les ressources des bénéficiaires, alors un nombre croissant d’entre eux perçoivent une prestation à taux réduit. Les prestations deviennent alors plus sélectives, et l’évolution de cette sélectivité est mesurée par l’effet plafond, qui évalue le nombre d’allocataires qui se retrouvent exclus du bénéfice d’une prestation car leurs ressources deviennent supérieures au plafond appliqué ; - de l’évolution des prix : si les plafonds de ressources augmentent moins vite que les prix, alors les prestations deviennent a priori plus sélectives. En effet, les conditions d’éligibilité aux prestations se durcissent car les niveaux des plafonds en-dessous desquels les familles ont accès aux prestations se réduisent en termes réels. Il en est de même pour les prestations modulées en fonction des ressources : si les seuils délimitant la ou les modulations augmentent moins vite que les prix, ils diminuent donc en termes réels, ce qui rend a priori l’accès au montant maximal des prestations plus restrictif.
 
 <!-- p. 102 -->
-<!-- pied-page: 102 -->
-
-#### Tableau 1 : Prestations familiales sous conditions de ressources et/ou modulées en fonction des ressources sur la période 1998 - 2019
 
 <!-- tableau id=p102-t114 pages=102 -->
-Tableau 1 : Prestations familiales sous conditions de ressources et/ou modulées en fonction des ressources sur la période 1998 - 2019
+- **Titre** : Tableau 1 : Prestations familiales sous conditions de ressources et/ou modulées en fonction des ressources sur la période 1998 - 2019
 
 |  | Sous conditions de ressources | Modulées en fonction des ressources |
 | --- | --- | --- |
@@ -2774,7 +2662,6 @@ Nous comparons ces revalorisations à l’évolution des ressources des allocata
 [^159]: 159 Lors de sa création en 1985, l’APJE comporte deux volets : une APJE « courte », sans condition de ressources, versée jusqu’au 3e mois de l’enfant et une « APJE longue », qui prolonge le versement de l’allocation jusqu’aux 3 ans de l’enfant sous conditions de ressources. À partir du 1er janvier 1996, les deux volets de l’APJE sont attribués sous les mêmes conditions de ressources.
 
 <!-- p. 103 -->
-<!-- pied-page: 103 -->
 
 Depuis le 1er juillet 1997, d’après le code de la Sécurité sociale, les plafonds de ressources pour les prestations familiales sous conditions de ressources et les seuils pour celles modulées en fonction des ressources sont revalorisés chaque année en fonction de l’évolution de l’indice des prix à la consommation hors tabac (IPCHT)161 – inférieure à celle de l’inflation y compris tabac.
 
@@ -2787,7 +2674,6 @@ En effet, durant l’année 2008, trois modifications sont intervenues :
 [^160]: 160 Une mesure plus précise de l’effet plafond nécessiterait de comparer l’évolution des plafonds à celle des revenus au voisinage des plafonds (plutôt que celles des ressources moyennes). Si les revenus au voisinage du plafond d’une prestation évoluent moins vite que les revenus moyens, alors l’effet d’éviction est surestimé. Les rapports de la direction de la Sécurité sociale, utilisés dans cette note, utilisent aussi le SMPT pour appréhender les ressources des familles, en le corrigeant du chômage. 161 Avant 1997, les plafonds et seuils de ressources des prestations familiales étaient revalorisés annuellement en fonction du salaire moyen ou du Smic, selon les prestations. Comme les revenus augmentent plus vite que les prix, ce passage à une revalorisation sur les prix a conduit mécaniquement une part croissante de familles à dépasser les plafonds et donc à devenir non éligibles aux prestations. Sources : Cnaf, 2014, Prestations familiales et sociales 2012. Statistiques nationales ; HCF, 2013, Les aides aux familles. 162 De plus, la loi de finances pour 2006 a modifié les règles d’imposition sur le revenu, en intégrant dans les taux du barème progressif de l’IR l’abattement d’assiette de 20 % dont bénéficiaient certains contribuables. Les plafonds revalorisés ont alors été majorés de 25 % pour neutraliser les effets de cette réforme (circulaire n°2997-251 du 21 juin 2007 relative à la revalorisation au 1er juillet 207 des plafonds d’attribution de certaines prestations familiales servies en métropole et au montant de l’allocation de garde d’enfant à domicile). Dans le cadre de cette note, cette majoration a été rétropolée depuis 1997 afin d’analyser de manière homogène l’évolution des plafonds d’exclusion. 163 Décrets n°2008-604 du 26 juin 2008 et n°2008-765 du 30 juillet 2008. Ce décalage de la revalorisation du 1er juillet 2008 au 1er janvier 2009 devait permettre aux Caisses d’allocations familiales d’obtenir directement par les services des impôts le montant des revenus de l’année N–2 (revenus 2007 en janvier 2009) pour apprécier le niveau de ressources des allocataires.
 
 <!-- p. 104 -->
-<!-- pied-page: 104 -->
 
 Ces nouvelles règles de revalorisation se sont appliquées jusqu’en 2011. En 2012, la règle de revalorisation aurait voulu que les plafonds et seuils de ressources soient revalorisés selon l’inflation hors tabac de 2010, qui s’était élevée à 1,5 %. La loi de financement de la Sécurité sociale (LFSS) pour 2012 a cependant prévu, « dans le contexte de l’aggravation des déficits publics », une revalorisation inférieure, qu’elle a fixée forfaitairement à 1 %164. Cette sous-revalorisation a permis la réalisation d’économies budgétaires à hauteur de 30 M€165 et a, une nouvelle fois, durci les conditions d’éligibilité des familles aux prestations.
 
@@ -2798,7 +2684,6 @@ Par conséquent, sur l’ensemble de la période, la sélectivité des prestatio
 [^164]: 164 Circulaire DSS/2B n°2011-481 interministérielle du 23 décembre 2011 relative à la revalorisation au 1er janvier 2012 des plafonds d’attribution de certaines prestations familiales servies en métropole. 165 Ces économies s’élèvent à 450 M€ si on y ajoute le décalage de la date de revalorisation de la Bmaf au 1er avril et sa sous-revalorisation exceptionnelle en 2012. Source : commission des comptes de la Sécurité sociale (2012), Les comptes de la Sécurité sociale, juillet. 166 Hors la revalorisation exceptionnelle de 25 % du 1er juillet 2007, cf. plus haut.
 
 <!-- p. 105 -->
-<!-- pied-page: 105 -->
 
 #### Graphique 1 : Évolution des plafonds et seuils de ressources des prestations familiales, des prix, du SMPT et du niveau de vie moyen entre 1998 et 2019
 
@@ -2835,7 +2720,6 @@ Entre 1998 et 2007, alors que les plafonds et seuils de ressources peinent à su
 [^167]: 167 En effet, l’inflation annuelle entre 2013 et 2017 est plus faible que celle des années 2011 à 2015 qui servent de référence à la revalorisation des plafonds.
 
 <!-- p. 106 -->
-<!-- pied-page: 106 -->
 
 #### Graphique 2 : Évolution des plafonds et seuils de ressources, des prix, du SMPT et du niveau de vie moyen entre 1998 et 2019 en euros courants, par sous-période
 
@@ -2870,7 +2754,6 @@ Compte tenu de leur revalorisation inférieure à l’inflation, les plafonds et
 Cet accroissement des ressources et du niveau de vie de la population en euros constants s’est produit pour l’essentiel avant 2008. Comme dans le même temps les plafonds et seuils de ressources ont baissé en euros constants, la sélectivité des prestations familiales a fortement augmenté entre 1998 et 2007, excluant un nombre croissant de familles potentiellement éligibles du bénéfice des prestations ou de leur montant maximal. Ensuite, entre 2008 et 2012, les plafonds et seuils de ressources continuent de diminuer en euros constants. Mais le niveau de vie moyen diminue lui aussi, dans des proportions à peu près similaires, et le salaire moyen par tête, s’il continue d’augmenter, le fait à un rythme très ralenti (+ 0,4 % en euros constants en moyenne annuelle). La sélectivité continue donc d’augmenter sur cette période, mais nettement moins que précédemment. Entre 2013 et 2017, le diagnostic est plus compliqué à établir, selon les indicateurs retenus. Pour la première fois depuis 1997, en effet, les plafonds et seuils de ressources progressent en euros constants, et même plus rapidement que le niveau de vie moyen. Ils progressent néanmoins moins vite que le SMPT. Au total, la sélectivité progresse moins que sur la période précédente (en utilisant le SMPT), voire recule (en utilisant le niveau de vie). À partir de 2018, en revanche, la sélectivité repart nettement à la hausse : en 2018 et 2019, le salaire moyen et le niveau de vie moyen progressent en euros constants alors que les plafonds de ressources baissent de nouveau.
 
 <!-- p. 107 -->
-<!-- pied-page: 107 -->
 
 Graphique 3 : Évolution des plafonds et seuils de ressources et du niveau de vie en euros constants, par sous-période en %
 
@@ -2914,7 +2797,6 @@ La sélectivité des prestations familiales s’est donc globalement accrue sur 
 Le niveau des plafonds d’attribution étant hétérogène entre les prestations familiales sous conditions de ressources, leur sélectivité diffère. De plus, les niveaux de plafonds des prestations sont majorés en fonction du nombre d’enfants à charge et, sauf l’allocation de rentrée scolaire, pour les familles monoparentales et pour les couples biactifs (encadré 2). Bien que la revalorisation des plafonds de ressources et majorations soit uniforme, son impact sur la sélectivité dépend de la prestation, de la configuration familiale et de la situation du ménage au regard de l’activité.
 
 <!-- p. 108 -->
-<!-- pied-page: 108 -->
 
 #### Encadré 2 - Les majorations des plafonds des prestations familiales sous conditions de ressources
 
@@ -2936,14 +2818,13 @@ Tableau 2 : Plafonds et montants des majorations des prestations sous conditions
 | › AB à taux plein de la Paje | 26 499 € |  |  |  | 8 521 € | 32,2 % |
 | ›› 2e enfant |  | 5 300 € | 20,0 % |  |  |  |
 | › 3e enfant |  | 6 360 € | 24,0 % |  |  |  |
-<!-- /tableau -->
 
-Lecture : au 1er janvier 2019, le plafond d’attribution du complément familial s’élève à 38 159 €. Les ressources des allocataires en 2017 sont comparées à ce nouveau plafond. La majoration pour enfant supplémentaire à charge permet d’élever ce plafond de 16,7 % et celle pour isolement ou bi-activité de 22,3 %. Source : circulaires DSS (plafonds et majorations).
+- **Lecture** : au 1er janvier 2019, le plafond d’attribution du complément familial s’élève à 38 159 €. Les ressources des allocataires en 2017 sont comparées à ce nouveau plafond. La majoration pour enfant supplémentaire à charge permet d’élever ce plafond de 16,7 % et celle pour isolement ou bi-activité de 22,3 %. Source : circulaires DSS (plafonds et majorations).
+<!-- /tableau -->
 
 [^168]: 168 Pour chaque prestation est défini un « plafond de base », plafond de ressources considéré pour une famille sans enfant (qui ne percevrait donc pas la prestation). Le « plafond le plus bas » pour percevoir la prestation considérée est égal à ce plafond de base auquel est appliquée la majoration pour enfant à charge, selon le nombre d’enfants à partir duquel la prestation est versée : dès le premier pour l’ARS, les primes à la naissance et à l’adoption et l’AB de la Paje et à partir du troisième pour le CF. Le plafond de base diffère pour chaque prestation sous condition de ressources. Pour la plupart de ces prestations, la majoration pour enfant à charge s’élève à 25 % pour les deux premiers enfants et à 30 % à partir du troisième, sauf pour l’ARS où elle est de 30 % quel que soit le rang de l’enfant. 169 Cette majoration se justifierait par l’existence de dépenses plus élevées pour les parents biactifs (accueil des enfants, transports, etc.) qui disposent en outre de moins de temps pour organiser la vie domestique. Elle serait aussi favorable au travail des femmes. Source : HCF, 2013, Les aides aux familles. 170 Source : Cour des comptes, 2001, La Sécurité sociale, septembre. 171 Source : ibid. 172 Source : HCF, 2013, Les aides aux familles.
 
 <!-- p. 109 -->
-<!-- pied-page: 109 -->
 
 L’éligibilité aux prestations sous conditions de ressources est déterminée en comparant le niveau des plafonds de l’année N aux ressources de l’année N-1 jusqu’en 2007 et à celles de l’année N-2 à partir de 2008. Pour mesurer la sélectivité des prestations sous conditions de ressources, nous utilisons donc ici comme indicateur le plafond de l’année N rapporté au salaire moyen par tête de l’année de référence (N-1 puis, à partir de 2008, N-2)173. Les plafonds et le SMPT étant en euros constants, seul apparaît l’effet plafond dû à l’évolution plus rapide des ressources des allocataires par rapport aux plafonds appliqués pour bénéficier des prestations.
 
@@ -2982,7 +2863,6 @@ Note : prestations d’entretien du jeune enfant sous condition de ressources : 
 [^173]: 173 Lorsqu’elle mesure l’effet plafond (cf. infra), la direction de la Sécurité sociale utilise cet indicateur corrigé du chômage.
 
 <!-- p. 110 -->
-<!-- pied-page: 110 -->
 
 Ce graphique montre que l’allocation de rentrée scolaire est la prestation familiale la plus sélective, et ceci se vérifie pour toutes les configurations familiales174. Les plafonds d’attribution de l’ARS sont en effet inférieurs de 5 % à 10 %, selon la configuration familiale, à ceux du CF.
 
@@ -2993,7 +2873,7 @@ Le CF est lui aussi plus sélectif aujourd’hui qu’en 1998, le plafond de res
 #### Tableau 3 : Niveaux des plafonds de l’ARS et du CF
 
 <!-- tableau id=p110-t356 pages=110 -->
-en % du SMPT de l’année de référence
+- **Titre** : en % du SMPT de l’année de référence
 
 |  | ARS › 1998 | ARS › 2008 | ARS › 2019 | CF › 1998 | CF › 2008 | CF › 2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3011,7 +2891,6 @@ Entre ces deux dates, la sélectivité des prestations d’entretien du jeune en
 [^174]: 174 En 2013, la Cnaf estime le taux d’exclusion (la proportion de familles ne bénéficiant pas de l’ARS du fait de la condition de ressources) de l’ARS à près de 55 %, celui du CF à 20 % et celui de l’AB de la Paje à plus de 10 %. Les projections à horizon 2025 établies en 2013 portent ces taux d’exclusion à plus de 65 % pour l’ARS (850 000 familles concernées) et près de 40 % pour le CF (150 000 familles concernées). Sources : Cour des comptes (2017), La Sécurité sociale 2017, chapitre XI ; HCF (2013), Les Aides aux familles. 175 À noter que la création du CF majoré en 2014, conformément au Plan pluriannuel de lutte contre la pauvreté et pour l’inclusion sociale de 2013, accroît le montant de CF perçu par les familles les plus modestes mais ne modifie pas la sélectivité du CF.
 
 <!-- p. 111 -->
-<!-- pied-page: 111 -->
 
 Lors de l’introduction de la Paje en 2004, le plafond de l’allocation de base a été fortement rehaussé par rapport à celui de l’APJE (+ 36 %). Pour une famille monoactive avec trois enfants, il est ainsi passé de 123 % à 167 % du SMPT. Ce relèvement du plafond aurait permis d’élargir la population de familles éligibles d’environ 15 %176. Ainsi, en 2004 et jusqu’en 2013, l’AB de la Paje est nettement moins sélective que ne l’était l’APJE177 et est perçue par un nombre plus important de familles, aux ressources en moyenne plus élevées, que ne l’était l’APJE.
 
@@ -3028,12 +2907,9 @@ La réforme de 2014 modifie aussi les majorations pour isolement ou biactivité 
 [^176]: 176 Source : Mahieu R., Minonzio J. et Nicolas M.,2004, La montée en charge de la prestation d’accueil du jeune enfant, L’e-essentiel n° 31, Cnaf DSER, novembre. 177 L’APJE a été versée jusqu’en 2006 aux familles dont les enfants sont nés avant le 1er janvier 2004. 178 De plus, étant donné que les seuils de ressources définissant la modulation du montant du CMG sont calculés en fonction des plafonds de l’AB de la Paje, cette réforme de 2014 a engendré des économies supplémentaires sur les montants versés au titre du CMG à hauteur de 10 M€ en 2014 et 130 millions en 2019. Source : avis présenté au nom de la commission des finances sur le projet de loi, adopté par l’Assemblée nationale, de financement de la Sécurité sociale pour 2014, par M. Jean-Pierre Caffet, novembre 2013 ; https://www.senat.fr/rap/a13-127/a13-1271.pdf.
 
 <!-- p. 112 -->
-<!-- pied-page: 112 -->
-
-#### Tableau 4 : Les changements de majorations des plafonds d’attribution des primes à la naissance et à l’adoption et de l’AB lors des réformes de la Paje en 2014 et 2018
 
 <!-- tableau id=p112-t166 pages=112 -->
-Tableau 4 : Les changements de majorations des plafonds d’attribution des primes à la naissance et à l’adoption et de l’AB lors des réformes de la Paje en 2014 et 2018
+- **Titre** : Tableau 4 : Les changements de majorations des plafonds d’attribution des primes à la naissance et à l’adoption et de l’AB lors des réformes de la Paje en 2014 et 2018
 
 |  | 1re réforme de la Paje, montants au 1er avril 2014 (euros constants) › Plafond le plus bas pour percevoir la prestation (en euros) | 1re réforme de la Paje, montants au 1er avril 2014 (euros constants) › Majoration par enfant à charge | 1re réforme de la Paje, montants au 1er avril 2014 (euros constants) › En % du plafond le plus bas | 1re réforme de la Paje, montants au 1er avril 2014 (euros constants) › Majoration pour isolement ou biactivité (en euros) | 1re réforme de la Paje, montants au 1er avril 2014 (euros constants) › En % du plafond le plus bas |
 | --- | --- | --- | --- | --- | --- |
@@ -3059,14 +2935,13 @@ Tableau 4 : Les changements de majorations des plafonds d’attribution des prim
 | AB à taux plein | 26 525 |  |  | 8 530 | 32,2 |
 | 2e enfant |  | 5 305 | 20,0 |  |  |
 | 3e enfant |  | 6 366 | 24,0 |  |  |
-<!-- /tableau -->
 
-Source : circulaires DSS.
+- **Source** : circulaires DSS.
+<!-- /tableau -->
 
 [^179]: 179 Les majorations sont exprimées en pourcentage du plafond de base, c’est-à-dire du plafond de ressources considéré pour une famille sans enfant, qui ne percevrait donc pas la prestation (encadré 2). Ainsi, avant réforme, la majoration pour chacun des deux premiers enfants était de 25 % du plafond de base et de 30 % par enfant supplémentaire à partir du troisième. Celle pour isolement ou biactivité était de 40 % du plafond de base. La réforme de 2014 introduit une majoration unique à 22 % du plafond de base par enfant supplémentaire, quel que soit le rang de l’enfant, et baisse le taux de majoration pour isolement ou biactivité à 33 % du plafond de base.
 
 <!-- p. 113 -->
-<!-- pied-page: 113 -->
 
 Ces changements de majoration ont des conséquences importantes sur le niveau des plafonds d’attribution. Par exemple, pour un couple biactif ayant deux enfants, le plafond d’attribution de l’AB à taux plein baisse de presque 33 points de SMPT si le deuxième enfant est né après le 1er avril 2014 plutôt qu’avant.
 
@@ -3081,12 +2956,9 @@ Ainsi, entre 2013 et 2018, le plafond de ressources le plus bas pour percevoir l
 [^180]: 180 Décret n° 2018-312 du 26 avril 2018 relatif à la prestation d'accueil du jeune enfant. 181 PLFSS pour 2018, annexe 10 : fiches d’évaluation préalable des articles du projet de loi, article 26 ; http://www.assemblee-nationale.fr/dyn/15/textes/l15b0269_etude-impact 182 Le barème de l’AB à taux plein a été diminué en 2018 pour être aligné sur celui du CF ; celui de l’AB à taux partiel a été fixé lors de son introduction à la moitié de celui de l’AB à taux plein. 183 Ibid.
 
 <!-- p. 114 -->
-<!-- pied-page: 114 -->
-
-#### Tableau 5 : Baisse des plafonds de la prime à la naissance et de l’AB de la Paje en points de SMPT suivant différentes configurations familiales à l’occasion des réformes de 2014 et 2018
 
 <!-- tableau id=p114-t127 pages=114 -->
-Tableau 5 : Baisse des plafonds de la prime à la naissance et de l’AB de la Paje en points de SMPT suivant différentes configurations familiales à l’occasion des réformes de 2014 et 2018
+- **Titre** : Tableau 5 : Baisse des plafonds de la prime à la naissance et de l’AB de la Paje en points de SMPT suivant différentes configurations familiales à l’occasion des réformes de 2014 et 2018
 
 | Configuration familiale | Réforme de 2014 › Enfants nés après le 1er avril 2014 › AB taux partiel | Réforme de 2014 › Enfants nés après le 1er avril 2014 › AB taux plein | Réforme de 2018 › Enfants nés après le 1er avril 2018 › AB taux partiel | Réforme de 2018 › Enfants nés après le 1er avril 2018 › AB taux plein |
 | --- | --- | --- | --- | --- |
@@ -3094,9 +2966,9 @@ Tableau 5 : Baisse des plafonds de la prime à la naissance et de l’AB de la P
 | Couple monoactif 2 enfants | – 2,1 | – 22,7 | – 13,6 | – 11,4 |
 | Couple monoactif 3 enfants | – 8,5 | – 32,2 | – 10,7 | – 8,9 |
 | Couple biactif ou famille monoparentale 2 enfants | – 7,6 | – 32,8 | – 12,6 | – 10,5 |
-<!-- /tableau -->
 
-Lecture : le plafond d’attribution de l’AB à taux plein pour un couple monoactif avec un enfant né après le 1er avril 2014 a baissé de 17,4 points de SMPT par rapport au couple dont l’enfant est né avant le 1er avril 2014. Le même plafond a baissé de 10,9 points de SMPT pour un couple monoactif ayant un enfant né après le 1er avril 2018 par rapport à celui dont l’enfant est né avant le 1er avril 2018.
+- **Lecture** : le plafond d’attribution de l’AB à taux plein pour un couple monoactif avec un enfant né après le 1er avril 2014 a baissé de 17,4 points de SMPT par rapport au couple dont l’enfant est né avant le 1er avril 2014. Le même plafond a baissé de 10,9 points de SMPT pour un couple monoactif ayant un enfant né après le 1er avril 2018 par rapport à celui dont l’enfant est né avant le 1er avril 2018.
+<!-- /tableau -->
 
 Depuis 2018, le plafond d’attribution de l’AB à taux plein de la Paje est aligné sur celui du CF, comme l’était jusqu’en 2004 le plafond d’attribution de l’APJE. Autrement dit, comme le plafond de ressources du CF, celui des prestations d’entretien du jeune enfant exprimé en pourcentage du SMPT a diminué de 21,3 % depuis 1998. L’AB à taux plein de la Paje est donc aujourd’hui plus sélective que ne l’était l’APJE en 1998. Toutefois, certaines familles qui n’auraient pas bénéficié de prestation d’entretien du jeune enfant sans l’introduction de la Paje en 2004, bénéficient aujourd’hui de l’AB à taux partiel184.
 
@@ -3111,12 +2983,9 @@ Depuis 2009, la commission des comptes de la Sécurité sociale mesure l’effet
 [^184]: 184 De 38 122 familles en 2014, le nombre de familles bénéficiaires de l’AB à taux partiel est passé à 167 500 en 2018. Source : Cnaf.
 
 <!-- p. 115 -->
-<!-- pied-page: 115 -->
-
-#### Tableau 6 : Estimations de l’effet plafond de 1998 à 2018
 
 <!-- tableau id=p115-t212 pages=115 -->
-Tableau 6 : Estimations de l’effet plafond de 1998 à 2018
+- **Titre** : Tableau 6 : Estimations de l’effet plafond de 1998 à 2018
 
 |  | Variation des plafonds (en %) | Variation du SMPT de l’année de référence (en %) | Impact sur la croissance des dépenses de prestations familiales (en M€) |
 | --- | --- | --- | --- |
@@ -3142,14 +3011,13 @@ Tableau 6 : Estimations de l’effet plafond de 1998 à 2018
 | 2018 | \+ 0,20 | \+ 1,10 | – 69,7 |
 | 2019 | \+ 1,00 | \+ 1,82 | – 62,5 |
 | 2020(p) | \+1,60 | \+ 2,16 | – 43,9 |
-<!-- /tableau -->
 
-Lecture : en 2020, les plafonds ont été revalorisés de 1,6 % alors que le salaire moyen par tête corrigé du chômage de 2018 a augmenté de 2,16 %. L’effet plafond est donc négatif et a engendré 43,9 M€ d’économies. Jusqu’en 2007, l’effet volume calculé par la DSS ne permet pas d’isoler l’effet plafond. À partir de 2008, l’effet plafond n’est pas celui qui figure dans les rapports annuels de la DSS mais a été recalculé par la DSS en 2020. Sources : circulaires DSS (plafonds), Insee (SMPT jusqu’en 2007), DSS (à partir de 2008).
+- **Lecture** : en 2020, les plafonds ont été revalorisés de 1,6 % alors que le salaire moyen par tête corrigé du chômage de 2018 a augmenté de 2,16 %. L’effet plafond est donc négatif et a engendré 43,9 M€ d’économies. Jusqu’en 2007, l’effet volume calculé par la DSS ne permet pas d’isoler l’effet plafond. À partir de 2008, l’effet plafond n’est pas celui qui figure dans les rapports annuels de la DSS mais a été recalculé par la DSS en 2020. Sources : circulaires DSS (plafonds), Insee (SMPT jusqu’en 2007), DSS (à partir de 2008).
+<!-- /tableau -->
 
 [^185]: 185 Avant 2009, la CCSS estime un « effet volume » ou « effet bénéficiaire » qui mesure l’impact de la variation du nombre de bénéficiaires des prestations familiales sur celle du montant total des prestations versées. Cet effet volume tient compte de l’effet plafond (qui réduit le nombre de bénéficiaires) mais la variation du nombre de bénéficiaires aussi dépend d’autres facteurs et, en particulier, de l’évolution démographique.
 
 <!-- p. 116 -->
-<!-- pied-page: 116 -->
 
 ## II. Les revalorisations de la Bmaf et leurs conséquences sur le montant des prestations familiales
 
@@ -3168,7 +3036,6 @@ Depuis 1985, la Bmaf est revalorisée en fonction de la hausse prévisionnelle d
 [^186]: 186 Article L.551 code de la Sécurité sociale. Parmi les exceptions, l’Aged et l’AFEAMA (hors complément) jusqu’en 2006 et, aujourd’hui, le complément de 6e catégorie de l’allocation d’éducation de l’enfant handicapé (AEEH) n’est pas exprimé en pourcentage de la Bmaf, mais en euros. Son montant est égal à celui de la majoration pour tierce personne attribuée aux invalides de troisième catégorie. Cette dernière évolue selon les mêmes règles que la Bmaf depuis 2015 (article L.341-6 du code de la sécurité sociale). De plus, les primes à la naissance et à l’adoption, ainsi que l’allocation de base de la Paje, ont été gelées à leur niveau en euros de 2013 jusqu’en 2018 et donc non exprimées en pourcentage de la Bmaf durant cette période. 187 Article L.551-1 du code de la Sécurité sociale (CSS) créé en 1985 à l’occasion de la codification du code de la Sécurité sociale (décret n° 85-1353 du 17 décembre 1985) mais qui reprenait un texte antérieur. Avant ce texte, la Bmaf était revalorisée, généralement au 1er juillet, en fonction de l’inflation constatée de mars à mars. Source : Cnaf, 2014, Prestations familiales et sociales 2012. Statistiques nationales.
 
 <!-- p. 117 -->
-<!-- pied-page: 117 -->
 
 « [peut] aussi évoluer en fonction de la progression générale des salaires moyens ou du salaire minimum interprofessionnel de croissance »188.
 
@@ -3187,7 +3054,6 @@ De 2001 à 2011, la revalorisation de la Bmaf a été conforme aux règles fixé
 [^188]: 188 Article L551-1 CSS de l’époque. 189 Dans les faits, de 1998 à 2011, la revalorisation de la Bmaf s'est effectuée une seule fois l’an au 1er janvier (sauf en 2010 où elle n’a pas été revalorisée). Elle n’a été revalorisée deux fois l’an (en janvier et juin) qu’en 1989, 1990, 1991 et 1995. 190 Source : Rapport n° 58, tome II (1998-1999) de M. Jacques Machet, fait au nom de la commission des affaires sociales, déposé le 10 novembre 1998 (https://www.senat.fr/rap/l98-0582/l98-0582.html). Pour l’année 1999, les pensions de retraite ont, elles, été revalorisées de 1,2 %, c’est-à-dire de l’inflation prévue, sans que soient apportés de correctifs par rapport aux prévisions établies pour 1998. 191 Article 13 de la loi n°99-1140 du 29 décembre 1999 de financement de la Sécurité sociale pour 2000.
 
 <!-- p. 118 -->
-<!-- pied-page: 118 -->
 
 #### Encadré 3 – La règle de revalorisation de la Bmaf entre 2000 et 2011
 
@@ -3216,7 +3082,6 @@ Pour l’année 2012, la revalorisation est repoussée au 1er avril et son monta
 [^192]: 192 Loi n°2011-1906 du 21 décembre 2011 de financement de la Sécurité sociale.
 
 <!-- p. 119 -->
-<!-- pied-page: 119 -->
 
 #### Tableau 7 : Évolutions prévue et constatée de l’IPC hors tabac figurant dans le rapport économique, social et financier (RESF) annexé au projet de loi de finances entre 1998 et 2012
 
@@ -3277,26 +3142,24 @@ RESF pour 2012 (septembre 2011)
 (*) Dans le RESF pour 2009 (septembre 2008), le taux de l’inflation hors tabac prévu pour l’année 2009 est de 2,0 % et non de 1,5 %, chiffre pourtant retenu dans les présentations de la DSS ou dans le rapport des comptes de la Sécurité sociale (dans ce tableau, c’est ce dernier chiffre qui est retenu). Note : ces évolutions de l’IPC hors tabac ont servi au calcul de la revalorisation de la Bmaf entre 2001 et 2012. Source : rapport économique social et financier annexé au PLF, commission des comptes de la Sécurité sociale (CSS).
 
 <!-- p. 120 -->
-<!-- pied-page: 120 -->
 
 #### Tableau 8 : Revalorisation effective de la Bmaf en comparaison de celle prévue par le code de la sécurité sociale de 2001 à 2012
 
 <!-- tableau id=p120-t126 pages=120 -->
-en %
+- **Titre** : en %
 
 |  | Revalorisation Revalorisation Inflation effective en Correctif n-1 Correctif n-2 selon Différence prévue moyenne législation annuelle |
 | --- | --- |
 | 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 | 0,9 0,5 1,2 0,6 0 1,8 1,8 0,00 1,4 0,4 0,1 1,9 2,1 0,20 1,5 0,2 0 1,7 1,7 0,00 1,5 0,2 0,1 1,8 1,7 – 0,10 1,8 0,2 0,2 2,2 2,2 0,00 1,8 0 0 1,8 1,8 0,00 1,8 0 – 0,1 1,7 1,7 0,00 1,6 – 0,5 – 0,1 1 1 0,00 1,5 1,3 0,2 3 3 0,00 1,2 – 1,1 – 0,1 0 0 0,00 1,5 0,3 – 0,3 1,5 1,5 0,00 1,7 0,6 0 2,3 0,75 – 1,55 |
-<!-- /tableau -->
 
-Source : rapport économique social et financier annexé au PLF, CCSS ; calculs HCFEA. À partir de 2013 et jusqu’en 2015, la revalorisation s’effectue une seule fois par an au 1er avril, toujours par rapport à l'évolution prévisionnelle en moyenne annuelle des prix à la consommation hors tabac prévue pour l'année considérée. Mais désormais cette prévision est celle publiée en mars par la « commission économique de la nation » (CEN) présidée par le ministre de l’Économie. Une correction est également prévue si la prévision pour l’année précédente a été différente de celle constatée193. Un seul correctif est désormais nécessaire : le fait de repousser du 1er janvier au 1er avril la date de revalorisation permet, s’agissant de la correction à faire pour tenir compte de l’évolution de l’année N-1, d’avoir l’évolution réellement constatée en N-1 (publiée en mars de l’année N par la CEN) (encadré 4). Avant 2012, l’évolution constatée pour l’année N-1 restait encore provisoire l’année suivante (publication en septembre de l’année N-1 dans le cadre du RESF), ce qui impliquait encore une correction à opérer l’année suivante.
+- **Source** : rapport économique social et financier annexé au PLF, CCSS ; calculs HCFEA. À partir de 2013 et jusqu’en 2015, la revalorisation s’effectue une seule fois par an au 1er avril, toujours par rapport à l'évolution prévisionnelle en moyenne annuelle des prix à la consommation hors tabac prévue pour l'année considérée. Mais désormais cette prévision est celle publiée en mars par la « commission économique de la nation » (CEN) présidée par le ministre de l’Économie. Une correction est également prévue si la prévision pour l’année précédente a été différente de celle constatée193. Un seul correctif est désormais nécessaire : le fait de repousser du 1er janvier au 1er avril la date de revalorisation permet, s’agissant de la correction à faire pour tenir compte de l’évolution de l’année N-1, d’avoir l’évolution réellement constatée en N-1 (publiée en mars de l’année N par la CEN) (encadré 4). Avant 2012, l’évolution constatée pour l’année N-1 restait encore provisoire l’année suivante (publication en septembre de l’année N-1 dans le cadre du RESF), ce qui impliquait encore une correction à opérer l’année suivante.
+<!-- /tableau -->
 
 Dans les faits, pour les années 2013 à 2015, la revalorisation de la Bmaf a été supérieure de 0,6 point par rapport à ce qu’elle aurait été si les règles fixées par le code de la Sécurité sociale avaient été suivies. Plus précisément, la revalorisation de la Bmaf au 1er avril 2014 avait été faite sur une prévision d’inflation hors tabac qui s’est avérée bien supérieure à celle finalement constatée (1,1 % contre 0,4 %). Dès lors, au 1er avril 2015, par application du correctif, la Bmaf aurait dû diminuer de 0,7 % (tableau 9). Il a cependant été décidé de la maintenir à son montant nominal, ce qui explique que la Bmaf a été revalorisée sur ces trois années davantage que ce qu’elle aurait dû (1,8 % au lieu de 1,2 %).
 
 [^193]: 193 « Si l'évolution en moyenne annuelle des prix à la consommation hors tabac de l'année considérée établie à titre définitif par l'Institut national de la statistique et des études économiques est différente de celle qui avait été initialement prévue, il est procédé à un ajustement du coefficient fixé au 1er avril de l'année suivante, égal à la différence entre cette évolution et celle initialement prévue » article L.551-1 CSS en vigueur jusqu’en 2015.
 
 <!-- p. 121 -->
-<!-- pied-page: 121 -->
 
 #### Encadré 4 – La règle de revalorisation de la Bmaf entre 2013 et 2015
 
@@ -3309,7 +3172,7 @@ Un éventuel écart entre la prévision de l’IPCHT pour l’année N et son é
 #### Tableau 9 : Revalorisation effective de la Bmaf en comparaison de celle prévue par le code de la sécurité sociale de 2013 à 2015
 
 <!-- tableau id=p121-t259 pages=121 -->
-en %
+- **Titre** : en %
 
 |  | 2011 | 2012 | 2013 | 2014 | 2015 | Année | Revalorisation selon la législation | Revalorisation effective au 1er avril | Écart (en points) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3328,12 +3191,9 @@ Si la Bmaf a bien été revalorisée selon ces règles en 2016, 2017 et 2018, ce
 [^194]: 194 Source : http://proxy-pubminefi.diffusion.finances.gouv.fr/pub/document/18/14545.pdf. 195 Il s’agit donc des mois allant de février de l’année N-1 à janvier de l’année N (dernier indice publiée par l’Insee en février de l’année N pour une revalorisation au 1er avril de l’année N).
 
 <!-- p. 122 -->
-<!-- pied-page: 122 -->
-
-#### Tableau 10 : Revalorisation de la Bmaf au 1er avril en comparaison de celle prévue par le code de la sécurité sociale de 2016 à 2020
 
 <!-- tableau id=p122-t115 pages=122 -->
-Tableau 10 : Revalorisation de la Bmaf au 1er avril en comparaison de celle prévue par le code de la sécurité sociale de 2016 à 2020
+- **Titre** : Tableau 10 : Revalorisation de la Bmaf au 1er avril en comparaison de celle prévue par le code de la sécurité sociale de 2016 à 2020
 
 |  | Évolution des prix Sous-revalorisation de la Montant de Revalorisation hors tabac Bmaf par rapport à la règle la Bmaf au 1er avril constatée (*) prévue par le code de la (en euros) (en %) (en %) sécurité sociale (en points) |
 | --- | --- |
@@ -3352,12 +3212,9 @@ L’évolution du montant moyen annuel de la Bmaf en euros constants montre que 
 L’indexation sur l’IPCHT (et non sur l’IPC) explique à elle seule 1,7 % de perte de pouvoir d’achat de la Bmaf entre 1998 et 2019. De plus, les réformes adoptées depuis 1998 conduisent à ne pas respecter l’article L551-1 du code de la Sécurité sociale, selon lequel les revalorisations de la Bmaf sont ajustées de manière à « assurer (…) une évolution des bases mensuelles conforme à l'évolution des prix à la consommation hors tabac ». En effet, la Bmaf serait aujourd’hui supérieure de 3,0 % si elle avait été revalorisée conformément à l’évolution de l’IPCHT.
 
 <!-- p. 123 -->
-<!-- pied-page: 123 -->
-
-#### Tableau 11 : Évolution de la Bmaf en euros constants entre 1998 et 2019
 
 <!-- tableau id=p123-t100 pages=123 -->
-Tableau 11 : Évolution de la Bmaf en euros constants entre 1998 et 2019
+- **Titre** : Tableau 11 : Évolution de la Bmaf en euros constants entre 1998 et 2019
 
 |  | Montant moyen annuel de la Bmaf › en euros courants | Montant moyen annuel de la Bmaf › en euros constants | Évolution annuelle de la Bmaf | Évolution cumulée depuis 1998 |
 | --- | --- | --- | --- | --- |
@@ -3425,7 +3282,6 @@ Evolution annuelle Evolution cumulée depuis 1998
 Sources : Insee (IPC), circulaires DSS (Bmaf) ; calculs HCFEA.
 
 <!-- p. 124 -->
-<!-- pied-page: 124 -->
 
 ### C. UNE EVOLUTION DE LA BMAF INFERIEURE DE 17,7 % PAR RAPPORT AU NIVEAU DE VIE MOYEN
 
@@ -3472,7 +3328,6 @@ Sources : Insee (RDB par UC, SMPT), circulaires DSS (Bmaf).
 [^196]: 196 Les liens entre les évolutions du niveau de vie moyen et la Bmaf sont cependant plus complexes qu’avec l’évolution des plafonds et seuils de ressources. En effet, une augmentation de la Bmaf se traduit par une hausse des prestations familiales et donc du revenu des familles, mais n’a aucun effet sur la sélectivité des prestations et donc le nombre de bénéficiaires. L’Insee estime ainsi en 2018 qu’une hausse de 5 % de la Bmaf accroît de 0,2 % le niveau de vie moyen de l’ensemble des bénéficiaires. Source : Cornuet F. et Sicsic M., 2020, Effets d’une variation de transferts socio-fiscaux sur le niveau de vie et les inégalités, Insee Analyses, n° 50, janvier.
 
 <!-- p. 125 -->
-<!-- pied-page: 125 -->
 
 ## III. Les réformes des prestations familiales : changements des barèmes et des conditions de versement depuis 1998
 
@@ -3486,10 +3341,8 @@ RESSOURCES A LEUR MODULATION EN FONCTION DES RESSOURCES
 
 Malgré des barèmes inchangés depuis 1998 jusqu’à leur modulation en fonction des ressources en juillet 2015 (tableau 12), les allocations familiales (AF) ont été sensiblement transformées, notamment durant la période 1998-2003 puis en 2008.
 
-#### Tableau 12 : Barèmes des AF de 1998 à 2015
-
 <!-- tableau id=p125-t521 pages=125 -->
-Tableau 12 : Barèmes des AF de 1998 à 2015
+- **Titre** : Tableau 12 : Barèmes des AF de 1998 à 2015
 
 |  |  | En pourcentage de la Bmaf |
 | --- | --- | --- |
@@ -3500,7 +3353,6 @@ Tableau 12 : Barèmes des AF de 1998 à 2015
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- pied-page: 126 -->
 
 #### Des changements principalement liés à l’âge entre 1998 et 2003
 
@@ -3515,7 +3367,6 @@ Au 1er janvier 2003 est mis en place un forfait d’allocations familiales à de
 [^197]: 197 Décret no 98-108 du 26 février 1998 relatif aux allocations familiales et modifiant le code de la sécurité sociale. 198 Source : Lhommeau B., 2001, Les prestations familiales et de logement en 2000, Études et Résultats, n° 140, Drees, octobre. 199 Cette mesure a davantage touché les familles de deux enfants. Voir Lhommeau B., op. cit. 200 Source : commission des comptes de la Sécurité sociale, 2000, Les comptes de la Sécurité sociale, mai. Le coût prévisionnel de l’extension d’âge avait initialement été estimé à 81 M€ et s’est finalement avéré plus faible que prévu. 201 Ce retour à l'universalité des AF s’est accompagné d'un abaissement du plafond du quotient familial, fournissant au budget de l'État un supplément de ressources fiscales estimé à 195 M€ courants (3,9 milliards de francs). Source : ibid. 202 Source : ibid. 203 Soit 5,1 Md€ ; source : ibid. 204 Soit 5,1 Md€ ; source : ibid.
 
 <!-- p. 127 -->
-<!-- pied-page: 127 -->
 
 Depuis le 1er mai 2007, les familles peuvent demander le partage des AF, des majorations pour âge et du forfait d’allocations familiales pour les enfants en résidence alternée à la suite d’un divorce ou d’une séparation. Cette réforme n’a eu qu’une incidence minime sur les dépenses et le nombre de ménages allocataires207.
 
@@ -3528,12 +3379,11 @@ La montée en charge progressive de cette réforme jusqu’en 2013 n’a donc pa
 [^205]: 205 Blanpain N., 2004, Les prestations familiales et de logement en 2003, Études et Résultats n° 341, Drees, décembre. 206 Source : Cnaf, 2012, Prestations familiales et sociales 2012, DSER. 207 Cf. HCFEA, Les ruptures de couples avec enfants mineurs, rapport du Conseil de la famille, adopté le 21 janvier 2020.
 
 <!-- p. 128 -->
-<!-- pied-page: 128 -->
 
 #### Tableau 13 : Impact de la majoration unique à 14 ans pour les bénéficiaires d’allocations familiales
 
 <!-- tableau id=p128-t126 pages=128 -->
-en millions d’euros 2007
+- **Titre** : en millions d’euros 2007
 
 |  | Masse des allocations familiales | Évolution hors revalorisation de la Bmaf | Contribution de la réforme à l’évolution des allocations familiales (en points) | Économie nouvelle | Économies cumulées | Dépense nouvelle | Dépenses cumulées | Solde annuel de la mesure | Solde cumulé de la mesure |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3544,9 +3394,9 @@ en millions d’euros 2007
 | 2011 | 11 880 | – 1,0 % | – 0,9 % | – 138 | – 502 | 26 | 26 | – 112 | – 476 |
 | › 2012 | 11 987 | 0,9 % | 0,9 % | – 12 | – 514 | 124 | 150 | 112 | – 364 |
 | 2013 | 12 090 | 0,9 % | 0,9 % | 0 | – 514 | 107 | 257 | 107 | – 257 |
-<!-- /tableau -->
 
-Source : Cnaf (rapport de la Commission des comptes de la Sécurité sociale, octobre 2012).
+- **Source** : Cnaf (rapport de la Commission des comptes de la Sécurité sociale, octobre 2012).
+<!-- /tableau -->
 
 #### L’entrée en vigueur de la modulation des allocations familiales
 
@@ -3557,12 +3407,11 @@ Depuis l’entrée en vigueur de la modulation, environ 90 % des allocataires co
 [^208]: 208 Sources : Cour des comptes, 2017, Les réformes récentes des prestations familiales et de la fiscalité des familles : des transferts massifs, des questions en suspens, La Sécurité sociale 2017, septembre ; Cour des comptes, 2020, L’évolution des dépenses de prestations familiales et d’assurance retraite : des réformes et des effets importants pour les assurés, La Sécurité sociale 2020, octobre.
 
 <!-- p. 129 -->
-<!-- pied-page: 129 -->
 
 #### Tableau 14 : Nombre de bénéficiaires des allocations familiales selon la modulation depuis 2015
 
 <!-- tableau id=p129-t130 pages=129 -->
-en milliers
+- **Titre** : en milliers
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 | Écart 2015-2019 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3570,9 +3419,9 @@ en milliers
 | Montant divisé par 2 | 219 | 224 | 231 | 245 | 250 | \+ 13,9 % |
 | Montant divisé par 4 | 235 | 226 | 233 | 247 | 255 | \+ 8,9 % |
 | Total | 4874 | 4879 | 4900 | 4943 | 4937 | \+ 1,3 % |
-<!-- /tableau -->
 
-Champ : Caf France entière. Source : Cnaf. Depuis l’entrée en vigueur de la modulation, sur la période 2015-2019, les dépenses d’AF diminuent de 3 % en euros constants (graphique 7). Le nombre de bénéficiaires évolue peu, sous l’effet de la baisse des naissances de rang 2 observée en France depuis 2014209. L’impact de la baisse des naissances intervenue depuis 2014 sur les dépenses d’AF est estimé à 48 M€ au total sur la période 2014-2018210.
+- **Champ** : Caf France entière. Source : Cnaf. Depuis l’entrée en vigueur de la modulation, sur la période 2015-2019, les dépenses d’AF diminuent de 3 % en euros constants (graphique 7). Le nombre de bénéficiaires évolue peu, sous l’effet de la baisse des naissances de rang 2 observée en France depuis 2014209. L’impact de la baisse des naissances intervenue depuis 2014 sur les dépenses d’AF est estimé à 48 M€ au total sur la période 2014-2018210.
+<!-- /tableau -->
 
 Depuis 1997, le nombre de bénéficiaires des AF a crû de 9,4 %. La forte baisse du nombre de bénéficiaires en 1998 est due à la mise sous conditions de ressources des AF pendant six mois. Le barème des AF étant resté inchangé sur la période pour les familles de deux enfants de moins de 20 ans dont les ressources sont inférieures au premier seuil introduit lors de la réforme de 2015, le montant mensuel (en euros constants) perçu par ces familles diminue, à l’instar de la Bmaf, de 4,5 % entre 1998 et 2019. Celui perçu par les familles dont les ressources sont supérieures au premier seuil, mais inférieur au second, s’est réduit de 52,25 % et celui des familles les plus aisées, dont les ressources sont supérieures au second seuil, de 76,13 % depuis 1998.
 
@@ -3581,7 +3430,6 @@ Malgré l’augmentation globale du nombre de familles bénéficiaires sur la p�
 [^209]: 209 Les naissances de rang 2 parmi les allocataires Caf ont baissé de 11 % entre 2014 et 2018. Source : commission des comptes de la Sécurité sociale, 2019, Les comptes de la Sécurité sociale, juin. 210 Soit 0,4 points de la baisse des dépenses de 3,5 % sur la période. Source : Ibid.
 
 <!-- p. 130 -->
-<!-- pied-page: 130 -->
 
 #### Graphique 7 : Évolution des dépenses, du nombre de bénéficiaires et du montant mensuel d’allocations familiales depuis 1997
 
@@ -3604,7 +3452,6 @@ Instituée en 1974 pour les « familles bénéficiaires d’une prestation famil
 [^211]: 211 Art. 14 de la loi de finance rectificative n° 74-644 du 16 juillet 1974.
 
 <!-- p. 131 -->
-<!-- pied-page: 131 -->
 
 Versée au départ jusqu’aux 16 ans de l’enfant, l’ARS est étendue en 1990 jusqu’à ses 18 ans. Puis, en 1999, son bénéfice est élargi aux familles avec un enfant ne recevant aucune prestation familiale. Depuis 2002, une allocation différentielle est versée aux familles dont les revenus s’établissent juste au-dessus du plafond de ressources et un montant minimal (15 €) est introduit212.
 
@@ -3665,16 +3512,13 @@ Axe de gauche : dépenses et bénéficiaires de l’ARS base 100 en 1998. Axe de
 [^212]: 212 Décret n° 2002-1060 du 7 août 2002 relatif à l'allocation de rentrée scolaire modifiant le code de la Sécurité sociale. 213 Décret n° 2001-719 du 31 juillet 2001 fixant le taux de l’allocation de rentrée scolaire par rapport à la base mensuelle de calcul des prestations familiales.
 
 <!-- p. 132 -->
-<!-- pied-page: 132 -->
 
 À partir d’août 2008, l’ARS est modulée en fonction de l’âge de l’enfant et donc de son niveau de scolarisation214. De 73,22 % de la Bmaf en août 2007 (soit 273,93 euros courants) pour tous les enfants de 6 à 18 ans, elle passe en août 2008 à 72,5 % de la Bmaf pour les enfants de 6 à 10 ans (soit le même montant en euros courants qu’en août 2007) et est augmentée à 76,49 % de la Bmaf pour les enfants de 11 à 14 ans (soit 289 euros courants) et 79,15 % de la Bmaf pour les enfants de 15 à 18 ans (soit 299,1 euros courants) (tableau 15). Suite à cette réforme, les dépenses d’ARS augmentent de 8 % en euros courants en 2008 (dont 2,86 points sont attribuables à la modulation). Le coût de la réforme est estimé à 42 M€ 2012215.
 
 En août 2012, le montant de l’ARS pour chaque tranche d’âge est augmenté de 25 % (24 % hors revalorisation de la Bmaf). Les barèmes sont ainsi relevés à 89,72 % de la Bmaf pour les enfants de 6 à 10 ans, 94,67 % pour les enfants de 11 à 15 ans et 97,5 % pour les enfants de 16 à 18 ans. Les dépenses d’ARS augmentent en conséquence de 23 % en 2012 par rapport à 2011, alors que le nombre de bénéficiaires est quasi-identique (+ 0,6 %)216. L’impact du relèvement des barèmes sur les dépenses aurait été limité par un effet plafond négatif induisant une baisse du nombre de bénéficiaires217. Le coût de la mesure est estimé à 370 M€218.
 
-#### Tableau 15 : Barèmes de l’ARS en pourcentage de la Bmaf
-
 <!-- tableau id=p132-t336 pages=132 -->
-Tableau 15 : Barèmes de l’ARS en pourcentage de la Bmaf
+- **Titre** : Tableau 15 : Barèmes de l’ARS en pourcentage de la Bmaf
 
 |  | Enfants de 6 à 10 ans | Enfants de 11 à 14 ans | Enfants de 15 à 18 ans |
 | --- | --- | --- | --- |
@@ -3689,7 +3533,6 @@ Depuis 2012, les barèmes de l’ARS n’ont pas changé induisant une érosion 
 [^214]: 214 Décret n° 2008-766 du 30 juillet 2008 relatif à la modulation de l'allocation de rentrée scolaire. 215 Source : Cnaf, Prestations familiales et sociales 2012. Statistiques nationales, DSER, p 39. 216 Données Cnaf, France entière, tous régimes. 217 Source : commission des comptes de la Sécurité sociale, rapport octobre 2012. 218 Sources : Cnaf, Prestations familiales et sociales 2012. Statistiques nationales, DSER ; commission des comptes de la Sécurité sociale, rapport juin 2013.
 
 <!-- p. 133 -->
-<!-- pied-page: 133 -->
 
 #### Graphique 9 : Évolution du montant de l’ARS, du versement moyen par enfant et du niveau de vie entre 1998 et 2019 en euros constants
 
@@ -3740,7 +3583,6 @@ Au final, depuis 1998, le montant unitaire de l’ARS en euros constants a forte
 En août 2020, le montant de l’ARS a été majoré de manière exceptionnelle d’un peu moins de 100 € pour chaque enfant bénéficiaire. Les montants s’échelonnent de 469,97 à 503,91 € selon l’âge de l’enfant.
 
 <!-- p. 134 -->
-<!-- pied-page: 134 -->
 
 #### Le complément familial et l’allocation de soutien familial fortement augmentés depuis 2013
 
@@ -3759,7 +3601,6 @@ Tout d’abord, l’âge limite de versement a été relevé deux fois d’une a
 [^219]: 219 Source : Blasco J. et Labarthe J., 2018, Inégalités de niveau de vie et pauvreté en 2015 et sur longue période, Les revenus et le patrimoine des ménages, édition 2018, Insee. 220 Sources : commission des comptes de la Sécurité sociale, 2016, Les comptes de la Sécurité sociale, septembre ; HCFEA, Lutter contre la pauvreté des familles et des enfants, rapport du Conseil de la famille adopté le 5 juin 2018. 221 En 1978, le complément familial est accordé aux familles d’au moins trois enfants ou aux familles ayant un enfant de moins de 3 ans. En 1985, à la création de l’APJE, le complément familial devient réservé aux familles assurant la charge d’au moins trois enfants de plus de 3 ans. Les plafonds de ressources pour percevoir l’APJE et le complément familial sont alors identiques. 222 Nous retraçons ici l’évolution du complément familial en métropole uniquement. En effet, dans les DOM, le complément familial est une prestation différente, attribuée aux familles ayant un enfant de 3 à 5 ans à charge (et aucun enfant de moins de 3 ans). Le plafond de ressources est le même que celui de l’ARS (donc plus faible que celui du CF en métropole) et le montant de la prestation est aussi plus faible qu’en métropole, puisqu’il est attribué dès le premier enfant. 223 Source : commission des comptes de la Sécurité sociale, 2000, Les comptes de la Sécurité sociale, mai.
 
 <!-- p. 135 -->
-<!-- pied-page: 135 -->
 
 Ensuite, en 2013, le PPPIS introduit une majoration du complément familial pour les familles bénéficiaires les plus modestes224. Le plafond de ce complément familial majoré est fixé au 1er janvier 2014 à la moitié de celui du CF. La prestation versée aux familles éligibles est supérieure de 10 % au montant du CF en 2014 ; le barème du complément familial majoré est ainsi fixé à 45,82 % de la Bmaf. Conformément au PPPIS, ce barème est augmenté de 10 % chaque année jusqu’en 2018 où il atteint 62,48 % de la Bmaf. Il devient dès lors supérieur de 50 % au barème du CF, toujours égal à 41,65 % de la Bmaf. En 2019, le montant du CF majoré s’élève à 258,14 € mensuels, et celui du CF à 172,08 €.
 
@@ -3770,7 +3611,6 @@ Globalement, depuis 1998, le nombre de bénéficiaires du CF a diminué de 5,8 %
 [^224]: 224 Décret n° 2014-419 du 23 avril 2014 relatif au montant majoré du complément familial. 225 Le CF majoré est donc ouvert aux couples monoactifs dès lors que leurs revenus (par unité de consommation) sont inférieurs de 1,4 fois le seuil de pauvreté (respectivement 0,9 fois pour les parents isolés et 1,1 fois pour les couples biactifs). Source : Commission des comptes de la Sécurité sociale, 2016, Les comptes de la Sécurité sociale, septembre. 226 Depuis son introduction, le CF majoré voit son nombre de bénéficiaires continûment augmenter, passant de 431 282 en 2014 à 463 398 en 2018 (+ 7,45 %). Source : Cnaf. 227 Les bénéficiaires du CF sont répartis de manière égale entre le CF et sa majoration, alors qu’on aurait pu s’attendre à ce qu’ils soient moins nombreux à bénéficier du CF majoré. « Une distribution plus conforme à ce qu’on observe en population générale voudrait que la densité de la population augmente dans les tranches de niveau de vie comprises entre le seuil de pauvreté – 60 % du niveau de vie médian – et le niveau de vie médian, lequel n’est pas très loin du plafond du complément familial ». Source : Ibid. 228 France entière. Source : commission des comptes de la Sécurité sociale, 2019, Les comptes de la Sécurité sociale, septembre. 229 Cour des comptes, 2017.
 
 <!-- p. 136 -->
-<!-- pied-page: 136 -->
 
 #### Graphique 10 : Évolution du plafond de ressources, du nombre de bénéficiaires et des dépenses de complément familial de 1998 à 2019
 
@@ -3849,14 +3689,11 @@ La majorité des bénéficiaires de l’ASF se situent dans les deux premiers d�
 [^230]: 230 Sources : Cnaf, 2012, Prestations familiales et sociales 2012, DSER ; direction de la Sécurité sociale, 2018, Les prestations versées par la branche famille de la Sécurité sociale, Dossier statistique 2018. 231 En 2015, 49,8 % des bénéficiaires de l’ASF appartiennent au premier décile de niveau de vie avant redistribution de l’ensemble de la population, et 17,7 % au deuxième décile. Source : direction de la Sécurité sociale, 2018, Les prestations versées par la branche famille de la Sécurité sociale, Dossier statistique 2018. 232 Cette revalorisation de l’ASF s’est accompagnée de la généralisation de la garantie contre les impayés de pension alimentaire au 1er avril 2016, puis de la mise en place de l’agence de recouvrement (Aripa) au 1er janvier 2017.
 
 <!-- p. 137 -->
-<!-- pied-page: 137 -->
 
 La revalorisation de l’ASF concerne, en 2019, près de 793 000 familles (tableau 16). Celles qui perçoivent l’ASF à taux partiel (les familles monoparentales) bénéficient en 2019 d’un gain annuel de 279,13 € par rapport à une situation où il n’y aurait pas eu de revalorisation exceptionnelle. Celles qui perçoivent l’ASF à taux plein ont un gain annuel de 371,84 €.
 
-#### Tableau 16 : Gains annuels et nombre de familles bénéficiaires de la revalorisation de l’ASF sur la période 2014-2019
-
 <!-- tableau id=p137-t218 pages=137 -->
-Tableau 16 : Gains annuels et nombre de familles bénéficiaires de la revalorisation de l’ASF sur la période 2014-2019
+- **Titre** : Tableau 16 : Gains annuels et nombre de familles bénéficiaires de la revalorisation de l’ASF sur la période 2014-2019
 
 |  | Gain annuel par famille bénéficiaire (en euros courants) › ASF à taux partiel | Gain annuel par famille bénéficiaire (en euros courants) › ASF à taux plein | Nombre d’allocataires |
 | --- | --- | --- | --- |
@@ -3866,16 +3703,15 @@ Tableau 16 : Gains annuels et nombre de familles bénéficiaires de la revaloris
 | 2017 | 221,21 | 278,96 | 770 000 |
 | 2018 | 278,29 | 366,26 | 775 000 |
 | 2019 | 279,13 | 371,84 | 793 000 |
-<!-- /tableau -->
 
-Champ : France entière, tous régimes. Sources : circulaires DSS (barèmes), Cnaf et PQE (allocataires). Depuis 1998, le nombre de familles bénéficiaires de l’ASF augmente de manière quasi continue (graphique 11), passant de 593 340 à 792 780 en 2019 (+ 38,7 %). Parmi ces enfants, le nombre de ceux dont un parent est dans l’incapacité de s’acquitter de son obligation d’entretien est en forte augmentation233. En effet, alors que le nombre d’allocataires augmente de 48,66 % entre 2004 et 2016, ceux dont un parent est « hors d’état » augmente de presque 45 %234. De plus, à partir du 1er janvier 2007, les bénéficiaires de l’allocation de parent isolé (API) ont l’obligation de faire valoir leur droit à l’ASF, entrainant un transfert progressif de dépenses d’API vers l’ASF235. Ce transfert s’est opéré principalement jusqu’en 2012236.
+- **Champ** : France entière, tous régimes. Sources : circulaires DSS (barèmes), Cnaf et PQE (allocataires). Depuis 1998, le nombre de familles bénéficiaires de l’ASF augmente de manière quasi continue (graphique 11), passant de 593 340 à 792 780 en 2019 (+ 38,7 %). Parmi ces enfants, le nombre de ceux dont un parent est dans l’incapacité de s’acquitter de son obligation d’entretien est en forte augmentation233. En effet, alors que le nombre d’allocataires augmente de 48,66 % entre 2004 et 2016, ceux dont un parent est « hors d’état » augmente de presque 45 %234. De plus, à partir du 1er janvier 2007, les bénéficiaires de l’allocation de parent isolé (API) ont l’obligation de faire valoir leur droit à l’ASF, entrainant un transfert progressif de dépenses d’API vers l’ASF235. Ce transfert s’est opéré principalement jusqu’en 2012236.
+<!-- /tableau -->
 
 Les dépenses augmentent sur la même période de 55,1 % en euros constants. De 1998 à 2013, les dépenses d’ASF augmentent de manière quasi continue de + 21,3 % sous l’effet de la croissance du nombre de bénéficiaires, puis, à partir de 2014, l’augmentation des dépenses s’accélère (+ 27,9 %) principalement sous l’effet de l’augmentation du barème. Le coût cumulé de cette réforme jusqu’à la fin de sa montée en charge en 2019 est estimé à 340 M€237.
 
 [^233]: 233 Source : HCFEA, Les ruptures de couples avec enfants mineurs, rapport du Conseil de la famille, adopté le 21 janvier 2020. 234 Source : direction de la Sécurité sociale, 2018, Les prestations versées par la branche famille de la sécurité sociale, Dossier statistique 2018. 235 En l’absence de dépôt de demande d’ASF, le montant de l’API est réduit au terme du troisième mois puis, en l’absence d’engagement de procédure ou de demande de dispense, au terme du cinquième mois. Source : Cnaf, Prestations familiales et sociales 2008. Statistiques nationales, DSER. 236 Transfert qui a entraîné une charge supplémentaire pour la branche famille (l’API étant financée par l’État) estimée à 99 M€ en 2008. Source : commission des comptes de la Sécurité sociale, 2008, Les comptes de la Sécurité sociale, juin. 237 Cour des comptes, 2017, Les réformes récentes des prestations familiales et de la fiscalité des familles : des transferts massifs, des questions en suspens, La Sécurité sociale 2017.
 
 <!-- p. 138 -->
-<!-- pied-page: 138 -->
 
 #### Graphique 11 : Évolution des montants, du nombre de bénéficiaires et des dépenses d’ASF de 1998 à 2019
 
@@ -3934,7 +3770,6 @@ En 2004, ces cinq prestations sont réformées et réunies au sein de la prestat
 -l’allocation de base (AB) et les primes à la naissance et à l’adoption, versées sous condition de ressources, qui correspondent à l’APJE et l’AA ; - le complément de libre choix d’activité (CLCA) qui prend la suite de l’APE dont il ouvre le bénéfice aux familles dès leur premier enfant ; - le complément mode de garde (CMG) qui réunit l’AGED et l’AFEAMA.
 
 <!-- p. 139 -->
-<!-- pied-page: 139 -->
 
 Depuis son introduction, la Paje a été modifiée plusieurs fois, le rythme des réformes s’accélérant sur ces dernières années. Ces transformations reflètent l’accent mis sur la garde des jeunes enfants (couplé à des préoccupations relevant de politiques d’emploi).
 
@@ -3953,7 +3788,6 @@ Si les barèmes restent inchangés durant la période, le PLFSS pour 2007 modifi
 [^238]: 238 Appliqué par le décret n° 2005-1172 du 12 septembre 2005 relatif à la majoration de la prime à l'adoption de la prestation d'accueil du jeune enfant.
 
 <!-- p. 140 -->
-<!-- pied-page: 140 -->
 
 Un nouveau recul de la date de versement de l’AB est inscrit au PLFSS pour 2011 puis finalement adopté lors du vote de la LFSS pour 2015 : pour les enfants nés à compter du 1er janvier 2015, l’AB est versée le mois suivant la naissance de l’enfant ou son arrivée dans le foyer. L’économie ainsi réalisée est estimée par la DSS à 45 M€ en 2015240. La LFSS pour 2015 prévoit aussi le décalage du versement de la prime à la naissance au deuxième mois après la naissance de l’enfant241, permettant une économie pour 2015 estimée à 200 M€242 (économie ponctuelle puisque les dépenses sont reportées sur 2016). Le PLFSS pour 2021 prévoit de rétablir le versement de la prime à la naissance au septième mois de grossesse.
 
@@ -3968,14 +3802,11 @@ En plus de cette modulation de l’AB, le montant de l’AB à taux plein est ge
 [^239]: 239 Source : PLFSS pour 2007, annexe 9. 240 Source : DSS, 2018, Les prestations versées par la branche famille de la sécurité sociale. Dossier statistique 2018. 241 Décret n° 2014-1714 du 30 décembre 2014 relatif à la date de versement de la prime à la naissance. 242 Source : Cour des comptes, 2017, Les réformes récentes des prestations familiales et de la fiscalité des familles : des transferts massifs, des questions en suspens, Chapitre XI dans La Sécurité sociale 2017. 243 Source : Cour des comptes, 2017, « Les réformes récentes des prestations familiales et de la fiscalité des familles : des transferts massifs, des questions en suspens », Chapitre XI dans La Sécurité sociale 2017. 244 Champ : Caf, France entière. Source : Cnaf. 245 Source : PLFSS pour 2014, https://www.securite-sociale.fr/files/live/sites/SSFR/files/medias/PLFSS/2014/ EXPOSE_DES_MOTIFS/PLFSS-2014-EXPOSE_DES_MOTIFS.pdf. 246 Source : Cour des comptes, 2017, Les réformes récentes des prestations familiales et de la fiscalité des familles : des transferts massifs, des questions en suspens, Chapitre XI dans La Sécurité sociale 2017.
 
 <!-- p. 141 -->
-<!-- pied-page: 141 -->
 
 Pour achever la convergence entre les montants de l’AB à taux plein et du CF247, la LFSS pour 2018 rétablit l’indexation de l’AB sur la Bmaf. Pour les enfants nés à partir du 1er avril 2018, le barème de l’AB à taux plein est aligné (à la baisse) sur celui du CF à 41,65 % de la Bmaf et celui de l’AB à taux partiel est fixé à la moitié, soit 20,825 % de la Bmaf. Ces nouveaux barèmes se traduisent par une baisse du montant de l’AB en euros courants de 7,5 % pour les enfants nés à partir du 1er avril 2018 par rapport à ceux nés avant le 1er avril 2018. Pour ces derniers, le montant de l’AB est toujours gelé au niveau de 2013 et ce, jusqu’à la fin du versement de la prestation au 31 mars 2020 (tableau 17). L’indexation des primes à la naissance et à l’adoption sur la Bmaf est, elle aussi, rétablie pour les enfants nés après le 1er avril 2018, aux barèmes qui prévalaient avant 2013. En euros courants, ceci se traduit par une augmentation de 2,0 % du montant de ces prestations.
 
-#### Tableau 17 : Montants des primes à la naissance et à l’adoption et de l’allocation de base de la Paje en euros courants au 1er avril 2018
-
 <!-- tableau id=p141-t268 pages=141 -->
-Tableau 17 : Montants des primes à la naissance et à l’adoption et de l’allocation de base de la Paje en euros courants au 1er avril 2018
+- **Titre** : Tableau 17 : Montants des primes à la naissance et à l’adoption et de l’allocation de base de la Paje en euros courants au 1er avril 2018
 
 |  | Enfants nés ou adoptés jusqu’au 31 mars 2018 | Enfants nés ou adoptés à partir du 1er avril 2018 | Différence (en %) |
 | --- | --- | --- | --- |
@@ -3983,16 +3814,15 @@ Tableau 17 : Montants des primes à la naissance et à l’adoption et de l’al
 | Prime à l’adoption | 1855,52 | 1892,77 | \+ 2,0 |
 | AB à taux plein | 185,54 | 171,56 |  |
 | AB à taux partiel | 92,77 | 85,78 | – 7,53 |
-<!-- /tableau -->
 
-Source : circulaires DSS. Au total, depuis 1998, le nombre de familles bénéficiaires de prestations d’accueil et d’entretien du jeune enfant a augmenté de 14,3 % et les dépenses correspondantes de 31,5 % en euros constants (graphique 12). Entre 1998 et 2003, ces dépenses diminuent de 3,2 %, principalement sous l’effet d’une réduction du nombre de familles bénéficiaires (– 3,8 %). La montée en charge de la Paje de 2004 à 2008 conduit à une forte hausse du nombre de bénéficiaires (+ 39,1 %) grâce au relèvement des plafonds de ressources. Les dépenses augmentent, elles, de 53,9 % sur la même période. Depuis 2010, le nombre de familles bénéficiaires et les dépenses de prestations d’accueil et d’entretien du jeune enfant baissent. Cette baisse s’accélère à partir 2014. Le nombre de familles bénéficiaires diminue de 14,7 % entre 2013 et 2019, et les dépenses chutent de 25,4 % sur la période. Cette forte baisse depuis 2013 s’explique bien sûr par les réformes de 2014 et 2018, mais aussi par la baisse des naissances observée depuis 2010 (tableau 18).
+- **Source** : circulaires DSS. Au total, depuis 1998, le nombre de familles bénéficiaires de prestations d’accueil et d’entretien du jeune enfant a augmenté de 14,3 % et les dépenses correspondantes de 31,5 % en euros constants (graphique 12). Entre 1998 et 2003, ces dépenses diminuent de 3,2 %, principalement sous l’effet d’une réduction du nombre de familles bénéficiaires (– 3,8 %). La montée en charge de la Paje de 2004 à 2008 conduit à une forte hausse du nombre de bénéficiaires (+ 39,1 %) grâce au relèvement des plafonds de ressources. Les dépenses augmentent, elles, de 53,9 % sur la même période. Depuis 2010, le nombre de familles bénéficiaires et les dépenses de prestations d’accueil et d’entretien du jeune enfant baissent. Cette baisse s’accélère à partir 2014. Le nombre de familles bénéficiaires diminue de 14,7 % entre 2013 et 2019, et les dépenses chutent de 25,4 % sur la période. Cette forte baisse depuis 2013 s’explique bien sûr par les réformes de 2014 et 2018, mais aussi par la baisse des naissances observée depuis 2010 (tableau 18).
+<!-- /tableau -->
 
 Sous l’effet de ces mesures, la dépense moyenne par famille bénéficiaire a diminué de 12,6 % en euros constants depuis 2013, alors qu’elle avait augmenté de 31,8 % entre 1998 et 2013. Comme le souligne la Cour des comptes pour cette période, « Le soutien monétaire aux familles comprenant de jeunes enfants a donc baissé (…) notamment pour les ménages situés dans les tranches de revenu immédiatement supérieures au barème de l’allocation de base »248.
 
 [^247]: 247 Au départ, la convergence entre les montants de l’AB à taux plein et du CF était prévue à horizon 2020. Compte tenu des prévisions actualisées d'inflation, cette convergence n’aurait pu intervenir, selon la DSS, que vers 2023 ou 2024. Source : Rapport de la commission des affaires sociales du Sénat sur le projet de loi de financement de la Sécurité sociale pour 2018, https://www.senat.fr/rap/l17-077-2/l17-077-21.pdf. 248 Source : Cour des comptes, 2020, L’évolution des dépenses de prestations familiales et d’assurance retraite : des réformes et des effets importants pour les assurés, dans La Sécurité sociale 2020. À partir de 2014, le plafond de ressources de l’AB à taux plein pour un couple monoactif avec un enfant s’élève à 29 700 € annuels.
 
 <!-- p. 142 -->
-<!-- pied-page: 142 -->
 
 #### Graphique 12 : Évolution des dépenses et bénéficiaires de prestations d’accueil du jeune enfant depuis 1998
 
@@ -4007,7 +3837,6 @@ Axe de gauche : bénéficiaires et dépenses d’accueil du jeune enfant (APJE e
 Source : CCSS, Les Comptes de la Sécurité sociale, juin 2019.
 
 <!-- p. 143 -->
-<!-- pied-page: 143 -->
 
 #### Les prestations liées à la garde des jeunes enfants et la conciliation emploi / famille
 
@@ -4020,12 +3849,9 @@ Des mesures de congé parental251 et de déduction fiscale complètent ces prest
 [^249]: 249 Pour bénéficier de l’APE, le parent doit avoir travaillé au moins deux ans sur les cinq dernières années pour un deuxième enfant, ou sur les dix dernières pour une naissance de rang 3 ou plus. Plus précisément, il doit avoir cotisé au moins huit trimestres à l’assurance vieillesse. 250 Les bénéficiaires de l’AGED ne paient à l’URSSAF que le solde des cotisations sociales non prises en charge par la Caf. 251 HCFEA, 2019, Voies de réforme des congés parentaux dans une stratégie globale d’accueil de la petite enfance, rapport du conseil de la famille, adopté le 13 février 2019. 252 En 1998, les bénéficiaires de l’AFEAMA peuvent déduire 25 % des sommes effectivement versées dans la limite de 1 067 € par an et par enfant (réduction d’impôts liée aux frais de garde pour enfant à l’extérieur du domicile) ; ceux de l’AGED peuvent déduire de leur impôt 50 % des dépenses dans la limite de 6 820,2 € (réduction d’impôts liée aux emplois familiaux). Source : Boyer D., 1999, Normes et politique familiale : la question du libre choix du mode de garde, Recherches et prévisions, n° 57/58, p. 75-84.
 
 <!-- p. 144 -->
-<!-- pied-page: 144 -->
-
-#### Tableau 19 : Les prestations familiales de garde d’enfant en 1998
 
 <!-- tableau id=p144-t102 pages=144 -->
-Tableau 19 : Les prestations familiales de garde d’enfant en 1998
+- **Titre** : Tableau 19 : Les prestations familiales de garde d’enfant en 1998
 
 |  |  | Conditions de ressources | Barème mensuel |
 | --- | --- | --- | --- |
@@ -4038,9 +3864,9 @@ Tableau 19 : Les prestations familiales de garde d’enfant en 1998
 | ›› AFEAMA | Base |  | Prise en charge à 100 % des cotisations sociales |
 | ›› | Complément Enfant de moins de 3 ans |  | 38,48 % de la Bmaf |
 | ›› | Enfant de 3 à 6 ans |  | 19,24 % de la Bmaf |
-<!-- /tableau -->
 
-Sources : directives DSS.
+- **Source** : directives DSS.
+<!-- /tableau -->
 
 Le total des dépenses engagées en 1998 au titre de l’APE, de l’AGED et de l’AFEAMA s’élève à 4,3 Md€ pour 1 million de familles bénéficiaires : 542 350 familles bénéficient de l’APE (dont les trois quarts à taux plein253), 486 700 de l’AFEAMA et 73 680 de l’AGED254.
 
@@ -4049,39 +3875,33 @@ Le total des dépenses engagées en 1998 au titre de l’APE, de l’AGED et de 
 [^253]: 253 Source : Drees, 2000, Les modes de garde et d’accueil des jeunes enfants, Document de travail, Série statistiques, n°1, juin. 254 Champ : France entière, tous régimes. Source : Cnaf.
 
 <!-- p. 145 -->
-<!-- pied-page: 145 -->
 
 En 2004, ces trois prestations sont intégrées et étendues dans le système de la Paje, appliqué pour tous les enfants nés après le 1er janvier 2004 :
 
 -le complément libre choix d’activité (CLCA) prend le relais de l’APE dont il ouvre le droit au premier enfant, mais sous des conditions d’activité antérieure plus restrictives255 et pour une durée plus courte256. Le montant du CLCA dépend de la perception ou non de l’AB de la Paje. Les familles dont les ressources sont supérieures au plafond de perception de l’AB bénéficient en effet d’un CLCA supérieur, de sorte que la perte de rémunération liée au congé parental est compensée de manière identique pour tous, quelles que soient les ressources de la famille. Par rapport à l’APE, le montant versé en cas de réduction de l’activité est augmenté de 15 %, afin d’inciter à ne pas interrompre totalement l’activité (tableau 20) ;
 
-#### Tableau 20 : Le complément libre choix d’activité au 1er avril 2004
-
 <!-- tableau id=p145-t263 pages=145 -->
-Tableau 20 : Le complément libre choix d’activité au 1er avril 2004
+- **Titre** : Tableau 20 : Le complément libre choix d’activité au 1er avril 2004
 
 |  | Barème mensuel (en pourcentage de la Bmaf) › Si perception de l’AB | Barème mensuel (en pourcentage de la Bmaf) › Si non-perception de l’AB | Montant mensuel moyen CLCA seul ou CLCA + AB (en euros courants) |
 | --- | --- | --- | --- |
 | Taux plein (interruption d’activité) | 96,62 | 142,57 | 504,1 |
 | Temps partiel < 50 % | 62,46 | 108,41 | 383,3 |
 | Temps partiel compris entre 50 et 80 % | 36,03 | 81,98 | 289,9 |
-<!-- /tableau -->
 
-Source : directives DSS.
+- **Source** : directives DSS.
+<!-- /tableau -->
 
 -à taux partiel, le CLCA est cumulable avec le complément libre choix du mode de garde (CMG) qui, lui, fusionne l’AFEAMA et l’AGED. Calqué sur le modèle de l’AFEAMA, le CMG comprend une prise en charge des cotisations sociales et le versement d’une prestation forfaitaire mensuelle dont le montant est modulé en fonction des ressources de la famille257. - Comme pour l’AFEAMA, les parents qui recourent à un(e) assistant(e) maternel(le) bénéficient d’une prise en charge totale des cotisations sociales. Ceux qui recourent à une garde à domicile par un(e) salarié(e) qui n’est pas un(e) assistant(e) maternel(le) bénéficient d’une prise en charge de 50 % des cotisations dans la limite de plafonds fortement rehaussés par rapport à ceux de l’AGED,
 
 [^255]: 255 Pour bénéficier du CLCA au premier enfant, le parent doit avoir travaillé lors des deux années précédentes. À partir du deuxième enfant, il doit avoir travaillé deux ans durant les quatre dernières années (et non plus les cinq dernières) et deux ans durant les cinq dernières années (et non plus les dix dernières années). 256 Le CLCA compense l’arrêt ou la réduction d’activité pour six mois maximum à compter de la fin du congé de maternité ou paternité (jusqu’au premier anniversaire de l’enfant). 257 Les seuils de ressources sont fixés par rapport au plafond de l’AB et de la prime à la naissance et à l’adoption. Deux seuils déterminent trois tranches de revenus : un premier fixé à 45 % du plafond de l’AB majoré pour double activité (les familles dont les ressources sont inférieures à ce seuil perçoivent le montant maximal du CMG), et un second fixé au plafond de l’AB majoré pour double activité. Les familles dont les ressources sont comprises entre les deux seuils perçoivent le montant « médian » du CMG et celles dont les ressources dépassent ce seuil perçoivent le montant minimal du CMG. Chacun de ces seuils est majoré en fonction du nombre d’enfants dans la famille. Pour la garde d’un enfant de 3 à 6 ans à domicile, ces seuils (et le montant des cotisations prises en charge) sont divisés par deux.
 
 <!-- p. 146 -->
-<!-- pied-page: 146 -->
 
 -Le montant de la prestation forfaitaire ne peut être supérieur à 85 % du salaire de la personne employée pour garder le ou les enfants. Ce montant maximal dépend des ressources de la famille. Par rapport à l’AFEAMA et à l’AGED, ces seuils de ressources sont augmentés et désormais majorés par enfant à charge dans la famille. De plus, le montant de la prestation forfaitaire est multiplié par trois par rapport au complément de l’AFEAMA (tableau 21) ; - enfin, le CMG s’ouvre aux parents qui recourent à un prestataire de services habilité mettant à leur disposition une garde à domicile ou un(e) assistant(e) maternel(le) (CMG Structure). Ces parents bénéficient d’une prestation forfaitaire mensuelle qui diffère selon que le ou les enfants sont gardés par un(e) assistant(e) maternel(le) ou par une personne n’ayant pas le statut d’assistant(e) maternel(le). Dans le premier cas, les montants sont plus élevés que dans le second.
 
-#### Tableau 21 : Le complément libre choix du mode de garde en 2004
-
 <!-- tableau id=p146-t270 pages=146 -->
-Tableau 21 : Le complément libre choix du mode de garde en 2004
+- **Titre** : Tableau 21 : Le complément libre choix du mode de garde en 2004
 
 |  | CMG emploi direct › Assistant(e) maternel(le) | CMG emploi direct › Garde à domicile | CMG structure (garde minimale de 16h par mois) › Assistant(e) maternel(le) | CMG structure (garde minimale de 16h par mois) › Garde à domicile |
 | --- | --- | --- | --- | --- |
@@ -4097,19 +3917,16 @@ Tableau 21 : Le complément libre choix du mode de garde en 2004
 | › Ressources inférieures à 14 349 € annuels | 50,34 |  | 86,285 | 104,265 |
 | › Ressources comprises entre 14 349 et 31 887 € annuels | 35,96 |  | 71,90 | 89,73 |
 | › Ressources supérieures à 31 887 € annuels | 21,57 |  | 57,525 | 75,5 |
-<!-- /tableau -->
 
-Source : directives DSS.
+- **Source** : directives DSS.
+<!-- /tableau -->
 
 Pour les enfants nés à partir du 1er janvier 2004, ce système de la Paje offre donc des prestations relevées en cas de réduction d’activité et cumulables avec un choix plus vaste de modes de garde. En moyenne, il prend mieux en charge les frais de garde d’enfant(s) que l’ancien dispositif composé de l’APE, de l’AFEAMA et de l’AGED. La Cnaf estime ainsi que 46 % des bénéficiaires du CMG faisant garder leur(s) enfant(s) par un(e) assistant(e) maternel(le) ont un gain mensuel par rapport aux bénéficiaires de l’AFEAMA supérieur à 100 € (tableau 22), le gain moyen étant d’un peu plus de 80 € par mois258. Par ailleurs, 72 % de familles faisant garder leur(s) enfant(s) à domicile sont gagnantes, leur gain mensuel moyen s’élevant à 144 €259.
 
 <!-- p. 147 -->
-<!-- pied-page: 147 -->
-
-#### Tableau 22 : Distribution des bénéficiaires du CMG assistant maternel selon leur gain mensuel (en %)
 
 <!-- tableau id=p147-t195 pages=147 -->
-Tableau 22 : Distribution des bénéficiaires du CMG assistant maternel selon leur gain mensuel (en %)
+- **Titre** : Tableau 22 : Distribution des bénéficiaires du CMG assistant maternel selon leur gain mensuel (en %)
 
 | Gain maximum mensuel | Proportion |
 | --- | --- |
@@ -4117,9 +3934,9 @@ Tableau 22 : Distribution des bénéficiaires du CMG assistant maternel selon le
 | De 50 € à moins de 100 € | 13 |
 | De 100 € à moins de 150 € | 34 |
 | Plus de 150 € | 12 |
-<!-- /tableau -->
 
-Champ : tous régimes, France entière. Source : Mahieu R., Minonzio J. et Nicolas M., 2004, La montée en charge de la prestation d’accueil du jeune enfant, L’e-essentiel n°31, novembre. Compte tenu de l’élévation des seuils de ressources et des améliorations apportées par la Paje, le nombre de bénéficiaires augmente de 6,1 % en 2004 et les dépenses de prestations liées à la garde d’enfants (CMG) augmentent de 8,1 %260.
+- **Champ** : tous régimes, France entière. Source : Mahieu R., Minonzio J. et Nicolas M., 2004, La montée en charge de la prestation d’accueil du jeune enfant, L’e-essentiel n°31, novembre. Compte tenu de l’élévation des seuils de ressources et des améliorations apportées par la Paje, le nombre de bénéficiaires augmente de 6,1 % en 2004 et les dépenses de prestations liées à la garde d’enfants (CMG) augmentent de 8,1 %260.
+<!-- /tableau -->
 
 Pour les enfants nés à partir du 1er juillet 2006, un dispositif supplémentaire est introduit : le complément optionnel de libre choix d’activité (Colca). Ouvert aux familles de trois enfants et plus, aux mêmes conditions d’activité antérieures à la naissance du troisième enfant que le CLCA, il suppose une cessation totale de l’activité sur une durée plus courte (12 mois maximum après la naissance ou l’adoption) mais mieux compensée que le CLCA (barème supérieur de 30 %). Ce complément optionnel vise ainsi à éviter l’éloignement prolongé du parent (en particulier de la mère) de famille nombreuse du marché de l’emploi. Il n’a cependant pas eu le succès escompté et n’a donc pas eu d’impact significatif sur les dépenses de prestations familiales liées à la garde d’enfant(s). Au 31 décembre 2006, ce dispositif profite à 700 parents, un an plus tard à 2 370 et, depuis lors, peu connu et peu attractif, il n’a jamais vu son nombre de bénéficiaires décoller. Les bénéficiaires du Colca ne représentent que 1,7 % des bénéficiaires de compléments à taux plein pour leur troisième enfant et au-delà261. Le choix du Colca serait surtout contraint : il apparaît être plutôt utilisé comme une solution d’attente d’un mode d’accueil spécifique de son enfant262.
 
@@ -4128,7 +3945,6 @@ Jusqu’en 2014, les prestations liées à la garde des enfants ont été étend
 [^258]: 258 Source : Mahieu R., Minonzio J. et Nicolas M., 2004, La montée en charge de la prestation d’accueil du jeune enfant, L’e-essentiel n°31, Cnaf, novembre. 259 Source : Cnaf, 2012, Prestations familiales et sociales 2012, DSER. 260 Champ : France entière, tous régimes. Source : Cnaf. 261 Source : Nicolas M., 2008, Interrompre son activité professionnelle : deux compléments de libre choix d’activité de la prestation d’accueil du jeune enfant, L’e-essentiel n° 79, Cnaf DSER, décembre. 262 Source : Céroux B., 2010, Opter ou non pour le complément optionnel de libre choix d’activité, L’e-essentiel n° 100, Cnaf, juillet. 263 Décret n° 2007-959 du 9 mai 2007 relatif à la prestation d'accueil du jeune enfant.
 
 <!-- p. 148 -->
-<!-- pied-page: 148 -->
 
 À partir de 2014, les dépenses de la Paje sont recentrées vers les familles les plus modestes (modulation de l’AB, alignement progressif de l’AB avec le CF aux mêmes conditions de ressources). Ce ciblage passe par une réduction des prestations versées aux familles plus aisées. Dans ce cadre, est supprimé le double barème du CLCA qui permettait aux familles ne bénéficiant pas de l’AB de percevoir une prestation équivalente aux autres en cas de réduction ou d’interruption d’activité pour garder son ou ses enfants. Au 1er avril 2014, le CLCA comporte un barème unique quelles que soient les ressources de la famille, barème aligné sur celui appliqué antérieurement aux familles percevant l’AB. Pour les familles dont les ressources dépassent le plafond de l’AB, cette mesure réduit la prestation de 186,7 € par mois en 2014, soit une baisse de 47,6 % du CLCA et de 29,1 % du Colca267.
 
@@ -4137,7 +3953,6 @@ Neuf mois plus tard, pour les enfants nés à partir du 1er janvier 2015, CLCA e
 [^264]: 264 Décret n° 2008-331 du 9 avril 2008 relatif à la prestation d'accueil du jeune enfant. 265 Décret n° 2009-908 du 24 juillet 2009 relatif à la prestation d’accueil du jeune enfant. 266 Décret n° 2012-666 du 4 mai 2012 relatif au complément de libre choix du mode de garde pour les familles monoparentales et les familles dont l'un des parents perçoit l'allocation aux adultes handicapés. 267 Parmi les familles perdantes à la réforme de 2014 se trouvent celles qui continuent à percevoir le CLCA et l’AB à taux réduit et celles qui ne percevaient pas l’AB et perçoivent dorénavant un CLCA plus faible. 268 Loi n° 2014-873 du 4 août 2014 pour l'égalité réelle entre les femmes et les hommes. 269 https://www.egalite-femmes-hommes.gouv.fr/wp-content/uploads/2013/07/1313602B-EXP-égalité-femmes-hommes.pdf (page 5). 270 Cette obligation de partage ne s’applique pas aux familles monoparentales. 271 La durée maximale de la Prepare est également portée à un an pour les familles monoparentales (au lieu de six mois auparavant). 272 Cf. HCFEA, 2018, Disposer de temps et de droits pour s’occuper de ses enfants, de sa famille et de ses proches en perte d’autonomie, rapport adopté le 12 janvier 2018.
 
 <!-- p. 149 -->
-<!-- pied-page: 149 -->
 
 La réforme de 2014 harmonisant le barème du CLCA / Colca puis celle de 2015 substituant à ces dispositifs celui de la Prepare a accéléré la chute du nombre de bénéficiaires et ainsi permis une baisse des dépenses et la réalisation d’économies budgétaires (graphique 13). La baisse du nombre de bénéficiaires est continue depuis 2007 (– 15 % entre 2007 et 2013). Cependant, elle s’accélère après 2013 : – 3,7 % en 2014, – 7,6 % en 2015, – 9,8 % en 2016 et – 32,0 % en 2017, première année où le second parent aurait pu prendre le relais du premier et bénéficier lui aussi de la Prepare. Le HCFEA273 a montré que, contrairement aux effets attendus de la réforme de la Prepare, le nombre de pères demandant une allocation de congé parental n’a pas augmenté. Il a même légèrement diminué entre 2015 et 2017. À l’issue du congé du premier parent, 87,9 % des couples bénéficiaires de la Prepare sortent du dispositif et dans seulement 2,5 % des cas, le second parent prend le relais du premier274. Les couples qui perdent le bénéfice de la Prepare aux 2 ans de leur enfant n’ont pas pour autant accès à un mode de garde : seuls 36 % perçoivent le CMG pour un mode de garde individuel275.
 
@@ -4172,7 +3987,6 @@ Champ : France entière, tous régimes. Rupture en 2018 : jusqu’en 2018, bén�
 [^273]: 273 Source : HCFEA, 2019, Voies de réformes des congés parentaux dans une stratégie globale d’accueil de la petite enfance, rapport adopté par le Conseil de la famille le 13 février 2019. 274 9,6 % des familles bénéficient toujours de la Prepare après les 2 ans de l’enfant suite à une nouvelle naissance, à une séparation ou encore à un fractionnement de la prestation. Source : HCFEA, 2019, op. cit. 275 Champ : 113 400 couples bénéficiaires de la Prepare en décembre 2016 pour un enfant né en 2015, sortis de la Prepare mais toujours allocataires de la Caf en janvier 2018. Source : HCFEA, op. cit. 276 Source : commission des comptes de la Sécurité sociale, 2019, Les comptes de la Sécurité sociale, septembre.
 
 <!-- p. 150 -->
-<!-- pied-page: 150 -->
 
 L’évolution des dépenses de prestations familiales consacrées à la garde des jeunes enfants suit celle des bénéficiaires (graphique 14). Depuis 1998, ces dépenses ont augmenté de 19,6 % en euros constants. Elles diminuent depuis 2014 (– 12,15 %), après avoir augmenté continûment entre 2008 et 2013 (+ 37,8 %).
 
@@ -4207,7 +4021,6 @@ Champ : France entière, tous régimes. Source : Cnaf.
 [^277]: 277 Pour les enfants nés à compter du 1er avril 2014, les seuils de perception du CMG ont été diminués sur la base d’un taux progressif selon la composition de la famille (la baisse allant de – 3,86 % pour les familles avec un enfant à – 7,4 % pour les familles avec trois enfants et plus) et la majoration par enfant supplémentaire a été réduite de près de 25 %. 278 Décret n° 2018-312 du 26 avril 2018 relatif à la prestation d'accueil du jeune enfant. 279 Décret n° 2019-1103 du 30 octobre 2019 relatif à la mise en application de majoration du complément de libre choix du mode de garde de la prestation d’accueil du jeune enfant. L’enfant allocataire de l’AEEH peut ne pas être celui pour lequel le bénéfice du CMG et demandé. Ce même décret prévoit le prolongement du bénéfice du CMG jusqu’à la rentrée scolaire de l’enfant à partir du 1er janvier 2020.
 
 <!-- p. 151 -->
-<!-- pied-page: 151 -->
 
 ## Conclusion
 
@@ -4218,14 +4031,12 @@ Si toutes les familles ont participé au financement de ce surcroît de dépense
 [^280]: 280 Cf. PLFSS pour 2014.
 
 <!-- p. 152 -->
-<!-- pied-page: 152 -->
 
 # PARTIE IV
 
 # LES DEPENSES D’AIDE ET D’ACTION SOCIALES EN FAVEUR DE L’ENFANCE ET DE LA FAMILLE
 
 <!-- p. 153 -->
-<!-- pied-page: 153 -->
 
 ## Introduction
 
@@ -4246,7 +4057,6 @@ Les dépenses d’action sociale des Caf sont dynamiques sur la période 1997-20
 [^281]: 281 Périmètre CCSS. 282 Données issues de la ventilation fonctionnelle des dépenses des communes produite par la direction générale des collectivités locales. 283 Données Drees, Asco.
 
 <!-- p. 154 -->
-<!-- pied-page: 154 -->
 
 Cette tendance se traduit par un poids des dépenses d’action sociale de plus en plus important dans les dépenses de la branche famille, hors dépenses logement, poids qui passe de 5,7 % à 11,3 % entre 1997 et 2019 mais avec une évolution irrégulière :
 
@@ -4265,12 +4075,10 @@ Ainsi, en matière de petite enfance, le rôle des collectivités locales est en
 En matière de périscolaire, les communes et intercommunalités sont les premiers financeurs mais sont sujettes aux à-coups des politiques définies par l’État. Elles financent les dépenses de périscolaire à hauteur de 54 % en 2016, contre 6 % pour l’État et 15 % pour les Caf. Elles ont fortement développé ces activités sur la période 2008-2009, en application de la réforme des rythmes scolaires de 2013 mais aussi de façon anticipée par rapport à celle-ci. Elles se sont ensuite désengagées entre 2016-2017 et 2018-2019 suite à l’élargissement par le gouvernement des possibilités de revenir à la semaine de quatre jours et la mise en œuvre d’un « plan mercredi ». En 2015-2016, à la veille de ce changement de politique, la moitié des communes ayant une école bénéficiait d’un accueil de loisirs actif en périscolaire.
 
 <!-- p. 155 -->
-<!-- pied-page: 155 -->
 
 En matière d’aide sociale, on note un déclin relatif des dépenses des départements en direction de l’aide sociale à l’enfance et un déclin absolu en direction des PMI ; les dépenses de RSA et d’aide en direction des personnes handicapées et des personnes âgées progressent en revanche de manière dynamique et « mangent » les marges de manœuvre du département sur les sujets familiaux.
 
 <!-- p. 156 -->
-<!-- pied-page: 156 -->
 
 ## I. L’action sociale de la branche famille depuis 1997 : un recentrage des priorités sur la petite enfance et le temps libre
 
@@ -4287,7 +4095,6 @@ L’objet de la présente note est de retracer ces évolutions en analysant la p
 [^284]: 284 HCF, 2016, Les politiques de soutien à la parentalité ; Igas, 2013, Évaluation de la politique de soutien à la parentalité (MAP, Volet 1) ; Martin C., Hammouche A., Modak M., Neyrand G., Sellenet C., 2017, Accompagner les parents dans leur travail éducatif et de soin : État de la question en vue d’identifier le rôle de l’action publique.
 
 <!-- p. 157 -->
-<!-- pied-page: 157 -->
 
 ### A. UN CADRE D’INTERVENTION PEU MODIFIE SUR LA PERIODE
 
@@ -4304,12 +4111,9 @@ Une « ventilation fonctionnelle des dépenses » est créée avant le début de
 [^285]: 285 Notamment le rapport d’évaluation de la COG 2005-2008, La séparation entre la gestion des prestations légales et l’action sociale se justifie de moins en moins au regard de la nécessité de fournir aux allocataires une offre globale, p. 56, Igas, rapport n° RM2008-122P. 286 On peut cependant signaler la mise en place à compter du 1er janvier 2020 du budget commun de gestion, qui regroupe dans un budget unique toutes les dépenses de personnel, que ceux-ci soient affectés à la gestion des prestations légales ou de l’action sociale. Cette réforme fait sortir du Fnas des dépenses comptabilisées les dépenses de personnel et de fonctionnement non directement consacrées aux interventions sociales, modifiant ainsi le périmètre des dépenses comptabilisées dans le Fnas, notamment en ce qui concerne le travail social. Le Fnas est ainsi recentré sur les dépenses d’intervention auprès des familles et des partenaires.
 
 <!-- p. 158 -->
-<!-- pied-page: 158 -->
-
-#### Tableau 1 : Catégories de la ventilation fonctionnelle des dépenses d’action sociale de la branche famille
 
 <!-- tableau id=p158-t114 pages=158 -->
-Tableau 1 : Catégories de la ventilation fonctionnelle des dépenses d’action sociale de la branche famille
+- **Titre** : Tableau 1 : Catégories de la ventilation fonctionnelle des dépenses d’action sociale de la branche famille
 
 |  |  |
 | --- | --- |
@@ -4330,7 +4134,6 @@ On verra que certaines lignes ont été fortement réduites, d’autres fortemen
 [^287]: 287 Les seules évolutions concernent les fonctions 7 (qui inclut le soutien à la parentalité depuis 2002) et 8 (qui couvre depuis 2001 la logistique des œuvres au lieu des dépenses de pilotage auparavant).
 
 <!-- p. 159 -->
-<!-- pied-page: 159 -->
 
 ### B. LES MODES D’ACTION
 
@@ -4351,7 +4154,6 @@ Deux domaines illustrent particulièrement cet alignement du Fnas comme instrume
 [^288]: 288 Arrêté du 3 octobre 2001 relatif à l'action sociale des caisses d'allocations familiales. 289 Les précédents arrêtés listaient de manière plus prescriptive dans des annexes les types de partenaires ou actions pouvant être financés, tout en laissant une assez large marge d’appréciation aux caisses sur la part consacrée à chacun. 290 Il est absorbé dans le programme 304 « Inclusion sociale et protection des personnes » (qui ne compte plus qu’une action relative aux familles, en réalité essentiellement dédiée à la protection de l’enfance). 291 Ce désengagement de l’État n’a pas été sans incidence et difficultés de financement pour les structures des domaines concernés. Voir les annexes « La médiation familiale » et « Les espaces de rencontre » du dossier Ruptures de couples avec enfants mineurs, HCFEA, 2020.
 
 <!-- p. 160 -->
-<!-- pied-page: 160 -->
 
 #### 2. La lente érosion des dépenses non affectées
 
@@ -4370,7 +4172,6 @@ Source : données de la VFDAS de la branche famille.
 La politique d’action sociale de la branche est, par nature, une politique partenariale : la branche conduit des actions, elle a souvent un rôle central mais qui dépend de l’intervention d’autres acteurs.
 
 <!-- p. 161 -->
-<!-- pied-page: 161 -->
 
 Cela est vrai pour l’ensemble des fonctions, mais plus particulièrement dans les domaines de la politique petite enfance, comme le soulignait le rapport Igas-IGF de 2017292, et du temps libre.
 
@@ -4385,7 +4186,6 @@ Tout en renforçant ses partenariats avec les collectivités locales qui gèrent
 [^292]: 292 Igas/IGF, 2017, La politique d’accueil du jeune enfant - Revue de dépenses. 293 Circulaire DGCS/SD2C/2015/8 du 22 janvier 2015 relative à la mise en œuvre de schémas départementaux des services aux familles. 294 Lettre-circulaire 2020-01 du 16 janvier 2020, Déploiement des conventions territoriales globales (CTG) et des nouvelles modalités de financement en remplacement des contrats enfance jeunesse (CEJ).
 
 <!-- p. 162 -->
-<!-- pied-page: 162 -->
 
 #### 4. L'affirmation croissante des enjeux de rééquilibrage territorial et de « mixité sociale »
 
@@ -4402,7 +4202,6 @@ Source : Onape, rapport 2019 (données 2018).
 [^295]: 295 P. 134.
 
 <!-- p. 163 -->
-<!-- pied-page: 163 -->
 
 Le tableau apparaît plus inégalitaire à un niveau territorial plus fin, d’importantes disparités existantes entre les communes selon leur taille, leur richesse et leur caractère central ou périphérique296. Les EAJE sont davantage présents dans les centres urbains et les communes riches, le potentiel financier de la commune étant un facteur important puisqu’il détermine la capacité à financer l’offre d’accueil. Les assistants maternels se concentrent dans les territoires « intermédiaires » que sont les communes périurbaines, les villes moyennes et petites agglomérations, les banlieues des grandes agglomérations et les communes rurales. Les quartiers prioritaires de la politique de la ville (QPV) sont défavorisés sur les deux tableaux.
 
@@ -4415,7 +4214,6 @@ L’indicateur du PQE Famille de « densité moyenne des capacités d’accueil 
 [^296]: 296 HCFEA, 2019, Propositions sur le développement de solutions ponctuelles et durables de garde d’enfants pour les demandeurs d’emploi et nouveaux embauchés, novembre. 297 Article 12.2 : « L’État et la branche famille conviennent que l’objectif prioritaire est de rendre plus homogène l’offre de services et, notamment, de permettre une offre minimale sur les territoires qui en sont dépourvus ». 298 HCFEA, 2018, L’accueil des enfants de moins de 3 ans.
 
 <!-- p. 164 -->
-<!-- pied-page: 164 -->
 
 #### Graphique 2 : Niveau de disparité territoriale des capacités d’accueil des établissements d’accueil du jeune enfant, par département et par zone d’emploi
 
@@ -4454,7 +4252,6 @@ Les champs sont différents. Les données de la CCSS portent sur des dépenses n
 [^299]: 299 Les données, disponibles sur la période 1978-2019, proviennent des rapports de la commission des comptes de la Sécurité sociale depuis 2005 et de la Cnaf pour les données antérieures à 2005. Ces données sont comparables dans le temps. Au moins deux modifications ont néanmoins conduit à un élargissement quelque peu significatif du champ, ce qui tend à surestimer un peu l’augmentation réelle des dépenses d’action sociale : le passage en 2002 de données du compte Cnaf à des données du compte de la branche famille et l’intégration en 2014 des dépenses d’action sociale de la branche agricole (elles se montaient à 120 M€ en 2012). 300 Brochure « prestations familiales », Cnaf, 2014. Les données disponibles portent sur la période 1992-2018.
 
 <!-- p. 165 -->
-<!-- pied-page: 165 -->
 
 Pour l’analyse des évolutions de l’ensemble des dépenses d’action sociale (A), ces deux sources seront utilisées, en privilégiant toutefois la première parce qu’elle va jusqu’en 2019 et qu’elle seule permet d’examiner l’évolution du poids de l’action sociale dans l’ensemble des dépenses nettes de la branche famille. En revanche, seules les données de dépenses fonctionnelles d’action sociale permettent d’analyser la répartition des dépenses d’action sociale par grandes catégories ou fonctions de dépenses. Elles seront donc utilisées pour examiner l’évolution des dépenses des différents volets de l’action sociale (B).
 
@@ -4497,7 +4294,6 @@ Dépenses fonctionnelles d'action sociale
 Source : calculs HCFEA à partir de données de dépenses des prestations extralégales nettes d’action sociale (Commission des comptes de la sécurité sociale 2005-2019 – Cnaf 1978-2004) et des dépenses fonctionnelles d’action sociale (Cnaf 1992-2018).
 
 <!-- p. 166 -->
-<!-- pied-page: 166 -->
 
 En 2019, les dépenses nettes d’action sociale des comptes de la sécurité sociale atteignent environ 5,6 Md€. Elles ont été multipliées par 2,3 en euros constants depuis 1997 (par 2,7 s’agissant des dépenses fonctionnelles d’action sociale), soit un taux de croissance annuel moyen de 4,0 % en termes réels (4,7 % s’agissant des dépenses fonctionnelles). Cette hausse s’explique en grande partie par la forte augmentation des dépenses pour les EAJE. Les dépenses sont globalement croissantes sur toute la période 1997-2019, malgré quelques ralentissements liés au calendrier politique ou aux années de renouvellement de la COG. De forts coups d’arrêt sont ainsi observés les années de signature des COG : 2001, 2009, 2013, 2018301.
 
@@ -4506,7 +4302,7 @@ La hausse des dépenses d’action sociale a été particulièrement forte sur l
 #### Tableau 2 : Taux de croissance annuel moyen des dépenses d’action sociale de 1997 à 2019
 
 <!-- tableau id=p166-t337 pages=166 -->
-en euros constants
+- **Titre** : en euros constants
 
 |  | Dépenses de prestations extralégales nettes d’action sociale | Dépenses fonctionnelles d’action sociale |
 | --- | --- | --- |
@@ -4519,9 +4315,9 @@ en euros constants
 | 2012-2017 | 4,7 % | 3,5 % |
 | 2017-2018 | – 1,7 % | – 3,0 % |
 | 2017-2019 | 0,2 % |  |
-<!-- /tableau -->
 
-Source : calculs HCFEA à partir de données de dépenses des prestations extralégales nettes d’action sociale (Commission des comptes de la sécurité sociale 2005-2019 – Cnaf 1978-2004) et des dépenses fonctionnelles d’action sociale (Cnaf 1992-2018).
+- **Source** : calculs HCFEA à partir de données de dépenses des prestations extralégales nettes d’action sociale (Commission des comptes de la sécurité sociale 2005-2019 – Cnaf 1978-2004) et des dépenses fonctionnelles d’action sociale (Cnaf 1992-2018).
+<!-- /tableau -->
 
 #### b. L’évolution des dépenses d’action sociale au regard du PIB
 
@@ -4530,14 +4326,13 @@ Les dépenses d’action sociale sont destinées, et de plus en plus, à couvrir
 [^301]: 301 Pour la COG 2005, c’est l’année 2006 qui connaît un contrecoup. 302 Voir le rapport du HCFEA, 2018, L’accueil des enfants de moins de 3 ans. 303 Pour un EAJE par exemple, les trois quarts des coûts de fonctionnement sont des charges de personnel, cf. Cnaf, 2016, Les coûts de fonctionnement des crèches, l’e-ssentiel, n° 163.
 
 <!-- p. 167 -->
-<!-- pied-page: 167 -->
 
 Le graphique 4 présente les dépenses de prestations extralégales nettes de la branche famille en pourcentage du PIB entre 1997 et 2019. Entre 1997 et 2019, la part des dépenses d’action sociale dans le PIB a augmenté de 68 %, passant de 0,14 à 0,23 %. Cette augmentation s’explique par le développement de l’offre de service, et notamment de l’offre de modes de garde, sur cette période.
 
 #### Graphique 4 : La part des dépenses d’action sociale dans le PIB entre 1997 et 2019
 
 <!-- tableau id=p167-t190 pages=167 -->
-en %
+- **Titre** : en %
 
 |  |
 | --- |
@@ -4547,9 +4342,9 @@ en %
 | 0,19 0,19 0,18 0,18 0,18 0,17 0,18 |
 | 0,17 |
 | 0,15 0,15 0,15 0,15 0,14 0,14 0,14 |
-<!-- /tableau -->
 
-Source : calculs HCFEA à partir de données de dépenses des prestations extralégales nettes d’action sociale (commission des comptes de la Sécurité sociale 2005-2019 – Cnaf 1978-2004). La période 1997-2019 recouvre cependant différentes sous-périodes. La part des dépenses d’action sociale dans le PIB s’est très faiblement accrue entre 1997 et 2003 (elle passe de 0,14 % à 0,15 %). Elle a fortement augmenté ensuite pour atteindre jusqu’à 0,19 % en 2005. Elle est ensuite restée quasi stable jusqu’en 2013, où elle atteint 0,20 %. Après 2013, elle a de nouveau fortement progressé pour passer à 0,24 % en 2017. 2018 et 2019 sont marquées par un certain tassement de la part des dépenses dans le PIB.
+- **Source** : calculs HCFEA à partir de données de dépenses des prestations extralégales nettes d’action sociale (commission des comptes de la Sécurité sociale 2005-2019 – Cnaf 1978-2004). La période 1997-2019 recouvre cependant différentes sous-périodes. La part des dépenses d’action sociale dans le PIB s’est très faiblement accrue entre 1997 et 2003 (elle passe de 0,14 % à 0,15 %). Elle a fortement augmenté ensuite pour atteindre jusqu’à 0,19 % en 2005. Elle est ensuite restée quasi stable jusqu’en 2013, où elle atteint 0,20 %. Après 2013, elle a de nouveau fortement progressé pour passer à 0,24 % en 2017. 2018 et 2019 sont marquées par un certain tassement de la part des dépenses dans le PIB.
+<!-- /tableau -->
 
 #### c. Dépenses d’action sociale : un poids de plus en plus important dans les dépenses de la branche famille
 
@@ -4560,7 +4355,6 @@ Cette hausse s’est faite de manière irrégulière. Elle a été forte de 1997
 [^304]: 304 Les dépenses d’ALF sont exclues pour rendre la série homogène et comparable avant et après 2016 (quand l’ALF a été transférée à l’État).
 
 <!-- p. 168 -->
-<!-- pied-page: 168 -->
 
 Depuis 2012-2013, la part des dépenses d’action sociale dans l’ensemble des dépenses de la branche famille s’est très fortement accrue, en raison à la fois de la croissance des dépenses d’action sociale et du très fort ralentissement des dépenses de prestations familiales. Elle atteint 10,9 % en 2017 (contre 7,9 % en 2013). Elle continue à progresser à un rythme ralenti depuis 2017 pour atteindre 11,3 % en 2019. La croissance entre 2017 et 2019 ne s’explique pas par une augmentation des dépenses d’action sociale mais par la baisse du total des dépenses de la branche famille, et en particulier des dépenses de prestations familiales.
 
@@ -4641,7 +4435,6 @@ Note : la courbe en trait plein exclut les dépenses d’ALF pour rendre la sér
 [^305]: 305 « La redistribution entre ménages au travers des prestations versées par les Caf. Un changement important des priorités entre 1950 et 2018 », note présentée au Conseil de la famille du HCFEA le 28 avril 2020.
 
 <!-- p. 169 -->
-<!-- pied-page: 169 -->
 
 #### Une évolution contrastée des différentes fonctions qui témoigne d’un recentrage des priorités sur la période
 
@@ -4694,7 +4487,6 @@ Logistique des œuvres
 Source : données de la VFDAS de la branche famille. Le graphique 7 ci-dessous confirme la nette supériorité du rythme de croissance des dépenses d’accueil de la petite enfance, de temps libre et de soutien à la parentalité par rapport aux autres fonctions. Il permet aussi de visualiser le caractère plus accidenté de l’évolution des dépenses de petite enfance et la forte corrélation entre la croissance de cette fonction et la croissance totale du Fnas, ce qui s’explique par le poids de plus en plus important de la petite enfance dans les dépenses totales.
 
 <!-- p. 170 -->
-<!-- pied-page: 170 -->
 
 #### Graphique 7 : Taux de croissance annuel des dépenses fonctionnelles par grandes fonctions et par COG de 1997 à 2018
 
@@ -4727,7 +4519,6 @@ en milliers d’euros 2018
 Source : données de la VFDAS de la branche famille. Les priorités de la branche sont de fait largement redéfinies entre le début et la fin de la période (graphique 8). En 1997, si la fonction accueil du jeune enfant est déjà très importante (37 % du total des dépenses), l’action sociale de la branche est alors encore assez diversifiée avec un poids significatif des dépenses d’accompagnement social (22 %), de temps libre (19 %), d’animation de la vie sociale (10 %) et de logement (7 %). En 2018, les dépenses d’accueil du jeune enfant représentent désormais à elles seules 60 % du total des dépenses et celles du temps libre 22 %, soit un total pour ces deux fonctions de 82 % ; les autres fonctions se sont atrophiées. Le soutien à la parentalité est la seule autre fonction à avoir vu son importance relative croître au cours de la période mais son volume reste faible et ne contrebalance pas la tendance au recentrage sur les deux premières fonctions.
 
 <!-- p. 171 -->
-<!-- pied-page: 171 -->
 
 #### Graphique 8 : Évolution de la répartition des dépenses fonctionnelles d’action sociale de la branche famille par grandes fonctions entre 1997 et 2018
 
@@ -4774,7 +4565,6 @@ Dans cette partie détaillée, sauf exception (dépenses d’accueil du jeune en
 La fonction accueil du jeune enfant est la plus importante des fonctions d’action sociale de la branche en volume de dépenses. La fonction regroupe à la fois les dépenses relatives au financement des établissements d’accueil des moins de 4 ans et des enfants de 4 à 6 ans (accueil collectif, familial et parental), aux contrats enfance, plans crèches, fonds publics et territoires et relais assistantes maternelles.
 
 <!-- p. 172 -->
-<!-- pied-page: 172 -->
 
 Ce champ de dépenses a fait l’objet d’une politique particulièrement volontariste sur la période306, avec des objectifs chiffrés de création de places ambitieux, notamment dans le cadre des COG 2009-2012 et 2013-2017 (encadré 1). Il est aussi sujet à des à-coups importants.
 
@@ -4829,7 +4619,6 @@ Source : Rapports Onape.
 [^306]: 306 Sur l’historique de la politique d’accueil du jeune enfant, voir notamment les travaux du HCF puis HCFEA en 2011, 2012, 2013, 2014, 2015 et 2018. 307 Il s’agit de la capacité théorique d’accueil (cf. définition dans le rapport Onape 2019, p. 115).
 
 <!-- p. 173 -->
-<!-- pied-page: 173 -->
 
 #### Graphique 10 : Évolutions des objectifs annuels de création de places et des réalisations annuelles
 
@@ -4884,7 +4673,6 @@ Graphique 11 : Taux de croissance annuel en euros constants des dépenses de la 
 Source : données de la VFDAS de la branche famille. Cette progression connaît néanmoins de nombreux à-coups, qui s’expliquent largement par les évolutions du cadre réglementaire en matière de petite enfance, et notamment la création de la PSU en 2003 et sa montée en charge dans les années qui suivent, la création du contrat enfance jeunesse (CEJ) en 2006, en remplacement du contrat enfance et du contrat temps libre ou encore la réforme du mode de financement des EAJE en 2018 avec la création des bonus (encadré 2). On observe aussi de manière cyclique un fléchissement des dépenses la plupart des années de signature des nouvelles COG (2001, 2009, 2013 et 2018), qui sont une période d’attente des nouvelles orientations.
 
 <!-- p. 174 -->
-<!-- pied-page: 174 -->
 
 #### Encadré 2 – Les réformes des prestations de services et des cofinancements
 
@@ -4907,7 +4695,6 @@ Le CEJ est ensuite remplacé en 2018, à l’occasion de la COG 2018-2022 par un
 [^308]: 308 Un des effets de cette incitation à optimiser les taux d’occupation a été de conduire les structures à privilégier l’accueil pérenne au détriment de l’accueil occasionnel, haltes-garderies notamment.
 
 <!-- p. 175 -->
-<!-- pied-page: 175 -->
 
 Les Caf apportent en outre, à partir de 1995, une aide à l’investissement aux structures dans le cadre des contrats enfance, aide reprise à partir de 2000 à travers une succession de dispositifs exceptionnels à l’investissement.
 
@@ -4956,7 +4743,6 @@ Source : données de la VFDAS de la branche famille. Note : « Fonction globale 
 [^309]: 309 Intitulées « fonction globale temps libre » dans la ventilation fonctionnelle.
 
 <!-- p. 176 -->
-<!-- pied-page: 176 -->
 
 #### a. L’accompagnement des réformes des rythmes scolaires, nouvel axe fort de la politique de temps libre à partir de 2013
 
@@ -4971,7 +4757,6 @@ Avant 2013, les financements de la branche jouaient déjà, par leur ampleur, un
 [^310]: 310 Injep, 2020, Données sur les accueils collectifs de mineurs : bilan année scolaire 2018-2019.
 
 <!-- p. 177 -->
-<!-- pied-page: 177 -->
 
 #### Graphique 13 : Évolution du nombre de places d’accueil de loisirs ouvertes sur le temps périscolaire
 
@@ -5022,7 +4807,6 @@ Temps libre sans hébergement Dont périscolaire Dont extrascolaire
 Source : données de la VFDAS de la branche famille.
 
 <!-- p. 178 -->
-<!-- pied-page: 178 -->
 
 #### Encadré 3 – Les modalités de soutien de la branche famille
 
@@ -5047,7 +4831,6 @@ Le taux de départ en vacances des Français311, défini comme un départ d’au
 [^311]: 311 Selon la définition de l’Organisation mondiale du tourisme (OMT), un départ en vacances est un séjour d’agrément d’au moins quatre nuits consécutives en dehors du domicile familial.
 
 <!-- p. 179 -->
-<!-- pied-page: 179 -->
 
 L’embellie des années 2010 n’est pas aisée à expliquer, alors que les conditions économiques (stagnation des revenus à la suite de la crise économique et financière de 2008-2009) ont été globalement plus difficiles qu’entre 1995 et 2010. Un élément d’explication pourrait consister dans le développement des pratiques permettant de limiter le coût du départ en vacances, comme le départ hors saison, la réservation longtemps à l’avance ou le recours à des moyens de déplacement low cost (Credoc, 2015).
 
@@ -5060,7 +4843,6 @@ Au cours des premières décennies suivant la Libération, l’action sociale de
 [^312]: 312 Enquête réalisée par le Credoc depuis 1979 avec deux vagues de 2000 personnes par an qui porte sur de multiples sujets liés à la consommation, dont les vacances. 313 Les enquêtes du Credoc répartissent les familles en quatre catégories : bas revenus (revenus inférieurs à 70 % de la médiane) ; classes moyennes inférieures (entre 70 % et la médiane) ; classes moyennes supérieures (entre la médiane et 150 %) ; hauts revenus (revenus supérieurs à 150 % de la médiane). 314 Bulletin de l’Ovlej, n° 41, mars 2013, Le départ en vacances des enfants et des adolescents aujourd’hui : progression des inégalités et resserrement autour de la famille. La dernière enquête vacances de l’Insee date de 2010 et n’a pas été renouvelée depuis. 315 Bain M.T. et Descamps M.L., 2002, La politique de temps libres des Caf de 1945 à aujourd’hui, Informations sociales, n° 100. 316 Ménard M., Rapport d’information sur l’accessibilité des jeunes aux séjours collectifs et de loisirs, commission des affaires culturelles et de l’éducation de l’Assemblée nationale, juillet 2013.
 
 <!-- p. 180 -->
-<!-- pied-page: 180 -->
 
 À partir des années 1980, la branche famille inscrit son soutien aux vacances dans une politique plus large du temps libre, qui inclut les loisirs de proximité, notamment dans le cadre des activités périscolaires et extrascolaires. Cette orientation se fait au détriment de l’aide au départ en vacances et la part des dépenses en la matière connaissent un repli au sein de la fonction temps libre, repli pointé par le Conseil national du tourisme317 (CNT) dès 2004. Cette part passe de 33,7 % en 1997 à 16,8 % en 2002 (5,5 % en 2018). La réduction en termes relatifs s’observe dans des proportions similaires pour les vacances familiales (familles partant en vacances sans cadre collectif) et les centres collectifs (ou colonies).
 
@@ -5075,7 +4857,6 @@ Les aides versées par le service commun Vacaf, qui est le prestataire principal
 [^317]: 317 Le Conseil national du tourisme est l’instance de concertation collective de l’État avec les acteurs du tourisme. Il a la forme institutionnelle d’une commission administrative à caractère consultatif. Il est placé directement auprès du ministre chargé du tourisme qui en assure la présidence. 318 Conseil national du tourisme, 2004, Coordonner et optimiser les aides au départ en vacances des familles, janvier. 319 Bulletin de l’Ovlej, n° 41, mars 2013, Le départ en vacances des enfants et des adolescents aujourd’hui : progression des inégalités et resserrement autour de la famille. 320 Unaf, 2016, Vacances et loisirs, note de synthèse n° 9.
 
 <!-- p. 181 -->
-<!-- pied-page: 181 -->
 
 #### c. Un recentrage et une standardisation progressifs
 
@@ -5100,7 +4881,6 @@ Cinq types d’aide sont aujourd’hui gérées par Vacaf :
 [^321]: 321 Buisson C., 2013, Lutter contre la fracture touristique, rapport CGEFI, novembre. 322 On ne s’intéresse pas ici aux chèques-vacances et aux autres aides distribuées par les comités d’entreprise, qui ne sont pas ciblées sur les personnes en difficulté. 323 Unaf, 2016, Vacances et loisirs, note de synthèse n° 9. 324 Vacaf 2017, rapport d’activité. 325 Unaf, 2016, Vacances et loisirs, note de synthèse n° 9.
 
 <!-- p. 182 -->
-<!-- pied-page: 182 -->
 
 #### d. Un bon ciblage mais un fort non-recours
 
@@ -5121,7 +4901,6 @@ La branche famille est le financeur principal de la politique de soutien à la p
 [^326]: 326 Outre sa mission principale qui est l’émission des chèques-vacances, l’ANCV conduit depuis sa création en 1982 une politique d’action sociale en direction des personnes défavorisées. 327 Cf. rapport Igas 2013 N°RM2013-015P Évaluation de la politique de soutien à la parentalité : « La période récente se caractérise par une dynamique croisée de montée en puissance de la branche famille et de désengagement parallèle de l’État ».
 
 <!-- p. 183 -->
-<!-- pied-page: 183 -->
 
 La politique de soutien à la parentalité de la branche commence à se structurer dans la deuxième moitié des années 1990. Un financement national sous forme de prestations de service est alors mis en place : en 1996 pour les lieux d’accueil enfants-parents et les contrats locaux d’accompagnement à la scolarité329. La structuration est plus tardive pour la médiation familiale et les espaces rencontre (respectivement 2006 et 2015). Pour les Reaap, si la branche en soutient le développement depuis 1999, elle en devient le principal financeur en 2009 avec la création d’un fonds national Reaap.
 
@@ -5132,7 +4911,6 @@ Ces dépenses sont classées dans la fonction 7, « autres actions et accompagne
 [^328]: 328 Voir notamment sur ce point le rapport du HCF, 2016, Les politiques de soutien à la parentalité, adopté le 22 septembre 2016. 329 La branche famille finance les contrats locaux d’accompagnement à la scolarité (Clas) depuis leur création en 1992. Cette implication s’est renforcée par la création, en 1996, d’une prestation de service spécifiquement dédiée au financement de ces actions, puis par la signature, en 2001, de la charte de l’accompagnement à la scolarité qui donne un cadre aux multiples actions développées sur le terrain. 330 Instruction DGCS/SD2C/107 du 9 avril 2014 relative aux évolutions de la politique départementale de soutien à la parentalité. 331 Igas 2013, Évaluation de la politique de soutien à la parentalité (MAP – volet 1), février 2013.
 
 <!-- p. 184 -->
-<!-- pied-page: 184 -->
 
 #### Graphique 15 : Évolution des dépenses d’accompagnement à la fonction parentale entre 2007 et 2018
 
@@ -5177,7 +4955,6 @@ Sur la période 2012-2017, le nombre de services de médiation familiale convent
 [^332]: 332 Le taux de financement de la prestation de service est passé de 66 % à 75 % consécutivement à l’arrêt des financements de l’État apportés par la direction départementale de la cohésion sociale (DDCS). Le prix plafond pour l’activité de médiation familiale (y compris dépenses de fonctionnement) a été revalorisé pour atteindre 80 223 € en 2014 et 83 218 € au 1er janvier 2016 (revalorisation de 1,8 % par rapport à 2015) par équivalent temps plein (ETP) avec un montant plafond par ETP de médiateur familial qui atteint 60 167 € en 2014. Il était attendu de cette double revalorisation (prix plafond et taux) qu’elle permette de pérenniser les services de médiation familiale existants. 333 Conformément au nouveau référentiel national de financement partenarial des services de médiation familiale applicable depuis le 3 avril 2018.
 
 <!-- p. 185 -->
-<!-- pied-page: 185 -->
 
 #### Graphique 16 : Évolution du nombre de services de médiation familiale conventionnés et financés par les Caf
 
@@ -5228,7 +5005,6 @@ L’action des Caf en la matière est ancienne. L’animation de la vie sociale 
 [^334]: 334 Loi n° 2007-293 du 5 mars 2007 réformant la protection de l'enfance. 335 Décret du 15 octobre 2012 complété par un arrêté du 28 juin 2013.
 
 <!-- p. 186 -->
-<!-- pied-page: 186 -->
 
 L’action des Caf en matière d’animation de la vie sociale passe plusieurs leviers :
 
@@ -5239,7 +5015,6 @@ Les dépenses d’action sociale sur ce champ ont cru de manière relativement i
 Sur la période récente 2011-2018, on constate une hausse, à partir de 2014, du nombre de centres sociaux (graphique 17).
 
 <!-- p. 187 -->
-<!-- pied-page: 187 -->
 
 #### Graphique 17 : Évolution du nombre de centres sociaux
 
@@ -5282,7 +5057,6 @@ L’aide sociale aux familles en matière de logement a été la grande priorit�
 [^336]: 336 Ancelin J., 1997, L’action sociale familiale et les caisses d’allocations familiales. Un siècle d’histoire, Comité d’histoire de la Sécurité sociale, Association pour l’étude de l’histoire de la sécurité sociale.
 
 <!-- p. 188 -->
-<!-- pied-page: 188 -->
 
 La question de l’habitat apparait en effet prioritaire suite aux destructions de logement liées à la guerre et aux conditions dégradées d’habitat d’un grand nombre de familles. Les Caf interviennent ainsi massivement sur ce secteur, notamment pour les familles nombreuses, à partir de 1950. L’action des Caf sur le logement est alors présentée comme conditionnant l’intérêt de ses autres interventions sociales en direction des familles. L’effort est d’abord porté sur le soutien à la construction de logements neufs par des aides à l’accession à la propriété. Cette aide à la pierre va constituer une part importante des budgets d’action sociale (35 % entre 1952 et 1957).
 
@@ -5301,7 +5075,6 @@ L’action des Caf en matière de prêts à l’équipement ménager et mobilier
 Les Caf commencent en revanche à s’investir dans les premières actions « politique de la ville » et leur ancêtre, le programme HVS de réhabilitation des grands ensembles dégradés. Elles vont être amenées à financer dans ce cadre les équipements sociaux.
 
 <!-- p. 189 -->
-<!-- pied-page: 189 -->
 
 La décennie 1970 marque aussi le début de l’investissement des Caf dans les actions de prévention et réparation de l’endettement au titre du logement, dans un cadre partenarial. Cet axe d’intervention est acté dans l’arrêté de 1987.
 
@@ -5326,7 +5099,6 @@ On observe une baisse de 18 % des dépenses (euros constants) d’accompagnement
 Au sein de la fonction accompagnement social, cela se traduit par des dépenses de travail social stables en euros constants et d’aide à domicile en recul (graphique 18). Les deux types de dépenses connaissent un amenuisement important de la part qu’elles représentent dans l’ensemble des dépenses d’action sociale : les dépenses de travail social passent de 9,8 % à 4,8 % de l’ensemble entre 1997 et 2018 ; celle de l’aide à domicile de 6,8 % à 1,7 %.
 
 <!-- p. 190 -->
-<!-- pied-page: 190 -->
 
 #### Graphique 18 : Évolution des dépenses d’accompagnement social
 
@@ -5373,7 +5145,6 @@ La polyvalence de secteur relève de la responsabilité des conseils départemen
 [^337]: 337 Cour des comptes, Rapport sur l’application des LFSS 2009, L’accueil et l’accompagnement des usagers de la branche famille. 338 Article D. 142-1-1 du code de l’action sociale et des familles.
 
 <!-- p. 191 -->
-<!-- pied-page: 191 -->
 
 Les Caf ont fait alors face à une difficulté de positionnement de leur action de travail social, dans un paysage où d’autres acteurs occupaient un rôle plus important (conseils généraux puis départementaux, CCAS). La COG 2005-2008 assigne ainsi à la branche famille l’objectif de préciser les missions de ses travailleurs sociaux et de veiller à leur complémentarité avec celles assurées par les autres acteurs sociaux sur le territoire. En conséquence, la Cnaf se dote d’un socle national de travail social en mai 2008, inscrit dans la COG 2009-2012. Ce socle national définit les interventions qui doivent être mises en œuvre dans toutes les Caf, celles-ci restant libres de définir leur offre locale en complément.
 
@@ -5388,7 +5159,6 @@ La mise en place d’un système d’information pour la gestion des interventio
 [^339]: 339 Cette évolution est d’ailleurs cohérente avec le repli des dépenses d’action sociale observé sur la fonction logement. 340 Le but affiché est de conforter la spécificité de l’offre de service en travail social des Caf, en la dissociant de la thématique RSA qui relève de la compétence des départements.
 
 <!-- p. 192 -->
-<!-- pied-page: 192 -->
 
 En 2018, l’Igas relève le « positionnement original à plusieurs titres » du travail social des Caf, en soulignant sa contribution à la lutte contre le non-recours341. Les objectifs de la mise en place du socle apparaissent donc atteints sur le plan qualitatif. Selon les orientations données dans le cadre de la dernière COG, le socle doit désormais mobiliser 80 % du temps d’intervention des travailleurs sociaux, au nombre de 1 852 au 31 décembre 2018342. En 2017, un autre rapport de l’Igas notait de fortes disparités de moyens entre Caf sur l’accompagnement social.
 
@@ -5407,7 +5177,6 @@ Les interventions d’aide à domicile sont réalisées majoritairement par des 
 [^341]: 341 Jacquey-Vazquez B., 2018, L’accompagnement social, rapport n° 2017-105 K, Igas, septembre. 342 Note pour la CAS, Évolution du socle de travail social dans le contexte de mise en œuvre du budget commun de gestion, 22 octobre 2019. 343 D’autres formes d’aide à domicile sont mises en œuvre sur une plus longue durée au bénéfice des personnes âgées, des personnes handicapées ou dans le cadre de l’aide sociale à l’enfance. Elles relèvent de la responsabilité des conseils départementaux ou des CCAS. La branche famille finance 4 % des interventions d’aide à domicile mais 50 % sur le public famille (note CAS 25/11/2014).
 
 <!-- p. 193 -->
-<!-- pied-page: 193 -->
 
 ## II. Les dépenses d’aide et d’action sociales des collectivités territoriales en direction des familles
 
@@ -5426,7 +5195,6 @@ Les sources statistiques sont éparses sur le sujet, peinant à donner une visio
 [^344]: 344 On peut distinguer l’aide sociale dite légale, qui figure dans le code de l’action sociale et des familles, et qui est une obligation imposée par la loi aux collectivités locales, tenues de répondre à la personne deman-deuse d’une des aides prévues ; l’aide sociale dite facultative, qui se caractérise par l’attribution des presta-tions d’aide sociale légale dans des conditions plus favorables que celles imposées par la loi, ce qui résulte d’un choix de la collectivité ; l’action sociale, est par nature facultative, et recouvre des interventions diverses des collectivités en dehors du cadre de l’aide sociale. Les organismes de sécurité sociale conduisent égale-ment une action sociale. 345 Pour ce qui est des dépenses d’action sociale des communes (accueil du jeune enfant, aide aux vacances, soutien à la parentalité, centre de loisirs), seules les dépenses d’action sociale de la Cnaf ont cependant pu être retracées sur la période 2012 à 2017, les dépenses des collectivités en la matière étant indisponibles sur cette période. 346 Pilorge C., Glotain M., Omalek L., 2020, Au titre de la politique familiale, les dépenses sociales et fiscales liées aux enfants atteignent 4,7 % du PIB en 2017, Compte de l’enfance, Les dossiers de la Drees, n° 50, Drees, février. 347 Ce compte de l’enfance mesure les dépenses sociales et fiscales liées aux enfants au titre de la politique familiale. 348 DGCL, Les dépenses des collectivités locales, annexe 2F.
 
 <!-- p. 194 -->
-<!-- pied-page: 194 -->
 
 2013, les dépenses et interventions des PMI. La Drees a mené par ailleurs à deux reprises en 2002 et 2015 une enquête sur l’action sociale des communes et intercommunalités (dite enquête Asco) qui permet d’approcher les dépenses d’action sociale des collectivités territoriales. Le champ des politiques en direction des enfants à charge et des familles y est identifié à la fois à travers le champ de la « petite enfance » et le champ « jeunesse et famille ». La Drees mène, enfin, une enquête annuelle sur l’aide sociale des départements.
 
@@ -5447,12 +5215,11 @@ La probabilité pour une commune et/ou un EPCI de mettre en place une action dan
 [^349]: 349 C’est à dire qu’elles elles disposent d’une capacité d’intervention générale, sur toutes les affaires d’intérêt communal, sans qu’il soit nécessaire que la loi procède à une énumération de leurs attributions. 350 Et parmi d’autres secteurs : l’aide aux personnes âgées et aux personnes handicapées, la lutte contre la pauvreté et les exclusions, l’hébergement ou le logement, la petite enfance, la jeunesse et la famille, l’insertion professionnelle, l’accès aux soins et la prévention sanitaire. 351 Parmi les communes qui déclarent une action sociale, soit 88 % des communes, représentant 98 % de la population. Source : enquête Asco 2015-16.
 
 <!-- p. 195 -->
-<!-- pied-page: 195 -->
 
 #### Tableau 3 : Proportion des communes ayant mis en place une action sociale dans le secteur de la petite enfance et de la jeunesse et de la famille
 
 <!-- tableau id=p195-t131 pages=195 -->
-a. Dans le secteur de la jeunesse et de la famille
+- **Titre** : a. Dans le secteur de la jeunesse et de la famille
 
 |  | Communes déclarant mener une action sociale dans ce secteur › Commune et EPCI | Communes déclarant mener une action sociale dans ce secteur › Commune seule | Communes déclarant mener une action sociale dans ce secteur › EPCI seul | Communes déclarant mener une action sociale dans ce secteur › Ensemble | Commune ne déclarant pas d'action sociale dans ce secteur |
 | --- | --- | --- | --- | --- | --- |
@@ -5466,7 +5233,7 @@ a. Dans le secteur de la jeunesse et de la famille
 <!-- /tableau -->
 
 <!-- tableau id=p195-t317 pages=195 -->
-b.  Dans le secteur de la petite enfance
+- **Titre** : b.  Dans le secteur de la petite enfance
 
 |  | Communes déclarant mener une action sociale dans ce secteur › Commune et EPCI | Communes déclarant mener une action sociale dans ce secteur › Commune seule | Communes déclarant mener une action sociale dans ce secteur › EPCI seul | Communes déclarant mener une action sociale dans ce secteur › Ensemble | Commune ne déclarant pas d'action sociale dans ce secteur |
 | --- | --- | --- | --- | --- | --- |
@@ -5477,9 +5244,9 @@ b.  Dans le secteur de la petite enfance
 | › De 1 500 à 5 000 habitants | 41% | 21% | 30% | 92% | 8% |
 | › De 5 000 à 10 000 habitants | 28% | 55% | 15% | 98% | 2% |
 | › Plus de 10 000 habitants | 21% | 67% | 10% | 98% | 2% |
-<!-- /tableau -->
 
-Source : Drees, enquête Asco.
+- **Source** : Drees, enquête Asco.
+<!-- /tableau -->
 
 #### Des dépenses importantes
 
@@ -5488,7 +5255,6 @@ Les dépenses des communes en matière d’enfance, famille et jeunesse représe
 [^352]: 352 Les dépenses des collectivités territoriales, annexe 2F.
 
 <!-- p. 196 -->
-<!-- pied-page: 196 -->
 
 #### Encadré 7 – La ventilation fonctionnelle des dépenses des communes
 
@@ -5504,10 +5270,8 @@ Plusieurs postes de dépenses de la ventilation DGCL relèvent de la politique d
 
 Dans les communes de 10 000 habitants et plus (tableau 4), les dépenses totales en faveur de l’enfance, de la famille et de la jeunesse représentaient, en 2018, 10,7 % du budget total des communes, soit un total de 5,8 Md€. Les dépenses petite enfance, premier poste de dépenses sur le champ familles et enfant, en représentaient 5 % (pour 2,8 Md€), et les dépenses en direction de la jeunesse et des loisirs (dépenses périscolaires et colonies de vacances) 4 % (pour 2,1 Md€). La ligne budgétaire « Autres actions sociales et familiale » représentait un montant plus faible (800 M€).
 
-#### Tableau 4 : Montant des dépenses en faveur de l’enfance, de la famille et de la jeunesse dans les communes de plus de 10 000 habitants en 2018
-
 <!-- tableau id=p196-t407 pages=196 -->
-Tableau 4 : Montant des dépenses en faveur de l’enfance, de la famille et de la jeunesse dans les communes de plus de 10 000 habitants en 2018
+- **Titre** : Tableau 4 : Montant des dépenses en faveur de l’enfance, de la famille et de la jeunesse dans les communes de plus de 10 000 habitants en 2018
 
 |  | Montant des dépenses (en M€) | Part dans le budget (en %) |
 | --- | --- | --- |
@@ -5515,14 +5279,12 @@ Tableau 4 : Montant des dépenses en faveur de l’enfance, de la famille et de 
 | Jeunesse | 2 138 | 4,0 |
 | Autres actions sociales et familiales | 798 | 1,5 |
 | Total | 5 756 | 10,7 |
+
+- **Source** : DGCL, 2020, Les finances des communes en 2018. Dans les communes de 3 500 à 10 000 habitants (tableaux 5 et 6), les dépenses en faveur de l’enfance, de la famille et de la jeunesse représentaient une proportion plus restreinte du budget total (6,8 % du budget total), soit 1 Md€. A l’inverse de la situation des grosses communes, les dépenses de jeunesse et loisirs constituaient, pour ces communes, un poste plus important que les dépenses petite enfance.
 <!-- /tableau -->
 
-Source : DGCL, 2020, Les finances des communes en 2018. Dans les communes de 3 500 à 10 000 habitants (tableaux 5 et 6), les dépenses en faveur de l’enfance, de la famille et de la jeunesse représentaient une proportion plus restreinte du budget total (6,8 % du budget total), soit 1 Md€. A l’inverse de la situation des grosses communes, les dépenses de jeunesse et loisirs constituaient, pour ces communes, un poste plus important que les dépenses petite enfance.
-
-#### Tableau 5 : Montant des dépenses en faveur de l’enfance, de la famille et de la jeunesse dans les communes de plus de 3 500 habitants et de moins de 10 000 habitants en 2018
-
 <!-- tableau id=p196-t630 pages=196 -->
-Tableau 5 : Montant des dépenses en faveur de l’enfance, de la famille et de la jeunesse dans les communes de plus de 3 500 habitants et de moins de 10 000 habitants en 2018
+- **Titre** : Tableau 5 : Montant des dépenses en faveur de l’enfance, de la famille et de la jeunesse dans les communes de plus de 3 500 habitants et de moins de 10 000 habitants en 2018
 
 |  | Montant des dépenses (en M€) | Part dans le budget (en %) |
 | --- | --- | --- |
@@ -5530,17 +5292,14 @@ Tableau 5 : Montant des dépenses en faveur de l’enfance, de la famille et de 
 | Jeunesse et loisirs | 526 | 3,5 |
 | Autres actions sociales et familiales | 86 | 0,6 |
 | Total | 1 035 | 6,8 |
+
+- **Source** : DGCL, 2020, Les finances des communes en 2018, T 6.1 Présentation fonctionnelle des comptes de 2018 pour les communes de plus de 3500 habitants par strate : dépenses de fonctionnement et dépenses d’investissement.
 <!-- /tableau -->
 
-Source : DGCL, 2020, Les finances des communes en 2018, T 6.1 Présentation fonctionnelle des comptes de 2018 pour les communes de plus de 3500 habitants par strate : dépenses de fonctionnement et dépenses d’investissement.
-
 <!-- p. 197 -->
-<!-- pied-page: 197 -->
-
-#### Tableau 6 : Part des dépenses en faveur de l’enfance, de la famille et de la jeunesse dans le budget des communes en 2018
 
 <!-- tableau id=p197-t129 pages=197 -->
-Tableau 6 : Part des dépenses en faveur de l’enfance, de la famille et de la jeunesse dans le budget des communes en 2018
+- **Titre** : Tableau 6 : Part des dépenses en faveur de l’enfance, de la famille et de la jeunesse dans le budget des communes en 2018
 
 |  | Communes de plus de 10 000 habitants (en %) | Communes de plus de 3 500 habitants et de moins de 10 000 habitants (en %) |
 | --- | --- | --- |
@@ -5548,9 +5307,9 @@ Tableau 6 : Part des dépenses en faveur de l’enfance, de la famille et de la 
 | Jeunesse et loisirs | 4 | 3,5 |
 | Autres actions sociales et familiales | 1,5 | 0,6 |
 | Total | 10,7 | 6,8 |
-<!-- /tableau -->
 
-Source : DGCL, 2020, Les finances des communes en 2018.
+- **Source** : DGCL, 2020, Les finances des communes en 2018.
+<!-- /tableau -->
 
 #### Les grands champs d’intervention en faveur de l’enfance et de la famille
 
@@ -5569,12 +5328,11 @@ Les dépenses de fonctionnement des communes relatives à l’accueil du jeune e
 [^353]: 353 Ces dépenses sont légèrement différentes des données DGCL, ce qui est certainement imputable à des différences de périmètres.
 
 <!-- p. 198 -->
-<!-- pied-page: 198 -->
 
 #### Tableau 7 : Dépenses des communes (investissement et fonctionnement) en faveur des établissements d’accueil du jeune enfant (en Md€, euros constants 2018) et part des dépenses publiques prises en charge par elles
 
 <!-- tableau id=p198-t140 pages=198 -->
-en %
+- **Titre** : en %
 
 |  | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2008/ 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5582,21 +5340,18 @@ en %
 | Dépenses d’investissement des communes en direction des EAJE | 0,35 | 0,3 | 0,25 | 0,24 | 0,25 | 0,27 | 0,27 | 0,27 | 0,17 | 0,16 | 0,2 | – 43 % |
 | Part des dépenses publiques de fonctionnement EAJE prises en charge par les communes | 55 | 56 | 54 | 55 | 47 | 47 | 47 | 45 | 44 | 44 | 42 | – 13 pp |
 | Part des dépenses publiques d’investissement prises en charge par les communes | 76 | 70 | 66 | 60 | 34 | 50 | 44 | 43 | 32 | 26 | 40 | – 36 pp |
-<!-- /tableau -->
 
-Source : rapports annuels de l’Observatoire national de la petite enfance. La croissance des dépenses de fonctionnement des communes en faveur des établissements d’accueil du jeune enfant masque néanmoins une baisse substantielle de la part prise par les communes dans les dépenses publiques de fonctionnement en direction de ces établissements. Celle-ci diminue en effet de 13 points de pourcentage sur la période (et devient minoritaire). La part prise par les communes dans les dépenses publiques d’investissement est plus erratique mais diminue de 36 points de pourcentage sur l’ensemble de la période.
+- **Source** : rapports annuels de l’Observatoire national de la petite enfance. La croissance des dépenses de fonctionnement des communes en faveur des établissements d’accueil du jeune enfant masque néanmoins une baisse substantielle de la part prise par les communes dans les dépenses publiques de fonctionnement en direction de ces établissements. Celle-ci diminue en effet de 13 points de pourcentage sur la période (et devient minoritaire). La part prise par les communes dans les dépenses publiques d’investissement est plus erratique mais diminue de 36 points de pourcentage sur l’ensemble de la période.
+<!-- /tableau -->
 
 Les communes sont gestionnaires, en 2018, de 43 % des établissements d’accueil du jeune enfant, soit plus de 6 600 établissements. La proportion de structures communales a baissé néanmoins de façon substantielle depuis 2010, date à laquelle les communes étaient encore gestionnaires de 56 % des établissements d’accueil (tableau 8).
 
 Cette baisse de la part des établissements gérés par les communes ne signifie pas que les communes gèrent un nombre moins important d’établissements. Au contraire, le nombre d’établissements gérés par les communes a cru, + 9 % entre 2010 et 2018, soit un rythme bien moindre que celui de l’ensemble des établissements, tous gestionnaires confondus (+ 42,4 %). Le nombre d’EAJE en monoaccueil gérés par les communes a connu une baisse plus importante que le nombre d’EAJE en monoaccueil tous gestionnaires confondus (– 43,9 % contre – 12,3 % tous gestionnaires) et le nombre d’EAJE en multiaccueil gérés par les communes a augmenté moins fortement que le nombre d’EAJE en multiaccueil tous gestionnaires confondus (+ 47,5 % contre + 81,1 % tous gestionnaires).
 
 <!-- p. 199 -->
-<!-- pied-page: 199 -->
-
-#### Tableau 8 : Évolution du nombre d’établissements d’accueil du jeune enfant (mono et multi accueil) gérés par les communes entre 2010 et 2018 et de la part gérée par les communes
 
 <!-- tableau id=p199-t115 pages=199 -->
-Tableau 8 : Évolution du nombre d’établissements d’accueil du jeune enfant (mono et multi accueil) gérés par les communes entre 2010 et 2018 et de la part gérée par les communes
+- **Titre** : Tableau 8 : Évolution du nombre d’établissements d’accueil du jeune enfant (mono et multi accueil) gérés par les communes entre 2010 et 2018 et de la part gérée par les communes
 
 |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2010/2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5609,16 +5364,15 @@ Tableau 8 : Évolution du nombre d’établissements d’accueil du jeune enfant
 | Nb total EAJE communaux | 6 084 | 6 273 | 6 388 | 6 520 | 6 532 | 6 471 | 6 712 | 6 947 | 6 633 | \+ 9 % |
 | Nb total EAJE | 10 780 | 11 310 | 11 860 | 12 400 | 12 980 | 13 520 | 14 160 | 14 820 | 15 350 | \+ 42,4 % |
 | Part totale EAJE communaux | 56,44 | 55,46 | 53,86 | 52,58 | 50,33 | 47,86 | 47,40 | 46,87 | 43,21 | – 13,23 % |
-<!-- /tableau -->
 
-Source : données Drees.
+- **Source** : données Drees.
+<!-- /tableau -->
 
 #### b. Les interventions en matière de services périscolaires et extrascolaires
 
 La moitié des communes avaient en 2014, selon les données de l’enquête Asco de la Drees, au moins un établissement pour la jeunesse et la famille comme les centres de loisirs, les centres de soutien à la parentalité ou de soutien scolaire. Les communes et intercommunalités sont un financeur important des services péri et extrascolaires (encadré 8) dont les activités se sont beaucoup développées depuis 2013 en lien avec la réforme des rythmes scolaires. Sur le champ des activités périscolaires en primaire (hors temps d’activité périscolaires (TAP) créés dans le cadre de la réforme des rythmes scolaires de 2013), les communes et intercommunalités sont ainsi les principaux financeurs de ces services : elles en finançaient les dépenses à hauteur de 54 % en 2016, contre 6 % pour l’État et 15 % pour les Caf selon les données de l’Observatoire des finances et de la gestion publique locale (graphique 19).
 
 <!-- p. 200 -->
-<!-- pied-page: 200 -->
 
 #### Graphique 19 : Structure des recettes de fonctionnement des services périscolaires, en 2016
 
@@ -5645,7 +5399,6 @@ La répartition des financements entre communes, intercommunalités, Caf, usager
 [^354]: 354 La commune perçoit, pour les activités périscolaires organisées dans le cadre d’un projet éducatif territorial (PEDT), un financement de l'État en fonction du nombre d’enfants scolarisés. Le PEDT est établi à l’initiative des collectivités. Il permet de formaliser le parcours éducatif des enfants et il a vocation à être un vecteur de la complémentarité et de la continuité entre le temps scolaire et le temps périscolaire.
 
 <!-- p. 201 -->
-<!-- pied-page: 201 -->
 
 #### Graphique 20 : Structure des recettes de fonctionnement des services périscolaires selon la taille de la commune d’implantation en 2016
 
@@ -5658,7 +5411,6 @@ En termes de taux de couverture des élèves, cela signifie une hausse de 20 pp 
 [^355]: 355 Foirien R., 2018, Accueils de loisirs sur le temps périscolaire, Une forte croissance en lien avec la réforme des rythmes éducatifs, Analyses et synthèses, Statistique publique, n° 9, Injep, janvier.
 
 <!-- p. 202 -->
-<!-- pied-page: 202 -->
 
 #### Tableau 8 : Couverture de l’offre d’accueil périscolaire à destination des enfants de moins de 12 ans
 
@@ -5671,7 +5423,6 @@ La croissance des activités périscolaires des années 2012-2013 à 2016-2017 s
 Les activités périscolaires connaissent en revanche un déclin de 2016-2017 à 2018-2019.
 
 <!-- p. 203 -->
-<!-- pied-page: 203 -->
 
 #### Graphique 21 : Activités des accueils périscolaires de 2009-2010 à 2017-2018
 
@@ -5718,7 +5469,6 @@ Source : Injep, données statistiques sur les accueils de loisirs et les accueil
 [^356]: 356 Cour des comptes, 2018, Les finances publiques locales - septembre 2018, L’exercice par les communes de leurs compétences scolaires et périscolaires.
 
 <!-- p. 204 -->
-<!-- pied-page: 204 -->
 
 Elle constatait que l’offre périscolaire s’était ainsi « considérablement renforcée », que la majorité des communes avaient « augmenté le nombre d’heures offertes et enrichi leur contenu » et que la réforme des rythmes scolaires avait « eu pour effet de presque systématiser la mise en place d’un service périscolaire et d’augmenter la capacité d’accueil ».
 
@@ -5737,7 +5487,6 @@ Deux tiers des communes environ proposent un service de restauration scolaire en
 [^357]: 357 L’accès à la cantine scolaire, un droit pour tous les enfants, un droit essentiel pour les enfants de familles pauvres ? Note 3.2 in Rapport du Conseil de la famille du HCFEA, Lutter contre la pauvreté des familles et des enfants, adopté le 5 juin 2018.
 
 <!-- p. 205 -->
-<!-- pied-page: 205 -->
 
 On note néanmoins de fortes différences selon la taille des unités urbaines (les zones rurales étant moins bien couvertes), les régions mais aussi le secteur, public ou privé, de l’école et l’appartenance ou non à l’école prioritaire (Ires 2019358, annexe 1).
 
@@ -5754,7 +5503,6 @@ Source : Unaf, 2014, Fiscalité et tarification des services locaux : Enquête s
 [^358]: 358 Math A., 2019, L’accès à la cantine scolaire pour les enfants de familles défavorisées, Un état des lieux des enjeux et des obstacles, Ires, DT, n°1. 359 Données des comptes de l’éducation. 360 Fiscalité et tarification des services locaux : enquête sur la prise en compte des familles dans les communes et les structures intercommunales, Unaf, avril 2014.
 
 <!-- p. 206 -->
-<!-- pied-page: 206 -->
 
 #### d. Les interventions en matière de soutien à la parentalité
 
@@ -5779,7 +5527,6 @@ Les communes sont 9 % en moyenne à proposer également des tarifs différencié
 [^361]: 361 Évaluation de la politique de soutien à la parentalité. 362 Unaf, 2016, Réseau national des observatoires des familles, Vacances et loisirs, note de synthèse n° 9, septembre.
 
 <!-- p. 207 -->
-<!-- pied-page: 207 -->
 
 #### L’organisation administrative de l’action sociale des communes en faveur de l’enfance et de la famille
 
@@ -5798,7 +5545,6 @@ L’action des départements en faveur de l’enfance et de la famille relève, 
 [^363]: 363 Abdouni S., 2017, En 2014, huit communes sur dix mènent une action sociale, Premiers résultats de l’enquête Asco, Études et résultats, n° 995, Drees, février.
 
 <!-- p. 208 -->
-<!-- pied-page: 208 -->
 
 Une part des dépenses d’insertion et d’allocation du RSA peut également être rattachée à cette action en faveur de l’enfance et de la famille : celle liée aux enfants à charge (bonification d’allocation RSA au titre des enfants à charge ; actions éventuelles d’insertion directement liées à la présence d’enfants au foyer, telles que l’accompagnement vers une solution de garde d’enfant), même si ces dépenses sont difficiles à chiffrer.
 
@@ -5817,10 +5563,9 @@ L’évolution malgré tout relativement dynamique, en valeur absolue, des dépe
 [^364]: 364 Après déduction des récupérations et recouvrements, mais y compris les dépenses prises en charge par l'État.
 
 <!-- p. 209 -->
-<!-- pied-page: 209 -->
 
 <!-- tableau id=p209-t126 pages=209 -->
-Tableau 10 : Évolution des dépenses nettes d’aide sociale des départements entre 1999 et 2018 en milliards d’euros 2018
+- **Titre** : Tableau 10 : Évolution des dépenses nettes d’aide sociale des départements entre 1999 et 2018 en milliards d’euros 2018
 
 |  | 1999 | 2000 | 2005 | 2007 | 2010 | 2015 | 2016 | 2017 | 2018 | 1999/2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5834,12 +5579,11 @@ Tableau 10 : Évolution des dépenses nettes d’aide sociale des départements 
 | Part dans le total des dépenses d'aide sociale | 23,42 | 23,64 | 24,47 | 24,91 | 23,98 | 21,11 | 21,24 | 21,57 | 21,42 |  |
 | Total des dépenses d'aide sociale | 8,54 | 8,63 | 24,27 | 26,5 | 29,73 | 33,45 | 34,28 | 34,81 | 35,16 | 311,71 |
 | Dépenses totales des départements | 16,28 | 14,63 | 27,26 | 29,8 | 33 | 36,72 | 37,53 | 38,13 | 38,4 | 135,87 |
+
+- **Source** : Drees, enquêtes Aide sociale de 1999 à 2018.
 <!-- /tableau -->
 
-Source : Drees, enquêtes Aide sociale de 1999 à 2018.
-
 <!-- p. 210 -->
-<!-- pied-page: 210 -->
 
 #### Encadré 9 – Les dispositifs de l’aide sociale à l’enfance, hors mesures de placement
 
@@ -5854,7 +5598,7 @@ En 2018, plus de la moitié (52 %) sont consacrées aux placements d’enfants e
 #### Tableau 11 : Répartition des dépenses d’aide sociale à l’enfance en 2018
 
 <!-- tableau id=p210-t470 pages=210 -->
-en %
+- **Titre** : en %
 
 |  |  |
 | --- | --- |
@@ -5866,14 +5610,13 @@ en %
 | Dépenses d’allocation | 3,64 |
 | Prévention spécialisée | 2,78 |
 | Autres dépenses (participations, subventions et autres) | 8,21 |
-<!-- /tableau -->
 
-Source : Drees, enquête Aide sociale 2018. En termes de résultats, on observe sur longue période une hausse des mesures de placement, qui augmentent plus fortement que le nombre des enfants accueillis à l’ASE sur 2002-2018365, ainsi qu’une légère évolution de la répartition des mesures de placement et des mesures d’actions éducatives (respectivement 54 et 46 % en 1996 et 51 et 49 % en 2016) (graphique 25).
+- **Source** : Drees, enquête Aide sociale 2018. En termes de résultats, on observe sur longue période une hausse des mesures de placement, qui augmentent plus fortement que le nombre des enfants accueillis à l’ASE sur 2002-2018365, ainsi qu’une légère évolution de la répartition des mesures de placement et des mesures d’actions éducatives (respectivement 54 et 46 % en 1996 et 51 et 49 % en 2016) (graphique 25).
+<!-- /tableau -->
 
 [^365]: 365 Le total des enfants placés en établissements augmente de 56 % sur la période ; le total des actions éducatives de 27 % et le total des enfants accueillis par l’ASE de 33 % sur 2002-2018 (données data Drees, Les bénéficiaires de l’aide sociale départementale - séries longues [1996-2018]).
 
 <!-- p. 211 -->
-<!-- pied-page: 211 -->
 
 #### Graphique 25 : Évolution des mesures d’aide sociale à l’enfance de 1996 à 2016
 
@@ -5892,7 +5635,6 @@ Les services de PMI relèvent de l’action sociale obligatoire des conseils dé
 [^366]: 366 Ces services mobilisent ainsi des effectifs pluridisciplinaires : des professionnels de santé (médecins, sages-femmes, infirmier(ère)s, infirmières puéricultrices, psychologues, psychomotriciens), des personnels médico-sociaux (auxiliaires de puériculture, éducateurs/trices) de jeunes enfants), des professionnels à vocation sociale et d’accompagnement (conseiller(e)s conjugaux (ales).
 
 <!-- p. 212 -->
-<!-- pied-page: 212 -->
 
 Le suivi des enfants représente 59 % des activités de consultations et de visites à domicile des PMI selon les données recueillies annuellement par la Drees à travers son enquête auprès des PMI367 (graphique 26).
 
@@ -5902,30 +5644,26 @@ Source : Amar E. et Borderies F., 2015, Les services de PMI : plus de 5 000 site
 
 Les dépenses des départements en direction des services de PMI sont en forte baisse (tableau 12) : elles étaient de 0,37 Md€ en 2019 soit 0,5 % du budget des départements alors qu’elles s’élevaient à 0,42 Md€ en 2013, soit 0,6 % du budget des départements (données DGCL, Les dépenses des collectivités locales [présentation fonctionnelle]).
 
-#### Tableau 12 : Dépenses des départements en direction des services de PMI
-
 <!-- tableau id=p212-t583 pages=212 -->
-Tableau 12 : Dépenses des départements en direction des services de PMI
+- **Titre** : Tableau 12 : Dépenses des départements en direction des services de PMI
 
 |  | 2013 | 2019 |
 | --- | --- | --- |
 | Montants financiers (en Md€) | 0,42 | 0,37 |
 | Part du budget des départements (en %) | 0,6 | 0,5 |
-<!-- /tableau -->
 
-Source : données DGCL.
+- **Source** : données DGCL.
+<!-- /tableau -->
 
 Ces services sont marqués par de fortes disparités territoriales de couverture368.
 
 [^367]: 367 Le rapport Peyron de 2019 notait néanmoins que « l’activité et les publics de la PMI n’étaient qu’imparfaitement suivis » dans la mesure où « aucune information n’est collectée sur le contenu des activités collectives mises en œuvre ». 368 Cour des comptes 2012, rapport public annuel, chapitre 2.
 
 <!-- p. 213 -->
-<!-- pied-page: 213 -->
 
 On constate enfin sur la période une évolution des axes d’action de ces services, avec une baisse de 15 % sur 2009-2017 du nombre de visites à domicile effectives dont le motif est un enfant, mais une hausse de 11 à 12 % du nombre d’enfants de 3-4 ans ayant bénéficié d’un dépistage auditif et visuel et de 26 % du nombre d’enfants de 3-4 ans ayant bénéficié d’un dépistage des troubles du langage (données data Drees sur les activités de PMI - Actions en faveur des enfants au cours de l'année - 2009 à 2017).
 
 <!-- p. 214 -->
-<!-- pied-page: 214 -->
 
 # PARTIE V
 
@@ -5934,7 +5672,6 @@ On constate enfin sur la période une évolution des axes d’action de ces serv
 # CONSACRES AUX ENFANTS AU TITRE DE LA POLITIQUE FAMILIALE
 
 <!-- p. 215 -->
-<!-- pied-page: 215 -->
 
 ## Introduction
 
@@ -5955,7 +5692,6 @@ o la demi-part supplémentaire pour les contribuables vivant effectivement seuls
 [^369]: 369 L’idée sous-jacente à cette requalification est que la capacité contributive d’un ménage, qui détermine le taux d’imposition dans le cadre du barème progressif de l’impôt sur le revenu, doit s’apprécier d’après son niveau de vie, qui se mesure en termes de revenu par unité de consommation. La division du revenu par un nombre de parts fiscales traduirait donc, non un avantage, mais une manière normale de calculer le revenu imposable. On peut noter toutefois, même dans le cadre de cette conception, que le calcul des parts fiscales est différent de celui qui résulterait d’une utilisation des échelles d’équivalence de l’Insee, ce qui introduit une distorsion dans l’application de cette norme et donc un avantage relatif pour les familles (Cf. Thélot C., Villac M., 1998). L’inclusion du quotient familial dans le champ d’étude du rapport se justifie par une autre conception, selon laquelle la capacité contributive est celle des apporteurs de revenus, et que donc la diminution d’impôts apportée par le mécanisme du quotient familial doit être considérée comme une aide aux familles. De plus le coût budgétaire du quotient familial et son importance dans les débats sur la politique familiale justifient qu’on le traite ici.
 
 <!-- p. 216 -->
-<!-- pied-page: 216 -->
 
 o la déduction pour le parent non-gardien de la pension alimentaire (ou contribution à l’entretien et l’éducation de l’enfant, CEEE) versée (impôt sur le revenu), o l’abattement de 10 % pour la pension alimentaire (ou CEEE) reçue par le parent gardien (impôt sur le revenu) ; - l’exonération des prestations familiales (impôt sur le revenu) car le dispositif en cause concerne un grand nombre d’autres prestations sociales370 et que le dispositif n’est donc pas propre à la politique familiale.
 
@@ -5965,10 +5701,8 @@ Ces dispositifs fiscaux prennent des formes variées qui vont de l’abattement 
 
 Ces dispositifs sont anciens voire très anciens pour la plupart (tableau 1).
 
-#### Tableau 1 : Date de création des dispositifs fiscaux consacrés aux enfants au titre de la politique familiale
-
 <!-- tableau id=p216-t510 pages=216 -->
-Tableau 1 : Date de création des dispositifs fiscaux consacrés aux enfants au titre de la politique familiale
+- **Titre** : Tableau 1 : Date de création des dispositifs fiscaux consacrés aux enfants au titre de la politique familiale
 
 |  |  |
 | --- | --- |
@@ -5986,7 +5720,6 @@ Le plus récent est le Cifam créé en 2004. Les années 2000 ont aussi vu la tr
 [^370]: 370 Article 81 du code général des impôts.
 
 <!-- p. 217 -->
-<!-- pied-page: 217 -->
 
 2017, ces dispositifs ne connaissent que des évolutions paramétriques (niveau des plafonds) sur la période récente.
 
@@ -6005,7 +5738,6 @@ On fera une analyse générale des dépenses liées à ces dispositifs fiscaux d
 [^371]: 371 Alors que d’autres dispositifs fiscaux tels que les tranches du barème de l’impôt sur le revenu sont revalorisés chaque année en fonction de l’inflation. 372 Carbonnier C., Morel N., Le retour des domestiques, la République des idées, Seuil, 2018.
 
 <!-- p. 218 -->
-<!-- pied-page: 218 -->
 
 ## I. Analyse générale du coût des dispositifs fiscaux consacrés aux enfants au titre de la politique familiale
 
@@ -6018,7 +5750,7 @@ Le coût des dispositifs fiscaux consacrés aux enfants au titre de la politique
 #### Tableau 2 : Montant/estimation du coût des dispositifs fiscaux liés à la charge d’enfant
 
 <!-- tableau id=p218-t270 pages=218 -->
-en millions d’euros
+- **Titre** : en millions d’euros
 
 |  |  |  |
 | --- | --- | --- |
@@ -6038,12 +5770,11 @@ Les dispositifs les plus coûteux (tableau 3) sont le quotient familial (12,8 Md
 [^373]: 373 Des estimations peuvent être faites aussi d’autres dispositifs non pris en compte, telle que l’exonération des prestations familiales (dont le coût est estimé dans les documents budgétaires à environ 1,9 Md€ en 2019) et l’abattement pour pension alimentaire reçue (dont le coût est estimé par le HCFEA à 60 M€ en 2019).
 
 <!-- p. 219 -->
-<!-- pied-page: 219 -->
 
 #### Tableau 3 : Évolution du coût des dispositifs fiscaux consacrés aux enfants au titre de la politique familiale entre 2008 et 2017
 
 <!-- tableau id=p219-t126 pages=219 -->
-en millions d’euros 2017
+- **Titre** : en millions d’euros 2017
 
 |  | 2008 | 2012 | 2017 | Évolution 2008-2012 (en %) | Évolution 2012-2017 (en %) |
 | --- | --- | --- | --- | --- | --- |
@@ -6057,7 +5788,7 @@ en millions d’euros 2017
 | Abattement de TH pour charges de famille* | - | 1700,0 | 1840,0 | - | 8,2 |
 | TOTAL | - | 17793,1 | 16556,0 | - | – 7,0 |
 
-* : pour le quotient familial et les abattements de taxe d’habitation pour charges de famille, les données 2008 ne sont pas présentées car elles sont difficilement comparables avec les données 2012 et 2017 en raison de méthodes d’estimation différentes. Source : Drees, Compte de l’enfance pour les données 2012 et 2017 ; HCF 2009 pour les dépenses 2008. Hors quotient familial et abattement pour charges de famille de la taxe d’habitation (dont les évolutions ne sont pas présentées en raison de méthodes d’estimation différentes en 2008 et 2012374), on peut conclure à une hausse du coût des dispositifs fiscaux entre 2008 et 2012. La hausse entre 2008 et 2012 est particulièrement élevée s’agissant du crédit d’impôt pour frais de garde des enfants de moins de 6 ans et de la réduction (devenue crédit d’impôt) pour emplois familiaux à domicile.
+- **Note** : * : pour le quotient familial et les abattements de taxe d’habitation pour charges de famille, les données 2008 ne sont pas présentées car elles sont difficilement comparables avec les données 2012 et 2017 en raison de méthodes d’estimation différentes. Source : Drees, Compte de l’enfance pour les données 2012 et 2017 ; HCF 2009 pour les dépenses 2008. Hors quotient familial et abattement pour charges de famille de la taxe d’habitation (dont les évolutions ne sont pas présentées en raison de méthodes d’estimation différentes en 2008 et 2012374), on peut conclure à une hausse du coût des dispositifs fiscaux entre 2008 et 2012. La hausse entre 2008 et 2012 est particulièrement élevée s’agissant du crédit d’impôt pour frais de garde des enfants de moins de 6 ans et de la réduction (devenue crédit d’impôt) pour emplois familiaux à domicile.
 <!-- /tableau -->
 
 Entre 2012 et 2017, en revanche, la baisse du coût des dispositifs fiscaux est assez marquée, – 7 % au total en euros constants, et s’explique en particulier par l’évolution des dépenses de quotient familial. Le coût du quotient familial a en effet baissé de 1,6 Md€ sur 2012-2017, soit – 11 %, selon le compte de l’enfance de la Drees (estimations à partir du modèle Ines). Le coût du crédit d'impôt pour emplois familiaux à domicile et celui de la réduction pour frais de scolarité diminuent également. En revanche, le coût du régime spécifique d’imposition des assistantes maternelles et celui du crédit d’impôt famille augmentent fortement sur la période, ainsi que, dans une moindre mesure, celui du crédit d'impôt pour frais de garde.
@@ -6067,23 +5798,22 @@ La baisse du coût du quotient familial s’explique principalement par la baiss
 [^374]: 374 Les estimations pour 2012 et 2017 sont issues du modèle de microsimulation Ines, pas celles de 2008.
 
 <!-- p. 220 -->
-<!-- pied-page: 220 -->
 
 En revanche, le coût des dépenses de crédit d’impôt pour frais de garde et de crédit d'impôt famille (Cifam) connait une évolution dynamique malgré la non-revalorisation de leurs plafonds sur la période, ce qui s’explique par l’augmentation rapide du nombre de bénéficiaires de ces dispositifs (tableau 4).
 
 #### Tableau 4 : Évolution sur la période 2008-2017 du nombre de bénéficiaires du crédit d’impôt pour frais de garde, du crédit d'impôt famille (Cifam) et de la réduction pour frais de scolarité
 
 <!-- tableau id=p220-t300 pages=220 -->
-en %
+- **Titre** : en %
 
 |  |  |
 | --- | --- |
 | Crédit d'impôt pour frais de garde | \+ 15,3 |
 | Crédit d'impôt famille | \+ 191,4 |
 | Réduction pour frais de scolarité | – 1,5 |
-<!-- /tableau -->
 
-Source : rapports annuels Voies et moyens, dépenses fiscales.
+- **Source** : rapports annuels Voies et moyens, dépenses fiscales.
+<!-- /tableau -->
 
 ### LE COUT DES DISPOSITIFS FISCAUX CONSACRES AUX ENFANTS AU TITRE DE LA
 
@@ -6102,27 +5832,25 @@ On peut classer les dispositifs fiscaux consacrés aux enfants en deux grandes c
 [^375]: 375 Alors que d’autres dispositifs fiscaux tels que les tranches du barème de l’impôt sur le revenu sont revalorisés chaque année en fonction de l’inflation. 376 Carbonnier C., Morel N., 2018, Le retour des domestiques, la République des idées, Seuil.
 
 <!-- p. 221 -->
-<!-- pied-page: 221 -->
 
 La fonction réduction des charges a diminué de 9,2 % en euros constants entre 2012 et 2017, du fait des mesures prises en 2013 et 2014 conduisant à fortement diminuer le plafond de réduction d’impôt par demi part377. Au contraire, la fonction conciliation emploi/famille a fortement augmenté sur la période, de 17,7 % entre 2012 et 2017 (tableau 5).
 
 #### Tableau 5 : Évolution des dépenses par grandes fonctions (réduction des charges et conciliation) entre 2012 et 2017
 
 <!-- tableau id=p221-t244 pages=221 -->
-en millions d’euros 2017
+- **Titre** : en millions d’euros 2017
 
 |  | 2012 | 2017 | 2012-2017 (en %) |
 | --- | --- | --- | --- |
 | Fonction réduction des charges (QF, abattement TH, réduction frais scolarité)* | 16 305,9 | 14 804,9 | – 9,2 |
 | Fonction conciliation (crédits d'impôt frais de garde et emplois familiaux, imposition assistantes maternelles et familiales, Cifam) | 1 487,2 | 1 751,1 | 17,7 |
 
-* : les données 2008 ne sont pas comparables avec les données 2012 et 2017 en raison de méthodes d’estimation différentes des dépenses liées au quotient familial et aux abattements de taxe d’habitation pour charges de famille. Source : Drees, Compte de l’enfance pour les données 2012 et 2017 ; HCF 2009 pour les dépenses 2008. En 2017, la fonction réduction des charges représente encore l’écrasante majorité des dépenses fiscales en direction des familles retenues : environ 90 %.
+- **Note** : * : les données 2008 ne sont pas comparables avec les données 2012 et 2017 en raison de méthodes d’estimation différentes des dépenses liées au quotient familial et aux abattements de taxe d’habitation pour charges de famille. Source : Drees, Compte de l’enfance pour les données 2012 et 2017 ; HCF 2009 pour les dépenses 2008. En 2017, la fonction réduction des charges représente encore l’écrasante majorité des dépenses fiscales en direction des familles retenues : environ 90 %.
 <!-- /tableau -->
 
 [^377]: 377 Voir infra et la partie « Les effets des réformes des dépenses sociales et fiscales consacrées aux enfants depuis 2008 : une évaluation à l’aide de la microsimulation ».
 
 <!-- p. 222 -->
-<!-- pied-page: 222 -->
 
 ## II. Analyse détaillée par mesure
 
@@ -6134,10 +5862,8 @@ Le quotient familial est un mécanisme ancien, introduit par la loi de finances 
 
 Le mécanisme du quotient familial est le suivant : un nombre de parts fiscales est attribué au niveau de chaque foyer en tenant compte de la configuration familiale (monoparentalité ou couple), du statut matrimonial du couple378 ainsi que du nombre d’enfants à charge379 (tableau 6). Une demi-part de quotient familial est ainsi attribuée pour chacun des deux premiers enfants à charge et une part entière de quotient familial est attribuée par enfant à partir du troisième enfant à charge (articles 194 du CGI et 195 du CGI). Cet abattement supplémentaire pour familles nombreuses a été introduit en 1981.
 
-#### Tableau 6 : Nombre de parts par configuration familiale (hors demi-part spécifique pour les parents isolés380)
-
 <!-- tableau id=p222-t392 pages=222 -->
-Tableau 6 : Nombre de parts par configuration familiale (hors demi-part spécifique pour les parents isolés380)
+- **Titre** : Tableau 6 : Nombre de parts par configuration familiale (hors demi-part spécifique pour les parents isolés380)
 
 | Configuration familiale | Célibataire sans enfant | Célibataire 1 enfant | Célibataire 2 enfants | Couple sans enfant | Couple 1 enfant | Couple 2 enfants | À partir du 3e enfant |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6151,7 +5877,6 @@ Le mécanisme du quotient familial n’est pas d’un recours fréquent en Europ
 [^378]: 378 Les contribuables célibataires, divorcés ou veufs n'ayant pas de personnes à charge sont imposés sur la base d'une part de quotient familial ; les contribuables mariés ou liés par un pacte civil de solidarité (Pacs) bénéficient de deux parts. 379 Sont considérés comme à charge les enfants de moins de 18 ans ou infirmes (article 196 du code général des impôts). En outre, lorsqu’un enfant majeur est rattaché au foyer fiscal de ses parents (ce qui est possible jusqu’à 21 ans ou 25 ans s’il poursuit ses études), il est pris en compte pour le calcul du nombre de parts. Enfin, les personnes titulaires de la carte « mobilité inclusion » portant la mention « invalidité » peuvent également être considérées comme à charge si elles vivent sous le même toit que les contribuables (article 196 A bis). 380 Le parent divorcé ou célibataire vivant seul a droit à une demi-part supplémentaire à ce titre (cf. infra).
 
 <!-- p. 223 -->
-<!-- pied-page: 223 -->
 
 En cas de résidence alternée des enfants, les parts au titre des enfants à charge sont attribuées en fonction du critère de la charge effective supportée au titre de l'entretien et de l'éducation. 400 000 enfants mineurs sont ainsi déclarés en résidence alternée par leurs parents à l’administration fiscale et font l’objet d’un partage du quotient familial, instauré par une loi de finances rectificative pour 2002381. En l’absence de résidence alternée, c’est uniquement le parent qui a la garde principale qui bénéficie de parts fiscales.
 
@@ -6170,7 +5895,6 @@ Lorsque la charge est partagée avec l’autre parent, chacun des parents béné
 [^381]: 381 Algava E., Penant P. et Yankan L., 2019, En 2016, 400 000 enfants alternent entre les deux domiciles de leurs parents séparés, Insee première, n° 1728. 382 Glaude M., 1991, L'originalité du système du quotient familial, Economie et Statistique, n° 248, p. 51-67. 383 La demi-part pour les enfants majeurs célibataires encore à charge avait été plafonnée dès 1974. 384 Pour une discussion des arguments, voir par exemple Allègre G., 2012, « Faut-il défendre le quotient familial ? », Revue de l'OFCE, 2012/3, n° 122, p. 187-220. 385 Cette part entière avait été initialement créée pour compenser les charges de famille pour veufs et veuves de guerre (Carbonnier C., 2016, Prise en compte de la famille dans l’imposition des revenus en France, Revue française d'économie, 2016/1 (volume XXXI).
 
 <!-- p. 224 -->
-<!-- pied-page: 224 -->
 
 La demi-part supplémentaire accordée aux parents isolés représente une dépense fiscale estimée à 650 M€ en 2020 pour 1,759 millions de ménages bénéficiaires, soit une aide moyenne de 370 € par an ou 30,8 € par mois (rapport Voies et moyens 2020).
 
@@ -6189,7 +5913,6 @@ La Drees (Compte de l’enfance) a estimé à 12,8 Md€ en 2017 l’impact du q
 Source : Drees, Compte de l’enfance, 2020. Selon les indicateurs du Rapport d’évaluation des politiques de Sécurité sociale (Repss) Famille 2020, l’impact sur le niveau de vie médian du quotient familial serait particulièrement important pour les couples avec deux voire trois enfants (tableau 8). Il serait moindre mais encore significatif pour les couples avec un enfant et les personnes seules avec un enfant. Il serait en revanche négligeable pour les personnes seules avec deux enfants ou plus.
 
 <!-- p. 225 -->
-<!-- pied-page: 225 -->
 
 #### Tableau 8 : Niveau de vie médian des personnes avant et après impôt sur le revenu, prestations familiales, aides au logement, minimas sociaux et prime d’activité selon la configuration familiale
 
@@ -6206,7 +5929,6 @@ Les dépenses éligibles à ce crédit sont les suivantes (elles sont définies 
 [^386]: 386 Au 1er janvier de l’année d’imposition.
 
 <!-- p. 226 -->
-<!-- pied-page: 226 -->
 
 -Les dépenses considérées sont nettes des aides (complément mode de garde de la Paje) perçues et n’incluent pas les frais de nourriture.
 
@@ -6219,14 +5941,14 @@ Le taux de crédit d’impôt était initialement de 25 % des dépenses éligibl
 #### Tableau 9 : Coût des dépenses fiscales du crédit d’impôt pour frais de garde entre 2008 et 2017
 
 <!-- tableau id=p226-t318 pages=226 -->
-en millions d’euros 2017
+- **Titre** : en millions d’euros 2017
 
 |  | 2008 | 2012 | 2017 | Evolution 2008-2017 |
 | --- | --- | --- | --- | --- |
 | Crédit d'impôt garde | 868,2 | 1051,3 | 1204,4 | \+ 38,7 % |
-<!-- /tableau -->
 
-Source : Voies et moyens. Le crédit est valable jusqu’aux 6 ans de l’enfant. Il bénéficie de fait surtout aux familles avec enfant de moins de 3 ans car les dépenses de garde y sont bien supérieures.
+- **Source** : Voies et moyens. Le crédit est valable jusqu’aux 6 ans de l’enfant. Il bénéficie de fait surtout aux familles avec enfant de moins de 3 ans car les dépenses de garde y sont bien supérieures.
+<!-- /tableau -->
 
 Le crédit est versé au parent qui a la charge effective de l’enfant en cas de rupture et est divisé par deux en cas de garde partagée.
 
@@ -6237,7 +5959,6 @@ Le nombre de bénéficiaires du crédit d’impôt a évolué de façon très dy
 [^387]: 387 https ://www.impots.gouv.fr/portail/particulier/deductions-liees-la-famille. 388 Au moment du passage à l’euro, le montant du plafond a seulement été légèrement arrondi, pour passer de 15 000 francs à 2 300 €.
 
 <!-- p. 227 -->
-<!-- pied-page: 227 -->
 
 #### Graphique 1 : Evolution du nombre de bénéficiaires du crédit d’impôt pour frais de garde entre 2008 et 2018
 
@@ -6280,7 +6001,6 @@ Ce dispositif a été créé par la loi de finances rectificative pour 1992 et a
 Les dépenses éligibles au dispositif sont énumérées dans le code du travail et le code général des impôts (article D. 7231-1 du code du travail et article 199 sexdecies du code général des impôts). Il s’agit des dépenses liées à l’emploi direct d’un salarié à domicile, ou indirect par l’intermédiaire d’une association, une entreprise ou un organisme spécialisé ou encore un organisme à but non lucratif ayant pour objet l'aide à domicile et habilité au titre de l'aide sociale ou conventionné par un organisme de sécurité sociale.
 
 <!-- p. 228 -->
-<!-- pied-page: 228 -->
 
 Le crédit (ou réduction avant 2007) d’impôt correspond à une partie des dépenses effectivement supportées au cours de l’année civile : salaire net et cotisations sociales, déduction faite de la prise en charge partielle de la rémunération versée au titre du CMG.
 
@@ -6289,7 +6009,7 @@ Le taux de l’avantage fiscal (de 50 %) n’a pas varié depuis 1991. Le plafon
 #### Tableau 10 : Modifications du plafond depuis 1991 et alternance de phases d’extension et de restriction du plafond de dépenses donnant lieu à crédit d’impôt
 
 <!-- tableau id=p228-t258 pages=228 -->
-en euros courants
+- **Titre** : en euros courants
 
 |  |  |
 | --- | --- |
@@ -6302,9 +6022,9 @@ en euros courants
 |  | Phase d’augmentation à partir de 2003 |
 | › 2003 | 10 000 € |
 | 2005 | 12 000 € majoré de 1 500 € par personne à charge dans la limite de 15 000 € |
-<!-- /tableau -->
 
-Source : d’après l’Institut des politiques publiques (IPP) et Carbonnier C., Morel N., 2018, Étude sur les politiques d’exemptions fiscales et sociales pour les services à la personne, Sciences Po LIEEP Policy Brief. Le plafond (de 15 000 €) est divisé par deux (soit 7 500 €) en cas de résidence alternée.
+- **Source** : d’après l’Institut des politiques publiques (IPP) et Carbonnier C., Morel N., 2018, Étude sur les politiques d’exemptions fiscales et sociales pour les services à la personne, Sciences Po LIEEP Policy Brief. Le plafond (de 15 000 €) est divisé par deux (soit 7 500 €) en cas de résidence alternée.
+<!-- /tableau -->
 
 La non-revalorisation du plafond depuis 2005 (hors plafond spécifique la première année d’utilisation du dispositif) représente une baisse de 15,6 % sur 2005-2019 de la valeur du plafond en euros constants 2019 et de 5 % environ sur 2012-2019.
 
@@ -6313,7 +6033,6 @@ L’Observatoire national de la petite enfance (Onape) réalise, à l’occasion
 [^389]: 389 En dehors du champ retenu par l’Onape, certains emplois qui peuvent néanmoins concourir à la politique familiale, comme ceux dédiés à la garde des enfants après l’école après 6 ans, mais leur proportion est difficile à estimer.
 
 <!-- p. 229 -->
-<!-- pied-page: 229 -->
 
 ### LA REDUCTION POUR FRAIS DE SCOLARITE
 
@@ -6342,7 +6061,6 @@ La loi de 2004 prévoyait que quatre types de dépenses étaient éligibles :
 [^390]: 390 Les montants ont uniquement été arrondis lors du passage du franc à l’euro en 2002.
 
 <!-- p. 230 -->
-<!-- pied-page: 230 -->
 
 -les dépenses visant à indemniser les salariés de l'entreprise qui ont dû engager des frais exceptionnels de garde d'enfants à la suite d'une obligation professionnelle imprévisible survenant en dehors des horaires habituels de travail, dans la limite des frais réellement engagés.
 
@@ -6363,7 +6081,6 @@ Le Cifam représente en 2019 une dépense fiscale de 115 M€ pour 10 874 entrep
 Le nombre d’entreprises bénéficiaires du Cifam a fortement cru sur la période, à part une baisse en 2011 (graphique 2).
 
 <!-- p. 231 -->
-<!-- pied-page: 231 -->
 
 #### Graphique 2 : Évolution du nombre d’entreprises bénéficiaires du Cifam entre 2008 et 2017
 
@@ -6400,31 +6117,29 @@ Les enfants sont pris en compte dans le calcul de la taxe d’habitation (TH) à
 [^391]: 391 La taxe d’habitation fait l’objet de quatre abattements différents sur la valeur locative cadastrale. Un est obligatoire et trois sont facultatifs : un abattement obligatoire pour charges de famille ; un abattement général ; un abattement pour revenus modestes ; un abattement pour les personnes handicapées.
 
 <!-- p. 232 -->
-<!-- pied-page: 232 -->
 
 Le taux minimal légal d’abattement pour charges de familles est de 10 % de la valeur locative moyenne des habitations pour chacune des deux premières personnes à charge et de 15 % à compter de la troisième personne. Ces taux peuvent être majorés dans certaines limites par le conseil municipal. L’abattement s’applique à la valeur locative cadastrale moyenne qui est la base d’imposition. L’abattement pour charges de famille représente 8,14 % des bases nettes d’imposition de la taxe d’habitation en 2019, avec une légère diminution de cette proportion depuis 2012 (tableau 11).
 
 #### Tableau 11 : Valeur de l'abattement pour charges de famille de la TH
 
 <!-- tableau id=p232-t223 pages=232 -->
-en millions d’euros 2019
+- **Titre** : en millions d’euros 2019
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Valeur de l'abattement pour charges de famille en bases nettes (en millions d'euros constants 2019) | 7408,15 | 7543,21 | 7611,83 | 7760,97 | 7856,27 | 7726,1 | 7660,79 | 7727 |
 | Taux moyen d'imposition TH secteur communal | 23,84 | 23,86 | 23,92 | 24,23 | 24,44 | 24,59 | 24,67 | 24,7 |
 | Valeur de l'abattement pour charges de famille (en millions d'euros constants 2019) | 1766,11 | 1799,81 | 1820,75 | 1880,49 | 1920,07 | 1899,85 | 1058,36 | 534,4 |
+
+- **Note** : les chiffres de l'Observatoire des finances des collectivités locales sur les montants des abattements en base et sur le taux moyen d’imposition ne tiennent pas compte pour 2018-2019 de la suppression progressive de la TH. On applique donc une hypothèse simplificatrice selon laquelle les ménages concernés par la baisse de la TH en 2018 et 2919 bénéficient des abattements pour charge de famille dans la même proportion que ceux qui ne sont pas concernés par la baisse. On applique ainsi au montant 2018 un taux de 0,3*0,8 et au montant 2019 un taux de 0,65*0,8. Source : rapports annuels de l'Observatoire des finances des collectivités locales. Sur 2012-2016, on observe une évolution de + 8,71 % du montant d’abattement pour charges de famille. Le montant en euros constants 2019 baisse à partir de 2017 avec une accélération de la baisse sur 2018-2019, ce qui s’explique par la suppression progressive de la TH avec une baisse de 30 % pour 80 % des ménages en 2018 et une baisse de 65 % pour 80 % des ménages en 2019.
 <!-- /tableau -->
 
-Note : les chiffres de l'Observatoire des finances des collectivités locales sur les montants des abattements en base et sur le taux moyen d’imposition ne tiennent pas compte pour 2018-2019 de la suppression progressive de la TH. On applique donc une hypothèse simplificatrice selon laquelle les ménages concernés par la baisse de la TH en 2018 et 2919 bénéficient des abattements pour charge de famille dans la même proportion que ceux qui ne sont pas concernés par la baisse. On applique ainsi au montant 2018 un taux de 0,3*0,8 et au montant 2019 un taux de 0,65*0,8. Source : rapports annuels de l'Observatoire des finances des collectivités locales. Sur 2012-2016, on observe une évolution de + 8,71 % du montant d’abattement pour charges de famille. Le montant en euros constants 2019 baisse à partir de 2017 avec une accélération de la baisse sur 2018-2019, ce qui s’explique par la suppression progressive de la TH avec une baisse de 30 % pour 80 % des ménages en 2018 et une baisse de 65 % pour 80 % des ménages en 2019.
-
 <!-- p. 233 -->
-<!-- pied-page: 233 -->
 
 ## III. Annexe méthodologique
 
 <!-- tableau id=p233-t159 pages=233 -->
-L’estimation du montant de dépenses suivantes est à prendre en compte au regard des limites et précautions suivantes :
+- **Titre** : L’estimation du montant de dépenses suivantes est à prendre en compte au regard des limites et précautions suivantes :
 
 | Quotient familial | Le montant des dépenses relatives au quotient n’est pas retracé dans les documents annexés à la loi de finances depuis qu’il est rentré dans la norme de l’impôt. Il existe néanmoins des estimations de son montant. Sont présentées les estimations de la Drees qui permettent de suivre l’évolution du coût dans le temps. |
 | --- | --- |
@@ -6434,7 +6149,6 @@ L’estimation du montant de dépenses suivantes est à prendre en compte au reg
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- pied-page: 234 -->
 
 # PARTIE VI
 
@@ -6445,7 +6159,6 @@ L’estimation du montant de dépenses suivantes est à prendre en compte au reg
 # MICROSIMULATION
 
 <!-- p. 235 -->
-<!-- pied-page: 235 -->
 
 ## Introduction
 
@@ -6462,7 +6175,6 @@ Un point important à souligner est que les évaluations des réformes sont fait
 [^392]: 392 Ces travaux ont été menés respectivement par Muriel Pucci (Université Paris 1 et OFCE) et Pierre Madec (OFCE) pour le secrétariat général du HCFEA. 393 En pratique, cela revient à comparer la situation d’un ménage avec enfant(s) avec celle du même ménage sans enfant. En conséquence, pour les minima sociaux, aides au logement ou aides aux actifs à bas revenus, on ne retient comme dépenses consacrées aux enfants que le supplément de prestation versé au titre des enfants. 394 L’année 2008 est l’année la plus ancienne disponible pour le modèle de microsimulation Ines sur le CASD. La législation 2020 utilisée dans les simulations est celle du 1er janvier : elle ne prend pas en compte les mesures décidées suite à la crise sanitaire (hausse exceptionnelle de l’ARS, versements exceptionnels pour les bénéficiaires de minima sociaux).
 
 <!-- p. 236 -->
-<!-- pied-page: 236 -->
 
 Pour les ménages sans enfant, ces réformes touchant les enfants n’ont, par définition, eu aucun impact sur le niveau de vie. Toute hausse (respectivement baisse) du niveau de vie d’une famille avec enfant(s) suite aux réformes retenues ici s’interprète donc comme une hausse (respectivement baisse) relativement aux ménages sans enfant.
 
@@ -6471,7 +6183,6 @@ Depuis 2008, beaucoup d’autres réformes, non liées aux enfants, sont interve
 [^395]: 395 Madec P., Sampognaro R., 2020, « Évolution du niveau de vie des ménages selon leur nombre d’enfants entre 2008 et 2018 : impact des évolutions du marché du travail et de la législation socio-fiscale », Enquête thématique, note de synthèse n° 2, Unaf et OFCE, juillet.
 
 <!-- p. 237 -->
-<!-- pied-page: 237 -->
 
 ## I. Les effets des réformes sociales et fiscales depuis 2008 : une évaluation sur cas-types
 
@@ -6498,7 +6209,6 @@ Le nombre d’enfants pour chacune de ces quatre configurations varie de un à t
 On s’intéresse ensuite à des familles de salariés avec de jeunes enfants, ce qui permet de prendre en compte les réformes successives de l’allocation de base de la Paje et la réforme des prestations de congé parental. La famille compte deux enfants de 1 et 3 ans. Quand l’enfant de 1 an n’est pas gardé à la maison par un de ses parents, il est supposé accueilli en EAJE. Pour construire les cas-types avec jeunes enfants, trois configurations familiales sont retenues : un couple monoactif, un couple biactif et un parent isolé. Un des parents peut choisir de bénéficier d’un congé parental indemnisé ou de ne pas y recourir.
 
 <!-- p. 238 -->
-<!-- pied-page: 238 -->
 
 Cela donne au total six cas-types :
 
@@ -6541,7 +6251,6 @@ Ni le complément mode de garde (CMG), ni le versement de la PSU à l’EAJE, ni
 Les montants de dépenses socio-fiscales consacrées aux enfants sont divisés par le nombre d’enfants et sont exprimés en euros de janvier 2020.
 
 <!-- p. 239 -->
-<!-- pied-page: 239 -->
 
 A. LE MONTANT PAR ENFANT DE DEPENSES SOCIO-FISCALES CONSACREES AUX ENFANTS EN JANVIER 2020
 
@@ -6558,7 +6267,6 @@ Le graphique montre une forte variabilité du montant des dépenses par enfant s
 [^396]: 396 En janvier 2020, le Smic horaire brut est de 10,15 € et le Smic mensuel à temps plein est de 1 539,42 €. 397 Les cas types décrivent des ménages de salariés, et les quantiles ont été calculés à partir des salaires perçus en 2016 par des ménages de même configuration dont le salaire total déclaré en 2016 était positif. 398 Le tableau A1, en annexe 2, indique la part des familles dont le revenu salarial est positif selon la configuration et le nombre d’enfants. Le tableau A2 présente les niveaux des quantiles de revenu salarial pour les familles dont le revenu salarial est positif par type de famille et nombre d’enfants. 399 Les suppléments de prestations et la demi-part fiscale supplémentaire versés dès le 1er enfant aux familles monoparentales ont pour conséquence que le montant de dépenses publiques par enfant apparaît plus élevé pour un enfant que pour deux, le premier enfant se voyant imputer la plus grande partie des mesures justifiées par l’isolement du parent.
 
 <!-- p. 240 -->
-<!-- pied-page: 240 -->
 
 #### Graphique 1 : Montant mensuel par enfant des dépenses socio-fiscales consacrées aux enfants selon le salaire total des parents (en part de Smic) pour différentes configurations familiales sans jeunes enfants en janvier 2020
 
@@ -6567,7 +6275,6 @@ en euros
 Note : lorsqu’il y a un enfant, il est supposé âgé de 14 ans ; lorsqu’il y a deux enfants, ils sont supposés être âgés de 10 et 14 ans ; lorsqu’il y a trois enfants, ils sont supposés être âgés de 8, 10 et 14 ans. Le salaire total du ménage est exprimé en part de Smic. Les quantiles de salaire total indiqués sur les graphiques ont été estimés à partir de l’ERFS 2016 sur le champ des familles sans enfant de moins de 3 ans ayant déclaré un salaire positif. Les estimations sont faites séparément pour les familles monoparentales, pour les couples monoactifs et pour les couples biactifs selon le nombre d’enfants à charge (les deux catégories de couples biactifs n’ont pu être distinguées). Environ 4 % des couples avec un enfant n’ont pas perçu de salaire en 2016 (ils étaient soit sans emploi, soit indépendants). C’est le cas de 4 % des couples avec deux enfants, 7 % des couples avec trois enfants, 22 % des parents isolés avec un enfant, 18 % avec deux enfants et 35 % avec trois enfants. Lecture : dans le cas d’un couple monoactif avec deux enfants et un salaire de 2 Smic, la dépense socio-fiscale par enfant est de 197 € par mois, soit au total 394 € pour les deux enfants. Cette dépense se compose de 97 € de prestations familiales et 100 € de supplément enfant de prime d’activité. Sources : calculs M. Pucci (OFCE) pour le secrétariat général du HCFEA et ERFS 2016.
 
 <!-- p. 241 -->
-<!-- pied-page: 241 -->
 
 À configuration familiale et nombre d’enfant(s) donnés, la courbe des dépenses publiques par enfant en fonction du salaire total des parents présente un profil assez chahuté. Ce profil erratique s’explique par l’empilement au cours du temps des dispositifs sociaux et fiscaux liés aux enfants sans qu’une cohérence d’ensemble n’ait été suffisamment cherchée. Ces différents dispositifs interviennent à des endroits différents de l’échelle des salaires, mais peuvent aussi se chevaucher. En effet, quel que soit leur salaire, les familles avec enfants à charge âgés de 3 ans ou plus perçoivent les prestations familiales sans conditions de ressources (AF à partir de deux enfants, ASF si isolement). En bas de l’échelle des salaires, elles perçoivent des suppléments de minima sociaux et d’aide au logement, des prestations familiales sous conditions de ressource (ARS, CF si elles ont trois enfants), et un supplément de prime d’activité. Un peu plus haut dans l’échelle, elles bénéficient des réductions d’impôts liées au mécanisme du quotient familial.
 
@@ -6576,7 +6283,6 @@ Avant de décrire plus précisément les évolutions du montant de dépenses par
 En analysant les dépenses socio-fiscales hors supplément enfant de la prime d’activité, on constate que, dans le bas de l’échelle des salaires, le profil à configuration familiale et nombre d’enfants donnés est moins heurté pour les couples, mais le demeure pour les familles monoparentales (graphique 2).
 
 <!-- p. 242 -->
-<!-- pied-page: 242 -->
 
 #### Graphique 2 : Montant mensuel par enfant des dépenses socio-fiscales consacrées aux enfants hors supplément enfant de la prime d’activité selon le salaire total des parents (en part de Smic) pour différentes configurations familiales sans jeunes enfants en janvier 2020
 
@@ -6585,7 +6291,6 @@ en euros
 Note : lorsqu’il y a un enfant, il est supposé âgé de 14 ans ; lorsqu’il y a deux enfants, ils sont supposés être âgés de 10 et 14 ans ; lorsqu’il y a trois enfants, ils sont supposés être âgés de 8, 10 et 14 ans. Le salaire total du ménage est exprimé en part de Smic. Les quantiles de salaire total indiqués sur les figures ont été estimés à partir de l’ERFS 2016 sur le champ des familles sans enfant de moins de 3 ans ayant déclaré un salaire total positif en 2016. Les estimations sont faites séparément pour les familles monoparentales, pour les couples monoactifs et pour les couples biactifs (sans distinction) selon le nombre d’enfants à charge. Lecture : dans le cas d’un couple monoactif avec deux enfants et un salaire de 2 Smic, la dépense socio-fiscale par enfant hors prime d’activité est de 97 € par mois, soit au total 194 € pour les deux enfants, correspondant uniquement à des prestations familiales. Sources : calculs M. Pucci (OFCE) pour le secrétariat général du HCFEA et ERFS 2016.
 
 <!-- p. 243 -->
-<!-- pied-page: 243 -->
 
 L’évolution du montant de dépenses par enfant en fonction des salaires diffère très sensiblement selon la situation conjugale et le nombre d’enfants (graphique 1).
 
@@ -6596,7 +6301,6 @@ L’évolution du montant de dépenses par enfant en fonction des salaires diff�
 [^400]: 400 Un couple avec deux enfants de 10 et 14 ans perçoit 238 euros par mois par enfant quand leur salaire total est inférieur ou égal à 0,5 Smic, 133 € quand il est de 3,5 Smic, 166 € quand il est de 5,5 Smic et 150 € quand il est de 7,5 Smic.
 
 <!-- p. 244 -->
-<!-- pied-page: 244 -->
 
 #### 2. Familles avec jeunes enfants
 
@@ -6605,7 +6309,6 @@ Les familles types étudiées jusqu’ici n’ont pas de jeunes enfants. Les ana
 [^401]: 401 Le supplément enfant d'AL augmente avec le revenu d'activité dans un certain intervalle de revenus d’activité où l’AL perçue par un ménage sans enfant est dégressive alors que l’AL perçue par un ménage avec enfant(s) est constante. Il diminue ensuite lorsque les montants d’AL des ménages avec et sans enfant sont dégressifs. 402 Entre 0 et 2 Smic, le supplément enfant de la prime d’activité a un profil en M pour les familles d’un enfant (avec un maximum de 159 € pour un salaire de 1,5 Smic) ; il est quasiment nul pour les familles de deux enfants ; et il est négatif entre 0,5 et 1,5 Smic pour les familles de trois enfants. La négativité du « supplément » enfant de la prime d’activité s’explique alors par le fait que le supplément par enfant du montant forfaitaire de la prime d’activité est plus faible que le montant des prestations familiales déduites du revenu garanti. 403 Pour un parent isolé avec deux enfants, le montant de dépenses par enfant atteint 312 € quand il n’y a pas de revenu d’activité et 403 € quand le revenu d’activité est compris entre 3,5 et 5 Smic. 404 Le CMG n’est pas simulé dans la maquette cas-types en raison du grand nombre d’hypothèses à poser sur la rémunération des assistantes maternelles et gardes à domicile.
 
 <!-- p. 245 -->
-<!-- pied-page: 245 -->
 
 Le graphique 3 présente, pour ces six cas-types, le montant par enfant de dépenses socio-fiscales consacrées aux enfants en 2020 en fonction du salaire total des parents.
 
@@ -6616,7 +6319,6 @@ Le graphique 3 présente, pour ces six cas-types, le montant par enfant de dépe
 [^405]: 405 Un couple monoactif avec deux enfants de 1 et 3 ans dont un des membres recourt à la Prepare perçoit 205 € par mois par enfant quand son revenu du travail est inférieur ou égal à 0,5 Smic, 416 € quand il est de 2,75 Smic et 362 € quand il est de 6 Smic. 406 Dit autrement, les suppléments de RSA et de prime d’activité liés aux enfants sont négatifs. 407 Un couple biactif avec deux enfants de 1 et 3 ans dont un des membres recourt à la Prepare à temps partiel perçoit de 201 € par mois par enfant quand son revenu du travail total est inférieur ou égal à 0,5 Smic, 395 € quand il est de 3,25 Smic et 340 € quand il est de 6 Smic.
 
 <!-- p. 246 -->
-<!-- pied-page: 246 -->
 
 #### Graphique 3 : Montant mensuel par enfant des dépenses socio-fiscales consacrées aux enfants selon le salaire total des parents (en part de Smic) pour différentes configurations familiales avec jeunes enfants en janvier 2020
 
@@ -6625,7 +6327,6 @@ en euros
 Note : les enfants ont 1 et 3 ans. Le parent inactif du couple monoactif perçoit la Prepare à taux plein (courbe en orange) ou ne recourt pas à la Prepare (courbe en vert). Le membre du couple biactif qui travaille à mi-temps perçoit la Prepare à taux partiel (courbe en orange) ou ne recourt pas à la Prepare (courbe en vert). Le parent isolé perçoit la Prepare quand il ne travaille pas à temps complet (courbe en orange) ou il ne recourt pas à la Prepare même quand il ne travaille pas à temps complet (courbe en vert). Le salaire total est exprimé en part de Smic. Les quantiles de salaire total indiqués sur les figures ont été estimés à partir de l’ERFS 2016 sur le champ des familles avec deux enfants (dont un âgé de moins de 3 ans) ayant déclaré un salaire positif en 2016. Les estimations sont faites séparément pour les familles monoparentales, pour les couples monoactifs et pour les couples biactifs. Environ 5 % des couples avec deux jeunes enfants n’ont pas déclaré de salaire en 2016 (ils pouvaient être sans emploi ou indépendants) et 30 % des parents isolés avec deux jeunes enfants. Lecture : dans le cas d’un parent isolé avec deux jeunes enfants qui travaille à mi-temps au Smic, la dépense socio-fiscale par enfant est de 431 €, soit au total 862 € pour les deux enfants, qu’il perçoive ou non la Prépare. Avec Prépare, cette dépense se compose de 181 € de prestations familiales, 221 € de prestations jeune enfant, 114 € de supplément enfant d’aide au logement, – 113 € de supplément enfant de prime d’activité et 7 € de crédit d’impôt. S’il ne recourt pas à la Prépare, le montant de prestations jeune enfant n’est plus que de 92 € mais le supplément enfant de prime d’activité est de 15 €, ce qui compense exactement la baisse des prestations jeune enfant. Source : calculs M. Pucci pour le secrétariat général du HCFEA.
 
 <!-- p. 247 -->
-<!-- pied-page: 247 -->
 
 - Pour les parents isolés, la courbe est plus heurtée et le recours à la Prepare408 quand ils ne travaillent pas à temps complet ne permet aucune augmentation du revenu en raison de son imputation sur les montants de RSA et de prime d’activité. La dépense socio-fiscale par enfant augmente jusqu’à 0,75 Smic (qui correspond au salaire médian des parents isolés salariés ayant deux enfants dont un âgé de moins de 3 ans), puis diminue jusqu’à 2 Smic (environ le 9e décile des salaires de ces familles). Ce profil en V inversé résulte du barème des aides au logement dont le supplément augmente lorsque l’aide au logement perçue par un ménage sans enfant est dégressive alors que l’aide au logement perçue par un ménage avec enfant(s) est constante. La dépense augmente au-delà du salaire médian grâce à la réduction d’impôts liée au mécanisme du quotient familial et atteint un pic à 3,25 Smic avant de diminuer à nouveau lorsque l’AB est réduite puis s’annule, puis en raison de la dégressivité des AF. Mais cela ne concerne quasiment aucune famille monoparentale avec jeunes enfants409.
 
@@ -6638,7 +6339,6 @@ Quelles que soient les années, à configuration familiale et nombre d’enfants
 [^408]: 408 Le montant de la Prepare ne dépend pas du revenu d’activité du ménage mais diminue quand la quotité de travail de la personne bénéficiaire augmente. Pour un revenu d’activité inférieur à 1 Smic à temps complet, on suppose que le travail est rémunéré au Smic horaire et que les augmentations du revenu d’activité résultent d’une hausse de la quotité de travail et se traduisent en conséquence par une baisse du montant de la Prepare. 409 Au total, un parent isolé avec deux enfants de 1 et 3 ans perçoit environ 375 € par mois par enfant quand son revenu du travail est inférieur ou égal à 0,25 Smic, 431 € par enfant pour 1 Smic, 409 € pour 2 Smic et entre 500 et 400 € au-delà de 3 Smic.
 
 <!-- p. 248 -->
-<!-- pied-page: 248 -->
 
 Les effets des réformes diffèrent selon la situation conjugale, le nombre et l’âge des enfants.
 
@@ -6655,7 +6355,6 @@ Au total, entre 2008 et 2020, dans le bas de la distribution, la dépense socio-
 [^410]: 410 Le graphique 4b présente les variations des dépenses par enfant hors aides aux actifs à bas salaires, c’est-à-dire en neutralisant les conséquences de la création du RSA activité puis de la prime d’activité. 411 Par exemple, un couple avec deux enfants de 10 et 14 ans percevait 218 € (de 2020) par mois par enfant avec un revenu du travail nul, 130 € avec 3,5 Smic, 207 € avec 5,5 Smic et 279 € au-delà de 6,5 Smic. 412 En 2016, 20 % des couples salariés biactifs avec un enfant (respectivement deux enfants) ont gagné plus de 4,44 Smic (respectivement 4,95 Smic). 413 La 1re tranche à 5,5 % de l’impôt sur le revenu a été supprimée en 2015, puis le 1er taux d’imposition est passé de 14 % à 11 % en 2020. 414 Pour ces niveaux de salaire, la dépense par enfant hors aides aux travailleurs à bas salaire (graphique 4b) a diminué entre 2013 et 2020 par l’effet probablement non désiré de la réforme de la décote.
 
 <!-- p. 249 -->
-<!-- pied-page: 249 -->
 
 Les changements sont moins marqués pour les couples avec trois enfants. Pour ces derniers, dans le bas de la distribution, la dépense socio-fiscale par enfant a augmenté d’une cinquantaine d’euros par mois en dessous du Smic (soit 150 € au total pour la famille) suite à la revalorisation de l’ARS en 2012 puis celles du RSA entre 2013 et 2017 et à la création du CF majoré en 2014 et sa revalorisation entre 2014 et 2018. Entre 1,5 et 3,5 Smic environ (soit le niveau du salaire total médian des couples biactifs avec trois enfants), la dépense mensuelle par enfant a diminué d’une trentaine d’euros en moyenne en raison d’une baisse des suppléments enfants des aides au logement et des aides aux actifs à bas salaires. Au-delà du salaire médian, le profil reste croissant jusqu’à 5,5 Smic, avec une dépense par enfant plus élevée qu’en 2008 (environ 50 € par enfant en raison des changements de taux et tranches de l’impôt) mais diminue ensuite nettement. Là encore, on peut remarquer que la baisse de la dépense par enfant pour les hauts revenus d’activité n’a concerné que très peu de couples monoactifs avec trois enfants, mais un peu plus de 10 % des couples biactifs.
 
@@ -6664,7 +6363,6 @@ Au total, les variations de la dépense socio-fiscale par enfant pour les famill
 [^415]: 415 Cela a concerné très peu de couples monoactifs mais plus de 10 % des couples biactifs.
 
 <!-- p. 250 -->
-<!-- pied-page: 250 -->
 
 #### Graphique 4a : Montant mensuel par enfant des dépenses socio-fiscales consacrées aux enfants selon le salaire total des parents pour des couples sans jeunes enfants en avril 2008, en avril 2013 et en janvier 2020
 
@@ -6673,7 +6371,6 @@ en euros de janvier 2020
 Note : lorsqu’il y a un enfant, il est supposé âgé de 14 ans ; lorsqu’il y a deux enfants, ils sont supposés être âgés de 10 et 14 ans ; lorsqu’il y a trois enfants, ils sont supposés être âgés de 8, 10 et 14 ans. Le salaire total du ménage est exprimé en part de Smic. Les quantiles de salaire total indiqués sur les figures ont été estimés à partir de l’ERFS 2016 sur le champ des familles sans enfant de moins de 3 ans percevant un salaire positif. Les estimations sont faites séparément pour les couples monoactifs et pour les couples biactifs selon le nombre d’enfants à charge. Environ 4 % des couples avec un enfant n’ont pas de salaire. C’est le cas de 4 % des couples avec deux enfants et 7 % des couples avec trois enfants. Lecture : dans le cas d’un couple monoactif avec deux enfants et un salaire de 2 Smic, la dépense socio-fiscale mensuelle par enfant en euros de 2020 est de 134 € en 2008, 147 € en 2013 et 197 euros en 2020. Sources : calculs M. Pucci (OFCE) pour le secrétariat général du HCFEA et ERFS 2016.
 
 <!-- p. 251 -->
-<!-- pied-page: 251 -->
 
 #### Graphique 4b : Montant mensuel par enfant des dépenses socio-fiscales hors aides aux actifs à bas salaires selon le salaire total des parents pour des couples sans jeunes enfants en avril 2008, en avril 2013 et en janvier 2020
 
@@ -6682,7 +6379,6 @@ en euros de janvier 2020
 Note : lorsqu’il y a un enfant, il est supposé âgé de 14 ans ; lorsqu’il y a deux enfants, ils sont supposés être âgés de 10 et 14 ans ; lorsqu’il y a trois enfants, ils sont supposés être âgés de 8, 10 et 14 ans. Le salaire total est exprimé en part de Smic. Les quantiles de salaire total indiqués sur les figures ont été estimés à partir de l’ERFS 2016 sur le champ des familles sans enfant de moins de 3 ans ayant un salaire positif. Les estimations sont faites séparément pour les couples monoactifs et pour les couples biactifs selon le nombre d’enfants à charge. Lecture : dans le cas d’un couple monoactif avec deux enfants et un salaire de 2 Smic, la dépense socio-fiscale mensuelle par enfant en euros de 2020 hors aides aux actifs à bas salaires est de 134 € en 2008, 129 € en 2013 et 97 € en 2020. Sources : calculs M. Pucci (OFCE) pour le secrétariat général du HCFEA et ERFS 2016.
 
 <!-- p. 252 -->
-<!-- pied-page: 252 -->
 
 #### 2. L’effet des réformes pour les parents isolés sans jeunes enfants
 
@@ -6693,7 +6389,6 @@ Pour les parents isolés avec deux ou trois enfants, en 2008 et encore en 2013, 
 [^416]: 416 Cette baisse s’explique par le fait que la création du RSA a augmenté le revenu des personnes seules gagnant 0,5 Smic (212 € de RSA activité) sans augmenter celui des parents isolés avec trois enfants qui ne reçoivent pas de RSA activité à ce niveau de salaire en raison de la prise en compte des prestations familiales dans la base ressource.
 
 <!-- p. 253 -->
-<!-- pied-page: 253 -->
 
 #### Graphique 5 : Montant mensuel par enfant des dépenses socio-fiscales consacrées aux enfants selon le salaire du parent pour des parents isolés sans jeunes enfants en avril 2008, en avril 2013 et en janvier 2020
 
@@ -6702,7 +6397,6 @@ en euros de janvier 2020
 Note : lorsqu’il y a un enfant, il est supposé âgé de 14 ans ; lorsqu’il y a deux enfants, ils sont supposés être âgés de 10 et 14 ans ; lorsqu’il y a trois enfants, ils sont supposés être âgés de 8, 10 et 14 ans. Le salaire est exprimé en part de Smic. Les quantiles de salaire indiqués sur les figures ont été estimés à partir de l’ERFS 2016 sur le champ des familles monoparentales sans enfant de moins de 3 ans avec un salaire positif. Environ 22 % de ces parents isolés avec un enfant n’ont pas perçu de salaire en 2016 ; ils étaient 18 % avec deux enfants et 35 % avec trois enfants. Lecture : dans le cas d’une famille monoparentale avec deux enfants et un salaire égal au Smic, la dépense socio-fiscale mensuelle par enfant en euros de 2020 est de 346 € en 2008, 341 € en 2013 et 343 € en 2020. Si l’on exclut les aides aux actifs à bas salaires, cette dépense est de 341 € en 2008, 349 € en 2013 et 363 € en 2020. Sources : calculs M. Pucci (OFCE) pour le secrétariat général du HCFEA et ERFS 2016.
 
 <!-- p. 254 -->
-<!-- pied-page: 254 -->
 
 Entre 2013 et 2020, le profil de la courbe de dépense socio-fiscale par enfant s’est aplati pour les familles monoparentales avec deux ou trois enfants. La dépense par enfant a encore augmenté pour les familles sans revenu ou à très faible salaire (du fait de la revalorisation du RSA de 2013 à 2017417 et de l’ASF de 2014 à 2018, et, pour les familles de trois enfants, de la création du CF majoré en 2014 et de sa revalorisation entre 2014 et 2018). Elle a également augmenté pour les salaires entre 2 et 4 Smic environ (changements de tranches et de taux de l’impôt sur le revenu). Pour les salaires plus élevés, qui ne concernent qu’une très faible proportion des familles monoparentales salariées avec deux ou trois enfants, l’abaissement du plafond de l’avantage du quotient familial et la modulation des AF se sont traduites par une baisse de la dépense mensuelle atteignant, pour un salaire de 6 Smic, environ 80 € par enfant pour les familles avec deux enfants et 130 € par enfant pour celles avec trois enfants.
 
@@ -6721,7 +6415,6 @@ Pour un couple avec de jeunes enfants, qu’il soit monoactif ou biactif, l’ef
 [^417]: 417 Une revalorisation du montant forfaitaire du RSA se traduit de facto par une hausse du supplément lié aux enfants. Les majorations pour enfants en pourcentage du montant forfaitaire sont, elles, restées inchangées. 418 Les choix d’arrêter de travailler ou de diminuer la quotité de travail sont supposés indépendants de l’existence de la prestation. Si la prestation n’existait pas, on suppose que les parents feraient les mêmes choix d’activité (hypothèse de comportements inchangés).
 
 <!-- p. 255 -->
-<!-- pied-page: 255 -->
 
 Dans la 1re moitié de l’échelle des salaires (entre 0,5 et 2,5 Smic), la baisse des dépenses socio-fiscales consacrées aux enfants s’explique essentiellement par les réformes des aides aux actifs à bas salaires, comme le montre la comparaison des graphiques 6.a1 et 6.a2 d’une part et 6.b1 et 6.b2 d’autre part. En effet, depuis la création du RSA activité en 2009, le montant d’aide aux actifs à bas salaires versée à un couple avec de jeunes enfants est plus faible que le montant d’aide versée au même couple sans enfant, car les prestations pour jeunes enfants (AB et CLCA ou Prepare) sont déduites du RSA activité et de la prime d’activité419. En 2008, à l’inverse, les couples avec des enfants percevaient davantage de PPE que ceux sans enfant. Paradoxalement, la création de la prime d’activité et les revalorisations du bonus individuel de cette dernière, en augmentant les aides aux actifs à bas salaires, ont accentué la baisse de la dépense fiscale par enfant pour les couples avec jeunes enfants qui gagnent entre 0,5 et 2,5 Smic.
 
@@ -6736,14 +6429,12 @@ Pour les parents isolés ayant deux jeunes enfants, l’effet des réformes inte
 [^419]: 419 Il en est de même pour le RSA car ces prestations en sont déduites. Le « supplément » enfant du RSA est lui aussi négatif pour les couples avec de jeunes enfants, comme l’était déjà le « supplément » de RMI.
 
 <!-- p. 256 -->
-<!-- pied-page: 256 -->
 
 Au total, entre 2008 et 2020, la plupart des parents avec de jeunes enfants ont vu les aides socio-fiscales qui leur sont versées baisser. Malgré l’amélioration de certaines prestations (revalorisation de l’ARS en 2012, du RSA de 2012 à 2017 et de l’ASF de 2014 à 2018), la plupart des autres réformes ont eu pour conséquence une forte baisse des aides, en particulier pour la majorité des couples salariés, ceux qui gagnent au total entre 0,5 et 2,5 Smic environ. Cette détérioration provient majoritairement du remplacement du RSA activité et de la prime pour l’emploi par la prime d’activité et des revalorisations de son bonus individuel.
 
 [^420]: 420 En particulier, pour un salaire de 0,5 Smic, le fait que la prime d’activité retienne 61 % du revenu d’activité pour le calcul du revenu garanti, contre 62 % pour le RSA activité, explique la baisse de la dépense par enfant entre 2013 et 2020.
 
 <!-- p. 257 -->
-<!-- pied-page: 257 -->
 
 #### Graphique 6 : Montant mensuel par enfant des dépenses socio-fiscales consacrées aux enfants selon le salaire total des parents (en part de Smic) pour différentes configurations familiales avec jeunes enfants en avril 2008, en avril 2013 et en janvier 2020
 
@@ -6752,7 +6443,6 @@ en euros de janvier 2020
 Note : les enfants ont 1 et 3 ans. Le parent inactif du couple monoactif perçoit le CLCA/la Prepare à taux plein. Un des membres du couple biactif travaille à mi-temps au Smic et perçoit le CLCA/la Prepare à taux partiel ; l’autre parent ne recourt pas au CLCA/à la Prepare même s’il ne travaille pas ou travaille à temps partiel. Le parent isolé perçoit le CLCA/la Prepare quand il ne travaille pas à temps complet. Le salaire total est exprimé en part de Smic. Les quantiles de salaire total indiqués sur les figures ont été estimés à partir de l’ERFS 2016 sur le champ des familles avec deux enfants (dont un âgé de moins de 3 ans) ayant déclaré un salaire positif en 2016. Les estimations sont faites séparément pour les familles monoparentales, pour les couples monoactifs et pour les couples biactifs. Environ 5 % des couples avec deux jeunes enfants n’ont pas perçu de salaire ; c’est le cas de 30 % des parents isolés avec deux jeunes enfants. Lecture : dans le cas d’un parent isolé avec deux jeunes enfants qui travaille à mi-temps au Smic, la dépense socio-fiscale par enfant en euros de 2020 est de 299 € en 2008, 302 € en 2013 et 341 € en 2020. Si l’on exclut les aides aux actifs à bas salaires, cette dépense est de 294 € en 2008, 307 € en 2013 et 327 € en 2020. Source : calculs M. Pucci (OFCE) pour le secrétariat général du HCFEA.
 
 <!-- p. 258 -->
-<!-- pied-page: 258 -->
 
 C. L’EFFET DES REFORMES DES DEPENSES SOCIO-FISCALES CONSACREES AUX ENFANTS DEPUIS 2008 SUR LE NIVEAU DE VIE DES FAMILLES AVEC ENFANTS
 
@@ -6765,7 +6455,6 @@ Pour les couples dont le niveau de vie a augmenté suite aux réformes des dépe
 [^421]: 421 Les unités de consommations retenues ici sont celles de l’échelle d’équivalence dite « échelle OCDE modifiée » utilisée en France, et par Eurostat, pour rendre comparables les revenus disponibles des ménages de taille et de composition différentes. Si le premier adulte du ménage compte pour 1 UC, le second (dans un couple) ne compte que pour 0,5 UC compte tenu des économies d’échelles dans la consommation du couple. Les enfants quant à eux comptent pour 0,3 UC s’ils ont moins de 14 ans et pour 0,5 UC s’ils ont 14 ans ou plus. 422 Lorsqu’on exclut de l’analyse les 5 % des familles de chaque type ayant les salaires les plus élevés.
 
 <!-- p. 259 -->
-<!-- pied-page: 259 -->
 
 #### Graphique 7 : Variation du niveau de vie annuel induite par l’évolution des dépenses socio-fiscales consacrées aux enfants entre 2008 et janvier 2020 selon le salaire total des parents, pour différentes configurations familiales sans jeunes enfants
 
@@ -6776,7 +6465,6 @@ en euros annuels par UC
 Note 1 : lorsqu’il y a un enfant, il est supposé âgé de 14 ans ; lorsqu’il y a deux enfants, ils sont supposés être âgés de 10 et 14 ans ; lorsqu’il y a trois enfants, ils sont supposés être âgés de 8, 10 et 14 ans. Ainsi, les configurations de parents isolés comptent 1,5 unités de consommation avec un enfant, 1,8 avec deux enfants et 2,1 avec trois ; et les couples comptent 2 unités de consommation avec un enfant, 2,3 avec deux enfants et 2,6 avec trois. Le salaire total du ménage est exprimé en part de Smic. Note 2 : la courbe correspondant à chacun des cas types s’interrompt au niveau du 95e centile des revenus d’activité de cette configuration familiale, lequel a été estimé à partir de l’ERFS 2016 sur le champ des familles de cette configuration ayant déclaré un revenu salarial positif pour l’année 2016. Lecture : dans le cas d’un couple monoactif avec deux enfants et un salaire de 2 Smic, l’évolution des dépenses socio-fiscales consacrées aux enfants a entraîné une augmentation du niveau de vie d’environ 150 € par an et par unité de consommation entre 2008 et 2013 et de 660 € par an au total entre 2008 et 2020. Source : calculs M. Pucci (OFCE) pour le secrétariat général du HCFEA. Pour les familles ayant deux jeunes enfants (âgés de 1 et 3 ans), la dépense socio-fiscale par enfant a baissé entre 2008 et 2020, sauf pour celles sans revenu du travail (voir section I.B). Cela se traduit par une baisse du niveau de vie annuel allant jusqu’à 1 500 € par UC pour les parents isolés gagnant un demi Smic, 2 500 € par UC pour les couples monoactifs gagnant entre 0,5 et 1,5 Smic, 2 000 € par UC pour les couples biactifs (avec un mi-temps au Smic) dont le salaire total est de 1,5 Smic et plus de 2 500 € par UC pour ceux gagnant plus de 6 Smic (graphique 8). Pour les couples, l’essentiel de la baisse de niveau de vie est dû aux réformes intervenues entre 2013 et 2020 (de la courbe en pointillés au trait plein).
 
 <!-- p. 260 -->
-<!-- pied-page: 260 -->
 
 #### Graphique 8 : Variation du niveau de vie annuel induite par l’évolution des dépenses socio-fiscales consacrées aux enfants entre 2008 et janvier 2020 selon le salaire total des parents, pour différentes configurations familiales avec 2 jeunes enfants
 
@@ -6787,7 +6475,6 @@ en euros annuels par UC
 Note 1 : les enfants sont âgés de 1 et 3 ans. Ainsi, la configuration de parent isolé compte 1,6 unités de consommation et celles des couples en comptent 2,1. Note 2 : la courbe correspondant à chacun des cas types s’interrompt au niveau du 95e centile des revenus d’activité de cette configuration familiale, lequel a été estimé à partir de l’ERFS 2016 sur le champ des familles de cette configuration ayant déclaré un revenu salarial positif pour l’année 2016. Lecture : dans le cas d’un couple monoactif avec deux enfants âgés de 1 et 3 ans et un salaire de 2 Smic, l’évolution des dépenses socio-fiscales consacrées aux enfants a entraîné une baisse du niveau de vie d’environ 950 € par an et par unité de consommation entre 2008 et 2013 et de 2 500 € par an au total entre 2008 et 2020. Source : calculs M. Pucci (OFCE) pour le secrétariat général du HCFEA. Il est important de rappeler que ces évolutions de niveau de vie des familles correspondent uniquement à celles des dépenses socio-fiscales consacrées aux enfants. Entre 2008 et 2020, d’autres réformes sont intervenues qui ont pu affecter différemment les familles avec enfants et les ménages sans enfant (voir le graphique A2 en annexe 2 qui présente l’effet de l’ensemble des réformes sur le niveau de vie pour différentes configurations familiales).
 
 <!-- p. 261 -->
-<!-- pied-page: 261 -->
 
 ## II. Les effets redistributifs des réformes sociales et fiscales depuis 2008 : une évaluation à l’aide du modèle de microsimulation Ines
 
@@ -6806,7 +6493,6 @@ Définition des familles avec enfants :
 - Les couples avec enfants sont composés de deux adultes vivant en couple, quel que soit le statut marital, qui résident avec leurs enfants dont au moins un est âgé de moins de 25 ans. Cette catégorie de ménage inclut les familles recomposées, ce qui implique que les enfants ne soient pas nécessairement ceux des deux membres du couple.
 
 <!-- p. 262 -->
-<!-- pied-page: 262 -->
 
 Les dispositifs retenus dans cette évaluation sont regroupés en cinq grandes catégories :
 
@@ -6825,7 +6511,6 @@ En 2018, selon les simulations du modèle Ines, les dépenses sociales et fiscal
 [^423]: 423 Voir la liste des réformes en annexe 3. 424 L’écart entre ce montant pour 2018 et le chiffre pour 2017 donné dans la partie I (85,0 Md€) s’explique d’abord part par la différence de champ : les Drom et les ménages non ordinaires ne sont pas inclus dans le modèle Ines. Il s’explique ensuite par la non prise en compte dans le modèle Ines des indemnités journalières maternité et congé de paternité et d’accueil de l’enfant, du supplément familial de traitement, de l’aide sociale à l’enfance, des autres dispositifs d’aide et d’action sociale, des abattements dans le cadre de la taxe d’habitation et des charges de gestion de la branche famille. Il s’explique enfin par la différence de dates.
 
 <!-- p. 263 -->
-<!-- pied-page: 263 -->
 
 #### 1. Impact des mesures nouvelles sur les dépenses socio-fiscales consacrées aux enfants
 
@@ -6842,43 +6527,38 @@ En ce qui concerne les réductions et crédits d’impôt sur le revenu pour cha
 [^425]: 425 Voir l’annexe 5 pour une comparaison entre les évolutions observées des dépenses de la branche famille et les évolutions simulées avec Ines. 426 Ces réformes ne changent pas la situation des ménages sans enfant.
 
 <!-- p. 264 -->
-<!-- pied-page: 264 -->
-
-#### Tableau 1 : Impact des mesures socio-fiscales nouvelles entre 2008 et 2018 et entre 2013 et 2018 sur les dépenses socio-fiscales consacrées aux enfants
 
 <!-- tableau id=p264-t114 pages=264 -->
-Tableau 1 : Impact des mesures socio-fiscales nouvelles entre 2008 et 2018 et entre 2013 et 2018 sur les dépenses socio-fiscales consacrées aux enfants
+- **Titre** : Tableau 1 : Impact des mesures socio-fiscales nouvelles entre 2008 et 2018 et entre 2013 et 2018 sur les dépenses socio-fiscales consacrées aux enfants
 
 |  | Effet sur le montant des dépenses (en millions d'euros) | Effet moyen sur les dépenses par ménage avec enfants (en euros par an) |
 | --- | --- | --- |
 |  | 2008-2018 2013-2018 | 2008-2018 2013-2018 |
 | › Allocations familiales Prestations d’entretien hors AF Complément familial ASF ARS AEEH Bourses du secondaire Prestations d'accueil du jeune enfant AB de la Paje et primes à la naissance et à l'adoption CMG CLCA / Prepare Impôt sur le revenu Suppléments de prestations au titre des enfants Minima sociaux Aides aux actifs à bas salaires Aides au logement | – 1 170 – 990 1 100 810 340 350 290 300 330 10 0 0 150 140 280 – 310 – 360 – 330 730 110 – 100 – 80 – 1 960 – 1 240 2 200 1 690 670 510 1 660 1 220 – 130 – 40 | – 120 – 100 110 80 30 40 30 30 30 0 0 0 10 10 30 – 30 – 40 – 30 70 10 – 10 – 10 – 200 – 130 220 170 70 50 170 120 – 10 0 |
 | › Ensemble | 640 50 | 70 0 |
-<!-- /tableau -->
 
-Champ : France métropolitaine, ménages ordinaires avec enfant(s) dont le revenu disponible est positif ou nul et dont la personne de référence n’est pas étudiante. Note : l’évaluation est faite à population et comportements inchangés. Lecture : les mesures concernant les allocations familiales entre 2008 et 2018 (respectivement entre 2013 et 2018) ont diminué la masse d’AF versée de 1 170 M€ (respectivement 990 M€). Le montant moyen d’AF par an perçu par les ménages avec enfants a diminué de 120 € entre 2008 et 2018 (de 100 € entre 2013 et 2018). Source : Insee, enquête Revenus fiscaux et sociaux 2016 (actualisée 2018) ; Insee-Drees, modèle Ines 2018, calculs P. Madec (OFCE) pour le SG du HCFEA. En quelques années, un double basculement s’est donc produit : au cœur de la politique familiale a eu lieu un transfert des prestations universelles vers des prestations ciblées et sous conditions de ressources ; au sein de l’ensemble des dépenses sociales et fiscales consacrées aux enfants, a eu lieu un transfert des dépenses relevant de la politique familiale (prestations familiales et prise en compte de la charge d’enfants dans le calcul de l’impôt) vers celles à la frontière de la politique sociale et de la politique familiale427 (suppléments liés aux enfants de prestations sociales).
+- **Champ** : France métropolitaine, ménages ordinaires avec enfant(s) dont le revenu disponible est positif ou nul et dont la personne de référence n’est pas étudiante. Note : l’évaluation est faite à population et comportements inchangés. Lecture : les mesures concernant les allocations familiales entre 2008 et 2018 (respectivement entre 2013 et 2018) ont diminué la masse d’AF versée de 1 170 M€ (respectivement 990 M€). Le montant moyen d’AF par an perçu par les ménages avec enfants a diminué de 120 € entre 2008 et 2018 (de 100 € entre 2013 et 2018). Source : Insee, enquête Revenus fiscaux et sociaux 2016 (actualisée 2018) ; Insee-Drees, modèle Ines 2018, calculs P. Madec (OFCE) pour le SG du HCFEA. En quelques années, un double basculement s’est donc produit : au cœur de la politique familiale a eu lieu un transfert des prestations universelles vers des prestations ciblées et sous conditions de ressources ; au sein de l’ensemble des dépenses sociales et fiscales consacrées aux enfants, a eu lieu un transfert des dépenses relevant de la politique familiale (prestations familiales et prise en compte de la charge d’enfants dans le calcul de l’impôt) vers celles à la frontière de la politique sociale et de la politique familiale427 (suppléments liés aux enfants de prestations sociales).
+<!-- /tableau -->
 
 [^427]: 427 À noter qu’à leur création en 1946 les aides au logement étaient partie prenante de la politique familiale et ne s’adressaient qu’aux familles, mais qu’elles sont aujourd’hui financées par l’État dans un ensemble aux visées plus larges.
 
 <!-- p. 265 -->
-<!-- pied-page: 265 -->
 
 #### Tableau 2 : Nombre de ménages gagnants et perdants suite aux réformes socio-fiscales liées aux enfants entre 2008 et 2018 et entre 2013 et 2018
 
 <!-- tableau id=p265-t126 pages=265 -->
-en milliers
+- **Titre** : en milliers
 
 |  | Ménages gagnants | Ménages perdants |
 | --- | --- | --- |
 |  | 2008-2018 2013-2018 | 2008-2018 2013-2018 |
 | › Allocations familiales Prestations d’entretien hors AF Complément familial ASF ARS AEEH Bourses du secondaire Prestations d'accueil du jeune enfant AB de la Paje et primes à la naissance et à l'adoption CMG CLCA / Prepare Impôt sur le revenu Suppléments de prestations au titre des enfants Minima sociaux Aides aux actifs à bas salaires Aides au logement | 540 0 3 000 1 620 400 430 650 650 2 710 90 0 0 900 900 680 630 170 176 560 670 0 0 0 0 1 940 2 030 1 010 1 000 1 250 1 370 100 130 | 1 940 840 50 70 0 0 0 0 0 0 60 10 90 90 1 630 1 620 1 850 1 820 160 20 180 50 1 930 1 650 850 810 20 20 80 360 1 840 1 690 |
 | › Ensemble | 3 860 3 250 | 3 170 2 990 |
+
+- **Champ** : France métropolitaine, ménages ordinaires avec enfant(s) dont le revenu disponible est positif ou nul et dont la personne de référence n’est pas étudiante. Note : l’évaluation est faite à population et comportements inchangés. Lecture : les mesures concernant les allocations familiales entre 2008 et 2018 ont fait 540 000 gagnants et 1,9 millions de perdants. Les mesures concernant les AF entre 2013 et 2018 ont fait 0 gagnant et 840 000 perdants. Source : Insee, enquête Revenus fiscaux et sociaux 2016 (actualisée 2018) ; Insee-Drees, modèle Ines 2018, calculs P. Madec (OFCE) pour le SG du HCFEA.
 <!-- /tableau -->
 
-Champ : France métropolitaine, ménages ordinaires avec enfant(s) dont le revenu disponible est positif ou nul et dont la personne de référence n’est pas étudiante. Note : l’évaluation est faite à population et comportements inchangés. Lecture : les mesures concernant les allocations familiales entre 2008 et 2018 ont fait 540 000 gagnants et 1,9 millions de perdants. Les mesures concernant les AF entre 2013 et 2018 ont fait 0 gagnant et 840 000 perdants. Source : Insee, enquête Revenus fiscaux et sociaux 2016 (actualisée 2018) ; Insee-Drees, modèle Ines 2018, calculs P. Madec (OFCE) pour le SG du HCFEA.
-
 <!-- p. 266 -->
-<!-- pied-page: 266 -->
 
 #### 2. Les gagnants sont les familles monoparentales et les familles avec enfant(s) à niveau de vie modeste
 
@@ -6889,19 +6569,18 @@ La part de bénéficiaires diminue de façon continue quand on progresse dans l�
 #### Tableau 3 : Pourcentage de ménages gagnants et perdants suite aux réformes socio-fiscales liées aux enfants entre 2008 et 2018 et entre 2013 et 2018, par décile de niveau de vie
 
 <!-- tableau id=p266-t348 pages=266 -->
-en %
+- **Titre** : en %
 
 | < D1 D1 à D2 D2 à D3 D3 à D4 D4 à D5 D5 à D6 D6 à D7 D7 à D8 D8 à D9 > D9 | Ménages gagnants › 84 76 76 62 62 45 46 32 34 27 26 24 22 19 14 13 3 8 1 4 | Ménages gagnants › 2008-2018 › 84 76 76 62 62 45 46 32 34 27 26 24 22 19 14 13 3 8 1 4 | Ménages gagnants › 2013-2018 › 84 76 76 62 62 45 46 32 34 27 26 24 22 19 14 13 3 8 1 4 | Ménages perdants › 12 19 16 24 23 28 26 24 28 18 28 18 30 22 32 29 65 59 85 82 | Ménages perdants › 2008-2018 › 12 19 16 24 23 28 26 24 28 18 28 18 30 22 32 29 65 59 85 82 | Ménages perdants › 2013-2018 › 12 19 16 24 23 28 26 24 28 18 28 18 30 22 32 29 65 59 85 82 | Pourcentage de gagnants sur pourcentage de perdants › 2008-2018 2013-2018 › 7,2 4,1 4,7 2,5 2,6 1,6 1,8 1,4 1,2 1,5 0,9 1,3 0,7 0,8 0,4 0,5 0,0 0,1 0,0 0,0 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ensemble |  | 39 | 33 |  | 32 | 30 | 1,2 1,1 |
-<!-- /tableau -->
 
-Champ : France métropolitaine, ménages ordinaires avec enfants dont le revenu disponible est positif ou nul et dont la personne de référence n’est pas étudiante. Note : l’évaluation est faite à population et comportements inchangés. Source : Insee, enquête Revenus fiscaux et sociaux 2016 (actualisée 2018) ; Insee-Drees, modèle Ines 2018, calculs P. Madec (OFCE) pour le SG du HCFEA. A contrario, la part de perdants augmente quand on progresse dans l’échelle des niveaux de vie. Même dans le bas de l’échelle des niveaux de vie, certaines familles avec enfant(s) se retrouvent tout de même perdantes : 12 % des familles en dessous du 1er décile perdent ainsi suite aux réformes depuis 2008 et 19 % suite à celles depuis 2013. Ces perdants s’expliquent principalement par les sous-revalorisations du barème des aides au logement. Cependant c’est à l’autre bout de l’échelle que les perdants sont les plus nombreux : 65 % des familles situées entre les 8e et 9e déciles de niveau de vie perdent aux réformes intervenues depuis 2008 et 85 % des familles appartenant aux 10 % des ménages les plus aisés. Les perdants aisés s’expliquent principalement par l’abaissement du plafond du quotient familial et dans une moindre mesure par la modulation des allocations familiales.
+- **Champ** : France métropolitaine, ménages ordinaires avec enfants dont le revenu disponible est positif ou nul et dont la personne de référence n’est pas étudiante. Note : l’évaluation est faite à population et comportements inchangés. Source : Insee, enquête Revenus fiscaux et sociaux 2016 (actualisée 2018) ; Insee-Drees, modèle Ines 2018, calculs P. Madec (OFCE) pour le SG du HCFEA. A contrario, la part de perdants augmente quand on progresse dans l’échelle des niveaux de vie. Même dans le bas de l’échelle des niveaux de vie, certaines familles avec enfant(s) se retrouvent tout de même perdantes : 12 % des familles en dessous du 1er décile perdent ainsi suite aux réformes depuis 2008 et 19 % suite à celles depuis 2013. Ces perdants s’expliquent principalement par les sous-revalorisations du barème des aides au logement. Cependant c’est à l’autre bout de l’échelle que les perdants sont les plus nombreux : 65 % des familles situées entre les 8e et 9e déciles de niveau de vie perdent aux réformes intervenues depuis 2008 et 85 % des familles appartenant aux 10 % des ménages les plus aisés. Les perdants aisés s’expliquent principalement par l’abaissement du plafond du quotient familial et dans une moindre mesure par la modulation des allocations familiales.
+<!-- /tableau -->
 
 [^428]: 428 Les réformes intervenues depuis 2013 font moins de gagnants (33 %) mais aussi un peu moins de perdants (30 %).
 
 <!-- p. 267 -->
-<!-- pied-page: 267 -->
 
 Si le pourcentage de gagnants aux réformes depuis 2008 n’est supérieur à 50 % que pour les familles appartenant aux 30 % des ménages les plus modestes, le pourcentage de perdants, lui, reste inférieur à un tiers pour les familles appartenant aux 80 % des ménages les plus modestes. Les gagnants sont ainsi plus nombreux que les perdants dans la 1re moitié de l’échelle des niveaux de vie, et inversement dans la 2e moitié. Il y a ainsi 7,2 fois plus de gagnants que de perdants en dessous du 1er décile de niveau de vie.
 
@@ -6912,19 +6591,18 @@ La moitié des couples avec trois enfants ou plus sont gagnants (contre 42 % per
 Les couples avec au plus deux enfants sont plus souvent perdants que gagnants : 29 % des couples avec un enfant sont perdants (contre 21 % gagnants) ; 42 % des couples avec deux enfants sont perdants (contre 28 % gagnants).
 
 <!-- p. 268 -->
-<!-- pied-page: 268 -->
 
 #### Tableau 4 : Pourcentage de ménages gagnants et perdants suite aux réformes socio-fiscales liées aux enfants entre 2008 et 2018 et entre 2013 et 2018, par configuration familiale
 
 <!-- tableau id=p268-t126 pages=268 -->
-en %
+- **Titre** : en %
 
 | Couple avec 1 enfant Couple avec 2 enfants Couple avec 3 enfants ou plus Famille monoparentale avec 1 enfant Famille monoparentale avec 2 enfants ou plus Ménage complexe avec enfants | Ménages gagnants › 21 21 28 21 51 40 61 50 73 63 61 55 | Ménages gagnants › 2008-2018 › 21 21 28 21 51 40 61 50 73 63 61 55 | Ménages gagnants › 2013-2018 › 21 21 28 21 51 40 61 50 73 63 61 55 | Ménages perdants › 29 29 42 36 42 34 16 23 19 20 25 25 | Ménages perdants › 2008-2018 › 29 29 42 36 42 34 16 23 19 20 25 25 | Ménages perdants › 2013-2018 › 29 29 42 36 42 34 16 23 19 20 25 25 | Pourcentage de gagnants sur pourcentage de perdants › 2008-2018 2013-2018 › 0,8 0,7 0,7 0,6 1,2 1,2 3,8 2,1 3,9 3,1 2,4 2,2 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ensemble |  | 39 | 33 |  | 32 | 30 | 1,2 1,1 |
-<!-- /tableau -->
 
-Champ : France métropolitaine, ménages ordinaires avec enfants dont le revenu disponible est positif ou nul et dont la personne de référence n’est pas étudiante. Note : l’évaluation est faite à population et comportements inchangés. Source : Insee, enquête Revenus fiscaux et sociaux 2016 (actualisée 2018) ; Insee-Drees, modèle Ines 2018, calculs P. Madec (OFCE) pour le SG du HCFEA.
+- **Champ** : France métropolitaine, ménages ordinaires avec enfants dont le revenu disponible est positif ou nul et dont la personne de référence n’est pas étudiante. Note : l’évaluation est faite à population et comportements inchangés. Source : Insee, enquête Revenus fiscaux et sociaux 2016 (actualisée 2018) ; Insee-Drees, modèle Ines 2018, calculs P. Madec (OFCE) pour le SG du HCFEA.
+<!-- /tableau -->
 
 #### 3. Effet total des réformes sur le niveau de vie des familles avec enfants
 
@@ -6937,14 +6615,11 @@ Inversement, les familles avec enfant(s) qui connaissent les pertes les plus imp
 [^429]: 429 Les réformes intervenues depuis 2013 n’ont en moyenne pas modifié le niveau de vie des familles avec enfant(s).
 
 <!-- p. 269 -->
-<!-- pied-page: 269 -->
 
 En moyenne430, les familles avec enfant(s) appartenant aux 60 % des ménages les plus modestes ont bénéficié des réformes (et plus particulièrement les plus pauvres situées en dessous du 3e décile de niveau de vie). Les familles appartenant aux 30 % des ménages les plus aisés ont perdu suite aux réformes, en particulier celles situées au-dessus du 8e décile de niveau de vie.
 
-#### Tableau 5 : Variation du niveau de vie pour les ménages gagnants, les perdants et l’ensemble des familles avec enfants du fait des réformes entre 2008 et 2018, par décile de niveau de vie
-
 <!-- tableau id=p269-t181 pages=269 -->
-Tableau 5 : Variation du niveau de vie pour les ménages gagnants, les perdants et l’ensemble des familles avec enfants du fait des réformes entre 2008 et 2018, par décile de niveau de vie
+- **Titre** : Tableau 5 : Variation du niveau de vie pour les ménages gagnants, les perdants et l’ensemble des familles avec enfants du fait des réformes entre 2008 et 2018, par décile de niveau de vie
 
 |  | Variation de niveau de vie pour les gagnants |  | Variation de niveau de vie pour les perdants |  | Variation de niveau de vie pour l’ensemble des familles |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6960,37 +6635,33 @@ Tableau 5 : Variation du niveau de vie pour les ménages gagnants, les perdants 
 | › D8 à D9 | 440 | 1,3 | – 740 | – 2,1 | – 480 | – 1,4 |
 | › > D9 | 350 | 0,6 | – 1 210 | – 2,2 | – 1 020 | – 1,9 |
 | ›› Ensemble | 520 | 3,3 | – 510 | – 1,7 | 30 | 0,1 |
-<!-- /tableau -->
 
-Champ : France métropolitaine, ménages ordinaires avec enfants dont le revenu disponible est positif ou nul et dont la personne de référence n’est pas étudiante. Note : l’évaluation est faite à population et comportements inchangés. Lecture : du fait des réformes des dépenses socio-fiscales consacrées aux enfants entre 2008 et 2018, le niveau de vie annuel des familles avec enfants appartenant aux 10 % des ménages les plus modestes a progressé de 570 € en moyenne, soit + 5,8 %. Source : Insee, enquête Revenus fiscaux et sociaux 2016 (actualisée 2018) ; Insee-Drees, modèle Ines 2018, calculs P. Madec (OFCE) pour le SG du HCFEA. Les familles monoparentales sont celles qui bénéficient le plus des réformes, en particulier celles avec deux enfants ou plus (tableau 6). En moyenne, le niveau de vie des familles monoparentales avec deux enfants ou plus progresse de 2,4 % (+ 400 €) du fait des réformes. Celles qui gagnent aux réformes (près des trois quarts) voient leur niveau de vie augmenter de 4,4 % en moyenne. Celles qui perdent (en nombre limité) voient leur niveau de vie baisser de 1,6 % en moyenne. Les familles monoparentales avec un enfant bénéficient également des réformes, mais dans une moindre mesure (hausse de 1,7 % de leur niveau de vie en moyenne, soit + 310 €). Les familles monoparentales qui gagnent aux réformes bénéficient de la revalorisation des minima sociaux et des réformes des aides aux actifs à bas salaires et, dans une moindre mesure, des revalorisations de l’ASF et du CF majoré et des réformes du CMG. Les familles monoparentales qui perdent aux réformes font partie des ménages aisés, et voient leur impôt sur le revenu augmenter suite à l’abaissement du plafond du quotient familial.
+- **Champ** : France métropolitaine, ménages ordinaires avec enfants dont le revenu disponible est positif ou nul et dont la personne de référence n’est pas étudiante. Note : l’évaluation est faite à population et comportements inchangés. Lecture : du fait des réformes des dépenses socio-fiscales consacrées aux enfants entre 2008 et 2018, le niveau de vie annuel des familles avec enfants appartenant aux 10 % des ménages les plus modestes a progressé de 570 € en moyenne, soit + 5,8 %. Source : Insee, enquête Revenus fiscaux et sociaux 2016 (actualisée 2018) ; Insee-Drees, modèle Ines 2018, calculs P. Madec (OFCE) pour le SG du HCFEA. Les familles monoparentales sont celles qui bénéficient le plus des réformes, en particulier celles avec deux enfants ou plus (tableau 6). En moyenne, le niveau de vie des familles monoparentales avec deux enfants ou plus progresse de 2,4 % (+ 400 €) du fait des réformes. Celles qui gagnent aux réformes (près des trois quarts) voient leur niveau de vie augmenter de 4,4 % en moyenne. Celles qui perdent (en nombre limité) voient leur niveau de vie baisser de 1,6 % en moyenne. Les familles monoparentales avec un enfant bénéficient également des réformes, mais dans une moindre mesure (hausse de 1,7 % de leur niveau de vie en moyenne, soit + 310 €). Les familles monoparentales qui gagnent aux réformes bénéficient de la revalorisation des minima sociaux et des réformes des aides aux actifs à bas salaires et, dans une moindre mesure, des revalorisations de l’ASF et du CF majoré et des réformes du CMG. Les familles monoparentales qui perdent aux réformes font partie des ménages aisés, et voient leur impôt sur le revenu augmenter suite à l’abaissement du plafond du quotient familial.
+<!-- /tableau -->
 
 À l’inverse, les couples avec deux enfants ou plus perdent en moyenne aux réformes. Le niveau de vie moyen des couples avec deux enfants baisse ainsi de 0,4 % suite aux réformes et celui des couples avec trois enfants ou plus de 0,2 %. En moyenne, les perdants perdent en effet beaucoup plus que les gagnants ne gagnent431. Les gagnants font partie des ménages modestes et bénéficient des réformes des aides aux actifs à bas salaires, des réformes du CMG et des revalorisations du CF majoré et de l’ARS. Les perdants font partie des ménages aisés et connaissent une baisse des réductions d’impôts pour charge d’enfants, des allocations familiales et de l’AB de la Paje.
 
 [^430]: 430 En prenant en compte les gagnants, les perdants et les neutres.
 
 <!-- p. 270 -->
-<!-- pied-page: 270 -->
 
 Enfin, pour les couples avec un enfant, les réformes n’ont quasiment pas d’effet sur le niveau de vie moyen (les pertes des perdants compensant en moyenne les gains des gagnants). Les gagnants bénéficient des réformes des aides aux actifs à bas salaires et les perdants voient leur impôt sur le revenu augmenter.
 
-#### Tableau 6 : Variation du niveau de vie pour les ménages gagnants, les perdants et l’ensemble des familles avec enfants du fait des réformes entre 2008 et 2018, par configuration familiale
-
 <!-- tableau id=p270-t261 pages=270 -->
-Tableau 6 : Variation du niveau de vie pour les ménages gagnants, les perdants et l’ensemble des familles avec enfants du fait des réformes entre 2008 et 2018, par configuration familiale
+- **Titre** : Tableau 6 : Variation du niveau de vie pour les ménages gagnants, les perdants et l’ensemble des familles avec enfants du fait des réformes entre 2008 et 2018, par configuration familiale
 
 |  | Variation de niveau de vie pour les gagnants | Variation de niveau de vie pour les perdants | Variation de niveau de vie pour l’ensemble des familles |
 | --- | --- | --- | --- |
 |  | en euros en % | en euros en % | en euros en % |
 | › Couple avec 1 enfant Couple avec 2 enfants Couple avec 3 enfants ou plus Famille monoparentale avec 1 enfant Famille monoparentale avec 2 enfants ou plus Ménage complexe avec enfants | 610 3,4 450 2,6 440 2,9 590 4,0 630 4,4 540 3,2 | – 350 – 1,0 – 560 – 1,7 – 670 – 2,4 – 270 – 1,0 – 360 – 1,6 – 340 – 1,3 | 30 0,1 – 110 – 0,4 – 50 – 0,2 310 1,7 400 2,4 220 1,1 |
 | ›› Ensemble | 520 3,3 | – 510 – -1,7 | 30 0,1 |
-<!-- /tableau -->
 
-Champ : France métropolitaine, ménages ordinaires avec enfants dont le revenu disponible est positif ou nul et dont la personne de référence n’est pas étudiante. Note : l’évaluation est faite à population et comportements inchangés. Lecture : du fait des réformes des dépenses socio-fiscales consacrées aux enfants entre 2008 et 2018, le niveau de vie annuel des couples avec un enfant a progressé de 30 € en moyenne, soit + 0,1 %. Source : Insee, enquête Revenus fiscaux et sociaux 2016 (actualisée 2018) ; Insee-Drees, modèle Ines 2018, calculs P. Madec (OFCE) pour le SG du HCFEA. Les réformes des dépenses socio-fiscales consacrées aux enfants intervenues entre 2008 et 2018 ont dans leur ensemble eu un impact quasi nul sur le niveau de vie moyen des familles avec enfants. Mais elles ont conduit à une redistribution des dépenses entre configurations familiales, des couples avec deux enfants ou plus vers les familles monoparentales, et à une redistribution verticale des familles les plus aisées vers les plus modestes. Elles ont donc eu un fort effet redistributif entre les familles avec enfant(s).
+- **Champ** : France métropolitaine, ménages ordinaires avec enfants dont le revenu disponible est positif ou nul et dont la personne de référence n’est pas étudiante. Note : l’évaluation est faite à population et comportements inchangés. Lecture : du fait des réformes des dépenses socio-fiscales consacrées aux enfants entre 2008 et 2018, le niveau de vie annuel des couples avec un enfant a progressé de 30 € en moyenne, soit + 0,1 %. Source : Insee, enquête Revenus fiscaux et sociaux 2016 (actualisée 2018) ; Insee-Drees, modèle Ines 2018, calculs P. Madec (OFCE) pour le SG du HCFEA. Les réformes des dépenses socio-fiscales consacrées aux enfants intervenues entre 2008 et 2018 ont dans leur ensemble eu un impact quasi nul sur le niveau de vie moyen des familles avec enfants. Mais elles ont conduit à une redistribution des dépenses entre configurations familiales, des couples avec deux enfants ou plus vers les familles monoparentales, et à une redistribution verticale des familles les plus aisées vers les plus modestes. Elles ont donc eu un fort effet redistributif entre les familles avec enfant(s).
+<!-- /tableau -->
 
 [^431]: 431 Pour les couples avec trois enfants ou plus par exemple, la perte moyenne de niveau de vie des perdants est de 670 € et le gain moyen des gagnants de 440 €.
 
 <!-- p. 271 -->
-<!-- pied-page: 271 -->
 
 ### B. ANALYSE PAR GRANDE CATEGORIE DE DISPOSITIFS SOCIO-FISCAUX
 
@@ -7007,7 +6678,6 @@ Les effets sont très différents selon la place dans l’échelle des niveaux d
 [^432]: 432 Dans le détail, 300 000 familles monoparentales avec deux enfants ou plus, 730 000 couples avec deux enfants et 870 000 couples avec trois enfants ou plus sont perdants. 433 31 % appartiennent aux 20 % des ménages les plus modestes (parce que les familles sont davantage représentées dans le bas de l’échelle des niveaux de vie) et 32 % aux 20 % les plus aisés.
 
 <!-- p. 272 -->
-<!-- pied-page: 272 -->
 
 #### Graphique 1 : Décomposition de l’effet des réformes entre 2008 et 2018 sur le niveau de vie des familles avec enfant(s), par configuration familiale
 
@@ -7018,7 +6688,6 @@ b. en pourcentage de niveau de vie
 Champ : France métropolitaine, ménages ordinaires avec enfants dont le revenu disponible est positif ou nul et dont la personne de référence n’est pas étudiante. Lecture : les réformes intervenues entre 2008 et 2018 conduisent à une hausse du niveau de vie annuel moyen des familles monoparentales avec deux enfants ou plus de 400 € (+ 2,4 %). Ce supplément se décompose en un gain de 240 € de prestations d’entretien hors AF, un gain de 220 € de suppléments de prestations sociales au titre des enfants, un gain de 20 € de prestations d’accueil du jeune enfant, une perte de 30 € d’AF et une perte de 40 € liée aux réformes de l’impôt sur le revenu. Source : Insee, enquête Revenus fiscaux et sociaux 2016 (actualisée 2018) ; Insee-Drees, modèle Ines 2018, calculs P. Madec (OFCE) pour le SG du HCFEA.
 
 <!-- p. 273 -->
-<!-- pied-page: 273 -->
 
 #### Graphique 2 : Décomposition de l’effet des réformes entre 2008 et 2018 sur le niveau de vie des familles avec enfant(s), par décile de niveau de vie
 
@@ -7029,7 +6698,6 @@ b. en pourcentage de niveau de vie
 Champ : France métropolitaine, ménages ordinaires avec enfants dont le revenu disponible est positif ou nul et dont la personne de référence n’est pas étudiante. Source : Insee, enquête Revenus fiscaux et sociaux 2016 (actualisée 2018) ; Insee-Drees, modèle Ines 2018, calculs P. Madec (OFCE) pour le SG du HCFEA.
 
 <!-- p. 274 -->
-<!-- pied-page: 274 -->
 
 #### 2. Prestations familiales d’entretien hors AF (ASF, CF, ARS, bourses, AEEH)
 
@@ -7044,7 +6712,6 @@ Les effets des réformes des prestations d’entretien hors AF sont concentrés 
 [^434]: 434 En cause, la revalorisation de 25 % de l’ARS en 2012, dont les effets à la hausse sont un peu compensés par la sous-revalorisation de la Bmaf et des plafonds des prestations sous conditions de ressources en 2012. 435 1,4 millions de familles monoparentales et 749 000 couples avec trois enfants ou plus sont gagnants.
 
 <!-- p. 275 -->
-<!-- pied-page: 275 -->
 
 #### 3. Les prestations consacrées à la petite enfance
 
@@ -7059,7 +6726,6 @@ Les réformes dans leur ensemble font plus de perdants que de gagnants : 676 000
 [^436]: 436 Ce ciblage prend la forme à partir de 2014 d’une modulation du montant de l’AB en fonction des ressources des familles bénéficiaires. Par ailleurs, le montant de l’AB à taux plein lui-même est gelé de 2013 à 2017, puis réduit en 2018 pour être aligné sur celui du complément familial. Enfin, en 2018, les plafonds de ressources pour bénéficier de l’AB et de la prime à la naissance sont alignés à la baisse sur ceux du complément familial. Le montant de la prime à la naissance est cependant revalorisé pour rattraper les quatre années de gel depuis 2014. 437 D’abord, en 2009, la hausse du montant maximal du CMG emploi direct pour les familles dont les ressources ne dépassent pas le 1er seuil ; puis, en 2012 la majoration de 40 % du seuil de ressources du CMG pour les personnes assumant seules la charge d’un ou de plusieurs enfants ; enfin, en 2018, la majoration de 30 % du montant maximal du CMG pour les familles monoparentales en dessous du 1er seuil de ressources. 438 En 2014, est supprimé le double barème du CLCA qui permettait aux familles ne bénéficiant pas de l’AB de percevoir une prestation équivalente aux autres en cas de réduction ou d’interruption d’activité pour garder son ou ses enfants. Par ailleurs, à partir du 1er janvier 2015, le CLCA est remplacé par la Prepare. Si les conditions d’activité antérieures à l’arrivée de l’enfant et les barèmes ne changent pas par rapport au CLCA, la durée de versement de la prestation est en revanche modifiée, à la baisse, en cas de non-partage entre les parents.
 
 <!-- p. 276 -->
-<!-- pied-page: 276 -->
 
 Au final, les réformes des prestations consacrées à la petite enfance mises en œuvre depuis 2008 jouent très peu sur le niveau de vie de l’ensemble des familles avec enfant(s)440. Elles se traduisent par une baisse de niveau de vie de 0,1 % en moyenne. Elles sont légèrement plus favorables pour les familles monoparentales que pour les couples (graphique 1). Elles n’ont pas d’impact sur les plus modestes et les plus aisés, mais améliorent légèrement la situation des familles avec un niveau de vie intermédiaire (entre les 3e et 6e déciles, graphique 2). Les réformes du CMG expliquent ce gain.
 
@@ -7076,7 +6742,6 @@ Les dépenses pour ces prestations (CLCA, Prepare) ont suivi la même trajectoir
 [^439]: 439 Les quelques gagnants proviennent de la revalorisation de la prime à la naissance en 2018. Les perdants à la réforme de l’AB sont d’une part des familles concernées par la baisse en euros constants du montant, et d’autres part les familles que la mise en place de la modulation a exclu du montant maximal et celles que les sous-revalorisations des plafonds de ressources ont exclu du bénéfice de la prestation. 440 Y compris les familles dont tous les enfants ont plus de 3 ans. 441 Source : HCFEA, 2019, Voies de réformes des congés parentaux dans une stratégie globale d’accueil de la petite enfance, rapport adopté par le Conseil de la famille le 13 février 2019.
 
 <!-- p. 277 -->
-<!-- pied-page: 277 -->
 
 #### Graphique : Évolutions du nombre de bénéficiaires de congés parentaux et du montant de dépenses en euros constants entre 2008 et 2019
 
@@ -7095,7 +6760,6 @@ En moyenne, les réformes de l’IR intervenues entre 2008 et 2018 réduisent le
 [^442]: 442 En effet, 549 000 couples avec un enfant, 879 000 avec deux enfants et 266 000 avec trois enfants ou plus sont perdants. 95 800 familles monoparentales avec un enfant et 108 200 avec deux enfants ou plus sont également négativement impactées.
 
 <!-- p. 278 -->
-<!-- pied-page: 278 -->
 
 Les effets des réformes de l’IR sont très concentrés dans le haut de l’échelle des niveaux de vie (graphique 2). Les familles avec enfant(s) appartenant aux 50 % des ménages les plus modestes ne sont pas impactées. En revanche, la baisse de niveau de vie annuel atteint en moyenne 60 € (– 0,2 %) pour les familles situées entre les 7e et 8e déciles de niveau de vie, 310 € (– 0,9 %) pour celles situées entre les 8e et 9e déciles et jusqu’à 670 € (– 1,2 %) pour celles au-dessus du 9e décile. La nette hausse de l’impôt sur le revenu suite aux réformes est donc concentrée sur les familles appartenant aux 20 % des ménages les plus aisés, ce qui contribue à la réduction des inégalités de niveaux de vie entre familles avec enfant(s).
 
@@ -7112,7 +6776,6 @@ Les mesures concernant les aides au logement se sont traduites par une baisse de
 [^443]: 443 La baisse du montant d’AL atteint 50 € par an pour les familles avec enfant(s) appartenant aux 10 % les plus modestes et 35 € pour celles situées entre les 1er et 3e déciles de niveau de vie ; environ 40 € pour les familles monoparentales.
 
 <!-- p. 279 -->
-<!-- pied-page: 279 -->
 
 Enfin, les réformes des aides aux actifs à bas salaires se sont traduites par une forte hausse de 1 660 M€ des suppléments au titre des enfants. En 2008, le seul dispositif de soutien aux actifs à bas salaires est la PPE, dont le caractère familialisé est très peu prononcé445. La création du RSA activité en 2009 change la donne car ce dispositif tient mieux compte de la situation familiale et en particulier de l’existence d’enfants. La création de la prime d’activité en 2016 (en remplacement de la PPE et du RSA activité), puis la modification de son barème en octobre 2018446, renforcent encore le caractère familialisé des aides aux actifs à bas salaires. Ces réformes entre 2008 et 2018 font 1,3 millions de ménages gagnants. Ces gagnants sont pour 36 % des familles monoparentales447 et sont concentrés parmi les 40 % de ménages les plus modestes. Les réformes des aides aux actifs à bas salaires depuis 2008 se traduisent par une hausse de 0,4 % du niveau de vie des familles avec enfants.
 
@@ -7125,7 +6788,6 @@ Les effets des réformes des prestations sociales sont concentrés sur les famil
 [^444]: 444 Les réformes des minima sociaux augmentent les dépenses consacrées aux enfants en moyenne de 110 € par an pour les familles monoparentales avec un enfant, de 270 € pour les familles monoparentales avec deux enfants ou plus, et de 70 € pour les couples avec trois enfants ou plus. 445 Il est prévu un supplément de 36 € de PPE par enfant à charge. 446 Revalorisation de 20 € du montant forfaitaire et baisse de la « pente » d’un point de pourcentage. 447 Les réformes des aides aux actifs à bas salaire augmentent les dépenses consacrées aux enfants en moyenne de 270 € par an pour les familles monoparentales avec un enfant, de 190 € pour les familles monoparentales avec deux enfants ou plus, et de 270 € pour les couples avec trois enfants ou plus.
 
 <!-- p. 280 -->
-<!-- pied-page: 280 -->
 
 ## Conclusion
 
@@ -7142,12 +6804,10 @@ Cet exercice met en évidence les résultats suivants :
 -les réformes des prestations familiales mises en œuvre depuis 2008 avaient pour objectif affiché d’améliorer la situation financière des familles les plus modestes sans peser pour autant sur l’équilibre de la branche famille. Elles se sont de fait traduites par un transfert des prestations d’entretien universelles vers des prestations d’entretien ciblées et majoritairement sous conditions de ressources. Elles ont amélioré la situation des familles monoparentales et des familles les plus modestes, mais ont dégradé la situation des familles appartenant aux 20 % des ménages les plus aisés ; - les réformes de l’IR (pour l’essentiel les baisses du plafond du quotient familial en 2013 et 2014) ont conduit à une nette hausse du montant d’IR acquitté par les familles appartenant aux 20 % des ménages les plus aisés. Les réformes des suppléments enfant des prestations sociales se sont, elles, traduites par une forte hausse des dépenses consacrées aux enfants et ne font quasiment que des gagnants, situés dans la 1re moitié de l’échelle des niveaux de vie. Les familles appartenant aux 20 % des ménages les plus modestes et les familles monoparentales en particulier en ressortent gagnantes ; - en quelques années, un double basculement s’est produit : - au cœur de la politique familiale a eu lieu un transfert des prestations d’entretien universelles vers des prestations d’entretien ciblées et majoritairement sous conditions de ressources, - au sein de l’ensemble des dépenses sociales et fiscales consacrées aux enfants, s’est produit un transfert des dépenses relevant de la politique familiale (prestations familiales et prise en compte des enfants dans le calcul de l’impôt) vers celles à la frontière de la politique sociale et de la politique familiale (suppléments liés aux enfants de prestations sociales) ; - prises dans leur ensemble, les réformes des dépenses consacrées aux enfants intervenues entre 2008 et 2018 (ou entre 2013 et 2018) n’ont pas modifié le niveau de vie moyen des familles avec enfant(s). Mais cette stabilité d’ensemble masque de fortes variations à la hausse pour certaines familles et à la baisse pour d’autres, les pertes importantes des perdants compensant au total les gains élevés des gagnants ; - les réformes ont conduit à une redistribution des dépenses entre configurations familiales, des couples avec deux enfants ou plus vers les familles monoparentales. 42 % des couples avec deux enfants ou plus se retrouvent ainsi perdants suite aux réformes intervenues entre 2008 et 2018, alors que 73 % des familles monoparentales avec deux enfants ou plus sont gagnantes ; - les réformes ont également conduit à une redistribution verticale des familles les plus aisées vers les plus modestes. Les familles appartenant aux 30 % des ménages les plus aisés ont en moyenne perdu suite aux réformes, en particulier celles situées au-dessus du 8e décile de niveau de vie. Les familles avec enfant(s) appartenant aux 60 % des ménages les plus modestes ont en moyenne bénéficié des réformes (et plus particulièrement les plus pauvres situées en dessous du 3e décile de niveau de vie). Mais les réformes ont aussi fait des perdants parmi les plus modestes : 20 % des familles en dessous du 1er décile de niveau de vie ont ainsi perdu suite aux réformes intervenues depuis 2013.
 
 <!-- p. 281 -->
-<!-- pied-page: 281 -->
 
 L’analyse menée ici concerne uniquement les dépenses sociales et fiscales consacrées aux enfants à charge au titre de la politique familiale. Pour les ménages sans enfant, les réformes de ces dépenses n’ont, par définition, eu aucun impact. Cependant, depuis 2008, beaucoup d’autres réformes, non liées aux enfants, sont intervenues, qui ont pu affecter différemment les familles avec enfant(s) et les ménages sans enfant à charge (annexe 1).
 
 <!-- p. 282 -->
-<!-- pied-page: 282 -->
 
 ## Annexe 1 – Les effets combinés de l’évolution du marché du travail et des modifications de la législation socio-fiscale sur le niveau de vie des familles entre 2008 et 2018
 
@@ -7162,19 +6822,17 @@ Ces effets négatifs ont été plus que compensés pour les familles monoparenta
 [^448]: 448 Madec P., Sampognaro R., 2020, « Evolution du niveau de vie des ménages selon leur nombre d’enfants entre 2008 et 2018 : impact des évolutions du marché du travail et de la législation socio-fiscale », Enquête thématique, note de synthèse, n° 2, Unaf et OFCE, juillet. 449 Madec P., Malliet P., Plane M., Sampognaro R., Timbeau X., 2018, « Les réformes sociales et fiscales ont pesé sur le revenu des ménages mais ont renforcé le rôle d’amortisseur social du système redistributif », France, portrait social, coll. « Insee Références », édition 2018, Insee.
 
 <!-- p. 283 -->
-<!-- pied-page: 283 -->
 
 Au total, les évolutions du marché du travail et de la législation socio-fiscale entre 2008 et 2018 ont eu des effets opposés selon les configurations familiales. Les couples avec enfant(s) ont vu leur niveau de vie moyen augmenter sur la période grâce à un surcroît d’activité alors que les familles monoparentales ont vu leur niveau de vie moyen augmenter sur la même période grâce à la hausse des transferts socio-fiscaux en leur faveur qui a plus que compensé l’impact fortement négatif de « l’effet activité ». Les personnes seules et les couples sans enfant ont vu leur niveau de vie moyen diminuer. Si les personnes seules ont pâti de l’effet activité, les couples sans enfant ont, eux, bénéficié de cet effet sans pour autant que cela compense la baisse subie des transferts socio-fiscaux.
 
 <!-- p. 284 -->
-<!-- pied-page: 284 -->
 
 ## Annexe 2 – Données complémentaires pour les simulations sur cas-types
 
 #### Tableau A1 : Statut d’activité des parents en fonction du nombre d’enfants en 2016
 
 <!-- tableau id=p284-t178 pages=284 -->
-en %
+- **Titre** : en %
 
 |  | Aucun salarié | Un salarié | Deux salariés | Ensemble |
 | --- | --- | --- | --- | --- |
@@ -7188,17 +6846,16 @@ en %
 | Familles avec deux enfants âgés de 1 et 3 ans |  |  |  |  |
 | Couples | 5 | 24 | 71 | 100 |
 | Parents isolés | 30 | 70 |  | 100 |
+
+- **Champ** : France métropolitaine, ménages vivant dans un logement ordinaire ayant soit un à trois enfants de 3 ans ou plus, soit deux enfants âgés de moins de 3 ans. Lecture : en 2016, parmi les couples ayant deux enfants âgés de 3 ans ou plus, 4 % n’ont déclaré aucun revenu salarial (sans emploi ou indépendants), 17 % ont déclaré un seul salaire (couples salariés monoactifs) et 79 % ont déclaré deux salaires (couples salariés biactifs). Source : ERFS 2016, calculs M. Pucci (OFCE) pour le secrétariat général du HCFEA.
 <!-- /tableau -->
 
-Champ : France métropolitaine, ménages vivant dans un logement ordinaire ayant soit un à trois enfants de 3 ans ou plus, soit deux enfants âgés de moins de 3 ans. Lecture : en 2016, parmi les couples ayant deux enfants âgés de 3 ans ou plus, 4 % n’ont déclaré aucun revenu salarial (sans emploi ou indépendants), 17 % ont déclaré un seul salaire (couples salariés monoactifs) et 79 % ont déclaré deux salaires (couples salariés biactifs). Source : ERFS 2016, calculs M. Pucci (OFCE) pour le secrétariat général du HCFEA.
-
 <!-- p. 285 -->
-<!-- pied-page: 285 -->
 
 #### Tableau A2 : Répartition des revenus salariaux totaux (en part de Smic) selon la configuration familiale et le nombre d’enfants
 
 <!-- tableau id=p285-t126 pages=285 -->
-en %
+- **Titre** : en %
 
 |  | D1 | Médiane | D9 | C95 |
 | --- | --- | --- | --- | --- |
@@ -7216,12 +6873,11 @@ en %
 | Couples monoactifs | 26 | 141 | 290 | ns |
 | Couples biactifs | 160 | 301 | 542 | ns |
 | Parents isolés | 4 | 65 | 162 | ns |
+
+- **Champ** : France métropolitaine, ménages ayant déclaré un revenu salarial positif en 2016, vivant dans un logement ordinaire et ayant soit un à trois enfants de 3 ans ou plus, soit deux enfants dont un de moins de 3 ans. Note : les quantiles de salaire total ont été estimés à partir de l’ERFS 2016 sur le champ des familles avec un salaire total positif. Les estimations sont faites séparément pour les familles monoparentales, pour les couples monoactifs et pour les couples biactifs selon le nombre d’enfants à charge. Lecture : en 2016, parmi les couples ayant deux enfants âgés de 3 ans ou plus qui ont perçu un seul salaire au cours de l’année (couples monoactifs), 10 % ont perçu moins de 50 % du Smic (D1), la moitié ont touché plus de 161 % du Smic (médiane), 10 % ont touché plus de 395 % du Smic (D9) et 5 % ont touché plus de 530 % du Smic (C95). Source : ERFS 2016, calculs M. Pucci (OFCE) pour le secrétariat général du HCFEA.
 <!-- /tableau -->
 
-Champ : France métropolitaine, ménages ayant déclaré un revenu salarial positif en 2016, vivant dans un logement ordinaire et ayant soit un à trois enfants de 3 ans ou plus, soit deux enfants dont un de moins de 3 ans. Note : les quantiles de salaire total ont été estimés à partir de l’ERFS 2016 sur le champ des familles avec un salaire total positif. Les estimations sont faites séparément pour les familles monoparentales, pour les couples monoactifs et pour les couples biactifs selon le nombre d’enfants à charge. Lecture : en 2016, parmi les couples ayant deux enfants âgés de 3 ans ou plus qui ont perçu un seul salaire au cours de l’année (couples monoactifs), 10 % ont perçu moins de 50 % du Smic (D1), la moitié ont touché plus de 161 % du Smic (médiane), 10 % ont touché plus de 395 % du Smic (D9) et 5 % ont touché plus de 530 % du Smic (C95). Source : ERFS 2016, calculs M. Pucci (OFCE) pour le secrétariat général du HCFEA.
-
 <!-- p. 286 -->
-<!-- pied-page: 286 -->
 
 #### Graphique A1 : Montant par enfant des suppléments de prime d’activité selon le salaire total des parents (en part de Smic) pour différentes configurations familiales sans jeunes enfants en janvier 2020
 
@@ -7230,7 +6886,6 @@ en euros
 Note : lorsqu’il y a un enfant, il est supposé âgé de 14 ans ; lorsqu’il y a deux enfants, ils sont supposés être âgés de 10 et 14 ans ; lorsqu’il y a trois enfants, ils sont supposés être âgés de 8, 10 et 14 ans. Le salaire total est exprimé en part de Smic. Lecture : dans le cas d’un couple salarié monoactif avec deux enfants et un salaire de 2 Smic, le supplément enfant de la prime d’activité s’élève à environ 100 € par enfant, soit au total 200 €. Source : calculs M. Pucci (OFCE) pour le secrétariat général du HCFEA.
 
 <!-- p. 287 -->
-<!-- pied-page: 287 -->
 
 #### Graphique A2 : Variation du niveau de vie induite par l’ensemble des réformes socio-fiscales intervenues entre 2008 et janvier 2020 selon le salaire total des parents, pour différentes configurations familiales – analyse sur cas types
 
@@ -7239,7 +6894,6 @@ en euros annuels par UC
 Note 1 : dans les configurations sans jeune enfant, lorsqu’il y a un enfant, il est supposé âgé de 14 ans ; lorsqu’il y a deux enfants, ils sont supposés être âgés de 10 et 14 ans ; lorsqu’il y a trois enfants, ils sont supposés être âgés de 8, 10 et 14 ans. Dans les configurations avec deux jeunes enfants, ceux-ci sont âgés de 1 et 3 ans. Le revenu d’activité total du ménage est exprimé en part de Smic. Note 2 : la courbe correspondant à chacun des cas types avec enfant s’interrompt au niveau du 95e centile des revenus d’activité de cette configuration familiale, lequel a été estimé à partir de l’ERFS 2016 sur le champ des familles de cette configuration ayant déclaré un revenu salarial positif pour l’année 2016. Lecture : dans le cas d’un couple monoactif avec deux enfants et un salaire de 2 Smic, les réformes socio-fiscales dans leur ensemble se sont traduites par une augmentation du niveau de vie annuel de 1 020 € par unité de consommation entre 2008 et 2020. Source : calculs M. Pucci (OFCE) pour le secrétariat général du HCFEA. Entre 2008 et 2020, le niveau de vie des familles pour un salaire en part de smic donné a été affecté par les hausses du Smic en euros constants (+ 4,2 % entre 2008 et 2013 et + 7,7 % au total entre 2008 et 2020) et par les réformes socio-fiscales autres que celles concernant les enfants. Ainsi, on peut constater, sur la base de cas types, que les réformes socio-fiscales intervenues entre 2008 et 2020 se sont traduites dans leur ensemble par une hausse du niveau de vie pour les familles dont le salaire total est inférieur à 2,5 Smic, à l’exception des couples monoactifs avec deux jeunes enfants (entre 0,5 et 1 Smic) ou des couples biactifs avec trois enfants (entre 1 et 1,5 Smic).
 
 <!-- p. 288 -->
-<!-- pied-page: 288 -->
 
 ## Annexe 3 – Liste des réformes entre 2008 et 2020
 
@@ -7260,7 +6914,6 @@ Note 1 : dans les configurations sans jeune enfant, lorsqu’il y a un enfant, i
 -abaissement du plafond du quotient familial de 2 336 à 2 000 € en 2013 ; - abaissement du plafond du quotient familial de 2 000 à 1 500 € en 2014 ; - non revalorisation de 2008 à 2018 du montant de la réduction d’impôt pour frais de scolarité ;
 
 <!-- p. 289 -->
-<!-- pied-page: 289 -->
 
 -non revalorisation de 2008 à 2018 des plafonds des crédits d’impôts pour frais de garde d’enfants de moins de 6 ans et pour l’emploi de services à domicile.
 
@@ -7269,14 +6922,11 @@ Note 1 : dans les configurations sans jeune enfant, lorsqu’il y a un enfant, i
 -création du RSA activité en remplacement du RMI et de l’API en juin 2009 ; - augmentation de 25 % de l’AAH entre 2008 et 2012 ; - sous-revalorisation des AL en 2012 ; - augmentation de 10 % du montant forfaitaire du RSA dans le cadre du plan pluriannuel de lutte contre la pauvreté de 2013 à 2017 ; - création de la prime d’activité en remplacement du RSA activité et de la prime pour l’emploi en janvier 2016 ; - alignement du mode de calcul du RSA sur celui de la prime d’activité en janvier 2017 : les droits sont désormais calculés une fois par trimestre, le montant total trimestriel étant divisé par trois et versé pendant trois mois consécutifs. - réduction des aides au logement et du seuil de versement de 5 € en octobre 2017 ; - gel du barème des AL en janvier 2018 ; - revalorisation exceptionnelle de l’AAH et baisse du plafond de ressources pour les couples en avril 2018 ; - revalorisation de 20 € du montant forfaitaire de la prime d’activité et baisse de la pente d’un point de pourcentage en octobre 2018 ; - revalorisation du bonus individuel de la prime d’activité en janvier 2019.
 
 <!-- p. 290 -->
-<!-- pied-page: 290 -->
 
 ## Annexe 4 – Données complémentaires pour les simulations avec le modèle Ines
 
-#### Tableau A3 : Montant des dépenses socio-fiscales consacrées aux enfants et nombre de ménages bénéficiaires en 2018 simulés avec Ines
-
 <!-- tableau id=p290-t175 pages=290 -->
-Tableau A3 : Montant des dépenses socio-fiscales consacrées aux enfants et nombre de ménages bénéficiaires en 2018 simulés avec Ines
+- **Titre** : Tableau A3 : Montant des dépenses socio-fiscales consacrées aux enfants et nombre de ménages bénéficiaires en 2018 simulés avec Ines
 
 |  | Montant des dépenses (en millions d'euros) | Nombre de ménages bénéficiaires (en milliers) | Dépenses moyennes par ménage bénéficiaire (en euros) |
 | --- | --- | --- | --- |
@@ -7297,17 +6947,16 @@ Tableau A3 : Montant des dépenses socio-fiscales consacrées aux enfants et nom
 | Aides aux actifs à bas salaires | 1 860 | 1 270 | 1 470 |
 | Aides au logement | 2 900 | 2 200 | 1 320 |
 | Ensemble | 48 740 |  |  |
+
+- **Champ** : France métropolitaine, ménages ordinaires avec enfants dont le revenu disponible est positif ou nul et dont la personne de référence n’est pas étudiante. Source : Insee, enquête Revenus fiscaux et sociaux 2016 (actualisée 2018) ; Insee-Drees, modèle Ines 2018, calculs P. Madec (OFCE) pour le SG du HCFEA.
 <!-- /tableau -->
 
-Champ : France métropolitaine, ménages ordinaires avec enfants dont le revenu disponible est positif ou nul et dont la personne de référence n’est pas étudiante. Source : Insee, enquête Revenus fiscaux et sociaux 2016 (actualisée 2018) ; Insee-Drees, modèle Ines 2018, calculs P. Madec (OFCE) pour le SG du HCFEA.
-
 <!-- p. 291 -->
-<!-- pied-page: 291 -->
 
 #### Tableau A4 : Répartition des ménages par décile de niveau de vie, selon la configuration familiale
 
 <!-- tableau id=p291-t122 pages=291 -->
-en %
+- **Titre** : en %
 
 |  | <D1 | D1 à D2 | D2 à D3 | D3 à D4 | D4 à D5 | D5 à D6 | D6 à D7 | D7 à D8 | D8 à D9 | >D9 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7320,12 +6969,11 @@ en %
 | Couples avec 3 enfants ou plus | 17,6 | 15,2 | 11,1 | 10,0 | 10,3 | 8,6 | 8,0 | 6,4 | 6,2 | 6,6 | 100 |
 | Ménages complexes sans enfant | 8,6 | 8,4 | 9,0 | 9,4 | 12,0 | 13,5 | 12,0 | 10,5 | 9,6 | 6,9 | 100 |
 | Ménages complexes avec enfants | 17,3 | 14,4 | 12,0 | 11,4 | 8,9 | 9,7 | 9,6 | 7,7 | 5,2 | 3,7 | 100 |
+
+- **Champ** : France métropolitaine, ménages ordinaires dont le revenu disponible est positif ou nul et dont la personne de référence n’est pas étudiante. Lecture : 30,1 % des familles monoparentales avec deux enfants ou plus font partie des 10 % des ménages les plus modestes. Source : Insee, enquête Revenus fiscaux et sociaux 2016 (actualisée 2018) ; Insee-Drees, modèle Ines 2018, calculs P. Madec (OFCE) pour le SG du HCFEA.
 <!-- /tableau -->
 
-Champ : France métropolitaine, ménages ordinaires dont le revenu disponible est positif ou nul et dont la personne de référence n’est pas étudiante. Lecture : 30,1 % des familles monoparentales avec deux enfants ou plus font partie des 10 % des ménages les plus modestes. Source : Insee, enquête Revenus fiscaux et sociaux 2016 (actualisée 2018) ; Insee-Drees, modèle Ines 2018, calculs P. Madec (OFCE) pour le SG du HCFEA.
-
 <!-- p. 292 -->
-<!-- pied-page: 292 -->
 
 ## Annexe 5 – Comparaison entre les évolutions observées des dépenses de la branche famille et les évolutions simulées avec Ines
 
@@ -7346,12 +6994,11 @@ Si on se restreint à la période 2013 – 2018, le montant observé des prestat
 Concernant les aides à l’accueil du jeune enfant, les effets « démographie » et « changements de comportements de recours » sont beaucoup plus importants. Entre 2008 et 2018, ces effets font nettement plus que compenser la légère hausse du montant d’aides simulée à comportement de recours et population inchangés. Entre 2013 et 2018, ces effets amplifient fortement la baisse du montant d’aides simulée à comportement de recours et population inchangés (le montant observé des aides à l’accueil du jeune enfant baisse de 15,7 %, alors que le montant simulé à population et comportement inchangés baisse de 1,9 %).
 
 <!-- p. 293 -->
-<!-- pied-page: 293 -->
 
 En effet, le nombre de familles éligibles aux aides diminue en raison de la baisse de la natalité (environ 70 000 naissances de moins en 2018 qu’en 2008). Pour l’AB, le nombre de familles éligibles diminue aussi en raison du gel des plafonds de ressources entre 2014 et 2017 et de la baisse des plafonds intervenue en 2018. Pour le CLCA/Prepare, le nombre de familles recourantes a très fortement baissé également suite au remplacement du CLCA par la Prepare (– 56,2 %). Alors que la simulation à comportement et population inchangés donne une baisse de 7,9 % entre 2008 et 2018, la baisse réellement observée est de 60,7 %. À l’inverse, même si le nombre de familles avec enfants de moins de 3 ans évolue à la baisse entre 2008 et 2018, le nombre de bénéficiaires du CMG a progressé, avec un recours un peu plus important en 2018 qu’en 2008. Alors que le montant simulé de CMG à comportement et population inchangés augmente de 14,3 % entre 2008 et 2018, la hausse réellement observée est de 29,8 %. Tableau A5 : Evolutions observées des montants de prestations familiales et du nombre de bénéficiaires entre 2008 et 2018 et évolution simulée du montant de prestations familiales pour la population de 2018 à comportement inchangé (effet mesures nouvelles)
 
 <!-- tableau id=p293-t350 pages=293 -->
-en %
+- **Titre** : en %
 
 |  | Évolution observée du montant entre 2008-2018 en France entière (euros constants) | Évolution du nombre de bénéficiaires entre 2008-2018 en France entière | Évolution simulée du montant sur la population 2018 en France métropolitaine à comportements inchangés (euros constants) |
 | --- | --- | --- | --- |
@@ -7366,17 +7013,16 @@ en %
 | CMG (hors structure) | 29,8 | 5,7 | 14,3 |
 | CLCA/Prepare | – 60,7 | – 56,2 | – 7,9 |
 | Total | – 1,4 |  | 0,2 |
+
+- **Source** : Cnaf ; Insee, enquête Revenus fiscaux et sociaux 2016 (actualisée 2018) ; Insee-Drees, modèle Ines 2018, calculs P. Madec (OFCE) pour le SG du HCFEA.
 <!-- /tableau -->
 
-Sources : Cnaf ; Insee, enquête Revenus fiscaux et sociaux 2016 (actualisée 2018) ; Insee-Drees, modèle Ines 2018, calculs P. Madec (OFCE) pour le SG du HCFEA.
-
 <!-- p. 294 -->
-<!-- pied-page: 294 -->
 
 #### Tableau A6 : Évolutions observées des montants de prestations familiales et du nombre de bénéficiaires entre 2013 et 2018 et évolution simulée du montant de prestations familiales pour la population de 2018 à comportement inchangé (effet mesures nouvelles)
 
 <!-- tableau id=p294-t139 pages=294 -->
-en %
+- **Titre** : en %
 
 |  | Évolution observée du montant entre 2013-2018 en France entière (euros constants) | Évolution du nombre de bénéficiaires entre 2013-2018 en France entière | Évolution simulée du montant sur la population 2018 en France métropolitaine à comportements inchangés (euros constants) |
 | --- | --- | --- | --- |
@@ -7391,9 +7037,9 @@ en %
 | CMG (hors structure) | 0,7 | – 8,6 | 1,9 |
 | CLCA / Prepare | – 53,3 | – 49,8 | – 6,9 |
 | Total | – 4,9 |  | – 2,2 |
-<!-- /tableau -->
 
-Sources : Cnaf ; Insee, enquête Revenus fiscaux et sociaux 2016 (actualisée 2018) ; Insee-Drees, modèle Ines 2018, calculs P. Madec (OFCE) pour le SG du HCFEA.fiscaux.
+- **Source** : Cnaf ; Insee, enquête Revenus fiscaux et sociaux 2016 (actualisée 2018) ; Insee-Drees, modèle Ines 2018, calculs P. Madec (OFCE) pour le SG du HCFEA.fiscaux.
+<!-- /tableau -->
 
 <!-- p. 295 -->
 

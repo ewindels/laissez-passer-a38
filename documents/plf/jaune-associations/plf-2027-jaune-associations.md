@@ -142,10 +142,8 @@ Les résultats présentés ici s’appuient sur les données de l’année 2025 
 
 En 2025, 132 660 versements ont été opérés par l’État à destination des associations, et constituent le périmètre des versements décrit plus haut, qu’il s’agisse de subventions ou d’autres crédits, dont notamment les prestations de service. Au total, les versements représentent 10,5 milliards d’euros, soit une moyenne de 79 182 € par versement d’un programme budgétaire au siège d’une association ou à un de ses établissements. Le montant médian est, quant à lui, égal à 4 505 euros (pour la moitié des versements, le montant est inférieur ou égal à 4 505 euros).
 
-#### Répartition des versements des programmes aux sièges des associations ou à leurs établissements par type de flux financier
-
 <!-- tableau id=p009-t429 pages=9 -->
-Répartition des versements des programmes aux sièges des associations ou à leurs établissements par type de flux financier
+- **Titre** : Répartition des versements des programmes aux sièges des associations ou à leurs établissements par type de flux financier
 
 | Type de flux financier | Nombre de versements | Répartition en % | Montant en M€ | Montant en % du total | Montant moyen en € |
 | --- | --- | --- | --- | --- | --- |
@@ -153,14 +151,12 @@ Répartition des versements des programmes aux sièges des associations ou à le
 | Prestations de service | 32 074 | 24,2 | 701 | 6,7 | 21 852 |
 | Autres flux | 5 778 | 4,4 | 857 | 8,2 | 148 297 |
 | Total | 132 660 | 100 | 10 504 | 100 | 79 182 |
+
+- **Source** : versements de l’État alloués aux associations sur l’année 2025 ; direction du Budget 71,5 % des versements aux associations au niveau des programmes sont des subventions et leur montant représente 85,2 % des montants versés, soit 8,9 milliards d’euros. Les prestations de services s’élèvent à 701 millions d’euros, soit 6,7 % du total des montants versés mais correspondent à 24,2 % des versements. Le montant moyen des prestations de service par association est de 21 852 euros.
 <!-- /tableau -->
 
-Source : versements de l’État alloués aux associations sur l’année 2025 ; direction du Budget 71,5 % des versements aux associations au niveau des programmes sont des subventions et leur montant représente 85,2 % des montants versés, soit 8,9 milliards d’euros. Les prestations de services s’élèvent à 701 millions d’euros, soit 6,7 % du total des montants versés mais correspondent à 24,2 % des versements. Le montant moyen des prestations de service par association est de 21 852 euros.
-
-#### Répartition des versements des programmes aux sièges des associations ou à leurs établissements par tranche de montant versé
-
 <!-- tableau id=p009-t666 pages=9-10 -->
-Répartition des versements des programmes aux sièges des associations ou à leurs établissements par tranche de montant versé
+- **Titre** : Répartition des versements des programmes aux sièges des associations ou à leurs établissements par tranche de montant versé
 
 | Montant versé | Nombre de versements › Ensemble | Nombre de versements › Subvention s | Part des versements en % › Ensemble | En % cumulé › Ensemble | Montant en M€ › Ensemble | Montant en M€ › Subvention s | Part du montant en % › Ensemble | Montant moyen en k€ › Ensemble | Montant moyen en k€ › Subvention s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -190,10 +186,8 @@ Source : versements de l’État alloués aux associations sur l’année 2025 ;
 <!-- p. 11 -->
 <!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 11 -->
 
-#### Répartition des montants versés par politique publique
-
 <!-- tableau id=p011-t366 pages=11-12 -->
-Répartition des montants versés par politique publique
+- **Titre** : Répartition des montants versés par politique publique
 
 | Domaine | Montant en M€ › Ensemble | Montant en M€ › Subventions | Part du montant en % › Ensemble | Nombre de versements › Ensemble | Nombre de versements › Subventions | Part des versements en % › Ensemble | Montant moyen en k€ › Ensemble | Montant moyen en k€ › Subventions |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -320,7 +314,9 @@ Enfin, 18 associations sont soutenues au titre de la Recherche et du Développem
 
 Les dépenses fiscales relatives aux associations sont celles qui peuvent concerner une association soit comme bénéficiaire de la mesure, soit comme tierce partie pour laquelle le bénéficiaire de la mesure peut bénéficier de la dépense fiscale quand il lui verse des fonds. Les associations ne sont pas forcément exclusivement concernées par les dépenses fiscales de cette liste. Les informations sont extraites de l’annexe « Évaluation des voies et moyens » (tome 2).
 
-<!-- tableau id=p018-t284 pages=18-21 unite="(en millions d'euros)" -->
+<!-- tableau id=p018-t284 pages=18-21 -->
+- **Unité** : (en millions d'euros)
+
 | Dépense fiscale | Chiffrage 2025 | Chiffrage 2026 | Chiffrage 2027 |
 | --- | --- | --- | --- |
 | 070201 Dégrèvement d'office en faveur des gestionnaires de foyers et des organismes sans but lucratif agréés pour les logements loués à des personnes défavorisées Taxe d'habitation Bénéficiaires 2025 : 26300 Entreprises - Méthode de chiffrage : Reconstitution de base taxable à partir de données déclaratives fiscales - Fiabilité : Très bonne - Création : 1998 - Dernière modification : 2025 - Dernière incidence budgétaire : 2025 - Fin du fait générateur : 2025 - code général des impôts : 1414-II | 51 | - | - |
@@ -362,10 +358,8 @@ Dans le cadre de ses missions de soutien et d'accompagnement des agents, il inco
 
 À cette fin, chaque ministère accorde des subventions aux associations dont la vocation est d'améliorer la qualité de vie des agents et de leurs familles notamment dans les domaines de la restauration, des loisirs et du handicap et du conseil lié aux problématiques de logement. Ces crédits sont généralement imputés sur les programmes qui portent de la masse salariale.
 
-### Services du Premier ministre
-
 <!-- tableau id=p022-t387 pages=22 -->
-Services du Premier ministre
+- **Titre** : Services du Premier ministre
 
 |  |  |
 | --- | --- |
@@ -608,10 +602,8 @@ Services du Premier ministre
 <!-- p. 27 -->
 <!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 27 -->
 
-### Justice
-
 <!-- tableau id=p027-t180 pages=27 -->
-Justice
+- **Titre** : Justice
 
 |  |  |  |
 | --- | --- | --- |
@@ -732,7 +724,7 @@ Justice
 Nbre bénéficiaires commandes publiques
 
 <!-- tableau id=p030-t160 pages=30 -->
-Option : 1 ou 2 exemples
+- **Titre** : Option : 1 ou 2 exemples
 
 |  |  |
 | --- | --- |
@@ -787,10 +779,8 @@ Option : 1 ou 2 exemples
 | Option : 1 ou 2 exemples | Bénéficiaires : Automobile Club de l’Ouest et Croix Rouge Française |
 <!-- /tableau -->
 
-### Intérieur
-
 <!-- tableau id=p031-t354 pages=31-32 -->
-Intérieur
+- **Titre** : Intérieur
 
 |  |  |
 | --- | --- |
@@ -854,10 +844,8 @@ Option : 1 ou 2 exemples
 <!-- p. 33 -->
 <!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 33 -->
 
-### Éducation nationale
-
 <!-- tableau id=p033-t188 pages=33 -->
-Éducation nationale
+- **Titre** : Éducation nationale
 
 |  |  |
 | --- | --- |
@@ -871,9 +859,9 @@ Option : 1 ou 2 exemples
 | Total commandes publiques versées (CP données Chorus) |  |
 | Nbre bénéficiaires commandes publiques |  |
 | Option : 1 ou 2 exemples |  |
-<!-- /tableau -->
 
-NB : Les crédits présentés ci-dessus ne concernent que les dépenses de soutien à la formation professionnelle ou continue. En intégrant le forfait d’externat (dépenses de rémunération des personnels non enseignants à la charge de l’État en application du principe de parité avec l’enseignement public et prévues à l’article L. 442-9 du code de l’éducation) versé aux établissements privés sous contrat, le montant des subventions du programme atteint 783 M€).
+- **Note** : Les crédits présentés ci-dessus ne concernent que les dépenses de soutien à la formation professionnelle ou continue. En intégrant le forfait d’externat (dépenses de rémunération des personnels non enseignants à la charge de l’État en application du principe de parité avec l’enseignement public et prévues à l’article L. 442-9 du code de l’éducation) versé aux établissements privés sous contrat, le montant des subventions du programme atteint 783 M€).
+<!-- /tableau -->
 
 <!-- tableau id=p033-t595 pages=33-34 -->
 |  |  |
@@ -943,10 +931,8 @@ NB : Les crédits présentés ci-dessus ne concernent que les dépenses de souti
 | Option : 1 ou 2 exemples |
 <!-- /tableau -->
 
-### Europe et affaires étrangères
-
 <!-- tableau id=p035-t285 pages=35 -->
-Europe et affaires étrangères
+- **Titre** : Europe et affaires étrangères
 
 |  |  |
 | --- | --- |
@@ -1023,10 +1009,8 @@ Dépenses d’intervention : Objet des financements (1§ de la JPE)
 <!-- p. 37 -->
 <!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 37 -->
 
-### Culture
-
 <!-- tableau id=p037-t369 pages=37 -->
-Culture
+- **Titre** : Culture
 
 | N° Programme › N° Action › Dépenses d’intervention : Objet des financements (1, 2, et § de la JPE) | 131 - Création › 01,02,06 › Soutien à la création à la production et à la diffusion du SV Soutien à la création à la production et à la diffusion des arts visuels Soutien à l’emploi et à la structuration des professions |
 | --- | --- |
@@ -1096,7 +1080,7 @@ Culture
 Nbre bénéficiaires commandes publiques NA
 
 <!-- tableau id=p039-t169 pages=39 -->
-Option : 1 ou 2 exemples Fonctionnement des SCN de recherche (C2RMF et LRMH), fonctionnement des opérateurs (INRAP).
+- **Titre** : Option : 1 ou 2 exemples Fonctionnement des SCN de recherche (C2RMF et LRMH), fonctionnement des opérateurs (INRAP).
 
 | N° Programme › N° Action › Dépenses d’intervention : Objet des financements (1§ de la JPE) › Total subventions et autres aides directes versées (CP données Chorus) | 175 – Patrimoines › 01 – Monuments Historiques et patrimoine monumental › Les crédits d’intervention (titre 6) de l’action 01 contribuent essentiellement à la promotion du patrimoine monumental. Les crédits versés aux ménages, aux entreprises et aux collectivités ont permis de participer au financement d’opérations de restauration. Les crédits alloués aux autres collectivités ont permis de financer de nombreux projets patrimoniaux de conservation de valorisation et de diffusion. › Titre 6 – toutes catégories budgétaires confondues : 166 780 257 € en CP Titre 6 – CB 64 : 22 010 179 € en CP |
 | --- | --- |
@@ -1150,10 +1134,8 @@ N° Programme 334 - livre et industries culturelles
 | Option : 1 ou 2 exemples | Programme d’accueil de professionnels de la culture étrangers |
 <!-- /tableau -->
 
-### Armées et anciens combattants
-
 <!-- tableau id=p040-t747 pages=40 -->
-Armées et anciens combattants
+- **Titre** : Armées et anciens combattants
 
 |  |  |
 | --- | --- |
@@ -1371,10 +1353,8 @@ N° Action 3 et 9
 | Option : 1 ou 2 exemples | Association française de normalisation, Bureau Normalisation Aéronautique Espace |
 <!-- /tableau -->
 
-### Transition écologique, biodiversité et négociations internationales sur le climat et la nature
-
 <!-- tableau id=p045-t671 pages=45 -->
-Transition écologique, biodiversité et négociations internationales sur le climat et la nature
+- **Titre** : Transition écologique, biodiversité et négociations internationales sur le climat et la nature
 
 |  |  |
 | --- | --- |
@@ -1401,7 +1381,7 @@ Sensibilisation des collectivités et des élus aux risques majeurs par l’Inst
 Option : 1 ou 2 exemples
 
 <!-- tableau id=p046-t265 pages=46 -->
-Organisation des Commissions de suivi des sites par le Centre d’information pour la prévention des risques majeurs
+- **Titre** : Organisation des Commissions de suivi des sites par le Centre d’information pour la prévention des risques majeurs
 
 |  |  |
 | --- | --- |
@@ -1417,10 +1397,8 @@ Organisation des Commissions de suivi des sites par le Centre d’information po
 | Option : 1 ou 2 exemples |  |
 <!-- /tableau -->
 
-### Économie, finances et souveraineté industrielle, énergétique et numérique
-
 <!-- tableau id=p046-t613 pages=46 -->
-Économie, finances et souveraineté industrielle, énergétique et numérique
+- **Titre** : Économie, finances et souveraineté industrielle, énergétique et numérique
 
 | N° Programme › N° Action › Dépenses d’intervention : Objet des financements (1§ de la JPE) | P174 › Action 1 - › Les dépenses d’intervention en matière de politique de l’énergie correspondent principalement à des transferts dits « aux autres collectivités » (coopération internationale, CLIS de Bure), à l’exception des dépenses de revitalisation des territoires (transferts aux collectivités territoriales). |
 | --- | --- |
@@ -1524,10 +1502,8 @@ N° Programme P305 stratégies économiques
 | Option : 1 ou 2 exemples | MEDICEN, Conférence des présidents d’université, société Française de thermique |
 <!-- /tableau -->
 
-### Santé, familles, autonomie et personnes handicapées
-
 <!-- tableau id=p049-t581 pages=49 -->
-Santé, familles, autonomie et personnes handicapées
+- **Titre** : Santé, familles, autonomie et personnes handicapées
 
 |  |  |
 | --- | --- |
@@ -1632,10 +1608,8 @@ Santé, familles, autonomie et personnes handicapées
 <!-- p. 53 -->
 <!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 53 -->
 
-### Ville et logement
-
 <!-- tableau id=p053-t144 pages=53 -->
-Ville et logement
+- **Titre** : Ville et logement
 
 |  |  |
 | --- | --- |
@@ -1690,10 +1664,8 @@ Le programme 304 subventionne des associations et fédérations impliquées dans
 
 - Intervenant dans le domaine de la protection des enfants et des familles, des jeunes vulnérables
 
-### Sports, jeunesse et vie associative
-
 <!-- tableau id=p054-t503 pages=54 -->
-Sports, jeunesse et vie associative
+- **Titre** : Sports, jeunesse et vie associative
 
 |  |  |
 | --- | --- |
@@ -1747,10 +1719,8 @@ Le développement de la vie associative constitue aussi un axe central des polit
 
 Les relations partenariales entre le Ministère chargé de l’enseignement supérieur, de la recherche et de l’espace et ces associations s’appuient en général sur des conventions annuelles ou des conventions pluriannuelles d’objectifs. Même si le dispositif de recherche s’appuie principalement sur le financement de ses opérateurs au travers de subventions pour charges de service public, un certain nombre d’opérations sont exécutées par des associations sur l’action Pilotage de la recherche et de l’innovation du programme 172 avec des objectifs divers dont les principaux sont la promotion de la science à tous les âges et à chaque niveau de la société, l’accompagnement des projets de création d’entreprises (incubateurs) ou la mise en œuvre du dispositif des conventions industrielles de formation par la recherche (CIFRE).
 
-### Action et comptes publics
-
 <!-- tableau id=p056-t431 pages=56 -->
-Action et comptes publics
+- **Titre** : Action et comptes publics
 
 |  |  |
 | --- | --- |
@@ -1826,10 +1796,8 @@ La liste des crédits attribués est fondée à partir des paiements effectués,
 <!-- p. 59 -->
 <!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 59 -->
 
-##### Interprétation des colonnes dans leur ordre d’apparition de gauche à droite
-
 <!-- tableau id=p059-t140 pages=59 -->
-Interprétation des colonnes dans leur ordre d’apparition de gauche à droite
+- **Titre** : Interprétation des colonnes dans leur ordre d’apparition de gauche à droite
 
 | Nom de la colonne | Description du contenu |
 | --- | --- |

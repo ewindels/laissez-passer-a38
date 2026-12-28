@@ -26,7 +26,6 @@ errata: []
 2026-1
 
 <!-- p. 3 -->
-<!-- pied-page: 2026-1 1 -->
 
 # Le pass Culture : un dispositif très populaire auprès des jeunes*
 
@@ -43,7 +42,6 @@ Le recours au pass Culture ainsi que son utilisation diffèrent en fonction du s
 <!-- /tableau -->
 
 <!-- p. 4 -->
-<!-- pied-page: 2 2026-1 -->
 
 # Huit jeunes sur dix ont bénéficié de la part ­individuelle du pass Culture avant sa réforme
 
@@ -56,14 +54,13 @@ Le taux de recours au pass Culture désigne la part des jeunes ayant bénéfici�
 1.  Un bénéficiaire est un jeune ayant activé son compte pass Culture, donnant accès à son crédit. 2.  Une partie du montant alloué, qui concerne les crédits les plus récents, a pu être dépensée après la date du 28 février 2025. 3.  Depuis le 3 mars 2025, les jeunes peuvent utiliser leur crédit jusqu’à la veille de leurs 21 ans, et son montant a été abaissé à 150 euros. 4.  Les jeunes nés en 2001, 2002 et 2006 ont également eu accès au pass Culture sur la période, mais ils ont connu des changements d’accès aux crédits qui rendent difficilement comparables leur taux de recours et celui des générations 2003-2005 (encadré 2).
 
 <!-- p. 5 -->
-<!-- pied-page: 2026-1 3 -->
 
 Tableau 1 – Part des jeunes nés entre 2003 et 2005 ayant eu recours
 
 au pass Culture, en fonction de leur année de naissance et du montant des crédits octroyés
 
 <!-- tableau id=p005-t100 pages=5 -->
-En %
+- **Titre** : En %
 
 | Taux de recours | 2003 | Année de naissance › 2004 | Année de naissance › 2005 | 2003-2005 |
 | --- | --- | --- | --- | --- |
@@ -72,10 +69,9 @@ En %
 | Au crédit de 300 euros et au moins un crédit | 0 | 43 | 64 | 36 |
 | de 20 euros ou 30 euros Au moins un crédit de 20 euros ou 30 euros, mais pas le crédit de 300 euros | 0 | 2 | 3 | 2 |
 
-Lecture : 78 % des jeunes nés entre 2003 et 2005 ont recouru au crédit de 300 euros. Champ : jeunes nés entre 2003 et 2005. Crédits créés entre le 21 mai 2021 et le 28 février 2025.
+- **Lecture** : 78 % des jeunes nés entre 2003 et 2005 ont recouru au crédit de 300 euros. Champ : jeunes nés entre 2003 et 2005. Crédits créés entre le 21 mai 2021 et le 28 février 2025.
+- **Source** : opérateur de l’État pass Culture, Insee, calculs DEPS.
 <!-- /tableau -->
-
-Source : opérateur de l’État pass Culture, Insee, calculs DEPS.
 
 # Les utilisateurs du crédit de 300 euros du pass Culture ont dépensé en moyenne 254 euros, dont près de la moitié dans des livres
 
@@ -86,7 +82,6 @@ Les livres et les places de cinéma sont les achats privilégiés par les jeunes
 5.  Environ 4 % des bénéficiaires activent leur crédit de 300 euros sans le dépenser. En excluant ces crédits du calcul, le montant moyen dépensé est de 265 euros. Par ailleurs, les bénéficiaires ne peuvent pas compléter leur crédit avec d’autres ressources financières lorsqu’ils réalisent un achat avec le pass Culture. Par conséquent, il est difficile de dépenser la totalité du crédit octroyé, et seuls 4 % des bénéficiaires ont dépensé totalement leur crédit de 300 euros.
 
 <!-- p. 6 -->
-<!-- pied-page: 4 2026-1 -->
 
 musique, billets de concerts et de festivals). Ainsi, 24 % du crédit de 300 euros est alloué par les jeunes bénéficiaires à ces produits en lien avec la musique, contre 12 % des crédits de 20 et 30 euros. Hors livres, cinéma et musique, les autres dépenses culturelles, dont l’achat de billets pour le spectacle vivant, représentent environ 9 % des dépenses du crédit de 300 euros et 6 % des dépenses des crédits de 20 et 30 euros. Outre les variations de crédits alloués, l’âge des bénéficiaires contribue à modifier les préférences et les comportements, les personnes majeures étant plus autonomes et plus mobiles que les moins de 18 ans.
 
@@ -123,14 +118,13 @@ Lecture : 53 % des jeunes ont dépensé plus de 290 euros de leur crédit 
 Source : opérateur de l’État pass Culture, calculs DEPS.
 
 <!-- p. 7 -->
-<!-- pied-page: 2026-1 5 -->
 
 Tableau 2 – Répartition des dépenses des bénéficiaires nés entre 2003 et 2005
 
 par catégories de produits culturels, en fonction du montant du crédit octroyé
 
 <!-- tableau id=p007-t100 pages=7 -->
-En %
+- **Titre** : En %
 
 | Catégorie de dépenses | Avec le crédit de 300 euros | Avec les crédits de 20 ou 30 euros | Avec l’ensemble des crédits |
 | --- | --- | --- | --- |
@@ -145,11 +139,10 @@ En %
 | Films | 2 | 0 | 1 |
 | Autres | 1 | 1 | 1 |
 | Total | 100 | 100 | 100 |
+
+- **Lecture** : entre le 21 mai 2021 et le 28 février 2025, les jeunes ont dépensé 48 % des crédits de 300 euros pour acheter des livres. Champ : bénéficiaires nés entre 2003 et 2005, crédits créés à partir du 21 mai 2021 et ayant expiré avant le 28 février 2025.
+- **Source** : opérateur de l’État pass Culture, calculs DEPS.
 <!-- /tableau -->
-
-Lecture : entre le 21 mai 2021 et le 28 février 2025, les jeunes ont dépensé 48 % des crédits de 300 euros pour acheter des livres. Champ : bénéficiaires nés entre 2003 et 2005, crédits créés à partir du 21 mai 2021 et ayant expiré avant le 28 février 2025.
-
-Source : opérateur de l’État pass Culture, calculs DEPS.
 
 # D’une cohorte à l’autre, la part du crédit dépensé a augmenté et les achats se sont diversifiés
 
@@ -158,7 +151,6 @@ Au fil des cohortes de bénéficiaires, la part du crédit de 300 euros dépen
 6.  Selon une enquête menée par l’institut CSA de février à mars 2024, 54 % des jeunes ayant eu recours au pass Culture déclarent avoir fait de nouvelles découvertes culturelles, et 42 % avoir découvert de nouveaux lieux culturels avec le pass Culture. Les résultats de cette enquête figurent dans les annexes du rapport suivant : Amsellem Guy et Orsini Nicolas, Les Impacts de la part individuelle du pass Culture, Mission d’évaluation, Inspection générale des affaires culturelles, ministère de la Culture, mai 2024.
 
 <!-- p. 8 -->
-<!-- pied-page: 6 2026-1 -->
 
 Par conséquent, les achats des bénéficiaires nés en 2005 sont moins concentrés sur les livres et plus diversifiés (tableau 3) : le cinéma représente 22 % du panier moyen de cette génération, contre 18 % pour les bénéficiaires nés en 2003, et les concerts et festivals en constituent 14 %, contre 8 % pour les bénéficiaires nés en 2003.
 
@@ -167,7 +159,7 @@ Tableau 3 – Répartition du montant dépensé avec le crédit de 300 euros
 en fonction de l’année de naissance des bénéficiaires
 
 <!-- tableau id=p008-t160 pages=8 -->
-En %
+- **Titre** : En %
 
 | Catégorie de dépenses | Nés en 2003 | Nés en 2004 | Nés en 2005 | 2003-2005 |
 | --- | --- | --- | --- | --- |
@@ -183,9 +175,9 @@ En %
 | Autres | 1 | 1 | 1 | 1 |
 | Total | 100 | 100 | 100 | 100 |
 | Lecture : les jeunes nés en 2005 ont dépensé en moyenne 44 % des crédits de 300 euros pour acheter des livres. Champ : bénéficiaires nés entre 2003 et 2005, crédits créés à partir du 21 mai 2021 et ayant expiré avant le 28 février |  |  |  | 2025. |
-<!-- /tableau -->
 
-Source : opérateur de l’État pass Culture, calculs DEPS.
+- **Source** : opérateur de l’État pass Culture, calculs DEPS.
+<!-- /tableau -->
 
 # Les filles recourent plus au pass Culture que les garçons
 
@@ -194,14 +186,13 @@ Parmi les jeunes nés entre 2003 et 2005, 81 % des filles ont eu recours a
 7.  Dans les données du pass Culture, la civilité est une information déclarative. Les jeunes ont le choix entre deux modalités, et 4 % des jeunes ayant recours au crédit de 300 euros ne déclarent pas de civilité. Ainsi, les taux de recours par sexe sont légèrement sous-estimés. 8.  Selon l’enquête menée par l’institut CSA de février à mars 2024, parmi les personnes n’ayant pas téléchargé l’application pass Culture, le manque d’intérêt est davantage cité par les garçons (19 %) que par les filles (8 %). De même, 19 % des garçons déclarent ne pas avoir eu besoin de l’application, contre 8 % des filles.
 
 <!-- p. 9 -->
-<!-- pied-page: 2026-1 7 -->
 
 Tableau 4 – Taux de recours au crédit de 300 euros selon le sexe
 
 des bénéficiaires
 
 <!-- tableau id=p009-t091 pages=9 -->
-En %
+- **Titre** : En %
 
 | Année de naissance | Filles | Taux de recours › Garçons |
 | --- | --- | --- |
@@ -209,11 +200,10 @@ En %
 | 2004 | 81 | 71 |
 | 2005 | 86 | 76 |
 | 2003-2005 | 81 | 71 |
+
+- **Lecture** : 75 % des filles nées en 2003 ont recouru au pass Culture, contre 66 % des garçons du même âge. Champ : jeunes nés entre 2003 et 2005. Crédits de 300 euros créés entre le 21 mai 2021 et le 28 février 2025.
+- **Source** : opérateur de l’État pass Culture, Insee, calculs DEPS.
 <!-- /tableau -->
-
-Lecture : 75 % des filles nées en 2003 ont recouru au pass Culture, contre 66 % des garçons du même âge. Champ : jeunes nés entre 2003 et 2005. Crédits de 300 euros créés entre le 21 mai 2021 et le 28 février 2025.
-
-Source : opérateur de l’État pass Culture, Insee, calculs DEPS.
 
 # Les filles achètent davantage de livres que les garçons, et les garçons achètent plus d’instruments de musique
 
@@ -274,7 +264,6 @@ Lecture : 52 % de la dépense totale des crédits de 300 euros des filles 
 Source : opérateur de l’État pass Culture, calculs DEPS.
 
 <!-- p. 10 -->
-<!-- pied-page: 8 2026-1 -->
 
 Par ailleurs, les livres achetés ne sont pas tout à fait les mêmes pour les filles et les garçons : dans les deux cas, le manga est le premier genre littéraire consommé, mais il représente un livre sur deux acheté par les garçons, contre un livre sur cinq pour les filles (tableau 5). À l’inverse, les filles achètent plus de deux fois plus d’ouvrages de littérature que les garçons (13 %, contre 6 %) et trois fois plus de livres destinés à la jeunesse (10 %, contre 3 %). Enfin, 8 % de leurs achats de livres concernent la romance, contre 2 % pour les garçons.
 
@@ -283,7 +272,7 @@ Tableau 5 – Répartition des genres littéraires des livres achetés par les
 et les garçons
 
 <!-- tableau id=p010-t202 pages=10 -->
-En %
+- **Titre** : En %
 
 |  | Filles | Garçons |
 | --- | --- | --- |
@@ -303,16 +292,14 @@ En %
 | Parascolaire | 2 | 1 |
 | Religion et ésotérisme | 2 | 1 |
 | Tourisme et voyages | 1 | 0 |
+
+- **Lecture** : les livres de la catégorie « Vie pratique et loisirs » représentent 8 % de ceux achetés par les filles, et 5 % de ceux achetés par les garçons. Champ : bénéficiaires nés entre 2003 et 2005. Crédits de 300 euros créés à partir du 21 mai 2021 et ayant expiré avant le 28 février 2025.
+- **Source** : opérateur de l’État pass Culture, calculs DEPS.
 <!-- /tableau -->
-
-Lecture : les livres de la catégorie « Vie pratique et loisirs » représentent 8 % de ceux achetés par les filles, et 5 % de ceux achetés par les garçons. Champ : bénéficiaires nés entre 2003 et 2005. Crédits de 300 euros créés à partir du 21 mai 2021 et ayant expiré avant le 28 février 2025.
-
-Source : opérateur de l’État pass Culture, calculs DEPS.
 
 Les filles et les garçons consacrent globalement la même part de leur crédit de 300 euros aux sorties culturelles : environ un cinquième pour l’achat de places de cinéma et un dixième pour l’achat de billets de concert. Toutefois, filles et garçons ne choisissent pas exactement les mêmes films : les filles vont plus souvent voir des comédies, des drames et de la romance que les garçons, qui choisissent davantage les films d’action et de science-fiction. En matière de concerts, si l’ensemble des jeunes privilégient les concerts de rap, c’est de manière plus marquée chez les garçons que chez les filles : 51 % des dépenses consacrées aux billets de concert des garçons concernent le rap, contre 43 % de celles des filles.
 
 <!-- p. 11 -->
-<!-- pied-page: 2026-1 9 -->
 
 Enfin, les filles comme les garçons utilisent le pass Culture pour financer leurs pratiques artistiques en amateur. En revanche, en moyenne, les garçons consacrent 14 % de leur crédit de 300 euros à l’acquisition d’instruments de musique, contre 4 % pour les filles. Ils sont 16 % à avoir acheté un instrument de musique, contre 6 % des filles.
 
@@ -323,7 +310,7 @@ Tableau 6 – Répartition du nombre de catégories consommées selon le sexe
 des bénéficiaires avec le crédit de 300 euros
 
 <!-- tableau id=p011-t238 pages=11 -->
-En %
+- **Titre** : En %
 
 | Nombre de catégories | Filles | Garçons |
 | --- | --- | --- |
@@ -331,11 +318,10 @@ En %
 | Une | 21 | 30 |
 | Deux | 32 | 31 |
 | Trois ou plus | 44 | 33 |
+
+- **Note** : les catégories sont celles définies par l’opérateur de l’État pass Culture (encadré 3), à savoir les livres, les places de cinéma, les places de concert et de festival, la musique enregistrée, les instruments de musique, les jeux, les films, les places de spectacle vivant, les entrées au musée et d’autres catégories, regroupées au sein d’une même classe et représentant moins de 1 % de la dépense totale. Lecture : 21 % des filles ayant eu recours au crédit de 300 euros ont acheté une seule catégorie de produits, contre 30 % des garçons. Champ : bénéficiaires nés entre 2003 et 2005. Crédits de 300 euros créés à partir du 21 mai 2021 et ayant expiré avant le 28 février 2025.
+- **Source** : opérateur de l’État pass Culture, calculs DEPS.
 <!-- /tableau -->
-
-Note : les catégories sont celles définies par l’opérateur de l’État pass Culture (encadré 3), à savoir les livres, les places de cinéma, les places de concert et de festival, la musique enregistrée, les instruments de musique, les jeux, les films, les places de spectacle vivant, les entrées au musée et d’autres catégories, regroupées au sein d’une même classe et représentant moins de 1 % de la dépense totale. Lecture : 21 % des filles ayant eu recours au crédit de 300 euros ont acheté une seule catégorie de produits, contre 30 % des garçons. Champ : bénéficiaires nés entre 2003 et 2005. Crédits de 300 euros créés à partir du 21 mai 2021 et ayant expiré avant le 28 février 2025.
-
-Source : opérateur de l’État pass Culture, calculs DEPS.
 
 # Des taux de recours plus élevés dans les milieux urbains que ruraux
 
@@ -344,7 +330,6 @@ Le taux de recours au pass Culture varie en fonction du type de lieu de résiden
 9.  L’adresse de résidence des jeunes est déclarative. Elle est enregistrée lorsqu’ils créent leur compte sur l’application pass Culture, et seuls 0,2 % des bénéficiaires ne la renseignent pas. En revanche, ils ne la mettent pas forcément à jour lorsqu’ils déménagent, notamment pour leurs études supérieures, comme c’est le cas pour certains jeunes habitant en milieu rural (encadré 3).
 
 <!-- p. 12 -->
-<!-- pied-page: 10 2026-1 -->
 
 Tableau 7 – Taux de recours au crédit de 300 euros des jeunes nés en 2005
 
@@ -367,7 +352,6 @@ Les offres auxquelles peuvent accéder les jeunes sont mises à disposition par 
 10.  Un acteur culturel est dit « actif » lorsqu’il a généré au moins une dépense au cours de l’année avec un crédit de 300 euros ayant expiré avant le 28 février 2025 (encadré 3).
 
 <!-- p. 13 -->
-<!-- pied-page: 2026-1 11 -->
 
 Source : opérateur de l’État pass Culture, Insee, calculs DEPS.
 
@@ -412,7 +396,6 @@ Livres 0
 10
 
 <!-- p. 14 -->
-<!-- pied-page: 12 2026-1 -->
 
 # Les jeunes habitant dans les quartiers prioritaires de la politique de la ville utilisent davantage leur pass Culture pour aller au cinéma que les autres jeunes
 
@@ -421,7 +404,6 @@ Les quartiers prioritaires de la politique de la ville (QPV) sont des zones urba
 11.  Selon l’Insee, 10 % des jeunes de 15 à 24 ans vivaient en QPV en 2020.
 
 <!-- p. 15 -->
-<!-- pied-page: 2026-1 13 -->
 
 Encadré 1 Fonctionnement du pass Culture
 
@@ -432,14 +414,13 @@ Pour bénéficier des crédits du pass Culture, les personnes éligibles doivent
 Les jeunes ont un temps limité pour accéder à leurs crédits et pour les dépenser. Les crédits doivent être activés à l’âge requis ; en revanche, leur renouvellement et leur durée d’utilisation diffèrent selon qu’il s’agit d’un crédit reçu entre 15 et 17 ans ou bien du crédit reçu à 18 ans. Les crédits activés entre 15 et 17 ans se renouvellent automatiquement : par exemple, si un jeune a activé les crédits à 15 ans (20 euros), il recevra automatiquement 30 euros à 16 ans et 30 euros à 17 ans, le jour de son anniversaire, et le total de ces crédits expirera la veille de ses 18 ans. En revanche, pour bénéficier du crédit de 300 euros à 18 ans, il faut effectuer une nouvelle demande avant le jour de ses 19 ans, et ces crédits expirent 24 mois après leur activation. Après la réforme de mars 2025, non étudiée ici, les crédits s’élèvent à 50 euros à 17 ans et à 150 euros à 18 ans, et expirent la veille des 21 ans du bénéficiaire.
 
 <!-- p. 16 -->
-<!-- pied-page: 14 2026-1 -->
 
 Encadré 2 Génération pass Culture : accès au dispositif selon l’année de naissance
 
 L’accès au pass Culture est conditionné par un critère d’âge : au moment de sa mise en place en mai 2021 (ou auparavant pour les départements dans lesquels s’est déroulée l’expérimentation préalable à la généralisation), seuls les individus ayant encore 18 ans ont pu activer les crédits. Ainsi, au début du dispositif, au sein d’une même cohorte de naissance (c’est-à-dire les individus nés une année donnée), certains étaient éligibles et d’autres ne l’étaient pas.
 
 <!-- tableau id=p016-t193 pages=16 -->
-Disponibilité des crédits selon l’année
+- **Titre** : Disponibilité des crédits selon l’année
 
 | Type de crédit | 2021 | Année d’utilisation du pass 2022 2023 2024 | Année d’utilisation du pass 2022 2023 2024 | 2025 |
 | --- | --- | --- | --- | --- |
@@ -450,7 +431,7 @@ Disponibilité des crédits selon l’année
 <!-- /tableau -->
 
 <!-- tableau id=p016-t324 pages=16 -->
-Âge selon l’année de naissance et l’année d’observation
+- **Titre** : Âge selon l’année de naissance et l’année d’observation
 
 | Année |  | Année | d’utilisation du pass | d’utilisation du pass |  |
 | --- | --- | --- | --- | --- | --- |
@@ -473,7 +454,6 @@ Disponibilité des crédits selon l’année
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- pied-page: 2026-1 15 -->
 
 Encadré 3 Données et méthode
 
@@ -518,7 +498,6 @@ Les autres catégories, regroupées dans la catégorie « Autres » dans l�
 1.  Depuis le 3 décembre 2025, le pass Culture ne permet plus de réserver des escape games, excepté ceux proposés par des lieux culturels (musées, médiathèques). 2.  Les jeux vidéo accessibles sur le catalogue du pass Culture doivent être éligibles au crédit d’impôt en faveur des créateurs de jeux vidéo prévu à l’article 220 terdecies du Code général des impôts ou au Fonds d’aide au jeu vidéo cofinancé par le ministère de l’Économie et des Finances et le Centre national du cinéma et de l’image animée (CNC). 3.  L’accès aux musées nationaux est gratuit pour les moins de 18 ans, et l’accès aux collections permanentes des musées nationaux est gratuit pour les 18-25 ans.
 
 <!-- p. 18 -->
-<!-- pied-page: 16 2026-1 -->
 
 Les établissements culturels qui proposent des offres appartenant à ces catégories peuvent donc être partenaires culturels du pass Culture. Dans cette étude, un partenaire est dit « actif » une année donnée lorsqu’il a généré au moins un achat avec un crédit du pass Culture au cours de l’année. Par ailleurs, l’enregistrement des offres sur l’application a évolué au cours de la période d’étude : il y a d’abord eu la synchronisation progressive des catalogues des librairies, puis des catalogues de CD/vinyles et enfin celle des billetteries de spectacles et de concerts. Au cours de la période étudiée, le nombre d’offres a donc augmenté.
 
@@ -537,7 +516,6 @@ Mission d’évaluation, Inspection générale des affaires culturelles, minist�
 les quartiers prioritaires de la politique de la ville », Études et recherche, no 3, septembre 2025. https://pass.culture.fr/ressources/pass-culture-usages-qpv
 
 <!-- p. 19 -->
-<!-- pied-page: 2026-1 17 -->
 
 ## À lire aussi
 
@@ -556,7 +534,6 @@ Cette édition du baromètre s’est aussi penchée sur les publics de la Fête 
 Le baromètre des sorties culturelles est réalisé en collaboration avec le Crédoc, dans le cadre de l’enquête Conditions de vie et aspirations, menée en ligne auprès de 3 000 personnes résidant en France, âgées de 15 ans et plus.
 
 <!-- p. 20 -->
-<!-- pied-page: 18 2026-1 -->
 
 Baromètre des festivals 2025
 
@@ -575,7 +552,6 @@ mentionnées : pour chacune de ces deux situations, 30 % des festivals décl
 Malgré ces difficultés, les perspectives pour la prochaine édition apparaissent majoritairement favorables, 88 % des festivals estimant qu’elle aura certainement lieu.
 
 <!-- p. 21 -->
-<!-- pied-page: 2026-1 19 -->
 
 CULTURE CHIFFRES 2025-3 Éducation artistique et culturelle : les usages du pass Culture dans les collèges et lycées en 2023-2024
 
@@ -588,7 +564,6 @@ Depuis janvier 2022, une partie du montant attribué à chaque jeune par le pass
 Durant l’année scolaire 2023-2024, la part collective a permis de financer plus de 140 000 activités telles que des visites de musées, des spectacles, des concerts, des projections cinématographiques, des rencontres avec des artistes ou des ateliers de pratique artistique. Combien d’établissements scolaires ont eu recours à ce dispositif ? Quels types d’activités ont été financés ? Quelle part du budget alloué par établissement a finalement été dépensée ? Les données collectées par Adage apportent des réponses à ces questions et permettent de poursuivre l’étude faite sur l’année 2022-2023.
 
 <!-- p. 22 -->
-<!-- pied-page: 20 2026-1 Réalisation : Transfaire – 04250 Turriers -->
 
 ## Abstract
 

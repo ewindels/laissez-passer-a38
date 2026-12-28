@@ -163,7 +163,7 @@ des sols ».
 Une fois cet arrêté publié, plus aucune mesure réglementaire ne sera attendue pour la bonne mise en œuvre du ZAN. Les rapporteurs appellent dès lors le Gouvernement à maintenir une certaine stabilité normative sur le sujet du ZAN au cours des prochains mois, afin de permettre aux différents échelons de collectivité d’adapter leurs documents d’urbanisme dans les meilleures conditions possibles. Le Gouvernement doit également maintenir l’effort d’accompagnement des différents échelons de collectivités en vue de garantir la mise en œuvre des objectifs de la loi Climat et résilience en matière de réduction d’artificialisation.
 
 <!-- tableau id=p009-t217 pages=9 -->
-TAUX D’APPLICATION PAR CHAPITRE DE LA LOI AU 1ER AVRIL 2024 (1)
+- **Titre** : TAUX D’APPLICATION PAR CHAPITRE DE LA LOI AU 1ER AVRIL 2024 (1)
 
 |  | Décrets | Arrêtés | Ordonnances | Taux d’application |
 | --- | --- | --- | --- | --- |
@@ -194,7 +194,7 @@ L’article 1er de la loi ZAN prolonge les délais prévus par le IV de l’arti
 ÉCHÉANCES D’ENTRÉE EN VIGUEUR DES DOCUMENTS D’URBANISME INTÉGRANT LES OBJECTIFS DE LUTTE
 
 <!-- tableau id=p011-t299 pages=11 -->
-CONTRE L’ARTIFICIALISATION DES SOLS OU DE RÉDUCTION DE LA CONSOMMATION D’ENAF
+- **Titre** : CONTRE L’ARTIFICIALISATION DES SOLS OU DE RÉDUCTION DE LA CONSOMMATION D’ENAF
 
 | Sraddet, SAR, Sdrif, Padduc (2) | Délais instaurés par la loi « Climat et résilience » › 22 août 2023 | Délais instaurés par la loi « 3DS » (1) › 22 février 2024 | Délais instaurés par la loi « ZAN » › 22 novembre 2024 |
 | --- | --- | --- | --- |
@@ -349,7 +349,7 @@ L’article L. 1111-9-2 du code général des collectivités territoriales (CGCT
 COMPOSITION DE LA CONFÉRENCE RÉGIONALE DE GOUVERNANCE DE LA POLITIQUE DE RÉDUCTION DE L’ARTIFICIALISATION DES SOLS EN L’ABSENCE DE DÉLIBÉRATION DU CONSEIL RÉGIONAL
 
 <!-- tableau id=p018-t412 pages=18 -->
-FIXANT UNE AUTRE COMPOSITION
+- **Titre** : FIXANT UNE AUTRE COMPOSITION
 
 |  | Catégorie représentée |  | Nombre de représentants |
 | --- | --- | --- | --- |
@@ -563,7 +563,7 @@ Le projet de liste des PENE présentant un intérêt général majeur diffusé p
 RÉPARTITION DES PROJETS D’ENVERGURE NATIONALE OU EUROPÉENNE PRÉSENTANT UN INTÉRÊT GÉNÉRAL
 
 <!-- tableau id=p027-t200 pages=27 -->
-MAJEUR PAR RÉGION
+- **Titre** : MAJEUR PAR RÉGION
 
 |  | ENAF consommés (en ha) | ENAF consommés (en %) | Nombre de projets |
 | --- | --- | --- | --- |
@@ -602,7 +602,7 @@ Les consommations d’ENAF résultant des projets listés sont variables. Il est
 RÉPARTITION DES PROJETS D’ENVERGURE NATIONALE OU EUROPÉENNE PRÉSENTANT UN INTÉRÊT GÉNÉRAL
 
 <!-- tableau id=p028-t179 pages=28 -->
-MAJEUR PAR CATÉGORIE DÉFINIE À L’ARTICLE 3 DE LA LOI ZAN
+- **Titre** : MAJEUR PAR CATÉGORIE DÉFINIE À L’ARTICLE 3 DE LA LOI ZAN
 
 | Catégories de PENE définies aux a) à i) du 7° du III de l’article 194 de la loi « Climat et résilience » | Consommation d’ENAF (en ha) | Nombre de projets |
 | --- | --- | --- |
@@ -633,7 +633,7 @@ S’agissant de la seconde liste indicative, elle ne comprend aucune estimation 
 <!-- entete-page: — 29 — -->
 
 <!-- tableau id=p029-t090 pages=29 -->
-PROJETS RECENSÉS À TITRE INDICATIF PAR LE PROJET D’ARRÊTÉ
+- **Titre** : PROJETS RECENSÉS À TITRE INDICATIF PAR LE PROJET D’ARRÊTÉ
 
 |  | Nombre de projets |
 | --- | --- |
@@ -949,10 +949,8 @@ https://assnat.fr/2AEabX.
 <!-- p. 45 -->
 <!-- entete-page: — 45 — -->
 
-# ANNEXE 1 : ÉTAT DE L’APPLICATION DE LA LOI AU 1ER AVRIL 2024
-
 <!-- tableau id=p045-t152 pages=45-47 -->
-ANNEXE 1 : ÉTAT DE L’APPLICATION DE LA LOI AU 1ER AVRIL 2024
+- **Titre** : ANNEXE 1 : ÉTAT DE L’APPLICATION DE LA LOI AU 1ER AVRIL 2024
 
 | Article | N° initial | Dispositif | Mesures réglementaires d’application et rapports prévus | Mesures publiées ou calendrier prévisionnel de publication |
 | --- | --- | --- | --- | --- |

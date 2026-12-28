@@ -126,8 +126,9 @@ Enfin, le programme 155 Soutien des ministères sociaux, voit ses autorisations 
 <!-- p. 8 -->
 <!-- entete-page: — 8 — -->
 
-<!-- tableau id=p008-t100 pages=8 unite="(en millions d’euros)" -->
-RÉCAPITULATION DES CRÉDITS DE LA MISSION TRAVAIL ET EMPLOI PAR PROGRAMME
+<!-- tableau id=p008-t100 pages=8 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS DE LA MISSION TRAVAIL ET EMPLOI PAR PROGRAMME
+- **Unité** : (en millions d’euros)
 
 | Programmes | Autorisations d’engagement › LFI 2025 | Autorisations d’engagement › PLF 2026 | Crédits de paiement › LFI 2025 | Crédits de paiement › PLF 2026 |
 | --- | --- | --- | --- | --- |
@@ -136,9 +137,9 @@ RÉCAPITULATION DES CRÉDITS DE LA MISSION TRAVAIL ET EMPLOI PAR PROGRAMME
 | 111 – Amélioration de la qualité de l’emploi et des relations du travail | 45,97 | 41 | 84, 72 | 77,17 |
 | 155 – Soutien des ministères sociaux (anciennement Conception, gestion et évaluation des politiques de l’emploi et du travail) | 1 920,81 | 1 973,65 | 2 002,58 | 2 059,37 |
 | TOTAL | 19 856,59 | 16 855,84 | 20 009,65 | 17 649,70 |
-<!-- /tableau -->
 
-Source : projet annuel de performances de la mission Travail, emploi et administration des ministères sociaux annexé au projet de loi de finances pour 2025.
+- **Source** : projet annuel de performances de la mission Travail, emploi et administration des ministères sociaux annexé au projet de loi de finances pour 2025.
+<!-- /tableau -->
 
 I.  LE PROGRAMME 102 ACCÈS ET RETOUR À L’EMPLOI
 
@@ -185,8 +186,9 @@ Il contribuera ainsi au meilleur ciblage vers les personnes les plus éloignées
 
 ÉVOLUTION DU FINANCEMENT PRÉVISIONNEL DES MESURES EN FAVEUR DE L’INSERTION
 
-<!-- tableau id=p011-t218 pages=11 unite="(en millions d’euros)" -->
-PAR L’ACTIVITÉ ÉCONOMIQUE ENTRE 2025 ET 2026
+<!-- tableau id=p011-t218 pages=11 -->
+- **Titre** : PAR L’ACTIVITÉ ÉCONOMIQUE ENTRE 2025 ET 2026
+- **Unité** : (en millions d’euros)
 
 |  | PLF 2025 (en CP) | PLF 2026 (en CP) | Évolution (en %) |
 | --- | --- | --- | --- |
@@ -198,9 +200,9 @@ PAR L’ACTIVITÉ ÉCONOMIQUE ENTRE 2025 ET 2026
 | Expérimentations | 23,7 | 22,4 | – 5,49 |
 | Aides à la création d’activité | 24 | 24 | / |
 | TOTAL | 1 472,1 | 1 303,57 | – 11,45 |
-<!-- /tableau -->
 
-Source : projets annuels de performances de la mission Travail, emploi et administration des ministères sociaux annexés aux projets de loi de finances pour 2025 et 2026.
+- **Source** : projets annuels de performances de la mission Travail, emploi et administration des ministères sociaux annexés aux projets de loi de finances pour 2025 et 2026.
+<!-- /tableau -->
 
 Depuis 2022, les résultats de l’insertion par l’activité économique en termes d’accès à l’emploi et à l’emploi durable sont relativement stables avec des taux de sortie (emploi durable, emploi de transition et embauches dans une autre structure d’insertion par l’activité économique, entrée ou poursuite de formation qualifiante ou prise des droits à la retraite) autour de 56 % en 2024, en légère diminution par rapport à 2023 et plus spécifiquement des sorties vers l’emploi durable stables autour de 21 % à 22 % (1).
 
@@ -530,7 +532,7 @@ Ainsi, les personnes s’enregistrant en ligne auprès de France Travail sont or
 <!-- entete-page: — 29 — -->
 
 <!-- tableau id=p029-t090 pages=29 -->
-NOMBRE DE DIAGNOSTICS PAR OPÉRATEUR ENTRE JANVIER ET SEPTEMBRE 2025
+- **Titre** : NOMBRE DE DIAGNOSTICS PAR OPÉRATEUR ENTRE JANVIER ET SEPTEMBRE 2025
 
 |  |  |  |
 | --- | --- | --- |
@@ -539,9 +541,9 @@ NOMBRE DE DIAGNOSTICS PAR OPÉRATEUR ENTRE JANVIER ET SEPTEMBRE 2025
 | Missions locales |  | 91 290 |
 |  | Cap emploi | 55 242 |
 |  | Conseils départementaux grâce à SDP | 16 163 |
-<!-- /tableau -->
 
-Source : France Travail, octobre 2025.
+- **Source** : France Travail, octobre 2025.
+<!-- /tableau -->
 
 Le nouveau diagnostic socio-professionnel
 
@@ -605,7 +607,7 @@ Afin de favoriser la remobilisation du demandeur d’emploi et de préserver la 
 SYNTHÈSE DU RÉGIME DE SANCTIONS APPLICABLES
 
 <!-- tableau id=p032-t099 pages=32 -->
-EN CAS DE NON-RESPECT DES ENGAGEMENTS
+- **Titre** : EN CAS DE NON-RESPECT DES ENGAGEMENTS
 
 | Motifs | Sanctions | Remarques |
 | --- | --- | --- |
@@ -613,9 +615,9 @@ EN CAS DE NON-RESPECT DES ENGAGEMENTS
 | › Premier manquement Refus, sans motif légitime, d’élaborer ou d’actualiser le contrat d’engagement Persistance ou réitération | Suspension d’au moins 30 % du montant du revenu de remplacement, pour une durée d’un à deux mois Suspension ou suppression d’au moins 30 % du montant du revenu de remplacement pour une durée d’un à quatre mois | La fin de la suspension avant terme est possible dès lors que le demandeur d’emploi se conforme à nouveau à ses obligations. En cas de suppression totale du revenu de remplacement pour une durée de quatre mois, la personne est radiée de la liste des demandeurs d’emploi pour la même durée. |
 | ›› Premier manquement Refus à deux reprises, sans motif légitime, d’une offre raisonnable d’emploi Persistance ou réitération | Suppression en totalité du revenu de remplacement pour une durée de deux mois et radiation de la personne de la liste des demandeurs d’emploi pour la même durée Suppression en totalité du revenu de remplacement pour une durée de 4 mois et radiation de la personne de la liste des demandeurs d’emploi pour la même durée | / |
 | ›› Fraude ou réalisation de fausses déclarations pour être ou demeurer inscrit sur la liste des demandeurs d’emploi ou pour bénéficier indûment du revenu de remplacement | Suppression en totalité du revenu de remplacement et radiation de la personne de la liste des demandeurs d’emploi pour une durée de 6 à 12 mois | Lorsque ce manquement est lié à une activité non déclarée d’une durée très brève, le revenu de remplacement est supprimé en totalité pour une durée d’1 mois. |
-<!-- /tableau -->
 
-Source : Commission des affaires sociales.
+- **Source** : Commission des affaires sociales.
+<!-- /tableau -->
 
 Dans le précédent système, une seule absence à un rendez-vous entraînait mécaniquement à une radiation, avec suppression définitive de l’allocation dans certains cas, pour une durée variable selon la nature du manquement. Désormais, une absence à un rendez-vous ne conduit plus systématiquement à un avertissement préalable à une radiation, ni à une sanction directe. Elle déclenche plutôt un contrôle de la recherche d’emploi, diligenté par des plateformes spécialisées. Ce contrôle est lancé après une ou deux absences, en fonction du type de rendez-vous concerné, et permet d’évaluer l’ensemble de la situation du demandeur d’emploi.
 
@@ -625,7 +627,7 @@ Dans le précédent système, une seule absence à un rendez-vous entraînait m�
 - D’après les données fournies par France Travail, le taux de sanctions est passé de 35,7 % avant l’entrée en vigueur du décret à 47,4 %. Au total, un peu plus de 36 700 sanctions ont été prononcées, avec une durée moyenne en hausse passant de 1,4 à 1,8 mois (1).
 
 <!-- tableau id=p033-t195 pages=33 -->
-SYNTHÈSE DES SANCTIONS PRONONCÉES
+- **Titre** : SYNTHÈSE DES SANCTIONS PRONONCÉES
 
 | Types de sanctions | Nombre de sanctions | Durée moyenne (en mois) | Montant moyen en % |
 | --- | --- | --- | --- |
@@ -636,9 +638,9 @@ SYNTHÈSE DES SANCTIONS PRONONCÉES
 | Suspension du revenu de solidarité active | 609 | 1,3 | 74 |
 | Suppression du revenu de solidarité active | 296 | 4 | 100 |
 | TOTAL | 36 764 | 1,7 | 65 |
-<!-- /tableau -->
 
-Source : France Travail.
+- **Source** : France Travail.
+<!-- /tableau -->
 
 Toutefois, l’application du barème de sanctions varie sensiblement selon les territoires et les périodes. En juin 2025, le taux moyen de sanctions s’élevait, par exemple, à 33,9 % contre 48,9 % en août. Ce dernier mois, certains départements, comme la Manche, l’Orne ou le Lot, ont dépassé les 65 % ; d’autres, tels que le Cher et la Lozère, affichaient un taux inférieur à 30 % (2).
 

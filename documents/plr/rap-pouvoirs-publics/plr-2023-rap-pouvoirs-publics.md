@@ -245,7 +245,7 @@ L’utilisation de la dotation de la chaîne parlementaire et les résultats des
 ### SITUATION D’ENSEMBLE
 
 <!-- tableau id=p014-t246 pages=14 -->
-Le budget initial du Conseil constitutionnel pour 2023 s’élevait à 13 295 000 € correspondant à la dotation allouée au Conseil constitutionnel.
+- **Titre** : Le budget initial du Conseil constitutionnel pour 2023 s’élevait à 13 295 000 € correspondant à la dotation allouée au Conseil constitutionnel.
 
 | Action | Membres | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -257,7 +257,7 @@ Le budget initial du Conseil constitutionnel pour 2023 s’élevait à 13 295 00
 <!-- /tableau -->
 
 <!-- tableau id=p014-t371 pages=14 -->
-Les dépenses se sont élevées à 15 730 760 € selon la répartition suivante :
+- **Titre** : Les dépenses se sont élevées à 15 730 760 € selon la répartition suivante :
 
 | Action | Membres | Personnel | Fonctionnement | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -269,7 +269,7 @@ Les dépenses se sont élevées à 15 730 760 € selon la répartition suivante
 <!-- /tableau -->
 
 <!-- tableau id=p014-t496 pages=14 -->
-En exécution, les dépenses se sont élevées à 15 730 760 € selon la répartition suivante :
+- **Titre** : En exécution, les dépenses se sont élevées à 15 730 760 € selon la répartition suivante :
 
 |  | 2021 › Exécution | 2022 › Exécution | 2023 › Budget initial | 2023 › Exécution* |
 | --- | --- | --- | --- | --- |
@@ -280,7 +280,7 @@ En exécution, les dépenses se sont élevées à 15 730 760 € selon la répar
 | Élections pour mémoire | 665 325 | 2 258 303 | 21 200 | 74 596 |
 | TOTAL | 14 387 586 | 17 055 047 | 13 295 000 | 15 730 760 |
 
-* Résultat incluant les provisions et amortissements non décaissés Dépenses et recettes budgétaires (encaissements/décaissements)
+- **Note** : * Résultat incluant les provisions et amortissements non décaissés Dépenses et recettes budgétaires (encaissements/décaissements)
 <!-- /tableau -->
 
 <!-- tableau id=p014-t666 pages=14 -->

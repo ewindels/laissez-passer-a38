@@ -6410,10 +6410,8 @@ LE CNFPT 323
 
 ###### financier approuvé - à 113,4 M€ (et 105,0 M€. en tenant compte du financement des reports d'investissement) soit le tiers du produit de la cotisation recouvré en 2009.
 
-###### Cette ressource s'est constituée au fil des ans de la manière suivante :
-
 <!-- tableau id=p335-t243 pages=335 -->
-Cette ressource s'est constituée au fil des ans de la manière suivante :
+- **Titre** : Cette ressource s'est constituée au fil des ans de la manière suivante :
 
 | Bilan 2002 › 10,88M.€. | 2003 › 4,27 M.€. | 2004 › 9,91 M.€. | 2005 › 12,26 M.€. | 2006 › 18,34M.€. | 2007 › 10,84 M.€. | 2008 › 20,35M.€. | 2009 › 26,57M.€. | Total 2009 › 113,42M.€. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6622,10 +6620,8 @@ En 2008,  avant la crise, le trafic du GPMM était, avec 96 millions de tonnes, 
 <!-- p. 350 -->
 <!-- entete-page: 338 COUR DES COMPTES -->
 
-###### Trafic des principaux ports européens
-
 <!-- tableau id=p350-t193 pages=350 -->
-Trafic des principaux ports européens
+- **Titre** : Trafic des principaux ports européens
 
 |  | 2008 › Trafic total (1) | 2008 › Trafic conteneurs (2) | 2009 › Total | 2009 › Conteneurs | 2010 - semestre 1 › Total | 2010 - semestre 1 › Conteneurs |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7603,10 +7599,8 @@ Le rapporteur ou l’équipe de rapporteurs présente ses travaux, dans un rappo
 
 Les procédures de contrôle et d’enquête étant systématiquement contradictoires, un rapport est soumis à la formation collégiale à chaque stade, avec, d’abord, un rapport d’instruction, puis un rapport intégrant les réponses des administrations ou organismes contrôlés, et, après le contrôle ou l’enquête, des rapports de suivi.
 
-###### Tableau n° 1 - Rapports déposés
-
 <!-- tableau id=p403-t552 pages=403 -->
-Tableau n° 1 - Rapports déposés
+- **Titre** : Tableau n° 1 - Rapports déposés
 
 |  |  | Nombre de rapports déposés › 2007 | Nombre de rapports déposés › 2008 | Nombre de rapports déposés › 2009 | Nombre de rapports déposés › 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -7626,10 +7620,8 @@ Une partie des communications de la Cour est rendue publique. Outre les rapports
 
 ###### Tableau n° 2 – Rapports de la Cour des comptes rendus publics et
 
-###### communications au Parlement*
-
 <!-- tableau id=p404-t408 pages=404 -->
-communications au Parlement*
+- **Titre** : communications au Parlement*
 
 | Rapports publics annuels (nombres d'insertions tome 1 + tome 2) (1) | 2007 › 1 (26+38) | 2008 › 1 (27+38) | 2009 › 1 (28+32) | 2010 › 1 (25+21) |
 | --- | --- | --- | --- | --- |
@@ -7669,10 +7661,8 @@ RAPPORT PUBLIC ANNUEL 2011 393
 
 ###### A l’occasion de ces contrôles, la Cour peut être amenée à transmettre à l’autorité judiciaire des faits susceptibles de constituer une infraction pénale.
 
-###### Tableau n° 3 - Communications administratives de la Cour des comptes
-
 <!-- tableau id=p405-t475 pages=405 -->
-Tableau n° 3 - Communications administratives de la Cour des comptes
+- **Titre** : Tableau n° 3 - Communications administratives de la Cour des comptes
 
 | Nature de la communication | Nombre de communications adressées › 2007 | Nombre de communications adressées › 2008 | Nombre de communications adressées › 2009 | Nombre de communications adressées › 2010 |
 | --- | --- | --- | --- | --- |
@@ -7702,10 +7692,8 @@ La Cour prononce également des amendes, notamment pour sanctionner les comptabl
 
 RAPPORT PUBLIC ANNUEL 2011 395
 
-###### Tableau n° 4 – Jugement des comptes par la Cour des comptes
-
 <!-- tableau id=p407-t217 pages=407 -->
-Tableau n° 4 – Jugement des comptes par la Cour des comptes
+- **Titre** : Tableau n° 4 – Jugement des comptes par la Cour des comptes
 
 |  | 2007 | 2008 | 2009 | 2010 |
 | --- | --- | --- | --- | --- |
@@ -7734,10 +7722,8 @@ Instituée par la loi n° 48-1484 du 25 septembre 1948 modifiée, la CDBF peut �
 <!-- p. 408 -->
 <!-- entete-page: 396 COUR DES COMPTES -->
 
-###### Tableau n° 5 - Déférés en Cour de discipline budgétaire et financière (CDBF)
-
 <!-- tableau id=p408-t191 pages=408 -->
-Tableau n° 5 - Déférés en Cour de discipline budgétaire et financière (CDBF)
+- **Titre** : Tableau n° 5 - Déférés en Cour de discipline budgétaire et financière (CDBF)
 
 | Origine de la transmission | Nombre de déférés CDBF › 2007 | Nombre de déférés CDBF › 2008 | Nombre de déférés CDBF › 2009 | Nombre de déférés CDBF › 2010 |
 | --- | --- | --- | --- | --- |
@@ -7762,10 +7748,8 @@ RAPPORT PUBLIC ANNUEL 2011 397
 
 La Cour a notamment contribué à l’élaboration des normes professionnelles internationales des ISC adoptées, en novembre 2010, au Congrès de l’INTOSAI à Johannesburg. La coopération avec les institutions francophones l’a mobilisée, avec les chambres régionales et territoriales, pour de nombreuses sessions d’accueil, stages,  formations et missions d’expertise.
 
-###### Tableau n° 6 – commissariat aux comptes d’organismes internationaux
-
 <!-- tableau id=p409-t329 pages=409 -->
-Tableau n° 6 – commissariat aux comptes d’organismes internationaux
+- **Titre** : Tableau n° 6 – commissariat aux comptes d’organismes internationaux
 
 |  | Nombre de rapports produits › 2007 | Nombre de rapports produits › 2008 | Nombre de rapports produits › 2009 | Nombre de rapports produits › 2010 |
 | --- | --- | --- | --- | --- |
@@ -7791,10 +7775,8 @@ Les chambres régionales et territoriales des comptes adressent également des c
 
 Le préfet peut saisir la chambre régionale des comptes du contrôle des actes budgétaires et de l’exécution des budgets des collectivités territoriales et de leurs établissements publics. Cette saisine peut être motivée, par exemple, par l’absence d’équilibre du budget ou par la non inscription au budget d’une dépense obligatoire.
 
-###### Tableau n° 7 - Contrôle des actes budgétaires
-
 <!-- tableau id=p410-t351 pages=410 -->
-Tableau n° 7 - Contrôle des actes budgétaires
+- **Titre** : Tableau n° 7 - Contrôle des actes budgétaires
 
 | Type de procédure (selon articles du Code général des collectivités territoriales- CGCT) | 2007 | 2008 | 2009 | 2010 |
 | --- | --- | --- | --- | --- |
@@ -7828,10 +7810,8 @@ Les chambres régionales et territoriales des comptes prononcent également des 
 <!-- p. 412 -->
 <!-- entete-page: 400 COUR DES COMPTES -->
 
-###### Tableau n° 8 - Jugement des comptes
-
 <!-- tableau id=p412-t191 pages=412 -->
-Tableau n° 8 - Jugement des comptes
+- **Titre** : Tableau n° 8 - Jugement des comptes
 
 |  | Nombre de jugements délibérés › 2009 | Nombre de jugements délibérés › 2010 | Nombre de débets › 2009 | Nombre de débets › 2010 | Nombre d’ordonnances signées › 2009 | Nombre d’ordonnances signées › 2010 | Nombre de réquisitoire › 2009 | Nombre de réquisitoire › 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7878,10 +7858,8 @@ Les chambres régionales et territoriales des comptes examinent la gestion des c
 
 ###### Au terme de l’examen de la gestion, les chambres régionales et territoriales des comptes arrêtent leurs observations définitives sous la forme d’un rapport d’observations.
 
-###### Tableau n° 9 – Examen de la gestion
-
 <!-- tableau id=p413-t405 pages=413 -->
-Tableau n° 9 – Examen de la gestion
+- **Titre** : Tableau n° 9 – Examen de la gestion
 
 |  | 2007 | 2008 | 2009 | 2010 |
 | --- | --- | --- | --- | --- |
@@ -7911,10 +7889,8 @@ Les communications du Procureur général portent sur des observations arrêtée
 
 ###### Tableau n° 10 - Les communications administratives des chambres
 
-###### régionales et territoriales des comptes
-
 <!-- tableau id=p414-t384 pages=414 -->
-régionales et territoriales des comptes
+- **Titre** : régionales et territoriales des comptes
 
 | Nature de la communication | Nombre de communications adressées › 2007 | Nombre de communications adressées › 2008 | Nombre de communications adressées › 2009 | Nombre de communications adressées › 2010 |
 | --- | --- | --- | --- | --- |
@@ -7931,10 +7907,8 @@ régionales et territoriales des comptes
 
 ###### Tableau n° 11 - Déférés en Cour de discipline budgétaire et financière
 
-###### (CDBF)
-
 <!-- tableau id=p414-t669 pages=414 -->
-(CDBF)
+- **Titre** : (CDBF)
 
 | Origine de la transmission | Nombre de déférés CDBF › 2007 | Nombre de déférés CDBF › 2008 | Nombre de déférés CDBF › 2009 | Nombre de déférés CDBF › 2010 |
 | --- | --- | --- | --- | --- |
@@ -7949,10 +7923,8 @@ RAPPORT PUBLIC ANNUEL 2011 403
 
 ###### Tableau n° 12 -Activité de chacune des chambres régionales et territoriales des
 
-###### comptes en 2008, 2009 et 2010
-
 <!-- tableau id=p415-t297 pages=415 -->
-comptes en 2008, 2009 et 2010
+- **Titre** : comptes en 2008, 2009 et 2010
 
 |  | Avis émis en contrôle des actes budgétaires › 2008 | Avis émis en contrôle des actes budgétaires › 2009 | Avis émis en contrôle des actes budgétaires › 2010 | Rapports d’observations définitives › 2008 | Rapports d’observations définitives › 2009 | Rapports d’observations définitives › 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7996,10 +7968,8 @@ comptes en 2008, 2009 et 2010
 
 ###### Tableau n° 13 - Évolution des effectifs en activité à la Cour des comptes
 
-###### (au 31 décembre)
-
 <!-- tableau id=p416-t254 pages=416 -->
-(au 31 décembre)
+- **Titre** : (au 31 décembre)
 
 |  | 2007 | 2008 | 2009 | 2010 |
 | --- | --- | --- | --- | --- |
@@ -8031,10 +8001,8 @@ RAPPORT PUBLIC ANNUEL 2011 405
 
 ###### Tableau n° 14 - Position administrative des magistrats de la Cour des
 
-###### comptes (au 31 décembre)
-
 <!-- tableau id=p417-t211 pages=417 -->
-comptes (au 31 décembre)
+- **Titre** : comptes (au 31 décembre)
 
 | Position | Effectif › 2009 | Effectif › 2010 |
 | --- | --- | --- |
@@ -8054,10 +8022,8 @@ comptes (au 31 décembre)
 
 ###### Tableau n° 15 - Évolution des effectifs en activité dans les
 
-###### chambres régionales et territoriales des comptes
-
 <!-- tableau id=p417-t502 pages=417 -->
-chambres régionales et territoriales des comptes
+- **Titre** : chambres régionales et territoriales des comptes
 
 |  | 2007 | 2008 | 2009 | 2010 |
 | --- | --- | --- | --- | --- |
@@ -8078,10 +8044,8 @@ chambres régionales et territoriales des comptes
 
 ###### Tableau n° 16 - Répartition des magistrats des
 
-###### chambres régionales et territoriales des comptes
-
 <!-- tableau id=p418-t208 pages=418 -->
-chambres régionales et territoriales des comptes
+- **Titre** : chambres régionales et territoriales des comptes
 
 |  | 2009 | 2010 |
 | --- | --- | --- |
@@ -8093,10 +8057,8 @@ chambres régionales et territoriales des comptes
 
 ###### Tableau n° 17 - Position administrative des magistrats des
 
-###### chambres régionales et territoriales des comptes (*)
-
 <!-- tableau id=p418-t358 pages=418 -->
-chambres régionales et territoriales des comptes (*)
+- **Titre** : chambres régionales et territoriales des comptes (*)
 
 |  | Effectif au 31 décembre 2009 | Effectif au 31 décembre 2010 |
 | --- | --- | --- |
@@ -8120,10 +8082,8 @@ RAPPORT PUBLIC ANNUEL 2011 407
 
 ###### territoriales des comptes
 
-###### au 31 décembre 2010 (hors présidents de CRTC)
-
 <!-- tableau id=p419-t225 pages=419 -->
-au 31 décembre 2010 (hors présidents de CRTC)
+- **Titre** : au 31 décembre 2010 (hors présidents de CRTC)
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -8164,10 +8124,8 @@ au 31 décembre 2010 (hors présidents de CRTC)
 
 #### C - Les moyens financiers des juridictions financières
 
-###### Tableau n° 19 - Évolution des dépenses des juridictions financières
-
 <!-- tableau id=p420-t262 pages=420 -->
-Tableau n° 19 - Évolution des dépenses des juridictions financières
+- **Titre** : Tableau n° 19 - Évolution des dépenses des juridictions financières
 
 | Crédits de paiements en M€ | 2007 (chiffres définitifs) | 2008 (chiffres définitifs) | 2009 (chiffres définitifs) | 2010 (chiffres provisoires au 17/01/2010) | Variation 2009-2010 |
 | --- | --- | --- | --- | --- | --- |

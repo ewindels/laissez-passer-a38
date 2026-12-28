@@ -28,7 +28,6 @@ errata: []
 ##### Juin 2023
 
 <!-- p. 3 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 # Sommaire
 
@@ -59,7 +58,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 <!-- sommaire -->
 - Chapitre III Un bilan contrasté de la priorité donnée aux démarches individuelles — p. 67
@@ -94,7 +92,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 # Procédures et méthodes
 
@@ -114,7 +111,6 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 L’enquête a été conduite sur pièces et sur place auprès des services
 
@@ -129,7 +125,6 @@ Les rapports publics de la Cour des comptes sont accessibles en ligne sur le sit
 Il est également diffusé par La Documentation française.
 
 <!-- p. 7 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 # Synthèse
 
@@ -143,7 +138,6 @@ Dans le champ de la formation professionnelle des salariés, la réforme de 2018
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 ###### Schéma n° 1 : les organismes gestionnaires et financeurs de la formation professionnelle des salariés
 
@@ -154,7 +148,6 @@ Le présent rapport dresse un premier bilan de la réforme de la formation profe
 [^3]: 3 Cour des comptes, La formation en alternance, une voie en plein essor, rapport public thématique, juin 2022. 4 Cour des comptes, France compétences, une situation financière préoccupante, référé du 5 avril 2022 et observations définitives jointes, rendus publics en juin 2022.
 
 <!-- p. 9 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 SYNTHÈSE
 
@@ -176,7 +169,6 @@ La transformation de vingt organismes paritaires collecteurs agréés (Opca) en 
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 En revanche, la mutualisation des actions et des moyens entre les branches professionnelles représentées au sein des Opco se trouve à un stade d’avancement très variable, lié à la cohérence initiale du périmètre de chaque opérateur autour d’un secteur ou d’une filière économique. Il convient d’aller plus loin dans cette voie. Il importe aussi, à l’occasion de la négociation à venir des prochaines conventions pluriannuelles d’objectifs et de moyens entre l’État et les Opco, que les frais de gestion des ceux-ci soient définis sur la base d’objectifs plus exigeants concernant l’exercice des missions, l’évolution des moyens, notamment humains, et la maîtrise des risques.
 
@@ -191,7 +183,6 @@ L’utilité de la transformation des Fongecif, qui géraient le CIF, en associa
 La réforme de 2018 a conservé deux grands réseaux d’acteurs paritaires : celui des Opco qui travaillent principalement avec les branches professionnelles et les entreprises, et celui des associations Transitions Pro qui, elles, sont en relation avec les salariés. Des coopérations entre les deux réseaux se développent ; à terme, la fusion du réseau des associations Transitions Pro au sein des Opco pourrait parachever la réforme en réduisant le nombre de réseaux chargés des transitions professionnelles et en mettant mieux en cohérence les projets individuels avec les besoins en
 
 <!-- p. 11 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 SYNTHÈSE
 
@@ -217,7 +208,6 @@ Ces résultats se sont accompagnés d’effets indésirables et souvent non anti
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 La démocratisation du CPF s’est aussi éloignée de ses objectifs initiaux. Alors qu’il devrait conduire à une progression des compétences des actifs et de leur capacité à occuper un emploi, il a surtout servi à financer des formations non certifiantes, même si elles peuvent avoir une utilité dans le parcours professionnel des bénéficiaires, et assez peu celles menant à des diplômes ou des titres professionnels inscrits au répertoire national des certifications professionnelles (RNCP).
 
@@ -232,7 +222,6 @@ Des progrès dans le recours des petites entreprises à la formation professionn
 La réforme visait aussi à renforcer le recours des TPE-PME à la formation professionnelle en réservant le soutien sur fonds issus des
 
 <!-- p. 13 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 SYNTHÈSE
 
@@ -258,7 +247,6 @@ Pour améliorer l’employabilité des salariés et adapter les formations à le
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 Les insuffisances actuelles de la labellisation Qualiopi
 
@@ -277,7 +265,6 @@ Il convient dans le même temps de réaffirmer le rôle des financeurs instituti
 La loi du 5 septembre 2018 ne s’est fondée sur aucune prévision sérieuse de sa soutenabilité financière. Les déséquilibres n’ont pas tardé à apparaître dans les comptes de France compétences, dès sa création. La crise sanitaire a ajouté aux difficultés.
 
 <!-- p. 15 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 SYNTHÈSE
 
@@ -293,7 +280,6 @@ Un financement de l’État présenterait de surcroît l’avantage de compenser
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 ##### Le pilotage stratégique de la formation professionnelle :
 
@@ -310,7 +296,6 @@ De fait, la réforme de 2018 n’a pas apporté de solution satisfaisante à la 
 [^6]: 6 Cette plateforme centralise les données des financeurs de la formation professionnelle et constitue un outil essentiel pour la réalisation d’évaluations sur les parcours de formation.
 
 <!-- p. 17 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 # Récapitulatif des recommandations
 
@@ -332,7 +317,6 @@ Concernant la qualité de l’offre de formation
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 Concernant les moyens financiers
 
@@ -355,7 +339,6 @@ Concernant la gouvernance
 *   recommandation de gestion ** recommandation de politique publique
 
 <!-- p. 19 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 RÉCAPITULATIF DES RECOMMANDATIONS
 
@@ -374,7 +357,6 @@ Ces recommandations viennent compléter les recommandations déjà émises par l
 [^7]: 7 Cf. rapport public thématique et référé, publiés en juin 2022, précédemment cités.
 
 <!-- p. 21 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 # Introduction
 
@@ -390,7 +372,6 @@ En 2020, les dépenses directement exposées par les entreprises ont représent�
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 Depuis la loi du 16 juillet 1971, qui a imposé aux entreprises une obligation de formation de leurs salariés, le système français de formation professionnelle continue est géré par les partenaires sociaux10. De nombreuses lois sont venues organiser la formation professionnelle, généralement après consultation des partenaires sociaux .
 
@@ -403,7 +384,6 @@ Le présent rapport examine principalement les dispositions relatives à la form
 [^10]: 10 La compétence des régions en matière de formation professionnelle porte sur les jeunes sortis du système de formation initiale et sur les personnes en recherche d’emploi ; elles jouent également un rôle en matière d’orientation. 11 Loi n° 2014-288 du 5 mars 2014 relative à la formation professionnelle, à l'emploi et à la démocratie sociale, dont quelques principes avaient été fixés dans la loi n° 2013-504 du 14 juin 2013 relative à la sécurisation de l'emploi. 12 Cour des comptes, La formation en alternance : une voie en plein essor, un financement à définir, rapport public thématique, juin 2022.
 
 <!-- p. 23 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 INTRODUCTION
 
@@ -423,7 +403,6 @@ Les organismes paritaires collecteurs agréés pour le financement du congé ind
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 En matière de financement, la part principale de la taxe
 
@@ -438,7 +417,6 @@ La transformation des plans de formation des entreprises en plans de développem
 [^13]: 13 1,23 % de la masse salariale pour les entreprises employant moins de 11 salariés et 1,55 % pour les autres.
 
 <!-- p. 25 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 INTRODUCTION
 
@@ -456,14 +434,12 @@ Le schéma ci-après présente les grandes étapes de la mise en œuvre de la lo
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 ###### Schéma n° 2 : quelques dates clés
 
 Source : Cour des comptes
 
 <!-- p. 27 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 INTRODUCTION
 
@@ -472,7 +448,6 @@ INTRODUCTION
 L’enquête de la Cour vise à mesurer l’ampleur de la transformation du paysage institutionnel de la formation professionnelle (I) et à dresser un premier bilan des actions visant à améliorer la qualité de l’offre de formation (II). Le rapport présente ensuite les apports et les limites de la réforme en ce qui concerne les principaux dispositifs de formation professionnelle, qu’il s’agisse des dispositifs jugés prioritaires, notamment le compte personnel de formation (III), ou des autres, en particulier les plans de développement des compétences et les projets de transition professionnelle (IV). La Cour examine enfin les problèmes majeurs affectant le pilotage et le financement de la formation professionnelle des salariés (V).
 
 <!-- p. 29 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 # Chapitre I
 
@@ -484,7 +459,6 @@ Alors que la réforme précédente, réalisée en 2014, avait principalement por
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 ###### Schéma n° 3 : les organismes gestionnaires et financeurs de la formation professionnelle des salariés
 
@@ -495,7 +469,6 @@ Edec : engagement de développement des emplois et des compétences PIA : progra
 La Cour des comptes a contrôlé France compétences au second semestre 2021 et publié ses observations et recommandations en juin
 
 <!-- p. 31 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 LA TRANSFORMATION DES OPÉRATEURS : UNE RÉFORME JUDICIEUSE À PARACHEVER
 
@@ -513,7 +486,6 @@ L’établissement a conduit, dès février 2019, un premier travail de régulat
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 En revanche, en raison d’effectifs insuffisants à sa création et d’un moindre caractère d’urgence, certaines missions n’ont pas encore été suffisamment développées. La coordination des travaux des observatoires des métiers et des compétences et l’évaluation de la formation professionnelle doivent encore monter en puissance (cf. chapitre V). À cet égard, la mise en ligne de la Grande bibliothèque des travaux des observatoires prospectifs des métiers et qualifications19 en février 2023 constitue un progrès. Les études publiées, notamment sur les transitions professionnelles et, plus récemment, sur le compte personnel de formation, en collaboration avec la direction de l'animation de la recherche, des études et des statistiques (Dares), sont de qualité mais peu nombreuses. L’établissement doit aussi développer son action d’observation et de régulation de la qualité et des coûts de la formation professionnelle. Le contrôle des organismes certificateurs20 engagé depuis 2021 va dans le bon sens, en dépit des moyens limités qui peuvent y être consacrés.
 
@@ -528,7 +500,6 @@ Un pan important de la réforme a consisté à transformer dès 2019 les organis
 [^19]: 19 Ce moteur de recherche permet de trouver plus aisément les travaux répertoriés sur quelque 150 sites Internet. 20 Il s’agit des organismes « propriétaires » des certifications professionnelles enregistrées par France compétences aux répertoires nationaux.
 
 <!-- p. 33 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 LA TRANSFORMATION DES OPÉRATEURS : UNE RÉFORME JUDICIEUSE À PARACHEVER
 
@@ -548,7 +519,6 @@ Constructys fait figure d’exception puisque la cohérence de son périmètre a
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 La volonté de l’État de mettre fin à l’existence des deux opérateurs interprofessionnels - Agefos-PME et Opcalia - au profit d’Opco de branches a occasionné de plus grandes difficultés en raison de la diversité des branches et des secteurs concernés, et de l’existence de projets concurrents pour la configuration de chacun des futurs Opco.
 
@@ -563,7 +533,6 @@ L’organisation de l’échelon régional a constitué l’un des principaux en
 Une première difficulté a tenu à l’unification de schémas d’organisation territoriale issus des anciens Opca. Ocapiat a bénéficié de circonstances favorables puisque les deux organismes dont il est issu fonctionnaient chacun avec six directions interrégionales portant sur un
 
 <!-- p. 35 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 LA TRANSFORMATION DES OPÉRATEURS : UNE RÉFORME JUDICIEUSE À PARACHEVER
 
@@ -579,7 +548,6 @@ Cependant, la difficulté majeure a porté sur le statut juridique des structure
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 ##### 3 - Un processus lourd d’unification et de modernisation de la gestion
 
@@ -592,7 +560,6 @@ La gestion des ressources humaines des Opco est soumise à un autre défi, celui
 Les délais contraints de la réforme n’ont pas permis d’assurer, en amont de la création des Opco, l’élaboration de systèmes d’information communs sur tout ou partie de leur activité, comme cela a été réalisé pour les associations Transitions Pro (cf. infra). Chacun a donc développé sa propre politique en tenant compte des systèmes d’information existants et des nouvelles missions à assurer. Le processus n’était pas encore achevé en 2022
 
 <!-- p. 37 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 LA TRANSFORMATION DES OPÉRATEURS : UNE RÉFORME JUDICIEUSE À PARACHEVER
 
@@ -614,18 +581,15 @@ Selon le ministère chargé du travail, l’effectif total des Opca, puis des Op
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
-
-###### Tableau n° 1 : évolution des effectifs des Opca et des Opco
 
 <!-- tableau id=p038-t198 pages=38 -->
-Tableau n° 1 :  évolution des effectifs des Opca et des Opco
+- **Titre** : Tableau n° 1 :  évolution des effectifs des Opca et des Opco
 
 | En ETP* | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- |
 | effectifs | 5 499 | 5 378 | 5 263 | 5 142 |
 
-* équivalents temps plein Source : ministère du travail, du plein emploi et de l’insertion
+- **Note** : * équivalents temps plein Source : ministère du travail, du plein emploi et de l’insertion
 <!-- /tableau -->
 
 Il reste difficile de mesurer les économies d’échelle engendrées par la réforme dans la mesure où la transformation n’a pas seulement consisté en une fusion d’organismes mais s’est accompagnée d’évolutions technologiques liées notamment à la numérisation et de changements majeurs de missions. En outre, depuis 2020, d’autres facteurs ont eu une incidence sur la charge de travail comme la gestion du dispositif du FNE-Formation pour le compte de l’État dans le contexte de la crise sanitaire et la progression beaucoup plus forte que prévu des dossiers d’apprentissage.
@@ -639,7 +603,6 @@ Le processus de transformation étant achevé ou proche de l’être pour la plu
 [^22]: 22 Ces frais sont plafonnés sur la base d’un taux appliqué aux ressources gérées. Ces dernières ayant été supérieures aux prévisions du fait de l’essor de l’apprentissage, le montant des frais autorisés s’en est trouvé automatiquement réhaussé.
 
 <!-- p. 39 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 LA TRANSFORMATION DES OPÉRATEURS : UNE RÉFORME JUDICIEUSE À PARACHEVER
 
@@ -661,7 +624,6 @@ Les contrats d’apprentissage conclus à compter du 1er janvier 2020 ont connu 
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 En définitive, la prise en charge du financement de l’apprentissage donne aux Opco une compétence d’ensemble sur la gestion de l’alternance, avec les contrats de professionnalisation et les dispositifs en faveur des entreprises déjà gérés par les Opca (dispositif de reconversion ou promotion par l’alternance – Pro-A).
 
@@ -672,7 +634,6 @@ Les missions des Opco se sont étoffées dans le contexte de la crise sanitaire 
 Enfin, la perte de la collecte des contributions obligatoires légales auprès des entreprises au profit des Urssaf et de la Mutualité sociale agricole, à compter du 1er janvier 2022, n’a pas eu de répercussions notables sur les Opco qui avaient déjà externalisé ou confié à des salariés temporaires cette mission de gestion.
 
 <!-- p. 41 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 LA TRANSFORMATION DES OPÉRATEURS : UNE RÉFORME JUDICIEUSE À PARACHEVER
 
@@ -690,7 +651,6 @@ Certains Opco ont fait le choix de mutualiser la gestion des ressources destiné
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 De bonnes pratiques existent. Afin de renforcer l’action conjointe sur des sujets d’intérêt commun, Ocapiat a ainsi créé un comité paritaire de suivi des actions transverses. Chaque Opco, à des degrés divers, finance sur ses fonds propres des projets transversaux. Des dispositifs comme les engagements de développement de l’emploi et des compétences (Edec) ou la mission confiée aux Opco par la loi « climat et résilience » du 22 août 2021 précitée permettent également de mobiliser plusieurs branches d’un Opco autour d’objectifs communs : transition écologique, numérisation, etc.
 
@@ -701,7 +661,6 @@ Les avancées les plus visibles concernent les observatoires. La convention cons
 Le choix de laisser des prérogatives importantes aux branches professionnelles les a certainement rassurées sur le fait que leurs intérêts ne seraient pas dispersés dans les nouveaux opérateurs. La cohérence de la plupart des Opco autour de secteurs ou de filières économiques doit désormais inciter à développer les démarches communes aux branches, tout en simplifiant la gestion et en diminuant les coûts induits.
 
 <!-- p. 43 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 LA TRANSFORMATION DES OPÉRATEURS : UNE RÉFORME JUDICIEUSE À PARACHEVER
 
@@ -723,7 +682,6 @@ Contrairement aux Opco qui ont vu la perte de certaines missions compensée par 
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 Les associations Transitions Pro ont perdu environ un tiers de leur effectif. Les départs ont, sauf exception, été réalisés dans des conditions non conflictuelles. En effet, la gestion du CEP nécessitant une présence sur le terrain au sein des Fongecif, une partie des salariés n’a pas souhaité changer de lieu de travail à l’occasion de la création de ces associations Transitions Pro pour rejoindre les équipes du siège régional et ont quitté le nouvel organisme dans le cadre de plans de sauvegarde de l’emploi. Pour un effectif cible de 417 salariés en 2020, ce ne sont pas moins de 270 salariés qui ont quitté le réseau en 2019 et 2020, ainsi qu’un grand nombre de directeurs de Fongecif dans le contexte de cette réforme.
 
@@ -736,7 +694,6 @@ Le premier progrès lié à cette transformation est l’unification des systèm
 [^26]: 26 Par prélèvement sur les réserves des anciens Fongecif dans la limite d’un plafond. 27 Qui a dû être placée sous administration provisoire.
 
 <!-- p. 45 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 LA TRANSFORMATION DES OPÉRATEURS : UNE RÉFORME JUDICIEUSE À PARACHEVER
 
@@ -752,7 +709,6 @@ L’objectif de simplification voulu par la réforme de 2018 n’a pas été att
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -767,7 +723,6 @@ En conséquence, la Cour formule les deux recommandations suivantes :
 \2. développer au sein des opérateurs de compétences les actions communes à tout ou partie des branches professionnelles adhérentes ainsi que la mutualisation des moyens (opérateurs de compétences).
 
 <!-- p. 47 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 # Chapitre II
 
@@ -785,7 +740,6 @@ L’organisation de la démarche qualité et des contrôles participant à la lu
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 ## I - Des améliorations à poursuivre dans la régulation des certifications professionnelles
 
@@ -808,7 +762,6 @@ Afin de mieux adapter les certifications professionnelles aux besoins du marché
 [^29]: 29 Par exemple, celui délivré par le ministère de l’intérieur aux écoles de conduite, qui sont considérées comme des organismes de formation pour permettre de financer par le CPF la formation sanctionnée par l’obtention du permis de conduire.
 
 <!-- p. 49 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 UN EFFORT DE RATIONALISATION DE L’OFFRE DE FORMATION INABOUTI DANS UN MARCHÉ EN PLEINE MUTATION
 
@@ -830,7 +783,6 @@ Chaque certification a une durée de validité limitée à cinq ans. Passée sa 
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 Afin de remédier au défaut antérieur de sélectivité des dossiers, la réforme de 2018 a revu les critères d’enregistrement avec une attention particulière portée aux effets des certification en matière d’insertion professionnelle. Neuf critères principaux sont examinés pour l’inscription des certifications au RNCP et six au répertoire spécifique.
 
@@ -849,7 +801,6 @@ Cette nouvelle exigence de qualité des certifications a eu pour conséquence un
 S’agissant du répertoire spécifique, il appartient désormais aux organismes certificateurs, qui déposent une demande d’enregistrement ou de renouvellement d’une certification professionnelle, d'apporter la preuve d’une offre correspondant à un besoin en compétences sur le marché du travail. Le nombre de certifications enregistrées au répertoire spécifique est passé de 2 100 dossiers au 1er janvier 2019 à 1 000 seulement, du fait de nombreux rejets concernant les formations en bureautique, en langues ou en développement personnel, par exemple. Cette régulation a eu des conséquences importantes sur l’utilisation du compte personnel de formation (cf. chapitre III) puisque les formations inscrites au répertoire spécifique représentent environ la moitié des demandes de financement via le compte personnel de formation (CPF).
 
 <!-- p. 51 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 UN EFFORT DE RATIONALISATION DE L’OFFRE DE FORMATION INABOUTI DANS UN MARCHÉ EN PLEINE MUTATION
 
@@ -877,7 +828,6 @@ Dans ses observations définitives sur France compétences rendues publiques en 
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 ##### 2 - Des opérations de contrôle des organismes certificateurs à renforcer
 
@@ -890,7 +840,6 @@ En juillet 2022, au-delà des signalements réalisés à d’autres autorités d
 Afin d’améliorer ce contrôle, les bases des systèmes d’information de France compétences et de la Caisse des dépôts et consignations ont été unifiées en septembre 2022. Au lieu d’échanges de données entre institutions, la base de données des deux répertoires nationaux est désormais la base unique de référence du système d’information du CPF pour les certifications, à laquelle les certificateurs seront tenus d’être connectés. Cela permet à la fois de nourrir les instructions de demandes de renouvellement d’enregistrement et la politique de contrôle de France compétences, notamment sur le respect de la communication sur les certifications.
 
 <!-- p. 53 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 UN EFFORT DE RATIONALISATION DE L’OFFRE DE FORMATION INABOUTI DANS UN MARCHÉ EN PLEINE MUTATION
 
@@ -908,7 +857,6 @@ En réponse aux observations provisoires de la Cour sur les perspectives d’év
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 Dans le sens des attentes de la Cour, la Première ministre a confié à France compétences, en février 2023, la mission de réfléchir à une meilleure harmonisation des processus de construction des certifications professionnelles enregistrées au RNCP, délivrées par l’État, par les branches ou par les autres organismes certificateurs. Cette amélioration pourra passer par une meilleure collaboration entre les onze  commissions paritaires consultatives interministérielles ainsi qu’une articulation avec la commission de la certification professionnelle de France compétences. Ces réflexions devraient aboutir à la présentation en juin 2023 de scénarios d’évolution et l’établissement d’un plan d’action.
 
@@ -917,7 +865,6 @@ Les ministères interrogés par la Cour se sont en revanche montrés très rése
 La mise en cohérence des processus de construction des certifications professionnelles, qui vient d’être engagée et dont la nécessité et l’urgence est reconnue par tous, doit prendre en compte les particularités des diplômes professionnels rappelées par les ministères. Ce travail préalable d’harmonisation, notamment celui des critères utilisés, doit permettre d’ici 2030, de façon progressive et concertée, d’aboutir plus naturellement à une seule et même procédure d’enregistrement sous l’autorité de France compétences.
 
 <!-- p. 55 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 UN EFFORT DE RATIONALISATION DE L’OFFRE DE FORMATION INABOUTI DANS UN MARCHÉ EN PLEINE MUTATION
 
@@ -939,7 +886,6 @@ Au-delà de la qualité des titres et diplômes préparés, les pouvoirs publics
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 #### A - Un nouveau label de qualité – Qualiopi - pour bénéficier de financements publics
 
@@ -954,7 +900,6 @@ La certification Qualiopi a été rendue obligatoire pour bénéficier des finan
 [^32]: 32 Les conditions d'information du public sur les prestations proposées, les délais pour y accéder et les résultats obtenus ; l'identification précise des objectifs des prestations proposées et l'adaptation de ces prestations aux publics bénéficiaires, lors de la conception des prestations ; l'adaptation aux publics bénéficiaires des prestations et des modalités d'accueil, d'accompagnement, de suivi et d'évaluation mises en œuvre ; l'adéquation des moyens pédagogiques, techniques et d'encadrement aux prestations mises en œuvre ; la qualification et le développement des connaissances et compétences des personnels chargés de mettre en œuvre les prestations ; l'inscription et l'investissement du prestataire dans son environnement professionnel ; le recueil et la prise en compte des appréciations et des réclamations formulées par les parties prenantes aux prestations délivrées.
 
 <!-- p. 57 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 UN EFFORT DE RATIONALISATION DE L’OFFRE DE FORMATION INABOUTI DANS UN MARCHÉ EN PLEINE MUTATION
 
@@ -976,7 +921,6 @@ Conformément à ses pratiques, le Cofrac a confié la compétence pour délivre
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 Pour les nouveaux candidats, la simple recevabilité du dossier leur ouvre le droit de délivrer des certifications Qualiopi à des organismes de formation, avant même la réalisation par le Cofrac de l’audit dit « initial », qui intervient en réalité neuf à douze mois plus tard. Cet audit donne lieu à un rapport d'observation de l'activité du candidat avant que le Cofrac accorde ou non l’accréditation, au vu des écarts constatés par rapport au référentiel d’audit. Puis, lors d’un cycle de quatre ans, les organismes certificateurs sont contrôlés dans un délai périodique maximal de neuf à douze mois. Après cette période probatoire, les organismes de certification sont contrôlés tous les quinze mois. Un organisme de formation auquel a été refusée l’accréditation par le Cofrac pour devenir organisme certificateur peut créer une filiale pour présenter un nouveau dossier. L’existence ou non de liens organiques entre les organismes de formation et les organismes certificateurs qui leur délivrent le label Qualiopi n’est pas vérifiée.
 
@@ -993,7 +937,6 @@ Un organisme de formation intervenant en sous-traitance n’est pas soumis à l�
 [^34]: 34 Parmi ceux-ci, 16 étaient déjà accrédités (quatre dans le domaine de la formation professionnelle et 12 dans d’autres domaines) tandis que 18 autres candidataient pour la première fois, sans avoir jamais certifié dans d’autres domaines, probablement intéressés par un marché profitable et volumineux.
 
 <!-- p. 59 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 UN EFFORT DE RATIONALISATION DE L’OFFRE DE FORMATION INABOUTI DANS UN MARCHÉ EN PLEINE MUTATION
 
@@ -1011,7 +954,6 @@ Face à l’effet d'aubaine engendré par ce nouveau marché de la certification
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 Le Cofrac ne dispose que d’une faible visibilité sur l’activité des certificateurs qu’il a accrédités puisque le nom de l’organisme certificateur n’est pas mentionné dans la liste publique des organismes de formation certifiés Qualiopi. De surcroît, ni Cofrac, ni le ministère chargé du travail, ne connaissent le nombre d’organismes de formation auxquels a été refusée la certification par l’organisme certificateur.
 
@@ -1028,7 +970,6 @@ De fait, l’application des procédures standard du Cofrac, initialement conçu
 [^35]: 35 Elles sont de trois niveaux : l’observation d’écarts « véniels » ou critiques ; la suspension pour des dysfonctionnements notables en laissant du temps pour remédier aux défaillances ; le retrait l'accréditation. Il existe des procédures d'appel interne à deux niveaux : d'abord au niveau du comité de section, puis au niveau du conseil d’administration. Parallèlement, il reste toujours la possibilité de saisir le juge administratif.
 
 <!-- p. 61 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 UN EFFORT DE RATIONALISATION DE L’OFFRE DE FORMATION INABOUTI DANS UN MARCHÉ EN PLEINE MUTATION
 
@@ -1046,7 +987,6 @@ Il apparaît aussi nécessaire de vérifier si les sept critères et 32 indicate
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 D’autre part, le rôle des financeurs institutionnels en matière de contrôle doit être réaffirmé et l’articulation entre contrôle du service fait et contrôle de la qualité clarifié. S’agissant des opérateurs de compétences et des associations Transitions pro, le ministère chargé du travail devrait faire figurer ses attentes dans ce domaine dans les conventions d’objectifs et de moyens.
 
@@ -1061,7 +1001,6 @@ La réforme de 2018 et la pandémie ont accéléré la transformation du marché
 [^36]: 36 Selon le ministère chargé du travail, cette vérification est supposée avoir été faite par les agents des directions régionales de l'économie, de l'émploi, du travail et des solidarités (Dreets) lors de la déclaration d’activité de l’organisme de formation, en amont de la certification qualité. Il observe par ailleurs que le référentiel national qualité comprend des indicateurs portant sur l’adaptation des locaux, les moyens humains et les compétences des formateurs.
 
 <!-- p. 63 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 UN EFFORT DE RATIONALISATION DE L’OFFRE DE FORMATION INABOUTI DANS UN MARCHÉ EN PLEINE MUTATION
 
@@ -1083,7 +1022,6 @@ Ces derniers se sont adaptés très vite aux nouvelles règles du jeu et ont su 
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 Les exigences posées pour l’enregistrement des certifications professionnelles aux répertoires nationaux, d’une part, et pour l’obtention du label Qualiopi, d’autre part, ont représenté des contraintes fortes et un coût pour certains organismes. Elles n’ont en aucun cas freiné le développement du secteur, mais plutôt fait évoluer les conditions de la concurrence entre organismes avec un intérêt renouvelé pour la sous-traitance et l’accueil de publics aux statuts divers (jeunes en alternance, salariés, demandeurs d’emploi).
 
@@ -1098,7 +1036,6 @@ Face à ces évolutions de marché très rapides, des analyses plus approfondies
 Alors que depuis plusieurs années, la rentabilité de l’activité de formation imposait d’optimiser les coûts grâce à des programmes applicables à tous, la tendance actuelle est à une individualisation et une personnalisation des programmes de formation, rendues possibles grâce à l’intelligence artificielle.
 
 <!-- p. 65 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 UN EFFORT DE RATIONALISATION DE L’OFFRE DE FORMATION INABOUTI DANS UN MARCHÉ EN PLEINE MUTATION
 
@@ -1110,7 +1047,6 @@ Lors des visites en région,  la Cour n’a pas encore constaté de bouleverseme
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -1127,7 +1063,6 @@ En conséquence, la Cour formule les trois recommandations suivantes :
 \5. mieux prendre en compte la lutte contre la fraude dans la certification et le contrôle qualité en renforçant, de manière formalisée, les exigences vis-à-vis du Cofrac, des organismes certificateurs et des financeurs institutionnels ; en tirer un bilan d’ensemble en 2024 (ministère du travail, du plein emploi et de l’insertion).
 
 <!-- p. 67 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 # Chapitre III
 
@@ -1143,7 +1078,6 @@ Créé par la loi n° 2014-288 du 5 mars 2014 relative à la formation professio
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 ###### Les principales modifications apportées par la réforme de 2018
 
@@ -1164,7 +1098,6 @@ Le premier objectif de la réforme de 2018 concernant le CPF était de simplifie
 [^38]: 38 Quatre exceptions en vigueur avant la réforme de 2018 demeurent : le permis de conduire de catégorie B, les formations destinées aux créateurs et repreneurs d'entreprise, le bilan de compétences et la validation des acquis de l’expérience (VAE).
 
 <!-- p. 69 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 UN BILAN CONTRASTÉ DE LA PRIORITÉ DONNÉE AUX DÉMARCHES INDIVIDUELLES
 
@@ -1186,7 +1119,6 @@ C’est à partir de septembre 2020 que le recours au CPF s’est développé av
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 ###### Graphique n° 1 : évolution du nombre de dossiers et du coût du CPF
 
@@ -1197,7 +1129,6 @@ Le nombre annuel de dossiers qui était compris entre 500 000 et 600 000 de 2016
 La réforme a permis d’améliorer l’accès à la formation à l’initiative des individus eux-mêmes, mais aussi de quelques catégories de titulaires au CPF en particulier. S’agissant des salariés, la place des moins de 25 ans est passée de 3,5 % en 2019 à 9 % en 2021, montrant une appétence plus grande des jeunes actifs pour le nouvel outil. La part des salariés en préqualification qui était de 7,1 % avant l’ouverture de la plateforme Mon Compte Formation est passée à 16 % en 2021 ; celle des titulaires d’un CAP ou BEP de 17,7 % à 22 %. Ces progrès sont toutefois d’ampleur limitée à ce stade et devront être confirmés dans la durée.
 
 <!-- p. 71 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 UN BILAN CONTRASTÉ DE LA PRIORITÉ DONNÉE AUX DÉMARCHES INDIVIDUELLES
 
@@ -1217,7 +1148,6 @@ Au-delà, le démarchage téléphonique, qui touche un nombre élevé de França
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 En même temps que se développait la fraude, le coût du dispositif a progressé au-delà des prévisions, l’essor du dispositif n’étant entravé par aucune limite de financement (cf. chapitre V). En 2021, le coût du CPF pour France compétences s’est élevé à 2,6 Md€ alors que seulement 1,4 Md€ avait été inscrit à son budget initial.
 
@@ -1232,7 +1162,6 @@ La procédure de renouvellement par France compétences des certifications inscr
 Comme le montre l’annexe 5, ces mesures ont écarté immédiatement un certain nombre d’organismes de formation, mais des effets de rattrapage ont eu lieu. Au final, le nombre d’organismes de formation enregistrés au titre du CPF qui se situait à 21 364 début 2022 a atteint un point bas à 13 423 fin février avant de remonter à 15 788 le 1er août 2022, soit tout de même une baisse globale sur la période de 26 %. Le nombre actuel d’organismes de formation référencés sur la plateforme Mon Compte Formation est sensiblement le même.
 
 <!-- p. 73 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 UN BILAN CONTRASTÉ DE LA PRIORITÉ DONNÉE AUX DÉMARCHES INDIVIDUELLES
 
@@ -1254,7 +1183,6 @@ La lutte contre le démarchage au CPF a aussi donné lieu à plusieurs initiativ
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 La Caisse des dépôts et consignations a, pour sa part, intensifié au premier semestre 2022 son contrôle du service fait, compétence dévolue à tout organisme financeur, avec un ciblage sur plusieurs risques majeurs. Une commission réunissant des représentants du ministère chargé du travail, de France compétences et de la Caisse des dépôts et consignations examine chaque semaine, depuis la mi-2021, les cas d’irrégularités et les sanctions susceptibles d’être prononcées.
 
@@ -1265,7 +1193,6 @@ Quelles que soient leur vigueur et leur diversité, les mesures de lutte contre 
 [^44]: 44 Elle interdit la prospection commerciale, par téléphone, SMS, courriel et sur les réseaux sociaux visant à capter des données personnelles ou à conclure des contrats portant sur des actions de formation, sauf quelques exceptions. 45 Un deuxième s’est tenu en février 2023.
 
 <!-- p. 75 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 UN BILAN CONTRASTÉ DE LA PRIORITÉ DONNÉE AUX DÉMARCHES INDIVIDUELLES
 
@@ -1285,7 +1212,6 @@ Au 9 décembre 2022, la Caisse des dépôts et consignations avait déposé 46 p
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 #### C - La réorientation indispensable du CPF vers des objectif plus qualitatifs
 
@@ -1298,7 +1224,6 @@ La réforme de 2018 a eu pour effet positif de simplifier la liste des certifica
 En revanche, le CPF rénové est très en-deçà des attentes au regard de l’objectif de développement des compétences des actifs. Selon une enquête sur les usages du CPF conduite par France compétences et la direction de l'animation de la recherche, des études et des statistique (Dares), publiée en février 2023, huit formations sur dix visent au moins un objectif professionnel, mais beaucoup d’utilisateurs déclarent poursuivre à la fois des objectifs professionnels et personnels. Mais, au final, un tiers seulement des parcours de formation financés par le CPF débouche sur l’obtention d’une certification.
 
 <!-- p. 77 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 UN BILAN CONTRASTÉ DE LA PRIORITÉ DONNÉE AUX DÉMARCHES INDIVIDUELLES
 
@@ -1314,7 +1239,6 @@ En ce qui concerne la nature des formations financées, les résultats observés
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 ###### Graphique n° 2 : évolution des dossiers validés par typologie
 
@@ -1325,7 +1249,6 @@ Dans son référé de juillet 2022 sur France compétences, la Cour a recommand�
 Longtemps opposé à cette mesure, le Gouvernement a introduit le principe d’une « participation au financement de la formation éligible » à l’occasion du vote de la loi de finances pour 2023, dont seraient dispensés les demandeurs d’emploi et les salariés bénéficiant d’un abondement de leur employeur. Le texte d’application n’est toujours pas paru, la délégation générale à l’emploi et à la formation professionnelle (DGEFP) organisant au préalable une concertation avec les partenaires sociaux. Il est souhaitable que ce reste à charge ne réponde pas seulement à une
 
 <!-- p. 79 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 UN BILAN CONTRASTÉ DE LA PRIORITÉ DONNÉE AUX DÉMARCHES INDIVIDUELLES
 
@@ -1345,7 +1268,6 @@ L’offre de formation proposée dans le cadre du CPF est très abondante et pos
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 L’ergonomie de la plateforme Mon Compte Formation constitue aussi un enjeu crucial pour les utilisateurs dans la mesure où l’accès à une action de formation n’est pas toujours intuitif ni facile.
 
@@ -1360,7 +1282,6 @@ Le CPF a été conçu dès l’origine comme un dispositif ouvert aux cofinancem
 Les résultats sont, à ce stade, contrastés. En 2021, Pôle emploi était le principal cofinanceur (8,1 % du financement total), loin devant les régions (1,6 %), les entreprises (0,3 %), les Opco (0,1 %), les contributions personnelles des usagers étant de 4,2 %. Pour l’État, les régions et les branches professionnelles (par l’entremise des opérateurs de compétences), la Caisse des dépôts et consignations a ouvert la possibilité de
 
 <!-- p. 81 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 UN BILAN CONTRASTÉ DE LA PRIORITÉ DONNÉE AUX DÉMARCHES INDIVIDUELLES
 
@@ -1380,7 +1301,6 @@ Le choix récent du Gouvernement de ne pas imposer de reste à charge au titulai
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 Au-delà, le principe inscrit dans le code du travail selon lequel un abondement ne peut intervenir que lorsque le titulaire d’un compte a épuisé tous ses droits constitue une limite, a fortiori avec l’augmentation annuelle du disponible sur les comptes à venir. Un système plus proche d’une bonification, qui permettrait pour tout euro utilisé sur le montant disponible du titulaire d’un compte CPF de recevoir un cofinancement, donnerait une ampleur plus grande à ces derniers. Une clarification des dispositions du code du travail est souhaitable sur les diverses formes d’abondement à disposition des entreprises.
 
@@ -1397,7 +1317,6 @@ La réforme de 2018 a transféré le CEP des autres actifs, dits « actifs occup
 [^52]: 52 Deux groupements d’opérateurs dénommés Eva et Évolution interviennent dans douze régions de métropole et deux départements d’outre-mer. D’autres opérateurs interviennent en Corse et dans trois autres départements d’outre-mer.
 
 <!-- p. 83 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 UN BILAN CONTRASTÉ DE LA PRIORITÉ DONNÉE AUX DÉMARCHES INDIVIDUELLES
 
@@ -1419,7 +1338,6 @@ Il en résulte que les dotations annuelles prévues par France compétences pour
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 #### C - Le positionnement encore incertain de cet outil d’orientation
 
@@ -1436,7 +1354,6 @@ L’apport du CEP aux salariés bénéficiaires doit être mieux mesuré. Seuls 
 [^54]: 54 85 % des bénéficiaires de l’appui à la formalisation du projet jugent que leur situation est plus satisfaisante et 87 % que le CEP leur a été utile ; ces taux sont moins élevés pour les bénéficiaires du premier niveau d’accompagnement avec 65 % de réponse favorable aux deux questions.
 
 <!-- p. 85 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 UN BILAN CONTRASTÉ DE LA PRIORITÉ DONNÉE AUX DÉMARCHES INDIVIDUELLES
 
@@ -1452,7 +1369,6 @@ En outre, les responsabilités dans le suivi et la coordination du CEP pour l’
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 ###### ___________ CONCLUSION ET RECOMMANDATION __________
 
@@ -1469,7 +1385,6 @@ Elle rappelle sa recommandation formulée à l’issue du contrôle de France co
 [^55]: 55 Cour des comptes, France compétences, une situation financière préoccupante, référé précédemment cité.
 
 <!-- p. 87 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 # Chapitre IV
 
@@ -1485,7 +1400,6 @@ Contrairement aux démarches individuelles d’orientation et de formation qui v
 
 <!-- p. 88 -->
 <!-- entete-page: 88 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 ## I - Le financement public des plans de développement des compétences : un dispositif rendu inopérant par la crise sanitaire
 
@@ -1502,7 +1416,6 @@ Au total, entre 2015 et 2017, les montants alloués aux plans de développement 
 [^56]: 56 Historiquement, la France fait partie des pays qui privilégient les stages à l’extérieur de l’entreprise (cf. annexe 8 sur l’implication des entreprises en Europe dans la formation de leurs salariés), même si, au cours des dernières années, la formation en situation de travail, au sein de l’entreprise, est encouragée. 57 Cf. Céreq-Dares-France compétences, enquête Formation Employeur 2020.
 
 <!-- p. 89 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 LES PLANS DE DÉVELOPPEMENT DES COMPÉTENCES ET LES TRANSITIONS PROFESSIONNELLES : LES POINTS FAIBLES DE LA RÉFORME
 
@@ -1510,10 +1423,8 @@ LES PLANS DE DÉVELOPPEMENT DES COMPÉTENCES ET LES TRANSITIONS PROFESSIONNELLES
 
 2020, 560 M€ en 2021 et 540 M€ en 2022, en forte baisse par rapport à la période antérieure (cf. tableau ci-après). La dotation prévue par France compétences en 2023 se situe à un niveau proche (550 M€).
 
-###### Tableau n° 2 : contributions légalement obligatoires des entreprises affectées aux plans de développement des compétences58
-
 <!-- tableau id=p089-t255 pages=89 -->
-Tableau n° 2 :  contributions légalement obligatoires des entreprises affectées aux plans de développement des compétences58
+- **Titre** : Tableau n° 2 :  contributions légalement obligatoires des entreprises affectées aux plans de développement des compétences58
 
 | En M€ | + | 2015 | 2016 | 2017 | 2018 | 2019* | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1526,7 +1437,7 @@ Tableau n° 2 :  contributions légalement obligatoires des entreprises affecté
 | Entreprises entre 50 et 299 salariés | Collecte Opca | 157 | 110 | 116 | 121 |  |  |  |  |
 | Total |  | 890 | 843 | 901 | 732 |  | 523,5 | 560 | 540 |
 
-* Les données pour 2019 ne sont pas disponibles.   ** Fonds paritaire de sécurisation des parcours professionnels (supprimé au 1er janvier 2019 lors de la création de France compétences)  *** Dotation prévisionnelle Source : Cour des comptes (à partir de l’annexe annuelle au projet de loi de finances sur la formation professionnelle (2015-2018) et des données transmises par France compétences (2019-2022)
+- **Note** : * Les données pour 2019 ne sont pas disponibles. ** Fonds paritaire de sécurisation des parcours professionnels (supprimé au 1er janvier 2019 lors de la création de France compétences) *** Dotation prévisionnelle Source : Cour des comptes (à partir de l’annexe annuelle au projet de loi de finances sur la formation professionnelle (2015-2018) et des données transmises par France compétences (2019-2022)
 <!-- /tableau -->
 
 La baisse de cette dotation s’explique par la priorité accordée par le Gouvernement à d’autres dispositifs financés à partir des contributions légales, comme l’apprentissage et le CPF, les premières bénéficiant aux entreprises. La situation financière critique de France compétences depuis 2019 (cf. chapitre V) a aussi limité les possibilités d’augmentation de l’enveloppe. En 2022, alors qu’elle pouvait, selon l’encadrement prévu par décret, représenter entre 4 % et 30 % des ressources de France compétences59, c’est un taux proche du plancher (6,89 %) qui a été retenu.
@@ -1535,7 +1446,6 @@ La baisse de cette dotation s’explique par la priorité accordée par le Gouve
 
 <!-- p. 90 -->
 <!-- entete-page: 90 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 Rapportés au nombre d’entreprises de 50 salariés et moins, les dotations alloués aux Opco sont faibles, même si toutes les entreprises ne présentent pas de dossiers chaque année. Si toutes les entreprises de moins de 50 salariés avaient sollicité leur Opco, le montant moyen disponible pour chacune se serait élevé à 467 € en 2020 et 506 € en 2021. Par salarié employé dans une entreprise de 50 salariés, ce montant aurait été encore plus faible : 75 € en 2020 et 82 € en 2021.
 
@@ -1550,7 +1460,6 @@ Il reste qu’il est difficile de gérer des crédits dont le montant n’est co
 [^60]: 60 Selon l’article L. 6321-2 du code du travail, ce sont les formations qui conditionnent l’exercice d’une activité ou d’une fonction en application d’un texte.
 
 <!-- p. 91 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 LES PLANS DE DÉVELOPPEMENT DES COMPÉTENCES ET LES TRANSITIONS PROFESSIONNELLES : LES POINTS FAIBLES DE LA RÉFORME
 
@@ -1570,7 +1479,6 @@ En dépit de marges limitées, France compétences pourrait envisager d’attrib
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 ##### 4 - Des prélèvements sur les réserves des Opco pour pallier leur difficulté à trouver des financements externes
 
@@ -1578,22 +1486,19 @@ Dans les conventions pluriannuelles entre l’État et les Opco, l’un des obje
 
 L’État comptait notamment sur des dynamiques au sein des branches professionnelles pour développer les contributions obligatoires conventionnelles63. Les montants collectés, autour de 500 M€ par an avec toutefois une progression en 2020 et 2021 (cf. tableau suivant), sont à peu près comparables aux ressources provenant des contributions légales, mais ils n’ont pas compensé leur baisse depuis la réforme de 2018. Elles concernent généralement un nombre limité de branches dans chaque Opco, au total de l’ordre de 80 à 85. Elles sont, en outre, inégalement pratiquées selon les branches, ce qui conduit à des situations très variables selon les Opco. Très utilisées par les branches des Opco Uniformation et Afdas, elles ne dépassent pas 5 % de la collecte chez quatre Opco (Opcommerce, Ocapiat, Opco 2i et Atlas).
 
-###### Tableau n° 3 : montant des contributions conventionnelles de 2015 à 2021
-
 <!-- tableau id=p092-t503 pages=92 -->
-Tableau n° 3 :  montant des contributions conventionnelles de 2015 à 2021
+- **Titre** : Tableau n° 3 :  montant des contributions conventionnelles de 2015 à 2021
 
 | En M€ | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montant | 488 | 494 | 526 | 525 | 557 | 604 | 739 |
-<!-- /tableau -->
 
-Source : Cour des comptes (à partir de l’annexe annuelle au projet de loi de finances sur la formation professionnelle) – Nota : les données d’un exercice sont parfois révisées les années suivantes. Le tableau prend en compte ces actualisations.
+- **Source** : Cour des comptes (à partir de l’annexe annuelle au projet de loi de finances sur la formation professionnelle) – Nota : les données d’un exercice sont parfois révisées les années suivantes. Le tableau prend en compte ces actualisations.
+<!-- /tableau -->
 
 [^63]: 63 Ces contributions sont décidées par accord de branche et s’imposent aux entreprises. Les branches restent maîtresses de leur emploi, soit pour le financement d’actions collectives de formation, soit en complément d’autres sources de financement des plans de développement des compétences ou en cofinancement du compte personnel de formation.
 
 <!-- p. 93 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 LES PLANS DE DÉVELOPPEMENT DES COMPÉTENCES ET LES TRANSITIONS PROFESSIONNELLES : LES POINTS FAIBLES DE LA RÉFORME
 
@@ -1615,7 +1520,6 @@ Face aux circonstances imprévues de la crise sanitaire, l’État a transformé
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 En 2020, le FNE-Formation, même s’il n’a pas connu l’ampleur du dispositif d’activité partielle, a quantitativement répondu aux attentes du Gouvernement pour les secteurs les plus touchés par la crise. Au 31 décembre 2020, 205 000 dossiers de formation ont été reçus des entreprises qui ont placé 437 000 salariés en formation pour un total de plus de 7,6 millions d’heures de formation. Dans chaque Opco, les branches ont été diversement concernées, à proportion de leur réduction d’activité pendant la crise sanitaire et de leur recours à l’activité partielle.
 
@@ -1626,7 +1530,6 @@ Avec la réorientation opérée fin 2020, le recours au FNE-Formation pour des m
 [^65]: 65 Cour des comptes, Préserver l'emploi : le ministère du travail face à la crise sanitaire, rapport public thématique, juillet 2021, pages 69 et suivantes. 66 France stratégie et inspection générale des finances, Deuxième rapport du comité d’évaluation du plan France Relance, décembre 2022, pages 369 à 410 pour les développements relatifs à l’APLD et au FNE-Formation.
 
 <!-- p. 95 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 LES PLANS DE DÉVELOPPEMENT DES COMPÉTENCES ET LES TRANSITIONS PROFESSIONNELLES : LES POINTS FAIBLES DE LA RÉFORME
 
@@ -1650,7 +1553,6 @@ Les conventions d’objectifs et de performance 2020-2022 entre l’État et les
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 TPE-PME à la formation, mesurée par le nombre d’actions de formation les concernant. Celui-ci a été atteint par l’ensemble des Opco. Pour autant, ce résultat favorable doit être nuancé puisqu’il tient pour une part importante à l’apparition du FNE-Formation de crise et au développement sans précédent de l’apprentissage depuis 2020.
 
@@ -1669,7 +1571,6 @@ Le projet de loi de finances pour 2023 a levé l’incertitude sur l’avenir du
 [^68]: 68 Leurs marges résident dans l’organisation du soutien de proximité aux TPE-PME, la promotion des métiers, notamment à destination des potentiels apprentis, le soutien à l’investissement des centres de formation des apprentis (CFA) ainsi que les prélèvements sur les réserves, de moins en moins aisés.
 
 <!-- p. 97 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 LES PLANS DE DÉVELOPPEMENT DES COMPÉTENCES ET LES TRANSITIONS PROFESSIONNELLES : LES POINTS FAIBLES DE LA RÉFORME
 
@@ -1691,7 +1592,6 @@ Ces propositions doivent être examinées avec prudence. L’efficience des mesu
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 Dans l’annexe au projet de loi de finances pour 2023 sur la formation professionnelle, cet effort est estimé en 2020 à 11,9 Md€. Mais les outils d’évaluation périodique de la dépense de formation des entreprises gagneraient à être améliorés, ce dont convient la Dares. Son objectif à terme est de retracer dans les documents budgétaires annuels les résultats de l’année précédente. Dans ce cadre ou dans celui d’études plus spécifiques, il conviendra plus particulièrement d’apprécier la situation des entreprises de 50 à 299 salariés afin de proposer, le cas échéant, des mesures les concernant.
 
@@ -1704,7 +1604,6 @@ Au-delà des aspirations individuelles, les transitions professionnelles sont li
 [^70]: 70 Jusqu’en 2014, la déductibilité à l’impôt sur les société des dépenses de formation engagées par les entreprises leur imposait de renseigner un document fiscal qui permettait in fine d’en évaluer le montant global. Cette obligation ayant disparu, les seules informations disponibles sont issues d’extrapolations à partir de sondages auprès des entreprises ou d’enquêtes désormais conduites dans un cadre européen tous les cinq ans. 71 Centre Inffo-CSA, Le baromètre de la formation professionnelle 2023, quatrième édition, février 2023.
 
 <!-- p. 99 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 LES PLANS DE DÉVELOPPEMENT DES COMPÉTENCES ET LES TRANSITIONS PROFESSIONNELLES : LES POINTS FAIBLES DE LA RÉFORME
 
@@ -1724,7 +1623,6 @@ La loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnell
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 À la demande des partenaires sociaux, la réforme a également conservé un dispositif de formation en alternance qui nécessite un projet commun entre l’entreprise et le salarié. Le dispositif de reconversion ou promotion par alternance, appelé Pro-A, a ainsi remplacé les anciennes périodes de professionnalisation. Son financement a été confié aux Opco, au même titre que les autres dispositifs d’alternance.
 
@@ -1739,7 +1637,6 @@ Le contexte de la crise sanitaire a engendré une inflexion, limitée dans son a
 Par ailleurs, en janvier 2021, le dispositif des transitions collectives, couramment appelé « Transco », a été lancé par le ministère chargé du travail, avec le soutien des partenaires sociaux. Il offre un cadre permettant aux employeurs d'anticiper les mutations économiques de leurs secteurs et aux salariés d'être accompagnés dans leur reconversion. Ce dispositif vise à la fois à favoriser la mobilité professionnelle et les reconversions à l'échelle d'un territoire, en évitant la mise au chômage. Son accès s'opère soit via les entreprises concernées par les métiers fragilisés éligibles au dispositif, qui déposent un dossier collectif, soit via les salariés exerçant un métier recensé sur cette liste et qui déposent un dossier individuel.
 
 <!-- p. 101 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 LES PLANS DE DÉVELOPPEMENT DES COMPÉTENCES ET LES TRANSITIONS PROFESSIONNELLES : LES POINTS FAIBLES DE LA RÉFORME
 
@@ -1753,23 +1650,20 @@ Les branches professionnelles et les Opco mobilisent principalement la Pro-A : 4
 
 Le réseau des associations Transitions Pro gère principalement les projets de transition professionnelle (PTP) et le dispositif en faveur des salariés démissionnaires ; il contribue aussi aux transitions collectives. Les principaux résultats obtenus au niveau national par ce réseau sont globalement modestes, comme le montre le tableau suivant.
 
-###### Tableau n° 4 : demandes enregistrées et financées au titre des dispositifs de transition professionnelle
-
 <!-- tableau id=p101-t415 pages=101 -->
-Tableau n° 4 :  demandes enregistrées et financées au titre des dispositifs de transition professionnelle
+- **Titre** : Tableau n° 4 :  demandes enregistrées et financées au titre des dispositifs de transition professionnelle
 
 | Demandes › Projets de transition professionnelle (au 23 août pour 2022) › Salariés démissionnaires (au 25 octobre pour 2022) › Transco | 2020 › 25 077 demandes enregistrées et 15 860 demandes financées › 10 564 demandes enregistrées, dont 10 144 acceptées | 2021 › 28 626 demandes enregistrées et 20 381 demandes financées › 16 430 demandes enregistrées, dont 15 904 acceptées › 78 dossiers d'entreprises | 2022 (partiel) › 27 409 demandes enregistrées et 19 315 demandes financées › 20 106 demandes enregistrées, dont 19 410 acceptées › 183 dossiers d'entreprises |
 | --- | --- | --- | --- |
 | (au 10 octobre pour 2022) | - | acceptés et 108 dossiers individuels acceptés | (établissements) acceptés et 283 dossiers individuels acceptés |
-<!-- /tableau -->
 
-Source : Certif’ Pro
+- **Source** : Certif’ Pro
+<!-- /tableau -->
 
 En ce qui concerne la VAE, il n'existe pas de système d'information unique qui permette de suivre les candidats jusqu'à l’obtention de la certification. Néanmoins, sur la base de consolidations et d'extrapolations, le ministère chargé du travail fait état pour 2018 de 62 000 candidats, dont
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 38 700 s’étant présentés devant un jury et 24 000 qui ont obtenu le certificat visé ; en 2019, sur 55 000 candidats, 36 100 se sont présentés devant un jury et 22 000 ont obtenu le certificat visé.
 
@@ -1782,7 +1676,6 @@ De ce point de vue, le défaut d’enregistrement national au moins des résulta
 Il n’existe d’ailleurs pas non plus de véritable pilotage stratégique de la transition professionnelle qui reste éclatée entre, d'une part, une réponse des pouvoirs publics à une crise de l'emploi, dispersée dans sa mise en œuvre entre de nombreux acteurs, et, d'autre part, celle des salariés désireux de se qualifier pour s'inscrire dans une logique de reconversion ou de promotion sociale. Cette double approche de la transition professionnelle, plutôt collective pour la première et individuelle pour la seconde, continue aujourd’hui encore d’organiser la réponse opérationnelle aux besoins de transition professionnelle en distinguant deux réseaux : les associations Transitions Pro et les Opco. Elle doit être dépassée tant le clivage entre les besoins individuels et collectifs n’a guère de sens.
 
 <!-- p. 103 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 LES PLANS DE DÉVELOPPEMENT DES COMPÉTENCES ET LES TRANSITIONS PROFESSIONNELLES : LES POINTS FAIBLES DE LA RÉFORME
 
@@ -1802,7 +1695,6 @@ De nombreuses difficultés tiennent à la règlementation applicable aux nouveau
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 Le développement de la Pro-A se heurte, pour sa part, à trois freins identifiés. Pour y recourir, l’entreprise doit relever d’une branche professionnelle qui a conclu un accord collectif portant sur ce dispositif, étendu par le ministère chargé du travail.  Les certifications professionnelles éligibles au dispositif Pro-A doivent être énumérées dans cet accord, ce qui en limite le recours. Enfin, un avenant au contrat de travail est nécessaire, le salarié devenant le temps de sa reconversion un alternant, ce qui ne l’encourage pas à s’engager dans cette voie.
 
@@ -1817,7 +1709,6 @@ L’enveloppe consacrée à la Pro-A est, de même, en forte baisse par rapport 
 À l'occasion d'une rencontre organisée par l’association Transitions Pro Île-de-France sur les transitions professionnelles, le 7 octobre 2022, la ministre déléguée à l'enseignement et aux formations professionnelles
 
 <!-- p. 105 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 LES PLANS DE DÉVELOPPEMENT DES COMPÉTENCES ET LES TRANSITIONS PROFESSIONNELLES : LES POINTS FAIBLES DE LA RÉFORME
 
@@ -1841,7 +1732,6 @@ Alors que les mutations économiques s'accélèrent et que les besoins en reconv
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 ##### 2 - Un rapprochement opérationnel des associations Transitions Pro et des Opco pour redynamiser les transitions professionnelles
 
@@ -1854,7 +1744,6 @@ Dans cette hypothèse, les Opco devraient mettre en place des commissions parita
 [^77]: 77 Les Opco sont des organismes nationaux et de branches pour l’essentiel, tandis que les associations Transitions Pro sont régionales et interprofessionnelles, accueillant, dans le cadre de transitions individuelles, tous les salariés quel que soit leur secteur d’activité. 78 Certains Opca disposaient de l’agrément leur permettant de gérer aussi le CIF. 79 Si les plus grosses d’entre elles, comme celles d’Île-de-France et d’Auvergne-Rhône-Alpes, gèrent respectivement 10 000 et 6 500 dossiers par an pour des montant engagés de 185 M€ et 66 M€, la plupart des autres ne gèrent que quelques centaines de dossiers par an.
 
 <!-- p. 107 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 LES PLANS DE DÉVELOPPEMENT DES COMPÉTENCES ET LES TRANSITIONS PROFESSIONNELLES : LES POINTS FAIBLES DE LA RÉFORME
 
@@ -1876,12 +1765,10 @@ Ces deux dispositifs ont déjà une certaine proximité. Les formations suscepti
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 Une unification de deux outils qui participent assez largement d’une même finalité irait dans le sens de la réforme de 2018 qui n’a pas été poussée à son terme. Ce CPF unifié verrait sa gestion financière confiée à la Caisse des dépôts et consignations, y compris dans sa dimension transition professionnelle. Pour autant, compte tenu du coût d’un projet de transition professionnelle qui est souvent très supérieur à celui d’un achat de formation dans le cadre du CPF de droit commun, l’avis préalable d’une commission paritaire (soit de l’association Transitions Pro comme actuellement, soit de l’Opco concerné par la demande si la gestion de l’ensemble des transitions professionnelles leur était confiée à l’avenir) serait conservé.
 
 <!-- p. 109 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 LES PLANS DE DÉVELOPPEMENT DES COMPÉTENCES ET LES TRANSITIONS PROFESSIONNELLES : LES POINTS FAIBLES DE LA RÉFORME
 
@@ -1904,7 +1791,6 @@ En conséquence, la Cour formule les quatre recommandations suivantes :
 \10. unifier la gestion financière du compte personnel de formation (CPF) et du CPF de transition professionnelle (ministère du travail, du plein emploi et de l’insertion, Caisse des dépôts et consignations).
 
 <!-- p. 111 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 # Chapitre V
 
@@ -1920,7 +1806,6 @@ Dès la mise en œuvre de la réforme du financement de l’apprentissage, au 1e
 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 #### A - Des déficits récurrents
 
@@ -1935,33 +1820,28 @@ Selon la direction générale du Trésor, la crise sanitaire survenue en mars 20
 Outre la baisse de ses ressources, France compétences a dû faire face de 2020 à 2022 à une forte progression de ses deux principales dépenses qui fonctionnent comme des dépenses « de guichet », c’est-à-dire sans plafond annuel. L’apprentissage, qui constituait une priorité de la réforme de 2018, a connu une progression très supérieure aux prévisions : dans le secteur privé, le nombre d’entrées en contrat d’apprentissage a progressé de 46 % en 2020 puis de 38 % en 2021. En 2022, il a encore progressé, de 13,3 %, atteignant 808 781 bénéficiaires. Cette évolution s’est traduite par un surcoût important dans les comptes de France compétences et des Opco. Parallèlement, le coût du compte personnel de formation (CPF) a progressé au-delà des prévisions budgétaires de France compétences, occasionnant un dépassement de 213 M€ en 2020 et de 1,2 Md€ en 2021. Pour 2022, la prévision (2,6 Md€) prenait mieux en compte cette progression dans le budget initial. La forte baisse des dépenses observée au cours des deux derniers mois de l’année a permis d’aboutir à un montant de dépenses légèrement en-deçà (2,5 Md€).
 
 <!-- p. 113 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 DES PROBLÈMES MAJEURS NON RÉSOLUS DE FINANCEMENT ET DE PILOTAGE STRATÉGIQUE
 
 113
 
-###### Tableau n° 5 : dépenses prévisionnelles et exécutées au titre du CPF dans le budget de France compétences
-
 <!-- tableau id=p113-t210 pages=113 -->
-Tableau n° 5 : dépenses prévisionnelles et exécutées au titre du CPF dans le budget de France compétences
+- **Titre** : Tableau n° 5 : dépenses prévisionnelles et exécutées au titre du CPF dans le budget de France compétences
 
 | En M€ | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- |
 | Dépenses inscrites au budget initial | 973 | 1 417 | 2 600 |
 | Dépenses exécutées | 1 186 | 2 635 | 2 511* |
 
-* Données d’exécution présentées en avril 2023. Source : France compétences
+- **Note** : * Données d’exécution présentées en avril 2023. Source : France compétences
 <!-- /tableau -->
 
 ##### 2 - Le recours récurrent à des mesures exceptionnelles pour financer des déséquilibres structurels
 
 France compétences et sa tutelle ont dû recourir à des expédients pour combler le déficit structurel et les besoins récurrents de trésorerie. Les déséquilibres structurels de France compétences engendrent des besoins permanents de trésorerie auxquels l’opérateur fait face grâce à la possibilité prévue dans ses textes constitutifs de recourir à des emprunts d’une durée inférieure à un an. Considéré comme exceptionnel au départ, le recours aux concours bancaires est devenu récurrent, de nouveaux emprunts permettant de rembourser les précédents avec des montants toujours plus élevés.
 
-###### Tableau n° 6 : recours de France compétences à l’emprunt de court terme
-
 <!-- tableau id=p113-t464 pages=113 -->
-Tableau n° 6 : recours de France compétences à l’emprunt de court terme
+- **Titre** : Tableau n° 6 : recours de France compétences à l’emprunt de court terme
 
 | En M€ | 2019 | sept.2020 – sept. 2021 | sept.2021 – sept. 2022 | sept.2022 – sept. 2023* |
 | --- | --- | --- | --- | --- |
@@ -1976,14 +1856,11 @@ Outre le fait que le financement d’un déficit structurel par une mesure de co
 
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 Le recours à l’emprunt n’étant pas suffisant face à l’ampleur des déficits, l’État s’est trouvé contraint de combler, au moins en partie, le déficit de son opérateur en lui octroyant depuis 2021 cinq dotations exceptionnelles pour un montant total de 8,43 Md€ en trois ans.
 
-###### Tableau n° 7 : dotations exceptionnelles de l’État à France compétences
-
 <!-- tableau id=p114-t345 pages=114 -->
-Tableau n° 7 :  dotations exceptionnelles de l’État à France compétences
+- **Titre** : Tableau n° 7 :  dotations exceptionnelles de l’État à France compétences
 
 | Exercice | Loi | Montant |
 | --- | --- | --- |
@@ -1995,16 +1872,15 @@ Tableau n° 7 :  dotations exceptionnelles de l’État à France compétences
 | › | Loi n° 2022-1499 du 1er décembre 2022 de finances rectificative pour 2022 | 2 Md€ |
 | ›› 2023 | Loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023 | 1,68 Md€ |
 | Total |  | 8,43 Md€ |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Ces dotations de l’État ont représenté presque un tiers du produit des contributions obligatoires légales versées par les entreprises en 2021 et 40 % en 2022, selon les prévisions faites par France compétences. Ce dernier n’ayant aucune visibilité sur la date et le montant de certaines de ces subventions exceptionnelles explique que, par précaution, il négocie des emprunts d’un encours très supérieur au montant finalement nécessaire, ce qui occasionne des frais inutiles.
 
 Ces mesures exceptionnelles n’ont pas empêché France compétences d’enregistrer des déficits d’un montant élevé depuis 2020 de 4,62 Md€ en 2020 et 2,9 Md€ en 2021. Pour 2022, un nouveau déficit de 2,2 Md€ est attendu, en dépit de dotations exceptionnelles de l’État d’un montant total de 4 Md€. Le budget 2023 a été lui aussi voté en déficit de 2,1 Md€, malgré la dotation exceptionnelle de l’État inscrite en loi de finances initiale.
 
 <!-- p. 115 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 DES PROBLÈMES MAJEURS NON RÉSOLUS DE FINANCEMENT ET DE PILOTAGE STRATÉGIQUE
 
@@ -2024,7 +1900,6 @@ En 2023, le déficit prévisionnel (hors subvention exceptionnelle) serait supé
 
 <!-- p. 116 -->
 <!-- entete-page: 116 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 ###### Schéma n° 5 : budget 2022 de France compétences révisé en avril 2023
 
@@ -2035,7 +1910,6 @@ Source : Cour des comptes, d’après données France compétences et lois de fi
 Source : Cour des comptes, d’après données France compétences et lois de finances
 
 <!-- p. 117 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 DES PROBLÈMES MAJEURS NON RÉSOLUS DE FINANCEMENT ET DE PILOTAGE STRATÉGIQUE
 
@@ -2059,7 +1933,6 @@ Pour 2023, France compétences prévoit, selon des données révisées en avril,
 
 <!-- p. 118 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 Sur la base du coût de l’apprentissage prévu pour 2022, soit 8,5 Md€ hors report de charges de 2021 sur 2022, l’objectif fixé pour la fin du quinquennat devrait se traduire par des dépenses de l’ordre de 10 Md€ au moins pour France compétences, en tenant compte de la baisse des niveaux de prise en charge déjà décidée. Certains facteurs sont toutefois susceptibles de faire évoluer ce coût prévisionnel, sans qu’il soit possible d’en mesurer l’importance : l’éventuel reste à charge qui pourrait résulter de la baisse des niveaux de prise en charge, l’évolution de la typologie de l’apprentissage, la place de l’apprentissage dans l’enseignement supérieur ou une variation du taux de rupture de contrats (celui-ci a été revu à la hausse par la Dares de 15 % à 22 % fin 2022).
 
@@ -2072,7 +1945,6 @@ La Caisse des dépôts et consignations a récemment tenté d’évaluer le coû
 [^82]: 82 L’objectif porte sur les contrats d’apprentissage dans le secteur privé (711 673 en 2021) et le secteur public (21 521 en 2021).
 
 <!-- p. 119 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 DES PROBLÈMES MAJEURS NON RÉSOLUS DE FINANCEMENT ET DE PILOTAGE STRATÉGIQUE
 
@@ -2094,7 +1966,6 @@ Le premier concerne la contribution de France compétences au financement de la 
 
 <!-- p. 120 -->
 <!-- entete-page: 120 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 S’agissant du montant, le projet de loi de finances pour 2023 prévoit une contribution de France compétences à hauteur de 800 M€, deux fois moins élevée qu’en 2022 (1,684 M€). En outre, mais à titre ponctuel, l’État devrait reverser en 2023 à France compétences un montant de 230 M€ correspondant à une partie des crédits du fonds de concours non consommés dans le cadre du PIC. Le ministère du travail, du plein emploi et de l’insertion n’a donné aucune indication sur le caractère temporaire ou durable de cette baisse, qui intervient au cours d’une année de prolongation pour l’achèvement du PIC, dans l’attente d’un nouveau plan pluriannuel.
 
@@ -2107,7 +1978,6 @@ Cet effet positif ayant été pris en compte en 2022, France compétences envisa
 [^84]: 84 La contribution unique à la formation professionnelle et à l'alternance (Cufpa) et la contribution au CPF des salariés en contrat à durée déterminée (CPF-CDD).
 
 <!-- p. 121 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 DES PROBLÈMES MAJEURS NON RÉSOLUS DE FINANCEMENT ET DE PILOTAGE STRATÉGIQUE
 
@@ -2129,7 +1999,6 @@ Dès lors, l’inscription en base budgétaire d’une subvention de l’État a
 
 <!-- p. 122 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 Cette subvention pérenne, dont le montant serait ajusté annuellement, corrigerait aussi certaines limites du mode de financement de France compétences apparues lors de la crise sanitaire. Ses ressources, uniquement assises sur la masse salariale des entreprises, présentent un caractère procycliques puisqu’elles tendent à diminuer lorsque l’activité économique se contracte, alors que les besoins de formation continue devraient s’accroître avec les transitions professionnelles.
 
@@ -2144,7 +2013,6 @@ Ces financements exceptionnels ont contribué à brouiller les frontières entre
 [^86]: 86 Volet « taxe d’apprentissage » de la contribution unique à la formation professionnelle (Cufpa) et contribution supplémentaire à l’apprentissage. 87 Hors financements directs par les entreprises. Les financements de l’État pris en compte ne prennent pas en considération ceux réalisés auprès d’organismes intermédiaires tels les Opco, Pôle emploi ou les régions (dans le cadre du plan d’investissement dans les compétences).
 
 <!-- p. 123 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 DES PROBLÈMES MAJEURS NON RÉSOLUS DE FINANCEMENT ET DE PILOTAGE STRATÉGIQUE
 
@@ -2168,7 +2036,6 @@ Les circonstances de la crise sanitaire ont pu expliquer cette imbrication crois
 
 <!-- p. 124 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 ## II - Un déficit de stratégie face aux transformations en cours de la formation professionnelle
 
@@ -2185,7 +2052,6 @@ Depuis 2019, quelques bilans quantitatifs, qualitatifs et financiers ont été r
 [^91]: 91 Cour des comptes, référé du 2 avril 2021 précédemment cité.
 
 <!-- p. 125 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 DES PROBLÈMES MAJEURS NON RÉSOLUS DE FINANCEMENT ET DE PILOTAGE STRATÉGIQUE
 
@@ -2203,7 +2069,6 @@ Il manque à ce stade une coordination d’ensemble de l’évaluation de la for
 
 <!-- p. 126 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 ##### 3 - La plateforme Agora, une source de données enfin disponible
 
@@ -2222,7 +2087,6 @@ Au sein du ministère chargé de l’emploi, la délégation générale à l’e
 [^94]: 94 Trois jeux de données, régulièrement actualisées, sont disponibles depuis juillet 2022 : l’offre de formation, les formations engagées et les usagers.
 
 <!-- p. 127 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 DES PROBLÈMES MAJEURS NON RÉSOLUS DE FINANCEMENT ET DE PILOTAGE STRATÉGIQUE
 
@@ -2244,7 +2108,6 @@ Enfin, l’Opco 2i n’est pas partenaire de l’outil DataViz Territoires d’i
 
 <!-- p. 128 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 Au niveau central, la coordination entre la DGEFP et la direction
 
@@ -2261,7 +2124,6 @@ Enfin, des enjeux majeurs tels que la lutte contre le développement de la fraud
 [^97]: 97 Fonds de modernisation de l’industrie, appel à manifestation d’intérêt « compétences et métiers d’avenir » de France 2030, appel à projets « Industrie du Futur ». 98 La nouvelle conception du CPF sur le modèle d’un site d’achat en ligne a contribué à son développement, mais elle privilégie les choix individuels par rapport à des objectifs d’intérêt général comme le choix de formations liées aux métiers d’avenir ou concourant à l’employabilité des salariés et de demandeurs d’emploi. De même, les dotations attribuées aux Opco pour le soutien des plans de développement des compétences des entreprises peuvent répondre aussi bien à des enjeux communs à une filière ou un secteur économique qu’être réaffectées aux branches professionnelles sans orientation particulière.
 
 <!-- p. 129 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 DES PROBLÈMES MAJEURS NON RÉSOLUS DE FINANCEMENT ET DE PILOTAGE STRATÉGIQUE
 
@@ -2283,7 +2145,6 @@ Sans pour autant reprendre l’organisation antérieure à la réforme, qui pré
 
 <!-- p. 130 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 b) Les enjeux de gouvernance des dispositifs gérés par la Caisse des dépôts et consignations
 
@@ -2298,7 +2159,6 @@ Il apparaît peu cohérent que les partenaires sociaux ne soient pas associés, 
 [^99]: 99 L’article L. 6323-8 du code du travail prévoit la possibilité pour les usagers du CPF de disposer d’un passeport d’orientation, de formation et de compétences. Il sera valable tout au long de la vie et regroupera des informations personnelles préchargées par la Caisse des Dépôts ou déclarées par son titulaire concernant sa carrière, sa formation et ses qualifications. Il proposera aux actifs la publication de leurs acquis sous la forme d'un curriculum vitae et d'attestations, infalsifiables et à valeur probante.
 
 <!-- p. 131 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 DES PROBLÈMES MAJEURS NON RÉSOLUS DE FINANCEMENT ET DE PILOTAGE STRATÉGIQUE
 
@@ -2323,7 +2183,6 @@ Elle rappelle aussi sa recommandation formulée à l’issue du contrôle de Fra
 [^100]: 100 Cour des comptes, France compétences, une situation financière préoccupante, référé précédemment cité.
 
 <!-- p. 133 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 # Conclusion générale
 
@@ -2336,7 +2195,6 @@ L’ampleur des déséquilibres financiers engendrés par la réforme, et qui tr
 Après les réponses conjoncturelles apportées à la crise liée à l’épidémie de covid-19, la mise en place d’un équilibre financier durable et d’une gouvernance mieux à même de se saisir des enjeux de moyen et long termes apparaît, au-delà des adaptations techniques susceptibles d’être apportées à la réforme de 2018, comme une priorité à traduire sur le plan législatif dès le projet de loi de finances pour 2024, suivi d’un projet de loi annoncé par la Première ministre pour début 2024 dans la feuille de route gouvernementale présentée au printemps 2023.
 
 <!-- p. 135 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 # Liste des abréviations
 
@@ -2344,12 +2202,10 @@ Apec ............. Association pour l’emploi des cadres AT Pro .......... Asso
 
 <!-- p. 136 -->
 <!-- entete-page: 136 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 PTP ............... Projet de transition professionnelle RNCP ........... Répertoire national des certifications professionnelles Tracfin .......... Traitement du renseignement et action contre les circuits financiers clandestins Urssaf ........... Union de recouvrement des cotisations de sécurité sociale et d’allocations familiales VAE ............. Validation des acquis de l’expérience
 
 <!-- p. 137 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 # Annexes
 
@@ -2368,14 +2224,11 @@ PTP ............... Projet de transition professionnelle RNCP ........... Réper
 
 <!-- p. 138 -->
 <!-- entete-page: 138 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 ### Annexe n° 1 : les principales caractéristiques des onze opérateurs de compétences
 
-###### Tableau n° 8 : principales caractéristiques des opérateurs de compétences
-
 <!-- tableau id=p138-t263 pages=138 -->
-Tableau n° 8 :  principales caractéristiques des opérateurs de compétences
+- **Titre** : Tableau n° 8 :  principales caractéristiques des opérateurs de compétences
 
 | Opco | Secteurs économiques principaux | Nombre de branches adhérentes | Nombre d’entreprises adhérentes | Nombre de salariés couverts | Fonds gérés en 2021 (en M€) |
 | --- | --- | --- | --- | --- | --- |
@@ -2390,12 +2243,11 @@ Tableau n° 8 :  principales caractéristiques des opérateurs de compétences
 | Opco Mobilités | Transports, automobile, logistique | 21 | 83 278 | 1 402 718 | 952 |
 | Opco Santé | Secteur privé de la santé | 8 | 10 936 | 973 544 | 490 |
 | Uniformation | Cohésion sociale | 20 | 31 961 | 1 165 218 | 309 |
+
+- **Note** : Les fonds gérés comprennent les ressources issues des contributions légales à la formation professionnelle et à l’alternance versées par les entreprises, ainsi que les contributions conventionnelles rendues obligatoires par accord collectif de branche et les versements volontaires des entreprises. Source : annexe au projet de loi de finances pour 2023 sur la formation professionnelle
 <!-- /tableau -->
 
-NB : Les fonds gérés comprennent les ressources issues des contributions légales à la formation professionnelle et à l’alternance versées par les entreprises, ainsi que les contributions conventionnelles rendues obligatoires par accord collectif de branche et les versements volontaires des entreprises. Source : annexe au projet de loi de finances pour 2023 sur la formation professionnelle
-
 <!-- p. 139 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 DES PROBLÈMES MAJEURS NON RÉSOLUS DE FINANCEMENT ET DE PILOTAGE STRATÉGIQUE
 
@@ -2405,10 +2257,8 @@ DES PROBLÈMES MAJEURS NON RÉSOLUS DE FINANCEMENT ET DE PILOTAGE STRATÉGIQUE
 
 Les tableaux suivants retracent les frais de gestion et de mission des Opco prévus et réalisés au titre de 2020.
 
-###### Tableau n° 9 : frais de gestion et de mission des Opco en 2020
-
 <!-- tableau id=p139-t290 pages=139 -->
-Tableau n° 9 : frais de gestion et de mission des Opco en 2020
+- **Titre** : Tableau n° 9 : frais de gestion et de mission des Opco en 2020
 
 | En M€ | Opco Entreprises de proximité (EP) | Opco interindustriel (2i) | Akto | Mobilités | Atlas | Ocapiat |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2423,22 +2273,19 @@ Tableau n° 9 : frais de gestion et de mission des Opco en 2020
 | Frais initialement autorisés | 45,9 | 44,3 | 41,2 | 34,9 | 28,7 | 722,1 |
 | Frais ajustés aux ressources gérées | 47,9 | 46,6 | 71,2 | 34,3 | 28,3 | 809,9 |
 | Frais de gestion constatés | 38,4 | 38,2 | 32,6 | 30,9 | 28,2 | 595,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après données DGEFP
+- **Source** : Cour des comptes d’après données DGEFP
+<!-- /tableau -->
 
 <!-- p. 140 -->
 <!-- entete-page: 140 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 ### Annexe n° 3 : le coût de la transformation des Fongecif en associations Transitions Pro
 
 Le tableau suivant présente les coûts de transformation des Fongecif en associations Transitions Pro en faisant apparaître les dépenses liées aux mesures sociales accompagnant le plan de restructuration, qui comprend par ailleurs d’autres dépenses liées, par exemple, au réaménagement des locaux ou à l’évolution des systèmes d’information.
 
-###### Tableau n° 10 : montant des mesures inscrites dans les conventions d’objectifs et de moyens au titre des plans de restructuration
-
 <!-- tableau id=p140-t338 pages=140 -->
-Tableau n° 10 : montant des mesures inscrites dans les conventions d’objectifs et de moyens au titre des plans de restructuration
+- **Titre** : Tableau n° 10 : montant des mesures inscrites dans les conventions d’objectifs et de moyens au titre des plans de restructuration
 
 | Associations Transitions Pro | Nombre de salariés partants | Nombre de salariés cible (2020) post-restructuration | Montant des mesures sociales (en €) | Montant total du plan de restructuration (en €) |
 | --- | --- | --- | --- | --- |
@@ -2460,12 +2307,11 @@ Tableau n° 10 : montant des mesures inscrites dans les conventions d’objectif
 | Pays de la Loire | 19 | 25 | 1 650 000 | 1 950 000 |
 | Provence-Alpes-Côte d’Azur | 19 | 32 | 904 147 | 1 290 547 |
 | Total | 270 | 417 | 27 830 313 | 43 337 932 |
+
+- **Source** : Cour des comptes, d’après les annexes aux conventions pluriannuelles d’objectifs et de moyens signées avec l’État
 <!-- /tableau -->
 
-Source : Cour des comptes, d’après les annexes aux conventions pluriannuelles d’objectifs et de moyens signées avec l’État
-
 <!-- p. 141 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 DES PROBLÈMES MAJEURS NON RÉSOLUS DE FINANCEMENT ET DE PILOTAGE STRATÉGIQUE
 
@@ -2477,7 +2323,6 @@ Source : Cour des comptes
 
 <!-- p. 142 -->
 <!-- entete-page: 142 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 ### Annexe n° 5 : l’effet des mesures de régulation de l’offre de formation
 
@@ -2486,7 +2331,6 @@ Source : Cour des comptes
 Légende : Éligibilité (non-renouvèlement d’une partie des certifications professionnelles fin 2021) Habilitation (obligation pour les organismes de formation d’être habilités à former par un ministère ou un organisme certificateur) Qualiopi (obligation pour les organismes de formation d’être certifiés Qualiopi) Régulation des actions de formation dispensées aux créateurs et repreneurs d’entreprise (ACRE) Enregistrement (« onboarding ») des organismes de formation (contrôle renforcé des organismes à l'entrée du catalogue) Nota : OF : organismes de formation ; Siret: identifiant des entreprises et de leurs établissements Source : caisse des dépôts et consignations
 
 <!-- p. 143 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 DES PROBLÈMES MAJEURS NON RÉSOLUS DE FINANCEMENT ET DE PILOTAGE STRATÉGIQUE
 
@@ -2494,10 +2338,8 @@ DES PROBLÈMES MAJEURS NON RÉSOLUS DE FINANCEMENT ET DE PILOTAGE STRATÉGIQUE
 
 ### Annexe n° 6 : les actions de la Caisse des dépôts et consignations en matière de lutte contre la fraude au compte personnel de formation (CPF)
 
-###### Tableau n° 11 : principales données
-
 <!-- tableau id=p143-t262 pages=143 -->
-Tableau n° 11 : principales données
+- **Titre** : Tableau n° 11 : principales données
 
 |  | 2019-2020 › Signalements par les usagers | 2021 › Signalements par les usagers | 2022 › Signalements par les usagers |
 | --- | --- | --- | --- |
@@ -2523,13 +2365,12 @@ Tableau n° 11 : principales données
 | › Nombre de contentieux administratifs actifs |  |  | 36 |
 | › Nombre de jugements rendus |  | 2 | 2 |
 | › Nombre de réquisitions judiciaires | 17 | 156 | 384 |
-<!-- /tableau -->
 
-Source : caisse des dépôts et consignations (à la demande de la Cour)
+- **Source** : caisse des dépôts et consignations (à la demande de la Cour)
+<!-- /tableau -->
 
 <!-- p. 144 -->
 <!-- entete-page: 144 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 ### Annexe n° 7 : l’évolution du montant disponible sur les comptes CPF
 
@@ -2540,7 +2381,6 @@ Source : caisse des dépôts et consignations (à la demande de la Cour)
 Source : caisse des dépôts et consignations
 
 <!-- p. 145 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 DES PROBLÈMES MAJEURS NON RÉSOLUS DE FINANCEMENT ET DE PILOTAGE STRATÉGIQUE
 
@@ -2556,14 +2396,12 @@ Alors que les formations en situation de travail ont globalement progressé en E
 
 <!-- p. 146 -->
 <!-- entete-page: 146 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 ###### Carte n° 2 : développement des formations en situation de travail
 
 Si au cours de la période considérée, l'effort de formation des entreprises européennes est en croissance, leurs pratiques, elles, se diversifient : les entreprises françaises conservent un modèle de formation fondé sur les cours et le stage quand, dans les pays d'Europe du Nord principalement, le choix de privilégier les formations en situation de travail et pas seulement par le jeu de l'apprentissage, est clairement opéré.
 
 <!-- p. 147 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 DES PROBLÈMES MAJEURS NON RÉSOLUS DE FINANCEMENT ET DE PILOTAGE STRATÉGIQUE
 
@@ -2577,10 +2415,8 @@ En 2021, une dotation de 588 M€ en AE et en CP a été initialement ouverte da
 
 Pour 2022, la loi de finances initiale prévoyait uniquement 210 M€ en crédits de paiement, anticipant une extinction du dispositif en 2023. Celui-ci a finalement bénéficié de 150 M€ supplémentaires en AE et 75 M€ en CP en cours d’année et a été prolongé sur 2023. Sur un total de 400 M€ disponibles en CP sur l’exercice 2022 avec le jeu des reports, 293 M€ ont été consommés ; les 150 M€ d’AE ouverts en cours de gestion ont été intégralement consommés.
 
-###### Tableau n° 12 : bilan quantitatif du FNE-Formation
-
 <!-- tableau id=p147-t579 pages=147-148 -->
-Tableau n° 12 : bilan quantitatif du FNE-Formation
+- **Titre** : Tableau n° 12 : bilan quantitatif du FNE-Formation
 
 |  | Motifs de recours | Nombre de stagiaires | Nombre de parcours | Nombre d’entreprises | Nombre d’heures |
 | --- | --- | --- | --- | --- | --- |
@@ -2598,14 +2434,11 @@ Tableau n° 12 : bilan quantitatif du FNE-Formation
 
 <!-- p. 148 -->
 <!-- entete-page: 148 COUR DES COMPTES -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 Source : Cour des comptes d’après données DGEFP
 
-###### Tableau n° 13 : bilan financier du FNE-Formation
-
 <!-- tableau id=p148-t345 pages=148 -->
-Tableau n° 13 :  bilan financier du FNE-Formation
+- **Titre** : Tableau n° 13 :  bilan financier du FNE-Formation
 
 | En M€ | Motifs de recours | Montant conventionné avec les Opco | Montant engagé par les Opco | Montant engagé / total conventionné | Montant réglé par les Opco | Montant réglé / total engagé |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2619,12 +2452,11 @@ Tableau n° 13 :  bilan financier du FNE-Formation
 | › 1er janvier au 30 septembre | Entreprises en difficulté |  | 56,0 | 10,8 % | 23,6 | 42,1 % |
 | › 2022 | Entreprises en mutation ou en reprise d’activité |  | 298,4 | 57,4 % | 110,4 | 37,0 % |
 |  | Total | 519,7 | 423,7 | 81,5 % | 161,0 | 38,0 % |
+
+- **Source** : Cour des comptes d’après données DGEFP
 <!-- /tableau -->
 
-Source : Cour des comptes d’après données DGEFP
-
 <!-- p. 149 -->
-<!-- pied-page: Cour des comptes - www.ccomptes.fr - @Courdescomptes La formation professionnelle des salariés - juin 2023 -->
 
 DES PROBLÈMES MAJEURS NON RÉSOLUS DE FINANCEMENT ET DE PILOTAGE STRATÉGIQUE
 

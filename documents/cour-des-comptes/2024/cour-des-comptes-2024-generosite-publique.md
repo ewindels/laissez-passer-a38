@@ -30,7 +30,6 @@ errata: []
 ##### Mars 2024
 
 <!-- p. 3 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Sommaire
 
@@ -66,7 +65,6 @@ errata: []
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- sommaire -->
 - CHAPITRE III UNE COHÉRENCE D’ENSEMBLE DU CADRE DE LA PHILANTHROPIE À PARFAIRE — p. 67
@@ -85,7 +83,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Procédures et méthodes
 
@@ -109,7 +106,6 @@ Des échanges ont eu lieu avec France générosités, le centre français des fo
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’ordonnance du 23 mars 2022 portant régime de responsabilité unifiée a créé un nouvel article
 
@@ -124,7 +120,6 @@ Les rapports publics de la Cour des comptes sont accessibles en ligne sur le sit
 Ils sont diffusés par La Documentation Française.
 
 <!-- p. 7 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Synthèse
 
@@ -140,7 +135,6 @@ La pratique de la Cour consiste ainsi à accompagner les organismes vers une plu
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Des observations qui permettent de dégager un corpus de bonnes et de mauvaises pratiques
 
@@ -153,7 +147,6 @@ Au fil de ses contrôles, la Cour s’est penchée sur les conditions du respect
 La variété des véhicules juridiques disponibles (associations et fondations reconnues ou non d’utilité publique, fondations abritées, fonds de dotation…) a contribué au dynamisme de la philanthropie en France, mais s’est accompagnée de certains usages qui mettent en question la cohérence d’ensemble du paysage juridique. Les fonds de dotation, les fondations abritées, et la coexistence au sein d’un même ensemble de plusieurs entités (associations, fondations, fonds de dotation) sans respect de leur gouvernance propre soulèvent des questions qui méritent l’attention du législateur, sans qu’une suspicion généralisée ne doive s’appliquer à certains véhicules juridiques par principe. Certaines problématiques appellent aussi l’attention de la Cour (politique des réserves financières, financement des établissements sociaux et médicaux-sociaux, respect de la législation sur les données personnelles), de même que certains modes de collecte. S’agissant de ce dernier sujet, une évolution des textes serait nécessaire pour assurer la compétence de la Cour sur certaines « cagnottes », qui réalisent en pratique une forme d’appel à la générosité du public sans être assujetties aux obligations usuelles en la matière.
 
 <!-- p. 9 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 SYNTHÈSE
 
@@ -162,7 +155,6 @@ SYNTHÈSE
 Des amendements ciblés de mise en cohérence du cadre d’action de la Cour apparaissent souhaitables. Le sujet le plus sensible demeure celui de l’effectivité du mécanisme de sanction. De manière évidente, le régime actuel, trop peu mobilisé, n’est pas approprié. Pour autant, les pistes d’évolution identifiées soulèvent, à leur tour, des interrogations et demandent encore à être approfondies. Ce premier rapport de synthèse n’a pas vocation, à ce stade, à formuler, sur ces points, des recommandations, mais à ouvrir des pistes de réflexion qui seront approfondies et précisées dans les éditions ultérieures de ce rapport bisannuel.
 
 <!-- p. 11 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Introduction
 
@@ -176,7 +168,6 @@ Les articles L. 111-29 et L. 111-103 du CJF fondent respectivement le contrôle 
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le présent rapport remet en perspective, dans un premier chapitre, le contrôle de la Cour, son périmètre, et l’évolution de la manière dont celle-ci l’a appréhendé au fil du temps. Le deuxième chapitre dégage des lignes directrices sur différents sujets, à partir de l’ensemble des contrôles réalisés depuis 1991. Enfin, le troisième chapitre rend compte de la variété des véhicules juridiques parfois nouveaux qui, en contribuant au dynamisme de la philanthropie en France, s’est accompagnée de certains usages qui mettent en question la cohérence d’ensemble du paysage juridique. La Cour des comptes engage enfin une réflexion sur la pertinence des mécanismes actuels de sanction.
 
@@ -193,7 +184,6 @@ En outre, la mention, dans le présent rapport, d’observations adressées à d
 Par ailleurs, les lignes directrices sélectionnées et présentées dans le rapport ne constituent pas à proprement parler une doctrine, dans la mesure où les observations de la Cour prennent en compte, pour chaque contrôle, l’ensemble du contexte propre à chaque organisme. Les formules à caractère général énoncées dans le présent document ne sont que des principes directeurs, pouvant souffrir des exceptions au regard de cas particuliers. Elles ne constituent donc pas de règles absolues dont le respect ou le non-respect aurait pour conséquence l’assurance d’un avis de conformité ou d’une déclaration de non-conformité.
 
 <!-- p. 13 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre I
 
@@ -211,7 +201,6 @@ Au fil du développement du secteur de la philanthropie, le législateur a const
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### A - Le secteur philanthropique en France
 
@@ -232,7 +221,6 @@ En vingt ans, le nombre de fondations a ainsi été multiplié par 2,5. Elles é
 [^4]: 4 Une étude plus récente de la DGFiP recense quant à elle 6,2 millions de donateurs en 2021 pour 3,3 Md€ de dons (DGFiP Analyses n° 6, janvier 2024, dons et mécénat de 2011 à 2021).
 
 <!-- p. 15 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN CONTRÔLE DESTINÉ À ASSURER LA CONFIANCE DES DONATEURS ET À CONFIRMER LA LÉGITIMITÉ DE L’AVANTAGE FISCAL
 
@@ -262,7 +250,6 @@ Ce développement avait alors été encouragé par des dispositions fiscales6 et
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Ce mode de développement de l’appel à dons présentait le risque de conduire à financer
 
@@ -279,7 +266,6 @@ La loi du 7 août 19919 impose aux organismes qui font appel à la générosité
 [^7]: 7 Entre 1987 et 1990, la société de collecte de l’association Orphelins du Monde n’a reversé à cette dernière que l’équivalent de 940 000€ sur 2,8 M€ de dons perçus. Sur la même période, la société de collecte de la Fédération nationale des donneurs de sang ne lui a reversé que l’équivalent de 780 000 € sur les 6,3 M€ de dons perçus. 8 Les signataires de la Charte s’engageaient à respecter un ensemble de règles permettant d’assurer la transparence financière, la qualité des messages, la rigueur dans la recherche des fonds. 9 Loi relative au congé de représentation en faveur des associations et des mutuelles et au contrôle des comptes des organismes faisant appel à la générosité publique. 10 La loi énumère les domaines d’activité des organismes soumis à cette obligation, de manière limitative mais en pratique assez large : il s’agit de ceux qui entendent soutenir une cause « scientifique, sociale, familiale, humanitaire, philanthropique, éducative, sportive, culturelle ou concourant à la défense de l'environnement ».
 
 <!-- p. 17 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN CONTRÔLE DESTINÉ À ASSURER LA CONFIANCE DES DONATEURS ET À CONFIRMER LA LÉGITIMITÉ DE L’AVANTAGE FISCAL
 
@@ -305,7 +291,6 @@ Compétente initialement au premier euro, la Cour ne l’est plus, depuis l’or
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### 2 - L’instauration d’un « droit de suite » en 1996.
 
@@ -326,7 +311,6 @@ La nouvelle compétence attribuée en 2003 et 2009, a élargi sensiblement le ch
 [^13]: 13 « Tout organisme bénéficiaire de dons de personnes physiques ou morales ouvrant droit, au bénéfice des donateurs, à un avantage fiscal ».
 
 <!-- p. 19 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN CONTRÔLE DESTINÉ À ASSURER LA CONFIANCE DES DONATEURS ET À CONFIRMER LA LÉGITIMITÉ DE L’AVANTAGE FISCAL
 
@@ -346,7 +330,6 @@ En matière de générosité publique, la Cour est compétente au titre de l’a
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En matière de dons ouvrant droit à avantage fiscal, dont il est rappelé qu’ils bénéficient à toute
 
@@ -371,7 +354,6 @@ Ce règlement a également précisé les modalités de suivi de l’emploi des r
 [^17]: 17 Chapitre VI consacré aux dispositions de simplification et d’harmonisation des procédures, article 8.
 
 <!-- p. 21 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN CONTRÔLE DESTINÉ À ASSURER LA CONFIANCE DES DONATEURS ET À CONFIRMER LA LÉGITIMITÉ DE L’AVANTAGE FISCAL
 
@@ -403,7 +385,6 @@ Par ailleurs, le règlement emporte un niveau d’exigence accru dans la quantif
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Pour autant, la vigilance doit rester de mise dans la comparaison des CER entre eux, en raison de conventions de comptabilité analytique souvent complexes et parfois discutables adoptées par les organismes, qui se permettent d’afficher un ratio de missions sociales plus élevé, et de minorer en parallèle les frais de collecte et de fonctionnement. Ces conventions font systématiquement l’objet d’une analyse approfondie par la Cour (voir chapitre II.).
 
@@ -424,7 +405,6 @@ Il convient aussi d’indiquer que le renforcement progressif des possibilités 
 [^19]: 19 De plus, pour reprendre les termes du règlement comptable n° 2018-06 du 5 décembre 2018 relatif aux comptes annuels des personnes morales de droit privé à but non lucratif, cette loi remplace le terme de « dons » par les mots « ressources collectées ». 20 « Il peut s’agir de sollicitations par courrier (mailing/publipostage), par la mise en place ou l’utilisation d’un site internet (exemple : bouton « Je fais un don »), par l’envoi de messages électroniques ou téléphoniques, par le démarchage à domicile, par la publicité par voie de presse, d’audiovisuel, de site internet, de réseaux sociaux, d’affichages sur la voie publique, mais aussi au moyen d’une plateforme de collecte de dons, d’une application de vente, d’un produit de finance solidaire ou plus classiquement au moyen d’une quête (face à face dans la rue) ou d’une manifestation festive à vocation charitable, etc. ».
 
 <!-- p. 23 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN CONTRÔLE DESTINÉ À ASSURER LA CONFIANCE DES DONATEURS ET À CONFIRMER LA LÉGITIMITÉ DE L’AVANTAGE FISCAL
 
@@ -450,7 +430,6 @@ Ainsi, sur la base de l’analyse du compte d’emploi des ressources (CER) et d
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - restitue dans le CER, en cas de pluralité de financements, l’affectation des seules ressources collectées auprès du public, et rend compte des ressources issues de la générosité publique restant à utiliser sur les exercices ultérieurs ;
 
@@ -469,7 +448,6 @@ Elle examine en outre, sur le fond, la réalité matérielle des actions financ�
 [^23]: 23 https://www.ccomptes.fr/fr/publications/medecins-sans-frontieres-msf 24 https://www.ccomptes.fr/fr/publications/association-pour-la-recherche-sur-le-cancer-arc 25 Cour des comptes, rapport sur des organismes bénéficiant de dons, Association pour la recherche sur le cancer, 1996, p. 29.
 
 <!-- p. 25 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN CONTRÔLE DESTINÉ À ASSURER LA CONFIANCE DES DONATEURS ET À CONFIRMER LA LÉGITIMITÉ DE L’AVANTAGE FISCAL
 
@@ -489,7 +467,6 @@ La Cour vérifie par ailleurs que l’organisme présente suffisamment de garant
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Ici encore, la Cour ne s’immisce pas dans les choix de gestion ou de gouvernance des organismes. En revanche, lorsque ceux-ci engendrent des dysfonctionnements tels que l’organisme n’est pas en mesure d’assurer un emploi des fonds conforme à ses objectifs, elle est fondée à les exposer et à recommander qu’il y soit mis fin.
 
@@ -506,7 +483,6 @@ La Cour fournit ainsi aux différents responsables de la gestion de l'organisme,
 La Cour est fréquemment amenée à formuler, comme dans ses autres rapports, des recommandations. Au total, 250 recommandations ont été émises (dont 171 par la cinquième chambre et 53 par la troisième chambre, et le solde par les quatre autres chambres de la Cour), soit environ 4 par organisme contrôlé en moyenne.
 
 <!-- p. 27 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN CONTRÔLE DESTINÉ À ASSURER LA CONFIANCE DES DONATEURS ET À CONFIRMER LA LÉGITIMITÉ DE L’AVANTAGE FISCAL
 
@@ -534,7 +510,6 @@ La pratique d’un avis explicite sur la conformité s’est systématisée à p
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 L’expression d’un tel « avis » n’a pas de portée juridique, puisque les textes applicables évoquent seulement le cas contraire d’une « déclaration de non-conformité », sans requérir ni définir la notion « d’avis de conformité ». Il s’agit donc seulement d’une pratique qui permet à la Cour de synthétiser commodément son opinion sur la conformité de l’emploi des dons à l’ensemble des règles applicables et relevant de son contrôle, le cas échéant en soulignant plus particulièrement les limites de ses investigations, ou les lacunes observées dans le respect de la réglementation.
 
@@ -553,7 +528,6 @@ S’il s’agit d’une association internationale faîtière dont l’organisme
 [^31]: 31 https://www.ccomptes.fr/fr/publications/comite-francais-pour-lunicef-comptes-demploi-1994-2001 32https://www.ccomptes.fr/fr/publications/amnesty-international-france ; https://www.ccomptes.fr/fr/publications/le-fonds-mondial-pour-la-nature-wwf-france; https://www.ccomptes.fr/fr/publications/lemploi-des-fonds-collectes-par-lassociation-greenpeace-france
 
 <!-- p. 29 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN CONTRÔLE DESTINÉ À ASSURER LA CONFIANCE DES DONATEURS ET À CONFIRMER LA LÉGITIMITÉ DE L’AVANTAGE FISCAL
 
@@ -579,7 +553,6 @@ S’agissant de l’Union nationale des aveugles et déficients visuels (UNADEV 
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 S’agissant du fonds de dotation Lucie Care (2022)35, « les dépenses engagées au titre des frais d’appel public à la générosité ont représenté 62 % en 2017, 60 % en 2018 et 62 % en 2019 du montant des ressources comptabilisées ».
 
@@ -600,7 +573,6 @@ S’agissant de l’UNADEV (2014), la Cour a relevé que « près du quart de la
 [^35]: 35 https://www.ccomptes.fr/fr/publications/le-fonds-de-dotation-lucie-care 36 https://www.ccomptes.fr/fr/publications/association-sos-education
 
 <!-- p. 31 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN CONTRÔLE DESTINÉ À ASSURER LA CONFIANCE DES DONATEURS ET À CONFIRMER LA LÉGITIMITÉ DE L’AVANTAGE FISCAL
 
@@ -632,14 +604,13 @@ Ce diagnostic, réalisé sur une période de treize ans, permet de conclure dans
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La chronique de la proportion des réserves et des non-conformités énoncées par la Cour se présente ainsi :
 
 ###### Tableau n° 1 : proportion de contrôles avec non-conformité et avec réserves
 
 <!-- tableau id=p032-t191 pages=32 -->
-2010-2023
+- **Titre** : 2010-2023
 
 |  | Nombre de contrôles | Part des contrôles avec non-conformité | Part des contrôles avec réserves |
 | --- | --- | --- | --- |
@@ -657,14 +628,13 @@ La chronique de la proportion des réserves et des non-conformités énoncées p
 | › 2021 | 5 | 0 % | 60 % |
 | 2022 | 4 | 25 % | 50 % |
 | 2023 | 3 | 0 % | 67 % |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 Les non-conformités sont trop rares pour tirer une conclusion de leur distribution dans le temps. En revanche, la Cour formule des réserves de manière plus systématique à partir de 2017. Cela ne doit pas être regardé comme une dégradation de la qualité du travail des associations, pour différentes raisons : le nombre d’organismes contrôlés chaque année est trop réduit pour tirer des conclusions statistiques ; la réglementation s’est renforcée et des pratiques admises antérieurement sont devenues contestables ; enfin la Cour a pu procéder de manière graduée, eu égard à la vocation pédagogique de son contrôle, en étant moins prescriptive lors des premiers contrôles réalisés sur les organismes. La Cour constate plutôt, en général, des efforts de professionnalisation accrus au cours du temps, sous l’effet des évolutions réglementaires et de la mobilisation des organismes.
 
 <!-- p. 33 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN CONTRÔLE DESTINÉ À ASSURER LA CONFIANCE DES DONATEURS ET À CONFIRMER LA LÉGITIMITÉ DE L’AVANTAGE FISCAL
 
@@ -690,7 +660,6 @@ Cette disposition se combinait avec la compétence de la Cour au titre des artic
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Dans le nouveau régime de responsabilité des gestionnaires publics, issu de l’ordonnance du 23 mars 2022, qui a refondu les infractions passibles de la nouvelle chambre du contentieux de la Cour, est justiciable de cette chambre, de la même manière, « Tout représentant, administrateur ou agent des autres organismes qui sont soumis soit au contrôle de la Cour des comptes, soit au contrôle d'une chambre régionale des comptes ou d'une chambre territoriale des comptes » (L. 131-1-3), ce qui inclut les responsables associatifs. Les infractions concernées sont définies de manière plus détaillée puisqu’elles concernent désormais :
 
@@ -713,7 +682,6 @@ Plus spécifiquement, la réforme de 2009, en créant la possibilité d’une d�
 Ainsi, lorsqu’il reçoit de la Cour une déclaration de non-conformité, le ministre chargé du budget peut suspendre les avantages fiscaux attachés à ces dons (article 1 378 octies du code général des impôts). Dans le cas contraire, il adresse un rapport motivé au premier président de la Cour des comptes, aux présidents des commissions des finances de l’Assemblée nationale et du Sénat.
 
 <!-- p. 35 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN CONTRÔLE DESTINÉ À ASSURER LA CONFIANCE DES DONATEURS ET À CONFIRMER LA LÉGITIMITÉ DE L’AVANTAGE FISCAL
 
@@ -747,7 +715,6 @@ Les inspections (inspection générale des affaires sociales40 depuis 1996, insp
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### B - Le développement d’enquêtes transversales ou liées à d’autres contrôles
 
@@ -766,7 +733,6 @@ Enfin, elle met également en œuvre ses compétences dans le cadre de circonsta
 [^41]: 41 Cour des comptes, rapport public thématique, La conservation et la restauration de la cathédrale Notre-Dame de Paris, septembre 2020. 42 Cour des comptes, rapport public thématique, Le chantier de la cathédrale Notre-Dame de Paris, octobre 2022. 43 Cour des comptes, Enquête auprès d’organismes bénéficiant de dons, Les collectes de générosité publique liées à la crise sanitaire, novembre 2022.
 
 <!-- p. 37 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN CONTRÔLE DESTINÉ À ASSURER LA CONFIANCE DES DONATEURS ET À CONFIRMER LA LÉGITIMITÉ DE L’AVANTAGE FISCAL
 
@@ -798,7 +764,6 @@ Les contrôles ont concerné des organismes actifs dans la plupart des thématiq
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### Graphique n° 3 : la répartition des contrôles par type de cause défendue47 (en nombre)
 
@@ -809,7 +774,6 @@ La Cour a pu observer, dans les quelques cas où elle est revenue à plusieurs r
 [^47]: 47 Sauf neuf enquêtes transversales.
 
 <!-- p. 39 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UN CONTRÔLE DESTINÉ À ASSURER LA CONFIANCE DES DONATEURS ET À CONFIRMER LA LÉGITIMITÉ DE L’AVANTAGE FISCAL
 
@@ -826,7 +790,6 @@ La pratique de son contrôle par la Cour consiste ainsi à accompagner les organ
 Le petit nombre de déclarations de non-conformité depuis l’introduction de ce mécanisme en 2009 illustre, dans l’ensemble et au-delà de quelques situations problématiques, le bon niveau de respect des intentions du donateur et d’information de celui-ci. La fréquence des recommandations montre cependant que, dans le détail, des améliorations ciblées peuvent souvent être apportées. Les contrôles de la Cour, qui ont une forte composante pédagogique, ont ainsi pour objectif de permettre aux organisations de progresser encore dans ces deux domaines.
 
 <!-- p. 41 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre II
 
@@ -848,7 +811,6 @@ Pour établir la promesse d’emploi des dons faite au donateur, la Cour se réf
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### A - La forme et la précision des appels à dons
 
@@ -865,7 +827,6 @@ Les missions sociales, qui couvrent les actions concrètes entreprises au servic
 [^48]: 48 Seuil introduit par l’ordonnance n° 2015-904 du 23 juillet 2015. 49 « La rubrique destinée à la description des campagnes envisagée n’est jamais remplie ». 50 Page 101 « En mettant ces appels aux dons sur son site Internet, les campagnes de récolte de fonds de la fondation présentent un caractère national. Or, ces campagnes ne font pas l’objet d’une déclaration en préfecture sous la forme, au minimum, d’une déclaration annuelle, ainsi que la loi l’exige ». 51 La Cour observait que « sur les quatorze organismes examinés (…), les deux tiers n’établissaient pas de déclaration préalable et près de la moitié n’établissaient pas de compte d’emploi des ressources collectées. Les associations Assistance Médicale – Toit du Monde, Couleurs de Chine, Enfants du Mékong et Vision du Monde, établissaient des comptes d’emploi des ressources, mais n’effectuaient pas de déclarations de campagne. (…) Au moment de la publication du présent rapport, (…) les organismes contrôlés ont, soit régularisé leur situation, soit engagé une démarche pour ce faire ». 52 Règlement comptable n° 2018-06, article 432-10.
 
 <!-- p. 43 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES LIGNES DIRECTRICES ISSUES DES CONTRÔLES DE LA COUR
 
@@ -885,7 +846,6 @@ Les organismes doivent être attentifs à la stricte coïncidence entre les obje
 
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### B - La sélection et le suivi des projets par les organismes
 
@@ -904,7 +864,6 @@ Dans le cas de fondations créées par des entreprises, une vigilance particuli�
 [^55]: 55 https://www.ccomptes.fr/fr/publications/la-societe-protectrice-des-animaux p. 37. 56 https://www.ccomptes.fr/fr/publications/lassociation-vaincre-la-mucoviscidose p. 68.
 
 <!-- p. 45 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES LIGNES DIRECTRICES ISSUES DES CONTRÔLES DE LA COUR
 
@@ -924,7 +883,6 @@ Le dispositif de mesure des résultats des actions financées dans le cadre des 
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Dans les faits ce suivi est très inégalement mis en œuvre par les organismes financeurs.
 
@@ -941,7 +899,6 @@ Le règlement comptable n° 2008-12 précise que la rubrique « Frais d’appel 
 [^59]: 59 « La totalité des interventions de la Croix-Rouge a été gérée sur place mais suivie et pilotée par le siège (…). Les procédures à mettre en œuvre sont codifiées et des audits internes ont été conduits pour s’assurer de la qualité de la gestion et en proposer l’amélioration ». 60 « Un dispositif précis de suivi des dossiers depuis le siège, organisé des missions régulières de terrain pour faire le point de l’avancement des réalisations, et recruté une salariée sur place pour renforcer le suivi du programme ». 61 « L’engagement de l’association dans le développement des activités d’insertion se traduit sur le plan quantitatif, notamment en matière de logement (de 380 logements gérés en 2003-2004 à 501 en 2006-2007) et d’insertion socio-économique (de 1 153 salariés en contrats aidés en 2003-2004 à 1 481 en 2006-2007). (…) Le taux de retour vers l’emploi durable (CDI et CDD de plus de six mois) est de 26,3 %, le taux de « sorties positives » (CDI, ensemble des CDD et formation) étant de 58 % ». 62 Cette rubrique comprend également une sous rubrique enregistrant les charges engagées pour la recherche des autres dons privés, les subventions et autres concours publics.
 
 <!-- p. 47 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES LIGNES DIRECTRICES ISSUES DES CONTRÔLES DE LA COUR
 
@@ -961,7 +918,6 @@ Ce contrôle impose de s’assurer de l’exactitude des données affichées dan
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La difficulté posée par la communication, les actions de sensibilisation et de plaidoyer
 
@@ -974,7 +930,6 @@ Quand bien même un organisme aurait un objectif de plaidoyer, celui-ci ne saura
 [^64]: 64 La notion de « plaidoyer » recouvre la mise en avant des causes défendues devant les pouvoirs publics et l’opinion publique. 65 Dans son référé de 2007 sur l’information délivrée par les organismes faisant appel à la générosité publique, la Cour notait que « le rattachement de frais de communication aux missions sociales n’est concevable que dans le cadre et les limites de l’accomplissement d’une mission spécifique d’information et de plaidoyer, définie et explicitée au même titre que les autres missions sociales. Le fait de se donner une telle mission peut emporter, dans les conditions prévues dans la loi dite « Sapin 2 », l’obligation de s’inscrire au registre national des représentants d’intérêt, formalité parfois non respectée. ». 66 « Des rubriques du compte d’emploi isolent les dépenses de la direction de la communication, sans que la distinction soit faite au sein de celles-là entre ce qui relève des coûts directs d’appel à la générosité publique et celles qui constituent des dépenses de fonctionnement. ». 67 « Depuis 1996, les dépenses de communication sont réparties entre missions sociales et frais de fonctionnement - Les sommes consacrées aux actions de communication ont beaucoup progressé - ces mêmes dépenses étaient imputées pour 24 % en frais de fonctionnement et pour 76 % en missions sociales. Après avoir examiné la nature des opérations de communication de l’association, la Cour considère que cette répartition n’est pas équilibrée. ». 68 Cour des comptes, La qualité de l’information financière communiquée aux donateurs par les organismes faisant appel à la générosité publique (octobre 2007 p. 29).
 
 <!-- p. 49 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES LIGNES DIRECTRICES ISSUES DES CONTRÔLES DE LA COUR
 
@@ -996,7 +951,6 @@ L’arrêté du 30 juillet 1993 portant fixation des modalités de présentation
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Ce principe ne fait pas obstacle à une affectation, par exception et sous conditions, de charges de fonctionnement en frais de collecte ou en missions sociales, sinon sous l’empire de l’arrêté de 1993, du moins sous celui des deux règlementations suivantes.
 
@@ -1015,7 +969,6 @@ La Cour s’est à maintes reprises prononcée sur l’imputation de frais admin
 [^70]: 70 Y inclus les dotations aux provisions, les frais financiers, les charges qui relèvent du train de vie de l’organisme, les frais de communication institutionnelle, cf. Cour des comptes, Rapport public thématique La qualité de l’information financière communiquée aux donateurs, octobre 2007 p. 28. 71 La Cour l’a précisé dès son rapport de synthèse précité, L’information financière délivrée par les organismes faisant appel à la générosité publique. 72 L’article 432-13 du règlement n° 2018-06 autorise le classement en missions sociales des « charges relatives aux fonctions relevant des frais de fonctionnement dont l’entité peut justifier l’affectation à la réalisation des « missions sociales » ou des « frais de recherche de fonds ». 73 La notion de « coûts qui disparaîtraient si la mission sociale n’était pas réalisée » avait provoqué des débats récurrents. Beaucoup d’organismes avançaient que, si la mission sociale n’était pas réalisée, il n’y aurait aucune raison de maintenir des fonctions support, une direction générale, ou de payer des frais d’expertise comptable, ou qu’à tout le moins, ces frais étant en partie proportionnels à la taille de l’organisme, elle-même conditionnée par l’ampleur de ses missions sociales, ils seraient beaucoup plus réduits.
 
 <!-- p. 51 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES LIGNES DIRECTRICES ISSUES DES CONTRÔLES DE LA COUR
 
@@ -1037,7 +990,6 @@ Elle considère ainsi, dans le cas général, que le coût de fonctionnement des
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Fédération française de cardiologie, 2013, Fédération française de cardiologie, 2023), d’assurance, de commissariat aux comptes (WWF, 201880), constituent des exemples de coûts qui ne peuvent faire l’objet d’aucune autre imputation qu’en frais de fonctionnement.
 
@@ -1052,7 +1004,6 @@ Enfin, dans son rapport concernant Lucie Care, fonds de dotation créé par l’
 [^80]: 80 « La répartition au prorata des effectifs des charges de la direction administrative et financière, de la direction des ressources humaines et du secrétariat général ne peut qu’être critiquée par la Cour, puisqu’elle aboutit à faire apparaitre en missions sociales des charges qui se rattachent aux frais de fonctionnement. Ainsi par exemple, les charges liées au commissariat aux comptes sont réparties au prorata des effectifs entre les missions sociales, les frais de recherche de fonds et les frais de fonctionnement alors même qu’elles ne répondent pas à la définition stricte des charges qui peuvent être rattachées aux missions sociales, c’est-à-dire les « coûts qui disparaîtraient si la mission sociale n’était pas réalisée ». 81 « Il lui semble possible (...) en l’état actuel de ses contrôles de considérer que ce que le règlement intitule « frais de direction générale » peut ou doit être entendu dans une acception plus étroite qui engloberait la totalité de la rémunération d’un directeur général (…) dont les tâches sont largement dévolues aux mission sociales ». 82 « Lorsque la Fondation de France autorise un fonds individualisé à verser un montant quelconque à ces associations jumelles, elle peut enregistrer la totalité de ce montant en « missions sociales ». La réalité des frais de fonctionnement et des autres dépenses des structures bénéficiaires n’est dès lors pas lisible dans les comptes de la Fondation de France. Certes, la Fondation de France peut théoriquement, par sa participation au comité exécutif du fonds individualisé, rester informée des activités. Elle peut aussi, à sa demande, se faire communiquer des informations sur les dépenses réalisées par l’association de gestion. Cependant, au vu des constats effectués dans la sélection de FSE examinée, les comités exécutifs, lorsqu’ils existent, ne se réunissent pas à une fréquence suffisante pour permettre ce suivi et les représentants de la Fondation de France ne demandent pas ces informations. ».
 
 <!-- p. 53 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES LIGNES DIRECTRICES ISSUES DES CONTRÔLES DE LA COUR
 
@@ -1074,7 +1025,6 @@ Le niveau des réserves doit donc être justifié, en règle générale, soit pa
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En toute hypothèse, le donateur doit pouvoir être informé clairement de l’origine, du montant, de l’évolution et de la destination de ces réserves. La Cour est ainsi amenée, dans certains cas, non pas à contester la croissance des réserves en tant que telle, mais à rappeler que leur existence, leur dynamique et leurs perspectives d’emploi doivent être portées à la connaissance des donateurs de manière intelligible, c’est-à-dire sous forme d’explications littérales dans la communication au grand public, et non pas seulement sous forme d’une ligne dans leurs états comptables. Cet exercice suppose aussi une valorisation sincère des réserves : si les organismes détenteurs d’un patrimoine immobilier historique dans les grandes villes n’ont pas l’obligation de le réévaluer à mesure que les prix de l’immobilier s’apprécient, il a pu être constaté une déconnexion importante entre les valeurs comptables dans les états financiers de certains d’entre eux et le prix de marché (voir par exemple Association Valentin Haüy, 2023). Ainsi, si la comptabilisation en valeur historique respecte la réglementation, une connaissance de la valeur de marché est indispensable à une bonne gestion, et une information transparente du donateur sur ce point dans les documents de communication adéquats donne une connaissance plus juste de la situation patrimoniale de l’organisme. À l’inverse, dans son contrôle sur la FACE, c’est une surévaluation des immeubles qui avait été constatée par la Cour.
 
@@ -1085,7 +1035,6 @@ De même, une accumulation de réserves a été constatée dans plusieurs rappor
 [^84]: 84 À titre d’exemple : Cour des comptes, rapports sur des organismes bénéficiant de dons, Société protectrice des animaux, 2002, Comité Français pour l’Unicef, 2004, Ligue nationale contre le cancer, 2007, France Alzheimer, 2009, Fondation hôpitaux de Paris, 2010, SOS éducation, 2020, Fondation assistance aux animaux, 2022 et Fédération française de cardiologie, 2023. 85 Les réserves « représentaient presque trois années de ressources issues de la générosité publique » et que cette thésaurisation apparaît « particulièrement anormale, tant au regard de la volonté des donateurs, que de la vétusté de nombreux refuges de la SPA et plus généralement des besoins de la cause animale ».
 
 <!-- p. 55 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES LIGNES DIRECTRICES ISSUES DES CONTRÔLES DE LA COUR
 
@@ -1111,7 +1060,6 @@ Ils concernent à titre principal la présentation de tableaux ou de ratios ne r
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Ainsi, les modalités de calcul des ratios ne sauraient relever d’un « choix de gestion », puisqu’elles mettent en jeu l’exigence de transparence et d’honnêteté envers le donateur.
 
@@ -1130,7 +1078,6 @@ En revanche, quelques cas d’agrégation impropre des données financières du 
 [^88]: 88 « L’information sur la valorisation de la solidarité matérielle, telle que reprise au pied du compte de résultat et du compte d’emploi des ressources, est affichée à la suite des « deux autres » solidarités et sur le même plan. Un paragraphe encadré intitulé « La générosité publique comme levier pour la solidarité » fait suite à ces trois graphiques et évoque « l’effet multiplicateur » (3,6) qui correspond au rapport entre l’ensemble des ressources financières et le montant valorisé de solidarité (solidarité matérielle et bénévolat) : « Pour 10 euros reçus, le Secours populaire français réalise 36 € de solidarité ». Le Secours populaire français fait ainsi figurer les éléments de solidarité matérielle sur le même plan que les éléments financiers alors même qu’une réserve a été émise par le commissaire aux comptes sur le sujet. ».
 
 <!-- p. 57 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES LIGNES DIRECTRICES ISSUES DES CONTRÔLES DE LA COUR
 
@@ -1156,7 +1103,6 @@ Il en ressort que si les sites internet des organismes permettent immédiatement
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Plus globalement, même si au fil des contrôles des améliorations ont été constatées, la Cour a eu l’occasion de rappeler la rigueur qui doit s’attacher à la diffusion d’une information financière complète et transparente.
 
@@ -1189,7 +1135,6 @@ Dans certains cas, la Cour a constaté diverses lacunes en matière de communica
 Dans d’autres, elle a précisé que la communication sur les actions ne saurait mettre un accent excessif sur des actions dont le poids est marginal : AFM Téléthon (1996 et 2004), France Alzheimer (2006), ou rendre compte de celles-ci de manière trop vague ou générale.
 
 <!-- p. 59 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES LIGNES DIRECTRICES ISSUES DES CONTRÔLES DE LA COUR
 
@@ -1215,7 +1160,6 @@ La Cour s’est cependant, dans l’ensemble, peu portée sur le terrain du resp
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Dans des situations de dysfonctionnement et d’instabilité caractérisées, préjudiciables aux intérêts de l’organisme et au meilleur emploi des ressources issues de la générosité du public, la Cour a néanmoins pu aller jusqu’à recommander une révision des textes régissant le fonctionnement de l’organisme (Section française d’Amnesty international, 2008 ; France Alzheimer, 2009 ; Fondation agir contre l’exclusion, 2019 ; Armée du Salut, 2019 ; Fondation assistance aux animaux, 2021).
 
@@ -1228,7 +1172,6 @@ Une vigilance particulière doit être opérée lorsque les membres de la gouver
 Comme évoqué plus haut, dans le cas des organismes finançant la recherche scientifique, notamment médicale, une difficulté particulière a pu être observée. Le risque est d’autant plus fort que les experts qu’ils choisissent pour participer aux commissions d’attribution des financements soient liés aux équipes de recherche bénéficiaires, que le vivier de praticiens concernés est étroit (Fédération française de cardiologie, 2023 ; Fondation pour la recherche médicale, 2013, Perce-Neige, 2023). L’application stricte de règles de déport doit pouvoir limiter ce risque.
 
 <!-- p. 61 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES LIGNES DIRECTRICES ISSUES DES CONTRÔLES DE LA COUR
 
@@ -1252,7 +1195,6 @@ S’agissant du contrôle de leur mise en œuvre, la Cour a considéré qu’une
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - concernant la faiblesse des moyens alloués, notamment avec un seul collaborateur dans des organisations de grande taille (Armée du Salut, 2019 ; Vaincre la mucoviscidose, 2021) ;
 
@@ -1275,7 +1217,6 @@ Les procédures à appliquer doivent être clairement formalisées à la fois à
 [^99]: 99 Cour des comptes, rapports sur des organismes bénéficiant de dons Restaurants du cœur, 2003 ; Ligue nationale contre le cancer, 2007 ; Petits frères des pauvres, 2016 ; Fondation action enfance, 2018 ; WWF, 2018 ; Fondation Abbé Pierre, 2022. 100 Cour des comptes, rapports sur des organismes bénéficiant de dons Société protectrice des animaux, 2017 ; UNADEV, 2018 ; Vaincre la mucoviscidose, 2021. 101 Cour des comptes, rapports sur des organismes bénéficiant de dons Greenpeace, 2012 ; Institut Curie, 2015 ; Orphéopolis, 2015 ; Association petits frères des pauvres, 2016 ; Institut Pasteur, 2018 ; Fondation Abbé Pierre, 2022 ; Fédération française de cardiologie, 2023.
 
 <!-- p. 63 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES LIGNES DIRECTRICES ISSUES DES CONTRÔLES DE LA COUR
 
@@ -1295,7 +1236,6 @@ Dans leur très grande majorité les organismes sont attentifs à une bonne gest
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### 2 - L’acceptation et la réalisation des libéralités
 
@@ -1310,7 +1250,6 @@ De même, la Cour a eu l’occasion de rappeler la nécessité d’une présenta
 [^102]: 102 Cf. a contrario pour des procédures non soumises aux instances, Cour des comptes, rapports sur des organismes bénéficiant de dons France Alzheimer, 2006 ; Institut Curie, 2015 ; Armée du Salut, 2019. 103 Page 52 « L’absence de procédure écrite, y compris pour les comités reconnus d’utilité publique, contribue également à faire de cette partie essentielle des ressources un point de vulnérabilité de la Ligue ». 104 Page 23 « Mais les modalités de gestion des legs n’ont fait l’objet d’aucune formalisation écrite permettant d’assurer une rigueur de traitement, une transparence et un contrôle indispensables dans un secteur aussi sensible ». 105 Page 70 « la Cour appelle l’attention de la Fondation sur la nécessité de faire délibérer le conseil d’administration sur l’affectation des legs, afin de la mettre en conformité avec les statuts ».
 
 <!-- p. 65 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 LES LIGNES DIRECTRICES ISSUES DES CONTRÔLES DE LA COUR
 
@@ -1332,7 +1271,6 @@ Sont examinées les conditions de vente et plus particulièrement la cohérence 
 
 <!-- p. 66 -->
 <!-- entete-page: 66 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ###### _______________________________ CONCLUSION ______________________________
 
@@ -1345,7 +1283,6 @@ S’agissant du second, elle analyse non seulement le compte d’emplois, mais l
 Les nombreux cas cités de pratiques perfectibles identifiés au fil des contrôles de la Cour ont été collationnés sur une période longue. Ils présentent l’opinion de la Cour sur les cas considérés au moment où ils ont été examinés et sans préjudice des réformes ou actions correctrices qui ont été mises en œuvre, postérieurement aux contrôles en question, par les organismes concernés. Leur cumul ne constitue évidemment pas un diagnostic à portée négative sur le secteur, et ce d’autant plus que les organismes philanthropiques s’inscrivent, depuis la loi de 1991, dans un mouvement continu de professionnalisation de leurs méthodes, de leurs outils et de leurs pratiques
 
 <!-- p. 67 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Chapitre III
 
@@ -1367,7 +1304,6 @@ Les organismes ont tiré parti de cette possibilité dans des conditions qui n�
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### A - Les fonds de dotation : un accès aisé à la perception de libéralités en contrepartie d’obligations minimales
 
@@ -1384,7 +1320,6 @@ Ainsi, la Cour a constaté, dans ses contrôles, de multiples exemples de ce sch
 [^111]: 111 L’autorisation est réputée accordée après six mois ; voir le rapport public annuel de 2004, chapitre 10, sur les difficultés d’application de cette procédure dans les préfectures. 112 Créés par l’article 140 de la loi n° 2008-776 du 4 août 2008 de modernisation de l’économie qui dispose : « Le fonds de dotation est une personne morale de droit privé à but non lucratif qui reçoit et gère, en les capitalisant, des biens et droits de toute nature qui lui sont apportés à titre gratuit et irrévocable et utilise les revenus de la capitalisation en vue de la réalisation d'une œuvre ou d'une mission d'intérêt général… ». 113 La seule obligation des fonds de dotation à cet égard est de produire dans le rapport d’activités une annexe listant les libéralités reçues. 114 Ce cas est à distinguer de celui où une FRUP ou une association reconnue d’utilité publique (ARUP) décide de constituer un fonds de dotation ; dans cette hypothèse il ne s’agit pas d’un contournement, mais de la volonté d’isoler particulièrement des sommes considérées comme spécifiques, par exemple pour leur conférer un caractère inconsomptible, les affecter à certaines causes particulières, y compris au-delà de leurs activités effectuées en propres, etc. Il en va ainsi des fonds de dotation créés par les ARUP Petits frères des pauvres ou Ligue des droits de l’homme.
 
 <!-- p. 69 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE COHÉRENCE D’ENSEMBLE DU CADRE DE LA PHILANTROPIE À PARFAIRE
 
@@ -1404,7 +1339,6 @@ Le fonds de dotation est également une alternative de plus en plus utilisée à
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 À cet égard, la Cour a constaté, dans une de ses enquêtes, qu’il pouvait s’écouler un temps anormalement long entre le moment où l’administration fiscale constatait qu’un fonds de dotation avait en réalité une activité lucrative, et celui où le ministère de l’intérieur a indiqué que le fonds ne pouvait être qualifié d’intérêt général et devait par conséquent changer de forme juridique.
 
@@ -1429,7 +1363,6 @@ L’enjeu de ce contrôle est bien réel compte tenu de la facilité de créatio
 [^116]: 116 Les propositions de mesures qui permettraient à l’administration d’exercer un meilleur contrôle sur les fonds de dotation sont les suivantes :
 
 <!-- p. 71 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE COHÉRENCE D’ENSEMBLE DU CADRE DE LA PHILANTROPIE À PARFAIRE
 
@@ -1449,7 +1382,6 @@ Les fondations abritées, ou sous égide, permettent à leurs créateurs porteur
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 À différentes reprises, la Cour a constaté que des fondations abritantes ne réalisaient pas l’ensemble des contrôles qui leur incombent pour se prémunir des risques juridiques liés au non-respect, par les fondations sous égide, de leurs propres obligations, qui deviennent les leurs en raison de l’unicité des personnes morales.
 
@@ -1464,7 +1396,6 @@ Au surplus, le contrôle exercé par les fondations abritantes sur les fondation
 [^117]: 117 Fondations abritées, un modèle porteur de sens, de bonnes pratiques, des contrôles parfois perfectibles, IGA, 2023. 118 « Le financement accordé par l’abritante peut être considéré comme captif (...) sans prise en compte de critères de pertinence et d’efficience, voire du respect de la notion d’intérêt général. Il questionne également sur le caractère désintéressé de la gestion, dès lors que l’activité de l’abritée ne consiste qu’à financer celle d’une association, et que les deux structures sont gérées par les mêmes dirigeants (...) enfin, l’objectivité du contrôle de l’usage des fonds versés à l’association doit être questionnée ». 119 Ce rapport a formulé des recommandations qui donnent actuellement lieu à des travaux de place. 120 « Quant aux fondations abritées, il ressort de l’examen de la Cour que le choix de multiplier les projets portés par des fondations abritées ne s’est pas accompagné d’une réflexion sur les conditions de suivi et de contrôle de l’activité de ces dernières, exposant ainsi la FACE à des risques juridiques ou de gestion importants ».
 
 <!-- p. 73 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE COHÉRENCE D’ENSEMBLE DU CADRE DE LA PHILANTROPIE À PARFAIRE
 
@@ -1486,7 +1417,6 @@ Lors du même contrôle, la fondation Valentin Haüy [FVH]121 avait estimé que 
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 D’une manière générale, la Cour est attentive à ce que les flux financiers entre parties d’un même ensemble philanthropique ne conduisent pas à priver les donateurs initiaux de l’information sur l’emploi de leurs dons.
 
@@ -1505,7 +1435,6 @@ Par la réactivité qu’ils offrent, ils permettent aux organismes de répondre
 Cette diversification de la base des donateurs, favorable à l’extension de la philanthropie (laquelle tend autrement à se réduire), rend plus instantané le rapport du donateur aux causes défendues. Sa bonne information, en amont et en aval, pierre angulaire de la réglementation appliquée par la Cour, s’effectue ainsi dans un contexte différent. Les conséquences à long terme de ce nouveau modèle doivent être bien pesées.
 
 <!-- p. 75 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE COHÉRENCE D’ENSEMBLE DU CADRE DE LA PHILANTROPIE À PARFAIRE
 
@@ -1523,14 +1452,12 @@ Dans la plupart des cas, à ce jour, la Cour n’est pas compétente sur ces col
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - les « cagnottes » en faveur d’un individu n’ouvrent pas droit à avantage fiscal, ce qui exclut la compétence de la Cour au titre de l’article L. 111-10 du code des juridictions financières123. Elles ne relèvent la plupart du temps pas non plus de la générosité publique (au titre de l’article L. 111-9124) car celle-ci suppose le soutien à une cause « scientifique, sociale, familiale, humanitaire, philanthropique, éducative, sportive, culturelle ou concourant à la défense de l’environnement ». Or, le soutien à une personne déterminée qui est en jeu la plupart du temps ne semble pas pouvoir s’analyser comme le soutien à une « cause sociale », mais seulement à un individu, bien que dans l’esprit des donateurs, une cause sous-jacente puisse déterminer le geste de soutien125. En particulier, l’objet même du contrôle, qui est de vérifier « la conformité de l’emploi des fonds aux objectifs de l’appel » serait sans effets ni utilité dans le cas d’une cagnotte destinée à un individu, puisque cette conformité serait réputée assurée par le fait que l’emploi des fonds ne laisse place à aucun acte discrétionnaire par les personnes à l’initiative de la collecte et les plateformes gestionnaires, en l’absence de toute sélection à opérer entre différents emplois possibles des fonds, et dans un contexte de frais de fonctionnement minimes prélevés par l’opérateur de la cagnotte (de l’ordre de 1,5 % à 3 % de commission) : par construction, les fonds collectés sont nécessairement alloués à l’individu concerné, sauf cas d’escroquerie relevant du droit pénal.
 
 [^122]: 122 « 1° Toute personne appartenant au cabinet d'une personne mentionnée aux 1° à 15° de l'article L. 131-2 ; 2° Tout fonctionnaire ou agent civil ou militaire de l'État, des collectivités territoriales, de leurs établissements publics ainsi que des groupements des collectivités territoriales ; 3° Tout représentant, administrateur ou agent des autres organismes qui sont soumis soit au contrôle de la Cour des comptes, soit au contrôle d'une chambre régionale des comptes ou d'une chambre territoriale des comptes ». Une exception concerne les bénévoles, qui selon l’article L. 131.2-17°, ne sont pas justiciables : « S'ils ne sont pas rémunérés et s'ils n'exercent pas les fonctions de président, les administrateurs ou agents des associations de bienfaisance assujetties au contrôle de la Cour des comptes ou d'une chambre régionale des comptes. » [Ne sont pas justiciables de la Cour des comptes au titre des infractions mentionnées à la section 2 du présent chapitre]. 123 On notera que dans le cas du recours à une cagnotte qui permet à un individu de collecter des dons auprès du grand public, donc sans lien de parenté, les sommes perçues doivent en principe être déclarées comme don manuel, taxable à 60 % au titre des droits de mutation à titre gratuit. C’est seulement dans le cas d’une cagnotte à diffusion limitée (familiale et amicale) qu’il appartient aux services fiscaux de déterminer si les sommes perçues, modestes et en cohérence avec le train de vie du bénéficiaire, peuvent être considérées comme des cadeaux d’usage ou si elles doivent être déclarées comme dons manuels. 124 Il est rappelé qu’un objet limité au bénéfice d’un cercle restreint de personnes, par exemple d’une famille, ne met pas en cause la qualification de recours à la générosité publique, mais seulement le bénéfice de l’avantage fiscal. 125 Certains exemples apparaissent néanmoins comme des cas-limite, tel le cas d’une cagnotte levée pour « soutenir policiers et gendarmes » pendant la crise des « Gilets jaunes ».
 
 <!-- p. 77 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE COHÉRENCE D’ENSEMBLE DU CADRE DE LA PHILANTROPIE À PARFAIRE
 
@@ -1550,7 +1477,6 @@ En sens inverse, le principe de gestion prudente ne doit pas être appliqué san
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Par ailleurs, le cas des associations faisant appel à la générosité du public et gérant par ailleurs des établissement sociaux et médicaux-sociaux (ESMS) financés par subventions, rencontré à diverses reprises (Armée du Salut, Association Valentin Haüy, Perce-Neige) soulève une question spécifique. Comme évoqué ci-dessus, la Cour a déjà, dans quelques cas, pu contrôler à la fois dans une même structure l’emploi de fonds issus de la générosité publique ou ouvrant droit à avantage fiscal, et celui de subventions (Armée du Salut par exemple). Mais, cette approche peut rarement être mise en œuvre pour des raisons pratiques. Pour autant, la Cour a pu constater un traitement financier et comptable très variable de la coexistence de ces financements. Dans certains cas, ils font l’objet de distinctions très claires, et sont affectés à des missions différentes. Ainsi, l’association Aides gère des ESMS grâce à des subventions accordées sur la base d’un prix de journée, et finance par ailleurs d’autres actions, notamment de prévention, avec les fonds issus de la générosité publique ; les flux financiers correspondants sont étanches. Dans d’autres cas, la générosité publique permet de financer une partie de l’offre des ESMS : soit en permettant un surcroît de qualité que le prix de journée ne couvre pas, soit en finançant l’investissement initial. Tel est en particulier le cas de la Fondation Perce-Neige.
 
@@ -1561,7 +1487,6 @@ Enfin, la Cour constate toujours des pratiques variables dans ses différents co
 [^128]: 128 Mémento sur la mise en pratique du RGPD, France générosités, 2020.
 
 <!-- p. 79 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE COHÉRENCE D’ENSEMBLE DU CADRE DE LA PHILANTROPIE À PARFAIRE
 
@@ -1585,7 +1510,6 @@ En pratique, dans ses réponses à la Cour, le ministre chargé du budget s’es
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les motifs retenus par le ministre chargé du budget pour la non suspension
 
@@ -1624,7 +1548,6 @@ Pour la Fondation agir contre l’exclusion
 [^131]: 131 Lettre du ministre de finances et des comptes publics en date du 10 juillet 2014 concernant l’UNADEV, lettre du secrétaire d’État chargé du budget et des comptes publics en date du 30 janvier 2017 concernant la Fondation assistance aux animaux et lettre du ministre délégué charge des comptes publics en date du 4 mai 2020 concernant la Fondation agir contre l’exclusion.
 
 <!-- p. 81 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE COHÉRENCE D’ENSEMBLE DU CADRE DE LA PHILANTROPIE À PARFAIRE
 
@@ -1658,7 +1581,6 @@ La Cour constate un usage parcimonieux de la faculté de sanction à la main du 
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 D’autres possibilités de sanction à la main des administrations ou du ministre
 
@@ -1687,7 +1609,6 @@ a) Les pistes d’évolution des pouvoirs de sanction de la Cour et de sa pratiq
 [^133]: 133 Selon une récente mission d’information du Sénat sur le champ et la mise en œuvre effective des dispositifs de suspension des avantages fiscaux pour les associations qui commettent des infractions, en date du 7 décembre 2022, la procédure n’est pas utilisée aujourd’hui en raison de l’absence de lien entre les services du ministère de la Justice et la DGFiP. Elle doit ainsi non pas être réformée, mais rendue opérationnelle.
 
 <!-- p. 83 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE COHÉRENCE D’ENSEMBLE DU CADRE DE LA PHILANTROPIE À PARFAIRE
 
@@ -1709,7 +1630,6 @@ La possibilité d’une amende fiscale est déjà prévue à l’article 1 740 A
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 À nouveau, la mobilisation d’une telle sanction pourrait pénaliser tout autant les causes défendues par les donateurs que l’organisme lui-même, posant la question de sa pertinence pour le cas de manquements à l’obligation d’emploi conforme des fonds.
 
@@ -1726,7 +1646,6 @@ Aussi, il pourrait être envisagé de faire porter l’évolution, précisément
 Selon les modalités d’application retenues, cela pourrait impliquer toutefois un suivi par l’administration fiscale de la bonne application de ce taux dans les déclarations des donateurs, ce qui soulève des questions de faisabilité. Il faut en effet éviter de multiplier les possibilités de
 
 <!-- p. 85 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE COHÉRENCE D’ENSEMBLE DU CADRE DE LA PHILANTROPIE À PARFAIRE
 
@@ -1752,12 +1671,10 @@ Cet encadrement des fonds de dotation pourrait être renforcé seulement pour le
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Enfin, le droit de suite devrait être assuré aussi bien pour les contrôles au titre de l’article L. 111-10 que pour ceux au titre de l’article L. 111-9 : comme évoqué plus haut, il n’y a aucune justification à ce que la Cour ne puisse pas aller vérifier l’emploi des fonds chez le bénéficiaire d’un financement octroyé par un organisme faisant appel à la générosité du public, et non chez le bénéficiaire d’un financement octroyé par un organisme recevant des dons ouvrant droit à avantage fiscal.
 
 <!-- p. 87 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 UNE COHÉRENCE D’ENSEMBLE DU CADRE DE LA PHILANTROPIE À PARFAIRE
 
@@ -1768,14 +1685,12 @@ UNE COHÉRENCE D’ENSEMBLE DU CADRE DE LA PHILANTROPIE À PARFAIRE
 La variété des véhicules juridiques disponibles a contribué au dynamisme de la philanthropie en France, mais s’est accompagnée de certains usages qui mettent en question la cohérence d’ensemble du système juridique. Les fonds de dotation, les fondations abritées, et la coexistence au sein d’un même ensemble de plusieurs entités (associations, fondation, fonds de dotation) sans respect de leur gouvernance propre soulèvent des questions qui méritent l’attention du législateur, sans qu’une suspicion généralisée ne doive s’appliquer à certains véhicules juridiques par principe. Certaines problématiques requièrent aussi une vigilance croissante de la Cour (politique des réserves, financement des ESMS, respect de la législation sur les données personnelles), de même que certains modes de collecte, sur lesquels une évolution serait nécessaire pour assurer sa compétence (cas de certaines « cagnottes »). Si des amendements ciblés de mise en cohérence du cadre d’action de la Cour apparaissent souhaitables, la question du mécanisme de sanction approprié demeure la plus sensible : de manière évidente, le régime actuel, trop peu mobilisé, n’est pas approprié ; pour autant, des pistes d’évolution possible identifiées soulèvent à leur tour des interrogations et demandent encore à être approfondies
 
 <!-- p. 89 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Liste des abréviations
 
 AFM .............. Association française contre les myopathies AP-HP ........... Assistance publique-Hôpitaux de Paris ARC .............. Association pour la recherche sur le cancer ARUP ............ Association reconnue d’utilité publique AVH .............. Association Valentin Haüy CDBF ............ Cour de discipline budgétaire et financière CFF ................ Centre français des fondations et des fonds de dotation CER ............... Compte d’emploi des ressources CGI ................ Code général des impôts CIRBS ........... Centre intégré de recherches biocliniques sur le sida CJF ................ Code des juridictions financières CNCC ............ Compagnie nationale des commissaires aux comptes CNIL ............. Commission nationale de l’informatique et des libertés CROD ............ Compte de résultat par origine et destination CVN .............. Contributions volontaires en nature DGFiP ........... Direction générale des finances publiques DJEPVA ........ Direction de la jeunesse, de l’éducation populaire et de la vie associative DLPAJ ........... Direction des libertés publiques et des affaires juridiques DNC .............. Déclaration de non-conformité ESMS ............ Établissements sociaux et médico sociaux FACE ............ Fondation agir contre l’exclusion FFCA ............. Fédération française des associations des chiens guides d’aveugles FRUP ............. Fondation reconnue d’utilité publique FVH ............... Fondation Valentin Haüy IGA ................ Inspection générale de l’administration IGAS ............. Inspection générale des affaires sociales IGF ................ Inspection générale des finances LPF ................ Livre des procédures fiscales MSF ............... Médecins sans frontière RGPD ............ Règlement général de protection des données SPA ............... Société protectrice des animaux UNADEV ...... Union nationale des aveugles et déficients visuels WWF ............. World wildlife fund
 
 <!-- p. 91 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Annexes
 
@@ -1783,7 +1698,6 @@ Annexe n° 1 : liens vers les publications .....................................
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ##### Annexe n° 1 : liens vers les publications
 
@@ -1810,7 +1724,6 @@ Annexe n° 1 : liens vers les publications .....................................
 2007 https://www.ccomptes.fr/fr/publications/secours-catholique https://www.ccomptes.fr/fr/publications/la-ligue-nationale-contre-le-cancer https://www.ccomptes.fr/fr/publications/laide-francaise-aux-victimes-du-tsunami-du-26-decembre-2004 https://www.ccomptes.fr/fr/publications/generosite-publique-la-qualite-de-linformation-financiere https://www.ccomptes.fr/fr/publications/fondation-aide-toute-detresse-atd
 
 <!-- p. 93 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -1834,7 +1747,6 @@ ANNEXES
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 2016 https://www.ccomptes.fr/fr/publications/association-francaise-contre-les-myopathies-telethon https://www.ccomptes.fr/fr/publications/les-petits-freres-des-pauvres https://www.ccomptes.fr/fr/publications/fondation-assistance-aux-animaux https://www.ccomptes.fr/fr/publications/la-fondation-notre-dame
 
@@ -1855,16 +1767,13 @@ ANNEXES
 2024 https://www.ccomptes.fr/fr/publications/lassociation-aides
 
 <!-- p. 95 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
 95
 
-##### Annexe n° 2 : tableau comparatif des véhicules de la philanthropie
-
 <!-- tableau id=p095-t145 pages=95 -->
-Annexe n° 2 : tableau comparatif des véhicules de la philanthropie
+- **Titre** : Annexe n° 2 : tableau comparatif des véhicules de la philanthropie
 
 | Association avec ou sans rupture | Fondation FRUP | Fondation sous égide ou abritée | Fonds de dotation | Fondation Fondation Fondation Fondation Fondation coopération entreprise partenariale universitaire hospitalière scientifique |
 | --- | --- | --- | --- | --- |
@@ -1876,7 +1785,6 @@ Annexe n° 2 : tableau comparatif des véhicules de la philanthropie
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- tableau id=p096-t114 pages=96 -->
 |  | Association avec ou sans rupture | Fondation FRUP | Fondation sous égide ou abritée | Fonds de dotation | Fondation entreprise | Fondation coopération scientifique | Fondation partenariale | Fondation universitaire | Fondation hospitalière |
@@ -1890,7 +1798,6 @@ Annexe n° 2 : tableau comparatif des véhicules de la philanthropie
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 
@@ -1919,10 +1826,8 @@ ANNEXES
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 <!-- p. 99 -->
-<!-- pied-page: Le contrôle de la générosité publique au service d’une plus grande transparence - mars 2024 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXES
 

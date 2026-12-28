@@ -164,10 +164,8 @@ Cet abondement n’est pas imputable aux conséquences de la crise sanitaire15 q
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
 
-###### Tableau n° 1 : incidences financières de la crise sanitaire
-
 <!-- tableau id=p010-t192 pages=10 -->
-Tableau n° 1 : incidences financières de la crise sanitaire
+- **Titre** : Tableau n° 1 : incidences financières de la crise sanitaire
 
 | Intitulé des moindres dépenses | Montant | Intitulé des dépenses supplémentaires | Montant |
 | --- | --- | --- | --- |
@@ -182,9 +180,9 @@ Tableau n° 1 : incidences financières de la crise sanitaire
 | ››› Remboursement des réductions tarifaires de déplacements par voie ferrée (invalides) | 0,23 M€ |  |  |
 | ›› Sous-total P169 | 3,51 M€ |  | 0,39 M€ |
 | › Total moindres dépenses | 9,48 M€ | Total dépenses supplémentaires | 1,65 M€ |
-<!-- /tableau -->
 
-Source : Ministère des anciens combattants. * PMI : pension militaire d’invalidité ** créée par la loi de finances rectificative n° 2020-473 du 25 avril 2020 (article 11) et précisée par décret du 12 juin 2020, la prime est exonérée d’impôt sur le revenu, de cotisations et de contributions sociales.
+- **Source** : Ministère des anciens combattants. * PMI : pension militaire d’invalidité ** créée par la loi de finances rectificative n° 2020-473 du 25 avril 2020 (article 11) et précisée par décret du 12 juin 2020, la prime est exonérée d’impôt sur le revenu, de cotisations et de contributions sociales.
+<!-- /tableau -->
 
 Les moindres dépenses, estimées à 9,48 M€, concernent les programmes 167 Lien entre la Nation et son armée (5,97 M€) et 169 Reconnaissance et réparation en faveur du monde combattant (3,51 M€).
 
@@ -452,10 +450,8 @@ Elles concernent essentiellement le programme 169 Lien entre la nation et son ar
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-###### Tableau n° 2 : les dépenses fiscales rattachées à la mission anciens combattants
-
 <!-- tableau id=p030-t272 pages=30 -->
-Tableau n° 2 : les dépenses fiscales rattachées à la mission anciens combattants
+- **Titre** : Tableau n° 2 : les dépenses fiscales rattachées à la mission anciens combattants
 
 | Dépense fiscale › Numéro | Dépense fiscale › Libellé législatif | prog. | Prévision 2020 (M€) | Bénéficiaires (ménages) | Échéance | Catégorie | Fiabilité du réalisé | Méthode de chiffrage |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -465,9 +461,9 @@ Tableau n° 2 : les dépenses fiscales rattachées à la mission anciens combatt
 | 120143 | Exonération des indemnités versées aux victimes des essais nucléaires français et à leurs ayants-droit | 169 | 1 | 37 | Non borné | Impôt sur le revenu (exonérations spécifiques) | Bonne | Reconstitution de base taxable à partir de données autres que fiscales |
 | 520108 | Exonération de droits de mutation pour les successions des victimes d'opérations militaires ou d'actes de terrorisme | 169 | nc | Non déterminé | Non borné | Droits d'enregistrement et de timbre (exonérations) |  |  |
 | 520302 | Réduction de droits en raison de la qualité du donataire ou de l'héritier (mutilé, etc.) | 169 | ε | Non déterminé | Non borné | Droits d'enregistrement et de timbre (réductions de droits) | Ordre de grandeur | Reconstitution de base taxable à partir de données autres que fiscales |
-<!-- /tableau -->
 
-Source : Tome II 2020 Voies et moyens du projet de loi de finances pour 2020. nc : non calculé – ε : espsilon
+- **Source** : Tome II 2020 Voies et moyens du projet de loi de finances pour 2020. nc : non calculé – ε : espsilon
+<!-- /tableau -->
 
 <!-- p. 31 -->
 <!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 31 -->
@@ -489,10 +485,8 @@ La mission Anciens combattants fait appel à trois opérateurs, Office national 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-###### Tableau n° 3 : ressources et dépenses des opérateurs (données budgétaires)
-
 <!-- tableau id=p032-t204 pages=32 -->
-Tableau n° 3 : ressources et dépenses des opérateurs (données budgétaires)
+- **Titre** : Tableau n° 3 : ressources et dépenses des opérateurs (données budgétaires)
 
 | 2020 | ONAC_VG | INI | CNCCL |
 | --- | --- | --- | --- |
@@ -500,9 +494,9 @@ Tableau n° 3 : ressources et dépenses des opérateurs (données budgétaires)
 | › dont subventions pour charges de service public (titre 3) | 45,0 M€ | 12,3 M€ | 1,7 M€ |
 | ›› Dépenses | 119,3 M€ | 34,3 M€ | 1,9 M€ |
 | ››› dont personnels (titre 2) | 51 M€ | 25,5 M€ | 0,9 M€ |
-<!-- /tableau -->
 
-Source : d’après les données du Ministère des armées
+- **Source** : d’après les données du Ministère des armées
+<!-- /tableau -->
 
 Le montant total des subventions de 59 M€ est en baisse de 9 % par rapport à l’exercice 2019. Cette diminution de 6 M€ correspond à la réduction de la subvention attribuée à l’office nationale des anciens combattants et des victimes de guerre afin d’ajuster la trésorerie de l’office dans le cadre de sa démarche de réorganisation et de la diminution de sa masse salariale.
 
@@ -513,10 +507,8 @@ L’analyse du bilan du compte financier de l’office, établi en droits consta
 <!-- p. 33 -->
 <!-- entete-page: MISSION ANCIENS COMBATTANTS, MÉMOIRE ET LIENS AVEC LA NATION 33 -->
 
-###### Tableau n° 4 : éléments d’analyse financière (droits constatés)
-
 <!-- tableau id=p033-t192 pages=33 -->
-Tableau n° 4 : éléments d’analyse financière (droits constatés)
+- **Titre** : Tableau n° 4 : éléments d’analyse financière (droits constatés)
 
 | Eléments bilanciels | ONAC_VG |
 | --- | --- |
@@ -536,9 +528,9 @@ Tableau n° 4 : éléments d’analyse financière (droits constatés)
 | Total charges | 118,8 M€ | 103,4 M€ |
 | › Total produits | 101,2 M€ | 98,9 M€ |
 | ›› Résultat | -17,6 M€ | -4,5 M€ |
-<!-- /tableau -->
 
-Source : ministère des armées et direction du budget. Les données 2020 sont issues du dernier bilan rectificatif de l’opérateur et celles de 2019 du compte financier.
+- **Source** : ministère des armées et direction du budget. Les données 2020 sont issues du dernier bilan rectificatif de l’opérateur et celles de 2019 du compte financier.
+<!-- /tableau -->
 
 La mission anciens combattants envisage une contribution plus limitée de la trésorerie de l’office de 2,1 M€, par une moindre inscription de crédits budgétaires pour le dispositif d’aide financière de solidarité à destination des enfants d'anciens harkis, moghaznis et personnels des diverses formations supplétives sur les années 2021 et 2022. Ce dispositif a été entièrement financé en 2020 sur la trésorerie de l’office nationale des anciens combattants et des victimes de guerre.
 
@@ -551,10 +543,8 @@ Les dépenses de personnel de l’office (51,1 M€) diminuent de 2,5 M€ (53,6
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-###### Tableau n° 5 : les effectifs et la masse salariale
-
 <!-- tableau id=p034-t192 pages=34 -->
-Tableau n° 5 : les effectifs et la masse salariale
+- **Titre** : Tableau n° 5 : les effectifs et la masse salariale
 
 | Opérateur | Effectif total 2019 (ETPT) | Masse salariale 2019 | Effectif total 2020 (ETPT) | Masse salariale 2020 |
 | --- | --- | --- | --- | --- |
@@ -562,9 +552,9 @@ Tableau n° 5 : les effectifs et la masse salariale
 | INI | 417 | 26,0 M€ | 398 | 25,5 M€ |
 | CNCCL | 16 | 0,8 M€ | 16 | 0,9 M€ |
 | Total | 1 328 | 79,4 M€ | 1 266 | 77,7 M€ |
-<!-- /tableau -->
 
-Source : Ministère des armées et direction du budget. Les effectifs comprennent les emplois sous plafond d’emplois et hors plafond.
+- **Source** : Ministère des armées et direction du budget. Les effectifs comprennent les emplois sous plafond d’emplois et hors plafond.
+<!-- /tableau -->
 
 #### 3.2.3 Les contrats d’objectifs et de performance
 
@@ -588,10 +578,8 @@ Agencé autour de trois axes stratégiques (réussir la transformation de l’in
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
 
-#### Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2019
-
 <!-- tableau id=p036-t214 pages=36 -->
-Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2019
+- **Titre** : Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2019
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2019 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |

@@ -179,7 +179,7 @@ certaines associations, notamment parmi les plus subventionnées, disposent de l
 Les dépenses fiscales relatives aux associations sont celles qui peuvent concerner une association soit comme bénéficiaire de la mesure, soit comme tierce partie pour laquelle le bénéficiaire de la mesure peut bénéficier de la dépense fiscale quand il lui verse des fonds. Les associations ne sont pas forcément exclusivement concernées par les dépenses fiscales de cette liste.
 
 <!-- tableau id=p011-t528 pages=11 -->
-Évaluation des voies et moyens» (tome 2).
+- **Titre** : Évaluation des voies et moyens» (tome 2).
 
 | Numéro | Impôt | Dépense fiscale | Prévision PLF 2018 | Nombre de bénéficiaires |
 | --- | --- | --- | --- | --- |

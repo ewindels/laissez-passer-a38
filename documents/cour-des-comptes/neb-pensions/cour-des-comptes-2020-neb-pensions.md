@@ -197,10 +197,8 @@ Cette simplification est liée aux préconisations de la direction du budget en 
 
 #### 1.1.1 Un solde d’exécution 2020 moins important que prévu en LFI
 
-###### Tableau n° 1 : Équilibre du CAS Pensions
-
 <!-- tableau id=p015-t303 pages=15 -->
-Tableau n° 1 : Équilibre du CAS Pensions
+- **Titre** : Tableau n° 1 : Équilibre du CAS Pensions
 
 |  |  | Exécution 2020 du CAS Pensions (en M€) › Recettes | Exécution 2020 du CAS Pensions (en M€) › Recettes › LFI | Exécution 2020 du CAS Pensions (en M€) › Recettes | Exécution 2020 du CAS Pensions (en M€) › Recettes › Exécution | Exécution 2020 du CAS Pensions (en M€) › Dépenses | Exécution 2020 du CAS Pensions (en M€) › Dépenses › LFI | Exécution 2020 du CAS Pensions (en M€) › Dépenses | Exécution 2020 du CAS Pensions (en M€) › Dépenses › Exécution | Exécution 2020 du CAS Pensions (en M€) › Solde | Exécution 2020 du CAS Pensions (en M€) › Solde › LFI | Exécution 2020 du CAS Pensions (en M€) › Solde | Exécution 2020 du CAS Pensions (en M€) › Solde › Exécution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -211,7 +209,7 @@ Tableau n° 1 : Équilibre du CAS Pensions
 |  | Pensions |  |  |  |  |  |  |  |  |  |  |  |  |
 | Restitution Chorus FMRP_RFFMTO10X du 07/01/2021 pour les recettes |  |  |  |  |  |  |  |  |  |  |  |  |  |
 
-Source : Restitution Chorus INF-DEP-40 du 07/01/2021 pour les dépenses
+- **Source** : Restitution Chorus INF-DEP-40 du 07/01/2021 pour les dépenses
 <!-- /tableau -->
 
 L’exécution 2020 du CAS Pensions s’est soldée par un excédent de 1 262,3 M€ alors que la prévision initiale s’établissait à 1 415,3 M€. Si les dépenses ont été plus faibles que prévues, notamment en raison de la crise sanitaire (- 64 M€), l’écart d’exécution sur les recettes a été encore plus important, en raison de contributions employeurs du ministère des Armées moindres qu’elles n’avaient été prévues.
@@ -296,10 +294,8 @@ Le premier effet consiste en un report des départs à la retraite. Le service d
 
 Le second effet pour l’année 2020 concerne la surmortalité calculée pour les pensionnés du CAS Pensions. De janvier à novembre 2020, une surmortalité de 5 000 personnes (+6,5 %) a été estimée par rapport à une situation moyenne établie à partir des quotients de mortalité de la fonction publique d’État. Ces sorties de pensions liées aux décès sont concentrées sur les ayants droit (+ 4 200 décès) plus que sur les ayants cause (+ 800 décès), avec un impact sur la dépense évalué à 45 M€. Cet effet est évalué en tenant compte des décès constatés jusqu’à novembre 2020.
 
-###### Tableau n° 2 : Impact de la crise sanitaire
-
 <!-- tableau id=p017-t428 pages=17 -->
-Tableau n° 2 : Impact de la crise sanitaire
+- **Titre** : Tableau n° 2 : Impact de la crise sanitaire
 
 | Impact budgétaire actuel de la crise sanitaire (en M€) | 2020 | 2021 |
 | --- | --- | --- |
@@ -361,10 +357,8 @@ Les recettes de la section 1 ont été inférieures de 247,37 M€ aux prévisio
 <!-- p. 21 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 21 -->
 
-###### Tableau n° 3 : Recettes de la section 1
-
 <!-- tableau id=p021-t192 pages=21 -->
-Tableau n° 3 : Recettes de la section 1
+- **Titre** : Tableau n° 3 : Recettes de la section 1
 
 | en M€ | 2019 › Exécution 2019 | 2020 › Prévision LFI 2020 | 2020 › Exécution 2020 | 2020 › Ecart à la LFI |
 | --- | --- | --- | --- | --- |
@@ -391,9 +385,9 @@ Tableau n° 3 : Recettes de la section 1
 | CNRACL | 540 | 521 | 512 | -9 |
 | Autres | 8 | 8 | 10 | 2 |
 | Total recettes P.741 | 56 655 | 57 475 | 57 227 | -247 |
-<!-- /tableau -->
 
-Source : Cour des comptes et direction du budget
+- **Source** : Cour des comptes et direction du budget
+<!-- /tableau -->
 
 Trois raisons permettent d’expliquer cet écart à la LFI :
 
@@ -427,18 +421,16 @@ Les contributions employeurs versée par Orange SA ont été supérieures de 39 
 
 Les autres recettes du programme sont inférieures à la prévision initiale (-53 M€). Cette baisse provient essentiellement des recettes liées aux validations de services auxiliaires, moins importantes que prévues (- 39 M€) du fait de la résorption progressive du stock de dossiers par les ministères.
 
-###### Tableau n° 4 : Taux de contribution employeur appliqués à Orange S.A. et à la Poste
-
 <!-- tableau id=p023-t323 pages=23 -->
-Tableau n° 4 : Taux de contribution employeur appliqués à Orange S.A. et à la Poste
+- **Titre** : Tableau n° 4 : Taux de contribution employeur appliqués à Orange S.A. et à la Poste
 
 | Taux de cotisation | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | TEC Orange SA (%) | 45,95 | 48,45 | 50,4 | 50,05 | 52,75 | 52,4 | 47,7 | 48,85 |
 | TEC La Poste (%) | 39,05 | 37,3 | 36,5 | 35,05 | 34,8 | 32,5 | 26,9 | 26,9 |
-<!-- /tableau -->
 
-Source : Cour des comptes - données de la direction du budget
+- **Source** : Cour des comptes - données de la direction du budget
+<!-- /tableau -->
 
 Il convient de noter que le niveau des recettes de la section 1 n’a été altéré en 2020, ni par des modifications du taux de contribution de l’État au CAS en cours d’année – à la différence des années 2010 à 2013 – , ni par des versements du budget général au CAS en provenance de la mission Régimes sociaux et de retraite – à la différence des exercices 2011 et 20129.
 
@@ -446,10 +438,8 @@ Il convient de noter que le niveau des recettes de la section 1 n’a été alt�
 
 ###### 1.2.2.1 La programmation des recettes de la section 2
 
-###### Tableau n° 5 : Les prévisions de recettes de la section 2
-
 <!-- tableau id=p023-t544 pages=23 -->
-Tableau n° 5 : Les prévisions de recettes de la section 2
+- **Titre** : Tableau n° 5 : Les prévisions de recettes de la section 2
 
 | Les recettes de la section 2 (M€) | Prévision LFI 2019 | Prévision LFI 2020 | Part dans le total LFI 2020 |
 | --- | --- | --- | --- |
@@ -459,9 +449,9 @@ Tableau n° 5 : Les prévisions de recettes de la section 2
 | Recettes diverses | 0,2 | 0,1 | 0,0% |
 | Autres financements : FSV, FSI, cotisations rétroactives | 0,9 | 1,1 | 0,1% |
 | Total des recettes | 1 940,8 | 1 933,4 | 100% |
-<!-- /tableau -->
 
-Source : Cour des comptes, données LFI 2019
+- **Source** : Cour des comptes, données LFI 2019
+<!-- /tableau -->
 
 [^9]: 9 Voir les notes d’analyse de l’exécution budgétaire du CAS Pensions pour les exercices 2011 et 2012.
 
@@ -491,10 +481,8 @@ Au-delà des cotisations et des contributions d’équilibre de l’État, les a
 
 ###### 1.2.1.3 L’exécution des recettes de la section 2
 
-###### Tableau n° 6 : L’exécution des recettes de la section 2
-
 <!-- tableau id=p025-t278 pages=25 -->
-Tableau n° 6 : L’exécution des recettes de la section 2
+- **Titre** : Tableau n° 6 : L’exécution des recettes de la section 2
 
 | Les recettes de la section 2 | 2019 › Exécution 2019 | 2020 › Prévision LFI 2020 | 2020 › Exécution 2020 | 2020 › Ecart à la LFI |
 | --- | --- | --- | --- | --- |
@@ -504,9 +492,9 @@ Tableau n° 6 : L’exécution des recettes de la section 2
 | Recettes diverses | 1,3 | 0,1 | 2,0 | 1,9 |
 | Autres financements : FSV, FSI, cotisations rétroactives | 0,2 | 1,1 | 0,1 | -0,9 |
 | Total des recettes | 1 907,6 | 1 933,4 | 1 926,9 | -6,5 |
-<!-- /tableau -->
 
-Source : Cour des comptes
+- **Source** : Cour des comptes
+<!-- /tableau -->
 
 En exécution, les recettes ont été inférieures de 6,5 M€ à la prévision initiale. Cet écart s’explique par deux effets jouant en sens contraire :
 
@@ -521,10 +509,8 @@ En exécution, les recettes ont été inférieures de 6,5 M€ à la prévision 
 
 ###### 1.2.3.1 La programmation des recettes de la section 3
 
-###### Tableau n° 7 : Les prévisions de recettes de la section 3 (M€) en LFI
-
 <!-- tableau id=p026-t270 pages=26 -->
-Tableau n° 7 : Les prévisions de recettes de la section 3 (M€) en LFI
+- **Titre** : Tableau n° 7 : Les prévisions de recettes de la section 3 (M€) en LFI
 
 | Les recettes de la section 3 (M€) | Prévision LFI 2019 | Prévision LFI 2020 | Part dans le total LFI 2020 |
 | --- | --- | --- | --- |
@@ -539,9 +525,9 @@ Tableau n° 7 : Les prévisions de recettes de la section 3 (M€) en LFI
 | anciens agents de la défense passive |  | 12,6 | 0,8% |
 | Pensions de l'ORTF | 0,1 | 0,1 | 0,0% |
 | Total des recettes | 1 719,8 | 1 620,0 | 100% |
-<!-- /tableau -->
 
-Source : Cour des Comptes – données direction du budget
+- **Source** : Cour des Comptes – données direction du budget
+<!-- /tableau -->
 
 La prévision de recettes de la section 3 résulte directement de la prévision de dépenses : en fonction des prévisions relatives à chacune des prestations financées par le programme 743 (infra), des recettes d’un même montant sont inscrites afin d’assurer l’équilibre de la section en prévision. Ces recettes sont financées par des versements de différents programmes du budget général.
 
@@ -552,10 +538,8 @@ Pour 2020, les recettes prévues en LFI s’élevaient à 1 620 M€, soit une r
 
 ###### 1.2.3.2 L’exécution des recettes de la section 3
 
-###### Tableau n° 8 : Les recettes de la section 3 en exécution (M€)
-
 <!-- tableau id=p027-t218 pages=27 -->
-Tableau n° 8 : Les recettes de la section 3 en exécution (M€)
+- **Titre** : Tableau n° 8 : Les recettes de la section 3 en exécution (M€)
 
 | Les recettes de la section 3 | 2019 › Exécution 2019 | 2020 › Prévision LFI 2020 | 2020 › Exécution 2020 | 2020 › Ecart à la LFI |
 | --- | --- | --- | --- | --- |
@@ -570,9 +554,9 @@ Tableau n° 8 : Les recettes de la section 3 en exécution (M€)
 | anciens agents de la défense passive | 12,7 | 12,6 | 12,3 |  |
 | Pensions de l'ORTF | 0,1 | 0,1 | 0,1 | 0,0 |
 | Total des recettes | 1 725,3 | 1 620,0 | 1 657,4 | 37,3 |
-<!-- /tableau -->
 
-Source : direction du budget
+- **Source** : direction du budget
+<!-- /tableau -->
 
 En exécution, les recettes de la section 3 (1 657,4 M€) ont été supérieures de 37,3 M€ au montant prévu en LFI. Les écarts entre la prévision et l’exécution concernent principalement deux catégories d’allocations : les recettes permettant de financer les retraites du combattant ont été supérieures de 29,8 M€ à la LFI et les recettes finançant les pensions militaires d’invalidité ont été supérieures de 7,4 M€ à la LFI.
 
@@ -612,10 +596,8 @@ Compte tenu de la prévision du nombre de sorties du régime (57 900 parmi les c
 
 Avec 55 967 M€ de dépenses, le programme 741 a connu une sous-exécution de 92 M€ sur l’exercice 2020, soit un écart de – 0,16 % par rapport à la prévision initiale.
 
-###### Tableau n° 9 : Les dépenses du programme 741
-
 <!-- tableau id=p029-t258 pages=29 -->
-Tableau n° 9 : Les dépenses du programme 741
+- **Titre** : Tableau n° 9 : Les dépenses du programme 741
 
 | en M€ | 2019 › Exécution 2019 | 2020 › Prévision LFI 2020 | 2020 › Exécution 2020 | 2020 › Ecart à la LFI |
 | --- | --- | --- | --- | --- |
@@ -632,9 +614,9 @@ Tableau n° 9 : Les dépenses du programme 741
 | › Autres dépenses | 0 | 0 | 0 | 0 |
 | Programme 741 - action 03 ATI | 137 | 136 | 135 | -2 |
 | Total Programme 741 | 55 348 | 56 059 | 55 967 | -92 |
-<!-- /tableau -->
 
-Source : Cour des comptes – données Direction du budget
+- **Source** : Cour des comptes – données Direction du budget
+<!-- /tableau -->
 
 Cette sous-exécution s’explique essentiellement pour les raisons suivantes qui jouent en sens inverse :
 
@@ -666,10 +648,8 @@ Concernant les sorties, leur nombre a fortement augmenté par rapport à la pré
 <!-- p. 31 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 31 -->
 
-###### Tableau n° 10 : Entrées et sorties de pensions en 2020
-
 <!-- tableau id=p031-t208 pages=31 -->
-Tableau n° 10 : Entrées et sorties de pensions en 2020
+- **Titre** : Tableau n° 10 : Entrées et sorties de pensions en 2020
 
 |  | Civils › LFI | Civils › Exécution | Civils › Écart | Militaires › LFI | Militaires › Exécution | Militaires › Écart |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -720,10 +700,8 @@ S’agissant du montant moyen des pensions en stock, le rythme d’augmentation 
 
 #### 1.3.2 Les dépenses du programme 742
 
-###### Tableau n° 11 : Les dépenses du programme 742
-
 <!-- tableau id=p032-t318 pages=32 -->
-Tableau n° 11 : Les dépenses du programme 742
+- **Titre** : Tableau n° 11 : Les dépenses du programme 742
 
 | Les dépenses de la section 2 | 2019 › Exécution 2019 | 2020 › Prévision LFI 2020 | 2020 › Exécution 2020 | 2020 › Ecart à la LFI |
 | --- | --- | --- | --- | --- |
@@ -732,9 +710,9 @@ Tableau n° 11 : Les dépenses du programme 742
 | Action 4 Gestion du régime | 5,8 | 6,4 | 7,5 | 1,1 |
 | Action 5 RATOCEM | 55,6 | 53,5 | 53,5 | 0,0 |
 | Total des dépenses | 1 921,5 | 1 933,6 | 1 924,8 | -8,8 |
-<!-- /tableau -->
 
-Source : Cour des comptes – données direction du budget
+- **Source** : Cour des comptes – données direction du budget
+<!-- /tableau -->
 
 ###### 1.3.2.1 La programmation des dépenses du programme 742
 
@@ -799,10 +777,8 @@ Enfin, pour ce qui concerne l’action 4 « Gestion du régime » qui recouvre l
 
 #### 1.3.3 Les dépenses du programme 743
 
-###### Tableau n° 12 : Les dépenses du programme 743
-
 <!-- tableau id=p034-t455 pages=34 -->
-Tableau n° 12 : Les dépenses du programme 743
+- **Titre** : Tableau n° 12 : Les dépenses du programme 743
 
 | Les dépenses de la section 3 (M€) | 2019 › Exécution 2019 | 2020 › Prévision LFI 2020 | 2020 › Exécution 2020 | 2020 › Ecart à la LFI |
 | --- | --- | --- | --- | --- |
@@ -814,9 +790,9 @@ Tableau n° 12 : Les dépenses du programme 743
 | Action 6 Pensions des sapeurs-pompiers et des anciens agents de la défense passive victimes d'accidents | 12,1 | 12,6 | 11,9 | -0,6 |
 | Action 7 Pensions de l'ORTF | 0,1 | 0,1 | 0,1 | 0,0 |
 | Total des dépenses | 1 752,0 | 1 620,0 | 1 657,4 | 37,4 |
-<!-- /tableau -->
 
-Source : Cour des comptes - données direction du budget
+- **Source** : Cour des comptes - données direction du budget
+<!-- /tableau -->
 
 <!-- p. 35 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 35 -->
@@ -852,10 +828,8 @@ S’agissant du respect du plafond de dépenses prévu en loi de finances initia
 
 Par rapport aux crédits disponibles, les crédits non consommés s’élèvent donc à 1,38 Md€. Ce montant est proche de la moyenne des reports des cinq années précédentes (et un peu supérieur au montant reporté de 2019 sur 2020 ; l’exécution 2020 étant assez proche de la LFI). Ces crédits devraient être reportés en totalité en 2021 (1,38 Md€).
 
-###### Tableau n° 13 : Crédits disponibles et crédits consommés en 2019
-
 <!-- tableau id=p036-t373 pages=36 -->
-Tableau n° 13 : Crédits disponibles et crédits consommés en 2019
+- **Titre** : Tableau n° 13 : Crédits disponibles et crédits consommés en 2019
 
 | Md€ | LFI 2020 | Reports 2019 sur 2020 | LFR 2020 | Crédits disponibles | Crédits consommés | Ecart à la LFI | Ecart aux crédits disponibles | Reports 2020 sur 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -938,18 +912,16 @@ Ces indicateurs traduisent les gains d’efficience induits par les nouveaux pro
 
 Ce transfert avait été recommandé par la Cour dans son rapport public annuel de février 2012. Elle rappelait que la logique de la réforme de la gestion des pensions, décidée dans le cadre de la révision générale des politiques publiques en décembre 200717, exigeait que les tâches des services de pensions ministériels soient intégralement transférées au service des retraites de l’État.
 
-###### Tableau n° 14 : Coût de gestion d’un ressortissant du régime des pensions civiles et militaire de retraite (CPCMR)
-
 <!-- tableau id=p041-t505 pages=41 -->
-Tableau n° 14 : Coût de gestion d’un ressortissant du régime des pensions civiles et militaire de retraite (CPCMR)
+- **Titre** : Tableau n° 14 : Coût de gestion d’un ressortissant du régime des pensions civiles et militaire de retraite (CPCMR)
 
 | En € | 2018 | 2019 | 2020 prévision | 2020 exécution provisoire | 2021 prévision |
 | --- | --- | --- | --- | --- | --- |
 | Coût de gestion d’un ressortissant du régime des pensions civiles et militaires de retraite | 17,30 | 18,01 | 16,9 | 18,17 | 16,9 |
 | Coût de gestion global(y compris les coûts des ministères employeurs) d’un ressortissant du régime des pensions civiles et militaires de retraite | 26,88 | 25,62 | 19,71 | 22,61 | 19,7 |
-<!-- /tableau -->
 
-Source : direction du budget et service des retraites de l’État, PAP 2021, Cour des comptes
+- **Source** : direction du budget et service des retraites de l’État, PAP 2021, Cour des comptes
+<!-- /tableau -->
 
 Le 1er décembre 2020 marque la fin de ce transfert au SRE, tous les ministères ayant maintenant intégré le mode en demande directe des pensions. Les 32 employeurs ayant transféré ces processus au SRE se recentrent sur des missions RH en lien avec les processus retraite : alimentation des comptes, radiation des cadres, renseignement des derniers éléments de carrière.
 
@@ -973,18 +945,16 @@ Le deuxième indicateur du programme 741 mesurant l’efficience de la gestion, 
 <!-- p. 43 -->
 <!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PENSIONS 43 -->
 
-###### Tableau n° 16 : Coût de gestion d’un ressortissant du régime des pensions civiles et militaire de retraite pour 100 € de pensions versées
-
 <!-- tableau id=p043-t209 pages=43 -->
-Tableau n° 16 : Coût de gestion d’un ressortissant du régime des pensions civiles et militaire de retraite pour 100 € de pensions versées
+- **Titre** : Tableau n° 16 : Coût de gestion d’un ressortissant du régime des pensions civiles et militaire de retraite pour 100 € de pensions versées
 
 | En € | 2018 | 2019 | 2020 prévision | 2020 exécution provisoire | 2021 prévision |
 | --- | --- | --- | --- | --- | --- |
 | Coût de gestion des pensions civiles et militaires de retraite pour 100 € de pensions versés | 0,14 | 0,14 | 0,13 | 0,14 | 0,14 |
 | Coût de gestion global (y compris les coûts des ministères employeurs) des pensions civiles et militaires de retraite pour 100 € de pensions versés | 0,22 | 0,20 | 0,16 | 0,18 | 0,15 |
-<!-- /tableau -->
 
-Source : direction du budget et service des retraites de l’État, PAP 2021, Cour des comptes
+- **Source** : direction du budget et service des retraites de l’État, PAP 2021, Cour des comptes
+<!-- /tableau -->
 
 La lecture de cet indicateur montre une diminution du coût global de gestion des pensions de retraite civiles et militaires, comprenant les coûts engagés par les ministères employeurs. Cette baisse est le résultat du transfert vers le SRE des tâches de liquidation des pensions. Ce transfert a dans le même temps ralenti la baisse du premier sous-indicateur en raison de l’augmentation de la charge liée à la reprise par le SRE de la relation usagers. Le coût global étant le sous-indicateur le plus pertinent en termes de dépenses publiques du point de vue du contribuable, il conviendra de vérifier que cette baisse se poursuit dans les années à venir tout en contrôlant cette variable à l’aide du premier sous-indicateur.
 
@@ -999,19 +969,17 @@ En 2020, les prévisions de dépenses en LFI ont été moins bien évaluées qu�
 <!-- p. 44 -->
 <!-- entete-page: 44 COUR DES COMPTES -->
 
-###### Tableau n° 17 : Écarts entre la prévision de dépense et l’exécution
-
 <!-- tableau id=p044-t195 pages=44 -->
-Tableau n° 17 : Écarts entre la prévision de dépense et l’exécution
+- **Titre** : Tableau n° 17 : Écarts entre la prévision de dépense et l’exécution
 
 | En % | 2018 | 2019 | 2020 prévision | 2020 exécution provisoire | 2021 prévision |
 | --- | --- | --- | --- | --- | --- |
 | Dépenses de pensions civiles et militaires de retraites et allocations temporaires d’invalidité : écart entre la prévision et l’exécution | 0,03 | 0,01 | 0,80 | 0,15 | 0,80 |
 | Dépenses de pensions civiles et militaires de retraites et allocations temporaires d’invalidité : écart entre la prévision et l’exécution hors effet de revalorisation | 0,04 | 0,01 | 0,80 | 0,13 | 0,80 |
 | Dépenses de pensions civiles et militaires de retraites et allocations temporaires d'invalidité : écart entre la prévision et l'exécution hors effet de revalorisation et des changements de comportement de départ | 0,01 | 0,02 | 0,30 | 0,08 | 0,30 |
-<!-- /tableau -->
 
-Source : direction du budget et service des retraites de l’État, PAP 2021, Cour des comptes
+- **Source** : direction du budget et service des retraites de l’État, PAP 2021, Cour des comptes
+<!-- /tableau -->
 
 #### 2.2.2 Les indicateurs du programme 742 : une augmentation du coût unitaire de contrôle des liquidations
 
@@ -1032,10 +1000,8 @@ Le coût global du processus de contrôle des liquidations est, quant à lui, en
 
 En conséquence, le coût unitaire de contrôle des liquidations est bien supérieur à la prévision initiale. Il est supposé diminuer grâce à l’optimisation de l’ajustement des moyens humains en fonction des volumétries à retenir. Le coût par dossier s’établit donc à 368 € en 2020, un niveau supérieur à la prévision (309 €) et en augmentation de 33 % par rapport à 2019, en raison des éléments évoqués supra.
 
-###### Tableau n° 18 : Indicateurs 1 et 2 du programme 742
-
 <!-- tableau id=p045-t388 pages=45 -->
-Tableau n° 18 : Indicateurs 1 et 2 du programme 742
+- **Titre** : Tableau n° 18 : Indicateurs 1 et 2 du programme 742
 
 |  | Unité | 2018 | 2019 | 2020 prévision | 2020 prévision actualisée PAP 2021 | 2020 exécution provisoire | 2021 prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1045,9 +1011,9 @@ Tableau n° 18 : Indicateurs 1 et 2 du programme 742
 | FSPOEIE : rémunérations de la Caisse des dépôts et consignations au titre de sa gestion | M€ | 6,9 | 6,1 | 6,4 | 6,3 | 6,1 | 6,1 |
 | Masse des prestations servies | M€ | 1853 | 1853 | 1 871 | 1 871 | 1 862 | 1 873 |
 | Ratio | % | 0,371 | 0,33 | 0,342 | 0,336 | 0,327 | 0,326 |
-<!-- /tableau -->
 
-Source : Cour des Comptes et données de la direction du budget
+- **Source** : Cour des Comptes et données de la direction du budget
+<!-- /tableau -->
 
 La dépense de gestion pour 100 € de pension (ratio) est un peu inférieure à la prévision initiale sous l’effet de la baisse des frais de gestion et des prestations servies. Le ratio diminue, en raison d’un plan de réduction des coûts mis en place par la CDC, ce qui a permis de réduire les frais de gestion dès 2019. Le fait de présenter cet indicateur sous forme de ratio, contrairement au programme 741, ne facilite pas la comparaison des performances, et ces indicateurs gagneraient à être harmonisés.
 
@@ -1064,26 +1030,22 @@ performance meilleure qu’en 2019 mais toujours inférieure à 2018
 
 Le second objectif du programme 742 vise à optimiser le taux de recouvrement et il est assorti d’un indicateur mesurant le taux de récupération des indus et des trop-versés. Ce taux s’établit en 2020 à 94,6 %, en nette augmentation par rapport à l’année précédente (89 %), mais inférieur au taux 2018 (98 %).
 
-###### Tableau n° 19 : Taux de récupération des indus et trop-versés
-
 <!-- tableau id=p046-t318 pages=46 -->
-Tableau n° 19 : Taux de récupération des indus et trop-versés
+- **Titre** : Tableau n° 19 : Taux de récupération des indus et trop-versés
 
 | En % | 2018 | 2019 | 2020 Prévision PAP 2020 | 2020 Prévision actualisée PAP 2021 | 2020 exécution provisoire | 2021 prévision |
 | --- | --- | --- | --- | --- | --- | --- |
 | FSPOEIE : taux de récupération des indus et trop-versés | 98,2 | 89 | 90 | 90 | 94,6 | 90 |
-<!-- /tableau -->
 
-Source : Cour des Comptes et données de la direction du budget
+- **Source** : Cour des Comptes et données de la direction du budget
+<!-- /tableau -->
 
 ###### 2.2.2.3 Écart entre la prévision et l’exécution des dépenses
 
 Le troisième objectif du programme 742 consiste à optimiser la prévision de dépenses et recettes des pensions. Il est assorti d’un indicateur constatant l’écart entre les prévisions de dépenses et leur exécution. L’exécution des dépenses, inférieure de 8,8 M€ à la prévision, est en adéquation avec les prévisions faites en LFI, puisque l’écart est nettement inférieur à 1 %.
 
-###### Tableau n° 20 : Écart entre la prévision et l’exécution des dépenses,
-
 <!-- tableau id=p046-t537 pages=46 -->
-Tableau n° 20 : Écart entre la prévision et l’exécution des dépenses,
+- **Titre** : Tableau n° 20 : Écart entre la prévision et l’exécution des dépenses,
 
 |  | Unité | 2018 | 2019 | 2020 Prévision PAP 2020 | 2020 Prévision actualisée PAP 2021 | 2020 exécution provisoire | 2020 Exécution |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1126,14 +1088,12 @@ Les pensions de retraite des fonctionnaires : des évolutions à poursuivre - Ra
 
 COMPTE D’AFFECTATION SPÉCIALE PENSIONS 49
 
-#### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
-
 <!-- tableau id=p049-t201 pages=49 -->
-Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
+- **Titre** : Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
 
 | N° 2019 | Recommandation formulée au sein de la note d’exécution budgétaire 2019 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Faire figurer dans les documents budgétaires les projections d’évolution du solde annuel et cumulé du CAS Pensions à un horizon d’au moins trois ans et détailler les hypothèses sous-jacentes, s’agissant des dépenses, des recettes et des facteurs explicatifs (recommandation reformulée). | La trajectoire du solde annuel et cumulé du CAS Pensions est fortement dépendante de la démographie du régime, des hypothèses de revalorisation des pensions, de la dynamique salariale de l’État et de la fixation des taux de cotisation. Compte tenu de ces aléas, les documents budgétaires annexés au projet de loi de finances pour 2020 ne comportent aucune projection d’évolution du solde cumulé du CAS Pensions. De manière générale, le solde cumulé du CAS Pensions ne fait pas l’objet d’une attention particulière, ce dernier étant actuellement suffisant pour faire face à une éventuelle dégradation de l’équilibre du compte. Pour rappel, ce solde cumulé n’est pas une réserve de trésorerie, mais seulement un indicateur comptable permettant de s’assurer que le compte d’affectation spéciale est équilibré à tout instant, conformément à l’article 21-II de la LOLF. | Les documents budgétaires ne comportent aucune projection à moyen terme, en particulier s’agissant des recettes | Non mise en œuvre |  |
 
-* Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
+- **Note** : * Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
 <!-- /tableau -->

@@ -135,8 +135,9 @@ Cette baisse de 3,1 % en volume répond à l’effort de redressement des financ
 
 Évolution 2024-2025 des crédits de la mission
 
-<!-- tableau id=p006-t272 pages=6 unite="(en millions d’euros, en euros courants)" -->
-« Direction de l’action du Gouvernement »
+<!-- tableau id=p006-t272 pages=6 -->
+- **Titre** : « Direction de l’action du Gouvernement »
+- **Unité** : (en millions d’euros, en euros courants)
 
 | Programmes et actions | + | LFI 2024 | LFI 2024 › AE | LFI 2024 | LFI 2024 › CP | PLF 2025 (Structure constante) | PLF 2025 (Structure constante) › AE | PLF 2025 (Structure constante) | PLF 2025 (Structure constante) › CP | Évolution LFI 2024 – PLF 2025 (Structure constante) | Évolution LFI 2024 – PLF 2025 (Structure constante) › AE | Évolution LFI 2024 – PLF 2025 (Structure constante) | Évolution LFI 2024 – PLF 2025 (Structure constante) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -163,9 +164,9 @@ Cette baisse de 3,1 % en volume répond à l’effort de redressement des financ
 | › | (CSDN) |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | Total programme 308 |  | 139,45 |  | 135,40 |  | 153,73 |  | 141,46 |  | \+ 10,2 % |  | \+ 4,5 % |
 |  | Total mission |  | 1 021,15 |  | 1 052,84 |  | 1 035,27 |  | 1 038,08 |  | \+ 1,4 % |  | - 1,4 % |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat (à partir des réponses au questionnaire du rapporteur spécial)
+- **Source** : commission des finances du Sénat (à partir des réponses au questionnaire du rapporteur spécial)
+<!-- /tableau -->
 
 <!-- p. 7 -->
 <!-- entete-page: - 7 - -->
@@ -174,8 +175,9 @@ Les efforts de maîtrise des crédits sur le programme 129 se traduisent par un 
 
 Au total, le schéma d’emplois de la mission est légèrement négatif en 2025, de - 2 ETP, alors qu’il était fortement positif en 2024, avec + 156 ETP.
 
-<!-- tableau id=p007-t296 pages=7 unite="(en ETP)" -->
-Schéma d’emplois de la mission « Direction de l’action du Gouvernement » prévu par le PLF 2025
+<!-- tableau id=p007-t296 pages=7 -->
+- **Titre** : Schéma d’emplois de la mission « Direction de l’action du Gouvernement » prévu par le PLF 2025
+- **Unité** : (en ETP)
 
 | Programme 129 « Coordination du travail gouvernemental » | Programme 129 « Coordination du travail gouvernemental » |
 | --- | --- |
@@ -196,9 +198,9 @@ Schéma d’emplois de la mission « Direction de l’action du Gouvernement » 
 | Défenseur des droits | \+ 4 |
 | Sous-total pour le programme 308 | \+ 18 |
 | Total mission | - 2 |
-<!-- /tableau -->
 
-Source : annexes budgétaires
+- **Source** : annexes budgétaires
+<!-- /tableau -->
 
 <!-- p. 8 -->
 <!-- entete-page: - 8 - -->
@@ -269,17 +271,16 @@ Alors que la DILA a consenti des efforts significatifs de réduction de ses empl
 <!-- p. 12 -->
 <!-- entete-page: - 12 - -->
 
-## Schéma d’emplois de la DILA entre 2018 et 2025
-
-<!-- tableau id=p012-t269 pages=12 unite="(en ETP)" -->
-Schéma d’emplois de la DILA entre 2018 et 2025
+<!-- tableau id=p012-t269 pages=12 -->
+- **Titre** : Schéma d’emplois de la DILA entre 2018 et 2025
+- **Unité** : (en ETP)
 
 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 (prévision) | 2025 (prévision) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | - 66 | - 42 | - 17 | - 11 | - 7 | - 15 | - 20 | 0 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, à partir des réponses au questionnaire du rapporteur spécial
+- **Source** : commission des finances du Sénat, à partir des réponses au questionnaire du rapporteur spécial
+<!-- /tableau -->
 
 B. LE DÉPLOIEMENT DES ACTIONS DE MODERNISATION NUMÉRIQUE
 
@@ -292,19 +293,18 @@ Quant au site « entreprendre.service-public.fr », référence pour les entrepr
 <!-- p. 13 -->
 <!-- entete-page: - 13 - -->
 
-## Accès aux informations et aux démarches administratives
-
-<!-- tableau id=p013-t138 pages=13 unite="(en millions et en %)" -->
-Accès aux informations et aux démarches administratives
+<!-- tableau id=p013-t138 pages=13 -->
+- **Titre** : Accès aux informations et aux démarches administratives
+- **Unité** : (en millions et en %)
 
 |  | 2022 | 2023 | 2024 (cible) | 2025 (cible) | 2026 (cible) | 2027 (cible) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre total de visites sur le site « service-public.fr » | 577,8 | 605,4 | 630 | 660 | 700 | 735 |
 | Dont le nombre de visites sur le sous-domaine « entreprendre.service-public.fr » | 30 | 42,3 | 38 | 48 | 50 | 53 |
 | Taux de satisfaction des visiteurs du site « service-public.fr | 79 % | 78,8 % | 85 % | 80 % | 80 % | 80 % |
-<!-- /tableau -->
 
-Source : documentation budgétaire
+- **Source** : documentation budgétaire
+<!-- /tableau -->
 
 Réunie le 24 octobre 2024, sous la présidence de M. Claude Raynal, président, la commission a décidé de proposer au Sénat d’adopter les crédits de la mission « Direction de l'action du Gouvernement » tels que modifiés par son amendement de gel de la dotation des autorités administratives indépendantes du programme 308 « Protection des droits et libertés » à son niveau en loi de finances initiale pour 2024. Elle a proposé d’adopter, sans modification, les crédits du budget annexe « Publications officielles et information administrative ».
 
@@ -411,8 +411,9 @@ Inversement, parmi les autorités administratives indépendantes (AAI) du progra
 <!-- p. 19 -->
 <!-- entete-page: - 19 - -->
 
-<!-- tableau id=p019-t150 pages=19 unite="(en millions d’euros, en euros courants)" -->
-Évolution 2024-2025 des crédits de la mission « Direction de l’action du Gouvernement »
+<!-- tableau id=p019-t150 pages=19 -->
+- **Titre** : Évolution 2024-2025 des crédits de la mission « Direction de l’action du Gouvernement »
+- **Unité** : (en millions d’euros, en euros courants)
 
 | Programmes et actions | LFI 2024 › AE | LFI 2024 › CP | PLF 2025 (Structure constante) › AE | PLF 2025 (Structure constante) › CP | PLF 2025 (Structure courante) › AE | PLF 2025 (Structure courante) › CP | Évolution LFI 2024 – PLF 2025 (Structure constante) › AE | Évolution LFI 2024 – PLF 2025 (Structure constante) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -438,9 +439,9 @@ Inversement, parmi les autorités administratives indépendantes (AAI) du progra
 | › Action 13 : Commission du secret de la Défense nationale (CSDN) | 0,65 | 0,65 | 0,75 | 0,75 | 0,75 | 0,75 | \+ 14,2 % | \+ 14,2 % |
 | Total programme 308 | 139,45 | 135,40 | 153,73 | 141,46 | 153,73 | 141,46 | \+ 10,2 % | \+ 4,5 % |
 | Total mission | 1 021,15 | 1 052,84 | 1 035,27 | 1 038,08 | 1 062,98 | 1 065,78 | \+ 1,4 % | - 1,4 % |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat (à partir des réponses au questionnaire du rapporteur spécial)
+- **Source** : commission des finances du Sénat (à partir des réponses au questionnaire du rapporteur spécial)
+<!-- /tableau -->
 
 Les efforts de maîtrise des crédits sur le programme 129 se traduisent par un schéma d’emplois négatif de - 20 ETP en 2025, qui contraste très fortement avec celui de + 127 de la LFI 2024.
 
@@ -455,8 +456,9 @@ Par contraste, le schéma d’emploi du programme 308 demeure positif, avec + 18
 
 Au total, le schéma d’emploi de la mission est légèrement négatif en 2025, de - 2 ETP, alors qu’il était fortement positif en 2024, avec + 156 ETP.
 
-<!-- tableau id=p020-t440 pages=20 unite="(en ETP)" -->
-Schéma d’emplois de la mission « Direction de l’action du Gouvernement » prévu par le PLF 2025
+<!-- tableau id=p020-t440 pages=20 -->
+- **Titre** : Schéma d’emplois de la mission « Direction de l’action du Gouvernement » prévu par le PLF 2025
+- **Unité** : (en ETP)
 
 | Programme 129 « Coordination du travail gouvernemental » | Programme 129 « Coordination du travail gouvernemental » |
 | --- | --- |
@@ -477,9 +479,9 @@ Schéma d’emplois de la mission « Direction de l’action du Gouvernement » 
 | Défenseur des droits | \+ 4 |
 | Sous-total pour le programme 308 | \+ 18 |
 | Total mission | - 2 |
-<!-- /tableau -->
 
-Source : annexes budgétaires
+- **Source** : annexes budgétaires
+<!-- /tableau -->
 
 <!-- p. 21 -->
 <!-- entete-page: - 21 - -->
@@ -499,9 +501,9 @@ du Gouvernement » en 2023, 2024 et 2025 par catégories d’agents
 | C | 362 | 9 | 371 | 361 | 8 | 369 | 361 | 8 | 369 |
 | Non titulaires | 1 947 | 541 | 2 488 | 1 988 | 561 | 2 549 | 2 010 | 564 | 2 574 |
 | Total | 3 052 | 685 | 3 737 | 3 121 | 721 | 3 842 | 3 144 | 739 | 3 883 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, à partir des réponses au questionnaire du rapporteur spécial
+- **Source** : commission des finances du Sénat, à partir des réponses au questionnaire du rapporteur spécial
+<!-- /tableau -->
 
 En dépit d’un schéma d’emploi globalement négatif pour 2025, les effectifs de la mission devraient continuer à augmenter, à 3 883 ETP au total au 1er décembre 2025 (contre 3 737 ETP au 31 décembre 2023), sous l’effet de deux facteurs :
 
@@ -740,8 +742,9 @@ De même, le dynamisme des recettes du budget annexe bénéficie d’une révisi
 
 Évaluation des recettes d’activité du budget annexe « Publications officielles
 
-<!-- tableau id=p032-t391 pages=32 unite="(en millions d’euros et en %)" -->
-et information administrative » pour 2025-2027
+<!-- tableau id=p032-t391 pages=32 -->
+- **Titre** : et information administrative » pour 2025-2027
+- **Unité** : (en millions d’euros et en %)
 
 | Recettes | 2024 | 2025 | Écart 2025/2024 | 2026 | 2027 |
 | --- | --- | --- | --- | --- | --- |
@@ -756,11 +759,10 @@ et information administrative » pour 2025-2027
 | Produit de cession d’actif | - | - | - | - | - |
 | Recettes hors annonces | 3,4 | 3,3 | - 2,94 % | 3,3 | 3,3 |
 | Total recettes | 167,3 | 181,0 | \+ 8,19 % | 176,2 | 176,2 |
+
+- **Note** : le BALO correspond aux bulletins des annonces légales et obligatoires ; le JORF désigne le Journal officiel de la République française.
+- **Source** : documentation budgétaire
 <!-- /tableau -->
-
-Note : le BALO correspond aux bulletins des annonces légales et obligatoires ; le JORF désigne le Journal officiel de la République française.
-
-Source : documentation budgétaire
 
 <!-- p. 33 -->
 <!-- entete-page: - 33 - -->
@@ -777,8 +779,9 @@ Ainsi, compte tenu de l’augmentation prévisionnelle de ses recettes et de la 
 
 Évolution 2024-2025 des crédits du budget annexe « Publications officielles
 
-<!-- tableau id=p033-t451 pages=33 unite="(en euros et en %)" -->
-et information administrative »
+<!-- tableau id=p033-t451 pages=33 -->
+- **Titre** : et information administrative »
+- **Unité** : (en euros et en %)
 
 | Numéro et initiale du programme et de l'action | LFI 2024 › AE | LFI 2024 › CP | PLF 2025 courant › AE | PLF 2025 courant › CP | Ecarts PLF 2025/LFI 2024 › AE | Ecarts PLF 2025/LFI 2024 › CP | Ecarts PLF 2025/LFI 2024 › AE | Ecarts PLF 2025/LFI 2024 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -800,9 +803,9 @@ et information administrative »
 | Titre 3 : Dépenses de fonctionnement | 30 000 000 | 30 000 000 | 29 000 000 | 29 000 000 | -3,3% | -3,3% | -1 000 000 | -1 000 000 |
 | Total du Budget Annexe hors CAS | 155 110 296 | 147 572 350 | 143 039 787 | 146 600 810 | -7,8% | -0,7% | -12 070 509 | -971 540 |
 | Total du Budget Annexe | 159 167 436 | 151 629 490 | 147 021 085 | 150 582 108 | -7,6% | -0,7% | -12 146 351 | -1 047 382 |
-<!-- /tableau -->
 
-Source : réponses au questionnaire du rapporteur spécial
+- **Source** : réponses au questionnaire du rapporteur spécial
+<!-- /tableau -->
 
 <!-- p. 34 -->
 <!-- entete-page: - 34 - -->
@@ -819,15 +822,16 @@ En effet, dans une décision du 6 février 20241, rendue dans le cadre d’un co
 
 Dès lors, aucune suppression d’emploi n’est prévue en 2025. En revanche, les suppressions prévues en LFI 2024, de - 15 ETP, sont portées à - 20 ETP.
 
-<!-- tableau id=p034-t475 pages=34 unite="(en ETP)" -->
-Schéma d’emplois de la DILA entre 2018 et 2025
+<!-- tableau id=p034-t475 pages=34 -->
+- **Titre** : Schéma d’emplois de la DILA entre 2018 et 2025
+- **Unité** : (en ETP)
 
 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 (prévision) | 2025 (prévision) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | - 66 | - 42 | - 17 | - 11 | - 7 | - 15 | - 20 | 0 |
-<!-- /tableau -->
 
-Source : commission des finances du Sénat, à partir des réponses au questionnaire du rapporteur spécial
+- **Source** : commission des finances du Sénat, à partir des réponses au questionnaire du rapporteur spécial
+<!-- /tableau -->
 
 Le plafond d’emplois pour 2025 est fixé à 486 ETPT, en hausse de 1,5 ETPT. Ce niveau résulte de l’effet :
 
@@ -850,17 +854,18 @@ De même, le site de renseignement administratif service-public.fr, qui célèbr
 
 Quant au site « entreprendre.service-public.fr », référence pour les entrepreneurs et les créateurs d’entreprise, il fait également l’objet d’évolutions continues.
 
-<!-- tableau id=p035-t460 pages=35 unite="(en millions et en %)" -->
-Accès aux informations et aux démarches administratives
+<!-- tableau id=p035-t460 pages=35 -->
+- **Titre** : Accès aux informations et aux démarches administratives
+- **Unité** : (en millions et en %)
 
 |  | 2022 | 2023 | 2024 (cible) | 2025 (cible) | 2026 (cible) | 2027 (cible) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre total de visites sur le site « service-public.fr » | 577,8 | 605,4 | 630 | 660 | 700 | 735 |
 | Dont le nombre de visites sur le sous-domaine « entreprendre.service-public.fr » | 30 | 42,3 | 38 | 48 | 50 | 53 |
 | Taux de satisfaction des visiteurs du site « service-public.fr | 79 % | 78,8 % | 85 % | 80 % | 80 % | 80 % |
-<!-- /tableau -->
 
-Source : documentation budgétaire
+- **Source** : documentation budgétaire
+<!-- /tableau -->
 
 <!-- p. 36 -->
 <!-- entete-page: - 36 - -->

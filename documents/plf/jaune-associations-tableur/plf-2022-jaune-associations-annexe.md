@@ -82,7 +82,7 @@ Code officiel géographique consolidé
 # nomenclature juridique
 
 <!-- tableau id=p003-t002 feuille="nomenclature juridique" plage=A2:B270 -->
-Pour le jaune associations : utilisation dans la colonne nomenclaure juridique Utilisation du niveau 3 de la nomenclature INSEE définie par le comité interministériel SIRENE
+- **Titre** : Pour le jaune associations : utilisation dans la colonne nomenclaure juridique Utilisation du niveau 3 de la nomenclature INSEE définie par le comité interministériel SIRENE
 
 | code | libellé |
 | --- | --- |
@@ -373,7 +373,7 @@ Intitulés NAF rév. 2, en 40 caractères
 voir surligné pour valeur a priori utilisés mais succeptible de tout utiliser
 
 <!-- tableau id=p004-t004 feuille="Activité économique" plage=A4:E2111 -->
-1
+- **Titre** : 1
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |

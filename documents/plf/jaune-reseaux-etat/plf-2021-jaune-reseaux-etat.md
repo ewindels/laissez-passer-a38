@@ -230,10 +230,8 @@ Les postes déployés dans les Amériques et dans l’Union européenne sont les
 <!-- p. 9 -->
 <!-- entete-page: PLF 2021 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État et de ses opérateurs à l’étranger 9 -->
 
-### Répartition prévisionnelle des suppressions de postes prévues sur la période 2018-2022 (hors opérateurs)*
-
 <!-- tableau id=p009-t130 pages=9 -->
-Répartition prévisionnelle des suppressions de postes prévues sur la période 2018-2022 (hors opérateurs)*
+- **Titre** : Répartition prévisionnelle des suppressions de postes prévues sur la période 2018-2022 (hors opérateurs)*
 
 | Suppressions nettes d'ETP par ministère et par zone | AME | ANMO | ASIE | DAOI | DUE | EUC | RP | Total général |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -249,10 +247,8 @@ Répartition prévisionnelle des suppressions de postes prévues sur la période
 | Total général | -123 | -70 | 19 | -100 | -169 | -41 | -7 | -548 |
 <!-- /tableau -->
 
-### Calendrier prévisionnel des suppressions de postes prévues sur la période 2018-2022 (hors opérateurs)*
-
 <!-- tableau id=p009-t465 pages=9 -->
-Calendrier prévisionnel des suppressions de postes prévues sur la période 2018-2022 (hors opérateurs)*
+- **Titre** : Calendrier prévisionnel des suppressions de postes prévues sur la période 2018-2022 (hors opérateurs)*
 
 | Suppressions nettes d'ETP par ministère et par année | 2018 | 2019 | 2020 | 2021 | 2022 | Total général |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -310,10 +306,8 @@ Entre mai et juin 2018, une étude a été conduite par le MEAE auprès de l’e
 <!-- p. 11 -->
 <!-- entete-page: PLF 2021 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État et de ses opérateurs à l’étranger 11 -->
 
-### Effectifs soutien transférés
-
 <!-- tableau id=p011-t130 pages=11 -->
-Effectifs soutien transférés
+- **Titre** : Effectifs soutien transférés
 
 | Ministère | ETPT › ETPT soutien | T2 (estimation en M€) › Masse salariale | dont PLF 2019 › ETP soutien | dont PLF 2019 T2 › Masse salariale |
 | --- | --- | --- | --- | --- |
@@ -434,10 +428,8 @@ L’intégration de l’Institut français d’Amérique centrale – IFAC de Sa
 
 ## 5. Présentation des économies en ETP et en masse salariale du MEAE
 
-### 2018
-
 <!-- tableau id=p014-t244 pages=14 -->
-2018
+- **Titre** : 2018
 
 | Schéma d’emplois 2018 - AP2022 | P105 | P151 | P185 | P209 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -450,10 +442,8 @@ L’intégration de l’Institut français d’Amérique centrale – IFAC de Sa
 | Economies en masse salariale (effet année pleine) | -1,70 M€ | -1,94 M€ | -0,99 M€ | -1,66 M€ | -6,28 M€ |
 <!-- /tableau -->
 
-### 2019
-
 <!-- tableau id=p014-t537 pages=14 -->
-2019
+- **Titre** : 2019
 
 | Schéma d’emplois 2019 | P105 | P151 | P185 | P209 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -473,10 +463,8 @@ Le schéma d’emplois prévu pour 2019 a été dépassé, en raison de créatio
 
 Les emplois faisant l’objet de suppressions nettes sont principalement des postes de travail de secrétaire (agents de catégorie C), de conducteur automobile, d’agent d’accueil, de standardiste, d’agent de service et de personnel de résidence (ADL). Parmi les emplois d’agents de catégorie A et à titre d’exemple, les postes de consul général à Séville, de diplomate d’échange à Berlin, de conseiller politique à Séoul et à Luxembourg ont été supprimés. Les postes supprimés dans le réseau culturel et de coopération ont été en partie remplacés par des volontaires internationaux et des contrats de recrutement sur place.
 
-### 2020
-
 <!-- tableau id=p015-t208 pages=15 -->
-2020
+- **Titre** : 2020
 
 | Schéma d’emplois prévu pour 2020 | P105 | P151 | P185 | P209 | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -528,7 +516,7 @@ Cette économie se traduit par : la suppression d’une vingtaine de postes, la 
 Les décisions prises tiennent compte de la plupart des propositions formulées par les ambassadeurs et prennent en considération le souhait du MEAE d’éviter certaines fermetures sèches d’implantations. Elles résultent d’un travail de fond afin d’adapter au mieux le réseau international de la direction aux priorités de la stratégie économique de la France, et notamment de tenir compte de l’évolution du poids et de la contribution relative, en termes de croissance mondiale, de chaque zone et sous-zone géographique, mais également de répondre aux besoins des entreprises. Ainsi, tout en respectant l’objectif de réduction de sa masse salariale à l’étranger de 5,9 %, la DG Trésor pourra être amenée à effectuer des aménagements aux projections initiales pour 2019/2022. Il est ainsi par exemple envisagé de ré-ouvrir fin 2020 le Service économique de Tachkent, par redéploiement d’effectifs.
 
 <!-- tableau id=p016-t497 pages=16 -->
-Suppressions nettes de postes de la DG Trésor
+- **Titre** : Suppressions nettes de postes de la DG Trésor
 
 | Zone géographique | 2018 | 2019 (hors transferts soutien) | Prévisions 2020 |
 | --- | --- | --- | --- |
@@ -581,7 +569,7 @@ Enfin, la dématérialisation totale des comptabilités de l’ensemble des Inst
 <!-- entete-page: 18 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État à l’étranger PLF 2021 -->
 
 <!-- tableau id=p018-t114 pages=18 -->
-Suppressions nettes de postes de la DGFIP
+- **Titre** : Suppressions nettes de postes de la DGFIP
 
 | Zone géographique | 2018 | 2019 (hors transferts soutien) | Prévisions 2020 |
 | --- | --- | --- | --- |
@@ -615,7 +603,7 @@ Ces évolutions interviennent dans un contexte d’enjeux renouvelés : dégrada
 <!-- entete-page: PLF 2021 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État et de ses opérateurs à l’étranger 19 -->
 
 <!-- tableau id=p019-t114 pages=19 -->
-Suppressions nettes de postes de la DGDDI
+- **Titre** : Suppressions nettes de postes de la DGDDI
 
 | Zone géographique | 2018 | 2019 (hors transferts soutien) | Prévisions 2020 |
 | --- | --- | --- | --- |
@@ -655,7 +643,7 @@ Au-delà de ces aspects techniques, le réseau des missions et représentations 
 Enfin, le réseau des attachés de défense a été et demeure particulièrement sollicité durant la crise sanitaire mondiale, tant par leur contribution aux cellules de crise au sein des ambassades que par les comptes rendus quotidiens sur l’évolution de la situation locale et les conséquences sur les armées et le contexte sécuritaire.
 
 <!-- tableau id=p020-t387 pages=20 -->
-Suppressions nettes de postes des Armées
+- **Titre** : Suppressions nettes de postes des Armées
 
 | Zone géographique | 2018 | 2019 (hors transferts soutien) | Prévisions 2020 |
 | --- | --- | --- | --- |
@@ -681,7 +669,7 @@ Les priorités, définies par le Président de la République et déclinées par
 <!-- entete-page: PLF 2021 Rapport relatif à la mise en œuvre et au suivi de la réforme des réseaux de l’État et de ses opérateurs à l’étranger 21 -->
 
 <!-- tableau id=p021-t114 pages=21 -->
-Suppressions nettes de postes du Ministère de l’Intérieur - périmètre Police
+- **Titre** : Suppressions nettes de postes du Ministère de l’Intérieur - périmètre Police
 
 | Zone géographique | 2018 | 2019 (hors transferts soutien) | Prévisions 2020 |
 | --- | --- | --- | --- |
@@ -846,7 +834,7 @@ Pour la seconde édition du présent document, deux indicateurs de performance o
 La question de la réduction du taux de fonctions soutien et des moyens mis en œuvre pour y parvenir a été exposée au point 1.3.
 
 <!-- tableau id=p025-t242 pages=25 -->
-En termes d’indicateur de performance, le tableau ci-dessous permet de donner une évaluation de l’évolution engagé dès 2018 vers l’objectif de 26,4 % en 2022.
+- **Titre** : En termes d’indicateur de performance, le tableau ci-dessous permet de donner une évaluation de l’évolution engagé dès 2018 vers l’objectif de 26,4 % en 2022.
 
 |  | Unité | 2018 › Situation initiale | 2018 › Réalisation | 2019 › Réalisation | 2020 › Prévision | 2021 › Prévision | 2022 › Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -869,7 +857,7 @@ Dans le cadre de la réforme des réseaux de l'Etat à l'étranger, 411 ETPT sou
 ### 8. 2 Dématérialisation des services consulaires
 
 <!-- tableau id=p026-t185 pages=26 -->
-La simplification des démarches administratives se poursuit positivement, en particulier la dématérialisation des inscriptions au Registre des français établis hors de France.
+- **Titre** : La simplification des démarches administratives se poursuit positivement, en particulier la dématérialisation des inscriptions au Registre des français établis hors de France.
 
 |  | Unité | 2018 Réalisation | 2019 Réalisation | 2020 Prévision PAP 2020 | 2020 Prévision actualisée | 2021 Prévision | Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |

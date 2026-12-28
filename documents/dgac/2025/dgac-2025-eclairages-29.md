@@ -33,7 +33,6 @@ L’offre en sièges au départ de France métropolitaine pour la saison hiver 2
 
 <!-- p. 2 -->
 <!-- entete-page: Novembre 2025 n°29 -->
-<!-- pied-page: 2 -->
 
 # COMMENT SE COMPORTE LE PAVILLON FRANÇAIS SUR LES DIFFÉRENTS CONTINENTS ?
 
@@ -55,7 +54,6 @@ Le marché intra-métropolitain représente près de 13 % de l‘offre. L’hive
 
 <!-- p. 3 -->
 <!-- entete-page: Novembre 2025 n°29 -->
-<!-- pied-page: 3 3 -->
 
 # L’Europe EU+ enregistre une augmentation modérée (+1 %) reposant uniquement sur le dynamisme du pavillon français (+8 %)
 
@@ -77,7 +75,6 @@ La Turquie reste le pays avec l’offre la plus importante de la région bien qu
 
 <!-- p. 4 -->
 <!-- entete-page: Novembre 2025 n°29 -->
-<!-- pied-page: 4 -->
 
 # L’offre vers l’Afrique du Nord et le Proche-Orient repart à la hausse cet hiver (+5 %)
 
@@ -111,7 +108,6 @@ L’offre à destination du Qatar est quant à elle en baisse, notamment en rais
 
 <!-- p. 5 -->
 <!-- entete-page: Novembre 2025 n°29 -->
-<!-- pied-page: 6 000 sièges durant la saison hiver 2025-2026. 5 -->
 
 # Carte 3 : Évolution de l'offre en sièges en Afrique et au Moyen-Orient entre l'Hiver 2024-2025 et l'Hiver 2025-2026
 
@@ -131,7 +127,6 @@ L’Amérique latine et Caraïbes représente moins de 3 % de l’offre. Le pavi
 
 <!-- p. 6 -->
 <!-- entete-page: Novembre 2025 n°29 -->
-<!-- pied-page: 6 -->
 
 # L’offre vers les Outre-mer en Amérique (Antilles-Guyane) est en recul de 3 %
 
@@ -147,7 +142,6 @@ Le marché thaïlandais se consolide (+14 %), avec l’ouverture notamment de la
 
 <!-- p. 7 -->
 <!-- entete-page: Novembre 2025 n°29 -->
-<!-- pied-page: 7 -->
 
 # L’offre vers l’Outre-mer en Asie-Pacifique (Polynésie française et Nouvelle-Calédonie) est en hausse (+5 %) ; Aircalin renforce la desserte de Nouméa via Bangkok
 
@@ -157,7 +151,6 @@ La Polynésie française et la Nouvelle-Calédonie représentent 4 % de l’offr
 
 <!-- p. 8 -->
 <!-- entete-page: Novembre 2025 n°29 -->
-<!-- pied-page: 8 -->
 
 # MÉTHODOLOGIE
 
@@ -179,12 +172,9 @@ Source : Données OAG, traitements SDE3
 
 <!-- p. 9 -->
 <!-- entete-page: Novembre 2025 n°29 -->
-<!-- pied-page: dta-tarifs-bf@aviation-civile.gouv.fr 9 -->
-
-# Tableau 1 : Évolution de l’offre en sièges par zone géographique (saison IATA hiver 2025-2026 / hiver 2024-2025) ANNEXES
 
 <!-- tableau id=p009-t082 pages=9 -->
-Tableau 1 : Évolution de l’offre en sièges par zone géographique (saison IATA hiver 2025-2026 / hiver 2024-2025) ANNEXES
+- **Titre** : Tableau 1 : Évolution de l’offre en sièges par zone géographique (saison IATA hiver 2025-2026 / hiver 2024-2025) ANNEXES
 
 | Destination Pavillon | Sièges (en milliers, un sens) › Hiver 2024-2025 | Sièges (en milliers, un sens) › Hiver 2025-2026 | Variation entre Hiver 2024-2025 et Hiver 2025-2026 › Absolue | Variation entre Hiver 2024-2025 et Hiver 2025-2026 › % | Saison Hiver 2025-2026 › Pavillon français | Saison Hiver 2025-2026 › Part région |
 | --- | --- | --- | --- | --- | --- | --- |

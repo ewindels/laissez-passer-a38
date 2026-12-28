@@ -30,7 +30,6 @@ François-Xavier  DENIAU David KRIEFF Constance MARÉCHAL-DEREU Étienne APERS
 ## Luc BÉGASSAT Anne GUILLOU Soraya DAOU
 
 <!-- p. 3 -->
-<!-- pied-page: PUBLIÉ -->
 
 MINISTÈRE DE L’ÉCONOMIE ET DES FINANCES MINISTÈRE DE L’ACTION ET DES
 
@@ -88,7 +87,6 @@ Avec la participation de
 
 <!-- p. 5 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: PUBLIÉ -->
 
 ## SYNTHÈSE
 
@@ -114,7 +112,6 @@ La mission a construit un indicateur permettant de distinguer les cas où le PTZ
 
 <!-- p. 6 -->
 <!-- entete-page: Synthèse -->
-<!-- pied-page: PUBLIÉ -->
 
 En zone B2 et C, avant la réforme, le PTZ était décisif pour respectivement 13 % et 9 % de ses bénéficiaires. Sa réforme avait alors peu de raisons objectives d’exercer un effet significatif, ce que confirme l’analyse des chiffres de la construction : le nombre de permis de construire octroyés pour des maisons diminue de manière globalement uniforme et ne porte pas la trace d’un effet spécifique aux zones touchées par la réforme.
 
@@ -142,7 +139,6 @@ La question de dérogations pour l’acquisition de logements neufs en zones dé
 
 <!-- p. 7 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ -->
 
 ## SOMMAIRE
 
@@ -172,7 +168,6 @@ La question de dérogations pour l’acquisition de logements neufs en zones dé
 
 <!-- p. 8 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ -->
 
 <!-- sommaire -->
   - 2.4. Les bénéfices que retirent les ménages du PTZ ainsi que son impact sur les finances publiques sont très sensibles à l’évolution de ses critères — p. 18
@@ -202,7 +197,6 @@ La question de dérogations pour l’acquisition de logements neufs en zones dé
 
 <!-- p. 9 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ -->
 
 <!-- sommaire -->
     - 5.1.3. Les maisons financées par un PTZ ne sont pas davantage implantées que l’ensemble des maisons dans les zones périurbaines et rurales, où les enjeux de l’artificialisation sont les plus forts — p. 37
@@ -216,7 +210,6 @@ La question de dérogations pour l’acquisition de logements neufs en zones dé
 
 <!-- p. 11 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 1 - -->
 
 ### 1. L’accession à la propriété s’inscrit dans un contexte démographique et économique en mutation
 
@@ -225,7 +218,7 @@ La question de dérogations pour l’acquisition de logements neufs en zones dé
 En dépit du dynamisme de sa démographie, la France construit plus de logements que sa population n’augmente. De 2000 à 2016, celle-ci a augmenté de 5,6 millions de personnes, mais on a construit plus de 6 millions de logements. Ce mouvement s’est poursuivi ces dernières années : de 2015 à 2019, la population a augmenté de 700 000 personnes, le nombre de logements de 2,4 millions et le nombre de résidences principales de 1,66 million.
 
 <!-- tableau id=p011-t260 pages=11 -->
-Tableau 1 : Évolutions respectives de la population, du logement et de la vacance
+- **Titre** : Tableau 1 : Évolutions respectives de la population, du logement et de la vacance
 
 |  | 2005 | 2014 | 2018(p) |
 | --- | --- | --- | --- |
@@ -233,9 +226,9 @@ Tableau 1 : Évolutions respectives de la population, du logement et de la vacan
 | Nombre de logement (en millions) | 31,4 | 34,8 | 36,3 |
 | Résidences principales (en millions) | 29,4 | 28,8 | 29,7 |
 | Taux de vacance (en %) | 6,4 | 7,9 | 8,4 |
-<!-- /tableau -->
 
-Source : Insee, tableau de l’économie française 2019.
+- **Source** : Insee, tableau de l’économie française 2019.
+<!-- /tableau -->
 
 ##### 1.1.1. La croissance continue de la population française, particulièrement dans les grandes aires urbaines et la diminution de la taille des ménages induisent une forte augmentation de leur nombre
 
@@ -247,10 +240,9 @@ En 2015, les 29 millions de ménages français comptaient en moyenne 2,2 personn
 
 <!-- p. 12 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 2 - -->
 
 <!-- tableau id=p012-t089 pages=12 -->
-Tableau 2 : Croissance démographique des dix principales aires urbaines
+- **Titre** : Tableau 2 : Croissance démographique des dix principales aires urbaines
 
 | Aire urbaine | population 2011 (en millions d’habitants) | population 2016 (en millions d’habitants) | variation moyenne annuelle entre 2011 et 2016 (en %) |
 | --- | --- | --- | --- |
@@ -265,9 +257,9 @@ Tableau 2 : Croissance démographique des dix principales aires urbaines
 | Strasbourg | 0,763 | 0,786 | 0,6 |
 | Rennes | 0,679 | 0,727 | 1,4 |
 | Total | 23,116 | 23,883 | 0,65 |
-<!-- /tableau -->
 
-Source : Insee.
+- **Source** : Insee.
+<!-- /tableau -->
 
 ##### 1.1.2. Le nombre de nouveaux logements est supérieur à l’augmentation de la population ; la vacance augmente légèrement ; le taux de propriétaires stagne à 58%
 
@@ -285,7 +277,6 @@ Après une hausse de 5,2 % en 2017 par rapport à 2016, la construction de logem
 
 <!-- p. 13 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 3 - -->
 
 #### 1.2. Le contexte de l’accession a beaucoup changé depuis la création du PTZ
 
@@ -303,7 +294,6 @@ Source : Données Insee-Notaires pour les logements anciens, Insee pour le prix 
 
 <!-- p. 14 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 4 - -->
 
 ##### 1.2.2. Si le taux d’effort des ménages est contenu à son niveau de 2001, c’est grâce à la baisse des taux mais aussi à l’allongement des durées de prêt, qui entraîne une augmentation du coût d’accession à la propriété des ménages
 
@@ -336,7 +326,6 @@ Les taux des crédits nouveaux à l’habitat ont parallèlement décru de 5,4 %
 
 <!-- p. 15 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 5 - -->
 
 Graphique 3 : Taux des nouveaux crédits à l’habitat
 
@@ -354,7 +343,6 @@ Source : Crédit Logement/CSA - Observatoire du financement des marchés réside
 
 <!-- p. 16 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 6 - -->
 
 Les évolutions des prix des logements sont très variables selon les territoires. Si, au niveau national, le prix des logements a augmenté en moyenne de 4 %, cette hausse atteint 43 % pour les appartements, 18 % pour l’ensemble en Ile-de-France et 9 % pour l’agglomération lilloise5. Il en résulte des conditions d’accession à la propriété plus difficiles au cours des dix dernières années.
 
@@ -380,7 +368,6 @@ Les collectivités territoriales et leurs établissements publics de coopératio
 
 <!-- p. 17 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 7 - -->
 
 :
 
@@ -398,7 +385,6 @@ La loi du 13 août 2004 relative aux libertés et responsabilités locales offre
 
 <!-- p. 18 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 8 - -->
 
 Il convient toutefois de relativiser l’importance de ces dispositifs locaux :
 
@@ -420,7 +406,6 @@ Le prêt à taux zéro a été remplacé en 2005 par le « nouveau PTZ » qui su
 
 <!-- p. 19 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 9 - -->
 
 Ces évolutions mettent en évidence la complexité et l’instabilité des objectifs poursuivis (cf. encadré 1). Il est toutefois possible d’en dégager quelques lignes de force :
 
@@ -438,7 +423,6 @@ L’objectif du PTZ est donc aujourd’hui d’aider des ménages à revenus mod
 
 <!-- p. 20 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 10 - -->
 
 Encadré 1 : historique de l’évolution du PTZ
 
@@ -448,7 +432,6 @@ Source : Mission.
 
 <!-- p. 21 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 11 - -->
 
 #### 2.2. Le PTZ est un crédit immobilier complémentaire dont le coût est pris en charge par l’État en fonction des ressources du ménage, de la nature et de la localisation du bien
 
@@ -488,7 +471,6 @@ C'est la banque qui analyse la solvabilité du ménage, les garanties nécessair
 
 <!-- p. 22 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 12 - -->
 
 L’État fait bénéficier les banques délivrant le PTZ d’un crédit d’impôt destiné à compenser l’absence d’intérêt des prêts à taux zéro délivrés au cours d’une année. Ce crédit d’impôt est étalé sur cinq ans. La compensation dont bénéficie la banque pour une génération de prêts accordés recouvre :
 
@@ -522,19 +504,18 @@ Le montant du PTZ est défini en fonction du coût total de l’opération, de l
 
 <!-- p. 23 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 13 - -->
 
 <!-- tableau id=p023-t089 pages=23 -->
-Tableau 4 : quotités du PTZ 2019
+- **Titre** : Tableau 4 : quotités du PTZ 2019
 
 | Nature de l’opération | Zone A | Zone B1 | Zone B2 | Zone C |
 | --- | --- | --- | --- | --- |
 | Logement neuf | 40 % | 40 % | 20 % | 20 % |
 | › Logement ancien avec travaux | Exclu | Exclu | 40% | 40% |
 | ›› Logement issu du parc HLM | 10 % | 10% | 10% | 10% |
-<!-- /tableau -->
 
-Source : Article R31-10-9 du code de la construction et de l’habitation.
+- **Source** : Article R31-10-9 du code de la construction et de l’habitation.
+<!-- /tableau -->
 
 Un seul PTZ peut être octroyé par ménage et par opération immobilière.
 
@@ -547,16 +528,16 @@ Le revenu moyen des ménages bénéficiaires du PTZ apparaît au moins égal au 
 Le niveau d’aide incorporé au PTZ varie selon des tranches de revenus dont les limites dépendent de la zone de localisation du logement acquis et de la composition du ménage. Pour un couple sans enfant, habitant en zone A, le plafond de la tranche 1 (la plus basse) se situe à 2 850 € mensuels (7ème décile de salaire).  En 2018, 43 % des bénéficiaires du PTZ se situent en tranche 1 qui leur donne droit au niveau d’aide le plus élevé, 12 % dans la tranche de revenus intermédiaire et 46 % dans la tranche supérieure. Les ménages de la tranche 1 perçoivent 58 % du montant total du crédit d’impôt versé par l’État aux banques (cf. Tableau 5).
 
 <!-- tableau id=p023-t500 pages=23 -->
-Tableau 5 : répartition des PTZ par tranche de revenus du barème en 2018
+- **Titre** : Tableau 5 : répartition des PTZ par tranche de revenus du barème en 2018
 
 | Tranche | % de PTZ | % du crédit d’impôt |
 | --- | --- | --- |
 | 1 | 42.6 % | 57,9 % |
 | 2 | 11.8 % | 12,0 % |
 | 3 | 45,6 % | 30,1 % |
-<!-- /tableau -->
 
-Source : Mission.
+- **Source** : Mission.
+<!-- /tableau -->
 
 [^14]: 14 Source : DGFiP, travaux réalisés à la demande de la mission à partir des données de la taxe d’habitation 2017.
 
@@ -564,7 +545,6 @@ Source : Mission.
 
 <!-- p. 24 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 14 - -->
 
 ##### 2.2.5. Le dispositif du PTZ utilise le zonage national défini initialement pour le dispositif d’aide à l’investissement locatif
 
@@ -586,7 +566,6 @@ Source : Mission.
 
 <!-- p. 25 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 15 - -->
 
 L’aide que constitue le PTZ varie en fonction de la zone, de même que le prix moyen d’acquisition.
 
@@ -614,7 +593,6 @@ La SGFGAS consacre près de 1,1 M€19 annuellement aux dépenses de fonctionnem
 
 <!-- p. 26 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 16 - -->
 
 #### 2.3. Le PTZ, largement accessible, est principalement mobilisé pour l’acquisition de logements neufs et son utilisation reflète les priorités des ménages
 
@@ -627,7 +605,7 @@ La part de l’ancien a crû depuis 2016 sous l’effet d’une réforme élargi
 Au gré des évolutions réglementaires, la part des logements neufs dans le total des PTZ est ainsi passée de 99 % de 2012 à 2014 à 73 % au premier semestre 2019 (cf.  Tableau 6). Cette proportion contraste avec la part des logements neufs dans les opérations de primo-accession, dont ils ne représentaient en 2013 que 32,5 %20.
 
 <!-- tableau id=p026-t332 pages=26 -->
-Tableau 6 : Répartition des PTZ par catégorie de logement financé entre 2012 et 2019
+- **Titre** : Tableau 6 : Répartition des PTZ par catégorie de logement financé entre 2012 et 2019
 
 | Année | Proportion des PTZ (en %) consacrés à l’acquisition de logements › Individuel › ancien | Proportion des PTZ (en %) consacrés à l’acquisition de logements › Individuel › neuf | Proportion des PTZ (en %) consacrés à l’acquisition de logements › Collectif › ancien | Proportion des PTZ (en %) consacrés à l’acquisition de logements › Collectif › neuf | Proportion des PTZ (en %) consacrés à l’acquisition de logements › Total › individuel | Proportion des PTZ (en %) consacrés à l’acquisition de logements › Total › neuf | Nombre de PTZ |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -639,9 +617,9 @@ Tableau 6 : Répartition des PTZ par catégorie de logement financé entre 2012 
 | 2017 | 19 | 56 | 3 | 21 | 75 | 77 | 122 408 |
 | 2018 | 22 | 46 | 3 | 29 | 68 | 75 | 87 145 |
 | 201921 | 24 | 44 | 3 | 29 | 68 | 72 | 29 470 |
-<!-- /tableau -->
 
-Source : SGFGAS, calculs mission.
+- **Source** : SGFGAS, calculs mission.
+<!-- /tableau -->
 
 L’année 2018 a été marquée par la suppression du financement des logements anciens en zones A et B1 et par la forte baisse du nombre d’opérations en neuf des zones B2 et C. En définitive, la proportion de logements neufs a continué à baisser en 2018 (76 %), puis au premier semestre 2019 (73 %).
 
@@ -655,7 +633,6 @@ Mais cette réforme de portée budgétaire limitée a envoyé un signal qui n’
 
 <!-- p. 27 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 17 - -->
 
 Encadré 2 : Exemple de structuration d’une offre professionnalisée de rénovation
 
@@ -674,7 +651,7 @@ La construction de maisons neuves est plus souvent financée à l’aide du PTZ 
 Tableau 7 : nombre de PTZ et de permis de construire octroyés entre 2012 et 2018 selon le type de
 
 <!-- tableau id=p027-t378 pages=27 -->
-logement
+- **Titre** : logement
 
 | Année | Individuel › Nombre de permis de construire octroyés | Individuel › Nombre de PTZ accordés | Individuel › PTZ rapportés aux permis de construire › (en %) | Collectif › Nombre de permis de construire octroyés | Collectif › Nombre de PTZ accordés | Collectif › PTZ rapportés aux permis de construire › (en %) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -686,9 +663,9 @@ logement
 | 2017 | 194 660 | 68 537 | 35 | 243 721 | 26 281 | 11 |
 | 2018 | 174 317 | 40 214 | 23 | 224 870 | 23 305 | 10 |
 | Total | 1 290 024 | 329 151 | 26 | 1 524 937 | 142 533 | 9 |
-<!-- /tableau -->
 
-Source : SGFGAS, Sit@del2, calculs mission.
+- **Source** : SGFGAS, Sit@del2, calculs mission.
+<!-- /tableau -->
 
 La prépondérance de la maison individuelle peut s’expliquer par les préférences des ménages et par son coût inférieur à celui du logement collectif, notamment en diffus et dans les secteurs où le foncier est moins cher.
 
@@ -702,7 +679,6 @@ Source : Mission.
 
 <!-- p. 28 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 18 - -->
 
 Les ménages bénéficiaires du PTZ sont plus jeunes et de plus petite taille que l’ensemble des primo-accédants.
 
@@ -715,15 +691,15 @@ Selon l’enquête logement de l’INSEE, en 2013 (cf. Tableau 8) :
 - 62 % des ménages primo-accédants sont des couples avec enfant(s), tandis que 51 % des ménages bénéficiaires du PTZ en 2013 comptaient deux personnes ou moins.
 
 <!-- tableau id=p028-t235 pages=28 -->
-Tableau 8 : âge et composition des ménages bénéficiaires du PTZ
+- **Titre** : Tableau 8 : âge et composition des ménages bénéficiaires du PTZ
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Âge moyen des bénéficiaires du PTZ | 32,5 | 32,5 | 32,7 | 33 | 32,9 | 32,9 | 32,9 |
 | Nombre moyen de personnes dans le logement des bénéficiaires du PTZ | 2,6 | 2,6 | 2,7 | 2,6 | 2,5 | 2,5 | 2,4 |
-<!-- /tableau -->
 
-Source : Données SGFGAS, périmètre et calculs mission.
+- **Source** : Données SGFGAS, périmètre et calculs mission.
+<!-- /tableau -->
 
 ##### 2.3.3. Le taux de recours au PTZ par les nouveaux propriétaires occupants décroît avec la taille de l’aire urbaine
 
@@ -745,19 +721,18 @@ Le bénéfice du PTZ pour le ménage réside dans une réduction du montant de s
 
 <!-- p. 29 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 19 - -->
 
 Le montant total de l’équivalent-subvention ainsi calculé pour l’ensemble des ménages a fortement augmenté en 2016 et en 2017 par rapport à 2015 (cf. Tableau 9). Cette augmentation est la conséquence de la réforme du PTZ opérée en 2016 qui revalorisait fortement les niveaux d’aide (augmentation du montant du prêt et extension du différé de remboursement à toutes les tranches de revenus).
 
 <!-- tableau id=p029-t166 pages=29 -->
-Tableau 9 : Montant de l’équivalent-subvention du PTZ entre 2012 et 2019
+- **Titre** : Tableau 9 : Montant de l’équivalent-subvention du PTZ entre 2012 et 2019
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Équivalent subvention (en M€) | 749 | 632 | 651 | 627 | 1 886 | 1 887 | 1 071 |
-<!-- /tableau -->
 
-Source : SGFGAS, périmètre et calculs mission24.
+- **Source** : SGFGAS, périmètre et calculs mission24.
+<!-- /tableau -->
 
 L’examen par catégorie de l’équivalent-subvention annuel (cf. Graphique 6) montre que celui-ci s’est concentré depuis 2012 sur six catégories : logements neufs individuels et collectifs en zones A et B1, logements individuels neufs en zones B2 et C, qui ont représenté une part diminuant de 97 % à 73 %. On notera que :
 
@@ -779,23 +754,22 @@ Source : Données SGFGAS, calculs mission.
 
 <!-- p. 30 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 20 - -->
 
 Un autre enseignement des récentes réformes est l’élasticité du coût du PTZ aux conditions d’octroi (cf. Tableau 10).
 
 Tableau 10 : Nombre de PTZ et montant total et moyen de leur équivalent-subvention de
 
 <!-- tableau id=p030-t138 pages=30 -->
-2015 à 2018
+- **Titre** : 2015 à 2018
 
 |  | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- |
 | Nombre de PTZ | 58 742 | 115 796 | 122 408 | 87 149 |
 | Équivalent-subvention moyen par ménage (en €) | 10 679 | 16 286 | 15 417 | 12 292 |
 | Équivalent subvention total (en M€) | 627 | 1 886 | 1 887 | 1 071 |
-<!-- /tableau -->
 
-Source : SGFGAS, calculs mission.
+- **Source** : SGFGAS, calculs mission.
+<!-- /tableau -->
 
 La réforme de 2016 a ainsi entraîné un quasi-doublement du nombre des PTZ, mais un triplement de la subvention allouée du fait d’une augmentation de moitié de la subvention moyenne. À l’inverse, la réforme introduite en 2018 a entraîné pour les catégories visées une réduction du nombre de prêts et ceux-ci sont logiquement moins chers pour l’État. Le montant total de l’équivalent subvention accordé en 2018 est de ce fait en diminution de 43 % par rapport à 2017 (mais reste supérieure au niveau atteint en 2015).
 
@@ -808,7 +782,7 @@ Le bilan pour les finances publiques devrait en toute rigueur tenir compte du su
 Pour illustrer schématiquement l’effet différé du PTZ, il faut avoir à l’esprit que, s’il était entièrement supprimé fin 2019, les finances publiques conserveraient une dette de 3,5 Md€ à payer sur cinq ans (qui n’est pas comptabilisée dans la dette publique mais dans les charges à payer de l’État, annexées au projet de loi de règlement).
 
 <!-- tableau id=p030-t548 pages=30 -->
-Tableau 11 : Montant du crédit d’impôt par année et par cohorte
+- **Titre** : Tableau 11 : Montant du crédit d’impôt par année et par cohorte
 
 | Année | Coût par cohorte (en M€) | Crédit d'impôt25 (en M€) |
 | --- | --- | --- |
@@ -822,15 +796,14 @@ Tableau 11 : Montant du crédit d’impôt par année et par cohorte
 | 2016 | 1 506 | 935 |
 | 2017 | 1 924 | 746 |
 | 2018 | 1 245 | 899 |
-<!-- /tableau -->
 
-Source : Documents budgétaires (voies et moyens tomes 2), données SGFGAS, périmètre et calculs mission.
+- **Source** : Documents budgétaires (voies et moyens tomes 2), données SGFGAS, périmètre et calculs mission.
+<!-- /tableau -->
 
 [^25]: 25 Le crédit d’impôt ne se déduit pas directement des coûts par cohorte des cinq années précédentes, dans la mesure où des remboursements anticipés de prêt donnent lieu à annulation du crédit d’impôt restant à verser.
 
 <!-- p. 31 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 21 - -->
 
 Le Tableau 11 illustre l’effet-retard du changement des règles du PTZ : le coût pour l’État des prêts octroyés en 2018 diminue d’un tiers par rapport à 2017, mais le montant total du crédit d’impôt augmente de 20 %. À l’inverse, la réforme entrée en vigueur début 2016 avait entraîné un triplement du coût de la cohorte 2016, alors que le coût budgétaire du PTZ avait diminué cette année-là.
 
@@ -854,7 +827,6 @@ L’évolution des taux d’intérêt des prêts principaux associés au PTZ pou
 
 <!-- p. 32 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 22 - -->
 
 Graphique 7 : Évolution des taux d’intérêt de 2015 à 2019
 
@@ -924,7 +896,6 @@ L’évolution des taux d’intérêt se répercute sur le niveau d’aide incor
 
 <!-- p. 33 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 23 - -->
 
 Graphique 8 : évolution des taux d’aide du PTZ par tranche
 
@@ -938,14 +909,11 @@ La situation est toutefois très différenciée selon les opérations comme l’
 
 <!-- p. 34 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 24 - -->
 
 Graphique 9 : Effet du PTZ sur le taux d’effort des ménages
 
-#### Répartition des opérations en fonction de l'impact du PTZ sur le taux d'effort de 2016 au 1er trimestre 2019
-
 <!-- tableau id=p034-t137 pages=34 -->
-Répartition des opérations en fonction de l'impact du PTZ sur le taux d'effort de 2016 au 1er trimestre 2019
+- **Titre** : Répartition des opérations en fonction de l'impact du PTZ sur le taux d'effort de 2016 au 1er trimestre 2019
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -982,12 +950,11 @@ La réduction de mensualité atteint 2,1 % pour la tranche 1 (soit 52 € pour u
 
 <!-- p. 35 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 25 - -->
 
 Tableau 12 : Réduction moyenne du taux d’effort (en points de %) selon la tranche du barème, le
 
 <!-- tableau id=p035-t101 pages=35 -->
-type d’opération et la zone géographique au premier semestre 2019 (hors B2 et C)
+- **Titre** : type d’opération et la zone géographique au premier semestre 2019 (hors B2 et C)
 
 | ZONE | Tranche 1 | Tranche 2 | Tranche 3 | Neuf | Ancien avec travaux | HLM (quotité de 10%) | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -996,9 +963,9 @@ type d’opération et la zone géographique au premier semestre 2019 (hors B2 e
 | B2 | 1,7 | 1,5 | 1,1 |  | 1,6 | 0,4 | 1,5 |
 | C | 1,7 | 1,6 | 1,2 |  | 1,5 | 0,4 | 1,5 |
 | Ensemble | 2,1 | 1,8 | 1,3 | 2,0 | 1,5 | 0,5 | 1,7 |
-<!-- /tableau -->
 
-Source : Analyse par la mission IGF/CGEDD du fichier des PTZ déclarés par les banques à la SGFGAS au 2 juillet 2019.
+- **Source** : Analyse par la mission IGF/CGEDD du fichier des PTZ déclarés par les banques à la SGFGAS au 2 juillet 2019.
+<!-- /tableau -->
 
 #### 3.2. L’impact du PTZ reste significatif pour un dixième des bénéficiaires avec de fortes disparités suivant la zone, les revenus et le type de logement
 
@@ -1016,14 +983,13 @@ Un échange avec des professionnels a permis à la mission de vérifier que cett
 
 <!-- p. 36 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 26 - -->
 
 ##### 3.2.2. La synthèse des valeurs prises par cet indicateur et leur évolution
 
 Tableau 13 : Pourcentage des bénéficiaires du PTZ pour lesquels celui-ci a eu un impact présumé
 
 <!-- tableau id=p036-t125 pages=36 -->
-décisif
+- **Titre** : décisif
 
 | 2016-T1 |  |  | 2016 | 2017 | 2018 | 2019-S1 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1059,13 +1025,12 @@ décisif
 | ››› TRAVAUX | Borne haute | 9,8% | 8,8% | 9,9% | 7,8% | 7,8% |
 | ››› VENTES HLM | Borne basse | 0,0% | 0,0% | 0,0% | 0,0% | 0,0% |
 | ›› (quotité de 10%) | Borne haute | 2,6% | 2,1% | 2,0% | 0,8% | 0,5% |
-<!-- /tableau -->
 
-Source : Analyse par la mission du fichier des PTZ déclarés par les banques à la SGFGAS au 2 juillet 2019. Lecture : au premier semestre 2019, 9.1 % des opérations financées en PTZ cumulent un taux d’effort hors PTZ de plus de 33 % et une réduction du taux d’effort par le PTZ d’au moins 2 points ; 14,2 % des opérations cumulent un taux d’effort hors PTZ de plus de 33 % et une réduction du taux d’effort par le PTZ d’au moins 1 point. Les cases colorées en rouge signalent les valeurs les plus basses, les cases en bleu les valeurs les plus hautes.
+- **Source** : Analyse par la mission du fichier des PTZ déclarés par les banques à la SGFGAS au 2 juillet 2019. Lecture : au premier semestre 2019, 9.1 % des opérations financées en PTZ cumulent un taux d’effort hors PTZ de plus de 33 % et une réduction du taux d’effort par le PTZ d’au moins 2 points ; 14,2 % des opérations cumulent un taux d’effort hors PTZ de plus de 33 % et une réduction du taux d’effort par le PTZ d’au moins 1 point. Les cases colorées en rouge signalent les valeurs les plus basses, les cases en bleu les valeurs les plus hautes.
+<!-- /tableau -->
 
 <!-- p. 37 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 27 - -->
 
 Le Tableau 13 fait apparaître en premier lieu, toutes opérations confondues, une dégradation régulière de l’impact du PTZ. De 2016 à 2017, la baisse des taux mise en évidence supra se traduit par la réduction de la borne basse de 16,5 % au premier trimestre 2016 à 12,8 % en 2017, la borne haute étant moins affectée. Puis en 2018 et 2019, la réduction de la quotité du PTZ dans le neuf en zones B2 et C ramène la borne basse en dessous de 10 % tous PTZ confondus. Dans le périmètre des opérations financées à la date de ce rapport, l’impact du PTZ serait encore décisif pour environ une opération sur dix. Si on ne tient compte que des opérations qui demeureront finançables à partir du 1er janvier 2020 (donc hors le neuf en B2 et C), la proportion d’impacts présumés décisifs est de l’ordre d’un sur sept.
 
@@ -1085,7 +1050,6 @@ Ces résultats sont cohérents avec les proportions déjà relevées dans le rap
 
 <!-- p. 38 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 28 - -->
 
 L’indicateur d’impact décisif présumé doit être interprété avec prudence, en évitant notamment de l’assimiler à l’effet déclencheur du PTZ. Le seuil de taux d’effort de 33 % est en effet une simplification des critères de solvabilité appliqués par les banques, qui tiennent également compte du reste à vivre, des autres crédits en cours voire de l‘analyse du fonctionnement du compte courant du ménage. Plus fondamentalement, il n’est pas possible de savoir si en l’absence de PTZ le ménage aurait pu s’adapter en augmentant son apport personnel, en réduisant le coût de l’opération ou en allongeant la durée d’endettement pour réaliser malgré tout son opération.
 
@@ -1109,12 +1073,11 @@ Le montant total des acquisitions de logements présumées déclenchées par le 
 
 <!-- p. 39 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 29 - -->
 
 Tableau 14 : coût pour l’État des PTZ déclenchés selon les bornes basse et haute de l’indicateur
 
 <!-- tableau id=p039-t100 pages=39 -->
-d’impact décisif présumé et investissements en logements induits
+- **Titre** : d’impact décisif présumé et investissements en logements induits
 
 |  |  | 1er trimestre 2016 | 2016 | 2017 | 2018 (*) | 1er semestre 2019 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1137,9 +1100,9 @@ d’impact décisif présumé et investissements en logements induits
 | + |  | 196 | 202 | 204 | 222 | 223 |
 | I – Coût total pour les ménages des acquisitions pour lesquelles le PTZ est | Borne basse | 552 | 2 911 | 2 982 | 1 693 | 536 |
 | présumé avoir été décisif (H x C, en M€) | Borne haute | 594 | 3 747 | 4 287 | 2 500 | 824 |
-<!-- /tableau -->
 
-Source : données SGFGAS, calculs mission. (*) Hors neuf en zones B2 et C pour 2018 et 2019 (**) Borne basse de l'indicateur d'impact décisif – pourcentage calculé sur le périmètre permettant le calcul de cet indicateur
+- **Source** : données SGFGAS, calculs mission. (*) Hors neuf en zones B2 et C pour 2018 et 2019 (**) Borne basse de l'indicateur d'impact décisif – pourcentage calculé sur le périmètre permettant le calcul de cet indicateur
+<!-- /tableau -->
 
 #### 3.3. Le PTZ peut conserver un impact psychologique du fait de sa notoriété
 
@@ -1151,7 +1114,6 @@ Si l’intérêt strictement financier se défait, le PTZ pourrait malgré tout 
 
 <!-- p. 40 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 30 - -->
 
 ### 4. La réduction du PTZ en 2018 ne parait pas avoir affecté la construction des maisons en zone B2 et C
 
@@ -1195,7 +1157,6 @@ La mission a étudié cette évolution pour identifier, le cas échéant, le rô
 
 <!-- p. 41 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 31 - -->
 
 #### 4.1. La réforme de 2018 présente des caractéristiques permettant d’analyser l’effet déclencheur du PTZ
 
@@ -1221,7 +1182,6 @@ La réforme de 2016 a intensifié l’aide que représente le PTZ dans toutes le
 
 <!-- p. 42 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 32 - -->
 
 En outre, l’impact de la réforme de 2018 est clairement différencié selon les zones en matière de logement neuf (cf. Tableau 15) :
 
@@ -1234,7 +1194,7 @@ Les modifications du taux d’aide du PTZ affectent ainsi le volume de productio
 Tableau 15 : Évolution annuelle de la production de PTZ en métropole de 2015 à 2018, ventilée par
 
 <!-- tableau id=p042-t231 pages=42 -->
-zone, et par type de logement
+- **Titre** : zone, et par type de logement
 
 |  | Type de logement |  | Évolution annuelle (en %) du nombre de PTZ | Évolution annuelle (en %) du nombre de PTZ | Évolution annuelle (en %) du nombre de PTZ | Effet de la réforme de 2018 | Effet de la réforme de 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1265,9 +1225,9 @@ zone, et par type de logement
 | › |  | B2 | 544 | 3 | -17 | - | - |
 | › |  | C | 421 | 7 | -18 | - | - |
 | Total | - | - | 94 | 6 | -28 | - | - |
-<!-- /tableau -->
 
-Source : Données SGFGAS, calculs mission. Lecture : le nombre de PTZ accordés pour l’achat de logements individuels neufs a diminué de 46 % en zone C en 2018 entre 2017 et 2018.
+- **Source** : Données SGFGAS, calculs mission. Lecture : le nombre de PTZ accordés pour l’achat de logements individuels neufs a diminué de 46 % en zone C en 2018 entre 2017 et 2018.
+<!-- /tableau -->
 
 #### 4.3. La forte réduction du nombre de PTZ consécutive à la réforme 2018 n’a pas eu d’effet observable sur le volume de construction de maisons individuelles dans les zones B2 et C
 
@@ -1281,12 +1241,11 @@ Si le PTZ permettait effectivement des investissements qui n’auraient pas ét�
 
 <!-- p. 43 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 33 - -->
 
 Tableau 16 : Nombre de PTZ octroyés pour l’achat de maisons neuves rapporté au nombre de permis de construire relatifs aux constructions individuelles (pures ou groupées) en métropole, de
 
 <!-- tableau id=p043-t112 pages=43 -->
-2015 à 2018 (en %)
+- **Titre** : 2015 à 2018 (en %)
 
 | Zone | 2015 | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- |
@@ -1294,9 +1253,9 @@ Tableau 16 : Nombre de PTZ octroyés pour l’achat de maisons neuves rapporté 
 | B1 | 17 | 23 | 21 | 19 |
 | B2 | 20 | 29 | 31 | 18 |
 | C | 24 | 36 | 38 | 23 |
-<!-- /tableau -->
 
-Source : Données Sit@del2, SGFGAS, calculs mission. Lecture : en 2018, le nombre de maisons financées par PTZ représente 23 % du nombre de permis de construire octroyés pour des maisons en zone C.
+- **Source** : Données Sit@del2, SGFGAS, calculs mission. Lecture : en 2018, le nombre de maisons financées par PTZ représente 23 % du nombre de permis de construire octroyés pour des maisons en zone C.
+<!-- /tableau -->
 
 Le nombre de permis de construire relatifs à des logements individuels purs29 connait cependant une évolution similaire dans les zones B1, B2 et C (cf. Tableau 17) :
 
@@ -1309,7 +1268,7 @@ Le nombre de permis de construire relatifs à des logements individuels purs29 c
 Tableau 17 : Évolution annuelle du nombre de permis de construire octroyés par an en métropole
 
 <!-- tableau id=p043-t360 pages=43 -->
-relatifs à des logements individuels purs
+- **Titre** : relatifs à des logements individuels purs
 
 | Zone | Évolution par rapport à l’année précédente (en %) › 2016 | Évolution par rapport à l’année précédente (en %) › 2017 | Évolution par rapport à l’année précédente (en %) › 2018 | Évolution par rapport au niveau de 2016 (en %) › 2017 | Évolution par rapport au niveau de 2016 (en %) › 2018 | Évolution par rapport au niveau de 2015 (en %) › 2016 | Évolution par rapport au niveau de 2015 (en %) › 2017 | Évolution par rapport au niveau de 2015 (en %) › 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1317,9 +1276,9 @@ relatifs à des logements individuels purs
 | B1 | 11 | 7 | -13 | 7 | -8 | 11 | 18 | 2 |
 | B2 | 14 | 11 | -14 | 11 | -5 | 14 | 27 | 8 |
 | C | 9 | 13 | -14 | 13 | -3 | 9 | 23 | 5 |
-<!-- /tableau -->
 
-Source : Sit@del2, calculs mission.
+- **Source** : Sit@del2, calculs mission.
+<!-- /tableau -->
 
 Le resserrement du PTZ en zone B2 et C ayant été annoncé avant son entrée en vigueur, il est possible que les chiffres des permis de construire pour 2017 et 2018 reflètent également des comportements tactiques anticipant la réforme. Il ne ressort pas des travaux de la mission que ce phénomène présente une ampleur susceptible de perturber l’analyse.
 
@@ -1329,12 +1288,11 @@ L’étude de la variation des permis de construire octroyés au cours des cinq 
 
 <!-- p. 44 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 34 - -->
 
 Tableau 18 : Évolution du nombre de permis de construire octroyés en métropole sur les cinq
 
 <!-- tableau id=p044-t101 pages=44 -->
-premiers mois de l’année et relatifs aux logements individuels purs
+- **Titre** : premiers mois de l’année et relatifs aux logements individuels purs
 
 | Zone | Variation (en %) du nombre de permis de construire octroyé sur les cinq premiers mois de l’année en 2019 par rapport aux cinq premiers mois de l’année › 2015 | Variation (en %) du nombre de permis de construire octroyé sur les cinq premiers mois de l’année en 2019 par rapport aux cinq premiers mois de l’année › 2016 | Variation (en %) du nombre de permis de construire octroyé sur les cinq premiers mois de l’année en 2019 par rapport aux cinq premiers mois de l’année › 2017 |
 | --- | --- | --- | --- |
@@ -1342,9 +1300,9 @@ premiers mois de l’année et relatifs aux logements individuels purs
 | › B1 | -4% | -24% | -13% |
 | ›› B2 | 4% | -25% | -10% |
 | › C | -2% | -26% | -9% |
-<!-- /tableau -->
 
-Source : Sit@del2, calculs mission.
+- **Source** : Sit@del2, calculs mission.
+<!-- /tableau -->
 
 #### 4.4. La division par deux de l’aide apportée par le PTZ en zone B2 et C en 2018 n’a pas affecté les principales caractéristiques des logements acquis avec son concours
 
@@ -1368,12 +1326,11 @@ La répartition par déciles des PTZ selon ces différentes caractéristiques a 
 
 <!-- p. 45 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 35 - -->
 
 Tableau 19 : Caractéristiques des logements individuels achetés avec un PTZ en zone B2 et C en
 
 <!-- tableau id=p045-t101 pages=45 -->
-métropole
+- **Titre** : métropole
 
 | Critère | Année | Zone B2 | Zone C |
 | --- | --- | --- | --- |
@@ -1393,9 +1350,9 @@ métropole
 | + | 2017 | 92 | 82 |
 | + | 2018 | 92 | 81 |
 | + | 2019 | 92 | 81 |
-<!-- /tableau -->
 
-Source : SGFGAS, DVF, calculs mission.
+- **Source** : SGFGAS, DVF, calculs mission.
+<!-- /tableau -->
 
 \5. En comparaison de la production de logements neufs, l'effet propre du PTZ est globalement neutre sur la vacance, sur les prix de l'immobilier ainsi que sur l'artificialisation même s'il a pu avoir un effet plus marqué sur cette dernière jusqu'en 2012
 
@@ -1411,7 +1368,6 @@ En 2014, l’habitat occupait déjà 42 % des surfaces artificialisées en Franc
 
 <!-- p. 46 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 36 - -->
 
 ##### 5.1.2. Les maisons financées en PTZ, plus fortement concentrées en zone C que l’ensemble de la construction de maisons jusqu’en 2012, ont donc également davantage contribué à l’artificialisation pendant cette période
 
@@ -1433,7 +1389,6 @@ Compte tenu de la surreprésentation du PTZ en zone C par rapport à l’ensembl
 
 <!-- p. 47 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 37 - -->
 
 ##### 5.1.3. Les maisons financées par un PTZ ne sont pas davantage implantées que l’ensemble des maisons dans les zones périurbaines et rurales, où les enjeux de l’artificialisation sont les plus forts
 
@@ -1459,21 +1414,20 @@ Il en ressort par rapport à l’ensemble de la construction de logements collec
 
 <!-- p. 48 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 38 - -->
 
 Tableau 20 : médiane des PTZ collectifs, des permis de construire des logements collectifs et de l’ensemble des ventes d’appartement en France métropolitaine selon les indicateurs relatifs à
 
 <!-- tableau id=p048-t112 pages=48 -->
-l’étalement urbain et à l’artificialisation des sols des communes d’implantation
+- **Titre** : l’étalement urbain et à l’artificialisation des sols des communes d’implantation
 
 |  | PTZ (valeur médiane) | Permis de construire (valeur médiane) | Toutes ventes d’appartements (valeur médiane) |
 | --- | --- | --- | --- |
 | Proportion (en %) des habitants parcourant quotidiennement plus de 25 km en voiture pour se rendre à leur travail | 5,9 | 6,7 | 6,5 |
 | Densité (en habitants / km²) | 3 479 | 1 878 | 2 687 |
 | Surface artificialisée dans la commune / variation du nombre de logements (entre 2010 et 2015) | 49 | 73 | 51 |
-<!-- /tableau -->
 
-Source : Calculs mission à partir des données SGFGAS, PTZ ; Insee ; CGDD/SDES, Sit@del2 ; DGFiP, Fichiers fonciers.
+- **Source** : Calculs mission à partir des données SGFGAS, PTZ ; Insee ; CGDD/SDES, Sit@del2 ; DGFiP, Fichiers fonciers.
+<!-- /tableau -->
 
 En ce qui concerne les maisons individuelles, les communes d’implantation de la production financée par le PTZ ont sensiblement les mêmes caractéristiques que la production de maisons en secteur diffus en termes d’éloignement du lieu de travail, de densité et d’artificialisation des sols (cf. Tableau 21).
 
@@ -1482,22 +1436,21 @@ Tableau 21 : médiane des PTZ individuels, des permis de construire des logement
 de l’ensemble des ventes de maisons en France métropolitaine selon les indicateurs relatifs à
 
 <!-- tableau id=p048-t363 pages=48 -->
-l’étalement urbain et à l’artificialisation des sols des communes d’implantation
+- **Titre** : l’étalement urbain et à l’artificialisation des sols des communes d’implantation
 
 |  | PTZ (valeur médiane) | Permis de construire en diffus (valeur médiane) | Toutes ventes de maisons (valeur médiane) |
 | --- | --- | --- | --- |
 | Proportion (en %) des habitants parcourant quotidiennement plus de 25 km en voiture pour se rendre à leur travail | 16 | 15,4 | 15 |
 | Densité (en habitants / km²) | 153 | 157 | 170 |
 | Surface artificialisée dans la commune / variation du nombre de logements (entre 2010 et 2015) | 659 | 623 | 500 |
-<!-- /tableau -->
 
-Source : Calculs mission à partir des données SGFGAS, PTZ ; Insee ; CGDD/SDES, Sit@del2 ; DGFiP, Fichiers fonciers.
+- **Source** : Calculs mission à partir des données SGFGAS, PTZ ; Insee ; CGDD/SDES, Sit@del2 ; DGFiP, Fichiers fonciers.
+<!-- /tableau -->
 
 Le PTZ ne semble pas stimuler l’étalement urbain même s’il contribue à financer des maisons individuelles qui y concourent. Il n’en reste pas moins que l’orientation du PTZ en faveur du neuf ne contribue pas à la lutte contre ce phénomène puisqu’elle n’incite pas à se tourner vers l’ancien. Ce ne sera toutefois plus le cas dans les zones peu tendues ou détendues à compter du 1er janvier 2020.
 
 <!-- p. 49 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 39 - -->
 
 #### 5.2. Le PTZ ne paraît pas avoir d’effet propre sur la vacance mais peut contribuer à la faire augmenter fortement dans certaines communes comme le fait l’ensemble de la production de logements neufs
 
@@ -1519,12 +1472,11 @@ La mission a recherché si les communes où s’implantent les logements neufs f
 
 <!-- p. 50 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 40 - -->
 
 Tableau 22 : médiane des PTZ collectifs, des permis de construire des logements collectifs et de l’ensemble des ventes d’appartement en France métropolitaine selon les indicateurs relatifs à la
 
 <!-- tableau id=p050-t112 pages=50 -->
-vacance dans les communes d’implantation
+- **Titre** : vacance dans les communes d’implantation
 
 |  | PTZ (valeur médiane) | Permis de construire (valeur médiane) | Toutes ventes d’appartements (valeur médiane) |
 | --- | --- | --- | --- |
@@ -1532,14 +1484,14 @@ vacance dans les communes d’implantation
 | Variation du taux de logements vacants entre 2010 et 2015 (en points de %) | 0,5 | 0,6 | 0,6 |
 | Densité (en habitants / km²) | 3 479 | 1 878 | 2 687 |
 | Variation du nombre de logements vacants / variation du nombre de logements (entre 2010 et 2015) | 0,14 | 0,15 | 0,2 |
-<!-- /tableau -->
 
-Source : SGFGAS, Insee, Sitadel, DVF, CEREMA, calculs mission.
+- **Source** : SGFGAS, Insee, Sitadel, DVF, CEREMA, calculs mission.
+<!-- /tableau -->
 
 Tableau 23 : médiane des PTZ individuels, des permis de construire des logements individuels et de l’ensemble des ventes de maisons en métropole selon les indicateurs relatifs à la vacance dans
 
 <!-- tableau id=p050-t300 pages=50 -->
-les communes d’implantation
+- **Titre** : les communes d’implantation
 
 |  | PTZ (valeur médiane) | Permis de construire (valeur médiane) | Toutes ventes de maisons (valeur médiane) |
 | --- | --- | --- | --- |
@@ -1547,15 +1499,14 @@ les communes d’implantation
 | Variation du taux de logements vacants entre 2010 et 2015 (en points de %) | 0,9 | 0,8 | 0,9 |
 | Densité (en habitants / km²) | 153 | 157 | 170 |
 | Variation du nombre de logements vacants / variation du nombre de logements (entre 2010 et 2015) | 0,17 | 0,16 | 0,2 |
-<!-- /tableau -->
 
-Source : SGFGAS, Insee, Sitadel, DVF, CEREMA, calculs mission.
+- **Source** : SGFGAS, Insee, Sitadel, DVF, CEREMA, calculs mission.
+<!-- /tableau -->
 
 Ces éléments synthétiques correspondent à l’ensemble du territoire et ne permettent pas d’analyser le phénomène de la vacance selon une méthode à l’échelle territoriale pertinente.
 
 <!-- p. 51 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 41 - -->
 
 #### 5.3. Le PTZ ne semble pas avoir d’effet inflationniste durable sur les prix du logement neuf ou sur celui du foncier
 
@@ -1577,7 +1528,6 @@ Ces éléments ne permettent pas de conclure avec certitude, toutefois ils sembl
 
 <!-- p. 52 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 42 - -->
 
 ### 6. Constats et recommandations
 
@@ -1607,7 +1557,6 @@ Parmi l’ensemble des bénéficiaires des PTZ au premier semestre 2019, la réd
 
 <!-- p. 53 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 43 - -->
 
 Selon l’indicateur construit par la mission, le PTZ était présumé avoir un impact décisif en 2017 pour une proportion très faible des ménages en zone B2 et C : seulement 12,8 % des bénéficiaires en zone B2 et 8,9 % en zone C (dans le neuf). Il avait dès lors peu de raison objective a priori d’avoir un effet déclencheur sur les ménages dans ces deux zones, ce que confirme l’évolution de la construction suite à la réforme de 2018. En effet, le nombre de permis de construire octroyés pour des maisons ne porte pas la trace d’un effet spécifique aux zones touchées par la réforme. En outre, les caractéristiques (prix, surface, localisation) des logements neufs achetées avec PTZ en zone B2 et C n’ont pas évolué entre 2017 et 2018 en dépit de la réduction de moitié du bénéfice financier apporté par le dispositif.
 
@@ -1627,7 +1576,6 @@ Au regard de son objectif de primo-accession à la propriété des publics modes
 
 <!-- p. 54 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 44 - -->
 
 Enfin, l’effet du PTZ au regard de son objectif de primo-accession de ménages modestes, dans les cas où il est présumé décisif, est ambigu :
 
@@ -1659,7 +1607,6 @@ En ce qui concerne la lutte contre l’artificialisation des sols, France Strat�
 
 <!-- p. 55 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 45 - -->
 
 La question de dérogations pour l’acquisition de logements neufs dans des petits pôles urbains dynamiques en zones B2 et C a été posée. La mission n’a pas expertisé ce sujet, toutefois les risques en la matière lui semblent importants :
 
@@ -1673,7 +1620,6 @@ De telles ouvertures, que la mission ne recommande pas, devraient en tout état 
 
 <!-- p. 56 -->
 <!-- entete-page: Rapport -->
-<!-- pied-page: PUBLIÉ - 46 - -->
 
 À Paris, le 29 octobre 2019
 
@@ -1710,12 +1656,10 @@ Inspectrice du développement durable
 Inspectrice des finances
 
 <!-- p. 57 -->
-<!-- pied-page: PUBLIÉ -->
 
 # ANNEXES
 
 <!-- p. 59 -->
-<!-- pied-page: PUBLIÉ -->
 
 ## LISTE DES ANNEXES
 
@@ -1724,14 +1668,12 @@ Inspectrice des finances
 ##### ANNEXE II : LISTE DES PERSONNES RENCONTRÉES
 
 <!-- p. 61 -->
-<!-- pied-page: PUBLIÉ -->
 
 # ANNEXE I
 
 # Lettre de mission
 
 <!-- p. 67 -->
-<!-- pied-page: PUBLIÉ -->
 
 # ANNEXE II
 
@@ -1739,7 +1681,6 @@ Inspectrice des finances
 
 <!-- p. 69 -->
 <!-- entete-page: Annexe II -->
-<!-- pied-page: PUBLIÉ -->
 
 ## SOMMAIRE
 
@@ -1761,13 +1702,11 @@ Inspectrice des finances
 
 <!-- p. 70 -->
 <!-- entete-page: Annexe II -->
-<!-- pied-page: PUBLIÉ -->
 
 4.2. Occitanie ..............................................................................................................................................6 4.2.1. Mairie de Toulouse .................................................................................................................. 6 4.2.2. Sicoval ........................................................................................................................................... 6 4.2.3. Communauté de communes cœur et coteaux du Comminges (5C) .................. 6 4.2.4. FPI Occitanie Toulouse Métropole ................................................................................... 6 4.2.5. Patrimoine de France ............................................................................................................ 6 4.2.6. FFB Occitanie ............................................................................................................................. 6 4.2.7. Services de l’État ...................................................................................................................... 7 4.2.8. AUA Toulouse............................................................................................................................. 7 4.3. Hauts-de-France ...............................................................................................................................7 4.3.1. Lille ................................................................................................................................................. 7 4.3.2. DREAL des Hauts-de-France............................................................................................... 7 4.3.3. Sainghin en Weppes ............................................................................................................... 7 4.3.4. Templeuve ................................................................................................................................... 7 4.3.5. Ville de Douai ............................................................................................................................. 7 4.3.6. Direction départementale des territoires et de la mer du Nord ........................ 7 4.4. Bourgogne-Franche-Comté ..........................................................................................................8 4.4.1. Direction départementale des territoires de la Nièvre .......................................... 8 4.4.2. Mairie Nevers ............................................................................................................................. 8 4.4.3. Crédit Agricole Centre-Loire ............................................................................................... 8 4.4.4. Agence Square Habitat Nevers .......................................................................................... 8 4.5. Ile de France .......................................................................................................................................8 4.5.1. Ville de Cergy ............................................................................................................................. 8 4.5.2. Agglomération de Cergy-Pontoise ................................................................................... 8 4.6. Grand-Est .............................................................................................................................................8 4.6.1. Strasbourg .................................................................................................................................. 8
 
 <!-- p. 71 -->
 <!-- entete-page: Annexe II -->
-<!-- pied-page: PUBLIÉ -->
 
 ### 1. Administrations
 
@@ -1813,7 +1752,6 @@ Mme Géraldine Ducos, chargée d’études au bureau de l’économie des transp
 
 <!-- p. 72 -->
 <!-- entete-page: Annexe II -->
-<!-- pied-page: PUBLIÉ -->
 
 #### 1.3. Ministères économiques et financiers
 
@@ -1867,7 +1805,6 @@ Mme Alicia Saoudi, adjointe au chef du bureau du logement, de la ville et des te
 
 <!-- p. 73 -->
 <!-- entete-page: Annexe II -->
-<!-- pied-page: PUBLIÉ -->
 
 ### 2. Acteurs publics du logement
 
@@ -1915,7 +1852,6 @@ M. Emmanuel Perray, responsable études et analyse
 
 <!-- p. 74 -->
 <!-- entete-page: Annexe II -->
-<!-- pied-page: PUBLIÉ -->
 
 ##### 3.1.4. Société de gestion des financements et de la garantie de l’accession sociale à la propriété (SGFGAS)
 
@@ -1967,7 +1903,6 @@ M. Laurent Tirot, directeur général adjoint, en charge du logement France
 
 <!-- p. 75 -->
 <!-- entete-page: Annexe II -->
-<!-- pied-page: PUBLIÉ -->
 
 ### 4. Déplacements en régions
 
@@ -2023,7 +1958,6 @@ Mme Amélie Lefour, chargée d’études habitat, équipements
 
 <!-- p. 76 -->
 <!-- entete-page: Annexe II -->
-<!-- pied-page: PUBLIÉ -->
 
 #### 4.2. Occitanie
 
@@ -2085,7 +2019,6 @@ M. Jonathan Sutra : secrétaire général de la FBTP de Haute-Garonne
 
 <!-- p. 77 -->
 <!-- entete-page: Annexe II -->
-<!-- pied-page: PUBLIÉ -->
 
 ##### 4.2.7. Services de l’État
 
@@ -2139,7 +2072,6 @@ Mme Amale Benhima, cheffe du service habitat
 
 <!-- p. 78 -->
 <!-- entete-page: Annexe II -->
-<!-- pied-page: PUBLIÉ -->
 
 #### 4.4. Bourgogne-Franche-Comté
 

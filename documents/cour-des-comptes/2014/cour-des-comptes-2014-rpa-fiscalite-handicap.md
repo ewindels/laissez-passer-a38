@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 # 2 La fiscalité liée au handicap : un empilement de mesures sans cohérence
 
@@ -36,7 +35,6 @@ Le coût total de la dépense fiscale, non précisément chiffré mais dont l’
 
 <!-- p. 2 -->
 <!-- entete-page: 292 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 L’enquête de la Cour sur la fiscalité liée au handicap, s’inscrit dans un ensemble de travaux consacrés par la juridiction aux dépenses fiscales, plus particulièrement dans le domaine social. La partie de la fiscalité liée au handicap se distingue, toutefois, par le nombre particulièrement élevé des mesures concernées, leur accumulation historique non maîtrisée, leur grande hétérogénéité et la difficulté à les relier aux objectifs de la politique en faveur du handicap, telle qu’elle a été définie par la loi du 11 février 2005.
 
@@ -56,7 +54,6 @@ Organisée principalement par catégorie d’impôt, la présentation budgétair
 
 <!-- p. 3 -->
 <!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 293 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 a) Le périmètre trop restreint des dépenses fiscales répertoriées
 
@@ -76,7 +73,6 @@ D’autres dépenses fiscales rattachées au programme 157 visent un public plus
 
 <!-- p. 4 -->
 <!-- entete-page: 294 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 En définitive, pour les dépenses fiscales applicables à des impôts d’État et figurant au programme 157-Handicap et dépendance, au moins la moitié du coût estimé de 6 Md€ ne concerne pas le handicap. A contrario, d’autres pourtant significatives sont absentes de ce programme. Ainsi, la mesure d’exonération des primes versées au titre des contrats de rente-survie et des contrats d’assurance-handicap est  rattachée au programme 145, consacré à l’épargne. De même, les deux dépenses fiscales relatives aux indemnités et pensions servies aux victimes d’accidents du travail et de maladies professionnelles figurent au programme 183 - Protection maladie, au motif que l’invalidité résultant d’un accident du travail ou d’une maladie professionnelle ne relève pas du même régime de protection sociale que le handicap stricto sensu.
 
@@ -98,7 +94,6 @@ Elles peuvent également constituer un élément d’une politique plus large. L
 
 <!-- p. 5 -->
 <!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 295 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 L’identification et la visibilité des dépenses fiscales liées au handicap sont par ailleurs contrariées par le fait qu’elles s’appliquent à une grande variété de dispositifs fiscaux et de catégories d’impôt : impôt sur le revenu, impôt sur les sociétés, taxe sur la valeur ajoutée, droits d’enregistrement et de timbre relatifs aux mutations à titre gratuit, taxe d’habitation, taxe foncière, et diverses taxes comme le malus applicable aux véhicules les plus polluants ou la taxe sur les résidences mobiles. Elles se traduisent, selon les cas, par une exonération, un abattement sur le revenu, une mesure de quotient familial, une réduction ou un crédit d’impôt.
 
@@ -120,7 +115,6 @@ cotisation pour les accidents du travail et les maladies professionnelles) pour 
 
 <!-- p. 6 -->
 <!-- entete-page: 296 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 ## B - Des mesures souvent déconnectées de la politique du
 
@@ -144,7 +138,6 @@ En revanche, quelques dépenses fiscales n’ont pas fait l’objet d’un effor
 
 <!-- p. 7 -->
 <!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 297 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 c) Des objectifs sans lien avec  la loi de 2005
 
@@ -172,7 +165,6 @@ Ce reclassement ferait apparaître que la moitié des mesures étudiées visent 
 
 <!-- p. 8 -->
 <!-- entete-page: 298 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 ### 2 - Le manque de coordination entre fiscalité, exonérations de charges et allocations
 
@@ -192,7 +184,6 @@ d’habitation et celle de la taxe foncière sur les propriétés bâties, dont 
 
 <!-- p. 9 -->
 <!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 299 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 Dans le premier cas sont exonérés les titulaires de l’allocation de solidarité aux personnes âgées et de l’allocation supplémentaire d’invalidité, ainsi que, sous conditions de ressources, les contribuables de plus de 60 ans, les titulaires de l’allocation aux adultes handicapés (AAH) et les contribuables atteints « d’une infirmité ou d’une invalidité les empêchant de subvenir par leur propre travail aux nécessités de l’existence ».
 
@@ -206,7 +197,6 @@ Trois niches sociales accordant l’exonération totale des cotisations patronal
 
 <!-- p. 10 -->
 <!-- entete-page: 300 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 ### Tableau n° 1 : mesures fiscales et niches sociales relatives à l’aide à
 
@@ -231,9 +221,9 @@ domicile
 | code de la sécurité sociale | 11 | 1999 |  |  | exonération totale des cotisations patronales à l'exclusion des cotisations ATMP ou une entreprise auprès d'une personne fragile |
 | Articles L. 1271-1, L. |  |  |  |  | Aide du comité d'entreprise ou de l'entreprise |
 | 7233-4 et L. 7233-5 du code du travail | 43 | 2005 |  |  | pour le financement d'activités de services à domicile - CESU préfinancé : exclusion de l'assiette des cotisations et contributions |
-<!-- /tableau -->
 
-Source : Cour des comptes – Législation applicable aux revenus de 2012
+- **Source** : Cour des comptes – Législation applicable aux revenus de 2012
+<!-- /tableau -->
 
 Bien que l’objet de ces différentes mesures soit le même (aide au maintien à domicile), les conditions établies pour bénéficier des exonérations de charges patronales  diffèrent de celles fixées par le code des impôts pour les dépenses fiscales. Les deux catégories de mesures (sociales et fiscales) ne se réfèrent d’ailleurs pas aux mêmes articles du code de la sécurité sociale.
 
@@ -241,7 +231,6 @@ En effet, l’article 199 sexdecies du code général des impôts renvoie à l�
 
 <!-- p. 11 -->
 <!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 301 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 En revanche, en incluant les personnes valides de plus de 70 ans, les mesures d’exonération de charges sociales ont un périmètre plus large que celui du handicap, et donc que celui des mesures fiscales.
 
@@ -253,10 +242,8 @@ Les mesures fiscales n’ont pas été réexaminées au fur et à mesure que se 
 
 ### Tableau n° 2 : principales allocations destinées aux personnes
 
-### handicapées, invalides ou dépendantes
-
 <!-- tableau id=p011-t433 pages=11 -->
-handicapées, invalides ou dépendantes
+- **Titre** : handicapées, invalides ou dépendantes
 
 |  | Montant versé (en M€) | Bénéficiaires au 31 décembre (en milliers) | Financement |
 | --- | --- | --- | --- |
@@ -271,15 +258,14 @@ handicapées, invalides ou dépendantes
 | › Allocation journalière de présence parentale (AJPP) | 57 | 5 | Sécurité sociale |
 | › Allocation d'éducation de l'enfant handicapé (AEEH) | 788 | 183 | Sécurité sociale |
 | › Allocation d'éducation spéciale (AES) | 1 | ns | Sécurité sociale |
-<!-- /tableau -->
 
-Source : La protection sociale en France et en Europe – édition 2013 - DREES
+- **Source** : La protection sociale en France et en Europe – édition 2013 - DREES
+<!-- /tableau -->
 
 [^218]: 218 En application des articles L. 241-10 et D. 241-5 du code de la sécurité sociale, peuvent bénéficier des exonérations de charges patronales pour l’emploi d’une aide à domicile, soit directement, soit par l’intermédiaire d’une entreprise ou d’une association : les personnes âgées de 70 ans ou plus ; les parents d’un enfant handicapé ouvrant droit au complément de l’allocation d’éducation de l’enfant handicapé (AEEH) ; les personnes percevant une majoration pour tierce personne au titre d’une invalidité ; les personnes bénéficiant de la prestation spécifique dépendance (prestation versée avant la mise en place de l’allocation personnalisée d’autonomie (APA)) et les personnes remplissant la condition de perte d’autonomie (APA) indépendamment de l’âge et des ressources.
 
 <!-- p. 12 -->
 <!-- entete-page: 302 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 Plusieurs dispositifs fiscaux interviennent ainsi dans le même champ que les prestations sociales :
 
@@ -297,7 +283,6 @@ même façon, pour les particuliers, à l’ensemble des dépenses fiscales lié
 
 <!-- p. 13 -->
 <!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 303 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 Enfin, la question peut être posée du bénéfice final du taux réduit de TVA sur les matériels destinés aux personnes handicapées, dont le coût pour l’État est estimé à 1,1 Md€. En effet, cette mesure interagit en définitive avec la prestation de compensation du handicap (PCH) : pour les achats remboursés par l'assurance-maladie ou financés par la PCH, le dispositif bénéficie en dernier lieu à l'assurance-maladie et aux conseils généraux qui versent la prestation.
 
@@ -325,7 +310,6 @@ Pour les accidents du travail, il n’est pas fixé de taux minimum d’incapaci
 
 <!-- p. 14 -->
 <!-- entete-page: 304 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 − si le taux d’incapacité permanente partielle est inférieur à 10 %, le
 
@@ -357,7 +341,6 @@ Dans son rapport sur l'état d'invalidité220, l’inspection générale des aff
 
 <!-- p. 15 -->
 <!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 305 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 Lors de la discussion de la loi du 9 novembre 2010 portant réforme des retraites, le gouvernement s’est déclaré favorable à un « rapprochement des critères dans le cadre des définitions de l’invalidité, des accidents du travail et du handicap ».  L'article 80 de cette loi prévoit qu’il déposera au Parlement un rapport en ce sens avant le 1er janvier 2012, sans que cette obligation ait encore été respectée à ce jour.
 
@@ -373,7 +356,6 @@ De même, dans un rapport de 2010222, le Sénat a relevé, pour l'allocation aux
 
 <!-- p. 16 -->
 <!-- entete-page: 306 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 Pour cette raison, le législateur a fixé pour mission à la Caisse nationale de solidarité pour l'autonomie (CNSA)223 « d’assurer un échange d’expérience et d’information entre les maisons départementales des personnes handicapées (MDPH) » et de « diffuser les bonnes pratiques d’évaluation individuelle des besoins et de veiller à l’équité du traitement des demandes de compensation ». Il conviendra le moment venu, de mesurer les résultats de l’action de la CNSA dans ce domaine.
 
@@ -401,7 +383,6 @@ Le risque d’interprétation n’est pas moins grand lorsque le code général 
 
 <!-- p. 17 -->
 <!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 307 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 handicap, tant les critères et les conditions énoncées sont hétérogènes et imprécis.
 
@@ -437,7 +418,6 @@ Pour des raisons non explicitées, les pensions civiles d’invalidité sont les
 
 <!-- p. 18 -->
 <!-- entete-page: 308 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 b) Des conditions variables d’incapacité
 
@@ -445,10 +425,8 @@ Les conditions d’incapacité étant différentes pour l’attribution des diff
 
 ### Tableau n° 3 : différence de traitement fiscal selon l'origine du
 
-### handicap
-
 <!-- tableau id=p018-t385 pages=18 -->
-handicap
+- **Titre** : handicap
 
 | Type de prestation | Conditions d’incapacité pour l’attribution de la prestation | Exonération de la prestation | Abattement forfaitaire* sur le revenu et demi-part supplémentaire |
 | --- | --- | --- | --- |
@@ -462,7 +440,6 @@ handicap
 
 <!-- p. 19 -->
 <!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 309 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 En outre, pour bénéficier de la demi-part supplémentaire et de l’abattement forfaitaire sur le revenu, les contribuables doivent répondre à des conditions d’incapacité différentes de celles qui sont fixées pour l’attribution de la prestation d’invalidité ou de handicap. Ainsi, le code général des impôts prévoit, pour les titulaires d’une pension militaire d’invalidité ou d’une rente d’accident du travail, un taux d’incapacité spécifique de 40 %, tout en maintenant pour les autres contribuables handicapés les conditions fixées par le code de l'action sociale et des familles pour la délivrance de la carte d’invalidité.
 
@@ -476,7 +453,6 @@ Cette simplicité n’est toutefois qu’apparente. Outre les différentes situa
 
 <!-- p. 20 -->
 <!-- entete-page: 310 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 Cette complexité explique que certaines associations de handicapés investissent tout particulièrement le champ de la fiscalité et mettent à disposition des renseignements, sur leur site internet ou sous forme de guide, qui constituent actuellement l’information la plus complète et la plus synthétique sur les mesures fiscales dont peuvent bénéficier les personnes handicapées.
 
@@ -492,7 +468,6 @@ En sens inverse, pour un foyer fiscal ayant un revenu annuel imposable de 150 00
 
 <!-- p. 21 -->
 <!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 311 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 En effet, pour les personnes handicapées seules les réductions d’impôt au titre de l’aménagement du logement et des aides à domicile (sous réserve toutefois qu’elles exercent une activité professionnelle) peuvent donner lieu à crédit d’impôt et non à simple réduction. Bénéficier des autres mesures de réduction d’impôt spécifiques au handicap, comme la réduction à hauteur de 25 % des dépenses d’hébergement et de soins dans un établissement spécialisé ou celle qui est accordée au titre des contrats de rente survie et d’épargne handicap, implique pour le contribuable d’être soumis à un niveau d’impôt suffisant, et donc de disposer de revenus substantiels.
 
@@ -504,7 +479,6 @@ Pour mesurer de façon encore plus précise l’impact de la fiscalité sur le r
 
 <!-- p. 22 -->
 <!-- entete-page: 312 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 # III - Un instrument de politique publique
 
@@ -528,7 +502,6 @@ Toutefois, ce chiffre ne donne pas d’indication sur le nombre exact des  bén�
 
 <!-- p. 23 -->
 <!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 313 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 En outre, si les relevés statistiques permettent d’identifier le nombre de bénéficiaires des différentes rentes ou allocations, ils ne peuvent les distinguer en fonction de leur taux d’incapacité.
 
@@ -544,16 +517,13 @@ Ainsi, dans le cas de la demi-part supplémentaire pour les contribuables invali
 
 <!-- p. 24 -->
 <!-- entete-page: 314 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 ### Tableau n° 4 : bénéficiaires théoriques (A) et bénéficiaires réels
 
 ### (B) des dépenses fiscales attachées à l'impôt sur le revenu de
 
-### 2011
-
 <!-- tableau id=p024-t215 pages=24 -->
-2011
+- **Titre** : 2011
 
 | Dépenses fiscales | (A) Bénéficiaires identifiés à partir de la déclaration de revenu | (B) Bénéficiaires ayant tiré un avantage fiscal réel |
 | --- | --- | --- |
@@ -563,9 +533,9 @@ Ainsi, dans le cas de la demi-part supplémentaire pour les contribuables invali
 | Réduction d’impôt au titre des frais de soins et d’hébergement dans un établissement spécialisé | (3) 368 000 | 200 000 |
 | Réduction d’impôt au titre de l’emploi d’un salarié à domicile | (4) 79 000 | 45 000 |
 | Crédit d’impôt pour dépenses d’équipement de l’habitation principale | (5) 59 000 | 59 0000 |
-<!-- /tableau -->
 
-Source : DGFiP
+- **Source** : DGFiP
+<!-- /tableau -->
 
 (1) Nombre de foyers fiscaux ayant coché les cases AP et/ou AF de la déclaration de revenu (2) Nombre de foyers fiscaux ayant coché les cases CG, CI ou CR (3) Nombre de foyers fiscaux ayant coché les cases 7CD ou 7CE (4) Nombre de foyers fiscaux ayant coché la case 7DG
 
@@ -575,7 +545,6 @@ En définitive, pour mesurer la portée exacte des dispositifs fiscaux, il serai
 
 <!-- p. 25 -->
 <!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 315 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 ### 2 - Des conditions de cumul peu fréquemment réunies
 
@@ -587,7 +556,6 @@ L'effet cumulatif des dépenses fiscales est donc trompeur : en réalité, peu d
 
 <!-- p. 26 -->
 <!-- entete-page: 316 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 ## B - Des coûts mal connus
 
@@ -605,7 +573,6 @@ En définitive, en rapprochant les données du projet de loi de financement de l
 
 <!-- p. 27 -->
 <!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 317 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 ### 2 - Une estimation incertaine du coût des mesures fiscales
 
@@ -623,7 +590,6 @@ En ce qui concerne l’exonération des prestations sociales, en appliquant la m
 
 <!-- p. 28 -->
 <!-- entete-page: 318 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 Enfin, dans le cas du crédit ou de la réduction d’impôt sur le revenu au titre des emplois à domicile, on constate que 3,7 millions de foyers fiscaux ont déclaré en 2011 les sommes qu’ils avaient engagées à ce titre l’année précédente pour un montant total de 3,2 Md€. Or,  parmi eux, seulement 121 000 foyers comportaient une personne handicapée, soit moins de 3,3 % de l’ensemble des bénéficiaires potentiels de la mesure.
 
@@ -641,7 +607,6 @@ La direction générale de la cohésion sociale (DGCS) du ministère chargé des
 
 <!-- p. 29 -->
 <!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 319 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 Le rapporteur spécial de la commission des finances de l’Assemblée nationale pour la mission Solidarité, insertion et égalité des chances a ainsi écrit, à l’occasion de l’examen du projet de loi de finances 2013 : « (…) les dépenses fiscales, malgré le rôle majeur qu'elles jouent dans les politiques publiques des différents programmes, ne sont guère prises en compte par le ministère, qui indique que « les dépenses fiscales ne sont pas à ce jour corrélées au processus de budgétisation des dépenses des programmes ». Dans le cadre des multiples conférences qui rythment celui-ci, entre les responsables de programme et la direction du budget, ce type de sujet est rarement évoqué. »
 
@@ -655,7 +620,6 @@ L’article 12 de la loi de programmation des finances publiques du 9 février 2
 
 <!-- p. 30 -->
 <!-- entete-page: 320 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 C’est avec cet objectif qu’a été mis en place, en avril 2010, le comité d’évaluation sur les dépenses fiscales et les niches sociales. Sur les 37 dépenses fiscales recensées par les rapporteurs de la Cour et intéressant les personnes handicapées, 30 ont fait l’objet d'une notation : dix ont été jugées inefficaces, quinze efficaces mais non efficientes, et enfin cinq seulement sont été estimées à la fois efficientes et adaptées à l’objectif recherché.
 
@@ -667,7 +631,6 @@ La loi de programmation des finances publiques pour 2012-2017 a reconduit le pro
 
 <!-- p. 31 -->
 <!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 321 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 ### __________ CONCLUSION ET RECOMMANDATIONS _________
 
@@ -685,7 +648,6 @@ Le présent constat la conduit à les renouveler et à ajouter les recommandatio
 
 <!-- p. 32 -->
 <!-- entete-page: 322 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 \2.  rationaliser la présentation des dépenses fiscales participant à la politique en faveur des personnes handicapées, notamment par leur regroupement au sein du programme 157 et une meilleure articulation de leur présentation avec celles des dépenses budgétaires relevant de la même politique ; 3.  fiabiliser et compléter les estimations existantes de façon à mesurer l'impact global des mesures fiscales, tant en termes de bénéficiaires que de coût ; 4.  actualiser périodiquement  les listes de matériels concernés (appareillages, équipements du logement, etc.) selon les évolutions techniques ; 5.  procéder à un réexamen d'ensemble des mesures fiscales et sociales dans le but d'améliorer leur articulation - suppression des doublons, incohérences et complexités inutiles ; renforcement des complémentarités ;  prise en compte des effets sur les disparités de revenus entre personnes handicapées, en révisant en priorité :
 
@@ -702,7 +664,6 @@ particulier, la prestation de compensation du handicap, les exonérations de cha
 patrimoine.
 
 <!-- p. 33 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 # Sommaire des réponses
 
@@ -715,10 +676,8 @@ patrimoine.
 - Présidente de l’Union nationale des associations de parents de personnes handicapées mentales et de leurs amis (UNAPEI) — p. 334
 <!-- /sommaire -->
 
-# Destinataires n’ayant pas répondu
-
 <!-- tableau id=p033-t515 pages=33 -->
-Destinataires n’ayant pas répondu
+- **Titre** : Destinataires n’ayant pas répondu
 
 |  |
 | --- |
@@ -728,7 +687,6 @@ Destinataires n’ayant pas répondu
 
 <!-- p. 34 -->
 <!-- entete-page: 324 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 RÉPONSE COMMUNE DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES ET DU MINISTRE DÉLÉGUÉ AUPRÈS DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES, CHARGÉ DU
 
@@ -746,7 +704,6 @@ De manière générale, nous partageons le souci de la Cour d'améliorer la sinc
 
 <!-- p. 35 -->
 <!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 325 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 Par ailleurs, s'agissant des recommandations sur l'actualisation périodique de la liste des matériels concernés par certaines dépenses fiscales, notamment le taux réduit de TVA pour l'appareillage des personnes handicapées, il conviendrait d'appréhender cette question en étudiant l'articulation de ces dispositifs avec d'autres prestations, en particulier la prestation de compensation du handicap (PCH), comme cela est d'ailleurs recommandé plus généralement par la Cour (« révision des mesures portant sur compensation du handicap »).
 
@@ -758,7 +715,6 @@ Ces conférences fiscales, qui seront poursuivies et amplifiées dans le cadre d
 
 <!-- p. 36 -->
 <!-- entete-page: 326 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 RÉPONSE DE LA MINISTRE DES AFFAIRES SOCIALES ET DE LA
 
@@ -774,13 +730,11 @@ Il reste que je suis particulièrement sensible à la démonstration de la Cour 
 
 <!-- p. 37 -->
 <!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 327 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 Pour conclure, il ne peut qu’être souscrit aux recommandations de la Cour et plus particulièrement à la première d’entre elles relative aux études à faire diligenter par l’Insee et la Drees qui permettrait d’obtenir une vision globale et complète de l’effort de la Nation en direction de la politique du handicap. Elle permettrait aussi de mieux cibler a priori l’impact et les bénéficiaires potentiels des mesures fiscales que le Gouvernement entend proposer.
 
 <!-- p. 38 -->
 <!-- entete-page: 328 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 ### RÉPONSE DU PRÉSIDENT DE L’ASSEMBLÉE DES
 
@@ -794,7 +748,6 @@ Par ailleurs, et plus précisément s’agissant de l’allocation relative aux 
 
 <!-- p. 39 -->
 <!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 329 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 RÉPONSE DU PRÉSIDENT DE L’ASSOCIATION DES PARALYSÉS
 
@@ -820,7 +773,6 @@ Tous ces dispositifs reposent sur une entrée « médicalisée » qui n’est pa
 
 <!-- p. 40 -->
 <!-- entete-page: 330 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 Chaque dispositif est gouverné par ses propres règles sur le plan socio fiscal.
 
@@ -842,7 +794,6 @@ Aussi, afin d’assurer à ce système une plus grande cohérence et permettre q
 
 <!-- p. 41 -->
 <!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 331 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 - que la liste des matériels concernés par le crédit d’impôt relatif à l’acquisition d’équipements spécialement conçus pour les personnes âgées ou handicapées soit régulièrement actualisée.
 
@@ -854,7 +805,6 @@ Il est indiqué, page suivante, « pour des raisons non explicitées, les pensio
 
 <!-- p. 42 -->
 <!-- entete-page: 332 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 RÉPONSE DU PRÉSIDENT DE LA FÉDÉRATION DES AVEUGLES
 
@@ -872,13 +822,11 @@ Toutefois, je puis faire les observations suivantes :
 
 <!-- p. 43 -->
 <!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 333 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 Ainsi, si l’on aborde la question du matériel, on peut comprendre que les pouvoirs publics souhaitent compenser par diverses mesures le caractère extrêmement coûteux de celui-ci. Prenons l’exemple d’une embosseuse braille de base (imprimante) : son coût est actuellement de l’ordre de 3 500 euros alors que celui d’une imprimante de base pour tout un chacun est de l’ordre de 50 euros. Si une personne aveugle achète pour ses besoins personnels ce type de matériel, elle absorbera pratiquement en une seule fois le forfait aide technique prévu dans le cadre de la PCH et n’aura pratiquement plus de droits de tirage sur cette prestation durant 3 ans. Elle ne pourra donc pas par exemple pourvoir au remplacement de sa plage tactile braille dont le modèle de base coûte 2000 euros, ou sur le remplacement du logiciel JAWS de reconnaissance de caractères, qui coûte 1680 euros. Ces tarifs extrêmement élevés peuvent expliquer que l’on est tout à la fois tenté d’agir au travers de l’attribution de prestations mais aussi sur l’application de taux de TVA réduits voire nuls. En conséquence, il me semble qu’un large débat réunissant des acteurs du monde du handicap disposant de réelles compétences dans les domaines des politiques sociales et fiscales devraient être initié afin d’aboutir à une simplification des dispositifs existant visant tout à la fois à rendre plus lisible l’ensemble de la politique appliquée aux personnes handicapées et à en réduire les inégalités.
 
 <!-- p. 44 -->
 <!-- entete-page: 334 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 RÉPONSE DE LA PRÉSIDENTE DE L’UNION NATIONALE DES ASSOCIATIONS DE PARENTS DE PERSONNES HANDICAPÉES
 
@@ -898,7 +846,6 @@ A ce sujet, il nous semble que cette présentation met en avant la notion de dou
 
 <!-- p. 45 -->
 <!-- entete-page: LA FISCALITÉ LIÉE AU HANDICAP : UN EMPILEMENT DE MESURES SANS COHÉRENCE 335 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2014 – février 2014 -->
 
 Deux remarques pour finir : nous sommes interpellés par la recommandation tendant à la révision des mesures relatives à l’accessibilité et la transmission du patrimoine, alors que ces sujets ne sont quasiment pas abordés en amont, dans le corps du projet. Aussi, nous souhaiterions comprendre plus précisément en quoi consisterait une telle révision.
 

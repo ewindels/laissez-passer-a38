@@ -219,10 +219,8 @@ Les crédits budgétaires du programme 212 augmentent en 2021 de 93 M€ en cré
 
 La hausse de la dotation de crédits de paiement entre la LFI 2020 et la LFI 2021 s’établit à 1 619 M€, crédits de titre 2 inclus (et 1 526 M€ hors titre 2)16, soit une progression de 4 % (6 % hors titre 2). La programmation de l’agrégat équipement17 est conforme à l’annexe de la LPM et s’élève à 22,3 Mds€.
 
-###### Tableau n° 1 : Décomposition de l’augmentation des crédits de paiement de la mission Défense entre la LFI 2020 et la LFI 2021
-
 <!-- tableau id=p014-t350 pages=14 -->
-Tableau n° 1 : Décomposition de l’augmentation des crédits de paiement de la mission Défense entre la LFI 2020 et la LFI 2021
+- **Titre** : Tableau n° 1 : Décomposition de l’augmentation des crédits de paiement de la mission Défense entre la LFI 2020 et la LFI 2021
 
 | Opérations stratégiques et autres types de dépenses, tous programmes confondus | Augmentation LFI 2020-2021 (CP, en M€) |
 | --- | --- |
@@ -242,7 +240,7 @@ Tableau n° 1 : Décomposition de l’augmentation des crédits de paiement de l
 | Dépenses de personnel (CAS Pensions inclus) | 93 |
 | TOTAL | 1 619 |
 
-* Opérations stratégiques entrant dans l’agrégat équipement Source : Cour des comptes à partir de données du ministère des armées
+- **Note** : * Opérations stratégiques entrant dans l’agrégat équipement Source : Cour des comptes à partir de données du ministère des armées
 <!-- /tableau -->
 
 [^15]: 15 L’IMGM se substitue aux accessoires de l’indemnité pour charges militaires (ICM) : le complément d’ICM (COMICM) et le supplément d’ICM (SUPICM), qui indemnisaient respectivement la fréquence et le nombre de mutations. 16 Hors fonds de concours et attributions de produits. 17 Cet agrégat regroupe les opérations stratégiques suivies d’un astérisque et mentionnées dans le tableau n° 1.
@@ -393,10 +391,8 @@ Dans le détail, certaines opérations stratégiques concentrent les sous-exécu
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
 
-###### Tableau n° 2 : Comparatif des dépenses avec la LFI 2021
-
 <!-- tableau id=p024-t193 pages=24 -->
-Tableau n° 2 : Comparatif des dépenses avec la LFI 2021
+- **Titre** : Tableau n° 2 : Comparatif des dépenses avec la LFI 2021
 
 | Opérations stratégiques, tous programmes confondus | Différentiel LFI 2021-consommation 2021* (CP en M€) |
 | --- | --- |
@@ -415,7 +411,7 @@ Tableau n° 2 : Comparatif des dépenses avec la LFI 2021
 | DHDB-dépense hors dotation budgétaire | 66,8 |
 | TOTAL | 1209,8 |
 
-* Données après retraitement des coûts relatifs aux OPEX-MISSINT. Source : Cour des comptes à partir de données du ministère des armées
+- **Note** : * Données après retraitement des coûts relatifs aux OPEX-MISSINT. Source : Cour des comptes à partir de données du ministère des armées
 <!-- /tableau -->
 
 Les crédits de l’OS Infrastructures de défense (1 400 M€) sont en hausse de 9% entre 2020 et 2021, conformément à la trajectoire prévue en LPM33. L’exécution de cette OS est néanmoins inférieure de 52,58 M€ à la trajectoire LPM.
@@ -431,10 +427,8 @@ Pour le P 146, la sous-exécution s’explique par des difficultés de réalisat
 
 La sous-exécution de l’OS Infrastructures de défense est cependant moins forte que l’exercice précédent sur le P 212 (98 % d’exécution pour 440,35 M€ en LFI 2021 contre 88 % d’exécution pour 391,29 M€ en LFI 2020), ce qui constitue peut-être un indice, à confirmer, des effets positifs de la mise en place de la NAB, alors que le ministère dispose de davantage de crédits dédiés à cette OS en 2021. A contrario, les taux d’exécution des P 146 et P 178 sont moins satisfaisants qu’en 2020 où ils atteignaient respectivement de taux de 97 % et 103 % pour l’OS INFRA.
 
-###### Tableau n° 3 : Exécution de l’OS INFRA
-
 <!-- tableau id=p025-t395 pages=25 -->
-Tableau n° 3 : Exécution de l’OS INFRA
+- **Titre** : Tableau n° 3 : Exécution de l’OS INFRA
 
 | OS Infra (en M€ CP) | LFI 2021 | Exécution 2021 | Taux d'exécution |
 | --- | --- | --- | --- |
@@ -442,9 +436,9 @@ Tableau n° 3 : Exécution de l’OS INFRA
 | P178 | 669,77 | 613,95 | 92% |
 | P212 | 440,35 | 431,31 | 98% |
 | Total | 1448,71 | 1347,8 | 93% |
-<!-- /tableau -->
 
-Source : Cour des comptes d’après les données du ministère des armées (DAF)
+- **Source** : Cour des comptes d’après les données du ministère des armées (DAF)
+<!-- /tableau -->
 
 Le programme 212, et plus particulièrement l’OS Infrastructures de défense, a également bénéficié de manière indirecte des financements du plan de relance. Le ministère des armées a pu ainsi faire prendre en charge 80 M€35 de dépenses initialement programmées au P 212 par l’appel à projets « rénovation thermique des bâtiments de l’État », financé par le programme 362 « Écologie ». Ces moindres dépenses du P 212 ont servi à financer d’autres opérations sur le programme36. De plus, le plan de relance a permis d’accélérer le plan de rénovation thermique pluriannuel du ministère. De ce fait, 54 M€ d’opérations de rénovation thermique supplémentaires ont pu être engagées. L’appel à projets « travaux d’investissement à gains rapides en énergie » (TIGRE)37 a également servi à financer 4,4 M€ d’opérations supplémentaires.
 
@@ -507,10 +501,8 @@ Le ministère des armées est en tout état de cause confronté à la nécessit�
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
 
-###### Tableau n° 4 : Effort de défense et répercussion sur les crédits du PIB
-
 <!-- tableau id=p030-t193 pages=30 -->
-Tableau n° 4 : Effort de défense et répercussion sur les crédits du PIB
+- **Titre** : Tableau n° 4 : Effort de défense et répercussion sur les crédits du PIB
 
 | Répercussion sur les crédits et l'effort de défense | + | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -524,9 +516,9 @@ Tableau n° 4 : Effort de défense et répercussion sur les crédits du PIB
 | ›› | PIB | 2 438 | 2 303 | 2 458 | 2 594 | 2 672 | 2 750 | 2 833 |
 | ›› | Croissance nominale (avec inflation) |  | -5,7% | 6,8% | 5,5% | 3,0% | 2,9% | 3,0% |
 | › | Effort de défense | 1,82% | 2,01% | 1,95% | 1,92% | 1,98% | 2,05% | 2,11% |
-<!-- /tableau -->
 
-Source : ministère des armées
+- **Source** : ministère des armées
+<!-- /tableau -->
 
 À cet égard, l’approche articulant jalons capacitaires et trajectoire en crédits et fondant le raisonnement à la base de la programmation militaire paraît intéressante et à développer. La programmation en cours intègre ainsi des opérations majeures (sous-marins nucléaires d’attaque - SNA Barracuda, avions de chasse Rafale, blindés et chars du programme Scorpion) dont les engagements contractuels sont lancés et donneront lieu à des paiements sur une période allant au-delà de 2025.
 
@@ -541,10 +533,8 @@ Source : Cour des comptes à partir des données Chorus
 
 Par ailleurs, le taux de consommation des AE s’élève à 105 % des AE ouvertes en LFI, mais uniquement à 70 % des AE disponibles sur la mission. En effet, le ministère des armées a bénéficié en début d’année 2021 d’importants reports d’AE liés à une sous-consommation en 2020. Les principaux programmes bénéficiaires ont été le programme 146 pour 14 079,5 M€ correspondant à des programmes d’armement (du fait notamment du report de 2020 à 2021, en raison de la crise sanitaire et de difficultés de négociations industrielles et commerciales, des programmes SCAF, MRTT standard 2 et SNLE 3G), et le programme 178 pour 1 789 M€ au titre des contrats de maintenance « verticalisés ».
 
-###### Tableau n° 5 : Consommation des AE rapporté aux AE disponibles (en M€)
-
 <!-- tableau id=p031-t343 pages=31 -->
-Tableau n° 5 :  Consommation des AE rapporté aux AE disponibles (en M€)
+- **Titre** : Tableau n° 5 :  Consommation des AE rapporté aux AE disponibles (en M€)
 
 | en M€ | P144 | P146 | P178 | P212 |
 | --- | --- | --- | --- | --- |
@@ -596,10 +586,8 @@ Le programme 146 reste pour autant le principal contributeur, ses restes à paye
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
 
-###### Tableau n° 7 : Trajectoire des restes à payer P 146 actualisée en 2021
-
 <!-- tableau id=p034-t193 pages=34 -->
-Tableau n° 7 : Trajectoire des restes à payer P 146 actualisée en 2021
+- **Titre** : Tableau n° 7 : Trajectoire des restes à payer P 146 actualisée en 2021
 
 |  |  | 2021 | 2022 | 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -608,9 +596,9 @@ Tableau n° 7 : Trajectoire des restes à payer P 146 actualisée en 2021
 | Trajectoire | En Md€ | 52,51 | 56,31 | 58,24 | 60,15 | 73 |
 | révisée en 2021 | En années de ressources futures | 3,8 | 3,8 | 3,6 | 3,4 | 3,8 |
 | RAP RAP constatés | En Md€ | 52,5 |  |  |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir de données du ministère des armées (DAF)
+- **Source** : Cour des comptes à partir de données du ministère des armées (DAF)
+<!-- /tableau -->
 
 Le programme 144 participe également à l’augmentation des restes à payer de la mission Défense. Ils augmentent de 37 %, notamment au profit du renseignement et des études amont du BOP DGA.
 
@@ -819,10 +807,8 @@ Ce programme est le plus gros consommateur d’AE (38,99 %) et de CP (34,71 %) e
 <!-- p. 45 -->
 <!-- entete-page: MISSION DÉFENSE 45 -->
 
-###### Tableau n° 8 : Programme 146 – Engagements et paiements relatifs au plan de soutien à l’industrie aéronautique
-
 <!-- tableau id=p045-t201 pages=45 -->
-Tableau n° 8 :  Programme 146 – Engagements et paiements relatifs au plan de soutien à l’industrie aéronautique
+- **Titre** : Tableau n° 8 :  Programme 146 – Engagements et paiements relatifs au plan de soutien à l’industrie aéronautique
 
 | P 146 › Équipements | Enga-gements › 2020 | Enga-gements › 2021 | Paiements › 2020 | Paiements › 2021 | Paiements › 2022 | Paiements › 2023 | Paiements › 2024 | Paiements › 2025 | Paiements › 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -832,9 +818,9 @@ Tableau n° 8 :  Programme 146 – Engagements et paiements relatifs au plan de 
 | SMDM (livr. 2022) | 4 | - | - | 4 | - | - | - | - | - |
 | 8 H225-M Caracal (livr. 2024-26) | - | 317 | - | 64 | 53 | 33 | 59 | 68 | 40 |
 | TOTAL | 217 | 384 | 154 | 132 | 98 | 49 | 60 | 68 | 40 |
-<!-- /tableau -->
 
-Source : ministère des armées, DAF
+- **Source** : ministère des armées, DAF
+<!-- /tableau -->
 
 Les principaux postes de dépenses relatifs à la dissuasion ont, quant à eux, porté sur les activités liées aux missiles M 51 (990 M€)  ainsi qu’aux SNLE 3G (431,7 M€). Enfin, les AOA ont concerné des activités liées à l’environnement des combattants (261,6 M€) ainsi qu’à l’environnement des blindés et la mobilité tactique (118 M€).
 
@@ -869,9 +855,9 @@ représentent en 2021 un montant global de 23,32 Mds€ soit 98 % des AEANE de l
 | NH 90 |  | 601 |  |
 | Autres programmes inférieurs à 600 M€(dont CONTACT étapes 1 et 2, Mica NG, SCCOA 4 phase 2, Caesar étape 2, Syracuse IV, AVSIMAR-Albatros, SAMP T NG, A 400 M, FREMM, Syderec NG, FSAF, RMV ASMPA61) |  | 11 329 |  |
 | Total |  | 23 463 |  |
-<!-- /tableau -->
 
-Source : ministère des armées, DAF
+- **Source** : ministère des armées, DAF
+<!-- /tableau -->
 
 Le niveau de ces AEANE, conjugué à celui des restes à payer, montre un écart grandissant entre le niveau des AE et celui des CP effectivement dépensés (9,23 Mds€)62 avec des ponctions effectuées au titre de la réserve de précaution. Ces AEANE fragilisent la gestion et l’équilibre budgétaire du programme 146. Ce dernier est ainsi, chaque mois d’octobre, en situation de rupture de paiement pour des services faits constatés par la DGA, ce qui entraîne un décalage de paiement à l’année suivante et donne lieu à un découvert autorisé et plafonné (report de charges effectif de 2,4 Mds€ pour le P 146 en 2021). Les intérêts moratoires versés au titre de ces factures impayées par le programme 146 (8,19 M€ sur les 12,7 M€ de la mission Défense) sont calculés sur la base d’un taux fixé par la Banque centrale européenne (BCE). Comme pour toutes les administrations publiques, ce taux est majoré à 8 %, afin de lutter contre les retards de paiement. Le niveau de cette majoration, inchangé depuis 201363, paraît toutefois excessif au ministère des armées, au regard du niveau moyen actuel des taux d’intérêt.
 
@@ -955,10 +941,8 @@ Si le P 178 n’est pas affecté par le plan de relance en gestion 2021, il a d�
 
 (géré sur la provision OPEX-MISSINT) pour un coût de 4,8 M€ hors titre 2 (et 2,69 M€ sur le titre 2 relevant du P 212), sans commune mesure toutefois avec les dépenses de 2020 (263 M€).
 
-###### Tableau n° 9 : Dépenses supplémentaires liées à la gestion de la crise sanitaire
-
 <!-- tableau id=p053-t258 pages=53 -->
-Tableau n° 9 :  Dépenses supplémentaires liées à la gestion de la crise sanitaire
+- **Titre** : Tableau n° 9 :  Dépenses supplémentaires liées à la gestion de la crise sanitaire
 
 |  | Dépenses supplémentaires |  | CP en (M€) |
 | --- | --- | --- | --- |
@@ -972,9 +956,9 @@ Tableau n° 9 :  Dépenses supplémentaires liées à la gestion de la crise san
 |  | Opération Résilience hors titre 2 |  | 4,8 |
 |  | pour mémoire opération Résilience titre 2 (P212) |  | 2,69 |
 |  | Total P178 |  | 50,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des données du ministère des armées
+- **Source** : Cour des comptes à partir des données du ministère des armées
+<!-- /tableau -->
 
 La poursuite de l’opération Résilience a notamment été marquée par le déploiement d’éléments modulaires de réanimation et par l’approvisionnement des territoires ultra-marins en matériels médicaux et en oxygène. Par ailleurs, le Service de santé des armées (SSA) a été mobilisé dans le cadre de la campagne de vaccination au profit de la population civile69. Il a également poursuivi la mise en œuvre de son ambition stratégique 203070 en prenant en compte le retour d’expérience de la crise du COVID 19.
 
@@ -1259,9 +1243,9 @@ En 2021, comme l’illustre le tableau ci-après, 53,3 M€ ont été versés au
 | 2019 | 4,8 | 50,2 | 55,0 |
 | 2020 | 4,1 | 49,2 | 53,3 |
 | 2021 | 4,2 | 49,1 | 53,3 |
-<!-- /tableau -->
 
-Source : ministère des armées, DAF 101 Le nombre de ces bénéficiaires n’est pas encore connu pour l’année 2021. 102 Ces pourcentages de frais de gestion ont été calculés en rapportant les montants des frais de gestion aux montants versés par les fonds considérés.
+- **Source** : ministère des armées, DAF 101 Le nombre de ces bénéficiaires n’est pas encore connu pour l’année 2021. 102 Ces pourcentages de frais de gestion ont été calculés en rapportant les montants des frais de gestion aux montants versés par les fonds considérés.
+<!-- /tableau -->
 
 <!-- p. 73 -->
 <!-- entete-page: MISSION DÉFENSE 73 -->
@@ -1319,10 +1303,8 @@ De plus, la norme d’activité guide la trajectoire de dépenses d’indemnité
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
 
-###### Tableau n° 11 : Indicateurs concourant à la norme d’activité du ministère des armées
-
 <!-- tableau id=p078-t202 pages=78 -->
-Tableau n° 11 : Indicateurs concourant à la norme d’activité du ministère des armées
+- **Titre** : Tableau n° 11 : Indicateurs concourant à la norme d’activité du ministère des armées
 
 | Indicateur 5.1 " Niveau de réalisation des activités et de l'entraînement" détail indicateur | Normes › LPM 2014-2019 | Résultats fin de LPM (année 2018) › Cible initiale | Résultats fin de LPM (année 2018) › Résultat | Normes › LPM 2019-2025 | 2019 › Cible initiale | 2019 › Résultat | Cible initiale | Cible initiale | 2020 › Résultat | Résultat | 2021 › Cible initiale | 2021 › Résultat | Cible 2023 (issue du PAP › 2021) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1409,10 +1391,8 @@ Annexe n° 1 : : liste des publications récentes de la Cour des comptes en lien
 
 82 COUR DES COMPTES
 
-### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
-
 <!-- tableau id=p082-t202 pages=82 -->
-Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
+- **Titre** : Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020
 
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2020 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
@@ -1439,7 +1419,7 @@ S’agissant de la soutenabilité de la masse salariale, les avances en effectif
 <!-- p. 84 -->
 
 <!-- tableau id=p084-t171 pages=84 -->
-84 COUR DES COMPTES
+- **Titre** : 84 COUR DES COMPTES
 
 |  |  | (DPGECP et suivis de gestion). Enfin, le schéma d’emploi est pleinement intégré au pilotage de la masse salariale, comme l’ont démontré les travaux de « re-prévision » d’exécution 2021 menés à mi-année, qui ont fait état de surcoûts qui n’avaient pas pu être anticipés lors de la construction du PLF. Le ministère des armées a donc pris des mesures visant à prévenir tout dépassement des crédits de masse salariale ouverts notamment en régulant certains recrutements. Ces mesures ne remettent aucunement en cause les objectifs qualitatifs et quantitatifs RH portés par la LPM et ses ajustements. |  |  |
 | --- | --- | --- | --- | --- |
@@ -1449,7 +1429,7 @@ S’agissant de la soutenabilité de la masse salariale, les avances en effectif
 <!-- p. 85 -->
 
 <!-- tableau id=p085-t167 pages=85 -->
-MISSION DÉFENSE 85
+- **Titre** : MISSION DÉFENSE 85
 
 |  | l’économie, des finances et de la relance. | Nation, ce qui est de nature à justifier leur prorogation. Le ministère des armées précise également que : - l’efficacité d'une dépense fiscale doit être appréhendée non seulement sous l'angle économique, mais également dans sa dimension humaine et sociale, ce qui est le cas s'agissant des retombées pour les bénéficiaires ; - qu’il ne dispose pas des données et moyens requis pour évaluer l’efficacité socioéconomique des dépenses fiscales. Cette évaluation ne peut être assurée que par les services des ministères financiers qui disposent de l’ensemble des données fiscales, dont seule la Direction de la législation fiscale a à connaître. Cette direction est en charge de l’évaluation des dépenses fiscales telles que publiées chaque année aux Voies et moyens, tome II du PLF. Ces données, personnelles et confidentielles, ne sont pas accessibles au ministère des armées. Elles ne peuvent être obtenues que sur la base de déclarations fiscales déposées par les contribuables concernés. |  |  |
 | --- | --- | --- | --- | --- |
@@ -1459,7 +1439,7 @@ MISSION DÉFENSE 85
 <!-- p. 86 -->
 
 <!-- tableau id=p086-t171 pages=86 -->
-86 COUR DES COMPTES
+- **Titre** : 86 COUR DES COMPTES
 
 |  | que les décaissements réalisés par ces fonds. | ce qui n’est pas souhaitable, s’agissant de fonds défensifs permettant de sécuriser la BITD. Le caractère défensif d’un fonds se traduit de deux manières : il pèse sur les décisions stratégiques et il œuvre au maintien des entreprises françaises au sein de la BITD, notamment au regard d’actions potentielles d’investisseurs étrangers. Le montant des frais de gestion des fonds Definvest et Fonds innovation défense, relèvent du secret des affaires111. Leur publication n’apparaît ainsi pas opportune et contrevient à l’accord de confidentialité conclu entre le ministère et son partenaire Bpifrance. Le montant des versements et les investissements réalisés seront détaillés dès le RAP 2021. | soutenues, comme la sensibilité des opérations traitées par eux peuvent justifier de ne pas détailler leurs décaissements par opération et leurs frais de gestion. | recommandation devenue sans objet. |
 | --- | --- | --- | --- | --- |

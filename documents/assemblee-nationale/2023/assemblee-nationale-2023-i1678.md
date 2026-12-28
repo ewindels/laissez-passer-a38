@@ -674,7 +674,7 @@ L’actionnariat augmente également avec l’âge (+ 3 points de probabilité t
 Or les placements risqués sont à l’origine de la majorité des plus-values constatées depuis 20 ans, comme l’établissent les données communiquées à la mission d’information par la Banque de France figurant dans le tableau ci-après.
 
 <!-- tableau id=p028-t321 pages=28 -->
-RENDEMENT DES DIFFÉRENTS ACTIFS FINANCIERS
+- **Titre** : RENDEMENT DES DIFFÉRENTS ACTIFS FINANCIERS
 
 | Dépôts | Encours 2002 (Mds€) 878 | Structure 2002 (%) 35,20% | Encours 2022 (Mds€) 2 025 | Structure 2022 (%) 33,70% | Variation (Mds€) 1 146 | Flux (Mds€) 1 132 | Valorisation (Mds€) 14 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -684,9 +684,9 @@ RENDEMENT DES DIFFÉRENTS ACTIFS FINANCIERS
 | Autres actifs | 81 | 3,20% | 353 | 5,90% | 273 | 339 | -66 |
 | Total actifs financiers | 2 497 | 100,00% | 6 009 | 100,00% | 3 512 | 2 524 | 988 |
 | Crédits | 565 |  | 1 733 |  | 1 169 | 1 174 | -6 |
-<!-- /tableau -->
 
-Source : Banque de France.
+- **Source** : Banque de France.
+<!-- /tableau -->
 
 Entre 2002 et 2022, le patrimoine financier total hors crédits s’est accru de 3 512 milliards d’euros, décomposé entre un flux de 2 524 milliards d’euros d’épargne supplémentaire, soit 72 % du total, et 988 milliards d’euros de valorisations, c’est-à-dire de plus-values latentes, soit 28 % du total.
 
@@ -702,15 +702,15 @@ La hausse de 1 146 milliards d’euros de l’encours des « dépôts » qui com
 MOYENNE DES RENDEMENTS ANNUELS DES ACTIONS ET DES TAUX D’INTÉRÊT
 
 <!-- tableau id=p029-t197 pages=29 -->
-OBLIGATAIRE
+- **Titre** : OBLIGATAIRE
 
 |  | 1995-2023 | 2002-2023 |
 | --- | --- | --- |
 | Rendement des actions | 9,42 % | 6,4 % |
 | › Taux des obligations d’État à 10 ans | 3,15 % | 2,36 % |
-<!-- /tableau -->
 
-Source : Natixis FlashEconomie20juin2023 (n° 359), p. 4.
+- **Source** : Natixis FlashEconomie20juin2023 (n° 359), p. 4.
+<!-- /tableau -->
 
 # c. Le patrimoine professionnel est concentré dans le haut de la distribution
 
@@ -860,7 +860,7 @@ Le système fiscal français fait appel à la totalité des motifs de perception
 <!-- entete-page: — 36 — -->
 
 <!-- tableau id=p036-t090 pages=36 -->
-PRINCIPAUX IMPÔTS SUR LE CAPITAL DES MÉNAGES, PAR CATÉGORIE
+- **Titre** : PRINCIPAUX IMPÔTS SUR LE CAPITAL DES MÉNAGES, PAR CATÉGORIE
 
 | Motif de taxation | + | Assiette | Modalités d’imposition |
 | --- | --- | --- | --- |
@@ -871,9 +871,9 @@ PRINCIPAUX IMPÔTS SUR LE CAPITAL DES MÉNAGES, PAR CATÉGORIE
 | ››› |  | Revenus des livrets d’épargne réglementée | Exonération de prélèvements sociaux et d’IR pour les livrets A, LDDS et LEP (régime spécifique pour les PEL et CEL) |
 | ››› Mutations du patrimoine | Transactions immobilières | Plus-value pour le vendeur Valeur du bien pour l’acheteur | Vendeur : prélèvements sociaux à 17,2 % + IR à taux proportionnel (19 %, et éventuellement surtaxe de 2 à 6 %), après abattements pour durée de détention Acheteur : droits de mutation à titre onéreux (DMTO) |
 | ››› | Donations et successions | Valeur du patrimoine transmis par le défunt ou le donateur | Droits de mutation à titre gratuit (DMTG) après abattement. Exonération plafonnée de DMTG pour la transmission de l’assurance-vie, avec application d’un prélèvement spécifique (abattement et barème ad hoc) |
-<!-- /tableau -->
 
-Source : Commission des finances d’après le rapport du Comité d’évaluation des réformes de la fiscalité du capital, octobre 2019, p. 30.
+- **Source** : Commission des finances d’après le rapport du Comité d’évaluation des réformes de la fiscalité du capital, octobre 2019, p. 30.
+<!-- /tableau -->
 
 # a. Des motifs d’imposition complémentaires et éprouvés par l’histoire
 
@@ -892,8 +892,9 @@ Source : Commission des finances d’après le rapport du Comité d’évaluatio
 
 RENDEMENT 2022, PAR MOTIFS DE TAXATION, DES PRINCIPAUX IMPÔTS
 
-<!-- tableau id=p037-t179 pages=37 unite="(montants en millions d’euros)" -->
-SUR LE PATRIMOINE DES MÉNAGES
+<!-- tableau id=p037-t179 pages=37 -->
+- **Titre** : SUR LE PATRIMOINE DES MÉNAGES
+- **Unité** : (montants en millions d’euros)
 
 | Impôts, par motifs de taxation | Rendement en 2022 | Part dans l’ensemble |
 | --- | --- | --- |
@@ -910,9 +911,9 @@ SUR LE PATRIMOINE DES MÉNAGES
 | › Droits de mutation à titre onéreux (DMTO) (transactions immobilières) | 22 015 | 18,8 % |
 | › Droits de mutation à titre gratuit (DMTG) (successions ou donations) | 18 610 | 15,9 % |
 | TOTAL | 116 990 | 100 % |
-<!-- /tableau -->
 
-Source : Commission des finances d’après le tome I de l’annexe Voies et moyens jointe au projet de loi de finances pour 2023 et les réponses de la Direction générale des Finances publiques au questionnaire des rapporteurs. Remarque : Le montant des DMTO ne distingue pas entre fiscalité acquittée par les ménages et les entreprises.
+- **Source** : Commission des finances d’après le tome I de l’annexe Voies et moyens jointe au projet de loi de finances pour 2023 et les réponses de la Direction générale des Finances publiques au questionnaire des rapporteurs. Remarque : Le montant des DMTO ne distingue pas entre fiscalité acquittée par les ménages et les entreprises.
+<!-- /tableau -->
 
 - Le recours à ces trois motifs d’imposition présente de nombreuses garanties de cohérence d’ensemble du système de prélèvement.
 
@@ -1022,8 +1023,9 @@ Le tableau suivant présente le rendement, depuis 2012, des principaux prélève
 <!-- p. 43 -->
 <!-- entete-page: — 43 — -->
 
-<!-- tableau id=p043-t103 pages=43 unite="(montants en millions d’euros)" -->
-RENDEMENTS DES PRINCIPAUX IMPÔTS ASSIS SUR LE PATRIMOINE DES MÉNAGES
+<!-- tableau id=p043-t103 pages=43 -->
+- **Titre** : RENDEMENTS DES PRINCIPAUX IMPÔTS ASSIS SUR LE PATRIMOINE DES MÉNAGES
+- **Unité** : (montants en millions d’euros)
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1062,8 +1064,9 @@ RENDEMENTS DES PRINCIPAUX IMPÔTS ASSIS SUR LE PATRIMOINE DES MÉNAGES
 
 ÉVOLUTION ENTRE 2012 ET 2022 DU RENDEMENT DES PRINCIPAUX IMPÔTS
 
-<!-- tableau id=p044-t199 pages=44 unite="(montants en millions d’euros)" -->
-SUR LE PATRIMOINE DES MÉNAGES
+<!-- tableau id=p044-t199 pages=44 -->
+- **Titre** : SUR LE PATRIMOINE DES MÉNAGES
+- **Unité** : (montants en millions d’euros)
 
 |  | 2012 | 2022 | Évolution 2012-2022 | Évolution 2012-2022 |
 | --- | --- | --- | --- | --- |
@@ -1090,9 +1093,9 @@ SUR LE PATRIMOINE DES MÉNAGES
 | dont successions | 7 662 | 15 253 | \+ 7 591 | \+ 99,1 % |
 | Sous-total | 20 106 | 40 625 | \+ 20 519 | \+ 102,1 % |
 | TOTAL | 78 542 | 116 990 | \+ 38 448 | \+ 49 % |
-<!-- /tableau -->
 
-Source : Commission des finances, d’après les réponses de la DGFiP au questionnaire des rapporteurs.
+- **Source** : Commission des finances, d’après les réponses de la DGFiP au questionnaire des rapporteurs.
+<!-- /tableau -->
 
 Ainsi que le détaille le tableau ci-avant, cette hausse d’ensemble résulte, pour moitié, du très fort dynamisme de la fiscalité assise sur la valeur vénale du patrimoine immobilier avec un doublement du rendement des droits sur les transactions immobilières ainsi que des droits de successions et donations.
 
@@ -1111,17 +1114,18 @@ Alors que depuis 2012, le total des prélèvements obligatoires a augmenté de +
 
 LA FISCALITÉ DU PATRIMOINE DES MÉNAGES DANS L’ENSEMBLE
 
-<!-- tableau id=p045-t448 pages=45 unite="(montants en milliards d’euros)" -->
-DES PRÉLÈVEMENTS OBLIGATOIRES
+<!-- tableau id=p045-t448 pages=45 -->
+- **Titre** : DES PRÉLÈVEMENTS OBLIGATOIRES
+- **Unité** : (montants en milliards d’euros)
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | Évolutions 2012-2022 | Évolutions 2012-2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total des prélèvements obligatoires | 914,7 | 946,8 | 958,9 | 975 | 990,7 | 1 038 | 1 058,1 | 1 063,8 | 996,6 | 1 072,2 | 1 194,1 | \+ 279,4 | \+ 30,5 % |
 | Prélèvements sur le patrimoine des ménages | 78,5 | 77,2 | 77,7 | 83 | 86,2 | 89,4 | 94,9 | 98,4 | 97,4 | 109,7 | 117 | \+ 38,5 | \+ 49 % |
 | Part dans l’ensemble | 8,6 % | 8,2 % | 8,1 % | 8,5 % | 8,7 % | 8,6 % | 9 % | 9,2 % | 9,8 % | 10,2 % | 9,8 % |  |  |
-<!-- /tableau -->
 
-Source : calculs de la commission des finances, d’après les documents budgétaires et les réponses de la DGFiP au questionnaire des rapporteurs.
+- **Source** : calculs de la commission des finances, d’après les documents budgétaires et les réponses de la DGFiP au questionnaire des rapporteurs.
+<!-- /tableau -->
 
 Ce constat prolonge ceux du CPO qui avait relevé qu’entre 2000 et 2016, la part des prélèvements sur le capital des ménages était ainsi passée de 7 % à 8,1 % de l’ensemble des prélèvements obligatoires.
 
@@ -1134,8 +1138,9 @@ Les dernières années ont donc vu cette tendance se poursuivre, les impôts et 
 
 - Enfin la mission d’information relève la hausse de la part de l’État parmi les affectataires de la fiscalité du patrimoine, passée, en dix ans, de 34,4 à 42,7 % du total, qui résulte principalement de la fin de l’affectation à la sécurité sociale du prélèvement de solidarité assis sur les revenus mobiliers et immobiliers, sous l’effet de la loi de financement de la sécurité sociale pour 2018 (1).
 
-<!-- tableau id=p046-t199 pages=46 unite="(montants en milliards d’euros)" -->
-RÉPARTITION DES IMPÔTS SUR LE PATRIMOINE DES MÉNAGES PAR AFFECTATAIRES
+<!-- tableau id=p046-t199 pages=46 -->
+- **Titre** : RÉPARTITION DES IMPÔTS SUR LE PATRIMOINE DES MÉNAGES PAR AFFECTATAIRES
+- **Unité** : (montants en milliards d’euros)
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1146,9 +1151,9 @@ RÉPARTITION DES IMPÔTS SUR LE PATRIMOINE DES MÉNAGES PAR AFFECTATAIRES
 | Sécurité sociale | 20 | 18,1 | 19,1 | 19,7 | 20,4 | 20,7 | 21,5 | 14,3 | 14,2 | 15,4 | 17,1 |
 | En % du total | 25,5 % | 23,4 % | 24,6% | 23,8% | 23,7% | 23,2% | 22,6% | 14,6% | 14,6% | 14,2% | 14,6% |
 | TOTAL | 78,5 | 77,2 | 77,7 | 83 | 86,2 | 89,4 | 94,9 | 98,4 | 97,4 | 108,7 | 117 |
-<!-- /tableau -->
 
-Source : calculs de la commission des finances, d’après les réponses de la DGFiP au questionnaire des rapporteurs.
+- **Source** : calculs de la commission des finances, d’après les réponses de la DGFiP au questionnaire des rapporteurs.
+<!-- /tableau -->
 
 \3.  Des niveaux de prélèvements plus élevés que la moyenne de nos partenaires
 
@@ -1430,8 +1435,9 @@ i.  Des résultats du contrôle fiscal en progression depuis 2019
 
 Les résultats du contrôle fiscal en matière de fiscalité patrimoniale sont en forte progression depuis 2019.
 
-<!-- tableau id=p060-t202 pages=60 unite="(en millions d’euros)" -->
-MONTANTS DES DROITS ET PÉNALITÉS RAPPELÉS (HORS STDR (1) ) ENTRE 2019 ET 2022
+<!-- tableau id=p060-t202 pages=60 -->
+- **Titre** : MONTANTS DES DROITS ET PÉNALITÉS RAPPELÉS (HORS STDR (1) ) ENTRE 2019 ET 2022
+- **Unité** : (en millions d’euros)
 
 |  | 2019 | 2020 | 2021 | 2022 | Évolution 2021-2022 | Évolution 2019-2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1443,12 +1449,13 @@ MONTANTS DES DROITS ET PÉNALITÉS RAPPELÉS (HORS STDR (1) ) ENTRE 2019 ET 2022
 | Total droits | 1 652 | 1 792 | 2 771 | 3 062 | 10 % | 85 % |
 | Total pénalités | 159 | 115 | 167 | 119 | – 29 % | – 25 % |
 | Total droits + pénalités | 1 811 | 1 907 | 2 938 | 3 181 | 8 % | 76 % |
+
+- **Source** : éléments transmis aux rapporteurs par la DGFiP.
 <!-- /tableau -->
 
-Source : éléments transmis aux rapporteurs par la DGFiP.
-
-<!-- tableau id=p060-t408 pages=60 unite="(en millions d’euros)" -->
-ENCAISSEMENTS SUR DROITS ET PÉNALITÉS, HORS STDR
+<!-- tableau id=p060-t408 pages=60 -->
+- **Titre** : ENCAISSEMENTS SUR DROITS ET PÉNALITÉS, HORS STDR
+- **Unité** : (en millions d’euros)
 
 |  | 2019 | 2020 | 2021 | 2022 | Évolution 2021-2022 | Évolution 2019-2022 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1457,9 +1464,9 @@ ENCAISSEMENTS SUR DROITS ET PÉNALITÉS, HORS STDR
 | Déclarations d’ISF déposées après relance | 84 | 83 | 73 | 43 | – 41 % | – 49 % |
 | Déclarations de succession déposées après relance | 745 | 1 137 | 1 536 | 1 884 | 23 % | 153 % |
 | TOTAL | 2 547 | 2 834 | 4 606 | 3 862 | – 16 % | 52 % |
-<!-- /tableau -->
 
-Source : DGFiP.
+- **Source** : DGFiP.
+<!-- /tableau -->
 
 La forte progression des encaissements des droits relatifs à la fiscalité patrimoniale depuis 2019 (+ 52 %) est notamment liée à la hausse des droits issus des déclarations de successions déposées après relance ou mise en demeure (1,9 milliard d’euros en 2022 contre 0,7 milliard d’euros en 2019). Cette évolution est la conséquence de plusieurs facteurs. D’une part, le report de l’enregistrement des affaires entre 2019 et 2020 explique pour partie la hausse des encaissements liés aux droits d’enregistrements et à l’impôt de solidarité sur la fortune en 2021 (+ 1,3 milliard entre 2020 et 2021). D’autre part, la surmortalité causée par la crise sanitaire a engendré un très fort rebond des encaissements en 2021, qui se prolonge en 2022. En effet, le nombre de déclarations de successions déposées suite à relance ou mise en demeure a augmenté de 21 % entre 2020 (20 115 déclarations) et 2021 (24 422 déclarations). En 2022, les encaissements issus des droits des déclarations de successions après relance continuent de croître (1,8 milliard d’euros contre 1,5 milliard d’euros en 2021), associés à un plus grand
 
@@ -1667,7 +1674,7 @@ Enfin l’ISF pouvait être minoré par deux réductions d’impôt à vocation 
 - Comme le montre le tableau suivant, il résulte de cette instabilité législative une forte variation du nombre de redevables et du rendement de l’ISF entre 2007 et 2017.
 
 <!-- tableau id=p069-t315 pages=69 -->
-PRINCIPALES ÉVOLUTIONS BUDGÉTAIRES DE L’ISF
+- **Titre** : PRINCIPALES ÉVOLUTIONS BUDGÉTAIRES DE L’ISF
 
 | Caractéristiques | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1677,9 +1684,9 @@ PRINCIPALES ÉVOLUTIONS BUDGÉTAIRES DE L’ISF
 | Produit d’ISF après plafonnement (en milliards d’euros) | 4,03 | 3,81 | 3,26 | 3,61 | 3,87 | 1,7 | 3,63 | 3,80 | 3,89 | 4,04 | 4,23 |
 | Contribution exceptionnelle | – | – | – | – | – | 2,26 | – | – | – | – | – |
 | Produit d’ISF après bouclier fiscal | – | – | 3,11 | 3,39 | 3,5 | 4,05 | 3,45 | 3,77 | 3,88 | 4,04 | nc |
-<!-- /tableau -->
 
-Source : DGFiP, et rapport d’information n° 1172 sur l’application des mesures fiscales présenté par le rapporteur général Joël Giraud, le 18 juillet 2018.
+- **Source** : DGFiP, et rapport d’information n° 1172 sur l’application des mesures fiscales présenté par le rapporteur général Joël Giraud, le 18 juillet 2018.
+<!-- /tableau -->
 
 - Malgré ces variations fortes, il convient de relever que, comme l’a souligné une mission d’information du Sénat en 2019, « le poids de l’ISF dans la richesse nationale a doublé depuis la mise en place de l’impôt sur les grandes fortunes » (3). Le rapporteur Nicolas Sansu rappelle néanmoins qu’il ne représente que 0,4 % de l’actif imposable
 
@@ -1857,8 +1864,9 @@ Si, concernant les dividendes, l’assujettissement au barème consistait à ré
 <!-- p. 77 -->
 <!-- entete-page: — 77 — -->
 
-<!-- tableau id=p077-t090 pages=77 unite="(en %)" -->
-ÉVOLUTION DES TAUX DES PRÉLÈVEMENTS APPLICABLES AUX DIVIDENDES
+<!-- tableau id=p077-t090 pages=77 -->
+- **Titre** : ÉVOLUTION DES TAUX DES PRÉLÈVEMENTS APPLICABLES AUX DIVIDENDES
+- **Unité** : (en %)
 
 | Année › 1966-2007 | PFL › Barème de l’IR + PS | Prélèvements sociaux (PS) › Barème de l’IR + PS | dont CSG › Barème de l’IR + PS | total PFL+PS › Barème de l’IR + PS |
 | --- | --- | --- | --- | --- |
@@ -1869,9 +1877,9 @@ Si, concernant les dividendes, l’assujettissement au barème consistait à ré
 | 1er janvier 2012 | 21 | 13,5 | 8,2 | 34,5 |
 | 1er juillet 2012 | 21 | 15,5 | 8,2 | 36,5 |
 | Du 1er janvier 2013 au 31 décembre 2017 | Barème de l’IR (PFO de 21 %) + PS |  |  |  |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 - L’imposition des produits de placement à revenu fixe avant 2018
 
@@ -1881,8 +1889,9 @@ Toutefois, depuis la loi de finances pour 1966 (2), le contribuable pouvait opte
 
 Le tableau suivant présente l’évolution de la fiscalité appliquée, compte tenu des évolutions apportées au taux de ce PFL ainsi qu’aux prélèvements sociaux.
 
-<!-- tableau id=p077-t464 pages=77 unite="(en %)" -->
-ÉVOLUTION DES TAUX DES PRÉLÈVEMENTS APPLICABLES AUX INTÉRÊTS D’OBLIGATIONS
+<!-- tableau id=p077-t464 pages=77 -->
+- **Titre** : ÉVOLUTION DES TAUX DES PRÉLÈVEMENTS APPLICABLES AUX INTÉRÊTS D’OBLIGATIONS
+- **Unité** : (en %)
 
 | Année | PFL | Prélèvements sociaux (PS) | dont CSG | total PFL+PS |
 | --- | --- | --- | --- | --- |
@@ -1904,9 +1913,9 @@ Le tableau suivant présente l’évolution de la fiscalité appliquée, compte 
 | 1er janvier 2012 | 24 | 13,5 | 8,2 | 37,5 |
 | 1er juillet 2012 | 24 | 15,5 | 8,2 | 39,5 |
 | Du 1er janvier 2013 au 31 décembre 2017 | Barème de l’IR (PFO de 24 %) + PS |  |  |  |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 (1) Ces revenus comprennent également les créances, les dépôts, les cautionnements et comptes courants, les bons de caisse et les bons de capitalisation. (2) Loi n° 65-997 du 29 novembre 1965 portant loi de finances pour 1966.
 
@@ -1950,16 +1959,16 @@ Le tableau suivant présente l’évolution de ce taux, qui atteignait 19 % au d
 créé un abattement renforcé spécifiquement applicable aux créateurs d’entreprises, réservé aux cessions de titres de sociétés soumises à l’IS existant depuis moins de 10 ans et relevant de la catégorie des PME.
 
 <!-- tableau id=p080-t154 pages=80 -->
-LES ABATTEMENTS POUR DURÉE DE DÉTENTION DE LA LOI DE FINANCES POUR 2014
+- **Titre** : LES ABATTEMENTS POUR DURÉE DE DÉTENTION DE LA LOI DE FINANCES POUR 2014
 
 | Cas général › Durée de détention | Cas général › Abattement | Création d’entreprises › Durée de détention | Création d’entreprises › Abattement |
 | --- | --- | --- | --- |
 | 2 ans à moins de 8 ans | 50 % | 1 an à moins de 4 ans | 50 % |
 | › Plus de 8 ans | 65 % | 4 ans à moins de 8 ans | 65 % |
 | › – | – | Plus de 8 ans | 85 % |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 En outre, la même loi de finances pour 2014 introduisait un abattement fixe de 500 000 euros pour les dirigeants de PME partant en retraite (1).
 
@@ -2046,8 +2055,9 @@ Hubert Finances du 26 septembre 2014, affaire « Gaillochet » et n° 408867 du 
 
 Comme le montre le tableau suivant, entre 2018 et 2021, les montants d’IR établis, sur les avis d’imposition, par application du barème progressif, se sont élevés en moyenne à 675 millions d’euros par an, contre 5,3 milliards d’euros pour les montants d’IR résultant de l’application du PFU.
 
-<!-- tableau id=p083-t183 pages=83 unite="(en milliards d’euros)" -->
-RÉPARTITION DES RENDEMENTS D’IR AU TITRE DES REVENUS MOBILIERS
+<!-- tableau id=p083-t183 pages=83 -->
+- **Titre** : RÉPARTITION DES RENDEMENTS D’IR AU TITRE DES REVENUS MOBILIERS
+- **Unité** : (en milliards d’euros)
 
 | Année de revenus | + | Rendement de l’IR |
 | --- | --- | --- |
@@ -2063,9 +2073,9 @@ RÉPARTITION DES RENDEMENTS D’IR AU TITRE DES REVENUS MOBILIERS
 | TOTAL 2018-2021 | Barème | 2,7 |
 |  | PFU | 5,3 |
 | › Moyenne annuelle | Barème | 0,675 |
-<!-- /tableau -->
 
-Source : Calculs de la commission des finances d’après les réponses de la DGFiP au questionnaire des rapporteurs.
+- **Source** : Calculs de la commission des finances d’après les réponses de la DGFiP au questionnaire des rapporteurs.
+<!-- /tableau -->
 
 - L’article 200 A du CGI prévoit que cette option d’imposition globale au barème est expresse et irrévocable : après l’expiration de la date limite de déclaration, le contribuable qui l’a exercée ne peut plus y renoncer.
 
@@ -2123,17 +2133,18 @@ iv.  La hausse du rendement provient d’effets d’assiette illustrant la sensi
 
 RENDEMENT BUDGÉTAIRE À L’IR DE L’IMPÔT SUR LES REVENUS DES CAPITAUX
 
-<!-- tableau id=p085-t671 pages=85 unite="(en millions d’euros)" -->
-MOBILIERS DES PARTICULIERS
+<!-- tableau id=p085-t671 pages=85 -->
+- **Titre** : MOBILIERS DES PARTICULIERS
+- **Unité** : (en millions d’euros)
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Revenus de capitaux mobiliers | 4 721 | 5 482 | 3 276 | 3 325 | 3 272 | 3 207 | 3 136 | 3 780 | 3 877 | 3 748 | 5 120 |
 | Plus-values mobilières | 1 467 | 1 592 | 964 | 1 343 | 1 782 | 1 752 | 1 982 | 2 212 | 2 094 | 1 798 | 3 071 |
 | TOTAL | 6 188 | 7 074 | 4 240 | 4 668 | 5 054 | 4 959 | 5 118 | 5 992 | 5 971 | 5 546 | 8 191 |
-<!-- /tableau -->
 
-Source : commission des finances, d’après les réponses de la DGFiP au questionnaire des rapporteurs.
+- **Source** : commission des finances, d’après les réponses de la DGFiP au questionnaire des rapporteurs.
+<!-- /tableau -->
 
 <!-- p. 86 -->
 <!-- entete-page: — 86 — -->
@@ -2224,7 +2235,7 @@ Source : commission des comptes de la sécurité sociale. Les comptes de la séc
 - Selon une estimation établie par la Cour des comptes, en matière d’épargne, les différents régimes fiscaux préférentiels occasionnent une dépense fiscale d’environ 2,7 milliards d’euros, détaillée dans le tableau suivant.
 
 <!-- tableau id=p089-t272 pages=89 -->
-LES PRINCIPALES DÉPENSES FISCALES EN MATIÈRE D’ÉPARGNE FINANCIÈRE EN 2021
+- **Titre** : LES PRINCIPALES DÉPENSES FISCALES EN MATIÈRE D’ÉPARGNE FINANCIÈRE EN 2021
 
 |  | Montants des dépenses fiscales en millions d’euros | Estimations du nombre de ménages concernés | Montants des dépenses fiscales par ménages (en euros) |
 | --- | --- | --- | --- |
@@ -2242,9 +2253,9 @@ LES PRINCIPALES DÉPENSES FISCALES EN MATIÈRE D’ÉPARGNE FINANCIÈRE EN 2021
 | Réduction d’impôt pour la souscription de parts de fonds d’investissement de proximité (FIP) investis dans les entreprises corses | 8 | 8 408 | 951 |
 | Réduction d’impôt pour de la souscription de parts de fonds d’investissement de proximité outre-mer (FIPOM) | 4 | 3 740 | 1 070 |
 | TOTAL | 2 678 |  |  |
-<!-- /tableau -->
 
-Source : Commission des finances, d’après, Cour des comptes, Observations définitives S 2022-1310, L’épargne réglementée (2016-2021) p. 62.
+- **Source** : Commission des finances, d’après, Cour des comptes, Observations définitives S 2022-1310, L’épargne réglementée (2016-2021) p. 62.
+<!-- /tableau -->
 
 - La réforme du PFU a contribué à s’approcher de l’objectif de normalisation de la fiscalité de l’épargne, en permettant de revoir le périmètre de certains avantages.
 
@@ -2319,7 +2330,7 @@ L’accumulation, par couches successives, des régimes d’imposition distincts
 IMPOSITION DES GAINS ISSUS DE CONTRATS D’ASSURANCE VIE
 
 <!-- tableau id=p093-t101 pages=93 -->
-DANS LE CADRE DE RACHAT OU DE DÉNOUEMENT
+- **Titre** : DANS LE CADRE DE RACHAT OU DE DÉNOUEMENT
 
 | Date de souscription | Date de versement des primes | Durée de détention du contrat lors du rachat | Taux de PFL (sauf si barème progressif de l’impôt sur le revenu) ou PFU | Prélève-ments sociaux | Taux effectif d’imposition |
 | --- | --- | --- | --- | --- | --- |
@@ -2336,7 +2347,7 @@ DANS LE CADRE DE RACHAT OU DE DÉNOUEMENT
 | ›››› |  | Après 8 ans | 7,5 % si l’encours total est inférieur à 150 000 euros |  | 24,7 % |
 | ›››› |  |  | 12,8 % (PFU) au prorata de l’encours supérieur à 150 000 euros |  | 30 % |
 
-* ou après six ans dans le cas des contrats souscrits entre le 1er janvier 1983 et le 31 décembre 1989. ** Pour les contrats souscrits avant le 1er janvier 1990, le taux est de 45 % lorsque la durée de détention est inférieure à deux ans, et de 25 % lorsqu’elle est comprise entre deux et quatre ans.
+- **Note** : * ou après six ans dans le cas des contrats souscrits entre le 1er janvier 1983 et le 31 décembre 1989. ** Pour les contrats souscrits avant le 1er janvier 1990, le taux est de 45 % lorsque la durée de détention est inférieure à deux ans, et de 25 % lorsqu’elle est comprise entre deux et quatre ans.
 <!-- /tableau -->
 
 - Enfin, des régimes d’exonération demeurent applicables :
@@ -2412,8 +2423,9 @@ Il s’agit d’un élément important de la réforme, qui permet d’orienter c
 
 Cependant, la progression du PER est due à près de 80 % à des transferts en provenance d’autres produits d’épargne-retraite plus anciens,
 
-<!-- tableau id=p096-t387 pages=96 unite="(montants en millions d’euros)" -->
-MONTANTS DES PROVISIONS MATHÉMATIQUES ASSOCIÉES À L’ÉPARGNE RETRAITE
+<!-- tableau id=p096-t387 pages=96 -->
+- **Titre** : MONTANTS DES PROVISIONS MATHÉMATIQUES ASSOCIÉES À L’ÉPARGNE RETRAITE
+- **Unité** : (montants en millions d’euros)
 
 |  | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- |
@@ -2422,9 +2434,9 @@ MONTANTS DES PROVISIONS MATHÉMATIQUES ASSOCIÉES À L’ÉPARGNE RETRAITE
 | › PER d’entreprise collectif | 0 | 3 183 | 6 643 | 16 298 |
 | › PER d’entreprise obligatoire | 0 | 44 | 4 036 | 7 671 |
 | Autres produits d’épargne retraite | 229 280 | 236 375 | 217 068 | 206 059 |
-<!-- /tableau -->
 
-Source : Réponse de la Banque de France au questionnaire des rapporteurs.
+- **Source** : Réponse de la Banque de France au questionnaire des rapporteurs.
+<!-- /tableau -->
 
 Néanmoins, les flux nets d’épargne retraite augmentent depuis 2018, avec 9 milliards d’euros en 2020 et 12 milliards d’euros en 2021, qui sont les deux meilleures années depuis 2005.
 
@@ -2544,9 +2556,9 @@ TAUX MARGINAL D’IMPOSITION DES DIVIDENDES DES PARTICULIERS
 |  |  | 30% | 30% | 30% | 30% |  |  |  |  |  |
 |  |  |  |  |  |  | 26% | 26% | 23% |  |  |
 |  |  |  |  |  |  |  |  |  | 21% | 20% |
-<!-- /tableau -->
 
-Remarque : Les Pays-Bas appliquent un taux de 25 % lorsque le niveau de participations dépasse 5 %. Source : commission des finances, d’après les réponses de l’AFEP au questionnaire des rapporteurs.
+- **Note** : Les Pays-Bas appliquent un taux de 25 % lorsque le niveau de participations dépasse 5 %. Source : commission des finances, d’après les réponses de l’AFEP au questionnaire des rapporteurs.
+<!-- /tableau -->
 
 (1) France Stratégie, Comité d’évaluation des réformes de la fiscalité du capital. Troisième rapport Avis du comité, octobre 2021 p. 10. (2) Article 233 sexies du CGI.
 
@@ -2564,9 +2576,9 @@ TAUX MARGINAL D’IMPOSITION DES PLUS-VALUES MOBILIÈRES DES PARTICULIERS
 |  | 34% | 30% | 30% | 26% | 26% |  |  |  |  |  |  |
 |  |  |  |  |  |  | 23% | 20% | 20% |  |  |  |
 |  |  |  |  |  |  |  |  |  | 0% | 0% | 0% |
-<!-- /tableau -->
 
-Source : commission des finances, d’après les réponses de l’AFEP au questionnaire des rapporteurs.
+- **Source** : commission des finances, d’après les réponses de l’AFEP au questionnaire des rapporteurs.
+<!-- /tableau -->
 
 - Cette « normalisation » relative de la fiscalité de revenus financiers concentrés, de fait, sur une population d’entrepreneurs, a été concomitante d’une modification rapide de tendance des principaux indicateurs d’exil fiscal, sur le périmètre, proche, des contribuables assujettis à l’ISF ou qui l’auraient été en cas de maintien de cet impôt.
 
@@ -2731,8 +2743,9 @@ Si ces enjeux, qui recouvrent ceux de la fiscalité des entreprises et du droit 
 
 D’après les comptes nationaux de l’INSEE, les sociétés non financières ont distribué, en 2021, 230,2 milliards d’euros de dividendes, comme le montre le tableau suivant.
 
-<!-- tableau id=p108-t418 pages=108 unite="(montants en milliards d’euros)" -->
-EMPLOIS DES COMPTES DES SOCIÉTÉS NON FINANCIÈRES
+<!-- tableau id=p108-t418 pages=108 -->
+- **Titre** : EMPLOIS DES COMPTES DES SOCIÉTÉS NON FINANCIÈRES
+- **Unité** : (montants en milliards d’euros)
 
 | Entreprises | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2745,8 +2758,9 @@ La catégorie « intérêts » comprend les paiements liés aux emprunts et aux 
 
 Cependant, les comptes des ménages ne font apparaître, en ressources, que 44,6 milliards d’euros de dividendes, comme le montre le tableau suivant.
 
-<!-- tableau id=p108-t607 pages=108 unite="(montants en milliards d’euros)" -->
-RESSOURCES DES COMPTES DES MÉNAGES
+<!-- tableau id=p108-t607 pages=108 -->
+- **Titre** : RESSOURCES DES COMPTES DES MÉNAGES
+- **Unité** : (montants en milliards d’euros)
 
 | Ménages | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2869,7 +2883,7 @@ La part du revenu économique non prise en compte par le RFR ne serait donc, en 
 <!-- entete-page: — 113 — -->
 
 <!-- tableau id=p113-t090 pages=113 -->
-DISTRIBUTION DES REVENUS EN 2016
+- **Titre** : DISTRIBUTION DES REVENUS EN 2016
 
 | Fractile | Nombre de foyers fiscaux au-delà | Moyenne du RFR | Moyenne du revenu économique | Revenu économique hors RFR | Part du revenu économique hors RFR |
 | --- | --- | --- | --- | --- | --- |
@@ -2882,9 +2896,9 @@ DISTRIBUTION DES REVENUS EN 2016
 | P99,99 | 3 780 | 3 401 000 € | 23 530 000 € | 20 129 000 € | 85,5 % |
 | P99,999 | 378 | 12 320 000 € | 171 822 000 € | 159 502 000 € | 92,8 % |
 | P99,9998 | 75 | 35 890 000 € | 1 076 710 000 € | 1 040 820 000 € | 96,7 % |
-<!-- /tableau -->
 
-Source : IPP et, concernant les niveaux de revenu économique hors RFR, calculs de la commission des finances.
+- **Source** : IPP et, concernant les niveaux de revenu économique hors RFR, calculs de la commission des finances.
+<!-- /tableau -->
 
 Cependant, la part du revenu économique non prise en compte dans le RFR croît de façon considérable dans le haut de la distribution des revenus : elle atteint 54 % en moyenne pour le centile supérieur et 85 % pour les 0,01 % les plus riches.
 
@@ -3145,7 +3159,7 @@ L’ensemble de ces dispositions a représenté une diminution du rendement annu
 respectivement de 35 à 40 % et de 40 à 45 % et aboutissant au barème présenté ci-après, demeuré inchangé depuis lors :
 
 <!-- tableau id=p125-t139 pages=125 -->
-BARÈME DES DMTG EN LIGNE DIRECTE (1)
+- **Titre** : BARÈME DES DMTG EN LIGNE DIRECTE (1)
 
 | Fraction de part nette taxable | Tarif applicable (en %) |
 | --- | --- |
@@ -3156,9 +3170,9 @@ BARÈME DES DMTG EN LIGNE DIRECTE (1)
 | › Comprise entre 552 324 et 902 838 euros | 30 % |
 | › Comprise entre 902 838 et 1 805 677 euros | 40 % |
 | › Au-delà de 1 805 677 euros | 45 % |
-<!-- /tableau -->
 
-Source : Commission des finances. Les montants résultent de leur indexation comme les seuils du barème de l’IR jusqu’en 2012 et sont fixes depuis lors.
+- **Source** : Commission des finances. Les montants résultent de leur indexation comme les seuils du barème de l’IR jusqu’en 2012 et sont fixes depuis lors.
+<!-- /tableau -->
 
 - du passage de six à dix ans du délai de rappel des donations antérieures, revenant sur un raccourcissement de la durée de la période de rappel opéré par la loi de finances pour 2006 (2) ;
 
@@ -3180,15 +3194,15 @@ En conséquence, depuis lors, en l’absence de décision spécifique chaque ann
 ÉVOLUTION DES ABATTEMENTS EN LIGNE DIRECTE ET DE LA DURÉE
 
 <!-- tableau id=p126-t224 pages=126 -->
-DE RAPPORT FISCAL
+- **Titre** : DE RAPPORT FISCAL
 
 |  | Loi TEPA du 22/08/2007 | Loi de finances rectificative 31/07/2011 | Loi de finances rectificative 16/08/2012 |
 | --- | --- | --- | --- |
 | Abattement en ligne directe | 150 000 € | 159 325 € | 100 000 € |
 | › Durée de rappel fiscal des donations antérieures | 6 ans | 10 ans | 15 ans |
-<!-- /tableau -->
 
-Source : Commission des finances.
+- **Source** : Commission des finances.
+<!-- /tableau -->
 
 Les personnes handicapées ont droit par ailleurs à un abattement spécifique de 159 325 euros (1). Il bénéficie à chaque héritier, donataire ou légataire incapable de travailler dans des conditions normales de rentabilité en raison d’une infirmité physique ou morale, congénitale ou acquise. Cet abattement s’ajoute, le cas échéant, à ceux dont les handicapés peuvent bénéficier à titre personnel, notamment en tant que descendant.
 
@@ -3210,7 +3224,7 @@ En conséquence de la loi TEPA, sous l’effet des nouveaux cas d’exonération
 Les rectifications apportées en 2011 et en 2012 ont conduit, depuis lors, à une hausse continue de la part des déclarations de succession donnant lieu à paiement de droits, passée de 15 à 22 % entre 2012 et 2014 et qui a continué de croître à la faveur de la stabilité du cadre fiscal, atteignant, 36 % en 2021, comme le détaille le tableau suivant.
 
 <!-- tableau id=p127-t528 pages=127 -->
-PARTS DES SUCCESSIONS PAYANTES ET NON PAYANTES DE 2017 À 2021
+- **Titre** : PARTS DES SUCCESSIONS PAYANTES ET NON PAYANTES DE 2017 À 2021
 
 |  | Nombre de déclarations principales de succession déposées | Déclarations sans paiement de droits | Déclarations sans paiement de droits | Déclarations avec paiement de droits | Déclarations avec paiement de droits |
 | --- | --- | --- | --- | --- | --- |
@@ -3219,9 +3233,9 @@ PARTS DES SUCCESSIONS PAYANTES ET NON PAYANTES DE 2017 À 2021
 | 2019 | 351 754 | 237 907 | 68 % | 113 847 | 32 % |
 | 2020 | 330 628 | 222 236 | 67 % | 108 392 | 33 % |
 | 2021 | 374 034 | 240 309 | 64 % | 133 725 | 36 % |
-<!-- /tableau -->
 
-Source : Réponses de la DGFiP aux questionnaires des rapporteurs, extraction des bases Moorea et Fidji.
+- **Source** : Réponses de la DGFiP aux questionnaires des rapporteurs, extraction des bases Moorea et Fidji.
+<!-- /tableau -->
 
 Il en résulte également une hausse des montants des droits versés. Comme le montre le tableau suivant, entre 2017 et 2021, le montant moyen des droits versés au titre des successions donnant lieu à paiement de droits est passé de 89 463 euros à 110 727 euros, en hausse de 21 264 euros (+ 23,8 %).
 
@@ -3229,7 +3243,7 @@ Il en résulte également une hausse des montants des droits versés. Comme le m
 <!-- entete-page: — 128 — -->
 
 <!-- tableau id=p128-t090 pages=128 -->
-ÉVOLUTION DES MONTANTS DE DROITS VERSÉS
+- **Titre** : ÉVOLUTION DES MONTANTS DE DROITS VERSÉS
 
 |  | Montant total de droits versés (en M€) | Nombre de déclarations principales de succession déposées | Montant moyen, en euros, des droits versés au titre de l’ensemble des successions | Nombre de déclarations principales de succession payantes déposées | Montant moyen, en euros, des droits versés au titre des successions payantes |
 | --- | --- | --- | --- | --- | --- |
@@ -3238,9 +3252,9 @@ Il en résulte également une hausse des montants des droits versés. Comme le m
 | 2019 | 12 314 | 351 754 | 35 007 | 113 847 | 108 162 |
 | 2020 | 12 620 | 330 628 | 38 170 | 108 392 | 116 429 |
 | 2021 | 14 807 | 374 034 | 39 587 | 133 725 | 110 727 |
-<!-- /tableau -->
 
-Source : Réponses de la DGFiP au questionnaire des rapporteurs.
+- **Source** : Réponses de la DGFiP au questionnaire des rapporteurs.
+<!-- /tableau -->
 
 - En conséquence, les recettes des DMTG progressent de façon continue depuis 15 ans ; elles sont passées de 8,2 milliards d’euros en 2006 à 18,6 milliards d’euros en 2022, en hausse de + 10,4 milliards d’euros (+ 127 %).
 
@@ -3395,7 +3409,7 @@ Les donations avec réserve d’usufruit permettent ainsi au donateur de s’ass
 Lorsque l’usufruit est viager, le barème appliqué, codifié au I de l’article 669 du CGI et reproduit ci-après, est construit pour refléter, de façon assez grossière, l’espérance de vie de l’usufruitier.
 
 <!-- tableau id=p132-t556 pages=132 -->
-BARÈME FISCAL DE L’USUFRUIT ET DE LA NUE-PROPRIÉTÉ
+- **Titre** : BARÈME FISCAL DE L’USUFRUIT ET DE LA NUE-PROPRIÉTÉ
 
 | Âge de l’usufruitier | Valeur de l’usufruit | Valeur de la nue-propriété |
 | --- | --- | --- |
@@ -3409,9 +3423,9 @@ BARÈME FISCAL DE L’USUFRUIT ET DE LA NUE-PROPRIÉTÉ
 | ›› 81 ans révolus | 30 % | 70 % |
 | ›› 91 ans révolus | 20 % | 80 % |
 | › Plus de 91 ans révolus | 10 % | 90 % |
-<!-- /tableau -->
 
-Source : Article 669, I du CGI.
+- **Source** : Article 669, I du CGI.
+<!-- /tableau -->
 
 Les usufruits peuvent également être constitués pour une durée fixe ; le II de l’article 669 du CGI estime dans ce cas l’usufruit à 23 % de la valeur de la propriété entière pour chaque période de dix ans, sans fraction et sans égard à l’âge de l’usufruitier.
 
@@ -3626,7 +3640,7 @@ Les écarts d’imposition appliquée sont en effet significatifs, comme le mont
 COMPARAISON DES ABATTEMENTS ET TARIFS APPLICABLES SELON LE LIEN
 
 <!-- tableau id=p142-t101 pages=142 -->
-DE PARENTÉ ENTRE DONATION ET SUCCESSION EN FRANCE
+- **Titre** : DE PARENTÉ ENTRE DONATION ET SUCCESSION EN FRANCE
 
 | Lien de parenté |  |  | Abattement donation |  | Abattement succession | Barème des droits | Barème des droits |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3645,7 +3659,7 @@ DE PARENTÉ ENTRE DONATION ET SUCCESSION EN FRANCE
 | ›› | Autres transmissions jusqu’au quatrième degré inclus | 1 594 € |  | 1 594 € |  | 55 % |  |
 | › | Entre parents au-delà du quatrième degré et entre personnes non parentes | 1 594 € |  | 1 594 € |  | 60 % |  |
 
-* applicable aux seuls dons d’argent si le donateur a moins de 80 ans et le bénéficiaire plus de 18 ans. Source : Commission des finances, d’après le CGI.
+- **Note** : * applicable aux seuls dons d’argent si le donateur a moins de 80 ans et le bénéficiaire plus de 18 ans. Source : Commission des finances, d’après le CGI.
 <!-- /tableau -->
 
 On constate que l’abattement de 100 000 euros en ligne directe est d’un montant 62 fois plus élevé que celui dont peut bénéficier un parent éloigné ou un non parent. Au-delà du deuxième degré, le barème prévoit, dès le premier euro, et après application d’abattements modestes, des taux d’imposition de 55 % voire 60 %, alors que la tranche supérieure du barème en ligne directe n’est que de 45 % au-delà de 1,8 million d’euros.
@@ -3656,16 +3670,16 @@ On constate que l’abattement de 100 000 euros en ligne directe est d’un mont
 <!-- entete-page: — 143 — -->
 
 <!-- tableau id=p143-t102 pages=143 -->
-PRINCIPALES CARACTÉRISTIQUES DES ABATTEMENTS ET BARÈMES APPLICABLES AUX SUCCESSIONS ET DONATIONS DANS SIX ÉTATS EUROPÉENS
+- **Titre** : PRINCIPALES CARACTÉRISTIQUES DES ABATTEMENTS ET BARÈMES APPLICABLES AUX SUCCESSIONS ET DONATIONS DANS SIX ÉTATS EUROPÉENS
 
 |  |  | Allemagne |  | Belgique |  | Espagne |  | Italie |  | Pays-Bas |  | Royaume-Uni |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Abattements personnels | Abattement variant selon le degré de parenté (de 500 000 € pour le conjoint, à 20 000 € pour l’héritier le plus éloigné). L’abattement est de 400 000 € pour les enfants. |  | - Région flamande : Conjoint survivant abattement de 50 000 € pour les biens meubles ; Autres : pas d’abattement mais réduction de droits selon degré de parenté. - Abattement de 12 500 € (Wallonie) et de 15 000 € (Bruxelles) pour le conjoint survivant et chaque héritier en ligne directe. |  | Abattements variant selon le degré de parenté avec le défunt (15 957 € pour enfants majeurs et conjoint). Cet abattement peut être majoré sous certaines conditions (ex. enfants mineurs, handicap). |  | Franchise de 1 M € pour le conjoint survivant, ascendants et descendants en ligne directe, de 100 000 € pour les frères et sœurs. |  | Abattement variant de 723 526 € (conjoint) à 2 418 € pour l’ayant droit le plus éloigné. L’abattement est de 22 918 € pour les enfants. Cet abattement peut être majoré sous certaines conditions (ex. handicap). |  | Abattement de 325 000 £ sur la masse successorale globale. |  |
 | › Barèmes | Taux d’imposition variant selon le degré de parenté de 7 % à 50 % (de 7 % à 30 % en ligne directe). |  | Taux d’imposition variant selon le degré de parenté : - Région flamande : de 3 % à 65 % (27 % en ligne directe) ; - Wallonie et Bruxelles : de 3 % à 80 % (30 % en ligne directe). |  | Taux de 7,65 % à 34 %. Majoration de la cotisation par application d’un coefficient variant en fonction du degré de parenté avec le défunt et du patrimoine personnel de l’ayant droit. |  | Taux proportionnel en fonction du degré de parenté avec le défunt : de 4 % (conjoint survivant) à 8 % (autres bénéficiaires). |  | Taux variant de 10 % à 40 % selon le degré de parenté avec le défunt (20 % en ligne directe). |  | Taux proportionnel de 40 % sur l’ensemble de la masse successorale. Depuis avril. 2012 Taux de 36 % (au lieu de 40 %) lorsque plus de 10 % de l’actif successoral net transmis au profit d’une charity. |  |
 | › Indexation annuelle des abattements ou seuils. | Pas d’indexation. Abattements et barème sans changement durant la dernière décennie. |  | Pas d’indexation. |  | Pas d’indexation. Abattements et barème sans changement durant la dernière décennie. |  | Pas d’indexation. Abattements et barème sans changement durant la dernière décennie. |  | Indexation annuelle des abattements et seuils. |  | Pas d’indexation. Abattements et barème sans changement durant la dernière décennie. |  |
-<!-- /tableau -->
 
-Source : Réponses de la DGFiP au questionnaire des rapporteurs.
+- **Source** : Réponses de la DGFiP au questionnaire des rapporteurs.
+<!-- /tableau -->
 
 - Ainsi que l’a souligné le CPO dans son rapport déjà mentionné, l’article 734 du code civil, fixant l’ordre dans lequel les héritiers sont appelés à succéder par différents liens de parenté, ne connaît pas la catégorie des enfants du conjoint alors qu’il mentionne les descendants des frères et sœurs. En conséquence, les transmissions aux enfants du conjoint sont soumises au taux le plus élevé de 60 %, applicable en l’absence de tout lien de parenté.
 
@@ -3811,16 +3825,16 @@ compte et pour au moins 33 % investis dans certains actifs définis (logement so
 Comme le montre le tableau ci-dessus, ce prélèvement ne s’applique qu’aux contrats conclus depuis le 13 octobre 1998 (1) ainsi qu’aux primes versées depuis cette date sur l’ensemble des contrats ouverts antérieurement, ce qui illustre la contrainte que représente, pour faire évoluer la fiscalité des contrats d’épargne, le respect des situations légalement acquises et des effets qui peuvent légitimement en être attendus.
 
 <!-- tableau id=p150-t244 pages=150 -->
-RÉGIME FISCAL DES CONTRATS D’ASSURANCE-VIE AU DÉCÈS DE L’ASSURÉ
+- **Titre** : RÉGIME FISCAL DES CONTRATS D’ASSURANCE-VIE AU DÉCÈS DE L’ASSURÉ
 
 |  | Primes versées | Primes versées |
 | --- | --- | --- |
 | Date de souscription du contrat | Avant le 13 octobre 1998 | À partir du 13 octobre 1998 |
 | › Contrat souscrit avant le 20 novembre 1991 | Pas de taxation | Prélèvement de 20 % jusqu’à 700 000 euros puis 31,25 %, après application de l’abattement de 152 500 euros |
 | ›› Contrat souscrit à partir du 20 novembre 1991 : ▪ Primes versées avant le 70e anniversaire de l’assuré ▪ Primes versées après le 70e anniversaire de l’assuré | Pas de taxation Droits de succession sur la fraction des primes excédant 30 500 euros | Prélèvement de 20 % jusqu’à 700 000 euros puis 31,25 %, après application de l’abattement de 152 500 euros (et éventuellement de l’abattement proportionnel de 20 % pour les contrats « vie génération ») Droits de succession sur la fraction des primes excédant 30 500 euros |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 - Établi par la loi de finances pour 1999, initialement au taux unique de 20 % après abattement de 1 000 000 de francs (correspondant aux 152 500 euros actuels), le prélèvement a été progressivement durci :
 
@@ -3837,15 +3851,16 @@ Source : commission des finances.
 
 PRÉLÈVEMENT SUR LES SOMMES VERSÉES PAR LES ORGANISMES D’ASSURANCES
 
-<!-- tableau id=p151-t115 pages=151 unite="(en millions d’euros)" -->
-ET ASSIMILÉS À RAISON DES CONTRATS D’ASSURANCE EN CAS DE DÉCÈS
+<!-- tableau id=p151-t115 pages=151 -->
+- **Titre** : ET ASSIMILÉS À RAISON DES CONTRATS D’ASSURANCE EN CAS DE DÉCÈS
+- **Unité** : (en millions d’euros)
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 (prévision) | Évolutions 2015-2022 | Évolutions 2015-2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Montants recouvrés | 157,9 | 223,8 | 184,4 | 217,5 | 221,8 | 336,4 | 353,01 | 371,4 | 386,6 | \+ 213,5 | \+ 135 % |
-<!-- /tableau -->
 
-Source : Commission des finances, d’après les documents budgétaires joints aux projets de lois de règlement de 2015 à 2022 et au projet de loi de finances pour 2023.
+- **Source** : Commission des finances, d’après les documents budgétaires joints aux projets de lois de règlement de 2015 à 2022 et au projet de loi de finances pour 2023.
+<!-- /tableau -->
 
 - Les rendements du prélèvement doivent être mis en regard des volumes considérables de transmissions de contrats d’assurance-vie qui, selon les travaux déjà mentionnés du Conseil d’analyse économique, atteignaient 44 milliards d’euros en 2019, soit plus du double du niveau observé en 2006.
 
@@ -4069,7 +4084,7 @@ De fait, l’étude précitée du Conseil d’analyse économique a avancé une 
 Le recours aux pactes Dutreil a en effet connu une montée en puissance initialement progressive, à mesure que les entreprises en ont été mieux informées et que la réglementation a été allégée au fil des adaptations législatives successives. Les données les plus récentes, communiquées aux rapporteurs par la DGFiP, figurant dans les tableaux suivants, montrent une hausse continue ces dernières années, un léger fléchissement en 2020 résultant seulement du contexte de la pandémie de Covid-19.
 
 <!-- tableau id=p160-t454 pages=160 -->
-NOMBRE DE PACTES DUTREIL SIGNÉS PAR AN
+- **Titre** : NOMBRE DE PACTES DUTREIL SIGNÉS PAR AN
 
 |  | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | Total 2015-2020 | % du total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4077,9 +4092,9 @@ NOMBRE DE PACTES DUTREIL SIGNÉS PAR AN
 | Donations-partage | 422 | 476 | 661 | 1 007 | 1 331 | 984 | 4 881 | 48,42 % |
 | Successions | 152 | 171 | 192 | 143 | 145 | 67 | 870 | 8,63 % |
 | Total | 984 | 1 032 | 1 492 | 2 001 | 2 580 | 1 992 | 10 081 | 100 % |
-<!-- /tableau -->
 
-Sources : réponses de la DGFiP au questionnaire des rapporteurs.
+- **Source** : réponses de la DGFiP au questionnaire des rapporteurs.
+<!-- /tableau -->
 
 (1) Sénat, rapport n° 515 de Christine Lavarde sur la proposition de loi n° 343 visant à moderniser la transmission d’entreprise, fait au nom de la commission des finances et déposé le 30 mai 2018, p. 31
 
@@ -4136,16 +4151,16 @@ On constate que les pactes Dutreil sont généralement signés par un petit nomb
 NOMBRE DE DONATAIRES OU HÉRITIERS PAR PACTE, POUR LES PACTES SIGNÉS
 
 <!-- tableau id=p162-t101 pages=162 -->
-ENTRE 2015 ET 2020
+- **Titre** : ENTRE 2015 ET 2020
 
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 1 | 2 | 3 | 4 | plus de 5 et moins de 10 | de 10 à 24 | Total |
 | Nombre de donataires ou héritiers par pacte | 3 327 | 2 616 | 2 097 | 1 068 | 764 | 296 | 10 168 |
 | Part dans l’ensemble | 32,7 % | 25,7 % | 20,6 % | 10,5 % | 7,5 % | 2,9 % |  |
-<!-- /tableau -->
 
-Sources : réponses de la DGFiP au questionnaire des rapporteurs.
+- **Source** : réponses de la DGFiP au questionnaire des rapporteurs.
+<!-- /tableau -->
 
 1
 
@@ -4191,14 +4206,14 @@ Recommandation : Rassembler et diffuser des informations exhaustives sur l’uti
 - Comme le montre le tableau suivant, nos principaux partenaires européens prévoient tous un régime de faveur pour les successions et donations du patrimoine professionnel, avec des taux d’exonération proches du Dutreil, voire plus favorables.
 
 <!-- tableau id=p163-t402 pages=163 -->
-RÉGIMES PRÉFÉRENTIELS APPLICABLES AUX SUCCESSIONS OU DONATIONS D’ENTREPRISES DANS SIX PAYS EUROPÉENS
+- **Titre** : RÉGIMES PRÉFÉRENTIELS APPLICABLES AUX SUCCESSIONS OU DONATIONS D’ENTREPRISES DANS SIX PAYS EUROPÉENS
 
 |  |  | Allemagne |  | Belgique |  | Espagne |  | Italie |  | Pays-Bas |  | Royaume-Uni |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Patrimoine professionnel | Part de l’actif d’exploitation transmise à chaque héritier < 26 M€ : exonération à hauteur de 85 % ou 100 %, sous conditions Part d’une valeur > 26 M€ : exigence de conditions supplémentaires pour l’octroi d’une exonération. |  | - Wallonie : exonération, sous conditions. - Bruxelles et région flamande : : taux réduit d’imposition de 3 % ou 7 % sous conditions. |  | Exonération des exploitations agricoles transmises aux jeunes agriculteurs. Abattement de 95 % sur la valeur de l’entreprise familiale (ou d’une participation) transmise au conjoint survivant ou aux héritiers en ligne directe en contrepartie d’un engagement de conserver l’entreprise ou la participation pendant 10 ans. |  | Exonération des droits de succession si l’héritier (conjoint survivant ou descendant) maintient l’activité de l’entreprise pendant au moins 5 ans. Réduction des droits si transmission d’exploitations agricoles et d’entreprises artisanales (sous conditions). |  | Abattement de 100 % ou 83 % selon la valeur de l’entreprise transmise aux ayants-droits sous condition de poursuite de l’activité pendant 5 ans. |  | Sous certaines conditions, abattement de 100 % ou de 50 % sur la valeur des actifs professionnels. Fractionnement optionnel sur 10 ans du paiement des droits afférents à ces actifs moyennant un intérêt de 5 %. |  |
-<!-- /tableau -->
 
-Source : réponses de la DGFiP au questionnaire des rapporteurs.
+- **Source** : réponses de la DGFiP au questionnaire des rapporteurs.
+<!-- /tableau -->
 
 - Les rapporteurs attirent cependant l’attention sur la législation allemande en la matière, alors que, pour justifier les avantages considérables accordés par le Dutreil dans sa forme actuelle, l’exemple des transmissions d’ETI allemandes a été fréquemment mis en avant lors des auditions de la mission d’information.
 
@@ -4489,7 +4504,7 @@ En 2022, près de 164 000 foyers ont reçu de l’administration fiscale un avis
 <!-- entete-page: — 178 — -->
 
 <!-- tableau id=p178-t090 pages=178 -->
-DONNÉES RELATIVES À L’ISF PUIS L’IFI ENTRE 2012 ET 2022
+- **Titre** : DONNÉES RELATIVES À L’ISF PUIS L’IFI ENTRE 2012 ET 2022
 
 | ISF puis IFI | Nombre de redevables (en milliers) | Patrimoine moyen taxable (en millions d’euros) | Impôt moyen (en milliers d’euros) |
 | --- | --- | --- | --- |
@@ -4504,9 +4519,9 @@ DONNÉES RELATIVES À L’ISF PUIS L’IFI ENTRE 2012 ET 2022
 | 2020 | 143 | 2,42 | 10,9 |
 | 2021 | 153 | 2,44 | 10,9 |
 | 2022 | 164 | 2,47 | 11,2 |
-<!-- /tableau -->
 
-Sources : réponses de la DGFiP adressées aux rapporteurs, à partir des fichiers de l’impôt de solidarité sur la fortune et de l’impôt sur la fortune immobilière de 2012 à 2022.
+- **Source** : réponses de la DGFiP adressées aux rapporteurs, à partir des fichiers de l’impôt de solidarité sur la fortune et de l’impôt sur la fortune immobilière de 2012 à 2022.
+<!-- /tableau -->
 
 # a. Un impôt focalisé sur la richesse immobilière, qui pèse excessivement sur les classes moyennes
 
@@ -4533,15 +4548,16 @@ Frédéric Douet, professeur à l’Université Rouen-Normandie et membre du Con
 
 L’augmentation des prix de l’immobilier aggrave ce phénomène, en faisant entrer dans l’assiette de l’IFI de nouveaux redevables dont le patrimoine s’est fortement apprécié, du fait par exemple de l’augmentation du prix du foncier (cf. supra), sans pour autant que leurs revenus se soient accrus en parallèle.
 
-<!-- tableau id=p179-t631 pages=179 unite="(en milliers)" -->
-ÉVOLUTION DU NOMBRE D’ASSUJETTIS À L’IFI
+<!-- tableau id=p179-t631 pages=179 -->
+- **Titre** : ÉVOLUTION DU NOMBRE D’ASSUJETTIS À L’IFI
+- **Unité** : (en milliers)
 
 | Année | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
 | Nombre d’assujettis à l’IFI | 133 | 139 | 143 | 153 | 164 |
-<!-- /tableau -->
 
-Source : DGFiP, fichiers de l’impôt sur la fortune immobilière de 2018 à 2022.
+- **Source** : DGFiP, fichiers de l’impôt sur la fortune immobilière de 2018 à 2022.
+<!-- /tableau -->
 
 La part de la résidence principale dans le patrimoine immobilier imposable des foyers à l’IFI décroît lorsque celui-ci augmente. Plus un foyer imposé sur sa fortune immobilière a un patrimoine immobilier imposable important, moins sa résidence principale (laquelle bénéficie d’un abattement fiscal de 30 %)
 
@@ -4620,7 +4636,7 @@ Sur le fondement de l’article 13 de la Déclaration des droits de l’Homme et
 Ce dispositif de plafonnement bénéficie cependant très largement aux contribuables les plus aisés. Il entraîne une économie d’IFI de plus de 100 millions d’euros pour les contribuables ayant un patrimoine net imposable supérieur à 10 millions d’euros ; contre une économie de 3 millions d’euros pour ceux dont le patrimoine se situe entre 1,3 et 2,57 millions d’euros.
 
 <!-- tableau id=p183-t345 pages=183 -->
-RÉPARTITION DES BÉNÉFICIAIRES DU MÉCANISME DU PLAFONNEMENT
+- **Titre** : RÉPARTITION DES BÉNÉFICIAIRES DU MÉCANISME DU PLAFONNEMENT
 
 | Patrimoine net imposable | Nombre de bénéficiaires (en milliers) | IFI avant plafonnement (en M€) | IFI après plafonnement (en M€) | Coût (en M€) |
 | --- | --- | --- | --- | --- |
@@ -4629,9 +4645,9 @@ RÉPARTITION DES BÉNÉFICIAIRES DU MÉCANISME DU PLAFONNEMENT
 | Entre 5 M€ et 10 M€ | 0,60 | 38 | 20 | 18 |
 | Supérieur à 10 M€ | 0,57 | 147 | 45 | 103 |
 | Total | 2,32 | 202 | 70 | 131 |
-<!-- /tableau -->
 
-Source : DGFiP, fichiers de l’impôt sur la fortune immobilière 2022.
+- **Source** : DGFiP, fichiers de l’impôt sur la fortune immobilière 2022.
+<!-- /tableau -->
 
 Le rapporteur Nicolas Sansu recommande ainsi de « plafonner le plafonnement » afin de limiter l’évitement de l’impôt par les ultra-riches.
 
@@ -4722,7 +4738,7 @@ En cas de location meublée professionnelle :
 À l’inverse, les loueurs en meublés non professionnels ne peuvent imputer les déficits nés de l’activité de location que sur les revenus de location meublée non professionnelle de la même année et des 10 années suivantes et la cession des biens loués relève du régime des plus-values des particuliers.
 
 <!-- tableau id=p187-t330 pages=187 -->
-RÉGIMES FISCAUX S’APPLIQUANT AUX LOCATIONS NUES ET MEUBLÉES
+- **Titre** : RÉGIMES FISCAUX S’APPLIQUANT AUX LOCATIONS NUES ET MEUBLÉES
 
 |  | Location meublée non professionnelle (Revenus locatifs < 23 000 € OU < 50 % des revenus globaux du foyer) | Location meublée non professionnelle (Revenus locatifs < 23 000 € OU < 50 % des revenus globaux du foyer) | Location meublée professionnelle (Revenus locatifs > 23 000 € ET > 50 % des revenus globaux du foyer) | Location meublée professionnelle (Revenus locatifs > 23 000 € ET > 50 % des revenus globaux du foyer) | Location nue | Location nue |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4732,9 +4748,9 @@ RÉGIMES FISCAUX S’APPLIQUANT AUX LOCATIONS NUES ET MEUBLÉES
 | ››› Déductibilité des intérêts d’emprunt | Non | Oui | Non | Oui | Non | Oui |
 | ›››› Report de déficit | Non | Sur les revenus tirés de la location meublée durant 10 ans | Non | Sans limitation de montant, sur le revenu global, pendant 6 ans | Non | Dans la limite de 10 700 € par an sur les revenus fonciers ou globaux, entre 6 et 10 ans |
 | ›››› Régime d’imposition des plus-values de cession | Régime des plus-values des particuliers (l’amortissement déduit n’est pas réintégré dans le calcul de la plus-value imposable) |  | Régime des plus-values professionnelles |  | Régime des plus-values des particuliers |  |
-<!-- /tableau -->
 
-Source : commission des finances.
+- **Source** : commission des finances.
+<!-- /tableau -->
 
 (1) Le seuil est fixé à 176 200 € pour les revenus de 2022. (2) Application de l’abattement pour durée de détention prévu par l’article 151 septies B du CGI, et de l’exonération des plus-values de cession prévue par l’article 151 septies du CGI lorsque les recettes annuelles sont inférieures ou égales à 90 000 euros. (3) Pour les locations de locaux d’habitation meublés. (4) Pour les locations de chambres d’hôtes et meublés de tourisme classés.
 
@@ -4916,7 +4932,7 @@ Le régime des abattements a été particulièrement instable depuis 20 ans :
 celle applicable aux prélèvements sociaux, selon les modalités présentées dans le tableau suivant.
 
 <!-- tableau id=p196-t139 pages=196 -->
-TAUX D’ABATTEMENTS POUR DURÉE DE DÉTENTION SUR PLUS-VALUES IMMOBILIÈRES
+- **Titre** : TAUX D’ABATTEMENTS POUR DURÉE DE DÉTENTION SUR PLUS-VALUES IMMOBILIÈRES
 
 | Durée de détention | Taux d’abattement par année de détention › Assiette pour l’impôt sur le revenu | Taux d’abattement par année de détention › Assiette pour les prélèvements sociaux |
 | --- | --- | --- |
@@ -4925,9 +4941,9 @@ TAUX D’ABATTEMENTS POUR DURÉE DE DÉTENTION SUR PLUS-VALUES IMMOBILIÈRES
 | ›› 22e année révolue | 4 % | 1,6 % |
 | ››› Au-delà de la 22e année | Exonération | 9 % |
 | › Au-delà de la 30e année |  | Exonération |
-<!-- /tableau -->
 
-Source : Article 150 VC du CGI et 2 du VI de l’article L. 136-7 du code de la sécurité sociale.
+- **Source** : Article 150 VC du CGI et 2 du VI de l’article L. 136-7 du code de la sécurité sociale.
+<!-- /tableau -->
 
 # Il en résulte une exonération complète de la plus-value imposable après 22 ans au titre de l’IR, et après 30 ans au titre des prélèvements sociaux.
 
@@ -5007,16 +5023,16 @@ En matière de biens immobiliers (article 151 septies B), il est appliqué un ab
 - Le rendement total de cette fiscalité s’élève en moyenne à 2,7 milliards d’euros par an, depuis 10 ans, tout en présentant des écarts importants selon les années (3,4 milliards d’euros en 2022), en fonction des volumes de cessions, des prix de l’immobilier mais également des abattements dont les effets sont parfois difficiles à déterminer, malgré la stabilité des paramètres appliqués depuis 2014.
 
 <!-- tableau id=p199-t556 pages=199 -->
-RENDEMENT DE LA FISCALITÉ SUR LES PLUS-VALUES IMMOBILIÈRES
+- **Titre** : RENDEMENT DE LA FISCALITÉ SUR LES PLUS-VALUES IMMOBILIÈRES
 
 |  | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôt sur le revenu | 1 835 | 1 519 | 1 020 | 885 | 903 | 1 034 | 1 091 | 1 080 | 995 | 1 347 | 1 595 |
 | Prélèvements sociaux | 1 207 | 1 154 | 1 402 | 1 452 | 1 557 | 1 859 | 2 077 | 1 423 | 1 249 | 1 627 | 1 836 |
 | Total | 3 042 | 2 673 | 2 422 | 2 337 | 2 460 | 2 893 | 3 168 | 2 503 | 2 244 | 2 974 | 3 431 |
-<!-- /tableau -->
 
-Source : commission des finances, d’après les réponses de la DGFiP au questionnaire des rapporteurs.
+- **Source** : commission des finances, d’après les réponses de la DGFiP au questionnaire des rapporteurs.
+<!-- /tableau -->
 
 - Dans son rapport précité, le Conseil des prélèvements obligatoires avait estimé le coût budgétaire des abattements pour durée de détention à 3,6 milliards d’euros, dont 1,85 milliard d’euros au titre des prélèvements sociaux et 1,74 milliard d’euros au titre de l’IR.
 
@@ -5325,7 +5341,7 @@ Exemple de taxe additionnelle à la taxe de publicité foncière
 Les communes bénéficient d’une taxe additionnelle aux DMTO de 1,2 %. Les communes de plus de 5 000 habitants en bénéficient directement ; pour les communes de moins de 5 000 habitants, la somme est répartie entre elles par un fonds départemental de péréquation.
 
 <!-- tableau id=p214-t193 pages=214 -->
-Évolution du rendement des DMTO (et de la taxe additionnelle) depuis 10 ans
+- **Titre** : Évolution du rendement des DMTO (et de la taxe additionnelle) depuis 10 ans
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5334,7 +5350,7 @@ Les communes bénéficient d’une taxe additionnelle aux DMTO de 1,2 %. Les com
 | dont droits au profit de l'Etat 0,7 0,7 0,6 0,6 0,7 évolution 0% -14% 0% 17% | 0,6 -14% | 0,9 50% | 0,8 -11% | 0,6 -25% | 0,8 33% | 1,0 25% |
 | dont droits au profit des collectivités 10,3 9,5 10,0 11,6 12,6 évolution -8% 5% 16% 9% | 14,6 16% | 15,2 4% | 16,8 11% | 16,4 -2% | 20,4 24% | 21,0 3% |
 
-Source : données issues des applications de recouvrement de la DGFiP.
+- **Source** : données issues des applications de recouvrement de la DGFiP.
 <!-- /tableau -->
 
 # a. Les DMTO représentent une ressource centrale des départements, qui demeure cependant trop volatile
@@ -5350,8 +5366,9 @@ L’association Départements de France (ADF) indiquait ainsi aux rapporteurs qu
 <!-- p. 215 -->
 <!-- entete-page: — 215 — -->
 
-<!-- tableau id=p215-t103 pages=215 unite="(en millions d’euros)" -->
-RENDEMENT DES DMTO CUMULÉS, COMPARAISON 2022/2023
+<!-- tableau id=p215-t103 pages=215 -->
+- **Titre** : RENDEMENT DES DMTO CUMULÉS, COMPARAISON 2022/2023
+- **Unité** : (en millions d’euros)
 
 |  | Au 31 janvier | Au 28 février | Au 31 mars | Au 30 avril |
 | --- | --- | --- | --- | --- |
@@ -5391,7 +5408,7 @@ D’après le CPO, la France pratique une imposition des mutations à titre oné
 TAUX DE DMTO SUR LES IMMEUBLES À USAGE PRIVATIF
 
 <!-- tableau id=p216-t333 pages=216 -->
-(DONT RÉSIDENCE PRINCIPALE) PAR PAYS
+- **Titre** : (DONT RÉSIDENCE PRINCIPALE) PAR PAYS
 
 |  | France |  | 5,81 % (5,11 % dans trois départements) (1) |
 | --- | --- | --- | --- |
@@ -5401,9 +5418,9 @@ TAUX DE DMTO SUR LES IMMEUBLES À USAGE PRIVATIF
 | › Italie |  | 9 % de la valeur cadastrale. Taux réduit à 2 % de la valeur cadastrale en cas d’acquisition de la résidence principale. Jusqu’au 31/12/2023, exonération (sous conditions) en cas d’acquisition de la résidence principale, pour un acquéreur de moins de 35 ans. |  |
 | › Pays-Bas |  | 2 % pour les biens immobiliers résidentiels occupés par l’acquérant. Exonération pour les acquérants âgés de 18 à 35 ans en cas d’acquisition d’une résidence principale d’une valeur n’excédant pas 400 000 euros. |  |
 | › Royaume-Uni |  | Barème applicable du 23/09/2022 au 31/03/2025 : Jusqu’à 250 000 £ : 0 % Fraction entre 250 001 et 925 000 £ : 5 % Fraction entre 925 001 et 1,5 M£ : 10 % Fraction au-delà de 1,5 M£ : 12 % (2) . Les primo-accédants bénéficient d’un taux zéro jusqu’à 425 000 £, le taux de 5 % s’appliquant ensuite jusqu’à 625 000 £. Un taux supplémentaire de 3 % s’applique dès la première livre lors de l’acquisition d’une résidence secondaire. Une surcharge de 2 points de pourcentage s’ajoute également pour les non-résidents. |  |
-<!-- /tableau -->
 
-Source : commission des finances, à partir des données transmises par la DGFiP.
+- **Source** : commission des finances, à partir des données transmises par la DGFiP.
+<!-- /tableau -->
 
 (1) Possibilité pour les départements d’instituer des abattements (pour les immeubles à usage d’habitation ou de garage) et des réductions de taux (ventes par lots). Les conseils départementaux peuvent également voter dans des cas très précis des exonérations de droit d’enregistrement et de taxe de publicité foncière. https://www.impots.gouv.fr/sites/default/files/media/1_metier/3_partenaire/notaires/nid_11316_2022-05-31_dmto_2022_p_fiscal.pdf (2) Les barèmes sont différents pour l’Écosse et le Pays de Galles.
 

@@ -27,7 +27,6 @@ errata: []
 
 <!-- p. 3 -->
 <!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT III -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 #### Le Conseil des prélèvements obligatoires, une institution associée à la Cour des comptes
 
@@ -51,7 +50,6 @@ Afin d’assurer l’information du CPO, le directeur général du Trésor, le d
 
 <!-- p. 4 -->
 <!-- entete-page: IV CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 #### L’élaboration des rapports du Conseil des prélèvements obligatoires
 
@@ -65,7 +63,6 @@ Le rapport général comme les rapports particuliers, sont rendus publics et son
 
 <!-- p. 5 -->
 <!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT V -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 ## Les rapports du Conseil des prélèvements obligatoires
 
@@ -91,7 +88,6 @@ Le rapport général comme les rapports particuliers, sont rendus publics et son
 
 <!-- p. 6 -->
 <!-- entete-page: VI CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 Octobre 2010 Entreprises et "niches" fiscales et sociales – Des dispositifs dérogatoires nombreux
 
@@ -119,7 +115,6 @@ Juillet 2021 Note n°1 Quel taux pour l’impôt sur les sociétés en France ?
 
 <!-- p. 7 -->
 <!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT VII -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 ## Les rapports du Conseil des impôts
 
@@ -146,7 +141,6 @@ Juillet 2021 Note n°1 Quel taux pour l’impôt sur les sociétés en France ?
 
 <!-- p. 8 -->
 <!-- entete-page: VIII CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 <!-- tableau id=p008-t092 pages=8 -->
 |  |  |
@@ -163,7 +157,6 @@ Juillet 2021 Note n°1 Quel taux pour l’impôt sur les sociétés en France ?
 
 <!-- p. 9 -->
 <!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT IX -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 Le Conseil des prélèvements obligatoires est présidé par M. Pierre MOSCOVICI, Premier président de la Cour des comptes.
 
@@ -213,7 +206,6 @@ Les travaux de secrétariat du conseil sont réalisés par Mme Marie DIAWARA CAM
 
 <!-- p. 10 -->
 <!-- entete-page: X CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 Le rapport, présenté par M. Louis de CREVOISIER, inspecteur des finances, a été délibéré et arrêté au cours des séances du 5 janvier et du 17 janvier 2023.
 
@@ -261,7 +253,6 @@ Les études préliminaires sont des documents de travail n’engageant pas en ta
 
 <!-- p. 11 -->
 <!-- entete-page: SOMMAIRE 1 -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 # Sommaire
 
@@ -294,7 +285,6 @@ Les études préliminaires sont des documents de travail n’engageant pas en ta
 
 <!-- p. 12 -->
 <!-- entete-page: 2 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 <!-- sommaire -->
     - A - À la différence de ses voisins européens, la France a privilégié d’autres instruments que la TVA en réponse au choc énergétique — p. 46
@@ -309,7 +299,6 @@ Les études préliminaires sont des documents de travail n’engageant pas en ta
 
 <!-- p. 13 -->
 <!-- entete-page: SYNTHÈSE 3 -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 # Synthèse du rapport
 
@@ -325,7 +314,6 @@ D’une part, les récentes estimations de la fraude à la TVA sont plus importa
 
 <!-- p. 14 -->
 <!-- entete-page: 4 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 Dans ce contexte, le CPO suggère d’approfondir ces dispositifs dans le sens d’un contrôle plus étroit des plateformes de ventes de biens d’États tiers à l’UE, de la redevabilité des plateformes de mise en relation par voie électronique, et de l’harmonisation de la facturation électronique au sein de l’UE. C’est le sens du récent paquet « TVA à l’ère numérique », présenté par la Commission européenne le 8 décembre 2022. Ces orientations, de même que la réorganisation des services d’enquêtes fiscales et des autorités judiciaires, et le recours en matière fiscale à de nouveaux instruments juridiques, tels que la reconnaissance préalable de culpabilité et la convention judiciaire d’intérêt public, devraient permettre, à court terme, d’inverser la tendance à la baisse constatée ces dernières années en matière de droits de TVA rappelés. Elles pourront utilement alimenter les réflexions en cours sur le plan de lutte contre les fraudes, fiscale, sociale et douanière, annoncé par le Gouvernement pour la fin du premier semestre 2023.
 
@@ -343,7 +331,6 @@ En deuxième lieu, face au choc énergétique et à l’inflation qui en découl
 
 <!-- p. 15 -->
 <!-- entete-page: SYNTHÈSE 5 -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 À la différence de la plupart de ses voisins européens, la France a privilégié d’autres instruments qu’une baisse de la TVA en réponse à la hausse des prix de l’énergie. Les simulations réalisées pour le CPO confirment que le « bouclier tarifaire » apparaît plus efficace qu’une baisse de la TVA à 10 % sur le gaz et l’électricité pour limiter la hausse des prix, tout en étant trois fois plus coûteux. De même, le chèque énergie protège davantage les ménages vulnérables qu’une mesure de baisse de TVA non ciblée, tout en engendrant un coût moindre pour les finances publiques.
 
@@ -357,7 +344,6 @@ De même, la TVA n’est pas un instrument efficace face aux défis environnemen
 
 <!-- p. 17 -->
 <!-- entete-page: SYNTHÈSE 7 -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 # Synthèse des constats et des recommandations
 
@@ -391,7 +377,6 @@ Recommandation n° 3 : Renforcer la lutte contre la fraude à la TVA dans le con
 
 <!-- p. 18 -->
 <!-- entete-page: 8 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 - le soutien, sous réserve des arbitrages sur divers points de difficultés, à une réforme au niveau européen du régime de redevabilité des plateformes de services de transport et d’hébergement.
 
@@ -413,7 +398,6 @@ Recommandation n° 11 : Écarter la modulation des taux de TVA comme instrument 
 
 <!-- p. 19 -->
 <!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 9 -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 # Introduction
 
@@ -431,7 +415,6 @@ D’autre part, les travaux de chiffrage de la fraude à la TVA, qui affecte son
 
 <!-- p. 20 -->
 <!-- entete-page: 10 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 En parallèle, le développement des plateformes de mise en relation dans le cadre de l’« économie du partage », notamment dans les secteurs de l’hébergement ou des transports, facilite la fraude via des opérations occultes faussement présentées comme des services entre particuliers, et est à l’origine depuis plusieurs années de distorsions fiscales et économiques avec les opérateurs traditionnels concurrents. Pour y répondre, un dispositif de reporting auprès de l’administration fiscale a été introduit en France, dès 2019, pour ces plateformes.
 
@@ -447,7 +430,6 @@ En premier lieu, les crises récentes (crise sanitaire, crise énergétique et c
 
 <!-- p. 21 -->
 <!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 11 -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 En deuxième lieu, l’acuité toujours croissante des débats relatifs aux défis socio-économiques de long terme, tels que les inégalités, le changement climatique ou encore la santé publique, suscite dans le débat public des propositions nombreuses d’utilisation de la TVA à des fins de redistribution et d’orientation des comportements. L’absence d’éléments probants confirmant l’efficacité de la TVA comme instrument de redistribution et d’incitation économique, soulignée par le rapport du CPO de 2015, n’a pas éteint les débats sur ce sujet. Au contraire, ceux-ci apparaissent plus nombreux depuis la directive du 5 avril 2022 qui autorise, comme cela est rappelé ci-avant, un usage plus souple des taux réduits par les États membres. Dans ce contexte, le CPO a souhaité éclairer les choix des pouvoirs publics sur l’efficacité à attendre de tels dispositifs.
 
@@ -467,7 +449,6 @@ Pour répondre à cette question, le présent rapport s’articule en deux chapi
 
 <!-- p. 22 -->
 <!-- entete-page: 12 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 Cette deuxième partie présente, en revanche, une réflexion originale sur la TVA par rapport aux précédents travaux du CPO, justifiée par les évolutions du contexte économique et les enjeux socio-économiques de long terme qui ont émergé depuis 2015 tels que rappelés ci-avant.
 
@@ -487,7 +468,6 @@ Enfin, cinq rapports particuliers, issus d’échanges des rapporteurs avec prè
 
 <!-- p. 23 -->
 <!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 13 -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 # Chapitre I - L’enjeu de la sécurisation des recettes de TVA
 
@@ -505,10 +485,9 @@ Le cadre juridique de la TVA est harmonisé de longue date au niveau européen5.
 
 <!-- p. 24 -->
 <!-- entete-page: 14 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 <!-- tableau id=p024-t097 pages=24 -->
-Tableau 1 : Taux de TVA applicables en France au 31 décembre 2022
+- **Titre** : Tableau 1 : Taux de TVA applicables en France au 31 décembre 2022
 
 | Territoire concerné | Taux normal | Taux intermédiaire | Taux réduit | Taux super réduit | Taux zéro |
 | --- | --- | --- | --- | --- | --- |
@@ -516,9 +495,9 @@ Tableau 1 : Taux de TVA applicables en France au 31 décembre 2022
 | › Corse | 20 % 13 % (produits pétroliers) | 10 % | 5,5 % 2,1 % | 0,90 % | 0 % (vaccins et tests |
 | ›› Guadeloupe, |  |  | 2,1 % |  | covid-19)7 |
 | ›› Martinique, Réunion8 | 8,5 % | 2,1 % | 1,75 % | 1,05 % |  |
-<!-- /tableau -->
 
-Source : CPO, d’après le code général des impôts.
+- **Source** : CPO, d’après le code général des impôts.
+<!-- /tableau -->
 
 L’assiette de la TVA est très large, mais certaines activités sont hors du champ ou sont exonérées. Sont en effet soumises à la TVA les seules livraisons de biens et les prestations de services effectuées à titre onéreux par un assujetti agissant en tant que tel. Toutefois, les personnes publiques ne sont pas considérées comme des assujettis pour les activités ou opérations qu’elles accomplissent en tant qu’autorités publiques ainsi que pour des opérations d’intérêt général, telles que la santé ou l’éducation, quand bien même, en tant qu’acteurs économiques, elles bénéficieraient du mécanisme de déduction (cf. encadré 1). De plus, en France, diverses activités d’intérêt général exercées par des personnes privées peuvent, pour leur part, être exonérées lorsqu’elles agissent sans but lucratif et avec une gestion désintéressée – on parle d’organismes sans but lucratif (OSBL).
 
@@ -534,7 +513,6 @@ Un opérateur exerçant une activité non-assujettie ou exonérée n’est pas a
 
 <!-- p. 25 -->
 <!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 15 -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 Ces règles ont donc vocation à être réexaminées dans le cadre des travaux de recodification de la partie du CGI relative à la TVA au sein du code des impositions sur les biens et services (CIBS).
 
@@ -556,7 +534,6 @@ La TVA représentait 17 % des prélèvements obligatoires en 2021, une proportio
 
 <!-- p. 26 -->
 <!-- entete-page: 16 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 Graphique 1 : Poids des principales catégories de prélèvements obligatoires en France
 
@@ -596,7 +573,6 @@ La TVA présente de nombreux avantages pour les finances publiques et l’écono
 
 <!-- p. 27 -->
 <!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 17 -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 Ces avantages expliquent le caractère quasi-universel de cette imposition. La TVA est en effet devenue, en l’espace d’une soixantaine d’années, un impôt quasi-universel, présent dans 172 États et concernant 95 % de la population mondiale (cf. carte 1), à l’exception notable des États-Unis qui disposent néanmoins d’une « sales tax » sur les ventes de détail12.
 
@@ -610,7 +586,6 @@ En comparaison des autres pays de l’UE, le poids de la TVA dans les finances p
 
 <!-- p. 28 -->
 <!-- entete-page: 18 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 Graphique 2 : Dépenses publiques dans le PIB et taux effectif de TVA au sein de
 
@@ -729,7 +704,6 @@ Source : CPO, à partir d’Eurostat.
 
 <!-- p. 29 -->
 <!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 19 -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 Constat n° 1 : La TVA est le premier impôt en France et représente 17 % des prélèvements obligatoires en 2021. Cette part est toutefois relativement faible par rapport à d’autres pays européens, en raison d’un taux normal parmi les plus bas et de l’importance des taux réduits en France.
 
@@ -781,7 +755,6 @@ La TVA a été affectée de façon croissante aux organismes de protection socia
 
 <!-- p. 30 -->
 <!-- entete-page: 20 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 Graphique 5 : Affectation des recettes de TVA entre 2015 et 2021
 
@@ -819,7 +792,6 @@ D’autre part, la TVA joue un rôle majeur dans la réforme de la fiscalité lo
 
 <!-- p. 31 -->
 <!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 21 -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 La TVA fait également l’objet d’une affectation dans certains Etats membres de l’UE. En effet, si la majeure partie des pays européens n’affectent pas la TVA, compte tenu du dynamisme de son rendement, elle fait traditionnellement partie des sources de financement des collectivités territoriales dans les États de type fédéral ou assimilé – c’est ainsi le cas en Allemagne, en Espagne, en Belgique ou en Italie (cf. graphique 6). En revanche, dans les pays nordiques, la forte fiscalisation des dépenses sociales exclut toute forme de fléchage ou d’affectation de la TVA.
 
@@ -838,9 +810,9 @@ Belgique
 | Allemagne |
 | Espagne |
 | France |
-<!-- /tableau -->
 
-Source : CPO, d’après les ministères nationaux.
+- **Source** : CPO, d’après les ministères nationaux.
+<!-- /tableau -->
 
 La TVA constitue désormais un véhicule budgétaire « ordinaire » des relations financières entre l’État d’une part, et les organismes de protection sociale et les collectivités territoriales d’autre part. Ces affectations répondent en effet à des choix structurants d’organisation des relations financières entre l’État et les administrations publiques sociales et locales, et ne peuvent ainsi être appréciées qu’au regard de l’équilibre des finances sociales et des finances locales dans leur ensemble – ce qui sera l’objet de travaux ultérieurs du CPO sur la fiscalité locale. Comme le notait le CPO en 2015, l’affectation de la TVA spécifiquement tient moins à l’absence de « transférabilité » des autres grands impôts de l’État qu’à la facilité de l’utilisation de la TVA pour ces transferts, compte tenu de son rendement, de son dynamisme et de son caractère peu volatile.
 
@@ -848,7 +820,6 @@ Toutefois, ces affectations posent la question de la soutenabilité des finances
 
 <!-- p. 32 -->
 <!-- entete-page: 22 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 L’affectation de TVA à d’autres organismes doit être évitée. C’est le cas, notamment, de la fraction de TVA affectée au compte de concours financier « Avances à l’audiovisuel public », en compensation de la suppression de la contribution à l’audiovisuel public (CAP) fixée par la loi de finances rectificative du 16 août 2022. Le recours à ce mécanisme dérogatoire et complexe pour financer par la TVA des entités économiques opérant sur des marchés concurrentiels, peut être interrogé. Cette affectation illustre la tendance, désormais bien engagée, consistant, à chaque réforme fiscale d’ampleur, à puiser dans les recettes de TVA de l’État en compensation.
 
@@ -866,7 +837,6 @@ Si certains schémas de fraude à la TVA sont désormais bien identifiés par le
 
 <!-- p. 33 -->
 <!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 23 -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 Deux mécanismes frauduleux sont, en revanche, en plein essor – sans qu’il soit possible d’en chiffrer le préjudice pour la puissance publique. D’une part, la livraison directe (« dropshipping »), qui fait intervenir un site de vente en ligne sans stock localisé dans un pays tiers, souvent asiatique, comme intermédiaire entre un fournisseur à l’étranger et un particulier en France, donne rarement lieu à facturation et à collecte de la TVA. D’autre part, le régime dit « de l’article 42 », qui permet d’importer en exonération de TVA des biens qui font ensuite l’objet d’une livraison intracommunautaire, apparaît également fraudogène19, notamment lorsque des biens en transit sont en réalité revendus en France.
 
@@ -884,7 +854,6 @@ Or, plusieurs travaux récents, fondés sur une variété de méthodes, aboutiss
 
 <!-- p. 34 -->
 <!-- entete-page: 24 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 ### B - Face à la baisse des droits de TVA rappelés, les moyens et l’organisation du contrôle fiscal ont été renforcés
 
@@ -933,7 +902,6 @@ Il semble difficile d’admettre que cette situation provienne d’une moindre i
 
 <!-- p. 35 -->
 <!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 25 -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 #### Encadré 4 : La lutte contre la fraude à la TVA dans l’Union européenne
 
@@ -947,7 +915,6 @@ Depuis 2015, l’organisation de l’autorité judiciaire et des services d’en
 
 <!-- p. 36 -->
 <!-- entete-page: 26 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 ### C - Les évolutions du régime de territorialité de la TVA contribuent à sécuriser son recouvrement, notamment face à la fraude liée au commerce en ligne
 
@@ -973,10 +940,9 @@ Face au développement du commerce en ligne, le cadre juridique des importations
 
 <!-- p. 37 -->
 <!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 27 -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 <!-- tableau id=p037-t103 pages=37 -->
-Encadré 6 : Le recours au guichet unique IOSS de TVA
+- **Titre** : Encadré 6 : Le recours au guichet unique IOSS de TVA
 
 | L’IOSS permet aux opérateurs qui y adhèrent de ne plus avoir à s’immatriculer dans chaque État membre afin de déclarer et payer la TVA |
 | --- |
@@ -994,7 +960,6 @@ Les livraisons de biens intracommunautaires en « BtoC » ont aussi été sécur
 
 <!-- p. 38 -->
 <!-- entete-page: 28 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 Les assujettis réalisant des ventes à distance dans l’UE peuvent désormais acquitter la TVA correspondante sur un guichet unique One-Stop-Shop (OSS). En revanche, le développement des guichets uniques sur les opérations « BtoC » (IOSS, OSS) ne trouve pas de contrepartie en « BtoB » (cf. encadré 7).
 
@@ -1018,7 +983,6 @@ La Commission européenne a présenté le 8 décembre 2022 une série de mesures
 
 <!-- p. 39 -->
 <!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 29 -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 Dans ce contexte, une attention particulière devra être portée à la question de la sécurisation du numéro IOSS ; une possibilité serait de faire évoluer le guichet IOSS, d’une simple déclaration agrégée de chiffre d’affaires vers un état récapitulatif de l’ensemble des envois, permettant l’attribution d’un numéro unique aux envois déclarés sur ce guichet. Le paquet TVA à l’ère numérique généralise par ailleurs la redevabilité des plateformes vendant des biens en provenance de pays tiers à des consommateurs au sein de l’UE, qu’elles soient situées à l'intérieur ou à l'extérieur de l’UE.
 
@@ -1038,7 +1002,6 @@ Encadré 9 : « e-invoicing » et « e-reporting », de quoi parle-t-on ?
 
 <!-- p. 40 -->
 <!-- entete-page: 30 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 Les régimes nationaux de facturation électronique vont être encadrés au niveau européen. Comme la France, d’autres États membres ont déjà mis en place des solutions de déclaration en temps réel par voie électronique. Toutefois, ces mesures prises isolément peuvent entraîner une fragmentation dans l’UE, avec pour conséquence des coûts accrus de mise en conformité pour les entreprises et des contrôles transfrontières inefficaces. Dans ce contexte, le paquet TVA à l’ère numérique, présenté par la Commission le 8 décembre 2022, prévoit (i) la généralisation dans l’UE de la facturation électronique pour les opérations transfrontalières entre entreprises, (ii) la faculté pour les États membres d’introduire une facturation électronique obligatoire pour les opérations nationales entre entreprises sans demande de dérogation, suivant une norme européenne vers laquelle ils devront converger à l’horizon 2028. La Commission estime que le passage à la facturation électronique contribuera, dans les dix prochaines années, à réduire la fraude à la TVA à hauteur de 11 Md€ par an dans l’UE et les coûts de mise en conformité pour les entreprises de plus de 4,1 Md€ par an.
 
@@ -1056,7 +1019,6 @@ Les obligations fiscales des plateformes ont été renforcées afin de lutter co
 
 <!-- p. 41 -->
 <!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 31 -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 En parallèle, une directive du 18 février 2020, transposée au 1er janvier 2023, a institué pour les prestataires de services de paiement établis dans l’UE une obligation de reporting pour leurs opérations transfrontalières. Alors que les fraudes à la TVA à l’importation concernent, dans leur grande majorité, des opérations « BtoC » d’achats en ligne via de tels prestataires, cette obligation permettra de compléter les outils de contrôle de l’administration fiscale, dont la programmation devra être adaptée en conséquence.
 
@@ -1074,7 +1036,6 @@ Les éléments qui précèdent doivent conduire à moderniser le système de TVA
 
 <!-- p. 42 -->
 <!-- entete-page: 32 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 ## III - Les taux réduits de TVA, plus largement utilisés en France que dans le reste de l’Europe, sont coûteux pour les finances publiques, peu efficaces économiquement et rarement évalués
 
@@ -1090,10 +1051,9 @@ Les mesures dérogatoires au taux normal de TVA représentent un manque à gagne
 
 <!-- p. 43 -->
 <!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 33 -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 <!-- tableau id=p043-t103 pages=43 -->
-Tableau 2 : Dix mesures dérogatoires de TVA les plus coûteuses en 2020
+- **Titre** : Tableau 2 : Dix mesures dérogatoires de TVA les plus coûteuses en 2020
 
 | Dix mesures de TVA les plus coûteuses | Coût en Md€ |
 | --- | --- |
@@ -1108,9 +1068,9 @@ Tableau 2 : Dix mesures dérogatoires de TVA les plus coûteuses en 2020
 | Taux de 5,5 % pour les ventes portant sur certains équipements spéciaux pour les handicapés | 0,9 |
 | Taux de 10 % dans le secteur du logement locatif social | 0,9 |
 | Total | 38,8 |
-<!-- /tableau -->
 
-Source : CPO, d’après le PLF 2022 et la Cour des comptes.
+- **Source** : CPO, d’après le PLF 2022 et la Cour des comptes.
+<!-- /tableau -->
 
 Le coût des dépenses fiscales de TVA a doublé entre 2001 et 2022, passant de 9,3 à 17,0 Md€. Outre l’effet mécanique de la hausse des recettes de TVA, l’augmentation de la part des dépenses fiscales dans le total des recettes de TVA, de l’ordre de 1 point de pourcentage, a trois principaux déterminants : l’adoption des taux réduits sur les travaux d’amélioration des logements et pour les services à la personne à la fin des années 1990 ; l’adoption du taux réduit sur la restauration commerciale en 2009, renchérissant le coût des dépenses fiscales au-delà de 15 Md€ ; enfin l’extension progressive des assiettes des taux réduits en matière de logement et de protection de l’environnement dans les années 2010, maintenant le coût des dépenses fiscales au-delà de 15 Md€ en dépit du relèvement du taux intermédiaire. Cette évolution explique en partie le recul de la part de la TVA dans le PIB, passée de 9 % dans les années 1970 à 7 % en moyenne ces dernières années.
 
@@ -1118,7 +1078,6 @@ Le poids des mesures dérogatoires de TVA en France apparaît élevé en compara
 
 <!-- p. 44 -->
 <!-- entete-page: 34 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 Graphique 8 : Part de la base taxable de TVA soumise au taux normal ou à un taux
 
@@ -1204,7 +1163,6 @@ La situation actuelle tient, en second lieu, à l’extension progressive des ta
 
 <!-- p. 45 -->
 <!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 35 -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 ### B - Les taux réduits de TVA sont des outils inefficaces de politique économique
 
@@ -1226,7 +1184,6 @@ Il n’est pas surprenant que le Comité d’évaluation des dépenses fiscales 
 
 <!-- p. 46 -->
 <!-- entete-page: 36 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 Les taux réduits sont par ailleurs un élément de complexité pour les entreprises. En effet, des mesures dérogatoires peuvent avoir un effet individuel positif, mais des effets indirects et croisés négatifs, notamment au travers de la complexité accrue et de l’instabilité du système fiscal qu’elles peuvent induire. Pour ne prendre qu’un seul exemple, les débats récurrents sur le taux applicable au chocolat selon qu’il est noir (5,5 %), au lait ou blanc (20 %), sous forme de chocolat de ménage (5,5 % pour le chocolat au lait) ou de bonbons de chocolat (5,5 %), illustrent les limites d’un tel système30. Cette situation n’est pas propre à la France, les autres systèmes de TVA européens avec des taux réduits produisant des exemples tout aussi incongrus. Au Royaume-Uni, le cas du « Jaffa cake », taxé différemment selon qu’il était considéré comme un gâteau (taux zéro) ou un biscuit (taux normal), a été tranché devant la CJUE31.
 
@@ -1242,7 +1199,6 @@ Les offres complexes ou composites regroupent plusieurs opérations qui, si elle
 
 <!-- p. 47 -->
 <!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 37 -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 ### C - L’adoption de nouveaux taux réduits doit être évitée et les mesures dérogatoires existantes soumises à des modalités révisées d’évaluation, conduisant à supprimer ou relever les taux réduits inefficaces
 
@@ -1257,7 +1213,7 @@ Ces nouvelles marges de manœuvre sont néanmoins encadrées (cf. tableau 3) : d
 Tableau 3 : Marges de manœuvre des États membres en matière de taux réduits
 
 <!-- tableau id=p047-t412 pages=47 -->
-de TVA
+- **Titre** : de TVA
 
 |  | Date | Taux super-réduit (0-5 %) | Taux réduit (5-15 %) | Taux normal (>15 %) |
 | --- | --- | --- | --- | --- |
@@ -1265,15 +1221,14 @@ de TVA
 | › des taux | Après 2022 | 1 taux 0 % et un 1 entre 0-5 % | 2 taux réduits | 1 taux plein |
 | ›› Catégories | Avant 2 2022 | « Clauses de gel » | Liste d’items fixée par la directive | Aucune restriction |
 | ››› de biens et services éligibles | Après 2022 | 7 items sur une liste plus réduite fixée par la directive | 24 items sur la liste élargie fixée par la directive | Aucune restriction |
-<!-- /tableau -->
 
-Source : CPO.
+- **Source** : CPO.
+<!-- /tableau -->
 
 Le bilan des taux existants doit toutefois conduire à limiter l’adoption de nouveaux taux réduits. En effet, le choix d’une mesure de TVA est rarement le plus rationnel économiquement : d’autres outils permettent d’atteindre à moindre coût des objectifs en matière d’emploi ou de mieux prendre en compte les effets redistributifs des dépenses budgétaires ou fiscales. De ce fait, dès lors que le recours à un taux réduit de TVA est envisagé, les autres outils existants permettant d’atteindre les mêmes objectifs devraient être étudiés et comparés (cf. section II.II infra). La faible capacité à suivre les effets des taux réduits de TVA en comparaison des mesures budgétaires (cf. encadré 11) incite aussi à privilégier cette deuxième catégorie d’outils.
 
 <!-- p. 48 -->
 <!-- entete-page: 38 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 Encadré 11 : Le suivi administratif des taux réduits de TVA
 
@@ -1287,7 +1242,6 @@ En tout état de cause, dès lors qu’il est établi qu’une mesure dérogatoi
 
 <!-- p. 49 -->
 <!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 39 -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 À court terme, le suivi et l’évaluation des taux réduits de TVA doivent être renforcés. L’amélioration du suivi des dérogations fiscales en matière de TVA doit s’inscrire dans une démarche de transparence et de performance. Il conviendrait à ce titre de présenter dans les documents accompagnant les projets de lois de finances les mêmes informations sur les taux réduits qui ne sont pas considérés comme des dépenses fiscales que sur ceux qui le sont (objectif, coût pour les finances publiques, bénéficiaires). De plus, les taux réduits, anciens comme nouveaux, devraient être associés à des objectifs et à des indicateurs de performance permettant leur évaluation régulière. À ce titre, sur le modèle de l’évaluation approfondie du crédit d’impôt recherche (CIR) par la commission nationale d'évaluation des politiques d'innovation (CNEPI), les principaux taux réduits de TVA devraient faire l’objet d’une évaluation économétrique pluriannuelle confiée au CPO ou à une instance ad hoc, permettant de comparer leur efficacité et leur efficience avec celles d’autres politiques sectorielles.
 
@@ -1301,7 +1255,6 @@ Dans ce contexte, pourrait être étudiée la possibilité de relever de plusieu
 
 <!-- p. 51 -->
 <!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 41 -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 # Chapitre II – La TVA face à de nouvelles questions
 
@@ -1317,7 +1270,6 @@ Un mouvement de hausse des taux de TVA est intervenu en Europe après la crise d
 
 <!-- p. 52 -->
 <!-- entete-page: 42 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 Graphique 9 : Évolution du taux normal de TVA dans huit pays européens et dans
 
@@ -1353,7 +1305,6 @@ En réaction à la pandémie de covid-19, la Commission européenne a suspendu l
 
 <!-- p. 53 -->
 <!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 43 -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 ### B - La TVA est toutefois un instrument de pilotage conjoncturel peu pertinent
 
@@ -1364,7 +1315,7 @@ De fait, une baisse de TVA est moins efficace que d’autres outils de relance b
 Tableau 4 : Effets à 2 ans d’une baisse du taux normal de TVA de 2 points ou de
 
 <!-- tableau id=p053-t458 pages=53 -->
-mesures de coût équivalent (en %)
+- **Titre** : mesures de coût équivalent (en %)
 
 | Facteur macroéconomique | TVA | CSG | Dépense publique | Investissement public |
 | --- | --- | --- | --- | --- |
@@ -1373,9 +1324,9 @@ mesures de coût équivalent (en %)
 | Investissement | \+ 0,68 | \+ 0,81 | \+ 0,98 | \+ 3,49 |
 | Revenu des ménages | \+ 0,55 | \+ 0,93 | \+ 0,79 | \+ 0,49 |
 | Solde primaire des APU (points de PIB) | - 0,18 | - 0,25 | - 0,16 | - 0,13 |
-<!-- /tableau -->
 
-Source : CPO, d’après Mésange 2017 (DG Trésor).
+- **Source** : CPO, d’après Mésange 2017 (DG Trésor).
+<!-- /tableau -->
 
 Les études empiriques sur les mesures prises en Europe depuis 2008 révèlent des effets limités pour un coût élevé. Ainsi, les effets d’une baisse temporaire de TVA sur la croissance économique sont réels, même si leur ampleur est l’objet de débats dans les cas britannique (2008-2009) et allemand (2020). La baisse temporaire de TVA de 2020 en Allemagne aurait permis d’augmenter de 26 Md€ la consommation totale des ménages (Bachmann et al., 2022), soit environ 1,6 % de la consommation totale des ménages allemands. L’ampleur des effets de cette mesure ne fait cependant pas consensus : Jaravel et al. (2021) montrent que son effet sur la croissance économique a été marginal. Le recours à des baisses temporaires de TVA s’est, de plus, avéré très coûteux : la baisse temporaire de TVA de six mois mise en place en Allemagne a coûté 7 Md€, soit 1,9 % du budget fédéral annuel ou encore 0,2 % du PIB allemand de 2020. Ainsi, une baisse temporaire de TVA érode fortement les recettes fiscales d’un État sans pour autant être très efficace.
 
@@ -1383,7 +1334,6 @@ Les études empiriques sur les mesures prises en Europe depuis 2008 révèlent d
 
 <!-- p. 54 -->
 <!-- entete-page: 44 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 Cinq facteurs au moins peuvent expliquer l’impact limité d’une baisse temporaire de TVA : des comportements d’épargne « ricardiens », liés au fait que les agents anticipent que le creusement du déficit public présent entraînera une hausse des impôts pour le financer à l’avenir ; un taux de répercussion sur les prix limité ; la faible élasticité-prix de certains produits ; un effet d’éviction externe, c’est-à-dire la consommation de biens importés qui bénéficient aussi de la mesure ; l’incertitude, particulièrement élevée en période de crise, qui vient affecter la demande.
 
@@ -1399,12 +1349,11 @@ Les services financiers « BtoC » sont en effet taxables, sur la base du princi
 
 <!-- p. 55 -->
 <!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 45 -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 Dans le contexte actuel post-Brexit, le régime de TVA du secteur financier pourrait être modernisé. En effet, des réflexions sont en cours au Royaume-Uni sur la réforme des exemptions des services financiers post-Brexit afin de renforcer la compétitivité du secteur, première source d’exportation de services du pays. Dans le cadre du budget pour 2020, le Trésor britannique (HM Treasury) a annoncé une révision du régime des fonds britanniques et une réflexion plus large sur l'avenir de la TVA. Dans ce contexte, compte tenu de la sensibilité à la fiscalité des choix de localisation de filiales étrangères dans la finance35, le régime de TVA du secteur financier pourrait être modernisé selon deux axes : l’actualisation, au niveau européen, du périmètre et des notions du régime d’option (cf. encadré 13) ; une réflexion sur l’usage des règles d’exonération avec droit à déduction à des fins compétitives, qui pourrait être conduite dans le cadre de l’OCDE.
 
 <!-- tableau id=p055-t332 pages=55 -->
-Encadré 13 : Régime d’option et régime de groupe TVA dans le secteur financier
+- **Titre** : Encadré 13 : Régime d’option et régime de groupe TVA dans le secteur financier
 
 | Les entreprises du secteur financier ont accès à deux régimes de TVA qui |
 | --- |
@@ -1420,7 +1369,6 @@ Encadré 13 : Régime d’option et régime de groupe TVA dans le secteur financ
 
 <!-- p. 56 -->
 <!-- entete-page: 46 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 Recommandation n° 6 : Moderniser le régime de TVA du secteur financier en actualisant le périmètre et les notions du régime d’option et en conduisant une réflexion sur l’usage des règles d’exonération avec droit à déduction à des fins compétitives.
 
@@ -1444,7 +1392,6 @@ En France, le « bouclier tarifaire » a protégé l’ensemble des ménages fac
 
 <!-- p. 57 -->
 <!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 47 -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 Encadré 14 : Le « bouclier tarifaire » mis en place en France
 
@@ -1468,7 +1415,6 @@ En effet, une baisse du taux de TVA à 10 % sur le gaz et l’électricité, par
 
 <!-- p. 58 -->
 <!-- entete-page: 48 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 est aussi trois fois plus coûteux qu’une baisse de taux de TVA à 10 % sur le gaz et l’électricité ; mais une baisse au taux de 5,5 % aurait un impact toujours deux fois inférieur au « bouclier tarifaire ».
 
@@ -1498,7 +1444,6 @@ Le chèque énergie « ordinaire »38 protège davantage les ménages modestes q
 
 <!-- p. 59 -->
 <!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 49 -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 Graphique 11 : Bénéfice comparé sur les dépenses énergétiques entre une baisse
 
@@ -1558,7 +1503,6 @@ Source : CGDD, modèle Prometheus. Note de lecture : En 2022, après application
 
 <!-- p. 60 -->
 <!-- entete-page: 50 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 En conclusion, le chèque énergie permet de réduire davantage le nombre de ménages en situation de précarité énergétique pour un coût pour les finances publiques quatre fois moins élevé qu’une baisse de la TVA de 20 % à 10 % sur le gaz et l’électricité. Cette situation tient au fait qu’à la différence d’une baisse de TVA, qui profite à tous les ménages, il s’agit d’un instrument ciblé. Le chèque énergie est aussi plus vertueux au point de de vue environnemental, dans la mesure où il limite l’aide à un montant de dépenses énergétiques donné.
 
@@ -1574,7 +1518,6 @@ S’il existe un large éventail de politiques publiques pour lutter contre le c
 
 <!-- p. 61 -->
 <!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 51 -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 La structure de la fiscalité de l’énergie présente des incohérences au regard de cet objectif. La fiscalité des énergies hors TVA (44 Md€ en 2020) est composée à 90 % de l’accise sur l’énergie, subdivisée en cinq fractions regroupant les anciennes « taxes intérieures de consommation ». À cela, s’ajoute la TVA sur les consommations finales d’énergie, qui obéit à un régime dual avec l’application du taux réduit à 5,5 % aux abonnements d’électricité, de gaz et de chaleur et du taux normal de 20 % aux fournitures d’énergie hors abonnement42.
 
@@ -1623,7 +1566,6 @@ Source : CPO, d’après la direction de la législation fiscale (DLF) et le ser
 
 <!-- p. 62 -->
 <!-- entete-page: 52 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 Plusieurs scénarios d’évolution de la fiscalité française des énergies pourraient être envisagés en tenant compte des exigences du cadre européen. En cours d’examen au Conseil, la proposition de révision de la directive relative à la taxation des produits énergétiques et de l’électricité vise à renforcer l’harmonisation fiscale entre États membres et à mettre en cohérence la fiscalité énergétique avec la réduction de 55 % des émissions de GES en 2030 (cf. encadré 15). À la date de parution du présent rapport, cette proposition de révision, soumise à la règle de l’unanimité, ne fait toutefois pas l’objet d’un consensus entre les États membres.
 
@@ -1647,7 +1589,6 @@ Quelle que soit l’issue des négociations européennes, la refonte de la struc
 
 <!-- p. 63 -->
 <!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 53 -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 Outre la suppression des taux réduits de TVA sur le bois de chauffage et le gaz en application du droit européen (cf. section II.III.B infra), il pourrait ainsi être étudié un scénario de convergence des tarifs des accises sur l’électricité et le gaz réalisée à budget constant43 dans le cadre de trajectoires qui auraient l’avantage d’offrir de la visibilité aux acteurs44.
 
@@ -1663,7 +1604,6 @@ Dans ce contexte, le recours à la fiscalité de l’énergie dans une logique i
 
 <!-- p. 64 -->
 <!-- entete-page: 54 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 ## III - La TVA est moins efficace que d’autres outils pour relever les défis socio-économiques de long terme
 
@@ -1679,7 +1619,6 @@ Les effets de la TVA doivent toutefois être mis en regard des effets redistribu
 
 <!-- p. 65 -->
 <!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 55 -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 Constat n° 5 : La TVA est un impôt régressif, au sens où sa part dans le revenu des ménages est plus élevée pour les ménages modestes, qui consomment une part plus grande de leur revenu. Ce constat peut toutefois être nuancé si l’on prend en considération la consommation différée d’une partie de l’épargne et le fait que la TVA finance des dépenses qui, pour certaines, bénéficient davantage aux ménages modestes.
 
@@ -1691,7 +1630,6 @@ Au demeurant, même avec une hypothèse de transmission de la baisse de TVA à h
 
 <!-- p. 66 -->
 <!-- entete-page: 56 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 Graphique 14 : Variation du niveau de vie pour plusieurs mesures de soutien au
 
@@ -1723,10 +1661,9 @@ Pour autant, il n’existe pas de vision exhaustive de l’impact environnementa
 
 <!-- p. 67 -->
 <!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 57 -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 <!-- tableau id=p067-t103 pages=67 -->
-Tableau 5 : Taux réduits de TVA évalués dans le « budget vert » 2023
+- **Titre** : Tableau 5 : Taux réduits de TVA évalués dans le « budget vert » 2023
 
 | Taux réduit | Montant en 2021 | Cotation environnementa le |
 | --- | --- | --- |
@@ -1753,9 +1690,9 @@ Tableau 5 : Taux réduits de TVA évalués dans le « budget vert » 2023
 | ›› |  | Défavorable |
 | ›› Outre-mer |  |  |
 | › Sous-total dépense défavorables | 205 M€ | - |
-<!-- /tableau -->
 
-Source : CPO, d’après le rapport sur l’impact environnemental du budget de l’État, projet de loi finances pour 2023.
+- **Source** : CPO, d’après le rapport sur l’impact environnemental du budget de l’État, projet de loi finances pour 2023.
+<!-- /tableau -->
 
 Cette situation ne permet donc pas d’apprécier la cohérence de l’architecture des taux de TVA avec les objectifs environnementaux de la France. Or, il existe un enjeu transverse de mise en cohérence du système fiscal avec les engagements environnementaux souscrits par la France (cf. section II.II.C supra), qui mériterait d’être éclairé par des travaux d’évaluation de l’impact carbone des mesures fiscales, y compris pour certains taux réduits de TVA qui ne sont pas qualifiés de dépenses fiscales. Il existe aussi un fort enjeu d’efficience de la dépense publique car, en l’absence d’évaluation des dépenses fiscales de TVA (cf. section I.III.C supra), il est difficile de comparer l’efficacité des taux réduits visant directement à soutenir la transition environnementale à celle d’autres mesures visant le même objectif de politique publique.
 
@@ -1765,7 +1702,6 @@ Au demeurant, le régime dual de TVA applicable à la fourniture d’énergies s
 
 <!-- p. 68 -->
 <!-- entete-page: 58 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 L’introduction d’une « TVA environnementale » se heurte à des obstacles juridiques et économiques. La proposition de moduler la TVA selon l’impact écologique des biens et services est régulièrement avancée dans le débat public. Or, il apparaît peu pertinent, et difficile en pratique, de généraliser le principe d’une « TVA environnementale », sur le fondement de quatre principaux arguments :
 
@@ -1785,7 +1721,6 @@ Plus généralement, les exemples de taux réduits visant des objectifs de long 
 
 <!-- p. 69 -->
 <!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 59 -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 Face aux enjeux de santé publique, les spécificités de la fiscalité nutritionnelle doivent être préservées. Les contraintes budgétaires tendent à orienter les consommateurs vers des aliments de forte densité énergétique et riches en sel, sucres et graisses, là où ce type d’aliments favorise l’obésité et les maladies chroniques. Dès lors, une baisse du prix relatif des aliments de bonne qualité nutritionnelle permettrait d’améliorer la santé nutritionnelle de la population, en particulier pour les ménages sous budget contraint, comme le recommandent l’OMS et l’OCDE.
 
@@ -1801,7 +1736,6 @@ L’impact d’une baisse de TVA sur le volume du trafic ferroviaire est toutefo
 
 <!-- p. 70 -->
 <!-- entete-page: 60 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 Face à la hausse des prix des billets de train, des mesures de soutien ciblé apparaissent préférables pour soutenir les usagers les plus modestes et dépendants. Dans le prolongement de la tendance observée dans le secteur ferroviaire en 2022, de nouvelles hausses de prix sont anticipées pour 2023 en raison du renchérissement attendu des consommations d’électricité. Là où une baisse de TVA ne permet pas un soutien ciblé aux ménages les plus affectés par cette hausse, d’autres outils plus ciblés mériteraient d’être étudiés, tels qu’une mesure de type « bouclier tarifaire » ciblée sur les voyageurs les plus dépendants des transports urbains au quotidien et/ou les plus modestes, ou la mise en œuvre de forfaits multimodaux au niveau national – comme c’est le cas en Allemagne, depuis le 1er janvier 2023, avec le Deutschlandticket.
 
@@ -1823,7 +1757,6 @@ L’article L. 541-1-1 du code de l’environnement distingue :
 
 <!-- p. 71 -->
 <!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 61 -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 Or, une baisse de TVA n’est pas la mesure la mieux adaptée pour surmonter les freins au développement de l’économie circulaire. D’abord, la TVA ne constitue pas une réponse aux freins non-financiers (appropriation, habitudes, professionnalisation, etc.) qui continuent de pénaliser la demande pour le réemploi et la réparation. Ensuite, l’atomisation et les enjeux des acteurs de la réparation et du réemploi suggèrent un besoin d’accompagnement à la structuration des deux secteurs, que ne permet qu’indirectement la TVA (via une éventuelle consolidation des marges des acteurs), ainsi qu’une approche sectorielle et de proximité. Enfin, le degré de transmission au prix d’une baisse de la TVA est incertain, compte tenu de la fragmentation des marchés de la réparation et du réemploi.
 
@@ -1837,7 +1770,6 @@ Plutôt que la modulation du taux de TVA, le recours à des mesures non-fiscales
 
 <!-- p. 73 -->
 <!-- entete-page: LA TVA, UN IMPÔT À RECENTRER SUR SON OBJECTIF DE RENDEMENT 63 -->
-<!-- pied-page: La TVA, une taxe à recentrer sur son objectif de rendement pour les finances publiques - février 2023 https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires -->
 
 # Conclusion
 

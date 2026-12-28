@@ -204,10 +204,8 @@ Au regard du PLF 2017, 86 programmes relevant de 26 missions ont participé aux 
 <!-- p. 13 -->
 <!-- entete-page: MISSION OUTRE-MER 13 -->
 
-###### Tableau n° 1 : Part de la mission Outre-mer au sein des crédits de l’État en faveur des Outre-mer
-
 <!-- tableau id=p013-t289 pages=13 -->
-Tableau n° 1 :  Part de la mission Outre-mer au sein des crédits de l’État en faveur des Outre-mer
+- **Titre** : Tableau n° 1 :  Part de la mission Outre-mer au sein des crédits de l’État en faveur des Outre-mer
 
 | En M€ | Exécution 2015 › AE | Exécution 2015 › CP | LFI 2016 › AE | LFI 2016 › CP | PLF 2017 › AE | PLF 2017 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -215,9 +213,9 @@ Tableau n° 1 :  Part de la mission Outre-mer au sein des crédits de l’État 
 | dont dépenses budgétaires | 14 575,2 | 14 434,0 | 15 782,3 | 15 824,8 | 16 581,0 | 16 379,9 |
 | dont dépenses de la mission outre-mer | 2 016,1 | 1 992,4 | 2 077,7 | 2 061,5 | 2 136,7 | 2 078,8 |
 | dont dépenses fiscales | 3 909,0 | 3 909,0 | 3 971,0 | 3 971,0 | 4 041,0 | 4 041,0 |
-<!-- /tableau -->
 
-Source : DTP outre-mer 2017
+- **Source** : DTP outre-mer 2017
+<!-- /tableau -->
 
 En termes de crédits d’intervention, la mission Outre-mer représente donc 24,6 % des AE et 24,3 % des CP de l’effort global en titre 6 (dépenses d’intervention) en LFI 2016, ce qui la place au rang de deuxième mission contributrice pour ce type de crédits, derrière la mission Relations avec les collectivités territoriales.
 
@@ -243,10 +241,8 @@ Quoi qu’il en soit, la seule référence étant celle des états financiers is
 
 Le tableau ci-dessous présente les montants des crédits initiaux alloués à la mission Outre-mer en 2016, les montants de crédits intervenus en cours de gestion et les montants de crédits consommés de l’année 2016.
 
-###### Tableau n° 2 : Montants des crédits disponibles et consommés en 2016 (en M€)
-
 <!-- tableau id=p015-t295 pages=15 -->
-Tableau n° 2 :  Montants des crédits disponibles et consommés en 2016 (en M€)
+- **Titre** : Tableau n° 2 :  Montants des crédits disponibles et consommés en 2016 (en M€)
 
 | Crédits en M€ | Programme 138 - Emploi outre-mer" › AE | Programme 138 - Emploi outre-mer" › CP | Programme 123 - Conditions de vie outre-mer › AE | Programme 123 - Conditions de vie outre-mer › CP | Mission Outre-mer › AE | Mission Outre-mer › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -264,11 +260,10 @@ Tableau n° 2 :  Montants des crédits disponibles et consommés en 2016 (en M�
 | › Fonds de concours et att. produits | 19,1 | 19,1 | 0,2 | 0,2 | 19,3 | 19,3 |
 | Total des crédits disponibles | 1 275,3 | 1 259,7 | 686,5 | 667,5 | 1 961,8 | 1 927,2 |
 | Crédits consommés | 1 259,6 | 1 247,7 | 684,5 | 653,4 | 1 944,1 | 1 901,1 |
+
+- **Source** : DGOM
+- **Note** : Suite à des retraitements opérés par la DGOM pour corriger les consommations réelles, des écarts apparaissent entre les AE déclarées par le responsable des programmes et ceux enregistrés dans CHORUS (restitution INF-BUD-40) qui s’élèvent à 1 257 M€ pour le programme 138 – Emploi outre-mer et 636,7 M€ pour le programme 123 – Conditions de vie outre-mer.
 <!-- /tableau -->
-
-Source : DGOM
-
-NB : Suite à des retraitements opérés par la DGOM pour corriger les consommations réelles, des écarts apparaissent entre les AE déclarées par le responsable des programmes et ceux enregistrés dans CHORUS (restitution INF-BUD-40) qui s’élèvent à 1 257 M€ pour le programme 138 – Emploi outre-mer et 636,7 M€ pour le programme 123 – Conditions de vie outre-mer.
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
@@ -583,19 +578,17 @@ Source : DGOM
 
 Les restes à payer16 de la mission Outre-mer s’élèvent à 1 582 M€ au 31 décembre 2016 contre 1 589 M€ au 31 décembre 2015, soit une diminution de - 0,5 %. Ils sont composés principalement de dettes du programme 123 avec 1 523 M€ (contre 1 539 M€ en 2015). Celles du programme 138 se chiffrent à 59 M€ (contre 50 M€ en 2015) et portent principalement sur l’action n° 2 « Aide à l’insertion et à la qualification professionnelle ».
 
-###### Tableau n° 5 : Évolution des restes à payer de la mission
-
 <!-- tableau id=p032-t360 pages=32 -->
-Tableau n° 5 : Évolution des restes à payer de la mission
+- **Titre** : Tableau n° 5 : Évolution des restes à payer de la mission
 
 | En M€ | Restes à payer au 31/12/2014 | Restes à payer au 31/12/2015 | Restes à payer au 31/12/2016 | Évolution 2016/2015 |
 | --- | --- | --- | --- | --- |
 | Programme - 138 Emploi outre-mer | 63,0 | 50,0 | 59,2 | 14,5% |
 | Programme - 123 Conditions de vie outre-mer | 1 579,3 | 1 539,4 | 1 522,7 | -1,1% |
 | Total mission outre-mer | 1 642,2 | 1 589,4 | 1 581,8 | -0,5% |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 En dépit de la démarche de fiabilisation de la dette de l’État par retrait et finalisation des engagements juridiques les plus anciens, le montant des restes à payer diminue à un rythme plutôt lent.
 
@@ -626,10 +619,8 @@ Pour les autres dispositifs de programme 123, les restes à payer au 31 décembr
 
 En ce qui concerne le programme 138, le montant des restes à payer s’élève au 31 décembre 2016 à 59 M€, en augmentation comparé à 2015. Il comprend principalement les opérations d’infrastructures engagées dans le cadre de la montée en puissance du SMA (à hauteur de 50 M€) mais aussi le décalage d’entrée en formation des stagiaires au titre du passeport mobilité-formation professionnelle dont l’accentuation en 2016 explique la hausse constatée par rapport à 2015.
 
-###### Tableau n° 6 : Répartition des restes à payer par territoire
-
 <!-- tableau id=p033-t464 pages=33 -->
-Tableau n° 6 :  Répartition des restes à payer par territoire
+- **Titre** : Tableau n° 6 :  Répartition des restes à payer par territoire
 
 | En M€ | Restes à payer au 31/12/2016 |
 | --- | --- |
@@ -646,9 +637,9 @@ Tableau n° 6 :  Répartition des restes à payer par territoire
 | BOP central Emploi | 281,2 |
 | BOP central pilotage | 0,3 |
 | Total mission outre-mer | 1 581,8 |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 La fiabilité de la comptabilité des AE reste un enjeu important. C’est leur suivi dans le temps qui pose des difficultés car les crédits sont délégués localement à des entités ne disposant pas de CHORUS17. Or, si l’objectif du logiciel PRESAGE18 était d’obtenir une vision partagée du suivi financier des projets, d’une part ce système d’information est utilisé uniquement pour les CPER et d’autre part il reste mal maîtrisé par les acteurs. L’échelon central du ministère continue cependant de dialoguer avec les parties prenantes pour identifier les AE non consommées afférentes à des opérations achevées. À ce titre, des contrôles de cohérence sont réalisés par le croisement des suivis budgétaire et comptable demandés aux RBOP et des données CHORUS. Ainsi, en 2016, 32,3 M€ d’AE ont été dégagés sur le programme 123 – Conditions de vie outre-mer et 6,8 M€ d’AE sur le programme 138 – Emploi outre-mer.
 
@@ -666,19 +657,17 @@ Cette baisse s’explique au regard d’un côté de la fin du plan « SMA 6 000
 <!-- p. 35 -->
 <!-- entete-page: MISSION OUTRE-MER 35 -->
 
-###### Tableau n° 7 : Évolution des AENE
-
 <!-- tableau id=p035-t202 pages=35 -->
-Tableau n° 7 :  Évolution des AENE
+- **Titre** : Tableau n° 7 :  Évolution des AENE
 
 | En M€ | 2013 | 2014 | 2015 | 2016 | Var. 2016/2015 |
 | --- | --- | --- | --- | --- | --- |
 | P123 - Conditions de vie outre-mer | 1,81 | 1,29 | 1,77 | 1,4 | -20,9% |
 | P138 - Emploi outre-mer | 5,37 | 9,83 | 13,8 | 6,6 | -52,2% |
 | Total mission outre-mer | 7,18 | 11,12 | 15,57 | 8 | -48,6% |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
@@ -695,19 +684,17 @@ En exécution pour l’année 2016, les effectifs restent en deçà du plafond a
 
 Le PEA des volontaires a, quant à lui, été atteint et l’objectif en emplois réalisé. En 2016, le nombre de bénéficiaires a augmenté de 196 ETPT (soit 5 847 personnels) en comparaison avec l’année passée. Ce résultat est cohérent avec la trajectoire fixée : 6 000 bénéficiaires pour 2017.
 
-###### Tableau n° 8 : Évolution des effectifs
-
 <!-- tableau id=p036-t497 pages=36 -->
-Tableau n° 8 : Évolution des effectifs
+- **Titre** : Tableau n° 8 : Évolution des effectifs
 
 | En ETPT | 2013 | 2014 | 2015 | 2016 | PLF 2017 |
 | --- | --- | --- | --- | --- | --- |
 | Effectif total du SMA | 5 086 | 5 296 | 5 296 | 5 301 | 5505 |
 | dont volontaires | 4 007 | 4 205 | 4 204 | 4 206 | 4400 |
 | dont personnel civil et militaire | 1 079 | 1 091 | 1 092 | 1 095 | 1105 |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 ##### 2.1.2 La masse salariale du SMA
 
@@ -752,10 +739,8 @@ S’agissant du programme 123 – Conditions de vie outre-mer, il ressort que, p
 <!-- p. 39 -->
 <!-- entete-page: MISSION OUTRE-MER 39 -->
 
-###### Tableau n° 10 : Évolution des dépenses de fonctionnement de la mission Outre-mer
-
 <!-- tableau id=p039-t253 pages=39 -->
-Tableau n° 10 : Évolution des dépenses de fonctionnement de la mission Outre-mer
+- **Titre** : Tableau n° 10 : Évolution des dépenses de fonctionnement de la mission Outre-mer
 
 | En M€ | + | Exécution 2014 | Exécution 2015 | LFI 2016 et FDC | Exécution 2016 | Var. 2016/2015 | Var. LFI/Exéc |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -765,9 +750,9 @@ Tableau n° 10 : Évolution des dépenses de fonctionnement de la mission Outre-
 | › | CP | 12,43 | 0,63 | 1,52 | 1,60 | 154% | 5% |
 | Total mission outre-mer | AE | 70,34 | 64,93 | 63,25 | 62,16 | -4,3% | -1,7% |
 | › | CP | 67,53 | 69,93 | 63,25 | 61,83 | -11,6% | -2,2% |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 ### 2.3 Les dépenses d’intervention
 
@@ -784,10 +769,8 @@ S’agissant du programme 123 – Conditions de vie outre-mer, il intègre doré
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
 
-###### Tableau n° 11 : Évolution des crédits de titre 6 de la mission
-
 <!-- tableau id=p040-t211 pages=40 -->
-Tableau n° 11 : Évolution des crédits de titre 6 de la mission
+- **Titre** : Tableau n° 11 : Évolution des crédits de titre 6 de la mission
 
 | En M€ | + | Exécution 2014 | Exécution 2015 | LFI 2016 | Exéc. 2016 | Var 2016/2015 | Var LFI/Exéc. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -797,9 +780,9 @@ Tableau n° 11 : Évolution des crédits de titre 6 de la mission
 | › | CP | 1 153,5 | 1 134,3 | 1 149,7 | 1 021,3 | -10,0% | -11,2% |
 | Total mission outre-mer | AE | 1 873,3 | 1 785,1 | 1 871,1 | 1 713,9 | -4,0% | -8,4% |
 | › | CP | 1 820,3 | 1 753,1 | 1 849,3 | 1 673,0 | -4,6% | -9,5% |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 Les crédits d’intervention enregistrent une baisse de consommation de crédits de - 4 % en AE et - 4,6 % en CP en 2016 par rapport à 201524. Cette diminution affecte exclusivement le programme 138 – Emploi outre-mer (- 9,3 % en AE et -10 % en CP) puisque la consommation de crédits du programme 123 – Conditions de vie outre-mer augmente de 5,4 % en AE et 5,3 % en CP. Cette évolution à la baisse s’explique par les réformes entreprises dans le domaine des exonérations de charges sociales.
 
@@ -809,10 +792,8 @@ Les crédits d’intervention enregistrent une baisse de consommation de crédit
 
 Les dépenses dites de « guichet » représentent 53 % du total des CP consommés pour la mission Outre-mer en 2016 et présentent une forte rigidité. En effet, elles correspondent à des droits ouverts à des demandeurs remplissant des conditions fixées dont l’opérateur et les services de l’État ne disposent pas de moyens de les refuser.
 
-###### Tableau n° 12 : Évolution des dépenses de « guichet » de la mission
-
 <!-- tableau id=p040-t519 pages=40 -->
-Tableau n° 12 : Évolution des dépenses de « guichet » de la mission
+- **Titre** : Tableau n° 12 : Évolution des dépenses de « guichet » de la mission
 
 | En M€ | Type de dépenses |  | Exécution 2014 | Exécution 2015 | LFI 2016 | Exécution 2016 | Var. 2016/2015 | Var. Exé./LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -822,9 +803,9 @@ Tableau n° 12 : Évolution des dépenses de « guichet » de la mission
 | › |  | CP | 1 124,75 | 1 090,64 | 1 101,56 | 982,75 | -9,9% | -11% |
 | Total mission outre-mer |  | AE | 1 180,60 | 1 126,47 | 1 134,56 | 1 012,36 | -10,1% | -11% |
 | › |  | CP | 1 184,28 | 1 123,14 | 1 134,56 | 1 012,41 | -9,9% | -11% |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 Les dépenses d’exonération de charges sociales ont baissé de 10 % en AE et CP en 2016 par rapport à 2015. Ce poste représentant 52 % des dépenses en CP, il entraîne la diminution globale des dépenses de la mission.
 
@@ -850,10 +831,8 @@ Pour le programme 138 – Emploi outre-mer, les deux principales composantes cor
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
 
-###### Tableau n° 13 : Évolution des dépenses discrétionnaires et réglementées
-
 <!-- tableau id=p042-t223 pages=42 -->
-Tableau n° 13 : Évolution des dépenses discrétionnaires et réglementées
+- **Titre** : Tableau n° 13 : Évolution des dépenses discrétionnaires et réglementées
 
 | En M€ | En M€ | En M€ | Exécution 2014 | Exécution 2015 | LFI 2016 | Exéc. 2016 | Var. 2016/2015 | Var. Exéc./LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -867,9 +846,9 @@ Tableau n° 13 : Évolution des dépenses discrétionnaires et réglementées
 | › |  | CP | 28,7 | 43,6 | 48,1 | 38,6 | -11,6% | -19,8% |
 | Total mission outre-mer |  | AE | 692,7 | 658,7 | 736,6 | 701,6 | 6,5% | -4,7% |
 | › |  | CP | 636,0 | 629,9 | 714,7 | 660,6 | 4,9% | -7,6% |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 Les dépenses discrétionnaires ou réglementées de la mission Outre-mer n’ont pas fait l’objet de réforme en 2016.
 
@@ -892,18 +871,16 @@ Puis, avec la mise en place du pacte de responsabilité25 en 2015 qui se superpo
 
 En effet, le dispositif d’allègement de charges, créé en 1994 et codifié aujourd’hui dans l’article L. 752-3-2 du code de la sécurité sociale, a été modifié à de nombreuses reprises entre 2007 et 2013 et continue d’évoluer. Ainsi, au 1er janvier 2016, de nouvelles inflexions sont entrées en vigueur. Au travers de la loi de financement de la sécurité sociale pour 2016, les exonérations de charge ont été recentrées prioritairement sur les bas salaires en abaissant les seuils tout en conservant les mêmes cibles, c’est-à-dire les très petites entreprises (moins de onze salariés) et les entreprises des secteurs suivants : la recherche et le développement, les technologies de l’information et de la communication, le tourisme y compris les activités s’y rapportant, l’environnement, l’agronutrition, les énergies renouvelables.
 
-###### Tableau n° 14 : Évolution des dépenses d’exonération des charges sociales sur la période 2014-2016
-
 <!-- tableau id=p043-t374 pages=43 -->
-Tableau n° 14 : Évolution des dépenses d’exonération des charges sociales sur la période 2014-2016
+- **Titre** : Tableau n° 14 : Évolution des dépenses d’exonération des charges sociales sur la période 2014-2016
 
 | En M€ | + | Exécution 2014 | Exécution 2015 | LFI 2016 | Exécution 2016 | Var 2016/2015 | Var Exéc./LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Compensation des exonérations | AE | 1 124,75 | 1 090,64 | 1 101,56 | 982,75 | -9,9% | -10,8% |
 | › | CP | 1 124,75 | 1 090,64 | 1 101,56 | 982,75 | -9,9% | -10,8% |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 Entre 2015 et 2016, les dépenses d’exonération de charges sociales ont décru de -107,9 M€, soit 28 % des crédits consommés en 2016. Cette différence est plus importante que celle constatée entre 2015 et 2014 qui était de 34,1 M€.
 
@@ -949,10 +926,8 @@ Pour 2016, les dépenses d’infrastructure se sont élevées à 22,5 M€ en AE
 
 En comparaison avec l’exercice 2015, les crédits d’investissement consommés ont augmenté de 12,9 % en AE et baissé de - 11,1 % en CP. Ainsi, les restes à payer au 31 décembre 2016 s’élèvent à 23,1 M€ (19,6 M€ en 2015) et le montant des charges à payer pour les opérations d’investissement du SMA est de 1,49 M€.
 
-###### Tableau n° 15 : Évolution des dépenses d’investissement de la mission Outre-mer
-
 <!-- tableau id=p045-t473 pages=45 -->
-Tableau n° 15 :  Évolution des dépenses d’investissement de la mission Outre-mer
+- **Titre** : Tableau n° 15 :  Évolution des dépenses d’investissement de la mission Outre-mer
 
 | En M€ | + | Exécution 2014 | Exécution 2015 | LFI 2016 et FDC | Exécution 2016 | Exé. LFI/2016 | Exé. 2016/2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -963,9 +938,9 @@ Tableau n° 15 :  Évolution des dépenses d’investissement de la mission Outr
 |  | AE | 25,27 | 22,22 | 35,44 | 25,09 | -29,2% | 12,9% |
 | Total mission outre-mer |  |  |  |  |  |  |  |
 | › | CP | 22,89 | 25,50 | 26,94 | 22,66 | -15,9% | -11,1% |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 [^27]: 27 Le SMA a bien bénéficié en 2016 du fonds européen de développement régional (FEDER) à hauteur de 1 168 043,99 € pour ses investissements. Par ailleurs, un report de ce fonds de concours de 2015 vers 2016 à hauteur de 807 373 € était également venu abonder le BOP en début de gestion 2016.
 
@@ -980,10 +955,8 @@ La prévision de consommation 2016 des crédits d’investissement était initia
 
 L’écart de 6 % en AE s’explique par l’absence de rattachement d’une partie des fonds de concours et d’attributions de produit attendu fin 2016.
 
-###### Tableau n° 16 : Évolution des écarts entre exécution et prévision
-
 <!-- tableau id=p046-t399 pages=46 -->
-Tableau n° 16 :  Évolution des écarts entre exécution et prévision
+- **Titre** : Tableau n° 16 :  Évolution des écarts entre exécution et prévision
 
 | En M€ | 2014 › AE | 2014 › CP | 2015 › AE | 2015 › CP | 2016 › AE | 2016 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -995,9 +968,9 @@ Tableau n° 16 :  Évolution des écarts entre exécution et prévision
 | Report AENE | 9,83 | 0,00 | 13,81 | 0,00 | 6,39 | 0,00 |
 | Exécution consolidée | 35,10 | 22,89 | 36,03 | 25,50 | 31,48 | 22,66 |
 | % (consommation avec reports) | 98% | 96% | 98% | 101% | 94,1% | 98,3% |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 Le montant des AENE s’élève à 6,4 M€ en 2016 et enregistre une baisse de 46 % en comparaison avec 2015. Elles sont destinées principalement à deux projets en Guyane : la construction d’un bâtiment de restauration à Cayenne pour la somme de 4,2 M€ et dont 3,5 M€ sont réservés à une partie des travaux prévue d’être engagée en août 2017 et la réfection de logements à Saint-Laurent-du Maroni où, sur les 1,9 M€ prévus pour l’opération, 1,6 M€ seront engagés en fonction de trois tranches.
 
@@ -1047,10 +1020,8 @@ L’ensemble de ces crédits se décompose en crédits de fonctionnement à haut
 
 La subvention exceptionnelle de 4 M€ avait pour objectif d’apurer une partie de la dette aux transporteurs.
 
-###### Tableau n° 17 : Crédits de financement en CP de LADOM
-
 <!-- tableau id=p048-t584 pages=48 -->
-Tableau n° 17 :  Crédits de financement en CP de LADOM
+- **Titre** : Tableau n° 17 :  Crédits de financement en CP de LADOM
 
 | En M€ | Exécution 2015 | LFI 2016 | Exécution 2016 | Évolution 2016/2015 |
 | --- | --- | --- | --- | --- |
@@ -1058,9 +1029,9 @@ Tableau n° 17 :  Crédits de financement en CP de LADOM
 | Subvention d'équilibre exceptionnelle (titre 3) | 9,00 | 0,00 | 4,00 |  |
 | Transferts (titre 6) | 48,88 | 59,43 | 47,60 | -2,6% |
 | Total dotations du budget de l'État | 65,60 | 67,03 | 58,97 | -10,1% |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 <!-- p. 49 -->
 <!-- entete-page: MISSION OUTRE-MER 49 -->
@@ -1083,10 +1054,8 @@ Le niveau des dettes de LADOM se chiffre à 28,2 M€ fin 2016.
 
 Un des principaux enjeux de l’année 2016 a été d’apurer les dettes de l’agence et spécifiquement celles vis-à-vis des transporteurs aériens qui représentaient les montants les plus importants. Dans ce contexte, ces dernières ont été réduites à 7,3 M€ à la fin de l’année 2016. En effet, LADOM est parvenue à effectuer un remboursement de 12,8 M€ en 2016, le reliquat devant être versé d’ici le 31 mars 2017. Cependant, au cours de l’exercice 2016, l’opérateur a dû demander une avance de 10 M€ auprès de l’agence France trésor afin de financer un besoin de trésorerie qui sera remboursé selon un échéancier étalé de juin à octobre 2017.
 
-###### Tableau n° 18 : Montant des dettes de LADOM
-
 <!-- tableau id=p049-t566 pages=49 -->
-Tableau n° 18 :  Montant des dettes de LADOM
+- **Titre** : Tableau n° 18 :  Montant des dettes de LADOM
 
 | DETTES DIVERSES en M€ | 2013 | 2014 | 2015 | 2016 |
 | --- | --- | --- | --- | --- |
@@ -1098,9 +1067,9 @@ Tableau n° 18 :  Montant des dettes de LADOM
 | Dettes fiscales et sociales | 2,25 | 2,37 | 2,54 | 2,52 |
 | Autres dettes | 20,66 | 24,14 | 14,34 | 11,63 |
 | TOTAL DETTES DIVERSES | 47,58 | 53,39 | 44,25 | 28,21 |
-<!-- /tableau -->
 
-Source : LADOM
+- **Source** : LADOM
+<!-- /tableau -->
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
@@ -1113,18 +1082,16 @@ Depuis 2015, la vente de l’immeuble rue Brissac (ancien siège de LADOM) en li
 
 Depuis 2013, le plafond d’emplois de l’opérateur a diminué (- 5,2 %). En 2016, il est stabilisé à 127 ETPT pour une exécution de 125,4 ETPT, soit 3,4 ETP de plus par rapport à 2015. Ce plafond n’évolue pas en LFI 2017. La masse salariale s’élève à 8,45 M€ pour l’exercice 2016 (soit une hausse de 0,7 % par rapport à 2015).
 
-###### Tableau n° 19 : Evolution du plafond d’emplois de LADOM et de son exécution
-
 <!-- tableau id=p050-t470 pages=50 -->
-Tableau n° 19 :  Evolution du plafond d’emplois de LADOM et de son exécution
+- **Titre** : Tableau n° 19 :  Evolution du plafond d’emplois de LADOM et de son exécution
 
 | En ETP | Exécution 2013 | Exécution 2014 | Exécution 2015 | Exécution 2016 | LFI 2017 |
 | --- | --- | --- | --- | --- | --- |
 | Plafond d'emplois en LFI | 134 | 131 | 129 | 127 | 127 |
 | Emplois exécutés | 135 | 123 | 122 | 125,4 |  |
-<!-- /tableau -->
 
-Source : DGOM
+- **Source** : DGOM
+<!-- /tableau -->
 
 ### 2.6 Les dépenses fiscales
 
@@ -1196,10 +1163,8 @@ En effet, il ressort que trois dépenses fiscales sur les 26, à savoir la rédu
 
 En revanche, la plupart des dépenses fiscales et en particulier celles liées à l’investissement productif ou dans le logement sont en baisse (respectivement de l’ordre de - 22 % et de - 33 %).
 
-###### Tableau n° 20 : Évolution des dépenses fiscales par dispositifs en M€
-
 <!-- tableau id=p054-t308 pages=54 -->
-Tableau n° 20 :  Évolution des dépenses fiscales par dispositifs en M€
+- **Titre** : Tableau n° 20 :  Évolution des dépenses fiscales par dispositifs en M€
 
 | Dispositif | Base légale | Impôt concerné | chiffrage définitif 2013 | chiffrage définitif 2014 | chiffrage actualisé 2015 | variation 2015/2103 | chiffrage 2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1226,9 +1191,9 @@ Tableau n° 20 :  Évolution des dépenses fiscales par dispositifs en M€
 | Autres dépenses fiscales rattachées au programme |  |  | 5 | ε | ε |  |  |
 | Total |  |  | 377 | 368 | 345 |  | 328 |
 | Total mission |  |  | 3 865 | 3 943 | 3 909 | 1,1% | 3 971 |
-<!-- /tableau -->
 
-Source : DGOM et RAP 2015
+- **Source** : DGOM et RAP 2015
+<!-- /tableau -->
 
 <!-- p. 55 -->
 <!-- entete-page: MISSION OUTRE-MER 55 -->
@@ -1400,10 +1365,9 @@ Le tableau ci-après dresse les résultats en 2014, 2015 et 2016 pour les indica
 | › Accompagner les collectivités d'outre-mer dans leur action en faveur de l'aménagement et du développement durable | 123-2.1 | 123-2.2 Montant de l'investissement généré par un euro de subvention du programme 123 |  |  |  |  |  |  |
 | ›› |  | Subventions d'investissement en euros | 2,1 | 2,1 | 2,1 | 2,6 | 2,4 | 2,1 |
 
-* Il s'agit de prévisions actualisées en cours de consolidation à la DGOM.
+- **Note** : * Il s'agit de prévisions actualisées en cours de consolidation à la DGOM.
+- **Source** : DGOM
 <!-- /tableau -->
-
-Source : DGOM
 
 Les résultats de l’exercice 2016 n’étant pas connus définitivement, seule l’analyse de tendance peut être menée en s’appuyant plus particulièrement sur les scores obtenus en 2014 et 2015.
 
@@ -1444,10 +1408,8 @@ Enfin, la dernière recommandation liée à la fiabilisation et au suivi des AE 
 <!-- p. 67 -->
 <!-- entete-page: MISSION OUTRE-MER 67 -->
 
-###### Tableau n° 21 : Récapitulatif des recommandations formulées au titre de la gestion 2015
-
 <!-- tableau id=p067-t253 pages=67 -->
-Tableau n° 21 : Récapitulatif des recommandations formulées au titre de la gestion 2015
+- **Titre** : Tableau n° 21 : Récapitulatif des recommandations formulées au titre de la gestion 2015
 
 | n° de la recommandation | Recommandations de la NEB 2015 | statut |
 | --- | --- | --- |
@@ -1455,9 +1417,9 @@ Tableau n° 21 : Récapitulatif des recommandations formulées au titre de la ge
 | 2 | Réaliser une estimation fiable des dépenses fiscales. | Non mise en œuvre |
 | 3 | Evaluer l’efficacité des dépenses fiscales. | En cours de réalisation |
 | 4 | Pérenniser le travail de fiabilisation et de suivi des AE en lien avec la réalisation des projets. | En cours de réalisation |
-<!-- /tableau -->
 
-Source : Cour des Comptes
+- **Source** : Cour des Comptes
+<!-- /tableau -->
 
 ### 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2016
 

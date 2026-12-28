@@ -533,10 +533,8 @@ Pour le biennium 2026-2027, sont considérés comme faisant partie des pays les 
 
 #### La liste des pays éligibles à l’aide publique au développement, définie par le CAD, est disponible en annexe (Liste des Bénéficiaires de l’APD établie par le CAD [1]). [1] Bénéficiaires de l’APD : pays, territoires et organisations internationales
 
-#### Tableau 1 : principaux pays bénéficiaires de l’APD bilatérale de la France en 2025 (en millions d’euros, données provisoires)
-
 <!-- tableau id=p027-t263 pages=27 -->
-Tableau 1 : principaux pays bénéficiaires de l’APD bilatérale de la France en 2025 (en millions d’euros, données provisoires)
+- **Titre** : Tableau 1 : principaux pays bénéficiaires de l’APD bilatérale de la France en 2025 (en millions d’euros, données provisoires)
 
 |  | Partenaires | APD (en millions d’euros – équivalent-don) |
 | --- | --- | --- |
@@ -722,10 +720,8 @@ La réponse du ministère de l’Europe et des Affaires étrangères à la réal
 <!-- p. 34 -->
 <!-- entete-page: 34 Annexe au projet de loi de finances : Document de politique transversale -->
 
-#### Tableau 3.a : APD française bilatérale par secteur entre 2019 et 2024 (versements bruts, prix courants)
-
 <!-- tableau id=p034-t212 pages=34 -->
-Tableau 3.a : APD française bilatérale par secteur entre 2019 et 2024 (versements bruts, prix courants)
+- **Titre** : Tableau 3.a : APD française bilatérale par secteur entre 2019 et 2024 (versements bruts, prix courants)
 
 | millions d’euros, versements bruts | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -740,16 +736,14 @@ Tableau 3.a : APD française bilatérale par secteur entre 2019 et 2024 (verseme
 | › Services économiques | 1 819 | 2 012 | 2 114 | 2 631 | 2 991 | 2 715 |
 | › Production | 216 | 453 | 542 | 377 | 343 | 554 |
 | › Autres | 3 444 | 4 189 | 3 751 | 4 128 | 5 022 | 4 221 |
-<!-- /tableau -->
 
-Source : OECD.Stat, SNPC.
+- **Source** : OECD.Stat, SNPC.
+<!-- /tableau -->
 
 La ligne « production » couvre les secteurs suivants : industries, mines et construction ; commerce et régulations ; tourisme.
 
-#### Tableau 3.b : APD française multilatérale par secteur entre 2019 et 2024 (versements bruts)
-
 <!-- tableau id=p034-t494 pages=34 -->
-Tableau 3.b : APD française multilatérale par secteur entre 2019 et 2024 (versements bruts)
+- **Titre** : Tableau 3.b : APD française multilatérale par secteur entre 2019 et 2024 (versements bruts)
 
 | millions d’euros, versements bruts | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -764,9 +758,9 @@ Tableau 3.b : APD française multilatérale par secteur entre 2019 et 2024 (vers
 | › Services économiques | 941 | 906 | 1 056 | 934 | 723 | 941 |
 | › Production | 136 | 154 | 251 | 150 | 235 | 407 |
 | › Autres | 694 | 750 | 402 | 621 | 608 | 968 |
-<!-- /tableau -->
 
-Source : OECD.Stat, SNPC.
+- **Source** : OECD.Stat, SNPC.
+<!-- /tableau -->
 
 Méthodologie de calcul : L’APD multilatérale imputée à un secteur particulier se calcule en trois étapes : 1- Pour chaque organisation multilatérale (OM) à laquelle la France contribue, calculer la part d’APD de cette OM dans ce secteur, en % de l’APD totale. 2- Pour chaque OM, appliquer ce % à la contribution brute de la France reçue par cette OM. 3- Additionner les chiffres obtenus pour chaque OM.
 
@@ -775,10 +769,8 @@ Points d’attention : 1- Ici, il s’agit bien d’APD multilatérale au sens d
 <!-- p. 35 -->
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 35 -->
 
-#### Tableau 3.c : APD française totale* par secteur entre 2019 et 2024 (versements bruts)
-
 <!-- tableau id=p035-t140 pages=35 -->
-Tableau 3.c : APD française totale* par secteur entre 2019 et 2024 (versements bruts)
+- **Titre** : Tableau 3.c : APD française totale* par secteur entre 2019 et 2024 (versements bruts)
 
 | millions d’euros, versements bruts | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -793,18 +785,16 @@ Tableau 3.c : APD française totale* par secteur entre 2019 et 2024 (versements 
 | › Services économiques | 2 759 | 2 918 | 3 170 | 3 565 | 3 714 | 3 656 |
 | › Production | 352 | 608 | 793 | 527 | 578 | 961 |
 | › Autres | 4 137 | 4 939 | 5 169 | 4 728 | 5 630 | 5 189 |
-<!-- /tableau -->
 
-Source : OECD.Stat, SNPC.
+- **Source** : OECD.Stat, SNPC.
+<!-- /tableau -->
 
 *Méthodologie : L’APD totale résulte de la somme entre l’APD bilatérale brute (Tableau 3a) et l’APD multilatérale brute (Tableau 3b)
 
 Comme précisé dans l’encadré n° 10 ci-dessus, l’égalité femmes-hommes, le climat et la biodiversité, qui sont des priorités CICID, sont mesurés via les marqueurs de l’OCDE (transversaux) et non des codes secteurs. Dès lors, ces priorités ne peuvent être cumulées avec les autres priorités sectorielles et sont présentés de manière différenciée dans les tableaux ci-dessous (Tableau 4a et 4b). Les marqueurs relatifs au climat peuvent être cumulatifs.
 
-#### Tableau 4a : Engagements d’aide bilatérale de la France en faveur du genre depuis 2019 (en M€)
-
 <!-- tableau id=p035-t428 pages=35 -->
-Tableau 4a : Engagements d’aide bilatérale de la France en faveur du genre depuis 2019 (en M€)
+- **Titre** : Tableau 4a : Engagements d’aide bilatérale de la France en faveur du genre depuis 2019 (en M€)
 
 | En millions d’euros | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -813,10 +803,8 @@ Tableau 4a : Engagements d’aide bilatérale de la France en faveur du genre de
 | Total Genre | 3 950 | 5 523 | 5 617 | 3 984 | 5 336 | 5 393 | 3 710 |
 <!-- /tableau -->
 
-#### Tableau 4b : Engagements d’aide bilatérale de la France en faveur de l’environnement, du climat et de la biodiversité depuis 2019 (en M€)
-
 <!-- tableau id=p035-t550 pages=35 -->
-Tableau 4b : Engagements d’aide bilatérale de la France en faveur de l’environnement, du climat et de la biodiversité depuis 2019 (en M€)
+- **Titre** : Tableau 4b : Engagements d’aide bilatérale de la France en faveur de l’environnement, du climat et de la biodiversité depuis 2019 (en M€)
 
 | en millions d’euros | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 (p) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -909,7 +897,7 @@ OBJECTIF DPT-1373 : Renforcement des partenariats et évolution de la performanc
 ### Part des crédits bilatéraux du programme dédiés aux priorités du CPPI
 
 <!-- tableau id=p040-t327 pages=40 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1019,7 +1007,7 @@ L’action de la France en matière de santé relève majoritairement des engage
 ### Pourcentage de pays dont la soutenabilité de la dette a été rétablie par l'initiative en faveur des pays pauvres très endettés
 
 <!-- tableau id=p042-t482 pages=42 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1069,7 +1057,7 @@ Fin 2025 (analyses de viabilité de la dette mise à jour par le FMI et la Banqu
 ### Part des ressources subventionnées des fonds multilatéraux qui sont affectées aux zones géographiques prioritaires
 
 <!-- tableau id=p046-t341 pages=46 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1090,7 +1078,7 @@ Le Conseil présidentiel pour les partenariats internationaux (CPPI) d’avril 2
 Par ailleurs, l’Afrique subsaharienne reste la priorité géographique première, compte-tenu de la concentration des défis de lutte contre la pauvreté, lutte contre les inégalités et préservation de la planète (résilience au changement climatique, biodiversité…) dans cette zone prioritaire de la politique de partenariats internationaux de la France.
 
 <!-- tableau id=p046-t606 pages=46-47 -->
-Indicateur par institution (les chiffres fournis par les administrateurs des banques et des fonds sont des estimations pour l’année 2025)
+- **Titre** : Indicateur par institution (les chiffres fournis par les administrateurs des banques et des fonds sont des estimations pour l’année 2025)
 
 | Institutions | Année | Pays les moins avancés (PMA) | Afrique subsaharienne (ASS) |
 | --- | --- | --- | --- |
@@ -1115,7 +1103,7 @@ Indicateur par institution (les chiffres fournis par les administrateurs des ban
 | Fonds multilatéral pour la mise en œuvre du Protocole de Montréal (FMPM) | 2025 | 7 % | 12 % |
 | + | 2024 | 8 % | 12 % |
 
-* Le Fonds international de développement agricole (FIDA) utilise une métrique basée sur les pays à faible revenu (PFR), et non sur les pays les moins avancés (PMA). Le FIDA accorde 45 % de ses financements à des pays à faibles revenus. Le Fonds africain de développement retient lui-aussi la métrique des PFR et non pas des PMA.
+- **Note** : * Le Fonds international de développement agricole (FIDA) utilise une métrique basée sur les pays à faible revenu (PFR), et non sur les pays les moins avancés (PMA). Le FIDA accorde 45 % de ses financements à des pays à faibles revenus. Le Fonds africain de développement retient lui-aussi la métrique des PFR et non pas des PMA.
 <!-- /tableau -->
 
 <!-- p. 47 -->
@@ -1132,7 +1120,7 @@ La pondération retenue pour les calculs concernant les fonds concessionnels est
 ### Part des co-publications réalisées avec des partenaires de pays du Sud parmi les publications des opérateurs du programme
 
 <!-- tableau id=p047-t512 pages=47 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1167,7 +1155,7 @@ La France mène une politique volontariste de coopération scientifique avec les
 ### Pourcentage de protocoles de prêt signés au cours de l'année n-2 ayant donné lieu à l'imputation d'un contrat dans les deux ans après la signature.
 
 <!-- tableau id=p048-t460 pages=48 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1212,7 +1200,7 @@ La prévision actualisée pour 2026 est de 100 %. En effet, tous les protocoles 
 ### Effet de levier de l'activité de prêts de l'AFD
 
 <!-- tableau id=p050-t327 pages=50 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1245,7 +1233,7 @@ Cet indicateur, cohérent avec la méthodologie de l’OCDE, est toutefois plus 
 ### Part des crédits du programme destinés à des pays prioritaires
 
 <!-- tableau id=p051-t244 pages=51 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1286,7 +1274,7 @@ Sur le plan géographique, le CICID de 2023 a acté la suppression de la liste d
 ### Part de l'APD bilatérale française transitant par la société civile dans l'APD bilatérale française totale
 
 <!-- tableau id=p052-t244 pages=52 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1314,7 +1302,7 @@ La diminutions des crédits de l’APD a entraîné une diminution concomitante 
 ### Evolution de l'APD support transitant par les collectivités territoriales françaises
 
 <!-- tableau id=p052-t573 pages=52 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2024 Réalisation | 2025 Réalisation | 2026 (Cible) | 2027 (Cible) | 2028 (Cible) | 2029 (Cible) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1348,7 +1336,7 @@ L’enveloppe 2025 (9 M€) et 2026 de DCTCIV (11 M€) a permis de faire effet 
 ### PROGRAMME P110 – Aide économique et financière au développement
 
 <!-- tableau id=p056-t203 pages=56 -->
-Mission : Aide publique au développement Responsable du programme : Bertrand DUMONT, Directeur général du Trésor
+- **Titre** : Mission : Aide publique au développement Responsable du programme : Bertrand DUMONT, Directeur général du Trésor
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1444,7 +1432,7 @@ Ces dépenses ne sont pas directement déclarées en APD au titre du P110, mais 
 ### PROGRAMME P209 – Solidarité à l'égard des pays en développement
 
 <!-- tableau id=p060-t190 pages=60 -->
-Mission : Aide publique au développement Responsable du programme : Anne GRILLO, Directrice générale de la mondialisation
+- **Titre** : Mission : Aide publique au développement Responsable du programme : Anne GRILLO, Directrice générale de la mondialisation
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1533,7 +1521,7 @@ Les services de coopération et d’action culturelle à l’étranger sont char
 ### PROGRAMME P365 – Renforcement des fonds propres de l'Agence française de développement
 
 <!-- tableau id=p063-t413 pages=63 -->
-Mission : Aide publique au développement Responsable du programme : Bertrand DUMONT, Directeur général du Trésor
+- **Titre** : Mission : Aide publique au développement Responsable du programme : Bertrand DUMONT, Directeur général du Trésor
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1564,7 +1552,7 @@ Le responsable du programme est le directeur général du Trésor.
 ### PROGRAMME P384 – Fonds de solidarité pour le développement
 
 <!-- tableau id=p064-t376 pages=64 -->
-Mission : Aide publique au développement Responsable du programme : Anne GRILLO, Directrice générale de la mondialisation
+- **Titre** : Mission : Aide publique au développement Responsable du programme : Anne GRILLO, Directrice générale de la mondialisation
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1622,7 +1610,7 @@ En ce sens, chaque ministère assure la gestion et le suivi des dispositifs lié
 ### PROGRAMME P851 – Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France
 
 <!-- tableau id=p066-t401 pages=66 -->
-Mission : Prêts à des États étrangers Responsable du programme : Bertrand DUMONT, Directeur général du Trésor
+- **Titre** : Mission : Prêts à des États étrangers Responsable du programme : Bertrand DUMONT, Directeur général du Trésor
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1659,7 +1647,7 @@ La responsable du programme est le directeur général du Trésor.
 ### PROGRAMME P852 – Prêts à des États étrangers pour consolidation de dettes envers la France
 
 <!-- tableau id=p067-t499 pages=67 -->
-Mission : Prêts à des États étrangers Responsable du programme : Bertrand DUMONT, Directeur général du Trésor
+- **Titre** : Mission : Prêts à des États étrangers Responsable du programme : Bertrand DUMONT, Directeur général du Trésor
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1699,7 +1687,7 @@ Le responsable du programme est le Directeur général du Trésor.
 ### PROGRAMME P853 – Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers
 
 <!-- tableau id=p069-t204 pages=69 -->
-Mission : Prêts à des États étrangers Responsable du programme : Bertrand DUMONT, Directeur général du Trésor
+- **Titre** : Mission : Prêts à des États étrangers Responsable du programme : Bertrand DUMONT, Directeur général du Trésor
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1734,7 +1722,7 @@ Depuis 2023, le programme revient à son rythme d’extinction sans ouverture de
 ### PROGRAMME P150 – Formations supérieures et recherche universitaire
 
 <!-- tableau id=p070-t449 pages=70 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Olivier GINEZ, Directeur général de l’enseignement supérieur et de l’insertion professionnelle
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Olivier GINEZ, Directeur général de l’enseignement supérieur et de l’insertion professionnelle
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1780,7 +1768,7 @@ Par ailleurs, Campus France, opérateur sous la double tutelle du MEAE et du MES
 ### PROGRAMME P172 – Recherches scientifiques et technologiques pluridisciplinaires
 
 <!-- tableau id=p072-t281 pages=72 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Jean-Luc Moullet, Directeur général de la recherche et de l'innovation
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Jean-Luc Moullet, Directeur général de la recherche et de l'innovation
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1832,7 +1820,7 @@ Enfin, lors de la Conférence des Nations unies sur l’eau qui se tiendra en d�
 ### PROGRAMME P117 – Charge de la dette et trésorerie de l'État (crédits évaluatifs)
 
 <!-- tableau id=p074-t663 pages=74 -->
-Mission : Engagements financiers de l'État Responsable du programme : Bertrand DUMONT, Directeur général du Trésor
+- **Titre** : Mission : Engagements financiers de l'État Responsable du programme : Bertrand DUMONT, Directeur général du Trésor
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1853,7 +1841,7 @@ Le montant comptabilisé en aide publique au développement correspond au surplu
 ### PROGRAMME P303 – Immigration et asile
 
 <!-- tableau id=p075-t524 pages=75 -->
-Mission : Immigration, asile et intégration Responsable du programme : Laurent TOUVET, Directeur général des étrangers en France
+- **Titre** : Mission : Immigration, asile et intégration Responsable du programme : Laurent TOUVET, Directeur général des étrangers en France
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2022,7 +2010,7 @@ Au sein du ministère de l’Europe et des Affaires étrangères, plusieurs dire
 ### PROGRAMME P731 – Opérations en capital intéressant les participations financières de l'État
 
 <!-- tableau id=p080-t190 pages=80 -->
-Mission : Participations financières de l'État Responsable du programme : Alexis ZAJDENWEBER, Commissaire aux participations de l'État
+- **Titre** : Mission : Participations financières de l'État Responsable du programme : Alexis ZAJDENWEBER, Commissaire aux participations de l'État
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2106,7 +2094,7 @@ Le responsable du programme est le Commissaire aux participations de l’État.
 ### PROGRAMME P185 – Diplomatie culturelle et d'influence
 
 <!-- tableau id=p082-t683 pages=82 -->
-Mission : Action extérieure de l'État Responsable du programme : Anne GRILLO, Directrice générale de la mondialisation
+- **Titre** : Mission : Action extérieure de l'État Responsable du programme : Anne GRILLO, Directrice générale de la mondialisation
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2168,7 +2156,7 @@ Par ailleurs, le MEAE s’appuie sur les opérateurs suivants :
 ### PROGRAMME P231 – Vie étudiante
 
 <!-- tableau id=p084-t332 pages=84 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Olivier GINEZ, Directeur général de l'enseignement supérieur et de l'insertion professionnelle
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Olivier GINEZ, Directeur général de l'enseignement supérieur et de l'insertion professionnelle
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2247,7 +2235,7 @@ Les principaux opérateurs du programme sont le réseau des œuvres universitair
 ### PROGRAMME P123 – Conditions de vie outre-mer
 
 <!-- tableau id=p087-t190 pages=87 -->
-Mission : Outre-mer Responsable du programme : Anne-Gaëlle BAUDOUIN, Directrice générale des outre-mer
+- **Titre** : Mission : Outre-mer Responsable du programme : Anne-Gaëlle BAUDOUIN, Directrice générale des outre-mer
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2290,7 +2278,7 @@ Prévu initialement à hauteur de 29 M€ en AE et 31 M€ en CP en 2025, le bes
 ### PROGRAMME P178 – Préparation et emploi des forces
 
 <!-- tableau id=p088-t295 pages=88 -->
-Mission : Défense Responsable du programme : Général d'armée aérienne Fabien Mandon, Chef d'état-major des Armées
+- **Titre** : Mission : Défense Responsable du programme : Général d'armée aérienne Fabien Mandon, Chef d'état-major des Armées
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2341,7 +2329,7 @@ D’autre part, SSA a cédé pour 226 567 € de dispositifs et matériels médi
 ### PROGRAMME P142 – Enseignement supérieur et recherche agricoles
 
 <!-- tableau id=p089-t297 pages=89 -->
-Mission : Recherche et enseignement supérieur Responsable du programme : Maud FAIPOUX, Directrice générale de l’enseignement et de la recherche
+- **Titre** : Mission : Recherche et enseignement supérieur Responsable du programme : Maud FAIPOUX, Directrice générale de l’enseignement et de la recherche
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2374,7 +2362,7 @@ Le pilotage de cette action est assuré par la direction générale de l’ensei
 ### PROGRAMME P152 – Gendarmerie nationale
 
 <!-- tableau id=p090-t468 pages=90 -->
-Mission : Sécurités Responsable du programme : Général d'armée Hubert BONNEAU, Directeur général de la gendarmerie nationale
+- **Titre** : Mission : Sécurités Responsable du programme : Général d'armée Hubert BONNEAU, Directeur général de la gendarmerie nationale
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2428,7 +2416,7 @@ Force armée, la gendarmerie participe aux opérations extérieures (OPEX) dans 
 ### PROGRAMME P155 – Soutien des ministères sociaux
 
 <!-- tableau id=p092-t387 pages=92 -->
-Mission : Travail, emploi et administration des ministères sociaux Responsable du programme : Evelyne SATONNET, Directrice des finances, des achats et des services
+- **Titre** : Mission : Travail, emploi et administration des ministères sociaux Responsable du programme : Evelyne SATONNET, Directrice des finances, des achats et des services
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2514,7 +2502,7 @@ En outre, Expertise France, filiale de l’Agence Française de Développement, 
 ### PROGRAMME P143 – Enseignement technique agricole
 
 <!-- tableau id=p094-t529 pages=94 -->
-Mission : Enseignement scolaire Responsable du programme : Maud FAIPOUX, Directrice générale de l’enseignement et de la recherche
+- **Titre** : Mission : Enseignement scolaire Responsable du programme : Maud FAIPOUX, Directrice générale de l’enseignement et de la recherche
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2552,7 +2540,7 @@ Le pilotage de cette action est assuré par la direction générale de l’ensei
 ### PROGRAMME P219 – Sport
 
 <!-- tableau id=p096-t190 pages=96 -->
-Mission : Sport, jeunesse et vie associative Responsable du programme : Jérôme FOURNIER, Directeur des sports
+- **Titre** : Mission : Sport, jeunesse et vie associative Responsable du programme : Jérôme FOURNIER, Directeur des sports
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2599,7 +2587,7 @@ A travers le soutien à la CONFEJES et l’appel à projets Coopération sportiv
 ### PROGRAMME P181 – Prévention des risques
 
 <!-- tableau id=p097-t505 pages=97 -->
-Mission : Écologie, développement et mobilité durables Responsable du programme : Régine ENGSTROM, Directrice générale de la prévention des risques par intérim
+- **Titre** : Mission : Écologie, développement et mobilité durables Responsable du programme : Régine ENGSTROM, Directrice générale de la prévention des risques par intérim
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2657,7 +2645,7 @@ Ces crédits sont imputés sur l’action 2 « Actions en faveur de la jeunesse 
 ### PROGRAMME P149 – Compétitivité et durabilité de l'agriculture et de l'agroalimentaire
 
 <!-- tableau id=p099-t562 pages=99 -->
-Mission : Agriculture et alimentation Responsable du programme : Serge LHERMITTE, Directeur général de la performance économique et environnementale des entreprises
+- **Titre** : Mission : Agriculture et alimentation Responsable du programme : Serge LHERMITTE, Directeur général de la performance économique et environnementale des entreprises
 
 | Numéro et intitulé du programme | Exécution 2025 › Autorisations d'engagement | Exécution 2025 › Crédits de paiement | LFI + LFRs 2026 › Autorisations d'engagement | LFI + LFRs 2026 › Crédits de paiement | PLF 2027 › Autorisations d'engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |

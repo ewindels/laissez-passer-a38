@@ -226,7 +226,7 @@ En ce qui concerne le secteur du cinéma et l’audiovisuel, le dispositif de so
 ##### Indicateur 1.1 : Diffusion de la presse (P180)
 
 <!-- tableau id=p012-t204 pages=12 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -247,7 +247,7 @@ Concernant l’évolution du nombre de visites des sites d’actualité ou d’i
 ##### Indicateur 2.1 : Fréquentation des bibliothèques (P334)
 
 <!-- tableau id=p012-t665 pages=12 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -307,7 +307,7 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | Total Prévision | 791 682 715 | 783 038 125 |  |
 | Total Exécution | 764 620 085 | 745 525 329 |  |
 
-* Répartition indicative par programme du plafond ministériel d’emplois
+- **Note** : * Répartition indicative par programme du plafond ministériel d’emplois
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -471,7 +471,7 @@ Enfin, le programme 180 « Presse et médias » porte, depuis 2017, les crédi
 #### 1.1 – Développement de produits et de marchés à fort potentiel de croissance
 
 <!-- tableau id=p021-t330 pages=21 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -496,7 +496,7 @@ Sources des données  : AFP.
 #### 1.2 – Croissance des charges
 
 <!-- tableau id=p021-t623 pages=21 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -535,7 +535,7 @@ Les charges de personnel progresseraient de 3,5 %.
 #### 2.1 – Diffusion de la presse
 
 <!-- tableau id=p022-t707 pages=22 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -575,7 +575,7 @@ Ces dernières années, une progression croissante de la fréquentation des serv
 #### 3.1 – Effet de levier des aides directes d'investissement à la presse
 
 <!-- tableau id=p023-t656 pages=23 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -596,7 +596,7 @@ Source des données : DGMIC
 #### 3.2 – Part de l'aide publique globale accordée à la presse d'information politique et générale
 
 <!-- tableau id=p024-t183 pages=24 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -631,7 +631,7 @@ En 2021, 99 % des aides directes ont profité aux titres d’information politi
 #### 4.1 – Part des subventions sélectives au sein du Fonds de soutien à l'expression radiophonique
 
 <!-- tableau id=p025-t232 pages=25 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -684,10 +684,8 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-##### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p027-t263 pages=27 lignes="Prévision LFI 2021|Consommation 2021" -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -708,10 +706,8 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 | Total des AE consommées |  | 21 884 287 | 253 866 069 | 275 750 356 |  |
 <!-- /tableau -->
 
-##### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p027-t537 pages=27 lignes="Prévision LFI 2021|Consommation 2021" -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
@@ -737,10 +733,8 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-##### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p028-t189 pages=28 lignes="Prévision LFI 2020|Consommation 2020" -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
@@ -758,10 +752,8 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 | Total des AE consommées 22 577 188 396 606 364 |  |  |  |  | 419 183 552 |
 <!-- /tableau -->
 
-##### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p028-t423 pages=28 lignes="Prévision LFI 2020|Consommation 2020" -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- |
@@ -782,10 +774,8 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 <!-- p. 29 -->
 <!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Médias, livre et industries culturelles Mission 29 -->
 
-##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p029-t152 pages=29 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2020 | Autorisations d'engagement › Ouvertes en 2021 | Autorisations d'engagement › Consommées* en 2021 | Crédits de paiement › Consommés* en 2020 | Crédits de paiement › Ouverts en 2021 | Crédits de paiement › Consommés* en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -800,15 +790,13 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Ouvertures et annulations* hors titre 2 |  | \+11 442 608 |  |  | \+17 642 601 |  |
 | Total* | 419 183 552 | 298 801 971 | 275 750 356 | 411 402 658 | 305 001 964 | 276 100 294 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-##### ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
-
 <!-- tableau id=p029-t503 pages=29 -->
-ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
+- **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 
 | Date designature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -816,10 +804,8 @@ ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 | Total |  | 32 707 303 |  | 38 907 296 |  |  |  |  |
 <!-- /tableau -->
 
-##### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p029-t631 pages=29 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date designature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -831,10 +817,8 @@ LOIS DE FINANCES RECTIFICATIVES
 <!-- p. 30 -->
 <!-- entete-page: 30 Médias, livre et industries culturelles Mission Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
-##### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p030-t136 pages=30 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -858,10 +842,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-##### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
-
-<!-- tableau id=p031-t386 pages=31 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
+<!-- tableau id=p031-t386 pages=31 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif 2020 | Chiffrage initial 2021 | Chiffrage actualisé 2021 |
 | --- | --- | --- | --- |
@@ -877,10 +860,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
 <!-- p. 32 -->
 <!-- entete-page: 32 Médias, livre et industries culturelles Mission Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
-##### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
-
-<!-- tableau id=p032-t177 pages=32 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
+<!-- tableau id=p032-t177 pages=32 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière principale | Chiffrage définitif 2020 | Chiffrage initial 2021 | Chiffrage actualisé 2021 |
 | --- | --- | --- | --- |
@@ -889,10 +871,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (
 | Total | 10 | 10 | 8 |
 <!-- /tableau -->
 
-##### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p032-t463 pages=32 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p032-t463 pages=32 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière subsidiaire | Chiffrage définitif 2020 | Chiffrage initial 2021 | Chiffrage actualisé 2021 |
 | --- | --- | --- | --- |
@@ -900,10 +881,9 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 | Total | 1 | 1 | 1 |
 <!-- /tableau -->
 
-##### DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
-
-<!-- tableau id=p032-t654 pages=32-33 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
+<!-- tableau id=p032-t654 pages=32-33 -->
+- **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts locaux contribuant au programme de manière subsidiaire | Chiffrage définitif 2020 | Chiffrage initial 2021 | Chiffrage actualisé 2021 |
 | --- | --- | --- | --- |
@@ -922,10 +902,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p034-t240 pages=34 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -945,13 +923,11 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 | Total des crédits consommés |  | 0 | 275 750 356 | 275 750 356 | 0 | 276 100 294 | 276 100 294 |
 | Crédits ouverts - crédits consommés |  |  | \+23 051 615 | \+23 051 615 |  | \+28 901 670 | \+28 901 670 |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
-##### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p034-t542 pages=34 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -993,10 +969,8 @@ La consommation des crédits du programme a atteint 275 750 356 € en AE et 
 
 Le reliquat de crédits disponibles sur crédits ouverts, s’élève au terme de la gestion 2021, à 14  385 499 € en AE (après annulation des REJB à hauteur de 8,67 M€) et 28 901 670 € en CP.
 
-##### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p035-t619 pages=35 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1011,10 +985,8 @@ Les crédits gelés au titre de la réserve de précaution ont fait l’objet d�
 <!-- p. 36 -->
 <!-- entete-page: 36 Médias, livre et industries culturelles Mission Justification au premier euro PLR 2021 -->
 
-##### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p036-t164 pages=36 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2021 |  | CP 2021 |
 | --- | --- | --- | --- |
@@ -1024,10 +996,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2021 (E4 = E1 – E2 – E3) | 23 051 615 | dont CP consommés en 2021 sur engagements 2021 (P4) | 7 790 637 |
 <!-- /tableau -->
 
-##### RESTES À PAYER
-
 <!-- tableau id=p036-t407 pages=36 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1074,10 +1044,8 @@ Le montant estimé des CP 2022 sur engagements non couverts par des paiements a
 
 ### Justification par action
 
-#### ACTION 01 – Relations financières avec l'AFP
-
 <!-- tableau id=p038-t213 pages=38 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 01 – Relations financières avec l'AFP
+- **Titre** : ACTION 01 – Relations financières avec l'AFP
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1085,10 +1053,8 @@ ACTION 01 – Relations financières avec l'AFP
 | + | Réalisation |  | 134 976 239 | 134 976 239 |  | 134 976 239 | 134 976 239 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p038-t384 pages=38 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1106,7 +1072,7 @@ Le cadre de relations entre l’État et l’Agence France-Presse (AFP), défini
 Le montant versé correspond au coût de la prestation achetée par l’État à l’Agence, soit la fourniture en continu de fils d’information pour l’ensemble de l’administration centrale de l’État (tous ministères confondus) et de ses services déconcentrés. L’identification des besoins de l’État a fait l’objet d’un travail dans chaque ministère, service par service. La tarification appliquée à ces besoins est identique à celle appliquée par l’Agence à ses autres clients mais un rabais commercial a été appliqué compte tenu de l’importance du contrat pour l’Agence. La convention d’abonnement a été prorogée par tacite reconduction pour une période de 5 ans à compter du 31 décembre 2018.
 
 <!-- tableau id=p038-t749 pages=38 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1122,10 +1088,8 @@ Les MIG sont les missions assignées par la loi de 1957 à l’Agence, soit une 
 
 Un nouveau COM a été signé pour 2019-2023 dans lequel a été acté le rehaussement de la dotation MIG pour soutenir le plan de transformation de l’Agence pour un montant total de 17 M€ dont 11 M€ au titre de 2019 et 6 M€ au titre de 2020 (dont 5,5 M€ d’avances versées en décembre 2019 et 0,5 M€ inscrits en LFI 2020). En 2021, la dotation MIG 2021 a été versée à hauteur de 113 320 859 €, comme prévu par la LFI.
 
-#### ACTION 02 – Aides à la presse
-
 <!-- tableau id=p039-t391 pages=39 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 02 – Aides à la presse
+- **Titre** : ACTION 02 – Aides à la presse
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1133,10 +1097,8 @@ ACTION 02 – Aides à la presse
 | + | Réalisation |  | 91 913 786 | 91 913 786 |  | 92 248 724 | 92 248 724 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p039-t541 pages=39 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1151,7 +1113,7 @@ ACTION 02 – Aides à la presse
 <!-- /tableau -->
 
 <!-- tableau id=p039-t731 pages=39 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1170,7 +1132,7 @@ Les dépenses de fonctionnement exécutées en 2021, soit 226 642 € en AE et 
 - au marché d’expertise des dossiers de bourses d’émergence et de programmes d’incubation du fonds de soutien à l’émergence et à l’innovation dans la presse (FSEIP).
 
 <!-- tableau id=p040-t232 pages=40 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1266,7 +1228,7 @@ L’aide attribuée au titre de la troisième section est destinée aux quotidie
 En LFI 2021, la dotation des quotidiens reste stabilisée à 9,155 M€. L’éligibilité du quotidien L’Opinion au dispositif, pour la cinquième année consécutive en 2021, a nécessité d’augmenter la dotation de 1,12 M€ en AE=CP (la dotation avait été augmentée de 1,24 M€ en gestion 2020, 1,11 M€ en gestion 2019 et 0,97 M€ en gestion 2018) pour la partie concernant les quotidiens, par redéploiement interne, afin de pouvoir maintenir au niveau de 2020 l’aide apportée aux trois autres principaux quotidiens bénéficiaires, particulièrement fragiles et centraux pour le maintien d’un paysage pluraliste d’information. La dotation finale du dispositif pour les quotidiens s’est ainsi élevée à 10,273 M€, pour 8 quotidiens éligibles en 2021.
 
 <!-- tableau id=p043-t266 pages=43 -->
-En 2021, les trois principaux bénéficiaires de ce dispositif (Libération, L’Humanité et La Croix) ont perçu 9 031 838 €, soit 88 % de l’aide destinée aux quotidiens (contre 87 % en 2020).
+- **Titre** : En 2021, les trois principaux bénéficiaires de ce dispositif (Libération, L’Humanité et La Croix) ont perçu 9 031 838 €, soit 88 % de l’aide destinée aux quotidiens (contre 87 % en 2020).
 
 |  | Nombre de bénéficiaires | Aide versée au titre de 2021 | Montant moyen de l’aide 2021 |
 | --- | --- | --- | --- |
@@ -1451,10 +1413,8 @@ En 2021, sur 100 dossiers examinés, 41 dossiers ont été attribués (en 2020, 
 <!-- p. 50 -->
 <!-- entete-page: 50 Médias, livre et industries culturelles Mission Justification au premier euro PLR 2021 -->
 
-#### ACTION 05 – Soutien aux médias de proximité
-
 <!-- tableau id=p050-t161 pages=50 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 05 – Soutien aux médias de proximité
+- **Titre** : ACTION 05 – Soutien aux médias de proximité
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1462,10 +1422,8 @@ ACTION 05 – Soutien aux médias de proximité
 | + | Réalisation |  | 1 870 878 | 1 870 878 |  | 1 885 878 | 1 885 878 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p050-t332 pages=50 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1485,10 +1443,8 @@ En 2021, 152 médias ont été soutenus, soit 11 médias de plus par rapport à 
 <!-- p. 51 -->
 <!-- entete-page: PLR 2021 Justification au premier euro Médias, livre et industries culturelles Mission 51 -->
 
-#### ACTION 06 – Soutien à l'expression radiophonique locale
-
 <!-- tableau id=p051-t161 pages=51 -->
-ACTION 06 – Soutien à l'expression radiophonique locale
+- **Titre** : ACTION 06 – Soutien à l'expression radiophonique locale
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1535,10 +1491,8 @@ Ce dispositif exceptionnel n’est pas reconduit en 2022. Le solde des crédits 
 
 Un premier appel à projet du fonds d'aide sélective aux auteurs de podcasts et de créations radiophoniques a été lancé au mois de septembre 2021 pour une dotation de 500 k€ financée en gestion. L'attribution des aides aux lauréats devant intervenir au premier semestre 2022 après travail de la commission d'examen des dossiers, ce fonds a donné lieu à un report de crédits sur l'exercice 2022.
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p052-t557 pages=52 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1579,10 +1533,8 @@ La différence entre le montant des aides accordées au titre de 2021, 31 924 99
 
 S’agissant du dispositif de soutien à la diffusion hertzienne terrestre de services de télévision à vocation locale et de radio, la consommation s’est élevée à 13 363 527 € en AE et en CP.
 
-#### ACTION 07 – Compagnie internationale de radio et télévision (CIRT)
-
 <!-- tableau id=p053-t607 pages=53 -->
-ACTION 07 – Compagnie internationale de radio et télévision (CIRT)
+- **Titre** : ACTION 07 – Compagnie internationale de radio et télévision (CIRT)
 
 | Action / Sous-action Prévision LFI y.c. FdC et AdP Réalisation | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1593,10 +1545,8 @@ ACTION 07 – Compagnie internationale de radio et télévision (CIRT)
 <!-- p. 54 -->
 <!-- entete-page: 54 Médias, livre et industries culturelles Mission Justification au premier euro PLR 2021 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p054-t152 pages=54 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1625,10 +1575,8 @@ Selon les dernières estimations, (les comptes 2020 n’étant pas encore dispon
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p055-t208 pages=55 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement | Prévision LFI 2021 › Autorisations d'engagement | Prévision LFI 2021 › Crédits de paiement | Réalisation 2021 › Autorisations d'engagement | Réalisation 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1770,7 +1718,7 @@ En ce qui concerne le secteur du cinéma, le dispositif de soutien exceptionnel 
 #### 1.1 – Fréquentation des bibliothèques
 
 <!-- tableau id=p063-t321 pages=63 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1809,7 +1757,7 @@ Sources des données :
 #### 1.2 – Amélioration de l'accès au document écrit
 
 <!-- tableau id=p064-t167 pages=64 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1852,7 +1800,7 @@ Bien évidemment, la crise sanitaire a profondément impacté les bibliothèques
 #### 2.1 – Renouvellement de la création éditoriale
 
 <!-- tableau id=p065-t672 pages=65 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1878,7 +1826,7 @@ Sources des données :
 #### 2.2 – Part de marché des librairies indépendantes
 
 <!-- tableau id=p066-t304 pages=66 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée | 2021 Réalisation | 2023 Cible PAP 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1933,10 +1881,8 @@ Il convient de rappeler que cette augmentation de la part de marché des librair
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-##### 2021 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p068-t263 pages=68 lignes="Prévision LFI 2021|Consommation 2021" -->
-2021 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2021 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1951,10 +1897,8 @@ Il convient de rappeler que cette augmentation de la part de marché des librair
 | Total des AE consommées |  | 250 317 244 | 10 885 000 | 174 423 598 | 53 243 887 | 488 869 729 |  |
 <!-- /tableau -->
 
-##### 2021 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p068-t480 pages=68 lignes="Prévision LFI 2021|Consommation 2021" -->
-2021 / CRÉDITS DE PAIEMENT
+- **Titre** : 2021 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1974,10 +1918,8 @@ Il convient de rappeler que cette augmentation de la part de marché des librair
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-##### 2020 / AUTORISATIONS D'ENGAGEMENT
-
 <!-- tableau id=p069-t189 pages=69 lignes="Prévision LFI 2020|Consommation 2020" -->
-2020 / AUTORISATIONS D'ENGAGEMENT
+- **Titre** : 2020 / AUTORISATIONS D'ENGAGEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1989,10 +1931,8 @@ Il convient de rappeler que cette augmentation de la part de marché des librair
 | Total des AE consommées 331 213 254 6 899 000 362 576 211 27 385 172 |  |  |  |  |  |  | 728 073 637 |
 <!-- /tableau -->
 
-##### 2020 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p069-t358 pages=69 lignes="Prévision LFI 2020|Consommation 2020" -->
-2020 / CRÉDITS DE PAIEMENT
+- **Titre** : 2020 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2004,10 +1944,8 @@ Il convient de rappeler que cette augmentation de la part de marché des librair
 | Total des CP consommés 331 374 990 14 489 500 363 353 812 25 839 780 |  |  |  |  |  |  | 735 058 081 |
 <!-- /tableau -->
 
-##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p069-t578 pages=69-70 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d'engagement › Consommées* en 2020 | Autorisations d'engagement › Ouvertes en 2021 | Autorisations d'engagement › Consommées* en 2021 | Crédits de paiement › Consommés* en 2020 | Crédits de paiement › Ouverts en 2021 | Crédits de paiement › Consommés* en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2027,16 +1965,14 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 | Ouvertures et annulations* hors titre 2 |  | \+157 152 118 |  |  | \+161 105 933 |  |
 | Total* | 728 073 637 | 492 880 744 | 488 869 729 | 735 058 081 | 478 036 161 | 469 425 036 |
 
-* y.c. FdC et AdP
+- **Note** : * y.c. FdC et AdP
 <!-- /tableau -->
 
 <!-- p. 70 -->
 <!-- entete-page: 70 Médias, livre et industries culturelles Mission Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
-##### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p070-t289 pages=70 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d'engagement › Ouvertes en 2020 | Autorisations d'engagement › Prévues en LFI pour 2021 | Autorisations d'engagement › Ouvertes en 2021 | Crédits de paiement › Ouverts en 2020 | Crédits de paiement › Prévus en LFI pour 2021 | Crédits de paiement › Ouverts en 2021 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2047,10 +1983,8 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-##### ARRÊTÉS DE RATTACHEMENT DE FDC
-
 <!-- tableau id=p070-t539 pages=70 -->
-ARRÊTÉS DE RATTACHEMENT DE FDC
+- **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
 
 | Mois designature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2059,10 +1993,8 @@ ARRÊTÉS DE RATTACHEMENT DE FDC
 | Total |  | 1 485 000 |  | 1 485 000 |  |  |  |  |
 <!-- /tableau -->
 
-##### ARRÊTÉS DE REPORT DE FDC
-
 <!-- tableau id=p070-t680 pages=70 -->
-ARRÊTÉS DE REPORT DE FDC
+- **Titre** : ARRÊTÉS DE REPORT DE FDC
 
 | Date designature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2073,10 +2005,8 @@ ARRÊTÉS DE REPORT DE FDC
 <!-- p. 71 -->
 <!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Médias, livre et industries culturelles Mission 71 -->
 
-##### ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
-
 <!-- tableau id=p071-t136 pages=71 -->
-ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
+- **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 
 | Date designature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2084,10 +2014,8 @@ ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 | Total |  | 10 581 805 |  | 11 086 120 |  |  |  |  |
 <!-- /tableau -->
 
-##### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p071-t264 pages=71 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date designature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2095,10 +2023,8 @@ DÉCRETS DE TRANSFERT
 | Total |  | 118 000 000 |  | 118 000 000 |  |  |  |  |
 <!-- /tableau -->
 
-##### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p071-t392 pages=71 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date designature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2106,10 +2032,8 @@ DÉCRETS DE VIREMENT
 | Total |  | 668 234 |  | 668 234 |  |  |  |  |
 <!-- /tableau -->
 
-##### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p071-t520 pages=71 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date designature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2118,10 +2042,8 @@ LOIS DE FINANCES RECTIFICATIVES
 | Total |  | 27 910 561 |  | 27 910 561 |  | 1 493 482 |  | 1 493 482 |
 <!-- /tableau -->
 
-##### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p071-t661 pages=71 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2145,10 +2067,9 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
-##### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
-
-<!-- tableau id=p072-t406 pages=72-73 unite="(en millions d'euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
+<!-- tableau id=p072-t406 pages=72-73 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
+- **Unité** : (en millions d'euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif 2020 | Chiffrage initial 2021 | Chiffrage actualisé 2021 |
 | --- | --- | --- | --- |
@@ -2171,10 +2092,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
 
 ### Éléments transversaux au programme
 
-##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
-
 <!-- tableau id=p074-t258 pages=74 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
+- **Titre** : ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2188,13 +2107,11 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
 | Total des crédits consommés |  | 0 | 488 869 729 | 488 869 729 | 0 | 469 425 036 | 469 425 036 |
 | Crédits ouverts - crédits consommés |  |  | \+4 011 015 | \+4 011 015 |  | \+8 611 125 | \+8 611 125 |
 
-* hors FdC et AdP pour les montants de la LFI
+- **Note** : * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
 
-##### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p074-t510 pages=74 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2240,10 +2157,8 @@ La consommation des crédits du programme s’élève à 488,87 M€ en AE et 4
 
 Le reliquat de crédits disponibles sur crédits ouverts s’élève ainsi, au terme de la gestion 2021, à 2  289 530 € en AE et à 8 611 125 € en CP.
 
-##### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p075-t552 pages=75 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2262,10 +2177,8 @@ Avant mise en place du schéma de fin de gestion qui prévoyait son dégel inté
 <!-- p. 76 -->
 <!-- entete-page: 76 Médias, livre et industries culturelles Mission Justification au premier euro PLR 2021 -->
 
-##### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p076-t184 pages=76 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
 |  | AE 2021 |  | CP 2021 |
 | --- | --- | --- | --- |
@@ -2275,10 +2188,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'
 | › AE non affectées non engagées au 31/12/2021 (E4 = E1 – E2 – E3) | 4 011 015 | dont CP consommés en 2021 sur engagements 2021 (P4) | 451 985 766 |
 <!-- /tableau -->
 
-##### RESTES À PAYER
-
 <!-- tableau id=p076-t427 pages=76 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2347,10 +2258,8 @@ Le montant prévisionnel des CP 2022 sur engagements non couverts au 31/12/2021,
 
 ### Justification par action
 
-#### ACTION 01 – Livre et lecture
-
 <!-- tableau id=p078-t213 pages=78 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 01 – Livre et lecture
+- **Titre** : ACTION 01 – Livre et lecture
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2358,10 +2267,8 @@ ACTION 01 – Livre et lecture
 | + | Réalisation |  | 309 981 534 | 309 981 534 |  | 290 370 619 | 290 370 619 |
 <!-- /tableau -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p078-t364 pages=78 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2381,7 +2288,7 @@ ACTION 01 – Livre et lecture
 <!-- /tableau -->
 
 <!-- tableau id=p078-t639 pages=78 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -2417,10 +2324,8 @@ Les dépenses de fonctionnement exécutées en 2021 correspondent par ailleurs a
 
 - à diverses dépenses de fonctionnement (11 006 €).
 
-##### Subventions pour charges de service public (219 815 368 € en AE et en CP) :
-
 <!-- tableau id=p079-t448 pages=79 -->
-Subventions pour charges de service public (219 815 368 € en AE et en CP) :
+- **Titre** : Subventions pour charges de service public (219 815 368 € en AE et en CP) :
 
 | En € | AE | CP |
 | --- | --- | --- |
@@ -2460,7 +2365,7 @@ Un apport de 8 809 000 € est réalisé par la BnF sur crédits propres issu
 La participation de la BnF s’effectue par l’abondement d’un fonds de concours (n°1 -2-00434), permettant au ministère de la Culture (P334) de verser les crédits à l’OPPIC, opérateur en charge des travaux.
 
 <!-- tableau id=p080-t568 pages=80 -->
-S’agissant plus spécialement du programme 334, l’échéancier actualisé de l’opération, compte tenu des montants exécutés en 2021, est le suivant :
+- **Titre** : S’agissant plus spécialement du programme 334, l’échéancier actualisé de l’opération, compte tenu des montants exécutés en 2021, est le suivant :
 
 | En M€ | AE | CP |
 | --- | --- | --- |
@@ -2478,7 +2383,7 @@ Les crédits d’intervention, prévus à hauteur de 17 384 979 € en AE et 
 <!-- entete-page: PLR 2021 Justification au premier euro Médias, livre et industries culturelles Mission 81 -->
 
 <!-- tableau id=p081-t158 pages=81 -->
-Ces crédits sont mobilisés aux niveaux central et déconcentré. La consommation des crédits d’intervention en 2021 s’est établie à 15 818 621 € en AE et 15 817 421 € en CP, répartis comme suit :
+- **Titre** : Ces crédits sont mobilisés aux niveaux central et déconcentré. La consommation des crédits d’intervention en 2021 s’est établie à 15 818 621 € en AE et 15 817 421 € en CP, répartis comme suit :
 
 | Synthèse des dépenses d'intervention de l'action 01 "Livre" | AE | CP |
 | --- | --- | --- |
@@ -2593,7 +2498,7 @@ Conformément à la recommandation formulée par la Cour dans le cadre de la not
 <!-- entete-page: 84 Médias, livre et industries culturelles Mission Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p084-t128 pages=84 -->
-P361 Transmission des savoirs et démocratisation de la culture :  "EAC Livre et lecture"
+- **Titre** : P361 Transmission des savoirs et démocratisation de la culture :  "EAC Livre et lecture"
 
 | en M€ › Interventions financées sur crédits centraux | Consommation › AE | CP |
 | --- | --- | --- |
@@ -2630,10 +2535,8 @@ P361 Transmission des savoirs et démocratisation de la culture :  "EAC Livre e
 
 Total budget général 447,13 427,51
 
-#### ACTION 02 – Industries culturelles
-
 <!-- tableau id=p084-t699 pages=84 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
-ACTION 02 – Industries culturelles
+- **Titre** : ACTION 02 – Industries culturelles
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2644,10 +2547,8 @@ ACTION 02 – Industries culturelles
 <!-- p. 85 -->
 <!-- entete-page: PLR 2021 Justification au premier euro Médias, livre et industries culturelles Mission 85 -->
 
-##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
-
 <!-- tableau id=p085-t152 pages=85 -->
-ÉLÉMENTS DE LA DÉPENSE PAR NATURE
+- **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 | Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -2750,10 +2651,8 @@ Ces dépenses correspondent à des dotations exceptionnelles versées au Centre 
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
-##### RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
-
 <!-- tableau id=p088-t208 pages=88 -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 | Opérateur financé (Programme chef de file) Nature de la dépense | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement | Prévision LFI 2021 › Autorisations d'engagement | Prévision LFI 2021 › Crédits de paiement | Réalisation 2021 › Autorisations d'engagement | Réalisation 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2789,10 +2688,8 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
-##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p089-t169 pages=89 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
-EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Opérateur |  | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2818,19 +2715,17 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 | + | Prévision 2021 | 222 | 3 098 | 25 | 5 | 6 | 0 |
 | + | Réalisation 2021 | 208 | 2 998 | 33 | 6 | 3 | 0 |
 
-* Les emplois sous plafond 2021 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2021 ou, le cas échéant, en lois de finances rectificatives 2021
+- **Note** : * Les emplois sous plafond 2021 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2021 ou, le cas échéant, en lois de finances rectificatives 2021
 <!-- /tableau -->
 
-##### SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
-
 <!-- tableau id=p089-t494 pages=89 -->
-SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
+- **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
 
 |  | Prévision ETPT | Réalisation ETPT |
 | --- | --- | --- |
 | Emplois sous plafond 2021 * | 3 098 | 2 998 |
 
-* Ces emplois sous plafond font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2021 ou, le cas échéant, en lois de finances rectificatives 2021
+- **Note** : * Ces emplois sous plafond font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2021 ou, le cas échéant, en lois de finances rectificatives 2021
 <!-- /tableau -->
 
 <!-- tableau id=p089-t569 pages=89 -->
@@ -2839,10 +2734,8 @@ SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'
 | Schéma d'emplois 2021 en ETP | -4 | -4 |
 <!-- /tableau -->
 
-##### FISCALITÉ AFFECTÉE AUX OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
-
 <!-- tableau id=p089-t670 pages=89 -->
-FISCALITÉ AFFECTÉE AUX OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
+- **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
 | Intitulé de l’opérateur | Compte financier 2020 | Budget initial 2021 | Compte financier 2021 |
 | --- | --- | --- | --- |
@@ -2872,10 +2765,9 @@ La fréquentation physique a légèrement augmenté par rapport au début de la 
 
 La BnF a entrepris une démarche d’envergure pour repenser sa stratégie immobilière en l’articulant avec la gestion de ses collections ce qui a conduit, d’une part, à élaborer un nouveau schéma d’implantation de ses collections et, d’autre part, à redéfinir le schéma directeur immobilier de l’établissement (SDI), démarche qui s’est achevée en 2021 et dont la mise en œuvre interviendra à compter de 2022. Pour déterminer la localisation du futur centre de conservation, la BnF a procédé à un Appel à manifestation d'intérêt (AMI), dont l’objectif était d’identifier un foncier répondant à des critères précis (terrain exempt de risques pour le type de bâtiment envisagé, éloignement de moins de deux heures de Paris en transports en commun et de trois heures en voiture, qualité de l’environnement urbain, notamment) ainsi qu’un partenaire à même de participer au financement de l'investissement et de nouer une coopération culturelle forte. Au total, 54 collectivités territoriales de 7 régions et 29 départements ont répondu en proposant 72 fonciers. La BnF a retenu la proposition de site d’Amiens, projet porté par Amiens Métropole et soutenu par la ville d’Amiens, le département de la Somme et la région Hauts-de-France. Le nouveau pôle doit permettre de regrouper un conservatoire national de la presse et un centre de conservation pour ses collections.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p090-t669 pages=90-91 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p090-t669 pages=90-91 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement | Prévision LFI 2021 › Autorisations d'engagement | Prévision LFI 2021 › Crédits de paiement | Réalisation 2021 › Autorisations d'engagement | Réalisation 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2923,10 +2815,9 @@ Les crédits versés à partir du programme 363 "Compétitivité" de la mission 
 
 Avertissement Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p092-t204 pages=92 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p092-t204 pages=92 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2021 | Compte financier 2021 * | Produits | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- | --- | --- | --- |
@@ -2943,13 +2834,12 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice |  |  | Résultat : perte | 1 356 | 710 |
 | Total : équilibre du CR | 253 483 | 252 613 | Total : équilibre du CR | 253 483 | 252 613 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p092-t503 pages=92 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p092-t503 pages=92 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2021 | Compte financier 2021 * | Ressources | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- | --- | --- | --- |
@@ -2961,16 +2851,15 @@ COMPTE DE RÉSULTAT
 | Total des emplois Augmentation du fonds de roulement | 50 815 | 44 826 | Total des ressources | 40 632 | 39 316 |
 |  |  |  | Diminution du fonds de roulement | 10 183 | 5 510 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 93 -->
 <!-- entete-page: PLR 2021 Médias, livre et industries culturelles Opérateurs Mission 93 -->
 
-##### TRÉSORERIE
-
-<!-- tableau id=p093-t141 pages=93 unite="(en milliers d'euros)" -->
-TRÉSORERIE
+<!-- tableau id=p093-t141 pages=93 -->
+- **Titre** : TRÉSORERIE
+- **Unité** : (en milliers d'euros)
 
 | Compte financier 2020 | Budget initial 2021 | Compte financier 2021 |
 | --- | --- | --- |
@@ -2985,10 +2874,9 @@ Le résultat de l’année 2021 (-710 k€) est supérieur aux prévisions initi
 
 La capacité d'auto-financement est nettement supérieure aux prévisions, s’établissant à 4 M€ contre 1,6 M€ prévu initialement. La diminution du niveau des investissements (-6 M€) conduit à constater des niveaux de trésorerie (47,9 M€) et de fonds de roulement (43,4 M€) plus élevés que prévus, mais en baisse de respectivement -4,7 M€ et - 5,5 M€ par rapport à l'exercice 2020.
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p093-t400 pages=93 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p093-t400 pages=93 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2021 › AE | Budget initial 2021 › CP | Compte financier 2021 * › AE | Compte financier 2021 * › CP |
 | --- | --- | --- | --- | --- |
@@ -2999,10 +2887,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Total des dépenses AE (A) CP (B) | 258 469 | 252 426 | 241 445 | 235 288 |
 | dont contributions employeur au CAS pensions | 28 480 | 28 480 | 0 | 0 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p093-t560 pages=93 unite="(en milliers d'euros)" -->
+<!-- tableau id=p093-t560 pages=93 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- |
 | Recettes globalisées | 223 831 | 221 256 |
@@ -3019,16 +2909,15 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 0 | 0 |
 | Solde budgétaire (déficit) (D2 = B – C) | 11 410 | 8 998 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 94 -->
 <!-- entete-page: 94 Médias, livre et industries culturelles Mission Opérateurs PLR 2021 -->
 
-##### DÉPENSES PAR DESTINATION
-
-<!-- tableau id=p094-t141 pages=94 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DÉPENSES PAR DESTINATION
+<!-- tableau id=p094-t141 pages=94 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DÉPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3043,13 +2932,12 @@ DÉPENSES PAR DESTINATION
 | Total | Budget initial | 145 738 | 59 459 | 55 873 | 0 | 0 | 53 272 | 50 815 | 258 469 | 252 426 |
 | + | Compte financier * | 147 669 | 52 037 | 49 839 | 0 | 0 | 41 740 | 37 780 | 241 445 | 235 288 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p094-t355 pages=94 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p094-t355 pages=94 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- |
@@ -3063,10 +2951,12 @@ DÉPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 0 | 0 |
 | Total des besoins | 13 210 | 9 285 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p094-t545 pages=94 unite="(en milliers d'euros)" -->
+<!-- tableau id=p094-t545 pages=94 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 0 |
@@ -3079,7 +2969,7 @@ DÉPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 13 210 | 847 |
 | Total des financements | 13 210 | 9 285 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 Le solde budgétaire de l’année 2021 (-9 M€) a été impacté par la crise sanitaire à hauteur de 3 M€ (-2 M€ de recettes et +1 M€ de dépenses). Il est toutefois en amélioration par rapport aux prévisions initiales grâce à une baisse des dépenses (-6,8 % soit -17,1 M€), de l’enveloppe de fonctionnement (-10,8 % soit -6 M€) et d’investissement (-25,6 % soit -13 M€). Au demeurant, la diminution des recettes est marquée (-6,1 % soit -14,7 M€) notamment par une baisse des recettes fléchées (-70,7 % soit -12,2 M€) dont notamment les recettes propres fléchées (-11 M€), correspondant à des dépenses d’investissement. En conséquence, le solde budgétaire, bien que déficitaire, est en amélioration de -11,4 M€ à -9 M€.
@@ -3095,10 +2985,8 @@ Les dépenses d’investissement (37,8 M€) sont significativement inférieure
 
 Les besoins de trésorerie s’établissent au CF 2021 à 4,68 M€ contre 13,21 M€ initialement prévus. Cette amélioration de la situation est due à la diminution du déficit budgétaire entre le BI 2021 et le CF 2021 mais aussi au versement de la première part de la subvention pour la Grande commande photographique inscrite dans les opérations pour compte de tiers (sa comptabilisation sera opérée au fur et à mesure de la concrétisation des dépenses).
 
-##### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p095-t430 pages=95 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2020 (1) | Prévision 2021 (2) | Réalisation 2021 |
 | --- | --- | --- | --- |
@@ -3154,10 +3042,9 @@ Sans attendre la fermeture du Centre, des travaux limités en site occupé, init
 
 Enfin, en matière de rationalisation des fonctions support, après avoir dématérialisé en 2020 la chaîne de la dépense, la Bpi a entrepris en 2021 de refondre son système d’information de gestion. En 2021, elle a conclu un marché d’assistance à maîtrise d’ouvrage, refondu les processus relatifs à la gestion financière, aux marchés et aux contrats, et lancé un appel d’offres pour le choix d’un progiciel financier.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p097-t238 pages=97 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p097-t238 pages=97 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement | Prévision LFI 2021 › Autorisations d'engagement | Prévision LFI 2021 › Crédits de paiement | Réalisation 2021 › Autorisations d'engagement | Réalisation 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3181,10 +3068,9 @@ La dotation en fonds propres connaît une diminution de -15 032 € en AE et -
 
 Avertissement Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p098-t204 pages=98 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p098-t204 pages=98 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2021 | Compte financier 2021 * | Produits | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- | --- | --- | --- |
@@ -3201,13 +3087,12 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice | 10 | 1 047 | Résultat : perte |  |  |
 | Total : équilibre du CR | 7 801 | 7 760 | Total : équilibre du CR | 7 801 | 7 760 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p098-t489 pages=98 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p098-t489 pages=98 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2021 | Compte financier 2021 * | Ressources | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- | --- | --- | --- |
@@ -3219,13 +3104,12 @@ COMPTE DE RÉSULTAT
 | Total des emplois | 3 863 | 807 | Total des ressources | 3 622 | 4 811 |
 | Augmentation du fonds de roulement |  | 4 004 | Diminution du fonds de roulement | 241 |  |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-##### TRÉSORERIE
-
-<!-- tableau id=p098-t702 pages=98 unite="(en milliers d'euros)" -->
-TRÉSORERIE
+<!-- tableau id=p098-t702 pages=98 -->
+- **Titre** : TRÉSORERIE
+- **Unité** : (en milliers d'euros)
 
 | Compte financier 2020 | Budget initial 2021 | Compte financier 2021 |
 | --- | --- | --- |
@@ -3241,10 +3125,9 @@ Les produits sont légèrement en deçà des prévisions initiales (-0,5 %, soi
 
 La capacité d'auto-financement est nettement supérieure aux prévisions, s’établissant à 1,2 M€ contre 0,2 M€ initialement prévu. La diminution importante du niveau d’investissement (-3,1 M€), principalement liée à la suspension de l’échéancier de versement des crédits à l’OPPIC dans le cadre des travaux de rénovation, génère un niveau de trésorerie et de fonds de roulement plus élevé que prévu.
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p099-t267 pages=99 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p099-t267 pages=99 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2021 › AE | Budget initial 2021 › CP | Compte financier 2021 * › AE | Compte financier 2021 * › CP |
 | --- | --- | --- | --- | --- |
@@ -3255,10 +3138,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Total des dépenses AE (A) CP (B) | 8 655 | 11 054 | 7 090 | 6 808 |
 | dont contributions employeur au CAS pensions | 0 | 0 | 0 | 0 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p099-t427 pages=99 unite="(en milliers d'euros)" -->
+<!-- tableau id=p099-t427 pages=99 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- |
 | Recettes globalisées | 7 301 | 7 283 |
@@ -3275,13 +3160,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 0 | 3 941 |
 | Solde budgétaire (déficit) (D2 = B – C) | 241 | 0 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-##### DÉPENSES PAR DESTINATION
-
-<!-- tableau id=p099-t701 pages=99-100 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DÉPENSES PAR DESTINATION
+<!-- tableau id=p099-t701 pages=99-100 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DÉPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3298,16 +3182,15 @@ DÉPENSES PAR DESTINATION
 | Total | Budget initial | 3 096 | 4 019 | 4 095 | 0 | 0 | 1 540 | 3 863 | 8 655 | 11 054 |
 | + | Compte financier * | 2 577 | 3 568 | 3 471 | 0 | 0 | 946 | 761 | 7 090 | 6 808 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 100 -->
 <!-- entete-page: 100 Médias, livre et industries culturelles Mission Opérateurs PLR 2021 -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p100-t316 pages=100 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p100-t316 pages=100 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- |
@@ -3321,10 +3204,12 @@ DÉPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 0 | 903 |
 | Total des besoins | 241 | 3 954 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p100-t506 pages=100 unite="(en milliers d'euros)" -->
+<!-- tableau id=p100-t506 pages=100 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 3 941 |
@@ -3337,7 +3222,7 @@ DÉPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 241 | 0 |
 | Total des financements | 241 | 3 954 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 Le solde budgétaire s’élève à +3 940 825 € à l’issue de l’exercice 2021. Ce solde budgétaire positif s’explique principalement par l’écart entre les recettes encaissées au titre du projet de rénovation et le décalage du versement des CP à l’OPPIC, suite à l’annonce du report du projet de rénovation de la Bpi dans le cadre du schéma directeur du Centre Pompidou.
@@ -3351,10 +3236,8 @@ Les dépenses de fonctionnement sont inférieures aux prévisions initiales (-45
 
 Le taux d’exécution des dépenses d’investissement (61,4 % en AE et 19,7 % en CP) s’explique essentiellement par la suspension des versements de crédits de rénovation à l’OPPIC à la suite de l’annonce du report du projet de rénovation.
 
-##### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p101-t328 pages=101 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2020 (1) | Prévision 2021 (2) | Réalisation 2021 |
 | --- | --- | --- | --- |
@@ -3396,10 +3279,9 @@ Le CA comprend 25 membres, outre le président de l’établissement : sept repr
 
 Le CP comporte 40 membres représentants des organisations directement concernées par l'action de l’établissement. Il émet un avis consultatif préalable à l’examen par le CA de certains projets de délibération, et peut également examiner toute question intéressant l’évolution du secteur ou l’activité de l’établissement, organiser des groupes de travail aux fins d’éclairer le CA au titre de son expertise sectorielle et professionnelle ou formuler toutes recommandations utiles au CA.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p102-t506 pages=102 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p102-t506 pages=102 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement | Prévision LFI 2021 › Autorisations d'engagement | Prévision LFI 2021 › Crédits de paiement | Réalisation 2021 › Autorisations d'engagement | Réalisation 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3438,10 +3320,9 @@ La dotation budgétaire 2021 du CNM connaît plusieurs écarts par rapport aux d
 
 Avertissement Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p103-t385 pages=103 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p103-t385 pages=103 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2021 | Compte financier 2021 * | Produits | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- | --- | --- | --- |
@@ -3458,16 +3339,15 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice |  | 96 063 | Résultat : perte | 83 704 |  |
 | Total : équilibre du CR | 285 014 | 273 665 | Total : équilibre du CR | 285 014 | 273 665 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 104 -->
 <!-- entete-page: 104 Médias, livre et industries culturelles Mission Opérateurs PLR 2021 -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p104-t141 pages=104 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p104-t141 pages=104 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2021 | Compte financier 2021 * | Ressources | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- | --- | --- | --- |
@@ -3479,13 +3359,12 @@ COMPTE DE RÉSULTAT
 | Total des emplois | 89 043 | 1 923 | Total des ressources | 998 | 96 369 |
 | Augmentation du fonds de roulement |  | 94 446 | Diminution du fonds de roulement | 88 045 |  |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-##### TRÉSORERIE
-
-<!-- tableau id=p104-t368 pages=104 unite="(en milliers d'euros)" -->
-TRÉSORERIE
+<!-- tableau id=p104-t368 pages=104 -->
+- **Titre** : TRÉSORERIE
+- **Unité** : (en milliers d'euros)
 
 | Compte financier 2020 | Budget initial 2021 | Compte financier 2021 |
 | --- | --- | --- |
@@ -3494,10 +3373,9 @@ TRÉSORERIE
 
 Le résultat de l’année 2021 (+96 M€) ainsi que la trésorerie en fin d'exercice (234 M€) sont exceptionnels et largement supérieurs aux prévisions initiales en raison du volume important des subventions de l’État perçues en cours d’année 2021 visant à alimenter des dispositifs de soutien et de sauvegarde de l'ensemble de la filière musicale, dont une partie des crédits a finalement vocation à être consommée en 2022 du fait de la persistance d’une situation sanitaire dégradée au cours de l’année et du décalage de la reprise d’activité du secteur que celle-ci a induit.
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p104-t547 pages=104 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p104-t547 pages=104 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2021 › AE | Budget initial 2021 › CP | Compte financier 2021 * › AE | Compte financier 2021 * › CP |
 | --- | --- | --- | --- | --- |
@@ -3508,13 +3386,15 @@ AUTORISATIONS BUDGÉTAIRES
 | Total des dépenses AE (A) CP (B) | 286 883 | 247 441 | 195 094 | 161 923 |
 | dont contributions employeur au CAS pensions | 120 | 120 | 113 | 113 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 105 -->
 <!-- entete-page: PLR 2021 Médias, livre et industries culturelles Opérateurs Mission 105 -->
 
-<!-- tableau id=p105-t130 pages=105 unite="(en milliers d'euros)" -->
+<!-- tableau id=p105-t130 pages=105 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- |
 | Recettes globalisées | 26 710 | 24 682 |
@@ -3531,13 +3411,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 0 | 110 137 |
 | Solde budgétaire (déficit) (D2 = B – C) | 48 481 | 0 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-##### DÉPENSES PAR DESTINATION
-
-<!-- tableau id=p105-t394 pages=105 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DÉPENSES PAR DESTINATION
+<!-- tableau id=p105-t394 pages=105 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DÉPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3554,13 +3433,12 @@ DÉPENSES PAR DESTINATION
 | Total | Budget initial | 8 400 | 8 429 | 7 164 | 267 835 | 229 990 | 2 220 | 1 887 | 286 883 | 247 441 |
 | + | Compte financier * | 7 223 | 5 417 | 4 956 | 181 118 | 149 125 | 1 336 | 619 | 195 094 | 161 923 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p105-t639 pages=105 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p105-t639 pages=105 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- |
@@ -3574,13 +3452,15 @@ DÉPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 0 | 105 870 |
 | Total des besoins | 51 969 | 115 591 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 106 -->
 <!-- entete-page: 106 Médias, livre et industries culturelles Mission Opérateurs PLR 2021 -->
 
-<!-- tableau id=p106-t140 pages=106 unite="(en milliers d'euros)" -->
+<!-- tableau id=p106-t140 pages=106 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 110 137 |
@@ -3593,7 +3473,7 @@ DÉPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 50 954 | 0 |
 | Total des financements | 51 969 | 115 591 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 Le solde budgétaire de l’année 2021 (+110 M€) revêt un caractère exceptionnel en raison de la crise sanitaire, du fait d’importantes dotations budgétaires réalisées en cours d’année au titre du soutien aux acteurs de la filière musicale, dont une partie seulement a été effectivement engagée en 2021, du fait :
@@ -3602,10 +3482,8 @@ Le solde budgétaire de l’année 2021 (+110 M€) revêt un caractère excep
 
 - d'une reprogrammation d'une partie importante de ces dotations en 2022, en raison d’une reprise d’activité du secteur musical plus tardive que prévue du fait de la succession des vagues épidémiques et du maintien de restrictions au cours de l’année 2021. Le report de l'attribution de ces aides provoque mécaniquement la hausse du fonds de roulement de l'établissement.
 
-##### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p106-t492 pages=106 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2020 (1) | Prévision 2021 (2) | Réalisation 2021 |
 | --- | --- | --- | --- |
@@ -3663,10 +3541,9 @@ En matière immobilière, le CNL répond depuis 2019 à ses obligations régleme
 
 Le CNL prépare un nouveau contrat d’objectif et de performance dont le projet devrait aboutir en 2022.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p108-t346 pages=108 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p108-t346 pages=108 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement | Prévision LFI 2021 › Autorisations d'engagement | Prévision LFI 2021 › Crédits de paiement | Réalisation 2021 › Autorisations d'engagement | Réalisation 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3693,10 +3570,9 @@ Dans une année encore fortement marquée par les conséquences économiques de 
 
 Avertissement Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p109-t204 pages=109 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p109-t204 pages=109 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2021 | Compte financier 2021 * | Produits | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- | --- | --- | --- |
@@ -3713,13 +3589,12 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice | 397 |  | Résultat : perte |  | 2 548 |
 | Total : équilibre du CR | 23 992 | 38 894 | Total : équilibre du CR | 23 992 | 38 894 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p109-t489 pages=109 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p109-t489 pages=109 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2021 | Compte financier 2021 * | Ressources | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- | --- | --- | --- |
@@ -3731,13 +3606,12 @@ COMPTE DE RÉSULTAT
 | Total des emplois | 1 372 | 3 854 | Total des ressources | 2 299 | 1 797 |
 | Augmentation du fonds de roulement | 927 |  | Diminution du fonds de roulement |  | 2 057 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-##### TRÉSORERIE
-
-<!-- tableau id=p109-t691 pages=109 unite="(en milliers d'euros)" -->
-TRÉSORERIE
+<!-- tableau id=p109-t691 pages=109 -->
+- **Titre** : TRÉSORERIE
+- **Unité** : (en milliers d'euros)
 
 | Compte financier 2020 | Budget initial 2021 | Compte financier 2021 |
 | --- | --- | --- |
@@ -3751,10 +3625,9 @@ Le niveau final du fonds de roulement s’élève à 30,8 M€, dont 3,5 M€ 
 <!-- p. 110 -->
 <!-- entete-page: 110 Médias, livre et industries culturelles Mission Opérateurs PLR 2021 -->
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p110-t177 pages=110 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p110-t177 pages=110 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2021 › AE | Budget initial 2021 › CP | Compte financier 2021 * › AE | Compte financier 2021 * › CP |
 | --- | --- | --- | --- | --- |
@@ -3765,10 +3638,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Total des dépenses AE (A) CP (B) | 24 079 | 24 421 | 40 464 | 38 330 |
 | dont contributions employeur au CAS pensions | 297 | 297 | 0 | 0 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p110-t337 pages=110 unite="(en milliers d'euros)" -->
+<!-- tableau id=p110-t337 pages=110 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- |
 | Recettes globalisées | 23 962 | 24 066 |
@@ -3785,13 +3660,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 0 | 0 |
 | Solde budgétaire (déficit) (D2 = B – C) | 367 | 1 970 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-##### DÉPENSES PAR DESTINATION
-
-<!-- tableau id=p110-t601 pages=110 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DÉPENSES PAR DESTINATION
+<!-- tableau id=p110-t601 pages=110 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DÉPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3806,16 +3680,15 @@ DÉPENSES PAR DESTINATION
 | Total | Budget initial | 3 800 | 2 359 | 2 701 | 17 848 | 17 848 | 72 | 72 | 24 079 | 24 421 |
 | + | Compte financier * | 3 613 | 3 452 | 2 418 | 33 328 | 32 231 | 72 | 67 | 40 464 | 38 330 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 111 -->
 <!-- entete-page: PLR 2021 Médias, livre et industries culturelles Opérateurs Mission 111 -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p111-t141 pages=111 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p111-t141 pages=111 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- |
@@ -3829,10 +3702,12 @@ DÉPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 32 | 0 |
 | Total des besoins | 1 723 | 3 412 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-<!-- tableau id=p111-t332 pages=111 unite="(en milliers d'euros)" -->
+<!-- tableau id=p111-t332 pages=111 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 0 |
@@ -3845,17 +3720,15 @@ DÉPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 0 | 494 |
 | Total des financements | 1 723 | 3 412 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 Le solde budgétaire de l’année 2021 est déficitaire de -1,97 M€. Il aurait été déficitaire de -4,1 M€ sans un versement en toute fin d’exercice d’une subvention de 2,1 M€ au titre de la modernisation des librairies, dans le cadre du plan de relance, en anticipation d'aides qui seront versées en 2022.
 
 Ce déficit 2021 est imputable au décalage entre l'encaissement de dotations exceptionnelles en 2020 pour soutenir le secteur face à la crise sanitaire et le décaissement de nombreuses aides correspondantes en 2021, le solde budgétaire de l'exercice 2020 était ainsi de +11,47 M€.
 
-##### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p111-t630 pages=111 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 | Emplois rémunérés par l'opérateur : – sous plafond – hors plafond dont contrats aidés dont apprentis | Réalisation 2020 (1) › 49 49 | Prévision 2021 (2) › 49 49 | Réalisation 2021 › 50 50 |
 | --- | --- | --- | --- |
@@ -3918,10 +3791,9 @@ Concernant l’activité de l’établissement, un service de l’attractivité 
 <!-- p. 114 -->
 <!-- entete-page: 114 Médias, livre et industries culturelles Mission Opérateurs PLR 2021 -->
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p114-t149 pages=114 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p114-t149 pages=114 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement | Prévision LFI 2021 › Autorisations d'engagement | Prévision LFI 2021 › Crédits de paiement | Réalisation 2021 › Autorisations d'engagement | Réalisation 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3962,10 +3834,9 @@ Les autres crédits enregistrés correspondent aux contributions du ministère d
 
 Avertissement Le compte financier de l’opérateur n’a pas été certifié par un commissaire aux comptes.
 
-##### COMPTE DE RÉSULTAT
-
-<!-- tableau id=p115-t204 pages=115 unite="(en milliers d'euros)" -->
-COMPTE DE RÉSULTAT
+<!-- tableau id=p115-t204 pages=115 -->
+- **Titre** : COMPTE DE RÉSULTAT
+- **Unité** : (en milliers d'euros)
 
 | Charges | Budget initial 2021 | Compte financier 2021 * | Produits | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- | --- | --- | --- |
@@ -3982,13 +3853,12 @@ COMPTE DE RÉSULTAT
 | Résultat : bénéfice |  | 82 199 | Résultat : perte | 49 591 |  |
 | Total : équilibre du CR | 903 185 | 1 013 383 | Total : équilibre du CR | 903 185 | 1 013 383 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-##### ÉVOLUTION DE LA SITUATION PATRIMONIALE
-
-<!-- tableau id=p115-t489 pages=115 unite="(en milliers d'euros)" -->
-ÉVOLUTION DE LA SITUATION PATRIMONIALE
+<!-- tableau id=p115-t489 pages=115 -->
+- **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
+- **Unité** : (en milliers d'euros)
 
 | Emplois | Budget initial 2021 | Compte financier 2021 * | Ressources | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- | --- | --- | --- |
@@ -4000,16 +3870,15 @@ COMPTE DE RÉSULTAT
 | Total des emplois | 153 641 | 78 369 | Total des ressources | 65 760 | 175 412 |
 | Augmentation du fonds de roulement |  | 97 043 | Diminution du fonds de roulement | 87 881 |  |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 116 -->
 <!-- entete-page: 116 Médias, livre et industries culturelles Mission Opérateurs PLR 2021 -->
 
-##### TRÉSORERIE
-
-<!-- tableau id=p116-t141 pages=116 unite="(en milliers d'euros)" -->
-TRÉSORERIE
+<!-- tableau id=p116-t141 pages=116 -->
+- **Titre** : TRÉSORERIE
+- **Unité** : (en milliers d'euros)
 
 | Compte financier 2020 | Budget initial 2021 | Compte financier 2021 |
 | --- | --- | --- |
@@ -4030,10 +3899,9 @@ L’exécution 2021 se traduit par une capacité d’autofinancement de 92,9 M�
 
 Le niveau du fonds de roulement au 31/12/2021 (804,0 M€) est en augmentation de 97,0 M€ par rapport au niveau constaté au 31/12/2020. Cette évolution tient essentiellement au résultat de l’établissement s’élevant à 82,8  M€, mais également à la mise sous séquestre de sommes dans le cadre des contrôles fiscaux diligentés par le CNC notamment sur la taxe sur les services de télévision distributeur (+13,6 M€ en 2021).
 
-##### AUTORISATIONS BUDGÉTAIRES
-
-<!-- tableau id=p116-t612 pages=116 unite="(en milliers d'euros)" -->
-AUTORISATIONS BUDGÉTAIRES
+<!-- tableau id=p116-t612 pages=116 -->
+- **Titre** : AUTORISATIONS BUDGÉTAIRES
+- **Unité** : (en milliers d'euros)
 
 | Dépenses | Budget initial 2021 › AE | Budget initial 2021 › CP | Compte financier 2021 * › AE | Compte financier 2021 * › CP |
 | --- | --- | --- | --- | --- |
@@ -4044,13 +3912,15 @@ AUTORISATIONS BUDGÉTAIRES
 | Total des dépenses AE (A) CP (B) | 882 653 | 894 337 | 923 315 | 874 304 |
 | dont contributions employeur au CAS pensions | 1 367 | 1 367 | 1 275 | 1 275 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 117 -->
 <!-- entete-page: PLR 2021 Médias, livre et industries culturelles Opérateurs Mission 117 -->
 
-<!-- tableau id=p117-t130 pages=117 unite="(en milliers d'euros)" -->
+<!-- tableau id=p117-t130 pages=117 -->
+- **Unité** : (en milliers d'euros)
+
 | Recettes | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- |
 | Recettes globalisées | 805 249 | 968 290 |
@@ -4067,13 +3937,12 @@ AUTORISATIONS BUDGÉTAIRES
 | Solde budgétaire (excédent) (D1 = C – B) | 0 | 96 812 |
 | Solde budgétaire (déficit) (D2 = B – C) | 87 898 | 0 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-##### DÉPENSES PAR DESTINATION
-
-<!-- tableau id=p117-t394 pages=117 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
-DÉPENSES PAR DESTINATION
+<!-- tableau id=p117-t394 pages=117 lignes="Budget initial|Compte financier *" -->
+- **Titre** : DÉPENSES PAR DESTINATION
+- **Unité** : (en milliers d'euros)
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4094,13 +3963,12 @@ DÉPENSES PAR DESTINATION
 | Total | Budget initial | 33 883 | 33 681 | 36 338 | 731 529 | 744 887 | 83 560 | 79 230 | 882 653 | 894 337 |
 | + | Compte financier * | 32 434 | 51 935 | 51 359 | 759 890 | 713 307 | 79 056 | 77 204 | 923 315 | 874 304 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
-##### ÉQUILIBRE FINANCIER
-
-<!-- tableau id=p117-t702 pages=117-118 unite="(en milliers d'euros)" -->
-ÉQUILIBRE FINANCIER
+<!-- tableau id=p117-t702 pages=117-118 -->
+- **Titre** : ÉQUILIBRE FINANCIER
+- **Unité** : (en milliers d'euros)
 
 | Besoins | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- |
@@ -4114,13 +3982,15 @@ DÉPENSES PAR DESTINATION
 | › Abondement de la trésorerie non fléchée | 0 | 107 491 |
 | Total des besoins | 89 686 | 111 211 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 <!-- p. 118 -->
 <!-- entete-page: 118 Médias, livre et industries culturelles Mission Opérateurs PLR 2021 -->
 
-<!-- tableau id=p118-t250 pages=118 unite="(en milliers d'euros)" -->
+<!-- tableau id=p118-t250 pages=118 -->
+- **Unité** : (en milliers d'euros)
+
 | Financements | Budget initial 2021 | Compte financier 2021 * |
 | --- | --- | --- |
 | Solde budgétaire (excédent) (D1) | 0 | 96 812 |
@@ -4133,7 +4003,7 @@ DÉPENSES PAR DESTINATION
 | › Prélèvement sur la trésorerie non fléchée | 87 118 | 0 |
 | Total des financements | 89 686 | 111 211 |
 
-* Voté
+- **Note** : * Voté
 <!-- /tableau -->
 
 Le solde budgétaire enregistré en 2021 s’élève à +96,8 M€, contre -87,9 M€ anticipés au stade du BI 2021. Ce solde s’explique principalement, comme en 2020, par le décalage entre le versement des dotations exceptionnelles de l’État dans le contexte de crise sanitaire et le décaissement effectif des sommes qu’elles financent.
@@ -4157,10 +4027,8 @@ Dans le détail :
 
 L’exécution 2021 se traduit par une progression de 109,9 M€ du niveau de la trésorerie par rapport à 2020. Elle s’explique principalement par le solde budgétaire dégagé sur l’exercice 2021 (96,8 M€) mais aussi par la mise sous séquestre de sommes issues de redressements fiscaux (13,6 M€) dans l’attente du dénouement contentieux de ces affaires.
 
-##### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p119-t238 pages=119 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2020 (1) | Prévision 2021 (2) | Réalisation 2021 |
 | --- | --- | --- | --- |
@@ -4213,10 +4081,9 @@ A la lumière des opérations déployées pour le déménagement des collections
 
 De plus, le site de Bercy, mis à disposition par l’État, montre des signes de vieillissement et nécessite des dépenses d’entretien de plus en plus importantes. L’établissement d’un PPI en lien avec ses tutelles est l’une des priorités de la Cinémathèque.
 
-##### FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
-
-<!-- tableau id=p120-t628 pages=120 unite="(en milliers d'euros)" -->
-FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+<!-- tableau id=p120-t628 pages=120 -->
+- **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
+- **Unité** : (en milliers d'euros)
 
 | Programme intéressé Nature de la dépense | Réalisation 2020 › Autorisations d'engagement | Réalisation 2020 › Crédits de paiement | Prévision LFI 2021 › Autorisations d'engagement | Prévision LFI 2021 › Crédits de paiement | Réalisation 2021 › Autorisations d'engagement | Réalisation 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4242,10 +4109,8 @@ Elle est complétée par des subventions ponctuelles allouées aux projets de la
 
 Par ailleurs, depuis plusieurs années la DRAC Île-de-France apporte son soutien aux enseignements obligatoires et facultatifs d’option cinéma auprès de lycées de l’académie de Paris. En 2021, la Cinémathèque a ainsi bénéficié d’une subvention de 11 865€.
 
-##### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p121-t335 pages=121 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2020 (1) | Prévision 2021 (2) | Réalisation 2021 |
 | --- | --- | --- | --- |

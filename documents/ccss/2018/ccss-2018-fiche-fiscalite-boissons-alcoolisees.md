@@ -56,10 +56,8 @@ Outre les droits de consommation, une cotisation sur les boissons alcooliques, p
 <!-- p. 2 -->
 <!-- entete-page: 3 • Eclairages -->
 
-### Tableau 1 ● Tarifs des droits d’accises et de la cotisation sur les boissons alcooliques en 2018
-
 <!-- tableau id=p002-t069 pages=2 -->
-Tableau 1  ●  Tarifs des droits d’accises et de la cotisation sur les boissons alcooliques en 2018
+- **Titre** : Tableau 1  ●  Tarifs des droits d’accises et de la cotisation sur les boissons alcooliques en 2018
 
 |  | Catégorie fiscale | Tarifs applicables |
 | --- | --- | --- |
@@ -76,7 +74,7 @@ Tableau 1  ●  Tarifs des droits d’accises et de la cotisation sur les boisso
 | ›› Cotisation sur les boissons alcooliques | Rhums et alcools de cru produits et consommés dans les DOM (taux dérogatoire*) Vins doux naturels et aux vins de liqueurs AOP de plus de 18° (taux réduit*) Autres produits intermédiaires de plus de 18° Bières de plus de 18° (taux réduit*) | 0,04 € par décilitre 18,89 €/hectolitre 47,20 €/hectolitre 2,97 €/degré/hectolitre |
 | › | Bières de plus de 18° produites par une petite brasserie (taux réduit*) | 1,49 €/degré/hectolitre |
 
-* Cf. infra ; notes de bas de page 11 et 12. Source : arrêté du 22 décembre 2017 fixant pour 2018 le tarif des droits d'accises sur les alcools et les boissons alcooliques, le tarif des contributions prévues aux articles 1613 ter et 1613 quater du code général des impôts, ainsi que le tarif de la cotisation prévue à l'article L. 245-9 du code de la sécurité sociale.
+- **Note** : * Cf. infra ; notes de bas de page 11 et 12. Source : arrêté du 22 décembre 2017 fixant pour 2018 le tarif des droits d'accises sur les alcools et les boissons alcooliques, le tarif des contributions prévues aux articles 1613 ter et 1613 quater du code général des impôts, ainsi que le tarif de la cotisation prévue à l'article L. 245-9 du code de la sécurité sociale.
 <!-- /tableau -->
 
 ## La taxe « Premix » a permis de décourager la consommation de ces boissons
@@ -163,10 +161,8 @@ Corse
 <!-- p. 4 -->
 <!-- entete-page: 3 • Eclairages -->
 
-### Tableau 3 ● synthèse de la fiscalité applicable par type de boisson (droits d’accise et cotisation)
-
 <!-- tableau id=p004-t076 pages=4 -->
-Tableau 3 ● synthèse de la fiscalité applicable par type de boisson (droits d’accise et cotisation)
+- **Titre** : Tableau 3 ● synthèse de la fiscalité applicable par type de boisson (droits d’accise et cotisation)
 
 | Type de produit | Hypothèse de titrage | Taxation par hectolitre d’alcool pur | Taxation pour un litre de boisson |
 | --- | --- | --- | --- |
@@ -182,7 +178,7 @@ Tableau 3 ● synthèse de la fiscalité applicable par type de boisson (droits 
 | ››› Rhum produit et consommé dans les DOM* | 40° vol. | De 107,32 € à 154,73 €* | De 0,43 € à 0,62 €* |
 | ››› Rhum des DOM exporté en métropole | 40° vol. | 1 430,02 € | 5,72 € |
 
-* Selon le DOM et le type de boisson concernés (cf. tableau 2). Source : DSS.
+- **Note** : * Selon le DOM et le type de boisson concernés (cf. tableau 2). Source : DSS.
 <!-- /tableau -->
 
 ### Graphique 1 ● Comparaison des niveaux de taxation par type de produit, pour un litre de boisson

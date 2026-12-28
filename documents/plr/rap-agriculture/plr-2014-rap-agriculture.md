@@ -109,10 +109,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 
 # Agriculture, alimentation, forêt et affaires rurales
 
-### MISSION
-
 <!-- tableau id=p007-t289 pages=7 -->
-MISSION
+- **Titre** : MISSION
 
 | AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES |  |
 | --- | --- |
@@ -156,10 +154,8 @@ Enfin, le MAAF est pleinement engagé dans le plan d’action sur la réforme de
 
 ### OBJECTIF : Développer et promouvoir la production agricole sous signes officiels de qualité
 
-### Indicateur 154-1.1 Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U)
-
 <!-- tableau id=p009-t274 pages=9 -->
-Indicateur 154-1.1 Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U)
+- **Titre** : Indicateur 154-1.1 Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U)
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n°154 ) | Unité | Réalisation 2014 |
 | --- | --- | --- |
@@ -168,10 +164,8 @@ Indicateur 154-1.1 Part des superficies cultivées en agriculture biologique dan
 
 ### OBJECTIF : Favoriser l’attractivité des territoires ruraux
 
-### Indicateur 154-4.1 Taux de renouvellement des chefs d’exploitation
-
 <!-- tableau id=p009-t423 pages=9 -->
-Indicateur 154-4.1 Taux de renouvellement des chefs d’exploitation
+- **Titre** : Indicateur 154-4.1 Taux de renouvellement des chefs d’exploitation
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 4 du programme n°154 ) | Unité | Réalisation 2014 |
 | --- | --- | --- |
@@ -180,10 +174,8 @@ Indicateur 154-4.1 Taux de renouvellement des chefs d’exploitation
 
 ### OBJECTIF : Prévenir et réduire les risques sanitaires liés à la production primaire dans le respect de l'environnement et de l'activité économique
 
-### Indicateur 206-1.2 Nombre de doses unités de pesticides (indicateur Ecophyto)
-
 <!-- tableau id=p009-t574 pages=9 -->
-Indicateur 206-1.2 Nombre de doses unités de pesticides (indicateur Ecophyto)
+- **Titre** : Indicateur 206-1.2 Nombre de doses unités de pesticides (indicateur Ecophyto)
 
 | Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n°206 ) | Unité | Réalisation 2014 |
 | --- | --- | --- |
@@ -405,10 +397,8 @@ Les regroupements d’organisations de producteurs ont continué en 2014 en s'in
 
 Le taux de renouvellement des chefs d’exploitation est en légère diminution en 2014 : 58,20 % contre 62 % en 2013. Cette baisse est liée à la fois à une légère augmentation des départs en retraite et une légère diminution du nombre d’installations aidées. Parallèlement, le coût budgétaire moyen pour l’État d’une installation aidée par hectare est en diminution de 369 € à 266 € en raison de l’augmentation du taux de cofinancement du fonds européen pour le développement rural (FEADER, à 80 % à compter de 2014) et des taux d’intérêts faibles, réduisant ainsi le recours aux prêts bonifiés.
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p016-t527 pages=16 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -437,7 +427,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 ### INDICATEUR 1.1 mission Part des superficies cultivées en agriculture biologique dans la superficie agricole utilisée (S.A.U)
 
 <!-- tableau id=p017-t308 pages=17 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -478,7 +468,7 @@ Le programme « Ambition Bio 2017 » lancé par le gouvernement en 2014 a mobili
 ### INDICATEUR 2.1 Évolution des regroupements d’organisations de producteurs
 
 <!-- tableau id=p018-t336 pages=18 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -497,7 +487,7 @@ Mode de calcul : l’indicateur rapporte le nombre de fusions cumulées de 2002 
 ### INDICATEUR 2.2 Taux de pénétration de l'assurance récolte
 
 <!-- tableau id=p018-t702 pages=18 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -532,7 +522,7 @@ S’agissant de l’assurance récolte, les résultats relatifs à la campagne d
 ### INDICATEUR 3.1 Part des surfaces agricoles contractualisées en zone Natura 2000 sur le total des surfaces agricoles en Natura 2000
 
 <!-- tableau id=p020-t232 pages=20 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -553,7 +543,7 @@ La réalisation de cet indicateur en 2014 n’est pas connue à ce stade, les pa
 ### INDICATEUR 4.1 mission Taux de renouvellement des chefs d’exploitation
 
 <!-- tableau id=p020-t725 pages=20 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -572,7 +562,7 @@ Sources des données : ASP (OSIRIS), caisse centrale de la mutualité sociale ag
 ### INDICATEUR 4.2 Part des exploitations en zones défavorisées dans l'ensemble des exploitations
 
 <!-- tableau id=p021-t288 pages=21 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -591,7 +581,7 @@ Sources des données : service de la statistique et de la prospective (SSP), rec
 ### INDICATEUR 4.3 Coût moyen pour l'Etat de l'installation aidée par hectare installé
 
 <!-- tableau id=p021-t583 pages=21 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -622,7 +612,7 @@ S’agissant de la part des exploitations en zones défavorisées, les données 
 ### INDICATEUR 5.1 Coût de gestion des aides PAC
 
 <!-- tableau id=p022-t540 pages=22 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -654,10 +644,8 @@ Le coût de mise en œuvre des aides du premier pilier augmente ainsi légèreme
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p024-t255 pages=24 lignes="Prévision LFI 2014|Consommation 2014" -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -678,10 +666,8 @@ Le coût de mise en œuvre des aides du premier pilier augmente ainsi légèreme
 | Total des AE consommées |  | 702 739 813 | 16 797 | 1 186 375 696 | 19 240 000 | 1 908 372 306 |  |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p024-t552 pages=24 lignes="Prévision LFI 2014|Consommation 2014" -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -707,10 +693,8 @@ Le coût de mise en œuvre des aides du premier pilier augmente ainsi légèreme
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p025-t255 pages=25 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -728,10 +712,8 @@ Le coût de mise en œuvre des aides du premier pilier augmente ainsi légèreme
 | Total des AE consommées |  | 256 938 538 | 2 951 | 1 289 624 816 | 22 204 095 |  | 1 568 770 400 |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p025-t508 pages=25 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -752,10 +734,8 @@ Le coût de mise en œuvre des aides du premier pilier augmente ainsi légèreme
 <!-- p. 26 -->
 <!-- entete-page: 26 Économie et développement durable de l'agriculture et des territoires Programme n° 154 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p026-t237 pages=26 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2013 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Consommées en 2014 (*) | Crédits de paiement › Consommés en 2013 (*) | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Consommés en 2014 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -781,10 +761,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 <!-- p. 27 -->
 <!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 154 27 -->
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p027-t237 pages=27 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2013 | Autorisations d’engagement › Prévues en LFI pour 2014 | Autorisations d’engagement › Ouvertes en 2014 | Crédits de paiement › Ouverts en 2013 | Crédits de paiement › Prévus en LFI pour 2014 | Crédits de paiement › Ouverts en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -798,30 +776,24 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p028-t274 pages=28 -->
-ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/03/2014 |  | 145 560 |  | 145 560 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p028-t382 pages=28 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/03/2014 |  | 5 407 682 |  | 4 014 388 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p028-t489 pages=28 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -832,10 +804,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 | Total | 0 | 271 931 | 0 | 271 931 |  |  |  |  |
 <!-- /tableau -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p028-t644 pages=28 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -847,10 +817,8 @@ LOIS DE FINANCES RECTIFICATIVES
 <!-- p. 29 -->
 <!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 154 29 -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p029-t138 pages=29 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -866,10 +834,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2014 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2014. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2014.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (21)
-
-<!-- tableau id=p030-t352 pages=30-33 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (21)
+<!-- tableau id=p030-t352 pages=30-33 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (21)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif pour 2013 | Chiffrage initial pour 2014 | Chiffrage actualisé pour 2014 |
 | --- | --- | --- | --- |
@@ -908,10 +875,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (21)
 <!-- p. 33 -->
 <!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 154 33 -->
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (5)
-
-<!-- tableau id=p033-t302 pages=33 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (5)
+<!-- tableau id=p033-t302 pages=33 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (5)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts locaux, prises en charge par l'État, contribuant au programme de manière principale | Chiffrage définitif pour 2013 | Chiffrage initial pour 2014 | Chiffrage actualisé pour 2014 |
 | --- | --- | --- | --- |
@@ -930,10 +896,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT 
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p034-t224 pages=34 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -956,10 +920,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT 
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p034-t536 pages=34 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -993,10 +955,8 @@ Les mouvements réglementaires et lois de finances rectificatives ayant affecté
 
 271 931 € de fonds de concours (FDC) ont été rattachés en 2014, dont 66 668 € de FDC rattachés le 31 décembre 2014 ont fait l’objet d’une ouverture de crédit postérieure à la fin de l’exercice 2014. Il s’agit de quatre FDC qui concernent la participation de l’Union européenne aux dépenses d’assistance technique des programmes de la politique de développement rural.
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p035-t262 pages=35 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1011,7 +971,7 @@ La mise en réserve initiale s’élève à 6,3 % des crédits ouverts en LFI co
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p035-t481 pages=35 -->
-Génération CPER 2007-2013
+- **Titre** : Génération CPER 2007-2013
 
 | Action | PAP 2014 › Rappel du montant initial | Prévision 2014 › Autorisations d’engagement | Prévision 2014 › Crédits de paiement | Consommation 2014 › Autorisations d’engagement | Consommation 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
@@ -1021,10 +981,9 @@ Génération CPER 2007-2013
 | Total | 954 730 000 | 66 020 000 | 126 409 900 | 769 348 000 | 561 430 000 |
 <!-- /tableau -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p035-t681 pages=35-36 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p035-t681 pages=35-36 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -1057,10 +1016,8 @@ SUBVENTIONS AUX OPÉRATEURS
 <!-- p. 37 -->
 <!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 37 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p037-t161 pages=37 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -1071,7 +1028,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p037-t403 pages=37 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1140,10 +1097,8 @@ Il convient de noter que le solde des engagements non couverts par des paiements
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 11 Adaptation des filières à l'évolution des marchés
-
 <!-- tableau id=p039-t220 pages=39 -->
-ACTION N° 11 Adaptation des filières à l'évolution des marchés
+- **Titre** : ACTION N° 11 Adaptation des filières à l'évolution des marchés
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1153,10 +1108,8 @@ ACTION N° 11 Adaptation des filières à l'évolution des marchés
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p039-t371 pages=39 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1210,7 +1163,7 @@ Ces crédits relèvent de la catégorie « transferts aux entreprises ». Des re
 ### Aides aux dispositifs de promotion des produits et d’orientation des filières : AE = 650 € CP = 22 965 €
 
 <!-- tableau id=p040-t342 pages=40 -->
-Ces crédits relèvent de la catégorie « transferts aux entreprises ». L’exécution réelle est de 1 119 € en AE. La différence provient de désengagements sur années antérieures à hauteur de 468 €.
+- **Titre** : Ces crédits relèvent de la catégorie « transferts aux entreprises ». L’exécution réelle est de 1 119 € en AE. La différence provient de désengagements sur années antérieures à hauteur de 468 €.
 
 | SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC | AE = 277 300 € | CP = 207 726 € |
 | --- | --- | --- |
@@ -1222,10 +1175,8 @@ Ces crédits relèvent de la catégorie « transferts aux entreprises ». L’ex
 
 Ces crédits relèvent de la catégorie « transferts aux entreprises ».
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p040-t511 pages=40 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie › Transferts aux ménages | Autorisations d’engagement Crédits de paiement › Prévision LFI | Autorisations d’engagement Crédits de paiement › Consommation Prévision LFI Consommation › -1 019 0 |
 | --- | --- | --- |
@@ -1355,10 +1306,8 @@ Les crédits réellement exécutés s’élèvent à 3 683 582 € en AE et 2 56
 
 Ces crédits relèvent de la catégorie « transferts aux entreprises ».
 
-### Aides aux dispositifs de promotion des produits et d’orientation des filières :
-
 <!-- tableau id=p043-t528 pages=43 -->
-Aides aux dispositifs de promotion des produits et d’orientation des filières :
+- **Titre** : Aides aux dispositifs de promotion des produits et d’orientation des filières :
 
 | Ces crédits relèvent de la catégorie « transferts aux entreprises ». | AE = 1 053 295 € | CP = 1 038 453 € |
 | --- | --- | --- |
@@ -1427,10 +1376,8 @@ L’exécution en AE=CP correspond à des contributions obligatoires du ministè
 
 Les crédits réellement exécutés sont de 104 900 € en AE=CP. Les crédits prévus à la LFI 2014 (121 900 € en AE=CP) ont été sous-exécutés en raison de versements (17 000 € en AE=CP) qui n’ont pas aboutis.
 
-### Erreurs d’imputations :
-
 <!-- tableau id=p044-t675 pages=44 -->
-Erreurs d’imputations :
+- **Titre** : Erreurs d’imputations :
 
 | Aides aux industries agroalimentaires : | AE = 2 952 158 € | CP = 3 560 291 € |
 | --- | --- | --- |
@@ -1444,10 +1391,8 @@ Ces crédits relèvent de la catégorie « transferts aux entreprises ».
 <!-- p. 45 -->
 <!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 45 -->
 
-### ACTION N° 12 Gestion des crises et des aléas de la production
-
 <!-- tableau id=p045-t162 pages=45 -->
-ACTION N° 12 Gestion des crises et des aléas de la production
+- **Titre** : ACTION N° 12 Gestion des crises et des aléas de la production
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1457,10 +1402,8 @@ ACTION N° 12 Gestion des crises et des aléas de la production
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p045-t313 pages=45 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI Consommation | Crédits de paiement › Prévision LFI Consommation |
 | --- | --- | --- |
@@ -1475,10 +1418,8 @@ Des crédits ont été exécutés sur cette catégorie au titre du marché pour 
 
 L’exécution de ce dispositif est présenté dans la partie « prêts et avances ».
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p045-t549 pages=45 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1534,10 +1475,8 @@ Les crédits inscrits en LFI 2014 (1 850 000 € en AE et 1 841 733 € en CP) o
 
 Les crédits ouverts en LFI 2014 de 8 000 € en AE=CP ont été sous exécutés de 2 000 €.
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p046-t740 pages=46 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1558,10 +1497,8 @@ Ces crédits ont été versés à la Caisse Centrale de Réassurance (CCR) pour 
 
 Les crédits inscrits en LFI 2014 (25 100 000 € en AE=CP) ont été sous-exécutés à hauteur de 5 860 000 € en AE et 5 815 024 € en CP. Cette sous-exécution correspond notamment à la mise en réserve de précaution de 2 136 345 € en AE=CP et à un redéploiement, en raison de moindres prises en charge d’indemnisations des FMSE, vers d’autres dispositifs.
 
-### ACTION N° 13 Appui au renouvellement et à la modernisation des exploitations agricoles
-
 <!-- tableau id=p047-t358 pages=47 -->
-ACTION N° 13 Appui au renouvellement et à la modernisation des exploitations agricoles
+- **Titre** : ACTION N° 13 Appui au renouvellement et à la modernisation des exploitations agricoles
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1571,10 +1508,8 @@ ACTION N° 13 Appui au renouvellement et à la modernisation des exploitations a
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p047-t509 pages=47 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI Consommation | Crédits de paiement › Prévision LFI Consommation |
 | --- | --- | --- |
@@ -1598,10 +1533,8 @@ L’ensemble des crédits de cette sous-action ont été exécutés dans la cat�
 <!-- p. 48 -->
 <!-- entete-page: 48 Économie et développement durable de l'agriculture et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p048-t150 pages=48 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1624,10 +1557,8 @@ L’exécution totale de la sous-action est de 40 081 128 €en AE=CP. Ces dispo
 
 Par ailleurs, 44 000 € en AE=CP relatifs au paiement des réserves parlementaires ont été imputés en catégorie « transferts aux autres collectivités ».
 
-### Erreur d’imputation :
-
 <!-- tableau id=p048-t443 pages=48 -->
-Erreur d’imputation :
+- **Titre** : Erreur d’imputation :
 
 | Stages à l’installation : | AE = 34 700 € | CP = 4 562 874 € |
 | --- | --- | --- |
@@ -1697,10 +1628,8 @@ Les crédits inscrits en LFI (41 000 € en AE=CP) ont été sur exécutés à h
 <!-- p. 50 -->
 <!-- entete-page: 50 Économie et développement durable de l'agriculture et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
-### ACTION N° 14 Gestion équilibrée et durable des territoires
-
 <!-- tableau id=p050-t162 pages=50 -->
-ACTION N° 14 Gestion équilibrée et durable des territoires
+- **Titre** : ACTION N° 14 Gestion équilibrée et durable des territoires
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1710,10 +1639,8 @@ ACTION N° 14 Gestion équilibrée et durable des territoires
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p050-t313 pages=50 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1760,10 +1687,8 @@ L’exécution de ce dispositif est présenté dans la catégorie « transferts 
 
 Pour 2014, l’exécution pour l’ensemble des catégories est de 330 024 € en AE=CP, soit un écart à la LFI (360 750 € en AE=CP) de 30 726 € correspondant principalement à la mise en réserve de 30 705 €.
 
-### Erreurs d’imputations
-
 <!-- tableau id=p051-t219 pages=51 -->
-Erreurs d’imputations
+- **Titre** : Erreurs d’imputations
 
 | Hydraulique agricole : AE = 339 587 € | CP = 342 885 € |
 | --- | --- |
@@ -1793,10 +1718,8 @@ Ces crédits relèvent de la catégorie « transferts aux entreprises ».
 
 Ces crédits relèvent de la catégorie « transferts aux entreprises ».
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p051-t607 pages=51 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 |  | Autorisations d’engagement Crédits de paiement | Autorisations d’engagement Crédits de paiement |
 | --- | --- | --- |
@@ -1819,10 +1742,8 @@ Les crédits réellement exécutés pour cette sous catégorie s’élèvent à 
 
 Suivant la nature des dépenses, les crédits relatifs à l’hydraulique agricole sont également imputés en dépenses d’intervention. L’exécution de l’ensemble des crédits est présentée dans la catégorie « transferts aux entreprises ».
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p052-t192 pages=52 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -1836,7 +1757,7 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- tableau id=p052-t402 pages=52 -->
-Ces crédits relèvent de la catégorie « transferts aux entreprises ».
+- **Titre** : Ces crédits relèvent de la catégorie « transferts aux entreprises ».
 
 | TRANSFERTS AUX ENTREPRISES | AE = 684 791 477 € | CP = 722 500 488 € |
 | --- | --- | --- |
@@ -1931,10 +1852,8 @@ Les crédits réellement exécutés au titre de cette sous-action sont de 0 € 
 
 Le montant exécuté correspond à des retraits d’engagements sur années antérieures.
 
-### Erreur d’imputation :
-
 <!-- tableau id=p054-t357 pages=54 -->
-Erreur d’imputation :
+- **Titre** : Erreur d’imputation :
 
 | Expertise technique eau, sols, biodiversité et climat : AE = -44 742 € | CP = 56 644 € |
 | --- | --- |
@@ -1953,10 +1872,8 @@ L’exécution réelle est de 100 000 € en AE et 10 000 € en CP délégués 
 
 Ces crédits ont été délégués à la Direction régionale de l’alimentation, de l’agriculture et de la forêt de Corse dans le cadre du soutien financier apporté à la SAFER de Corse pour la mise en œuvre de sa mission de service public, compte tenu de la faiblesse et de la complexité du marché foncier agricole insulaire. L’exécution globale des crédits « Appui aux SAFER » est détaillée à la catégorie « transferts aux entreprises ».
 
-### Erreur d’imputation :
-
 <!-- tableau id=p054-t690 pages=54 -->
-Erreur d’imputation :
+- **Titre** : Erreur d’imputation :
 
 | Expertise technique eau, sols, biodiversité et climat : AE = 2 500 € | CP = 20 758 € |
 | --- | --- |
@@ -2055,10 +1972,8 @@ Les crédits inscrits en LFI 2014 (346 760 € en AE=CP) ont été sur exécuté
 
 Ces crédits de la sous-action « expertise technique, eau et connaissance des sols ».
 
-### ACTION N° 15 Moyens de mise en oeuvre des politiques publiques et gestion des interventions
-
 <!-- tableau id=p056-t721 pages=56 -->
-ACTION N° 15 Moyens de mise en oeuvre des politiques publiques et gestion des interventions
+- **Titre** : ACTION N° 15 Moyens de mise en oeuvre des politiques publiques et gestion des interventions
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2071,10 +1986,8 @@ ACTION N° 15 Moyens de mise en oeuvre des politiques publiques et gestion des i
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p057-t182 pages=57 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -2137,10 +2050,8 @@ L’exécution est conforme à la LFI.
 
 L’écart entre la LFI 2014 (295 480 €) et l’exécution correspond à la mise en réserve de précaution (20 684 €).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p058-t284 pages=58 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI Consommation | Crédits de paiement › Prévision LFI Consommation |
 | --- | --- | --- |
@@ -2158,10 +2069,9 @@ L’exécution est conforme à la LFI.
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p059-t233 pages=59 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p059-t233 pages=59 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | Réalisation 2013 (RAP) › Autorisations d’engagement | Réalisation 2013 (RAP) › Crédits de paiement | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2171,10 +2081,9 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 | Total | 1 167 506 | 1 156 874 | 896 796 | 1 069 163 | 545 421 | 1 130 748 |
 <!-- /tableau -->
 
-### FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
-
-<!-- tableau id=p059-t423 pages=59 unite="(en milliers d’euros)" -->
-FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
+<!-- tableau id=p059-t423 pages=59 -->
+- **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’opérateur | Budget initial | Compte financier |
 | --- | --- | --- |
@@ -2185,10 +2094,8 @@ FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p059-t610 pages=59-60 lignes=ETP|ETPT -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur |  | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2214,10 +2121,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME C
 
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2014 fait référence aux plafonds votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificative 2014.
 
-### EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p060-t352 pages=60 -->
-EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur | Réalisation 2013 (1) | Prévision 2014 (3) | Réalisation 2014 |
 | --- | --- | --- | --- |
@@ -2228,10 +2133,8 @@ EMPLOIS DES OPÉRATEURS RÉMUNÉRÉS PAR D’AUTRES PROGRAMMES, Y COMPRIS OPÉRA
 
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2014 fait référence aux plafonds votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificative 2014.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p060-t521 pages=60 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | 2013 (*) › Emplois sous plafond au 31 décembre en ETP | 2014 › Solde des transferts T2/T3 | 2014 › Solde des transferts internes | 2014 › Solde des transferts externes | 2014 › Corrections techniques | 2014 › Vacances de poste | 2014 › Abattements techniques | 2014 › Solde net des créations ou suppressions d'emplois | 2014 › Emplois sous plafond au 31 décembre en ETP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2252,10 +2155,9 @@ Le schéma d’emplois des opérateurs du programme 154 réalisé en 2014 s’é
 
 L’ASP est un établissement public interministériel à caractère administratif placé sous la tutelle des ministères chargés de l’agriculture et de l’emploi. Son régime financier et comptable est celui des établissements publics à caractère industriel et commercial (EPIC).
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p061-t300 pages=61-62 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p061-t300 pages=61-62 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2013 (RAP) › Autorisations d’engagement | Réalisation 2013 (RAP) › Crédits de paiement | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2310,7 +2212,7 @@ Un écart peut être constaté entre les fonds délégués par les ministères e
 ### COMPTE FINANCIER 2014 DE L’OPÉRATEUR
 
 <!-- tableau id=p062-t454 pages=62 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2327,7 +2229,7 @@ Compte de résultat (en milliers d’euros)
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- tableau id=p062-t641 pages=62 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2415,8 +2317,9 @@ Le niveau du fonds de roulement est ainsi porté de 26,9 M€ au 31/12/2013 à 2
 
 Avertissement
 
-<!-- tableau id=p064-t635 pages=64-66 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
-Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p064-t635 pages=64-66 lignes=Prévision|Consommation -->
+- **Titre** : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2499,10 +2402,8 @@ Les dépenses 2014 présentées par destination n’incluent pas les charges non
 
 Les données de l’exécution 2014 sont issues du compte-rendu d’exécution budgétaire de l’exercice 2014. La répartition par destination est déterminée à partir du poids relatif de chaque programme, tel qu’il ressort de la comptabilité analytique 2014 de l’établissement.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p066-t538 pages=66 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2013 (1) › ETP | Réalisation 2013 (1) › ETPT | Prévision 2014 (2) › ETP | Prévision 2014 (2) › ETPT | Réalisation 2014 › ETP | Réalisation 2014 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2529,10 +2430,9 @@ La réalisation 2014 s’établit à 2 079 ETP (sous plafond et hors plafond y c
 
 Né le 1er avril 2009 de la fusion de cinq offices agricoles (Ofimer, Office de l'élevage, ONIGC, Onippam et Viniflhor), FranceAgriMer, établissement national des produits de l'agriculture et de la mer sous tutelle du ministère en charge de l'agriculture, a été créé par l'ordonnance n°2009-325 du 25 mars 2009. Ces missions consistent à favoriser la concertation au sein des filières de l'agriculture et de la forêt, à assurer la connaissance et l'organisation des marchés, ainsi qu'à gérer des aides publiques nationales et communautaires. Un nouveau contrat d'objectifs et de performance a été signé le 23 février 2015 couvrant la période 2015-2017.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p067-t331 pages=67 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p067-t331 pages=67 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2013 (RAP) › Autorisations d’engagement | Réalisation 2013 (RAP) › Crédits de paiement | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2567,7 +2467,7 @@ Un écart est constaté entre les fonds délégués par les ministères et les t
 ### COMPTE FINANCIER 2014 DE L’OPÉRATEUR
 
 <!-- tableau id=p068-t218 pages=68 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2584,7 +2484,7 @@ Compte de résultat (en milliers d’euros)
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- tableau id=p068-t404 pages=68 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2613,8 +2513,9 @@ En conséquence, le fonds de roulement est en diminution de 35,6 M€ pour s'ét
 
 Avertissement
 
-<!-- tableau id=p069-t182 pages=69 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
-Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p069-t182 pages=69 lignes=Prévision|Consommation -->
+- **Titre** : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2622,10 +2523,8 @@ Les dépenses 2014 présentées par destination n’incluent pas les charges non
 | + | Consommation | 84 744 | 33 845 | 602 510 | 14 442 | 735 541 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p069-t298 pages=69 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2013 (1) › ETP | Réalisation 2013 (1) › ETPT | Prévision 2014 (2) › ETP | Prévision 2014 (2) › ETPT | Réalisation 2014 › ETP | Réalisation 2014 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2641,7 +2540,7 @@ FranceAgriMer a respecté le plafond d'emplois et le schéma d'emplois qui lui �
 ### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
 <!-- tableau id=p069-t501 pages=69 -->
-En tant qu’opérateur intermédiaire PIA 2 (en milliers d’euros)
+- **Titre** : En tant qu’opérateur intermédiaire PIA 2 (en milliers d’euros)
 
 | Crédits reçus en 2014 au titre des dépenses d’avenir (1) | Prévision de consommation en 2014 › Crédits engagés | Prévision de consommation en 2014 › Crédits consommés | Consommation réalisée en 2014 (2) › Crédits engagés | Consommation réalisée en 2014 (2) › Crédits consommés |
 | --- | --- | --- | --- | --- |
@@ -2663,10 +2562,9 @@ L’Agence Bio, groupement d’intérêt public, est chargée du développement 
 
 La gouvernance générale de l’établissement repose sur un contrat d’objectifs et de performance pour la période 2014-2017, signé le 26 février 2015, comprenant six objectifs opérationnels relatifs à la gestion des notifications des opérateurs en agriculture biologique, au développement de l’Observatoire national de l’agriculture biologique, à la communication, l’information du grand public et des professionnels, ainsi que la gestion du logo AB à des fins de communication, à la mise en œuvre d’un programme de structuration de filières avec la gestion du fonds Avenir Bio, au développement de la coopération entre acteurs et à l’optimisation des moyens de fonctionnement de l’Agence Bio.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p070-t317 pages=70 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p070-t317 pages=70 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2013 (RAP) › Autorisations d’engagement | Réalisation 2013 (RAP) › Crédits de paiement | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2683,7 +2581,7 @@ Une partie des transferts est utilisée pour la gestion des aides attribuées da
 ### COMPTE FINANCIER 2014 DE L’OPÉRATEUR
 
 <!-- tableau id=p070-t584 pages=70 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2703,7 +2601,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires OPÉRATEURS Programme n° 154 71 -->
 
 <!-- tableau id=p071-t130 pages=71 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2733,8 +2631,9 @@ La réalisation des dépenses de personnel (0,855 M€) est inférieure à la pr
 
 Avertissement
 
-<!-- tableau id=p071-t649 pages=71 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
-Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p071-t649 pages=71 lignes=Prévision|Consommation -->
+- **Titre** : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2745,10 +2644,8 @@ Les dépenses 2014 présentées par destination n’incluent pas les charges non
 <!-- p. 72 -->
 <!-- entete-page: 72 Économie et développement durable de l'agriculture et des territoires Programme n° 154 OPÉRATEURS PLR 2014 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p072-t138 pages=72 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2013 (1) › ETP | Réalisation 2013 (1) › ETPT | Prévision 2014 (2) › ETP | Prévision 2014 (2) › ETPT | Réalisation 2014 › ETP | Réalisation 2014 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2769,7 +2666,7 @@ Le GIP Pulvés est principalement financé par le produit de la contribution ann
 ### COMPTE FINANCIER 2014 DE L’OPÉRATEUR
 
 <!-- tableau id=p072-t494 pages=72 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2786,7 +2683,7 @@ Compte de résultat (en milliers d’euros)
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- tableau id=p072-t681 pages=72 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2811,8 +2708,9 @@ La capacité d’autofinancement de l’établissement s’élève à 78 834 €
 
 Avertissement
 
-<!-- tableau id=p073-t296 pages=73 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
-Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p073-t296 pages=73 lignes=Prévision|Consommation -->
+- **Titre** : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2820,10 +2718,8 @@ Les dépenses 2014 présentées par destination n’incluent pas les charges non
 | + | Consommation | 134 | 55 |  | 1 | 190 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p073-t412 pages=73 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2013 (1) › ETP | Réalisation 2013 (1) › ETPT | Prévision 2014 (2) › ETP | Prévision 2014 (2) › ETPT | Réalisation 2014 › ETP | Réalisation 2014 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2846,10 +2742,9 @@ Le COP prévoit que l’établissement s’engage dans une « rénovation » pro
 <!-- p. 74 -->
 <!-- entete-page: 74 Économie et développement durable de l'agriculture et des territoires Programme n° 154 OPÉRATEURS PLR 2014 -->
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p074-t167 pages=74 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p074-t167 pages=74 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2013 (RAP) › Autorisations d’engagement | Réalisation 2013 (RAP) › Crédits de paiement | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2871,7 +2766,7 @@ La différence entre les crédits versés par le MAAF et les paiements de l’IF
 ### COMPTE FINANCIER 2014 DE L’OPÉRATEUR
 
 <!-- tableau id=p074-t579 pages=74 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2891,7 +2786,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires OPÉRATEURS Programme n° 154 75 -->
 
 <!-- tableau id=p075-t130 pages=75 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2926,8 +2821,9 @@ La capacité d'autofinancement s'établit à – 3,9 M€. Le fonds de roulement
 
 Avertissement
 
-<!-- tableau id=p076-t174 pages=76 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
-Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p076-t174 pages=76 lignes=Prévision|Consommation -->
+- **Titre** : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  |  | Personnel | Fonctionnement | Intervention | Investissement | Total | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2951,10 +2847,9 @@ L’IFCE a respecté son plafond d’emploi en ETP (862 sur 865) et en ETPT (886
 
 L'Institut national de l'origine et de la qualité (INAO) a été crée le 1 er janvier 2007, en application de la loi d'orientation agricole du 5 janvier 2006, qui lui a confié la gestion de l'ensemble des signes d'identification de la qualité et de l'origine, tels qu'ils sont dorénavant définis par le code rural et de la pêche maritime : label rouge (LR), appellation d'origine (AO), indication géographique protégée (IGP), spécialité traditionnelle garantie (STG), agriculture biologique (AB). Un nouveau contrat d'objectifs et de performance couvrant la période 2014-2017 a été signé le 26 février 2015.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p076-t679 pages=76 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p076-t679 pages=76 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2013 (RAP) › Autorisations d’engagement | Réalisation 2013 (RAP) › Crédits de paiement | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -2973,7 +2868,7 @@ Une subvention exceptionnelle d'un montant de 0,250 M€ a été versée à l'IN
 ### COMPTE FINANCIER 2014 DE L’OPÉRATEUR
 
 <!-- tableau id=p077-t224 pages=77 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -2990,7 +2885,7 @@ Compte de résultat (en milliers d’euros)
 (1) voté
 
 <!-- tableau id=p077-t411 pages=77 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3023,8 +2918,9 @@ Sa trésorerie à fin 2014 s'élève à 2,8 M€ soit +1,1 M€ par rapport à f
 
 Avertissement
 
-<!-- tableau id=p078-t182 pages=78 unite="(en milliers d’euros)" -->
-Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p078-t182 pages=78 -->
+- **Titre** : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -3032,10 +2928,8 @@ Les dépenses 2014 présentées par destination n’incluent pas les charges non
 | politiques publiques et gestion des interventions" | 16 853 | 4 889 | 0 | 183 | 21 925 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p078-t298 pages=78 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2013 (1) › ETP | Réalisation 2013 (1) › ETPT | Prévision 2014 (2) › ETP | Prévision 2014 (2) › ETPT | Réalisation 2014 › ETP | Réalisation 2014 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3078,7 +2972,7 @@ Un écart est constaté entre les fonds délégués par les ministères et les t
 ### COMPTE FINANCIER 2014 DE L’OPÉRATEUR
 
 <!-- tableau id=p079-t280 pages=79 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3095,7 +2989,7 @@ Compte de résultat (en milliers d’euros)
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- tableau id=p079-t466 pages=79 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -3130,8 +3024,9 @@ La trésorerie à fin 2014 s'élève à 9,95 M€, soit plus 3,6 M€ par rappor
 
 Avertissement
 
-<!-- tableau id=p080-t251 pages=80 unite="(en milliers d’euros)" -->
-Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p080-t251 pages=80 -->
+- **Titre** : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -3143,10 +3038,8 @@ Les dépenses 2014 présentées par destination n’incluent pas les charges non
 
 Les dépenses selon ces destinations ne sont pas disponibles pour le Compte financier 2014 et le budget initial 2015.
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p080-t460 pages=80 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2013 (1) › ETP | Réalisation 2013 (1) › ETPT | Prévision 2014 (2) › ETP | Prévision 2014 (2) › ETPT | Réalisation 2014 › ETP | Réalisation 2014 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3180,7 +3073,7 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 P154 Economie et développement durable de
 
 <!-- tableau id=p081-t392 pages=81 -->
-l’agriculture et des territoires
+- **Titre** : l’agriculture et des territoires
 
 |  |
 | --- |
@@ -3220,10 +3113,9 @@ déconcentrées
 <!-- p. 82 -->
 <!-- entete-page: 82 Économie et développement durable de l'agriculture et des territoires Programme n° 154 ANALYSE DES COÛTS PLR 2014 -->
 
-### PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
-
-<!-- tableau id=p082-t186 pages=82 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
+<!-- tableau id=p082-t186 pages=82 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -3241,7 +3133,9 @@ Note explicative
 
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
-<!-- tableau id=p082-t478 pages=82 unite="(en milliers d’euros)" -->
+<!-- tableau id=p082-t478 pages=82 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 11 - Adaptation des filières à l'évolution des marchés | 427 355 |  | \+35 198 | 462 553 | \+8,2 % |
@@ -3252,7 +3146,9 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 | Total | 2 073 298 |  | \+338 299 | 2 411 597 | \+16,3 % |
 <!-- /tableau -->
 
-<!-- tableau id=p082-t669 pages=82 unite="(en milliers d’euros)" -->
+<!-- tableau id=p082-t669 pages=82 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | * Ventilation des dépenses indirectes vers les programmes partenaires bénéficiaires (+) ou en provenance des programmes partenaires contributeurs (−) | -338 299 |
@@ -3267,10 +3163,9 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- p. 83 -->
 <!-- entete-page: PLR 2014 Économie et développement durable de l'agriculture et des territoires ANALYSE DES COÛTS Programme n° 154 83 -->
 
-### TABLEAU DE SYNTHÈSE DES RÉSULTATS
-
-<!-- tableau id=p083-t168 pages=83 unite="(en milliers d’euros)" -->
-TABLEAU DE SYNTHÈSE DES RÉSULTATS
+<!-- tableau id=p083-t168 pages=83 -->
+- **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’action | LFI 2014 Crédits complets (2) | Exécution 2014 Dépenses complètes (5) | Exécution 2013 Dépenses complètes (7) | Variation entre LFI directe et LFI complète 2014 [(1) et (2)] (3) | Variation entre Dépenses directes et complètes 2014 [(4) et (5)] (6) | Écart entre LFI complète et dépenses complètes 2014 [(2) et (5)] | Variation entre LFI complète et dépenses complètes 2014 [(2) et (5)] | Variation entre dépenses complètes 2013-2014 [(7) et (5)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3300,8 +3195,9 @@ La présentation des coûts directs par programme (hors déversements) comparés
 
 La comptabilité patrimoniale est une comptabilité en droits constatés qui reflète la situation patrimoniale de l’État en rattachant les charges et les produits à l’exercice qui les a vus naître, indépendamment de la date de paiement ou d’encaissement (par exemple à travers la comptabilisation de charges à payer). Ces comptes en droits constatés visent également à présenter l’ensemble des engagements de l’État au-delà des flux d’encaissements et de décaissements à travers par exemple la constitution de provisions, d’amortissements, etc. (source : Présentation du Compte Général de l’État).
 
-<!-- tableau id=p083-t750 pages=83 unite="(en milliers d’euros)" -->
-Ces coûts directs résultent donc des données de la comptabilité générale arrêtées, sans préjudice pour leur valeur significative, au 2 mars 2015.
+<!-- tableau id=p083-t750 pages=83 -->
+- **Titre** : Ces coûts directs résultent donc des données de la comptabilité générale arrêtées, sans préjudice pour leur valeur significative, au 2 mars 2015.
+- **Unité** : (en milliers d’euros)
 
 | Coûts directs 2014 (a) | Dépenses directes 2014 (b) | Écart (a) – (b) | Coûts directs 2013 (c) | Dépenses directes 2013 (d) | Écart (c) – (d) |
 | --- | --- | --- | --- | --- | --- |
@@ -3382,7 +3278,7 @@ La récolte attendue de bois commercialisée en 2014 (35,93 millions de mètres 
 ### INDICATEUR 1.1 Récolte annuelle de bois commercialisée
 
 <!-- tableau id=p087-t308 pages=87 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3421,7 +3317,7 @@ Si l’estimation pour 2014 se révélait proche de la récolte réelle, un éca
 ### INDICATEUR 2.1 Part des surfaces des forêts publiques aménagées
 
 <!-- tableau id=p088-t498 pages=88 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3451,7 +3347,7 @@ L’aménagement des surfaces constitue un socle de la gestion durable et multif
 ### INDICATEUR 3.1 Part des surfaces forestières privées relevant d’un plan simple de gestion dans la surface théorique devant relever d’un tel plan
 
 <!-- tableau id=p089-t376 pages=89 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3478,7 +3374,7 @@ D’autre part, il convient de signaler que le contrat d’objectifs et de perfo
 ### INDICATEUR 4.1 Taux d’extinction des feux de forêt « naissants »
 
 <!-- tableau id=p090-t300 pages=90 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3502,10 +3398,8 @@ Le taux définitif d’extinction des départs de feux (feux éteints avant qu�
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p091-t255 pages=91 lignes="Prévision LFI 2014|Consommation 2014" -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3522,10 +3416,8 @@ Le taux définitif d’extinction des départs de feux (feux éteints avant qu�
 | Total des AE consommées |  | 231 430 923 | 4 079 195 | 70 627 674 | 306 137 792 |  |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p091-t479 pages=91 lignes="Prévision LFI 2014|Consommation 2014" -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3547,10 +3439,8 @@ Le taux définitif d’extinction des départs de feux (feux éteints avant qu�
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p092-t255 pages=92 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3562,10 +3452,8 @@ Le taux définitif d’extinction des départs de feux (feux éteints avant qu�
 | Total des AE consommées |  | 194 521 374 | 3 199 361 | 73 575 328 |  | 271 296 063 |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p092-t421 pages=92 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3580,10 +3468,8 @@ Le taux définitif d’extinction des départs de feux (feux éteints avant qu�
 <!-- p. 93 -->
 <!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 149 Forêt 93 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p093-t237 pages=93 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2013 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Consommées en 2014 (*) | Crédits de paiement › Consommés en 2013 (*) | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Consommés en 2014 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3605,10 +3491,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p093-t607 pages=93 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2013 | Autorisations d’engagement › Prévues en LFI pour 2014 | Autorisations d’engagement › Ouvertes en 2014 | Crédits de paiement › Ouverts en 2013 | Crédits de paiement › Prévus en LFI pour 2014 | Crédits de paiement › Ouverts en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3622,30 +3506,24 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p094-t250 pages=94 -->
-ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/03/2014 |  | 21 927 |  | 21 927 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p094-t358 pages=94 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/03/2014 |  | 4 989 133 |  | 1 055 431 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p094-t465 pages=94 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3654,10 +3532,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 | Total | 0 | 348 813 | 0 | 348 813 |  |  |  |  |
 <!-- /tableau -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p094-t596 pages=94 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3666,10 +3542,8 @@ LOIS DE FINANCES RECTIFICATIVES
 | Total |  |  |  |  |  | 13 175 792 |  | 37 391 311 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p094-t726 pages=94 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3685,10 +3559,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2014 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2014. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2014.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (8)
-
-<!-- tableau id=p095-t352 pages=95-96 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (8)
+<!-- tableau id=p095-t352 pages=95-96 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (8)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif pour 2013 | Chiffrage initial pour 2014 | Chiffrage actualisé pour 2014 |
 | --- | --- | --- | --- |
@@ -3714,10 +3587,9 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (8)
 <!-- p. 96 -->
 <!-- entete-page: 96 Forêt Programme n° 149 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (1)
-
-<!-- tableau id=p096-t464 pages=96 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (1)
+<!-- tableau id=p096-t464 pages=96 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts locaux, prises en charge par l'État, contribuant au programme de manière principale | Chiffrage définitif pour 2013 | Chiffrage initial pour 2014 | Chiffrage actualisé pour 2014 |
 | --- | --- | --- | --- |
@@ -3732,10 +3604,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT 
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p097-t224 pages=97 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3754,10 +3624,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT 
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p097-t479 pages=97 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3791,10 +3659,8 @@ Les mouvements réglementaires et lois de finances rectificatives ayant affecté
 
 Les fonds de concours de 348 873 € (dont 323 891 € de fonds de concours tardifs) en provenance de la Commission européenne concernent le remboursement d’avances effectuées par l’État dans le cadre du projet Eranet Woodwisdom.
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p098-t248 pages=98 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3809,7 +3675,7 @@ La mise en réserve de précaution s’est faite selon un taux moyen de 4,2 % de
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p098-t465 pages=98 -->
-Génération CPER 2007-2013
+- **Titre** : Génération CPER 2007-2013
 
 | Action | PAP 2014 › Rappel du montant initial | Prévision 2014 › Autorisations d’engagement | Prévision 2014 › Crédits de paiement | Consommation 2014 › Autorisations d’engagement | Consommation 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
@@ -3822,7 +3688,9 @@ Génération CPER 2007-2013
 
 (en milliers d’euros)
 
-<!-- tableau id=p098-t636 pages=98-99 unite="(en milliers d’euros)" -->
+<!-- tableau id=p098-t636 pages=98-99 -->
+- **Unité** : (en milliers d’euros)
+
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | ASP - Agence de services et de paiement (P154) | 52 700 | 68 065 | 49 145 | 44 390 |
@@ -3847,10 +3715,8 @@ L’écart correspond à des erreurs d’imputation.
 <!-- p. 100 -->
 <!-- entete-page: 100 Forêt Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p100-t161 pages=100 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -3861,7 +3727,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p100-t403 pages=100 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3914,10 +3780,8 @@ Le solde des restes à payer fin 2014 s’élève à 186 M€. Les dispositifs s
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 11 Gestion des forêts publiques et protection de la forêt
-
 <!-- tableau id=p102-t220 pages=102 -->
-ACTION N° 11 Gestion des forêts publiques et protection de la forêt
+- **Titre** : ACTION N° 11 Gestion des forêts publiques et protection de la forêt
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3927,10 +3791,8 @@ ACTION N° 11 Gestion des forêts publiques et protection de la forêt
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p102-t371 pages=102 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -3997,10 +3859,8 @@ Ces crédits relèvent de la catégorie « transferts aux collectivités territo
 
 Ces crédits relèvent de la catégorie « immobilisations corporelles de l’État ».
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p103-t594 pages=103 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 |  | Autorisations d’engagement |  | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -4021,10 +3881,8 @@ Les crédits inscrits en LFI 2014 (8 686 271 € en AE et 9 686 271 € en CP) o
 
 Les crédits inscrits en LFI 2014 (925 000 € en AE=CP) ont été sur exécutés à hauteur de 175 000 € en AE et sous-exécutés à hauteur de 912 851 € en CP.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p104-t316 pages=104 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4044,10 +3902,8 @@ DÉPENSES D’INTERVENTION
 
 Les crédits réellement exécutés dans cette catégorie s’élèvent à 2 757 680 € en AE et 2 635 734 € en CP.
 
-### Erreur d’imputation :
-
 <!-- tableau id=p104-t590 pages=104 -->
-Erreur d’imputation :
+- **Titre** : Erreur d’imputation :
 
 | RTM : AE = 950 258 € | CP = 899 794 € |
 | --- | --- |
@@ -4067,10 +3923,8 @@ Une partie de ces crédits est déléguée au préfet de zone de défense sud da
 
 Les crédits inscrits en LFI 2014 (13 636 532 € en AE et 16 640 190 € en CP) ont été sous-exécutés à hauteur de 1 408 087 € en AE et 7 066 023 € en CP. Cette sous-réalisation correspond à la mise en réserve de précaution de 1 005 404 € en AE et 1 213 665 € en CP et à des redéploiements vers d’autres dispositifs.
 
-### Erreurs d’imputation :
-
 <!-- tableau id=p105-t189 pages=105 -->
-Erreurs d’imputation :
+- **Titre** : Erreurs d’imputation :
 
 | RTM : AE= 1 966 358 € | CP = 2 401 500 € |
 | --- | --- |
@@ -4081,10 +3935,8 @@ Erreurs d’imputation :
 
 Les crédits, provenant de réserves parlementaires,ont été réellement exécutés à hauteur de 4 000 € en AE. Les différences s’expliquent par des retraits d’engagements ou des erreurs d’imputation.
 
-### Erreurs d’imputation :
-
 <!-- tableau id=p105-t344 pages=105 -->
-Erreurs d’imputation :
+- **Titre** : Erreurs d’imputation :
 
 | DFCI : AE = 725 420 € | CP = 1 114 144 € |
 | --- | --- |
@@ -4093,10 +3945,8 @@ Erreurs d’imputation :
 | Ces crédits relèvent de la catégorie « immobilisations corporelles de l’État ». |  |
 <!-- /tableau -->
 
-### ACTION N° 12 Développement économique de la filière et gestion durable
-
 <!-- tableau id=p105-t506 pages=105 -->
-ACTION N° 12 Développement économique de la filière et gestion durable
+- **Titre** : ACTION N° 12 Développement économique de la filière et gestion durable
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4106,10 +3956,8 @@ ACTION N° 12 Développement économique de la filière et gestion durable
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p105-t657 pages=105 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4130,10 +3978,8 @@ Erreurs d’imputation : ces dépenses relèvent des catégories « transferts a
 
 L’écart entre la LFI 2014 (16 050 000 € en AE=CP) et l’exécution correspond à la mise en réserve (341 193 €) et au remboursement au MAAF de la subvention exceptionnelle de 380 000 € versée à l’Île-de-France en 2001.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p106-t294 pages=106 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4154,10 +4000,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Erreur d’imputation : ces crédits relèvent de la catégorie « transferts aux autres collectivités ».
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p106-t572 pages=106 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4185,10 +4029,8 @@ Les crédits réellement exécutés s’élèvent à 927 064 € de CP. Les char
 
 Ces crédits relèvent pour 4 259 040 € en AE et 5 090 970 € en CP de la catégorie « transferts aux autres collectivités » et pour 1 000 000 € en AE de la sous-action 13-31 « investissements forestiers » dans la catégorie « transferts aux entreprises ».
 
-### TRANSFERTS AUX COLLECTIVITÉS TERRITORIALES AE = 0 € CP = 25 000 €
-
 <!-- tableau id=p107-t324 pages=107 -->
-TRANSFERTS AUX COLLECTIVITÉS TERRITORIALES AE = 0 € CP = 25 000 €
+- **Titre** : TRANSFERTS AUX COLLECTIVITÉS TERRITORIALES AE = 0 € CP = 25 000 €
 
 | Erreur d’imputation : ces crédits relèvent de la catégorie « transferts aux autres collectivités ». | Erreur d’imputation : ces crédits relèvent de la catégorie « transferts aux autres collectivités ». |
 | --- | --- |
@@ -4216,10 +4058,8 @@ Cette exécution est conforme à la LFI 2014.
 
 Ces crédits relèvent de la sous-action 12-26 « organismes, études, recherche ».
 
-### ACTION N° 13 Fonds stratégique de la forêt et du bois
-
 <!-- tableau id=p107-t697 pages=107 -->
-ACTION N° 13 Fonds stratégique de la forêt et du bois
+- **Titre** : ACTION N° 13 Fonds stratégique de la forêt et du bois
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4232,10 +4072,8 @@ ACTION N° 13 Fonds stratégique de la forêt et du bois
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p108-t182 pages=108 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4251,10 +4089,8 @@ Erreurs d’imputations : ces crédits relèvent de la catégorie « transferts 
 
 Erreurs d’imputations : ces crédits relèvent de la catégorie « transferts aux collectivités territoriales ».
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p108-t419 pages=108 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -4282,10 +4118,8 @@ Les crédits inscrits en LFI 2014 (7 773 116 € en AE et 18 929 072 € en CP) 
 <!-- p. 109 -->
 <!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 149 Forêt 109 -->
 
-### Erreur d’imputation :
-
 <!-- tableau id=p109-t141 pages=109 -->
-Erreur d’imputation :
+- **Titre** : Erreur d’imputation :
 
 | Animation, études, recherche : AE = 2 542 018 € | CP = 804 524 € |
 | --- | --- |
@@ -4315,10 +4149,9 @@ Ces crédits relèvent de la catégorie « transferts aux collectivités territo
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p110-t209 pages=110 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p110-t209 pages=110 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | Réalisation 2013 (RAP) › Autorisations d’engagement | Réalisation 2013 (RAP) › Crédits de paiement | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4328,10 +4161,9 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 | Total | 241 956 | 263 129 | 284 866 | 300 231 | 274 926 | 269 027 |
 <!-- /tableau -->
 
-### FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
-
-<!-- tableau id=p110-t399 pages=110 unite="(en milliers d’euros)" -->
-FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
+<!-- tableau id=p110-t399 pages=110 -->
+- **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’opérateur | Budget initial | Compte financier |
 | --- | --- | --- |
@@ -4342,10 +4174,8 @@ FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p110-t586 pages=110 lignes=ETP|ETPT -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur |  | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4362,10 +4192,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME C
 <!-- p. 111 -->
 <!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 149 Forêt 111 -->
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p111-t138 pages=111 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | 2013 (*) › Emplois sous plafond au 31 décembre en ETP | 2014 › Solde des transferts T2/T3 | 2014 › Solde des transferts internes | 2014 › Solde des transferts externes | 2014 › Corrections techniques | 2014 › Vacances de poste | 2014 › Abattements techniques | 2014 › Solde net des créations ou suppressions d'emplois | 2014 › Emplois sous plafond au 31 décembre en ETP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4384,10 +4212,9 @@ PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 Le CNPF est un établissement public de l’État à caractère administratif. Une nouvelle cartographie des agences comptables secondaires (9 au lieu de 18) a été adoptée en conseil d’administration du 18 juin 2014 et mise en place à compter du 1 er janvier 2015. L’actualisation du schéma directeur des systèmes d’information a été présentée et adoptée au conseil d’administration du 6 novembre 2014.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p112-t313 pages=112 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p112-t313 pages=112 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2013 (RAP) › Autorisations d’engagement | Réalisation 2013 (RAP) › Crédits de paiement | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4404,7 +4231,7 @@ Le versement de la subvention pour charges de service public (SCSP) votée en lo
 ### COMPTE FINANCIER 2014 DE L’OPÉRATEUR
 
 <!-- tableau id=p112-t650 pages=112 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -4424,7 +4251,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 149 Forêt 113 -->
 
 <!-- tableau id=p113-t144 pages=113 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -4450,8 +4277,9 @@ La trésorerie à fin 2014 s’élevait à 19,5 M€ et le fonds de roulement à
 
 Avertissement
 
-<!-- tableau id=p113-t517 pages=113 unite="(en milliers d’euros)" -->
-Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p113-t517 pages=113 -->
+- **Titre** : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -4469,10 +4297,8 @@ La nomenclature de la présentation des dépenses par destinations est en cours 
 <!-- p. 114 -->
 <!-- entete-page: 114 Forêt Programme n° 149 OPÉRATEURS PLR 2014 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p114-t138 pages=114 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2013 (1) › ETP | Réalisation 2013 (1) › ETPT | Prévision 2014 (2) › ETP | Prévision 2014 (2) › ETPT | Réalisation 2014 › ETP | Réalisation 2014 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4535,7 +4361,7 @@ Les frais de garderie (28,6 M€) versés par les communes forestières comporte
 ### COMPTE FINANCIER 2014 DE L’OPÉRATEUR
 
 <!-- tableau id=p115-t430 pages=115 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -4552,7 +4378,7 @@ Compte de résultat (en milliers d’euros)
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- tableau id=p115-t617 pages=115 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -4599,8 +4425,9 @@ L’année 2014 se termine avec :
 
 Avertissement
 
-<!-- tableau id=p116-t720 pages=116 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
-Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p116-t720 pages=116 lignes=Prévision|Consommation -->
+- **Titre** : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4611,10 +4438,8 @@ Les dépenses 2014 présentées par destination n’incluent pas les charges non
 <!-- p. 117 -->
 <!-- entete-page: PLR 2014 OPÉRATEURS Programme n° 149 Forêt 117 -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p117-t150 pages=117 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2013 (1) › ETP | Réalisation 2013 (1) › ETPT | Prévision 2014 (2) › ETP | Prévision 2014 (2) › ETPT | Réalisation 2014 › ETP | Réalisation 2014 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -4685,10 +4510,9 @@ Entretien des bâtiments de l’Etat
 <!-- p. 119 -->
 <!-- entete-page: PLR 2014 ANALYSE DES COÛTS Programme n° 149 Forêt 119 -->
 
-### PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
-
-<!-- tableau id=p119-t159 pages=119 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
+<!-- tableau id=p119-t159 pages=119 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -4704,7 +4528,9 @@ Note explicative
 
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
-<!-- tableau id=p119-t418 pages=119 unite="(en milliers d’euros)" -->
+<!-- tableau id=p119-t418 pages=119 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 11 - Gestion des forêts publiques et protection de la forêt | 227 670 |  | \+16 178 | 243 848 | \+7,1 % |
@@ -4713,7 +4539,9 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 | Total | 297 886 |  | \+44 450 | 342 337 | \+14,9 % |
 <!-- /tableau -->
 
-<!-- tableau id=p119-t576 pages=119 unite="(en milliers d’euros)" -->
+<!-- tableau id=p119-t576 pages=119 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | * Ventilation des dépenses indirectes vers les programmes partenaires bénéficiaires (+) ou en provenance des programmes partenaires contributeurs (−) | -44 450 |
@@ -4728,10 +4556,9 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- p. 120 -->
 <!-- entete-page: 120 Forêt Programme n° 149 ANALYSE DES COÛTS PLR 2014 -->
 
-### TABLEAU DE SYNTHÈSE DES RÉSULTATS
-
-<!-- tableau id=p120-t155 pages=120 unite="(en milliers d’euros)" -->
-TABLEAU DE SYNTHÈSE DES RÉSULTATS
+<!-- tableau id=p120-t155 pages=120 -->
+- **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’action | LFI 2014 Crédits complets (2) | Exécution 2014 Dépenses complètes (5) | Exécution 2013 Dépenses complètes (7) | Variation entre LFI directe et LFI complète 2014 [(1) et (2)] (3) | Variation entre Dépenses directes et complètes 2014 [(4) et (5)] (6) | Écart entre LFI complète et dépenses complètes 2014 [(2) et (5)] | Variation entre LFI complète et dépenses complètes 2014 [(2) et (5)] | Variation entre dépenses complètes 2013-2014 [(7) et (5)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4755,8 +4582,9 @@ La présentation des coûts directs par programme (hors déversements) comparés
 
 La comptabilité patrimoniale est une comptabilité en droits constatés qui reflète la situation patrimoniale de l’État en rattachant les charges et les produits à l’exercice qui les a vus naître, indépendamment de la date de paiement ou d’encaissement (par exemple à travers la comptabilisation de charges à payer). Ces comptes en droits constatés visent également à présenter l’ensemble des engagements de l’État au-delà des flux d’encaissements et de décaissements à travers par exemple la constitution de provisions, d’amortissements, etc. (source : Présentation du Compte Général de l’État).
 
-<!-- tableau id=p120-t596 pages=120 unite="(en milliers d’euros)" -->
-Ces coûts directs résultent donc des données de la comptabilité générale arrêtées, sans préjudice pour leur valeur significative, au 2 mars 2015.
+<!-- tableau id=p120-t596 pages=120 -->
+- **Titre** : Ces coûts directs résultent donc des données de la comptabilité générale arrêtées, sans préjudice pour leur valeur significative, au 2 mars 2015.
+- **Unité** : (en milliers d’euros)
 
 | Coûts directs 2014 (a) | Dépenses directes 2014 (b) | Écart (a) – (b) | Coûts directs 2013 (c) | Dépenses directes 2013 (d) | Écart (c) – (d) |
 | --- | --- | --- | --- | --- | --- |
@@ -4829,10 +4657,8 @@ Le troisième objectif a pour but de s’assurer de la maîtrise des systèmes d
 
 Enfin, le quatrième objectif du programme vise à assurer à la population une alimentation de bonne qualité. Dans le cadre du Programme national pour l’alimentation, l’indicateur 4.1 permet de constater une progression régulière de l’opération « un fruit pour la récré » qui répond à cet objectif en éduquant les jeunes à la consommation de fruits. L’année 2014, charnière dans la mise en œuvre du plan stratégique et des objectifs de la Direction générale de l’alimentation, a ainsi permis de consolider le périmètre et les modes d’intervention de l’État dans le domaine des politiques publiques portées par le programme 206.
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p123-t696 pages=123 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -4868,7 +4694,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 ### INDICATEUR 1.1 Taux de non conformité au regard de l'application de la réglementation en matière d’utilisation des produits phytopharmaceutiques
 
 <!-- tableau id=p125-t332 pages=125 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4902,7 +4728,7 @@ Les contrôles réalisés sont ceux effectués chez les utilisateurs de produits
 ### INDICATEUR 1.2 mission Nombre de doses unités de pesticides (indicateur Ecophyto)
 
 <!-- tableau id=p125-t630 pages=125 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4939,7 +4765,7 @@ La valeur 2008 (81,4 millions) est la donnée initiale sur la base de laquelle l
 ### INDICATEUR 1.3 Respect des normes de santé publique vétérinaire dans les domaines de l’identification, de la traçabilité et du médicament vétérinaire
 
 <!-- tableau id=p126-t362 pages=126 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -4990,7 +4816,7 @@ Mode de calcul de l'indicateur :
 ### INDICATEUR 1.4 Taux de réalisation d'exercice de gestion d'épizootie majeure
 
 <!-- tableau id=p127-t171 pages=127 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5050,7 +4876,7 @@ Le résultat 2014 dépasse la cible prévisionnelle initiale avec un taux de ré
 ### INDICATEUR 2.1 Taux d’infection à Salmonella Enteritidis et Salmonella Typhimurium des élevages de poules pondeuses
 
 <!-- tableau id=p129-t232 pages=129 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5078,7 +4904,7 @@ L'objectif de l'Union européenne est une réduction de la prévalence des séro
 ### INDICATEUR 3.1 Efficience du contrôle
 
 <!-- tableau id=p129-t712 pages=129 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5124,7 +4950,7 @@ La priorité affichée par le directeur général de l’alimentation depuis 201
 ### INDICATEUR 4.1 Taux d’élèves bénéficiant de l’action "un fruit pour la récré"
 
 <!-- tableau id=p130-t653 pages=130 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5161,10 +4987,8 @@ Enfin, le nombre de distributions minimal de fruits est passé de six à neuf pa
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p132-t255 pages=132 lignes="Prévision LFI 2014|Consommation 2014" -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5192,10 +5016,8 @@ Enfin, le nombre de distributions minimal de fruits est passé de six à neuf pa
 <!-- p. 133 -->
 <!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Sécurité et qualité sanitaires de l'alimentation Programme n° 206 133 -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p133-t256 pages=133 lignes="Prévision LFI 2014|Consommation 2014" -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5225,10 +5047,8 @@ Enfin, le nombre de distributions minimal de fruits est passé de six à neuf pa
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p134-t255 pages=134 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5250,10 +5070,8 @@ Enfin, le nombre de distributions minimal de fruits est passé de six à neuf pa
 | Total des AE consommées |  | 277 767 317 | 163 882 732 | 214 841 | 63 927 775 |  | 505 792 665 |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p134-t530 pages=134 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5278,10 +5096,8 @@ Enfin, le nombre de distributions minimal de fruits est passé de six à neuf pa
 <!-- p. 135 -->
 <!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Sécurité et qualité sanitaires de l'alimentation Programme n° 206 135 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p135-t237 pages=135 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2013 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Consommées en 2014 (*) | Crédits de paiement › Consommés en 2013 (*) | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Consommés en 2014 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5309,10 +5125,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p135-t678 pages=135 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2013 | Autorisations d’engagement › Prévues en LFI pour 2014 | Autorisations d’engagement › Ouvertes en 2014 | Crédits de paiement › Ouverts en 2013 | Crédits de paiement › Prévus en LFI pour 2014 | Crédits de paiement › Ouverts en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5326,50 +5140,40 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p136-t274 pages=136 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 09/12/2014 | 731 407 |  | 731 407 |  |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p136-t382 pages=136 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 09/12/2014 |  |  |  |  | 1 100 000 |  | 1 100 000 |  |
 <!-- /tableau -->
 
-### DÉCRETS D'AVANCE
-
 <!-- tableau id=p136-t489 pages=136 -->
-DÉCRETS D'AVANCE
+- **Titre** : DÉCRETS D'AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02/12/2014 | 5 744 428 |  | 5 744 428 |  |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS D'ANNULATION
-
 <!-- tableau id=p136-t597 pages=136 -->
-DÉCRETS D'ANNULATION
+- **Titre** : DÉCRETS D'ANNULATION
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | 428 954 |  | 428 954 |  |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p136-t704 pages=136 -->
-ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5379,20 +5183,16 @@ ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
 <!-- p. 137 -->
 <!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Sécurité et qualité sanitaires de l'alimentation Programme n° 206 137 -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p137-t138 pages=137 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/03/2014 |  | 1 603 005 |  | 3 862 140 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p137-t245 pages=137 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5403,10 +5203,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 | Total | 0 | 19 443 461 | 0 | 19 443 461 |  |  |  |  |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
-
 <!-- tableau id=p137-t400 pages=137 -->
-OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
+- **Titre** : OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5424,10 +5222,8 @@ OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
 | Total | 0 | 193 531 | 0 | 193 531 |  |  |  |  |
 <!-- /tableau -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p137-t638 pages=137 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5439,10 +5235,8 @@ LOIS DE FINANCES RECTIFICATIVES
 <!-- p. 138 -->
 <!-- entete-page: 138 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p138-t138 pages=138 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5458,10 +5252,9 @@ Avertissement
 
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2014 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2014. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2014.
 
-### DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
-
-<!-- tableau id=p139-t352 pages=139 unite="(En millions d’euros)" -->
-DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+<!-- tableau id=p139-t352 pages=139 -->
+- **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
+- **Unité** : (En millions d’euros)
 
 | Dépenses fiscales sur impôts d'État contribuant au programme de manière principale | Chiffrage définitif pour 2013 | Chiffrage initial pour 2014 | Chiffrage actualisé pour 2014 |
 | --- | --- | --- | --- |
@@ -5478,10 +5271,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p140-t224 pages=140 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5508,10 +5299,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p140-t588 pages=140 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5576,10 +5365,8 @@ Action 3 : prévention et gestion des risques liés aux denrées alimentaires (9
 
 Sous-action 35 : surveillance de la contamination des denrées : (64 955 € en AE et CP) - participation financière de l’Union européenne pour les dépenses supportées par la France en 2012 pour le financement d'un plan de contrôle coordonné en vue d’établir la prévalence de pratiques frauduleuses dans la commercialisation de certains produits alimentaires (décision d'exécution de la Commission européenne 2013/98).
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p142-t450 pages=142 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5591,10 +5378,8 @@ RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 La mise en réserve initiale opérée sur les crédits ouverts en LFI en titre 2 était de 1 430 772 €. Elle a été entièrement levée pour couvrir les besoins en fin de gestion. L’intégralité de la réserve en AE a été annulée en loi de finances rectificative de fin d’année. La réserve de précaution portant sur les CP a été majorée de 538 540 € en fin de gestion pour assurer le respect de la cible ministérielle. Finalement l’intégralité de la réserve a été annulée en loi de finances rectificative de fin d’année.
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p142-t660 pages=142 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion 2013 1 | Emplois (ETPT) › Réalisation 2013 2 | Emplois (ETPT) › LFI 2014 3 | Emplois (ETPT) › Transferts de gestion 2014 4 | Emplois (ETPT) › Réalisation 2014 5 | Emplois (ETPT) › Écart à LFI 2014 (après transferts de gestion) 5 - (3 + 4) | Dépenses › Réalisation 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5624,10 +5409,8 @@ Précisions méthodologiques
 
 Le plafond d’emplois en ETPT du programme 206 – « Sécurité et qualité sanitaires de l’alimentation » mis en œuvre par le ministère de l’agriculture, de l'agroalimentaire et de la forêt a été exécuté à 99,2 % (4 521 ETPT consommés pour un plafond de 4 547 ETPT en LFI 2014 auxquels se sont ajoutés 9 ETPT par transfert en gestion en provenance du ministère de l'écologie, du développement durable et de l'énergie (MEDDE), soit une sous-consommation de 35 ETPT). Cette consommation intègre les agents décomptés dans l'outil CHORUS. La colonne « corrections techniques » permet de prendre en compte les éléments ayant une conséquence sur la consommation du plafond d'emplois, mais qui ne relèvent pas de l'impact des schémas d'emplois 2013 et 2014 (évolution de la quotité de travail des agents, changements de position infra-annuelle, changements de catégorie des agents, corrections des imputations budgétaires,...). En outre, la répartition par catégories d'emplois fait l'objet de corrections techniques en raison d'une correspondance imparfaite entre les données du SIRH ministériel et celles de CHORUS.
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p143-t407 pages=143 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | Prévision LFI (AE = CP) | Consommation (AE = CP) |
 | --- | --- | --- |
@@ -5637,10 +5420,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 | Prestations sociales et allocations diverses | 1 694 251 | 1 316 605 |
 <!-- /tableau -->
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p143-t546 pages=143 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p143-t546 pages=143 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre prog. du ministère | Mois moyen des entrées | Schéma d’emplois Réalisation | Schéma d’emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5669,10 +5451,8 @@ En 2014, le nombre d’entrées réalisées s’est élevé à 316 ETP (68 % en 
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p144-t260 pages=144 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | Prévision LFI ETPT | Réalisation ETPT | ETP au 31/12/2014 |
 | --- | --- | --- | --- |
@@ -5685,10 +5465,8 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 | Total | 4 547 | 4 521 | 4 565 |
 <!-- /tableau -->
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p144-t424 pages=144 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | Prévision LFI ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -5697,10 +5475,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 | Transferts de gestion |  | 9 |
 <!-- /tableau -->
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p144-t537 pages=144 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
@@ -5730,10 +5506,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 Le montant des dépenses de personnel hors contributions au CAS Pensions est de 212,8 M€, soit une augmentation de 5,46 % par rapport à l'exécution 2013 retraitée. Il inclut, en effet, la dépense de 10,5 M€ consacrée au paiement des arriérés de cotisations pour pensions aux caisses de retraite pour les vétérinaires ayant exercé un mandat sanitaire avant le 1er janvier 1990. Les principaux facteurs d'évolution de la masse salariale sont l'impact du schéma d'emplois (0,1 M€), les mesures catégorielles (1,2 M€) et l'effet du glissement vieillesse-technicité (-0,7 M€). Le rebasage de dépenses au profil atypique comprend la monétisation des jours de CET (0,24 M€) et le versement d'indemnités de départ volontaire (0,3 M€). Enfin, la catégorie « Autres » regroupe essentiellement la dépense correspondant aux arriérés de cotisation retraite des vétérinaires sanitaires (10,5 M€), le report du paiement de la GIPA 2013 en janvier 2014 (0,12 M€), une diminution des prestations sociales (0,6 M€) et une variation sur des dépenses diverses notamment mesures de restructuration (-0,4 M€).
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p145-t336 pages=145 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emplois | Coûts d’entrée (*) › Prévision | Coûts d’entrée (*) › Réalisation | Coûts de sortie (*) › Prévision | Coûts de sortie (*) › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -5756,10 +5530,8 @@ En outre, une part importante de ces flux s'effectuant par la voie de la mobilit
 
 Le point d’indice n’a pas varié en 2014, la garantie individuelle de pouvoir d’achat 2013 (GIPA) a été versée en janvier 2014 et celle de 2014 a été versée, pour les agents de catégorie A et B, en décembre 2014. L’effet de la mesure « bas salaires » est estimé à 0,1 M€.
 
-### PRINCIPALES MESURES CATÉGORIELLES
-
 <!-- tableau id=p145-t720 pages=145-146 -->
-PRINCIPALES MESURES CATÉGORIELLES
+- **Titre** : PRINCIPALES MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2014 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5793,10 +5565,8 @@ Les mesures catégorielles sont gérées de manière globale au niveau du minist
 
 L’impact estimé du glissement vieillesse technicité (GVT positif) sur les dépenses de masse salariale hors CAS pensions est de 2,2 M€, soit +1,09 %/. L’économie générée par l’écart entre le coût des départs et le coût des arrivées (GVT négatif) est évaluée à 2,9 M€, soit -1,44 %.
 
-### CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p146-t654 pages=146 -->
-CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
+- **Titre** : CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
 
 |  | Réalisation 2013 | LFI 2014 | Réalisation 2014 |
 | --- | --- | --- | --- |
@@ -5813,10 +5583,8 @@ Le montant total des cotisations aux caisses d’allocations familiales s’él�
 <!-- p. 147 -->
 <!-- entete-page: PLR 2014 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 147 -->
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p147-t150 pages=147 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -5839,10 +5607,8 @@ Pour les allocations de retour à l’emploi (ARE), le nombre d'agents indemnis�
 
 - les allocations jeunes enfants, de rentrée scolaire, de soutien familial, d’éducation enfant handicapé, d’invalidité temporaire et avantages familiaux aux pensionnés.
 
-### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p147-t503 pages=147 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Réalisation Titre 3 | Réalisation Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -5865,7 +5631,7 @@ Le reste de l’action sociale du programme 206 « Sécurité et qualité sanita
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
 <!-- tableau id=p148-t152 pages=148 -->
-Génération CPER 2007-2013
+- **Titre** : Génération CPER 2007-2013
 
 | Action | PAP 2014 › Rappel du montant initial | Prévision 2014 › Autorisations d’engagement | Prévision 2014 › Crédits de paiement | Consommation 2014 › Autorisations d’engagement | Consommation 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
@@ -5873,10 +5639,9 @@ Génération CPER 2007-2013
 | Total | 7 000 000 | 500 000 | 800 000 |  |  |
 <!-- /tableau -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p148-t311 pages=148 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p148-t311 pages=148 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -5909,10 +5674,8 @@ SUBVENTIONS AUX OPÉRATEURS
 <!-- p. 149 -->
 <!-- entete-page: PLR 2014 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 149 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p149-t161 pages=149 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -5923,7 +5686,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p149-t403 pages=149 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -5956,10 +5719,8 @@ L’estimation des crédits de paiement nécessaires à la couverture des autori
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Prévention et gestion des risques inhérents à la production végétale
-
 <!-- tableau id=p151-t220 pages=151 -->
-ACTION N° 01 Prévention et gestion des risques inhérents à la production végétale
+- **Titre** : ACTION N° 01 Prévention et gestion des risques inhérents à la production végétale
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -5969,10 +5730,8 @@ ACTION N° 01 Prévention et gestion des risques inhérents à la production vé
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p151-t371 pages=151 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -5981,10 +5740,8 @@ DÉPENSES DE FONCTIONNEMENT
 | FDC et ADP prévus | 100 000 |  | 100 000 |  |
 <!-- /tableau -->
 
-### Détection et surveillance des risques phytosanitaires
-
 <!-- tableau id=p151-t493 pages=151 -->
-Détection et surveillance des risques phytosanitaires
+- **Titre** : Détection et surveillance des risques phytosanitaires
 
 | Titre 3 | AE (€) | CP (€) |
 | --- | --- | --- |
@@ -6002,10 +5759,8 @@ L’essentiel des dépenses est réalisé par les services déconcentrés. Les m
 <!-- p. 152 -->
 <!-- entete-page: 152 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
-### Contrôle des conditions de production des végétaux
-
 <!-- tableau id=p152-t152 pages=152 -->
-Contrôle des conditions de production des végétaux
+- **Titre** : Contrôle des conditions de production des végétaux
 
 | Titre 3 | AE (€) | CP (€) |
 | --- | --- | --- |
@@ -6017,10 +5772,8 @@ Contrôle des conditions de production des végétaux
 
 Les pratiques agricoles en production végétale ont potentiellement des impacts majeurs sur la santé des consommateurs et des exploitants agricoles ainsi que sur l'environnement. Le contrôle et le suivi des pratiques liées aux intrants utilisés (produits phytosanitaires, matières fertilisantes et supports de culture, principalement) revêtent donc une importance particulière pour s'assurer de la maîtrise de la sécurité sanitaire de l'ensemble de la chaîne alimentaire et de la protection de l'environnement. Les services en charge de la protection des végétaux conduisent des inspections auprès des distributeurs et des utilisateurs de produits phytosanitaires, de matières fertilisantes et de supports de culture pour s'assurer du respect de la réglementation en la matière. Ces inspections participent en outre à la mise en œuvre des objectifs de la politique agricole commune visant à conditionner les aides agricoles au respect de la réglementation. Dans ce cadre, des prélèvements et analyses pour rechercher des résidus de pesticides dans les végétaux au stade de la production sont conduits. Ils permettent de vérifier notamment le respect des limites maximales de résidus fixées réglementairement. La sous-consommation s’explique principalement par une erreur d’imputation dans le PAP 2014 des dépenses prévues en fonctionnement, alors qu’il s’agit pour l’essentiel de dépenses d’intervention.
 
-### Promotion des modes de production respectueux de la santé et de l'environnement
-
 <!-- tableau id=p152-t438 pages=152 -->
-Promotion des modes de production respectueux de la santé et de l'environnement
+- **Titre** : Promotion des modes de production respectueux de la santé et de l'environnement
 
 | Titre 3 | AE (€) | CP (€) |
 | --- | --- | --- |
@@ -6033,10 +5786,8 @@ Promotion des modes de production respectueux de la santé et de l'environnement
 
 Les dépenses en SCSP correspondent à des erreurs d’imputation. La sous-consommation constatée est liée aux délais de mise en œuvre d’un marché établi dans le cadre de la mise en œuvre du plan « usages orphelins » qui vise à maintenir et renforcer un dispositif de protection des cultures durable, sûr et efficace, dans les filières de production agricole où il n'existe pas de solution homologuée pour la protection contre les organismes nuisibles. Ce marché a été notifié en fin d'année, mais n'a pas pu être engagé comptablement en 2014.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p152-t648 pages=152 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6048,10 +5799,8 @@ Il s’agit d’erreurs d’imputation, réparties sur l’ensemble de l’actio
 <!-- p. 153 -->
 <!-- entete-page: PLR 2014 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 153 -->
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p153-t150 pages=153 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6061,10 +5810,8 @@ DÉPENSES D’INTERVENTION
 | Transferts aux autres collectivités | 12 475 755 | 12 108 736 | 12 475 755 | 11 624 699 |
 <!-- /tableau -->
 
-### Détection et surveillance des risques phytosanitaires
-
 <!-- tableau id=p153-t286 pages=153 -->
-Détection et surveillance des risques phytosanitaires
+- **Titre** : Détection et surveillance des risques phytosanitaires
 
 | Titre 6 | AE (€) | CP (€) |
 | --- | --- | --- |
@@ -6085,10 +5832,8 @@ Les dépenses en administration centrale sont relatives à des partenariats avec
 
 Les dépenses d'intervention correspondent également au financement des mesures prises par l'administration, dans le domaine de la santé végétale, en matière de gestion de foyers d'organismes nuisibles aux végétaux. Ces financements couvrent la participation de l'État aux frais occasionnés par les mesures de lutte obligatoire contre les organismes nuisibles (arrachages, destructions, traitements phytosanitaires) et à la participation à l'indemnisation des producteurs au regard des préjudices subis.
 
-### Contrôle des conditions de production des végétaux
-
 <!-- tableau id=p153-t585 pages=153 -->
-Contrôle des conditions de production des végétaux
+- **Titre** : Contrôle des conditions de production des végétaux
 
 | Titre 6 | AE (€) | CP (€) |
 | --- | --- | --- |
@@ -6114,10 +5859,8 @@ Au niveau local, il s’agit des missions réalisées par les services en charge
 
 L'écart avec la LFI s'explique par une erreur d'imputation dans le PAP 2014 des dépenses prévues en fonctionnement, alors qu'il s'agit principalement de dépenses d'intervention.
 
-### Promotion des modes de production respectueux de la santé et de l'environnement
-
 <!-- tableau id=p154-t228 pages=154 -->
-Promotion des modes de production respectueux de la santé et de  l'environnement
+- **Titre** : Promotion des modes de production respectueux de la santé et de  l'environnement
 
 | Titre 6 | AE (€) | CP (€) |
 | --- | --- | --- |
@@ -6132,10 +5875,8 @@ Promotion des modes de production respectueux de la santé et de  l'environnemen
 
 Les dépenses correspondent à l'expérimentation de bonnes pratiques agricoles et d'itinéraires techniques économes en produits phytosanitaires et plus respectueux de la santé et de l'environnement, notamment pour les cultures dites « mineures ». Comme précisé dans les dépenses de fonctionnement, une partie de ces expérimentations étaient auparavant directement assurées par les directions régionales de l'alimentation, de l'agriculture et de la forêt (DRAAF) et ont été confiés en 2014 à des associations telles les FREDON.
 
-### Département de la santé des forêts
-
 <!-- tableau id=p154-t438 pages=154 -->
-Département de la santé des forêts
+- **Titre** : Département de la santé des forêts
 
 | Titre 6 | AE (€) | CP (€) |
 | --- | --- | --- |
@@ -6163,10 +5904,8 @@ L’écart entre la LFI et l’exécution s’explique par un engagement fin 201
 <!-- p. 155 -->
 <!-- entete-page: PLR 2014 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 155 -->
 
-### Détection et surveillance des risques phytosanitaires au niveau déconcentré (FREDON)
-
 <!-- tableau id=p155-t140 pages=155 -->
-Détection et surveillance des risques phytosanitaires au niveau déconcentré (FREDON)
+- **Titre** : Détection et surveillance des risques phytosanitaires au niveau déconcentré (FREDON)
 
 | Titre 6 | AE (€) | CP (€) |
 | --- | --- | --- |
@@ -6181,10 +5920,8 @@ Détection et surveillance des risques phytosanitaires au niveau déconcentré (
 
 Ces dépenses d'intervention correspondent à des délégations de missions aux FREDON qui sont agréées comme organismes à vocation sanitaire conformément aux articles R.201-13 et R.201-14 du code rurale et de la pêche maritime (CRPM) et auxquels l'État peut déléguer des tâches particulières liées aux contrôles (article L.201-13), comme la surveillance des organismes nuisibles réglementés, la gestion de foyers, par exemple, pour la sharka, les inspections des pépinières de production des végétaux pour la délivrance du passeport phytosanitaire européen.
 
-### ACTION N° 02 Lutte contre les maladies animales et protection des animaux
-
 <!-- tableau id=p155-t378 pages=155 -->
-ACTION N° 02 Lutte contre les maladies animales et protection des animaux
+- **Titre** : ACTION N° 02 Lutte contre les maladies animales et protection des animaux
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6194,10 +5931,8 @@ ACTION N° 02 Lutte contre les maladies animales et protection des animaux
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p155-t529 pages=155 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6206,10 +5941,8 @@ DÉPENSES DE FONCTIONNEMENT
 | FDC et ADP prévus | 13 120 000 |  | 13 120 000 |  |
 <!-- /tableau -->
 
-### Gestion des maladies animales
-
 <!-- tableau id=p155-t651 pages=155 -->
-Gestion des maladies animales
+- **Titre** : Gestion des maladies animales
 
 | Titre 3 | AE (€) | CP (€) |
 | --- | --- | --- |
@@ -6233,10 +5966,8 @@ Au niveau central, ces dépenses concernent des conventions signées avec des or
 
 Enfin, 3,7 M€ en AE et CP ont été versés aux vétérinaires ayant exercé un mandat sanitaire avant 1990 afin de réparer le préjudice qu'ils auraient subi en matière de retraite du fait de l'absence de versement de cotisations.
 
-### Lutte contre les encéphalopathies spongiformes subaigües transmissibles (ESST)
-
 <!-- tableau id=p156-t340 pages=156 -->
-Lutte contre les encéphalopathies spongiformes subaigües transmissibles (ESST)
+- **Titre** : Lutte contre les encéphalopathies spongiformes subaigües transmissibles (ESST)
 
 | Titre 3 | AE (€) | CP (€) |
 | --- | --- | --- |
@@ -6255,10 +5986,8 @@ En 2014, la contribution financière de 10 M€ de l’UE à la campagne de test
 
 En outre, le programme 206 a été abondé par l’UE d’un complément de 2,4 M€ au titre de la campagne 2009 et d’un solde de 6,92 M€ au titre de la campagne 2010, dont le versement avait été différé suite à un audit de la Commission européenne.
 
-### Identification des animaux
-
 <!-- tableau id=p156-t666 pages=156 -->
-Identification des animaux
+- **Titre** : Identification des animaux
 
 | Titre 3 | AE (€) | CP (€) |
 | --- | --- | --- |
@@ -6276,10 +6005,8 @@ Les dépenses en catégorie 32 (subventions pour charges de service public) sont
 
 L'important écart entre la LFI et l'exécution s'explique par une mauvaise imputation dans le PAP 2014 des dépenses prévues en administration centrale, concernant notamment des conventions passées avec certains organismes, qui relèvent de la catégorie « transferts ».
 
-### Plans d'urgence contre les épizooties
-
 <!-- tableau id=p157-t190 pages=157 -->
-Plans d'urgence contre les épizooties
+- **Titre** : Plans d'urgence contre les épizooties
 
 | Titre 3 | AE (€) | CP (€) |
 | --- | --- | --- |
@@ -6292,10 +6019,8 @@ Plans d'urgence contre les épizooties
 
 Les mesures visent à surveiller l’apparition des maladies exotiques non présentes sur le territoire national, à prévoir une intervention rapide pour circonscrire les foyers en cas de mise en évidence de telles maladies, notamment par la mise en œuvre de plans d’intervention sanitaire préétablis qui ont vocation à s'inscrire dans le dispositif ORSEC. Dans le cadre de ces plans d'urgence, des matériels d'euthanasie spécifiques (porcs, volailles) sont régulièrement entretenus et mobilisables à tout moment. Les dépenses de fonctionnement couvrent la mise en œuvre de visites sanitaires bovines et de visites sanitaires avicoles qui constituent la base du dispositif global d'épidémiosurveillance. Ce dispositif permet de conforter le maillage territorial des vétérinaires qui sont avec les éleveurs les premières sentinelles en cas d'apparition de maladies épizootiques sur le territoire. Les visites sanitaires avicoles participent au programme pilote porté par la France auprès de l'UE et dont l'objectif est un allègement de l'inspection post mortem en abattoir de volailles.
 
-### Protection des animaux de rente et des animaux de compagnie
-
 <!-- tableau id=p157-t434 pages=157 -->
-Protection des animaux de rente et des animaux de compagnie
+- **Titre** : Protection des animaux de rente et des animaux de compagnie
 
 | Titre 3 | AE (€) | CP (€) |
 | --- | --- | --- |
@@ -6308,10 +6033,8 @@ Protection des animaux de rente et des animaux de compagnie
 
 Conformément à l'article R.214-17 du code rural, si, du fait de mauvais traitements ou d'absence de soins, des animaux domestiques ou des animaux sauvages apprivoisés ou tenus en captivité sont trouvés gravement malades, blessés ou en état de misère physiologique, le préfet peut prendre les mesures nécessaires (placement des animaux, euthanasie ou abattage) pour que la souffrance des animaux soit réduite au minimum. L'écart à la LFI s'explique notamment par une augmentation significative des cas de maltraitance animale (plus particulièrement des animaux d'élevage), ce qui a nécessité des retraits et des placements d'animaux tout au long de l'année 2014.
 
-### Contrôle de l'alimentation animale et du médicament vétérinaire
-
 <!-- tableau id=p157-t647 pages=157 -->
-Contrôle de l'alimentation animale et du médicament vétérinaire
+- **Titre** : Contrôle de l'alimentation animale et du médicament vétérinaire
 
 | Titre 3 | AE (€) | CP (€) |
 | --- | --- | --- |
@@ -6329,10 +6052,8 @@ Pour assurer la sécurité des aliments, la réglementation de l'UE prescrit que
 
 L'essentiel des dépenses supportées par les services déconcentrés dans le cadre de ces PSPC correspondent aux frais de transport et d'analyse des échantillons prélevés.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p158-t188 pages=158 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6341,10 +6062,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Il s’agit d’erreurs d’imputation, réparties sur l’ensemble de l’action, qu’il convient de rattacher aux dépenses de fonctionnement. Aucune dépense d’investissement n’a été programmée sur cette action.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p158-t320 pages=158 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6354,10 +6073,8 @@ DÉPENSES D’INTERVENTION
 | Transferts aux autres collectivités | 3 498 229 | 12 912 870 | 3 498 229 | 11 688 383 |
 <!-- /tableau -->
 
-### Gestion des maladies animales
-
 <!-- tableau id=p158-t442 pages=158 -->
-Gestion des maladies animales
+- **Titre** : Gestion des maladies animales
 
 | Titre 6 | AE (€) | CP (€) |
 | --- | --- | --- |
@@ -6394,10 +6111,8 @@ La sous-consommation par rapport à la LFI est liée à une année 2014, à l’
 
 Ces dépenses concernent le paiement des indemnisations aux éleveurs dans les foyers d'ESB en filière bovine et du traitement des cas de tremblante ovine et caprine.
 
-### Identification des animaux
-
 <!-- tableau id=p159-t178 pages=159 -->
-Identification des animaux
+- **Titre** : Identification des animaux
 
 | Titre 6 | AE (€) | CP (€) |
 | --- | --- | --- |
@@ -6413,10 +6128,8 @@ Dépenses en administration centrale : 2,6M€ en AE et 1,9 M€ en CP, correspo
 
 Dépenses en services déconcentrés :  2,5 M€ en AE et 3 M€ en CP. Les autres dépenses concernent les subventions annuelles accordées aux établissements départementaux de l'élevage (EdE) pour l’exercice de leurs missions de service public (saisie et traitement des notifications de mouvements d’animaux, distribution des repères d’identification, visites d’élevage, actions de communication locales relatives à l’identification et à la traçabilité des animaux de rente et, plus généralement, pour toute action nécessaire au maintien de l’identification des animaux en département).
 
-### Protection des animaux de rente et des animaux de compagnie
-
 <!-- tableau id=p159-t451 pages=159 -->
-Protection des animaux de rente et des animaux de compagnie
+- **Titre** : Protection des animaux de rente et des animaux de compagnie
 
 | Titre 6 | AE (€) | CP (€) |
 | --- | --- | --- |
@@ -6428,10 +6141,8 @@ Protection des animaux de rente et des animaux de compagnie
 
 Ces dépenses sont exécutées en centrale.
 
-### Contrôle de l'alimentation animale et du médicament vétérinaire
-
 <!-- tableau id=p159-t578 pages=159 -->
-Contrôle de l'alimentation animale et du médicament vétérinaire
+- **Titre** : Contrôle de l'alimentation animale et du médicament vétérinaire
 
 | Titre 6 | AE (€) | CP (€) |
 | --- | --- | --- |
@@ -6446,10 +6157,8 @@ Certaines dépenses correspondent à des erreurs d'imputation réalisées au niv
 <!-- p. 160 -->
 <!-- entete-page: 160 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
-### ACTION N° 03 Prévention et gestion des risques sanitaires liés aux denrées alimentaires
-
 <!-- tableau id=p160-t162 pages=160 -->
-ACTION N° 03 Prévention et gestion des risques sanitaires liés aux denrées alimentaires
+- **Titre** : ACTION N° 03 Prévention et gestion des risques sanitaires liés aux denrées alimentaires
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6459,10 +6168,8 @@ ACTION N° 03 Prévention et gestion des risques sanitaires liés aux denrées a
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p160-t313 pages=160 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6471,10 +6178,8 @@ DÉPENSES DE FONCTIONNEMENT
 | FDC et ADP prévus | 894 923 |  | 894 923 |  |
 <!-- /tableau -->
 
-### Inspection sanitaire
-
 <!-- tableau id=p160-t435 pages=160 -->
-Inspection sanitaire
+- **Titre** : Inspection sanitaire
 
 | Titre 3 | AE (€) | CP (€) |
 | --- | --- | --- |
@@ -6486,10 +6191,8 @@ Inspection sanitaire
 
 Les dépenses de fonctionnement correspondent essentiellement à la prise en charge d’analyses de laboratoire réalisées à la demande des services vétérinaires afin de garantir la salubrité des denrées alimentaires d’origine animale. Conformément à la réglementation européenne, certains établissements, tels que les abattoirs, bénéficient d’une inspection vétérinaire permanente. La fréquence des inspections dans les autres établissements situés plus en aval des chaînes alimentaires est déterminée sur la base d'une analyse de risques. Une attention particulière est accordée aux établissements pour lesquels l’État délivre un agrément sanitaire.
 
-### Service d'inspection vétérinaire et phytosanitaire aux frontières (SIVEP)
-
 <!-- tableau id=p160-t624 pages=160 -->
-Service d'inspection vétérinaire et phytosanitaire aux frontières (SIVEP)
+- **Titre** : Service d'inspection vétérinaire et phytosanitaire aux frontières (SIVEP)
 
 | Titre 3 | AE (€) | CP (€) |
 | --- | --- | --- |
@@ -6504,10 +6207,8 @@ Les dépenses de fonctionnement du SIVEP, service à compétence nationale, corr
 <!-- p. 161 -->
 <!-- entete-page: PLR 2014 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 161 -->
 
-### Lutte contre les salmonelles en élevage
-
 <!-- tableau id=p161-t140 pages=161 -->
-Lutte contre les salmonelles en élevage
+- **Titre** : Lutte contre les salmonelles en élevage
 
 | Titre 3 | AE (€) | CP (€) |
 | --- | --- | --- |
@@ -6519,10 +6220,8 @@ Lutte contre les salmonelles en élevage
 
 Les dépenses de fonctionnement couvrent des frais d’analyses officielles de dépistage et de confirmation des foyers de salmonelles dans les élevages de volailles, réalisées en services déconcentrés en plus de la surveillance à la charge des exploitants (autocontrôle).
 
-### Surveillance de la contamination des denrées et gestion des alertes
-
 <!-- tableau id=p161-t292 pages=161 -->
-Surveillance de la contamination des denrées et gestion des alertes
+- **Titre** : Surveillance de la contamination des denrées et gestion des alertes
 
 | Titre 3 | AE (€) | CP (€) |
 | --- | --- | --- |
@@ -6534,10 +6233,8 @@ Surveillance de la contamination des denrées et gestion des alertes
 
 Les dépenses de fonctionnement dans le cadre de la surveillance de la contamination des denrées et de la gestion des alertes correspondent principalement à des frais de transport et d'analyse de plus de 60 000 prélèvements réalisés dans le cadre des plans de surveillance et plans de contrôles (PSPC), donnant lieu à plus de 400 000 analyses effectuées par des laboratoires de référence et des laboratoires agréés. Les plans de surveillance ont pour objectif principal l’évaluation globale de l’exposition du consommateur à des risques chimiques (résidus de médicaments vétérinaires ou de pesticides, contaminants chimiques environnementaux tels les dioxines, furanes, PCB -polychlorobiphényles-, éléments-traces métalliques, etc.) ou biologiques (bactéries telles que listeria).
 
-### Brigade nationale d'enquête vétérinaire et phytosanitaire
-
 <!-- tableau id=p161-t492 pages=161 -->
-Brigade nationale d'enquête vétérinaire et phytosanitaire
+- **Titre** : Brigade nationale d'enquête vétérinaire et phytosanitaire
 
 | Titre 3 | AE (€) | CP (€) |
 | --- | --- | --- |
@@ -6549,10 +6246,8 @@ Brigade nationale d'enquête vétérinaire et phytosanitaire
 
 La brigade nationale d’enquêtes vétérinaires et phytosanitaires (BNEVP) est une unité de la direction générale de l’alimentation ayant pour mission de mener à bien des investigations dans le cadre de la lutte contre la délinquance organisée dans les domaines sanitaire et phytosanitaire et d’apporter un appui technique aux services de contrôle sanitaire, notamment en cas de crise.
 
-### Risques sanitaires
-
 <!-- tableau id=p161-t656 pages=161 -->
-Risques sanitaires
+- **Titre** : Risques sanitaires
 
 | Titre 3 | AE (€) | CP (€) |
 | --- | --- | --- |
@@ -6565,10 +6260,8 @@ Afin d'effectuer les contrôles prescrits par la réglementation de l'Union euro
 <!-- p. 162 -->
 <!-- entete-page: 162 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p162-t150 pages=162 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6577,10 +6270,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Il s’agit d’erreurs d’imputation, réparties sur l’ensemble de l’action, qu’il convient de rattacher aux dépenses de fonctionnement. Aucune dépense d’investissement n’a été programmée sur cette action.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p162-t295 pages=162 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6589,10 +6280,8 @@ DÉPENSES D’INTERVENTION
 | Transferts aux autres collectivités | 3 352 000 | 326 866 | 3 352 000 | 300 888 |
 <!-- /tableau -->
 
-### Lutte contre les salmonelles en élevage
-
 <!-- tableau id=p162-t418 pages=162 -->
-Lutte contre les salmonelles en élevage
+- **Titre** : Lutte contre les salmonelles en élevage
 
 | Titre 6 | AE (€) | CP (€) |
 | --- | --- | --- |
@@ -6602,10 +6291,8 @@ Lutte contre les salmonelles en élevage
 
 Les dépenses d’intervention concernent le dispositif d’indemnisation des éleveurs de troupeaux de volailles faisant l’objet d’un abattage sanitaire et/ou d’opérations de nettoyage et de désinfections des poulaillers avant repeuplement sur ordre de l’administration, suite à la mise en évidence de la présence de salmonelles. L'année 2014 a été marquée par un net recul du montant des indemnisations, de 2,9 M€ en 2013 à 1,7 M€ en 2014.
 
-### Risques sanitaires
-
 <!-- tableau id=p162-t557 pages=162 -->
-Risques sanitaires
+- **Titre** : Risques sanitaires
 
 | Titre 6 | AE (€) | CP (€) |
 | --- | --- | --- |
@@ -6628,10 +6315,8 @@ La commercialisation des mollusques bivalves vivants impose un suivi sanitaire d
 
 - des études scientifiques diverses (études menées dans le cadre de la surveillance sanitaire des zones conchylicoles, études épidémiologique et éco-pathologique dans le cadre des surmortalités des naissains d'huîtres creuses, etc).
 
-### ACTION N° 04 Acquisition et mobilisation des moyens scientifiques et techniques pour maîtriser les risques sanitaires
-
 <!-- tableau id=p163-t217 pages=163 -->
-ACTION N° 04 Acquisition et mobilisation des moyens scientifiques et techniques pour maîtriser les risques sanitaires
+- **Titre** : ACTION N° 04 Acquisition et mobilisation des moyens scientifiques et techniques pour maîtriser les risques sanitaires
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6643,10 +6328,8 @@ L'action 4 « Acquisition et mobilisation des moyens scientifiques et techniques
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p163-t430 pages=163 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6654,10 +6337,8 @@ DÉPENSES DE FONCTIONNEMENT
 | Subventions pour charges de service public | 62 394 530 | 65 881 254 | 62 394 530 | 65 881 254 |
 <!-- /tableau -->
 
-### Moyens de fonctionnement de l'Anses
-
 <!-- tableau id=p163-t541 pages=163 -->
-Moyens de fonctionnement de l'Anses
+- **Titre** : Moyens de fonctionnement de l'Anses
 
 | Titre 3 | AE (€) | CP (€) |
 | --- | --- | --- |
@@ -6671,10 +6352,8 @@ Pour plus de détails, voir au niveau de la JPE opérateur.
 
 La surconsommation observée est due au versement en produit constaté d'avance de 4,3 M€ en fin d'année 2014. Ces crédits permettront à l'ANSES de mettre en œuvre dès le début de l'année 2015 ses nouvelles missions relatives à la phytopharmacovigilance prévues par la LAAAF et dont le financement, assuré par la perception d'une recette fiscale affectée, ne sera disponible qu'à l'automne 2015.
 
-### Autres moyens scientifiques et techniques
-
 <!-- tableau id=p163-t756 pages=163 -->
-Autres moyens scientifiques et techniques
+- **Titre** : Autres moyens scientifiques et techniques
 
 | Titre 3 | AE (€) | CP (€) |
 | --- | --- | --- |
@@ -6687,10 +6366,8 @@ Autres moyens scientifiques et techniques
 
 Les dépenses de fonctionnement sur cette sous-action couvrent, notamment, le fonctionnement du Conseil national de l'alimentation (CNA, 270 000 € en AE et 135 000 € en CP) et l'appui à la politique de qualité de la DGAL.
 
-### Système d’information de l’alimentation
-
 <!-- tableau id=p164-t178 pages=164 -->
-Système d’information de l’alimentation
+- **Titre** : Système d’information de l’alimentation
 
 | Titre 3 | AE (€) | CP (€) |
 | --- | --- | --- |
@@ -6704,10 +6381,8 @@ Compte tenu de l'ampleur fonctionnelle de ce programme qui concerne l'ensemble d
 
 La surconsommation observée en 2014 est liée au rattrapage du retard pris les années précédentes sur le projet.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p164-t404 pages=164 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6716,10 +6391,8 @@ DÉPENSES D’INTERVENTION
 | Transferts aux autres collectivités | 3 271 128 | 2 982 271 | 3 571 128 | 2 966 709 |
 <!-- /tableau -->
 
-### Autres moyens scientifiques et techniques
-
 <!-- tableau id=p164-t527 pages=164 -->
-Autres moyens scientifiques et techniques
+- **Titre** : Autres moyens scientifiques et techniques
 
 | Titre 6 | AE (€) | CP (€) |
 | --- | --- | --- |
@@ -6739,10 +6412,8 @@ La surconsommation observée s'explique notamment par l'imputation sous cette ca
 <!-- p. 165 -->
 <!-- entete-page: PLR 2014 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 165 -->
 
-### Qualité des produits alimentaires (CPER)
-
 <!-- tableau id=p165-t140 pages=165 -->
-Qualité des produits alimentaires (CPER)
+- **Titre** : Qualité des produits alimentaires (CPER)
 
 | Titre 6 | AE (€) | CP (€) |
 | --- | --- | --- |
@@ -6754,20 +6425,16 @@ Qualité des produits alimentaires (CPER)
 
 La sous-consommation observée est liée à une erreur de programmation en 2014 qui prévoyait à tort la poursuite d'actions dans le cadre des CPER (contrats de plan État-régions) au-delà de 2013, alors que cette année était la dernière année d'appels à projets.
 
-### DÉPENSES D’OPÉRATIONS FINANCIÈRES
-
 <!-- tableau id=p165-t301 pages=165 -->
-DÉPENSES D’OPÉRATIONS FINANCIÈRES
+- **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
 | Dotations en fonds propres | 1 500 000 |  | 1 500 000 |  |
 <!-- /tableau -->
 
-### ACTION N° 05 Elimination des farines et des coproduits animaux
-
 <!-- tableau id=p165-t440 pages=165 -->
-ACTION N° 05 Elimination des farines et des coproduits animaux
+- **Titre** : ACTION N° 05 Elimination des farines et des coproduits animaux
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6777,10 +6444,8 @@ ACTION N° 05 Elimination des farines et des coproduits animaux
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p165-t591 pages=165 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6792,10 +6457,8 @@ Le service public de l'équarrissage (SPE) correspond aux coûts de traitement d
 <!-- p. 166 -->
 <!-- entete-page: 166 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
-### ACTION N° 06 Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l'alimentation
-
 <!-- tableau id=p166-t162 pages=166 -->
-ACTION N° 06 Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l'alimentation
+- **Titre** : ACTION N° 06 Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l'alimentation
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6807,10 +6470,8 @@ L'action 6 « mise en œuvre de la politique de sécurité et de qualité sanita
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p166-t348 pages=166 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6818,10 +6479,8 @@ DÉPENSES DE FONCTIONNEMENT
 | Subventions pour charges de service public |  | 25 026 |  | 24 384 |
 <!-- /tableau -->
 
-### Actions sanitaires et sociales des services de l’alimentation
-
 <!-- tableau id=p166-t459 pages=166 -->
-Actions sanitaires et sociales des services de l’alimentation
+- **Titre** : Actions sanitaires et sociales des services de l’alimentation
 
 | Titre 3 | AE (€) | CP (€) |
 | --- | --- | --- |
@@ -6834,10 +6493,8 @@ Actions sanitaires et sociales des services de l’alimentation
 
 Les actions sanitaires et sociales menées en faveur des agents des services chargés de l'alimentation concernent la mise en œuvre et le respect des mesures d’hygiène et de sécurité, l’insertion des personnes handicapées ainsi que l’action sociale classique. Ces dépenses sont de deux natures : la restauration sociale (0,6 M€ en AE et CP) et la surveillance médicale des agents (0,2 M€ en AE et CP).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p166-t633 pages=166 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6849,10 +6506,8 @@ Ces dépenses relèvent d’erreurs d’imputations et sont à rattacher aux dé
 <!-- p. 167 -->
 <!-- entete-page: PLR 2014 Sécurité et qualité sanitaires de l'alimentation JUSTIFICATION AU PREMIER EURO Programme n° 206 167 -->
 
-### ACTION N° 08 Qualité de l'alimentation et offre alimentaire
-
 <!-- tableau id=p167-t162 pages=167 -->
-ACTION N° 08 Qualité de l'alimentation et offre alimentaire
+- **Titre** : ACTION N° 08 Qualité de l'alimentation et offre alimentaire
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6862,10 +6517,8 @@ ACTION N° 08 Qualité de l'alimentation et offre alimentaire
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p167-t313 pages=167 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6875,10 +6528,8 @@ DÉPENSES DE FONCTIONNEMENT
 
 En administration centrale, la dépense (0,2 M€ en AE et en CP) est relative aux différentes prestations, notamment de communication (impressions, locations d'espaces publicitaires et de stands sur des salons). Les dépenses exécutées au niveau local (0,7 M€ en AE et en CP) recouvrent principalement des actions de diffusion, de formation et de communication conduites au sein des directions régionales de l'alimentation, de l'agriculture et de la forêt pour assurer le soutien des actions du Plan national de l’alimentation (PNA).
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p167-t523 pages=167 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -6912,10 +6563,9 @@ Dépenses exécutées en services déconcentrés : 2M€ en AE ; 1,8M€ en CP. 
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p169-t209 pages=169 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p169-t209 pages=169 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | Réalisation 2013 (RAP) › Autorisations d’engagement | Réalisation 2013 (RAP) › Crédits de paiement | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6927,10 +6577,9 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 
 Les écarts en AE et CP observables sur les subventions pour charges de services public entre la partie opérateurs de l’État et les justifications au premier euro qui précèdent proviennent d'erreurs d'imputation, expliquées dans la partie JPE.
 
-### FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
-
-<!-- tableau id=p169-t446 pages=169 unite="(en milliers d’euros)" -->
-FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
+<!-- tableau id=p169-t446 pages=169 -->
+- **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’opérateur | Budget initial | Compte financier |
 | --- | --- | --- |
@@ -6940,10 +6589,8 @@ FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p169-t629 pages=169 -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur › ETP ETPT | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6958,10 +6605,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME C
 <!-- p. 170 -->
 <!-- entete-page: 170 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 OPÉRATEURS PLR 2014 -->
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p170-t138 pages=170 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | 2013 (*) › Emplois sous plafond au 31 décembre en ETP | 2014 › Solde des transferts T2/T3 | 2014 › Solde des transferts internes | 2014 › Solde des transferts externes | 2014 › Corrections techniques | 2014 › Vacances de poste | 2014 › Abattements techniques | 2014 › Solde net des créations ou suppressions d'emplois | 2014 › Emplois sous plafond au 31 décembre en ETP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -6986,10 +6631,9 @@ Un contrat d’objectifs et de performance a été signé le 26 février 2013 po
 
 L’année 2014 est une étape importante pour l’Anses : d’une part, l’aboutissement des efforts de regroupement des activités des deux agences fusionnées en 2010 a conduit à l’installation de l’ensemble des équipes de Maisons-Alfort (près de 700 personnes), sur un même site, celui du campus de l’École nationale vétérinaire d’Alfort. Ce regroupement devrait permettre une plus grande transversalité et une efficacité accrue pour prévenir les risques et protéger les populations. D’autre part, 2014 marque une importante extension des missions de l’Agence : la loi d’avenir pour l’agriculture, l’alimentation et la forêt du 13 octobre 2014 confie à l’Agence la responsabilité de délivrer les autorisations de mise sur le marché des produits phytopharmaceutiques, matières fertilisantes et supports de culture, et prévoit de mettre en place un dispositif de vigilance et de surveillance des impacts de ces produits sur l’Homme, la faune, la flore et l’environnement, dit «  phytopharmacovigilance ». Il s’agit d’une évolution majeure pour l’Agence, qui devra concilier l’indépendance de son expertise scientifique et la responsabilité d’autoriser la mise sur le marché des produits, à l’image du dispositif en vigueur dans le domaine du médicament vétérinaire.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p171-t553 pages=171 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p171-t553 pages=171 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2013 (RAP) › Autorisations d’engagement | Réalisation 2013 (RAP) › Crédits de paiement | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7016,7 +6660,7 @@ Un écart peut être constaté entre les crédits mentionnés ci-dessus en SCSP 
 ### COMPTE FINANCIER 2014 DE L’OPÉRATEUR
 
 <!-- tableau id=p172-t254 pages=172 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -7033,7 +6677,7 @@ Compte de résultat (en milliers d’euros)
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- tableau id=p172-t441 pages=172 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -7129,8 +6773,9 @@ Un prélèvement sur le fonds de roulement à hauteur de 2 M€ est réalisé, c
 
 Avertissement
 
-<!-- tableau id=p174-t360 pages=174 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
-Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p174-t360 pages=174 lignes=Prévision|Consommation -->
+- **Titre** : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7138,10 +6783,8 @@ Les dépenses 2014 présentées par destination n’incluent pas les charges non
 | + | Consommation | 85 458 | 37 003 |  | 9 284 | 131 745 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p174-t476 pages=174 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2013 (1) › ETP | Réalisation 2013 (1) › ETPT | Prévision 2014 (2) › ETP | Prévision 2014 (2) › ETPT | Réalisation 2014 › ETP | Réalisation 2014 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7176,7 +6819,7 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 MISSION AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES
 
 <!-- tableau id=p175-t376 pages=175 -->
-P206 Sécurité et qualité sanitaires de l’alimentation
+- **Titre** : P206 Sécurité et qualité sanitaires de l’alimentation
 
 |  |
 | --- |
@@ -7236,10 +6879,9 @@ Entretien des bâtiments de l’Etat
 <!-- p. 176 -->
 <!-- entete-page: 176 Sécurité et qualité sanitaires de l'alimentation Programme n° 206 ANALYSE DES COÛTS PLR 2014 -->
 
-### PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
-
-<!-- tableau id=p176-t172 pages=176 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
+<!-- tableau id=p176-t172 pages=176 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -7259,7 +6901,9 @@ Note explicative
 
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
-<!-- tableau id=p176-t513 pages=176 unite="(en milliers d’euros)" -->
+<!-- tableau id=p176-t513 pages=176 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Prévention et gestion des risques inhérents à la production végétale | 20 256 | \+30 929 | \+19 425 | 70 610 | \+248,6 % |
@@ -7275,7 +6919,9 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- p. 177 -->
 <!-- entete-page: PLR 2014 Sécurité et qualité sanitaires de l'alimentation ANALYSE DES COÛTS Programme n° 206 177 -->
 
-<!-- tableau id=p177-t123 pages=177 unite="(en milliers d’euros)" -->
+<!-- tableau id=p177-t123 pages=177 -->
+- **Unité** : (en milliers d’euros)
+
 |  |  |
 | --- | --- |
 | * Ventilation des dépenses indirectes vers les programmes partenaires bénéficiaires (+) ou en provenance des programmes partenaires contributeurs (−) | -71 427 |
@@ -7292,10 +6938,9 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 | 142 / Enseignement supérieur et recherche agricoles | \+1 100 |
 <!-- /tableau -->
 
-### TABLEAU DE SYNTHÈSE DES RÉSULTATS
-
-<!-- tableau id=p177-t384 pages=177 unite="(en milliers d’euros)" -->
-TABLEAU DE SYNTHÈSE DES RÉSULTATS
+<!-- tableau id=p177-t384 pages=177 -->
+- **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’action | LFI 2014 Crédits complets (2) | Exécution 2014 Dépenses complètes (5) | Exécution 2013 Dépenses complètes (7) | Variation entre LFI directe et LFI complète 2014 [(1) et (2)] (3) | Variation entre Dépenses directes et complètes 2014 [(4) et (5)] (6) | Écart entre LFI complète et dépenses complètes 2014 [(2) et (5)] | Variation entre LFI complète et dépenses complètes 2014 [(2) et (5)] | Variation entre dépenses complètes 2013-2014 [(7) et (5)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7328,8 +6973,9 @@ La présentation des coûts directs par programme (hors déversements) comparés
 
 La comptabilité patrimoniale est une comptabilité en droits constatés qui reflète la situation patrimoniale de l’État en rattachant les charges et les produits à l’exercice qui les a vus naître, indépendamment de la date de paiement ou d’encaissement (par exemple à travers la comptabilisation de charges à payer). Ces comptes en droits constatés visent également à présenter l’ensemble des engagements de l’État au-delà des flux d’encaissements et de décaissements à travers par exemple la constitution de provisions, d’amortissements, etc. (source : Présentation du Compte Général de l’État).
 
-<!-- tableau id=p178-t313 pages=178 unite="(en milliers d’euros)" -->
-Ces coûts directs résultent donc des données de la comptabilité générale arrêtées, sans préjudice pour leur valeur significative, au 2 mars 2015.
+<!-- tableau id=p178-t313 pages=178 -->
+- **Titre** : Ces coûts directs résultent donc des données de la comptabilité générale arrêtées, sans préjudice pour leur valeur significative, au 2 mars 2015.
+- **Unité** : (en milliers d’euros)
 
 | Coûts directs 2014 (a) | Dépenses directes 2014 (b) | Écart (a) – (b) | Coûts directs 2013 (c) | Dépenses directes 2013 (d) | Écart (c) – (d) |
 | --- | --- | --- | --- | --- | --- |
@@ -7404,10 +7050,8 @@ Enfin, l’année 2014 a été consacrée à l’amélioration du pilotage des s
 
 La gestion des effectifs du programme 215 est fondé sur un modèle d’allocation des ressources en fonction d’inducteurs d’activité, qui a été rénové pour tenir compte des priorités de politique publique. Conformément aux orientations interministérielles, un dialogue de gestion stratégique a été mis en place dès juillet avec chaque préfet de région responsables de budget opérationnels de programme, pour tenir compte des spécificités et des priorités territoriales.
 
-### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
-
 <!-- tableau id=p181-t504 pages=181 -->
-RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
+- **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 |  |  |
 | --- | --- |
@@ -7436,7 +7080,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 ### INDICATEUR 1.1 Taux de pénétration des téléprocédures
 
 <!-- tableau id=p182-t308 pages=182 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7460,7 +7104,7 @@ Les résultats 2014 sont bien supérieurs à ceux de 2013 et à la prévision 20
 ### INDICATEUR 2.1 transversal Efficience de la gestion des ressources humaines
 
 <!-- tableau id=p183-t232 pages=183 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7481,7 +7125,7 @@ Le ratio global est stable à 2,04 % pour 2014. Il s'inscrit dans un contexte ma
 ### INDICATEUR 3.1 transversal Efficience de la fonction immobilière
 
 <!-- tableau id=p183-t665 pages=183 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7503,7 +7147,7 @@ Source des données : bureau du patrimoine immobilier du ministère Mode de calc
 ### INDICATEUR 3.2 transversal Efficience de la fonction achat
 
 <!-- tableau id=p184-t294 pages=184 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7518,7 +7162,7 @@ Source des données : bureau de la commande publique et des achats et Mission de
 ### INDICATEUR 3.3 transversal Ratio d'efficience bureautique
 
 <!-- tableau id=p184-t526 pages=184 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7536,7 +7180,7 @@ Source des données : les données budgétaires sont issues des restitutions Cho
 ### INDICATEUR 3.4 Respect des coûts et délais des grands projets
 
 <!-- tableau id=p185-t171 pages=185 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7561,7 +7205,7 @@ Pour les grands projets informatiques : Sources des données : sous-direction de
 ### INDICATEUR 3.5 transversal Part des bénéficiaires de l'obligation d'emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
 <!-- tableau id=p185-t579 pages=185 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7578,7 +7222,7 @@ Source des données :bureau de l’action sanitaire et sociale – secrétariat 
 ### INDICATEUR 3.6 transversal Délais de publication des textes d'application des lois
 
 <!-- tableau id=p186-t171 pages=186 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7637,7 +7281,7 @@ Le « Délai de publication des textes d'application des lois » est conforme à
 ### INDICATEUR 4.1 Efficience des services
 
 <!-- tableau id=p188-t340 pages=188 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2012 Réalisation | 2013 Réalisation | 2014 Prévision PAP 2014 | 2014 Prévision actualisée PAP 2015 | 2014 Réalisation | 2015 Cible PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7661,10 +7305,8 @@ Le taux de fonction support en DRAAF se stabilise autour de 11 %. Le taux de fon
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS OUVERTS ET DES CRÉDITS CONSOMMÉS
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p189-t255 pages=189 lignes="Prévision LFI 2014|Consommation 2014" -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7683,10 +7325,8 @@ Le taux de fonction support en DRAAF se stabilise autour de 11 %. Le taux de fon
 | Total des AE consommées |  | 641 346 280 | 112 214 665 | 4 697 544 | 3 223 575 | 761 482 064 |  |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p189-t531 pages=189 lignes="Prévision LFI 2014|Consommation 2014" -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7710,10 +7350,8 @@ Le taux de fonction support en DRAAF se stabilise autour de 11 %. Le taux de fon
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
-### 2013 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p190-t255 pages=190 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2013 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7729,10 +7367,8 @@ Le taux de fonction support en DRAAF se stabilise autour de 11 %. Le taux de fon
 | Total des AE consommées |  | 630 155 707 | 81 088 038 | 5 608 897 | 3 357 194 |  | 720 209 836 |
 <!-- /tableau -->
 
-### 2013 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p190-t497 pages=190 lignes="Prévision LFI 2013|Consommation 2013" -->
-2013 / CRÉDITS DE PAIEMENT
+- **Titre** : 2013 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7751,10 +7387,8 @@ Le taux de fonction support en DRAAF se stabilise autour de 11 %. Le taux de fon
 <!-- p. 191 -->
 <!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage des politiques de l'agriculture Programme n° 215 191 -->
 
-### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
-
 <!-- tableau id=p191-t237 pages=191 -->
-PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
+- **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Titre et catégorie | Autorisations d’engagement › Consommées en 2013 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2014 | Autorisations d’engagement › Consommées en 2014 (*) | Crédits de paiement › Consommés en 2013 (*) | Crédits de paiement › Ouverts en LFI pour 2014 | Crédits de paiement › Consommés en 2014 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7781,10 +7415,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 (*) y.c. FDC et ADP
 
-### FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p191-t649 pages=191 -->
-FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en 2013 | Autorisations d’engagement › Prévues en LFI pour 2014 | Autorisations d’engagement › Ouvertes en 2014 | Crédits de paiement › Ouverts en 2013 | Crédits de paiement › Prévus en LFI pour 2014 | Crédits de paiement › Ouverts en 2014 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -7798,20 +7430,16 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### DÉCRETS POUR DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES
-
 <!-- tableau id=p192-t274 pages=192 -->
-DÉCRETS POUR DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES
+- **Titre** : DÉCRETS POUR DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/06/2014 |  | 25 458 363 |  |  |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS DE TRANSFERT
-
 <!-- tableau id=p192-t382 pages=192 -->
-DÉCRETS DE TRANSFERT
+- **Titre** : DÉCRETS DE TRANSFERT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7821,30 +7449,24 @@ DÉCRETS DE TRANSFERT
 | Total | 2 918 393 | 101 620 | 2 918 393 | 101 620 |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS DE VIREMENT
-
 <!-- tableau id=p192-t524 pages=192 -->
-DÉCRETS DE VIREMENT
+- **Titre** : DÉCRETS DE VIREMENT
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 09/12/2014 |  |  |  |  | 5 100 000 |  | 5 100 000 |  |
 <!-- /tableau -->
 
-### DÉCRETS D'AVANCE
-
 <!-- tableau id=p192-t632 pages=192 -->
-DÉCRETS D'AVANCE
+- **Titre** : DÉCRETS D'AVANCE
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02/12/2014 | 4 905 385 |  | 4 905 385 |  |  |  |  |  |
 <!-- /tableau -->
 
-### DÉCRETS D'ANNULATION
-
 <!-- tableau id=p192-t739 pages=192 -->
-DÉCRETS D'ANNULATION
+- **Titre** : DÉCRETS D'ANNULATION
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7854,30 +7476,24 @@ DÉCRETS D'ANNULATION
 <!-- p. 193 -->
 <!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage des politiques de l'agriculture Programme n° 215 193 -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p193-t164 pages=193 -->
-ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/03/2014 | 219 936 | 2 041 617 | 219 936 | 2 041 617 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
-
 <!-- tableau id=p193-t271 pages=193 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/03/2014 |  | 18 432 281 |  | 291 776 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p193-t379 pages=193 -->
-OUVERTURES PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7893,10 +7509,8 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS
 | Total | 0 | 7 776 523 | 0 | 7 776 523 |  |  |  |  |
 <!-- /tableau -->
 
-### OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
-
 <!-- tableau id=p193-t593 pages=193 -->
-OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
+- **Titre** : OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7917,10 +7531,8 @@ OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
 <!-- p. 194 -->
 <!-- entete-page: 194 Conduite et pilotage des politiques de l'agriculture Programme n° 215 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
-### LOIS DE FINANCES RECTIFICATIVES
-
 <!-- tableau id=p194-t138 pages=194 -->
-LOIS DE FINANCES RECTIFICATIVES
+- **Titre** : LOIS DE FINANCES RECTIFICATIVES
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7929,10 +7541,8 @@ LOIS DE FINANCES RECTIFICATIVES
 | Total |  |  |  |  |  | 7 782 131 |  | 8 524 131 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p194-t268 pages=194 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7944,10 +7554,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p195-t224 pages=195 lignes="Prévision LFI|Consommation" -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -7968,10 +7576,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 (*) hors FDC et ADP pour les montants de la LFI
 
-### PASSAGE DU PLF À LA LFI
-
 <!-- tableau id=p195-t545 pages=195 -->
-PASSAGE DU PLF À LA LFI
+- **Titre** : PASSAGE DU PLF À LA LFI
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8046,10 +7652,8 @@ Les autres attributions de produits ont pour origine :
 
 - produit des cessions de biens mobiliers : 251 327€.
 
-### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
-
 <!-- tableau id=p197-t190 pages=197 -->
-RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
+- **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
 |  | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8071,10 +7675,8 @@ Le reste des crédits mis en réserve a été annulé par la loi de finances rec
 
 La mise en réserve initiale opérée sur les crédits ouverts en LFI en titre 2 était de 3 196 001€. Elle a été entièrement levée pour couvrir les besoins en fin de gestion.
 
-### DÉPENSES DE PERSONNEL
-
 <!-- tableau id=p197-t606 pages=197 -->
-DÉPENSES DE PERSONNEL
+- **Titre** : DÉPENSES DE PERSONNEL
 
 | Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion 2013 1 | Emplois (ETPT) › Réalisation 2013 2 | Emplois (ETPT) › LFI 2014 3 | Emplois (ETPT) › Transferts de gestion 2014 4 | Emplois (ETPT) › Réalisation 2014 5 | Emplois (ETPT) › Écart à LFI 2014 (après transferts de gestion) 5 - (3 + 4) | Dépenses › Réalisation 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8110,10 +7712,8 @@ Le solde des transferts de gestion égal à 63 ETPT comprend : +60 ETPT en prove
 
 Au niveau ministériel, le plafond d’emplois en ETPT du MAAF, réparti entre les programmes 142, 143, 206 et 215, a été exécuté à  101  % (31 412 ETPT consommés pour un plafond en LFI de 31 000 ETPT auxquels s’ajoutent des transferts de gestion de 85 ETPT). En neutralisant les 344 ETPT qui ont été consacrés au FEAGA, le plafond d'emplois ministériel a été exécuté à hauteur de 99,9 % (31 068 ETPT).
 
-### PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
-
 <!-- tableau id=p198-t497 pages=198 -->
-PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
+- **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 
 | Catégorie | Prévision LFI (AE = CP) | Consommation (AE = CP) |
 | --- | --- | --- |
@@ -8123,10 +7723,9 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 | Prestations sociales et allocations diverses | 5 156 646 | 4 761 700 |
 <!-- /tableau -->
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p198-t636 pages=198 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p198-t636 pages=198 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre prog. du ministère | Mois moyen des entrées | Schéma d’emplois Réalisation | Schéma d’emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8155,10 +7754,8 @@ Les entrées sont supérieures aux prévisions (576 contre 438 inscrits au PAP).
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p199-t370 pages=199 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | Prévision LFI ETPT | Réalisation ETPT | ETP au 31/12/2014 |
 | --- | --- | --- | --- |
@@ -8173,10 +7770,8 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 
 La rubrique « Autres » comprend les élèves fonctionnaires en formation au sein des écoles du ministère (institut national de formation des personnels du ministère de l'agriculture, école nationale vétérinaire, écoles d'ingénieurs,...) et les agents mis à disposition.
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p199-t571 pages=199 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | Prévision LFI ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -8193,10 +7788,8 @@ Le dépassement constaté de 316 ETPT pour les moyens communs correspond aux eff
 <!-- p. 200 -->
 <!-- entete-page: 200 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
-### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
-
 <!-- tableau id=p200-t150 pages=200 -->
-INDICATEURS DE GESTION DES RESSOURCES HUMAINES
+- **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
 | Ratios effectifs gestionnaires / effectifs gérés | Ratios effectifs gestionnaires / effectifs gérés | Effectifs intégralement gérés (inclus dans le plafond d'emplois) |
 | --- | --- | --- |
@@ -8226,10 +7819,8 @@ La fonction RH a grandement évolué ces dernières années, en lien avec :
 
 - la gestion prévisionnelle des emplois et des compétences, qui se traduit par une politique des ressources humaines volontariste, déclinée en différents volets (déprécarisation, construction de parcours professionnels plus qualifiants, valorisation de l'expertise, harmonisation des parcours des corps techniques et administratifs, meilleur accompagnement des mobilités des agents promus).
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p200-t621 pages=200-201 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
@@ -8259,10 +7850,8 @@ La fonction RH a grandement évolué ces dernières années, en lien avec :
 
 Le montant des dépenses de personnel hors contributions au CAS Pensions est de 460,6 M€, soit une augmentation de 2 % par rapport à l'exécution 2013 retraitée. Les principaux facteurs d'évolution de la masse salariale sont l'impact du schéma d'emplois (-7,4 M€), les mesures catégorielles (1,6 M€) et l'effet du glissement vieillesse-technicité (-0,5 M€). Le rebasage de dépenses au profil atypique comprend la monétisation des jours de CET (1 M€) et le versement d'indemnités de départ volontaire (0,2 M€). Enfin, la catégorie « Autres » regroupe essentiellement la dépenses liée à la mesure FEAGA (9,17 M€), le report du paiement de la GIPA 2013 en janvier 2014 (0,4 M€) et une dépense couverte par un fond de concours pour (0,2 M€).
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p201-t415 pages=201 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emplois | Coûts d’entrée (*) › Prévision | Coûts d’entrée (*) › Réalisation | Coûts de sortie (*) › Prévision | Coûts de sortie (*) › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -8288,10 +7877,8 @@ Le point d’indice n’a pas varié en 2014, la garantie individuelle de pouvoi
 <!-- p. 202 -->
 <!-- entete-page: 202 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
-### PRINCIPALES MESURES CATÉGORIELLES
-
 <!-- tableau id=p202-t135 pages=202 -->
-PRINCIPALES MESURES CATÉGORIELLES
+- **Titre** : PRINCIPALES MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2014 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8320,10 +7907,8 @@ L’enveloppe catégorielle ministérielle inscrite en LFI a été dépassée (7
 
 L’impact estimé du glissement vieillesse technicité (GVT positif) sur les dépenses de masse salariale hors CAS pensions est de 6,3 M€, +1,38%. L’économie générée par l’écart entre le coût des départs et le coût des arrivées (GVT négatif) est évaluée à 6,8 M€, soit -1,49%.
 
-### CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p202-t628 pages=202 -->
-CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
+- **Titre** : CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
 
 |  | Réalisation 2013 | LFI 2014 | Réalisation 2014 |
 | --- | --- | --- | --- |
@@ -8340,10 +7925,8 @@ Le montant total des cotisations aux caisses d’allocations familiales s’él�
 <!-- p. 203 -->
 <!-- entete-page: PLR 2014 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 203 -->
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p203-t150 pages=203 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -8364,10 +7947,8 @@ Le nombre d’agents concernés par un accident de travail correspond au décomp
 
 - les allocations jeunes enfants, de rentrée scolaire, de soutien familial, d’éducation enfant handicapé, d’invalidité temporaire et avantages familiaux aux pensionnés.
 
-### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p203-t477 pages=203 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Réalisation Titre 3 | Réalisation Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -8387,10 +7968,9 @@ Les chiffres présentés ci-dessus sont portés par le programme 215 et concerna
 <!-- p. 204 -->
 <!-- entete-page: 204 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
-### SUBVENTIONS AUX OPÉRATEURS
-
-<!-- tableau id=p204-t152 pages=204 unite="(en milliers d’euros)" -->
-SUBVENTIONS AUX OPÉRATEURS
+<!-- tableau id=p204-t152 pages=204 -->
+- **Titre** : SUBVENTIONS AUX OPÉRATEURS
+- **Unité** : (en milliers d’euros)
 
 | Opérateur financé | Prévision LFI › Autorisations d’engagement | Prévision LFI › Crédits de paiement | Réalisation › Autorisations d’engagement | Réalisation › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -8409,10 +7989,8 @@ SUBVENTIONS AUX OPÉRATEURS
 <!-- p. 205 -->
 <!-- entete-page: PLR 2014 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 205 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p205-t161 pages=205 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -8423,7 +8001,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p205-t403 pages=205 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -8470,10 +8048,8 @@ Les principaux postes concernés sont :
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Moyens de l'administration centrale
-
 <!-- tableau id=p207-t220 pages=207 -->
-ACTION N° 01 Moyens de l'administration centrale
+- **Titre** : ACTION N° 01 Moyens de l'administration centrale
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8483,10 +8059,8 @@ ACTION N° 01 Moyens de l'administration centrale
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p207-t371 pages=207 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8531,7 +8105,7 @@ Ce poste de dépenses recouvre les loyers et charges privés, les loyers budgét
 Des reports ont été rattachés pour un montant de 11 336 735 € en AE. Enfin, le décret d’avance a ouvert 25 458 363 € en AE pour le renouvellement du bail de l’immeuble de Vaugirard. Ainsi, le nouveau bail a pu être signé en avril 2014 pour une durée de 9 ans à des conditions financières avantageuses.
 
 <!-- tableau id=p208-t496 pages=208 -->
-Les dépenses se déclinent de la façon suivante :
+- **Titre** : Les dépenses se déclinent de la façon suivante :
 
 |  | Loyers et charges | Loyers budgétaires | Autres dépenses (fluides) | Total |
 | --- | --- | --- | --- | --- |
@@ -8558,10 +8132,8 @@ Les crédits consommés ont permis de couvrir des dépenses obligatoires de logi
 <!-- p. 209 -->
 <!-- entete-page: PLR 2014 Conduite et pilotage des politiques de l'agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 209 -->
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p209-t138 pages=209 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8570,10 +8142,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Ces dépenses correspondent à l’achat de véhicules. Il convient de signaler que 24 350 € en AE ont fait l’objet d’une erreur d’imputation comptable du poste 0215-01-04 « gestion immobilière de l’administration centrale ».
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p209-t272 pages=209 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8586,10 +8156,8 @@ Les dépenses exécutées sur du titre 6 correspondent au versement des subventi
 
 Par ailleurs, pour assurer la formation continue des agents et notamment des agents de l’enseignement agricole, des subventions ont été versées aux établissements d’enseignement supérieur sous tutelle du ministère (AGROSUP DIJON, AGROCAMPUS OUEST, MONTPELLIER SUP AGRO)
 
-### ACTION N° 02 Évaluation de l'impact des politiques publiques et information économique
-
 <!-- tableau id=p209-t547 pages=209 -->
-ACTION N° 02 Évaluation de l'impact des politiques publiques et information économique
+- **Titre** : ACTION N° 02 Évaluation de l'impact des politiques publiques et information économique
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8599,10 +8167,8 @@ ACTION N° 02 Évaluation de l'impact des politiques publiques et information é
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p209-t699 pages=209 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8656,10 +8222,8 @@ Ces dépenses ont permis de couvrir les travaux lancés suite aux décisions du 
 
 Trois de ces études n’ont pu être lancées en 2014 suite à des difficultés de conventionnement ou appel d’offre infructueux, ce qui explique la sous-consommation en AE.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p211-t366 pages=211 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8669,10 +8233,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Aucune dépense d'investissement n'a été exécutée en 2014.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p211-t514 pages=211 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8685,10 +8247,8 @@ Ces dépenses ont été exécutées à tort en titre 6 à partir du poste « Sta
 <!-- p. 212 -->
 <!-- entete-page: 212 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
-### ACTION N° 03 Moyens des directions régionales de l'alimentation, de l'agriculture et de la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer)
-
 <!-- tableau id=p212-t174 pages=212 -->
-ACTION N° 03 Moyens des directions régionales de l'alimentation, de l'agriculture et de la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer)
+- **Titre** : ACTION N° 03 Moyens des directions régionales de l'alimentation, de l'agriculture et de la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer)
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8698,10 +8258,8 @@ ACTION N° 03 Moyens des directions régionales de l'alimentation, de l'agricult
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p212-t325 pages=212 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8753,10 +8311,8 @@ Des crédits ont été reportés pour un montant de 23 325 € en AE et de 188 3
 
 Les crédits de ce poste de dépenses servent à financer les dépenses de fonctionnement courant et les indemnités de changement de résidence des agents des services déconcentrés.
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p213-t482 pages=213 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8765,10 +8321,8 @@ DÉPENSES D’INVESTISSEMENT
 
 Ces dépenses représentent 6 % du total de l’exécution du poste « Autres moyens de fonctionnement » et concernent les opérations d’investissement que les services déconcentrés sont amenés à réaliser notamment pour l’aménagement de locaux ou l’acquisition de matériel ou de véhicules.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p213-t641 pages=213 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8784,10 +8338,8 @@ Ces dépenses ont été exécutées sur du titre 6 du fait d’erreurs d’imput
 <!-- p. 214 -->
 <!-- entete-page: 214 Conduite et pilotage des politiques de l'agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
-### ACTION N° 04 Moyens communs
-
 <!-- tableau id=p214-t175 pages=214 -->
-ACTION N° 04 Moyens communs
+- **Titre** : ACTION N° 04 Moyens communs
 
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8797,10 +8349,8 @@ ACTION N° 04 Moyens communs
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-### DÉPENSES DE FONCTIONNEMENT
-
 <!-- tableau id=p214-t326 pages=214 -->
-DÉPENSES DE FONCTIONNEMENT
+- **Titre** : DÉPENSES DE FONCTIONNEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8927,10 +8477,8 @@ Comme indiqué dans le chapitre relatif aux dépenses d’intervention, les dép
 
 Elles ont également concerné le remboursement des agents mis à disposition du MAAF par la Mutualité Sociale agricole (MSA).
 
-### DÉPENSES D’INVESTISSEMENT
-
 <!-- tableau id=p218-t238 pages=218 -->
-DÉPENSES D’INVESTISSEMENT
+- **Titre** : DÉPENSES D’INVESTISSEMENT
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8953,10 +8501,8 @@ Outre-mer, les principales dépenses d’investissement ont concerné le chantie
 
 Dans les services centraux, la rénovation des locaux du site de Varenne s’est poursuivie.
 
-### DÉPENSES D’INTERVENTION
-
 <!-- tableau id=p218-t601 pages=218 -->
-DÉPENSES D’INTERVENTION
+- **Titre** : DÉPENSES D’INTERVENTION
 
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
 | --- | --- | --- | --- | --- |
@@ -8971,10 +8517,9 @@ Les dépenses concernent pour 474 233 € en AE et en CP, la subvention au Gouve
 
 ## OPÉRATEURS
 
-### RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
-
-<!-- tableau id=p219-t233 pages=219 unite="(en milliers d’euros)" -->
-RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+<!-- tableau id=p219-t233 pages=219 -->
+- **Titre** : RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Nature de la dépense | Réalisation 2013 (RAP) › Autorisations d’engagement | Réalisation 2013 (RAP) › Crédits de paiement | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -8988,10 +8533,8 @@ L'écart entre la récapitulation des subventions pour charge de service public 
 
 ### CONSOLIDATION DES EMPLOIS
 
-### EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p219-t503 pages=219 lignes=ETP|ETPT -->
-EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
+- **Titre** : EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME CHEF DE FILE
 
 | Intitulé de l’opérateur |  | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9003,10 +8546,8 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS POUR LE PROGRAMME C
 
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2014 fait référence aux plafonds votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificative 2014.
 
-### PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
-
 <!-- tableau id=p219-t699 pages=219 -->
-PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
+- **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
 |  | 2013 (*) › Emplois sous plafond au 31 décembre en ETP | 2014 › Solde des transferts T2/T3 | 2014 › Solde des transferts internes | 2014 › Solde des transferts externes | 2014 › Corrections techniques | 2014 › Vacances de poste | 2014 › Abattements techniques | 2014 › Solde net des créations ou suppressions d'emplois | 2014 › Emplois sous plafond au 31 décembre en ETP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9029,10 +8570,9 @@ L’établissement assure la formation professionnelle initiale et continue des 
 
 Le pilotage stratégique est réalisé par le secrétariat général du MAAF et s’appuie sur une gouvernance avec laquelle le ministère entretient des liens étroits. Les instances de l’INFOMA, à savoir deux conseils d’administration par an, participent aussi à la bonne administration de l’établissement.
 
-### FINANCEMENT DE L’ÉTAT
-
-<!-- tableau id=p220-t377 pages=220 unite="(en milliers d’euros)" -->
-FINANCEMENT DE L’ÉTAT
+<!-- tableau id=p220-t377 pages=220 -->
+- **Titre** : FINANCEMENT DE L’ÉTAT
+- **Unité** : (en milliers d’euros)
 
 | Programme intéressé ou nature de la dépense | Réalisation 2013 (RAP) › Autorisations d’engagement | Réalisation 2013 (RAP) › Crédits de paiement | LFI 2014 › Autorisations d’engagement | LFI 2014 › Crédits de paiement | Réalisation 2014 › Autorisations d’engagement | Réalisation 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9046,7 +8586,7 @@ La subvention pour charge de service public comptabilisée au titre de 2014 dans
 ### COMPTE FINANCIER 2014 DE L’OPÉRATEUR
 
 <!-- tableau id=p220-t560 pages=220 -->
-Compte de résultat (en milliers d’euros)
+- **Titre** : Compte de résultat (en milliers d’euros)
 
 | Charges | Budget initial | Compte financier (1) | Produits | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -9066,7 +8606,7 @@ Compte de résultat (en milliers d’euros)
 <!-- entete-page: PLR 2014 Conduite et pilotage des politiques de l'agriculture OPÉRATEURS Programme n° 215 221 -->
 
 <!-- tableau id=p221-t130 pages=221 -->
-Tableau de financement abrégé (en milliers d’euros)
+- **Titre** : Tableau de financement abrégé (en milliers d’euros)
 
 | Emplois | Budget initial | Compte financier (1) | Ressources | Budget initial | Compte financier (1) |
 | --- | --- | --- | --- | --- | --- |
@@ -9086,8 +8626,9 @@ Le budget initial 2014 de l’INFOMA a été voté en équilibre à hauteur de 1
 
 Avertissement
 
-<!-- tableau id=p221-t428 pages=221 unite="(en milliers d’euros)" -->
-Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+<!-- tableau id=p221-t428 pages=221 -->
+- **Titre** : Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
+- **Unité** : (en milliers d’euros)
 
 | Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -9095,10 +8636,8 @@ Les dépenses 2014 présentées par destination n’incluent pas les charges non
 | continues | 236 | 1 293 |  | 363 | 1 892 |
 <!-- /tableau -->
 
-### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
-
 <!-- tableau id=p221-t543 pages=221 -->
-CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
+- **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
 
 |  | Réalisation 2013 (1) › ETP | Réalisation 2013 (1) › ETPT | Prévision 2014 (2) › ETP | Prévision 2014 (2) › ETPT | Réalisation 2014 › ETP | Réalisation 2014 › ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -9194,10 +8733,9 @@ déconcentrées
 <!-- p. 223 -->
 <!-- entete-page: PLR 2014 Conduite et pilotage des politiques de l'agriculture ANALYSE DES COÛTS Programme n° 215 223 -->
 
-### PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
-
-<!-- tableau id=p223-t173 pages=223 unite="(en milliers d’euros)" -->
-PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
+<!-- tableau id=p223-t173 pages=223 -->
+- **Titre** : PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
@@ -9214,7 +8752,9 @@ Note explicative
 
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
-<!-- tableau id=p223-t460 pages=223 unite="(en milliers d’euros)" -->
+<!-- tableau id=p223-t460 pages=223 -->
+- **Unité** : (en milliers d’euros)
+
 | Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Moyens de l'administration centrale | 206 354 | -9 288 | -157 453 | 39 614 | -80,8 % |
@@ -9224,7 +8764,9 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 | Total | 733 080 | 0 | -604 302 | 128 778 | -82,4 % |
 <!-- /tableau -->
 
-<!-- tableau id=p223-t647 pages=223-224 unite="(en milliers d’euros)" -->
+<!-- tableau id=p223-t647 pages=223-224 -->
+- **Unité** : (en milliers d’euros)
+
 | * Ventilation des dépenses indirectes vers les programmes partenaires bénéficiaires (+) ou en provenance des programmes partenaires contributeurs (−) | \+604 302 |
 | --- | --- |
 | Mission « Agriculture, alimentation, forêt et affaires rurales » | \+387 815 |
@@ -9247,10 +8789,9 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- p. 224 -->
 <!-- entete-page: 224 Conduite et pilotage des politiques de l'agriculture Programme n° 215 ANALYSE DES COÛTS PLR 2014 -->
 
-### TABLEAU DE SYNTHÈSE DES RÉSULTATS
-
-<!-- tableau id=p224-t317 pages=224 unite="(en milliers d’euros)" -->
-TABLEAU DE SYNTHÈSE DES RÉSULTATS
+<!-- tableau id=p224-t317 pages=224 -->
+- **Titre** : TABLEAU DE SYNTHÈSE DES RÉSULTATS
+- **Unité** : (en milliers d’euros)
 
 | Intitulé de l’action | LFI 2014 Crédits complets (2) | Exécution 2014 Dépenses complètes (5) | Exécution 2013 Dépenses complètes (7) | Variation entre LFI directe et LFI complète 2014 [(1) et (2)] (3) | Variation entre Dépenses directes et complètes 2014 [(4) et (5)] (6) | Écart entre LFI complète et dépenses complètes 2014 [(2) et (5)] | Variation entre LFI complète et dépenses complètes 2014 [(2) et (5)] | Variation entre dépenses complètes 2013-2014 [(7) et (5)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -9278,8 +8819,9 @@ La présentation des coûts directs par programme (hors déversements) comparés
 
 La comptabilité patrimoniale est une comptabilité en droits constatés qui reflète la situation patrimoniale de l’État en rattachant les charges et les produits à l’exercice qui les a vus naître, indépendamment de la date de paiement ou d’encaissement (par exemple à travers la comptabilisation de charges à payer). Ces comptes en droits constatés visent également à présenter l’ensemble des engagements de l’État au-delà des flux d’encaissements et de décaissements à travers par exemple la constitution de provisions, d’amortissements, etc. (source : Présentation du Compte Général de l’État).
 
-<!-- tableau id=p225-t262 pages=225 unite="(en milliers d’euros)" -->
-Ces coûts directs résultent donc des données de la comptabilité générale arrêtées, sans préjudice pour leur valeur significative, au 2 mars 2015.
+<!-- tableau id=p225-t262 pages=225 -->
+- **Titre** : Ces coûts directs résultent donc des données de la comptabilité générale arrêtées, sans préjudice pour leur valeur significative, au 2 mars 2015.
+- **Unité** : (en milliers d’euros)
 
 | Coûts directs 2014 (a) | Dépenses directes 2014 (b) | Écart (a) – (b) | Coûts directs 2013 (c) | Dépenses directes 2013 (d) | Écart (c) – (d) |
 | --- | --- | --- | --- | --- | --- |

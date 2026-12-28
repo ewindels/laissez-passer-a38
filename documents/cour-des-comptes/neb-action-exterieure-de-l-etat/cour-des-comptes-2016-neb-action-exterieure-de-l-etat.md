@@ -198,10 +198,8 @@ Le budget de la mission connaît une hausse de 8,0 % à périmètre courant (+ 0
 
 Cette augmentation a essentiellement compensé la perte au change constatée en 2015 : hors compensation, les crédits hors titre 2 auraient diminué de 0,1 % à périmètre constant. La mission représente 0,8 % du budget de l’État.
 
-###### Tableau n° 1 : Les masses budgétaires de la mission (M€)
-
 <!-- tableau id=p011-t248 pages=11 -->
-Tableau n° 1 : Les masses budgétaires de la mission (M€)
+- **Titre** : Tableau n° 1 : Les masses budgétaires de la mission (M€)
 
 | Programmes | LFI AE | LFI CP |
 | --- | --- | --- |
@@ -231,7 +229,7 @@ Après une exécution 2015 fortement contrainte par l’évolution du taux de ch
 # 1 L’EXÉCUTION DE LA DÉPENSE
 
 <!-- tableau id=p013-t226 pages=13 -->
-Tableau n° 1 :  Exécution 2016 en AE et CP
+- **Titre** : Tableau n° 1 :  Exécution 2016 en AE et CP
 
 | Autorisations d'engagement (AE) en M€ | P. 105 | P. 185 | P. 151 | P. 341 | Mission |
 | --- | --- | --- | --- | --- | --- |
@@ -243,10 +241,10 @@ Tableau n° 1 :  Exécution 2016 en AE et CP
 | › Crédits disponibles* | 2 061,55 | 717,15 | 349,18 | 144,53 | 3 272,41 |
 | › Crédits consommés | 2 053,86 | 715,28 | 345,95 | 143,64 | 3 258,73 |
 
+- **Source** : Chorus, présentation Cour.
+
 *LFI + LFR + solde des mouvements de toutes natures + fonds de concours et attributions de produits
 <!-- /tableau -->
-
-Source : Chorus, présentation Cour.
 
 ### 1.1 La programmation des crédits initiaux
 
@@ -260,7 +258,7 @@ En LFI 2016, les crédits de la mission (3,193 Md€) augmentent de 235,7 M€ e
 <!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t193 pages=14 -->
-Tableau n° 2 : Écart entre LFI 2016 et LFI 2015 (M€)
+- **Titre** : Tableau n° 2 : Écart entre LFI 2016 et LFI 2015 (M€)
 
 | Périmètre et transferts |  |
 | --- | --- |
@@ -366,10 +364,8 @@ En outre, concernant le programme 105, le loyer du bâtiment des archives du min
 
 L’exécution budgétaire 2016 montre une consommation supérieure aux crédits prévus par la LFI. Pour l’ensemble de la mission, le volume des crédits consommés représente 101,6 % des crédits en LFI en AE et 102,1 % en CP. Le tableau de synthèse des crédits initiaux, des mouvements de crédits et des crédits consommés se trouve en annexe 1.
 
-###### Tableau n° 3 : Écart entre exécution et LFI 2016 en CP, HT2 (M€)
-
 <!-- tableau id=p020-t328 pages=20 -->
-Tableau n° 3 :  Écart entre exécution et LFI 2016 en CP, HT2 (M€)
+- **Titre** : Tableau n° 3 :  Écart entre exécution et LFI 2016 en CP, HT2 (M€)
 
 |  |  |
 | --- | --- |
@@ -475,7 +471,7 @@ Le ministère ne fait état d’aucune dépense inhabituelle effectuée en fin d
 <!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t194 pages=26 -->
-Les cibles fixées en fin de gestion sont les suivantes :
+- **Titre** : Les cibles fixées en fin de gestion sont les suivantes :
 
 | Cibles d'exécution 2016 (M€)22 | AE | CP |
 | --- | --- | --- |
@@ -483,9 +479,9 @@ Les cibles fixées en fin de gestion sont les suivantes :
 | Programme 151 | 119,0 | 118,7 |
 | Programme 185 | 645,8 | 641,2 |
 | Programme 341 | -2,6 | 145,0 |
-<!-- /tableau -->
 
-Source : MAEDI.
+- **Source** : MAEDI.
+<!-- /tableau -->
 
 En 2015, pour atteindre les cibles, plusieurs actions avaient dû être mises en œuvre, notamment des reports conséquents sur 2016 (en particulier des CIOMP). La différence entre les ressources de la mission et les cibles fixées avait été en outre bloquée pour annulation ou pour report.
 
@@ -681,18 +677,16 @@ Cette augmentation de la dotation se retrouve au niveau de l’exécution des d�
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
 
-###### Tableau n° 4 : Dépenses de fonctionnement
-
 <!-- tableau id=p038-t233 pages=38 -->
-Tableau n° 4 : Dépenses de fonctionnement
+- **Titre** : Tableau n° 4 : Dépenses de fonctionnement
 
 | Titre 3 (CP en M€) | LFI 2015 | Exéc. 2015 | LFI 2016 | Exéc. 2016 | Ecarts en exécution (en M€) |
 | --- | --- | --- | --- | --- | --- |
 | Dépenses de fonctionnement de l’État à périmètre courant | 444,4 | 444,9 | 567,8 | 554,2 | \+ 109,3 |
 | Subventions pour charges de service public | 472,5 | 450,7 | 461,1 | 450,5 | - 0,2 |
-<!-- /tableau -->
 
-Source : MAEDI.
+- **Source** : MAEDI.
+<!-- /tableau -->
 
 ##### 2.2.2 De fortes contraintes pesant sur les dépenses de fonctionnement
 
@@ -794,10 +788,8 @@ Il convient également de signaler l’attribution, actée en 2016, d’une part
 
 Le plafond d’emplois fixé à 6 872 ETPT représente une diminution de 69 ETPT par rapport à la LFI 2015 (6 941 ETPT) : la LFI 2016 prévoit des diminutions de 67 ETPT pour l’AEFE, de 2 ETPT pour Campus France, de 2 ETPT pour Atout France, ainsi qu’une augmentation de 2 ETPT pour l’Institut français dans le cadre de transferts40.
 
-###### Tableau n° 5 : Plafonds d’emplois des opérateurs
-
 <!-- tableau id=p044-t526 pages=44 -->
-Tableau n° 5 : Plafonds d’emplois des opérateurs
+- **Titre** : Tableau n° 5 : Plafonds d’emplois des opérateurs
 
 | Opérateurs de la mission | LFI 2015 | Exec 2015 | LFI 2016 | Exec. 2016 |
 | --- | --- | --- | --- | --- |
@@ -806,9 +798,9 @@ Tableau n° 5 : Plafonds d’emplois des opérateurs
 | Campus France | 233 | 225 | 231 | 214 |
 | Institut français | 141 | 136 | 143 | 137 |
 | Total | 6 941 | 6 797 | 6 872 | 6 701 |
-<!-- /tableau -->
 
-Source : MAEDI.
+- **Source** : MAEDI.
+<!-- /tableau -->
 
 [^40]: 40 L’Institut Français a bénéficié du transfert de 2 ETPT et de la masse salariale afférente (216 000 €), permettant de prendre en charge deux commissaires de saison.
 
@@ -955,10 +947,8 @@ Recommandation n° 2 : Dans le cadre d’un réaménagement de l’architecture 
 
 ##### Annexe n° 1 : Exécution de la mission
 
-###### 1. Exécution générale de la mission
-
 <!-- tableau id=p055-t211 pages=55 -->
-\1. Exécution générale de la mission
+- **Titre** : 1. Exécution générale de la mission
 
 | En M€ | + | Programme 105 › AE | Programme 105 › CP | Programme 185 › AE | Programme 185 › CP | Programme 151 › AE | Programme 151 › CP | Programme 341 › AE | Programme 341 › CP | Total Mission › AE | Total Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -985,18 +975,15 @@ Recommandation n° 2 : Dans le cadre d’un réaménagement de l’architecture 
 | Total des crédits disponibles |  | 2 079,83 | 2 061,55 | 721,86 | 717,15 | 349,47 | 349,18 | --3,18 | 144,53 | 3 147,99 | 3 272,41 |
 | Crédits consommés |  | 2 056,88 | 2 053,86 | 720,1 | 715,28 | 347,07 | 345,95 | -4,23 | 143,64 | 3 119,81 | 3 258,73 |
 
-*  Hors FDC rattachés le 20 janvier 2017.
+- **Note** : * Hors FDC rattachés le 20 janvier 2017.
+- **Source** : MAEDI, Chorus présentation Cour.
 <!-- /tableau -->
-
-Source : MAEDI, Chorus présentation Cour.
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
 
-###### 2. Exécution par titre
-
 <!-- tableau id=p056-t207 pages=56 -->
-\2. Exécution par titre
+- **Titre** : 2. Exécution par titre
 
 | M€ | Programme 105 › AE | Programme 105 › CP | Programme 185 › AE | Programme 185 › CP | Programme 151 › AE | Programme 151 › CP | Programme 341 › AE | Programme 341 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1006,14 +993,12 @@ Source : MAEDI, Chorus présentation Cour.
 | T 6 | 1 049,96 | 1 049,77 | 142,66 | 137,97 | 102,93 | 102,98 | -0,36 | -0,04 | 1 295,19 | 1 290,68 |
 | T 7 | 0,06 | 0,06 | 0,0005 | 0,0005 |  |  |  |  | 0,06 | 0,06 |
 | Total | 2 056,88 | 2 053,86 | 720,1 | 715,28 | 347,07 | 345,95 | -4,23 | 143,64 | 3 119,81 | 3 258,73 |
+
+- **Source** : MAEDI, Chorus présentation Cour.
 <!-- /tableau -->
 
-Source : MAEDI, Chorus présentation Cour.
-
-###### 3. Exécution par action et sous-action en hors titre 2
-
 <!-- tableau id=p056-t348 pages=56-57 -->
-\3. Exécution par action et sous-action en hors titre 2
+- **Titre** : 3. Exécution par action et sous-action en hors titre 2
 
 | (HT2) M€ | + | Exécution 2015 › AE | Exécution 2015 › CP | Exécution 2016 › AE | Exécution 2016 › CP | Evolution › AE | Evolution › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1047,10 +1032,8 @@ Source : MAEDI, Chorus présentation Cour.
 
 Source : MAEDI.
 
-###### 4. Taux d’exécution des crédits disponibles en hors titre 2
-
 <!-- tableau id=p057-t367 pages=57 -->
-\4. Taux d’exécution des crédits disponibles en hors titre 2
+- **Titre** : 4. Taux d’exécution des crédits disponibles en hors titre 2
 
 | HT2 / M€ | + | Gestion 2015 › Crédits disponibles | Gestion 2015 › Crédits consommés | Gestion 2015 › Conso./crédits disp. | Gestion 2016 › Crédits disponibles | Gestion 2016 › Crédits consommés | Gestion 2016 › Conso./crédits disp. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1068,9 +1051,9 @@ Source : MAEDI.
 | › | CP | 47,35 | 27,90 | 58,93 % | 144,53 | 143,64 | 99,38 % |
 | › Total Mission | AE | 2397,56 | 2171,11 | 90,55 % | 2 224,47 | 2 197,47 | 98,79 % |
 | ›› | CP | 2260,46 | 2032,42 | 89,91 % | 2 348,89 | 2 336,39 | 99,47 % |
-<!-- /tableau -->
 
-Source : MAEDI.
+- **Source** : MAEDI.
+<!-- /tableau -->
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
@@ -1175,10 +1158,8 @@ Source : Chorus, RAP 2013, 2014, 2015.
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
 
-###### 3. Mesures catégorielles et mesures diverses en 2016
-
 <!-- tableau id=p064-t199 pages=64 -->
-\3. Mesures catégorielles et mesures diverses en 2016
+- **Titre** : 3. Mesures catégorielles et mesures diverses en 2016
 
 | Mesures | Coût 2016 (€) |
 | --- | --- |
@@ -1193,14 +1174,12 @@ Source : Chorus, RAP 2013, 2014, 2015.
 | › Autres mesures (dont révision de la cartographie des primes) | 85 000 |
 | › Mesures en faveur des ADL | 950 000 |
 | TOTAL | 3 000 000 |
+
+- **Source** : MAEDI.
 <!-- /tableau -->
 
-Source : MAEDI.
-
-###### 4. Les dépenses d’intervention du programme 105 en 2016
-
 <!-- tableau id=p064-t430 pages=64-66 -->
-\4. Les dépenses d’intervention du programme 105 en 2016
+- **Titre** : 4. Les dépenses d’intervention du programme 105 en 2016
 
 | Catégorie | Liste | 2016 › AE (en M€) | 2016 › CP (en M€) |
 | --- | --- | --- | --- |
@@ -1264,10 +1243,8 @@ Source : MAEDI.
 
 Source : MAEDI.
 
-###### 5. Les dépenses d’intervention du programme 151 en 2016
-
 <!-- tableau id=p066-t265 pages=66 -->
-\5. Les dépenses d’intervention du programme 151 en 2016
+- **Titre** : 5. Les dépenses d’intervention du programme 151 en 2016
 
 | Catégorie | Liste | 2016 › AE (en M€) | 2016 › CP (en M€) |
 | --- | --- | --- | --- |
@@ -1278,14 +1255,12 @@ Source : MAEDI.
 | › Autres (rapatriements, CFE, CMS, OLES, RP, etc.) |  | 2,4 | 2,45 |
 | Total |  | 102,93 | 102,98 |
 | Total des dépenses d'intervention P151 |  | 102,93 | 102,98 |
+
+- **Source** : MAEDI.
 <!-- /tableau -->
 
-Source : MAEDI.
-
-###### 6. Les dépenses d’intervention du programme 185 en 2016
-
 <!-- tableau id=p066-t431 pages=66 -->
-\6. Les dépenses d’intervention du programme 185 en 2016
+- **Titre** : 6. Les dépenses d’intervention du programme 185 en 2016
 
 | Catégorie | Liste | 2016 › AE (en M€) | 2016 › CP (en M€) |
 | --- | --- | --- | --- |
@@ -1295,17 +1270,15 @@ Source : MAEDI.
 | › Dotations pour opérations aux EAF |  | 13,6 | 13,6 |
 | › Autres dépenses |  | 65,7 | 61 |
 | Total des dépenses d'intervention P185 |  | 142,6 | 137,9 |
-<!-- /tableau -->
 
-Source : MAEDI.
+- **Source** : MAEDI.
+<!-- /tableau -->
 
 <!-- p. 67 -->
 <!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ETAT 67 -->
 
-###### 7. Les dépenses d’intervention du programme 341 en 2016
-
 <!-- tableau id=p067-t189 pages=67 -->
-\7. Les dépenses d’intervention du programme 341 en 2016
+- **Titre** : 7. Les dépenses d’intervention du programme 341 en 2016
 
 | Catégorie | Liste | 2016 › AE (en M€) | 2016 › CP (en M€) |
 | --- | --- | --- | --- |
@@ -1315,6 +1288,6 @@ Source : MAEDI.
 | Dépenses discrétionnaires |  | 0,13 | 0,45 |
 | › Autres dépenses |  | 0,13 | 0,45 |
 | Total des dépenses d'intervention P341 |  | -0,36 | -0,04 |
-<!-- /tableau -->
 
-Source : MAEDI.
+- **Source** : MAEDI.
+<!-- /tableau -->

@@ -24,7 +24,6 @@ errata: []
 ##### Novembre 2026
 
 <!-- p. 3 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 LA FISCALITE LOCALE 1
 
@@ -58,14 +57,11 @@ Le CPO fait appel à des rapporteurs habilités, comme ses membres, à se faire 
 Les rapports et études sont rendus publics et sont consultables sur le site internet www.ccomptes.fr/CPO.
 
 <!-- p. 5 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 LA FISCALITE LOCALE 3
 
-## Les rapports du Conseil des prélèvements obligatoires
-
 <!-- tableau id=p005-t246 pages=5-6 -->
-Les rapports du Conseil des prélèvements obligatoires
+- **Titre** : Les rapports du Conseil des prélèvements obligatoires
 
 |  |  |
 | --- | --- |
@@ -94,7 +90,6 @@ Les rapports du Conseil des prélèvements obligatoires
 <!-- p. 6 -->
 
 <!-- p. 7 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 LA FISCALITE LOCALE 5
 
@@ -156,10 +151,9 @@ Juin 2023 Note n° 4 - Les enjeux de la TVA à l’ère du numérique
 Février 2022 Note n° 3 - Baromètre des prélèvements obligatoires en France – Première édition 2021
 
 <!-- p. 9 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 <!-- tableau id=p009-t166 pages=9-10 -->
-LA FISCALITE LOCALE 7
+- **Titre** : LA FISCALITE LOCALE 7
 
 | Juillet 2021 Note n° 2 - Les enjeux pour la France des négociations à l’OCDE sur la taxation des bénéfices des multinationales | Juillet 2021 Note n° 2 - Les enjeux pour la France des négociations à l’OCDE sur la taxation des bénéfices des multinationales |
 | --- | --- |
@@ -232,7 +226,7 @@ En étaient membres à la date d’adoption du rapport :
 -M. Cédric AUDENIS, inspecteur général de l’institut national de la statistique et des études économiques
 
 <!-- tableau id=p010-t603 pages=10 -->
--M. Pierre BOYER, professeur d’économie à l’École Polytechnique ;
+- **Titre** : -M. Pierre BOYER, professeur d’économie à l’École Polytechnique ;
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
@@ -241,7 +235,6 @@ En étaient membres à la date d’adoption du rapport :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 LA FISCALITE LOCALE 9
 
@@ -317,7 +310,6 @@ Par ailleurs, ont été auditionnés par le Conseil :
 Les rapports particuliers sont des documents de travail n’engageant pas en tant que tels le Conseil des prélèvements obligatoires. Ces rapports particuliers sont consultables sur le site internet www.ccomptes.fr/CPO
 
 <!-- p. 13 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 # Sommaire
 
@@ -358,7 +350,6 @@ Les rapports particuliers sont des documents de travail n’engageant pas en tan
 <!-- /sommaire -->
 
 <!-- p. 15 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 <!-- sommaire -->
   - LA FISCALITE LOCALE 13 4.2. Les mécanismes de péréquation réduisent en partie les inégalités de ressources entre collectivités, mais leur portée demeure limitée et leurs effets sont insuffisamment évalués — p. 78
@@ -395,7 +386,6 @@ Les rapports particuliers sont des documents de travail n’engageant pas en tan
 <!-- /sommaire -->
 
 <!-- p. 17 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 <!-- sommaire -->
   - LA FISCALITE LOCALE 15 3.2. Des exonérations de fiscalité locale décidées par l’État limitent les marges de manœuvre des collectivités sans effets probants — p. 152
@@ -410,7 +400,6 @@ Les rapports particuliers sont des documents de travail n’engageant pas en tan
 
 <!-- p. 19 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 17 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 # Synthèse du rapport
 
@@ -441,7 +430,6 @@ Les réformes ont permis de réduire le niveau des impôts locaux et de corriger
 
 <!-- p. 21 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 19 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Ces fragilités entraînent une perte de cohérence, d’efficacité et de lisibilité. Dans un contexte de crise des finances publiques, elles appellent des réformes structurelles afin d’améliorer durablement le système de financement local.
 
@@ -464,7 +452,6 @@ La modernisation du financement des collectivités nécessite également de réd
 
 <!-- p. 23 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 21 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Enfin, la place croissante des ressources nationales dans le financement des collectivités appelle à une amélioration de la gouvernance des finances locales, afin de garantir à la fois que celles-ci bénéficient d’un niveau adéquat de ressources et contribuent équitablement à l’effort de redressement des finances publiques, compte tenu de l’ampleur des transferts nationaux dont elles bénéficient. Dans cette perspective, le CPO recommande d’institutionnaliser une gouvernance pluriannuelle des recettes des collectivités territoriales à deux niveaux. Un tiers de confiance, indépendant de l’État comme des collectivités, serait chargé d’apprécier l’évolution spontanée des ressources et des charges locales et d’éclairer le Parlement sur l’adéquation des ressources aux compétences exercées, tandis qu’une structure représentative des différentes associations d’élus serait régulièrement consultée sur le niveau et la répartition entre collectivités des transferts de l’État.
 
@@ -491,7 +478,6 @@ Recommandation n° 6 : Consolider la fiscalité locale directe du « bloc commun
 
 <!-- p. 25 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 23 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Recommandation n° 7 : Réduire les exonérations de fiscalité locale décidées par l’État, notamment en rationalisant les régimes zonés.
 
@@ -563,7 +549,6 @@ Recommandation n° 13 : Relancer la péréquation horizontale en indexant les vo
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 25
 
@@ -617,7 +602,6 @@ Le Conseil formulait dès lors plusieurs orientations de réforme. Il proposait 
 
 <!-- p. 31 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 29 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Quinze ans plus tard, plusieurs de ces recommandations ont été mises en œuvre. La taxe d'habitation sur les résidences principales a été supprimée. La cotisation sur la valeur ajoutée des entreprises qui avec la contribution foncière des entreprises avait remplacé la taxe professionnelle est elle-même en cours de suppression. Ces réformes ont permis de réduire significativement la fiscalité locale acquittée directement par les ménages et les entreprises, tout en préservant globalement les ressources des collectivités territoriales.
 
@@ -648,7 +632,6 @@ Depuis les débuts de la décentralisation, les dépenses des administrations pu
 
 <!-- p. 33 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 31 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Graphique 1 : Évolution de la dépense publique par secteur
 
@@ -705,7 +688,6 @@ Source : CPO à partir des données de la DGCL, issues des comptes de l'ensemble
 
 <!-- p. 35 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 33 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Enfin, la répartition des dépenses de fonctionnement entre catégories de collectivités s’est sensiblement modifiée depuis 1996. La part des communes a reculé de 56,0 % à 40,3 % en 2025, parallèlement à la montée en puissance de l’intercommunalité, dont la part est passée de 6,3 % à 16,7 %. La part des départements est restée globalement stable autour de 30 %, tandis que celle des régions et collectivités territoriales uniques a progressé de 8,8 % à 13,0 %.
 
@@ -731,9 +713,9 @@ Source : CPO, à partir des données de la DGCL. Note de lecture : GFP : groupem
 | Les départements sont principalement chargés des politiques sociales et de solidarité, notamment le RSA, l’APA, la PCH et l’aide sociale à l’enfance. Ils sont par ailleurs compétents pour les collèges, les routes départementales et les services d’incendie et de secours. Le poids des prestations et interventions sociales explique une structure particulièrement orientée vers le fonctionnement (86 % de leurs dépenses en 2025, contre 14 % pour l’investissement). |
 | Les régions exercent principalement des compétences en matière de transports régionaux, notamment ferroviaires, de lycées, de transport scolaire, de formation professionnelle et d’apprentissage, de développement économique et d’aménagement du territoire. Leur structure budgétaire est davantage orientée vers l’investissement : celui-ci représente 35 % de leurs dépenses en 2025, soit la proportion la plus élevée des trois strates. |
 | Ces différences de compétences conduisent ainsi à des besoins de financement de nature distincte : davantage de dépenses sociales récurrentes et contraintes pour les départements, et une composante d'investissement plus importante pour le « bloc communal » et, plus encore, les régions. Elles sont à prendre en compte dans l’appréciation de l’adéquation du panier de ressources de chaque strate. |
-<!-- /tableau -->
 
-Source : CPO.
+- **Source** : CPO.
+<!-- /tableau -->
 
 #### 1.2. Les impôts et taxes affectés aux collectivités représentent 6,4 % du PIB et plus de la moitié des recettes locales
 
@@ -741,7 +723,6 @@ La dynamique des dépenses locales dépend en partie de celle des ressources mis
 
 <!-- p. 37 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 35 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Graphique 4 : Évolution des dépenses et des recettes des APUL (en % du PIB) et de leur capacité ou du besoin de financement (en Md€, échelle
 
@@ -842,14 +823,13 @@ Source : Insee, comptes nationaux 2025, base 2020. Note : La baisse des recettes
 
 <!-- p. 39 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 37 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Cet accroissement de la part des impôts et taxes dans les recettes des APUL, s’explique en partie par la progression des taux des principaux impôts locaux (cf. tableau 1). Il a cependant surtout été tiré par les réformes de la fiscalité locale intervenues depuis 2010, qui ont profondément transformé la structure de financement des collectivités.
 
 Tableau 1 : Taux moyens des principaux impôts locaux directs en 2019 et
 
 <!-- tableau id=p039-t263 pages=39 -->
-en 2024 (%)
+- **Titre** : en 2024 (%)
 
 |  | 2019 | 2024 | Evolution (p.p.) |
 | --- | --- | --- | --- |
@@ -859,9 +839,9 @@ en 2024 (%)
 | Taxe sur le foncier non bâti | 53,9 % | 55,3 % | \+1,4 |
 | CFE | 26,4 % | 25,9 % | -0,5 |
 | TEOM | 9,0 % | 9,6 % | \+0,6 |
-<!-- /tableau -->
 
-Source : CPO, à partir des données de la DGCL. Lecture : Taxe d'habitation sur les logements vacants (THLV) ; taxe d'enlèvement des ordures ménagères (TEOM) ; cotisation foncière des entreprises (CFE). Note : Pour chaque type de collectivité, les taux moyens des taxes dites « ménages » sont calculés en divisant la somme des produits réellement perçus par la somme de leurs bases. Les produits réellement perçus intègrent les « gains et pertes », les lissages depuis 2017, et les produits des taxes additionnelles ou des majorations. Pour le secteur communal et l'ensemble des collectivités, les taux moyens sont calculés en rapportant l'ensemble des produits aux bases communales. Pour la CFE, la base du secteur communal est la somme des bases communales et intercommunales en FPU, en ZAE et en ZDE.
+- **Source** : CPO, à partir des données de la DGCL. Lecture : Taxe d'habitation sur les logements vacants (THLV) ; taxe d'enlèvement des ordures ménagères (TEOM) ; cotisation foncière des entreprises (CFE). Note : Pour chaque type de collectivité, les taux moyens des taxes dites « ménages » sont calculés en divisant la somme des produits réellement perçus par la somme de leurs bases. Les produits réellement perçus intègrent les « gains et pertes », les lissages depuis 2017, et les produits des taxes additionnelles ou des majorations. Pour le secteur communal et l'ensemble des collectivités, les taux moyens sont calculés en rapportant l'ensemble des produits aux bases communales. Pour la CFE, la base du secteur communal est la somme des bases communales et intercommunales en FPU, en ZAE et en ZDE.
+<!-- /tableau -->
 
 En 2025, selon les chiffres de la DGCL, les recettes fiscales des collectivités locales6 représentaient 179,3 Md€7 et étaient composées pour 39 % d’impôts locaux directs, pour 43 % de fiscalité transférée et pour 18 % d’autres impôts et taxes. Les réformes de la fiscalité locales intervenues depuis 2010 ont profondément transformé les modalités de financement des collectivités. La part et la nature des recettes fiscales varient désormais considérablement d’une strate à l’autre. Les impôts directs représentent toujours plus de la moitié des ressources des communes, tandis que les recettes fiscales des EPCI, des départements et des régions proviennent désormais principalement de la fiscalité transférée.
 
@@ -869,10 +849,9 @@ En 2025, selon les chiffres de la DGCL, les recettes fiscales des collectivités
 
 <!-- p. 41 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 39 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 <!-- tableau id=p041-t188 pages=41 -->
-Encadré 2 : Le périmètre de la fiscalité locale
+- **Titre** : Encadré 2 : Le périmètre de la fiscalité locale
 
 | La fiscalité locale regroupe l’ensemble des impôts et taxes perçus par les collectivités. Elle comprend les impôts locaux directs, les impôts transférés |
 | --- |
@@ -911,7 +890,6 @@ Ces réformes ont profondément transformé la composition du panier de ressourc
 
 <!-- p. 43 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 41 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Graphique 6 : Évolution de la composition des recettes de fonctionnement des collectivités, par strate, en 2012 et en 2024 (en %)
 
@@ -984,12 +962,11 @@ Source : CPO, à partir des données d’exécution annexées aux PLF.
 
 <!-- p. 45 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 43 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Tableau 2 : Impôts et taxes perçus par les collectivités locales en 2014 et
 
 <!-- tableau id=p045-t191 pages=45 -->
-en 2025
+- **Titre** : en 2025
 
 |  | 2014 › Md€ | 2014 › % | 2025 › Md€ | 2025 › % | Évolution (p.p.) |
 | --- | --- | --- | --- | --- | --- |
@@ -1015,9 +992,9 @@ en 2025
 | › Certificats d'immatriculation | 2,1 | 2% | 2,6 | 1% | -0,2 |
 | › Autres | 6,9 | 6% | 7,2 | 4% | -1,5 |
 | Total des impôts et taxes | 124,7 | 100% | 179,3 | 100% |  |
-<!-- /tableau -->
 
-Source : DGCL, données DGFiP, REI pour les impôts locaux et comptes de gestion pour les autres.
+- **Source** : DGCL, données DGFiP, REI pour les impôts locaux et comptes de gestion pour les autres.
+<!-- /tableau -->
 
 <!-- p. 46 -->
 <!-- entete-page: 44 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
@@ -1042,7 +1019,6 @@ En 2024, les recettes fiscales représentaient 64 % de leurs recettes de fonctio
 
 <!-- p. 47 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 45 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 - les impôts locaux acquittés par les entreprises (CFE, IFER et TASCOM) occupent en revanche une place modeste (0,7 % des recettes), l’essentiel des produits étant affectés aux intercommunalités ;
 
@@ -1056,7 +1032,7 @@ Les intercommunalités, dont les impôts et taxes représentaient 75 % des recet
 Tableau 3 : Impôts et taxes perçus par le « bloc communal »
 
 <!-- tableau id=p048-t191 pages=48 -->
-en 2024 (en Md€ et en %)
+- **Titre** : en 2024 (en Md€ et en %)
 
 |  | Communes | Communes | GFP et syndicats | GFP et syndicats | Total « bloc communal » | Total « bloc communal » |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1082,13 +1058,12 @@ en 2024 (en Md€ et en %)
 | › Taxe d'aménagement | 0,7 | 1 % | 0,2 | 0 % | 0,9 | 1 % |
 | › Autres | 1,2 | 2 % | 0,4 | 1 % | 1,6 | 2 % |
 | Total | 55,0 | 100% | 43,5 | 100 % | 98,6 | 100 % |
-<!-- /tableau -->
 
-Source : CPO, à partir des données de la DGCL.
+- **Source** : CPO, à partir des données de la DGCL.
+<!-- /tableau -->
 
 <!-- p. 49 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 47 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Encadré 3 : Fiscalité locale et intégration intercommunale
 
@@ -1117,12 +1092,11 @@ Les impôts transférés occupent désormais une place centrale dans le financem
 
 <!-- p. 51 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 49 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Tableau 4 : Composition comparée des recettes des départements
 
 <!-- tableau id=p051-t191 pages=51 -->
-en 2014 et 2025
+- **Titre** : en 2014 et 2025
 
 |  | Md€ | 2014 › Md€ | 2014 › % | Md€ | 2025 › Md€ | 2025 › % | Évolution (en pts de % ou p.p) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1142,9 +1116,9 @@ en 2014 et 2025
 | Ventes de biens et services |  | 0,5 | 1% |  | 0,5 | 1% | \+0 |
 | Autres |  | 2,6 | 4% |  | 2,3 | 3% | -1 |
 | Total |  | 66,0 | 100% |  | 73,1 | 100% | \+0 |
-<!-- /tableau -->
 
-Source : CPO, à partir des données de la DGCL issues des comptes des départements, hors collectivités territoriales uniques (CTU) de Martinique et Guyane et collectivité de Corse et hors Ville de Paris.
+- **Source** : CPO, à partir des données de la DGCL issues des comptes des départements, hors collectivités territoriales uniques (CTU) de Martinique et Guyane et collectivité de Corse et hors Ville de Paris.
+<!-- /tableau -->
 
 Dans le même temps, les compétences sociales des départements ont été consolidées12 : les dépenses sociales représentent près de 70 % de leurs dépenses de fonctionnement, contre environ deux tiers il y a une dizaine d'années. Leurs principaux postes sont le revenu de solidarité active (RSA), l’allocation personnalisée d’autonomie (APA), la prestation de compensation du handicap (PCH) et l’aide sociale à l’enfance (ASE). Or, la dynamique de ces dépenses, qui dépend principalement de facteurs démographiques, économiques et sociaux, échappe en grande partie aux départements. Elle a conduit l'État à créer progressivement des dispositifs spécifiques (fonds de mobilisation départementale pour l’insertion, dispositif de compensation péréquée, concours de la Caisse nationale de solidarité pour l’autonomie), dont la répartition entre départements est en grande partie assurée en fonction de données historiques.
 
@@ -1161,7 +1135,6 @@ Les finances des départements apparaissent ainsi particulièrement exposées au
 
 <!-- p. 53 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 51 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Graphique 8 : Évolution du taux d’épargne brut, des recettes et des dépenses de fonctionnement des départements entre 2015 et 2025 (Md€)
 
@@ -1220,12 +1193,11 @@ En revanche, les régions ne disposent plus que d’un pouvoir de taux résiduel
 
 <!-- p. 55 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 53 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Tableau 5 : Composition comparée des recettes de fonctionnement des
 
 <!-- tableau id=p055-t191 pages=55 -->
-régions et des collectivités territoriales uniques en 2014 et 2025
+- **Titre** : régions et des collectivités territoriales uniques en 2014 et 2025
 
 |  |  | 2014 › Md€ | 2014 | 2014 › % |  | 2025 › Md€ | 2025 | 2025 › % |  | Evolution (p.p.) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1244,9 +1216,9 @@ régions et des collectivités territoriales uniques en 2014 et 2025
 | Ventes de biens et services | 0,0 |  | 0% |  | 1,3 |  | 4% |  | \+4 |  |
 | Autres recettes de fonctionnement | 0,3 |  | 1% |  | 0,8 |  | 2% |  | \+1 |  |
 | Total |  | 22,6 |  | 100% |  | 31,7 |  | 100% |  |  |
-<!-- /tableau -->
 
-Source : CPO, à partir des données de la DGCL issues comptes des régions et des collectivités territoriales uniques (CTU), y compris CTU de Martinique et Guyane à partir de 2016 et de Corse à partir de 2018, opérations réelles. Note : des montants négatifs peuvent apparaître lorsque la fiscalité reversée est supérieure aux produits de fiscalité perçus.
+- **Source** : CPO, à partir des données de la DGCL issues comptes des régions et des collectivités territoriales uniques (CTU), y compris CTU de Martinique et Guyane à partir de 2016 et de Corse à partir de 2018, opérations réelles. Note : des montants négatifs peuvent apparaître lorsque la fiscalité reversée est supérieure aux produits de fiscalité perçus.
+<!-- /tableau -->
 
 ### 4. La baisse des impôts locaux a été prise en charge par l’État, qui a compensé les collectivités par des fractions d’impôts nationaux
 
@@ -1271,14 +1243,13 @@ Compte tenu de l’ampleur de ces transferts, la question de la contribution des
 
 <!-- p. 57 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 55 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Tableau 6 : Pertes et gains de recettes pour le budget général de l’État
 
 imputable aux réformes des impôts locaux en 2023 par rapport
 
 <!-- tableau id=p057-t239 pages=57 -->
-à 2017 (Md€)
+- **Titre** : à 2017 (Md€)
 
 |  | 2017 | 2023 | Variation |
 | --- | --- | --- | --- |
@@ -1295,9 +1266,9 @@ imputable aux réformes des impôts locaux en 2023 par rapport
 | PSR locaux industriels | 0,0 | -4,1 | -4,1 |
 | Estimation de l'effet retour IS et IR au taux de 20 % | 0,0 | \+2,5 | \+2,5 |
 | Total | -8,8 | -43,5 | -34,7 |
-<!-- /tableau -->
 
-Source : Cour des comptes, « L’évolution de la répartition des impôts locaux entre ménages et entreprises et de la (dé)territorialisation de l’impôt », communication à la commission des finances de l’Assemblée nationale, janvier 2025.
+- **Source** : Cour des comptes, « L’évolution de la répartition des impôts locaux entre ménages et entreprises et de la (dé)territorialisation de l’impôt », communication à la commission des finances de l’Assemblée nationale, janvier 2025.
+<!-- /tableau -->
 
 [^20]: 20 Voir la note d’étape remises aux ministres de l'aménagement du territoire et de la décentralisation et de l’action et des comptes publics en juillet 2026.
 
@@ -1320,7 +1291,6 @@ Selon les estimations de la Cour des comptes21, les impôts locaux acquittés pa
 
 <!-- p. 59 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 57 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Graphique 9 : Impôts locaux acquittés par les contribuables en 2017 et
 
@@ -1373,14 +1343,13 @@ Les entreprises retirent des avantages des services publics locaux et des invest
 
 <!-- p. 61 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 59 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 produit total. Les impôts locaux frappant les entreprises sont principalement des impôts fonciers, assis sur les valeurs locatives cadastrales des immeubles qu’elles détiennent (taxes foncières, CFE, TEOM), mais également sur les salaires (versement mobilité).
 
 Tableau 7 : Fiscalité locale à la charge des entreprises en 2014 et en
 
 <!-- tableau id=p061-t264 pages=61 -->
-2024 (Md€)
+- **Titre** : 2024 (Md€)
 
 |  | 2014 › Md€ | 2014 › % | 2024 › Md€ | 2024 › % | Evol. (p.p.) |
 | --- | --- | --- | --- | --- | --- |
@@ -1397,9 +1366,9 @@ Tableau 7 : Fiscalité locale à la charge des entreprises en 2014 et en
 | › DMTO | 3,4 | 6,6 % | 4,9 | 9,5 % | \+2,9 |
 | › Autres | 4,8 | 9,2 % | 4,3 | 8,3 % | - 0,9 |
 | Total | 52,3 | 100,0 % | 51,8 | 100,0 % | 0,0 |
-<!-- /tableau -->
 
-Source : CPO, à partir des comptes nationaux 2024, base 2020. Note : Les impôts non intégralement acquittés par des entreprises ont été répartis de la manière suivante : pour la taxe foncière, les montants retenus correspondent à la taxe foncière hors ménages des comptes nationaux ; pour le versement mobilité, une fraction de 84 % de la masse totale en comptabilité nationale a été retenue.
+- **Source** : CPO, à partir des comptes nationaux 2024, base 2020. Note : Les impôts non intégralement acquittés par des entreprises ont été répartis de la manière suivante : pour la taxe foncière, les montants retenus correspondent à la taxe foncière hors ménages des comptes nationaux ; pour le versement mobilité, une fraction de 84 % de la masse totale en comptabilité nationale a été retenue.
+<!-- /tableau -->
 
 En 2021, deux réformes ont cherché à réduire la fiscalité locale pesant sur les entreprises afin de soutenir leur compétitivité, en particulier des entreprises industrielles caractérisées par une forte intensité capitalistique et foncière, et particulièrement exposées à la concurrence internationale :
 
@@ -1418,7 +1387,6 @@ les entreprises dont le chiffre d'affaires est inférieur ou égal à 7,6 M€, 
 
 <!-- p. 63 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 61 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Graphique 10 : Évolution de la fiscalité locale acquittée par les
 
@@ -1475,7 +1443,6 @@ Dans ce modèle, l’allocation efficace des ressources suppose néanmoins qu’
 
 <!-- p. 65 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 63 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 contribuables et les collectivités. Il est notamment fait valoir que le lien fiscal entre contribuables et collectivités est aujourd’hui trop flou pour inciter les collectivités locales à modérer spontanément la dynamique de leurs dépenses. Cette situation aurait par ailleurs réduit les incitations des collectivités du « bloc communal » à accueillir de nouvelles activités économiques et de nouveaux logements. Pour renforcer à nouveau le lien de responsabilité entre l’élu et le citoyen, le rapport Woerth recommandait ainsi de garantir à chaque niveau de collectivités une ressource fiscale assortie d’un pouvoir de taux33.
 
@@ -1508,7 +1475,6 @@ des comptes sur la répartition des impôts locaux (Janvier 2025) Rapport de la 
 
 <!-- p. 67 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 65 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 - en pratique, les écarts importants de potentiel fiscal, déterminants pour le niveau de ressources d'une commune dépendent davantage de l’implantation historique que des décisions prises par l'équipe municipale.
 
@@ -1533,23 +1499,22 @@ La suppression de la THRP a éliminé un impôt payé par 25,3 millions de redev
 
 <!-- p. 69 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 67 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Tableau 8 : Evolution du nombre de redevables et de l’impôt net moyen
 
 payé pour la taxe foncière et la taxe d’habitation (en euros constants,
 
 <!-- tableau id=p069-t227 pages=69 -->
-base 2024)
+- **Titre** : base 2024)
 
 |  | TFPB › 2017 | TFPB › 2024 | THRP › 2017 | THRP › 2024 | THRS › 2017 | THRS › 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Impôt net (Md€) | 29,2 | 33,8 | 20,4 | 0,0 | 3,1 | 3,9 |
 | Redevables (millions) | 29,8 | 31,0 | 25,3 | 0,0 | 3,7 | 3,5 |
 | Impôt net moyen (€) | 981,0 | 1 090,0 | 805,0 | 0,0 | 832,0 | 1 114,0 |
-<!-- /tableau -->
 
-Source : CPO, à partir des données de la DGFIP.
+- **Source** : CPO, à partir des données de la DGFIP.
+<!-- /tableau -->
 
 Seuls les propriétaires continuent ainsi de supporter un impôt local direct à travers la taxe foncière, qui est acquittée par 31 millions de redevables (ménages et entreprises) en 2024 contre 29,8 millions en 2017. Les travaux académiques récents n’ont pas permis d’identifier statistiquement une hausse significative généralisée des taux de taxe foncière (cf. chapitre III, section 2.1). Toutefois, bien que la suppression de la THRP ait été compensée intégralement par l’État, la cotisation moyenne de taxe foncière a progressé sensiblement en termes réels : elle est passée d’environ 981 € en 2017 à 1 090 € en 2024 (en euros constants), soit une hausse de 11 % hors inflation. La hausse a été notamment forte en 2023 en milieu de mandat municipal et alors que le produit des DMTO39 reculait en lien avec la situation du marché immobilier.
 
@@ -1606,7 +1571,6 @@ Au-delà des différences de taux votés, les disparités ont principalement pou
 
 <!-- p. 71 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 69 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 - d’abord, les tarifs au mètre carré établis par secteur n’ont pas été réévalués depuis 1970, leur actualisation se limitant à l’application d’un coefficient annuel national fixé par la loi de finances (article 1518 bis du CGI) à l’ensemble des biens, sans tenir compte des évolutions contrastées du marché au sein du territoire ;
 
@@ -1633,7 +1597,6 @@ Comme le soulignait déjà le CPO en 2010, l’absence de mise à jour des VLC f
 
 <!-- p. 73 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 71 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 ### 4. Les disparités de ressources entre collectivités territoriales restent importantes et ne sont que partiellement corrigées par les mécanismes de péréquation
 
@@ -1670,7 +1633,6 @@ Le potentiel fiscal est tout d’abord très inéquitablement réparti entre com
 
 <!-- p. 75 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 73 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Graphique 12 : Distribution du potentiel fiscal par habitant des
 
@@ -1688,7 +1650,7 @@ Cette concentration est également visible pour les ressources issues de la fisc
 Tableau 9 : Principaux indicateurs de ressources des communes de
 
 <!-- tableau id=p076-t191 pages=76 -->
-métropole en 2025, par strate démographique (en euros)
+- **Titre** : métropole en 2025, par strate démographique (en euros)
 
 | Population DGF | Potentiel fiscal par habitant | Potentiel financier par habitant | Effort fiscal moyen | Produits post-TP par habitant | Revenu imposable moyen par habitant |
 | --- | --- | --- | --- | --- | --- |
@@ -1707,9 +1669,9 @@ métropole en 2025, par strate démographique (en euros)
 | 75 000 à 99 999 | 1 616 | 1 717 | 1,06 | 356 | 18 360 |
 | 100 000 à 199 999 | 1 303 | 1 437 | 1,28 | 257 | 15 749 |
 | 200 000 et plus | 1 722 | 1 780 | 1,00 | 377 | 24 148 |
-<!-- /tableau -->
 
-Source :  DGCL, critères de répartition de la DGF pour l’exercice 2026.
+- **Source** : DGCL, critères de répartition de la DGF pour l’exercice 2026.
+<!-- /tableau -->
 
 Les écarts de potentiel fiscal peuvent aussi être élevés entre communes comparables :
 
@@ -1719,12 +1681,11 @@ Les écarts de potentiel fiscal peuvent aussi être élevés entre communes comp
 
 <!-- p. 77 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 75 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Tableau 10 : Potentiel financier et effort fiscal moyen des communes par
 
 <!-- tableau id=p077-t276 pages=77 -->
-décile de potentiel fiscal en 2025
+- **Titre** : décile de potentiel fiscal en 2025
 
 | Décile | Potentiel fiscal | Potentiel financier moyen | Effort fiscal moyen |
 | --- | --- | --- | --- |
@@ -1738,9 +1699,9 @@ décile de potentiel fiscal en 2025
 | 80 % | 998 | 1 011 | 101 % |
 | 90 % | 1 217 | 1 153 | 100 % |
 | 100 % | 48 313 | 1 776 | 93 % |
-<!-- /tableau -->
 
-Source : CPO, à partir des données de la DGCL
+- **Source** : CPO, à partir des données de la DGCL
+<!-- /tableau -->
 
 Les écarts de potentiel fiscal, bien qu’en légère réduction depuis 2010, restent très importants (cf. graphique 13). Depuis 2010, le potentiel fiscal des communes progresse régulièrement sur l'ensemble de la distribution, traduisant l'augmentation générale des bases fiscales. Cette progression s'accompagne toutefois d'un léger resserrement des écarts entre communes. Le rapport entre le premier et le troisième quartile diminue ainsi de 1,76 en 2010 à 1,53 en 2025, soit une réduction d'environ 13 % des écarts de potentiel fiscal entre les communes situées dans le quart inférieur et celles situées dans le quart supérieur de la distribution. Cette convergence demeure néanmoins relative : en 2025, une commune du troisième quartile dispose encore d'un potentiel fiscal par habitant supérieur d'environ 50 % à celui d'une commune située dans le premier quartile.
 
@@ -1801,7 +1762,6 @@ La distribution du potentiel financier, qui intègre la dotation forfaitaire de 
 
 <!-- p. 79 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 77 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Figure 1 : Répartition du revenu fiscal de référence et du potentiel
 
@@ -1812,7 +1772,7 @@ Source : données DGCL ; calcul du CPO.
 Tableau 11 : Dispersion du potentiel fiscal et du potentiel financier des
 
 <!-- tableau id=p079-t446 pages=79 -->
-départements en euros par habitant en 2025
+- **Titre** : départements en euros par habitant en 2025
 
 |  | Potentiel fiscal | Potentiel financier | Ecart |
 | --- | --- | --- | --- |
@@ -1823,9 +1783,9 @@ départements en euros par habitant en 2025
 | Médiane (Q2) | 565 | 651 | \+86 |
 | Q3 | 608 | 696 | \+88 |
 | Rapport interquartile (Q3/Q1) | 117% | 114% | -3,0 |
-<!-- /tableau -->
 
-Source :  CPO, à partir des données de la DGCL. Périmètre : département de France métropolitaine, hors départements d’outre-mer.
+- **Source** : CPO, à partir des données de la DGCL. Périmètre : département de France métropolitaine, hors départements d’outre-mer.
+<!-- /tableau -->
 
 <!-- p. 80 -->
 <!-- entete-page: 78 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
@@ -1840,7 +1800,6 @@ Depuis l’entrée en vigueur de la loi constitutionnelle du 28 mars 2003 relati
 
 <!-- p. 81 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 79 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Encadré 6 : Ressources territorialisés et besoins de péréquation
 
@@ -1871,12 +1830,11 @@ Au sein de l'OCDE, la majorité des pays membres mettent en œuvre des dispositi
 
 <!-- p. 83 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 81 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Tableau 12 : Évolution des dispositifs de péréquation des ressources du
 
 <!-- tableau id=p083-t191 pages=83 -->
-« bloc communal » entre 2021 et 2025 (en M€)
+- **Titre** : « bloc communal » entre 2021 et 2025 (en M€)
 
 |  | 2021 | 2025 | Evolution |
 | --- | --- | --- | --- |
@@ -1892,9 +1850,9 @@ Tableau 12 : Évolution des dispositifs de péréquation des ressources du
 | › FPIC | 1 000 | 1 000 | \+0 |
 | › FSRIF | 350 | 350 | \+0 |
 | Total | 9 182 | 10 559 | \+1 377 |
-<!-- /tableau -->
 
-Source : Rapport sur la situation des finances publiques locales, annexe au projet de loi de finances pour 2027. Lecture :  dotation de péréquation urbaine (DPU) ; dotation d’intercommunalité (DI) ; dotation de solidarité urbaine (DSU) ; dotation de solidarité rurale (DSR) ; dotation nationale de péréquation (DNP) ; dotation d’aménagement des communes d’outre-mer (DACOM) ; fonds départemental de péréquation de la taxe professionnelle (FDPTP) ; fonds national de péréquation des ressources intercommunales (FPIC) ; fonds de solidarité des communes de la région Île-de-France (FSRIF).
+- **Source** : Rapport sur la situation des finances publiques locales, annexe au projet de loi de finances pour 2027. Lecture : dotation de péréquation urbaine (DPU) ; dotation d’intercommunalité (DI) ; dotation de solidarité urbaine (DSU) ; dotation de solidarité rurale (DSR) ; dotation nationale de péréquation (DNP) ; dotation d’aménagement des communes d’outre-mer (DACOM) ; fonds départemental de péréquation de la taxe professionnelle (FDPTP) ; fonds national de péréquation des ressources intercommunales (FPIC) ; fonds de solidarité des communes de la région Île-de-France (FSRIF).
+<!-- /tableau -->
 
 Au-delà des volumes financiers limités, la Cour des comptes54 souligne, dans son rapport public annuel 2026, des défauts de conception qui réduisent la portée redistributive des mécanismes de péréquation :
 
@@ -1919,7 +1877,6 @@ Au-delà des volumes financiers limités, la Cour des comptes54 souligne, dans s
 
 <!-- p. 85 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 83 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Enfin, l’efficacité de la péréquation reste très imparfaitement évaluée. Jusqu’en 2026, les projets annuels de performances annexés aux projets de lois de finances ne présentaient que les volumes financiers consacrés à la péréquation verticale au sein de la DGF, et les volumes financiers consacrés à la péréquation horizontale. À compter de 2026, le projet de loi de finances comprend également un indicateur mesurant l’évolution de la dispersion du potentiel financier avant et après péréquation. Cet indicateur, qui reste imparfait, montre que les inégalités de ressources restent considérables malgré la péréquation :
 
@@ -1944,10 +1901,9 @@ Ces mécanismes de compensation reposent sur un principe de compensation des pro
 
 <!-- p. 87 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 85 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 <!-- tableau id=p087-t188 pages=87 -->
-Encadré 7 : La répartition des fractions de TVA entre les régions
+- **Titre** : Encadré 7 : La répartition des fractions de TVA entre les régions
 
 | Les régions sont affectataires de deux fractions de TVA. Elles sont |
 | --- |
@@ -1993,7 +1949,6 @@ En France, la création de l’impôt et la détermination de ses éléments ess
 
 <!-- p. 91 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 89 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Depuis la loi constitutionnelle du 28 mars 2003, l’autonomie financière des collectivités territoriales est protégée par la Constitution.
 
@@ -2026,7 +1981,6 @@ Source : CPO.
 
 <!-- p. 93 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 91 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Le cadre de l’autonomie financière défini en 2003 a ainsi laissé au législateur une marge importante pour recomposer les ressources des collectivités sans mettre en cause la garantie organique. L'affectation de fractions d'impositions nationales, d’abord pour compenser des transferts de compétences, puis pour compenser les réformes fiscales (accise sur les énergies, TSCA puis fractions de TVA), ont même conduit à une nette progression des ratios de ressources propres, si bien qu’en 2023, les ratios d’autonomie financière du « bloc communal », des départements et des régions étaient supérieurs de 11,7 points, 15,5 points et 29,9 points aux planchers fixés par la loi organique (cf. graphique 14).
 
@@ -2067,7 +2021,6 @@ Afin d’objectiver ce recul, le CPO a appliqué la grille d’analyse proposée
 
 <!-- p. 95 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 93 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 - l’autonomie fiscale de niveau intermédiaire qui tient également compte des impositions dont l’assiette est territorialisée et dont le taux effectif, fixé par l’assemblée délibérante, est généralement fixé par les collectivités au taux plafond déterminé par la loi (ce qui ajoute les DMTO affectés aux départements) ;
 
@@ -2076,16 +2029,16 @@ Afin d’objectiver ce recul, le CPO a appliqué la grille d’analyse proposée
 On constate ainsi un écart important entre les notions d’autonomie fiscale et financière (cf. tableau 13). Alors que les ratios de ressources propres sont supérieurs à 70 % pour les trois strates, les ressources fiscales pleinement autonomes ne représentent plus que 0,6 % des recettes des départements et 7,6 % des recettes des régions, tandis que leurs ressources fiscales territorialisées au sens large représentent respectivement 23 % et 30 % de leurs recettes.
 
 <!-- tableau id=p095-t381 pages=95 -->
-Tableau 13 : Ratios d’autonomie fiscale par strate en 2024
+- **Titre** : Tableau 13 : Ratios d’autonomie fiscale par strate en 2024
 
 |  | « Bloc communal » | Départements | Régions |
 | --- | --- | --- | --- |
 | Au sens strict | 36,3 % | 0,6 % | 7,6 % |
 | › Au sens intermédiaire | 39,1 % | 21,5 % | 27,9 % |
 | › Au sens large | 40,8 % | 23,2 % | 30,1 % |
-<!-- /tableau -->
 
-Source : CPO, à partir des données de l’OFGL.
+- **Source** : CPO, à partir des données de l’OFGL.
+<!-- /tableau -->
 
 Il résulte de cette situation un décalage croissant entre une autonomie financière juridiquement préservée et la perception, largement partagée par les élus locaux, d’un recul de leurs marges de manœuvre.
 
@@ -2112,7 +2065,6 @@ Afin de mieux cerner les spécificités du modèle français, le CPO a réalisé
 
 <!-- p. 97 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 95 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 - en Italie, les recettes fiscales locales sont relativement moins importantes (4,6 % du PIB contre 6,3 % en France), mais elles sont majoritairement constituées de prélèvements dont les collectivités peuvent moduler les taux et allègements (4,4 points), notamment à travers la fiscalité immobilière communale et les prélèvements régionaux ;
 
@@ -2155,7 +2107,6 @@ Au sein de cet échantillon, les collectivités françaises se caractérisent do
 
 <!-- p. 99 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 97 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Troisièmement, les marges de manœuvre financières des collectivités ne se limitent pas aux recettes fiscales sur lesquelles elles ont un pouvoir de taux et comprennent aussi les redevances dont l’assiette est territorialisée et dont elles fixent le tarif.
 
@@ -2169,7 +2120,7 @@ en Allemagne, 8 100 en Espagne, 7 900 en Italie, 2 480 en Pologne, 370 au Royaum
 <!-- entete-page: 98 CONSEIL DES PRELÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p100-t185 pages=100 -->
-Encadré 9 : Pouvoir de taux et efficacité économique
+- **Titre** : Encadré 9 : Pouvoir de taux et efficacité économique
 
 | La théorie du fédéralisme fiscal fournit une justification économique à la |
 | --- |
@@ -2178,9 +2129,9 @@ Encadré 9 : Pouvoir de taux et efficacité économique
 | le pouvoir de taux permet de mettre les élus locaux face au coût marginal de leurs décisions de dépense (responsabilisation « à la marge ») : une augmentation du niveau de service doit, à la marge, être financée par une augmentation des prélèvements supportés par les contribuables locaux. Les électeurs doivent alors arbitrer entre un niveau de services publics et son coût fiscal. À l'inverse, lorsque les dépenses supplémentaires sont financées par des transferts ou par une ressource nationale dont la collectivité ne maîtrise ni l'assiette ni le taux, ce lien est affaibli ; |
 | Enfin, les écarts fiscaux entre territoires introduisent une forme de concurrence entre collectivités, qui peut contribuer à discipliner la dépense publique et favoriser une meilleure adéquation entre prélèvements et services. Dans la logique de Tiebout74, les ménages et les entreprises peuvent arbitrer entre différentes combinaisons de fiscalité et de services publics. Mais son efficacité dépend fortement de la mobilité des bases : appliquée à des bases très mobiles, elle peut au contraire entraîner concurrence fiscale, sous-taxation et sous-production de biens publics. |
 | En revanche, si une collectivité n'a que peu de latitude sur le niveau ou la nature de ses dépenses, le bénéfice allocatif du pouvoir de taux diminue. |
-<!-- /tableau -->
 
-Source : CPO.
+- **Source** : CPO.
+<!-- /tableau -->
 
 ### 2. Le « bloc communal » dispose toujours de marges de manœuvre significatives pour moduler ses ressources fiscales
 
@@ -2190,7 +2141,6 @@ De nombreux élus locaux nourrissent le sentiment d’une perte de pouvoir de ta
 
 <!-- p. 101 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 99 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Toutefois, l’affaiblissement du lien fiscal entre les citoyens et leur commune ne doit pas être surestimé. En effet, contrairement aux départements et aux régions, le « bloc communal » conserve plusieurs impôts directs sur lesquels il exerce un pouvoir de taux significatif. Les communes continuent ainsi de disposer d'une capacité réelle de modulation de leurs ressources, de sorte que le lien contributif avec les contribuables demeure substantiellement plus fort que pour les autres niveaux de collectivités.
 
@@ -2225,7 +2175,6 @@ Entre 2019 et 2024, les taux moyens d’imposition des principaux impôts locaux
 
 <!-- p. 103 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 101 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 ##### Entre 2018 et 2025, le produit de la TFPB a progressé en moyenne de +3,7 % par an (cf. graphique 16) :
 
@@ -2298,7 +2247,6 @@ et des établissements industriels sont automatiquement revalorisées en fonctio
 
 <!-- p. 105 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 103 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 - les recettes de la TEOM sont tirées par la revalorisation des valeurs locatives cadastrales qui servent d’assiette, tandis que les taux ont connu des fluctuations.
 
@@ -2355,7 +2303,6 @@ Depuis 2014, le produit du versement mobilité a progressé nettement plus que l
 
 <!-- p. 107 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 105 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Graphique 19 : Comparaison de l'évolution de la masse salariale du
 
@@ -2390,7 +2337,6 @@ Les régions ne disposent plus quant à elles que de marges de manœuvre fiscale
 
 <!-- p. 109 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 107 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 ### 4. Les impôts à la main des collectivités pour agir sur les incitations des contribuables sont d’une efficacité réduite
 
@@ -2499,7 +2445,6 @@ Source : « Baromètre de la fiscalité locale des entreprises », édition 2025
 
 <!-- p. 111 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 109 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 #### 4.2. La fiscalité visant à lutter contre la vacance des logements produit des effets limités
 
@@ -2530,7 +2475,6 @@ Les collectivités territoriales peuvent instituer une exonération ou un abatte
 
 <!-- p. 113 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 111 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Les exonérations de fiscalité locale poursuivent des objectifs très divers : soutien à certaines activités économiques, revitalisation de territoires fragiles, développement de filières spécifiques, accompagnement de la transition écologique, politique du logement ou prise en compte de situations sociales particulières. Si leur utilisation peut être justifiée dans certains cas, leur multiplication réduit l’efficacité et la cohérence du système fiscal et doit être évitée. En effet :
 
@@ -2561,7 +2505,6 @@ La fiscalité locale peut contribuer à financer ces charges nouvelles, notammen
 
 <!-- p. 115 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 113 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 efficacité est établie. Conformément à la règle de Tinbergen98, les principaux impôts locaux, et en particulier la taxe foncière, doivent conserver prioritairement leur fonction de rendement. Du point de vue de l’efficacité économique, il n’apparaît par ailleurs pas souhaitable de multiplier les prélèvements locaux à vocation environnementale, qui jouent un rôle secondaire dans les décisions des agents. La réglementation ou les instruments budgétaires doivent être privilégiés lorsqu’ils permettent d’atteindre plus directement l’objectif recherché.
 
@@ -2597,7 +2540,6 @@ Les enjeux d’équité, d’efficacité, de lisibilité et de responsabilité i
 
 <!-- p. 119 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 117 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Afin de remédier à ces déséquilibres, le CPO propose de faire évoluer la gouvernance des finances locales et d’adapter le financement de chaque strate à la nature de ses compétences et de ses besoins. Pour le « bloc communal », il recommande de consolider une fiscalité locale directe principalement assise sur le foncier, en modernisant ses assiettes et en rationalisant les impositions les moins efficientes ; pour les départements et les régions, il privilégie des ressources nationales plus stables et mieux adaptées à la nature de leurs compétences. Ces évolutions doivent s’accompagner d’un renforcement de la péréquation.
 
@@ -2630,7 +2572,6 @@ Le cadre actuel de gouvernance des finances locales n’est ainsi satisfaisant n
 
 <!-- p. 121 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 119 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Sur la période récente, les mécanismes destinés à assurer la contribution du secteur local au redressement des finances publiques ont alterné dans leurs modalités, hésitant entre pilotage des recettes et des dépenses :
 
@@ -2663,7 +2604,6 @@ L’imprévisibilité des mécanismes de régulation budgétaire décidés annue
 
 <!-- p. 123 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 121 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 - des clauses de sauvegarde et de réexamen, définies de manière limitative, pourraient être prévues afin de modifier la trajectoire en cas d’écart macroéconomique important ;
 
@@ -2702,7 +2642,6 @@ Recommandation n° 2 : Refonder la gouvernance des finances locales autour d’u
 
 <!-- p. 125 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 123 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 ### 2. Le renforcement du lien contributif local pourrait s’appuyer sur le développement des redevances plutôt que sur la création d’un nouvel impôt local
 
@@ -2743,7 +2682,6 @@ Source : CPO.
 
 <!-- p. 127 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 125 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 - par ailleurs, accorder aux collectivités un pouvoir de modulation de l'impôt sur le revenu apparaît difficilement conciliable avec le principe constitutionnel d’égalité devant les charges publiques109. L'impôt sur le revenu fait en effet l'objet d'un contrôle particulièrement exigeant du Conseil constitutionnel. Celui-ci pourrait censurer un dispositif autorisant l’instauration de prélèvements qui seraient fonction du lieu de résidence dès lors que les contribuables ne seraient plus placés dans une situation identique au regard de leurs revenus110. Cette difficulté est d'autant plus sensible que la progressivité de l'impôt sur le revenu est conçue à l'échelle nationale et non territoriale.
 
@@ -2759,7 +2697,7 @@ La CTU viserait à rétablir un lien entre les élus et leurs administrés en fa
 Tableau 14 : Simulation du rendement d’une contribution universelle
 
 <!-- tableau id=p128-t191 pages=128 -->
-territorialisée
+- **Titre** : territorialisée
 
 | Tranches de RFR (€) | Nombre de foyers fiscaux (millions) | RFR cumulé de la tranche (M€) | Cotisation par foyer fiscal (€) | Produit estimé (M€) |
 | --- | --- | --- | --- | --- |
@@ -2770,9 +2708,9 @@ territorialisée
 | 50 001 à 100 000 | 5,5 | 366,6 | 120 | 658,4 |
 | Plus de 100 000 | 1,4 | 294,2 | 200 | 282,9 |
 | Ensemble | 41,6 | 1 375,1 | 46,1 | 1 918,2 |
-<!-- /tableau -->
 
-Source : CPO, à partir des données de l'impôt sur le revenu par collectivité territoriale publiées par la DGFIP.
+- **Source** : CPO, à partir des données de l'impôt sur le revenu par collectivité territoriale publiées par la DGFIP.
+<!-- /tableau -->
 
 Toutefois, la création d’une contribution territoriale universelle se heurte elle aussi à plusieurs difficultés qui en limitent l’intérêt comme instrument de renforcement du lien fiscal local :
 
@@ -2784,7 +2722,6 @@ Toutefois, la création d’une contribution territoriale universelle se heurte 
 
 <!-- p. 129 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 127 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 - surtout, la création d’un nouvel impôt local soulèverait un enjeu d’acceptabilité pour les contribuables. La réintroduction d’une contribution acquittée par l’ensemble des résidents pourrait être perçue comme le rétablissement, sous une autre forme, de la THRP récemment supprimée. Ce risque ne serait pas écarté par le rendement limité de la contribution. Son intérêt en termes de responsabilisation et de lien fiscal en serait d’autant plus limité.
 
@@ -2807,10 +2744,9 @@ Pour les services publics administratifs, la tarification est en principe facult
 
 <!-- p. 131 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 129 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 <!-- tableau id=p131-t188 pages=131 -->
-Encadré 12 : Critères de recours aux redevances
+- **Titre** : Encadré 12 : Critères de recours aux redevances
 
 | Les redevances permettent de faire apparaître à l'usager le coût du service |
 | --- |
@@ -2820,9 +2756,9 @@ Encadré 12 : Critères de recours aux redevances
 | l’usage du service engendre un coût marginal significatif, de sorte que la tarification permet de rapprocher la contribution de l’usager du coût qu’il occasionne ; |
 | la consommation doit être régulée ou orientée, notamment lorsqu’elle génère des externalités négatives ou porte sur une ressource rare ; |
 | En revanche, un financement par l’impôt est préférable à une redevance lorsque la consommation du service produit des externalités positives ou répond à un objectif d’accès universel. |
-<!-- /tableau -->
 
-Source : CPO.
+- **Source** : CPO.
+<!-- /tableau -->
 
 Selon les estimations de la Cour des comptes116, les recettes tarifaires des services gérés par les collectivités, leurs établissements publics et les sociétés publiques locales sont de l’ordre de 40 Md€ en 2024, hors délégataires privés. Elle constate des niveaux de couverture très variables selon les services et souligne que les collectivités disposent de marges de manœuvre importantes dans le choix entre financement par l’usager et financement mutualisé par l’impôt. Dans un contexte de hausse des coûts et des besoins d'investissement, la Cour souligne le risque d'un décrochage des tarifs et estime que « de manière générale, il convient de ne pas déconnecter durablement les tarifs des services publics locaux de l’évolution des revenus des ménages, en laissant croître de manière continue la part de leurs coûts de revient à la charge du contribuable local ou national ». Elle invite par conséquent les collectivités à préserver leurs recettes tarifaires, tout en conciliant cet objectif avec l'accessibilité des services publics, notamment par une meilleure connaissance des coûts, une réévaluation régulière des tarifs et leur modulation en fonction de la situation socioéconomique des usagers lorsque la nature du service le justifie.
 
@@ -2847,7 +2783,6 @@ Recommandation n° 4 : Privilégier l'augmentation des recettes tarifaires par r
 
 <!-- p. 133 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 131 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 #### 2.3. En complément, les règles d’affectation de certaines recettes fiscales pourraient être supprimées afin de renforcer les marges de gestion des collectivités
 
@@ -2882,7 +2817,6 @@ Les réformes nécessaires devront dépasser les difficultés liées à l’extr
 
 <!-- p. 135 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 133 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 #### 3.1. Ressource centrale du « bloc communal », la taxe foncière doit être modernisée pour devenir plus équitable
 
@@ -2891,16 +2825,16 @@ Les taxes foncières, et en particulier la taxe foncière sur les propriétés b
 La taxe foncière est aussi l’impôt sur le patrimoine le plus répandu. En 2025, 31 millions de particuliers sont imposés à la taxe foncière pour un montant moyen de 1 117 euros121.
 
 <!-- tableau id=p135-t344 pages=135 -->
-Tableau 15 : Recettes des taxes foncières en 2024 (Md€)
+- **Titre** : Tableau 15 : Recettes des taxes foncières en 2024 (Md€)
 
 |  | Foncier bâti | Foncier non bâti | Total | % des impôts et taxes | % des recettes de fonctionnement |
 | --- | --- | --- | --- | --- | --- |
 | Communes | 39,2 | 1,0 | 40,2 | 73% | 41% |
 | Syndicats et GFP | 2,7 | 0,3 | 3,0 | 7% | 7% |
 | Ensemble | 41,9 | 1,3 | 43,3 | 25% | 18% |
-<!-- /tableau -->
 
-Source : CPO, à partir des données de la DGCL.
+- **Source** : CPO, à partir des données de la DGCL.
+<!-- /tableau -->
 
 L’absence de mise à jour des valeurs locatives cadastrales, qui servent au calcul de l’assiette des taxes foncières, génère des inégalités injustifiées entre contribuables et entre territoires, qui fragilisent cet impôt (cf. section 3.2 infra).
 
@@ -2921,7 +2855,6 @@ Alors que la nécessité de réformer les VLC est bien identifiée par les pouvo
 
 <!-- p. 137 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 135 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Encadré 13 : La réforme des VLC des locaux d’habitation
 
@@ -2956,7 +2889,6 @@ Les récents travaux conduits par l’IGF123 et la Cour des comptes124 ont souli
 
 <!-- p. 139 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 137 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Ces difficultés conduisent à émettre des doutes sérieux sur la faisabilité de cette réforme, ce qui a conduit le CPO à examiner d’autres options.
 
@@ -2993,7 +2925,6 @@ La principale question posée par cette réforme, identifiée de longue date, es
 
 <!-- p. 141 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 139 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 communes d’au moins 10 000 habitants et la plupart de celles comptant entre 5 000 et 10 000 habitants sont découpées en IRIS, qui regroupent généralement de l’ordre de 2 000 habitants ; les communes non découpées sont assimilées à un IRIS. 128 « Gestion et paramètres de la taxe d’habitation », IGF, octobre 2025. La base DVF, produite par la DGFiP, recense les transactions immobilières enregistrées et leurs caractéristiques, permettant d’estimer des valeurs de marché à partir des ventes observées.
 
@@ -3018,7 +2949,6 @@ Source : « Gestion et paramètres de la taxe d’habitation », IGF, octobre 20
 
 <!-- p. 143 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 141 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Afin de préciser les conséquences d’une réforme de l’assiette de la taxe foncière sur les collectivités et les contribuables, la DGFiP130 a simulé, à la demande du CPO, les effets distributifs du remplacement des valeurs locatives cadastrales par la valeur vénale des biens et par les loyers contemporains. La méthode testée est celle proposée par l’IGF, fondée sur des valeurs moyennes au m2 estimées à la maille de l’IRIS pour les loyers comme pour les valeurs vénales, sans prise en compte des caractéristiques propres à chaque local.
 
@@ -3038,7 +2968,7 @@ exogène et stable d’une année sur l’autre facilite les travaux d’actuali
 Tableau 16 : Simulation de l’évolution des cotisations acquittées par les contribuables dans le cadre d’une réforme avec neutralisation
 
 <!-- tableau id=p144-t208 pages=144 -->
-communale
+- **Titre** : communale
 
 | Tranche d'évolution des cotisations | Valeurs vénales des biens › Nombre de locaux en millions | Valeurs vénales des biens › Evolution totale des cotisations ( en M€) | Valeurs vénales des biens › Evolution moyenne de la ( cotisation (en €) | Loyers › Nombre de locaux en millions | Loyers › Evolution totale des cotisations (ec n M€) | Loyers › Evolution moyenne de la (ec cotisation (en €) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -3058,13 +2988,12 @@ communale
 | Total | 30 | 0 |  | 30,1 | 0 |  |
 | Ensemble des perdants | 13,4 | 2 158 | 161 | 14,3 | 1 844 | 129 |
 | Ensemble des gagnants | 16,6 | -2 158 | -130 | 15,8 | -1 844 | -117 |
-<!-- /tableau -->
 
-Source : DGFiP, « Étude des effets redistributifs de la substitution de valeurs vénales ou des loyers GMBI aux valeurs locatives », septembre 2026.
+- **Source** : DGFiP, « Étude des effets redistributifs de la substitution de valeurs vénales ou des loyers GMBI aux valeurs locatives », septembre 2026.
+<!-- /tableau -->
 
 <!-- p. 145 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 143 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 ##### En premier lieu, la réforme entrainerait une révision des cotisations de taxe foncière et donc des transferts significatifs entre contribuables :
 
@@ -3087,7 +3016,6 @@ La réforme permettrait ainsi de renforcer l’équité horizontale de la taxe f
 
 <!-- p. 147 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 145 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Graphique 21 : Variation simulée des cotisations de taxe foncière par
 
@@ -3172,7 +3100,6 @@ La carte de gauche représente, pour chaque commune, l’écart en % entre le ra
 
 <!-- p. 149 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 147 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 La carte de droite s’interprète de la même manière, le ratio d’intérêt étant la valeur contemporaine estimée des loyers et rapportée aux VLC.
 
@@ -3201,7 +3128,6 @@ En revanche, l’utilisation des valeurs vénales permettrait de s’affranchir 
 
 <!-- p. 151 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 149 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 - la gestion des transferts entre contribuables. Des dispositifs transitoires de lissage sur plusieurs années des effets de la réforme pourraient être nécessaires. Ceux-ci pourraient être notamment inspirés par la réforme conduite au Danemark (cf. encadré 17) ;
 
@@ -3230,7 +3156,6 @@ Recommandation n° 6 : Consolider la fiscalité locale directe du « bloc commun
 
 <!-- p. 153 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 151 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 seule valeur du terrain afin de recentrer l'impôt sur la rente attachée à leur localisation, et en exonérant de fait de l'assiette le capital investi dans les constructions133. Cette assiette présenterait des propriétés économiques favorables :
 
@@ -3255,10 +3180,8 @@ seule valeur du terrain afin de recentrer l'impôt sur la rente attachée à leu
 
 Afin de soutenir les territoires en difficulté, le législateur a progressivement multiplié les dispositifs fiscaux territorialisés accordant des exonérations d'impôts, compensées en tout ou partie par l’État. Ces régimes zonés s'appliquent à des territoires définis selon des critères géographiques ou socio-économiques et portent principalement sur la cotisation foncière des entreprises (CFE), la taxe foncière sur les propriétés bâties (TFPB), ainsi que, dans certains cas, sur l'impôt sur les sociétés, l'impôt sur le revenu ou les cotisations sociales. Leur nombre s'est accru au cours des dernières années, avec la création de six nouveaux dispositifs depuis 2018, conduisant à un ensemble peu lisible aux objectifs parfois redondants.
 
-##### Tableau 17 : Montants exonérés par dispositif et par impôt en 2019 (en M€)
-
 <!-- tableau id=p154-t368 pages=154 -->
-Tableau 17 : Montants exonérés par dispositif et par impôt en 2019 (en M€)
+- **Titre** : Tableau 17 : Montants exonérés par dispositif et par impôt en 2019 (en M€)
 
 | Zonage | CFE | CVAE | TFPB | Bénéfices | Ensemble |
 | --- | --- | --- | --- | --- | --- |
@@ -3268,9 +3191,9 @@ Tableau 17 : Montants exonérés par dispositif et par impôt en 2019 (en M€)
 | ZAFR | 5 | 0 | 0 | 81 | 87 |
 | ZFANG | 21 | 15 | 12 | 85 | 133 |
 | Ensemble | 62 | 19 | 302 | 558 | 940 |
-<!-- /tableau -->
 
-Source : DGFIP, « Panorama des dispositifs zonés d'exonération fiscale pour les entreprises », novembre 2023.
+- **Source** : DGFIP, « Panorama des dispositifs zonés d'exonération fiscale pour les entreprises », novembre 2023.
+<!-- /tableau -->
 
 Une étude de la DGFiP chiffrait le montant total des régimes zonés au titre de la fiscalité locale à 380 M€ en 2019, pour 129 500 entreprises bénéficiaires134. Les cinq principaux dispositifs étaient les suivants : quartiers prioritaires de la ville, zones franches urbaines-territoire entrepreneur, zones de revitalisation rurale, zones d’aides à finalité régionale et zones franches d’activité nouvelle génération.
 
@@ -3280,7 +3203,6 @@ L’évaluation conduite en 2021 par l’IGF, l’IGAS, l’IGA et l’IGEDD a c
 
 <!-- p. 155 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 153 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 La multiplication des exonérations décidées par l’État, notamment dans le cadre des dispositifs de zonage, complexifie la fiscalité locale, réduit sa lisibilité et limite la maîtrise des collectivités sur leurs ressources fiscales, alors même que l’efficacité économique de ces dispositifs n’est pas démontrée. Leur rationalisation apparaît nécessaire : elle permettrait de limiter le coût supporté par le budget de l’État et de recentrer les dispositifs dérogatoires sur ceux dont l’efficacité est établie.
 
@@ -3307,7 +3229,6 @@ Un mouvement de rationalisation a été engagé au cours de la dernière décenn
 
 <!-- p. 157 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 155 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 ### 4. Les départements sont trop exposés à la volatilité des DMTO, ce qui justifie de les remplacer par des ressources de l’État et de la sécurité sociale mieux adaptées à leurs compétences
 
@@ -3344,7 +3265,6 @@ En premier lieu, la répartition territoriale de l’assiette de la CSG est trè
 
 <!-- p. 159 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 157 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 En conséquence, la territorialisation de l’assiette de la CSG nécessiterait un tel niveau de péréquation qu’elle rendrait la réforme inopérante au regard des objectifs poursuivis : le niveau de péréquation nécessaire pour couvrir équitablement les besoins des départements serait de nature à compromettre la soutenabilité politique de cette péréquation et entraînerait en outre une décorrélation marquée entre les recettes prélevées par chaque département et le montant affecté à la disposition du département in fine, réduisant le lien entre pouvoir de taux et capacité de financement des politiques sociales.
 
@@ -3369,7 +3289,6 @@ En outre, l’affectation d’une part territorialisée de CSG créerait un « c
 
 <!-- p. 161 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 159 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Enfin, le principe de libre administration des collectivités locales ne permettrait pas que cette nouvelle recette des départements soit fléchée pour financer des dépenses sociales.
 
@@ -3400,14 +3319,13 @@ Les régions ne disposent plus aujourd’hui que de pouvoirs fiscaux résiduels,
 
 <!-- p. 163 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 161 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Afin de renforcer le lien entre les régions, chargées du développement économique, et les entreprises, la territorialisation d’une partie de l’impôt sur les sociétés au profit des régions a été proposée146. Principal impôt pesant sur les bénéfices des personnes morales, l’IS représentait 59,4 Md€ en 2024, soit 2,0 % du PIB. Cette affectation, qui ne peut être envisagée que dans un cadre strictement neutre pour les finances publiques, devrait être compensée par une recentralisation équivalente de TVA ou par une autre ressource147.
 
 Tableau 18 : Schéma simplifié des recettes des régions visées par le
 
 <!-- tableau id=p163-t301 pages=163 -->
-rapport Woerth (Md€)
+- **Titre** : rapport Woerth (Md€)
 
 | Impôts et taxes | Montant 2022 | Scénario |
 | --- | --- | --- |
@@ -3424,9 +3342,9 @@ rapport Woerth (Md€)
 | Concours de l’État | 2,3 | 2,3 |
 | Autres ressources | 9 | 9 |
 | Total | 39,5 | 39,5 |
-<!-- /tableau -->
 
-Source : Rapport Woerth, OFGL.
+- **Source** : Rapport Woerth, OFGL.
+<!-- /tableau -->
 
 ##### En pratique, la territorialisation d’une fraction de l’IS aux régions se heurterait à deux difficultés :
 
@@ -3447,7 +3365,6 @@ Pour contourner cette difficulté, le rapport Woerth proposait de répartir la f
 
 <!-- p. 165 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 163 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Les compétences exercées par les régions ne justifient pas le maintien d'une fiscalité locale de même nature que celle du « bloc communal ». Leur principal besoin est de disposer de ressources nationales dynamiques et prévisibles.
 
@@ -3482,7 +3399,6 @@ Aujourd’hui, les modalités de répartition des fractions de TVA, qui occupent
 
 <!-- p. 167 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 165 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Recommandation n° 12 : Renforcer la péréquation verticale en répartissant progressivement la DGF et es fractions de TVA selon des critères de ressources et de charges fondés sur des données contemporaines, et en concentrant les dotations de péréquation sur les collectivités qui en ont le plus besoin.
 
@@ -3507,6 +3423,5 @@ Le présent rapport montre les limites du système antérieur sans minimiser les
 
 <!-- p. 169 -->
 <!-- entete-page: LA FISCALITÉ LOCALE 167 -->
-<!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conseil des prélèvements obligatoires La fiscalité locale – octobre 2026 -->
 
 Les recommandations du présent rapport visent ainsi à traduire concrètement ces trois principes, en refondant la gouvernance des finances locales, en adaptant les ressources aux compétences de chaque strate et en renforçant la péréquation des ressources des collectivités.

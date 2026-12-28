@@ -128,10 +128,9 @@ Sont examinées ci-après :
 
 ### 1. Caractéristiques générales du budget de 2010
 
-#### A Prévisions et résultats
-
-<!-- tableau id=p009-t351 pages=9 unite="(En millions €)" -->
-A   Prévisions et résultats
+<!-- tableau id=p009-t351 pages=9 -->
+- **Titre** : A   Prévisions et résultats
+- **Unité** : (En millions €)
 
 |  | Loi de finances initiale (I) | Loi de finances rectificative n° 2010-237 du 09-03-2010 (II) | Loi de finances rectificative n° 2010-463 du 07-05-2010 (III) | Loi de finances rectificative n° 2010-1658 du 29-12-2010 (IV) | Total des prévisions V = (I+II+III+IV) | Exécution Projet de loi de règlement (VI) | Ecart exécution - prévisions (VI-V) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -199,10 +198,9 @@ Les résultats des autres comptes spéciaux sont en ligne avec la prévision rec
 <!-- p. 11 -->
 <!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2010 EXPOSE GENERAL DES MOTIFS 11 -->
 
-### RECETTES DU BUDGET GÉNÉRAL DE LA PRÉVISION A L’EXÉCUTION
-
-<!-- tableau id=p011-t169 pages=11 unite="(En millions €)" -->
-RECETTES DU BUDGET GÉNÉRAL DE LA PRÉVISION A L’EXÉCUTION
+<!-- tableau id=p011-t169 pages=11 -->
+- **Titre** : RECETTES DU BUDGET GÉNÉRAL DE LA PRÉVISION A L’EXÉCUTION
+- **Unité** : (En millions €)
 
 | Désignation des recettes | Loi de finances initiale (I) | Loi de finances rectificative n° 2010-237 du 9 mars 2010 (II) | Loi de finances rectificative n° 2010-463 du 7 mai 2010 (III) | Loi de finances rectificative n° 2010-1658 du 29 décembre 2010 (IV) | Total des prévisions au 31-12-2010 [I+II+III+IV] (V ) | Projet de loi de règlement (VI) | Écart PLR-loi de finances initiale rectifiée [VI-V] (VII) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -232,10 +230,9 @@ RECETTES DU BUDGET GÉNÉRAL DE LA PRÉVISION A L’EXÉCUTION
 <!-- p. 12 -->
 <!-- entete-page: 12 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2010 EXPOSE GENERAL DES MOTIFS -->
 
-### COMPTES SPÉCIAUX DE LA PRÉVISION A L’EXÉCUTION
-
-<!-- tableau id=p012-t186 pages=12 unite="(En millions €)" -->
-COMPTES SPÉCIAUX DE LA PRÉVISION A L’EXÉCUTION
+<!-- tableau id=p012-t186 pages=12 -->
+- **Titre** : COMPTES SPÉCIAUX DE LA PRÉVISION A L’EXÉCUTION
+- **Unité** : (En millions €)
 
 | Catégorie de comptes spéciaux | Loi de finances initiale (I) › D | R | Loi de finances initiale (I) › S | Lois de finances rectificatives (II) › D | R | Lois de finances rectificatives (II) › S | Total des prévisions (III) › D | R | Total des prévisions (III) › S | Projet de loi de règlement (IV) › D | R | Projet de loi de règlement (IV) › S | Écart Projet de loi de règlement - Loi de finances rectifiée (III - IV) › D | R | Écart Projet de loi de règlement - Loi de finances rectifiée (III - IV) › S |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -276,10 +273,9 @@ L’exécution des lois de finances pour 2010 peut être appréciée par compara
 
 (3) Les montants des dépenses et recettes de 2009 intègrent l’effet des mesures prises au titre du plan de relance de l’économie
 
-### LA COUVERTURE DES DÉPENSES PAR LES RECETTES (1)
-
-<!-- tableau id=p013-t392 pages=13 unite="(En milliards €)" -->
-LA COUVERTURE DES DÉPENSES PAR LES RECETTES (1)
+<!-- tableau id=p013-t392 pages=13 -->
+- **Titre** : LA COUVERTURE DES DÉPENSES PAR LES RECETTES (1)
+- **Unité** : (En milliards €)
 
 |  | 2006 | 2007 | 2008 | 2009 | 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -292,10 +288,9 @@ LA COUVERTURE DES DÉPENSES PAR LES RECETTES (1)
 
 (2) Hors remboursements et dégrèvements d’impôts et y compris fonds de concours
 
-## L’ÉVOLUTION DU SOLDE DES LOIS DE RÈGLEMENT (HORS FMI)
-
-<!-- tableau id=p013-t509 pages=13 unite="(En milliards €)" -->
-L’ÉVOLUTION DU SOLDE DES LOIS DE RÈGLEMENT (HORS FMI)
+<!-- tableau id=p013-t509 pages=13 -->
+- **Titre** : L’ÉVOLUTION DU SOLDE DES LOIS DE RÈGLEMENT (HORS FMI)
+- **Unité** : (En milliards €)
 
 |  | 2006 | 2007 | 2008 | 2009 | 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -311,9 +306,9 @@ L’ÉVOLUTION DU SOLDE DES LOIS DE RÈGLEMENT (HORS FMI)
 | --- | --- | --- | --- | --- | --- |
 |  | 2006 |  |  |  |  |
 |  | 41,9 2,3 | 51,6 2,7 | 64,3 3,3 | 142,5 7,5 | 136,5 7,1 |
-<!-- /tableau -->
 
-Source : Insee, Comptes Nationaux publiés le 13 mai 2011
+- **Source** : Insee, Comptes Nationaux publiés le 13 mai 2011
+<!-- /tableau -->
 
 <!-- p. 14 -->
 <!-- entete-page: 14 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2010 EXPOSE GENERAL DES MOTIFS -->
@@ -334,8 +329,9 @@ Les prévisions initiales de 2010 ont été modifiées par trois lois de finance
 
 #### 1.1 La loi de finances rectificative n° 2010-237 du 9 mars 2010
 
-<!-- tableau id=p014-t432 pages=14 unite="(En millions €)" -->
-Par rapport à la loi de finances initiale, les recettes nettes du budget général ont été augmentées de 3 335 millions €  de la manière suivante :
+<!-- tableau id=p014-t432 pages=14 -->
+- **Titre** : Par rapport à la loi de finances initiale, les recettes nettes du budget général ont été augmentées de 3 335 millions €  de la manière suivante :
+- **Unité** : (En millions €)
 
 |  |  |
 | --- | --- |
@@ -361,7 +357,9 @@ Cette loi a procédé à la réévaluation des recettes de taxe sur la valeur aj
 
 Cette loi de finances rectificative reprend la révision des recettes associée au projet de loi de finances initiale pour 2011 et la modifie, afin de traduire l’incidence des mesures fiscales contenues dans cette loi de finances rectificative.
 
-<!-- tableau id=p015-t207 pages=15 unite="(En millions €)" -->
+<!-- tableau id=p015-t207 pages=15 -->
+- **Unité** : (En millions €)
+
 |  |  |
 | --- | --- |
 | Révision des évaluations de recettes fiscales brutes dont : | - 2 762 |
@@ -378,8 +376,9 @@ Cette loi de finances rectificative reprend la révision des recettes associée 
 | TOTAL NET DES RECETTES DU BUDGET GÉNÉRAL | 3 456 |
 <!-- /tableau -->
 
-<!-- tableau id=p015-t432 pages=15 unite="(En millions €)" -->
-S’agissant des comptes spéciaux, la révision des évaluations pour 2010 se traduit comme suit :
+<!-- tableau id=p015-t432 pages=15 -->
+- **Titre** : S’agissant des comptes spéciaux, la révision des évaluations pour 2010 se traduit comme suit :
+- **Unité** : (En millions €)
 
 |  |  |
 | --- | --- |
@@ -399,8 +398,9 @@ S’agissant des comptes spéciaux, la révision des évaluations pour 2010 se t
 
 #### 2.1 La loi de finances rectificative n° 2010-237 du 9 mars 2010
 
-<!-- tableau id=p016-t205 pages=16 unite="(En millions €)" -->
-Les ouvertures de crédits supplémentaires ont porté sur un total de 37 525 millions € en autorisations d’engagement et en crédits de paiement. Elles se répartissent comme suit :
+<!-- tableau id=p016-t205 pages=16 -->
+- **Titre** : Les ouvertures de crédits supplémentaires ont porté sur un total de 37 525 millions € en autorisations d’engagement et en crédits de paiement. Elles se répartissent comme suit :
+- **Unité** : (En millions €)
 
 |  | AE | CP |
 | --- | --- | --- |
@@ -422,8 +422,9 @@ Cette loi procédait à des ajustements de crédits en ouvertures et en annulati
 
 #### 2.3.1 Les ajustements de crédits
 
-<!-- tableau id=p016-t581 pages=16 unite="(En millions €)" -->
-Les ouvertures de crédits supplémentaires portaient sur un total de 5 347 millions € en AE et 6 689 millions € en CP. Elles se répartissaient comme suit :
+<!-- tableau id=p016-t581 pages=16 -->
+- **Titre** : Les ouvertures de crédits supplémentaires portaient sur un total de 5 347 millions € en AE et 6 689 millions € en CP. Elles se répartissaient comme suit :
+- **Unité** : (En millions €)
 
 | Budget Général dont remboursements et dégrèvements d’impôts | AE | 4 125 (169) | CP › 3 542 (169) |
 | --- | --- | --- | --- |
@@ -438,7 +439,9 @@ Les ouvertures de crédits supplémentaires portaient sur un total de 5 347 mill
 
 Les annulations de crédits associées à la loi de finances rectificative du 29 décembre 2010 portaient sur un montant total de 7 354 millions € en AE et de 7 060 millions € en CP et se répartissaient comme suit :
 
-<!-- tableau id=p017-t168 pages=17 unite="(En millions €)" -->
+<!-- tableau id=p017-t168 pages=17 -->
+- **Unité** : (En millions €)
+
 | Budget Général dont remboursements et dégrèvements d’impôts | AE | 6 591 (2 631) | CP | 6 297 (2 631) |
 | --- | --- | --- | --- | --- |
 | Budget annexe « Contrôle et exploitation aériens » |  | 26 |  | 26 |
@@ -485,7 +488,9 @@ Le tableau ci-après retrace la situation de la prévision budgétaire après le
 <!-- p. 18 -->
 <!-- entete-page: 18 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2010 EXPOSE GENERAL DES MOTIFS -->
 
-<!-- tableau id=p018-t126 pages=18 unite="(En millions €)" -->
+<!-- tableau id=p018-t126 pages=18 -->
+- **Unité** : (En millions €)
+
 |  | Loi de finances initiale | Loi de finances rectificative n° 2010-237 du 9 mars 2010 › Décrets d'avances et d'annulations | Loi de finances rectificative n° 2010-237 du 9 mars 2010 › Annulations | Loi de finances rectificative n° 2010-237 du 9 mars 2010 › Ouvertures | Loi de finances rectificative n° 2010-237 du 9 mars 2010 › Total net |
 | --- | --- | --- | --- | --- | --- |
 | BUDGET GÉNÉRAL |  |  |  |  |  |
@@ -530,7 +535,9 @@ Le tableau ci-après retrace la situation de la prévision budgétaire après le
 <!-- p. 19 -->
 <!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2010 EXPOSE GENERAL DES MOTIFS 19 -->
 
-<!-- tableau id=p019-t129 pages=19 unite="(En millions €)" -->
+<!-- tableau id=p019-t129 pages=19 -->
+- **Unité** : (En millions €)
+
 | Loi de finances rectificative n° 2010-463 du 7 mai 2010 › Décrets d'avances et d'annulations | Loi de finances rectificative n° 2010-463 du 7 mai 2010 › Annulations | Loi de finances rectificative n° 2010-463 du 7 mai 2010 › Ouvertures | Loi de finances rectificative n° 2010-463 du 7 mai 2010 › Total net | Loi de finances rectificative n° 2010-1658 du 29 décembre 2010 › Décrets d'avances et d'annulations | Loi de finances rectificative n° 2010-1658 du 29 décembre 2010 › Annulations | Loi de finances rectificative n° 2010-1658 du 29 décembre 2010 › Ouvertures | Loi de finances rectificative n° 2010-1658 du 29 décembre 2010 › Total net | Total des prévisions pour 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | -75 -75 0 | 75 75 0 | 0 0 0 0 | 0 | -6 297 -1 212 -2 631 -4 878 0 | 3 542 169 3 373 0 | -2 755 -1 212 -2 462 -1 505 0 | 409 403 102 821 90 552 421 672 3 122 |
@@ -571,10 +578,8 @@ Sont venues, en revanche, diminuer le volume des crédits au titre de l’exerci
 <!-- p. 22 -->
 <!-- entete-page: 22 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2010 EXPOSE GENERAL DES MOTIFS -->
 
-## FONDS DE CONCOURS, PAR
-
 <!-- tableau id=p022-t139 pages=22 -->
-FONDS DE CONCOURS, PAR
+- **Titre** : FONDS DE CONCOURS, PAR
 
 | Désignation | Autorisations Prévision | d'engagement Réalisation |
 | --- | --- | --- |
@@ -625,10 +630,8 @@ FONDS DE CONCOURS, PAR
 <!-- p. 23 -->
 <!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2010 EXPOSE GENERAL DES MOTIFS 23 -->
 
-## MISSION, POUR L’ANNÉE 2010 (en euros)
-
 <!-- tableau id=p023-t139 pages=23 -->
-MISSION, POUR L’ANNÉE 2010 (en euros)
+- **Titre** : MISSION, POUR L’ANNÉE 2010 (en euros)
 
 | Crédits de paiement › Prévision | Crédits de paiement › Réalisation | Différences › Autorisations d'engagement | Différences › Crédits de paiement | Variations en % › Autorisations d'engagement | Variations en % › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
@@ -679,10 +682,8 @@ MISSION, POUR L’ANNÉE 2010 (en euros)
 <!-- p. 24 -->
 <!-- entete-page: 24 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2010 EXPOSE GENERAL DES MOTIFS -->
 
-## REPORTS DE CRÉDITS, PAR MISSION,
-
 <!-- tableau id=p024-t167 pages=24 -->
-REPORTS DE CRÉDITS, PAR MISSION,
+- **Titre** : REPORTS DE CRÉDITS, PAR MISSION,
 
 | Désignation | Désignation › A. Budget général | Reports 2009 à 2010 › Autorisations d'engagement | Reports 2009 à 2010 › (Ouvertures sur 2010) › Autorisations d'engagement | Reports 2009 à 2010 › (Ouvertures sur 2010) › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -725,10 +726,8 @@ REPORTS DE CRÉDITS, PAR MISSION,
 <!-- p. 25 -->
 <!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2010 EXPOSE GENERAL DES MOTIFS 25 -->
 
-## DE 2009 A 2010 ET DE 2010 A 2011 (en euros)
-
 <!-- tableau id=p025-t167 pages=25 -->
-DE 2009 A 2010 ET DE 2010 A 2011 (en euros)
+- **Titre** : DE 2009 A 2010 ET DE 2010 A 2011 (en euros)
 
 | Reports 2010 à 2011 (Annulations sur 2010) › Autorisations d'engagement | Reports 2010 à 2011 (Annulations sur 2010) › Crédits de paiement | Différences › Autorisations d'engagement | Différences › Crédits de paiement | Variations en % › Autorisations d'engagement | Variations en % › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
@@ -796,10 +795,8 @@ DE 2009 A 2010 ET DE 2010 A 2011 (en euros)
 <!-- p. 26 -->
 <!-- entete-page: 26 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2010 EXPOSE GENERAL DES MOTIFS -->
 
-## REPORTS DE CRÉDITS, PAR MISSION,
-
 <!-- tableau id=p026-t167 pages=26 -->
-REPORTS DE CRÉDITS, PAR MISSION,
+- **Titre** : REPORTS DE CRÉDITS, PAR MISSION,
 
 | Désignation | Désignation › B. Budgets annexes | Reports 2009 à 2010 › Autorisations d'engagement | Reports 2009 à 2010 › (Ouvertures sur 2010) › Autorisations d'engagement | Reports 2009 à 2010 › (Ouvertures sur 2010) › Crédits de paiement |
 | --- | --- | --- | --- | --- |
@@ -824,10 +821,8 @@ REPORTS DE CRÉDITS, PAR MISSION,
 <!-- p. 27 -->
 <!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2010 EXPOSE GENERAL DES MOTIFS 27 -->
 
-## DE 2009 A 2010 ET DE 2010 A 2011 (en euros)
-
 <!-- tableau id=p027-t167 pages=27 -->
-DE 2009 A 2010 ET DE 2010 A 2011 (en euros)
+- **Titre** : DE 2009 A 2010 ET DE 2010 A 2011 (en euros)
 
 | Reports 2010 à 2011 (Annulations sur 2010) › Autorisations d'engagement | Reports 2010 à 2011 (Annulations sur 2010) › Crédits de paiement | Différences › Autorisations d'engagement | Différences › Crédits de paiement | Variations en % › Autorisations d'engagement | Variations en % › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
@@ -848,10 +843,8 @@ DE 2009 A 2010 ET DE 2010 A 2011 (en euros)
 <!-- p. 28 -->
 <!-- entete-page: 28 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2010 EXPOSE GENERAL DES MOTIFS -->
 
-## MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE
-
 <!-- tableau id=p028-t191 pages=28 -->
-MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE
+- **Titre** : MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE
 
 | Désignation | Prévisions des lois de finances initiale et rectificative | Reports de la gestion précédente | Virements › Ouvertures | Virements › Annulations | Transferts › Ouvertures | Transferts › Annulations |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -878,10 +871,9 @@ MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE
 <!-- p. 29 -->
 <!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2010 EXPOSE GENERAL DES MOTIFS 29 -->
 
-## ET RECTIFICATIVES PAR LES MESURES RÉGLEMENTAIRES
-
-<!-- tableau id=p029-t191 pages=29 unite="(En millions €)" -->
-ET RECTIFICATIVES PAR LES MESURES RÉGLEMENTAIRES
+<!-- tableau id=p029-t191 pages=29 -->
+- **Titre** : ET RECTIFICATIVES PAR LES MESURES RÉGLEMENTAIRES
+- **Unité** : (En millions €)
 
 | Répartitions › Ouvertures | Répartitions › Annulations | Fonds de concours | Modifications de crédits liées à des plus-values de recettes | Autres modifications réglementaires | Crédits ouverts | Reports à la gestion suivante | Situation avant l’intervention du projet de loi de règlement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1274,10 +1266,8 @@ En 2010, le budget de l’État compte deux budgets annexes : « Contrôle et ex
 <!-- p. 41 -->
 <!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2010 EXPOSE GENERAL DES MOTIFS 41 -->
 
-### 5 LES EFFECTIFS
-
 <!-- tableau id=p041-t152 pages=41 -->
-5 LES EFFECTIFS
+- **Titre** : 5 LES EFFECTIFS
 
 | Ministères › Affaires étrangères et européennes Agriculture et pêche Budget, comptes publics, fonction publique et réforme de l'État Culture et communication Défense Écologie, énergie, développement durable et aménagement du territoire Économie, industrie et emploi Éducation nationale Enseignement supérieur et recherche Immigration, intégration, identité nationale et développement solidaire Intérieur, outre-mer et collectivités territoriales Justice Santé, jeunesse, sports et vie associative Services du Premier ministre Travail, relations sociales, famille et solidarité | Conso em m 2m 0p 0la o 9t ii son des Plaf Lo Fn Idd 2' ed 0m' 1a 0pu lt +oo i Lr si Fs Ration Transfer 2ts 0 1e 0n gestion Conso em m 2m 0p 1la o 0t ii son des (i) (ii) (iii) (iv) › 15 514 15 564 -1 15 149 33 618 33 476 -21 32 901 146 814 145 286 2 143 964 11 192 11 496 -2 11 080 312 641 309 562 -17 304 793 67 403 66 224 672 64 086 14 343 15 097 -817 13 966 976 903 972 542 5 972 015 113 889 53 513 -21 53 061 598 615 579 284 979 283 333 68 280 430 72 076 73 594 6 73 249 6 628 6 401 31 6 154 7 713 8 338 323 8 318 24 456 21 176 -228 18 553 | Ecarts aux plafonds d'emplois (v)=(iv)-(iii)-(ii) › -414 -554 -1 324 -414 -4 752 -2 810 -314 -532 -431 -36 -2 971 -351 -278 -343 -2 395 | Variation des emplois 2010/2009 (vi)=(iv)-(i) › -365 -717 -2 850 -112 -7 848 -3 317 -377 -4 888 -60 828 -19 -4 549 1 173 -474 605 -5 903 | Effet des mesures de décentralisation, transferts et des Transferts en gestion corrections 2009 techniques de décompte (viii) (vii) › -47 -3 -392 21 -37 -22 -335 -298 -643 -30 -2 499 882 -303 -843 6 622 13 -61 715 -5 10 -42 34 395 20 -291 14 333 205 -5 120 12 | Variation réelle des emplois en ETPT (ix)=[(iv)-(iii)]-[(i)-(viii)] (vii) › -320 -283 -2 837 -73 -7 218 -608 -100 -11 502 903 -29 -4 541 792 -200 154 -543 |
 | --- | --- | --- | --- | --- | --- |
@@ -1371,10 +1361,9 @@ Le total des produits régaliens nets atteint 253,9 milliards € (241,2 milliar
 <!-- p. 45 -->
 <!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2010 EXPOSE GENERAL DES MOTIFS 45 -->
 
-## IV. SYNTHESE GENERALE
-
-<!-- tableau id=p045-t182 pages=45 unite="(En millions €)" -->
-IV. SYNTHESE GENERALE
+<!-- tableau id=p045-t182 pages=45 -->
+- **Titre** : IV. SYNTHESE GENERALE
+- **Unité** : (En millions €)
 
 | Grandes rubriques budgétaires | Prévisions budgétaires (1) › Loi de finances initiale | Prévisions budgétaires (1) › Lois de finances initiale et rectificatives | Modifications réglementaires | Situation avant l'intervention du projet de loi de règlement | Projet de loi de règlement › Recettes et dépenses | Projet de loi de règlement › Ajustements de crédits |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1454,7 +1443,7 @@ I – Le résultat budgétaire de l’État en 2010 est arrêté à la somme de 
 2
 
 <!-- tableau id=p051-t240 pages=51 -->
-mentionnées dans le tableau ci-après :
+- **Titre** : mentionnées dans le tableau ci-après :
 
 |  | Dépenses | Recettes | Soldes |
 | --- | --- | --- | --- |
@@ -1597,7 +1586,7 @@ Charges nettes
 <!-- entete-page: 56 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2010 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p056-t143 pages=56 -->
-Produits régaliens nets
+- **Titre** : Produits régaliens nets
 
 | En millions € | 2010 |
 | --- | --- |
@@ -1617,7 +1606,7 @@ Produits régaliens nets
 <!-- /tableau -->
 
 <!-- tableau id=p056-t458 pages=56 -->
-Solde des opérations de l’exercice
+- **Titre** : Solde des opérations de l’exercice
 
 | En millions € | 2010 |
 | --- | --- |
@@ -1724,7 +1713,7 @@ Exposé des motifs : Conformément au III de l’article 37 de la loi organique 
 I. Le montant des autorisations d’engagement engagées sur le budget général au titre de l’année 2010 est arrêté par mission et programme aux sommes mentionnées dans le tableau ci-après. Les autorisations d’engagement ouvertes sont modifiées comme indiqué dans ce tableau.
 
 <!-- tableau id=p059-t265 pages=59 -->
-1
+- **Titre** : 1
 
 | Désignation des missions et des programmes | + | Autorisations d'engagement engagées (en euros) | Autorisations d'engagement engagées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires › (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées › (en euros) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1957,7 +1946,7 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 3
 
 <!-- tableau id=p064-t180 pages=64-68 -->
-4
+- **Titre** : 4
 
 | Désignation des missions et des programmes | + | Dépenses (en euros) | Dépenses (en euros) | Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés › (en euros) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -2307,7 +2296,7 @@ I. Le montant des autorisations d’engagement engagées sur les comptes spécia
 II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 2011 sont arrêtés, au 31 décembre 2010, par mission et programme aux sommes mentionnées dans les tableaux ci-après. Les crédits de paiement ouverts et les découverts autorisés sont modifiés comme indiqué dans ces tableaux.
 
 <!-- tableau id=p074-t131 pages=74 -->
-3
+- **Titre** : 3
 
 | Désignation des comptes spéciaux | Opérations de l'année › Dépenses (en euros) | Opérations de l'année › Recettes (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés (en euros) |
 | --- | --- | --- | --- | --- |
@@ -2461,7 +2450,7 @@ IV. Les soldes arrêtés au III sont reportés à la gestion 2011 à l’excepti
 <!-- entete-page: 78 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2010 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p078-t135 pages=78 -->
-Exposé des motifs : L’origine des ouvertures complémentaires est détaillée ci-dessous.
+- **Titre** : Exposé des motifs : L’origine des ouvertures complémentaires est détaillée ci-dessous.
 
 | N° des programmes ou comptes | Comptes spéciaux | Autorisations d’engagement complémentaires demandées | Crédits de paiement ou découverts complémentaires demandés | Explications |
 | --- | --- | --- | --- | --- |

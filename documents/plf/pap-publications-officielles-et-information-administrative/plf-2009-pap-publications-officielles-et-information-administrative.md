@@ -37,7 +37,6 @@ errata: []
 Version du 29/09/2008 à 16:05:33
 
 <!-- p. 3 -->
-<!-- pied-page: L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lexique sont disponibles sur le Forum de la performance : http://www.performance-publique.gouv.fr -->
 
 ## NOTE EXPLICATIVE
 
@@ -120,7 +119,7 @@ La mission « Publications officielles et information administrative » réunit 
 ### PRÉSENTATION DE L’ÉVOLUTION PLURIANNUELLE DES CRÉDITS POUR 2009-2011
 
 <!-- tableau id=p009-t163 pages=9 -->
-Les crédits du budget annexe évoluent de la manière suivante entre 2009 et 2011 :
+- **Titre** : Les crédits du budget annexe évoluent de la manière suivante entre 2009 et 2011 :
 
 |  | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- |
@@ -151,7 +150,7 @@ Les réformes engagées par les deux directions sont au cœur de cette programma
 Avertissement
 
 <!-- tableau id=p011-t271 pages=11 -->
-La répartition par programme, ferme pour le PLF, est indicative pour les 2ème et 3ème années. Les plafonds par mission sont fermes.
+- **Titre** : La répartition par programme, ferme pour le PLF, est indicative pour les 2ème et 3ème années. Les plafonds par mission sont fermes.
 
 | Mission / Programme |  | PLF 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- |
@@ -213,10 +212,8 @@ La répartition par programme, ferme pour le PLF, est indicative pour les 2ème 
 
 ## ÉVALUATION DES RECETTES
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p013-t186 pages=13 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Numéro des lignes et désignation des recettes | + | 2008 | 2009 | Différence entre 2008 et 2009 |
 | --- | --- | --- | --- | --- |
@@ -232,10 +229,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Totaux recettes de fonctionnement |  | 197 583 500 | 193 052 689 | -4 530 811 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p013-t400 pages=13 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Numéro des lignes et désignation des recettes | + | 2008 | 2009 | Différence entre 2008 et 2009 |
 | --- | --- | --- | --- | --- |
@@ -260,10 +255,8 @@ Totaux recettes nettes y.c. FDC et ADP 197 583 500 193 052 689 -4 530 811
 <!-- p. 14 -->
 <!-- entete-page: 14 Publications officielles et information administrative Mission ÉVALUATION DES RECETTES PLF 2009 -->
 
-### Recettes des Journaux officiels
-
 <!-- tableau id=p014-t135 pages=14 -->
-Recettes des Journaux officiels
+- **Titre** : Recettes des Journaux officiels
 
 | Intitulé | LFI 2007 | LFI 2008 | PLF 2009 |
 | --- | --- | --- | --- |
@@ -280,10 +273,8 @@ Recettes des Journaux officiels
 | TOTAL RECETTES - JO | 182 850 000 | 180 083 500 | 175 302 689 |
 <!-- /tableau -->
 
-### Recettes des annonces Direction des Journaux Officiels
-
 <!-- tableau id=p014-t320 pages=14 -->
-Recettes des annonces Direction des Journaux Officiels
+- **Titre** : Recettes des annonces Direction des Journaux Officiels
 
 |  | Recettes 2005 constatées | Recettes 2006 encaissées | LFI 2007 | LFI 2008 | PLF 2009 |
 | --- | --- | --- | --- | --- | --- |
@@ -328,10 +319,8 @@ Leur évaluation a été faite à droit constant, de manière sincère, mais vol
 | 180M€ | 175,3M€ | 175,9M€ | 176,8M€ |
 <!-- /tableau -->
 
-### Recettes de la Documentation française
-
 <!-- tableau id=p015-t581 pages=15 -->
-Recettes de la Documentation française
+- **Titre** : Recettes de la Documentation française
 
 | Intitulé | LFI 2008 | PLF 2009 |
 | --- | --- | --- |
@@ -368,10 +357,8 @@ Recettes de la Documentation française
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION ET PROGRAMME
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p017-t260 pages=17 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Section / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -380,10 +367,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Totaux hors résultat d’exploitation | 183 396 102 | 182 241 718 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p017-t390 pages=17 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Section / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -397,10 +382,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p018-t260 pages=18 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Numéro et intitulé du programme ou de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Autorisations d’engagement › FDC et ADP attendus en 2009 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 | Crédits de paiement › FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -418,10 +401,8 @@ SECTION DES OPÉRATIONS COURANTES
 <!-- p. 19 -->
 <!-- entete-page: PLF 2009 Publications officielles et information administrative RÉCAPITULATION DES CRÉDITS Mission 19 -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p019-t260 pages=19 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Numéro et intitulé du programme ou de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Autorisations d’engagement › FDC et ADP attendus en 2009 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 | Crédits de paiement › FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -440,10 +421,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### RÉCAPITULATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p020-t260 pages=20 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Autorisations d’engagement › FDC et ADP attendus en 2009 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 | Crédits de paiement › FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -461,10 +440,8 @@ SECTION DES OPÉRATIONS COURANTES
 <!-- p. 21 -->
 <!-- entete-page: PLF 2009 Publications officielles et information administrative RÉCAPITULATION DES CRÉDITS Mission 21 -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p021-t260 pages=21 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Nature de dépenses | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Autorisations d’engagement › FDC et ADP attendus en 2009 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 | Crédits de paiement › FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -541,10 +518,8 @@ Afin de prévenir les évolutions réglementaires en matière d’annonces, la D
 
 ### 2009 / PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p025-t254 pages=25 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -554,10 +529,8 @@ Afin de prévenir les évolutions réglementaires en matière d’annonces, la D
 | Totaux hors résultat d’exploitation et variation du fonds de roulement |  | 138 896 102 | 7 390 000 | 146 286 102 |  |
 <!-- /tableau -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p025-t423 pages=25 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -574,10 +547,8 @@ Afin de prévenir les évolutions réglementaires en matière d’annonces, la D
 
 ### ACTION n° 01 : Intégration et édition des données
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p026-t311 pages=26 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Intitulé du compte | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | PLF 2009 › Autorisations d’engagement | PLF 2009 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -592,10 +563,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Totaux hors résultat d’exploitation y.c. FDC et ADP | 57 476 894 | 57 129 635 | 54 477 801 | 54 477 801 | 57 934 922 | 58 702 754 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p026-t560 pages=26 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Intitulé du compte | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | PLF 2009 › Autorisations d’engagement | PLF 2009 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -610,10 +579,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### ACTION n° 02 : Diffusion des données
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p027-t310 pages=27 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Intitulé du compte | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | PLF 2009 › Autorisations d’engagement | PLF 2009 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -629,10 +596,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Totaux hors résultat d’exploitation y.c. FDC et ADP | 48 170 046 | 45 164 996 | 45 542 653 | 45 542 653 | 47 314 780 | 46 369 864 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p027-t588 pages=27 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Intitulé du compte | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | PLF 2009 › Autorisations d’engagement | PLF 2009 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -647,10 +612,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### ACTION n° 03 : Soutien technique, administratif et commercial
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p028-t310 pages=28 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Intitulé du compte | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | PLF 2009 › Autorisations d’engagement | PLF 2009 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -667,10 +630,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Totaux hors résultat d’exploitation y.c. FDC et ADP | 29 286 205 | 27 473 974 | 33 712 013 | 33 712 013 | 33 646 400 | 33 469 100 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p028-t601 pages=28 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Intitulé du compte | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | PLF 2009 › Autorisations d’engagement | PLF 2009 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -685,10 +646,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p029-t252 pages=29 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Nature de dépenses | Autorisations d’engagement › Consommées en 2007 | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Crédits de paiement › Consommés en 2007 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -705,10 +664,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Totaux hors résultat d’exploitation y.c. FDC et ADP | 134 933 145 | 133 732 467 | 138 896 102 | 129 768 605 | 133 732 467 | 138 541 718 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p029-t543 pages=29 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Nature de dépenses | Autorisations d’engagement › Consommées en 2007 | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Crédits de paiement › Consommés en 2007 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -723,10 +680,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p030-t236 pages=30 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -823,7 +778,7 @@ Cet objectif vise à mesurer la performance de la DJO en phase de production amo
 ### INDICATEUR 1.1 : Taux moyen de saisie à la source
 
 <!-- tableau id=p036-t348 pages=36 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2009 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -841,7 +796,7 @@ Précisions méthodologiques :
 ### INDICATEUR 1.2 : Pourcentage d’annonces traitées en moins de cinq jours
 
 <!-- tableau id=p036-t646 pages=36 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2011 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -856,7 +811,7 @@ L'objectif est de publier les annonces au BOAMP (Bulletin officiel des annonces 
 ### INDICATEUR 1.3 : Coût moyen de traitement de la page pondérée
 
 <!-- tableau id=p037-t279 pages=37 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -883,7 +838,7 @@ Il s'agit de mesurer la pertinence des supports choisis au travers de leur audie
 ### INDICATEUR 2.1 : Nombre de visiteurs uniques sur les sites divisé par le coût de gestion des sites
 
 <!-- tableau id=p038-t144 pages=38 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -904,7 +859,7 @@ Précisions méthodologiques : Pour le site LEGIFRANCE Au numérateur : nombre d
 ### INDICATEUR 2.2 : Satisfaction des visiteurs des sites
 
 <!-- tableau id=p038-t579 pages=38 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -916,7 +871,7 @@ Précisions méthodologiques Nature précise des données de base : enquête de 
 ### INDICATEUR 2.3 : Coût de diffusion
 
 <!-- tableau id=p038-t717 pages=38 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -933,7 +888,7 @@ Les indicateurs antérieurs qui ne permettaient pas une véritable analyse ont �
 ### INDICATEUR 3.1 : Ratio d’efficience bureautique
 
 <!-- tableau id=p039-t327 pages=39 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -956,7 +911,7 @@ Au numérateur : coût des achats de PC fixes et portables, imprimantes, serveur
 ### INDICATEUR 3.2 : Efficience de la gestion des ressources humaines
 
 <!-- tableau id=p040-t144 pages=40 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2012 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -970,10 +925,8 @@ Précisions méthodologiques : Effectifs gérants (en ETPT) consacrant la majeur
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p041-t221 pages=41 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -988,7 +941,7 @@ Précisions méthodologiques : Effectifs gérants (en ETPT) consacrant la majeur
 Avertissement
 
 <!-- tableau id=p041-t420 pages=41 -->
-Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
+- **Titre** : Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2007 | Emplois exprimés en ETPT › Plafond autorisé pour 2008 | Emplois exprimés en ETPT › Demandés pour 2009 | Emplois exprimés en ETPT › Variation 2009 / 2008 | Crédits › Demandés pour 2009 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -1007,7 +960,7 @@ Le plan de cessation anticipée d’activité des personnels (CAAPAT) de la dire
 <!-- entete-page: 42 Accès au droit, publications officielles et annonces légales Programme n° 621 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
 <!-- tableau id=p042-t155 pages=42 -->
-Le coût moyen par catégorie d’emploi indiqué ci-dessous intègre les rémunérations principales, les primes et les charges sociales.
+- **Titre** : Le coût moyen par catégorie d’emploi indiqué ci-dessous intègre les rémunérations principales, les primes et les charges sociales.
 
 | Catégorie | Coût moyen |
 | --- | --- |
@@ -1017,10 +970,8 @@ Le coût moyen par catégorie d’emploi indiqué ci-dessous intègre les rémun
 | C | 57 745 |
 <!-- /tableau -->
 
-### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p042-t271 pages=42 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -1046,10 +997,8 @@ L’écart entre les dépenses de personnel du programme dans les deux tableaux 
 
 - CFA, CATS, chômage : -0,26 M€.
 
-### CONTRIBUTIONS ET COTISATIONS EMPLOYEURS ; PRESTATIONS ET ACTION SOCIALES
-
 <!-- tableau id=p042-t686 pages=42 -->
-CONTRIBUTIONS ET COTISATIONS EMPLOYEURS ; PRESTATIONS ET ACTION SOCIALES
+- **Titre** : CONTRIBUTIONS ET COTISATIONS EMPLOYEURS ; PRESTATIONS ET ACTION SOCIALES
 
 | (en euros) | Réalisation 2007 | Prévision 2008 | Prévision 2009 |
 | --- | --- | --- | --- |
@@ -1065,10 +1014,8 @@ Le rappel des cotisations employeurs concernant les exercices 2006 et 2007 d’u
 <!-- p. 44 -->
 <!-- entete-page: 44 Accès au droit, publications officielles et annonces légales Programme n° 621 JUSTIFICATION AU PREMIER EURO PLF 2009 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p044-t173 pages=44 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -1084,7 +1031,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2011 sur engagements non couverts au 31/12/2009 | (10) | 3 545 000 |
 | Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** | (11) = (8) - (9) - (10) | 3 274 340 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. L’échelonnement des crédits de paiement associés aux autorisations d’engagement sur plusieurs exercices budgétaires touche désormais le titre 3 et le titre 5. 1°) Titre 3 2009 est la première année de mise en place des crédits avec des autorisations d’engagements différentes des crédits de paiements. Les marchés concernés ont pour objet le site Légifrance et également diverses locations de machines pour la production. 2 °) Titre 5 Comme en 2008, trois opérations d’investissements majeures pour la Direction des Journaux officiels sont concernées : La fiabilisation du courant : opération affectée en 2006 et devant se terminer en 2010
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. L’échelonnement des crédits de paiement associés aux autorisations d’engagement sur plusieurs exercices budgétaires touche désormais le titre 3 et le titre 5. 1°) Titre 3 2009 est la première année de mise en place des crédits avec des autorisations d’engagements différentes des crédits de paiements. Les marchés concernés ont pour objet le site Légifrance et également diverses locations de machines pour la production. 2 °) Titre 5 Comme en 2008, trois opérations d’investissements majeures pour la Direction des Journaux officiels sont concernées : La fiabilisation du courant : opération affectée en 2006 et devant se terminer en 2010
 <!-- /tableau -->
 
 <!-- p. 45 -->
@@ -1097,10 +1044,8 @@ Le regroupement de services et redistribution des surfaces : opération commenc�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Intégration et édition des données
-
 <!-- tableau id=p046-t207 pages=46 -->
-ACTION n° 01 : Intégration et édition des données
+- **Titre** : ACTION n° 01 : Intégration et édition des données
 
 |  | Dépenses de personnel | Hors dépenses de personnel | Total |
 | --- | --- | --- | --- |
@@ -1136,7 +1081,7 @@ Les dépenses d’investissement qui s’élèvent à 0,7 M€ en AE et 1,55 M�
 <!-- entete-page: PLF 2009 Accès au droit, publications officielles et annonces légales JUSTIFICATION AU PREMIER EURO Programme n° 621 47 -->
 
 <!-- tableau id=p047-t188 pages=47 -->
-A ces deux projets stratégiques s’ajoute un troisième : le projet SOLON prévu à hauteur de 400 000 € en AE et 200 000 € en CP. ACTION n° 02 : Diffusion des données
+- **Titre** : A ces deux projets stratégiques s’ajoute un troisième : le projet SOLON prévu à hauteur de 400 000 € en AE et 200 000 € en CP. ACTION n° 02 : Diffusion des données
 
 |  | Dépenses de personnel | Hors dépenses de personnel | Total |
 | --- | --- | --- | --- |
@@ -1310,10 +1255,8 @@ La Direction de la Documentation française (DDF) confirme sa position de réfé
 
 ### 2009 / PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
-### 2009 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p053-t254 pages=53 -->
-2009 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2009 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -1323,10 +1266,8 @@ La Direction de la Documentation française (DDF) confirme sa position de réfé
 | Totaux hors résultat d’exploitation et variation du fonds de roulement |  | 44 500 000 | 500 000 | 45 000 000 |  |
 <!-- /tableau -->
 
-### 2009 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p053-t415 pages=53 -->
-2009 / CRÉDITS DE PAIEMENT
+- **Titre** : 2009 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | + | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
@@ -1343,10 +1284,8 @@ La Direction de la Documentation française (DDF) confirme sa position de réfé
 
 ### ACTION n° 01 : Edition, diffusion, documentation
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p054-t311 pages=54 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Intitulé du compte | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | PLF 2009 › Autorisations d’engagement | PLF 2009 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1362,10 +1301,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Totaux hors résultat d’exploitation y.c. FDC et ADP | 31 287 391 | 25 433 103 | 30 715 147 | 30 215 147 | 30 483 000 | 29 683 000 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p054-t589 pages=54 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Intitulé du compte | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | PLF 2009 › Autorisations d’engagement | PLF 2009 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1380,10 +1317,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### ACTION n° 02 : Renseignement administratif
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p055-t310 pages=55 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Intitulé du compte | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | PLF 2009 › Autorisations d’engagement | PLF 2009 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1401,10 +1336,8 @@ SECTION DES OPÉRATIONS COURANTES
 
 ### ACTION n° 03 : Soutien
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p056-t310 pages=56 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Intitulé du compte | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | PLF 2009 › Autorisations d’engagement | PLF 2009 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1417,10 +1350,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Totaux hors résultat d’exploitation y.c. FDC et ADP | 4 025 450 | 4 025 450 | 6 437 099 | 6 337 099 | 4 806 000 | 4 806 000 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p056-t535 pages=56 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Intitulé du compte | Exécution 2007 › Autorisations d’engagement | Exécution 2007 › Crédits de paiement | LFI 2008 › Autorisations d’engagement | LFI 2008 › Crédits de paiement | PLF 2009 › Autorisations d’engagement | PLF 2009 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1435,10 +1366,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p057-t252 pages=57 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Nature de dépenses | Autorisations d’engagement › Consommées en 2007 | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Crédits de paiement › Consommés en 2007 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1454,10 +1383,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Totaux hors résultat d’exploitation y.c. FDC et ADP | 45 172 804 | 48 842 089 | 44 500 000 | 36 271 853 | 47 982 089 | 43 700 000 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p057-t530 pages=57 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Nature de dépenses | Autorisations d’engagement › Consommées en 2007 | Autorisations d’engagement › Ouvertes en LFI pour 2008 | Autorisations d’engagement › Demandées pour 2009 | Crédits de paiement › Consommés en 2007 | Crédits de paiement › Ouverts en LFI pour 2008 | Crédits de paiement › Demandés pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1472,10 +1399,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
-### PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
-
 <!-- tableau id=p058-t236 pages=58 -->
-PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
+- **Titre** : PRÉSENTATION PAR ACTION DES CRÉDITS DEMANDÉS
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- |
@@ -1552,7 +1477,7 @@ La Direction de la Documentation française est l’opérateur du portail intern
 ### INDICATEUR 1.1 : Coût unitaire du renseignement administratif
 
 <!-- tableau id=p062-t621 pages=62 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1576,7 +1501,7 @@ Deux indicateurs sont associés à l’objectif : d’une part le pourcentage de
 ### INDICATEUR 2.1 : Satisfaction des visiteurs du portail "service-public.fr"
 
 <!-- tableau id=p063-t454 pages=63 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1597,7 +1522,7 @@ Commentaire sur l’indicateur : L’indicateur de qualité du portail « servic
 ### INDICATEUR 2.2 : Indicateur de qualité de service du renseignement administratif par téléphone
 
 <!-- tableau id=p064-t144 pages=64 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1611,7 +1536,7 @@ L’indicateur porte sur le nombre total d’exemplaires d’ouvrages et de pér
 ### INDICATEUR 3.1 : Attractivité commerciale des publications éditées par la Documentation française
 
 <!-- tableau id=p064-t487 pages=64 -->
-(du point de vue de l’usager)
+- **Titre** : (du point de vue de l’usager)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1648,7 +1573,7 @@ Ce nouvel objectif, mis en place à la suite du changement de cadre budgétaire,
 ### INDICATEUR 4.1 : Efficience de la gestion des ressources humaines
 
 <!-- tableau id=p065-t459 pages=65 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2006 Réalisation | 2007 Réalisation | 2008 Prévision PAP 2008 | 2008 Prévision actualisée | 2009 Prévision | 2010 Cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1663,10 +1588,8 @@ Précisions méthodologiques : Numérateur : nombre des gestionnaires RH à la d
 
 ## JUSTIFICATION AU PREMIER EURO
 
-### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
-
 <!-- tableau id=p066-t221 pages=66 -->
-ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
+- **Titre** : ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
 | Numéro et intitulé de l’action | + | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1681,7 +1604,7 @@ Précisions méthodologiques : Numérateur : nombre des gestionnaires RH à la d
 Avertissement
 
 <!-- tableau id=p066-t412 pages=66 -->
-Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
+- **Titre** : Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
 | Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2007 | Emplois exprimés en ETPT › Plafond autorisé pour 2008 | Emplois exprimés en ETPT › Demandés pour 2009 | Emplois exprimés en ETPT › Variation 2009 / 2008 | Crédits › Demandés pour 2009 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
@@ -1703,7 +1626,7 @@ En 2009 le plafond d’emplois pour le programme « Edition et information admin
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 622 Édition publique et information administrative 67 -->
 
 <!-- tableau id=p067-t144 pages=67 -->
-Le coût moyen global (y compris charges sociales) est réparti comme suit par catégorie d’emplois :
+- **Titre** : Le coût moyen global (y compris charges sociales) est réparti comme suit par catégorie d’emplois :
 
 | Catégories d’emplois | Coût moyen |
 | --- | --- |
@@ -1736,10 +1659,8 @@ Le PLF 2009 a été construit avec l’hypothèse d’une valeur du point foncti
 | TOTAL | 15 692 000 € | 2 393 800 € | 3 194 200 € | 21 280 000 € |
 <!-- /tableau -->
 
-### EFFECTIFS ET ACTIVITÉS DES SERVICES
-
 <!-- tableau id=p067-t708 pages=67 -->
-EFFECTIFS ET ACTIVITÉS DES SERVICES
+- **Titre** : EFFECTIFS ET ACTIVITÉS DES SERVICES
 
 | Numéro et intitulé de l’action / sous-action | + | ETPT |
 | --- | --- | --- |
@@ -1759,10 +1680,8 @@ Le montant de la contribution employeur au CAS Pensions est de 4,04 M€ au titr
 <!-- p. 69 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 622 Édition publique et information administrative 69 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p069-t173 pages=69 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
 |  |  |  |
 | --- | --- | --- |
@@ -1778,7 +1697,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 | Estimation des CP 2011 sur engagements non couverts au 31/12/2009 | (10) | 4 200 000 |
 | Estimation du montant maximal de CP nécessaires après 2011 pour couvrir les engagements non couverts au 31/12/2009 ** | (11) = (8) - (9) - (10) | 3 400 000 |
 
-* Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Par arrêté en date du 28 mars 2008, paru au Journal Officiel du 30 mars 2008, les reports de crédits du programme 622 s’élèvent à 1 461 056 euros en AE et à 811 500 euros en CP. Les engagements à couvrir en CP correspondent aux restes à payer sur actes juridiques engagés.
+- **Note** : * Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2009 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2008. ** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Par arrêté en date du 28 mars 2008, paru au Journal Officiel du 30 mars 2008, les reports de crédits du programme 622 s’élèvent à 1 461 056 euros en AE et à 811 500 euros en CP. Les engagements à couvrir en CP correspondent aux restes à payer sur actes juridiques engagés.
 <!-- /tableau -->
 
 <!-- p. 70 -->
@@ -1786,10 +1705,8 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION n° 01 : Edition, diffusion, documentation
-
 <!-- tableau id=p070-t207 pages=70 -->
-ACTION n° 01 : Edition, diffusion, documentation
+- **Titre** : ACTION n° 01 : Edition, diffusion, documentation
 
 |  | Dépenses de personnel | Hors dépenses de personnel | Total |
 | --- | --- | --- | --- |
@@ -1799,10 +1716,8 @@ ACTION n° 01 : Edition, diffusion, documentation
 
 ### EFFECTIFS
 
-### VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p070-t344 pages=70 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 | Catégorie d’emplois | Demande pour 2009 |
 | --- | --- |
@@ -1827,10 +1742,8 @@ Les autres charges de gestion courante pour 2009 (droits d’auteurs, concession
 <!-- p. 71 -->
 <!-- entete-page: PLF 2009 JUSTIFICATION AU PREMIER EURO Programme n° 622 Édition publique et information administrative 71 -->
 
-### ACTION n° 02 : Renseignement administratif
-
 <!-- tableau id=p071-t150 pages=71 -->
-ACTION n° 02 : Renseignement administratif
+- **Titre** : ACTION n° 02 : Renseignement administratif
 
 |  | Dépenses de personnel | Hors dépenses de personnel | Total |
 | --- | --- | --- | --- |
@@ -1840,10 +1753,8 @@ ACTION n° 02 : Renseignement administratif
 
 ### EFFECTIFS
 
-### VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p071-t288 pages=71 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 | Catégorie d’emplois | Demande pour 2009 (ETPT) |
 | --- | --- |
@@ -1872,10 +1783,8 @@ Les achats et les services extérieurs de l’action 2 pour 2009, d’un montant
 
 ### EFFECTIFS
 
-### VENTILATION DES EFFECTIFS
-
 <!-- tableau id=p072-t178 pages=72 -->
-VENTILATION DES EFFECTIFS
+- **Titre** : VENTILATION DES EFFECTIFS
 
 | Catégorie d’emplois | Demande pour 2009 (ETPT) |
 | --- | --- |

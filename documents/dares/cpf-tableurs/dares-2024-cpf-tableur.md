@@ -95,7 +95,7 @@ Lecture : les entrées en formation CPF augmentent de 4 % entre 2023 et 2024, po
 Champ : France ; entrées en formation CPF.
 
 <!-- tableau id=p002-t025 feuille="Graphique 1" plage=A25:J26 -->
-Source : SI-CPF, extraction mars 2025, traitement Dares.
+- **Titre** : Source : SI-CPF, extraction mars 2025, traitement Dares.
 
 |  | 2020 | 2021 | 2022 | 2023 | 2024 | Evolution 2020-2021 | Evolution 2021-2022 | Evolution 2022-2023 | Evolution 2023-2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -105,7 +105,7 @@ Source : SI-CPF, extraction mars 2025, traitement Dares.
 # Tableau A en ligne
 
 <!-- tableau id=p003-t002 feuille="Tableau A en ligne" plage=A2:K20 -->
-Tableau A en ligne : nombre de dossiers de formation validés et nombre d'entrées en formation en 2023 et 2024
+- **Titre** : Tableau A en ligne : nombre de dossiers de formation validés et nombre d'entrées en formation en 2023 et 2024
 
 |  | Dossiers validés › 2023 | Dossiers validés › 2024 | Dossiers validés › 2024 hors permis moto | Dossiers validés › Evolution 2023-2024 (en %) | Dossiers validés › Evolution 2023-2024 hors permis moto (en %) | Entrées en formation › 2023 | Entrées en formation › 2024 | Entrées en formation › 2024 hors permis moto | Entrées en formation › Evolution 2023-2024 (en %) | Entrées en formation › Evolution 2023-2024 hors permis moto (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -139,7 +139,7 @@ Source : SI-CPF, extraction mars 2025, traitement Dares.
 # Tableau B en ligne
 
 <!-- tableau id=p004-t002 feuille="Tableau B en ligne" plage=A2:K17 -->
-Tableau B en ligne : Répartition des dossiers validés et des entrées au permis moto via le CPF mois par mois en 2024
+- **Titre** : Tableau B en ligne : Répartition des dossiers validés et des entrées au permis moto via le CPF mois par mois en 2024
 
 |  | Dossiers CPF validés en 2024 › Ensemble des dossiers validés | Dossiers CPF validés en 2024 › dont dossiers permis moto validés | Dossiers CPF validés en 2024 › Répartition mensuelle des validations des dossiers au permis moto moto (en %) | Dossiers CPF validés en 2024 › Part des permis moto parmi les dossiers validés (en %) | Entrées en formation CPF 2024 › Ensemble des entrées en formation | Entrées en formation CPF 2024 › dont entrées permis moto | Entrées en formation CPF 2024 › Répartition mensuelle des entrées en formations au permis moto (en %) | Entrées en formation CPF 2024 › Part des permis moto parmi les entrées en formations (en %) |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -157,9 +157,9 @@ Tableau B en ligne : Répartition des dossiers validés et des entrées au permi
 | Novembre | 89 594 | 935 | 1 | 1 | 98 462 | 1 481 | 1 | 2 |  |
 | Décembre | 79 654 | 817 | 1 | 1 | 81 070 | 1 195 | 1 | 1 |  |
 | Total | 1 379 992 | 132 725 | 100 | 10 | 1 387 482 | 131 916 | 100 | 10 |  |
-<!-- /tableau -->
 
-Lecture : 211 700 dossiers CPF sont validés en avril 2024. Parmi eux, 46 600 sont des dossiers au permis moto, soit 22 % des dossiers validés ce mois-ci.
+- **Lecture** : 211 700 dossiers CPF sont validés en avril 2024. Parmi eux, 46 600 sont des dossiers au permis moto, soit 22 % des dossiers validés ce mois-ci.
+<!-- /tableau -->
 
 35 % des dossiers au permis moto validés en 2024 le sont en avril.
 
@@ -178,7 +178,7 @@ Lecture : 170 700 formations CPF commencent en avril 2024, dont 26 200 au ti
 Champ : France ; entrées en formation CPF.
 
 <!-- tableau id=p005-t027 feuille="Graphique 2" plage=A27:G40 -->
-Source : SI-CPF, extraction mars 2025, traitement Dares.
+- **Titre** : Source : SI-CPF, extraction mars 2025, traitement Dares.
 
 |  | Entrées CPF 2023 | Entrées CPF 2024 | Entrées CPF 2024 hors permis moto | Entrées CPF Permis moto 2024 | Ecart 2023-2024 | Ecart 2023-2024 sans le permis moto |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -206,7 +206,7 @@ Lecture : 165 100 dossiers de formation CPF (hors permis moto) sont validés en
 Champ : France ; dossiers de formation CPF validés par le titulaire et entrées en formation CPF, hors permis moto.
 
 <!-- tableau id=p006-t025 feuille="Graphique 3" plage=A25:G39 -->
-Source : SI-CPF, extraction mars 2025, traitement Dares.
+- **Titre** : Source : SI-CPF, extraction mars 2025, traitement Dares.
 
 |  | Dossiers validés (hors Permis moto) › Dossiers CPF validés 2023 | Dossiers validés (hors Permis moto) › Dossiers CPF validés 2024 | Dossiers validés (hors Permis moto) › Evolution 2023-2024 (en %) | Entrées en formation (hors permis moto) › Entrées CPF 2023 | Entrées en formation (hors permis moto) › Entrées CPF 2024 | Entrées en formation (hors permis moto) › Evolution 2023-2024 (en %) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -236,7 +236,7 @@ Le nombre d'entrées en formation CPF émanant de personnes inscrites à France 
 Champ : France ; dossiers de formation CPF validés par le titulaire et entrées en formation CPF, hors permis moto.
 
 <!-- tableau id=p007-t025 feuille="Graphique A en ligne " plage=A25:Y41 -->
-Source : SI-CPF, extraction mars 2025, traitement Dares.
+- **Titre** : Source : SI-CPF, extraction mars 2025, traitement Dares.
 
 | Hors permis moto | Dossiers validés en 2023 › Inscrits à FT | Dossiers validés en 2023 › Non-inscrits à FT | Dossiers validés en 2023 › Ensemble | Dossiers validés en 2024 › Inscrits à FT | Dossiers validés en 2024 › Non-inscrits à FT | Dossiers validés en 2024 › Ensemble | Entrées en formation en 2023 › Inscrits à FT | Entrées en formation en 2023 › Non-inscrits à FT | Entrées en formation en 2023 › Ensemble | Entrées en formation en 2024 › Inscrits à FT | Entrées en formation en 2024 › Non-inscrits à FT | Entrées en formation en 2024 › Ensemble | Evolution mois par mois des dossiers validés en 2024 (en %) › Inscrits à FT | Evolution mois par mois des dossiers validés en 2024 (en %) › Non-inscrits à FT | Evolution mois par mois des dossiers validés en 2024 (en %) › Ensemble | Evolution mois par mois des entrées en formation en 2024 › Inscrits à FT | Evolution mois par mois des entrées en formation en 2024 › Non-inscrits à FT | Evolution mois par mois des entrées en formation en 2024 › Ensemble | Evolution validations 2023-2024 (en %) › Inscrits à FT | Evolution validations 2023-2024 (en %) › Non-inscrits à FT | Evolution validations 2023-2024 (en %) › Ensemble | Evolution entrées 2023-2024 (en %) › Inscrits à FT | Evolution entrées 2023-2024 (en %) › Non-inscrits à FT | Evolution entrées 2023-2024 (en %) › Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -270,7 +270,7 @@ Source : SI-CPF, extraction mars 2025, traitement Dares.
 # Tableau 1
 
 <!-- tableau id=p008-t002 feuille="Tableau 1" plage=A2:H25 -->
-Tableau 1 : Les 10 premiers domaines en termes d’entrées en formation CPF en 2024 (en %)
+- **Titre** : Tableau 1 : Les 10 premiers domaines en termes d’entrées en formation CPF en 2024 (en %)
 
 |  | Répartition › 2023 | Répartition › 2024 | Evolutions 2023-2024 › Validation avant le 02/05 | Evolutions 2023-2024 › Validation à partir du 02/05 | Evolutions 2023-2024 › Ensemble de l'année | Nombre d'entrées en 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -311,7 +311,7 @@ Source : SI-CPF, extraction mars 2025 ; traitement Dares.
 # Tableau C en ligne
 
 <!-- tableau id=p009-t002 feuille="Tableau C en ligne" plage=A2:S26 -->
-Tableau C en ligne : Répartition des 10 premiers domaines en termes d’entrées en formation CPF en 2024 selon l'inscription à France Travail (en %)
+- **Titre** : Tableau C en ligne : Répartition des 10 premiers domaines en termes d’entrées en formation CPF en 2024 selon l'inscription à France Travail (en %)
 
 |  | Entrées en formation 2023 › Inscrits à France Travail › Validation avant 02/05/2023 | Entrées en formation 2023 › Inscrits à France Travail › Validation à partir du 02/05/2023 | Entrées en formation 2023 › Inscrits à France Travail › Ensemble de l'année | Entrées en formation 2023 › Non-inscrits à France Travail › Validation avant 02/05/2023 | Entrées en formation 2023 › Non-inscrits à France Travail › Validation à partir du 02/05/2023 | Entrées en formation 2023 › Non-inscrits à France Travail › Ensemble de l'année | Entrées en formation 2024 › Inscrits à France Travail › Validation avant 02/05/2024 | Entrées en formation 2024 › Inscrits à France Travail › Validation à partir du 02/05/2024 | Entrées en formation 2024 › Inscrits à France Travail › Ensemble de l'année | Entrées en formation 2024 › Non-inscrits à France Travail › Validation avant 02/05/2024 | Entrées en formation 2024 › Non-inscrits à France Travail › Validation à partir du 02/05/2024 | Entrées en formation 2024 › Non-inscrits à France Travail › Ensemble de l'année | Evolutions 2023 - 2024 (en %) › Inscrits à France Travail › Validation avant 02/05 | Evolutions 2023 - 2024 (en %) › Inscrits à France Travail › Validation après 02/05 | Evolutions 2023 - 2024 (en %) › Inscrits à France Travail › Ensemble de l'année | Evolutions 2023 - 2024 (en %) › Non-inscrits à France Travail › Validation avant 02/05 | Evolutions 2023 - 2024 (en %) › Non-inscrits à France Travail › Validation après 02/05 | Evolutions 2023 - 2024 (en %) › Non-inscrits à France Travail › Ensemble de l'année |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -337,20 +337,17 @@ Tableau C en ligne : Répartition des 10 premiers domaines en termes d’entrée
 | Dont TP concepteur designer UI | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | -52 | -77 | -67 | -72 | -94 | -86 |
 | Autres | 20 | 18 | 19 | 18 | 15 | 16 | 16 | 19 | 18 | 13 | 15 | 14 | 9 | 5 | 7 | 5 | -27 | -13 |
 | Total | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 100 | 32 | 1 | 14 | 40 | -28 | 0 |
+
+- **Note** : données 2020, 2021, 2022 et 2023 révisées depuis la dernière publication « Le Compte personnel de formation en 2023 », Dares. Les domaines « Développement des capacités d’orientation, d’insertion ou de réinsertion sociales et professionnelles », « Langues vivantes, civilisations étrangères et régionales », « Secrétariat, bureautique », « Informatique, traitement de l’information, réseaux de transmission » et « Enseignement, formation » sont retraités pour disposer de catégories homogènes dans le temps.
+- **Lecture** : 47 % des formations émanant de personnes non-inscrites à France Travail validées avant le 2 mai 2024 (date d'entrée en vigueur de la PFO) et commencées cette même année sont des formations en transport. Leur nombre augmente de 131 % par rapport à la même période en 2023.
+- **Champ** : France ; entrées en formation CPF.
+- **Source** : SI-CPF, extraction mars 2025 ; traitement Dares.
 <!-- /tableau -->
-
-Note : données 2020, 2021, 2022 et 2023 révisées depuis la dernière publication « Le Compte personnel de formation en 2023 », Dares. Les domaines « Développement des capacités d’orientation, d’insertion ou de réinsertion sociales et professionnelles », « Langues vivantes, civilisations étrangères et régionales », « Secrétariat, bureautique », « Informatique, traitement de l’information, réseaux de transmission »   et « Enseignement, formation » sont retraités pour disposer de catégories homogènes dans le temps.
-
-Lecture : 47 % des formations émanant de personnes non-inscrites à France Travail validées avant le 2 mai 2024 (date d'entrée en vigueur de la PFO) et commencées cette même année sont des formations en transport. Leur nombre augmente de 131 % par rapport à la même période en 2023.
-
-Champ : France ; entrées en formation CPF.
-
-Source : SI-CPF, extraction mars 2025 ; traitement Dares.
 
 # Tableaux D1 et D2 en ligne
 
 <!-- tableau id=p010-t002 feuille="Tableaux D1 et D2 en ligne" plage=A2:I8 -->
-Tableau D1 en ligne : Personnes entrées en formation CPF, par année
+- **Titre** : Tableau D1 en ligne : Personnes entrées en formation CPF, par année
 
 | Personnes ayant suivi… | 2021 | 2022 | 2023 | 2024 | 2021 (en %) | 2022 (en %) | 2023 (en %) | 2024 (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -360,16 +357,14 @@ Tableau D1 en ligne : Personnes entrées en formation CPF, par année
 | 4 formations ou plus | 8 221 | 7 295 | 5 901 | 3 925 | 0 | 0 | 1 | 0 |
 | Total 2 formations ou plus | 226 799 | 187 535 | 140 565 | 130 101 | 13 | 12 | 12 | 11 |
 | Total des personnes formées | 1 703 583 | 1 617 821 | 1 157 039 | 1 232 148 | 100 | 100 | 100 | 100 |
+
+- **Lecture** : 1 232 100 individus mobilisent leur CPF en 2024. 110 200 (9 %) commencent deux formations CPF en 2024.
+- **Champ** : France ; entrants en formation CPF.
+- **Source** : SI-CPF, extraction mars 2025, traitement Dares.
 <!-- /tableau -->
 
-Lecture : 1 232 100 individus mobilisent leur CPF en 2024. 110 200 (9 %) commencent deux formations CPF en 2024.
-
-Champ : France ; entrants en formation CPF.
-
-Source : SI-CPF, extraction mars 2025, traitement Dares.
-
 <!-- tableau id=p010-t014 feuille="Tableaux D1 et D2 en ligne" plage=A14:C20 -->
-Tableau D2 en ligne : Nombre d'utilisateurs du CPF en 2024 ayant déjà mobilisé le CPF en 2020, 2021, 2022 ou 2023
+- **Titre** : Tableau D2 en ligne : Nombre d'utilisateurs du CPF en 2024 ayant déjà mobilisé le CPF en 2020, 2021, 2022 ou 2023
 
 |  | Effectif | Part |
 | --- | --- | --- |
@@ -379,15 +374,12 @@ Tableau D2 en ligne : Nombre d'utilisateurs du CPF en 2024 ayant déjà mobilis�
 | Au moins une formation en 2022 | 117 184 | 10 |
 | Au moins une formation en 2021 | 124 497 | 10 |
 | Au moins une formation en 2020 | 66 077 | 5 |
+
+- **Note** : une même personne peut avoir utilisé son CPF sur plusieurs années différentes.
+- **Lecture** : parmi les 1 232 150 individus mobilisant leur CPF en 2024, 129 931 (11 %) avaient déjà utilisé leur CPF pour réaliser une ou plusieurs formations en 2023.
+- **Champ** : France ; entrants en formation CPF.
+- **Source** : SI-CPF, extraction mars 2025, traitement Dares.
 <!-- /tableau -->
-
-Note : une même personne peut avoir utilisé son CPF sur plusieurs années différentes.
-
-Lecture : parmi les 1 232 150 individus mobilisant leur CPF en 2024, 129 931 (11 %) avaient déjà utilisé leur CPF pour réaliser une ou plusieurs formations en 2023.
-
-Champ : France ; entrants en formation CPF.
-
-Source : SI-CPF, extraction mars 2025, traitement Dares.
 
 # Graphique B en ligne
 
@@ -398,7 +390,7 @@ Lecture : En 2024, 46 % des entrants en formation CPF sont des femmes. Les femm
 Champ : France ; entrants en formation CPF ; population active hors Mayotte.
 
 <!-- tableau id=p011-t023 feuille="Graphique B en ligne" plage=A23:F31 -->
-Source : SI-CPF, extraction mars 2025 ; Enquête emploi 2022-2024 ; traitement Dares.
+- **Titre** : Source : SI-CPF, extraction mars 2025 ; Enquête emploi 2022-2024 ; traitement Dares.
 
 |  |  |  | Femmes | Hommes | Total |
 | --- | --- | --- | --- | --- | --- |
@@ -437,7 +429,7 @@ Source : SI-CPF, extraction mars 2025 ; Enquête emploi 2022-2024 ; traitemen
 # Tableau E en ligne
 
 <!-- tableau id=p012-t002 feuille="Tableau E en ligne" plage=A2:U21 -->
-Tableau E en ligne : Répartition des domaines de formation selon le sexe, la classe d'âge, le niveau d'études et le lieu de résidence du bénéficiaire en 2024 (en %)
+- **Titre** : Tableau E en ligne : Répartition des domaines de formation selon le sexe, la classe d'âge, le niveau d'études et le lieu de résidence du bénéficiaire en 2024 (en %)
 
 |  | Sexe › Femmes | Sexe › Hommes | Classe d'âge › 1.Moins de 30 ans | Classe d'âge › 2.30-39 ans | Classe d'âge › 3.40-49 ans | Classe d'âge › 4.50-59 ans | Classe d'âge › 5.60 ans ou plus | Niveau d'études › Sans niveau spécifique + préqualification | Niveau d'études › Niveau 3 (CAP, BEP...) | Niveau d'études › Niveau 4 (BP, BT, baccalauréat professionnel ou technologique) | Niveau d'études › Niveau 5 (BTS, DUT, DEUG) | Niveau d'études › Niveau 6 (licence ou maîtrise universitaire) | Niveau d'études › Niveau 7 et 8 (diplôme supérieur ou égal à bac +5) | Niveau d'études › Non renseigné | Lieu de résidence › Île-de-France | Lieu de résidence › Autres régions métropolitaines | Lieu de résidence › DOM-TOM | Statut › Inscrits à France Travail | Statut › Non inscrits à France Travail | Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -459,18 +451,16 @@ Tableau E en ligne : Répartition des domaines de formation selon le sexe, la cl
 | Spécialités plurivalentes de la communication | 60 | 40 | 20 | 33 | 24 | 16 | 8 | 6 | 13 | 22 | 20 | 17 | 21 | 1 | 23 | 76 | 2 | 40 | 60 | 100 |
 | Autres | 54 | 46 | 21 | 33 | 24 | 15 | 7 | 8 | 16 | 22 | 18 | 16 | 19 | 1 | 23 | 74 | 2 | 41 | 59 | 100 |
 | Ensemble des formations | 46 | 54 | 29 | 31 | 22 | 14 | 5 | 14 | 21 | 23 | 14 | 12 | 15 | 1 | 28 | 70 | 2 | 36 | 64 | 100 |
+
+- **Lecture** : 33 % des formations CPF du domaine des transports, manutention et magasinage commençant en 2024 sont réalisées par des femmes. 46 % de l'ensemble des formations débutées en 2024 ont été réalisées par des femmes.
+- **Champ** : France ; entrées en formation CPF.
+- **Source** : SI-CPF, extraction mars 2025 ; traitement Dares.
 <!-- /tableau -->
-
-Lecture : 33 % des formations CPF du domaine des transports, manutention et magasinage commençant en 2024 sont réalisées par des femmes. 46 % de l'ensemble des formations débutées en 2024 ont été réalisées par des femmes.
-
-Champ : France ; entrées en formation CPF.
-
-Source : SI-CPF, extraction mars 2025 ; traitement Dares.
 
 # Tableau F en ligne
 
 <!-- tableau id=p013-t005 feuille="Tableau F en ligne" plage=A2:H27 -->
-Tableau 2 : Caractéristiques socio-démographiques des entrants en formation CPF en 2022, 2023 et 2024 (avec et sans permis moto) (en %)
+- **Titre** : Tableau 2 : Caractéristiques socio-démographiques des entrants en formation CPF en 2022, 2023 et 2024 (avec et sans permis moto) (en %)
 
 |  | Répartition des entrants › 2022 | Répartition des entrants › 2023 | Répartition des entrants › 2024 | Répartition des entrants › 2024 hors permis moto | Evolution du nombre d'entrants en formation › 2022-2023 | Evolution du nombre d'entrants en formation › 2023-2024 | Evolution du nombre d'entrants en formation › 2023-2024 hors permis moto |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -498,13 +488,11 @@ Tableau 2 : Caractéristiques socio-démographiques des entrants en formation CP
 | › Inscrits | 31 | 33 | 35 | 37 | -25 | 15 | 9 |
 | › Non-inscrits | 69 | 67 | 65 | 63 | -30 | 2 | -10 |
 | Total | 100 | 100 | 100 | 100 | -28 | 6 | -4 |
+
+- **Lecture** : 29 % des individus mobilisant leur CPF en 2024 ont moins de 30 ans. Le nombre d'utilisateurs du CPF de moins de 30 ans augmente de 19 % entre 2023 et 2024.
+- **Champ** : France ; entrants en formation CPF.
+- **Source** : SI-CPF, extraction mars 2025, traitement Dares.
 <!-- /tableau -->
-
-Lecture : 29 % des individus mobilisant leur CPF en 2024 ont moins de 30 ans. Le nombre d'utilisateurs du CPF de moins de 30 ans augmente de 19 % entre 2023 et 2024.
-
-Champ : France ; entrants en formation CPF.
-
-Source : SI-CPF, extraction mars 2025, traitement Dares.
 
 # Graphique C en ligne
 
@@ -515,7 +503,7 @@ Lecture : En 2024, 29 % des entrants en formation CPF ont moins de 30 ans. Les 
 Champ : France ; entrants en formation CPF ; population active hors Mayotte.
 
 <!-- tableau id=p014-t027 feuille="Graphique C en ligne" plage=A27:I33 -->
-Source : SI-CPF, extraction mars 2025 ; Enquête emploi 2022-2024 ; traitement Dares.
+- **Titre** : Source : SI-CPF, extraction mars 2025 ; Enquête emploi 2022-2024 ; traitement Dares.
 
 |  |  |  | Moins de 30 ans | 30-39 ans | 40-49 ans | 50-59 ans | 60 ans ou plus | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -556,7 +544,7 @@ Lecture : En 2024, 15 % des entrants en formation CPF ont un niveau d'études s
 Champ : France ; entrants en formation CPF ; population active hors Mayotte.
 
 <!-- tableau id=p015-t026 feuille="Graphique D en ligne" plage=A26:M32 -->
-Source : SI-CPF, extraction mars 2025 ; Enquête emploi 2022-2024 ; traitement Dares.
+- **Titre** : Source : SI-CPF, extraction mars 2025 ; Enquête emploi 2022-2024 ; traitement Dares.
 
 |  |  |  | Inférieur au baccalauréat | dont sans niveau spécifique + préqualification | dont niveau 3 (CAP, BEP...) | Supérieur ou égal au baccalauréat | dont niveau 4 (BP, BT, baccalauréat professionnel ou technologique) | dont niveau 5 (BTS, DUT, DEUG) | dont niveau 6 (licence ou maîtrise universitaire) | dont niveau 7 et 8 (diplôme supérieur ou égal à bac +5) | Non renseigné | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -591,7 +579,7 @@ Source : SI-CPF, extraction mars 2025 ; Enquête emploi 2022-2024 ; traitemen
 # Tableau EN A
 
 <!-- tableau id=p016-t002 feuille="Tableau EN A" plage=A2:J5 -->
-Tableau EN A : part de dossiers soumis à la PFO en 2024, selon la situation au moment de l'entrée en formation
+- **Titre** : Tableau EN A : part de dossiers soumis à la PFO en 2024, selon la situation au moment de l'entrée en formation
 
 |  | 2024 › Avant 02/05 › Inscrits à FT | 2024 › Avant 02/05 › Non Inscrits à FT | 2024 › Avant 02/05 › Ensemble | 2024 › A partir du 02/05 › Inscrits à FT | 2024 › A partir du 02/05 › Non Inscrits à FT | 2024 › A partir du 02/05 › Ensemble | 2024 › Ensemble de l'année › Inscrits à FT | 2024 › Ensemble de l'année › Non Inscrits à FT | 2024 › Ensemble de l'année › Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

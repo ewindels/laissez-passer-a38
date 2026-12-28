@@ -30,7 +30,6 @@ errata: []
 ## Mai 2022
 
 <!-- p. 3 -->
-<!-- pied-page: Certification des comptes de l’État exercice 2021 – mai 2022 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Sommaire
 
@@ -77,7 +76,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: Certification des comptes de l’État exercice 2021 – mai 2022 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Procédure et méthodes
 
@@ -95,7 +93,6 @@ L’exercice par la Cour de sa mission de certification des comptes de l’État
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’État exercice 2021 – mai 2022 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - la collégialité, qui intervient pour conclure les principales étapes des procédures de contrôle et de publication. Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Le rapport d’instruction, comme les projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles.
 
@@ -114,7 +111,6 @@ Le rapport de certification des comptes du régime général de sécurité socia
 Il est également diffusé par La Documentation française.
 
 <!-- p. 7 -->
-<!-- pied-page: Certification des comptes de l’État exercice 2021 – mai 2022 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Délibéré
 
@@ -134,7 +130,6 @@ Ont été entendus :
 
 <!-- p. 8 -->
 <!-- entete-page: 8 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’État exercice 2021 – mai 2022 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - en ses observations orales, sans avoir pris part au délibéré,
 
@@ -145,7 +140,6 @@ Mme Wirgin, secrétaire générale, assurait le secrétariat de la chambre du co
 Fait le 9 mai 2022.
 
 <!-- p. 9 -->
-<!-- pied-page: Certification des comptes de l’État exercice 2021 – mai 2022 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Présentation
 
@@ -171,7 +165,6 @@ Parmi les vingt-deux « constats d’audit » de l’acte de certification des c
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’État exercice 2021 – mai 2022 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - treize sont repris, avec des ajustements et des regroupements, dans les fondements de l’opinion de la Cour sur le compte général de l’État en 2021.
 
@@ -180,7 +173,6 @@ Par ailleurs, cinq observations sont formulées pour la première fois à l’oc
 Les évolutions de la présentation de l’acte de certification sont, en elles-mêmes, sans impact sur l’opinion de la Cour sur le compte général de l’État.
 
 <!-- p. 11 -->
-<!-- pied-page: Certification des comptes de l’État exercice 2021 – mai 2022 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Opinion avec réserve sur le compte général de l’État pour 2021
 
@@ -191,7 +183,6 @@ La Cour certifie que, sous réserve des incidences des problèmes décrits dans 
 En outre, la Cour constate que le rapport de présentation, celui sur le contrôle interne et la plaquette de communication financière ne comportent pas d’anomalies ni de discordances significatives avec le compte général de l’État, que ces documents accompagnent.
 
 <!-- p. 13 -->
-<!-- pied-page: Certification des comptes de l’État exercice 2021 – mai 2022 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Fondements de l’opinion avec réserve
 
@@ -215,7 +206,6 @@ Une anomalie est un écart entre :
 
 <!-- p. 14 -->
 <!-- entete-page: 14 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’État exercice 2021 – mai 2022 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### 1 - La sous-évaluation des provisions et dépréciations liées aux matériels militaires
 
@@ -238,7 +228,6 @@ Pour certains matériels militaires dont les performances opérationnelles sont 
 La participation de l’État au capital d’EDF figure dans ses comptes pour une valeur, dite d’équivalence, de 36,7 Md€ fin 2021, calculée d’après la quote-part de détention directe (73,26 %) retenue par le producteur des comptes dans les capitaux propres consolidés.
 
 <!-- p. 15 -->
-<!-- pied-page: Certification des comptes de l’État exercice 2021 – mai 2022 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 FONDEMENTS DE L’OPINION AVEC RÉSERVE
 
@@ -264,7 +253,6 @@ Aujourd’hui, si l’État ne détient pas la majorité des droits de vote dans
 
 <!-- p. 16 -->
 <!-- entete-page: 16 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’État exercice 2021 – mai 2022 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Le contrôle exercé désormais par l’État sur la section générale de la CDC devrait conduire à inscrire cette dernière à l’actif du bilan de l’État pour sa valeur d’équivalence, soit 48,2 Md€ fin 2021, et non pour la valeur historique de 23,9 Md€ établie au 1er janvier 2006.
 
@@ -289,7 +277,6 @@ S’agissant des dispositifs suivants, la manière dont les obligations de l’�
 [^3]: 3 Introduite par l’article 78 de la loi n° 2009-1673 du 30 décembre 2009 de finances pour 2010.
 
 <!-- p. 17 -->
-<!-- pied-page: Certification des comptes de l’État exercice 2021 – mai 2022 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 FONDEMENTS DE L’OPINION AVEC RÉSERVE
 
@@ -313,7 +300,6 @@ Pour ses émissions sur les marchés financiers, la société anonyme Bpifrance 
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’État exercice 2021 – mai 2022 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 La fusion par voie d’absorption de la société anonyme Bpifrance par sa filiale Bpifrance Financement, intervenue en 2020, est sans conséquence sur l’engagement pris par l’État. La société qui résulte de cette opération conserve le bénéfice de la garantie accordée par l’établissement public Bpifrance, dont elle est désormais la filiale. Cet engagement est d’ailleurs mentionné dans les prospectus d’émission visés par l’Autorité des marchés financiers.
 
@@ -336,7 +322,6 @@ D’une part, les données d’inventaire (techniques et fonctionnelles), rensei
 [^7]: 7 Pièces comptables, documents justificatifs, informations provenant d’autres sources d’informations internes ou externes à l’entité auditée, notamment. 8 Il est rappelé que les biens historiques et culturels antérieurs au 1er janvier 2006 sont réputés incessibles et comptabilisés de ce fait à l’euro symbolique.
 
 <!-- p. 19 -->
-<!-- pied-page: Certification des comptes de l’État exercice 2021 – mai 2022 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 FONDEMENTS DE L’OPINION AVEC RÉSERVE
 
@@ -362,7 +347,6 @@ Après cette évaluation initiale, il a été décidé de ne pas tenir d’inven
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’État exercice 2021 – mai 2022 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Par ailleurs, des insuffisances dans le modèle d’évaluation rendent incertaine la valeur nette du réseau routier en service :
 
@@ -381,7 +365,6 @@ Par ailleurs, les incertitudes qui pèsent sur les valeurs unitaires kilométriq
 [^10]: 10 Projet annuel de performances annexé au projet de loi de finances pour 2022 du programme 203 – Infrastructures et services de transports de la mission Écologie, développement et mobilité durables du budget général de l’État. 11 Cour des comptes, L’entretien des routes nationales et départementales, rapport public thématique, mars 2022.
 
 <!-- p. 21 -->
-<!-- pied-page: Certification des comptes de l’État exercice 2021 – mai 2022 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 FONDEMENTS DE L’OPINION AVEC RÉSERVE
 
@@ -407,7 +390,6 @@ Or, à cette diversité de statuts juridiques correspondent de multiples référ
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’État exercice 2021 – mai 2022 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 En l’absence de retraitement des comptes des principales entités concernées par ces divergences, les valeurs inscrites à l’actif du bilan ne sont pas homogènes.
 
@@ -430,7 +412,6 @@ Par ailleurs, dès lors que l’état physique des stocks du ministère des arm�
 [^12]: 12 Parmi lesquelles l’Agence française de développement (7,8 Md€) et la société de gestion de participations aéronautiques (3,5 Md€).
 
 <!-- p. 23 -->
-<!-- pied-page: Certification des comptes de l’État exercice 2021 – mai 2022 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 FONDEMENTS DE L’OPINION AVEC RÉSERVE
 
@@ -458,7 +439,6 @@ Un correct provisionnement des charges susceptibles d’être engagées pour sat
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’État exercice 2021 – mai 2022 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 De même, les bâtiments de l’État exposés au risque d’amiante, parmi les 90 000 environ qu’il contrôle, ne sont pas correctement recensés, faute de disposer d’un outil adapté à cette fin. De ce fait, le montant des provisions constituées au titre des coûts de désamiantage, soit 32 M€ fin 2021, est manifestement sous-évalué, sans qu’il soit possible de donner un chiffre alternatif.
 
@@ -477,7 +457,6 @@ Les entités du régime général de sécurité sociale gèrent des dispositifs 
 Dans le cas, notamment, de la prime d’activité, des aides au logement et de l’allocation aux adultes handicapés, la Cour n’est pas en mesure de se prononcer sur l’exhaustivité et l’exactitude des montants facturés à l’État (37,6 Md€ en 2021) par les caisses d’allocations familiales. En effet, en raison des faiblesses qui affectent leur contrôle interne, les prestations qu’elles versent pour le compte de l’État comportent toujours des erreurs significatives, principalement au détriment de l’État, estimées à 3,0 Md€ (contre 2,1 Md€ lors de la précédente mesure).
 
 <!-- p. 25 -->
-<!-- pied-page: Certification des comptes de l’État exercice 2021 – mai 2022 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 FONDEMENTS DE L’OPINION AVEC RÉSERVE
 
@@ -503,7 +482,6 @@ En dépit du risque élevé d’erreurs dans les comptes que cette situation fai
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’État exercice 2021 – mai 2022 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - certains comptes de charges et de produits, comme ceux de bilan utilisés pour la gestion des impositions et taxes affectées, ne font pas l’objet d’une revue formalisée suffisante ;
 
@@ -512,7 +490,6 @@ En dépit du risque élevé d’erreurs dans les comptes que cette situation fai
 Par ailleurs, les provisions pour litiges liés à l’impôt ne tiennent pas compte de deux réclamations pour un montant total de 1 Md€, reçues en janvier 2022, avant l’arrêté des comptes, et se rapportant à des impositions en matière de TVA au titre de 2019.
 
 <!-- p. 27 -->
-<!-- pied-page: Certification des comptes de l’État exercice 2021 – mai 2022 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Compte rendu des vérifications
 
@@ -536,7 +513,6 @@ Conformément à l’arrêté du Premier président n° 19-1022 du 3 janvier 202
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’État exercice 2021 – mai 2022 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Ainsi, dans le cas de la certification des comptes de l’État de l’exercice 2021, les normes suivantes n’ont pas trouvé à s’appliquer, pour tout ou partie de leurs dispositions :
 
@@ -555,7 +531,6 @@ Ainsi, dans le cas de la certification des comptes de l’État de l’exercice 
 - ISA 800 « Aspects particuliers : audits d’états financiers établis conformément à des référentiels à caractère spécifique », ISA 805 « Aspects particuliers : audits d’états financiers pris isolément et d’éléments, de comptes ou de rubriques spécifiques d’un état financier » et ISA 810 « Missions ayant pour but d’émettre un rapport sur des états financiers résumés », ces trois normes concernant des missions sans équivalent dans le cadre de la certification des comptes de l’État.
 
 <!-- p. 29 -->
-<!-- pied-page: Certification des comptes de l’État exercice 2021 – mai 2022 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COMPTE RENDU DES VÉRIFICATIONS
 
@@ -589,7 +564,6 @@ Outre les administrations centrales et déconcentrées de l’État, ce périmè
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’État exercice 2021 – mai 2022 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Les entités dotées de la personnalité juridique (les établissements ou entreprises publics, par exemple) ne sont intégrées à l’actif du bilan de l’État qu’à hauteur d’une valeur représentative des droits qu’il détient sur elles.
 
@@ -612,7 +586,6 @@ En particulier :
 - un service de la DGFiP est chargé de la fonction financière et comptable de l’État ainsi que de l’élaboration du CGE.
 
 <!-- p. 31 -->
-<!-- pied-page: Certification des comptes de l’État exercice 2021 – mai 2022 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COMPTE RENDU DES VÉRIFICATIONS
 
@@ -638,7 +611,6 @@ S’agissant de Chorus, des facteurs de risque pèsent sur la fiabilité des enr
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’État exercice 2021 – mai 2022 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 - le nombre de schémas comptables mis en œuvre pour enregistrer les opérations effectuées par l’État, près de 20 000, qui font en particulier appel à de nombreux comptes intermédiaires, peu propices à un suivi satisfaisant des opérations comptables ; la documentation des schémas, qui sont antérieurs pour la plupart à la mise en place du progiciel et n’ont pas été réexaminés depuis lors, est insuffisante ; de surcroît, les fonctionnalités de rapprochement des écritures comptables n’offrent pas toujours la possibilité d’analyser a posteriori le correct dénouement des soldes et, le cas échéant, de s’assurer de leur bien-fondé.
 
@@ -657,7 +629,6 @@ Le contrôle interne désigne16 l’ensemble des dispositifs formalisés et perm
 [^16]: 16 Décret n° 2011-775 du 28 juin 2011 relatif à l’audit interne dans l’administration.
 
 <!-- p. 33 -->
-<!-- pied-page: Certification des comptes de l’État exercice 2021 – mai 2022 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COMPTE RENDU DES VÉRIFICATIONS
 
@@ -689,7 +660,6 @@ Ces lacunes rendent indispensables, lors de l’audit, des travaux approfondis, 
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’État exercice 2021 – mai 2022 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 #### 3 - Les enregistrements comptables et l’information financière
 
@@ -710,7 +680,6 @@ La Cour a examiné la correcte intégration des comptes des Pouvoirs publics à 
 [^17]: 17 Conformément à la norme ISA 315 « Identification et évaluation des risques d’anomalies significatives » qui fournit différentes assertions – ou critères – d’audit telles que la réalité des enregistrements, leur exhaustivité, leur correcte évaluation, etc. 18 Arrêté du 28 juillet 2021 relatif à la présentation des ressources de l’Union européenne dans les états financiers de l’État.
 
 <!-- p. 35 -->
-<!-- pied-page: Certification des comptes de l’État exercice 2021 – mai 2022 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COMPTE RENDU DES VÉRIFICATIONS
 
@@ -742,7 +711,6 @@ Conformément à la norme ISA 580 – « Déclarations écrites », la Cour a é
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’État exercice 2021 – mai 2022 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 Enfin, la Cour a examiné les événements significatifs intervenus entre le 31 décembre 2021 et le 9 mai 2022, date d’approbation de l’acte de certification par la chambre du Conseil, afin de vérifier que, le cas échéant, leurs incidences ont été correctement traitées dans les comptes de l’État de l’exercice 2021.
 
@@ -765,7 +733,6 @@ Au terme des vérifications intermédiaires, la Cour a notamment adressé, sur l
 Les vérifications finales se sont déroulées de janvier à avril 2022. Après une période dite « préfinale », consacrée à leur préparation ainsi qu’à la poursuite des vérifications intermédiaires éventuellement inachevées, les comptes ont été audités à mesure que les éléments définitifs les justifiant ont été communiqués par la DGFiP.
 
 <!-- p. 37 -->
-<!-- pied-page: Certification des comptes de l’État exercice 2021 – mai 2022 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 COMPTE RENDU DES VÉRIFICATIONS
 
@@ -782,7 +749,6 @@ Les anomalies détectées dans les comptes dont l’enjeu individuel ne dépassa
 Il en a été de même des désaccords déjà relevés les années précédentes pour lesquels la Cour n’a pas eu connaissance d’éléments nouveaux.
 
 <!-- p. 39 -->
-<!-- pied-page: Certification des comptes de l’État exercice 2021 – mai 2022 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Liste des abréviations
 
@@ -815,7 +781,6 @@ Urssaf ............ Union de recouvrement des cotisations de sécurité sociale
 et d’allocations familiales.
 
 <!-- p. 41 -->
-<!-- pied-page: Certification des comptes de l’État exercice 2021 – mai 2022 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 # Annexe
 
@@ -823,14 +788,12 @@ Annexe n° 1 : résumé du CGE pour 2021 .......................................
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: Certification des comptes de l’État exercice 2021 – mai 2022 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ## Annexe n° 1 : résumé du CGE pour 2021
 
 #### Bilan
 
 <!-- p. 43 -->
-<!-- pied-page: Certification des comptes de l’État exercice 2021 – mai 2022 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXE
 
@@ -839,7 +802,6 @@ ANNEXE
 #### Compte de résultat
 
 <!-- p. 45 -->
-<!-- pied-page: Certification des comptes de l’État exercice 2021 – mai 2022 Cour des comptes - www.ccomptes.fr - @Courdescomptes -->
 
 ANNEXE
 

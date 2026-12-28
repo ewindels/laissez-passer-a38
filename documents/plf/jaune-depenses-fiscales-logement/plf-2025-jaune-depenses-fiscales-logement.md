@@ -213,19 +213,17 @@ Inciter à la rénovation et à la réparation des logements du parc privé, not
 
 BTP caractérisé par sa forte intensité de main d’œuvre et lutter contre la prévalence du travail non déclaré typique du secteur.
 
-#### ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
-
 <!-- tableau id=p010-t318 pages=10 -->
-ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
+- **Titre** : ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 Prévision | 2025 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépense | 3 785 | 3 410 | 3 450 | 3 000 | 3 300 | 3 390 | 3 330 |  |  |  |  |  |
 | fiscale (M€) |  |  |  |  |  |  |  | 3 990 | 2 240 | 2 150 | 2 170 | 2 280 |
 | Nombre d’entreprises en milliers | 304 | 310 | 300 | 310 | 370 | 375 | 280 | 290 | 300 | 302 | nd | nd |
-<!-- /tableau -->
 
-Source : DGFIP- Voies et moyens Tome 2 – PLF 2025.
+- **Source** : DGFIP- Voies et moyens Tome 2 – PLF 2025.
+<!-- /tableau -->
 
 Nota : sur le nombre de bénéficiaires, changement de méthode de chiffrage retenue par la DLF à compter de 2020 (source Voies et Moyens Tome 2
 
@@ -288,19 +286,17 @@ Pour autant, la Cour note l’importance de la dépense fiscale instaurant un «
 
 Encourager les propriétaires bailleurs à conserver leur parc de logements locatifs en bon état d'habitabilité et à leur apporter des équipements ou éléments de confort nouveaux ou mieux adaptés aux conditions modernes de vie.
 
-#### ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
-
 <!-- tableau id=p013-t291 pages=13 -->
-ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
+- **Titre** : ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 Prévision | 2025 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépense fiscale | 960 | 1560 | 1355 | 1845 | 1840 | 1650 | 1700 | 1700 |  |  |  |  |
 | (M€) |  |  |  |  |  |  |  |  | 1 650 | 1 836 | nc | nc |
 | Nombre de bénéficiaires (milliers de ménage) | 1295 | 1700 | 1675 | 1776 | 1797 | 1750 | 1600 | 1700 | 1 580 | 1 659 | nd | nd |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 Cette mesure concerne 50 % des bailleurs personnes physiques au régime réel (soit environ 1,6 million de bailleurs sur un total estimé à environ 3,2 millions).
 
@@ -335,18 +331,16 @@ Au sein du parc locatif privé, la part de logements de classement cadastral mé
 
 Réduire la consommation énergétique des logements existants du parc privé et encourager la réalisation de travaux d’amélioration de la performance énergétique dans ces logements.
 
-#### ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
-
 <!-- tableau id=p014-t416 pages=14 -->
-ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
+- **Titre** : ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 Prévision | 2025 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépense fiscale (M€) | 122 | 108 | 74 | 56 | 46 | 39 | 32 | 30 | 30 | 45 | 102 | 181 |
 | Nombre de prêts émis | 31 200 | 23 500 | 22 900 | 24 315 | 18 767 | 35 571 | 42 046 | 61 034 | 82 071 | 105 082 | 118 000 | 131 000 |
-<!-- /tableau -->
 
-Source : SGFGAS/DHUP
+- **Source** : SGFGAS/DHUP
+<!-- /tableau -->
 
 Mis en place en avril 2009, l’éco-prêt à taux zéro est un prêt sans intérêts, accessible sans conditions de ressources, destiné à financer des travaux d’amélioration de la performance énergétique d’un logement occupé au titre de la résidence principale.
 
@@ -452,10 +446,8 @@ Les bâtiments représentent 45 % de la consommation énergétique en France. Co
 
 Le taux réduit de TVA complète l’arsenal fiscal existant. Il vise à amplifier l’incitation des ménages à réaliser des travaux en réduisant leur coût. Il a également pour objectif de stimuler le développement de la filière verte de la construction, de soutenir l’emploi peu qualifié et de lutter contre l’économie souterraine et le travail dissimulé.
 
-#### ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
-
 <!-- tableau id=p018-t383 pages=18 -->
-ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
+- **Titre** : ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 Prévisi on | 2025 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -464,9 +456,9 @@ Le taux réduit de TVA complète l’arsenal fiscal existant. Il vise à amplifi
 | Nombre |  |  |  |  |  |  |  |  |  |  |  |  |
 | d’entreprises en milliers | 280 | 310 | 310 | 310 | 315 | 315 | 84 | 89 |  |  |  |  |
 | + |  |  |  |  |  |  |  |  | 97 | 99 | nd | nd |
-<!-- /tableau -->
 
-Source : DGFIP.
+- **Source** : DGFIP.
+<!-- /tableau -->
 
 Nota :  changement de méthode de chiffrage du nombre de bénéficiaires par la DLF en 2020 (source : Voies et Moyens Tome 2 PLF2022).
 
@@ -599,10 +591,8 @@ L’article 168 de la loi de finances pour 2021 prévoit la prolongation du disp
 
 28 décembre 2022 est consacré aux logements situés en outre-mer.
 
-#### Réduction progressive de l’avantage fiscal
-
 <!-- tableau id=p023-t603 pages=23 -->
-Réduction progressive de l’avantage fiscal
+- **Titre** : Réduction progressive de l’avantage fiscal
 
 | Engagement de location | Investissements réalisés en 2021-2022 | Investissement s réalisés en 2023 | Investissements réalisés en 2024 |
 | --- | --- | --- | --- |
@@ -623,18 +613,16 @@ Réduction progressive de l’avantage fiscal
 
 Enfin, l’article 92 de la loi de finances pour 2022 proroge l’expérimentation Pinel initialement ouverte aux investissements réalisés en région Bretagne du 1er avril 2020 au 31 décembre 2021, jusqu’au 31 décembre 2024 afin de s’aligner sur les évolutions du dispositif national de droit commun.
 
-#### ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
-
 <!-- tableau id=p024-t501 pages=24 -->
-ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
+- **Titre** : ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 Prévision | 2025 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépense fiscale (M€) | 20 | 77 | 191 | 351 | 555 | 745 | 966 | 1117 | 1375 | 1396 | 1529 | 1498 |
 | Nombre de bénéficiaires (ménages) | 7 106 | 25 307 | 59 044 | 103 334 | 156 724 | 200 000 | 257 000 | 297 313 | 320 000 | 360 000 | nd | nd |
-<!-- /tableau -->
 
-Source : DGFIP
+- **Source** : DGFIP
+<!-- /tableau -->
 
 Le montant total de la dépense fiscale depuis la création du dispositif est de l’ordre de 6,8 Md€ au 31 décembre
 
@@ -769,10 +757,8 @@ Enfin, la loi de finances pour 2024 a créé un régime transitoire, au regard d
 
 ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
 
-#### Mesure fiscale n° 320147 - Créance à l’impôt sur les sociétés
-
 <!-- tableau id=p029-t322 pages=29 -->
-Mesure fiscale n° 320147 - Créance à l’impôt sur les sociétés
+- **Titre** : Mesure fiscale n° 320147 - Créance à l’impôt sur les sociétés
 
 |  | 2023 | 2024 Prévision | 2025 Prévision |
 | --- | --- | --- | --- |
@@ -781,19 +767,17 @@ Mesure fiscale n° 320147 - Créance à l’impôt sur les sociétés
 | bénéficiaires | nd | nd |  |
 <!-- /tableau -->
 
-#### Mesure fiscale n° 730222 : taux réduit de TVA à 10%
-
 <!-- tableau id=p029-t469 pages=29 -->
-Mesure fiscale n° 730222 : taux réduit de TVA à 10%
+- **Titre** : Mesure fiscale n° 730222 : taux réduit de TVA à 10%
 
 |  | 2022 | 2023 | 2024 Prévision | 2025 Prévision |
 | --- | --- | --- | --- | --- |
 | Dépense fiscale (M€) | 90 | 125 | 160 | 205 |
 | Nombre de |  |  |  | nd |
 | bénéficiaires | nd | nd | nd |  |
-<!-- /tableau -->
 
-Source : DGFIP – Voies et Moyens T2 PLF2025
+- **Source** : DGFIP – Voies et Moyens T2 PLF2025
+<!-- /tableau -->
 
 EFFICIENCE DE LA DÉPENSE
 
@@ -911,10 +895,8 @@ La réduction d’impôt s’impute sur l’impôt sur le revenu dû au titre de
 
 Conformément à l’article 67, le Gouvernement est tenu de remettre au Parlement un rapport d'évaluation du dispositif « Loc’Avantages » avant le 30 septembre 2024.
 
-#### ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES (N°130218) Louer abordable
-
 <!-- tableau id=p033-t448 pages=33 -->
-ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES (N°130218) Louer abordable
+- **Titre** : ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES (N°130218) Louer abordable
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 Prévision | 2025 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -926,18 +908,16 @@ Conformément à l’article 67, le Gouvernement est tenu de remettre au Parleme
 
 Source Anah – DGFiP - Le dispositif « Louer abordable » ne prenant effet qu’à partir de l’imposition des revenus de 2017, les chiffres des années antérieures correspondent aux dispositifs « Borloo ancien » et « Besson ancien ».
 
-#### ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES (N°110269) Loc Avantages
-
 <!-- tableau id=p033-t691 pages=33 -->
-ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES (N°110269) Loc Avantages
+- **Titre** : ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES (N°110269) Loc Avantages
 
 |  | 2023 | 2024 Prévision | 2025 Prévision |
 | --- | --- | --- | --- |
 | Dépense fiscale (M€) | 2 | 5 | 5 |
 | Nombre de bénéficiaires | 1 825 | nd | nd |
-<!-- /tableau -->
 
-Sources : Infocentre Anah – DGFIP.
+- **Source** : Infocentre Anah – DGFIP.
+<!-- /tableau -->
 
 <!-- p. 34 -->
 <!-- entete-page: 34 -->
@@ -982,14 +962,14 @@ S’agissant d’une aide annuelle allouée à des particuliers bailleurs, il se
 - Encourager la construction de logements neufs.
 
 <!-- tableau id=p035-t234 pages=35 -->
-ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
+- **Titre** : ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 Prévision | 2025 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépens e fiscale (M€) | 1162 | 1069 | 878 | 750 | 899 | 1062 | 1119 | 1063 | 877 | 703 | 593 | 600 |
-<!-- /tableau -->
 
-Source : SGFGAS (PTZ) – Prévisions DHUP pour 2024 et 2025.
+- **Source** : SGFGAS (PTZ) – Prévisions DHUP pour 2024 et 2025.
+<!-- /tableau -->
 
 Le prêt à taux zéro mis en place en 1995 finance une première accession à la propriété des ménages. Dans le cadre de l’octroi d’un prêt à taux zéro par un établissement de crédit, l’absence d’intérêt sur le montant du prêt est compensée par l’État sous la forme d’un crédit d’impôt versé à l’établissement de crédit distributeur du prêt, correspondant à l’écart à un taux de marché pondéré. Le versement de ce crédit d’impôt est étalé sur 5 ans. Il remplace, depuis 2005, une dépense budgétaire sous forme de subvention. En facilitant l’accession à la propriété, ce dispositif répond aux aspirations des ménages souhaitant devenir propriétaires de leur logement. Ils sont ciblés sur les ménages primo-accédant, en particulier ceux dont les revenus sont les plus modestes.
 
@@ -1040,9 +1020,9 @@ revenu fiscal de référence inférieur à 25 000 € en zone A et 15 000 € en
 | Pourcentage des |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | bénéficiaires du PTZ | % | 45 | 37 | 45 | 43 | 43 | 39 | 35 | 32 |  |  |  |  |
 | ou PTZ+ à revenus modestes (tranche 1) |  |  |  |  |  |  |  |  |  | 30 | 31 | 33 | 33 |
-<!-- /tableau -->
 
-Source : MCTRCT/DGALN d’après SGFGAS (2011-2023 : déclarations arrêtées en métropole au 31 mars de l'année N+1).
+- **Source** : MCTRCT/DGALN d’après SGFGAS (2011-2023 : déclarations arrêtées en métropole au 31 mars de l'année N+1).
+<!-- /tableau -->
 
 <!-- p. 37 -->
 <!-- entete-page: 37 PLF 2025 -->
@@ -1063,19 +1043,17 @@ En 2023, près de 60 % des PTZ ont été émis en zones B2 et C, contre 61 % en 
 
 Le zonage ABC, créé en 2003 dans le cadre du dispositif d'investissement locatif « Robien », a été révisé à plusieurs reprises, notamment en octobre 2023 et plus récemment en juillet 2024 (1 074 reclassements au total dont 841 communes intègrent les zones tendues). En raison de ces révisions substantielles, il est important de considérer avec prudence l'évolution de ces répartitions.
 
-#### Estimation de l'efficience (résultats sur moyens engagés)
-
 <!-- tableau id=p037-t514 pages=37 -->
-Estimation de l'efficience (résultats sur moyens engagés)
+- **Titre** : Estimation de l'efficience (résultats sur moyens engagés)
 
 |  | 2014 | 2015 | 201 6 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 Prévision | 2025 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Plafond de dépense génératio nnelle | 0,82 | 1 | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 |
 | Dépense génératio nnelle effective | 0,63 | 0,53 | 1,22 | 1,60 | 1,41 | 0,95 | 0,34 | 0,36 | 0,68 | 1,07 | 1,00 | 0,96 |
 | Nombre de PTZ émis | 48 096 | 59 899 | 116 745 | 123 477 | 87 434 | 92 786 | 66 732 | 74 545 | 63 647 | 48 311 | 40 000 | 40 000 |
-<!-- /tableau -->
 
-Source : DGALN-DHUP, Chiffrage générationnel du crédit d’impôt 2012-2024.
+- **Source** : DGALN-DHUP, Chiffrage générationnel du crédit d’impôt 2012-2024.
+<!-- /tableau -->
 
 Le coût générationnel du dispositif est toujours resté inférieur au plafond, en raison notamment des faibles taux d’intérêt jusqu’au printemps 2022, et malgré les hausses de taux successives depuis lors (cf. tableau). Le coût générationnel du dispositif sur 2018 et 2019 demeure très inférieur à son plafond, principalement grâce au recentrage. C’est encore plus le cas pour l’année 2020 pour laquelle s’ajoutent notamment les effets de la crise sanitaire sur la production de prêts, et l’année 2024, suite au recentrage effectif au 1er avril 2024.
 
@@ -1150,19 +1128,17 @@ L’article 72 de la loi de finances pour 2024 a prorogé le dispositif jusqu’
 
 Enfin, l'article 42 de loi du 9 avril 2024, visant à l'accélération et à la simplification de la rénovation de l'habitat dégradé et des grandes opérations d'aménagement, a prolongé l’avantage fiscal jusqu'au 31 décembre 2027 et l'étend aux investissements réalisés à compter du 11 avril 2024 dans des copropriétés en grande difficulté financière ou incluses dans le périmètre d'une opération de requalification des copropriétés dégradées.
 
-#### ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
-
 <!-- tableau id=p040-t177 pages=40 -->
-ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
+- **Titre** : ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
 
 |  | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 Prévision | 2025 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépense fiscale (M€) | création | 0,5 | 1 | 5 | 3 | 5 | 6 |
 | Nombre de bénéficiaires |  | 245 | 606 |  |  |  |  |
 | (ménages) | création |  |  | 881 | 1 497 | nd | nd |
-<!-- /tableau -->
 
-Source : DGFIP.
+- **Source** : DGFIP.
+<!-- /tableau -->
 
 #### EFFICIENCE DE LA DÉPENSE
 
@@ -1192,17 +1168,15 @@ La dépense fiscale permet de mobiliser les investisseurs particuliers assujetti
 
 Favoriser la construction et la rénovation de logements sociaux.
 
-#### ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
-
 <!-- tableau id=p042-t258 pages=42 -->
-ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
+- **Titre** : ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 Prévision | 2025 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépens e fiscale (M€) | 1 620 | 1800 | 2155 | 2450 | 950 | 1190 | 885 | 990 | 520 | 460 | 490 | 490 |
-<!-- /tableau -->
 
-Source : DGFIP, Vois et Moyens Tome 2 PLF2025.
+- **Source** : DGFIP, Vois et Moyens Tome 2 PLF2025.
+<!-- /tableau -->
 
 Nota : à compter du PLF2024, les coûts indiqués pour les années 2022 et ultérieures correspondent à la dépense en TVA restant à la charge de l’État après transferts aux collectivités territoriales et aux administrations de sécurité sociale, ce qui explique la baisse des montants de TVA entre 2021 et 2022.
 
@@ -1274,17 +1248,15 @@ En termes de finances publiques, les taux réduits de TVA conduisent à une diff
 
 - Favoriser l’accession sociale à la propriété.
 
-#### ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
-
 <!-- tableau id=p044-t272 pages=44 -->
-ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
+- **Titre** : ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES
 
 |  | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 Prévision | 2025 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépense fiscale (M€) | 80 | 100 | 120 | 150 | 1 460 | 1 160 | 1 035 | 1 135 | 595 | 490 | 495 | 520 |
-<!-- /tableau -->
 
-Source : DGFiP Vois et Moyens Tome 2 PLF2025.
+- **Source** : DGFiP Vois et Moyens Tome 2 PLF2025.
+<!-- /tableau -->
 
 Nota 1 : Jusqu’au PLF pour 2019, le périmètre de cette dépense fiscale était limité à l’application du taux réduit de TVA de 5,5 % aux opérations d’accession sociale à la propriété dans les zones ciblées par la politique de la ville au titre du PNRU puis du NPNRU (rattachement au programme 147 politique de la ville).
 

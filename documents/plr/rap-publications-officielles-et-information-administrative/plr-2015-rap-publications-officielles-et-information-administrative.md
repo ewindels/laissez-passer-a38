@@ -149,7 +149,7 @@ Le nouveau projet, dénommé CONCORDe, se décompose en deux actions :
 Il est rappelé ici que l’exécution du budget annexe s’est effectuée en 2015 sous la nouvelle maquette budgétaire validée lors de l’élaboration du projet de loi de finances pour 2015 et que, conformément au décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique, le plan comptable de l’État s’est substitué au plan comptable général utilisé jusqu’à lors.
 
 <!-- tableau id=p009-t217 pages=9 -->
-L’exécution budgétaire 2015 se résume comme suit :
+- **Titre** : L’exécution budgétaire 2015 se résume comme suit :
 
 |  |  |  | LFI 2015 | LFI 2015 | Exécution au 31/12/2015 | Exécution au 31/12/2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -211,10 +211,8 @@ L’exécution budgétaire 2015 se résume comme suit :
 
 ## RECETTES CONSTATÉES
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p011-t207 pages=11 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Numéro des lignes et désignation des recettes | LFI | Exécution | Écart à la prévision |
 | --- | --- | --- | --- |
@@ -230,10 +228,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total des recettes de fonctionnement | 205 380 000 | 195 784 361 | -9 595 639 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p011-t438 pages=11 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Numéro des lignes et désignation des recettes | LFI | Exécution | Écart à la prévision |
 | --- | --- | --- | --- |
@@ -299,7 +295,7 @@ Les produits divers de gestion courante s’élèvent à pour 872 464 € et cor
 ### RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p014-t299 pages=14 -->
-Avertissement Les montants en autorisations d’engagement et crédits de paiement sont présentés hors résultat d’exploitation et hors variation du fonds de roulement.
+- **Titre** : Avertissement Les montants en autorisations d’engagement et crédits de paiement sont présentés hors résultat d’exploitation et hors variation du fonds de roulement.
 
 | Programme Crédits | Autorisations d’engagement | Crédits de paiement | ETPT (*) |
 | --- | --- | --- | --- |
@@ -324,10 +320,8 @@ Avertissement Les montants en autorisations d’engagement et crédits de paieme
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION ET PROGRAMME
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p015-t262 pages=15 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Programme | Autorisations d’engagement › 2014 | Autorisations d’engagement › 2015 | Crédits de paiement › 2014 | Crédits de paiement › 2015 |
 | --- | --- | --- | --- | --- |
@@ -336,10 +330,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d’exploitation | 184 230 646 | 166 423 933 | 172 293 553 | 162 066 779 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p015-t384 pages=15 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Programme | Autorisations d’engagement › 2014 | Autorisations d’engagement › 2015 | Crédits de paiement › 2014 | Crédits de paiement › 2015 |
 | --- | --- | --- | --- | --- |
@@ -377,10 +369,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### RÉCAPITULATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p017-t262 pages=17 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Nature de dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -397,10 +387,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d'exploitation | 166 423 933 | 162 066 779 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p017-t489 pages=17 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Nature de dépenses | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
@@ -456,10 +444,9 @@ S’agissant du programme 624 « Pilotage et ressources humaines », les dépens
 
 En outre, les dépenses liées à la Société anonyme de composition et d’impression des journaux officiels (action 04), non ventilées sur le programme 623, correspondant aux plans de départs anticipés et aux versements effectués au titre de la Caisse de pension, ont été également moins importantes que prévu en LFI 2015 (-2 M€).
 
-### DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
-
-<!-- tableau id=p020-t440 pages=20 unite="(en milliers d’euros)" -->
-DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
+<!-- tableau id=p020-t440 pages=20 -->
+- **Titre** : DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
+- **Unité** : (en milliers d’euros)
 
 | Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -473,7 +460,7 @@ DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 | › 624_04 - Convention Etat - Société anonyme de composition et d'impression des journaux officiels (nouveau) | 39 300 |  | -27 779 | 11 521 | -70,7 | 13 525 | -14,8 |
 | Total de la Mission | 172 825 | 0 | 0 | 172 825 | 0 | 189 723 | -8,9 |
 
-* (y.c. FDC et ADP)
+- **Note** : * (y.c. FDC et ADP)
 <!-- /tableau -->
 
 <!-- p. 21 -->
@@ -490,7 +477,7 @@ La comptabilité patrimoniale est une comptabilité en droits constatés qui ref
 Ces coûts directs résultent donc des données de la comptabilité générale.
 
 <!-- tableau id=p021-t386 pages=21 -->
-Les données comptables ci-dessous sont issues du compte de résultat au 31 décembre 2015. À ce titre, elles ne peuvent être rattachées en l’état à chaque programme-action de la mission.
+- **Titre** : Les données comptables ci-dessous sont issues du compte de résultat au 31 décembre 2015. À ce titre, elles ne peuvent être rattachées en l’état à chaque programme-action de la mission.
 
 |  |  |
 | --- | --- |
@@ -503,7 +490,7 @@ Les données comptables ci-dessous sont issues du compte de résultat au 31 déc
 <!-- /tableau -->
 
 <!-- tableau id=p021-t528 pages=21 -->
-À partir du compte de résultat 2015, il peut être rapproché le montant des dépenses directes de la façon suivante :
+- **Titre** : À partir du compte de résultat 2015, il peut être rapproché le montant des dépenses directes de la façon suivante :
 
 |  |  |
 | --- | --- |
@@ -612,7 +599,7 @@ Les fonds ont été versés par la CDC fin 2015 sur le fonds de concours créé 
 ### INDICATEUR 1.1 Progression du nombre de visiteurs uniques sur les nouveaux sites internet (site « BOAMP » )
 
 <!-- tableau id=p026-t320 pages=26 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -626,7 +613,7 @@ Source des données : le nombre de visiteurs uniques est l’unité de mesure la
 ### INDICATEUR 1.2 Satisfaction des visiteurs du portail "service-public.fr"
 
 <!-- tableau id=p026-t539 pages=26 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -663,7 +650,7 @@ Dans un objectif de développement et d’amélioration des services publics num
 ### INDICATEUR 2.1 Coût unitaire de la visite sur les sites « Légifrance » et « Service-Public »
 
 <!-- tableau id=p027-t668 pages=27 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -685,7 +672,7 @@ Commentaires : les améliorations apportées aux sites avec de nouvelles fonctio
 ### INDICATEUR 2.2 Coût unitaire du renseignement téléphonique sur le "39-39"
 
 <!-- tableau id=p028-t304 pages=28 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -703,7 +690,7 @@ Commentaires : le marché avec le prestataire du niveau 1 a été renouvelé en 
 ### INDICATEUR 2.3 Coût moyen de la page imprimée
 
 <!-- tableau id=p028-t589 pages=28 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -724,7 +711,7 @@ Commentaires : cet indicateur est abandonné à partir de 2016 du fait de l’ar
 ### INDICATEUR 2.4 Attractivité commerciale des publications (nouveautés et nouvelles éditions)
 
 <!-- tableau id=p029-t171 pages=29 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -740,7 +727,7 @@ Commentaires : les publications des autres administrations, dont la commercialit
 ### INDICATEUR 2.5 Contribution au développement de l'accès des PME à la commande publique
 
 <!-- tableau id=p029-t383 pages=29 -->
-(du point de vue de l'usager)
+- **Titre** : (du point de vue de l'usager)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -769,10 +756,8 @@ INDICATEUR 2.5 : Contribution au développement de l’accès des PME à la comm
 
 ### 2015 / PRÉSENTATION PAR ACTION DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS OUVERTS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p031-t255 pages=31 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -789,10 +774,8 @@ INDICATEUR 2.5 : Contribution au développement de l’accès des PME à la comm
 | Total y.c. FDC et ADP ouverts | 0 | 83 638 599 | 83 638 599 |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p031-t491 pages=31 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -814,10 +797,8 @@ INDICATEUR 2.5 : Contribution au développement de l’accès des PME à la comm
 
 ### 2015 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p032-t255 pages=32 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- |
@@ -826,10 +807,8 @@ INDICATEUR 2.5 : Contribution au développement de l’accès des PME à la comm
 | Total hors résultat d’exploitation et variation du fonds de roulement | 48 070 640 | 15 130 053 | 63 200 693 |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p032-t385 pages=32 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- |
@@ -843,10 +822,8 @@ INDICATEUR 2.5 : Contribution au développement de l’accès des PME à la comm
 
 ### 2014 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p033-t255 pages=33 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- |
@@ -855,10 +832,8 @@ INDICATEUR 2.5 : Contribution au développement de l’accès des PME à la comm
 | Total hors résultat d’exploitation et variation du fonds de roulement | 59 589 225 | 5 965 367 | 65 554 592 |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p033-t385 pages=33 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- |
@@ -872,10 +847,8 @@ INDICATEUR 2.5 : Contribution au développement de l’accès des PME à la comm
 
 ### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p034-t239 pages=34 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Nature de dépenses | Autorisations d’engagement › Consommées en 2014 | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Consommées pour 2015 | Crédits de paiement › Consommés en 2014 | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Consommés pour 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -887,10 +860,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d’exploitation y.c. FDC et ADP prévus | 59 589 225 | 63 090 354 | 48 070 640 | 45 953 404 | 48 394 015 | 44 271 625 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p034-t410 pages=34 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 | Nature de dépenses | Autorisations d’engagement › Consommées en 2014 | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Consommées pour 2015 | Crédits de paiement › Consommés en 2014 | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Consommés pour 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -905,10 +876,8 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p035-t274 pages=35 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Dépenses de personnel | Ouvertures › Autorisations d’engagement › Autres dépenses | Ouvertures › Crédits de paiement › Dépenses de personnel | Ouvertures › Crédits de paiement › Autres dépenses | Annulations › Autorisations d’engagement › Dépenses de personnel | Annulations › Autorisations d’engagement › Autres dépenses | Annulations › Crédits de paiement › Dépenses de personnel | Annulations › Crédits de paiement › Autres dépenses |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -917,10 +886,8 @@ ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 | Total |  | 6 649 245 |  | 2 002 170 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p035-t413 pages=35 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -939,10 +906,8 @@ Depuis 2015, l’ensemble des dépenses de personnel du budget annexe est regrou
 <!-- p. 37 -->
 <!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 37 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p037-t161 pages=37 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -953,7 +918,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p037-t403 pages=37 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -987,10 +952,8 @@ Le montant des restes à payer au 31 décembre 2015 est en légère augmentation
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Diffusion légale
-
 <!-- tableau id=p039-t220 pages=39 -->
-ACTION N° 01 Diffusion légale
+- **Titre** : ACTION N° 01 Diffusion légale
 
 | (y.c. FDC et ADP) | Prévision LFI › Dépenses de personnel | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Dépenses de personnel | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1012,10 +975,8 @@ De plus, les travaux de collecte, facturation et recouvrement des annonces publi
 
 Le reste des paiements constatés correspond à des règlements pour un total de 93 436 € en CP sur la plateforme de dématérialisation des marchés publics.
 
-### ACTION N° 02 Information administrative, édition publique et promotion
-
 <!-- tableau id=p039-t676 pages=39 -->
-ACTION N° 02 Information administrative, édition publique et promotion
+- **Titre** : ACTION N° 02 Information administrative, édition publique et promotion
 
 | (y.c. FDC et ADP) | Prévision LFI › Dépenses de personnel | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Dépenses de personnel | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1152,7 +1113,7 @@ Les travaux immobiliers lancés en 2015 par la DILA pour assurer la sécurité d
 Enfin, la DILA a poursuivi en 2015 la modernisation de son outil de production par l’acquisition d’une presse numérique couleur pour 709 301 € en AE et 180 600 € en CP en remplacement d’une machine précédemment louée. Il convient de préciser également qu’une retenue de garantie de 503 006 € a été libérée suite à l’installation de la rotative (projet modernisation de l’imprimerie) acquise en 2010.
 
 <!-- tableau id=p043-t500 pages=43-44 -->
-Le tableau présenté ci-dessous répertorie les principales opérations réalisées en 2015.
+- **Titre** : Le tableau présenté ci-dessous répertorie les principales opérations réalisées en 2015.
 
 | Libellé | AE | CP |
 | --- | --- | --- |
@@ -1252,7 +1213,7 @@ Les effets positifs des deux plans de sauvegarde de l’emploi, initiés respect
 ### Optimiser les fonctions soutien
 
 <!-- tableau id=p047-t268 pages=47 -->
-INDICATEUR 1.1 transversal Ratio d'efficience bureautique
+- **Titre** : INDICATEUR 1.1 transversal Ratio d'efficience bureautique
 
 | (du point de vue du contribuable) | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1266,7 +1227,7 @@ Source des données : département de l’informatique et des télécommunicatio
 ### INDICATEUR 1.2 transversal Ratio d'efficience de la gestion des ressources humaines
 
 <!-- tableau id=p047-t530 pages=47 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1280,7 +1241,7 @@ Source des données : département des ressources humaines et données RH de l�
 ### INDICATEUR 1.3 transversal Part des bénéficiaires de l'obligation d'emploi prévue par la loi n°87-5217 du 10 juillet 1987
 
 <!-- tableau id=p047-t703 pages=47 -->
-(du point de vue du citoyen)
+- **Titre** : (du point de vue du citoyen)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1317,7 +1278,7 @@ Le taux d’emploi de travailleurs handicapés en 2015 (4,1 %) est légèrement 
 ### INDICATEUR 2.1 transversal Efficience de la gestion immobilière
 
 <!-- tableau id=p048-t684 pages=48 -->
-(du point de vue du contribuable)
+- **Titre** : (du point de vue du contribuable)
 
 |  | Unité | 2013 Réalisation | 2014 Réalisation | 2015 Prévision PAP 2015 | 2015 Prévision actualisée PAP 2016 | 2015 Réalisation | 2017 Cible PAP 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1346,10 +1307,8 @@ INDICATEUR 2.1 : Efficience de la gestion immobilière Le ratio SUN par poste de
 
 ### 2015 / PRÉSENTATION PAR ACTION DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS OUVERTS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p050-t255 pages=50 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -1367,10 +1326,8 @@ INDICATEUR 2.1 : Efficience de la gestion immobilière Le ratio SUN par poste de
 | Total y.c. FDC et ADP ouverts | 75 441 821 | 48 715 989 | 124 157 810 |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p050-t503 pages=50 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total | Prévisions FDC et ADP |
 | --- | --- | --- | --- | --- |
@@ -1393,10 +1350,8 @@ INDICATEUR 2.1 : Efficience de la gestion immobilière Le ratio SUN par poste de
 
 ### 2015 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-### 2015 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p051-t255 pages=51 -->
-2015 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2015 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- |
@@ -1406,10 +1361,8 @@ INDICATEUR 2.1 : Efficience de la gestion immobilière Le ratio SUN par poste de
 | Total hors résultat d’exploitation et variation du fonds de roulement | 118 353 293 |  | 118 353 293 |
 <!-- /tableau -->
 
-### 2015 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p051-t414 pages=51 -->
-2015 / CRÉDITS DE PAIEMENT
+- **Titre** : 2015 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- |
@@ -1424,10 +1377,8 @@ INDICATEUR 2.1 : Efficience de la gestion immobilière Le ratio SUN par poste de
 
 ### 2014 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-### 2014 / AUTORISATIONS D’ENGAGEMENT
-
 <!-- tableau id=p052-t255 pages=52 -->
-2014 / AUTORISATIONS D’ENGAGEMENT
+- **Titre** : 2014 / AUTORISATIONS D’ENGAGEMENT
 
 | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- |
@@ -1437,10 +1388,8 @@ INDICATEUR 2.1 : Efficience de la gestion immobilière Le ratio SUN par poste de
 | Total hors résultat d’exploitation et variation du fonds de roulement | 124 641 421 |  | 124 641 421 |
 <!-- /tableau -->
 
-### 2014 / CRÉDITS DE PAIEMENT
-
 <!-- tableau id=p052-t414 pages=52 -->
-2014 / CRÉDITS DE PAIEMENT
+- **Titre** : 2014 / CRÉDITS DE PAIEMENT
 
 | Numéro et intitulé de l’action | Opérations courantes | Opérations en capital | Total |
 | --- | --- | --- | --- |
@@ -1455,10 +1404,8 @@ INDICATEUR 2.1 : Efficience de la gestion immobilière Le ratio SUN par poste de
 
 ### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
-### SECTION DES OPÉRATIONS COURANTES
-
 <!-- tableau id=p053-t239 pages=53 -->
-SECTION DES OPÉRATIONS COURANTES
+- **Titre** : SECTION DES OPÉRATIONS COURANTES
 
 | Nature de dépenses | Autorisations d’engagement › Consommées en 2014 | Autorisations d’engagement › Ouvertes en LFI pour 2015 | Autorisations d’engagement › Consommées pour 2015 | Crédits de paiement › Consommés en 2014 | Crédits de paiement › Ouverts en LFI pour 2015 | Crédits de paiement › Consommés pour 2015 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1472,10 +1419,8 @@ SECTION DES OPÉRATIONS COURANTES
 | Total hors résultat d’exploitation y.c. FDC et ADP prévus | 124 641 421 | 124 362 163 | 118 353 293 | 126 340 149 | 125 653 942 | 117 795 154 |
 <!-- /tableau -->
 
-### SECTION DES OPÉRATIONS EN CAPITAL
-
 <!-- tableau id=p053-t435 pages=53 -->
-SECTION DES OPÉRATIONS EN CAPITAL
+- **Titre** : SECTION DES OPÉRATIONS EN CAPITAL
 
 |  | Autorisations d’engagement | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1489,20 +1434,16 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
-### ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
-
 <!-- tableau id=p054-t274 pages=54 -->
-ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Dépenses de personnel | Ouvertures › Autorisations d’engagement › Autres dépenses | Ouvertures › Crédits de paiement › Dépenses de personnel | Ouvertures › Crédits de paiement › Autres dépenses | Annulations › Autorisations d’engagement › Dépenses de personnel | Annulations › Autorisations d’engagement › Autres dépenses | Annulations › Crédits de paiement › Dépenses de personnel | Annulations › Crédits de paiement › Autres dépenses |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 26/03/2015 | 37 975 |  | 37 975 |  | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
-
 <!-- tableau id=p054-t390 pages=54 -->
-ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
+- **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 
 | Date de signature | Ouvertures › Autorisations d’engagement › Dépenses de personnel | Ouvertures › Autorisations d’engagement › Autres dépenses | Ouvertures › Crédits de paiement › Dépenses de personnel | Ouvertures › Crédits de paiement › Autres dépenses | Annulations › Autorisations d’engagement › Dépenses de personnel | Annulations › Autorisations d’engagement › Autres dépenses | Annulations › Crédits de paiement › Dépenses de personnel | Annulations › Crédits de paiement › Autres dépenses |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1510,10 +1451,8 @@ ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
 | Total |  |  |  | 1 695 546 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
 
-### TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
-
 <!-- tableau id=p054-t517 pages=54 -->
-TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
+- **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 |  | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1523,10 +1462,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- p. 55 -->
 <!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 55 -->
 
-## JUSTIFICATION AU PREMIER EURO
-
 <!-- tableau id=p055-t127 pages=55 -->
-JUSTIFICATION AU PREMIER EURO
+- **Titre** : JUSTIFICATION AU PREMIER EURO
 
 |  |
 | --- |
@@ -1563,10 +1500,9 @@ Dans les charges de personnel 2015 sont comprises les dépenses comptabilisées 
 <!-- p. 56 -->
 <!-- entete-page: 56 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
-### ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
-
-<!-- tableau id=p056-t150 pages=56 unite="(en ETP)" -->
-ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+<!-- tableau id=p056-t150 pages=56 -->
+- **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
+- **Unité** : (en ETP)
 
 | Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements des agents entre prog. du ministère | Mois moyen des entrées | Schéma d’emplois Réalisation | Schéma d’emplois Prévision PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1586,10 +1522,8 @@ Cette évolution traduit une inflexion de la politique de l’emploi, plus restr
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
-### RÉPARTITION DES EMPLOIS PAR SERVICE
-
 <!-- tableau id=p056-t497 pages=56 -->
-RÉPARTITION DES EMPLOIS PAR SERVICE
+- **Titre** : RÉPARTITION DES EMPLOIS PAR SERVICE
 
 | Service | Prévision LFI ETPT | Réalisation ETPT | ETP au 31/12/2015 |
 | --- | --- | --- | --- |
@@ -1602,10 +1536,8 @@ RÉPARTITION DES EMPLOIS PAR SERVICE
 | Total | 782 | 731 | 705 |
 <!-- /tableau -->
 
-### RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
-
 <!-- tableau id=p056-t660 pages=56 -->
-RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
+- **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
 | Numéro et intitulé de l’action / sous-action | Prévision LFI ETPT | Réalisation ETPT |
 | --- | --- | --- |
@@ -1616,10 +1548,8 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- p. 57 -->
 <!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 57 -->
 
-### ÉLÉMENTS SALARIAUX
-
 <!-- tableau id=p057-t142 pages=57 -->
-ÉLÉMENTS SALARIAUX
+- **Titre** : ÉLÉMENTS SALARIAUX
 
 | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions (en millions d’euros) |  |
 | --- | --- |
@@ -1654,10 +1584,8 @@ Le montant total des dépenses sur le titre 2 s’élève à 72,086 M€ (dont 4
 
 Entre 2014 et 2015, la DILA réduit de 1 % (soit 700 K€) ses charges de personnel (72,797 M€ en 2014).
 
-### COÛTS ENTRÉE-SORTIE
-
 <!-- tableau id=p057-t584 pages=57 -->
-COÛTS ENTRÉE-SORTIE
+- **Titre** : COÛTS ENTRÉE-SORTIE
 
 | Catégorie d’emplois | Coûts d’entrée (*) › Prévision | Coûts d’entrée (*) › Réalisation | Coûts de sortie (*) › Prévision | Coûts de sortie (*) › Réalisation |
 | --- | --- | --- | --- | --- |
@@ -1683,10 +1611,8 @@ Le fait que le coût d’entrée des catégories A et des contractuels soit sup�
 
 La spécificité de la DILA est de combiner l’application des augmentations en faveur des agents de la Fonction Publique, applicable à ses personnels titulaires et contractuels de droit public avec les augmentations prévues dans le cadre des conventions collectives de la presse quotidienne, dont relèvent les personnels contractuels de droit privé de l’ex-direction des Journaux Officiels. Pour 2015, aucune mesure d’augmentation générale n’a été mise en œuvre. En 2015, la GIPA a été versée à 29 agents pour un montant de 10 220 €.
 
-### MESURES CATÉGORIELLES
-
 <!-- tableau id=p058-t249 pages=58 -->
-MESURES CATÉGORIELLES
+- **Titre** : MESURES CATÉGORIELLES
 
 | Catégorie ou intitulé de la mesure | ETP concernés | Catégories | Corps | Date d’entrée en vigueur de la mesure | Nombre de mois d’incidence sur 2015 | Coût | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1697,10 +1623,8 @@ MESURES CATÉGORIELLES
 
 La différence de montant des mesures catégorielles entre la prévision inscrite en PAP 2015 (250 000 €) et l’exécution (29 272 €) s’explique par le fait que la revalorisation de la grille des cadres administratifs prévue en 2015 ne s’est finalement pas concrétisée.
 
-### CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
-
 <!-- tableau id=p058-t447 pages=58 -->
-CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
+- **Titre** : CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
 
 |  | Réalisation 2014 | LFI 2015 | Réalisation 2015 |
 | --- | --- | --- | --- |
@@ -1712,10 +1636,8 @@ CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
 | Cotisation employeur au FSPOEIE |  |  |  |
 <!-- /tableau -->
 
-### PRESTATIONS SOCIALES
-
 <!-- tableau id=p058-t588 pages=58 -->
-PRESTATIONS SOCIALES
+- **Titre** : PRESTATIONS SOCIALES
 
 | Type de dépenses | Nombre de bénéficiaires | Prévision | Réalisation |
 | --- | --- | --- | --- |
@@ -1735,10 +1657,8 @@ Le montant des allocations pour perte d’emploi enregistre également une baiss
 <!-- p. 59 -->
 <!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 59 -->
 
-### ACTION SOCIALE – HORS TITRE 2
-
 <!-- tableau id=p059-t150 pages=59 -->
-ACTION SOCIALE – HORS TITRE 2
+- **Titre** : ACTION SOCIALE – HORS TITRE 2
 
 | Type de dépenses | Effectif concerné (ETP) | Réalisation Titre 3 | Réalisation Titre 5 | Total |
 | --- | --- | --- | --- | --- |
@@ -1764,10 +1684,8 @@ De plus, la participation de la DILA aux frais de restauration des agents des si
 <!-- p. 60 -->
 <!-- entete-page: 60 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
-### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
-
 <!-- tableau id=p060-t161 pages=60 -->
-SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
+- **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
 |  | AUTORISATIONS D'ENGAGEMENT |  | CRÉDITS DE PAIEMENT |
 | --- | --- | --- | --- |
@@ -1778,7 +1696,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p060-t403 pages=60 -->
-RESTES À PAYER
+- **Titre** : RESTES À PAYER
 
 |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1812,10 +1730,8 @@ Néanmoins, certaines dépenses nécessitent des engagements pluriannuels géné
 
 ### JUSTIFICATION PAR ACTION
 
-### ACTION N° 01 Pilotage, modernisation et activités numériques
-
 <!-- tableau id=p062-t220 pages=62 -->
-ACTION N° 01 Pilotage, modernisation et activités numériques
+- **Titre** : ACTION N° 01 Pilotage, modernisation et activités numériques
 
 | (y.c. FDC et ADP) | Prévision LFI › Dépenses de personnel | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Dépenses de personnel | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1862,10 +1778,8 @@ L’outil de partage des fichiers FTOPIA a représenté une dépense liée aux f
 
 Les autres charges de gestion ordinaire sont de 603 103 € en AE et 662 168 € en CP. Elles concernent les dépenses d’action sociale pour 533 502 € en AE et 563 294 € en CP, les redevances versées pour les licences informatiques pour 6 822 € en AE et 2 129 € en CP et les intérêts moratoires pour 33 864 € en AE et 34 129 € en CP.
 
-### ACTION N° 02 Promotion et distribution des publications
-
 <!-- tableau id=p063-t719 pages=63 -->
-ACTION N° 02 Promotion et distribution des publications
+- **Titre** : ACTION N° 02 Promotion et distribution des publications
 
 |  | Prévision LFI | Prévision LFI | Prévision LFI | Réalisation | Réalisation | Réalisation |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1877,10 +1791,8 @@ ACTION N° 02 Promotion et distribution des publications
 <!-- p. 64 -->
 <!-- entete-page: 64 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
-### ACTION N° 03 Dépenses de personnel
-
 <!-- tableau id=p064-t175 pages=64 -->
-ACTION N° 03 Dépenses de personnel
+- **Titre** : ACTION N° 03 Dépenses de personnel
 
 | (y.c. FDC et ADP) | Prévision LFI › Dépenses de personnel | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Dépenses de personnel | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1888,10 +1800,8 @@ ACTION N° 03 Dépenses de personnel
 | Crédits de paiement | 75 014 284 | 0 | 75 014 284 | 72 086 216 | 0 | 72 086 216 |
 <!-- /tableau -->
 
-### ACTION N° 04 Convention Etat - Société anonyme de composition et d'impression des journaux officiels
-
 <!-- tableau id=p064-t315 pages=64 -->
-ACTION N° 04 Convention Etat - Société anonyme de composition et d'impression des journaux officiels
+- **Titre** : ACTION N° 04 Convention Etat - Société anonyme de composition et d'impression des journaux officiels
 
 | (y.c. FDC et ADP) | Prévision LFI › Dépenses de personnel | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Dépenses de personnel | Réalisation › Autres titres | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |

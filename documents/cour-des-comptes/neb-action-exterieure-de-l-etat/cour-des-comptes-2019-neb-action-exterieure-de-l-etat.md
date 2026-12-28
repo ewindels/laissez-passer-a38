@@ -175,10 +175,8 @@ Le budget de la mission connaît une baisse de 4,28% à périmètre courant (- 0
 
 Cette évolution est marquée par une baisse du programme 105 (-6 %) et une augmentation pour le programme 347 liée à la tenue en 2019 du sommet du G7.
 
-###### Tableau n° 1 : Les masses budgétaires de la mission (M€)
-
 <!-- tableau id=p011-t310 pages=11 -->
-Tableau n° 1 : Les masses budgétaires de la mission (M€)
+- **Titre** : Tableau n° 1 : Les masses budgétaires de la mission (M€)
 
 | Programmes | LFI AE | LFI CP |
 | --- | --- | --- |
@@ -540,10 +538,8 @@ La progression d’effectifs de la mission par rapport à 2018 est donc à relat
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
 
-###### Tableau n° 2 : Les effectifs du réseau de l’Etat à l’étranger transférés au MEAE en 2019
-
 <!-- tableau id=p032-t206 pages=32 -->
-Tableau n° 2 : Les effectifs du réseau de l’Etat à l’étranger transférés au MEAE en 2019
+- **Titre** : Tableau n° 2 : Les effectifs du réseau de l’Etat à l’étranger transférés au MEAE en 2019
 
 | Ministères | ETP | T2 (masse salariale en M€) | Dont PLF 2019 | Dont T2 du PLF 2019 |
 | --- | --- | --- | --- | --- |
@@ -557,9 +553,9 @@ Tableau n° 2 : Les effectifs du réseau de l’Etat à l’étranger transfér�
 | Ministères sociaux | 2 | 0,1 | 2 | 0,1 |
 | › MTES (y compris DGAC) | 2 | 0,1 | 2 | 0,1 |
 | Total hors MEAE | 411 | 13,8 | 387 | 11,3 |
-<!-- /tableau -->
 
-Source : Direction du budget
+- **Source** : Direction du budget
+<!-- /tableau -->
 
 Les économies résultant de la mise en œuvre du schéma d’emplois ont pu être présentées mais leurs sous-jacents et la stratégie conduite demeurent insuffisamment documentés (cf. supra).
 
@@ -605,19 +601,17 @@ Sur le programme 185 (494,2 M€, soit - 3 % par rapport à 2018), cette baisse 
 
 S’agissant du programme 347, la forte sous-exécution est liée à la tenue du sommet du G7 en 2019. Cette exécution a été marquée par une économie de 33% en exécution par rapport au montant des crédits de la LFI, ce notamment grâce à l’utilisation des marchés pluriannuels passés par le MEAE. Enfin, la direction du Budget indique qu’un suivi pluriannuel de ces dépenses, corrélé à des indicateurs dédiés, mériterait d’être mis en place dès 2020.
 
-###### Tableau n° 3 : Dépenses de fonctionnement de la mission
-
 <!-- tableau id=p034-t553 pages=34 -->
-Tableau n° 3 : Dépenses de fonctionnement de la mission
+- **Titre** : Tableau n° 3 : Dépenses de fonctionnement de la mission
 
 | Titre 3 (CP en M€) | LFI 2018 | Exéc. 2018 | LFI 2019 | Exéc. 2019 | Ecarts en exécution |
 | --- | --- | --- | --- | --- | --- |
 | Dépenses de fonct. de l’État à pér. courant | 478,5 | 429,4 | 387,64 | 371,63 | - 57,8 (- 13 %) |
 | Subventions pour charges de serv. public | 464,0 | 459,0 | 451,34 | 446,68 | - 12,3 (- 3 %) |
 | Total | 942,5 | 888,4 | 838,98 | 818,30 | - 70,1 (- 8 %) |
-<!-- /tableau -->
 
-Source : MEAE.
+- **Source** : MEAE.
+<!-- /tableau -->
 
 <!-- p. 35 -->
 <!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 35 -->
@@ -1139,10 +1133,8 @@ Enfin, le plafond d'emploi de l’Institut français avait augmenté en 2018 du 
 
 ###### Graphique n° 8 : Plafond d’emplois et exécution (en ETPT pour les opérateurs)
 
-###### Tableau n° 4 : Plafonds d’emplois sous plafond des opérateurs (en ETPT)
-
 <!-- tableau id=p062-t421 pages=62 -->
-Tableau n° 4 : Plafonds d’emplois sous plafond des opérateurs (en ETPT)
+- **Titre** : Tableau n° 4 : Plafonds d’emplois sous plafond des opérateurs (en ETPT)
 
 | Opérateurs de la mission | LFI 2016 | Exéc. 2016 | LFI 2017 | Exéc. 2017 | LFI 2018 | Exéc. 2018 | LFI 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1151,9 +1143,9 @@ Tableau n° 4 : Plafonds d’emplois sous plafond des opérateurs (en ETPT)
 | Campus France | 231 | 214 | 229 | 212 | 219 | 218 | 219 |
 | Institut | 143 | 137 | 140 | 140 | 141 | 140 | 141 |
 | Total | 6 872 | 6 701 | 6 846 | 6 616 | 6 765 | 6 528 | 6530 |
-<!-- /tableau -->
 
-Source : MEAE.
+- **Source** : MEAE.
+<!-- /tableau -->
 
 <!-- p. 63 -->
 <!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 63 -->
@@ -1211,10 +1203,8 @@ Référé S2017-2425 du 26 juillet 2017 sur « l’agence pour l’enseignement 
 
 MISSION ACTION EXTÉRIEURE DE L’ÉTAT 65
 
-#### Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
-
 <!-- tableau id=p065-t225 pages=65 -->
-Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
+- **Titre** : Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
 
 | N° 2017 | Recommandation formulée au sein de la note d’exécution budgétaire 2017 | Réponse de l’administration | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- |
@@ -1232,10 +1222,8 @@ l’État). La saisie de la programmation prévisionnelle sur OPB est réalisée
 
 #### Annexe n° 3 : Exécution de la mission
 
-###### 1. Exécution générale de la mission
-
 <!-- tableau id=p067-t222 pages=67 -->
-\1. Exécution générale de la mission
+- **Titre** : 1. Exécution générale de la mission
 
 | En M€ | + | Programme 105 › AE | Programme 105 › CP | Programme 185 › AE | Programme 185 › CP | Programme 151 › AE | Programme 151 › CP | Programme 347 › AE | Programme 347 › CP | Total Mission › AE | Total Mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1260,17 +1248,15 @@ l’État). La saisie de la programmation prévisionnelle sur OPB est réalisée
 | Dégel de crédits |  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Total des crédits disponibles |  | 1 780,9 | 1 775,4 | 694,2 | 694,2 | 366,2 | 367,2 | 17,5 | 17,6 | 2 858,8 | 2 854,4 |
 | Crédits consommés |  | 1 749,8 | 1 750 | 689,7 | 689,7 | 362,9 | 362,9 | 16,6 | 16,6 | 2 819 | 2 819,2 |
-<!-- /tableau -->
 
-Source : MEAE, Chorus présentation Cour.
+- **Source** : MEAE, Chorus présentation Cour.
+<!-- /tableau -->
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
 
-###### 2. Exécution par titre
-
 <!-- tableau id=p068-t184 pages=68 -->
-\2. Exécution par titre
+- **Titre** : 2. Exécution par titre
 
 | M€ | Programme 105 › AE | Programme 105 › CP | Programme 185 › AE | Programme 185 › CP | Programme 151 › AE | Programme 151 › CP | Programme 347 › AE | Programme 347 › CP | Total mission › AE | Total mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1280,14 +1266,12 @@ Source : MEAE, Chorus présentation Cour.
 | T 6 | 746,8 | 746,9 | 124,7 | 124,7 | 118,6 | 118,6 | 0,2 | 0,2 | 990,3 | 990,4 |
 | T 7 | 0,2 | 0,2 |  |  |  |  |  |  | 0,2 | 0,2 |
 | Total | 1 749,8 | 1 750 | 689,7 | 689,7 | 362,9 | 362,9 | 16,6 | 16,6 | 2 819 | 2 819,2 |
+
+- **Source** : MEAE, Chorus présentation Cour.
 <!-- /tableau -->
 
-Source : MEAE, Chorus présentation Cour.
-
-###### 3. Exécution par action et sous-action en hors titre 2
-
 <!-- tableau id=p068-t339 pages=68-69 -->
-\3. Exécution par action et sous-action en hors titre 2
+- **Titre** : 3. Exécution par action et sous-action en hors titre 2
 
 | (HT2) M€ | + | Exécution 2018 › AE | Exécution 2018 › CP | Exécution 2019 › AE | Exécution 2019 › CP | Evolution › AE | Evolution › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1321,10 +1305,8 @@ Source : MEAE, Chorus présentation Cour.
 
 Source : MEAE.
 
-###### 4. Taux d’exécution des crédits disponibles
-
 <!-- tableau id=p069-t351 pages=69 -->
-\4. Taux d’exécution des crédits disponibles
+- **Titre** : 4. Taux d’exécution des crédits disponibles
 
 | M€ | + | Gestion 2018 › Crédits disponibles | Gestion 2018 › Crédits consommés | Gestion 2018 › Conso./crédits disp. | Gestion 2019 › Crédits disponibles | Gestion 2019 › Crédits consommés | Gestion 2019 › Conso./crédits disp. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -1342,9 +1324,9 @@ Source : MEAE.
 | › | CP | 11,6 | 0,08 | 0,7% | 17,6 | 16,6 | 94,3% |
 | › Total Mission | AE | 3 004,8 | 2 962,8 | 98,6% | 2 858,8 | 2 819 | 98,6% |
 | ›› | CP | 2 998,90 | 2 963,4 | 98,8% | 2 854,4 | 2 819 | 98,8% |
-<!-- /tableau -->
 
-Source : MEAE.
+- **Source** : MEAE.
+<!-- /tableau -->
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
@@ -1414,10 +1396,8 @@ La mission a été concernée par une loi de finances rectificative, de nombreux
 <!-- p. 73 -->
 <!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 73 -->
 
-###### Des transferts entrants sur le T2 :
-
 <!-- tableau id=p073-t194 pages=73 -->
-Des transferts entrants sur le T2 :
+- **Titre** : Des transferts entrants sur le T2 :
 
 | programmes | objet | AE | CP |
 | --- | --- | --- | --- |
@@ -1426,7 +1406,7 @@ Des transferts entrants sur le T2 :
 <!-- /tableau -->
 
 <!-- tableau id=p073-t325 pages=73-74 -->
-Des transferts entrants sur le HT2 :
+- **Titre** : Des transferts entrants sur le HT2 :
 
 | programmes | objet | AE | CP |
 | --- | --- | --- | --- |
@@ -1441,10 +1421,8 @@ Des transferts entrants sur le HT2 :
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
 
-###### Transfert sortants (T2) :
-
 <!-- tableau id=p074-t280 pages=74 -->
-Transfert sortants (T2) :
+- **Titre** : Transfert sortants (T2) :
 
 | programme sortant | Programme entrant | ministère | Objet | AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -1452,7 +1430,7 @@ Transfert sortants (T2) :
 <!-- /tableau -->
 
 <!-- tableau id=p074-t363 pages=74 -->
-Transfert sortants (HT2) :
+- **Titre** : Transfert sortants (HT2) :
 
 | programme sortant | Programme entrant | ministère | Objet | AE | CP |
 | --- | --- | --- | --- | --- | --- |
@@ -1466,7 +1444,7 @@ Par décret n° 2019-1313 du 6 décembre 2019, un virement a été effectué du 
 <!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 75 -->
 
 <!-- tableau id=p075-t207 pages=75 -->
-La loi de finances rectificatives n° 2019-1270 du 2 décembre 2019 a procédé aux ouvertures et annulations de crédits suivants :
+- **Titre** : La loi de finances rectificatives n° 2019-1270 du 2 décembre 2019 a procédé aux ouvertures et annulations de crédits suivants :
 
 | Programme | AE ouvertes | CP ouverts | AE annulées | CP annulés |
 | --- | --- | --- | --- | --- |
@@ -1491,10 +1469,8 @@ Source : MEAE.
 <!-- p. 77 -->
 <!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 77 -->
 
-###### 2. Mesures catégorielles et mesures diverses en 2019
-
 <!-- tableau id=p077-t223 pages=77 -->
-\2. Mesures catégorielles et mesures diverses en 2019
+- **Titre** : 2. Mesures catégorielles et mesures diverses en 2019
 
 |  | Catégorie | 2019 |
 | --- | --- | --- |
@@ -1510,17 +1486,15 @@ Source : MEAE.
 | Mesures d’adaptation de la cartographie des primes en administration centrale pour les agents titulaires | G1 | 171 000 |
 | Effet report | G1 et G3 | 350 000 |
 | Total mesures catégorielles |  | 4 162 833 |
-<!-- /tableau -->
 
-Source : MEAE.
+- **Source** : MEAE.
+<!-- /tableau -->
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
 
-###### 3. Dépenses d’intervention des programmes 105, 185 et 151 en 2019
-
 <!-- tableau id=p078-t203 pages=78-80 -->
-\3. Dépenses d’intervention des programmes 105, 185 et 151 en 2019
+- **Titre** : 3. Dépenses d’intervention des programmes 105, 185 et 151 en 2019
 
 |  |  | AE (en M€) | CP (en M€) |
 | --- | --- | --- | --- |
@@ -1689,10 +1663,8 @@ hors ONU
 <!-- p. 83 -->
 <!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ÉTAT 83 -->
 
-###### Les dépenses d’intervention du programme 151 en 2019
-
 <!-- tableau id=p083-t189 pages=83 -->
-Les dépenses d’intervention du programme 151 en 2019
+- **Titre** : Les dépenses d’intervention du programme 151 en 2019
 
 |  | AE (en M€) | CP (en M€) |
 | --- | --- | --- |
@@ -1701,14 +1673,12 @@ Les dépenses d’intervention du programme 151 en 2019
 | › Aides sociales | 13,3 | 13, 3 |
 | › Autres (rapatriements, CFE, CMS, OLES, RP, etc.) | 3,7 | 3,7 |
 | Total des dépenses d'intervention P151 | 118,6 | 118,6 |
+
+- **Source** : MEAE
 <!-- /tableau -->
 
-Source : MEAE
-
-###### 4. Les dépenses d’intervention du programme 185 en 2019
-
 <!-- tableau id=p083-t336 pages=83 -->
-\4. Les dépenses d’intervention du programme 185 en 2019
+- **Titre** : 4. Les dépenses d’intervention du programme 185 en 2019
 
 |  | AE (en M€) | CP (en M€) |
 | --- | --- | --- |
@@ -1717,6 +1687,6 @@ Source : MEAE
 | › Dotations pour opérations aux EAF | 19,8 | 19,8 |
 | › Autres dépenses | 50,6 | 50,6 |
 | Total des dépenses d'intervention P185 | 124,7 | 124,7 |
-<!-- /tableau -->
 
-Source : MEAE
+- **Source** : MEAE
+<!-- /tableau -->

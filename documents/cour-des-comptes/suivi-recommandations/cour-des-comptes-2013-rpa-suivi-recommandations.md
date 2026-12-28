@@ -30,7 +30,6 @@ ANNUEL ANNUEL ANNUEL ANNUEL 2013 2013 2013 2013 Tome II
 # Les suites
 
 <!-- p. 3 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 <!-- sommaire -->
 - Sommaire Pages réponses Introduction — p. 5
@@ -59,7 +58,6 @@ ANNUEL ANNUEL ANNUEL ANNUEL 2013 2013 2013 2013 Tome II
 
 <!-- p. 4 -->
 <!-- entete-page: 4 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 <!-- sommaire -->
 - 4 - Le complexe Cap’ Découverte à Carmaux (Tarn) : un lourd déficit chronique, une indispensable réduction des activités commerciales .......... 521 — p. 531
@@ -68,7 +66,6 @@ ANNUEL ANNUEL ANNUEL ANNUEL 2013 2013 2013 2013 Tome II
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 # Introduction
 
@@ -86,7 +83,6 @@ Dix-huit cas sont ensuite détaillés. Ils sont classés en trois catégories en
 
 <!-- p. 6 -->
 <!-- entete-page: 6 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Chacune des trois catégories est désormais matérialisée par une couleur :
 
@@ -141,7 +137,6 @@ encore trop limités ;
 Arche (EPADESA) : un partage de compétences encore mal défini, des perspectives incertaines ;
 
 <!-- p. 7 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 INTRODUCTION 7
 
@@ -168,7 +163,6 @@ refus persistant du redressement financier ;
 carence.
 
 <!-- p. 9 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 # Le suivi des recommandations
 
@@ -198,7 +192,6 @@ administrations et les organismes contrôlés doivent rendre compte à la Cour d
 
 <!-- p. 10 -->
 <!-- entete-page: 10 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 − en second lieu, au sein même de la Cour, il contribue à
 
@@ -223,7 +216,6 @@ Les recommandations formulées par les chambres régionales et territoriales des
 [^1]: 1 Voir la présentation des indicateurs de ce programme dans le tome III « activités » du présent rapport.
 
 <!-- p. 11 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE SUIVI DES RECOMMANDATIONS 11
 
@@ -231,10 +223,8 @@ L’indicateur est défini comme la part, dans les recommandations les plus sign
 
 ###### Evolution de l’indicateur de suivi des recommandations
 
-###### pour les trois dernières années (2010 à 2012).
-
 <!-- tableau id=p011-t281 pages=11 -->
-pour les trois dernières années (2010 à 2012).
+- **Titre** : pour les trois dernières années (2010 à 2012).
 
 |  | 2010 (suivi 2010 des recommandations formulées en 2007, 2008 et 2009) | 2011 (suivi 2011 des recommandations formulées en 2008, 2009 et 2010) | 2012 (suivi 2012 des recommandations formulées en 2009, 2010 et 2011) |
 | --- | --- | --- | --- |
@@ -253,7 +243,6 @@ Au total, l’indicateur 2012 révèle surtout une stabilité du taux des suites
 
 <!-- p. 12 -->
 <!-- entete-page: 12 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ##### 5 - Un éclairage particulier : les effets des recommandations formulées en 2011 pour deux catégories de travaux
 
@@ -286,7 +275,6 @@ Par exemple, il a été mis un terme à tout recrutement d’ouvrier d’État d
 Trois des recommandations relatives au bilan et aux enseignements de la campagne de lutte contre la grippe A (H1N1) formulées dans le rapport public annuel 2011 ont été mises en œuvre, avec notamment une révision du plan national pandémie grippale afin de l’adapter davantage aux besoins de la gestion de crise et à la gravité de la menace sur le territoire national. En revanche, trois autres recommandations n’ont été que partiellement mises en œuvre, notamment l’organisation d’une
 
 <!-- p. 13 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE SUIVI DES RECOMMANDATIONS 13
 
@@ -297,7 +285,6 @@ Parmi les recommandations partiellement mises en œuvre figurent également cell
 Parmi les recommandations non mises en œuvre, peuvent être citées, entre autres, la non-suppression de la SOVAFIM (société de valorisation foncière et immobilière), dont la Cour a estimé inutile le maintien, le non-réexamen du « quart de place » dont bénéficient les militaires pour leurs transports ferroviaires professionnels et privés ou encore la non-extension - nonobstant quelques mesures prises -  du « coup de rabot » sur les « niches fiscales » à l’ensemble des réductions et crédits d’impôt sur le revenu.
 
 <!-- p. 15 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 # Première partie
 
@@ -310,7 +297,6 @@ Parmi les recommandations non mises en œuvre, peuvent être citées, entre autr
 ### 3. L’équilibre budgétaire de la commune d’Hénin-Beaumont : un rétablissement rapide à consolider
 
 <!-- p. 17 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 # 1 Le service de santé des armées : une
 
@@ -334,7 +320,6 @@ Dans son rapport de 2010, la Cour avait relevé que la formation militaire des p
 
 <!-- p. 18 -->
 <!-- entete-page: 18 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Elle ne représentait qu’environ 4 % de la formation dispensée aux praticiens militaires. En y ajoutant certaines formations médico-militaires et des cours de langue, cette part ne dépassait pas 8 %.
 
@@ -353,7 +338,6 @@ La fusion des deux écoles de praticiens de Lyon et Bordeaux a permis de réduir
 La réduction des dépenses de personnel doit générer des économies annuelles de 3 M€ et celle des dépenses de fonctionnement
 
 <!-- p. 19 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE SERVICE DE SANTÉ DES ARMÉES 19
 
@@ -381,7 +365,6 @@ Les conditions particulières du déploiement en Afghanistan, en particulier la 
 
 <!-- p. 20 -->
 <!-- entete-page: 20 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’objectif de former 150 auxiliaires sanitaires par an a été atteint sur la période 2009-2012 et la cible initiale de 600 personnels formés a été atteinte avant l’échéance de quatre ans.
 
@@ -398,7 +381,6 @@ Contrairement à l’Allemagne, la France ne dispose d’aucune capacité import
 [^2]: 2 Une formation de secours au combat de niveau 1 est, par ailleurs, dispensée à tous les militaires devant partir en opérations extérieures. 3 Un conflit asymétrique est un conflit entre une ou des armées classiques et une guérilla. 4 Module de réanimation pour patient à haute élongation d'évacuation. Ce kit permet la médicalisation rapide d’un des onze avions KC-135 de l’armée de l’air.
 
 <!-- p. 21 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE SERVICE DE SANTÉ DES ARMÉES 21
 
@@ -414,7 +396,6 @@ La complémentarité entre psychologues des armées et psychiatres du service de
 
 <!-- p. 22 -->
 <!-- entete-page: 22 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ### B - Une coopération avec les alliés encore modeste
 
@@ -433,7 +414,6 @@ Si la doctrine française de médicalisation de l'avant privilégie l’action m
 [^5]: 5 Dans les dix minutes suivant la blessure, les gestes de premier secours doivent faire cesser le saignement. Dans l’heure qui suit la blessure, une équipe médicale doit rejoindre le blessé pour le prendre en charge. Dans les deux heures le blessé doit être arrivé, après un transport héliporté médicalisé, au sein d’une structure chirurgicale.
 
 <!-- p. 23 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE SERVICE DE SANTÉ DES ARMÉES 23
 
@@ -455,7 +435,6 @@ En 2011, l’aide médicale aux populations représentait 35 % des consultations
 
 <!-- p. 24 -->
 <!-- entete-page: 24 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ## III - La réforme de la médecine d’unité a été
 
@@ -478,7 +457,6 @@ Au 1er janvier 2011, le service de santé a créé, en remplacement des 316 serv
 [^7]: 7 Certains médecins effectuent un nombre significatif de vacations, d’autres n’en font pas du tout.
 
 <!-- p. 25 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE SERVICE DE SANTÉ DES ARMÉES 25
 
@@ -496,7 +474,6 @@ La réorganisation a été l’occasion d’améliorer la répartition géograph
 
 <!-- p. 26 -->
 <!-- entete-page: 26 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Enfin, la Cour avait constaté en 2010 que les implantations du service de santé outre-mer et à l’étranger étaient surdimensionnées en personnels administratifs et médicaux, dans des proportions que le soutien aux familles des militaires8 n’expliquait pas. Entre 2010 et 2012, les effectifs des directions interarmées du service de santé ont diminué de près de 8 % et le nombre de médecins militaires de 13 %. Cependant, le nombre de militaires à soutenir a décru dans des proportions comparables, si bien que le ratio de soutien n’a que peu évolué.
 
@@ -517,7 +494,6 @@ La recommandation de la Cour consistait, d’autre part, à faire partager par t
 [^8]: 8 À l’étranger, les familles de militaires représentent une partie plus importante de la patientèle du service de santé qu’en métropole.
 
 <!-- p. 27 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE SERVICE DE SANTÉ DES ARMÉES 27
 
@@ -533,7 +509,6 @@ Un tel mécanisme de facturation forfaitaire répondrait en partie à l’object
 
 <!-- p. 28 -->
 <!-- entete-page: 28 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ## IV - Les neuf hôpitaux militaires ont réduit leur déficit et resserré leurs liens avec le système civil de
 
@@ -556,7 +531,6 @@ Afin d’augmenter leur activité, les hôpitaux militaires ont repris la majori
 [^10]: 10 Convention avec le ministère du budget relative à l'aptitude du personnel naviguant de la direction générale des douanes et droits indirects (décembre 2011), convention avec la direction générale de l’aviation civile (DGAC), relative à la prise en charge des visites médicales réglementaires des pilotes demandeurs d'emploi (juillet 2012).
 
 <!-- p. 29 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE SERVICE DE SANTÉ DES ARMÉES 29
 
@@ -578,16 +552,13 @@ Les produits proviennent à 85 % de l’activité de soins au profit de patients
 
 <!-- p. 30 -->
 <!-- entete-page: 30 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Les autres produits (15 % du total) correspondent à la valorisation des prestations des hôpitaux en direction du ministère de la défense (soins aux armées, conseil au commandement, enseignement). Ces « produits régaliens » ne sont pas des recettes versées par le budget du ministère de la défense ; ils ne sont calculés que pour pouvoir déterminer le déficit des hôpitaux militaires. Ils sont eux aussi en augmentation depuis 2009 (+ 31 M€), année où ils étaient particulièrement faibles.
 
 Cependant, les objectifs de produits fixés par le plan de retour à l’équilibre ne sont pas atteints. En 2011, l’écart entre objectif de recettes et recettes exécutées s’élevait à 13 M€. Il pourrait atteindre 20 M€ en 2012, soit un taux d’exécution de 97 % (au lieu de 98 % en 2011). Cet écart à la programmation résulte en grande partie de « produits régaliens » insuffisants (autour de seulement 90 %  seulement de l’objectif), les recettes d’assurance maladie, des mutuelles et des patients évoluant plus conformément au plan de retour à l’équilibre (autour de 98 % de l’objectif).
 
-###### Tableau n° 1 : évolution des recettes des hôpitaux militaires
-
 <!-- tableau id=p030-t396 pages=30 -->
-Tableau n° 1 : évolution des recettes des hôpitaux militaires
+- **Titre** : Tableau n° 1 : évolution des recettes des hôpitaux militaires
 
 | En M€ | 2009 | 2010 | 2011 taux de évolution M€ réalisation* 2009-2011 | 2012** taux de évolution M€ réalisation* 2009-2012 |
 | --- | --- | --- | --- | --- |
@@ -595,7 +566,7 @@ Tableau n° 1 : évolution des recettes des hôpitaux militaires
 | › Extrabudgétaires | 466 | 495 | 503 99 % 8 % | 527 98 % 13 % |
 | › Régaliens | 64 | 91 | 88 92 % 38 % | 88 90 % 38 % |
 
-* Par rapport au plan d’action hospitalier de 2011 ** Projection Source : Cour des comptes, service de santé des armées.
+- **Note** : * Par rapport au plan d’action hospitalier de 2011 ** Projection Source : Cour des comptes, service de santé des armées.
 <!-- /tableau -->
 
 D’un point de vue plus général de maîtrise des coûts de santé publique, il faut noter que le plan de retour à l’équilibre repose sur une hausse des recettes d’assurance maladie d’environ 3,5 % par an pendant cinq ans, soit une croissance supérieure à celle de l’objectif national de dépenses d’assurance maladie (ONDAM) fixé par les lois de financement de la sécurité sociale12.
@@ -607,7 +578,6 @@ En 2011, les charges des hôpitaux militaires atteignent un peu moins de 800 M�
 [^12]: 12 La loi du 28 décembre 2010 de programmation des finances publiques fixe l’augmentation de l’ONDAM à 2,9 % en 2011 et 2,8 % par an en 2012, 2013 et 2014.
 
 <!-- p. 31 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE SERVICE DE SANTÉ DES ARMÉES 31
 
@@ -627,7 +597,6 @@ Les achats non spécifiques devaient être transférés en janvier 2012 aux autr
 
 <!-- p. 32 -->
 <!-- entete-page: 32 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Les hôpitaux militaires ont, par ailleurs, mis en commun entre eux certaines activités (stérilisation, laboratoires de biologie clinique).
 
@@ -639,10 +608,8 @@ Avant de comparer le déficit des hôpitaux militaires à celui des hôpitaux ci
 
 En prenant en compte le retraitement opéré par le service sur les dépenses de pensions et l’absence de paiement de la taxe sur les salaires, le déficit pour 2011 atteint 109 M€, soit 16 % des charges retraitées et 18 % des produits. En comparaison, le déficit des hôpitaux publics civils se limite à 1 % des produits et des charges.
 
-###### Tableau n° 2 : évolution du déficit des hôpitaux militaires
-
 <!-- tableau id=p032-t512 pages=32 -->
-Tableau n° 2 : évolution du déficit des hôpitaux militaires
+- **Titre** : Tableau n° 2 : évolution du déficit des hôpitaux militaires
 
 | En M€ | 2009 | 2010 | 2011 | Evolution 2009-2011 | Evolution 2010-2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -652,14 +619,13 @@ Tableau n° 2 : évolution du déficit des hôpitaux militaires
 | Déficit retraité |  | 121 | 109 |  | -10 % |
 | (en % des charges retraitées) |  | 17 % | 16 % |  |  |
 | (en % des produits) |  | 21 % | 18 % |  |  |
-<!-- /tableau -->
 
-Source : Cour des comptes, service de santé des armées
+- **Source** : Cour des comptes, service de santé des armées
+<!-- /tableau -->
 
 Enfin, la contribution effective du ministère de la défense aux hôpitaux militaires baisse de 15 % entre 2009 et 2011, passant de 43 % à 37 % des dépenses.
 
 <!-- p. 33 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE SERVICE DE SANTÉ DES ARMÉES 33
 
@@ -683,7 +649,6 @@ Au niveau national, le ministre de la défense et le ministre chargé de la sant
 
 <!-- p. 34 -->
 <!-- entete-page: 34 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 En ce qui concerne les relations locales entre le service et le ministère de la santé, une directive du service de santé du 17 janvier 2011 encourage mais encadre fortement les relations entre hôpitaux militaires et ARS.
 
@@ -694,7 +659,6 @@ En matière d’échange d’informations, l’article L. 6147-8 du code de la s
 Si les relations entre agences régionales de santé et hôpitaux militaires se sont améliorées sur la période, certains projets locaux de mutualisation et spécialisation n’ont pas pu voir le jour. Ainsi, la répartition de l’activité de cardiologie entre l’hôpital civil et l’hôpital militaire de Toulon n’a pas prospéré, le service de santé des armées et l’ARS Provence-Alpes-Côte d’Azur se renvoyant la responsabilité de cet échec.
 
 <!-- p. 35 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE SERVICE DE SANTÉ DES ARMÉES 35
 
@@ -714,7 +678,6 @@ Les projets de coopération ou partenariat sont nombreux et les modalités finan
 
 <!-- p. 36 -->
 <!-- entete-page: 36 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Les deux projets de groupements sanitaires les plus avancés ont été signés entre l’hôpital du Val-de-Grâce et le groupement hospitalier Cochin en décembre 2011, d’une part, et entre l’hôpital Robert Picqué de Bordeaux et la maison de santé protestante Bagatelle en mai 2012, d’autre part.
 
@@ -733,7 +696,6 @@ Afin d’améliorer la gestion et de responsabiliser les directeurs d’hôpitau
 Par ailleurs, constatant que les directeurs d’hôpitaux militaires sont des médecins, souvent peu formés à la gestion hospitalière, alors que les directeurs d’hôpitaux civils appartiennent à un corps administratif particulier, le rapport de 2010 soulignait l’importance d’une professionnalisation accrue des directeurs d’hôpitaux militaires. Le service de santé des armées a commencé à réfléchir en août 2010 à la mise en œuvre d’une réelle formation opérationnelle des directeurs d’hôpitaux militaires. Depuis 2011, cette formation profite à une dizaine de médecins-chefs ou officiers d’administration chaque année. Assurée par des enseignants de l’école des hautes études en santé publique, cette formation de quatre semaines aborde notamment l’analyse et le pilotage
 
 <!-- p. 37 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE SERVICE DE SANTÉ DES ARMÉES 37
 
@@ -757,14 +719,12 @@ La Cour invite le service de santé à rationaliser et à spécialiser ses struc
 
 <!-- p. 38 -->
 <!-- entete-page: 38 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 La Cour formule les recommandations suivantes :
 
 \1. poursuivre le redressement des comptes des hôpitaux d’instruction des armées, en améliorant leur articulation avec les autres acteurs de la santé publique ; 2. donner davantage d’autonomie aux directeurs des hôpitaux, dans le respect du contrat opérationnel fixé par l’état-major des armées ; 3. augmenter l’activité de soins et d’urgence des médecins d’unité en leur faisant soigner des patients extérieurs aux armées, sur le modèle des hôpitaux militaires, voire en réduisant le nombre de médecins ; 4. poursuivre les efforts en matière de réduction des coûts de la formation en regroupant à Lyon l’école d’infirmiers et l’école de praticiens ; 5. accélérer autant que possible la mise en place d’un suivi des délais d’évacuation des blessés et la facturation aux militaires et à leurs ayants droit des soins ne relevant pas du service.
 
 <!-- p. 39 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ##### Sommaire des réponses
 
@@ -776,7 +736,6 @@ La Cour formule les recommandations suivantes :
 
 <!-- p. 40 -->
 <!-- entete-page: 40 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 REPONSE DE LA MINISTRE DES AFFAIRES SOCIALES
 
@@ -785,7 +744,6 @@ ET DE LA SANTÉ
 Après lecture attentive de ce document, j’ai l’honneur de vous faire savoir qu’il n’appelle pas de remarque particulière de ma part.
 
 <!-- p. 41 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE SUIVI DES RECOMMANDATIONS 41
 
@@ -807,7 +765,6 @@ Une approche plurielle, aux niveaux national, régional et local, permettra de m
 
 <!-- p. 42 -->
 <!-- entete-page: 42 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Une nouvelle dynamique de transformation du service sera impulsée en faisant porter l’effort d’une part sur les systèmes d’information nécessaires non seulement au suivi des activités mais également à la qualité de leur réalisation, d’autre part sur la formation, dont l’axe opérationnel sera valorisé et le dispositif densifié, et en troisième lieu, sur la gouvernance qui respectera les principes de simplification, de délégation, de décloisonnement et de responsabilisation.
 
@@ -818,7 +775,6 @@ La conduite de ce projet reposera sur le strict respect de l’identité du serv
 La conduite de ce changement se fera en toute transparence grâce à une communication précise et porteuse de sens, tant pour le personnel du SSA que pour les armées, la communauté de défense et la santé publique qui doivent avoir une vision claire de ce que sera le SSA à l’horizon 2020.
 
 <!-- p. 43 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE SUIVI DES RECOMMANDATIONS 43
 
@@ -831,7 +787,6 @@ Plus largement, je considère qu'il n'est pas souhaitable que la stratégie d'é
 Une stratégie marquée par une réduction des charges du SSA et par une concentration de ses hôpitaux sur quelques spécialités médicales, en cohérence avec l'offre de soins locale, m'apparaît plus vertueuse. Le moment me semble opportun pour choisir d'emprunter cette voie. En effet, la définition d'un nouveau contrat opérationnel et l'élaboration de la prochaine loi de programmation militaire offrent l'occasion de reconsidérer le modèle du SSA. Il me semble que le redimensionnement de ses structures et la révision de ses effectifs devraient être engagés à cette occasion.
 
 <!-- p. 45 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 # 2 Le port autonome de la Guadeloupe :
 
@@ -853,7 +808,6 @@ Lors de son précédent contrôle (période 1995-2005), la Cour avait été part
 
 <!-- p. 46 -->
 <!-- entete-page: 46 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 A l’occasion d’un nouveau contrôle (période 2006-2011), la Cour a pu dresser un bilan des actions entreprises par le port, mais aussi d’en apprécier, en partie, les résultats.
 
@@ -876,7 +830,6 @@ Si la circonscription portuaire est répartie sur cinq sites, la quasi-totalité
 Chacune des emprises accueille une activité « cabotage », liée à la nécessité de disposer de lignes maritimes entre les différentes îles. Les infrastructures portuaires jouent en effet un rôle essentiel dans le désenclavement, l’approvisionnement et le développement économique de Marie-Galante et des Saintes.
 
 <!-- p. 47 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE PORT AUTONOME DE LA GUADELOUPE 47
 
@@ -954,7 +907,6 @@ Enfin, le port autonome de la Guadeloupe est particulièrement présent dans le 
 
 <!-- p. 48 -->
 <!-- entete-page: 48 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ##### 2 - Une activité essentiellement portée par le marché guadeloupéen
 
@@ -973,7 +925,6 @@ Si le port n’a pas connu de blocage interne significatif depuis 2005, il reste
 S’agissant de l’activité passagers, là encore subsistent plusieurs obstacles, surtout pour la croisière de transit. Les activités touristiques restent peu développées malgré la volonté affichée au niveau régional. A Pointe-à-Pitre, l’interface ville-port est insuffisamment développée pour accueillir les croisiéristes dans de bonnes conditions, même si, de son
 
 <!-- p. 49 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE PORT AUTONOME DE LA GUADELOUPE 49
 
@@ -1029,7 +980,6 @@ L’évolution du trafic de vrac solide est assez irrégulière. Depuis 2004, ce
 
 <!-- p. 50 -->
 <!-- entete-page: 50 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Le trafic de vrac liquide est constitué à plus de 98 % de produits pétroliers raffinés destinés à la consommation guadeloupéenne (société SARA), au fonctionnement d’une centrale au fuel d’EDF et à la réexportation vers la Guyane.
 
@@ -1043,8 +993,9 @@ Si près de 20 millions de croisiéristes sillonnent chaque année les eaux et l
 
 ###### Graphique n° 2
 
-<!-- tableau id=p050-t568 pages=50 unite="(en nombre de passagers)" -->
-Evolution du trafic de croisiéristes entre 2000 et 2012
+<!-- tableau id=p050-t568 pages=50 -->
+- **Titre** : Evolution du trafic de croisiéristes entre 2000 et 2012
+- **Unité** : (en nombre de passagers)
 
 |  |
 | --- |
@@ -1080,7 +1031,6 @@ Source : Cour des comptes (d’après les statistiques du port)
 [^50]: 50 000
 
 <!-- p. 51 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE PORT AUTONOME DE LA GUADELOUPE 51
 
@@ -1104,7 +1054,6 @@ Ces deux activités restent toutefois soumises au facteur concurrentiel, ainsi q
 
 <!-- p. 52 -->
 <!-- entete-page: 52 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ##### 2 - La forte concurrence dans la Caraïbe
 
@@ -1121,7 +1070,6 @@ Cette situation s’explique, pour une part, par le tracé des routes maritimes 
 Pour autant, la fiabilité du port de la Guadeloupe s’est nettement améliorée depuis 2005. Par ailleurs, les acteurs maritimes portent une
 
 <!-- p. 53 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE PORT AUTONOME DE LA GUADELOUPE 53
 
@@ -1145,7 +1093,6 @@ Les investissements enregistrent quelques décalages avec les prévisions et pr�
 
 <!-- p. 54 -->
 <!-- entete-page: 54 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Le projet d’entreprise 2009-2015 fait apparaître une rupture. A partir de 2013, le programme pluriannuel d’investissements intègre de nouvelles dépenses beaucoup plus élevées qui concernent essentiellement le grand projet de port et certains projets en réflexion (aménagement de la base yachts et nautisme). La nature du financement changera radicalement après 2012. Les investissements qui étaient jusqu’à présent majoritairement financés sur fonds propres du port le seront désormais majoritairement par l’emprunt.
 
@@ -1164,7 +1111,6 @@ Le fait que des navires de 12 000 EVP puissent désormais transiter par le bassi
 A priori, tout semblait désigner l’opérateur historique français CMA-CGM pour être le premier et le plus motivé des candidats à une concession de port de transbordement à Pointe-à-Pitre. Pour sa part, et sans méconnaître la réalité du terrain, le port autonome a estimé que le
 
 <!-- p. 55 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE PORT AUTONOME DE LA GUADELOUPE 55
 
@@ -1194,7 +1140,6 @@ Il en est résulté que si la position géographique de Pointe-à-Pitre est moin
 
 <!-- p. 56 -->
 <!-- entete-page: 56 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Un débat public a ensuite été ouvert à partir d’une réponse du port au nouveau défi régional. Il a été proposé de construire un autre terminal à conteneurs, vis-à-vis du terminal existant de Jarry, capable d’accueillir des navires de 6 500 EVP (au lieu de 2 500 EVP) et de porter les capacités actuelles de stockage de 300 000 EVP à 800 000 EVP.
 
@@ -1215,7 +1160,6 @@ Si le scénario d’un opérateur unique exploitant l’ensemble du terminal ét
 Le 28 septembre 2012, le conseil d’administration du port a finalement décidé de retenir un projet d’extension à 130 M€ avec un terre-plein de 10 hectares et un phasage plus progressif des opérations.
 
 <!-- p. 57 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE PORT AUTONOME DE LA GUADELOUPE 57
 
@@ -1241,7 +1185,6 @@ En revanche, plusieurs changements sont intervenus à la tête du port, avec not
 
 <!-- p. 58 -->
 <!-- entete-page: 58 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ### B - Des avancées de gestion à poursuivre
 
@@ -1262,7 +1205,6 @@ Ces outils ont été mis en place assez tardivement, notamment en raison de l’
 Les modalités de mise en œuvre du contrôle de gestion et du contrôle interne restent encore à mettre au point et à compléter, notamment par la définition d’objectifs cibles et la création d’un contrôle interne comptable et financier. La comptabilité analytique, récemment mise en place, n’est pas encore pleinement opérationnelle et son exploitation n’est pas totalement assurée.
 
 <!-- p. 59 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE PORT AUTONOME DE LA GUADELOUPE 59
 
@@ -1294,7 +1236,6 @@ Ayant sensibilisé ses interlocuteurs aux conséquences d’un mouvement social 
 
 <!-- p. 60 -->
 <!-- entete-page: 60 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Par ailleurs, l’absentéisme (congés hors longue maladie) a été divisé par deux entre 2008 et 2009, et poursuit sa tendance à la baisse Aucun nouveau dispositif spécifique n’ayant été mis en œuvre (la prime d’assiduité existe depuis 1975), cette évolution est à mettre au crédit de l’équipe dirigeante et des actions entreprises pour sensibiliser les agents aux attentes des clients en matière de fiabilité.
 
@@ -1311,7 +1252,6 @@ Sur le plan interne, si les tensions sociales ont pu être désamorcées grâce 
 La situation financière du port est globalement saine. La quasi-totalité des marchandises à destination ou en partance de la Guadeloupe transitant par le port, l’établissement public dispose de recettes confortables et très peu volatiles, quoique dépendantes de la situation économique de l’île. De 2006 à 2011, le port a toujours présenté un résultat net excédentaire (6,76 M€ en 2011) et verse annuellement des dividendes à l’Etat (3,29 M€ au titre de l’exercice 2010).
 
 <!-- p. 61 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE PORT AUTONOME DE LA GUADELOUPE 61
 
@@ -1319,10 +1259,8 @@ Il conviendra toutefois de surveiller sa situation dans les années à venir car
 
 Le port a eu recours à l’emprunt pour financer certains de ses investissements mais son fonds de roulement a diminué de 10 M€ en cinq ans. Aussi, le ratio des dettes financières rapportées à la capacité d’autofinancement est passé de 0,06 en 2006 à 0,57 en 201115.
 
-###### Éléments financiers du port autonome de la Guadeloupe
-
 <!-- tableau id=p061-t312 pages=61 -->
-Éléments financiers du port autonome de la Guadeloupe
+- **Titre** : Éléments financiers du port autonome de la Guadeloupe
 
 | En millions d'euros | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1332,9 +1270,9 @@ Le port a eu recours à l’emprunt pour financer certains de ses investissement
 | Endettement | 0,3 | 0,1 | 2,0 | 5,9 | 5,5 | 5,2 |
 | Trésorerie | 13,5 | 25,0 | 15,9 | 11,0 | 10,0 | 14,7 |
 | Capacité d'autofinancement | 12,3 | 12,2 | 11,5 | 8,0 | 10,7 | 10,4 |
-<!-- /tableau -->
 
-Source : Cour des comptes à partir des comptes financiers du port
+- **Source** : Cour des comptes à partir des comptes financiers du port
+<!-- /tableau -->
 
 Le grand projet de port devrait nettement modifier la structure financière de l’établissement. Dans ce cadre, il est nécessaire que le nouveau grand port maritime parvienne à maîtriser ses dépenses courantes.
 
@@ -1350,7 +1288,6 @@ Cette augmentation s’explique, en grande partie, par des mesures obligatoires 
 
 <!-- p. 62 -->
 <!-- entete-page: 62 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Pour autant, certaines dépenses de fonctionnement doivent être davantage maîtrisées. Les frais de mission ont doublé, passant de 0,15 M€ à 0,3 M€. Les dépenses effectuées au titre des locations mobilières, hors portiques (0,68 M€), sont passées de 0,26 M€ à 0,4 M€. Elles concernent, notamment, la flotte de véhicules en location longue durée pour 20 000 € par mois et les photocopieurs pour 10 000 € par mois, mais également le local de la capitainerie au « World trade center » de Pointe-à-Pitre (87 492 € par an).
 
@@ -1375,7 +1312,6 @@ a) L’augmentation des charges sociales et des salaires de base
 L’augmentation des charges sociales et à caractère social tient à plusieurs facteurs. Si des mesures se sont imposées au port (mutuelle complémentaire santé, prévoyance et retraite supplémentaire), sa politique salariale (augmentation de l’assiette de calcul) et sociale (revalorisation des chèques déjeuner) a également pesé sur les dépenses.
 
 <!-- p. 63 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE PORT AUTONOME DE LA GUADELOUPE 63
 
@@ -1397,7 +1333,6 @@ La majoration pour ancienneté est de plus en plus coûteuse pour le port, en ra
 
 <!-- p. 64 -->
 <!-- entete-page: 64 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 En plus du régime favorable de rémunération, certains agents ont pu bénéficier de pratiques contestables.
 
@@ -1416,7 +1351,6 @@ Après avoir dressé un constat alarmant sur le fonctionnement et la gestion du 
 A l’heure où le port s’apprête à mettre en œuvre les orientations contenues dans le plan d’entreprise, plusieurs de ces avancées devront être confortées. Sa structure financière devant nettement évoluer avec le recours à d’importants emprunts, l’établissement devra optimiser ses outils de gestion et s’attacher à davantage maîtriser certaines dépenses de fonctionnement et de personnel.
 
 <!-- p. 65 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE PORT AUTONOME DE LA GUADELOUPE 65
 
@@ -1433,7 +1367,6 @@ Au terme de son contrôle, la Cour recommande :
 \2. élaborer et mettre en œuvre un plan d’action pour la maîtrise des dépenses de locations mobilières et de frais de mission ; 3. optimiser les outils mis en place dans les domaines du contrôle interne, du contrôle de gestion et de la comptabilité analytique ; 4. respecter le cadrage fixé par la commission interministérielle d'audit salarial du secteur public ; 5. renforcer le contrôle dans le domaine de la commande publique.
 
 <!-- p. 67 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ##### Sommaire des réponses
 
@@ -1446,7 +1379,6 @@ Au terme de son contrôle, la Cour recommande :
 
 <!-- p. 68 -->
 <!-- entete-page: 68 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE COMMUNE DU MINISTRE DE L’ÉCONOMIE ET
 
@@ -1459,7 +1391,6 @@ Nous avons bien pris note des constatations de la Cour sur l'amélioration de la
 Enfin, comme le souligne la Cour, il nous paraît essentiel que le projet de nouveau terminal à conteneurs porté par la direction du port  fasse l'objet d'expertises supplémentaires pour assurer sa rentabilité économique dans un contexte très concurrentiel entre les ports des Caraïbes. En particulier, il paraît indispensable que la direction du port établisse un diagnostic sur les motifs du haut niveau de ses coûts de passage, qui semble largement expliquer son manque de compétitivité par rapport aux autres places portuaires de la région Caraïbe.
 
 <!-- p. 69 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE PORT AUTONOME DE LA GUADELOUPE 69
 
@@ -1483,7 +1414,6 @@ Depuis le 1er janvier 2013, le port autonome de la Guadeloupe a désormais le st
 
 <!-- p. 70 -->
 <!-- entete-page: 70 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 22 février 2012 portant réforme portuaire en Outre-mer et paru au JORF du 2 octobre 2012.
 
@@ -1498,7 +1428,6 @@ Actuellement, les GPM de la Guadeloupe et de la Martinique sont engagés dans de
 L'adaptation du GPM de la Guadeloupe à cette évolution nécessite la création d'un véritable port en eaux profondes, consistant dans un premier temps, à d'importants travaux de dragages permettant l'accueil de navires à plus fort tirant d'eau, puis la réalisation d'infrastructures de quai et de terres pleins. Le projet d'extension du terminal à conteneurs de la Pointe des Grives du GPM de Fort-de-France vise, quant à lui, principalement à étendre les terre-pleins actuels, à allonger le quai
 
 <!-- p. 71 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE PORT AUTONOME DE LA GUADELOUPE 71
 
@@ -1512,7 +1441,6 @@ Telles sont les observations que nous souhaitions porter à votre connaissance.
 
 <!-- p. 72 -->
 <!-- entete-page: 72 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DU MINISTRE DES OUTRE-MER
 
@@ -1525,7 +1453,6 @@ Cette professionnalisation des services du port autonome de Guadeloupe est confo
 Par conséquent, je partage les conclusions du rapport de la Cour qui soulignent une dynamique favorable au développement du port autonome de Guadeloupe. Il conviendra bien sûr de veiller à ce que les efforts engagés soient poursuivis dans les prochaines années, en particulier la maîtrise des dépenses.
 
 <!-- p. 73 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE PORT AUTONOME DE LA GUADELOUPE 73
 
@@ -1557,14 +1484,12 @@ Par contre, nous savons qu’à périmètre comparable, nos dépenses de fonctio
 
 <!-- p. 74 -->
 <!-- entete-page: 74 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Les dépenses supplémentaires observées par la Cour (études, locations, missions, formations…) n’étant que le reflet normal, logique et conjoncturel d’un port bouleversant son fonctionnement, ses habitudes et mettant en œuvre une stratégie nouvelle et ambitieuse.
 
 D’ailleurs, nous recueillons en 2012, les fruits de cette évolution, où dans un contexte de crise économique et de morosité mondiale, le port de la Guadeloupe fait beaucoup plus que résister avec un chiffre d’affaires 2012, 20% plus élevé que celui de 2006, une année historique de record d’activité sur tous nos métiers et en particulier ceux au cœur de notre stratégie et sur des domaines très concurrentiels comme la croisière (+ 75 %) et le transbordement (+ 80 %). Ainsi, si les dépenses courantes ont fortement baissé, celles directement liées au succès des progrès constatés par la Cour, ont eu un prix qui pour nous, est plus à considérer comme un investissement rentable que comme une dépense.
 
 <!-- p. 75 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 # 3 L’équilibre budgétaire de la commune d’Hénin-Beaumont : un rétablissement
 
@@ -1584,7 +1509,6 @@ Le suivi annuel de l’application du plan de redressement établi sur une duré
 
 <!-- p. 76 -->
 <!-- entete-page: 76 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Ce redressement, largement imputable aux efforts supplémentaires demandés aux contribuables d’Hénin-Beaumont, reste précaire.
 
@@ -1599,7 +1523,6 @@ Les recommandations répétées relatives à l’amélioration des pratiques bud
 La mise en œuvre combinée de la procédure de résorption du déficit du compte administratif, et de la procédure de rétablissement de l’équilibre du budget annuel, a permis le suivi efficace du plan de redressement qui a demandé d’importants efforts aux habitants de la commune.
 
 <!-- p. 77 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’ÉQUILIBRE BUDGÉTAIRE  DE LA COMMUNE D’HÉNIN-BEAUMONT 77
 
@@ -1625,7 +1548,6 @@ Ainsi, la part des charges de personnel dans les dépenses de fonctionnement, pa
 
 <!-- p. 78 -->
 <!-- entete-page: 78 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 La seule réduction des charges, aussi énergique fût-elle, ne suffisait cependant pas à rétablir l’équilibre des comptes. Le plan de redressement avait donc prévu une augmentation conséquente de la pression fiscale. Ainsi les taux d’imposition ont-ils augmenté de 19,80 %, entre 2007 et 2009.
 
@@ -1638,7 +1560,6 @@ La rapidité du redressement est liée, pour environ un tiers, aux économies r�
 Source : chambre régionale des comptes de Nord-Pas-de-Calais, Picardie
 
 <!-- p. 79 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’ÉQUILIBRE BUDGÉTAIRE  DE LA COMMUNE D’HÉNIN-BEAUMONT 79
 
@@ -1662,7 +1583,6 @@ La Cour rappelle les recommandations formulées dans l’avis de la chambre rég
 
 <!-- p. 80 -->
 <!-- entete-page: 80 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 \1. veiller à la maîtrise des dépenses de fonctionnement et plus particulièrement de celles relatives aux participations et subventions ; 2. s’assurer que la politique fiscale de la collectivité reste à l’avenir compatible avec un équilibre durable des comptes ; 3. mener une politique d’investissement réaliste, adaptée aux possibilités effectives de mobilisation des financements, dans le cadre d’une maîtrise de l’endettement ; 4. poursuivre les efforts entrepris pour améliorer la gestion et la fiabilité des comptes.
 
@@ -1675,7 +1595,6 @@ La Cour rappelle donc sa recommandation de modifier les dispositions du code gé
 [^18]: 18 La même recommandation est réitérée dans le cas de la commune de Bussy-Saint-Georges évoqué dans la troisième partie (5) du présent tome II.
 
 <!-- p. 81 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ##### Sommaire des réponses
 
@@ -1692,7 +1611,6 @@ Ancien Maire d’Hénin-Beaumont
 
 <!-- p. 82 -->
 <!-- entete-page: 82 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DU MINISTRE DE L’INTÉRIEUR
 
@@ -1703,7 +1621,6 @@ En outre, la Cour souhaite que des enseignements soient tirés des difficultés 
 Je vous informe que je partage entièrement l'analyse de la Cour et suis favorable à ses recommandations. Je souhaite donc que les mesures correspondantes trouvent leur place dans le vecteur législatif qui paraîtra le plus approprié.
 
 <!-- p. 83 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’ÉQUILIBRE BUDGÉTAIRE  DE LA COMMUNE D’HÉNIN-BEAUMONT 83
 
@@ -1723,14 +1640,12 @@ Le Gouvernement examine la possibilité d'insérer des dispositions en ce sens d
 
 <!-- p. 84 -->
 <!-- entete-page: 84 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DU PRÉFET DU PAS-DE-CALAIS
 
 A la lecture de ce document, je n’ai pas d’observations à formuler.
 
 <!-- p. 85 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’ÉQUILIBRE BUDGÉTAIRE  DE LA COMMUNE D’HÉNIN-BEAUMONT 85
 
@@ -1754,19 +1669,16 @@ Fort de cette expérience, si j’avais à faire valoir une recommandation, elle
 
 <!-- p. 86 -->
 <!-- entete-page: 86 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Le respect de ces pratiques rendrait moins aisé de masquer la dégradation financière à l’assemblée délibérante et permettrait à cette dernière d’exercer pleinement ses prérogatives sans attendre la saisine de la chambre des comptes par le Préfet.
 
 <!-- p. 87 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 # Deuxième partie
 
 # La Cour insiste
 
 <!-- p. 89 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 # Chapitre I
 
@@ -1781,7 +1693,6 @@ Le respect de ces pratiques rendrait moins aisé de masquer la dégradation fina
 ### 4. La gestion de l’aqueduc du Grand-Nouméa : une concession inadaptée
 
 <!-- p. 91 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 # 1 Le financement de la formation professionnelle continue : une refonte
 
@@ -1809,7 +1720,6 @@ les entreprises restait à un niveau insuffisant, en raison notamment de la faib
 
 <!-- p. 92 -->
 <!-- entete-page: 92 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 La Cour faisait donc des recommandations pour corriger ces dysfonctionnements : diminution drastique du nombre des OPCA, création de structures propres à mobiliser et à orienter l’effort de formation vers les salariés les moins qualifiés. Elle ajoutait qu’à défaut de progrès significatif dans ce sens, « la question se poserait de façon pressante de transférer la collecte des fonds de la formation professionnelle (…) à un organisme unique, voire aux URSSAF ».
 
@@ -1830,7 +1740,6 @@ La loi du 24 novembre 2009 a créé les conditions nécessaires à la réforme d
 Conformément aux recommandations faites en 2008 par la Cour des comptes, le seuil de collecte nécessaire à l’obtention de l’agrément a été significativement relevé, passant de 15 M€ à 100 M€ annuels. Ce seuil s’entend des sommes versées par les entreprises au titre du plan de formation et des contrats et périodes de professionnalisation. Il ne
 
 <!-- p. 93 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE FINANCEMENT DE LA FORMATION PROFESSIONNELLE CONTINUE 93
 
@@ -1856,7 +1765,6 @@ Pour les sommes dues au titre du plan de formation, l’obligation légale corre
 
 <!-- p. 94 -->
 <!-- entete-page: 94 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 En pratique, la plupart des entreprises de plus de 10 salariés vont au-
 
@@ -1879,7 +1787,6 @@ et 200 M€ et représentent moins de 26 % de la collecte totale prévisionnelle
 [^23]: 23 Source : projet de loi de finances pour 2013. 24 Source : conventions d’objectifs et de moyens, montant prévisionnel de la collecte 2012.
 
 <!-- p. 95 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE FINANCEMENT DE LA FORMATION PROFESSIONNELLE CONTINUE 95
 
@@ -1913,7 +1820,6 @@ du 20 septembre 2011 à 7,4 % du montant global de la collecte. Cette part globa
 
 <!-- p. 96 -->
 <!-- entete-page: 96 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 plafond global un niveau de frais alloué à chaque organisme au vu d’éléments objectivés (typologie des adhérents, performance de gestion, volume d’activité). Ces conventions prévoient, par ailleurs, la production d’indicateurs de gestion permettant aux services de l’État de suivre l’activité de chaque collecteur. Les conventions d’objectifs et de moyens conclues en 2012 ont vu leur objet limité à la question des frais de gestion. Rien pourtant dans la loi du 24 novembre 2009 n’interdit que ces conventions comportent des dispositions plus ambitieuses, relatives notamment aux types de formations financées ou aux publics visés.
 
@@ -1928,7 +1834,6 @@ La situation est, toutefois, assez contrastée d’un organisme à l’autre : p
 Dans ces conditions, la mise en œuvre des conventions d’objectifs et de moyens et le mouvement de restructuration du réseau des OPCA se sont traduits par une  hausse du coût global de la collecte. Celle-ci est
 
 <!-- p. 97 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE FINANCEMENT DE LA FORMATION PROFESSIONNELLE CONTINUE 97
 
@@ -1960,7 +1865,6 @@ Résultant de l’accord national interprofessionnel du 7 janvier 2009 et de la 
 
 <!-- p. 98 -->
 <!-- entete-page: 98 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Comme ce dernier, il est chargé d’une mission de péréquation financière consistant à opérer une redistribution des ressources entre les OPCA en fonction notamment de leurs besoins de financement. Il reçoit, en outre, une mission nouvelle de sécurisation des parcours professionnels consistant à orienter l’effort de formation professionnelle vers les salariés les moins qualifiés ou les plus fragiles ainsi que vers les demandeurs d’emploi. Pour cela, il a la faculté de financer des actions de formation ciblées sur des publics prioritaires et cofinancées par les OPCA, l’Etat ainsi que d’autres partenaires dont les régions.
 
@@ -1973,7 +1877,6 @@ Bien qu’élevées, les ressources du fonds apparaissent fragiles pour deux rai
 D’autre part, le fonds paritaire de sécurisation des parcours professionnels (FPSPP) a été l’objet de la part de l’Etat de deux prélèvements successifs de 300 M€ sur sa trésorerie. Opérés en loi de finances initiale 2011 et 2012, ces prélèvements ont réduit la capacité de financement du fonds.
 
 <!-- p. 99 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE FINANCEMENT DE LA FORMATION PROFESSIONNELLE CONTINUE 99
 
@@ -1995,23 +1898,20 @@ En augmentant les ressources du fonds paritaire de sécurisation des parcours pr
 
 <!-- p. 100 -->
 <!-- entete-page: 100 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ##### La péréquation au regard de la collecte totale au titre de la
 
-##### professionnalisation
-
 <!-- tableau id=p100-t202 pages=100 -->
-professionnalisation
+- **Titre** : professionnalisation
 
 | En M€ | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Décaissements FPSPP (FUP jusqu’en 2009) au titre de la péréquation | 66 | 73 | 48 | 87 | 172 | 264 |
 | Total collecte professionnalisation | 1758 | 1839 | 1887 | 1936 | 1949 | 1935 |
 | Décaissements péréquation/collecte | 3,7 % | 4,0 % | 2,6 % | 4,5 % | 8,8 % | 13,6 % |
-<!-- /tableau -->
 
-Source : fonds paritaire de sécurisation des parcours professionnels (FPSPP)
+- **Source** : fonds paritaire de sécurisation des parcours professionnels (FPSPP)
+<!-- /tableau -->
 
 Malgré l’augmentation des sommes mutualisées, le nombre d’OPCA bénéficiaires de ces transferts restaient faibles en 2010 : 14 OPCA sur les 41 qui étaient alors éligibles.
 
@@ -2024,7 +1924,6 @@ L’un des éléments de nouveauté introduits par le fonds paritaire de sécuri
 Cette fonction a été caractérisée par d’importantes difficultés de démarrage. Si les appels à projets ont pu être lancés dans de bonnes conditions par le fonds, leur mise en œuvre s’est révélée  problématique.
 
 <!-- p. 101 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE FINANCEMENT DE LA FORMATION PROFESSIONNELLE CONTINUE 101
 
@@ -2058,7 +1957,6 @@ Par ailleurs, alors que le FPSPP a notamment été créé dans le but de favoris
 
 <!-- p. 102 -->
 <!-- entete-page: 102 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Cette réforme du système de financement de la formation professionnelle reste toutefois inaboutie. Ainsi, les économies qui étaient attendues de la restructuration des OPCA et de la création des conventions d’objectifs et de moyens ne se sont pas réalisées. Au contraire, les frais de gestion des OPCA ont poursuivi leur hausse en 2012, limitant fortement la portée des mesures prises. L’écart avec les frais de gestion des URSSAF, loin de diminuer, a donc augmenté. Par ailleurs, la création du fonds paritaire de sécurisation des parcours professionnels (FPSPP) a été accompagnée de difficultés de démarrage qui ont restreint son efficacité.
 
@@ -2071,7 +1969,6 @@ La Cour formule les recommandations suivantes :
 \3. rendre plus transparente la redistribution opérée par la péréquation mise en œuvre au sein du FPSPP ; publier le bilan annuel de la péréquation dans l’annexe au projet de loi de finances relatif à la formation professionnelle.
 
 <!-- p. 103 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 #### Sommaire des réponses
 
@@ -2083,7 +1980,6 @@ La Cour formule les recommandations suivantes :
 
 <!-- p. 104 -->
 <!-- entete-page: 104 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE COMMUNE DU MINISTRE DU TRAVAIL, DE L’EMPLOI,
 
@@ -2106,7 +2002,6 @@ En premier lieu, il convient de souligner que, conformément aux objectifs de la
 En second lieu, le niveau de collecte des OPCA ne peut être analysé isolément mais doit être rapporté au nombre d’adhérents contributeurs et à leur volume d’activité. Aussi, il ne peut être déduit a priori une hétérogénéité
 
 <!-- p. 105 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE FINANCEMENT DE LA FORMATION PROFESSIONNELLE CONTINUE 105
 
@@ -2130,7 +2025,6 @@ Si ce nouveau système permet à la fois de pallier les déficiences du précéd
 
 <!-- p. 106 -->
 <!-- entete-page: 106 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 En premier lieu, concernant les moyens alloués dans le cadre des COM, au vu de leur comparaison avec les frais exposés par les OPCA au titre l’année 2010 la Cour des comptes déplore une augmentation des frais de gestion de 14,6 M€, de 2010 à 2012 (soit une progression de 4,2 %).
 
@@ -2151,7 +2045,6 @@ Par ailleurs, et comme évoqué, la réforme a :
 - enfin, le service de proximité à destination des TPE-PME dans certains OPCA s’est étoffé dans le cadre de la mise en œuvre de la réforme avec une augmentation potentielle de 16 M€ (+ 12,49 %) de 2010 à 2012 correspondant notamment à l’embauche de 350 conseillers et un objectif de 90 000 visites de TPE-PME en 2012 (contre 32 000 en 2010).
 
 <!-- p. 107 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE FINANCEMENT DE LA FORMATION PROFESSIONNELLE CONTINUE 107
 
@@ -2173,7 +2066,6 @@ Au vu de ces entretiens et du bilan de la mise en œuvre des COM, la prochaine g
 
 <!-- p. 108 -->
 <!-- entete-page: 108 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 S’agissant des observations relatives au FPSPP
 
@@ -2188,7 +2080,6 @@ Par ailleurs, la convention-cadre 2013-2015 Etat-FPSPP accordera une large place
 Concernant le suivi de l'activité du FPSPP que vous évoquez, la nouvelle convention-cadre porte également des exigences plus fortes qui seront vecteurs de progrès. Il est ainsi prévu que le suivi qualitatif et quantitatif des actions menées dans le cadre de la présente convention soit renforcé.
 
 <!-- p. 109 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE FINANCEMENT DE LA FORMATION PROFESSIONNELLE CONTINUE 109
 
@@ -2208,7 +2099,6 @@ En conclusion, je vous confirme que je resterai particulièrement attentif à la
 
 <!-- p. 110 -->
 <!-- entete-page: 110 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DU PRÉSIDENT DU FONDS PARITAIRE DE SÉCURISATION DES PARCOURS PROFESSIONNELS (FPSPP)
 
@@ -2231,7 +2121,6 @@ Il est indiqué dans le rapport « En augmentant les ressources du FPSPP, la loi
 Les volumes financiers mutualisés n’ont pas évolué dans les proportions indiquées. Les montants plus importants versés par le FPSPP au
 
 <!-- p. 111 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE FINANCEMENT DE LA FORMATION PROFESSIONNELLE CONTINUE 111
 
@@ -2249,7 +2138,6 @@ Enfin cela pose la question de la raison d’être de la mutualisation. Pour jou
 
 <!-- p. 112 -->
 <!-- entete-page: 112 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 2) Sur la fonction de financement de projets à stabiliser
 
@@ -2272,7 +2160,6 @@ Soit un total de projets engagés sur 3 ans  de 1,3 Milliard € alors que les a
 5)  Sur les paiements qui auraient connu un démarrage lent, c’est inhérent à la gestion des projets. En effet les projets sont engagés sur une année, se réalisent majoritairement sur l’année N+1, et donnent lieu à des paiements sur N+2, parfois sur N+3 pour une formation de longue durée (un congé individuel de formation, par exemple). Le rapport relève d’ailleurs que les paiements se sont accélérés sur 2011 avec la mise en place d’avances plus importantes. Les décaissements ont atteint un rythme de croisière en 2012.
 
 <!-- p. 113 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE FINANCEMENT DE LA FORMATION PROFESSIONNELLE CONTINUE 113
 
@@ -2296,7 +2183,6 @@ Au niveau national, le Conseil national de la formation professionnelle tout au 
 
 <!-- p. 114 -->
 <!-- entete-page: 114 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Il est utile, en particulier en période de crise, que soit identifiée une instance opérationnelle de concertation regroupant l’Etat, les conseils régionaux et les partenaires sociaux pour coordonner des actions tant au niveau national, que dans chacune des régions. Les partenaires sociaux notent que des progrès significatifs de coordination ont été enregistrés en 2008 et 2009.
 
@@ -2313,7 +2199,6 @@ Les partenaires sociaux peuvent légitimement demander la transposition dans la 
 Les partenaires sociaux rappellent que la possibilité de conclure des conventions entre l’Etat et les Conseils régionaux n’a pas été reprise en l’Etat par la loi du 24 novembre 2009. Selon les dispositions de celle-ci, seule la convention cadre conclue entre l’Etat et le FPSPP détermine les conditions dans lesquelles de telles conventions peuvent être conclues. L’appel à projet du FPSPP relatif aux projets territoriaux (validé par le Conseil d’Administration du FPSPP en présence du commissaire du gouvernement), en avril 2011, précisait que les projets n’étaient éligibles que sous réserve de la conclusion d’accords de partenariats et de cofinancements avec d’autres acteurs au niveau régional ou local.
 
 <!-- p. 115 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE FINANCEMENT DE LA FORMATION PROFESSIONNELLE CONTINUE 115
 
@@ -2328,7 +2213,6 @@ L’intervention du FPSPP pourra donner lieu à conventionnement entre le fonds 
 Des contacts sont en cours entre le CPNFP et l’association des Régions de France pour déterminer les modalités pratiques de mise en œuvre de ces dispositions dans le courant du premier trimestre 2013 ».
 
 <!-- p. 117 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 # 2 Le 1 % logement : une réforme à
 
@@ -2348,7 +2232,6 @@ C’est dans ce contexte en forte évolution que la Cour a dressé un bilan de l
 
 <!-- p. 118 -->
 <!-- entete-page: 118 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ###### Le 1 % logement et ses acteurs
 
@@ -2371,7 +2254,6 @@ Bien qu’elle n’ait pas pu être complètement mise en œuvre jusqu’à la p
 [^29]: 29 De façon distincte, les collecteurs gèrent des fonds dits non règlementés, principalement constitués par les intérêts des prêts accordés et par les prélèvements dits autorisés qui permettent notamment de couvrir les frais de gestion.
 
 <!-- p. 119 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE 1 %  LOGEMENT 119
 
@@ -2391,7 +2273,6 @@ Selon la direction générale du Trésor, les orientations de l’État récemme
 
 <!-- p. 120 -->
 <!-- entete-page: 120 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ### B - L’ANPEEC, une agence désormais indépendante
 
@@ -2406,7 +2287,6 @@ Dans l’accord national interprofessionnel d’avril 2012, les partenaires soci
 Sans dénier que cette position puisse être fondée, s’agissant des études et du suivi statistique, le ministère chargé du logement souligne que l’organe de contrôle doit disposer des moyens nécessaires pour vérifier la qualité des données qu’il utilise pour assurer ses missions, et que son rôle de suivi statistique et comptable reste, dans les conditions actuelles, indispensable. La direction générale du Trésor estime, de son côté, que « la capacité d’étude de l’ANPEEC participe pleinement d’une activité de contrôle modernisée et tournée vers l’analyse des risques des entités contrôlées. Elle constitue également la base indispensable à
 
 <!-- p. 121 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE 1 %  LOGEMENT 121
 
@@ -2430,7 +2310,6 @@ La Cour souligne que cette nouvelle entité, pour jouer efficacement son rôle, 
 
 <!-- p. 122 -->
 <!-- entete-page: 122 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ### D - La dissolution des associations AEL et APELS
 
@@ -2449,7 +2328,6 @@ Selon un rapport de l’ANPEEC, les fonds attribués à l’une d’entre elles 
 En 2006, la Cour avait recommandé à l’UESL de définir des orientations  pour faire évoluer le nombre et  l’implantation des collecteurs – les comités interprofessionnels du logement (CIL) - en fonction de critères géographiques, économiques et sociaux fixés de façon transparente. En 2009, alors qu’une action commençait à s’engager sur ce point, elle recommandait l’adoption d’un schéma directeur de regroupement afin de prendre en compte la décentralisation et de mettre
 
 <!-- p. 123 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE 1 %  LOGEMENT 123
 
@@ -2467,7 +2345,6 @@ Ayant contrôlé 17 comités interprofessionnels du logement sur 24, l’ANPEEC 
 
 <!-- p. 124 -->
 <!-- entete-page: 124 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Cette réorganisation a donné naissance en métropole à six grands groupes représentant 60 % de la collecte,  neuf CIL en collectant entre 2 % et 5 % et sept en collectant moins de 2 % chacun31.
 
@@ -2486,7 +2363,6 @@ En 2006, la Cour appelait à un effort notable de productivité et d’économie
 [^31]: 31 En Outre-mer, les comités interprofessionnels du logement (CIL) de la Guadeloupe et de la Martinique collectaient respectivement en 2010 2,86 M€ et 1,96 M€, soit 0,19 % et 0,13 % de la collecte nationale.
 
 <!-- p. 125 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE 1 %  LOGEMENT 125
 
@@ -2508,7 +2384,6 @@ L’UESL souligne toutefois que des actions ont été engagées par les comités
 
 <!-- p. 126 -->
 <!-- entete-page: 126 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Selon une enquête réalisée par l’UESL auprès des CIL sur la base des comptes 2010 et 2011 et non entièrement comparable avec les données de l’ANPEEC, les coûts de gestion auraient déjà diminué de 4,5 % en 2011, mais la baisse du ratio « coûts de gestion/ressources annuelles » est plus modeste (- 1,6 %) en raison de la diminution de la collecte.
 
@@ -2523,7 +2398,6 @@ Cette recommandation a été suivie, en 2010, d’une enquête de l’Agence nat
 Le 18 novembre 2010, l’UESL a adopté une recommandation relative à la rémunération et aux conditions de départ des dirigeants des CIL : chaque collecteur doit créer au sein du conseil d’administration un comité des nominations et rémunérations, qui prépare les décisions du conseil et lui rend compte au moins une fois par an ; le comité des rémunérations de l’UESL peut lui demander communication de ses rapports.  Ces comités sont compétents non seulement pour les collecteurs
 
 <!-- p. 127 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE 1 %  LOGEMENT 127
 
@@ -2543,7 +2417,6 @@ Ce sont, toutefois, moins les rémunérations des dirigeants en activité que le
 
 <!-- p. 128 -->
 <!-- entete-page: 128 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 recommandations de l’Union des entreprises et des salariés pour le logement (UESL), et appellent une complète mise en ordre.
 
@@ -2562,7 +2435,6 @@ La moitié des CIL ont établi des contrats de travail comprenant une clause de 
 [^35]: 35 En signant un contrat de retraite à cotisations définies, le salarié et l’entreprise fixent le niveau des cotisations à verser sans pour autant garantir le montant futur de la prestation. Un contrat à prestations définies fixe au contraire un montant que l’entreprise s’engage à verser au futur retraité. 36 Rapport d’activité 2010 de l’ANPEEC, p. 15.
 
 <!-- p. 129 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE 1 %  LOGEMENT 129
 
@@ -2588,7 +2460,6 @@ Une recommandation de l’UESL du 16 février 2010 a fait obligation aux CIL de 
 
 <!-- p. 130 -->
 <!-- entete-page: 130 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 et l’Association pour l’accès aux garanties locatives (APAGL)37. Le fonctionnement de l’ensemble du système sera  audité par l’ANPEEC.
 
@@ -2611,7 +2482,6 @@ participations
 [^37]: 37 L’Association pour l’accès aux garanties locatives (APAGL) ne s’y est pas encore associée. 38 En référence au titre V des clauses statutaires types applicables aux comités interprofessionnels du logement (CIL). 39 La loi d’orientation et de programmation pour la ville et la rénovation urbaine, du 1er août 2003 a modifié les règles de gouvernance des sociétés anonymes d’HLM. Depuis lors, le pilotage de la société est assuré par un « actionnaire de référence » qui détient la majorité des droits de vote : il peut notamment s’agir d’un comité interprofessionnel du logement (CIL).
 
 <!-- p. 131 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE 1 %  LOGEMENT 131
 
@@ -2633,7 +2503,6 @@ Une première combinaison doit être  faite des comptes de l’UESL et des CIL s
 
 <!-- p. 132 -->
 <!-- entete-page: 132 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Des propositions devraient être faites, à l’été 2013, pour une combinaison des comptes de l’UESL, des groupes CIL et de l’Association Foncière Logement, avec certification par des commissaires aux comptes. Ces comptes combinés seraient publiés au printemps 2014.
 
@@ -2652,16 +2521,13 @@ En 2006, la Cour avait souligné que divers éléments convergeaient pour rédui
 Le tableau ci-après illustre ce que la Cour prévoyait dès 2006. La collecte reste à peu près stable, mais les retours sur prêts s’érodent, faisant baisser le total des ressources. Cette diminution des retours sur prêts résulte de la  baisse des fonds utilisés à accorder des prêts du fait de l’augmentation des fonds consacrés au versement de subventions, non remboursables.
 
 <!-- p. 133 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE 1 %  LOGEMENT 133
 
 ##### Tableau n° 1 : ressources de la participation des employeurs à
 
-##### l’effort de construction (PEEC) de 2007 à 2011
-
 <!-- tableau id=p133-t205 pages=133 -->
-l’effort de construction (PEEC) de 2007 à 2011
+- **Titre** : l’effort de construction (PEEC) de 2007 à 2011
 
 | M€ | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -2672,9 +2538,9 @@ l’effort de construction (PEEC) de 2007 à 2011
 | Retour prêts personnes physiques | 1 858 | 1 882 | 1 852 | 1 650 | 1 374 |
 | Total des retours de prêts | 2 519 | 2 531 | 2 614 | 2 350 | 2 026 |
 | Total des ressources | 3 952 | 4 023 | 4 182 | 3 883 | 3 595 |
-<!-- /tableau -->
 
-Source : Agence nationale pour la participation des employeurs à l’effort de construction (ANPEEC) – les données 2011 sont provisoires
+- **Source** : Agence nationale pour la participation des employeurs à l’effort de construction (ANPEEC) – les données 2011 sont provisoires
+<!-- /tableau -->
 
 La participation des employeurs à l’effort de construction (PEEC) nette reçue stagne depuis 2009 : ce n’est d’ailleurs que grâce à la participation obligatoire des employeurs versée sous forme de prêts qu’elle ne diminue pas depuis cette année-là. Le risque n’est pas exclu que la collecte dite définitive (celle versée par les employeurs à titre définitif et non sous forme de prêts) baisse dans les années à venir en raison des perspectives de la situation de l’emploi en France.
 
@@ -2686,7 +2552,6 @@ En 2006, puis de nouveau en 2009, la Cour avait recommandé une évaluation de l
 
 <!-- p. 134 -->
 <!-- entete-page: 134 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 En 2010, elle constatait que la description des emplois du 1 %, arrêtée par décret en application de la loi du 25 mars 2009, était désormais rendue publique, mettant ainsi fin à l’opacité des anciennes conventions. Elle relevait, toutefois, que les choix ne résultaient toujours pas d’une évaluation comparée de l’utilité des emplois, mais plutôt d’un compromis entre les acteurs.
 
@@ -2705,7 +2570,6 @@ Pour chacune des sept catégories, la nature des emplois des fonds correspondant
 Un second décret du même jour  a défini les limites minimale et maximale des enveloppes financières consacrées à chaque grande catégorie d’emplois pour chaque année de 2009 à 2011. Deux nouveaux décrets « emplois » et « enveloppes » du 12 mars 2012 fixent les mêmes éléments pour la période 2012-2014.
 
 <!-- p. 135 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE 1 %  LOGEMENT 135
 
@@ -2717,10 +2581,8 @@ Les emplois ont subi, comme les ressources, une érosion marquée (- 12 %) au co
 
 ##### Tableau n° 2 : emplois de la participation des employeurs à l’effort de
 
-##### construction (PEEC) de 2007 à 2011
-
 <!-- tableau id=p135-t379 pages=135 -->
-construction (PEEC) de 2007 à 2011
+- **Titre** : construction (PEEC) de 2007 à 2011
 
 | M€ | 2007 | 2008 | 2009 | 2010 | 2011 |
 | --- | --- | --- | --- | --- | --- |
@@ -2730,13 +2592,12 @@ construction (PEEC) de 2007 à 2011
 | Total des emplois | 3 738 | 3 807 | 4 113 | 4 160 | 3 604 |
 | Total des ressources | 3 952 | 4 023 | 4 182 | 3 883 | 3 595 |
 | Solde ressources / emplois | 214 | 216 | 69 | - 277 | - 9 |
-<!-- /tableau -->
 
-Source : Cour des comptes, d’après les données de l’Union des entreprises et des salariés pour le logement (UESL) et de l’Agence nationale pour la participation des employeurs à l’effort de construction (ANPEEC) – les données 2011 sont provisoires *Le financement total est de 1 886 M€ en tenant compte de l’utilisation de réserves pour 254 M€. ** Le financement total est de 2 294 M€ en tenant compte de l’utilisation de réserves pour 572 M€.
+- **Source** : Cour des comptes, d’après les données de l’Union des entreprises et des salariés pour le logement (UESL) et de l’Agence nationale pour la participation des employeurs à l’effort de construction (ANPEEC) – les données 2011 sont provisoires *Le financement total est de 1 886 M€ en tenant compte de l’utilisation de réserves pour 254 M€. ** Le financement total est de 2 294 M€ en tenant compte de l’utilisation de réserves pour 572 M€.
+<!-- /tableau -->
 
 <!-- p. 136 -->
 <!-- entete-page: 136 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Les concours aux personnes physiques - prêts comme subventions - ont ainsi baissé presque de moitié en quatre ans ; cette évolution est largement imputable aux  prêts travaux (300 M€ en 2009, 47 M€ en 2011).
 
@@ -2757,7 +2618,6 @@ Des recours contentieux restaient pendants à l’automne 2012 contre plusieurs 
 La contrainte croissante exercée sur les emplois de la PEEC, par la raréfaction de la ressource, rend d’autant plus nécessaire l’évaluation de leur utilité. Les insuffisances relevées sur ce point par la Cour persistent.
 
 <!-- p. 137 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE 1 %  LOGEMENT 137
 
@@ -2779,7 +2639,6 @@ Ces à-coups se retrouvent avec le prêt « pass-foncier »43 dont le flux annue
 
 <!-- p. 138 -->
 <!-- entete-page: 138 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Si les décisions les plus récentes répondent à un souci de mieux
 
@@ -2804,7 +2663,6 @@ activités des CIL, y compris celles liées à l’exécution d’un service pub
 [^46]: 46 Les personnes âgées de moins de trente ans représentent aujourd’hui respectivement plus de la moitié et 40 % des bénéficiaires des avances « loca-pass », des garanties « loca-pass » et des aides « mobili-pass » et prêts « pass-foncier ». 47 Selon les statistiques de l’ANPEEC, 25 % de logements réservés par les comités interprofessionnels du logement (CIL) et offerts en 2010 ont été « rendus pour un tour », c’est-à-dire remis à la disposition des bailleurs faute pour le CIL d’avoir trouvé un locataire dans les délais impartis.
 
 <!-- p. 139 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE 1 %  LOGEMENT 139
 
@@ -2814,10 +2672,8 @@ volumes des prêts et le taux de certains produits - une réduction des provisio
 
 ###### Tableau 3 : trésorerie d’Action Logement :
 
-###### réalisation 2008 à 2010
-
 <!-- tableau id=p139-t310 pages=139 -->
-réalisation 2008 à 2010
+- **Titre** : réalisation 2008 à 2010
 
 | M€ | 2008 | 2009 | 2010 |
 | --- | --- | --- | --- |
@@ -2825,11 +2681,10 @@ réalisation 2008 à 2010
 | Collecte globale au cours de l’année considérée | 1 513 | 1 592 | 1 555 |
 | Trésorerie globale en fin d’année, nette |  |  |  |
 | de la collecte globale enregistrée en cours d’année | 1 924 | 1 729 | 1 100 |
+
+- **Source** : Agence nationale pour la participation des employeurs à l’effort de construction (ANPEEC)
+- **Note** : l’intérêt d’examiner la trésorerie globale en fin d’année, nette du flux de collecte en cours d’année, est de neutraliser l’effet de l’accroissement éventuel de la collecte.
 <!-- /tableau -->
-
-Source : Agence nationale pour la participation des employeurs à l’effort de construction (ANPEEC)
-
-Remarque : l’intérêt d’examiner la trésorerie globale en fin d’année, nette du flux de collecte en cours d’année, est de neutraliser l’effet de l’accroissement éventuel de la collecte.
 
 Selon une projection d’avril 2011, issue d’un modèle utilisé à la fois par la direction générale du Trésor, la direction de l’habitat, de l’urbanisme et des paysages (DHUP) et l’UESL, la trésorerie hors collecte de l’ensemble constitué par l’UESL et les comités interprofessionnels du logement (CIL) devait devenir négative au 31 décembre 2011 et le rester jusqu’en 2016, pour remonter ensuite très progressivement.
 
@@ -2839,7 +2694,6 @@ Ce recours à l'emprunt, pour un nouvel effort de construction de logements soci
 
 <!-- p. 140 -->
 <!-- entete-page: 140 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Il s’agirait d’une débudgétisation, regrettable en tant que telle et, de surcroît, en l’espèce, appuyée sur un endettement d’Action Logement (ce qui n’est pas le cas pour l’ANRU ou l’ANAH). En outre, si cet endettement était utilisé afin de verser des  subventions,  cela pourrait fragiliser la situation financière d’Action Logement, qui n’aurait pas d’actif à inscrire à son bilan en contrepartie de sa dette, ni de produits pour la rembourser, sinon en  préemptant des ressources futures de la PEEC.
 
@@ -2856,7 +2710,6 @@ La logique des regroupements réalisés n’apparaît toutefois pas clairement e
 La connaissance est également incertaine s’agissant des groupes que constituent les comités interprofessionnels du logement (CIL) et leurs
 
 <!-- p. 141 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE 1 %  LOGEMENT 141
 
@@ -2889,7 +2742,6 @@ Pour l’État :
 \9. rendre obligatoire la combinaison des comptes d’un collecteur et des filiales qu’il contrôle.
 
 <!-- p. 143 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ##### Sommaire des réponses
 
@@ -2906,7 +2758,6 @@ Ministre de l’écologie, du développement durable et de l’énergie
 
 <!-- p. 144 -->
 <!-- entete-page: 144 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE COMMUNE DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES ET DU MINISTRE DÉLÉGUÉ AUPRES DU MINISTRE DE
 
@@ -2925,7 +2776,6 @@ Nous souscrivons au constat de la Cour relatif au caractère peu lisible de la s
 Enfin, nous remercions la Cour d'avoir pris en compte les dernières évolutions dans la gouvernance d'Action Logement en soulignant la volonté du Gouvernement d'associer plus largement les partenaires sociaux représentés à l'UESL à la réalisation de ses objectifs de construction de 150 000 logements sociaux par an.
 
 <!-- p. 145 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE 1 %  LOGEMENT 145
 
@@ -2935,7 +2785,6 @@ Ces financements permettront de lisser 1'effort complémentaire consenti par les
 
 <!-- p. 146 -->
 <!-- entete-page: 146 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DE LA MINISTRE DE L’ÉGALITÉ DES TERRITOIRES ET
 
@@ -2954,7 +2803,6 @@ Dans le cadre des réflexions engagées sur la création d'une agence unique de 
 J'estime également que le périmètre d'activité de la nouvelle agence devra être défini dans un souci de lisibilité et d'efficacité de la répartition des missions entre les différents acteurs - services d'administration centrale, services déconcentrés, organismes de contrôle (Cour des comptes, inspections, etc.) et têtes de réseau ou fédérations professionnelles du secteur du logement (Union d'économie sociale du logement - UESL, Union sociale pour l'habitat - USH). L'organisation de la responsabilité des différentes missions (contrôle, pilotage, gestion des suites des contrôles, y compris sanctions, études statistiques, évaluation, études d'impact, etc.) devra ainsi être déterminée dans l'objectif de permettre le contrôle le plus efficient possible, tout en veillant à maîtriser la charge administrative induite sur les entreprises du secteur, ainsi que les capacités de financement de ces missions.
 
 <!-- p. 147 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE 1 %  LOGEMENT 147
 
@@ -2976,7 +2824,6 @@ L'obligation à la publication de comptes de groupe, qui ne peut résulter que d
 
 <!-- p. 148 -->
 <!-- entete-page: 148 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Des dispositions spécifiques relatives aux comptes combinés pourraient ainsi être introduites dans le prochain projet de loi relatif au logement et à l'urbanisme. Ces dispositions constituent toutefois un enjeu particulier dans un contexte marqué par les difficultés récurrentes des collecteurs à produire des balances comptables normées et fiabilisées sur des périmètres beaucoup plus restreints.
 
@@ -2991,7 +2838,6 @@ En outre, si une logique opérationnelle a souvent prévalu sur une logique de t
 Enfin, afin de renforcer davantage les liens entre les CIL et les territoires, la lettre d'engagement mutuel signée le 12 novembre 2012 entre l'État et les partenaires sociaux consacre l'engagement d'Action Logement à « dynamiser sa coopération avec les principaux EPCI dans les bassins d'emplois prioritaires afin d'établir une concertation entre collectivités et partenaires sociaux en vue d'une contractualisation des objectifs en lien avec les services de l'État ».
 
 <!-- p. 149 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE 1 %  LOGEMENT 149
 
@@ -3009,7 +2855,6 @@ Au-delà de la période triennale à venir, la lettre d'engagement mutuel consac
 
 <!-- p. 150 -->
 <!-- entete-page: 150 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 REPONSE DU PRÉSIDENT DE L’AGENCE NATIONALE POUR
 
@@ -3028,7 +2873,6 @@ L’Agence partage avec la Cour l’intérêt d’améliorer la coordination des
 L’Agence et moi-même demeurons naturellement à votre disposition pour toute précision que vous pourriez souhaiter.
 
 <!-- p. 151 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE 1 %  LOGEMENT 151
 
@@ -3060,7 +2904,6 @@ La Cour incite l’UESL à poursuivre la réforme du mouvement. Les Partenaires 
 
 <!-- p. 152 -->
 <!-- entete-page: 152 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Dans cette perspective, le Conseil de surveillance du 3 décembre 2012 a déjà acté :
 
@@ -3087,7 +2930,6 @@ C’est cette divergence de fond qu’il était nécessaire de relever, les Part
 Enfin, l’UESL déplore qu’en dépit de ses remarques sur l’absence de capacité d’études, de statistique et d’évaluation par l’UESL des politiques du mouvement, la Cour ne relève pas la nécessité de renforcer le manque de
 
 <!-- p. 153 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE 1 %  LOGEMENT 153
 
@@ -3106,7 +2948,6 @@ Par ailleurs, si des imperfections peuvent être signalées dans la mise en œuv
 L’UESL remercie la Cour d’avoir noté les mesures prises par le Conseil de surveillance pour restructurer le réseau, encadrer les pratiques de rémunérations et de départ des dirigeants, mettre en place une démarche de suivi des risques du mouvement, engager un pilotage des CIL par objectifs et amorcer une réduction des coûts de fonctionnement.
 
 <!-- p. 155 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 # 3 Le plan de soutien aux banques : un bilan financier encore provisoire, un
 
@@ -3124,7 +2965,6 @@ Une nouvelle crise est intervenue à l’automne 2011 sans que les établissemen
 
 <!-- p. 156 -->
 <!-- entete-page: 156 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 capital souscrite par l’État français à hauteur environ de 2,6 Md€. Les soutiens à ce groupe feront l’objet ultérieurement d’un examen particulier par la Cour.
 
@@ -3143,7 +2983,6 @@ D'autres recommandations anticipaient des chantiers aujourd'hui en cours et non 
 [^49]: 49 Cour des comptes, Les modalités de mise en place de l’Autorité de contrôle prudentiel, communication à la commission des finances de l’Assemblée nationale, octobre 2011. 50 Il s'agit de la future directive européenne Capital requirement directive 4 (CRD 4). 51 Cour des comptes, Rapport public thématique : L’État et le financement de l’économie. Juillet 2012.
 
 <!-- p. 157 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE PLAN DE SOUTIEN AUX BANQUES 157
 
@@ -3163,7 +3002,6 @@ La Cour relevait que dès 2009 l’activité de la Société de prise de partici
 
 <!-- p. 158 -->
 <!-- entete-page: 158 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Le plan de soutien de 2008
 
@@ -3184,7 +3022,6 @@ Depuis mars 2011, ces titres ont été entièrement remboursés. Les derniers re
 [^54]: 54 Le groupe Banque Populaire Caisse d’Epargne (BPCE) est issu de la fusion des groupes Caisse d’Epargne et Banque Populaire au 31 juillet 2009. 55 Les titres super-subordonnés qui sont des obligations à durée indéterminée ont eu pour objectif d’augmenter le ratio des fonds propres de base de chaque banque concernée (cf. rapport de juin 2009, page 56). 56 Les actions de préférence n’ont pas été assorties de droit de vote pour l’État.
 
 <!-- p. 159 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE PLAN DE SOUTIEN AUX BANQUES 159
 
@@ -3206,7 +3043,6 @@ Le conseil d’administration a examiné un rapport à cet effet en octobre 2010
 
 <!-- p. 160 -->
 <!-- entete-page: 160 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Aucune suite n’a été donnée à ce jour aux orientations arrêtées par le conseil d’administration s’agissant des groupes de travail et de l’élaboration d’un cahier des charges.
 
@@ -3227,7 +3063,6 @@ La SFEF a été dotée initialement d’un capital de 50 M€, l’État apporta
 [^59]: 59 Les titres Dexia ont été valorisés fin 2011 sur la base de la valeur moyenne des soixante derniers jours de cours de bourse, soit 0,44 € par action. 60 La valeur résiduelle (87 M€) correspond à l’apport en capital (450 M€), majoré de la marge financière (1 446 M€) et minoré de la dépréciation des titres Dexia (954 M€), de l’impôt sur les sociétés (217 M€), des dividendes versés à l’État (637 M€) et des charges de gestion (0,4 M€).
 
 <!-- p. 161 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE PLAN DE SOUTIEN AUX BANQUES 161
 
@@ -3257,7 +3092,6 @@ administrations publiques en recettes, dépenses et dettes au sens de Maastricht
 
 <!-- p. 162 -->
 <!-- entete-page: 162 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 − la comptabilité patrimoniale décrit les actifs et passifs au bilan
 
@@ -3280,7 +3114,6 @@ b) Le bilan pour l’État au titre de la SFEF
 Le gain budgétaire net pour l’État au titre de la SFEF s’établit à + 1 392 M€, correspondant aux commissions de garantie reversées par la SFEF à l'État dès le moment de la mise en place des prêts en 2008 et 2009, soit 1 409 M€, minorées de l’investissement initial de l’État au capital (17 M€). Les recettes d’impôt sur les sociétés (111 270 € en 2010 et 105 400 € en 2011) sont négligeables dans le calcul ci-dessus.
 
 <!-- p. 163 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE PLAN DE SOUTIEN AUX BANQUES 163
 
@@ -3294,19 +3127,17 @@ c) Le bilan pour l’État des activités de la SPPE et de la SFEF de 2008
 
 ##### Bilan pour l’État des activités de la SPPE et de la SFEF (2008-
 
-##### 2011)
-
 <!-- tableau id=p163-t338 pages=163 -->
-2011)
+- **Titre** : 2011)
 
 | En M€ | Gain budgétaire cumulé | Gain cumulé en comptabilité nationale | Gain ou perte de valeur patrimoniale |
 | --- | --- | --- | --- |
 | SPPE | \+ 404 | \+ 854 | - 363,0 |
 | SFEF | \+ 1 392 | \+ 1 409 | \+ 0,4 |
 | Total | \+ 1 796 | \+ 2 263 | - 362,6 |
-<!-- /tableau -->
 
-Source : comptes SPPE et comptes SFEF de 2008 à 2011, retraitements Cour des comptes
+- **Source** : comptes SPPE et comptes SFEF de 2008 à 2011, retraitements Cour des comptes
+<!-- /tableau -->
 
 Le gain budgétaire pour l’État sur le périmètre de la SPPE et de la SFEF s’établit à + 1 796 M€.
 
@@ -3322,7 +3153,6 @@ Le bilan complet des concours aux établissements de crédit ne peut être dress
 
 <!-- p. 164 -->
 <!-- entete-page: 164 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 a) L’évolution des aides apportées à Dexia
 
@@ -3345,7 +3175,6 @@ Le Crédit Immobilier de France est un groupe bancaire spécialisé dans le fina
 [^62]: 62 Banque PSA Finance a bénéficié de prêts pour un montant de 625 M€ (en contrevaleur euros), dont 520 M€ remboursés en juillet 2012 et 105 M€ à échéance 2014. Le groupe CIF a bénéficié de 291,1 M€ (en contrevaleur euros), dont 86,7 M€ remboursés en juillet 2012 et 204,4 M€ à échéance 2014.
 
 <!-- p. 165 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE PLAN DE SOUTIEN AUX BANQUES 165
 
@@ -3373,7 +3202,6 @@ Une disposition a été inscrite dans la loi de finances rectificative de fin d�
 
 <!-- p. 166 -->
 <!-- entete-page: 166 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Les modalités de garantie en faveur de PSA finance dans la loi de
 
@@ -3386,7 +3214,6 @@ Selon l’exposé des motifs, l’intervention sera réalisée conjointement à 
 Selon l’évaluation présentée par le gouvernement dans le projet de loi, les garanties ne seraient pas éteintes avant la fin de l’année 2019 en retenant une durée maximum de trois ans des émissions garanties. Le montant des rémunérations de garantie pourrait atteindre 400 M€ sur la période 2013 à 2019.
 
 <!-- p. 167 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE PLAN DE SOUTIEN AUX BANQUES 167
 
@@ -3414,7 +3241,6 @@ L’État suit encore aujourd’hui, d’une part, l’évolution des encours de
 
 <!-- p. 168 -->
 <!-- entete-page: 168 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ###### Le processus d’élaboration des reportings adressés à la direction
 
@@ -3439,7 +3265,6 @@ a) Un suivi trop global du secteur public local
 Le secteur public local nécessite aujourd’hui un suivi plus fin. En effet, dans le reporting, les encours de crédit des collectivités territoriales sont consolidés avec ceux d’autres entités publiques, au sein du secteur « administrations publiques locales » (APUL). En particulier, les encours sont agrégés avec ceux des hôpitaux et des organismes de sécurité sociale
 
 <!-- p. 169 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE PLAN DE SOUTIEN AUX BANQUES 169
 
@@ -3461,7 +3286,6 @@ L’évolution des encours de prêts assortis de garanties constitue un indicate
 
 <!-- p. 170 -->
 <!-- entete-page: 170 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Les reportings représentent donc un outil d’alerte et de dialogue avec le secteur bancaire indispensable pour assurer un pilotage précis du suivi du financement de l’économie. La nécessité de maintenir une offre de crédit adéquate en période de faible croissance incite à pérenniser ces suivis et à les adapter afin de permettre une connaissance plus fine de certains segments.
 
@@ -3488,7 +3312,6 @@ Toutefois, au dernier trimestre 2011, une baisse des encours de crédits de tré
 [^67]: 67 Réunissant les entreprises non financières, les particuliers et les administrations publiques locales.
 
 <!-- p. 171 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE PLAN DE SOUTIEN AUX BANQUES 171
 
@@ -3514,7 +3337,6 @@ Concernant le financement des collectivités territoriales, une enveloppe except
 
 <!-- p. 172 -->
 <!-- entete-page: 172 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Dans le domaine du financement d’infrastructures durables, le Fonds d’épargne a engagé plus de 6 Md€ sur 11,5 Md€ d’enveloppes en cours à la fin de 2011.
 
@@ -3535,7 +3357,6 @@ La Médiation du crédit a poursuivi ses activités après 201174. Si le champ d
 [^71]: 71 Communiqué du gouvernement du 17 octobre 2012 annonçant la présentation du projet de loi relatif à la création de la BPI. 72 Etablissements de taille intermédiaire. 73 La Médiation du crédit constitue un recours complémentaire à la médiation interne existant dans les banques. 74 Dans le cadre de deux chartes signées successivement avec la Fédération bancaire française, la première en juillet 2010, la seconde en avril 2011.
 
 <!-- p. 173 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE PLAN DE SOUTIEN AUX BANQUES 173
 
@@ -3553,7 +3374,6 @@ Selon le contrôleur des rémunérations78, les nouvelles dispositions correspon
 
 <!-- p. 174 -->
 <!-- entete-page: 174 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 substantielles. En outre, la concurrence dans l'emploi de ces professionnels se maintient entre les banques et rend malaisée toute modification des fondements du système.
 
@@ -3572,7 +3392,6 @@ Ces différences et imprécisions ont été supprimées à l’occasion de la tr
 [^79]: 79 Ces principes et recommandations ont été édictés par le comité de stabilité financière réunissant les États membres du G20 depuis le sommet de Londres le 2 avril 2009. 80 Cour des comptes, Rapport public thématique : Les concours publics aux établissements de crédits : bilan et enseignement à tirer. Mai 2010, p. 79. 81 Directive ayant modifié les directives 2006/48/CE et 2006/49/CE. 82 Les cadres dirigeants, les fonctions de contrôle, les personnels des filiales, et pas seulement les salariés des marchés financiers. Les salariés qui ont une incidence significative sur le risque sont qualifiés de "preneurs de risque".
 
 <!-- p. 175 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE PLAN DE SOUTIEN AUX BANQUES 175
 
@@ -3592,7 +3411,6 @@ En outre, les entreprises assujetties publient une fois par an les informations 
 
 <!-- p. 176 -->
 <!-- entete-page: 176 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 b) Des pouvoirs de portée contraignante
 
@@ -3617,7 +3435,6 @@ La prolongation de la crise financière depuis octobre 2011 et les conséquences
 En 2011, l’ACP  a engagé à la fois un examen ex post sur les attributions octroyées sur l’exercice 2010 et une investigation ex ante sur la campagne des attributions des rémunérations à verser en 2012 (sur l’exercice 2011). Elle a relevé des disparités dans les politiques conduites selon les établissements, disparités qui ne compromettent pas, de son
 
 <!-- p. 177 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE PLAN DE SOUTIEN AUX BANQUES 177
 
@@ -3643,7 +3460,6 @@ La question des rémunérations a fait l'objet de réglementations dans la plupa
 
 <!-- p. 178 -->
 <!-- entete-page: 178 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 a) L’interprétation des réglementations, facteur d’inégalité de
 
@@ -3664,7 +3480,6 @@ Une revue par les pairs des politiques et des pratiques de rémunération des é
 [^85]: 85 L’Autorité de contrôle prudentiel a procédé à des comparatifs internationaux dans son rapport d’activité 2010.
 
 <!-- p. 179 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE PLAN DE SOUTIEN AUX BANQUES 179
 
@@ -3686,14 +3501,12 @@ Recommandations antérieures :
 
 <!-- p. 180 -->
 <!-- entete-page: 180 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Recommandations nouvelles :
 
 \3. produire à la fin de chaque année à partir de 2013 un état retraçant le bilan pour l’État de la SFEF et de la SPPE ainsi que celui des autres concours financiers aux banques (direction générale du Trésor, Agence des participations de l’État) ; 4. enrichir le compte rendu transmis à l’État afin de suivre les crédits distribués aux collectivités territoriales distinctement de ceux du reste des « administrations publiques locales » (direction générale du Trésor et Banque de France) ; 5. prévoir dans l’organisation de l’Autorité de contrôle prudentiel une cellule permanente de contrôle des rémunérations et assurer un contrôle a priori des attributions de rémunérations variables pour les professionnels et les mandataires sociaux (Autorité de contrôle prudentiel) ; 6. inscrire dans la loi une disposition spécifique aux établissements de crédit sur le vote consultatif des actionnaires en assemblée générale relatif aux  enveloppes de rémunération des professionnels et des mandataires sociaux (État).
 
 <!-- p. 181 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ##### Sommaire des réponses
 
@@ -3707,7 +3520,6 @@ Recommandations nouvelles :
 
 <!-- p. 182 -->
 <!-- entete-page: 182 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE COMMUNE DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES ET DU MINISTRE DÉLÉGUÉ AUPRÈS DU MINISTRE DE
 
@@ -3720,7 +3532,6 @@ La Cour recommande par ailleurs de mettre effectivement en œuvre une procédure
 Sur les perspectives d'évolution du crédit, tout en notant que les évolutions des encours de crédits à l'économie française ont été, compte tenu du contexte macroéconomique, relativement satisfaisantes depuis 2008, la
 
 <!-- p. 183 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE PLAN DE SOUTIEN AUX BANQUES 183
 
@@ -3734,7 +3545,6 @@ Nous partageons par ailleurs pleinement la réflexion de la Cour sur la nécessa
 
 <!-- p. 184 -->
 <!-- entete-page: 184 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 La Cour s'inquiète par ailleurs de l'apparente superposition du médiateur du crédit, du CIRI, des CODEFI et des commissaires au redressement productif. Il s'agit d'abord de dispositifs souples et réactifs, qui ont vocation à utiliser les administrations existantes. Le médiateur du crédit repose ainsi sur le réseau de la Banque de France et les commissaires au redressement productif sur les administrations locales et plus particulièrement les Direccte. La mission du médiateur de crédit, à savoir aider les entreprises à résoudre avec leurs banques des difficultés de financement, a été prolongée au-delà du 31 décembre 2012. La médiation du crédit a, au cours des dernières années, pleinement trouvé son positionnement, en venant utilement compléter le champ d'intervention du CIRI et des CODEFI (restructuration financière et/ou industrielle, pour les entreprises respectivement de plus de 400 salariés / de moins de 400 salariés). Les commissaires au redressement productif sont apparus très récemment. Leur mission est davantage orientée sur l'aspect industriel, pour les entreprises de moins de 400 salariés. Elle s'articule pleinement avec celle des CODEFI.
 
@@ -3743,7 +3553,6 @@ Enfin, sur les questions de rémunération dans le secteur financier, abordées 
 En ce qui concerne les propositions de la Cour tendant à améliorer le cadre réglementaire existant, et notamment à associer les actionnaires aux décisions relatives à la distribution des rémunérations, nous partageons le constat selon lequel le rôle des actionnaires devrait être renforcé s'agissant du contrôle des rémunérations des dirigeants. Il s'agit bien entendu d'une question qui dépasse le secteur bancaire et de l'assurance et concerne
 
 <!-- p. 185 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE PLAN DE SOUTIEN AUX BANQUES 185
 
@@ -3753,7 +3562,6 @@ Nous partageons enfin l'appréciation de la Cour qui relève les difficultés pe
 
 <!-- p. 186 -->
 <!-- entete-page: 186 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DU GOUVERNEUR DE LA BANQUE DE FRANCE
 
@@ -3764,7 +3572,6 @@ S'agissant du recensement des concours au secteur public local, la Banque de Fra
 Concernant l'action de la Banque de France dans la médiation du crédit, je précise que les dossiers actuellement traités émanent pour l'essentiel de TPE ou de PME de petite taille qui ne relèvent ni de l'action du CIRI ou du CODEFI, ni de celle des commissaires au redressement productif.
 
 <!-- p. 187 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE PLAN DE SOUTIEN AUX BANQUES 187
 
@@ -3782,7 +3589,6 @@ Les programmes de contrôle seront poursuivis avec la rigueur et l’intensité 
 
 <!-- p. 188 -->
 <!-- entete-page: 188 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DU PRÉSIDENT DE LA FÉDÉRATION BANCAIRE
 
@@ -3809,7 +3615,6 @@ D’un point de vue pratique, la recommandation relative à la mise en place d�
 La règlementation concernant le contrôle, a priori, des rémunérations variables pour les professionnels et les mandataires sociaux soulève
 
 <!-- p. 189 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE PLAN DE SOUTIEN AUX BANQUES 189
 
@@ -3823,7 +3628,6 @@ Cette question est plus générale. Des réflexions européennes et françaises 
 
 <!-- p. 190 -->
 <!-- entete-page: 190 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DE LA MÉDIATRICE NATIONALE DU CREDIT
 
@@ -3834,7 +3638,6 @@ Ce rapport appelle plusieurs remarques de ma part. En effet, dans le paragraphe 
 \2. Il est à noter que la Médiation est une administration de mission, décentralisée et très souple, reposant sur un accord de place entre la Fédération bancaire française, la Banque de France et l'Etat et s'appuyant sur les réseaux existants au niveau territorial. La Médiation du crédit fonctionne en parfaite complémentarité avec les autres dispositifs d'aide aux entreprises (tels le CIRI, les CODEFI ou les Commissaires au Redressement productif...) et traite pour l'essentiel des dossiers de TPE ou PME qui relèvent de sa seule compétence.
 
 <!-- p. 191 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 # 4 La gestion de l’aqueduc du Grand Nouméa : une concession inadaptée
 
@@ -3842,7 +3645,6 @@ Ce rapport appelle plusieurs remarques de ma part. En effet, dans le paragraphe 
 
 <!-- p. 192 -->
 <!-- entete-page: 192 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Le cadre juridique spécifique
 
@@ -3855,7 +3657,6 @@ Ainsi, l’intercommunalité est régie par un code des communes calédonien, ca
 De même, les concessions de service public des communes ne sont pas encadrées par des dispositions comparables à celles qui s’appliquent en métropole.
 
 <!-- p. 193 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA GESTION DE L’AQUEDUC DU GRAND NOUMEA 193
 
@@ -3877,7 +3678,6 @@ Le contrat et ses enjeux financiers concernant près des deux tiers de la popula
 
 <!-- p. 194 -->
 <!-- entete-page: 194 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Elle a constaté qu’en dépit d’évolutions contractuelles significatives (I), un nouveau mode d’exploitation reste à mettre en place (II).
 
@@ -3892,7 +3692,6 @@ Depuis le rapport de 2008, la Cour et la chambre territoriale constatent un cert
 Cependant, le syndicat et son concessionnaire ne sont toujours pas parvenus à s’accorder sur le système de rémunération du concessionnaire.
 
 <!-- p. 195 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA GESTION DE L’AQUEDUC DU GRAND NOUMEA 195
 
@@ -3916,7 +3715,6 @@ Sur le plan financier, la principale observation de la chambre en 2008 portait s
 
 <!-- p. 196 -->
 <!-- entete-page: 196 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Le montant de cette part garantie, dénommée « abonnement » dans le contrat de concession, est réparti entre les usagers au moyen d’un surprix au m3 qui s’ajoute à leur facture d’eau. Les distributeurs d’eau perçoivent ce surprix et le reversent à la SADET.
 
@@ -3937,7 +3735,6 @@ Les recettes commerciales du concessionnaire apparaissent ainsi de façon plus c
 Dans le cadre de ces nouvelles dispositions, la SADET a vendu aux distributeurs 3,9 millions de m3 (Mm3) d’eau en 2011 contre 3,2 Mm3 en 2008.
 
 <!-- p. 197 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA GESTION DE L’AQUEDUC DU GRAND NOUMEA 197
 
@@ -3965,7 +3762,6 @@ La toile de fond de cette situation est un potentiel commercial très faible en 
 
 <!-- p. 198 -->
 <!-- entete-page: 198 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 En effet, après plus de dix ans de fonctionnement de l’aqueduc, la consommation d’eau du Grand Nouméa progresse beaucoup plus lentement que prévu dans le schéma initial de l’opération. Malgré une augmentation de 38 % de la population - de 118 800 habitants en 1996 à 167 300 habitants en 2009 -, la demande en eau n’a progressé que de 10 % (de 16,5 Mm3 en 1996 à 18,3 Mm3 en 2009).
 
@@ -3984,7 +3780,6 @@ En 2011, la Lyonnaise des Eaux a annoncé qu’elle était prête à céder part
 En retour, le syndicat a évoqué plusieurs hypothèses auprès de la chambre : la résiliation du contrat pour motif d’intérêt général, l’entrée du syndicat au capital de la SADET, via la création d’une société d’économie mixte (SEM), ou la cession de la SADET à des investisseurs extérieurs.
 
 <!-- p. 199 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA GESTION DE L’AQUEDUC DU GRAND NOUMEA 199
 
@@ -4008,7 +3803,6 @@ En cas de rachat partiel ou total, ou du versement d’une indemnité de résili
 
 <!-- p. 200 -->
 <!-- entete-page: 200 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 31 décembre 2010, ainsi que des amortissements de caducité enregistrés par celui-ci, soit 14,4 M€ au 31 décembre 2010.
 
@@ -4023,7 +3817,6 @@ La Cour et la chambre territoriale recommandent dès lors au syndicat de :
 \1. trouver avec l’actuel concessionnaire une solution de remplacement sur des bases plus équilibrées ; 2. s’appuyer sur le développement de l’intercommunalité pour le choix du nouveau mode d’exploitation.
 
 <!-- p. 201 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 #### Sommaire des réponses
 
@@ -4034,10 +3827,8 @@ La Cour et la chambre territoriale recommandent dès lors au syndicat de :
 - Président-directeur général de la société anonyme des eaux de la Tontouta (SADET) — p. 205
 <!-- /sommaire -->
 
-##### Destinataires n’ayant pas répondu
-
 <!-- tableau id=p201-t426 pages=201 -->
-Destinataires n’ayant pas répondu
+- **Titre** : Destinataires n’ayant pas répondu
 
 |  |
 | --- |
@@ -4047,7 +3838,6 @@ Destinataires n’ayant pas répondu
 
 <!-- p. 202 -->
 <!-- entete-page: 202 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DU MINISTRE DE L'INTÉRIEUR
 
@@ -4056,7 +3846,6 @@ J'ai pris connaissance avec le plus grand intérêt du rapport.
 Je vous informe néanmoins que ce dossier relève de la compétence du ministre des outre-mer que vous avez également saisi.
 
 <!-- p. 203 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA GESTION DE L’AQUEDUC DU GRAND NOUMEA 203
 
@@ -4072,7 +3861,6 @@ Les services de l’État se tiennent à la disposition des collectivités de la
 
 <!-- p. 204 -->
 <!-- entete-page: 204 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DU MINISTRE DÉLÉGUÉ AUPRÈS DU MINISTRE DE
 
@@ -4081,7 +3869,6 @@ L’ÉCONOMIE ET DES FINANCES, CHARGÉ DU BUDGET
 Je vous informe que ce rapport n’appelle pas d’observation particulière de ma part.
 
 <!-- p. 205 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA GESTION DE L’AQUEDUC DU GRAND NOUMEA 205
 
@@ -4113,7 +3900,6 @@ Aujourd’hui le poids dans les recettes de l’investissement initial et de son
 
 <!-- p. 206 -->
 <!-- entete-page: 206 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Ce rappel du premier audit de la Chambre territoriale des comptes devrait donc être complété par ces observations et/ou par la réponse du SIVU au rapport d’observations définitives de la Chambre territoriale des comptes du 18 avril 2008, réponse qui récusait catégoriquement cette appréciation de surdimensionnement.
 
@@ -4138,7 +3924,6 @@ A la suite de ces travaux, la SADET a procédé à son initiative à des essais 
 Nous suggérons de remplacer la deuxième phrase qui figure dans un paragraphe  du rapport par « Ce suivi technique a permis d’améliorer la traçabilité et le contrôle par le SIGN des interventions du délégataire ».
 
 <!-- p. 207 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA GESTION DE L’AQUEDUC DU GRAND NOUMEA 207
 
@@ -4168,7 +3953,6 @@ Comme indiqué dans nos commentaires sur la présentation, le ratio établi entr
 
 <!-- p. 208 -->
 <!-- entete-page: 208 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Le rapport signale un bénéfice opérationnel de 20 %.
 
@@ -4193,7 +3977,6 @@ On ne peut donc pas parler de rentabilité excessive du point de vue de Lyonnais
 Nous demandons en conséquence que les commentaires qualitatifs sur le niveau de marge soient revus ou complétés des éléments ci-dessus.
 
 <!-- p. 209 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA GESTION DE L’AQUEDUC DU GRAND NOUMEA 209
 
@@ -4225,7 +4008,6 @@ En résumé, la Cour examine quatre options pour répondre au souhait du SIGN de
 
 <!-- p. 210 -->
 <!-- entete-page: 210 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 De notre point de vue, cette dernière solution ne se heurte à aucune difficulté de nature juridique et nous sommes disposés à en négocier les modalités avec le SIGN.
 
@@ -4258,7 +4040,6 @@ Pour un abonné domestique consommant 240 m3 par an et rémunéré au salaire mi
 La SADET a porté les risques liés au montage du financement et ceux liés à la réalisation assez complexe des travaux. Elle porte aujourd’hui les
 
 <!-- p. 211 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA GESTION DE L’AQUEDUC DU GRAND NOUMEA 211
 
@@ -4283,7 +4064,6 @@ En conclusion :
 - Par comparaison avec les niveaux de prix de la métropole, le prix de l’eau global sur le Grand Nouméa reste modéré, en dépit de l’importance de l’investissement que représente l’aqueduc, qui permet d’assurer la sécurité d’alimentation du Grand Nouméa pour les 30 ans à venir.
 
 <!-- p. 213 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 # Chapitre II
 
@@ -4300,7 +4080,6 @@ En conclusion :
 ### 5. Les téléservices publics de santé : un pilotage toujours insuffisant
 
 <!-- p. 215 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 # 1 La lutte contre le surendettement des particuliers : des progrès encore trop
 
@@ -4318,7 +4097,6 @@ Depuis ces constats, un contrôle de suivi montre que la loi  du 1er juillet 201
 
 <!-- p. 216 -->
 <!-- entete-page: 216 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Le surendettement touche 757 000 ménages92. Chaque année, un flux de plus de 200 000 nouveaux dossiers (232 493 en 2011) doit être traité par les succursales de la Banque de France. Ce phénomène progresse.
 
@@ -4353,7 +4131,6 @@ La situation financière des personnes ayant déposé un dossier de surendetteme
 [^92]: 92 Donnée de juin 2012. Il s’agit du nombre de ménages ayant bénéficié d’une procédure de surendettement, en cours de désendettement et inscrits à ce titre au fichier des incidents de remboursements sur les crédits aux particuliers. 93 La donnée 2012 est provisoire. 94 Ce montant correspond aux propositions des commissions de surendettement, sous réserve de validation par les juges d’instance.
 
 <!-- p. 217 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA LUTTE CONTRE LE SURENDETTEMENT DES PARTICULIERS                              217
 
@@ -4367,7 +4144,6 @@ Le traitement administratif du surendettement a également été modifié. La pr
 
 <!-- p. 218 -->
 <!-- entete-page: 218 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ###### Le traitement du surendettement depuis la loi du 1er juillet 2010
 
@@ -4396,7 +4172,6 @@ mais encore insuffisamment efficient (III) ; − l’accompagnement des personne
 l’État (IV).
 
 <!-- p. 219 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA LUTTE CONTRE LE SURENDETTEMENT DES PARTICULIERS                              219
 
@@ -4422,7 +4197,6 @@ Le remboursement du crédit renouvelable est réduit dans le temps afin de dimin
 
 <!-- p. 220 -->
 <!-- entete-page: 220 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Enfin, le délai au terme duquel un prêteur doit proposer à l’emprunteur de clôturer son crédit renouvelable resté inactif passe de trois à deux ans.
 
@@ -4441,7 +4215,6 @@ En outre, certains établissements de crédit contrôlent mal la publicité prat
 [^96]: 96 L’ordonnance du 21 janvier 2010 portant création de l’Autorité de contrôle prudentiel (ACP) lui confère une mission de contrôle des pratiques commerciales des établissements de crédit.
 
 <!-- p. 221 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA LUTTE CONTRE LE SURENDETTEMENT DES PARTICULIERS                              221
 
@@ -4463,7 +4236,6 @@ Néanmoins, l’impact de la loi sur le surendettement est difficilement mesurab
 
 <!-- p. 222 -->
 <!-- entete-page: 222 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Tout au plus peut-on noter une baisse de la proportion de crédits renouvelables détenus par les ménages surendettés depuis le début de l’année 2011 : 76 % en juin 2012 contre 79 % en mars 2011.
 
@@ -4486,7 +4258,6 @@ Si le législateur n’a pas tranché formellement sur le principe de  la créat
 Le comité chargé de préfigurer la création du registre national des crédits aux particuliers n’avait pas à trancher la question de l’opportunité
 
 <!-- p. 223 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA LUTTE CONTRE LE SURENDETTEMENT DES PARTICULIERS                              223
 
@@ -4506,7 +4277,6 @@ Des comparaisons internationales pourraient également utilement être menées, 
 
 <!-- p. 224 -->
 <!-- entete-page: 224 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ## II - Le pilotage : des lignes directrices mieux
 
@@ -4531,7 +4301,6 @@ Ces avancées vont dans le bon sens. Elles mériteraient d’être complétées 
 Les conditions de mise en œuvre de la loi du 1er juillet 2010 ont été précisées dans une circulaire conjointe des ministres chargés de l’économie et du budget du 29 août 2011. Le préfet et le directeur
 
 <!-- p. 225 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA LUTTE CONTRE LE SURENDETTEMENT DES PARTICULIERS                              225
 
@@ -4549,7 +4318,6 @@ Une très grande convergence existe aujourd’hui entre départements : les éca
 
 <!-- p. 226 -->
 <!-- entete-page: 226 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ### B - Des lacunes dans l’évaluation du surendettement
 
@@ -4570,7 +4338,6 @@ En 2010, la Cour avait ainsi constaté que les administrations publiques étaien
 [^103]: 103 Selon une étude publiée par l’INSEE en octobre 2010, « l’effort énergétique, part allouée aux coûts de l’énergie dans le budget d’un ménage, est près de deux fois plus faible dans l’agglomération parisienne (5,7 % en 2006) qu’en zone rurale (11,3 %) ». Cela tient à des logements plus grands en province et consommateurs d’énergies plus onéreuses.
 
 <!-- p. 227 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA LUTTE CONTRE LE SURENDETTEMENT DES PARTICULIERS                              227
 
@@ -4588,7 +4355,6 @@ Aux coûts de gestion évoqués précédemment, il faut ajouter le montant des a
 
 <!-- p. 228 -->
 <!-- entete-page: 228 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Sur la période comprise entre juillet 2011 et juin 2012, le montant total des dettes publiques et privées effacées dans le cadre de procédures de rétablissement personnel s’élève à 1,3 Md€. Il s’agit de la première estimation réalisée par la Banque de France sur le sujet.
 
@@ -4613,7 +4379,6 @@ Antérieurement, la phase d’instruction devait permettre d’orienter un dossi
 La loi du 1er juillet 2010 a renforcé par deux moyens le pouvoir des commissions. Elle leur a tout d’abord confié la gestion des procédures de rétablissement personnel sans liquidation judiciaire, ce qui a engendré un
 
 <!-- p. 229 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA LUTTE CONTRE LE SURENDETTEMENT DES PARTICULIERS                              229
 
@@ -4633,7 +4398,6 @@ Si les commissions de surendettement, pour les deux tiers des dossiers examinés
 
 <!-- p. 230 -->
 <!-- entete-page: 230 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Plusieurs facteurs expliquent cette évolution. D’une part, les barèmes qui servent à calculer le budget des ménages nécessaire à leur vie courante ont été harmonisés à la hausse. Cela a favorisé, toutes choses égales par ailleurs, une diminution des capacités contributives des personnes surendettées et leur orientation vers une procédure de rétablissement personnel plutôt que vers une phase amiable. D’autre part, il est aujourd’hui plus difficile d’aboutir à un accord car la durée du délai de remboursement maximal a été réduite de dix à huit ans, ce qui restreint la proportion de surendettés qui peuvent répondre à un plan.
 
@@ -4654,7 +4418,6 @@ Le délai de traitement des dossiers de surendettement devrait diminuer, sous l�
 L’examen de la recevabilité des dossiers par la commission de surendettement est une étape cruciale, puisqu’à son issue, le débiteur bénéficie ou non du régime protecteur organisé par le code de la consommation.
 
 <!-- p. 231 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA LUTTE CONTRE LE SURENDETTEMENT DES PARTICULIERS                              231
 
@@ -4674,7 +4437,6 @@ Ces chiffres montrent que la pauvreté et la précarité sociale ne sont pas les
 
 <!-- p. 232 -->
 <!-- entete-page: 232 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 surendettement. Par ailleurs, d’autres facteurs que le niveau de ressources peuvent contribuer à expliquer le surendettement : la séparation, la maladie, l’imprévoyance à gérer son budget, etc.
 
@@ -4693,7 +4455,6 @@ Par ailleurs, les effets suspensifs protecteurs de la recevabilité cessent au t
 Enfin, la loi a limité la durée maximale d’inscription au fichier national des incidents de remboursement des crédits aux particuliers
 
 <!-- p. 233 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA LUTTE CONTRE LE SURENDETTEMENT DES PARTICULIERS                              233
 
@@ -4719,7 +4480,6 @@ Entre 2009 et 2011, la Banque de France a fait face à un accroissement signific
 
 <!-- p. 234 -->
 <!-- entete-page: 234 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Pour répondre à ces enjeux, la Banque de France, dans un premier temps, a privilégié une augmentation de ses effectifs départementaux, de sorte que la productivité n’a pas sensiblement évolué. Le nombre moyen de dossiers traités par agent112 et par an était de 162 en 2009, il est de 155 en 2010 et de 160 en 2011.
 
@@ -4734,7 +4494,6 @@ La Banque de France a intégré ces préoccupations dans son projet de modernisa
 [^112]: 112 Il s’agit du nombre de dossiers traités en un an, rapporté aux effectifs du réseau de la Banque de France dédiés à la gestion du surendettement. 113 Communiqué de presse de la Banque de France du 12 septembre 2012.
 
 <!-- p. 235 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA LUTTE CONTRE LE SURENDETTEMENT DES PARTICULIERS                              235
 
@@ -4760,7 +4519,6 @@ En 2010, la Cour regrettait l’absence de suivi des personnes surendettées, et
 
 <!-- p. 236 -->
 <!-- entete-page: 236 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ##### 1 - Des dispositions législatives de portée réduite
 
@@ -4779,7 +4537,6 @@ Dans le Bas-Rhin, une convention de partenariat a été signée en octobre 2012 
 114La MASP (article L. 331-3 du code de la consommation) concerne les personnes qui perçoivent des prestations sociales et dont la santé ou la sécurité est menacée par les difficultés qu’elles éprouvent à gérer leurs ressources. Elle n’est pas contraignante lorsqu’elle résulte d’un contrat établi entre la personne et le département. Elle est contraignante lorsqu’elle fait suite à une décision du juge d’instance de versement direct au bailleur d’une partie des prestations sociales en règlement des loyers et charges locatives.
 
 <!-- p. 237 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA LUTTE CONTRE LE SURENDETTEMENT DES PARTICULIERS                              237
 
@@ -4803,7 +4560,6 @@ En effet, la prévention du surendettement s’insère dans l’objectif de « l
 
 <!-- p. 238 -->
 <!-- entete-page: 238 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Or, l’absence complète des ministères sociaux fait apparaître que l’Etat n’a pas à ce jour défini d’objectif de réduction du surendettement, de priorités dans les actions préventives à mener, ni précisé les moyens pour accompagner les personnes en difficulté financière. De même, il est resté absent des coopérations entre acteurs locaux, initiées ici et là. À l’avenir, il devrait veiller à ce que celles-ci se généralisent à l’ensemble du territoire, notamment  pour identifier les publics concernés (ménages en grande difficulté financière), évaluer les besoins de formation des travailleurs sociaux et de soutien direct aux personnes déjà surendettées.
 
@@ -4820,7 +4576,6 @@ La Cour réitère cinq de ses précédentes recommandations très partiellement 
 \1. mettre en place une contribution prélevée sur les établissements financiers pour participer au financement du coût du traitement du surendettement, aujourd’hui intégralement  supporté par l’État ; 2. découpler les cartes de crédit des cartes de fidélité en magasin, de sorte qu’un crédit à la consommation ne soit plus contracté à l’insu du débiteur ; 3. intégrer la prévention du surendettement et l’accompagnement des ménages surendettés dans les objectifs du ministère chargé
 
 <!-- p. 239 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA LUTTE CONTRE LE SURENDETTEMENT DES PARTICULIERS                              239
 
@@ -4831,12 +4586,9 @@ Elle y ajoute les deux nouvelles recommandations suivantes :
 \6. harmoniser le délai d’inscription au fichier national des incidents de remboursement des crédits aux particuliers (FICP) et la durée des plans de redressement ; 7. à l’occasion du recours sur l’orientation de la procédure de rétablissement personnel, prévoir la possibilité pour le juge, s’il entend suivre les recommandations de la commission de surendettement, de prononcer immédiatement l’effacement correspondant des dettes.
 
 <!-- p. 241 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
-
-##### Sommaire des réponses
 
 <!-- tableau id=p241-t227 pages=241 -->
-Sommaire des réponses
+- **Titre** : Sommaire des réponses
 
 |  |  |
 | --- | --- |
@@ -4852,7 +4604,6 @@ Sommaire des réponses
 
 <!-- p. 242 -->
 <!-- entete-page: 242 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE COMMUNE DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES, ET DU MINISTRE DÉLÉGUÉ CHARGÉ DU BUDGET ET
 
@@ -4869,7 +4620,6 @@ Enfin, le rapport aborde le sujet du fichier positif. Comme vous le savez, le Pr
 \2. La Cour souligne les améliorations dans le pilotage par 1'Etat de la politique de lutte contre le surendettement via notamment le renouvellement des relations contractuelles avec la Banque de France. La Cour relève toutefois la faiblesse des connaissances sur les parcours des personnes surendettées et les causes du surendettement et préconise un renforcement
 
 <!-- p. 243 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA LUTTE CONTRE LE SURENDETTEMENT DES PARTICULIERS                              243
 
@@ -4885,7 +4635,6 @@ En revanche, nous ne sommes pas favorables à l'harmonisation du délai d'inscri
 
 <!-- p. 244 -->
 <!-- entete-page: 244 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Il s'agissait d'une demande forte des associations que la loi de 2010 était venue satisfaire.
 
@@ -4896,7 +4645,6 @@ Enfin, la suppression du recours sur l'orientation du dossier ou la possibilité
 \4. En matière de suivi et d'accompagnement des personnes surendettées, nous partageons globalement les préoccupations exprimées par la Cour. Nous nous félicitons par conséquent que ces questions aient été au cœur des travaux de la Conférence de lutte contre la pauvreté et pour 1'inclusion sociale pilotée par le ministère des affaires sociales, ce qui a ouvert la voie, comme le recommande la Cour, à une plus grande implication de ce ministère sur ces sujets. Plusieurs propositions concrètes ont ainsi été formulées. Cette question sera bien évidemment traitée dans le cadre du plan pluriannuel de lutte contre la pauvreté.
 
 <!-- p. 245 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA LUTTE CONTRE LE SURENDETTEMENT DES PARTICULIERS                              245
 
@@ -4918,7 +4666,6 @@ La stratégie de prévention du surendettement et d'accompagnement des ménages 
 
 <!-- p. 246 -->
 <!-- entete-page: 246 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 S'agissant plus particulièrement du maintien dans le logement et du traitement du surendettement, la Cour des Comptes estime dans son projet de rapport public annuel, que les textes relatifs au surendettement et au logement ne sont pas articulés. Elle indique en particulier que la recevabilité d'une demande de traitement d'une situation de surendettement implique nécessairement l'interdiction au débiteur de régler ses dettes, y compris ses dettes de loyer alors même que le maintien dans le logement est souvent conditionné au respect d'un plan d'apurement impliquant nécessairement le règlement progressif des dettes de loyer.
 
@@ -4939,7 +4686,6 @@ C'est dans cet esprit que la loi n° 2010-737 du 1er juillet 2010 précitée a p
 C'est dans le même esprit que l'article 93 de la loi de financement de la sécurité sociale pour 2013 étend ces dispositions aux allocataires de
 
 <!-- p. 247 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA LUTTE CONTRE LE SURENDETTEMENT DES PARTICULIERS                              247
 
@@ -4955,7 +4701,6 @@ Enfin, s'agissant de la recommandation n° 3 « Intégrer la prévention du sure
 
 <!-- p. 248 -->
 <!-- entete-page: 248 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DE LA MINISTRE DE L’ÉGALITÉ DES TERRITOIRES
 
@@ -4974,7 +4719,6 @@ Par ailleurs, j'ai également demandé de travailler à une meilleure articulati
 Je discuterai, avec l'ensemble des partenaires concernés, de ces dispositions dans le cadre de la préparation du projet de loi-cadre sur le logement qui a vocation à être examiné par le Parlement en 2013.
 
 <!-- p. 249 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA LUTTE CONTRE LE SURENDETTEMENT DES PARTICULIERS                              249
 
@@ -4992,7 +4736,6 @@ Je rejoins également la préconisation de la Cour d'intégrer la prévention du
 
 <!-- p. 250 -->
 <!-- entete-page: 250 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 De manière générale, il me semble nécessaire de trouver les moyens d'une meilleure coordination entre tous les acteurs impliqués dans la chaîne de prévention des expulsions.
 
@@ -5001,7 +4744,6 @@ Je travaille également à la mise en place d'une politique de lutte contre la p
 Le logement est le poste le plus important des dépenses des ménages. L'action que je suis déterminée à conduire, en particulier la construction de 500 000 logements par an, dont 150 000 logements sociaux, au terme du quinquennat ainsi que les mesures d'ores et déjà prises pour limiter les hausses de loyers à la relocation, vont dans le sens de cette action de prévention des difficultés de nos concitoyens et apportent des réponses concrètes aux problèmes des Français. Je ne relâcherai pas mon effort et serai appelée à proposer dans les mois qui viennent de nouvelles mesures.
 
 <!-- p. 251 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA LUTTE CONTRE LE SURENDETTEMENT DES PARTICULIERS                              251
 
@@ -5016,7 +4758,6 @@ Concernant la question du fichier positif, je partage également l'avis de la Co
 S'agissant de l'étude des phénomènes de surendettement et de leurs évolutions, la Banque a bien noté le souhait exprimé par la Cour que les données et analyses figurant dans les enquêtes typologiques qu'elle réalise fassent l'objet de recoupements avec d'autres statistiques publiques. Cette demande a d'ores et déjà été, pour partie, prise en compte dans la dernière enquête de ce type, publiée en 2011, dans laquelle figurent de tels recoupements, notamment avec les données nationales relatives aux catégories socioprofessionnelles ainsi qu'à la structure des ressources et à la situation vis-à-vis du logement. La Banque prolongera naturellement cette démarche dans les prochaines enquêtes qu'elle sera amenée à réaliser, selon un rythme désormais annuel, sous réserve que les données concernées soient disponibles et pertinentes eu égard à leur nature et à la période à laquelle elles se rapportent. En revanche, comme le relève implicitement la recommandation, la réalisation d'études sur les parcours des ménages pour mieux connaître les déterminants du surendettement ne relève pas de son ressort, les seules informations recueillies dans le cadre du traitement des dossiers ne lui permettant d'ailleurs pas de réaliser de telles études.
 
 <!-- p. 253 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA LUTTE CONTRE LE SURENDETTEMENT DES PARTICULIERS                              253
 
@@ -5048,7 +4789,6 @@ Il s'agit d'une génération de cartes que les établissements bancaires tendent
 
 <!-- p. 254 -->
 <!-- entete-page: 254 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 La loi du 1er juillet 2010 a validé ce type de carte en posant pour principe que le règlement s'exécute cash/comptant sauf à ce que le titulaire choisisse une imputation sur la réserve, c'est-à-dire en mettant en œuvre le crédit renouvelable. Cette protection repose donc sur la prétendue liberté de choix que peut exercer l'usager au moment du règlement ; or, cette liberté paraît éminemment insuffisante à protéger les usagers contre le risque du mal-endettement lié à une modalité qui apparaît facteur de « l'argent-tentation », « l'argent facile ».
 
@@ -5069,7 +4809,6 @@ Or, en certains cas, il eût été facile d'éviter le recours à une telle proc
 Certes l'article L. 313-12 du code de la consommation permet en ce cas une suspension temporaire. Mais force est de constater que, ce mécanisme demeurant trop souvent ignoré, les intéressés y recourent peu ; surtout, ils entrent dans un enlisement qui les conduit alors à chercher une solution dans la souscription d'autres prêts ou à subir les recouvrements et procédures. Ce qui mène au surendettement alors même que le problème initial était temporaire et susceptible d'une solution plus adaptée en intervenant dès l'origine du trouble. Ceci est tout particulièrement
 
 <!-- p. 255 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA LUTTE CONTRE LE SURENDETTEMENT DES PARTICULIERS                              255
 
@@ -5083,7 +4822,6 @@ L'Afub formule donc le vœu que la réflexion guidant la prévention des risques
 
 <!-- p. 256 -->
 <!-- entete-page: 256 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 REPONSE DE LA DIRECTRICE GÉNÉRALE DE LA FÉDÉRATION BANCAIRE FRANÇAISE (FBF)
 
@@ -5096,7 +4834,6 @@ La FBF souhaite s’associer à la réflexion engagée par la Cour des comptes e
 La Cour des comptes dans ce document fait, à plusieurs reprises, le constat que « l’ampleur et la nature du surendettement ont évolué sensiblement ces dernières années … [qui] s’explique plus fréquemment par des difficultés sociales qui pèsent structurellement sur le niveau de ressources des ménages ». Elle fait donc un lien entre la détérioration de la conjoncture économique (poids plus important de la « précarité de l’emploi, précarité sociale »), « l’insuffisance structurelle de ressources » et la croissance des situations de surendettement, en soulignant « l’appauvrissement croissant des surendettés ». La Cour cite également à juste titre « d’autres facteurs que le niveau de ressources [qui] peuvent contribuer à expliquer le surendettement : la séparation, la maladie, l’imprévoyance à gérer son budget ». La FBF partage cette analyse d’une précarisation croissante d’une partie de la population, sans lien avec le crédit et le moment de son octroi. A noter que le graphique sur l’évolution du 116 Document accessible via ce lien : http://www.fbf.fr/fr/files/92ME28/Inclusion-bancaire-et-lutte-contre-le-surendettement-20112012.pdf
 
 <!-- p. 257 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA LUTTE CONTRE LE SURENDETTEMENT DES PARTICULIERS                              257
 
@@ -5112,7 +4849,6 @@ Le profil ainsi tracé de personnes à très faibles revenus, seules, sans emplo
 
 <!-- p. 258 -->
 <!-- entete-page: 258 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 La FBF invite la Cour à prendre en compte dans toute son analyse cette réalité et soutient les préconisations visant à développer les études pour mieux comprendre les chemins menant au surendettement et identifier ainsi les indicateurs d’alerte réellement pertinents pour adapter les dispositifs de prévention, d’accompagnement afin d’agir aux moments clés.
 
@@ -5127,7 +4863,6 @@ Pour illustrer l’importance de l’évolution touchant plus spécifiquement l�
 [^117]: 117 Comité consultatif du secteur financier rassemblant notamment les représentants des associations de consommateurs, des professionnels de la banque, de l’assurance, des établissements de crédit spécialisés, des intermédiaires et également du Parlement. 118 http://www.banque-france.fr/ccsf/fr/publications/telechar/avis_r/avis-ccsf-loi-credit-conso-15novembre-2012.pdf.
 
 <!-- p. 259 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA LUTTE CONTRE LE SURENDETTEMENT DES PARTICULIERS                              259
 
@@ -5147,7 +4882,6 @@ développement  ci-dessous rappelle les mesures de la loi Lagarde (extrait du ra
 
 <!-- p. 260 -->
 <!-- entete-page: 260 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Au-delà de la vérification de la solvabilité à proprement parler, de très nombreuses mesures ont été prises pour « responsabiliser » les prêteurs :
 
@@ -5164,7 +4898,6 @@ S’il peut y avoir encore des progrès dans l’application du nouveau cadre pa
 Même si des mesures issues de cette loi sont venues améliorer le traitement du surendettement, on ne peut attendre de ce cadre nouveau pour le crédit, qu’il agisse sur les déterminants fondamentaux du surendettement, qui sont manifestement pour l’essentiel postérieurs et extérieurs à l’octroi de crédit comme cela est décrit dans le paragraphe sur les origines du surendettement. Malgré ces analyses pourtant présentes dans le document de la Cour, cette dernière semble encore s’étonner que la baisse du crédit à la consommation soit « sans effet mesurable à ce jour sur le surendettement ». Cela n’a pourtant rien de surprenant à la lecture de ce qui précède, et au fait qu’il n’existe pas de corrélation en France entre la production de crédit à la consommation et l’évolution du surendettement.
 
 <!-- p. 261 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA LUTTE CONTRE LE SURENDETTEMENT DES PARTICULIERS                              261
 
@@ -5180,7 +4913,6 @@ La Cour des comptes suggère avec pertinence de mener des comparaisons internati
 
 <!-- p. 262 -->
 <!-- entete-page: 262 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 d’experts, qui a montré la très grande variété de fichiers en Europe, tant par leur finalité, par leur mode de fonctionnement, par leur périmètre, sans qu’il soit possible d’établir un lien de causalité entre surendettement et nature du fichier. Si on cherche une configuration culturelle, juridique proche de celle de la France, il faut alors regarder en Belgique, où un fichier positif existe depuis 2004. Au mieux ce fichier a eu un impact nul sur les chiffres du surendettement (pourtant on note une augmentation trois fois supérieures du nombre de dossiers de surendettement en Belgique par rapport à la France entre 2006 et 2010, sans différence sur le montant moyen quasi identique mais avec un ratio très défavorable en Belgique par rapport au montant moyen de l’endettement en crédit des ménages), mais il a surtout amené à plus d’endettement des ménages par le crédit sans réelle croissance de l’accès à de nouveaux emprunteurs car ces crédits ont été souscrits pour l’essentiel par les personnes déjà endettées (cf. étude du Professeur Georges Gloukoviezoff). Face au problème manifeste d’efficacité, la Banque Nationale de Belgique a recherché d’autres solutions. Elle a notamment publié une étude démontrant un lien prédictif fort entre les retards de paiement en téléphonie mobile et les impayés de crédit.
 
@@ -5193,7 +4925,6 @@ La FBF partage le constat de la Cour des comptes quant au manque d’ « étude 
 La Cour des comptes propose de mettre en place une contribution des établissements de crédit pour financer le coût des procédures de surendettement, au motif que ces derniers feraient des économies de frais de contentieux. Cette proposition est particulièrement surprenante et peu compréhensible après l’analyse du surendettement par la Cour qui montre pourtant que ce phénomène est pour l’essentiel une conséquence d’événements sociaux, économiques et personnels extérieurs et postérieurs à
 
 <!-- p. 263 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA LUTTE CONTRE LE SURENDETTEMENT DES PARTICULIERS                              263
 
@@ -5210,7 +4941,6 @@ Concernant plus précisément l’harmonisation des délais, il conviendra de s�
 Enfin, la FBF attire l’attention de la Cour des comptes afin que la poursuite des gains de productivité dans la gestion administrative des procédures de surendettement qu’elle préconise, ne se fasse au détriment ni des personnes surendettées pour lesquelles une proximité relationnelle est indispensable, ni des acteurs concernés par ces procédures. En tout état de cause, la FBF considère l’accompagnement des personnes surendettées comme essentiel pour favoriser les solutions de redressement durables des ménages concernés.
 
 <!-- p. 265 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA LUTTE CONTRE LE SURENDETTEMENT DES PARTICULIERS                              265
 
@@ -5222,7 +4952,6 @@ Je vous confirme que je n'ai pas d'observations complémentaires à celles que j
 
 <!-- p. 266 -->
 <!-- entete-page: 266 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DU PRÉSIDENT DE L’UNION FÉDÉRALE DES
 
@@ -5243,7 +4972,6 @@ Pour la fin des « cartes confuses ».
 Notre dernière enquête d’avril 2012 sur la distribution du crédit sur les lieux de vente a ainsi montré que les « cartes confuses » restent prééminentes pour l’équipement des consommateurs en crédits renouvelables. Changement depuis notre enquête de 2009, leur vente passe désormais de plus en plus souvent par la proposition de paiements en « N fois sans frais », souvent des premières utilisations « gratuites » du crédit
 
 <!-- p. 267 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA LUTTE CONTRE LE SURENDETTEMENT DES PARTICULIERS                              267
 
@@ -5261,7 +4989,6 @@ Le problème de l’alternative est encore plus criant sur internet. En dépit d
 
 <!-- p. 268 -->
 <!-- entete-page: 268 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Nous avons porté plainte contre certains de ces établissements pour non-respect de la loi Lagarde sur l’alternative au crédit renouvelable.
 
@@ -5284,7 +5011,6 @@ Sur la bonne foi du débiteur.
 L’article L. 330-1 du code de la consommation précise que ne peuvent bénéficier de la procédure que « les débiteurs de bonne foi ». Cette notion de bonne foi pose de nombreux problèmes d’interprétation. Il est de jurisprudence constante que la bonne foi est présumée et que c’est à celui qui soulève la mauvaise foi de la prouver. Les dossiers rejetés pour mauvaise foi par les commissions ou les juges ne représentent qu’une infime proportion, mais les recours de créanciers sur cette base sont bien plus nombreux et
 
 <!-- p. 269 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA LUTTE CONTRE LE SURENDETTEMENT DES PARTICULIERS                              269
 
@@ -5304,7 +5030,6 @@ Nous nous associons aux constats de la Cour et confirmons l’intérêt, comme d
 
 <!-- p. 270 -->
 <!-- entete-page: 270 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Pour permettre la mise en place de réponses adaptées : la mise en place d’une collecte de données fiables.
 
@@ -5317,7 +5042,6 @@ Sur les typologies et les parcours de vie des surendettés bien sûr, et en prio
 Sur de nombreux sujets, la collecte de données trouverait également tout son sens au niveau européen. C’est notamment le cas sur l’épineuse question du fichier positif, fichier auquel l’UFC-Que Choisir reste opposée : la collecte de données permettrait de faire la lumière sur l’effectivité réelle de ce type de fichiers dans les pays européens où il existe. Efficacité que nous pensons faible au vu des quelques pays pour lesquels nous disposons d’éléments.
 
 <!-- p. 271 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 # 2 Le Centre des monuments nationaux :
 
@@ -5337,7 +5061,6 @@ Ce constat est aussi la conséquence de la crise sociale survenue au Centre des 
 
 <!-- p. 272 -->
 <!-- entete-page: 272 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ## I - Les constats de la Cour en 2010 : une décennie
 
@@ -5356,7 +5079,6 @@ Il s’en est suivi une période d’incertitude sur le périmètre du parc de m
 [^120]: 120 Décret n° 95-462 du 26 avril 1995 et décret n° 2000-357 du 21 avril 2000. 121 Article 97 de la loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités des collectivités territoriales.
 
 <!-- p. 273 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE CENTRE DES MONUMENTS NATIONAUX                                                                 273
 
@@ -5376,7 +5098,6 @@ La maîtrise d’ouvrage des travaux financés par ce mécanisme, y compris pour
 
 <!-- p. 274 -->
 <!-- entete-page: 274 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ### C - Les hésitations de l’État sur la compétence de
 
@@ -5393,7 +5114,6 @@ En raison de ces atermoiements, la direction de la maîtrise d’ouvrage du CMN 
 Entre-temps était intervenue la réforme du régime de la domanialité publique (décret du 1er décembre 2008). De portée générale, elle visait à clarifier les responsabilités respectives de l’État propriétaire et du service public utilisateur du bâtiment. Cependant, elle n’avait pas pris en compte les spécificités des monuments historiques qui sont, non pas le moyen, mais l’objet même du service public « utilisateur ». Elle ne pouvait être appliquée telle qu’elle au CMN. 124 La Cour recommandait de « clarifier les conditions –notamment budgétaires- dans lesquelles les grands établissements culturels sont appelés à exercer leur propre maîtrise d’ouvrage ou doivent être incités à utiliser les moyens du ministère suivant une logique de mutualisation des moyens et des compétences », in Rapport public annuel : Les grands chantiers culturel. Décembre 2007, p.86.
 
 <!-- p. 275 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE CENTRE DES MONUMENTS NATIONAUX                                                                 275
 
@@ -5413,7 +5133,6 @@ Depuis la remise à la commission des finances du Sénat du rapport de la Cour, 
 
 <!-- p. 276 -->
 <!-- entete-page: 276 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Enfin, dans le contexte d’aisance financière relevée par la Cour en 2010, l’établissement public disposait des marges de manœuvre pour resserrer sa gestion et développer des outils performants à l’appui de celle-ci.
 
@@ -5440,7 +5159,6 @@ Sur le périmètre, il a reconnu la nécessité d’actualiser les listes des mo
 Cette actualisation indispensable a, selon les indications fournies, été engagée par la direction des patrimoines en 2009. Toutefois, « le CMN n’a pas souhaité y collaborer en raison des menaces que faisaient peser sur son périmètre les propositions de loi déposées ou envisagées depuis 2009 prévoyant la possibilité de transferts de monuments de l’État aux collectivités territoriales ».
 
 <!-- p. 277 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE CENTRE DES MONUMENTS NATIONAUX                                                                 277
 
@@ -5460,7 +5178,6 @@ En matière de maîtrise d’ouvrage, la Cour avait pris note de la volonté de 
 
 <!-- p. 278 -->
 <!-- entete-page: 278 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Après des hésitations initiales, le ministère a soutenu le CMN dans sa volonté de faire du développement de la maîtrise d’ouvrage un axe stratégique majeur.
 
@@ -5471,7 +5188,7 @@ Lorsque la Cour achevait ses travaux à la mi-2010, le service de la maîtrise d
 ##### Opérations sous maîtrise d’ouvrage du CMN (travaux de restauration des monuments et d’accueil du public)
 
 <!-- tableau id=p278-t436 pages=278 -->
-En nombre et en millions d’euros
+- **Titre** : En nombre et en millions d’euros
 
 |  | 2010 | 2011 | Prévision 2012 | 2012 au 31 août |
 | --- | --- | --- | --- | --- |
@@ -5479,15 +5196,13 @@ En nombre et en millions d’euros
 | Autorisations d’engagement engagées | 15 | 39,3 | 46,7 | 8* |
 | Crédits de paiement mandatés | 6,3 | 18,7 | 32,1 | 14 |
 
-* + 23 M€ attendus en deuxième partie d’année 2012 correspondant à de grosses opérations
+- **Note** : * + 23 M€ attendus en deuxième partie d’année 2012 correspondant à de grosses opérations
+- **Source** : ministère de la culture d’après comptes financiers et budgets du Centre des monuments nationaux.
 <!-- /tableau -->
-
-Source : ministère de la culture d’après comptes financiers et  budgets du Centre des monuments nationaux.
 
 Ces montants restent néanmoins faibles, tant au regard des ambitions initiales que du nombre d’agents affectés au nouveau service. De plus, rapportés aux budgets primitifs du CMN, ils montrent une sous-consommation persistante des crédits de travaux. Ce constat est particulièrement aigu pour les dépenses de restauration des
 
 <!-- p. 279 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE CENTRE DES MONUMENTS NATIONAUX                                                                 279
 
@@ -5517,7 +5232,6 @@ Le ministère de la culture et de la communication a indiqué que ce contrat ava
 
 <!-- p. 280 -->
 <!-- entete-page: 280 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Il prévoit un renforcement des outils de pilotage du CMN et le développement à échéance de la fin de 2012, d’une comptabilité en coûts complets.
 
@@ -5536,7 +5250,6 @@ Au total, l’affectation de cette taxe au CMN lui aura rapporté, sur la pério
 [^127]: 127 Inconvénients mis en lumière par la mission d’évaluation et de contrôle de l’Assemblée nationale (MEC) dans son rapport sur Le Financement des politiques culturelles de l'État par des ressources affectées, octobre 2011.
 
 <!-- p. 281 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE CENTRE DES MONUMENTS NATIONAUX                                                                 281
 
@@ -5559,12 +5272,9 @@ La Cour recommande enfin de :
 \7. réexaminer l’affectation d’une fraction du produit de la taxe sur les jeux en ligne, qui s’est révélée peu adaptée aux besoins du CMN et préjudiciable à l’unicité et à la maîtrise budgétaires.
 
 <!-- p. 283 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
-
-##### Sommaire des réponses
 
 <!-- tableau id=p283-t209 pages=283 -->
-Sommaire des réponses
+- **Titre** : Sommaire des réponses
 
 |  |  |
 | --- | --- |
@@ -5575,7 +5285,6 @@ Sommaire des réponses
 
 <!-- p. 284 -->
 <!-- entete-page: 284 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DE LA MINISTRE DE LA CULTURE
 
@@ -5590,7 +5299,6 @@ Concernant la mise en place d'une direction de la maîtrise d'ouvrage (DMO) au s
 Le ministère partage pleinement les observations formulées par la Cour concernant la progressive montée en charge de la direction de la maîtrise d'ouvrage qui a conduit à des sous-consommations d'autorisations d'engagement et de crédits paiement en 2010 et 2011. Ainsi que le souligne la Cour, le bon niveau de consommation des autorisations d'engagement en 2011 témoigne déjà d'un fonctionnement plus efficient de la DMO. Dans un souci de suivi de l'activité de maîtrise d'ouvrage, le ministère a souhaité intégrer un indicateur dans le contrat de performance de l'établissement portant explicitement sur le niveau de consommation des crédits dédiés aux opérations de restauration des monuments. Les cibles de consommation fixées pour 2012 sont de 90 % en autorisations d'engagement et de 85 % en crédits de paiements. Elles sont portées respectivement à 98 % et 92 % en
 
 <!-- p. 285 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE CENTRE DES MONUMENTS NATIONAUX 285
 
@@ -5606,12 +5314,10 @@ Ainsi que le souligne la Cour, la part des ressources propres dans le financemen
 
 <!-- p. 286 -->
 <!-- entete-page: 286 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Comme l'indique la Cour, la formalisation d'un contrat de performance avec les tutelles, fin 2011, a constitué un acte fondateur dans le nécessaire chantier de modernisation de la gestion du CMN. Avec sa tutelle, la nouvelle direction souhaite procéder à une actualisation du contrat de performance au premier semestre 2013, afin de renforcer les objectifs assignés et de prendre pleinement la mesure des réformes préconisées par la Cour.
 
 <!-- p. 287 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE CENTRE DES MONUMENTS NATIONAUX 287
 
@@ -5631,7 +5337,6 @@ Enfin, la Cour recommande de réexaminer 1'affectation au CMN de la taxe sur les
 
 <!-- p. 288 -->
 <!-- entete-page: 288 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DU PRÉSIDENT DU CENTRE DES MONUMENTS
 
@@ -5648,7 +5353,6 @@ Il est donc essentiel que les six monuments qui permettent aujourd'hui de financ
 La question de la redéfinition réglementaire de la notion de « monument national » n'apparaît pas comme une priorité en soi. En revanche, le travail de révision de l'arrêté du 5 mai 1995 et de la convention du 4 avril 1998, qui est effectivement nécessaire, a bien été engagé avec le ministère de la culture et de la communication et devrait aboutir courant
 
 <!-- p. 289 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE CENTRE DES MONUMENTS NATIONAUX 289
 
@@ -5665,7 +5369,6 @@ Pour l'établissement, cette situation emporte deux conséquences :
 S'agissant de la maîtrise d'ouvrage interne, la Cour note la « lenteur de la montée en charge de la capacité de maîtrise d'ouvrage du CMN » depuis sa création officielle en 2009. Elle relève cependant une amélioration du taux de consommation des crédits en autorisations d'engagement en 2011, qui laissait augurer d'un rattrapage. Les niveaux de consommation des crédits d'investissement prévus à la fin de l'exercice 2012 confirment cette montée en puissance : pour l'année 2012, 35,7 M€ d'AE et 24,8 M€ de CP auront été mandatés (montants prévus en DM3 : 44 M€ en AE et 30,3 M€ en CP), soit des taux de consommation de 81,1 % et 81,7 %. Pour des travaux complexes sur des monuments historiques soumis notamment aux plans de charge des architectes en chef des monuments historiques, et à un processus administratif d'autorisation long et complexe, il s'agit d'une performance budgétaire très satisfaisant qui, aux yeux du Centre des monuments nationaux, renforce le caractère positif du transfert de la maîtrise d’ouvrage.
 
 <!-- p. 291 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 # 3 L’établissement public d’aménagement de la Défense Seine Arche (EPADESA) :
 
@@ -5683,7 +5386,6 @@ Au terme de ses investigations, la Cour constate que, si de réels progrès ont 
 
 <!-- p. 292 -->
 <!-- entete-page: 292 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ## I - De l’EPAD à l’EPADESA
 
@@ -5698,7 +5400,6 @@ Enfin, le décret du 2 juillet 2010 crée l’établissement public d’aménage
 [^128]: 128 Le décret du 19 décembre 2000 avait créé l’établissement public d’aménagement Seine-Arche (EPASA) par scission du territoire de l’EPAD. Ce nouvel établissement était chargé d’aménager la partie du territoire de La Défense située sur le territoire de Nanterre, notamment dans la perspective de la disparition de l’EPAD. 129 Le périmètre d’intervention de Defacto, auparavant du ressort de l’EPAD, couvre 160 hectares à l’intérieur et en bordure d’une zone délimitée par le boulevard circulaire.
 
 <!-- p. 293 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’ETABLISSEMENT PUBLIC D’AMENAGEMENT DE LA DEFENSE SEINE ARCHE (EPADESA) 293
 
@@ -5707,14 +5408,12 @@ Ce nouvel établissement couvre un territoire de 564 hectares : le quartier d’
 L’établissement gère, à ce jour, une trentaine d’opérations d’aménagement, de nature et de taille très disparates, et prépare une dizaine d’opérations futures, dites « en développement ». Les recettes dégagées par ces opérations constituent la ressource quasi-exclusive de l’établissement, qui ne reçoit plus de subventions de la part de l’Etat et dont l’équilibre financier repose sur la vente de charges foncières.
 
 <!-- p. 294 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 #### Périmètres d’intervention de l’EPADESA et de Defacto
 
 Source : EPADESA et Cour des comptes
 
 <!-- p. 295 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’ETABLISSEMENT PUBLIC D’AMENAGEMENT DE LA DEFENSE SEINE ARCHE (EPADESA) 295
 
@@ -5742,7 +5441,6 @@ Les travaux préparatoires ont été conduits essentiellement par l’EPAD et pa
 
 <!-- p. 296 -->
 <!-- entete-page: 296 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Le conseil d’administration de l’EPAD a validé les propositions en deux temps.
 
@@ -5759,7 +5457,6 @@ Le procès-verbal de transfert n’évalue qu’une partie de cette charge finan
 [^132]: 132 Les 58 agents de l’EPAD qui ont suivi l’activité d’exploitation transférée à Defacto ont rejoint cet établissement le 1er janvier 2009. 133 Ces orientations concernent notamment le transfert en pleine propriété, la liste des opérations d’aménagement pour lesquelles l’EPAD conserve la propriété des biens, le coût de remise en état à la charge de l’EPAD et la garantie trentenaire. 134 Une provision de 70 M€, conforme au chiffrage réalisé en 2005 par SCETAUROUTE, a été comptabilisée en 2007, à la demande de la direction générale de la comptabilité publique. 135 L’activité d’exploitation donnait lieu, dans les comptes antérieurs à 2007, à la production d’un compte de résultat et d’un bilan. Le déficit de fonctionnement a été ramené de 13,4 M€ en 1997 à 1,3 M€ en 2005.
 
 <!-- p. 297 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’ETABLISSEMENT PUBLIC D’AMENAGEMENT DE LA DEFENSE SEINE ARCHE (EPADESA) 297
 
@@ -5777,7 +5474,6 @@ Les modalités retenues lors de la création de Defacto, loin de décharger l’
 
 <!-- p. 298 -->
 <!-- entete-page: 298 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ##### 3 - Des incertitudes juridiques paralysantes
 
@@ -5798,7 +5494,6 @@ en tant que propriétaire des biens transférés, les deux établissements s’e
 Le dispositif mis en place pour séparer les fonctions d’exploitant et d’aménageur, auparavant assumées par l’EPAD, montre donc clairement ses limites.
 
 <!-- p. 299 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’ETABLISSEMENT PUBLIC D’AMENAGEMENT DE LA DEFENSE SEINE ARCHE (EPADESA) 299
 
@@ -5824,7 +5519,6 @@ La faculté de créer un projet d’intérêt général138, notamment pour qu’
 
 <!-- p. 300 -->
 <!-- entete-page: 300 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Une telle situation ne paraît pas compatible avec le souci de développer un site d’intérêt national comme La Défense. Elle illustre l’inconvénient majeur qui résulte de l’émiettement des collectivités locales qui caractérise la région Ile-de-France et aboutit à conférer à des communes le pouvoir d’entraver des opérations dont la dimension dépasse largement leur territoire.
 
@@ -5839,7 +5533,6 @@ Toutefois, l’émergence d’une réflexion supra-communale reste difficile dan
 [^139]: 139 Lelarge, Pascal, Mission de prospective sur le quartier d’affaires de l’Ouest parisien, 2008. 140 Le nord des Hauts-de-Seine a pris du retard dans la construction de l’intercommunalité. Nanterre a adhéré, le 31 décembre 2010, à la communauté de communes du Mont-Valérien (comprenant Suresnes et Rueil-Malmaison) ; la communauté d’agglomération Seine-Défense regroupe Puteaux et Courbevoie à compter de cette même date. 141 Créés par la loi du 3 juin 2010, les contrats de développement territorial, conclus entre le préfet de région et les communes et établissements publics de coopération intercommunale, définissent les objectifs et priorités en matière d'urbanisme, de logement, de transports, de déplacements et de lutte contre l'étalement urbain, d'équipement commercial, de développement économique, sportif et culturel, de protection des espaces naturels, agricoles et forestiers et des paysages et des ressources naturelles.
 
 <!-- p. 301 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’ETABLISSEMENT PUBLIC D’AMENAGEMENT DE LA DEFENSE SEINE ARCHE (EPADESA) 301
 
@@ -5865,7 +5558,6 @@ Or la réalisation de ces projets ambitieux et coûteux ne coïncide pas avec le
 
 <!-- p. 302 -->
 <!-- entete-page: 302 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Par ailleurs, aucune participation de l’EPADESA au financement de ces infrastructures (hormis un montant de 3 M€ destiné au tramway T2) n’est programmée aujourd’hui, alors que le plan de renouveau de La Défense prévoyait que l’EPAD consacre une partie de sa marge au financement des infrastructures de transport (le chiffre de 100 M€ était avancé. Toutefois, l’établissement investit dans l’opération Cœur de quartier près de 60 M€ pour l’aménagement de la gare, dans le cadre du pôle multimodal de Nanterre-Université.
 
@@ -5880,7 +5572,6 @@ En dépit de ce contexte, l’établissement affiche sa confiance dans l’aveni
 [^143]: 143 Dès 2006, un rapport conjoint de l’inspection générale des finances et du conseil général des ponts et chaussées soulignait qu’aux actuels 170 000 usagers du quartier d’affaires, le plan de renouveau devrait en apporter 30 000 à 40 000 autres. 144 Projet estimé initialement à 2,5 Md€ par Réseau Ferré de France (montant prévu au contrat de projets État-région). Le coût prévisionnel du prolongement s’établit désormais entre 3,2 et 3,5 Md€.
 
 <!-- p. 303 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’ETABLISSEMENT PUBLIC D’AMENAGEMENT DE LA DEFENSE SEINE ARCHE (EPADESA) 303
 
@@ -5902,7 +5593,6 @@ Le décret du 2 juillet 2010 portant création de l’EPADESA a modifié la comp
 
 <!-- p. 304 -->
 <!-- entete-page: 304 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Ces dispositions permettent au conseil d’être plus régulièrement informé et d’intervenir davantage dans la vie de l’établissement.
 
@@ -5921,7 +5611,6 @@ Située en bords de Seine, l’opération est constituée de deux tours de 92 é
 La première évocation du projet au conseil d’administration remonte à novembre 2008. Le calendrier a été retardé en raison des difficultés de relogement des habitants des résidences démolies. Le protocole EPADESA-investisseur, signé en 2010, a été prorogé jusqu’en 2013, date à laquelle le permis de construire sera purgé des recours. La livraison ne pourra avoir lieu avant 2017.
 
 <!-- p. 305 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’ETABLISSEMENT PUBLIC D’AMENAGEMENT DE LA DEFENSE SEINE ARCHE (EPADESA) 305
 
@@ -5939,7 +5628,6 @@ Le processus de sélection, conduit par l’EPAD, est très informel. En janvier
 
 <!-- p. 306 -->
 <!-- entete-page: 306 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 La fermeture du centre est alors programmée pour le 30 juin 2010.
 
@@ -5960,7 +5648,6 @@ Plusieurs ruptures conventionnelles amiables coûteuses pour l’établissement 
 [^148]: 148 Leur but est de contraindre l’EPAD à réaliser les travaux de désamiantage et cesser les travaux de tunnelage. L’établissement est condamné le 15 juillet 2010 sous astreinte, ce qui est confirmé en appel le 13 octobre 2010. 149 Les effectifs de l’EPADESA sont régis par un statut de droit privé.
 
 <!-- p. 307 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’ETABLISSEMENT PUBLIC D’AMENAGEMENT DE LA DEFENSE SEINE ARCHE (EPADESA) 307
 
@@ -5982,7 +5669,6 @@ Plusieurs dérives ont été relevées dans la composition des délégations don
 
 <!-- p. 308 -->
 <!-- entete-page: 308 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 La Cour, tout en prenant acte des engagements de l’EPADESA à réduire désormais la composition des délégations, regrette que les nouvelles règles, adoptées en février 2012, maintiennent la possibilité de prendre en charge les frais d’agents ou de personnalités extérieures dont les fonctions sont sans lien direct avec la mission.
 
@@ -6003,7 +5689,6 @@ L’exercice 2011 est le premier exercice comptable complet pour l’EPADESA (cr
 [^152]: 152 Trois étoiles pour les agents et quatre étoiles pour la direction générale et les administrateurs. 153 Baisse de 26 % en 2011, puis de 5 % en 2012.
 
 <!-- p. 309 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’ETABLISSEMENT PUBLIC D’AMENAGEMENT DE LA DEFENSE SEINE ARCHE (EPADESA) 309
 
@@ -6027,7 +5712,6 @@ Au côté des « opérations » et des « affaires », qui sont des notions util
 
 <!-- p. 310 -->
 <!-- entete-page: 310 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Les projets, unités de base pour la gestion matérielle et humaine des activités, sont confiés à des chargés d’opération, au sein de trois directions opérationnelles découpées sur une base sectorielle (Puteaux/Courbevoie/Seine-Arche).
 
@@ -6048,7 +5732,6 @@ Deux autres rubriques sont constituées de charges, sans aucune contrepartie en 
 [^155]: 155 Dans les prévisions à fin d’affaire, les deux types d’opérations sont traités de manière quasi-identique, à l’exception du taux de provisionnement pour risques et aléas, qui est plus important pour les opérations en développement (30 % au lieu de 15 %).
 
 <!-- p. 311 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’ETABLISSEMENT PUBLIC D’AMENAGEMENT DE LA DEFENSE SEINE ARCHE (EPADESA) 311
 
@@ -6072,7 +5755,6 @@ Les prévisions financières pluriannuelles ne comprennent aucune consolidation 
 
 <!-- p. 312 -->
 <!-- entete-page: 312 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Le plan de renouveau prévoyait, pour 2013, un accroissement des surfaces de bureaux d’au moins 450 000 m² et la construction de 1400 logements. Ces objectifs ne sont atteints qu’en partie. L’EPADESA affichait, en mars 2012, des prévisions de réalisation de l’ordre d’un million de mètres carrés de bureaux à horizon 2017159, dont la moitié seulement fin 2013. Le volet « logement » du plan de renouveau n’a encore donné lieu à aucune réalisation dans le quartier d’affaires : le seul projet étudié par l’EPADESA160 (opération de la ZAC Charcot, 70 000 m²), classé en opération en développement jusqu’en 2011, a été ensuite transféré à la ville de Puteaux. Cette dernière a approuvé la création de la ZAC en octobre 2012.
 
@@ -6091,7 +5773,6 @@ A elle seule, une opération en développement englobant une partie du boulevard
 [^159]: 159 Dans cet ensemble, l’EPADESA inclut non seulement des constructions et des démolitions-reconstructions, mais aussi des restructurations ne générant pas ou peu de surfaces supplémentaires (par exemple : la tour ATHENA, comptant 38 000 m² de surface hors d’œuvre nette [SHON], fait l’objet d’une opération de restructuration de son hall d’entrée, concernant moins de 500 m²). 160 A l’exception du projet Hermitage pour lequel des immeubles résidentiels ont été détruits, et qui comprend un hôtel et des logements de prestige. 161 D’après un document interne préparatoire au premier plan financier pluriannuel fourni par le contrôleur général.
 
 <!-- p. 313 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’ETABLISSEMENT PUBLIC D’AMENAGEMENT DE LA DEFENSE SEINE ARCHE (EPADESA) 313
 
@@ -6119,14 +5800,11 @@ L’une retrace les dépenses et les recettes auxquelles l’établissement fera
 
 <!-- p. 314 -->
 <!-- entete-page: 314 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Le sous-total 1 (reconstitué par la Cour dans le tableau ci-après) fait apparaître un déficit de 269 M€, alors que l’autre (sous-total 2) présente une marge de 347 M€ et permet de couvrir les pertes attendues sur les opérations certaines.
 
-###### Prévisions présentées au conseil d’administration de l’EPADESA
-
 <!-- tableau id=p314-t312 pages=314 -->
-Prévisions présentées au conseil d’administration de l’EPADESA
+- **Titre** : Prévisions présentées au conseil d’administration de l’EPADESA
 
 | en M€ | Recettes 2012 (*) | Dépenses 2012 (*) | Marge 2012 | Marge 2011 pour mémoire (**) |
 | --- | --- | --- | --- | --- |
@@ -6143,7 +5821,6 @@ Prévisions présentées au conseil d’administration de l’EPADESA
 (*) conseil d’administration décembre 2011 (**)conseil d’administration juin 2011 Source : Prévisions à fin d’affaire 2012 (EPADESA) retraitées par la Cour des comptes
 
 <!-- p. 315 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’ETABLISSEMENT PUBLIC D’AMENAGEMENT DE LA DEFENSE SEINE ARCHE (EPADESA) 315
 
@@ -6169,7 +5846,6 @@ Pour l’État :
 
 <!-- p. 316 -->
 <!-- entete-page: 316 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Pour l’EPADESA :
 
@@ -6186,12 +5862,9 @@ Pour l’EPADESA :
 \8. mieux distinguer, dans les prévisions à fin d’affaires, les opérations et recettes potentielles (opérations en développement et clauses d’intéressement) des affaires en cours.
 
 <!-- p. 317 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
-
-#### Sommaire des réponses
 
 <!-- tableau id=p317-t228 pages=317 -->
-Sommaire des réponses
+- **Titre** : Sommaire des réponses
 
 |  |  |
 | --- | --- |
@@ -6208,7 +5881,6 @@ Ministre de l’écologie, du développement durable et de l’énergie
 
 <!-- p. 318 -->
 <!-- entete-page: 318 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DE LA MINISTRE DE L’ÉGALITÉ DES TERRITOIRES ET
 
@@ -6223,7 +5895,6 @@ La Cour souligne les évolutions lourdes intervenues pour l'établissement publi
 Toutes les améliorations demandées ne sont pas à ce jour achevées et je suis, en tant que ministre de tutelle de l'établissement, particulièrement attentive à ce qu'il agisse désormais dans un souci d'exemplarité, y compris dans sa gestion, et dans une logique de transparence vis-à-vis de son conseil d'administration. Aussi a-t-il d'ores et déjà entrepris, depuis quelques mois et avec le soutien de mes services, des réformes importantes afin de rendre conformes aux préconisations de la Cour sa gestion interne, l'information de son conseil d'administration et sa capacité de prévision financière. Sur ce dernier point, le conseil d'administration du 19 décembre 2012 a donné lieu à une présentation sensiblement améliorée des perspectives financières de l'établissement public, en séparant clairement les différents horizons temporels et les différents niveaux d'engagement et donc de risque des opérations ; la capacité de décision du conseil s'en est trouvée renforcée d'autant, à la satisfaction de ses membres.
 
 <!-- p. 319 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’ETABLISSEMENT PUBLIC D’AMENAGEMENT DE LA DEFENSE SEINE ARCHE (EPADESA) 319
 
@@ -6243,7 +5914,6 @@ Enfin, des éléments contextuels exogènes relatifs, d'une part, à la desserte
 
 <!-- p. 320 -->
 <!-- entete-page: 320 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 La Défense Seine Arche, qui concentre de très forts enjeux à l'échelle de la métropole francilienne et au-delà, est un nœud de transports en commun dont les projets d'infrastructures en cours, notamment dans le cadre du Grand Paris, ne pourront que renforcer la desserte. Je m'attache d'ores et déjà à améliorer la qualité des déplacements pour tous les usagers du territoire, en étant consciente de l'attention à accorder à l'adéquation temporelle entre l'arrivée de nouveaux usagers et la mise en place de nouvelles capacités de transport.
 
@@ -6254,7 +5924,6 @@ Dans ce contexte, je suis particulièrement vigilante à ce que l'EPADESA, outil
 Tels sont les éléments que je souhaitais porter à votre connaissance.
 
 <!-- p. 321 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’ETABLISSEMENT PUBLIC D’AMENAGEMENT DE LA DEFENSE SEINE ARCHE (EPADESA) 321
 
@@ -6280,7 +5949,6 @@ Dans le cadre du plan de renouveau de la Défense, la loi n°  2007-254 du 27 f�
 
 <!-- p. 322 -->
 <!-- entete-page: 322 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Cette évolution devait permettre de remédier à la situation anormale, relevée dans votre rapport de 2008, qui conduisait l'EPAD à assumer le rôle d'exploitant des équipements publics du quartier de La Défense.
 
@@ -6297,7 +5965,6 @@ Ceci étant, l'EPADESA a dû affronter des difficultés qui ont altéré à la f
 L'intervention de la loi du 27 février 2007 aurait dû être de nature à clarifier le paysage institutionnel de La Défense en séparant clairement les tâches de gestion et d'aménagement et à permettre à l'EPADESA de mieux exercer ses missions d'aménageur. Or, le recentrage de l’EPADESA sur ses missions d'aménageur a eu un coût pour celui-ci puisqu'il a dû prévoir, dans ses comptes, des provisions pour la remise en état des ouvrages transmis à l'EPGD, ces charges s'ajoutant à des dépenses d'infrastructures lourdes telles que la mise aux normes des tunnels routiers de La Défense.
 
 <!-- p. 323 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’ETABLISSEMENT PUBLIC D’AMENAGEMENT DE LA DEFENSE SEINE ARCHE (EPADESA) 323
 
@@ -6321,7 +5988,6 @@ Ainsi, lors du conseil d'administration du 18 octobre 2012 de l'EPADESA, le pré
 
 <!-- p. 324 -->
 <!-- entete-page: 324 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 - l'action de l'EPADESA doit s'inscrire dans un aménagement concerté avec les communes et leurs groupements, dans le respect des prérogatives de chacun mais au service d'un projet commun. Un schéma d'aménagement d'ensemble (soumis à concertation) doit venir, à court terme, solder une réflexion partagée sur l'aménagement et le développement du territoire.
 
@@ -6330,7 +5996,6 @@ Vous constaterez que ces préconisations s'inscrivent directement dans la ligne 
 S'agissant du recours à la procédure du projet d'intérêt général en cas de blocage de nature à entraver le développement du site, il convient de rappeler que cette possibilité est explicitement prévue par l'article L. 141-3 du code de l'urbanisme issu de la loi n° 2007-254 du 27 février 2007 précitée et que l'Etat dispose donc des moyens juridiques pour intervenir sur le site. Néanmoins, des relations apaisées au sein du conseil d'administration, comme le souligne votre rapport, sont de nature à permettre une approche concertée de l'urbanisme sur le site de La Défense entre l'Etat, l'EPADESA et les communes concernées compétentes en matière d'urbanisme.
 
 <!-- p. 325 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’ETABLISSEMENT PUBLIC D’AMENAGEMENT DE LA DEFENSE SEINE ARCHE (EPADESA) 325
 
@@ -6344,7 +6009,6 @@ La Cour note par ailleurs plusieurs dérives en matière de ressources humaines 
 
 <!-- p. 326 -->
 <!-- entete-page: 326 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DU DIRECTEUR GÉNÉRAL DE L’ÉTABLISSEMENT
 
@@ -6375,7 +6039,6 @@ aux usages actuels -mode projet-, conformes aux nouveaux standards environnement
 − coûts maîtrisés. 164 « Mieux appréhender ses choix immobiliers » Roland Berger Strategy Consultants -novembre 2012-
 
 <!-- p. 327 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’ETABLISSEMENT PUBLIC D’AMENAGEMENT DE LA DEFENSE SEINE ARCHE (EPADESA) 327
 
@@ -6401,12 +6064,10 @@ L’EPADESA demande à la Cour des comptes de préciser ses recommandations rela
 
 <!-- p. 328 -->
 <!-- entete-page: 328 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Telles sont les informations complémentaires en réponse que l’EPADESA a pensé utile de porter à la connaissance de la Cour des comptes.
 
 <!-- p. 329 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’ETABLISSEMENT PUBLIC D’AMENAGEMENT DE LA DEFENSE SEINE ARCHE (EPADESA) 329
 
@@ -6430,7 +6091,6 @@ Dans une note de bas de page du rapport, vous indiquez que « Ces orientations c
 
 <!-- p. 330 -->
 <!-- entete-page: 330 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Cette observation appelle de notre part la réponse suivante :
 
@@ -6451,7 +6111,6 @@ Ce point appelle de notre part les précisions suivantes :
 La création de l’EPGD décharge l’EPAD, depuis le 1er janvier 2009 (et pour l’avenir) des charges relatives aux espaces et équipements publics. Le programme de remise en état des ouvrages quant à lui, ne porte pas sur l’avenir, mais bien sur la remise à niveau d’un patrimoine qui n’avait pas été suffisamment entretenu et/ou renouvelé dans le passé par l’EPAD, qui avait
 
 <!-- p. 331 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’ETABLISSEMENT PUBLIC D’AMENAGEMENT DE LA DEFENSE SEINE ARCHE (EPADESA) 331
 
@@ -6475,7 +6134,6 @@ Ils défendent les intérêts de la collectivité dont ils sont le représentant
 
 <!-- p. 332 -->
 <!-- entete-page: 332 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Dans le rapport, vous indiquez que « […] au cours de l’année 2011, le dossier des charges exceptionnelles liées au transfert des actifs n’a-t-il pu être débattu en conseil, en raison des dissensions au sujet des dépenses de remise aux normes des parkings».
 
@@ -6494,7 +6152,6 @@ Cette opération, qui sur nul autre territoire ne nécessite la création d’un
 Dans le rapport, vous indiquez que « la coexistence, dans les conditions actuelles, de deux établissements publics qui ne parviennent pas à coordonner leurs actions est préjudiciable au développement du quartier d’affaires ».
 
 <!-- p. 333 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’ETABLISSEMENT PUBLIC D’AMENAGEMENT DE LA DEFENSE SEINE ARCHE (EPADESA) 333
 
@@ -6514,7 +6171,6 @@ Avec la création de Defacto, dont les missions ne se réduisent pas au simple e
 
 <!-- p. 334 -->
 <!-- entete-page: 334 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 S’il fallait considérer toute opération de rénovation de faibles ampleur et complexité comme constituant une opération d’aménagement, cela reviendrait en réalité à déposséder Defacto de sa compétence, puisque l’aménageur se considérerait comme compétent pour tout projet de travaux sur le site.
 
@@ -6533,7 +6189,6 @@ La charge financière de la remise en état des espaces et des équipements publ
 - Des charges supplémentaires induites par un « patrimoine mal connu » comme évoqué dans votre rapport. A titre d’exemple, afin d’atténuer la vulnérabilité du site, il s’est avéré indispensable de procéder à la sécurisation des accès aux galeries techniques (espaces techniques sous dalles permettant notamment l’acheminement des fluides, accès réseaux,
 
 <!-- p. 335 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’ETABLISSEMENT PUBLIC D’AMENAGEMENT DE LA DEFENSE SEINE ARCHE (EPADESA) 335
 
@@ -6555,7 +6210,6 @@ Malgré l’état de dégradation du patrimoine et une connaissance approximativ
 
 <!-- p. 336 -->
 <!-- entete-page: 336 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Leurs contributions financières significatives n’ont d’ailleurs cessé d’augmenter depuis la création de Defacto, avec un doublement du niveau des subventions entres 2009 (9,5 M€) et 2013 (18 M€ environ). Ces contributions ont vocation à s’alourdir, sous un triple effet : dépenses de gestion liées à un patrimoine mal connu, dépenses de gestion liées à des nouveaux ouvrages et équipements réalisés par l’aménageur, dépenses résultant de l’accroissement indispensable du niveau de service.
 
@@ -6578,7 +6232,6 @@ Concernant le dispositif juridique, Defacto adhère à la recommandation de la r
 Si le modèle économique du quartier d’affaires en général, et celui de l’EPADESA en particulier, doit être revisité, les pistes explorées ne sauraient se limiter à une simple remise en cause des engagements pris par l’Etat et l’EPADESA au titre de la gestion erratique du passé. En effet, il convient de relever que la contribution actuelle au quartier d’affaires des 3 Collectivités Locales membres du Conseil d’Administration de Defacto, a déjà atteint un niveau significatif et est appelé à croître davantage encore.
 
 <!-- p. 337 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’ETABLISSEMENT PUBLIC D’AMENAGEMENT DE LA DEFENSE SEINE ARCHE (EPADESA) 337
 
@@ -6591,7 +6244,6 @@ Dans ce contexte, plutôt que d’exiger des seules Collectivités Locales tutel
 Enfin, la question du modèle économique renvoie plus globalement à celle de la gouvernance : il pourrait être intéressant de s’interroger, dans un contexte de restriction budgétaire et de recherche de rationalisation de l’action publique, sur la pertinence du maintien de l’OIN de La Défense, territoire désormais largement aménagé et densément urbanisé.
 
 <!-- p. 339 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 # 4 Les accidents du travail et maladies professionnelles : les faiblesses de la
 
@@ -6609,7 +6261,6 @@ La tarification du régime AT/MP constitue aussi un puissant agent de préventio
 
 <!-- p. 340 -->
 <!-- entete-page: 340 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Les investigations de la Cour se sont concentrées sur les actions de prévention que développe la branche directement auprès des entreprises et des salariés, en accompagnement de nombreux autres acteurs qui concourent à la politique de santé au travail.
 
@@ -6624,7 +6275,6 @@ Parmi les instances représentatives du personnel, le comité d’hygiène, de s
 [^168]: 168 Si une baisse sensible de la sinistralité est constaté sur le long terme, l’indice de fréquence pour les accidents du travail par an pour 1 000 salariés étant passé de 118 en 1955 à 82 en 1975 et 38 en 2008 (cf. caisse nationale d’assurance maladie des travailleurs salariés (CNAMTS) - Points de repère n° 32 « Baisse des accidents du travail sur le long terme : sinistralité et éléments explicatifs par secteurs d’activité»), près de 10 % des 16 millions de salariés du secteur privé ont un accident de travail au cours de leur vie professionnelle dont environ 70 000 donnent lieu à arrêt de travail et 50 000 sont graves (incapacité permanente au moins partielle). 169 Cour des comptes, Rapport public thématique : Les services inter-entreprises de santé au travail : une réforme en devenir. Décembre 2012.
 
 <!-- p. 341 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LES ACCIDENTS DU TRAVAIL ET MALADIES PROFESSIONNELLES 341
 
@@ -6646,7 +6296,6 @@ En ce qui concerne les maladies professionnelles, seuls des indicateurs absolus 
 
 <!-- p. 342 -->
 <!-- entete-page: 342 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Cet appareil statistique permet, certes, d’affiner les analyses en distinguant les différents types de sinistralité (concentration et dispersion des sinistres) mais il présente deux inconvénients majeurs :
 
@@ -6658,19 +6307,17 @@ Ces deux défauts sont illustrés par le tableau ci-après qui montre la répart
 
 ##### Tableau n° 1 : Importance relative des trois risques couverts par
 
-##### la branche accidents du travail/maladies professionnelles
-
 <!-- tableau id=p342-t358 pages=342 -->
-la branche accidents du travail/maladies professionnelles
+- **Titre** : la branche accidents du travail/maladies professionnelles
 
 | 2010 | Nombres de reconnaissances | Part des reconnaissances | Part des dépenses |
 | --- | --- | --- | --- |
 | Accidents du travail | 995 488 | 83 % | 56 % |
 | Accidents de trajet | 137 251 | 11 % | 11 % |
 | Maladies professionnelles | 71 194 | 6 % | 33 % |
-<!-- /tableau -->
 
-Source : Caisse nationale d’assurance maladie des travailleurs salariés (CNAMTS), calculs de la Cour des comptes
+- **Source** : Caisse nationale d’assurance maladie des travailleurs salariés (CNAMTS), calculs de la Cour des comptes
+<!-- /tableau -->
 
 Si les accidents du travail sont les plus nombreux, l’enjeu financier qu’ils représentent est en moyenne plus restreint. La situation inverse est constatée pour  les maladies professionnelles.
 
@@ -6679,7 +6326,6 @@ L’utilisation par la branche du coût du risque, c’est-à-dire de l’ensemb
 [^173]: 173 Les neuf comités techniques nationaux sont classés de A (industries de la métallurgie) à I (services et intérim). 174 A titre d’exemple, le comité technique national A comporte 160 numéros de risque.
 
 <!-- p. 343 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LES ACCIDENTS DU TRAVAIL ET MALADIES PROFESSIONNELLES 343
 
@@ -6711,16 +6357,13 @@ Les troubles musculo-squelettiques constituaient déjà une des trois priorités
 
 <!-- p. 344 -->
 <!-- entete-page: 344 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Comme le montre le tableau ci-après, ce sont plus particulièrement les troubles musculo-squelettiques relevant du  tableau177 57 (affections péri-articulaires provoquées par certains gestes et postures de travail) qui concentrent  l’essentiel des maladies professionnelles.
 
 ###### Tableau n° 2 : évolution du nombre de maladies
 
-###### professionnelles (2003-2010)
-
 <!-- tableau id=p344-t342 pages=344 -->
-professionnelles (2003-2010)
+- **Titre** : professionnelles (2003-2010)
 
 |  | 2003 | 2005 | 2007 | 2009 | 2010 |
 | --- | --- | --- | --- | --- | --- |
@@ -6729,16 +6372,15 @@ professionnelles (2003-2010)
 | dont 57 | 23 672 | 28 278 | 30 968 | 37 728 | 39 874 |
 | dont amiante | 4 366 | 5 715 | 5 336 | 4 298 | 3 780 |
 | dont autres | 3 482 | 4 672 | 4 730 | 4 467 | 4 220 |
-<!-- /tableau -->
 
-Source : Caisse nationale d’assurance maladie des travailleurs salariés (CNAMTS), calculs de la Cour des comptes.
+- **Source** : Caisse nationale d’assurance maladie des travailleurs salariés (CNAMTS), calculs de la Cour des comptes.
+<!-- /tableau -->
 
 Le tableau 57, de loin le plus important et le plus dynamique, est également celui dont les conditions sont le moins précisément définies puisqu’il s’agit à la fois d’affections péri-articulaires (coude, poignet, main, épaule, doigt, genou) et de gestes et postures  répétés, prolongés ou
 
 [^177]: 177 Conformément à la loi du 25 octobre 1919, une maladie peut être reconnue comme maladie professionnelle si elle figure sur l'un des tableaux annexés au code de la sécurité sociale. Ces tableaux sont créés et modifiés par décret au fur et à mesure de l'évolution des techniques et des progrès des connaissances médicales. 178 La différence des données relatives au nombre de maladies professionnelles pour 2010 figurant dans les tableaux n°S 1 et 2 résulte du fait que celles du tableau 2 (50 688) correspondent à celles ayant donné lieu à un premier règlement et que celles du tableau n° 1 (71 194) représentent les maladies reconnues, étant précisé qu’une même maladie peut donner lieu à plusieurs reconnaissances avant de déboucher sur un premier règlement et que certaines maladies reconnues peuvent ne pas donner lieu à règlement.
 
 <!-- p. 345 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LES ACCIDENTS DU TRAVAIL ET MALADIES PROFESSIONNELLES 345
 
@@ -6766,7 +6408,6 @@ Rien dans l’exposition à la globalisation, le degré de développement écono
 
 <!-- p. 346 -->
 <!-- entete-page: 346 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 La branche a, en tout état de cause, récemment procédé à une redéfinition partielle des conditions du bénéfice de l’indemnisation. Le décret du 17 octobre 2011 a ainsi précisé, pour les troubles musculo-squelettiques de l’épaule, les appellations des pathologies, en prévoyant des objectivations par imagerie par résonance magnétique (IRM) pour les affections chroniques, en allongeant les délais de prise en charge et en substituant une liste limitative de travaux précis au critère flou du caractère habituel et répété d’un geste, ce qui devrait permettre de remédier à la variabilité importante du nombre de reconnaissances constatée entre les différentes caisses d’assurance maladie et de désengorger le dispositif de reconnaissance. Il serait souhaitable que cet effort soit poursuivi pour les autres pathologies du tableau 57 (coude, poignet, main, doigt, genou).
 
@@ -6781,7 +6422,6 @@ Un tel suivi exhaustif et durable paraît d’autant plus indispensable qu’en 
 [^181]: 181 http://www.travailler-mieux.gouv.fr/Les-RPS-c-est-quoi.html.
 
 <!-- p. 347 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LES ACCIDENTS DU TRAVAIL ET MALADIES PROFESSIONNELLES 347
 
@@ -6797,7 +6437,6 @@ Il  serait ainsi opportun que l’institut national de recherche et de sécurit�
 
 <!-- p. 348 -->
 <!-- entete-page: 348 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ## II - Une affectation de moyens déconnectée des
 
@@ -6818,7 +6457,6 @@ D’une étude réalisée par la caisse nationale d’assurance maladie des trav
 [^184]: 184 Pour obtenir la mise en œuvre des mesures de prévention nécessaires sur des chantiers qui sont voués à disparaître au terme des travaux engagés, il faut procéder par injonction assortie de menace de majoration : c’est pourquoi les majorations devraient être plus nombreuses dans les caisses dans lesquelles le comité technique B est plus représenté. 185 Dont plus de 80 % avec les 3 comités techniques A, B et F, surreprésentés alors que le comité technique D est sous-représenté.
 
 <!-- p. 349 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LES ACCIDENTS DU TRAVAIL ET MALADIES PROFESSIONNELLES 349
 
@@ -6836,12 +6474,9 @@ La question de l’adéquation des effectifs à la charge de travail ou à la si
 
 <!-- p. 350 -->
 <!-- entete-page: 350 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
-
-###### Tableau n° 3 : coût du risque par équivalent temps plein (ETP)
 
 <!-- tableau id=p350-t192 pages=350 -->
-Tableau n° 3 : coût du risque par équivalent temps plein (ETP)
+- **Titre** : Tableau n° 3 : coût du risque par équivalent temps plein (ETP)
 
 | CARSAT186 | NOMBRE D’AGENTS (ETP) | RANG selon les ETP | COUT DU RISQUE/AGENT (M€) |
 | --- | --- | --- | --- |
@@ -6865,14 +6500,13 @@ Tableau n° 3 : coût du risque par équivalent temps plein (ETP)
 | Paris | 131 | 1 | 7,93 |
 | Lyon | 78 | 2 | 8,51 |
 | Marseille | 54 | 4 | 9,85 |
-<!-- /tableau -->
 
-Source : Caisse nationale d’assurance maladie des travailleurs salariés (CNAMTS), calculs de la Cour des comptes.
+- **Source** : Caisse nationale d’assurance maladie des travailleurs salariés (CNAMTS), calculs de la Cour des comptes.
+<!-- /tableau -->
 
 S’il est assez naturel que les caisses les plus importantes soient proportionnellement moins dotées que les plus petites en raison des économies d’échelle qu’elles peuvent réaliser, il est surprenant que la caisse de La Réunion ait un coût du risque par agent double de celui des caisses situées dans les Caraïbes. S’il est normal d’avoir réduit les effectifs de la caisse de Lille, en revanche, la caisse d’assurance retraite et de santé au travail de Nancy est l’une de celles supportant la charge la 186 Caisse d’assurance retraite et de santé au travail.
 
 <!-- p. 351 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LES ACCIDENTS DU TRAVAIL ET MALADIES PROFESSIONNELLES 351
 
@@ -6896,7 +6530,6 @@ Presqu’aucune caisse d’assurance retraite et de santé au travail n’a pu �
 
 <!-- p. 352 -->
 <!-- entete-page: 352 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ###### Le projet Points noirs-Points gris
 
@@ -6913,7 +6546,6 @@ Si les actions de prévention de la branche sont de plus en plus souvent accompa
 [^188]: 188 Alors que plusieurs accidents du travail mortels liés au renversement d’engins agricoles avaient été recensés au début des années 2000, une formation obligatoire pour tout conducteur d’engins agricoles a été mise en place. Depuis 2005 aucun accident du travail mortel ou grave n’a été recensé dans ce secteur d’activité.
 
 <!-- p. 353 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LES ACCIDENTS DU TRAVAIL ET MALADIES PROFESSIONNELLES 353
 
@@ -6921,10 +6553,8 @@ LES ACCIDENTS DU TRAVAIL ET MALADIES PROFESSIONNELLES 353
 
 L’objectif du programme était de soustraire 100 000 travailleurs à ces expositions, ce qui devait permettre d’éviter189 20 000 cancers soit une économie de réparation de 100 à 150 M€.
 
-###### Tableau n° 4 : résultats obtenus à mi-parcours
-
 <!-- tableau id=p353-t258 pages=353 -->
-Tableau n° 4 : résultats obtenus à mi-parcours
+- **Titre** : Tableau n° 4 : résultats obtenus à mi-parcours
 
 |  | 2009 | mi-2010 | fin 2010 | mi-2011 | objectif fin 2012 | Taux d'atteinte intermédiaire |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -6932,9 +6562,9 @@ Tableau n° 4 : résultats obtenus à mi-parcours
 | Etablissements action terminée191 | 110 | 279 | 503 | 707 | 5 000 | 14,1 % |
 | Salariés exposés identifiés192 | 35 887 | 47 538 | 62 340 | 70 750 | 100 000 | NC |
 | Salariés soustraits193 | 2 000 | 5 977 | 8 905 | 13 867 | 100 000 | 14,0 % |
-<!-- /tableau -->
 
-Source : Caisse nationale d’assurance maladie des travailleurs salariés, calculs de la Cour des comptes.
+- **Source** : Caisse nationale d’assurance maladie des travailleurs salariés, calculs de la Cour des comptes.
+<!-- /tableau -->
 
 La caisse nationale a précisé que le programme supposait une mobilisation des services interentreprises de santé au travail qui auraient dû en réaliser la moitié et que ceux-ci ne s’étaient impliqués que tardivement. Elle estime en définitive pouvoir soustraire à ce risque 50 000, voire 70 000  salariés, ce qui sera très en deçà de l’objectif initial.
 
@@ -6942,7 +6572,6 @@ La caisse nationale a précisé que le programme supposait une mobilisation des 
 
 <!-- p. 354 -->
 <!-- entete-page: 354 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ##### 2 - Les programmes BTP, grande distribution et intérim
 
@@ -6950,26 +6579,23 @@ L’ambition de la branche était de faire baisser de 15 % les accidents graves 
 
 ###### Tableau n° 5 : évolution du taux de fréquence194 des accidents du
 
-###### travail graves
-
 <!-- tableau id=p354-t343 pages=354 -->
-travail graves
+- **Titre** : travail graves
 
 |  | 2008 | 2009 | 2010 | 2010/2008 |
 | --- | --- | --- | --- | --- |
 | BTP | 3,8 | 3,55 | 3,36 | 11,76 % |
 | Grande distribution | 1,92 | 1,87 | 1,85 | 4,0 % |
 | Intérim | 2,88 | 2,76 | 2,7 | 6,1 % |
-<!-- /tableau -->
 
-Source : Caisse nationale d’assurance maladie des travailleurs salariés 5cnamts°.
+- **Source** : Caisse nationale d’assurance maladie des travailleurs salariés 5cnamts°.
+<!-- /tableau -->
 
 Ces données ne permettent cependant pas de conclure que la baisse observée le résultat des efforts consentis, les évolutions constatées n’étant pas corrélées aux priorités : ainsi, dans certains secteurs, des baisses plus significatives encore avaient été enregistrées les années précédentes sans qu’un accent particulier ait déjà été mis sur la prévention. La même problématique se reproduit lorsque l’on compare les secteurs prioritaires et non prioritaires, comme le comité technique F industries du bois, de l’ameublement, du papier-carton, du textile, du vêtement, des cuirs et peaux et des pierres et terres à feu,  qui a connu entre 2008 et 2009 un recul significatif de la plupart de ses indicateurs de sinistralité195, alors qu’il n’était nullement prioritaire.
 
 [^194]: 194 Le taux de fréquence est le nombre d’accidents de travail supérieur à un jour, survenus au cours d’une période de douze mois par million d’heures de travail. 195 Décès (- 31 %), accidents (- 16 %), incapacité permanente avec taux supérieur à 10 % (- 9 %).
 
 <!-- p. 355 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LES ACCIDENTS DU TRAVAIL ET MALADIES PROFESSIONNELLES 355
 
@@ -6989,7 +6615,6 @@ La prévention en matière d’accidents du travail et de maladies professionnel
 
 <!-- p. 356 -->
 <!-- entete-page: 356 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 À cet égard, la branche doit relever un triple défi :
 
@@ -7010,12 +6635,9 @@ La Cour formule les recommandations suivantes :
 \1. adopter le coût du risque comme principal indicateur statistique de sinistralité ; 2. étendre la récente réforme des troubles musculo-squelettiques de l’épaule aux autres troubles musculo-squelettiques (coude, poignet, main, doigt, genou) ; 3. concentrer les aides financières sur les entreprises de 30 à 70 salariés ; 4. rapprocher les effectifs de prévention des caisses de la répartition géographique de la sinistralité ; 5. concentrer les efforts des caisses d’assurance retraite et de santé au travail sur les entreprises connaissant de nombreux sinistres (à l’instar de la démarche  « Points noirs et gris » mise en œuvre à la caisse d’assurance retraite et de santé au travail de Midi Pyrénées) ; 6. cibler les actions de prévention aux causes les plus fréquentes en matière d’accidents routiers.
 
 <!-- p. 357 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
-
-##### Sommaire des réponses
 
 <!-- tableau id=p357-t209 pages=357 -->
-Sommaire des réponses
+- **Titre** : Sommaire des réponses
 
 |  |  |
 | --- | --- |
@@ -7026,7 +6648,6 @@ Sommaire des réponses
 
 <!-- p. 358 -->
 <!-- entete-page: 358 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE COMMUNE DE LA MINISTRE DES AFFAIRES SOCIALES
 
@@ -7043,7 +6664,6 @@ En ce qui concerne la définition des priorités d’actions en matière de pré
 Concernant plus particulièrement le sujet des troubles musculo-squelettiques, l’importance du nombre de TMS reconnus en France comme maladies professionnelles tient, comme la Cour le relève en citant les travaux d’EUROGIP, au « cadre médico-légal » de notre dispositif de réparation. La récente révision du tableau 57 relatif aux affections périarticulaires a
 
 <!-- p. 359 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LES ACCIDENTS DU TRAVAIL ET MALADIES PROFESSIONNELLES 359
 
@@ -7051,7 +6671,6 @@ d’ailleurs permis de revoir, en tenant compte de nouvelles connaissances scien
 
 <!-- p. 360 -->
 <!-- entete-page: 360 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DU MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
 
@@ -7064,7 +6683,6 @@ Aussi serai-je très attentif aux travaux conduits par le groupe de réflexion c
 En outre, il me semble que retenir le seul critère de la sinistralité, apprécié en fonction du coût du risque, comme déterminant des priorités de la politique de prévention serait réducteur : d'autres facteurs, tels le volume des effectifs concernés, les risques à effet différé ou les études mettant en
 
 <!-- p. 361 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LES ACCIDENTS DU TRAVAIL ET MALADIES PROFESSIONNELLES 361
 
@@ -7076,7 +6694,6 @@ S'agissant de la prévention des risques psychosociaux, il est vrai qu'elle requ
 
 <!-- p. 362 -->
 <!-- entete-page: 362 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DU DIRECTEUR GÉNÉRAL DE LA CAISSE NATIONALE
 
@@ -7099,7 +6716,6 @@ Au-delà des seuls indicateurs à caractère financiers, l’intérêt de l’ut
 Enfin, d'autres éléments doivent être pris en compte pour prioriser les actions, comme le nombre, mais aussi la taille des entreprises (il est plus facile -et rapide- d'intervenir sur une grande entreprise dotée de structures de prévention que sur une kyrielle de TPE) ou bien encore la superficie de la région (en raison du temps de déplacement des agents).
 
 <!-- p. 363 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LES ACCIDENTS DU TRAVAIL ET MALADIES PROFESSIONNELLES 363
 
@@ -7117,12 +6733,10 @@ La Cour regrette que les programmes de prévention ne ciblent pas les causes maj
 
 <!-- p. 364 -->
 <!-- entete-page: 364 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 En conclusion, les orientations et les programmes de l’actuelle COG AT-MP tendent à mieux structurer les actions des Caisses dans le sens évoqué par la Cour. Cette évolution, très sensible par rapport à la situation antérieure, a d’ores et déjà porté ses fruits : les programmes nationaux d’actions coordonnées (PNAC) constituent un ferment puissant de cohérence du réseau. Cette option sera renforcée dans la prochaine COG AT-MP, aujourd’hui en cours de préparation. Le pilotage par la Direction des Risques Professionnels (DRP) de la CNAMTS sera renforcé, en développant une animation du réseau s’appuyant sur l’analyse des inégalités de sinistralités, d’une part, et sur celle de la dispersion des moyens mis en œuvre, d’autre part.
 
 <!-- p. 365 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 # 5 Les téléservices publics de santé : un
 
@@ -7138,7 +6752,6 @@ Une forte dynamique est constatée dans ce secteur (I), dans le cadre d’une go
 
 <!-- p. 366 -->
 <!-- entete-page: 366 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Résumé des principales recommandations de la Cour (2008-2010)
 
@@ -7171,7 +6784,6 @@ Résumé des principales recommandations de la Cour (2008-2010)
 [^198]: 198 Cour des comptes, Rapport 2008 sur l’application des lois de financement de la sécurité sociale, septembre 2008, chapitre VII, pages 223-262. 199 Cour des comptes, Rapport public annuel, février 2009, chapitre 6, pages 135-151. Un rapport non publié a formulé à la même époque des recommandations de recadrage du projet de dossier médical personnel. 200 Cour des comptes, Rapport public annuel, février 2010, chapitre 11, pages 247-275.
 
 <!-- p. 367 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LES TELESERVICES PUBLICS DE SANTE 367
 
@@ -7193,7 +6805,6 @@ La carte Vitale 2 dispose d'une sécurité renforcée et d’une capacité mémo
 
 <!-- p. 368 -->
 <!-- entete-page: 368 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ###### L’abandon de fonctionnalités de la carte Vitale 2
 
@@ -7210,7 +6821,6 @@ Outre la transmission des feuilles de soins électroniques aux organismes d’as
 Fin 2012, elle était utilisée par 360 000 professionnels de santé libéraux (soit 95 % d’entre eux) et 85 000 hospitaliers (soit 18 % seulement d’entre eux en raison de sa faible utilisation dans leurs
 
 <!-- p. 369 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LES TELESERVICES PUBLICS DE SANTE 369
 
@@ -7228,7 +6838,6 @@ L’assurance maladie a entrepris de généraliser l’usage d’internet pour d
 
 <!-- p. 370 -->
 <!-- entete-page: 370 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 2012), les demandes d’accord préalable, de protocoles de soins de longue durée, d’arrêts de travail et qui accèdent à un historique des remboursements (mis en place depuis 2008 à un coût supérieur à 10 M€, mais fort peu utilisé).
 
@@ -7245,7 +6854,6 @@ Le ministère chargé de la santé a incité les agences régionales de santé (
 Pour en assurer le pilotage, le ministère s’est doté en juillet 2012 de spécialistes chargés de définir et de suivre une stratégie et des priorités nationales, au sein de la délégation à la stratégie des systèmes de santé (DSSIS, structure légère de coordination créée fin 2011 avec 15 emplois). En liaison avec la Cour, celle-ci a procédé à l’inventaire des moyens et des projets régionaux, qui fait apparaître un foisonnement d’initiatives, au risque de doublons et d’incohérences entre régions, comme l’illustre le graphe ci-après.
 
 <!-- p. 371 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LES TELESERVICES PUBLICS DE SANTE 371
 
@@ -7259,7 +6867,6 @@ L’agence régionale de santé en est systématiquement membre, mais ne siège 
 
 <!-- p. 372 -->
 <!-- entete-page: 372 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Les effectifs salariés (226) de ces nouveaux maîtres d’ouvrage ont
 
@@ -7278,7 +6885,6 @@ Le GIE SESAM-Vitale est maître d’œuvre du système de la carte Vitale et de 
 [^202]: 202 Source : Agence des systèmes d’information partagés de santé (ASIP Santé), octobre 2012. Les projets couvrent notamment le PACS : imagerie numérique (Picture Archiving and Communication System) ; ROR : répertoire opérationnel des ressources des hôpitaux ; le DCC : dossier communicant cancer, en cours d’intégration au DMP ; « Émergence » : pilotage, financé par l’ASIP. Le budget moyen par habitant a été de 0,80 € en 2011, en variant de 0,17 € à 3,07 € (et 18,50 € en Martinique).
 
 <!-- p. 373 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LES TELESERVICES PUBLICS DE SANTE 373
 
@@ -7304,7 +6910,6 @@ La deuxième maîtrise d’ouvrage stratégique est celle de la direction de la 
 
 <!-- p. 374 -->
 <!-- entete-page: 374 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 La troisième maîtrise d’ouvrage stratégique est celle de la délégation à la stratégie des systèmes d’information de santé (DSSIS) placée sous l’autorité du secrétaire général du ministère204. Un document d’orientation stratégique en matière de « e-santé » en cours de validation devrait préciser, plus d’un an après la création de cette délégation, le périmètre de ses activités et leur coordination avec les directions de l’administration centrale.
 
@@ -7317,7 +6922,6 @@ L’administration centrale n’a au demeurant pas affecté de crédits pour dil
 [^204]: 204 Le secrétariat général des ministères sociaux a conforté, certes tardivement, sa capacité stratégique en créant fin 2011 la délégation à la stratégie des systèmes d’information de santé, dont les 15 emplois n’ont été intégralement pourvus qu’un an plus tard. Les équipes similaires de la direction générale de l’offre de soins et de la direction de la sécurité sociale ont été légèrement renforcées.
 
 <!-- p. 375 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LES TELESERVICES PUBLICS DE SANTE 375
 
@@ -7335,7 +6939,6 @@ Son schéma directeur informatique, validé par la direction de la sécurité so
 
 <!-- p. 376 -->
 <!-- entete-page: 376 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 la qualité des soins, réduire le déséquilibre financier de l’assurance maladie, poursuivre l’amélioration de la qualité de service, avec des systèmes d’information réactifs et performants. Une nouvelle génération technologique permettant d’accélérer les traitements des feuilles de soins a été programmée, non plus par lots mais en temps réel ou légèrement différé. Une large palette d’autres services est en développement. Le principe de ce basculement fondé sur l’usage étendu d’Internet et l’évolution vers de nouveaux téléservices sont conformes aux standards technologiques actuels.
 
@@ -7346,7 +6949,6 @@ Les parties prenantes ont souligné à la Cour qu’elles n’ont pas été asso
 Les régimes obligatoires l’adopteront nécessairement, quoique qu’il n’y ait pas eu de concertation en dehors d’un consensus de principe ; de nouveaux outils informatiques développés par la CNAMTS sont progressivement mis à leur disposition par elle.
 
 <!-- p. 377 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LES TELESERVICES PUBLICS DE SANTE 377
 
@@ -7362,7 +6964,6 @@ Ces difficultés sont aggravées par la réalisation de cette nouvelle solution 
 
 <!-- p. 378 -->
 <!-- entete-page: 378 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Le conseil de surveillance de SESAM Vitale avait, à l’automne 2012, été réuni trois fois seulement depuis 2007. Il a été mis devant le fait accompli. Le comité directeur du GIE a bien été informé de la nouvelle stratégie de la CNAMTS, mais sans pouvoir peser sur les choix. L’accord-cadre inter-régimes sur lequel restera fondée la télétransmission des feuilles de soins et l’émission des cartes Vitale jusqu’à la mise en service du nouveau dispositif, au-delà de 2016, est ainsi de facto vidé de l’essentiel de sa substance. Ce recul va à l’encontre des préconisations de la Cour qui visaient notamment à renforcer la coordination des acteurs et la cohérence des stratégies poursuivies.
 
@@ -7375,7 +6976,6 @@ La caisse nationale de l’assurance maladie des travailleurs salariés (CNAMTS)
 En tout état de cause, même dépourvu d’un partage inter-régimes des objectifs et des développements dont il a la charge, y compris en matière de sécurité des données, le GIE maître d’œuvre doit le maintenir en vie. Il en assure la maintenance (l’ensemble SESAM-Vitale coûte quelque 30 M€ par an, nouvelles cartes comprises), mais la CNAMTS a interrompu en 2010 la modernisation du système alors que la phase de transition avec la nouvelle architecture n’a pas encore été définie. Or,
 
 <!-- p. 379 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LES TELESERVICES PUBLICS DE SANTE 379
 
@@ -7395,7 +6995,6 @@ Après une longue phase de recherches, d’expérimentations régionales et de d
 
 <!-- p. 380 -->
 <!-- entete-page: 380 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Fin 2012, quelque 260 000 DMP avaient été ouverts, à un rythme quotidien d’un millier de créations et de deux mille dépôts de document mais sans que l’on puisse à ce stade se prononcer sur l’efficience du dispositif, faute notamment d’un volume suffisant de documents saisis et d’un ciblage sur des sites pilote et sur des populations prioritaires (par exemple malades en affections de longue durée), ce qui aurait facilité l’appréciation de son apport.
 
@@ -7408,7 +7007,6 @@ Un contrat 2013-2015 est une fois de plus annoncé comme imminent. La Cour a obs
 Le coût total de développement du dossier médical personnel a été d’au moins 210 M€ entre la loi de 2004 l’ayant instauré et fin 2011. Le quart environ en a été dépensé en expérimentations, sans lendemain mais qui ont néanmoins permis de clarifier certains problèmes juridiques, organisationnels et techniques. Le coût d’autres téléservices de santé, complémentaires et qui ont vocation à être interopérables avec le dossier médical personnel (DMP), est à prendre aussi en compte, tels que le dossier pharmaceutique (26 M€ de coûts directs à fin 2012, dont 4 M€ compris dans les 210 M€ précités), le dossier communicant cancer et les dossiers de patients informatisés.
 
 <!-- p. 381 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LES TELESERVICES PUBLICS DE SANTE 381
 
@@ -7428,7 +7026,6 @@ Parallèlement au DMP, l’assurance maladie a instauré par la convention médi
 
 <!-- p. 382 -->
 <!-- entete-page: 382 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ### B - Des difficultés à régler dans les téléservices réservés
 
@@ -7445,7 +7042,6 @@ Sont annoncés d’ici la fin 2013 des référentiels de certification des logic
 [^212]: 212 La commission européenne a par ailleurs adopté un plan 2010-2020 visant notamment à développer l’accès des patients à leurs données médicales et l’interopérabilité des systèmes d’information de santé. Plusieurs des opérateurs mentionnés au présent chapitre y concourent. 213 La caisse nationale de l’assurance maladie des travailleurs salariés a diffusé quelques mois plus tard son propre référentiel d’interopérabilité, avec des différences qui seraient mineures mais le ministère n’a pas chargé ces deux organismes d’aboutir à un référentiel unique, bien que les deux aient été financés par la même branche maladie.
 
 <!-- p. 383 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LES TELESERVICES PUBLICS DE SANTE 383
 
@@ -7463,7 +7059,6 @@ Une homologation de logiciels a été entreprise par la direction générale de 
 
 <!-- p. 384 -->
 <!-- entete-page: 384 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ##### 2 - Les problèmes liés à l’utilisation de la carte de professionnel de santé
 
@@ -7476,7 +7071,6 @@ L’ASIP Santé a investi dans de nouvelles cartes théoriquement valides pour t
 [^214]: 214 Un identifiant d’ouverture de session (« login ») est accompagné d’un mot de passe, ce qui permet d’identifier l’utilisateur et de sécuriser l’accès : le logiciel concerné vérifie ensuite les fonctions et données auxquelles l’utilisateur est habilité à accéder. Un code simple indique un profil de connexion donnant accès à un ensemble de fonctions, sans mot de passe individuel ni identification.
 
 <!-- p. 385 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LES TELESERVICES PUBLICS DE SANTE 385
 
@@ -7496,7 +7090,6 @@ Le programme 2 de la caisse nationale de l’assurance maladie des travailleurs 
 
 <!-- p. 386 -->
 <!-- entete-page: 386 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 contraintes ergonomiques et le coût du poste de travail du professionnel de santé. Il a prévu des référentiels et des cahiers des charges permettant aux éditeurs d’intégrer les téléservices dans les logiciels pour professionnels de santé de ville et conduisant à terme à abandonner le dispositif SESAM de transfert différé des données de facturation, qui sera assuré instantanément par Internet. Le GIE SESAM Vitale en assure une partie de la maîtrise d’œuvre, ainsi que celle du cadre d’interopérabilité entre téléservices et d’accès, tardivement mis en chantier, par les terminaux « nomades » évoqués plus haut.
 
@@ -7513,7 +7106,6 @@ Les professionnels utilisent le plus souvent pour échanger des informations et 
 Le GIP CPS avait homologué quelques logiciels dotés d’une fonction de messagerie sécurisée, dont la commercialisation a été un échec du fait de l’absence d’une architecture stabilisée des postes de travail des professionnels. À la demande de l’État, l’ASIP Santé a lancé en 2011, sur la base du code des marchés publics, une consultation des industriels en vue de la mise en œuvre d’une telle messagerie. Elle a déclaré cette consultation infructueuse au printemps 2012, jugeant les
 
 <!-- p. 387 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LES TELESERVICES PUBLICS DE SANTE 387
 
@@ -7531,7 +7123,6 @@ La difficulté est démultipliée par la variété des systèmes. Quelques 160 s
 
 <!-- p. 388 -->
 <!-- entete-page: 388 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Les représentants de l’industrie considèrent que sur les perspectives d’évolution à moyen terme, comme sur les changements réglementaires et tarifaires à paramétrer à très court terme, la concertation avec le ministère et avec la branche maladie demeure trop limitée pour leur apporter la visibilité nécessaire à leur stratégie de développement en termes d’adaptation, de compétitivité et de rentabilisation de l’outil industriel.
 
@@ -7546,7 +7137,6 @@ L’objectif d’aboutir à la convergence des téléservices proposés aux assu
 Les difficultés engendrées par ce déphasage entre régimes obligatoires et complémentaires sont aggravées par une visibilité à moins de deux ans des développements en cours au sein de la caisse nationale.
 
 <!-- p. 389 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LES TELESERVICES PUBLICS DE SANTE 389
 
@@ -7570,17 +7160,13 @@ S’agissant plus spécifiquement du dossier médical personnel :
 
 <!-- p. 390 -->
 <!-- entete-page: 390 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 \5. formaliser la stratégie, la méthode et le calendrier d’interopérabilité entre le dossier médical personnel et les dossiers patients hospitaliers et les autres dispositifs similaires ; 6. faire établir entre l’ordre des pharmaciens et le GIP ASIP Santé un protocole définissant les modalités et le calendrier d’un rapprochement entre le dossier médical personnel et le dossier pharmaceutique ; 7. prévoir l’intégration systématique du dossier médical personnel dans le cadre de la politique conventionnelle de la caisse nationale de l’assurance maladie des travailleurs salariés avec les professions libérales de santé ; 8. identifier les coûts liés au dossier médical personnel et à son évaluation médico-économique en termes de gains d’efficience du système de soins et d’économies pour l’assurance maladie.
 
 <!-- p. 391 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
-
-#### Sommaire des réponses
 
 <!-- tableau id=p391-t210 pages=391 -->
-Sommaire des réponses
+- **Titre** : Sommaire des réponses
 
 |  |  |
 | --- | --- |
@@ -7603,7 +7189,6 @@ Délégué général de la Fédération « Les entreprises des systèmes d’inf
 
 <!-- p. 392 -->
 <!-- entete-page: 392 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DE LA MINISTRE DES AFFAIRES SOCIALES
 
@@ -7624,7 +7209,6 @@ Désormais, un service clairement identifié et pourvu de moyens spécifiques (1
 Selon les termes du décret portant création de la DSSIS, celle-ci est en effet chargée d’animer le travail d’élaboration des orientations et des priorités nationales dans le domaine des systèmes d'information de santé et médico-sociaux et de « coordonner les actions des services de l’Etat, des organismes d’assurance maladie, des agences et organismes intervenant dans le domaine de la santé, des services et des établissements de santé, des services et des établissements médico-sociaux et de la caisse nationale de solidarité pour l'autonomie (CNSA), en vue de la mise en œuvre de la politique nationale de l’informatisation du système de santé et médico-social ». La DSSIS participe également à la préparation des décisions du
 
 <!-- p. 393 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LES TELESERVICES PUBLICS DE SANTE 393
 
@@ -7646,7 +7230,6 @@ La CNAMTS, dans le cadre de sa convention d’objectif et de gestion et de son s
 
 <!-- p. 394 -->
 <!-- entete-page: 394 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 C’est dans ce contexte que les services de l’Etat ont approuvé, en juillet 2011, le schéma directeur des systèmes d’information de la CNAMTS qui comporte notamment un programme ambitieux de développement de télé-services destinés aux professionnels de santé (programme 2).
 
@@ -7669,7 +7252,6 @@ Les recommandations de la Cour portent par ailleurs sur les trois points suivant
 S’agissant du premier point,  l’analyse de la Cour quant à la nécessité d’avoir au sein du ministère une vision cohérente et coordonnée des actions conduites dans le secteur des télé-services publics de santé n’est à l’évidence
 
 <!-- p. 395 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LES TELESERVICES PUBLICS DE SANTE 395
 
@@ -7691,7 +7273,6 @@ S’agissant du troisième point, il convient de rappeler que l’objectif majeu
 
 <!-- p. 396 -->
 <!-- entete-page: 396 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Ainsi, la réussite de ce programme est étroitement liée à l’effectivité de l’association de tous les organismes concernés, y compris les SLM (Sections Locales Mutualistes). Ainsi, l’équipe projet du programme comprend des représentants  de la MSA, du RSI et de la MFP.
 
@@ -7710,7 +7291,6 @@ L’absence de publication d’un décret d’application du DMP n’est pas due
 Enfin, en accord avec la recommandation de la Cour, je considère comme une priorité de mettre au point rapidement, en liaison avec la Haute autorité de santé, une méthode d’évaluation médico-économique de l’efficience du DMP et de rendre compte régulièrement des dépenses qui seront consacrées à sa mise en œuvre.
 
 <!-- p. 397 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LES TELESERVICES PUBLICS DE SANTE 397
 
@@ -7732,7 +7312,6 @@ L’Etat et l’assurance maladie doivent avoir pour objectif principal de simpl
 
 <!-- p. 398 -->
 <!-- entete-page: 398 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DU MINISTRE DÉLÉGUÉ AUPRÈS DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES, CHARGÉ DU BUDGET
 
@@ -7745,7 +7324,6 @@ La recommandation visant à identifier les coûts liés au DMP et à réaliser s
 Sans attendre, je souhaite souligner la nécessité, à ce stade, de mettre en cohérence l'ensemble des déploiements de téléservices recensés, afin d'éviter des financements non coordonnés et improductifs.
 
 <!-- p. 399 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LES TELESERVICES PUBLICS DE SANTE 399
 
@@ -7769,7 +7347,6 @@ Concernant l’assertion portée par la Cour d'une réalisation « brique par br
 
 <!-- p. 400 -->
 <!-- entete-page: 400 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 − contribuer à renforcer la qualité des soins.
 
@@ -7812,7 +7389,6 @@ La première étape du projet de facturation en ligne a ainsi permis de répondr
 Il convient de noter que l'une des différences fondamentales avec l'approche antérieure de dématérialisation de la facturation basée sur la
 
 <!-- p. 401 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LES TELESERVICES PUBLICS DE SANTE 401
 
@@ -7832,7 +7408,6 @@ Si la CNAMTS assume effectivement les développements de certains composants inf
 
 <!-- p. 402 -->
 <!-- entete-page: 402 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Ces évolutions se mettent par ailleurs en œuvre dans un contexte plus général de réduction du nombre des systèmes d'information des organismes gestionnaires des régimes d'assurance maladie, pour des raisons tendant à la fois à la complexité des évolutions règlementaires et au coût de développement de ces systèmes.
 
@@ -7845,7 +7420,6 @@ Au-delà des services déjà déployés, la feuille de la route de la CNAMTS en 
 En tout état de cause, la question de l'évolution de la gouvernance antérieure est effectivement posée, au regard de l'accélération constatée du développement des nouveaux téléservices, en cohérence avec les objectifs des conventions applicables aux différentes professions de santé concernées. Le
 
 <!-- p. 403 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LES TELESERVICES PUBLICS DE SANTE 403
 
@@ -7863,7 +7437,6 @@ Toutes ces actions tendent à maintenir la dynamique d'évolution de services et
 
 <!-- p. 404 -->
 <!-- entete-page: 404 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DU DIRECTEUR GÉNÉRAL DE LA FÉDÉRATION
 
@@ -7878,7 +7451,6 @@ Désormais, la stratégie de la CNAMTS est bien de substituer « sa propre plate
 Cela est d’autant moins compréhensible que c’est la CNAMTS, en tant que responsable de la maîtrise d’ouvrage au sein du GIE Sesam Vitale, qui assurait jusque-là la coordination des maîtrises d’ouvrages des régimes généraux et complémentaires. Malgré cela, le schéma directeur de la CNAMTS n’a pas posé la question de l’interopérabilité de son système d’information avec celui des autres acteurs.
 
 <!-- p. 405 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LES TELESERVICES PUBLICS DE SANTE 405
 
@@ -7892,7 +7464,6 @@ Elle saura alors se mobiliser pour apporter sa contribution au développement de
 
 <!-- p. 406 -->
 <!-- entete-page: 406 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DU DIRECTEUR DE L’AGENCE DES SYSTÈMES
 
@@ -7915,7 +7486,6 @@ La différence avec les 210 M€ évoqués est constituée, toujours selon le ra
 En effet, les 44 M€ consacrés à des dispositifs régionaux de dossiers médicaux partagés sont financés le plus souvent, depuis 2005, via le Fonds d’intervention pour la qualité des soins de ville (FIQSV), puis, à partir de 2007, via le Fonds d’intervention pour la qualité et la coordination des soins (FIQCS). Or le DMP est appelé à se substituer à ces dispositifs régionaux expérimentaux, et à faire disparaître de tels centres de coûts. Aussi ces dépenses constituent-elles autant de sources d’économies que le DMP permettra de réaliser. Dans plusieurs régions, comme l’Aquitaine, la Picardie ou l’Alsace, il a été mis fin, lors du déploiement du DMP, à ces dispositifs régionaux et par là-même aux dépenses auxquelles ces régions étaient exposées, le plus souvent sur les fonds de l’assurance maladie.
 
 <!-- p. 407 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LES TELESERVICES PUBLICS DE SANTE 407
 
@@ -7943,7 +7513,6 @@ La CPS3 se présente en fait comme trois cartes en une : une carte CPS2ter, une 
 
 <!-- p. 408 -->
 <!-- entete-page: 408 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 - Une nouvelle carte conforme au standard industriel (IAS-ECC), qui représente la cible vers laquelle toutes les applications terrain doivent migrer à terme. La carte IAS-ECC constitue le standard choisi en France pour l’Administration. Ce standard prend en compte le standard européen ECC (European Citizen Card) et représente le socle de développement de l’ensemble de l’identité et donc de l’économie numérique en Europe. Encore récent, il doit permettre une offre industrielle interopérable et la normalisation des échanges entre la carte et le terminal (qu’il s’agisse d’un poste de travail personnel ou professionnel).
 
@@ -7968,7 +7537,6 @@ Le dispositif de messagerie sécurisée proposé par l’ASIP Santé a été ét
 [^4]: 4 – Une messagerie sécurisée en 2013
 
 <!-- p. 409 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LES TELESERVICES PUBLICS DE SANTE 409
 
@@ -7978,7 +7546,6 @@ Les échanges avec les industriels sur ce sujet comme sur le programme de travai
 
 <!-- p. 410 -->
 <!-- entete-page: 410 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DU DIRECTEUR GÉNÉRAL DU GROUPEMENT
 
@@ -8005,7 +7572,6 @@ Le GIE SESAM-Vitale est un maître d’œuvre en liaison avec de nombreux sous-t
 - Le système de télétransmission de feuilles de soins, demandes de remboursement des complémentaires, et pièces justificatives depuis le poste de travail du professionnel de santé jusqu’aux « frontaux » des systèmes d’informations des organisations d’assurance maladie obligatoire et complémentaire.
 
 <!-- p. 411 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LES TELESERVICES PUBLICS DE SANTE 411
 
@@ -8029,7 +7595,6 @@ En complément  de la question soulevée sur la cible et la feuille de route dev
 
 <!-- p. 412 -->
 <!-- entete-page: 412 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DU SECRÉTAIRE GÉNÉRAL DE L’UNION
 
@@ -8038,7 +7603,6 @@ NATIONALE DES RÉGIMES SPÉCIAUX
 Je vous informe que le texte destiné à figurer dans le prochain rapport public annuel de la Cour des comptes n’appelle aucune réponse de ma part.
 
 <!-- p. 413 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LES TELESERVICES PUBLICS DE SANTE 413
 
@@ -8050,7 +7614,6 @@ Nous avions eu l'opportunité de nous exprimer, début novembre dernier, sur la 
 
 <!-- p. 414 -->
 <!-- entete-page: 414 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DU PRÉSIDENT DE LA FÉDÉRATION FRANÇAISE
 
@@ -8061,7 +7624,6 @@ Vous nous aviez déjà interrogés, en octobre dernier, sur ce sujet. Nous vous 
 Nous vous confirmons cette absence de remarques. Nous partageons en effet totalement les observations de la Cour qui souligne la stratégie autonome de la CNAMTS qui constitue un « recul en termes d'organisation et de gouvernance ». Comme la Cour le précise, il est regrettable que « la stratégie commune qui avait permis le succès de SESAM-Vitale et qui avait été validée par la CNAMTS et ses partenaires jusqu'en 2009 » ait été abandonnée.
 
 <!-- p. 415 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LES TELESERVICES PUBLICS DE SANTE 415
 
@@ -8073,7 +7635,6 @@ Je vous informe que le Conseil national de l'Ordre des pharmaciens n'a pas d'obs
 
 <!-- p. 416 -->
 <!-- entete-page: 416 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DU PRÉSIDENT DE LA HAUTE AUTORITÉ DE SANTÉ
 
@@ -8082,7 +7643,6 @@ RÉPONSE DU PRÉSIDENT DE LA HAUTE AUTORITÉ DE SANTÉ
 La Haute Autorité de santé n’a pas de remarques sur le document qui lui a été communiqué.
 
 <!-- p. 417 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 # Troisième partie
 
@@ -8101,7 +7661,6 @@ La Haute Autorité de santé n’a pas de remarques sur le document qui lui a é
 ### 6. L’abattoir public de la Basse-Terre (Guadeloupe) : sept ans de carence
 
 <!-- p. 419 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 # 1 Le CNED, un établissement public d’enseignement inadapté à la formation
 
@@ -8123,7 +7682,6 @@ D’autres constats apparaissent plus préoccupants encore. Le déclin de l’ac
 
 <!-- p. 420 -->
 <!-- entete-page: 420 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Placé sous la tutelle du ministre de l’éducation nationale et du ministre de l’enseignement supérieur et de la recherche, le centre national d’enseignement à distance revendique la conception de 300 formations se déclinant en 3 000 modules, la mise à disposition d’outils et de méthodes de diffusion de contenus, le suivi pédagogique de chaque apprenant et l’intégration des technologies numériques dans les pratiques pédagogiques de l’enseignement à distance.
 
@@ -8142,7 +7700,6 @@ Sur les quinze dernières années, le déclin de l'activité du CNED a été con
 [^217]: 217 En anglais : « e-learning ». 218 Brevet de technicien supérieur.
 
 <!-- p. 421 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE CENTRE NATIONAL D’ENSEIGNEMENT À DISTANCE 421
 
@@ -8164,7 +7721,6 @@ La cohérence de l'offre de formation du CNED n’est pas suffisamment assurée 
 
 <!-- p. 422 -->
 <!-- entete-page: 422 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 La réforme tarifaire engagée en 2009 - qui s’est traduite par une augmentation moyenne en deux ans de 35 % du tarif des prestations relevant du marché - n’a pourtant pas été couplée à une redéfinition de l’offre de formation. En conséquence, si cette réforme a permis au CNED de stabiliser son chiffre d’affaires, elle s’est également traduite par une nouvelle baisse du nombre des inscrits.
 
@@ -8179,7 +7735,6 @@ Lors de l’intervention précédente de la Cour en 2007, le CNED s’était eng
 [^221]: 221 Diplômes professionnels (CAP- certificat d’aptitude professionnelle, BEP- brevet d’études professionnelles, baccalauréats professionnels, BTS - brevet de technicien supérieur), formation de secrétaire médicale et médico-sociale, conseiller en économie sociale et familiale, etc.
 
 <!-- p. 423 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE CENTRE NATIONAL D’ENSEIGNEMENT À DISTANCE 423
 
@@ -8190,7 +7745,7 @@ La subvention pour charges de service public est en effet passée de 25 M€ en 
 ###### Tableau n° 1 : principaux produits et charges du CNED en 2011
 
 <!-- tableau id=p423-t293 pages=423 -->
-En millions d’euros
+- **Titre** : En millions d’euros
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -8200,9 +7755,9 @@ En millions d’euros
 |  |  | Autres charges (impôts, dotations, etc.) | 12 |
 |  |  | Résultat | 2 |
 | Total produits | 137 | Total charges | 137 |
-<!-- /tableau -->
 
-Source : CNED
+- **Source** : CNED
+<!-- /tableau -->
 
 Le défaut persistant de comptabilité analytique prive toujours la subvention pour charges de service public, qui représente en 2011 plus de la moitié des recettes du CNED, d’une justification précise. Le directeur général du CNED a reconnu que « l’absence de système d’information fiable et évolutif au niveau de la comptabilisation des recettes constitue un véritable handicap au rapprochement analytique des dépenses et des recettes ».
 
@@ -8212,7 +7767,6 @@ L’absence de comptabilité analytique ne permet toujours pas à l’établisse
 
 <!-- p. 424 -->
 <!-- entete-page: 424 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Le CNED n’est pas davantage en mesure de s’assurer que les tarifs pratiqués sur le marché couvrent bien les coûts de revient de l’établissement, ce qui l’expose à des contentieux devant l’autorité de la concurrence.
 
@@ -8227,7 +7781,7 @@ Ces enseignants, qui ne peuvent plus accomplir, momentanément ou de manière du
 ###### 2009
 
 <!-- tableau id=p424-t466 pages=424 -->
-En nombre de copies et en ETP
+- **Titre** : En nombre de copies et en ETP
 
 |  | PACD gérés par les académies | PALD › gérés par les académies | PALD › gérés par le CNED | Total | Vacataires |
 | --- | --- | --- | --- | --- | --- |
@@ -8237,17 +7791,15 @@ En nombre de copies et en ETP
 | copies/semaine * | 16 | 22 | 22 | 20 | 142 |
 | copies/jour ** | 3 | 4 | 4 | 4 | 28 |
 
-*   Sur la base de 36 semaines/an ** Sur la base de 5 jours/semaine
+- **Note** : * Sur la base de 36 semaines/an ** Sur la base de 5 jours/semaine
+- **Source** : CNED
 <!-- /tableau -->
-
-Source : CNED
 
 En assurant cette mission d’accueil sur des postes adaptés, le CNED joue un rôle implicite d’assistance à la gestion des ressources humaines du ministère, qui n’est nullement inscrit dans ses missions. L’évaluation de la performance de l’opérateur doit prendre en compte la situation particulière de ces personnels au regard de leur activité effective.
 
 [^222]: 222 En 2011 seuls 56 de ces enseignants sur 1147 travaillaient sur un site du CNED.
 
 <!-- p. 425 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE CENTRE NATIONAL D’ENSEIGNEMENT À DISTANCE 425
 
@@ -8267,7 +7819,6 @@ En 2007, le ministère s’était engagé, en réponse aux observations de la Co
 
 <!-- p. 426 -->
 <!-- entete-page: 426 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Conformément à cet engagement, un décret d’application a été publié le 27 février 2009. Ce texte charge le CNED d’assurer, pour le compte de l’État, le service public d’enseignement à distance, et précise : « A ce titre, il dispense un service d'enseignement à destination des élèves, notamment ceux qui relèvent de l'instruction obligatoire, ayant vocation à être accueillis dans un des établissements mentionnés aux articles L. 132-1 et L. 132-2225 et ne pouvant être scolarisés totalement ou partiellement dans un de ces établissements ».
 
@@ -8288,7 +7839,6 @@ Au total, le directeur général de l’établissement estime que « les deux ti
 [^225]: 225 C’est-à-dire les écoles, les collèges et les lycées.
 
 <!-- p. 427 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE CENTRE NATIONAL D’ENSEIGNEMENT À DISTANCE 427
 
@@ -8312,7 +7862,6 @@ Pourtant, les moyens du CNED ne sont pas orientés, de façon coordonnée avec l
 
 <!-- p. 428 -->
 <!-- entete-page: 428 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Enfin, de façon générale, se pose la question de la capacité de l’établissement à associer ses prestations à distance à l’enseignement en présence des élèves. Ce positionnement, hybride parce qu’il combine les enseignements à distance et en présence, est actuellement développé par le CNED pour des prestations commerciales (notamment de formation continue et d’apprentissage, en partenariat avec les GRETA226), alors que les possibilités d’intervention du Centre à l’appui des établissements scolaires sont fort peu explorées : ainsi, faute d’un couplage entre les besoins recensés par les établissements scolaires et l’offre du CNED, celui-ci n’occupe pas toute la place qu’il pourrait prendre, par exemple, dans le domaine du soutien scolaire.
 
@@ -8329,7 +7878,6 @@ Dans ce contexte très porteur, et alors même que l’établissement a utilisé
 [^226]: 226 Un GRETA est un groupement d'établissements publics d'enseignement qui mutualisent leurs compétences et leurs moyens pour proposer des formations continues pour adultes. Il s’appuie sur les ressources en équipement et personnel de ces établissements pour construire une offre de formation adaptée à l’économie locale.
 
 <!-- p. 429 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE CENTRE NATIONAL D’ENSEIGNEMENT À DISTANCE 429
 
@@ -8351,7 +7899,6 @@ Or ce secteur est précisément celui pour lequel le CNED a enregistré le plus 
 
 <!-- p. 430 -->
 <!-- entete-page: 430 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 5 M€. Ce domaine d’intervention est  fortement concurrentiel et animé par de très nombreux intervenants, si bien que la légitimité de la présence d’un acteur public supplémentaire et son aptitude à y réussir peuvent prêter à interrogation.
 
@@ -8374,7 +7921,6 @@ L’orientation définie par l’actuel projet d’établissement se heurte au c
 [^227]: 227 Un « grain pédagogique » est une unité élémentaire d’un parcours de formation.
 
 <!-- p. 431 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE CENTRE NATIONAL D’ENSEIGNEMENT À DISTANCE 431
 
@@ -8396,19 +7942,15 @@ En conséquence, la Cour formule les recommandations suivantes :
 
 <!-- p. 432 -->
 <!-- entete-page: 432 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 - au CNED :
 
 \5. mettre en place, sans délai, une comptabilité analytique permettant d’identifier les coûts et de justifier la subvention pour charges de service public ; 6. redéfinir l’offre de formation prioritairement à partir d’une identification des besoins des usagers relevant du service public.
 
 <!-- p. 433 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
-
-##### Sommaire des réponses
 
 <!-- tableau id=p433-t209 pages=433 -->
-Sommaire des réponses
+- **Titre** : Sommaire des réponses
 
 |  |  |
 | --- | --- |
@@ -8420,7 +7962,6 @@ Sommaire des réponses
 
 <!-- p. 434 -->
 <!-- entete-page: 434 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DU MINISTRE DE L'ÉDUCATION NATIONALE
 
@@ -8435,7 +7976,6 @@ C’est dans ce cadre que le CNED a été choisi pour être l’opérateur d’u
 La vision stratégique du ministère est traduite par ailleurs dans  le projet de loi d’orientation et de programmation pour la refondation de l’école de la République qui est en cours d’examen par le conseil d’Etat. Ce projet prévoit notamment qu’un « service public de l’enseignement numérique et l’enseignement à distance est organisé pour notamment : 1° mettre à disposition des écoles et des établissements d’enseignement des services numériques permettant de prolonger l’offre des enseignements qui y sont dispensés et faciliter la mise en œuvre d’une aide personnalisée ; 2° proposer aux enseignants des ressources pédagogiques pour leur enseignement, des contenus et des services destinés à leur formation initiale et continue et des outils de suivi de leurs élèves et de communication avec leur famille ; 3° assurer l’instruction des enfants qui ne peuvent être scolarisés dans une école ou dans un établissement scolaire».
 
 <!-- p. 435 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE CENTRE NATIONAL D’ENSEIGNEMENT À DISTANCE 435
 
@@ -8449,7 +7989,6 @@ L’article L. 132-2 du code de l’éducation dispose que « l’enseignement e
 
 <!-- p. 436 -->
 <!-- entete-page: 436 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Enfin, et au-delà d’une stricte analyse du droit actuel, il me semble nécessaire de revisiter la question de la gratuité dans le contexte du développement de l’accès en ligne des cours. Celui-ci permet d’envisager le développement, pour tous les publics relevant du service public d’un accès optionnel, mais soumis à redevance, à des documents papier, parallèlement à la restructuration de l’outil industriel et à l’indispensable évolution du modèle économique du CNED.
 
@@ -8460,7 +7999,6 @@ Plus que la question de la gestion totale ou partielle de la masse salariale de 
 La modernisation de cet opérateur est en marche, et le projet stratégique présenté par son directeur général, et voté par son conseil d’administration, constitue une première étape indispensable traduisant une vision stratégique conforme aux enjeux. Les premières actions conduites par l’établissement comme le ministère ces derniers mois sont de nature à l’y aider.
 
 <!-- p. 437 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE CENTRE NATIONAL D’ENSEIGNEMENT À DISTANCE 437
 
@@ -8474,7 +8012,6 @@ Par ailleurs, la réforme de la formation des enseignants introduit un nouvel ou
 
 <!-- p. 438 -->
 <!-- entete-page: 438 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DU MINISTRE DÉLÉGUÉ AUPRÈS DU MINISTRE DE
 
@@ -8491,7 +8028,6 @@ Concernant la gratuité de l'enseignement à distance, je ne partage pas l'analy
 Au-delà, dans le cadre de la refondation de l'école, le Président de la République a demandé au Gouvernement de prendre rapidement les initiatives pour donner à l'e-éducation une dimension plus importante. La mobilisation des moyens nécessaires doit aller de pair avec la recherche d'une plus grande efficience. La démarche de modernisation de l'action publique, lancée par le Premier ministre le 1er octobre dernier, doit être l'occasion de rechercher des synergies au sein des administrations et notamment des opérateurss de l'Etat. La production de contenus éducatifs numériques pourrait ainsi renforcer les liens entre les organismes
 
 <!-- p. 439 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE CENTRE NATIONAL D’ENSEIGNEMENT À DISTANCE 439
 
@@ -8503,7 +8039,6 @@ Enfin, je prends note des observations de la Cour sur le recours aux postes adap
 
 <!-- p. 440 -->
 <!-- entete-page: 440 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DU DIRECTEUR DU CENTRE NATIONAL
 
@@ -8524,7 +8059,6 @@ Le projet de loi pour la refondation pour l’école prévoit ainsi l’instaura
 Dans ce cadre, le CNED s’est vu confier par le ministre de l’éducation nationale, la mise en œuvre pour septembre 2013 d’un dispositif
 
 <!-- p. 441 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE CENTRE NATIONAL D’ENSEIGNEMENT À DISTANCE 441
 
@@ -8543,7 +8077,6 @@ Par ailleurs, la mise en œuvre du plan stratégique et de la nouvelle offre de 
 Enfin, si l’établissement tire toute sa force du secteur réglementé, il revisite aujourd’hui l’intégralité des segments d’inscrits qui structurent ses bases économiques. Le secteur de la formation professionnelle figure bien parmi ceux sur lequel une baisse importante des inscrits a été constatée, mais il ne constitue en aucun cas le secteur prioritaire sur lequel  le CNED entend déployer tous ses efforts de développement. Le repositionnement du CNED repose en effet sur des actions de développement à l’international [domaine du français langue étrangère, des formations Post-baccalauréat, de l’hybridation des formations (distance/présence) en partenariat avec des établissements d’enseignement …], dans les DOM-TOM ou auprès de publics spécifiques tels que, les personnes détenues en milieu carcéral ou les sportifs de haut niveau.
 
 <!-- p. 443 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 # 2 L’audiovisuel extérieur de la France :
 
@@ -8565,7 +8098,6 @@ AEF a connu une évolution chaotique et une grave dérive financière.
 
 <!-- p. 444 -->
 <!-- entete-page: 444 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ## I - Une fusion laborieuse
 
@@ -8582,7 +8114,6 @@ Cette réforme devait tirer parti de l’association des trois modes de diffusio
 À la suite de ces préconisations, la holding AEF a été créée en avril 2008 en regroupant les participations de l’État dans France 24, TV5 Monde, RFI et sa filiale Monte-Carlo Doualiya (MCD).
 
 <!-- p. 445 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’AUDIOVISUEL EXTERIEUR DE LA FRANCE 445
 
@@ -8612,7 +8143,6 @@ Dans son audit d’octobre 2011 sur la situation financière de l’AEF, l’ins
 
 <!-- p. 446 -->
 <!-- entete-page: 446 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Le rapport d’information sur la réforme de l’audiovisuel extérieur de la France, publié par l’Assemblée nationale en mars 2012, a, pour sa part, envisagé de rendre le groupe France Télévisions actionnaire principal de TV5 Monde et de renforcer les liens des autres composantes de l’AEF avec France Télévisions et Radio France.
 
@@ -8631,7 +8161,6 @@ Si ces recours ont tous été rejetés, les procédures contentieuses ont ralent
 [^229]: 229 Comité d'entreprise (CE) et comité d'hygiène, de sécurité et des conditions de travail (CHSCT).
 
 <!-- p. 447 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’AUDIOVISUEL EXTERIEUR DE LA FRANCE 447
 
@@ -8651,7 +8180,6 @@ Ce ministère, qui exerçait à titre principal, à l’origine, la tutelle de l
 
 <!-- p. 448 -->
 <!-- entete-page: 448 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Toutefois, les interventions du ministère des affaires étrangères se font au cas par cas et demeurent bien en deçà des enjeux que constitue l’action internationale de l’AEF. Ces enjeux justifient pleinement la création d’un comité stratégique dont le ministère serait l’acteur central.
 
@@ -8664,7 +8192,6 @@ L’absence de contrat d’objectifs et de moyens constitue une grave anomalie. 
 Aussi la signature d’un contrat d’objectifs et de moyens constitue-t-elle une priorité de tout premier ordre pour les responsables actuels de l’AEF.
 
 <!-- p. 449 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’AUDIOVISUEL EXTERIEUR DE LA FRANCE 449
 
@@ -8688,7 +8215,6 @@ En fait, le développement de l’audience, qui devait permettre d’accroître 
 
 <!-- p. 450 -->
 <!-- entete-page: 450 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Du fait de tous ces aléas, l’AEF a dû réviser à la baisse ses prévisions de ressources propres. Le plan d’affaires de la holding a été remanié à maintes reprises entre avril 2008 et février 2011, avec, à chaque fois, des prévisions moins élevées à court terme, mais toujours ambitieuses au-delà. Si le premier plan misait sur 26 M€ de ressources propres en 2012 et 39 M€ en 2013 (hors TV5 Monde), celui de février 2011 n’affichait plus que 9 M€ en 2012 et 19 M€ en 2015.
 
@@ -8701,7 +8227,6 @@ Les activités publicitaires de RFI et de Monte-Carlo Doualiya sont désormais g
 L’AEF prévoit une hausse de ses recettes publicitaires au cours des prochaines années (2,3 M€ en 2013, 2,7 M€ en 2014). S’agissant enfin des recettes de diversification (hors recettes publicitaires de RFI et de Monte-Carlo Doualiya), les prévisions de l’AEF paraissent tout aussi volontaristes : 4,5 M€ en 2013 et 6 M€ en 2014.
 
 <!-- p. 451 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’AUDIOVISUEL EXTERIEUR DE LA FRANCE 451
 
@@ -8723,7 +8248,6 @@ Selon les calculs de l’AEF, la mise en œuvre du premier plan de sauvegarde de
 
 <!-- p. 452 -->
 <!-- entete-page: 452 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Depuis la constitution de l’entreprise unique en janvier 2012, un second plan de sauvegarde de l’emploi concerne RFI, mais également France 24 et Monte-Carlo Doualiya. Il prévoit la suppression de 126 postes par des départs uniquement fondés sur le volontariat. Ces suppressions visent à limiter les doublons au sein de la nouvelle structure unique et à permettre aux 69 personnes de RFI, dont le départ n’avait pas été accepté dans le cadre du premier plan, de postuler à nouveau. L'économie attendue en année pleine de cette opération devait s'élever à 9,6 M€, soit, selon l’AEF, un retour sur investissement de deux ans et demi.
 
@@ -8736,7 +8260,6 @@ D’une part, les dépenses induites par le premier plan de sauvegarde de l’em
 Enfin, la poursuite de la constitution de l’entreprise unique devrait induire des coûts supplémentaires en matière de ressources humaines. L’unification de la gestion des agents relevant des anciennes filiales est un exercice rendu compliqué par la diversité des situations individuelles et collectives entre les différents médias. Selon l’estimation de l’AEF, l’harmonisation des conventions collectives pourrait coûter environ 4 M€ en 2013, avec la généralisation de la mutuelle dont les collaborateurs de
 
 <!-- p. 453 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’AUDIOVISUEL EXTERIEUR DE LA FRANCE 453
 
@@ -8758,7 +8281,6 @@ Cette entreprise publique a bénéficié, entre 2008 et 2011, de financements cr
 
 <!-- p. 454 -->
 <!-- entete-page: 454 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Une telle évolution, peu compatible avec la situation des finances publiques, devrait toutefois être contenue. 314,2 M€ ont été inscrits en loi de finances initiale pour 2012, soit une réduction de près de 16 %.
 
@@ -8777,7 +8299,6 @@ Par ailleurs, l’AEF a procédé à une restructuration de RFI et de sa filiale
 Comme le souligne l’AEF, ce pôle constitue une réussite, car il a permis de rapprocher deux chaînes ayant quasiment la même ligne éditoriale, mais aussi des cibles complémentaires en termes de publics et de zones géographiques : le Maghreb pour France 24 ; le Moyen-Orient et les pays du Golfe pour Monte-Carlo Doualiya. La collaboration concerne les équipes de direction, les envoyés spéciaux, les correspondants et des émissions communes. Des journalistes volontaires travaillent de façon indifférenciée pour la radio, la télévision et Internet.
 
 <!-- p. 455 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’AUDIOVISUEL EXTERIEUR DE LA FRANCE 455
 
@@ -8797,7 +8318,6 @@ Le regroupement a nécessité la prise à bail d’un immeuble, à proximité de
 
 <!-- p. 456 -->
 <!-- entete-page: 456 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 10 » devait permettre d’accueillir RFI ainsi qu’une partie des collaborateurs de Monte-Carlo Doualiya et de France 24. Toutefois, le comité d'entreprise de RFI a demandé à la direction de l’AEF que l’immeuble soit exclusivement réservé aux collaborateurs de RFI. L’expertise considérait que cet immeuble ne pouvait accueillir plus de 609 salariés, alors même que les architectes de l’AEF, se fondant sur les normes AFNOR, estimaient pouvoir en accueillir entre 650 et 700.
 
@@ -8816,7 +8336,6 @@ S’agissant des procédures financières, l’AEF s’est doté d’une commiss
 S’agissant des ressources humaines, l’AEF a mis en place un suivi budgétaire des postes et non plus seulement des effectifs. Il est également prévu l’établissement systématique, et préalable à tout recrutement et à toute mobilité interne, d’une « demande d’autorisation de recrutement » afin de s’assurer de l’existence du poste et de la masse salariale budgétaire allouée. L’évolution des systèmes d’information dédiés à la gestion des ressources humaines permet également d’assurer un suivi de la masse salariale des agents non-permanents, globalement et par centre d’imputation comptable. S’agissant des rémunérations, l’AEF souhaite
 
 <!-- p. 457 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’AUDIOVISUEL EXTERIEUR DE LA FRANCE 457
 
@@ -8842,7 +8361,6 @@ En 2009 en effet, l’AEF s’est doté d’un « baromètre » de suivi de son 
 
 <!-- p. 458 -->
 <!-- entete-page: 458 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Ces initiatives constituent des progrès, même s’il ne s’agit pas de mesures d’audience réelle. En effet, ces mesures se fondent sur des réponses à des sondages qui ne permettent pas de distinguer l’audience effective des émissions de l’AEF de la simple connaissance de leur existence. En outre, la comparaison des données, année après année, est difficile, en raison des évolutions apportées aux méthodes de mesure de l’AEF.
 
@@ -8855,7 +8373,6 @@ L’AEF a gagné le pari d’une présence davantage diversifiée en termes de s
 [^233]: 233 Allemagne, Autriche, Belgique, Danemark, Espagne, Finlande, France, Irlande, Italie, Luxembourg, Norvège, Pays-Bas, Portugal, Royaume-Uni, Suède et Suisse.
 
 <!-- p. 459 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’AUDIOVISUEL EXTERIEUR DE LA FRANCE 459
 
@@ -8877,7 +8394,6 @@ La question de la disponibilité des antennes de l’AEF, en direct sur l’Inte
 
 <!-- p. 460 -->
 <!-- entete-page: 460 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Les diffusions radiophoniques en ondes courtes et moyennes sont progressivement délaissées par les auditeurs dans de nombreuses régions du monde, au bénéfice d’autres vecteurs tels que la FM, Internet ou la téléphonie mobile.
 
@@ -8890,7 +8406,6 @@ S’agissant de France 24, les coûts d’antenne se sont sensiblement accrus (4
 L’avenir de l’AEF tient surtout à sa capacité à renforcer ses investissements dans le domaine multimédia, tels que la TV connectée et la Web radio. Selon le ministère des affaires étrangères, l’importance prise par la TNT pourrait conduire TV5 Monde à être présente sur certains bouquets numériques, comme c’est le cas déjà au Vietnam et en Moldavie en tant qu’opérateur de la francophonie. De même, le ministère estime souhaitable que France 24 et TV5 Monde puissent migrer d’ici 2015 vers la norme haute-définition, dont l’adoption par tous les médias est inéluctable et sans laquelle le risque d’éviction des bouquets se trouverait accentué dans le cadre des appels d’offres internationaux. L’AEF fait toutefois valoir que cette opération pourrait mobiliser environ 10 M€ qui ne sont pas financés. Des choix importants restent donc à faire pour déterminer clairement les options possibles en matière de supports de diffusion de l’AEF.
 
 <!-- p. 461 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’AUDIOVISUEL EXTERIEUR DE LA FRANCE 461
 
@@ -8912,19 +8427,15 @@ Des choix s’imposent donc à la société AEF pour définir ses cibles géogra
 
 <!-- p. 462 -->
 <!-- entete-page: 462 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 En conséquence, la Cour formule les recommandations suivantes :
 
 \1. désigner le ministère des affaires étrangères comme le principal responsable de la définition des orientations stratégiques de cette entreprise dans le secteur international ; 2. cibler les priorités en termes géographiques et technologiques en investissant résolument le domaine multimédia ; 3. signer sans délai un contrat d’objectifs et de moyens en cohérence avec la loi de programmation des finances publiques ; 4. poursuivre les synergies, sans exclure le domaine éditorial, tout en menant à son terme le regroupement immobilier et en visant des économies substantielles de moyens par une mutualisation accrue de l’ensemble des composantes de l’AEF.
 
 <!-- p. 463 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
-
-##### Sommaire des réponses
 
 <!-- tableau id=p463-t209 pages=463 -->
-Sommaire des réponses
+- **Titre** : Sommaire des réponses
 
 |  |  |
 | --- | --- |
@@ -8940,7 +8451,6 @@ Ancien président-directeur général de l’audiovisuel extérieur de la France
 
 <!-- p. 464 -->
 <!-- entete-page: 464 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DU MINISTRE DES AFFAIRES ÉTRANGÈRES
 
@@ -8955,7 +8465,6 @@ La priorité est désormais de conclure le plus rapidement possible avec la nouv
 Je me félicite que dans un contexte de baisse des dotations publiques à l'audiovisuel public, le gouvernement ait pu maintenir les moyens accordés à l'AEF dans le PLF 2013. La nouvelle direction de l'AEF devra toutefois respecter un cadre budgétaire contraint pour le développement de ses médias, France 24, RFI et Monte Carlo Doualya. Ce développement nécessite notamment de renforcer la présence et la distribution de contenus sur les nouveaux médias, d'optimiser les moyens de diffusion selon les pays et à multiplier les synergies de moyens et de contenus. TV5 Monde pour sa part doit moderniser son outil de production, postproduction et diffusion tout en étant appelée à mettre au point un plan d'économies.
 
 <!-- p. 465 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’AUDIOVISUEL EXTERIEUR DE LA FRANCE 465
 
@@ -8963,7 +8472,6 @@ France 24, RFI et TV5 Monde sont pour la France des outils d'influence extérieu
 
 <!-- p. 466 -->
 <!-- entete-page: 466 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE COMMUNE DU MINISTRE DE L’ÉCONOMIE ET DES
 
@@ -8984,7 +8492,6 @@ Dans cette perspective, nous attacherons, comme la Cour, une grande importance a
 Par ailleurs, il convient de souligner l'importance de la fusion juridique des différentes entités de l'AEF, décidée lors de l'assemblée générale du 13 février 2012 avec effet rétroactif au 1er janvier 2012 : cette étape constitue pour nous un acquis majeur du processus de réforme mené au cours des dernières années, qui devrait contribuer à 1'amélioration de la gouvernance et à 1'optimisation des coûts de fonctionnement de l'entreprise,
 
 <!-- p. 467 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’AUDIOVISUEL EXTERIEUR DE LA FRANCE 467
 
@@ -8994,7 +8501,6 @@ Enfin, s'agissant de votre proposition de désigner le ministère des affaires �
 
 <!-- p. 468 -->
 <!-- entete-page: 468 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DE LA MINISTRE DE LA CULTURE
 
@@ -9015,7 +8521,6 @@ S'agissant de l'exercice de la tutelle d'AEF, il est pleinement interministérie
 [^235]: 235 Un pilotage de RFI divisé (fonction d’un financement mixte, relevant du ministère de la culture par la redevance et d’une subvention du ministère des affaires étrangères) qui s’est avéré sur la durée inefficace, et incapable de faire prendre à la société les arbitrages en termes de langues et de zones de diffusion lorsque celle-ci ne les envisageait pas, ni même de décider lorsque la direction de RFI a finalement fait à l’Etat des propositions en ce sens.
 
 <!-- p. 469 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’AUDIOVISUEL EXTERIEUR DE LA FRANCE 469
 
@@ -9041,7 +8546,6 @@ La Cour souligne les financements croissants dont a bénéficié l'AEF entre 200
 
 <!-- p. 470 -->
 <!-- entete-page: 470 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 En dehors de ces apports exceptionnels, la dotation publique à l'AEF a représenté 300 M€ en 2009, 312,6 M€ en 2010 et 326,7 M€ en 2011. Les moyens mis à disposition de l'AEF pour remplir sa mission ont été réduits à 314,2 M€ en 2012 (hors complément transitoire dû au moratoire décidé pendant la mission de Jean-Paul Cluzel).
 
@@ -9050,7 +8554,6 @@ Pendant la période 2013-2015, l'AEF devra assurer la mise en place de la réfor
 En effet, la Cour déplore à juste titre le manque de synergies mises en place depuis 2009 dans le groupe AEF, particulièrement dans le domaine de l'éditorial. Or, la recherche de synergies au niveau éditorial doit aujourd'hui être réexaminée à la lumière des orientations prises à la suite du rapport de Jean-Paul Cluzel sur l'audiovisuel extérieur de la France, qui excluent la fusion des rédactions de France 24 et RFI d'une part et confirment l'installation de l'ensemble des équipes sur un site unique d'autre part.
 
 <!-- p. 471 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’AUDIOVISUEL EXTERIEUR DE LA FRANCE 471
 
@@ -9082,7 +8585,6 @@ L’AEF n’a pas à intervenir dans l’organisation de ses tutelles. Elle rapp
 
 <!-- p. 472 -->
 <!-- entete-page: 472 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 A ce titre, l’élaboration et la rédaction du projet de COM 2011/2014 ont donné toute leur place à ces deux tutelles fonctionnelles qui se sont réparties les tâches entre la première mission au caractère géostratégique affirmée et dont le chef de file était le MAE et la deuxième mission où l’intervenant principal était le MCC, Bercy étant chef de file pour la troisième mission. Mais il est vrai que la multiplicité des tutelles peut aussi diluer les responsabilités et la capacité d’appréhension des enjeux dans leur globalité.
 
@@ -9099,7 +8601,6 @@ Ces financements exceptionnels importants consentis par l’Etat ont occulté la
 Le financement par l’Etat du premier PSE au sein de RFI à hauteur de 41,2 M€ a permis de réaliser une économie en année pleine de 13,2 M€ (suppression nette de 180 postes). L’inspection générale des finances a relevé dans son rapport que les départs intervenus au titre de ce plan n’avaient pas donné lieu à remplacement. Mais l’économie correspondante ayant été retirée de la loi de finances de 2012, elle n’a pas pu être réinvestie
 
 <!-- p. 473 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’AUDIOVISUEL EXTERIEUR DE LA FRANCE 473
 
@@ -9123,7 +8624,6 @@ Initialement, l’AEF a défini un modèle économique risqué :
 
 <!-- p. 474 -->
 <!-- entete-page: 474 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 − la réalisation d’économies par des plans de départs, des
 
@@ -9152,7 +8652,6 @@ diversification, etc.) ;
 Pour les années à venir, il convient d’être prudent quant aux perspectives de développement des ressources propres de l’AEF. Il faudra en particulier être attentif aux performances de France Télévisions Publicité, France 24 ne disposant plus à partir de 2013 de chiffre d’affaires minimum garanti. L’objectif de chiffre d’affaires publicitaires de France 24 pour 2013
 
 <!-- p. 475 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’AUDIOVISUEL EXTERIEUR DE LA FRANCE 475
 
@@ -9178,7 +8677,6 @@ représentent chaque année 2,0 M€ soit, sur la période 2009 – 2012, un co�
 
 <!-- p. 476 -->
 <!-- entete-page: 476 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 − la poursuite du développement de France 24 qui n’était pas
 
@@ -9191,7 +8689,6 @@ France 24 en 2006, il n’a pas dégagé tous les moyens nécessaires au dévelo
 Afin d’apprécier objectivement le niveau des financements de l’Etat, il convient de distinguer l’évolution récurrente des ressources publiques, en très faible croissance sur 2009 – 2011 et en nette baisse en 2012 c’est-à-dire celles destinées au financement de l’activité courante de l’AEF, de celles des dotations publiques exceptionnelles dont l’enveloppe significative a occulté la réalité précédente.
 
 <!-- p. 477 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’AUDIOVISUEL EXTERIEUR DE LA FRANCE 477
 
@@ -9243,7 +8740,6 @@ Dans le cadre des financements publics exceptionnels, il convient donc de bien d
 
 <!-- p. 478 -->
 <!-- entete-page: 478 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Les dépenses de déménagement de RFI et de MCD ne peuvent être confondues avec le financement de l’activité récurrente de l’AEF. Cette dotation exceptionnelle versée au titre du financement d’une partie du coût du projet immobilier ne concoure pas plus à l’activité habituelle de l’AEF que le chantier de réhabilitation de la Maison de la Radio ne bénéficie à l’exploitation courante de Radio France.
 
@@ -9264,7 +8760,6 @@ Comme le souligne la Cour, l’AEF a engagé un processus de modernisation de sa
 Cependant, si l’acte formel de la fusion juridique a bien été réalisé (approbation de la fusion juridique par l’assemblée générale extraordinaire
 
 <!-- p. 479 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’AUDIOVISUEL EXTERIEUR DE LA FRANCE 479
 
@@ -9286,7 +8781,6 @@ Dès lors, le calendrier de mise en œuvre du projet immobilier a été fortemen
 
 <!-- p. 480 -->
 <!-- entete-page: 480 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 En outre, il convient de rappeler que, sur les 45 M€, l’AEF prend à sa charge plus de 17 M€ qui se traduisent par une augmentation de ses dotations aux amortissements à partir de 2013, qui vient réduire d’autant les marges de manœuvres sur son cœur de métier.
 
@@ -9303,7 +8797,6 @@ D’ores et déjà, l’AEF a pris en compte dans son budget 2013 un objectif d�
 Au-delà de ces efforts, l’AEF ne dispose plus aujourd’hui d’aucune marge de manœuvre :
 
 <!-- p. 481 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’AUDIOVISUEL EXTERIEUR DE LA FRANCE 481
 
@@ -9333,7 +8826,6 @@ Par ailleurs, le contrat de l’étude EMS, réalisée par l’Institut Synovate
 
 <!-- p. 482 -->
 <!-- entete-page: 482 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Mener des études coûte cher. Le budget alloué aux médias de l’audiovisuel extérieur permettait antérieurement de mesurer moins de 30 pays par entité. Les synergies mises en place permettent désormais de mesurer plus de 40 pays à budget constant.
 
@@ -9350,7 +8842,6 @@ Si la Cour reconnaît une présence davantage diversifiée en termes de support 
 S’agissant des priorités stratégiques, les zones privilégiées par le MAE correspondent à celles sur lesquelles l’AEF investit (Maghreb, Proche et Moyen-Orient, Afrique,…). Les choix géostratégiques ont d’ailleurs fait l’objet de débats constructifs lors de l’écriture du précédent projet de COM et aucune divergence n’est apparue sur ce point. La seule limite concerne l’Asie étant précisé que ce n’est pas tant la volonté de l’AEF qui fait défaut pour s’y installer durablement que les moyens financiers (Inde notamment) ou les accords politiques (Chine notamment). Une relance des synergies avec TV5MONDE sur cette zone est en cours.
 
 <!-- p. 483 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’AUDIOVISUEL EXTERIEUR DE LA FRANCE 483
 
@@ -9372,7 +8863,6 @@ Le 8 octobre dernier -date de prise de fonction de la nouvelle Présidente direc
 
 <!-- p. 484 -->
 <!-- entete-page: 484 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 − pas de convocation du CE de RFI ;
 
@@ -9391,7 +8881,6 @@ La réaffirmation de l’identité des médias s’est également traduite par l
 Les nouveaux organigrammes des rédactions non fusionnées ont été mis en place (hors MCD en cours) en respectant les procédures légales. De
 
 <!-- p. 485 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’AUDIOVISUEL EXTERIEUR DE LA FRANCE 485
 
@@ -9409,7 +8898,6 @@ Une réflexion stratégique a été lancée pour chaque chaine lors de séminair
 
 <!-- p. 486 -->
 <!-- entete-page: 486 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 III – Problématique budgétaire
 
@@ -9426,7 +8914,6 @@ Le précédent gouvernement et l’ancienne direction de l’AEF prévoyaient de
 Les surcoûts induits par ce changement de politique (estimés à 1,8 M€ sur les six derniers mois de 2012) ont pu être financés en raison de mesures et de circonstances exceptionnelles : d’une part, grâce aux dotations de l’Etat (1,0 M€ intégré à ce titre dans le collectif budgétaire 2012) et d’autre part, à des économies ponctuelles non reconductibles (0,8 M€ liées
 
 <!-- p. 487 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’AUDIOVISUEL EXTERIEUR DE LA FRANCE 487
 
@@ -9450,12 +8937,10 @@ Aujourd’hui la dotation publique allouée à l’Audiovisuel Extérieur de la 
 
 <!-- p. 488 -->
 <!-- entete-page: 488 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 La politique menée jusqu’à présent, avec des calendriers mal maîtrisés, consistant à piloter les activités et le développement de l’AEF par une approche purement budgétaire visant à réduire les coûts, a atteint ses limites. Le changement de stratégie décidé par l’Etat en juillet 2012 doit permettre à l’AEF et aux médias qui la composent d’assurer la pérennisation et le développement de leur activité en réaffirmant l’importance de leurs missions fondamentales dans un cadre social et humain stabilisé. L’Etat doit accompagner ce nouveau départ si sa volonté est bien de doter la France d’un dispositif audiovisuel extérieur à la mesure des enjeux de notre temps.
 
 <!-- p. 489 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 # 3 La caisse des congés spectacles : un régime dérogatoire défaillant
 
@@ -9473,7 +8958,6 @@ Le rapport public annuel 2009 de la Cour faisait état de la volonté des minist
 
 <!-- p. 490 -->
 <!-- entete-page: 490 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Un nouveau contrôle de la Cour sur la gestion de la caisse, portant sur les exercices 2006 à 2011, a mis en évidence que les dysfonctionnements signalés en 2008 et en 2009 ont perduré, tandis que le statu quo continue de prévaloir en ce qui concerne le rôle et l’organisation de la caisse.
 
@@ -9496,7 +8980,6 @@ L’examen des résultats des années plus récentes révèle que le versement d
 Depuis 2008, les salariés n’ont plus l’obligation de joindre à leurs demandes de congé les justificatifs des périodes d’activité. Cette mesure importante de simplification a réduit la complexité de l’interposition de la caisse en supprimant ou en simplifiant deux étapes du processus de paiement : la collecte/transmission par le salarié des justificatifs d’activité, la vérification par la caisse de la concordance entre les
 
 <!-- p. 491 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA CAISSE DES CONGES SPECTACLES 491
 
@@ -9522,7 +9005,6 @@ Le taux définitif de non-paiement des indemnités est celui constaté à l’is
 
 <!-- p. 492 -->
 <!-- entete-page: 492 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Ainsi, pendant encore cinq exercices après le précédent contrôle de la Cour, le niveau – croissant - des indemnités définitivement impayées a été constamment supérieur au plancher constaté à la fin de l’exercice 2001-2002 (7 %), jusqu’à atteindre près de 10 % des indemnités dues, soit près de 20 M€ en mars 2011. Ces chiffres dépassent donc un niveau déjà signalé par la Cour comme excessif.
 
@@ -9532,26 +9014,23 @@ Toutes choses égales par ailleurs, le montant des indemnités non payées, repr
 
 ###### Indemnités définitivement non payées après cinq ans*
 
-###### (en montant et en pourcentage)
-
 <!-- tableau id=p492-t390 pages=492 -->
-(en montant et en pourcentage)
+- **Titre** : (en montant et en pourcentage)
 
 | (en M€) | Périodes d’activité › 2001-2002 | Périodes d’activité › 2002-2003 | Périodes d’activité › 2003-2004 | Périodes d’activité › 2004-2005 | Périodes d’activité › 2005-2006 | Périodes d’activité › 2006-2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Indemnités dues | 177,11 | 183,02 | 184,85 | 192,88 | 201,22 | 210,70 |
 | Taux d’indemnités non payées | 8,83 % | 9,15 % | 9,49 % | 9,66 % | 9,88 % | 6,49 % |
 | Indemnités non payées | 15,64 | 16,75 | 17,54 | 18,63 | 19,88 | 13,67 |
-<!-- /tableau -->
 
-Source : Cour des comptes, sur la base des données de la caisse des congés spectacles
+- **Source** : Cour des comptes, sur la base des données de la caisse des congés spectacles
+<!-- /tableau -->
 
 * Cinq ans après la fin de la période d’activité au cours de laquelle les droits ont été acquis.
 
 Pour les périodes d’activité 2007-2008 et ultérieures, au titre desquelles des paiements d’indemnités sont encore possibles au cours des exercices 2012 et suivants, l’observation des tendances constatées laisse présumer que, sauf mesures nouvelles, le taux définitif de non-paiement devrait se situer entre 5 % et 6 %, sans doute plus près du point haut de cette fourchette.
 
 <!-- p. 493 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA CAISSE DES CONGES SPECTACLES 493
 
@@ -9573,7 +9052,6 @@ Au total, il apparaît que, dans le cadre législatif et réglementaire actuel, 
 
 <!-- p. 494 -->
 <!-- entete-page: 494 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ### B - L’assiette et le versement des cotisations sociales
 
@@ -9592,7 +9070,6 @@ La Cour constate que, depuis cette date, malgré la refonte des applications inf
 [^240]: 240 Cette régularisation s’est traduite par le paiement à AUDIENS d’un total de 7,2 M€ en 2008, dont 5,51 M€ au titre des cotisations, 1,5 M€ de réactualisation desdites cotisations et 0,2 M€ de frais de gestion.
 
 <!-- p. 495 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA CAISSE DES CONGES SPECTACLES 495
 
@@ -9616,7 +9093,6 @@ Le ministère chargé des affaires sociales indique qu’un amendement du gouver
 
 <!-- p. 496 -->
 <!-- entete-page: 496 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 b) Les cotisations à l’AGS
 
@@ -9637,7 +9113,6 @@ Les ministères du travail et de la culture partagent les constats de la Cour su
 Le rétablissement de l’équilibre financier global entre les exercices 2003 à 2005, constaté lors du précédent contrôle de la Cour, s’est avéré de courte durée. Sur les six exercices allant de 2006 à 2011, quatre ont enregistré un déficit du régime (exercices 2007 à 2010), avec un produit des cotisations inférieur au montant des indemnités versées et des frais de gestion. Ce déficit s’explique essentiellement, côté recettes,
 
 <!-- p. 497 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA CAISSE DES CONGES SPECTACLES 497
 
@@ -9659,7 +9134,6 @@ entre 2006 et 2011, en raison du changement de mode de traitement des demandes d
 
 <!-- p. 498 -->
 <!-- entete-page: 498 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 − les dépenses de fonctionnement informatique ont progressé
 
@@ -9682,7 +9156,6 @@ La progression des dépenses tient à plusieurs facteurs, en particulier une év
 Entre février et juin 2009, suite au départ de la déléguée générale, la caisse s’est dotée d’un comité directeur collégial comprenant un délégué général par intérim, qui était le responsable du département « adhérents », ainsi que les responsables des trois autres départements (bénéficiaires, comptabilité-finances et informatique). Depuis cette date, les salaires de ces cadres ont enregistré des progressions très supérieures à celles des rémunérations du reste du personnel.
 
 <!-- p. 499 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA CAISSE DES CONGES SPECTACLES 499
 
@@ -9704,7 +9177,6 @@ La Cour relève, en outre, que l’augmentation du taux de paiement des indemnit
 
 <!-- p. 500 -->
 <!-- entete-page: 500 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Enfin, entre août 2009 et juillet 2011, le nouveau délégué général a continué de profiter du contrat de location du véhicule de fonction de son prédécesseur. Toutefois, à la différence de la déléguée générale précédente, l’utilisation personnelle de ce véhicule n’a pas été déclarée comme avantage en nature. Sur la base du montant de l’avantage en nature déclaré par son prédécesseur, les sommes non déclarées pendant 23 mois par le délégué général actuel représentent au total 6 686 €. Le délégué général s’est engagé à régulariser cet avantage auprès de l’URSSAF et des services fiscaux.
 
@@ -9727,7 +9199,6 @@ En matière informatique, les investissements ont permis de renouveler l’ensem
 2,7 M€, soit 41 % du total des investissements informatiques, alors même que la priorité fonctionnelle de la caisse aurait dû être d’améliorer encore le service rendu aux intermittents, notamment quant au pourcentage d’indemnités versées ;
 
 <!-- p. 501 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA CAISSE DES CONGES SPECTACLES 501
 
@@ -9749,7 +9220,6 @@ Selon la caisse elle-même, au 1er janvier 2009, « aucun contrôle interne n’
 
 <!-- p. 502 -->
 <!-- entete-page: 502 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ## III - Une réforme annoncée mais toujours pas mise
 
@@ -9770,7 +9240,6 @@ La mission s’interrogeait aussi sur le risque que certains salariés voient di
 La mission étudiait ensuite deux scénarios de transfert de la gestion du régime à d’autres organismes : le groupe AUDIENS ou le Centre national cinéma spectacle (CNCS), service de Pôle emploi. Sans trancher entre ces deux solutions, elle faisait valoir, toutefois, que seule une reprise par AUDIENS apparaissait envisageable à l’horizon du 1er avril 2010. Cet argument de calendrier était aussi mis en avant en défaveur de la suppression éventuelle de la caisse, solution jugée seulement envisageable « à l’horizon du 1er avril 2011 », compte tenu notamment des études complémentaires souhaitées et des négociations préalables à mener.
 
 <!-- p. 503 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA CAISSE DES CONGES SPECTACLES 503
 
@@ -9790,7 +9259,6 @@ Ce rapport n’apporte donc pas de contribution déterminante à l’appui de l�
 
 <!-- p. 504 -->
 <!-- entete-page: 504 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ###### Le groupe de protection sociale AUDIENS
 
@@ -9807,7 +9275,6 @@ Des divergences sur le projet de nouveaux statuts sont apparues dès le début d
 La convocation d’une assemblée générale extraordinaire de la caisse pour approuver ces nouveaux statuts est subordonnée à l’achèvement de la procédure légale de consultation des instances représentatives du personnel, engagée en avril 2012 et toujours en cours, ainsi qu’à l’élection d’un nouveau conseil d’administration, suite à la démission collective d’une majorité de ses membres en septembre 2012. Ces développements ne permettent pas d’envisager une avancée du dossier avant la fin de l’année 2012.
 
 <!-- p. 505 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA CAISSE DES CONGES SPECTACLES 505
 
@@ -9837,7 +9304,6 @@ Un premier argument fait valoir que, du fait d’un versement des indemnités en
 
 <!-- p. 506 -->
 <!-- entete-page: 506 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Un autre argument, qui n’est pas davantage décisif, soutient que le calcul actuel de l’indemnité de congé payé des intermittents, incluant dans sa base l’indemnité de l’année antérieure, serait plus favorable que l’indemnité compensatrice de droit commun qui n’en tient pas compte. Or, la loi ne fixe que le montant minimal de l’indemnité compensatrice, rien n’empêcherait de décider, par la voie conventionnelle, d’un mode de calcul plus favorable de cette indemnité en cas de retour au régime de droit commun pour les intermittents.
 
@@ -9854,7 +9320,6 @@ Pendant plus de quatre ans après la mise en question par la Cour du régime d�
 [^245]: 245 En application de l'article D. 7121-36 du code du travail, le salarié doit transmettre sa demande à la caisse quinze jours au moins avant « la date à laquelle il prend son congé ». Les formulaires de demande de congé de la caisse mentionnent la date « prévue » de début du congé.
 
 <!-- p. 507 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA CAISSE DES CONGES SPECTACLES 507
 
@@ -9877,12 +9342,9 @@ Le bien-fondé du régime dérogatoire, qui depuis le contrôle précédent de l
 La Cour recommande d’appliquer le droit commun, - i.e., le paiement direct des indemnités dues par l’employeur -, et donc de supprimer la caisse.
 
 <!-- p. 509 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
-
-##### Sommaire des réponses
 
 <!-- tableau id=p509-t209 pages=509 -->
-Sommaire des réponses
+- **Titre** : Sommaire des réponses
 
 |  |  |
 | --- | --- |
@@ -9896,7 +9358,6 @@ Sommaire des réponses
 
 <!-- p. 510 -->
 <!-- entete-page: 510 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DU MINISTRE DU TRAVAIL, DE L’EMPLOI, DE LA FORMATION PROFESSIONNELLE ET DU DIALOGUE SOCIAL
 
@@ -9917,7 +9378,6 @@ En premier lieu, le régime de mutualisation des congés demeure une garantie im
 [^2]: 2 - Cependant, il ne paraît pas souhaitable de suivre la recommandation de la Cour d'une suppression globale du régime de mutualisation des congés payés pour les intermittents.
 
 <!-- p. 511 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA CAISSE DES CONGES SPECTACLES 511
 
@@ -9939,7 +9399,6 @@ Tel est le sens de la demande formelle adressée conjointement par le Directeur 
 
 <!-- p. 512 -->
 <!-- entete-page: 512 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DE LA MINISTRE DE LA CULTURE
 
@@ -9962,7 +9421,6 @@ En revanche, le rapport constate, une nouvelle fois, la moindre performance de l
 La Cour a également constaté des irrégularités dans la gestion de la Caisse concernant le calcul des cotisations dues sur les indemnités de congés versées par la caisse, ainsi que des dérives concernant les fortes augmentations des rémunérations de l'équipe dirigeante, et les investissements dans les systèmes d'information. Je prends note de ces errements, qui relèvent de la responsabilité individuelle et collective des dirigeants de la caisse, sans préjudice des suites qui peuvent leur être données.
 
 <!-- p. 513 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA CAISSE DES CONGES SPECTACLES 513
 
@@ -9972,7 +9430,6 @@ En revanche, et afin d'améliorer la prestation offerte, le Gouvernement, s'appu
 
 <!-- p. 514 -->
 <!-- entete-page: 514 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DU MINISTRE DÉLÉGUÉ AUPRÈS DU MINISTRE DE L’ÉCONOMIE ET DES FINANCES, CHARGÉ DU BUDGET
 
@@ -9985,7 +9442,6 @@ Concernant une éventuelle évaluation du régime, il me semble nécessaire, a m
 Enfin, compte tenu des faiblesses structurelles que vous identifiez, la légitimité de ce régime dérogatoire complexe doit être évaluée, notamment au vu des conditions dont bénéficient les salariés les plus précaires.
 
 <!-- p. 515 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA CAISSE DES CONGES SPECTACLES 515
 
@@ -10009,7 +9465,6 @@ La Caisse met enfin en œuvre une mutualisation complète des indemnités de con
 
 <!-- p. 516 -->
 <!-- entete-page: 516 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Il est donc probable que la disparition du système mutualisé des congés payés auquel les organisations syndicales sont attachées entraînerait une régression du statut social des intermittents du spectacle.
 
@@ -10030,7 +9485,6 @@ Les frais de personnel ont diminué depuis le précédent rapport de la Cour des
 Concernant le problème particulier des augmentations de salaire du Délégué Général découvertes par la Cour, le bureau de l'association a pu établir que M. Braut c'est effectivement attribué deux augmentations supplémentaires de 1 000 € en juillet 2010 et juillet 2011, générant ainsi un indu de 47 000 € brut au minimum à la date du 20 novembre 2012. Avec les charges sociales afférentes le préjudice est au minimum de 70 000 € pour l'association. Ces augmentations ne correspondent pas au contrat de travail, n'ont pas été accordées par le Président et n'ont pas été validées par le bureau. Le Conseil d'Administration, seul habilité statutairement à traiter ce problème est en cours de renouvellement et n'a pas pu se réunir pour statuer. Les nouvelles instances issues des élections auront à prendre toute décision utile, mais force est de constater que la caisse a été victime des agissements
 
 <!-- p. 517 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA CAISSE DES CONGES SPECTACLES 517
 
@@ -10040,7 +9494,6 @@ Au total les réformes engagées depuis 2007 ont sensiblement amélioré le vers
 
 <!-- p. 518 -->
 <!-- entete-page: 518 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DU DÉLÉGUÉ GÉNÉRAL DE LA CAISSE LES CONGÉS
 
@@ -10057,7 +9510,6 @@ Pour opérer une comparaison pertinente entre les rémunérations de l’ancien 
 Les objectifs assignés au délégué général par l’annexe à l’avenant de son contrat de travail ont été clairement atteints. Les relèvements prévus ne nécessitaient aucun document supplémentaire et ont été automatiquement mis en œuvre. Dès lors les deux documents signés par le Président constituaient des augmentations individuelles supplémentaires. Ainsi le président a accordé au délégué général une augmentation individuelle supplémentaire de 1 000 € en juillet 2010 et une autre de 1000 € en juillet 2011. Les effets de l’avenant au contrat de travail et les augmentations individuelles ont bien le caractère cumulatif relevé par la Cour.
 
 <!-- p. 519 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA CAISSE DES CONGES SPECTACLES 519
 
@@ -10072,7 +9524,6 @@ Il est rappelé que les décisions des Pouvoirs Publics concernant la mise en œ
 Le Groupe Audiens est tout à fait disposé, si la Profession et l’Etat maintiennent leur volonté, à remplir le rôle de gestionnaire des congés payés des intermittents et mettra toutes les conditions de réussite à ce projet nouveau pour le bien commun des entreprises et des salariés du spectacle.
 
 <!-- p. 521 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 # 4 Le complexe Cap’ Découverte à Carmaux (Tarn) : un lourd déficit chronique, une indispensable réduction
 
@@ -10092,7 +9543,6 @@ La forte hausse du coût de l'opération par rapport à l'estimation s’est rap
 
 <!-- p. 522 -->
 <!-- entete-page: 522 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 En 2007, la Cour et la chambre régionale des comptes de Midi-Pyrénées mettaient tout particulièrement en exergue les difficultés d’exploitation du site, l’impossibilité d’assurer l’équilibre financier de l’opération et un bilan socio-économique décevant. De même, la dualité des structures ne favorisait pas une vision d'ensemble de l'opération, les six communes fondatrices du syndicat de la Découverte ne disposant pas de l'envergure financière permettant d'assurer le portage de l'opération.
 
@@ -10109,7 +9559,6 @@ Composé d’un espace de 680 hectares ouverts au public, le complexe Cap’Déc
 Le site comprend, tout d’abord, des espaces ouverts à la libre circulation du public, tels que le « jardin du carbonifère » et des pistes de randonnées pour piétons et vélo-cyclistes. Il accueille, dans le cadre de multiples partenariats, des scolaires et des manifestations variées (sports et nature, développement économique). Ces activités sont retracées dans le budget principal du syndicat mixte.
 
 <!-- p. 523 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE COMPLEXE CAP’ DÉCOUVERTE À CARMAUX (TARN)                                             523
 
@@ -10119,7 +9568,6 @@ Le syndicat mixte assure, également, la gestion de la maison de la musique, un 
 
 <!-- p. 524 -->
 <!-- entete-page: 524 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Enfin, un parc de loisirs d’une superficie de 91 hectares est confié, par délégation de service public247, à une société privée. Cette délégation de service public est suivie dans un deuxième budget annexe du syndicat mixte.
 
@@ -10148,7 +9596,6 @@ Les prévisions initiales de fréquentation portaient sur 660 000 entrées payan
 [^247]: 247 Une délégation de service public est un contrat par lequel une personne morale de droit public confie la gestion d’un service public dont elle a la responsabilité à un délégataire public ou privé dont la rémunération est liée au résultat d’exploitation du service. L’affermage, l’une des trois formes que peut prendre la convention de délégation, est le premier contrat par lequel le contractant s’engage à gérer un service public, à ses risques et périls, contre une rémunération versée par les usagers.
 
 <!-- p. 525 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE COMPLEXE CAP’ DÉCOUVERTE À CARMAUX (TARN)                                             525
 
@@ -10181,7 +9628,6 @@ Aussi, le complexe s’est-il réorienté vers un équipement de loisir familial
 
 <!-- p. 526 -->
 <!-- entete-page: 526 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Dans l’équilibre global, il convient également de prendre en considération la fréquentation liée au pôle « spectacles » et à l’activité de la maison de la musique. En 2012, celle-ci a accueilli 20 000 visiteurs et 9 250 artistes, alors que les prévisions initiales portaient sur 113 250 entrées248.
 
@@ -10198,7 +9644,6 @@ Par ailleurs, la location d’un bâtiment par le syndicat de la Découverte à 
 [^248]: 248 Le rapport d’activité du syndicat mixte, pour 2011 fait état de 238 jours d’accueil sur site, 118 jours de résidence de création, 28 spectacles (pour certains coréalisés), 60 jours de médiation et d’éducation artistique et 32 jours de location des studios avec intervention technique. 249 Du 1er avril au 1er septembre 2011, le délégataire a recruté 110 saisonniers pour une durée globale de 6 513 jours, soit environ 13 équivalent temps plein. 250 Le bâtiment loué par le syndicat de la Découverte sur la commune de Carmaux est occupé par le centre d’appel d’un opérateur téléphonique employant environ 550 personnes.
 
 <!-- p. 527 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE COMPLEXE CAP’ DÉCOUVERTE À CARMAUX (TARN)                                             527
 
@@ -10224,7 +9669,6 @@ Ainsi, pour un montant de recettes de fonctionnement inférieur à 1 M€ (0,81 
 
 <!-- p. 528 -->
 <!-- entete-page: 528 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Depuis la refonte de ses statuts intervenue le 29 décembre 2006, l’équilibre financier du syndicat mixte est assuré par les collectivités territoriales membres. En 2012, elles auront ainsi versé un montant total de 4,6 M€ de subventions d’équilibre, émanant de la région Midi-Pyrénées (2,14 M€), du département du Tarn (2,14M€) et du syndicat de la Découverte (0,32M€)251. Sur la période 2009 à 2011, la part des aides publiques représente ainsi près de 99 % des recettes totales du syndicat mixte.
 
@@ -10241,7 +9685,6 @@ Le rapport public de 2007 indiquait, à propos du déficit de Cap’Découverte 
 [^251]: 251 L'article 10 des statuts du syndicat mixte indique « que la contribution du syndicat de la Découverte, quels que soient les besoins de financement, est au moins égale au montant de l’annuité des emprunts transférés au syndicat mixte ayant financé la subvention initiale d'investissement attribuée par le syndicat de la Découverte au syndicat mixte. En outre, la contribution totale du syndicat de la Découverte ne peut être supérieure à la somme du montant de cette annuité et de 144 828 € correspondant à la contribution statutaire initiale des communes au syndicat de la Découverte ».
 
 <!-- p. 529 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE COMPLEXE CAP’ DÉCOUVERTE À CARMAUX (TARN)                                             529
 
@@ -10263,7 +9706,6 @@ Dans son compte-rendu du 4 avril 2012, le comité syndical indique qu'une partie
 
 <!-- p. 530 -->
 <!-- entete-page: 530 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Dans ces conditions, il ne fait pas de doute qu’à périmètre constant, la nécessité d’investir dans le renouvellement et la maintenance des équipements va inéluctablement s’imposer aux collectivités territoriales concernées.
 
@@ -10280,7 +9722,6 @@ Sur la base du nouveau cahier des charges, il a ainsi décidé de recourir, non 
 Le syndicat mixte a fait savoir que la mise en concurrence des nouvelles  délégations de service public permettra de réaliser « une économie d’un million d’euros par an ». Il importe plus que jamais que cet objectif soit atteint. Néanmoins, cette ventilation en trois délégations
 
 <!-- p. 531 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE COMPLEXE CAP’ DÉCOUVERTE À CARMAUX (TARN)                                             531
 
@@ -10302,7 +9743,6 @@ Au-delà, l’enjeu est, à ce jour, de réduire, voire de supprimer totalement,
 
 <!-- p. 532 -->
 <!-- entete-page: 532 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ###### __________ CONCLUSION ET RECOMMANDATION _________
 
@@ -10317,7 +9757,6 @@ En définitive, la Cour et la chambre régionale recommandent de :
 assurée par le délégataire (tyrolienne, téléski nautique, pistes de descentes) afin de diminuer les coûts d’exploitation et, par voie de conséquence, le montant du déficit. Celui-ci devrait être ramené à un niveau permettant sa prise en charge par les seules communes membres du syndicat de la Découverte.
 
 <!-- p. 533 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ##### Sommaire des réponses
 
@@ -10334,7 +9773,6 @@ assurée par le délégataire (tyrolienne, téléski nautique, pistes de descent
 
 <!-- p. 534 -->
 <!-- entete-page: 534 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DU MINISTRE DE L’INTÉRIEUR
 
@@ -10347,7 +9785,6 @@ A cette occasion, elles rappellent les principes qui doivent guider la programma
 Je ne peux que partager ces recommandations.
 
 <!-- p. 535 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE COMPLEXE CAP’ DÉCOUVERTE À CARMAUX (TARN)                                             535
 
@@ -10371,7 +9808,6 @@ Pour autant, une telle infrastructure peut constituer un pôle porteur pour le d
 
 <!-- p. 536 -->
 <!-- entete-page: 536 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Que ce soit dans le cadre d'une recherche d'authenticité, qui se traduit par une appétence de plus en plus affirmée pour le tourisme vert ou patrimonial par exemple, ou en raison de restrictions du budget vacances, les offres telles que celles proposées par CAP'Découverte connaissent une nouvelle attractivité.
 
@@ -10386,7 +9822,6 @@ Par ailleurs, les conditions de cessation de ces activités nécessiteraient au 
 L'Agence Atout France, sous tutelle de l'Etat, serait en mesure d'appuyer une démarche tant de reconfiguration du produit « CAP'découverte » que de promotion dans le cadre de la mise en œuvre d'une politique de réduction des déficits dont la Cour a souligné la nécessité.
 
 <!-- p. 537 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE COMPLEXE CAP’ DÉCOUVERTE À CARMAUX (TARN)                                             537
 
@@ -10396,7 +9831,6 @@ Je partage dans son ensemble votre analyse et je ne souhaite pas apporter d’é
 
 <!-- p. 538 -->
 <!-- entete-page: 538 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DU PRÉSIDENT DU CONSEIL RÉGIONAL
 
@@ -10419,7 +9853,6 @@ En ce qui concerne l’implication financière des grandes collectivités territ
 Vous écrivez, dans le rapport, que : « La Région Midi-Pyrénées et le Département du Tarn semblent vouloir conserver cette représentation « historique » des communes fondatrices au sein de ce syndicat pour préserver leur engagement dans la poursuite du projet ».
 
 <!-- p. 539 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE COMPLEXE CAP’ DÉCOUVERTE À CARMAUX (TARN)                                             539
 
@@ -10443,7 +9876,6 @@ En outre, et bien avant que la Cour n’en fasse la préconisation, j’ajoute q
 
 <!-- p. 540 -->
 <!-- entete-page: 540 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Pour être plus précis encore, dans ma réponse, j’indique que, sur proposition de la Région, une collaboration a vu le jour et s’est formalisée, entre l’association gérant la Scène Nationale d’Albi et le S.M.A.D. Cap Découverte, dont dépend la Maison de la Musique, au travers d’accords de co-réalisation, lesquels sont effectifs à la date de ce courrier.
 
@@ -10464,7 +9896,6 @@ Je vous saurais gré de bien vouloir me faire parvenir, le moment venu, un exemp
 Vous souhaitant bonne réception de ces éléments de réponse.
 
 <!-- p. 541 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE COMPLEXE CAP’ DÉCOUVERTE À CARMAUX (TARN)                                             541
 
@@ -10490,7 +9921,6 @@ En effet, il n’était pas concevable, pour reprendre les préconisations de l�
 
 <!-- p. 542 -->
 <!-- entete-page: 542 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 auxquels se seraient ajoutés les coûts d’entretien liés au libre accès et le coût social et économique auquel aurait été à nouveau confronté ce bassin.
 
@@ -10505,7 +9935,6 @@ L’activité de la Maison de la Musique s’est ainsi structurée autour de plu
 En conclusion, en révisant les objectifs initiaux du projet qui étaient effectivement surdimensionnés, les collectivités parties prenantes de Cap Découverte ont mis en œuvre, voire anticipé, les principales recommandations de la Cour tant en matière de gouvernance que de mutualisation et de maîtrise des coûts. Depuis 5 ans un nouveau cadre a été élaboré au sein du SMAD auquel contribue pleinement le Département. S’il demeure effectivement des sujets à traiter comme la nécessité d’établir un programme pluriannuel immobilier permettant de maintenir en état le bâti et de valoriser les espaces disponibles, il a été démontré la possibilité de promouvoir une gestion rigoureuse accompagnée d’un développement et d’une diversification des activités. Les signes positifs en termes de fréquentation et de viabilité des dossiers portés par le SMAD justifient la participation du Département pour accompagner un projet au service de l’ensemble des tarnais.
 
 <!-- p. 543 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE COMPLEXE CAP’ DÉCOUVERTE À CARMAUX (TARN)                                             543
 
@@ -10513,7 +9942,6 @@ Le Conseil Général du Tarn a jusqu’à présent toujours privilégié la dime
 
 <!-- p. 544 -->
 <!-- entete-page: 544 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DU PRÉSIDENT DU SYNDICAT MIXTE POUR
 
@@ -10536,7 +9964,6 @@ Comme vous l’avez noté concernant le Parc de loisirs, les résultats se sont 
 Après 5 années d’observation, d’audit et de suivi rigoureux de la gestion des activités de loisirs, le SMAD a pu conclure, au terme de négociations fructueuses avec plusieurs candidats, une nouvelle convention d‘affermage resserrée qui scelle une économie substantielle annuelle de 1 M€.
 
 <!-- p. 545 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LE COMPLEXE CAP’ DÉCOUVERTE À CARMAUX (TARN)                                             545
 
@@ -10564,12 +9991,10 @@ Je peux revendiquer la place du SMAD comme acteur du développement local. Il co
 
 <!-- p. 546 -->
 <!-- entete-page: 546 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Il reste maintenant à poursuivre nos investigations pour limiter les conséquences irréversibles de l’exploitation houillère sur la qualité de l’eau et le milieu naturel. L’ensemble des collectivités adhérentes du SMAD est partie prenante de cet enjeu incontournable pour l’avenir de nos concitoyens et pour s’inscrire durablement dans une gestion ambitieuse en matière de reconversion industrielle.
 
 <!-- p. 547 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 # 5 La commune de Bussy-Saint-Georges (Seine-et-Marne) : le refus persistant du
 
@@ -10591,7 +10016,6 @@ Ces financements n’avaient pu enrayer la dégradation de la situation financi�
 
 <!-- p. 548 -->
 <!-- entete-page: 548 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Le maire n’a pas mis en œuvre les recommandations que la chambre a formulées depuis 2003 dans ses rapports d’observations définitives et ses 29 avis budgétaires.
 
@@ -10612,7 +10036,6 @@ Qu'est-ce qu'une "ville nouvelle" ?
 A la fin des années 60, le Général de Gaulle décidait de créer des « villes nouvelles », un moyen pour absorber une croissance démographique sans précédent et pour mieux maîtriser le développement urbain. Il s'agissait de donner à des territoires le statut d'opération d'intérêt national (OIN), périmètre au sein duquel l'initiative des opérations d'aménagement relève de la compétence de l'État et est exercée par un établissement public. Neuf « villes nouvelles » furent ainsi créées en France à partir de 1965, dont cinq en région parisienne, parmi lesquelles Marne-la-Vallée.
 
 <!-- p. 549 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA COMMUNE DE BUSSY-SAINT-GEORGES (SEINE-ET-MARNE)                                549
 
@@ -10634,12 +10057,9 @@ La population du Val de Bussy représente aujourd’hui 24 % de celle de Marne-l
 
 <!-- p. 550 -->
 <!-- entete-page: 550 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
-
-###### Évolution du nombre d’habitants de Marne-la-Vallée
 
 <!-- tableau id=p550-t191 pages=550 -->
-Évolution du nombre d’habitants de Marne-la-Vallée
+- **Titre** : Évolution du nombre d’habitants de Marne-la-Vallée
 
 | nombre d'habitants | 1968 | 1975 | 1982 | 1990 | 1999 | 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -10649,9 +10069,9 @@ La population du Val de Bussy représente aujourd’hui 24 % de celle de Marne-l
 | Dont Bussy-Saint-Georges | 462 | 441 | 456 | 1 545 | 9 205 | 22 217 |
 | Secteur IV : le Val d'Europe | 1 829 | 2 543 | 3 264 | 5 242 | 11 881 | 26 046 |
 | total Marne-la-Vallée | 86 353 | 103 120 | 152 649 | 210 835 | 246 652 | 288 299 |
-<!-- /tableau -->
 
-Source : INSEE et projections EPAMARE/EPAFRANCE
+- **Source** : INSEE et projections EPAMARE/EPAFRANCE
+<!-- /tableau -->
 
 Dans le rapport public annuel de 2007, la Cour et la chambre régionale d’Ile-de-France avaient préconisé le ralentissement du rythme de développement de la commune pour lui permettre de faire face à une situation financière fragilisée par le rythme de sa croissance. Si, depuis 2005, un net ralentissement a été enregistré, le territoire communal reste tout de même le levier de l’aménagement du secteur III de la ville nouvelle.
 
@@ -10666,7 +10086,6 @@ L’aménagement de la commune a largement bénéficié d’instruments de finan
 Ce soutien a induit une certaine déresponsabilisation de la commune qui n’a pas mis en œuvre une stratégie de long terme. Elle n’a que très
 
 <!-- p. 551 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA COMMUNE DE BUSSY-SAINT-GEORGES (SEINE-ET-MARNE)                                551
 
@@ -10692,7 +10111,6 @@ L’examen de la fiabilité des comptes met en évidence de graves manquements a
 
 <!-- p. 552 -->
 <!-- entete-page: 552 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Cette pratique récurrente a permis de reporter en 2009 2,2 M€ de factures relatives à l’exercice 2008, puis d’atteindre un pic en 2010 avec un montant de 5,2 M€ de factures reportées. En 2011, ce montant était encore de 2,1 M€.
 
@@ -10707,7 +10125,6 @@ Enfin, la collectivité a eu recours, à de nombreuses reprises, à des protocol
 [^255]: 255 En 2011 : 227 000 €. 256 Réponse écrite de la ville recueillie par la chambre régionale lors de l’examen de la gestion des exercices 2006 et suivants.
 
 <!-- p. 553 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA COMMUNE DE BUSSY-SAINT-GEORGES (SEINE-ET-MARNE)                                553
 
@@ -10735,7 +10152,6 @@ Cette pratique constatée à Pont-Saint-Esprit (Gard)257 ou Hénin-Beaumont (Pas
 
 <!-- p. 554 -->
 <!-- entete-page: 554 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Cour, de modifier le code général des collectivités territoriales pour y faire obstacle.
 
@@ -10758,7 +10174,6 @@ En 2011, l’encours de la dette s’élevait à plus de 70 M€ constitué d’
 [^259]: 259 Hors charges financières et opérations d’ordre.
 
 <!-- p. 555 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA COMMUNE DE BUSSY-SAINT-GEORGES (SEINE-ET-MARNE)                                555
 
@@ -10782,7 +10197,6 @@ La commune a ainsi, en recourant à la formule du contrat de partenariat, potent
 
 <!-- p. 556 -->
 <!-- entete-page: 556 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ### D - Un doublement des taux d’imposition entre 2006 et
 
@@ -10801,7 +10215,6 @@ In fine, le produit des taxes s’est accru de 24,8 M€ sur la période 2006 �
 [^261]: 261 Soit une croissance de 4,1 M€/an.
 
 <!-- p. 557 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA COMMUNE DE BUSSY-SAINT-GEORGES (SEINE-ET-MARNE)                                557
 
@@ -10820,12 +10233,9 @@ Pour la commune de Bussy-Saint-Georges :
 [^262]: 262 La même recommandation est réitérée dans le cas de la commune d’Hénin-Beaumont évoqué dans la première partie (3) du présent tome II.
 
 <!-- p. 559 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
-
-##### Sommaire des réponses
 
 <!-- tableau id=p559-t209 pages=559 -->
-Sommaire des réponses
+- **Titre** : Sommaire des réponses
 
 |  |  |
 | --- | --- |
@@ -10838,7 +10248,6 @@ Sommaire des réponses
 
 <!-- p. 560 -->
 <!-- entete-page: 560 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DU MINISTRE DE L’INTÉRIEUR
 
@@ -10851,7 +10260,6 @@ Je vous informe que je partage entièrement l'analyse de la Cour et suis favorab
 Telles sont les observations dont je souhaitais vous faire part.
 
 <!-- p. 561 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA COMMUNE DE BUSSY-SAINT-GEORGES (SEINE-ET-MARNE)                                561
 
@@ -10871,7 +10279,6 @@ Le Gouvernement examine la possibilité d'insérer des dispositions en ce sens d
 
 <!-- p. 562 -->
 <!-- entete-page: 562 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DE LA PRÉFÈTE DE SEINE-ET-MARNE
 
@@ -10886,7 +10293,6 @@ Dans ce contexte, sur le seul exercice 2012, j'ai dû saisir le Tribunal adminis
 En général, la commune adopte systématiquement, ce qui est révélateur, son budget et son compte administratif le plus tard possible, et, chaque fois qu'elle peut s'écarter des préconisations de la chambre régionale des comptes, elle n'hésite pas à le faire par des décisions modificatives qui interviennent sur la fin de l’exercice, alors que toute saisine de la CRC serait inopérante du fait de la date à laquelle les avis pourraient être rendus.
 
 <!-- p. 563 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA COMMUNE DE BUSSY-SAINT-GEORGES (SEINE-ET-MARNE)                                563
 
@@ -10896,7 +10302,6 @@ En conclusion, malgré de multiples saisines, depuis 2003, de la Chambre Région
 
 <!-- p. 564 -->
 <!-- entete-page: 564 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DU MAIRE DE BUSSY-SAINT-GEORGES
 
@@ -10921,7 +10326,6 @@ La Chambre tire parti des différents contentieux pour accuser la ville de mauva
 La Cour comme la Chambre critiquent la gestion des ressources humaines au sein de la collectivité territoriale. La masse salariale représente
 
 <!-- p. 565 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA COMMUNE DE BUSSY-SAINT-GEORGES (SEINE-ET-MARNE)                                565
 
@@ -10939,7 +10343,6 @@ Le rapport de la Cour des comptes, et en premier lieu son projet d'intitulé, tr
 
 <!-- p. 566 -->
 <!-- entete-page: 566 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 La préfète de Seine-et-Marne et le Directeur général d'EPAMARNE sont destinataires de l'extrait du rapport annuel. Cependant, ces institutions ne sont pas simples témoins de l'évolution de Bussy Saint-Georges, les préfets qui se sont succédé ainsi qu'EPAMARNE ayant une responsabilité déterminante dans le rythme de développement de l'Opération d'intérêt national (OIN) Bussy Saint-Georges. Au moment où ceux-ci imposent à Bussy Saint-Georges une sur-densification de l'urbanisation à 4 500 logements dans la ZAC du Sycomore contre la résistance opposée par les élus.
 
@@ -10954,7 +10357,6 @@ La position de l'aménageur est de démontrer que la masse d'investissements né
 [^263]: 263 Des terrains qui, avant que la ville soit décrétée OIN, appartenaient à Bussy Saint-Georges, et qu'elle s'est vue "déposséder" par voie d'expropriation moyennant une modique indemnisation". 264 Articles L. 311-4 et R. 311-7 du Code de l’urbanisme.
 
 <!-- p. 567 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA COMMUNE DE BUSSY-SAINT-GEORGES (SEINE-ET-MARNE)                                567
 
@@ -10978,7 +10380,6 @@ Le recrutement d’une nouvelle responsable des finances expérimentée ainsi qu
 
 <!-- p. 568 -->
 <!-- entete-page: 568 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’amélioration du processus de commande publique et l’enregistrement des marchés notifiés contribuent au suivi précis de cette comptabilité d’engagement.
 
@@ -11003,7 +10404,6 @@ L’augmentation exceptionnelle de la population doit être prise en compte dans
 [^266]: 266 La marge d’autofinancement brute ne peut être analysée séparément des différés d’amortissement. En effet, ces avances de la Région et de l’Etat ont pour objet d’aider la commune, du fait qu’elle se situe dans le périmètre de la Ville nouvelle de Marne-la-Vallée et OIN qu’elle supporte seule sous statut de « support unique d’agglomération nouvelle » sans le concours d’un SAN, à rembourser le capital de sa dette.
 
 <!-- p. 569 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA COMMUNE DE BUSSY-SAINT-GEORGES (SEINE-ET-MARNE)                                569
 
@@ -11037,7 +10437,6 @@ En 2005, la Commune s'était engagée à respecter un plan triennal de 2006 à 2
 
 <!-- p. 570 -->
 <!-- entete-page: 570 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ###### La dette
 
@@ -11056,10 +10455,9 @@ Les villes nouvelles ont dû, en quelques années, réaliser des équipements é
 Il est intéressant de comparer la situation de BUSSY SAINT-GEORGES avec d’autres villes en forte croissance. Prenons l’exemple de deux villes de Seine-et-Marne ayant connu une forte augmentation de leur population : TORCY et COMBS-LA-VILLE (77). Ces deux communes font chacune partie d’un EPCI qui prend en charge une grande partie de leurs équipements et la dette afférente, ce qui n'est pas le cas de BUSSY SAINT-GEORGES. Le tableau ci-dessous reproduit les chiffres officiels publiés par le Ministère des Finances, pour les deux communes de référence et les communautés d’agglomération dont elles font partie :
 
 <!-- p. 571 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 <!-- tableau id=p571-t173 pages=571 -->
-LA COMMUNE DE BUSSY-SAINT-GEORGES (SEINE-ET-MARNE)                                571
+- **Titre** : LA COMMUNE DE BUSSY-SAINT-GEORGES (SEINE-ET-MARNE)                                571
 
 | Ville seule | Dette totale | TORCY › 27.019.000 € | COMBS-LA-VILLE › 8.707.000 € |
 | --- | --- | --- | --- |
@@ -11089,7 +10487,6 @@ Dans ces conditions, qualifier d’« hasardeux » le recours par la Ville de Bu
 
 <!-- p. 572 -->
 <!-- entete-page: 572 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Au contraire, la Ville a fait usage d’un dispositif contractuel éprouvé et réfléchi.
 
@@ -11126,7 +10523,6 @@ En juillet 2007, sept collectivités territoriales avaient déjà conclu un PPP 
 En juillet 2008, soit un an plus tard, ce sont déjà 17 collectivités territoriales qui avaient choisi de recourir à un contrat de PPP pour l’éclairage public.
 
 <!-- p. 573 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA COMMUNE DE BUSSY-SAINT-GEORGES (SEINE-ET-MARNE)                                573
 
@@ -11152,7 +10548,6 @@ La décision d’augmenter les taux d’imposition de 50 % a été imposée en 2
 
 <!-- p. 574 -->
 <!-- entete-page: 574 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Une décision unilatérale brutale intervenue au plus mauvais moment en pleine crise économique, insupportable socialement, selon une approche purement comptable268.
 
@@ -11167,7 +10562,6 @@ Ainsi, c’est par la présente démonstration que la Ville réfute le rapport d
 [^268]: 268 Dans des proportions déraisonnables par une approche purement statistique classant Bussy Saint-Georges parmi les communes dites « riches » alors qu’elle comporte des poches de précarité, voire de pauvreté (la situation de familles monoparentales notamment est critique).
 
 <!-- p. 575 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 LA COMMUNE DE BUSSY-SAINT-GEORGES (SEINE-ET-MARNE)                                575
 
@@ -11178,7 +10572,6 @@ Je vous informe que ce rapport n’appelle pas d’observation de ma part. Les i
 J’espère que le rapport contribuera à l’amélioration de la gestion de la ville de Bussy-Saint-Georges et permettra à l’Etablissement public de répondre aux attentes de sa tutelle en matière de production de logement et de développement économique.
 
 <!-- p. 577 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 # 6 L’abattoir public de la Basse-Terre
 
@@ -11197,7 +10590,6 @@ Les activités de l’abattoir de Baillif ont été suspendues en 2004 parce qu�
 [^269]: 269 L’île de Marie-Galante dispose de son propre abattoir public géré par une communauté de communes. Il s’agit d’un abattoir multi-espèces. Les volumes totaux traités en 2009 se sont montés à 256,04 tonnes. 270 Cf. la carte en annexe. La commune du Moule est située à l’est de la Grande-Terre. La commune de Baillif (siège de l’ancien abattoir) est située au sud de la Basse-Terre, à l’ouest de la ville de Basse-Terre. La commune de Gourbeyre (siège du nouvel abattoir) est également située au sud de la Basse-Terre, mais à l’est de la ville de Basse-Terre. 271 Volumes traités en 2009 : 531,33 tonnes. 272 Jusqu’en 2011, le syndicat mixte intercommunal de l’abattoir de la région de Basse-Terre (SMIARBT) réunissait les communes de Bouillante, Trois-Rivières, Vieux Fort, Vieux-Habitants et Pointe-Noire ainsi que la Communauté des Communes du Sud Basse-Terre (CCSBT), composée elle-même des communes de Baillif, Basse-Terre, Gourbeyre et Saint-Claude, soit 68 840 habitants.
 
 <!-- p. 578 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 578 COUR DES COMPTES dernières années d’activité de l’abattoir étaient de l’ordre de 900 tonnes en moyenne.
 
@@ -11210,7 +10602,6 @@ Procédant à un contrôle de suivi en 2012, la chambre a constaté que non seul
 Cette situation est d’autant plus regrettable que le coût du nouvel équipement avoisine les 7 M€, sans amélioration notable  du service, par rapport à la solution de la réhabilitation. De plus, l’inactivité  de l’abattoir de la  Basse-Terre pendant plus de sept ans, du fait notamment de multiples atermoiements liés aux difficultés de la coopération entre les collectivités concernées, n’a pu que favoriser l’abattage clandestin, et les risques sanitaires qui en découlent.
 
 <!-- p. 579 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 )
 
@@ -11218,7 +10609,6 @@ Source : Cour des comptes (support carte IEDOM 2008 Institut d’émission des d
 
 <!-- p. 580 -->
 <!-- entete-page: 580 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ## I - Un équipement coûteux
 
@@ -11237,7 +10627,6 @@ De plus, la chambre régionale a observé que toutes les solutions techniques po
 [^273]: 273 Montant décomposé comme suit : 3,56 M€ des fonds européens, 1,69 M€ de la région, 1,13 M€ de l’État et 0,40 M€ du département. 274 Ministère de l’alimentation, de l’agriculture et de la pêche, conseil général de l’alimentation, de l’agriculture et des espaces ruraux, Evaluation prospective de l’état financier et sanitaire des abattoirs en France, mars 2010.
 
 <!-- p. 581 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’ABATTOIR PUBLIC DE LA BASSE-TERRE (GUADELOUPE)                                     581
 
@@ -11257,7 +10646,6 @@ Le syndicat a d’ailleurs décidé de solliciter de la région une subvention d
 
 <!-- p. 582 -->
 <!-- entete-page: 582 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ## II - Une mauvaise adéquation aux besoins
 
@@ -11282,7 +10670,6 @@ D’autre part, bien que la capacité du nouvel abattoir soit limitée à 1 000 
 [^275]: 275 Cf. le rapport d’activités 2011 du syndicat. Il s’agit d’un budget prévisionnel de fonctionnement correspondant à la première année de mise en service de l’abattoir. 276 Faute d’ateliers de découpe, un abattoir livre à ses clients des carcasses coupées en deux mais non débitées en morceaux. 277 Selon la direction de l’alimentation, de l’agriculture et de la forêt, le volume de 1 000 tonnes apparaît déjà excéder le besoin actuel. De fait, les volumes totaux traités par l’ancien abattoir de Baillif au cours de ses dernières années d’activité n’ont qu’exceptionnellement dépassé 1 000 tonnes.
 
 <!-- p. 583 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’ABATTOIR PUBLIC DE LA BASSE-TERRE (GUADELOUPE)                                     583
 
@@ -11302,7 +10689,6 @@ L’absence d’un abattoir en Basse-Terre depuis 2004 n’a pu qu’inciter à 
 
 <!-- p. 584 -->
 <!-- entete-page: 584 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Le simple fait que la suspension des activités de l’abattoir de Baillif n’ait pas entraîné d’augmentation significative des volumes traités par l’abattoir du Moule suffit à attester la réalité du phénomène278.
 
@@ -11323,7 +10709,6 @@ Toutefois, la direction des services vétérinaires fait valoir que « l’avis 
 [^278]: 278 Dans une note du 3 août 2010 (relative à l’opportunité de la construction d’un abattoir à Gourbeyre), la direction de l’agriculture et de la forêt de la Guadeloupe a jugé « possible d’estimer à 700 tonnes la part de la production de Baillif qui ne s’est jamais transférée sur Le Moule ». Ce phénomène peut s’expliquer aussi bien par une augmentation de l’abattage clandestin que par une diminution des activités d’élevage. 279 Lettre du 1er octobre 2012 de la directrice générale de la SEMSAMAR au président de la chambre régionale des comptes.
 
 <!-- p. 585 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’ABATTOIR PUBLIC DE LA BASSE-TERRE (GUADELOUPE)                                     585 à donner sur ces aspects par (…) [la direction des services vétérinaires] sur les projets présentés »280.
 
@@ -11339,7 +10724,6 @@ Par une délibération du 27 décembre 2011, le conseil régional a décidé « 
 
 <!-- p. 586 -->
 <!-- entete-page: 586 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 La recomposition de l’intercommunalité rend peu viable l’exploitation du nouvel abattoir par le syndicat. Fin 2011, la communauté de communes a été transformée en une communauté d’agglomération et celle-ci a intégré la compétence « abattoir ». Il en a résulté le retrait du syndicat pour cette compétence.
 
@@ -11358,7 +10742,6 @@ La présidente de la communauté d’agglomération du Sud Basse-Terre, pour sa 
 [^283]: 283 Source : données du recensement agricole 2010 publiées, commune par commune, par le ministère de l’agriculture, de l’agroalimentaire et de la forêt. 284 La commune de Gourbeyre était auparavant membre du syndicat, en tant qu’adhérente de la communauté d’agglomération du Sud Basse-Terre (CASBT). 285 A l’exception de la commune de Pointe-Noire qui a adhéré à la communauté d’agglomération du Nord Basse-Terre (CANBT).
 
 <!-- p. 587 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’ABATTOIR PUBLIC DE LA BASSE-TERRE (GUADELOUPE)                                     587 « abattoir » dans les statuts de la communauté devra être débattu entre ses membres286.
 
@@ -11384,7 +10767,6 @@ en fixant les tarifs de l’ancien abattoir de Baillif à un niveau artificielle
 
 <!-- p. 588 -->
 <!-- entete-page: 588 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 abattoir de Baillif après la suspension de ses activités287 et retardé la mise en œuvre d’une solution en exigeant la maîtrise d’ouvrage de l’opération ; − l’entreprise chargée de la construction du nouvel abattoir n’a
 
@@ -11401,7 +10783,6 @@ Dans le cas d’espèce, la défaillance n’est pas nouvelle. En effet, en rép
 [^287]: 287 Cf. la lettre du 13 avril 2005 du directeur des services vétérinaires de Guadeloupe au ministre de l’agriculture : « Un projet de réhabilitation [de l’abattoir de Baillif] avait été conduit dans le même temps afin que l’interruption du service soit aussi brève que possible. Le plan de financement de celui-ci prévoit une participation significative de la région (…). Pour cette raison le président de Région (…) ne souhaite poursuivre cette opération qu’en échange de la maîtrise d’ouvrage ».
 
 <!-- p. 589 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’ABATTOIR PUBLIC DE LA BASSE-TERRE (GUADELOUPE)                                     589
 
@@ -11410,7 +10791,6 @@ La Cour et la chambre régionale recommandent de :
 \1. privilégier l’organisation d’exploitation qui permettra de réduire globalement les coûts d’exploitation des deux abattoirs publics, notamment par le regroupement des abattoirs du Moule et de Gourbeyre au sein d’une même structure regroupant la région, le département et les communautés d’agglomération ; 2. fixer les taxes et redevances dues par l’usager à un niveau qui permette l’équilibre financier du service.
 
 <!-- p. 591 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 ##### Sommaire des réponses
 
@@ -11432,14 +10812,12 @@ Président du syndicat mixte intercommunal de l’abattoir de la Basse-Terre
 
 <!-- p. 592 -->
 <!-- entete-page: 592 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DU MINISTRE DE L’INTÉRIEUR
 
 Je vous informe néanmoins que ce rapport n’appelle aucune observation de la part du ministère de l’intérieur.
 
 <!-- p. 593 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’ABATTOIR PUBLIC DE LA BASSE-TERRE (GUADELOUPE)                                     593
 
@@ -11451,7 +10829,6 @@ Je vous informe que ce rapport n’appelle pas d’observations particulières d
 
 <!-- p. 594 -->
 <!-- entete-page: 594 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DU PRÉFET DE REGION DE LA GUADELOUPE
 
@@ -11462,7 +10839,6 @@ Je souhaite préciser que si le préfet dispose du pouvoir de suspendre ou de re
 Il n’appartenait de fait pas à l’Etat de décider en lieu et place des collectivités locales décisionnaires en la matière du choix entre la remise en état du site de Baillif qui était le projet initial au moment de la suspension de l’abattoir et l’option de fermeture qui a été finalement retenue par les collectivités locales. De fait, même si une procédure de retrait d’agrément et donc de fermeture de l’abattoir avait été acté dès le départ au lieu de la suspension, elle n’aurait en rien empêché l’option d’une remise en état du site de Baillif dès lors que les conditions sanitaires de fonctionnement de l’abattoir étaient à nouveau réunies.
 
 <!-- p. 595 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’ABATTOIR PUBLIC DE LA BASSE-TERRE (GUADELOUPE)                                     595
 
@@ -11474,7 +10850,6 @@ Je vous informe que je ne souhaite pas apporter de réponse à ce rapport.
 
 <!-- p. 596 -->
 <!-- entete-page: 596 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DE LA PRÉSIDENTE DU CONSEIL RÉGIONAL
 
@@ -11510,7 +10885,6 @@ Bien qu'ayant bénéficié d'une avance de 160 072 € sur le FIDOM, le SIARBT n
 Il convient de souligner par ailleurs que par délibération en date du 30 juillet 2002 ,la commission permanente du conseil régional a alloué au SIARBT une subvention de 57 930 € ayant pour objet la finalisation des
 
 <!-- p. 597 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’ABATTOIR PUBLIC DE LA BASSE-TERRE (GUADELOUPE)                                     597 études techniques nécessaires à l'obtention du permis de construire et parallèlement à la constitution du dossier de demande administrative d'autorisation sanitaire et d'autorisation d'exploiter en vue de solliciter le concours des fonds structurels européens sur ce dossier.
 
@@ -11533,7 +10907,6 @@ Pour ce qui concerne la différence du coût, cela s'explique du fait qu'une ré
 Enfin, s'agissant de la non-viabilité de l'abattoir du fait de la recomposition de l'intercommunalité, cette affirmation occulte le temps d'une décision en 2004, à savoir la réhabilitation ou la construction d'un abattoir et la survenance d'une nouvelle structure intercommunale ainsi que vous l'évoquez sept ans après pour laquelle des propositions ont été faites dans le schéma départemental intercommunal de coopération de la Guadeloupe.
 
 <!-- p. 599 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’ABATTOIR PUBLIC DE LA BASSE-TERRE (GUADELOUPE)                                     599
 
@@ -11543,7 +10916,6 @@ Nous n’avons pas d’observations particulières à formuler.
 
 <!-- p. 600 -->
 <!-- entete-page: 600 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 RÉPONSE DE LA PRÉSIDENTE DE LA COMMUNAUTÉ
 
@@ -11572,7 +10944,6 @@ Par courrier recommandé avec accusé de réception en date du 12/07/2010, nous 
 Par arrêté n° 409 du 28/06/2011, le préfet procédait au mandatement d'office, au profit de l'abattoir, de la somme de 165 225 € correspondant à la contribution de la CCSBT.
 
 <!-- p. 601 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’ABATTOIR PUBLIC DE LA BASSE-TERRE (GUADELOUPE)                                     601
 
@@ -11594,7 +10965,6 @@ Il faut de plus tenir compte des pertes de charges liées à la distribution (lo
 
 <!-- p. 602 -->
 <!-- entete-page: 602 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Si Monsieur le Préfet avait consulté les services, conformément au code de l'urbanisme, ce sont ces prescriptions qui auraient été exigées pour procéder au raccordement de ces installations.
 
@@ -11619,7 +10989,6 @@ e. Le réseau d'eau pluviale doit être séparatif afin de ne pas surcharger le 
 Le dossier ne présente, que succinctement le traitement des eaux usées en n'exposant qu'un pré traitement. Une station de traitement complète sera-t-elle installée et sera-t-elle de type biologique ? L’élimination des boues de cette station sera aussi à prévoir. Tout déchet récolté en amont de la grille de 6 mm est une MRS qui doit être éliminé par incinération dans un établissement agréé
 
 <!-- p. 603 -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 L’ABATTOIR PUBLIC DE LA BASSE-TERRE (GUADELOUPE)                                     603
 
@@ -11649,7 +11018,6 @@ Ainsi donc, vous conviendrez qu'il ne s'agit nullement de la part de la Communau
 
 <!-- p. 604 -->
 <!-- entete-page: 604 COUR DES COMPTES -->
-<!-- pied-page: 13 rue Cambon 75100 PARIS CEDEX 01 - tel : 01 42 98 95 00 - www.ccomptes.fr Cour des comptes Rapport public annuel 2013 – février 2013 -->
 
 Deux courriers adressés au Conseil Régional les 04 octobre 2011 et 15 novembre 2011, et la lettre du 11 novembre 2011 à la SEMSAMAR, société d'économie mixte, maître d'ouvrage délégué par la région Guadeloupe, démontrent bien la volonté de la CASBT de respecter toutes les prescriptions en la matière, qui sont source de responsabilités pour un établissement public.
 
